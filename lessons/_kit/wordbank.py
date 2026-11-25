@@ -295,6 +295,10 @@ BANK = [
     E("meter", "Measurement", "G2", "A unit of length: 1 m = 100 cm.", ["It is ___ meters."], "متر", "mitr"),
     E("centimeter", "Measurement", "G2", "A small unit of length.", ["It is ___ cm."], "سنتيمتر", "santimitr"),
     E("kilogram", "Measurement", "G2", "A unit of mass: 1 kg = 1,000 g.", ["It is ___ kg."], "كيلوغرام", "kilughram"),
+    E("millimeter", "Measurement", "G2", "A very small unit of length: 10 mm = 1 cm.", ["It is ___ mm."], "مليمتر", "milimitr"),
+    E("kilometer", "Measurement", "G3", "A long unit of length: 1 km = 1,000 m.", ["It is ___ km."], "كيلومتر", "kilumitr"),
+    E("gram", "Measurement", "G2", "A small unit of mass: 1,000 g = 1 kg.", ["It is ___ g."], "غرام", "ghram"),
+    E("milliliter", "Measurement", "G2", "A small unit of liquid volume: 1,000 mL = 1 L.", ["It holds ___ mL."], "مليلتر", "mililitr"),
     E("liter", "Measurement", "G2", "A unit of liquid volume: 1 L = 1,000 mL.", ["It holds ___ L."], "لتر", "litr"),
     E("temperature", "Measurement", "G3", "How hot or cold it is.", ["The temperature is ___ degrees."], "درجة الحرارة", "darajat al-harara"),
     # ------------------------------------------------------------------ Time
@@ -348,6 +352,14 @@ BANK = [
     E("hexagon", "Geometry", "G1", "A 2D shape with 6 sides.", ["It is a hexagon: 6 sides."], "شكل سداسي", "shakl sudasi", "check"),
     E("quadrilateral", "Geometry", "G2", "A 2D shape with 4 sides.", ["A ___ is a quadrilateral."], "شكل رباعي", "shakl ruba'i"),
     E("polygon", "Geometry", "G2", "A closed 2D shape with straight sides.", ["A ___ is a polygon."], "مضلع", "mudalla'"),
+    E("regular polygon", "Geometry", "G3", "All sides equal and all angles equal.", ["A ___ is a regular polygon."], "مضلع منتظم", "mudalla' muntazam"),
+    E("regular", "Geometry", "G3", "All sides equal and all angles equal.", ["The ___ is regular."], "منتظم", "muntazam"),
+    E("rectilinear shape", "Geometry", "G3", "A shape made of rectangles, with square corners.", ["The ___ is a rectilinear shape."], "شكل مستقيم الأضلاع", "shakl mustaqim al-adla'", "check"),
+    E("opposite (facing)", "Geometry", "G2", "Across from each other, facing.", ["___ and ___ are opposite sides."], "متقابل", "mutaqabil", "check",
+      word="opposite", sense="facing", cue=r"face|facing|across|side"),
+    E("opposite sides", "Geometry", "G2", "The 2 sides that face each other.", ["___ and ___ are opposite sides."], "ضلعان متقابلان", "dil'an mutaqabilan", "check"),
+    E("opposite (reverse)", "Position and direction", "G1", "The other way round.", ["The opposite of ___ is ___."], "عكس", "'aks", "check",
+      word="opposite", sense="reverse", cue=r"other way|reverse|undo|back"),
     E("rhombus", "Geometry", "G3", "4 equal sides; angles may not be right angles.", ["It is a rhombus."], "معين", "mu'ayyan", avoid=["diamond"]),
     E("cube", "Geometry", "K", "A 3D shape with 6 square faces.", ["It is a cube: 6 faces."], "مكعب", "muka''ab", pl=[("cubes", "مكعبات", "muka''abat")]),
     E("rectangular prism", "Geometry", "G2", "A 3D shape with 6 rectangle faces.", ["It is a rectangular prism."], "متوازي مستطيلات", "mutawazi mustatilat", syn=["cuboid"], avoid=["box"]),
@@ -608,6 +620,7 @@ BANK = [
     E("point", "Geometry", "G4", "An exact place, shown with a dot.", ["Point ___ is on the line."], "نقطة", "nuqta", "check", syn=["points", "endpoint"],
       pl=[("points", "نقاط", "niqat")]),
     # Problem solving
+    E("of", "Multiply and divide", "G1", "Times: 1/2 of 6 is 1/2 × 6.", ["___ of ___ is ___."], "من", "min", "check"),
     E("because", "Problem solving", "PK", "The reason why.", ["I know because ___."], "لأن", "li'anna", "check"),
     E("notice", "Problem solving", "PK", "Look and see.", ["I notice ___."], "ملاحظة", "mulahaza", "check"),
     E("mistake", "Problem solving", "PK", "Something is wrong.", ["The mistake is ___."], "خطأ", "khata'", "check"),
@@ -710,6 +723,9 @@ AR_SAME = {
     "inches": "inch", "inch (in)": "inch", "feet": "foot", "foot (feet)": "foot", "foot (ft)": "foot", "ft": "foot",
     "yards": "yard", "yd": "yard", "pounds": "pound", "lb": "pound", "gallons": "gallon", "larger shape": "composite shape",
     "°": "degree", "how long": "elapsed time", "vertex (vertices)": "vertex",
+    "meter (m)": "meter", "centimeter (cm)": "centimeter", "millimeter (mm)": "millimeter", "kilometer (km)": "kilometer",
+    "gram (g)": "gram", "kilogram (kg)": "kilogram", "liter (l)": "liter", "milliliter (ml)": "milliliter",
+    "rectilinear": "rectilinear shape", "rest": "left (remaining)",
     "1st": "first (position)", "2nd": "second (position)", "3rd": "third (position)", "4th": "fourth (position)",
     "5th": "fifth (position)", "6th": "sixth (position)", "7th": "seventh (position)", "8th": "eighth (position)",
     "9th": "ninth (position)", "10th": "tenth (position)",
@@ -757,6 +773,7 @@ def _add(k, e, primary=False):
 _TERMS = [e for e in BANK if not e["alias_of"]]   # the English terms (A rows are Arabic-only forms)
 for _e in _TERMS:
     _add(_e["term"], _e, True)
+_AVOIDS = {_norm(a) for e in _TERMS for a in e["avoid"]}
 for _e in _TERMS:                                  # a word with two senses: the bare word finds its default (or first) sense
     if _e["word"] != _e["term"] and (_e["default"] or _norm(_e["word"]) not in _INDEX): _INDEX[_norm(_e["word"])] = _e
 for _e in _TERMS:
@@ -951,8 +968,7 @@ def standard(term):
 def is_avoid(term):
     """True if this word is on an entry's avoid list (a word we do not use for that idea)."""
     k = _norm(term)
-    e = entry(term)
-    return bool(e) and any(_norm(a) == k for a in e["avoid"])
+    return k in _AVOIDS                             # any entry's avoid list ("opposite" for inverse, though opposite is a word too)
 
 
 def _gidx(g):

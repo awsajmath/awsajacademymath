@@ -6,7 +6,7 @@ Made from `lessons/_kit/wordbank.py` (`python3 wordbank.py --md > WORDBANK.md`).
 
 In code: `from wordbank import ar, translit, entry, frames, standard, unknown_terms`.
 
-**420 terms**, 64 other forms with their own Arabic. By grade first used: PK 115, K 73, G1 59, G2 62, G3 34, G4 42, G5 35. **239 Arabic words to confirm** (marked check).
+**431 terms**, 64 other forms with their own Arabic. By grade first used: PK 115, K 73, G1 61, G2 67, G3 38, G4 42, G5 35. **244 Arabic words to confirm** (marked check).
 
 ## Rules for teacher notes and slides
 1. Use the bank's term every time, in every grade. If a problem uses another word (sum, altogether, in all), read it, then say the bank's term.
@@ -178,6 +178,7 @@ In code: `from wordbank import ar, translit, entry, frames, standard, unknown_te
 | **fair** | PK | Each one has the same. | It is fair. | <span dir="rtl" lang="ar">عادل</span> | 'adil (check) |  |  |
 | **not fair** | PK | One has more. | It is not fair. | <span dir="rtl" lang="ar">غير عادل</span> | ghayr 'adil (check) |  |  |
 | **share** | PK | Give one to you, one to me. | I share ___ between ___. | <span dir="rtl" lang="ar">توزيع</span> | tawzi' (check) |  |  |
+| **of** | G1 | Times: 1/2 of 6 is 1/2 × 6. | ___ of ___ is ___. | <span dir="rtl" lang="ar">من</span> | min (check) |  |  |
 | **array** | G2 | Equal rows and equal columns. | ___ rows of ___ is ___. | <span dir="rtl" lang="ar">مصفوفة</span> | masfufa |  |  |
 | **both** | G2 | In the two groups. | ___ is in both. | <span dir="rtl" lang="ar">كلاهما</span> | kilahuma (check) |  |  |
 | **commutative** | G2 | Swap the order, same answer. | ___ × ___ = ___ × ___. | <span dir="rtl" lang="ar">خاصية الإبدال</span> | khassiyyat al-ibdal | turnaround |  |
@@ -290,15 +291,19 @@ In code: `from wordbank import ar, translit, entry, frames, standard, unknown_te
 | **centimeter** | G2 | A small unit of length. | It is ___ cm. | <span dir="rtl" lang="ar">سنتيمتر</span> | santimitr |  |  |
 | **distance** | G2 | How far it is. | The distance is ___. | <span dir="rtl" lang="ar">المسافة</span> | al-masafa |  |  |
 | **foot** | G2 | 12 inches. 3 feet = 1 yard. | It is ___ feet. | <span dir="rtl" lang="ar">قدم</span> | qadam (check) | feet, foot (feet), foot (ft), ft |  |
+| **gram** | G2 | A small unit of mass: 1,000 g = 1 kg. | It is ___ g. | <span dir="rtl" lang="ar">غرام</span> | ghram |  |  |
 | **inch** | G2 | A small unit of length. 12 inches = 1 foot. | It is ___ inches. | <span dir="rtl" lang="ar">بوصة</span> | bawsa (check) | inches, inch (in) |  |
 | **kilogram** | G2 | A unit of mass: 1 kg = 1,000 g. | It is ___ kg. | <span dir="rtl" lang="ar">كيلوغرام</span> | kilughram |  |  |
 | **liter** | G2 | A unit of liquid volume: 1 L = 1,000 mL. | It holds ___ L. | <span dir="rtl" lang="ar">لتر</span> | litr |  |  |
 | **mass** | G2 | How heavy something is. | The mass is ___. | <span dir="rtl" lang="ar">الكتلة</span> | al-kutla | heavy, heavier, lighter | weight |
 | **meter** | G2 | A unit of length: 1 m = 100 cm. | It is ___ meters. | <span dir="rtl" lang="ar">متر</span> | mitr |  |  |
+| **milliliter** | G2 | A small unit of liquid volume: 1,000 mL = 1 L. | It holds ___ mL. | <span dir="rtl" lang="ar">مليلتر</span> | mililitr |  |  |
+| **millimeter** | G2 | A very small unit of length: 10 mm = 1 cm. | It is ___ mm. | <span dir="rtl" lang="ar">مليمتر</span> | milimitr |  |  |
 | **width** | G2 | How wide something is. | The width is ___. | <span dir="rtl" lang="ar">العرض</span> | al-'ard |  |  |
 | **yard** | G2 | 3 feet, or 36 inches. | It is ___ yards. | <span dir="rtl" lang="ar">ياردة</span> | yarda (check) | yards, yd |  |
 | **area** | G3 | The space inside a shape, in squares. | The area is ___ square units. | <span dir="rtl" lang="ar">المساحة</span> | al-misaha |  | the inside |
 | **convert** | G3 | Change to another unit, same amount. | ___ is the same as ___. | <span dir="rtl" lang="ar">تحويل</span> | tahwil |  | change it |
+| **kilometer** | G3 | A long unit of length: 1 km = 1,000 m. | It is ___ km. | <span dir="rtl" lang="ar">كيلومتر</span> | kilumitr |  |  |
 | **liquid volume** | G3 | How much liquid is in a container. | The liquid volume is ___. | <span dir="rtl" lang="ar">حجم السائل</span> | hajm as-sa'il (check) |  |  |
 | **perimeter** | G3 | The distance all the way around. | The perimeter is ___ + ___ + ___ + ___ = ___. | <span dir="rtl" lang="ar">المحيط</span> | al-muhit |  | the outside |
 | **temperature** | G3 | How hot or cold it is. | The temperature is ___ degrees. | <span dir="rtl" lang="ar">درجة الحرارة</span> | darajat al-harara |  |  |
@@ -398,10 +403,15 @@ In code: `from wordbank import ar, translit, entry, frames, standard, unknown_te
 | **vertex** | G1 | A corner point where sides or edges meet. | It has ___ vertices. | <span dir="rtl" lang="ar">رأس</span> | ra's | vertices | point |
 | **vertical** | G1 | Straight up and down. | The line is vertical. | <span dir="rtl" lang="ar">رأسي</span> | ra'si |  |  |
 | **angle** | G2 | The turn between two lines. | The angle is ___ degrees. | <span dir="rtl" lang="ar">زاوية</span> | zawiya |  |  |
+| **opposite (facing)** | G2 | Across from each other, facing. | ___ and ___ are opposite sides. | <span dir="rtl" lang="ar">متقابل</span> | mutaqabil (check) |  |  |
+| **opposite sides** | G2 | The 2 sides that face each other. | ___ and ___ are opposite sides. | <span dir="rtl" lang="ar">ضلعان متقابلان</span> | dil'an mutaqabilan (check) |  |  |
 | **polygon** | G2 | A closed 2D shape with straight sides. | A ___ is a polygon. | <span dir="rtl" lang="ar">مضلع</span> | mudalla' |  |  |
 | **quadrilateral** | G2 | A 2D shape with 4 sides. | A ___ is a quadrilateral. | <span dir="rtl" lang="ar">شكل رباعي</span> | shakl ruba'i |  |  |
 | **rectangular prism** | G2 | A 3D shape with 6 rectangle faces. | It is a rectangular prism. | <span dir="rtl" lang="ar">متوازي مستطيلات</span> | mutawazi mustatilat | cuboid | box |
 | **right angle** | G2 | A square corner: 90°. | It is a right angle. | <span dir="rtl" lang="ar">زاوية قائمة</span> | zawiya qa'ima |  |  |
+| **rectilinear shape** | G3 | A shape made of rectangles, with square corners. | The ___ is a rectilinear shape. | <span dir="rtl" lang="ar">شكل مستقيم الأضلاع</span> | shakl mustaqim al-adla' (check) |  |  |
+| **regular** | G3 | All sides equal and all angles equal. | The ___ is regular. | <span dir="rtl" lang="ar">منتظم</span> | muntazam |  |  |
+| **regular polygon** | G3 | All sides equal and all angles equal. | A ___ is a regular polygon. | <span dir="rtl" lang="ar">مضلع منتظم</span> | mudalla' muntazam |  |  |
 | **rhombus** | G3 | 4 equal sides; angles may not be right angles. | It is a rhombus. | <span dir="rtl" lang="ar">معين</span> | mu'ayyan |  | diamond |
 | **acute angle** | G4 | Less than a right angle. | ___ is acute because it is less than 90°. | <span dir="rtl" lang="ar">زاوية حادة</span> | zawiya hadda | acute |  |
 | **degree** | G4 | The unit for an angle: 90° is a right angle. | The angle is ___ degrees. | <span dir="rtl" lang="ar">درجة</span> | daraja (check) | degrees, ° |  |
@@ -471,6 +481,7 @@ In code: `from wordbank import ar, translit, entry, frames, standard, unknown_te
 | **to the left** | K | The side of your left hand. | Turn to the left. | <span dir="rtl" lang="ar">إلى اليسار</span> | ila al-yasar | left side, turn left |  |
 | **to the right** | K | The side of your right hand. | Turn to the right. | <span dir="rtl" lang="ar">إلى اليمين</span> | ila al-yamin | right side, turn right |  |
 | **top** | K | The highest part. | The ___ is at the top. | <span dir="rtl" lang="ar">الأعلى</span> | al-a'la (check) |  |  |
+| **opposite (reverse)** | G1 | The other way round. | The opposite of ___ is ___. | <span dir="rtl" lang="ar">عكس</span> | 'aks (check) |  |  |
 | **three-quarter turn** | G1 | 3 quarter turns. | Make a three-quarter turn. | <span dir="rtl" lang="ar">ثلاثة أرباع دورة</span> | thalathat arba' dawra | three quarter turn |  |
 | **turn** | G1 | Move around a point. | Make a ___ turn. | <span dir="rtl" lang="ar">دوران</span> | dawaran (check) |  |  |
 | **clockwise** | G2 | The way clock hands move. | Turn ___ clockwise. | <span dir="rtl" lang="ar">في اتجاه عقارب الساعة</span> | fi ittijah 'aqarib as-sa'a |  |  |
@@ -542,6 +553,8 @@ The Arabic depends on the meaning. A lesson picks it with the chip text ("left (
 | left | direction | <span dir="rtl" lang="ar">يسار</span> | yasar |
 | ninth | fraction * | <span dir="rtl" lang="ar">تُسع</span> | tus' |
 | ninth | position | <span dir="rtl" lang="ar">التاسع</span> | at-tasi' |
+| opposite | facing | <span dir="rtl" lang="ar">متقابل</span> | mutaqabil |
+| opposite | reverse | <span dir="rtl" lang="ar">عكس</span> | 'aks |
 | place | value * | <span dir="rtl" lang="ar">منزلة</span> | manzila |
 | place | position | <span dir="rtl" lang="ar">مكان</span> | makan |
 | quarter | fraction * | <span dir="rtl" lang="ar">ربع</span> | rub' |
@@ -636,7 +649,7 @@ Forms students meet whose Arabic is not the main term's word. The English is sti
 | endpoint | point | <span dir="rtl" lang="ar">نقطة النهاية</span> | nuqtat an-nihaya (check) |
 | piece | part | <span dir="rtl" lang="ar">قطعة</span> | qit'a |
 
-Same Arabic as the main term (explicit aliases): same amount → same (number), same number → same (number), ten fewer → 10 less, 10 fewer → 10 less, comes next → next, one hundred ___ → one hundred, in between → between, count forwards → count on, count backwards → count back, count in 2s → skip count, count in 3s → skip count, count in 5s → skip count, count in 10s → skip count, subitise → subitize, biggest → greatest, largest → greatest, tick → mark, tick mark → mark, gap → interval, midpoint → halfway, the middle → halfway, represents → represent, stands for → represent, split → partition, break apart → partition, decompose → partition, regroup → exchange, place holder → placeholder, placeholder zero → placeholder, round to the nearest → round (number), > → greater than, < → less than, is equal to → equal to, equals → equal to, = → equal to, roman numeral → Roman numerals, sum → total, in total → total, in all → total, altogether → total, all together → total, take away → subtract, less → fewer, remaining → left (remaining), left over → left (remaining), spare → left (remaining), the rest → left (remaining), bond → number bond, bond to 10 → number bond, bond to 100 → number bond, number bond to 10 → number bond, across a 10 → cross a ten, across a ten → cross a ten, bridge 10 → cross a ten, mental math → mental, in your head → mental, two steps → two-step, times → multiply, × → multiply, multiply by 3 → multiply, groups of → equal groups, groups of 3 → equal groups, times-table → times table, multiplication table → multiplication chart, times table square → multiplication chart, multiple of 2 → multiple, multiple of 3 → multiple, turnaround → commutative, prime → prime number, composite → composite number, ÷ → divide, r → remainder, dmsb → long division, times as large → times as many, times the size → times as many, 10 times the size → times as many, dirham → dirhams, dh → dirhams, riyal → riyals, qr → riyals, bill → note, dirham (dh) → dirhams, dirhams (dh) → dirhams, riyal (qr) → riyals, riyals (qr) → riyals, percentage → percent, 2d shape → 2D shape, flat shape → 2D shape, 2-d shape → 2D shape, 3d shape → 3D shape, solid shape → 3D shape, 3-d shape → 3D shape, straight side → side, cuboid → rectangular prism, acute → acute angle, obtuse → obtuse angle, tally → tally chart, on top of → above, under → below, turn left → to the left, turn right → to the right, forward → forwards, backward → backwards, anticlockwise → counterclockwise, counter-clockwise → counterclockwise, anti-clockwise → counterclockwise, three quarter turn → three-quarter turn, whole turn → full turn, brackets → parentheses, 0 → zero, closer → closer to, start, end → start and end, units digit → ones digit, one-tenth the size → one tenth, tall → long, taller → longer, longest → tallest, measure the same as → same length, balance → balance scale, inches → inch, inch (in) → inch, feet → foot, foot (feet) → foot, foot (ft) → foot, ft → foot, yards → yard, yd → yard, pounds → pound, lb → pound, gallons → gallon, larger shape → composite shape, ° → degree, how long → elapsed time, vertex (vertices) → vertex, 1st → first (position), 2nd → second (position), 3rd → third (position), 4th → fourth (position), 5th → fifth (position), 6th → sixth (position), 7th → seventh (position), 8th → eighth (position), 9th → ninth (position), 10th → tenth (position).
+Same Arabic as the main term (explicit aliases): same amount → same (number), same number → same (number), ten fewer → 10 less, 10 fewer → 10 less, comes next → next, one hundred ___ → one hundred, in between → between, count forwards → count on, count backwards → count back, count in 2s → skip count, count in 3s → skip count, count in 5s → skip count, count in 10s → skip count, subitise → subitize, biggest → greatest, largest → greatest, tick → mark, tick mark → mark, gap → interval, midpoint → halfway, the middle → halfway, represents → represent, stands for → represent, split → partition, break apart → partition, decompose → partition, regroup → exchange, place holder → placeholder, placeholder zero → placeholder, round to the nearest → round (number), > → greater than, < → less than, is equal to → equal to, equals → equal to, = → equal to, roman numeral → Roman numerals, sum → total, in total → total, in all → total, altogether → total, all together → total, take away → subtract, less → fewer, remaining → left (remaining), left over → left (remaining), spare → left (remaining), the rest → left (remaining), bond → number bond, bond to 10 → number bond, bond to 100 → number bond, number bond to 10 → number bond, across a 10 → cross a ten, across a ten → cross a ten, bridge 10 → cross a ten, mental math → mental, in your head → mental, two steps → two-step, times → multiply, × → multiply, multiply by 3 → multiply, groups of → equal groups, groups of 3 → equal groups, times-table → times table, multiplication table → multiplication chart, times table square → multiplication chart, multiple of 2 → multiple, multiple of 3 → multiple, turnaround → commutative, prime → prime number, composite → composite number, ÷ → divide, r → remainder, dmsb → long division, times as large → times as many, times the size → times as many, 10 times the size → times as many, dirham → dirhams, dh → dirhams, riyal → riyals, qr → riyals, bill → note, dirham (dh) → dirhams, dirhams (dh) → dirhams, riyal (qr) → riyals, riyals (qr) → riyals, percentage → percent, 2d shape → 2D shape, flat shape → 2D shape, 2-d shape → 2D shape, 3d shape → 3D shape, solid shape → 3D shape, 3-d shape → 3D shape, straight side → side, cuboid → rectangular prism, acute → acute angle, obtuse → obtuse angle, tally → tally chart, on top of → above, under → below, turn left → to the left, turn right → to the right, forward → forwards, backward → backwards, anticlockwise → counterclockwise, counter-clockwise → counterclockwise, anti-clockwise → counterclockwise, three quarter turn → three-quarter turn, whole turn → full turn, brackets → parentheses, 0 → zero, closer → closer to, start, end → start and end, units digit → ones digit, one-tenth the size → one tenth, tall → long, taller → longer, longest → tallest, measure the same as → same length, balance → balance scale, inches → inch, inch (in) → inch, feet → foot, foot (feet) → foot, foot (ft) → foot, ft → foot, yards → yard, yd → yard, pounds → pound, lb → pound, gallons → gallon, larger shape → composite shape, ° → degree, how long → elapsed time, vertex (vertices) → vertex, meter (m) → meter, centimeter (cm) → centimeter, millimeter (mm) → millimeter, kilometer (km) → kilometer, gram (g) → gram, kilogram (kg) → kilogram, liter (l) → liter, milliliter (ml) → milliliter, rectilinear → rectilinear shape, rest → left (remaining), 1st → first (position), 2nd → second (position), 3rd → third (position), 4th → fourth (position), 5th → fifth (position), 6th → sixth (position), 7th → seventh (position), 8th → eighth (position), 9th → ninth (position), 10th → tenth (position).
 
 
 ## Arabic words to confirm
@@ -691,6 +704,10 @@ These are the words I am least sure are the usual Qatari classroom word. Please 
 | corner | <span dir="rtl" lang="ar">ركن</span> | rukn |
 | pentagon | <span dir="rtl" lang="ar">شكل خماسي</span> | shakl khumasi |
 | hexagon | <span dir="rtl" lang="ar">شكل سداسي</span> | shakl sudasi |
+| rectilinear shape | <span dir="rtl" lang="ar">شكل مستقيم الأضلاع</span> | shakl mustaqim al-adla' |
+| opposite (facing) | <span dir="rtl" lang="ar">متقابل</span> | mutaqabil |
+| opposite sides | <span dir="rtl" lang="ar">ضلعان متقابلان</span> | dil'an mutaqabilan |
+| opposite (reverse) | <span dir="rtl" lang="ar">عكس</span> | 'aks |
 | tally chart | <span dir="rtl" lang="ar">جدول الإشارات</span> | jadwal al-isharat |
 | picture graph | <span dir="rtl" lang="ar">التمثيل بالصور</span> | at-tamthil bis-suwar |
 | line plot | <span dir="rtl" lang="ar">التمثيل بالنقاط</span> | at-tamthil bin-niqat |
@@ -840,6 +857,7 @@ These are the words I am least sure are the usual Qatari classroom word. Please 
 | arrangement | <span dir="rtl" lang="ar">تنظيم</span> | tanzim |
 | 10 times | <span dir="rtl" lang="ar">عشرة أمثال</span> | 'asharat amthal |
 | point | <span dir="rtl" lang="ar">نقطة</span> | nuqta |
+| of | <span dir="rtl" lang="ar">من</span> | min |
 | because | <span dir="rtl" lang="ar">لأن</span> | li'anna |
 | notice | <span dir="rtl" lang="ar">ملاحظة</span> | mulahaza |
 | mistake | <span dir="rtl" lang="ar">خطأ</span> | khata' |
