@@ -54,7 +54,7 @@ L = dict(
         stem="Perimeter is the distance around. I add all the sides: ___ + ___ + ___ ... = ___ cm.",
     ),
     ido=[
-        dict(prompt="Find the perimeter.", svg=rect(8, 5), work=P(), a="26 cm (8 + 5 + 8 + 5)", **WORK,
+        dict(prompt="Find the perimeter.", svg=rect(8, 5), work=P(), a="26 cm (8 + 5 + 8 + 5)",
              notes="Opposite sides are equal, so the 4 sides are 8, 5, 8 and 5. Add: 8 + 5 + 8 + 5 = 26 cm."),
         dict(prompt="Find the perimeter.", svg=lsh(10, 9, 7, 3, hide=(2,)), work=fr("Missing side = {B} cm") + P(), a="3 cm; 38 cm", **WORK,
              notes="Missing side first: 10 − 7 = 3 cm. Then add all 6 sides: 7 + 3 + 3 + 6 + 10 + 9 = 38 cm."),
@@ -65,22 +65,22 @@ L = dict(
     wedo=[
         dict(prompt="Find the perimeter.", svg=lsh(10, 8, 6, 3, show=(0, 1, 4, 5)), work=P(), a="36 cm (6 + 3 + 4 + 5 + 10 + 8)", **WORK),
         dict(prompt="Find the perimeter.", svg=rect(15, 12), work=fr("15 + 12 = {B}") + fr("{B} × 2 = {B} cm"), a="27; 27 × 2 = 54 cm", **WORK),
-        dict(prompt="A garden is a rectangle. It is 9 m long and 6 m wide. Find the perimeter.", svg=None, work=P("m"), a="30 m (9 + 6 + 9 + 6)", **WORK),
+        dict(prompt="A garden is a rectangle. It is 9 m long and 6 m wide. Find the perimeter.", svg=None, work=P("m"), a="30 m (9 + 6 + 9 + 6)"),
         dict(prompt="Perimeter is the number of squares inside a shape. Circle True or False.", svg=None, work=TF, a="False. Perimeter is the distance around."),
     ],
     youdo=[
-        dict(stars=1, prompt="Find the perimeter.", svg=rect(6, 4), work=P(), a="20 cm", **WORK),
-        dict(stars=1, prompt="All sides are 5 cm. Find the perimeter.", svg=rect(5, 5, show=(0,)), work=P(), a="20 cm", **WORK),
-        dict(stars=1, prompt="Find the perimeter.", svg=lsh(9, 7, 4, 3), work=P(), a="32 cm (4 + 3 + 5 + 4 + 9 + 7)", **WORK),
+        dict(stars=1, prompt="Find the perimeter.", svg=rect(6, 4), work=P(), a="20 cm"),
+        dict(stars=1, prompt="All sides are 5 cm. Find the perimeter.", svg=rect(5, 5, show=(0,)), work=P(), a="20 cm"),
+        dict(stars=1, prompt="Find the perimeter.", svg=lsh(9, 7, 4, 3), work=P(), a="32 cm (4 + 3 + 5 + 4 + 9 + 7)"),
         dict(stars=2, prompt="Find the perimeter.", svg=lsh(12, 8, 7, 5, show=(0, 1, 2, 4, 5)), work=P(), a="40 cm (right side 3 cm)", **WORK),
         dict(stars=2, prompt="Find the perimeter.", svg=lsh(11, 10, 5, 4, show=(0, 1, 4, 5)), work=P(), a="42 cm (step 6 cm, right side 6 cm)", **WORK),
-        dict(stars=2, prompt="A rug is a rectangle. It is 8 feet long and 5 feet wide. Find the perimeter.", svg=None, work=P("feet"), a="26 feet", **WORK),
+        dict(stars=2, prompt="A rug is a rectangle. It is 8 feet long and 5 feet wide. Find the perimeter.", svg=None, work=P("feet"), a="26 feet"),
         dict(stars=3, prompt="Find the perimeter.", svg=ushape(), work=P(), a="40 cm (3 + 4 + 3 + 4 + 3 + 7 + 9 + 7)", **WORK),
-        dict(stars=3, prompt="A sign has 8 equal sides. Each side is 4 inches. Find the perimeter.", svg=None, work=P("inches"), a="32 inches (8 × 4)", **WORK),
+        dict(stars=3, prompt="A sign has 8 equal sides. Each side is 4 inches. Find the perimeter.", svg=None, work=P("inches"), a="32 inches (8 × 4)"),
     ],
     exit=[
         dict(wide=True, prompt="Find the perimeter.", svg=lsh(10, 8, 7, 3, hide=(2,)), work=P(), a="36 cm (missing side 3 cm)", **WORK),
-        dict(wide=True, prompt="A rectangle is 7 cm long and 5 cm wide. Find the perimeter.", svg=None, work=P(), a="24 cm", **WORK),
+        dict(wide=True, prompt="A rectangle is 7 cm long and 5 cm wide. Find the perimeter.", svg=None, work=P(), a="24 cm"),
     ],
 )
 L["student_intro"] = "In this lesson we will find the perimeter of shapes. We find the missing sides, then add all the sides."
