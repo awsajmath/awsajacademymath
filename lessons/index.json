@@ -1895,7 +1895,7 @@
    "path": "lessons/g3-calculate-the-perimeter-of-rectilinear-shapes/",
    "sheet": "lessons/g3-calculate-the-perimeter-of-rectilinear-shapes/sheet.pdf",
    "extra": "lessons/g3-calculate-the-perimeter-of-rectilinear-shapes/extra.pdf",
-   "slides": 22,
+   "slides": 23,
    "wrm": "WRM Year 4 · Spring Block 2 · Step 7",
    "ccss": "3.MD.D.8"
   },
@@ -3679,6 +3679,17 @@
    "ccss": "3.MD.D.8, 4.MD.A.3"
   },
   {
+   "id": "G5_Area_of_any_triangle",
+   "grade": "G5",
+   "title": "Area of any triangle",
+   "path": "lessons/g5-area-of-any-triangle/",
+   "sheet": "lessons/g5-area-of-any-triangle/sheet.pdf",
+   "extra": "lessons/g5-area-of-any-triangle/extra.pdf",
+   "slides": 22,
+   "wrm": "WRM Year 6 · Spring Block 5 · Step 5",
+   "ccss": "3.MD.C.7"
+  },
+  {
    "id": "G5_Calculate_angles",
    "grade": "G5",
    "title": "Calculate angles",
@@ -3970,6 +3981,17 @@
    "ccss": "5.OA.B.3"
   },
   {
+   "id": "G5_Introduction_to_the_ratio_symbol",
+   "grade": "G5",
+   "title": "Introduction to the ratio symbol",
+   "path": "lessons/g5-introduction-to-the-ratio-symbol/",
+   "sheet": "lessons/g5-introduction-to-the-ratio-symbol/sheet.pdf",
+   "extra": "lessons/g5-introduction-to-the-ratio-symbol/extra.pdf",
+   "slides": 20,
+   "wrm": "WRM Year 6 · Spring Block 1 · Step 3",
+   "ccss": "6.RP.A.1"
+  },
+  {
    "id": "G5_Measure_and_classify_angles",
    "grade": "G5",
    "title": "Measure and classify angles",
@@ -4065,6 +4087,17 @@
    "ccss": "5.NBT.B.7"
   },
   {
+   "id": "G5_Negative_numbers",
+   "grade": "G5",
+   "title": "Negative numbers",
+   "path": "lessons/g5-negative-numbers/",
+   "sheet": "lessons/g5-negative-numbers/sheet.pdf",
+   "extra": "lessons/g5-negative-numbers/extra.pdf",
+   "slides": 17,
+   "wrm": "WRM Year 6 · Autumn Block 1 · Step 8",
+   "ccss": "6.NS.C.6"
+  },
+  {
    "id": "G5_Order_of_operations",
    "grade": "G5",
    "title": "Order of operations",
@@ -4097,13 +4130,24 @@
    "ccss": "6.RP.A.3"
   },
   {
+   "id": "G5_Ratio_and_fractions",
+   "grade": "G5",
+   "title": "Ratio and fractions",
+   "path": "lessons/g5-ratio-and-fractions/",
+   "sheet": "lessons/g5-ratio-and-fractions/sheet.pdf",
+   "extra": "lessons/g5-ratio-and-fractions/extra.pdf",
+   "slides": 21,
+   "wrm": "WRM Year 6 · Spring Block 1 · Step 4",
+   "ccss": "6.RP.A.1"
+  },
+  {
    "id": "G5_Ratio_problems",
    "grade": "G5",
    "title": "Ratio problems",
    "path": "lessons/g5-ratio-problems/",
    "sheet": "lessons/g5-ratio-problems/sheet.pdf",
    "extra": "lessons/g5-ratio-problems/extra.pdf",
-   "slides": 18,
+   "slides": 21,
    "wrm": "WRM Year 6 · Spring Block 1 · Step 8",
    "ccss": "6.RP.A.3"
   },
@@ -4151,6 +4195,17 @@
    "ccss": "6.RP.A.3"
   },
   {
+   "id": "G5_Shapes_same_area",
+   "grade": "G5",
+   "title": "Shapes - same area",
+   "path": "lessons/g5-shapes-same-area/",
+   "sheet": "lessons/g5-shapes-same-area/sheet.pdf",
+   "extra": "lessons/g5-shapes-same-area/extra.pdf",
+   "slides": 21,
+   "wrm": "WRM Year 6 · Spring Block 5 · Step 1",
+   "ccss": "3.MD.D.8"
+  },
+  {
    "id": "G5_Similar_shapes",
    "grade": "G5",
    "title": "Similar shapes",
@@ -4182,6 +4237,17 @@
    "slides": 16,
    "wrm": "WRM Year 6 · Autumn Block 2 · Step 14",
    "ccss": "4.OA.A.3"
+  },
+  {
+   "id": "G5_Square_and_cube_numbers",
+   "grade": "G5",
+   "title": "Square and cube numbers",
+   "path": "lessons/g5-square-and-cube-numbers/",
+   "sheet": "lessons/g5-square-and-cube-numbers/sheet.pdf",
+   "extra": null,
+   "slides": 16,
+   "wrm": "WRM Year 6 · Autumn Block 2 · Step 6",
+   "ccss": "6.EE.A.1"
   },
   {
    "id": "G5_Substitution",
@@ -4354,6 +4420,17 @@
    "slides": 23,
    "wrm": "WRM Year 1 · Autumn Block 1 · Step 10",
    "ccss": "K.CC.C.6 (readiness)"
+  },
+  {
+   "id": "K_Compare_mass",
+   "grade": "K",
+   "title": "Compare mass",
+   "path": "lessons/k-compare-mass/",
+   "sheet": "lessons/k-compare-mass/sheet.pdf",
+   "extra": "lessons/k-compare-mass/extra.pdf",
+   "slides": 25,
+   "wrm": "WRM Year 1 · Spring Block 5 · Step 3",
+   "ccss": "K.MD.A.2"
   },
   {
    "id": "K_Compare_numbers",
@@ -4893,7 +4970,7 @@
    "path": "lessons/k-understand-14-15-and-16/",
    "sheet": "lessons/k-understand-14-15-and-16/sheet.pdf",
    "extra": "lessons/k-understand-14-15-and-16/extra.pdf",
-   "slides": 24,
+   "slides": 20,
    "wrm": "WRM Year 1 · Spring Block 1 · Step 4",
    "ccss": "K.NBT.A.1"
   },

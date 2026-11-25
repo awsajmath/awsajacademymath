@@ -65,8 +65,8 @@ L = dict(
     wedo=[
         dict(prompt="Find the perimeter.", svg=lsh(10, 8, 6, 3, show=(0, 1, 4, 5)), work=P(), a="36 cm (6 + 3 + 4 + 5 + 10 + 8)", **WORK),
         dict(prompt="Find the perimeter.", svg=rect(15, 12), work=fr("15 + 12 = {B}") + fr("{B} × 2 = {B} cm"), a="27; 27 × 2 = 54 cm", **WORK),
-        dict(prompt="Perimeter is the number of squares inside a shape. Circle True or False.", svg=None, work=TF, a="False. Perimeter is the distance around."),
         dict(prompt="A garden is a rectangle. It is 9 m long and 6 m wide. Find the perimeter.", svg=None, work=P("m"), a="30 m (9 + 6 + 9 + 6)", multistep=False),
+        dict(prompt="Perimeter is the number of squares inside a shape. Circle True or False.", svg=None, work=TF, a="False. Perimeter is the distance around."),
     ],
     youdo=[
         dict(stars=1, prompt="Find the perimeter.", svg=rect(6, 4), work=P(), a="20 cm", multistep=False),
@@ -147,10 +147,10 @@ attach(L, {
           "Frame: “The perimeter is 36 cm.”", "Write each missing length on the shape first.", "Adding only 4 sides. Response: “How many sides does it have?”", tools=[GR]),
         N("In this problem we use opposite sides.", "Length + width = 27; the other 2 sides are the same, so 27 × 2 = 54 cm.", ["Add the length and width: 27.", "Double it: 27 × 2.", "Write 54 cm."],
           "Frame: “15 + 12 = 27, and 27 × 2 = 54 cm.”", "Show the 2 matching pairs in 2 colors.", "Writing 27. Response: “That is half the way around.”", tools=[COL(["15", "12"]), GR]),
-        N("In this problem we check a statement.", "Squares inside is area; perimeter is the distance around.", ["Think: around or inside?", "Circle False."],
-          "Frame: “Perimeter is the distance around, so it is false.”", "Trace the edge, then shade the inside.", "Circling True. Response: “Squares inside is area.”"),
         N("In this problem there is no picture.", "Draw a rectangle: 9, 6, 9, 6; add all 4: 30 m.", ["Draw and label a rectangle.", "Add 9 + 6 + 9 + 6.", "Write 30 m."],
           "Frame: “The perimeter is 30 m.”", "Sketch the rectangle on grid paper.", "Writing 15 or 54. Response: “Draw it. How many sides?”", tools=[GR]),
+        N("In this problem we check a statement.", "Squares inside is area; perimeter is the distance around.", ["Think: around or inside?", "Circle False."],
+          "Frame: “Perimeter is the distance around, so it is false.”", "Trace the edge, then shade the inside.", "Circling True. Response: “Squares inside is area.”"),
     ],
     "youdo": [
         N("In this problem we find a rectangle's perimeter.", "6 + 4 + 6 + 4 = 20 cm.", ["Label all 4 sides.", "Add them.", "Write 20 cm."],
