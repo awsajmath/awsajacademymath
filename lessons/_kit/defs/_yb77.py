@@ -349,3 +349,17 @@ def order_pic(items, cw=None, ch=80, gap=18, fs=38):
     inner = re.sub(r'^<svg[^>]*>|</svg>$', '', s.strip())
     b += f'<g transform="translate({(Wd - sw) / 2:.1f},{ch + 30})">{inner}</g>'
     return W(svg._svg(max(Wd, sw), ch + 30 + sh, b))
+
+
+def ans_table(labels, cols=1, lw=300, bw=260, rh=72, fs=32):
+    """a table of answers to write: each cell has a label ("nearest 100") and an empty box, `cols` cells a row."""
+    rows = -(-len(labels) // cols)
+    cw = lw + bw + 20
+    b = ""
+    for i, t in enumerate(labels):
+        r, c = divmod(i, cols)
+        x, y = 4 + c * cw, 4 + r * rh
+        b += f'<rect x="{x}" y="{y}" width="{cw}" height="{rh}" fill="#f4f8fc" stroke="{INK}" stroke-width="2.2" data-cell="0"/>'
+        b += _t(x + 14, y + rh / 2 + fs * 0.36, t, fs, INK, "700", "start")
+        b += f'<rect x="{x + lw}" y="{y + 12}" width="{bw}" height="{rh - 24}" rx="5" fill="white" stroke="#555" stroke-width="2.2" data-cell="1"/>'
+    return W(svg._svg(cols * cw + 8, rows * rh + 8, b))
