@@ -33,7 +33,7 @@ L = dict(
     prereq=[
         dict(q=wq("Find d.", on_line([137], ["137°", "d"], R=160)) + big("d = {B} °"), a="43°", slide="137° and d are on a straight line. Find d."),
         dict(q=wq("Find a.", cross(71, ["71°", None, "a", None], R=130)) + big("a = {B} °"), a="71°", slide="a is vertically opposite 71°. Find a."),
-        dict(q=wq("Find x.", tri(50, 70, ["50°", "70°", "x"], base=300)) + big("x = {B} °"), a="60°", slide="A triangle has 50° and 70°. Find x."),
+        dict(q=wq("Find x.", tri(50, 70, ["50°", "70°", "x"], base=420)) + big("x = {B} °"), a="60°", slide="A triangle has 50° and 70°. Find x."),
     ],
     intro=dict(
         vocab=[("angle fact", "a rule we know about angles"), ("reason", "the angle fact we used"), ("step", "one part of the working")],
@@ -45,7 +45,7 @@ L = dict(
         dict(prompt="Find b. Then find c.", svg=tri(60, 50, ["60°", "b", "c"], ext=EXT, ext_lab="130°"), work=frs("b = " + DEG, "c = " + DEG),
              a="b = 180 − 130 = 50° (straight line); c = 180 − 60 − 50 = 70° (triangle)", multistep=True,
              notes="Step 1: b and 130° are on a straight line: b = 50°. Write 50 on the picture. Step 2: now the triangle has 2 known angles: c = 70°."),
-        dict(prompt="Find a. Then find b.", svg=tri(90, 40, [None, "b", "a"], right=0, topx="50°", base=300), work=frs("a = " + DEG, "b = " + DEG),
+        dict(prompt="Find a. Then find b.", svg=tri(90, 40, [None, "b", "a"], right=0, topx="50°", base=380), work=frs("a = " + DEG, "b = " + DEG),
              a="a = 50° (vertically opposite); b = 180 − 90 − 50 = 40° (triangle)", multistep=True,
              notes="Step 1: a faces 50° across the crossing point: a = 50°. Step 2: the triangle has 90° and 50°: b = 40°."),
         dict(prompt="Find b. Then find c.", svg=tri(90, 40, [None, "b", "c"], right=0, ext=EXT, ext_lab="140°", base=360),
@@ -69,7 +69,7 @@ L = dict(
         dict(stars=1, prompt="Find c.", svg=tri(40, 85, ["40°", "85°", "c"]), work=fr("c = " + DEG), a="c = 55°"),
         dict(stars=2, prompt="Find b. Then find c.", svg=tri(50, 70, ["50°", "b", "c"], ext=EXT, ext_lab="110°"), work=frs("b = " + DEG, "c = " + DEG),
              a="b = 70°; c = 60°", multistep=True),
-        dict(stars=2, prompt="Find a. Then find b.", svg=tri(90, 25, [None, "b", "a"], right=0, topx="65°", base=240), work=frs("a = " + DEG, "b = " + DEG),
+        dict(stars=2, prompt="Find a. Then find b.", svg=tri(90, 25, [None, "b", "a"], right=0, topx="65°", base=400), work=frs("a = " + DEG, "b = " + DEG),
              a="a = 65°; b = 25°", multistep=True),
         dict(stars=2, prompt="a = 75°. Which reason goes with it? Circle it.", svg=tri(55, 50, [None, None, "a"], topx="75°"),
              work=mc(FACTS), a="b) vertically opposite angles are equal"),
@@ -81,7 +81,7 @@ L = dict(
     exit=[
         dict(wide=True, prompt="Find d. Write the reason.", svg=on_line([137], ["137°", "d"], R=170),
              work=fr("d = " + DEG + " because angles on a straight {B} add to 180°."), a="d = 43°; line"),
-        dict(wide=True, prompt="Find a. Then find b.", svg=tri(90, 55, [None, "b", "a"], right=0, topx="35°", base=220),
+        dict(wide=True, prompt="Find a. Then find b.", svg=tri(90, 55, [None, "b", "a"], right=0, topx="35°", base=260),
              work=frs("a = " + DEG + "&nbsp;&nbsp; b = " + DEG), a="a = 35°; b = 55°", multistep=True),
     ],
 )

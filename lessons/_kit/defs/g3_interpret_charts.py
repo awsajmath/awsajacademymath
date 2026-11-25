@@ -52,10 +52,6 @@ L = dict(
              notes="Scale first: it goes up in 2s. The music bar ends halfway between 2 and 4, so it is 3."),
     ],
     wedo=[
-        dict(prompt="How many T-shirts were sold on Wednesday?", svg=picgraph(TSH[:3], [12, 10, 7], key=4, what="T-shirt", title="T-shirts sold"),
-             work=fr("Wednesday: {B} T-shirts"), a="7"),
-        dict(prompt="How many children in all?", svg=bar_graph(["Art", "Music", "PE", "Math"], [6, 3, 8, 5], 10, step=2, cw=80, gap=24, ylab="Children"),
-             work=True, a="6 + 3 + 8 + 5 = 22 children"),
         dict(prompt="Tiny says: “1 circle stands for 1 child.” Circle True or False.", svg=picgraph(["Class A", "Class B"], [6, 8], key=2),
              work=TF, a="False. The key says 1 circle = 2 children."),
         dict(prompt="Draw the bars. Use the table.", wide=True,
@@ -87,8 +83,7 @@ L = dict(
              work=TF, a="False. 1 circle = 2 children."),
     ],
 )
-for p in (L["wedo"][3], L["youdo"][6]):
-    p["svg"] = p["svg"]
+for p in (L["wedo"][1], L["youdo"][6]):
     p["prompt"] = "Draw the bars: Blue 8, Yellow 5, Green 13, Red 12."
 L["student_intro"] = "In this lesson we will read picture graphs and bar graphs. We read the key or the scale first."
 finish_warm(L, WARM4, "Times table grid for box 1; a 24-hour clock line for box 2; a square with 4 sides labeled for box 3; base ten for box 4.")
@@ -143,19 +138,13 @@ attach(L, {
     "ido": [
         N("In this problem we read a picture graph with a half symbol.", "Each circle stands for 4, so 2 circles are 8; half a circle is half of 4, 2; 10 in all.",
           ["Read the key: 1 circle = 4.", "Count the whole circles in 4s: 4, 8.", "Half a circle: 2.", "8 + 2 = 10."], "Point to the key, then each symbol.",
-          "Write 4 inside each whole circle, 2 in the half.", "Saying 2 and a half. Response: " + TK,
+          "Write 4 inside each whole circle, 2 in the half.", "Saying 2 and a half. Response: " + TK, stuck="Wednesday shows 3 quarters of a circle: 3 quarters of 4 is 3, so 4 + 3 = 7.",
           say="“What does the key tell you?”", student="“In the picture graph, 1 circle stands for 4 T-shirts.”", tools=[PIC(4)]),
         N("In this problem we read a bar between gridlines.", "The scale goes up in 2s; the music bar stops halfway between 2 and 4, so it is 3.",
           ["Read the scale: 0, 2, 4, 6.", "Lay a ruler from the top of the bar.", "Halfway between 2 and 4: 3."], "Frame: “The scale goes up in 2s.”",
           "Write the odd numbers beside the scale in pencil.", "Saying 2. Response: “Is it on 2 or past it?”", tools=[BAR(["Art", "Music", "PE", "Math"], [6, 3, 8, 5], 2)]),
     ],
     "wedo": [
-        N("In this problem we read a quarter symbol.", "1 circle = 4; 1 whole circle is 4 and 3 quarters of a circle is 3: 7.",
-          ["Key: 1 circle = 4.", "1 whole circle: 4.", "3 quarters of a circle: 3.", "4 + 3 = 7."], "Frame: “3 quarters of a symbol is 3.”",
-          "Cut a paper circle into 4; each part is 1.", "Saying 5 (4 and 1). Response: “How many quarters are there?”", tools=[PIC(4)]),
-        N("In this problem we find the total.", "Read every bar on the 2s scale, then add: 6 + 3 + 8 + 5 = 22.",
-          ["Read each bar: 6, 3, 8, 5.", "Add: 6 + 8 = 14.", "3 + 5 = 8.", "14 + 8 = 22."], "Frame: “There are 22 children in all.”",
-          "Write each value on top of its bar first.", "Reading music as 2. Response: " + TS, tools=[BAR(["Art", "Music", "PE", "Math"], [6, 3, 8, 5], 2)]),
         N("In this problem we check Tiny's idea.", "The key says 1 circle = 2 children, so Tiny is wrong.", ["Read the key.", "It says 2.", "Circle False."],
           "Frame: “It is false. 1 circle stands for 2 children.”", "Cover the graph; show only the key.", "Circling True. Response: " + TK, tools=[PIC(2)]),
         N("In this problem we draw bars on a scale of 2.", "The scale goes up in 2s, so 8 and 12 sit on gridlines, 5 and 13 sit halfway between.",

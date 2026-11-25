@@ -121,7 +121,7 @@ def at_point(dirs, labels, R=170, right=(), fs=42, r=40):
     return fig(segs, marks, fs=fs, dots=[O])
 
 
-def cross(t, labels, R=180, rot=0, fs=42, r=40):
+def cross(t, labels, R=150, rot=0, fs=42, r=40):
     """two straight lines that cross at angle t (degrees). labels: the 4 angles counterclockwise from the right arm:
     [t, 180 - t, t, 180 - t] in size."""
     ds = [rot, rot + t, rot + 180, rot + 180 + t]
@@ -132,7 +132,7 @@ def cross(t, labels, R=180, rot=0, fs=42, r=40):
     return fig(segs, [m for m in marks if m[3] is not None], fs=fs, dots=[O])
 
 
-def tri(A, B, labels, base=420, fs=42, r=38, right=None, names=None, ext=None, ext_lab=None, topx=None):
+def tri(A, B, labels, base=560, fs=42, r=38, right=None, names=None, ext=None, ext_lab=None, topx=None):
     """a triangle drawn to its true angles: A at the bottom-left, B at the bottom-right, C = 180 - A - B at the top.
     labels: [at A, at B, at C] (None = no label). right: index of the right angle (a square).
     names: 3 vertex letters. ext: extend the base past B to the right (an angle on a straight line), ext_lab its label."""

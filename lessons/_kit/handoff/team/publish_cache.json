@@ -1664,12 +1664,12 @@
   "checked": "2026-11-24 22:16"
  },
  "G1_Subtract_two_2digit_not_across_10": {
-  "hash": "ed801be6f77847f51d14d0cad944ad9d6c9e40a7dd275040a3d79260ffaf4e11",
+  "hash": "1436fec54bda81915531126bee13ee8dfda618039672ce874ee4374ec7b69539",
   "pass": false,
   "reasons": [
-   "layout: 1 FAIL (p1 Extra You Do 5 center: picture off center: 1.9 mm left, 4.9 mm right)"
+   "layout: 1 FAIL (p1 Check C calc: option A cell: 37% of the cell is not grid paper (over 35%))"
   ],
-  "checked": "2026-11-24 22:16"
+  "checked": "2026-11-25 00:20"
  },
  "G3_Partition_numbers_to_1000": {
   "hash": "e09802d51336eed430c4c482c7c5a0b22e35d3abc8d6c9c50803be5610c23aaa",
@@ -1818,12 +1818,12 @@
   "checked": "2026-11-24 22:09"
  },
  "G1_Add_two_2digit_not_across_10": {
-  "hash": "166dcee47ecb4608cccfe9f11c9acf9e36a2f155776a981c6feb1e89b13ea662",
+  "hash": "e0df3f909ae7500bfedb468f51359fcfa47a86492c9c2628e10ce14ac01e5ddd",
   "pass": false,
   "reasons": [
-   "layout: 2 FAIL (p0  pages: 7 pages, cap for Grade 1 is 5 (move the rest to Extra Practice); p0  pages: renderer could not keep the sheet within its page cap)"
+   "layout: 2 FAIL (p0  pages: 6 pages, cap for Grade 1 is 5 (move the rest to Extra Practice); p0  pages: renderer could not keep the sheet within its page cap)"
   ],
-  "checked": "2026-11-24 22:14"
+  "checked": "2026-11-25 00:19"
  },
  "G1_Recognise_tens_and_ones": {
   "hash": "351139eafd872c7da4f0946c54943300b4619f4a3de32c9e70cbaed38b08da88",
@@ -2377,5 +2377,19 @@
    "layout: 4 FAIL (p1 Extra You Do 5 overflow: problem runs past the side of the page; p1 Extra You Do 5 center: answer line off center: 25.3 mm left, 15.5 mm right; p1 Extra You Do 5 overflow: part of the problem crosses its cell edge by 5.2 mm ...)"
   ],
   "checked": "2026-11-25 00:16"
+ },
+ "G2_Inverse_operations": {
+  "hash": "bc17efd12d817429fc8f5e09bb640b8f3dd0dac4448fc014cdf5c8ca8f41c60e",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-25 00:21"
+ },
+ "G2_Multiples_of_2": {
+  "hash": "db4f0f1b1a9b1211268f75a2343e8560ccc1d993780ef5e0df4c9980f8a78a43",
+  "pass": false,
+  "reasons": [
+   "layout: 1 FAIL (p1 Check B num-size: digits 5.5 mm tall beside 17.0 mm boxes (ratio 0.32, want 0.5 or more))"
+  ],
+  "checked": "2026-11-25 00:22"
  }
 }

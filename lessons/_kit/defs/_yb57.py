@@ -337,7 +337,7 @@ def _sym(cx, cy, r, part=1.0, col="#f6a04d"):
             f'fill="{col}" stroke="{INK}" stroke-width="2.2"/>')
 
 
-def picgraph(cats, vals, key=4, what="child", r=24, gap=12, lab_w=150, fs=28, per=None, title=None, col="#f6a04d", write=False):
+def picgraph(cats, vals, key=4, what="child", r=30, gap=12, lab_w=170, fs=34, per=None, title=None, col="#f6a04d", write=False):
     """a picture graph: one row per category; vals are the real amounts, drawn as vals/key symbols (part symbols for
     halves and quarters of the key). A row value None = an empty row to draw in. Key under the graph: ● = key ___."""
     per = per or max(int(math.ceil((v or 0) / key)) for v in vals) + 1

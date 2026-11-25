@@ -59,7 +59,7 @@ L = dict(
     ],
     youdo=[
         dict(stars=1, prompt="Find a.", svg=tri(50, 60, ["50°", "60°", "a"]), work=fr("a = " + DEG), a="a = 180° − 110° = 70°"),
-        dict(stars=1, prompt="Find b.", svg=tri(40, 100, ["40°", "100°", "b"], base=300), work=fr("b = " + DEG), a="b = 180° − 140° = 40°"),
+        dict(stars=1, prompt="Find b.", svg=tri(40, 100, ["40°", "100°", "b"], base=360), work=fr("b = " + DEG), a="b = 180° − 140° = 40°"),
         dict(stars=1, prompt="Find c.", svg=tri(90, 45, [None, "45°", "c"], right=0), work=fr("c = " + DEG), a="c = 180° − 135° = 45°"),
         dict(stars=2, prompt="Find d.", svg=tri(35, 75, ["35°", "75°", "d"]), work=fr("d = " + DEG), a="d = 180° − 110° = 70°", multistep=True),
         dict(stars=2, prompt="Circle all the sets that can be the angles of a triangle.",
@@ -73,9 +73,9 @@ L = dict(
              a="x + y = 180 − 60 = 120; 3 equal parts: 40. x = 40°, y = 80°", multistep=True),
     ],
     exit=[
-        dict(wide=True, prompt="Find x. Write the reason.", svg=tri(58, 25, ["58°", "25°", "x"], base=380),
+        dict(wide=True, prompt="Find x. Write the reason.", svg=tri(58, 25, ["58°", "25°", "x"]),
              work=fr("x = " + DEG + " because angles in a triangle add to 180°."), a="x = 97°"),
-        dict(wide=True, prompt="Find p.", svg=tri(90, 37, [None, "37°", "p"], right=0, base=260), work=fr("p = " + DEG), a="p = 53°"),
+        dict(wide=True, prompt="Find p.", svg=tri(90, 37, [None, "37°", "p"], right=0, base=360), work=fr("p = " + DEG), a="p = 53°"),
     ],
 )
 L["student_intro"] = "In this lesson we will find missing angles in triangles. The 3 angles add to 180°."

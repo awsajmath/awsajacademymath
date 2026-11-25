@@ -61,7 +61,7 @@ def rtab(heads, rows, arrows=(), cw=140, rh=64, fs=36, hfill="#dcebfa", both=Tru
     return svgw(Wd, Hd, b, write)
 
 
-def rbars(rows, unit=76, h=62, fs=32, total=None, lw=None, cols=(BLUE_L, "#ffe3a3", GREEN_L, PINK)):
+def rbars(rows, unit=50, h=54, fs=32, total=None, lw=None, cols=(BLUE_L, "#ffe3a3", GREEN_L, PINK)):
     """a ratio bar model: one bar per thing, made of equal parts. rows = [(label, parts, value)] where value is the
     text in every part (None = empty parts, "?" = a red ? in each part). total: a text on a brace to the right of all
     the bars (e.g. "35 in all")."""
