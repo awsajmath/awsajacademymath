@@ -862,10 +862,10 @@
   "checked": "2026-11-25 02:42"
  },
  "G3_Equivalent_fraction_families": {
-  "hash": "048d74d995c27230c3ac66362f0942b66053f3459b0b62dd3e7560bb8134fdbd",
+  "hash": "e69e25bb2ffbb2b7438a6a835219bb26e5322ce454335b7cd0660c8907acc461",
   "pass": true,
   "reasons": [],
-  "checked": "2026-11-25 02:23"
+  "checked": "2026-11-25 02:47"
  },
  "G1_Draw_2D_shapes": {
   "hash": "4d6c7f812d8933168ff5a308325f4ed074ee6a50f574fc5fb0ffe4df0366b83a",
@@ -1874,10 +1874,10 @@
   "checked": "2026-11-25 02:46"
  },
  "G2_Number_line_to_100": {
-  "hash": "ab6bb98c140807aab62b298a136052a4b57810fb2b1eb9e99f43a95a9c8afecf",
+  "hash": "1abdc6fdb9998f3aacb3831b5e6fe16edfe3505d33aa5066639114c28c44ce43",
   "pass": true,
   "reasons": [],
-  "checked": "2026-11-25 02:23"
+  "checked": "2026-11-25 02:47"
  },
  "G2_Odd_and_even_numbers": {
   "hash": "9b3684fa6e02b563a13de1f1fe78f59ffb1d18897334963c17f6e9c57ee5c0d8",
@@ -1902,22 +1902,18 @@
   "checked": "2026-11-25 02:46"
  },
  "G3_Estimate_on_a_number_line_to_10000": {
-  "hash": "3118aeee18ef9d853a85ddb580d68a021ec6bc42294aedec6cf96c133f35c6a4",
+  "hash": "17c30bea7a036a02bba3e728a5f724c85644ad6aeff89a878c9637fdce85f845",
   "pass": false,
   "reasons": [
-   "fraction: 2 slash fraction(s) (slides: \"4/10\" in \"10 equal parts are shaded) = 4/10 4 Find the total: QR 1, QR 1,\"; slides: \"4/10\" in \"4/10\")",
-   "layout: not checked (fix the above first)"
+   "layout: 2 FAIL (p1 Check A calc: option A cell: 35% of the cell is not grid paper (over 35%); p1 Check B calc: option A cell: 35% of the cell is not grid paper (over 35%))"
   ],
-  "checked": "2026-11-25 02:23"
+  "checked": "2026-11-25 02:47"
  },
  "G3_Find_1_10_100_1000_more_or_less": {
-  "hash": "12f2d23461dd57d81e3a2b463e21a1a43a1bd3e524a7edcc8ca225360c00fa0c",
-  "pass": false,
-  "reasons": [
-   "fraction: 10 slash fraction(s) (slides: \"3/5\" in \"vide 4 × = 28 3 Fractions 2 3/5 − 1/5 = 4 Time What time doe\"; slides: \"1/5\" in \"× = 28 3 Fractions 2 3/5 − 1/5 = 4 Time What time does the\" ...)",
-   "layout: not checked (fix the above first)"
-  ],
-  "checked": "2026-11-25 02:23"
+  "hash": "8bf43813dac72aad85935edfe99672e2b49a623947bc6d02e71611c72c83a5ff",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-25 02:47"
  },
  "G3_Number_line_to_10000": {
   "hash": "e05b524be5039481cfc75ec172bb48b3b1bc2f00fd011e3264fac88c203c22d0",
