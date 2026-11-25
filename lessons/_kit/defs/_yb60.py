@@ -15,6 +15,18 @@ from defs._yb57 import ring_rows, ring_grid  # noqa: F401
 from defs._yb18 import dice  # noqa: F401
 
 FILL = "#e3eefa"
+_UQ = [0]
+
+
+def uniq(out):
+    """a picture whose content differs from others of the same size gets its own viewBox width (a hair wider), so the
+    sheet does not print it at the size of the smallest same-shaped picture on the page."""
+    import re
+    _UQ[0] += 1
+    m = re.search(r'viewBox="0 0 ([0-9.]+) ([0-9.]+)"', out)
+    if not m: return out
+    w = float(m.group(1)) + _UQ[0] * 0.01
+    return out.replace(m.group(0), f'viewBox="0 0 {w:.2f} {m.group(2)}"', 1)
 ORANGE = "#e07b00"
 PURP = "#7b3fb5"
 
@@ -119,7 +131,7 @@ def fig(pts, sides=None, angs=None, right=(), ticks=None, lines=(), marks=(), fi
     for i, t in (verts or {}).items():
         ux, uy = _u(C, P[i])
         b += T(P[i][0] + ux * fs * 0.9, P[i][1] + uy * fs * 0.9 + fs * 0.35, t, fs, fill=INK)
-    out = tight(b)
+    out = uniq(tight(b))
     return W(out) if write else nc(out)
 
 
@@ -172,7 +184,7 @@ def sline(degs, labels, R=200, fs=42, right=(), letters=None):
         else:
             b += _amark(O, pts[i], pts[i + 1], lab or None, False, r, fs, lr=r + fs * (1.25 if small else 1.0))
     b += f'<circle cx="{O[0]:.1f}" cy="{O[1]:.1f}" r="6" fill="{INK}" data-cell="0"/>'
-    return nc(svg._svg(round(2 * R + 60), round(O[1] + 20), b))
+    return nc(uniq(svg._svg(round(2 * R + 60), round(O[1] + 20), b)))
 
 
 def tri(A, B, base=320, labels=("", "", ""), ticks=None, right=(), sides=None, fs=32, verts=None, flip=False):
@@ -288,7 +300,7 @@ def lgraph(xs, series, ymax, ystep, xtitle="", ytitle="", title=None, cw=None, p
             b += f'<line x1="{kx}" y1="{ky + 2}" x2="{kx + 34}" y2="{ky + 2}" stroke="{col}" stroke-width="5"/>'
             b += T(kx + 42, ky + fs * 0.35 + 2, name, fs - 2, w="700", anchor="start")
             kx += 60 + len(name) * fs * 0.55
-    out = svg._svg(round(x0 + Wd + rm), round(H + 4), b)
+    out = uniq(svg._svg(round(x0 + Wd + rm), round(H + 4), b))
     return W(out) if (blank or title_boxes) else nc(out)
 
 
@@ -342,7 +354,7 @@ def qgrid(n=6, cell=34, pts=None, polys=(), lines=(), fs=19, write=False, quads=
               f'<line x1="{cx - 7}" y1="{cy + 7}" x2="{cx + 7}" y2="{cy - 7}" stroke="{RED}" stroke-width="3.6"/>')
         dx = 14 if x >= 0 else -14
         b += T(cx + dx, cy - 10, name, fs + 6, fill=RED, anchor="start" if x >= 0 else "end")
-    out = svg._svg(Wd + 2 * pad, Hd + 2 * pad, b)
+    out = uniq(svg._svg(Wd + 2 * pad, Hd + 2 * pad, b))
     return W(out) if write else nc(out)
 
 
