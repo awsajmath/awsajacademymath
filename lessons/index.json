@@ -125,7 +125,8 @@
    "title": "Bonds to 100 (tens)",
    "path": "lessons/g1-bonds-to-100-tens/",
    "sheet": "lessons/g1-bonds-to-100-tens/sheet.pdf",
-   "slides": 17,
+   "extra": "lessons/g1-bonds-to-100-tens/extra.pdf",
+   "slides": 24,
    "wrm": "WRM Year 2 · Autumn Block 2 · Step 4",
    "ccss": "1.NBT.B.2, 1.NBT.C.4, K.OA.A.4"
   },
@@ -3073,7 +3074,8 @@
    "title": "1 more, 1 less",
    "path": "lessons/k-1-more-1-less/",
    "sheet": "lessons/k-1-more-1-less/sheet.pdf",
-   "slides": 17,
+   "extra": "lessons/k-1-more-1-less/extra.pdf",
+   "slides": 19,
    "wrm": "WRM Year 1 · Spring Block 3 · Step 8",
    "ccss": "K.CC.B.4"
   },
