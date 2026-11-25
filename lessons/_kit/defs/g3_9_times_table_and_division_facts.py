@@ -54,7 +54,7 @@ L = dict(
         dict(prompt="Circle all the multiples of 9.", work=mc(["27", "36", "49", "72"]), a="a) 27, b) 36 and d) 72"),
     ],
     youdo=[
-        dict(stars=1, prompt="Find the answers.", work=frs("3 × 9 =", "5 × 9 ="), a="27; 45"),
+        dict(stars=1, prompt="Find the answers.", work=frs("3 × 9 = {B}", "5 × 9 = {B}"), a="27; 45"),
         dict(stars=1, prompt="Divide by 9.", work=frs("18 ÷ 9 = {B}", "45 ÷ 9 = {B}"), a="2; 5"),
         dict(stars=1, wide=True, prompt="Write the missing multiples of 9.", svg=mtrack([None, 18, 27, None, 45, None], cell=88), a="9; 36; 54"),
         dict(stars=2, prompt="Use × 10. Take away 1 group.", work=frs("6 × 10 = {B}", "6 × 9 = {B} − 6 = {B}"), a="60; 60 − 6 = 54"),
