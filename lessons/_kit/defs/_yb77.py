@@ -306,3 +306,34 @@ def colcalc(a, b, op="+", cols=COLS6, ans=None, cw=80, rh=64, fs=40):
         n = len(str(max(a, b) if op != "+" else a + b))
         last = [""] * (len(cols) - n) + [None] * n
     return pvchart([a, b, last], cols=cols, labels=["", op, "="], cw=cw, rh=rh, fs=fs)
+
+
+def slots(n=4, w=96, h=76, gap=46, labels=("1st", "2nd", "3rd", "4th", "5th")):
+    """n empty answer boxes in a row (for letters or short answers), a small label under each; scales to fit its cell."""
+    b = ""
+    for i in range(n):
+        x = 4 + i * (w + gap)
+        b += f'<rect x="{x}" y="4" width="{w}" height="{h}" rx="6" fill="white" stroke="#555" stroke-width="2.4" data-cell="1"/>'
+        b += _t(x + w / 2, h + 34, labels[i], 24, "#666", "400")
+        if i < n - 1:
+            b += _t(x + w + gap / 2, h - 4, ",", 40)
+    return W(svg._svg(8 + n * w + (n - 1) * gap, h + 44, b))
+
+
+def order_pic(items, cw=None, ch=80, gap=18, fs=38):
+    """number cards labeled A, B, C, D in a row on top, and 1st to 4th answer boxes underneath (write the letters)."""
+    n = len(items)
+    cw = cw or max(len(str(t)) for t in items) * fs * 0.6 + 70
+    Wd = n * cw + (n - 1) * gap + 8
+    b = ""
+    for i, t in enumerate(items):
+        x = 4 + i * (cw + gap)
+        b += f'<rect x="{x:.1f}" y="4" width="{cw:.1f}" height="{ch}" rx="10" fill="#eef4fb" stroke="{INK}" stroke-width="2.2" data-cell="0"/>'
+        b += _t(x + 26, 4 + ch / 2 + fs * 0.36, "ABCD"[i], fs, BLU)
+        b += _t(x + 46 + (cw - 46) / 2, 4 + ch / 2 + fs * 0.36, t, fs)
+    s = slots(n)
+    sw, sh = _wh(s)
+    import re
+    inner = re.sub(r'^<svg[^>]*>|</svg>$', '', s.strip())
+    b += f'<g transform="translate({(Wd - sw) / 2:.1f},{ch + 30})">{inner}</g>'
+    return W(svg._svg(max(Wd, sw), ch + 30 + sh, b))

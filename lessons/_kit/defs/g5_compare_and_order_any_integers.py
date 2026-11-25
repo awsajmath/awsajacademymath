@@ -1,0 +1,177 @@
+"""G5 · Compare and order any integers.
+Sources: WRM Y6 Autumn Block 1 (Place value) Step 6 teaching slides, TA pre-teach and its Guide D teaching guide
+(Curriculum Hub). Compare integers to 10,000,000 by place value: line the digits up in a chart (ones under ones), look
+at the greatest column first and move right while the digits are equal; a number with more digits is greater
+(132,812 &gt; 73,421 even though 7 &gt; 1). Record with &lt;, &gt; or =; order ascending and descending.
+CCSS test type practised (G4 NBT test Q4: write &gt;, &lt; or = for 5- to 7-digit numbers) in You Do and Exit. Also: multiple
+choice, circle all that apply, True / False with Explain, missing digit. Pictures are our own place value charts with the
+deciding column in yellow. Year build yb77."""
+from lessons import SBOX
+from defs._yb77 import (N, attach, finish_warm, guide, gd, big, fr, frs, TF, wq, Wm, calc, mc, choices, pvchart, wb, slots, order_pic, COLS6, COLS7)
+
+PV = lambda d, cols=COLS7: {"k": "pvchart", "cols": list(cols), "digits": str(d)}
+NL = lambda a, b, s: {"k": "numberline", "from": a, "to": b, "step": s, "labels": "all"}
+CMP = lambda a, b: big(f"{a} {SBOX} {b}")
+O4 = "{B}, {B}, {B}, {B}"
+
+WARM4 = [
+    calc("7 × 9 =", "63", "Times tables", "fluency"),
+    Wm(wq("In 4,597,093, what is the 5 worth?", None, "{B}"), "500,000", "In 4,597,093, what is the 5 worth?", "Place value", "last week"),
+    calc("8,113 + 3,926 =", "12,039", "Addition", "this week"),
+    Wm(wq("Compare. Write &lt;, &gt; or =.", None, f"543 {SBOX} 554"), "&lt;", "543 ___ 554", "Compare", "last term"),
+]
+
+L = dict(
+    id="G5_Compare_and_order_any_integers", warm_h=30, check_h=46,
+    tools=["pvchart", "numberline", "numcards"],
+    grade="Grade 5",
+    title="Compare and order any integers",
+    ican="I can compare and order whole numbers to 10,000,000.",
+    ccss="5.NBT.A.1, 4.NBT.A.2",
+    wrm="WRM Year 6 · Autumn Block 1 · Step 6",
+    prereq=[
+        dict(q=CMP("45,312", "45,321") + fr("Write &lt;, &gt; or =."), a="&lt;", slide="45,312 ___ 45,321"),
+        dict(q=wq("Circle the greatest.", None) + choices(["96,211", "96,121", "92,611"]), a="96,211", slide="Greatest: 96,211, 96,121 or 92,611?"),
+        dict(q=wq("Which column is the 7 in?", None) + choices(["M", "HTh", "TTh"]) + fr("7,021,340"), a="M", slide="In 7,021,340, which column is the 7 in?"),
+    ],
+    intro=dict(
+        vocab=[("greater than", "worth more: &gt;"), ("less than", "worth less: &lt;"), ("descending", "greatest to smallest")],
+        svg=pvchart([132812, 73421], cols=COLS6, hot="HTh"),
+        rule="Line up the ones. 132,812 has 1 hundred thousand; 73,421 has none. So 132,812 &gt; 73,421, even though 7 &gt; 1.",
+        stem="The first place value column I need to look at is ___. ___ is greater than ___.",
+    ),
+    ido=[
+        dict(wide=True, prompt="Tiny says: “73,421 &gt; 132,812 because 7 &gt; 1.” Compare. Write &lt;, &gt; or =.", svg=pvchart([73421, 132812], cols=COLS6, hot="HTh"),
+             work=CMP("73,421", "132,812"), a="&lt;", notes="Line up the ones. 73,421 has 0 hundred thousands. Tiny is wrong: more digits, greater."),
+        dict(wide=True, prompt="Compare. Write &lt;, &gt; or =.", svg=pvchart([247612, 247162], cols=COLS6, hot="H"), work=CMP("247,612", "247,162"), a="&gt;",
+             notes="HTh, TTh, Th the same. Hundreds 6 and 1: 247,612 is greater."),
+        dict(wide=True, prompt="Order from greatest to smallest. Write the letters.", svg=order_pic(["1,287,394", "987,654", "1,345,000", "1,287,943"]), work="",
+             a="C, D, A, B (1,345,000, 1,287,943, 1,287,394, 987,654)", notes="987,654 has 6 digits: smallest. The 7-digit numbers: HTh 3, 2, 2; then tens 4 and 9."),
+    ],
+    wedo=[
+        dict(wide=True, prompt="Compare. Write &lt;, &gt; or =.", work=CMP("3,218,000", "399,875"), a="&gt;",
+             notes="3,218,000 has 7 digits; 399,875 has 6. More digits: greater."),
+        dict(wide=True, prompt="Write a digit to make it true.", work=big(f"127,345 &gt; 12{SBOX},345"), a="0 to 6 (not 7, 8 or 9)",
+             notes="HTh and TTh the same. The thousands decide: 7 must be greater, so 0 to 6."),
+        dict(wide=True, prompt="Order the mountains from tallest to shortest. Write the letters.", svg=order_pic(["8,849 m", "6,190 m", "8,611 m", "5,895 m"]), work="", a="A, C, B, D (8,849 m, 8,611 m, 6,190 m, 5,895 m)",
+             notes="All 4 digits. Thousands: 8, 6, 8, 5. A and C: hundreds 8 and 6."),
+        dict(wide=True, prompt="“9,999,999 &lt; 10,000,000.” Circle True or False. Explain.", work=TF, a="True. 9,999,999 has 7 digits; 10,000,000 has 8.",
+             notes="10,000,000 is 1 more than 9,999,999."),
+    ],
+    youdo=[
+        dict(stars=1, prompt="Write &lt;, &gt; or =.", work=CMP("726,189", "725,189"), a="&gt;"),
+        dict(stars=1, prompt="Write &lt;, &gt; or =.", work=CMP("96,121", "96,211"), a="&lt;"),
+        dict(stars=1, prompt="Write &lt;, &gt; or =.", work=CMP("4,597,093", "4,597,093"), a="="),
+        dict(stars=2, wide=True, prompt="Order from smallest to greatest. Write the letters.", svg=order_pic(["6,503,102", "651,300", "6,550,021", "690,210"]), work="",
+             a="B, D, A, C (651,300, 690,210, 6,503,102, 6,550,021)"),
+        dict(stars=2, prompt="Circle all the numbers greater than 2,500,000.", work=choices(["2,050,000", "2,500,001", "999,999", "3,000,000"]),
+             a="2,500,001 and 3,000,000"),
+        dict(stars=2, prompt="Which is the smallest? Circle it.", work=mc(["1,010,101", "1,001,110", "1,100,011"]), a="b) 1,001,110"),
+        dict(stars=3, wide=True, prompt="Eva orders: 45,000 · 405,000 · 450,000 · 4,500,000. Eva says it is descending. Circle True or False. Explain.", work=TF,
+             a="False. It is ascending: smallest to greatest."),
+        dict(stars=3, prompt="Write a digit to make it true. Find all the digits.", work=big(f"5,{SBOX}48,000 &gt; 5,648,000"), a="7, 8 or 9"),
+    ],
+    exit=[
+        dict(wide=True, prompt="Write &lt;, &gt; or =.", work=CMP("3,218,000", "3,281,000"), a="&lt;"),
+        dict(wide=True, prompt="Order from smallest to greatest. Write the letters.", svg=order_pic(["6,503,102", "651,300", "6,550,021", "690,210"]), work="",
+             a="B, D, A, C (651,300, 690,210, 6,503,102, 6,550,021)"),
+    ],
+)
+# exit 2 must not repeat You Do 4: different numbers
+L["exit"][1] = dict(wide=True, prompt="Order from smallest to greatest. Write the letters.", svg=order_pic(["3,402,110", "342,110", "3,420,011", "432,110"]), work="",
+                    a="B, D, A, C (342,110, 432,110, 3,402,110, 3,420,011)")
+L["student_intro"] = "In this lesson we will compare and order whole numbers to 10,000,000. We line up the columns first."
+finish_warm(L, WARM4, "A multiplication chart for box 1; a place value chart to M for box 2; the column method for box 3; a number line for box 4.")
+
+L["guide_src"] = "Guide D · WRM Y6 · Autumn · Block 1 · Step 6 · Compare and order any integers"
+L["guide_url"] = ""
+L["guide"] = guide(
+    one="We compare integers by place value: align the digits and look at the greatest place first: “The first place value column I need to look at is ___; ___ is greater than ___.”",
+    dnm="a bigger first digit does not mean a bigger number: 73,421 &lt; 132,812. Line up the ones, then compare from the greatest column; move right while equal.",
+    model="A place value chart (M to O) with the digits aligned by the ones and the deciding column shaded.",
+    avoid="Comparing before aligning; judging by the leading digit alone; mixing up ascending and descending.",
+    strands=["times tables (fluency)", "place value (last week)", "addition (this week)", "comparing (last term)"],
+    checks=["45,312 &lt; 45,321.", "96,211 is greatest.", "The 7 in 7,021,340 is in the millions."],
+    gate="if “compare the greatest place first” is not secure, compare 5- and 6-digit numbers with the same number of digits first.",
+    vocab=[("greater than", "worth more: &gt;"), ("less than", "worth less: &lt;"), ("descending", "greatest to smallest")],
+    words=["“Which place value column do we look at first?”", "“If that column is equal, what do we do next?”", "“Which has more digits? So which is greater?”",
+           "“Which way does the open side of &lt; face?”"],
+    routine="Place in the chart, ring the greatest column, move right while equal, write &lt; &gt; =, say why.",
+    route=["Tiny's trap: 73,421 vs 132,812.", "Same length: 247,612 vs 247,162.", "Order 7-digit numbers descending.",
+           "Different lengths: 3,218,000 vs 399,875.", "Missing digits.", "Real data: mountain heights."],
+    ido_watch=["<b>Agrees with Tiny (7 &gt; 1):</b> “How many digits does each have? Line up the ones.”", "<b>Stops at the first equal column:</b> “Same? Move one column right.”"],
+    talk="Partner A rings the first column that is different. Partner B says: “___ is greater than ___ because ___.” Swap.",
+    wedo_watch=["<b>Writes 7 for the missing digit:</b> “Is 127,345 &gt; 127,345?”", "<b>Says False for 9,999,999 &lt; 10,000,000:</b> “Count the digits.”"],
+    stuck="Forced choice: “Which has more digits?” before “Which is greater?” Use number cards in a chart.",
+    indep="Check every child's first ★ problem within 2 minutes. Charts on tables. Say the stem before writing the symbol.",
+    skip="Protect: align, compare from the greatest place, write &lt; &gt; =. Leave Eva's list and missing digits (★★★) until secure.",
+    exits=["3,218,000 &lt; 3,281,000: compares to the hundred thousands.", "Orders 6- and 7-digit numbers by the greatest place."],
+    show="Show “9,999,999 &lt; ten million.” “True or false? How do you know?” (True.)",
+    stems="“The first place value column I need to look at is ___.” “___ is greater than / less than ___.” “They are equal here, so I look at the next column.”",
+    support="Place value charts to M, number cards, number lines.",
+)
+L["learn_guide"] = gd(intro="In this part we learn 3 words: greater than, less than and descending.",
+                      point="A digit's value depends on its column, so we compare columns, not digits. 132,812 has a hundred thousand and 73,421 has none, so 132,812 is greater even though 7 &gt; 1.",
+                      ell="Show &gt; with hands: the open side faces the greater number. Students echo “greater than”, “less than”.",
+                      student="“The first column I look at is the hundred thousands. 132,812 is greater than 73,421.” Choral, partner, alone.",
+                      tier2="Write both numbers in a chart; put a 0 in each empty column on the left.",
+                      watch="Children who compare first digits. Response: “Line up the ones first.”")
+
+attach(L, {
+    "prereq": [
+        N("In this problem we compare 2 numbers.", "TTh, Th, H the same; tens 1 &lt; 2.", ["Line up.", "Find the first different column.", "Write &lt;."], "Frame: “45,312 is less than 45,321.”",
+          "Chart.", "Comparing the ones. Response: “Start at the left.”", tools=[PV(45312)]),
+        N("In this problem we find the greatest.", "Th: 6, 6, 2. H: 2 and 1: 96,211.", ["Compare each column.", "Circle 96,211."], "Frame: “96,211 is the greatest.”", "Chart.",
+          "Circling 92,611. Response: “Which column is different first?”", tools=[PV(96211)]),
+        N("In this problem we name a column.", "7 digits: the first is the millions.", ["Count the digits: 7.", "Circle M."], "Frame: “The 7 is in the millions column.”", "Chart to M.",
+          "Circling HTh. Response: “Count the columns.”", tools=[PV(7021340)], stuck="Gate: compare same-length numbers first if this is not secure."),
+    ],
+    "ido": [
+        N("In this problem we check Tiny.", "Line up the ones: 73,421 has no hundred thousands; 132,812 has 1. So 73,421 &lt; 132,812.",
+          ["Line up the ones.", "Greatest column: HTh.", "0 and 1.", "Write &lt;."], "Frame: “The first place value column I need to look at is the hundred thousands.”",
+          "Write a 0 in the empty HTh box.", "Agreeing with Tiny. Response: “How many digits does each have?”", say="“Which place value column do we look at first?”", tools=[PV(132812)]),
+        N("In this problem the hundreds decide.", "Equal columns cannot decide, so we move right until the hundreds: 6 &gt; 1.", ["HTh, TTh, Th: same.", "H: 6 and 1.", "Write &gt;."],
+          "Frame: “They are equal here, so I look at the next column.”", "Ring each equal column.", "Comparing the tens. Response: “The hundreds came first.”", tools=[PV(247612)]),
+        N("In this problem we order descending.", "987,654 has 6 digits: smallest. Then compare the 7-digit numbers column by column.",
+          ["Smallest: 987,654.", "HTh: 3 is greatest: 1,345,000.", "1,287,943 and 1,287,394: tens 4 and 9... hundreds 9 and 3.", "Write greatest first."],
+          "Frame: “Descending means greatest first.”", "Number cards in a chart.", "Writing smallest first. Response: “Descending: greatest first.”", tools=[PV(1287943)]),
+    ],
+    "wedo": [
+        N("In this problem the numbers have different lengths.", "7 digits against 6: 3,218,000 is greater.", ["Count the digits.", "Write &gt;."], "Frame: “3,218,000 has more digits.”",
+          "Chart.", "Writing &lt; (3 &lt; 3, 2 &lt; 9). Response: “Line up the ones.”", tools=[PV(3218000)]),
+        N("In this problem we find missing digits.", "The thousands decide: 7 must be greater than the missing digit, so 0 to 6.", ["HTh, TTh same.", "Th: 7 &gt; ?", "Digits 0 to 6."],
+          "Frame: “The digit must be less than 7.”", "Try digits on a chart.", "Writing 7. Response: “Is it true if they are equal?”", tools=[PV(127345, COLS6)]),
+        N("In this problem we order heights.", "Thousands first: 8, 8, 6, 5. Then A and C by hundreds: 8 &gt; 6.", ["Thousands: A and C have 8.", "Hundreds: A 8, C 6.", "A, C, B, D."],
+          "Frame: “A is the tallest.”", "Chart.", "Ordering shortest first. Response: “Tallest to shortest: greatest first.”", tools=[PV(8849, ("Th", "H", "T", "O"))]),
+        N("In this problem we check a statement.", "9,999,999 + 1 = 10,000,000: 8 digits, so it is greater. True.", ["Count digits: 7 and 8.", "Circle True."], "Frame: “It is true because ___.”",
+          "Chart to TM.", "Circling False (9 &gt; 1). Response: “Count the digits.”", tools=[NL(9999990, 10000000, 1)]),
+    ],
+    "youdo": [
+        N("In this problem we compare 6-digit numbers. This is a test question.", "Thousands 6 &gt; 5.", ["Line up.", "Th: 6 and 5.", "Write &gt;."], "Frame: “726,189 is greater.”", "Chart.",
+          "Writing =. Response: “Check every column.”", tell="“Check each column from the left.”", tools=[PV(726189, COLS6)]),
+        N("In this problem we compare 5-digit numbers. This is a test question.", "Hundreds 1 &lt; 2.", ["TTh, Th same.", "H: 1 and 2.", "Write &lt;."], "Frame: “96,121 is less.”", "Chart.",
+          "Writing &gt;. Response: “Open side to the greater number.”", tell="“Move right while equal.”", tools=[PV(96121, COLS6)]),
+        N("In this problem the numbers are the same.", "Every column is equal: =.", ["Check every column.", "Write =."], "Frame: “The numbers are equal.”", "Chart.",
+          "Writing &gt;. Response: “Is any column different?”", tell="“Equal numbers get =.”", tools=[PV(4597093)]),
+        N("In this problem we order 4 numbers.", "★★ 6-digit first: 651,300, 690,210. Then 6,503,102, 6,550,021.", ["Count digits.", "Order the 6-digit numbers.", "Order the 7-digit numbers."],
+          "Frame: “___ is the smallest because ___.”", "Number cards in a chart.", "Ordering by first digit. Response: “Count the digits first.”",
+          tell="“Cross off each number as you use it.”", tools=[PV(6503102)]),
+        N("In this problem we circle all that apply.", "★★ 2,500,001 and 3,000,000 are greater. 2,050,000 is less (HTh 0 &lt; 5).", ["Compare each with 2,500,000.", "Circle 2 numbers."],
+          "Frame: “2,500,001 is greater by 1.”", "Number line 2,000,000 to 3,000,000.", "Circling 2,050,000. Response: “Compare the hundred thousands.”",
+          tell="“There may be more than 1.”", tools=[NL(2000000, 3000000, 100000)]),
+        N("In this problem we find the smallest.", "★★ M same; HTh: 0, 0, 1; TTh: 1 and 0: 1,001,110.", ["HTh: 0, 0, 1.", "TTh: 1 and 0.", "Circle b)."], "Frame: “b) is smallest because ___.”",
+          "Chart.", "Circling a). Response: “Which column is different next?”", tell="“Compare column by column.”", tools=[PV(1001110)]),
+        N("In this problem we check Eva.", "★★★ Eva's numbers go from smallest to greatest: ascending, not descending.", ["Check each pair.", "They get greater.", "Circle False."],
+          "Frame: “It is ascending because ___.”", "Staircase gesture.", "Circling True. Response: “Which comes first: the smallest or greatest?”", tell="“Ascending goes up.”",
+          reveals="Knows ascending and descending. Skip if overloaded.", tools=[PV(4500000)]),
+        N("In this problem we find all the digits.", "★★★ The hundred thousands decide: ? must be greater than 6: 7, 8, 9.", ["M same: 5.", "HTh: ? &gt; 6.", "Write 7, 8, 9."],
+          "Frame: “The digit must be greater than 6.”", "Try digits.", "Including 6. Response: “Equal is not greater.”", tell="“Find every digit that works.”",
+          reveals="Reasons with place value. Skip if overloaded.", tools=[PV(5748000)]),
+    ],
+    "exit": [
+        N("In this problem we compare 7-digit numbers.", "M, HTh same; TTh 1 &lt; 8.", ["Line up.", "Write &lt;."], "Read the question aloud.", "Read aloud; no prompting.", "Writing &gt;. Note it.",
+          reveals="Compares by the greatest different place."),
+        N("In this problem we order 4 numbers.", "342,110, 432,110, 3,402,110, 3,420,011.", ["Count digits.", "Compare."], "Read the question aloud.", "Read aloud.",
+          "Ordering by first digit. Note it.", reveals="Orders by highest place first."),
+    ],
+})
