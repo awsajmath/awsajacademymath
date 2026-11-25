@@ -69,10 +69,10 @@ L = dict(
         dict(stars=2, prompt="Measure the crayon to the nearest quarter inch.", svg=R(3.75, kind="bar", fill=C1), work=IN, a="3 3/4 inches"),
         dict(stars=2, wide=True, prompt="Measure the pencil to the nearest quarter inch.", svg=R(5.25), work=IN, a="5 1/4 inches"),
         dict(stars=2, prompt="Write the mark the arrow points to.", svg=ruler_in(4, arrow=3.25, u=110), work=IN, a="3 1/4 inches"),
-        dict(stars=3, wide=True, prompt="The crayon does not start at 0. Find its length.", svg=ruler_in(5, obj=2.5, start=1, u=100, kind="bar", fill=C3), work=IN,
+        dict(stars=3, wide=True, prompt="The crayon does not start at 0. Find its length.", svg=ruler_in(5, obj=2.5, start=1, u=100, kind="bar", fill=C3), work=IN, multistep=True,
              a="It starts at 1 and ends at 3 1/2. It is 2 1/2 inches long."),
         dict(stars=3, wide=True, prompt="Measure both. Find how much longer the pencil is.", svg=col(R(4.5, 5, u=90), R(2.5, 5, u=90, kind="bar", fill=C4), gap=6),
-             work=FR(f'pencil: {BOX} in&nbsp; crayon: {BOX} in') + FR(f'{BOX} inches longer'), a="4 1/2 in and 2 1/2 in. The pencil is 2 inches longer."),
+             work=FR(f'pencil: {BOX} in&nbsp; crayon: {BOX} in') + FR(f'{BOX} inches longer'), a="4 1/2 in and 2 1/2 in. The pencil is 2 inches longer.", multistep=True),
     ],
     exit=[
         dict(prompt="Measure the pencil to the nearest half inch.", svg=R(3.5, quarter=False, u=96), work="", a="3 1/2 inches"),

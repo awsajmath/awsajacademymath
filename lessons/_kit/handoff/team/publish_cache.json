@@ -1652,12 +1652,10 @@
   "checked": "2026-11-24 21:37"
  },
  "G1_Add_two_2digit_across_10": {
-  "hash": "2ab8211baab8aa7f35a9639892667891681714ea1d70eedde065fe0aa01af45c",
-  "pass": false,
-  "reasons": [
-   "layout: 1 FAIL (p5 You Do 7 center: answer line off center: 1.3 mm left, -46.3 mm right)"
-  ],
-  "checked": "2026-11-24 22:13"
+  "hash": "aedc25e7361e21ba68f4c0b276091eafb4c328485185803426ef99711657cadc",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-25 00:18"
  },
  "G1_Subtract_two_2digit_across_10": {
   "hash": "65c06be014f6cc24b975c3a817359354b61a145070cabe9c261bf1ec117f4d7b",

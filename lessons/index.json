@@ -883,7 +883,7 @@
    "path": "lessons/g2-compare-mass/",
    "sheet": "lessons/g2-compare-mass/sheet.pdf",
    "extra": "lessons/g2-compare-mass/extra.pdf",
-   "slides": 19,
+   "slides": 18,
    "wrm": "WRM Year 3 · Spring Block 4 · Step 5",
    "ccss": "K.MD.A.2, 2.NBT.A.4"
   },
@@ -1957,6 +1957,17 @@
    "slides": 22,
    "wrm": "WRM Year 4 · Spring Block 1 · Step 8",
    "ccss": "3.OA.B.5, 4.NBT.B.5"
+  },
+  {
+   "id": "G3_Interpret_charts",
+   "grade": "G3",
+   "title": "Interpret charts",
+   "path": "lessons/g3-interpret-charts/",
+   "sheet": "lessons/g3-interpret-charts/sheet.pdf",
+   "extra": "lessons/g3-interpret-charts/extra.pdf",
+   "slides": 17,
+   "wrm": "WRM Year 4 · Summer Block 5 · Step 1",
+   "ccss": "3.MD.B.3"
   },
   {
    "id": "G3_Measure_and_estimate_mass_and_liquid_volume",
