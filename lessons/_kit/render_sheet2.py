@@ -303,7 +303,8 @@ body.fillg .cell.hasgrid > p.ans, body.fillg .cell.hasgrid > .frame { margin-top
   background-size: var(--csq) var(--csq); background-position: -0.3mm -0.3mm; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
 .checkrow .cell.calcA { min-height: 0; }
 /* Q4: answer boxes are tall: at least the grade's box height (ANS_H), width fitted to the answer */
-.box, .box.sm { height: calc(var(--ah) * var(--k)); min-width: calc(1.5 * var(--ah) * var(--k)); }
+.box, .box.sm { height: calc(var(--ah) * var(--k)); min-width: calc(1.5 * var(--ah) * var(--k)); flex: none; }
+p.choices, .cell p:not(.ans) { flex-wrap: wrap; }
 .frame .box { min-width: calc(1.5 * var(--ah) * var(--k)); }
 body { --ah: 15mm; } body.g3 { --ah: 16mm; } body.g2 { --ah: 17mm; } body.g1 { --ah: 18mm; } body.gk { --ah: 20mm; } body.gpk { --ah: 22mm; }
 /* Q6: an exit ticket taller than half a page is made a little smaller first */
@@ -504,7 +505,7 @@ def calc_cell(text, q, num, tag='', cls='', avail=92.5, prompt=''):
                        for t in texts)
         body = f'<div class="cband chead">{head}</div><div class="cmulti">{cols}</div>'
         band += 4
-    return (f'<div data-q="{q}" class="cell calcA {cls}" style="--csq:{sq}mm;min-height:calc({band:.1f}mm + {rows} * {sq}mm * var(--k))">'
+    return (f'<div data-q="{q}" class="cell calcA {cls}" style="--csq:{sq}mm;min-height:calc({band:.1f}mm + {max(3, rows * .8):.1f} * {sq}mm)">'
             f'{body}</div>')
 
 
@@ -671,7 +672,10 @@ def with_workspace(cell, avail=66):
     filling the cell (the cell keeps its normal width)."""
     m = re.match(r'(<div\b[^>]*class=")([^"]*)("[^>]*>)(.*)</div>$', cell, re.S)
     if not m: return cell
-    side_ok = _answers(m.group(4), GRADE, avail)[1]           # the answer lines must fit the 40% side, else stack them
+    _side, side_ok = _answers(m.group(4), GRADE, avail)      # the answer lines must fit the 40% side at full size, else stack them
+    F0 = ANS_H.get(GRADE, 15) / 1.35
+    _fs = [float(x) for x in re.findall(r'class="ans[^"]*" style="font-size:(?:calc\()?([0-9.]+)mm', _side)]
+    if _fs and min(_fs) < .7 * F0: side_ok = False             # never shrink the problem's type to fit the side
     if MSTEP_COMPACT or not side_ok:
         sq = CALC_SQ.get(GRADE, 8)
         inner = re.sub(r'<div class="gridpad"[^>]*></div>', '', m.group(4)).replace('<div class="gapfill"></div>', '')

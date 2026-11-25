@@ -4,6 +4,7 @@
    Shape, space, pattern: patternblocks (pattern blocks and tangram), position, patternmaker.
    Measure: ruler, unitmeasure (non-standard units, compare length / height), scale (balance or dial), jug,
    angle and protractor, decimalgrid, lineplot, ruletable, convert.
+   Data and time: barchart (bar graph, double bars, picture graph), tally, calendar, datatable (tables, two-way tables).
    Position and direction: turns (quarter / half / three-quarter / full turns), gridmap (moves on a grid, coordinates).
    Every tool opens already set up from the problem's cfg (lessons/_kit/TOOLS_SPEC.md); with no cfg it opens with defaults.
    Big, clear SVG (900 wide, scales with the panel), touch and mouse (pointer events), "?" readouts tap to show. */
@@ -1550,6 +1551,327 @@
     if (noChar()) mb.style.display = hb.style.display = 'none';
   }
 
+  /* ================= 21. Bar graph maker (single or double bars) and picture graph ================= */
+  const listOf = v => Array.isArray(v) ? v : (v == null || v === '' ? [] : String(v).split(',').map(s => s.trim()).filter(Boolean));
+  const numOrQ = v => (typeof v === 'string' && v.trim() === '?') ? '?' : (fin(num(v)) ? num(v) : 0);
+  const niceStep = m => [1, 2, 5, 10, 20, 25, 50, 100, 200, 250, 500, 1000].find(s => m / s <= 10) || 1000;
+  function barchart(b, cfg, fresh) {
+    const f = frame(b);
+    const st = Object.assign({ cats: ['A', 'B', 'C', 'D'], mode: 'bar' }, cfg, { rev: {} });
+    if (st.categories) st.cats = st.categories; if (st.labels && !st.cats) st.cats = st.labels;
+    if (st.values) st.vals = st.values; if (st.values2) st.vals2 = st.values2;
+    let cats, A, B, ans, ans2, step, maxv, key, sel = [], showV = !!st.showValues, mode;
+    const dual = () => Array.isArray(B);
+    function setup() {
+      cats = listOf(st.cats).slice(0, 10); if (!cats.length) cats = ['A', 'B', 'C'];
+      const n = cats.length, arr = v => Array.from({ length: n }, (_, i) => numOrQ((v || [])[i]));
+      A = arr(st.vals); B = st.vals2 != null && listOf(st.vals2).length ? arr(st.vals2) : null;
+      const ansList = Array.isArray(st.answers) ? st.answers : [];
+      let k = 0; ans = A.map(v => v === '?' ? num(ansList[k++]) : v); ans2 = B ? B.map(v => v === '?' ? num(ansList[k++]) : v) : null;
+      const top = Math.max(1, ...ans.filter(fin), ...(ans2 || []).filter(fin));
+      step = fin(num(st.step)) && num(st.step) > 0 ? num(st.step) : niceStep(top);
+      maxv = fin(num(st.max)) ? num(st.max) : Math.max(step * 4, Math.ceil((top + (top % step === 0 ? 0 : 0)) / step) * step);
+      if (maxv / step > 20) step = niceStep(maxv);
+      key = fin(num(st.key)) && num(st.key) > 0 ? num(st.key) : 1;
+      mode = /pic/.test(String(st.mode)) ? 'pic' : 'bar';
+      sel = []; st.rev = {};
+      draw();
+    }
+    const val = (s, i) => { const v = (s ? B : A)[i]; return v === '?' ? (s ? ans2 : ans)[i] : v; };
+    const isQ = (s, i) => (s ? B : A)[i] === '?';
+    const hidden = (s, i) => isQ(s, i) && !shown(st, `v${s}_${i}`);
+    const X0 = 120, X1 = 870, Y0 = 50, Y1 = 430;
+    const yOf = v => Y1 - (v / maxv) * (Y1 - Y0);
+    const snapB = () => step >= 10 ? step / 2 : 1;
+    const COLS2 = ['#3b7dd8', '#f28c28'];
+    function bars() {
+      const n = cats.length, slot = (X1 - X0) / n;
+      let g = '';
+      // scale: a line at every step, numbered
+      for (let v = 0; v <= maxv + 1e-9; v += step) {
+        const y = yOf(v);
+        g += `<line x1="${X0}" y1="${y}" x2="${X1}" y2="${y}" stroke="${v ? '#d5dde6' : INK}" stroke-width="${v ? 2 : 4}"/>` + T(X0 - 14, y, String(+v.toFixed(2)), 22, INK, 'end');
+      }
+      // half-way marks when the scale goes up in 2s, 5s or 10s (read between the lines)
+      if (step > 1) for (let v = step / 2; v < maxv; v += step) g += `<line x1="${X0 - 6}" y1="${yOf(v)}" x2="${X0}" y2="${yOf(v)}" stroke="#888" stroke-width="2"/>`;
+      g += `<line x1="${X0}" y1="${Y0 - 10}" x2="${X0}" y2="${Y1}" stroke="${INK}" stroke-width="4"/>`;
+      if (st.axis) g += `<text x="34" y="${(Y0 + Y1) / 2}" font-size="22" font-weight="700" fill="${INK}" text-anchor="middle" transform="rotate(-90 34 ${(Y0 + Y1) / 2})" font-family="Andika, sans-serif">${esc(st.axis)}</text>`;
+      const series = dual() ? [0, 1] : [0], bw = dual() ? slot * 0.34 : slot * 0.56;
+      cats.forEach((c, i) => {
+        const cx = X0 + slot * (i + 0.5);
+        series.forEach(s => {
+          const v = val(s, i), x = dual() ? cx - bw + s * bw : cx - bw / 2, on = sel.some(q => q[0] === s && q[1] === i);
+          const h = hidden(s, i), y = yOf(fin(v) ? v : 0);
+          g += `<g class="tk-bar" data-b="${s}_${i}">` +
+            `<rect x="${x - 4}" y="${Y0 - 10}" width="${bw + 8}" height="${Y1 - Y0 + 10}" fill="transparent"/>` +
+            (h ? `<rect x="${x}" y="${Y0 + 10}" width="${bw}" height="${Y1 - Y0 - 10}" fill="none" stroke="${ORANGE}" stroke-width="3" stroke-dasharray="9 6"/>` + T(x + bw / 2, Y1 - 30, '?', 34, ORANGE)
+              : `<rect x="${x}" y="${y}" width="${bw}" height="${Y1 - y}" fill="${COLS2[s]}" stroke="${on ? '#c0392b' : INK}" stroke-width="${on ? 6 : 3}"/>` +
+              `<rect x="${x + 4}" y="${y - 7}" width="${bw - 8}" height="12" rx="6" fill="#fff" stroke="${INK}" stroke-width="2" class="tk-bartop"/>`) +
+            ((showV || on || (isQ(s, i) && !h)) && !h && fin(v) ? T(x + bw / 2, y - 26, String(v), 26, isQ(s, i) ? GREEN : INK) : '') + '</g>';
+        });
+        g += T(cx, Y1 + 30, String(c), fitSize(String(c), slot, 24));
+      });
+      if (st.xlabel) g += T((X0 + X1) / 2, Y1 + 68, String(st.xlabel), 22);
+      if (dual()) { const sr = listOf(st.series).length ? listOf(st.series) : ['A', 'B']; sr.slice(0, 2).forEach((s, k) => { const lx = X1 - 300 + k * 160; g += `<rect x="${lx}" y="6" width="26" height="22" fill="${COLS2[k]}" stroke="${INK}" stroke-width="2"/>` + T(lx + 34, 17, s, 20, INK, 'start'); }); }
+      return svgOpen(900, Y1 + (st.xlabel ? 90 : 56)) + (st.title ? T(X0 + 10, 18, String(st.title), 24, INK, 'start') : '') + g + '</svg>';
+    }
+    // picture graph: one row a category, pictures from the left, the key under it
+    const PS = 54, PX0 = 230;
+    function picUnit() { return key % 4 === 0 && key >= 4 ? key / 4 : key % 2 === 0 ? key / 2 : key; }
+    function pics() {
+      const icon = PIC(st.icon || 'circle') || PIC('circle'), n = cats.length;
+      let g = '';
+      cats.forEach((c, i) => {
+        const y = 20 + i * (PS + 18), v = val(0, i), h = hidden(0, i), on = sel.some(q => q[1] === i);
+        g += `<g class="tk-bar" data-b="0_${i}"><rect x="0" y="${y - 6}" width="900" height="${PS + 12}" fill="${on ? '#fff3c4' : i % 2 ? '#f7f9fc' : '#fff'}"/>`;
+        g += T(PX0 - 16, y + PS / 2, String(c), fitSize(String(c), 200, 26), INK, 'end');
+        g += `<line x1="${PX0 - 4}" y1="${y - 6}" x2="${PX0 - 4}" y2="${y + PS + 6}" stroke="${INK}" stroke-width="3"/>`;
+        if (h) g += T(PX0 + 40, y + PS / 2, '?', 34, ORANGE);
+        else if (fin(v)) {
+          const k = v / key, whole = Math.floor(k + 1e-9), part = k - whole;
+          for (let j = 0; j < whole + (part > 1e-6 ? 1 : 0); j++) {
+            const fr = j < whole ? 1 : part, x = PX0 + 8 + j * (PS + 6), id = `cp${i}_${j}_${Math.random().toString(36).slice(2, 7)}`;
+            const pic = `<g transform="translate(${x} ${y}) scale(${PS / 100})">${icon()}</g>`;
+            g += fr < 1 ? `<clipPath id="${id}"><rect x="${x}" y="${y - 2}" width="${PS * fr}" height="${PS + 4}"/></clipPath><g clip-path="url(#${id})">${pic}</g>` : pic;
+          }
+          if (showV || on || isQ(0, i)) g += T(890, y + PS / 2, String(v), 26, isQ(0, i) ? GREEN : INK, 'end');
+        }
+        g += '</g>';
+      });
+      const ky = 20 + n * (PS + 18) + 10;
+      g += `<rect x="${PX0 - 4}" y="${ky}" width="420" height="${PS + 16}" rx="10" fill="#fff8dc" stroke="#b8900a" stroke-width="3"/>` +
+        `<g transform="translate(${PX0 + 12} ${ky + 8}) scale(${PS / 100})">${icon()}</g>` + T(PX0 + 22 + PS, ky + PS / 2 + 8, `= ${st.hideKey ? '?' : key} ${st.unit || ''}`.trim(), 28, INK, 'start');
+      return svgOpen(900, ky + PS + 30) + g + '</svg>';
+    }
+    function readout() {
+      const tot = cats.reduce((s, _, i) => s + (fin(val(0, i)) ? val(0, i) : 0) + (dual() && fin(val(1, i)) ? val(1, i) : 0), 0);
+      let o = '';
+      if (sel.length === 2) {
+        const [p, q] = sel, a = val(p[0], p[1]), c = val(q[0], q[1]), nm = s => cats[s[1]] + (dual() ? ' (' + ((listOf(st.series)[s[0]]) || (s[0] ? 'B' : 'A')) + ')' : '');
+        const big = a >= c ? [nm(p), a, nm(q), c] : [nm(q), c, nm(p), a];
+        o += `<span>${esc(big[0])} ${big[1]}, ${esc(big[2])} ${big[3]}: ${hq(st, 'diff', big[1] - big[3] + ' more')}</span>`;
+      } else if (sel.length === 1) { const s = sel[0]; o += `<span>${esc(cats[s[1]])}: <b>${hidden(s[0], s[1]) ? '?' : val(s[0], s[1])}</b></span><span class="tk-small">Tap another ${mode === 'pic' ? 'row' : 'bar'} to compare.</span>`; }
+      o += `<span class="tk-small">Total: ${hq(st, 'tot', String(tot))}</span>`;
+      if (mode === 'pic') o += `<span class="tk-small">Each picture = ${st.hideKey ? hq(st, 'key', String(key)) : key}</span>`;
+      f.out.innerHTML = o;
+    }
+    function draw() { f.view.innerHTML = mode === 'pic' ? pics() : bars(); readout(); }
+    pointer(f.view, {
+      start: (p, e) => {
+        const g = e.target.closest && e.target.closest('[data-b]'); if (!g) return null;
+        const [s, i] = g.getAttribute('data-b').split('_').map(Number);
+        return { s, i };
+      },
+      move: (d, p) => {
+        if (hidden(d.s, d.i)) return;
+        let v;
+        if (mode === 'pic') { const u = picUnit(); v = clamp(Math.round(((p[0] - PX0 - 8) / (PS + 6)) * key / u) * u, 0, key * 12); }
+        else { const u = snapB(); v = clamp(Math.round(((Y1 - p[1]) / (Y1 - Y0)) * maxv / u) * u, 0, maxv); }
+        const arr = d.s ? B : A; if (arr[d.i] === '?') return; arr[d.i] = +v.toFixed(3); st.rev.tot = false; st.rev.diff = false; draw();
+      },
+      end: (d, moved) => {
+        if (moved) return;
+        if (isQ(d.s, d.i) && !shown(st, `v${d.s}_${d.i}`)) { st.rev[`v${d.s}_${d.i}`] = true; draw(); return; }
+        const k = sel.findIndex(q => q[0] === d.s && q[1] === d.i);
+        if (k >= 0) sel.splice(k, 1); else { sel.push([d.s, d.i]); if (sel.length > 2) sel.shift(); }
+        st.rev.diff = false; draw();
+      },
+    });
+    tapOut(f.out, st, readout);
+    const vb = btn(f.btns, showV ? 'Hide numbers' : 'Show numbers', () => { showV = !showV; vb.textContent = showV ? 'Hide numbers' : 'Show numbers'; draw(); });
+    const mb = btn(f.btns, '', () => { mode = mode === 'pic' ? 'bar' : 'pic'; mbt(); sel = []; draw(); }, 'tk-main');
+    const mbt = () => { mb.textContent = mode === 'pic' ? 'Show as a bar graph' : 'Show as a picture graph'; };
+    btn(f.btns, 'Show all', () => { st.all = !st.all; if (!st.all) st.rev = {}; draw(); });
+    btn(f.btns, 'All to 0', () => { A = A.map(v => v === '?' ? v : 0); if (B) B = B.map(v => v === '?' ? v : 0); sel = []; draw(); });
+    fields(f.row, [fld(st, 'cats', 'Categories', 'list'), fld(st, 'vals', 'Numbers', 'list'), fld(st, 'vals2', 'Second bars', 'list'), fld(st, 'step', 'Scale step'),
+      fld(st, 'key', 'Each picture ='), fld(st, 'icon', 'Picture', 'sel', [['circle', 'circle'], ['star', 'star'], ['square', 'square'], ['heart', 'heart'], ['apple', 'apple'], ['ball', 'ball'], ['car', 'car'], ['fish', 'fish'], ['flower', 'flower'], ['teddy', 'teddy']])],
+      () => { setup(); mbt(); });
+    setup(); mbt();
+  }
+
+  /* ================= 22. Tally chart: tap to add a mark, gates of 5, count in 5s, table view ================= */
+  function tallySVG(n, h = 56) {
+    let g = '', x = 6;
+    const groups = Math.floor(n / 5), rest = n % 5, gw = 4 * 15 + 22;
+    for (let k = 0; k < groups; k++) {
+      for (let j = 0; j < 4; j++) g += `<line x1="${x + j * 15}" y1="6" x2="${x + j * 15}" y2="${h - 6}" stroke="${INK}" stroke-width="5" stroke-linecap="round"/>`;
+      g += `<line x1="${x - 8}" y1="${h - 12}" x2="${x + 3 * 15 + 8}" y2="12" stroke="#c0392b" stroke-width="5" stroke-linecap="round"/>`;
+      x += gw;
+    }
+    for (let j = 0; j < rest; j++) g += `<line x1="${x + j * 15}" y1="6" x2="${x + j * 15}" y2="${h - 6}" stroke="${INK}" stroke-width="5" stroke-linecap="round"/>`;
+    const w = Math.max(40, x + rest * 15 + 6);
+    return `<svg viewBox="0 0 ${w} ${h}" width="${w}" height="${h}" class="tk-tsvg">${g}</svg>`;
+  }
+  function tally(b, cfg, fresh) {
+    const f = frame(b);
+    const st = Object.assign({}, cfg, { rev: {} });
+    let cats, cnt, table = !!st.table, hideN = !!st.hide, last = null;
+    function setup() {
+      if (st.n != null && st.cats == null) { cats = [st.label || 'Tally']; cnt = [clamp(int(st.n, 0), 0, 60)]; }
+      else {
+        cats = listOf(st.cats || ['Red', 'Blue', 'Green']).slice(0, 8);
+        const c = listOf(st.counts || st.vals); cnt = cats.map((_, i) => clamp(int(c[i], 0), 0, 60));
+      }
+      st.rev = {}; last = null; draw();
+    }
+    const fives = n => { const a = []; for (let k = 5; k <= n; k += 5) a.push(k); if (n % 5 || !n) a.push(n); return a.join(', '); };
+    function draw() {
+      let h = `<table class="tk-dt tk-tally"><tr><th>${esc(st.head || (cats.length > 1 ? 'Kind' : ''))}</th><th>${table ? 'Number' : 'Tally'}</th>${table ? '' : '<th>Total</th>'}<th></th></tr>`;
+      cats.forEach((c, i) => {
+        const tot = hideN ? hq(st, 'n' + i, String(cnt[i])) : `<b>${cnt[i]}</b>`;
+        h += `<tr class="${last === i ? 'on' : ''}"><td>${esc(c)}</td>` + (table ? `<td class="num">${tot}</td>` : `<td class="tk-tcell" data-add="${i}">${tallySVG(cnt[i])}</td><td class="num">${tot}</td>`) +
+          `<td class="tk-pm2"><button type="button" data-sub="${i}">−</button><button type="button" data-add="${i}">+</button></td></tr>`;
+      });
+      h += '</table>';
+      f.view.innerHTML = h;
+      const all = cnt.reduce((s, x) => s + x, 0), i = last == null ? (cats.length === 1 ? 0 : null) : last;
+      f.out.innerHTML = (i != null ? `<span class="tk-small">Count in 5s: ${hideN ? hq(st, 'f' + i, fives(cnt[i])) : '<b>' + esc(fives(cnt[i])) + '</b>'}</span>` : '') + (cats.length > 1 ? `<span class="tk-small">Total: ${hq(st, 'tot', String(all))}</span>` : '');
+    }
+    f.view.addEventListener('click', e => {
+      const a = e.target.closest && e.target.closest('[data-add],[data-sub]'); if (!a) return;
+      const add = a.hasAttribute('data-add'), i = +(add ? a.getAttribute('data-add') : a.getAttribute('data-sub'));
+      cnt[i] = clamp(cnt[i] + (add ? 1 : -1), 0, 60); last = i; st.rev.tot = false; draw();
+    });
+    tapOut(f.view, st, draw); tapOut(f.out, st, draw);
+    const tb = btn(f.btns, table ? 'Show tally marks' : 'Show as a table', () => { table = !table; tb.textContent = table ? 'Show tally marks' : 'Show as a table'; draw(); }, 'tk-main');
+    const hb = btn(f.btns, hideN ? 'Show totals' : 'Hide totals', () => { hideN = !hideN; st.rev = {}; hb.textContent = hideN ? 'Show totals' : 'Hide totals'; draw(); });
+    btn(f.btns, 'Clear', () => { cnt = cnt.map(() => 0); last = null; draw(); });
+    fields(f.row, [fld(st, 'cats', 'Kinds', 'list'), fld(st, 'counts', 'Numbers', 'list')], () => { st.n = null; setup(); });
+    setup();
+  }
+
+  /* ================= 23. Calendar: a month, highlight dates, count days and weeks; months of the year ================= */
+  const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
+  const WDAYS = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
+  const dayIdx = v => { if (fin(num(v))) return ((Math.round(num(v)) % 7) + 7) % 7; const s = String(v || '').slice(0, 3).toLowerCase(); const k = WDAYS.findIndex(d => d.slice(0, 3).toLowerCase() === s); return k; };
+  const monthIdx = v => { if (fin(num(v))) return clamp(Math.round(num(v)) - 1, 0, 11); const s = String(v || '').slice(0, 3).toLowerCase(); const k = MONTHS.findIndex(m => m.slice(0, 3).toLowerCase() === s); return k; };
+  const mLen = (m, y) => [31, (y % 4 === 0 && y % 100 !== 0) || y % 400 === 0 ? 29 : 28, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31][m];
+  function calendar(b, cfg, fresh) {
+    const f = frame(b), now = new Date();
+    const st = Object.assign({}, cfg, { rev: {} });
+    let m, y, first, len, ws, hl, pick, view, hideCount = !!st.hide;
+    function setup() {
+      m = monthIdx(st.month); if (m < 0) m = now.getMonth();
+      y = fin(num(st.year)) ? num(st.year) : now.getFullYear();
+      const s0 = dayIdx(st.start); first = s0 >= 0 ? s0 : new Date(y, m, 1).getDay();
+      len = fin(num(st.days)) ? clamp(num(st.days), 28, 31) : mLen(m, y);
+      ws = /mon/i.test(String(st.weekStart || '')) ? 1 : 0;
+      hl = listOf(st.highlight).map(Number).filter(fin);
+      pick = [num(st.from), num(st.to)].filter(fin);
+      view = st.mode === 'year' ? 'year' : 'month'; st.rev = {};
+      draw();
+    }
+    function draw() {
+      if (view === 'year') {
+        let h = '<div class="tk-cal-year">';
+        MONTHS.forEach((mm, i) => { h += `<button type="button" class="tk-cmonth${i === m ? ' on' : ''}" data-m="${i}"><b>${i + 1}</b> ${mm}<small>${mLen(i, y)} days</small></button>`; });
+        f.view.innerHTML = h + '</div>';
+        f.out.innerHTML = `<span class="tk-small">12 months in a year · ${(mLen(1, y) === 29 ? 366 : 365)} days</span>`;
+        return;
+      }
+      const order = Array.from({ length: 7 }, (_, k) => (k + ws) % 7);
+      let h = `<div class="tk-cal"><div class="tk-chead">${esc(st.title || MONTHS[m] + (st.year ? ' ' + y : ''))}</div><div class="tk-cgrid">` + order.map(d => `<div class="tk-cdn${d === 0 || d === 6 ? ' we' : ''}">${WDAYS[d].slice(0, 3)}</div>`).join('');
+      const lead = (first - ws + 7) % 7;
+      for (let k = 0; k < lead; k++) h += '<div class="tk-cd empty"></div>';
+      const [a, z] = pick.length === 2 ? [Math.min(...pick), Math.max(...pick)] : [pick[0], pick[0]];
+      for (let d = 1; d <= len; d++) {
+        const wd = (first + d - 1) % 7, inR = pick.length === 2 && d > a && d < z;
+        h += `<div class="tk-cd${hl.includes(d) ? ' hl' : ''}${pick.includes(d) ? ' pk' : ''}${inR ? ' rg' : ''}${wd === 0 || wd === 6 ? ' we' : ''}" data-d="${d}">${d}</div>`;
+      }
+      f.view.innerHTML = h + '</div></div>';
+      let o = '';
+      if (pick.length) { const d = pick[0], wd = (first + d - 1) % 7; o += `<span>${WDAYS[wd]} ${d} ${MONTHS[m]}</span>`; }
+      if (pick.length === 2) {
+        const n = z - a, w = Math.floor(n / 7), r = n % 7;
+        const txt = `${n} ${n === 1 ? 'day' : 'days'}` + (w ? ` = ${w} ${w === 1 ? 'week' : 'weeks'}${r ? ` and ${r} ${r === 1 ? 'day' : 'days'}` : ''}` : '');
+        o = `<span>From ${a} to ${z}: ${hideCount ? hq(st, 'n', txt) : '<b class="tk-word">' + txt + '</b>'}</span>`;
+      }
+      if (!o) o = `<span class="tk-small">${len} days · starts on a ${WDAYS[first]}. Tap a date, then another date to count the days.</span>`;
+      f.out.innerHTML = o;
+    }
+    f.view.addEventListener('click', e => {
+      const mb = e.target.closest && e.target.closest('[data-m]');
+      if (mb) { m = +mb.getAttribute('data-m'); len = mLen(m, y); first = new Date(y, m, 1).getDay(); pick = []; hl = []; view = 'month'; yb.textContent = 'Months of the year'; draw(); return; }
+      const c = e.target.closest && e.target.closest('[data-d]'); if (!c) return;
+      const d = +c.getAttribute('data-d');
+      if (pick.length >= 2) pick = [d]; else if (pick[0] === d) pick = []; else pick.push(d);
+      st.rev = {}; draw();
+    });
+    tapOut(f.out, st, draw);
+    const go = k => { const t = new Date(y, m + k, 1); m = t.getMonth(); y = t.getFullYear(); first = t.getDay(); len = mLen(m, y); pick = []; hl = []; view = 'month'; draw(); };
+    btn(f.btns, '◀ Month', () => go(-1)); btn(f.btns, 'Month ▶', () => go(1));
+    const yb = btn(f.btns, 'Months of the year', () => { view = view === 'year' ? 'month' : 'year'; yb.textContent = view === 'year' ? 'Back to the month' : 'Months of the year'; draw(); }, 'tk-main');
+    btn(f.btns, 'Clear', () => { pick = []; hl = []; draw(); });
+    const wb = btn(f.btns, 'Week starts Monday', () => { ws = 1 - ws; wb.textContent = ws ? 'Week starts Sunday' : 'Week starts Monday'; draw(); });
+    fields(f.row, [fld(st, 'month', 'Month', 'sel', MONTHS.map((x, i) => [String(i + 1), x])), fld(st, 'start', '1st is a', 'sel', [['', '(this year)']].concat(WDAYS.map(d => [d, d]))),
+      fld(st, 'days', 'Days'), fld(st, 'highlight', 'Highlight dates', 'list')], () => setup());
+    setup(); if (ws) wb.textContent = 'Week starts Sunday'; if (view === 'year') yb.textContent = 'Back to the month';
+  }
+
+  /* ================= 24. Data table and two-way table: totals, highlight a cell, "how many more" ================= */
+  function datatable(b, cfg, fresh) {
+    const f = frame(b);
+    const st = Object.assign({}, cfg, { rev: {} });
+    let rows, cols, data, tot, sel = [], edit = false;
+    function setup() {
+      cols = listOf(st.cols || ['A', 'B']); rows = listOf(st.rows || ['1', '2']);
+      const d = Array.isArray(st.data) ? st.data : [];
+      // one list of numbers with one column: a simple table
+      data = rows.map((_, r) => cols.map((_, c) => { const v = Array.isArray(d[r]) ? d[r][c] : (cols.length === 1 ? d[r] : null); return v == null ? '' : (typeof v === 'string' && v.trim() === '?') ? '?' : (fin(num(v)) ? num(v) : String(v)); }));
+      tot = st.totals === true || st.totals === 'both' ? 'both' : st.totals === 'rows' || st.totals === 'cols' ? st.totals : (st.twoWay ? 'both' : 'none');
+      sel = pairs(st.highlight).map(p => [p[0], p[1]]); st.rev = {}; draw();
+    }
+    const ansAt = (r, c) => { const a = st.answers; if (!a) return null; let k = 0; for (let i = 0; i < rows.length; i++) for (let j = 0; j < cols.length; j++) if (data[i][j] === '?') { if (i === r && j === c) return Array.isArray(a) ? a[k] : a; k++; } return null; };
+    const valAt = (r, c) => { const v = data[r][c]; if (v === '?') { const a = ansAt(r, c); return fin(num(a)) ? num(a) : NaN; } return typeof v === 'number' ? v : NaN; };
+    const sumR = r => cols.reduce((s, _, c) => s + (fin(valAt(r, c)) ? valAt(r, c) : 0), 0);
+    const sumC = c => rows.reduce((s, _, r) => s + (fin(valAt(r, c)) ? valAt(r, c) : 0), 0);
+    function cellHTML(r, c) {
+      const v = data[r][c], on = sel.some(p => p[0] === r && p[1] === c);
+      const inner = v === '?' ? hq(st, `c${r}_${c}`, String(fin(valAt(r, c)) ? valAt(r, c) : '?')) : esc(String(v));
+      return `<td class="num${on ? ' on' : ''}" data-c="${r}_${c}"${edit && v !== '?' ? ' contenteditable="true"' : ''}>${inner}</td>`;
+    }
+    function draw() {
+      const tr = tot === 'both' || tot === 'rows', tc = tot === 'both' || tot === 'cols';
+      let h = `<table class="tk-dt">${st.title ? `<caption>${esc(st.title)}</caption>` : ''}<tr><th>${esc(st.corner || '')}</th>${cols.map(c => `<th>${esc(c)}</th>`).join('')}${tr ? '<th class="tot">Total</th>' : ''}</tr>`;
+      rows.forEach((rw, r) => { h += `<tr><th>${esc(rw)}</th>${cols.map((_, c) => cellHTML(r, c)).join('')}${tr ? `<td class="num tot">${st.hideTotals ? hq(st, 'r' + r, String(sumR(r))) : sumR(r)}</td>` : ''}</tr>`; });
+      if (tc) {
+        const all = rows.reduce((s, _, r) => s + sumR(r), 0);
+        h += `<tr class="tot"><th>Total</th>${cols.map((_, c) => `<td class="num tot">${st.hideTotals ? hq(st, 'k' + c, String(sumC(c))) : sumC(c)}</td>`).join('')}${tr ? `<td class="num tot">${st.hideTotals ? hq(st, 'all', String(all)) : all}</td>` : ''}</tr>`;
+      }
+      f.view.innerHTML = h + '</table>';
+      readout();
+    }
+    function readout() {
+      const nm = p => (cols.length > 1 ? cols[p[1]] + ', ' : '') + rows[p[0]];
+      let o = '';
+      if (sel.length === 2) {
+        const a = valAt(...sel[0]), c = valAt(...sel[1]);
+        if (fin(a) && fin(c)) { const [p, q] = a >= c ? [sel[0], sel[1]] : [sel[1], sel[0]], hi = Math.max(a, c), lo = Math.min(a, c); o = `<span>${esc(nm(p))}: ${hi} · ${esc(nm(q))}: ${lo}</span><span>How many more? ${hq(st, 'diff', `${hi} − ${lo} = ${hi - lo}`)}</span>`; }
+      } else if (sel.length === 1) o = `<span class="tk-small">${esc(nm(sel[0]))}. Tap another cell: how many more?</span>`;
+      else o = '<span class="tk-small">Tap 2 cells to compare them.</span>';
+      f.out.innerHTML = o;
+    }
+    f.view.addEventListener('click', e => {
+      if (e.target.closest && e.target.closest('[data-q]')) return;
+      const c = e.target.closest && e.target.closest('[data-c]'); if (!c || edit) return;
+      const [r, k] = c.getAttribute('data-c').split('_').map(Number), i = sel.findIndex(p => p[0] === r && p[1] === k);
+      if (i >= 0) sel.splice(i, 1); else { sel.push([r, k]); if (sel.length > 2) sel.shift(); }
+      st.rev.diff = false; draw();
+    });
+    f.view.addEventListener('focusout', e => {
+      const c = e.target.closest && e.target.closest('[data-c]'); if (!c || !edit) return;
+      const [r, k] = c.getAttribute('data-c').split('_').map(Number), t = c.textContent.trim(), n = num(t);
+      data[r][k] = fin(n) ? n : t; draw();
+    });
+    tapOut(f.view, st, draw); tapOut(f.out, st, readout);
+    const eb = btn(f.btns, 'Edit numbers', () => { edit = !edit; eb.textContent = edit ? 'Done' : 'Edit numbers'; sel = []; draw(); });
+    const tb = btn(f.btns, '', () => { tot = tot === 'none' ? 'both' : 'none'; tbt(); draw(); }, 'tk-main');
+    const tbt = () => { tb.textContent = tot === 'none' ? 'Show totals' : 'Hide totals'; };
+    btn(f.btns, 'Show all', () => { st.all = !st.all; if (!st.all) st.rev = {}; draw(); });
+    fields(f.row, [fld(st, 'cols', 'Columns', 'list'), fld(st, 'rows', 'Rows', 'list')], () => setup());
+    setup(); tbt();
+  }
+
   const X = window.LESSON_TOOLS_EXTRA = Object.assign(window.LESSON_TOOLS_EXTRA || {}, {
     fingers: ['✋ Fingers', c => open('p-fingers', 'Fingers: tap a finger to show that many', c, fingers, 120, 70)],
     dice: ['🎲 Dice', c => open('p-dice', 'Dice: roll, or tap a dice to change it', c, dice, 140, 80)],
@@ -1574,6 +1896,13 @@
     convert: ['⇄ Convert units', c => open('p-convert', 'Convert units: tap ? to show', c, convert, 120, 70)],
     turns: ['↻ Turns and directions', c => open('p-turns', 'Turns: tap a turn, or drag the arrow round', c, turns, 110, 60)],
     gridmap: ['🗺 Grid map moves', c => open('p-gridmap', 'Grid map: move with the buttons, or drag', c, gridmap, 90, 50)],
+    barchart: ['📊 Bar graph', c => open('p-barchart', 'Bar graph: drag a bar to its number, tap 2 bars to compare', c, barchart, 90, 50)],
+    bargraph: ['📊 Bar graph', c => open('p-barchart', 'Bar graph: drag a bar to its number, tap 2 bars to compare', c, barchart, 90, 50)],
+    pictogram: ['🔵 Picture graph', c => open('p-barchart', 'Picture graph: drag along a row, tap 2 rows to compare', Object.assign({ mode: 'picture' }, c && c.k ? c : { k: 'pictogram' }), barchart, 90, 50)],
+    picturegraph: ['🔵 Picture graph', c => open('p-barchart', 'Picture graph: drag along a row, tap 2 rows to compare', Object.assign({ mode: 'picture' }, c && c.k ? c : { k: 'picturegraph' }), barchart, 90, 50)],
+    tally: ['𝍸 Tally chart', c => open('p-tally', 'Tally chart: tap + to add a mark', c, tally, 110, 60)],
+    calendar: ['📅 Calendar', c => open('p-calendar', 'Calendar: tap 2 dates to count the days', c, calendar, 110, 60)],
+    datatable: ['▦ Table', c => open('p-datatable', 'Table: tap 2 cells to compare', c, datatable, 110, 60)],
     // the coordinate grid is the grid map with axes and no character: xmax / ymax, points [[x, y, "A"]], plot: true (points hidden; tap to plot)
     coordgrid: ['⌗ Coordinate grid', c => { const g = c && c.k ? c : { k: 'coordgrid' }; open('p-gridmap', 'Coordinate grid: tap a point to plot it', Object.assign({ coords: true, char: 'none', cols: g.xmax != null ? g.xmax : (g.size || 10), rows: g.ymax != null ? g.ymax : (g.size || 10), items: g.points }, g), gridmap, 90, 50); }],
   });
