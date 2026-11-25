@@ -438,7 +438,8 @@ def _row(pics, gap=30, letters=None, fs=34):
         for (w, h), t in zip(ws, letters):
             b += T(x + w / 2, H + fs + 6, t, fs)
             x += w + gap
-    return nc(svg._svg(round(x - gap), round(H + (fs + 14 if letters else 0)), b))
+    out = svg._svg(round(x - gap), round(H + (fs + 14 if letters else 0)), b)
+    return W(out) if any('data-write' in p[:200] for p in pics) else nc(out)
 
 
 def row(pics, gap=30, letters=None, fs=34):
