@@ -204,7 +204,7 @@ def ring_groups(groups, per, r=12, cols=None, ringed=True, gap=16, per_row=None,
     rows = (per + cpr - 1) // cpr
     d = 2 * r + 6
     gw, gh = cpr * d + 16, rows * d + 16
-    per_row = per_row or groups
+    per_row = per_row or (groups if groups <= 3 else (groups + 1) // 2)
     b = ""
     for g in range(groups):
         gx, gy = 4 + (g % per_row) * (gw + gap), 4 + (g // per_row) * (gh + gap)
