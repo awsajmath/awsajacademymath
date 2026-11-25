@@ -210,3 +210,41 @@ def ejumps(start, jumps, ask=(), ask_jump=(), w=640, fs=32, back=False, size=4.5
             b += _t((xa + xc) / 2, y - hgt - 18, lab, fs, BLU)
     s = svg._svg(w, y + 40 + fs * 1.6, b)
     return sized(s, size) if write else nc(s)
+
+
+def kgroups(specs, s=50, per=3, fs=36, gap=36):
+    """K: groups of pictures side by side, each in a light box with its letter under it. specs = [(kind, n, letter)]."""
+    from defs._yb01 import group
+    from defs._yb54 import lettered
+    pics = []
+    rows = max((n + per - 1) // per for _, n, _ in specs)
+    for kind, n, _ in specs:
+        g = group(kind, n, s=s, per=per)
+        m = __import__("re").search(r'width="([\d.]+)" height="([\d.]+)"', g)
+        w_, h_ = float(m.group(1)), float(m.group(2))
+        inner = __import__("re").sub(r'^<svg[^>]*>|</svg>$', '', g.strip())
+        W_, H_ = per * (s + 10) + 22, rows * (s + 10) + 22
+        box = (f'<rect data-cell="0" x="2" y="2" width="{W_ - 4}" height="{H_ - 4}" rx="14" fill="#f4f8fc" stroke="#9fb3c8" stroke-width="2.4"/>'
+               f'<g transform="translate({(W_ - w_) / 2:.1f},{(H_ - h_) / 2:.1f})">{inner}</g>')
+        pics.append(svg._svg(W_, H_, box))
+    return nc(lettered(pics, letters=[l for _, _, l in specs], gap=gap, fs=fs))
+
+
+def trains(ns, s=40, gap=22, fs=40, cols=(GRN, YEL, BLU), nums=True, blank_row=None):
+    """K: cube trains, one row per number, lined up on the left (to compare lengths); the number at the right end.
+    blank_row: a row index drawn as an empty dashed outline of 10 cubes (students draw their own train)."""
+    n = len(ns)
+    mx = max(max(ns), 1)
+    lw = 0
+    b = ""
+    for i, k in enumerate(ns):
+        y = 6 + i * (s + gap)
+        if i == blank_row:
+            b += f'<rect data-cell="0" x="8" y="{y}" width="{10 * s}" height="{s}" rx="6" fill="white" stroke="#9fb3c8" stroke-width="2.4" stroke-dasharray="8 6"/>'
+            continue
+        for j in range(k):
+            b += f'<rect data-cell="0" x="{8 + j * s}" y="{y}" width="{s}" height="{s}" fill="{cols[i % len(cols)]}" stroke="{INK}" stroke-width="2"/>'
+        if nums:
+            b += _t(8 + k * s + 30, y + s / 2 + fs * 0.36, k, fs)
+    W_ = 8 + (10 if blank_row is not None else mx) * s + (70 if nums else 10)
+    return nc(svg._svg(W_, 12 + n * (s + gap) - gap, b))
