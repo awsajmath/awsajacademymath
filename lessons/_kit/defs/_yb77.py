@@ -296,3 +296,13 @@ def pw(whole, parts, bw=150, bh=64, gap=18, fs=30):
         b += box(4 + i * (bw + gap) + bw / 2, py, bw, p, "white")
     out = svg._svg(Wd, py + bh + 6, b)
     return W(out) if whole is None or None in parts else nc(out)
+
+
+def colcalc(a, b, op="+", cols=COLS6, ans=None, cw=80, rh=64, fs=40):
+    """a column calculation set out in a place value chart: a over b with the sign at the left, then an answer row
+    (empty boxes to write in, or the answer). The ones line up under the ones."""
+    last = digits_for(ans, cols) if ans is not None else [None] * len(cols)
+    if ans is None:
+        n = len(str(max(a, b) if op != "+" else a + b))
+        last = [""] * (len(cols) - n) + [None] * n
+    return pvchart([a, b, last], cols=cols, labels=["", op, "="], cw=cw, rh=rh, fs=fs)
