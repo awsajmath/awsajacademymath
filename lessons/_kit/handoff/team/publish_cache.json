@@ -1722,10 +1722,10 @@
   "checked": "2026-11-25 03:20"
  },
  "G2_Apply_number_bonds_within_10": {
-  "hash": "c070a5bddcb346f428d7bdd62ceb69cc52b89331e93c5c8d18fdf40fd028abd2",
+  "hash": "b7d460b2c4fbcf2b16a5e2a62a32b6db0a968c5965674433a08c7c7c71e088ed",
   "pass": true,
   "reasons": [],
-  "checked": "2026-11-25 02:46"
+  "checked": "2026-11-25 03:46"
  },
  "G1_Mixed_addition_and_subtraction": {
   "hash": "63e474b5ab7666c30769cb90c07fed9eb5d4209979dd694a72d18d296924191a",
@@ -1736,12 +1736,12 @@
   "checked": "2026-11-25 03:20"
  },
  "G2_Estimate_on_a_number_line_to_1000": {
-  "hash": "6248e53986372fabc5854fc1123a01aeafff0d6d9d1f7aef664449a67eca422f",
+  "hash": "f6c1f433577d0685c601766453f1c198128ea0aaa98b0fea0eadfa35b6052483",
   "pass": false,
   "reasons": [
-   "layout: 3 FAIL (p1 Check B calc: option A cell: 42% of the cell is not grid paper (over 35%); p1 Check C calc: option A cell: 42% of the cell is not grid paper (over 35%); p1 Extra You Do 3 space: picture uses 50% of the free height in its cell (24 of 48 mm): scale it up)"
+   "layout: 1 FAIL (p1 Extra You Do 3 space: picture uses 50% of the free height in its cell (24 of 48 mm): scale it up)"
   ],
-  "checked": "2026-11-25 02:46"
+  "checked": "2026-11-25 03:46"
  },
  "G2_Number_line_to_100": {
   "hash": "1abdc6fdb9998f3aacb3831b5e6fe16edfe3505d33aa5066639114c28c44ce43",
@@ -1750,12 +1750,12 @@
   "checked": "2026-11-25 02:47"
  },
  "G2_Odd_and_even_numbers": {
-  "hash": "9b3684fa6e02b563a13de1f1fe78f59ffb1d18897334963c17f6e9c57ee5c0d8",
+  "hash": "0a5024afa958c1f3267bb14ccbc7731c6dd934da7bfbbd26c62aa56b5f413883",
   "pass": false,
   "reasons": [
-   "layout: 7 FAIL (p3 We Do 2 overflow: problem runs past the side of the page; p1 Check A num-size: digits 6.6 mm tall beside 17.0 mm boxes (ratio 0.39, want 0.5 or more); p3 We Do 2 center: answer line off center: 41.4 mm left, 11.0 mm right ...)"
+   "layout: 6 FAIL (p3 We Do 2 overflow: problem runs past the side of the page; p3 We Do 2 center: answer line off center: 41.4 mm left, 11.0 mm right; p3 We Do 1 space: picture uses 44% of the free height in its cell (44 of 100 mm): scale it up ...)"
   ],
-  "checked": "2026-11-25 02:46"
+  "checked": "2026-11-25 03:47"
  },
  "G2_Subtract_two_numbers_across_a_10": {
   "hash": "4426add16c1b99d412b2e8608ba46fafd526ab62a2cc7942e74d8d4c76d84cf4",
@@ -2192,12 +2192,12 @@
   "checked": "2026-11-25 02:43"
  },
  "G2_Complements_to_100": {
-  "hash": "62c7dfd1a6e0bd39469203d4a3264bf9b4d74e5fbe86a47881f9a29baf6e1937",
+  "hash": "ac3c305001c35ac5faa1a4627911bbc310d1eb835afda2eb2559eacb6e307b5b",
   "pass": false,
   "reasons": [
-   "layout: 1 FAIL (p1 Check C calc: option A cell: 42% of the cell is not grid paper (over 35%))"
+   "layout: 1 FAIL (p1 Check C calc: option A cell: 47% of the cell is not grid paper (over 35%))"
   ],
-  "checked": "2026-11-25 02:46"
+  "checked": "2026-11-25 03:47"
  },
  "G4_Common_factors": {
   "hash": "176593098648556244e9cd13d8a1d3f1d8fb8204630f37a71673d58687fc9b74",
