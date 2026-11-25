@@ -1,0 +1,179 @@
+"""Grade 2 · Compare mass.
+Sources: WRM Y3 Spring Block 4 (Mass and capacity) Step 5 teaching slides, worksheet, answers, TA pre-teach and its
+Guide D teaching guide (Curriculum Hub). Read a balance (heavier side down), then compare masses with <, > and =: look
+at the unit first (kilograms are heavier than grams); for kilograms and grams, compare the kilograms first, then the
+grams; read scale dials and order masses. No converting between kg and g (WRM: later). Simplified for Grade 2
+(SPED / ELL). CCSS: K.MD.A.2 as listed on the site, plus 2.NBT.A.4. Test formats practised: multiple choice, ordering,
+"Explain why". Pictures are our own: a balance scale, weights in g and kg, dial and digital kitchen scales. Year build yb38."""
+from defs._yb38 import (N, attach, finish_warm, guide, gd, vis, big, fr, choices, pick, TF, wq, Wm, calc, nc, labeled,
+                        mc, balance, weights, digital, dial2, svg)
+from defs._k_w09 import trk
+
+SYM = lambda a, b: big(f'{a} {{B}} {b}')
+
+
+def dials(*vals, maxv=1000, major=100, minor=50):
+    return labeled([dial2(v, maxv=maxv, major=major, minor=minor, r=100, label_every=200) for v in vals], gap=30)
+
+
+WARM4 = [
+    calc("4 × 5 =", "20", "Multiply", "fluency"),
+    dict(q='<p class="big">500 − 230</p>', a="270", slide="500 − 230 = ___ (column method)", strand="Subtract 3-digit numbers", when="last term", calc=True),
+    Wm(wq("Count in 3s.", trk([3, 6, 9, None], cell=64, h=60, fs=30)), "12", "3, 6, 9, ___", "Times tables", "last month"),
+    Wm(wq("Complete.", None, "1 yard = {B} feet"), "3", "1 yard = ___ feet", "Length", "last week"),
+]
+
+L = dict(
+    id="G2_Compare_mass", warm_h=30, check_h=46,
+    tools=["scale", "compare", "numberline"],
+    grade="Grade 2",
+    title="Compare mass",
+    ican="I can compare masses in grams and kilograms with <, > and =.",
+    ccss="K.MD.A.2, 2.NBT.A.4",
+    wrm="WRM Year 3 · Spring Block 4 · Step 5",
+    prereq=[
+        dict(q=wq("Circle the heavier one.", balance("melon", "apple", "left", s=70, W=280)) + choices(["melon", "apple"]), a="melon",
+             slide="Which side went down? Which is heavier?"),
+        dict(q=wq("Circle the heavier one.", None, None) + choices(["1 kg", "100 g"]), a="1 kg", slide="Which is heavier: 1 kg or 100 g?"),
+        dict(q=wq("Write &lt;, &gt; or =.", None, "300 {B} 100"), a=">", slide="300 ___ 100"),
+    ],
+    intro=dict(
+        vocab=[("mass", "how heavy something is"), ("gram", "a small unit of mass (g)"), ("kilogram", "a big unit of mass (kg): 1 kg = 1,000 g")],
+        svg=weights(["5 g", "5 kg"]),
+        rule="Look at the unit first: kilograms are heavier than grams. Same unit: compare the numbers.",
+        stem="___ is heavier / lighter than ___. The kilograms are the same, so I compare the grams.",
+    ),
+    ido=[
+        dict(prompt="Circle the word.", svg=balance("book", "can", "left"),
+             work='<p class="frame">The book is ' + pick("heavier", "lighter") + ' than the can.</p>', a="heavier",
+             notes="The book side went down, so the book is heavier."),
+        dict(prompt="Write &lt;, &gt; or =.", svg=None, work=SYM("3 kg", "6 kg"), a="3 kg < 6 kg",
+             notes="Same unit (kg): compare the numbers. 3 is less than 6."),
+        dict(prompt="Write &lt;, &gt; or =.", svg=weights(["100 g", "100 kg"]), work=SYM("100 g", "100 kg"), a="100 g < 100 kg",
+             notes="Same number, different units. A kilogram is heavier than a gram, so 100 kg is heavier."),
+    ],
+    wedo=[
+        dict(prompt="Read the scale.", svg=dial2(400, r=120), work=fr("The mass is {B} g."), a="400 g"),
+        dict(prompt="Write &lt;, &gt; or =.", svg=None, work=SYM("750 g", "50 kg"), a="750 g < 50 kg"),
+        dict(prompt="Write &lt;, &gt; or =.", svg=labeled([digital("12 kg 750 g", w=240, fs=30), digital("12 kg 600 g", w=240, fs=30)], gap=30),
+             work=SYM("12 kg 750 g", "12 kg 600 g"), a="12 kg 750 g > 12 kg 600 g"),
+        dict(prompt="Tiny says: “900 g is heavier than 1 kg.” Circle True or False.", svg=None, work=TF + fr("1 kg = {B} g"),
+             a="False. 1 kg = 1,000 g, so 1 kg is heavier."),
+    ],
+    youdo=[
+        dict(stars=1, prompt="Circle the lighter one.", svg=balance("apple", "melon", "right"), work=choices(["apple", "melon"]), a="the apple"),
+        dict(stars=1, prompt="Write &lt;, &gt; or =.", svg=None, work=SYM("5 kg", "2 kg"), a="5 kg > 2 kg"),
+        dict(stars=1, prompt="Read the scale.", svg=dial2(600, r=120), work=fr("The mass is {B} g."), a="600 g"),
+        dict(stars=2, prompt="Write &lt;, &gt; or =.", svg=weights(["300 g", "3 kg"]), work=SYM("300 g", "3 kg"), a="300 g < 3 kg"),
+        dict(stars=2, prompt="Circle the heavier parcel.", svg=dials(300, 700), work=choices(["A", "B"]), a="B (700 g)"),
+        dict(stars=2, prompt="Write &lt;, &gt; or =.", svg=None, work=SYM("2 kg 400 g", "2 kg 900 g"), a="2 kg 400 g < 2 kg 900 g"),
+        dict(stars=3, prompt="Order the masses. Start with the lightest.", svg=None, work=choices(["1 kg", "400 g", "3 kg"]) + fr("{B} {B} {B}"),
+             a="400 g, 1 kg, 3 kg"),
+        dict(stars=3, prompt="Tiny says: “750 g is heavier than 50 kg because 750 is bigger.” Explain why Tiny is wrong.", svg=None,
+             work=fr("Kilograms are {B} than grams.") + fr("So 50 kg is {B} than 750 g."), a="heavier; heavier"),
+    ],
+    exit=[
+        dict(wide=True, prompt="Write &lt;, &gt; or =.", svg=None, work=SYM("900 g", "1 kg"), a="900 g < 1 kg"),
+        dict(wide=True, prompt="Write &lt;, &gt; or =.", svg=None, work=SYM("1 kg 300 g", "3 kg 300 g"), a="1 kg 300 g < 3 kg 300 g"),
+    ],
+)
+L["student_intro"] = "In this lesson we will compare masses. We look at the unit first, then the numbers."
+finish_warm(L, WARM4, "Give a multiplication chart for box 1, grid paper for box 2, a hundred square for box 3 and a yardstick for box 4.")
+
+L["guide_src"] = "Guide D · WRM Y3 · Spring · Block 4 · Step 5 · Compare mass"
+L["guide_url"] = "https://drive.google.com/file/d/19Jr2HxrBpd5Hqpp8_KATJWd4rU6oGZOv/view"
+L["guide"] = guide(
+    one="Kilograms are heavier than grams, so to compare masses we look at the unit first, then the amount: “___ is heavier than ___.”",
+    dnm="a bigger number is not always a bigger mass: 750 g is lighter than 50 kg. For kg and g, compare the kilograms first; if they match, compare the grams.",
+    model="A balance scale and labeled weights (5 g and 5 kg); then masses lined up kg under kg, g under g.",
+    avoid="Converting kg to g to compare (later); comparing digits without the units; judging a dial by how far the pointer turns.",
+    strands=["multiply (fluency)", "subtract 3-digit numbers (last term)", "times tables (last month)", "length (last week)"],
+    checks=["Heavier on a balance.", "1 kg is heavier than 100 g.", "300 > 100."],
+    gate="if “kg is heavier than g” is not secure, stay with real items on a balance and a 1 kg bag against a 1 g paper clip.",
+    vocab=[("mass", "how heavy something is"), ("gram", "a small unit of mass (g)"), ("kilogram", "a big unit of mass (kg): 1 kg = 1,000 g")],
+    words=["“Which object is heavier? How do you know?”", "“Which is heavier: 1 kg or 100 g?”",
+           "“The kilograms are the same, so what do we compare next?”"],
+    routine="Read it, line it up (kg | g), say heavier or lighter, write < > =, explain.",
+    route=["Read a balance: heavier goes down.", "Same unit: compare the numbers (3 kg < 6 kg).", "Different units: kg is heavier (100 g < 100 kg).",
+           "kg and g: compare the kilograms first.", "Kilograms the same: compare the grams.", "Read scale dials and order the masses."],
+    ido_watch=["<b>Says 750 g > 50 kg:</b> “Which unit is heavier, g or kg? Compare the unit first.”",
+               "<b>Compares grams first:</b> “Look at the kilograms first.”"],
+    talk="Partner A reads mass A, partner B reads mass B. Together say “___ is heavier than ___” and write the symbol.",
+    wedo_watch=["<b>Agrees with Tiny (900 g heavier):</b> “1 kg is 1,000 g. Is 900 more than 1,000?”",
+                "<b>Reads the dial wrong:</b> “What is each mark worth? Count the marks between the numbers.”"],
+    stuck="Forced choice: “heavier or lighter?” before “How do you know?” Compare kg only first, add the grams after.",
+    indep="Check every student's first ★ problem within 2 minutes. A balance and weights at a station. Read each question aloud.",
+    skip="Protect: heavier and lighter, the unit first, kilograms before grams. Leave ordering and Explain why until the symbol work is secure.",
+    exits=["900 g < 1 kg: compares the unit first.", "1 kg 300 g < 3 kg 300 g: compares the kilograms first."],
+    show="Show 3 kg 300 g and 1 kg 300 g. “Which is heavier? What did you compare first?”",
+    stems="“___ is heavier than ___.” “kg is heavier than g, so I compare the kilograms first.” “The kilograms are the same, so I compare the grams.”",
+    support="A balance scale, 1 kg and 100 g weights, a kitchen scale, a kg | g chart.",
+)
+L["learn_guide"] = gd(intro="In this part we learn 3 words: mass, gram, kilogram.",
+                      point="A kilogram is 1,000 grams, so any number of kilograms is heavier than the same number of grams; the unit tells us how big each 1 is.",
+                      ell="Hold a paper clip: “1 gram”. Hold a bag of sugar: “1 kilogram”. Students echo and feel the difference.",
+                      student="“100 kg is heavier than 100 g.” Rehearse: choral, partner, on your own.",
+                      tier2="Students hold a 1 g clip and a 1 kg bag, then sort mass cards into g and kg.",
+                      watch="Students who compare only the numbers. Response: “Look at the unit first.”")
+
+SC = lambda l, r: {"k": "scale", "mode": "balance", "left": l, "right": r}
+DL = lambda v, m=1000: {"k": "scale", "mode": "dial", "value": v, "max": m, "step": 100, "minor": 2, "unit": "g"}
+CMP = lambda a, b: {"k": "compare", "a": a, "b": b, "towers": False}
+attach(L, {
+    "prereq": [
+        N("In this problem we read a balance.", "The side that goes down is heavier.", ["Find the lower side.", "Circle melon."], "Frame: “The melon is heavier.”",
+          "Use a real balance.", "Circling apple. Response: “Which side went down?”", tools=[SC(["apple", "apple"], ["apple"])]),
+        N("In this problem we compare 1 kg and 100 g.", "A kilogram is much heavier than a gram.", ["kg is the big unit.", "Circle 1 kg."], "Frame: “1 kg is heavier than 100 g.”",
+          "Hold a 1 kg bag and a 100 g weight.", "Circling 100 g (bigger number). Response: “Which unit is heavier?”", tools=[CMP(1000, 100)]),
+        N("In this problem we compare 300 and 100.", "3 hundreds is more than 1 hundred.", ["Compare the hundreds.", "Write >."], "Frame: “300 is greater than 100.”",
+          "Use a number line.", "Writing <. Response: “Open side to the greater number.”", tools=[CMP(300, 100)]),
+    ],
+    "ido": [
+        N("In this problem we read a balance.", "The book side went down: the book is heavier.", ["Find the lower side.", "Circle heavier."],
+          "Frame: “The book is heavier than the can.”", "Arms as a balance.", "Circling lighter. Response: “Heavier goes down.”",
+          say="“Which object is heavier? How do you know?”", tools=[SC(["apple", "apple"], ["apple"])]),
+        N("In this problem the units are the same.", "Both kg: compare the numbers. 3 < 6.", ["Same unit: kg.", "Compare 3 and 6.", "Write <."],
+          "Frame: “3 kg is lighter than 6 kg.”", "Use 3 and 6 cube towers.", "Writing >. Response: “Which number is greater?”", tools=[CMP(3, 6)]),
+        N("In this problem the numbers are the same.", "The units are different: kg is heavier than g, so 100 g < 100 kg.", ["Same number.", "Check the units.", "kg is heavier: write <."],
+          "Frame: “100 g is lighter than 100 kg.”", "Hold a clip and a heavy bag.", "Writing =. Response: “Look at the unit.”",
+          student="“kg is heavier than g.”", tools=[CMP(100, 100000)]),
+    ],
+    "wedo": [
+        N("In this problem we read a dial.", "Each long mark is 100 g; the pointer is at 400.", ["Find 0.", "Count the long marks.", "Write 400."],
+          "Partner reads the dial.", "Trace the dial with a finger.", "Writing 4. Response: “What is each mark worth?”", tools=[DL(400)]),
+        N("In this problem the units are different.", "kg is heavier than g, so 50 kg is heavier than 750 g.", ["Check the units.", "kg is heavier.", "Write <."],
+          "Frame: “750 g is lighter than 50 kg.”", "Hold up a clip and a heavy bag.", "Writing > (750 is bigger). Response: “Compare the unit first.”", tools=[CMP(750, 50000)]),
+        N("In this problem the kilograms are the same.", "12 kg = 12 kg, so compare the grams: 750 > 600.", ["Compare kg: the same.", "Compare g: 750 > 600.", "Write >."],
+          "Frame: “The kilograms are the same, so I compare the grams.”", "Use a kg | g chart.", "Writing =. Response: “Look at the grams.”", tools=[CMP(750, 600)]),
+        N("In this problem we check Tiny's idea.", "1 kg is 1,000 g, so 1 kg is heavier than 900 g.", ["1 kg = 1,000 g.", "Compare 900 and 1,000.", "Circle False."],
+          "Frame: “False. 1 kg is heavier.”", "Use a number line to 1,000.", "Circling True. Response: “Is 900 more than 1,000?”", tools=[CMP(900, 1000)]),
+    ],
+    "youdo": [
+        N("In this problem we read a balance.", "The apple side is up: lighter.", ["Find the higher side.", "Circle apple."], "Frame: “The apple is lighter.”",
+          "Point up for lighter.", "Circling melon. Response: “Lighter goes up.”", tell="“Lighter goes up.”", tools=[SC(["apple"], ["apple", "apple"])]),
+        N("In this problem the units are the same.", "5 > 2.", ["Same unit.", "Write >."], "Frame: “5 kg is heavier than 2 kg.”",
+          "Use cube towers.", "Writing <. Response: “Open side to the greater mass.”", tell="“Same unit: compare the numbers.”", tools=[CMP(5, 2)]),
+        N("In this problem we read a dial.", "The pointer is at 600 g.", ["Count the long marks.", "Write 600."], "Frame: “The mass is 600 g.”",
+          "Trace the dial.", "Writing 6. Response: “Each long mark is 100 g.”", tell="“Each long mark is 100 g.”", tools=[DL(600)]),
+        N("In this problem the units are different.", "3 kg is heavier than 300 g.", ["Check the units.", "kg is heavier.", "Write <."],
+          "Frame: “300 g is lighter than 3 kg.”", "Hold a clip and a bag.", "Writing > (300 is bigger). Response: “Unit first.”",
+          tell="“Look at the unit first.”", tools=[CMP(300, 3000)]),
+        N("In this problem we read 2 dials.", "A is 300 g, B is 700 g: B is heavier.", ["Read A.", "Read B.", "Circle B."], "Frame: “B is heavier than A.”",
+          "Trace each dial.", "Circling A. Response: “Read each number.”", tell="“Read the numbers.”", tools=[DL(300), DL(700)]),
+        N("In this problem the kilograms are the same.", "2 kg = 2 kg; 400 g < 900 g.", ["Compare kg: same.", "Compare g.", "Write <."],
+          "Frame: “The kilograms are the same, so I compare the grams.”", "Use a kg | g chart.", "Writing =. Response: “Look at the grams.”",
+          tell="“Kilograms first, then grams.”", tools=[CMP(400, 900)]),
+        N("In this problem we order 3 masses.", "400 g is the lightest; then 1 kg; then 3 kg.", ["Grams are lightest: 400 g.", "Then 1 kg.", "Then 3 kg."],
+          "Frame: “400 g is the lightest.”", "Write each on a card and order.", "Putting 400 g last. Response: “Unit first.”",
+          tell="“Look at the units first.”", reveals="Orders masses with units. Skip if overloaded.", tools=[CMP(400, 1000)]),
+        N("In this problem Tiny is wrong.", "Kilograms are heavier than grams; 50 kg is much heavier than 750 g.", ["Check the units.", "Write heavier.", "Write heavier."],
+          "Frame: “Kilograms are heavier than grams.”", "Hold a clip and a bag.", "Agreeing with Tiny. Response: “Which unit is heavier?”",
+          tell="“Explain with the units.”", reveals="Explains why. Skip if overloaded.", tools=[CMP(750, 50000)]),
+    ],
+    "exit": [
+        N("In this problem the units are different.", "900 g < 1 kg.", ["kg is heavier.", "Write <."], "Read the question aloud.",
+          "Read aloud; no prompting.", "Writing >. Note it.", reveals="Compares the unit first."),
+        N("In this problem the grams are the same.", "Compare the kilograms: 1 < 3.", ["Compare kg.", "Write <."], "Read the question aloud.",
+          "Read aloud.", "Writing =. Note it.", reveals="Compares kilograms first."),
+    ],
+})

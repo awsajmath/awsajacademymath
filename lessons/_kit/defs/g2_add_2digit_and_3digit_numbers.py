@@ -1,0 +1,256 @@
+"""G2 · Add 2-digit and 3-digit numbers.
+Sources: WRM Y3 Autumn Block 2 Step 17 teaching slides, worksheet, TA pre-teach and its Guide D teaching guide
+(Curriculum Hub). Pictures are redrawn for SPED/ELL: base 10 or place value counters on a chart with the 2-digit
+number in the tens and ones only; the column method lines the digits up by place value, carried digits small under
+the answer (defs/_w07_g2.py). Tiny's mistake shows a 2-digit number written in the wrong columns."""
+import svg
+from lessons import BOX, SBOX, choices, lines
+from defs._yb18 import gd as _gd
+from defs._w07_g2 import pvc, colm, side, enl, cards, frame, eqn, pick
+
+L = dict(
+    id="G2_Add_2digit_and_3digit_numbers", warm_h=30, check_h=48,
+    tools=["pvchart", "pv100", "pv10", "pv1", "numberline"],
+    grade="Grade 2",
+    title="Add 2-digit and 3-digit numbers",
+    ican="I can line up the digits and add a 2-digit number to a 3-digit number.",
+    ccss="2.NBT.B.7",
+    wrm="WRM Year 3 · Autumn Block 2 · Step 17",
+    prereq=[
+        dict(q=f'What is the value of the 5 in 252? {SBOX}', a="50 (5 tens)", slide="What is the value of the 5 in 252?"),
+        dict(q=f'<p class="big">45 + 20 = {SBOX}</p>', a="65", slide="45 + 20 = ___"),
+        dict(q=f'<p class="big">156 + 263 = {SBOX}</p>', a="419", slide="156 + 263 = ___"),
+    ],
+    intro=dict(
+        vocab=[("line up", "ones under ones, tens under tens"), ("value", "what a digit is worth"), ("exchange", "swap 10 ones for 1 ten")],
+        svg=pvc([(2, 5, 2), (0, 2, 3)], kind="b"),
+        rule="Line up the digits by place value. The 2-digit number has no hundreds. Add the ones, then the tens, then the hundreds.",
+        stem="I put ___ in the ___ column because it has a value of ___.",
+    ),
+    ido=[
+        dict(prompt="Work out 252 + 23. Line up the digits.", svg=side(pvc([(2, 5, 2), (0, 2, 3)], kind="b"), colm("252", "23")),
+             work=eqn("252 + 23 = {B}"), a="Ones: 2 + 3 = 5 · Tens: 5 + 2 = 7 · Hundreds: 2 · 275",
+             notes="SAY: '23 has 2 tens and 3 ones. No hundreds.' Point: 'The 2 goes under the 5 tens. The 3 goes under the 2 ones.' Add: 5 ones, 7 tens, 2 hundreds. 275. ASK: 'Why is the hundreds space empty under 2?'"),
+        dict(prompt="Sara saves QR 105. Ali saves QR 87. How much do they save altogether?", svg=colm("105", "87", carry={1: "1"}),
+             work=eqn("QR 105 + QR 87 = QR {B}"), a="Ones: 5 + 7 = 12, write 2, exchange 10 ones for 1 ten · Tens: 0 + 8 + 1 = 9 · Hundreds: 1 · QR 192",
+             notes="SAY: 'Altogether: add.' Line up: 8 under the 0 tens, 7 under the 5 ones. '5 + 7 = 12. 12 ones is 1 ten and 2 ones. Write 2, exchange: a small 1 under the tens.' '0 + 8 + 1 = 9.' 1 hundred. QR 192. ASK: 'Where did the small 1 come from?'"),
+        dict(prompt="Tiny says 341 + 52 = 861. Is Tiny right?", svg=colm("341", "52 ", ans="861"),
+             work=frame(pick("Yes", "No")) + eqn("341 + 52 = {B}"),
+             a="No. Tiny put 52 in the hundreds and tens. The 2 is ones, the 5 is tens. 341 + 52 = 393",
+             notes="SAY: 'Look where Tiny wrote 52. The 5 is in the hundreds!' ASK: 'What is the value of the 5 in 52?' (50). 'It goes in the tens.' Rewrite: 1 + 2 = 3, 4 + 5 = 9, 3. 393. 'Line up from the ones.'"),
+    ],
+    wedo=[
+        dict(prompt="Use place value counters. Work out 328 + 36.", svg=side(pvc([(3, 2, 8), (0, 3, 6)]), colm("328", "36")),
+             work=eqn("328 + 36 = {B}"), a="8 + 6 = 14: exchange 10 ones for 1 ten · 2 + 3 + 1 = 6 · 3 · 364",
+             notes="Partners: A lines up the digits, B moves the counters. 14 ones: ring 10 and swap for a ten. 6 tens, 3 hundreds: 364. Both say the stem for the 3 in 36."),
+        dict(prompt="Work out 754 + 66. How many exchanges?", svg=colm("754", "66"),
+             work=eqn("754 + 66 = {B}"), a="4 + 6 = 10: write 0, exchange · 5 + 6 + 1 = 12: write 2, exchange · 7 + 1 = 8 · 820 (2 exchanges)",
+             notes="ASK: 'Ones: 4 + 6?' (10: write 0, exchange). 'Tens: 5 + 6 + 1?' (12: write 2, exchange a hundred). 'Hundreds: 7 + 1 = 8.' 820. Watch: 0 ones must be written."),
+        dict(prompt="Work out 234 + 57 on the number line. Add the tens, then the ones.",
+             svg=enl([0, 64, 100], jumps=[(0, 64, "+50"), (64, 100, "+7")], lab={0: "234"}, boxes=(64, 100)),  # empty number line, not to scale
+             work=eqn("234 + 57 = {B}"), a="234 + 50 = 284 · 284 + 7 = 291",
+             notes="SAY: '57 is 50 and 7.' Jump 50: 284. Jump 7: 291. ASK: 'Did we cross a ten?' (yes: 284 to 291 passes 290). Check with the column method: 4 + 7 = 11, exchange."),
+        dict(prompt="A shop has 168 dates. It gets 42 more. How many dates does it have now?", svg=colm("168", "42"),
+             work=eqn("168 + 42 = {B}"), a="8 + 2 = 10 · 6 + 4 + 1 = 11 · 1 + 1 = 2 · 210 dates",
+             notes="Choral: 'Ones: 8 + 2 = 10. Write 0, exchange.' 'Tens: 6 + 4 + 1 = 11. Write 1, exchange.' 'Hundreds: 1 + 1 = 2.' 210. ASK: 'Why are there two small 1s?'"),
+    ],
+    youdo=[
+        dict(stars=1, prompt="Complete the column addition.", svg=colm("572", "45"), work="", a="2 + 5 = 7 · 7 + 4 = 11 · 5 + 1 = 6 · 617"),
+        dict(stars=1, prompt="Use the place value chart. Work out 147 + 38.", svg=side(pvc([(1, 4, 7), (0, 3, 8)]), colm("147", "38")),
+             work=eqn("147 + 38 = {B}"), a="15 ones: exchange · 185"),
+        dict(stars=1, prompt="Work out.", work=eqn("845 + 72 = {B}"), a="917"),
+        dict(stars=2, prompt="Work out. How many exchanges?", work=eqn("436 + 85 = {B}"), a="521 (2 exchanges)"),
+        dict(stars=2, prompt="A bike costs QR 739. A helmet costs QR 68. How much do they cost altogether?",
+             work=eqn("QR 739 + QR 68 = QR {B}"), a="QR 807"),
+        dict(stars=2, prompt="Mona has 286 beads. Mona gets 69 more beads. How many beads does Mona have now?",
+             work=eqn("286 + 69 = {B} beads"), a="355 beads"),
+        dict(stars=3, prompt="Use two of the cards to make a 2-digit number. 241 + your number must need exactly 1 exchange. Find one number that works.",
+             svg=cards(["3", "5", "8"], w=64, h=64), work=eqn("241 + {B} = {B}"), a="241 + 83 = 324 or 241 + 85 = 326 (either is correct)"),
+        dict(stars=3, prompt="What are the missing digits?", svg=colm("35?", "?9", ans="406"), work="", a="357 + 49 = 406 (7 and 4)"),
+    ],
+    exit=[
+        dict(wide=True, prompt="Work out 156 + 63. Line up the digits.", work=eqn("156 + 63 = {B}"), a="9 ones · 11 tens: exchange · 219"),
+        dict(wide=True, prompt="Work out 307 + 84. Which column does the 8 go in?",
+             work=frame(pick("hundreds", "tens", "ones")) + eqn("307 + 84 = {B}"), a="tens (value 80) · 391"),
+    ],
+)
+
+# ---------- Guide D (Y3 Aut B2 Step 17), keyed to problem types ----------
+L["guide_src"] = "Guide D · WRM Y3 · Autumn · Block 2 · Step 17 · Add 2-digit and 3-digit numbers"
+L["guide_url"] = "https://drive.google.com/file/d/1FmPDrtVBe6XTAApR6rNBHSTshb4CIGQx/view"
+L["guide"] = {
+    "Title": """<h4>Lesson in one sentence</h4><p>Line up the digits by their value, ones under ones, then add as before: “I put ___ in the ___ column because it has a value of ___.”</p>
+<div class="dnm"><b>Do not miss:</b> a 2-digit number has no hundreds. Line it up from the ones, not from the left.</div>
+<h4>Key model</h4><p>Base 10 or place value counters on a chart beside the column method. The number line is a check.</p>
+<h4>Avoid</h4><p>“Carry the 1”: say “exchange 10 ones for 1 ten”. Writing the 2-digit number from the left.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: fractions, time, length, multiply.</p>""",
+    "Check": """<h4>Prerequisite check</h4><ul><li>The value of the 5 in 252 is 50.</li><li>45 + 20 = 65 (add tens).</li><li>Column addition of two 3-digit numbers: 156 + 263 = 419.</li></ul>
+<div class="dnm"><b>Gate:</b> if a student cannot say the value of each digit, rebuild 252 with base 10 first. Lining up depends on value. TA pre-teach: 252 + 23 with base 10.</div>""",
+    "Learn": """<h4>Teach 3 words only</h4><ul><li><b>line up</b> = ones under ones, tens under tens</li><li><b>value</b> = what a digit is worth</li><li><b>exchange</b> = swap 10 ones for 1 ten</li></ul>
+<h4>Teacher words</h4><ul><li>“What is the value of each digit?”</li><li>“Which column does this digit go in? How do you know?”</li><li>“Do you need to make an exchange?”</li></ul>
+<h4>Routine</h4><p>Say the value of each digit, line up from the ones, add ones then tens then hundreds, exchange when there are 10 or more, read the answer back.</p>""",
+    "I Do": """<h4>Teaching route</h4><ol><li>252 + 23: no exchange; focus on lining up.</li><li>A money problem with one exchange (105 + 87).</li><li>Tiny's mistake: 52 written in the wrong columns.</li></ol>
+<h4>Watch for</h4><ul><li><b>Lining up from the left (341 + 52 = 861):</b> “What is the value of the 5? Which column?”</li><li><b>Exchanged 1 forgotten:</b> “Add the small 1 too.”</li></ul>""",
+    "We Do": """<h4>Partner talk</h4><p>A says the value of each digit of the 2-digit number and lines it up, B adds and exchanges; swap.</p>
+<h4>Watch for</h4><ul><li><b>Missing 0 in 820 or 210:</b> “10 ones: write 0, exchange the ten.”</li><li><b>On the number line, jumping 5 not 50:</b> “The 5 in 57 is worth 50.”</li></ul>
+<h4>If stuck</h4><p>Write the 2-digit number on a strip with the H column shaded gray. Slide it under the 3-digit number so the ones match.</p>""",
+    "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep base 10 and a chart on the tables. Plain additions have grid paper: write the 2-digit number under the tens and ones.</p>
+<h4>Skip if overloaded</h4><p>Protect: line up by value, add in order, exchange. Leave the ★★★ digit cards and missing digits until lining up is secure.</p>""",
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>156 + 63 = 219. Shows: lines up, one exchange.</li><li>307 + 84: the 8 goes in the tens; 391. Shows: knows the value of each digit.</li></ul>
+<h4>Show call</h4><p>Show Khalid's 476 + 35 = 826 with 35 written under the 4 and 7. “What did Khalid do? What is the right answer?” (35 was not lined up; 511.)</p>""",
+    "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
+<h4>Sentence stems</h4><p>“I put ___ in the ___ column because it has a value of ___.” “___ ones is 1 ten and ___ ones.”</p><h4>Support</h4><p>Base 10, place value counters, a place value chart and a number line.</p>""",
+}
+L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Have counters, a clock and a ruler on the table.")
+L["learn_guide"] = _gd(point="Line up by value: ones under ones, tens under tens. A 2-digit number has no hundreds.",
+                       ell="Pre-teach 3 words only: line up, value, exchange. Gesture: slide a hand down a column for “line up”.",
+                       student="“I put ___ in the ___ column because it has a value of ___.” Choral, partner, alone.",
+                       tier2="Model before procedure: build both numbers with base 10 in the chart, then write them in the columns.")
+for p, g in zip(L["prereq"], [
+    _gd(point="Know the value of each digit.", say="“The 5 is in the tens. 5 tens is 50.”",
+        ell="Frame: “The 5 has a value of ___.”",
+        tier2="Make 252 with base 10 and point to the tens.",
+        watch="Writing 5. Response: “5 what? 5 tens. That is 50.”",
+        stuck="Gate: if the value of digits is not secure, rebuild numbers with base 10 before the lesson."),
+    _gd(point="Add tens to a 2-digit number.", say="“45. Add 2 tens.”",
+        ell="Frame: “45 and 2 tens is ___.”",
+        tier2="Count on in tens on a hundred square: 45, 55, 65.",
+        watch="Writing 47 (added 2 ones). Response: “20 is 2 tens. Count on in tens.”"),
+    _gd(point="Column addition with 3-digit numbers.", say="“Ones first. 6 + 3. Then the tens.”",
+        ell="Frame: “___ tens and ___ tens is ___ tens.”",
+        tier2="Base 10 on a chart.",
+        watch="3119 (11 tens written in full). Response: “11 tens is 1 hundred and 1 ten. Exchange.”"),
+]): p["guide"] = g
+for p, g in zip(L["ido"], [
+    _gd(point="Line up a 2-digit number under the tens and ones.", say="“23 has no hundreds. The 2 goes under the tens.”",
+        student="“I put 2 in the tens column because it has a value of 20.”",
+        ell="Point and say the value of each digit. Students echo.",
+        tier2="Students build 252 and 23 with base 10 on a chart.",
+        watch="Writing 23 under the 2 and 5. Response: “Start from the ones. Where does the 3 go?”"),
+    _gd(point="One exchange: 12 ones.", say="“12 ones is 1 ten and 2 ones.”",
+        student="“I exchange 10 ones for 1 ten.”",
+        ell="Pre-teach “saves” and “altogether”. Frame: “They save QR ___ altogether.”",
+        tier2="Base 10 for 105 and 87; ring 10 ones.",
+        watch="QR 1812 (12 written in full). Response: “One digit in each column. Exchange the ten.”"),
+    _gd(point="Find the mistake: the digits were not lined up.", say="“Look where Tiny wrote 52.”",
+        student="“Tiny put the 5 in the hundreds, but it has a value of 50.”",
+        ell="Frame: “Tiny put ___ in the ___ column. It should be in the ___ column.”",
+        tier2="Build 52 with base 10; it has no hundreds flat.",
+        watch="Agreeing with 861. Response: “Is 52 more than 100? Can it add 5 hundreds?”"),
+]): p["guide"] = g
+for p, g in zip(L["wedo"], [
+    _gd(point="Add with counters and the column method together.", say="“8 + 6 = 14. Ring 10 ones and swap for a ten.”",
+        student="“I put 3 in the tens column because it has a value of 30.”",
+        ell="Partners say the stem together, then one alone.",
+        tier2="Partner A moves the counters while partner B writes.",
+        watch="3514 (14 written in full). Response: “14 ones: write 4, exchange 1 ten.”"),
+    _gd(point="Two exchanges.", say="“10 ones: write 0, exchange. 12 tens: write 2, exchange.”",
+        student="“I made 2 exchanges, so there are two small 1s.”",
+        ell="Frame: “___ ones is 1 ten and ___ ones.”",
+        tier2="Base 10 on a chart; do each exchange before writing.",
+        watch="82 (no 0 ones). Response: “0 ones is a digit. Write it.”"),
+    _gd(point="Check on a number line: add the tens, then the ones.", say="“57 is 50 and 7.”",
+        student="“234 + 50 = 284. 284 + 7 = 291.”",
+        ell="Frame: “First I jump ___. Then I jump ___.”",
+        tier2="Count on in tens with fingers: 244, 254, 264, 274, 284.",
+        watch="Jumping +5 to 239. Response: “The 5 in 57 has a value of 50.”"),
+    _gd(point="A word problem with two exchanges.", say="“More: add. Line up 42 under the tens and ones.”",
+        student="“168 + 42 = 210. The shop has 210 dates.”",
+        ell="Pre-teach “gets more” and “now”.",
+        tier2="Base 10 for 168 and 42.",
+        watch="200 (forgets the 1 ten left). Response: “11 tens: write 1, exchange 1.”"),
+]): p["guide"] = g
+for p, g in zip(L["youdo"], [
+    _gd(point="One exchange in the tens.",
+        steps="1. Ones: 2 + 5 = 7. 2. Tens: 7 + 4 = 11: write 1, exchange. 3. Hundreds: 5 + 1 = 6.",
+        tell="“Write the small 1 under the hundreds.”",
+        ell="Say the value of 4 and 5 before adding.",
+        tier2="Base 10 and a chart on the desk.",
+        watch="5117 (11 written in full). Response: “One digit per column. Exchange.”"),
+    _gd(point="Use the chart: exchange 10 ones.",
+        steps="1. Ones: 7 + 8 = 15. 2. Ring 10 ones, swap for a ten. 3. Tens: 4 + 3 + 1 = 8. 4. Hundreds: 1.",
+        tell="“Write 5, and a small 1 under the tens.”",
+        ell="Frame: “15 ones is 1 ten and ___ ones.”",
+        tier2="Real counters on a chart.",
+        watch="175 (exchanged ten not added). Response: “Add the small 1 too.”"),
+    _gd(point="Column addition on grid paper.",
+        steps="1. Write 845. 2. Write 72 under the 4 and 5. 3. Ones: 5 + 2 = 7. 4. Tens: 4 + 7 = 11: write 1, exchange. 5. Hundreds: 8 + 1 = 9.",
+        tell="“Line up from the ones.”",
+        ell="Frame: “I put 7 in the tens column because it has a value of 70.”",
+        tier2="Shade the H column for 72.",
+        watch="1565 (72 under the 8 and 4). Response: “What is the value of the 7?”"),
+    _gd(point="Two exchanges.",
+        steps="1. Ones: 6 + 5 = 11: write 1, exchange. 2. Tens: 3 + 8 + 1 = 12: write 2, exchange. 3. Hundreds: 4 + 1 = 5.",
+        tell="“Count your small 1s to say how many exchanges.”",
+        ell="Frame: “I made ___ exchanges.”",
+        tier2="Base 10 beside the grid.",
+        watch="511 (the small 1 from the ones not added). Response: “Add every small 1.”"),
+    _gd(point="Money: line up and add.",
+        steps="1. Altogether: add. 2. Ones: 9 + 8 = 17: write 7, exchange. 3. Tens: 3 + 6 + 1 = 10: write 0, exchange. 4. Hundreds: 7 + 1 = 8.",
+        tell="“Write the dollar sign in the answer.”",
+        ell="Pre-teach “bike”, “helmet” and “costs”.",
+        tier2="Draw a bar: QR 739 and QR 68.",
+        watch="QR 87 (no 0 tens). Response: “10 tens: write 0, exchange.”"),
+    _gd(point="A word problem with two exchanges.",
+        steps="1. More: add. 2. Ones: 6 + 9 = 15. 3. Tens: 8 + 6 + 1 = 15. 4. Hundreds: 2 + 1 = 3.",
+        tell="“Write beads after the answer.”",
+        ell="Pre-teach “beads” with a picture. Frame: “Mona has ___ beads now.”",
+        tier2="Base 10 for 286 and 69.",
+        watch="345 (exchanged ten not added). Response: “Add the small 1 too.”"),
+    _gd(point="Make a number that gives exactly 1 exchange.",
+        steps="1. 241 has 1 one. 2. Try 35, 38, 53, 58, 83, 85. 3. Check the ones and the tens. 4. Only 83 and 85 make 12 tens.",
+        tell="“Try a number. Check each column. Is there 1 exchange?”",
+        ell="Frame: “I made ___. It needs 1 exchange because ___.”",
+        tier2="Give the 6 possible numbers on cards to test.",
+        watch="Choosing 58 (no exchange). Response: “4 tens + 5 tens: is it 10 or more?”",
+        reveals="Reasons about when an exchange happens. Skip if overloaded."),
+    _gd(point="Missing digits: think about the exchange.",
+        steps="1. Ones: ? + 9 ends in 6, so 7 (16). 2. Tens: 5 + ? + 1 = 10, so 4. 3. Hundreds: 3 + 1 = 4.",
+        tell="“What add 9 ends in 6?”",
+        ell="Frame: “The missing digit is ___ because ___.”",
+        tier2="Count on from 9 on a number line to 16.",
+        watch="Writing 5 in the tens (forgets the exchange). Response: “Add the small 1 too.”",
+        reveals="Reasons about the exchange. Skip if overloaded."),
+]): p["guide"] = g
+for p, g in zip(L["exit"], [
+    _gd(point="Line up and add with one exchange.",
+        ell="Read the task aloud once.",
+        tier2="Place value chart on the desk; no adult prompting.",
+        watch="1119 (11 tens in full). Note it for tomorrow.",
+        reveals="Lines up by value and exchanges tens."),
+    _gd(point="Place a digit by its value, then add.",
+        ell="Read the question aloud once.",
+        tier2="No adult prompting.",
+        watch="Circling hundreds (lines up from the left). Note who still does this.",
+        reveals="Knows the 8 in 84 has a value of 80."),
+]): p["guide"] = g
+
+# ---------- yb19 upgrade (24 Nov): 4-box spaced warm-up, student line, intro and tools on every problem ----------
+from defs._yb19 import upgrade, E, col, pvx, calc, Wm, wq, big  # noqa: E402
+
+WARM4 = [
+    calc("70 + 50 =", "120", "Addition", "fluency"),
+    Wm(big("5 × 4 = {B}"), "20", "5 × 4 = ___", "Multiplication", "last week"),
+    Wm(wq("Write &lt;, &gt; or =.", None, "476 {B} 467"), ">", "476 ___ 467", "Place value", "last month"),
+    Wm(big("Half of 18 = {B}"), "9", "Half of 18 = ___", "Fractions", "last term"),
+]
+NLJ = lambda a, b, j: {"k": "numberline", "from": a, "to": b, "step": 10, "labels": [a, b], "jumps": j}
+upgrade(L, {
+    "prereq": [E("In this problem we find what a digit is worth.", pvx(252)), E("In this problem we add tens.", NLJ(40, 70, [[45, 65, "+20"]])),
+               E("In this problem we add in columns.", col("+", 156, 263))],
+    "ido": [E("In this problem we line up a 2-digit number under a 3-digit number.", col("+", 252, 23), pvx(252)),
+            E("In this problem Sara and Ali save money.", col("+", 105, 87)),
+            E("In this problem we check Tiny's answer.", col("+", 341, 52))],
+    "wedo": [E("In this problem we add with counters.", pvx(328), col("+", 328, 36)), E("In this problem we count the exchanges.", col("+", 754, 66)),
+             E("In this problem we add on a number line.", NLJ(230, 300, [[234, 284, "+50"], [284, 291, "+7"]])),
+             E("In this problem a shop gets more dates.", col("+", 168, 42))],
+    "youdo": [E("In this problem we complete a column addition.", col("+", 572, 45)), E("In this problem we use a chart, then columns.", pvx(147), col("+", 147, 38)),
+              E("In this problem we add on grid paper.", col("+", 845, 72)), E("In this problem we count the exchanges.", col("+", 436, 85)),
+              E("In this problem we add 2 prices.", col("+", 739, 68)), E("In this problem Mona gets more beads.", col("+", 286, 69)),
+              E("In this problem we make a number that needs 1 exchange.", pvx(241)), E("In this problem we find missing digits.", col("+", 357, 49))],
+    "exit": [E("In this problem we add in columns.", col("+", 156, 63)), E("In this problem we line up the tens.", col("+", 307, 84))],
+}, WARM4, "In this lesson we will add a 2-digit number to a 3-digit number. We line up the ones and the tens, then exchange when we need to.",
+   "Use rods for 70 + 50; draw 5 groups of 4; build both numbers with counters; share 18 counters into 2 groups.")
+for _sec in ("ido", "wedo"):
+    for _p in L[_sec]: _p.setdefault("multistep", False)
+L["wedo"].insert(0, L["ido"].pop(2))   # the Tiny check becomes the first We Do (2 modeled I Do keep the sheet in its cap)

@@ -1,0 +1,187 @@
+"""Grade 2 · Order numbers to 1,000.
+Sources: WRM Y3 Autumn Block 1 (Place value) Step 13 teaching slides, worksheet, answers, true or false, TA pre-teach
+and its Guide D teaching guide (Curriculum Hub). Order 3 or 4 numbers in ascending order (smallest to greatest) or
+descending order (greatest to smallest): compare the hundreds first, then the tens, then the ones; a 2-digit number has
+no hundreds, so it is smaller than any 3-digit number. Prices are in dirhams (G2: the small unit, “195 dirhams”).
+Pictures are our own: place value counters in a Hundreds / Tens / Ones chart.
+Test formats practised: multiple choice, "circle all that apply", True / False with "Explain", missing digit.
+Year build yb65."""
+from defs._yb65 import N, attach, finish_warm, guide, gd, big, fr, frs, TF, wq, Wm, calc, mc, choices, SBOX
+from defs._w07_g2 import pvc
+
+PV = lambda n: {"k": "pvchart", "cols": ["H", "T", "O"], "digits": str(n)}
+NL = lambda a, b, s: {"k": "numberline", "from": a, "to": b, "step": s, "labels": "all"}
+O3 = "{B}, {B}, {B}"
+O4 = "{B}, {B}, {B}, {B}"
+
+
+def chart(*nums, pad=56):
+    """a H T O chart of place value counters, one row per number, the number written at the left of its row
+    (the picture is widened on the left so the numbers are not cut off)."""
+    import re
+    s = pvc([(n // 100, n // 10 % 10, n % 10) for n in nums], sign="", labels=[str(n) for n in nums])
+    for n in nums:   # move each number left, clear of the chart, and line them up on the right
+        s = re.sub(rf'<text x="[0-9.]+"([^>]*)text-anchor="middle">{n}</text>', rf'<text x="26"\1text-anchor="end">{n}</text>', s, count=1)
+    m = re.search(r'viewBox="([-0-9.]+) ([-0-9.]+) ([0-9.]+) ([0-9.]+)"', s)
+    x, y, w, h = (float(v) for v in m.groups())
+    s = s.replace(m.group(0), f'viewBox="{x - pad:g} {y:g} {w + pad:g} {h:g}"', 1)
+    s = re.sub(r'(<svg[^>]*?)\bwidth="([0-9.]+)"', lambda k: f'{k.group(1)}width="{float(k.group(2)) + pad:g}"', s, count=1)
+    return s
+
+
+WARM4 = [
+    calc("7 + 8 =", "15", "Addition facts", "fluency"),
+    calc("4 × 8 =", "32", "8 times-table", "last week"),
+    Wm(wq("A hexagon has how many sides?") + big("{B} sides"), "6 sides", "How many sides does a hexagon have?", "Shape", "last month"),
+    calc("45 + 30 =", "75", "Add 2-digit numbers", "last term"),
+]
+
+L = dict(
+    id="G2_Order_numbers_to_1000", warm_h=30, check_h=46,
+    tools=["pvchart", "numberline", "numcards", "hundred"],
+    grade="Grade 2",
+    title="Order numbers to 1,000",
+    ican="I can order numbers to 1,000 from smallest to greatest and greatest to smallest.",
+    ccss="",
+    wrm="WRM Year 3 · Autumn Block 1 · Step 13",
+    prereq=[
+        dict(q=big(f"476 {SBOX} 467") + '<p class="frame">Write &lt;, &gt; or =.</p>', a="&gt;", slide="476 ___ 467: write <, > or ="),
+        dict(q=f'Circle the greatest number.{choices([234, 432, 324])}', a="432", slide="Which is greatest: 234, 432 or 324?"),
+        dict(q=big("538 has {B} hundreds."), a="5", slide="How many hundreds in 538?"),
+    ],
+    intro=dict(
+        vocab=[("order", "put numbers in a line by size"), ("ascending", "smallest to greatest"), ("descending", "greatest to smallest")],
+        svg=chart(241, 315, 216),
+        rule="Compare the hundreds first: 2, 3, 2. 315 is greatest. 241 and 216 both have 2 hundreds: compare the tens. 216 is smallest. Ascending: 216, 241, 315.",
+        stem="___ is the smallest because ___. In order: ___, ___, ___.",
+    ),
+    ido=[
+        dict(prompt="Order from smallest to greatest.", svg=chart(241, 315, 216), work=fr(O3), a="216, 241, 315",
+             notes="Hundreds first: 315 has 3 hundreds, the most. 241 and 216 have 2: tens 4 and 1. 216 is smallest."),
+        dict(prompt="Order from smallest to greatest.", work=choices([435, 348, 438, 84]) + fr(O4), a="84, 348, 435, 438",
+             notes="84 has no hundreds: it is the smallest. 348 has 3 hundreds. 435 and 438: same hundreds and tens, ones 5 and 8."),
+        dict(prompt="Order from greatest to smallest.", svg=chart(762, 726, 627), work=fr(O3), a="762, 726, 627",
+             notes="Descending: greatest first. 627 has 6 hundreds, the least. 762 and 726: tens 6 and 2, so 762 first."),
+    ],
+    wedo=[
+        dict(prompt="Order from smallest to greatest.", work=choices([509, 590, 95]) + fr(O3), a="95, 509, 590"),
+        dict(prompt="Order the bags from heaviest to lightest.", work=choices(["450 g", "405 g", "540 g"]) + fr("{B} g, {B} g, {B} g"),
+             a="540 g, 450 g, 405 g"),
+        dict(prompt="Tiny says: “84 is the greatest. 8 is the biggest digit.” Circle True or False. Explain.", work=choices([435, 84, 348]) + TF,
+             a="False. 84 has no hundreds. 435 is the greatest."),
+        dict(prompt="Which list is in ascending order? Circle it.", work=mc(["123, 132, 213", "312, 231, 123", "132, 123, 213"]),
+             a="a) 123, 132, 213"),
+    ],
+    youdo=[
+        dict(stars=1, prompt="Order from smallest to greatest.", svg=chart(152, 125, 215), work=fr(O3), a="125, 152, 215"),
+        dict(stars=1, prompt="Order from smallest to greatest.", work=choices([670, 760, 607]) + fr(O3), a="607, 670, 760"),
+        dict(stars=1, prompt="Order from greatest to smallest.", work=choices([384, 438, 348]) + fr(O3), a="438, 384, 348"),
+        dict(stars=2, prompt="Order from smallest to greatest.", work=choices([516, 165, 561, 156]) + fr(O4), a="156, 165, 516, 561"),
+        dict(stars=2, prompt="Order the prices from most to least.", work=choices(["250 dirhams", "205 dirhams", "520 dirhams"]) + fr(O3 + " dirhams"),
+             a="520, 250, 205 dirhams"),
+        dict(stars=2, prompt="Circle all the numbers greater than 450.", work=choices([405, 504, 499, 450, 540]), a="504, 499 and 540"),
+        dict(stars=3, prompt="The numbers are in ascending order. Write the missing digit.", work=big(f"325, 3{SBOX}5, 345"), a="3 (335)"),
+        dict(stars=3, prompt="Order from smallest to greatest. Explain how you know.", work=choices([909, 99, 990, 900]) + fr(O4),
+             a="99, 900, 909, 990. 99 has no hundreds; then compare the tens."),
+    ],
+    exit=[
+        dict(wide=True, prompt="Order from smallest to greatest.", work=choices([412, 718, 429, 405]) + fr(O4), a="405, 412, 429, 718"),
+        dict(wide=True, prompt="Order the prices from most to least.", work=choices(["195 dirhams", "179 dirhams", "279 dirhams", "199 dirhams"]) + fr(O4),
+             a="279, 199, 195, 179 dirhams"),
+    ],
+)
+L["student_intro"] = "In this lesson we will order numbers to 1,000. We compare the hundreds first, then the tens, then the ones."
+finish_warm(L, WARM4, "Count on from 7 for box 1; use a multiplication chart for box 2; give a paper hexagon for box 3; use base 10 for box 4.")
+
+L["guide_src"] = "Guide D · WRM Y3 · Autumn · Block 1 · Step 13 · Order numbers to 1,000"
+L["guide_url"] = "https://drive.google.com/file/d/19OKNVZC5rF8PRIBaRZgGWqgzj_g_yGq0/view"
+L["guide"] = guide(
+    one="We order numbers by comparing place value from the greatest column: “___ is the smallest because ___ hundreds is less than ___ hundreds.”",
+    dnm="compare the HUNDREDS first, not the first digit you see: 84 has no hundreds, so it is smaller than 348. Ascending = smallest first; descending = greatest first.",
+    model="Place value counters in a Hundreds / Tens / Ones chart, numbers written in one column so the places line up.",
+    avoid="“Look at the first digit only”; ordering by the biggest digit.",
+    strands=["addition facts (fluency)", "8 times-table (last week)", "shape (last month)", "add 2-digit numbers (last term)"],
+    checks=["476 &gt; 467.", "432 is the greatest.", "538 has 5 hundreds."],
+    gate="if children cannot compare 2 numbers by place value, stay there. Build both in a place value chart and compare the hundreds.",
+    vocab=[("order", "put numbers in a line by size"), ("ascending", "smallest to greatest"), ("descending", "greatest to smallest")],
+    words=["“Which column do we look at first?”", "“Which has the fewest hundreds?”", "“The hundreds are the same. What next?”", "“Ascending or descending?”"],
+    routine="Line the numbers up in a chart, compare hundreds, then tens, then ones, find the smallest (or greatest) first, cross it off, repeat.",
+    route=["Recap: compare 2 numbers from the hundreds.", "Order 3 numbers smallest first: ascending.", "Order 3 numbers greatest first: descending.",
+           "Find the smallest first, cross it off, then the next.", "Mix in a 2-digit number and measures (g, dirhams).", "Then missing digits in an ordered list."],
+    ido_watch=["<b>Puts 84 last (looks at the 8):</b> “How many hundreds does 84 have?”", "<b>Orders the wrong way:</b> “Ascending: smallest first.”"],
+    talk="Partner A says which number is smallest and why. Partner B crosses it off and finds the next.",
+    wedo_watch=["<b>Agrees with Tiny:</b> “Build 84 and 435. Which has more hundreds?”", "<b>Heaviest last:</b> “Heaviest to lightest: greatest first.”"],
+    stuck="Write the numbers in a H T O chart, one under the other, and compare one column at a time.",
+    indep="Check every child's first ★ problem within 2 minutes. Read each question aloud. Cross off each number as you use it.",
+    skip="Protect: order 3 numbers ascending with a chart. Leave 4 numbers with 2-digit values and missing digits (★★★) until secure.",
+    exits=["405, 412, 429, 718.", "279, 199, 195, 179 dirhams."],
+    show="Show 435, 348, 438, 84. “Tiny says 84 is the greatest. How do you know who is right?”",
+    stems="“___ is the smallest because ___.” “___ hundreds is less than ___ hundreds.” “In order: ___, ___, ___.”",
+    support="Place value counters, H T O charts, number cards, base 10.",
+)
+L["learn_guide"] = gd(intro="In this part we learn 3 words: order, ascending and descending.",
+                      point="Hundreds are worth the most, so we compare them first. 315 has 3 hundreds and the others have 2, so 315 is greatest. 241 and 216 tie on hundreds, so the tens decide.",
+                      ell="Point up a staircase for ascending, down for descending. Students echo the words.",
+                      student="“216 is the smallest because it has 1 ten.” Choral, partner, alone.",
+                      tier2="Build each number with place value counters. Line up the rows and compare the hundreds column.",
+                      watch="Children who compare the ones first. Response: “Start with the hundreds.”")
+
+attach(L, {
+    "prereq": [
+        N("In this problem we compare 2 numbers.", "Same hundreds (4), tens 7 and 6: 476 is greater.", ["Hundreds: 4 and 4.", "Tens: 7 and 6.", "Write &gt;."],
+          "Frame: “476 is greater than 467.”", "Place value chart.", "Writing &lt;. Response: “Open side to the greater number.”", tools=[PV(476)]),
+        N("In this problem we find the greatest.", "432 has 4 hundreds, the most.", ["Compare the hundreds.", "Circle 432."], "Frame: “432 is the greatest.”",
+          "Place value chart.", "Circling 324. Response: “Hundreds first.”", tools=[PV(432)]),
+        N("In this problem we read the hundreds.", "538: 5 hundreds, 3 tens, 8 ones.", ["Find the hundreds digit: 5."], "Frame: “538 has 5 hundreds.”",
+          "Place value chart.", "Writing 500 or 8. Response: “How many hundreds?”", tools=[PV(538)]),
+    ],
+    "ido": [
+        N("In this problem we order 3 numbers.", "315 has the most hundreds. 241 and 216: tens 4 and 1, so 216 is smallest.", ["Hundreds: 315 is greatest.", "Tens: 216 is less than 241.", "216, 241, 315."],
+          "Frame: “216 is the smallest because it has 1 ten.”", "Place value counters.", "Ordering by the ones. Response: “Hundreds first.”",
+          say="“Which column do we look at first?”", tools=[PV(216)]),
+        N("In this problem 1 number has no hundreds.", "84 has no hundreds: smallest. Then 348, then 435 and 438 (ones 5 and 8).", ["84 is smallest.", "348.", "435, then 438."],
+          "Frame: “84 is smallest because it has 0 hundreds.”", "Write the numbers in a H T O chart.", "Putting 84 last. Response: “How many hundreds?”",
+          tools=[NL(0, 500, 100)]),
+        N("In this problem we order greatest first.", "Descending: 762 and 726 have 7 hundreds; tens 6 and 2, so 762 first. 627 has 6 hundreds: last.",
+          ["Hundreds: 762 and 726 have 7; 627 has 6.", "Tens: 762 before 726.", "762, 726, 627."], "Frame: “762 is the greatest.”",
+          "Place value counters.", "Writing smallest first. Response: “Descending: greatest first.”", tools=[PV(762)]),
+    ],
+    "wedo": [
+        N("In this problem 1 number has 2 digits.", "95 has no hundreds: smallest. 509 and 590: tens 0 and 9.", ["95 first.", "509, then 590."],
+          "Frame: “95 is smallest.”", "H T O chart.", "Putting 95 last. Response: “How many hundreds?”", tools=[NL(0, 600, 100)]),
+        N("In this problem we order masses.", "Heaviest first: 540 g (5 hundreds), then 450 g, then 405 g.", ["Hundreds: 540 first.", "450 and 405: tens 5 and 0."],
+          "Frame: “540 g is the heaviest.”", "H T O chart.", "Lightest first. Response: “Heaviest to lightest: greatest first.”", tools=[PV(540)]),
+        N("In this problem we check Tiny.", "84 has no hundreds, so it is the smallest. 435 is the greatest.", ["How many hundreds in 84? 0.", "Circle False."],
+          "Frame: “84 is smallest because it has 0 hundreds.”", "Build 84 and 435.", "Circling True. Response: “Compare the hundreds, not the biggest digit.”",
+          tools=[PV(84)]),
+        N("In this problem we spot ascending order.", "a) gets bigger each time: 123, 132, 213.", ["Check each list.", "Smallest to greatest?", "Circle a)."],
+          "Frame: “Ascending means smallest first.”", "Point up a staircase.", "Circling b). Response: “b) goes down: descending.”"),
+    ],
+    "youdo": [
+        N("In this problem we order 3 numbers.", "215 has 2 hundreds. 125 and 152: tens 2 and 5.", ["215 is greatest.", "125, 152, 215."],
+          "Frame: “125 is the smallest.”", "Place value counters.", "Ordering by the ones. Response: “Hundreds first.”", tell="“Hundreds first.”", tools=[PV(125)]),
+        N("In this problem we order 3 numbers.", "607 (6 hundreds, 0 tens), 670, 760.", ["760 is greatest.", "607 before 670."], "Frame: “607 is the smallest.”",
+          "H T O chart.", "Writing 670 first. Response: “Compare the tens: 0 or 7?”", tell="“Same hundreds? Look at the tens.”", tools=[PV(607)]),
+        N("In this problem we order greatest first.", "438, then 384, then 348.", ["438 has 4 hundreds.", "384 before 348 (tens 8 and 4)."],
+          "Frame: “438 is the greatest.”", "H T O chart.", "Smallest first. Response: “Greatest first.”", tell="“Greatest to smallest.”", tools=[PV(438)]),
+        N("In this problem we order 4 numbers.", "156, 165 (1 hundred), then 516, 561 (5 hundreds).", ["Group by hundreds.", "Then the tens.", "156, 165, 516, 561."],
+          "Frame: “156 is the smallest.”", "Write them in a H T O chart.", "Missing a number. Response: “Cross off each one.”", tell="“Cross off as you go.”"),
+        N("In this problem we order prices.", "520 dirhams is the most, then 250, then 205.", ["Hundreds: 520.", "250 before 205."], "Frame: “520 dirhams is the most.”",
+          "H T O chart.", "Least first. Response: “Most first.”", tell="“Most to least: greatest first.”", tools=[PV(520)]),
+        N("In this problem we circle all greater than 450.", "504 and 540 have 5 hundreds. 499 has 4 hundreds and 9 tens: greater than 450.",
+          ["Compare each with 450.", "Circle 504, 499, 540."], "Frame: “499 is greater than 450.”", "Number line 400 to 600.",
+          "Circling 450. Response: “450 is equal, not greater.”", tell="“There may be more than 1.”", tools=[NL(400, 600, 10)]),
+        N("In this problem we find a missing digit.", "The number is between 325 and 345, so its tens is 3: 335.", ["Same hundreds: 3.", "Tens between 2 and 4: 3."],
+          "Frame: “The tens digit is 3.”", "Number line 320 to 350.", "Writing 5. Response: “It must be between 325 and 345.”",
+          tell="“The middle number is between the others.”", reveals="Missing digit in an ordered list. Skip if overloaded.", tools=[NL(320, 350, 5)]),
+        N("In this problem we order and explain.", "99 has no hundreds. 900, 909, 990: tens 0, 0, 9; then ones 0 and 9.", ["99 first.", "900, 909, 990."],
+          "Frame: “99 is smallest because it has 0 hundreds.”", "H T O chart.", "Putting 99 last. Response: “How many hundreds?”",
+          tell="“Explain with hundreds, tens, ones.”", reveals="Explains with place value."),
+    ],
+    "exit": [
+        N("In this problem we order 4 numbers.", "405, 412, 429 (4 hundreds) then 718.", ["718 is greatest.", "Tens: 0, 1, 2."], "Read the question aloud.",
+          "Read aloud; no prompting.", "Ordering by ones. Note it.", reveals="Orders ascending by place value."),
+        N("In this problem we order prices.", "279, then 199, 195, 179.", ["279 has 2 hundreds.", "Then tens and ones."], "Read the question aloud.", "Read aloud.",
+          "Least first. Note it.", reveals="Orders descending down to the ones."),
+    ],
+})

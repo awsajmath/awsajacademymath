@@ -1,0 +1,166 @@
+"""Grade 1 · Add by making 10 (G1 W04, support block).
+Sources: WRM Year 2 Autumn Block 2 (Addition and subtraction) Step 6 teaching slides and its Guide D teaching guide
+(Curriculum Hub). Add two 1-digit numbers by making 10 first: partition one number to fill the other up to 10, then
+add the rest (8 + 5 = 8 + 2 + 3 = 10 + 3 = 13). Models: two ten frames, a number line with 2 jumps, a part-whole split.
+CCSS test type added (OA test Q9): “9 + 7 is the same as 10 + ___”. Test formats practised: column addition, 4-option
+multiple choice, "circle all that apply", True / False, "Explain". Simplified for Grade 1 (SPED / ELL). Year build yb73."""
+from defs._yb73 import (N, attach, finish_warm, guide, gd, big, fr, frs, wq, Wm, calc, mc, tf_rows, nlj, frames, cg,
+                        lines, NL_T, PW_T, TF_T, COL_T)
+
+MK = ("{a} + {{B}} = 10", "10 + {{B}} = {{B}}")
+mk = lambda a: frs(*(t.format(a=a) for t in MK))
+
+WARM4 = [
+    calc("5 + 5 =", "10", "Doubles", "fluency"),
+    Wm(big("7 + {B} = 10"), "3", "7 + ___ = 10", "Number bonds to 10", "last week"),
+    Wm(big("4 tens and 3 ones = {B}"), "43", "4 tens and 3 ones = ___", "Place value", "last month"),
+    calc("9 − 4 =", "5", "Subtract", "last term"),
+]
+
+L = dict(
+    id="G1_Add_by_making_10", warm_h=30, check_h=46,
+    tools=["tenframe", "numberline", "partwhole", "counters"],
+    grade="Grade 1",
+    title="Add by making 10",
+    ican="I can add by making 10 first.",
+    ccss="1.OA.B.3, 1.OA.C.6",
+    wrm="WRM Year 2 · Autumn Block 2 · Step 6",
+    prereq=[
+        dict(q=big("6 + {B} = 10"), a="4", slide="6 + ___ = 10"),
+        dict(q=big("10 + 3 = {B}"), a="13", slide="10 + 3 = ___"),
+        dict(q=big("5 = 2 + {B}"), a="3", slide="5 = 2 + ___"),
+    ],
+    intro=dict(
+        vocab=[("make 10", "fill a ten frame: 10 in all"), ("number bond", "2 numbers that make a number: 8 and 2 make 10"),
+               ("partition", "split a number into parts")],
+        svg=frames(8, 5),
+        rule="Fill the ten frame first. Then add the rest.",
+        stem="I partition ___ into ___ and ___. ___ + ___ = 10. 10 + ___ = ___.",
+    ),
+    ido=[
+        dict(prompt="8 + 5. Fill the ten frame first.", svg=frames(8, 5), work=mk(8), a="2; 3; 13",
+             notes="8 red. 2 blue fill the frame: 10. 3 blue are left: 10 + 3 = 13."),
+        dict(prompt="9 + 4. Jump to 10 first.", svg=nlj(9, 13, [(9, 10, "+1"), (10, 13, "+3")], w=300, fs=38),
+             work=frs("4 = 1 + {B}", "9 + 4 = {B}"), a="3; 13", notes="9 needs 1 to make 10. 4 is 1 and 3. 10 + 3 = 13."),
+    ],
+    wedo=[
+        dict(prompt="7 + 6. Fill the ten frame first.", svg=frames(7, 6), work=mk(7), a="3; 3; 13"),
+        dict(prompt="Fill in the blank.", work=big("9 + 7 is the same as 10 + {B}") + big("8 + 6 is the same as 10 + {B}"), a="6; 4"),
+        dict(prompt="Circle True or False.", work=tf_rows("8 + 6 = 10 + 5", "9 + 3 = 10 + 2"), a="False: 8 + 6 = 10 + 4. True."),
+    ],
+    youdo=[
+        dict(stars=1, prompt="9 + 3. Fill the ten frame first.", svg=frames(9, 3), work=mk(9), a="1; 2; 12"),
+        dict(stars=1, prompt="6 + 5. Fill the ten frame first.", svg=frames(6, 5), work=mk(6), a="4; 1; 11"),
+        dict(stars=1, prompt="Complete.", svg=nlj(8, 15, [(8, 10, "+2"), (10, 15, "+5")], w=400, fs=34), work=fr("8 + 7 = {B}"), a="15"),
+        dict(stars=2, prompt="Fill in the blank.", work=big("7 + 5 is the same as 10 + {B}") + big("9 + 8 is the same as 10 + {B}"), a="2; 7"),
+        dict(stars=2, prompt="Add. Make 10 to help.", svg=cg([" 9", " 5", "??"], n=2, lines=(1,), op={1: "+"}, cw=70, rh=70, fs=46),
+             a="14"),
+        dict(stars=2, prompt="Circle all that make 13.", work=mc(["9 + 4", "8 + 5", "7 + 5", "6 + 7"]), a="a), b) and d). 7 + 5 = 12."),
+        dict(stars=3, prompt="There are 9 red cars and 5 blue cars. Then 2 more cars come. How many cars are there now?",
+             work=frs("9 + 5 = {B}", "{B} + 2 = {B}"), a="14; 14 + 2 = 16. 16 cars.", multistep=True),
+        dict(stars=3, prompt="Which is easier to add: 9 + 6 or 10 + 5? Explain.",
+             work=frs("9 + 6 = {B}", "10 + 5 = {B}") + lines(1), a="15; 15. 10 + 5 is easier: 10 and 5 is 15. They are the same."),
+    ],
+    exit=[
+        dict(wide=True, prompt="Make 10 to add 8 + 5.", work=mk(8), a="2; 3; 13"),
+        dict(wide=True, prompt="Fill in the blank.", work=big("9 + 7 is the same as 10 + {B}"), a="6"),
+    ],
+)
+L["student_intro"] = "In this lesson we will add by making 10 first. Then we add the rest."
+L["guide_src"] = "Guide D · WRM Y2 · Autumn · Block 2 · Step 6 · Add by making 10"
+L["guide_url"] = "https://drive.google.com/file/d/1f2hOHspCZuDQe3CxXYari9x7wMxaC7_m/view"
+L["guide"] = guide(
+    one="Add two 1-digit numbers by making 10 first: fill one number up to 10, then add what is left: “I partition ___ into ___ and ___ to make 10, then add the rest.”",
+    dnm="10 + 5 is easier than 8 + 7, and they are the same. Split the SECOND number to fill the first up to 10.",
+    model="Two ten frames: fill the first frame, the rest go in the second. Then a number line with a jump to 10.",
+    avoid="Counting on in 1s on fingers; splitting the number the wrong way (8 + 5 as 4 + 1).",
+    strands=["doubles (fluency)", "number bonds to 10 (last week)", "place value (last month)", "subtract (last term)"],
+    checks=["6 + 4 = 10.", "10 + 3 = 13.", "5 = 2 + 3."],
+    gate="if a student does not know the bonds to 10, run the TA pre-teach first with a ten frame.",
+    vocab=[("make 10", "fill a ten frame: 10 in all"), ("number bond", "2 numbers that make a number"), ("partition", "split a number into parts")],
+    words=["“How many more to make 10?”", "“How many are left?”", "“Why is 10 + 3 easy?”"],
+    routine="Fill the frame → say the bond → count what is left → 10 + the rest.",
+    route=["8 + 5 on 2 ten frames: 2 fill the frame, 3 are left: 13.", "9 + 4 on a number line: +1 to 10, then +3.",
+           "Say it as 10 + ___: 9 + 7 is the same as 10 + 6.", "Which is easier: 9 + 6 or 10 + 5?"],
+    ido_watch=["<b>Counts all 13 counters one by one:</b> “The frame is full. That is 10. Count on: 11, 12, 13.”",
+               "<b>Splits 4 as 2 and 2:</b> “9 needs how many to make 10? 1.”"],
+    talk="Partner A says: “7 needs 3 to make 10.” Partner B says: “3 are left. 10 + 3 = 13.” Swap.",
+    wedo_watch=["<b>Writes 10 + 7 for 9 + 7:</b> “Move 1 to fill the frame. How many are left?”", "<b>Circles True for 8 + 6 = 10 + 5:</b> “Fill the frame: 2 move. How many are left?”"],
+    stuck="Go back to real ten frames and counters. Move the counters one at a time to fill the frame.",
+    indep="Check every student's first ★ problem within 2 minutes. Ten frames and counters on the tables.",
+    skip="Protect: the ten frame problems (★) and the “same as 10 + ___” sentences. Leave the Explain problem if needed.",
+    exits=["2, 3, 13. Shows: partitions to make 10, then adds the rest.", "6. Shows: knows 9 + 7 is the same as 10 + 6."],
+    show="True or false: 8 + 6 = 10 + 5. “How do you know?” (False: 8 + 6 = 10 + 4.)",
+    stems="“___ needs ___ to make 10.” “___ are left.” “___ + ___ is the same as 10 + ___.”",
+    support="Ten frames (2 per student), 2 colors of counters, a 0 to 20 number line, a part-whole mat.",
+)
+finish_warm(L, WARM4, "Counters for box 1; a ten frame for box 2; rods and cubes for box 3; a number line for box 4.")
+L["learn_guide"] = gd(intro="In this part we learn 3 words: make 10, number bond, partition.",
+                      point="A full ten frame is 10. When we fill it first, the rest is easy to add: 10 + 3 is 13. So 8 + 5 is the same as 10 + 3.",
+                      ell="Point to the full frame: “make 10”. Split 5 counters into 2 and 3: “partition”. Choral, partner, alone.",
+                      student="“8 needs 2 to make 10. 3 are left. 10 + 3 = 13.”",
+                      tier2="Real ten frames and 2 colors of counters. Move 1 counter at a time into the first frame.",
+                      watch="Students who count all from 1. Response: “The frame is full: 10. Count on from 10.”")
+
+attach(L, {
+    "prereq": [
+        N("In this problem we find a bond to 10.", "6 and 4 make 10: 4 spaces are empty in the frame.", ["Show 6 on a ten frame.", "Count the empty spaces: 4.", "Write 4."],
+          "Frame: “6 and ___ make 10.”", "Ten frame with 6 counters.", "Writing 16. Response: “Count the empty spaces.”", tools=[TF_T(6)]),
+        N("In this problem we add 10 and ones.", "10 + 3 is 1 ten and 3 ones: 13.", ["Say 10.", "Count on 3: 11, 12, 13.", "Write 13."],
+          "Frame: “10 + 3 = ___.”", "A full frame and 3 more.", "Writing 103. Response: “10 and 3 is 13.”", tools=[TF_T(10, 3)]),
+        N("In this problem we partition 5.", "5 is 2 and 3: the parts make the whole.", ["Start at 2.", "Count on to 5: 3.", "Write 3."],
+          "Frame: “5 is 2 and ___.”", "5 cubes; break off 2.", "Writing 7. Response: “The parts make 5.”",
+          stuck="Gate: if bonds to 10 are not secure, run the TA pre-teach.", tools=[PW_T(5, [2, "?"])]),
+    ],
+    "ido": [
+        N("In this problem we fill the ten frame.", "8 needs 2 more to fill the frame. Then 3 are left. 10 and 3 is 13.",
+          ["Show 8 red.", "Move 2 blue to fill the frame.", "3 blue are left.", "10 + 3 = 13."],
+          "Point to the full frame. Frame: “8 needs 2 to make 10.”", "Real ten frames; move 1 counter at a time.",
+          "Counting all from 1. Response: “The frame is full: 10.”", say="“How many more to make 10?”", tools=[TF_T(8, 5)]),
+        N("In this problem we jump to 10.", "9 needs 1 to make 10, so 4 splits into 1 and 3.",
+          ["Jump +1 to 10.", "4 = 1 + 3.", "Jump +3 to 13.", "Write 13."], "Frame: “I add 1 to get to 10. Then I add 3 more.”",
+          "A number line with every number.", "Jumping 4 from 10 (14). Response: “We used 1 already. How many are left?”",
+          say="“How many are left?”", tools=[NL_T(0, 20, 1, jumps=[[9, 10, "+1"], [10, 13, "+3"]])]),
+    ],
+    "wedo": [
+        N("In this problem we add 7 and 6.", "7 needs 3 to make 10; 6 is 3 and 3, so 10 + 3 = 13.", ["7 + 3 = 10.", "3 are left.", "10 + 3 = 13."],
+          "Partners say the 2 steps.", "Ten frames.", "Writing 10 + 6. Response: “3 moved. How many are left?”", tools=[TF_T(7, 6)]),
+        N("In this problem we say it as 10 + ___.", "9 + 7: 1 moves to fill the 10, 6 are left: 10 + 6. 8 + 6: 2 move, 4 are left: 10 + 4.",
+          ["How many fill the 10?", "How many are left?", "Write the number left."], "Frame: “9 + 7 is the same as 10 + ___.”",
+          "Ten frames: 9 and 7.", "Writing 7. Response: “1 moved. How many are left?”", tools=[TF_T(9, 7)]),
+        N("In this problem we check 2 facts.", "8 + 6: 2 fill the frame, 4 are left: 10 + 4, not 10 + 5. 9 + 3: 1 fills, 2 are left: 10 + 2.",
+          ["Fill the frame.", "Count what is left.", "Circle False, then True."], "Frame: “It is false because ___.”",
+          "Ten frames.", "Circling True for 8 + 6 = 10 + 5. Response: “Both sides must be the same: 14 and 15?”", tools=[TF_T(8, 6)]),
+    ],
+    "youdo": [
+        N("In this problem we fill the ten frame.", "9 needs 1; 3 is 1 and 2: 10 + 2 = 12.", ["9 + 1 = 10.", "2 are left.", "10 + 2 = 12."],
+          "Frame: “9 needs ___ to make 10.”", "Ten frames.", "Writing 13. Response: “1 moved. How many are left?”", tell="“Fill the frame first.”", tools=[TF_T(9, 3)]),
+        N("In this problem we fill the ten frame.", "6 needs 4; 5 is 4 and 1: 10 + 1 = 11.", ["6 + 4 = 10.", "1 is left.", "10 + 1 = 11."],
+          "Frame: “6 needs ___ to make 10.”", "Ten frames.", "Writing 10 + 5. Response: “4 moved. How many are left?”", tell="“Count the empty spaces.”", tools=[TF_T(6, 5)]),
+        N("In this problem we read 2 jumps.", "8 + 2 = 10, then 5 more: 15.", ["Read +2 to 10.", "Read +5.", "Write 15."],
+          "Frame: “I add 2 to get to 10.”", "Point to each jump.", "Writing 7. Response: “Read the end of the jumps.”", tell="“Look where the jumps stop.”",
+          tools=[NL_T(0, 20, 1, jumps=[[8, 10, "+2"], [10, 15, "+5"]])]),
+        N("In this problem we write 10 + ___.", "7 + 5: 3 fill the 10, 2 are left. 9 + 8: 1 fills the 10, 7 are left.", ["How many fill the 10?", "How many are left?"],
+          "Frame: “___ + ___ is the same as 10 + ___.”", "Ten frames.", "Writing 5 (the second number). Response: “Some moved. How many are left?”",
+          tell="“Some go to fill the 10.”", tools=[TF_T(7, 5)]),
+        N("In this problem we add in a column.", "9 + 5: 9 needs 1 to make 10, 4 are left: 14. Write 1 ten and 4 ones.", ["9 + 1 = 10.", "4 are left: 14.", "Write 1 in tens, 4 in ones."],
+          "Frame: “9 + 5 = ___.”", "Ten frames beside the column.", "Writing 14 in the ones box. Response: “1 ten, 4 ones: 1 digit in each box.”",
+          tell="“1 digit in each box.”", tools=[COL_T("+", 9, 5)]),
+        N("In this problem we circle all that make 13.", "9 + 4 = 10 + 3, 8 + 5 = 10 + 3, 6 + 7 = 10 + 3. 7 + 5 = 10 + 2 = 12.",
+          ["Make 10 for each.", "Is it 10 + 3?", "Circle a), b) and d)."], "Frame: “___ + ___ = 10 + 3.”", "Ten frames.", "Circling only one. Response: “Check every one.”",
+          tell="“Check all 4.”", tools=[TF_T(9, 4)]),
+        N("In this problem we add 3 numbers.", "9 + 5 makes 10 + 4 = 14. Then 2 more: 16.", ["9 + 5 = 14.", "14 + 2 = 16.", "16 cars."],
+          "Pre-teach “then 2 more come”. Frame: “There are ___ cars now.”", "Counters: red, blue, then 2 more.",
+          "Adding only 9 + 5. Response: “More cars came.”", tell="“Do 1 step at a time.”", reveals="Makes 10 in a story. Skip if overloaded.", tools=[TF_T(9, 5)]),
+        N("In this problem we explain.", "9 + 6 is the same as 10 + 5: both are 15. 10 + 5 is easier because we just say 15.",
+          ["9 + 6 = 15.", "10 + 5 = 15.", "Say why 10 + 5 is easier."], "Frame: “10 + 5 is easier because ___.”", "Ten frames for both.",
+          "Saying they are different. Response: “Count both. Are they the same?”", tell="“Work out both first.”",
+          reveals="Sees why making 10 helps. Skip if overloaded.", tools=[TF_T(9, 6)]),
+    ],
+    "exit": [
+        N("In this problem we make 10 to add.", "8 needs 2, 3 are left: 13.", ["8 + 2 = 10, 10 + 3 = 13."], "Read the question aloud.",
+          "Read aloud; no prompting.", "Writing 10 + 5. Note it.", reveals="Partitions to make 10."),
+        N("In this problem we fill in the blank.", "1 fills the 10, 6 are left: 10 + 6.", ["9 + 1 = 10, 6 left."], "Read the question aloud.",
+          "Read aloud.", "Writing 7. Note it.", reveals="Knows 9 + 7 is the same as 10 + 6."),
+    ],
+})
