@@ -620,6 +620,12 @@ BANK = [
     E("point", "Geometry", "G4", "An exact place, shown with a dot.", ["Point ___ is on the line."], "نقطة", "nuqta", "check", syn=["points", "endpoint"],
       pl=[("points", "نقاط", "niqat")]),
     # Problem solving
+    E("cube number", "Multiply and divide", "G5", "A number times itself 3 times: 2 × 2 × 2 = 8.", ["___ is a cube number because ___ × ___ × ___ = ___."], "عدد مكعب", "'adad muka''ab", "check",
+      syn=["cube numbers"]),
+    E("cubed", "Multiply and divide", "G5", "Multiplied by itself 3 times: 2 cubed = 2 × 2 × 2.", ["___ cubed is ___ × ___ × ___ = ___."], "تكعيب", "tak'ib", "check",
+      syn=["to the power of 3"]),
+    E("negative number", "Counting", "G5", "A number less than 0, like −3.", ["___ is a negative number because it is less than 0."], "عدد سالب", "'adad salib", "check",
+      syn=["negative numbers", "negative"]),
     E("of", "Multiply and divide", "G1", "Times: 1/2 of 6 is 1/2 × 6.", ["___ of ___ is ___."], "من", "min", "check"),
     E("because", "Problem solving", "PK", "The reason why.", ["I know because ___."], "لأن", "li'anna", "check"),
     E("notice", "Problem solving", "PK", "Look and see.", ["I notice ___."], "ملاحظة", "mulahaza", "check"),
@@ -680,6 +686,7 @@ BANK += [
     A("in order", "order", "بالترتيب", "bit-tartib", "sure"),
     A("endpoint", "point", "نقطة النهاية", "nuqtat an-nihaya"),
     A("piece", "part", "قطعة", "qit'a", "sure"),
+    A("negative", "negative number", "سالب", "salib"),
 ]
 for _e in BANK:
     if _e["alias_of"]:
@@ -725,7 +732,8 @@ AR_SAME = {
     "°": "degree", "how long": "elapsed time", "vertex (vertices)": "vertex",
     "meter (m)": "meter", "centimeter (cm)": "centimeter", "millimeter (mm)": "millimeter", "kilometer (km)": "kilometer",
     "gram (g)": "gram", "kilogram (kg)": "kilogram", "liter (l)": "liter", "milliliter (ml)": "milliliter",
-    "rectilinear": "rectilinear shape", "rest": "left (remaining)",
+    "rectilinear": "rectilinear shape", "cube numbers": "cube number", "negative numbers": "negative number",
+    "to the power of 3": "cubed", "rest": "left (remaining)",
     "1st": "first (position)", "2nd": "second (position)", "3rd": "third (position)", "4th": "fourth (position)",
     "5th": "fifth (position)", "6th": "sixth (position)", "7th": "seventh (position)", "8th": "eighth (position)",
     "9th": "ninth (position)", "10th": "tenth (position)",

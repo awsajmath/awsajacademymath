@@ -717,9 +717,11 @@ def with_workspace(cell, avail=66):
 
 def _cell(p, n, cls='', stars=None):
     wa = str(p.get('a') or '')
-    if isinstance(p.get('work'), str) and re.search(r'[A-Za-z]{3,}', wa) and not re.search(r'\d', wa) and len(BOXRE_ALL.findall(p['work'])) >= 1:
+    expr = bool(re.search(r'[A-Za-z]', wa) and re.search(r'[+\u2212×÷=-]|\d[a-z]\b', wa))       # "2x + 3"
+    if isinstance(p.get('work'), str) and (expr or (re.search(r'[A-Za-z]{3,}', wa) and not re.search(r'\d', wa))) and len(BOXRE_ALL.findall(p['work'])) == 1:
         words = [w for w in re.split(r'[,;/·]|\band\b|\bor\b', wa) if w.strip()]
         n = max(len(w.strip()) for w in words) if words else len(wa)
+        if expr: n = len(wa.strip())
         p = dict(p, work=re.sub(r'<span class="box( sm)?"></span>', lambda m: f'<span class="box{m.group(1) or ""}" data-aw="{min(n, 14)}"></span>', p['work']))
     ms = is_multistep(p)                                   # (before work=True is cleared: it is the multi-step flag)
     if p.get('work') is True: p = dict(p, work='', multistep=True)
@@ -1076,8 +1078,8 @@ def _answers(cell, grade, avail, wr=.72, floor=False):
             nb = len(_BOXT.findall(u))
             bwf = max(bw, 1.5 * H_ / F) if nb else bw               # landscape boxes: at least 1.5 x the grade's height
             aw0 = max([int(x) for x in re.findall(r'data-aw="(\d+)"', u)] or [0])
-            if aw0: bwf = max(bwf, aw0 * .52 + .6)                   # a word answer: as wide as the word
-            u = _BOXT.sub(lambda b: f'<span class="box{b.group(1) or ""}" style="width:{max(bw, int(b.group(2)) * .52 + .6) if b.group(2) else bw:.2f}em"></span>', u.strip())
+            if aw0: bwf = max(bwf, aw0 * .52 + .6, 2.5 * H_ / F)     # a word or expression answer: wide, at least 2.5 x the box height
+            u = _BOXT.sub(lambda b: f'<span class="box{b.group(1) or ""}" style="width:{max(bw, int(b.group(2)) * .52 + .6, 2.5 * H_ / F) if b.group(2) else bw:.2f}em"></span>', u.strip())
             aw = max([int(x) for x in re.findall(r'data-aw="(\d+)"', ''.join(re.findall(r'<span class="box[^>]*>', u)))] or [0])
             FD = .5 * H_ / .725 * 1.03                               # digits at least half the box height (cap height .725)
             _nobox = re.sub(r'<span class="box[^"]*"[^>]*></span>', '', u.strip()).rstrip('.?! ')
