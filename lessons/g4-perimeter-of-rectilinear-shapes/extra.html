@@ -293,7 +293,8 @@ body.fillg .cell.hasgrid > p.ans, body.fillg .cell.hasgrid > .frame { margin-top
   background-size: var(--csq) var(--csq); background-position: -0.3mm -0.3mm; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
 .checkrow .cell.calcA { min-height: 0; }
 /* Q4: answer boxes are tall: at least the grade's box height (ANS_H), width fitted to the answer */
-.box, .box.sm { height: calc(var(--ah) * var(--k)); min-width: calc(1.5 * var(--ah) * var(--k)); }
+.box, .box.sm { height: calc(var(--ah) * var(--k)); min-width: calc(1.5 * var(--ah) * var(--k)); flex: none; }
+p.choices, .cell p:not(.ans) { flex-wrap: wrap; }
 .frame .box { min-width: calc(1.5 * var(--ah) * var(--k)); }
 body { --ah: 15mm; } body.g3 { --ah: 16mm; } body.g2 { --ah: 17mm; } body.g1 { --ah: 18mm; } body.gk { --ah: 20mm; } body.gpk { --ah: 22mm; }
 /* Q6: an exit ticket taller than half a page is made a little smaller first */

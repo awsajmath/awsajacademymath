@@ -74,7 +74,7 @@ def loose(total, r=15, gap=6, per=10, col=RED):
 
 # ---------------------------------------------------------------- number lines
 def nline(lo, hi, step, label_every=None, dp=None, w=680, fs=30, arrows=(), boxes=(), mid=None, jumps=None, hl=None,
-          top=78, letters=(), ends_only=False, label_list=None, minor=None):
+          top=None, letters=(), ends_only=False, label_list=None, minor=None):
     """a general number line from lo to hi with a mark every `step`; numbers on every `label_every` (default every
     mark), written with a true minus sign and dp decimal places. arrows: [(value, text)] a red arrow down onto the
     value with the text above it. boxes: values whose number is an empty box. mid: a value drawn as a tall dashed blue
@@ -82,7 +82,9 @@ def nline(lo, hi, step, label_every=None, dp=None, w=680, fs=30, arrows=(), boxe
     hl: (a, b) a thick green band on the line from a to b. letters: [(value, letter)] a letter above a point."""
     label_every = label_every or step
     n = int(round((hi - lo) / step))
-    x0, x1 = 34, w - 34
+    edge = max(34, max(len(num(lo, dp)), len(num(hi, dp))) * fs * 0.3 + 10)
+    x0, x1 = edge, w - edge
+    top = top or (fs * 2 + 34 if (arrows and any(t for _, t in arrows)) or letters else (64 if jumps or arrows else 40))
     unit = (x1 - x0) / (hi - lo)
     X = lambda v: x0 + (v - lo) * unit
     y = top

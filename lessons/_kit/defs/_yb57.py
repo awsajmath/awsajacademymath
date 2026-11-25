@@ -261,7 +261,7 @@ def _tick(x1, y1, x2, y2, k=1, L=11):
     return b
 
 
-def pshape(kind, s=110, fill=None, ticks=False, labels=None, unit="cm", fs=30, sw=4, write=False, i=0, pad=None, out=None):
+def pshape(kind, s=110, fill=None, ticks=False, labels=None, unit="cm", fs=30, sw=4, write=False, i=0, pad=None, out=None, inner=()):
     """one polygon: kind = a PTS name, 'pentagon' / 'hexagon' / 'heptagon' / 'octagon' (regular), 'curved_tri'
     (2 straight sides and 1 curved side), 'open' (not closed) or a list of points. s = pixels per unit.
     ticks: equal-side marks on every side (regular shapes). labels: one length per side (None = no label) written
@@ -279,14 +279,19 @@ def pshape(kind, s=110, fill=None, ticks=False, labels=None, unit="cm", fs=30, s
         b = f'<circle cx="{14 + s * .65:.1f}" cy="{14 + s * .65:.1f}" r="{s * .65:.1f}" fill="{fill}" stroke="{INK}" stroke-width="{sw}"/>'
         return svgw(28 + s * 1.3, 28 + s * 1.3, b, write)
     pts = kind if isinstance(kind, list) else (reg_pts(NSIDES[kind]) if kind in NSIDES else PTS[kind])
-    lab_pad = (fs * 2.6 if labels else 0)
+    mlen = max((len(f"{l} {unit}") for l in (labels or []) if l is not None), default=0)
+    lab_pad = (fs * 0.62 * mlen + fs * 0.9 if labels else 0)
+    pady = 14 + (fs * 1.7 if labels else 0)
     pad = pad if pad is not None else 14 + lab_pad
-    P = [(pad + x * s, pad + y * s) for x, y in pts]
+    P = [(pad + x * s, pady + y * s) for x, y in pts]
     n = len(P)
     b = (f'<polygon points="{" ".join(f"{x:.1f},{y:.1f}" for x, y in P)}" fill="{fill}" stroke="{INK}" stroke-width="{sw}" '
          f'stroke-linejoin="round"/>')
+    for (ax, ay), (bx, by) in inner:
+        b += (f'<line x1="{pad + ax * s:.1f}" y1="{pady + ay * s:.1f}" x2="{pad + bx * s:.1f}" y2="{pady + by * s:.1f}" stroke="{INK}" '
+              f'stroke-width="3" stroke-dasharray="9 7"/>')
     cx = sum(p[0] for p in P) / n if out is None else pad + out[0] * s
-    cy = sum(p[1] for p in P) / n if out is None else pad + out[1] * s
+    cy = sum(p[1] for p in P) / n if out is None else pady + out[1] * s
     for j in range(n):
         (x1, y1), (x2, y2) = P[j], P[(j + 1) % n]
         if ticks:
@@ -297,10 +302,10 @@ def pshape(kind, s=110, fill=None, ticks=False, labels=None, unit="cm", fs=30, s
             nx, ny = -(y2 - y1) / d, (x2 - x1) / d
             if (mx - cx) * nx + (my - cy) * ny < 0: nx, ny = -nx, -ny
             t = f"{labels[j]} {unit}" if unit and not str(labels[j]).endswith(unit) else str(labels[j])
-            off = fs * 0.4 + 10 + abs(nx) * fs * 0.62 * len(t) / 2
-            b += T(mx + nx * off, my + ny * (fs * 0.5 + 10) + fs * 0.36, t, fs)
+            off = fs * 0.45 + 16 + abs(nx) * fs * 0.62 * len(t) / 2
+            b += T(mx + nx * off, my + ny * (fs * 0.62 + 14) + fs * 0.36, t, fs)
     Wd = max(p[0] for p in P) + pad
-    Hd = max(p[1] for p in P) + pad
+    Hd = max(p[1] for p in P) + pady
     return svgw(Wd, Hd, b, write)
 
 

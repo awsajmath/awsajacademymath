@@ -135,7 +135,7 @@
    "path": "lessons/g1-choose-notes-and-coins/",
    "sheet": "lessons/g1-choose-notes-and-coins/sheet.pdf",
    "extra": "lessons/g1-choose-notes-and-coins/extra.pdf",
-   "slides": 21,
+   "slides": 20,
    "wrm": "WRM Year 2 · Spring Block 1 · Step 4",
    "ccss": "2.MD.C.8"
   },
@@ -463,6 +463,17 @@
    "ccss": "3.OA.A.2"
   },
   {
+   "id": "G1_Make_tally_charts",
+   "grade": "G1",
+   "title": "Make tally charts",
+   "path": "lessons/g1-make-tally-charts/",
+   "sheet": "lessons/g1-make-tally-charts/sheet.pdf",
+   "extra": "lessons/g1-make-tally-charts/extra.pdf",
+   "slides": 19,
+   "wrm": "WRM Year 2 · Summer Block 3 · Step 1",
+   "ccss": "1.MD.C.4"
+  },
+  {
    "id": "G1_Make_the_same_amount",
    "grade": "G1",
    "title": "Make the same amount (riyals and dirhams)",
@@ -785,7 +796,7 @@
    "path": "lessons/g2-add-and-subtract-capacity-and-volume/",
    "sheet": "lessons/g2-add-and-subtract-capacity-and-volume/sheet.pdf",
    "extra": "lessons/g2-add-and-subtract-capacity-and-volume/extra.pdf",
-   "slides": 20,
+   "slides": 19,
    "wrm": "WRM Year 3 · Spring Block 4 · Step 11",
    "ccss": "3.MD.A.2"
   },
@@ -971,7 +982,7 @@
    "path": "lessons/g2-divide-a-2-digit-number-by-a-1-digit-number-with-remainders/",
    "sheet": "lessons/g2-divide-a-2-digit-number-by-a-1-digit-number-with-remainders/sheet.pdf",
    "extra": "lessons/g2-divide-a-2-digit-number-by-a-1-digit-number-with-remainders/extra.pdf",
-   "slides": 18,
+   "slides": 19,
    "wrm": "WRM Year 3 · Spring Block 1 · Step 9",
    "ccss": "3.OA.A.2, 4.NBT.B.6"
   },
@@ -2288,6 +2299,17 @@
    "ccss": "3.MD.D.8"
   },
   {
+   "id": "G3_Perimeter_on_a_grid",
+   "grade": "G3",
+   "title": "Perimeter on a grid",
+   "path": "lessons/g3-perimeter-on-a-grid/",
+   "sheet": "lessons/g3-perimeter-on-a-grid/sheet.pdf",
+   "extra": "lessons/g3-perimeter-on-a-grid/extra.pdf",
+   "slides": 22,
+   "wrm": "WRM Year 4 · Spring Block 2 · Step 3",
+   "ccss": "3.MD.D.8"
+  },
+  {
    "id": "G3_Plot_coordinates",
    "grade": "G3",
    "title": "Plot coordinates",
@@ -2363,12 +2385,24 @@
    "ccss": "Enrichment (UK curriculum, no CCSS)"
   },
   {
+   "id": "G3_Round_to_the_nearest_1000",
+   "grade": "G3",
+   "title": "Round to the nearest 1,000",
+   "path": "lessons/g3-round-to-the-nearest-1000/",
+   "sheet": "lessons/g3-round-to-the-nearest-1000/sheet.pdf",
+   "extra": "lessons/g3-round-to-the-nearest-1000/extra.pdf",
+   "slides": 21,
+   "wrm": "WRM Year 4 · Autumn Block 1 · Step 16",
+   "ccss": "3.NBT.A.1, 4.NBT.A.3"
+  },
+  {
    "id": "G3_Round_to_the_nearest_10",
    "grade": "G3",
    "title": "Round to the nearest 10",
    "path": "lessons/g3-round-to-the-nearest-10/",
    "sheet": "lessons/g3-round-to-the-nearest-10/sheet.pdf",
-   "slides": 17,
+   "extra": "lessons/g3-round-to-the-nearest-10/extra.pdf",
+   "slides": 24,
    "wrm": "WRM Year 4 · Autumn Block 1 · Step 14",
    "ccss": "3.NBT.A.1"
   },
@@ -2378,7 +2412,8 @@
    "title": "Round to the nearest 10, 100 or 1,000",
    "path": "lessons/g3-round-to-the-nearest-10-100-or-1000/",
    "sheet": "lessons/g3-round-to-the-nearest-10-100-or-1000/sheet.pdf",
-   "slides": 17,
+   "extra": "lessons/g3-round-to-the-nearest-10-100-or-1000/extra.pdf",
+   "slides": 20,
    "wrm": "WRM Year 4 · Autumn Block 1 · Step 17",
    "ccss": "3.NBT.A.1, 4.NBT.A.3"
   },
@@ -2388,7 +2423,8 @@
    "title": "Round to the nearest 100",
    "path": "lessons/g3-round-to-the-nearest-100/",
    "sheet": "lessons/g3-round-to-the-nearest-100/sheet.pdf",
-   "slides": 17,
+   "extra": "lessons/g3-round-to-the-nearest-100/extra.pdf",
+   "slides": 22,
    "wrm": "WRM Year 4 · Autumn Block 1 · Step 15",
    "ccss": "3.NBT.A.1"
   },
@@ -2601,9 +2637,9 @@
    "title": "Angles are additive: find an unknown angle in a decomposed angle",
    "path": "lessons/g4-angles-are-additive-find-an-unknown-angle-in-a-decomposed-angle/",
    "sheet": "lessons/g4-angles-are-additive-find-an-unknown-angle-in-a-decomposed-angle/sheet.pdf",
-   "extra": "lessons/g4-angles-are-additive-find-an-unknown-angle-in-a-decomposed-angle/extra.pdf",
-   "slides": 17,
-   "wrm": "Custom CCSS lesson · #31",
+   "extra": null,
+   "slides": 16,
+   "wrm": "Custom CCSS lesson · #45",
    "ccss": "4.MD.C.7"
   },
   {
@@ -2676,6 +2712,17 @@
    "slides": 16,
    "wrm": "WRM Year 5 · Summer Block 5 · Step 3",
    "ccss": "4.MD.A.1, 5.MD.A.1"
+  },
+  {
+   "id": "G4_Cube_numbers",
+   "grade": "G4",
+   "title": "Cube numbers",
+   "path": "lessons/g4-cube-numbers/",
+   "sheet": "lessons/g4-cube-numbers/sheet.pdf",
+   "extra": "lessons/g4-cube-numbers/extra.pdf",
+   "slides": 17,
+   "wrm": "WRM Year 5 · Autumn Block 3 · Step 7",
+   "ccss": "6.EE.A.1"
   },
   {
    "id": "G4_Customary_capacity",
@@ -2978,6 +3025,17 @@
    "slides": 17,
    "wrm": "WRM Year 5 · Spring Block 1 · Step 3",
    "ccss": "4.NBT.B.5"
+  },
+  {
+   "id": "G4_Multiply_4digit_by_2digit",
+   "grade": "G4",
+   "title": "Multiply a 4-digit number by a 2-digit number",
+   "path": "lessons/g4-multiply-a-4-digit-number-by-a-2-digit-number/",
+   "sheet": "lessons/g4-multiply-a-4-digit-number-by-a-2-digit-number/sheet.pdf",
+   "extra": "lessons/g4-multiply-a-4-digit-number-by-a-2-digit-number/extra.pdf",
+   "slides": 18,
+   "wrm": "WRM Year 5 · Spring Block 1 · Step 5",
+   "ccss": "5.NBT.B.5"
   },
   {
    "id": "G4_Multiply_divide_multiples_of_10_basic_facts",
@@ -3684,8 +3742,8 @@
    "title": "Substitution",
    "path": "lessons/g5-substitution/",
    "sheet": "lessons/g5-substitution/sheet.pdf",
-   "extra": null,
-   "slides": 16,
+   "extra": "lessons/g5-substitution/extra.pdf",
+   "slides": 17,
    "wrm": "WRM Year 6 · Spring Block 2 · Step 4",
    "ccss": "5.OA.A.2, 6.EE.A.2.C"
   },

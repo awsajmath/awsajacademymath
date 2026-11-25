@@ -31,7 +31,7 @@ WARM4 = [
 
 L = dict(
     id="G2_Collect_and_represent_data", warm_h=30, check_h=46,
-    tools=["counters", "grid", "numberline", "objects"],
+    tools=["tally", "pictogram", "barchart", "counters", "numberline", "objects"],
     grade="Grade 2",
     title="Collect and represent data",
     ican="I can collect data in a tally chart and show it in a graph.",
@@ -148,8 +148,8 @@ attach(L, {
         N("In this problem there are 2 questions.", "In all: 5 + 3 + 6 = 14. How many more: 6 − 3 = 3.", ["1. Add all the rows: 14.", "2. Compare Jump and Run: 6 − 3 = 3."],
           "Frame: “14 children in all. 3 more chose Jump.”", "Match Jump and Run circles 1 to 1; count the extra.", "Adding 6 + 3 for how many more. Response: “Compare: match them.”",
           tools=[{"k": "barchart", "mode": "picture", "cats": ["Swim", "Run", "Jump"], "vals": [5, 3, 6], "key": 1, "unit": "child"}, NL(0, 15)]),
-        N(tools=[{"k": "barchart", "mode": "picture", "cats": ["Bus", "Car"], "vals": [3, 5], "key": 1, "unit": "child"}], "In this problem we check Dev's idea.", "A key tells what 1 picture means for the whole graph. One key is enough.", ["Read Dev's words.", "Look at the key.", "Circle False."],
-          "Frame: “One key is for the whole graph.”", "Point to the key, then each row.", "Circling True. Response: “Does a circle mean 1 child in every row?”"),
+        N("In this problem we check Dev's idea.", "A key tells what 1 picture means for the whole graph. One key is enough.", ["Read Dev's words.", "Look at the key.", "Circle False."],
+          "Frame: “One key is for the whole graph.”", "Point to the key, then each row.", "Circling True. Response: “Does a circle mean 1 child in every row?”", tools=[{"k": "barchart", "mode": "picture", "cats": ["Bus", "Car"], "vals": [3, 5], "key": 1, "unit": "child"}]),
     ],
     "youdo": [
         N("In this problem we show 8 in tally marks.", "8 is a group of 5 and 3 more.", ["1. Draw 4 marks.", "2. Draw the 5th across.", "3. Draw 3 more."],
@@ -175,8 +175,8 @@ attach(L, {
           tell="“Use the grid for your adding.”", reveals="Answers test-style questions from a picture graph. Skip if overloaded.", tools=[{"k": "barchart", "mode": "picture", "cats": ["Blue", "Yellow", "Green", "Red"], "vals": [6, 7, 5, 2], "key": 1, "unit": "vote"}, NL(0, 20)]),
     ],
     "exit": [
-        N(tools=[{"k": "tally", "n": 0}], "In this problem we show 13 in tally marks.", "2 groups of 5 and 3 more.", ["Make groups of 5."], "Read the question aloud.",
-          "Read aloud; no prompting.", "13 marks in a row. Note it.", reveals="Records in groups of 5."),
+        N("In this problem we show 13 in tally marks.", "2 groups of 5 and 3 more.", ["Make groups of 5."], "Read the question aloud.",
+          "Read aloud; no prompting.", "13 marks in a row. Note it.", reveals="Records in groups of 5.", tools=[{"k": "tally", "n": 0}]),
         N("In this problem we use the key.", "1 circle = 1 child, so 5 circles.", ["Read the key."], "Read the question aloud.",
           "Read aloud.", "Writing 1. Note it.", reveals="Uses the key to show a total."),
     ],

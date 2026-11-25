@@ -43,7 +43,7 @@ WARM4 = [
 
 L = dict(
     id="G1_Make_tally_charts", warm_h=30, check_h=46,
-    tools=["counters", "objects", "cube", "numbertrack"],
+    tools=["tally", "datatable", "counters", "objects", "cube", "numbertrack"],
     grade="Grade 1",
     title="Make tally charts",
     ican="I can make a tally chart. I draw 1 mark for each thing and count in 5s.",

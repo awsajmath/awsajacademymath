@@ -19,7 +19,7 @@ WARM4 = [
 
 L = dict(
     id="G1_Block_diagrams", warm_h=30, check_h=46,
-    tools=["cube", "counters", "barmodel", "grid"],
+    tools=["barchart", "tally", "cube", "counters", "barmodel"],
     grade="Grade 1",
     title="Block diagrams",
     ican="I can read a block diagram. I can shade a block diagram.",

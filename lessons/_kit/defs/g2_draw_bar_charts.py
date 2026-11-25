@@ -30,7 +30,7 @@ WARM4 = [
 
 L = dict(
     id="G2_Draw_bar_charts", warm_h=30, check_h=46,
-    tools=["grid", "numberline", "counters", "ruler"],
+    tools=["barchart", "datatable", "numberline", "counters", "ruler"],
     grade="Grade 2",
     title="Draw bar charts",
     ican="I can draw a bar graph from a table.",
@@ -175,9 +175,9 @@ attach(L, {
           tell="“Use the grid to add.”", reveals="Answers test-style questions from a bar graph. Skip if overloaded.", tools=[{"k": "barchart", "cats": ["Blue", "Yellow", "Green", "Red"], "vals": [6, 7, 5, 2], "step": 1, "max": 8}, NL(0, 20)]),
     ],
     "exit": [
-        N(tools=[{"k": "barchart", "cats": ["Apple", "Pear"], "vals": [3, 0], "step": 1, "max": 6}], "In this problem we draw one bar.", "The Pear bar reaches 5.", ["Use a ruler."], "Read the question aloud.", "Read aloud; no prompting.",
-          "Wrong height. Note it.", reveals="Draws a bar to the right height."),
-        N(tools=[{"k": "barchart", "cats": ["Red", "Blue"], "vals": [7, 4], "step": 1, "max": 8}], "In this problem we compare 2 bars.", "7 − 4 = 3 more.", ["Read both bars."], "Read the question aloud.", "Read aloud.",
-          "Writing 11 (adding). Note it.", reveals="Reads and compares bars."),
+        N("In this problem we draw one bar.", "The Pear bar reaches 5.", ["Use a ruler."], "Read the question aloud.", "Read aloud; no prompting.",
+          "Wrong height. Note it.", reveals="Draws a bar to the right height.", tools=[{"k": "barchart", "cats": ["Apple", "Pear"], "vals": [3, 0], "step": 1, "max": 6}]),
+        N("In this problem we compare 2 bars.", "7 − 4 = 3 more.", ["Read both bars."], "Read the question aloud.", "Read aloud.",
+          "Writing 11 (adding). Note it.", reveals="Reads and compares bars.", tools=[{"k": "barchart", "cats": ["Red", "Blue"], "vals": [7, 4], "step": 1, "max": 8}]),
     ],
 })

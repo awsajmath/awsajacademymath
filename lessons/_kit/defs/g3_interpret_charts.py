@@ -25,7 +25,7 @@ VOTES = dtable(["Color", "Votes"], [["Blue", 8], ["Yellow", 5], ["Green", 13], [
 
 L = dict(
     id="G3_Interpret_charts", warm_h=30, check_h=46,
-    tools=["bargraph", "picturegraph", "numberline", "fractionbar"],
+    tools=["barchart", "tally", "datatable", "numberline", "fractionbar"],
     grade="Grade 3",
     title="Interpret charts",
     ican="I can read the key of a picture graph and the scale of a bar graph.",
@@ -173,10 +173,10 @@ attach(L, {
           tell="“Tick each number you add.”", reveals="Adds a data set. Skip if overloaded.", tools=[{"k": "datatable", "cols": ["Votes"], "rows": ["Blue", "Yellow", "Green", "Red"], "data": [[8], [5], [13], [12]], "corner": "Color"}, {"k": "column", "op": "+", "a": 20, "b": 18}]),
     ],
     "exit": [
-        N(tools=[{"k": "barchart", "mode": "picture", "cats": ["Swim"], "vals": [8], "key": 2}], "In this problem we use a key of 2.", "4 circles, key 2: 8.", ["Read the key.", "Count in 2s."], "Read the question aloud.", "Read aloud; no prompting.",
-          "Writing 4. Note it.", reveals="Uses the key, not a symbol count."),
-        N(tools=[{"k": "barchart", "mode": "picture", "cats": ["Run", "Jump"], "vals": [6, 4], "key": 2}], "In this problem we check a claim.", "The key says 2: False.", ["Read the key.", "Circle False."], "Read aloud.", "Read aloud.", "Circling True. Note it.",
-          reveals="Reads the key before deciding."),
+        N("In this problem we use a key of 2.", "4 circles, key 2: 8.", ["Read the key.", "Count in 2s."], "Read the question aloud.", "Read aloud; no prompting.",
+          "Writing 4. Note it.", reveals="Uses the key, not a symbol count.", tools=[{"k": "barchart", "mode": "picture", "cats": ["Swim"], "vals": [8], "key": 2}]),
+        N("In this problem we check a claim.", "The key says 2: False.", ["Read the key.", "Circle False."], "Read aloud.", "Read aloud.", "Circling True. Note it.",
+          reveals="Reads the key before deciding.", tools=[{"k": "barchart", "mode": "picture", "cats": ["Run", "Jump"], "vals": [6, 4], "key": 2}]),
     ],
 })
 finish(L)

@@ -27,7 +27,7 @@ def rtab(heads, rows, arrows=(), cw=140, rh=64, fs=36, hfill="#dcebfa", both=Tru
     arrows: [(row_a, row_b, label)] a curved arrow from row a to row b with the label ("× 4", "÷ 2", "?" = a box) on the
     LEFT and (both=True) the same arrow on the RIGHT: whatever we do to one column we do to the other."""
     n = len(heads)
-    aw = 130
+    aw = 100
     x0 = aw if both else 10
     Wd = x0 + n * cw + aw
     Hd = rh * (len(rows) + 1) + 8

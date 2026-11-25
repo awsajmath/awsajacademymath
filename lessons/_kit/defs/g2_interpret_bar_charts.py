@@ -56,7 +56,7 @@ WARM4 = [
 
 L = dict(
     id="G2_Interpret_bar_charts", warm_h=30, check_h=46,
-    tools=["numberline", "hundred", "counters", "timer"],
+    tools=["barchart", "numberline", "hundred", "counters", "timer"],
     grade="Grade 2",
     title="Interpret bar charts",
     ican="I can read a bar chart. I check the scale first.",
@@ -192,10 +192,10 @@ attach(L, {
           tell="“Step 1: read every bar. Step 2: add.”", reveals="Totals the data. Skip if overloaded.", tools=[{"k": "barchart", "cats": ["apple", "banana", "grapes", "orange"], "vals": [8, 6, 4, 3], "step": 1, "max": 10, "title": "Our favorite fruit", "axis": "children"}, NL(0, 25)]),
     ],
     "exit": [
-        N(tools=[{"k": "barchart", "cats": ["Sam", "Ali", "Teddy"], "vals": [70, 45, 40], "step": 10, "max": 80, "title": "Points in a game", "axis": "points"}], "In this problem we read a halfway bar.", "45.", ["Scale in 10s.", "Halfway."], "Read the question aloud.", "Read aloud.",
-          "Writing 40 or 50. Note it; reteach halfway.", reveals="Reads between the marks."),
-        N(tools=[{"k": "barchart", "cats": ["Sam", "Ali", "Teddy"], "vals": [70, 45, 40], "step": 10, "max": 80, "title": "Points in a game", "axis": "points"}], "In this problem we find how many more.", "30.", ["70 − 40."], "Read the question aloud.", "Read aloud.",
-          "Writing 110. Note it for tomorrow.", reveals="Finds a difference from a chart."),
+        N("In this problem we read a halfway bar.", "45.", ["Scale in 10s.", "Halfway."], "Read the question aloud.", "Read aloud.",
+          "Writing 40 or 50. Note it; reteach halfway.", reveals="Reads between the marks.", tools=[{"k": "barchart", "cats": ["Sam", "Ali", "Teddy"], "vals": [70, 45, 40], "step": 10, "max": 80, "title": "Points in a game", "axis": "points"}]),
+        N("In this problem we find how many more.", "30.", ["70 − 40."], "Read the question aloud.", "Read aloud.",
+          "Writing 110. Note it for tomorrow.", reveals="Finds a difference from a chart.", tools=[{"k": "barchart", "cats": ["Sam", "Ali", "Teddy"], "vals": [70, 45, 40], "step": 10, "max": 80, "title": "Points in a game", "axis": "points"}]),
     ],
 })
 big_boxes(L)

@@ -21,7 +21,7 @@ WARM4 = [
 
 L = dict(
     id="G1_Tables", warm_h=30, check_h=46,
-    tools=["counters", "objects", "cube", "barmodel"],
+    tools=["datatable", "tally", "counters", "objects", "cube", "barmodel"],
     grade="Grade 1",
     title="Tables",
     ican="I can read a table. I can fill in a table.",

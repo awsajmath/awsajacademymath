@@ -57,8 +57,8 @@ L = dict(
         dict(prompt="m = 6. What is the value of 20 − 2m? Circle it.", work=mc(["8", "18", "12", "26"]), a="a) 8 (20 − 12)"),
     ],
     youdo=[
-        cq("a = 6", "a + 9 =", "15", stars=1),
-        cq("a = 6", "4a =", "24", stars=1),
+        dict(stars=1, prompt="a = 6. Find the value of a + 9.", work=fr("a + 9 = {B}"), a="15"),
+        dict(stars=1, prompt="a = 6. Find the value of 4a.", work=fr("4a = {B}"), a="24"),
         dict(stars=1, prompt="n = 4. Find the value of 3n + 2.", svg=xcubes(3, 2, letter="n"), work=fr("3 × 4 + 2 = {B}"), a="14"),
         dict(stars=2, prompt="Complete the table.", svg=stable(["x", "3x + 5"], [["2", None], ["4", None], ["10", None]]), a="11 · 17 · 35"),
         dict(stars=2, prompt="y = 8. Circle all the expressions with a value of 16.", work=choices(["2y", "y + 8", "y × y", "24 − y"]),

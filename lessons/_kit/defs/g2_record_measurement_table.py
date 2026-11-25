@@ -13,7 +13,7 @@ TW = (150, 150)
 
 L = dict(
     id="G2_Record_measurement_data_in_a_table", warm_h=30, check_h=46,
-    tools=["numberline", "grid", "cube", "counters"],
+    tools=["datatable", "numberline", "cube", "counters"],
     grade="Grade 2",
     title="Record the measurement data in a table",
     ican="I can measure objects and write the lengths in a table.",

@@ -23,7 +23,7 @@ WARM4 = [
 
 L = dict(
     id="G2_Two_way_tables", warm_h=30, check_h=46,
-    tools=["partwhole", "numberline", "barmodel", "grid"],
+    tools=["datatable", "partwhole", "numberline", "barmodel"],
     grade="Grade 2",
     title="Two-way tables",
     ican="I can read a two-way table and find totals.",
@@ -170,8 +170,8 @@ attach(L, {
           tell="“Check with adding.”", reveals="Adds a column to check a total. Skip if overloaded.", tools=[{"k": "datatable", "cols": ["Boys", "Girls"], "rows": ["Red", "Blue"], "data": [[4, 3], [2, 6]]}, NL(0, 10)]),
     ],
     "exit": [
-        N(tools=[{"k": "datatable", "cols": ["Class 3", "Class 4"], "rows": ["Football", "Rugby"], "data": [[22, 18], [12, 8]], "totals": "rows"}], "In this problem we compare totals.", "40 − 20 = 20.", ["Use the Total column."], "Read the question aloud.", "Read aloud; no prompting.",
-          "Comparing one class only. Note it.", reveals="Uses row totals to compare."),
+        N("In this problem we compare totals.", "40 − 20 = 20.", ["Use the Total column."], "Read the question aloud.", "Read aloud; no prompting.",
+          "Comparing one class only. Note it.", reveals="Uses row totals to compare.", tools=[{"k": "datatable", "cols": ["Class 3", "Class 4"], "rows": ["Football", "Rugby"], "data": [[22, 18], [12, 8]], "totals": "rows"}]),
         N("In this problem a part is missing.", "10 − 5 = 5.", ["Whole minus part."], "Read the question aloud.", "Read aloud.",
           "Adding. Note it.", reveals="Finds a missing value from the total."),
     ],

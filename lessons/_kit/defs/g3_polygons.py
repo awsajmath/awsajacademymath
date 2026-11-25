@@ -33,7 +33,7 @@ L = dict(
     wrm="WRM Year 4 · Summer Block 4 · Step 6",
     prereq=[
         dict(q=wq("Write the number of sides.", pshape("hexagon", 70)) + big("{B} sides"), a="6", slide="How many sides does a hexagon have?"),
-        dict(q=wq("Find the perimeter.", pshape("rectangle", 70, labels=[5, 2, None, None], fs=28)) + big("{B} cm"), a="14", slide="Perimeter of a 5 cm by 2 cm rectangle?"),
+        dict(q=wq("Find the perimeter.", pshape("rectangle", 119, labels=[5, 2, None, None], fs=46)) + big("{B} cm"), a="14", slide="Perimeter of a 5 cm by 2 cm rectangle?"),
         dict(q=wq("Circle the shape with all sides equal.", shape_row(["rectangle", "square"], s=60)) + mc(["A", "B"]), a="b) B", slide="Which shape has all sides equal?"),
     ],
     intro=dict(
@@ -57,7 +57,7 @@ L = dict(
              a="False. The sides are equal but the angles are not (some point in, some point out)."),
         dict(prompt="Circle all the regular polygons.", svg=shape_grid(["square", "rectangle", "triangle", "rhombus", "hexagon", "pent_irr"], per=6, s=70, cw=190, ticks=False),
              wide=True, work="", a="A, C and E (square, equal triangle, regular hexagon)"),
-        dict(prompt="A regular hexagon has sides of 4 cm. Find the perimeter.", svg=pshape("hexagon", 70, ticks=True, labels=[4] + [None] * 5, fs=30),
+        dict(prompt="A regular hexagon has sides of 4 cm. Find the perimeter.", svg=pshape("hexagon", 119, ticks=True, labels=[4] + [None] * 5, fs=46),
              work=True, a="6 × 4 = 24 cm"),
     ],
     youdo=[
@@ -71,13 +71,13 @@ L = dict(
              a="Any 2 closed shapes with 4 straight sides that are different (for example a square and a kite)."),
         dict(stars=3, prompt="Draw 2 shapes that are not quadrilaterals.", svg=dotpaper(9, 5, cell=42), wide=True, work="",
              a="Any 2 polygons that do not have 4 sides (for example a triangle and a pentagon)."),
-        dict(stars=3, prompt="An octagon has 8 equal sides. Each side is 4 inches. What is the perimeter?", svg=pshape("octagon", 70, ticks=True, labels=[None, "4 in"] + [None] * 6, unit="", fs=30),
+        dict(stars=3, prompt="An octagon has 8 equal sides. Each side is 4 inches. What is the perimeter?", svg=pshape("octagon", 119, ticks=True, labels=[None, "4 in"] + [None] * 6, unit="", fs=46),
              work=True, a="8 × 4 = 32 inches"),
     ],
     exit=[
         dict(wide=True, prompt="This polygon has 8 straight sides. Write the name.", svg=pshape("octagon", 60, ticks=True),
              work=fr("It is an {B}.") + f'<p class="frame">A regular octagon has {pick("equal", "different")} sides.</p>', a="octagon; equal"),
-        dict(wide=True, prompt="A regular pentagon has sides of 5 cm. Find the perimeter.", svg=pshape("pentagon", 70, ticks=True, labels=[5] + [None] * 4, fs=30),
+        dict(wide=True, prompt="A regular pentagon has sides of 5 cm. Find the perimeter.", svg=pshape("pentagon", 119, ticks=True, labels=[5] + [None] * 4, fs=46),
              work=fr("{B} cm"), a="25"),
     ],
 )

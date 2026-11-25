@@ -7,10 +7,9 @@ Grade 3 (SPED / ELL). Test formats practised: 4-option multiple choice, "circle 
 (the way back), 2-step items with their own working grid (multistep=True). Year build yb58."""
 from defs._yb58 import (N, attach, finish_warm, guide, gd, big, fr, frs, pick, TF, wq, Wm, calc, mc, choices, cg, PAIR, BLU, RED)
 
-LR = pick("←", "→")
-UD = pick("↑", "↓")
-ONE = lambda d: fr("{S} squares " + d)
-TWO = fr("{S} squares " + LR) + fr("{S} squares " + UD)
+LR = UD = ""
+ONE = lambda d: fr("{S} squares {S}")
+TWO = fr("{S} squares {S}") + fr("{S} squares {S}")
 GM = lambda pts: [{"k": "coordgrid", "xmax": 8, "ymax": 6, "points": [list(p) for p in pts]}]
 OR = "#e07b00"
 
@@ -43,13 +42,13 @@ L = dict(
     wrm="WRM Year 4 · Summer Block 6 · Step 5",
     prereq=[
         dict(q=wq("Write the coordinates of A.", g([(3, 2, "A")])) + big(PAIR), a="(3, 2)", slide="Write the coordinates of A."),
-        dict(q=wq("Move A 2 squares right. Write the new point.", g([(1, 3, "A")])) + big(PAIR), a="(3, 3)", slide="A is at (1, 3). Move it 2 squares right."),
+        dict(q=wq("A is at (1, 3). Move it 2 squares right. Write the new point.") + big(PAIR), a="(3, 3)", slide="A is at (1, 3). Move it 2 squares right."),
         dict(q=wq("Count the squares from A to B.", g([(1, 2, "A"), (5, 2, "B")])) + big("{B} squares"), a="4 squares", slide="Count the squares from A to B."),
     ],
     intro=dict(
         vocab=[("translation", "a slide: no turning, no flipping"), ("describe", "say the move in words"), ("vertex", "a corner of a shape")],
         svg=g([(1, 1, "A"), (4, 3, "B")]),
-        rule="Count across first: left or right. Then count up or down. Circle the arrow: ← left, → right, ↑ up, ↓ down.",
+        rule="Count across first: left or right. Then count up or down. Write the number. Then write the arrow: ← left, → right, ↑ up, ↓ down.",
         stem="The translation is ___ squares right / left and ___ squares up / down.",
     ),
     ido=[
