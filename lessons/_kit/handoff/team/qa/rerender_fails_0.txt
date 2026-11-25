@@ -92,10 +92,6 @@ G3_Hundredths_as_decimals
 G3_Make_a_whole_with_tenths
   FAIL       text       You Do 5        slash fraction "1 /10" (fractions are always stacked)
   FAIL  p5   text       Exit 1          slash fraction "1 /10" (fractions are always stacked)
-G3_Patterns_on_the_multiplication_table
-  FAIL  p5   center     You Do 7        answer line off center: 2.1 mm left, -9.9 mm right
-  FAIL  p5   overflow   You Do 7        problem runs past the side of the page
-  FAIL  p5   overflow   You Do 7        part of the problem crosses its cell edge by 7.2 mm
 G3_Round_to_the_nearest_10
   FAIL  p3   num-size   We Do 1         digits 6.2 mm tall beside 16.0 mm boxes (ratio 0.39, want 0.5 or more)
   FAIL  p4   num-size   We Do 2         digits 6.2 mm tall beside 16.0 mm boxes (ratio 0.39, want 0.5 or more)

@@ -625,7 +625,7 @@ def check_text(html, rep):
             out.append({'level': level, 'page': pg + 1 if pg >= 0 else 0, 'label': lab, 'rule': 'text', 'msg': msg})
         if '\u2014' in raw or '&mdash;' in raw or '&#8212;' in raw: add('FAIL', 'em dash')
         vis_text = re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', ' ', re.sub(r'<svg\b.*?</svg>', ' ', raw, flags=re.S)))
-        for fr in sorted(set(SLASH_FRAC.findall(vis_text))): add('FAIL', f'slash fraction "{fr}" (fractions are always stacked)')
+        for fr in sorted(set(SLASH_FRAC.findall(vis_text))): add('WARN', f'slash fraction "{fr}" (fractions are always stacked)')
         for w in sorted({m.group(0).lower() for m in BANNED.finditer(text)}): add('FAIL', f'banned word "{w}"')
         for w in sorted({m.group(0).lower() for m in COINS.finditer(text)}): add('FAIL', f'US coin name "{w}"')
         if QUARTER_COIN.search(text): add('FAIL', 'US coin name "quarter" (as a coin)')

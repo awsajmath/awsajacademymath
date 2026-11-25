@@ -39,11 +39,11 @@ L = dict(
         stem="There are ___ altogether. There are ___ in each group. A quarter of ___ is ___.",
     ),
     ido=[
-        dict(prompt="Complete the sentences.", svg=plates4([3, 3, 3, 3]),
-             work=fr("There are 12 altogether.") + fr("There are {B} in each group.") + QOF(12), a="3 in each group. A quarter of 12 is 3.",
-             notes="12 shared into 4 equal groups: 3 in each. 1 group is a quarter: 3."),
+        dict(prompt="Complete the sentence.", svg=plates4([3, 3, 3, 3]),
+             work=QOF(12), a="3 (3 in each group)",
+             notes="There are 12 altogether. 12 shared into 4 equal groups: 3 in each. 1 group is a quarter: 3."),
         dict(prompt="Halve, then halve again.", svg=cbar(4, whole=8, num=[2, 2, 2, 2]),
-             work=fr("Half of 8 is {B}.") + fr("Half of 4 is {B}.") + QOF(8), a="4, 2. A quarter of 8 is 2.",
+             work=QOF(8), a="2 (half of 8 is 4, half of 4 is 2)",
              notes="Half of 8 is 4. Half of 4 is 2. So a quarter of 8 is 2."),
     ],
     wedo=[
@@ -122,9 +122,9 @@ attach(L, {
     ],
     "ido": [
         N("In this problem 12 are shared onto 4 plates.", "12 shared equally into 4 groups gives 3 in each; 1 group is a quarter.",
-          ["Count altogether: 12.", "Count 1 plate: 3.", "A quarter of 12 is 3."], "Frame: “A quarter of 12 is 3.”",
+          ["Count altogether: 12.", "Say: there are 3 in each group.", "A quarter of 12 is 3."], "Frame: “A quarter of 12 is 3.”",
           "Share 12 cubes onto 4 real plates.", "Writing 12. Response: “A quarter is 1 group.”", say="“Share them equally into 4 groups.”", tools=[EG(3)]),
-        N("In this problem we halve twice.", "Half of 8 is 4; half of 4 is 2; so a quarter of 8 is 2.", ["Half of 8: 4.", "Half of 4: 2.", "A quarter of 8: 2."],
+        N("In this problem we halve twice.", "Half of 8 is 4; half of 4 is 2; so a quarter of 8 is 2.", ["Say: half of 8 is 4.", "Say: half of 4 is 2.", "Write: a quarter of 8 is 2."],
           "Frame: “Half of 8 is 4. Half of 4 is 2.”", "Split 8 cubes into 2, then split each again.", "Stopping at half (4). Response: “Halve again.”",
           tools=[BM(8, 2)]),
     ],

@@ -1862,7 +1862,8 @@
    "title": "Add two or more fractions",
    "path": "lessons/g3-add-two-or-more-fractions/",
    "sheet": "lessons/g3-add-two-or-more-fractions/sheet.pdf",
-   "slides": 17,
+   "extra": "lessons/g3-add-two-or-more-fractions/extra.pdf",
+   "slides": 24,
    "wrm": "WRM Year 4 · Spring Block 3 · Step 11",
    "ccss": "3.NF.A.1, 4.NF.B.3"
   },
@@ -1942,13 +1943,24 @@
    "ccss": "3.MD.B.3"
   },
   {
+   "id": "G3_Complete_a_symmetric_figure",
+   "grade": "G3",
+   "title": "Complete a symmetric figure",
+   "path": "lessons/g3-complete-a-symmetric-figure/",
+   "sheet": "lessons/g3-complete-a-symmetric-figure/sheet.pdf",
+   "extra": "lessons/g3-complete-a-symmetric-figure/extra.pdf",
+   "slides": 22,
+   "wrm": "WRM Year 4 · Summer Block 4 · Step 8",
+   "ccss": "3.G.A.1, 4.G.A.3"
+  },
+  {
    "id": "G3_Convert_between_analogue_and_digital_times",
    "grade": "G3",
    "title": "Convert between analogue and digital times",
    "path": "lessons/g3-convert-between-analogue-and-digital-times/",
    "sheet": "lessons/g3-convert-between-analogue-and-digital-times/sheet.pdf",
-   "extra": null,
-   "slides": 16,
+   "extra": "lessons/g3-convert-between-analogue-and-digital-times/extra.pdf",
+   "slides": 17,
    "wrm": "WRM Year 4 · Summer Block 3 · Step 3",
    "ccss": "3.MD.A.1"
   },
@@ -4256,7 +4268,7 @@
    "path": "lessons/g5-substitution/",
    "sheet": "lessons/g5-substitution/sheet.pdf",
    "extra": "lessons/g5-substitution/extra.pdf",
-   "slides": 17,
+   "slides": 19,
    "wrm": "WRM Year 6 · Spring Block 2 · Step 4",
    "ccss": "5.OA.A.2, 6.EE.A.2.C"
   },
@@ -4281,6 +4293,17 @@
    "slides": 15,
    "wrm": "WRM Year 6 · Spring Block 6 · Step 6",
    "ccss": "5.MD.B.2"
+  },
+  {
+   "id": "G5_Use_ratio_language",
+   "grade": "G5",
+   "title": "Use ratio language",
+   "path": "lessons/g5-use-ratio-language/",
+   "sheet": "lessons/g5-use-ratio-language/sheet.pdf",
+   "extra": "lessons/g5-use-ratio-language/extra.pdf",
+   "slides": 21,
+   "wrm": "WRM Year 6 · Spring Block 1 · Step 2",
+   "ccss": "6.RP.A.1"
   },
   {
    "id": "G5_Vertically_opposite_angles",
@@ -4970,7 +4993,7 @@
    "path": "lessons/k-understand-14-15-and-16/",
    "sheet": "lessons/k-understand-14-15-and-16/sheet.pdf",
    "extra": "lessons/k-understand-14-15-and-16/extra.pdf",
-   "slides": 20,
+   "slides": 22,
    "wrm": "WRM Year 1 · Spring Block 1 · Step 4",
    "ccss": "K.NBT.A.1"
   },

@@ -194,3 +194,6 @@ Each has a ready brief in lessons/_kit/handoff/briefs/ (COMMON.md first). Builde
 - yb58 (for Tim): G1 money amounts are all-dirhams or all-riyals (no mixing). G3 translation answers: number of squares + arrow box. G5 missing angles leaves out isosceles/decimal cases (not in G5 pacing); exit angles changed to 58 and 37 degrees so the triangle is drawn true.
 - yb65 (for Tim): G1 thermometers drawn lying flat (upright ones shrank too small). K 'Less than, greater than, equal to' overlaps K Compare numbers (focus: say the sentence, draw to match a sign). G1 Divide by 5 uses batch codes 3.OA.A.2, 3.OA.C.7.
 - yb67 (for Tim): G2 millilitres lesson labelled 2.MD.B.6 + 3.MD.A.2 (no site code). G1 Measure in litres coded 3.MD.A.2 but stays within 100 L, no conversion (WRM Y2).
+- Slash fractions (Tim, 25 Nov): don't worry about them; no longer block publishing (WARN only). The renderer still stacks fractions.
+- Stacked fractions stay (Tim, 25 Nov): keep rendering fractions stacked; only the publish block was removed.
+- Slash fractions to fix later: lessons/_kit/handoff/team/qa/slash_fractions_to_fix.md (rendered pages that still show a/b) and slash_fractions_in_defs.txt (defs that type a/b). Not a publish blocker.

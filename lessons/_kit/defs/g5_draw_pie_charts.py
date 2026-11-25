@@ -1,0 +1,199 @@
+"""Grade 5 · Draw pie charts (G5 W37).
+Sources: WRM Year 6 Spring Block 6 (Statistics) Step 5 teaching slides, worksheet, answers, true or false, TA pre-teach
+and its Guide D teaching guide (Curriculum Hub). The whole pie chart is 100% = 360°. Simple sectors first (a half is
+180°, a quarter is 90°), then a percent scale round the circle, then degrees: 360 ÷ total = degrees for 1 item, × each
+number = the sector angle; draw each angle with a protractor from the last line; check the angles add to 360°.
+Pictures are our own: tables (number, fraction, percent, degrees), empty circles with a start radius, a percent ring,
+a percentage bar model and finished pie charts with angle labels. Simplified for Grade 5 (SPED / ELL).
+Test formats practised: 4-option multiple choice, True / False, "Explain why", multi-step problems with their own
+working grid. Year build yb70."""
+from lessons import lines
+from defs._yb70 import raw_row, N, attach, finish_warm, guide, gd, big, fr, frs, pick, TF, wq, Wm, calc, mc
+from defs._yb24 import finish
+from defs._yb70_geo import pie, ring, dcircle, tab, tabh, fixed
+
+PRO = lambda d: {"k": "protractor", "deg": d, "protractor": True}
+GRID_T = {"k": "grid", "cols": 12, "rows": 8}
+TAB_T = lambda rows, data, cols: {"k": "datatable", "cols": list(cols), "rows": rows, "data": data}
+FR_T = lambda den, sh: {"k": "fractionbar", "den": den, "shaded": sh}
+
+FRUIT36 = pie([10, 5, 3, 18], ["apple", "banana", "grapes", "orange"], inner=["100°", "50°", "30°", "180°"], r=150, below=2,
+              shade=["#8fd18a", "#ffd84d", "#c59be6", "#f6a04d"])
+TB = lambda heads, rows: fixed(tab(heads, rows, rh=60, fs=30, bold_last=True), 95)
+FR36_T = TB(["Fruit", "Children", "Degrees"], [["apple", "10", "10 × 10 = 100°"], ["banana", "5", None], ["grapes", "3", None],
+                                              ["orange", "18", None], ["Total", "36", "360°"]])
+T40 = TB(["Fruit", "Children", "Fraction"], [["apple", "10", None], ["banana", "5", "5/40"], ["orange", "15", None], ["pear", "10", None],
+                                           ["Total", "40", "1"]])
+T36 = TB(["Sport", "Children", "Degrees"], [["football", "12", "12 × 10 = 120°"], ["swimming", "9", None], ["running", "8", None],
+                                          ["basketball", "7", None], ["Total", "36", "360°"]])
+T24 = TB(["Color", "Children", "Degrees"], [["red", "8", None], ["blue", "10", None], ["green", "6", None], ["Total", "24", "360°"]])
+
+WARM4 = [
+    calc("9 × 40 =", "360", "Multiplication", "fluency"),
+    Wm(wq("Find 25% of 60.", None, "{B}"), "15", "25% of 60 = ___", "Percentages", "last week"),
+    Wm(wq("A pie chart shows 40 children. 1/4 chose red. How many chose red?", pie([1, 3], None, div=4, r=70, shade=["#ef7f6c", "white"]), "{B}"),
+       "10", "1/4 of 40 = ___", "Pie charts", "last week"),
+    Wm(wq("Find the mean of 4, 6 and 11.", None, "{B}"), "7", "The mean of 4, 6 and 11 = ___", "Statistics", "last term"),
+]
+
+L = dict(
+    id="G5_Draw_pie_charts", warm_h=30, check_h=46,
+    tools=["protractor", "datatable", "fractionbar", "multchart", "grid"],
+    grade="Grade 5",
+    title="Draw pie charts",
+    ican="I can draw a pie chart: I find each angle and draw it with a protractor.",
+    ccss="4.MD.C.6, 6.RP.A.3",
+    wrm="WRM Year 6 · Spring Block 6 · Step 5",
+    prereq=[
+        dict(q=wq("How many degrees are in a full turn?", None, "{B}°"), a="360", slide="How many degrees are in a full turn?"),
+        calc("360 ÷ 36 =", "10", "Divide", "check"),
+        dict(q=wq("What percent of 20 is 5?", None, "{B}%"), a="25", slide="5 out of 20 = ___%"),
+    ],
+    intro=dict(
+        vocab=[("degrees (°)", "how we measure an angle: a full turn is 360°"), ("sector", "one part (slice) of a pie chart"),
+               ("protractor", "a tool to measure and draw angles")],
+        svg=FRUIT36,
+        rule="The whole pie chart is 360°. Find 360 ÷ the total: the degrees for 1. Multiply by each number. Draw each angle with a protractor.",
+        stem="Each child is 360 ÷ ___ = ___°. This sector is ___ × ___° = ___°.",
+    ),
+    ido=[
+        dict(prompt="36 children chose a fruit. Find the degrees for each fruit.", work=fr("360° ÷ 36 = {B}°") + FR36_T,
+             a="10° for 1 child. banana 50°, grapes 30°, orange 180°.",
+             notes="360 ÷ 36 = 10, so 1 child is 10°. Banana 5 × 10 = 50°, grapes 30°, orange 180°. Check: 100 + 50 + 30 + 180 = 360."),
+        dict(prompt="Draw the pie chart: apple 100°, banana 50°, grapes 30°, orange 180°.", work=fixed(dcircle(170), 55),
+             a="The pie chart in the Learn box.",
+             notes="Center on the dot, 0 on the radius. Mark 100°, join to the dot. The new line is 0 for banana: mark 50°. Then 30°. Orange is left: 180°."),
+    ],
+    wedo=[
+        dict(wide=True, prompt="Children chose a sport: running 40%, swimming 15%, cycling 25%, rowing 20%. Draw the pie chart on the percent circle.",
+             work=fixed(ring(170), 90),
+             a="running 0% to 40%, swimming 40% to 55%, cycling 55% to 80%, rowing 80% to 100%.",
+             notes="Running ends at 40%. Mark 40% on the circle and draw a line to the center. Swimming ends at 55%, cycling at 80%."),
+        dict(prompt="17 out of 30 children chose football. Tiny says: “The football sector is 170°.” Circle True or False.",
+             work=TF + fr("360 ÷ 30 = {B}°&nbsp;&nbsp; 17 × {B}° = {B}°"), a="False. 360 ÷ 30 = 12°. 17 × 12° = 204°.",
+             notes="Tiny used 10° for each child. The total is 30, not 36: 360 ÷ 30 = 12°. 17 × 12 = 204°."),
+    ],
+    youdo=[
+        dict(stars=1, wide=True, prompt="40 children chose a fruit. Complete the table.", work=T40, a="apple 10/40 = 1/4, orange 15/40 = 3/8, pear 10/40 = 1/4"),
+        dict(stars=1, prompt="Complete each sentence.", work=frs("A full turn is {B}°.", "Half a pie chart is {B}°.", "A quarter of a pie chart is {B}°."),
+             a="360; 180; 90"),
+        dict(stars=1, wide=True, prompt="40 children chose a fruit: apple 1/4, banana 1/8, orange 3/8, pear 1/4. Color the pie chart. Write the key.",
+             work=fixed(dcircle(160, guides=8, start_line=False), 70), a="apple 2 parts, banana 1 part, orange 3 parts, pear 2 parts"),
+        dict(stars=2, wide=True, prompt="36 children chose a sport. Complete the table.", work=T36,
+             a="swimming 90°, running 80°, basketball 70°"),
+        dict(stars=2, prompt="60 people chose a lunch. 15 chose fish. What is the angle of the fish sector? Circle.", work=mc(["15°", "60°", "90°", "150°"]),
+             a="c) 90° (360 ÷ 60 = 6°, 15 × 6 = 90°)"),
+        dict(stars=2, wide=True, prompt="Draw the pie chart: football 120°, swimming 90°, running 80°, basketball 70°.", svg=dcircle(170),
+             work="", a="4 sectors: 120°, 90°, 80°, 70° (they add to 360°)."),
+        dict(stars=3, prompt="60 people chose a lunch. 20 chose chicken. The fish sector is 96°. 1. Find the chicken angle. 2. How many chose fish?",
+             work=frs("Chicken: {B}°", "Fish: {B} people"), a="360 ÷ 60 = 6° each. Chicken 20 × 6 = 120°. Fish 96 ÷ 6 = 16 people.", multistep=True),
+        dict(stars=3, prompt="Omar draws a pie chart. His angles are 100°, 50°, 30° and 170°. Explain why his pie chart is wrong.",
+             work=fr("100 + 50 + 30 + 170 = {B}°") + fr("It is wrong because") + lines(1), a="350°. The angles must add to 360°.", multistep=True),
+    ],
+    exit=[
+        dict(wide=True, prompt="24 children chose a color. Complete the table.", work=fr("360° ÷ 24 = {B}°") + T24, a="15°. red 120°, blue 150°, green 90°."),
+    ],
+)
+L["student_intro"] = "In this lesson we will draw pie charts. The whole pie chart is 360°. We find each angle and draw it with a protractor."
+finish_warm(L, WARM4, "Give a multiplication chart for box 1, a percent bar for box 2, a paper circle in quarters for box 3 and counters for box 4.")
+
+L["guide_src"] = "Guide D · WRM Y6 · Spring · Block 6 · Step 5 · Draw pie charts"
+L["guide_url"] = "https://drive.google.com/file/d/1FLSVKhff7FOGEjTX6yjv7iOXNdnelfDX/view"
+L["guide"] = guide(
+    one="To draw a pie chart, the whole is 100% = 360°: “Each item is 360 ÷ ___ = ___°. This sector is ___ × ___° = ___°.” Then draw each angle with a protractor.",
+    dnm="the number is not the angle: 12 children is NOT 12°. Find the degrees for 1 first (360 ÷ total), then multiply. Check the angles add to 360°.",
+    model="A table with 3 columns in order: number, then degrees (360 ÷ total × number); then an empty circle with a start radius and a protractor.",
+    avoid="Drawing the number as the angle; mixing up the number, the percent and the angle; starting the protractor off 0.",
+    strands=["multiplication (fluency)", "percentages (last week)", "read pie charts (last week)", "mean (last term)"],
+    checks=["A full turn is 360°.", "360 ÷ 36 = 10.", "5 out of 20 = 25%."],
+    gate="if students cannot line up a protractor on 0 or find 360 ÷ total, model both before any drawing.",
+    vocab=[("degrees (°)", "how we measure an angle; a full turn is 360°"), ("sector", "one part of a pie chart"), ("protractor", "a tool to measure and draw angles")],
+    words=["“How many degrees in a full turn?”", "“How many in total? So 1 is 360 ÷ ___ = ___°.”", "“What angle is this sector? Multiply by its number.”",
+           "“Center on the dot. 0 on the line. Count from 0.”"],
+    routine="Read the table, find 360 ÷ total, multiply each number, draw each angle from the last line, check the total is 360°.",
+    route=["Simple sectors: 1/2 = 50% = 180°, 1/4 = 25% = 90° (Learn box, check C).", "Degrees for 1: 360 ÷ 36 = 10°. Multiply each number.",
+           "Draw with a protractor: center on the dot, 0 on the radius, mark, join; the new line is the next 0.", "Use a percent circle from a bar model.",
+           "17 out of 30 is not 170°."],
+    ido_watch=["<b>Draws 12° for 12 children:</b> “12 is the number, not the angle. 12 × 10° = 120°.”", "<b>Reads the wrong scale:</b> “Start at 0 on the line. Count up from 0.”"],
+    talk="Partner A finds the degrees for 1. Partner B multiplies for each row. Both check the total is 360°.",
+    wedo_watch=["<b>Says True to 170°:</b> “What is the total? 360 ÷ 30 = ?”", "<b>Places swimming at 15%:</b> “Swimming starts where running ends: 40% to 55%.”"],
+    stuck="Give the degrees column filled in first, or the percent circle instead of the blank circle.",
+    indep="Check every student's first ★ problem within 2 minutes. Protractors, rulers and multiplication charts on the tables.",
+    skip="Protect: find 360 ÷ total and each angle (★, ★★ tables). Leave the lunch table and Omar (★★★) until the angles are secure.",
+    exits=["15°: 120°, 150°, 90°. Shows: degrees for 1, then × each number."],
+    show="Show “12 children, total 36. Is the sector 12°?” (No: 360 ÷ 36 = 10°, 12 × 10° = 120°.)",
+    stems="“The whole pie chart is 360°.” “Each item is 360 ÷ ___ = ___°.” “This sector is ___ × ___° = ___°.” “My angles add to 360°.”",
+    support="Protractors (and the Protractor tool), rulers, paper circles folded in halves and quarters, a percent circle, a multiplication chart.",
+)
+L["learn_guide"] = gd(intro="In this part we learn 3 words: degrees, sector, protractor.",
+                      point="A full turn is 360°, so the whole circle is all 36 children. 360 ÷ 36 = 10°, so each child gets 10°: apple 10 children is 100°.",
+                      ell="Turn your arm in a full circle: “360°”. Point to one slice: “sector”. Hold up a protractor: “protractor”. Students echo.",
+                      student="“The whole pie chart is 360°. Each child is 360 ÷ 36 = 10°. Apple is 10 × 10° = 100°.” Rehearse: choral, partner, on your own.",
+                      tier2="Fold a paper circle in half (180°) and in quarters (90°). Compare: apple 100° is a bit more than a quarter.",
+                      watch="Students who think 10 children make 10°. Response: “10 is the number. Each child is 10°, so 10 × 10° = 100°.”")
+
+attach(L, {
+    "prereq": [
+        N("In this problem we remember a full turn.", "A full turn is 4 right angles: 4 × 90° = 360°.", ["1 right angle = 90°.", "4 right angles = 360°."],
+          "Turn your arm all the way round. Frame: “A full turn is 360°.”", "Show 4 right-angle corners round a point.", "Writing 180°. Response: “That is a half turn.”",
+          tools=[PRO(90)]),
+        N("In this problem we divide 360.", "36 × 10 = 360, so 360 ÷ 36 = 10.", ["Think: 36 × ? = 360.", "36 × 10 = 360."],
+          "Frame: “360 ÷ 36 = ___.”", "Multiplication chart.", "Writing 100. Response: “36 × 100 is 3,600.”",
+          stuck="Gate: if 360 ÷ total is not secure, model it before drawing.", tools=[GRID_T]),
+        N("In this problem we write a percent.", "5 out of 20 = 1/4 = 25%.", ["5/20 = 1/4.", "1/4 = 25%."], "Frame: “5 out of 20 is ___%.”",
+          "A 100 square with 4 equal parts.", "Writing 5%. Response: “5 out of 20, not out of 100.”", tools=[FR_T(4, 1)]),
+    ],
+    "ido": [
+        N("In this problem we find the degrees for 1 child.", "36 children share 360°, so 1 child is 360 ÷ 36 = 10°. Banana 5 × 10° = 50°.",
+          ["360 ÷ 36 = 10°.", "Banana: 5 × 10 = 50°.", "Grapes: 3 × 10 = 30°.", "Orange: 18 × 10 = 180°.", "Check: total 360°."],
+          "Frame: “Each child is 10°. ___ × 10° = ___°.”", "Multiplication chart.", "Writing 5° for banana. Response: “5 children. Each is 10°.”",
+          say="“How many degrees for 1 child?”", tools=[TAB_T(["apple", "banana", "grapes", "orange"], [["10", "100°"], ["5", "50°"], ["3", "30°"], ["18", "180°"]], ["Children", "Degrees"])]),
+        N("In this problem we draw with a protractor.", "Each sector starts where the last one ends, so the 4 angles fill the 360° circle.",
+          ["Center on the dot. 0 on the radius.", "Mark 100°. Draw to the dot.", "Turn the protractor: 0 on the new line.", "Mark 50°, then 30°. Orange is left (180°)."],
+          "Say each step aloud as you do it. Students echo “center, 0, mark, join.”", "Give a circle with the first line drawn.",
+          "Reading the inner scale from the wrong side. Response: “Count up from 0.”", tools=[PRO(100)]),
+    ],
+    "wedo": [
+        N("In this problem we use a percent circle.", "The whole circle is 100%, so running 40% is 40 of the 100 small marks round the circle.",
+          ["Running: 0% to 40%.", "Swimming: 40% to 55%.", "Cycling: 55% to 80%.", "Rowing: 80% to 100%."], "Frame: “___ ends at ___%.”",
+          "Lay a ruler from the center to each mark.", "Starting swimming at 0. Response: “It starts where running ends.”", tools=[FR_T(20, 8)]),
+        N("In this problem we check Tiny.", "Tiny used 10° for each child, but the total is 30: 360 ÷ 30 = 12°, so 17 × 12° = 204°.",
+          ["360 ÷ 30 = 12°.", "17 × 12 = 204°.", "Circle False."], "Frame: “It is false because each child is ___°.”", "Multiplication chart.",
+          "Circling True. Response: “What is the total? Is it 36?”", tools=[PRO(204), GRID_T]),
+    ],
+    "youdo": [
+        N("In this problem we write fractions of the total.", "The total is 40, so each fraction is the number out of 40: 10/40 = 1/4.",
+          ["Write number over 40.", "Simplify: 10/40 = 1/4.", "15/40 = 3/8."], "Frame: “___ out of 40 = ___.”", "Fraction bar with 8 parts (5 children each).",
+          "Writing 10/36. Response: “The total is 40.”", tell="“The bottom number is the total.”", tools=[FR_T(8, 2)]),
+        N("In this problem we remember the key angles.", "A full turn is 360°; half of 360 is 180; a quarter is 90.", ["360.", "360 ÷ 2 = 180.", "360 ÷ 4 = 90."],
+          "Frame: “Half is ___°.”", "Fold a paper circle.", "Writing 100° for a quarter. Response: “360 ÷ 4.”", tell="“Half: divide by 2. Quarter: divide by 4.”",
+          tools=[PRO(90)]),
+        N("In this problem we color equal parts.", "The circle has 8 equal parts, so 1/8 is 1 part, 1/4 is 2 parts, 3/8 is 3 parts.",
+          ["Apple 1/4: 2 parts.", "Banana 1/8: 1 part.", "Orange 3/8: 3 parts.", "Pear 1/4: 2 parts.", "Write the key."],
+          "Frame: “1/4 is ___ parts of 8.”", "Fraction bar in eighths.", "Coloring 4 parts for 1/4. Response: “1/4 of 8 parts is 2.”",
+          tell="“Count the parts before you color.”", tools=[FR_T(8, 2)]),
+        N("In this problem we find each angle.", "36 children, so 1 child is 10°. Swimming 9 × 10° = 90°.", ["1 child = 10°.", "Multiply each number by 10.", "Check: 360°."],
+          "Frame: “___ × 10° = ___°.”", "Multiplication chart.", "Writing 9° for swimming. Response: “9 children, 10° each.”",
+          tell="“Check: the angles add to 360°.”", tools=[TAB_T(["football", "swimming", "running", "basketball"], [["12", "120°"], ["9", "90°"], ["8", "80°"], ["7", "70°"]], ["Children", "Degrees"])]),
+        N("In this problem we choose the angle.", "60 people share 360°: 1 person is 6°. 15 × 6° = 90°.", ["360 ÷ 60 = 6°.", "15 × 6 = 90°.", "Circle c)."],
+          "Frame: “Each person is ___°.”", "Multiplication chart.", "Circling 15°. Response: “15 people, not 15°.”", tell="“Find the degrees for 1 first.”",
+          tools=[PRO(90)]),
+        N("In this problem we draw a pie chart.", "Each sector starts at the last line; 120 + 90 + 80 + 70 = 360, so the circle is full.",
+          ["Center on the dot, 0 on the radius.", "Draw 120°.", "0 on the new line. Draw 90°.", "Then 80°.", "70° is left. Label each sector."],
+          "Frame: “I start at 0 on the line.”", "Give a protractor with 0 marked in red.", "Measuring every angle from the first line. Response: “Start from the LAST line.”",
+          tell="“Start each angle from the last line you drew.”", tools=[PRO(120)]),
+        N("In this problem we work with the table.", "360 ÷ 60 = 6°, so fish 96° is 96 ÷ 6 = 16 people; chicken 20 × 6° = 120°.",
+          ["1 person: 360 ÷ 60 = 6°.", "Fish: 96 ÷ 6 = 16.", "Chicken: 20 × 6 = 120°."], "Pre-teach “each person”. Frame: “Each person is ___°.”",
+          "Multiplication chart for 6s.", "Writing 96 people. Response: “96 is the angle. Divide by 6.”", tell="“Angle ÷ 6 = people. People × 6 = angle.”",
+          reveals="Works forward and back between number and angle. Skip if overloaded.", tools=[GRID_T]),
+        N("In this problem we explain the mistake.", "The whole pie chart is 360°, and 100 + 50 + 30 + 170 = 350°, so 10° is missing.",
+          ["Add the angles: 350°.", "A full pie chart is 360°.", "Explain."], "Frame: “It is wrong because the angles add to ___, not 360°.”",
+          "A full paper circle with the 4 sectors cut out.", "Saying it is right. Response: “What must the angles add to?”", tell="“Add all the angles. Is it 360°?”",
+          reveals="Knows the angles add to 360°. Skip if overloaded.", tools=[GRID_T]),
+    ],
+    "exit": [
+        N("In this problem we find each angle.", "360 ÷ 24 = 15°. red 120°, blue 150°, green 90°.", ["360 ÷ 24 = 15.", "× each number."],
+          "Read the question aloud.", "Read aloud; no prompting.", "Writing 8°. Note it.", reveals="Degrees for 1, then × each number."),
+    ],
+})
+finish(L)
