@@ -1,0 +1,200 @@
+G1_Count_edges_on_3D_shapes
+  FAIL p1 num-size Warm-up 4 digits 4.6 mm tall beside 18.0 mm boxes (ratio 0.26, want 0.5 or more)
+G1_Count_in_fractions_up_to_a_whole
+  FAIL p1 num-size Warm-up 3 digits 4.2 mm tall beside 18.0 mm boxes (ratio 0.23, want 0.5 or more)
+  FAIL p5 exit Exit ticket exit ticket starts 142 mm from the top, not in the bottom half (from 148.5 mm)
+  FAIL p5 space Exit 1 picture uses 37% of the free height in its cell (23 of 63 mm): scale it up
+G1_Divide_by_10
+  FAIL x1 calc Extra You Do 3 option A cell: 37% of the cell is not grid paper (over 35%)
+G1_Four_operations_with_lengths_and_heights
+  FAIL p1 calc Check A option A cell: 37% of the cell is not grid paper (over 35%)
+G1_Order_objects_and_numbers
+  FAIL x1 space Extra You Do 3 picture uses 45% of the free height in its cell (27 of 61 mm): scale it up
+  FAIL x2 space Extra You Do 5 picture uses 44% of the free height in its cell (26 of 60 mm): scale it up
+G1_Recognise_a_half
+  FAIL p1 center Check C picture off center: 0.0 mm left, -3.9 mm right
+  FAIL p1 overflow Check C part of the problem crosses its cell edge by 1.1 mm
+G2_Add_and_subtract_10s
+  FAIL p1 calc Check B option A cell: 38% of the cell is not grid paper (over 35%)
+G2_Add_and_subtract_on_a_number_line
+  FAIL x1 num-size Extra You Do 5 digits 6.6 mm tall beside 17.1 mm boxes (ratio 0.39, want 0.5 or more)
+  FAIL x2 num-size Extra You Do 6 digits 6.6 mm tall beside 17.1 mm boxes (ratio 0.39, want 0.5 or more)
+  FAIL x2 num-size Extra You Do 8 digits 6.6 mm tall beside 17.1 mm boxes (ratio 0.39, want 0.5 or more)
+  FAIL p2 num-size I Do 1 digits 6.6 mm tall beside 17.1 mm boxes (ratio 0.39, want 0.5 or more)
+  FAIL p3 num-size I Do 2 digits 6.6 mm tall beside 17.1 mm boxes (ratio 0.39, want 0.5 or more)
+G2_Add_two_numbers_across_a_100
+  FAIL pages Extra Practice Extra Practice sheet is 3 pages, cap is 2
+  FAIL p1 split Check B answer line 59 mm wide, its cell has 55 mm: it runs out of the box
+  FAIL p3 space I Do 2 picture uses 36% of the free height in its cell (24 of 67 mm): scale it up
+  FAIL p5 calc You Do 4 option A cell: 40% of the cell is not grid paper (over 35%)
+G2_Collect_and_represent_data
+  FAIL p3 num-size We Do 3 digits 6.1 mm tall beside 17.0 mm boxes (ratio 0.36, want 0.5 or more)
+  FAIL p4 num-size You Do 6 digits 6.1 mm tall beside 17.0 mm boxes (ratio 0.36, want 0.5 or more)
+  FAIL p5 num-size You Do 8 digits 6.1 mm tall beside 17.0 mm boxes (ratio 0.36, want 0.5 or more)
+G2_Compare_capacity_and_volume
+  FAIL p1 num-size Check A digits 4.3 mm tall beside 17.0 mm boxes (ratio 0.26, want 0.5 or more)
+G2_Compare_units_inches_feet_yards_cm
+  FAIL p3 space We Do 1 picture uses 44% of the free height in its cell (25 of 55 mm): scale it up
+G2_Equivalent_masses_kilograms_and_grams
+  FAIL p1 calc Check A option A cell: 41% of the cell is not grid paper (over 35%)
+  FAIL x2 overflow Extra You Do 8 part of the problem crosses its cell edge by 14.6 mm
+  FAIL x2 split Extra You Do 8 answer line 111 mm wide, its cell has 74 mm: it runs out of the box
+G2_Find_change
+  FAIL p1 center Check C picture off center: 1.9 mm left, -1.6 mm right
+G2_Odd_and_even_numbers
+  FAIL p1 num-size Check A digits 6.6 mm tall beside 17.0 mm boxes (ratio 0.39, want 0.5 or more)
+  FAIL p3 center We Do 2 answer line off center: 41.4 mm left, 11.0 mm right
+  FAIL p3 overflow We Do 2 problem runs past the side of the page
+  FAIL p3 overflow We Do 2 part of the problem crosses its cell edge by 25.1 mm
+  FAIL p3 space We Do 1 picture uses 44% of the free height in its cell (44 of 100 mm): scale it up
+  FAIL p3 space We Do 2 picture uses 32% of the free height in its cell (33 of 104 mm): scale it up
+G2_Read_time_on_a_digital_clock
+  FAIL p1 split Check B answer line 57 mm wide, its cell has 54 mm: it runs out of the box
+  FAIL p4 space You Do 4 picture uses 40% of the free height in its cell (46 of 115 mm): scale it up
+G2_Solve_shorter_by_problems_bar_models
+  FAIL p5 space You Do 4 picture uses 41% of the free height in its cell (24 of 59 mm): scale it up
+  FAIL p5 space You Do 7 picture uses 46% of the free height in its cell (24 of 52 mm): scale it up
+G2_Subtract_two_numbers_no_exchange
+  FAIL p2 overflow I Do 1 problem runs past the side of the page
+  FAIL p2 overflow I Do 1 part of the problem crosses its cell edge by 3.0 mm
+  FAIL p3 overflow I Do 2 problem runs past the side of the page
+  FAIL p3 overflow I Do 2 part of the problem crosses its cell edge by 3.0 mm
+G2_Two_step_word_problems
+  FAIL p2 space I Do 1 picture uses 50% of the free height in its cell (35 of 71 mm): scale it up
+G2_Understand_the_whole
+  FAIL pages - 6 pages, cap for Grade 2 is 5 (move the rest to Extra Practice)
+  FAIL pages - renderer could not keep the sheet within its page cap
+G3_Build_a_line_plot_from_inch_measurements
+  FAIL x1 num-size Extra You Do 8 digits 6.9 mm tall beside 16.0 mm boxes (ratio 0.43, want 0.5 or more)
+G3_Convert_mixed_numbers_to_improper_fractions
+  FAIL pages - 6 pages, cap for Grade 3 is 5 (move the rest to Extra Practice)
+  FAIL pages - renderer could not keep the sheet within its page cap
+  FAIL p1 num-size Check B digits 5.2 mm tall beside 16.0 mm boxes (ratio 0.32, want 0.5 or more)
+G3_Count_squares
+  FAIL x1 space Extra You Do 5 picture uses 50% of the free height in its cell (26 of 52 mm): scale it up
+G3_Divide_by_100
+  FAIL p1 calc Check B option A cell: 37% of the cell is not grid paper (over 35%)
+  FAIL p1 num-size Check A digits 6.2 mm tall beside 16.0 mm boxes (ratio 0.39, want 0.5 or more)
+  FAIL p2 center I Do 2 answer line off center: 0.3 mm left, -5.3 mm right
+  FAIL p2 overflow I Do 2 part of the problem crosses its cell edge by 2.1 mm
+  FAIL p4 calc You Do 1 option A cell: 35% of the cell is not grid paper (over 35%)
+G3_Find_the_rule_in_an_input_output_table
+  FAIL p3 num-size We Do 3 digits 5.0 mm tall beside 16.0 mm boxes (ratio 0.31, want 0.5 or more)
+  FAIL p5 num-size You Do 7 digits 4.5 mm tall beside 16.0 mm boxes (ratio 0.28, want 0.5 or more)
+G3_Identify_angles
+  FAIL p5 space You Do 7 picture uses 30% of the free height in its cell (24 of 79 mm): scale it up
+G3_Make_a_whole_with_hundredths
+  FAIL p2 space I Do 1 picture uses 44% of the free height in its cell (22 of 51 mm): scale it up
+  FAIL p2 space I Do 2 picture uses 44% of the free height in its cell (22 of 51 mm): scale it up
+  FAIL p5 text Exit 1 slash fraction "1 /100" (fractions are always stacked)
+G3_Round_to_nearest_10_100_or_1000
+  FAIL p3 num-size We Do 1 digits 6.2 mm tall beside 16.0 mm boxes (ratio 0.39, want 0.5 or more)
+  FAIL p4 num-size We Do 4 digits 6.2 mm tall beside 16.0 mm boxes (ratio 0.39, want 0.5 or more)
+  FAIL p5 num-size You Do 4 digits 6.2 mm tall beside 16.0 mm boxes (ratio 0.39, want 0.5 or more)
+G3_Tenths_on_a_place_value_chart
+  FAIL p2 space I Do 1 picture uses 50% of the free height in its cell (21 of 42 mm): scale it up
+G4_3D_shapes
+  FAIL p5 center You Do 7 answer line off center: 0.0 mm left, -22.1 mm right
+  FAIL p5 overflow You Do 7 problem runs past the side of the page
+  FAIL p5 overflow You Do 7 part of the problem crosses its cell edge by 18.8 mm
+  FAIL p5 space You Do 4 picture uses 38% of the free height in its cell (30 of 80 mm): scale it up
+G4_Add_to_a_mixed_number
+  FAIL p1 calc Check B option A cell: 49% of the cell is not grid paper (over 35%)
+G4_Area_of_compound_shapes
+  FAIL x1 center Extra You Do 3 answer line off center: 1.1 mm left, -20.5 mm right
+  FAIL x1 overflow Extra You Do 3 part of the problem crosses its cell edge by 17.2 mm
+  FAIL p5 overflow You Do 7 part of the problem crosses its cell edge by 12.4 mm
+  FAIL p5 split You Do 7 answer line 105 mm wide, its cell has 74 mm: it runs out of the box
+G4_Convert_mixed_numbers_to_improper_fractions
+  FAIL p1 grid Check B multi-step problem has 0 mm of grid working space, needs 40% of its row (75 mm)
+G4_Customary_length_and_weight
+  FAIL p3 center You Do 2 picture off center: 0.0 mm left, -10.0 mm right
+  FAIL p3 overflow You Do 2 problem runs past the side of the page
+  FAIL p3 overflow You Do 2 part of the problem crosses its cell edge by 6.7 mm
+G4_Find_missing_numbers
+  FAIL p4 overflow You Do 2 problem runs past the side of the page
+G4_Fraction_of_an_amount
+  FAIL p4 calc You Do 3 option A cell: 39% of the cell is not grid paper (over 35%)
+G4_Mental_strategies
+  FAIL p3 center We Do 1 answer line off center: 33.5 mm left, 17.8 mm right
+  FAIL p3 overflow We Do 1 part of the problem crosses its cell edge by 11.4 mm
+  FAIL p3 overflow We Do 2 problem runs past the side of the page
+G4_Points_lines_line_segments_and_rays
+  FAIL p4 center You Do 4 answer line off center: 49.0 mm left, 32.4 mm right
+  FAIL p4 overflow You Do 4 problem runs past the side of the page
+  FAIL p4 overflow You Do 4 part of the problem crosses its cell edge by 12.9 mm
+G4_Subtract_from_a_mixed_number
+  FAIL p1 calc Check B option A cell: 50% of the cell is not grid paper (over 35%)
+G4_Thousandths_as_decimals
+  FAIL p1 overflow Check B part of the problem crosses its cell edge by 2.7 mm
+  FAIL p1 split Check B answer line 66 mm wide, its cell has 55 mm: it runs out of the box
+  FAIL p3 center We Do 3 answer line off center: 19.7 mm left, 14.1 mm right
+  FAIL p3 overflow We Do 3 part of the problem crosses its cell edge by 1.7 mm
+G4_Understand_percentages
+  FAIL p1 calc Check B option A cell: 37% of the cell is not grid paper (over 35%)
+  FAIL p3 num-size We Do 3 digits 5.8 mm tall beside 15.6 mm boxes (ratio 0.37, want 0.5 or more)
+G5_2_step_function_machines
+  FAIL p5 num-size You Do 7 digits 5.3 mm tall beside 15.6 mm boxes (ratio 0.34, want 0.5 or more) (x2)
+  FAIL p5 num-size You Do 7 digits 5.0 mm tall beside 15.6 mm boxes (ratio 0.32, want 0.5 or more)
+G5_Add_mixed_numbers
+  FAIL p1 calc Check C option A cell: 43% of the cell is not grid paper (over 35%)
+G5_Area_rectangle_fractional_sides
+  FAIL p1 calc Check B option A cell: 37% of the cell is not grid paper (over 35%)
+  FAIL p1 calc Check C option A cell: 37% of the cell is not grid paper (over 35%)
+  FAIL x1 center Extra You Do 6 answer line off center: 0.0 mm left, -8.8 mm right
+  FAIL x1 overflow Extra You Do 6 part of the problem crosses its cell edge by 5.6 mm
+  FAIL x1 overflow Extra You Do 8 problem runs past the side of the page
+  FAIL p2 overflow I Do 2 problem runs past the side of the page
+  FAIL p3 center We Do 4 answer line off center: 0.0 mm left, -8.3 mm right
+  FAIL p3 overflow We Do 2 problem runs past the side of the page
+  FAIL p3 overflow We Do 4 problem runs past the side of the page
+  FAIL p3 overflow We Do 4 part of the problem crosses its cell edge by 5.6 mm
+  FAIL p4 center You Do 4 answer line off center: 1.1 mm left, -6.2 mm right
+  FAIL p4 overflow You Do 2 problem runs past the side of the page
+  FAIL p4 overflow You Do 4 problem runs past the side of the page
+  FAIL p4 overflow You Do 4 part of the problem crosses its cell edge by 3.5 mm
+  FAIL p5 center You Do 7 answer line off center: 1.1 mm left, -13.1 mm right
+  FAIL p5 overflow You Do 7 problem runs past the side of the page
+  FAIL p5 overflow You Do 7 part of the problem crosses its cell edge by 10.3 mm
+G5_Compare_digit_values
+  FAIL p1 calc Check C option A cell: 37% of the cell is not grid paper (over 35%)
+G5_Divide_by_a_decimal
+  FAIL p4 center You Do 3 answer line off center: 0.3 mm left, -9.4 mm right
+  FAIL p4 overflow You Do 3 part of the problem crosses its cell edge by 6.6 mm
+G5_Form_expressions
+  FAIL p3 center We Do 4 answer line off center: 0.0 mm left, -10.6 mm right
+  FAIL p3 overflow We Do 4 part of the problem crosses its cell edge by 7.3 mm
+  FAIL p4 center You Do 4 answer line off center: 0.0 mm left, -12.2 mm right
+  FAIL p4 num-size You Do 4 digits 5.8 mm tall beside 15.6 mm boxes (ratio 0.37, want 0.5 or more)
+  FAIL p4 overflow You Do 4 problem runs past the side of the page
+  FAIL p4 overflow You Do 4 part of the problem crosses its cell edge by 8.9 mm
+  FAIL p5 center You Do 5 answer line off center: 0.0 mm left, -8.6 mm right
+  FAIL p5 overflow You Do 5 part of the problem crosses its cell edge by 5.3 mm
+  FAIL p5 overflow You Do 7 problem runs past the side of the page
+G5_Fraction_of_an_amount
+  FAIL p4 calc You Do 3 option A cell: 41% of the cell is not grid paper (over 35%)
+  FAIL p4 calc You Do 4 option A cell: 41% of the cell is not grid paper (over 35%)
+G5_Multiply_fractions_by_fractions
+  FAIL p4 center You Do 7 answer line off center: 1.1 mm left, -13.1 mm right
+  FAIL p4 overflow You Do 7 problem runs past the side of the page
+  FAIL p4 overflow You Do 7 part of the problem crosses its cell edge by 10.3 mm
+K_Addition_add_together
+  FAIL x1 center Extra You Do 2 answer line off center: 3.5 mm left, 0.2 mm right
+  FAIL x1 center Extra You Do 5 answer line off center: 3.5 mm left, 0.2 mm right
+  FAIL x2 center Extra You Do 6 answer line off center: 3.5 mm left, 0.2 mm right
+  FAIL p2 overflow I Do 2 problem runs past the side of the page
+  FAIL p3 overflow We Do 2 problem runs past the side of the page
+  FAIL p4 overflow You Do 4 problem runs past the side of the page
+K_Heavier_and_lighter
+  FAIL p3 space We Do 1 picture uses 50% of the free height in its cell (50 of 101 mm): scale it up
+K_Partition_into_tens_and_ones
+  FAIL pages - 5 pages, cap for Kindergarten is 4 (move the rest to Extra Practice)
+  FAIL pages - renderer could not keep the sheet within its page cap
+K_Subtraction_counting_back
+  FAIL p3 space I Do 3 picture uses 35% of the free height in its cell (22 of 62 mm): scale it up
+K_Tell_the_time_to_the_hour
+  FAIL p3 space We Do 3 picture uses 44% of the free height in its cell (37 of 83 mm): scale it up
+  FAIL p4 space You Do 1 picture uses 40% of the free height in its cell (24 of 61 mm): scale it up
+K_Understand_14_15_and_16
+  FAIL pages - 5 pages, cap for Kindergarten is 4 (move the rest to Extra Practice)
+  FAIL pages - renderer could not keep the sheet within its page cap
