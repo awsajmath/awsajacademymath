@@ -1,0 +1,207 @@
+"""G5 · Compare and order (denominator). WRM Y6 Autumn Block 3 (Fractions A) Step 3.
+Sources: the step's Guide D teaching guide, teaching slides (same denominator: compare the numerators; Tiny's error
+11/18 > 2/3; one denominator a multiple of the other: change one; neither: find a common multiple and change both;
+Rosie and Amir's cakes 5/6 and 4/5) and worksheet (compare, order sets, explain). Pictures are our own: two bars of the
+same length cut into the common denominator, so the parts line up; a < > = circle to write in."""
+from defs._yb17 import (WORK, BOX, SBOX, choices, finish, warm_guide, guide, learn_guide, xeq, fbars, R, col, C1, C2, C3,
+                        scale, n_gen, tools_fb, tools_fl, stack, MC, markall, vis, pcmp, cmp_bars, cmp_work, order_row,
+                        coord, flist, W)
+
+E = lambda *it, fs=40: xeq(list(it), fs=fs)
+FL = lambda dens, marks=None: tools_fl(dens, 1, marks)
+
+
+def order3(fr, D, asc=True):
+    """three fractions: the change line (to D) and the order row."""
+    lines = [xeq([t, "=", (None, D)], fs=34) for t in fr if t[1] != D]
+    lines.append(order_row(3, "<" if asc else ">", fs=36, asc=asc))
+    return W(col(*lines, gap=8))
+
+
+L = dict(
+    id="G5_Compare_and_order_denominator", warm_h=30, check_h=48,
+    tools=["fractionlines", "fractionbar", "multchart", "compare"],
+    grade="Grade 5",
+    title="Compare and order (denominator)",
+    ican="I can compare and order fractions by making the denominators the same.",
+    ccss="4.NF.A.2",
+    wrm="WRM Year 6 · Autumn Block 3 · Step 3",
+    student_intro="In this lesson we will compare and order fractions with the same denominator.",
+    warm4=[
+        dict(q='<p class="big">7 × 12 =</p>', a="84", slide="7 × 12 = ___", strand="Multiply", when="fluency", calc=True),
+        dict(q='<p class="big">(12 − 4) × 3 =</p>', a="24", slide="(12 − 4) × 3 = ___", strand="Order of operations", when="last month", calc=True),
+        dict(q=f'Write the coordinates of B.<div class="vis">{coord(5, 1, "B")}</div>', a="(5, 1)", slide="Write the coordinates of point B.",
+             strand="Coordinates", when="last week"),
+        dict(q=f'Round 4.67 to the nearest tenth.{choices(["4.6", "4.7", "5.0"])}', a="4.7", slide="Round 4.67 to the nearest tenth.",
+             strand="Decimals", when="last term"),
+    ],
+    prereq=[
+        dict(q=f'Complete.<div class="vis">{scale(2, 5, 4, n2=None)}</div>', a="8/20", slide="2/5 = ___/20"),
+        dict(q=f'Circle the first common multiple of 4 and 6.{choices(["10", "12", "18", "24"])}', a="12",
+             slide="First common multiple of 4 and 6: 10, 12, 18 or 24?"),
+        dict(q=f'Write &lt;, &gt; or =.<div class="vis">{E((3, 8), "o", (5, 8), fs=44)}</div>', a="3/8 &lt; 5/8", slide="3/8 ___ 5/8"),
+    ],
+    intro=dict(
+        vocab=[("compare", "find which is greater or less"), ("multiple", "a number in a times table: 12 is a multiple of 4"),
+               ("equivalent fractions", "fractions with the same value: 2/3 = 8/12")],
+        svg=stack(cmp_bars((2, 3), (3, 4), 12, unit=300), E((8, 12), "&lt;", (9, 12), fs=34)),
+        rule="Make the denominators the same. Then compare the numerators: the greater numerator is the greater fraction.",
+        stem="I can use ___ as the denominator. ___ is greater than ___.",
+    ),
+    ido=[
+        pcmp((2, 3), (11, 18), 18, bars=False, a="2/3 = 12/18, so 2/3 &gt; 11/18"),
+        pcmp((2, 3), (3, 4), 12, a="8/12 &lt; 9/12, so 2/3 &lt; 3/4"),
+        dict(prompt="Order from smallest to greatest.", svg=order3([(1, 2), (3, 8), (3, 4)], 8), a="4/8, 3/8, 6/8: 3/8, 1/2, 3/4"),
+    ],
+    wedo=[
+        pcmp((3, 5), (7, 10), 10, a="6/10 &lt; 7/10, so 3/5 &lt; 7/10"),
+        pcmp((5, 6), (7, 12), 12, bars=False, a="10/12 &gt; 7/12, so 5/6 &gt; 7/12"),
+        pcmp((2, 3), (4, 5), 15, bars=False, a="10/15 &lt; 12/15, so 2/3 &lt; 4/5"),
+        dict(prompt="Tiny says 7/12 &gt; 2/3 because 7 &gt; 2. Is Tiny right?", svg=cmp_bars((7, 12), (2, 3), 12), work=choices(["Yes", "No"]),
+             a="No. 2/3 = 8/12 and 7/12 &lt; 8/12."),
+    ],
+    youdo=[
+        pcmp((1, 2), (3, 8), 8, stars=1, a="4/8 &gt; 3/8, so 1/2 &gt; 3/8"),
+        pcmp((2, 5), (3, 10), 10, stars=1, a="4/10 &gt; 3/10, so 2/5 &gt; 3/10"),
+        pcmp((3, 4), (7, 8), 8, stars=1, a="6/8 &lt; 7/8, so 3/4 &lt; 7/8"),
+        pcmp((5, 6), (2, 3), 6, stars=2, bars=False, a="5/6 &gt; 4/6, so 5/6 &gt; 2/3"),
+        pcmp((3, 4), (5, 6), 12, stars=2, bars=False, a="9/12 &lt; 10/12, so 3/4 &lt; 5/6"),
+        dict(stars=2, prompt="Order from smallest to greatest.", svg=order3([(2, 3), (5, 9), (7, 9)], 9), a="6/9, 5/9, 7/9: 5/9, 2/3, 7/9"),
+        dict(stars=3, prompt="Amir eats 5/6 of a cake. Rosie eats 4/5 of the same size cake. Who eats more?", **WORK,
+             svg=cmp_work((5, 6), (4, 5), 30), a="25/30 &gt; 24/30. Amir eats more."),
+        dict(stars=3, prompt="Order from smallest to greatest.", svg=order3([(3, 4), (5, 8), (7, 12)], 24), **WORK,
+             a="18/24, 15/24, 14/24: 7/12, 5/8, 3/4"),
+    ],
+    exit=[
+        pcmp((3, 5), (2, 3), 15, bars=False, a="9/15 &lt; 10/15, so 3/5 &lt; 2/3"),
+        dict(prompt="True or false? With the same denominator, the greater numerator is the greater fraction.", work=choices(["True", "False"]),
+             a="True (for example 3/5 &gt; 2/5)"),
+    ],
+)
+markall(L)
+
+L["guide_src"] = "Guide D · WRM Y6 · Autumn · Block 3 · Step 3 · Compare and order (denominator)"
+L["guide_url"] = "https://drive.google.com/file/d/12Z0EVGEGeQU2urEv3SlbvIcdUZJGXlK9/view"
+L["guide"] = guide(
+    one="To compare fractions with different denominators, make the denominators the same, then compare the numerators: “I can use 12 as the denominator. 9/12 is greater than 8/12.”",
+    dnm="compare the numerators only when the denominators match. Is one denominator a multiple of the other? Change one fraction. If not, find a common multiple and change both.",
+    model="Two bars of the same length cut into the same number of parts, so the parts line up; then × arrows to the common denominator.",
+    avoid="Comparing numerators before the denominators match (Tiny: 7 > 2). “Bigger denominator, bigger fraction.” Cross-multiplying tricks.",
+    strands=["multiply facts", "order of operations", "coordinates", "round decimals"],
+    checks=["Equivalent fractions: 2/5 = 8/20.", "First common multiple of 4 and 6: 12.", "Same denominator: 3/8 < 5/8."],
+    gate="if students cannot make equivalent fractions, they cannot reach a common denominator: rebuild × top and bottom (Step 1) first.",
+    vocab=[("compare", "find which is greater or less"), ("multiple", "a number in a times table"), ("equivalent fractions", "same value: 2/3 = 8/12")],
+    words=["“Look at the denominators first. Are they the same?”", "“Is one denominator a multiple of the other?”",
+           "“What denominator can we use? What do we multiply by?”", "“Now the denominators match. Which numerator is greater?”"],
+    routine="Denominators same? If not, find the common denominator, change, compare the numerators, write the sign. Choral, partner, alone.",
+    route=["2/3 and 11/18: 18 is a multiple of 3; 2/3 = 12/18 > 11/18.", "2/3 and 3/4: list multiples, 12; 8/12 < 9/12.", "Order 1/2, 3/8, 3/4: change all to eighths."],
+    ido_watch=["<b>Comparing numerators first</b> (11 > 2): “Are the denominators the same?”", "<b>Using 3 × 4 = 12 every time</b>: fine, but look for a smaller one first."],
+    talk="Partner A finds the common denominator, partner B changes the fractions; together write the sign. Stem: “I can use ___ as the denominator.”",
+    wedo_watch=["<b>Changing only the numerator</b>: “× the top and the bottom.”", "<b>Agreeing with Tiny</b>: line up the bars."],
+    stuck="Forced choice: “Is one denominator a multiple of the other, yes or no?” Then ask the next step.",
+    indep="Check every student's first ★ problem within 2 minutes. Fraction strips and a multiplication chart on the tables.",
+    skip="Protect: change one fraction, compare. Leave ordering three fractions and the cake problem for later.",
+    exits=["3/5 and 2/3: 9/15 < 10/15. Shows: finds a common denominator for both.", "True. Shows: states the rule."],
+    show="Show Tiny: “11/18 > 2/3 because 11 > 2.” “Agree? Prove it.” (2/3 = 12/18 > 11/18.)",
+    stems="“I am comparing ___ and ___.” · “I can use ___ as the denominator.” · “___ is greater than ___.”",
+    support="Fraction strips, the Compare fraction lines tool, multiplication chart for multiples.",
+)
+L["warm_guide"] = warm_guide(["multiply facts", "order of operations", "coordinates", "round decimals"],
+                             "Give a multiplication chart for box 1. For box 2: “Parentheses first.”")
+L["learn_guide"] = learn_guide(
+    intro="In this lesson we will compare and order fractions with the same denominator.",
+    point="Cut both bars into 12 equal parts: 2/3 = 8/12 and 3/4 = 9/12. Now the parts are the same size, so 9 parts is more than 8 parts.",
+    ell="Pre-teach compare, multiple, equivalent fractions. Point to the two bars. Frame: “___ is greater than ___.”",
+    student="“I can use 12 as the denominator. 8/12 is less than 9/12, so 2/3 is less than 3/4.” Choral, partner, alone.",
+    tier2="Real fraction strips: lay 2/3 and 3/4 one under the other; then the twelfths strip.",
+    watch="Students who say 3/4 < 2/3 because 4 > 3. Response: “Make the parts the same size first.”")
+
+
+def nc(a, b, D, you=True, **kw):
+    """note for comparing a and b with denominator D."""
+    x, y = a[0] * D // a[1], b[0] * D // b[1]
+    s = "&lt;" if x < y else ("&gt;" if x > y else "=")
+    w = "less than" if x < y else ("greater than" if x > y else "equal to")
+    chg = [t for t in (a, b) if t[1] != D]
+    st = [f"Look at the denominators: {a[1]} and {b[1]}."]
+    st.append(f"Use {D}: " + ", ".join(f"{t[0]}/{t[1]} = {t[0] * D // t[1]}/{D}" for t in chg) + ".")
+    st.append(f"Compare the numerators: {x} and {y}.")
+    st.append(f"Write {a[0]}/{a[1]} {s} {b[0]}/{b[1]}.")
+    if you:
+        st = [f"{i + 1}. {t}" for i, t in enumerate(st)]
+    one_mult = (D == max(a[1], b[1]))
+    d = dict(intro=f"We compare {a[0]}/{a[1]} and {b[0]}/{b[1]}.",
+             point=(f"{D} is a multiple of {min(a[1], b[1])}, so change one fraction. " if one_mult else f"Neither denominator is a multiple of the other; {D} is a common multiple, so change both. ")
+                   + f"{x}/{D} is {w} {y}/{D}: the parts are the same size, so compare how many.",
+             steps=st, ell=f"Frame: “I can use {D} as the denominator. ___ is {w} ___.”",
+             tier2=f"Bars cut into {D}: shade {x} and {y}. Which is longer?",
+             watch=kw.pop("watch", f"Comparing {a[0]} and {b[0]} before changing. Response: “Are the denominators the same yet?”"),
+             tools=[{"k": "fractionlines", "dens": sorted({a[1], b[1], D}) if D <= 12 else sorted({a[1], b[1]}), "to": 1, "marks": [f"{a[0]}/{a[1]}", f"{b[0]}/{b[1]}"]}, MC(min(a[1], b[1]))])
+    if you:
+        d["tell"] = kw.pop("tell", "“Same denominator first. Then compare the numerators.”")
+    d.update(kw)
+    return d
+
+
+def no(fr, D, you=True, **kw):
+    cv = [(t, t[0] * D // t[1]) for t in fr]
+    order = [t for t, _ in sorted(cv, key=lambda z: z[1])]
+    st = [f"Use {D} for all: " + ", ".join(f"{t[0]}/{t[1]} = {n}/{D}" for t, n in cv) + ".", "Order the numerators: smallest first.",
+          "Write the fractions in that order: " + ", ".join(f"{t[0]}/{t[1]}" for t in order) + "."]
+    if you:
+        st = [f"{i + 1}. {t}" for i, t in enumerate(st)]
+    d = dict(intro="We order the fractions from smallest to greatest.",
+             point=f"Change all to {D}ths so the parts are the same size, then order the numerators: " + ", ".join(f"{t[0]}/{t[1]}" for t in order) + ".",
+             steps=st, ell="Frame: “The smallest is ___. The greatest is ___.”", tier2=f"Write each one on a card as ___/{D}, then put the cards in order.",
+             watch="Ordering by the denominators. Response: “Change them all first. Then look at the numerators.”",
+             tools=[{"k": "fractionlines", "dens": sorted({t[1] for t in fr}), "to": 1, "marks": [f"{t[0]}/{t[1]}" for t in fr]}])
+    if you:
+        d["tell"] = kw.pop("tell", "“Change them all to the same denominator first.”")
+    d.update(kw)
+    return d
+
+
+finish(L, {
+    "prereq": [
+        n_gen("We write 2/5 with denominator 20.", "5 × 4 = 20, so × 4 top and bottom: 2/5 = 8/20.", ["5 × 4 = 20.", "2 × 4 = 8.", "Write 8/20."],
+              "Frame: “2/5 = ___/20.”", "Multiplication chart: column 5, down to 20.", "Writing 2/20. Response: “Same number, top and bottom.”", [MC(5, 4)], you=False),
+        n_gen("We find the first common multiple of 4 and 6.", "Multiples of 4: 4, 8, 12. Multiples of 6: 6, 12. 12 is the first in both lists.",
+              ["Count in 4s: 4, 8, 12.", "Count in 6s: 6, 12.", "Circle 12."], "Frame: “___ is a multiple of 4 and of 6.”",
+              "Multiplication chart: columns 4 and 6; find the first number in both.", "Circling 24 (4 × 6). Response: “Is there a smaller one in both lists?”",
+              [MC(4), MC(6)], you=False, stuck="Gate: if multiples are not secure, practice counting in steps first."),
+        n_gen("We compare 3/8 and 5/8.", "Same denominator: the parts are the same size. 3 parts is less than 5 parts, so 3/8 < 5/8.",
+              ["The denominators are the same.", "Compare 3 and 5.", "Write &lt;."], "Frame: “3/8 is less than 5/8.”", "Shade 3 and 5 parts on two bars of 8.",
+              "Writing &gt;. Response: “Which bar has more parts shaded?”", [FL([8], ["3/8", "5/8"])], you=False),
+    ],
+    "ido": [
+        nc((2, 3), (11, 18), 18, you=False, say="“Tiny says 11 > 2. Are the denominators the same? No. Change 2/3.”", student="“2/3 = 12/18. 12/18 is greater than 11/18.”"),
+        nc((2, 3), (3, 4), 12, you=False, say="“Multiples of 3: 3, 6, 9, 12. Multiples of 4: 4, 8, 12.”", student="“8/12 is less than 9/12.”"),
+        no([(1, 2), (3, 8), (3, 4)], 8, you=False, say="“Eighths for all: 4/8, 3/8, 6/8.”"),
+    ],
+    "wedo": [
+        nc((3, 5), (7, 10), 10, you=False),
+        nc((5, 6), (7, 12), 12, you=False),
+        nc((2, 3), (4, 5), 15, you=False),
+        n_gen("We check what Tiny says.", "2/3 = 8/12. 7/12 < 8/12, so Tiny is not right: compare only when the denominators match.",
+              ["Change 2/3 to 8/12.", "Compare 7 and 8.", "7/12 &lt; 2/3.", "Circle No."], "Frame: “Tiny is not right because ___.”",
+              "Look at the two bars: which is longer?", "Agreeing because 7 > 2. Response: “Are the parts the same size?”", [FL([3, 12], ["7/12", "2/3"])], you=False),
+    ],
+    "youdo": [
+        nc((1, 2), (3, 8), 8),
+        nc((2, 5), (3, 10), 10),
+        nc((3, 4), (7, 8), 8),
+        nc((5, 6), (2, 3), 6),
+        nc((3, 4), (5, 6), 12, tell="“Find a common multiple of 4 and 6.”"),
+        no([(2, 3), (5, 9), (7, 9)], 9),
+        nc((5, 6), (4, 5), 30, intro="We find who eats more cake.", tell="“Find a common multiple of 6 and 5.”",
+           ell="Frame: “___ eats more because ___ is greater than ___.”", reveals="Compares in a context with both fractions changed."),
+        no([(3, 4), (5, 8), (7, 12)], 24, tell="“Find a common multiple of 4, 8 and 12: 24.”", reveals="Orders three fractions with a common denominator."),
+    ],
+    "exit": [
+        nc((3, 5), (2, 3), 15, you=False, reveals="Finds a common denominator and compares."),
+        n_gen("We decide true or false.", "True: with the same denominator the parts are the same size, so more parts is greater (3/5 > 2/5).",
+              ["Think of 3/5 and 2/5.", "The parts are the same size.", "Circle True."], "Frame: “It is true because ___.”",
+              "Show 3/5 and 2/5 on bars.", "Circling False. Response: “Same size parts: which has more?”", [FL([5], ["2/5", "3/5"])], you=False,
+              reveals="States the same-denominator rule."),
+    ],
+})

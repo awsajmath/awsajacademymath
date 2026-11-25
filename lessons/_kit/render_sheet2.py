@@ -199,7 +199,7 @@ body.gk div[data-level="1"], body.gk[data-level="1"] { --pic: 34mm; } body.gk di
 body.g1 div[data-level="1"], body.g1[data-level="1"] { --pic: 32mm; } body.g1 div[data-level="2"], body.g1[data-level="2"] { --pic: 25mm; --wpic: 17mm; }
 body.g2 div[data-level="1"], body.g2[data-level="1"] { --pic: 30mm; } body.g2 div[data-level="2"], body.g2[data-level="2"] { --pic: 24mm; --wpic: 16mm; }
 body.g3 div[data-level="1"], body.g3[data-level="1"] { --pic: 28mm; } body.g3 div[data-level="2"], body.g3[data-level="2"] { --pic: 23mm; --wpic: 15mm; }
-.p1.t1 { --k: .92; } .p1.t2 { --k: .84; } .p1.t3 { --k: .76; } .p1.t4 { --k: .66; }
+.p1.t1 { --k: .92; } .p1.t2 { --k: .84; } .p1.t3 { --k: .76; } .p1.t4 { --k: .66; } .p1.t5 { --k: .58; } .p1.t5 .warmrow.w4 .cell { min-height: 0 !important; } .p1.t5 .checkrow .cell { min-height: 0 !important; }
 .box { width: calc(var(--bw) * var(--k)); height: calc(var(--bh) * var(--k)); }
 .box.sm { width: calc(var(--bw) * var(--k) - 2mm); height: calc(var(--bh) * var(--k) - 1mm); }
 .frame .box { width: calc(var(--bw) * var(--k) - 3mm); }
@@ -500,6 +500,7 @@ def calc_cell(text, q, num, tag='', cls='', avail=92.5, prompt=''):
         pr = f'<div class="cpr">{stars.group(1) + " " if stars else ""}{prompt}</div>'; band += 0 if prompt else 6; rows += 0 if prompt else 1
     else: pr = ''
     head = f'<span class="num">{num}</span>{tag}{pr}'
+    rows = max(rows, int((band + (4 if len(texts) > 1 else 0)) * 2.4 / sq) + 1)   # the band stays under 30% of the cell
     if len(texts) == 1:
         cq1 = ''.join(f'<p class="cq" style="font-size:{f:.2f}mm">{t}</p>' for t in (lines1 or texts))
         body = (f'<div class="cband">{head}{cq1}</div><div class="cgrid"></div>')

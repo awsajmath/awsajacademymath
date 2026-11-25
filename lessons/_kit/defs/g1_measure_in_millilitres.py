@@ -1,0 +1,171 @@
+"""Grade 1 · Measure in millilitres (support block; the site title keeps the WRM spelling, the text uses US
+"milliliters").
+Sources: WRM Y2 Spring Block 4 (Mass, capacity and temperature) Step 6 teaching slides, worksheet, answers and its
+Guide D teaching guide (Curriculum Hub). Cups and glasses give different answers, so we use a standard unit: the
+milliliter (mL). Read the volume on the scale of a beaker: find what each line is worth (10 or 5), read on a line and
+between lines (halfway: 45 mL), draw the level for a target volume, total spoons of 5 mL. All amounts 100 mL or less;
+no liters yet. Pictures are our own: measuring beakers with a scale in mL. Test formats: multiple choice, true or
+false, "Explain why". Year build yb46 (24 Nov)."""
+from defs._yb46 import (N, attach, finish_warm, guide, gd, wq, Wm, calc, fr, frs, big, choices, TF, mc, labeled,
+                        beaker, glasses, wbal)
+from defs._k_w09 import trk
+
+B10 = lambda v, **k: beaker(v, major=10, minor=10, **k)
+B5 = lambda v, **k: beaker(v, major=10, minor=5, **k)
+VOL = fr("{B} mL")
+JG = lambda v, st=10: {"k": "jug", "value": v, "max": 100, "step": 10, "minor": 2 if st == 5 else 1, "unit": "ml"}
+
+WARM4 = [
+    calc("7 + 8 =", "15", "Add within 20", "fluency"),
+    Wm(wq("Circle the glass with more water.", glasses([0.3, 0.8], labels="AB", s=0.8)) + choices(["A", "B"]), "B",
+       "Which glass has more water?", "Volume", "last month"),
+    Wm(wq("Count in 5s.", trk([5, 10, 15, None], cell=64, h=60, fs=30)), "20", "Count in 5s: 5, 10, 15, ___", "Counting", "last week"),
+    dict(q='<p class="big">54 + 32</p>', a="86", slide="54 + 32 = ___ (column method)", strand="Add 2-digit numbers", when="last term", calc=True),
+]
+
+L = dict(
+    id="G1_Measure_in_millilitres", warm_h=30, check_h=46,
+    tools=["jug", "numberline", "counters"],
+    grade="Grade 1",
+    title="Measure in millilitres",
+    ican="I can measure volume in milliliters. I can read the scale on a beaker.",
+    ccss="K.MD.A.2, 3.MD.A.2 (readiness)",
+    wrm="WRM Year 2 · Spring Block 4 · Step 6",
+    prereq=[
+        dict(q=wq("Circle the full glass.", glasses([1, 0.4], labels="AB", s=0.8)) + choices(["A", "B"]), a="A", slide="Which glass is full?"),
+        dict(q=wq("Count in 10s.", trk([10, 20, 30, None], cell=64, h=60, fs=30)), a="40", slide="Count in 10s: 10, 20, 30, ___"),
+        dict(q=big("40 + 5 = {B}"), a="45", slide="40 + 5 = ___"),
+    ],
+    intro=dict(
+        vocab=[("volume", "how much liquid is in it"), ("milliliter", "a small unit of volume. We write mL."), ("interval", "the gap between 2 lines")],
+        svg=B10(60),
+        rule="We measure liquid in milliliters (mL). Find what each line is worth. Then read the level of the water.",
+        stem="Each line is worth ___. The volume is ___ mL.",
+    ),
+    ido=[
+        dict(prompt="Read the volume.", svg=B10(80), work=VOL, a="80 mL",
+             notes="The lines go up in 10. The water is on the 80 line. The volume is 80 mL."),
+        dict(prompt="Read the volume.", svg=B10(45), work=VOL, a="45 mL",
+             notes="The water is between 40 and 50. It is halfway. Halfway between 40 and 50 is 45 mL."),
+        dict(prompt="Read the volume.", svg=B5(35), work=VOL, a="35 mL",
+             notes="Now there is a line between each number. 2 jumps make 10, so each line is 5. 30, then 35."),
+    ],
+    wedo=[
+        dict(prompt="Read the volume.", svg=B10(60), work=VOL, a="60 mL"),
+        dict(prompt="Read the volume.", svg=B5(25), work=VOL, a="25 mL"),
+        dict(prompt="Draw a line to show 70 mL.", svg=B10(0, write=True), work="", a="A line on the 70 mark"),
+        dict(prompt="1 spoon holds 5 mL. Count 3 spoons.", svg=None, work=big("5, 10, {B}") + VOL, a="15; 15 mL", multistep=False),
+    ],
+    youdo=[
+        dict(stars=1, prompt="Read the volume.", svg=B10(30), work=VOL, a="30 mL"),
+        dict(stars=1, prompt="Read the volume.", svg=B10(90), work=VOL, a="90 mL"),
+        dict(stars=1, prompt="Circle the volume.", svg=B10(50), work=mc(["5 mL", "50 mL", "15 mL"]), a="b) 50 mL"),
+        dict(stars=2, prompt="Read the volume.", svg=B10(65), work=VOL, a="65 mL"),
+        dict(stars=2, prompt="Read the volume.", svg=B5(15), work=VOL, a="15 mL"),
+        dict(stars=2, prompt="Draw a line to show 40 mL.", svg=B10(0, write=True), work="", a="A line on the 40 mark"),
+        dict(stars=3, wide=True, prompt="Circle the beaker with more water.", svg=labeled([B5(55), B5(75)], gap=40),
+             work=choices(["A", "B"]), a="B (75 mL)"),
+        dict(stars=3, wide=True, prompt="Tiny says: “The water is on the line after 20, so it is 21 mL.” Explain why Tiny is wrong.",
+             svg=B5(25), work=frs("Each line is worth {B}.", "The volume is {B} mL."), a="5; 25"),
+    ],
+    exit=[
+        dict(wide=True, prompt="Read the volume.", svg=B10(70), work=VOL, a="70 mL"),
+        dict(wide=True, prompt="Read the volume.", svg=B5(45), work=VOL, a="45 mL"),
+    ],
+)
+L["student_intro"] = "In this lesson we will measure liquid in milliliters. We read the scale on a beaker."
+finish_warm(L, WARM4, "Give cubes for box 1, 2 same glasses for box 2, a number line for box 3 and base ten for box 4.")
+
+L["guide_src"] = "Guide D · WRM Y2 · Spring · Block 4 · Step 6 · Measure in millilitres"
+L["guide_url"] = "https://drive.google.com/file/d/1whQ1SJZMkCo18lZLC1_us1myaFEGai8m/view"
+L["guide"] = guide(
+    one="The volume of a liquid is read on the scale of a beaker in milliliters (mL): find the interval, then read the level: “Each line is worth ___. The volume is ___ mL.”",
+    dnm="not every scale goes up in 10: count the lines between 2 numbers first. Read the line the water touches, not the line below it.",
+    model="A clear measuring beaker with a printed mL scale and water; a teaspoon (about 5 mL).",
+    avoid="Liters and 1 L = 1,000 mL (later); amounts over 100 mL; reading from the top of the beaker down.",
+    strands=["add within 20 (fluency)", "volume (last month)", "counting in 5s (last week)", "add 2-digit numbers (last term)"],
+    checks=["Full or not full.", "Count in 10s.", "40 + 5 = 45."],
+    gate="if counting in 10s and 5s is not secure, count up a beaker's scale aloud from the bottom before reading levels.",
+    vocab=[("volume", "how much liquid is in it"), ("milliliter", "a small unit of volume. We write mL."), ("interval", "the gap between 2 lines")],
+    words=["“4 cups or 5 glasses? We need one fair unit: milliliters.”", "“How much is each line worth?”",
+           "“The volume of water in the beaker is ___ mL.”"],
+    routine="Find 0 at the bottom. Count the lines between 2 numbers. Find the water level. Read it. Say mL.",
+    route=["Capacity is the most it holds; volume is what is in it now.", "Cups and glasses disagree: we need mL.",
+           "Lines go up in 10: read on a line (80 mL).", "Between 2 lines: halfway is 45 mL.", "Lines worth 5: count 30, 35.",
+           "Draw the level for a volume; total spoons of 5 mL."],
+    ido_watch=["<b>Reads 40 for 45:</b> “Is the water on 40 or above it? What is halfway?”",
+               "<b>Counts each line as 10:</b> “How many lines from 30 to 40? 2 jumps make 10.”"],
+    talk="Partner A says what each line is worth. Partner B reads the level: “The volume is ___ mL.” Swap.",
+    wedo_watch=["<b>Draws the line at 7:</b> “Which number shows 70 mL? Count up in 10s.”", "<b>Counts spoons 1, 2, 3:</b> “Each spoon is 5 mL. Count in 5s.”"],
+    stuck="Give a beaker strip to lay next to the picture. Put a finger on the water line and count up in 10s from the bottom.",
+    indep="Check every student's first ★ problem within 2 minutes. Beakers, water and a teaspoon at a station. Read each question aloud.",
+    skip="Protect: read a level on a line worth 10. Leave lines worth 5 and Explain why until that is secure.",
+    exits=["70 mL: reads a level on a line.", "45 mL: reads halfway between 40 and 50."],
+    show="Show the beaker at 25 mL with lines worth 5. “Tiny says 21 mL. Who is right?”",
+    stems="“Each line is worth ___.” “The volume is ___ mL.” “Halfway between ___ and ___ is ___.”",
+    support="Clear beakers with an mL scale, water or rice, a teaspoon, a number line in 5s and 10s.",
+)
+L["learn_guide"] = gd(intro="In this part we learn 3 words: volume, milliliter, interval.",
+                      point="A milliliter is a standard unit, so everyone's answer matches; the interval tells what each line on the beaker is worth.",
+                      ell="Pour a teaspoon of water: “about 5 milliliters, mL”. Point to the lines: “interval”. Students echo.",
+                      student="“The volume is ___ mL.” Rehearse: choral, partner, on your own.",
+                      tier2="Students pour water to the 50 mL line on a real beaker, then read it aloud.",
+                      watch="Students who read the line below the water. Response: “Which line does the water touch?”")
+
+attach(L, {
+    "prereq": [
+        N("In this problem we find full.", "Full means no more water can go in.", ["Look at the top.", "Circle A."], "Frame: “A is full.”",
+          "Fill a real cup.", "Circling B. Response: “Can more water go in?”", tools=[{"k": "jug", "scale": False, "jugs": [1, 0.4]}]),
+        N("In this problem we count in 10s.", "A beaker scale often counts in 10s.", ["Say 10, 20, 30.", "Write 40."], "Choral count.",
+          "Use ten rods.", "Writing 31. Response: “Each jump is 10.”", tools=[{"k": "numberline", "from": 0, "to": 50}]),
+        N("In this problem we add 5.", "40 and 5 more is 45, like halfway between 40 and 50.", ["Start at 40.", "Count on 5.", "Write 45."],
+          "Frame: “40 and 5 is 45.”", "Use a number line.", "Writing 44. Response: “Count 5 jumps.”", tools=[{"k": "numberline", "from": 40, "to": 50}]),
+    ],
+    "ido": [
+        N("In this problem the water is on a line.", "The lines go up in 10. The water is on 80.", ["Start at 0.", "Count up in 10s.", "Write 80 mL."],
+          "Frame: “The volume is 80 mL.”", "Trace the scale with a finger.", "Writing 8. Response: “Read the whole number.”",
+          say="“How much is each line worth?”", tools=[JG(80)]),
+        N("In this problem the water is between lines.", "Halfway between 40 and 50 is 45.", ["Find 40 and 50.", "The water is halfway.", "Write 45 mL."],
+          "Frame: “Halfway between 40 and 50 is 45.”", "Use a number line from 40 to 50.", "Writing 40. Response: “Is it on 40 or above it?”", tools=[JG(45)]),
+        N("In this problem each line is worth 5.", "2 jumps from 30 to 40, so each line is 5: 30, 35.", ["Count the lines from 30 to 40.", "Each is 5.", "Write 35 mL."],
+          "Frame: “Each line is worth 5.”", "Count in 5s on a number line.", "Writing 31. Response: “What is each line worth?”",
+          say="“Count the jumps from 30 to 40.”", tools=[JG(35, 5)]),
+    ],
+    "wedo": [
+        N("In this problem we read on a line.", "The water is on 60.", ["Count up in 10s.", "Write 60 mL."], "Partner reads aloud.",
+          "Trace with a finger.", "Writing 50. Response: “Which line does the water touch?”", tools=[JG(60)]),
+        N("In this problem each line is worth 5.", "20, then 1 more line: 25.", ["Find 20.", "Count 1 line: 25.", "Write 25 mL."],
+          "Frame: “Each line is worth 5.”", "Count in 5s.", "Writing 21. Response: “Count in 5s.”", tools=[JG(25, 5)]),
+        N("In this problem we draw the level.", "Count up in 10s to 70 and draw the water line there.", ["Count 10, 20 ... 70.", "Find the 70 line.", "Draw a line across."],
+          "Frame: “I drew the line at 70.”", "Pour real water to 70 mL.", "Drawing at 7 cm or at 60. Response: “Count up again.”", tools=[JG(70)]),
+        N("In this problem we count spoons.", "Each spoon is 5 mL, so count in 5s: 5, 10, 15.", ["Say 5 for spoon 1.", "Count in 5s.", "Write 15 mL."],
+          "Frame: “3 spoons is 15 mL.”", "Pour 3 real teaspoons into a beaker.", "Writing 3. Response: “Each spoon is 5 mL.”", tools=[{"k": "numberline", "from": 0, "to": 20}]),
+    ],
+    "youdo": [
+        N("In this problem the water is on a line.", "The water is on 30.", ["Count up in 10s.", "Write 30 mL."], "Frame: “The volume is 30 mL.”",
+          "Trace with a finger.", "Writing 3. Response: “Read the whole number.”", tell="“Start at the bottom. Count up.”", tools=[JG(30)]),
+        N("In this problem the water is on a line.", "The water is on 90.", ["Count up in 10s.", "Write 90 mL."], "Frame: “The volume is 90 mL.”",
+          "Trace with a finger.", "Writing 100. Response: “Is it full?”", tell="“Read the line the water touches.”", tools=[JG(90)]),
+        N("In this problem we choose the volume.", "The water is on 50.", ["Read the level.", "Circle b."], "Frame: “The volume is 50 mL.”",
+          "Trace with a finger.", "Circling 5 mL. Response: “Read the whole number.”", tell="“Read the number, then circle.”", tools=[JG(50)]),
+        N("In this problem the water is halfway.", "Halfway between 60 and 70 is 65.", ["Find 60 and 70.", "Halfway.", "Write 65 mL."],
+          "Frame: “Halfway is 65.”", "Use a number line from 60 to 70.", "Writing 60. Response: “Is it above 60?”", tell="“Halfway between 2 tens ends in 5.”", tools=[JG(65)]),
+        N("In this problem each line is worth 5.", "10, then 1 more line: 15.", ["Find 10.", "Count 1 line.", "Write 15 mL."], "Frame: “Each line is worth 5.”",
+          "Count in 5s.", "Writing 11. Response: “Count in 5s.”", tell="“Check what each line is worth.”", tools=[JG(15, 5)]),
+        N("In this problem we draw the level.", "Count up to 40 and draw the line there.", ["Count 10, 20, 30, 40.", "Draw a line across."],
+          "Frame: “I drew the line at 40.”", "Pour real water to 40 mL.", "Drawing at 4 small lines. Response: “Count in 10s.”",
+          tell="“Draw straight across the beaker.”", tools=[JG(40)]),
+        N("In this problem we compare 2 volumes.", "A is 55 mL, B is 75 mL. 75 is more, so B has more.", ["Read A.", "Read B.", "Circle B."],
+          "Frame: “B has more water than A.”", "Read each with a partner.", "Circling A. Response: “Which number is greater?”",
+          tell="“Read both first.”", reveals="Reads and compares. Skip if overloaded.", tools=[JG(55, 5), JG(75, 5)]),
+        N("In this problem Tiny is wrong.", "Each line is worth 5, not 1. The line after 20 is 25.", ["Count the lines from 20 to 30.", "Write 5.", "Write 25."],
+          "Frame: “Each line is worth 5.”", "Count in 5s on a number line.", "Agreeing with Tiny. Response: “Is each line worth 1?”",
+          tell="“Check the interval.”", reveals="Explains the interval. Skip if overloaded.", tools=[JG(25, 5)]),
+    ],
+    "exit": [
+        N("In this problem we read on a line.", "The water is on 70.", ["Count up in 10s.", "Write 70 mL."], "Read the question aloud.",
+          "Read aloud; no prompting.", "Writing 7. Note it.", reveals="Reads a scale in 10s."),
+        N("In this problem the water is between numbers.", "Lines worth 5: 40, then 45.", ["Find 40.", "Count 1 line.", "Write 45 mL."], "Read the question aloud.",
+          "Read aloud.", "Writing 41. Note it.", reveals="Reads lines worth 5."),
+    ],
+})
