@@ -53,7 +53,7 @@ L = dict(
         dict(prompt="a = 4. Find the value of 3a + 1.", svg=xcubes(3, 1, letter="a"), work=frs("3 × 4 = {B}", "3a + 1 = {B}"), a="12; 13"),
         dict(prompt="Complete the table.", svg=stable(["a", "5a"], [["1", None], ["5", None], ["10", None]]), a="5 · 25 · 50"),
         dict(prompt="a = 5. Kim says: “2a = 25.” Circle True or False. Explain.", work=TF + fr("2a means 2 × a, so 2a = {B}."),
-             a="10 · False: 2a means 2 times 5"),
+             a="10 · False: 2 times 5 is 10, not 25"),
         dict(prompt="m = 6. What is the value of 20 − 2m? Circle it.", work=mc(["8", "18", "12", "26"]), a="a) 8 (20 − 12)"),
     ],
     youdo=[

@@ -69,7 +69,7 @@ L = dict(
         dict(stars=2, prompt="A school trip costs c = 5p + 20. c is the cost in QR. p represents students. Find c when p = 10.",
              work=frs("5 × 10 = {B}", "c = QR {B}"), a="50; QR 70", multistep=True),
         dict(stars=3, prompt="Max says: “c = 9h + 3. When h = 4, c = 9 + 4 + 3 = 16.” Circle True or False. Explain.",
-             work=TF + fr("9h means 9 × h, so c = {B}."), a="39 · False: 9h means 9 times h, 36 and 3 more"),
+             work=TF + fr("9h means 9 × h, so c = {B}."), a="39 · False: 9 times 4 is 36, then add 3"),
         dict(stars=3, prompt="A square has side t. Circle all the formulae that are right.", work=choices(["P = 4t", "A = t × t", "P = t + 4", "A = 4t"]),
              a="P = 4t and A = t × t"),
     ],
