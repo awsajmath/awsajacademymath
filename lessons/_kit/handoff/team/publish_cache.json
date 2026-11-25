@@ -677,12 +677,10 @@
   "checked": "2026-11-25 01:48"
  },
  "K_Measure_length_using_objects": {
-  "hash": "4689e80f1e2f2f639cb3affaff2bebcba27406b4fd85e40f9d6b1eacaf12a871",
-  "pass": false,
-  "reasons": [
-   "layout: 9 FAIL (p1 Check C center: picture off center: 19.8 mm left, 6.6 mm right; p3 We Do 3 center: picture off center: 44.3 mm left, 14.8 mm right; p4 You Do 1 center: picture off center: 15.2 mm left, 5.1 mm right ...)"
-  ],
-  "checked": "2026-11-24 23:33"
+  "hash": "7b0ff387429c9b401cd0bb40dc635eba75ed92b3a7dd499d919ec87feb1c2bb8",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-25 01:54"
  },
  "K_Sort_2D_shapes": {
   "hash": "1c01f9f76e85c807402aaaed57615b591d9460b7e4a1d0aefad8d930d3219643",
@@ -1235,12 +1233,10 @@
   "checked": "2026-11-25 01:51"
  },
  "K_Recognise_a_half_of_an_object_or_a_shape": {
-  "hash": "ce92b1dc6de34d88aadf475ebdcc8bcc2d6b243fc8bce3dad4a8f6c7f103f3bc",
-  "pass": false,
-  "reasons": [
-   "layout: 18 FAIL (p1 Check A center: picture off center: 9.2 mm left, 3.1 mm right; p1 Check B center: picture off center: 20.7 mm left, 6.9 mm right; p2 I Do 1 center: picture off center: 31.6 mm left, 10.5 mm right ...)"
-  ],
-  "checked": "2026-11-24 23:34"
+  "hash": "83367e0836a12c36f525bf86c3a636377cc36e2b56c226f268a0c5c38a9077a9",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-25 01:55"
  },
  "K_Sort_count_find_total": {
   "hash": "c5d4129110d2040e4f4b45a1e582c34298d43e8a999c43f0eb23d45fc6fc1ae7",
@@ -1251,12 +1247,10 @@
   "checked": "2026-11-24 23:39"
  },
  "K_Missing_number_problems": {
-  "hash": "afeef6b11a65ca410e3c85f5735243826fef829c98a68e4cf02395b694d1357e",
-  "pass": false,
-  "reasons": [
-   "layout: 10 FAIL (p1 Warm-up 4 center: picture off center: 7.9 mm left, 2.6 mm right; p2 I Do 1 center: picture off center: 36.3 mm left, 12.1 mm right; p2 I Do 2 center: picture off center: 34.9 mm left, 11.6 mm right ...)"
-  ],
-  "checked": "2026-11-24 23:34"
+  "hash": "d2bfb2592c15397fc9842ff25aab11a5658f0ba9c0ed0f47325805f96d6a2323",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-25 01:54"
  },
  "K_Subtraction_on_a_number_line": {
   "hash": "6a333f782c576d1c1757812d8125c3e0c9604db4c16e25569e48921cc4a05108",
@@ -1741,12 +1735,10 @@
   "checked": "2026-11-24 23:04"
  },
  "K_Groups_of_tens_and_ones": {
-  "hash": "40354150590482de12172555fb79322a6fb36d1870a77814ab6373b5d33461da",
-  "pass": false,
-  "reasons": [
-   "layout: 12 FAIL (p1 Warm-up 1 center: picture off center: 13.4 mm left, 4.5 mm right; p1 Check C center: picture off center: 4.5 mm left, 1.5 mm right; p2 I Do 1 center: picture off center: 65.5 mm left, 21.8 mm right ...)"
-  ],
-  "checked": "2026-11-24 23:32"
+  "hash": "f98254332265f5d76679c1697f29bb6646790203f53742f5a5cfef702b04fa75",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-25 01:52"
  },
  "G2_Hundreds_tens_and_ones": {
   "hash": "feaef3da7772992451463c3b950c61a5eb7edec7f29fe43aa2bff461d7f32b9a",
@@ -2887,5 +2879,107 @@
   "pass": true,
   "reasons": [],
   "checked": "2026-11-25 01:51"
+ },
+ "K_Find_a_quarter_of_a_quantity": {
+  "hash": "56ba29803d99992a3b7dc1af1ff8ac2b23315f2c719b39b89bc4811341183a86",
+  "pass": false,
+  "reasons": [
+   "layout: 2 FAIL (p0  pages: 5 pages, cap for Kindergarten is 4 (move the rest to Extra Practice); p0  pages: renderer could not keep the sheet within its page cap)"
+  ],
+  "checked": "2026-11-25 01:52"
+ },
+ "K_Make_arrays": {
+  "hash": "ac6e3dec958e033b1d58955ff423e9da56628161e7cdea71cef74a986f7dc1ee",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-25 01:52"
+ },
+ "K_Heavier_and_lighter": {
+  "hash": "6e97ba52edcdce02a70de362dc4c6599de10cb3f1d9ee42787b32e5204206d2b",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-25 01:52"
+ },
+ "K_Make_equal_groups_grouping": {
+  "hash": "87052f864e480c44a4fe85e16ae729c26a12f1da078a27d4baee451a69d9b25f",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-25 01:53"
+ },
+ "K_Make_doubles": {
+  "hash": "b712fe57ac3c1a81e51b159a7b56656848db7653a4de4d488245808e16f99167",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-25 01:53"
+ },
+ "K_Make_equal_groups_sharing": {
+  "hash": "1d4ef14a58b3ac705d495aeeb67bf27372089c10e4e6c99b6ac543b8519ed877",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-25 01:53"
+ },
+ "K_Measure_capacity": {
+  "hash": "c0130b32080678c5805dae9f60da4e985ef70ac341d7aa21248a05f22b70f8c4",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-25 01:54"
+ },
+ "K_Measure_mass": {
+  "hash": "b6e7c493fa0a5e3efead342cfa646fd193f69f2be2755703d07c372490915caa",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-25 01:54"
+ },
+ "K_Months_of_the_year": {
+  "hash": "36844a800e4f0e39534d8b56c936c5c3dafa1adbb808b9ca5acae4eb6de1bc0a",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-25 01:54"
+ },
+ "K_Ordinal_numbers": {
+  "hash": "e5ab06eca77a1eff81129a3ee66cec5dddbc531654c91a491b55501f6f0ae7ec",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-25 01:55"
+ },
+ "K_Near_doubles": {
+  "hash": "28c7b00717dbb1bdaea989ed1acab70c5e81e958b4907864e341e4fc77eefe53",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-25 01:55"
+ },
+ "K_Partition_into_tens_and_ones": {
+  "hash": "c99b363c65d08e462005865fa90944d3123a5f709104298fe961acdd275258d2",
+  "pass": false,
+  "reasons": [
+   "layout: 2 FAIL (p0  pages: 5 pages, cap for Kindergarten is 4 (move the rest to Extra Practice); p0  pages: renderer could not keep the sheet within its page cap)"
+  ],
+  "checked": "2026-11-25 01:55"
+ },
+ "K_Patterns_with_2D_and_3D_shapes": {
+  "hash": "01603e74f6a4eefa89777be4ef8709159fb7b7a83dbc1446a4bd8e8030a5ac72",
+  "pass": false,
+  "reasons": [
+   "layout: 2 FAIL (p0  pages: 5 pages, cap for Kindergarten is 4 (move the rest to Extra Practice); p0  pages: renderer could not keep the sheet within its page cap)"
+  ],
+  "checked": "2026-11-25 01:55"
+ },
+ "K_Recognise_a_half_of_a_quantity": {
+  "hash": "db6913ce4f178d9e9db8fa950f723418b6e76fbf7e4d4820b92d93148ea06f19",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-25 01:55"
+ },
+ "K_Recognise_a_quarter_of_an_object_or_a_shape": {
+  "hash": "2c42bf04be5d192f082a1fdef6628b87c5c329937312d29aece139821d046c23",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-25 01:56"
+ },
+ "K_Recognise_a_quarter_of_a_quantity": {
+  "hash": "255c46f06b27dc2ba0dc852417d7111be80022adc9f4e964571388f1a7dcb7f6",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-25 01:56"
  }
 }
