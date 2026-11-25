@@ -62,7 +62,7 @@ L = dict(
         dict(wide=True, prompt="1. Write 3,472 in expanded form. 2. Write it in words.",
              work=frs("3,472 = {B} + {B}", "+ {B} + {B}") + lines(1),
              a="3,000 + 400 + 70 + 2. three thousand, four hundred seventy-two"),
-        dict(wide=True, prompt="Write the number in standard form.", work=big("8,000 + 200 + 60 + 3 ="), calc=True, a="8,263"),
+        dict(wide=True, prompt="Write the number in standard form.", work=big("8,000 + 200 + 60 + 3 = {B}"), a="8,263"),
     ],
     youdo=[
         dict(stars=1, wide=True, prompt="Complete.", svg=PIC(pv4(2, 1, 5, 6, "base10", cw=140)),
