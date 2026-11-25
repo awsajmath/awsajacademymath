@@ -414,6 +414,8 @@ BANK = [
     E("backwards", "Position and direction", "K", "The way your back is facing.", ["Move ___ backwards."], "إلى الخلف", "ila al-khalf", syn=["backward"]),
     E("move forwards", "Position and direction", "K", "Go the way you are facing.", ["Move ___ forwards."], "تحرّك إلى الأمام", "taharrak ila al-amam", "check"),
     E("move backwards", "Position and direction", "K", "Go the other way, back.", ["Move ___ backwards."], "تحرّك إلى الخلف", "taharrak ila al-khalf", "check"),
+    E("up", "Position and direction", "K", "Towards the top.", ["Move ___ up."], "إلى الأعلى", "ila al-a'la", "check"),
+    E("down", "Position and direction", "K", "Towards the bottom.", ["Move ___ down."], "إلى الأسفل", "ila al-asfal", "check"),
     E("front", "Position and direction", "K", "The part that faces forwards.", ["The ___ is at the front."], "الأمام", "al-amam", "check"),
     E("top", "Position and direction", "K", "The highest part.", ["The ___ is at the top."], "الأعلى", "al-a'la", "check"),
     E("bottom", "Position and direction", "K", "The lowest part.", ["The ___ is at the bottom."], "الأسفل", "al-asfal", "check"),
@@ -747,7 +749,7 @@ AR_SAME = {
     "gram (g)": "gram", "kilogram (kg)": "kilogram", "liter (l)": "liter", "milliliter (ml)": "milliliter",
     "pictogram": "picture graph", "pictograms": "picture graph", "bar chart": "bar graph", "dot plot": "line plot",
     "hundred chart": "hundred square", "100 chart": "hundred square", "anticlockwise turn": "counterclockwise",
-    "rectilinear": "rectilinear shape", "substitution": "substitute", "scale drawing": "scale (drawing)", "cube numbers": "cube number", "negative numbers": "negative number",
+    "rectilinear": "rectilinear shape", "mirror line": "line of symmetry", "substitution": "substitute", "scale drawing": "scale (drawing)", "cube numbers": "cube number", "negative numbers": "negative number",
     "to the power of 3": "cubed", "rest": "left (remaining)",
     "1st": "first (position)", "2nd": "second (position)", "3rd": "third (position)", "4th": "fourth (position)",
     "5th": "fifth (position)", "6th": "sixth (position)", "7th": "seventh (position)", "8th": "eighth (position)",
@@ -950,7 +952,7 @@ def resolve(term, meaning="", senses=None):
         got = []
         for i, p in enumerate(parts):
             pm = mparts[i] if len(mparts) == len(parts) else meaning
-            t = _lookup(p, pm, senses)
+            t = _lookup(_norm(p), pm, senses)
             if not t: return None                  # every part must be a known word, or no Arabic at all
             got.append(t)
         got = [t for i, t in enumerate(got) if i == 0 or t["ar"] != got[i - 1]["ar"]]   # "left / spare": one الباقي

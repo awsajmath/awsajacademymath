@@ -64,8 +64,6 @@ G3_Add_two_4digit_numbers_one_exchange
   FAIL p4 calc You Do 3 option A cell: 36% of the cell is not grid paper (over 35%)
 G3_Build_a_line_plot_from_inch_measurements
   FAIL x2 num-size Extra You Do 8 digits 6.9 mm tall beside 16.0 mm boxes (ratio 0.43, want 0.5 or more)
-G3_Convert_between_analogue_and_digital_times
-  FAIL p1 split Check C answer line 56 mm wide, its cell has 54 mm: it runs out of the box
 G3_Convert_mixed_numbers_to_improper_fractions
   FAIL pages - 6 pages, cap for Grade 3 is 5 (move the rest to Extra Practice)
   FAIL pages - renderer could not keep the sheet within its page cap
@@ -78,9 +76,6 @@ G3_Divide_by_100
   FAIL p2 center I Do 2 answer line off center: 0.3 mm left, -5.3 mm right
   FAIL p2 overflow I Do 2 part of the problem crosses its cell edge by 2.1 mm
   FAIL p4 calc You Do 1 option A cell: 37% of the cell is not grid paper (over 35%)
-G3_Find_the_rule_in_an_input_output_table
-  FAIL p3 num-size We Do 3 digits 5.0 mm tall beside 16.0 mm boxes (ratio 0.31, want 0.5 or more)
-  FAIL p5 num-size You Do 7 digits 4.5 mm tall beside 16.0 mm boxes (ratio 0.28, want 0.5 or more)
 G3_Identify_angles
   FAIL p5 space You Do 7 picture uses 30% of the free height in its cell (24 of 79 mm): scale it up
 G3_Make_a_whole_with_hundredths
@@ -187,6 +182,5 @@ K_Addition_add_together
 K_Partition_into_tens_and_ones
   FAIL pages - 5 pages, cap for Kindergarten is 4 (move the rest to Extra Practice)
   FAIL pages - renderer could not keep the sheet within its page cap
-K_Understand_14_15_and_16
-  FAIL pages - 5 pages, cap for Kindergarten is 4 (move the rest to Extra Practice)
-  FAIL pages - renderer could not keep the sheet within its page cap
+G3_Convert_between_analogue_and_digital_times
+  FAIL p1 split Check C answer line 56 mm wide, its cell has 54 mm: it runs out of the box
