@@ -289,7 +289,8 @@
    "title": "Sort 2D shapes",
    "path": "lessons/g1-sort-2d-shapes/",
    "sheet": "lessons/g1-sort-2d-shapes/sheet.pdf",
-   "slides": 16,
+   "extra": "lessons/g1-sort-2d-shapes/extra.pdf",
+   "slides": 20,
    "wrm": "WRM Year 2 · Autumn Block 3 · Step 7",
    "ccss": "1.G.A.1, K.G.B.4"
   },
@@ -1809,7 +1810,7 @@
    "path": "lessons/k-count-from-20-to-50/",
    "sheet": "lessons/k-count-from-20-to-50/sheet.pdf",
    "extra": "lessons/k-count-from-20-to-50/extra.pdf",
-   "slides": 20,
+   "slides": 23,
    "wrm": "WRM Year 1 · Spring Block 3 · Step 1",
    "ccss": "K.CC.A.1, 1.NBT.A.1"
   },
@@ -1820,7 +1821,7 @@
    "path": "lessons/k-count-from-50-to-100/",
    "sheet": "lessons/k-count-from-50-to-100/sheet.pdf",
    "extra": "lessons/k-count-from-50-to-100/extra.pdf",
-   "slides": 22,
+   "slides": 24,
    "wrm": "WRM Year 1 · Summer Block 4 · Step 1",
    "ccss": "K.CC.A.1, 1.NBT.A.1"
   },
