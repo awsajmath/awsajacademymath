@@ -671,12 +671,10 @@
   "checked": "2026-11-25 01:45"
  },
  "K_Compose_shapes": {
-  "hash": "ef3af44cbe8ae60728fdd866f14d002980c599dffb55b280c67b2bbefa5212ef",
-  "pass": false,
-  "reasons": [
-   "layout: 9 FAIL (p1 Warm-up 4 center: picture off center: 39.1 mm left, 13.0 mm right; p1 Check B center: picture off center: 6.2 mm left, 2.1 mm right; p3 We Do 3 center: picture off center: 74.4 mm left, 24.8 mm right ...)"
-  ],
-  "checked": "2026-11-24 23:27"
+  "hash": "90cab4841c88d264fe11161994c6fe44382e9b034fbc038ee7e9e0b13d90bbb6",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-25 01:48"
  },
  "K_Measure_length_using_objects": {
   "hash": "4689e80f1e2f2f639cb3affaff2bebcba27406b4fd85e40f9d6b1eacaf12a871",
@@ -1225,20 +1223,16 @@
   "checked": "2026-11-25 01:47"
  },
  "K_Find_a_half_of_an_object_or_a_shape": {
-  "hash": "105a45ca169da33440fce8d05c16e90fcc6e70767613f1b8ddeed680cec52ed3",
-  "pass": false,
-  "reasons": [
-   "layout: 18 FAIL (p1 Check A center: picture off center: 15.9 mm left, 5.3 mm right; p1 Check B center: picture off center: 15.9 mm left, 5.3 mm right; p2 I Do 1 center: picture off center: 38.2 mm left, 12.7 mm right ...)"
-  ],
-  "checked": "2026-11-24 23:30"
+  "hash": "3cb70caf49cc2e8a55f566d43c17a7f6c5f42a17d624753f4b087a1eb210d2e4",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-25 01:51"
  },
  "K_Doubles": {
-  "hash": "f6fac46ba15396933c594248b10f76955e13b2acdbcbe9b75ed94f84f8583d1c",
-  "pass": false,
-  "reasons": [
-   "layout: 5 FAIL (p3 We Do 3 center: picture off center: 24.0 mm left, 8.0 mm right; p4 You Do 1 center: picture off center: 98.4 mm left, 32.8 mm right; p4 You Do 2 center: picture off center: 11.6 mm left, 3.9 mm right ...)"
-  ],
-  "checked": "2026-11-24 23:31"
+  "hash": "a3a97c63dc37ebd20534bd8d9bc98a157a2c1c287b15594b634b9763bd56face",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-25 01:51"
  },
  "K_Recognise_a_half_of_an_object_or_a_shape": {
   "hash": "ce92b1dc6de34d88aadf475ebdcc8bcc2d6b243fc8bce3dad4a8f6c7f103f3bc",
@@ -2811,5 +2805,87 @@
   "pass": true,
   "reasons": [],
   "checked": "2026-11-25 01:47"
+ },
+ "K_Compare_groups_by_matching": {
+  "hash": "efb88bec931cdc71cddb85c10fb32eadc286924a0977fc2d23b471599de20278",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-25 01:47"
+ },
+ "K_Compare_lengths_and_heights": {
+  "hash": "b9d182ee25229f5f1fad4d9eef7afc8ee25856ac773ad31679a06d9fcab0e54e",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-25 01:48"
+ },
+ "K_Count_in_coins": {
+  "hash": "09bae51c0d658fad5010fab04fdc05f16264faed98547f5e24b97352a9945f75",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-25 01:48"
+ },
+ "K_Count_by_making_groups_of_tens": {
+  "hash": "8067f190ec9db2739256574acd1f6c942325df95143a0ad3407d2114258ca739",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-25 01:48"
+ },
+ "K_Count_within_20": {
+  "hash": "9958aa57c626375d24b3a8ff242682e83251968803ce8a2cdb3f16d9a1a1ce6f",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-25 01:49"
+ },
+ "K_Days_of_the_week": {
+  "hash": "f7494fc531cb9218cc03f0258daf9b9b2c36597152ed09b366753f8e4df07e3b",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-25 01:49"
+ },
+ "K_Describe_position_above_and_below": {
+  "hash": "2ac7b9511e49f0b6036bff67430635de27b43d0d05980314d0056f4e4613e2cb",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-25 01:49"
+ },
+ "K_Count_objects": {
+  "hash": "769bc373cffb39f0dc482cc6cc19c19b1b0e26654e55e4e6c433fc612f67a2e6",
+  "pass": false,
+  "reasons": [
+   "layout: 1 FAIL (p4 Exit ticket exit: exit ticket starts 147 mm from the top, not in the bottom half (from 148.5 mm))"
+  ],
+  "checked": "2026-11-25 01:49"
+ },
+ "K_Describe_position_left_and_right": {
+  "hash": "1c62010f894f07f173ca58e113b0c552c685251d60240f4d0b409090afe255ef",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-25 01:50"
+ },
+ "K_Describe_position_forwards_and_backwards": {
+  "hash": "171151075520f10fdc701b92ab17edf0a7c3945f2f27a6934e2cf2e0abfab9e1",
+  "pass": false,
+  "reasons": [
+   "layout: 3 FAIL (p2 I Do 1 box-shape: answer box 31 x 21 mm is only 1.47 x as wide as tall (want 1.5 or more); p2 I Do 2 box-shape: answer box 31 x 21 mm is only 1.47 x as wide as tall (want 1.5 or more); p3 We Do 1 box-shape: answer box 31 x 21 mm is only 1.47 x as wide as tall (want 1.5 or more))"
+  ],
+  "checked": "2026-11-25 01:50"
+ },
+ "K_Describe_turns": {
+  "hash": "215c388ff24b6439e7197e9cf4ec9bc2074433466cce7cb1c19cc969d1b6cd73",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-25 01:50"
+ },
+ "K_Find_a_half_of_a_quantity": {
+  "hash": "673e122677e6deee3be49cd56961f7ccf0440160db733bac370dbb0ef90672a3",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-25 01:51"
+ },
+ "K_Find_a_quarter_of_an_object_or_a_shape": {
+  "hash": "24a0a1869898098039b83658bf6ed90fb67ed752c6b411f247e6db251d1a0c2e",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-25 01:51"
  }
 }
