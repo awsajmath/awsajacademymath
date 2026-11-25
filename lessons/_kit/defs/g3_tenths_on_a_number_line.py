@@ -26,7 +26,7 @@ L = dict(
     ccss="3.NF.A.2, 4.NF.C.6",
     wrm="WRM Year 4 · Spring Block 4 · Step 4",
     prereq=[
-        dict(q=wq("Count in tenths.") + big("0.6, 0.7, 0.8, {B}"), a="0.9", slide="Count in tenths: 0.6, 0.7, 0.8, ___"),
+        dict(q=wq("Count in tenths: 0.6, 0.7, 0.8. What comes next? Circle it.") + mc(["0.9", "0.10", "1.8"]), a="a) 0.9", slide="Count in tenths: 0.6, 0.7, 0.8, ___"),
         dict(q=wq("What comes after 0.9? Circle it.") + mc(["0.10", "1", "1.9"]), a="b) 1", slide="What comes after 0.9?"),
         dict(q=wq("Write as a decimal.") + fr("3/10 = {B}"), a="0.3", slide="3 tenths as a decimal"),
     ],
@@ -114,7 +114,7 @@ L["learn_guide"] = gd(intro="In this part we learn 3 words: interval, tenths and
 attach(L, {
     "prereq": [
         N("In this problem we count in tenths.", "Each step is 1 tenth more: 0.9.", ["0.6, 0.7, 0.8, 0.9."], "Choral count in tenths.",
-          "Place value counters: add 1 tenth each time.", "Writing 0.10. Response: “After 8 tenths comes 9 tenths.”", tools=[NL(0, 1)]),
+          "Place value counters: add 1 tenth each time.", "Circling 0.10. Response: “After 8 tenths comes 9 tenths.”", tools=[NL(0, 1)]),
         N("In this problem we find what comes after 0.9.", "10 tenths make 1 whole, so after 0.9 comes 1.", ["0.9 + 0.1 = 1.", "Circle b)."],
           "Frame: “10 tenths make 1 whole.”", "Decimal grid: fill the 10th column.", "Circling 0.10. Response: “What do 10 tenths make?”", tools=[DG(9)]),
         N("In this problem we write a fraction as a decimal.", "3 tenths is 0.3: 0 ones and 3 tenths.", ["3 tenths.", "Write 0.3."],

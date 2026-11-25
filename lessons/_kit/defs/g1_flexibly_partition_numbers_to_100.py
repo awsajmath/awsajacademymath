@@ -61,7 +61,7 @@ L = dict(
         dict(prompt="Count the tens and ones. Complete.", svg=TO(3, 12), work=big("42 = 30 + {B}"), a="12"),
         dict(prompt="Complete the part-whole model.", svg=PW(64, [50, None], r=50), work=big("64 = 50 + {B}"), a="14"),
         dict(prompt="Tiny says: “56 = 40 + 6.” Circle True or False. Explain.", work=TF + big("56 = 40 + {B}"),
-             a="False. 40 + 6 = 46. 56 = 40 + 16."),
+             a="False. It is 16."),
     ],
     youdo=[
         dict(stars=1, prompt="Count. Complete.", svg=TO(1, 17), work=big("27 = 10 + {B}"), a="17"),
@@ -73,7 +73,7 @@ L = dict(
         dict(stars=2, prompt="2 tens and 15 ones. Which number is it? Circle it.", work=mc(["215", "35", "25"]), a="b) 35"),
         dict(stars=3, prompt="Find the missing number.", work=big("81 = {B} + 21"), a="60"),
         dict(stars=3, prompt="Tiny says: “2 tens and 13 ones is 213.” Circle True or False. Explain.", svg=TO(2, 13),
-             work=TF + fr("2 tens and 13 ones is {B}."), a="False. 20 + 13 = 33."),
+             work=TF + fr("2 tens and 13 ones is {B}."), a="False. It is 33."),
     ],
     exit=[
         dict(wide=True, prompt="Partition 53 in 2 ways.", work=big("53 = 50 + {B}") + big("53 = 40 + {B}"), a="3 · 13"),

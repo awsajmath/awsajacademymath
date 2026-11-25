@@ -796,7 +796,7 @@
    "path": "lessons/g1-temperature/",
    "sheet": "lessons/g1-temperature/sheet.pdf",
    "extra": "lessons/g1-temperature/extra.pdf",
-   "slides": 17,
+   "slides": 18,
    "wrm": "WRM Year 2 · Spring Block 4 · Step 9",
    "ccss": ""
   },
@@ -3897,8 +3897,9 @@
    "title": "Multiply and divide decimals by powers of 10 written with exponents (10^1, 10^2, 10^3) and explain the pattern",
    "path": "lessons/g5-multiply-and-divide-decimals-by-powers-of-10-written-with-exponents-10-1-10-2-10-3-and-explain-the-pattern/",
    "sheet": "lessons/g5-multiply-and-divide-decimals-by-powers-of-10-written-with-exponents-10-1-10-2-10-3-and-explain-the-pattern/sheet.pdf",
-   "slides": 17,
-   "wrm": "Custom CCSS lesson · #33",
+   "extra": "lessons/g5-multiply-and-divide-decimals-by-powers-of-10-written-with-exponents-10-1-10-2-10-3-and-explain-the-pattern/extra.pdf",
+   "slides": 20,
+   "wrm": "Custom CCSS lesson · #51",
    "ccss": "5.NBT.A.2"
   },
   {
@@ -3907,7 +3908,8 @@
    "title": "Multiply and divide decimals in context",
    "path": "lessons/g5-multiply-and-divide-decimals-in-context/",
    "sheet": "lessons/g5-multiply-and-divide-decimals-in-context/sheet.pdf",
-   "slides": 17,
+   "extra": "lessons/g5-multiply-and-divide-decimals-in-context/extra.pdf",
+   "slides": 18,
    "wrm": "WRM Year 6 · Spring Block 3 · Step 9",
    "ccss": "5.NBT.B.7"
   },
@@ -3947,7 +3949,8 @@
    "title": "Order of operations",
    "path": "lessons/g5-order-of-operations/",
    "sheet": "lessons/g5-order-of-operations/sheet.pdf",
-   "slides": 17,
+   "extra": "lessons/g5-order-of-operations/extra.pdf",
+   "slides": 19,
    "wrm": "WRM Year 6 · Autumn Block 2 · Step 15",
    "ccss": "5.OA.A.1"
   },
@@ -3990,7 +3993,7 @@
    "path": "lessons/g5-read-and-write-decimals-to-thousandths-in-word-form-and-expanded-form/",
    "sheet": "lessons/g5-read-and-write-decimals-to-thousandths-in-word-form-and-expanded-form/sheet.pdf",
    "extra": "lessons/g5-read-and-write-decimals-to-thousandths-in-word-form-and-expanded-form/extra.pdf",
-   "slides": 21,
+   "slides": 24,
    "wrm": "Custom CCSS lesson · #50",
    "ccss": "5.NBT.A.3.A"
   },
@@ -4142,7 +4145,7 @@
    "path": "lessons/k-20-30-40-and-50/",
    "sheet": "lessons/k-20-30-40-and-50/sheet.pdf",
    "extra": "lessons/k-20-30-40-and-50/extra.pdf",
-   "slides": 22,
+   "slides": 24,
    "wrm": "WRM Year 1 · Spring Block 3 · Step 2",
    "ccss": "K.CC.A.1, 1.NBT.B.2"
   },
@@ -4260,8 +4263,8 @@
    "path": "lessons/k-compose-shapes-from-smaller-shapes/",
    "sheet": "lessons/k-compose-shapes-from-smaller-shapes/sheet.pdf",
    "extra": "lessons/k-compose-shapes-from-smaller-shapes/extra.pdf",
-   "slides": 21,
-   "wrm": "Custom CCSS lesson · #60",
+   "slides": 23,
+   "wrm": "Custom CCSS lesson · #4",
    "ccss": "K.G.B.6"
   },
   {
@@ -4293,7 +4296,7 @@
    "path": "lessons/k-count-from-20-to-50/",
    "sheet": "lessons/k-count-from-20-to-50/sheet.pdf",
    "extra": "lessons/k-count-from-20-to-50/extra.pdf",
-   "slides": 20,
+   "slides": 23,
    "wrm": "WRM Year 1 · Spring Block 3 · Step 1",
    "ccss": "K.CC.A.1, 1.NBT.A.1"
   },
@@ -4304,7 +4307,7 @@
    "path": "lessons/k-count-from-50-to-100/",
    "sheet": "lessons/k-count-from-50-to-100/sheet.pdf",
    "extra": "lessons/k-count-from-50-to-100/extra.pdf",
-   "slides": 22,
+   "slides": 24,
    "wrm": "WRM Year 1 · Summer Block 4 · Step 1",
    "ccss": "K.CC.A.1, 1.NBT.A.1"
   },
@@ -4314,7 +4317,8 @@
    "title": "Count in 10s",
    "path": "lessons/k-count-in-10s/",
    "sheet": "lessons/k-count-in-10s/sheet.pdf",
-   "slides": 17,
+   "extra": "lessons/k-count-in-10s/extra.pdf",
+   "slides": 20,
    "wrm": "WRM Year 1 · Summer Block 1 · Step 2",
    "ccss": "K.CC.A.1, 2.NBT.A.2"
   },

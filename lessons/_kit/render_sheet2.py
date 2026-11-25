@@ -1107,8 +1107,8 @@ def _answers(cell, grade, avail, wr=.72, floor=False):
                         u = f'<span class="nw">{left}</span> <span class="nw">{right}</span>'
                         w = max(_em(_text(_BOXT.sub(' ', left))), _em(_text(_BOXT.sub(' ', right))) + bwf * len(_BOXT.findall(right)))
                     out.append(f'<span class="u wd ns">{u}</span>'); widest = max(widest, w); total += w + .8
-                    if '<span class="nw">' + left in u: parts.append((_em(_text(_BOXT.sub(' ', left))), len(_BOXT.findall(left)), bw))
-                    parts.append((_em(_text(_BOXT.sub(' ', right))), len(_BOXT.findall(right)), bw))
+                    if '<span class="nw">' + left in u: parts.append((_em(_text(_BOXT.sub(' ', left))), len(_BOXT.findall(left)), bw, 0))
+                    parts.append((_em(_text(_BOXT.sub(' ', right))), len(_BOXT.findall(right)), bw, 2.5 * H_ if 'wbx' in right else 0))
                     continue
                 if long_:                                            # a number sentence that must wrap: keep "= 12" together
                     u = re.sub(r'([=+\u2212×÷<>])\s+(\d)', '\\1&nbsp;\\2', u)
@@ -1116,10 +1116,11 @@ def _answers(cell, grade, avail, wr=.72, floor=False):
                 u = re.sub(r'((?:[^\s<>"]|<(?:b|i)>|</(?:b|i)>)*\s*<span class="box[^>]*></span>[.,?!¢]?)', r'<span class="nw">\1</span>', u)
                 w = max([_em(t) for t in txt.split()] + [_em(_text(_BOXT.sub(' ', g))) + bwf + .3 for g in re.findall(r'<span class="nw">(.*?</span>[.,?!¢]?)</span>', u)])
                 out.append(f'<span class="u wd{"" if nb else " lead"}{" ns" if long_ and len(re.findall(r"[A-Za-z]{2,}", txt)) < 3 else ""}">{u}</span>')
-                if not nb: parts.append((w, 0, 0))
+                if not nb: parts.append((w, 0, 0, 0))
+                elif 'wbx' in u: parts.append((max(_em(t) for t in txt.split()) if txt.split() else 0, 1, bw, 2.5 * H_))   # a word box keeps its 2.5 x width
             else:
                 w = _em(txt) + nb * (bwf + .3)
-                parts.append((_em(txt), nb, bw))
+                parts.append((_em(txt), nb, bw, 2.5 * H_ if 'wbx' in u else 0))
                 out.append(f'<span class="u">{u}</span>')
             widest = max(widest, w); total += w + .8
         wordy = any('u wd"' in o for o in out)                        # a sentence with boxes (a lead line alone is not)
@@ -1132,7 +1133,7 @@ def _answers(cell, grade, avail, wr=.72, floor=False):
         floor_w = 1.5 * H_                                             # boxes are never narrower than 1.5 x their height (mm)
         def need(f):
             g = max(f, FD) if digits and wordyf else f                 # number units in a sentence line print at FD
-            return max([1.12 * t * g + 1.04 * n * (max(b * g, floor_w) + .3 * g) for t, n, b in parts] + [widest * 1.08 * f if wordy else 0])
+            return max([1.12 * t * g + 1.04 * n * (max(b * g, floor_w, fl) + .3 * g) for t, n, b, fl in parts] + [widest * 1.08 * f if wordy else 0])
         av = avail * .94                                               # room for rounding in the estimate
         if need(f) > av:
             while need(f) > av and f > lo: f = max(lo, f * .97)

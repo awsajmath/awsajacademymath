@@ -609,10 +609,10 @@
   "checked": "2026-11-24 23:13"
  },
  "G1_Count_on_to_120": {
-  "hash": "7fb704c57e00f75dcc83ded5d5609247fbe850c3bb14aecf1b4ee368be49585c",
+  "hash": "5105e1c91ea7f588838c915a6857fac07ad839fbd3b1516342befedacc4ce037",
   "pass": true,
   "reasons": [],
-  "checked": "2026-11-24 23:04"
+  "checked": "2026-11-25 01:15"
  },
  "PK_Describe_positions": {
   "hash": "e13bf22d959a962d5c79022b55a22a9704d333cc6558864f0e12564f2ed0222d",
@@ -2463,5 +2463,85 @@
   "pass": true,
   "reasons": [],
   "checked": "2026-11-25 01:14"
+ },
+ "G1_Bonds_to_100_tens": {
+  "hash": "388d5b468ab93b453a6ced75042d500acaa7ca26ee286bed09f3e689f7e1d263",
+  "pass": false,
+  "reasons": [
+   "layout: 8 FAIL (p1  overflow: content runs past the page body (renderer report); p1 Page 1 overflow: block ends 1.0 mm below the page body; p1 Check B overflow: problem ends 1.0 mm below the page body ...)"
+  ],
+  "checked": "2026-11-25 01:15"
+ },
+ "G1_Order_objects_and_numbers": {
+  "hash": "891098e667883a478dd0e6da5e97b5b5b3609289beccf3d447302db242198e0d",
+  "pass": false,
+  "reasons": [
+   "fraction: 1 slash fraction(s) (slides: \"1/3\" in \"1/3\")",
+   "layout: not checked (fix the above first)"
+  ],
+  "checked": "2026-11-25 01:15"
+ },
+ "G1_Subtract_1digit_from_2digit_across_10": {
+  "hash": "b5019e21495424cd9cac7645ab3623e960dafec58a04b607976ec3705d6632a8",
+  "pass": false,
+  "reasons": [
+   "layout: 12 FAIL (p2 I Do 2 overflow: problem runs past the side of the page; p3 You Do 3 overflow: problem runs past the side of the page; p2 I Do 2 center: answer line off center: 40.3 mm left, 20.9 mm right ...)"
+  ],
+  "checked": "2026-11-25 01:17"
+ },
+ "G2_Add_2digit_and_3digit_numbers": {
+  "hash": "91db03ff885fbb65fcd8b69bc62e9e1da024d4d80c6bd1621104895b8cfb6d96",
+  "pass": false,
+  "reasons": [
+   "layout: 6 FAIL (p3  overflow: content runs past the page body (renderer report); p3  overflow: block ends 5.6 mm below the page body; p3 We Do 1 overflow: problem ends 5.6 mm below the page body ...)"
+  ],
+  "checked": "2026-11-25 01:18"
+ },
+ "G1_Subtract_from_a_10": {
+  "hash": "35ef28508735898db525b34d0e0f47140fb2ce2cf2c17a354b947bc036fc19ab",
+  "pass": false,
+  "reasons": [
+   "layout: 1 FAIL (p3 We Do 2 calc: option A cell: 35% of the cell is not grid paper (over 35%))"
+  ],
+  "checked": "2026-11-25 01:18"
+ },
+ "G2_Add_up_to_four_two_digit_numbers": {
+  "hash": "e771dc5fd59a027fcbf332c235f0dc90526cb8828a1eddcec5b4ceb32a5f2c6c",
+  "pass": false,
+  "reasons": [
+   "fraction: 3 slash fraction(s) (slides: \"1/3\" in \"Circle the greater fraction: 1/3 or 1/5\"; slides: \"1/5\" in \"the greater fraction: 1/3 or 1/5\" ...)",
+   "layout: not checked (fix the above first)"
+  ],
+  "checked": "2026-11-25 01:18"
+ },
+ "G2_Add_two_numbers_across_a_100": {
+  "hash": "fa0abb3db1ea14f27b473916c5537336e89f0bcd4b1482b49d4fe407fb6e6285",
+  "pass": false,
+  "reasons": [
+   "layout: 8 FAIL (p3 We Do 2 overflow: problem runs past the side of the page; p3 We Do 1 center: answer line off center: 27.0 mm left, 10.9 mm right; p1 Check B split: answer line 59 mm wide, its cell has 55 mm: it runs out of the box ...)"
+  ],
+  "checked": "2026-11-25 01:20"
+ },
+ "G2_Estimate_answers": {
+  "hash": "8d146df5761bcf44099291d01694cf5d242d84185a30e6a7e85003af7acea406",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-25 01:22"
+ },
+ "G2_Make_decisions": {
+  "hash": "53766612fb6b8c0cc766575822f7b8b1c1a35b19386b67cf2ca837f2946cc3d4",
+  "pass": false,
+  "reasons": [
+   "layout: 4 FAIL (p2 I Do 2 overflow: problem runs past the side of the page; p3 We Do 1 center: answer line off center: 34.4 mm left, 7.9 mm right; p3 We Do 1 overflow: part of the problem crosses its cell edge by 22.0 mm ...)"
+  ],
+  "checked": "2026-11-25 01:23"
+ },
+ "G2_Multiplication_equal_groups": {
+  "hash": "263917723ae0a1c34683ead3fbb1adc479effb4b84db30e054296fc5bb827587",
+  "pass": false,
+  "reasons": [
+   "layout: 5 FAIL (p1 Extra You Do 8 overflow: problem runs past the side of the page; p1 Extra You Do 6 center: answer line off center: 41.8 mm left, 17.0 mm right; p1 Extra You Do 6 space: picture uses 24% of the free height in its cell (44 of 183 mm): scale it up ...)"
+  ],
+  "checked": "2026-11-25 01:24"
  }
 }

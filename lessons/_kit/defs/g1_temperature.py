@@ -55,7 +55,7 @@ L = dict(
              a="False. Each mark is 2. It is 38 °C."),
         dict(prompt="Which is warmer? Circle A or B.", svg=hthermos([dict(hi=30, step=2, label_every=10, value=18), dict(hi=30, step=2, label_every=10, value=24)]),
              a="B (24 °C is warmer than 18 °C)"),
-        dict(prompt="It is 12 °C. It gets 5 °C warmer. Find the new temperature.", work=fr("{B} °C"), a="17 °C (12 + 5)"),
+        dict(prompt="It is 12 °C. It gets 5 °C warmer. Find the new temperature.", work=fr("{B} °C"), a="17 °C"),
     ],
     youdo=[
         dict(stars=1, prompt="Read the thermometer.", svg=hthermo(20, 1, 5, value=9), work=fr("It is {B} °C."), a="9 °C"),
@@ -65,14 +65,14 @@ L = dict(
         dict(stars=2, prompt="Color the thermometer to show 45 °C.", svg=hthermo(50, 5, 10, liquid=False, value=0, write=True), a="Red line to 45 °C"),
         dict(stars=2, prompt="Which temperature is the coldest? Circle it.", work=mc(["25 °C", "9 °C", "31 °C"]), a="b) 9 °C"),
         dict(stars=3, prompt="It is 32 °C in Doha. It is 14 °C in London. How much warmer is Doha?", work=fr("{B} °C"),
-             a="18 °C (32 − 14)", multistep=True),
+             a="18 °C", multistep=True),
         dict(stars=3, prompt="Tiny says: “The red line is between 18 and 20, so it is 19 °C.” Circle True or False.",
              svg=hthermo(20, 1, 2, value=19, w=520), work=TF, a="True"),
     ],
     exit=[
         dict(wide=True, prompt="Each mark is worth the same. Read the arrow.", svg=hthermo(20, 2, 10, arrow=14, liquid=False, value=0),
              work=frs("1 mark = {B}", "It is {B} °C."), a="2 · 14 °C"),
-        dict(wide=True, prompt="It is 17 °C. It gets 3 °C colder. Find the new temperature.", work=fr("{B} °C"), a="14 °C (17 − 3)"),
+        dict(wide=True, prompt="It is 17 °C. It gets 3 °C colder. Find the new temperature.", work=fr("{B} °C"), a="14 °C"),
     ],
 )
 L["student_intro"] = "In this lesson we will read thermometers. Temperature is measured in degrees Celsius (°C)."

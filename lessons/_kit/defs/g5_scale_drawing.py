@@ -6,7 +6,7 @@ squares × scale. Pictures are our own: shapes on squared paper, a key, empty gr
 Test formats practised: multiple choice, "circle all that apply", True / False with "Explain", multi-step problems with
 their own working grid (multistep=True). Year build yb65."""
 from defs._yb65 import (N, attach, finish_warm, guide, gd, big, fr, frs, TF, wq, Wm, calc, mc, choices, pick, table,
-                        gshape, rect_cells, draw_grid, grid_rects)
+                        gshape, rect_cells, draw_grid, grid_rects, W)
 
 GRID = lambda c, r: {"k": "grid", "cols": c, "rows": r}
 MC = lambda col: {"k": "multchart", "col": col, "upTo": 12}
@@ -49,7 +49,7 @@ L = dict(
              work=fr("12 ÷ 2 = {B} squares"), a="6 squares on each side",
              notes="Read the key first: 1 square is 2 cm. 12 ÷ 2 = 6 squares. Draw 6 squares along each side."),
         dict(wide=True, prompt="Which shape is a scale drawing of A? Circle it.", svg=shapes3([(3, 2, (1, 1), "A"), (6, 4, (6, 1), "B"), (6, 2, (14, 1), "C")], 21, 6),
-             a="B (both sides × 2). C is stretched one way.",
+             a="B",
              notes="A is 3 by 2. B is 6 by 4: both sides × 2, the same shape. C is 6 by 2: only the length changed. B is a scale drawing."),
         dict(prompt="This is a plan of a classroom. Each square represents 5 m. Find the real length and width.",
              svg=gshape(rect_cells(4, 3), 6, 5, cell=34, at=(1, 1)), work=frs("length = {B} m", "width = {B} m"), a="20 m and 15 m",
@@ -61,31 +61,31 @@ L = dict(
         dict(prompt="B is turned. Tiny says: “B is not a scale drawing of A.” Circle True or False. Explain.",
              svg=shapes3([(3, 1, (1, 1), "A"), (2, 6, (6, 1), "B")], 9, 8, cell=44, fs=32), work=TF, a="False. B is 6 by 2: both sides × 2. Turning keeps the shape."),
         dict(prompt="A square has sides of 12 cm. Complete the table.",
-             svg=table(["1 square", "squares"], [["2 cm", "6"], ["3 cm", "?"], ["4 cm", "?"], ["12 cm", "?"]], cw=[200, 200], rh=70, fs=42),
-             work=frs("3 cm: {B} squares", "4 cm: {B} squares", "12 cm: {B} squares"), a="4 · 3 · 1"),
+             svg=W(table(["1 square", "squares"], [["2 cm", "6"], ["3 cm", ""], ["4 cm", ""], ["12 cm", ""]], cw=[200, 200], rh=70, fs=42)),
+             a="4 · 3 · 1"),
         dict(prompt="Each square represents 4 m. A wall is 5 squares long. Find the real wall. Circle it.", work=mc(["9 m", "20 m", "5 m", "1 m"]),
-             a="b) 20 m (5 × 4)"),
+             a="b) 20 m"),
     ],
     youdo=[
-        dict(stars=1, prompt="Each square represents 2 cm. A line is 10 cm. Find the squares.", work=fr("{B} squares"), a="5 squares (10 ÷ 2)"),
+        dict(stars=1, prompt="Each square represents 2 cm. A line is 10 cm. Find the squares.", work=fr("{B} squares"), a="5 squares"),
         dict(stars=1, wide=True, prompt="Each square represents 5 cm. Draw a square with sides of 15 cm.", svg=draw_grid(10, 5, cell=34),
              work=fr("15 ÷ 5 = {B} squares"), a="3 squares on each side"),
         dict(stars=1, prompt="This is a plan of a field. Each square represents 10 m. Find the real length.",
-             svg=gshape(rect_cells(6, 3), 8, 5, cell=32, at=(1, 1)), work=fr("{B} m"), a="60 m (6 × 10)"),
+             svg=gshape(rect_cells(6, 3), 8, 5, cell=32, at=(1, 1)), work=fr("{B} m"), a="60 m"),
         dict(stars=2, wide=True, prompt="Each square represents 4 m. Draw a rectangle 20 m long and 8 m wide.", svg=draw_grid(10, 5, cell=34),
              work=frs("20 ÷ 4 = {B} squares", "8 ÷ 4 = {B} squares"), a="5 squares by 2 squares"),
         dict(stars=2, wide=True, prompt="Circle all the scale drawings of A.",
              svg=shapes3([(2, 1, (1, 2), "A"), (4, 2, (4, 2), "B"), (6, 3, (9, 2), "C"), (4, 1, (16, 2), "D"), (1, 2, (21, 2), "E")], 23, 6),
              a="B, C and E (D is stretched)"),
         dict(stars=2, prompt="Each square represents 2 m. Tiny says: “A wall 3 m long cannot be drawn.” Circle True or False. Explain.",
-             work=TF + fr("{B} squares"), a="False. 3 ÷ 2 = 1 1/2 squares. Half squares are fine."),
+             work=TF + fr("{B} squares"), a="False. 1 1/2 squares"),
         dict(stars=3, prompt="Each square represents 5 cm. A rectangle is 8 squares by 5 squares. Find the real perimeter.",
-             work=fr("{B} cm"), a="130 cm (26 squares × 5)", multistep=True),
+             work=fr("{B} cm"), a="130 cm", multistep=True),
         dict(stars=3, prompt="This is a plan of a room. Each square represents 2 m. Find the real length and width.",
              svg=gshape(rect_cells(6, 4), 8, 6, cell=30, at=(1, 1)), work=frs("length = {B} m", "width = {B} m"), a="12 m and 8 m", multistep=True),
     ],
     exit=[
-        dict(wide=True, prompt="Each square represents 2 cm. A square has sides of 8 cm. Find the squares on each side.", work=fr("{B} squares"), a="4 (8 ÷ 2)"),
+        dict(wide=True, prompt="Each square represents 2 cm. A square has sides of 8 cm. Find the squares on each side.", work=fr("{B} squares"), a="4"),
         dict(wide=True, prompt="B is A stretched taller. Is B a scale drawing of A? Circle Yes or No. Explain.",
              svg=shapes3([(2, 2, (1, 1), "A"), (2, 4, (5, 1), "B")], 8, 6, cell=44, fs=32), work=fr(YN), a="No. Only the height changed."),
     ],
