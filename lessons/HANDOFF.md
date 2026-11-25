@@ -207,3 +207,30 @@ Each has a ready brief in lessons/_kit/handoff/briefs/ (COMMON.md first). Builde
 - Content QA wave 2 (qa3-qa6) was interrupted; qa3-qa5 partially merged; logs in lessons/_kit/handoff/team/qa/.
 - Next steps: 1) finish round 7 renderer fixes + re-render the 210; 2) content fix teams on what still fails; 3) finish QA wave 2 (QA2.md); 4) merge any remaining yb*/qa* branches; 5) rebuild unit books (lessons/_kit/build_books.py) and host them (Drive suggested); 6) Tim decisions listed above in this file.
 - Round 7 renderer edits (unfinished, in the tree): see lessons/_kit/handoff/team/qa/round7_status.md. Samples 0 FAIL; calc-cell grid rule untested; re-render of the 210 stopped partway.
+
+## NEW REQUESTS from Tim (25 Nov, queued for the restart after the weekly limit resets 26 Nov 22:00 UTC)
+Do these together with round 7 (R7.md) and QA wave 3 (QA3.md); those sessions stopped on the weekly limit.
+1. **Visual / concrete support card** for EVERY problem (warm-up, I Do, We Do, You Do, exit, Extra Practice): a new
+   card the teacher opens only if needed, "Visual / concrete support": a concrete (manipulatives) way and a visual way to
+   do the same problem for students who are not getting pen and paper, with directions, teacher wording, the player tool
+   to open (pre-loaded) and ideas. It must build understanding (why), not tricks.
+2. **Warm-ups get their own teacher wording and tools**, like every other problem (data-q hooks too).
+3. **Tools pre-load the problem's values**: a place value chart opens with that problem's exact number; same for every
+   tool (number line range/marks, fraction bars, base-10, money, clocks, arrays...).
+4. **Docked tool can't be undocked/closed**: the X can go off screen. Keep the close/undock buttons always visible.
+5. **Dragging a tool resizes it**: dragging must only move; resize only from a clear corner handle.
+6. **Only ONE teacher guide at a time** (two showed at once: side + top/bottom). Setting: side, top or bottom; one guide.
+7. **The whole current problem must always be visible** on screen (no cut-off; scale or scroll to fit).
+8. **Fractions: a whole** (e.g. 10/10) shows a blue ring around all the parts to show it makes one whole.
+9. **Practice too hard**: for operations problems, practice (warm-up, Extra Practice, fluency) is from at least one grade
+   lower. Grade-level stars stay for the lesson's own skill.
+10. **Answer boxes too small for long numbers** (millions, 3-place decimals). Recommended solution (decided as
+    recommended unless Tim says otherwise):
+    a. Size every answer box from its answer: width >= characters x 9 mm (G3-5; 11 mm K-2) + margin, still landscape.
+    b. Answers of 5+ characters (or any decimal) get a **digit strip**: one square per digit, printed comma / decimal
+       point, which also teaches place value. Short answers keep a box.
+    c. Problems that need working keep the graph-paper work area beside them.
+    Alternatives offered: (ii) graph paper only, no boxes; (iii) answer on a long line.
+11. **Unit tests (design first, with Tim)**: custom pre- and post-tests in our style for every unit and grade; plus a
+    vertical diagnostic per domain that runs across grades (PK-5) to find where a student's skills stop; needs a map
+    of how units flow between grades (unit progression map). Design doc first, then build.
