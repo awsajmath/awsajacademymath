@@ -6,33 +6,90 @@
       "title": "Count on to 120",
       "from": "Grade 1 team",
       "items": [
-        {"l": "Teaching slides", "s": "Lesson 1.18: put numbers in order and count to 120 (PowerPoint, school Google Drive)", "u": "https://drive.google.com/file/d/1ckuTUs3cLhK5D_L-4K2KnqlKHem2wTOg/view", "i": "🖥"},
-        {"l": "Reordering numbers", "s": "Breathe and Sort cut-and-glue sheet with answer key (PDF, school Google Drive)", "u": "https://drive.google.com/file/d/1TxnhjzMnT7_YSxtoHdvDh2wFDA0Q4PXU/view", "i": "📄"}
+        {
+          "l": "Teaching slides",
+          "s": "Lesson 1.18: put numbers in order and count to 120 (PowerPoint, school Google Drive)",
+          "u": "https://drive.google.com/file/d/1ckuTUs3cLhK5D_L-4K2KnqlKHem2wTOg/view",
+          "i": "🖥"
+        },
+        {
+          "l": "Reordering numbers",
+          "s": "Breathe and Sort cut-and-glue sheet with answer key (PDF, school Google Drive)",
+          "u": "https://drive.google.com/file/d/1TxnhjzMnT7_YSxtoHdvDh2wFDA0Q4PXU/view",
+          "i": "📄"
+        }
+      ]
+    },
+    {
+      "grade": "G1",
+      "title": "Order objects and numbers",
+      "from": "Grade 1 team",
+      "items": [
+        {
+          "l": "Teaching slides",
+          "s": "Lesson 1.18: put 2, 3 and 4 numbers in order, smallest to largest (PowerPoint, school Google Drive)",
+          "u": "https://drive.google.com/file/d/1ckuTUs3cLhK5D_L-4K2KnqlKHem2wTOg/view",
+          "i": "🖥"
+        },
+        {
+          "l": "Reordering numbers",
+          "s": "Breathe and Sort: glue number cards in order, smallest to largest, with answer key (PDF, school Google Drive)",
+          "u": "https://drive.google.com/file/d/1TxnhjzMnT7_YSxtoHdvDh2wFDA0Q4PXU/view",
+          "i": "📄"
+        }
       ]
     },
     {
       "grade": "K",
       "title": "Add and subtract within 5 written vertically (column form)",
       "from": "KG team",
-      "items": [{"l": "KG lesson plan", "s": "Adding and Subtracting Within 5 (K.OA.A.5)", "u": "awsaj/k/add-and-subtract-within-5.html", "i": "📝"}]
+      "items": [
+        {
+          "l": "KG lesson plan",
+          "s": "Adding and Subtracting Within 5 (K.OA.A.5)",
+          "u": "awsaj/k/add-and-subtract-within-5.html",
+          "i": "📝"
+        }
+      ]
     },
     {
       "grade": "K",
       "title": "Sort into categories, count each group and find the total",
       "from": "KG team",
-      "items": [{"l": "KG lesson plan", "s": "Sorting, Classifying, and Counting Objects, with Count and Match to 20 (K.MD.B.3, K.CC.B.5)", "u": "awsaj/k/sort-count-and-compare.html", "i": "📝"}]
+      "items": [
+        {
+          "l": "KG lesson plan",
+          "s": "Sorting, Classifying, and Counting Objects, with Count and Match to 20 (K.MD.B.3, K.CC.B.5)",
+          "u": "awsaj/k/sort-count-and-compare.html",
+          "i": "📝"
+        }
+      ]
     },
     {
       "grade": "K",
       "title": "Build and draw shapes",
       "from": "KG team",
-      "items": [{"l": "KG lesson plan", "s": "Building and Drawing Shapes (K.G.B.5)", "u": "awsaj/k/build-and-draw-shapes.html", "i": "📝"}]
+      "items": [
+        {
+          "l": "KG lesson plan",
+          "s": "Building and Drawing Shapes (K.G.B.5)",
+          "u": "awsaj/k/build-and-draw-shapes.html",
+          "i": "📝"
+        }
+      ]
     },
     {
       "grade": "K",
       "title": "Compose shapes from smaller shapes",
       "from": "KG team",
-      "items": [{"l": "KG lesson plan", "s": "Composing Shapes to Make Larger Shapes (K.G.B.6)", "u": "awsaj/k/compose-shapes.html", "i": "📝"}]
+      "items": [
+        {
+          "l": "KG lesson plan",
+          "s": "Composing Shapes to Make Larger Shapes (K.G.B.6)",
+          "u": "awsaj/k/compose-shapes.html",
+          "i": "📝"
+        }
+      ]
     }
   ]
 }
