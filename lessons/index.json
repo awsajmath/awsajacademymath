@@ -6,7 +6,8 @@
    "title": "10 more, 10 less",
    "path": "lessons/g1-10-more-10-less/",
    "sheet": "lessons/g1-10-more-10-less/sheet.pdf",
-   "slides": 16,
+   "extra": "lessons/g1-10-more-10-less/extra.pdf",
+   "slides": 23,
    "wrm": "WRM Year 2 · Autumn Block 2 · Step 13",
    "ccss": "1.NBT.C.5"
   },
@@ -37,6 +38,7 @@
    "title": "Add and subtract 10s",
    "path": "lessons/g1-add-and-subtract-10s/",
    "sheet": "lessons/g1-add-and-subtract-10s/sheet.pdf",
+   "extra": "lessons/g1-add-and-subtract-10s/extra.pdf",
    "slides": 17,
    "wrm": "WRM Year 2 · Autumn Block 2 · Step 14",
    "ccss": "1.NBT.C.4, 1.NBT.C.6"
@@ -48,7 +50,7 @@
    "path": "lessons/g1-add-three-1-digit-numbers/",
    "sheet": "lessons/g1-add-three-1-digit-numbers/sheet.pdf",
    "extra": "lessons/g1-add-three-1-digit-numbers/extra.pdf",
-   "slides": 18,
+   "slides": 21,
    "wrm": "WRM Year 2 · Autumn Block 2 · Step 7",
    "ccss": "1.OA.A.2, 1.OA.B.3"
   },
@@ -113,7 +115,8 @@
    "title": "Bonds to 100 (tens)",
    "path": "lessons/g1-bonds-to-100-tens/",
    "sheet": "lessons/g1-bonds-to-100-tens/sheet.pdf",
-   "slides": 17,
+   "extra": "lessons/g1-bonds-to-100-tens/extra.pdf",
+   "slides": 24,
    "wrm": "WRM Year 2 · Autumn Block 2 · Step 4",
    "ccss": "1.NBT.B.2, 1.NBT.C.4, K.OA.A.4"
   },
@@ -124,7 +127,7 @@
    "path": "lessons/g1-calculate-with-money/",
    "sheet": "lessons/g1-calculate-with-money/sheet.pdf",
    "extra": "lessons/g1-calculate-with-money/extra.pdf",
-   "slides": 19,
+   "slides": 22,
    "wrm": "WRM Year 2 · Spring Block 1 · Step 7",
    "ccss": "2.MD.C.8"
   },
@@ -138,6 +141,17 @@
    "slides": 20,
    "wrm": "WRM Year 2 · Spring Block 1 · Step 4",
    "ccss": "2.MD.C.8"
+  },
+  {
+   "id": "G1_Compare_lengths_and_heights",
+   "grade": "G1",
+   "title": "Compare lengths and heights",
+   "path": "lessons/g1-compare-lengths-and-heights/",
+   "sheet": "lessons/g1-compare-lengths-and-heights/sheet.pdf",
+   "extra": "lessons/g1-compare-lengths-and-heights/extra.pdf",
+   "slides": 24,
+   "wrm": "WRM Year 2 · Spring Block 3 · Step 3",
+   "ccss": "1.MD.A.1, 2.MD.A.4"
   },
   {
    "id": "G1_Compare_mass",
@@ -205,12 +219,24 @@
    "ccss": "1.G.A.2"
   },
   {
+   "id": "G1_Count_edges_on_3D_shapes",
+   "grade": "G1",
+   "title": "Count edges on 3D shapes",
+   "path": "lessons/g1-count-edges-on-3d-shapes/",
+   "sheet": "lessons/g1-count-edges-on-3d-shapes/sheet.pdf",
+   "extra": "lessons/g1-count-edges-on-3d-shapes/extra.pdf",
+   "slides": 21,
+   "wrm": "WRM Year 2 · Autumn Block 3 · Step 9",
+   "ccss": "1.G.A.1, 2.G.A.1"
+  },
+  {
    "id": "G1_Count_faces_on_3D_shapes",
    "grade": "G1",
    "title": "Count faces on 3D shapes",
    "path": "lessons/g1-count-faces-on-3d-shapes/",
    "sheet": "lessons/g1-count-faces-on-3d-shapes/sheet.pdf",
-   "slides": 16,
+   "extra": "lessons/g1-count-faces-on-3d-shapes/extra.pdf",
+   "slides": 21,
    "wrm": "WRM Year 2 · Autumn Block 3 · Step 8",
    "ccss": "1.G.A.1, 2.G.A.1"
   },
@@ -234,6 +260,17 @@
    "slides": 21,
    "wrm": "WRM Year 2 · Autumn Block 1 · Step 16",
    "ccss": "1.NBT.A.1"
+  },
+  {
+   "id": "G1_Count_in_fractions_up_to_a_whole",
+   "grade": "G1",
+   "title": "Count in fractions up to a whole",
+   "path": "lessons/g1-count-in-fractions-up-to-a-whole/",
+   "sheet": "lessons/g1-count-in-fractions-up-to-a-whole/sheet.pdf",
+   "extra": "lessons/g1-count-in-fractions-up-to-a-whole/extra.pdf",
+   "slides": 19,
+   "wrm": "WRM Year 2 · Summer Block 1 · Step 15",
+   "ccss": "3.NF.A.1, 3.NF.A.3.C"
   },
   {
    "id": "G1_Count_money_pence",
@@ -345,6 +382,28 @@
    "ccss": "K.G.A.1"
   },
   {
+   "id": "G1_Divide_by_10",
+   "grade": "G1",
+   "title": "Divide by 10",
+   "path": "lessons/g1-divide-by-10/",
+   "sheet": "lessons/g1-divide-by-10/sheet.pdf",
+   "extra": "lessons/g1-divide-by-10/extra.pdf",
+   "slides": 22,
+   "wrm": "WRM Year 2 · Spring Block 2 · Step 14",
+   "ccss": "3.OA.A.2, 3.OA.C.7"
+  },
+  {
+   "id": "G1_Divide_by_2",
+   "grade": "G1",
+   "title": "Divide by 2",
+   "path": "lessons/g1-divide-by-2/",
+   "sheet": "lessons/g1-divide-by-2/sheet.pdf",
+   "extra": "lessons/g1-divide-by-2/extra.pdf",
+   "slides": 21,
+   "wrm": "WRM Year 2 · Spring Block 2 · Step 10",
+   "ccss": "2.OA.C.3, 3.OA.A.2"
+  },
+  {
    "id": "G1_Divide_by_5",
    "grade": "G1",
    "title": "Divide by 5",
@@ -362,7 +421,7 @@
    "path": "lessons/g1-doubling-and-halving/",
    "sheet": "lessons/g1-doubling-and-halving/sheet.pdf",
    "extra": "lessons/g1-doubling-and-halving/extra.pdf",
-   "slides": 21,
+   "slides": 22,
    "wrm": "WRM Year 2 · Spring Block 2 · Step 11",
    "ccss": "2.OA.C.3, 3.OA.A.1, 3.OA.A.2"
   },
@@ -442,6 +501,17 @@
    "ccss": ""
   },
   {
+   "id": "G1_Four_operations_with_lengths_and_heights",
+   "grade": "G1",
+   "title": "Four operations with lengths and heights",
+   "path": "lessons/g1-four-operations-with-lengths-and-heights/",
+   "sheet": "lessons/g1-four-operations-with-lengths-and-heights/sheet.pdf",
+   "extra": "lessons/g1-four-operations-with-lengths-and-heights/extra.pdf",
+   "slides": 23,
+   "wrm": "WRM Year 2 · Spring Block 3 · Step 5",
+   "ccss": "1.MD.A.1, 2.MD.B.5"
+  },
+  {
    "id": "G1_Four_operations_with_mass",
    "grade": "G1",
    "title": "Four operations with mass",
@@ -451,6 +521,17 @@
    "slides": 23,
    "wrm": "WRM Year 2 · Spring Block 4 · Step 4",
    "ccss": "3.MD.A.2"
+  },
+  {
+   "id": "G1_Hours_in_a_day",
+   "grade": "G1",
+   "title": "Hours in a day",
+   "path": "lessons/g1-hours-in-a-day/",
+   "sheet": "lessons/g1-hours-in-a-day/sheet.pdf",
+   "extra": "lessons/g1-hours-in-a-day/extra.pdf",
+   "slides": 22,
+   "wrm": "WRM Year 2 · Summer Block 2 · Step 7",
+   "ccss": "1.MD.B.3 (readiness), 2.MD.C.7 (readiness)"
   },
   {
    "id": "G1_Introduce_the_multiplication_symbol",
@@ -507,6 +588,17 @@
    "ccss": "3.OA.A.2"
   },
   {
+   "id": "G1_Make_patterns_with_2D_and_3D_shapes",
+   "grade": "G1",
+   "title": "Make patterns with 2D and 3D shapes",
+   "path": "lessons/g1-make-patterns-with-2d-and-3d-shapes/",
+   "sheet": "lessons/g1-make-patterns-with-2d-and-3d-shapes/sheet.pdf",
+   "extra": "lessons/g1-make-patterns-with-2d-and-3d-shapes/extra.pdf",
+   "slides": 20,
+   "wrm": "WRM Year 2 · Autumn Block 3 · Step 12",
+   "ccss": "K.G.A.2"
+  },
+  {
    "id": "G1_Make_tally_charts",
    "grade": "G1",
    "title": "Make tally charts",
@@ -537,6 +629,17 @@
    "extra": "lessons/g1-measure-in-grams/extra.pdf",
    "slides": 22,
    "wrm": "WRM Year 2 · Spring Block 4 · Step 2",
+   "ccss": "K.MD.A.2, 2.MD.A.1 (readiness)"
+  },
+  {
+   "id": "G1_Measure_in_kilograms",
+   "grade": "G1",
+   "title": "Measure in kilograms",
+   "path": "lessons/g1-measure-in-kilograms/",
+   "sheet": "lessons/g1-measure-in-kilograms/sheet.pdf",
+   "extra": "lessons/g1-measure-in-kilograms/extra.pdf",
+   "slides": 22,
+   "wrm": "WRM Year 2 · Spring Block 4 · Step 3",
    "ccss": "K.MD.A.2, 2.MD.A.1 (readiness)"
   },
   {
@@ -573,6 +676,17 @@
    "ccss": "K.MD.A.2, 3.MD.A.2 (readiness)"
   },
   {
+   "id": "G1_Minutes_in_an_hour",
+   "grade": "G1",
+   "title": "Minutes in an hour",
+   "path": "lessons/g1-minutes-in-an-hour/",
+   "sheet": "lessons/g1-minutes-in-an-hour/sheet.pdf",
+   "extra": "lessons/g1-minutes-in-an-hour/extra.pdf",
+   "slides": 19,
+   "wrm": "WRM Year 2 · Summer Block 2 · Step 6",
+   "ccss": "1.MD.B.3 (readiness), 2.MD.C.7 (readiness)"
+  },
+  {
    "id": "G1_Missing_number_problems",
    "grade": "G1",
    "title": "Missing number problems",
@@ -589,7 +703,8 @@
    "title": "Mixed addition and subtraction",
    "path": "lessons/g1-mixed-addition-and-subtraction/",
    "sheet": "lessons/g1-mixed-addition-and-subtraction/sheet.pdf",
-   "slides": 17,
+   "extra": "lessons/g1-mixed-addition-and-subtraction/extra.pdf",
+   "slides": 22,
    "wrm": "WRM Year 2 · Autumn Block 2 · Step 19",
    "ccss": "1.NBT.C.4, 1.OA.A.1"
   },
@@ -614,6 +729,17 @@
    "slides": 21,
    "wrm": "WRM Year 2 · Summer Block 1 · Step 11",
    "ccss": "1.G.A.3, 3.NF.A.1"
+  },
+  {
+   "id": "G1_Odd_and_even_numbers",
+   "grade": "G1",
+   "title": "Odd and even numbers",
+   "path": "lessons/g1-odd-and-even-numbers/",
+   "sheet": "lessons/g1-odd-and-even-numbers/sheet.pdf",
+   "extra": "lessons/g1-odd-and-even-numbers/extra.pdf",
+   "slides": 21,
+   "wrm": "WRM Year 2 · Spring Block 2 · Step 12",
+   "ccss": "2.OA.C.3"
   },
   {
    "id": "G1_Order_lengths_and_heights",
@@ -655,9 +781,20 @@
    "path": "lessons/g1-recognise-2d-and-3d-shapes/",
    "sheet": "lessons/g1-recognise-2d-and-3d-shapes/sheet.pdf",
    "extra": "lessons/g1-recognise-2d-and-3d-shapes/extra.pdf",
-   "slides": 17,
+   "slides": 20,
    "wrm": "WRM Year 2 · Autumn Block 3 · Step 1",
    "ccss": "1.G.A.1"
+  },
+  {
+   "id": "G1_Recognise_a_half",
+   "grade": "G1",
+   "title": "Recognise a half",
+   "path": "lessons/g1-recognise-a-half/",
+   "sheet": "lessons/g1-recognise-a-half/sheet.pdf",
+   "extra": "lessons/g1-recognise-a-half/extra.pdf",
+   "slides": 22,
+   "wrm": "WRM Year 2 · Summer Block 1 · Step 3",
+   "ccss": "1.G.A.3"
   },
   {
    "id": "G1_Recognise_a_third",
@@ -748,6 +885,17 @@
    "ccss": "1.G.A.1, K.G.B.4"
   },
   {
+   "id": "G1_Sort_3D_shapes",
+   "grade": "G1",
+   "title": "Sort 3D shapes",
+   "path": "lessons/g1-sort-3d-shapes/",
+   "sheet": "lessons/g1-sort-3d-shapes/sheet.pdf",
+   "extra": "lessons/g1-sort-3d-shapes/extra.pdf",
+   "slides": 23,
+   "wrm": "WRM Year 2 · Autumn Block 3 · Step 11",
+   "ccss": "1.G.A.1, K.G.B.4"
+  },
+  {
    "id": "G1_Subtract_1digit_from_2digit_across_10",
    "grade": "G1",
    "title": "Subtract a 1-digit number from a 2-digit number (across a 10)",
@@ -763,7 +911,8 @@
    "title": "Subtract from a 10",
    "path": "lessons/g1-subtract-from-a-10/",
    "sheet": "lessons/g1-subtract-from-a-10/sheet.pdf",
-   "slides": 17,
+   "extra": "lessons/g1-subtract-from-a-10/extra.pdf",
+   "slides": 16,
    "wrm": "WRM Year 2 · Autumn Block 2 · Step 11",
    "ccss": "1.OA.C.6, 2.NBT.B.5"
   },
@@ -774,7 +923,7 @@
    "path": "lessons/g1-subtract-two-2-digit-numbers-across-a-10/",
    "sheet": "lessons/g1-subtract-two-2-digit-numbers-across-a-10/sheet.pdf",
    "extra": "lessons/g1-subtract-two-2-digit-numbers-across-a-10/extra.pdf",
-   "slides": 19,
+   "slides": 22,
    "wrm": "WRM Year 2 · Autumn Block 2 · Step 18",
    "ccss": "1.NBT.C.6, 2.NBT.B.5"
   },
@@ -785,7 +934,7 @@
    "path": "lessons/g1-subtract-two-2-digit-numbers-not-across-a-10/",
    "sheet": "lessons/g1-subtract-two-2-digit-numbers-not-across-a-10/sheet.pdf",
    "extra": "lessons/g1-subtract-two-2-digit-numbers-not-across-a-10/extra.pdf",
-   "slides": 19,
+   "slides": 22,
    "wrm": "WRM Year 2 · Autumn Block 2 · Step 17",
    "ccss": "1.NBT.C.6, 2.NBT.B.5"
   },
@@ -801,6 +950,17 @@
    "ccss": "1.MD.C.4"
   },
   {
+   "id": "G1_Tell_the_time_to_5_minutes",
+   "grade": "G1",
+   "title": "Tell the time to 5 minutes",
+   "path": "lessons/g1-tell-the-time-to-5-minutes/",
+   "sheet": "lessons/g1-tell-the-time-to-5-minutes/sheet.pdf",
+   "extra": "lessons/g1-tell-the-time-to-5-minutes/extra.pdf",
+   "slides": 19,
+   "wrm": "WRM Year 2 · Summer Block 2 · Step 5",
+   "ccss": "2.MD.C.7"
+  },
+  {
    "id": "G1_Temperature",
    "grade": "G1",
    "title": "Temperature",
@@ -812,13 +972,24 @@
    "ccss": ""
   },
   {
+   "id": "G1_The_10_times_table",
+   "grade": "G1",
+   "title": "The 10 times-table",
+   "path": "lessons/g1-the-10-times-table/",
+   "sheet": "lessons/g1-the-10-times-table/sheet.pdf",
+   "extra": "lessons/g1-the-10-times-table/extra.pdf",
+   "slides": 20,
+   "wrm": "WRM Year 2 · Spring Block 2 · Step 13",
+   "ccss": "2.NBT.A.2, 3.OA.C.7"
+  },
+  {
    "id": "G1_The_2_times_table",
    "grade": "G1",
    "title": "The 2 times-table",
    "path": "lessons/g1-the-2-times-table/",
    "sheet": "lessons/g1-the-2-times-table/sheet.pdf",
    "extra": "lessons/g1-the-2-times-table/extra.pdf",
-   "slides": 17,
+   "slides": 21,
    "wrm": "WRM Year 2 · Spring Block 2 · Step 9",
    "ccss": "2.OA.C.3, 3.OA.C.7"
   },
@@ -832,6 +1003,17 @@
    "slides": 22,
    "wrm": "WRM Year 2 · Summer Block 1 · Step 10",
    "ccss": "1.G.A.3"
+  },
+  {
+   "id": "G2_Add_10s_across_a_100",
+   "grade": "G2",
+   "title": "Add 10s across a 100",
+   "path": "lessons/g2-add-10s-across-a-100/",
+   "sheet": "lessons/g2-add-10s-across-a-100/sheet.pdf",
+   "extra": "lessons/g2-add-10s-across-a-100/extra.pdf",
+   "slides": 22,
+   "wrm": "WRM Year 3 · Autumn Block 2 · Step 7",
+   "ccss": "2.NBT.B.7"
   },
   {
    "id": "G2_Add_2digit_and_3digit_numbers",
@@ -862,7 +1044,7 @@
    "path": "lessons/g2-add-and-subtract-10s/",
    "sheet": "lessons/g2-add-and-subtract-10s/sheet.pdf",
    "extra": "lessons/g2-add-and-subtract-10s/extra.pdf",
-   "slides": 21,
+   "slides": 22,
    "wrm": "WRM Year 3 · Autumn Block 2 · Step 3",
    "ccss": "2.NBT.B.5, 2.NBT.B.8"
   },
@@ -884,7 +1066,7 @@
    "path": "lessons/g2-add-and-subtract-within-100-on-a-number-line-jumps-of-tens-and-ones/",
    "sheet": "lessons/g2-add-and-subtract-within-100-on-a-number-line-jumps-of-tens-and-ones/sheet.pdf",
    "extra": "lessons/g2-add-and-subtract-within-100-on-a-number-line-jumps-of-tens-and-ones/extra.pdf",
-   "slides": 19,
+   "slides": 20,
    "wrm": "Custom CCSS lesson · #13",
    "ccss": "2.MD.B.6, 2.NBT.B.5"
   },
@@ -900,13 +1082,36 @@
    "ccss": "2.MD.C.8"
   },
   {
+   "id": "G2_Add_two_numbers_across_a_10",
+   "grade": "G2",
+   "title": "Add two numbers (across a 10)",
+   "path": "lessons/g2-add-two-numbers-across-a-10/",
+   "sheet": "lessons/g2-add-two-numbers-across-a-10/sheet.pdf",
+   "extra": "lessons/g2-add-two-numbers-across-a-10/extra.pdf",
+   "slides": 21,
+   "wrm": "WRM Year 3 · Autumn Block 2 · Step 13",
+   "ccss": "2.NBT.B.7"
+  },
+  {
    "id": "G2_Add_two_numbers_across_a_100",
    "grade": "G2",
    "title": "Add two numbers (across a 100)",
    "path": "lessons/g2-add-two-numbers-across-a-100/",
    "sheet": "lessons/g2-add-two-numbers-across-a-100/sheet.pdf",
-   "slides": 17,
+   "extra": "lessons/g2-add-two-numbers-across-a-100/extra.pdf",
+   "slides": 24,
    "wrm": "WRM Year 3 · Autumn Block 2 · Step 14",
+   "ccss": "2.NBT.B.7"
+  },
+  {
+   "id": "G2_Add_two_numbers_no_exchange",
+   "grade": "G2",
+   "title": "Add two numbers (no exchange)",
+   "path": "lessons/g2-add-two-numbers-no-exchange/",
+   "sheet": "lessons/g2-add-two-numbers-no-exchange/sheet.pdf",
+   "extra": "lessons/g2-add-two-numbers-no-exchange/extra.pdf",
+   "slides": 22,
+   "wrm": "WRM Year 3 · Autumn Block 2 · Step 11",
    "ccss": "2.NBT.B.7"
   },
   {
@@ -916,7 +1121,7 @@
    "path": "lessons/g2-add-up-to-four-two-digit-numbers/",
    "sheet": "lessons/g2-add-up-to-four-two-digit-numbers/sheet.pdf",
    "extra": "lessons/g2-add-up-to-four-two-digit-numbers/extra.pdf",
-   "slides": 17,
+   "slides": 18,
    "wrm": "Custom CCSS lesson · #9",
    "ccss": "2.NBT.B.6"
   },
@@ -948,8 +1153,8 @@
    "title": "Collect and represent data",
    "path": "lessons/g2-collect-and-represent-data/",
    "sheet": "lessons/g2-collect-and-represent-data/sheet.pdf",
-   "extra": null,
-   "slides": 15,
+   "extra": "lessons/g2-collect-and-represent-data/extra.pdf",
+   "slides": 18,
    "wrm": "WRM Year 3 · Summer Block 5 · Step 5",
    "ccss": "2.MD.D.10"
   },
@@ -976,6 +1181,17 @@
    "ccss": "3.NF.A.1, 3.NF.A.3.D"
   },
   {
+   "id": "G2_Compare_angles",
+   "grade": "G2",
+   "title": "Compare angles",
+   "path": "lessons/g2-compare-angles/",
+   "sheet": "lessons/g2-compare-angles/sheet.pdf",
+   "extra": "lessons/g2-compare-angles/extra.pdf",
+   "slides": 21,
+   "wrm": "WRM Year 3 · Summer Block 4 · Step 3",
+   "ccss": "2.G.A.1"
+  },
+  {
    "id": "G2_Compare_capacity_and_volume",
    "grade": "G2",
    "title": "Compare capacity and volume",
@@ -996,6 +1212,17 @@
    "slides": 18,
    "wrm": "WRM Year 3 · Spring Block 4 · Step 5",
    "ccss": "K.MD.A.2, 2.NBT.A.4"
+  },
+  {
+   "id": "G2_Compare_numbers_to_1000",
+   "grade": "G2",
+   "title": "Compare numbers to 1,000",
+   "path": "lessons/g2-compare-numbers-to-1000/",
+   "sheet": "lessons/g2-compare-numbers-to-1000/sheet.pdf",
+   "extra": "lessons/g2-compare-numbers-to-1000/extra.pdf",
+   "slides": 16,
+   "wrm": "WRM Year 3 · Autumn Block 1 · Step 12",
+   "ccss": "2.NBT.A.4"
   },
   {
    "id": "G2_Compare_units_inches_feet_yards_cm",
@@ -1029,6 +1256,17 @@
    "slides": 18,
    "wrm": "WRM Year 3 · Summer Block 2 · Step 2",
    "ccss": "2.MD.C.8"
+  },
+  {
+   "id": "G2_Count_in_50s",
+   "grade": "G2",
+   "title": "Count in 50s",
+   "path": "lessons/g2-count-in-50s/",
+   "sheet": "lessons/g2-count-in-50s/sheet.pdf",
+   "extra": "lessons/g2-count-in-50s/extra.pdf",
+   "slides": 23,
+   "wrm": "WRM Year 3 · Autumn Block 1 · Step 14",
+   "ccss": "2.NBT.A.2"
   },
   {
    "id": "G2_Divide_2digit_by_1digit_flexible_partitioning",
@@ -1102,7 +1340,7 @@
    "path": "lessons/g2-equivalent-capacities-and-volumes-litres-and-millilitres/",
    "sheet": "lessons/g2-equivalent-capacities-and-volumes-litres-and-millilitres/sheet.pdf",
    "extra": "lessons/g2-equivalent-capacities-and-volumes-litres-and-millilitres/extra.pdf",
-   "slides": 20,
+   "slides": 23,
    "wrm": "WRM Year 3 · Spring Block 4 · Step 9",
    "ccss": "2.NBT.B.7, 3.MD.A.2"
   },
@@ -1157,7 +1395,7 @@
    "path": "lessons/g2-equivalent-masses-kilograms-and-grams/",
    "sheet": "lessons/g2-equivalent-masses-kilograms-and-grams/sheet.pdf",
    "extra": "lessons/g2-equivalent-masses-kilograms-and-grams/extra.pdf",
-   "slides": 22,
+   "slides": 24,
    "wrm": "WRM Year 3 · Spring Block 4 · Step 4",
    "ccss": "2.NBT.B.7, 3.MD.A.2"
   },
@@ -1178,7 +1416,8 @@
    "title": "Estimate on a number line to 1,000",
    "path": "lessons/g2-estimate-on-a-number-line-to-1000/",
    "sheet": "lessons/g2-estimate-on-a-number-line-to-1000/sheet.pdf",
-   "slides": 17,
+   "extra": "lessons/g2-estimate-on-a-number-line-to-1000/extra.pdf",
+   "slides": 23,
    "wrm": "WRM Year 3 · Autumn Block 1 · Step 11",
    "ccss": "2.MD.B.6, 2.NBT.A.1"
   },
@@ -1194,6 +1433,17 @@
    "ccss": "1.OA.A.1, 2.MD.C.8"
   },
   {
+   "id": "G2_Flexible_partitioning_of_numbers_to_1000",
+   "grade": "G2",
+   "title": "Flexible partitioning of numbers to 1,000",
+   "path": "lessons/g2-flexible-partitioning-of-numbers-to-1000/",
+   "sheet": "lessons/g2-flexible-partitioning-of-numbers-to-1000/sheet.pdf",
+   "extra": "lessons/g2-flexible-partitioning-of-numbers-to-1000/extra.pdf",
+   "slides": 20,
+   "wrm": "WRM Year 3 · Autumn Block 1 · Step 7",
+   "ccss": "2.NBT.A.3"
+  },
+  {
    "id": "G2_Fractions_and_scales",
    "grade": "G2",
    "title": "Fractions and scales",
@@ -1203,6 +1453,50 @@
    "slides": 21,
    "wrm": "WRM Year 3 · Spring Block 3 · Step 6",
    "ccss": ""
+  },
+  {
+   "id": "G2_Fractions_on_a_number_line",
+   "grade": "G2",
+   "title": "Fractions on a number line",
+   "path": "lessons/g2-fractions-on-a-number-line/",
+   "sheet": "lessons/g2-fractions-on-a-number-line/sheet.pdf",
+   "extra": "lessons/g2-fractions-on-a-number-line/extra.pdf",
+   "slides": 22,
+   "wrm": "WRM Year 3 · Spring Block 3 · Step 7",
+   "ccss": "3.NF.A.2"
+  },
+  {
+   "id": "G2_Hours_and_minutes_use_durations",
+   "grade": "G2",
+   "title": "Hours and minutes - use durations",
+   "path": "lessons/g2-hours-and-minutes-use-durations/",
+   "sheet": "lessons/g2-hours-and-minutes-use-durations/sheet.pdf",
+   "extra": "lessons/g2-hours-and-minutes-use-durations/extra.pdf",
+   "slides": 23,
+   "wrm": "WRM Year 3 · Summer Block 3 · Step 9",
+   "ccss": "2.MD.C.7, 3.MD.A.1"
+  },
+  {
+   "id": "G2_Hours_and_minutes_use_start_and_end_times",
+   "grade": "G2",
+   "title": "Hours and minutes - use start and end times",
+   "path": "lessons/g2-hours-and-minutes-use-start-and-end-times/",
+   "sheet": "lessons/g2-hours-and-minutes-use-start-and-end-times/sheet.pdf",
+   "extra": "lessons/g2-hours-and-minutes-use-start-and-end-times/extra.pdf",
+   "slides": 23,
+   "wrm": "WRM Year 3 · Summer Block 3 · Step 8",
+   "ccss": "2.MD.C.7, 3.MD.A.1"
+  },
+  {
+   "id": "G2_How_many_ways",
+   "grade": "G2",
+   "title": "How many ways?",
+   "path": "lessons/g2-how-many-ways/",
+   "sheet": "lessons/g2-how-many-ways/sheet.pdf",
+   "extra": "lessons/g2-how-many-ways/extra.pdf",
+   "slides": 21,
+   "wrm": "WRM Year 3 · Spring Block 1 · Step 11",
+   "ccss": "3.OA.A.3"
   },
   {
    "id": "G2_Hundreds",
@@ -1222,7 +1516,7 @@
    "path": "lessons/g2-hundreds-tens-and-ones/",
    "sheet": "lessons/g2-hundreds-tens-and-ones/sheet.pdf",
    "extra": "lessons/g2-hundreds-tens-and-ones/extra.pdf",
-   "slides": 18,
+   "slides": 19,
    "wrm": "WRM Year 3 · Autumn Block 1 · Step 8",
    "ccss": "2.NBT.A.1"
   },
@@ -1255,7 +1549,7 @@
    "path": "lessons/g2-make-3d-shapes/",
    "sheet": "lessons/g2-make-3d-shapes/sheet.pdf",
    "extra": "lessons/g2-make-3d-shapes/extra.pdf",
-   "slides": 20,
+   "slides": 22,
    "wrm": "WRM Year 3 · Summer Block 4 · Step 10",
    "ccss": "2.G.A.1"
   },
@@ -1310,7 +1604,7 @@
    "path": "lessons/g2-measure-capacity-and-volume-in-litres-and-millilitres/",
    "sheet": "lessons/g2-measure-capacity-and-volume-in-litres-and-millilitres/sheet.pdf",
    "extra": "lessons/g2-measure-capacity-and-volume-in-litres-and-millilitres/extra.pdf",
-   "slides": 18,
+   "slides": 21,
    "wrm": "WRM Year 3 · Spring Block 4 · Step 8",
    "ccss": "2.MD.B.6, 3.MD.A.2"
   },
@@ -1332,7 +1626,7 @@
    "path": "lessons/g2-measure-in-centimetres-and-millimetres/",
    "sheet": "lessons/g2-measure-in-centimetres-and-millimetres/sheet.pdf",
    "extra": "lessons/g2-measure-in-centimetres-and-millimetres/extra.pdf",
-   "slides": 19,
+   "slides": 23,
    "wrm": "WRM Year 3 · Spring Block 2 · Step 3",
    "ccss": "2.MD.A.1, 2.MD.A.2, 4.MD.A.1"
   },
@@ -1359,6 +1653,17 @@
    "ccss": "2.MD.D.9"
   },
   {
+   "id": "G2_Measure_mass_in_grams",
+   "grade": "G2",
+   "title": "Measure mass in grams",
+   "path": "lessons/g2-measure-mass-in-grams/",
+   "sheet": "lessons/g2-measure-mass-in-grams/sheet.pdf",
+   "extra": "lessons/g2-measure-mass-in-grams/extra.pdf",
+   "slides": 19,
+   "wrm": "WRM Year 3 · Spring Block 4 · Step 2",
+   "ccss": "3.MD.A.2"
+  },
+  {
    "id": "G2_Measure_mass_in_kilograms_and_grams",
    "grade": "G2",
    "title": "Measure mass in kilograms and grams",
@@ -1379,6 +1684,17 @@
    "slides": 17,
    "wrm": "WRM Year 3 · Spring Block 2 · Step 4",
    "ccss": "2.MD.A.1, 4.MD.A.1"
+  },
+  {
+   "id": "G2_Minutes_and_seconds",
+   "grade": "G2",
+   "title": "Minutes and seconds",
+   "path": "lessons/g2-minutes-and-seconds/",
+   "sheet": "lessons/g2-minutes-and-seconds/sheet.pdf",
+   "extra": "lessons/g2-minutes-and-seconds/extra.pdf",
+   "slides": 22,
+   "wrm": "WRM Year 3 · Summer Block 3 · Step 10",
+   "ccss": "2.MD.C.7"
   },
   {
    "id": "G2_Multiples_of_10",

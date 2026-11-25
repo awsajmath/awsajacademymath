@@ -199,7 +199,7 @@ body.gk div[data-level="1"], body.gk[data-level="1"] { --pic: 34mm; } body.gk di
 body.g1 div[data-level="1"], body.g1[data-level="1"] { --pic: 32mm; } body.g1 div[data-level="2"], body.g1[data-level="2"] { --pic: 25mm; --wpic: 17mm; }
 body.g2 div[data-level="1"], body.g2[data-level="1"] { --pic: 30mm; } body.g2 div[data-level="2"], body.g2[data-level="2"] { --pic: 24mm; --wpic: 16mm; }
 body.g3 div[data-level="1"], body.g3[data-level="1"] { --pic: 28mm; } body.g3 div[data-level="2"], body.g3[data-level="2"] { --pic: 23mm; --wpic: 15mm; }
-.p1.t1 { --k: .92; } .p1.t2 { --k: .84; } .p1.t3 { --k: .76; } .p1.t4 { --k: .66; }
+.p1.t1 { --k: .92; } .p1.t2 { --k: .84; } .p1.t3 { --k: .76; } .p1.t4 { --k: .66; } .p1.t5 { --k: .58; } .p1.t5 .warmrow.w4 .cell { min-height: 0 !important; } .p1.t5 .checkrow .cell { min-height: 0 !important; }
 .box { width: calc(var(--bw) * var(--k)); height: calc(var(--bh) * var(--k)); }
 .box.sm { width: calc(var(--bw) * var(--k) - 2mm); height: calc(var(--bh) * var(--k) - 1mm); }
 .frame .box { width: calc(var(--bw) * var(--k) - 3mm); }
@@ -500,6 +500,7 @@ def calc_cell(text, q, num, tag='', cls='', avail=92.5, prompt=''):
         pr = f'<div class="cpr">{stars.group(1) + " " if stars else ""}{prompt}</div>'; band += 0 if prompt else 6; rows += 0 if prompt else 1
     else: pr = ''
     head = f'<span class="num">{num}</span>{tag}{pr}'
+    rows = max(rows, int((band + (4 if len(texts) > 1 else 0)) * 2.4 / sq) + 1)   # the band stays under 30% of the cell
     if len(texts) == 1:
         cq1 = ''.join(f'<p class="cq" style="font-size:{f:.2f}mm">{t}</p>' for t in (lines1 or texts))
         body = (f'<div class="cband">{head}{cq1}</div><div class="cgrid"></div>')
@@ -664,7 +665,7 @@ def side_lines(cell):
     if any(len(BOXRE_ALL.findall(parts[i][1])) > 1 or 'class="pick"' in parts[i][1] or 'class="ch"' in parts[i][1] for i in lines):
         return None                                            # only simple one-box lines go beside (no choice buttons)
     F0 = ANS_H.get(GRADE, 15) / 1.35
-    side, ok = _answers(work, GRADE, 58)                       # (a margin: the column is about 70 mm)
+    side, ok = _answers(work, GRADE, 52)                       # (a margin: the column is about 70 mm)
     fs = [float(x) for x in re.findall(r'class="ans[^"]*" style="font-size:(?:calc\()?([0-9.]+)mm', side)]
     if not ok or (fs and min(fs) < .7 * F0): return None
     head = ''.join(x for x in rest if not x.startswith('<div class="gapfill"'))
@@ -936,7 +937,7 @@ def _main(L, blk, rows, G_, youdo=None, wedo=None, exits=None, exit_small=False)
     if FULL_CHK >= 0: WIDES = set()                     # the other two share their row in halves
     if WIDES and FULL_CHK < 0 and any(RH.is_calc(p) for i, p in enumerate(L['prereq']) if i not in WIDES):
         FULL_CHK = min(WIDES); WIDES = set()          # a calculation never gets a narrow quarter slot: the wide one takes a row
-    if WIDES and FULL_CHK < 0 and WIDE_CHK >= 0:   # the other checks must fit a quarter of the row, else the wide one gets a row of its own
+    if WIDES and FULL_CHK < 0:                     # the other checks must fit a quarter of the row, else the wide one gets a row of its own
         if len(WIDES) > 1 or not all(RH.is_calc(p) or _answers(f'<div class="cell">{_vis(_pull(p["q"]))}</div>', G_, 32)[1]
                                      for i, p in enumerate(L['prereq']) if i not in WIDES):
             FULL_CHK = min(WIDES); WIDES = set()
@@ -1130,7 +1131,8 @@ def _answers(cell, grade, avail, wr=.72, floor=False):
                 # a sentence: it may wrap between words, but each box stays with the word before it and the mark after it;
                 # an amount never breaks ("QR 1.35")
                 u = re.sub(r'\bQR\s+(?=\d)', 'QR&nbsp;', u)
-                if long_ and len(re.findall(r'[A-Za-z]{2,}', txt)) < 3 and re.search(r'\s=\s', u):
+                if long_ and not re.search(r'[A-Za-z]{3,}', re.sub(UNIT_WORDS, ' ', txt)) and re.search(r'\s=\s', u) and \
+                        re.search(r'</span>[.,?!]?\s*$', u.strip()):   # only when the box ends the sentence ("= [ ] ones" wraps by words)
                     # a number sentence that will not fit: the sum on one line, "= [ ]" centered on the line under it
                     # break before the sign that gives the most even two lines (a box counts as its landscape width)
                     def _w(x): return _em(_text(re.sub(r'<span class="box[^"]*"[^>]*></span>', ' ', x))) + len(re.findall(r'class="box', x)) * (1.5 * H_ / F + .3)
@@ -1159,8 +1161,12 @@ def _answers(cell, grade, avail, wr=.72, floor=False):
                 elif 'wbx' in u: parts.append((max(_em(t) for t in txt.split()) if txt.split() else 0, 1, bw, 2.5 * H_))   # a word box keeps its 2.5 x width
             else:
                 w = _em(txt) + nb * (bwf + .3)
-                parts.append((_em(txt), nb, bw, 2.5 * H_ if 'wbx' in u else 0))
-                out.append(f'<span class="u">{u}</span>')
+                # a number unit (digits and boxes, no sentence words) prints at least at the digit size; a unit with
+                # sentence words ("10 less: [ ]") stays the sentence's size and is marked sw
+                sw = bool(re.search(r'[A-Za-z]{3,}', re.sub(UNIT_WORDS, ' ', re.sub(r'^\s*[A-Z][a-z]+:', '', txt))))
+                nu = bool(nb and re.search(r'\d', txt) and not sw)
+                parts.append((_em(txt), nb, bw, 2.5 * H_ if 'wbx' in u else 0, nu))
+                out.append(f'<span class="u{" nu" if nu else " sw" if sw else ""}">{u}</span>')
             widest = max(widest, w); total += w + .8
         wordy = any('u wd"' in o for o in out)                        # a sentence with boxes (a lead line alone is not)
         digits = (bool(re.search(r'\d', _text(_BOXT.sub(' ', inner)))) and 'class="box' in inner
@@ -1172,7 +1178,8 @@ def _answers(cell, grade, avail, wr=.72, floor=False):
         floor_w = 1.5 * H_                                             # boxes are never narrower than 1.5 x their height (mm)
         def need(f):
             g = max(f, FD) if digits and wordyf else f                 # number units in a sentence line print at FD
-            return max([1.12 * t * g + 1.04 * n * (max(b * g, floor_w, fl) + .3 * g) for t, n, b, fl in parts] + [widest * 1.08 * f if wordy else 0])
+            return max([1.12 * t * (max(g, FD) if pp[4:] and pp[4] else g) + 1.04 * n * (max(b * (max(g, FD) if pp[4:] and pp[4] else g), floor_w, fl) + .3 * g)
+                        for pp in parts for t, n, b, fl in [pp[:4]]] + [widest * 1.08 * f if wordy else 0])
         av = avail * .94                                               # room for rounding in the estimate
         if need(f) > av:
             while need(f) > av and f > lo: f = max(lo, f * .97)
@@ -1192,7 +1199,9 @@ def _answers(cell, grade, avail, wr=.72, floor=False):
         html = re.sub(r'style="width:([0-9.]+)em(?:;height:([0-9.]+)em)?"', box, html)
         # word and expression answers: at least 2.5 x the box height wide, for handwriting
         html = re.sub(r'(<span class="box[^"]*\bwbx\b[^"]*" style="width:)max\(', lambda m: m.group(1) + f'max({2.5 * H_:.1f}mm, ', html)
-        if digits and wordyf and f < FD:                                # a number unit beside a lead sentence keeps its full size
+        if 'class="u nu"' in html and f < FD:                         # number units keep the digit size (FD) whatever the line's type
+            html = html.replace('<span class="u nu">', f'<span class="u nu" style="font-size:{FD:.2f}mm">')
+        if False:                                                      # (replaced by the number-unit rule above)
             em = FD / f
             dg = lambda h: re.sub(r'(<[^>]+>)|(?<![A-Za-z])(\d[\d,.]*(?![\dA-Za-z])|[+\u2212×÷=<>](?=\s|&nbsp;|<|$))', lambda m: m.group(1) or f'<span class="dg" style="font-size:{FD:.2f}mm">{m.group(2)}</span>', h)
             parts_ = re.split(r'(<span class="u(?: wd(?: lead)?(?: ns)?)?">)', html)

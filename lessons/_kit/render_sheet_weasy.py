@@ -238,7 +238,7 @@ def _bottom(box):
 
 
 # ---------------------------------------------------------------- 1. measure
-T_STEPS = ['', 't1', 't1 t2', 't1 t2 t3', 't1 t2 t3 t4']
+T_STEPS = ['', 't1', 't1 t2', 't1 t2 t3', 't1 t2 t3 t4', 't1 t2 t3 t4 t5']
 PAGE_CONTENT = (296.5 - 9 - 7) * PX_PER_MM          # .page height less its padding
 
 
@@ -326,7 +326,7 @@ def _plan(M, most=4):
     t = ''
     if M.p1 is not None:
         for nxt in T_STEPS[1:]:
-            if M.h(0, t, M.p1) <= M.cap + 2: break
+            if M.h(0, t, M.p1) <= M.cap - 4: break          # a small margin: page 1 never runs past its body
             t = nxt
             M.run([(0, t, [M.p1])])
     best, (pages, bestN, over) = 0, _pack(M.blocks, M.height(0, t), M.nprob, M.cap)
@@ -428,7 +428,7 @@ def _picture_sizes(doc):
                 if not ar:
                     cb = boxes.get(id(c))
                     ar = (cb.width or 1) / (cb.height or 1) if cb is not None and cb.height else 1
-                h = max(20, min(room, w / ar))
+                h = max(min(20, w / ar), min(room, w / ar))      # never wider than its box
                 # grow to fill the cell, but never past about 3 x the picture's own size (never blurry or absurd)
                 nat = None
                 if c.tag == 'img':

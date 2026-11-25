@@ -197,3 +197,12 @@ Each has a ready brief in lessons/_kit/handoff/briefs/ (COMMON.md first). Builde
 - Slash fractions (Tim, 25 Nov): don't worry about them; no longer block publishing (WARN only). The renderer still stacks fractions.
 - Stacked fractions stay (Tim, 25 Nov): keep rendering fractions stacked; only the publish block was removed.
 - Slash fractions to fix later: lessons/_kit/handoff/team/qa/slash_fractions_to_fix.md (rendered pages that still show a/b) and slash_fractions_in_defs.txt (defs that type a/b). Not a publish blocker.
+
+## STATUS at pause (25 Nov ~02:50 UTC, usage nearly out)
+- Built in the new design (drafts-w09): ~915 lessons (PK 105, K 119, G1 128, G2 142, G3 140, G4 147, G5 134). All 78 year batches launched; nearly all merged.
+- Renderer: locked v6b (lessons/_kit/render_sheet2.py, render_sheet_weasy.py); full re-render of all new-design lessons done and merged (rrb0-3). Round 7 (systemic fixes) was in progress: see lessons/_kit/handoff/team/qa/round7_status.md if present.
+- Still failing layout: ~210 lessons, lists in lessons/_kit/handoff/team/qa/rerender_fails_0..3.txt (ignore slash-fraction lines). Main causes: cell-edge overflow ~5 mm, answer line off center, bare number sentences too small for box (num-size), calc cells, page caps.
+- Slash fractions: not a blocker; to fix later: lessons/_kit/handoff/team/qa/slash_fractions_to_fix.md.
+- Live (main): publish loop lessons/_kit/publish_main.py (gate v7). Re-run: `cd lessons/_kit && python3 publish_main.py -j 4 --every 15`. Checker caches: branches chkb0-5 (publisher reads origin/chk* automatically).
+- Content QA wave 2 (qa3-qa6) was interrupted; qa3-qa5 partially merged; logs in lessons/_kit/handoff/team/qa/.
+- Next steps: 1) finish round 7 renderer fixes + re-render the 210; 2) content fix teams on what still fails; 3) finish QA wave 2 (QA2.md); 4) merge any remaining yb*/qa* branches; 5) rebuild unit books (lessons/_kit/build_books.py) and host them (Drive suggested); 6) Tim decisions listed above in this file.

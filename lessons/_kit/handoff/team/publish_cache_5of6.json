@@ -680,5 +680,319 @@
    "layout: 1 FAIL (p1 Extra You Do 6 num-size: digits 4.4 mm tall beside 16.0 mm boxes (ratio 0.27, want 0.5 or more))"
   ],
   "checked": "2026-11-25 02:46"
+ },
+ "G3_Measure_in_kilometres_and_metres": {
+  "hash": "dce1ac2316b001632e3d44c73a82fdbdf9e3413c34d14d9ca718a07a864b16e4",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-25 02:47"
+ },
+ "G3_Interpret_line_graphs": {
+  "hash": "84da24e199af26bf0cb9283ffd5d08b7a9c66d44221af1f03f1e9c7aee28d2aa",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-25 02:47"
+ },
+ "G3_Order_decimals": {
+  "hash": "b538d28a5b9d404081206514b73db1eac4eceaeeed4f4f418ded5bc6c7319745",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-25 02:47"
+ },
+ "G3_Draw_2_D_shapes_on_a_grid": {
+  "hash": "aa1cfb60b8371b68d6ad200e3a12d003f8e980203c1528694814f766bc167a63",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-25 02:47"
+ },
+ "G3_Pounds_tens_ones_and_pence": {
+  "hash": "f6fe3dae464e88fbac7ddf42d1fb39011f08e93d75adacf6c8bac04e0c7f4c76",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-25 02:47"
+ },
+ "G3_Multiply_and_divide_by_7": {
+  "hash": "bc3f6d87a4a50d4c78a3fd58c312e584fd600f6e1b12cbe62ad955719c69776e",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-25 02:47"
+ },
+ "G3_Perimeter_of_polygons": {
+  "hash": "2d2c4efe2d35e2cf96b46a1b69fb748dfaad8400ff9e11d3d88ed2f650f59a5b",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-25 02:47"
+ },
+ "G3_Solve_addition_and_subtraction_word_problems_within_1000_using_bar_models": {
+  "hash": "260add7c4c533d6132d36ad14fc26fd9566cdc2a37809a95e0d5611cdebae626",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-25 02:47"
+ },
+ "G3_Two_step_word_problems_with_the_four_operations": {
+  "hash": "0a50790b9649e2200bba9ad1ff7c5e6e56f05643e78e09dba208081adbf3965f",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-25 02:48"
+ },
+ "G3_Tenths_as_fractions": {
+  "hash": "c1d819cda03c997c93f16e4b35bba57a5f327cef8d6e2d3ac9bffac88b607549",
+  "pass": false,
+  "reasons": [
+   "layout: 1 FAIL (p5 You Do 4 space: picture uses 43% of the free height in its cell (23 of 53 mm): scale it up)"
+  ],
+  "checked": "2026-11-25 02:48"
+ },
+ "G4_10_100_1000_10000_100000_more_or_less": {
+  "hash": "7dd779c9883be85f5f294ee4fa80bafefca1f0cca98cf745b545695a939df213",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-25 02:48"
+ },
+ "G4_Add_fractions_within_1": {
+  "hash": "88b0125fd6215cee0120b6517c997b360663652ff148a18fde2afea07c94db15",
+  "pass": false,
+  "reasons": [
+   "layout: 1 FAIL (p1 Check B calc: option A cell: 45% of the cell is not grid paper (over 35%))"
+  ],
+  "checked": "2026-11-25 02:48"
+ },
+ "G4_Area_of_compound_shapes": {
+  "hash": "a0416f8aba4fcc1265666e18ee5a47f16a92ee5f81c52bd25f0959d981bf6f58",
+  "pass": false,
+  "reasons": [
+   "layout: 2 FAIL (p5 You Do 7 split: answer line 105 mm wide, its cell has 74 mm: it runs out of the box; p5 You Do 7 overflow: part of the problem crosses its cell edge by 12.0 mm)"
+  ],
+  "checked": "2026-11-25 02:48"
+ },
+ "G4_Compare_and_order_negative_numbers": {
+  "hash": "45935d3754787eb7b5394922a95a4b8d12b347cb650f8976787d116d6303b25a",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-25 02:48"
+ },
+ "G4_Convert_between_metric_and_imperial_units": {
+  "hash": "31ee7c1b01c1729ff6f33d2742055d8b71006e0211a33219939aca16db081636",
+  "pass": false,
+  "reasons": [
+   "layout: 2 FAIL (p1 Check A calc: option A cell: 44% of the cell is not grid paper (over 35%); p1 warm-2 contain: gridpad sticks out 0.7 mm past the bottom edge of its cell)"
+  ],
+  "checked": "2026-11-25 02:48"
+ },
+ "G4_Cubic_centimetres": {
+  "hash": "d5886066b2168bb8ea6dd3a4621cc534da00c26be044727fa4ce902873bbfa8f",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-25 02:48"
+ },
+ "G4_Draw_line_graphs": {
+  "hash": "20a2583de1549e5ad92b5ad0746a5a97b28c6c9b992d2cc7e099a34ea37d0886",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-25 02:48"
+ },
+ "G4_Equivalent_fractions_decimals_and_percentages": {
+  "hash": "38988c1b1311bf945aabf7a18d1e7aca759dd82a4bfe20eb9ddc31ea572b59fa",
+  "pass": false,
+  "reasons": [
+   "layout: 1 FAIL (p1 Warm-up 2 num-size: digits 5.8 mm tall beside 15.0 mm boxes (ratio 0.39, want 0.5 or more))"
+  ],
+  "checked": "2026-11-25 02:48"
+ },
+ "G4_Lines_of_symmetry": {
+  "hash": "6ec6922bb380f55dd26272b3b3c87778d23a79892302ba2c631074c5b2d53f74",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-25 02:48"
+ },
+ "G4_Find_the_whole": {
+  "hash": "c6f3b730fa5abea8b95b17daac8080340cb9e0007f15dfdef4e33c7436969471",
+  "pass": false,
+  "reasons": [
+   "layout: 3 FAIL (p3 I Do 2 num-size: digits 5.8 mm tall beside 15.6 mm boxes (ratio 0.37, want 0.5 or more); p3 I Do 2 num-size: digits 5.8 mm tall beside 15.6 mm boxes (ratio 0.37, want 0.5 or more); p4 We Do 2 num-size: digits 5.8 mm tall beside 15.6 mm boxes (ratio 0.37, want 0.5 or more))"
+  ],
+  "checked": "2026-11-25 02:48"
+ },
+ "G4_Multiply_up_to_4digit_by_1digit": {
+  "hash": "1050224e2d85e58e399d8dea78ac29942c58d2a522a7688fe3e3f5adcc5c9216",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-25 02:49"
+ },
+ "G4_Multiply_2digit_by_2digit_area_model": {
+  "hash": "127192f3491fd0e2f683e233598297e55f06926ea8dd7a14ef62dfbef85071f3",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-25 02:49"
+ },
+ "G4_Order_and_compare_decimals_same_number_of_decimal_places": {
+  "hash": "c9189389e509b89fa76471c6407bbba5df0699931bec0146f485ee4e3be2417c",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-25 02:49"
+ },
+ "G4_Roman_numerals_to_1000": {
+  "hash": "ce969f7d84073be48b8845ca451753869e78ff45527071829205b51eacb76620",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-25 02:49"
+ },
+ "G4_Read_and_interpret_tables": {
+  "hash": "4c31fd1518c98f025ef482fa2126ce0f5e15fb36906366295ec2968792488dbd",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-25 02:49"
+ },
+ "G4_Perimeter_of_rectilinear_shapes": {
+  "hash": "c99da64ca2e35bc92df8c354b43437b7fb484a6eddbf16173a7e87234dc1425b",
+  "pass": false,
+  "reasons": [
+   "layout: 1 FAIL (p1 pre-2 contain: cband sticks out 1.0 mm past the right edge of its cell)"
+  ],
+  "checked": "2026-11-25 02:49"
+ },
+ "G4_Round_within_1000000": {
+  "hash": "39416fa610f435311881a3445646f4f0ad481f4638b8bf3bf807514decba5a00",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-25 02:49"
+ },
+ "G4_Translation": {
+  "hash": "995574783d5e2837945881a5d527f27607e64996943839ceaaef74ad85eb41b5",
+  "pass": false,
+  "reasons": [
+   "layout: 4 FAIL (p3 You Do 5 box-shape: answer box 22 x 16 mm is only 1.44 x as wide as tall (want 1.5 or more); p5 You Do 8 box-shape: answer box 22 x 16 mm is only 1.44 x as wide as tall (want 1.5 or more); p1 Extra We Do 3 box-shape: answer box 22 x 16 mm is only 1.44 x as wide as tall (want 1.5 or more) ...)"
+  ],
+  "checked": "2026-11-25 02:49"
+ },
+ "G4_Subtract_from_a_mixed_number_breaking_the_whole": {
+  "hash": "3b7e1d124a6577f2b29736098ed31a25540cf439dc2866086571d53d5b985e79",
+  "pass": false,
+  "reasons": [
+   "layout: 1 FAIL (p1 Check C calc: option A cell: 43% of the cell is not grid paper (over 35%))"
+  ],
+  "checked": "2026-11-25 02:49"
+ },
+ "G4_Use_fractions_as_operators": {
+  "hash": "11f3305f76339cc78e63c4012f5bc586e530ab97fe306087002f4ce0c84f835c",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-25 02:50"
+ },
+ "G5_Add_or_multiply": {
+  "hash": "931ffe46ccae27d20328efca4facb07bf5e5aa081ee68b411c48a4e3c1aa09ff",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-25 02:50"
+ },
+ "G5_Calculate_angles": {
+  "hash": "2fecde433c57639b306b7c7cec01744418c4bb56ef3abc037e296be53103c59b",
+  "pass": false,
+  "reasons": [
+   "layout: 12 FAIL (p2 I Do 2 overflow: problem runs past the side of the page; p4 You Do 2 overflow: problem runs past the side of the page; p2 I Do 3 split: answer line 85 mm wide, its cell has 74 mm: it runs out of the box ...)"
+  ],
+  "checked": "2026-11-25 02:50"
+ },
+ "G5_Compare_and_order_numerator": {
+  "hash": "a1f7b15e835b146edf4a2511fb995bba9072f939e3f18df9a4336cd7b0107933",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-25 02:50"
+ },
+ "G5_Dual_bar_charts": {
+  "hash": "daaab063797eb06983d31da470fb519c153ab982d1e66aed97c3c5dcdab39605",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-25 02:50"
+ },
+ "G5_Divide_a_fraction_by_an_integer": {
+  "hash": "d0c5b6c3e50efd5c163034dbbb709c0b51e6d36775f2c1aff176ee5980f61af7",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-25 02:50"
+ },
+ "G5_Form_equations": {
+  "hash": "004cd06be7ad2fbf747ed256b472994fe7cfe9b746bcdbffb0fe68fe213dcd32",
+  "pass": false,
+  "reasons": [
+   "layout: 9 FAIL (p2 I Do 2 overflow: problem runs past the side of the page; p3 We Do 2 overflow: problem runs past the side of the page; p4 You Do 6 overflow: problem runs past the side of the page ...)"
+  ],
+  "checked": "2026-11-25 02:51"
+ },
+ "G5_Area_and_perimeter": {
+  "hash": "947b44b964ac1796a3575c3d83759dc67e99e5a7d67af8cd87db630dade04758",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-25 02:51"
+ },
+ "G5_Fractions_to_percentages": {
+  "hash": "69466e1adf2a0ffa9928a08b243ca10a6ce0700575805ab4db2ab6c6e5ab124d",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-25 02:51"
+ },
+ "G5_Measure_and_classify_angles": {
+  "hash": "70f42e69499b8cc32db1a782f018aee4b6429317e8818c7d670ec0f348160eb2",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-25 02:51"
+ },
+ "G5_Multiply_fractions_by_fractions": {
+  "hash": "a31b84645c253b6e6e84aa3740f1e7cdf13968aa8734dd397d85d6fd56c2e98b",
+  "pass": false,
+  "reasons": [
+   "layout: 4 FAIL (p5 You Do 7 overflow: problem runs past the side of the page; p5 You Do 7 center: answer line off center: 1.1 mm left, -13.6 mm right; p5 You Do 7 overflow: part of the problem crosses its cell edge by 10.3 mm ...)"
+  ],
+  "checked": "2026-11-25 02:51"
+ },
+ "G5_Numbers_to_1000000": {
+  "hash": "172eb1d4298a47c917cff90925e2395cf6930e51e5fdad57d7ca1b6df843da42",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-25 02:51"
+ },
+ "G5_Pie_charts_with_percentages": {
+  "hash": "4ab90b5eb41fb2f7d7faafb6235ad98d655b0807658b3fb4f35623ff38a23b5c",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-25 02:51"
+ },
+ "G5_Reason_from_known_facts": {
+  "hash": "af6119a12fc92653d1baf1cc3be520018b82890d421f221b1e3eef8d0fbb8c54",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-25 02:51"
+ },
+ "G5_Scale_drawing": {
+  "hash": "f79642f12cc813f4f121103f3a6238c7c0ef0c81cc86746711a9cd53efe8e873",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-25 02:51"
+ },
+ "G5_Solve_problems_with_coordinates": {
+  "hash": "909600ee3168ed33594a275424031bb7fd904596047c05def279c15cf57852b4",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-25 02:51"
+ },
+ "G5_Ratio_and_fractions": {
+  "hash": "4c2514a2b69a4755953807b2f9089c1b1b5c48595ce5ddb41b2e1cc974f001db",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-25 02:51"
+ },
+ "G5_Subtract_mixed_numbers": {
+  "hash": "644f3c1442ed5f799349b8baf710653ccb13d217df1d98b2dd02ae4ca59638ac",
+  "pass": false,
+  "reasons": [
+   "layout: 1 FAIL (p1 Check B calc: option A cell: 41% of the cell is not grid paper (over 35%))"
+  ],
+  "checked": "2026-11-25 02:51"
+ },
+ "G5_Vertically_opposite_angles": {
+  "hash": "2250fe5e957b6626d05389d1d910e18002238fd12393bc2802fd9fa1e8e55768",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-25 02:52"
  }
 }

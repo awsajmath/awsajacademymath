@@ -249,7 +249,7 @@ def check_sheet(L, RW, R2, doc, rep, html, extra=False):
             if 'ans' not in _cls(el) or el.tag != 'p' or type(b).__name__ == 'LineBox': continue
             if S.first(el)[1] is not b: continue
             # numbers inside a sentence stay the sentence's size (teacher): only bare number sentences are measured
-            leaves = [x for x in S.leaves(b) if not any('wd' in _cls(q) for q in S.byel.get(id(getattr(x, 'element', None)), [(0, 0, ())])[0][2] + ((getattr(x, 'element', None),) if getattr(x, 'element', None) is not None else ()))]
+            leaves = [x for x in S.leaves(b) if not any(({'wd', 'sw'} & _cls(q)) for q in S.byel.get(id(getattr(x, 'element', None)), [(0, 0, ())])[0][2] + ((getattr(x, 'element', None),) if getattr(x, 'element', None) is not None else ()))]
             boxes = [S.h(x) for x in leaves if 'box' in _cls(getattr(x, 'element', None))]
             nums = [x.style['font_size'] / S.mm for x in leaves if type(x).__name__ == 'TextBox'
                     and re.search(r'(?<![A-Za-z\d])\d[\d,.]*(?![A-Za-z\d])', x.text or '')]   # numbers, not "3s" or "5th"
@@ -513,7 +513,7 @@ def check_sheet(L, RW, R2, doc, rep, html, extra=False):
             for pa, a2 in P['boxes']:
                 if el not in a2 or 'ans' not in _cls(pa.element) or S.first(pa.element)[1] is not pa: continue
                 lv = [x for x in S.leaves(pa) if type(x).__name__ == 'TextBox'
-                      and not any('wd' in _cls(q) for q in S.byel.get(id(x.element), [(0, 0, ())])[0][2] + (x.element,))]
+                      and not any(({'wd', 'sw'} & _cls(q)) for q in S.byel.get(id(x.element), [(0, 0, ())])[0][2] + (x.element,))]
                 dig = [x.style['font_size'] for x in lv if re.search(r'(?<![A-Za-z])\d', x.text or '')]
                 ops = [x.style['font_size'] for x in lv if re.fullmatch(r'\s*[+\u2212×÷=<>-]\s*', x.text or '')]
                 if dig and ops and min(ops) < .8 * max(dig):
