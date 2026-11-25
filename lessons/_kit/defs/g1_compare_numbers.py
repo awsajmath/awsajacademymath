@@ -1,0 +1,220 @@
+"""G1 · Compare numbers.
+Sources: WRM Y2 Autumn Block 1 Step 13 teaching slides, worksheet, answers and its Guide D teaching guide
+(Curriculum Hub). Pictures are redrawn for SPED/ELL: a short number line with both numbers marked by big dots,
+and Tens | Ones tables side by side, so students compare the tens first, then the ones."""
+import svg
+import re
+from lessons import BOX, SBOX, coins_svg, lines, choices, _gd as _gd0
+from defs._w07_g1 import nl, eq, eqs, b10, to_tab, row_lab, ruler, pic_mix, shape_row
+
+def _gd(**k):
+    """steps written as one "1. ... 2. ..." string become a list (one step per line in the guide)."""
+    st = k.get("steps")
+    if isinstance(st, str) and st.startswith("1. "):
+        parts, rest, n = [], st[3:], 2
+        while True:
+            m = re.search(rf"\s{n}\.\s+(?!\d\.\s)(?=\S)", rest)
+            if not m: break
+            parts.append(rest[:m.start()].strip()); rest = rest[m.end():]; n += 1
+        k["steps"] = parts + [rest.strip()]
+    return _gd0(**k)
+
+SYM = "Write &lt;, &gt; or =."
+W = dict(W=640, fs=22)
+TF = '<p class="frame"><span class="pick">True</span> <span class="pick">False</span></p>'
+
+
+def ph(a, b):
+    """'a is less than / greater than / equal to b' with the phrases to circle."""
+    picks = " ".join(f'<span class="pick">{w}</span>' for w in ("less than", "greater than", "equal to"))
+    return f'<p class="frame">{a} is {picks} {b}.</p>'
+
+
+def tabs(a, b):
+    return row_lab([(to_tab(a), str(a)), (to_tab(b), str(b))], gap=70)
+
+
+L = dict(
+    id="G1_Compare_numbers", warm_h=30, check_h=46,
+    tools=["numberline", "hundred", "rod", "cube"],
+    grade="Grade 1",
+    title="Compare numbers",
+    ican="I can compare two numbers using &lt;, &gt; and =.",
+    ccss="1.NBT.B.3",
+    wrm="WRM Year 2 · Autumn Block 1 · Step 13",
+    warm_domains=["Subtract", "Length", "Data", "Shapes"],
+    warm=[
+        dict(low=dict(q=f'<p class="big">8 − 5 = {SBOX}</p>', a="3", slide="8 − 5 = ___"),
+             high=dict(q=f'<p class="big">13 − 6 = {SBOX}</p>', a="7", slide="13 − 6 = ___")),
+        dict(low=dict(q=f'How long is the ribbon?<div class="vis">{ruler(8, 6, u=30)}</div><p class="big">{SBOX} cm</p>', a="6", slide="How long is the ribbon? ___ cm"),
+             high=dict(q=f'How long is the ribbon?<div class="vis">{ruler(10, 7, u=26, col="#2f6fd1", labels=(0, 5, 10))}</div><p class="big">{SBOX} cm</p>', a="7",
+                       slide="How long is the ribbon? The ruler shows 0, 5 and 10. ___ cm")),
+        dict(low=dict(q=f'How many bananas?<div class="vis">{pic_mix(["apple", "banana", "banana", "apple", "banana", "apple", "banana", "banana", "apple", "banana"], s=36)}</div> {SBOX}', a="6",
+                      slide="How many bananas?"),
+             high=dict(q=f'How many pieces of fruit in all?<div class="vis">{pic_mix(["apple", "banana", "banana", "apple", "banana", "apple", "banana", "banana", "apple", "banana"], s=36)}</div> {SBOX}', a="10",
+                       slide="How many pieces of fruit in all?")),
+        dict(low=dict(q=f'Which shape has <b>no</b> corners?{choices(["circle", "square"])}', a="circle", slide="Which shape has no corners: circle or square?"),
+             high=dict(q=f'“I have 6 straight sides.” What shape am I?{choices(["triangle", "hexagon"])}', a="hexagon", slide="I have 6 straight sides. Triangle or hexagon?")),
+    ],
+    prereq=[
+        dict(q=f'How many tens and ones in 45?<div class="vis">{b10(45, s=10)}</div><p class="frame">{BOX} tens</p><p class="frame">{BOX} ones</p>', a="4 tens 5 ones", slide="45 = ___ tens ___ ones"),
+        dict(q=f'What number is the arrow pointing to?<div class="vis">{nl(30, 40, 10, labels="ends", arrows=[(33, "")], W=460, fs=20)}</div><p class="frame">It is {BOX}</p>', a="33",
+             slide="30 to 40 in 1s. What number is the arrow pointing to?"),
+        dict(q=f'Circle the <b>greater</b> number.<div class="vis">{row_lab([(b10(14, s=10), "14"), (b10(20, s=10), "20")], gap=50)}</div>{choices([14, 20])}', a="20",
+             slide="14 and 20. Circle the greater number."),
+    ],
+    intro=dict(
+        vocab=[("compare", "look at which is more"), ("greater than (&gt;)", "more"), ("less than (&lt;)", "fewer")],
+        svg=tabs(63, 36),
+        rule="Compare the tens first. If the tens are the same, compare the ones. The open side faces the greater number.",
+        stem="___ is greater than ___. ___ &gt; ___",
+    ),
+    ido=[
+        dict(prompt=SYM, svg=tabs(65, 25), work=eq("65 {S} 25"), a="65 &gt; 25",
+             notes="SAY: 'Look at the tens column only. 6 tens and 2 tens.' THINK ALOUD: '6 tens is more, so 65 is greater. I do not need the ones.' Write &gt;; trace the open side towards 65."),
+        dict(prompt="Tiny says: “18 is greater than 81, because 8 ones is more than 1 one.” True or false?", svg=tabs(18, 81), work=TF + eq("81 {S} 18"),
+             a="False. 81 has 8 tens, 18 has 1 ten. 81 &gt; 18.",
+             notes="ASK: 'What did Tiny compare?' (the ones). SAY: 'We compare the tens first. 8 tens is more than 1 ten.' Write 81 &gt; 18."),
+    ],
+    wedo=[
+        dict(prompt="Find 41 and 38 on the number line. Compare them.", svg=nl(35, 45, 10, labels="all", dots=[41, 38], **W), work=ph(41, 38),
+             a="41 is greater than 38. 41 &gt; 38",
+             notes="ASK: 'Which is further along?' Partners point, then say: '41 is greater than 38.' Then write it."),
+        dict(prompt=SYM, work=eqs("47 {S} 91", "47 {S} 39", "47 {S} 45"), a="47 &lt; 91 · 47 &gt; 39 · 47 &gt; 45",
+             notes="ASK for each: 'Tens first. Same tens? Then the ones.' For 47 and 45: 'Same tens, so compare the ones: 7 and 5.' Choral after each."),
+        dict(prompt=SYM, svg=tabs(54, 52), work=eq("54 {S} 52"), a="54 &gt; 52",
+             notes="ASK: 'Are the tens the same?' (yes). 'Then what do we compare?' (the ones: 4 and 2). Cold call: '54 is greater than 52.'"),
+        dict(prompt=SYM, work=eqs("60 + 7 {S} 87", "5 tens 1 one {S} 2 tens 8 ones"), a="67 &lt; 87 · 51 &gt; 28",
+             notes="SAY: 'First work out the number.' ASK: '60 + 7 is?' (67). '5 tens 1 one is?' (51). Partners write the symbol, then share."),
+    ],
+    youdo=[
+        dict(stars=1, prompt="Find 27 and 23 on the number line. Compare them.", svg=nl(20, 30, 10, labels="all", dots=[27, 23], **W), work=ph(27, 23),
+             a="27 is greater than 23."),
+        dict(stars=1, prompt="Circle the words.", work=ph(31, 34) + ph(16, 6) + ph(70, 17), a="less than · greater than · greater than"),
+        dict(stars=1, prompt=SYM, work=eqs("56 {S} 65", "71 {S} 70", "40 {S} 40"), a="56 &lt; 65 · 71 &gt; 70 · 40 = 40"),
+        dict(stars=2, prompt=SYM, work=eqs("19 {S} 90", "8 tens {S} 9 ones", "30 ones {S} 3 tens"), a="19 &lt; 90 · 80 &gt; 9 · 30 = 30"),
+        dict(stars=2, prompt="Write a number to make each one true. Some have more than one answer.", work=eqs("forty-eight &gt; {S}", "{S} &lt; 15", "6 tens = {S}"),
+             a="Any number less than 48 · Any number less than 15 · 60"),
+        dict(stars=2, wide=True, prompt=SYM, work=eqs("50 {S} 50 + 7", "40 + 5 {S} 45", "10 + 20 {S} 10 + 16"), a="50 &lt; 57 · 45 = 45 · 30 &gt; 26"),
+        dict(stars=3, prompt="“I am greater than 32 and less than 35.” What number could I be?", svg=nl(30, 40, 10, labels="all", **W),
+             work=eq("I could be {S} or {S}."), a="33 or 34"),
+        dict(stars=3, prompt="Tiny says: “2 tens and 13 ones is less than 3 tens.” True or false?", work=TF + lines(1),
+             a="False. 2 tens and 13 ones is 33. 33 &gt; 30."),
+    ],
+    exit=[
+        dict(wide=True, prompt=SYM, work=eqs("93 {S} 39", "62 {S} 69"), a="93 &gt; 39 · 62 &lt; 69"),
+        dict(wide=True, prompt="Which is greater: 9 tens or 9 ones?", work=choices(["9 tens", "9 ones"]) + eq("{S} &gt; {S}"), a="9 tens. 90 &gt; 9"),
+    ],
+)
+
+# ---------- Guide D (Y2 Aut B1 Step 13), keyed to problem types ----------
+L["guide_src"] = "Guide D · WRM Y2 · Autumn · Block 1 · Step 13 · Compare numbers"
+L["guide_url"] = "https://drive.google.com/file/d/1GmYoz3CYqqu60TwQVpCMLAnC4kgQ0J-b/view"
+L["guide"] = {
+    "Title": """<h4>Lesson in one sentence</h4><p>To compare two numbers, compare the tens first; if the tens are the same, compare the ones. Say it, then write it: “65 is greater than 25.” 65 &gt; 25.</p>
+<div class="dnm"><b>Do not miss:</b> the open side of &lt; and &gt; faces the greater number. Read every symbol aloud as words.</div>
+<h4>Key model</h4><p>A short number line (further right is greater) and Tens | Ones tables side by side.</p>
+<h4>Avoid</h4><p>Comparing the ones first. Calling the symbols “the alligator” without the words.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: shape, add, estimate, money.</p>""",
+    "Check": """<h4>Prerequisite check</h4><ul><li>45 is 4 tens and 5 ones.</li><li>Read a 30 to 40 line in 1s: 33.</li><li>14 &lt; 20 with base 10.</li></ul>
+<div class="dnm"><b>Gate:</b> if students cannot split a number into tens and ones, build it with rods and cubes before comparing.</div>""",
+    "Learn": """<h4>Teach 3 words only</h4><ul><li><b>compare</b> = look at which is more</li><li><b>greater than (&gt;)</b> = more</li><li><b>less than (&lt;)</b> = fewer</li></ul>
+<h4>Teacher words</h4><ul><li>“Which number has more tens?”</li><li>“The tens are the same. What do we look at now?”</li><li>“Read it aloud: 65 is greater than 25.”</li></ul>
+<h4>Routine</h4><p>Tens first, then ones. Say the sentence, then write the symbol. Choral, partner, on your own.</p>""",
+    "I Do": """<h4>Teaching route</h4><ol><li>Recap on a line: further right is greater.</li><li>65 and 25: the tens decide.</li><li>Tiny compares the ones: why it is wrong.</li></ol>
+<h4>Watch for</h4><ul><li><b>Compares the ones first:</b> “Tens first. Cover the ones.”</li><li><b>Reverses the symbol:</b> “The open side faces the greater number.”</li></ul>""",
+    "We Do": """<h4>Partner talk</h4><p>Partner A says the sentence, partner B writes the symbol. Swap each time.</p>
+<h4>Watch for</h4><ul><li><b>Same tens, then stops:</b> “The tens are the same. Now look at the ones.”</li><li><b>Compares 60 + 7 with 87 as 60 and 87 only:</b> “Work out 60 + 7 first.”</li></ul>
+<h4>If stuck</h4><p>Write both numbers in a Tens | Ones table.</p>""",
+    "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep a 0 to 100 line and a Tens | Ones table on the tables.</p>
+<h4>Skip if overloaded</h4><p>Protect: tens first, then ones, say the words, write the symbol. Leave the sums and the tens and ones words (★★) and the reasoning (★★★) until symbols are secure.</p>""",
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>93 &gt; 39 and 62 &lt; 69. Shows: tens first, then ones when tens are the same.</li><li>9 tens is greater. Shows: compares tens and ones words.</li></ul>
+<h4>Show call</h4><p>Show 74 and 77. “Which is less? How do you know?” (74, because the tens are the same and 4 ones is less than 7 ones.)</p>""",
+    "Sheet": """<h4>Student sheet</h4><p>Page 1: the 4 warm-up boxes and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
+<h4>Sentence stem</h4><p>“___ is greater than ___.” “___ is less than ___.” “___ is equal to ___.”</p><h4>Support</h4><p>A Tens | Ones table, a 0 to 100 line and rods and cubes on the tables.</p>""",
+}
+L["warm_guide"] = _gd(intro="In this warm-up we practice 4 skills from before.",
+    steps=["Read each box aloud.", "Students do box 1 and box 2.", "Then box 3 and box 4.", "Check the answers together."],
+    point="Warm-up is review, not new learning. Boxes 1 and 2 are easier. Boxes 3 and 4 are harder.",
+    tier2="Read every box aloud. Allow cubes, coins and a number line.")
+L["learn_guide"] = _gd(intro="In this part we learn 3 words: compare, greater than, less than.", point="Compare the tens first. If the tens are the same, compare the ones.",
+                       ell="Pre-teach 3 words only: compare, greater than, less than. Point to each symbol as you say the words.",
+                       student="“63 is greater than 36.” Rehearse: choral, partner, on your own.",
+                       tier2="Cover the ones column with a card first.")
+for p, g in zip(L["prereq"], [
+    _gd(intro="In this problem we split 45 into tens and ones.", point="Split a number into tens and ones.", say="“The first digit tells the tens.”", ell="Frame: “45 is ___ tens and ___ ones.”",
+        tier2="Build 45 with rods and cubes.", watch="Writing 5 tens 4 ones. Response: “Which digit is the tens?”",
+        stuck="Gate: if students cannot split a number, build it with rods and cubes first."),
+    _gd(intro="In this problem we read the number at the arrow.", point="Read a short number line in 1s.", say="“Count on from 30.”", ell="Choral count: 31, 32, 33.",
+        tier2="Touch each mark as you count.", watch="Writing 3. Response: “The line starts at 30.”"),
+    _gd(intro="In this problem we compare 14 and 20 with base 10.", point="Compare with base 10: 2 tens is more than 1 ten.", say="“Who has more tens?”", ell="Frame: “20 is greater than 14.”",
+        tier2="Count the rods.", watch="Circling 14 because it has more pieces. Response: “Count the tens.”"),
+]): p["guide"] = g
+for p, g in zip(L["ido"], [
+    _gd(intro="In this problem we compare 65 and 25. We look at the tens first.", point="The tens decide.", say="“6 tens is more than 2 tens.”", student="“65 is greater than 25.”",
+        ell="Frame: “___ is greater than ___.”", tier2="Cover the ones column.",
+        watch="Saying equal because both end in 5. Response: “Look at the tens.”"),
+    _gd(intro="In this problem we check Tiny. Tiny compares 18 and 81.", point="Spot the error: comparing the ones first.", say="“What did Tiny compare? What should we compare?”", student="“False. 81 is greater than 18.”",
+        ell="Teach “true” (thumbs up) and “false” (thumbs down).", tier2="Build 18 and 81 with rods.",
+        watch="Agreeing with Tiny. Response: “How many tens in 81?”"),
+]): p["guide"] = g
+for p, g in zip(L["wedo"], [
+    _gd(intro="In this problem we compare 41 and 38 on a number line.", point="Compare across a ten on a line.", say="“Which is further along?”", student="“41 is greater than 38.”",
+        ell="Frame: “___ is greater than ___.”", tier2="Point to each dot.",
+        watch="Choosing 38 because 8 &gt; 1. Response: “Which is further along?”"),
+    _gd(intro="In this problem we compare 47 with 3 numbers.", point="Compare one number with three others.", say="“Tens first. Same tens? Then the ones.”", student="“47 is less than 91.”",
+        ell="Say each sentence aloud before writing.", tier2="Do one row at a time.",
+        watch="Writing &lt; for 47 and 45. Response: “Same tens. Compare 7 and 5.”"),
+    _gd(intro="In this problem we compare 54 and 52. The tens are the same.", point="Same tens: compare the ones.", say="“The tens are the same. Look at the ones.”", student="“54 is greater than 52.”",
+        ell="Point to the ones column.", tier2="Cover the tens column.",
+        watch="Writing =. Response: “Are the ones the same?”"),
+    _gd(intro="In this problem we work out each number. Then we compare.", point="Work out the number, then compare.", say="“60 + 7 is? 5 tens 1 one is?”", student="“67 is less than 87.”",
+        ell="Read each part aloud with a partner.", tier2="Write the number above each part.",
+        watch="Writing 2 tens 8 ones as greater because 8 &gt; 1. Response: “Tens first.”"),
+]): p["guide"] = g
+for p, g in zip(L["youdo"], [
+    _gd(intro="In this problem we compare 27 and 23 on a number line.", point="Compare on a number line.", steps="1. Find 27. 2. Find 23. 3. 27 is further right. 4. Circle greater than.",
+        tell="“Further right is greater.”", ell="Frame: “27 is greater than 23.”", tier2="Point to each dot.",
+        watch="Circling less than. Response: “Which is further along?”"),
+    _gd(intro="In this problem we say each comparison in words.", point="Say the comparison in words.", steps="1. Read both numbers. 2. Compare the tens. 3. Same tens? Compare the ones. 4. Circle the words.",
+        tell="“16 has 1 ten. 6 has no tens.”", ell="Read each sentence aloud.", tier2="Write each in a Tens | Ones table.",
+        watch="Saying 70 is less than 17 because 0 &lt; 7. Response: “Tens first.”"),
+    _gd(intro="In this problem we write &lt;, &gt; or = for 3 pairs.", point="Write the symbol.", steps="1. Compare the tens. 2. Same tens? Compare the ones. 3. Say the sentence. 4. Write &lt;, &gt; or =.",
+        tell="“The open side faces the greater number.”", ell="Frame: “___ is less than ___.”", tier2="Draw an open mouth to help.",
+        watch="Writing &gt; for 56 and 65. Response: “Which has more tens?”"),
+    _gd(intro="In this problem we compare numbers and tens and ones.", point="★★ Compare numbers and tens and ones words.", steps="1. 19 and 90: tens first. 2. 8 tens is 80, 9 ones is 9. 3. 30 ones is 3 tens. 4. Write the symbols.",
+        tell="“Write the number first.”", ell="Read each part aloud.", tier2="Build with rods and cubes.",
+        watch="Writing &lt; for 8 tens and 9 ones. Response: “How many is 8 tens?”"),
+    _gd(intro="In this problem we write a number to make each one true.", point="★★ Write a number to make it true.", steps="1. Write 48 for forty-eight. 2. Pick a number less than 48. 3. Pick a number less than 15. 4. 6 tens is 60.",
+        tell="“Many answers can be correct.”", ell="Frame: “48 is greater than ___.”", tier2="Use the number line.",
+        watch="Writing a number greater than 48. Response: “Read it: 48 is greater than ___.”"),
+    _gd(intro="In this problem we work out each side. Then we compare.", point="★★ Work out each side, then compare.", steps="1. 50 + 7 is 57. 2. 40 + 5 is 45. 3. 10 + 20 is 30; 10 + 16 is 26. 4. Write the symbols.",
+        tell="“Work out each side first.”", ell="Say each sum aloud.", tier2="Use rods and cubes for each side.",
+        watch="Writing &gt; for 50 and 50 + 7. Response: “What is 50 + 7?”"),
+    _gd(intro="In this problem we find a number between 32 and 35.", point="★★★ Find numbers between two numbers.", steps="1. Find 32 on the line. 2. Find 35. 3. The numbers between are 33 and 34. 4. Write them.",
+        tell="“Greater than 32 means after 32.”", ell="Frame: “I could be ___.”", tier2="Point to each mark.",
+        watch="Writing 32 or 35. Response: “Is 35 less than 35?”", reveals="Uses both conditions. Skip if overloaded."),
+    _gd(intro="In this problem we check Tiny. Tiny talks about 2 tens and 13 ones.", point="★★★ Reason with extra ones.", steps="1. 13 ones is 1 ten and 3 ones. 2. 2 tens and 1 ten is 3 tens. 3. So it is 33. 4. 33 is greater than 30: false.",
+        tell="“10 ones make a ten.”", ell="Frame: “False, because it is ___.”", tier2="Build with rods and cubes; swap 10 cubes for a rod.",
+        watch="Saying true because 2 tens &lt; 3 tens. Response: “Make a ten from the 13 ones.”", reveals="Regroups ones into a ten. Skip if overloaded."),
+]): p["guide"] = g
+for p, g in zip(L["exit"], [
+    _gd(intro="In this problem we compare 93 and 39. Then 62 and 69.", point="Compare: tens first, then ones.", reveals="93 &gt; 39 · 62 &lt; 69.", ell="Read the task aloud once.",
+        tier2="No prompting.", watch="Writing &lt; for 93 and 39. Note it; do not correct during the exit ticket."),
+    _gd(intro="In this problem we compare 9 tens and 9 ones.", point="Compare tens and ones words.", reveals="9 tens: 90 &gt; 9.", ell="Read the task aloud once.",
+        tier2="No prompting.", watch="Choosing 9 ones. Note it for the warm-up tomorrow."),
+]): p["guide"] = g
+
+
+# ---------- Spaced warm-up: 4 large boxes in a 2x2 grid, boxes 1-2 easier, 3-4 harder (Tim, 24 Nov, Q1, Q2, Q11).
+# when: last week / last month / last term (or an earlier grade) / fluency. calc=True: a bare calculation, written on grid paper.
+L["warm4"] = [
+    dict(q=f'Circle the shape with 4 sides.<div class="vis">{shape_row(["triangle", "circle", "square"], s=70)}</div>', a="the square (on the right)",
+         slide="Circle the shape with 4 sides.", strand="Shape", when="last term", calc=False),
+    dict(q='<p class="big">9 + 4 =</p>', a="13", slide="9 + 4 = ___", strand="Add", when="fluency", calc=True),
+    dict(q=f'Is 38 closer to 30 or 40?<div class="vis">{nl(30, 40, 10, labels=[30, 35, 38, 40], W=420, fs=20)}</div>{choices([30, 40])}', a="40",
+         slide="Is 38 closer to 30 or 40?", strand="Number line", when="last week", calc=False),
+    dict(q=f'How much money?{coins_svg([10, 10, 5], grade="Grade 1")}<p class="frame">{BOX} dh</p>', a="25 dh", slide="How much money? 10 dh, 10 dh, 5 dh.",
+         strand="Money", when="last month", calc=False),
+]
+L["student_intro"] = "In this lesson we will compare 2 numbers. We will use &lt;, &gt; and =."

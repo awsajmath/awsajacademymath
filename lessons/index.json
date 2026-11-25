@@ -1830,7 +1830,8 @@
    "title": "Count in 10s",
    "path": "lessons/k-count-in-10s/",
    "sheet": "lessons/k-count-in-10s/sheet.pdf",
-   "slides": 17,
+   "extra": "lessons/k-count-in-10s/extra.pdf",
+   "slides": 20,
    "wrm": "WRM Year 1 · Summer Block 1 · Step 2",
    "ccss": "K.CC.A.1, 2.NBT.A.2"
   },
@@ -2962,8 +2963,8 @@
    "title": "Find a balance",
    "path": "lessons/pk-find-a-balance/",
    "sheet": "lessons/pk-find-a-balance/sheet.pdf",
-   "extra": "lessons/pk-find-a-balance/extra.pdf",
-   "slides": 16,
+   "extra": null,
+   "slides": 14,
    "wrm": "WRM Reception · Spring Block 2 · Step 2",
    "ccss": "K.MD.A.2"
   },
@@ -2985,7 +2986,7 @@
    "path": "lessons/pk-grouping/",
    "sheet": "lessons/pk-grouping/sheet.pdf",
    "extra": "lessons/pk-grouping/extra.pdf",
-   "slides": 17,
+   "slides": 16,
    "wrm": "WRM Reception · Summer Block 4 · Step 4",
    "ccss": "K.OA.A.1"
   },
@@ -3193,8 +3194,8 @@
    "title": "Recognize and name 3-D shapes",
    "path": "lessons/pk-recognise-and-name-3-d-shapes/",
    "sheet": "lessons/pk-recognise-and-name-3-d-shapes/sheet.pdf",
-   "extra": "lessons/pk-recognise-and-name-3-d-shapes/extra.pdf",
-   "slides": 16,
+   "extra": null,
+   "slides": 15,
    "wrm": "WRM Reception · Spring Block 6 · Step 1",
    "ccss": "K.G.A.2, K.G.A.3"
   },
