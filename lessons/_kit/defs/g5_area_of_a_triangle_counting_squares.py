@@ -1,0 +1,192 @@
+"""Grade 5 · Area of a triangle (counting squares).
+Sources: WRM Y6 Spring Block 5 (Area, perimeter and volume) Step 3 teaching slides, worksheet, TA pre-teach and its
+Guide D teaching guide (Curriculum Hub). Count the full squares, then pair the half squares (2 halves make 1 square);
+when a side cuts squares unevenly, estimate: count squares more than half as 1, leave squares less than half.
+A right triangle is half of a rectangle. Most triangles here have sides that cut squares exactly in half, so counts
+are exact for SPED / ELL students; one estimate item shows why answers can be estimates. CCSS 3.MD.C.6. Test formats:
+"circle all", "Explain". Pictures are our own: triangles on 1 cm squared paper. Year build yb51 (24 Nov)."""
+from defs._yb51 import (N, attach, finish_warm, guide, gd, vis, big, fr, frs, choices, wq, Wm, calc, mc, tf_rows,
+                        lines, yes_no, finish, grid_shape, rect, row_of, labeled)
+
+GR = lambda c=8, r=6: {"k": "grid", "cols": c, "rows": r}
+SQ = fr("Area = {B} square&nbsp;cm")
+FH = frs("{B} full squares", "{B} half squares") + SQ
+
+
+def rt(x, y, k, corner="bl"):
+    """an isosceles right triangle with legs k, its right angle at the corner (bl, br, tl, tr) of the k by k square at (x, y)."""
+    P = {"bl": [(x, y + k), (x + k, y + k), (x, y)], "br": [(x, y + k), (x + k, y + k), (x + k, y)],
+         "tl": [(x, y), (x + k, y), (x, y + k)], "tr": [(x, y), (x + k, y), (x + k, y + k)]}
+    return P[corner]
+
+
+def peak(x, y, h):
+    """a triangle with a base of 2h and its top in the middle, height h (both sides cut squares in half)."""
+    return [(x, y + h), (x + 2 * h, y + h), (x + h, y)]
+
+
+G = lambda cols, rows, pts, fill="o", **k: grid_shape(cols, rows, [(pts, fill)], cell=36, **k)
+
+WARM4 = [
+    calc("9 × 8 =", "72", "Multiplication", "fluency"),
+    Wm(wq("Find the area.", rect(6, 3, "6 cm", "3 cm", unit=30), "{B} square&nbsp;cm"), "18", "Area of a 6 cm by 3 cm rectangle", "Area", "last week"),
+    Wm(big("0.3 + 0.45 = {B}"), "0.75", "0.3 + 0.45 = ___", "Decimals", "last month"),
+    calc("1,248 ÷ 4 =", "312", "Division", "last term"),
+]
+
+L = dict(
+    id="G5_Area_of_a_triangle_counting_squares", warm_h=30, check_h=46,
+    tools=["grid", "shapes2d", "fractionbar"],
+    grade="Grade 5",
+    title="Area of a triangle (counting squares)",
+    ican="I can find the area of a triangle by counting full and half squares.",
+    ccss="3.MD.C.6",
+    wrm="WRM Year 6 · Spring Block 5 · Step 3",
+    prereq=[
+        dict(q=wq("Count the squares.", G(5, 4, [(0, 0), (4, 0), (4, 3), (0, 3)], "b", key=False), "{B} squares"), a="12", slide="How many squares are inside the rectangle?"),
+        dict(q=big("2 half squares = {B} square"), a="1", slide="2 half squares make ___ whole square."),
+        dict(q=big("Half of 16 = {B}"), a="8", slide="Half of 16 is ___"),
+    ],
+    intro=dict(
+        vocab=[("triangle", "a shape with 3 straight sides"), ("full square", "a whole square inside the shape"), ("half square", "a square cut in half by a side")],
+        svg=G(6, 5, rt(1, 0, 4)),
+        rule="Count the full squares. Count the half squares. 2 half squares make 1 full square. Add.",
+        stem="There are ___ full squares and ___ half squares. The area is ___ square cm.",
+    ),
+    ido=[
+        dict(prompt="Count the squares. Find the area.", svg=G(6, 5, rt(1, 0, 4)), work=FH, a="6 full and 4 half squares. 6 + 2 = 8 square cm.",
+             notes="Mark each full square with a dot: 6. Mark each half square with a line: 4. 4 halves make 2 full. 6 + 2 = 8."),
+        dict(prompt="Count the squares. Find the area.", svg=G(8, 4, peak(1, 0, 3), "g"), work=FH, a="6 full and 6 half squares. 6 + 3 = 9 square cm.",
+             notes="Both sloping sides cut squares exactly in half. 6 full; 6 halves make 3 full. 9 square cm."),
+        dict(wide=True, prompt="The triangle is half of the square. Find the area of the square. Then find the area of the triangle.",
+             svg=grid_shape(6, 5, [([(1, 0), (5, 0), (5, 4), (1, 4)], "#ffffff"), (rt(1, 0, 4), "o")], cell=36),
+             work=fr("Square:") + big("4 × 4 = {B}") + fr("Triangle:") + big("16 ÷ 2 = {B}"), a="16 square cm. 8 square cm.",
+             notes="The diagonal cuts the square into 2 equal triangles, so the triangle is half: 16 ÷ 2 = 8. Same answer as counting."),
+    ],
+    wedo=[
+        dict(prompt="Count the squares. Find the area.", svg=G(8, 7, rt(1, 0, 6, "br"), "p"), work=FH, a="15 full and 6 half squares. 15 + 3 = 18 square cm.",
+             notes="Count full squares row by row: 0, 1, 2, 3, 4, 5. That is 15. 6 halves make 3. 18. Check: half of 6 × 6 = 18."),
+        dict(prompt="Count the squares. Find the area.", svg=G(6, 4, rt(2, 1, 2, "tl"), "y"), work=FH, a="1 full and 2 half squares. 1 + 1 = 2 square cm.",
+             notes="1 full, 2 halves make 1. 2 square cm. Half of the 2 by 2 square (4)."),
+        dict(wide=True, prompt="The sides cut some squares unevenly. Estimate the area. Count a square if more than half is inside.",
+             svg=G(7, 5, [(0, 4), (5, 4), (2, 0)], "v"), work=fr("The area is about {B} square&nbsp;cm"), a="about 10 square cm (9 to 11)",
+             notes="Count full squares. Then count parts more than half as 1. Leave parts less than half. We get about 10: an estimate."),
+        dict(wide=True, prompt="Eva says: “The area is about 15 square cm.” Is Eva right? Explain.", svg=G(8, 6, [(1, 5), (7, 5), (4, 0)], "b"),
+             work=yes_no() + fr("I know because ___.") + lines(1), a="Yes. The triangle is half of a 6 by 5 rectangle (30): about 15 square cm.",
+             notes="Draw the rectangle around it: 6 by 5 = 30. The triangle is half of it: 15. Eva is right."),
+    ],
+    youdo=[
+        dict(stars=1, prompt="Count the squares. Find the area.", svg=G(6, 5, rt(1, 0, 4, "tr"), "g"), work=FH, a="6 full and 4 half squares. 8 square cm."),
+        dict(stars=1, prompt="Count the squares. Find the area.", svg=G(6, 3, peak(1, 0, 2), "y"), work=FH, a="2 full and 4 half squares. 4 square cm."),
+        dict(stars=1, prompt="Complete.", work=fr("3 full squares and 4 half squares.") + SQ, a="3 + 2 = 5 square cm"),
+        dict(stars=2, prompt="Count the squares. Find the area.", svg=G(8, 7, rt(1, 0, 6, "tl"), "o"), work=FH, a="15 full and 6 half squares. 18 square cm."),
+        dict(stars=2, wide=True, prompt="Count the squares. Find the area.", svg=G(10, 5, peak(1, 0, 4), "p"), work=FH, a="12 full and 8 half squares. 16 square cm."),
+        dict(stars=2, wide=True, prompt="Circle all the triangles with an area of 8 square cm.",
+             svg=labeled([G(5, 5, rt(0, 0, 4), "o", key=False), G(9, 5, peak(0, 0, 4), "g", key=False), G(5, 5, rt(0, 0, 4, "tr"), "b", key=False)], gap=40),
+             a="A and C (B is 16 square cm)"),
+        dict(stars=3, wide=True, prompt="Draw a triangle with an area of 8 square cm.", svg=grid_shape(12, 6, [], cell=36, write=True),
+             a="e.g. a right triangle with 2 sides of 4 cm, or a base of 8 cm and a height of 2 cm"),
+        dict(stars=3, wide=True, prompt="1. Estimate the area. 2. Explain why it is an estimate.", svg=G(8, 6, [(0, 5), (6, 5), (4, 0)], "v"),
+             work=fr("The area is about {B} square&nbsp;cm") + fr("It is an estimate because ___.") + lines(1),
+             a="About 15 square cm. Some squares are cut into parts that are not halves."),
+    ],
+    exit=[
+        dict(wide=True, prompt="Count the squares. Find the area.", svg=G(6, 5, rt(1, 0, 4, "br"), "y"), work=FH, a="6 full and 4 half squares. 8 square cm."),
+        dict(wide=True, prompt="Count the squares. Find the area.", svg=G(8, 4, peak(1, 0, 3), "o"), work=FH, a="6 full and 6 half squares. 9 square cm."),
+    ],
+)
+L["student_intro"] = "In this lesson we will find the area of triangles. We count full squares and half squares."
+finish_warm(L, WARM4, "Multiplication chart for box 1; squared paper for box 2; a hundredths grid for box 3; place value counters for box 4.")
+
+L["guide_src"] = "Guide D · WRM Y6 · Spring · Block 5 · Step 3 · Area of a triangle – counting squares"
+L["guide_url"] = "https://drive.google.com/file/d/1Q4Gcw_-37vFAH4A9RISe-SedmJzyByhW/view"
+L["guide"] = guide(
+    one="The area of a triangle on squared paper is found by counting full squares and pairing half squares: “There are 6 full squares and 4 half squares. The area is 8 square cm.”",
+    dnm="mark each square as you count it (dot for full, line for half). 2 halves make 1. When parts are not halves, the answer is an estimate.",
+    model="A triangle on 1 cm squared paper with full squares dotted and half squares marked.",
+    avoid="The formula (next steps). Counting parts of squares as whole squares.",
+    strands=["multiplication (fluency)", "area (last week)", "decimals (last month)", "division (last term)"],
+    checks=["Counts 12 squares in a rectangle.", "2 halves make 1.", "Half of 16 is 8."],
+    gate="if 2 halves make 1 is not secure, stop: cut paper squares in half and join them.",
+    vocab=[("triangle", "a shape with 3 straight sides"), ("full square", "a whole square inside the shape"), ("half square", "a square cut in half by a side")],
+    words=["“Dot the full squares. Line the half squares.”", "“How many halves make 1 square?”", "“Is this part more or less than half?”",
+           "“The triangle is half of the rectangle.”"],
+    routine="Dot full squares → count → mark half squares → count → halve that number → add → write square cm.",
+    route=["Right triangle: 6 full, 4 half: 8.", "Peak triangle: 6 full, 6 half: 9.", "The triangle is half of the square: 16 ÷ 2 = 8.",
+           "Uneven parts: estimate (more than half counts as 1).", "Check an estimate with half of the rectangle."],
+    ido_watch=["<b>Counts half squares as full:</b> “Is it a whole square? Pair the halves.”", "<b>Counts a square twice:</b> “Dot each square as you count.”"],
+    talk="Partner A dots full squares; partner B marks half squares. Together: add.",
+    wedo_watch=["<b>Wants an exact answer for uneven parts:</b> “Some parts are not halves. We estimate.”", "<b>Misses squares on the edge:</b> “Go row by row.”"],
+    stuck="Give a copy with the full squares already shaded; count the halves only.",
+    indep="Check every student's first ★ problem within 2 minutes. Colored pencils to mark squares.",
+    skip="Protect: count full and half squares. Leave drawing and estimating (★★★) until counting is secure.",
+    exits=["Right triangle: 8 square cm.", "Peak triangle: 9 square cm: pairs half squares."],
+    show="Show a student who wrote 10 for the first triangle (counted halves as full). “What happened?”",
+    stems="“There are ___ full squares and ___ half squares.” “2 half squares make 1 square.” “The area is ___ square cm.”",
+    support="1 cm squared paper, colored pencils, paper squares to cut, geoboard.",
+)
+L["learn_guide"] = gd(intro="In this part we learn 3 words: triangle, full square, half square.",
+                      point="A sloping side cuts squares in half; 2 halves cover the same space as 1 full square, so we pair them before adding.",
+                      ell="Point and say: “full square”, “half square”. Students point and echo. Frame: “2 halves make 1.”",
+                      student="“There are 6 full squares and 4 half squares. The area is 8 square cm.” Choral, partner, alone.",
+                      tier2="Cut a paper square on the diagonal; join 2 halves into 1 square.",
+                      watch="Students who count every touched square as 1. Response: “Is it full or half?”")
+
+attach(L, {
+    "prereq": [
+        N("In this problem we count squares.", "3 rows of 4 = 12.", ["Count 1 row: 4.", "3 rows: 12."], "Frame: “There are 12 squares.”", "Dot each square.",
+          "Counting lines. Response: “Count squares inside.”", tools=[GR(5, 4)]),
+        N("In this problem we join halves.", "2 halves make 1 whole square.", ["Join 2 halves.", "1 square."], "Frame: “2 halves make 1.”", "Cut a paper square.",
+          "Writing 2. Response: “Put the 2 halves together.”", tools=[{"k": "fractionbar", "den": 2, "shaded": 2}]),
+        N("In this problem we halve.", "Half of 16 is 8 because 8 + 8 = 16.", ["8 + 8 = 16.", "8."], "Frame: “Half of 16 is 8.”", "16 cubes in 2 groups.",
+          "Writing 32. Response: “Half means share into 2.”", stuck="Gate: if halves are not secure, cut and join paper squares first.", tools=[{"k": "barmodel", "mode": "equal", "groups": 2, "total": 16}]),
+    ],
+    "ido": [
+        N("In this problem we count full and half squares.", "The sloping side cuts squares exactly in half; 2 halves cover 1 square, so 6 + 2 = 8.",
+          ["Dot full squares: 6.", "Mark half squares: 4.", "4 halves = 2 squares.", "6 + 2 = 8."], "Point: “full”, “half”. Echo.", "Paper halves to join.",
+          "Writing 10. Response: “Are the half squares full?”", say="“Dot the full squares. Line the half squares.”", student="“6 full and 4 half squares.”", tools=[GR(6, 5)]),
+        N("In this problem both sides slope.", "Each sloping side cuts squares in half: 6 full, 6 halves = 3 full, area 9.",
+          ["Full: 6.", "Half: 6.", "6 halves = 3.", "9."], "Frame: “6 halves make 3 squares.”", "Mark halves in a color.",
+          "Writing 12. Response: “Pair the halves.”", tools=[GR(8, 4)]),
+        N("In this problem we use half a square.", "A diagonal cuts the square into 2 equal triangles, so the triangle is half: 8.",
+          ["Square: 4 × 4 = 16.", "Half: 8.", "Same as counting."], "Frame: “The triangle is half of the square.”", "Fold a paper square on the diagonal.",
+          "Writing 16. Response: “How many triangles fit in the square?”", reveals="Links counting to half of a rectangle.", tools=[GR(6, 5)]),
+    ],
+    "wedo": [
+        N("In this problem we count a bigger triangle.", "15 full, 6 halves = 3: 18 square cm. Half of 6 × 6.", ["Rows: 0, 1, 2, 3, 4, 5 = 15.", "6 halves = 3.", "18."],
+          "Partner A dots; B marks halves.", "Count row by row.", "Missing a row. Response: “Go row by row.”", tools=[GR(8, 7)]),
+        N("In this problem we count a small triangle.", "1 full, 2 halves: 2 square cm.", ["Full: 1.", "Halves: 2 = 1.", "2."], "Frame: “1 full and 2 half squares.”",
+          "Paper halves.", "Writing 3. Response: “Pair the halves.”", tools=[GR(6, 4)]),
+        N("In this problem we estimate.", "Parts are not halves, so we count parts more than half as 1 and leave the small ones: about 10.",
+          ["Count full squares.", "More than half: count 1.", "Less than half: leave.", "About 10."], "Frame: “The area is about ___.”", "Shade the counted parts.",
+          "Trying to add every small part. Response: “Estimate: more than half counts.”", tools=[GR(7, 5)]),
+        N("In this problem we check Eva.", "A rectangle around the triangle is 6 by 5 = 30; the triangle is half: about 15. Eva is right.",
+          ["Draw the rectangle: 6 by 5.", "30.", "Half: 15.", "Yes."], "Frame: “Yes, because ___.”", "Draw the rectangle in color.",
+          "Saying no (cannot count exactly). Response: “Estimate with half the rectangle.”", reveals="Checks an estimate.", tools=[GR(8, 6)]),
+    ],
+    "youdo": [
+        N("In this problem we count full and half squares.", "6 full, 4 halves: 8 square cm.", ["Dot full: 6.", "Halves: 4 = 2.", "8."], "Frame: “6 full and 4 half squares.”",
+          "Mark in 2 colors.", "Writing 10. Response: “Pair the halves.”", tell="“Dot full squares first.”", tools=[GR(6, 5)]),
+        N("In this problem both sides slope.", "2 full, 4 halves: 4 square cm.", ["Full: 2.", "Halves: 4 = 2.", "4."], "Frame: “4 halves make 2.”",
+          "Mark in 2 colors.", "Writing 6. Response: “Pair the halves.”", tell="“2 halves make 1.”", tools=[GR(6, 3)]),
+        N("In this problem there is no picture.", "4 halves make 2: 3 + 2 = 5.", ["4 halves = 2.", "3 + 2 = 5."], "Frame: “4 halves make 2 squares.”",
+          "Draw 4 half squares.", "Writing 7. Response: “Is a half a full square?”", tell="“Halve the number of halves.”", tools=[GR(4, 4)]),
+        N("In this problem we count a big triangle.", "15 full, 6 halves: 18.", ["Row by row: 15.", "6 halves = 3.", "18."], "Frame: “The area is 18 square cm.”",
+          "Count row by row.", "Getting 21. Response: “Pair the halves.”", tell="“Go row by row.”", tools=[GR(8, 7)]),
+        N("In this problem we count a wide triangle.", "12 full, 8 halves = 4: 16.", ["Full: 2 + 4 + 6 = 12.", "Halves: 8 = 4.", "16."], "Frame: “12 full and 8 half squares.”",
+          "Mark each row.", "Missing the bottom row. Response: “Check every row.”", tell="“Count each row.”", tools=[GR(10, 5)]),
+        N("In this problem we circle all that fit.", "A 8, B 16, C 8: circle A and C.", ["Count A.", "Count B.", "Count C.", "Circle every 8."], "Read: “circle ALL”.",
+          "Mark in 2 colors.", "Circling only A. Response: “Check every triangle.”", tell="“There can be more than 1 answer.”", tools=[GR(9, 5)]),
+        N("In this problem we draw a triangle.", "Half of a 4 by 4 square is 8, so draw its diagonal.", ["Draw a 4 by 4 square lightly.", "Draw a diagonal.", "Count: 8."],
+          "Frame: “My triangle is half of a ___ square.”", "Start from a rectangle of 16.", "Drawing a 4 by 4 square (16). Response: “Half of it.”",
+          tell="“Think: half of what is 8?”", reveals="Reverses the idea. Skip if overloaded.", tools=[GR(12, 6)]),
+        N("In this problem we estimate and explain.", "Parts are not all halves, so we estimate: about 15 (half of 6 × 5).", ["Count full squares.", "Add parts more than half.", "About 15.", "Explain."],
+          "Frame: “It is an estimate because ___.”", "Draw the rectangle around it.", "Saying it is exact. Response: “Are all the parts halves?”",
+          tell="“Check with half of a rectangle.”", reveals="Knows why it is an estimate. Skip if overloaded.", tools=[GR(8, 6)]),
+    ],
+    "exit": [
+        N("In this problem we count alone.", "8 square cm.", ["6 full, 4 halves."], "Read aloud.", "Read aloud; no prompting.", "Writing 10. Note it.", reveals="Pairs half squares."),
+        N("In this problem we count a peak triangle.", "9 square cm.", ["6 full, 6 halves."], "Read aloud.", "Read aloud.", "Writing 12. Note it for tomorrow.", reveals="Pairs half squares on 2 sides."),
+    ],
+})
+finish(L)
