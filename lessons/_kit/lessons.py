@@ -364,7 +364,9 @@ G4["guide"] = {
 def _gd(**k):
     """One problem's teacher note. intro: one sentence that introduces the problem. steps: a list of short steps (or one
     string). tools: the digital tools for this problem, each a dict {"k": tool key, ...its setup}, so the tool opens already
-    loaded with this problem's numbers (lessons/README.md "Teacher notes and tools")."""
+    loaded with this problem's numbers (lessons/README.md "Teacher notes and tools").
+    support: the "Visual / concrete support" card, opened only if needed: a dict with concrete (hands-on way), visual
+    (picture way), say (teacher words), ideas, tools (pre-loaded like tools). Each value a string or list of steps."""
     import json as _j, html as _h
     order = [('intro', 'Introduce'), ('point', 'Teaching point'), ('steps', 'How to do it'), ('say', 'Teacher words'), ('student', 'Students say'),
              ('tell', 'Tell students'), ('ell', 'ELL access'), ('tier2', 'Tier 2 access'), ('watch', 'Watch for'),
@@ -373,9 +375,21 @@ def _gd(**k):
         v = k[x]
         if isinstance(v, (list, tuple)): return '<ol>' + ''.join(f'<li>{i}</li>' for i in v) + '</ol>'
         return f'<p>{v}</p>'
+    def body2(v):
+        if isinstance(v, (list, tuple)): return '<ol>' + ''.join(f'<li>{i}</li>' for i in v) + '</ol>'
+        return f'<p>{v}</p>'
     tools = k.get('tools')
     top = f'<div class="gtools" data-tools="{_h.escape(_j.dumps(tools))}"></div>' if tools else ''
-    return top + ''.join(f'<h4>{t}</h4>{body(x)}' for x, t in order if k.get(x))
+    sup = k.get('support')                        # Visual / concrete support card (opened only if needed)
+    card = ''
+    if sup:
+        if not isinstance(sup, dict): sup = {'concrete': sup}
+        parts = [('concrete', 'Concrete (hands-on)'), ('visual', 'Visual'), ('say', 'Teacher words'), ('ideas', 'More ideas')]
+        stools = sup.get('tools')
+        st = f'<div class="gtools" data-tools="{_h.escape(_j.dumps(stools))}"></div>' if stools else ''
+        inner = ''.join(f'<h5>{t}</h5>{body2(sup[x])}' for x, t in parts if sup.get(x))
+        card = f'<details class="gsupport"><summary>Visual / concrete support</summary>{st}{inner}</details>'
+    return top + ''.join(f'<h4>{t}</h4>{body(x)}' for x, t in order if k.get(x)) + card
 
 G1["guide_url"] = "https://drive.google.com/file/d/1jux8bvrBt2vrl4-GgAJuokyju-T1PfZC/view"
 G1["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read each ★ question aloud for students who need it. Let them point to the answer before writing.")
