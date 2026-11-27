@@ -72,10 +72,10 @@ L = dict(
              work=fr("6 is half of {B}."), a="12. Double 6 is 12."),
     ],
     exit=[
-        dict(wide=True, prompt="Find half of 8 counters.", svg=rows_of(8, 4, "counter", s=34),
-             work=HALF(8), a="Half of 8 is 4."),
+        dict(wide=True, prompt="Find half of 20 counters.", svg=rows_of(20, 10, "counter", s=30),
+             work=HALF(20), a="Half of 20 is 10."),
         dict(wide=True, prompt="Find the missing number.", svg="",
-             work=fr("6 is half of {B}."), a="12"),
+             work=fr("4 is half of {B}."), a="8"),
     ],
 )
 
@@ -99,7 +99,7 @@ L["guide"] = guide(
     stuck="Share real counters onto 2 plates; then count 1 plate.",
     indep="Check every student's first ★ problem within 2 minutes. Counters and 2 plates on the tables. Read each problem aloud.",
     skip="Protect: share into 2 equal groups and count 1 group, to 10. Leave “___ is half of ___” and Tiny until this is secure.",
-    exits=["Half of 8 is 4. Shows: shares into 2 equal groups, counts 1 group.", "6 is half of 12. Shows: doubles the half to find the whole."],
+    exits=["Half of 20 is 10. Shows: sees 2 equal rows, counts 1 row.", "4 is half of 8. Shows: doubles the half to find the whole."],
     show="True or false: “7 is half of 14.” (True: double 7 is 14, so 14 shared into 2 equal groups is 7 and 7.)",
     stems="“Half of ___ is ___.” “___ is half of ___.” “The groups are equal: ___ and ___.”",
     support="Counters, 2 paper plates each, colored pencils, mini whiteboards.",
@@ -174,10 +174,98 @@ fin(L, {
           reveals="Doubles the half to find the whole. Skip if overloaded.", tools=[EQG(2, 6)]),
     ],
     "exit": [
-        N("In this problem we find half of 8.", "2 rows of 4: half of 8 is 4.", ["Share into 2 equal groups.", "Count 1 group."],
-          "Read the sentence aloud.", "Allow counters; no prompting.", "Writing 8. Note it for tomorrow.", reveals="4. Shares into 2 equal groups and counts 1."),
-        N("In this problem 6 is half of what?", "Double 6 is 12.", ["6 is 1 group.", "Double it: 12."],
-          "Read the sentence aloud.", "Allow counters; no prompting.", "Writing 3. Note it for tomorrow.", reveals="12. Doubles the half to find the whole."),
+        N("In this problem we find half of 20.", "2 equal rows of 10: 1 row is half, so half of 20 is 10.", ["Look at the 2 equal rows.", "Count 1 row: 10."],
+          "Read the sentence aloud.", "Allow counters; no prompting.", "Writing 20. Note it for tomorrow.", reveals="10. Sees 2 equal groups and counts 1."),
+        N("In this problem 4 is half of what?", "4 is 1 of 2 equal groups, so the whole is double 4: 8.", ["4 is 1 group.", "Double it: 8."],
+          "Read the sentence aloud.", "Allow counters; no prompting.", "Writing 2. Note it for tomorrow.", reveals="8. Doubles the half to find the whole."),
     ],
 })
 wide3(L)
+
+from lessons import _gd
+# ---------- 26 Nov (Tim 1, 2, 3, 9): Visual / concrete support card on every problem, warm-up guides, pre-loaded tools ----------
+def S(concrete, visual, say, tools, ideas=None, ptools=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    if ptools: d["_ptools"] = ptools
+    return d
+
+
+def add_support(L, cards):
+    """these notes are plain _gd strings: the card is appended; _ptools adds a Tools row first if the note has none."""
+    for sec, lst in cards.items():
+        assert len(lst) == len(L[sec]), (sec, len(lst), len(L[sec]))
+        for p, c in zip(L[sec], lst):
+            c = dict(c); g = p.get("guide", "")
+            pt = c.pop("_ptools", None)
+            if pt and not g.startswith('<div class="gtools"'):
+                g = _gd(tools=pt) + g
+            p["guide"] = g + _gd(support=c)
+
+
+def WG(intro, steps, point, ell, tier2, watch, tools, support):
+    return _gd(intro=intro, steps=steps, point=point, ell=ell, tier2=tier2, watch=watch, tools=tools, support=support)
+
+
+PL = lambda n: [f"Give 2 paper plates and {n} counters.", "Deal 1 counter to each plate, again and again, until none are left.",
+                f"Check the plates are equal. Count 1 plate: {n // 2}."]
+DR = lambda n: [f"Draw {n} dots.", "Draw 2 circles (plates).", "Draw a line from each dot to a plate, taking turns.", f"Count 1 plate: {n // 2}."]
+add_support(L, {
+    "prereq": [
+        S(["Put a counter on each star.", "Move each counter into a line as you count.", "Say the last number: 6."], ["Draw 6 stars.", "Write 1 to 6 under them."],
+          "“The last number tells how many.”", [CNT(6)]),
+        S(["Put 2 counters on each of 2 plates.", "Match them: 1 from each plate.", "None left over: equal."], ["Draw the 2 plates.", "Draw a line between each pair of counters."],
+          "“Equal groups have the same number.”", [EQG(2, 2)]),
+        S(["Make 3 with cubes. Make 3 again.", "Push them together and count: 6."], ["Draw 3 dots and 3 dots.", "Count all: 6."], "“Double 3 is 3 and 3 again.”",
+          [{"k": "fingers", "n": 6}, EQG(2, 3)]),
+    ],
+    "ido": [
+        S(PL(8), DR(8), "“2 equal groups of 4. 1 group is half: half of 8 is 4.”", [SHARE(8, 2, "sweets"), EQG(2, 4, "sweets")]),
+    ],
+    "wedo": [
+        S(PL(6), ["Draw a line down the middle of the 6 crayons.", "3 on each side: equal.", "Circle 1 side: 3."], "“Half of 6 is 3.”", [EQG(2, 3, "crayons"), CNT(6)]),
+        S(PL(4), ["Color 1, leave 1 white, color 1, leave 1 white.", "2 colored, 2 white: equal.", "Half of 4 is 2."], "“The colored part and the white part are equal.”",
+          [EQG(2, 2), CNT(4)]),
+        S(["Make 2 rows of 5 cubes.", "Lay a pencil between the rows.", "Count 1 row: 5."], ["Draw 2 rows of 5 dots.", "Circle 1 row: 5."], "“Each row is half of 10.”",
+          [EQG(2, 5), {"k": "tenframe", "count": 10, "frames": 1}]),
+        S(["Make 1 row of 7 cubes: that is half.", "Make another row of 7 the same.", "Count both rows: 14."], ["Draw 7 dots.", "Draw 7 more under them.", "Count all: 14."],
+          "“7 is 1 group. The whole is 2 groups of 7.”", [EQG(2, 7), {"k": "tenframe", "count": 10, "frames": 2, "count2": 4}]),
+    ],
+    "youdo": [
+        S(PL(4), DR(4), "“Half of 4 is 2.”", [SHARE(4, 2, "cookies"), EQG(2, 2, "cookies")]),
+        S(PL(6), ["Color 1, leave 1, again and again.", "3 colored, 3 white.", "Half of 6 is 3."], "“Colored and white must be equal.”", [EQG(2, 3), CNT(6)]),
+        S(PL(10), ["Draw 2 plates with 5 dots each.", "Circle 1 plate: 5."], "“1 plate is half: half of 10 is 5.”", [EQG(2, 5), SHARE(10, 2)]),
+        S(["Make 2 rows of 6 cubes.", "Cover 1 row with a card.", "Count the row you see: 6."], ["Draw 2 rows of 6 dots.", "Circle 1 row: 6."], "“2 is how many groups. 6 is in 1 group.”",
+          [EQG(2, 6), SHARE(12, 2)]),
+        S(["Make 2 rows of 8 cubes.", "Cover 1 row.", "Count the row you see: 8."], ["Draw 2 rows of 8 dots.", "Circle 1 row: 8."], "“Each row is half of 16.”", [EQG(2, 8), SHARE(16, 2)]),
+        S(["Make 1 row of 5 cubes.", "Make a second row of 5.", "Count both: 10."], ["Draw 5 dots, then 5 more under them.", "Count all: 10."], "“5 is half, so the whole is 5 and 5.”",
+          [EQG(2, 5), {"k": "fingers", "n": 10}]),
+        S(PL(8), ["Draw 8 dots in 2 rows of 4.", "Circle 1 row: 4, not 2."], "“Half means 2 equal groups. Half of 8 is 4, so Tiny is wrong.”", [SHARE(8, 2), EQG(2, 4)]),
+        S(["Make 1 row of 6 cubes: the half.", "Build the other half: 6 more.", "Count all: 12."], ["Draw the 6 stars again under the first 6.", "Count all: 12."],
+          "“Double the half to find the whole.”", [EQG(2, 6), {"k": "tenframe", "count": 10, "frames": 2, "count2": 2}]),
+    ],
+    "exit": [
+        S(["Make 2 rows of 10 cubes.", "Cover 1 row. Count the other: 10.", "(Reteach after the exit ticket.)"], ["Draw 2 rows of 10 dots.", "Circle 1 row: 10."],
+          "“Half of 20 is 10.”", [EQG(2, 10), SHARE(20, 2)], ptools=[EQG(2, 10)]),
+        S(["Make 1 row of 4 cubes, then 4 more.", "Count all: 8.", "(Reteach after the exit ticket.)"], ["Draw 4 dots and 4 more.", "Count all: 8."],
+          "“4 is half of 8 because 4 and 4 make 8.”", [EQG(2, 4), {"k": "fingers", "n": 8}], ptools=[EQG(2, 4)]),
+    ],
+})
+
+L["warm4_guides"] = [
+    WG("In this box we count cubes.", ["Touch each cube once.", "Say one number for each.", "Write 6."], "Each cube gets one number. The last number tells how many.",
+       "Frame: “There are ___ cubes.”", "Point to each cube with a pencil.", "Counting a cube twice. Response: “Touch each one once.”", [CNT(6, 6)],
+       S(["Make a train of 6 real cubes.", "Touch and count each one."], ["Draw 6 squares.", "Write 1 to 6 in them."], "“The last number tells how many.”", [CNT(6, 6)])),
+    WG("In this box we find the rectangle.", ["Look at the 3 shapes.", "Find 4 sides: 2 long and 2 short.", "Circle it."],
+       "A rectangle has 4 straight sides and 4 square corners; 2 sides are long and 2 are short.", "Frame: “It is a rectangle.”", "Trace each shape with a finger.",
+       "Circling the triangle. Response: “Count the sides: 4?”", [{"k": "shapes2d", "shapes": ["circle", "rectangle", "triangle"], "show": ["sides"]}],
+       S(["Hold a circle, a rectangle and a triangle tile.", "Count the sides of each.", "Hold up the one with 4 sides."], ["Draw the 3 shapes.", "Dot each corner: 4 dots is the rectangle."],
+         "“4 sides, 4 corners: a rectangle.”", [{"k": "shapes2d", "shapes": ["circle", "rectangle", "triangle"], "show": ["sides"]}])),
+    WG("In this box we find the smaller number.", ["Read 13 and 16.", "Count on: 13 comes first.", "Circle 13."], "The smaller number comes first when we count, so it is less.",
+       "Frame: “13 is smaller than 16.”", "Find both on a number track.", "Circling 16. Response: “Which comes first when we count?”", [{"k": "compare", "a": 13, "b": 16}],
+       S(["Build towers of 13 and 16 cubes (a ten stick and ones).", "Stand them side by side.", "The shorter one is 13."], ["Draw a number track 10 to 20.", "Ring 13 and 16.", "13 is first: smaller."],
+         "“13 is less than 16.”", [{"k": "numbertrack", "from": 10, "to": 20}, {"k": "compare", "a": 13, "b": 16}])),
+    WG("In this box we double 5.", ["Show 5 on one hand.", "Show 5 on the other hand.", "Count all: 10."], "Double means the same number again: 5 and 5.",
+       "Frame: “Double 5 is ___.”", "Show 5 and 5 on fingers.", "Writing 6 (5 and 1). Response: “The same again: 5 and 5.”", [{"k": "fingers", "n": 10}],
+       S(["Hold up 2 hands.", "Count all the fingers: 10."], ["Draw 5 dots and 5 dots.", "Count all: 10."], "“Double 5 is 5 and 5 again: 10.”", [{"k": "tenframe", "count": 10, "frames": 1}])),
+]
