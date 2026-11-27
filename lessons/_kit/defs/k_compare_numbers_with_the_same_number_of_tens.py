@@ -11,7 +11,7 @@ from defs._yb68_k import (N, attach, finish_warm, guide, gd, big, fr, frs, TF, w
 WARM4 = [
     Wm(wq("Count the stars.", nc(group("star", 8, s=46, per=4)), "{B}"), "8", "Count the stars.", "Counting", "fluency"),
     Wm(wq("What is 1 more than 46?", trk([45, 46, None], cell=78, h=66, fs=34)), "47", "What is 1 more than 46?", "1 more", "last week"),
-    Wm(wq("Count the tens and ones. Circle the number.", b10(34, s=13)) + mc([34, 43, 7]), "a) 34", "Count the tens and ones. Is it 34, 43 or 7?",
+    Wm(wq("Count the tens and ones. Circle the number.", b10(34, s=16)) + mc([34, 43, 7]), "a) 34", "Count the tens and ones. Is it 34, 43 or 7?",
        "Place value", "last week"),
     calc("5 + 4 =", "9", "Addition", "last term"),
 ]
@@ -25,7 +25,7 @@ L = dict(
     ccss="1.NBT.B.2, 1.NBT.B.3",
     wrm="WRM Year 1 · Summer Block 4 · Step 6",
     prereq=[
-        dict(q=wq("Count the tens and ones.", b10(68, s=13)) + fr("{B}"), a="68", slide="Count the tens and ones. What is the number?"),
+        dict(q=wq("Count the tens and ones.", b10(68, s=18)) + fr("{B}"), a="68", slide="Count the tens and ones. What is the number?"),
         dict(q=wq("Circle the greater number.") + choices([3, 6]), a="6", slide="Which is greater, 3 or 6?"),
         dict(q=wq("Write &lt;, &gt; or =.") + sign(2, 7), a="2 &lt; 7", slide="2 ___ 7"),
     ],
@@ -36,7 +36,7 @@ L = dict(
         stem="The tens are the same. ___ is less than ___.",
     ),
     ido=[
-        dict(prompt="Compare. Write the greater number.", svg=pair(52, 55, labels=True), work=fr("{B} is greater than {B}."),
+        dict(prompt="Compare. Write the greater number.", wide=True, svg=pair(52, 55, labels=True), work=fr("{B} is greater than {B}."),
              a="55 is greater than 52.",
              notes="Both have 5 tens. Cover the tens. 55 has 5 ones, 52 has 2 ones. 55 is greater."),
         dict(prompt="Count. Write &lt;, &gt; or =.", svg=bpair(68, 66), work=sign(68, 66), a="68 &gt; 66",
@@ -171,3 +171,96 @@ attach(L, {
           "Read aloud.", "Read aloud.", "Writing &gt; (4 &lt; 6 read in order). Note it.", reveals="Reads tens and ones in any order."),
     ],
 })
+
+
+# ---------- QA qw1 (27 Nov): tools preloaded, visual / concrete support cards, warm-up teacher notes ----------
+from lessons import _gd as _lgd
+
+
+def _set(p, **upd):
+    kw = dict(getattr(p.get("guide"), "kw", None) or {})
+    assert kw, p.get("prompt") or p.get("q")
+    kw.update(upd); p["guide"] = gd(**kw)
+
+
+def _S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def cmp2(a, b, straws=False):     # support card: compare a and b (same tens)
+    t, oa, ob = a // 10, a % 10, b % 10
+    thing = "bundles of 10 straws" if straws else "ten rods"
+    one = "loose straws" if straws else "cubes"
+    if a == b:
+        ans, why = f"{a} = {b}", f"same tens and same ones, so {a} is equal to {b}"
+    else:
+        g, l = (a, b) if a > b else (b, a)
+        ans, why = (f"{a} &gt; {b}" if a > b else f"{a} &lt; {b}"), f"{max(oa, ob)} ones is more than {min(oa, ob)} ones, so {g} is greater than {l}"
+    return _S([f"Build {a} and {b}: {t} {thing} and {oa} {one}, then {t} {thing} and {ob} {one}.", "Line up the tens. They match: put a card over them.",
+               f"Line up the {one} 1 to 1: {oa} and {ob}.", f"Say it, then write it: {ans}."],
+              [f"Draw {t} long lines for each number (the tens).", f"Draw the ones as dots: {oa} and {ob}. Match the dots with lines.",
+               "The open side of the sign faces the number with more ones."],
+              f"“The tens are the same, so they do not help. {why[0].upper() + why[1:]}.”", [CMP(a, b), BU(a), BU(b)])
+
+
+for p, s in zip(L["prereq"], [
+    _S(["Build 68: 6 ten rods and 8 cubes.", "Touch the rods: 10, 20, 30, 40, 50, 60.", "Count on the cubes: 61 to 68."], ["Draw 6 lines and 8 dots. Count the lines in tens, the dots in ones."],
+       "“6 tens is 60. 60 and 8 ones is 68.”", [BU(68), PV(68)]),
+    _S(["Build a tower of 3 cubes and a tower of 6 cubes.", "Stand them side by side.", "The taller one has more: 6."], ["Draw 3 dots and 6 dots in 2 rows. Match them 1 to 1."],
+       "“6 has 3 more than 3, so 6 is greater.”", [CMP(3, 6)]),
+    _S(["Build towers of 2 and 7 cubes.", "Put a straw sign between them, open side to the 7 tower."], ["Draw 2 dots and 7 dots. Draw the sign: the open side faces 7."],
+       "“2 is less than 7. The open side faces the greater number.”", [CMP(2, 7)]),
+]): _set(p, support=s)
+_set(L["ido"][0], support=cmp2(52, 55), tools=[CMP(52, 55), BU(52), BU(55)])
+_set(L["ido"][1], support=cmp2(68, 66, True), tools=[CMP(68, 66), BU(68), BU(66)])
+_set(L["ido"][2], support=cmp2(55, 55))
+_set(L["wedo"][0], support=cmp2(43, 47))
+w2 = cmp2(26, 29); w2["concrete"].append("Do the same for 93 and 92: 9 tens each, 3 ones is more than 2 ones, 93 &gt; 92."); w2["tools"] = [CMP(26, 29), CMP(93, 92), BU(29), BU(93)]
+_set(L["wedo"][1], support=w2, tools=[CMP(26, 29), CMP(93, 92)])
+_set(L["wedo"][2], support=cmp2(34, 36), tools=[CMP(34, 36), BU(34), BU(36)])
+_set(L["wedo"][3], support=_S(["Build 74, 79 and 77: 7 ten rods each.", "Cover the tens. Count the ones: 4, 9, 7.", "The fewest ones is 4: 74 is less."],
+                              ["Hundred square row 71 to 80: ring 74, 77 and 79.", "The one furthest left is less: 74."],
+                              "“All 3 have 7 tens. 74 has the fewest ones, so 74 is less.”", [HS(74, 77, 79), BU(74)]))
+for i, s in enumerate([cmp2(32, 35), cmp2(46, 43, True), cmp2(27, 24)]): _set(L["youdo"][i], support=s)
+_set(L["youdo"][1], tools=[CMP(46, 43), BU(46), BU(43)])
+_set(L["youdo"][2], tools=[CMP(27, 24), BU(27), BU(24)])
+y4 = cmp2(54, 58); y4["concrete"].append("Then build 71 and 71: same tens, same ones, so =."); y4["tools"] = [CMP(54, 58), CMP(71, 71), BU(54), BU(58)]
+_set(L["youdo"][3], support=y4, tools=[CMP(54, 58), CMP(71, 71)])
+y5 = cmp2(72, 75); y5["concrete"].insert(0, "Build 7 tens 5 ones: 7 ten rods and 5 cubes. Count: 75.")
+_set(L["youdo"][4], support=y5, tools=[PV(75), CMP(72, 75)])
+_set(L["youdo"][5], support=cmp2(38, 39))
+_set(L["youdo"][6], support=_S(["Build 63: 6 ten rods and 3 cubes.", "Build each number: 65, 61, 68, 62.", "Same tens. Which have more than 3 ones? 65 and 68."],
+                               ["Hundred square row 61 to 70: ring 63.", "Numbers after 63 are greater: 65 and 68."],
+                               "“63 is less than a number with 6 tens and more than 3 ones.”", [HS(61, 62, 63, 65, 68), CMP(63, 65)]))
+_set(L["youdo"][7], support=_S(["Build 54 and 58 with ten rods and cubes.", "Add cubes to 54 one at a time: 55, 56, 57.", "Stop before 58."],
+                               ["Number track 54 to 58: ring the numbers in the middle: 55, 56, 57."],
+                               "“Between means after 54 and before 58. Same 5 tens; the ones are 5, 6 or 7.”", [{"k": "numbertrack", "from": 54, "to": 58}, HS(54, 58)]))
+e1 = cmp2(85, 87); e1["concrete"].append("Then 99 and 91: 9 tens each, 9 ones is more than 1 one, 99 &gt; 91."); e1["tools"] = [CMP(85, 87), CMP(99, 91)]
+_set(L["exit"][0], support=e1, tools=[CMP(85, 87), CMP(99, 91)])
+e2 = cmp2(64, 64); e2["concrete"].insert(0, "Build 4 ones and 6 tens: 6 ten rods and 4 cubes. Count: 64.")
+_set(L["exit"][1], support=e2, tools=[PV(64), CMP(64, 64)])
+
+L["warm4_guides"] = [
+    _lgd(intro="In this box we count the stars.", steps=["Touch each star once.", "Count: 1 to 8.", "Write 8."], point="The last number we say is how many.",
+         ell="Frame: “There are ___ stars.”", tier2="Put a counter on each star, then count the counters.", watch="Counting a star twice. Response: “Touch each one once.”",
+         tools=[{"k": "objects", "kind": "star", "n": 8}],
+         support=_S(["Put a counter on each star.", "Move each counter off as you count: 1 to 8."], ["Draw a dot on each star as you count: 4 and 4."],
+                    "“The last number tells how many: 8.”", [{"k": "objects", "kind": "star", "n": 8}, {"k": "tenframe", "count": 8}])),
+    _lgd(intro="In this box we find 1 more than 46.", steps=["Find 46.", "1 more: step 1 to the right.", "Write 47."], point="1 more is the next number when we count.",
+         ell="Frame: “1 more than 46 is ___.”", tier2="Build 46 with base 10 and add 1 cube.", watch="Writing 45 or 56. Response: “1 more is one cube.”",
+         tools=[{"k": "numbertrack", "from": 43, "to": 49, "marker": 46}],
+         support=_S(["Build 46: 4 ten rods and 6 cubes.", "Add 1 cube. Count on: 46, 47."], ["Number track 43 to 49: step 1 right from 46."],
+                    "“1 more adds one ONE: 46, 47.”", [{"k": "numbertrack", "from": 43, "to": 49, "marker": 46}, BU(46)])),
+    _lgd(intro="In this box we count tens and ones.", steps=["Count the rods: 10, 20, 30.", "Count on the cubes: 31 to 34.", "Circle 34."],
+         point="3 rods are 3 tens (30); 4 cubes are 4 ones. 30 and 4 is 34.", ell="Frame: “3 tens and 4 ones is ___.”", tier2="Build 34 with real base 10.",
+         watch="Circling 43 or 7. Response: “Tens first: 3 tens is 30.”", tools=[BU(34), PV(34)],
+         support=_S(["Build 34 with 3 ten rods and 4 cubes.", "Count the rods in tens, then the cubes in ones."], ["Draw 3 lines and 4 dots. Write 30 and 4."],
+                    "“The tens digit tells the rods, the ones digit tells the cubes: 34.”", [BU(34), PV(34)])),
+    _lgd(intro="In this box we add 5 and 4.", steps=["Start at 5.", "Count on 4: 6, 7, 8, 9.", "Write 9."], point="Adding puts 2 parts together: 5 and 4 make 9.",
+         ell="Frame: “5 and 4 make ___.”", tier2="Use fingers: 5 on one hand, 4 on the other.", watch="Writing 8 (counting 5 again). Response: “Start at 5, then say 6.”",
+         tools=[{"k": "tenframe", "count": 5, "count2": 4}],
+         support=_S(["Put 5 red counters on a ten frame.", "Add 4 yellow counters.", "Count all: 9 (1 box is empty)."], ["Draw 5 dots and 4 dots. Count on from 5."],
+                    "“5 and 4 more make 9. The ten frame shows 1 short of 10.”", [{"k": "tenframe", "count": 5, "count2": 4}, {"k": "fingers", "n": 9}])),
+]
