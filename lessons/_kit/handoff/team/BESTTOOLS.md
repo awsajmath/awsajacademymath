@@ -128,3 +128,12 @@ see THIS problem. For a planned tool, use the setup keys in its catalogue spec (
   stand-in) → fractionbar 15 with 8 shaded. Support: concrete = paperfold square (3 columns, 2 shaded; 5 rows, 4
   shaded), visual = grid 3 × 5.
 - G5 warm-up "4,600 − 1,250": best = column (steps) → open number line counting up (+750, +2,600) → pvchart 4,600.
+
+## PK and K (Tim, 27 Nov): "make sure for PK and KG as well we have effective visual math tools for every lesson ... or at least conceptions of them"
+- Do PK and K FIRST in the all-lessons wave. Every PK/K problem (and warm-up box) gets 2–3 best tools.
+- Prefer hands-on, picture-based tools that mirror real classroom materials: counters/objects, five and ten frames, fingers,
+  dot cards, dice, rekenrek, number track, cube towers, balance, shapes2d/3d, pattern blocks, patternmaker, position, unitmeasure.
+- Early-years planned tools (use them where they are the best fit; they show as "coming soon" and count toward build priority):
+  countmat (one-to-one + how many), flashdots (subitising quick looks), storymat (act out number stories),
+  matchline (one-to-one compare, more/fewer, towers/lengths), numeralwrite (number formation with amount), partmat.
+- Never choose abstract tools (column method, multiplication chart, coordinate grid) for PK/K.

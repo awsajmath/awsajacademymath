@@ -1,7 +1,7 @@
 # Tool catalogue (generated: do not edit by hand)
 
 Source: `lessons/_kit/tools_catalog.py` (edit there, then `cd lessons/_kit && python3 tools_catalog.py`).
-**71 tools the player opens today** (58 distinct, 13 variants/aliases) and **26 planned tools** to build.
+**71 tools the player opens today** (58 distinct, 13 variants/aliases) and **31 planned tools** to build.
 Each problem names its 2-3 best tools with `_gd(best=[...])` (brief: `BESTTOOLS.md`). Setup keys: full contract in `lessons/_kit/TOOLS_SPEC.md` and `lessons/README.md` "Tool setup keys". Any number may be `"?"` (tap to show).
 
 ## Planned tools (build priority)
@@ -22,18 +22,23 @@ Each problem names its 2-3 best tools with `_gd(best=[...])` (brief: `BESTTOOLS.
 | 12 | `partition` | Partition shapes (equal parts) | ~450 | K-3 | Cut a shape into equal parts (or see why parts are not equal) and name the parts. | fractionbar, shapes2d, patternblocks |
 | 13 | `equationbalance` | Number balance (equations) | ~400 | K-5 | A balance with numbers (or cubes) on each side: = means "the same as"; find the missing number. | balance, scale, partwhole |
 | 14 | `timeline` | Time number line (elapsed time) | ~400 | 1-4 | Hops along a time number line from a start time to an end time to find the time between. | clock (to), numberline |
-| 15 | `perimeter` | Area and perimeter explorer (rectilinear shapes) | ~320 | 2-5 | Rectilinear shapes on squares: count area inside and perimeter around, split into rectangles, missing sides. | areatiles, grid |
-| 16 | `fractionofset` | Fraction of an amount | ~320 | 2-5 | Share counters into equal groups to find a fraction of a number (3/4 of 12), with the bar model under it. | equalgroups, barmodel (share), counters |
-| 17 | `thousandgrid` | Thousandths grid (decimal 1,000) | ~260 | 4-5 | A whole split into 1,000: tenths columns, hundredths squares, thousandths slivers, to read and compare decimals. | decimalgrid, pvchart |
-| 18 | `ratiotable` | Ratio table | ~250 | 4-5 | A two-row table you grow by × and + (1 pack = 6, 2 packs = 12, 10 packs = 60), with the moves shown. | convert, ruletable, datatable |
-| 19 | `countingstick` | Counting stick | ~220 | K-4 | A stick of 10 sections for counting in steps; hide, jump to the middle, and derive facts (5 × 7 from 10 × 7). | numberline, multchart, hundred |
-| 20 | `venn` | Venn and Carroll diagrams | ~150 | 1-5 | Sort numbers or shapes into overlapping circles (Venn) or a 2 × 2 grid (Carroll) by two rules. | sorter |
-| 21 | `nets` | Nets (fold and unfold) | ~130 | 1-5 | Fold a net into a 3D shape and unfold it again; test which nets make a cube. | shapes3d (show net) |
-| 22 | `expression` | Order of operations stepper | ~110 | 4-5 | Step through an expression with parentheses one operation at a time, underlining what is done next. | barmodel, array |
-| 23 | `symmetry` | Mirror and symmetry | ~90 | 1-5 | Draw or complete a shape across a mirror line; find lines of symmetry by folding. | shapes2d (show symmetry) |
-| 24 | `linegraph` | Line graph | ~60 | 4-5 | Plot points of change over time and join them; read between points. | barchart, coordgrid |
-| 25 | `thermometer` | Thermometer | ~50 | 1-5 | A vertical number line thermometer (°C) with intervals, negatives, and temperature change. | numberline, scale (dial) |
-| 26 | `percentgrid` | Percent grid | ~50 | 5 | A 100 grid read as percent, fraction and decimal at once. | decimalgrid |
+| 15 | `countmat` | Counting mat (one-to-one + how many) | ~400 | PK-K | Tap each object once to count it: it lights up, a number word is spoken and shown, and it cannot be counted twice. | objects, counters, numbertrack |
+| 16 | `storymat` | Number story mat | ~350 | PK-1 | A scene (pond, bus, tree, beach) where objects join, leave or are compared; the teacher acts out the story and the number sentence builds below. | objects, partwhole, balance |
+| 17 | `perimeter` | Area and perimeter explorer (rectilinear shapes) | ~320 | 2-5 | Rectilinear shapes on squares: count area inside and perimeter around, split into rectangles, missing sides. | areatiles, grid |
+| 18 | `fractionofset` | Fraction of an amount | ~320 | 2-5 | Share counters into equal groups to find a fraction of a number (3/4 of 12), with the bar model under it. | equalgroups, barmodel (share), counters |
+| 19 | `thousandgrid` | Thousandths grid (decimal 1,000) | ~260 | 4-5 | A whole split into 1,000: tenths columns, hundredths squares, thousandths slivers, to read and compare decimals. | decimalgrid, pvchart |
+| 20 | `ratiotable` | Ratio table | ~250 | 4-5 | A two-row table you grow by × and + (1 pack = 6, 2 packs = 12, 10 packs = 60), with the moves shown. | convert, ruletable, datatable |
+| 21 | `flashdots` | Subitising flash (quick looks) | ~250 | PK-1 | Flash a dot pattern, a ten frame, fingers or a domino for 1-3 seconds, then hide it: "How many did you see? How did you see it?" | dotcards, dice, tenframe, fingers |
+| 22 | `countingstick` | Counting stick | ~220 | K-4 | A stick of 10 sections for counting in steps; hide, jump to the middle, and derive facts (5 × 7 from 10 × 7). | numberline, multchart, hundred |
+| 23 | `matchline` | Match and compare (one-to-one lines) | ~200 | PK-K | Two rows of objects; drag lines (or tap pairs) to match one to one and see which group has more, fewer or the same. | compare, cubes, unitmeasure |
+| 24 | `venn` | Venn and Carroll diagrams | ~150 | 1-5 | Sort numbers or shapes into overlapping circles (Venn) or a 2 × 2 grid (Carroll) by two rules. | sorter |
+| 25 | `numeralwrite` | Write the number (formation) | ~150 | PK-K | Animated stroke order for 0-20 with a start dot and arrows; students trace with finger or pen, then write it free. | numcards, tenframe |
+| 26 | `nets` | Nets (fold and unfold) | ~130 | 1-5 | Fold a net into a 3D shape and unfold it again; test which nets make a cube. | shapes3d (show net) |
+| 27 | `expression` | Order of operations stepper | ~110 | 4-5 | Step through an expression with parentheses one operation at a time, underlining what is done next. | barmodel, array |
+| 28 | `symmetry` | Mirror and symmetry | ~90 | 1-5 | Draw or complete a shape across a mirror line; find lines of symmetry by folding. | shapes2d (show symmetry) |
+| 29 | `linegraph` | Line graph | ~60 | 4-5 | Plot points of change over time and join them; read between points. | barchart, coordgrid |
+| 30 | `thermometer` | Thermometer | ~50 | 1-5 | A vertical number line thermometer (°C) with intervals, negatives, and temperature change. | numberline, scale (dial) |
+| 31 | `percentgrid` | Percent grid | ~50 | 5 | A 100 grid read as percent, fraction and decimal at once. | decimalgrid |
 
 Estimates: title-keyword counts over the 935 lessons times the share of their problems the tool fits. Real counts once lessons have `best`: `python3 best_tools_report.py`.
 
@@ -177,7 +182,27 @@ Estimates: title-keyword counts over the 935 lessons times the share of their pr
 - **Bridges understanding:** Moving the hands on a real clock → hops on a time line → elapsed time as an addition of hours and minutes.
 - **Use today instead:** clock (to), numberline
 
-### 15. `perimeter`: Area and perimeter explorer (rectilinear shapes) (planned, ~320 problems)
+### 15. `countmat`: Counting mat (one-to-one + how many) (planned, ~400 problems)
+
+- **Purpose:** Tap each object once to count it: it lights up, a number word is spoken and shown, and it cannot be counted twice.
+- **Grades / CCSS:** PK-K · K.CC.B.4a-c, K.CC.B.5
+- **Build spec:** A mat with objects (counters, animals, fruit) in a line, a ring, an array or scattered. Each tap marks the object, shows the next number above it and says it aloud; the last number grows into a big "How many? 7". Scattered mode lets students drag counted objects to a "done" side so none are missed. Shows that the last number said tells how many (cardinality) and that the arrangement does not change the count.
+- **Setup keys:** n, kind (picture-counter kind), layout ("line"|"ring"|"array"|"scatter"), speak (true/false), done_side (true/false)
+- **Example:** `{"k": "countmat", "n": 7, "kind": "apple", "layout": "scatter"}`
+- **Bridges understanding:** Touching real objects and counting aloud -> tapping pictures that light up -> the numeral and "how many".
+- **Use today instead:** objects, counters, numbertrack
+
+### 16. `storymat`: Number story mat (planned, ~350 problems)
+
+- **Purpose:** A scene (pond, bus, tree, beach) where objects join, leave or are compared; the teacher acts out the story and the number sentence builds below.
+- **Grades / CCSS:** PK-1 · K.OA.A.1, K.OA.A.2, 1.OA.A.1
+- **Build spec:** Pick a scene and characters; drag or tap to make 2 more ducks join, 3 fly away, or line up two groups to compare. Below, the story becomes pictures, then numbers, then "4 + 2 = 6". Covers add to, take from, put together and compare problems and lets children act stories out before writing them.
+- **Setup keys:** scene ("pond"|"bus"|"tree"|"beach"|"plate"), item, start, change, action ("join"|"leave"|"together"|"compare"), show ("pictures"|"numbers"|"sentence")
+- **Example:** `{"k": "storymat", "scene": "pond", "item": "duck", "start": 4, "change": 2, "action": "join"}`
+- **Bridges understanding:** Acting out with toys -> moving pictures in a scene -> the number sentence.
+- **Use today instead:** objects, partwhole, balance
+
+### 17. `perimeter`: Area and perimeter explorer (rectilinear shapes) (planned, ~320 problems)
 
 - **Purpose:** Rectilinear shapes on squares: count area inside and perimeter around, split into rectangles, missing sides.
 - **Grades / CCSS:** 2-5 · 3.MD.C.5-7, 3.MD.D.8, 4.MD.A.3, 5.MD.C (readiness)
@@ -187,7 +212,7 @@ Estimates: title-keyword counts over the 935 lessons times the share of their pr
 - **Bridges understanding:** Tiles on a table and string around them → the shape on squares → area and perimeter calculations.
 - **Use today instead:** areatiles, grid
 
-### 16. `fractionofset`: Fraction of an amount (planned, ~320 problems)
+### 18. `fractionofset`: Fraction of an amount (planned, ~320 problems)
 
 - **Purpose:** Share counters into equal groups to find a fraction of a number (3/4 of 12), with the bar model under it.
 - **Grades / CCSS:** 2-5 · 2.G.A.3 (readiness), 3.NF.A.1, 4.NF.B.4, 5.NF.B.4a, 5.NF.B.6
@@ -197,7 +222,7 @@ Estimates: title-keyword counts over the 935 lessons times the share of their pr
 - **Bridges understanding:** Share real counters onto plates → counters and bar model together → ÷ by the denominator, × by the numerator.
 - **Use today instead:** equalgroups, barmodel (share), counters
 
-### 17. `thousandgrid`: Thousandths grid (decimal 1,000) (planned, ~260 problems)
+### 19. `thousandgrid`: Thousandths grid (decimal 1,000) (planned, ~260 problems)
 
 - **Purpose:** A whole split into 1,000: tenths columns, hundredths squares, thousandths slivers, to read and compare decimals.
 - **Grades / CCSS:** 4-5 · 4.NF.C.6-7, 5.NBT.A.1, 5.NBT.A.3-4
@@ -207,7 +232,7 @@ Estimates: title-keyword counts over the 935 lessons times the share of their pr
 - **Bridges understanding:** Base-ten blocks with a big cube as 1 → the grid → decimal digits to three places.
 - **Use today instead:** decimalgrid, pvchart
 
-### 18. `ratiotable`: Ratio table (planned, ~250 problems)
+### 20. `ratiotable`: Ratio table (planned, ~250 problems)
 
 - **Purpose:** A two-row table you grow by × and + (1 pack = 6, 2 packs = 12, 10 packs = 60), with the moves shown.
 - **Grades / CCSS:** 4-5 · 4.OA.A.2, 4.MD.A.1, 5.OA.B.3, 5.MD.A.1
@@ -217,7 +242,17 @@ Estimates: title-keyword counts over the 935 lessons times the share of their pr
 - **Bridges understanding:** Grouping real objects → the table with moves → multiplication and scaling.
 - **Use today instead:** convert, ruletable, datatable
 
-### 19. `countingstick`: Counting stick (planned, ~220 problems)
+### 21. `flashdots`: Subitising flash (quick looks) (planned, ~250 problems)
+
+- **Purpose:** Flash a dot pattern, a ten frame, fingers or a domino for 1-3 seconds, then hide it: "How many did you see? How did you see it?"
+- **Grades / CCSS:** PK-1 · K.CC.B.5, K.OA.A.3, K.OA.A.5
+- **Build spec:** Teacher picks the pattern and the flash time. After the flash the pattern can be shown again with the parts ringed ("I saw 3 and 2"). Builds instant recognition of small amounts and part-whole seeing (5 and 1 more).
+- **Setup keys:** n, style ("dice"|"tenframe"|"fingers"|"domino"|"random"), seconds, parts [a, b]
+- **Example:** `{"k": "flashdots", "n": 6, "style": "tenframe", "seconds": 2}`
+- **Bridges understanding:** Real dot cards flashed by the teacher -> on-screen flash -> saying the number and its parts.
+- **Use today instead:** dotcards, dice, tenframe, fingers
+
+### 22. `countingstick`: Counting stick (planned, ~220 problems)
 
 - **Purpose:** A stick of 10 sections for counting in steps; hide, jump to the middle, and derive facts (5 × 7 from 10 × 7).
 - **Grades / CCSS:** K-4 · K.CC.A.1, 2.NBT.A.2, 3.OA.C.7, 4.OA.B.4
@@ -227,7 +262,17 @@ Estimates: title-keyword counts over the 935 lessons times the share of their pr
 - **Bridges understanding:** Counting in a step together → the counting stick → times-table facts linked by doubling and halving.
 - **Use today instead:** numberline, multchart, hundred
 
-### 20. `venn`: Venn and Carroll diagrams (planned, ~150 problems)
+### 23. `matchline`: Match and compare (one-to-one lines) (planned, ~200 problems)
+
+- **Purpose:** Two rows of objects; drag lines (or tap pairs) to match one to one and see which group has more, fewer or the same.
+- **Grades / CCSS:** PK-K · K.CC.C.6, K.CC.C.7, K.MD.A.2
+- **Build spec:** Rows can start spread out so the longer row is not always the bigger number. Unmatched objects glow: "3 more cups". A height mode lines up two cube towers or two lengths side by side for taller/shorter and longer/shorter.
+- **Setup keys:** a, b, kind_a, kind_b, spread ("even"|"tricky"), mode ("objects"|"towers"|"lengths")
+- **Example:** `{"k": "matchline", "a": 5, "b": 7, "kind_a": "cup", "kind_b": "saucer", "spread": "tricky"}`
+- **Bridges understanding:** Pairing real objects -> matching lines on screen -> "more / fewer / the same" and > < = later.
+- **Use today instead:** compare, cubes, unitmeasure
+
+### 24. `venn`: Venn and Carroll diagrams (planned, ~150 problems)
 
 - **Purpose:** Sort numbers or shapes into overlapping circles (Venn) or a 2 × 2 grid (Carroll) by two rules.
 - **Grades / CCSS:** 1-5 · K.MD.B.3, 3.G.A.1, 4.OA.B.4, 4.G.A.2
@@ -237,7 +282,17 @@ Estimates: title-keyword counts over the 935 lessons times the share of their pr
 - **Bridges understanding:** Sort real objects into hoops → cards in diagram regions → properties stated as rules.
 - **Use today instead:** sorter
 
-### 21. `nets`: Nets (fold and unfold) (planned, ~130 problems)
+### 25. `numeralwrite`: Write the number (formation) (planned, ~150 problems)
+
+- **Purpose:** Animated stroke order for 0-20 with a start dot and arrows; students trace with finger or pen, then write it free.
+- **Grades / CCSS:** PK-K · K.CC.A.3
+- **Build spec:** Shows the numeral next to its amount (dots or a ten frame) and the number word, so writing is linked to meaning. Common reversals (2, 3, 5, 7, 9) get a "which way?" check.
+- **Setup keys:** n, show_amount (true/false), style ("trace"|"free")
+- **Example:** `{"k": "numeralwrite", "n": 5, "show_amount": true}`
+- **Bridges understanding:** Making the numeral with playdough or sand -> tracing on screen -> writing it on paper.
+- **Use today instead:** numcards, tenframe
+
+### 26. `nets`: Nets (fold and unfold) (planned, ~130 problems)
 
 - **Purpose:** Fold a net into a 3D shape and unfold it again; test which nets make a cube.
 - **Grades / CCSS:** 1-5 · 1.G.A.2, 2.G.A.1, 5.MD.C (readiness)
@@ -247,7 +302,7 @@ Estimates: title-keyword counts over the 935 lessons times the share of their pr
 - **Bridges understanding:** Unfold a real box → fold the net on screen → faces, edges and vertices counted on both.
 - **Use today instead:** shapes3d (show net)
 
-### 22. `expression`: Order of operations stepper (planned, ~110 problems)
+### 27. `expression`: Order of operations stepper (planned, ~110 problems)
 
 - **Purpose:** Step through an expression with parentheses one operation at a time, underlining what is done next.
 - **Grades / CCSS:** 4-5 · 5.OA.A.1-2
@@ -257,7 +312,7 @@ Estimates: title-keyword counts over the 935 lessons times the share of their pr
 - **Bridges understanding:** Acting out "3 groups of 4 and 2" → a picture of the expression → evaluating it in order.
 - **Use today instead:** barmodel, array
 
-### 23. `symmetry`: Mirror and symmetry (planned, ~90 problems)
+### 28. `symmetry`: Mirror and symmetry (planned, ~90 problems)
 
 - **Purpose:** Draw or complete a shape across a mirror line; find lines of symmetry by folding.
 - **Grades / CCSS:** 1-5 · 4.G.A.3, 1.G (readiness)
@@ -267,7 +322,7 @@ Estimates: title-keyword counts over the 935 lessons times the share of their pr
 - **Bridges understanding:** Folding paper and mirrors → reflection on the grid → lines of symmetry named.
 - **Use today instead:** shapes2d (show symmetry)
 
-### 24. `linegraph`: Line graph (planned, ~60 problems)
+### 29. `linegraph`: Line graph (planned, ~60 problems)
 
 - **Purpose:** Plot points of change over time and join them; read between points.
 - **Grades / CCSS:** 4-5 · 5.G.A.2, 4.MD (readiness)
@@ -277,7 +332,7 @@ Estimates: title-keyword counts over the 935 lessons times the share of their pr
 - **Bridges understanding:** A real temperature reading each hour → plotted points → reading the change.
 - **Use today instead:** barchart, coordgrid
 
-### 25. `thermometer`: Thermometer (planned, ~50 problems)
+### 30. `thermometer`: Thermometer (planned, ~50 problems)
 
 - **Purpose:** A vertical number line thermometer (°C) with intervals, negatives, and temperature change.
 - **Grades / CCSS:** 1-5 · 2.MD.B.6 (readiness), 3.MD (readiness), 6.NS (readiness)
@@ -287,7 +342,7 @@ Estimates: title-keyword counts over the 935 lessons times the share of their pr
 - **Bridges understanding:** A real thermometer → the vertical number line → temperature differences as subtraction.
 - **Use today instead:** numberline, scale (dial)
 
-### 26. `percentgrid`: Percent grid (planned, ~50 problems)
+### 31. `percentgrid`: Percent grid (planned, ~50 problems)
 
 - **Purpose:** A 100 grid read as percent, fraction and decimal at once.
 - **Grades / CCSS:** 5 · 5.NBT (readiness), 6.RP.A.3c (readiness)

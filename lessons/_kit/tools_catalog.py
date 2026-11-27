@@ -497,6 +497,52 @@ P('partmat', 'Part-whole mat with counters', 26, 500, 'PK-2', 'K.OA.A.1-5, 1.OA.
   'Real counters on a paper mat -> counters dragged on the virtual mat -> the numbers in the part-whole model and the number sentence.',
   near='partwhole, counters, tenframe')
 
+# ---- early years (PK/K) — added 27 Nov at Tim's request: "make sure for PK and KG we have effective visual math tools
+#      for every lesson ... or at least conceptions of them"
+P('countmat', 'Counting mat (one-to-one + how many)', 27, 400, 'PK-K', 'K.CC.B.4a-c, K.CC.B.5',
+  'Tap each object once to count it: it lights up, a number word is spoken and shown, and it cannot be counted twice.',
+  'A mat with objects (counters, animals, fruit) in a line, a ring, an array or scattered. Each tap marks the object, '
+  'shows the next number above it and says it aloud; the last number grows into a big "How many? 7". Scattered mode '
+  'lets students drag counted objects to a "done" side so none are missed. Shows that the last number said tells how '
+  'many (cardinality) and that the arrangement does not change the count.',
+  'n, kind (picture-counter kind), layout ("line"|"ring"|"array"|"scatter"), speak (true/false), done_side (true/false)',
+  {'n': 7, 'kind': 'apple', 'layout': 'scatter'},
+  'Touching real objects and counting aloud -> tapping pictures that light up -> the numeral and "how many".',
+  near='objects, counters, numbertrack')
+P('flashdots', 'Subitising flash (quick looks)', 28, 250, 'PK-1', 'K.CC.B.5, K.OA.A.3, K.OA.A.5',
+  'Flash a dot pattern, a ten frame, fingers or a domino for 1-3 seconds, then hide it: "How many did you see? How did you see it?"',
+  'Teacher picks the pattern and the flash time. After the flash the pattern can be shown again with the parts ringed '
+  '("I saw 3 and 2"). Builds instant recognition of small amounts and part-whole seeing (5 and 1 more).',
+  'n, style ("dice"|"tenframe"|"fingers"|"domino"|"random"), seconds, parts [a, b]',
+  {'n': 6, 'style': 'tenframe', 'seconds': 2},
+  'Real dot cards flashed by the teacher -> on-screen flash -> saying the number and its parts.',
+  near='dotcards, dice, tenframe, fingers')
+P('storymat', 'Number story mat', 29, 350, 'PK-1', 'K.OA.A.1, K.OA.A.2, 1.OA.A.1',
+  'A scene (pond, bus, tree, beach) where objects join, leave or are compared; the teacher acts out the story and the number sentence builds below.',
+  'Pick a scene and characters; drag or tap to make 2 more ducks join, 3 fly away, or line up two groups to compare. '
+  'Below, the story becomes pictures, then numbers, then "4 + 2 = 6". Covers add to, take from, put together and compare '
+  'problems and lets children act stories out before writing them.',
+  'scene ("pond"|"bus"|"tree"|"beach"|"plate"), item, start, change, action ("join"|"leave"|"together"|"compare"), show ("pictures"|"numbers"|"sentence")',
+  {'scene': 'pond', 'item': 'duck', 'start': 4, 'change': 2, 'action': 'join'},
+  'Acting out with toys -> moving pictures in a scene -> the number sentence.',
+  near='objects, partwhole, balance')
+P('matchline', 'Match and compare (one-to-one lines)', 30, 200, 'PK-K', 'K.CC.C.6, K.CC.C.7, K.MD.A.2',
+  'Two rows of objects; drag lines (or tap pairs) to match one to one and see which group has more, fewer or the same.',
+  'Rows can start spread out so the longer row is not always the bigger number. Unmatched objects glow: "3 more cups". '
+  'A height mode lines up two cube towers or two lengths side by side for taller/shorter and longer/shorter.',
+  'a, b, kind_a, kind_b, spread ("even"|"tricky"), mode ("objects"|"towers"|"lengths")',
+  {'a': 5, 'b': 7, 'kind_a': 'cup', 'kind_b': 'saucer', 'spread': 'tricky'},
+  'Pairing real objects -> matching lines on screen -> "more / fewer / the same" and > < = later.',
+  near='compare, cubes, unitmeasure')
+P('numeralwrite', 'Write the number (formation)', 31, 150, 'PK-K', 'K.CC.A.3',
+  'Animated stroke order for 0-20 with a start dot and arrows; students trace with finger or pen, then write it free.',
+  'Shows the numeral next to its amount (dots or a ten frame) and the number word, so writing is linked to meaning. '
+  'Common reversals (2, 3, 5, 7, 9) get a "which way?" check.',
+  'n, show_amount (true/false), style ("trace"|"free")',
+  {'n': 5, 'show_amount': True},
+  'Making the numeral with playdough or sand -> tracing on screen -> writing it on paper.',
+  near='numcards, tenframe')
+
 # build priority = rank by estimated use (ties: the order above); best_tools_report.py gives the real counts
 for _i, _t in enumerate(sorted(PLANNED.values(), key=lambda t: (-t['est_problems'], t['priority']))): _t['priority'] = _i + 1
 CATALOG = dict(EXISTING, **PLANNED)
