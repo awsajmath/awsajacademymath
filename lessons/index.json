@@ -7129,6 +7129,17 @@
    "ccss": "6.RP.A.3"
   },
   {
+   "id": "G5_Read_and_interpret_pie_charts",
+   "grade": "G5",
+   "title": "Read and interpret pie charts",
+   "path": "lessons/g5-read-and-interpret-pie-charts/",
+   "sheet": "lessons/g5-read-and-interpret-pie-charts/sheet.pdf",
+   "extra": "lessons/g5-read-and-interpret-pie-charts/extra.pdf",
+   "slides": 19,
+   "wrm": "WRM Year 6 · Spring Block 6 · Step 3",
+   "ccss": "5.NF.B.4"
+  },
+  {
    "id": "G5_Read_and_plot_points_in_four_quadrants",
    "grade": "G5",
    "title": "Read and plot points in four quadrants",
@@ -7138,6 +7149,17 @@
    "slides": 18,
    "wrm": "WRM Year 6 · Summer Block 2 · Step 2",
    "ccss": "5.G.A.1"
+  },
+  {
+   "id": "G5_Read_write_decimals_thousandths",
+   "grade": "G5",
+   "title": "Read and write decimals to thousandths in word form and expanded form",
+   "path": "lessons/g5-read-and-write-decimals-to-thousandths-in-word-form-and-expanded-form/",
+   "sheet": "lessons/g5-read-and-write-decimals-to-thousandths-in-word-form-and-expanded-form/sheet.pdf",
+   "extra": "lessons/g5-read-and-write-decimals-to-thousandths-in-word-form-and-expanded-form/extra.pdf",
+   "slides": 24,
+   "wrm": "Custom CCSS lesson · #50",
+   "ccss": "5.NBT.A.3.A"
   },
   {
    "id": "G5_Read_and_write_numbers_to_10000000",
@@ -7324,6 +7346,17 @@
    "slides": 19,
    "wrm": "WRM Year 6 · Autumn Block 2 · Step 13",
    "ccss": "5.NBT.B.6, 4.OA.A.3"
+  },
+  {
+   "id": "G5_Solve_problems_with_multiplication",
+   "grade": "G5",
+   "title": "Solve problems with multiplication",
+   "path": "lessons/g5-solve-problems-with-multiplication/",
+   "sheet": "lessons/g5-solve-problems-with-multiplication/sheet.pdf",
+   "extra": "lessons/g5-solve-problems-with-multiplication/extra.pdf",
+   "slides": 22,
+   "wrm": "WRM Year 6 · Autumn Block 2 · Step 8",
+   "ccss": "5.NBT.B.5, 4.OA.A.3"
   },
   {
    "id": "G5_Solve_problems_with_two_unknowns",
