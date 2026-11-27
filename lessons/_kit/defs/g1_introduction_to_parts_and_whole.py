@@ -36,7 +36,7 @@ L = dict(
     prereq=[
         dict(q=f'Find the whole.{vis(svg.part_whole(10, [6, 4], r=26))}{fr(BOX)}', a="10", slide="Which number is the whole?"),
         dict(q=f'Put the cubes together. How many?{vis(cubes_row([(3, BL), (2, RD)], s=30, gap=24))}{fr(BOX)}', a="5", slide="3 cubes and 2 cubes. How many?"),
-        dict(q=f'A slice is a ___ of the pizza.{choices(["part", "whole"])}', a="part", slide="A slice is a part or the whole of the pizza?"),
+        dict(q=f'Circle the word. A slice is a ___ of the pizza.{choices(["part", "whole"])}', a="part", slide="A slice is a part or the whole of the pizza?"),
     ],
     intro=dict(
         vocab=[("whole", "all of it"), ("part", "a piece of the whole"), ("not a part", "not in the whole")],
@@ -56,10 +56,10 @@ L = dict(
         dict(prompt="The tree is the whole. Circle the parts of the tree.", svg=tree(),
              work=choices(["leaf", "trunk", "bird", "cloud"]), a="leaf, trunk",
              notes="Partners point: “Is it in the tree?” A bird flies away: not a part. A cloud is in the sky: not a part."),
-        dict(prompt="Find the whole and the parts.", svg=svg.part_whole(15, [9, 6], r=36), work=fr(f"The whole is {BOX}."),
+        dict(prompt="Find the whole.", svg=svg.part_whole(15, [9, 6], r=36), work=fr(f"The whole is {BOX}."),
              a="The whole is 15. The parts are 9 and 6.",
              notes="ASK: “Which circle is the whole?” (the big one, 15). “Which are the parts?” (9 and 6)."),
-        dict(prompt="Tiny says 4 is the whole. Is Tiny right?", svg=svg.bar_model([16, 4], whole=20, unit=14, h=56, fs=26),
+        dict(prompt="Tiny says 4 is the whole. Is Tiny right? Circle Yes or No.", svg=svg.bar_model([16, 4], whole=20, unit=14, h=56, fs=26),
              work=choices(["Yes", "No"]), a="No. 20 is the whole. 4 is a part.",
              notes="ASK: “Where is the whole on a bar model?” (on top). 20 is the whole. 4 and 16 are parts."),
     ],
@@ -68,11 +68,11 @@ L = dict(
         dict(stars=1, prompt="Circle the whole.", svg=svg.part_whole(9, [5, 4], r=34), work=choices(["9", "5", "4"]), a="9"),
         dict(stars=1, prompt="Look at the bar model. Complete.", svg=svg.bar_model([7, 3], whole=10, unit=26, h=56, fs=28),
              work=fr(f"The whole is {BOX}."), a="10"),
-        dict(stars=2, prompt="True or false?", work=big("The whole is all of it.") + TF, a="True"),
+        dict(stars=2, prompt="Circle True or False.", work=big("The whole is all of it.") + TF, a="True"),
         dict(stars=2, prompt="Circle the greater part.", svg=svg.bar_model([16, 4], whole=20, unit=14, h=56, fs=26),
              work=choices(["4", "20", "16"]), a="16"),
         dict(stars=2, prompt="A hand is the whole. Circle all the parts.", work=choices(["finger", "thumb", "nail", "shoe"]), a="finger, thumb, nail"),
-        dict(stars=3, prompt="Is the sun a part of the house? Explain.", work=choices(["Yes", "No"]) + '<div class="wline"></div>',
+        dict(stars=3, prompt="Is the sun a part of the house? Circle Yes or No. Explain why.", work=choices(["Yes", "No"]) + '<div class="wline"></div>',
              a="No. The sun is not in the house. It is in the sky."),
         dict(stars=3, work=True, multistep=True,
              prompt="Sam builds a tower. It has 4 red cubes and 3 blue cubes. Then Sam adds 2 green cubes. How many cubes are in the whole tower?",
@@ -114,7 +114,7 @@ L["warm_guide"] = warm_guide(["add facts", "length", "count in 10s", "shape"],
                              "Read the boxes aloud. Have cubes, a ruler and paper shapes on the table.")
 L["learn_guide"] = gd(intro="In this lesson we will find the whole and its parts.",
     point="The whole is all of it; each part is a piece inside it. When we join all the parts we get the whole again.",
-    ell="Pre-teach 2 words: whole (sweep both hands round all of it), part (point to one piece). Frame: “If ___ is the whole, then ___ is a part.”",
+    ell="Pre-teach 2 words: whole (sweep both hands around all of it), part (point to one piece). Frame: “If ___ is the whole, then ___ is a part.”",
     student="“If the house is the whole, then the door is a part.” Choral, partner, alone.",
     tier2="Build a cube tower in 2 colors. Snap it apart (parts) and back together (whole).",
     watch="Students who call anything in the picture a part. Response: “Is it inside the whole?”")
@@ -174,3 +174,86 @@ finish(L, {
           "Frame: “The ___ is a part.”", "Picture of the house allowed.", "Circling ball. Note it.", tools=[PW("house", ["roof", "door"])], reveals="A part is inside the whole."),
     ],
 })
+
+# ---- 26 Nov: visual / concrete support card on every problem, warm-up teacher wording (def-only)
+def SUP(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def add_support(L, sups):
+    for sec, lst in sups.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, sp in zip(L[sec], lst):
+            kw = dict(getattr(p["guide"], "kw", {}) or {})
+            assert kw, (L["id"], sec)
+            kw["support"] = sp
+            p["guide"] = gd(**kw)
+
+HOUSE_PW = {"k": "partwhole", "whole": "house", "parts": ["door", "window", "roof"]}
+HAND = lambda n: {"k": "counters", "n": n}
+
+
+def WORDS(whole, yes, no):
+    return SUP([f"Use a real {whole} or a toy {whole} if you have one.", f"Touch each part: {', '.join(yes)}.", f"Ask: “Is the {no} inside the {whole}?” No: not a part."],
+               [f"Draw a big loop for the {whole}.", "Draw or write each part inside the loop.", f"Draw the {no} outside the loop."],
+               f"“A part is inside the whole. The {no} is not in the {whole}, so it is not a part.”",
+               [{"k": "partwhole", "whole": whole, "parts": yes[:4]}])
+
+
+def PWS(w, a, b, find="whole"):
+    return SUP([f"Make a tower of {a} cubes in one color and {b} cubes in another.", f"Snap them together: the whole tower is {w}.", "Snap it apart: the 2 colors are the parts."],
+               ["Draw a part-whole model.", f"Write {w} in the big circle (the whole).", f"Write {a} and {b} in the small circles (the parts)."],
+               f"“The parts join to make the whole: {a} and {b} make {w}.”", [PW(w, [a, b]), CU(w)])
+
+
+def BARS(w, a, b):
+    return SUP([f"Lay a cube train of {w} cubes on top.", f"Under it, lay {a} cubes and {b} cubes in 2 colors.", "The 2 trains under it are as long as the top train."],
+               [f"Draw a long bar and write {w} in it.", f"Draw 2 bars under it: {a} and {b}.", "The top bar is the whole; the bars under it are the parts."],
+               f"“The whole is on top. The parts under it join to make {w}.”", [BAR(w, [a, b]), CU(w)])
+
+
+add_support(L, {
+    "prereq": [PWS(10, 6, 4), PWS(5, 3, 2),
+               SUP(["Use a paper plate as a pizza.", "Cut out 1 slice.", "Is the slice all of the pizza? No: a part."],
+                   ["Draw a circle pizza with lines for slices.", "Shade 1 slice: it is a part."], "“The whole pizza is all of it. A slice is a part.”",
+                   [{"k": "partwhole", "whole": "pizza", "parts": ["slice", "slice"]}])],
+    "ido": [WORDS("house", ["door", "window", "roof"], "tree"), BARS(12, 4, 8)],
+    "wedo": [WORDS("tree", ["leaf", "trunk"], "bird"), PWS(15, 9, 6), BARS(20, 16, 4)],
+    "youdo": [WORDS("car", ["wheel", "door", "window"], "house"), PWS(9, 5, 4), BARS(10, 7, 3),
+              SUP(["Build a tower of 6 cubes.", "Hold all of it: the whole.", "Snap off 2 cubes: a part, not all of it."],
+                  ["Draw a tower.", "Ring all of it: the whole.", "Ring 2 cubes: a part."], "“The whole is all of it. A part is only a piece.”", [CU(6)]),
+              BARS(20, 16, 4), WORDS("hand", ["finger", "thumb", "nail"], "shoe"), WORDS("house", ["door", "window", "roof"], "sun"),
+              SUP(["Build 4 red cubes.", "Snap on 3 blue cubes: 7.", "Snap on 2 green cubes: 9."],
+                  ["Draw a part-whole model with 3 parts: 4, 3, 2.", "4 + 3 = 7, then 7 + 2 = 9.", "Write 9 in the whole."],
+                  "“Every part goes into the whole tower: 4, 3 and 2 make 9.”", [PW("?", [4, 3, 2]), BAR(9, [4, 3, 2])])],
+    "exit": [PWS(7, 4, 3), WORDS("house", ["roof", "door", "window"], "ball")],
+})
+L["warm4_guides"] = [
+    gd(intro="In this box we add 9 and 5.", steps=["9 needs 1 to make 10.", "Take 1 from 5: 4 left.", "10 + 4 = 14."],
+       point="We make 10 first because 10 and a number are easy to add: 9 + 5 is the same as 10 + 4.", ell="Frame: “9 and 5 make 14.”",
+       tier2="9 counters and 5 counters on 2 ten frames.", watch="Writing 13. Response: “Count on 5 from 9.”",
+       tools=[{"k": "tenframe", "count": 9, "count2": 5}],
+       support=SUP(["Put 9 counters on a ten frame and 5 on another.", "Move 1 counter to fill the first frame.", "10 and 4: 14."],
+                   ["Draw a number line from 9.", "Jump 1 to 10, then 4 to 14."], "“Make 10 first. 10 and 4 is 14.”",
+                   [{"k": "numberline", "from": 5, "to": 15, "marks": [9, 14], "jumps": [[9, 10, "+1"], [10, 14, "+4"]]}])),
+    gd(intro="In this box we measure a line in cm.", steps=["The line starts at 0.", "Read where it ends: 7.", "Write 7 cm."],
+       point="The line starts at 0, so the number at the end tells how many cm long it is.", ell="Frame: “The line is 7 cm long.”",
+       tier2="Lay 7 cm cubes along a 7 cm strip.", watch="Starting the count at 1. Response: “Start at 0.”",
+       tools=[{"k": "ruler", "unit": "cm", "length": 10, "start": 0, "end": 7}],
+       support=SUP(["Put a 7 cm strip on a real ruler at 0.", "Count the cm spaces: 7."], ["Draw jumps along the ruler from 0.", "1 jump for each cm: 7 jumps."],
+                   "“We count the spaces, not the lines: 7 spaces is 7 cm.”", [{"k": "ruler", "unit": "cm", "length": 10, "start": 0, "end": 7}])),
+    gd(intro="In this box we count in 10s.", steps=["Say 40, 50, 60.", "The next ten is 70."],
+       point="Each step adds 1 ten, so the tens digit goes up by 1: 60, then 70.", ell="Frame: “After 60 comes 70.”",
+       tier2="Lay ten rods and count them in 10s.", watch="Writing 61. Response: “We count in 10s.”",
+       tools=[{"k": "hundred", "multiples": 10}],
+       support=SUP(["Lay 4 ten rods: 40.", "Add 1 rod at a time: 50, 60, 70."], ["Draw a number line in 10s.", "Jump 40, 50, 60, 70."],
+                   "“One more ten each time: 60 and 10 more is 70.”", [{"k": "bundles", "tens": 7, "ones": 0}])),
+    gd(intro="In this box we count the vertices.", steps=["Put a finger on one corner.", "Count each corner once.", "Write 5."],
+       point="A vertex is a corner where 2 sides meet, so we count every corner once: 5.", ell="Frame: “The shape has 5 vertices.”",
+       tier2="Put a counter on each corner.", watch="Counting a corner twice (6). Response: “Mark where you start.”",
+       tools=[{"k": "shapes2d", "shape": "pentagon", "show": ["vertices"]}],
+       support=SUP(["Use a paper pentagon.", "Put a counter on each corner.", "Count the counters: 5."], ["Dot each corner on the picture.", "Count the dots: 5."],
+                   "“A vertex is a corner. Dot each one once.”", [{"k": "shapes2d", "shape": "pentagon", "show": ["vertices"]}])),
+]

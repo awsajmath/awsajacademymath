@@ -189,3 +189,97 @@ attach(L, {
           "Read aloud.", "Circling 1 word. Note it.", reveals="Between with 2 objects."),
     ],
 })
+
+# ---- 26 Nov: visual / concrete support card on every problem, warm-up teacher wording (def-only)
+def SUP(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def add_support(L, sups):
+    for sec, lst in sups.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, sp in zip(L[sec], lst):
+            kw = dict(getattr(p["guide"], "kw", {}) or {})
+            assert kw, (L["id"], sec)
+            kw["support"] = sp
+            p["guide"] = gd(**kw)
+
+ROWT = lambda *names: {"k": "gridmap", "cols": len(names), "rows": 1, "items": [[i, 0, n] for i, n in enumerate(names)], "char": "none"}
+COLT = lambda *names: {"k": "gridmap", "cols": 1, "rows": len(names), "items": [[0, len(names) - 1 - i, n] for i, n in enumerate(names)], "char": "none"}
+
+
+def LR(things, target, ref, side):
+    return SUP([f"Put real things (or cards) in a row: {', '.join(things)}.", "Palms down: the left hand makes an L.", f"Stand behind the row. Point from the {ref} to the {side}: the {target}."],
+               [f"Draw an arrow from the {ref} to the {side}.", f"The arrow lands on the {target}."],
+               f"“Left and right are from our hands. The {target} is to the {side} of the {ref}.”", [ROWT(*things)])
+
+
+def BTW(things, mid):
+    a, b = [t for t in things if t != mid][:2]
+    return SUP([f"Put 3 real things in a row: {', '.join(things)}.", f"Put a hand on each end: the {a} and the {b}.", f"The one in the middle is between them: the {mid}."],
+               [f"Ring the {a} and the {b}.", f"The {mid} is inside, in the middle."], f"“Between needs 2 things. The {mid} is between the {a} and the {b}.”", [ROWT(*things)])
+
+
+def UPDN(top, bottom, word):
+    return SUP([f"Put a {top} on a high shelf and a {bottom} on a low shelf (or stack them).", "Point up to the higher one, down to the lower one."],
+               [f"Draw an arrow from the {bottom} up to the {top}.", f"Up is above, down is below."], f"“Higher up is above. Lower down is below. The {top} is above the {bottom}.”",
+               [COLT(top, bottom)])
+
+
+add_support(L, {
+    "prereq": [
+        SUP(["Give a paper circle, triangle and square.", "Run a finger along each side and count.", "3 sides: the triangle."], ["Number the sides of each shape.", "The shape with 3 is the triangle."],
+            "“A triangle has 3 straight sides.”", [S2("circle", "triangle", "square")]),
+        SUP(["Put a toy cat under a desk.", "Say: “The cat is under the desk.” Then on the desk."], ["Point to the table top.", "The cat is lower: under."],
+            "“Under means lower than the table top.”", [POS("teddy")]),
+        BTW(["ball", "car", "cat"], "car"),
+    ],
+    "ido": [LR(["circle", "triangle", "square", "star"], "triangle", "square", "left"), UPDN("triangle", "square", "above"), BTW(["cup", "car", "bucket"], "car")],
+    "wedo": [LR(["dog", "frog", "cat"], "cat", "frog", "right"), UPDN("book", "ball", "above"), LR(["pear", "ball"], "pear", "ball", "left"),
+             SUP(["Put a 3 by 3 grid of paper on the table.", "Put a ball in the middle square.", "Move a star counter up 1 square: above the ball."],
+                 ["Draw an arrow up from the ball.", "Draw the star in that box."], "“Above is the box higher up, in the same column.”",
+                 [{"k": "gridmap", "size": 3, "items": [[1, 1, "ball"], [0, 0, "car"]], "char": "star", "start": [1, 2], "mode": "arrows"}])],
+    "youdo": [LR(["apple", "ball", "car"], "apple", "ball", "left"), UPDN("cat", "dog", "above"), BTW(["cat", "bird", "frog"], "bird"),
+              LR(["square", "circle"], "circle", "square", "right"),
+              SUP(["Put a toy cat under a desk.", "Is it lower than the desk top? Yes: below.", "Behind would be at the back of the desk."],
+                  ["Draw a line along the table top.", "The cat is under the line: below."], "“Below means lower down. Behind means at the back.”", [POS("teddy")]),
+              SUP(["Use a 3 by 3 grid of paper and a toy car in the middle.", "Put a counter in the next square on the right side."],
+                  ["Draw an arrow right from the car.", "Draw the circle in that box."], "“Right is the side that is not the L-hand.”",
+                  [{"k": "gridmap", "size": 3, "items": [[1, 1, "car"], [0, 2, "star"]], "char": "circle", "start": [2, 1], "mode": "arrows"}]),
+              SUP(["Build the tower with real cubes, 1 clue at a time.", "Green at the bottom. Yellow on top.", "Red just below yellow. Blue in the gap."],
+                  ["Draw 4 boxes in a column.", "Write G at the bottom, Y at the top.", "Write R under Y, then B in the gap."],
+                  "“Do the clues we know first. Blue fills the gap between green and red.”", [COLT("yellow", "red", "blue", "green")]),
+              SUP(["Put 5 shape cards in a row.", "Cover every shape not to the right of the circle.", "Cover every shape not to the left of the star: only the square is left."],
+                  ["Draw an arrow right from the circle and an arrow left from the star.", "Where the arrows meet: the square."],
+                  "“The shape must fit both clues. Only the square is right of the circle AND left of the star.”", [ROWT("triangle", "circle", "square", "star", "heart")])],
+    "exit": [LR(["apple", "banana"], "apple", "banana", "left"), BTW(["book", "ball", "can"], "ball")],
+})
+for p, t in zip(L["exit"], [ROWT("apple", "banana"), ROWT("book", "ball", "can")]):
+    kw = dict(p["guide"].kw); kw["tools"] = [t]; p["guide"] = gd(**kw)
+L["warm4_guides"] = [
+    gd(intro="In this box we add 8 and 7.", steps=["8 needs 2 to make 10.", "Take 2 from 7: 5 left.", "10 + 5 = 15."],
+       point="We make 10 first because adding to 10 is easy: 8 + 7 is the same as 10 + 5.", ell="Frame: “8 and 7 make 15.”",
+       tier2="8 and 7 counters on 2 ten frames.", watch="Writing 14. Response: “Count on 7 from 8.”", tools=[{"k": "tenframe", "count": 8, "count2": 7}],
+       support=SUP(["Put 8 counters on a ten frame and 7 on another.", "Move 2 counters to fill the first frame.", "10 and 5: 15."],
+                   ["Draw a number line from 8.", "Jump 2 to 10, then 5 to 15."], "“Make 10 first. 10 and 5 is 15.”",
+                   [{"k": "numberline", "from": 5, "to": 20, "marks": [8, 15], "jumps": [[8, 10, "+2"], [10, 15, "+5"]]}])),
+    gd(intro="In this box we count in 5s.", steps=["Say 5, 10, 15.", "The next 5 is 20."], point="Each step adds 5 more, so 15 and 5 more is 20.",
+       ell="Frame: “After 15 comes 20.”", tier2="Show a hand of 5 fingers for each step.", watch="Writing 16. Response: “We count in 5s.”",
+       tools=[{"k": "hundred", "multiples": 5, "window": [1, 30]}],
+       support=SUP(["Hold up 5 fingers for each count.", "4 hands: 5, 10, 15, 20."], ["Draw a number line in 5s.", "Jump 5, 10, 15, 20."], "“Each jump is 5 more.”",
+                   [{"k": "numberline", "from": 0, "to": 20, "step": 5, "labels": "all", "jumps": [[0, 5, "+5"], [5, 10, "+5"], [10, 15, "+5"], [15, 20, "+5"]]}])),
+    gd(intro="In this box we count the sides of a hexagon.", steps=["Put a finger on one side.", "Count each side once.", "Write 6."],
+       point="A side is a straight edge, so we count each edge once: 6 sides.", ell="Frame: “The shape has 6 sides.”",
+       tier2="Put a straw along each side.", watch="Counting a side twice. Response: “Mark where you start.”", tools=[{"k": "shapes2d", "shape": "hexagon", "show": ["sides"]}],
+       support=SUP(["Use a pattern block hexagon.", "Lay a straw on each side.", "Count the straws: 6."], ["Number each side on the picture.", "The last number is 6."],
+                   "“Count each straight side once: 6.”", [{"k": "shapes2d", "shape": "hexagon", "show": ["sides"]}])),
+    gd(intro="In this box we find 1 quarter shaded.", steps=["Count the equal parts in each shape.", "A has 4 equal parts, 1 shaded.", "Circle A."],
+       point="A quarter is 1 of 4 equal parts, so the shape must have 4 equal parts with 1 shaded. B has 2 parts: that is a half.",
+       ell="Frame: “A has 1 quarter shaded.”", tier2="Fold a paper square into 4 equal parts.", watch="Circling B. Response: “How many equal parts?”",
+       tools=[{"k": "fractionbar", "den": 4, "shaded": 1}],
+       support=SUP(["Fold a paper square in half, then in half again.", "Open it: 4 equal parts.", "Color 1 part: 1 quarter."],
+                   ["Count the parts in A (4) and B (2).", "4 equal parts, 1 shaded: a quarter."], "“A quarter is 1 of 4 equal parts.”",
+                   [{"k": "fractionbar", "den": 4, "shaded": 1}, {"k": "fractionbar", "den": 2, "shaded": 1}])),
+]
