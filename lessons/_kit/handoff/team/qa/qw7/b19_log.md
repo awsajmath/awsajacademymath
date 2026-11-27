@@ -53,3 +53,10 @@
 - answers rechecked (7, full glass, 13, 30; 7 buns, 4 fingers; 10 - 2 = 8, 8 - 3 = 5, 5 - 2 = 3, 3 - 1 = 2, 9 - 4 = 5, 6 - 2 = 4; You Do 3, 2, 7, 6; exit 4): pictures match, no errors; problem tools already pre-loaded; steps already lists
 - practice level checked: warm-up count 7, full, 13 as 10 and 3, after 29 (teen numbers and counting to 30 are taught earlier in PK4): no change
 - audit 0 missing, check_layout 0 FAIL
+
+## PK_Talk_about_time
+- [wording-sped-ell] exit prompt "1. Count your claps. 2. Explain what you did yesterday." (numbered "N. " text, which the player splits) -> "Count your claps. Explain what you did yesterday."
+- [support] support cards on 15 problems + 4 warm4_guides; tools preloaded (timer, tally with the example count, counters / tenframe with each count, numbertrack 1 to 7 week strip marked at Wednesday; warm: numbertrack 5 to 10 with 9 hidden, unitmeasure green 8 / orange 5 pencils, patternmaker AB, tenframe 5 + 1)
+- answers rechecked (9, green pencil, banana, 6; night, 5; jumps / claps any count, yesterday Tuesday / tomorrow Thursday, 8 pom poms, starting timer middle, light toast; You Do finished timer right, 6, dark toast, drawing; exit): no errors; note: the lesson uses a 30-second timer while the I can line says one minute (WRM uses both) -> left
+- practice level checked: warm-up next number 9, longer, AB pattern, 1 more than 5 (PK): no change
+- audit 0 missing, check_layout 0 FAIL
