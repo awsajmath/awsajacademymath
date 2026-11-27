@@ -286,3 +286,82 @@ L["warm4_guides"] = [
        [{"k": "numberline", "from": 10, "to": 20, "marks": [{"at": 11, "show": "?"}], "answer": 11}],
        S(["Lay a ten rod and 1 cube.", "Count: 10, 11."], ["Draw the line 10 to 20.", "Hop 1 mark from 10. Write 11."], "“1 mark after 10 is 11.”", [{"k": "numberline", "from": 10, "to": 20, "jumps": [[10, 11, "+1"]]}])),
 ]
+
+# ---------- best tools (27 Nov, handoff/team/BESTTOOLS.md, PK/K wave): the lesson's own model first (pre-loaded with ----------
+# this problem's numbers), then the concrete or picture bridge, then another view. Planned keys show as "coming soon".
+from lessons import set_best, set_support_tools  # noqa: E402
+set_best(L, {
+    "warm": [
+        [{"k": "objects", "kind": "apple", "n": 9}, {"k": "countmat", "n": 9, "kind": "apple", "layout": "scatter"}, {"k": "tenframe", "count": 9}],
+        [{"k": "unitmeasure", "mode": "height", "items": [{"name": "A", "len": 6, "color": "green"}, {"name": "B", "len": 3, "color": "yellow"}]}, {"k": "matchline", "a": 6, "b": 3, "kind_a": "apple", "kind_b": "apple", "mode": "lengths"}, {"k": "cube", "towers": [6, 3]}],
+        [{"k": "compare", "a": 6, "b": 4}, {"k": "matchline", "a": 6, "b": 4, "kind_a": "apple", "kind_b": "apple", "mode": "objects"}, {"k": "cube", "towers": [6, 4]}],
+        [{"k": "numberline", "from": 10, "to": 20, "marks": [{"at": 11, "show": "?"}], "answer": 11}, {"k": "numbertrack", "from": 10, "to": 20}],
+    ],
+    "prereq": [
+        [{"k": "numbertrack", "from": 15, "to": 18, "hide": [18]}, {"k": "numberline", "from": 15, "to": 18, "labels": "all", "marks": [{"at": 18, "show": "?", "answer": 18}]}, {"k": "numcards", "from": 15, "to": 18, "hide": [18]}],
+        [{"k": "tenframe", "count": 19, "frames": 2}, {"k": "rekenrek", "beads": 20, "show": 19}, {"k": "cube", "n": 19}],
+        [{"k": "bundles", "tens": 1, "ones": 4}, {"k": "base10", "a": 14, "op": "show", "cols": ["T", "O"]}, {"k": "tenframe", "count": 14, "frames": 2}],
+    ],
+    "ido": [
+        [{"k": "bundles", "tens": 2, "ones": 0}, {"k": "base10", "a": 20, "op": "show", "cols": ["T", "O"]}, {"k": "tenframe", "count": 20, "frames": 2}],
+        [{"k": "numbertrack", "from": 32, "to": 27, "hide": [30, 29, 28, 27]}, {"k": "numberline", "from": 27, "to": 32, "labels": "all", "marks": [{"at": 30, "show": "?", "answer": 30}, {"at": 29, "show": "?", "answer": 29}, {"at": 28, "show": "?", "answer": 28}, {"at": 27, "show": "?", "answer": 27}]}, {"k": "numcards", "from": 27, "to": 32, "hide": [30, 29, 28, 27]}],
+    ],
+    "wedo": [
+        [{"k": "hundred", "window": [21, 50], "shade": [24, 29, 39, 40]}, {"k": "numberline", "from": 20, "to": 50, "labels": "all", "step": 1, "marks": [24, 29, 39, 40]}, {"k": "bundles", "tens": 2, "ones": 4}],
+        [{"k": "bundles", "tens": 4, "ones": 1}, {"k": "base10", "a": 41, "op": "show", "cols": ["T", "O"]}, {"k": "tenframe", "count": 41, "frames": 5}],
+        [{"k": "numbertrack", "from": 15, "to": 24, "hide": [15, 16, 17, 18, 22, 23, 24]}, {"k": "numberline", "from": 15, "to": 24, "labels": "all", "marks": [{"at": 15, "show": "?", "answer": 15}, {"at": 16, "show": "?", "answer": 16}, {"at": 17, "show": "?", "answer": 17}, {"at": 18, "show": "?", "answer": 18}, {"at": 22, "show": "?", "answer": 22}, {"at": 23, "show": "?", "answer": 23}, {"at": 24, "show": "?", "answer": 24}]}, {"k": "numcards", "from": 15, "to": 24, "hide": [15, 16, 17, 18, 22, 23, 24]}],
+        [{"k": "numbertrack", "from": 43, "to": 37, "hide": []}, {"k": "numberline", "from": 37, "to": 43, "labels": "all"}, {"k": "numcards", "from": 37, "to": 43}],
+    ],
+    "youdo": [
+        [{"k": "numbertrack", "from": 26, "to": 31, "hide": [28, 29, 30, 31]}, {"k": "numberline", "from": 26, "to": 31, "labels": "all", "marks": [{"at": 28, "show": "?", "answer": 28}, {"at": 29, "show": "?", "answer": 29}, {"at": 30, "show": "?", "answer": 30}, {"at": 31, "show": "?", "answer": 31}]}, {"k": "numcards", "from": 26, "to": 31, "hide": [28, 29, 30, 31]}],
+        [{"k": "numbertrack", "from": 45, "to": 50, "hide": [47, 48, 49]}, {"k": "numberline", "from": 45, "to": 50, "labels": "all", "marks": [{"at": 47, "show": "?", "answer": 47}, {"at": 48, "show": "?", "answer": 48}, {"at": 49, "show": "?", "answer": 49}]}, {"k": "numcards", "from": 45, "to": 50, "hide": [47, 48, 49]}],
+        [{"k": "numbertrack", "from": 28, "to": 23, "hide": [26, 25, 24, 23]}, {"k": "numberline", "from": 23, "to": 28, "labels": "all", "marks": [{"at": 26, "show": "?", "answer": 26}, {"at": 25, "show": "?", "answer": 25}, {"at": 24, "show": "?", "answer": 24}, {"at": 23, "show": "?", "answer": 23}]}, {"k": "numcards", "from": 23, "to": 28, "hide": [26, 25, 24, 23]}],
+        [{"k": "numbertrack", "from": 40, "to": 45, "hide": [40, 44, 45]}, {"k": "numberline", "from": 40, "to": 45, "labels": "all", "marks": [{"at": 40, "show": "?", "answer": 40}, {"at": 44, "show": "?", "answer": 44}, {"at": 45, "show": "?", "answer": 45}]}, {"k": "numcards", "from": 40, "to": 45, "hide": [40, 44, 45]}],
+        [{"k": "numbertrack", "from": 37, "to": 32, "hide": [37, 33, 32]}, {"k": "numberline", "from": 32, "to": 37, "labels": "all", "marks": [{"at": 37, "show": "?", "answer": 37}, {"at": 33, "show": "?", "answer": 33}, {"at": 32, "show": "?", "answer": 32}]}, {"k": "numcards", "from": 32, "to": 37, "hide": [37, 33, 32]}],
+        [{"k": "hundred", "window": [21, 50], "shade": [30, 31, 47, 48, 39, 40]}, {"k": "numberline", "from": 20, "to": 50, "labels": "all", "step": 1, "marks": [30, 31, 47, 48, 39, 40]}, {"k": "bundles", "tens": 3, "ones": 0}],
+        [{"k": "numbertrack", "from": 27, "to": 20, "hide": [27, 26, 25, 22, 21, 20]}, {"k": "numberline", "from": 20, "to": 27, "labels": "all", "marks": [{"at": 27, "show": "?", "answer": 27}, {"at": 26, "show": "?", "answer": 26}, {"at": 25, "show": "?", "answer": 25}, {"at": 22, "show": "?", "answer": 22}, {"at": 21, "show": "?", "answer": 21}, {"at": 20, "show": "?", "answer": 20}]}, {"k": "numcards", "from": 20, "to": 27, "hide": [27, 26, 25, 22, 21, 20]}],
+        [{"k": "hundred", "window": [21, 50], "shade": [21, 29, 36]}, {"k": "numberline", "from": 20, "to": 50, "labels": "all", "step": 1, "marks": [21, 29, 36]}, {"k": "bundles", "tens": 2, "ones": 1}],
+    ],
+    "exit": [
+        [{"k": "numbertrack", "from": 38, "to": 42, "hide": [40, 41]}, {"k": "numberline", "from": 38, "to": 42, "labels": "all", "marks": [{"at": 40, "show": "?", "answer": 40}, {"at": 41, "show": "?", "answer": 41}]}, {"k": "numcards", "from": 38, "to": 42, "hide": [40, 41]}],
+        [{"k": "hundred", "window": [21, 50], "shade": [43, 44, 32, 33]}, {"k": "numberline", "from": 20, "to": 50, "labels": "all", "step": 1, "marks": [43, 44, 32, 33]}, {"k": "bundles", "tens": 4, "ones": 3}],
+    ],
+})
+# support card: (concrete_tool = the virtual twin of the hands-on materials, visual_tool = the picture way)
+set_support_tools(L, {
+    "warm": [
+        ({"k": "countmat", "n": 9, "kind": "counter", "layout": "line"}, {"k": "tenframe", "count": 9}),
+        ({"k": "cube", "towers": [6, 3]}, {"k": "unitmeasure", "mode": "height", "items": [{"name": "A", "len": 6, "color": "green"}, {"name": "B", "len": 3, "color": "yellow"}]}),
+        ({"k": "compare", "a": 6, "b": 4}, {"k": "matchline", "a": 6, "b": 4, "kind_a": "apple", "kind_b": "apple", "mode": "objects"}),
+        ({"k": "bundles", "tens": 0, "ones": 1}, {"k": "numbertrack", "from": 10, "to": 20}),
+    ],
+    "prereq": [
+        ({"k": "tenframe", "count": 15, "frames": 2}, {"k": "numbertrack", "from": 15, "to": 18}),
+        ({"k": "tenframe", "count": 20, "frames": 2}, {"k": "tenframe", "count": 19, "frames": 2}),
+        ({"k": "bundles", "tens": 1, "ones": 4}, {"k": "dotcards", "n": 1, "layout": "line"}),
+    ],
+    "ido": [
+        ({"k": "bundles", "tens": 2, "ones": 0}, {"k": "numbertrack", "from": 18, "to": 23}),
+        ({"k": "bundles", "tens": 3, "ones": 2}, {"k": "numbertrack", "from": 27, "to": 32}),
+    ],
+    "wedo": [
+        ({"k": "numcards", "from": 20, "to": 51}, {"k": "numcards", "from": 23, "to": 41}),
+        ({"k": "bundles", "tens": 4, "ones": 1}, {"k": "dotcards", "n": 4, "layout": "line"}),
+        ({"k": "turns", "start": "up", "turn": "quarter", "dir": "clockwise"}, {"k": "numbertrack", "from": 15, "to": 24, "hide": [15, 16, 17, 18, 22, 23, 24]}),
+        ({"k": "numbertrack", "from": 43, "to": 37, "hide": []}, {"k": "numbertrack", "from": 38, "to": 43}),
+    ],
+    "youdo": [
+        ({"k": "bundles", "tens": 2, "ones": 7}, {"k": "numbertrack", "from": 26, "to": 31, "hide": [28, 29, 30, 31]}),
+        ({"k": "numbertrack", "from": 45, "to": 50, "hide": [47, 48, 49]}, {"k": "numbertrack", "from": 46, "to": 50}),
+        ({"k": "bundles", "tens": 2, "ones": 8}, {"k": "numbertrack", "from": 28, "to": 23, "hide": [26, 25, 24, 23]}),
+        ({"k": "numcards", "from": 40, "to": 45, "hide": [40, 44, 45]}, {"k": "numbertrack", "from": 40, "to": 45, "hide": [40, 44, 45]}),
+        ({"k": "numcards", "from": 32, "to": 37, "hide": [37, 33, 32]}, {"k": "numbertrack", "from": 37, "to": 32, "hide": [37, 33, 32]}),
+        ({"k": "numberline", "from": 20, "to": 50, "labels": "all", "step": 1, "marks": [30, 31, 47, 48, 39, 40]}, {"k": "hundred", "window": [21, 50], "shade": [30, 31, 47, 48, 39, 40]}),
+        ({"k": "numbertrack", "from": 27, "to": 20, "hide": [27, 26, 25, 22, 21, 20]}, {"k": "numberline", "from": 20, "to": 27, "labels": "all", "marks": [{"at": 27, "show": "?", "answer": 27}, {"at": 26, "show": "?", "answer": 26}, {"at": 25, "show": "?", "answer": 25}, {"at": 22, "show": "?", "answer": 22}, {"at": 21, "show": "?", "answer": 21}, {"at": 20, "show": "?", "answer": 20}]}),
+        ({"k": "numberline", "from": 20, "to": 50, "labels": "all", "step": 1, "marks": [21, 29, 36]}, {"k": "hundred", "window": [21, 50], "shade": [21, 29, 36]}),
+    ],
+    "exit": [
+        ({"k": "bundles", "tens": 3, "ones": 9}, {"k": "numbertrack", "from": 38, "to": 42}),
+        ({"k": "numberline", "from": 20, "to": 50, "labels": "all", "step": 1, "marks": [43, 44, 32, 33]}, {"k": "hundred", "window": [21, 50], "shade": [43, 44, 32, 33]}),
+    ],
+})

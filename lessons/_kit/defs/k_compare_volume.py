@@ -275,3 +275,84 @@ L["warm4_guides"] = [
                      visual=["Draw 9 dots and 6 dots in rows.", "Match them 1 to 1.", "Count the dots left over: 3."], say="“9 has 3 more than 6. The difference is 3.”",
                      tools=[{"k": "compare", "a": 9, "b": 6}, {"k": "numbertrack", "from": 0, "to": 10, "marker": 6}])),
 ]
+
+# ---------- best tools (27 Nov, handoff/team/BESTTOOLS.md, PK/K wave): the lesson's own model first (pre-loaded with ----------
+# this problem's numbers), then the concrete or picture bridge, then another view. Planned keys show as "coming soon".
+from lessons import set_best, set_support_tools  # noqa: E402
+set_best(L, {
+    "warm": [
+        [{"k": "dotcards", "n": 6, "layout": "domino", "parts": [3, 3]}, {"k": "flashdots", "n": 6, "style": "tenframe", "seconds": 2, "parts": [3, 3]}, {"k": "tenframe", "count": 6}],
+        [{"k": "jug", "scale": False, "jugs": [0.85]}, {"k": "unitmeasure", "mode": "height", "items": [{"name": "A", "len": 8, "color": "blue"}, {"name": "B", "len": 3, "color": "red"}]}],
+        [{"k": "scale", "mode": "balance", "left": ["ball"], "right": ["cube", "cube", "cube", "cube", "cube", "cube"]}, {"k": "cube", "n": 6}, {"k": "sorter", "items": ["ball", "cube"], "groups": ["heavier", "lighter"]}],
+        [{"k": "barmodel", "mode": "compare", "bars": [{"label": "A", "value": 9}, {"label": "B", "value": 6}], "diff": "?", "answer": 3}, {"k": "tenframe", "count": 3}],
+    ],
+    "prereq": [
+        [{"k": "jug", "scale": False, "jugs": [1]}, {"k": "jug", "value": 10, "max": 10, "step": 1, "unit": "cups"}, {"k": "pour", "containers": ["cup"], "levels": [1], "mode": "scoops", "holds": [10], "scoop": "cup"}],
+        [{"k": "jug", "scale": False, "jugs": [0.15]}, {"k": "jug", "value": 2, "max": 10, "step": 1, "unit": "cups"}, {"k": "pour", "containers": ["cup"], "levels": [0.15], "mode": "scoops", "holds": [2], "scoop": "cup"}],
+        [{"k": "compare", "a": 4, "b": 7}, {"k": "matchline", "a": 4, "b": 7, "kind_a": "apple", "kind_b": "apple", "mode": "objects"}, {"k": "cube", "towers": [4, 7]}],
+    ],
+    "ido": [
+        [{"k": "jug", "scale": False, "jugs": [0.85, 0.3]}, {"k": "pour", "containers": ["jug", "cup"], "levels": [0.85, 0.3], "mode": "pour"}, {"k": "unitmeasure", "mode": "height", "items": [{"name": "A", "len": 8, "color": "blue"}, {"name": "B", "len": 3, "color": "blue"}]}],
+        [{"k": "jug", "scale": False, "jugs": [0.2, 0.7]}, {"k": "pour", "containers": ["jug", "cup"], "levels": [0.2, 0.7], "mode": "pour"}, {"k": "unitmeasure", "mode": "height", "items": [{"name": "A", "len": 2, "color": "blue"}, {"name": "B", "len": 7, "color": "blue"}]}],
+        [{"k": "jug", "scale": False, "jugs": [0.15, 0.5, 1]}, {"k": "pour", "containers": ["cup", "jug", "bucket"], "levels": [0.15, 0.5, 1], "mode": "pour"}, {"k": "jug", "value": 5, "max": 10, "step": 1, "unit": "cups"}],
+    ],
+    "wedo": [
+        [{"k": "jug", "scale": False, "jugs": [0.3, 0.9]}, {"k": "pour", "containers": ["jug", "cup"], "levels": [0.3, 0.9], "mode": "pour"}, {"k": "unitmeasure", "mode": "height", "items": [{"name": "A", "len": 3, "color": "blue"}, {"name": "B", "len": 9, "color": "blue"}]}],
+        [{"k": "jug", "scale": False, "jugs": [0.5, 0.9, 0.2]}, {"k": "pour", "containers": ["cup", "jug", "bucket"], "levels": [0.5, 0.9, 0.2], "mode": "pour"}, {"k": "unitmeasure", "mode": "height", "items": [{"name": "A", "len": 5, "color": "blue"}, {"name": "B", "len": 9, "color": "blue"}, {"name": "C", "len": 2, "color": "blue"}]}],
+        [{"k": "jug", "scale": False, "jugs": [0.5, 0.5]}, {"k": "pour", "containers": ["jug", "cup"], "levels": [0.5, 0.5], "mode": "pour"}, {"k": "jug", "value": 5, "max": 10, "step": 1, "unit": "cups"}],
+        [{"k": "jug", "scale": False, "jugs": [0.8, 0.3]}, {"k": "pour", "containers": ["jug", "cup"], "levels": [0.8, 0.3], "mode": "pour"}, {"k": "unitmeasure", "mode": "height", "items": [{"name": "A", "len": 8, "color": "blue"}, {"name": "B", "len": 3, "color": "blue"}]}],
+    ],
+    "youdo": [
+        [{"k": "jug", "scale": False, "jugs": [0.9, 0.2]}, {"k": "pour", "containers": ["jug", "cup"], "levels": [0.9, 0.2], "mode": "pour"}, {"k": "unitmeasure", "mode": "height", "items": [{"name": "A", "len": 9, "color": "blue"}, {"name": "B", "len": 2, "color": "blue"}]}],
+        [{"k": "jug", "scale": False, "jugs": [0.1, 0.6]}, {"k": "pour", "containers": ["jug", "cup"], "levels": [0.1, 0.6], "mode": "pour"}, {"k": "unitmeasure", "mode": "height", "items": [{"name": "A", "len": 1, "color": "blue"}, {"name": "B", "len": 6, "color": "blue"}]}],
+        [{"k": "jug", "scale": False, "jugs": [1, 0.5, 0.1]}, {"k": "pour", "containers": ["cup", "jug", "bucket"], "levels": [1, 0.5, 0.1], "mode": "pour"}, {"k": "jug", "value": 5, "max": 10, "step": 1, "unit": "cups"}],
+        [{"k": "jug", "scale": False, "jugs": [0.6, 0.15, 0.9]}, {"k": "pour", "containers": ["cup", "jug", "bucket"], "levels": [0.6, 0.15, 0.9], "mode": "pour"}, {"k": "unitmeasure", "mode": "height", "items": [{"name": "A", "len": 6, "color": "blue"}, {"name": "B", "len": 2, "color": "blue"}, {"name": "C", "len": 9, "color": "blue"}]}],
+        [{"k": "jug", "scale": False, "jugs": [0.75, 0.35]}, {"k": "pour", "containers": ["jug", "cup"], "levels": [0.75, 0.35], "mode": "pour"}, {"k": "unitmeasure", "mode": "height", "items": [{"name": "A", "len": 8, "color": "blue"}, {"name": "B", "len": 4, "color": "blue"}]}],
+        [{"k": "jug", "scale": False, "jugs": [0.6, 0.2, 0.9]}, {"k": "pour", "containers": ["cup", "jug", "bucket"], "levels": [0.6, 0.2, 0.9], "mode": "pour"}, {"k": "unitmeasure", "mode": "height", "items": [{"name": "A", "len": 6, "color": "blue"}, {"name": "B", "len": 2, "color": "blue"}, {"name": "C", "len": 9, "color": "blue"}]}],
+        [{"k": "jug", "scale": False, "jugs": [0.6, 0.6]}, {"k": "pour", "containers": ["jug", "cup"], "levels": [0.6, 0.6], "mode": "pour"}, {"k": "jug", "value": 6, "max": 10, "step": 1, "unit": "cups"}],
+        [{"k": "jug", "scale": False, "jugs": [0.3, 0.7]}, {"k": "pour", "containers": ["jug", "cup"], "levels": [0.3, 0.7], "mode": "pour"}, {"k": "unitmeasure", "mode": "height", "items": [{"name": "A", "len": 3, "color": "blue"}, {"name": "B", "len": 7, "color": "blue"}]}],
+    ],
+    "exit": [
+        [{"k": "jug", "scale": False, "jugs": [0.88, 0.12]}, {"k": "pour", "containers": ["jug", "cup"], "levels": [0.88, 0.12], "mode": "pour"}, {"k": "unitmeasure", "mode": "height", "items": [{"name": "A", "len": 9, "color": "blue"}, {"name": "B", "len": 1, "color": "blue"}]}],
+        [{"k": "jug", "scale": False, "jugs": [0.5]}, {"k": "jug", "value": 5, "max": 10, "step": 1, "unit": "cups"}, {"k": "pour", "containers": ["cup"], "levels": [0.5], "mode": "scoops", "holds": [5], "scoop": "cup"}],
+    ],
+})
+# support card: (concrete_tool = the virtual twin of the hands-on materials, visual_tool = the picture way)
+set_support_tools(L, {
+    "warm": [
+        ({"k": "tenframe", "count": 3, "count2": 3}, {"k": "partwhole", "whole": 6, "parts": [3, 3]}),
+        ({"k": "jug", "scale": False, "jugs": [0.85]}, {"k": "unitmeasure", "mode": "height", "items": [{"name": "A", "len": 8, "color": "blue"}, {"name": "B", "len": 3, "color": "red"}]}),
+        ({"k": "scale", "mode": "balance", "left": ["ball"], "right": ["cube", "cube", "cube", "cube", "cube", "cube"]}, {"k": "cube", "n": 6}),
+        ({"k": "cube", "towers": [9, 6]}, {"k": "compare", "a": 9, "b": 6}),
+    ],
+    "prereq": [
+        ({"k": "pour", "containers": ["cup"], "levels": [1], "mode": "scoops", "holds": [10], "scoop": "cup"}, {"k": "jug", "scale": False, "jugs": [1]}),
+        ({"k": "pour", "containers": ["cup"], "levels": [0.15], "mode": "scoops", "holds": [2], "scoop": "cup"}, {"k": "jug", "scale": False, "jugs": [0.15]}),
+        ({"k": "cube", "towers": [4, 7]}, {"k": "compare", "a": 4, "b": 7}),
+    ],
+    "ido": [
+        ({"k": "pour", "containers": ["jug", "cup"], "levels": [0.85, 0.3], "mode": "pour"}, {"k": "jug", "scale": False, "jugs": [0.85, 0.3]}),
+        ({"k": "pour", "containers": ["jug", "cup"], "levels": [0.2, 0.7], "mode": "pour"}, {"k": "jug", "scale": False, "jugs": [0.2, 0.7]}),
+        ({"k": "pour", "containers": ["cup", "jug", "bucket"], "levels": [0.15, 0.5, 1], "mode": "pour"}, {"k": "jug", "scale": False, "jugs": [0.15, 0.5, 1]}),
+    ],
+    "wedo": [
+        ({"k": "pour", "containers": ["jug", "cup"], "levels": [0.3, 0.9], "mode": "pour"}, {"k": "jug", "scale": False, "jugs": [0.3, 0.9]}),
+        ({"k": "pour", "containers": ["cup", "jug", "bucket"], "levels": [0.5, 0.9, 0.2], "mode": "pour"}, {"k": "jug", "scale": False, "jugs": [0.5, 0.9, 0.2]}),
+        ({"k": "pour", "containers": ["jug", "cup"], "levels": [0.5, 0.5], "mode": "pour"}, {"k": "jug", "scale": False, "jugs": [0.5, 0.5]}),
+        ({"k": "pour", "containers": ["jug", "cup"], "levels": [0.8, 0.3], "mode": "pour"}, {"k": "jug", "scale": False, "jugs": [0.8, 0.3]}),
+    ],
+    "youdo": [
+        ({"k": "pour", "containers": ["jug", "cup"], "levels": [0.9, 0.2], "mode": "pour"}, {"k": "jug", "scale": False, "jugs": [0.9, 0.2]}),
+        ({"k": "pour", "containers": ["jug", "cup"], "levels": [0.1, 0.6], "mode": "pour"}, {"k": "jug", "scale": False, "jugs": [0.1, 0.6]}),
+        ({"k": "pour", "containers": ["cup", "jug", "bucket"], "levels": [1, 0.5, 0.1], "mode": "pour"}, {"k": "jug", "scale": False, "jugs": [1, 0.5, 0.1]}),
+        ({"k": "pour", "containers": ["cup", "jug", "bucket"], "levels": [0.6, 0.15, 0.9], "mode": "pour"}, {"k": "jug", "scale": False, "jugs": [0.6, 0.15, 0.9]}),
+        ({"k": "pour", "containers": ["jug", "cup"], "levels": [0.75, 0.35], "mode": "pour"}, {"k": "jug", "scale": False, "jugs": [0.75, 0.35]}),
+        ({"k": "pour", "containers": ["cup", "jug", "bucket"], "levels": [0.6, 0.2, 0.9], "mode": "pour"}, {"k": "jug", "scale": False, "jugs": [0.6, 0.2, 0.9]}),
+        ({"k": "pour", "containers": ["jug", "cup"], "levels": [0.6, 0.6], "mode": "pour"}, {"k": "jug", "scale": False, "jugs": [0.6, 0.6]}),
+        ({"k": "pour", "containers": ["jug", "cup"], "levels": [0.3, 0.7], "mode": "pour"}, {"k": "jug", "scale": False, "jugs": [0.3, 0.7]}),
+    ],
+    "exit": [
+        ({"k": "pour", "containers": ["jug", "cup"], "levels": [0.88, 0.12], "mode": "pour"}, {"k": "jug", "scale": False, "jugs": [0.88, 0.12]}),
+        ({"k": "pour", "containers": ["cup"], "levels": [0.5], "mode": "scoops", "holds": [5], "scoop": "cup"}, {"k": "jug", "scale": False, "jugs": [0.5]}),
+    ],
+})

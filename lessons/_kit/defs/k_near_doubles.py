@@ -281,3 +281,65 @@ L["warm4_guides"] = [
 
 # Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
 L["enrichment"] = "Beyond the Kindergarten CCSS: Near doubles (5 + 6, 7 + 8) is a Grade 1 strategy within 20 (1.OA.C.6); Kindergarten adds within 10."
+
+# ---------- best tools (27 Nov; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------
+# A near double is a double and 1 more: the two rows lined up (counters in rows, the page's picture) first; then the
+# two cube towers side by side (the extra cube sticks out: snap it off, double, put it back); then the number line:
+# a jump of the double and a hop of +1. Within 10 a two-colour domino; past 10 the double ten frame.
+from lessons import set_best, set_support_tools  # noqa: E402
+RW = lambda a, b: {"k": "counters", "n": a + b, "rows": max(a, b)}
+TW = lambda a, b: {"k": "cube", "towers": [a, b]}
+NL = lambda a, b: {"k": "numberline", "from": 0, "to": max(10, a + b + 1), "jumps": [[0, 2 * min(a, b), f"double {min(a, b)}"], [2 * min(a, b), a + b, "+1"]], "marks": [{"at": a + b, "show": "?", "answer": a + b}]}
+DOM = lambda a, b: {"k": "dotcards", "n": a + b, "layout": "domino", "parts": [a, b]}
+TF = lambda a, b: dict({"k": "tenframe", "count": a, "count2": b}, **({"frames": 2} if a + b > 10 else {}))
+V3 = lambda a, b: DOM(a, b) if a + b <= 10 else TF(a, b)
+ND = lambda a, b: [RW(a, b), TW(a, b), NL(a, b)]
+set_best(L, {
+    "warm": [
+        [{"k": "counters", "n": 8, "rows": 4}, {"k": "countmat", "n": 8, "kind": "cube", "layout": "array"}, {"k": "tenframe", "count": 8}],
+        [{"k": "shapes2d", "shapes": ["circle", "square", "triangle"], "show": ["vertices"]}, {"k": "patternblocks", "pieces": ["square", "triangle"]}],
+        [{"k": "hundred", "window": [81, 90], "hide": [90]}, {"k": "bundles", "tens": 8, "ones": 9}, {"k": "numbertrack", "from": 85, "to": 92, "hide": [90], "marker": 89}],
+        [{"k": "bundles", "tens": 5, "ones": 1}, {"k": "compare", "a": 15, "b": 51}, {"k": "hundred", "shade": [15, 51]}],
+    ],
+    "prereq": [
+        [TF(4, 4), TW(4, 4), {"k": "fingers", "n": 8}],
+        [{"k": "numbertrack", "from": 1, "to": 10, "marker": 6, "hide": [7]}, {"k": "cube", "n": 6}, {"k": "numberline", "from": 0, "to": 10, "jumps": [[6, 7, "+1"]]}],
+        [{"k": "numbertrack", "from": 1, "to": 10, "marker": 9, "hide": [8]}, {"k": "cube", "n": 9}, {"k": "numberline", "from": 0, "to": 10, "jumps": [[9, 8, "-1"]]}],
+    ],
+    "ido": [ND(3, 4), [RW(5, 6), TW(5, 6), TF(5, 6)]],
+    "wedo": [
+        ND(2, 3),
+        ND(4, 5),
+        [TW(6, 7), RW(6, 7), NL(6, 7)],
+        [{"k": "cube", "towers": [3, 4]}, DOM(3, 4), {"k": "compare", "a": 3, "b": 4}],
+    ],
+    "youdo": [
+        [RW(1, 2), TW(1, 2), DOM(1, 2)],
+        ND(3, 2),
+        ND(5, 4),
+        [RW(8, 9), TW(8, 9), TF(8, 9)],
+        [TW(2, 3), TW(6, 7), DOM(1, 4)],
+        [RW(7, 6), TW(7, 6), NL(7, 6)],
+        [RW(9, 10), TW(9, 10), TF(9, 10)],
+        [TW(7, 8), TF(7, 8), NL(7, 8)],
+    ],
+    "exit": [
+        [RW(7, 8), TW(7, 8), NL(7, 8)],
+        [TW(4, 5), DOM(4, 5), NL(4, 5)],
+    ],
+})
+set_support_tools(L, {
+    "warm": [
+        ({"k": "counters", "n": 8, "rows": 4}, {"k": "dotcards", "n": 8, "layout": "line"}),
+        ({"k": "patternblocks", "pieces": ["square", "triangle"]}, {"k": "shapes2d", "shapes": ["circle", "square", "triangle"], "show": ["vertices"]}),
+        ({"k": "bundles", "tens": 8, "ones": 9}, {"k": "hundred", "window": [81, 90], "hide": [90]}),
+        ({"k": "bundles", "tens": 5, "ones": 1}, {"k": "compare", "a": 15, "b": 51}),
+    ],
+    "prereq": [(TF(4, 4), RW(4, 4)), ({"k": "cube", "n": 6}, {"k": "numbertrack", "from": 5, "to": 8, "marker": 6}),
+               ({"k": "cube", "n": 9}, {"k": "numbertrack", "from": 7, "to": 10, "marker": 9})],
+    "ido": [(TW(3, 4), RW(3, 4)), (TW(5, 6), RW(5, 6))],
+    "wedo": [(TW(2, 3), RW(2, 3)), (TW(4, 5), RW(4, 5)), (TW(6, 7), RW(6, 7)), (TW(3, 4), DOM(3, 4))],
+    "youdo": [(TW(1, 2), RW(1, 2)), (TW(3, 2), RW(3, 2)), (TW(5, 4), RW(5, 4)), (TW(8, 9), RW(8, 9)),
+              ([TW(2, 3), TW(6, 7)], [DOM(2, 3), RW(6, 7)]), (TW(7, 6), RW(7, 6)), (TW(9, 10), RW(9, 10)), (TW(7, 8), RW(7, 8))],
+    "exit": [(TW(7, 8), RW(7, 8)), (TW(4, 5), RW(4, 5))],
+})

@@ -327,3 +327,44 @@ L["warm4_guides"] = [
         support=dict(concrete=["Put out 6 ten rods.", "Touch each rod and say 10, 20, 30, 40, 50, 60."], visual=["Write 10 on each rod.", "Count in 10s: 60."],
                      say="“6 tens is 60.”", tools=[{"k": "bundles", "tens": 6, "ones": 0}, {"k": "hundred", "window": [1, 60], "multiples": 10}])),
 ]
+
+# ---------- best tools (27 Nov; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------
+# A number sentence says a part-whole: the part-whole model (the lesson's model: part + part = whole, or whole = part +
+# part) first; the two parts in two colours on a ten frame (count all for the whole) second; the balance (planned
+# equationbalance: = means "the same as", so 9 = 5 + 4 and 5 + 4 = 9 both balance, 2 + 5 = 8 does not) third.
+from lessons import set_best, set_support_tools  # noqa: E402
+PW = lambda w, a, b, **k: dict({"k": "partwhole", "whole": w, "parts": [a, b]}, **k)
+TF = lambda a, b: {"k": "tenframe", "count": a, "count2": b}
+EB = lambda l, r: {"k": "equationbalance", "left": l, "right": r, "show": "cubes"}
+PM = lambda w, a, b, **k: dict({"k": "partmat", "whole": w, "parts": [a, b], "start": "parts"}, **k)
+NS = lambda a, b, whole_first=False: [PW("?", a, b, answer=a + b), TF(a, b), EB(f"{a + b}", f"{a} + {b}") if whole_first else EB(f"{a} + {b}", f"{a + b}")]
+set_best(L, {
+    "warm": [
+        [{"k": "countmat", "n": 6, "kind": "apple", "layout": "line"}, {"k": "objects", "kind": "apple", "n": 6}, {"k": "tenframe", "count": 6}],
+        [{"k": "shapes2d", "shapes": ["circle", "triangle", "square"], "show": ["sides"], "hideNames": True}, {"k": "patternblocks", "pieces": ["triangle", "square"]}],
+        [{"k": "hundred", "window": [11, 60], "shade": [20, 30, 40], "hide": [50]}, {"k": "bundles", "tens": 5, "ones": 0}, {"k": "numberline", "from": 0, "to": 60, "step": 10, "labels": "all", "marks": [20, 30, 40, {"at": 50, "show": "?", "answer": 50}]}],
+        [{"k": "bundles", "tens": 6, "ones": 0}, {"k": "hundred", "window": [1, 60], "multiples": 10}, {"k": "rod", "n": 6}],
+    ],
+    "prereq": [
+        [PW(5, 2, "?", answer=3), TF(2, 3), PM(5, 2, 3, start="whole", hide="part")],
+        [{"k": "tenframe", "count": 5}, {"k": "countmat", "n": 5, "kind": "counter", "layout": "scatter"}, {"k": "counters", "n": 5}],
+        [{"k": "counters", "n": 4}, {"k": "fingers", "n": 4}, EB("4", "4")],
+    ],
+    "ido": [[PW(3, 2, 1), TF(2, 1), EB("2 + 1", "3")], [PW(9, 5, 4), TF(5, 4), EB("9", "5 + 4")]],
+    "wedo": [NS(2, 3), [PW(7, 1, 6), EB("1", "6 + 7"), TF(1, 6)], [PW(4, "?", "?", answers=[3, 1]), {"k": "counters", "n": 4, "rows": 4}, PM(4, 3, 1, start="whole")]],
+    "youdo": [NS(4, 1), NS(2, 4), NS(6, 3, True), [PW("?", 9, 0, answer=9), {"k": "tenframe", "count": 9}, EB("9 + 0", "9")], [PW("?", 2, 5, answer=7), EB("2 + 5", "8"), TF(2, 5)]],
+    "exit": [NS(3, 4), [PW(9, "?", 2, answer=7), TF(7, 2), EB("9", "? + 2")]],
+})
+set_support_tools(L, {
+    "warm": [
+        ({"k": "tenframe", "count": 6}, {"k": "objects", "kind": "apple", "n": 6}),
+        ({"k": "patternblocks", "pieces": ["triangle", "square"]}, {"k": "shapes2d", "shapes": ["circle", "triangle", "square"], "show": ["sides"]}),
+        ({"k": "bundles", "tens": 5, "ones": 0}, {"k": "hundred", "window": [11, 60], "shade": [20, 30, 40, 50]}),
+        ({"k": "bundles", "tens": 6, "ones": 0}, {"k": "hundred", "window": [1, 60], "multiples": 10}),
+    ],
+    "prereq": [(PM(5, 3, 2), PW(5, 3, 2)), ({"k": "counters", "n": 5}, {"k": "tenframe", "count": 5}), ({"k": "counters", "n": 4}, {"k": "fingers", "n": 4})],
+    "ido": [(PM(3, 2, 1), PW(3, 2, 1)), (PM(9, 5, 4), PW(9, 5, 4))],
+    "wedo": [(PM(5, 2, 3), PW(5, 2, 3)), (PM(7, 1, 6), PW(7, 1, 6)), ({"k": "counters", "n": 4, "rows": 4}, PW(4, "?", "?"))],
+    "youdo": [(PM(5, 4, 1), PW(5, 4, 1)), (PM(6, 2, 4), PW(6, 2, 4)), (PM(9, 6, 3), PW(9, 6, 3)), (PM(9, 9, 0), PW(9, 9, 0)), (PM(7, 2, 5), PW(7, 2, 5))],
+    "exit": [(PM(7, 3, 4), PW(7, 3, 4)), (PM(9, 7, 2), PW(9, 7, 2))],
+})

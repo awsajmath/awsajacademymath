@@ -261,3 +261,80 @@ L["warm4_guides"] = [
 
 # Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
 L["enrichment"] = "Beyond the Kindergarten CCSS: Telling and measuring time is Grade 1 (1.MD.B.3); minutes and seconds as units are later (3.MD.A.1, 4.MD.A.1)."
+
+# ---------- best tools (27 Nov, handoff/team/BESTTOOLS.md, PK/K wave): the lesson's own model first (pre-loaded with ----------
+# this problem's numbers), then the concrete or picture bridge, then another view. Planned keys show as "coming soon".
+from lessons import set_best, set_support_tools  # noqa: E402
+set_best(L, {
+    "warm": [
+        [{"k": "numberline", "from": 0, "to": 10, "jumps": [[4, 5, "+1"], [5, 6, "+1"], [6, 7, "+1"]]}, {"k": "numbertrack", "from": 0, "to": 10}, {"k": "tenframe", "count": 10}],
+        [{"k": "numbertrack", "from": 10, "to": 20, "hide": [15]}, {"k": "numberline", "from": 10, "to": 20, "labels": "all", "marks": [{"at": 15, "show": "?", "answer": 15}]}, {"k": "numcards", "from": 10, "to": 20, "hide": [15]}],
+        [{"k": "clock", "time": "3:00"}, {"k": "tenframe", "count": 3}],
+        [{"k": "bundles", "tens": 1, "ones": 4}, {"k": "base10", "a": 14, "op": "show", "cols": ["T", "O"]}, {"k": "tenframe", "count": 14, "frames": 2}],
+    ],
+    "prereq": [
+        [{"k": "sequencecards", "cards": ["breakfast", "lunch"], "order": [0, 1], "slots": ["First", "Then"], "mode": "order"}, {"k": "clock", "time": "7:00"}, {"k": "clock", "time": "12:00"}],
+        [{"k": "numbertrack", "from": 1, "to": 10}, {"k": "numberline", "from": 1, "to": 10, "labels": "all"}, {"k": "numcards", "from": 1, "to": 10}],
+        [{"k": "clock", "time": "3:00"}, {"k": "timer"}, {"k": "sorter", "items": ["clap", "blink", "brush teeth", "eat lunch", "sleep", "school day"], "groups": ["seconds", "minutes", "hours"]}],
+    ],
+    "ido": [
+        [{"k": "sorter", "items": ["clap", "blink", "brush teeth", "eat lunch", "sleep", "school day"], "groups": ["seconds", "minutes", "hours"]}, {"k": "timer"}, {"k": "clock", "time": "8:00", "to": "9:00"}],
+        [{"k": "timer"}, {"k": "clock", "time": "8:00", "to": "9:00"}, {"k": "sorter", "items": ["clap", "blink", "brush teeth", "eat lunch", "sleep", "school day"], "groups": ["seconds", "minutes", "hours"]}],
+    ],
+    "wedo": [
+        [{"k": "sorter", "items": ["clap", "blink", "brush teeth", "eat lunch", "sleep", "school day"], "groups": ["seconds", "minutes", "hours"]}, {"k": "clock", "time": "8:00", "label": "Clock: bedtime"}, {"k": "timer"}],
+        [{"k": "sorter", "items": ["clap", "blink", "brush teeth", "eat lunch", "sleep", "school day"], "groups": ["seconds", "minutes", "hours"]}, {"k": "timer"}, {"k": "clock", "time": "8:00", "to": "9:00"}],
+        [{"k": "timer", "label": "Timer: 1 minute"}, {"k": "clock", "time": "8:00", "to": "9:00"}, {"k": "sorter", "items": ["clap", "blink", "brush teeth", "eat lunch", "sleep", "school day"], "groups": ["seconds", "minutes", "hours"]}],
+        [{"k": "datatable", "cols": ["Name", "Seconds"], "rows": ["Ali", "Sara"], "data": [[9], [12]], "title": "Race times"}, {"k": "barchart", "cats": ["Ali", "Sara"], "vals": [9, 12], "step": 2, "title": "Seconds"}, {"k": "timer"}],
+    ],
+    "youdo": [
+        [{"k": "sorter", "items": ["clap", "blink", "brush teeth", "eat lunch", "sleep", "school day"], "groups": ["seconds", "minutes", "hours"]}, {"k": "timer", "label": "Timer"}, {"k": "clock", "time": "8:00", "to": "9:00"}],
+        [{"k": "sorter", "items": ["clap", "blink", "brush teeth", "eat lunch", "sleep", "school day"], "groups": ["seconds", "minutes", "hours"]}, {"k": "clock", "time": "7:00", "label": "Clock: school starts"}, {"k": "timer"}],
+        [{"k": "sorter", "items": ["clap", "blink", "brush teeth", "eat lunch", "sleep", "school day"], "groups": ["seconds", "minutes", "hours"]}, {"k": "clock", "time": "12:00", "to": "12:20"}, {"k": "timer"}],
+        [{"k": "timer"}, {"k": "clock", "time": "8:00", "to": "9:00"}, {"k": "sorter", "items": ["clap", "blink", "brush teeth", "eat lunch", "sleep", "school day"], "groups": ["seconds", "minutes", "hours"]}],
+        [{"k": "timer"}, {"k": "numberline", "from": 0, "to": 20, "labels": "all", "marks": [{"at": 12, "show": "?", "answer": 12}]}, {"k": "tenframe", "count": 12, "frames": 2}],
+        [{"k": "datatable", "cols": ["Name", "Seconds"], "rows": ["Ali", "Sara", "Omar"], "data": [[24], [9], [12]], "title": "Race times"}, {"k": "barchart", "cats": ["Ali", "Sara", "Omar"], "vals": [24, 9, 12], "step": 2, "title": "Seconds"}, {"k": "timer"}],
+        [{"k": "sorter", "items": ["clap", "blink", "brush teeth", "eat lunch", "sleep", "school day"], "groups": ["seconds", "minutes", "hours"]}, {"k": "timer", "label": "Timer"}, {"k": "clock", "time": "8:00", "to": "9:00"}],
+    ],
+    "exit": [
+        [{"k": "sorter", "items": ["clap", "blink", "brush teeth", "eat lunch", "sleep", "school day"], "groups": ["seconds", "minutes", "hours"]}, {"k": "timer", "label": "Timer"}, {"k": "clock", "time": "8:00", "to": "9:00"}],
+        [{"k": "timer", "label": "Timer: 1 minute"}, {"k": "clock", "time": "8:00", "to": "9:00"}, {"k": "sorter", "items": ["clap", "blink", "brush teeth", "eat lunch", "sleep", "school day"], "groups": ["seconds", "minutes", "hours"]}],
+    ],
+})
+# support card: (concrete_tool = the virtual twin of the hands-on materials, visual_tool = the picture way)
+set_support_tools(L, {
+    "warm": [
+        ({"k": "tenframe", "count": 4, "count2": 3}, {"k": "dotcards", "n": 4, "layout": "line", "parts": [4, 3]}),
+        ({"k": "numbertrack", "from": 12, "to": 14}, {"k": "numbertrack", "from": 10, "to": 20, "hide": [15]}),
+        ({"k": "clock", "time": "3:00"}, {"k": "tenframe", "count": 3}),
+        ({"k": "bundles", "tens": 1, "ones": 4}, {"k": "base10", "a": 14, "op": "show", "cols": ["T", "O"]}),
+    ],
+    "prereq": [
+        ({"k": "numcards", "from": 2, "to": 4}, {"k": "sequencecards", "cards": ["breakfast", "lunch"], "order": [0, 1], "slots": ["First", "Then"], "mode": "order"}),
+        ({"k": "numbertrack", "from": 7, "to": 9}, {"k": "numbertrack", "from": 1, "to": 10}),
+        ({"k": "clock", "time": "3:00"}, {"k": "timer"}),
+    ],
+    "ido": [
+        ({"k": "numcards", "from": 0, "to": 4}, {"k": "sorter", "items": ["clap", "blink", "brush teeth", "eat lunch", "sleep", "school day"], "groups": ["seconds", "minutes", "hours"]}),
+        ({"k": "clock", "time": "8:00", "to": "9:00"}, {"k": "timer"}),
+    ],
+    "wedo": [
+        ({"k": "numcards", "from": 2, "to": 4}, {"k": "sorter", "items": ["clap", "blink", "brush teeth", "eat lunch", "sleep", "school day"], "groups": ["seconds", "minutes", "hours"]}),
+        ({"k": "numcards", "from": 0, "to": 4}, {"k": "sorter", "items": ["clap", "blink", "brush teeth", "eat lunch", "sleep", "school day"], "groups": ["seconds", "minutes", "hours"]}),
+        ({"k": "clock", "time": "8:00", "to": "9:00"}, {"k": "timer", "label": "Timer: 1 minute"}),
+        ({"k": "cube", "towers": [9, 12]}, {"k": "numbertrack", "from": 0, "to": 12}),
+    ],
+    "youdo": [
+        ({"k": "numcards", "from": 0, "to": 4}, {"k": "sorter", "items": ["clap", "blink", "brush teeth", "eat lunch", "sleep", "school day"], "groups": ["seconds", "minutes", "hours"]}),
+        ({"k": "numcards", "from": 2, "to": 4}, {"k": "sorter", "items": ["clap", "blink", "brush teeth", "eat lunch", "sleep", "school day"], "groups": ["seconds", "minutes", "hours"]}),
+        ({"k": "numcards", "from": 2, "to": 4}, {"k": "sorter", "items": ["clap", "blink", "brush teeth", "eat lunch", "sleep", "school day"], "groups": ["seconds", "minutes", "hours"]}),
+        ({"k": "clock", "time": "8:00", "to": "9:00"}, {"k": "dotcards", "n": 1, "layout": "line"}),
+        ({"k": "countmat", "n": 12, "kind": "star", "layout": "scatter"}, {"k": "timer"}),
+        ({"k": "cube", "towers": [9, 12]}, {"k": "numbertrack", "from": 0, "to": 25}),
+        ({"k": "timer", "label": "Timer"}, {"k": "sorter", "items": ["clap", "blink", "brush teeth", "eat lunch", "sleep", "school day"], "groups": ["seconds", "minutes", "hours"]}),
+    ],
+    "exit": [
+        ({"k": "numcards", "from": 2, "to": 21}, {"k": "sorter", "items": ["clap", "blink", "brush teeth", "eat lunch", "sleep", "school day"], "groups": ["seconds", "minutes", "hours"]}),
+        ({"k": "clock", "time": "8:00", "to": "9:00"}, {"k": "dotcards", "n": 6, "layout": "line"}),
+    ],
+})

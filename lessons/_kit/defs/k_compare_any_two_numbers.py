@@ -262,3 +262,84 @@ L["warm4_guides"] = [
 
 # Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
 L["enrichment"] = "Beyond the Kindergarten CCSS: Comparing 2-digit numbers is Grade 1 (1.NBT.B.3); Kindergarten compares numbers to 10 (K.CC.C.7)."
+
+# ---------- best tools (27 Nov, handoff/team/BESTTOOLS.md, PK/K wave): the lesson's own model first (pre-loaded with ----------
+# this problem's numbers), then the concrete or picture bridge, then another view. Planned keys show as "coming soon".
+from lessons import set_best, set_support_tools  # noqa: E402
+set_best(L, {
+    "warm": [
+        [{"k": "objects", "kind": "apple", "n": 7}, {"k": "countmat", "n": 7, "kind": "apple", "layout": "scatter"}, {"k": "tenframe", "count": 7}],
+        [{"k": "numbertrack", "from": 56, "to": 63, "hide": [59], "marker": 60}, {"k": "base10", "a": 60, "op": "show", "cols": ["T", "O"]}, {"k": "bundles", "tens": 6, "ones": 0}],
+        [{"k": "shapes2d", "shapes": ["square", "circle", "triangle"]}, {"k": "geoboard", "size": 5, "shapes": [[[0, 0], [4, 0], [2, 3]]], "show": ["sides", "vertices"]}, {"k": "patternblocks", "pieces": ["triangle"]}],
+        [{"k": "tenframe", "count": 7}, {"k": "dotcards", "n": 7, "layout": "frame"}, {"k": "rekenrek", "beads": 20, "show": 7}],
+    ],
+    "prereq": [
+        [{"k": "compare", "a": 34, "b": 36}, {"k": "base10", "a": 34, "b": 36, "op": "show", "cols": ["T", "O"]}, {"k": "numberline", "from": 0, "to": 40, "labels": "all", "step": 10, "marks": [34, 36]}],
+        [{"k": "bundles", "tens": 5, "ones": 0}, {"k": "base10", "a": 50, "op": "show", "cols": ["T", "O"]}, {"k": "tenframe", "count": 50, "frames": 5}],
+        [{"k": "compare", "a": 8, "b": 3}, {"k": "matchline", "a": 8, "b": 3, "kind_a": "apple", "kind_b": "apple", "mode": "towers"}, {"k": "cube", "towers": [8, 3]}],
+    ],
+    "ido": [
+        [{"k": "compare", "a": 40, "b": 70}, {"k": "base10", "a": 40, "b": 70, "op": "show", "cols": ["T", "O"]}, {"k": "numberline", "from": 0, "to": 100, "labels": "all", "step": 10, "marks": [40, 70]}],
+        [{"k": "compare", "a": 55, "b": 44}, {"k": "base10", "a": 55, "b": 44, "op": "show", "cols": ["T", "O"]}, {"k": "numberline", "from": 0, "to": 100, "labels": "all", "step": 10, "marks": [55, 44]}],
+        [{"k": "compare", "a": 79, "b": 93}, {"k": "base10", "a": 79, "b": 93, "op": "show", "cols": ["T", "O"]}, {"k": "numberline", "from": 0, "to": 100, "labels": "all", "step": 10, "marks": [79, 93]}],
+    ],
+    "wedo": [
+        [{"k": "compare", "a": 19, "b": 41}, {"k": "base10", "a": 19, "b": 41, "op": "show", "cols": ["T", "O"]}, {"k": "numberline", "from": 0, "to": 50, "labels": "all", "step": 10, "marks": [19, 41]}],
+        [{"k": "compare", "a": 75, "b": 68}, {"k": "base10", "a": 75, "b": 68, "op": "show", "cols": ["T", "O"]}, {"k": "numberline", "from": 0, "to": 100, "labels": "all", "step": 10, "marks": [75, 68]}],
+        [{"k": "compare", "a": 19, "b": 41}, {"k": "base10", "a": 19, "b": 41, "op": "show", "cols": ["T", "O"]}, {"k": "numberline", "from": 0, "to": 50, "labels": "all", "step": 10, "marks": [19, 41]}],
+        [{"k": "compare", "a": 51, "b": 24}, {"k": "base10", "a": 51, "b": 24, "op": "show", "cols": ["T", "O"]}, {"k": "numberline", "from": 0, "to": 100, "labels": "all", "step": 10, "marks": [51, 24]}],
+    ],
+    "youdo": [
+        [{"k": "compare", "a": 30, "b": 60}, {"k": "base10", "a": 30, "b": 60, "op": "show", "cols": ["T", "O"]}, {"k": "numberline", "from": 0, "to": 100, "labels": "all", "step": 10, "marks": [30, 60]}],
+        [{"k": "compare", "a": 37, "b": 52}, {"k": "base10", "a": 37, "b": 52, "op": "show", "cols": ["T", "O"]}, {"k": "numberline", "from": 0, "to": 100, "labels": "all", "step": 10, "marks": [37, 52]}],
+        [{"k": "compare", "a": 26, "b": 62}, {"k": "base10", "a": 26, "b": 62, "op": "show", "cols": ["T", "O"]}, {"k": "numberline", "from": 0, "to": 100, "labels": "all", "step": 10, "marks": [26, 62]}],
+        [{"k": "compare", "a": 48, "b": 89}, {"k": "base10", "a": 48, "b": 89, "op": "show", "cols": ["T", "O"]}, {"k": "numberline", "from": 0, "to": 100, "labels": "all", "step": 10, "marks": [48, 89]}],
+        [{"k": "compare", "a": 100, "b": 99}, {"k": "base10", "a": 100, "b": 99, "op": "show", "cols": ["T", "O"]}, {"k": "numberline", "from": 0, "to": 100, "labels": "all", "step": 10, "marks": [100, 99]}],
+        [{"k": "hundred", "shade": [45]}, {"k": "numberline", "from": 0, "to": 100, "labels": "all", "step": 10, "marks": [45]}, {"k": "bundles", "tens": 4, "ones": 5}],
+        [{"k": "compare", "a": 62, "b": 50}, {"k": "base10", "a": 62, "b": 50, "op": "show", "cols": ["T", "O"]}, {"k": "numberline", "from": 0, "to": 100, "labels": "all", "step": 10, "marks": [62, 50]}],
+        [{"k": "hundred", "shade": [48, 61]}, {"k": "numberline", "from": 0, "to": 100, "labels": "all", "step": 10, "marks": [48, 61]}, {"k": "bundles", "tens": 4, "ones": 8}],
+    ],
+    "exit": [
+        [{"k": "compare", "a": 90, "b": 20}, {"k": "base10", "a": 90, "b": 20, "op": "show", "cols": ["T", "O"]}, {"k": "numberline", "from": 0, "to": 100, "labels": "all", "step": 10, "marks": [90, 20]}],
+        [{"k": "compare", "a": 61, "b": 59}, {"k": "base10", "a": 61, "b": 59, "op": "show", "cols": ["T", "O"]}, {"k": "numberline", "from": 0, "to": 100, "labels": "all", "step": 10, "marks": [61, 59]}],
+    ],
+})
+# support card: (concrete_tool = the virtual twin of the hands-on materials, visual_tool = the picture way)
+set_support_tools(L, {
+    "warm": [
+        ({"k": "cube", "n": 7}, {"k": "counters", "n": 7}),
+        ({"k": "base10", "a": 60, "op": "show", "cols": ["T", "O"]}, {"k": "numbertrack", "from": 57, "to": 62, "marker": 60}),
+        ({"k": "shapes2d", "shapes": ["square", "circle", "triangle"]}, {"k": "geoboard", "size": 5, "shapes": [[[0, 0], [4, 0], [2, 3]]], "show": ["sides", "vertices"]}),
+        ({"k": "tenframe", "count": 4}, {"k": "partwhole", "whole": 7, "parts": [4, 3]}),
+    ],
+    "prereq": [
+        ({"k": "base10", "a": 34, "b": 36, "op": "show", "cols": ["T", "O"]}, {"k": "compare", "a": 34, "b": 36}),
+        ({"k": "bundles", "tens": 5, "ones": 0}, {"k": "base10", "a": 50, "op": "show", "cols": ["T", "O"]}),
+        ({"k": "geoboard", "size": 5, "shapes": [[[0, 0], [3, 0], [3, 3], [0, 3]]], "show": ["sides", "vertices"]}, {"k": "compare", "a": 8, "b": 3}),
+    ],
+    "ido": [
+        ({"k": "base10", "a": 40, "b": 70, "op": "show", "cols": ["T", "O"]}, {"k": "compare", "a": 40, "b": 70}),
+        ({"k": "base10", "a": 55, "b": 44, "op": "show", "cols": ["T", "O"]}, {"k": "compare", "a": 55, "b": 44}),
+        ({"k": "base10", "a": 79, "b": 93, "op": "show", "cols": ["T", "O"]}, {"k": "numberline", "from": 0, "to": 100, "labels": "all", "step": 10, "marks": [79, 93]}),
+    ],
+    "wedo": [
+        ({"k": "base10", "a": 19, "b": 41, "op": "show", "cols": ["T", "O"]}, {"k": "compare", "a": 19, "b": 41}),
+        ({"k": "base10", "a": 75, "b": 68, "op": "show", "cols": ["T", "O"]}, {"k": "hundred", "shade": [68, 75, 86]}),
+        ({"k": "base10", "a": 19, "b": 41, "op": "show", "cols": ["T", "O"]}, {"k": "compare", "a": 19, "b": 41}),
+        ({"k": "base10", "a": 51, "b": 24, "op": "show", "cols": ["T", "O"]}, {"k": "compare", "a": 51, "b": 24}),
+    ],
+    "youdo": [
+        ({"k": "base10", "a": 30, "b": 60, "op": "show", "cols": ["T", "O"]}, {"k": "compare", "a": 30, "b": 60}),
+        ({"k": "base10", "a": 37, "b": 52, "op": "show", "cols": ["T", "O"]}, {"k": "compare", "a": 37, "b": 52}),
+        ({"k": "base10", "a": 26, "b": 62, "op": "show", "cols": ["T", "O"]}, {"k": "compare", "a": 26, "b": 62}),
+        ({"k": "base10", "a": 48, "b": 89, "op": "show", "cols": ["T", "O"]}, {"k": "hundred", "shade": [48, 84, 89, 90]}),
+        ({"k": "base10", "a": 100, "b": 99, "op": "show", "cols": ["T", "O"]}, {"k": "compare", "a": 100, "b": 99}),
+        ({"k": "numberline", "from": 0, "to": 100, "labels": "all", "step": 10, "marks": [45]}, {"k": "hundred", "shade": [45]}),
+        ({"k": "base10", "a": 62, "b": 50, "op": "show", "cols": ["T", "O"]}, {"k": "compare", "a": 62, "b": 50}),
+        ({"k": "hundred", "shade": [48, 61]}, {"k": "numberline", "from": 0, "to": 100, "labels": "all", "step": 10, "marks": [48, 61]}),
+    ],
+    "exit": [
+        ({"k": "base10", "a": 90, "b": 20, "op": "show", "cols": ["T", "O"]}, {"k": "compare", "a": 90, "b": 20}),
+        ({"k": "base10", "a": 61, "b": 59, "op": "show", "cols": ["T", "O"]}, {"k": "compare", "a": 61, "b": 59}),
+    ],
+})

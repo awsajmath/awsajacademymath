@@ -274,3 +274,54 @@ L["warm4_guides"] = [
 
 # Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
 L["enrichment"] = "Beyond the Kindergarten CCSS: Equal groups are the start of multiplication (2.OA.C.4, 3.OA.A.1); not in the Kindergarten CCSS."
+
+# ---------- best tools (27 Nov; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------
+# Equal groups have the same number in each group, however they look: the plates (equal groups, the page's picture)
+# first when they are equal; each plate's counters lined up as a cube tower (towers the same height = equal; the
+# "line them up in rows" move) second; the array of those rows or counting the groups in steps third. Unequal groups:
+# the towers first (one is a different height), then the fair-share mode (planned sharemat) that evens them out.
+from lessons import set_best, set_support_tools  # noqa: E402
+EG = lambda g, e, item="counters": {"k": "equalgroups", "groups": g, "each": e, "total": g * e, "item": item}
+TW = lambda *s: {"k": "cube", "towers": list(s)}
+FAIR = lambda *s: {"k": "sharemat", "mode": "fair", "start": list(s), "total": sum(s), "groups": len(s), "item": "counter"}
+AR = lambda g, e: {"k": "array", "rows": g, "cols": e}
+YES = lambda g, e, item="counters": [EG(g, e, item), TW(*[e] * g), AR(g, e)]
+NO = lambda *s: [TW(*s), FAIR(*s), {"k": "counters", "n": sum(s), "rows": max(s)}]
+set_best(L, {
+    "warm": [
+        [{"k": "hundred", "end": 20, "multiples": 5}, {"k": "fingers", "n": 10}, {"k": "numberline", "from": 0, "to": 20, "step": 5, "jumps": [[0, 5, "+5"], [5, 10, "+5"], [10, 15, "+5"], [15, 20, "+5"]]}],
+        [{"k": "tenframe", "count": 4, "count2": 4, "frames": 1}, TW(4, 4), {"k": "fingers", "n": 8}],
+        [{"k": "shapes2d", "shapes": ["square", "circle", "triangle"], "show": ["vertices"]}, {"k": "patternblocks", "pieces": ["square", "triangle"]}],
+        [{"k": "bundles", "tens": 1, "ones": 2}, {"k": "compare", "a": 12, "b": 21}, {"k": "hundred", "shade": [12, 21], "window": [1, 30]}],
+    ],
+    "prereq": [
+        [{"k": "countmat", "n": 4, "kind": "cube", "layout": "ring"}, {"k": "counters", "n": 4}, {"k": "dotcards", "n": 4, "layout": "dice"}],
+        [{"k": "matchline", "a": 5, "b": 3, "kind_a": "counter", "kind_b": "counter", "spread": "even"}, {"k": "compare", "a": 5, "b": 3}, TW(5, 3)],
+        [TW(3, 3), {"k": "matchline", "a": 3, "b": 3, "kind_a": "counter", "kind_b": "counter", "spread": "even"}, {"k": "compare", "a": 3, "b": 3}],
+    ],
+    "ido": [NO(4, 4, 4, 3), YES(3, 6)],
+    "wedo": [YES(4, 2, "balls"), NO(3, 4, 3), YES(3, 4), [TW(3, 3, 2), FAIR(3, 3, 2), EG(3, 3)]],
+    "youdo": [
+        YES(3, 5), YES(3, 3, "stars"), NO(2, 2, 3), YES(5, 4),
+        [EG(2, 3), TW(3, 3), {"k": "cube", "towers": [2, 3]}],
+        [EG(3, 2), TW(2, 2, 2), {"k": "counters", "n": 6, "rows": 2}],
+        YES(3, 5),
+        [{"k": "fingers", "n": 10}, EG(2, 5), TW(5, 5)],
+    ],
+    "exit": [NO(5, 4, 5), YES(2, 4, "balls")],
+})
+set_support_tools(L, {
+    "warm": [
+        ({"k": "fingers", "n": 10}, {"k": "array", "rows": 4, "cols": 5}),
+        ({"k": "tenframe", "count": 4, "count2": 4, "frames": 1}, {"k": "dotcards", "n": 8, "layout": "domino", "parts": [4, 4]}),
+        ({"k": "patternblocks", "pieces": ["square", "triangle"]}, {"k": "shapes2d", "shapes": ["square", "circle", "triangle"], "show": ["vertices"]}),
+        ({"k": "bundles", "tens": 1, "ones": 2}, {"k": "bundles", "tens": 2, "ones": 1}),
+    ],
+    "prereq": [({"k": "counters", "n": 4}, {"k": "dotcards", "n": 4, "layout": "dice"}), (TW(5, 3), {"k": "matchline", "a": 5, "b": 3, "kind_a": "counter", "kind_b": "counter", "spread": "even"}),
+               (TW(3, 3), {"k": "matchline", "a": 3, "b": 3, "kind_a": "counter", "kind_b": "counter", "spread": "even"})],
+    "ido": [(TW(4, 4, 4, 3), FAIR(4, 4, 4, 3)), (TW(6, 6, 6), EG(3, 6))],
+    "wedo": [(EG(4, 2, "balls"), EG(4, 2, "balls")), (TW(3, 4, 3), FAIR(3, 4, 3)), (TW(4, 4, 4), EG(3, 4)), (TW(3, 3, 2), FAIR(3, 3, 2))],
+    "youdo": [(TW(5, 5, 5), EG(3, 5)), (EG(3, 3, "stars"), EG(3, 3, "stars")), (TW(2, 2, 3), FAIR(2, 2, 3)), (EG(5, 4), EG(5, 4)), (TW(3, 3), EG(2, 3)),
+              (EG(3, 2), EG(3, 2)), (TW(5, 5, 5), EG(3, 5)), ({"k": "fingers", "n": 10}, EG(2, 5))],
+    "exit": [(TW(5, 4, 5), FAIR(5, 4, 5)), (EG(2, 4, "balls"), EG(2, 4, "balls"))],
+})

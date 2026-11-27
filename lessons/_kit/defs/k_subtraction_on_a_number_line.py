@@ -336,3 +336,48 @@ L["warm4_guides"] = [
         support=S(["Lay 3 bundles of 10 straws in a line.", "Count in tens: 10, 20, 30."], ["Draw a line with marks 0, 10, 20, 30.", "Hop 3 tens from 0: 30."], "“3 tens is 30.”",
                   [{"k": "bundles", "tens": 3, "ones": 0}, {"k": "numberline", "from": 0, "to": 100, "step": 10, "labels": "all", "jumps": [[0, 10, ""], [10, 20, ""], [20, 30, ""]]}])),
 ]
+
+# ---------- best tools (27 Nov; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------
+# Subtraction as jumps back on a 0 to 10 number line (the lesson's model: ring the start, 1 jump back for each one
+# taken away, read where you land) first; the floor number track walked back (the concrete twin) second; the take-away
+# itself in a ten frame (cross out the same number) third, so the jumps are seen as "taking away".
+from lessons import set_best, set_support_tools  # noqa: E402
+NB = lambda a, b, q=True: {"k": "numberline", "from": 0, "to": 10, "step": 1, "labels": "all", "marks": [a] + ([{"at": a - b, "show": "?", "answer": a - b}] if q else [a - b]), "jumps": [[a - i, a - i - 1, ""] for i in range(b)]}
+TB = lambda a: {"k": "numbertrack", "from": a, "to": 0, "marker": a}
+TF = lambda a: {"k": "tenframe", "count": a}
+JB = lambda a, b: [NB(a, b), TB(a), TF(a)]
+set_best(L, {
+    "warm": [
+        [{"k": "tenframe", "count": 10}, {"k": "countmat", "n": 10, "kind": "cube", "layout": "array"}, {"k": "fingers", "n": 10}],
+        [{"k": "unitmeasure", "mode": "length", "items": [{"name": "top", "len": 6, "color": "red"}, {"name": "middle", "len": 4, "color": "blue"}, {"name": "bottom", "len": 9, "color": "green"}]}, {"k": "cube", "towers": [6, 4, 9]}],
+        [{"k": "numbertrack", "from": 26, "to": 31, "hide": [30], "marker": 29}, {"k": "bundles", "tens": 2, "ones": 9}, {"k": "hundred", "window": [21, 40], "shade": [29], "hide": [30]}],
+        [{"k": "numberline", "from": 0, "to": 100, "step": 10, "labels": "all", "marks": [{"at": 30, "show": "?", "answer": 30}]}, {"k": "bundles", "tens": 3, "ones": 0}, {"k": "hundred", "multiples": 10}],
+    ],
+    "prereq": [
+        [{"k": "numbertrack", "from": 8, "to": 4, "hide": [5], "marker": 6}, {"k": "cube", "towers": [8, 7, 6]}, {"k": "numberline", "from": 0, "to": 10, "jumps": [[8, 7, "-1"], [7, 6, "-1"], [6, 5, "-1"]]}],
+        [{"k": "numberline", "from": 0, "to": 10, "step": 1, "labels": "all", "marks": [6]}, {"k": "numbertrack", "from": 0, "to": 10, "marker": 6}, {"k": "cube", "n": 6}],
+        [TF(7), {"k": "counters", "n": 7, "rows": 7}, NB(7, 2)],
+    ],
+    "ido": [JB(7, 3), JB(8, 5), JB(6, 2)],
+    "wedo": [JB(5, 4), [NB(5, 2), {"k": "numberline", "from": 0, "to": 10, "step": 1, "labels": "all", "marks": [5, 7], "jumps": [[5, 6, ""], [6, 7, ""]]}, TB(5)],
+             [NB(10, 4, False), TB(10), TF(10)], [NB(4, 2), {"k": "storymat", "scene": "plate", "item": "sticker", "start": 4, "change": 2, "action": "leave", "answer": 2}, TF(4)]],
+    "youdo": [JB(6, 4), JB(9, 2), [NB(8, 7, False), TB(8), TF(8)], JB(6, 3), JB(10, 8), JB(7, 7), JB(6, 2),
+              [{"k": "numberline", "from": 0, "to": 10, "step": 1, "labels": "all", "marks": [4, {"at": 9, "show": "?", "answer": 9}], "jumps": [[4, 5, ""], [5, 6, ""], [6, 7, ""], [7, 8, ""], [8, 9, ""]]},
+               {"k": "partwhole", "whole": "?", "parts": [5, 4], "answer": 9}, {"k": "equationbalance", "left": "? − 5", "right": "4", "show": "cubes", "answer": 9}]],
+    "exit": [JB(9, 3), JB(8, 3)],
+})
+set_support_tools(L, {
+    "warm": [
+        ({"k": "tenframe", "count": 10}, {"k": "dotcards", "n": 10, "layout": "frame"}),
+        ({"k": "cube", "towers": [6, 4, 9]}, {"k": "unitmeasure", "mode": "length", "units": True, "items": [{"name": "top", "len": 6, "color": "red"}, {"name": "middle", "len": 4, "color": "blue"}, {"name": "bottom", "len": 9, "color": "green"}]}),
+        ({"k": "bundles", "tens": 2, "ones": 9}, {"k": "numbertrack", "from": 27, "to": 30, "hide": [30]}),
+        ({"k": "bundles", "tens": 3, "ones": 0}, {"k": "numberline", "from": 0, "to": 100, "step": 10, "labels": "all", "jumps": [[0, 10, ""], [10, 20, ""], [20, 30, ""]]}),
+    ],
+    "prereq": [({"k": "cube", "towers": [8, 7, 6]}, {"k": "numbertrack", "from": 8, "to": 4, "hide": [5]}), ({"k": "numbertrack", "from": 0, "to": 10, "marker": 6}, {"k": "numberline", "from": 0, "to": 10, "step": 1, "labels": "all", "marks": [6]}),
+               ({"k": "counters", "n": 7, "rows": 7}, TF(7))],
+    "ido": [(TB(7), NB(7, 3)), (TB(8), NB(8, 5)), (TB(6), NB(6, 2))],
+    "wedo": [(TB(5), NB(5, 4)), (TB(5), NB(5, 2)), (TB(10), NB(10, 4)), ({"k": "counters", "n": 4, "rows": 4}, NB(4, 2))],
+    "youdo": [(TB(6), NB(6, 4)), (TB(9), NB(9, 2)), (TB(8), NB(8, 7)), (TB(6), NB(6, 3)), (TB(10), NB(10, 8)), (TB(7), NB(7, 7)), (TB(6), NB(6, 2)),
+              ({"k": "numbertrack", "from": 0, "to": 10, "marker": 4}, {"k": "numberline", "from": 0, "to": 10, "step": 1, "labels": "all", "marks": [4, 9], "jumps": [[4, 5, ""], [5, 6, ""], [6, 7, ""], [7, 8, ""], [8, 9, ""]]})],
+    "exit": [(TB(9), NB(9, 3)), (TB(8), NB(8, 3))],
+})

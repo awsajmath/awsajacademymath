@@ -365,3 +365,74 @@ L["warm4_guides"] = [
         support=S(["Lay out bundles of 10 straws one at a time: 10, 20, 30.", "Add 1 more bundle: 40."], ["Point down the last column of the hundred square: 10, 20, 30.", "The next one: 40."],
                   "“1 more ten each time: 40.”", [{"k": "bundles", "tens": 4, "ones": 0}, {"k": "hundred", "multiples": 10, "window": [1, 50]}])),
 ]
+
+# ---------- best tools (27 Nov; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------
+# Naming 2D shapes by their sides and corners (not by how they are turned): the 2D shapes tool with the problem's shapes
+# (tap to number sides, turn them) first; the geoboard (planned: stretch a band round the shape, the virtual twin of
+# laying sticks on each side) second; sorting the shapes into hoops by name (sorter) or pattern-block pieces third.
+# Faces of solids: the 3D shape with its flat faces shown as 2D shapes.
+from lessons import set_best, set_support_tools  # noqa: E402
+S2 = lambda *s, show=("sides", "vertices"): {"k": "shapes2d", "shapes": list(s), "show": list(show)}
+GB = lambda *shapes: {"k": "geoboard", "size": 5, "shapes": [list(map(list, s)) for s in shapes], "show": ["sides"]}
+TRI, SQ, REC, PEN = [[0, 0], [4, 0], [2, 3]], [[0, 0], [3, 0], [3, 3], [0, 3]], [[0, 0], [4, 0], [4, 2], [0, 2]], [[0, 0], [4, 0], [4, 2], [2, 4], [0, 2]]
+TRI_D = [[0, 3], [4, 3], [2, 0]]
+TURN = [[2, 0], [4, 2], [2, 4], [0, 2]]
+SO = lambda items, groups: {"k": "sorter", "items": items, "groups": groups}
+F3 = lambda s: {"k": "shapes3d", "shapes": [s], "show": ["faces2d"]}
+set_best(L, {
+    "warm": [
+        [{"k": "tenframe", "count": 3, "count2": 2}, {"k": "fingers", "n": 5}, {"k": "partwhole", "whole": "?", "parts": [3, 2], "answer": 5}],
+        [{"k": "tenframe", "count": 8}, {"k": "countmat", "n": 8, "kind": "cube", "layout": "array"}, {"k": "fingers", "n": 8}],
+        [{"k": "compare", "a": 6, "b": 8}, {"k": "cube", "towers": [6, 8]}, {"k": "numbertrack", "from": 0, "to": 10, "marker": 8}],
+        [{"k": "hundred", "multiples": 10, "window": [1, 50]}, {"k": "bundles", "tens": 4, "ones": 0}, {"k": "numberline", "from": 0, "to": 50, "step": 10, "marks": [{"at": 40, "show": "?", "answer": 40}]}],
+    ],
+    "prereq": [
+        [{"k": "shapes3d", "shapes": ["cube"], "show": ["faces2d"]}, S2("square"), SO(["cube", "square", "ball", "circle"], ["flat", "solid"])],
+        [S2("triangle"), GB(TRI), {"k": "patternblocks", "pieces": ["triangle"]}],
+        [S2("square"), GB(SQ), {"k": "patternblocks", "pieces": ["square"]}],
+    ],
+    "ido": [
+        [S2({"name": "triangle", "rotate": 180}, show=["sides"]), GB(TRI_D), S2("triangle", {"name": "triangle", "rotate": 90}, show=["sides"])],
+        [S2("square", "rectangle", {"name": "square", "rotate": 45}), GB(SQ, REC), SO(["square", "rectangle", "turned square"], ["square", "not a square"])],
+    ],
+    "wedo": [
+        [S2("circle", "oval", "semicircle"), SO(["circle", "square", "oval", "circle"], ["circle", "not a circle"]), {"k": "patternblocks", "pieces": ["square", "triangle"]}],
+        [S2("triangle", "pentagon", {"name": "triangle", "rotate": 180}), GB(TRI, PEN), SO(["triangle", "pentagon", "upside-down triangle"], ["triangle", "not a triangle"])],
+        [S2("pentagon", "triangle"), GB(PEN, TRI)],
+        [{"k": "shapes3d", "shapes": ["cylinder"], "show": ["faces2d"]}, S2("circle", "square")],
+    ],
+    "youdo": [
+        [S2("circle"), S2("circle", "square", show=["vertices"])],
+        [S2("rectangle"), GB(REC), {"k": "patternblocks", "pieces": ["square", "square"]}],
+        [S2("triangle", "square", "right triangle", "circle"), GB(TRI, [[0, 0], [0, 3], [3, 0]]), SO(["triangle", "square", "right triangle", "circle"], ["triangle", "not a triangle"])],
+        [S2("triangle", "square", "rectangle", "circle", {"name": "square", "rotate": 45}, {"name": "rectangle", "rotate": 90}), SO(["triangle", "square", "rectangle", "circle"], ["triangle", "square", "rectangle", "circle"]), GB(TURN, REC)],
+        [S2({"name": "square", "rotate": 20}, "square", "rectangle"), GB(SQ, REC), SO(["turned square", "square", "rectangle"], ["square", "not a square"])],
+        [SO(["triangle", "square", "rectangle", "circle", "triangle", "square", "rectangle", "circle"], ["triangle", "square", "rectangle", "circle"]), S2("triangle", "square", "rectangle", "circle"), GB(TRI, SQ)],
+        [S2({"name": "triangle", "regular": False, "rotate": 90}, show=["sides"]), GB([[0, 0], [4, 1], [0, 2]]), S2("triangle", "rectangle")],
+        [S2({"name": "square", "rotate": 45}, show=["sides"]), GB(TURN), {"k": "patternblocks", "pieces": ["square"]}],
+        [F3("cube"), S2("circle", "triangle", "square")],
+    ],
+    "exit": [
+        [S2({"name": "square", "rotate": 45}, show=["sides"]), GB(TURN), S2("square", "triangle")],
+        [S2("pentagon", "triangle", {"name": "triangle", "regular": False}), GB(PEN, TRI), SO(["pentagon", "triangle", "long triangle"], ["triangle", "not a triangle"])],
+    ],
+})
+set_support_tools(L, {
+    "warm": [
+        ({"k": "counters", "n": 5, "rows": 5}, {"k": "dotcards", "n": 5, "layout": "line", "parts": [3, 2]}),
+        ({"k": "tenframe", "count": 8}, {"k": "tenframe", "count": 8}),
+        ({"k": "cube", "towers": [6, 8]}, {"k": "numbertrack", "from": 0, "to": 10, "marker": 6}),
+        ({"k": "bundles", "tens": 4, "ones": 0}, {"k": "hundred", "multiples": 10, "window": [1, 50]}),
+    ],
+    "prereq": [({"k": "shapes3d", "shapes": ["cube"], "show": ["faces2d"]}, S2("square")), (GB(TRI), S2("triangle")), (GB(SQ), S2("square"))],
+    "ido": [(GB(TRI_D), S2({"name": "triangle", "rotate": 180}, show=["sides"])), (GB(SQ, REC), S2("square", "rectangle", {"name": "square", "rotate": 45}))],
+    "wedo": [(SO(["circle", "square", "oval", "circle"], ["circle", "not a circle"]), S2("circle", "oval", "semicircle")), (GB(TRI, PEN), S2("triangle", "pentagon", {"name": "triangle", "rotate": 180})),
+             (GB(PEN), S2("pentagon", "triangle")), ({"k": "shapes3d", "shapes": ["cylinder"], "show": ["faces2d"]}, S2("circle"))],
+    "youdo": [({"k": "patternblocks", "pieces": ["square", "triangle"]}, S2("circle")), (GB(REC), S2("rectangle")), (GB(TRI, [[0, 0], [0, 3], [3, 0]]), S2("triangle", "square", "right triangle", "circle")),
+              (SO(["triangle", "square", "rectangle", "circle"], ["triangle", "square", "rectangle", "circle"]), S2("triangle", "square", "rectangle", "circle")),
+              (GB(SQ, REC), S2({"name": "square", "rotate": 20}, "square", "rectangle")),
+              (SO(["triangle", "square", "rectangle", "circle", "triangle", "square", "rectangle", "circle"], ["triangle", "square", "rectangle", "circle"]), S2("triangle", "square", "rectangle", "circle")),
+              (GB([[0, 0], [4, 1], [0, 2]]), S2({"name": "triangle", "regular": False, "rotate": 90}, show=["sides"])), (GB(TURN), S2({"name": "square", "rotate": 45}, show=["sides"])),
+              (F3("cube"), S2("square"))],
+    "exit": [(GB(TURN), S2({"name": "square", "rotate": 45}, show=["sides"])), (GB(PEN, TRI), S2("pentagon", "triangle", {"name": "triangle", "regular": False}))],
+})

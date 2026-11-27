@@ -263,3 +263,70 @@ L["warm4_guides"] = [
         support=dict(concrete=["Put 4 red and 2 yellow counters on a ten frame.", "Count on from 4: 5, 6."], visual=["Draw 4 dots and 2 dots.", "Count all: 6."],
                      say="“4 and 2 more is 6.”", tools=[{"k": "tenframe", "count": 6}, {"k": "partwhole", "whole": 6, "parts": [4, 2]}])),
 ]
+
+# ---------- best tools (27 Nov, handoff/team/BESTTOOLS.md, PK/K wave): the lesson's own model first (pre-loaded with ----------
+# this problem's numbers), then the concrete or picture bridge, then another view. Planned keys show as "coming soon".
+from lessons import set_best, set_support_tools  # noqa: E402
+set_best(L, {
+    "warm": [
+        [{"k": "tenframe", "count": 7}, {"k": "dotcards", "n": 7, "layout": "frame"}, {"k": "rekenrek", "beads": 20, "show": 7}],
+        [{"k": "cube", "towers": [3, 7, 3]}, {"k": "numberline", "from": 0, "to": 10, "labels": "all", "marks": [3, 7, 3]}, {"k": "compare", "a": 3, "b": 7}],
+        [{"k": "shapes2d", "shapes": ["circle", "triangle", "square"], "hideNames": True}, {"k": "geoboard", "size": 5, "shapes": [[[0, 0], [4, 0], [2, 3]]], "show": ["sides", "vertices"]}, {"k": "patternblocks", "pieces": ["triangle"]}],
+        [{"k": "objects", "kind": "apple", "n": 6}, {"k": "countmat", "n": 6, "kind": "apple", "layout": "scatter"}, {"k": "tenframe", "count": 6}],
+    ],
+    "prereq": [
+        [{"k": "countmat", "n": 8, "kind": "star", "layout": "scatter"}, {"k": "counters", "n": 8, "rows": 4}, {"k": "tenframe", "count": 8}],
+        [{"k": "numbertrack", "from": 0, "to": 10, "marker": 9}, {"k": "numberline", "from": 0, "to": 10, "labels": "all", "marks": [9]}, {"k": "numcards", "from": 0, "to": 10}],
+        [{"k": "tenframe", "count": 10}, {"k": "dotcards", "n": 10, "layout": "frame"}, {"k": "rekenrek", "beads": 20, "show": 10}],
+    ],
+    "ido": [
+        [{"k": "tenframe", "count": 10, "count2": 4, "frames": 2}, {"k": "rekenrek", "beads": 20, "show": 14}, {"k": "cube", "towers": [10, 4]}],
+    ],
+    "wedo": [
+        [{"k": "numbertrack", "from": 18, "to": 14, "hide": [16, 15]}, {"k": "numberline", "from": 14, "to": 18, "labels": "all", "marks": [{"at": 16, "show": "?", "answer": 16}, {"at": 15, "show": "?", "answer": 15}]}, {"k": "numcards", "from": 14, "to": 18, "hide": [16, 15]}],
+        [{"k": "numbertrack", "from": 13, "to": 19, "hide": [17]}, {"k": "numberline", "from": 13, "to": 19, "labels": "all", "marks": [{"at": 17, "show": "?", "answer": 17}]}, {"k": "numcards", "from": 13, "to": 19, "hide": [17]}],
+    ],
+    "youdo": [
+        [{"k": "numbertrack", "from": 10, "to": 14, "hide": [13, 14]}, {"k": "numberline", "from": 10, "to": 14, "labels": "all", "marks": [{"at": 13, "show": "?", "answer": 13}, {"at": 14, "show": "?", "answer": 14}]}, {"k": "numcards", "from": 10, "to": 14, "hide": [13, 14]}],
+        [{"k": "countmat", "n": 11, "kind": "frog", "layout": "scatter"}, {"k": "dots", "n": 11, "layout": "scatter"}, {"k": "tenframe", "count": 11, "frames": 2}],
+        [{"k": "numbertrack", "from": 10, "to": 20, "marker": 15}, {"k": "numberline", "from": 10, "to": 20, "labels": "all", "marks": [15]}, {"k": "numcards", "from": 10, "to": 20}],
+        [{"k": "numbertrack", "from": 16, "to": 10}, {"k": "numberline", "from": 10, "to": 16, "labels": "all"}, {"k": "numcards", "from": 10, "to": 16}],
+        [{"k": "tenframe", "count": 10, "count2": 8, "frames": 2}, {"k": "rekenrek", "beads": 20, "show": 18}, {"k": "cube", "towers": [10, 8]}],
+    ],
+    "exit": [
+        [{"k": "tenframe", "count": 18, "frames": 2}, {"k": "numbertrack", "from": 15, "to": 21, "marker": 18}],
+        [{"k": "tenframe", "count": 15, "frames": 2}, {"k": "numbertrack", "from": 12, "to": 18, "marker": 15}],
+    ],
+})
+# support card: (concrete_tool = the virtual twin of the hands-on materials, visual_tool = the picture way)
+set_support_tools(L, {
+    "warm": [
+        ({"k": "tenframe", "count": 7}, {"k": "dotcards", "n": 7, "layout": "line"}),
+        ({"k": "cube", "towers": [3, 7]}, {"k": "compare", "a": 3, "b": 7}),
+        ({"k": "shapes2d", "shapes": ["circle", "triangle", "square"], "hideNames": True}, {"k": "geoboard", "size": 5, "shapes": [[[0, 0], [4, 0], [2, 3]]], "show": ["sides", "vertices"]}),
+        ({"k": "tenframe", "count": 4, "count2": 2}, {"k": "dotcards", "n": 4, "layout": "line", "parts": [4, 2]}),
+    ],
+    "prereq": [
+        ({"k": "tenframe", "count": 8}, {"k": "countmat", "n": 8, "kind": "star", "layout": "scatter"}),
+        ({"k": "numbertrack", "from": 0, "to": 10, "marker": 9}, {"k": "numberline", "from": 0, "to": 10, "labels": "all", "marks": [9]}),
+        ({"k": "tenframe", "count": 10}, {"k": "dotcards", "n": 10, "layout": "frame"}),
+    ],
+    "ido": [
+        ({"k": "tenframe", "count": 1}, {"k": "dotcards", "n": 10, "layout": "line"}),
+    ],
+    "wedo": [
+        ({"k": "turns", "start": "up", "turn": "quarter", "dir": "clockwise"}, {"k": "numbertrack", "from": 18, "to": 14, "hide": [16, 15]}),
+        ({"k": "numcards", "from": 13, "to": 19, "hide": [17]}, {"k": "numbertrack", "from": 13, "to": 19, "hide": [17]}),
+    ],
+    "youdo": [
+        ({"k": "turns", "start": "up", "turn": "quarter", "dir": "clockwise"}, {"k": "numbertrack", "from": 1, "to": 1}),
+        ({"k": "tenframe", "count": 1}, {"k": "countmat", "n": 11, "kind": "frog", "layout": "scatter"}),
+        ({"k": "numbertrack", "from": 10, "to": 20, "marker": 15}, {"k": "numberline", "from": 10, "to": 20, "labels": "all", "marks": [15]}),
+        ({"k": "numcards", "from": 10, "to": 16}, {"k": "numbertrack", "from": 10, "to": 16}),
+        ({"k": "tenframe", "count": 1}, {"k": "dotcards", "n": 10, "layout": "line"}),
+    ],
+    "exit": [
+        ({"k": "turns", "start": "up", "turn": "quarter", "dir": "clockwise"}, {"k": "tenframe", "count": 18, "frames": 2}),
+        ({"k": "tenframe", "count": 1}, {"k": "dotcards", "n": 10, "layout": "line"}),
+    ],
+})

@@ -259,3 +259,67 @@ L["warm4_guides"] = [
 
 # Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
 L["enrichment"] = "Beyond the Kindergarten CCSS: Sharing equally is division (3.OA.A.2)."
+
+# ---------- best tools (27 Nov; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------
+# Sharing: the total and the number of plates are known, how many on each plate is the "?". Dealing one by one (planned
+# sharemat, "one for you, one for you") is the structure; equal groups on plates is the built picture of the page; the
+# bar model share is the step to abstract. "Is it fair?" problems: the fair-check mode with the uneven share.
+from lessons import set_best, set_support_tools  # noqa: E402
+SH = lambda t, g, item="counter", plate="plate": {"k": "sharemat", "mode": "share", "total": t, "groups": g, "item": item, "plate": plate, "answer": t // g}
+EQ = lambda t, g, item="counters": {"k": "equalgroups", "groups": g, "each": "?", "total": t, "answer": t // g, "item": item}
+BS = lambda t, g, unit=None: dict({"k": "barmodel", "mode": "share", "total": t, "groups": g, "each": "?", "answer": t // g}, **({"unit": unit} if unit else {}))
+FAIR = lambda start, item="counter": {"k": "sharemat", "mode": "fair", "start": start, "total": sum(start), "groups": len(start), "item": item}
+set_best(L, {
+    "warm": [
+        [{"k": "countmat", "n": 7, "kind": "cube", "layout": "line"}, {"k": "cube", "n": 7}, {"k": "tenframe", "count": 7}],
+        [{"k": "shapes2d", "shapes": ["circle", "square", "triangle"], "show": ["sides"]}, {"k": "patternblocks", "pieces": ["square", "triangle"]}],
+        [{"k": "compare", "a": 15, "b": 18}, {"k": "cube", "towers": [15, 18]}, {"k": "numbertrack", "from": 10, "to": 20, "marker": 18}],
+        [{"k": "hundred", "window": [61, 80], "hide": [70]}, {"k": "bundles", "tens": 6, "ones": 9}, {"k": "numbertrack", "from": 65, "to": 72, "hide": [70], "marker": 69}],
+    ],
+    "prereq": [
+        [{"k": "countmat", "n": 8, "kind": "star", "layout": "array"}, {"k": "counters", "n": 8, "rows": 4}, {"k": "tenframe", "count": 8}],
+        [{"k": "equalgroups", "groups": 2, "each": 3, "total": 6, "item": "counters"}, {"k": "matchline", "a": 3, "b": 3, "kind_a": "counter", "kind_b": "counter", "spread": "even"}, {"k": "cube", "towers": [3, 3]}],
+        [{"k": "tenframe", "count": 4, "count2": 4}, {"k": "fingers", "n": 8}, {"k": "cube", "towers": [4, 4]}],
+    ],
+    "ido": [[SH(8, 2, "sweet"), EQ(8, 2, "sweets"), BS(8, 2, "sweets")]],
+    "wedo": [
+        [SH(6, 3, plate="hoop"), EQ(6, 3), BS(6, 3)],
+        [FAIR([3, 2, 3], "apple"), {"k": "counters", "n": 8, "rows": 3}, {"k": "cube", "towers": [3, 2, 3]}],
+        [SH(10, 5, "apple", "child"), EQ(10, 5, "apples"), BS(10, 5, "apples")],
+        [SH(12, 2, "cookie"), EQ(12, 2, "cookies"), BS(12, 2, "cookies")],
+    ],
+    "youdo": [
+        [SH(4, 2, "cookie"), EQ(4, 2, "cookies"), {"k": "cube", "towers": [2, 2]}],
+        [SH(6, 2, "star"), EQ(6, 2, "stars"), {"k": "tenframe", "count": 3, "count2": 3}],
+        [SH(10, 2), EQ(10, 2), {"k": "tenframe", "count": 5, "count2": 5}],
+        [{"k": "equalgroups", "groups": 3, "each": 2, "total": 6, "item": "balls"}, FAIR([2, 2, 2], "ball"), {"k": "cube", "towers": [2, 2, 2]}],
+        [SH(9, 3, "star", "hoop"), EQ(9, 3, "stars"), BS(9, 3)],
+        [SH(8, 4), EQ(8, 4), BS(8, 4)],
+        [SH(20, 5, "ball", "box"), EQ(20, 5, "balls"), BS(20, 5, "balls")],
+        [FAIR([6, 4]), {"k": "cube", "towers": [6, 4]}, BS(10, 2)],
+    ],
+    "exit": [
+        [SH(12, 3), EQ(12, 3), BS(12, 3)],
+        [SH(15, 5, plate="hoop"), EQ(15, 5), BS(15, 5)],
+    ],
+})
+set_support_tools(L, {
+    "warm": [
+        ({"k": "cube", "n": 7}, {"k": "countmat", "n": 7, "kind": "cube", "layout": "line"}),
+        ({"k": "patternblocks", "pieces": ["square", "triangle"]}, {"k": "shapes2d", "shape": "square", "show": ["sides"]}),
+        ({"k": "cube", "towers": [15, 18]}, {"k": "numbertrack", "from": 10, "to": 20, "marker": 15}),
+        ({"k": "bundles", "tens": 6, "ones": 9}, {"k": "hundred", "window": [61, 80], "hide": [70]}),
+    ],
+    "prereq": [({"k": "counters", "n": 8, "rows": 4}, {"k": "countmat", "n": 8, "kind": "star", "layout": "array"}),
+               ({"k": "equalgroups", "groups": 2, "each": 3, "total": 6, "item": "counters"}, {"k": "matchline", "a": 3, "b": 3, "kind_a": "counter", "kind_b": "counter", "spread": "even"}),
+               ({"k": "fingers", "n": 8}, {"k": "tenframe", "count": 4, "count2": 4})],
+    "ido": [(SH(8, 2, "sweet"), EQ(8, 2, "sweets"))],
+    "wedo": [(SH(6, 3, plate="hoop"), EQ(6, 3)), (FAIR([3, 2, 3], "apple"), {"k": "cube", "towers": [3, 2, 3]}),
+             (SH(10, 5, "apple", "child"), EQ(10, 5, "apples")), (SH(12, 2, "cookie"), EQ(12, 2, "cookies"))],
+    "youdo": [(SH(4, 2, "cookie"), EQ(4, 2, "cookies")), (SH(6, 2, "star"), EQ(6, 2, "stars")),
+              (FAIR([5, 5]), {"k": "equalgroups", "groups": 2, "each": 5, "total": 10, "item": "counters"}),
+              (FAIR([2, 2, 2], "ball"), {"k": "equalgroups", "groups": 3, "each": 2, "total": 6, "item": "balls"}),
+              (SH(9, 3, "star", "hoop"), EQ(9, 3, "stars")), (SH(8, 4), EQ(8, 4)), (SH(20, 5, "ball", "box"), EQ(20, 5, "balls")),
+              (FAIR([6, 4]), EQ(10, 2))],
+    "exit": [(SH(12, 3), EQ(12, 3)), (SH(15, 5, plate="hoop"), EQ(15, 5))],
+})

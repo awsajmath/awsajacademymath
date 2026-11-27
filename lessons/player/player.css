@@ -119,7 +119,7 @@ section[data-sec="Warm-up"] .badge{background:#D9731A}
 #bar .badge-ct{display:inline-block;min-width:18px;height:18px;line-height:18px;border-radius:9px;background:#e8720c;color:#fff;font-size:11px;margin-left:4px;padding:0 4px}
 #sheet{position:absolute;inset:0 0 64px 0;overflow:auto;background:#4a4a4a;display:none;padding:24px 0 40px}
 body.sheetmode #sheet{display:block}body.sheetmode #wrap{display:none}
-.spage{position:relative;margin:0 auto 26px;width:min(980px,94vw);background:#fff;box-shadow:0 6px 24px rgba(0,0,0,.45)}
+.spage{position:relative;margin:0 auto 26px;width:min(980px,94%);background:#fff;box-shadow:0 6px 24px rgba(0,0,0,.45)}
 .spage canvas{display:block;width:100%;height:auto}
 .spage canvas.sink{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
 .spage canvas.sink.active{pointer-events:auto;cursor:crosshair}
@@ -186,9 +186,15 @@ body.guideopen.sheetmode:not(.gpos-top):not(.gpos-bottom) #sheet{right:calc(min(
 .hpal .clr{margin-left:auto}
 .hs td{user-select:none;touch-action:none}
 /* sheet view: the problem the guide is talking about */
-.sfocus{position:absolute;border:4px solid #FFC400;border-radius:10px;background:rgba(255,212,0,.03);pointer-events:none;box-sizing:border-box;margin:-4px;padding:4px;box-shadow:0 0 0 5px rgba(255,196,0,.35),0 0 24px 8px rgba(255,196,0,.55);animation:glow 1.4s ease-in-out infinite alternate}
+/* player.js places it a few px OUTSIDE the problem (measured on the shown page); no fill, no clicks, and its glow is
+   multiplied onto the page so it can tint the margin but never cover or fade a picture or a word */
+.sfocus{position:absolute;border:3px solid #FFC400;border-radius:10px;background:none;pointer-events:none;box-sizing:border-box;margin:0;padding:0;z-index:1;mix-blend-mode:multiply;animation:sglow 1.4s ease-in-out infinite alternate}
+@keyframes sglow{from{box-shadow:0 0 0 2px rgba(255,196,0,.30),0 0 10px 3px rgba(255,196,0,.40)}to{box-shadow:0 0 0 3px rgba(255,196,0,.45),0 0 16px 5px rgba(255,196,0,.55)}}
+@media print{.sfocus{display:none!important}}
 @keyframes glow{from{box-shadow:0 0 0 4px rgba(255,196,0,.30),0 0 14px 4px rgba(255,196,0,.40)}to{box-shadow:0 0 0 6px rgba(255,196,0,.45),0 0 28px 10px rgba(255,196,0,.65)}}
-#stage .picked{outline:5px solid #FFC400;outline-offset:3px;border-radius:12px;background-color:rgba(255,212,0,.03);animation:glow 1.4s ease-in-out infinite alternate;position:relative;z-index:1}
+/* the picked problem on a slide: an outline OUTSIDE the problem, no fill, and a small glow, so it never covers a neighbor */
+#stage .picked{outline:5px solid #FFC400;outline-offset:3px;border-radius:12px;animation:sglow 1.4s ease-in-out infinite alternate;position:relative;z-index:1}
+@media print{#stage .picked{outline:none!important;box-shadow:none!important;animation:none!important}}
 #guide .gq.gpick{background:#FFFDF3;border-radius:8px;outline:3px solid #FFC400;padding:4px 8px;margin:4px 0;animation:glow 1.4s ease-in-out infinite alternate}
 #bar .pick{display:flex;gap:3px;flex:none}#bar .pick button{min-width:38px;padding:0 8px}
 #guide .gb b.kw{color:#0d3b78;font-weight:700}
@@ -287,6 +293,9 @@ body.popopen #pkBig{background:#FFC400;color:#111}
 .panel .ph .pt{flex:1 1 auto;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .panel .ph .pbtns{flex:none;display:flex;align-items:center;white-space:nowrap}
 .panel .ph .pbtns button{min-width:30px;height:30px;line-height:1}
+/* the window's own buttons stay big enough to tap on a touch screen (44 px), whatever the size of the tool */
+.panel .ph .pbtns button{min-width:44px;height:44px;margin-left:4px}
+.panel .ph{padding:3px 6px 3px 10px}
 .panel .ph button.x{background:#C0392B;border-radius:8px;font-size:18px;margin-left:8px;padding:0 8px}
 .panel .ph button.x:hover{background:#e04a3a}
 .panel .ph button.pfb{font-size:17px;border:1px solid #888;border-radius:6px;padding:0 4px}
@@ -418,3 +427,6 @@ body.inking .spage .sqfb{pointer-events:none;opacity:.2}
 #bar #mgFb{position:fixed;height:auto;min-width:0;right:14px;bottom:72px;z-index:51;font:600 14px Lexend,sans-serif;padding:7px 12px;border-radius:18px;border:2px solid #6A1B9A;background:#fff;color:#6A1B9A;box-shadow:0 3px 10px rgba(0,0,0,.25);cursor:pointer}
 #bar #mgFb[hidden]{display:none}
 @media print{.sqfb,.pcchip,#mgFb{display:none!important}}
+/* an open tool set up for an earlier problem: which problem it shows, and the new problem's numbers in one tap */
+.panel .pnew{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;background:#fff6d6;border-bottom:2px solid #e0b400;padding:5px 10px;font:600 15px Andika,sans-serif;color:#5a4500}
+.panel .pnew button{font:700 15px Andika,sans-serif;border:2px solid #1F5FA8;background:#1F5FA8;color:#fff;border-radius:16px;padding:4px 12px;cursor:pointer;min-height:36px}

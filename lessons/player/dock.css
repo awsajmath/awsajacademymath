@@ -3,17 +3,22 @@
 .panel .ph button.dk.on{background:#ffd23f;color:#1b1b1b;border-color:#ffd23f}
 .panel .ph button.dks{display:none}
 body.dock-on .panel[data-docked="1"] .ph button.dks{display:inline-block}
-/* a docked panel keeps its place and its size (the dock scales it); Float to move it, resize it or zoom it */
-body.dock-on .panel[data-docked="1"] .ph{cursor:default}
-body.dock-on .panel[data-docked="1"] .rz,
-body.dock-on .panel[data-docked="1"] .ph button.zm,
-body.dock-on .panel[data-docked="1"] .ph button.zp{display:none}
+/* a docked panel keeps its place (the dock scales its content); dragging it, A+ / A- or the corner handle let it float
+   again so it can be moved or made bigger. Its title bar is kept at full size (dock.js), so ✕ and 💬 stay easy to tap */
+body.dock-on .panel[data-docked="1"] .ph{cursor:move}
 body.dock-on .panel[data-docked="1"]{transition:left .2s,top .2s}
 /* the slide and the student sheet leave room for the column (dock.js sets the two widths; the guide's width is in --dock-right) */
-body.dock-on #wrap{left:var(--dock-left,0px);right:var(--dock-right,0px)}
-body.dock-on.sheetmode #sheet{left:var(--dock-left,0px);right:var(--dock-right,0px)}
+/* (the extra selectors beat player.css's guide-at-the-side rule, which otherwise kept the full width and put the column ON
+   the sheet or the slide) */
+body.dock-on #wrap,body.dock-on.guideopen:not(.gpos-top):not(.gpos-bottom) #wrap{left:var(--dock-left,0px);right:var(--dock-right,0px)}
+body.dock-on.sheetmode #sheet,body.dock-on.guideopen.sheetmode:not(.gpos-top):not(.gpos-bottom) #sheet{left:var(--dock-left,0px);right:var(--dock-right,0px)}
 body.dock-on.sheetmode .spage{width:min(980px,94%)}
 @media print{body.dock-on #sheet{left:0!important;right:0!important}body.dock-on .spage{width:210mm!important}}
+/* a docked title bar is kept at full size inside a narrower column: its buttons wrap onto a second row rather than
+   running past the window's edge */
+body.dock-on .panel[data-docked="1"] .ph{flex-wrap:wrap;row-gap:2px}
+body.dock-on .panel[data-docked="1"] .ph .pt{flex:1 1 100%}
+body.dock-on .panel[data-docked="1"] .ph .pbtns{flex:1 1 100%;flex-wrap:wrap;justify-content:flex-end;row-gap:2px;white-space:normal}
 .panel .ph button.dz{font-size:16px;border:1px solid #888;border-radius:6px;padding:0 5px;margin-left:6px}
 .panel .ph button.dz.on{background:#ffd23f;border-color:#ffd23f}
 /* zoom to the problem: the dimmed page around it (a click zooms out), and the teacher wording strip */

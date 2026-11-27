@@ -298,3 +298,47 @@ L["warm4_guides"] = [
         support=S(["Lay out bundles of 10 one at a time.", "Count: 10, 20, 30, 40."], ["Draw jumps of 10 on a line.", "Write 10, 20, 30, 40 under them."], "“Each jump is 1 more ten.”",
                   [BU(3), NL10(50, jumps=[[0, 10, ""], [10, 20, ""], [20, 30, ""], [30, 40, ""]])])),
 ]
+
+# ---------- best tools (27 Nov; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------
+# Counting in tens: bundles of 10 straws (the lesson's model: one bundle is one ten; break one to see the 10 ones)
+# first; jumps of 10 on a number line (one jump per bundle: 10, 20, 30 ...) second; the tens column of the hundred square
+# (multiples of 10 in a line; numbers with loose ones are off it) third. A full ten frame is one ten as well.
+from lessons import set_best, set_support_tools  # noqa: E402
+BU = lambda t, o=0: {"k": "bundles", "tens": t, "ones": o}
+NJ = lambda t, o=0: {"k": "numberline", "from": 0, "to": max(50, 10 * t + (10 if o else 0)), "step": 10, "labels": "all", "jumps": [[10 * i, 10 * i + 10, "+10"] for i in range(t)] + ([[10 * t, 10 * t + o, f"+{o}"]] if o else []),
+                         "marks": [{"at": 10 * t + o, "show": "?", "answer": 10 * t + o}]}
+HS = lambda *sh: dict({"k": "hundred", "end": 100, "multiples": 10}, **({"shade": list(sh)} if sh else {}))
+T = lambda t, o=0: [BU(t, o), NJ(t, o), HS(10 * t + o)]
+set_best(L, {
+    "warm": [
+        [{"k": "tenframe", "count": 8}, {"k": "flashdots", "n": 8, "style": "tenframe", "seconds": 2}, {"k": "fingers", "n": 8}],
+        [{"k": "shapes2d", "shapes": ["square", "triangle", "circle"], "show": ["sides"], "hideNames": True}, {"k": "patternblocks", "pieces": ["square", "triangle"]}],
+        [BU(6, 3), {"k": "compare", "a": 36, "b": 63}, {"k": "hundred", "end": 100, "shade": [36, 63]}],
+        [{"k": "numberline", "from": 0, "to": 50, "step": 10, "labels": "all", "marks": [10, 20, {"at": 30, "show": "?", "answer": 30}, 40]}, BU(3), HS(30)],
+    ],
+    "prereq": [
+        [{"k": "hundred", "end": 100, "multiples": 10, "hide": [50]}, BU(5), NJ(5)],
+        [{"k": "tenframe", "count": 10}, {"k": "countmat", "n": 10, "kind": "cube", "layout": "array"}, {"k": "fingers", "n": 10}],
+        [BU(1), {"k": "rod", "n": 1}, {"k": "tenframe", "count": 10}],
+    ],
+    "ido": [T(4), [BU(7, 3), HS(73), {"k": "pvchart", "cols": ["T", "O"], "digits": 73}]],
+    "wedo": [T(5, 5), [BU(10), NJ(10), HS()], [BU(6), BU(8), {"k": "datatable", "cols": ["tens", "number"], "rows": ["a", "b", "c"], "data": [[6, "?"], [8, "?"], ["?", 90]], "answers": [60, 80, 9]}]],
+    "youdo": [T(3), T(5), [{"k": "tenframe", "count": 40, "frames": 4}, BU(4), NJ(4)],
+              [HS(40, 90, 100), BU(7, 3), {"k": "sorter", "items": [40, 73, 90, 55, 100, 19], "groups": ["multiple of 10", "not a multiple of 10"]}],
+              [BU(6), BU(8), HS(60, 80)], T(8), [BU(8, 1), HS(81), NJ(8, 1)], T(9)],
+    "exit": [[{"k": "tenframe", "count": 70, "frames": 7}, BU(7), NJ(7)], [BU(1), {"k": "rod", "n": 1}, {"k": "cube", "n": 10}]],
+})
+set_support_tools(L, {
+    "warm": [
+        ({"k": "tenframe", "count": 8}, {"k": "tenframe", "count": 8}),
+        ({"k": "patternblocks", "pieces": ["square", "triangle"]}, {"k": "shapes2d", "shapes": ["square", "triangle", "circle"], "show": ["sides"]}),
+        ([BU(3, 6), BU(6, 3)], {"k": "hundred", "end": 100, "shade": [36, 63]}),
+        (BU(3), NJ(3)),
+    ],
+    "prereq": [(BU(5), NJ(5)), ({"k": "tenframe", "count": 10}, {"k": "tenframe", "count": 10}), ([BU(1), BU(0, 10)], {"k": "cube", "n": 10})],
+    "ido": [(BU(4), NJ(4)), (BU(7, 3), HS(73))],
+    "wedo": [({"k": "tenframe", "count": 55, "frames": 6}, NJ(5, 5)), ({"k": "rod", "n": 10}, NJ(10)), ([BU(6), BU(8)], BU(9))],
+    "youdo": [({"k": "tenframe", "count": 30, "frames": 3}, NJ(3)), ({"k": "rod", "n": 5}, NJ(5)), ({"k": "tenframe", "count": 40, "frames": 4}, NJ(4)), (BU(7, 3), HS(40, 90, 100)),
+              ([BU(6), BU(8)], HS(60, 80)), (BU(8), NJ(8)), (BU(8, 1), NJ(8, 1)), ({"k": "rod", "n": 9}, NJ(9))],
+    "exit": [({"k": "tenframe", "count": 70, "frames": 7}, NJ(7)), ([BU(1), BU(0, 10)], {"k": "cube", "n": 10})],
+})

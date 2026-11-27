@@ -132,6 +132,27 @@
     const g = gs[pick];
     if (scroll && g && g.classList.contains('gpick')) g.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
     bestTop();                          // the picked problem's best tools, on top of the guide
+    toolOffers();
+  }
+  // an open tool that was set up for one problem, after the teacher moves on to another: it does not silently keep the old
+  // numbers; a strip under its title says which problem it shows and offers the new problem's numbers (one tap)
+  function toolOffers() {
+    const P = currentProblem(), id = P ? (P.key || P.label) : '';
+    const box = document.querySelector('#guideBody .gthis .gq.gpick .gtools') || document.querySelector('#guideBody .gthis .gtools');
+    let list = []; try { list = JSON.parse((box && box.dataset.tools) || '[]'); } catch (e) { }
+    document.querySelectorAll('body > .panel').forEach(pn => {
+      const t = pn._tool, old = pn.querySelector('.pnew');
+      if (!t || !t.cfg || !t.q) { if (old) old.remove(); return; }
+      const was = t.q.key || t.q.label, k = t.k;
+      const nc = list.find(c => c.k === k) || null;
+      if (!id || id === was || (nc && JSON.stringify(nc) === JSON.stringify(t.cfg))) { if (old) old.remove(); return; }
+      const bar = old || document.createElement('div'); bar.className = 'pnew';
+      bar.innerHTML = '';
+      const msg = document.createElement('span'); msg.textContent = `This shows ${t.q.label || 'the last problem'}.` + (nc ? '' : ` ${P.label || 'This problem'} has no set-up for this tool.`);
+      bar.appendChild(msg);
+      if (nc) { const go = document.createElement('button'); go.type = 'button'; go.textContent = `↻ Use ${P.label || 'this problem'}`; go.onclick = e => { e.stopPropagation(); TOOLS[k][1](nc); }; bar.appendChild(go); }
+      if (!old) { const ph = pn.querySelector('.ph'); ph.parentNode.insertBefore(bar, ph.nextSibling); }
+    });
   }
   function arrowStep(d) {
     if (mode === 'sheet') return SMAP.length ? stepSheetProblem(d) : $(d > 0 ? 'next' : 'prev').click();
@@ -441,8 +462,17 @@
   $('fs').onclick = () => document.fullscreenElement ? document.exitFullscreen() : document.documentElement.requestFullscreen();
 
   /* ---------- draggable pieces (per slide) ---------- */
+  // in the student sheet view a piece opens in a tool window over the sheet (each click adds one more), so the sheet stays
+  // where it was; it used to switch to the slides (Tim 27 Nov: "it does weird things to the lesson")
+  const SHEET_PIECES = {}, PIECE_NAME = { rod: 'Ten rods', cube: 'Cubes', red: 'Counters', yellow: 'Counters', tenframe: 'Ten frame',
+    flat: 'Hundred flats', p100: 'Place value counters', p10: 'Place value counters', p1: 'Place value counters', pvchart: 'Place value chart', gridp: 'Grid' };
   function addPiece(kind) {
-    if (mode === 'sheet') setMode('slides');
+    if (mode === 'sheet') {
+      const grp = /^p(100|10|1)$/.test(kind) ? 'pvc' : kind === 'yellow' ? 'red' : kind, l = (SHEET_PIECES[grp] = SHEET_PIECES[grp] || []);
+      if (!$('p-pc-m' + grp)) l.length = 0;
+      l.push({ k: kind });
+      return piecePanel('m' + grp, PIECE_NAME[kind] || 'Pieces', l);
+    }
     (pieces[cur] = pieces[cur] || []).push({ k: kind, x: 700 + Math.random() * 200, y: 250 + Math.random() * 150 });
     store('pieces', pieces); renderPieces(); setTool('point');
   }
@@ -569,14 +599,15 @@
     if (!p || !p.isConnected || p.dataset.docked === '1') return;
     const A = panelArea(), body = p.querySelector('.pb2');
     p.style.maxWidth = (A.r - A.l) + 'px'; p.style.maxHeight = (A.b - A.t) + 'px';
-    if (body) { const hh = (p.querySelector('.ph') || {}).offsetHeight || 36; body.style.maxHeight = Math.max(60, A.b - A.t - hh - 4) + 'px'; }
+    // (the body is CSS-zoomed, which scales its own max-height too: divide by the zoom so the limit is in screen pixels)
+    if (body) { const hh = (p.querySelector('.ph') || {}).offsetHeight || 36, zz = parseFloat(body.style.zoom) || 1; body.style.maxHeight = (Math.max(60, A.b - A.t - hh - 4) / zz) + 'px'; }
     const r = p.getBoundingClientRect();
     let x = p.offsetLeft, y = p.offsetTop;
     if (r.right > A.r) x -= r.right - A.r; if (x < A.l) x = A.l;
     if (r.bottom > A.b) y -= r.bottom - A.b; if (y < A.t) y = A.t;
     p.style.left = Math.round(x) + 'px'; p.style.top = Math.round(y) + 'px';
   }
-  window.addEventListener('resize', () => document.querySelectorAll('body > .panel').forEach(keepIn));
+  window.addEventListener('resize', () => document.querySelectorAll('body > .panel').forEach(p => p._fit ? p._fit(true) : keepIn(p)));
   function panel(id, title, bodyFn, x, y) {
     let p = $(id);
     if (p) { p.remove(); return; }
@@ -588,15 +619,60 @@
     const body = p.querySelector('.pb2');
     bodyFn(body);
     let z = PANEL_ZOOM[id] || 1;
-    const setZ = v => { z = Math.max(0.5, Math.min(3, v)); body.style.zoom = z; PANEL_ZOOM[id] = z; };
+    const setZ = v => { z = Math.max(0.3, Math.min(3, v)); body.style.zoom = z; PANEL_ZOOM[id] = z; if (p.isConnected) keepIn(p); };
+    // the tool's content always fits the window's width (Tim 27 Nov: the number line 0 to 1,000 was cut off, with a
+    // scroll bar inside the window): when the window is as wide as the screen allows, the content is scaled down to fit
+    const fitW = () => {
+      if (p.dataset.docked === '1' || body.style.display === 'none') return;
+      for (let k = 0; k < 4; k++) { const sw = body.scrollWidth, cw = body.clientWidth; if (!cw || sw <= cw + 1) break; setZ(z * cw / sw * 0.995); }
+    };
+    // ...and on open (and when the screen changes size) its height too, so every control is in view without scrolling
+    // inside the window (Tim 27 Nov: the decimal grid's tenths/hundredths switch was below the fold)
+    const fitH = () => {
+      if (p.dataset.docked === '1' || body.style.display === 'none') return;
+      for (let k = 0; k < 4; k++) { const sh = body.scrollHeight, ch = body.clientHeight; if (!ch || sh <= ch + 1) break; setZ(z * ch / sh * 0.995); }
+    };
+    p._fit = all => { keepIn(p); fitW(); if (all) { keepIn(p); fitH(); } keepIn(p); };
     setZ(z);
-    p.querySelector('.zm').onclick = () => { setZ(z / 1.2); keepIn(p); };
-    p.querySelector('.zp').onclick = () => { setZ(z * 1.2); keepIn(p); };
+    // a docked tool (side by side) is scaled to fit the column: A+ / A- or the corner handle first let it float again at the
+    // size it had in the column, then make it bigger or smaller (so a teacher can enlarge it for the back row)
+    const undockHere = () => {
+      if (p.dataset.docked !== '1' || !window.AwsajDock) return;
+      window.AwsajDock.undock(p);
+      const m = /scale\(([\d.]+)\)/.exec(p.style.transform || '');
+      if (m) { const r = p.getBoundingClientRect(); p.style.transform = ''; p.style.transformOrigin = ''; setZ(z * parseFloat(m[1])); p.style.left = Math.round(r.left) + 'px'; p.style.top = Math.round(r.top) + 'px'; }
+      const ph = p.querySelector('.ph'); if (ph) { ph.style.transform = ''; ph.style.width = ''; ph.style.marginBottom = ''; }
+    };
+    p.querySelector('.zm').onclick = () => { undockHere(); setZ(z / 1.2); p._fit(); };
+    p.querySelector('.zp').onclick = () => { undockHere(); setZ(z * 1.2); p._fit(); };
     // resize: only the corner handle
     const prz = p.querySelector('.rz'); let pr;
-    prz.addEventListener('pointerdown', e => { e.stopPropagation(); e.preventDefault(); prz.setPointerCapture(e.pointerId); pr = { x: e.clientX, y: e.clientY, w: p.offsetWidth, h: p.offsetHeight, z }; });
-    prz.addEventListener('pointermove', e => { if (!pr) return; const k = Math.max((pr.w + e.clientX - pr.x) / pr.w, (pr.h + e.clientY - pr.y) / pr.h); setZ(pr.z * k); });
-    const rzEnd = () => { if (pr) { pr = null; keepIn(p); } };
+    prz.addEventListener('pointerdown', e => { e.stopPropagation(); e.preventDefault(); undockHere(); prz.setPointerCapture(e.pointerId);
+      const r = p.getBoundingClientRect(); pr = { dx: r.right - e.clientX, dy: r.bottom - e.clientY, z, ov: body.scrollHeight > body.clientHeight + 1 }; });
+    // the corner follows the pointer from where the window is NOW: when the window reaches the screen edge it moves
+    // left/up and keeps growing while the pointer is held at the edge, up to the whole screen area (Tim 27 Nov: the number
+    // line "would not let me move/expand it more to the right"); never wider or taller than the screen, so ✕ stays reachable
+    // held still at the screen's edge, the window keeps growing (a few times a second) until it fills the screen
+    let edgeT = 0;
+    const atEdge = e => { const A = panelArea(); return e.clientX >= A.r - 6 || e.clientY >= A.b - 6; };
+    const edgeGrow = e => { clearInterval(edgeT); edgeT = 0; if (!pr || !atEdge(e)) return;
+      let last = -1; edgeT = setInterval(() => { if (!pr) { clearInterval(edgeT); edgeT = 0; return; } const w = p.offsetWidth * 10000 + p.offsetHeight;
+        grow(e); if (w === last) { clearInterval(edgeT); edgeT = 0; } last = w; }, 80); };
+    prz.addEventListener('pointermove', e => { grow(e); edgeGrow(e); });
+    function grow(e) {
+      if (!pr) return;
+      const r = p.getBoundingClientRect(), A = panelArea();
+      // at the screen's edge it grows by a step, and keepIn moves it left / up to make room, up to the whole screen
+      const wantW = e.clientX >= A.r - 6 ? Math.min(A.r - A.l, r.width + 40) : Math.min(A.r, e.clientX + pr.dx) - r.left;
+      const wantH = e.clientY >= A.b - 6 ? Math.min(A.b - A.t, r.height + 40) : Math.min(A.b, e.clientY + pr.dy) - r.top;
+      const k = Math.max(wantW / r.width, wantH / r.height);
+      if (!(k > 0) || Math.abs(k - 1) < 0.004) return;
+      setZ(z * k); p._fit();
+      // growing stops once the window fills the screen's height (the tool would only scroll inside)
+      if (k > 1 && !pr.ov && body.scrollHeight > body.clientHeight + 1) setZ(z * body.clientHeight / body.scrollHeight);
+      p._fit();
+    }
+    const rzEnd = () => { clearInterval(edgeT); edgeT = 0; if (pr) { pr = null; p._fit(); } };
     prz.addEventListener('pointerup', rzEnd); prz.addEventListener('pointercancel', rzEnd);
     p.querySelector('.x').onclick = () => p.remove();
     p.querySelector('.sm').onclick = () => { body.style.display = body.style.display === 'none' ? '' : 'none'; keepIn(p); };
@@ -607,7 +683,7 @@
       if (e.button > 0 || (e.target.closest && e.target.closest('button, input, select, textarea, a, .rz'))) return;
       const onBar = e.target.closest && e.target.closest('.ph');
       if (!onBar && e.target !== p && e.target !== body) return;      // inside the tool: the tool's own clicks and drags
-      if (p.dataset.docked === '1' && window.AwsajDock) { window.AwsajDock.undock(p, e); }
+      if (p.dataset.docked === '1' && window.AwsajDock) undockHere();
       e.preventDefault(); p.setPointerCapture(e.pointerId); mv = e.pointerId;
       sx = e.clientX; sy = e.clientY; ox = p.offsetLeft; oy = p.offsetTop; p.style.zIndex = 45 + (++pz); p.classList.add('moving');
     };
@@ -621,7 +697,9 @@
     const endMove = e => { if (mv !== e.pointerId) return; mv = null; p.classList.remove('moving'); keepIn(p); };
     p.addEventListener('pointerup', endMove); p.addEventListener('pointercancel', endMove);
     if (window.ResizeObserver) new ResizeObserver(() => { if (mv == null && !pr) keepIn(p); }).observe(p);
-    keepIn(p);
+    p._fit(true);
+    // pictures and fonts inside the tool can change its size after it opens: fit again once they are in
+    setTimeout(() => p.isConnected && p._fit(true), 60);
   }
   const PANEL_ZOOM = {};
   /* ---------- tools opened already set up with a problem's numbers ----------
@@ -987,7 +1065,7 @@
     pv1: ['🔴 1', () => addPiece('p1')],
     pvchart: ['▥ Place value chart', cfg => {
       const c = cfgOf(cfg);
-      if (!c) { if (mode === 'sheet') setMode('slides'); (pieces[cur] = pieces[cur] || []).unshift({ k: 'pvchart', x: 380, y: 300 }); store('pieces', pieces); renderPieces(); setTool('point'); return; }
+      if (!c) { if (mode === 'sheet') return addPiece('pvchart'); (pieces[cur] = pieces[cur] || []).unshift({ k: 'pvchart', x: 380, y: 300 }); store('pieces', pieces); renderPieces(); setTool('point'); return; }
       const d = c.digits != null ? c.digits : c.n != null ? c.n : c.value, g = pvDigits(d);
       let cols = pvCols(Object.assign({}, c, { digits: d }));
       if (g && Array.isArray(c.cols) && c.cols.length) {     // never lose a digit: add the columns the number needs
@@ -1059,11 +1137,12 @@
   }
   function updateSheetCount() { try { fbSheetMarks(); } catch (e) { } if (mode === 'sheet' && sheetPages.length) $('count').textContent = 'Page ' + (visiblePage() + 1) + ' / ' + sheetPages.length; }
   let followT;
-  $('sheet').addEventListener('scroll', () => { updateSheetCount(); clearTimeout(followT);
+  $('sheet').addEventListener('scroll', () => { updateSheetCount(); clearTimeout(followT); if ($('sheet').clientWidth === sheetW && performance.now() > anchorHold) noteSheetAnchor();
     followT = setTimeout(() => { const b = $('sheet').getBoundingClientRect();
       // keep the picked problem while any of it is still in view (an arrow key scrolls to it); re-pick only once it has left
       const f = document.querySelector('.sfocus'), fr = f && f.getBoundingClientRect();
-      if (fr && fr.bottom > b.top + 8 && fr.top < b.bottom - 8) return;
+      if (fr && fr.bottom > b.top + 8 && fr.top < b.bottom - 8) { followHold = 0; return; }
+      if (performance.now() < followHold) return;
       focusSheet(sheetSpotAt(b.top + b.height * 0.4)); }, 120); });
   $('sheet').addEventListener('click', e => { if (tool === 'point') focusSheet(sheetSpotAt(e.clientY, e.clientX)); });
   async function loadSheet() {
@@ -1117,6 +1196,15 @@
     if (!pages.length) { fr.remove(); throw new Error('no pages'); }
     const css = [...d.querySelectorAll('style')].map(x => x.outerHTML).join('');
     const base = new URL(src, location.href).href, lvl = d.body.dataset.level || '';
+    // the sheet's own <body> class and style (e.g. "fillg g2"): its CSS sizes the pictures and answer boxes by them, so a
+    // page shown without them lays out differently from the sheet (pictures spilled out of their problem)
+    const esc = v => String(v).replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;');
+    const bAttr = (d.body.className ? ` class="${esc(d.body.className)}"` : '') + (d.body.getAttribute('style') ? ` style="${esc(d.body.getAttribute('style'))}"` : '');
+    const hAttr = (d.documentElement.className ? ` class="${esc(d.documentElement.className)}"` : '') + (d.documentElement.getAttribute('style') ? ` style="${esc(d.documentElement.getAttribute('style'))}"` : '');
+    // and the page's own wrappers (e.g. <div id="pages" data-level="2">): rules such as div[data-level="2"] .cell .vis size
+    // the pictures, so the page goes back inside a copy of each wrapper it sat in
+    const wrapped = pg => { let h = pg.outerHTML; for (let a = pg.parentElement; a && a !== d.body && a !== d.documentElement; a = a.parentElement) {
+      const c = a.cloneNode(false); ['margin', 'padding', 'border'].forEach(k => c.style.setProperty(k, '0', 'important')); c.innerHTML = '\u0001'; h = c.outerHTML.replace('\u0001', () => h); } return h; };
     const yd = pages.findIndex(pg => pg.querySelector('.sec-youdo'));
     // where each problem sits (as the PDF's map gives it): the arrow keys and the guide follow the sheet's problems
     if (!SMAP.length) pages.forEach((pg, pi) => { const pr = pg.getBoundingClientRect();
@@ -1128,11 +1216,11 @@
       const el = document.createElement('div'); el.className = 'spage hpage';
       el.innerHTML = `<span class="plabel">Page ${i + 1} of ${pages.length}</span>`;
       const f = document.createElement('iframe'); f.className = 'hframe'; f.tabIndex = -1; f.setAttribute('scrolling', 'no');
-      f.srcdoc = `<!doctype html><html><head><meta charset="utf-8"><base href="${base}">${css}<style>html,body{margin:0;padding:0;overflow:hidden;background:#fff}.page{margin:0!important;box-shadow:none!important}</style></head><body data-level="${lvl}">${pg.outerHTML}</body></html>`;
+      f.srcdoc = `<!doctype html><html${hAttr}><head><meta charset="utf-8"><base href="${base}">${css}<style>html,body{margin:0;padding:0;overflow:hidden;background:#fff}.page{margin:0!important;box-shadow:none!important}</style></head><body${d.body.hasAttribute('data-level') ? ` data-level="${esc(lvl)}"` : ''}${bAttr}>${wrapped(pg)}</body></html>`;
       const cv = document.createElement('canvas'); cv.className = 'sink' + (tool !== 'point' ? ' active' : '');
       cv.width = 1240; cv.height = Math.round(1240 * 296.5 / 210); cv.dataset.page = i;
       el.appendChild(f); el.appendChild(cv); box.appendChild(el);
-      sheetPages[i] = { el, cv, ctx: cv.getContext('2d') }; cv._lw = 1240; cv._lh = Math.round(1240 * 296.5 / 210); watchPage(i);
+      sheetPages[i] = { el, cv, ctx: cv.getContext('2d') }; cv._lw = 1240; cv._lh = Math.round(1240 * 296.5 / 210); watchPage(i); watchHtmlPage(i, f);
       bindInk(cv, () => sheetInk[i] || [], l => sheetInk[i] = l, () => redrawSheetPage(i), 1240 / 1600 * 1.1, () => store('sheet', sheetInk));
       redrawSheetPage(i);
     });
@@ -1140,9 +1228,34 @@
     // the sheet view may be hidden while it loads, and the guide panel changes its width: fit the pages whenever the box resizes
     if (window.ResizeObserver) new ResizeObserver(() => fitHtmlPages()).observe(box);
   }
+  let sheetW = 0;
   function fitHtmlPages() {
     document.querySelectorAll('.hpage').forEach(el => { const f = el.querySelector('.hframe'); if (f && f.offsetWidth) f.style.transform = `scale(${el.clientWidth / f.offsetWidth})`; });
+    keepSheetPlace();
   }
+  // the sheet got wider or narrower (guide opened, a tool docked in a column, window resized): the pages re-fit, so keep
+  // the same part of the sheet in view, and the picked problem fully in view when it fits
+  function keepSheetPlace() {
+    const box = $('sheet'); if (!box || !box.clientWidth || mode !== 'sheet') { sheetW = 0; return; }
+    if (sheetW && sheetW !== box.clientWidth && box.scrollHeight) {
+      const f = document.querySelector('.sfocus'), b = box.getBoundingClientRect();
+      // first put the picked problem back where it was on screen (so docking and undocking a tool come back to the same place)
+      let r = f && f.getBoundingClientRect();
+      anchorHold = performance.now() + 250;    // the scroll this causes (or a clamp at the top) must not move the anchor
+      if (r && r.height && sheetAnchor != null) { box.scrollTop += (r.top - b.top) - sheetAnchor; r = f.getBoundingClientRect(); }
+      if (r && r.height) {
+        if (r.height <= b.height - 16 && (r.top < b.top + 8 || r.bottom > b.bottom - 8)) box.scrollTop += (r.top + r.height / 2) - (b.top + b.height / 2);
+        else if (r.height > b.height - 16 && (r.top > b.top + 8 || r.bottom < b.top + 40)) box.scrollTop += r.top - b.top - 8;
+      }
+    }
+    if (!sheetW) noteSheetAnchor();
+    sheetW = box.clientWidth;
+  }
+  let sheetAnchor = null, anchorHold = 0, followHold = 0;
+  // scroll the picked problem into view; while that smooth scroll runs (it can pause on a busy computer) the sheet does
+  // not re-pick the problem under the middle of the view
+  function scrollToFocus(f) { followHold = performance.now() + 2500; f.scrollIntoView({ block: 'center', behavior: 'smooth' }); }      // where the picked problem's frame sits in the sheet view (px from its top), kept as it scrolls
+  function noteSheetAnchor() { const f = document.querySelector('.sfocus'), box = $('sheet'); sheetAnchor = f && box && box.clientWidth ? f.getBoundingClientRect().top - box.getBoundingClientRect().top : null; }
   window.addEventListener('resize', fitHtmlPages);
   window.addEventListener('beforeprint', () => document.querySelectorAll('.hframe').forEach(f => f.style.transform = 'none'));
   window.addEventListener('afterprint', fitHtmlPages);
@@ -1195,7 +1308,7 @@
     let at = sheetQ ? order.findIndex(k => SMAP[k] === sheetQ) : -1;
     at = at === -1 ? (d > 0 ? 0 : order.length - 1) : Math.max(0, Math.min(order.length - 1, at + d));
     const m = SMAP[order[at]]; focusSheet(m);
-    const f = document.querySelector('.sfocus'); if (f) f.scrollIntoView({ block: 'center', behavior: 'smooth' });
+    const f = document.querySelector('.sfocus'); if (f) scrollToFocus(f);
   }
   function focusSheet(m) {
     if (!m || (sheetQ && sheetQ.q === m.q && sheetQ.p === m.p && sheetQ.l === m.l)) return;
@@ -1203,9 +1316,45 @@
     document.querySelectorAll('.sfocus').forEach(x => x.remove());
     const pg = sheetPages[m.p]; if (!pg) return;
     const f = document.createElement('div'); f.className = 'sfocus';
-    f.style.top = (m.t * 100) + '%'; f.style.height = ((m.b - m.t) * 100) + '%';
-    f.style.left = (m.l * 100) + '%'; f.style.width = ((m.r - m.l) * 100) + '%';
-    pg.el.appendChild(f); renderGuide();
+    f.dataset.q = m.q; f.dataset.p = m.p; placeFocus(f, m);
+    pg.el.appendChild(f); renderGuide(); noteSheetAnchor();
+  }
+  // the frame sits just OUTSIDE the problem (FOCUS_PAD px each side), so its border never lies on the problem's
+  // picture or words (Tim, 27 Nov: "it goes over the problems"); it has no fill and takes no clicks
+  const FOCUS_PAD = 7;
+  function placeFocus(f, m) {
+    f.style.top = `calc(${(m.t * 100).toFixed(3)}% - ${FOCUS_PAD}px)`; f.style.height = `calc(${((m.b - m.t) * 100).toFixed(3)}% + ${2 * FOCUS_PAD}px)`;
+    f.style.left = `calc(${(m.l * 100).toFixed(3)}% - ${FOCUS_PAD}px)`; f.style.width = `calc(${((m.r - m.l) * 100).toFixed(3)}% + ${2 * FOCUS_PAD}px)`;
+  }
+  // HTML sheet: the problem map (L.sheetMap) is measured from the PDF, whose layout can differ from the web page
+  // (fonts, pictures that load late). Measure each problem where it really is on the shown page, and again whenever
+  // the page re-lays itself out (fonts, pictures, size), then move the frame to match.
+  function remapHtmlPage(i) {
+    const pg = sheetPages[i], fr = pg && pg.el.querySelector('.hframe'), d = fr && fr.contentDocument;
+    const page = d && d.querySelector('.page'); if (!page) return;
+    const pr = page.getBoundingClientRect(); if (!pr.height || !pr.width) return;
+    let moved = false;
+    page.querySelectorAll('[data-q]').forEach(el => {
+      const r = el.getBoundingClientRect(); if (!r.height) return;
+      const q = el.dataset.q, v = { t: (r.top - pr.top) / pr.height, b: (r.bottom - pr.top) / pr.height, l: (r.left - pr.left) / pr.width, r: (r.right - pr.left) / pr.width };
+      let m = SMAP.find(x => x.p === i && x.q === q && !x._seen) || SMAP.find(x => x.q === q && !x._seen && !x._html);
+      if (!m) { m = { q, p: i }; SMAP.push(m); }
+      m._seen = true;
+      if (m.p !== i || ['t', 'b', 'l', 'r'].some(k => Math.abs((m[k] || 0) - v[k]) > 0.0005)) moved = true;
+      Object.assign(m, v, { p: i, _html: true });
+    });
+    SMAP.forEach(x => delete x._seen);
+    if (moved && sheetQ) { const f = document.querySelector('.sfocus'); if (f) { const pgs = sheetPages[sheetQ.p]; if (pgs && f.parentElement !== pgs.el) pgs.el.appendChild(f); f.dataset.p = sheetQ.p; placeFocus(f, sheetQ); } }
+  }
+  function watchHtmlPage(i, f) {
+    const go = () => remapHtmlPage(i);
+    f.addEventListener('load', () => {
+      go();
+      const w = f.contentWindow, d = f.contentDocument; if (!d) return;
+      if (d.fonts && d.fonts.ready) d.fonts.ready.then(go);
+      d.querySelectorAll('img').forEach(im => { if (!im.complete) { im.addEventListener('load', go); im.addEventListener('error', go); } });
+      if (w && w.ResizeObserver) { const ro = new w.ResizeObserver(go); d.querySelectorAll('.page, .page [data-q]').forEach(x => ro.observe(x)); }
+    });
   }
   /* Teacher wording layout (README "Teacher wording layout"): every note shows the student-facing line first
      ("In this lesson we will ...", "In this problem we ..."), then shaded blocks with colored headings, one per kind,
@@ -1727,6 +1876,6 @@
   window.AwsajPlayer.nav = { mode: () => mode, cur: () => cur, sheetQ: () => sheetQ, toast, fit,
     go: (i, n) => { if (mode === 'sheet') setMode('slides'); show(i); if (n != null && n >= 0) setPick(n); },
     sheet: m => { if (mode !== 'sheet') setMode('sheet'); else loadSheet();
-      const done = () => { if (!m) return; sheetQ = null; focusSheet(m); const f = document.querySelector('.sfocus'); if (f) f.scrollIntoView({ block: 'center', behavior: 'smooth' }); };
+      const done = () => { if (!m) return; sheetQ = null; focusSheet(m); const f = document.querySelector('.sfocus'); if (f) scrollToFocus(f); };
       let t = 0; const wait = () => sheetPages.length > (m ? m.p : 0) ? done() : (++t < 150 && setTimeout(wait, 100)); wait(); } };
 })();

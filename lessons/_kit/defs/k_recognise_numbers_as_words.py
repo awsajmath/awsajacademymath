@@ -235,3 +235,61 @@ L["warm4_guides"] = [
        "Frame: “10 is bigger than 6.”", "Build the two cube towers.", "Circling 6. Response: “Which has more cubes?”", [{"k": "compare", "a": 10, "b": 6}],
        S(["Build towers of 10 and 6 cubes.", "Stand them side by side."], ["Draw 10 dots and 6 dots in rows.", "Match them. 10 has more."], "“10 is more than 6.”", [{"k": "compare", "a": 10, "b": 6}])),
 ]
+
+# ---------- best tools (27 Nov; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------
+# A number word, its numeral and its amount are one number: the amount on a ten frame (the lesson's grid row: dots,
+# numeral, word) first; the numeral with its amount and its word together (planned numeralwrite, which shows all three
+# and traces the numeral) second; the number cards 0 to 10 (find the numeral, put them in order) third. Comparing words:
+# the amounts, never the word length (compare towers).
+from lessons import set_best, set_support_tools  # noqa: E402
+TF = lambda n: {"k": "tenframe", "count": n, "frames": 1}
+NW = lambda n: {"k": "numeralwrite", "n": n, "show_amount": True}
+NC = lambda **k: dict({"k": "numcards", "from": 0, "to": 10}, **k)
+MATCH = lambda a, b, c: [TF(a), NW(b), {"k": "seqcards", "set": "events", "cards": [{0: "zero", 1: "one", 2: "two", 3: "three", 4: "four", 5: "five", 6: "six", 7: "seven", 8: "eight", 9: "nine", 10: "ten"}[x] for x in (a, b, c)]}]
+set_best(L, {
+    "warm": [
+        [{"k": "countmat", "n": 3, "kind": "cube", "layout": "line"}, {"k": "cube", "n": 3}, {"k": "dotcards", "n": 3, "layout": "dice"}],
+        [{"k": "shapes2d", "shapes": ["circle", "square", "triangle"], "show": ["sides"], "hideNames": True}, {"k": "patternblocks", "pieces": ["triangle", "square"]}],
+        [{"k": "numbertrack", "from": 5, "to": 10, "hide": [8]}, {"k": "cube", "towers": [6, 7, 8, 9]}, {"k": "numcards", "from": 5, "to": 10, "hide": [8]}],
+        [{"k": "compare", "a": 10, "b": 6}, {"k": "matchline", "a": 10, "b": 6, "kind_a": "counter", "kind_b": "counter", "spread": "even"}, {"k": "cube", "towers": [10, 6]}],
+    ],
+    "prereq": [
+        [TF(6), NW(6), NC()],
+        [NC(), NW(9), TF(9)],
+        [{"k": "countmat", "n": 4, "kind": "apple", "layout": "line"}, NW(4), {"k": "objects", "kind": "apple", "n": 4}],
+    ],
+    "ido": [MATCH(3, 1, 5), [TF(4), NW(4), {"k": "fingers", "n": 4}]],
+    "wedo": [
+        MATCH(2, 8, 6),
+        [NW(7), TF(7), NW(0)],
+        [TF(9), NW(9), {"k": "countmat", "n": 9, "kind": "cube", "layout": "array"}],
+        [NW(5), {"k": "fingers", "n": 5}, NW(4)],
+    ],
+    "youdo": [
+        [NW(1), TF(10), NW(10)],
+        [TF(2), NW(2), {"k": "fingers", "n": 2}],
+        [{"k": "countmat", "n": 7, "kind": "cube", "layout": "line", "target": 4}, {"k": "objects", "kind": "cube", "n": 7, "color": "yellow"}, NW(4)],
+        MATCH(4, 9, 0),
+        [{"k": "countmat", "n": 8, "kind": "cube", "layout": "line"}, NW(8), {"k": "objects", "kind": "cube", "n": 8, "color": "yellow"}],
+        [NW(7), {"k": "fingers", "n": 7}, TF(7)],
+        [{"k": "compare", "a": 7, "b": 10}, {"k": "matchline", "a": 7, "b": 10, "kind_a": "counter", "kind_b": "counter", "spread": "even"}, {"k": "cube", "towers": [7, 10]}],
+        [{"k": "numcards", "from": 1, "to": 3, "order": "shuffle"}, {"k": "cube", "towers": [1, 2, 3]}, NW(3)],
+    ],
+    "exit": [[NW(8), TF(8), NW(3)], [NW(5), {"k": "fingers", "n": 5}, TF(5)]],
+})
+set_support_tools(L, {
+    "warm": [
+        ({"k": "cube", "n": 3}, {"k": "dotcards", "n": 3, "layout": "line"}),
+        ({"k": "patternblocks", "pieces": ["triangle", "square"]}, {"k": "shapes2d", "shape": "triangle", "show": ["sides"]}),
+        ({"k": "cube", "towers": [6, 7, 8, 9]}, {"k": "numbertrack", "from": 6, "to": 9, "hide": [8]}),
+        ({"k": "cube", "towers": [10, 6]}, {"k": "matchline", "a": 10, "b": 6, "kind_a": "counter", "kind_b": "counter", "spread": "even"}),
+    ],
+    "prereq": [(TF(6), NW(6)), (NC(), NW(9)), ({"k": "counters", "n": 4, "rows": 4}, NW(4))],
+    "ido": [([TF(5), NC(to=5)], MATCH(3, 1, 5)[2]), (TF(4), NW(4))],
+    "wedo": [([TF(8), NC()], MATCH(2, 8, 6)[2]), (TF(7), [NW(7), NW(0)]), (TF(9), TF(9)), ({"k": "seqcards", "set": "events", "cards": ["four", "five"]}, NW(5))],
+    "youdo": [([TF(1), TF(10)], [NW(1), NW(10)]), (TF(2), NW(2)), ({"k": "objects", "kind": "cube", "n": 7, "color": "yellow"}, {"k": "countmat", "n": 7, "kind": "cube", "layout": "line", "target": 4}),
+              ([TF(9), NC()], MATCH(4, 9, 0)[2]), ({"k": "cube", "n": 8}, NW(8)), ({"k": "fingers", "n": 7}, NW(7)),
+              ({"k": "counters", "n": 17, "rows": 10}, {"k": "matchline", "a": 7, "b": 10, "kind_a": "counter", "kind_b": "counter", "spread": "even"}),
+              ({"k": "cube", "towers": [1, 2, 3]}, {"k": "numcards", "from": 1, "to": 3})],
+    "exit": [([TF(8), TF(3)], [NW(8), NW(3)]), ({"k": "fingers", "n": 5}, NW(5))],
+})

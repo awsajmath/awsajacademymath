@@ -292,3 +292,60 @@ L["warm4_guides"] = [
          support=dict(concrete=["Lay number cards 10 to 20 on the floor.", "Stand on the card the arrow shows."], visual=["Draw a line down from the arrow to the number.", "Write 18."],
                       say="“The arrow is on 18.”", tools=[{"k": "numberline", "from": 10, "to": 20, "labels": "all", "marks": [18]}])),
 ]
+
+# ---------- best tools (27 Nov; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------
+# Ordering to 20: the 0 to 20 number line with the numbers marked (the lesson's model: smallest is furthest left) first;
+# the numbers built on double ten frames (a full frame is 1 ten, then compare the ones) second; cube towers of the
+# numbers side by side (a staircase: the order you can see) third.
+from lessons import set_best, set_support_tools  # noqa: E402
+NL = lambda *ns: {"k": "numberline", "from": 0, "to": 20, "marks": list(ns)}
+TF = lambda n: {"k": "tenframe", "count": n, "frames": 2}
+TW = lambda *ns: {"k": "cube", "towers": list(ns)}
+set_best(L, {
+    "warm": [
+        [{"k": "dotcards", "n": 6, "layout": "dice"}, {"k": "dice", "n": 1, "value": 6}, {"k": "flashdots", "n": 6, "style": "dice", "seconds": 2}],
+        [{"k": "shapes2d", "shapes": ["circle", "triangle", "square"], "show": ["sides"], "hideNames": True}, {"k": "patternblocks", "pieces": ["triangle", "square"]}],
+        [{"k": "storymat", "scene": "tree", "item": "bird", "start": 5, "change": 1, "action": "join", "answer": 6}, {"k": "tenframe", "count": 5, "count2": 1}, {"k": "numbertrack", "from": 0, "to": 10, "marker": 5, "hide": [6]}],
+        [{"k": "numberline", "from": 10, "to": 20, "labels": "all", "marks": [{"at": 18, "show": "?", "answer": 18}]}, {"k": "numcards", "from": 10, "to": 20}, TF(18)],
+    ],
+    "prereq": [
+        [{"k": "compare", "a": 14, "b": 16}, NL(14, 16), TW(14, 16)],
+        [TF(19), {"k": "bundles", "tens": 1, "ones": 9}, {"k": "rekenrek", "beads": 20, "show": 19}],
+        [{"k": "unitmeasure", "mode": "height", "items": [{"name": "A", "len": 5}, {"name": "B", "len": 2}, {"name": "C", "len": 7}], "unit": "cubes", "units": True}, TW(5, 2, 7), NL(5, 2, 7)],
+    ],
+    "ido": [[NL(19, 8, 11), TF(19), TW(19, 8, 11)], [NL(13, 18, 15), TW(13, 18, 15), {"k": "numcards", "from": 13, "to": 18}]],
+    "wedo": [
+        [NL(19, 0, 15), {"k": "numcards", "from": 0, "to": 20, "order": "shuffle"}, TW(19, 0, 15)],
+        [NL(8, 17, 14), TF(14), TW(8, 17, 14)],
+        [NL(13, {"at": 15, "show": "?", "answer": "14, 15 or 16"}, 17), {"k": "numcards", "from": 13, "to": 17}, TW(17, 15, 13)],
+        [NL(3, 15, 10), TW(3, 15, 10), {"k": "numcards", "from": 3, "to": 15}],
+    ],
+    "youdo": [
+        [NL(12, 7, 15), TW(12, 7, 15), {"k": "compare", "a": 12, "b": 15}],
+        [NL(12, 8, 15), TW(12, 8, 15), TF(12)],
+        [NL(20, 13, 9), TW(20, 13, 9), TF(13)],
+        [NL(9, 17, 14), TW(9, 17, 14), {"k": "rekenrek", "beads": 20, "show": 17}],
+        [NL(16, 7, 13), TW(16, 7, 13), TF(16)],
+        [NL(11, 19, 18), TW(11, 19, 18), {"k": "numcards", "from": 11, "to": 19, "order": "shuffle"}],
+        [TF(9), TF(17), NL(9, {"at": 13, "show": "?", "answer": "10 to 16"}, 17)],
+        [NL(9, 15, 12), TW(9, 15, 12), {"k": "compare", "a": 9, "b": 15}],
+    ],
+    "exit": [[NL(16, 18, 17), TW(16, 18, 17), {"k": "numcards", "from": 16, "to": 18, "order": "shuffle"}],
+             [NL(9, 20, 19), TW(9, 20, 19), TF(19)]],
+})
+set_support_tools(L, {
+    "warm": [
+        ({"k": "tenframe", "count": 6}, {"k": "dotcards", "n": 6, "layout": "dice"}),
+        ({"k": "patternblocks", "pieces": ["triangle", "square"]}, {"k": "shapes2d", "shapes": ["circle", "triangle", "square"], "show": ["sides"]}),
+        ({"k": "tenframe", "count": 5, "count2": 1}, {"k": "numbertrack", "from": 0, "to": 10, "marker": 5}),
+        ({"k": "numcards", "from": 10, "to": 20}, {"k": "numberline", "from": 10, "to": 20, "labels": "all", "marks": [18]}),
+    ],
+    "prereq": [(TF(16), NL(14, 16)), (TF(19), {"k": "bundles", "tens": 1, "ones": 9}), (TW(5, 2, 7), {"k": "unitmeasure", "mode": "height", "items": [{"name": "A", "len": 5}, {"name": "B", "len": 2}, {"name": "C", "len": 7}], "unit": "cubes", "units": True})],
+    "ido": [([TF(19), TW(8, 11, 19)], NL(19, 8, 11)), ([TF(18), TW(18, 15, 13)], NL(13, 18, 15))],
+    "wedo": [({"k": "numcards", "from": 0, "to": 19}, NL(19, 0, 15)), ([TF(17), TW(8, 14, 17)], NL(8, 17, 14)),
+             ({"k": "numcards", "from": 13, "to": 17}, NL(13, 17)), ([TF(15), TW(3, 10, 15)], NL(3, 15, 10))],
+    "youdo": [([TF(15), TW(15, 12, 7)], NL(12, 7, 15)), ([TF(15), TW(8, 12, 15)], NL(12, 8, 15)), ([TF(20), TW(9, 13, 20)], NL(20, 13, 9)),
+              (TW(17, 14, 9), NL(9, 17, 14)), ([TF(16), TW(16, 13, 7)], NL(16, 7, 13)), ({"k": "numcards", "from": 11, "to": 19}, NL(11, 19, 18)),
+              ([TF(9), TF(17)], [TF(13), NL(9, 17)]), ([TF(15), TW(15, 12, 9)], NL(9, 15, 12))],
+    "exit": [([TF(18), TW(16, 17, 18)], NL(16, 18, 17)), ([TF(20), TW(20, 19, 9)], NL(9, 20, 19))],
+})

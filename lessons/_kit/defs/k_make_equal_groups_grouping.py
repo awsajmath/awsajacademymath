@@ -289,3 +289,65 @@ L["warm4_guides"] = [
 
 # Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
 L["enrichment"] = "Beyond the Kindergarten CCSS: Grouping into equal groups is division (3.OA.A.2)."
+
+# ---------- best tools (27 Nov; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------
+# Grouping: the total is known, the number of groups is the "?". Equal groups (hoops) first, then the same counters
+# laid in rows of the group size (one row = one group), then the skip count (jumps of the group size). Warm-ups: own skill.
+from lessons import set_best, set_support_tools  # noqa: E402
+GQ = lambda g, e, item="counters": {"k": "equalgroups", "groups": "?", "each": e, "total": g * e, "answer": g, "item": item}
+EG = lambda g, e, item="counters": {"k": "equalgroups", "groups": g, "each": e, "total": g * e, "item": item}
+CR = lambda g, e: {"k": "counters", "n": g * e, "rows": e}
+SG = lambda g, e, item="counters": {"k": "sharemat", "mode": "group", "total": g * e, "each": e, "item": item, "plate": "hoop", "answer": g}
+NJ = lambda g, e: {"k": "numberline", "from": 0, "to": g * e, "step": e, "jumps": [[i * e, (i + 1) * e, f"+{e}"] for i in range(g)]}
+set_best(L, {
+    "warm": [
+        [{"k": "tenframe", "count": 9, "frames": 1}, {"k": "fingers", "n": 9}, {"k": "rekenrek", "beads": 20, "show": 9}],
+        [{"k": "shapes2d", "shapes": ["square", "triangle", "circle"], "show": ["vertices"]}, {"k": "patternblocks", "pieces": ["square", "triangle"]}],
+        [{"k": "compare", "a": 14, "b": 11}, {"k": "bundles", "tens": 1, "ones": 4}, {"k": "numbertrack", "from": 10, "to": 15, "marker": 11}],
+        [{"k": "hundred", "window": [81, 90], "hide": [90]}, {"k": "bundles", "tens": 8, "ones": 9}, {"k": "numbertrack", "from": 85, "to": 92, "hide": [90], "marker": 89}],
+    ],
+    "prereq": [
+        [{"k": "numberline", "from": 0, "to": 10, "labels": "all", "jumps": [[0, 2, "+2"], [2, 4, "+2"], [4, 6, "+2"], [6, 8, "+2"]], "marks": [{"at": 8, "show": "?", "answer": 8}]}, {"k": "cube", "towers": [2, 2, 2, 2]}, {"k": "numbertrack", "from": 1, "to": 10, "hide": [8]}],
+        [EG(3, 3), CR(3, 3), {"k": "dotcards", "n": 3, "layout": "dice"}],
+        [{"k": "countmat", "n": 8, "kind": "star", "layout": "array"}, {"k": "counters", "n": 8, "rows": 4}, {"k": "tenframe", "count": 8}],
+    ],
+    "ido": [[GQ(4, 2, "balls"), SG(4, 2, "balls"), NJ(4, 2)]],
+    "wedo": [
+        [GQ(2, 3, "children"), SG(2, 3, "children"), NJ(2, 3)],
+        [GQ(2, 4, "apples"), SG(2, 4, "apples"), NJ(2, 4)],
+        [EG(6, 2), SG(6, 2), NJ(6, 2)],
+        [GQ(4, 5), {"k": "tenframe", "count": 10, "count2": 10, "frames": 2}, NJ(4, 5)],
+    ],
+    "youdo": [
+        [GQ(3, 2, "cookies"), SG(3, 2, "cookies"), NJ(3, 2)],
+        [EG(3, 3, "apples"), CR(3, 3), NJ(3, 3)],
+        [GQ(2, 5, "stars"), {"k": "tenframe", "count": 5, "count2": 5}, NJ(2, 5)],
+        [{"k": "counters", "n": 8, "rows": 3}, {"k": "matchline", "a": 3, "b": 2, "kind_a": "counter", "kind_b": "counter", "spread": "even"}, {"k": "cube", "towers": [3, 2, 3]}],
+        [GQ(4, 3, "sweets"), SG(4, 3, "sweets"), NJ(4, 3)],
+        [GQ(5, 2), SG(5, 2), NJ(5, 2)],
+        [{"k": "tenframe", "count": 10, "count2": 10, "frames": 2}, {"k": "rod", "n": 2}, GQ(2, 10)],
+        [EG(4, 2), CR(4, 2), NJ(4, 2)],
+    ],
+    "exit": [
+        [GQ(3, 5), SG(3, 5), NJ(3, 5)],
+        [GQ(3, 10), {"k": "tenframe", "count": 30, "frames": 3}, {"k": "bundles", "tens": 3, "ones": 0}],
+    ],
+})
+set_support_tools(L, {
+    "warm": [
+        ({"k": "tenframe", "count": 9, "frames": 1}, {"k": "dotcards", "n": 9, "layout": "frame"}),
+        ({"k": "patternblocks", "pieces": ["square", "triangle"]}, {"k": "shapes2d", "shapes": ["square", "triangle", "circle"], "show": ["vertices"]}),
+        ({"k": "bundles", "tens": 1, "ones": 4}, {"k": "numbertrack", "from": 10, "to": 15, "marker": 11}),
+        ({"k": "bundles", "tens": 8, "ones": 9}, {"k": "hundred", "window": [81, 90], "hide": [90]}),
+    ],
+    "prereq": [({"k": "cube", "towers": [2, 2, 2, 2]}, {"k": "numberline", "from": 0, "to": 10, "labels": "all", "jumps": [[0, 2, "+2"], [2, 4, "+2"], [4, 6, "+2"], [6, 8, "+2"]]}),
+               (EG(3, 3), CR(3, 3)),
+               ({"k": "counters", "n": 8, "rows": 4}, {"k": "countmat", "n": 8, "kind": "star", "layout": "array"})],
+    "ido": [(SG(4, 2, "balls"), GQ(4, 2, "balls"))],
+    "wedo": [(SG(2, 3, "children"), GQ(2, 3, "children")), (SG(2, 4, "apples"), GQ(2, 4, "apples")), (SG(6, 2), EG(6, 2)), (SG(4, 5), GQ(4, 5))],
+    "youdo": [(SG(3, 2, "cookies"), GQ(3, 2, "cookies")), (EG(3, 3, "apples"), CR(3, 3)), (SG(2, 5, "stars"), GQ(2, 5, "stars")),
+              ({"k": "counters", "n": 8, "rows": 3}, {"k": "cube", "towers": [3, 2, 3]}),
+              (SG(4, 3, "sweets"), GQ(4, 3, "sweets")), (SG(5, 2), GQ(5, 2)),
+              ({"k": "tenframe", "count": 10, "count2": 10, "frames": 2}, CR(2, 10)), (SG(4, 2), EG(4, 2))],
+    "exit": [(SG(3, 5), GQ(3, 5)), ({"k": "tenframe", "count": 30, "frames": 3}, CR(3, 10))],
+})

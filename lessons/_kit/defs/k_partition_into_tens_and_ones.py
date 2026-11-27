@@ -290,3 +290,63 @@ L["warm4_guides"] = [
         support=S(["Put 4 red and 3 yellow counters on a ten frame.", "Count all: 7."], ["Draw 4 dots and 3 dots.", "Count all: 7."],
                   "“4 and 3 more is 7.”", [{"k": "tenframe", "count": 7}, PWT(7, 4, 3)])),
 ]
+
+# ---------- best tools (27 Nov; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------
+# Tens and ones as the two parts: the part-whole model with the tens part and the ones part (the lesson's model) first;
+# the number built in rods and cubes (planned base10 show mode; built bundles stand in) second; the tens-and-ones
+# arrow cards (planned: 20 and 8 stack to 28, not 2 and 8) where a digit is read as its value. Concrete: the rods and
+# cubes on a part-whole mat (planned partmat with tens), visual: the drawn part-whole model.
+from lessons import set_best, set_support_tools  # noqa: E402
+PW = lambda w, t, o, **k: dict({"k": "partwhole", "whole": w, "parts": [t, o]}, **k)
+B10 = lambda n: {"k": "base10", "a": n, "op": "show", "cols": ["T", "O"]}
+BU = lambda n: {"k": "bundles", "tens": n // 10, "ones": n % 10}
+AC = lambda n, **k: dict({"k": "arrowcards", "n": n, "split": True}, **k)
+PMT = lambda w, a, b, **k: dict({"k": "partmat", "whole": w, "parts": [a, b], "kind": "ten", "start": "whole"}, **k)
+set_best(L, {
+    "warm": [
+        [{"k": "countmat", "n": 6, "kind": "apple", "layout": "line"}, {"k": "objects", "kind": "apple", "n": 6}, {"k": "tenframe", "count": 6}],
+        [{"k": "numbertrack", "from": 17, "to": 21, "hide": [20], "marker": 19}, BU(19), {"k": "tenframe", "count": 19, "frames": 2}],
+        [{"k": "turns", "start": "up", "turn": "quarter", "end": True, "hide": True}, {"k": "turns", "start": "up", "turn": "half"}],
+        [{"k": "tenframe", "count": 4, "count2": 3}, {"k": "partwhole", "whole": "?", "parts": [4, 3], "answer": 7}, {"k": "fingers", "n": 7}],
+    ],
+    "prereq": [
+        [BU(24), B10(24), {"k": "pvchart", "cols": ["T", "O"], "digits": 24, "show": "hidden"}],
+        [{"k": "partwhole", "whole": 10, "parts": [6, "?"], "answer": 4}, {"k": "tenframe", "count": 6}, {"k": "partmat", "whole": 10, "parts": [6, 4], "start": "whole", "hide": "part"}],
+        [{"k": "rod", "n": 1}, {"k": "tenframe", "count": 10}, BU(10)],
+    ],
+    "ido": [[PW(47, "?", "?", answers=[40, 7]), B10(47), BU(47)], [PW("?", 1, 30, answer=31), BU(31), AC(31)]],
+    "wedo": [
+        [BU(16), {"k": "pvchart", "cols": ["T", "O"], "digits": 16}, PW(16, 10, 6)],
+        [PW(35, "?", "?", answers=[30, 5]), B10(35), BU(35)],
+        [PW(32, 30, 2), AC(32), BU(32)],
+        [PW(50, 50, "?", answer=0), BU(50), {"k": "rod", "n": 5}],
+    ],
+    "youdo": [
+        [PW(28, "?", "?", answers=[20, 8]), B10(28), BU(28)],
+        [BU(14), {"k": "pvchart", "cols": ["T", "O"], "digits": 14}, PW(14, 10, 4)],
+        [PW(41, "?", "?", answers=[40, 1]), B10(41), BU(41)],
+        [PW(23, 20, "?", answer=3), BU(23), PMT(23, 20, 3, hide="part")],
+        [PW(36, 30, 6), AC(36), BU(36)],
+        [AC(28), PW(28, 20, 8), BU(28)],
+        [B10(26), BU(26), PW(26, 20, 6)],
+    ],
+    "exit": [[PW(35, "?", "?", answers=[30, 5]), BU(35), {"k": "pvchart", "cols": ["T", "O"], "digits": 35}],
+             [PW("?", 4, 30, answer=34), BU(34), AC(34)]],
+})
+P = lambda w, t, o: {"k": "partwhole", "whole": w, "parts": [t, o]}
+set_support_tools(L, {
+    "warm": [
+        ({"k": "counters", "n": 6, "rows": 6}, {"k": "dotcards", "n": 6, "layout": "line"}),
+        (BU(19), {"k": "numbertrack", "from": 17, "to": 20, "marker": 19}),
+        ({"k": "turns", "start": "up", "turn": "quarter"}, {"k": "fractioncircles", "den": 4, "shaded": 1}),
+        ({"k": "tenframe", "count": 4, "count2": 3}, {"k": "dotcards", "n": 7, "layout": "line", "parts": [4, 3]}),
+    ],
+    "prereq": [(BU(24), {"k": "numberline", "from": 0, "to": 30, "jumps": [[0, 10, "+10"], [10, 20, "+10"], [20, 21, ""], [21, 22, ""], [22, 23, ""], [23, 24, ""]]}),
+               ({"k": "partmat", "whole": 10, "parts": [6, 4], "start": "whole"}, {"k": "tenframe", "count": 6}),
+               ({"k": "rod", "n": 1}, {"k": "tenframe", "count": 10})],
+    "ido": [(PMT(47, 40, 7), P(47, 40, 7)), (PMT(31, 30, 1, start="parts"), P(31, 1, 30))],
+    "wedo": [(BU(16), {"k": "pvchart", "cols": ["T", "O"], "digits": 16}), (PMT(35, 30, 5, side="bottom"), P(35, 30, 5)), (PMT(32, 30, 2), BU(32)), (PMT(50, 50, 0), P(50, 50, 0))],
+    "youdo": [(PMT(28, 20, 8), P(28, 20, 8)), (BU(14), {"k": "pvchart", "cols": ["T", "O"], "digits": 14}), (PMT(41, 40, 1, side="bottom"), P(41, 40, 1)),
+              (PMT(23, 20, 3, hide="part"), BU(23)), (PMT(36, 30, 6), P(36, 30, 6)), (BU(28), AC(28)), (PMT(26, 20, 6), P(26, 20, 6))],
+    "exit": [(PMT(35, 30, 5), P(35, 30, 5)), (PMT(34, 4, 30, start="parts"), P(34, 4, 30))],
+})

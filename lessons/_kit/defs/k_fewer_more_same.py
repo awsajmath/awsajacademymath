@@ -234,3 +234,84 @@ L["warm4_guides"] = [
         support=dict(concrete=["Put 4 counters on a ten frame.", "Add 1 counter.", "Count: 5."], visual=["Draw 4 dots.", "Draw 1 more dot. Count: 5."],
                      say="“4 and 1 more is 5, the next number.”", tools=[TF(4), {"k": "numbertrack", "from": 1, "to": 6, "marker": 4}])),
 ]
+
+# ---------- best tools (27 Nov, handoff/team/BESTTOOLS.md, PK/K wave): the lesson's own model first (pre-loaded with ----------
+# this problem's numbers), then the concrete or picture bridge, then another view. Planned keys show as "coming soon".
+from lessons import set_best, set_support_tools  # noqa: E402
+set_best(L, {
+    "warm": [
+        [{"k": "objects", "kind": "star", "n": 6}, {"k": "countmat", "n": 6, "kind": "star", "layout": "scatter"}, {"k": "tenframe", "count": 6}],
+        [{"k": "numcards", "from": 1, "to": 7}, {"k": "numbertrack", "from": 1, "to": 7}, {"k": "numberline", "from": 1, "to": 7, "labels": "all"}],
+        [{"k": "cube", "n": 8}, {"k": "tenframe", "count": 8}],
+        [{"k": "counters", "n": 5}, {"k": "countmat", "n": 5, "kind": "counter", "layout": "line"}, {"k": "tenframe", "count": 5}],
+    ],
+    "prereq": [
+        [{"k": "counters", "n": 5}, {"k": "countmat", "n": 5, "kind": "counter", "layout": "line"}, {"k": "tenframe", "count": 5}],
+        [{"k": "counters", "n": 3}, {"k": "countmat", "n": 3, "kind": "counter", "layout": "line"}, {"k": "tenframe", "count": 3}],
+        [{"k": "matchline", "a": 2, "b": 5, "kind_a": "cube", "kind_b": "cube", "mode": "objects"}, {"k": "cube", "towers": [2, 5]}, {"k": "compare", "a": 2, "b": 5}],
+    ],
+    "ido": [
+        [{"k": "matchline", "a": 5, "b": 7, "kind_a": "cube", "kind_b": "cube", "mode": "objects"}, {"k": "cube", "towers": [5, 7]}, {"k": "compare", "a": 5, "b": 7}],
+        [{"k": "matchline", "a": 4, "b": 4, "kind_a": "cube", "kind_b": "cube", "mode": "objects"}, {"k": "cube", "towers": [4, 4]}, {"k": "compare", "a": 4, "b": 4}],
+        [{"k": "cube", "n": 3}, {"k": "matchline", "a": 3, "b": "?", "kind_a": "cube", "kind_b": "cube", "mode": "objects"}, {"k": "tenframe", "count": 3}],
+    ],
+    "wedo": [
+        [{"k": "matchline", "a": 5, "b": 8, "kind_a": "ball", "kind_b": "ball", "mode": "objects"}, {"k": "cube", "towers": [5, 8]}, {"k": "compare", "a": 5, "b": 8}],
+        [{"k": "matchline", "a": 3, "b": 3, "kind_a": "star", "kind_b": "star", "mode": "objects"}, {"k": "cube", "towers": [3, 3]}, {"k": "compare", "a": 3, "b": 3}],
+        [{"k": "tenframe", "count": 6}, {"k": "dotcards", "n": 6, "layout": "frame"}, {"k": "rekenrek", "beads": 20, "show": 6}],
+        [{"k": "matchline", "a": 9, "b": 6, "kind_a": "sweet", "kind_b": "sweet", "mode": "objects"}, {"k": "cube", "towers": [9, 6]}, {"k": "compare", "a": 9, "b": 6}],
+    ],
+    "youdo": [
+        [{"k": "matchline", "a": 4, "b": 7, "kind_a": "star", "kind_b": "star", "mode": "objects"}, {"k": "cube", "towers": [4, 7]}, {"k": "compare", "a": 4, "b": 7}],
+        [{"k": "matchline", "a": 6, "b": 3, "kind_a": "cube", "kind_b": "cube", "mode": "objects"}, {"k": "cube", "towers": [6, 3]}, {"k": "compare", "a": 6, "b": 3}],
+        [{"k": "matchline", "a": 5, "b": 5, "kind_a": "cube", "kind_b": "cube", "mode": "objects"}, {"k": "cube", "towers": [5, 5]}, {"k": "compare", "a": 5, "b": 5}],
+        [{"k": "matchline", "a": 8, "b": 6, "kind_a": "apple", "kind_b": "apple", "mode": "objects"}, {"k": "cube", "towers": [8, 6]}, {"k": "compare", "a": 8, "b": 6}],
+        [{"k": "cube", "n": 4}, {"k": "matchline", "a": 4, "b": "?", "kind_a": "cube", "kind_b": "cube", "mode": "objects"}, {"k": "tenframe", "count": 4}],
+        [{"k": "cube", "n": 7}, {"k": "matchline", "a": 7, "b": "?", "kind_a": "cube", "kind_b": "cube", "mode": "objects"}, {"k": "tenframe", "count": 7}],
+        [{"k": "numbertrack", "from": 1, "to": 10, "marker": 3}, {"k": "numberline", "from": 1, "to": 10, "labels": "all", "marks": [3]}, {"k": "numcards", "from": 1, "to": 10}],
+        [{"k": "matchline", "a": 3, "b": 5, "kind_a": "ball", "kind_b": "ball", "mode": "objects"}, {"k": "cube", "towers": [3, 5]}, {"k": "compare", "a": 3, "b": 5}],
+    ],
+    "exit": [
+        [{"k": "matchline", "a": 6, "b": 9, "kind_a": "ball", "kind_b": "ball", "mode": "objects"}, {"k": "cube", "towers": [6, 9]}, {"k": "compare", "a": 6, "b": 9}],
+        [{"k": "matchline", "a": 5, "b": 5, "kind_a": "cube", "kind_b": "cube", "mode": "objects"}, {"k": "cube", "towers": [5, 5]}, {"k": "compare", "a": 5, "b": 5}],
+    ],
+})
+# support card: (concrete_tool = the virtual twin of the hands-on materials, visual_tool = the picture way)
+set_support_tools(L, {
+    "warm": [
+        ({"k": "tenframe", "count": 6}, {"k": "objects", "kind": "star", "n": 6}),
+        ({"k": "fingers", "n": 7}, {"k": "dotcards", "n": 7, "layout": "line"}),
+        ({"k": "cube", "n": 8}, {"k": "tenframe", "count": 8}),
+        ({"k": "tenframe", "count": 4}, {"k": "dotcards", "n": 4, "layout": "line"}),
+    ],
+    "prereq": [
+        ({"k": "cube", "n": 5}, {"k": "counters", "n": 5}),
+        ({"k": "countmat", "n": 2, "kind": "ball", "layout": "scatter"}, {"k": "counters", "n": 3}),
+        ({"k": "cube", "n": 2}, {"k": "numberline", "from": 2, "to": 5, "labels": "all"}),
+    ],
+    "ido": [
+        ({"k": "cube", "n": 5}, {"k": "numberline", "from": 5, "to": 7, "labels": "all"}),
+        ({"k": "cube", "n": 4}, {"k": "numberline", "from": 4, "to": 4, "labels": "all"}),
+        ({"k": "cube", "n": 3}, {"k": "matchline", "a": 3, "b": "?", "kind_a": "cube", "kind_b": "cube", "mode": "objects"}),
+    ],
+    "wedo": [
+        ({"k": "cube", "n": 5}, {"k": "numberline", "from": 5, "to": 8, "labels": "all"}),
+        ({"k": "cube", "n": 3}, {"k": "numberline", "from": 3, "to": 3, "labels": "all"}),
+        ({"k": "tenframe", "count": 5}, {"k": "dotcards", "n": 5, "layout": "line"}),
+        ({"k": "cube", "n": 9}, {"k": "numberline", "from": 6, "to": 9, "labels": "all"}),
+    ],
+    "youdo": [
+        ({"k": "cube", "n": 4}, {"k": "numberline", "from": 4, "to": 7, "labels": "all"}),
+        ({"k": "cube", "n": 6}, {"k": "numberline", "from": 3, "to": 6, "labels": "all"}),
+        ({"k": "cube", "n": 5}, {"k": "numberline", "from": 5, "to": 5, "labels": "all"}),
+        ({"k": "cube", "n": 8}, {"k": "numberline", "from": 6, "to": 8, "labels": "all"}),
+        ({"k": "cube", "n": 4}, {"k": "matchline", "a": 4, "b": "?", "kind_a": "cube", "kind_b": "cube", "mode": "objects"}),
+        ({"k": "matchline", "a": 7, "b": "?", "kind_a": "cube", "kind_b": "cube", "mode": "objects"}, {"k": "cube", "n": 7}),
+        ({"k": "numbertrack", "from": 1, "to": 10, "marker": 3}, {"k": "numberline", "from": 1, "to": 10, "labels": "all", "marks": [3]}),
+        ({"k": "cube", "n": 5}, {"k": "counters", "n": 5}),
+    ],
+    "exit": [
+        ({"k": "cube", "n": 6}, {"k": "numberline", "from": 6, "to": 9, "labels": "all"}),
+        ({"k": "cube", "n": 5}, {"k": "numberline", "from": 5, "to": 5, "labels": "all"}),
+    ],
+})

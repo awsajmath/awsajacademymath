@@ -220,3 +220,53 @@ L["warm4_guides"] = [
 
 # Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
 L["enrichment"] = "Beyond the Kindergarten CCSS: Money is Grade 2 (2.MD.C.8); not in the Kindergarten CCSS."
+
+# ---------- best tools (27 Nov; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------
+# Recognising coins and notes by the number on them: the money tool with the problem's exact coins and notes first;
+# sorting them into trays by value or coin / note (sorter) second; for "greatest / smallest value" the coin values on a
+# 0 to 50 number line (the bigger number is further along), for "how many" counting the picked coins (tally).
+from lessons import set_best, set_support_tools  # noqa: E402
+CO = lambda cs, bills=(): {"k": "coins", "coins": list(cs), "bills": list(bills)}
+SO = lambda cs, groups: {"k": "sorter", "items": [f"{c} dh" for c in cs], "groups": groups}
+NL = lambda cs: {"k": "numberline", "from": 0, "to": 50, "step": 5, "marks": list(cs)}
+HOWMANY = lambda cs, v: [CO(cs), SO(cs, [f"{v} dh", "not " + f"{v} dh"]), {"k": "tally", "cats": [f"{v} dh"], "counts": [cs.count(v)], "hide": True}]
+FIND = lambda cs, v: [CO(cs), SO(cs, [f"{v} dh", "other coins"]), NL(cs)]
+set_best(L, {
+    "warm": [
+        [{"k": "countmat", "n": 7, "kind": "apple", "layout": "line"}, {"k": "objects", "kind": "apple", "n": 7}, {"k": "tenframe", "count": 7}],
+        [{"k": "shapes2d", "shapes": ["circle", "square", "triangle"], "show": ["sides"]}, {"k": "patternblocks", "pieces": ["square", "triangle"]}],
+        [{"k": "hundred", "multiples": 10, "window": [1, 40]}, {"k": "rod", "n": 4}, {"k": "numberline", "from": 0, "to": 50, "step": 10, "marks": [10, 20, 30, {"at": 40, "show": "?", "answer": 40}]}],
+        [{"k": "bundles", "tens": 5, "ones": 2}, {"k": "compare", "a": 25, "b": 52}, {"k": "hundred", "shade": [25, 52]}],
+    ],
+    "prereq": [
+        [{"k": "bundles", "tens": 2, "ones": 5}, {"k": "pvchart", "cols": ["T", "O"], "digits": 25}, {"k": "hundred", "shade": [25, 52]}],
+        [{"k": "bundles", "tens": 5, "ones": 0}, {"k": "numberline", "from": 0, "to": 50, "step": 5, "marks": [5, 50]}],
+        [{"k": "compare", "a": 10, "b": 1}, {"k": "cube", "towers": [10, 1]}, CO([10, 1])],
+    ],
+    "ido": [FIND([1, 5, 10, 25, 50], 10), [CO([25, 10, 1], [1, 5]), {"k": "sorter", "items": ["25 dh", "10 dh", "1 dh", "QR 1", "QR 5"], "groups": ["coins", "notes"]}, {"k": "tally", "cats": ["coins", "notes"], "counts": [3, 2], "hide": True}]],
+    "wedo": [FIND([5, 25, 1, 50], 25), HOWMANY([5, 10, 5, 1, 5], 5), [CO([10, 50, 5]), NL([10, 50, 5]), {"k": "cube", "towers": [10, 50, 5]}]],
+    "youdo": [
+        FIND([10, 25, 1, 5], 1),
+        HOWMANY([10, 1, 10, 50, 10, 10], 10),
+        HOWMANY([50, 5, 50, 25, 1, 50], 50),
+        [CO([25, 5, 10, 1]), NL([25, 5, 10, 1]), {"k": "numcards", "from": 1, "to": 25}],
+        [CO([1], [1]), {"k": "sorter", "items": ["1 dh", "QR 1"], "groups": ["coins", "notes"]}],
+    ],
+    "exit": [FIND([5, 50, 10], 50), HOWMANY([25, 1, 25], 25)],
+})
+set_support_tools(L, {
+    "warm": [
+        ({"k": "cube", "n": 7}, {"k": "objects", "kind": "apple", "n": 7}),
+        ({"k": "patternblocks", "pieces": ["square", "triangle"]}, {"k": "shapes2d", "shapes": ["circle", "square", "triangle"], "show": ["sides"]}),
+        ({"k": "rod", "n": 4}, {"k": "numberline", "from": 0, "to": 40, "step": 10, "labels": "all"}),
+        ({"k": "bundles", "tens": 5, "ones": 2}, {"k": "bundles", "tens": 2, "ones": 5}),
+    ],
+    "prereq": [({"k": "bundles", "tens": 2, "ones": 5}, {"k": "pvchart", "cols": ["T", "O"], "digits": 25}), ({"k": "bundles", "tens": 5, "ones": 0}, {"k": "pvchart", "cols": ["T", "O"], "digits": 50}),
+               ({"k": "cube", "towers": [10, 1]}, {"k": "dotcards", "n": 10, "layout": "frame"})],
+    "ido": [(CO([1, 5, 10, 25, 50]), CO([1, 5, 10, 25, 50])), ({"k": "sorter", "items": ["25 dh", "10 dh", "1 dh", "QR 1", "QR 5"], "groups": ["coins", "notes"]}, CO([25, 10, 1], [1, 5]))],
+    "wedo": [(CO([5, 25, 1, 50]), CO([5, 25, 1, 50])), (SO([5, 10, 5, 1, 5], ["5 dh", "not 5 dh"]), CO([5, 10, 5, 1, 5])), (CO([10, 50, 5]), NL([10, 50, 5]))],
+    "youdo": [(CO([10, 25, 1, 5]), CO([10, 25, 1, 5])), (SO([10, 1, 10, 50, 10, 10], ["10 dh", "not 10 dh"]), CO([10, 1, 10, 50, 10, 10])),
+              (SO([50, 5, 50, 25, 1, 50], ["50 dh", "not 50 dh"]), CO([50, 5, 50, 25, 1, 50])), (CO([25, 5, 10, 1]), NL([25, 5, 10, 1])),
+              (CO([1], [1]), {"k": "sorter", "items": ["1 dh", "QR 1"], "groups": ["coins", "notes"]})],
+    "exit": [(CO([5, 50, 10]), CO([5, 50, 10])), (SO([25, 1, 25], ["25 dh", "not 25 dh"]), CO([25, 1, 25]))],
+})

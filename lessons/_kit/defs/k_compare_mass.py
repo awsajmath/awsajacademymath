@@ -290,3 +290,84 @@ L["warm4_guides"] = [
                       visual=["Draw 8 dots and 5 dots in 2 rows.", "Match them. 3 dots have no partner."], say="“8 is 3 more than 5. The difference is 3.”",
                       tools=[CMP(8, 5, "8", "5"), TW("8", 8, "5", 5)])),
 ]
+
+# ---------- best tools (27 Nov, handoff/team/BESTTOOLS.md, PK/K wave): the lesson's own model first (pre-loaded with ----------
+# this problem's numbers), then the concrete or picture bridge, then another view. Planned keys show as "coming soon".
+from lessons import set_best, set_support_tools  # noqa: E402
+set_best(L, {
+    "warm": [
+        [{"k": "dotcards", "n": 5, "layout": "domino", "parts": [3, 2]}, {"k": "flashdots", "n": 5, "style": "tenframe", "seconds": 2, "parts": [3, 2]}, {"k": "tenframe", "count": 5}],
+        [{"k": "shapes2d", "shapes": ["circle", "triangle", "square"], "hideNames": True}, {"k": "geoboard", "size": 5, "shapes": [[[0, 0], [4, 0], [2, 3]]], "show": ["sides", "vertices"]}, {"k": "patternblocks", "pieces": ["triangle"]}],
+        [{"k": "tenframe", "count": 10, "count2": 6}, {"k": "rekenrek", "beads": 20, "show": 16}, {"k": "cube", "towers": [10, 6]}],
+        [{"k": "barmodel", "mode": "compare", "bars": [{"label": "8", "value": 8}, {"label": "5", "value": 5}], "diff": "?", "answer": 3}, {"k": "tenframe", "count": 3}],
+    ],
+    "prereq": [
+        [{"k": "balance", "left": ["apple"], "right": ["cube", "cube", "cube", "cube", "cube", "cube"]}, {"k": "cube", "n": 6}, {"k": "equationbalance", "left": "apple", "right": "6 cubes", "show": "pictures"}],
+        [{"k": "balance", "left": ["cube", "cube", "cube", "cube", "cube"], "right": ["cube", "cube", "cube", "cube", "cube", "cube", "cube", "cube"]}, {"k": "cube", "towers": [5, 8]}],
+        [{"k": "balance", "left": ["teddy"], "right": ["leaf"]}, {"k": "sorter", "items": ["heavy", "light", "big", "small", "long", "short"], "groups": ["heavy", "light"]}],
+    ],
+    "ido": [
+        [{"k": "balance", "left": ["cube", "cube", "cube", "cube", "cube"], "right": ["cube", "cube", "cube", "cube", "cube", "cube", "cube"]}, {"k": "cube", "towers": [5, 7]}],
+        [{"k": "balance", "left": ["apple"], "right": ["spoon"]}, {"k": "balance", "left": ["cube", "cube", "cube", "cube"], "right": ["cube"]}, {"k": "cube", "towers": [4, 1]}],
+        [{"k": "cube", "towers": [9, 3]}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "book", "value": 9}, {"label": "ball", "value": 3}], "diff": "?", "answer": 6}, {"k": "balance", "left": ["cube", "cube", "cube", "cube", "cube", "cube", "cube", "cube", "cube"], "right": ["cube", "cube", "cube"]}],
+    ],
+    "wedo": [
+        [{"k": "balance", "left": ["car"], "right": ["ball"]}, {"k": "balance", "left": ["cube", "cube", "cube", "cube", "cube", "cube", "cube", "cube"], "right": ["cube", "cube", "cube"]}, {"k": "cube", "towers": [8, 3]}],
+        [{"k": "balance", "left": ["ball"], "right": ["apple"]}, {"k": "balance", "left": ["cube", "cube"], "right": ["cube", "cube", "cube", "cube", "cube"]}, {"k": "cube", "towers": [2, 5]}],
+        [{"k": "cube", "towers": [4, 5, 2]}, {"k": "balance", "left": ["cube", "cube", "cube", "cube"], "right": ["cube", "cube", "cube", "cube", "cube"]}, {"k": "unitmeasure", "mode": "height", "items": [{"name": "A pear", "len": 4}, {"name": "B apple", "len": 5}, {"name": "C crayon", "len": 2}], "unit": "cubes", "units": True}],
+        [{"k": "balance", "left": ["apple"], "right": ["cube", "cube", "cube", "cube"]}, {"k": "cube", "n": 4}, {"k": "equationbalance", "left": "apple", "right": "4 cubes", "show": "pictures"}],
+    ],
+    "youdo": [
+        [{"k": "balance", "left": ["cube", "cube", "cube", "cube", "cube", "cube"], "right": ["cube", "cube"]}, {"k": "cube", "towers": [6, 2]}],
+        [{"k": "balance", "left": ["cube", "cube", "cube", "cube", "cube", "cube", "cube", "cube"], "right": ["cube"]}, {"k": "cube", "towers": [8, 1]}],
+        [{"k": "cube", "n": 7}, {"k": "balance", "left": ["apple"], "right": ["cube", "cube", "cube", "cube", "cube", "cube", "cube"]}, {"k": "countmat", "n": 7, "kind": "cube", "layout": "line"}],
+        [{"k": "balance", "left": ["cube", "cube", "cube"], "right": ["cube", "cube", "cube", "cube", "cube", "cube"]}, {"k": "cube", "towers": [3, 6]}],
+        [{"k": "cube", "towers": [7, 2]}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "melon", "value": 7}, {"label": "ball", "value": 2}], "diff": "?", "answer": 5}, {"k": "balance", "left": ["cube", "cube", "cube", "cube", "cube", "cube", "cube"], "right": ["cube", "cube"]}],
+        [{"k": "balance", "left": ["cube"], "right": ["cube", "cube", "cube", "cube"]}, {"k": "cube", "towers": [1, 4]}],
+        [{"k": "cube", "n": 6}, {"k": "balance", "left": ["apple"], "right": ["cube", "cube", "cube", "cube", "cube", "cube"]}, {"k": "countmat", "n": 6, "kind": "cube", "layout": "line"}],
+        [{"k": "balance", "left": ["cube"], "right": ["apple"]}, {"k": "sorter", "items": ["heavy", "light", "big", "small", "long", "short"], "groups": ["heavy", "light"]}],
+    ],
+    "exit": [
+        [{"k": "balance", "left": ["cube", "cube", "cube", "cube"], "right": ["cube", "cube", "cube", "cube", "cube", "cube", "cube", "cube"]}, {"k": "cube", "towers": [4, 8]}],
+        [{"k": "cube", "towers": [8, 4]}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "book", "value": 8}, {"label": "ball", "value": 4}], "diff": "?", "answer": 4}, {"k": "balance", "left": ["cube", "cube", "cube", "cube", "cube", "cube", "cube", "cube"], "right": ["cube", "cube", "cube", "cube"]}],
+    ],
+})
+# support card: (concrete_tool = the virtual twin of the hands-on materials, visual_tool = the picture way)
+set_support_tools(L, {
+    "warm": [
+        ({"k": "tenframe", "count": 3, "count2": 2}, {"k": "dotcards", "n": 3, "layout": "line", "parts": [3, 2]}),
+        ({"k": "shapes2d", "shapes": ["circle", "triangle", "square"], "hideNames": True}, {"k": "geoboard", "size": 5, "shapes": [[[0, 0], [4, 0], [2, 3]]], "show": ["sides", "vertices"]}),
+        ({"k": "tenframe", "count": 10}, {"k": "dotcards", "n": 6, "layout": "line"}),
+        ({"k": "cube", "towers": [8, 5]}, {"k": "matchline", "a": 8, "b": 5, "kind_a": "apple", "kind_b": "apple", "mode": "objects"}),
+    ],
+    "prereq": [
+        ({"k": "balance", "left": ["apple"], "right": ["cube", "cube", "cube", "cube", "cube", "cube"]}, {"k": "cube", "n": 5}),
+        ({"k": "cube", "towers": [5, 8]}, {"k": "numbertrack", "from": 0, "to": 10, "marker": 5}),
+        ({"k": "balance", "left": ["teddy"], "right": ["leaf"]}, {"k": "sorter", "items": ["heavy", "light", "big", "small", "long", "short"], "groups": ["heavy", "light"]}),
+    ],
+    "ido": [
+        ({"k": "balance", "left": ["cube", "cube", "cube", "cube", "cube"], "right": ["cube", "cube", "cube", "cube", "cube", "cube", "cube"]}, {"k": "cube", "towers": [5, 7]}),
+        ({"k": "balance", "left": ["apple"], "right": ["spoon"]}, {"k": "balance", "left": ["cube", "cube", "cube", "cube"], "right": ["cube"]}),
+        ({"k": "cube", "towers": [9, 3]}, {"k": "matchline", "a": 9, "b": 3, "kind_a": "apple", "kind_b": "apple", "mode": "objects"}),
+    ],
+    "wedo": [
+        ({"k": "balance", "left": ["car"], "right": ["ball"]}, {"k": "balance", "left": ["cube", "cube", "cube", "cube", "cube", "cube", "cube", "cube"], "right": ["cube", "cube", "cube"]}),
+        ({"k": "balance", "left": ["ball"], "right": ["apple"]}, {"k": "balance", "left": ["cube", "cube"], "right": ["cube", "cube", "cube", "cube", "cube"]}),
+        ({"k": "cube", "towers": [3, 4, 5, 2]}, {"k": "cube", "n": 4}),
+        ({"k": "cube", "n": 4}, {"k": "balance", "left": ["apple"], "right": ["cube", "cube", "cube", "cube"]}),
+    ],
+    "youdo": [
+        ({"k": "balance", "left": ["cube", "cube", "cube", "cube", "cube", "cube"], "right": ["cube", "cube"]}, {"k": "cube", "towers": [6, 2]}),
+        ({"k": "balance", "left": ["cube", "cube", "cube", "cube", "cube", "cube", "cube", "cube"], "right": ["cube"]}, {"k": "cube", "towers": [8, 1]}),
+        ({"k": "balance", "left": ["apple"], "right": ["cube", "cube", "cube", "cube", "cube", "cube", "cube"]}, {"k": "cube", "n": 5}),
+        ({"k": "balance", "left": ["cube", "cube", "cube"], "right": ["cube", "cube", "cube", "cube", "cube", "cube"]}, {"k": "cube", "towers": [3, 6]}),
+        ({"k": "cube", "towers": [7, 2]}, {"k": "matchline", "a": 7, "b": 2, "kind_a": "apple", "kind_b": "apple", "mode": "objects"}),
+        ({"k": "cube", "n": 1}, {"k": "balance", "left": ["cube"], "right": ["cube", "cube", "cube", "cube"]}),
+        ({"k": "cube", "towers": [1, 2, 3, 4, 5]}, {"k": "cube", "n": 6}),
+        ({"k": "objects", "kind": "cube", "n": 1}, {"k": "balance", "left": ["cube"], "right": ["apple"]}),
+    ],
+    "exit": [
+        ({"k": "balance", "left": ["cube", "cube", "cube", "cube"], "right": ["cube", "cube", "cube", "cube", "cube", "cube", "cube", "cube"]}, {"k": "cube", "towers": [4, 8]}),
+        ({"k": "cube", "towers": [8, 4]}, {"k": "matchline", "a": 8, "b": 4, "kind_a": "apple", "kind_b": "apple", "mode": "objects"}),
+    ],
+})

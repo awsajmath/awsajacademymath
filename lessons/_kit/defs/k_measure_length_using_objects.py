@@ -445,3 +445,69 @@ L["warm4_guides"] = [
 
 # Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
 L["enrichment"] = "Beyond the Kindergarten CCSS: Measuring with length units (cubes, clips) is Grade 1 (1.MD.A.2); Kindergarten compares lengths directly (K.MD.A.2)."
+
+# ---------- best tools (27 Nov; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------
+# Measure with units (cubes or clips laid end to end, no gaps, from the start) first; then a real cube train of that
+# length; then the hops of one unit on a number line (each cube is one hop: the bridge to a ruler later).
+from lessons import set_best, set_support_tools  # noqa: E402
+UM = lambda n, name, color, unit="cubes", **k: dict({"k": "unitmeasure", "mode": "length", "unit": unit, "units": True, "items": [{"name": name, "len": n, "color": color}]}, **k)
+UM2 = lambda a, na, ca, b, nb, cb, unit="cubes": {"k": "unitmeasure", "mode": "length", "unit": unit, "units": True, "items": [{"name": na, "len": a, "color": ca}, {"name": nb, "len": b, "color": cb}]}
+TR = lambda n: {"k": "cube", "n": n}
+HOP = lambda n: {"k": "numberline", "from": 0, "to": max(10, n), "jumps": [[i, i + 1, ""] for i in range(n)], "marks": [{"at": n, "show": "?", "answer": n}]}
+set_best(L, {
+    "warm": [
+        [{"k": "tenframe", "count": 8}, {"k": "counters", "n": 8, "rows": 5}, {"k": "fingers", "n": 8}],
+        [{"k": "shapes2d", "shapes": ["square", "triangle", "circle"], "show": ["sides"], "hideNames": True}, {"k": "patternblocks", "pieces": ["triangle", "square"]}],
+        [{"k": "numbertrack", "from": 12, "to": 18, "marker": 15, "hide": [16]}, {"k": "tenframe", "count": 10, "count2": 6}, {"k": "rekenrek", "beads": 20, "show": 16}],
+        [{"k": "tenframe", "count": 4, "count2": 2}, {"k": "partwhole", "whole": "?", "parts": [4, 2], "answer": 6}, {"k": "fingers", "n": 6}],
+    ],
+    "prereq": [
+        [{"k": "countmat", "n": 6, "kind": "cube", "layout": "line"}, {"k": "objects", "kind": "cube", "n": 6, "color": "yellow"}, TR(6)],
+        [{"k": "unitmeasure", "mode": "length", "unit": "cubes", "units": False, "items": [{"name": "top ribbon", "len": 10, "color": "red"}, {"name": "bottom ribbon", "len": 6, "color": "blue"}]}, {"k": "matchline", "a": 10, "b": 6, "mode": "lengths"}],
+        [{"k": "unitmeasure", "mode": "height", "unit": "cubes", "units": False, "items": [{"name": "left tower", "len": 3, "color": "red"}, {"name": "right tower", "len": 6, "color": "blue"}]}, {"k": "cube", "towers": [3, 6]}, {"k": "matchline", "a": 3, "b": 6, "mode": "towers"}],
+    ],
+    "ido": [
+        [UM(6, "pencil", "green"), TR(6), HOP(6)],
+        [UM(3, "pencil", "green", "clips"), UM(6, "pencil", "green"), {"k": "cube", "towers": [6, 3]}],
+    ],
+    "wedo": [
+        [UM(4, "ribbon", "red"), TR(4), HOP(4)],
+        [UM(5, "line", "blue"), {"k": "objects", "items": [{"kind": "cube", "n": 1, "color": "yellow"}, {"kind": "spoon", "n": 1}, {"kind": "car", "n": 1}]}, TR(5)],
+        [UM(5, "line", "blue"), TR(5), HOP(5)],
+        [UM(5, "pen", "blue", aligned=False), TR(5), HOP(5)],
+    ],
+    "youdo": [
+        [UM(4, "crayon", "purple"), TR(4), HOP(4)],
+        [UM(7, "straw", "pink"), TR(7), HOP(7)],
+        [UM(5, "ribbon", "red"), TR(5), HOP(5)],
+        [UM(2, "pen", "blue", "clips"), UM(4, "pen", "blue"), HOP(2)],
+        [UM2(3, "crayon", "purple", 6, "straw", "pink"), {"k": "cube", "towers": [3, 6]}, {"k": "matchline", "a": 3, "b": 6, "mode": "lengths"}],
+        [UM(6, "ribbon", "red"), TR(6), HOP(6)],
+        [UM2(6, "car", "green", 3, "crayon", "purple"), UM(3, "car", "green", "clips"), {"k": "matchline", "a": 6, "b": 3, "mode": "lengths"}],
+        [{"k": "unitmeasure", "mode": "length", "unit": "cubes", "units": False, "items": [{"name": "ribbon", "len": 5, "color": "red"}]}, TR(5), HOP(5)],
+    ],
+    "exit": [
+        [UM(5, "pencil", "green"), TR(5), HOP(5)],
+        [UM(4, "pen", "blue", aligned=False), TR(4), HOP(4)],
+    ],
+})
+set_support_tools(L, {
+    "warm": [
+        ({"k": "counters", "n": 8, "rows": 5}, {"k": "tenframe", "count": 8}),
+        ({"k": "patternblocks", "pieces": ["triangle", "square"]}, {"k": "shapes2d", "shape": "triangle", "show": ["sides"]}),
+        ({"k": "tenframe", "count": 10, "count2": 6}, {"k": "numbertrack", "from": 12, "to": 18, "marker": 15}),
+        ({"k": "tenframe", "count": 4, "count2": 2}, {"k": "dotcards", "n": 6, "layout": "line", "parts": [4, 2]}),
+    ],
+    "prereq": [(TR(6), {"k": "countmat", "n": 6, "kind": "cube", "layout": "line"}),
+               ({"k": "matchline", "a": 10, "b": 6, "mode": "lengths"}, {"k": "unitmeasure", "mode": "length", "units": False, "items": [{"name": "top ribbon", "len": 10, "color": "red"}, {"name": "bottom ribbon", "len": 6, "color": "blue"}]}),
+               ({"k": "cube", "towers": [3, 6]}, {"k": "unitmeasure", "mode": "height", "units": False, "items": [{"name": "left tower", "len": 3, "color": "red"}, {"name": "right tower", "len": 6, "color": "blue"}]})],
+    "ido": [(TR(6), UM(6, "pencil", "green")), ({"k": "cube", "towers": [6, 3]}, [UM(6, "pencil", "green"), UM(3, "pencil", "green", "clips")])],
+    "wedo": [(TR(4), UM(4, "ribbon", "red")), (TR(5), UM(5, "line", "blue")), (TR(5), UM(5, "line", "blue")), (TR(5), UM(5, "pen", "blue", aligned=False))],
+    "youdo": [(TR(4), UM(4, "crayon", "purple")), (TR(7), UM(7, "straw", "pink")), (TR(5), UM(5, "ribbon", "red")),
+              (UM(2, "pen", "blue", "clips"), UM(2, "pen", "blue", "clips")),
+              ({"k": "cube", "towers": [3, 6]}, UM2(3, "crayon", "purple", 6, "straw", "pink")),
+              (TR(6), UM(6, "ribbon", "red")),
+              ({"k": "matchline", "a": 3, "b": 3, "mode": "lengths"}, [UM(3, "car", "green", "clips"), UM(3, "crayon", "purple")]),
+              (TR(5), UM(5, "ribbon", "red"))],
+    "exit": [(TR(5), UM(5, "pencil", "green")), (TR(4), UM(4, "pen", "blue", aligned=False))],
+})

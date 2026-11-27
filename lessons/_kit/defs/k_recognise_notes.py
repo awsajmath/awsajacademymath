@@ -310,3 +310,71 @@ L["warm4_guides"] = [
 
 # Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
 L["enrichment"] = "Beyond the Kindergarten CCSS: Money is Grade 2 (2.MD.C.8); not in the Kindergarten CCSS."
+
+# ---------- best tools (27 Nov; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------
+# Riyal notes are named and compared by the NUMBER on them, not the paper size: the money tool with the problem's notes
+# first; the values on a 0 to 50 number line (further along = worth more; the order) or as cube towers second; for "2
+# QR 5 = 1 QR 10" a balance with 5 + 5 on one side and 10 on the other (planned equationbalance) and the towers.
+# Counting notes: sort into piles by number (sorter) and count the pile.
+from lessons import set_best, set_support_tools  # noqa: E402
+QR = lambda *b: {"k": "coins", "bills": list(b), "grade": "K"}
+NL = lambda *v: {"k": "numberline", "from": 0, "to": 50, "step": 10, "marks": list(v)}
+SO = lambda bs, v: {"k": "sorter", "items": [f"QR {b}" for b in bs], "groups": [f"QR {v}", "other notes"]}
+CMP = lambda a, b: {"k": "compare", "a": a, "b": b, "towers": a <= 20 and b <= 20}
+SAME = [{"k": "equationbalance", "left": "5 + 5", "right": "10", "show": "cubes"}, QR(5, 5, 10), {"k": "cube", "towers": [5, 5, 10]}]
+set_best(L, {
+    "warm": [
+        [{"k": "countmat", "n": 6, "kind": "cube", "layout": "line"}, {"k": "cube", "n": 6}, {"k": "tenframe", "count": 6}],
+        [{"k": "shapes2d", "shapes": ["square", "circle", "triangle"], "show": ["vertices"]}, {"k": "patternblocks", "pieces": ["square", "triangle"]}],
+        [{"k": "numberline", "from": 10, "to": 20, "marks": [{"at": 14, "show": "?", "answer": 14}]}, {"k": "numbertrack", "from": 10, "to": 20, "marker": 14}, {"k": "tenframe", "count": 14, "frames": 2}],
+        [{"k": "compare", "a": 19, "b": 23}, {"k": "bundles", "tens": 2, "ones": 3}, {"k": "numbertrack", "from": 15, "to": 25, "marker": 23}],
+    ],
+    "prereq": [
+        [{"k": "compare", "a": 5, "b": 10}, {"k": "cube", "towers": [5, 10]}, {"k": "numberline", "from": 0, "to": 10, "marks": [5, 10]}],
+        [{"k": "hundred", "multiples": 5, "window": [1, 30]}, {"k": "fingers", "n": 10}, {"k": "numberline", "from": 0, "to": 20, "step": 5, "jumps": [[0, 5, "+5"], [5, 10, "+5"], [10, 15, "+5"], [15, 20, "+5"]]}],
+        [NL(10, 50), {"k": "compare", "a": 50, "b": 10, "towers": False}, {"k": "rod", "n": 5}],
+    ],
+    "ido": [
+        [QR(10), {"k": "tenframe", "count": 10}, {"k": "counters", "n": 10, "rows": 5}],
+        [QR(5, 10, 5, 1, 5), SO([5, 10, 5, 1, 5], 5), {"k": "tally", "cats": ["QR 5"], "counts": [3], "hide": True}],
+        [QR(5, 50), NL(5, 50), CMP(5, 50)],
+    ],
+    "wedo": [
+        [QR(10, 1, 50, 5), NL(10, 1, 50, 5), {"k": "numcards", "from": 1, "to": 10}],
+        SAME,
+        SAME,
+        [QR(10, 5, 10, 1, 10, 10), SO([10, 5, 10, 1, 10, 10], 10), {"k": "tally", "cats": ["QR 10"], "counts": [4], "hide": True}],
+    ],
+    "youdo": [
+        [QR(5, 50, 10), SO([5, 50, 10], 50)],
+        [QR(5), {"k": "fingers", "n": 5}, {"k": "counters", "n": 5, "rows": 5}],
+        [QR(1, 5, 1, 1), SO([1, 5, 1, 1], 1), {"k": "tally", "cats": ["QR 1"], "counts": [3], "hide": True}],
+        [QR(10, 50), NL(10, 50), CMP(10, 50)],
+        [QR(10, 1), {"k": "cube", "towers": [10, 1]}, CMP(10, 1)],
+        [QR(5, 50, 1), NL(5, 50, 1), {"k": "numcards", "from": 1, "to": 5}],
+        [QR(1, 5, 10, 50), NL(1, 5, 10, 30, 50), {"k": "sorter", "items": ["QR 1", "QR 5", "QR 10", "QR 30", "QR 50"], "groups": ["a real note", "not a note"]}],
+        SAME,
+    ],
+    "exit": [
+        [QR(10, 1, 1, 1), {"k": "cube", "towers": [10, 3]}, CMP(10, 3)],
+        [QR(50, 1, 10), NL(50, 1, 10), {"k": "numcards", "from": 1, "to": 10}],
+    ],
+})
+set_support_tools(L, {
+    "warm": [
+        ({"k": "cube", "n": 6}, {"k": "countmat", "n": 6, "kind": "cube", "layout": "line"}),
+        ({"k": "patternblocks", "pieces": ["square", "triangle"]}, {"k": "shapes2d", "shape": "circle"}),
+        ({"k": "numbertrack", "from": 10, "to": 20, "marker": 14}, {"k": "numberline", "from": 10, "to": 20, "labels": "all", "marks": [14]}),
+        ({"k": "bundles", "tens": 2, "ones": 3}, {"k": "numbertrack", "from": 15, "to": 25, "marker": 19}),
+    ],
+    "prereq": [({"k": "cube", "towers": [5, 10]}, {"k": "numberline", "from": 0, "to": 10, "marks": [5, 10]}), ({"k": "fingers", "n": 10}, {"k": "hundred", "multiples": 5, "window": [1, 30]}),
+               ({"k": "numbertrack", "from": 0, "to": 50}, NL(10, 50))],
+    "ido": [(QR(10), {"k": "cube", "n": 10}), (SO([5, 10, 5, 1, 5], 5), QR(5, 10, 5, 1, 5)), (QR(5, 50), NL(5, 50))],
+    "wedo": [(QR(10, 1, 50, 5), NL(10, 1, 50, 5)), ({"k": "cube", "towers": [5, 5, 10]}, {"k": "numberline", "from": 0, "to": 10, "step": 5, "jumps": [[0, 5, "+5"], [5, 10, "+5"]]}),
+             ({"k": "cube", "towers": [5, 5, 10]}, {"k": "numberline", "from": 0, "to": 10, "step": 5, "jumps": [[0, 5, "+5"], [5, 10, "+5"]]}),
+             (SO([10, 5, 10, 1, 10, 10], 10), QR(10, 5, 10, 1, 10, 10))],
+    "youdo": [(QR(5, 50, 10), QR(5, 50, 10)), (QR(5), {"k": "cube", "n": 5}), (SO([1, 5, 1, 1], 1), QR(1, 5, 1, 1)), (QR(10, 50), NL(10, 50)),
+              ({"k": "cube", "towers": [10, 1]}, NL(10, 1)), (QR(5, 50, 1), NL(5, 50, 1)), (QR(1, 5, 10, 50), QR(1, 5, 10, 50)),
+              ({"k": "cube", "towers": [5, 5, 10]}, {"k": "numberline", "from": 0, "to": 10, "step": 5, "jumps": [[0, 5, "+5"], [5, 10, "+5"]]})],
+    "exit": [({"k": "cube", "towers": [10, 3]}, {"k": "numberline", "from": 0, "to": 10, "marks": [3, 10]}), (QR(50, 1, 10), NL(50, 1, 10))],
+})

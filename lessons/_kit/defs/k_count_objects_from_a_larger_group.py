@@ -277,3 +277,80 @@ L["warm4_guides"] = [
         support=S(["Hold a cup and a book, one in each hand.", "Which hand goes down? The book: heavier."], ["Point to the low pan.", "Draw a down arrow by the book."],
                   "“The heavier one goes down.”", [{"k": "scale", "mode": "balance", "left": ["cup"], "right": ["teddy"]}])),
 ]
+
+# ---------- best tools (27 Nov, handoff/team/BESTTOOLS.md, PK/K wave): the lesson's own model first (pre-loaded with ----------
+# this problem's numbers), then the concrete or picture bridge, then another view. Planned keys show as "coming soon".
+from lessons import set_best, set_support_tools  # noqa: E402
+set_best(L, {
+    "warm": [
+        [{"k": "fingers", "n": 4}, {"k": "tenframe", "count": 4}, {"k": "flashdots", "n": 4, "style": "fingers", "seconds": 2}],
+        [{"k": "shapes2d", "shapes": ["triangle", "circle", "square"]}, {"k": "sorter", "items": ["triangle", "circle", "square"], "groups": ["curved", "straight sides"]}],
+        [{"k": "unitmeasure", "mode": "length", "items": [{"name": "top pencil", "len": 10, "color": "yellow"}, {"name": "bottom pencil", "len": 6, "color": "blue"}]}, {"k": "matchline", "a": 10, "b": 6, "kind_a": "apple", "kind_b": "apple", "mode": "lengths"}, {"k": "cube", "towers": [10, 6]}],
+        [{"k": "scale", "mode": "balance", "left": ["cup"], "right": ["teddy"]}, {"k": "sorter", "items": ["cup", "teddy"], "groups": ["heavier", "lighter"]}],
+    ],
+    "prereq": [
+        [{"k": "countmat", "n": 5, "kind": "ball", "layout": "line"}, {"k": "objects", "kind": "ball", "n": 5}, {"k": "tenframe", "count": 5}],
+        [{"k": "numbertrack", "from": 1, "to": 10}, {"k": "numberline", "from": 1, "to": 10, "labels": "all"}, {"k": "numcards", "from": 1, "to": 10}],
+        [{"k": "countmat", "n": 4, "kind": "cube", "layout": "line"}, {"k": "objects", "kind": "cube", "n": 4}, {"k": "tenframe", "count": 4}],
+    ],
+    "ido": [
+        [{"k": "countmat", "n": 7, "kind": "cube", "layout": "scatter", "target": 4}, {"k": "objects", "items": [{"kind": "cube", "n": 4, "color": "red"}, {"kind": "cube", "n": 3, "color": "yellow"}]}, {"k": "tenframe", "count": 4}],
+        [{"k": "countmat", "n": 8, "kind": "car", "layout": "scatter", "target": 3}, {"k": "objects", "kind": "car", "n": 8}, {"k": "tenframe", "count": 3}],
+    ],
+    "wedo": [
+        [{"k": "countmat", "n": 9, "kind": "cube", "layout": "scatter", "target": 5}, {"k": "objects", "items": [{"kind": "cube", "n": 4, "color": "red"}, {"kind": "cube", "n": 5, "color": "yellow"}]}, {"k": "tenframe", "count": 5}],
+        [{"k": "countmat", "n": 8, "kind": "apple", "layout": "scatter", "target": 3}, {"k": "counters", "n": 8}, {"k": "partwhole", "whole": 8, "parts": [3, 5]}],
+        [{"k": "countmat", "n": 7, "kind": "frog", "layout": "scatter", "target": 5}, {"k": "counters", "n": 7}, {"k": "tenframe", "count": 5}],
+        [{"k": "countmat", "n": 6, "kind": "teddy", "layout": "scatter"}, {"k": "objects", "kind": "teddy", "n": 6}, {"k": "tenframe", "count": 6}],
+    ],
+    "youdo": [
+        [{"k": "countmat", "n": 7, "kind": "ball", "layout": "scatter", "target": 4}, {"k": "objects", "kind": "ball", "n": 7}, {"k": "tenframe", "count": 4}],
+        [{"k": "countmat", "n": 8, "kind": "cube", "layout": "scatter", "target": 5}, {"k": "objects", "items": [{"kind": "cube", "n": 5, "color": "red"}, {"kind": "cube", "n": 3, "color": "yellow"}]}, {"k": "tenframe", "count": 5}],
+        [{"k": "countmat", "n": 7, "kind": "apple", "layout": "scatter"}, {"k": "objects", "kind": "apple", "n": 7}, {"k": "tenframe", "count": 7}],
+        [{"k": "countmat", "n": 9, "kind": "counter", "layout": "scatter", "target": 3}, {"k": "counters", "n": 9, "rows": 5}, {"k": "tenframe", "count": 3}],
+        [{"k": "countmat", "n": 9, "kind": "car", "layout": "scatter", "target": 6}, {"k": "objects", "kind": "car", "n": 9}, {"k": "tenframe", "count": 6}],
+        [{"k": "countmat", "n": 6, "kind": "frog", "layout": "scatter", "target": 2}, {"k": "counters", "n": 6}, {"k": "partwhole", "whole": 6, "parts": [2, 4]}],
+        [{"k": "countmat", "n": 7, "kind": "counter", "layout": "scatter", "target": 4}, {"k": "counters", "n": 7}, {"k": "tenframe", "count": 4}],
+    ],
+    "exit": [
+        [{"k": "countmat", "n": 7, "kind": "apple", "layout": "scatter", "target": 5}, {"k": "objects", "kind": "apple", "n": 7}, {"k": "tenframe", "count": 5}],
+        [{"k": "countmat", "n": 9, "kind": "ball", "layout": "scatter", "target": 4}, {"k": "objects", "kind": "ball", "n": 9}, {"k": "partwhole", "whole": 9, "parts": [4, 5]}],
+    ],
+})
+# support card: (concrete_tool = the virtual twin of the hands-on materials, visual_tool = the picture way)
+set_support_tools(L, {
+    "warm": [
+        ({"k": "cube", "n": 3}, {"k": "dotcards", "n": 3, "layout": "line"}),
+        ({"k": "shapes2d", "shapes": ["triangle", "circle", "square"]}, {"k": "sorter", "items": ["triangle", "circle", "square"], "groups": ["curved", "straight sides"]}),
+        ({"k": "unitmeasure", "mode": "length", "items": [{"name": "top pencil", "len": 10, "color": "yellow"}, {"name": "bottom pencil", "len": 6, "color": "blue"}]}, {"k": "matchline", "a": 10, "b": 6, "kind_a": "apple", "kind_b": "apple", "mode": "lengths"}),
+        ({"k": "scale", "mode": "balance", "left": ["cup"], "right": ["teddy"]}, {"k": "sorter", "items": ["cup", "teddy"], "groups": ["heavier", "lighter"]}),
+    ],
+    "prereq": [
+        ({"k": "countmat", "n": 5, "kind": "ball", "layout": "line"}, {"k": "counters", "n": 5}),
+        ({"k": "numbertrack", "from": 1, "to": 10}, {"k": "numbertrack", "from": 3, "to": 5}),
+        ({"k": "cube", "n": 4}, {"k": "countmat", "n": 4, "kind": "cube", "layout": "line"}),
+    ],
+    "ido": [
+        ({"k": "cube", "towers": [1, 2, 3, 4]}, {"k": "cube", "n": 4}),
+        ({"k": "countmat", "n": 8, "kind": "car", "layout": "line"}, {"k": "counters", "n": 1}),
+    ],
+    "wedo": [
+        ({"k": "cube", "towers": [1, 2, 3, 4, 5]}, {"k": "cube", "n": 5}),
+        ({"k": "countmat", "n": 8, "kind": "apple", "layout": "line"}, {"k": "counters", "n": 1}),
+        ({"k": "counters", "n": 7}, {"k": "countmat", "n": 7, "kind": "frog", "layout": "scatter", "target": 5}),
+        ({"k": "countmat", "n": 6, "kind": "counter", "layout": "line"}, {"k": "countmat", "n": 6, "kind": "teddy", "layout": "scatter"}),
+    ],
+    "youdo": [
+        ({"k": "countmat", "n": 7, "kind": "ball", "layout": "line"}, {"k": "counters", "n": 1}),
+        ({"k": "cube", "towers": [1, 2, 3, 4, 5]}, {"k": "cube", "n": 5}),
+        ({"k": "countmat", "n": 7, "kind": "apple", "layout": "line"}, {"k": "counters", "n": 7}),
+        ({"k": "tenframe", "count": 6, "count2": 3}, {"k": "counters", "n": 3}),
+        ({"k": "countmat", "n": 9, "kind": "car", "layout": "line"}, {"k": "counters", "n": 1}),
+        ({"k": "countmat", "n": 6, "kind": "counter", "layout": "line"}, {"k": "countmat", "n": 6, "kind": "frog", "layout": "scatter", "target": 2}),
+        ({"k": "cube", "n": 7}, {"k": "cube", "n": 4}),
+    ],
+    "exit": [
+        ({"k": "countmat", "n": 7, "kind": "apple", "layout": "line"}, {"k": "counters", "n": 1}),
+        ({"k": "countmat", "n": 9, "kind": "ball", "layout": "line"}, {"k": "counters", "n": 1}),
+    ],
+})

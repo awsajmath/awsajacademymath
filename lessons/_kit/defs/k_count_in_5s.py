@@ -244,3 +244,80 @@ L["warm4_guides"] = [
 
 # Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
 L["enrichment"] = "Beyond the Kindergarten CCSS: Skip-counting by 5s is Grade 2 (2.NBT.A.2); Kindergarten counts by 1s and 10s only (K.CC.A.1)."
+
+# ---------- best tools (27 Nov, handoff/team/BESTTOOLS.md, PK/K wave): the lesson's own model first (pre-loaded with ----------
+# this problem's numbers), then the concrete or picture bridge, then another view. Planned keys show as "coming soon".
+from lessons import set_best, set_support_tools  # noqa: E402
+set_best(L, {
+    "warm": [
+        [{"k": "numbertrack", "from": 1, "to": 10, "hide": [8]}, {"k": "numberline", "from": 1, "to": 10, "labels": "all", "marks": [{"at": 8, "show": "?", "answer": 8}]}, {"k": "numcards", "from": 1, "to": 10, "hide": [8]}],
+        [{"k": "shapes2d", "shapes": ["circle", "triangle", "square"]}, {"k": "geoboard", "size": 5, "shapes": [[[0, 0], [4, 0], [2, 3]]], "show": ["sides", "vertices"]}, {"k": "patternblocks", "pieces": ["triangle"]}],
+        [{"k": "cube", "towers": [17, 13, 17]}, {"k": "numberline", "from": 0, "to": 20, "labels": "all", "marks": [17, 13, 17]}, {"k": "compare", "a": 17, "b": 13}],
+        [{"k": "hundred", "multiples": 10, "window": [1, 40]}, {"k": "numberline", "from": 1, "to": 40, "labels": "all"}],
+    ],
+    "prereq": [
+        [{"k": "fingers", "n": 5}, {"k": "countingstick", "step": 5, "from": 0, "ask": [1]}, {"k": "hundred", "window": [1, 20], "shade": [5]}],
+        [{"k": "hundred", "multiples": 10, "window": [1, 30]}, {"k": "numberline", "from": 1, "to": 30, "labels": "all"}],
+        [{"k": "tenframe", "count": 10}, {"k": "countingstick", "step": 5, "from": 0, "ask": [2]}, {"k": "hundred", "window": [1, 20], "shade": [5, 10]}],
+    ],
+    "ido": [
+        [{"k": "equalgroups", "groups": 3, "each": 5, "total": 15, "item": "fingers"}, {"k": "countingstick", "step": 5, "from": 0, "ask": [2]}, {"k": "hundred", "window": [1, 20], "shade": [5, 10, 15]}],
+    ],
+    "wedo": [
+        [{"k": "tenframe", "count": 15}, {"k": "countingstick", "step": 5, "from": 0, "ask": [3]}, {"k": "hundred", "window": [1, 20], "shade": [5, 10, 15]}],
+        [{"k": "hundred", "window": [1, 30], "multiples": 5}, {"k": "countingstick", "step": 5, "from": 0, "ask": [3]}, {"k": "numberline", "from": 0, "to": 25, "labels": "all", "step": 5, "jumps": [[0, 5, "+5"], [5, 10, "+5"], [10, 15, "+5"], [15, 20, "+5"], [20, 25, "+5"]]}],
+        [{"k": "numberline", "from": 0, "to": 50, "step": 5, "jumps": [[10, 15, "+5"], [15, 20, "+5"], [20, 25, "+5"], [25, 30, "+5"]]}, {"k": "countingstick", "step": 5, "from": 0, "ask": [4]}, {"k": "hundred", "window": [1, 20], "shade": [5, 10, 15, 20]}],
+        [{"k": "hundred", "window": [1, 30], "multiples": 5}, {"k": "countingstick", "step": 5, "from": 0, "ask": [3]}, {"k": "numberline", "from": 0, "to": 20, "labels": "all", "step": 5, "jumps": [[0, 5, "+5"], [5, 10, "+5"], [10, 15, "+5"], [15, 20, "+5"]]}],
+    ],
+    "youdo": [
+        [{"k": "equalgroups", "groups": 4, "each": 5, "total": 20, "item": "fingers"}, {"k": "countingstick", "step": 5, "from": 0, "ask": [2]}, {"k": "hundred", "window": [1, 20], "shade": [5, 10, 15, 20]}],
+        [{"k": "hundred", "window": [1, 30], "multiples": 5}, {"k": "countingstick", "step": 5, "from": 0, "ask": [4]}, {"k": "numberline", "from": 0, "to": 25, "labels": "all", "step": 5, "jumps": [[0, 5, "+5"], [5, 10, "+5"], [10, 15, "+5"], [15, 20, "+5"], [20, 25, "+5"]]}],
+        [{"k": "equalgroups", "groups": 3, "each": 5, "total": 15, "item": "apples"}, {"k": "countingstick", "step": 5, "from": 0, "ask": [3]}, {"k": "hundred", "window": [1, 20], "shade": [5, 10, 15]}],
+        [{"k": "tenframe", "count": 25}, {"k": "countingstick", "step": 5, "from": 0, "ask": [5]}, {"k": "hundred", "window": [1, 30], "shade": [5, 10, 15, 20, 25]}],
+        [{"k": "numberline", "from": 0, "to": 50, "step": 5, "jumps": [[30, 35, "+5"], [35, 40, "+5"], [40, 45, "+5"], [45, 50, "+5"]]}, {"k": "countingstick", "step": 5, "from": 0, "ask": [8]}, {"k": "hundred", "window": [1, 40], "shade": [5, 10, 15, 20, 25, 30, 35, 40]}],
+        [{"k": "hundred", "window": [21, 40], "multiples": 5}, {"k": "countingstick", "step": 5, "from": 0, "ask": [6]}, {"k": "numberline", "from": 0, "to": 30, "labels": "all", "step": 5, "jumps": [[0, 5, "+5"], [5, 10, "+5"], [10, 15, "+5"], [15, 20, "+5"], [20, 25, "+5"], [25, 30, "+5"]]}],
+        [{"k": "hundred", "window": [1, 30], "multiples": 5}, {"k": "countingstick", "step": 5, "from": 0, "ask": [1]}, {"k": "numberline", "from": 0, "to": 30, "labels": "all", "step": 5, "jumps": [[0, 5, "+5"], [5, 10, "+5"], [10, 15, "+5"], [15, 20, "+5"], [20, 25, "+5"], [25, 30, "+5"]]}],
+        [{"k": "equalgroups", "groups": 5, "each": 5, "total": "?", "answer": 25, "item": "fingers"}, {"k": "numberline", "from": 0, "to": 25, "labels": "all", "step": 5, "jumps": [[0, 5, "+5"], [5, 10, "+5"], [10, 15, "+5"], [15, 20, "+5"], [20, 25, "+5"]]}, {"k": "countingstick", "step": 5, "from": 0, "ask": [5]}],
+    ],
+    "exit": [
+        [{"k": "numberline", "from": 0, "to": 30, "step": 5, "labels": "all"}, {"k": "countingstick", "step": 5, "from": 0, "ask": [4]}, {"k": "hundred", "window": [1, 30], "shade": [5, 10, 15, 20, 25, 30]}],
+        [{"k": "equalgroups", "groups": 4, "each": 5, "total": 20, "item": "stars"}, {"k": "countingstick", "step": 5, "from": 0, "ask": [4]}, {"k": "hundred", "window": [1, 20], "shade": [5, 10, 15, 20]}],
+    ],
+})
+# support card: (concrete_tool = the virtual twin of the hands-on materials, visual_tool = the picture way)
+set_support_tools(L, {
+    "warm": [
+        ({"k": "cube", "n": 4}, {"k": "numbertrack", "from": 1, "to": 10}),
+        ({"k": "shapes2d", "shapes": ["circle", "triangle", "square"]}, {"k": "geoboard", "size": 5, "shapes": [[[0, 0], [4, 0], [2, 3]]], "show": ["sides", "vertices"]}),
+        ({"k": "cube", "towers": [17, 13]}, {"k": "numbertrack", "from": 10, "to": 20, "marker": 13}),
+        ({"k": "bundles", "tens": 4, "ones": 0}, {"k": "hundred", "multiples": 10, "window": [1, 40]}),
+    ],
+    "prereq": [
+        ({"k": "fingers", "n": 1}, {"k": "dotcards", "n": 5, "layout": "line"}),
+        ({"k": "bundles", "tens": 3, "ones": 0}, {"k": "hundred", "multiples": 10, "window": [1, 30]}),
+        ({"k": "tenframe", "count": 10}, {"k": "countingstick", "step": 5, "from": 0, "ask": [2]}),
+    ],
+    "ido": [
+        ({"k": "bundles", "tens": 0, "ones": 3}, {"k": "dotcards", "n": 3, "layout": "line"}),
+    ],
+    "wedo": [
+        ({"k": "bundles", "tens": 0, "ones": 3}, {"k": "dotcards", "n": 3, "layout": "line"}),
+        ({"k": "bundles", "tens": 0, "ones": 5}, {"k": "numberline", "from": 0, "to": 25, "labels": "all", "step": 5, "jumps": [[0, 5, "+5"], [5, 10, "+5"], [10, 15, "+5"], [15, 20, "+5"], [20, 25, "+5"]]}),
+        ({"k": "bundles", "tens": 0, "ones": 5}, {"k": "numberline", "from": 0, "to": 50, "step": 5, "jumps": [[10, 15, "+5"], [15, 20, "+5"], [20, 25, "+5"], [25, 30, "+5"]]}),
+        ({"k": "bundles", "tens": 0, "ones": 4}, {"k": "hundred", "window": [1, 30], "multiples": 5}),
+    ],
+    "youdo": [
+        ({"k": "bundles", "tens": 0, "ones": 4}, {"k": "dotcards", "n": 4, "layout": "line"}),
+        ({"k": "bundles", "tens": 0, "ones": 5}, {"k": "numberline", "from": 0, "to": 25, "labels": "all", "step": 5, "jumps": [[0, 5, "+5"], [5, 10, "+5"], [10, 15, "+5"], [15, 20, "+5"], [20, 25, "+5"]]}),
+        ({"k": "bundles", "tens": 0, "ones": 3}, {"k": "dotcards", "n": 3, "layout": "line"}),
+        ({"k": "bundles", "tens": 0, "ones": 5}, {"k": "dotcards", "n": 5, "layout": "line"}),
+        ({"k": "bundles", "tens": 0, "ones": 5}, {"k": "numberline", "from": 0, "to": 50, "step": 5, "jumps": [[30, 35, "+5"], [35, 40, "+5"], [40, 45, "+5"], [45, 50, "+5"]]}),
+        ({"k": "bundles", "tens": 0, "ones": 5}, {"k": "hundred", "window": [21, 40], "multiples": 5}),
+        ({"k": "countmat", "n": 1, "kind": "counter", "layout": "scatter"}, {"k": "hundred", "window": [1, 30], "multiples": 5}),
+        ({"k": "bundles", "tens": 0, "ones": 5}, {"k": "dotcards", "n": 5, "layout": "line"}),
+    ],
+    "exit": [
+        ({"k": "bundles", "tens": 0, "ones": 5}, {"k": "numberline", "from": 0, "to": 30, "step": 5, "labels": "all"}),
+        ({"k": "bundles", "tens": 0, "ones": 4}, {"k": "dotcards", "n": 4, "layout": "line"}),
+    ],
+})

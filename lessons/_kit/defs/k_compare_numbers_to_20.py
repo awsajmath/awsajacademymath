@@ -328,3 +328,82 @@ L["warm4_guides"] = [
         support=S(["Make a floor line 10 to 20 with tape.", "Stand on 10. Hop and count: 11 to 16."], ["Draw a line 10 to 20 with ticks.", "Hop from 10 to the arrow, counting each tick."],
                   "“6 hops after 10 is 16.”", [{"k": "numberline", "from": 10, "to": 20, "labels": "ends", "marks": [{"at": 16, "show": "?"}], "answer": 16}, TF20(16)])),
 ]
+
+# ---------- best tools (27 Nov, handoff/team/BESTTOOLS.md, PK/K wave): the lesson's own model first (pre-loaded with ----------
+# this problem's numbers), then the concrete or picture bridge, then another view. Planned keys show as "coming soon".
+from lessons import set_best, set_support_tools  # noqa: E402
+set_best(L, {
+    "warm": [
+        [{"k": "tenframe", "count": 8}, {"k": "dotcards", "n": 8, "layout": "frame"}, {"k": "rekenrek", "beads": 20, "show": 8}],
+        [{"k": "patternmaker", "pattern": "AB", "repeats": 2, "blanks": 1, "items": "shapes"}, {"k": "patternblocks", "pieces": ["square", "triangle"]}],
+        [{"k": "tenframe", "count": 9}, {"k": "dotcards", "n": 9, "layout": "frame"}, {"k": "rekenrek", "beads": 20, "show": 9}],
+        [{"k": "numberline", "from": 10, "to": 20, "labels": "ends", "marks": [{"at": 16, "show": "?"}], "answer": 16}, {"k": "numbertrack", "from": 10, "to": 20}],
+    ],
+    "prereq": [
+        [{"k": "tenframe", "count": 16, "frames": 2}, {"k": "rekenrek", "beads": 20, "show": 16}, {"k": "cube", "n": 16}],
+        [{"k": "compare", "a": 3, "b": 8}, {"k": "matchline", "a": 3, "b": 8, "kind_a": "apple", "kind_b": "apple", "mode": "towers"}, {"k": "cube", "towers": [3, 8]}],
+        [{"k": "compare", "a": 6, "b": 9}, {"k": "matchline", "a": 6, "b": 9, "kind_a": "apple", "kind_b": "apple", "mode": "objects"}, {"k": "cube", "towers": [6, 9]}],
+    ],
+    "ido": [
+        [{"k": "compare", "a": 17, "b": 13}, {"k": "tenframe", "count": 17, "frames": 2}, {"k": "numberline", "from": 0, "to": 20, "labels": "all", "marks": [17, 13]}],
+        [{"k": "compare", "a": 13, "b": 19}, {"k": "tenframe", "count": 13, "frames": 2}, {"k": "numberline", "from": 0, "to": 20, "labels": "all", "marks": [13, 19]}],
+    ],
+    "wedo": [
+        [{"k": "compare", "a": 18, "b": 10}, {"k": "tenframe", "count": 18, "frames": 2}, {"k": "numberline", "from": 0, "to": 20, "labels": "all", "marks": [18, 10]}],
+        [{"k": "numcards", "from": 10, "to": 20}, {"k": "numbertrack", "from": 10, "to": 20}, {"k": "numberline", "from": 10, "to": 20, "labels": "all"}],
+        [{"k": "compare", "a": 19, "b": 20}, {"k": "tenframe", "count": 19, "frames": 2}, {"k": "numberline", "from": 0, "to": 20, "labels": "all", "marks": [19, 20]}],
+        [{"k": "numberline", "from": 0, "to": 20, "marks": [12, 17]}, {"k": "numbertrack", "from": 0, "to": 20, "marker": 12}, {"k": "rekenrek", "beads": 20, "show": 12}],
+    ],
+    "youdo": [
+        [{"k": "tenframe", "count": 11, "frames": 2}, {"k": "rekenrek", "beads": 20, "show": 11}, {"k": "cube", "n": 11}],
+        [{"k": "numberline", "from": 0, "to": 20, "marks": [12, 19]}, {"k": "numbertrack", "from": 0, "to": 20, "marker": 12}, {"k": "rekenrek", "beads": 20, "show": 12}],
+        [{"k": "tenframe", "count": 16, "frames": 2}, {"k": "rekenrek", "beads": 20, "show": 16}, {"k": "cube", "n": 16}],
+        [{"k": "compare", "a": 13, "b": 14}, {"k": "tenframe", "count": 13, "frames": 2}, {"k": "numberline", "from": 0, "to": 20, "labels": "all", "marks": [13, 14]}],
+        [{"k": "compare", "a": 9, "b": 11}, {"k": "tenframe", "count": 9}, {"k": "numberline", "from": 0, "to": 20, "labels": "all", "marks": [9, 11]}],
+        [{"k": "numberline", "from": 0, "to": 20, "marks": [15, 9, 20, 10]}, {"k": "numbertrack", "from": 0, "to": 20, "marker": 15}, {"k": "rekenrek", "beads": 20, "show": 15}],
+        [{"k": "numberline", "from": 0, "to": 20, "marks": [17, 13]}, {"k": "numbertrack", "from": 0, "to": 20, "marker": 17}, {"k": "rekenrek", "beads": 20, "show": 17}],
+        [{"k": "compare", "a": 14, "b": 8}, {"k": "tenframe", "count": 14, "frames": 2}, {"k": "numberline", "from": 0, "to": 20, "labels": "all", "marks": [14, 8]}],
+    ],
+    "exit": [
+        [{"k": "compare", "a": 15, "b": 13}, {"k": "tenframe", "count": 15, "frames": 2}, {"k": "numberline", "from": 0, "to": 20, "labels": "all", "marks": [15, 13]}],
+        [{"k": "compare", "a": 12, "b": 15}, {"k": "tenframe", "count": 12, "frames": 2}, {"k": "numberline", "from": 0, "to": 20, "labels": "all", "marks": [12, 15]}],
+    ],
+})
+# support card: (concrete_tool = the virtual twin of the hands-on materials, visual_tool = the picture way)
+set_support_tools(L, {
+    "warm": [
+        ({"k": "tenframe", "count": 8}, {"k": "dotcards", "n": 8, "layout": "frame"}),
+        ({"k": "patternblocks", "pieces": ["square", "triangle"]}, {"k": "patternmaker", "pattern": "AB", "repeats": 2, "blanks": 1, "items": "shapes"}),
+        ({"k": "tenframe", "count": 9}, {"k": "dotcards", "n": 9, "layout": "line"}),
+        ({"k": "numbertrack", "from": 10, "to": 20, "marker": 10}, {"k": "numbertrack", "from": 10, "to": 20}),
+    ],
+    "prereq": [
+        ({"k": "tenframe", "count": 1}, {"k": "dotcards", "n": 6, "layout": "line"}),
+        ({"k": "cube", "towers": [3, 8]}, {"k": "cube", "n": 3}),
+        ({"k": "cube", "towers": [6, 9]}, {"k": "numbertrack", "from": 0, "to": 10, "marker": 6}),
+    ],
+    "ido": [
+        ({"k": "tenframe", "count": 17, "frames": 2}, {"k": "compare", "a": 17, "b": 13}),
+        ({"k": "numberline", "from": 0, "to": 20, "labels": "all", "marks": [13, 19]}, {"k": "compare", "a": 13, "b": 19}),
+    ],
+    "wedo": [
+        ({"k": "tenframe", "count": 18, "frames": 2}, {"k": "compare", "a": 18, "b": 10}),
+        ({"k": "tenframe", "count": 20, "frames": 2}, {"k": "numcards", "from": 10, "to": 20}),
+        ({"k": "tenframe", "count": 19, "frames": 2}, {"k": "compare", "a": 19, "b": 20}),
+        ({"k": "numbertrack", "from": 0, "to": 20, "marker": 12}, {"k": "numberline", "from": 0, "to": 20, "marks": [12, 17]}),
+    ],
+    "youdo": [
+        ({"k": "tenframe", "count": 18, "frames": 2}, {"k": "tenframe", "count": 11, "frames": 2}),
+        ({"k": "countmat", "n": 12, "kind": "counter", "layout": "line"}, {"k": "numberline", "from": 0, "to": 20, "marks": [12, 19]}),
+        ({"k": "tenframe", "count": 8}, {"k": "tenframe", "count": 16, "frames": 2}),
+        ({"k": "bundles", "tens": 1, "ones": 3}, {"k": "compare", "a": 13, "b": 14}),
+        ({"k": "tenframe", "count": 9}, {"k": "compare", "a": 9, "b": 11}),
+        ({"k": "numcards", "from": 0, "to": 21}, {"k": "numberline", "from": 0, "to": 20, "marks": [15, 9, 20, 10]}),
+        ({"k": "countmat", "n": 17, "kind": "counter", "layout": "line"}, {"k": "numberline", "from": 0, "to": 20, "marks": [17, 13]}),
+        ({"k": "tenframe", "count": 8}, {"k": "compare", "a": 14, "b": 8}),
+    ],
+    "exit": [
+        ({"k": "tenframe", "count": 15, "frames": 2}, {"k": "compare", "a": 15, "b": 13}),
+        ({"k": "tenframe", "count": 12, "frames": 2}, {"k": "compare", "a": 12, "b": 15}),
+    ],
+})

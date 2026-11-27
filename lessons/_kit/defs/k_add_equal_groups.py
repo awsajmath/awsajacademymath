@@ -304,3 +304,82 @@ L["warm4_guides"] = [
 
 # Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
 L["enrichment"] = "Beyond the Kindergarten CCSS: Adding equal groups (repeated addition) is Grade 2 (2.OA.C.4)."
+
+# ---------- best tools (27 Nov, handoff/team/BESTTOOLS.md, PK/K wave): the lesson's own model first (pre-loaded with ----------
+# this problem's numbers), then the concrete or picture bridge, then another view. Planned keys show as "coming soon".
+from lessons import set_best, set_support_tools  # noqa: E402
+set_best(L, {
+    "warm": [
+        [{"k": "dotcards", "n": 6, "layout": "dice"}, {"k": "flashdots", "n": 6, "style": "dice", "seconds": 2}, {"k": "tenframe", "count": 6}],
+        [{"k": "shapes2d", "shapes": ["circle", "square", "triangle"]}, {"k": "geoboard", "size": 5, "shapes": [[[0, 0], [3, 0], [3, 3], [0, 3]]], "show": ["sides", "vertices"]}, {"k": "patternblocks", "pieces": ["square"]}],
+        [{"k": "scale", "mode": "balance", "left": ["cup"], "right": ["teddy"]}, {"k": "sorter", "items": ["cup", "teddy"], "groups": ["heavier", "lighter"]}],
+        [{"k": "numberline", "from": 0, "to": 10, "jumps": [[7, 8, "+1"], [8, 9, "+1"]]}, {"k": "numbertrack", "from": 0, "to": 10}, {"k": "tenframe", "count": 10}],
+    ],
+    "prereq": [
+        [{"k": "equalgroups", "groups": 3, "each": 3, "total": "?", "answer": 9, "item": "sweets"}, {"k": "numberline", "from": 0, "to": 9, "labels": "all", "step": 3, "jumps": [[0, 3, "+3"], [3, 6, "+3"], [6, 9, "+3"]]}, {"k": "counters", "n": 9, "rows": 3}],
+        [{"k": "numberline", "from": 0, "to": 8, "labels": "all", "step": 2, "jumps": [[0, 2, "+2"], [2, 4, "+2"], [4, 6, "+2"], [6, 8, "+2"]]}, {"k": "countingstick", "step": 2, "from": 0, "ask": [4]}, {"k": "cube", "towers": [2, 2, 2, 2]}],
+        [{"k": "numberline", "from": 0, "to": 20, "labels": "all", "step": 5, "jumps": [[0, 5, "+5"], [5, 10, "+5"], [10, 15, "+5"], [15, 20, "+5"]]}, {"k": "countingstick", "step": 5, "from": 0, "ask": [4]}, {"k": "fingers", "n": 10}],
+    ],
+    "ido": [
+        [{"k": "equalgroups", "groups": 3, "each": 2, "total": "?", "answer": 6, "item": "sweets"}, {"k": "numberline", "from": 0, "to": 6, "labels": "all", "step": 2, "jumps": [[0, 2, "+2"], [2, 4, "+2"], [4, 6, "+2"]]}, {"k": "counters", "n": 6, "rows": 2}],
+        [{"k": "equalgroups", "groups": 4, "each": 5, "total": "?", "answer": 20, "item": "apples"}, {"k": "numberline", "from": 0, "to": 20, "labels": "all", "step": 5, "jumps": [[0, 5, "+5"], [5, 10, "+5"], [10, 15, "+5"], [15, 20, "+5"]]}, {"k": "countingstick", "step": 5, "from": 0, "ask": [4]}],
+    ],
+    "wedo": [
+        [{"k": "bundles", "tens": 3, "ones": 0}, {"k": "equalgroups", "groups": 3, "each": 10, "total": "?", "answer": 30, "item": "cubes"}, {"k": "numberline", "from": 0, "to": 30, "labels": "all", "step": 10, "jumps": [[0, 10, "+10"], [10, 20, "+10"], [20, 30, "+10"]]}],
+        [{"k": "equalgroups", "groups": 2, "each": 3, "total": "?", "answer": 6, "item": "sweets"}, {"k": "numberline", "from": 0, "to": 6, "labels": "all", "step": 3, "jumps": [[0, 3, "+3"], [3, 6, "+3"]]}, {"k": "counters", "n": 6, "rows": 3}],
+        [{"k": "equalgroups", "groups": 5, "each": 2, "total": "?", "answer": 10, "item": "balls"}, {"k": "numberline", "from": 0, "to": 10, "labels": "all", "step": 2, "jumps": [[0, 2, "+2"], [2, 4, "+2"], [4, 6, "+2"], [6, 8, "+2"], [8, 10, "+2"]]}, {"k": "counters", "n": 10, "rows": 2}],
+        [{"k": "counters", "n": 9, "rows": 2}, {"k": "partwhole", "whole": 9, "parts": [2, 3, 2, 2]}, {"k": "equalgroups", "groups": 4, "each": 2, "total": 8, "answer": 8, "item": "counters"}],
+    ],
+    "youdo": [
+        [{"k": "equalgroups", "groups": 4, "each": 2, "total": "?", "answer": 8, "item": "sweets"}, {"k": "numberline", "from": 0, "to": 8, "labels": "all", "step": 2, "jumps": [[0, 2, "+2"], [2, 4, "+2"], [4, 6, "+2"], [6, 8, "+2"]]}, {"k": "counters", "n": 8, "rows": 2}],
+        [{"k": "equalgroups", "groups": 2, "each": 5, "total": "?", "answer": 10, "item": "apples"}, {"k": "numberline", "from": 0, "to": 10, "labels": "all", "step": 5, "jumps": [[0, 5, "+5"], [5, 10, "+5"]]}, {"k": "counters", "n": 10, "rows": 5}],
+        [{"k": "equalgroups", "groups": 3, "each": 3, "total": "?", "answer": 9, "item": "sweets"}, {"k": "numberline", "from": 0, "to": 9, "labels": "all", "step": 3, "jumps": [[0, 3, "+3"], [3, 6, "+3"], [6, 9, "+3"]]}, {"k": "counters", "n": 9, "rows": 3}],
+        [{"k": "equalgroups", "groups": 4, "each": 10, "total": "?", "answer": 40, "item": "balls"}, {"k": "numberline", "from": 0, "to": 40, "labels": "all", "step": 10, "jumps": [[0, 10, "+10"], [10, 20, "+10"], [20, 30, "+10"], [30, 40, "+10"]]}, {"k": "countingstick", "step": 10, "from": 0, "ask": [4]}],
+        [{"k": "equalgroups", "groups": 3, "each": 5, "total": "?", "answer": 15, "item": "stars"}, {"k": "numberline", "from": 0, "to": 15, "labels": "all", "step": 5, "jumps": [[0, 5, "+5"], [5, 10, "+5"], [10, 15, "+5"]]}, {"k": "countingstick", "step": 5, "from": 0, "ask": [3]}],
+        [{"k": "equalgroups", "groups": 3, "each": 2, "total": "?", "answer": 6, "item": "sweets"}, {"k": "numberline", "from": 0, "to": 6, "labels": "all", "step": 2, "jumps": [[0, 2, "+2"], [2, 4, "+2"], [4, 6, "+2"]]}, {"k": "counters", "n": 6, "rows": 2}],
+        [{"k": "numberline", "from": 0, "to": 20, "labels": "all", "step": 10, "jumps": [[0, 10, "+10"], [10, 20, "+10"]]}, {"k": "numberline", "from": 0, "to": 20, "labels": "all", "step": 5, "jumps": [[0, 5, "+5"], [5, 10, "+5"], [10, 15, "+5"], [15, 20, "+5"]]}, {"k": "tenframe", "count": 10, "count2": 10, "frames": 2}],
+        [{"k": "equalgroups", "groups": 7, "each": 5, "total": "?", "answer": 35, "item": "sweets"}, {"k": "numberline", "from": 0, "to": 35, "labels": "all", "step": 5, "jumps": [[0, 5, "+5"], [5, 10, "+5"], [10, 15, "+5"], [15, 20, "+5"], [20, 25, "+5"], [25, 30, "+5"], [30, 35, "+5"]]}, {"k": "countingstick", "step": 5, "from": 0, "ask": [7]}],
+    ],
+    "exit": [
+        [{"k": "equalgroups", "groups": 3, "each": 2, "total": "?", "answer": 6, "item": "sweets"}, {"k": "numberline", "from": 0, "to": 6, "labels": "all", "step": 2, "jumps": [[0, 2, "+2"], [2, 4, "+2"], [4, 6, "+2"]]}, {"k": "counters", "n": 6, "rows": 2}],
+        [{"k": "fingers", "n": 10}, {"k": "equalgroups", "groups": 4, "each": 5, "total": "?", "answer": 20, "item": "fingers"}, {"k": "countingstick", "step": 5, "from": 0, "ask": [4]}],
+    ],
+})
+# support card: (concrete_tool = the virtual twin of the hands-on materials, visual_tool = the picture way)
+set_support_tools(L, {
+    "warm": [
+        ({"k": "countmat", "n": 6, "kind": "counter", "layout": "line"}, {"k": "dotcards", "n": 6, "layout": "dice"}),
+        ({"k": "shapes2d", "shapes": ["circle", "square", "triangle"]}, {"k": "geoboard", "size": 5, "shapes": [[[0, 0], [3, 0], [3, 3], [0, 3]]], "show": ["sides", "vertices"]}),
+        ({"k": "scale", "mode": "balance", "left": ["cup"], "right": ["teddy"]}, {"k": "jug", "scale": False, "jugs": [0.8, 0.3]}),
+        ({"k": "tenframe", "count": 7}, {"k": "numbertrack", "from": 0, "to": 10, "marker": 7}),
+    ],
+    "prereq": [
+        ({"k": "equalgroups", "groups": 3, "each": 3, "total": "?", "answer": 9, "item": "sweets"}, {"k": "numberline", "from": 0, "to": 9, "labels": "all", "step": 3, "jumps": [[0, 3, "+3"], [3, 6, "+3"], [6, 9, "+3"]]}),
+        ({"k": "cube", "n": 1}, {"k": "matchline", "a": 4, "b": 2, "kind_a": "apple", "kind_b": "apple", "mode": "objects"}),
+        ({"k": "countingstick", "step": 5, "from": 0, "ask": [4]}, {"k": "equalgroups", "groups": 4, "each": 5, "total": "?", "answer": 20}),
+    ],
+    "ido": [
+        ({"k": "equalgroups", "groups": 3, "each": 2, "total": "?", "answer": 6}, {"k": "equalgroups", "groups": 3, "each": 2, "total": "?", "answer": 6, "item": "sweets"}),
+        ({"k": "equalgroups", "groups": 4, "each": 5, "total": "?", "answer": 20}, {"k": "equalgroups", "groups": 4, "each": 5, "total": "?", "answer": 20, "item": "apples"}),
+    ],
+    "wedo": [
+        ({"k": "bundles", "tens": 3, "ones": 0}, {"k": "equalgroups", "groups": 3, "each": 10, "total": "?", "answer": 30, "item": "cubes"}),
+        ({"k": "equalgroups", "groups": 3, "each": 3, "total": "?", "answer": 9}, {"k": "equalgroups", "groups": 2, "each": 3, "total": "?", "answer": 6, "item": "sweets"}),
+        ({"k": "equalgroups", "groups": 5, "each": 2, "total": "?", "answer": 10}, {"k": "equalgroups", "groups": 5, "each": 2, "total": "?", "answer": 10, "item": "balls"}),
+        ({"k": "equalgroups", "groups": 4, "each": 2, "total": 8, "answer": 8, "item": "counters"}, {"k": "counters", "n": 9, "rows": 2}),
+    ],
+    "youdo": [
+        ({"k": "equalgroups", "groups": 4, "each": 2, "total": "?", "answer": 8}, {"k": "equalgroups", "groups": 4, "each": 2, "total": "?", "answer": 8, "item": "sweets"}),
+        ({"k": "equalgroups", "groups": 2, "each": 5, "total": "?", "answer": 10}, {"k": "equalgroups", "groups": 2, "each": 5, "total": "?", "answer": 10, "item": "apples"}),
+        ({"k": "equalgroups", "groups": 3, "each": 3, "total": "?", "answer": 9}, {"k": "equalgroups", "groups": 3, "each": 3, "total": "?", "answer": 9, "item": "sweets"}),
+        ({"k": "tenframe", "count": 40, "frames": 4}, {"k": "equalgroups", "groups": 4, "each": 10, "total": "?", "answer": 40}),
+        ({"k": "equalgroups", "groups": 3, "each": 5, "total": "?", "answer": 15}, {"k": "equalgroups", "groups": 3, "each": 5, "total": "?", "answer": 15, "item": "stars"}),
+        ({"k": "equalgroups", "groups": 3, "each": 2, "total": "?", "answer": 6, "item": "sweets"}, {"k": "matchline", "a": 2, "b": 2, "kind_a": "apple", "kind_b": "apple", "mode": "objects"}),
+        ({"k": "cube", "towers": [2, 10]}, {"k": "numberline", "from": 0, "to": 20, "labels": "all", "step": 10, "jumps": [[0, 10, "+10"], [10, 20, "+10"]]}),
+        ({"k": "cube", "towers": [7, 7, 5]}, {"k": "equalgroups", "groups": 7, "each": 5, "total": "?", "answer": 35}),
+    ],
+    "exit": [
+        ({"k": "equalgroups", "groups": 3, "each": 2, "total": "?", "answer": 6}, {"k": "equalgroups", "groups": 3, "each": 2, "total": "?", "answer": 6, "item": "sweets"}),
+        ({"k": "fingers", "n": 2}, {"k": "equalgroups", "groups": 4, "each": 5, "total": "?", "answer": 20}),
+    ],
+})

@@ -251,3 +251,72 @@ L["warm4_guides"] = [
 
 # Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
 L["enrichment"] = "Beyond the Kindergarten CCSS: Counting money in 5s and 10s is Grade 2 (2.MD.C.8, 2.NBT.A.2)."
+
+# ---------- best tools (27 Nov, handoff/team/BESTTOOLS.md, PK/K wave): the lesson's own model first (pre-loaded with ----------
+# this problem's numbers), then the concrete or picture bridge, then another view. Planned keys show as "coming soon".
+from lessons import set_best, set_support_tools  # noqa: E402
+set_best(L, {
+    "warm": [
+        [{"k": "objects", "kind": "ball", "n": 8, "color": "yellow"}, {"k": "countmat", "n": 8, "kind": "ball", "layout": "scatter"}, {"k": "tenframe", "count": 8}],
+        [{"k": "shapes2d", "shapes": ["square", "triangle", "circle"], "show": ["sides"]}, {"k": "geoboard", "size": 5, "shapes": [[[0, 0], [4, 0], [2, 3]]], "show": ["sides", "vertices"]}, {"k": "patternblocks", "pieces": ["triangle"]}],
+        [{"k": "coins", "coins": [5, 10, 1]}, {"k": "hundred", "window": [1, 50]}],
+        [{"k": "cube", "towers": [4, 7, 4]}, {"k": "numberline", "from": 0, "to": 10, "labels": "all", "marks": [4, 7, 4]}, {"k": "compare", "a": 4, "b": 7}],
+    ],
+    "prereq": [
+        [{"k": "hundred", "window": [1, 50], "shade": [10, 20, 30, 40]}, {"k": "numberline", "from": 0, "to": 50, "labels": "all", "step": 10, "marks": [10, 20, 30, 40]}, {"k": "bundles", "tens": 1, "ones": 0}],
+        [{"k": "hundred", "window": [1, 50], "shade": [5, 10, 15, 20]}, {"k": "numberline", "from": 0, "to": 50, "labels": "all", "step": 10, "marks": [5, 10, 15, 20]}, {"k": "bundles", "tens": 0, "ones": 5}],
+        [{"k": "coins", "coins": [10, 5]}, {"k": "sorter", "items": ["5 dh", "10 dh"], "groups": ["5 dh", "not 5 dh"]}],
+    ],
+    "ido": [
+        [{"k": "coins", "coins": [5, 5, 5, 5, 5, 5]}, {"k": "countingstick", "step": 5, "from": 0, "ask": [6]}, {"k": "numberline", "from": 0, "to": 30, "labels": "all", "step": 5, "jumps": [[0, 5, "+5"], [5, 10, "+5"], [10, 15, "+5"], [15, 20, "+5"], [20, 25, "+5"], [25, 30, "+5"]]}],
+    ],
+    "wedo": [
+        [{"k": "coins", "coins": [10, 10, 10, 10]}, {"k": "countingstick", "step": 10, "from": 0, "ask": [4]}, {"k": "numberline", "from": 0, "to": 40, "labels": "all", "step": 10, "jumps": [[0, 10, "+10"], [10, 20, "+10"], [20, 30, "+10"], [30, 40, "+10"]]}],
+        [{"k": "coins", "coins": [1, 1, 1, 5]}, {"k": "compare", "a": 3, "b": 5}, {"k": "numberline", "from": 0, "to": 3, "labels": "all", "step": 1, "jumps": [[0, 1, "+1"], [1, 2, "+1"], [2, 3, "+1"]]}],
+        [{"k": "coins", "coins": [10, 10, 10, 10]}, {"k": "countingstick", "step": 10, "from": 0, "ask": [4]}, {"k": "numberline", "from": 0, "to": 40, "labels": "all", "step": 10, "jumps": [[0, 10, "+10"], [10, 20, "+10"], [20, 30, "+10"], [30, 40, "+10"]]}],
+    ],
+    "youdo": [
+        [{"k": "coins", "coins": [1, 1, 1, 1, 1]}, {"k": "countmat", "n": 5, "kind": "coin", "layout": "line"}, {"k": "tenframe", "count": 5}],
+        [{"k": "coins", "coins": [10, 10, 10]}, {"k": "countingstick", "step": 10, "from": 0, "ask": [3]}, {"k": "numberline", "from": 0, "to": 30, "labels": "all", "step": 10, "jumps": [[0, 10, "+10"], [10, 20, "+10"], [20, 30, "+10"]]}],
+        [{"k": "coins", "coins": [5, 5, 5, 5]}, {"k": "countingstick", "step": 5, "from": 0, "ask": [4]}, {"k": "numberline", "from": 0, "to": 20, "labels": "all", "step": 5, "jumps": [[0, 5, "+5"], [5, 10, "+5"], [10, 15, "+5"], [15, 20, "+5"]]}],
+        [{"k": "coins", "coins": [10, 10, 5, 5, 5]}, {"k": "compare", "a": 20, "b": 15}, {"k": "numberline", "from": 0, "to": 20, "labels": "all", "step": 10, "jumps": [[0, 10, "+10"], [10, 20, "+10"]]}],
+        [{"k": "coins", "coins": [5, 5, 5, 5, 5, 5]}, {"k": "countingstick", "step": 5, "from": 0, "ask": [6]}, {"k": "numberline", "from": 0, "to": 30, "labels": "all", "step": 5, "jumps": [[0, 5, "+5"], [5, 10, "+5"], [10, 15, "+5"], [15, 20, "+5"], [20, 25, "+5"], [25, 30, "+5"]]}],
+    ],
+    "exit": [
+        [{"k": "coins", "coins": [10, 10, 10, 10, 10]}, {"k": "countingstick", "step": 10, "from": 0, "ask": [5]}, {"k": "numberline", "from": 0, "to": 50, "labels": "all", "step": 10, "jumps": [[0, 10, "+10"], [10, 20, "+10"], [20, 30, "+10"], [30, 40, "+10"], [40, 50, "+10"]]}],
+        [{"k": "coins", "coins": [5, 5, 1, 1, 1, 1]}, {"k": "compare", "a": 10, "b": 4}, {"k": "numberline", "from": 0, "to": 10, "labels": "all", "step": 5, "jumps": [[0, 5, "+5"], [5, 10, "+5"]]}],
+    ],
+})
+# support card: (concrete_tool = the virtual twin of the hands-on materials, visual_tool = the picture way)
+set_support_tools(L, {
+    "warm": [
+        ({"k": "countmat", "n": 8, "kind": "counter", "layout": "line"}, {"k": "dotcards", "n": 2, "layout": "line"}),
+        ({"k": "fingers", "n": 3}, {"k": "shapes2d", "shapes": ["square", "triangle", "circle"], "show": ["sides"]}),
+        ({"k": "coins", "coins": [5, 10, 1]}, {"k": "hundred", "window": [1, 50]}),
+        ({"k": "cube", "n": 4}, {"k": "compare", "a": 4, "b": 7}),
+    ],
+    "prereq": [
+        ({"k": "bundles", "tens": 1, "ones": 0}, {"k": "hundred", "window": [1, 50], "shade": [10, 20, 30, 40]}),
+        ({"k": "fingers", "n": 1}, {"k": "dotcards", "n": 4, "layout": "line"}),
+        ({"k": "coins", "coins": [10, 5]}, {"k": "sorter", "items": ["5 dh", "10 dh"], "groups": ["5 dh", "not 5 dh"]}),
+    ],
+    "ido": [
+        ({"k": "coins", "coins": [5, 5, 5, 5, 5, 5]}, {"k": "equalgroups", "groups": 6, "each": 5, "total": "?", "answer": 30}),
+    ],
+    "wedo": [
+        ({"k": "geoboard", "size": 5, "shapes": [[[0, 0], [3, 0], [3, 3], [0, 3]]], "show": ["sides", "vertices"]}, {"k": "equalgroups", "groups": 4, "each": 10, "total": "?", "answer": 40}),
+        ({"k": "coins", "coins": [1, 1, 1, 5]}, {"k": "compare", "a": 3, "b": 5}),
+        ({"k": "coins", "coins": [10, 10, 10, 10]}, {"k": "countingstick", "step": 10, "from": 0, "ask": [4]}),
+    ],
+    "youdo": [
+        ({"k": "coins", "coins": [1, 1, 1, 1, 1]}, {"k": "equalgroups", "groups": 5, "each": 1, "total": "?", "answer": 5}),
+        ({"k": "bundles", "tens": 3, "ones": 0}, {"k": "coins", "coins": [10, 10, 10]}),
+        ({"k": "coins", "coins": [5, 5, 5, 5]}, {"k": "countingstick", "step": 5, "from": 0, "ask": [4]}),
+        ({"k": "coins", "coins": [10, 10, 5, 5, 5]}, {"k": "compare", "a": 20, "b": 15}),
+        ({"k": "coins", "coins": [5, 5, 5, 5, 5, 5]}, {"k": "equalgroups", "groups": 6, "each": 5, "total": "?", "answer": 30}),
+    ],
+    "exit": [
+        ({"k": "bundles", "tens": 1, "ones": 0}, {"k": "coins", "coins": [10, 10, 10, 10, 10]}),
+        ({"k": "coins", "coins": [5, 5, 1, 1, 1, 1]}, {"k": "compare", "a": 10, "b": 4}),
+    ],
+})

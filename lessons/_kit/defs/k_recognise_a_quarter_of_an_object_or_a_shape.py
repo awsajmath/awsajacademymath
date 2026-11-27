@@ -358,3 +358,65 @@ L["warm4_guides"] = [
 
 # Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
 L["enrichment"] = "Beyond the Kindergarten CCSS: Quarters of shapes are Grade 1 (1.G.A.3)."
+
+# ---------- best tools (27 Nov; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------
+# A quarter is 1 of 4 EQUAL parts: cutting the shape into 4 (planned partition: equal, several ways, or the unequal
+# non-example) first; the built picture of quarters (fraction circle in 4 for round things, fraction bar in 4 for bars,
+# a 2 by 2 grid for a square, 4 pattern-block triangles for a triangle) second; folding paper in half and in half again
+# (planned paperfold) third.
+from lessons import set_best, set_support_tools  # noqa: E402
+PT = lambda shape, eq=True, shade=1, **k: dict({"k": "partition", "shape": shape, "parts": 4, "shade": shade}, **({} if eq else {"unequal": True}), **k)
+FC = lambda sh=1: {"k": "fractioncircles", "den": 4, "shaded": sh}
+FB = lambda sh=1: {"k": "fractionbar", "den": 4, "shaded": sh}
+GR = {"k": "grid", "cols": 2, "rows": 2}
+TRI = {"k": "patternblocks", "pieces": ["triangle", "triangle", "triangle", "triangle"]}
+PFs = lambda **k: dict({"k": "paperfold", "shape": "square", "folds": ["half", "half"], "shade": 1}, **k)
+PFr = lambda **k: dict({"k": "paperfold", "shape": "strip", "parts": 4, "shade": 1}, **k)
+BUILT = {"circle": FC, "rectangle": FB, "square": lambda sh=1: GR, "triangle": lambda sh=1: TRI}
+Q = lambda shape, eq=True, sh=1, **k: [PT(shape, eq, sh, **k), BUILT[shape](sh), PFr(shade=sh) if shape == "rectangle" else PFs(shade=sh)]
+set_best(L, {
+    "warm": [
+        [{"k": "tenframe", "count": 7}, {"k": "flashdots", "n": 7, "style": "tenframe", "seconds": 2}, {"k": "fingers", "n": 7}],
+        [{"k": "shapes2d", "shapes": ["square", "triangle", "circle"], "show": ["vertices"], "hideNames": True}, {"k": "patternblocks", "pieces": ["square", "triangle"]}],
+        [{"k": "compare", "a": 16, "b": 12}, {"k": "tenframe", "count": 12, "frames": 2}, {"k": "numbertrack", "from": 10, "to": 17, "marker": 12}],
+        [{"k": "hundred", "window": [1, 50], "shade": [10, 20, 30], "hide": [40]}, {"k": "rod", "n": 4}, {"k": "numberline", "from": 0, "to": 50, "step": 10, "marks": [10, 20, 30, {"at": 40, "show": "?", "answer": 40}]}],
+    ],
+    "prereq": [
+        Q("rectangle", sh=0),
+        Q("square", False, 0),
+        [{"k": "partition", "shape": "circle", "parts": 2, "shade": 1}, {"k": "fractioncircles", "den": 2, "shaded": 1}, {"k": "shapes2d", "shape": "circle", "show": ["symmetry"]}],
+    ],
+    "ido": [Q("circle", sh=0), Q("circle", False, 0)],
+    "wedo": [
+        [PT("square", ways=2, shade=0), GR, {"k": "partition", "shape": "square", "parts": 2, "shade": 0}],
+        [PT("circle", shade=0), FC(0), PT("circle", False, 0)],
+        Q("circle"),
+    ],
+    "youdo": [
+        [PT("circle", shade=0), FC(0), PT("circle", False, 0)],
+        Q("rectangle", False, 0),
+        [PT("rectangle", shade=0), FB(0), PT("rectangle", False, 0)],
+        [PT("circle"), FC(1), FC(2)],
+        [PT("square", ways=2), GR, PT("rectangle", False)],
+        [PT("circle", shade=4), FC(4), PFs(shade=4)],
+        [PT("triangle", shade=0), TRI, {"k": "shapes2d", "shape": "triangle"}],
+        Q("triangle", False, 0),
+    ],
+    "exit": [[PT("square", shade=0), GR, PT("square", False, 0)], [PT("square", shade=0), PFs(shade=0), {"k": "partition", "shape": "square", "parts": 2, "shade": 0}]],
+})
+set_support_tools(L, {
+    "warm": [
+        ({"k": "tenframe", "count": 7}, {"k": "dotcards", "n": 7, "layout": "frame"}),
+        ({"k": "patternblocks", "pieces": ["square", "triangle"]}, {"k": "shapes2d", "shapes": ["square", "triangle", "circle"], "show": ["vertices"]}),
+        ({"k": "tenframe", "count": 16, "frames": 2}, {"k": "numbertrack", "from": 10, "to": 17, "marker": 12}),
+        ({"k": "rod", "n": 4}, {"k": "hundred", "window": [1, 50], "shade": [10, 20, 30]}),
+    ],
+    "prereq": [(PFr(shade=0), FB(0)), (PT("square", False, 0), {"k": "shapes2d", "shape": "square", "show": ["symmetry"]}),
+               ({"k": "partition", "shape": "circle", "parts": 2, "shade": 0}, {"k": "fractioncircles", "den": 2, "shaded": 0})],
+    "ido": [(PT("circle", shade=0), FC(0)), (PT("circle", False, 0), {"k": "shapes2d", "shape": "circle", "show": ["symmetry"]})],
+    "wedo": [(PFs(shade=0), [GR, {"k": "partition", "shape": "square", "parts": 2, "shade": 0}]), (PT("circle", shade=0), [FC(0), PT("circle", False, 0)]), (PT("circle"), FC(1))],
+    "youdo": [(PT("circle", shade=0), [FC(0), PT("circle", False, 0)]), (PT("rectangle", False, 0), FB(0)), (PFr(shade=0), [FB(0), PT("rectangle", False, 0)]),
+              (PT("circle"), [FC(1), FC(2)]), (PFs(), [GR, PT("rectangle", False)]), (PT("circle", shade=4), FC(4)), (TRI, PT("triangle", shade=0)),
+              (PT("triangle", False, 0), {"k": "shapes2d", "shape": "triangle", "show": ["symmetry"]})],
+    "exit": [(PFs(shade=0), [GR, PT("square", False, 0)]), (PFs(shade=0), GR)],
+})

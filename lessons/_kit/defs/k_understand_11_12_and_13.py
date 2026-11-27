@@ -237,3 +237,53 @@ L["warm4_guides"] = [
                     visual=["Draw 6 dots and 4 dots in 2 rows.", "Match them. 2 dots have no partner."], say="“6 is 2 more than 4. The difference is 2.”",
                     tools=[{"k": "barmodel", "mode": "compare", "bars": [{"label": "6", "value": 6}, {"label": "4", "value": 4}], "diff": "?", "answer": 2}])),
 ]
+
+# ---------- best tools (27 Nov; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------
+# A teen number is 1 ten and some ones: the double ten frame (a full frame is the ten, the ones in the second frame;
+# the lesson's model) first; the ten rod (bundle) and loose ones second; the third view is the 20 bead rekenrek (10 red
+# beads and the white ones), the part-whole of 10 and the ones, or the tens-and-ones arrow cards (planned: 10 and 3 stack
+# to 13, never 103 or 31) when the digits are the trap.
+from lessons import set_best, set_support_tools  # noqa: E402
+T2 = lambda o: {"k": "tenframe", "count": 10, "count2": o, "frames": 2}
+BU = lambda o, t=1: {"k": "bundles", "tens": t, "ones": o}
+RK = lambda n: {"k": "rekenrek", "beads": 20, "show": n}
+PW = lambda o, q="o": {"k": "partwhole", "whole": "?" if q == "w" else 10 + o, "parts": [10, "?" if q == "o" else o], "answer": 10 + o if q == "w" else o}
+PF = lambda o: {"k": "partwhole", "whole": 10 + o, "parts": [10, o]}
+AC = lambda n: {"k": "arrowcards", "n": n, "split": True}
+TEEN = lambda o: [T2(o), BU(o), RK(10 + o)]
+PART = lambda o: [T2(o), BU(o), PW(o)]
+DIG = lambda o: [T2(o), AC(10 + o), BU(o)]
+SUP = lambda o: ([T2(o), BU(o)], PF(o))
+BEAD = lambda o: (RK(10 + o), T2(o))
+set_best(L, {
+    "warm": [
+        [{"k": "numberline", "from": 0, "to": 5, "labels": "all", "jumps": [[5, 4, ""], [4, 3, ""]], "marks": [{"at": 3, "show": "?", "answer": 3}]}, {"k": "fingers", "n": 5}, {"k": "tenframe", "count": 5}],
+        [{"k": "numbertrack", "from": 15, "to": 18, "hide": [18]}, T2(7), {"k": "numcards", "from": 15, "to": 18, "hide": [18]}],
+        [{"k": "partwhole", "whole": 7, "parts": [5, "?"], "answer": 2}, {"k": "tenframe", "count": 5, "count2": 2}, {"k": "partmat", "whole": 7, "parts": [5, 2], "start": "whole", "hide": "part"}],
+        [{"k": "matchline", "a": 6, "b": 4, "kind_a": "counter", "kind_b": "counter", "spread": "even"}, {"k": "cube", "towers": [6, 4]}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "6", "value": 6}, {"label": "4", "value": 4}], "diff": "?", "answer": 2}],
+    ],
+    "prereq": [
+        [{"k": "tenframe", "count": 10}, {"k": "rod", "n": 1}, {"k": "fingers", "n": 10}],
+        [{"k": "countmat", "n": 9, "kind": "cube", "layout": "line"}, {"k": "cube", "n": 9}, {"k": "tenframe", "count": 9}],
+        [{"k": "numeralwrite", "n": 10, "show_amount": True}, {"k": "fingers", "n": 10}, {"k": "numcards", "from": 1, "to": 10}],
+    ],
+    "ido": [PART(1), TEEN(2)],
+    "wedo": [PART(3), [RK(12), T2(2), BU(2)], DIG(2), DIG(3)],
+    "youdo": [TEEN(1), PART(2), [BU(3), T2(3), {"k": "pvchart", "cols": ["T", "O"], "digits": 13}], DIG(3), [T2(2), BU(2), PW(2)], [RK(11), T2(1), BU(1)],
+              [T2(3), {"k": "numberline", "from": 10, "to": 15, "labels": "all", "jumps": [[12, 13, "+1"]], "marks": [{"at": 13, "show": "?", "answer": 13}]}, BU(3)], [T2(3), BU(3), T2(2)]],
+    "exit": [[RK(13), T2(3), BU(3)], PART(3)],
+})
+set_support_tools(L, {
+    "warm": [
+        ({"k": "cube", "n": 5}, {"k": "tenframe", "count": 5}),
+        (T2(7), {"k": "numbertrack", "from": 15, "to": 18, "hide": [18]}),
+        ({"k": "cube", "towers": [5, 2]}, {"k": "dotcards", "n": 7, "layout": "line", "parts": [5, 2]}),
+        ({"k": "cube", "towers": [6, 4]}, {"k": "matchline", "a": 6, "b": 4, "kind_a": "counter", "kind_b": "counter", "spread": "even"}),
+    ],
+    "prereq": [({"k": "tenframe", "count": 10}, {"k": "tenframe", "count": 10}), ({"k": "cube", "n": 9}, {"k": "unitmeasure", "mode": "height", "items": [{"name": "tower", "len": 9}], "unit": "cubes", "units": True}),
+               ({"k": "fingers", "n": 10}, {"k": "numeralwrite", "n": 10, "show_amount": True})],
+    "ido": [SUP(1), SUP(2)],
+    "wedo": [SUP(3), BEAD(2), (T2(2), AC(12)), (T2(3), AC(13))],
+    "youdo": [SUP(1), SUP(2), SUP(3), (T2(3), AC(13)), (T2(2), T2(2)), BEAD(1), SUP(3), ([T2(3), BU(3)], [T2(3), T2(2)])],
+    "exit": [BEAD(3), SUP(3)],
+})

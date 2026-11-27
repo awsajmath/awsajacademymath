@@ -288,3 +288,71 @@ L["warm4_guides"] = [
         support=dict(concrete=["Give a real cuboid, cube and can.", "Feel each face of the cube: all squares, all the same."], visual=["Look at the faces you can see.", "All squares: the cube, B."],
                      say="“A cube has square faces, all the same size.”", tools=[{"k": "shapes3d", "shapes": ["cuboid", "cube", "cylinder"], "show": ["faces"]}])),
 ]
+
+# ---------- best tools (27 Nov; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------
+# Sorting solids by a rule (name, colour, flat faces or a curved surface, rolls or stacks) and saying the rule: the
+# sorter with the problem's solids in labelled hoops first; the 3D shapes tool with the same solids (turn them, tap the
+# faces) second; the flat faces laid out (faces2d: flat faces stack, a curved surface rolls) third.
+from lessons import set_best, set_support_tools  # noqa: E402
+SO = lambda items, groups: {"k": "sorter", "items": items, "groups": groups}
+S3 = lambda *s: {"k": "shapes3d", "shapes": list(s), "show": ["faces"]}
+F2 = lambda *s: {"k": "shapes3d", "shapes": list(s), "show": ["faces2d"]}
+ODD = lambda same, odd: [SO([same, same, odd, same], [same + "s", "odd one out"]), S3(same, odd), F2(same, odd)]
+ROLL = lambda *s: [SO(list(s), ["rolls", "does not roll"]), S3(*s), F2(*s)]
+STACK = lambda *s: [SO(list(s), ["stacks", "does not stack"]), S3(*s), F2(*s)]
+set_best(L, {
+    "warm": [
+        [{"k": "tenframe", "count": 4, "count2": 1}, {"k": "fingers", "n": 5}, {"k": "partwhole", "whole": "?", "parts": [4, 1], "answer": 5}],
+        [{"k": "countmat", "n": 6, "kind": "teddy", "layout": "line"}, {"k": "objects", "kind": "teddy", "n": 6}, {"k": "tenframe", "count": 6}],
+        [{"k": "compare", "a": 7, "b": 9}, {"k": "cube", "towers": [7, 9]}, {"k": "matchline", "a": 7, "b": 9, "kind_a": "counter", "kind_b": "counter", "spread": "even"}],
+        [S3("cuboid", "cube", "cylinder"), F2("cube", "cuboid")],
+    ],
+    "prereq": [
+        [S3("cube", "sphere", "cone"), SO(["cube", "sphere", "cone"], ["rolls every way", "does not"])],
+        [S3("cube", "cylinder"), F2("cube", "cylinder")],
+        [{"k": "objects", "items": [{"kind": "ball", "n": 3, "color": "red"}, {"kind": "ball", "n": 1, "color": "blue"}]}, SO(["red", "red", "blue", "red"], ["red", "blue"])],
+    ],
+    "ido": [ODD("cuboid", "cylinder"), [SO(["A cube", "B sphere", "C pyramid", "D cylinder"], ["flat faces", "curved surface"]), S3("cube", "sphere", "square pyramid", "cylinder"), F2("cube", "sphere", "square pyramid", "cylinder")]],
+    "wedo": [
+        ROLL("sphere", "cube", "cylinder", "square pyramid"),
+        STACK("cube", "sphere", "cuboid", "cone"),
+        [SO(["red sphere", "blue sphere", "green sphere", "red cylinder", "blue cylinder", "green cylinder"], ["spheres", "cylinders"]), S3("sphere", "cylinder"), F2("sphere", "cylinder")],
+        [SO(["cone", "cone", "sphere"], ["cones", "not a cone"]), S3("cone", "sphere", "cube"), F2("cone", "sphere")],
+    ],
+    "youdo": [
+        ODD("cylinder", "cone"),
+        ODD("sphere", "cube"),
+        ROLL("cuboid", "sphere", "square pyramid", "cylinder"),
+        STACK("sphere", "cube", "cone", "cuboid"),
+        [SO(["A cylinder", "B sphere", "C cylinder", "D sphere", "E sphere", "F cylinder"], ["cylinders", "spheres"]), S3("cylinder", "sphere"), F2("cylinder", "sphere")],
+        [SO(["sphere", "cylinder", "cone", "cube", "cuboid", "pyramid"], ["curved surface", "only flat faces"]), S3("sphere", "cylinder", "cone", "cube", "cuboid", "square pyramid"), F2("sphere", "cylinder", "cone", "cube", "cuboid", "square pyramid")],
+        [S3("cylinder"), F2("cylinder"), SO(["cylinder"], ["rolls and stacks", "rolls only"])],
+        ROLL("sphere", "cube", "cylinder", "square pyramid", "cone", "cuboid"),
+    ],
+    "exit": [ODD("cube", "cylinder"), [SO(["A sphere", "B cylinder", "C sphere", "D cylinder"], ["spheres", "cylinders"]), S3("sphere", "cylinder"), F2("sphere", "cylinder")]],
+})
+set_support_tools(L, {
+    "warm": [
+        ({"k": "tenframe", "count": 4, "count2": 1}, {"k": "dotcards", "n": 5, "layout": "line", "parts": [4, 1]}),
+        ({"k": "cube", "n": 6}, {"k": "objects", "kind": "teddy", "n": 6}),
+        ({"k": "cube", "towers": [7, 9]}, {"k": "matchline", "a": 7, "b": 9, "kind_a": "counter", "kind_b": "counter", "spread": "even"}),
+        (S3("cuboid", "cube", "cylinder"), F2("cube")),
+    ],
+    "prereq": [(S3("cube", "sphere", "cone"), S3("cube", "sphere", "cone")), (S3("cube", "cylinder"), F2("cylinder")),
+               ({"k": "objects", "items": [{"kind": "ball", "n": 3, "color": "red"}, {"kind": "ball", "n": 1, "color": "blue"}]}, {"k": "objects", "items": [{"kind": "ball", "n": 3, "color": "red"}, {"kind": "ball", "n": 1, "color": "blue"}]})],
+    "ido": [(S3("cuboid", "cylinder"), SO(["cuboid", "cuboid", "cylinder", "cuboid"], ["cuboids", "odd one out"])),
+            (SO(["sphere", "cylinder", "cube", "cuboid", "cone", "pyramid"], ["flat faces", "curved surface"]), S3("sphere", "cylinder", "cube", "cuboid", "cone", "square pyramid"))],
+    "wedo": [(S3("sphere", "cube", "cylinder", "square pyramid"), SO(["sphere", "cube", "cylinder", "pyramid"], ["rolls", "does not roll"])),
+             (S3("cube", "sphere", "cuboid", "cone"), SO(["cube", "sphere", "cuboid", "cone"], ["stacks", "does not stack"])),
+             (SO(["red sphere", "blue sphere", "green sphere", "red cylinder", "blue cylinder", "green cylinder"], ["spheres", "cylinders"]), S3("sphere", "cylinder")),
+             (SO(["cone", "cone", "sphere"], ["cones", "not a cone"]), S3("cone", "sphere", "cube"))],
+    "youdo": [(S3("cylinder", "cone"), SO(["cylinder", "cylinder", "cone", "cylinder"], ["cylinders", "odd one out"])), (S3("sphere", "cube"), SO(["sphere", "sphere", "cube", "sphere"], ["spheres", "odd one out"])),
+              (S3("cuboid", "sphere", "square pyramid", "cylinder"), SO(["cuboid", "sphere", "pyramid", "cylinder"], ["rolls", "does not roll"])),
+              (S3("sphere", "cube", "cone", "cuboid"), SO(["sphere", "cube", "cone", "cuboid"], ["stacks", "does not stack"])),
+              (SO(["sphere", "cylinder", "cube", "cuboid", "cone", "pyramid"], ["cylinders", "spheres"]), S3("sphere", "cylinder", "cube", "cuboid", "cone", "square pyramid")),
+              (S3("sphere", "cylinder", "cone", "cube", "cuboid", "square pyramid"), F2("sphere", "cylinder", "cone", "cube", "cuboid", "square pyramid")),
+              (S3("cylinder"), F2("cylinder")),
+              (SO(["sphere", "cylinder", "cube", "cuboid", "cone", "pyramid"], ["rolls", "does not roll"]), S3("sphere", "cylinder", "cube", "cuboid", "cone", "square pyramid"))],
+    "exit": [(S3("cube", "cylinder"), SO(["cube", "cube", "cube", "cylinder"], ["cubes", "odd one out"])),
+             (SO(["sphere", "cylinder", "cube", "cuboid", "cone", "pyramid"], ["spheres", "cylinders"]), S3("sphere", "cylinder", "cube", "cuboid", "cone", "square pyramid"))],
+})

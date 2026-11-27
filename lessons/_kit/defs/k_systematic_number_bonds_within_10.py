@@ -316,3 +316,58 @@ L["warm4_guides"] = [
        "Frame: “Before 7 is 6.”", "Hop a finger back 1 box on a track.", "Writing 8. Response: “Before means 1 step back.”", [{"k": "numbertrack", "from": 4, "to": 9, "hide": [6], "marker": 7}],
        S(["Build a tower of 7 cubes.", "Take 1 off: 6."], ["Draw the track ___, 7, 8.", "Hop back 1 box from 7: 6."], "“1 less than 7 is 6.”", [{"k": "objects", "kind": "cube", "n": 7}])),
 ]
+
+# ---------- best tools (27 Nov; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------
+# All the bonds to a number, in order: a row of two-colour counters, all red, turned over 1 at a time (each turn is the
+# next bond; the lesson's model) first; the bond that problem needs as a part-whole second; the ordered list of bonds
+# as a table (red | yellow, one row per turn, the gaps as "?") third, so "have we found them all?" is checked by order.
+from lessons import set_best, set_support_tools  # noqa: E402
+CT = lambda n: {"k": "counters", "n": n, "rows": n}
+PW = lambda w, a, b, **k: dict({"k": "partwhole", "whole": w, "parts": [a, b]}, **k)
+def LIST(w, ask=()):
+    rows = [[w - i, i] for i in range(w + 1)]
+    data = [["?", "?"] if (r[0], r[1]) in ask else r for r in rows]
+    ans = [x for r in rows if (r[0], r[1]) in ask for x in r]
+    return dict({"k": "datatable", "cols": ["red", "yellow"], "rows": [f"turn {i}" for i in range(w + 1)], "data": data}, **({"answers": ans} if ans else {}))
+TF = lambda a, b: {"k": "tenframe", "count": a, "count2": b}
+set_best(L, {
+    "warm": [
+        [{"k": "tenframe", "count": 9}, {"k": "flashdots", "n": 9, "style": "tenframe", "seconds": 2}, {"k": "fingers", "n": 9}],
+        [{"k": "shapes2d", "shapes": ["triangle", "circle", "square"], "show": ["sides"], "hideNames": True}, {"k": "patternblocks", "pieces": ["triangle", "square"]}],
+        [{"k": "compare", "a": 8, "b": 5}, {"k": "cube", "towers": [8, 5]}, {"k": "matchline", "a": 8, "b": 5, "kind_a": "counter", "kind_b": "counter", "spread": "even"}],
+        [{"k": "numbertrack", "from": 4, "to": 9, "hide": [6], "marker": 7}, {"k": "cube", "n": 7}, {"k": "numcards", "from": 4, "to": 9, "hide": [6]}],
+    ],
+    "prereq": [
+        [PW("?", 6, 3, answer=9), TF(6, 3), {"k": "partmat", "whole": 9, "parts": [6, 3], "start": "parts"}],
+        [{"k": "dotcards", "n": 7, "layout": "dice", "parts": [4, 3]}, {"k": "countmat", "n": 7, "kind": "counter", "layout": "scatter"}, {"k": "flashdots", "n": 7, "style": "dice", "parts": [4, 3], "seconds": 2}],
+        [TF(5, 2), PW(7, 5, "?", answer=2), {"k": "fingers", "n": 7}],
+    ],
+    "ido": [[CT(4), LIST(4), PW(4, "?", "?", answers=[3, 1])], [CT(5), PW(5, 3, "?", answer=2), LIST(5, [(3, 2)])]],
+    "wedo": [
+        [CT(8), LIST(8, [(1, 7), (0, 8)]), PW(8, 1, 7)],
+        [CT(7), LIST(7, [(4, 3)]), PW(7, 4, 3)],
+        [CT(3), LIST(3, [(3, 0), (0, 3)]), PW(3, 3, 0)],
+    ],
+    "youdo": [
+        [CT(7), PW(7, 0, 7), LIST(7, [(0, 7)])],
+        [CT(2), LIST(2, [(2, 0), (1, 1), (0, 2)]), PW(2, 1, 1)],
+        [CT(9), LIST(9, [(4, 5)]), TF(4, 5)],
+        [CT(6), LIST(6, [(1, 5), (0, 6)]), PW(6, 1, 5)],
+        [LIST(5, [(2, 3)]), CT(5), PW(5, "?", "?", answers=[2, 3])],
+    ],
+    "exit": [[CT(5), LIST(5, [(1, 4), (0, 5)]), PW(5, 1, 4)], [CT(4), LIST(4, [(4, 0), (0, 4)]), PW(4, 4, 0)]],
+})
+set_support_tools(L, {
+    "warm": [
+        (TF(5, 4), {"k": "tenframe", "count": 9}),
+        ({"k": "patternblocks", "pieces": ["triangle", "square"]}, {"k": "shapes2d", "shape": "square", "show": ["sides"]}),
+        ({"k": "cube", "towers": [8, 5]}, {"k": "matchline", "a": 8, "b": 5, "kind_a": "counter", "kind_b": "counter", "spread": "even"}),
+        ({"k": "cube", "n": 7}, {"k": "numbertrack", "from": 5, "to": 8, "hide": [6]}),
+    ],
+    "prereq": [({"k": "partmat", "whole": 9, "parts": [6, 3], "start": "parts"}, {"k": "dotcards", "n": 9, "layout": "line", "parts": [6, 3]}),
+               ({"k": "counters", "n": 7, "rows": 7}, {"k": "dotcards", "n": 7, "layout": "dice", "parts": [4, 3]}), (TF(5, 2), {"k": "dotcards", "n": 7, "layout": "line", "parts": [5, 2]})],
+    "ido": [(CT(4), LIST(4)), (CT(5), LIST(5, [(3, 2)]))],
+    "wedo": [(CT(8), LIST(8, [(1, 7), (0, 8)])), (CT(7), LIST(7, [(4, 3)])), (CT(3), LIST(3))],
+    "youdo": [(CT(7), PW(7, 0, 7)), (CT(2), LIST(2)), (CT(9), LIST(9, [(4, 5)])), (CT(6), LIST(6, [(1, 5), (0, 6)])), (CT(5), LIST(5, [(2, 3)]))],
+    "exit": [(CT(5), LIST(5, [(1, 4), (0, 5)])), (CT(4), LIST(4))],
+})

@@ -264,3 +264,60 @@ L["warm4_guides"] = [
 
 # Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
 L["enrichment"] = "Beyond the Kindergarten CCSS: Subtracting by counting back, within 20 (15 - 4), is Grade 1 (1.OA.C.5, 1.OA.C.6); Kindergarten subtracts within 10."
+
+# ---------- best tools (27 Nov; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------
+# Subtracting by counting back: the number line with the start ringed and one hop back for each one taken away (the
+# lesson's model; the start is not a hop) first; the number track counted back (the floor track: one step per box)
+# second; the take-away the hops stand for (a tower of cubes, or the rekenrek beads slid back) third.
+from lessons import set_best, set_support_tools  # noqa: E402
+NB = lambda a, b, lo=None: {"k": "numberline", "from": lo if lo is not None else max(0, a - b - 3), "to": min(20, a + 1), "step": 1, "labels": "all", "marks": [a, {"at": a - b, "show": "?", "answer": a - b}], "jumps": [[a - i, a - i - 1, ""] for i in range(b)]}
+NC = lambda a, b: dict(NB(a, b), marks=[a, a - b])
+TB = lambda a, b: {"k": "numbertrack", "from": a, "to": max(0, a - b - 2), "marker": a, "hide": [a - b]}
+CT = lambda a: {"k": "cube", "n": a}
+RK = lambda a: {"k": "rekenrek", "beads": 20, "show": a}
+CB = lambda a, b, story=None: [NB(a, b), TB(a, b), RK(a) if a > 10 else {"k": "tenframe", "count": a}]
+set_best(L, {
+    "warm": [
+        [{"k": "dotcards", "n": 9, "layout": "frame"}, {"k": "flashdots", "n": 9, "style": "tenframe", "seconds": 2}, {"k": "tenframe", "count": 9}],
+        [{"k": "tenframe", "count": 5, "count2": 5}, {"k": "fingers", "n": 10}, {"k": "cube", "towers": [5, 5]}],
+        [{"k": "shapes2d", "shapes": ["circle", "triangle", "square"], "show": ["sides"]}, {"k": "patternblocks", "pieces": ["triangle", "square"]}],
+        [{"k": "numberline", "from": 0, "to": 100, "step": 10, "marks": [{"at": 60, "show": "?", "answer": 60}]}, {"k": "bundles", "tens": 6, "ones": 0}, {"k": "hundred", "multiples": 10}],
+    ],
+    "prereq": [
+        [{"k": "numbertrack", "from": 20, "to": 1, "marker": 13, "hide": [12]}, NB(15, 3, 8), CT(15)],
+        [{"k": "numbertrack", "from": 1, "to": 20, "marker": 11, "hide": [10]}, CT(11), NB(11, 1, 5)],
+        [{"k": "tenframe", "count": 8}, {"k": "counters", "n": 8, "rows": 5}, NB(8, 3, 0)],
+    ],
+    "ido": [
+        [NB(15, 4), {"k": "storymat", "scene": "plate", "item": "cookie", "start": 15, "change": 4, "action": "leave", "answer": 11}, TB(15, 4)],
+        [NB(13, 5), TB(13, 5), RK(13)],
+        CB(20, 7),
+    ],
+    "wedo": [
+        CB(12, 3),
+        CB(17, 6),
+        [NB(14, 3), TB(14, 3), RK(14)],
+        [NC(13, 5), {"k": "partwhole", "whole": 13, "parts": [8, "?"], "answer": 5}, {"k": "numbertrack", "from": 13, "to": 6, "marker": 13}],
+    ],
+    "youdo": [
+        CB(9, 3), CB(11, 2), CB(14, 4), CB(16, 5), CB(12, 5), CB(18, 6),
+        [NC(15, 6), {"k": "partwhole", "whole": 15, "parts": [9, "?"], "answer": 6}, {"k": "numbertrack", "from": 15, "to": 7, "marker": 15}],
+        [NB(13, 4), {"k": "storymat", "scene": "tree", "item": "bird", "start": 13, "change": 4, "action": "leave", "answer": 9}, TB(13, 4)],
+    ],
+    "exit": [CB(16, 9), [NC(14, 4), {"k": "partwhole", "whole": 14, "parts": [10, "?"], "answer": 4}, {"k": "numbertrack", "from": 14, "to": 8, "marker": 14}]],
+})
+set_support_tools(L, {
+    "warm": [
+        ({"k": "tenframe", "count": 9}, {"k": "dotcards", "n": 9, "layout": "frame"}),
+        ({"k": "tenframe", "count": 5, "count2": 5}, {"k": "fingers", "n": 10}),
+        ({"k": "patternblocks", "pieces": ["triangle", "square"]}, {"k": "shapes2d", "shape": "triangle", "show": ["sides"]}),
+        ({"k": "bundles", "tens": 6, "ones": 0}, {"k": "numberline", "from": 0, "to": 100, "step": 10, "labels": "all"}),
+    ],
+    "prereq": [({"k": "numbertrack", "from": 20, "to": 1, "marker": 13}, {"k": "numbertrack", "from": 15, "to": 10, "marker": 13}),
+               (CT(11), {"k": "numbertrack", "from": 1, "to": 20, "marker": 11}), ({"k": "tenframe", "count": 8}, {"k": "counters", "n": 8, "rows": 5})],
+    "ido": [(TB(15, 4), NB(15, 4)), (TB(13, 5), NB(13, 5)), (TB(20, 7), NB(20, 7))],
+    "wedo": [([TB(12, 3), CT(12)], NB(12, 3)), (TB(17, 6), NB(17, 6)), (TB(14, 3), NB(14, 3)), (TB(13, 5), NB(13, 5))],
+    "youdo": [([TB(9, 3), CT(9)], NB(9, 3)), ([TB(11, 2), CT(11)], NB(11, 2)), (TB(14, 4), NB(14, 4)), (TB(16, 5), NB(16, 5)), ([TB(12, 5), CT(12)], NB(12, 5)),
+              (TB(18, 6), NB(18, 6)), (TB(15, 6), NB(15, 6)), (TB(13, 4), NB(13, 4))],
+    "exit": [(TB(16, 9), NB(16, 9)), (TB(14, 4), NB(14, 4))],
+})
