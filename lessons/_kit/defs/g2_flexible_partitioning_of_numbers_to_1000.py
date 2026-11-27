@@ -1,0 +1,176 @@
+"""G2 · Flexible partitioning of numbers to 1,000.
+Sources: WRM Y3 Autumn Block 1 Step 7 teaching slides, worksheet, TA pre-teach and TA worksheet, true or false,
+and its Guide D teaching guide (Curriculum Hub). Pictures are redrawn for SPED/ELL: base-10 blocks in hundreds,
+tens and ones order (an exchanged hundred drawn as 10 more rods), and part-whole models with the whole on top."""
+import svg
+from lessons import BOX, SBOX, _gd, coins_svg
+from defs._yb07 import (w4, fr, big, choices, vis, PV, warm_guide, guide_url, pw, TF)
+from defs._cc_b1 import outline, HEX
+
+W4, WARM = w4([
+    dict(q=big("9 + 5 = {B}"), a="14", slide="9 + 5 = ___", strand="Add facts", when="fluency", calc=True),
+    dict(q=f'How many sides?{vis(outline(HEX, 110, "green"))}<p class="big">{SBOX} sides</p>', a="6 sides",
+         slide="How many sides does this shape have?", strand="Shapes", when="last term"),
+    dict(q=f'Count the money.{vis(coins_svg([10, 10, 5, 1, 1], grade="Grade 2"))}<p class="big">{SBOX} dirhams</p>', a="27 dirhams",
+         slide="10 dh, 10 dh, 5 dh, 1 dh and 1 dh. How many dirhams?", strand="Money", when="last term"),
+    dict(q=big("75 − 40 = {B}"), a="35", slide="75 − 40 = ___", strand="Subtract tens", when="last term", calc=True),
+])
+
+
+def ex(n, given, k=3):
+    """n = a + b + c with some parts given (dict index: value), the rest boxes."""
+    return fr(f'{n} = ' + ' + '.join(str(given[i]) if i in given else BOX for i in range(k)))
+
+
+L = dict(
+    id="G2_Flexible_partitioning_of_numbers_to_1000", warm_h=30, check_h=46,
+    tools=["pvchart", "flat", "rod", "cube", "partwhole"],
+    grade="Grade 2",
+    title="Flexible partitioning of numbers to 1,000",
+    ican="I can partition a 3-digit number in more than one way.",
+    ccss="2.NBT.A.3",
+    wrm="WRM Year 3 · Autumn Block 1 · Step 7",
+    warm_domains=["Add facts", "Shapes", "Money", "Subtract tens"],
+    warm4=W4, warm=WARM,
+    prereq=[
+        dict(q=big("1 hundred = {B} tens"), a="10", slide="1 hundred = ___ tens"),
+        dict(q=f'Circle the value of the 3 in 234.{choices([3, 30, 300])}', a="30", slide="What is the 3 in 234 worth? 3, 30 or 300?"),
+        dict(q=f'Circle the same as 1 ten.{choices(["1 one", "10 ones", "100 ones"])}', a="10 ones", slide="Circle the same as 1 ten: 1 one, 10 ones or 100 ones?"),
+    ],
+    intro=dict(
+        vocab=[("partition", "split a number into parts"), ("exchange", "swap for the same value: 1 hundred for 10 tens"), ("whole", "all of it, the number")],
+        svg=svg.side_by_side(pw(234, [200, 30, 4], r=30), pw(234, [100, 130, 4], r=30), gap=50),
+        rule="Exchange 1 hundred for 10 tens. The whole stays the same: 234 = 100 + 130 + 4.",
+        stem="___ can be partitioned into ___, ___ and ___.",
+    ),
+    ido=[
+        dict(wide=True, prompt="Exchange 1 hundred for 10 tens. Complete.", svg=svg.base10_hto(1, 13, 4, s=7),
+             work=fr("234 = 200 + 30 + 4") + ex(234, {2: 4}), a="234 = 100 + 130 + 4",
+             notes="DO: Build 234: 2 flats, 3 rods, 4 cubes. Swap 1 flat for 10 rods. SAY: “1 hundred is 10 tens. Now there are 13 tens: 130.” Write 234 = 100 + 130 + 4. ASK: “Is it still 234? Add the parts.”"),
+        dict(wide=True, prompt="Exchange 1 ten for 10 ones. Complete.", svg=svg.base10_hto(2, 1, 16, s=7),
+             work=ex(226, {0: 200, 1: 10}), a="16 · 226 = 200 + 10 + 16",
+             notes="THINK ALOUD: “226 is 2 hundreds, 2 tens, 6 ones. I swap 1 ten for 10 ones. Now 1 ten is left and there are 16 ones.” Write 226 = 200 + 10 + 16."),
+        dict(prompt="Circle the value of 18 tens.", work=big("18 tens") + choices([18, 180, "1,800"]), a="180",
+             notes="ASK: “18 tens. Is it 18 or 180?” SAY: “10 tens is 100. 8 more tens is 80. 18 tens is 180. 18 ones is only 18.”"),
+    ],
+    wedo=[
+        dict(prompt="Complete the part-whole model.", svg=pw(352, [200, None, 2]), work="", a="150",
+             notes="ASK: “The whole is 352. 200 and 2 are parts. What is left?” (150.) Check: 200 + 150 + 2 = 352."),
+        dict(wide=True, prompt="Complete.", work=ex(461, {0: 300, 2: 1}), a="160",
+             notes="ASK: “We took 100 from the hundreds. Where does it go?” (into the tens: 60 + 100 = 160)."),
+        dict(prompt="What is the number?", svg=svg.base10_hto(1, 12, 3, s=6), work=big("{B}"), a="223",
+             notes="Count the flat: 100. Count the rods: 12 tens is 120. Count the cubes: 3. SAY: “100 + 120 + 3 = 223.”"),
+        dict(prompt="Circle the 2 that make 315.", work=choices(["300 + 10 + 5", "200 + 110 + 5", "200 + 10 + 5"]), a="300 + 10 + 5 and 200 + 110 + 5",
+             notes="Partners add each one. ASK: “Which ones make 315?” “Why is 200 + 10 + 5 wrong?” (It makes 215.)"),
+    ],
+    youdo=[
+        dict(stars=1, prompt="Complete the part-whole model.", svg=pw(243, [100, None, 3]), work="", a="140"),
+        dict(stars=1, wide=True, prompt="Complete.", work=ex(274, {0: 100, 2: 4}), a="170"),
+        dict(stars=1, prompt="What is the number?", svg=svg.base10_hto(1, 15, 7, s=6), work=big("{B}"), a="257"),
+        dict(stars=2, wide=True, prompt="Complete.", work=ex(538, {0: 400, 2: 8}), a="130"),
+        dict(stars=2, wide=True, prompt="Complete.", work=ex(427, {0: 400, 1: 10}), a="17"),
+        dict(stars=2, prompt="Circle the value of 25 tens.", work=big("25 tens") + choices([25, 250, "2,500"]), a="250"),
+        dict(stars=3, wide=True, prompt="Circle True or False. Tiny says 180 is 18 ones.", work=TF + fr(f'180 = {BOX} tens'), a="False · 180 = 18 tens"),
+        dict(stars=3, wide=True, prompt="Partition 352 in 2 new ways.", work=fr(f'352 = {BOX} + {BOX} + {BOX}') + fr(f'352 = {BOX} + {BOX} + {BOX}'),
+             a="For example 200 + 150 + 2 · 300 + 40 + 12"),
+    ],
+    exit=[
+        dict(wide=True, prompt="Complete.", work=ex(345, {0: 100, 2: 5}), a="240"),
+        dict(wide=True, prompt="Circle True or False. 400 + 50 + 4 = 300 + 150 + 4", work=TF, a="True. Both make 454."),
+    ],
+)
+L["student_intro"] = "In this lesson we will partition a number in more than one way."
+
+L["guide_src"] = "Guide D · WRM Y3 · Autumn · Block 1 · Step 7 · Flexible partitioning of numbers to 1,000"
+L["guide_url"] = guide_url("G2", 1, 7)
+L["guide"] = {
+    "Title": """<h4>Lesson in one sentence</h4><p>The same number can be partitioned in many ways by exchanging (234 = 200 + 30 + 4 = 100 + 130 + 4 = 210 + 20 + 4): “___ can be partitioned into ___, ___ and ___.”</p>
+<div class="dnm"><b>Do not miss:</b> 1 hundred = 10 tens and 1 ten = 10 ones. Every new partition still adds up to the whole. 18 tens is 180; 18 ones is 18.</div>
+<h4>Key model</h4><p>Base-10 blocks on a hundreds / tens / ones chart; part-whole models.</p>
+<h4>Avoid</h4><p>Column addition or exchange to calculate. Accepting only the standard partition.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: add facts, shapes, money, subtract tens.</p>""",
+    "Check": """<h4>Prerequisite check</h4><ul><li>1 hundred = 10 tens.</li><li>Standard partition: 234 = 200 + 30 + 4.</li><li>1 ten = 10 ones.</li></ul>
+<div class="dnm"><b>Gate:</b> if the standard partition is not secure, stay there. TA pre-teach: make 28 with straws, unbundle 1 ten: 1 ten and 18 ones.</div>""",
+    "Learn": """<h4>Teach 3 words only</h4><ul><li><b>partition</b> = split a number into parts</li><li><b>exchange</b> = swap for the same value: 1 hundred for 10 tens</li><li><b>whole</b> = all of it, the number</li></ul>
+<h4>Teacher words</h4><ul><li>“Can you partition this number in more than one way?”</li><li>“Exchange 1 hundred for 10 tens. Is it still the same number?”</li><li>“Add the parts. Do you get the whole?”</li></ul>
+<h4>Routine</h4><p>Build it, exchange it, say the parts, write the sentence, check the total.</p>""",
+    "I Do": """<h4>Teaching route</h4><ol><li>Standard partition of 234, then exchange 1 hundred: 100 + 130 + 4.</li><li>Exchange 1 ten for 10 ones: 226 = 200 + 10 + 16.</li><li>18 tens is 180, not 18.</li></ol>
+<h4>Watch for</h4><ul><li><b>Parts do not make the whole:</b> “Add your parts. Do you get 234?”</li></ul>""",
+    "We Do": """<h4>Partner talk</h4><p>A writes one partition. B writes a different one. Both check: do the parts make the whole?</p>
+<h4>Watch for</h4><ul><li><b>Only the standard partition:</b> “Exchange 1 hundred for 10 tens. Find another way.”</li></ul>""",
+    "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep base-10 blocks on the tables for exchanging.</p>
+<h4>Skip if overloaded</h4><p>Protect: one exchange, a second partition, check the total. Leave the ★★★ problems until one exchange is secure.</p>""",
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>345 = 100 + 240 + 5. Shows: exchanges hundreds into tens.</li><li>True: both make 454. Shows: different partitions, same whole.</li></ul>
+<h4>Show call</h4><p>Show 234 = 200 + 30 + 4. “Show me another way to partition 234. Prove the parts still make 234.”</p>""",
+    "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
+<h4>Sentence stems</h4><p>“___ can be partitioned into ___, ___ and ___.” “1 hundred is equal to 10 tens.” “The parts add up to the whole.”</p><h4>Support</h4><p>Base-10 blocks or straws in bundles of 10.</p>""",
+}
+L["warm_guide"] = warm_guide("Read every box aloud. Help: make 10 (9 + 1 + 4); touch each side as you count; count the coins from the biggest; take away tens: 75, 65, 55, 45, 35.")
+for p, g in zip(L["prereq"], [
+    _gd(intro="In this problem we find how many tens make 1 hundred.", steps=["Count in tens to 100.", "Count the tens: 10."], tools=[{"k": "hundred", "end": 100, "multiples": 10}],
+        point="1 hundred = 10 tens.", say="“Lay 10 rods on a flat.”", ell="Choral count in tens.", tier2="Put 10 rods on top of a flat.",
+        watch="Writing 100. Response: “How many rods?”", stuck="Gate: if this is shaky, run the TA pre-teach with bundles of straws."),
+    _gd(intro="In this problem we find what the 3 in 234 is worth.", steps=["The 3 is in the tens.", "Circle 30."], tools=[PV(234)],
+        point="Value of a digit: the standard partition.", say="“What is the 3 worth?”", ell="Frame: “The 3 is worth 30.”", tier2="Build 234 with blocks.", watch="Writing 3. Response: “Count the rods in 10s.”"),
+    _gd(intro="In this problem we find the same as 1 ten.", steps=["A rod is 1 ten.", "Count its cubes: 10.", "Circle 10 ones."], tools=[{"k": "bundles", "tens": 1, "ones": 0}],
+        point="1 ten = 10 ones.", say="“How many ones make a ten?”", ell="Gesture: one rod, then 10 fingers.", tier2="Line up 10 cubes beside a rod.", watch="Circling 1 one. Response: “Count the cubes in a rod.”"),
+]): p["guide"] = g
+L["learn_guide"] = _gd(intro="In this part we learn 3 words: partition, exchange and whole.",
+                       point="We can exchange 1 hundred for 10 tens. The parts change but the whole stays the same, because 10 tens is worth the same as 1 hundred.",
+                       ell="Gesture the exchange: one flat out, 10 rods in. Chorus: “1 hundred = 10 tens.”",
+                       student="“___ can be partitioned into ___, ___ and ___.” Rehearse: choral, partner, on your own.",
+                       tier2="Use bundles of straws: unbundle 1 hundred into 10 tens before writing anything.")
+for p, g in zip(L["ido"], [
+    _gd(intro="In this problem we exchange 1 hundred for 10 tens.", steps=["Build 234: 200 + 30 + 4.", "Swap 1 flat for 10 rods.", "Count: 100, then 13 tens is 130, then 4.", "Write 234 = 100 + 130 + 4."],
+        tools=[PV(234)], point="Exchange changes the parts, not the whole.", say="“Is it still 234? Add the parts.”", student="“234 can be partitioned into 100, 130 and 4.”",
+        ell="Gesture: flat out, rods in.", tier2="Do the swap with real blocks.", watch="Writing 100 + 30 + 4. Response: “Where did the 10 tens go? Count the rods.”"),
+    _gd(intro="In this problem we exchange 1 ten for 10 ones.", steps=["226 is 200 + 20 + 6.", "Swap 1 rod for 10 cubes.", "1 ten is left. 16 ones.", "Write 16."], tools=[PV(226)],
+        point="Exchange a ten for ones.", say="“1 ten is 10 ones.”", student="“226 can be partitioned into 200, 10 and 16.”", ell="Frame: “1 ten is equal to 10 ones.”",
+        tier2="Count the cubes: 6, then 10 more: 16.", watch="Writing 6. Response: “We added 10 ones. 6 and 10 more is 16.”"),
+    _gd(intro="In this problem we find the value of 18 tens.", steps=["10 tens is 100.", "8 tens is 80.", "Circle 180."], tools=[{"k": "bundles", "tens": 18, "ones": 0}],
+        point="Tens and ones are different: 18 tens is 180.", say="“18 tens or 18 ones?”", student="“18 tens is 180, but 18 ones is only 18.”", ell="Forced choice: “18 or 180?”",
+        tier2="Count 18 rods in 10s.", watch="Circling 18. Response: “Each ten is worth 10. Count in 10s.”"),
+]): p["guide"] = g
+for p, g in zip(L["wedo"], [
+    _gd(intro="In this problem the whole is 352.", steps=["200 and 2 are parts.", "352 take away 200 and 2 is 150.", "Write 150.", "Check: 200 + 150 + 2 = 352."], tools=[{"k": "partwhole", "whole": 352, "parts": [200, "?", 2]}],
+        point="Find a part that is not standard.", say="“What is left?”", student="“352 can be partitioned into 200, 150 and 2.”", ell="Partners say the stem.", tier2="Build 352. Exchange 1 hundred for 10 tens.",
+        watch="Writing 50. Response: “Add: 200 + 50 + 2 is 252. Is it 352?”"),
+    _gd(intro="In this problem the hundreds part is 300, not 400.", steps=["461 = 400 + 60 + 1.", "Move 100 into the tens: 160.", "Write 160."], tools=[PV(461)],
+        point="Exchange 1 hundred for 10 tens.", say="“We took 100 from the hundreds. Where does it go?”", student="“461 = 300 + 160 + 1.”", ell="Read the sentence aloud.",
+        tier2="Build it with blocks and swap.", watch="Writing 60. Response: “Add: 300 + 60 + 1 is 361.”"),
+    _gd(intro="In this problem there are 12 rods.", steps=["The flat: 100.", "12 rods: 120.", "3 cubes: 3.", "Write 223."], tools=[PV(223)],
+        point="More than 9 tens: exchange in your head.", say="“10 rods make a hundred.”", student="“100 + 120 + 3 = 223.”", ell="Count the rods together.",
+        tier2="Swap 10 rods for a flat: 2 flats, 2 rods, 3 cubes.", watch="Writing 1123. Response: “12 tens is 120. Add 100.”"),
+    _gd(intro="In this problem we find 2 ways to make 315.", steps=["Add each one.", "300 + 10 + 5 = 315.", "200 + 110 + 5 = 315.", "Circle those 2."], tools=[PV(315)],
+        point="Different partitions, same whole.", say="“Which ones make 315?”", student="“200 + 110 + 5 is 315.”", ell="Read each choice aloud.",
+        tier2="Build each one with blocks.", watch="Circling 200 + 10 + 5. Response: “Add it. It makes 215.”"),
+]): p["guide"] = g
+for p, g in zip(L["youdo"], [
+    _gd(intro="In this problem the whole is 243.", steps=["100 and 3 are parts.", "The other part is 140.", "Check: 100 + 140 + 3 = 243."], tools=[{"k": "partwhole", "whole": 243, "parts": [100, "?", 3]}],
+        point="★ Missing part after an exchange.", tell="“Check: add the parts.”", ell="Frame: “243 can be partitioned into 100, ___ and 3.”", tier2="Build 243. Swap 1 flat for 10 rods.",
+        watch="Writing 40. Response: “Add: 100 + 40 + 3 is 143.”"),
+    _gd(intro="In this problem the hundreds part is 100.", steps=["274 = 200 + 70 + 4.", "Move 100 into the tens: 170.", "Write 170."], tools=[PV(274)],
+        point="★ Exchange 1 hundred.", tell="“The 100 goes into the tens.”", ell="Read it aloud.", tier2="Use blocks.", watch="Writing 70. Response: “Add the parts. Is it 274?”"),
+    _gd(intro="In this problem there are 15 rods.", steps=["The flat: 100.", "15 rods: 150.", "7 cubes: 7.", "Write 257."], tools=[PV(257)],
+        point="★ Count more than 9 tens.", tell="“10 rods make a hundred.”", ell="Frame: “15 tens is 150.”", tier2="Swap 10 rods for a flat first.",
+        watch="Writing 1157. Response: “15 tens is 150.”"),
+    _gd(intro="In this problem the hundreds part is 400.", steps=["538 = 500 + 30 + 8.", "Move 100 into the tens.", "30 + 100 = 130. Write 130."], tools=[PV(538)],
+        point="★★ Exchange 1 hundred.", tell="“Check: 400 + ___ + 8 = 538.”", ell="Read it aloud.", tier2="Use blocks.", watch="Writing 30. Response: “Add the parts.”"),
+    _gd(intro="In this problem the tens part is 10, not 20.", steps=["427 = 400 + 20 + 7.", "Move 10 into the ones.", "7 + 10 = 17. Write 17."], tools=[PV(427)],
+        point="★★ Exchange 1 ten for 10 ones.", tell="“The 10 goes into the ones.”", ell="Frame: “1 ten is 10 ones.”", tier2="Swap a rod for 10 cubes.",
+        watch="Writing 7. Response: “Add: 400 + 10 + 7 is 417.”"),
+    _gd(intro="In this problem we find the value of 25 tens.", steps=["20 tens is 200.", "5 tens is 50.", "Circle 250."], tools=[{"k": "bundles", "tens": 25, "ones": 0}],
+        point="★★ Tens are worth 10 each.", tell="“Count in 10s, not 1s.”", ell="Forced choice: “25 or 250?”", tier2="Count bundles in 10s.", watch="Circling 25. Response: “Each ten is 10.”"),
+    _gd(intro="In this problem Tiny says 180 is 18 ones.", steps=["180 is 18 tens.", "18 ones is only 18.", "Circle False. Write 18."], tools=[{"k": "bundles", "tens": 18, "ones": 0}],
+        point="★★★ Tens and ones are different.", tell="“Is it 18 tens or 18 ones?”", ell="Frame: “Tiny is wrong. 180 is 18 tens.”", tier2="Show 18 cubes and 18 rods side by side.",
+        watch="Circling True. Response: “18 ones is 18. Is 18 the same as 180?”", reveals="Keeps tens and ones apart. Skip if overloaded."),
+    _gd(intro="In this problem we find 2 new ways to partition 352.", steps=["Start: 300 + 50 + 2.", "Exchange 1 hundred: 200 + 150 + 2.", "Exchange 1 ten: 300 + 40 + 12.", "Check each adds to 352."], tools=[PV(352)],
+        point="★★★ Many partitions, one whole.", tell="“Exchange one thing at a time. Check the total.”", ell="Frame: “352 can be partitioned into ___, ___ and ___.”", tier2="Give blocks; record each swap.",
+        watch="Parts that make 342 or 362. Response: “Add your parts. Do you get 352?”", reveals="Partitions flexibly. Skip if overloaded."),
+]): p["guide"] = g
+for p, g in zip(L["exit"], [
+    _gd(intro="In this problem the hundreds part is 100.", steps=["345 = 300 + 40 + 5.", "Move 200 into the tens.", "Write 240."], tools=[PV(345)],
+        point="Exchanges hundreds into tens.", reveals="240.", ell="Read the prompt aloud.", tier2="Allow blocks.", watch="Writing 40. Note it for tomorrow."),
+    _gd(intro="In this problem we check if two partitions are equal.", steps=["400 + 50 + 4 = 454.", "300 + 150 + 4 = 454.", "Circle True."], tools=[PV(454)],
+        point="Different partitions, same whole.", reveals="True: both make 454.", ell="Read the prompt aloud.", tier2="Allow blocks.", watch="Circling False (different parts). Note it for tomorrow."),
+]): p["guide"] = g

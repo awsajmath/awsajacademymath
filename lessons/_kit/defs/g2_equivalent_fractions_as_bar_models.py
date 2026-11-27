@@ -1,0 +1,252 @@
+"""G2 · Equivalent fractions as bar models (support block lesson).
+Sources: WRM Year 3 Spring Block 3 (Fractions A) Step 10 teaching slides, worksheet, TA pre-teach, answers and its
+Guide D teaching guide (Curriculum Hub). Pictures are redrawn for SPED/ELL: bars of the SAME length stacked so the
+shaded amounts line up, a bar split again with dashed lines (split every part the same way), and a fraction wall
+(halves, quarters, fifths, tenths). No multiply or divide rule (Guide D: not this step)."""
+import svg
+from lessons import BOX, SBOX, choices, coins_svg, _gd
+from defs._g4_fractions_b import fbars, R, C1, C2, C3
+from defs._g4_fractions import split_bars, eqm, col, row
+from defs.g4_recognise_equivalent_fractions import wall
+from defs._cc_b2 import measure, finish, sheet_guide
+
+E = lambda *items, fs=60: eqm(list(items), fs=fs)
+pic = lambda *s: col(*s, gap=16)
+# bar parts are drawn #fefefe (looks white) so the sheet does not read them as write-in number boxes: only the
+# answer boxes in the equations set the number-space height, and the picture can sit in a half-width cell.
+NW = lambda s: s.replace('fill="white"', 'fill="#fefefe"')
+B = lambda rows, unit=240, h=56, write=False: NW(fbars(rows, unit=unit, h=h, gap=14, fs=32, write=write))
+SB = lambda *a, **k: NW(split_bars(*a, **k))
+WL = lambda *a, **k: NW(wall(*a, **k))
+
+
+def unequal_bar(w=300, h=46):
+    """a bar cut into 4 parts that are NOT equal (for the check)."""
+    xs = [round(w * f) for f in (0, 0.13, 0.5, 0.7, 1)]
+    b = "".join(f'<rect x="{6 + xs[i]}" y="6" width="{xs[i+1] - xs[i]}" height="{h}" fill="white" stroke="#222" stroke-width="2.5"/>' for i in range(4))
+    return NW(svg._svg(w + 12, h + 12, b))
+
+
+def equal_bar(d=4, w=300, h=46):
+    b = "".join(f'<rect x="{6 + i * w / d:.1f}" y="6" width="{w / d:.1f}" height="{h}" fill="white" stroke="#222" stroke-width="2.5"/>' for i in range(d))
+    return NW(svg._svg(w + 12, h + 12, b))
+
+
+def lab_bars(items, w=300, h=46, fs=30):
+    """bars of the same length with a letter on the left: items = [(letter, d)], all parts blank (students shade)."""
+    b, y = "", 6
+    for lt, d in items:
+        b += f'<text x="4" y="{y + h * 0.72:.0f}" font-family="Andika, sans-serif" font-size="{fs}" font-weight="700">{lt}</text>'
+        for i in range(d):
+            b += f'<rect x="{44 + i * w / d:.1f}" y="{y}" width="{w / d:.1f}" height="{h}" fill="white" stroke="#222" stroke-width="2.2"/>'
+        y += h + 16
+    return NW(svg._svg(w + 50, y - 10, b)).replace('<svg ', '<svg data-write="1" ', 1)
+
+
+WALL4 = lambda labels=True: WL([(2, 0), (4, 0), (5, 0), (10, 0)], w=320, h=44, whole=True, labels=labels, fs=17)
+
+L = dict(
+    id="G2_Equivalent_fractions_as_bar_models", warm_h=30, check_h=48,
+    tools=["fractionbar", "fractionstrips", "partition", "numberline"],
+    grade="Grade 2",
+    title="Equivalent fractions as bar models",
+    ican="I can use bar models to find equivalent fractions.",
+    ccss="3.NF.A.3.B",
+    wrm="WRM Year 3 · Spring Block 3 · Step 10",
+    student_intro="In this lesson we will use bars to find fractions that are the same amount.",
+    warm4=[
+        dict(q='<p class="big">4 × 5 =</p>', a="20", slide="4 × 5 = ___", strand="Multiply", when="fluency", calc=True),
+        dict(q=f'Count the money.<div class="vis">{coins_svg([25, 25, 10], grade="Grade 2")}</div><p class="frame">{BOX} dirhams</p>', a="60 dirhams",
+             slide="25 dh + 25 dh + 10 dh = ___ dirhams", strand="Money", when="last term", calc=False),
+        dict(q='<p class="big">63 − 27 =</p>', a="36", slide="63 − 27 = ___", strand="Add and subtract", when="last month", calc=True),
+        dict(q=f'Find the length.<div class="vis">{measure("crayon", 7, "cm", n=9)}</div><p class="frame">{BOX} cm</p>', a="7 cm",
+             slide="How long is the crayon? ___ cm", strand="Length", when="last week", calc=False),
+    ],
+    prereq=[
+        dict(q=f'Write the fraction shaded.<div class="vis">{col(B([R(4, 1, lab=None)], unit=200, h=60), E((None, None), fs=64), gap=10)}</div>', a="1/4", slide="What fraction is shaded?"),
+        dict(q=f'Count the eighths in 1 whole.<div class="vis">{B([R(8, 0, lab=None)], unit=230, h=46)}</div><p class="frame">{SBOX} eighths</p>', a="8", slide="How many eighths are there in 1 whole?"),
+        dict(q=f'Circle the bar with equal parts.<div class="vis">{col(unequal_bar(w=220), equal_bar(w=220), gap=14)}</div>{choices(["top", "bottom"])}',
+             a="bottom", slide="Which bar has 4 equal parts?"),
+    ],
+    intro=dict(
+        vocab=[("equivalent", "the same amount"), ("equal parts", "parts that are the same size"), ("whole", "the whole bar")],
+        svg=pic(B([R(2, 1), R(4, 2, fill=C2)], unit=250), E((1, 2), "=", (2, 4))),
+        rule="Use bars that are the same length. If the same amount is shaded, the fractions are equivalent.",
+        stem="I know ___ is equivalent to ___ because the same amount is shaded.",
+    ),
+    ido=[
+        dict(prompt="Compare 1/2 and 2/4. Is the same amount shaded?", svg=pic(B([R(2, 1), R(4, 2, fill=C2)], unit=250), E((1, 2), "=", (None, 4))), a="1/2 = 2/4",
+             notes="SAY: 'Two bars. The same length.' Run a finger down from the end of the top shading. 'The shading ends in the same place. 1/2 is equivalent to 2/4.'"),
+        dict(prompt="How many eighths are equivalent to 1/2?", svg=pic(B([R(2, 1), R(8, 4, fill=C2)], unit=250), E((1, 2), "=", (None, 8))), a="1/2 = 4/8",
+             notes="SAY: 'Top bar: 1/2. Bottom bar: eighths.' Count the shaded eighths: 1, 2, 3, 4. 'Same amount, so 1/2 is equivalent to 4/8.'"),
+        dict(prompt="Split each third into 3 equal parts.", svg=pic(SB(3, 1, 3, w=250, h=56), E((1, 3), "=", (None, 9))), a="1/3 = 3/9",
+             notes="THINK ALOUD: 'Every third gets 2 dashed lines. Now 9 equal parts. 3 are shaded.' SAY: '1/3 is equivalent to 3/9. The shaded amount did not change.'"),
+    ],
+    wedo=[
+        dict(prompt="Shade 2/4 on the bottom bar. Is it the same amount as 1/2?", svg=B([R(2, 1), R(4, 0, lab=(2, 4))], unit=250, write=True),
+             work=choices(["Yes", "No"]), a="Yes. 1/2 = 2/4",
+             notes="Partner A shades 2 quarters. Partner B checks the end of the shading with a ruler. Both say: 'I know 1/2 is equivalent to 2/4 because the same amount is shaded.'"),
+        dict(prompt="Split each third into 2 equal parts.", svg=pic(SB(3, 2, 2, w=250, h=56), E((2, 3), "=", (None, 6))), a="2/3 = 4/6",
+             notes="ASK: 'How many parts now?' (6.) 'How many shaded?' (4.) Chorus: '2/3 is equivalent to 4/6.'"),
+        dict(prompt="Use the fraction wall. Is 1/2 equivalent to 3/5?", svg=WL([(2, 1), (4, 0), (5, 3), (10, 0)], w=320, h=44, whole=True, fs=17),
+             work=choices(["is", "is not"]), a="is not (3/5 is more than 1/2)",
+             notes="Run a ruler down from the end of 1/2. ASK: 'Does 3/5 end in the same place?' (No, it goes past.) SAY: '1/2 is not equivalent to 3/5.'"),
+        dict(prompt="Tiny says 2/5 is equivalent to 2/4. Do you agree?", svg=B([R(5, 2), R(4, 2, fill=C2)], unit=250),
+             work=choices(["I agree", "I do not agree"]), a="I do not agree. The shaded amounts are different.",
+             notes="ASK: 'Same length bars? Does the shading end in the same place?' (No.) SAY: 'Both have 2 shaded, but the parts are different sizes. Not equivalent.'"),
+    ],
+    youdo=[
+        dict(stars=1, prompt="Shade the bottom bar to show the same amount.", svg=pic(B([R(2, 1), R(4, 0, lab=None)], unit=240, write=True), E((1, 2), "=", (None, 4))), a="2/4"),
+        dict(stars=1, prompt="Shade the bottom bar to show the same amount.", svg=pic(SB(3, 1, 2, w=250, h=56, shade_bottom=False), E((1, 3), "=", (None, 6))), a="2/6"),
+        dict(stars=1, prompt="Shade the bottom bar to show the same amount.", svg=pic(SB(2, 1, 3, w=250, h=56, shade_bottom=False), E((1, 2), "=", (None, 6))), a="3/6"),
+        dict(stars=2, prompt="Shade the bottom bar. Complete.", svg=pic(SB(3, 2, 3, w=250, h=56, shade_bottom=False), E((2, 3), "=", (None, 9))), a="6/9"),
+        dict(stars=2, prompt="Use the fraction wall. Is 1/4 equivalent to 2/10?", svg=WL([(2, 0), (4, 1), (5, 0), (10, 2)], w=320, h=44, whole=True, fs=17),
+             work=choices(["is", "is not"]), a="is not (2/10 is less than 1/4)"),
+        dict(stars=2, prompt="Use the fraction wall. Complete.", svg=pic(WL([(2, 0), (4, 0), (5, 2), (10, 4)], w=320, h=44, whole=True, fs=17), E((2, 5), "=", (None, 10))), a="4/10"),
+        dict(stars=3, prompt="Which bars can show a fraction equivalent to 3/4? Circle.", svg=pic(B([R(4, 3, lab=(3, 4))], unit=300, h=46), lab_bars([("A", 8), ("B", 6), ("C", 12)])),
+             work=choices(["A", "B", "C"]), a="A (6/8) and C (9/12). B does not work: 6 parts cannot make 3/4."),
+        dict(stars=3, prompt="Complete the fractions equivalent to 1/2.", svg=pic(B([R(2, 1), R(4, 2, fill=C2, lab=None), R(6, 3, fill=C3, lab=None), R(8, 4, fill=C2, lab=None)], unit=260, h=40),
+                                                                                 E((1, 2), "=", (None, 4), "=", (None, 6), "=", (None, 8), fs=34)), a="2/4, 3/6, 4/8"),
+    ],
+    exit=[
+        dict(wide=True, prompt="Split each quarter into 2 equal parts. Complete.", svg=pic(SB(4, 1, 2, w=250, h=56), E((1, 4), "=", (None, 8))), a="2/8"),
+        dict(wide=True, prompt="Is 1/3 equivalent to 2/6? Circle.", svg=B([R(3, 1), R(6, 2, fill=C2)], unit=250, h=46), work=choices(["Yes", "No"]),
+             a="Yes. The same amount is shaded."),
+    ],
+)
+
+L["guide_src"] = "Guide D · WRM Y3 · Spring · Block 3 · Step 10 · Equivalent fractions as bar models"
+L["guide_url"] = "https://drive.google.com/file/d/1Rgd5Go_ebSKR_UWXyVmSwq-DriIdYx3E/view"
+L["guide"] = {
+    "Title": """<h4>Lesson in one sentence</h4><p>Two fractions are equivalent when the same amount of an equal-length bar is shaded: “I know ___ is equivalent to ___ because the same amount is shaded.”</p>
+<div class="dnm"><b>Do not miss:</b> the bars must be the same length. Split EVERY part into the same number of smaller equal parts. Compare the shaded amount, not the number of shaded parts.</div>
+<h4>Key model</h4><p>Equal-length bars stacked so the ends line up; a bar split again with dashed lines; a fraction wall.</p>
+<h4>Avoid</h4><p>A written multiply or divide rule. Comparing bars of different lengths.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>4 boxes, easy to hard. 4 minutes. Read every box aloud. Rotate: multiply facts, money, subtract 2-digit numbers, length.</p>""",
+    "Check": """<h4>Prerequisite check</h4><ul><li>Name a fraction of a bar: 1/4.</li><li>Eighths in 1 whole: 8.</li><li>Equal parts: the parts are the same size.</li></ul>
+<div class="dnm"><b>Gate:</b> if “equal parts” is not secure, fold paper strips in half and in half again before the lesson (TA pre-teach).</div>""",
+    "Learn": """<h4>Teach 3 words only</h4><ul><li><b>equivalent</b> = the same amount</li><li><b>equal parts</b> = parts that are the same size</li><li><b>whole</b> = the whole bar</li></ul>
+<h4>Teacher words</h4><ul><li>“How many equal parts? What fraction is shaded?”</li><li>“Why must the bars be the same length?”</li><li>“Is the same amount shaded? Then they are equivalent.”</li><li>“Split each part into the same number of smaller parts.”</li></ul>
+<h4>Routine</h4><p>Read it, fold or shade it, say the stem, check the end of the shading, write it.</p>""",
+    "I Do": """<h4>Teaching route</h4><ol><li>1/2 over 2/4: same length bars, same amount shaded.</li><li>1/2 over eighths: count 4 eighths.</li><li>Split each third into 3: 1/3 = 3/9.</li></ol>
+<h4>Watch for</h4><ul><li><b>Counts shaded parts only:</b> “Is the same AMOUNT shaded? Look where the shading ends.”</li></ul>""",
+    "We Do": """<h4>Partner talk</h4><p>A shades, B checks the end of the shading with a ruler; both say the stem.</p>
+<h4>Watch for</h4><ul><li><b>Same numerator = equivalent (Tiny):</b> “The parts are different sizes. Does the shading end in the same place?”</li></ul>
+<h4>If stuck</h4><p>Give the second strip already folded, so students only compare the shaded amount.</p>""",
+    "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Paper strips and a fraction wall on the tables.</p>
+<h4>Skip if overloaded</h4><p>Protect: equal-length bars, same amount shaded, name the pair. Leave the ★★★ problems until the two-bar comparison is secure.</p>""",
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>1/4 = 2/8. Shows: splits each part equally.</li><li>1/3 and 2/6: Yes. Shows: judges the shaded amount, not the digits.</li></ul>
+<h4>Show call</h4><p>Show a 1/5 bar above an equal-length bar in tenths. “Which fraction of the second bar is equivalent to 1/5? How do you know?” (2/10.)</p>""",
+    "Sheet": sheet_guide("“The bar is split into ___ equal parts.” “I know ___ is equivalent to ___ because the same amount is shaded.”",
+                         "Paper strips of one length, a fraction wall, colored pencils and a ruler to check the end of the shading."),
+}
+L["warm_guide"] = _gd(intro="In this warm-up we practice 4 skills from before.",
+    steps=["Read each box aloud.", "Students do box 1 and box 2.", "Then box 3 and box 4.", "Check the answers together."],
+    point="Warm-up is review, not new learning. Boxes 1 and 2 are easier. Boxes 3 and 4 are harder.",
+    ell="Point to the key word in each box: “times”, “dirhams”, “minus”, “cm”.",
+    tier2="Read the boxes aloud. Have counters, play dirham coins, base ten blocks and a real ruler.",
+    watch="Students who count the coins (3) instead of the dirhams. Response: “Count the dirhams: 25, 50, 60.”")
+L["learn_guide"] = _gd(intro="In this lesson we will use bars to find fractions that are the same amount.",
+    point="Equivalent fractions cover the same amount of the same-length bar. They look different (more, smaller parts) but are worth the same.",
+    ell="Pre-teach 3 words: equivalent, equal parts, whole. Gesture “same amount” with two flat hands at the same height.",
+    student="“I know ___ is equivalent to ___ because the same amount is shaded.” Choral, partner, alone.",
+    tier2="Fold two paper strips of one length: one in halves, one in quarters. Lay them on top of each other before any numbers.",
+    watch="Students who think “equivalent” means the same numbers. Response: “Different numbers, same amount. Look at the shading.”")
+
+FB = lambda d, k=0: {"k": "fractionbar", "den": d, "shaded": k, "bars": 1, "labelParts": True}
+finish(L, {
+    "prereq": [
+        dict(intro="In this problem we write the fraction shaded.", point="Count all the equal parts for the denominator: 4. Count the shaded part: 1.",
+             steps=["Count all the parts: 4.", "Count the shaded parts: 1.", "Write 1/4."],
+             ell="Frame: “The bar is split into ___ equal parts. ___ is shaded.”", tier2="Touch and count each part with a finger.",
+             watch="Writing 1/3 (counting only the white parts). Response: “Count ALL the parts for the bottom number.”", tools=[FB(4, 1)]),
+        dict(intro="In this problem we count the eighths in 1 whole.", point="8 eighths make 1 whole bar.",
+             steps=["Count each part.", "Say “8 eighths”."], ell="Frame: “There are ___ eighths in 1 whole.”",
+             tier2="Count with a finger on each part.", watch="Counting the lines (9). Response: “Count the spaces, not the lines.”", tools=[FB(8)]),
+        dict(intro="In this problem we find the bar with equal parts.", point="Equal parts are the same size. Only then can we name quarters.",
+             steps=["Look at each part.", "Are they the same size?", "Circle the bar with equal parts."],
+             ell="Pre-teach “equal” with two same-size blocks. Frame: “The parts are equal.”", tier2="Forced choice: point to one small and one big part: “Same size?”",
+             watch="Choosing the top bar because it has 4 parts. Response: “4 parts, but are they the same size?”",
+             stuck="Gate: fold a paper strip in half, then in half again."),
+    ],
+    "ido": [
+        dict(intro="In this problem we compare 1/2 and 2/4.", point="Same length bars, and the shading ends in the same place, so 1/2 and 2/4 are the same amount.",
+             steps=["Check the bars are the same length.", "Look where each shading ends.", "Same place: equivalent."],
+             say="“The shading ends in the same place.”", student="“I know 1/2 is equivalent to 2/4 because the same amount is shaded.”",
+             ell="Gesture “same” with flat hands. Choral stem.", tier2="Two paper strips: fold one in half, one in quarters, lay one on top.",
+             watch="“2/4 is more because 2 is more than 1.” Response: “More parts, but smaller parts. Same amount.”", tools=[FB(2, 1), FB(4, 2)]),
+        dict(intro="In this problem we find how many eighths are equivalent to 1/2.", point="Count the eighths under the half: 4. 1/2 = 4/8.",
+             steps=["Look at the top shading.", "Count the eighths under it: 4.", "Write 4/8."],
+             say="“How many eighths fit under the half?”", student="“1/2 is equivalent to 4/8.”",
+             ell="Frame: “1/2 is equivalent to ___ eighths.”", tier2="Lay a ruler down from the end of the half.",
+             watch="Writing 1/8 (copying the 1). Response: “Count the shaded eighths.”", tools=[FB(8)]),
+        dict(intro="In this problem we split each third into 3 equal parts.", point="Split EVERY third the same way: 9 parts, 3 shaded. The shaded amount stays the same.",
+             steps=["Draw 2 dashed lines in each third.", "Count all the parts: 9.", "Count the shaded parts: 3.", "Write 3/9."],
+             say="“Split each part into the same number of smaller parts.”", student="“1/3 is equivalent to 3/9.”",
+             ell="Gesture “split” with a chopping hand.", tier2="Fold a thirds strip into 3 again; count.",
+             watch="Splitting only the shaded third. Response: “Split ALL the parts the same way.”", tools=[FB(9)]),
+    ],
+    "wedo": [
+        dict(intro="In this problem we shade 2/4 and compare it to 1/2.", point="2 quarters fill the same space as 1 half.",
+             steps=["Shade 2 quarters.", "Check the end of the shading.", "Circle Yes."],
+             ell="Partners: A shades, B says the stem.", tier2="Shade on a real quarters strip first.",
+             watch="Shading 1 quarter (copying 1). Response: “Shade 2 quarters. Does it reach the end of the half?”", tools=[FB(4)]),
+        dict(intro="In this problem we split each third into 2 equal parts.", point="Each third becomes 2 sixths: 2 thirds become 4 sixths.",
+             steps=["Count all the parts: 6.", "Count the shaded parts: 4.", "Write 4/6."],
+             ell="Frame: “2/3 is equivalent to ___.”", tier2="Count each shaded small part with a finger.",
+             watch="Writing 2/6. Response: “Count the shaded small parts again: 4.”", tools=[FB(6)]),
+        dict(intro="In this problem we use the fraction wall to compare 1/2 and 3/5.", point="3/5 ends past 1/2, so they are not equivalent.",
+             steps=["Find 1/2. Put a ruler at the end.", "Find 3/5.", "Same place? No: is not."],
+             ell="Frame: “1/2 ___ equivalent to 3/5.”", tier2="Lay a ruler straight down.",
+             watch="“The marks are close, so is.” Response: “Close is not the same. Do they line up?”"),
+        dict(intro="In this problem we check what Tiny says.", point="2/5 and 2/4 both have 2 shaded, but fifths are smaller, so 2/5 is less.",
+             steps=["Look at both bars.", "Does the shading end in the same place?", "No: I do not agree."],
+             say="“Same number shaded. Same amount?”", student="“I do not agree. The shaded amounts are different.”",
+             ell="Frame: “I do not agree because ___.”", tier2="Cut out both bars and lay one on top.",
+             watch="Agreeing because both have 2. Response: “Are the parts the same size?”", tools=[FB(5, 2), FB(4, 2)]),
+    ],
+    "youdo": [
+        dict(intro="Shade the bottom bar to show 1/2.", point="2 quarters are the same amount as 1 half.",
+             steps=["1. Look at the top shading.", "2. Shade the bottom bar to the same place.", "3. Count the shaded quarters.", "4. Write it."],
+             tell="“Your shading must end in the same place as the top bar.”", ell="Frame: “1/2 is equivalent to ___.”",
+             tier2="Lay a ruler down from the end of the top shading.", watch="Shading 1 quarter. Response: “Shade to the end of the half.”", tools=[FB(4)]),
+        dict(intro="Shade the bottom bar to show 1/3.", point="Each third splits into 2 sixths: 1/3 = 2/6.",
+             steps=["1. Shade under the top shading.", "2. Count all the parts: 6.", "3. Count the shaded parts.", "4. Write it."],
+             tell="“Count the small parts, not the lines.”", ell="Frame: “1/3 is equivalent to ___.”",
+             tier2="Number the small parts 1 to 6.", watch="Writing 1/6. Response: “The shaded third is now 2 small parts.”", tools=[FB(6)]),
+        dict(intro="Shade the bottom bar to show 1/2.", point="Each half splits into 3 sixths: 1/2 = 3/6.",
+             steps=["1. Shade under the top shading.", "2. Count all the parts: 6.", "3. Count the shaded parts.", "4. Write it."],
+             tell="“Look at the top bar first. How much is shaded?”", ell="Frame: “1/2 is equivalent to ___.”",
+             tier2="Use a ruler down the end of the half.", watch="Writing 2/6. Response: “Count the shaded sixths again: 3.”", tools=[FB(6)]),
+        dict(intro="Shade the bottom bar. Complete 2/3 = ?/9.", point="Each third splits into 3 ninths, so 2 thirds = 6 ninths.",
+             steps=["1. Shade under the 2 thirds.", "2. Count all the parts: 9.", "3. Count the shaded parts: 6.", "4. Write 6/9."],
+             tell="“2 thirds are shaded. Shade all the small parts under them.”", ell="Frame: “2/3 is equivalent to ___.”",
+             tier2="Cover the white third. Count only under the shading.", watch="Writing 3/9 (one third only). Response: “2 thirds are shaded. Count under both.”", tools=[FB(9)]),
+        dict(intro="Use the fraction wall. Compare 1/4 and 2/10.", point="2/10 ends before 1/4, so 1/4 is not equivalent to 2/10.",
+             steps=["1. Find 1/4.", "2. Find 2/10.", "3. Do the ends line up?", "4. Circle is or is not."],
+             tell="“Use a ruler. Look straight down.”", ell="Frame: “1/4 ___ equivalent to 2/10.”",
+             tier2="Lay a ruler at the end of 1/4.", watch="Circling is (close enough). Response: “Close is not the same. Do the ends line up?”"),
+        dict(intro="Use the fraction wall. Complete 2/5 = ?/10.", point="Each fifth is 2 tenths, so 2 fifths are 4 tenths.",
+             steps=["1. Find 2/5.", "2. Look straight down to the tenths.", "3. Count the shaded tenths.", "4. Write it."],
+             tell="“Count the tenths under the 2 fifths.”", ell="Frame: “2/5 is equivalent to ___ tenths.”",
+             tier2="Lay a ruler at the end of 2/5.", watch="Writing 2/10. Response: “Count the shaded tenths: 4.”", tools=[FB(10)]),
+        dict(intro="Find the bars that can show a fraction equivalent to 3/4.", point="A works (6/8) and C works (9/12): the end of 3/4 lands on a line. On B (sixths) it lands in the middle of a part.",
+             steps=["1. Shade bar A to the end of 3/4.", "2. Does it end on a line?", "3. Try B, then C.", "4. Circle the bars that work."],
+             tell="“The shading must end on a line, at the same place as 3/4.”", ell="Frame: “Bar ___ works. It shows ___.”",
+             tier2="Lay a ruler down from the end of 3/4 across all 3 bars.", watch="Circling B. Response: “Does the ruler land on a line in bar B?”",
+             reveals="Sees that the end of the shading must line up."),
+        dict(intro="Complete the fractions equivalent to 1/2.", point="Every bar is shaded to the middle: 2/4, 3/6, 4/8 are all the same amount as 1/2.",
+             steps=["1. Count the shaded quarters.", "2. Count the shaded sixths.", "3. Count the shaded eighths.", "4. Write each one."],
+             tell="“All the shading ends in the same place, half way.”", ell="Frame: “1/2 = ___ = ___ = ___.”",
+             tier2="Cover the bars and show one at a time.", watch="Writing 2/6 (counting on by 1). Response: “Count the shaded sixths: 3.”",
+             reveals="Sees a family of fractions equal to 1/2."),
+    ],
+    "exit": [
+        dict(intro="Split each quarter into 2 equal parts. Complete.", point="Split every quarter the same way: 8 parts, 2 shaded. The shaded amount stays the same, so 1/4 = 2/8.",
+             ell="Read aloud once. Frame: “1/4 is equivalent to ___.”", tier2="Allow a paper strip.",
+             watch="Writing 1/8. Response: note it; reteach “count the shaded small parts”.", reveals="Splits each part equally: 2/8.", tools=[FB(8)]),
+        dict(intro="Compare 1/3 and 2/6.", point="The shading ends in the same place, so the same amount is shaded: Yes.",
+             ell="Frame: “Yes, because ___.”", tier2="Allow a ruler.",
+             watch="No because the numbers are different. Response: note it; reteach with the bars: look where the shading ends.", reveals="Judges the amount, not the digits."),
+    ],
+})

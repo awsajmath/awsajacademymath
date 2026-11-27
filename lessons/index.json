@@ -1166,6 +1166,17 @@
    "ccss": "2.NBT.B.7, 2.NBT.B.8"
   },
   {
+   "id": "G2_Add_and_subtract_1s",
+   "grade": "G2",
+   "title": "Add and subtract 1s",
+   "path": "lessons/g2-add-and-subtract-1s/",
+   "sheet": "lessons/g2-add-and-subtract-1s/sheet.pdf",
+   "extra": "lessons/g2-add-and-subtract-1s/extra.pdf",
+   "slides": 21,
+   "wrm": "WRM Year 3 · Autumn Block 2 · Step 2",
+   "ccss": "2.NBT.B.5"
+  },
+  {
    "id": "G2_Add_and_subtract_capacity_and_volume",
    "grade": "G2",
    "title": "Add and subtract capacity and volume",
@@ -1241,6 +1252,17 @@
    "ccss": "2.OA.B.2"
   },
   {
+   "id": "G2_Collect_and_represent_data",
+   "grade": "G2",
+   "title": "Collect and represent data",
+   "path": "lessons/g2-collect-and-represent-data/",
+   "sheet": "lessons/g2-collect-and-represent-data/sheet.pdf",
+   "extra": "lessons/g2-collect-and-represent-data/extra.pdf",
+   "slides": 18,
+   "wrm": "WRM Year 3 · Summer Block 5 · Step 5",
+   "ccss": "2.MD.D.10"
+  },
+  {
    "id": "G2_Compare_and_order_unit_fractions",
    "grade": "G2",
    "title": "Compare and order unit fractions",
@@ -1263,6 +1285,17 @@
    "ccss": "K.MD.A.2, 2.NBT.A.4"
   },
   {
+   "id": "G2_Compare_units_inches_feet_yards_cm",
+   "grade": "G2",
+   "title": "Compare units: inches, feet, yards and centimeters",
+   "path": "lessons/g2-compare-units-inches-feet-yards-and-centimetres/",
+   "sheet": "lessons/g2-compare-units-inches-feet-yards-and-centimetres/sheet.pdf",
+   "extra": "lessons/g2-compare-units-inches-feet-yards-and-centimetres/extra.pdf",
+   "slides": 18,
+   "wrm": "Custom CCSS lesson · #15",
+   "ccss": "2.MD.A.2, 2.MD.A.3"
+  },
+  {
    "id": "G2_Complements_to_100",
    "grade": "G2",
    "title": "Complements to 100",
@@ -1282,6 +1315,17 @@
    "slides": 18,
    "wrm": "WRM Year 3 · Summer Block 2 · Step 2",
    "ccss": "2.MD.C.8"
+  },
+  {
+   "id": "G2_Count_in_50s",
+   "grade": "G2",
+   "title": "Count in 50s",
+   "path": "lessons/g2-count-in-50s/",
+   "sheet": "lessons/g2-count-in-50s/sheet.pdf",
+   "extra": "lessons/g2-count-in-50s/extra.pdf",
+   "slides": 23,
+   "wrm": "WRM Year 3 · Autumn Block 1 · Step 14",
+   "ccss": "2.NBT.A.2"
   },
   {
    "id": "G2_Divide_2digit_by_1digit_flexible_partitioning",
@@ -1316,6 +1360,50 @@
    "ccss": "2.OA.C.3, 3.OA.A.1, 3.OA.A.2"
   },
   {
+   "id": "G2_Draw_bar_charts",
+   "grade": "G2",
+   "title": "Draw bar charts",
+   "path": "lessons/g2-draw-bar-charts/",
+   "sheet": "lessons/g2-draw-bar-charts/sheet.pdf",
+   "extra": "lessons/g2-draw-bar-charts/extra.pdf",
+   "slides": 18,
+   "wrm": "WRM Year 3 · Summer Block 5 · Step 4",
+   "ccss": "2.MD.D.10"
+  },
+  {
+   "id": "G2_Equivalent_capacities_and_volumes_litres_and_millilitres",
+   "grade": "G2",
+   "title": "Equivalent capacities and volumes (litres and millilitres)",
+   "path": "lessons/g2-equivalent-capacities-and-volumes-litres-and-millilitres/",
+   "sheet": "lessons/g2-equivalent-capacities-and-volumes-litres-and-millilitres/sheet.pdf",
+   "extra": "lessons/g2-equivalent-capacities-and-volumes-litres-and-millilitres/extra.pdf",
+   "slides": 23,
+   "wrm": "WRM Year 3 · Spring Block 4 · Step 9",
+   "ccss": "2.NBT.B.7, 3.MD.A.2"
+  },
+  {
+   "id": "G2_Equivalent_fractions_as_bar_models",
+   "grade": "G2",
+   "title": "Equivalent fractions as bar models",
+   "path": "lessons/g2-equivalent-fractions-as-bar-models/",
+   "sheet": "lessons/g2-equivalent-fractions-as-bar-models/sheet.pdf",
+   "extra": "lessons/g2-equivalent-fractions-as-bar-models/extra.pdf",
+   "slides": 21,
+   "wrm": "WRM Year 3 · Spring Block 3 · Step 10",
+   "ccss": "3.NF.A.3.B"
+  },
+  {
+   "id": "G2_Equivalent_fractions_on_a_number_line",
+   "grade": "G2",
+   "title": "Equivalent fractions on a number line",
+   "path": "lessons/g2-equivalent-fractions-on-a-number-line/",
+   "sheet": "lessons/g2-equivalent-fractions-on-a-number-line/sheet.pdf",
+   "extra": "lessons/g2-equivalent-fractions-on-a-number-line/extra.pdf",
+   "slides": 20,
+   "wrm": "WRM Year 3 · Spring Block 3 · Step 9",
+   "ccss": "3.NF.A.2, 3.NF.A.3.A"
+  },
+  {
    "id": "G2_Equivalent_lengths_cm_and_mm",
    "grade": "G2",
    "title": "Equivalent lengths (centimetres and millimetres)",
@@ -1324,6 +1412,17 @@
    "extra": "lessons/g2-equivalent-lengths-centimetres-and-millimetres/extra.pdf",
    "slides": 18,
    "wrm": "WRM Year 3 · Spring Block 2 · Step 6",
+   "ccss": "2.MD.A.1, 4.MD.A.1"
+  },
+  {
+   "id": "G2_Equivalent_lengths_m_and_cm",
+   "grade": "G2",
+   "title": "Equivalent lengths (metres and centimetres)",
+   "path": "lessons/g2-equivalent-lengths-metres-and-centimetres/",
+   "sheet": "lessons/g2-equivalent-lengths-metres-and-centimetres/sheet.pdf",
+   "extra": "lessons/g2-equivalent-lengths-metres-and-centimetres/extra.pdf",
+   "slides": 17,
+   "wrm": "WRM Year 3 · Spring Block 2 · Step 5",
    "ccss": "2.MD.A.1, 4.MD.A.1"
   },
   {
@@ -1346,6 +1445,28 @@
    "slides": 17,
    "wrm": "WRM Year 3 · Autumn Block 1 · Step 11",
    "ccss": "2.MD.B.6, 2.NBT.A.1"
+  },
+  {
+   "id": "G2_Find_1_10_or_100_more_or_less",
+   "grade": "G2",
+   "title": "Find 1, 10 or 100 more or less",
+   "path": "lessons/g2-find-1-10-or-100-more-or-less/",
+   "sheet": "lessons/g2-find-1-10-or-100-more-or-less/sheet.pdf",
+   "extra": "lessons/g2-find-1-10-or-100-more-or-less/extra.pdf",
+   "slides": 22,
+   "wrm": "WRM Year 3 · Autumn Block 1 · Step 9",
+   "ccss": "2.NBT.B.8"
+  },
+  {
+   "id": "G2_Flexible_partitioning_of_numbers_to_1000",
+   "grade": "G2",
+   "title": "Flexible partitioning of numbers to 1,000",
+   "path": "lessons/g2-flexible-partitioning-of-numbers-to-1000/",
+   "sheet": "lessons/g2-flexible-partitioning-of-numbers-to-1000/sheet.pdf",
+   "extra": "lessons/g2-flexible-partitioning-of-numbers-to-1000/extra.pdf",
+   "slides": 20,
+   "wrm": "WRM Year 3 · Autumn Block 1 · Step 7",
+   "ccss": "2.NBT.A.3"
   },
   {
    "id": "G2_Fractions_and_scales",
