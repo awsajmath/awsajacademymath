@@ -666,7 +666,7 @@
       keep = old.dataset.docked === '1' ? null : { left: old.style.left, top: old.style.top, width: old.style.width, height: old.style.height };
       closeWin(old, false);
     }
-    const title = cfg.label ? fracText(String(cfg.label)) : esc(def.title);
+    const title = cfg.label ? fracText(String(cfg.label)) : esc(def.titleFor ? def.titleFor(key, cfg) : def.title);   // titleFor: wave 1A (an alias with its own title)
     let ctx = null;
     AP.panel(id, title, body => {
       const p = body.closest('.panel') || body.parentNode;

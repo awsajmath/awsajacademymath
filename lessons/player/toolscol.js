@@ -588,7 +588,8 @@
   }
 
   const X = window.LESSON_TOOLS_EXTRA = Object.assign(window.LESSON_TOOLS_EXTRA || {}, {
-    column: ['▦ Column method', c => open('p-column', titleFor(c), c, column, 80, 60)],
+    // the kit column method (tk/column.js) unless ⚙ "New tools (beta)" is off
+    column: ['▦ Column method', c => (window.AwsajTK && window.AwsajTK.wants('column')) ? window.AwsajTK.open('column', c) : open('p-column', titleFor(c), c, column, 80, 60)],
   });
   // for testing: the worked model behind the tool
   window.AwsajToolsCol = { build, keys: ['column'], extra: X };

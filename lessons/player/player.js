@@ -1014,6 +1014,7 @@
     // the kit number line (lessons/player/tk/numberline.js) unless ⚙ "New tools (beta)" is off
     numberline: ['📏 Number line', cfg => (window.AwsajTK && window.AwsajTK.wants('numberline')) ? window.AwsajTK.open('numberline', cfg) : numberLine(cfg)],
     tenframe: ['🔟 Ten frame', cfg => {
+      if (window.AwsajTK && window.AwsajTK.wants('tenframe')) return window.AwsajTK.open('tenframe', cfg);   // the kit ten frame (tk/tenframe.js)
       let c = cfgOf(cfg); if (!c) return addPiece('tenframe');
       if (c.count == null && c.n != null) c = Object.assign({}, c, { count: c.n });   // n: another name for count
       if (c.five) {
@@ -1061,9 +1062,9 @@
       showPieces('counters', list, n + ' counters: tap one to flip its color', per);
     }],
     flat: ['🟩 Hundred flat', () => addPiece('flat')],
-    pv100: ['🟢 100', () => addPiece('p100')],
-    pv10: ['🟡 10', () => addPiece('p10')],
-    pv1: ['🔴 1', () => addPiece('p1')],
+    pv100: ['🟢 100', () => (window.AwsajTK && window.AwsajTK.wants('pvchart')) ? window.AwsajTK.defs.pvchart.piece('pv100') : addPiece('p100')],
+    pv10: ['🟡 10', () => (window.AwsajTK && window.AwsajTK.wants('pvchart')) ? window.AwsajTK.defs.pvchart.piece('pv10') : addPiece('p10')],
+    pv1: ['🔴 1', () => (window.AwsajTK && window.AwsajTK.wants('pvchart')) ? window.AwsajTK.defs.pvchart.piece('pv1') : addPiece('p1')],
     pvchart: ['▥ Place value chart', cfg => {
       const c = cfgOf(cfg);
       if (!c) { if (mode === 'sheet') return addPiece('pvchart'); (pieces[cur] = pieces[cur] || []).unshift({ k: 'pvchart', x: 380, y: 300 }); store('pieces', pieces); renderPieces(); setTool('point'); return; }
