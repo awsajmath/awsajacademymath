@@ -6769,6 +6769,17 @@
    "ccss": "6.EE.B.7"
   },
   {
+   "id": "G5_Solve_2_step_equations",
+   "grade": "G5",
+   "title": "Solve 2-step equations",
+   "path": "lessons/g5-solve-2-step-equations/",
+   "sheet": "lessons/g5-solve-2-step-equations/sheet.pdf",
+   "extra": "lessons/g5-solve-2-step-equations/extra.pdf",
+   "slides": 19,
+   "wrm": "WRM Year 6 · Spring Block 2 · Step 8",
+   "ccss": "3.OA.D.8, 6.EE.B.7"
+  },
+  {
    "id": "G5_Solve_multi_step_problems",
    "grade": "G5",
    "title": "Solve multi-step problems",
@@ -6797,9 +6808,31 @@
    "path": "lessons/g5-solve-problems-with-division/",
    "sheet": "lessons/g5-solve-problems-with-division/sheet.pdf",
    "extra": "lessons/g5-solve-problems-with-division/extra.pdf",
-   "slides": 18,
+   "slides": 19,
    "wrm": "WRM Year 6 · Autumn Block 2 · Step 13",
    "ccss": "5.NBT.B.6, 4.OA.A.3"
+  },
+  {
+   "id": "G5_Solve_problems_with_two_unknowns",
+   "grade": "G5",
+   "title": "Solve problems with two unknowns",
+   "path": "lessons/g5-solve-problems-with-two-unknowns/",
+   "sheet": "lessons/g5-solve-problems-with-two-unknowns/sheet.pdf",
+   "extra": "lessons/g5-solve-problems-with-two-unknowns/extra.pdf",
+   "slides": 21,
+   "wrm": "WRM Year 6 · Spring Block 2 · Step 10",
+   "ccss": "3.OA.D.8, 6.EE.B.7"
+  },
+  {
+   "id": "G5_Square_and_cube_numbers",
+   "grade": "G5",
+   "title": "Square and cube numbers",
+   "path": "lessons/g5-square-and-cube-numbers/",
+   "sheet": "lessons/g5-square-and-cube-numbers/sheet.pdf",
+   "extra": null,
+   "slides": 16,
+   "wrm": "WRM Year 6 · Autumn Block 2 · Step 6",
+   "ccss": "6.EE.A.1"
   },
   {
    "id": "G5_Substitution",
@@ -6813,6 +6846,17 @@
    "ccss": "5.OA.A.2, 6.EE.A.2.C"
   },
   {
+   "id": "G5_Subtract_mixed_numbers",
+   "grade": "G5",
+   "title": "Subtract mixed numbers",
+   "path": "lessons/g5-subtract-mixed-numbers/",
+   "sheet": "lessons/g5-subtract-mixed-numbers/sheet.pdf",
+   "extra": "lessons/g5-subtract-mixed-numbers/extra.pdf",
+   "slides": 22,
+   "wrm": "WRM Year 6 · Autumn Block 3 · Step 8",
+   "ccss": "5.NF.A.1"
+  },
+  {
    "id": "G5_The_first_quadrant",
    "grade": "G5",
    "title": "The first quadrant",
@@ -6822,6 +6866,17 @@
    "slides": 18,
    "wrm": "WRM Year 6 · Summer Block 2 · Step 1",
    "ccss": "5.G.A.1, 5.G.A.2"
+  },
+  {
+   "id": "G5_The_mean",
+   "grade": "G5",
+   "title": "The mean",
+   "path": "lessons/g5-the-mean/",
+   "sheet": "lessons/g5-the-mean/sheet.pdf",
+   "extra": null,
+   "slides": 15,
+   "wrm": "WRM Year 6 · Spring Block 6 · Step 6",
+   "ccss": "5.MD.B.2"
   },
   {
    "id": "G5_Translations",
@@ -6841,9 +6896,31 @@
    "path": "lessons/g5-understand-percentages/",
    "sheet": "lessons/g5-understand-percentages/sheet.pdf",
    "extra": "lessons/g5-understand-percentages/extra.pdf",
-   "slides": 21,
+   "slides": 22,
    "wrm": "WRM Year 6 · Spring Block 4 · Step 3",
    "ccss": "6.RP.A.3"
+  },
+  {
+   "id": "G5_Use_ratio_language",
+   "grade": "G5",
+   "title": "Use ratio language",
+   "path": "lessons/g5-use-ratio-language/",
+   "sheet": "lessons/g5-use-ratio-language/sheet.pdf",
+   "extra": "lessons/g5-use-ratio-language/extra.pdf",
+   "slides": 21,
+   "wrm": "WRM Year 6 · Spring Block 1 · Step 2",
+   "ccss": "6.RP.A.1"
+  },
+  {
+   "id": "G5_Use_scale_factors",
+   "grade": "G5",
+   "title": "Use scale factors",
+   "path": "lessons/g5-use-scale-factors/",
+   "sheet": "lessons/g5-use-scale-factors/sheet.pdf",
+   "extra": "lessons/g5-use-scale-factors/extra.pdf",
+   "slides": 20,
+   "wrm": "WRM Year 6 · Spring Block 1 · Step 6",
+   "ccss": "5.NF.B.5, 6.RP.A.3"
   },
   {
    "id": "G5_Volume_counting_cubes",
