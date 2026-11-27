@@ -515,7 +515,7 @@ def calc_cell(text, q, num, tag='', cls='', avail=92.5, prompt=''):
         pr = f'<div class="cpr">{stars.group(1) + " " if stars else ""}{prompt}</div>'; band += 0 if prompt else 6; rows += 0 if prompt else 1
     else: pr = ''
     head = f'<span class="num">{num}</span>{tag}{pr}'
-    rows = max(rows, int((band + (4 if len(texts) > 1 else 0)) * 2.4 / sq) + 1)   # the band stays under 30% of the cell
+    rows = max(rows, int((band + (4 if len(texts) > 1 else 0)) * 2.6 / sq) + 1)   # the band stays under about 30% of the cell
     if len(texts) == 1:
         cq1 = ''.join(f'<p class="cq" style="font-size:{f:.2f}mm">{t}</p>' for t in (lines1 or texts))
         body = (f'<div class="cband{" ntag" if notag else ""}">{head}{cq1}</div><div class="cgrid"></div>')

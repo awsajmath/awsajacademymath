@@ -313,3 +313,6 @@ L["warm4"] = [
          strand="Tens and ones", when="last week", calc=False),
 ]
 L["student_intro"] = "In this lesson we will add more. We start with a group, add more and find how many now."
+
+# R7 (page cap: the last I Do is taught on the slides only)
+L["ido"][-1]["sheet"] = False
