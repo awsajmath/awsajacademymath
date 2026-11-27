@@ -203,6 +203,14 @@
 - [support] support cards on 22 problems + 4 warm4_guides; existing tools already pre-loaded with each problem's numbers (kept)
 - answers and picture counts recomputed: all correct. No CCSS gaps listed. slashcheck 0. audit 0, check_layout 0 FAIL (5 pages + 2 Extra).
 
+## G1_Find_a_third
+- [repeat] warm4 box 2 "Find a quarter of 8" (fractions = today's domain; what the lesson builds on) -> money "How much money? 10 dh, 10 dh, 1 dh" (21 dh); strands and warm tier2 updated
+- [repeat] exit 1 "Share 9 into 3 equal groups. Find a third of 9." = I Do 1 -> "Share 24 into 3 equal groups" (8); note and guide exits updated
+- [tools] exit problems had no tools -> equal groups / fraction bar with their numbers
+- [support] support cards on 22 problems + 4 warm4_guides; tools preloaded
+- practice level: 8 + 7, 70 − 40 at K/Y1 level (unchanged)
+- answers recomputed (2-step: 18 − 6 = 12): correct. No CCSS gaps listed. slashcheck 0. audit 0, check_layout 0 FAIL (5 pages + 2 Extra).
+
 # qw2 part03 log (G1, 27 Nov)
 
 ## G1_Interpret_pictograms_1_1
