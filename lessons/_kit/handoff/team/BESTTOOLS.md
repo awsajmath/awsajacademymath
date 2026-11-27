@@ -137,3 +137,7 @@ see THIS problem. For a planned tool, use the setup keys in its catalogue spec (
   countmat (one-to-one + how many), flashdots (subitising quick looks), storymat (act out number stories),
   matchline (one-to-one compare, more/fewer, towers/lengths), numeralwrite (number formation with amount), partmat.
 - Never choose abstract tools (column method, multiplication chart, coordinate grid) for PK/K.
+
+## Also fix while doing G1 (found 27 Nov)
+- G1 warm-up boxes that are NOT one grade lower (2-digit column add/subtract "last term": 65 − 23, 47 − 25, 58 − 23, 36 + 22; count on to 120): replace with K/early-G1 level items (within 10 / 20, count to 100 by 1s and 10s), update answers, guides and tools to match.
+- G1_Find_three_quarters: replace bare tool setups (e.g. {"k":"barmodel"} with no values) with problem-loaded ones.
