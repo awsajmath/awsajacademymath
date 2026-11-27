@@ -7,6 +7,17 @@ seesaw with an object and a tower of cubes in 5s. Year build yb52 (24 Nov)."""
 from defs._yb52 import (N, attach, finish_warm, guide, gd, finish, big, fr, pick, choices, TF, wq, Wm, nc, svg, labeled,
                         cube_scale, scales_ab, balance, thing, SC, CT, NT, CMP)
 from defs._yb38 import teen, domino, towers
+from defs.k_number_bonds_to_10 import wshapes
+from lessons import _gd as _gd0
+
+
+def pair(a, sa, b, sb, W_=290):
+    """two cube scales whose objects are drawn at their own sizes (a big light balloon beside a small heavy object)."""
+    return labeled([cube_scale(*a, s=sa, W_=W_, cube=26), cube_scale(*b, s=sb, W_=W_, cube=26)], gap=30)
+
+
+TW = lambda na, a, nb, b: {"k": "unitmeasure", "mode": "height", "items": [{"name": na, "len": a, "color": "red"}, {"name": nb, "len": b, "color": "blue"}],
+                           "unit": "cubes", "units": True}
 
 HL = choices(["heavier", "lighter"])
 WORDS = '<p class="frame">' + pick("heavy", "light", "large", "small") + '</p>'
@@ -23,8 +34,7 @@ def three(a, b, c, s=64):
 
 WARM4 = [
     Wm(wq("Add.", domino(3, 2), "3 + 2 = {B}"), "5", "3 + 2 = ___", "Add within 5", "fluency"),
-    Wm(wq("Circle the heavier one.", balance("melon", "clip", "left", s=70, W=300)) + choices(["melon", "clip"]), "melon",
-       "Which is heavier: the melon or the clip?", "Heavier and lighter", "last week"),
+    Wm(wq("Circle the triangle.", wshapes("circle", "tri", "square")), "the triangle (in the middle)", "Circle the triangle.", "Shape", "last term"),
     Wm(wq("Write the number.", teen(16, cell=30, gap=20), "{B}"), "16", "10 and 6 make ___", "Teen numbers", "last month"),
     Wm(wq("Find the difference.", towers(8, 5, s=24, nums=True), "{B}"), "3", "8 cubes and 5 cubes. The difference is ___.", "Difference", "last term"),
 ]
@@ -60,7 +70,7 @@ L = dict(
     ],
     wedo=[
         dict(prompt="Circle the heavier one.", svg=scales_ab(("car", 8), ("ball", 3)), work=choices(["car", "ball"]), a="the car"),
-        dict(prompt="Tiny says: “The balloon is heavier. It is bigger.” Circle True or False.", svg=scales_ab(("balloon", 2), ("apple", 5)),
+        dict(prompt="Tiny says: “The balloon is heavier. It is bigger.” Circle True or False.", svg=pair(("balloon", 2), 165, ("apple", 5), 55, W_=350),
              work=TF, a="False. 2 cubes is fewer: the balloon is lighter."),
         dict(prompt="Order from lightest to heaviest. Write the letters.", wide=True, svg=three(("pear", 4), ("apple", 5), ("crayon", 2)),
              work=fr("lightest {S} {S} {S} heaviest"), a="C, A, B"),
@@ -73,7 +83,7 @@ L = dict(
         dict(stars=1, prompt="Count the cubes.", svg=cube_scale("car", 7, lab=False), work=big("{B} cubes"), a="7"),
         dict(stars=2, prompt="The can is ___ than the bottle. Circle the word.", svg=scales_ab(("can", 3), ("bottle", 6)), work=HL, a="lighter"),
         dict(stars=2, prompt="How much heavier is the melon?", svg=scales_ab(("ball", 2), ("melon", 7)), work=big("7 − 2 = {B} cubes"), a="5"),
-        dict(stars=2, prompt="Tiny says: “The balloon is heavier. It is bigger.” Circle True or False.", svg=scales_ab(("balloon", 1), ("ball", 4)),
+        dict(stars=2, prompt="Tiny says: “The balloon is heavier. It is bigger.” Circle True or False.", svg=pair(("balloon", 1), 165, ("ball", 4), 55, W_=350),
              work=TF, a="False. The balloon is 1 cube; the ball is 4 cubes."),
         dict(stars=3, prompt="The pear is lighter than the orange. Draw cubes for the pear.",
              svg=labeled([cube_scale("orange", 6, s=80, W_=300), cube_scale("pear", None, s=80, W_=300)], gap=30), a="1 to 5 cubes (fewer than 6)"),
@@ -85,7 +95,7 @@ L = dict(
     ],
 )
 L["student_intro"] = "In this lesson we will measure mass in cubes. More cubes is heavier. Fewer cubes is lighter."
-finish_warm(L, WARM4, "Give cubes for boxes 1, 3 and 4; act out box 2 with a real heavy and light object.")
+finish_warm(L, WARM4, "Give cubes for boxes 1, 3 and 4; give real shapes to trace for box 2.")
 
 L["guide_src"] = "Guide D · WRM Y1 · Spring · Block 5 · Step 3 · Compare mass"
 L["guide_url"] = "https://drive.google.com/file/d/1I1Bzdtin239ojvrC8YaXJ4auOoApSvnb/view"
@@ -94,7 +104,7 @@ L["guide"] = guide(
     dnm="count the cubes, do not judge by size. Both objects must be measured in the same cubes. How much heavier is the difference: 9 − 3 = 6.",
     model="Two level scales side by side, each with a cube tower in 5s; stand the 2 towers next to each other to compare.",
     avoid="Grams and kilograms; comparing cubes with a different unit (bricks); guessing by size.",
-    strands=["add within 5 (fluency)", "heavier and lighter (last week)", "teen numbers (last month)", "difference (last term)"],
+    strands=["add within 5 (fluency)", "shape (last term)", "teen numbers (last month)", "difference (last term)"],
     checks=["Read a mass in cubes (apple = 6 cubes).", "Which is more, 5 or 8?", "Which side went down?"],
     gate="if a student cannot read a mass in cubes, stop: run the TA pre-teach (put cubes in the bucket one at a time until level, then count).",
     vocab=[("mass", "how heavy something is"), ("heavier", "more cubes"), ("lighter", "fewer cubes")],
@@ -129,18 +139,18 @@ attach(L, {
           "Frame: “The apple is 6 cubes.”", "Touch and count real cubes.", "Writing 5 (missed a cube). Response: “Touch each cube.”",
           tools=[SC(["apple"], ["cube"] * 6)], stuck="Gate: if reading cubes is not secure, run the TA pre-teach first."),
         N("In this problem we find the bigger number.", "8 comes after 5 when we count, so 8 is bigger.", ["Count to 8.", "Which comes later?", "Circle 8."],
-          "Frame: “8 is bigger than 5.”", "Build towers of 5 and 8 cubes.", "Circling 5. Response: “Which tower is taller?”", tools=[NT(0, 10)]),
+          "Frame: “8 is bigger than 5.”", "Build towers of 5 and 8 cubes.", "Circling 5. Response: “Which tower is taller?”", tools=[TW("5", 5, "8", 8)]),
         N("In this problem we find the heavier thing.", "The book side went down, so the book is heavier.", ["Find the lower side.", "Circle the book."],
-          "Frame: “The book is heavier.”", "Hold a book and a pencil.", "Circling the pencil. Response: “Heavier goes down.”", tools=[SC(["apple"], ["cube"])]),
+          "Frame: “The book is heavier.”", "Hold a book and a pencil.", "Circling the pencil. Response: “Heavier goes down.”", tools=[SC(["teddy"], ["leaf"])]),
     ],
     "ido": [
         N("In this problem we compare the apple and the orange.", "Apple 5 cubes, orange 7 cubes: 5 is fewer, so the apple is lighter.",
           ["Count the apple cubes: 5.", "Count the orange cubes: 7.", "5 is fewer.", "Circle lighter."], "Frame: “The apple is lighter than the orange.”",
           "Build towers of 5 and 7 cubes side by side.", "Circling heavier because the apple looks big. Response: “Count, do not look.”",
-          say="“Which number is more? So which is heavier?”", tools=[SC(["apple"], ["cube"] * 5), CT(7)]),
+          say="“Which number is more? So which is heavier?”", tools=[SC(["apple"], ["cube"] * 5), TW("apple", 5, "orange", 7)]),
         N("In this problem we find the heavier one.", "Pear 4 cubes, crayon 1 cube: 4 is more, so the pear is heavier.",
           ["Count each tower.", "4 is more than 1.", "Circle the pear."], "Frame: “The pear is heavier than the crayon.”",
-          "Real cubes: 4 and 1.", "Circling the crayon. Response: “Which has more cubes?”", tools=[CT(4)]),
+          "Real cubes: 4 and 1.", "Circling the crayon. Response: “Which has more cubes?”", tools=[TW("pear", 4, "crayon", 1)]),
         N("In this problem we find how much heavier.", "The book has 9 cubes, the ball 3: the extra cubes are the difference, 9 − 3 = 6.",
           ["Book 9, ball 3.", "Line up the towers.", "Count the extra: 6.", "9 − 3 = 6."], "Frame: “The book is 6 cubes heavier.”",
           "Towers of 9 and 3; cover the matching cubes.", "Adding: 12. Response: “How much heavier is the extra cubes.”",
@@ -148,45 +158,135 @@ attach(L, {
     ],
     "wedo": [
         N("In this problem we find the heavier one.", "Car 8, ball 3: 8 is more.", ["Count each tower.", "Circle the car."], "Partner says the stem.",
-          "Real cubes.", "Circling the ball. Response: “Which has more cubes?”", tools=[CT(8)]),
+          "Real cubes.", "Circling the ball. Response: “Which has more cubes?”", tools=[TW("car", 8, "ball", 3)]),
         N("In this problem Tiny thinks bigger is heavier.", "The balloon is 2 cubes and the apple 5: the balloon is lighter, even though it is bigger.",
           ["Count the balloon cubes: 2.", "Count the apple cubes: 5.", "Circle False."], "Frame: “False. The balloon is lighter.”",
-          "Hold a balloon and an apple.", "Circling True. Response: “Size is not mass. Count the cubes.”", tools=[SC(["ball"], ["apple"])]),
+          "Hold a balloon and an apple.", "Circling True. Response: “Size is not mass. Count the cubes.”", tools=[TW("balloon", 2, "apple", 5)]),
         N("In this problem we order 3 objects.", "Fewest cubes first: crayon 2, pear 4, apple 5.", ["Count each scale.", "Find the fewest: C.", "Then 4, then 5."],
           "Frame: “The crayon is the lightest.”", "Build 3 towers and line them up.", "Starting with the heaviest. Response: “Lightest first: fewest cubes.”",
-          tools=[CT(5)]),
+          tools=[{"k": "unitmeasure", "mode": "height", "items": [{"name": "A pear", "len": 4}, {"name": "B apple", "len": 5}, {"name": "C crayon", "len": 2}], "unit": "cubes", "units": True}]),
         N("In this problem we draw cubes for the ball.", "Heavier than 4 cubes means more than 4: 5, 6, 7 ... all work.",
           ["The apple is 4 cubes.", "The ball is heavier.", "Draw more than 4 cubes."], "Frame: “I drew ___ cubes. ___ is more than 4.”",
-          "Build 4 cubes, then add more.", "Drawing 4 or fewer. Response: “Heavier needs more cubes.”", tools=[CT(5)]),
+          "Build 4 cubes, then add more.", "Drawing 4 or fewer. Response: “Heavier needs more cubes.”", tools=[SC(["apple"], ["cube"] * 4)]),
     ],
     "youdo": [
         N("In this problem we find the heavier one.", "Apple 6, pear 2: 6 is more.", ["Count each tower.", "Circle the apple."], "Frame: “The apple is heavier.”",
-          "Real cubes.", "Circling the pear. Response: “Which has more cubes?”", tell="“More cubes is heavier.”", tools=[CT(6)]),
+          "Real cubes.", "Circling the pear. Response: “Which has more cubes?”", tell="“More cubes is heavier.”", tools=[TW("apple", 6, "pear", 2)]),
         N("In this problem we find the lighter one.", "Book 8, crayon 1: 1 is fewer.", ["Count each tower.", "Circle the crayon."], "Frame: “The crayon is lighter.”",
-          "Real cubes.", "Circling the book. Response: “Lighter: fewer cubes.”", tell="“Fewer cubes is lighter.”", tools=[CT(8)]),
+          "Real cubes.", "Circling the book. Response: “Lighter: fewer cubes.”", tell="“Fewer cubes is lighter.”", tools=[TW("book", 8, "crayon", 1)]),
         N("In this problem we count the cubes.", "The car balances 7 cubes: 5 and 2 more.", ["Count the tall tower: 5.", "Count on: 6, 7."],
           "Frame: “The car is 7 cubes.”", "Touch and count.", "Writing 5. Response: “Count both towers.”", tell="“Count every cube.”", tools=[CT(7)]),
         N("In this problem we complete a sentence.", "Can 3, bottle 6: the can is lighter.", ["Count each tower.", "3 is fewer.", "Circle lighter."],
           "Frame: “The can is lighter than the bottle.”", "Real cubes.", "Circling heavier. Response: “Which has fewer cubes?”",
-          tell="“Read the first object. Then compare.”", tools=[CT(6)]),
+          tell="“Read the first object. Then compare.”", tools=[TW("can", 3, "bottle", 6)]),
         N("In this problem we find how much heavier.", "Melon 7, ball 2: 7 − 2 = 5 extra cubes.", ["Melon 7, ball 2.", "Count the extra cubes: 5.", "Write 5."],
           "Frame: “The melon is 5 cubes heavier.”", "Towers of 7 and 2.", "Adding: 9. Response: “Count the extra cubes.”",
           tell="“How much heavier: take away.”", tools=[CMP(7, 2, "melon", "ball")]),
         N("In this problem Tiny thinks bigger is heavier.", "The balloon is 1 cube; the ball is 4: the balloon is lighter.", ["Count each tower.", "Circle False."],
           "Frame: “False. The ball is heavier.”", "Hold a balloon and a ball.", "Circling True. Response: “Count, do not look.”",
-          tell="“Bigger is not always heavier.”", tools=[SC(["ball"], ["cube"] * 4)]),
+          tell="“Bigger is not always heavier.”", tools=[TW("balloon", 1, "ball", 4)]),
         N("In this problem we draw cubes for the pear.", "Lighter than 6 means fewer than 6: 1, 2, 3, 4 or 5.", ["The orange is 6 cubes.", "The pear is lighter.", "Draw fewer than 6 cubes."],
           "Frame: “I drew ___ cubes. ___ is fewer than 6.”", "Build 6 cubes, take some away.", "Drawing 6 or more. Response: “Lighter: fewer cubes.”",
           tell="“There is more than 1 answer.”", reveals="Reasons about a possible mass. Skip if overloaded.", tools=[CT(6)]),
         N("In this problem we describe a crayon.", "A crayon is light and small: 2 words.", ["Read each word.", "Circle light.", "Circle small."],
           "Frame: “A crayon is light. It is small.”", "Hold a real crayon.", "Circling one word only. Response: “Check every word.”",
-          tell="“Circle ALL the words that fit.”", reveals="Describes mass and size. Skip if overloaded.", tools=[SC(["cube"], ["apple"])]),
+          tell="“Circle ALL the words that fit.”", reveals="Describes mass and size. Skip if overloaded.", tools=[SC(["cube"], ["apple"]), {"k": "objects", "kind": "cube", "n": 1}]),
     ],
     "exit": [
         N("In this problem we compare the ball and the book.", "Ball 4, book 8: the ball is lighter.", ["Count each tower.", "Circle lighter."],
-          "Read the sentence aloud.", "Read aloud; no prompting.", "Circling heavier. Note it.", reveals="Compares cube masses with the right word.", tools=[CT(8)]),
+          "Read the sentence aloud.", "Read aloud; no prompting.", "Circling heavier. Note it.", reveals="Compares cube masses with the right word.", tools=[TW("ball", 4, "book", 8)]),
         N("In this problem we find how much heavier the book is.", "8 − 4 = 4.", ["Book 8, ball 4.", "8 − 4 = 4."], "Read the question aloud.",
           "Read aloud.", "Writing 12. Note it for tomorrow.", reveals="Finds the difference.", tools=[CMP(8, 4, "book", "ball")]),
     ],
 })
 finish(L)
+
+
+# ---- 26 Nov additions: visual / concrete support card on every problem, warm-up teacher wording and tools
+def _cmp(na, a, nb, b, ask="heavier"):
+    """support card: compare 2 masses given in cubes."""
+    h, l = (na, nb) if a > b else (nb, na)
+    return dict(concrete=[f"Build a tower of {a} cubes for the {na} and {b} cubes for the {nb}.", "Stand the towers side by side.",
+                          f"The taller tower has more cubes: the {h} is heavier."],
+                visual=[f"Draw {a} squares in a tower and {b} squares in a tower.", "Match the squares across, 1 to 1.", f"The {l} has fewer: it is lighter."],
+                say=f"“{max(a, b)} is more than {min(a, b)}, so the {h} is heavier. The {l} is lighter.”",
+                ideas=f"Hold a real {na if na not in ('car',) else 'toy car'} and {nb} in two hands: which hand goes down?",
+                tools=[TW(na, a, nb, b)])
+
+
+def _diff(nh, a, nl, b):
+    """support card: how much heavier (a - b)."""
+    return dict(concrete=[f"Build towers of {a} and {b} cubes.", "Stand them side by side, bottoms level.", f"Count the cubes the short tower does not have: {a - b}."],
+                visual=[f"Draw {a} squares and {b} squares in 2 rows.", "Match them 1 to 1.", f"Count the squares with no partner: {a - b}."],
+                say=f"“The {nh} has {a - b} more cubes. {a} − {b} = {a - b}. It is {a - b} cubes heavier.”",
+                tools=[CMP(a, b, nh, nl), TW(nh, a, nl, b)])
+
+
+_SUP = {
+    "prereq": [
+        dict(concrete=["Put an apple on a balance. Add cubes 1 at a time.", "Stop when it is level.", "Count the cubes: 6."],
+             visual=["Touch each cube in the picture.", "Count 5 in the tall tower, then 6."], say="“The scale is level: the apple is the same as 6 cubes.”",
+             tools=[SC(["apple"], ["cube"] * 6)]),
+        dict(concrete=["Build towers of 5 and 8 cubes.", "Stand them side by side.", "The taller tower is 8."],
+             visual=["Draw a track 0 to 10.", "Ring 5 and 8. 8 is farther along."], say="“8 comes after 5. 8 is bigger.”", tools=[TW("5", 5, "8", 8)]),
+        dict(concrete=["Hold a book in one hand and a pencil in the other.", "Which hand feels pulled down?", "Put them on a balance: the book side goes down."],
+             visual=["Point to the low side of the scale.", "The low side is heavier: the book."], say="“The heavier side goes down.”",
+             tools=[SC(["teddy"], ["leaf"])]),
+    ],
+    "ido": [_cmp("apple", 5, "orange", 7), _cmp("pear", 4, "crayon", 1), _diff("book", 9, "ball", 3)],
+    "wedo": [_cmp("car", 8, "ball", 3),
+             dict(concrete=["Show a balloon and an apple.", "Build towers: balloon 2 cubes, apple 5 cubes.", "The apple tower is taller: the apple is heavier."],
+                  visual=["Draw 2 squares and 5 squares.", "2 is fewer: the balloon is lighter.", "Circle False."],
+                  say="“Big does not mean heavy. Count the cubes: 2 is fewer than 5.”", tools=[TW("balloon", 2, "apple", 5)]),
+             dict(concrete=["Build 3 towers: pear 4, apple 5, crayon 2.", "Line them up from shortest to tallest.", "Read the letters: C, A, B."],
+                  visual=["Write the cube numbers under A, B, C: 4, 5, 2.", "Order the numbers: 2, 4, 5.", "Write the letters in that order."],
+                  say="“Lightest first: fewest cubes. 2, then 4, then 5.”",
+                  tools=[{"k": "unitmeasure", "mode": "height", "items": [{"name": "A pear", "len": 4}, {"name": "B apple", "len": 5}, {"name": "C crayon", "len": 2}], "unit": "cubes", "units": True}]),
+             dict(concrete=["Build the apple tower: 4 cubes.", "Build a ball tower that is taller.", "Count it: 5 or more."],
+                  visual=["Draw 4 squares for the apple.", "Draw a taller tower for the ball.", "Count: more than 4."],
+                  say="“Heavier means more cubes. 5, 6 or 7 all work.”", tools=[SC(["apple"], ["cube"] * 4), TW("apple", 4, "ball", 5)])],
+    "youdo": [_cmp("apple", 6, "pear", 2), _cmp("book", 8, "crayon", 1),
+              dict(concrete=["Put a toy car on a balance. Add cubes until level.", "Count the cubes: 5 and 2 more.", "7 cubes."],
+                   visual=["Touch each cube: 5 in the tall tower.", "Count on: 6, 7."], say="“The car is the same as 7 cubes.”", tools=[SC(["car"], ["cube"] * 7)]),
+              _cmp("can", 3, "bottle", 6), _diff("melon", 7, "ball", 2),
+              dict(concrete=["Show a balloon and a ball.", "Build towers: balloon 1 cube, ball 4 cubes.", "The ball tower is taller: Tiny is wrong."],
+                   visual=["Draw 1 square and 4 squares.", "1 is fewer: the balloon is lighter."], say="“Bigger is not heavier. The balloon is 1 cube. The ball is 4.”",
+                   tools=[TW("balloon", 1, "ball", 4)]),
+              dict(concrete=["Build the orange tower: 6 cubes.", "Take some cubes away.", "Count what is left: any number 1 to 5 works."],
+                   visual=["Draw 6 squares for the orange.", "Draw a shorter tower for the pear."], say="“Lighter means fewer cubes. Fewer than 6.”",
+                   tools=[SC(["apple"], ["cube"] * 6), TW("orange", 6, "pear", 3)]),
+              dict(concrete=["Hold a real crayon. Is it heavy or light?", "Hold it next to a book. Is it large or small?", "Circle light and small."],
+                   visual=["Point to each word and the picture.", "Thumbs up for each word that fits."], say="“A crayon is light. It is small. 2 words fit.”",
+                   tools=[SC(["cube"], ["apple"])])],
+    "exit": [_cmp("ball", 4, "book", 8), _diff("book", 8, "ball", 4)],
+}
+for _sec, _lst in _SUP.items():
+    assert len(_lst) == len(L[_sec]), (_sec, len(_lst), len(L[_sec]))
+    for _p, _s in zip(L[_sec], _lst):
+        _p["guide"] = _p["guide"] + _gd0(support=_s)
+
+L["warm4_guides"] = [
+    _gd0(intro="In this box we add 3 and 2.", steps=["Count the dots on the left: 3.", "Count on the right dots: 4, 5.", "Write 5."],
+         point="Add means put together: 3 dots and 2 dots make 5 dots.", ell="Frame: “3 and 2 make 5.”", tier2="Count real counters: 3 and 2.",
+         watch="Writing 32 or 1. Response: “Count all the dots.”", tools=[{"k": "dotcards", "n": 5, "layout": "domino", "parts": [3, 2]}],
+         support=dict(concrete=["Put 3 red and 2 yellow counters on a ten frame.", "Count them all: 5."], visual=["Draw 3 dots and 2 dots.", "Count on from 3: 4, 5."],
+                      say="“3 and 2 more make 5.”", tools=[{"k": "tenframe", "count": 5}, {"k": "fingers", "n": 5}])),
+    _gd0(intro="In this box we find the triangle.", steps=["Look at each shape.", "Count the sides of the middle shape: 3.", "Circle the triangle."],
+         point="A triangle has 3 straight sides and 3 corners.", ell="Frame: “This is a triangle. It has 3 sides.”", tier2="Trace real shapes with a finger.",
+         watch="Circling the square. Response: “Count its sides: 4.”", tools=[{"k": "shapes2d", "shapes": ["circle", "triangle", "square"], "hideNames": True}],
+         support=dict(concrete=["Give a circle, triangle and square block.", "Trace each side with a finger and count.", "3 sides: the triangle."],
+                      visual=["Draw a dot on each side.", "3 dots: a triangle."], say="“A triangle has 3 sides.”",
+                      tools=[{"k": "shapes2d", "shapes": ["circle", "triangle", "square"], "show": ["sides"]}])),
+    _gd0(intro="In this box we make a teen number.", steps=["The full ten frame is 10.", "Count on the yellow: 11 ... 16.", "Write 16."],
+         point="16 is 10 and 6 more: a full ten and 6 ones.", ell="Frame: “10 and 6 make 16.”", tier2="Fill a ten frame, then add 6 counters.",
+         watch="Writing 61. Response: “Say it: sixteen. 1 ten first.”", tools=[{"k": "tenframe", "count": 10, "count2": 6}],
+         support=dict(concrete=["Fill a ten frame with 10 counters.", "Put 6 on a second frame.", "Say “10”, then count on: 11 to 16."],
+                      visual=["Draw a full frame and 6 dots.", "Write 10 and 6: 16."], say="“A full ten and 6 more is 16.”",
+                      tools=[{"k": "tenframe", "count": 10, "count2": 6}, {"k": "bundles", "tens": 1, "ones": 6}])),
+    _gd0(intro="In this box we find the difference between 8 and 5.", steps=["Count each tower: 8 and 5.", "Match the cubes across.", "Count the extra cubes: 3."],
+         point="The difference is how many more: the extra cubes on the taller tower.", ell="Frame: “8 is 3 more than 5.”", tier2="Build the 2 towers with real cubes.",
+         watch="Writing 13 (added). Response: “Count only the extra cubes.”", tools=[CMP(8, 5, "8", "5")],
+         support=dict(concrete=["Build towers of 8 and 5 cubes.", "Stand them side by side.", "Count the cubes above the short tower: 3."],
+                      visual=["Draw 8 dots and 5 dots in 2 rows.", "Match them. 3 dots have no partner."], say="“8 is 3 more than 5. The difference is 3.”",
+                      tools=[CMP(8, 5, "8", "5"), TW("8", 8, "5", 5)])),
+]

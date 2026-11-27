@@ -1,0 +1,27 @@
+# qw1 w2 QA log (27 Nov run: full review + 26 Nov additions)
+
+## K_1_more
+- [teacher-notes] We Do 4 steps: step 3 "4." rendered as an empty numbered step -> "Write 4."
+- [tools] Check A/C number tracks 0 to 10 generic -> track 2 to 5 with 5 hidden; track 1 to 6 marker 3. I Do 1 "cube n=5" (no such setup) -> ten frame 4 + track marker 4. Exit 1-2 had no tools -> ten frame 6; track 0 to 5
+- [support] support cards on 20 problems + 4 warm4_guides; tools preloaded with each problem's numbers
+- [practice-level] none needed (warm-ups have no operations)
+- note: We Do 4 is slides-only (renderer: Extra Practice PDF full); kept. 4 pages + Extra 2, audit 0, check_layout 0 FAIL.
+
+## K_Add_or_subtract_1_or_2
+- [other] Warm-up box 3 "Cross out 2. How many are left?" (7 − 2) practised today's skill (subtract 2) -> "Circle the biggest number: 6, 9, 3" (compare); warm_guide tier2 and Guide D rotate line updated
+- [repeat] We Do 1 Ron 6 − 2 repeated I Do 3 (6 − 2) -> Ron has 7 sweets, 7 − 2 = 5 (notes updated)
+- [repeat] You Do 5 "Circle 5. Draw 2 jumps forward" repeated You Do 3 (5 + 2) -> Circle 2, 2 + 2 = 4
+- [repeat] You Do 6 facts had 4 + 1 (= I Do 1, exit 1) and 2 + 2 -> 1 + 2, 5 − 1, 0 + 2, 3 − 2; answer text now in the same order as the boxes
+- [repeat] Exit 1 had 4 + 1 (I Do 1) and 5 − 2 (= exit 2, We Do 3) -> 2 + 1, 4 − 2, 3 − 3, 3 + 2; exit 2 Jo 5 − 2 -> Jo has 9 sweets, 9 − 2 = 7 (notes, Guide D exit list updated)
+- [tools] Check B track 1 to 10 -> 8 down to 5 with 5 hidden; Check C counters 8 -> rows of 5; quick-fact sets: generic 0 to 10 line -> 0 to 5
+- [support] support cards on 20 problems + 4 warm4_guides; tools preloaded
+- [practice-level] Warm-up 3 (7 − 2, today's skill) replaced as above; other warm-up items PK level
+- note: half-width number lines (I Do 2, We Do 2, You Do 1-2) are smallish but readable; making them wide breaks the K 4-page cap. Kept. 4 pages + Extra 2, audit 0, 0 FAIL.
+
+## K_Compare_mass
+- [other] Warm-up box 2 "Circle the heavier one" (balance) practised today's skill and repeated Check C -> "Circle the triangle" (shape, last term); Guide D rotate line and warm tier2 updated
+- [picture-mismatch] We Do 2 and You Do 6: Tiny says "The balloon ... is bigger" but the balloon was drawn about the size of the apple / ball -> local pair() draws the balloon big and the apple / ball small (same cube counts)
+- [tools] single-number counters (CT 4, 6, 7, 8 ...) and wrong scales (Check C apple/cube, We Do 2 ball/apple, You Do 6) -> cube towers with both objects' cube counts (unitmeasure height, items named), 3-tower order tool for We Do 3, balance with the apple's 4 cubes for We Do 4
+- [support] support cards on 20 problems + 4 warm4_guides; tools preloaded
+- [practice-level] warm-up ops are PK level (3 + 2, 8 − 5 difference with towers); none changed
+- 4 pages + Extra 2, audit 0, 0 FAIL.
