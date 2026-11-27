@@ -14,8 +14,8 @@ DBL = lambda c: svg.side_by_side(arr(2, c, r=15, gap=10), arr(4, c, r=15, gap=10
 TAB = lambda n, a2, a4, a8: table([f"{n} × 2", f"{n} × 4", f"{n} × 8"], [[a2, a4, a8]], cw=[170, 170, 170])
 
 WARM4 = [
-    calc("9 × 3 =", "27", "Multiply", "fluency"),
-    calc("40 ÷ 8 =", "5", "Divide by 8", "last week"),
+    calc("3 × 5 =", "15", "Multiply", "fluency"),
+    calc("30 ÷ 10 =", "3", "Divide by 10", "last week"),
     Wm(wq("Count the right angles in a square.", None, "{B} right angles"), "4", "A square has ___ right angles.", "Shape", "last month"),
     Wm(wq("Find the total.", coins_svg([25, 25, 10, 5], grade="Grade 2"), "{B} dh"), "65 dh", "Find the total: 25, 25, 10 and 5 dh.", "Money", "last term"),
 ]
@@ -53,10 +53,10 @@ L = dict(
     ],
     youdo=[
         dict(stars=1, prompt="Use 4 × 2 = 8. Double.", work=fr(SP.join(["4 × 4 = {B}", "4 × 8 = {B}"])), a="16; 32"),
-        dict(stars=1, prompt="Find the answers.", work=frs("6 × 4 =", "9 × 8 ="), a="24; 72"),
+        dict(stars=1, prompt="Find the answers.", work=frs("6 × 4 = {B}", "9 × 8 = {B}"), a="24; 72"),
         dict(stars=1, prompt="Complete the table.", svg=TAB(10, "20", "?", "?"), work=fr(SP.join(["10 × 4 = {B}", "10 × 8 = {B}"])), a="40; 80"),
         dict(stars=2, prompt="Which fact is double 6 × 4? Circle.", work=mc(["6 × 2", "6 × 8", "12 × 8", "6 × 6"]), a="b) 6 × 8"),
-        dict(stars=2, prompt="Write the missing numbers.", work=fr(SP.join(["{B} × 8 = 40", "8 × {B} = 64"])), a="5; 8"),
+        dict(stars=2, prompt="Write the missing numbers.", work=frs("{B} × 8 = 40", "8 × {B} = 64"), a="5; 8"),
         dict(stars=2, prompt="Circle True or False.", work=tf_rows("3 × 8 = 24", "7 × 4 = 24", "10 × 8 = 80"), a="True, False (28), True"),
         dict(stars=3, prompt="Stickers come in packs of 8. Sara buys 6 packs. She uses 20 stickers. How many stickers are left?",
              work=frs("6 × 8 = {B}", "{B} − 20 = {B} stickers"), a="48; 48 − 20 = 28 stickers", multistep=True),
@@ -77,7 +77,7 @@ L["guide"] = guide(
     dnm="double the ANSWER, keep the other number: 4 × 3 is double 2 × 3 (not double 4). ÷ 8 is halve 3 times.",
     model="An array that doubles (2 rows, then 4 rows, then 8 rows of the same number) and a × 2 / × 4 / × 8 table.",
     avoid="Teaching the 8s alone (the point is the link); doubling only twice for × 8; halving only twice for ÷ 8.",
-    strands=["multiply (fluency)", "divide by 8 (last week)", "right angles (last month)", "money (last term)"],
+    strands=["multiply (fluency)", "divide by 10 (last week)", "right angles (last month)", "money (last term)"],
     checks=["5 × 2 = 10.", "Double 6 = 12.", "3 × 4 = 12."],
     gate="if doubling numbers to 20 is not secure, practice doubles with cubes first (TA pre-teach).",
     vocab=[("double", "2 times as many"), ("halve", "split into 2 equal parts"), ("multiple", "a number in a times-table")],
@@ -160,3 +160,82 @@ attach(L, {
           "Writing 30. Note it.", reveals="× 8 is double 3 times."),
     ],
 })
+
+# ---------- qw3 (27 Nov): visual / concrete support card on every problem, warm-up guides, tools preloaded ----------
+from lessons import _gd as _g0  # noqa: E402
+
+
+def _S(c, v, s, *t, i=None):
+    d = dict(concrete=c, visual=v, say=s, tools=list(t))
+    if i: d["ideas"] = i
+    return d
+
+
+def _sup(L, sups):
+    for sec, lst in sups.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, s in zip(L[sec], lst):
+            kw = getattr(p.get("guide"), "kw", None)
+            if kw is not None:
+                kw = dict(kw); kw.setdefault("tools", s["tools"])
+                p["guide"] = _g0(**{**kw, "support": s})
+            else:
+                p["guide"] = p.get("guide", "") + _g0(support=s)
+
+
+def _dbl(n, upto=8):
+    """support card: n × 2, double for n × 4, double again for n × 8"""
+    steps = [f"Build 2 rows of {n} cubes: {2 * n}.", f"Copy the 2 rows: 4 rows of {n} = {4 * n}."]
+    if upto == 8: steps.append(f"Copy all 4 rows: 8 rows of {n} = {8 * n}.")
+    return _S(steps, [f"Draw 2 rows of {n} dots. Draw the same again under them.", "Each copy doubles the rows: the answer doubles too."],
+              f"“4 rows is 2 rows and 2 more rows, so {n} × 4 is double {n} × 2.”", ARR_T(upto, n), {"k": "multchart", "col": upto, "row": n})
+
+
+def _half3(n):
+    return _S([f"Count out {n} cubes. Split them into 2 equal piles: {n // 2}.", f"Split 1 pile again: {n // 4}. Split again: {n // 8}."],
+              [f"Draw a bar of {n}. Split it in 2, then 4, then 8 equal parts.", f"Each part is {n // 8}."], "“÷ 8 is halve 3 times, because 8 = 2 × 2 × 2.”", BAR_T(n, 8, n // 8))
+
+
+_sup(L, {
+    "prereq": [_S(["Make 5 pairs of cubes.", "Count in 2s."], ["Draw 5 groups of 2 dots."], "“5 groups of 2 is 10.”", EQG_T(5, 2)),
+               _S(["Make 6 cubes. Make 6 more.", "Count them all."], ["Draw 2 rows of 6 dots."], "“Double 6 is 6 and 6 more: 12.”", EQG_T(2, 6)),
+               _S(["Make 3 groups of 4 cubes.", "Count in 4s."], ["Draw 3 rows of 4 dots."], "“3 groups of 4 is 12.”", ARR_T(3, 4))],
+    "ido": [_dbl(3), _dbl(7)],
+    "wedo": [_dbl(5), _half3(48),
+             _S(["Make towers of 8 cubes. Count in 8s: 8, 16, 24, 32, 40.", "Is 16 a tower total? 20? 32? 36?"], ["Shade the 8s on a 100 square.", "Circle the shaded numbers."],
+                "“A multiple of 8 is a number we say when we count in 8s.”", {"k": "hundred", "multiples": 8, "window": [1, 40]})],
+    "youdo": [_dbl(4), _S(["6 × 4: build 2 rows of 6, copy: 24.", "9 × 8: build 2 rows of 9 (18), copy (36), copy again (72)."], ["Draw the arrays, doubling each time."],
+                          "“Start with × 2, then double.”", ARR_T(4, 6), ARR_T(8, 9)),
+              _dbl(10), _S(["Build 6 rows of 4 cubes.", "Copy every row: 6 rows of 8. That is double."], ["Draw 6 × 4 and 6 × 8 arrays side by side."], "“Double 1 number only: 4 becomes 8.”",
+                           ARR_T(6, 4), ARR_T(6, 8)),
+              _S(["Make towers of 8 until you have 40 cubes: count the towers.", "Make 8 towers of 8: count all the cubes."], ["Count in 8s on a number line to 40, then to 64."],
+                 "“How many 8s make 40? Count the jumps.”", {"k": "numberline", "from": 0, "to": 64, "step": 8, "labels": "all"}, MC_T(8)),
+              _S(["Build 3 × 8, 7 × 4 and 10 × 8 with cubes or use the arrays.", "Count each one. Does it match?"], ["Draw 7 × 4 as double 7 × 2: 14, 28."], "“Check each fact before you circle.”",
+                 ARR_T(3, 8), ARR_T(7, 4), ARR_T(10, 8)),
+              _S(["Make 6 packs of 8 cubes: 48.", "Take away 20 cubes (2 tens). Count what is left: 28."], ["Draw a bar of 6 parts of 8 = 48.", "Draw 20 taken away. 28 left."],
+                 "“First find all the stickers. Then take away the ones she used.”", EQG_T(6, 8), {"k": "barmodel", "mode": "partwhole", "whole": 48, "parts": [20, "?"], "answer": 28}),
+              _S(["Build 4 rows of 6: 24.", "Copy the 4 rows: 8 rows of 6 = 48."], ["Draw 4 × 6 and copy it.", "Double 24: 20 + 20 and 4 + 4 = 48."], "“8 × 6 is double 4 × 6. Double 24 is 48, not 46.”",
+                 ARR_T(4, 6), ARR_T(8, 6))],
+    "exit": [_dbl(6), _dbl(5)],
+})
+
+L["warm4_guides"] = [
+    gd(intro="We multiply by 5.", steps=["3 × 5 is 3 groups of 5.", "Count in 5s: 5, 10, 15.", "Write 15."],
+       point="Multiplying counts equal groups: 3 fives make 15.", ell="Frame: “3 groups of 5 is ___.”", tier2="Count in 5s on a hand.",
+       watch="Writing 8 (added). Response: “× means groups.”", tools=[{"k": "array", "rows": 3, "cols": 5, "showTotal": True}],
+       support=_S(["Make 3 towers of 5 cubes.", "Count in 5s."], ["Draw 3 rows of 5 dots."], "“3 groups of 5 is 15.”", EQG_T(3, 5))),
+    gd(intro="We divide by 10.", steps=["30 is 3 tens.", "How many 10s in 30? 3.", "Write 3."],
+       point="Dividing by 10 asks how many tens fit: 30 is 3 tens.", ell="Frame: “There are ___ tens in 30.”", tier2="Use 3 rods.",
+       watch="Writing 20 (subtracted). Response: “How many groups of 10?”", tools=[{"k": "equalgroups", "groups": 3, "each": 10, "total": 30}],
+       support=_S(["Count out 30 cubes. Make towers of 10.", "Count the towers: 3."], ["Draw 30 as 3 sticks of 10."], "“30 makes 3 groups of 10.”", {"k": "bundles", "tens": 3, "ones": 0})),
+    gd(intro="We count right angles.", steps=["Touch each corner of the square.", "Each corner is a square corner.", "4 right angles."],
+       point="A square has 4 square corners, and each square corner is a right angle.", ell="Frame: “A square has ___ right angles.”", tier2="Test the corners with a paper checker.",
+       watch="Writing 2. Response: “Test every corner.”", tools=[{"k": "shapes2d", "shape": "square", "show": ["angles"]}],
+       support=_S(["Hold a square card.", "Test each corner with a folded paper checker. Count: 4."], ["Draw a square. Mark each corner with the square symbol."], "“4 square corners: 4 right angles.”",
+                  {"k": "shapes2d", "shape": "square", "show": ["angles"]})),
+    gd(intro="We count coins.", steps=["25, 50.", "60.", "65."],
+       point="We add the value of each coin, biggest first.", ell="Frame: “There are ___ dirhams.”", tier2="Touch each coin and say the total so far.",
+       watch="Writing 4 (counted coins). Response: “What is each coin worth?”", tools=[{"k": "coins", "coins": [25, 25, 10, 5]}],
+       support=_S(["Lay out the coins, biggest first.", "Count on: 25, 50, 60, 65."], ["Draw a number line. Jump +25, +25, +10, +5."], "“We count the value: 65 dh.”",
+                  {"k": "numberline", "from": 0, "to": 65, "step": 5, "labels": "ends", "jumps": [[0, 25, "+25"], [25, 50, "+25"], [50, 60, "+10"], [60, 65, "+5"]]})),
+]

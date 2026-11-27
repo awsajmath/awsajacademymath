@@ -41,3 +41,9 @@
 - [teacher-notes] check A, B, C, We Do 4, You Do ★★/★★★ and the exit Point was only the sum ("4 tens is 40.", "★★ 12 − 10 = 2.", "2 stars and a half: 25.") -> says why (key, half the key, total = every row, difference = how many more)
 - [support] support cards on 15 problems + 4 warm4_guides; tools preloaded (picture graph with the lesson's values and key, number tracks, compare bars, clock 3:15 to 4:15, coins 25/25/10)
 - practice level OK (5 × 6, 45 + 30, 1 hour later, money). Answers all recomputed: correct. No CCSS gaps. audit 0, check_layout 0 FAIL (5/5 + 2 Extra).
+
+## G2_Measure_mass_in_kilograms_and_grams
+- [teacher-notes] youdo[0] Point "The arrow points to 2: 2 kg." -> says why (the numbers on this dial are kilograms)
+- [tools] youdo[2] (choose the unit), exit[0], exit[1] had no tools -> balance + grams dial; number line 1,000 to 2,000 in 100s + kg dial 1 kg 500 g; compare 900 and 1,000 + convert kg-g
+- [support] support cards on 20 problems + 4 warm4_guides; tools preloaded (kg / g dials at the problem's mass, number lines with the mark, share bars 1,000 ÷ 10 and ÷ 5)
+- practice level OK (5 × 4, 81 − 47, time, count in 100s). Answers and dial pointers recomputed: correct. No CCSS gaps. audit 0, check_layout 0 FAIL (5/5 + 2 Extra), nothing slides-only.

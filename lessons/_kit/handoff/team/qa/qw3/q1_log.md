@@ -61,3 +61,9 @@
 - [layout-fill] ten-frame pictures are small at shrink level 2 (I Do 2, You Do 4, Exit 1) -> not fixed: making them bigger breaks the 5-page cap
 - [support] support cards on 21 problems + 4 warm4_guides; tools preloaded (bundles n tens, 10 column, number lines in 10s with each range, hundred square multiples, coins 6 x 10 dh / 12 x 10 dh, clock 7:30, octagon vertices)
 - result: audit 0 missing, check_layout 0 FAIL (5 + 2 pages); import OK
+
+## G2_Multiply_by_8
+- [practice-level] warm-up box 2: count in 4s (4, 8, 12, ___, ___) -> count in 10s (30, 40, 50, ___, ___); warm tier 2 hint updated
+- [tools] check A (double 4) loaded 1 group of 8 -> 2 groups of 4; exits had no tools -> equal groups 7 x 8, array 9 x 8
+- [support] support cards on 21 problems + 4 warm4_guides; tools preloaded (equal groups g x 8, array g rows of 8, bar model, 8 column, column 47 + 35)
+- result: audit 0 missing, check_layout 0 FAIL (5 + 1 pages); import OK
