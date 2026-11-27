@@ -14,6 +14,20 @@ Files in this folder:
 
 ---
 
+## Tim's requirements (27 Nov) — apply to every unit test and diagnostic, whatever the item source
+1. **Every item carries its CCSS code** (shown in the teacher key and the data; on the student page only if Tim asks).
+   This includes any item adapted from White Rose material (see WRM_ASSESSMENTS_REVIEW.md).
+2. **Hit the CCSS**: every test covers its unit's CCSS standards, and only grade-appropriate CCSS content (e.g. no
+   decimals before G4, no percentages in K-G5). A build check lists each unit's standards and fails a test that misses
+   one or includes an off-grade standard.
+3. **Our lesson formatting**: big and spacious like the lesson sheets (one problem per cell, large pictures, landscape
+   answer boxes sized from the answer, digit strips for long numbers, graph-paper work areas for multi-step), not the
+   dense WRM page layout.
+4. **Very little language**: one short sentence per prompt, one command verb, word-bank words only, a picture or
+   model wherever possible; reading must not be the barrier.
+
+---
+
 ## 1. Unit progression map (PK-5)
 
 ### What a "unit" is
