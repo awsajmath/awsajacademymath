@@ -39,9 +39,9 @@ L = dict(
     ido=[
         dict(wide=True, prompt="Find the value of each interval.", svg=nl(0, 1000000, 10, labels="ends", hl=(0, 0)), work=fr(EACH), a="100,000",
              notes="Difference 1,000,000. Count the spaces: 10. 1,000,000 ÷ 10 = 100,000. The shaded space is one interval."),
-        dict(wide=True, prompt="What number is at the arrow?", svg=nl(200000, 400000, 10, labels="ends", arrows=(260000,)), work=frs(EACH, ARR), a="20,000; 260,000",
+        dict(wide=True, prompt="Write the number at the arrow.", svg=nl(200000, 400000, 10, labels="ends", arrows=(260000,)), work=frs(EACH, ARR), a="20,000; 260,000",
              notes="Difference 200,000. 10 intervals: 200,000 ÷ 10 = 20,000. Count up 3: 220,000, 240,000, 260,000."),
-        dict(wide=True, prompt="What number is at the arrow?", svg=nl(60000, 70000, 5, labels="ends", arrows=(64000,)), work=frs(EACH, ARR), a="2,000; 64,000",
+        dict(wide=True, prompt="Write the number at the arrow.", svg=nl(60000, 70000, 5, labels="ends", arrows=(64000,)), work=frs(EACH, ARR), a="2,000; 64,000",
              notes="Only 5 intervals. 10,000 ÷ 5 = 2,000. Count up 2: 62,000, 64,000."),
     ],
     wedo=[
@@ -52,14 +52,14 @@ L = dict(
         dict(wide=True, prompt="Tiny says: “The arrow points to 750,000.” Circle True or False. Explain.", svg=nl(0, 1000000, 5, labels="ends", arrows=(600000,)),
              work=TF + fr(ARR), a="False. 1,000,000 ÷ 5 = 200,000. The arrow is at 600,000.",
              notes="Tiny counted 4 marks between the ends. There are 5 spaces. Each is 200,000; 3 spaces is 600,000."),
-        dict(wide=True, prompt="What is the midpoint of 400,000 and 500,000? Circle it.", work=mc(["400,500", "450,000", "405,000"]), a="b) 450,000",
+        dict(wide=True, prompt="Circle the midpoint of 400,000 and 500,000.", work=mc(["400,500", "450,000", "405,000"]), a="b) 450,000",
              notes="The difference is 100,000. Half of 100,000 is 50,000. 400,000 + 50,000 = 450,000."),
     ],
     youdo=[
-        dict(stars=1, wide=True, prompt="What number is at the arrow?", svg=nl(0, 100000, 10, labels="ends", arrows=(70000,)), work=frs(EACH, ARR), a="10,000; 70,000"),
-        dict(stars=1, wide=True, prompt="What number is at the arrow?", svg=nl(0, 1000000, 10, labels="ends", arrows=(400000,)), work=fr(ARR), a="400,000"),
+        dict(stars=1, wide=True, prompt="Write the number at the arrow.", svg=nl(0, 100000, 10, labels="ends", arrows=(70000,)), work=frs(EACH, ARR), a="10,000; 70,000"),
+        dict(stars=1, wide=True, prompt="Write the number at the arrow.", svg=nl(0, 1000000, 10, labels="ends", arrows=(400000,)), work=fr(ARR), a="400,000"),
         dict(stars=1, wide=True, prompt="Label the marks.", svg=nl(500000, 600000, 10, labels="ends", boxes=(3, 7)), work="", a="530,000 and 570,000"),
-        dict(stars=2, wide=True, prompt="What number is at the arrow?", svg=nl(0, 1000000, 4, labels="ends", arrows=(750000,)), work=frs(EACH, ARR), a="250,000; 750,000"),
+        dict(stars=2, wide=True, prompt="Write the number at the arrow.", svg=nl(0, 1000000, 4, labels="ends", arrows=(750000,)), work=frs(EACH, ARR), a="250,000; 750,000"),
         dict(stars=2, wide=True, prompt="Draw an arrow at 550,000.", svg=W(nl(0, 1000000, 10, labels="ends")), work="", a="Arrow halfway between 500,000 and 600,000"),
         dict(stars=2, wide=True, prompt="Estimate the number at the arrow. Circle it.", svg=nl(200000, 300000, 10, labels="ends", arrows=(281000,)),
              work=mc(["220,000", "250,000", "280,000"]), a="c) 280,000"),
@@ -69,8 +69,8 @@ L = dict(
              work="", a="100,000"),
     ],
     exit=[
-        dict(wide=True, prompt="A line from 0 to 100,000 has 10 intervals.", svg=nl(0, 100000, 10, labels="ends"), work=fr(EACH), a="10,000"),
-        dict(wide=True, prompt="What number is at the arrow?", svg=nl(50000, 60000, 10, labels="ends", arrows=(53000,)), work=fr(ARR), a="53,000"),
+        dict(wide=True, prompt="Find the value of each interval.", svg=nl(0, 80000, 4, labels="ends"), work=fr(EACH), a="20,000"),
+        dict(wide=True, prompt="Write the number at the arrow.", svg=nl(50000, 60000, 10, labels="ends", arrows=(53000,)), work=fr(ARR), a="53,000"),
     ],
 )
 L["student_intro"] = "In this lesson we will read and place numbers on number lines to 1,000,000. We find what one interval is worth."
@@ -98,7 +98,7 @@ L["guide"] = guide(
     stuck="Use a 0 to 100 line counting in 10s first, then come back to the big line.",
     indep="Check every child's first ★ problem within 2 minutes. Read each line's end points aloud. Write the interval value before reading the arrow.",
     skip="Protect: find the interval, count up, read and label. Leave estimating and ★★★ (Ali, missing end) until reading marks is secure.",
-    exits=["0 to 100,000 in 10 intervals: 10,000 each.", "50,000 to 60,000: the arrow is at 53,000."],
+    exits=["0 to 80,000 in 4 intervals: 20,000 each.", "50,000 to 60,000: the arrow is at 53,000."],
     show="Show Tiny's line (0 to 1,000,000, 5 intervals, arrow on the 3rd mark). “Tiny says 750,000. What did Tiny count wrong?” (600,000.)",
     stems="“The difference is ___.” “There are ___ equal intervals.” “The number line counts up in ___.” “The midpoint is ___, so the arrow is about ___.”",
     support="Number lines, a 0 to 100 line, place value charts, division facts.",
@@ -113,12 +113,12 @@ L["learn_guide"] = gd(intro="In this part we learn 3 words: interval, end point 
 attach(L, {
     "prereq": [
         N("In this problem we divide by 10.", "Dividing by 10 moves each digit one place right: 10,000.", ["100,000 ÷ 10.", "Write 10,000."], "Frame: “100,000 ÷ 10 = 10,000.”",
-          "Place value chart.", "Writing 1,000. Response: “Count the zeros.”", tools=[{"k": "pvchart", "cols": ["HTh", "TTh", "Th", "H", "T", "O"], "digits": "100000"}],
+          "Place value chart.", "Writing 1,000. Response: “÷ 10 moves each digit 1 place right, not 2.”", tools=[{"k": "pvchart", "cols": ["HTh", "TTh", "Th", "H", "T", "O"], "digits": "100000"}],
           stuck="Gate: if these divisions are not secure, no interval can be found. Practise them first."),
         N("In this problem we halve 10,000.", "Half of 10 thousand is 5 thousand.", ["Half of 10 is 5.", "Write 5,000."], "Frame: “Half of 10,000 is 5,000.”", "Number line 0 to 10,000.",
           "Writing 500. Response: “10 thousand, half is 5 thousand.”", tools=[NL(0, 10000, 1000)]),
         N("In this problem we divide 1,000,000 by 10.", "Each digit moves one place right: 100,000.", ["1,000,000 ÷ 10.", "Write 100,000."],
-          "Frame: “1,000,000 ÷ 10 = 100,000.”", "Place value chart to M.", "Writing 10,000. Response: “Count the zeros: one fewer.”", tools=[NL(0, 1000000, 100000)]),
+          "Frame: “1,000,000 ÷ 10 = 100,000.”", "Place value chart to M.", "Writing 10,000. Response: “÷ 10: each digit moves 1 place right.”", tools=[NL(0, 1000000, 100000)]),
     ],
     "ido": [
         N("In this problem we find one interval.", "1,000,000 is shared equally between 10 spaces, so one space is 100,000.",
@@ -147,7 +147,7 @@ attach(L, {
         N("In this problem we read an arrow.", "100,000 ÷ 10 = 10,000. 7 intervals: 70,000.", ["Each interval: 10,000.", "Count 7.", "Write 70,000."], "Frame: “It counts up in 10,000s.”",
           "Count spaces with a finger.", "Writing 7,000. Response: “What is each worth?”", tell="“Find one interval first.”", tools=[NL(0, 100000, 10000)]),
         N("In this problem we read an arrow.", "1,000,000 ÷ 10 = 100,000. 4 intervals: 400,000.", ["Each: 100,000.", "Count 4.", "Write 400,000."], "Frame: “The arrow points to 400,000.”",
-          "Number line.", "Writing 40,000. Response: “Count the zeros.”", tell="“Read the end points first.”", tools=[NL(0, 1000000, 100000)]),
+          "Number line.", "Writing 40,000. Response: “Each interval is worth 100,000. 4 of them?”", tell="“Read the end points first.”", tools=[NL(0, 1000000, 100000)]),
         N("In this problem we label marks.", "100,000 ÷ 10 = 10,000. Mark 3: 530,000. Mark 7: 570,000.", ["Each: 10,000.", "Count 3: 530,000.", "Count 7: 570,000."],
           "Frame: “It counts up in 10,000s.”", "Write every mark lightly.", "Writing 503,000. Response: “What is each interval worth?”", tell="“Count the spaces from 500,000.”",
           tools=[NL(500000, 600000, 10000)]),
@@ -168,9 +168,85 @@ attach(L, {
           tell="“Count up in 20,000s.”", reveals="Works back from an interval. Skip if overloaded.", tools=[NL(0, 100000, 20000)]),
     ],
     "exit": [
-        N("In this problem we find one interval.", "100,000 ÷ 10 = 10,000.", ["Difference ÷ intervals."], "Read the question aloud.", "Read aloud; no prompting.",
-          "Dividing by 11. Note it.", reveals="Finds the interval value."),
+        N("In this problem we find one interval.", "80,000 ÷ 4 = 20,000.", ["Difference ÷ intervals."], "Read the question aloud.", "Read aloud; no prompting.",
+          "Dividing by 5 (marks). Note it.", reveals="Finds the interval value.", tools=[NL(0, 80000, 20000)]),
         N("In this problem we read an arrow.", "10,000 ÷ 10 = 1,000. 3 intervals: 53,000.", ["Each: 1,000.", "Count 3."], "Read the question aloud.", "Read aloud.",
-          "Writing 80,000. Note it.", reveals="Counts up to read a mark."),
+          "Writing 80,000. Note it.", reveals="Counts up to read a mark.", tools=[NL(50000, 60000, 1000)]),
     ],
 })
+
+
+# ---- 26 Nov: visual / concrete support card on every problem, warm-up wording + tools (def-only)
+from lessons import _gd as _gd0
+
+
+def SP(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def add_support(L, d):
+    for sec, lst in d.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, s in zip(L[sec], lst):
+            g = p.get("guide", "")
+            if "gsupport" not in g:
+                p["guide"] = g + _gd0(support=s)
+
+
+def RD(a, b, n, x=None, extra=""):
+    """support card: a line from a to b with n intervals (and an arrow at x)."""
+    step = (b - a) // n
+    tail = f" Count up to the arrow: {x:,}." if x is not None else ""
+    return SP([f"Lay a string or a strip of paper for the line from {a:,} to {b:,}.", f"Fold it into {n} equal parts and put a counter on each space.",
+               f"{b - a:,} shared into {n} equal parts: each part is {step:,}.{tail}{extra}"],
+              [f"Draw the line. Shade 1 space and write {step:,} inside.", f"Write the value under every mark: {', '.join(f'{a + i * step:,}' for i in range(1, min(n, 5)))}..."],
+              "“Count the spaces, not the marks. The whole difference is shared equally between the spaces.”",
+              [NL(a, b, step, **({"marks": [x]} if x is not None else {}))])
+
+
+add_support(L, {
+    "prereq": [
+        SP(["Put 1 counter in the hundred thousands of a place value chart (100,000).", "÷ 10: slide it 1 place right: 10,000."], ["Draw 100,000 as 10 equal bars.", "Each bar is 10,000."], "“÷ 10 makes it 10 times smaller.”",
+           [{"k": "pvchart", "cols": ["HTh", "TTh", "Th", "H", "T", "O"], "digits": "100000"}]),
+        SP(["Count out 10 thousand cubes (or 10 cards of 1,000).", "Share them into 2 equal groups: 5 each = 5,000."], ["Draw a 0 to 10,000 line.", "Mark the middle: 5,000."], "“Half of 10 thousands is 5 thousands.”", [NL(0, 10000, 1000, marks=[5000])]),
+        SP(["Put 1 counter in the millions column.", "÷ 10: slide it 1 place right: 100,000."], ["Draw 1,000,000 as 10 equal bars.", "Each bar is 100,000."], "“1 million shared into 10 equal parts.”", [NL(0, 1000000, 100000)]),
+    ],
+    "ido": [RD(0, 1000000, 10), RD(200000, 400000, 10, 260000), RD(60000, 70000, 5, 64000)],
+    "wedo": [RD(4000, 5000, 4, extra=" Write 4,250, 4,500, 4,750."),
+             SP(["Fold a paper strip from 30,000 to 40,000 in half: the fold is 35,000.", "Put the arrow's counter on the strip: almost on the fold."], ["Draw the line, mark the midpoint 35,000.", "The arrow is very near it: about 35,000."],
+                "“The midpoint helps us estimate.”", [NL(30000, 40000, 1000, marks=[35500])]),
+             RD(0, 1000000, 5, 600000, extra=" Tiny said 750,000: Tiny used 4 parts."),
+             SP(["Fold a 400,000 to 500,000 strip in half.", "The fold is 50,000 from each end: 450,000."], ["Draw the line; halve the difference 100,000: 50,000.", "400,000 + 50,000 = 450,000."], "“Halfway: half of the difference, added to the start.”",
+                [NL(400000, 500000, 10000, marks=[450000])])],
+    "youdo": [RD(0, 100000, 10, 70000), RD(0, 1000000, 10, 400000), RD(500000, 600000, 10, extra=" Mark 3 is 530,000; mark 7 is 570,000."), RD(0, 1000000, 4, 750000),
+              SP(["Label every 100,000 on a 0 to 1,000,000 line.", "Fold the 500,000 to 600,000 space in half: the fold is 550,000."], ["Draw the arrow halfway between 500,000 and 600,000."], "“550,000 is the midpoint of 500,000 and 600,000.”",
+                 [NL(0, 1000000, 100000, marks=[550000])]),
+              RD(200000, 300000, 10, 281000, extra=" 281,000 is just past 280,000: about 280,000."),
+              SP(["Fold a 1,000 to 2,000 strip in half.", "The fold is 500 from each end: 1,500."], ["Draw the line; halve 1,000: 500.", "1,000 + 500 = 1,500, not 1,005."], "“Half of 1,000 is 500, not 5.”", [NL(1000, 2000, 100, marks=[1500])]),
+              SP(["Lay 5 strips, each labeled 20,000, end to end from 0.", "Count along: 20,000, 40,000, 60,000, 80,000, 100,000."], ["Draw 5 equal jumps of 20,000.", "5 × 20,000 = 100,000."], "“5 spaces of 20,000 make the whole line.”",
+                 [NL(0, 100000, 20000, marks=[100000])])],
+    "exit": [RD(0, 80000, 4), RD(50000, 60000, 10, 53000)],
+})
+
+L["warm4_guides"] = [
+    _gd0(intro="In this box we multiply 9 × 7.", steps=["Find the 9 column on the multiplication chart.", "Read down to 7: 63.", "Write 63."],
+         point="9 × 7 is 1 seven less than 10 × 7 = 70: 63.", ell="Frame: “9 times 7 is ___.”", tier2="Use an array of 9 rows of 7.",
+         watch="Writing 56 or 72. Response: “10 × 7 = 70. Take away 7.”", tools=[{"k": "multchart", "col": 9, "hit": [7, 9]}],
+         support=SP(["Make 10 rows of 7 counters (70).", "Take 1 row away: 63."], ["Draw a 10 by 7 array, cross out 1 row."], "“9 sevens is 1 seven less than 70.”", [{"k": "array", "rows": 9, "cols": 7, "showTotal": True}])),
+    _gd0(intro="In this box we find 100 more than 83,950.", steps=["Find the hundreds digit: 9.", "1 more hundred makes 10 hundreds: exchange for 1 thousand.", "Write 84,050."],
+         point="10 hundreds make 1 thousand, so the thousands digit goes up and the hundreds digit becomes 0.", ell="Frame: “100 more than 83,950 is ___.”", tier2="Put 83,950 on a place value chart.",
+         watch="Writing 83,1050 or 83,050. Response: “10 hundreds: exchange for 1 thousand.”", tools=[{"k": "pvchart", "cols": ["TTh", "Th", "H", "T", "O"], "digits": 83950}],
+         support=SP(["Put 83,950 on a place value chart with counters.", "Add 1 hundred counter: 10 hundreds.", "Swap them for 1 thousand: 84,050."], ["Draw a number line 83,900 to 84,100.", "Jump +100 from 83,950."], "“10 hundreds make 1 thousand.”",
+                    [{"k": "pvchart", "cols": ["TTh", "Th", "H", "T", "O"], "digits": 83950}, NL(83900, 84100, 50, marks=[84050])])),
+    _gd0(intro="In this box we add 600 + 350.", steps=["Add the hundreds: 600 + 300 = 900.", "Add the 50: 950.", "Write 950."],
+         point="Adding hundreds to hundreds and tens to tens keeps each place right.", ell="Frame: “600 plus 350 is ___.”", tier2="Use hundred flats and ten rods.",
+         watch="Writing 9,050 or 410. Response: “Hundreds with hundreds.”", tools=[{"k": "column", "op": "+", "a": 600, "b": 350}],
+         support=SP(["Show 600 and 350 with hundred flats and ten rods.", "Count the flats: 9 hundreds. Rods: 5 tens. 950."], ["Draw a number line from 600: jump +300 to 900, +50 to 950."], "“Hundreds with hundreds, tens with tens.”",
+                    [NL(600, 1000, 50, marks=[950])])),
+    _gd0(intro="In this box we divide 36 ÷ 4.", steps=["Share 36 into 4 equal groups.", "Or: 4 × what = 36?", "Write 9."],
+         point="Division is sharing equally; 4 × 9 = 36, so each group has 9.", ell="Frame: “36 divided by 4 is ___.”", tier2="Share 36 counters into 4 groups.",
+         watch="Writing 8 or 32. Response: “Check: 4 × 9 = 36.”", tools=[{"k": "equalgroups", "groups": 4, "each": 9, "total": 36}],
+         support=SP(["Share 36 counters into 4 cups, 1 at a time.", "Count 1 cup: 9."], ["Draw 4 circles and share 36 dots.", "Or draw a 4 by 9 array."], "“Divide means share equally.”", [{"k": "equalgroups", "groups": 4, "each": 9, "total": 36}])),
+]

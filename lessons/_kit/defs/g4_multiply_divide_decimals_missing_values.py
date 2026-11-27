@@ -34,14 +34,14 @@ L = dict(
     warm4=[
         dict(q=calc("6 × 9 ="), a="54", slide="6 × 9 = ___", strand="Multiply", when="fluency", calc=True),
         dict(q=calc("4.3 × 10 ="), a="43", slide="4.3 × 10 = ___", strand="Decimals", when="last week", calc=True),
-        dict(q=calc("2,456 + 1,375 ="), a="3,831", slide="2,456 + 1,375 = ___", strand="Add", when="last month", calc=True),
+        dict(q=calc("456 + 375 ="), a="831", slide="456 + 375 = ___", strand="Add", when="last month", calc=True),
         dict(q=f'Circle the angle that is <b>less than</b> a right angle.{choices(["acute", "right", "obtuse"])}', a="acute",
              slide="Which angle is less than a right angle: acute, right or obtuse?", strand="Angles", when="last term", calc=False),
     ],
     prereq=[
-        dict(q=f'× 100: the digits move<br>how many places? Circle.{choices(["1", "2", "3"])}', a="2", slide="× 100: the digits move how many places? 1, 2 or 3?"),
-        dict(q=f'÷ 10: which way do the digits move? Circle.{choices(["left", "right"])}', a="right", slide="÷ 10: do the digits move left or right?"),
-        dict(q=f'What undoes × 100? Circle.{choices(["× 100", "÷ 100", "÷ 10"])}', a="÷ 100", slide="What undoes × 100? × 100, ÷ 100 or ÷ 10?"),
+        dict(q=f'Circle how many places the digits move for × 100.{choices(["1", "2", "3"])}', a="2", slide="× 100: circle how many places the digits move: 1, 2 or 3."),
+        dict(q=f'Circle which way the digits move for ÷ 10.{choices(["left", "right"])}', a="right", slide="÷ 10: circle which way the digits move: left or right."),
+        dict(q=f'Circle what undoes × 100.{choices(["× 100", "÷ 100", "÷ 10"])}', a="÷ 100", slide="Circle what undoes × 100: × 100, ÷ 100 or ÷ 10."),
     ],
     intro=dict(
         vocab=[("inverse", "the opposite operation: ÷ undoes ×"), ("place", "a column on the chart"),
@@ -57,13 +57,13 @@ L = dict(
         dict(wide=True, prompt="Find the missing number.", svg=pv_shift("6.2", 2, op="× ?"),
              work=fr(f"6.2 × {BOX} = 620"), a="100",
              notes="THINK ALOUD: “6 ones became 6 hundreds: 2 places left. Left is multiply. 2 places is 100.” CHECK: “6.2 × 100 = 620.” ✓"),
-        dict(wide=True, prompt="Ron divides a number by 10. He gets 4.32. Find his start number.",
+        dict(wide=True, prompt="Ron divides a number by 10. Ron gets 4.32. Find Ron's start number.",
              svg=chain([None, "4.32"], ["÷ 10"], fs=34, bh=90, gap=110, minw=120),
              work=fr(f"Start number: {BOX}"), a="43.2 (4.32 × 10)",
              notes="SAY: “The start is missing. Ron divided, so we do the inverse: multiply by 10.” 4.32 × 10 = 43.2. CHECK: “43.2 ÷ 10 = 4.32.” ✓ “Do not divide again.”"),
     ],
     wedo=[
-        dict(wide=True, prompt="Has the number been multiplied or divided? Circle. Then complete.", svg=pv_shift("27.5", -1, op="? 10"),
+        dict(wide=True, prompt="Circle multiplied or divided. Then complete.", svg=pv_shift("27.5", -1, op="? 10"),
              work=choices(["multiplied", "divided"]) + MOVE, a="divided. 1 place to the right.",
              notes="ASK: “Which way did the digits go?” Right. “Right means?” Divide. Partners say the stem."),
         dict(prompt="Find the missing numbers.", work=S("4.3 × □ = 4,300", "43 ÷ □ = 0.43"), a="1,000. 100.",
@@ -79,12 +79,12 @@ L = dict(
              a="1 place to the left. × 10."),
         dict(stars=1, prompt="Find the missing number.", work=fr(f"5.6 × {BOX} = 560"), a="100"),
         dict(stars=1, prompt="Find the missing number.", work=fr(f"72 ÷ {BOX} = 7.2"), a="10"),
-        dict(stars=2, prompt="Which number is missing? Circle it.", work=fr(f"{BOX} × 100 = 380") + mc(["38", "3.8", "0.38", "3,800"]),
+        dict(stars=2, prompt="Circle the missing number.", work=fr(f"{BOX} × 100 = 380") + mc(["38", "3.8", "0.38", "3,800"]),
              a="b) 3.8 (380 ÷ 100)"),
         dict(stars=2, prompt="Find the start numbers.", work=S("□ × 10 = 6.5", "□ ÷ 1,000 = 0.024"), a="0.65. 24."),
         dict(stars=2, prompt="Circle True or False for each one.", work=tf_rows("3.4 × 100 = 340", "9 ÷ 100 = 0.9", "0.5 × 1,000 = 500"),
              a="True. False (9 ÷ 100 = 0.09). True."),
-        dict(stars=3, prompt="Mo divides a number by 10. He gets 0.8. Mo says his start number was 0.08. Is Mo right? Explain.",
+        dict(stars=3, prompt="Mo divides a number by 10. Mo gets 0.8. Mo says the start number was 0.08. Circle Yes or No. Explain.",
              svg=svg.speech("Mo", "My start number was 0.08.", 260), work=yes_no() + fr(f"Start number: {BOX}") + lines(1),
              a="No. Mo divided again. The inverse of ÷ 10 is × 10: 0.8 × 10 = 8."),
         dict(stars=3, prompt="I think of a number. I multiply it by 1,000. Then I divide by 100. I get 37.2. Find my number.",
@@ -122,7 +122,7 @@ L["guide"] = {
     "Sheet": """<h4>Student sheet</h4><p>Page 1: the 4 warm-up boxes and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“The digits moved ___ places to the ___, so the number was ___ by ___.” “To find the start, I use the inverse.”</p><h4>Support</h4><p>Place value chart (thousands to thousandths), counters, a function machine card.</p>""",
 }
-L["warm_guide"] = warm_guide("Multiplication chart for box 1; place value chart for box 2; grid paper for box 3; a square corner (paper) for box 4.")
+L["warm_guide"] = warm_guide("Multiplication chart for box 1; place value chart for box 2; base-10 blocks for box 3; a square corner (paper) for box 4.")
 L["learn_guide"] = _gd(intro="In this part we learn 3 words: inverse, place and placeholder zero.",
                        point="The move shows the operation: left is ×, right is ÷; the number of places shows 10, 100 or 1,000. The inverse takes us back.",
                        ell="Pre-teach inverse with a gesture: walk forward, then walk back. Frame: “The inverse of × 10 is ÷ 10.”",
@@ -229,3 +229,80 @@ L["ido"][0]["svg"] = pv_shift("345", -2, op="÷ ?", **SM)
 L["ido"][1]["svg"] = pv_shift("6.2", 2, op="× ?", **SM)
 L["wedo"][0]["svg"] = pv_shift("27.5", -1, op="? 10", **SM)
 L["ido"].pop(0)  # reading the move is practised in We Do 1; 2 I Do keep 5 pages
+
+
+# ---- 26 Nov: visual / concrete support card on every problem, warm-up wording + tools (def-only)
+def SP(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def add_support(L, d):
+    for sec, lst in d.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, s in zip(L[sec], lst):
+            g = p.get("guide", "")
+            if "gsupport" not in g:
+                p["guide"] = g + _gd(support=s)
+
+
+def OPC(a, b, how, op, cols):
+    """support card: a missing operator from a to b."""
+    return SP([f"Put {a} on a place value chart with counters.", f"Slide the counters until the chart shows {b}: {how}.", f"Count the places: that names {op}."],
+              [f"Write {a} above {b} on one chart.", "Draw an arrow from one digit to the same digit below.", f"Count the columns it jumped: {op}."],
+              "“The same digits in new places. Left is greater: ×. Right is smaller: ÷.”", [PV(a, cols), PV(b, cols)])
+
+
+def INV(end, op, inv, start, cols):
+    """support card: a missing start number with the inverse."""
+    return SP([f"Put {end} on a place value chart with counters.", f"Do the inverse, {inv}: slide the counters back.", f"Read the start number: {start}.", f"Check: {start} {op} gives {end}."],
+              [f"Draw a function machine: ? → {op} → {end}.", f"Walk back along the arrow with {inv}: {start}."],
+              f"“To go back, we undo. The inverse of {op} is {inv}.”", [PV(end, cols), PV(start, cols)])
+
+
+add_support(L, {
+    "prereq": [
+        SP(["Put 1 counter in the ones on a place value chart.", "× 10: slide it 1 place left. × 10 again: 1 more place.", "× 100 is 2 slides: 2 places."], ["Draw 3 on a chart, then 300 below.", "Count the jumps: 2."], "“100 is 10 × 10, so 2 places.”", [PV("3", C[1:4]), PV("300", C[1:4])]),
+        SP(["Put 45 on a chart with counters.", "÷ 10 makes it smaller: slide the counters right: 4.5."], ["Draw 45 and 4.5 on one chart.", "Draw arrows to the right."], "“Smaller places are to the right.”", [PV("45", C[2:5]), PV("4.5", C[2:5])]),
+        SP(["Put 3 on a chart. × 100: slide 2 places left: 300.", "To get back to 3, slide 2 places right: ÷ 100."], ["Draw 3 → × 100 → 300.", "Draw the arrow back: ÷ 100."], "“Undo the same amount: 100.”", [PV("3", C[1:4]), PV("300", C[1:4])]),
+    ],
+    "ido": [OPC("6.2", "620", "the 6 slides from the ones to the hundreds", "2 places left, × 100", C[1:5]),
+            INV("4.32", "÷ 10", "× 10", "43.2", C[2:6])],
+    "wedo": [OPC("27.5", "2.75", "the 2 slides from the tens to the ones", "1 place right, ÷ 10", C[2:6]),
+             SP(["Put 4.3 on a chart; slide until it shows 4,300: 3 places left.", "Put 43 on a chart; slide until it shows 0.43: 2 places right."], ["Write each pair on one chart.", "Count the jumps: 3 left (× 1,000), 2 right (÷ 100)."],
+                "“Count the places, then say which way.”", [PV("4.3", C[:5]), PV("43", C[2:6])]),
+             INV("0.594", "÷ 100", "× 100", "59.4", C[2:7])],
+    "youdo": [OPC("8.1", "81", "the 8 slides from the ones to the tens", "1 place left, × 10", C[2:5]),
+              OPC("5.6", "560", "the 5 slides from the ones to the hundreds", "2 places left, × 100", C[1:5]),
+              OPC("72", "7.2", "the 7 slides from the tens to the ones", "1 place right, ÷ 10", C[2:5]),
+              INV("380", "× 100", "÷ 100", "3.8", C[1:5]),
+              SP(["Put 6.5 on a chart. Undo × 10 with ÷ 10: 0.65.", "Put 0.024 on a chart. Undo ÷ 1,000 with × 1,000: 24."], ["Draw 2 function machines.", "Walk back along each arrow with the inverse."], "“Undo, then check by going forward.”",
+                 [PV("6.5", C[2:6]), PV("0.024", C[3:7])]),
+              SP(["Do each line on a chart with counters.", "Compare the result with the given answer.", "9 ÷ 100: the 9 lands in the hundredths: 0.09."], ["Write each number on a chart and draw the arrows.", "Same as given: True. Different: False."],
+                 "“Count the places for each one.”", [PV("3.4", C[1:5]), PV("9", C[3:6]), PV("0.5", C[:5])]),
+              SP(["Put 37.2 on a chart.", "Undo ÷ 100 first: slide 2 places left: 3,720.", "Undo × 1,000: slide 3 places right: 3.72."], ["Draw the machine: ? → × 1,000 → ÷ 100 → 37.2.", "Walk back: × 100, then ÷ 1,000."],
+                 "“Work backwards: undo the last step first.”", [PV("37.2", C[:6]), PV("3.72", C[:6])])],
+    "exit": [OPC("7.7", "770", "the 7 slides from the ones to the hundreds", "2 places left, × 100", C[1:5]),
+             INV("0.95", "÷ 10", "× 10", "9.5", C[2:6])],
+})
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we multiply 6 × 9.", steps=["Find the 6 column on the multiplication chart.", "Read down to 9: 54.", "Write 54."],
+        point="6 × 9 is 1 six less than 6 × 10 = 60: 54.", ell="Frame: “6 times 9 is ___.”", tier2="Use an array of 6 rows of 9.",
+        watch="Writing 56 or 45. Response: “6 × 10 = 60. Take away 6.”", tools=[{"k": "multchart", "col": 6, "hit": [9, 6]}],
+        support=SP(["Make 6 rows of 10 counters (60).", "Take 1 counter off each row: 54."], ["Draw a 6 by 10 array, cross out the last column."], "“6 nines is 6 less than 6 tens.”", [{"k": "array", "rows": 6, "cols": 9, "showTotal": True}])),
+    _gd(intro="In this box we multiply 4.3 × 10.", steps=["Put 4.3 on a place value chart.", "× 10: every digit moves 1 place left.", "Read 43."],
+        point="× 10 makes every digit 10 times greater: 4 ones become 4 tens, 3 tenths become 3 ones. The point stays.", ell="Frame: “4.3 × 10 = ___.”", tier2="Slide counters on a chart.",
+        watch="Writing 4.30. Response: “Is 4.30 ten times greater? Move the digits.”", tools=[PV("4.3", C[2:5]), PV("43", C[2:5])],
+        support=SP(["Put 4.3 on a chart with counters.", "Slide each counter 1 place left: 43."], ["Draw arrows from each digit 1 place left."], "“The digits move, the point stays.”", [PV("4.3", C[2:5])])),
+    _gd(intro="In this box we add 456 + 375.", steps=["Ones: 6 + 5 = 11. Write 1, exchange 1 ten.", "Tens: 5 + 7 + 1 = 13. Write 3, exchange 1 hundred.", "Hundreds: 4 + 3 + 1 = 8. Write 831."],
+        point="10 ones make 1 ten and 10 tens make 1 hundred, so we exchange when a column has 10 or more.", ell="Frame: “456 plus 375 is ___.”", tier2="Use base-10 blocks.",
+        watch="Writing 7,131 (no exchange). Response: “11 ones: exchange 10 of them.”", tools=[{"k": "column", "op": "+", "a": 456, "b": 375}],
+        support=SP(["Build 456 and 375 with base 10.", "Swap 10 ones for 1 ten, 10 tens for 1 hundred.", "Count: 831."], ["Draw a number line from 456.", "Jump +300 to 756, +70 to 826, +5 to 831."], "“We exchange; we do not lose any.”",
+                   [{"k": "column", "op": "+", "a": 456, "b": 375}])),
+    _gd(intro="In this box we find the angle less than a right angle.", steps=["A right angle is a square corner.", "Smaller than a square corner: acute.", "Circle acute."],
+        point="Angles are named by how they compare with a right angle: less is acute, more is obtuse.", ell="Frame: “An acute angle is less than a right angle.”", tier2="Hold a paper square corner on each angle.",
+        watch="Circling obtuse. Response: “Is it smaller or bigger than the square corner?”", tools=[{"k": "angle", "deg": 45}],
+        support=SP(["Fold a paper square corner.", "Open 2 rulers to an angle that fits inside the corner: acute."], ["Draw a right angle.", "Draw a narrower angle inside it."], "“Smaller than a square corner is acute.”", [{"k": "angle", "deg": 45}])),
+]

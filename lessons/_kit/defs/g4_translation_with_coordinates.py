@@ -16,9 +16,9 @@ REC = [(1, 1), (4, 1), (4, 3), (1, 3)]
 
 WARM4 = [
     calc("7 × 9 =", "63", "Multiply", "fluency"),
-    Wm(wq("Write the coordinates of the point 6 across and 2 up.", None, "({B}, {B})"), "(6, 2)", "6 across, 2 up: coordinates?", "Coordinates", "last week"),
+    Wm(wq("Convert.", None, "3 m = {B} cm"), "300", "3 m = ___ cm", "Length", "last week"),
     Wm(wq("An angle is 35°. Circle its type.", None, None) + choices(["acute", "right", "obtuse"]), "acute", "35°: acute, right or obtuse?", "Angles", "last month"),
-    dict(q='<p class="big">2,406 × 3 =</p>', a="7,218", slide="2,406 × 3 = ___", strand="Multiply", when="last term", calc=True),
+    dict(q='<p class="big">23 × 4 =</p>', a="92", slide="23 × 4 = ___", strand="Multiply", when="last term", calc=True),
 ]
 
 L = dict(
@@ -81,7 +81,7 @@ L = dict(
     ],
 )
 L["student_intro"] = "In this lesson we will slide points and shapes on a grid. We will write the new coordinates."
-finish_warm(L, WARM4, "Give a coordinate grid for box 2, an angle card for box 3 and grid paper for box 4.")
+finish_warm(L, WARM4, "Give a meter stick for box 2, an angle card for box 3 and grid paper for box 4.")
 
 L["guide_src"] = "Guide D · WRM Y5 · Summer · Block 2 · Step 4 · Translation with coordinates"
 L["guide_url"] = "https://drive.google.com/file/d/1NxvIQRO-gsYNQwbfIBaE47HQzm7GVXnd/view"
@@ -90,7 +90,7 @@ L["guide"] = guide(
     dnm="Right and left go with x (the first number); up and down go with y. Count the jumps, not the start square. Every vertex of a shape moves the same way.",
     model="A first-quadrant grid with an orange arrow across and a green arrow up; then the same move as add or subtract without a grid.",
     avoid="Reflection and symmetry (next steps). Turning or flipping the shape. The add / subtract rule before grid counting is secure.",
-    strands=["multiply (fluency)", "coordinates (last week)", "angles (last month)", "multiply 4-digit numbers (last term)"],
+    strands=["multiply (fluency)", "length (last week)", "angles (last month)", "multiply (last term)"],
     checks=["Reads (4, 3) on a grid.", "A translation is a slide.", "Counts 4 squares from A to B."],
     gate="if students cannot plot (x, y) across first and then up, practise plotting before translating.",
     vocab=[("translate", "slide a shape: no turn, no flip"), ("x-coordinate", "the first number: how far across"), ("y-coordinate", "the second number: how far up")],
@@ -177,3 +177,120 @@ attach(L, {
           reveals="Left and down subtract."),
     ],
 })
+
+
+# ---------- QA qw5 b07 (27 Nov): tools pre-loaded, Visual / concrete support cards, warm-up teacher wording ----------
+from lessons import _gd as _gd0
+
+
+def _qa(p, tools, concrete, visual, say, ideas=None):
+    """this problem's pre-loaded tools first in its note, then the Visual / concrete support card."""
+    import re as _re
+    g = _re.sub(r'^<div class="gtools"[^>]*></div>', '', str(p.get("guide", "")))
+    p["guide"] = _gd0(tools=tools) + g + _gd0(support=dict(concrete=concrete, visual=visual, say=say, ideas=ideas, tools=tools))
+
+
+def _pt(x, y, dx, dy, xm=10, ym=10):
+    """support for translating (x, y) by dx right (negative: left) and dy up (negative: down)."""
+    h = f"{abs(dx)} {'right' if dx > 0 else 'left'}" if dx else ""
+    v = f"{abs(dy)} {'up' if dy > 0 else 'down'}" if dy else ""
+    route = ", ".join(t for t in (h, v) if t)
+    nx, ny = x + dx, y + dy
+    steps_c = [f"Put a counter on ({x}, {y}) on a grid mat."]
+    if dx: steps_c.append(f"Slide it {h}: count {abs(dx)} jumps. x is now {nx}.")
+    if dy: steps_c.append(f"Slide it {v}: count {abs(dy)} jumps. y is now {ny}.")
+    steps_c.append(f"Read the new point: ({nx}, {ny}).")
+    steps_v = [f"Draw an arrow {h} on the grid (orange)." if dx else "No move across: x stays the same.",
+               f"Draw an arrow {v} (green)." if dy else "No move up or down: y stays the same.",
+               f"Write x: {x} {'+' if dx >= 0 else '−'} {abs(dx)} = {nx}. Write y: {y} {'+' if dy >= 0 else '−'} {abs(dy)} = {ny}."]
+    tools = [{"k": "gridmap", "size": max(xm, ym, nx, ny) + 1 if max(xm, ym, nx, ny) < 15 else 15, "start": [x, y], "coords": True,
+              "mode": "arrows", "route": route, "goal": [nx, ny]}]
+    return (tools, steps_c, steps_v, "“Across changes x. Up or down changes y. Right and up add, left and down subtract.”")
+
+
+_SUP = {
+    "prereq": [
+        ([CG([(4, 3, "A")], 6, 6)], ["Put a counter on the grid at 0.", "Walk it 4 across, then 3 up.", "Say: across 4, up 3: (4, 3)."],
+         ["Trace a line from A down to the x-axis: 4.", "Trace a line from A across to the y-axis: 3.", "Write (4, 3)."],
+         "“Across first, then up.”"),
+        ([GM((2, 2), "3 right")], ["Put a book on the table.", "Slide it without turning it.", "Compare: a flip turns it over, a turn spins it."],
+         ["Draw a shape and the same shape a little to the right.", "Draw an arrow between them.", "Same size, same way up: a slide."],
+         "“A translation is a slide. The shape does not turn or flip.”"),
+        ([CG([(2, 3, "A"), (6, 3, "B")], 8, 5)], ["Put a counter on A.", "Hop it along the line to B, counting each hop.", "4 hops."],
+         ["Draw jump arcs from A to B on the line.", "Count the arcs: 4.", "Do not count the start dot."],
+         "“We count the jumps, not the dots.”"),
+    ],
+    "ido": [_pt(1, 4, 4, 0, 8, 6), _pt(9, 6, 1, 2, 12, 10),
+            ([CG([(1, 1), (4, 1), (4, 3), (1, 3)], 10, 9), GM((1, 1), "3 right, 5 up")],
+             ["Cut out a paper rectangle the same size.", "Put it on the grid. Slide it 3 right, then 5 up.", "Read each corner: (4, 6), (7, 6), (7, 8), (4, 8)."],
+             ["Move 1 vertex: (1, 1) to (4, 6).", "Move the other 3 the same way.", "Join the 4 new points."],
+             "“Every vertex moves 3 right and 5 up. The shape stays the same.”")],
+    "wedo": [_pt(9, 6, -1, -2), _pt(2, 7, 4, -3),
+             ([GM((3, 2), "4 right"), CG([(3, 2, ""), (7, 2, ""), (3, 6, "")], 10, 8)],
+              ["Put a counter on (3, 2).", "Slide it 4 right: (7, 2).", "Tiny's point (3, 6) is 4 up, not 4 right."],
+              ["Mark (3, 2), (7, 2) and (3, 6) on a grid.", "Draw the arrow 4 right.", "It ends at (7, 2): False."],
+              "“Right changes x. Tiny changed y.”"),
+             ([{"k": "gridmap", "size": 10, "start": [8, 9], "coords": True, "mode": "arrows", "route": "5 left, 2 down", "goal": [3, 7]}],
+              ["Put a counter on (8, 9).", "Undo the move: slide it 5 left and 2 down.", "It lands on (3, 7)."],
+              ["Draw (8, 9) on a grid.", "Draw arrows the opposite way: 5 left, 2 down.", "Check: (3, 7) + 5 right, 2 up = (8, 9)."],
+              "“To go back, do the opposite move: left instead of right, down instead of up.”")],
+    "youdo": [_pt(2, 3, 3, 0), _pt(6, 7, 0, -2),
+              ([CG([(1, 2), (3, 2), (1, 5)], 10, 6), GM((1, 2), "4 right")],
+               ["Cut out a paper triangle the same size.", "Slide it 4 right on the grid.", "Read each corner: (5, 2), (7, 2), (5, 5)."],
+               ["Move each vertex 4 right.", "Mark the 3 new points.", "Join them with a ruler."],
+               "“Every vertex moves 4 right. y stays the same.”"),
+              _pt(4, 5, -2, 3),
+              ([{"k": "numberline", "from": 10, "to": 30, "step": 1, "labels": [10, 15, 20, 25, 30], "jumps": [[15, 25, "+ 10"]]},
+                {"k": "numberline", "from": 10, "to": 25, "step": 1, "labels": [10, 15, 20, 25], "jumps": [[20, 15, "− 5"]]}],
+               ["Write x = 15 and y = 20 on 2 cards.", "Right 10: count on 10 from 15 on a number line: 25.", "Down 5: count back 5 from 20: 15."],
+               ["Draw an x number line: jump + 10 from 15 to 25.", "Draw a y number line: jump − 5 from 20 to 15.", "Write (25, 15)."],
+               "“No grid: right adds to x, down subtracts from y.”"),
+              ([CG([(2, 3, "A"), (6, 5, "B")], 8, 6), GM((2, 3), "4 right, 2 up")],
+               ["Put a counter on A.", "Slide it across to under B: count 4.", "Slide it up to B: count 2."],
+               ["Draw an orange arrow across from A.", "Draw a green arrow up to B.", "Write 4 right and 2 up."],
+               "“Across first, then up.”"),
+              ([CG([(2, 1), (6, 1), (6, 4), (2, 4)], 10, 10), GM((2, 1), "3 right, 4 up")],
+               ["Make the rectangle with a paper cutout on a grid.", "Slide it 3 right and 4 up.", "Read the 4 corners."],
+               ["Make a table: old x, new x, old y, new y.", "Add 3 to each x. Add 4 to each y.", "(5, 5), (9, 5), (9, 8), (5, 8)."],
+               "“Same move for every vertex.”"),
+              _pt(3, 8, 5, 0, 10, 10)],
+    "exit": [_pt(5, 3, 2, 4), _pt(8, 6, -3, -5)],
+}
+for _k, _rows in _SUP.items():
+    for _p_, (_t, _c, _v, _s) in zip(L[_k], _rows):
+        _qa(_p_, _t, _c, _v, _s)
+
+L["warm4_guides"] = [
+    _gd0(intro="In this box we recall a multiplication fact.", steps=["Read 7 × 9.", "Use 7 × 10 = 70, then take away 7.", "Write 63."],
+         point="7 groups of 9 is 7 groups of 10 take away 7 ones: 70 − 7 = 63.",
+         ell="Frame: “7 times 9 is ___.”", tier2="Multiplication chart: column 9, down to row 7.",
+         watch="Writing 56 or 72. Response: “7 tens is 70. Take away 7.”", tools=[{"k": "multchart", "col": 9, "row": 7}],
+         support=dict(concrete=["Make 7 rows of 10 cubes: 70.", "Take 1 cube off each row.", "Count: 63."],
+                      visual=["Draw a 7 by 10 array.", "Cross out the last column.", "70 − 7 = 63."],
+                      say="“9 is 1 less than 10, so 7 × 9 is 7 less than 70.”", tools=[{"k": "array", "rows": 7, "cols": 9, "showTotal": True}])),
+    _gd0(intro="In this box we convert meters to centimeters.", steps=["1 m = 100 cm.", "3 m = 3 × 100 cm.", "Write 300."],
+         point="A centimeter is much smaller than a meter: 100 centimeters make 1 meter.",
+         ell="Frame: “3 meters equal ___ centimeters.”", tier2="Meter stick with centimeters marked.",
+         watch="Writing 30 or 3,000. Response: “1 meter is 100 cm. How many meters?”", tools=[{"k": "convert", "pair": "m-cm", "rows": [1, 2, 3]}],
+         support=dict(concrete=["Lay 3 meter sticks end to end.", "Each stick is 100 cm.", "Count in 100s: 300 cm."],
+                      visual=["Draw 3 bars, each 100 cm.", "Add: 100 + 100 + 100.", "300 cm."],
+                      say="“Each meter is 100 centimeters.”", tools=[{"k": "convert", "pair": "m-cm", "rows": [1, 2, 3]}])),
+    _gd0(intro="In this box we name an angle.", steps=["A right angle is 90°.", "35° is less than 90°.", "Circle acute."],
+         point="An acute angle is less than a right angle (90°); 35° is much smaller.",
+         ell="Frame: “35° is acute because it is less than 90°.”", tier2="A paper right-angle corner to compare.",
+         watch="Circling obtuse. Response: “Is 35 more or less than 90?”", tools=[{"k": "angle", "deg": 35}],
+         support=dict(concrete=["Make 35° with 2 straws or the angle maker.", "Hold a paper corner (90°) on it.", "The angle is inside the corner: acute."],
+                      visual=["Draw a right angle and a 35° angle.", "Compare the openings.", "35° is smaller: acute."],
+                      say="“Smaller than a right angle is acute.”", tools=[{"k": "protractor", "deg": 35, "protractor": True}])),
+    _gd0(intro="In this box we multiply a 2-digit number.", steps=["Split 23 into 20 and 3.", "20 × 4 = 80. 3 × 4 = 12.", "80 + 12 = 92."],
+         point="We multiply the tens and the ones, then add the parts.",
+         ell="Frame: “23 times 4 is ___.”", tier2="Grid paper; place value counters.",
+         watch="Writing 812 (writing 80 and 12 side by side). Response: “Add the parts: 80 + 12.”",
+         tools=[{"k": "column", "op": "×", "a": "23", "b": "4"}],
+         support=dict(concrete=["Make 23 with place value counters 4 times.", "Count the tens: 8 tens = 80. Count the ones: 12.", "80 + 12 = 92."],
+                      visual=["Draw an array 4 rows of 23, split into 20 and 3.", "20 × 4 = 80, 3 × 4 = 12.", "Add: 92."],
+                      say="“4 groups of 23: 4 groups of 20 and 4 groups of 3.”",
+                      tools=[{"k": "equalgroups", "groups": 4, "each": 23, "total": 92}])),
+]
+for _w, _g in zip(L["warm4"], L["warm4_guides"]):   # render_site.py reads each warm-up box's note from warm4[i]["guide"]
+    _w["guide"] = _g

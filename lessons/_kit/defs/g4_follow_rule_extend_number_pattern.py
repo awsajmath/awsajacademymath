@@ -31,7 +31,7 @@ L = dict(
              high=dict(q=f'Write quarter to 9 in digits.<p class="big">{SBOX}</p>', a="8:45", slide="Write quarter to 9 in digits. ___")),
     ],
     prereq=[
-        dict(q=f'Count in 5s. {T(["15", "20", None, None], cw=60, ch=54, fs=26)}', a="25, 30", slide="Count in 5s: 15, 20, ___, ___"),
+        dict(q=f'Count in 5s. Write the next 2 numbers. {T(["15", "20", None, None], cw=60, ch=54, fs=26)}', a="25, 30", slide="Count in 5s: 15, 20, ___, ___"),
         dict(q=f'<p class="big">47 + 6 = {SBOX}</p>', a="53", slide="47 + 6 = ___"),
         dict(q=f'<p class="big">60 − 8 = {SBOX}</p>', a="52", slide="60 − 8 = ___"),
     ],
@@ -58,7 +58,7 @@ L = dict(
              notes="ASK: 'Which digit changes when we subtract 10?' (The tens.) 40, 30, 20."),
         dict(prompt="Find the rule. Then extend the pattern.", svg=T(["27", "25", "23", "21", None, None], rules=[None, None, None, "", ""], cw=66), a="Rule: subtract 2. 19, 17",
              notes="ASK: 'What happens from 27 to 25?' (− 2.) 'And 25 to 23?' (− 2.) 'Same every time: the rule is subtract 2.' 21 − 2 = 19, 19 − 2 = 17."),
-        dict(prompt="Tiny says, “The rule is add 5: 5, 10, 15, 21.” What is the mistake?", svg=T(["5", "10", "15", "21"], rule="+ 5", cw=72),
+        dict(prompt="Tiny says, “The rule is add 5: 5, 10, 15, 21.” Circle the wrong jump. Complete.", svg=T(["5", "10", "15", "21"], rule="+ 5", cw=72),
              work=choices(["5 to 10", "10 to 15", "15 to 21"]) + f'<p class="frame">The 4th number should be {BOX}</p>', a="The jump from 15 to 21 is + 6. The 4th number should be 20.",
              notes="Check each jump aloud: 5 to 10 (+ 5), 10 to 15 (+ 5), 15 to 21 (+ 6!). Circle 15 to 21. SAY: 'Check every jump is the rule. 15 + 5 = 20, so the 4th number should be 20.'"),
     ],
@@ -231,12 +231,12 @@ L["youdo"][7]["prompt"] = "A pattern starts at 7. The rule is add 4. Will 30 be 
 upgrade28(L,
     warm4=[
         Wm(calc("6 × 8 ="), "48", "6 × 8 = ___", "Times facts", "fluency", calc=True),
-        Wm(calc("52 × 100 ="), "5,200", "52 × 100 = ___", "Multiply by 100", "last week", calc=True),
+        Wm(f'A rectangle is 6 cm long and 4 cm wide. Find the perimeter.{fr("{B} cm")}', "20 cm", "A rectangle is 6 cm by 4 cm. Find the perimeter.", "Perimeter", "last week"),
         Wm(f'Round 4,682 to the nearest 1,000.{fr("{B}")}', "5,000", "Round 4,682 to the nearest 1,000.", "Rounding", "last month"),
         Wm(f'Write quarter to 9 in digits.{fr("{B}")}', "8:45", "Write quarter to 9 in digits.", "Time", "last term"),
     ],
     student_intro="In this lesson we will follow a rule. We start at the first number and do the rule each time.",
-    warm_tier2="Multiplication chart for box 1; place value chart for box 2; number line for box 3; a clock for box 4.",
+    warm_tier2="Multiplication chart for box 1; squared paper for box 2; number line for box 3; a clock for box 4.",
     intros=dict(
         prereq=["In this problem we count in 5s.", "In this problem we add 6 to 47.", "In this problem we subtract 8 from 60."],
         ido=["In this problem we add 2 each time from 6.", "In this problem we subtract 4 each time from 71.", "In this problem we multiply by 2 each time from 3."],
@@ -254,3 +254,61 @@ upgrade28(L,
                [JL(7, 4, 6, 5, 32), {"k": "hundred", "shade": [7, 11, 15, 19, 23, 27, 31], "window": [1, 40]}]],
         exit=[[JL(9, 6, 4, 5, 35)], [JL(50, -4, 4, 30, 52)]]))
 fillpics(L)
+
+
+# ---------- QA qw5 b03 (27 Nov): Visual / concrete support card on every problem, warm-up notes + tools (Tim, 25 Nov 1-3)
+def SP(concrete, visual, say, tools):
+    return dict(concrete=concrete, visual=visual, say=say, tools=tools)
+
+
+def HOP(start, step, n, lo, hi, why=None):
+    """support card for an add / subtract rule: hop a counter on a floor or table number line."""
+    nums = [start + step * i for i in range(n + 1)]
+    sgn = "+" if step > 0 else "−"
+    return SP([f"Put a counter on {start} on a number line.", f"Hop {sgn} {abs(step)} each time. Say each landing number.", "Write each one in the next box."],
+              [f"Draw {n} hops of {sgn} {abs(step)} from {start}.", "Land on " + ", ".join(map(str, nums[1:])) + "."],
+              why or f"“The rule is the same every hop: {sgn} {abs(step)} from the last number.”", [JL(start, step, n, lo, hi)])
+
+
+SUPP = {
+    "prereq": [HOP(15, 5, 2, 10, 35, "“Count in 5s: each jump is 5.”"),
+               SP(["Make 47 with 4 tens and 7 ones. Add 6 ones.", "13 ones: exchange 10 for 1 ten. 53."], ["Number line: 47 + 3 = 50, + 3 = 53."], "“Make 50 first, then add the rest.”", [JL(47, 3, 2, 45, 55), {"k": "pvchart", "digits": 47, "cols": ["T", "O"]}]),
+               SP(["Make 60 with 6 tens. Exchange 1 ten for 10 ones.", "Take 8 ones: 52."], ["Number line: count back 8 from 60."], "“60 take away 8 is 52.”", [JL(60, -8, 1, 50, 62), {"k": "pvchart", "digits": 60, "cols": ["T", "O"]}])],
+    "ido": [HOP(6, 2, 5, 4, 18), HOP(71, -4, 4, 50, 72, "“Subtract makes the numbers smaller: − 4 every hop.”"),
+            SP(["Make 3 counters. Double: put the same again: 6.", "Double 6: 12. Double 12: 24. Double 24: 48."], ["Draw bars that double: 3, 6, 12, 24, 48."], "“× 2 is the same rule, but the jumps get bigger.”", [RT("× 2", (3, 6, 12, 24)), {"k": "counters", "n": 12}])],
+    "wedo": [HOP(18, 8, 5, 15, 60), HOP(60, -10, 4, 10, 60, "“− 10: the tens digit goes down by 1.”"),
+             SP(["Put counters on 27, 25, 23, 21 on a number line.", "Count the gap each time: 2 back."], ["Write − 2 on each arc.", "Hop on: 19, 17."], "“Find the jump, check it every time, then use it.”", [JL(27, -2, 5, 15, 28)]),
+             SP(["Hop + 5 from 5 on a number line: 10, 15, 20.", "Put a red counter on 21: it is not a landing."], ["Write the jump on each arc: 5, 5, 6.", "The 6 is wrong: 15 + 5 = 20."], "“Check every jump against the rule.”", [JL(5, 5, 3, 0, 25)])],
+    "youdo": [HOP(5, 5, 4, 0, 30), HOP(40, -2, 3, 30, 42, "“The 4th number is 3 hops from 40.”"), HOP(12, 2, 4, 10, 22), HOP(77, -7, 4, 45, 80, "“− 7 each time: the 7s backwards.”"),
+              SP(["Put counters on 3, 6, 9, 12 on a number line.", "Each gap is 3: hop on to 15, 18."], ["Write + 3 on each arc. Draw 2 more hops."], "“Find the jump, then keep going.”", [JL(3, 3, 5, 0, 20)]),
+              SP(["Hop each pattern on a number line.", "Put a red counter where a hop is the wrong size."], ["Write the jump on each arc: 30 to 27 is 3, 27 to 23 is 4."], "“One wrong jump makes it False.”", [JL(30, -3, 3, 18, 32), RT("× 2", (1, 2, 4, 8))]),
+              SP(["Put counters on 48 and 45: the gap is 3.", "Hop back 3 from 45: 42, 39, 36, 33."], ["Draw − 3 hops from 48 to 33. Fill the gaps."], "“Find the rule from 2 numbers side by side.”", [JL(48, -3, 5, 30, 50)]),
+              SP(["Hop + 4 from 7: 11, 15, 19, 23, 27, 31.", "Put a red counter on 30: no hop lands there."], ["Shade the pattern on a 100 square. 30 is not shaded."], "“27 + 4 = 31, so the pattern jumps over 30.”", [JL(7, 4, 6, 5, 32), {"k": "hundred", "shade": [7, 11, 15, 19, 23, 27, 31], "window": [1, 40]}])],
+    "exit": [HOP(9, 6, 4, 5, 35), SP(["Put counters on 50, 46, 42, 38.", "Each gap is 4 back. Hop once more: 34."], ["Write − 4 on each arc."], "“The rule is subtract 4.”", [JL(50, -4, 4, 30, 52)])],
+}
+for sec, cards in SUPP.items():
+    assert len(cards) == len(L[sec])
+    for p, c in zip(L[sec], cards):
+        p["guide"] = p["guide"] + _gd(support=c)
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we multiply 6 by 8.", steps=["Think 5 × 8 = 40.", "Add 1 more 8: 48."], point="6 × 8 is 5 eights and 1 more eight.",
+        ell="Frame: “6 groups of 8 is ___.”", tier2="Multiplication chart, column 8.", watch="Writing 42 or 54. Response: “5 eights is 40. Add 8.”",
+        tools=[{"k": "multchart", "col": 8, "hit": [6, 8]}, {"k": "array", "rows": 6, "cols": 8, "showTotal": True}],
+        support=SP(["Make 6 rows of 8 counters.", "Cover 1 row: 40. Add it back: 48."], ["Draw a 6 by 8 array. Split after 5 rows."], "“5 eights and 1 more eight.”", [{"k": "array", "rows": 6, "cols": 8}])),
+    _gd(intro="In this box we find the perimeter of a 6 cm by 4 cm rectangle.", steps=["Sides: 6, 4, 6, 4.", "6 + 4 = 10. 10 + 10 = 20 cm."], point="Perimeter is the distance all the way around: add all 4 sides.",
+        ell="Frame: “The perimeter is ___ cm.”", tier2="Trace the sides with a finger.", watch="Writing 24 (area) or 10 (2 sides). Response: “Go all the way around.”",
+        tools=[{"k": "grid", "cols": 6, "rows": 4}],
+        support=SP(["Make the rectangle with 6 cm and 4 cm strips.", "Walk a finger round: 6, 4, 6, 4."], ["Draw it on squared paper. Label all 4 sides."], "“Around the outside: 6 + 4 + 6 + 4 = 20.”", [{"k": "grid", "cols": 6, "rows": 4}])),
+    _gd(intro="In this box we round 4,682 to the nearest 1,000.", steps=["4,682 is between 4,000 and 5,000.", "Halfway is 4,500.", "4,682 is past halfway: 5,000."], point="Round to the thousand that is closer on the number line.",
+        ell="Frame: “4,682 is closer to ___.”", tier2="Number line 4,000 to 5,000.", watch="Writing 4,000 or 4,700. Response: “Which thousand is closer?”",
+        tools=[{"k": "numberline", "from": 4000, "to": 5000, "step": 100, "labels": [4000, 4500, 5000], "marks": [4682]}],
+        support=SP(["Build 4,682 with place value counters.", "6 hundreds is more than half a thousand."], ["Draw 4,000 to 5,000. Mark 4,500 and 4,682."], "“Past halfway, so it rounds up to 5,000.”", [{"k": "numberline", "from": 4000, "to": 5000, "step": 100, "labels": [4000, 4500, 5000], "marks": [4682]}, {"k": "pvchart", "digits": "4,682"}])),
+    _gd(intro="In this box we write quarter to 9 in digits.", steps=["Quarter to 9 is 15 minutes before 9:00.", "60 − 15 = 45.", "8:45."], point="“To” counts back to the next hour: 15 minutes before 9 is 8:45.",
+        ell="Frame: “Quarter to 9 is ___.”", tier2="Clock tool.", watch="Writing 9:45 or 9:15. Response: “Is it before or after 9?”",
+        tools=[{"k": "clock", "time": "8:45", "to": "9:00"}],
+        support=SP(["Set a clock to 9:00.", "Move the minute hand back a quarter turn: 8:45."], ["Draw a clock. Shade the last quarter before 12."], "“A quarter of an hour is 15 minutes.”", [{"k": "clock", "time": "8:45", "to": "9:00"}])),
+]
+for w, g in zip(L["warm4"], L["warm4_guides"]):
+    w["guide"] = g
+

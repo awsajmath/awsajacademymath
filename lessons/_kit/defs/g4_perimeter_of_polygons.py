@@ -12,19 +12,20 @@ from defs._yb48 import bar_parts as barp
 from defs._yb57 import pshape, shape_grid
 
 SH = lambda *names: {"k": "shapes2d", "shapes": list(names)}
-TILE = {"k": "areatiles"}
+G = lambda c, r: {"k": "grid", "cols": c, "rows": r}
+RUL = lambda n: {"k": "ruler", "unit": "cm", "length": max(n + 2, 10), "start": 0, "end": n}
 P = lambda: fr("Perimeter = {B} cm")
 
 WARM4 = [
     calc("7 × 9 =", "63", "Times tables", "fluency"),
-    Wm(wq("How many lines of symmetry?", pshape("square", 80)) + big("{B}"), "4", "How many lines of symmetry does a square have?", "Symmetry", "last week"),
-    dict(q='<p class="big">2.5 cm + 3.5 cm =</p>', a="6 cm", slide="2.5 cm + 3.5 cm = ___", strand="Decimals", when="last month", calc=True),
-    dict(q='<p class="big">5,000 − 1,250 =</p>', a="3,750", slide="5,000 − 1,250 = ___ (column method)", strand="Subtract 4-digit numbers", when="last term", calc=True),
+    Wm(wq("Count the lines of symmetry.", pshape("square", 80)) + big("{B}"), "4", "How many lines of symmetry does a square have?", "Symmetry", "last week"),
+    dict(q='<p class="big">250 + 350 =</p>', a="600", slide="250 + 350 = ___", strand="Add", when="last month", calc=True),
+    dict(q='<p class="big">500 − 125 =</p>', a="375", slide="500 − 125 = ___ (column method)", strand="Subtract 3-digit numbers", when="last term", calc=True),
 ]
 
 L = dict(
     id="G4_Perimeter_of_polygons", warm_h=30, check_h=46,
-    tools=["shapes2d", "areatiles", "barmodel", "ruler"],
+    tools=["shapes2d", "grid", "barmodel", "ruler"],
     grade="Grade 4",
     title="Perimeter of polygons",
     ican="I can find the perimeter of any polygon.",
@@ -63,7 +64,7 @@ L = dict(
         dict(stars=2, prompt="A regular octagon has a perimeter of 56 cm. How long is 1 side?", svg=barp("56 cm", [""] * 8), work=fr("1 side = {B} cm"), a="7"),
         dict(stars=2, prompt="Circle all the shapes where you can multiply 1 side by the number of sides.", wide=True,
              svg=shape_grid(["square", "rectangle", "hexagon", "tri_scalene", "pentagon", "rhombus"], per=6, s=70, cw=190, ticks=True), work="",
-             a="A, C and E (regular: all sides and angles equal)"),
+             a="A, C, E and F (all sides equal: the square, hexagon, pentagon and rhombus)"),
         dict(stars=2, prompt="A rectangle is 12 cm long and 5 cm wide. What is its perimeter? Circle.", svg=pshape("rectangle", 136, labels=[12, 5, None, None], fs=46),
              work=mc(["17 cm", "34 cm", "60 cm"]), a="b) 34 cm"),
         dict(stars=3, prompt="2 squares with 5 cm sides are joined. Tiny says: “The perimeter is 40 cm.” Circle True or False. Explain why.",
@@ -80,7 +81,7 @@ L = dict(
     ],
 )
 L["student_intro"] = "In this lesson we will find the perimeter of polygons. We add every side, or multiply for regular polygons."
-finish_warm(L, WARM4, "Times table grid for box 1; a mirror and a paper square for box 2; a place value chart for boxes 3 and 4.")
+finish_warm(L, WARM4, "Times table grid for box 1; a mirror and a paper square for box 2; base 10 blocks for boxes 3 and 4.")
 
 L["guide_src"] = "Guide D · WRM Y5 · Spring · Block 4 · Step 3 · Perimeter of polygons"
 L["guide_url"] = "https://drive.google.com/file/d/1qlwYzxQs0xwuqfuVEwXci-2bMp4r5w7k/view"
@@ -89,7 +90,7 @@ L["guide"] = guide(
     dnm="decide first: regular or irregular? Regular: side × number of sides. Irregular: add every side, ticking each one. Every side once, none missed.",
     model="The shape with each side length written on it and ticked as it is added; a bar model split into equal sides to work back.",
     avoid="Any area. Using side × sides on an irregular shape. Adding the 2 labeled sides of a rectangle only.",
-    strands=["times tables (fluency)", "symmetry (last week)", "decimals (last month)", "subtract 4-digit numbers (last term)"],
+    strands=["times tables (fluency)", "symmetry (last week)", "add (last month)", "subtract 3-digit numbers (last term)"],
     checks=["Rectangle 8 cm by 3 cm: 22 cm.", "A hexagon with equal-side marks is regular.", "90 ÷ 5 = 18."],
     gate="if regular and irregular are unclear, students will multiply on irregular shapes: run the TA pre-teach sort first.",
     vocab=[("perimeter", "the distance all the way around a 2D shape"), ("regular", "all sides equal and all angles equal"),
@@ -122,7 +123,7 @@ TR = "“Regular or irregular first.”"
 attach(L, {
     "prereq": [
         N("In this problem we find a rectangle's perimeter.", "4 sides: 8 + 3 + 8 + 3 = 22.", ["Label all 4 sides.", "Add: 22."], "Frame: “The perimeter is 22 cm.”",
-          "Trace the outside.", "Writing 11. Response: “A rectangle has 4 sides.”", tools=[TILE], stuck="Gate: if regular and irregular are unclear, sort shape cards first."),
+          "Trace the outside.", "Writing 11. Response: “A rectangle has 4 sides.”", tools=[G(8, 3), RUL(8)], stuck="Gate: if regular and irregular are unclear, sort shape cards first."),
         N("In this problem we decide regular or irregular.", "The marks show all sides equal and the angles look equal: regular.", ["Look at the marks.", "Circle regular."],
           "Frame: “It is regular. All sides are equal.”", "Measure 2 sides.", "Circling irregular. Response: “What do the marks mean?”", tools=[SH("hexagon")]),
         N("In this problem we divide.", "90 ÷ 5 = 18 (10 × 5 = 50, 8 × 5 = 40).", ["50 + 40 = 90.", "10 + 8 = 18."], "Frame: “90 shared into 5 is 18.”", "Bar model of 90 in 5.",
@@ -138,7 +139,7 @@ attach(L, {
     ],
     "wedo": [
         N("In this problem we find a rectangle's perimeter.", "Only 2 sides are labeled; opposite sides are equal: 8 + 3 + 8 + 3 = 22 m.",
-          ["Label the other 2 sides.", "Add all 4: 22."], "Partners: A labels, B adds.", "Write the missing lengths first.", "Writing 11. Response: “4 sides.”", tools=[TILE]),
+          ["Label the other 2 sides.", "Add all 4: 22."], "Partners: A labels, B adds.", "Write the missing lengths first.", "Writing 11. Response: “4 sides.”", tools=[G(8, 3), RUL(8)]),
         N("In this problem we multiply for a regular pentagon.", "5 sides of 7 cm: 5 × 7 = 35 cm.", ["Regular? Yes.", "5 sides.", "5 × 7 = 35."],
           "Frame: “The perimeter is 35 cm because 5 sides × 7 cm.”", "Skip count in 7s.", "Writing 12. Response: " + TR, tools=[SH("pentagon")]),
         N("In this problem we work back to 1 side.", "The perimeter is split into 5 equal sides: 90 ÷ 5 = 18 cm.", ["Draw the bar: 90 cm.", "Split into 5.", "90 ÷ 5 = 18."],
@@ -153,19 +154,20 @@ attach(L, {
         N("In this problem we multiply for a regular hexagon.", "6 × 4 = 24 cm.", ["1. Regular: all 4 cm.", "2. 6 sides.", "3. 6 × 4 = 24."], "Frame: “6 sides × 4 cm.”",
           "Skip count in 4s.", "Writing 10. Response: “6 sides of 4.”", tell=TR, tools=[SH("hexagon")]),
         N("In this problem we find a square's perimeter.", "4 sides of 6 cm: 24 cm.", ["1. 4 equal sides.", "2. 4 × 6 = 24."], "Frame: “4 sides × 6 cm.”",
-          "Label all 4 sides.", "Writing 36 (area). Response: “Around the outside, not inside.”", tell="“Around the outside.”", tools=[TILE]),
+          "Label all 4 sides.", "Writing 36 (area). Response: “Around the outside, not inside.”", tell="“Around the outside.”", tools=[G(6, 6), RUL(6)]),
         N("In this problem we work back to 1 side.", "★★ 56 ÷ 8 = 7 cm.", ["1. Bar: 56 in 8 parts.", "2. 56 ÷ 8 = 7."], "Frame: “1 side is 7 cm.”", "Bar model.",
           "Writing 448. Response: “Divide the whole.”", tell="“Perimeter ÷ number of sides.”", tools=[{"k": "barmodel", "mode": "share", "total": 56, "groups": 8, "each": "?"}]),
-        N("In this problem we find regular polygons.", "★★ Only regular shapes (square, hexagon, pentagon) can use side × number of sides.",
-          ["1. Check sides and angles.", "2. Circle A, C and E."], "Read “circle all”.", "Mark equal sides.", "Circling the rhombus. Response: “Are the angles equal?”",
-          tell="“Regular: sides and angles equal.”", tools=[SH("square", "hexagon", "pentagon")]),
+        N("In this problem we find shapes with all sides equal.", "★★ Side × number of sides works when every side is the same length: the square, hexagon, pentagon and rhombus (the rhombus is not regular, but its 4 sides are equal).",
+          ["1. Look for the equal-side marks.", "2. Are all the sides marked equal?", "3. Circle A, C, E and F."], "Read “circle all”.", "Mark equal sides.",
+          "Circling the rectangle. Response: “Are all 4 sides the same length?”", tell="“All sides equal: then you can multiply.”",
+          tools=[SH("square", "rectangle", "hexagon", "triangle", "pentagon", "rhombus")]),
         N("In this problem we choose the perimeter.", "★★ 12 + 5 + 12 + 5 = 34 cm (a test format: circle 1 answer; 17 is 2 sides, 60 is the area).",
           ["1. Add all 4 sides.", "2. Circle b."], "Read the choices aloud.", "Label all 4 sides.", "Circling 60. Response: “That is the space inside.”",
-          tell="“All 4 sides.”", tools=[TILE]),
+          tell="“All 4 sides.”", tools=[G(12, 5), RUL(12)]),
         N("In this problem we check Tiny's idea.", "★★★ Joined, 2 sides are inside the new shape: the outside is 10 + 5 + 10 + 5 = 30 cm, not 40.",
           ["1. Trace the outside only.", "2. Add: 30.", "3. Circle False."], "Frame: “It is false. 2 sides are inside now.”",
           "Cut 2 paper squares, join them, trace the outside.", "Adding 20 + 20. Response: “Which sides are on the outside now?”",
-          tell="“Trace only the outside.”", reveals="Finds the perimeter of a joined shape. Skip if overloaded.", tools=[TILE]),
+          tell="“Trace only the outside.”", reveals="Finds the perimeter of a joined shape. Skip if overloaded.", tools=[G(10, 5), G(5, 5)]),
         N("In this problem we solve 2 steps.", "★★★ 3 sides are 21 cm, so 1 side is 7 cm; 8 sides: 7 × 8 = 56 cm.", ["1. 21 ÷ 3 = 7.", "2. 7 × 8 = 56."],
           "Frame: “First 1 side, then the perimeter.”", "Bar model: 21 in 3 parts.", "Writing 168 (21 × 8). Response: “21 is 3 sides, not 1.”",
           tell="“Find 1 side first.”", reveals="Works back then forward. Skip if overloaded.", tools=[{"k": "barmodel", "mode": "share", "total": 21, "groups": 3, "each": "?"}]),
@@ -177,3 +179,97 @@ attach(L, {
     ],
 })
 finish(L)
+
+# ---- 27 Nov QA (qw5 b05): visual / concrete support cards, warm-up notes and pre-loaded tools
+from defs._yb24 import fwords as _fw  # noqa: E402
+from lessons import _gd  # noqa: E402
+
+
+def S(concrete, visual, say, tools, ideas=None, ptools=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas:
+        d["ideas"] = ideas
+    return (d, ptools)
+
+
+def _sup(L, d):
+    """append the support card to each (plain html) note; ptools adds a tools row on top of a note that had none."""
+    for sec, lst in d.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, (s, pt) in zip(L[sec], lst):
+            g = p["guide"]
+            if pt is not None:
+                g = _gd(tools=pt) + g
+            p["guide"] = _fw(g + _gd(support=s))
+
+BM = lambda tot, n: {"k": "barmodel", "mode": "share", "total": tot, "groups": n, "each": "?", "unit": "cm"}
+EQ = lambda n, side: {"k": "barmodel", "mode": "equal", "groups": n, "each": side, "total": "?", "answer": n * side, "unit": "cm"}
+_sup(L, {
+    "prereq": [
+        S(["Make an 8 by 3 rectangle on cm grid paper.", "Lay string around it. Measure the string: 22 cm."], ["Write 8, 3, 8, 3 on the sides. Add."],
+          "“Perimeter goes all the way around: 4 sides.”", [G(8, 3), RUL(22)]),
+        S(["Measure 2 sides of a hexagon block with a ruler.", "Are they the same?"], ["Look at the equal-side marks on every side."],
+          "“The marks show all sides equal.”", [SH("hexagon"), {"k": "patternblocks", "pieces": ["hexagon"]}]),
+        S(["Share 90 counters (9 tens rods) into 5 groups.", "Exchange rods for ones when needed."], ["Bar model: 90 in 5 equal parts. 50 + 40: 10 + 8."],
+          "“90 shared into 5 is 18.”", [BM(90, 5)]),
+    ],
+    "ido": [
+        S(["Make the triangle with straws: 5 cm, 9 cm, 7 cm.", "Lay the straws end to end. Measure: 21 cm."], ["Number line: 0 → 5 → 14 → 21."],
+          "“We walk round each side once.”", [RUL(21), {"k": "numberline", "from": 0, "to": 22, "marks": [5, 14, 21], "jumps": [[0, 5, "5"], [5, 14, "9"], [14, 21, "7"]]}],
+          ptools=[RUL(21), SH("triangle")]),
+        S(["Make an octagon with 8 straws of 3 cm.", "Lay them end to end: 8 jumps of 3."], ["Bar model: 8 equal parts of 3 cm."],
+          "“8 sides of 3 cm is 8 × 3 = 24.”", [EQ(8, 3)], ptools=[SH("octagon"), EQ(8, 3)]),
+    ],
+    "wedo": [
+        S(["Make an 8 by 3 rectangle on grid paper.", "Count the cm all the way round."], ["Write all 4 sides. Add 8 + 3 + 8 + 3."], "“Opposite sides are equal.”", [G(8, 3)]),
+        S(["Use 5 straws of 7 cm. Lay them end to end."], ["Bar model: 5 equal parts of 7."], "“5 sides × 7 cm = 35 cm.”", [EQ(5, 7)], ptools=[SH("pentagon"), EQ(5, 7)]),
+        S(["Cut a 90 cm string into 5 equal pieces.", "Measure 1 piece: 18 cm."], ["Bar model: 90 in 5 equal parts."], "“The perimeter split into 5 equal sides.”", [BM(90, 5)]),
+        S(["Make the pentagon with straws: 3.5, 4, 3.5, 5, 6 cm.", "Lay them end to end and measure: 22 cm."], ["Pair 3.5 + 3.5 = 7. Then 7 + 4 + 5 + 6."],
+          "“Add every side once.”", [RUL(22), {"k": "column", "op": "+", "a": "3.5", "b": "3.5"}], ptools=[RUL(22), SH({"name": "pentagon", "regular": False})]),
+    ],
+    "youdo": [
+        S(["Make the triangle with straws: 4, 8, 6 cm.", "Lay them end to end: 18 cm."], ["Number line: 0 → 4 → 12 → 18."], "“Each side once.”", [RUL(18)], ptools=[SH("triangle"), RUL(18)]),
+        S(["Use 6 straws of 4 cm."], ["Bar model: 6 equal parts of 4."], "“6 × 4 = 24.”", [EQ(6, 4)], ptools=[SH("hexagon"), EQ(6, 4)]),
+        S(["Draw a 6 cm square on grid paper.", "Count the cm all round: 24."], ["Bar model: 4 equal parts of 6."], "“4 sides × 6 cm.”", [G(6, 6), EQ(4, 6)]),
+        S(["Cut 56 cm of string into 8 equal pieces.", "Measure 1 piece: 7 cm."], ["Bar model: 56 in 8 equal parts."], "“56 ÷ 8 = 7.”", [BM(56, 8)], ptools=[BM(56, 8)]),
+        S(["Hold each shape. Measure every side with a ruler.", "Are all sides the same?"], ["Mark equal sides with ticks. Circle the shapes with every side ticked."],
+          "“All sides equal: we can multiply.”", [SH("square", "rectangle", "hexagon", "triangle", "pentagon", "rhombus")]),
+        S(["Make a 12 by 5 rectangle on grid paper.", "Count the cm all round: 34."], ["Write 12, 5, 12, 5. Add."], "“17 is only 2 sides. 60 is the space inside.”", [G(12, 5)]),
+        S(["Cut 2 paper squares of 5 cm. Join them.", "Trace the outside with a finger. Measure it: 30 cm."], ["Draw the joined shape. Cross out the 2 inside sides."],
+          "“The 2 inside sides are not on the outside now.”", [G(10, 5), RUL(30)]),
+        S(["Cut 21 cm of string into 3 equal pieces: 7 cm.", "Lay 8 pieces of 7 cm end to end."], ["Bar 1: 21 in 3 parts. Bar 2: 8 parts of 7."],
+          "“First 1 side, then all 8 sides.”", [BM(21, 3), EQ(8, 7)], ptools=[BM(21, 3), EQ(8, 7)]),
+    ],
+    "exit": [
+        S(["Use 5 straws of 5 cm."], ["Bar model: 5 equal parts of 5."], "“5 × 5 = 25.”", [EQ(5, 5)], ptools=[SH("pentagon"), EQ(5, 5)]),
+        S(["Make the triangle with straws: 6, 10, 8 cm.", "Lay them end to end: 24 cm."], ["Add 6 + 10 + 8."], "“Each side once.”", [RUL(24)], ptools=[SH("triangle"), RUL(24)]),
+    ],
+})
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we multiply 7 × 9.", steps=["Think 7 × 10 = 70.", "Take away 1 group of 7.", "Write 63."],
+        point="7 × 9 is 7 groups of 9, which is 7 less than 7 groups of 10.", ell="Frame: “7 times 9 is ___.”",
+        tier2="Use the multiplication chart: row 7, column 9.", watch="Writing 56 or 72. Response: “Count in 9s 7 times.”",
+        tools=[{"k": "multchart", "hit": [7, 9]}],
+        support=dict(concrete=["Make 7 rows of 9 counters."], visual=["Draw a 7 by 10 array. Cross out 1 column: 70 − 7 = 63."],
+                     say="“7 groups of 9 make 63.”", tools=[{"k": "array", "rows": 7, "cols": 9, "showTotal": True}])),
+    _gd(intro="In this box we count lines of symmetry.", steps=["Fold a paper square in half 4 ways.", "Count the folds that match.", "Write 4."],
+        point="A line of symmetry folds a shape into 2 matching halves; a square folds 4 ways.", ell="Frame: “A square has ___ lines of symmetry.”",
+        tier2="Fold a paper square and open it.", watch="Writing 2 (forgot the diagonals). Response: “Try folding corner to corner.”",
+        tools=[{"k": "shapes2d", "shape": "square", "show": ["symmetry"]}],
+        support=dict(concrete=["Fold a paper square: side to side, top to bottom, corner to corner 2 ways."], visual=["Draw a square. Draw the 4 fold lines."],
+                     say="“Each fold makes 2 matching halves.”", tools=[{"k": "shapes2d", "shape": "square", "show": ["symmetry"]}])),
+    _gd(intro="In this box we add 250 + 350.", steps=["Hundreds: 200 + 300 = 500.", "Tens: 50 + 50 = 100.", "500 + 100 = 600."],
+        point="We add the same places; 10 tens make 1 hundred.", ell="Frame: “250 + 350 = ___.”",
+        tier2="Build both with base 10 blocks.", watch="Writing 500 or 5,100. Response: “10 tens make 1 hundred.”",
+        tools=[{"k": "column", "op": "+", "a": 250, "b": 350}],
+        support=dict(concrete=["Build 250 and 350 with base 10 blocks.", "Put the 10 rods together: 1 hundred."], visual=["Number line: 250 + 300 = 550, + 50 = 600."],
+                     say="“10 tens make 1 hundred.”", tools=[{"k": "numberline", "from": 200, "to": 650, "step": 50, "marks": [250, 600], "jumps": [[250, 550, "+ 300"], [550, 600, "+ 50"]]}])),
+    _gd(intro="In this box we subtract 500 − 125.", steps=["Ones: 0 − 5: exchange. Tens are 0, so exchange 1 hundred first.", "10 − 5 = 5. 9 − 2 = 7 tens. 4 − 1 = 3 hundreds.", "Write 375."],
+        point="We exchange 1 hundred for 10 tens, then 1 ten for 10 ones; 500 keeps its value.", ell="Frame: “500 − 125 = ___.”",
+        tier2="Build 500 with base 10 blocks and exchange.", watch="Writing 425 (took the small digit from the big one). Response: “Can we take 5 from 0? Exchange.”",
+        tools=[{"k": "column", "op": "-", "a": 500, "b": 125}],
+        support=dict(concrete=["Build 500 with 5 flats.", "Exchange 1 flat for 10 rods, 1 rod for 10 cubes.", "Take away 125."],
+                     visual=["Number line: count on from 125 to 500: 75 + 300 = 375."], say="“We exchange so each column has enough.”",
+                     tools=[{"k": "column", "op": "-", "a": 500, "b": 125}])),
+]

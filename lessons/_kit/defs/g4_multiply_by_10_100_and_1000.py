@@ -65,7 +65,7 @@ L = dict(
              notes="Partners: A moves the 1 and the 4, B moves the 5. Both write 0 in the ones and read: 'one thousand, four hundred fifty.'"),
         dict(prompt="Find 6 × 1,000.", svg=chart("6", 1000), work=fr(f'6 × 1,000 = {BOX}'), a="6,000",
              notes="ASK: 'How many places for × 1,000?' (3.) 6 ones move to the thousands. 'Hundreds, tens and ones are empty: write 0s.' 6,000."),
-        dict(prompt="Tiny says 38 × 1,000 = 3,800. Is Tiny right?", svg=says("Tiny", "38 × 1,000 = 3,800", w=320),
+        dict(prompt="Tiny says 38 × 1,000 = 3,800. Circle Yes or No: is Tiny right?", svg=says("Tiny", "38 × 1,000 = 3,800", w=320),
              work=choices(["Yes", "No"]) + fr(f'38 × 1,000 = {BOX}'), a="No. Tiny moved the digits only 2 places (that is × 100). 38 × 1,000 = 38,000",
              notes="ASK: 'How many places did the 8 move?' (2: ones to hundreds.) SAY: '× 1,000 is 3 places.' 3 tens to ten thousands, 8 ones to thousands: 38,000."),
         dict(prompt="Find the missing number.", work=fr(f'26 × {BOX} = 2,600'), a="100: the digits moved 2 places",
@@ -76,10 +76,10 @@ L = dict(
         dict(stars=1, prompt="Complete.", work=fr(f'7 × 10 = {BOX}') + fr(f'7 × 100 = {BOX}') + fr(f'7 × 1,000 = {BOX}'), a="70, 700 and 7,000", calc=False),
         dict(stars=1, prompt="Find 62 × 100.", svg=chart("62", 100), work=fr(f'62 × 100 = {BOX}'), a="6,200"),
         dict(stars=2, prompt="Complete.", work=fr(f'47 × 10 = {BOX}') + fr(f'47 × 100 = {BOX}') + fr(f'47 × 1,000 = {BOX}'), a="470, 4,700 and 47,000", calc=False),
-        dict(stars=2, prompt="True or false?", work=big("58 × 100 = 5,800") + tf(), a="True: every digit moves 2 places to the left"),
+        dict(stars=2, prompt="Circle True or False.", work=big("58 × 100 = 5,800") + tf(), a="True: every digit moves 2 places to the left"),
         dict(stars=2, prompt="Circle all that equal 6,500.", work=choices(["65 × 100", "650 × 10", "65 × 10", "65 × 1,000"]), a="65 × 100 and 650 × 10"),
-        dict(stars=3, multistep=False, prompt="1 m = 100 cm. A rope is 13 m long. How long is it in cm?", work=fr(f'13 × 100 = {BOX} cm'), a="1,300 cm"),
-        dict(stars=3, multistep=False, prompt="A small plant is 15 cm tall. A tree is 100 times as tall as the plant. How tall is the tree?", work=fr(f'{BOX} cm'), a="1,500 cm (15 × 100)"),
+        dict(stars=3, multistep=False, prompt="1 m = 100 cm. A rope is 13 m long. Find its length in cm.", work=fr(f'13 × 100 = {BOX} cm'), a="1,300 cm"),
+        dict(stars=3, multistep=False, prompt="A small plant is 15 cm tall. A tree is 100 times as tall as the plant. Find the height of the tree.", work=fr(f'{BOX} cm'), a="1,500 cm (15 × 100)"),
     ],
     exit=[
         dict(wide=True, prompt="Find 45 × 100.", svg=chart("45", 100), work=fr(f'45 × 100 = {BOX}'), a="4,500"),
@@ -180,7 +180,7 @@ finish(L, {
         N("In this problem we change 13 m to cm.", "1 m = 100 cm, so × 100: 1,300 cm.",
           ["1 m = 100 cm.", "13 × 100.", "1,300 cm."], "Teach “1 m = 100 cm” with a meter stick.", "Count meter sticks and cm.",
           "Writing 130 cm. Response: “Is 130 cm longer than 13 m?”", tell="“Meters to cm: × 100.”",
-          tools=[{"k": "convert", "from": "m", "to": "cm", "value": 13}], reveals="Uses × 100 to convert."),
+          tools=[{"k": "convert", "from": "m", "to": "cm", "factor": 100, "rows": [1, 2, 13]}], reveals="Uses × 100 to convert."),
         N("In this problem we find a tree 100 times as tall as a plant.", "100 times as tall: 15 × 100 = 1,500 cm.",
           ["100 times as tall: × 100.", "15 × 100 = 1,500.", "1,500 cm."], "Frame: “100 times as tall is × ___.”", "Draw a short bar for the plant and a long bar for the tree.",
           "Writing 115 (adding 100). Response: “100 TIMES: multiply.”", tell="“Times as tall means multiply.”", tools=[PV(15)],
@@ -197,3 +197,80 @@ finish(L, {
 })
 # page cap 5: I Do 3 (415 × 10) goes; × 10 with 3 digits is practised in We Do 1 and You Do 4
 del L["ido"][2]
+
+
+# ---- 26 Nov: visual / concrete support card on every problem, warm-up wording + tools (def-only)
+from lessons import _gd as _gd0
+
+
+def SP(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def add_support(L, d):
+    for sec, lst in d.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, s in zip(L[sec], lst):
+            g = p.get("guide", "")
+            if "gsupport" not in g:
+                p["guide"] = g + _gd0(support=s)
+
+
+def MV(n, by, ans, words):
+    """support card: n × by on a place value chart with counters."""
+    k = {10: "1 place", 100: "2 places", 1000: "3 places"}[by]
+    return SP([f"Put {n} on a place value chart with counters.", f"× {by:,}: slide every counter {k} to the left. {words}",
+               "Write 0 in each empty place up to the ones.", f"Read the new number: {ans}."],
+              [f"Write {n} on a paper chart.", f"Draw an arrow from each digit {k} to the left.", f"Write {ans} on the row below."],
+              f"“Each place is 10 times the place on its right. × {by:,} makes every digit {by:,} times greater.”", [PV(n.replace(",", "")), PV(ans.replace(",", ""))])
+
+
+add_support(L, {
+    "prereq": [
+        SP(["Make 6 groups of 10 with ten rods.", "Count in tens: 60."], ["Draw 6 ten rods.", "6 tens = 60."], "“6 groups of 10 is 6 tens.”", [PV(60), {"k": "bundles", "tens": 6, "ones": 0}]),
+        SP(["Line up 10 one cubes next to 1 ten rod.", "Count the cubes: 10."], ["Draw 1 ten rod and 10 ones beside it.", "1 ten = 10 ones."], "“10 ones make 1 ten.”", [{"k": "bundles", "tens": 1, "ones": 0}]),
+        SP(["Put 3,470 on a place value chart with counters.", "Find the 4: it is in the hundreds column.", "4 hundreds = 400."], ["Write 3,470 in a chart: Th | H | T | O.", "Circle the 4: hundreds."], "“The column tells the value.”", [PV(3470)]),
+    ],
+    "ido": [MV("34", 100, "3,400", "3 tens become 3 thousands; 4 ones become 4 hundreds."), MV("37", 10, "370", "3 tens become 3 hundreds; 7 ones become 7 tens.")],
+    "wedo": [MV("145", 10, "1,450", "1 hundred becomes 1 thousand; 4 tens become 4 hundreds; 5 ones become 5 tens."),
+             MV("6", 1000, "6,000", "6 ones become 6 thousands."),
+             SP(["Put 38 on a chart with counters.", "Slide every counter 2 places left: 3,800 (that is × 100).", "Slide 3 places left: 38,000 (× 1,000)."], ["Draw 3,800 and 38,000 on 2 charts.", "Count how many places the 8 moved in each."],
+                "“× 1,000 moves every digit 3 places, not 2.”", [PV(38), PV(38000)]),
+             SP(["Put 26 and 2,600 on 2 charts.", "Find where the 2 went: tens to thousands.", "2 places left: × 100."], ["Draw an arrow from the 2 in 26 to the 2 in 2,600.", "Count the places: 2."], "“2 places to the left is × 100.”", [PV(26), PV(2600)])],
+    "youdo": [MV("25", 10, "250", "2 tens become 2 hundreds; 5 ones become 5 tens."),
+              SP(["Put 1 counter for 7 in the ones.", "Slide it 1 place: 70. 2 places: 700. 3 places: 7,000."], ["Draw 7 on a chart.", "Draw 3 arrows: 1, 2 and 3 places."], "“Each zero in 10, 100, 1,000 is 1 more place.”", [PV(7), PV(7000)]),
+              MV("62", 100, "6,200", "6 tens become 6 thousands; 2 ones become 2 hundreds."),
+              SP(["Put 47 on a chart with counters.", "Slide 1 place: 470. 2 places: 4,700. 3 places: 47,000."], ["Draw 47 on a chart.", "Write each answer on its own row."], "“× 10, × 100, × 1,000: 1, 2, 3 places.”", [PV(47), PV(47000)]),
+              MV("58", 100, "5,800", "5 tens become 5 thousands; 8 ones become 8 hundreds."),
+              SP(["Work each card on a place value chart with counters.", "Keep the cards that make 6,500."], ["Write each answer under its card: 6,500, 6,500, 650, 65,000.", "Circle the 6,500s."], "“Different numbers can reach the same answer.”", [PV(65), PV(650), PV(6500)]),
+              SP(["Hold a meter stick: 100 cm.", "Lay 13 meter sticks end to end: 13 hundreds of cm.", "13 × 100 = 1,300 cm."], ["Draw 13 on a chart.", "× 100: 2 places left: 1,300."], "“1 m is 100 cm, so meters × 100 gives cm.”",
+                 [PV(13), {"k": "convert", "from": "m", "to": "cm", "factor": 100, "rows": [1, 2, 13]}]),
+              SP(["Cut a strip 15 units long for the plant.", "100 times as tall: 15 × 100 on the chart: 1,500."], ["Draw 1 short bar for the plant and 1 long bar labelled 100 times.", "15 × 100 = 1,500."], "“100 times as tall: multiply by 100.”",
+                 [PV(15), PV(1500)])],
+    "exit": [MV("45", 100, "4,500", "4 tens become 4 thousands; 5 ones become 5 hundreds."),
+             MV("8", 1000, "8,000", "8 ones become 8 thousands.")],
+})
+
+L["warm4_guides"] = [
+    _gd0(intro="In this box we multiply 8 × 6.", steps=["Find the 8 column on the multiplication chart.", "Read down to 6: 48.", "Write 48."],
+         point="8 × 6 is double 4 × 6: 24 and 24 make 48.", ell="Frame: “8 times 6 is ___.”", tier2="Use an array of 8 rows of 6.",
+         watch="Writing 42 or 54. Response: “4 × 6 = 24. Double it.”", tools=[{"k": "multchart", "col": 8, "hit": [6, 8]}],
+         support=SP(["Make 8 rows of 6 counters.", "Split them into 2 halves: 24 and 24."], ["Draw an 8 by 6 array split in half."], "“8 sixes is double 4 sixes.”", [{"k": "array", "rows": 8, "cols": 6, "split": 4, "showTotal": True}])),
+    _gd0(intro="In this box we compare 4,056 and 4,506.", steps=["The thousands are the same: 4 and 4.", "Hundreds: 0 and 5. 5 hundreds is more.", "Circle 4,506."],
+         point="Compare from the biggest place: the first place that is different decides.", ell="Frame: “___ is greater than ___.”", tier2="Put both numbers on a place value chart.",
+         watch="Circling 4,056 (sees 56 &gt; 6). Response: “Compare the hundreds first.”", tools=[PV(4056), PV(4506)],
+         support=SP(["Build both numbers with base 10 blocks.", "Same thousands; count the hundreds: 0 and 5."], ["Write both in a chart, one under the other.", "Circle the first column that is different."], "“Biggest place first.”",
+                    [{"k": "numberline", "from": 4000, "to": 5000, "step": 100, "labels": [4000, 4500, 5000], "marks": [4056, 4506]}])),
+    _gd0(intro="In this box we round 4,562 to the nearest 1,000.", steps=["The thousands either side: 4,000 and 5,000.", "Halfway is 4,500; 4,562 is past it.", "Write 5,000."],
+         point="4,562 is 438 from 5,000 and 562 from 4,000, so 5,000 is nearer.", ell="Frame: “4,562 is nearer to ___.”", tier2="Mark it on a 4,000 to 5,000 number line.",
+         watch="Writing 4,000. Response: “Is 562 past halfway (500)?”", tools=[{"k": "numberline", "from": 4000, "to": 5000, "step": 100, "labels": [4000, 4500, 5000], "marks": [4562]}],
+         support=SP(["Lay a 4,000 to 5,000 number line on the floor.", "Stand on 4,562. Which end is nearer?"], ["Draw the line with halfway 4,500.", "Mark 4,562 just past halfway."], "“Past halfway rounds up.”",
+                    [{"k": "numberline", "from": 4000, "to": 5000, "step": 100, "labels": [4000, 4500, 5000], "marks": [4562]}])),
+    _gd0(intro="In this box we add the notes.", steps=["Start with the biggest: QR 10 + QR 5 = QR 15.", "Add QR 1 and QR 1: QR 17.", "Write 17."],
+         point="Counting from the biggest note keeps the adding easy.", ell="Frame: “The total is QR ___.”", tier2="Use play money.",
+         watch="Writing QR 4 (counting the notes). Response: “Read the value on each note.”", tools=[{"k": "coins", "bills": [10, 5, 1, 1], "grade": "Grade 4"}],
+         support=SP(["Lay out play notes: QR 10, QR 5, QR 1, QR 1.", "Count on from 10: 15, 16, 17."], ["Draw a number line 0 to 20.", "Jump 10, 5, 1, 1."], "“Biggest note first, then count on.”",
+                    [{"k": "numberline", "from": 0, "to": 20, "step": 1, "labels": [0, 10, 15, 17, 20], "marks": [17]}])),
+]

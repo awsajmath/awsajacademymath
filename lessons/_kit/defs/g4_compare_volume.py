@@ -6,10 +6,11 @@ cuboid layer by layer: cubes in 1 layer × the number of layers. Pictures are ou
 CCSS test types added (5.MD.C.3 / C.4): count unit cubes in a solid, a prism in cubic inches by layers, give lengths
 for a given volume. Test formats practised: <, > or =, multiple choice, True / False with "Explain", multi-step
 problems with their own working grid. Year build yb71."""
+from lessons import lines as wlines
 from defs._yb71 import (N, attach, finish_warm, guide, gd, fr, frs, TF, wq, Wm, calc, mc, choices, cmp, csolid, raw_row,
                         cuboid)
 
-S = 34
+S = 40
 sh = lambda *b, s=S: csolid(*b, s=s)
 PAIR = lambda a, b, **k: raw_row([a, b], gap=70, fs=40, **k)
 VOL = lambda l, w, h: {"k": "volume", "l": l, "w": w, "h": h}
@@ -33,7 +34,7 @@ Y7 = sh((0, 0, 0, 3, 1, 2), (0, 0, 2, 1, 1, 3))                      # 7
 WARM4 = [
     calc("6 × 4 =", "24", "Multiplication facts", "fluency"),
     Wm(wq("Circle the greater number.") + choices(["−3", "−7"]), "−3", "Which is greater: −3 or −7?", "Negative numbers", "last week"),
-    calc("3/10 + 45/100 =", "75/100", "Add fractions", "last month"),
+    calc("438 + 275 =", "713", "Addition", "earlier grade"),
     Wm(wq("A rectangle is 6 cm long and 4 cm wide. Find the area.") + fr("Area = {B} cm²"), "24 cm²",
        "A rectangle is 6 cm long and 4 cm wide. Find the area.", "Area", "last term"),
 ]
@@ -75,7 +76,7 @@ L = dict(
         dict(wide=True, prompt="Circle the shape with the greatest volume.", svg=raw_row([A4, L7, U6], gap=60, fs=40), work=mc(["A", "B", "C"]),
              a="b) B (7 cm³; A is 4 cm³, C is 6 cm³)"),
         dict(wide=True, prompt="Jo has 8 big cubes. Brett has 12 small cubes. Jo says: “Brett's shape has the greater volume.” Circle True or False. Explain.",
-             svg=PAIR(cuboid(2, 2, 2, s=56), cuboid(3, 2, 2, s=24)), work=TF,
+             svg=PAIR(cuboid(2, 2, 2, s=56), cuboid(3, 2, 2, s=24)), work=TF + fr("because") + wlines(1),
              a="False. The cubes are not the same size, so we cannot compare by counting. Jo's cubes are bigger."),
     ],
     youdo=[
@@ -107,7 +108,7 @@ L["guide"] = guide(
     dnm="Taller is not always greater: count the cubes. The cubes must be the same size to compare by counting.",
     model="Solids built from interlocking cubes (1 cm³ each), then cuboids counted layer by layer: cubes in 1 layer × the number of layers.",
     avoid="Judging by height or by how big a shape looks. Comparing shapes made of different-size cubes by counting.",
-    strands=["multiplication facts (fluency)", "negative numbers (last week)", "add fractions (last month)", "area (last term)"],
+    strands=["multiplication facts (fluency)", "negative numbers (last week)", "addition (earlier grade)", "area (last term)"],
     checks=["A tower of 4 cubes.", "4 × 3 = 12.", "8 < 12."],
     gate="if students count a cube twice or miss one, stop: build the shape with real cubes and take each cube off as it is counted.",
     vocab=[("volume", "the space a shape takes up"), ("cubic centimeter", "cm³: a cube 1 cm on each side"), ("compare", "find which is greater or less")],
@@ -127,7 +128,7 @@ L["guide"] = guide(
     stems="“The volume of A is ___ cm³.” “___ has the greater volume.” “There are ___ cubes in 1 layer and ___ layers.”",
     support="Interlocking cubes, isometric pictures of each shape, a multiplication chart.",
 )
-finish_warm(L, WARM4, "Give a multiplication chart for box 1, a number line from −10 to 0 for box 2, a hundredths grid for box 3 and squared paper for box 4.")
+finish_warm(L, WARM4, "Give a multiplication chart for box 1, a number line from −10 to 0 for box 2, base-10 blocks for box 3 and squared paper for box 4.")
 L["learn_guide"] = gd(intro="In this part we learn 3 words: volume, cubic centimeter and compare.",
                       point="Volume is the space a shape takes up. Each cube is 1 cm³, so the number of cubes is the volume. B has 7 cubes and A has 5, so B has the greater volume.",
                       ell="Hold up 1 cube: “1 cubic centimeter.” Students echo. Point to each shape: “The volume of A is 5 cm³.”",
@@ -162,10 +163,10 @@ attach(L, {
         N("In this problem we compare 2 cuboids.", "A: 1 layer of 8 is 8 cm³. B: 3 layers of 4 is 12 cm³. 8 < 12.", ["A: 8 in 1 layer.", "B: 4 × 3 = 12.", "Write <."],
           "Frame: “A is 8 cm³. B is 12 cm³.”", "Build B layer by layer.", "Writing > (A is longer). Response: “Count the layers.”", tools=[VOL(2, 2, 3)]),
         N("In this problem we find the greatest.", "A is 4 cm³, B is 7 cm³, C is 6 cm³. 7 is the greatest, so B.", ["Count each shape.", "Write the 3 volumes.", "Circle b)."],
-          "Frame: “B has the greatest volume.”", "Write each volume under its shape first.", "Circling C. Response: “Count again: 6 or 7?”"),
+          "Frame: “B has the greatest volume.”", "Write each volume under its shape first.", "Circling C. Response: “Count again: 6 or 7?”", tools=[{"k": "cube", "n": 7}]),
         N("In this problem we check Jo.", "Jo's cubes are bigger than Brett's. Counting only works when the cubes are the same size.",
           ["Look at the cube sizes.", "Not the same size.", "Circle False."], "Frame: “The cubes are not the same size.”",
-          "Show a big cube and a small cube side by side.", "Circling True (12 > 8). Response: “Are the cubes the same size?”"),
+          "Show a big cube and a small cube side by side.", "Circling True (12 > 8). Response: “Are the cubes the same size?”", tools=[VOL(2, 2, 2), VOL(3, 2, 2)]),
     ],
     "youdo": [
         N("In this problem we find a volume.", "Count every cube once: 3 on the bottom, 1 and 2 on top: 6 cm³.", ["Count the bottom row.", "Count the top.", "Add: 6."],
@@ -176,7 +177,7 @@ attach(L, {
           tell="“Taller is not always greater.”", tools=[CMP(5, 6)]),
         N("In this problem we circle the greater volume.", "A is 7 cm³, B is 9 cm³, so B is greater.", ["Count A: 7.", "Count B: 9.", "Circle B."],
           "Frame: “B has the greater volume.”", "Write each volume under the shape.", "Circling A. Response: “Count both again.”",
-          tell="“Write each volume first.”"),
+          tell="“Write each volume first.”", tools=[CMP(7, 9)]),
         N("In this problem we count by layers.", "1 layer is 4 by 2: 8 cubes. 2 layers: 8 × 2 = 16 cm³.", ["Count 1 layer: 8.", "Count the layers: 2.", "8 × 2 = 16."],
           "Frame: “8 cubes in 1 layer, 2 layers.”", "Build 1 layer with cubes.", "Writing 8. Response: “How many layers?”",
           tell="“Count 1 layer, then the layers.”", tools=[VOL(4, 2, 2)]),
@@ -197,9 +198,79 @@ attach(L, {
           tell="“Multiply the 3 lengths. Check you get 24.”", reveals="Works back from a volume.", tools=[{"k": "volume", "l": 4, "w": 3, "h": 2}]),
     ],
     "exit": [
-        N("In this problem we compare 2 shapes.", "A is 5 cm³. B is 6 cm³. 5 < 6.", ["Count both.", "Write <."], "Read the question aloud.", "Read aloud; no prompting.",
-          "Writing >. Note it.", reveals="Compares by counting."),
-        N("In this problem we count by layers.", "4 × 3 = 12 cm³.", ["4 in a layer.", "3 layers: 12."], "Read the question aloud.", "Read aloud.",
-          "Writing 7 (4 + 3). Note it.", reveals="Counts a cuboid by layers."),
+        N("In this problem we compare 2 shapes.", "The cubes are the same size, so more cubes means more space: A is 5 cm³, B is 6 cm³, 5 < 6.", ["Count both.", "Write <."], "Read the question aloud.", "Read aloud; no prompting.",
+          "Writing >. Note it.", reveals="Compares by counting.", tools=[CMP(5, 6)]),
+        N("In this problem we count by layers.", "Every layer has the same 4 cubes, so 3 layers is 3 groups of 4: 4 × 3 = 12 cm³.", ["4 in a layer.", "3 layers: 12."], "Read the question aloud.", "Read aloud.",
+          "Writing 7 (4 + 3). Note it.", reveals="Counts a cuboid by layers.", tools=[VOL(2, 2, 3)]),
     ],
 })
+
+
+# ---------------------------------------------------------------- 26 Nov: support cards + warm-up guides (QA qw5)
+from lessons import _gd as _gd0
+
+
+def _S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _add_support(L, S):
+    for sec, lst in S.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, s in zip(L[sec], lst):
+            p["guide"] = (p.get("guide") or "") + _gd0(support=s)
+
+
+def _two(a, b):
+    return _S([f"Build shape A ({a} cubes) and shape B ({b} cubes) with interlocking cubes.", "Take each cube off as you count it.", "Put the 2 piles side by side: the bigger pile is the greater volume."],
+              ["Write a number on each cube in the picture: 1, 2, 3 ...", "Write each volume under its shape."], "“Same-size cubes: more cubes, more space.”", [{"k": "cube", "n": max(a, b)}, CMP(a, b)])
+
+
+def _lay(l, w, h, unit="cm³"):
+    return _S([f"Build 1 layer: {l} by {w} cubes ({l * w} cubes).", f"Build {h} layers the same.", f"Count in {l * w}s: {', '.join(str(l * w * i) for i in range(1, h + 1))}."],
+              ["Draw the top layer as a grid. Write the number of cubes.", f"Write × {h} for the layers."], f"“{l * w} cubes in each layer, {h} layers: {l * w} × {h} = {l * w * h} {unit}.”", [VOL(l, w, h)])
+
+
+_add_support(L, {
+    "prereq": [
+        _S(["Build a tower of 4 cubes.", "Take the cubes off one at a time: 1, 2, 3, 4."], ["Number each cube in the picture from the bottom."], "“Touch each cube once.”", [{"k": "cube", "n": 4}]),
+        _S(["Make 3 rows of 4 cubes.", "Count in 4s: 4, 8, 12."], ["Draw a 3 by 4 array."], "“3 groups of 4 is 12.”", [{"k": "array", "rows": 3, "cols": 4, "showTotal": True}]),
+        _S(["Build towers of 8 and 12 cubes.", "Stand them side by side: 8 is shorter."], ["Mark 8 and 12 on a 0 to 15 number line."], "“8 is less than 12.”", [CMP(8, 12)]),
+    ],
+    "ido": [_two(5, 7), _two(6, 8), _lay(3, 2, 2)],
+    "wedo": [_two(6, 6), _S(["Build A: 1 layer of 4 by 2 (8 cubes).", "Build B: 3 layers of 2 by 2 (4 cubes each).", "Count both: 8 and 12."],
+                            ["Draw each top layer as a grid. Multiply by the layers."], "“A is 8 cm³, B is 12 cm³.”", [VOL(4, 2, 1), VOL(2, 2, 3)]),
+             _S(["Build A (4 cubes), B (7 cubes), C (6 cubes).", "Line up the 3 piles of cubes."], ["Write the volume under each shape."], "“The biggest pile has the greatest volume.”", [{"k": "cube", "n": 7}]),
+             _S(["Show 1 big cube next to 1 small cube.", "Put small cubes inside a big cube: several fit.", "So we cannot compare by counting different cubes."],
+                ["Draw a big cube and a small cube side by side."], "“Counting works only when the cubes are the same size.”", [VOL(2, 2, 2), VOL(3, 2, 2)])],
+    "youdo": [_S(["Build the shape with 6 interlocking cubes.", "Take each cube off as you count it."], ["Number each cube in the picture: 3 on the bottom, then 1 and 2 on top."],
+                 "“6 cubes of 1 cm³ is 6 cm³.”", [{"k": "cube", "n": 6}]), _two(5, 6), _two(7, 9), _lay(4, 2, 2), _lay(4, 3, 2, "cubic inches"),
+              _S(["Build A: 2 layers of 3 by 2. Build B: 2 layers of 2 by 2.", "Count: 12 and 8."], ["Draw each top layer and multiply by 2."], "“12 is greater than 8.”", [VOL(3, 2, 2), VOL(2, 2, 2)]),
+              _S(["Build A (18 cubes) and B (12 cubes).", "Build Tom's shape: start with B and add cubes one at a time.", "Stop before you reach 18."],
+                 ["Draw a number line 12 to 18. Mark the numbers between."], "“Greater than 12 and less than 18.”", [{"k": "numberline", "from": 12, "to": 18, "step": 1, "labels": "all"}]),
+              _S(["Take 24 cubes.", "Make a layer of 4 by 3 (12 cubes).", "Put a 2nd layer on: 4 × 3 × 2 = 24."], ["Sketch the cuboid. Label the 3 lengths."], "“Length × width × height = 24.”", [VOL(4, 3, 2)])],
+    "exit": [_two(5, 6), _lay(2, 2, 3)],
+})
+# the sheet packs the full-width compare first: make it check A so the letters run A, B, C on the page
+L["prereq"] = [L["prereq"][2], L["prereq"][0], L["prereq"][1]]
+
+L["warm4_guides"] = [
+    _gd0(intro="We find 6 × 4.", steps=["Count in 4s 6 times.", "4, 8, 12, 16, 20, 24."], point="6 × 4 is 6 groups of 4.", ell="Frame: “6 groups of 4 is ___.”",
+         tier2="Multiplication chart: read down the 4 column.", watch="Writing 10. Response: “× means groups of.”", tools=[{"k": "multchart", "col": 4, "hit": [6, 4]}],
+         support=_S(["Make 6 rows of 4 counters.", "Count in 4s."], ["Draw a 6 by 4 array."], "“6 groups of 4 is 24.”", [{"k": "array", "rows": 6, "cols": 4, "showTotal": True}])),
+    _gd0(intro="We compare −3 and −7.", steps=["Find both on the number line.", "−3 is further right.", "Circle −3."], point="Further right on the number line is greater, also below 0.",
+         ell="Frame: “−3 is greater because it is further right.”", tier2="Number line −10 to 0.", watch="Circling −7. Response: “Which is closer to 0?”",
+         tools=[{"k": "numberline", "from": -10, "to": 0, "marks": [-3, -7]}],
+         support=_S(["Make a floor line −10 to 0.", "Stand on −3 and −7. Who is further right?"], ["Draw the line. Mark both."], "“−3 is further right, so it is greater.”", [{"k": "compare", "a": -3, "b": -7}])),
+    _gd0(intro="We add 438 and 275.", steps=["Ones: 8 + 5 = 13. Write 3, exchange 1 ten.", "Tens: 3 + 7 + 1 = 11. Write 1, exchange 1 hundred.", "Hundreds: 4 + 2 + 1 = 7."],
+         point="10 ones make 1 ten and 10 tens make 1 hundred, so we exchange.", ell="Frame: “I exchange 10 ___ for 1 ___.”", tier2="Base-10 blocks.", watch="Writing 6,113 (no exchange). Response: “13 ones is 1 ten and 3 ones.”",
+         tools=[{"k": "column", "op": "+", "a": 438, "b": 275}],
+         support=_S(["Build 438 and 275 with base-10 blocks.", "Join the ones, exchange 10 for 1 ten.", "Join the tens, exchange 10 for 1 hundred."], ["Draw the blocks; ring each 10."], "“438 + 275 = 713.”",
+                    [{"k": "column", "op": "+", "a": 438, "b": 275}])),
+    _gd0(intro="We find the area of a 6 cm by 4 cm rectangle.", steps=["4 rows of 6 squares.", "6 × 4 = 24.", "24 cm²."], point="Area counts the squares inside: 4 rows of 6 is 6 × 4.",
+         ell="Frame: “The area is ___ cm².”", tier2="Square tiles.", watch="Writing 20 (perimeter). Response: “Count the squares inside.”", tools=[{"k": "grid", "cols": 6, "rows": 4}],
+         support=_S(["Cover a 6 by 4 rectangle with square tiles.", "Count in 6s: 6, 12, 18, 24."], ["Draw it on squared paper. Shade the rows."], "“Area is the squares inside.”", [{"k": "array", "rows": 4, "cols": 6, "showTotal": True}])),
+]
+for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g

@@ -37,7 +37,7 @@ WARM4 = [
     calc("31 + 79 =", "110", "Add", "fluency"),
     Wm(big("3 km = {B} m"), "3,000", "3 km = ___ m", "Measure", "last week"),
     calc("180° − 125° =", "55°", "Angles", "last month"),
-    Wm(f'Round 73,499 to the nearest 10,000.{big("{B}")}', "70,000", "Round 73,499 to the nearest 10,000.", "Number", "last term"),
+    Wm(f'Round 734 to the nearest 10.{big("{B}")}', "730", "Round 734 to the nearest 10.", "Number", "last term"),
 ]
 
 L = dict(
@@ -108,7 +108,7 @@ L = dict(
              a="Hour 1: 40, hour 2: 30, hour 3: 20 liters. 50 ÷ 10 = 5, so it is empty at hour 5."),
     ],
     exit=[
-        dict(wide=True, prompt="The data is 30, 55, 70 and 100. Circle the best scale.", work=mc(["1s", "10s", "100s"]), a="b) 10s"),
+        dict(wide=True, prompt="The data is 4, 7, 9 and 12. Circle the best scale.", work=mc(["1s", "10s", "100s"]), a="a) 1s"),
         dict(wide=True, prompt="Plot the points. Join them with a ruler.",
              svg=G(hstack(htable([("Hour", ["Cars"]), ("1", ["3"]), ("2", ["5"]), ("3", ["4"]), ("4", ["8"])], fs=28, rh=50, lw=90, cw=80),
                           lgraph(["0", "1", "2", "3", "4"], 10, 1, [], "hour", "cars", w=520, h=300), gap=30), 6),
@@ -142,12 +142,12 @@ L["guide"] = guide(
     stuck="Cover the table except 1 column. Plot that point only. Then the next.",
     indep="Check every student's first ★ graph within 2 minutes. A ruler for every student. Read each question aloud.",
     skip="Protect: plot pairs and join with a ruler; choose a scale. Leave the ★★★ problems until plotting is secure.",
-    exits=["Data 30 to 100: chooses a 10s scale.", "Plots 4 pairs and joins them with a ruler."],
+    exits=["Data 4 to 12: chooses a 1s scale.", "Plots 4 pairs and joins them with a ruler."],
     show="Show Tiny's 51 point. “Where does 51 go? How do you know?” (Just above the 50 line: 1 more than 50.)",
     stems="“The horizontal axis shows ___.” “The vertical axis shows ___.” “The scale goes up in ___s.” “Week ___, ___ kilograms.”",
     support="Rulers, the grid tool, a number line for counting the scale, a card to cover the table.",
 )
-finish_warm(L, WARM4, "A number line for boxes 1 and 3; a km ruler picture for box 2; a place value chart for box 4.")
+finish_warm(L, WARM4, "A number line for boxes 1 and 3; a km ruler picture for box 2; a number line 730 to 740 for box 4.")
 L["learn_guide"] = gd(intro="In this part we learn 3 words: axis, scale and line graph.",
                       point="Each point on a line graph is one pair from the table: a time and an amount. Joining the points shows how the amount changes.",
                       ell="Trace across with a finger: “horizontal axis.” Trace up: “vertical axis.” Count the jumps: “scale.” Students copy and echo.",
@@ -163,7 +163,7 @@ attach(L, {
           "Frame: “3 across, 4 up.”", "Use a finger on the grid.", "Going up first. Response: “Across first, then up.”",
           tools=[{"k": "coordgrid", "xmax": 6, "ymax": 6, "points": [[3, 4, "A"]], "plot": True}]),
         N("In this problem we read a table.", "Find 10 am in the top row, then read down: 51.", ["Find 10 am.", "Read the number under it."],
-          "Frame: “At 10 am there are 51 biscuits.”", "Point and slide down.", "Reading 57. Response: “Slide down from 10 am.”",
+          "Frame: “At 10 am there are 51 biscuits.”", "Point and slide down.", "Reading 57. Response: “Slide down from 10 am.”", tools=[{"k": "datatable", "cols": BT[:4], "rows": ["Biscuits"], "data": [BIS[:4]], "highlight": [[0, 1]]}],
           stuck="Gate: if plotting a point is not secure, plot single points first."),
     ],
     "ido": [
@@ -186,14 +186,14 @@ attach(L, {
         N("In this problem we check Tiny's point.", "Each line is worth 10, so 51 is just above the 50 line, not on it.", ["Find the 50 line.", "51 is 1 more.", "Tiny is not right."],
           "Frame: “Tiny is not right because ___.”", "Point to 50 and 60.", "Agreeing with Tiny. Response: “Is 51 the same as 50?”", tools=[NL(50, 60, 1)]),
         N("In this problem we check 3 sentences.", "Time goes across; scales can go up in 2s, 5s, 10s; we join with a ruler.", ["Read 1 sentence.", "Look at a graph.", "Circle True or False."],
-          "Teach True = right, False = not right.", "Point to a graph for each.", "Calling sentence 2 true. Response: “Look at the biscuits graph: 10s.”"),
+          "Teach True = right, False = not right.", "Point to a graph for each.", "Calling sentence 2 true. Response: “Look at the biscuits graph: 10s.”", tools=[NL(0, 60, 10), RU]),
     ],
     "youdo": [
         N("In this problem we plot a table.", "★ Week across, height up. The scale goes up in 2s, so 7 is halfway between 6 and 8.", ["Read 1 column.", "Across, then up. Mark it.", "Join with a ruler."],
           "Frame: “Week ___, ___ centimeters.”", "Cover the other columns.", "Putting 7 on 6. Response: “The scale is 2s: 7 is between 6 and 8.”",
           tell="“Check the scale: it goes up in 2s.”", tools=[GR(5, 8), RU]),
         N("In this problem we choose the axis.", "★ Time goes across: horizontal.", ["Trace across.", "Circle it."], "Frame: “Time goes across.”",
-          "Trace with a finger.", "Circling vertical. Response: “Which way is across?”", tell="“Across is horizontal.”"),
+          "Trace with a finger.", "Circling vertical. Response: “Which way is across?”", tell="“Across is horizontal.”", tools=[{"k": "coordgrid", "xmax": 6, "ymax": 6}]),
         N("In this problem we complete a scale.", "★ Equal jumps of 20: 40 + 20 = 60, 60 + 20 = 80.", ["Find the jump: 20.", "Add 20.", "Add 20 again."],
           "Frame: “The scale goes up in 20s.”", "Jump on a number line.", "Writing 50. Response: “What is the jump?”", tell="“Every jump is the same.”", tools=[NL(0, 100, 20)]),
         N("In this problem we draw a line graph.", "★★ The scale starts at 20, not 0, because every value is above 20. Each line is 2 degrees.", ["Read 1 column.", "Plot each point.", "Join with a ruler."],
@@ -213,11 +213,76 @@ attach(L, {
           tell="“Step 1: the table. Step 2: when it is 0.”", reveals="Makes the data for a graph. Skip if overloaded.", tools=[NL(0, 50, 10)]),
     ],
     "exit": [
-        N("In this problem we choose a scale.", "10s.", ["Find the biggest."], "Read the question aloud.", "Read aloud.",
-          "Choosing 1s or 100s. Note it; reteach.", reveals="Chooses a scale from the data."),
+        N("In this problem we choose a scale.", "12 is the biggest: 1s fit (0 to 12). 10s would put 4, 7 and 9 between 0 and 10.", ["Find the biggest: 12.", "Try 1s.", "Circle a)."], "Read the question aloud.", "Read aloud.",
+          "Choosing 10s. Note it; reteach.", reveals="Chooses a scale from the data.", tools=[NL(0, 12, 1)]),
         N("In this problem we plot and join.", "(1, 3), (2, 5), (3, 4), (4, 8).", ["Across, then up."], "Read the question aloud.", "Read aloud.",
-          "Plotting up first. Note it for tomorrow.", reveals="Plots pairs and joins them."),
+          "Plotting up first. Note it for tomorrow.", reveals="Plots pairs and joins them.", tools=[{"k": "coordgrid", "xmax": 4, "ymax": 10, "points": [[1, 3, ""], [2, 5, ""], [3, 4, ""], [4, 8, ""]], "plot": True}]),
     ],
 })
+from lessons import _gd as _gd0
+
+
+def sup(c, v, say, tools):
+    return dict(concrete=c, visual=v, say=say, tools=tools)
+
+
+DT = lambda head, rows: {"k": "datatable", "cols": head, "rows": [""], "data": [rows]}
+PLOT = "Grid paper taped to the table; a counter for each point; a ruler to join."
+SUP = {
+    "prereq": [
+        sup(["Count 5 cubes at a time into a tower: 5, 10, 15, 20, 25."], ["Number line in 5s with jumps."], "“Each jump is 5.”", [NL(0, 30, 5)]),
+        sup(["Floor grid: walk 3 squares across, then 4 up; put a counter there."], ["Draw an arrow 3 across, then 4 up."], "“Across first, then up.”", [{"k": "coordgrid", "xmax": 6, "ymax": 6, "points": [[3, 4, "A"]], "plot": True}]),
+        sup(["Lay a ruler under the table; slide a finger from 10 am down to the number."], ["Ring 10 am and the number below it."], "“The column tells us the pair.”", [{"k": "datatable", "cols": BT[:4], "rows": ["Biscuits"], "data": [BIS[:4]], "highlight": [[0, 1]]}]),
+    ],
+    "ido": [
+        sup([PLOT, "Cover all but 1 column of the table; find the week, go up to the mass, place a counter.", "45 sits halfway between the 40 and 50 lines."],
+            ["Mark each point with a dot; join the dots with a ruler."], "“One column, one point.”", [DT(WK, HORSE), GR(8, 12), RU]),
+        sup(["Count in 10s on a counting stick to 90; count in 1s: too long."], ["Number line 0 to 100 in 10s; mark 20, 45, 60, 90."], "“Jumps of 10 reach 90 in 9 jumps.”", [NL(0, 100, 10)]),
+    ],
+    "wedo": [
+        sup([PLOT, "Day across, distance up: place a counter for each day."], ["Join the counters with a ruler; write day and distance on the axes."], "“The titles tell what each axis shows.”",
+            [{"k": "coordgrid", "xmax": 5, "ymax": 10, "points": [[1, 8, ""], [2, 6, ""], [3, 7, ""], [4, 9, ""], [5, 5, ""]], "plot": True}]),
+        sup(["Counting stick: count in 10s to 80."], ["Number line 0 to 80 in 10s; mark 15, 35, 50, 75."], "“10s fit all the data.”", [NL(0, 80, 10)]),
+        sup(["Ruler as the axis: find the 50 and 60 marks; where is 51?"], ["Number line 50 to 60 in 1s: 51 is next to 50."], "“51 is just above 50.”", [NL(50, 60, 1)]),
+        sup(["Hold up the biscuits graph: trace across (time), trace up (amount)."], ["Point to each part of a graph as you read each sentence."], "“Check each sentence on a real graph.”", [NL(0, 60, 10)]),
+    ],
+    "youdo": [
+        sup([PLOT, "Week across, height up; the scale is 2s, so 7 is between 6 and 8."], ["Plot each column; join with a ruler."], "“Each line is worth 2.”",
+            [{"k": "coordgrid", "xmax": 5, "ymax": 14, "points": [[0, 2, ""], [1, 4, ""], [2, 7, ""], [3, 9, ""], [4, 12, ""], [5, 14, ""]], "plot": True}]),
+        sup(["Lay a ruler flat (across) and stand one up (vertical)."], ["Draw both axes; write time under the across one."], "“Time goes across.”", [{"k": "coordgrid", "xmax": 6, "ymax": 6}]),
+        sup(["Counting stick in 20s: 0, 20, 40 ..."], ["Number line 0 to 100 with jumps of 20."], "“Every jump is 20.”", [NL(0, 100, 20)]),
+        sup([PLOT, "The axis starts at 20; count up in 2s to each temperature."], ["Plot each time; join with a ruler."], "“The vertical axis starts at 20.”", [DT(BT, ["24", "27", "30", "33", "35", "34"]), GR(6, 8), RU]),
+        sup(["Count in 100s to 900 on a counting stick."], ["Number line 0 to 1,000 in 100s; mark the data."], "“100s fit; 10s are too many jumps.”", [NL(0, 1000, 100)]),
+        sup(["Counting stick in 10s: 0, 10, 20, 30, 40, 50."], ["Write Ali's scale under a 10s number line and find the gap."], "“The jumps must be the same.”", [NL(0, 50, 10)]),
+        sup([PLOT, "First number the side in 5s, then place a counter for each hour."], ["Write the titles, plot the points, join with a ruler."], "“Numbers, titles, then points.”",
+            [DT(["0", "1", "2", "3", "4", "5"], ["50", "45", "35", "30", "20", "10"]), GR(5, 10), RU]),
+        sup(["Start with 50 cubes; take 10 away for each hour; count the hours to 0."], ["Number line 50 to 0 with jumps of 10."], "“5 jumps of 10 empty the tank.”",
+            [{"k": "numberline", "from": 0, "to": 50, "step": 10, "jumps": [[50, 40, "1"], [40, 30, "2"], [30, 20, "3"], [20, 10, "4"], [10, 0, "5"]]}]),
+    ],
+    "exit": [
+        sup(["Count in 1s to 12 on a ruler."], ["Number line 0 to 12; mark 4, 7, 9, 12."], "“1s fit; 10s squash the data.”", [NL(0, 12, 1)]),
+        sup([PLOT, "Hour across, cars up: 4 counters."], ["Join the counters with a ruler."], "“Across, then up.”", [{"k": "coordgrid", "xmax": 4, "ymax": 10, "points": [[1, 3, ""], [2, 5, ""], [3, 4, ""], [4, 8, ""]], "plot": True}]),
+    ],
+}
+for sec, lst in SUP.items():
+    assert len(lst) == len(L[sec]), (sec, len(lst))
+    for p, sp in zip(L[sec], lst):
+        p["guide"] = gd(**{**p["guide"].kw, "support": sp})
+
+L["warm4_guides"] = [
+    _gd0(intro="In this box we add 31 + 79.", steps=["79 + 1 = 80.", "30 more: 110."], point="Make a ten: take 1 from 31 to make 79 into 80.", ell="Frame: “31 + 79 = 110.”",
+         tier2="Number line.", watch="Writing 100 or 1010. Response: “Ones: 1 + 9 = 10, exchange.”", tools=[{"k": "numberline", "from": 70, "to": 120, "step": 10, "open": True, "jumps": [[79, 80, "+1"], [80, 110, "+30"]]}],
+         support=sup(["Base 10: 3 tens 1 one and 7 tens 9 ones; join the ones to make a ten."], ["Open number line: 79, +1, +30."], "“1 and 9 make a ten.”", [{"k": "column", "op": "+", "a": 31, "b": 79}])),
+    _gd0(intro="In this box we change km to m.", steps=["1 km = 1,000 m.", "3 km = 3 × 1,000 = 3,000 m."], point="Each km is 1,000 m, so 3 km is 3 lots of 1,000.", ell="Frame: “3 km is 3,000 m.”",
+         tier2="Conversion table.", watch="Writing 300. Response: “1 km is 1,000 m.”", tools=[{"k": "convert", "pair": "km-m", "rows": [1, 2, 3]}],
+         support=sup(["3 thousand cubes (base 10): each is 1,000."], ["Bar model: 3 parts of 1,000."], "“3 thousands.”", [{"k": "convert", "pair": "km-m", "rows": [1, 2, 3]}])),
+    _gd0(intro="In this box we subtract 180° − 125°.", steps=["125 + 5 = 130.", "130 + 50 = 180.", "5 + 50 = 55°."], point="Count on from 125 to 180 to find the difference.", ell="Frame: “180 − 125 = 55.”",
+         tier2="Number line.", watch="Writing 65. Response: “Count on carefully.”", tools=[{"k": "numberline", "from": 120, "to": 180, "step": 10, "open": True, "jumps": [[125, 130, "+5"], [130, 180, "+50"]]}],
+         support=sup(["Angle maker: a straight angle 180° split at 125°; the rest is 55°."], ["Open number line 125 to 180."], "“The two angles make a straight line.”", [{"k": "angle", "deg": 180, "split": 125}])),
+    _gd0(intro="In this box we round 734 to the nearest 10.", steps=["734 is between 730 and 740.", "Halfway is 735.", "734 is below 735: 730."], point="We round to the nearer ten.",
+         ell="Frame: “734 rounds to 730.”", tier2="Number line 730 to 740.", watch="Writing 740. Response: “Which ten is nearer?”", tools=[{"k": "numberline", "from": 730, "to": 740, "marks": [734, 735]}],
+         support=sup(["Base 10: 73 tens and 4 ones; nearer 73 tens or 74 tens?"], ["Number line 730 to 740; mark 734."], "“734 is closer to 730.”", [{"k": "numberline", "from": 730, "to": 740, "marks": [734, 735]}])),
+]
+
 big_boxes(L)
 finish(L)

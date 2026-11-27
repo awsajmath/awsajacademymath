@@ -51,12 +51,12 @@ L = dict(
     wrm="Custom CCSS lesson · #41",
     student_intro="In this lesson we will break a fraction into parts and write it as an addition.",
     warm4=[
-        dict(q='<p class="big">96 ÷ 4 =</p>', a="24", slide="96 ÷ 4 = ___", strand="Divide", when="fluency", calc=True),
+        dict(q='<p class="big">36 ÷ 4 =</p>', a="9", slide="36 ÷ 4 = ___", strand="Divide", when="fluency", calc=True),
         dict(q=f'Complete.<div class="vis">{xeq([(3, 4), "=", (None, 8)], fs=40)}</div>', a="6/8", slide="3/4 = ___/8", strand="Fractions", when="last week"),
         dict(q='Find the perimeter. A rectangle is 18 cm by 12 cm.<p class="big"><span class="box"></span> cm</p>', a="60 cm",
              slide="A rectangle is 18 cm by 12 cm. Find the perimeter.", strand="Measure", when="last month"),
-        dict(q='Find the change. Pay QR 1 for a pencil that costs QR 0.38.<p class="big">QR <span class="box"></span></p>', a="QR 0.62",
-             slide="Pay QR 1 for a pencil that costs QR 0.38. Find the change.", strand="Money", when="last term"),
+        dict(q='Find the change. Pay QR 50 for a book that costs QR 37.<p class="big">QR <span class="box"></span></p>', a="QR 13",
+             slide="Pay QR 50 for a book that costs QR 37. Find the change.", strand="Money", when="last term"),
     ],
     prereq=[
         dict(q=f'How many eighths are shaded?{bar(8, 3, w=200, h=30)}<p class="big">{SBOX} eighths</p>', a="3 eighths (3/8)", slide="How many eighths are shaded?"),
@@ -117,7 +117,7 @@ L = dict(
                                                                      xeq([("m", 2, 3, 5), "=", (None, 5), "+", (None, 5), "+", (3, 5)], fs=34), gap=6),
              a="2 3/5 = 5/5 + 5/5 + 3/5"),
         dict(stars=3, prompt="Tiny is wrong. Explain the mistake. Write it the right way.", svg=bubble("Tiny", [(4, 10), "=", (1, 5), "+", (3, 5)], fs=44),
-             work=lines(2) + f'<p class="frame">4/10 = {BOX} + {BOX}</p>', a="Tiny split the denominator too. The denominator stays 10: 4/10 = 1/10 + 3/10. (1/5 + 3/5 = 4/5, too big.)"),
+             work=lines(2) + f'<div class="vis">{blank_eq((4, 10), 2, fs=36)}</div>', a="Tiny split the denominator too. The denominator stays 10: 4/10 = 1/10 + 3/10 (or 2/10 + 2/10). (1/5 + 3/5 = 4/5, too big.)"),
     ],
     exit=[
         dict(wide=True, prompt="Write 4/6 as a sum in two different ways.", svg=col(blank_eq((4, 6), 2, fs=40), blank_eq((4, 6), 3, fs=40), gap=14),
@@ -154,7 +154,7 @@ L["guide"] = {
     "Sheet": """<h4>Student sheet</h4><p>Page 1: the 4 warm-up boxes and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stem</h4><p>“___ is the same as ___ + ___.”</p><h4>Support</h4><p>Colored pencils, fraction strips and number lines.</p>""",
 }
-L["warm_guide"] = warm_guide(['divide', 'fractions', 'measure', 'money'], "Give a multiplication chart for box 1 and play money for box 4.")
+L["warm_guide"] = warm_guide(['divide', 'fractions', 'measure', 'money'], "Give a multiplication chart for box 1 and play money (QR notes) for box 4.")
 for p, g in zip(L["prereq"], [
     _gd(intro="We count the shaded eighths.", point="Count unit fractions: 1 eighth, 2 eighths, 3 eighths.", say="“Count the shaded parts with me.”", ell="Say “eighths” together; point to each part.",
         tier2="Fold a paper strip into 8 and shade 3.", watch="Saying 3/5 (counting the unshaded parts as the bottom). “Count ALL the parts for the bottom.”",
@@ -224,3 +224,73 @@ for p, g in zip(L["exit"], [
     _gd(intro="Complete the sum for 1 2/5.", point="1 2/5 = 5/5 + 2/5.", ell="Frame: “1 whole is ___ fifths.”", tier2="Point to the whole bar first.",
         watch="Writing 1/5 + 2/5. “The whole bar is 5 fifths.”", reveals="Knows a whole is d/d. Students who write 1/5 need the whole-and-part pre-teach tomorrow."),
 ]): p["guide"] = g
+
+
+FB = lambda d, k, **x: {"k": "fractionbar", "den": d, "shaded": k, **x}
+FL = lambda d, marks=(), jumps=(), to=1: {"k": "numberline", "from": 0, "to": to, "den": d, **({"marks": list(marks)} if marks else {}), **({"jumps": [list(j) for j in jumps]} if jumps else {})}
+STRIP = "Fraction strips (or a paper strip folded into equal parts)."
+
+
+def sup(c, v, say, tools):
+    return dict(concrete=c, visual=v, say=say, tools=tools)
+
+
+TOOLS = {
+    "prereq": [[FB(8, 3)], [FB(5, 5)], [{"k": "counters", "n": 5, "color": "red"}, {"k": "partwhole", "whole": 5, "parts": [2, "?"]}]],
+    "ido": [[FB(8, 3), FL(8, ["1/8", "2/8", "3/8"])], [FL(6, ["5/6"], [[0, 2 / 6, "2/6"], [2 / 6, 5 / 6, "3/6"]])], [FB(8, 17, bars=3), {"k": "mixedfrac", "whole": 2, "num": 1, "den": 8}]],
+    "wedo": [[FB(6, 5)], [FB(5, 4)], [FL(10, ["7/10"], [[0, 0.3, "3/10"], [0.3, 0.5, "?"], [0.5, 0.7, "2/10"]])], [FB(4, 5, bars=2), {"k": "mixedfrac", "whole": 1, "num": 1, "den": 4}]],
+    "youdo": [[FB(8, 5)], [FB(7, 6)], [FL(10, ["6/10"], [[0, 0.4, "4/10"], [0.4, 0.6, "2/10"]])], [FB(5, 4)], [FB(7, 5)], [FB(9, 7), FB(12, 9)],
+              [FB(5, 13, bars=3), {"k": "mixedfrac", "whole": 2, "num": 3, "den": 5}], [FB(10, 4), FB(5, 4)]],
+    "exit": [[FB(6, 4)], [FB(5, 7, bars=2), {"k": "mixedfrac", "whole": 1, "num": 2, "den": 5}]],
+}
+SUP = {
+    "prereq": [
+        sup([STRIP, "Fold a strip into 8; color 3 parts.", "Count: 1 eighth, 2 eighths, 3 eighths."], ["Draw a bar in 8 parts; shade 3."], "“Each part is 1 eighth.”", [FB(8, 3)]),
+        sup(["Lay 5 fifth pieces on a whole strip: they fill it."], ["Draw a bar in 5 parts; shade all 5."], "“All the parts make 1 whole: 5 fifths.”", [FB(5, 5)]),
+        sup(["5 counters: move 2 to one side. How many are left?"], ["Part-whole model: 5 at the top, 2 and ? below."], "“5 is 2 and 3.”", [{"k": "partwhole", "whole": 5, "parts": [2, "?"]}]),
+    ],
+    "ido": [
+        sup([STRIP, "Take 3 eighth pieces in 3 colors: 1 + 1 + 1.", "Put 2 of them together: 1 + 2."], ["Color the bar part by part; write one fraction for each color."], "“Same 3 eighths, split a new way.”", [FB(8, 3)]),
+        sup(["Floor number line 0 to 1 in sixths: hop 2 steps, then 3 steps."], ["Draw the 2 hops on a line in sixths."], "“2 sixths and 3 sixths land on 5 sixths.”", [FL(6, ["5/6"], [[0, 2 / 6, "2/6"], [2 / 6, 5 / 6, "3/6"]])]),
+        sup([STRIP, "Lay 2 whole strips of 8 eighths and 1 more eighth."], ["Draw 3 bars: 2 full, 1 with 1 part shaded."], "“1 whole is 8 eighths.”", [{"k": "mixedfrac", "whole": 2, "num": 1, "den": 8}]),
+    ],
+    "wedo": [
+        sup([STRIP, "Take 5 sixth pieces in 2 colors.", "Try another split."], ["Color 5 of 6 parts in 2 colors."], "“Many splits are right if the parts make 5.”", [FB(6, 5)]),
+        sup([STRIP, "Copy the bar: 1 blue fifth, 3 orange fifths."], ["Write the fraction under each color."], "“1 fifth and 3 fifths make 4 fifths.”", [FB(5, 4)]),
+        sup(["Floor line in tenths: hop 3, then hop the missing part, then hop 2: land on 7."], ["Count the steps in each hop."], "“3 + ? + 2 = 7, so the hop is 2 tenths.”", [FL(10, ["7/10"], [[0, 0.3, "3/10"], [0.3, 0.5, "?"], [0.5, 0.7, "2/10"]])]),
+        sup([STRIP, "1 whole strip of 4 quarters and 1 more quarter."], ["Draw 2 bars in quarters: 4 shaded and 1 shaded."], "“1 whole is 4 quarters.”", [{"k": "mixedfrac", "whole": 1, "num": 1, "den": 4}]),
+    ],
+    "youdo": [
+        sup([STRIP, "Copy the colors: 2 blue eighths, 3 orange eighths."], ["Write each color as eighths."], "“The parts are eighths, so the bottom stays 8.”", [FB(8, 5)]),
+        sup([STRIP, "Copy the 3 colors with sevenths."], ["Write each color as sevenths."], "“1 + 2 + 3 = 6 sevenths.”", [FB(7, 6)]),
+        sup(["Floor line in tenths: hop 4, then hop 2."], ["Count the steps in each hop."], "“Count the jumps, not the lines.”", [FL(10, ["6/10"], [[0, 0.4, "4/10"], [0.4, 0.6, "2/10"]])]),
+        sup([STRIP, "Take 4 fifth pieces, one at a time."], ["Color 4 parts in 4 colors."], "“Each piece is 1 fifth.”", [FB(5, 4)]),
+        sup([STRIP, "Take 5 seventh pieces; split them 1 and 4, then 2 and 3."], ["Draw the bar twice with different colors."], "“Two different splits of 5.”", [FB(7, 5)]),
+        sup(["7 counters: take away 2 and 3; how many left?", "9 counters: take away 4."], ["Part-whole model with the numerators."], "“The top numbers must add to the whole.”", [{"k": "partwhole", "whole": 7, "parts": [2, "?", 3]}, {"k": "partwhole", "whole": 9, "parts": ["?", 4]}]),
+        sup([STRIP, "2 whole strips of 5 fifths and 3 more fifths."], ["Draw 3 bars in fifths: 5, 5 and 3 shaded."], "“Each whole is 5 fifths.”", [{"k": "mixedfrac", "whole": 2, "num": 3, "den": 5}]),
+        sup(["Fraction strips: lay 1 fifth + 3 fifths under 4 tenths.", "They are not the same length."], ["Draw a bar in tenths and a bar in fifths; compare."], "“Fifths are bigger than tenths.”", [FB(10, 4), FB(5, 4)]),
+    ],
+    "exit": [
+        sup([STRIP, "Take 4 sixth pieces; split them 2 ways."], ["Color the bar in 2 or 3 colors."], "“The parts are sixths.”", [FB(6, 4)]),
+        sup([STRIP, "1 whole strip of 5 fifths and 2 more fifths."], ["Draw 2 bars in fifths: 5 and 2 shaded."], "“1 whole is 5 fifths.”", [{"k": "mixedfrac", "whole": 1, "num": 2, "den": 5}]),
+    ],
+}
+for sec, lst in SUP.items():
+    assert len(lst) == len(L[sec]) == len(TOOLS[sec]), (sec, len(lst))
+    for p, sp, t in zip(L[sec], lst, TOOLS[sec]):
+        p["guide"] = p["guide"] + _gd(tools=t, support=sp)
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we divide 36 by 4.", steps=["Think 4 × ? = 36.", "4 × 9 = 36.", "36 ÷ 4 = 9."], point="Division undoes multiplication.",
+        ell="Frame: “36 ÷ 4 = 9.”", tier2="Multiplication chart: the 4 column.", watch="Writing 8. Response: “4 × 8 = 32. Try 9.”", tools=[{"k": "multchart", "col": 4, "hit": [9, 4]}],
+        support=sup(["Share 36 counters into 4 groups."], ["Bar model: 36 in 4 equal parts."], "“4 groups of 9 make 36.”", [{"k": "barmodel", "mode": "share", "total": 36, "groups": 4, "each": "?", "answer": 9}])),
+    _gd(intro="In this box we find an equal fraction in eighths.", steps=["Quarters cut in half make eighths.", "Each quarter is 2 eighths.", "3 quarters is 6 eighths."], point="Cutting each part in 2 doubles the parts and the shaded parts: same amount.",
+        ell="Frame: “3 quarters is 6 eighths.”", tier2="Fraction strips: quarters over eighths.", watch="Writing 3. Response: “Each quarter is 2 eighths.”", tools=[{"k": "fractionlines", "dens": [4, 8], "marks": ["3/4"]}],
+        support=sup(["Lay 3 quarter strips; match them with eighth strips."], ["Draw a bar in quarters, shade 3; cut each part in half."], "“Same length, more parts.”", [FB(4, 3), FB(8, 6)])),
+    _gd(intro="In this box we find the perimeter of a rectangle.", steps=["Sides: 18, 12, 18, 12.", "18 + 18 = 36; 12 + 12 = 24.", "36 + 24 = 60 cm."], point="Perimeter is all the way round: add all 4 sides.",
+        ell="Frame: “The perimeter is 60 cm.”", tier2="Sketch and label all 4 sides.", watch="Writing 30 (2 sides) or 216 (area). Response: “Go all the way round.”", tools=[{"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [18, 12, 18, 12], "answer": 60}],
+        support=sup(["Make the rectangle with string; lay the string straight along a meter stick."], ["Sketch the rectangle and write each side."], "“Add every side once.”", [{"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [18, 12, 18, 12], "answer": 60}])),
+    _gd(intro="In this box we find the change.", steps=["Count on from QR 37 to QR 40: 3.", "QR 40 to QR 50: 10.", "3 + 10 = QR 13."], point="Change is the difference between what we pay and the price.",
+        ell="Frame: “The change is QR 13.”", tier2="Count on with notes.", watch="Writing QR 87 (adding). Response: “We pay more than it costs. Find the difference.”", tools=[{"k": "coins", "bills": [50], "price": "QR 37"}],
+        support=sup(["Play money: price QR 37; count on with QR 1 notes to 40, then a QR 10 note to 50."], ["Number line from 37 to 50: jumps of 3 and 10."], "“Count on from the price to what we paid.”", [{"k": "numberline", "from": 35, "to": 50, "jumps": [[37, 40, "+3"], [40, 50, "+10"]]}, {"k": "coins", "bills": [10, 1, 1, 1]}])),
+]

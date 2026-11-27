@@ -19,8 +19,8 @@ def J(a, b, **k):
 
 WARM4 = [
     calc("9 × 6 =", "54", "Multiplication facts", "fluency"),
-    Wm(wq("Count back in 2s. Write the next number.") + fr("4, 2, 0, {B}"), "−2", "Count back in 2s: 4, 2, 0, ___", "Negative numbers", "last week"),
-    calc("36 × 10 =", "360", "Multiply by 10", "last month"),
+    Wm(wq("Write the bigger fraction: 3/8 or 5/8.") + fr("{B}"), "5/8", "Which is bigger: 3/8 or 5/8?", "Fractions", "last month"),
+    Wm(wq("Round 486 to the nearest 10.") + fr("{B}"), "490", "Round 486 to the nearest 10.", "Rounding", "last term"),
     Wm(wq("A square has sides of 7 cm. Find the perimeter.") + fr("Perimeter = {B} cm"), "28 cm", "A square has sides of 7 cm. Find the perimeter.",
        "Perimeter", "last term"),
 ]
@@ -90,7 +90,7 @@ L["guide"] = guide(
     dnm="Count the jumps, not the numbers (counting the numbers gives 1 too many). The difference is always positive.",
     model="A number line through zero with 2 colored jumps: one to 0, one from 0. Thermometers for temperature.",
     avoid="Counting every 1 for big numbers (−47 and 54). Writing a negative difference.",
-    strands=["multiplication facts (fluency)", "negative numbers (last week)", "multiply by 10 (last month)", "perimeter (last term)"],
+    strands=["multiplication facts (fluency)", "fractions (last month)", "rounding (last term)", "perimeter (last term)"],
     checks=["−3 on a number line.", "4 jumps from 2 to 6.", "3 + 4 = 7."],
     gate="if students count the numbers instead of the jumps (5 for 2 to 6), stop: hop a finger and count each hop, starting at 0 hops.",
     vocab=[("difference", "how far apart 2 numbers are"), ("negative number", "a number less than 0, like −2"), ("jump", "a step along the number line")],
@@ -110,7 +110,7 @@ L["guide"] = guide(
     stems="“From ___ to 0 is ___.” “From 0 to ___ is ___.” “The difference is ___.”",
     support="Number lines from −10 to 10 and −20 to 20, a thermometer, counters.",
 )
-finish_warm(L, WARM4, "Give a multiplication chart for box 1, a number line from −10 to 10 for box 2, a place value chart for box 3 and squared paper for box 4.")
+finish_warm(L, WARM4, "Give a multiplication chart for box 1, fraction strips for box 2, a number line for box 3 and squared paper for box 4.")
 L["learn_guide"] = gd(intro="In this part we learn 3 words: difference, negative number and jump.",
                       point="The difference is the distance between 2 numbers. −2 is 2 jumps from 0, and 3 is 3 jumps from 0, so they are 2 + 3 = 5 apart.",
                       ell="Act it out: 0 is a line on the floor. Step back 2, then forward 3. Echo: “The difference is 5.”",
@@ -183,3 +183,64 @@ attach(L, {
           "Writing 18. Note it.", reveals="Same sign: count the jumps."),
     ],
 })
+
+
+# ---------- QA qw5 b03 (27 Nov): tools on every problem, Visual / concrete support card, warm-up notes + tools (Tim, 25 Nov 1-3)
+def SP(concrete, visual, say, tools):
+    return dict(concrete=concrete, visual=visual, say=say, tools=tools)
+
+
+def DIFF(a, b):
+    """support card: walk a floor number line through 0, then 2 jumps."""
+    lo, hi = min(a, b), max(a, b)
+    if lo < 0 < hi:
+        return SP([f"Make a floor number line with 0 in the middle.", f"Stand on {lo}. Step to 0: {-lo} steps.", f"Step on to {hi}: {hi} steps. Add: {hi - lo}."],
+                  [f"Draw 2 jumps: {lo} to 0 and 0 to {hi}.", f"Write {-lo} and {hi} on the jumps. Add: {hi - lo}."],
+                  "“The difference is how many steps apart. Jump to 0, then from 0.”", [J(lo, hi)])
+    return SP([f"Stand on {lo} on a floor number line.", f"Step to {hi}, counting each step: {hi - lo}."],
+              [f"Draw the hops from {lo} to {hi}. Count the hops, not the numbers."], "“Both are on the same side of 0: we do not cross 0.”", [NL(lo - 1, hi + 1, jumps=[[lo, hi, str(hi - lo)]])])
+
+
+ADD_T = {("prereq", 2): [NL(0, 10, jumps=[[3, 7, "+ 4"]])], ("exit", 0): [J(-4, 5)], ("exit", 1): [NL(-12, -6, jumps=[[-11, -7, "?"]])]}
+SUPP = {
+    "prereq": [SP(["Walk back from 0 on a floor number line: −1, −2, −3."], ["Label the empty mark: 3 left of 0 is −3."], "“Left of 0, the numbers are negative.”", [NL(-5, 5)]),
+               SP(["Hop a counter from 2 to 6. Say a number only when you land."], ["Draw the 4 hops as arcs. Count the arcs."], "“Count the hops, not the numbers.”", [NL(0, 10, jumps=[[2, 3, ""], [3, 4, ""], [4, 5, ""], [5, 6, ""]])]),
+               SP(["Make 3 counters and 4 counters. Count all: 7."], ["Number line: start at 3, jump 4."], "“3 and 4 more is 7.”", [NL(0, 10, jumps=[[3, 7, "+ 4"]])])],
+    "ido": [DIFF(-2, 3), DIFF(-8, 9),
+            SP(["Use a thermometer strip: put a peg at −7 and one at 8.", "Count the degrees up to 0: 7. Then up to 8: 8."], ["Draw the thermometer. Mark 2 jumps: 7 and 8.", "7 + 8 = 15."], "“A thermometer is a number line standing up.”", [J(-7, 8)])],
+    "wedo": [DIFF(-1, 2), DIFF(-5, 7), DIFF(-3, 1), DIFF(-11, -7)],
+    "youdo": [DIFF(-3, 2), DIFF(-2, 5), DIFF(-3, 3), DIFF(-4, 8),
+              SP(["Draw floors on a tall strip: −3 at the bottom, 0, then up to 18.", "Count floors up to 0: 3. Then up to 18: 18."], ["Vertical number line with 2 jumps: 3 and 18.", "3 + 18 = 21."], "“Go up to floor 0 first, then on up.”", [J(-3, 18)]),
+              SP(["Stand on −4 on a floor line. Walk to 6: 10 steps.", "Try the other pairs the same way."], ["Draw the jumps for each pair: 10, 14, 2, 9."], "“Only −4 and 6 are 10 steps apart.”", [J(-4, 6), J(-4, 10)]),
+              SP(["Use a long strip: mark −32, 0 and 65.", "Jump to 0: 32. Jump from 0: 65."], ["Draw 2 jumps, 32 and 65. Add in columns: 97."], "“Big numbers: jump to 0 and add. No counting in 1s.”", [J(-32, 65), {"k": "column", "op": "+", "a": 32, "b": 65}]),
+              SP(["Mark 54, 0 and −47 on a strip.", "One jump of 54 and one of 47."], ["Draw the 2 jumps. 54 + 47 = 101."], "“2 jumps are faster than 101 small steps.”", [J(-47, 54), {"k": "column", "op": "+", "a": 54, "b": 47}])],
+    "exit": [DIFF(-4, 5), DIFF(-11, -7)],
+}
+for sec, cards in SUPP.items():
+    assert len(cards) == len(L[sec])
+    for i, (p, c) in enumerate(zip(L[sec], cards)):
+        kw = dict(p["guide"].kw); kw["support"] = c
+        if (sec, i) in ADD_T and not kw.get("tools"): kw["tools"] = ADD_T[(sec, i)]
+        p["guide"] = gd(**kw)
+
+L["warm4_guides"] = [
+    gd(intro="In this box we multiply 9 by 6.", steps=["Think 10 × 6 = 60.", "Take away 1 six: 54."], point="9 × 6 is 1 six less than 10 × 6.",
+       ell="Frame: “9 groups of 6 is ___.”", tier2="Multiplication chart, column 6.", watch="Writing 56. Response: “60 take away 6.”",
+       tools=[{"k": "multchart", "col": 6, "hit": [9, 6]}, {"k": "array", "rows": 9, "cols": 6, "showTotal": True}],
+       support=SP(["Make 9 rows of 6 counters.", "Add 1 row: 60. Take it away: 54."], ["Draw a 10 by 6 array. Cross out 1 row."], "“9 sixes is 10 sixes take away 6.”", [{"k": "array", "rows": 9, "cols": 6}])),
+    gd(intro="In this box we compare 3/8 and 5/8.", steps=["Both are eighths: same size parts.", "5 parts is more than 3 parts.", "Write 5/8."], point="With the same denominator the parts are the same size, so more parts is bigger.",
+       ell="Frame: “___ is bigger because ___.”", tier2="Fraction strips: eighths.", watch="Writing 3/8. Response: “Shade both. Which shows more?”",
+       tools=[{"k": "fractionlines", "dens": [8], "marks": ["3/8", "5/8"]}],
+       support=SP(["Take 3 eighth strips and 5 eighth strips.", "Line them up: 5 eighths is longer."], ["Draw 2 bars in eighths. Shade 3 and 5."], "“Same size parts: 5 parts is more than 3.”", [{"k": "fractionbar", "den": 8, "shaded": 3}, {"k": "fractionbar", "den": 8, "shaded": 5}])),
+    gd(intro="In this box we round 486 to the nearest 10.", steps=["486 is between 480 and 490.", "Halfway is 485.", "486 is past halfway: 490."], point="Round to the ten that is closer on the number line.",
+       ell="Frame: “486 is closer to ___.”", tier2="Number line 480 to 490.", watch="Writing 480 or 500. Response: “Which ten is closer?”",
+       tools=[{"k": "numberline", "from": 480, "to": 490, "step": 1, "labels": [480, 485, 490], "marks": [486]}],
+       support=SP(["Build 486: 4 hundreds, 8 tens, 6 ones.", "6 ones is more than half a ten."], ["Draw 480 to 490. Mark 485 and 486."], "“Past halfway, so it rounds up to 490.”", [{"k": "numberline", "from": 480, "to": 490, "step": 1, "labels": "all", "marks": [486]}])),
+    gd(intro="In this box we find the perimeter of a square with 7 cm sides.", steps=["A square has 4 equal sides.", "7 + 7 + 7 + 7 = 28 cm."], point="Perimeter adds all 4 sides; a square's sides are equal, so 4 × 7.",
+       ell="Frame: “The perimeter is ___ cm.”", tier2="Draw it on squared paper.", watch="Writing 49 (area) or 14. Response: “Go all the way around.”",
+       tools=[{"k": "grid", "cols": 7, "rows": 7}],
+       support=SP(["Lay 4 strips of 7 cm in a square.", "Count 7 four times: 28."], ["Draw the square. Label all 4 sides 7 cm."], "“4 sides of 7 is 28.”", [{"k": "grid", "cols": 7, "rows": 7}, {"k": "equalgroups", "groups": 4, "each": 7, "total": 28}])),
+]
+for w, g in zip(L["warm4"], L["warm4_guides"]):
+    w["guide"] = g
+

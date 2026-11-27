@@ -46,7 +46,7 @@ L = dict(
              notes="SAY: '20 is 2 × 10. So I multiply by 2, then by 10.' Write 342 × 2 = 684. Then × 10: the digits move one place left, 6,840. SAY: 'To multiply by 20, I multiply by 2 and then by 10.'"),
         dict(prompt="14 × 300", svg=C(["14", None, None], ["× 100", "× 3"]), a="14 × 100 = 1,400, 1,400 × 3 = 4,200",
              notes="THINK ALOUD: '300 is 3 × 100. Multiply by 100 first: 1,400. Then × 3: 4,200.' ASK: 'Would × 3 first, then × 100 work too?' (Yes: 42 × 100.)"),
-        dict(prompt="5,600 ÷ 80", svg=C(["5,600", None, None], ["÷ 10", "÷ 8"]), a="5,600 ÷ 10 = 560, 560 ÷ 8 = 70",
+        dict(prompt="Find 5,600 ÷ 80 in 2 steps.", svg=C(["5,600", None, None], ["÷ 10", "÷ 8"]), a="5,600 ÷ 10 = 560, 560 ÷ 8 = 70",
              notes="SAY: '80 is 10 × 8. To divide by 80, divide by 10, then by 8.' 560 ÷ 8 = 70. CHECK: 70 × 80 = 5,600. 'Divide both times: do not switch to ×.'"),
     ],
     wedo=[
@@ -56,7 +56,7 @@ L = dict(
              notes="ASK: 'What is 600 split into?' (6 × 100.) × 100 first: 1,200. × 6: 7,200."),
         dict(prompt="6,400 ÷ 200", svg=C(["6,400", None, None], ["÷ 100", "÷ 2"]), a="64, then 32",
              notes="ASK: '200 = 2 × 100. Which step first?' ÷ 100 = 64. ÷ 2 = 32. CHECK: 32 × 200 = 6,400."),
-        dict(prompt="Jack and Brett work out 3,500 ÷ 70. Who is right?",
+        dict(prompt="Jack and Brett work out 3,500 ÷ 70. Circle who is right.",
              svg=col(row(T("Jack:"), C(["3,500", "350", "2,450"], ["÷ 10", "× 7"], minw=80, gap=80), gap=10),
                      row(T("Brett:"), C(["3,500", "350", "50"], ["÷ 10", "÷ 7"], minw=80, gap=80), gap=10), gap=12),
              work=choices(["Jack", "Brett"]) + f'<p class="frame">The mistake is {BOX}</p>', a="Brett: 50. Jack multiplied by 7 instead of dividing.",
@@ -67,7 +67,7 @@ L = dict(
         dict(stars=1, prompt="Complete the sentences.",
              work=f'<p class="frame">To multiply by 50, multiply by 5, then by {BOX}.</p><p class="frame">To multiply by 200, multiply by {BOX}, then by {BOX}.</p><p class="frame">To multiply by 7,000, multiply by 7, then by {BOX}.</p>', a="10 · 2 and 100 · 1,000"),
         dict(stars=1, prompt="7 × 500", svg=C(["7", None, None], ["× 5", "× 100"]), a="35, then 3,500"),
-        dict(stars=2, prompt="Show the steps.", svg=col(T("6,000 × 8"), C(["6,000", None], ["× 8"]), T("300 × 90"), C(["300", None, None], ["× 9", "× 10"]), gap=8), a="6,000 × 8 = 48,000 · 300 × 90: 2,700, then 27,000"),
+        dict(stars=2, prompt="Show the steps.", wide=True, svg=row(col(T("6,000 × 8"), C(["6,000", None], ["× 8"]), gap=6), col(T("300 × 90"), C(["300", None, None], ["× 9", "× 10"]), gap=6), gap=60), a="6,000 × 8 = 48,000 · 300 × 90: 2,700, then 27,000"),
         dict(stars=2, prompt="Use 42 × 3 = 126. Complete.", work=S("42 × 30 = □", "42 × 300 = □", "420 × 3 = □"), a="1,260 · 12,600 · 1,260"),
         dict(stars=2, prompt="4,200 ÷ 200", svg=C(["4,200", None, None], ["÷ 100", "÷ 2"]), a="42, then 21"),
         dict(stars=3, prompt="Find the missing numbers.", work=S("300 × □ = 9,000", "□ × 90 = 27,000"), a="30 · 300"),
@@ -75,8 +75,8 @@ L = dict(
              a="8 × 40 = 320 · 3,200 ÷ 80 = 40 · 4 × 800 = 3,200 · 32,000 ÷ 40 = 800"),
     ],
     exit=[
-        dict(wide=True, work="", prompt="13 × 300. Show the two steps.", svg=C(["13", None, None], ["× 100", "× 3"]), a="1,300, then 3,900"),
-        dict(wide=True, work="", prompt="4,200 ÷ 70. Show the two steps.", svg=C(["4,200", None, None], ["÷ 10", "÷ 7"]), a="420, then 60"),
+        dict(wide=True, work="", prompt="Show the 2 steps for 13 × 300.", svg=C(["13", None, None], ["× 100", "× 3"]), a="1,300, then 3,900"),
+        dict(wide=True, work="", prompt="Show the 2 steps for 4,200 ÷ 70.", svg=C(["4,200", None, None], ["÷ 10", "÷ 7"]), a="420, then 60"),
     ],
 )
 
@@ -234,13 +234,13 @@ L["youdo"][6]["wide"] = True
 upgrade28(L,
     warm4=[
         Wm(calc("7 × 8 ="), "56", "7 × 8 = ___", "Times facts", "fluency", calc=True),
-        Wm(calc("4,500 ÷ 100 ="), "45", "4,500 ÷ 100 = ___", "Divide by 100", "last week", calc=True),
+        Wm(calc("456 + 378 ="), "834", "456 + 378 = ___", "Add 3-digit numbers", "last week", calc=True),
         Wm(f'Round 6,482 to the nearest 100.{fr("{B}")}', "6,500", "Round 6,482 to the nearest 100.", "Rounding", "last month"),
         Wm(f'A rectangle is 6 cm long and 4 cm wide. Find its area.{fr("{B} sq cm")}', "24 square cm",
            "A rectangle is 6 cm by 4 cm. Find its area.", "Area", "last term"),
     ],
     student_intro="In this lesson we will multiply and divide by 20, 300, 80 and more. We split the number and work in two steps.",
-    warm_tier2="Multiplication chart for box 1; place value chart for box 2; number line for box 3; grid paper for box 4.",
+    warm_tier2="Multiplication chart for box 1; base-10 blocks for box 2; number line for box 3; grid paper for box 4.",
     intros=dict(
         prereq=["In this problem we multiply 24 by 10.", "In this problem we divide 480 by 10.", "In this problem we find 6 × 4."],
         ido=["In this problem we find 342 × 20 in two steps.", "In this problem we find 14 × 300 in two steps.",
@@ -260,3 +260,88 @@ upgrade28(L,
         exit=[[PV("1,300", _TH)], [PV("420", _TH), MC(col=7, hit=[6, 7])]]))
 from defs._yb28 import fillpics
 fillpics(L, skip={("youdo", 7)})
+
+
+# ---- 26 Nov: visual / concrete support card on every problem, warm-up wording + tools (def-only)
+from lessons import _gd as _gd0
+
+
+def SP(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def add_support(L, d):
+    for sec, lst in d.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, s in zip(L[sec], lst):
+            g = p.get("guide", "")
+            if "gsupport" not in g:
+                p["guide"] = g + _gd0(support=s)
+
+
+_TTH = ["TTh", "Th", "H", "T", "O"]
+AR = lambda r, c: {"k": "array", "rows": r, "cols": c, "showTotal": True}
+EG = lambda g, e, item=None: {"k": "equalgroups", "groups": g, "each": e, **({"item": item} if item else {})}
+add_support(L, {
+    "prereq": [
+        SP(["Show 24 with counters on a place value chart: 2 tens, 4 ones.", "Make every counter 10 times bigger: 2 hundreds, 4 tens.", "Read 240."], ["Draw the chart.", "Draw arrows: each digit moves 1 place left."],
+           "“× 10 makes each digit 10 times bigger. The 0 holds the ones place.”", [PV("24", _TH)]),
+        SP(["Show 480 with counters: 4 hundreds, 8 tens.", "Make each counter 10 times smaller: 4 tens, 8 ones.", "Read 48."], ["Draw the chart.", "Draw arrows: each digit moves 1 place right."],
+           "“÷ 10 makes each digit 10 times smaller.”", [PV("480", _TH)]),
+        SP(["Make 6 groups of 4 cubes.", "Count in 4s: 24."], ["Draw a 6 by 4 array.", "Count the rows in 4s."], "“6 groups of 4 is 24.”", [AR(6, 4), MC(col=6, hit=[4, 6])]),
+    ],
+    "ido": [
+        SP(["Show 342 on a place value chart.", "Double each column: 684.", "Make every counter 10 times bigger: 6,840."], ["Draw 342 × 20 as 2 rows of 342 (684).", "Then 10 copies of 684: 6,840."],
+           "“20 is 2 tens. Two of them, then 10 times bigger.”", [PV("342", _TH), PV("6,840", _TH)]),
+        SP(["Show 14 on a place value chart.", "Make every counter 100 times bigger: 1,400.", "Make 3 groups of it: 4,200."], ["Draw 3 bars of 1,400.", "1,400 + 1,400 + 1,400 = 4,200."],
+           "“300 is 3 hundreds: × 100, then 3 groups.”", [PV("1,400", _TH), {"k": "barmodel", "mode": "equal", "groups": 3, "each": 1400, "total": "?"}]),
+        SP(["Show 5,600 on a place value chart.", "Make each counter 10 times smaller: 560.", "Share 560 into 8 groups: 70."], ["Draw 560 shared into 8 equal parts.", "Each part is 70. Check: 8 × 70 = 560."],
+           "“÷ 80 is ÷ 10, then share into 8.”", [PV("5,600", _TH), {"k": "barmodel", "mode": "share", "total": 560, "groups": 8, "each": "?"}]),
+    ],
+    "wedo": [
+        SP(["Show 12 on a place value chart.", "Double it: 24. Then 10 times bigger: 240."], ["Draw 2 bars of 12 (24).", "Then 24 × 10 on the chart: 240."], "“× 20 is × 2, then × 10.”", [PV("24", _TH), {"k": "barmodel", "mode": "equal", "groups": 2, "each": 12, "total": "?"}]),
+        SP(["Show 12 on a place value chart.", "Make it 100 times bigger: 1,200.", "Make 6 groups: 7,200."], ["Draw 6 bars of 1,200.", "Count in 1,200s: 7,200."], "“600 is 6 hundreds.”", [PV("1,200", _TTH), {"k": "barmodel", "mode": "equal", "groups": 6, "each": 1200, "total": "?"}]),
+        SP(["Show 6,400 on a place value chart.", "Make each counter 100 times smaller: 64.", "Share 64 cubes into 2 groups: 32."], ["Draw 64 split in half.", "Each half is 32. Check: 32 × 200 = 6,400."],
+           "“÷ 200 is ÷ 100, then halve.”", [PV("6,400", _TH), {"k": "barmodel", "mode": "share", "total": 64, "groups": 2, "each": "?"}]),
+        SP(["Do Brett's steps on a place value chart: 3,500 ÷ 10 = 350.", "Share 350 into 7 groups: 50.", "Check: 50 × 70 = 3,500."], ["Draw both chains.", "Circle Jack's × 7.", "Check Jack: 2,450 × 70 is far more than 3,500."],
+           "“Dividing by 70 makes the number smaller both times.”", [PV("350", _TH), {"k": "barmodel", "mode": "share", "total": 350, "groups": 7, "each": "?"}]),
+    ],
+    "youdo": [
+        SP(["Make 7 cubes, then double: 14.", "Show 14 on the chart. Make it 10 times bigger: 140."], ["Draw 2 rows of 7.", "Then 14 × 10 = 140."], "“× 20 is × 2, then × 10.”", [PV("14", _TH), AR(2, 7)]),
+        SP(["Use cards: 5 × 10 = 50, 2 × 100 = 200, 7 × 1,000 = 7,000.", "Match each card to a sentence."], ["Write each number as a fact × 10, 100 or 1,000.", "Fill the boxes."], "“Split the number into a fact and 10, 100 or 1,000.”", [MC(col=5)]),
+        SP(["Make 7 groups of 5 cubes: 35.", "Show 35 on the chart. Make it 100 times bigger: 3,500."], ["Draw 500 as 5 × 100.", "Circle the choice with × 5 and × 100."], "“500 is 5 hundreds.”", [MC(col=7, hit=[5, 7]), PV("3,500", _TH)]),
+        SP(["6 × 8 = 48 cubes. Each cube is a thousand: 48,000.", "3 × 9 = 27 is the fact for 300 × 90; show 27 on the chart, × 1,000 in 2 steps."], ["Draw 6,000 × 8 as 8 bars of 6,000.", "Draw the chain 300 → 2,700 → 27,000."],
+           "“Use the fact, then the place value.”", [MC(col=8, hit=[6, 8]), PV("48,000", _TTH), PV("27,000", _TTH)]),
+        SP(["Show 126 on a place value chart.", "Make it 10 times bigger: 1,260. 100 times bigger: 12,600."], ["Draw 42 × 30 as 42 × 3 × 10.", "Draw 42 × 300 as 42 × 3 × 100."], "“The fact stays 126. Only the place value changes.”", [PV("126", _TTH), PV("12,600", _TTH)]),
+        SP(["Work out 60 × 30: 6 × 3 = 18, then × 10, × 10: 1,800.", "Check 4,800 ÷ 60 and 7 × 300 the same way."], ["Draw a chain for each line.", "Compare with the given answer."], "“Each 0 in the split is one more × 10.”", [MC(col=6, hit=[3, 6]), PV("1,800", _TH)]),
+        SP(["Fact: 3 × 3 = 9 and 3 × 9 = 27.", "Count the tens in the split: 300 × 30 is 3 × 3 × 1,000."], ["Draw the chain 300 → ? → 9,000.", "Try 30: 300 × 30 = 9,000."], "“Find the fact, then the place value.”", [MC(col=3, hit=[3, 3]), PV("9,000", _TH)]),
+        SP(["Work out each card in 2 steps on a place value chart.", "Put the answer card next to it."], ["Draw a chain for each calculation.", "Draw the line to the answer."], "“Divide calculations divide in both steps.”", [MC(col=8, hit=[4, 8]), PV("3,200", _TH)]),
+    ],
+    "exit": [
+        SP(["Show 13 on the chart. Make it 100 times bigger: 1,300.", "Make 3 groups: 3,900."], ["Draw 3 bars of 1,300."], "“300 is 3 hundreds.”", [PV("1,300", _TH), {"k": "barmodel", "mode": "equal", "groups": 3, "each": 1300, "total": "?"}]),
+        SP(["Show 4,200 on the chart. Make it 10 times smaller: 420.", "Share 420 into 7 groups: 60."], ["Draw 420 shared into 7 parts."], "“÷ 70 is ÷ 10, then share into 7.”", [PV("4,200", _TH), {"k": "barmodel", "mode": "share", "total": 420, "groups": 7, "each": "?"}]),
+    ],
+})
+
+L["warm4_guides"] = [
+    _gd0(intro="In this box we multiply 7 × 8.", steps=["Find the 7 column on the multiplication chart.", "Read down to 8: 56.", "Write 56."],
+         point="7 × 8 is 7 groups of 8: 5 eights (40) and 2 eights (16) make 56.", ell="Frame: “7 times 8 is ___.”", tier2="Use an array of 7 rows of 8.",
+         watch="Writing 54 or 63. Response: “5 × 8 = 40. Add 2 more eights.”", tools=[MC(col=7, hit=[8, 7])],
+         support=SP(["Make 7 rows of 8 counters.", "Split them: 5 rows (40) and 2 rows (16)."], ["Draw a 7 by 8 array split after 5 rows.", "40 + 16 = 56."], "“Split a hard fact into 2 easy facts.”", [{"k": "array", "rows": 7, "cols": 8, "split": 5, "showTotal": True}])),
+    _gd0(intro="In this box we add 456 + 378.", steps=["Ones: 6 + 8 = 14. Write 4, exchange 1 ten.", "Tens: 5 + 7 + 1 = 13. Write 3, exchange 1 hundred.", "Hundreds: 4 + 3 + 1 = 8. Write 834."],
+         point="10 ones make 1 ten and 10 tens make 1 hundred, so we exchange when a column has 10 or more.", ell="Frame: “456 plus 378 is ___.”", tier2="Use base-10 blocks.",
+         watch="Writing 7,214 (no exchange). Response: “14 ones: is that one digit?”", tools=[{"k": "column", "op": "+", "a": 456, "b": 378}],
+         support=SP(["Build 456 and 378 with base-10 blocks.", "Push the ones together: 14. Swap 10 ones for 1 ten.", "Do the same for the tens. Count: 834."], ["Draw a number line from 456.", "Jump +300 to 756, +70 to 826, +8 to 834."],
+                    "“10 ones make 1 ten. We exchange, we do not lose any.”", [{"k": "column", "op": "+", "a": 456, "b": 378}, {"k": "pvchart", "digits": 456}])),
+    _gd0(intro="In this box we round 6,482 to the nearest 100.", steps=["Find the hundreds before and after: 6,400 and 6,500.", "6,482 is past 6,450, the halfway.", "Write 6,500."],
+         point="Rounding finds the nearest hundred: 6,482 is 18 from 6,500 and 82 from 6,400.", ell="Frame: “6,482 is nearer to ___.”", tier2="Mark it on a 6,400 to 6,500 number line.",
+         watch="Writing 6,400. Response: “Is 82 past halfway (50)?”", tools=[{"k": "numberline", "from": 6400, "to": 6500, "step": 10, "labels": [6400, 6450, 6500], "marks": [6482]}],
+         support=SP(["Lay a 6,400 to 6,500 number line on the floor.", "Stand on 6,482.", "Which end is nearer? 6,500."], ["Draw the line with the halfway 6,450.", "Mark 6,482 past halfway."], "“Nearer to 6,500, so it rounds to 6,500.”",
+                    [{"k": "numberline", "from": 6400, "to": 6500, "step": 10, "labels": [6400, 6450, 6500], "marks": [6482]}])),
+    _gd0(intro="In this box we find the area of a 6 cm by 4 cm rectangle.", steps=["Area counts the squares inside.", "4 rows of 6 squares.", "4 × 6 = 24 square cm."],
+         point="Area is how many 1 cm squares cover the shape; rows × squares in a row gives the count fast.", ell="Frame: “The area is ___ square cm.”", tier2="Cover it with square tiles.",
+         watch="Writing 20 (perimeter). Response: “Count the squares inside, not the edge.”", tools=[{"k": "array", "rows": 4, "cols": 6, "showTotal": True}, {"k": "grid", "cols": 8, "rows": 6}],
+         support=SP(["Cover a 6 by 4 rectangle with square tiles.", "Count them: 24."], ["Draw it on 1 cm grid paper.", "Count 4 rows of 6."], "“Area is the squares inside.”", [{"k": "array", "rows": 4, "cols": 6, "showTotal": True}])),
+]

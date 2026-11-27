@@ -17,8 +17,8 @@ CMP = lambda a, b: f'<p class="frame">{a}&nbsp; {BOX} &nbsp;{b}</p>'
 WARM4 = [
     calc("7 × 8 =", "56", "Multiply facts", "fluency"),
     Wm(f'Write the percent.{big("37 out of 100 = {B}%")}', "37%", "37 out of 100 = ___%", "Percentages", "last week"),
-    Wm(big(f"Find {sf(3, 4)} of 20.") + big("{B}"), "15", "Find 3 fourths of 20.", "Fraction of an amount", "last month"),
-    calc("5,032 − 1,647 =", "3,385", "Subtract", "last term"),
+    Wm(big(f"Find {sf(1, 4)} of 20.") + big("{B}"), "5", "Find 1 fourth of 20.", "Fraction of an amount", "last month"),
+    calc("532 − 164 =", "368", "Subtract", "last term"),
 ]
 
 L = dict(
@@ -30,7 +30,7 @@ L = dict(
     ccss="4.NF.C.6, 6.RP.A.3",
     wrm="WRM Year 5 · Spring Block 3 · Step 13",
     prereq=[
-        dict(q=f'How many hundredths<br>are shaded?{vis(hsq(21, cell=30))}{fr("{B} hundredths")}', a="21 hundredths", slide="21 small squares are shaded. How many hundredths?"),
+        dict(q=f'Count the shaded<br>hundredths.{vis(hsq(21, cell=30))}{fr("{B} hundredths")}', a="21 hundredths", slide="Count the shaded hundredths. ___ hundredths"),
         dict(q=big("3 tenths =<br>{B} hundredths"), a="30",
              slide="3 tenths = ___ hundredths"),
         dict(q=f'Find the percent shaded.{vis(hsq(56, cell=30))}{big("{B}%")}', a="56%", slide="56 small squares are shaded. What percent?"),
@@ -192,3 +192,98 @@ attach(L, {
 })
 big_boxes(L)
 finish(L)
+
+# ---- 27 Nov QA (qw5 b05): visual / concrete support cards, warm-up notes and pre-loaded tools
+from defs._yb24 import fwords as _fw  # noqa: E402
+from lessons import _gd  # noqa: E402
+
+
+def S(concrete, visual, say, tools, ideas=None, ptools=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas:
+        d["ideas"] = ideas
+    return (d, ptools)
+
+
+def _sup(L, d):
+    """append the support card to each (plain html) note; ptools adds a tools row on top of a note that had none."""
+    for sec, lst in d.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, (s, pt) in zip(L[sec], lst):
+            g = p["guide"]
+            if pt is not None:
+                g = _gd(tools=pt) + g
+            p["guide"] = _fw(g + _gd(support=s))
+
+FL = lambda dens, marks: {"k": "fractionlines", "dens": dens, "marks": marks}
+_sup(L, {
+    "prereq": [
+        S(["Cover 21 squares of a hundred square with counters: 2 columns and 1 more."], ["Write 21 over 100 under the square."], "“21 of 100 equal parts: 21 hundredths.”", [DG(21)]),
+        S(["Lay a tenths strip on a hundred square.", "Each tenth covers a column of 10 squares. Count 3 columns: 30."], ["Draw a tenths bar over a hundredths bar."],
+          "“1 tenth is 10 hundredths, so 3 tenths are 30 hundredths.”", [FB(10, 3), DG(30)]),
+        S(["Count the shaded columns in tens: 10, 20 ... 50. Count on: 56."], ["Write 56 over 100 = 56%."], "“56 out of 100 is 56%.”", [DG(56)]),
+    ],
+    "ido": [
+        S(["Shade 50 squares. Fold the square in half.", "The shaded part covers 1 half."], ["Write 50 over 100 = 50% = 1 half."], "“Half of 100 is 50, so 50% is 1 half.”",
+          [DG(50), FL([2, 100], ["1/2"])]),
+        S(["Lay the tenths bar on a hundred square.", "3 tenths cover 3 columns: 30 squares."], ["Write 3 over 10 = 30 over 100 = 30%."], "“Make hundredths first, then write the percent.”",
+          [FB(10, 3), DG(30)]),
+    ],
+    "wedo": [
+        S(["Shade 41 squares on a hundred square.", "Point: 41%. Point: 41 hundredths. Same squares."], ["Write 41% = 41 over 100."], "“Percent means out of 100.”", [DG(41)]),
+        S(["Shade 3 columns (3 tenths) on one square.", "Shade 3 squares (3%) on another. Compare."], ["Draw the tenths bar labeled 10% on each part."],
+          "“3 tenths cover 30 squares: 30%.”", [FB(10, 3), DG(30), DG(3)]),
+        S(["Fold a hundred square into 5 equal strips.", "1 strip covers 2 columns: 20 squares."], ["Draw a bar of 5 parts. Write 20% in each part."],
+          "“5 parts make 100%, so each part is 20%.”", [FB(5, 1), DG(20)]),
+        S(["Shade each card on a hundred square: 42, 35, 40, 43.", "Line the squares up from least to most shaded."], ["Number line 30% to 45%: mark each card."],
+          "“Change every card to a percent, then order.”", [{"k": "numberline", "from": 30, "to": 45, "step": 1, "marks": [35, 40, 42, 43]}, DG(40)],
+          ptools=[DG(42), DG(35), DG(40), DG(43)]),
+    ],
+    "youdo": [
+        S(["Shade 24 squares on a hundred square."], ["Write 24 over 100."], "“24% is 24 out of 100.”", [DG(24)]),
+        S(["Count the shaded columns in tens: 70."], ["Write 70 over 100 = 70%."], "“7 columns are 70 squares.”", [DG(70)]),
+        S(["Lay the tenths bar on a hundred square. 9 tenths cover 9 columns."], ["Write 9 over 10 = 90 over 100 = 90%."], "“9 tenths are 90 hundredths.”", [FB(10, 9), DG(90)]),
+        S(["Shade each pair on 2 hundred squares.", "Which shading is bigger?"], ["Write each percent over 100. Compare the top numbers."], "“Both out of 100, then compare.”",
+          [DG(50), DG(5), DG(25), DG(40)], ptools=[DG(50), DG(5), DG(25), DG(40)]),
+        S(["Fold a hundred square into 4 equal parts.", "Count the squares in 1 part: 25."], ["Draw a bar of 4 parts. Write 25% in each."], "“4 parts make 100%, so 1 part is 25%.”",
+          [FB(4, 1), DG(25)]),
+        S(["Shade each card on a hundred square.", "Which ones cover half?"], ["Fraction lines in halves, tenths and hundredths: mark 1 half."],
+          "“50 hundredths, 1 half and 5 tenths all cover half.”", [FL([2, 10, 100], ["1/2", "5/10"]), DG(5)], ptools=[DG(50), DG(5), FL([2, 10], ["1/2", "5/10"])]),
+        S(["Fold a hundred square into 5 strips: 1 strip is Jack, 20 squares.", "Shade 30 squares for Dora. Compare."], ["Bar of 5 parts (20% each) next to a 30% bar."],
+          "“1 fifth is 20%. 30% is more.”", [FB(5, 1), DG(30)], ptools=[FB(5, 1), DG(20), DG(30)]),
+        S(["Shade 37 squares: 37 hundredths is 37%.", "Shade 3 tenths: 30 squares, not 3."], ["Write 3 over 10 = 30 over 100 = 30%."],
+          "“The rule works only when the denominator is 100.”", [DG(37), FB(10, 3), DG(30)], ptools=[FB(10, 3), DG(30), DG(37)]),
+    ],
+    "exit": [
+        S(["Shade 24 squares."], ["Write 24 over 100."], "“24 out of 100.”", [DG(24)], ptools=[DG(24)]),
+        S(["Lay 3 tenths on a hundred square: 30 squares."], ["Write 3 over 10 = 30 over 100."], "“3 tenths are 30 hundredths: 30%.”", [FB(10, 3), DG(30)],
+          ptools=[FB(10, 3), DG(30)]),
+    ],
+})
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we multiply 7 × 8.", steps=["Think 7 × 4 = 28.", "Double it: 56.", "Write 56."],
+        point="7 × 8 is 7 groups of 8; doubling 7 × 4 gives the same total.", ell="Frame: “7 times 8 is ___.”",
+        tier2="Use the multiplication chart: row 7, column 8.", watch="Writing 54 or 63. Response: “Count in 8s 7 times.”",
+        tools=[{"k": "multchart", "hit": [7, 8]}],
+        support=dict(concrete=["Make 7 rows of 8 counters.", "Split after 4 columns: 28 and 28."], visual=["Draw a 7 by 8 array split in 2."],
+                     say="“28 and 28 make 56.”", tools=[{"k": "array", "rows": 7, "cols": 8, "split": 4, "showTotal": True}])),
+    _gd(intro="In this box we write 37 out of 100 as a percent.", steps=["Percent means out of 100.", "37 out of 100 is 37%.", "Write 37."],
+        point="Percent means out of 100, so 37 out of 100 is 37%.", ell="Frame: “37 out of 100 is ___%.”",
+        tier2="Shade 37 squares of a hundred square.", watch="Writing 63%. Response: “How many are counted, 37 or 63?”",
+        tools=[DG(37)], support=dict(concrete=["Shade 37 squares: 3 columns and 7 more."], visual=["Write 37 over 100 = 37%."],
+                                     say="“37 of 100 squares is 37%.”", tools=[DG(37)])),
+    _gd(intro="In this box we find 1 fourth of 20.", steps=["Share 20 into 4 equal groups.", "Count 1 group: 5.", "Write 5."],
+        point="1 fourth means 1 of 4 equal parts, so we divide 20 by 4.", ell="Frame: “1 fourth of 20 is ___.”",
+        tier2="Share 20 counters into 4 cups.", watch="Writing 80. Response: “A fourth is smaller than the whole.”",
+        tools=[{"k": "barmodel", "mode": "share", "total": 20, "groups": 4, "each": "?", "answer": 5}],
+        support=dict(concrete=["Share 20 counters into 4 cups.", "Count 1 cup."], visual=["Draw a bar of 20 in 4 equal parts."],
+                     say="“4 equal parts of 20 are 5 each.”", tools=[{"k": "equalgroups", "groups": 4, "each": 5, "total": 20}])),
+    _gd(intro="In this box we subtract 532 − 164.", steps=["Ones: 2 − 4: exchange 1 ten. 12 − 4 = 8.", "Tens: 2 − 6: exchange 1 hundred. 12 − 6 = 6.", "Hundreds: 4 − 1 = 3. Write 368."],
+        point="We exchange so each column has enough; 532 stays the same value.", ell="Frame: “532 − 164 = ___.”",
+        tier2="Build 532 with base 10 blocks and exchange.", watch="Writing 432 (took the small digit from the big one). Response: “Can we take 4 from 2? Exchange.”",
+        tools=[{"k": "column", "op": "-", "a": 532, "b": 164}],
+        support=dict(concrete=["Build 532 with base 10 blocks.", "Exchange 1 ten for 10 ones, then 1 hundred for 10 tens.", "Take away 164."],
+                     visual=["Number line: count on from 164 to 200 (36), then to 532 (332). 36 + 332 = 368."], say="“We exchange so each column has enough.”",
+                     tools=[{"k": "column", "op": "-", "a": 532, "b": 164}])),
+]

@@ -16,8 +16,8 @@ S3 = lambda *names: {"k": "shapes3d", "shapes": list(names)}
 WARM4 = [
     calc("6 × 8 =", "48", "Multiply", "fluency"),
     Wm(wq("Translate (4, 2) 3 squares up. Write the new point.", None, "({B}, {B})"), "(4, 5)", "(4, 2) moves 3 up: new point?", "Translation", "last week"),
-    Wm(wq("Write 75/100 as a decimal.", None, "75/100 = {B}"), "0.75", "75/100 = ___", "Decimals", "last month"),
-    dict(q='<p class="big">24 × 6 =</p>', a="144", slide="24 × 6 = ___", strand="Multiply", when="last term", calc=True),
+    Wm(wq("Round 463 to the nearest 10.", None, "{B}"), "460", "Round 463 to the nearest 10.", "Rounding", "last term"),
+    calc("605 − 248 =", "357", "Subtraction", "last term"),
 ]
 
 L = dict(
@@ -86,7 +86,7 @@ L = dict(
     ],
 )
 L["student_intro"] = "In this lesson we will estimate the volume of solids with cubes. We say “about”."
-finish_warm(L, WARM4, "Give a coordinate grid for box 2, a hundred square for box 3 and grid paper for box 4.")
+finish_warm(L, WARM4, "Give a coordinate grid for box 2 and a number line for boxes 3 and 4.")
 
 L["guide_src"] = "Guide D · WRM Y5 · Summer · Block 6 · Step 3 · Estimate volume"
 L["guide_url"] = "https://drive.google.com/file/d/1-9HVe4CZmrvFruw9tCZVC6mwKlLSlvoI/view"
@@ -95,7 +95,7 @@ L["guide"] = guide(
     dnm="Only rectangular prisms give an exact volume with cubes; for curved or slanted solids say “about”. Cubes leave gaps, so the real volume of a can is greater than the cubes used.",
     model="1 layer of cm cubes × the number of layers (the prism: 8 × 7, about 56 cm³); a known volume (a 250 cm³ cup) to estimate big things.",
     avoid="The l × w × h formula (later). Expecting an exact answer for a cone or a sphere. Counting a big object cube by cube.",
-    strands=["multiply (fluency)", "translation (last week)", "decimals (last month)", "multiply (last term)"],
+    strands=["multiply (fluency)", "translation (last week)", "rounding (last term)", "subtraction (last term)"],
     checks=["Counts 6 cubes.", "6 × 4 = 24.", "Picks a sensible estimate."],
     gate="if “cubes in 1 layer × layers” is not secure, build a rectangular prism with cubes and count it layer by layer before estimating.",
     vocab=[("volume", "the space a solid takes up, in cubes"), ("estimate", "a close answer, not exact"), ("cubic centimeter (cm³)", "a cube 1 cm long, 1 cm wide and 1 cm tall")],
@@ -180,3 +180,64 @@ attach(L, {
           reveals="Reasons about estimate versus real volume."),
     ],
 })
+
+
+# ---------- QA qw5 b03 (27 Nov): tools on every problem, Visual / concrete support card, warm-up notes + tools (Tim, 25 Nov 1-3)
+def SP(concrete, visual, say, tools):
+    return dict(concrete=concrete, visual=visual, say=say, tools=tools)
+
+
+MC = lambda c: {"k": "multchart", "col": c}
+ADD_T = {("prereq", 1): [MC(6), VOL(6, 1, 4)], ("prereq", 2): [{"k": "numberline", "from": 0, "to": 500, "step": 25, "labels": [0, 25, 100, 500], "marks": [3, 25, 500]}],
+         ("ido", 1): [MC(8), S3("hexagonal prism")], ("wedo", 2): [VOL(10, 10, 10, unit="cubes"), VOL(10, 10, 2, unit="cubes")], ("youdo", 1): [MC(6), S3("cylinder")],
+         ("youdo", 4): [VOL(10, 10, 5, unit="cubes")], ("youdo", 6): [{"k": "barmodel", "mode": "equal", "groups": 4, "each": 250, "total": 1000, "unit": "cm³"}, {"k": "jug", "value": 1000, "max": 1000, "step": 250, "unit": "ml"}],
+         ("exit", 0): [VOL(3, 2, 4)], ("exit", 1): [S3("cylinder")]}
+SUP = {
+    "prereq": [SP(["Build 3 by 2 with cubes.", "Touch each cube once: 6."], ["Number the cubes in the picture 1 to 6."], "“2 rows of 3 is 6 cubes.”", [VOL(3, 2, 1)]),
+               SP(["Build 4 layers of 6 cubes.", "Count in 6s: 6, 12, 18, 24."], ["Draw 4 rows of 6 dots."], "“4 layers of 6 is 24.”", [VOL(6, 1, 4), {"k": "array", "rows": 4, "cols": 6, "showTotal": True}]),
+               SP(["Count the students in our class.", "Compare with 3 and 500."], ["Mark 3, 25 and 500 on a number line. Our class is near 25."], "“A sensible estimate is close to real life.”", [{"k": "numberline", "from": 0, "to": 500, "step": 25, "labels": [0, 25, 100, 500], "marks": [3, 25, 500]}])],
+    "ido": [SP(["Build 1 layer: 4 by 3 = 12 cubes.", "Put a second layer on top: 24."], ["Draw 1 layer as an array, 4 by 3.", "2 layers: 12 + 12 = 24."], "“The layers are all the same, so this is exact.”", [VOL(4, 3, 2)]),
+            SP(["Make 1 layer of 8 cubes on the drawing.", "Stack 7 layers: count in 8s to 56."], ["Draw 7 rows of 8 dots: 56."], "“7 layers of about 8 is about 56. The slanted sides leave gaps.”", [{"k": "array", "rows": 7, "cols": 8, "showTotal": True}, S3("hexagonal prism")]),
+            SP(["Try to fill a cone, a ball and a box with cubes.", "Only the box fills with no gaps."], ["Draw the layers of each solid: only C has the same rectangle each time."], "“Same layer every time means exact.”", [S3("cone", "sphere", "rectangular prism"), VOL(3, 2, 2)])],
+    "wedo": [SP(["Make 1 layer of 14 cubes.", "Picture 8 layers: 10 × 8 and 4 × 8."], ["Draw 8 rows of 14 squares. Split at 10.", "80 + 32 = 112."], "“8 layers of 14 is 112.”", [VOL(7, 2, 8), {"k": "array", "rows": 8, "cols": 14, "split": 10, "showTotal": True}]),
+             SP(["Fill a cup with cubes.", "Pour rice in: it fills the gaps."], ["Draw square cubes in a cone outline. Shade the gaps."], "“The gaps are space too, so the real volume is greater.”", [S3("cone")]),
+             SP(["Show 20 cubes: they fit in a hand.", "Show a 10 by 10 layer (100 cubes)."], ["Lunch box: about 20 by 15 = 300 in a layer, about 7 layers.", "About 2,000."], "“20 cubes is too small for a lunch box.”", [VOL(10, 10, 2, unit="cubes"), VOL(10, 10, 10, unit="cubes")]),
+             SP(["Try to build a ball from cubes.", "The corners stick out and the gaps stay."], ["Draw a circle on squared paper. Shade the part squares."], "“Cubes cannot make a round shape exactly.”", [S3("sphere"), {"k": "grid", "cols": 6, "rows": 6}])],
+    "youdo": [SP(["Build 1 layer: 5 by 2 = 10.", "Stack 3 layers: 30."], ["Draw 1 layer array, then write × 3."], "“3 layers of 10 is 30.”", [VOL(5, 2, 3)]),
+              SP(["Make 5 towers of 6 cubes.", "Count in 6s: 30."], ["Draw 5 rows of 6 dots."], "“5 layers of about 6 is about 30.”", [{"k": "array", "rows": 5, "cols": 6, "showTotal": True}, S3("cylinder")]),
+              SP(["Fill a box and a can with cubes.", "Only the can has gaps."], ["Circle the curved sides in the pictures."], "“Curved sides mean we can only estimate.”", [S3("cube", "rectangular prism", "cylinder")]),
+              SP(["Make 1 layer of 12 cubes.", "Picture 9 layers: 10 × 9 and 2 × 9."], ["Draw 9 rows of 12. Split at 10.", "90 + 18 = 108."], "“9 layers of 12 is 108.”", [VOL(6, 2, 9), {"k": "array", "rows": 9, "cols": 12, "split": 10, "showTotal": True}]),
+              SP(["Put a pencil case next to a 10 by 10 layer of cubes.", "About 5 layers fill it."], ["Draw the case: 1 layer about 100, 5 layers about 500."], "“5 cubes fit in a hand; 500 fit in a pencil case.”", [VOL(10, 10, 5, unit="cubes")]),
+              SP(["Build A (3 by 3, 2 layers) and B (4 by 2, 2 layers).", "Count: 18 and 16."], ["Draw the layers: 9 + 9 and 8 + 8."], "“Count the cubes, not how long it looks.”", [VOL(3, 3, 2), VOL(4, 2, 2)]),
+              SP(["Pour 4 cups of water (250 ml each) into a jug: 1,000.", "3 jugs into the bucket: 3,000."], ["Bar model: 4 parts of 250 = 1,000. Then 3 parts of 1,000."], "“Find 1 jug first, then the bucket.”", [{"k": "barmodel", "mode": "equal", "groups": 3, "each": 1000, "total": 3000, "unit": "cm³"}, {"k": "jug", "value": 1000, "max": 1000, "step": 250, "unit": "ml"}]),
+              SP(["Fill a can with cubes.", "Look at the gaps at the curved edge."], ["Draw square cubes in a circle. Shade the gaps."], "“The cubes leave gaps, so 40 is only about.”", [S3("cylinder")])],
+    "exit": [SP(["Make 4 layers of 6 cubes.", "Count in 6s: 24."], ["Draw 4 rows of 6."], "“4 layers of 6 is about 24.”", [VOL(3, 2, 4)]),
+             SP(["Fill a can with cubes, then pour in rice.", "The rice fills gaps: more space."], ["Shade the gaps in a drawing of a can with cubes."], "“The gaps are space, so the real volume is greater.”", [S3("cylinder")])],
+}
+for sec, cards in SUP.items():
+    for i, (p, c) in enumerate(zip(L[sec], cards)):
+        kw = dict(p["guide"].kw); kw["support"] = c
+        if (sec, i) in ADD_T: kw["tools"] = ADD_T[(sec, i)]
+        p["guide"] = gd(**kw)
+
+L["warm4_guides"] = [
+    gd(intro="In this box we multiply 6 by 8.", steps=["Think 5 × 8 = 40.", "Add 1 more 8: 48."], point="6 × 8 is 5 eights and 1 more eight.",
+       ell="Frame: “6 groups of 8 is ___.”", tier2="Multiplication chart, column 8.", watch="Writing 42 or 54. Response: “5 eights is 40. Add 8.”",
+       tools=[{"k": "multchart", "col": 8, "hit": [6, 8]}, {"k": "array", "rows": 6, "cols": 8, "showTotal": True}],
+       support=SP(["Make 6 rows of 8 counters.", "Cover 1 row: 5 rows is 40. Add the last row."], ["Draw a 6 by 8 array. Split after 5 rows."], "“5 eights and 1 more eight.”", [{"k": "array", "rows": 6, "cols": 8}])),
+    gd(intro="In this box we move a point 3 squares up.", steps=["Start at (4, 2).", "Up changes the second number: 2 + 3 = 5.", "Write (4, 5)."], point="Up and down change only the y number; across stays 4.",
+       ell="Frame: “It moves 3 up. The new point is ___.”", tier2="Coordinate grid and a counter.", watch="Writing (7, 2). Response: “Up changes the second number.”",
+       tools=[{"k": "coordgrid", "xmax": 8, "ymax": 8, "points": [[4, 2, "A"]]}],
+       support=SP(["Put a counter on (4, 2).", "Slide it up 3 squares, counting each one."], ["Draw an arrow 3 squares up on the grid.", "Read the new point: (4, 5)."], "“Across first, then up. Only up changed.”", [{"k": "coordgrid", "xmax": 8, "ymax": 8, "points": [[4, 2, "A"], [4, 5, "B"]], "plot": True}])),
+    gd(intro="In this box we round 463 to the nearest 10.", steps=["463 is between 460 and 470.", "Halfway is 465.", "463 is before halfway: 460."], point="Round to the ten that is closer on the number line.",
+       ell="Frame: “463 is closer to ___.”", tier2="Number line 460 to 470.", watch="Writing 470 or 500. Response: “Which ten is closer?”",
+       tools=[{"k": "numberline", "from": 460, "to": 470, "step": 1, "labels": [460, 465, 470], "marks": [463]}],
+       support=SP(["Build 463: 4 hundreds, 6 tens, 3 ones.", "3 ones is less than half a ten."], ["Draw 460 to 470. Mark 465 and 463."], "“Before halfway, so it rounds down to 460.”", [{"k": "numberline", "from": 460, "to": 470, "step": 1, "labels": "all", "marks": [463]}, {"k": "pvchart", "digits": 463}])),
+    gd(intro="In this box we subtract 248 from 605.", steps=["Count up: 248 + 2 = 250.", "250 + 350 = 600, + 5 = 605.", "2 + 350 + 5 = 357."], point="The difference is the distance from 248 to 605.",
+       ell="Frame: “From 248 to 605 is ___.”", tier2="Open number line.", watch="Writing 443 (smaller from bigger in each column). Response: “Count up to check.”",
+       tools=[{"k": "column", "op": "-", "a": 605, "b": 248}, {"k": "numberline", "from": 248, "to": 605, "open": True, "jumps": [[248, 250, "+2"], [250, 600, "+350"], [600, 605, "+5"]]}],
+       support=SP(["Build 605 with place value counters.", "Exchange 1 hundred for 10 tens, then 1 ten for 10 ones.", "Take away 248."], ["Open number line: 248, 250, 600, 605.", "2 + 350 + 5 = 357."], "“Exchanging keeps the value; the number line shows the distance.”", [{"k": "pvchart", "digits": 605}, {"k": "numberline", "from": 248, "to": 605, "open": True, "jumps": [[248, 250, "+2"], [250, 600, "+350"], [600, 605, "+5"]]}])),
+]
+for w, g in zip(L["warm4"], L["warm4_guides"]):
+    w["guide"] = g
+

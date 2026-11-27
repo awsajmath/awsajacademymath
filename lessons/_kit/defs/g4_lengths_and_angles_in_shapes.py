@@ -22,7 +22,7 @@ def rect_diag(known, lab="a", fs=36):
 def lshape(top, rv, step, low, bottom, left, fs=44):
     """an L shape (y down): top width, the right side of the top part, the step, the lower right side, bottom, left."""
     u = 30
-    return fig([(0, 0), (5 * u, 0), (5 * u, 4 * u), (10 * u, 4 * u), (10 * u, 8 * u), (0, 8 * u)],
+    return fig([(0, 0), (6 * u, 0), (6 * u, 5 * u), (12 * u, 5 * u), (12 * u, 9 * u), (0, 9 * u)],   # taller top part: the 2 inner labels never touch
                sides={0: top, 1: rv, 2: step, 3: low, 4: bottom, 5: left}, right=[0, 1, 3, 4, 5], fs=fs)
 
 
@@ -53,8 +53,8 @@ def rect(top, right, bottom, left, w=340, h=170, fs=44, mid=False):
 
 WARM4 = [
     calc("7 × 6 =", "42", "Multiply", "fluency"),
-    calc("180 − 125 =", "55", "Angles", "last week"),
-    Wm(wq("Find the perimeter. The square has sides of 9 cm.", None, "{B} cm"), "36", "Perimeter of a 9 cm square?", "Perimeter", "last month"),
+    calc("500 − 125 =", "375", "Subtraction", "last week"),
+    Wm(wq("Write the bigger fraction: 2/6 or 5/6.", None, "{B}"), "5/6", "Which is bigger: 2/6 or 5/6?", "Fractions", "last month"),
     Wm(wq("Round 4,682 to the nearest 100.", None, "{B}"), "4,700", "4,682 to the nearest 100?", "Place value", "last term"),
 ]
 
@@ -118,7 +118,7 @@ L = dict(
     ],
 )
 L["student_intro"] = "In this lesson we will find missing lengths and angles in shapes. We use facts we already know."
-finish_warm(L, WARM4, "Give a multiplication chart for box 1, a number line to 180 for box 2, a square drawn on grid paper for box 3 and a place value chart for box 4.")
+finish_warm(L, WARM4, "Give a multiplication chart for box 1, a number line for box 2, fraction strips for box 3 and a place value chart for box 4.")
 
 L["guide_src"] = "Guide D · WRM Y5 · Summer · Block 1 · Step 8 · Lengths and angles in shapes"
 L["guide_url"] = "https://drive.google.com/file/d/1gh2doqluCEUe3CCRCaAYk4dj43lfQ0YG/view"
@@ -127,7 +127,7 @@ L["guide"] = guide(
     dnm="Mark every known fact on the shape before calculating. Do not measure: the pictures are not to scale.",
     model="An annotated shape: write 90°, side lengths and equal-side marks on it first, then calculate.",
     avoid="Reaching for a protractor or ruler. Trusting what the picture looks like. Forgetting a square corner is 90°.",
-    strands=["multiply (fluency)", "angles (last week)", "perimeter (last month)", "rounding (last term)"],
+    strands=["multiply (fluency)", "subtraction (last week)", "fractions (last month)", "rounding (last term)"],
     checks=["Right angle = 90°.", "Straight line = 180°.", "90 − 35 = 55."],
     gate="if “right angle = 90°” and “straight line = 180°” are not secure, stay with those facts first: they are the engine of every problem.",
     vocab=[("diagonal", "a line from one corner to the opposite corner"), ("interior angle", "an angle inside the shape at a corner"),
@@ -217,3 +217,62 @@ attach(L, {
           reveals="Uses opposite sides."),
     ],
 })
+
+
+# ---------- QA qw5 b03 (27 Nov): Visual / concrete support card on every problem, warm-up notes + tools (Tim, 25 Nov 1-3)
+def SP(concrete, visual, say, tools):
+    return dict(concrete=concrete, visual=visual, say=say, tools=tools)
+
+
+AN = lambda d, **k: {"k": "angle", "deg": d, **k}
+PW = lambda w, p: {"k": "barmodel", "mode": "partwhole", "whole": w, "parts": [p, "?"]}
+CORNER = lambda k: SP(["Fold a paper corner (90°).", f"Draw the diagonal from the corner: one part is {k}°.", "The other part fills the rest of the corner."],
+                      [f"Write 90° on the corner. Bar model: 90 = {k} + ?.", f"90 − {k} = {90 - k}."], f"“The 2 parts make the 90° corner, so a = 90 − {k}.”", [AN(90, split=k), PW(90, k)])
+HALF = SP(["Fold a paper square on its diagonal.", "The 2 halves of the corner match: each is 45°."], ["Write 90° on the corner. Split it in 2 equal parts."], "“The diagonal cuts 90° in half: 45°.”", [AN(90, split=45)])
+def LSH(top, rv, bottom, left):
+    return SP(["Build the L with 1 cm squares on grid paper.", f"Count along the bottom ({bottom}) and the top ({top}): the step is the rest.", f"Count up the left ({left}) and the upper right ({rv})."],
+              [f"Bar model: {bottom} = {top} + a.", f"Bar model: {left} = {rv} + b."], "“The whole side is the 2 parts together.”", [PW(bottom, top), PW(left, rv), {"k": "grid", "cols": bottom + 2, "rows": left + 2}])
+OPP = lambda w, h: SP(["Make the rectangle with 2 strips of each length.", "Lay the strips side by side: opposite sides match."], ["Color each pair of opposite sides the same color."], "“Opposite sides of a rectangle are equal.”", [{"k": "shapes2d", "shapes": ["rectangle"], "show": ["sides"]}, {"k": "grid", "cols": w, "rows": h}])
+TRI = lambda n: SP([f"Put {n} triangle pattern blocks together like the picture.", "Count the triangle corners that meet at a: 2."], ["Write 60° in each corner at a.", "60 + 60 = 120."], "“Each corner of an equilateral triangle is 60°.”", [{"k": "patternblocks", "set": "blocks", "pieces": ["triangle"] * n}, AN(120, split=60)])
+SUPP = {
+    "prereq": [SP(["Show the corner of a sheet of paper.", "A quarter turn of your arm."], ["Draw a square corner with the square mark."], "“A right angle is a quarter turn: 90°.”", [AN(90)]),
+               SP(["Put 2 paper corners side by side: a straight line.", "90 + 90 = 180."], ["Draw 2 right angles on a line."], "“A straight line is 2 right angles: 180°.”", [AN(180, split=90)]),
+               SP(["Count on from 35 with a number line: 5 to 40, 50 to 90."], ["Bar model: 90 = 35 + ?."], "“90 − 35: count on 5, then 50.”", [{"k": "numberline", "from": 30, "to": 90, "step": 5, "jumps": [[35, 40, "+5"], [40, 90, "+50"]]}, PW(90, 35)])],
+    "ido": [HALF, CORNER(35), LSH(5, 4, 10, 8)],
+    "wedo": [SP(["Make a square with 4 equal straws: 36 cm in all.", "Share 36 into 4 equal sides."], ["Bar of 36 in 4 equal parts: 9 each."], "“4 equal sides: 36 ÷ 4.”", [{"k": "barmodel", "mode": "share", "total": 36, "groups": 4, "each": "?", "answer": 9}]),
+             TRI(2), OPP(9, 4), HALF],
+    "youdo": [CORNER(60), OPP(12, 5), HALF, LSH(6, 3, 10, 7), TRI(3),
+              SP(["Put 2 squares of 5 cm side by side.", "Walk a finger round the outside: 10, 5, 10, 5."], ["Draw it on grid paper. Do not count the middle line."], "“Perimeter is only the outside.”", [{"k": "grid", "cols": 10, "rows": 5}]),
+              SP(["Build the house with a square and a triangle of 6 cm straws.", "Take away the shared side: 5 straws on the outside."], ["Trace the outside. Count the sides: 5."], "“The dashed line is inside: 5 sides of 6 cm.”", [{"k": "shapes2d", "shapes": ["square", "equilateral triangle"]}, {"k": "equalgroups", "groups": 5, "each": 6, "total": 30}]),
+              HALF],
+    "exit": [CORNER(28), LSH(4, 2, 9, 6)],
+}
+ADD_T = {("exit", 0): [AN(90, split=28)], ("exit", 1): [PW(9, 4), PW(6, 2)]}
+for sec, cards in SUPP.items():
+    assert len(cards) == len(L[sec])
+    for i, (p, c) in enumerate(zip(L[sec], cards)):
+        kw = dict(p["guide"].kw); kw["support"] = c
+        if (sec, i) in ADD_T and not kw.get("tools"): kw["tools"] = ADD_T[(sec, i)]
+        p["guide"] = gd(**kw)
+
+L["warm4_guides"] = [
+    gd(intro="In this box we multiply 7 by 6.", steps=["Think 5 × 6 = 30.", "2 × 6 = 12.", "30 + 12 = 42."], point="7 × 6 is 5 sixes and 2 more sixes.",
+       ell="Frame: “7 groups of 6 is ___.”", tier2="Multiplication chart, column 6.", watch="Writing 36 or 48. Response: “5 sixes is 30. Add 2 sixes.”",
+       tools=[{"k": "multchart", "col": 6, "hit": [7, 6]}, {"k": "array", "rows": 7, "cols": 6, "showTotal": True}],
+       support=SP(["Make 7 rows of 6 counters.", "Split after 5 rows: 30 and 12."], ["Draw a 7 by 6 array. Split it 5 rows and 2 rows."], "“5 sixes and 2 sixes.”", [{"k": "array", "rows": 7, "cols": 6}])),
+    gd(intro="In this box we subtract 125 from 500.", steps=["Count up: 125 + 75 = 200.", "200 + 300 = 500.", "75 + 300 = 375."], point="The difference is the distance from 125 to 500.",
+       ell="Frame: “From 125 to 500 is ___.”", tier2="Open number line.", watch="Writing 425 or 485. Response: “Count up from 125 to check.”",
+       tools=[{"k": "column", "op": "-", "a": 500, "b": 125}, {"k": "numberline", "from": 125, "to": 500, "open": True, "jumps": [[125, 200, "+75"], [200, 500, "+300"]]}],
+       support=SP(["Build 500 with 5 hundred flats.", "Exchange 1 hundred for 10 tens, 1 ten for 10 ones.", "Take away 125."], ["Open number line: 125, 200, 500.", "75 + 300 = 375."], "“Exchanging keeps the value the same.”", [{"k": "pvchart", "digits": 500}, {"k": "numberline", "from": 125, "to": 500, "open": True, "jumps": [[125, 200, "+75"], [200, 500, "+300"]]}])),
+    gd(intro="In this box we compare 2/6 and 5/6.", steps=["Both are sixths: same size parts.", "5 parts is more than 2 parts.", "Write 5/6."], point="With the same denominator the parts are the same size, so more parts is bigger.",
+       ell="Frame: “___ is bigger because ___.”", tier2="Fraction strips: sixths.", watch="Writing 2/6. Response: “Shade both. Which shows more?”",
+       tools=[{"k": "fractionlines", "dens": [6], "marks": ["2/6", "5/6"]}],
+       support=SP(["Take 2 sixth strips and 5 sixth strips.", "Line them up: 5 sixths is longer."], ["Draw 2 bars in sixths. Shade 2 and 5."], "“Same size parts: 5 parts is more than 2.”", [{"k": "fractionbar", "den": 6, "shaded": 2}, {"k": "fractionbar", "den": 6, "shaded": 5}])),
+    gd(intro="In this box we round 4,682 to the nearest 100.", steps=["4,682 is between 4,600 and 4,700.", "Halfway is 4,650.", "4,682 is past halfway: 4,700."], point="Round to the hundred that is closer on the number line.",
+       ell="Frame: “4,682 is closer to ___.”", tier2="Number line 4,600 to 4,700.", watch="Writing 4,600 or 4,680. Response: “Which hundred is closer?”",
+       tools=[{"k": "numberline", "from": 4600, "to": 4700, "step": 10, "labels": [4600, 4650, 4700], "marks": [4682]}],
+       support=SP(["Build 4,682 with place value counters.", "8 tens is more than half a hundred."], ["Draw 4,600 to 4,700. Mark 4,650 and 4,682."], "“Past halfway, so it rounds up to 4,700.”", [{"k": "numberline", "from": 4600, "to": 4700, "step": 10, "labels": [4600, 4650, 4700], "marks": [4682]}, {"k": "pvchart", "digits": "4,682"}])),
+]
+for w, g in zip(L["warm4"], L["warm4_guides"]):
+    w["guide"] = g
+

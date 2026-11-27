@@ -261,10 +261,10 @@ L["warm4"] = [
     dict(q=f'Find the perimeter of the square.<div class="vis">{rect("9 cm", "9 cm", w=120, h=120)}</div><p class="frame">Perimeter = {BOX} cm</p>', a="36 cm",
          slide="A square has sides of 9 cm. Find the perimeter.", strand="Measure", when="last term", calc=False),
     dict(q=f'Is 51 a prime number?{yes_no()}', a="No: 3 × 17 = 51", slide="Is 51 a prime number?", strand="Prime numbers", when="last month", calc=False),
-    dict(q='<p class="big">43 ÷ 5 =</p>', a="8 r 3", slide="43 ÷ 5 = ___", strand="Divide", when="last week", calc=True),
+    dict(q='<p class="big">567 − 289 =</p>', a="278", slide="567 − 289 = ___", strand="Subtract", when="earlier grade", calc=True),
 ]
 L["student_intro"] = "In this lesson we will change improper fractions into mixed numbers. We will group the parts into wholes."
-warm_guide(L, ["multiply", "perimeter", "prime numbers", "divide with a remainder"])
+warm_guide(L, ["multiply", "perimeter", "prime numbers", "subtract"])
 intros(L,
     learn="In this part we learn 3 words: improper fraction, mixed number and remaining.",
     prereq=["In this problem we count the quarters in one whole.", "In this problem we find the mixed number.",
@@ -279,3 +279,79 @@ intros(L,
            "In this problem we explain the mistake.", "In this problem we find the missing number."],
     exit=["In this problem we convert 8 fifths.", "In this problem we convert 31 eighths by dividing."])
 fit_boxes(L)
+
+
+# ---------------------------------------------------------------- 26 Nov: tools, support cards, warm-up guides (QA qw5)
+def _S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+MX = lambda n, d: {"k": "mixedfrac", "num": n, "den": d} if n // d <= 6 else {"k": "numberline", "from": 0, "to": -(-n // d), "step": 1, "labels": "all", "marks": [round(n / d, 3)]}
+NLF = lambda n, d: {"k": "numberline", "from": 0, "to": -(-n // d), "den": d, "marks": [f"{n}/{d}"]}
+EG = lambda n, d: {"k": "equalgroups", "groups": n // d, "each": d, "total": n, "remainder": n % d, "item": "parts"}
+
+
+def _cv(n, d, divide=False):
+    w, r = divmod(n, d)
+    name = {2: "halves", 3: "thirds", 4: "quarters", 5: "fifths", 6: "sixths", 7: "sevenths", 8: "eighths", 10: "tenths"}[d]
+    mixed = f"{w} {r}/{d}" if r else f"{w}"
+    if divide:
+        c = [f"Take {n} counters (each is 1 of the {name}).", f"Make groups of {d}: each group is 1 whole.", f"{w} groups and {r} left: {n} ÷ {d} = {w} r {r}."]
+        v = [f"Count in {d}s on a number line to {n}: {', '.join(str(d * i) for i in range(1, w + 1))}.", f"{w} jumps and {r} more: {mixed}."]
+    else:
+        c = [f"Take {n} {name} fraction pieces.", f"Put {d} {name} together to make each whole.", f"Count the wholes ({w}) and the pieces left ({r})."]
+        v = [f"Draw bars cut into {d}. Shade {n} parts.", "Ring each full bar. The rings are the wholes, the parts left are the fraction."]
+    return _S(c, v, f"“{d} {name} make 1 whole, so {n}/{d} = {mixed}. The parts are still {name}.”", [MX(n, d), EG(n, d) if divide else NLF(n, d)])
+
+
+def _tools(n, d, divide=False):
+    return [MX(n, d), EG(n, d) if divide else NLF(n, d)] + ([{"k": "multchart", "col": d}] if divide and d <= 12 else [])
+
+
+SUP = {
+    "prereq": [
+        (_S(["Put 4 quarter pieces together.", "They make 1 whole circle."], ["Draw a circle cut into 4. Count the parts."], "“4 quarters make 1 whole.”", [{"k": "fractioncircles"}, {"k": "fractionbar", "den": 4, "shaded": 4}]),
+         [{"k": "fractionbar", "den": 4, "shaded": 4}]),
+        (_S(["Build 7 thirds with pieces: 2 wholes and 1 third.", "Lay the cards 7/3 and 2 1/3 next to the pieces."], ["Draw both as bars: the same length."], "“A mixed number has a whole number and a fraction.”", [MX(7, 3)]),
+         [MX(7, 3)]),
+        (_S(["Take 17 counters.", "Make groups of 5: 3 groups, 2 left."], ["Count in 5s on a number line: 5, 10, 15, then 2 more."], "“17 ÷ 5 = 3 r 2.”", [EG(17, 5)]),
+         [EG(17, 5), {"k": "multchart", "col": 5}]),
+    ],
+    "ido": [(_cv(7, 3), _tools(7, 3)), (_cv(23, 6), _tools(23, 6)), (_cv(32, 7, True), _tools(32, 7, True))],
+    "wedo": [(_cv(9, 2), _tools(9, 2)), (_cv(11, 4), _tools(11, 4)), (_cv(22, 3, True), _tools(22, 3, True)),
+             (_S(["Take 107 tenths as 10 ten-rods and 7 cubes (each cube is 1 tenth).", "Each rod of 10 tenths is 1 whole.", "10 wholes and 7 tenths."],
+                 ["Draw a number line 0 to 11. Count 10 wholes, then 7 tenths."], "“10 tenths make 1 whole, so 107/10 = 10 7/10.”", [{"k": "numberline", "from": 10, "to": 11, "den": 10, "marks": ["107/10"]}]),
+              [{"k": "bundles", "tens": 10, "ones": 7}, {"k": "numberline", "from": 10, "to": 11, "den": 10, "marks": ["107/10"]}])],
+    "youdo": [(_cv(7, 4), _tools(7, 4)), (_cv(12, 5), _tools(12, 5)), (_cv(8, 3), _tools(8, 3)), (_cv(10, 3, True), _tools(10, 3, True)),
+              (_cv(27, 4, True), _tools(27, 4, True)),
+              (_S(["Take 7 half cups (or 7 half circles).", "Pair them: 2 halves make 1 liter.", "3 pairs and 1 half: 3 1/2 liters."], ["Draw 7 bottles. Ring them in pairs."], "“2 halves make 1 whole liter.”", [MX(7, 2)]),
+               [MX(7, 2), NLF(7, 2)]),
+              (_cv(43, 4, True), _tools(43, 4, True)),
+              (_S(["Take 27 counters.", "Try groups of 4: 6 groups, 3 left. Not the same number.", "Try groups of 5: 5 groups, 2 left. It works."], ["Count in 5s to 27 on a number line: 5 jumps, 2 more."],
+                  "“27 ÷ 5 = 5 r 2, so 27/5 = 5 2/5.”", [EG(27, 5), MX(27, 5)]), [EG(27, 5), {"k": "multchart", "col": 5}])],
+    "exit": [(_cv(8, 5), _tools(8, 5)), (_cv(31, 8, True), _tools(31, 8, True))],
+}
+for sec, lst in SUP.items():
+    assert len(lst) == len(L[sec]), (sec, len(lst), len(L[sec]))
+    for p, (sup, tools) in zip(L[sec], lst):
+        p["guide"] = _gd(tools=tools) + (p.get("guide") or "") + _gd(support=sup)
+
+L["warm4_guides"] = [
+    _gd(intro="We find 8 × 6.", steps=["5 × 6 = 30.", "3 × 6 = 18.", "30 + 18 = 48."], point="8 sixes is 5 sixes and 3 more sixes.", ell="Frame: “8 groups of 6 is ___.”",
+        tier2="Multiplication chart: read down the 6 column.", watch="Writing 42. Response: “Count in 6s.”", tools=[{"k": "multchart", "col": 6, "hit": [8, 6]}],
+        support=_S(["Make 8 rows of 6 counters.", "Count 5 rows: 30. Then 3 rows: 18."], ["Draw an 8 by 6 array split after 5 rows."], "“30 + 18 = 48.”", [{"k": "array", "rows": 8, "cols": 6, "split": 5, "showTotal": True}])),
+    _gd(intro="We find the perimeter of a 9 cm square.", steps=["A square has 4 equal sides.", "9 + 9 + 9 + 9.", "36 cm."], point="Perimeter is the distance all the way around: 4 sides of 9 cm.",
+        ell="Frame: “The perimeter is ___ cm.”", tier2="Squared paper.", watch="Writing 18 (2 sides) or 81 (area). Response: “Walk all the way around.”", tools=[{"k": "grid", "cols": 9, "rows": 9}],
+        support=_S(["Lay 4 strips of 9 cm as a square.", "Add the lengths: 9, 18, 27, 36."], ["Draw the square. Label all 4 sides 9 cm."], "“4 sides of 9 cm is 36 cm.”", [{"k": "grid", "cols": 9, "rows": 9}])),
+    _gd(intro="We check if 51 is a prime number.", steps=["Try 2: 51 is odd. No.", "Try 3: 3 × 17 = 51. Yes.", "51 has factors 3 and 17: not prime."],
+        point="A prime number has only 2 factors, 1 and itself; 51 also has 3 and 17.", ell="Frame: “51 is not prime because ___ × ___ = 51.”", tier2="Counters: try equal rows.",
+        watch="Saying yes because 51 is odd. Response: “Try rows of 3.”", tools=[{"k": "array", "rows": 3, "cols": 17, "showTotal": True}],
+        support=_S(["Take 51 counters.", "Try rows of 3: 17 in each row, none left."], ["Draw a 3 by 17 array."], "“51 makes a rectangle that is not 1 row, so it is not prime.”", [{"k": "array", "rows": 3, "cols": 17, "showTotal": True}])),
+    _gd(intro="We subtract 289 from 567.", steps=["Ones: exchange 1 ten: 17 − 9 = 8.", "Tens: exchange 1 hundred: 15 − 8 = 7.", "Hundreds: 4 − 2 = 2."],
+        point="Exchanging keeps the number the same: 567 is also 4 hundreds, 15 tens, 17 ones.", ell="Frame: “I exchange 1 ___ for 10 ___.”", tier2="Base-10 blocks.",
+        watch="Taking 7 from 9. Response: “Top minus bottom. Exchange first.”", tools=[{"k": "column", "op": "-", "a": 567, "b": 289}],
+        support=_S(["Build 567 with base-10 blocks.", "Exchange, then take away 289."], ["Draw 567 as hundreds, tens and ones. Cross out 289."], "“567 − 289 = 278.”", [{"k": "column", "op": "-", "a": 567, "b": 289}])),
+]
+for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g

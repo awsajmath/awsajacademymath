@@ -11,8 +11,8 @@ NL = lambda lo, hi, marks=(), step=1: {"k": "numberline", "from": lo, "to": hi, 
 
 WARM4 = [
     calc("8 × 9 =", "72", "Multiplication facts", "fluency"),
-    Wm(wq("Round 6.47 to 1 decimal place.") + big("{B}"), "6.5", "Round 6.47 to 1 decimal place.", "Rounding decimals", "last week"),
-    calc("5,000 − 1,250 =", "3,750", "Subtract", "last month"),
+    Wm(wq("Round 6.47 to the nearest whole number.") + big("{B}"), "6", "Round 6.47 to the nearest whole number.", "Rounding decimals", "last week"),
+    calc("500 − 125 =", "375", "Subtract", "last month"),
     Wm(wq("Find the perimeter of a 6 cm by 4 cm rectangle.") + big("{B} cm"), "20 cm", "A rectangle is 6 cm by 4 cm. Find the perimeter.",
        "Perimeter", "last term"),
 ]
@@ -68,9 +68,9 @@ L = dict(
              work=TF + fr("{B} is greater."), a="False. −1 is greater. −10 is further below 0."),
     ],
     exit=[
-        dict(wide=True, prompt="Read the temperature.", svg=htherm(-6, 6, 1, 2, value=-3), work=fr("{B} °C"), a="−3 °C"),
-        dict(wide=True, prompt="Which is colder, −2 °C or −5 °C? Circle it. Explain.", work=f'<p class="frame">{pick("−2 °C", "−5 °C")}</p>' + fr("{B} is further below 0."),
-             a="−5 °C. −5 is further below 0."),
+        dict(wide=True, prompt="Read the temperature.", svg=htherm(-6, 6, 1, 2, value=-5), work=fr("{B} °C"), a="−5 °C"),
+        dict(wide=True, prompt="Which is colder, −1 °C or −6 °C? Circle it. Explain.", work=f'<p class="frame">{pick("−1 °C", "−6 °C")}</p>' + fr("{B} is further below 0."),
+             a="−6 °C. −6 is further below 0."),
     ],
 )
 L["student_intro"] = "In this lesson we will read and write negative numbers. They are less than 0."
@@ -98,7 +98,7 @@ L["guide"] = guide(
     stuck="Give a vertical number line strip from 10 to −10. Count down with a finger from 0.",
     indep="Check every student's first ★ problem within 2 minutes. Read each problem aloud.",
     skip="Protect: reading below 0, writing the − sign, −10 < −1. Leave the difference problem (★★★) until reading scales is secure.",
-    exits=["−3 °C.", "−5 °C: it is further below 0."],
+    exits=["−5 °C.", "−6 °C: it is further below 0."],
     show="Show a thermometer with −10 written next to 0. “What mistake has Tiny made? How do you know?”",
     stems="“The temperature is ___ °C.” “It is ___ degrees below 0.” “___ is colder than ___.” “___ is less than ___.”",
     support="Vertical number line strips, a classroom thermometer, a lift picture (ground floor 0).",
@@ -164,9 +164,157 @@ attach(L, {
           tools=[NL(-10, 0, [-10, -1])], reveals="Orders negative numbers."),
     ],
     "exit": [
-        N("In this problem we read a temperature below 0.", "3 marks below 0: −3 °C.", ["Find 0.", "Count down 3."], "Read the question aloud.",
-          "Read aloud; no prompting.", "Writing 3 °C. Note it.", reveals="Reads a scale below 0."),
-        N("In this problem we compare 2 temperatures.", "−5 is further below 0 than −2, so −5 °C is colder.", ["Circle −5 °C.", "Write −5."], "Read the question aloud.",
-          "Read aloud.", "Circling −2. Note it.", reveals="Orders negative numbers."),
+        N("In this problem we read a temperature below 0.", "5 marks below 0: −5 °C.", ["Find 0.", "Count down 5."], "Read the question aloud.",
+          "Read aloud; no prompting.", "Writing 5 °C or −4 °C. Note it.", reveals="Reads a scale below 0."),
+        N("In this problem we compare 2 temperatures.", "−6 is further below 0 than −1, so −6 °C is colder.", ["Circle −6 °C.", "Write −6."], "Read the question aloud.",
+          "Read aloud.", "Circling −1 (1 is less than 6). Note it.", reveals="Orders negative numbers."),
     ],
 })
+
+
+# ---------- QA qw5 b07 (27 Nov): tools pre-loaded, Visual / concrete support cards, warm-up teacher wording ----------
+from lessons import _gd as _gd0
+
+
+def _qa(p, tools, concrete, visual, say, ideas=None):
+    """this problem's pre-loaded tools first in its note, then the Visual / concrete support card."""
+    import re as _re
+    g = _re.sub(r'^<div class="gtools"[^>]*></div>', '', str(p.get("guide", "")))
+    p["guide"] = _gd0(tools=tools) + g + _gd0(support=dict(concrete=concrete, visual=visual, say=say, ideas=ideas, tools=tools))
+
+
+def _nl(lo, hi, marks=(), step=1, jumps=None):
+    t = {"k": "numberline", "from": lo, "to": hi, "step": step, "labels": "all", "marks": list(marks)}
+    if jumps: t["jumps"] = jumps
+    return t
+
+
+def _temp(v, lo=-10, hi=10):
+    """support for reading a temperature v below 0 on a scale."""
+    return ([_nl(lo, hi, [v])],
+            ["Lay a number line strip on the floor (or stand it up like a thermometer).", "Stand on 0.",
+             f"Step down 1 mark at a time, saying −1, −2 ... Stop at {v}.", f"Say: {abs(v)} below 0 is {v} °C, “negative {abs(v)}”."],
+            ["Draw the thermometer scale with 0 thick.", f"Draw {abs(v)} small jumps down from 0.", f"Write {v} °C with the − sign."],
+            f"“It is {abs(v)} degrees below 0. Below 0 is negative: {v} °C.”")
+
+
+_SUP = {
+    "prereq": [
+        ([_nl(0, 10, [0], jumps=[[3, 2, "−1"], [2, 1, "−1"], [1, 0, "−1"]])],
+         ["Hold up 3 fingers.", "Put down 1 at a time: 2, 1.", "Put down the last one: 0."],
+         ["Draw a number line 0 to 5.", "Jump back 1 from 3, then 2, then 1.", "Land on 0."],
+         "“1 less than 1 is 0.”"),
+        ([_nl(0, 10, [6])],
+         ["Hold a ruler upright like a thermometer.", "Put a finger on 0. Count up each mark: 1, 2 ... 6.", "Say: 6 °C."],
+         ["Draw the scale 0 to 10.", "Shade up to 6.", "Write 6 °C."],
+         "“Each mark is 1 degree. Count every mark, not only the labels.”"),
+        ([{"k": "counters", "n": 23}],
+         ["Take 23 counters.", "Take all 23 away.", "None are left: 0."],
+         ["Draw a bar of 23.", "Cross it all out.", "Nothing is left: 0."],
+         "“When we take away all of it, 0 is left.”"),
+    ],
+    "ido": [
+        _temp(-3, -6, 6),
+        ([_nl(-5, 3, [0])],
+         ["Lay number cards 3, 2, 1, 0 on the floor.", "Keep going left with cards −1, −2, −3, −4, −5.", "Read the cards you added."],
+         ["Draw the line. Circle 0.", "Count back 1 jump at a time from 0.", "Write −1, −3, −5 in the boxes."],
+         "“After 0, going down, comes −1, then −2.”"),
+        ([_nl(-6, 4, [-2, -5])],
+         ["Stand a number line strip up like a thermometer.", "Put a red counter on −2 and a blue counter on −5.", "The lower counter is colder: −5."],
+         ["Draw a number line −6 to 4.", "Mark −2 and −5.", "−5 is further left, further below 0: colder."],
+         "“Further below 0 is colder. −5 is less than −2.”"),
+    ],
+    "wedo": [
+        _temp(-7, -10, 4),
+        ([_nl(-10, 6, [0], step=2, jumps=[[0, -2, "− 2"], [-2, -4, "− 2"], [-4, -6, "− 2"]])],
+         ["Take number cards −10 to 6 in 2s.", "Start at 0 and count back in 2s: −2, −4, −6.", "Place the missing cards."],
+         ["Draw jumps of 2 back from 0.", "Write −2 and −6 in the boxes.", "Check: the labels go up in 2s."],
+         "“The line counts in 2s. 2 less than 0 is −2.”"),
+        ([_nl(-10, 2, [-1, -10], jumps=[[2, 1, ""], [1, 0, ""], [0, -1, ""]])],
+         ["Walk a floor number line: 2, 1, 0.", "Take 1 more step: −1.", "−10 is 10 steps below 0, far away."],
+         ["Draw jumps of 1 from 2 down past 0.", "The next number after 0 is −1.", "Circle False."],
+         "“Counting down 1 each time, after 0 comes −1.”"),
+        ([_nl(-10, 5, [-1, 4, -8, 0])],
+         ["Put 4 counters on a number line: −1, 4, −8, 0.", "Find the counter furthest left (lowest).", "−8 is the coldest."],
+         ["Draw a thermometer scale.", "Mark the 4 temperatures.", "The lowest mark is the coldest: −8 °C."],
+         "“The coldest is the furthest below 0.”"),
+    ],
+    "youdo": [
+        _temp(-4, -6, 6),
+        ([_nl(-5, 5, [-3])],
+         ["Put a finger on 0.", "Move left 1 jump at a time: −1, −2, −3.", "A is −3."],
+         ["Draw jumps from 0 to A.", "Count them: 3 to the left.", "Write −3."],
+         "“Left of 0 is negative. A is 3 to the left: −3.”"),
+        ([_nl(-5, 5, [0], jumps=[[0, -1, ""], [-1, -2, ""]])],
+         ["Walk a floor number line from 2: 2, 1, 0.", "Step 2 more: −1, −2.", "Write −1, −2."],
+         ["Draw the line −5 to 5.", "Jump back from 0 two times.", "Write −1 and −2."],
+         "“After 0 comes −1, then −2.”"),
+        ([_nl(-12, 6, [-6, 6, 0, -12], step=2)],
+         ["Put the 4 numbers on a number line.", "Numbers left of 0 are negative: −6, −12.", "0 is not negative."],
+         ["Draw a number line through 0.", "Shade the part left of 0.", "Circle the numbers in the shaded part."],
+         "“Negative numbers are less than 0. 0 is not negative.”"),
+        ([_nl(-6, 4, [3, -5, -1])],
+         ["Stand a number line up like a thermometer.", "Put counters on 3, −5, −1.", "Read from the bottom up: −5, −1, 3."],
+         ["Draw a number line −6 to 4.", "Mark the 3 temperatures.", "Write them from left to right."],
+         "“Coldest is lowest. Read from the bottom up.”"),
+        ([_nl(-5, 5, [4, -2], jumps=[[4, 0, "− 4"], [0, -2, "− 2"]])],
+         ["Put a counter on 4 on a number line.", "Move it down 4 jumps to 0.", "Move 2 more jumps: −2."],
+         ["Split 6 into 4 and 2.", "Jump back 4 to 0, then 2 more.", "Land on −2 °C."],
+         "“Falls means goes down. Go to 0 first, then keep going.”"),
+        ([_nl(-5, 5, [-3, 4], jumps=[[-3, 0, "+ 3"], [0, 4, "+ 4"]])],
+         ["Put counters on −3 and 4.", "Count the jumps from −3 to 0: 3.", "Count the jumps from 0 to 4: 4. Total 7."],
+         ["Draw 2 jumps: −3 to 0, then 0 to 4.", "Label them 3 and 4.", "3 + 4 = 7 degrees."],
+         "“Jump to 0 first. Then add the 2 jumps.”"),
+        ([_nl(-10, 0, [-10, -1])],
+         ["Stand on 0 on a floor number line.", "Step back 1: −1. Step back 10: −10.", "−10 is further away below 0: smaller."],
+         ["Draw a line −10 to 0.", "Mark −1 and −10.", "−1 is further right: greater."],
+         "“Further below 0 is smaller. −1 is greater than −10.”"),
+    ],
+    "exit": [
+        _temp(-5, -6, 6),
+        ([_nl(-8, 2, [-1, -6])],
+         ["Stand a number line up like a thermometer.", "Put counters on −1 and −6.", "The lower one is colder: −6."],
+         ["Draw a line −8 to 2.", "Mark −1 and −6.", "−6 is further below 0: colder."],
+         "“−6 is 6 below 0, −1 is only 1 below. −6 °C is colder.”"),
+    ],
+}
+for _k, _rows in _SUP.items():
+    for _p_, (_t, _c, _v, _s) in zip(L[_k], _rows):
+        _qa(_p_, _t, _c, _v, _s)
+
+L["warm4_guides"] = [
+    _gd0(intro="In this box we recall a multiplication fact.", steps=["Read 8 × 9.", "Use 8 × 10 = 80, then take away 8.", "Write 72."],
+         point="8 groups of 9 is 8 groups of 10 take away 8: 80 − 8 = 72.",
+         ell="Frame: “8 times 9 is ___.”", tier2="Multiplication chart: column 9, down to row 8.",
+         watch="Writing 63 or 81. Response: “8 tens is 80. Take away 8.”", tools=[{"k": "multchart", "col": 9, "row": 8}],
+         support=dict(concrete=["Make 8 rows of 10 cubes: 80.", "Take 1 cube off each row.", "Count: 72."],
+                      visual=["Draw an 8 by 10 array.", "Cross out the last column.", "80 − 8 = 72."],
+                      say="“9 is 1 less than 10, so 8 × 9 is 8 less than 80.”", tools=[{"k": "array", "rows": 8, "cols": 9, "showTotal": True}])),
+    _gd0(intro="In this box we round a decimal to the nearest whole number.", steps=["6.47 is between 6 and 7.", "Look at the tenths: 4.", "Less than 5 tenths: round to 6."],
+         point="6.47 is less than 6.5, the halfway point, so it is closer to 6.",
+         ell="Frame: “6.47 rounds to ___.”", tier2="Number line from 6 to 7.",
+         watch="Writing 7 or 6.5. Response: “Which whole number is closer?”",
+         tools=[{"k": "numberline", "from": 6, "to": 7, "step": 0.1, "decimals": 1, "labels": "all", "marks": [6.47]}],
+         support=dict(concrete=["Make 6.47 with place value counters.", "Look at the tenths: 4 counters.", "Fewer than 5 tenths: round down to 6."],
+                      visual=["Draw a number line 6 to 7.", "Mark 6.5 halfway.", "Mark 6.47: before halfway, closer to 6."],
+                      say="“6.47 is closer to 6 than to 7.”",
+                      tools=[{"k": "numberline", "from": 6, "to": 7, "step": 0.1, "decimals": 1, "labels": "all", "marks": [6.47]}])),
+    _gd0(intro="In this box we subtract with the column method.", steps=["Ones: 0 − 5? Exchange 1 ten: 10 − 5 = 5.", "Tens: 1 − 2? Exchange 1 hundred: 11 − 2 = 9.", "Hundreds: 4 − 1 = 3. Answer 375."],
+         point="When a place is too small, we exchange 1 from the next place for 10.",
+         ell="Frame: “500 subtract 125 equals ___.”", tier2="Grid paper with place value headings.",
+         watch="Writing 425 (5 − 0 in the ones). Response: “Top subtract bottom. 0 − 5? Exchange.”",
+         tools=[{"k": "column", "op": "-", "a": "500", "b": "125"}],
+         support=dict(concrete=["Make 500 with 5 hundred flats.", "Exchange 1 hundred for 10 tens, and 1 ten for 10 ones.", "Take away 125: 375 is left."],
+                      visual=["Draw an open number line from 125 to 500.", "Jump + 75 to 200, then + 300 to 500.", "75 + 300 = 375."],
+                      say="“There are no tens or ones, so we exchange from the hundreds.”",
+                      tools=[{"k": "numberline", "from": 100, "to": 500, "step": 25, "labels": [125, 200, 500], "open": True, "jumps": [[125, 200, "+ 75"], [200, 500, "+ 300"]]}])),
+    _gd0(intro="In this box we find a perimeter.", steps=["Sides: 6, 4, 6, 4.", "6 + 4 + 6 + 4 = 20.", "Write 20 cm."],
+         point="Perimeter is the distance all the way around: add all 4 sides.",
+         ell="Frame: “The perimeter is ___ cm.”", tier2="Draw the rectangle and label all 4 sides.",
+         watch="Writing 10 (2 sides) or 24 (area). Response: “Go all the way around: 4 sides.”", tools=[{"k": "grid", "cols": 8, "rows": 6}],
+         support=dict(concrete=["Make a 6 by 4 rectangle on a geoboard or with cubes.", "Walk a finger around the edge.", "Count the unit lengths: 20."],
+                      visual=["Draw it on 1 cm grid paper.", "Label 6, 4, 6, 4.", "Add the sides: 20 cm."],
+                      say="“Perimeter: all the way around, 4 sides.”", tools=[{"k": "grid", "cols": 8, "rows": 6}])),
+]
+for _w, _g in zip(L["warm4"], L["warm4_guides"]):   # render_site.py reads each warm-up box's note from warm4[i]["guide"]
+    _w["guide"] = _g

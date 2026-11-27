@@ -42,13 +42,13 @@ L = dict(
              strand="Fractions", when="last week"),
         dict(q='A game starts at 3:35. It ends at 4:20. Find how many minutes.<p class="big"><span class="box"></span> minutes</p>', a="45 minutes",
              slide="A game starts at 3:35 and ends at 4:20. How many minutes?", strand="Time", when="last month"),
-        dict(q='Water costs QR 1.35. Buy 2. Pay with QR 5. Find the change.<p class="big">QR <span class="box"></span></p>', a="QR 2.30",
-             slide="Water costs QR 1.35. Buy 2. Pay with QR 5. Find the change.", strand="Money", when="last term"),
+        dict(q='Water costs QR 3. Buy 2. Pay with QR 10. Find the change.<p class="big">QR <span class="box"></span></p>', a="QR 4",
+             slide="Water costs QR 3. Buy 2. Pay with QR 10. Find the change.", strand="Money", when="last term"),
     ],
     prereq=[
         dict(q=f'How many fifths are shaded?{bar(5, 3, w=200, h=30)}', a="3 fifths (3/5)", slide="How many fifths are shaded?"),
         dict(q=f'Write 6/5 as a mixed number.{xeq([(6, 5), "=", ("m", None, None, 5)], fs=26)}', a="1 1/5", slide="Write 6/5 as a mixed number."),
-        dict(q=f'Complete.{xeq(["1", "=", (None, 7)], fs=26)}', a="7/7", slide="1 whole = ___/7"),
+        dict(q=f'Complete.{xeq(["1", "=", (None, 7)], fs=26)}', a="7/7", slide="1 whole = how many sevenths?"),
     ],
     intro=dict(
         vocab=[("numerator", "the top number: how many parts"), ("denominator", "the bottom number: the size of the part. It stays the same."),
@@ -79,10 +79,10 @@ L = dict(
         dict(prompt="Subtract. Cross out 1 quarter.", svg=col(subbar(4, 7, 1, unit=200, h=46), xeq([(7, 4), "−", (1, 4), "=", (None, 4), "=", M], fs=36), gap=10),
              a="7/4 − 1/4 = 6/4 = 1 2/4",
              notes="ASK: 'How many quarters are left?' Partner A crosses out, partner B counts. '7 − 1 = 6. 6/4 = 1 2/4.'"),
-        dict(prompt="Subtract from 1 whole.", svg=col(subbar(5, 5, 3, unit=320, h=52), xeq(["1", "−", (3, 5), "=", (None, None)], fs=40), gap=10),
+        dict(prompt="Subtract from 1 whole.", svg=col(subbar(5, 5, 3, unit=220, h=46), xeq(["1", "−", (3, 5), "=", (None, None)], fs=36), gap=10),
              a="1 − 3/5 = 2/5",
              notes="ASK: '1 whole is how many fifths?' (5/5.) 'So 5/5 − 3/5 = 2/5.' Choral: '1 is 5 fifths.'"),
-        dict(wide=True, prompt="Tiny adds 2 fractions. Is Tiny right?", svg=col(bubble("Tiny", [(3, 4), "+", (3, 4), "=", (6, 8)], fs=38), addbar(4, [3, 3], unit=220, h=44), gap=8),
+        dict(prompt="Tiny adds 2 fractions. Circle Yes or No.", svg=col(bubble("Tiny", [(3, 4), "+", (3, 4), "=", (6, 8)], fs=38), addbar(4, [3, 3], unit=220, h=44), gap=8),
              work=f'<p class="choices"><span class="ch">Yes</span><span class="ch">No</span></p>', a="No. 3/4 + 3/4 = 6/4 = 1 2/4. The denominator stays 4. 6/8 is less than 1 whole.",
              notes="Cold call: 'Prove it on the bars.' 'The parts are still quarters. The size of the part did not change, so the bottom stays 4.' 6/8 is less than 1 whole bar, but more than 1 whole bar is shaded."),
     ],
@@ -211,3 +211,98 @@ for p, g in zip(L["exit"], [
     _gd(intro="Find 3 − 5/7.", point="3 − 5/7 = 2 2/7: split one whole into sevenths.", ell="Frame: “1 whole is 7 sevenths.”", tier2="Point to the crossed-out parts in the last bar.",
         watch="Writing 3 − 5/7 = 2/7 or 2 5/7. “2 whole bars are left, and 2 sevenths.”", reveals="Partitions one whole. Students who miss this need the whole-minus-fraction pre-teach tomorrow."),
 ]): p["guide"] = g
+
+
+# ---- 26 Nov (QA qw5): pre-loaded tools and a Visual / concrete support card on every problem; warm-up wording and tools
+NAMES = {4: "quarters", 5: "fifths", 6: "sixths", 7: "sevenths", 8: "eighths", 9: "ninths"}
+FB = lambda d, k, bars=None: dict({"k": "fractionbar", "den": d, "shaded": k}, **({"bars": bars} if bars else {}))
+MX = lambda n, d: {"k": "mixedfrac", "num": n, "den": d}
+
+
+def _sup(concrete, visual, say, tools):
+    return dict(concrete=concrete, visual=visual, say=say, tools=tools)
+
+
+def _add(d, parts):
+    n = sum(parts); nm = NAMES[d]; w, r = divmod(n, d)
+    c = [f"Take {nm} pieces of a fraction strip: " + ", then ".join(str(x) for x in parts) + ".", f"Put them in a row: {n} {nm}."]
+    if n > d: c.append(f"{d} {nm} fill 1 whole strip. " + (f"{r} more: {w} {r}/{d}." if r else f"{w} wholes."))
+    v = [f"Draw bars in {nm}. Shade " + ", then ".join(str(x) for x in parts) + " parts in different colors.", "Count all the shaded parts. Ring each full bar."]
+    t = [FB(d, n, -(-n // d)), MX(n, d)] if n > d else [FB(d, n)]
+    return _sup(c, v, f"“The parts are all {nm}. We count {nm}, so the denominator stays {d}.”", t)
+
+
+def _sub(d, k, take, whole=None):
+    n = k - take; nm = NAMES[d]; w, r = divmod(n, d)
+    c = [f"Lay out {k} {nm} pieces" + (f" ({whole} whole strips)" if whole else "") + ".", f"Take away {take} pieces.", f"Count what is left: {n} {nm}" + (f" = {w} {r}/{d}." if n > d and r else ".")]
+    v = [f"Draw bars in {nm}. Shade {k} parts.", f"Cross out {take} shaded parts. Count the rest."]
+    t = [FB(d, k, -(-k // d))] + ([MX(n, d)] if n > d else [])
+    return _sup(c, v, f"“We take away {nm}. The size of the part does not change.”", t)
+
+
+SUP = {
+    "prereq": [
+        _sup(["Take a strip in 5 equal parts. Put a counter on 3 parts.", "Count: 1 fifth, 2 fifths, 3 fifths."], ["Draw a bar in 5 parts. Shade 3."],
+             "“The bottom number counts all the parts.”", [FB(5, 3)]),
+        _sup(["Lay 6 fifths pieces in a row.", "5 of them fill 1 whole strip. 1 is left: 1 1/5."], ["Draw 2 bars in fifths. Shade 6. Ring the full bar."],
+             "“5 fifths make 1 whole.”", [MX(6, 5), FB(5, 6, 2)]),
+        _sup(["Lay sevenths pieces on a whole strip until it is full.", "Count them: 7. 1 whole = 7/7."], ["Draw a bar in 7 parts. Shade all 7."],
+             "“1 whole is all 7 sevenths.”", [FB(7, 7)]),
+    ],
+    "ido": [_add(5, [2, 4]), _add(8, [3, 3, 7]), _sub(8, 11, 2)],
+    "wedo": [_add(7, [4, 5]), _sub(4, 7, 1), _sub(5, 5, 3),
+             _sup(["Lay 3 quarters, then 3 more quarters.", "4 quarters fill 1 whole strip. 2 left: 1 2/4.", "Put an eighths strip next to it: 6 eighths is less than 1 whole."],
+                  ["Draw 2 bars in quarters. Shade 3 and 3.", "More than 1 bar is shaded, so 6/8 cannot be right."], "“The parts are still quarters. The bottom stays 4.”",
+                  [FB(4, 6, 2), MX(6, 4), {"k": "fractionlines", "dens": [4, 8], "to": 2, "marks": ["6/4", "6/8"]}])],
+    "youdo": [_add(5, [3, 4]), _sub(5, 9, 3),
+              _sup(["Take sevenths pieces: 4 and 2 more: 6 sevenths.", "Take 8 sevenths. Take away 3: 5 sevenths."], ["Draw bars in sevenths for each one. Shade, then add or cross out."],
+                   "“Look at the sign. The bottom stays 7.”", [FB(7, 6), FB(7, 8, 2)]),
+              _sup(["5 sixths and 4 sixths: 9 sixths. 6 fill a strip, 3 left: 1 3/6.", "17 ninths take away 8: 9 ninths. 9 ninths fill exactly 1 strip: 1."],
+                   ["Bars in sixths: shade 5 and 4. Bars in ninths: shade 17, cross out 8."], "“How many full strips? What is left?”", [MX(9, 6), FB(9, 17, 2)]),
+              _sup(["Lay 3 eighths. Add eighths until there are 13: 10 more.", "Lay 13 eighths. Take away until 7 are left: 6."],
+                   ["Fraction line 0 to 2 in eighths: count on from 3 to 13 eighths.", "Then count back from 13 to 7 eighths."], "“The missing part: count on or count back.”",
+                   [{"k": "fractionlines", "dens": [4, 8], "to": 2, "marks": ["3/8", "13/8", "7/8"]}, FB(8, 13, 2)]),
+              _sup(["7 + 2 + 8 ninths: 17 ninths. 9 fill a strip, 8 left: 1 8/9.", "21 fifths, take 2, then 3: 16 fifths. 15 fill 3 strips, 1 left: 3 1/5."],
+                   ["Bars in ninths: shade 7, 2, 8.", "5 bars in fifths: shade 21, cross out 5."], "“Work left to right. The bottom stays.”", [MX(17, 9), MX(16, 5)]),
+              _sup(["2 3/8 liters: 2 full strips of eighths and 3 eighths: 19 eighths.", "Take away 9 eighths: 10 eighths left.", "8 fill a strip, 2 left: 1 2/8 liters."],
+                   ["Draw 3 bars in eighths. Shade 19. Cross out 9.", "Bar model: 19/8 is 9/8 and the part left."], "“Change the wholes into eighths first: 2 wholes = 16 eighths.”",
+                   [{"k": "mixedfrac", "whole": 2, "num": 3, "den": 8}, FB(8, 19, 3), MX(10, 8)]),
+              _sup(["2 wholes = 2 strips of eighths = 16 eighths.", "Find 2 cards that make 16 pieces: 9 + 7 and 13 + 3."],
+                   ["Draw 2 bars in eighths. Shade 9, then 7 in another color. They fill both bars."], "“2 wholes is 16 eighths.”", [FB(8, 16, 2)]),
+              ],
+    "exit": [_add(9, [7, 8]), _sub(7, 21, 5, whole=3)],
+}
+for _sec, _lst in SUP.items():
+    assert len(_lst) == len(L[_sec]), _sec
+    for _p, _s in zip(L[_sec], _lst):
+        _p["guide"] = _gd(tools=_s["tools"]) + _p["guide"] + _gd(support=_s)
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we multiply 23 × 4.", steps=["20 × 4 = 80.", "3 × 4 = 12.", "80 + 12 = 92."],
+        point="23 is 20 and 3. We multiply each part by 4, then add: 80 + 12 = 92.", ell="Frame: “20 × 4 = 80 and 3 × 4 = 12.”",
+        tier2="Base 10: make 4 groups of 23.", watch="Writing 812 (no exchange). Response: “12 ones: exchange 10 ones for 1 ten.”",
+        tools=[{"k": "column", "op": "x", "a": 23, "b": 4}, {"k": "array", "rows": 4, "cols": 23, "split": 20}],
+        support=_sup(["Make 4 groups of 23 with base 10.", "8 tens = 80. 12 ones = 1 ten 2 ones.", "92."], ["Area model: 4 by 20 and 4 by 3. 80 + 12."],
+                     "“Multiply the tens, multiply the ones, add.”", [{"k": "array", "rows": 4, "cols": 23, "split": 20, "showTotal": True}])),
+    _gd(intro="In this box we compare 7/4 and 9/4.", steps=["Same denominator: same size parts.", "7 quarters is fewer than 9 quarters.", "Write &lt;."],
+        point="Both are quarters, so the parts are the same size. Fewer parts is less: 7/4 &lt; 9/4.", ell="Frame: “7/4 is less than 9/4.”",
+        tier2="Shade 7 and 9 quarters on bars.", watch="Writing &gt;. Response: “Which has more quarters?”",
+        tools=[FB(4, 7, 2), FB(4, 9, 3)],
+        support=_sup(["Lay 7 quarter pieces and 9 quarter pieces in 2 rows.", "The row of 9 is longer."], ["Fraction line 0 to 3 in quarters. Mark 7/4 and 9/4: 9/4 is further right."],
+                     "“Same size parts: more parts is greater.”", [{"k": "fractionlines", "dens": [2, 4], "to": 3, "marks": ["7/4", "9/4"]}])),
+    _gd(intro="In this box we find the time from 3:35 to 4:20.", steps=["3:35 to 4:00 is 25 minutes.", "4:00 to 4:20 is 20 minutes.", "25 + 20 = 45 minutes."],
+        point="We jump to the next hour first, then on to the end time, and add the jumps.", ell="Frame: “It lasts 45 minutes.”",
+        tier2="Time line with 4:00 marked.", watch="Writing 85 (4:20 − 3:35 as numbers). Response: “An hour has 60 minutes, not 100.”",
+        tools=[{"k": "clock", "time": "3:35", "to": "4:20"}],
+        support=_sup(["Set a clock to 3:35. Turn the minute hand to 4:00: 25 minutes.", "Turn on to 4:20: 20 minutes more."],
+                     ["Draw a time line: 3:35, 4:00, 4:20. Write 25 and 20 on the jumps."], "“Jump to the hour, then on.”",
+                     [{"k": "clock", "time": "3:35", "to": "4:20"}, {"k": "numberline", "from": 0, "to": 60, "step": 5, "open": True, "jumps": [[0, 25, "3:35 to 4:00"], [25, 45, "4:00 to 4:20"]]}])),
+    _gd(intro="In this box we find the change from QR 10.", steps=["2 waters: 3 + 3 = QR 6.", "10 − 6 = 4.", "Write QR 4."],
+        point="First find the cost of 2, then the change is what is left from QR 10.", ell="Frame: “The change is QR 4.”",
+        tier2="Play money: pay QR 10, take QR 6.", watch="Writing QR 7 (one water only). Response: “How many waters?”",
+        tools=[{"k": "coins", "bills": [10], "price": "QR 6"}],
+        support=_sup(["Take a QR 10 note. Pay QR 3 and QR 3 with QR 1 notes (swap the 10 for 1s).", "Count what is left: QR 4."],
+                     ["Bar model: 10 split into 3, 3 and ?."], "“Cost first, then change.”",
+                     [{"k": "barmodel", "mode": "partwhole", "whole": 10, "parts": [3, 3, "?"], "unit": "QR", "answer": 4}])),
+]
+for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g
