@@ -273,3 +273,6 @@ L["warm4_guides"] = [
                  [{"k": "column", "op": "-", "a": 500, "b": 125}])),
 ]
 for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g
+
+# Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
+L["enrichment"] = "Beyond the Grade 3 CCSS: Comparing angle size is Grade 4 (4.MD.C.5)."

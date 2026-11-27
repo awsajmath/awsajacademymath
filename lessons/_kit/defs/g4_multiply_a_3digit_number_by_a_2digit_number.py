@@ -251,3 +251,6 @@ L["warm4_guides"] = [
          watch="Writing 25 (area) or 10. Response: “Go all the way around: 4 sides.”", tools=[GRID_T(7, 7)],
          support=SUP(["Make the square with 4 straws of 5 cm.", "Lay the straws in a line: 20 cm."], ["Draw it on 1 cm grid paper.", "Count the edge lengths round: 20."], "“All the way around.”", [GRID_T(7, 7)])),
 ]
+
+# Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
+L["enrichment"] = "Beyond the Grade 4 CCSS: 3-digit x 2-digit is Grade 5 (5.NBT.B.5); Grade 4 multiplies up to 4-digit x 1-digit and 2-digit x 2-digit (4.NBT.B.5)."

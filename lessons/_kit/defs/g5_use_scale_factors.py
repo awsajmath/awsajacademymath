@@ -297,3 +297,6 @@ L["warm4_guides"] = [
 ]
 for _w, _g in zip(L["warm4"], L["warm4_guides"]):
     _w["guide"] = _g
+
+# Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
+L["enrichment"] = "Beyond the Grade 5 CCSS: Enlarging shapes by a scale factor is Grade 7 (7.G.A.1); Grade 5 scaling (5.NF.B.5) is about the size of a product, not enlarging shapes."

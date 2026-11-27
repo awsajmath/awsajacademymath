@@ -17,7 +17,7 @@ L = dict(
     ican="I can find halfway and estimate where numbers go on a number line to 1,000.",
     ccss="2.MD.B.6, 2.NBT.A.1",
     wrm="WRM Year 3 · Autumn Block 1 · Step 11",
-    warm_domains=["Subtract", "Money", "Arrays", "Roman numerals"],
+    warm_domains=["Subtract", "Money", "Arrays", "Count in 50s"],
     warm=[
         dict(low=dict(q='<p class="big">15 − 6 =</p>', a="9", slide="15 − 6 = ___"),
              high=dict(q='<p class="big">15 − 6 =</p>', a="9", slide="15 − 6 = ___")),
@@ -97,7 +97,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> numbers between marks are estimated. Find the midpoint first, then decide which end is nearer. Halfway is 5, 50, 500 on lines to 10, 100, 1,000 because half of each end is in the same place.</div>
 <h4>Key model</h4><p>A number line split at halfway (red mark), then into quarters for a closer estimate.</p>
 <h4>Avoid</h4><p>Treating an estimate as one exact answer: partners may differ and both be sensible. Do not put every between-number at halfway.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: subtract (fluency), money (last term), arrays (last month), Roman numerals (last week).</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: subtract (fluency), money (last term), arrays (last month), count in 50s (last week).</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Half of 10 = 5.</li><li>100 ÷ 2 = 50.</li><li>1,000 ÷ 2 = 500.</li></ul>
 <div class="dnm"><b>Gate:</b> if students cannot find the midpoint of a range, estimating is not accessible. Secure “halfway between 0 and 1,000 is 500” before the Learn slide. Run the TA pre-teach (read exact values on a 0 to 1,000 line first). Ask: “What do you notice? 5, 50, 500.”</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>estimate</b> = a close, sensible guess</li><li><b>halfway</b> (midpoint) = the middle</li><li><b>closer to</b> = nearer to</li></ul>
@@ -119,7 +119,7 @@ L["warm_guide"] = _gd(intro="In this warm-up we practice 4 skills from before.",
     steps=["Read each box aloud.", "Students do box 1 and box 2.", "Then box 3 and box 4.", "Check the answers together."],
     point="Warm-up is review, not new learning. Boxes 1 and 2 are easier. Boxes 3 and 4 are harder.",
     ell="Point to each picture as you read. Frames: “This group has ___ dirhams.” “IX is ___.”",
-    tier2="Read every box aloud. Have play dirham coins (1, 5, 10, 25, 50 dh), counters and a Roman numeral clock face on the table.")
+    tier2="Read every box aloud. Have play dirham coins (1, 5, 10, 25, 50 dh), counters and a 0 to 1,000 number line on the table.")
 for p, g in zip(L["prereq"], [
     _gd(intro="In this problem we find half of 10.",
         steps=["Take 10 cubes.", "Share them into 2 equal groups.", "Count one group: 5."],
@@ -250,7 +250,7 @@ L["warm4"] = [
          slide="Circle the group with more money: 25 dh + 25 dh, or 10 dh + 10 dh + 10 dh + 10 dh?", strand="Money", when="last term", calc=False),
     dict(q=f'Count the dots. 3 rows of 4.<div class="vis">{svg.dot_array(3, 4, r=12, gap=34)}</div><p class="frame">{BOX} dots</p>', a="12 (3 × 4 = 12)",
          slide="3 rows of 4. How many dots?", strand="Arrays", when="last month", calc=False),
-    dict(q=f'Write the number.<p class="big">IX = {BOX}</p>', a="9", slide="IX = ___", strand="Roman numerals", when="last week", calc=False),
+    dict(q=f'Count in 50s. Write the next number.<p class="big">150, 200, 250, {BOX}</p>', a="300", slide="Count in 50s: 150, 200, 250, ___", strand="Count in 50s", when="last week", calc=False),   # off-grade audit 27 Nov: was a Roman numeral (not in the CCSS)
 ]
 L["student_intro"] = "In this lesson we will find halfway on a number line. We will estimate where numbers go, up to 1,000."
 
@@ -308,7 +308,7 @@ close_gaps(L, {
     dict(intro="In this box we count an array.", steps=["3 rows of 4.", "Count in 4s: 4, 8, 12."], point="3 rows of 4 is 3 × 4 = 12.",
          ell="Frame: “3 rows of 4 is ___.”", tier2="Make the array with counters.", watch="Writing 7. Response: “Count every dot. Count in 4s.”", tools=[ARR(3, 4)],
          support=S(["Make 3 rows of 4 counters. Count in 4s."], ["Draw the array. Count each row."], "“3 fours is 12.”", [ARR(3, 4)])),
-    dict(intro="In this box we read a Roman numeral.", steps=["X is 10. I is 1.", "I before X means 1 less than 10.", "IX = 9."], point="A small numeral before a bigger one takes away.",
-         ell="Frame: “IX is ___.”", tier2="Use 10 fingers. Fold 1 down.", watch="Writing 11. Response: “I is before X: 1 less.”", tools=[NLJ(0, 10, 1, [[10, 9, "−1"]])],
-         support=S(["Hold up 10 fingers (X). Fold 1 down: 9."], ["Draw a line to 10. Jump back 1."], "“1 before 10: 9.”", [NLJ(0, 10, 1, [[10, 9, "−1"]])])),
+    dict(intro="In this box we count in 50s.", steps=["Say 150, 200, 250.", "Each jump is 50.", "250 + 50 = 300."], point="Counting in 50s: 2 jumps of 50 make 100.",
+         ell="Frame: “After 250 comes ___.”", tier2="Count in 50s on a 0 to 500 number line.", watch="Writing 260 (added 10). Response: “Each jump is 50.”", tools=[NLJ(0, 500, 50, [[150, 200, "+50"], [200, 250, "+50"], [250, 300, "+50"]])],
+         support=S(["Lay 50 dh coins in a row: 150, 200, 250.", "Add one more 50: 300."], ["Draw a line 0 to 500 in 50s.", "Jump 50 from 250."], "“250 and 50 more is 300.”", [NLJ(0, 500, 50, [[150, 200, "+50"], [200, 250, "+50"], [250, 300, "+50"]])])),
 ])

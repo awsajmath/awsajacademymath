@@ -244,3 +244,6 @@ L["warm4_guides"] = [
          support=dict(concrete=["Lay out 3 flats, then add 1 at a time.", "Say 300, 400, 500, 600."], visual=["Draw a number line in 100s.", "Jump from 500 to 600."], say="“1 more hundred each time.”",
                       tools=[{"k": "numberline", "from": 0, "to": 1000, "step": 100, "labels": "all", "marks": [600]}])),
 ]
+
+# Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
+L["enrichment"] = "Beyond the Grade 2 CCSS: Converting metres and centimetres (1 m = 100 cm) is Grade 4 (4.MD.A.1)."

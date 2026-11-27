@@ -248,3 +248,6 @@ L["warm4_guides"] = [
         watch="Writing 20 (perimeter). Response: “Count the squares inside.”", tools=[{"k": "array", "rows": 4, "cols": 6, "showTotal": True}],
         support=sup(["Cover a 6 cm by 4 cm rectangle with 1 cm squares.", "Count them in rows of 6."], ["Draw it on cm grid paper: 4 rows of 6."], "“Area is how many squares cover it.”", [{"k": "array", "rows": 4, "cols": 6, "showTotal": True}, {"k": "grid", "cols": 6, "rows": 4}])),
 ]
+
+# Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
+L["enrichment"] = "Beyond the Grade 4 CCSS: Negative numbers are Grade 6 (6.NS.C.6)."

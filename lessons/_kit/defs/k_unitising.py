@@ -268,6 +268,9 @@ L["warm4_guides"] = [
                   [{"k": "tenframe", "count": 5}])),
 ]
 
+# Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
+L["enrichment"] = "Beyond the Kindergarten CCSS: Coin values and counting in their value are money, Grade 2 (2.MD.C.8)."
+
 # ---------- best tools (27 Nov; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------
 # Unitising: one counter (or coin) can stand for 2, 5 or 10. The value of one counter: its dot card (the counter's
 # number seen at once) first, then the counter's value as a coin or ones (counters) second. A total: the counters as

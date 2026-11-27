@@ -19,7 +19,7 @@ WARM4 = [
     calc("5 × 4 =", "20", "Multiply", "fluency"),
     Wm(wq("Write the time.", clock(4, 25, r=96)) + big("{B}"), "4:25", "Write the time: the clock shows 4:25.", "Time", "last week"),
     dict(q='<p class="big">63 + 28</p>', a="91", slide="63 + 28 = ___ (column method)", strand="Add 2-digit numbers", when="last term", calc=True),
-    Wm(wq("Complete.", None, "1 kg = {B} g"), "1,000", "1 kg = ___ g", "Mass", "last month"),
+    Wm(wq("Circle the better estimate. A door is about 2 ___ tall.") + choices(["cm", "m"]), "m", "A door is about 2 ___ tall: cm or m?", "Length", "last month"),   # off-grade audit 27 Nov: was 1 kg = 1,000 g (4.MD.A.1)
 ]
 
 L = dict(
@@ -78,7 +78,7 @@ L = dict(
     ],
 )
 L["student_intro"] = "In this lesson we will learn that 1 day is 24 hours. We will change days to hours."
-finish_warm(L, WARM4, "Give a multiplication chart for box 1, a clock for box 2, grid paper for box 3 and a 1 kg weight for box 4.")
+finish_warm(L, WARM4, "Give a multiplication chart for box 1, a clock for box 2, grid paper for box 3 and a meter stick for box 4.")
 
 L["guide_src"] = "Guide D · WRM Y3 · Summer · Block 3 · Step 7 · Days and hours"
 L["guide_url"] = "https://drive.google.com/file/d/1Xs7NiFtuj99SgEsprl8z3Eq9_JXYSaIS/view"
@@ -87,7 +87,7 @@ L["guide"] = guide(
     dnm="1 day is 24 hours, not 12: the clock shows 12 hours, but the hour hand goes around 2 times (a.m., then p.m.).",
     model="A day time line (12 midnight, 12 noon, 12 midnight) and a days and hours table that adds 24 each row.",
     avoid="168 hours in a week and hours in a month (later); saying 1 day = 12 hours.",
-    strands=["multiply (fluency)", "time (last week)", "add 2-digit numbers (last term)", "mass (last month)"],
+    strands=["multiply (fluency)", "time (last week)", "add 2-digit numbers (last term)", "length (last month)"],
     checks=["1 week = 7 days.", "A clock has 12 numbers.", "24 + 24 = 48."],
     gate="if 24 + 24 is not secure, stay here: add 24s with base 10 (2 tens and 4 ones each) before the table.",
     vocab=[("day", "24 hours"), ("hour", "60 minutes"), ("midnight", "12 at night: a new day starts")],
@@ -264,11 +264,11 @@ L["warm4_guides"] = [
         tools=[{"k": "column", "op": "+", "a": 63, "b": 28}],
         support=_S(["Make 63 and 28 with base 10.", "Put the ones together: 11. Swap 10 for a rod.", "Count: 9 tens, 1 one. 91."], ["Draw a number line 60 to 100.", "Start at 63. Jump 20 to 83, then 8 to 91."],
                    "“10 ones make 1 ten.”", [{"k": "column", "op": "+", "a": 63, "b": 28}, NLJ(60, 100, 5, [[63, 83, "+20"], [83, 91, "+8"]])])),
-    _gd(intro="Box 4: we say a mass fact.", steps=["1 kg is the same as 1,000 g.", "Write 1,000."], point="1 kilogram balances 1,000 grams: kilo means 1,000.",
-        ell="Frame: “1 kg = 1,000 g.”", tier2="Hold a 1 kg bag.", watch="Writing 100. Response: “Count ten 100 g weights.”",
-        tools=[{"k": "convert", "pair": "kg-g", "rows": [1]}],
-        support=_S(["Put a 1 kg bag on a balance.", "Balance it with ten 100 g weights.", "Count in 100s: 1,000."], ["Draw a bar for 1 kg.", "Split it into 10 parts of 100 g."],
-                   "“1 kg and 1,000 g are the same mass.”", [{"k": "convert", "pair": "kg-g", "rows": [1]}, {"k": "scale", "mode": "dial", "value": 1000, "max": 1000, "step": 100, "unit": "g"}])),
+    _gd(intro="Box 4: we estimate the height of a door.", steps=["A centimeter is about the width of a finger.", "A meter is about 1 big step.", "A door is about 2 big steps tall: circle m."], point="Choose the unit that fits: long things in meters, short things in centimeters (2.MD.A.3).",
+        ell="Frame: “A door is about 2 meters tall.”", tier2="Hold a meter stick next to a door.", watch="Circling cm. Response: “Is a door as small as 2 fingers?”",
+        tools=[{"k": "ruler", "unit": "cm", "length": 30}],
+        support=_S(["Hold a meter stick up to a door.", "Count: about 2 meter sticks tall."], ["Draw a door and 2 meter sticks beside it."],
+                   "“A door is about 2 m tall, not 2 cm.”", [{"k": "ruler", "unit": "cm", "length": 30}])),
 ]
 
 finish(L)

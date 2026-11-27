@@ -14,7 +14,7 @@ DL = {"k": "numberline", "from": 0, "to": 24, "step": 1, "labels": "all"}
 WARM4 = [
     calc("7 × 8 =", "56", "Multiply", "fluency"),
     Wm(wq("Convert 3 minutes to seconds.", None, "{B} seconds"), "180", "3 minutes = ___ seconds", "Time", "last week"),
-    Wm(wq("Write the mass in grams.", None, "2 kg = {B} g"), "2,000", "2 kg = ___ g", "Mass", "last month"),
+    Wm(wq("Add the masses.", None, "350 g + 400 g = {B} g"), "750", "350 g + 400 g = ___ g", "Mass", "last month"),   # off-grade audit 27 Nov: was 2 kg = 2,000 g (kg to g is 4.MD.A.1)
     dict(q='<p class="big">425 + 138 =</p>', a="563", slide="425 + 138 = ___", strand="Add", when="last term", calc=True),
 ]
 
@@ -72,7 +72,7 @@ L = dict(
     ],
 )
 L["student_intro"] = "In this lesson we will write times on the 24-hour clock. We use 4 digits and no a.m. or p.m."
-finish_warm(L, WARM4, "Give a multiplication chart for box 1, the conversion table for box 2, a kg and g table for box 3 and grid paper for box 4.")
+finish_warm(L, WARM4, "Give a multiplication chart for box 1, the conversion table for box 2, a number line in 50s for box 3 and grid paper for box 4.")
 
 L["guide_src"] = "Guide D · WRM Y4 · Summer · Block 3 · Step 4 · Convert to the 24 hour clock"
 L["guide_url"] = "https://drive.google.com/file/d/1kfqPpQ8-O9Dk7lXogNzEjbQkc0sBMHrQ/view"
@@ -240,11 +240,11 @@ L["warm4_guides"] = [
        watch="Writing 3 or 30. Response: “How many seconds in 1 minute?”", tools=[{"k": "equalgroups", "groups": 3, "each": 60, "total": "?", "answer": 180}],
        support=S(["Use a timer: 1 minute.", "Count the seconds in 1 minute: 60.", "Add 3 lots of 60."], ["Draw 3 bars of 60.", "Add: 60 + 60 + 60 = 180."],
                  "“1 minute is 60 seconds.”", "Count in 60s: 60, 120, 180.", [{"k": "timer"}])),
-    gd(intro="In this box we change kilograms to grams.", steps=["1 kg = 1,000 g.", "2 kg = 1,000 + 1,000.", "Write 2,000."],
-       point="Each kilogram is 1,000 grams, so 2 kg is 2 groups of 1,000.", ell="Frame: “2 kg = ___ g.”", tier2="Give a table: 1 kg = 1,000 g.",
-       watch="Writing 200 or 20. Response: “How many grams in 1 kg?”", tools=[{"k": "convert", "pair": "kg-g", "rows": [1, 2]}],
-       support=S(["Hold a 1 kg bag of sugar: 1,000 g.", "Hold 2 bags: 2,000 g."], ["Draw 2 bags.", "Write 1,000 g on each.", "Add."],
-                 "“1 kg is 1,000 g.”", "Count in thousands: 1,000, 2,000.", [{"k": "convert", "pair": "kg-g", "rows": [1, 2]}])),
+    gd(intro="In this box we add 2 masses in grams.", steps=["350 g + 400 g: add the hundreds: 300 + 400 = 700.", "Add the 50: 750.", "Write 750 g."],
+       point="Masses in the same unit add like numbers.", ell="Frame: “350 g and 400 g is ___ g.”", tier2="Use a number line in 50s from 0 to 800.",
+       watch="Writing 390 (added 35 + 4). Response: “350 is 3 hundreds and 5 tens. Add the hundreds.”", tools=[{"k": "numberline", "from": 0, "to": 800, "step": 50, "jumps": [[0, 350, "350"], [350, 750, "+400"]]}],
+       support=S(["Put a 350 g bag and a 400 g bag on a scale together.", "Read the scale: 750 g."], ["Draw a bar: 350 g and 400 g.", "Write the total above: 750 g."],
+                 "“Same unit, so we add: 350 + 400 = 750.”", "Do 300 g + 400 g first.", [{"k": "numberline", "from": 0, "to": 800, "step": 50, "jumps": [[0, 350, "350"], [350, 750, "+400"]]}])),
     gd(intro="In this box we add.", steps=["Write 425 + 138 in columns.", "Ones: 5 + 8 = 13. Write 3, carry 1 ten.", "Tens: 2 + 3 + 1 = 6.", "Hundreds: 4 + 1 = 5. Write 563."],
        point="13 ones is 1 ten and 3 ones, so we regroup.", ell="Frame: “425 + 138 = ___.”", tier2="Give base 10 blocks.",
        watch="Writing 5,513 (no regrouping). Response: “13 ones: make a ten.”", tools=[{"k": "column", "op": "+", "a": 425, "b": 138, "mode": "steps"}],

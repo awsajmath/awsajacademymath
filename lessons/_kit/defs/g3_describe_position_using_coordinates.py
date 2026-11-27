@@ -302,3 +302,6 @@ L["warm4_guides"] = [
                      ideas="Walk around a rectangle on the floor and count steps.", tools=[{"k": "grid", "cols": 6, "rows": 4}])),
 ]
 for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g
+
+# Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
+L["enrichment"] = "Beyond the Grade 3 CCSS: Coordinates are Grade 5 (5.G.A.1)."

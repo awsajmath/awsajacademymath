@@ -218,6 +218,9 @@ L["warm4_guides"] = [
                      say="“52 has 5 tens. 25 has 2 tens. 52 is greater.”", tools=[{"k": "compare", "a": 25, "b": 52}, {"k": "bundles", "tens": 5, "ones": 2}])),
 ]
 
+# Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
+L["enrichment"] = "Beyond the Kindergarten CCSS: Money is Grade 2 (2.MD.C.8); not in the Kindergarten CCSS."
+
 # ---------- best tools (27 Nov; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------
 # Recognising coins and notes by the number on them: the money tool with the problem's exact coins and notes first;
 # sorting them into trays by value or coin / note (sorter) second; for "greatest / smallest value" the coin values on a

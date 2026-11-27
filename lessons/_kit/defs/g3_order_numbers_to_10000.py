@@ -296,3 +296,6 @@ L["warm4_guides"] = [
                       ideas="Show that 75 dh and 25 dh more make QR 1.", tools=[{"k": "coins", "coins": [50, 10, 10, 5]}])),
 ]
 for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g
+
+# Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
+L["enrichment"] = "Beyond the Grade 3 CCSS: Ordering 4-digit numbers is Grade 4 (4.NBT.A.2)."

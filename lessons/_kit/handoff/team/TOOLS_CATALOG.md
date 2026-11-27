@@ -497,79 +497,79 @@ Estimates: title-keyword counts over the 935 lessons times the share of their pr
 
 ## Built tools (the player opens these now)
 
-| key | name | shows | best for | CCSS | grades | file |
-|---|---|---|---|---|---|---|
-| `angle` | Angle maker | Two rays to turn (5° steps); split angle a + b; acute/right/obtuse tap-to-show. | angles as turns, comparing angles, additive angles | 4.MD.C.5-7, 4.G.A.1 | 3-5 | tools2.js |
-| `areatiles` | Area tiles | A grid of square tiles to shade (cols × rows). | area by counting unit squares, rectangles, area as rows | 3.MD.C.5-7 | 2-4 | player.js |
-| `array` | Array | rows × cols dots, a split line in two colors, "rows × cols = total" tap-to-show. | multiplication as rows of equal size, commutative, distributive (split), area link | 2.OA.C.4, 3.OA.A.1, 3.OA.B.5, 3.MD.C.7 | 2-4 | tools.js |
-| `balance` | Balance (objects) (variant of `scale`) | A balance scale with objects on each pan; tips to the heavier side. | heavier/lighter, equal mass, the idea of "the same as" | K.MD.A.2, 1.MD | PK-2 | tools2.js |
-| `bar` | Bar model (from parts) (variant of `barmodel`) | A part-whole bar model whose whole is the parts' total. | as barmodel (part-whole) | 1.OA, 2.OA | 1-5 | tools.js |
-| `barchart` | Bar graph | Bars on a scale (step 1, 2, 5, 10 ...), double bars, "?" bars; tap 2 bars to compare. | reading and drawing bar graphs, scales, how many more | 2.MD.D.10, 3.MD.B.3 | 1-5 | tools2.js |
-| `bargraph` | Bar graph (variant of `barchart`) | Same as barchart. | as barchart | 2.MD.D.10 | 1-5 | tools2.js |
-| `barmodel` | Bar model (tape diagram) | Part-whole, compare, equal-groups, share and group bars with labels and a "?". | word problems: the structure of +, −, ×, ÷; compare (how many more); fractions of amounts | 1.OA.A.1, 2.OA.A.1, 3.OA.A.3, 3.OA.D.8, 4.OA.A.2-3, 5.NF.B.6 | 1-5 | tools.js |
-| `bundles` | Tens and ones bundles | Bundles of 10 sticks and single sticks; tap a bundle to break it into 10. | unitizing ten, tens and ones, exchange for subtraction | K.NBT.A.1, 1.NBT.B.2, 2.NBT.A.1 | K-2 | tools.js |
-| `calendar` | Calendar | A month (or the year); tap 2 dates to count the days between. | days, weeks, months; durations in days | 1.MD, 3.MD.A.1 | K-3 | tools2.js |
-| `clock` | Clock | Analog clock with draggable hands; digital tap-to-show; start and end time with the time between. | telling time to hour/half/5 min/1 min, elapsed time | 1.MD.B.3, 2.MD.C.7, 3.MD.A.1 | 1-3 | tools.js |
-| `coins` | Money (QR notes, dh coins) | Generic Qatari coins (dh) and notes (QR) to drag; price and total. | counting money, making amounts, change | 1.MD (readiness), 2.MD.C.8, 4.MD.A.2 | K-4 | tools.js |
-| `column` | Column method (+, −, ×, ÷) | The problem lined up in a place value grid, worked step by step (regrouping, exchange, DMSB long division) or filled in by the class. | written methods with place value meaning: exchange, partial products, long and short division, decimals | 2.NBT.B.7, 3.NBT.A.2, 4.NBT.B.4-6, 5.NBT.B.5-7 | 2-5 | toolscol.js |
-| `compare` | Compare (<, >, =) | Two numbers with cube towers; tap the box for <, > or =. | comparing numbers with a picture of size, the symbols | K.CC.C.6-7, 1.NBT.B.3, 2.NBT.A.4 | K-2 | tools2.js |
-| `convert` | Convert units | Two-column conversion table ("1 gallon = 4 quarts"), answers tap-to-show. | unit conversion as multiplication, measurement tables | 4.MD.A.1-2, 5.MD.A.1 | 4-5 | tools2.js |
-| `coordgrid` | Coordinate grid (variant of `gridmap`) | A first-quadrant grid with axes; points with letters; plot mode. | coordinates, plotting points, translation | 5.G.A.1-2 | 4-5 | tools2.js |
-| `counters` | Two-color counters | n counters in rows; tap one to flip red/yellow. | counting, one-to-one, number bonds (two colors), arrays, sharing | K.CC, K.OA, 1.OA, 2.OA | PK-3 | player.js |
-| `cube` | Unit cubes / cube towers | Cube towers side by side, or one tower of n (no cfg: one loose cube). | counting, comparing heights, ones with rods, measuring with cubes | K.CC, K.MD, 1.NBT | PK-2 | player.js |
-| `cubes` | Cube towers (variant of `cube`) | Same as cube (towers default [5, 3]). | as cube | K.CC, K.MD | PK-2 | player.js |
-| `datatable` | Table | A table with "?" cells, totals, two-way tables; tap 2 cells to compare. | reading tables, two-way tables, finding missing values | 3.MD.B.3, 4.OA.C.5, 5.OA.B.3 | 1-5 | tools2.js |
-| `decimalgrid` | Decimal grid | 10 × 10 (or 1 × 10) grid shaded in two colors; reads 55/100 = 0.55. | tenths and hundredths, decimal and fraction equivalence, adding decimals | 4.NF.C.5-7, 5.NBT.A.3 | 3-5 | tools2.js |
-| `dice` | Dice | One or two dice (dots or numerals, 6/9/10/12 sides); roll, total tap-to-show. | subitizing, adding two small numbers, doubles, games | K.CC.B.5, K.OA, 1.OA.C.6 | PK-2 | tools2.js |
-| `dotcards` | Dot cards | A dot card 0 to 10 (dice, domino, ten frame, line, scatter), two colors, flash. | subitizing, part-whole seen at once (3 and 2), conceptual subitizing | K.CC.B.4-5, K.OA.A.3 | PK-1 | tools2.js |
-| `dots` | Dot paper / dot cards (variant of `dotcards`) | With n: dot cards (as dotcards); with no n: dot paper background on/off. | PK dot cards; dot paper for drawing shapes | K.CC, 2.G | PK-5 | tools2.js |
-| `equalgroups` | Equal groups | Plates/bags with the same number in each, a remainder, total "?". | multiplication as equal groups, division by sharing/grouping, remainders | 2.OA.C.3-4, 3.OA.A.1-2, 4.NBT.B.6 | 1-4 | tools.js |
-| `factfamily` | Fact family (variant of `partwhole`) | The part-whole model with its 4 (or 8) facts, each "?" to tap. | inverse relationship of + and −, × and ÷ | 1.OA.B.4, 3.OA.B.6 | 1-3 | tools.js |
-| `factorpairs` | Factor pairs | Every factor pair of n as a "?" to tap, with its array. | factors, factor pairs, prime and composite | 4.OA.B.4 | 4-5 | tools2.js |
-| `fingers` | Fingers | Two hands; n fingers up, read as "5 and 2" over 5; flash. | subitizing, 5 and 10 structure, counting on, bonds to 10 | K.CC, K.OA.A.3-5 | PK-1 | tools2.js |
-| `flat` | Hundred flat (base-10) | One hundred flat to drag (no setup). | hundreds as one unit | 2.NBT.A.1 | 2-3 | player.js |
-| `fractionbar` | Fraction bars | Bars cut into den equal parts; shade; unit fraction labels; "1 whole" ring. | unit fractions, non-unit fractions, fractions greater than 1, equivalent fractions (stacked bars) | 1.G.A.3, 3.NF.A.1, 3.NF.A.3, 4.NF.A.1, 4.NF.B.3 | 1-5 | tools.js |
-| `fractioncircles` | Fraction circles (variant of `mixedfrac`) | Circles cut into den parts, shaded parts filled. | fractions of a whole circle, mixed numbers | 3.NF.A.1, 4.NF | 2-5 | tools.js |
-| `fractionlines` | Compare fraction lines | 2 to 5 aligned number lines (halves, quarters, eighths ...); equal points ringed. | equivalent fractions on number lines, comparing fractions | 3.NF.A.3, 4.NF.A.1-2 | 3-5 | tools.js |
-| `functionmachine` | Function machine | Input → rules → output; any "?" to find. | inverse operations, missing input/rule | 3.OA.A.4, 4.OA.C.5 | 2-5 | tools2.js |
-| `grid` | Grid paper | Grid paper cols × rows to shade (no size: whole-slide grid paper on/off). | area, arrays, drawing shapes, column working | 3.MD.C, 4.MD.A.3 | 1-5 | player.js |
-| `gridmap` | Grid map moves | A character on a grid moved by forwards/turns or up/down/left/right; routes; obstacles. | position and direction, describing movement, coordinates (readiness) | K.G.A.1, 5.G.A.1 | K-5 | tools2.js |
-| `hundred` | 100 square / 120 chart | 1-100 (or 0-99, 1-120) chart; shade, hide numbers, multiples, a window of rows. | counting patterns, 10 more/10 less, skip counting, multiples, missing numbers | K.CC.A.1, 1.NBT.A.1, 1.NBT.C.5, 2.NBT.A.2, 4.OA.B.4 | K-4 | player.js |
-| `jug` | Measuring jug | A measuring jug with a scale, or 2-3 plain containers to compare. | capacity: comparing, reading scales, ml and l | K.MD.A.2, 3.MD.A.2, 4.MD.A.1-2 | PK-5 | tools2.js |
-| `lineplot` | Line plot | A number line (wholes, halves ... eighths) with X marks stacked. | line plots with fractional measurements | 2.MD.D.9, 3.MD.B.4, 4.MD.B.4, 5.MD.B.2 | 2-5 | tools2.js |
-| `mixedfrac` | Mixed numbers | Squares or circles showing an improper fraction and the mixed number together. | improper fractions and mixed numbers as the same amount | 3.NF.A.3c, 4.NF.B.3, 5.NF | 3-5 | tools.js |
-| `money` | Money (variant of `coins`) | Same as coins. | as coins | 2.MD.C.8 | K-4 | tools.js |
-| `multchart` | Multiplication chart | 12 × 12 chart; highlight down a column (read down the columns), a row, or a product. | times tables, patterns, multiples, related facts, division as missing factor | 3.OA.C.7, 3.OA.D.9, 4.OA.B.4 | 2-5 | player.js |
-| `numberline` | Number line (open, fractions, decimals, jumps) | A number line from..to with ticks, labels, marks ("?" boxes), jumps shown one by one (Show all); open number line; fraction or decimal ticks. | counting on/back, adding/subtracting in jumps, rounding, fractions and decimals as numbers, elapsed time | K.CC, 1.OA, 2.MD.B.6, 2.NBT, 3.NBT.A.1, 3.NF.A.2, 4.NF, 5.NBT.A.4 | K-5 | player.js |
-| `numbertrack` | Number track | Boxes with one number each (forwards or back), blanks, a marker. | counting forwards/back, 1 more/1 less, before/after (before the number line) | K.CC.A.2, 1.NBT.A.1 | PK-1 | tools.js |
-| `numcards` | Number cards | Cards from..to to drag into order and turn over. | ordering, before/after/between, missing numbers | K.CC, 1.NBT, 2.NBT.A.4 | PK-2 | tools2.js |
-| `objects` | Picture counters | Pictures (apples, cars, teddies...) to add, drag, sort into hoops; "How many?" tap-to-show. | counting real things, sorting, comparing sets, story problems with objects | K.CC, K.MD.B.3, K.OA | PK-1 | tools2.js |
-| `partwhole` | Part-whole model (number bond) | Whole circle and 2-4 part circles ("?" to tap); optional fact family. | number bonds, addition and subtraction as one structure, partitioning | K.OA.A.3, 1.OA.B.4, 1.OA.C.6, 2.NBT.B.5 | K-3 | tools.js |
-| `patternblocks` | Pattern blocks | Hexagon, trapezoid, rhombus, triangle, square pieces; fill an outline; snap. | composing shapes, fractions of a hexagon, symmetry, angles | K.G.B.6, 1.G.A.2, 2.G, 3.NF | PK-3 | tools2.js |
-| `patternmaker` | Pattern maker | A repeating pattern (AB, AAB, ABC ...) with "?" next items or a mistake. | repeating patterns, the unit of repeat | K.MD.B.3 (readiness), 4.OA.C.5 | PK-2 | tools2.js |
-| `pictogram` | Picture graph (variant of `barchart`) | Rows of pictures with a key (each = n); part pictures cut. | picture graphs, keys, comparing | 2.MD.D.10, 3.MD.B.3 | 1-3 | tools2.js |
-| `picturegraph` | Picture graph (variant of `barchart`) | Same as pictogram. | as pictogram | 2.MD.D.10 | 1-3 | tools2.js |
-| `position` | Position | A teddy (ball, car ...) to drag around a table: on, under, next to, behind ... | position words | K.G.A.1 | PK-K | tools2.js |
-| `protractor` | Protractor (variant of `angle`) | The angle maker with a protractor (1° steps). | measuring and drawing angles | 4.MD.C.6 | 4-5 | tools2.js |
-| `pv1` | Place value counter 1 | One 1 counter to drag (no setup). | place value counters | 1.NBT, 2.NBT | 1-4 | player.js |
-| `pv10` | Place value counter 10 | One 10 counter to drag (no setup). | place value counters | 1.NBT, 2.NBT | 1-4 | player.js |
-| `pv100` | Place value counter 100 | One 100 counter to drag (no setup). | place value counters | 2.NBT, 3.NBT | 2-4 | player.js |
-| `pvchart` | Place value chart (with counters / disks) | Columns millions to thousandths with place value counters for the number, written number tap-to-show; exchange 10 for 1 and break 1 into 10. | reading/writing/partitioning numbers to millions and thousandths, exchange, comparing, x/÷ by 10 | 1.NBT.B.2, 2.NBT.A.1, 4.NBT.A.1-2, 5.NBT.A.1-3 | 1-5 | tools.js |
-| `rekenrek` | Rekenrek (bead string) | 20 or 100 beads in fives (red/white); tap to slide. | groups of 5 and 10, doubles and near doubles, counting on, making 10 | K.OA, 1.OA.C.6, 2.OA.B.2 | K-2 | tools.js |
-| `rod` | Ten rods (base-10) | n base-10 ten rods side by side (no cfg: one loose rod to drag). | tens as one unit; with cubes, tens and ones | 1.NBT.B.2, 2.NBT.A.1 | K-3 | player.js |
-| `ruler` | Ruler | An inch or cm ruler with an object; drag; starts need not be at 0. | measuring length, starting at 0, length as distance between marks | 2.MD.A.1-4, 3.MD.B.4 | 1-4 | tools2.js |
-| `ruletable` | Rule table | IN → rule → OUT machine with an In/Out table, outputs tap-to-show. | number patterns, rules, input/output, two numerical patterns | 3.OA.D.9, 4.OA.C.5, 5.OA.B.3 | 2-5 | tools2.js |
-| `scale` | Weighing scale | Balance (objects) or dial scale (value, max, step, unit). | mass: comparing, reading scales with intervals | K.MD.A.2, 2.MD, 3.MD.A.2, 4.MD.A.1-2 | PK-5 | tools2.js |
-| `shapes2d` | 2D shapes | Named 2D shapes; tap sides/vertices to count; symmetry lines and angles; turn. | naming and describing 2D shapes, sides and vertices, symmetry, right angles | K.G, 1.G.A.1, 2.G.A.1, 3.G.A.1, 4.G.A.1-3 | PK-5 | tools3d.js |
-| `shapes3d` | 3D shapes | 3D shapes to turn; tap faces, edges, vertices; flat faces as 2D shapes; nets. | naming and describing 3D shapes, faces/edges/vertices, nets | K.G, 1.G.A.1, 2.G.A.1 | PK-5 | tools3d.js |
-| `sorter` | Sorter | Cards to tap into labeled boxes (by ones digit, even/odd, any groups). | sorting and classifying numbers or shapes by a rule | 2.OA.C.3, 4.OA.B.4, K.MD.B.3 | K-5 | tools2.js |
-| `tally` | Tally chart | Kind / Tally / Total rows; gates of 5; count in 5s. | collecting and counting data | 1.MD.C.4, 2.MD.D.10 | K-3 | tools2.js |
-| `tangram` | Tangram (variant of `patternblocks`) | The 7 tangram pieces to turn, flip and fit. | composing and decomposing shapes | 1.G.A.2, K.G.B.6 | K-3 | tools2.js |
-| `tenframe` | Ten frame | Ten frame (five frame, double, or one frame per 10) filled with counters; tap to add. | numbers to 20 as 10 and some more, bonds to 10, make 10, teen numbers | K.CC, K.NBT.A.1, K.OA.A.4, 1.OA.C.6 | PK-2 | player.js |
-| `timer` | Timer | Countdown timer 1/2/3/5 minutes (classroom management). | timed tasks (not a model) | - | PK-5 | player.js |
-| `turns` | Turns and directions | An arrow or picture turning quarter/half/three-quarter/full, clockwise or counterclockwise. | turns, clockwise, quarter turns, angles as turns | K.G.A.1 (readiness), 4.MD.C.5 | K-4 | tools2.js |
-| `unitmeasure` | Measure with units | Ribbons or cube towers to line up and measure with cubes or clips. | comparing lengths/heights, measuring with non-standard units, no gaps no overlaps | K.MD.A.2, 1.MD.A.1-2 | PK-1 | tools2.js |
-| `volume` | Volume explorer | A cuboid of unit cubes in 3D, built layer by layer; l × w × h. | volume as packing unit cubes, layers, l × w × h | 5.MD.C.3-5 | 4-5 | tools3d.js |
+| key | name | shows | best for | CCSS | grades | file | A+ place |
+|---|---|---|---|---|---|---|---|
+| `angle` | Angle maker | Two rays to turn (5° steps); split angle a + b; acute/right/obtuse tap-to-show. | angles as turns, comparing angles, additive angles | 4.MD.C.5-7, 4.G.A.1 | 3-5 | tools2.js | overlay |
+| `areatiles` | Area tiles | A grid of square tiles to shade (cols × rows). | area by counting unit squares, rectangles, area as rows | 3.MD.C.5-7 | 2-4 | player.js | split |
+| `array` | Array | rows × cols dots, a split line in two colors, "rows × cols = total" tap-to-show. | multiplication as rows of equal size, commutative, distributive (split), area link | 2.OA.C.4, 3.OA.A.1, 3.OA.B.5, 3.MD.C.7 | 2-4 | tools.js | split |
+| `balance` | Balance (objects) (variant of `scale`) | A balance scale with objects on each pan; tips to the heavier side. | heavier/lighter, equal mass, the idea of "the same as" | K.MD.A.2, 1.MD | PK-2 | tools2.js | tab |
+| `bar` | Bar model (from parts) (variant of `barmodel`) | A part-whole bar model whose whole is the parts' total. | as barmodel (part-whole) | 1.OA, 2.OA | 1-5 | tools.js | band |
+| `barchart` | Bar graph | Bars on a scale (step 1, 2, 5, 10 ...), double bars, "?" bars; tap 2 bars to compare. | reading and drawing bar graphs, scales, how many more | 2.MD.D.10, 3.MD.B.3 | 1-5 | tools2.js | tab |
+| `bargraph` | Bar graph (variant of `barchart`) | Same as barchart. | as barchart | 2.MD.D.10 | 1-5 | tools2.js | tab |
+| `barmodel` | Bar model (tape diagram) | Part-whole, compare, equal-groups, share and group bars with labels and a "?". | word problems: the structure of +, −, ×, ÷; compare (how many more); fractions of amounts | 1.OA.A.1, 2.OA.A.1, 3.OA.A.3, 3.OA.D.8, 4.OA.A.2-3, 5.NF.B.6 | 1-5 | tools.js | band |
+| `bundles` | Tens and ones bundles | Bundles of 10 sticks and single sticks; tap a bundle to break it into 10. | unitizing ten, tens and ones, exchange for subtraction | K.NBT.A.1, 1.NBT.B.2, 2.NBT.A.1 | K-2 | tools.js | split |
+| `calendar` | Calendar | A month (or the year); tap 2 dates to count the days between. | days, weeks, months; durations in days | 1.MD, 3.MD.A.1 | K-3 | tools2.js | tab |
+| `clock` | Clock | Analog clock with draggable hands; digital tap-to-show; start and end time with the time between. | telling time to hour/half/5 min/1 min, elapsed time | 1.MD.B.3, 2.MD.C.7, 3.MD.A.1 | 1-3 | tools.js | tab |
+| `coins` | Money (QR notes, dh coins) | Generic Qatari coins (dh) and notes (QR) to drag; price and total. | counting money, making amounts, change | 1.MD (readiness), 2.MD.C.8, 4.MD.A.2 | K-4 | tools.js | tab |
+| `column` | Column method (+, −, ×, ÷) | The problem lined up in a place value grid, worked step by step (regrouping, exchange, DMSB long division) or filled in by the class. | written methods with place value meaning: exchange, partial products, long and short division, decimals | 2.NBT.B.7, 3.NBT.A.2, 4.NBT.B.4-6, 5.NBT.B.5-7 | 2-5 | toolscol.js | split |
+| `compare` | Compare (<, >, =) | Two numbers with cube towers; tap the box for <, > or =. | comparing numbers with a picture of size, the symbols | K.CC.C.6-7, 1.NBT.B.3, 2.NBT.A.4 | K-2 | tools2.js | tab |
+| `convert` | Convert units | Two-column conversion table ("1 gallon = 4 quarts"), answers tap-to-show. | unit conversion as multiplication, measurement tables | 4.MD.A.1-2, 5.MD.A.1 | 4-5 | tools2.js | tab |
+| `coordgrid` | Coordinate grid (variant of `gridmap`) | A first-quadrant grid with axes; points with letters; plot mode. | coordinates, plotting points, translation | 5.G.A.1-2 | 4-5 | tools2.js | split |
+| `counters` | Two-color counters | n counters in rows; tap one to flip red/yellow. | counting, one-to-one, number bonds (two colors), arrays, sharing | K.CC, K.OA, 1.OA, 2.OA | PK-3 | player.js | tab |
+| `cube` | Unit cubes / cube towers | Cube towers side by side, or one tower of n (no cfg: one loose cube). | counting, comparing heights, ones with rods, measuring with cubes | K.CC, K.MD, 1.NBT | PK-2 | player.js | tab |
+| `cubes` | Cube towers (variant of `cube`) | Same as cube (towers default [5, 3]). | as cube | K.CC, K.MD | PK-2 | player.js | tab |
+| `datatable` | Table | A table with "?" cells, totals, two-way tables; tap 2 cells to compare. | reading tables, two-way tables, finding missing values | 3.MD.B.3, 4.OA.C.5, 5.OA.B.3 | 1-5 | tools2.js | tab |
+| `decimalgrid` | Decimal grid | 10 × 10 (or 1 × 10) grid shaded in two colors; reads 55/100 = 0.55. | tenths and hundredths, decimal and fraction equivalence, adding decimals | 4.NF.C.5-7, 5.NBT.A.3 | 3-5 | tools2.js | split |
+| `dice` | Dice | One or two dice (dots or numerals, 6/9/10/12 sides); roll, total tap-to-show. | subitizing, adding two small numbers, doubles, games | K.CC.B.5, K.OA, 1.OA.C.6 | PK-2 | tools2.js | tab |
+| `dotcards` | Dot cards | A dot card 0 to 10 (dice, domino, ten frame, line, scatter), two colors, flash. | subitizing, part-whole seen at once (3 and 2), conceptual subitizing | K.CC.B.4-5, K.OA.A.3 | PK-1 | tools2.js | tab |
+| `dots` | Dot paper / dot cards (variant of `dotcards`) | With n: dot cards (as dotcards); with no n: dot paper background on/off. | PK dot cards; dot paper for drawing shapes | K.CC, 2.G | PK-5 | tools2.js | tab |
+| `equalgroups` | Equal groups | Plates/bags with the same number in each, a remainder, total "?". | multiplication as equal groups, division by sharing/grouping, remainders | 2.OA.C.3-4, 3.OA.A.1-2, 4.NBT.B.6 | 1-4 | tools.js | split |
+| `factfamily` | Fact family (variant of `partwhole`) | The part-whole model with its 4 (or 8) facts, each "?" to tap. | inverse relationship of + and −, × and ÷ | 1.OA.B.4, 3.OA.B.6 | 1-3 | tools.js | tab |
+| `factorpairs` | Factor pairs | Every factor pair of n as a "?" to tap, with its array. | factors, factor pairs, prime and composite | 4.OA.B.4 | 4-5 | tools2.js | tab |
+| `fingers` | Fingers | Two hands; n fingers up, read as "5 and 2" over 5; flash. | subitizing, 5 and 10 structure, counting on, bonds to 10 | K.CC, K.OA.A.3-5 | PK-1 | tools2.js | tab |
+| `flat` | Hundred flat (base-10) | One hundred flat to drag (no setup). | hundreds as one unit | 2.NBT.A.1 | 2-3 | player.js | tab |
+| `fractionbar` | Fraction bars | Bars cut into den equal parts; shade; unit fraction labels; "1 whole" ring. | unit fractions, non-unit fractions, fractions greater than 1, equivalent fractions (stacked bars) | 1.G.A.3, 3.NF.A.1, 3.NF.A.3, 4.NF.A.1, 4.NF.B.3 | 1-5 | tools.js | band |
+| `fractioncircles` | Fraction circles (variant of `mixedfrac`) | Circles cut into den parts, shaded parts filled. | fractions of a whole circle, mixed numbers | 3.NF.A.1, 4.NF | 2-5 | tools.js | tab |
+| `fractionlines` | Compare fraction lines | 2 to 5 aligned number lines (halves, quarters, eighths ...); equal points ringed. | equivalent fractions on number lines, comparing fractions | 3.NF.A.3, 4.NF.A.1-2 | 3-5 | tools.js | band |
+| `functionmachine` | Function machine | Input → rules → output; any "?" to find. | inverse operations, missing input/rule | 3.OA.A.4, 4.OA.C.5 | 2-5 | tools2.js | tab |
+| `grid` | Grid paper | Grid paper cols × rows to shade (no size: whole-slide grid paper on/off). | area, arrays, drawing shapes, column working | 3.MD.C, 4.MD.A.3 | 1-5 | player.js | split |
+| `gridmap` | Grid map moves | A character on a grid moved by forwards/turns or up/down/left/right; routes; obstacles. | position and direction, describing movement, coordinates (readiness) | K.G.A.1, 5.G.A.1 | K-5 | tools2.js | split |
+| `hundred` | 100 square / 120 chart | 1-100 (or 0-99, 1-120) chart; shade, hide numbers, multiples, a window of rows. | counting patterns, 10 more/10 less, skip counting, multiples, missing numbers | K.CC.A.1, 1.NBT.A.1, 1.NBT.C.5, 2.NBT.A.2, 4.OA.B.4 | K-4 | player.js | split |
+| `jug` | Measuring jug | A measuring jug with a scale, or 2-3 plain containers to compare. | capacity: comparing, reading scales, ml and l | K.MD.A.2, 3.MD.A.2, 4.MD.A.1-2 | PK-5 | tools2.js | tab |
+| `lineplot` | Line plot | A number line (wholes, halves ... eighths) with X marks stacked. | line plots with fractional measurements | 2.MD.D.9, 3.MD.B.4, 4.MD.B.4, 5.MD.B.2 | 2-5 | tools2.js | band |
+| `mixedfrac` | Mixed numbers | Squares or circles showing an improper fraction and the mixed number together. | improper fractions and mixed numbers as the same amount | 3.NF.A.3c, 4.NF.B.3, 5.NF | 3-5 | tools.js | band |
+| `money` | Money (variant of `coins`) | Same as coins. | as coins | 2.MD.C.8 | K-4 | tools.js | tab |
+| `multchart` | Multiplication chart | 12 × 12 chart; highlight down a column (read down the columns), a row, or a product. | times tables, patterns, multiples, related facts, division as missing factor | 3.OA.C.7, 3.OA.D.9, 4.OA.B.4 | 2-5 | player.js | split |
+| `numberline` | Number line (open, fractions, decimals, jumps) | A number line from..to with ticks, labels, marks ("?" boxes), jumps shown one by one (Show all); open number line; fraction or decimal ticks. | counting on/back, adding/subtracting in jumps, rounding, fractions and decimals as numbers, elapsed time | K.CC, 1.OA, 2.MD.B.6, 2.NBT, 3.NBT.A.1, 3.NF.A.2, 4.NF, 5.NBT.A.4 | K-5 | player.js | band |
+| `numbertrack` | Number track | Boxes with one number each (forwards or back), blanks, a marker. | counting forwards/back, 1 more/1 less, before/after (before the number line) | K.CC.A.2, 1.NBT.A.1 | PK-1 | tools.js | band |
+| `numcards` | Number cards | Cards from..to to drag into order and turn over. | ordering, before/after/between, missing numbers | K.CC, 1.NBT, 2.NBT.A.4 | PK-2 | tools2.js | band |
+| `objects` | Picture counters | Pictures (apples, cars, teddies...) to add, drag, sort into hoops; "How many?" tap-to-show. | counting real things, sorting, comparing sets, story problems with objects | K.CC, K.MD.B.3, K.OA | PK-1 | tools2.js | tab |
+| `partwhole` | Part-whole model (number bond) | Whole circle and 2-4 part circles ("?" to tap); optional fact family. | number bonds, addition and subtraction as one structure, partitioning | K.OA.A.3, 1.OA.B.4, 1.OA.C.6, 2.NBT.B.5 | K-3 | tools.js | tab |
+| `patternblocks` | Pattern blocks | Hexagon, trapezoid, rhombus, triangle, square pieces; fill an outline; snap. | composing shapes, fractions of a hexagon, symmetry, angles | K.G.B.6, 1.G.A.2, 2.G, 3.NF | PK-3 | tools2.js | split |
+| `patternmaker` | Pattern maker | A repeating pattern (AB, AAB, ABC ...) with "?" next items or a mistake. | repeating patterns, the unit of repeat | K.MD.B.3 (readiness), 4.OA.C.5 | PK-2 | tools2.js | tab |
+| `pictogram` | Picture graph (variant of `barchart`) | Rows of pictures with a key (each = n); part pictures cut. | picture graphs, keys, comparing | 2.MD.D.10, 3.MD.B.3 | 1-3 | tools2.js | tab |
+| `picturegraph` | Picture graph (variant of `barchart`) | Same as pictogram. | as pictogram | 2.MD.D.10 | 1-3 | tools2.js | tab |
+| `position` | Position | A teddy (ball, car ...) to drag around a table: on, under, next to, behind ... | position words | K.G.A.1 | PK-K | tools2.js | tab |
+| `protractor` | Protractor (variant of `angle`) | The angle maker with a protractor (1° steps). | measuring and drawing angles | 4.MD.C.6 | 4-5 | tools2.js | overlay |
+| `pv1` | Place value counter 1 | One 1 counter to drag (no setup). | place value counters | 1.NBT, 2.NBT | 1-4 | player.js | tab |
+| `pv10` | Place value counter 10 | One 10 counter to drag (no setup). | place value counters | 1.NBT, 2.NBT | 1-4 | player.js | tab |
+| `pv100` | Place value counter 100 | One 100 counter to drag (no setup). | place value counters | 2.NBT, 3.NBT | 2-4 | player.js | tab |
+| `pvchart` | Place value chart (with counters / disks) | Columns millions to thousandths with place value counters for the number, written number tap-to-show; exchange 10 for 1 and break 1 into 10. | reading/writing/partitioning numbers to millions and thousandths, exchange, comparing, x/÷ by 10 | 1.NBT.B.2, 2.NBT.A.1, 4.NBT.A.1-2, 5.NBT.A.1-3 | 1-5 | tools.js | split |
+| `rekenrek` | Rekenrek (bead string) | 20 or 100 beads in fives (red/white); tap to slide. | groups of 5 and 10, doubles and near doubles, counting on, making 10 | K.OA, 1.OA.C.6, 2.OA.B.2 | K-2 | tools.js | band |
+| `rod` | Ten rods (base-10) | n base-10 ten rods side by side (no cfg: one loose rod to drag). | tens as one unit; with cubes, tens and ones | 1.NBT.B.2, 2.NBT.A.1 | K-3 | player.js | tab |
+| `ruler` | Ruler | An inch or cm ruler with an object; drag; starts need not be at 0. | measuring length, starting at 0, length as distance between marks | 2.MD.A.1-4, 3.MD.B.4 | 1-4 | tools2.js | overlay |
+| `ruletable` | Rule table | IN → rule → OUT machine with an In/Out table, outputs tap-to-show. | number patterns, rules, input/output, two numerical patterns | 3.OA.D.9, 4.OA.C.5, 5.OA.B.3 | 2-5 | tools2.js | tab |
+| `scale` | Weighing scale | Balance (objects) or dial scale (value, max, step, unit). | mass: comparing, reading scales with intervals | K.MD.A.2, 2.MD, 3.MD.A.2, 4.MD.A.1-2 | PK-5 | tools2.js | tab |
+| `shapes2d` | 2D shapes | Named 2D shapes; tap sides/vertices to count; symmetry lines and angles; turn. | naming and describing 2D shapes, sides and vertices, symmetry, right angles | K.G, 1.G.A.1, 2.G.A.1, 3.G.A.1, 4.G.A.1-3 | PK-5 | tools3d.js | tab |
+| `shapes3d` | 3D shapes | 3D shapes to turn; tap faces, edges, vertices; flat faces as 2D shapes; nets. | naming and describing 3D shapes, faces/edges/vertices, nets | K.G, 1.G.A.1, 2.G.A.1 | PK-5 | tools3d.js | split |
+| `sorter` | Sorter | Cards to tap into labeled boxes (by ones digit, even/odd, any groups). | sorting and classifying numbers or shapes by a rule | 2.OA.C.3, 4.OA.B.4, K.MD.B.3 | K-5 | tools2.js | tab |
+| `tally` | Tally chart | Kind / Tally / Total rows; gates of 5; count in 5s. | collecting and counting data | 1.MD.C.4, 2.MD.D.10 | K-3 | tools2.js | tab |
+| `tangram` | Tangram (variant of `patternblocks`) | The 7 tangram pieces to turn, flip and fit. | composing and decomposing shapes | 1.G.A.2, K.G.B.6 | K-3 | tools2.js | split |
+| `tenframe` | Ten frame | Ten frame (five frame, double, or one frame per 10) filled with counters; tap to add. | numbers to 20 as 10 and some more, bonds to 10, make 10, teen numbers | K.CC, K.NBT.A.1, K.OA.A.4, 1.OA.C.6 | PK-2 | player.js | tab |
+| `timer` | Timer | Countdown timer 1/2/3/5 minutes (classroom management). | timed tasks (not a model) | - | PK-5 | player.js | tab |
+| `turns` | Turns and directions | An arrow or picture turning quarter/half/three-quarter/full, clockwise or counterclockwise. | turns, clockwise, quarter turns, angles as turns | K.G.A.1 (readiness), 4.MD.C.5 | K-4 | tools2.js | tab |
+| `unitmeasure` | Measure with units | Ribbons or cube towers to line up and measure with cubes or clips. | comparing lengths/heights, measuring with non-standard units, no gaps no overlaps | K.MD.A.2, 1.MD.A.1-2 | PK-1 | tools2.js | tab |
+| `volume` | Volume explorer | A cuboid of unit cubes in 3D, built layer by layer; l × w × h. | volume as packing unit cubes, layers, l × w × h | 5.MD.C.3-5 | 4-5 | tools3d.js | split |
 
 ### Setup keys and an example for each built tool
 

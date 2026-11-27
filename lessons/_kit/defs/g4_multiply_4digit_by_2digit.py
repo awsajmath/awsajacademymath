@@ -259,3 +259,6 @@ L["warm4_guides"] = [
          watch="Writing 5/16. Response: “Are the parts still eighths?”", tools=[{"k": "fractionbar", "den": 8, "shaded": 5}],
          support=SP(["Take a fraction strip cut into 8.", "Shade 3 parts, then 2 more.", "Count: 5 eighths."], ["Draw a bar in 8 parts.", "Color 3 red and 2 blue: 5 parts."], "“Eighths plus eighths are still eighths.”", [{"k": "fractionbar", "den": 8, "shaded": 5}])),
 ]
+
+# Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
+L["enrichment"] = "Beyond the Grade 4 CCSS: 4-digit x 2-digit is Grade 5 (5.NBT.B.5)."

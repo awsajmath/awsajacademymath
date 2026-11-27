@@ -356,6 +356,9 @@ L["warm4_guides"] = [
                      say="“10, 20, 30, 40.”", tools=[{"k": "bundles", "tens": 4, "ones": 0}, {"k": "hundred", "window": [1, 50], "shade": [10, 20, 30]}])),
 ]
 
+# Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
+L["enrichment"] = "Beyond the Kindergarten CCSS: Quarters of shapes are Grade 1 (1.G.A.3)."
+
 # ---------- best tools (27 Nov; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------
 # A quarter is 1 of 4 EQUAL parts: cutting the shape into 4 (planned partition: equal, several ways, or the unequal
 # non-example) first; the built picture of quarters (fraction circle in 4 for round things, fraction bar in 4 for bars,

@@ -242,6 +242,9 @@ L["warm4_guides"] = [
                      say="“Each rod is 10 more: 40.”", tools=[{"k": "bundles", "tens": 4, "ones": 0}, {"k": "hundred", "multiples": 10, "window": [1, 40]}])),
 ]
 
+# Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
+L["enrichment"] = "Beyond the Kindergarten CCSS: Skip-counting by 5s is Grade 2 (2.NBT.A.2); Kindergarten counts by 1s and 10s only (K.CC.A.1)."
+
 # ---------- best tools (27 Nov, handoff/team/BESTTOOLS.md, PK/K wave): the lesson's own model first (pre-loaded with ----------
 # this problem's numbers), then the concrete or picture bridge, then another view. Planned keys show as "coming soon".
 from lessons import set_best, set_support_tools  # noqa: E402

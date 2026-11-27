@@ -28,6 +28,12 @@ Content gate (FAIL = no PDF for that unit):
              skill in both tests, every exam item of the unit mirrored by a skill
   language   one short prompt (12 words or fewer, WARN 13-14, FAIL 15+), it starts with a command verb or
              "How many" / "What"; no US money words, no slash fractions
+  alignment  (Tim, 27 Nov; UNIT_TEST_DESIGN.md Alignment rule) every item's skill is taught by published, on-grade
+             lessons (enrichment: FAIL, never tested), on the calendar by the test week (the unit's or its supplements'
+             last week), in the unit (Ready: an earlier unit); no item assumes a later standard (progression); every
+             code is in the school's standards list (window.CURRICULUM.standards); coverage = the unit's standards its
+             lessons teach by the test week; exam items taught later are carried by the unit that teaches them.
+             Report: lessons/tests/ALIGNMENT.md (standard -> teaching lessons -> items, gaps both ways).
 Layout (check_test_layout.py, after printing): check_layout.py's rules (overflow, box size and shape, digit size,
 centering, splits, grid, text) plus the page cap (K-G2 2 pages, G3-G5 3, a diagnostic rung 1).
 """
@@ -282,6 +288,11 @@ def check_content(U, units):
     g = gkey(U['unit']); gn = GRADE_NUM[g]
     need = set(um['ccss_grade'])
     need_post = need | {c for s in supplements(U['unit']) for c in s['ccss_grade'] if code_grade(c) == gn}
+    # alignment rule: a unit test covers the unit's standards that its lessons teach by the test week (calendar);
+    # a standard of a step the calendar teaches later is not tested here (WARN), nor any enrichment step's standard
+    by = taught_by_test(U)
+    for c in sorted(need_post - by): add('WARN', U['unit'], 'coverage', f'{c}: its lessons are taught after the test week (or are enrichment): not tested here')
+    need, need_post = need & by, need_post & by
     skills = {k['id']: k for k in U['skills']}
     tests = [('pre', U.get('pre', [])), ('post', U.get('post', [])), ('diag', U.get('diag', []))]
     for name, its in tests:
@@ -347,6 +358,11 @@ def check_content(U, units):
         if rid not in rows: add('WARN', U['unit'], 'exam', f'{rid} not found in coverage.json'); continue
         sk = [k for k in U['skills'] if rid in (k.get('exam') or [])]
         if not sk: add('FAIL', U['unit'], 'exam', f'exam item {rid} has no skill in the blueprint'); continue
+        # alignment rule: an exam item whose lessons are all taught after this unit (the calendar teaches them later,
+        # before the domain exam) is not mirrored here; the unit that teaches it carries it
+        wks = [wk for k in sk for _st, L, wk, pub in skill_lessons(U, k) if L and not L.get('enrichment') and wk]
+        if wks and min(wks) > test_week(U['unit']):
+            add('WARN', U['unit'], 'exam', f'exam item {rid}: taught in W{min(wks):02d}, after this unit: not on this test'); continue
         if not any(it['skill'] in {k['id'] for k in sk} for it in post):
             add('FAIL', U['unit'], 'exam', f'exam item {rid}: its skill is not on the post-test')
     for it in post:
@@ -362,7 +378,216 @@ def check_content(U, units):
             if key in seen and seen[key][0] != name:
                 add('FAIL', f'{U["unit"]} {name} {i + 1}', 'forms', f'same numbers as {seen[key][0]} {seen[key][1]} (skill {it["skill"]})')
             seen.setdefault(key, (name, i + 1))
+    F += check_alignment(U, units)
     return F
+
+
+# ------------------------------------------------------------------ alignment (Tim, 27 Nov)
+# "all off grade level material must be moved into enrichment and cannot be tested" and "make sure that our testing
+# is in accordance with the actual curriculum including the CCSS builds and our CCSS standards" (UNIT_TEST_DESIGN.md,
+# Alignment rule). Every item is traced three ways:
+#   curriculum   its skill's steps are published, on-grade lessons (never L['enrichment']), in that unit (New items) or
+#                an earlier unit / grade (Ready items), on the calendar (schedule.json) before the test (unit's last week)
+#   progression  no item assumes a later standard: an item's grade-level code is taught in a unit of that grade that
+#                starts by the test week; diagnostic rungs never go above their rung's grade
+#   standards    every code is in the school's standards list for its grade (window.CURRICULUM.standards, the
+#                Awsaj CCSS standards the domain exams use); the unit's own codes are in that list too
+_DEFS = _SCH = _STD = None
+
+
+def _lnorm(s):
+    s = _norm(s or '')
+    return re.sub(r'(centi|milli|kilo)?meter', lambda m: (m.group(1) or '') + 'metre', s)
+
+
+def lesson_defs():
+    """(grade, normalized title) -> the lesson def (lessons.LESSONS), for enrichment and the lesson id."""
+    global _DEFS
+    if _DEFS is None:
+        import lessons as LS
+        gid = {'PK4': 'PK', 'Kindergarten': 'K', 'Grade 1': 'G1', 'Grade 2': 'G2', 'Grade 3': 'G3', 'Grade 4': 'G4', 'Grade 5': 'G5'}
+        _DEFS = {}
+        for L in LS.LESSONS:
+            _DEFS.setdefault((gid.get(L['grade'], L['grade']), _lnorm(L['title'])), L)
+    return _DEFS
+
+
+def schedule_weeks(g):
+    """{normalized step title: first week number} on the grade's calendar (standard track, schedule.json)."""
+    global _SCH
+    if _SCH is None:
+        S = load_json(os.path.join(B, 'schedule.json'))['grades']
+        _SCH = {gg: {} for gg in S}
+        for gg, steps in S.items():
+            for wk, n, _c in steps: _SCH[gg].setdefault(_lnorm(n), wk)
+    return _SCH.get(g, {})
+
+
+def school_standards():
+    """{grade: set of codes} from the site's standards list (window.CURRICULUM.standards in index.html)."""
+    global _STD
+    if _STD is None:
+        import base64, gzip
+        s = open(os.path.join(os.path.dirname(SITE), 'index.html'), encoding='utf-8').read()
+        m = re.search(r'<script id="__data"[^>]*>(.*?)</script>', s, re.S)
+        D = json.loads(gzip.decompress(base64.b64decode(m.group(1).strip())))
+        _STD = {}
+        for c in D['CURRICULUM']['standards']:
+            _STD.setdefault(GKEY.get(code_grade(c), 'PK'), set()).add(c)
+    return _STD
+
+
+def base_code(c):
+    """5.NBT.A.3.A / 3.NF.A.3b / 3.NF.A.3.d -> the standard (5.NBT.A.3, 3.NF.A.3)."""
+    return re.sub(r'(\.[A-Da-d]|[a-d])$', '', c) if re.match(r'^(K|\d)\.[A-Z]+\.[A-D]\.\d+', c) else c
+
+
+def skill_lessons(V, sk):
+    """the lessons that teach a skill: [(step title, def or None, first week or None, published)]."""
+    g = gkey(V['unit']); out = []
+    for st in sk.get('steps') or []:
+        L = lesson_defs().get((g, _lnorm(st)))
+        pub = bool(L) and os.path.isfile(os.path.join(SITE, lesson_slug(L), 'index.html'))
+        out.append((st, L, schedule_weeks(g).get(_lnorm(st)), pub))
+    return out
+
+
+def lesson_slug(L):
+    if L.get('slug'): return L['slug']
+    gid = {'PK4': 'PK', 'Kindergarten': 'K'}.get(L['grade'], L['grade'].replace('Grade ', 'G'))
+    return gid.lower() + '-' + re.sub(r'[^a-z0-9]+', '-', re.sub(r'(\d),(\d)', r'\1\2', L['title'].lower())).strip('-')
+
+
+def test_week(uid):
+    """the week the post-test is given: the end of the unit or of the supplement units tested with it (test_with)."""
+    um = unit_map()[uid]
+    return max([int(um['weeks'][1][1:])] + [int(x['weeks'][1][1:]) for x in supplements(uid)])
+
+
+def taught_by_test(U):
+    """the grade-level codes of the unit's (and its supplements') on-grade steps scheduled by the test week."""
+    um = unit_map()[U['unit']]; g = gkey(U['unit']); gn = GRADE_NUM[g]; wt = test_week(U['unit'])
+    names = {_lnorm(t) for t in um.get('step_titles') or []} | {_lnorm(t) for x in supplements(U['unit']) for t in x.get('step_titles') or []}
+    out = set()
+    for wk, n, cs in load_json(os.path.join(B, 'schedule.json'))['grades'].get(g, []):
+        if _lnorm(n) not in names or wk > wt: continue
+        L = lesson_defs().get((g, _lnorm(n)))
+        if L and L.get('enrichment'): continue
+        out |= {c for c in cs or [] if CCSS_RE.match(c) and code_grade(c) == gn}
+    return out
+
+
+def units_teaching(code, g):
+    """first week of the earliest unit of grade g whose grade-level codes include code (None: no unit teaches it)."""
+    ws = [int(u['weeks'][0][1:]) for u in unit_map().values() if u['grade'] == g and code in {base_code(c) for c in u['ccss_grade']}]
+    return min(ws) if ws else None
+
+
+def check_alignment(U, units):
+    F = []
+    def add(level, where, rule, msg): F.append(dict(level=level, where=where, rule=rule, msg=msg))
+    um = unit_map().get(U['unit'])
+    if not um: return F
+    g = gkey(U['unit']); gn = GRADE_NUM[g]
+    w0, w1 = int(um['weeks'][0][1:]), test_week(U['unit'])
+    steps_here = {_lnorm(s) for s in um.get('step_titles') or []} | {_lnorm(s) for x in supplements(U['unit']) for s in x.get('step_titles') or []}
+    std = school_standards()
+    for c in um.get('ccss_grade') or []:
+        if base_code(c) not in std.get(g, set()) and c not in std.get(g, set()):
+            add('WARN', U['unit'], 'standards', f'unit code {c} is not in the school standards list for {g}')
+    used = {it['skill'] for _, its in (('pre', U.get('pre', [])), ('post', U.get('post', [])), ('diag', U.get('diag', []))) for it in its}
+    # the skills behind the items: each needs a published, on-grade lesson on the calendar before the test
+    checked = set()
+    for sid in sorted(used):
+        sk, V = skill_of(U, {'skill': sid}, units)
+        if not sk or not V or (V['unit'], sk['id']) in checked: continue
+        checked.add((V['unit'], sk['id']))
+        vu = unit_map().get(V['unit']) or um
+        vg = gkey(V['unit']); vend = int(vu['weeks'][1][1:])
+        where = f'{U["unit"]} skill {sid}'
+        ls = skill_lessons(V, sk)
+        if not ls: add('FAIL', where, 'curriculum', f'{sk["name"]}: no teaching lesson (steps) named'); continue
+        good = []
+        for st, L, wk, pub in ls:
+            if L and L.get('enrichment'):
+                add('FAIL', where, 'enrichment', f'"{st}" ({L["id"]}) is an enrichment lesson (beyond the grade CCSS): never tested')
+                continue
+            if not L: add('FAIL', where, 'curriculum', f'"{st}": no lesson built'); continue
+            if not pub: add('FAIL', where, 'curriculum', f'"{st}" ({L["id"]}): lesson not published (no page)'); continue
+            if wk is None: add('FAIL', where, 'curriculum', f'"{st}" ({L["id"]}): not on the {vg} calendar'); continue
+            if V['unit'] == U['unit'] and _lnorm(st) not in steps_here:
+                add('WARN', where, 'curriculum', f'"{st}" is not a step of {U["unit"]} (Units tab)')
+            if V['unit'] == U['unit'] and wk > w1:
+                add('FAIL', where, 'curriculum', f'"{st}" is taught in W{wk:02d}, after the unit (W{w0:02d}-W{w1:02d})'); continue
+            if V['unit'] != U['unit'] and GRADE_NUM[vg] == gn and wk > w0:
+                add('FAIL', where, 'curriculum', f'Ready skill "{st}" is taught in W{wk:02d}, after this unit starts (W{w0:02d})'); continue
+            good.append(L['id'])
+        if not good: add('FAIL', where, 'curriculum', f'{sk["name"]}: no published on-grade lesson teaches it before the test')
+    for name, its in (('pre', U.get('pre', [])), ('post', U.get('post', [])), ('diag', U.get('diag', []))):
+        for i, it in enumerate(its):
+            w = f'{U["unit"]} {name} {i + 1}'
+            for c in codes_of(U, it, units):
+                if not CCSS_RE.match(c): continue
+                cgk = GKEY.get(code_grade(c))
+                if cgk and base_code(c) not in std.get(cgk, set()) and c not in std.get(cgk, set()):
+                    add('FAIL', w, 'standards', f'{c} is not in the school standards list for {cgk}')
+                if code_grade(c) == gn:
+                    first = units_teaching(base_code(c), g)
+                    if first is None: add('WARN', w, 'progression', f'{c}: no {g} unit lists it (unit_map ccss_grade)')
+                    elif first > w1: add('FAIL', w, 'progression', f'{c} is first taught in W{first:02d}, after this test (W{w1:02d})')
+    return F
+
+
+def alignment_rows(U, units):
+    """the coverage report of one unit: [(standard, [(lesson id, week)], [items])], taught-but-untested, tested-but-not-taught."""
+    um = unit_map()[U['unit']]; g = gkey(U['unit']); gn = GRADE_NUM[g]
+    w1 = test_week(U['unit'])
+    std = school_standards().get(g, set())
+    sch = load_json(os.path.join(B, 'schedule.json'))['grades'].get(g, [])
+    taught = {}
+    for st in (um.get('step_titles') or []) + [t for x in supplements(U['unit']) for t in x.get('step_titles') or []]:
+        L = lesson_defs().get((g, _lnorm(st)))
+        if not L or L.get('enrichment'): continue
+        hits = [(wk, c) for wk, n, c in sch if _lnorm(n) == _lnorm(st)]
+        if not hits: continue
+        wk = hits[0][0]
+        for c in hits[0][1] or []:
+            if code_grade(c) == gn: taught.setdefault(base_code(c), []).append((L['id'], wk))
+    tested = {}
+    for name, its in (('pre', U.get('pre', [])), ('post', U.get('post', [])), ('diag', U.get('diag', []))):
+        for i, it in enumerate(its):
+            for c in codes_of(U, it, units):
+                if CCSS_RE.match(c) and code_grade(c) == gn: tested.setdefault(base_code(c), []).append(f'{name} {i + 1}')
+    rows = [(c, taught.get(c, []), tested.get(c, [])) for c in sorted(set(taught) | set(tested))]
+    untested = [c for c in sorted(taught) if c not in tested]
+    untaught = [c for c in sorted(tested) if c not in taught and not any(
+        lw <= w1 for u in unit_map().values() if u['grade'] == g and c in {base_code(x) for x in u['ccss_grade']} for lw in [int(u['weeks'][0][1:])])]
+    return rows, untested, untaught, std
+
+
+def write_alignment(units, path=None):
+    path = path or os.path.join(SITE, 'tests', 'ALIGNMENT.md')
+    out = ['# Unit test alignment (place value pilot)', '',
+           'Built by `lessons/_kit/render_test.py` (Alignment rule, UNIT_TEST_DESIGN.md; Tim, 27 Nov). Per unit: each '
+           'grade-level standard -> the on-grade lessons of the unit that teach it (lesson id, calendar week) -> the test '
+           'items that assess it (pre / post / diag item number). Enrichment lessons (beyond the grade CCSS) are never '
+           'teaching lessons here and never tested. Gaps both ways are listed under each table.', '']
+    for uid, U in sorted(units.items(), key=lambda kv: (GRADE_NUM[gkey(kv[0])], kv[0])):
+        if uid not in unit_map(): continue
+        um = unit_map()[uid]
+        rows, untested, untaught, std = alignment_rows(U, units)
+        out += [f'## {uid} {um["name"]} ({um["weeks"][0]}-{um["weeks"][1]})' + ('' if U.get('pre') else ' - blueprint only, no test'), '',
+                '| Standard | In school list | Teaching lessons (week) | Items |', '|---|---|---|---|']
+        for c, ls, its in rows:
+            out.append(f'| {c} | {"yes" if c in std else "NO"} | ' + (', '.join(f'`{i}` (W{w:02d})' for i, w in ls) or '-') + ' | ' + (', '.join(its) or '-') + ' |')
+        out += ['', '- Taught but not tested: ' + (', '.join(untested) or 'none'),
+                '- Tested but not taught (no unit of the grade teaches it by the test week): ' + (', '.join(untaught) or 'none')]
+        nt = U.get('not_tested') or []
+        if nt: out.append('- Not tested on purpose: ' + '; '.join(f'{a} ({b})' for a, b in nt))
+        out.append('')
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+    open(path, 'w', encoding='utf-8').write('\n'.join(out) + '\n')
+    return path
 
 
 # ------------------------------------------------------------------ HTML (render_sheet2 blocks, our header)
@@ -890,6 +1115,7 @@ def main(argv):
         print(f"{'FAIL' if any(f['level'] == 'FAIL' for f in F) else 'PASS'}  ladder {_LD.LADDER['id']}  ({len(_LD.rungs(units))} rungs)")
         print_findings(F); allF += F
         ladder_ok = not any(f['level'] == 'FAIL' for f in F)
+    if not args: print('alignment report:', write_alignment(units))
     if check_only:
         return 1 if any(f['level'] == 'FAIL' for f in allF) else 0
     from weasyprint.text.fonts import FontConfiguration

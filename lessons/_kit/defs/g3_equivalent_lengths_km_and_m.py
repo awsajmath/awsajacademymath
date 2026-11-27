@@ -264,3 +264,6 @@ L["warm4_guides"] = [
                     say="“10 tens make 1 hundred.”", ideas="Round to check: 500 + 300 = 800, so 720 is about right.", tools=[{"k": "pvchart", "digits": 450}])),
 ]
 for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g
+
+# Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
+L["enrichment"] = "Beyond the Grade 3 CCSS: Converting kilometres and metres is Grade 4 (4.MD.A.1)."

@@ -20,7 +20,8 @@ U = dict(
         dict(id="S6", name="10 or 100 more or less", steps=["Find 1, 10 or 100 more or less"], ccss="2.NBT.B.8", type="fill blank",
              exam=["G2 NBT Q11"]),
         dict(id="S7", name="Number line (add on a number line)", steps=["Number line to 100", "Number line to 1,000",
-             "Estimate on a number line to 1,000"], ccss="2.MD.B.6", type="write x", exam=["G2 MD Q7"]),
+             "Estimate on a number line to 1,000"], ccss="2.MD.B.6", type="write x", exam=["G2 MD Q7"], test=False),
+        # alignment rule (27 Nov): the number line lessons are on the calendar in W13, after this unit (W01-W03): not tested here
         dict(id="S8", name="Compare and order to 1,000", steps=["Compare numbers to 1,000", "Order numbers to 1,000"],
              ccss="2.NBT.A.4", type="symbol in circle", exam=["G2 NBT Q7"], anchor=True),
         dict(id="S9", name="Explain the value of each digit", steps=["Hundreds, tens and ones"], ccss="2.NBT.A.1",
@@ -51,8 +52,8 @@ U["pre"] = [
       wrong=[("549, 550", "counted in 1s")]),
     I("S6", "new", "Fill in.", work=frame("10 more than 296 is ", B(306), "."),
       wrong=[("396", "added 100"), ("2,106 or 2,916", "wrote 10 beside the number")]),
-    I("S7", "new", "Use the number line.", svg=NL(50, 90), work=frame("52 + 30 = ", B(82)), wide=True,
-      wrong=[("55", "jumped 3 ones, not 3 tens")]),
+    I("S1", "new", "How many hundreds?", svg=b10(6, 0, 0, s=8), work=frame(B(6), " hundreds"),
+      wrong=[("600", "wrote the value, not how many hundreds"), ("60", "counted the flats as tens")]),
 ]
 
 U["post"] = [
@@ -69,8 +70,8 @@ U["post"] = [
     I("S8", "new", "Write in order. Start with the smallest.", svg=numbers_row([518, 581, 158]),
       work=big(B(158), ", ", B(518), ", ", B(581)),
       wrong=[("518, 581, 158", "looked at the tens or ones first")]),
-    I("S7", "new", "Use the number line.", svg=NL(30, 70), work=frame("37 + 25 = ", B(62)), stars=2, wide=True,
-      wrong=[("52", "jumped 1 ten, not 2"), ("512", "wrote 37 + 25 as tens and ones side by side")]),
+    I("S4", "new", "Partition 728.", work=frame("728 = ", B(700), " + ", B(20), " + ", B(8)), stars=2,
+      wrong=[("7 + 2 + 8", "wrote the digits, not their values")]),
     # Exam style
     I("S8", "exam", "Write &lt;, &gt; or =.", work=big("573 ", BS("&gt;"), " 537") + big("241 ", BS("&lt;"), " 250"),
       exam="G2 NBT Q7", wrong=[("573 < 537", "compared the ones first")]),

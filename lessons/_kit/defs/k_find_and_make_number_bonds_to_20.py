@@ -250,6 +250,9 @@ L["warm4_guides"] = [
                     "“A square has 4 sides the same length.”", [{"k": "shapes2d", "shapes": ["triangle", "circle", "square"], "show": ["sides"]}])),
 ]
 
+# Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
+L["enrichment"] = "Beyond the Kindergarten CCSS: Number bonds to 20 are Grade 1 (1.OA.C.6); Kindergarten makes 10 (K.OA.A.4)."
+
 # ---------- best tools (27 Nov, handoff/team/BESTTOOLS.md, PK/K wave): the lesson's own model first (pre-loaded with ----------
 # this problem's numbers), then the concrete or picture bridge, then another view. Planned keys show as "coming soon".
 from lessons import set_best, set_support_tools  # noqa: E402

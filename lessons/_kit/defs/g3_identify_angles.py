@@ -238,3 +238,6 @@ done(L, warm=[
         S(["Make a right angle and an acute angle with straws.", "The acute angle turns less."], ["Draw both from one vertex.", "The acute angle is inside the right angle."], "“Acute is less than a quarter turn.”", [ANG(40), ANG(90)]),
     ],
 })
+
+# Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
+L["enrichment"] = "Beyond the Grade 3 CCSS: Acute, right and obtuse angles are Grade 4 (4.G.A.1, 4.MD.C.5)."

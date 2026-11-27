@@ -272,3 +272,6 @@ L["warm4_guides"] = [
        support=SC(["Build 45. Add 3 rods. Count: 75."], ["Number line from 45: 3 jumps of 10."], "“Only the tens change.”",
                   [{"k": "numberline", "from": 40, "to": 80, "step": 5, "labels": "all", "jumps": [[45, 55, "+10"], [55, 65, "+10"], [65, 75, "+10"]]}])),
 ]
+
+# Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
+L["enrichment"] = "Beyond the Grade 2 CCSS: Fractions of a set of objects use fraction notation (3.NF.A.1) and fraction x whole number (4.NF.B.4); Grade 2 partitions shapes into halves, thirds, fourths (2.G.A.3)."

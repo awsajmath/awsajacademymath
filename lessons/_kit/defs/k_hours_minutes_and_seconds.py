@@ -259,6 +259,9 @@ L["warm4_guides"] = [
                   "“10 and 4 is 14.”", [{"k": "bundles", "tens": 1, "ones": 4}, {"k": "tenframe", "count": 10, "count2": 4, "frames": 2}])),
 ]
 
+# Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
+L["enrichment"] = "Beyond the Kindergarten CCSS: Telling and measuring time is Grade 1 (1.MD.B.3); minutes and seconds as units are later (3.MD.A.1, 4.MD.A.1)."
+
 # ---------- best tools (27 Nov, handoff/team/BESTTOOLS.md, PK/K wave): the lesson's own model first (pre-loaded with ----------
 # this problem's numbers), then the concrete or picture bridge, then another view. Planned keys show as "coming soon".
 from lessons import set_best, set_support_tools  # noqa: E402

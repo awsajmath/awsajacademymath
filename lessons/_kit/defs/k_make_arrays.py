@@ -229,6 +229,9 @@ L["warm4_guides"] = [
                    [{"k": "bundles", "tens": 7, "ones": 0}, {"k": "numberline", "from": 0, "to": 100, "step": 10, "marks": [50, 60, 80]}])),
 ]
 
+# Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
+L["enrichment"] = "Beyond the Kindergarten CCSS: Arrays are Grade 2 (2.OA.C.4)."
+
 # ---------- best tools (27 Nov; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------
 # The array (the lesson's model: equal rows and columns) first, then the concrete twin (counters laid in the same rows),
 # then the skip count it gives (jumps on a number line) or the equal-groups view of the rows. Warm-ups: their own skill.

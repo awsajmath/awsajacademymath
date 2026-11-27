@@ -534,6 +534,9 @@ L["warm4_guides"] = [
                   "“1 more ten each time: 40.”", [{"k": "bundles", "tens": 4, "ones": 0}, {"k": "hundred", "multiples": 10, "window": [1, 50]}])),
 ]
 
+# Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
+L["enrichment"] = "Beyond the Kindergarten CCSS: Halves of shapes are Grade 1 (1.G.A.3)."
+
 # ---------- best tools (27 Nov; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------
 # A half is 1 of 2 EQUAL parts: cutting the shape into 2 parts (planned partition: equal, or the unequal non-example)
 # first; the built picture of the same halves (fraction circle for round things, fraction bar for bars, the shape's line

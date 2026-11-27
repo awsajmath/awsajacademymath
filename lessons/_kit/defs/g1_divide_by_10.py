@@ -280,3 +280,6 @@ warm_guides(L, [
       S(["Hold up hands one at a time.", "Count 5 fingers each: 5, 10, 15, 20, 25."], ["Draw a number line in 5s.", "Jump 5 each time."], "“5 more each time.”",
         [NL(0, 25, [0, 5, "+5"], [5, 10, "+5"], [10, 15, "+5"], [15, 20, "+5"], [20, 25, "+5"], step=5, labels="all")])),
 ])
+
+# Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
+L["enrichment"] = "Beyond the Grade 1 CCSS: Division is Grade 3 (3.OA.A.2, 3.OA.C.7)."

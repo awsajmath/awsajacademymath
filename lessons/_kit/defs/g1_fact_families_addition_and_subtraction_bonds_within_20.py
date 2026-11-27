@@ -42,8 +42,8 @@ W4, WARM = w4([
          strand="Compare", when="last month"),
     dict(q=f'Count the sides.{vis(svg.side_by_side(svg.triangle(), gap=0))}{big("{B} sides")}', a="3",
          slide="How many sides does a triangle have?", strand="Shapes", when="last term"),
-    dict(q=f'How much money?{coins_svg([10, 10, 5], grade="Grade 1")}{big("{B} dh")}', a="25 dh", slide="How much money? 10 dh, 10 dh, 5 dh.",
-         strand="Money", when="last week"),
+    dict(q=f'Count the tens and ones.{svg.base10(2, 5)}{big("{B}")}', a="25", slide="Count the tens and ones: 2 tens and 5 ones.",
+         strand="Place value", when="last week"),   # off-grade audit 27 Nov: was a money box (money is 2.MD.C.8)
 ])
 
 L = dict(
@@ -54,7 +54,7 @@ L = dict(
     ican="I can write the 4 facts in a fact family.",
     ccss="1.OA.B.3, 1.OA.B.4, 1.OA.C.6",
     wrm="WRM Year 2 · Autumn Block 2 · Step 2",
-    warm_domains=["Counting", "Compare", "Shapes", "Money"],
+    warm_domains=["Counting", "Compare", "Shapes", "Place value"],
     warm4=W4, warm=WARM,
     prereq=[
         dict(q=f'Find the missing part.{vis(PW(10, [6, None], r=30))}', a="4", slide="The whole is 10. One part is 6. What is the other part?"),
@@ -115,7 +115,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> add facts can go in either order (8 + 6 = 6 + 8). Subtract facts always start with the whole (14 − 6, never 6 − 14).</div>
 <h4>Key model</h4><p>Two ten frames (red, then yellow), then the part-whole model, then the 4 facts.</p>
 <h4>Avoid</h4><p>Demanding instant recall: a quick working-out strategy is enough. The word “commutative”.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: counting, compare, shapes, money.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: counting, compare, shapes, tens and ones.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Bonds to 10: 6 + 4 = 10.</li><li>Parts make the whole: 8 and 2 make 10.</li><li>Subtract a part: 10 − 7 = 3.</li></ul>
 <div class="dnm"><b>Gate:</b> if bonds to 10 are shaky, stay there: build them on one ten frame first (TA pre-teach), then go to 20.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>whole</b> = all of it: the top circle</li><li><b>part</b> = some of the whole</li><li><b>fact family</b> = 3 numbers, 4 facts</li></ul>
@@ -360,10 +360,11 @@ L["warm4_guides"] = [
         tools=[{"k": "shapes2d", "shape": "triangle", "show": ["sides"]}],
         support=dict(concrete=["Hold a triangle tile.", "Run a finger along each side: 1, 2, 3."], visual=["Tick each side of the drawing.", "Count the ticks."],
                      say="“Tri means 3: 3 sides.”", tools=[{"k": "shapes2d", "shape": "triangle", "show": ["sides"]}])),
-    _gd(intro="In this box we count the money.", steps=["10, 20.", "Then 5 more: 25.", "Write 25."], point="Count the biggest coins first, then count on.",
-        ell="Frame: “There is 25 dh.”", tier2="Give real or paper coins.", watch="Writing 3 (the number of coins). Response: “How much is each coin worth?”",
-        tools=[{"k": "coins", "coins": [10, 10, 5]}],
-        support=dict(concrete=["Lay the coins in order: 10, 10, 5.", "Touch and count on: 10, 20, 25."], visual=["Draw a number line 0 to 30.", "Jump 10, 10, 5."],
-                     say="“Each coin has its own value. We count on.”", tools=[{"k": "coins", "coins": [10, 10, 5]}, {"k": "numberline", "from": 0, "to": 30, "step": 5, "jumps": [[0, 10, "+10"], [10, 20, "+10"], [20, 25, "+5"]]}])),
+    _gd(intro="In this box we count tens and ones.", steps=["Count the rods in 10s: 10, 20.", "Count on the ones to 25.", "Write 25."],
+        point="A rod is 1 ten. Count the tens first, then count on the ones.", ell="Frame: “2 tens and 5 ones is 25.”",
+        tier2="Lay real rods and cubes on the picture.", watch="Counting every cube in a rod as 1. Response: “A rod is 1 ten. Say 10, 20.”",
+        tools=[{"k": "bundles", "tens": 2, "ones": 5}],
+        support=dict(concrete=["Take 2 ten rods and 5 cubes.", "Count the rods in 10s, then count on the cubes."], visual=["Draw 2 sticks and 5 dots.", "Count 10, 20, then the dots."],
+                     say="“2 tens and 5 ones is 25.”", tools=[{"k": "bundles", "tens": 2, "ones": 5}])),
 ]
 for w, g in zip(L["warm4"], L["warm4_guides"]): w["guide"] = g

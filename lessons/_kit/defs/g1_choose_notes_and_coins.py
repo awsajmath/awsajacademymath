@@ -269,3 +269,6 @@ L["warm4_guides"] = [
                      say="“8 shared into 2 equal groups is 4 each.”", tools=[{"k": "equalgroups", "groups": 2, "each": 4, "total": 8}, {"k": "counters", "n": 8, "rows": 4}])),
 ]
 for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g
+
+# Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
+L["enrichment"] = "Beyond the Grade 1 CCSS: Money is Grade 2 (2.MD.C.8); not in the Grade 1 CCSS."

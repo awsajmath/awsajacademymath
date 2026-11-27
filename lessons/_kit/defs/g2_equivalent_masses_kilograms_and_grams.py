@@ -239,3 +239,6 @@ close_gaps(L, {
          ell="Frame: “The mass is ___ g.”", tier2="Count in 100s round the dial.", watch="Writing 6. Response: “Read the whole number: 600.”", tools=[_dial(600)],
          support=S(["Put a 600 g bag on a kitchen scale. Read the pointer."], ["Draw the dial. Count in 100s to the pointer."], "“Count in 100s to the pointer.”", [_dial(600)])),
 ])
+
+# Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
+L["enrichment"] = "Beyond the Grade 2 CCSS: Converting kilograms and grams is Grade 4 (4.MD.A.1)."

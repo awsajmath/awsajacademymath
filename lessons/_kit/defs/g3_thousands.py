@@ -379,3 +379,6 @@ L["warm4_guides"] = [
                      tools=[{"k": "clock", "time": "7:40"}])),
 ]
 for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g
+
+# Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
+L["enrichment"] = "Beyond the Grade 3 CCSS: Numbers to 10,000 are Grade 4 (4.NBT.A.2); Grade 3 place value is within 1,000 (3.NBT)."

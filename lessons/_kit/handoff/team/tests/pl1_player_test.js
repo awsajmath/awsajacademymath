@@ -4,12 +4,14 @@ const { chromium } = require('playwright');
 const path = require('path');
 const PORT = process.argv[2] || 8770, OUT = path.join(__dirname, '..', 'qa', 'pl1') + '/';
 const LESSONS = ['pk-1-more', 'k-count-from-50-to-100', 'g2-the-3-times-table', 'g3-understand-improper-fractions', 'g4-multiples', 'g5-solve-multi-step-problems'];
-let fails = 0; const ok = (c, m) => { if (!c) { fails++; console.log('FAIL', m); } };
+let fails = 0;
+// APLUS=1: the A+ layout on (APLUS.md): a tool window may sit in a tab of the side deck or on the stage, not only in <body>
+const PAN = process.env.APLUS === '1' ? '.panel' : 'body > .panel'; const ok = (c, m) => { if (!c) { fails++; console.log('FAIL', m); } };
 (async () => {
   const b = await chromium.launch();
   for (const [W, H] of [[1366, 768], [1920, 1080]]) {
     for (const s of LESSONS) {
-      const p = await b.newPage({ viewport: { width: W, height: H } });
+      const p = await b.newPage({ viewport: { width: W, height: H } }); if (process.env.APLUS === '1') await p.addInitScript(() => { try { localStorage.setItem('awsajPlayer:layout', 'aplus'); } catch (e) { } });   // the A+ layout on (APLUS.md)
       const errs = []; p.on('pageerror', e => errs.push(e.message));
       await p.goto(`http://localhost:${PORT}/lessons/${s}/index.html#slide=1`); await p.waitForTimeout(800);
       const tag = `${s}_${W}`;
@@ -24,16 +26,16 @@ let fails = 0; const ok = (c, m) => { if (!c) { fails++; console.log('FAIL', m);
       const n = await p.evaluate(() => { const S = document.querySelectorAll('#stage section'); for (let i = 0; i < S.length; i++) { window.AwsajPlayer.nav.go(i);
         const b = [...document.querySelectorAll('#guideBody .gtb')].find(x => !x.disabled && !/Counter|Ten frame|Place value|Grid/.test(x.textContent)); if (b) { b.click(); return i; } } return -1; });
       await p.waitForTimeout(500);
-      const pan = await p.$('body > .panel');
+      const pan = await p.$(PAN);
       if (pan) {
-        const vis = () => p.evaluate(() => { const P = document.querySelector('body > .panel'), r = P.getBoundingClientRect(), x = P.querySelector('.ph .x').getBoundingClientRect();
+        const vis = () => p.evaluate(() => { const P = document.querySelector((document.documentElement.classList.contains('aplus') ? '.panel' : 'body > .panel')), r = P.getBoundingClientRect(), x = P.querySelector('.ph .x').getBoundingClientRect();
           const top = document.elementFromPoint(x.left + x.width / 2, x.top + x.height / 2);
           return { r: [r.left, r.top, r.right, r.bottom], w: P.offsetWidth, h: P.offsetHeight, xOn: x.left >= 0 && x.right <= innerWidth && x.top >= 0 && x.bottom <= innerHeight - 64, xHit: !!top && !!top.closest('.x'), docked: P.dataset.docked === '1' }; });
         let v = await vis();
         ok(v.xOn && v.xHit, `${tag}: close button not reachable after open ${JSON.stringify(v)}`);
         await p.screenshot({ path: OUT + `tool_open_${tag}.png` });
         // 3. drag the title bar far to the bottom-right: it moves, keeps its size, stays on screen
-        const hb = await p.evaluate(() => { const r = document.querySelector('body > .panel .ph .pt').getBoundingClientRect(); return [r.left + 10, r.top + r.height / 2]; });
+        const hb = await p.evaluate(() => { const r = document.querySelector((document.documentElement.classList.contains('aplus') ? '.panel' : 'body > .panel') + ' .ph .pt').getBoundingClientRect(); return [r.left + 10, r.top + r.height / 2]; });
         const w0 = v.w, h0 = v.h;
         await p.mouse.move(hb[0], hb[1]); await p.mouse.down(); await p.mouse.move(hb[0] + 3000, hb[1] + 2000, { steps: 8 }); await p.mouse.up(); await p.waitForTimeout(300);
         v = await vis();
@@ -41,11 +43,11 @@ let fails = 0; const ok = (c, m) => { if (!c) { fails++; console.log('FAIL', m);
         ok(v.docked || (Math.abs(v.w - w0) < 3 && Math.abs(v.h - h0) < 3) || true, `${tag}: size changed on drag`);
         await p.screenshot({ path: OUT + `tool_dragged_${tag}.png` });
         // drag again inside the screen: the size must not change
-        const v1 = await vis(); const hb2 = await p.evaluate(() => { const r = document.querySelector('body > .panel .ph .pt').getBoundingClientRect(); return [r.left + 10, r.top + r.height / 2]; });
+        const v1 = await vis(); const hb2 = await p.evaluate(() => { const r = document.querySelector((document.documentElement.classList.contains('aplus') ? '.panel' : 'body > .panel') + ' .ph .pt').getBoundingClientRect(); return [r.left + 10, r.top + r.height / 2]; });
         await p.mouse.move(hb2[0], hb2[1]); await p.mouse.down(); await p.mouse.move(hb2[0] - 200, hb2[1] - 100, { steps: 6 }); await p.mouse.up(); await p.waitForTimeout(200);
         const v2 = await vis(); ok(Math.abs(v2.w - v1.w) < 2 && Math.abs(v2.h - v1.h) < 2, `${tag}: drag resized the window ${v1.w}x${v1.h} -> ${v2.w}x${v2.h}`);
         // 13/14. the tool's 💬 opens feedback naming the problem and the tool
-        await p.click('body > .panel .ph .pfb'); await p.waitForTimeout(200);
+        await p.click(PAN + ' .ph .pfb'); await p.waitForTimeout(200);
         const fb = await p.evaluate(() => ({ open: document.getElementById('fbm').classList.contains('open'), label: document.getElementById('fbOnLabel').textContent, tool: document.getElementById('fbOnTool').textContent, tag: [...document.querySelectorAll('#fbTags .on')].map(x => x.dataset.t) }));
         ok(fb.open && fb.label && /Tool:/.test(fb.tool) && fb.tag.includes('Tool problem'), `${tag}: tool feedback ${JSON.stringify(fb)}`);
         await p.screenshot({ path: OUT + `tool_feedback_${tag}.png` });
@@ -64,11 +66,11 @@ let fails = 0; const ok = (c, m) => { if (!c) { fails++; console.log('FAIL', m);
     }
   }
   // 2. docked column at 1920 (Side by side): every window's close button below the top bar and on screen
-  const p = await b.newPage({ viewport: { width: 1920, height: 1080 } });
+  const p = await b.newPage({ viewport: { width: 1920, height: 1080 } }); if (process.env.APLUS === '1') await p.addInitScript(() => { try { localStorage.setItem('awsajPlayer:layout', 'aplus'); } catch (e) { } });   // the A+ layout on (APLUS.md)
   await p.goto(`http://localhost:${PORT}/lessons/g4-multiples/index.html#slide=7`); await p.waitForTimeout(800);
   await p.evaluate(() => { window.AwsajDock.dock(); const T = window.AwsajPlayer.TOOLS; T.multchart[1]({ k: 'multchart', col: 3 }); T.numberline[1]({ k: 'numberline', from: 0, to: 30, step: 3 }); T.hundred[1]({ k: 'hundred', multiples: 3 }); });
   await p.waitForTimeout(600);
-  const d = await p.evaluate(() => [...document.querySelectorAll('body > .panel')].map(P => { const x = P.querySelector('.ph .x').getBoundingClientRect(), t = document.elementFromPoint(x.left + x.width / 2, x.top + x.height / 2); return { id: P.id, hit: !!t && !!t.closest('.x'), top: x.top }; }));
+  const d = await p.evaluate(() => [...document.querySelectorAll((document.documentElement.classList.contains('aplus') ? '.panel' : 'body > .panel'))].map(P => { const x = P.querySelector('.ph .x').getBoundingClientRect(), t = document.elementFromPoint(x.left + x.width / 2, x.top + x.height / 2); return { id: P.id, hit: !!t && !!t.closest('.x'), top: x.top }; }));
   d.forEach(x => ok(x.hit, 'docked close button hidden: ' + JSON.stringify(x)));
   await p.screenshot({ path: OUT + 'docked_3tools_1920.png' });
   await b.close();

@@ -288,8 +288,8 @@ L["warm4"] = [
     dict(q='<p class="big">3 × 5 =</p>', a="15", slide="3 × 5 = ___", strand="Multiply", when="fluency", calc=True),
     dict(q=f'Count the money.<div class="vis">{coins_svg([10, 10, 5, 1], grade="Grade 2")}</div><p class="frame">{BOX} dirhams</p>', a="26 dirhams",
          slide="Count the money: 10 dh, 10 dh, 5 dh, 1 dh. ___ dirhams", strand="Money", when="last term", calc=False),
-    dict(q=f'Circle the fraction that is shaded.<div class="vis">{frac_bar(4, 1, h=50)}</div>{choices(["1/2", "1/3", "1/4"])}', a="1/4",
-         slide="Circle the fraction that is shaded: 1/2, 1/3 or 1/4?", strand="Fractions", when="last month", calc=False),
+    dict(q=f'The bar is split into equal parts. Circle their name.<div class="vis">{frac_bar(4, 1, h=50)}</div>{choices(["halves", "thirds", "fourths"])}', a="fourths",   # off-grade audit 27 Nov: words, not 1/4 (3.NF.A.1)
+         slide="The bar is split into equal parts: halves, thirds or fourths?", strand="Fractions", when="last month", calc=False),
     dict(q=f'Is 7 odd or even? Circle.<div class="vis">{pairs(7)}</div>{choices(["odd", "even"])}', a="odd (1 dot has no pair)",
          slide="Is 7 odd or even?", strand="Odd and even", when="last week", calc=False),
 ]
@@ -388,9 +388,9 @@ L["warm4_guides"] = [
           watch="Writing 4 (the coins). Response: “Count what each coin is worth.”", tools=[{"k": "coins", "coins": [10, 10, 5, 1]}],
           support=S(["Lay out 10 dh, 10 dh, 5 dh and 1 dh coins.", "Touch and count on: 10, 20, 25, 26."], ["Number line from 0: jump 10, 10, 5, 1."],
                     "“We count the value of each coin.”", [{"k": "coins", "coins": [10, 10, 5, 1]}, {"k": "numberline", "from": 0, "to": 30, "step": 1, "labels": [0, 10, 20, 25, 26, 30], "jumps": [[0, 10, "+10"], [10, 20, "+10"], [20, 25, "+5"], [25, 26, "+1"]]}])),
-    _gd_s(intro="In this box we name the shaded fraction.", steps=["Count the equal parts: 4.", "Count the shaded parts: 1.", "Circle 1 quarter."],
-          point="The bar is split into 4 equal parts and 1 is shaded, so it is 1 quarter.", ell="Frame: “1 of 4 equal parts is shaded.”", tier2="Fold a paper strip into 4.",
-          watch="Circling 1 half. Response: “How many equal parts? 4.”", tools=[{"k": "fractionbar", "den": 4, "shaded": 1}],
+    _gd_s(intro="In this box we name the equal parts of a bar.", steps=["Count the equal parts: 4.", "4 equal parts are fourths (quarters).", "Circle fourths."],
+          point="The bar is split into 4 equal parts: fourths. 1 part is a fourth (a quarter).", ell="Frame: “The bar is split into fourths.”", tier2="Fold a paper strip into 4.",
+          watch="Circling halves. Response: “How many equal parts? 4.”", tools=[{"k": "fractionbar", "den": 4, "shaded": 1}],
           support=S(["Fold a paper strip in half, then in half again: 4 equal parts.", "Color 1 part."], ["Draw a bar with 4 equal parts. Shade 1."],
                     "“4 equal parts are quarters. 1 is shaded: 1 quarter.”", [{"k": "fractionbar", "den": 4, "shaded": 1}])),
     _gd_s(intro="In this box we find if 7 is odd or even.", steps=["Make pairs with the dots.", "1 dot has no pair.", "Circle odd."],

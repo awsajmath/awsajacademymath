@@ -16,6 +16,20 @@
   const NOTES = L.notes || [];
   const LESSON_TOOLS = L.tools || ['hundred'];
   const $ = id => document.getElementById(id);
+  /* ---------- New layout A+ ("Calm stage with tabs", lessons/_kit/handoff/team/APLUS.md): off unless chosen in ⚙ Settings
+     (remembered on this device) or asked for with ?layout=aplus (?layout=classic turns it off again). aplus.js + aplus.css
+     are loaded at the end; until they are ready the old bars stay hidden, so the page does not flash. */
+  const APLUS = (() => {
+    try {
+      const q = (location.search.match(/[?&]layout=(\w+)/) || [])[1];
+      if (q) localStorage.setItem('awsajPlayer:layout', q === 'aplus' ? 'aplus' : 'classic');
+      return localStorage.getItem('awsajPlayer:layout') === 'aplus';
+    } catch (e) { return /[?&]layout=aplus\b/.test(location.search); }
+  })();
+  if (APLUS && PLAYER_DIR) {
+    document.documentElement.classList.add('aplus', 'aplus-boot');
+    const l = document.createElement('link'); l.rel = 'stylesheet'; l.href = PLAYER_DIR + 'aplus.css'; document.head.appendChild(l);
+  }
 
   /* ---------- page furniture (toolbar, panels) ---------- */
   document.body.insertAdjacentHTML('beforeend', `
@@ -99,6 +113,8 @@
     placeGuide(); try { bestTop(); } catch (e) { } fit(); window.dispatchEvent(new Event('resize'));
   }
   function fit() {
+    // A+ lays the stage out itself (the free part of the screen, focus on a problem box): its scale comes back
+    if (window.AwsajAplus && window.AwsajAplus.fit) { scale = window.AwsajAplus.fit(stage) || scale; if (inkReady) sizeInk(); return; }
     placeGuide();
     const G = guideBox();
     // the tool column (dock.js, "Side by side") also takes its width off the slide area
@@ -140,7 +156,7 @@
     const P = currentProblem(), id = P ? (P.key || P.label) : '';
     const box = document.querySelector('#guideBody .gthis .gq.gpick .gtools') || document.querySelector('#guideBody .gthis .gtools');
     let list = []; try { list = JSON.parse((box && box.dataset.tools) || '[]'); } catch (e) { }
-    document.querySelectorAll('body > .panel').forEach(pn => {
+    document.querySelectorAll('.panel').forEach(pn => {
       const t = pn._tool, old = pn.querySelector('.pnew');
       if (!t || !t.cfg || !t.q) { if (old) old.remove(); return; }
       const was = t.q.key || t.q.label, k = t.k;
@@ -593,7 +609,7 @@
   const LAST_TOOL = {};                       // tool key -> the last toolCtx it was opened with (for the 💬 on its pieces)
   const NAV_TOP = () => (window.AwsajNav && window.AwsajNav.top && !document.body.classList.contains('dock-zoom')) ? window.AwsajNav.top : 0;
   // the screen area a tool window may use: below the top bar, above the toolbar
-  function panelArea() { return { l: 4, t: NAV_TOP() + 4, r: window.innerWidth - 4, b: window.innerHeight - 64 - 4 }; }
+  function panelArea() { if (window.AwsajAplus && window.AwsajAplus.area) return window.AwsajAplus.area(); return { l: 4, t: NAV_TOP() + 4, r: window.innerWidth - 4, b: window.innerHeight - 64 - 4 }; }
   // keep a window on screen: never wider or taller than the screen (its body scrolls instead), title bar always visible
   function keepIn(p) {
     if (!p || !p.isConnected || p.dataset.docked === '1') return;
@@ -607,7 +623,7 @@
     if (r.bottom > A.b) y -= r.bottom - A.b; if (y < A.t) y = A.t;
     p.style.left = Math.round(x) + 'px'; p.style.top = Math.round(y) + 'px';
   }
-  window.addEventListener('resize', () => document.querySelectorAll('body > .panel').forEach(p => p._fit ? p._fit(true) : keepIn(p)));
+  window.addEventListener('resize', () => document.querySelectorAll('.panel').forEach(p => p._fit ? p._fit(true) : keepIn(p)));
   function panel(id, title, bodyFn, x, y) {
     let p = $(id);
     if (p) { p.remove(); return; }
@@ -633,6 +649,7 @@
       for (let k = 0; k < 4; k++) { const sh = body.scrollHeight, ch = body.clientHeight; if (!ch || sh <= ch + 1) break; setZ(z * ch / sh * 0.995); }
     };
     p._fit = all => { keepIn(p); fitW(); if (all) { keepIn(p); fitH(); } keepIn(p); };
+    p._setZ = setZ; p._getZ = () => z;        // A+ fits a tool to its tab or its place on the stage
     setZ(z);
     // a docked tool (side by side) is scaled to fit the column: A+ / A- or the corner handle first let it float again at the
     // size it had in the column, then make it bigger or smaller (so a teacher can enlarge it for the back row)
@@ -947,6 +964,36 @@
       render();
     }, 120, 120, c);
   }
+  // the old multiplication chart (⚙ "New tools (beta)" off)
+  function multChart(cfg) {
+    const c = cfgOf(cfg), N = c ? clamp(int(c.upTo, 12), 1, 20) : 12;
+    openPanel('p-mult', 'Multiplication chart: click a top number to go DOWN its column', b => {
+      let t = '<table class="mc"><tr><td class="h">×</td>';
+      for (let k = 1; k <= N; k++) t += `<td class="h" data-c="${k}">${k}</td>`;
+      t += '</tr>';
+      for (let r = 1; r <= N; r++) { t += `<tr><td class="h" data-r="${r}">${r}</td>`; for (let k = 1; k <= N; k++) t += `<td data-rr="${r}" data-cc="${k}">${r * k}</td>`; t += '</tr>'; }
+      b.innerHTML = t + '</table>';
+      const cells = [...b.querySelectorAll('td[data-rr]')], heads = [...b.querySelectorAll('td.h')];
+      const clear = () => { cells.forEach(x => x.className = ''); heads.forEach(h => h.classList.remove('hh')); };
+      const head = (a, v) => { const h = b.querySelector(`td[data-${a}="${v}"]`); if (h) h.classList.add('hh'); };
+      const colAt = k => { cells.forEach(x => { if (+x.dataset.cc === k) x.className = 'col'; }); head('c', k); };
+      const rowAt = r => { cells.forEach(x => { if (+x.dataset.rr === r) x.className = 'row'; }); head('r', r); };
+      const hitAt = (r, k) => {
+        cells.forEach(y => { if (+y.dataset.cc === k && +y.dataset.rr <= r) y.className = 'col'; if (+y.dataset.rr === r && +y.dataset.cc <= k) y.className = 'row'; });
+        const x = cells.find(y => +y.dataset.rr === r && +y.dataset.cc === k); if (x) x.className = 'hit';
+        head('c', k); head('r', r);
+      };
+      b.querySelectorAll('td[data-c]').forEach(h => h.onclick = () => { clear(); colAt(+h.dataset.c); });
+      b.querySelectorAll('td[data-r]').forEach(h => h.onclick = () => { clear(); rowAt(+h.dataset.r); });
+      cells.forEach(x => x.onclick = () => { clear(); hitAt(+x.dataset.rr, +x.dataset.cc); });
+      if (c) {
+        const hit = nums(c.hit), col = int(c.col, 0), row = int(c.row, 0);
+        if (hit.length >= 2) hitAt(Math.round(hit[0]), Math.round(hit[1]));
+        else if (col && row) hitAt(row, col);
+        else { if (col) colAt(col); if (row) rowAt(row); }
+      }
+    }, 60, 40, c);
+  }
   const TOOLS = {
     hundred: ['🔢 100 square', cfg => {
       const c = cfgOf(cfg), start = c && int(c.start, 1) === 0 ? 0 : 1, rows = c && int(c.end, 100) >= 120 ? 12 : 10;
@@ -982,38 +1029,12 @@
         const shw = b.querySelector('.shw'); if (shw) shw.onclick = () => b.querySelectorAll('td.hid').forEach(reveal);
       }, 60, 60, c);
     }],
-    multchart: ['✖️ Times chart', cfg => {
-      const c = cfgOf(cfg), N = c ? clamp(int(c.upTo, 12), 1, 20) : 12;
-      openPanel('p-mult', 'Multiplication chart: click a top number to go DOWN its column', b => {
-        let t = '<table class="mc"><tr><td class="h">×</td>';
-        for (let k = 1; k <= N; k++) t += `<td class="h" data-c="${k}">${k}</td>`;
-        t += '</tr>';
-        for (let r = 1; r <= N; r++) { t += `<tr><td class="h" data-r="${r}">${r}</td>`; for (let k = 1; k <= N; k++) t += `<td data-rr="${r}" data-cc="${k}">${r * k}</td>`; t += '</tr>'; }
-        b.innerHTML = t + '</table>';
-        const cells = [...b.querySelectorAll('td[data-rr]')], heads = [...b.querySelectorAll('td.h')];
-        const clear = () => { cells.forEach(x => x.className = ''); heads.forEach(h => h.classList.remove('hh')); };
-        const head = (a, v) => { const h = b.querySelector(`td[data-${a}="${v}"]`); if (h) h.classList.add('hh'); };
-        const colAt = k => { cells.forEach(x => { if (+x.dataset.cc === k) x.className = 'col'; }); head('c', k); };
-        const rowAt = r => { cells.forEach(x => { if (+x.dataset.rr === r) x.className = 'row'; }); head('r', r); };
-        const hitAt = (r, k) => {
-          cells.forEach(y => { if (+y.dataset.cc === k && +y.dataset.rr <= r) y.className = 'col'; if (+y.dataset.rr === r && +y.dataset.cc <= k) y.className = 'row'; });
-          const x = cells.find(y => +y.dataset.rr === r && +y.dataset.cc === k); if (x) x.className = 'hit';
-          head('c', k); head('r', r);
-        };
-        b.querySelectorAll('td[data-c]').forEach(h => h.onclick = () => { clear(); colAt(+h.dataset.c); });
-        b.querySelectorAll('td[data-r]').forEach(h => h.onclick = () => { clear(); rowAt(+h.dataset.r); });
-        cells.forEach(x => x.onclick = () => { clear(); hitAt(+x.dataset.rr, +x.dataset.cc); });
-        if (c) {
-          const hit = nums(c.hit), col = int(c.col, 0), row = int(c.row, 0);
-          if (hit.length >= 2) hitAt(Math.round(hit[0]), Math.round(hit[1]));
-          else if (col && row) hitAt(row, col);
-          else { if (col) colAt(col); if (row) rowAt(row); }
-        }
-      }, 60, 40, c);
-    }],
+    // the kit chart (lessons/player/tk/multchart.js) unless ⚙ "New tools (beta)" is off
+    multchart: ['✖️ Times chart', cfg => (window.AwsajTK && window.AwsajTK.wants('multchart')) ? window.AwsajTK.open('multchart', cfg) : multChart(cfg)],
     // the kit number line (lessons/player/tk/numberline.js) unless ⚙ "New tools (beta)" is off
     numberline: ['📏 Number line', cfg => (window.AwsajTK && window.AwsajTK.wants('numberline')) ? window.AwsajTK.open('numberline', cfg) : numberLine(cfg)],
     tenframe: ['🔟 Ten frame', cfg => {
+      if (window.AwsajTK && window.AwsajTK.wants('tenframe')) return window.AwsajTK.open('tenframe', cfg);   // the kit ten frame (tk/tenframe.js)
       let c = cfgOf(cfg); if (!c) return addPiece('tenframe');
       if (c.count == null && c.n != null) c = Object.assign({}, c, { count: c.n });   // n: another name for count
       if (c.five) {
@@ -1061,9 +1082,9 @@
       showPieces('counters', list, n + ' counters: tap one to flip its color', per);
     }],
     flat: ['🟩 Hundred flat', () => addPiece('flat')],
-    pv100: ['🟢 100', () => addPiece('p100')],
-    pv10: ['🟡 10', () => addPiece('p10')],
-    pv1: ['🔴 1', () => addPiece('p1')],
+    pv100: ['🟢 100', () => (window.AwsajTK && window.AwsajTK.wants('pvchart')) ? window.AwsajTK.defs.pvchart.piece('pv100') : addPiece('p100')],
+    pv10: ['🟡 10', () => (window.AwsajTK && window.AwsajTK.wants('pvchart')) ? window.AwsajTK.defs.pvchart.piece('pv10') : addPiece('p10')],
+    pv1: ['🔴 1', () => (window.AwsajTK && window.AwsajTK.wants('pvchart')) ? window.AwsajTK.defs.pvchart.piece('pv1') : addPiece('p1')],
     pvchart: ['▥ Place value chart', cfg => {
       const c = cfgOf(cfg);
       if (!c) { if (mode === 'sheet') return addPiece('pvchart'); (pieces[cur] = pieces[cur] || []).unshift({ k: 'pvchart', x: 380, y: 300 }); store('pieces', pieces); renderPieces(); setTool('point'); return; }
@@ -1498,7 +1519,7 @@
     let host = th, label = '';
     if (qs.length > 1) {                  // several problems on the slide: the picked one (each keeps its own row too)
       host = th.querySelector('.gq.gpick'); if (!host) return;
-      label = ((host.querySelector('.gqh') || {}).textContent || '').trim();
+      label = ((host.querySelector('.gqh') || {}).textContent || '').replace('💬', '').trim();
     } else if (qs.length === 1) host = qs[0];
     const out = x => !x.closest('.gsupport');
     const own = [...host.querySelectorAll('.gbest')].find(out);
@@ -1880,9 +1901,16 @@
   if (PLAYER_DIR && !window.AwsajMagic) { const l = document.createElement('link'); l.rel = 'stylesheet'; l.href = PLAYER_DIR + 'magic.css'; document.head.appendChild(l);
     const sc = document.createElement('script'); sc.src = PLAYER_DIR + 'magic.js'; document.body.appendChild(sc); }
   // nav.js (Contents and Print, lessons/README.md): go to a slide (and pick a problem on it), or to a problem on the sheet
+  // A+ (aplus.js) drives the same functions from its own bar, deck and camera
+  Object.assign(window.AwsajPlayer, { aplus: APLUS, setMode, show, setPick, step: d => arrowStep(d), pick: () => pick, popOpen: () => pop >= 0,
+    openPop, closePop, unpick: () => { pick = -1; slides.forEach(s => s.querySelectorAll('.picked').forEach(x => x.classList.remove('picked'))); applyGuidePick(false); },
+    probs: () => probs(), slides, guideOpen: () => $('guide').classList.contains('open'), renderGuide: () => renderGuide(), extraPractice,
+    inkApi: { bind: bindInk, size: sizeCanvas, paint }, sheetPages: () => sheetPages, sheetMap: SMAP, focusSheet: m => focusSheet(m),
+    color: () => color, size: () => size, setSize, redraw: () => { redraw(); sheetPages.forEach((pg, i) => redrawSheetPage(i)); } });
   window.AwsajPlayer.nav = { mode: () => mode, cur: () => cur, sheetQ: () => sheetQ, toast, fit,
     go: (i, n) => { if (mode === 'sheet') setMode('slides'); show(i); if (n != null && n >= 0) setPick(n); },
     sheet: m => { if (mode !== 'sheet') setMode('sheet'); else loadSheet();
       const done = () => { if (!m) return; sheetQ = null; focusSheet(m); const f = document.querySelector('.sfocus'); if (f) scrollToFocus(f); };
       let t = 0; const wait = () => sheetPages.length > (m ? m.p : 0) ? done() : (++t < 150 && setTimeout(wait, 100)); wait(); } };
+  if (APLUS && PLAYER_DIR && !window.AwsajAplus) { const sc = document.createElement('script'); sc.src = PLAYER_DIR + 'aplus.js'; document.body.appendChild(sc); }
 })();

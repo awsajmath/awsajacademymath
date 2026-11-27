@@ -272,6 +272,9 @@ L["warm4_guides"] = [
                   "“The same digits, but 12 has only 1 ten.”", [{"k": "bundles", "tens": 1, "ones": 2}, {"k": "compare", "a": 12, "b": 21}])),
 ]
 
+# Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
+L["enrichment"] = "Beyond the Kindergarten CCSS: Equal groups are the start of multiplication (2.OA.C.4, 3.OA.A.1); not in the Kindergarten CCSS."
+
 # ---------- best tools (27 Nov; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------
 # Equal groups have the same number in each group, however they look: the plates (equal groups, the page's picture)
 # first when they are equal; each plate's counters lined up as a cube tower (towers the same height = equal; the

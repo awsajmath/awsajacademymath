@@ -243,3 +243,6 @@ for _k in ("prereq", "ido", "wedo", "youdo", "exit"):
         if "data-tools" not in _g.split("<details")[0]:
             _m = _re.search(r'<details class="gsupport"><summary>[^<]*</summary><div class="gtools" data-tools="([^"]*)"', _g)
             if _m: _p["guide"] = f'<div class="gtools" data-tools="{_m.group(1)}"></div>' + _g
+
+# Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
+L["enrichment"] = "Beyond the Grade 2 CCSS: Converting litres and millilitres is Grade 4 (4.MD.A.1)."

@@ -501,3 +501,6 @@ warm_guides(L, [
       S(["Put 15 counters on two ten frames.", "Take 5 off the small frame, then 3 off the full one.", "Count: 7."], ["Draw a number line 0 to 20.", "Jump back 5 to 10, then 3 to 7."],
         "“8 is 5 and 3. Back to 10, then 3 more.”", [TF(10, 5), NL(0, 20, [15, 10, "−5"], [10, 7, "−3"])])),
 ])
+
+# Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
+L["enrichment"] = "Beyond the Grade 1 CCSS: Equivalent fractions (1 half = 2 quarters) are Grade 3 (3.NF.A.3b)."

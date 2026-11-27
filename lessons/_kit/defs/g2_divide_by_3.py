@@ -254,3 +254,6 @@ L["warm4_guides"] = [
           support=S(["Build 46 with 4 rods and 6 cubes.", "Add 3 rods.", "Count: 7 tens and 6 ones is 76."], ["Number line from 46: 3 jumps of 10."],
                     "“Only the tens change.”", [{"k": "bundles", "tens": 4, "ones": 6}, {"k": "numberline", "from": 40, "to": 80, "step": 10, "labels": "all", "jumps": [[46, 56, "+10"], [56, 66, "+10"], [66, 76, "+10"]]}])),
 ]
+
+# Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
+L["enrichment"] = "Beyond the Grade 2 CCSS: Division is Grade 3 (3.OA.A.2, 3.OA.C.7)."

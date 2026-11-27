@@ -266,3 +266,6 @@ done(L, warm=[
         S(["Count 50 dates. Fill boxes of 6.", "8 full boxes, 2 dates left."], ["Read the 6 column: 6 × 8 = 48.", "50 − 48 = 2. 8 boxes are full."], "“How many FULL boxes?”", [EG(8, 6, 50, 2), MULT(6, 8)]),
     ],
 })
+
+# Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
+L["enrichment"] = "Beyond the Grade 3 CCSS: Division with remainders is Grade 4 (4.NBT.B.6, 4.OA.A.3)."

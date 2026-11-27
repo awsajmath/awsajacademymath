@@ -264,3 +264,6 @@ for _k in ("prereq", "ido", "wedo", "youdo", "exit"):
         if "data-tools" not in _g.split("<details")[0]:
             _m = _re.search(r'<details class="gsupport"><summary>[^<]*</summary><div class="gtools" data-tools="([^"]*)"', _g)
             if _m: _p["guide"] = f'<div class="gtools" data-tools="{_m.group(1)}"></div>' + _g
+
+# Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
+L["enrichment"] = "Beyond the Grade 2 CCSS: Masses in grams and kilograms on scales (750 g < 50 kg, 900 g < 1 kg) are Grade 3 (3.MD.A.2) with kg/g conversion Grade 4 (4.MD.A.1); Grade 2 measures length only (2.MD.A)."

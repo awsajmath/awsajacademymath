@@ -25,7 +25,7 @@ L = dict(
     warm4=[
         W(calc("62 + 29 ="), "91", "62 + 29 = ___", "Add", "fluency", calc=True),
         W(calc("485 − 142 ="), "343", "485 − 142 = ___", "Subtract", "last week", calc=True),
-        W(f'Circle the greater number.{choices(["4,068", "4,608"])}', "4,608", "Which is greater: 4,068 or 4,608?", "Place value", "last month"),
+        W(f'Circle the greater number.{choices(["468", "486"])}', "486", "Which is greater: 468 or 486?", "Place value", "last month"),   # off-grade audit 27 Nov: was 4,068 / 4,608 (4.NBT.A.2)
         W(f'Write the time.{vis(svg.clock(4, 25, r=70))}{fr(f"{BOX} : {BOX}")}', "4:25", "What time does the clock show?", "Time", "last term"),
     ],
     prereq=[
@@ -90,7 +90,7 @@ L["guide"] = guide(
     dnm="the last digit does not show a multiple of 3 (13 and 16 are not; 9 and 27 are). Count in 3s or make groups of 3 to check.",
     model="Number line with +3 jumps and equal groups of 3, then partition: 19 × 3 = 10 × 3 + 9 × 3.",
     avoid="Proving the digit-sum rule (only notice it: 12 → 1 + 2 = 3). “Lots of”: say “groups of”.",
-    strands=["add (fluency)", "subtract 3-digit numbers", "compare numbers to 10,000", "time"],
+    strands=["add (fluency)", "subtract 3-digit numbers", "compare numbers to 1,000", "time"],
     checks=["Count in 3s: 3, 6, 9, 12, 15.", "4 × 3 = 12.", "12 ÷ 3 = 4."],
     gate="if counting in 3s is not secure, stay here: count 0 to 36 in 3s on a number track, then build cube towers of 3 (TA pre-teach).",
     vocab=[("multiple", "a number in the 3 times table: 3, 6, 9 ..."), ("equal groups", "the same number in each group"),
@@ -114,7 +114,7 @@ L["guide"] = guide(
     show="Show the track 27, 30, 33 ... 54. “Is this going up in 3s? How do you know?” (Yes: +3 each time.)",
     stems="“___ groups of 3 is ___.” “___ × 3 = ___.” “It is a multiple of 3 because there is none left over.”",
     support="Counters, cube towers of 3, a number line in 3s, a hundred square to 30.")
-L["warm_guide"] = warm_guide(["add (fluency)", "subtract 3-digit numbers", "compare numbers to 10,000", "time"],
+L["warm_guide"] = warm_guide(["add (fluency)", "subtract 3-digit numbers", "compare numbers to 1,000", "time"],
                              "Grid paper for boxes 1 and 2; a place value chart for box 3; a teaching clock for box 4.")
 L["learn_guide"] = gd(intro="In this lesson we will count in 3s and find multiples of 3.",
                       point="Each jump of 3 is 1 more group of 3. The numbers we land on are the multiples of 3: equal groups of 3, none left over.",
@@ -284,11 +284,11 @@ L["warm4_guides"] = [
        tools=[{"k": "column", "op": "-", "a": 485, "b": 142}],
        support=S(["Make 485 with base 10.", "Take away 1 hundred, 4 tens, 2 ones.", "Count: 343."], ["Draw a number line.", "Jump back 100, 40, then 2."], "“Take away each place: hundreds, tens, ones.”",
                  "Try 485 − 100 first.", [{"k": "column", "op": "-", "a": 485, "b": 142}])),
-    gd(intro="In this box we compare 2 numbers.", steps=["Thousands: 4 and 4, the same.", "Hundreds: 0 and 6.", "6 hundreds is more: 4,608."], point="Compare from the greatest place: the first digit that is different decides.",
-       ell="Frame: “4,608 is greater than 4,068.”", tier2="Give a place value chart.", watch="Circling 4,068 (sees 6 and 8). Response: “Look at the hundreds first.”",
-       tools=[{"k": "compare", "a": 4068, "b": 4608}, {"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": 4608}],
-       support=S(["Build both numbers with place value counters.", "Compare the hundreds: 0 and 6."], ["Write both numbers in a place value chart.", "Circle the first digits that are different."],
-                 "“Same thousands. More hundreds is greater.”", "Cover the ones and tens with a card.", [{"k": "compare", "a": 4068, "b": 4608}])),
+    gd(intro="In this box we compare 2 numbers.", steps=["Hundreds: 4 and 4, the same.", "Tens: 6 and 8.", "8 tens is more: 486."], point="Compare from the greatest place: the first digit that is different decides.",
+       ell="Frame: “486 is greater than 468.”", tier2="Give a place value chart.", watch="Circling 468 (sees the 8 at the end). Response: “Look at the tens first.”",
+       tools=[{"k": "compare", "a": 468, "b": 486}, {"k": "pvchart", "cols": ["H", "T", "O"], "digits": 486}],
+       support=S(["Build both numbers with place value counters.", "Compare the tens: 6 and 8."], ["Write both numbers in a place value chart.", "Circle the first digits that are different."],
+                 "“Same hundreds. More tens is greater.”", "Cover the ones with a card.", [{"k": "compare", "a": 468, "b": 486}])),
     gd(intro="In this box we read the time.", steps=["The short hand is just past 4.", "The long hand is on 5: 25 minutes.", "Write 4 : 25."], point="The hour hand shows the hour; count the minute hand in 5s.",
        ell="Frame: “It is ___ : ___.”", tier2="Give a clock to move the hands.", watch="Writing 5:20 (reads the hands the wrong way). Response: “The short hand is the hour.”",
        tools=[{"k": "clock", "time": "4:25"}],

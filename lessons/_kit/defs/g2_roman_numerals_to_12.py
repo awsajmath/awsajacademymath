@@ -244,3 +244,6 @@ L["warm4_guides"] = [
         support=dict(concrete=["Build 56 and 37 with rods and cubes.", "Swap 10 cubes for a rod.", "Count 9 rods and 3 cubes: 93."], visual=["Open number line from 56.", "Jump +30 to 86, then +7 to 93."],
                      say="“10 ones make a new ten.”", tools=[{"k": "bundles", "tens": 9, "ones": 3}])),
 ]
+
+# Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
+L["enrichment"] = "Beyond the Grade 2 CCSS: Roman numerals are not in the Common Core (K-8)."

@@ -279,6 +279,9 @@ L["warm4_guides"] = [
          "“The same digits, but 51 has 5 tens.”", [{"k": "bundles", "tens": 5, "ones": 1}, {"k": "compare", "a": 15, "b": 51}])),
 ]
 
+# Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
+L["enrichment"] = "Beyond the Kindergarten CCSS: Near doubles (5 + 6, 7 + 8) is a Grade 1 strategy within 20 (1.OA.C.6); Kindergarten adds within 10."
+
 # ---------- best tools (27 Nov; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------
 # A near double is a double and 1 more: the two rows lined up (counters in rows, the page's picture) first; then the
 # two cube towers side by side (the extra cube sticks out: snap it off, double, put it back); then the number line:

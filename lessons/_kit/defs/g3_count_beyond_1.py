@@ -294,3 +294,6 @@ for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g
 
 from defs._yb20 import no_slash  # noqa: E402
 no_slash(L)
+
+# Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
+L["enrichment"] = "Beyond the Grade 3 CCSS: Counting past 1 in mixed numbers (1 1/4, 1 2/4) is Grade 4 (4.NF.B.3c); Grade 3 writes fractions greater than 1 as fractions (3.NF.A.2-3)."

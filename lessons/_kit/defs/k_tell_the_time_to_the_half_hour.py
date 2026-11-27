@@ -249,6 +249,9 @@ L["warm4_guides"] = [
                     say="“6 and 2 more is 8.”", tools=[{"k": "tenframe", "count": 8}])),
 ]
 
+# Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
+L["enrichment"] = "Beyond the Kindergarten CCSS: Telling time to the half hour is Grade 1 (1.MD.B.3)."
+
 # ---------- best tools (27 Nov; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------
 # Half past: the geared clock at that time (the long hand half way round to 6, the short hand halfway between the
 # hours) first; the hours as a 1 to 12 number line with the halfway point marked (the short hand has passed 3 but not

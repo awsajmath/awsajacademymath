@@ -457,3 +457,6 @@ L["warm4_guides"] = [
                   "“15 minutes and 30 minutes make 45 minutes.”", "Count on in 10s: 4:25, 4:35, 4:45.", [{"k": "clock", "time": "4:15", "to": "4:45"}])),
 ]
 for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g
+
+# Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
+L["enrichment"] = "Beyond the Grade 3 CCSS: Adding 4-digit numbers is Grade 4 (4.NBT.B.4); Grade 3 adds within 1,000 (3.NBT.A.2)."

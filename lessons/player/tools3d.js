@@ -795,7 +795,8 @@
   }
 
   const X = window.LESSON_TOOLS_EXTRA = Object.assign(window.LESSON_TOOLS_EXTRA || {}, {
-    shapes2d: ['⬠ 2D shapes', c => open('p-shapes2d', '2D shapes: tap sides and vertices, drag to move', c, shapes2d, 90, 60)],
+    // the kit 2D shapes (lessons/player/tk/shapes2d.js) unless ⚙ "New tools (beta)" is off
+    shapes2d: ['⬠ 2D shapes', c => (window.AwsajTK && window.AwsajTK.wants('shapes2d')) ? window.AwsajTK.open('shapes2d', c) : open('p-shapes2d', '2D shapes: tap sides and vertices, drag to move', c, shapes2d, 90, 60)],
     shapes3d: ['🧊 3D shapes', c => open('p-shapes3d', '3D shapes: drag to turn, tap faces, edges and vertices', c, shapes3d, 100, 60)],
     volume: ['📦 Volume explorer', c => open('p-volume', 'Volume explorer', c, volume, 110, 60)],
   });

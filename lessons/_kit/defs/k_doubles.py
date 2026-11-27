@@ -1,7 +1,7 @@
 """Kindergarten · Doubles.
 Sources: WRM Y1 Spring Block 2 (Addition and subtraction within 20) Step 4 teaching slides, worksheet, TA pre-teach,
 true or false, answers and its Guide D teaching guide (Curriculum Hub). Kindergarten support-block lesson: doubles to
-double 5 for most problems, double 6 and 7 with two rows of counters. Pictures are our own: dominoes, hands, ten
+double 5 (Kindergarten adds within 10, K.OA.A.2; off-grade audit 27 Nov: double 7 and double 6 became double 4 and double 3). Pictures are our own: dominoes, hands, ten
 frames with the same number on each row, and 2 equal rows of counters. Year build yb01."""
 from lessons import _gd
 from defs._k_w09 import tfn, trk
@@ -57,9 +57,9 @@ L = dict(
         dict(prompt="Complete the sentences.", svg=dbl_frame(5),
              work=DS(5) + AS(5), a="Double 5 is 10. 5 + 5 = 10.",
              notes="5 on top, 5 below: the same. A full ten frame: 10."),
-        dict(prompt="Complete the sentence.", svg=two_rows(7, 7),
-             work=DS(7), a="Double 7 is 14. (7 + 7 = 14)",
-             notes="7 red, 7 blue: the same. Count all: 14."),
+        dict(prompt="Complete the sentence.", svg=two_rows(4, 4),
+             work=DS(4), a="Double 4 is 8. (4 + 4 = 8)",
+             notes="4 red, 4 blue: the same. Count all: 8."),
     ],
     wedo=[
         dict(prompt="Complete the sentence.", svg=hands(2, 2),
@@ -95,8 +95,8 @@ L = dict(
              work=TF, a="False. Double 1 is 2, not 3."),
     ],
     exit=[
-        dict(wide=True, prompt="Complete the sentences.", svg=two_rows(6, 6),
-             work=DS(6) + AS(6), a="Double 6 is 12. 6 + 6 = 12."),
+        dict(wide=True, prompt="Complete the sentences.", svg=two_rows(3, 3),
+             work=DS(3) + AS(3), a="Double 3 is 6. 3 + 3 = 6."),
         dict(wide=True, prompt="I double a number. I get 8. Find the number.", svg=up8,
              work=fr("Double {B} is 8."), a="4. Double 4 is 8 (4 + 4 = 8)."),
     ],
@@ -123,7 +123,7 @@ L["guide"] = {
 <h4>Watch for</h4><ul><li><b>“Double 4 is 44”:</b> “Double means 4 + 4. Build it on the ten frame.”</li><li><b>Not the same called a double (3 and 4):</b> line up the dots one to one.</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep counters, dice and ten frames on the tables. Read each question aloud.</p>
 <h4>Skip if overloaded</h4><p>Protect: same groups, count all, “Double ___ is ___.” Leave the missing-number and Mo problems until doubles to 5 are secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>Double 6 is 12, 6 + 6 = 12. Shows: counts 2 equal groups.</li><li>Double ___ is 8: 4. Shows: works back from a double.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>Double 3 is 6, 3 + 3 = 6. Shows: counts 2 equal groups.</li><li>Double ___ is 8: 4. Shows: works back from a double.</li></ul>
 <h4>Show call</h4><p>Show a domino 3 and 3: “Is it a double? How do you know?” (Yes: 3 and 3 are the same. Double 3 is 6.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (4 boxes) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stem</h4><p>“Double ___ is ___.” “___ + ___ = ___.”</p><h4>Support</h4><p>Counters, ten frames and dice on the tables.</p>""",
@@ -167,12 +167,12 @@ for p, g in zip(L["ido"], [
         point="Double 5 fills the ten frame: 5 on top and 5 below make 10.", say="“5 and 5. The same. Double 5 is 10.”", student="“Double 5 is 10. 5 + 5 = 10.”",
         ell="Students show 5 and 5 on fingers.", tier2="Build 5 + 5 on a real ten frame.",
         watch="Writing 55. Response: “Double 5 is 5 + 5. Count the ten frame.”"),
-    _gd(intro="In this problem we double 7: 2 rows of 7.",
-        steps=["Count the top row: 7.", "Count the bottom row: 7. The same.", "Count all: 14.", "Write 14."],
-        tools=[{"k": "counters", "n": 14, "rows": 7}, TFK(14)],
-        point="Bigger doubles work the same way: 7 and 7 more.", say="“Is each row the same? Count on from 7.”", student="“Double 7 is 14.”",
-        ell="Frame: “Double 7 is 14.” Choral.", tier2="Count on from 7: 8, 9 … 14 on a number track.",
-        watch="Losing count past 10. Response: “Count on from 7, touching each counter.”"),
+    _gd(intro="In this problem we double 4: 2 rows of 4.",
+        steps=["Count the top row: 4.", "Count the bottom row: 4. The same.", "Count all: 8.", "Write 8."],
+        tools=[{"k": "counters", "n": 8, "rows": 4}, TFK(8)],
+        point="Rows of cubes work the same way: 4 and 4 more.", say="“Is each row the same? Count on from 4.”", student="“Double 4 is 8.”",
+        ell="Frame: “Double 4 is 8.” Choral.", tier2="Count on from 4: 5, 6, 7, 8 on a number track.",
+        watch="Writing 44. Response: “Double 4 is 4 + 4. Count every cube.”"),
 ]): p["guide"] = g
 for p, g in zip(L["wedo"], [
     _gd(intro="In this problem 2 fingers and 2 fingers.",
@@ -235,9 +235,9 @@ for p, g in zip(L["youdo"], [
         watch="Circling True. Response: “Is 3 the same as 1 and 1?”"),
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [
-    _gd(intro="In this problem we double 6: 2 rows of 6.", steps=["Count each row: 6 and 6.", "Count all: 12.", "Write 12 twice."], tools=[{"k": "counters", "n": 12, "rows": 6}],
-        point="Count 2 equal groups.", reveals="12. Students who write 66 need tomorrow's ten-frame work.", ell="Read the sentences aloud.",
-        tier2="Read aloud; allow counters.", watch="Writing 66 or 11. Note it; do not correct during the exit ticket."),
+    _gd(intro="In this problem we double 3: 2 rows of 3.", steps=["Count each row: 3 and 3.", "Count all: 6.", "Write 6 twice."], tools=[{"k": "counters", "n": 6, "rows": 3}],
+        point="Count 2 equal groups.", reveals="6. Students who write 33 need tomorrow's ten-frame work.", ell="Read the sentences aloud.",
+        tier2="Read aloud; allow counters.", watch="Writing 33 or 5. Note it; do not correct during the exit ticket."),
     _gd(intro="In this problem double what is 8?", steps=["Draw 8: 4 on top, 4 below.", "Each row has 4.", "Write 4."], tools=[TFK(8)],
         point="Work back from a double.", reveals="4. Students who write 16 doubled 8.", ell="Read aloud: “Double ___ is 8.”",
         tier2="Read aloud; allow 8 counters to share.", watch="Writing 16. Note it for tomorrow."),
@@ -283,8 +283,8 @@ add_support(L, {
     "ido": [
         S(["Put 5 counters on the top row of a ten frame.", "Put 5 on the bottom row.", "The rows are the same. Count all: 10."],
           ["Draw a ten frame.", "Draw 5 dots on top and 5 below.", "The frame is full: 10."], "“5 and the same again is 10. Double 5 is 10.”", [TFK(10), DOTS(5, 5)]),
-        S(["Make a row of 7 red cubes.", "Make a row of 7 blue cubes under it.", "Match them in pairs. Count all: 14."],
-          ["Draw 2 rows of 7 dots.", "Draw lines to pair them.", "Count on from 7: 8 to 14."], "“Each row is 7, the same. Double 7 is 14.”", [TWO(7), {"k": "numbertrack", "from": 7, "to": 14, "marker": 7}]),
+        S(["Make a row of 4 red cubes.", "Make a row of 4 blue cubes under it.", "Match them in pairs. Count all: 8."],
+          ["Draw 2 rows of 4 dots.", "Draw lines to pair them.", "Count on from 4: 5 to 8."], "“Each row is 4, the same. Double 4 is 8.”", [TWO(4), {"k": "numbertrack", "from": 4, "to": 8, "marker": 4}]),
     ],
     "wedo": [
         S(["Show 2 fingers on each hand.", "Put the hands together.", "Count all: 4."], ["Draw 2 dots and 2 dots.", "Count all: 4."], "“2 and the same again is 4. Double 2 is 4.”", [FING(4), DOTS(2, 2)]),
@@ -308,8 +308,8 @@ add_support(L, {
           "“Double 1 is 2. 3 is not the same again, so Mo is wrong.”", [DOTS(1, 1), {"k": "counters", "n": 3}]),
     ],
     "exit": [
-        S(["Make a row of 6 counters.", "Make the same row of 6 below.", "Count all: 12."], ["Draw 2 rows of 6 dots.", "Count on from 6: 7 to 12."],
-          "“6 and the same again is 12. Double 6 is 12.”", [TWO(6)]),
+        S(["Make a row of 3 counters.", "Make the same row of 3 below.", "Count all: 6."], ["Draw 2 rows of 3 dots.", "Count on from 3: 4 to 6."],
+          "“3 and the same again is 6. Double 3 is 6.”", [TWO(3)]),
         S(["Take 8 counters.", "Share them into 2 rows: 4 and 4.", "Count 1 row: 4."], ["Draw 8 dots in 2 rows.", "Count 1 row: 4."],
           "“8 is 4 and 4. Double 4 is 8.”", [TFK(8), TWO(4)]),
     ],
@@ -357,7 +357,7 @@ set_best(L, {
     ],
     "ido": [
         [{"k": "tenframe", "count": 5, "count2": 5}, {"k": "partwhole", "whole": "?", "parts": [5, 5], "answer": 10}, {"k": "cube", "towers": [5, 5]}],
-        [{"k": "tenframe", "count": 7, "count2": 7, "frames": 2}, {"k": "partwhole", "whole": "?", "parts": [7, 7], "answer": 14}, {"k": "rekenrek", "beads": 20, "show": 14}],
+        [{"k": "tenframe", "count": 4, "count2": 4}, {"k": "partwhole", "whole": "?", "parts": [4, 4], "answer": 8}, {"k": "rekenrek", "beads": 20, "show": 8}],
     ],
     "wedo": [
         [{"k": "fingers", "n": 4}, {"k": "tenframe", "count": 2, "count2": 2}, {"k": "partwhole", "whole": "?", "parts": [2, 2], "answer": 4}],
@@ -374,7 +374,7 @@ set_best(L, {
         [{"k": "dotcards", "n": 2, "layout": "domino", "parts": [1, 1]}, {"k": "flashdots", "n": 2, "style": "tenframe", "seconds": 2, "parts": [1, 1]}, {"k": "tenframe", "count": 2}],
     ],
     "exit": [
-        [{"k": "tenframe", "count": 6, "count2": 6, "frames": 2}, {"k": "partwhole", "whole": "?", "parts": [6, 6], "answer": 12}, {"k": "rekenrek", "beads": 20, "show": 12}],
+        [{"k": "tenframe", "count": 3, "count2": 3}, {"k": "partwhole", "whole": "?", "parts": [3, 3], "answer": 6}, {"k": "rekenrek", "beads": 20, "show": 6}],
         [{"k": "tenframe", "count": 4, "count2": 4}, {"k": "partwhole", "whole": "?", "parts": [4, 4], "answer": 8}, {"k": "cube", "towers": [4, 4]}],
     ],
 })
@@ -393,7 +393,7 @@ set_support_tools(L, {
     ],
     "ido": [
         ({"k": "tenframe", "count": 5}, {"k": "tenframe", "count": 5, "count2": 5}),
-        ({"k": "cube", "n": 7}, {"k": "matchline", "a": 2, "b": 7, "kind_a": "apple", "kind_b": "apple", "mode": "objects"}),
+        ({"k": "cube", "towers": [4, 4]}, {"k": "matchline", "a": 4, "b": 4, "kind_a": "apple", "kind_b": "apple", "mode": "objects"}),
     ],
     "wedo": [
         ({"k": "fingers", "n": 2}, {"k": "dotcards", "n": 2, "layout": "line", "parts": [2, 2]}),
@@ -410,7 +410,7 @@ set_support_tools(L, {
         ({"k": "countmat", "n": 1, "kind": "counter", "layout": "scatter"}, {"k": "dotcards", "n": 2, "layout": "domino", "parts": [1, 1]}),
     ],
     "exit": [
-        ({"k": "countmat", "n": 6, "kind": "counter", "layout": "line"}, {"k": "dotcards", "n": 2, "layout": "line"}),
+        ({"k": "countmat", "n": 6, "kind": "counter", "layout": "line"}, {"k": "counters", "n": 6, "rows": 3}),
         ({"k": "countmat", "n": 8, "kind": "counter", "layout": "line"}, {"k": "dotcards", "n": 8, "layout": "line"}),
     ],
 })

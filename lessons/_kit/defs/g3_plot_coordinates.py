@@ -247,3 +247,6 @@ L["warm4_guides"] = [
                      ideas="Round 618 too: 600.", tools=[{"k": "numberline", "from": 600, "to": 700, "step": 10, "marks": [650, 682]}])),
 ]
 for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g
+
+# Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
+L["enrichment"] = "Beyond the Grade 3 CCSS: Plotting coordinates is Grade 5 (5.G.A.1-2)."

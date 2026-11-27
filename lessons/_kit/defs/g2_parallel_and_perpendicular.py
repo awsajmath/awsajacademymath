@@ -314,3 +314,6 @@ warm(L, [
        S(["Watch a timer for 1 minute. Count in 5s on the clock marks: 5, 10 ... 60."], ["Draw a clock. Write 5, 10 ... 60 round it."],
          "“The second hand goes round once: 60 seconds.”", [CV("min-s", [1, 2]), NL(0, 60, 10, marks=[60])])),
 ])
+
+# Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
+L["enrichment"] = "Beyond the Grade 2 CCSS: Parallel and perpendicular lines are Grade 4 (4.G.A.1)."

@@ -250,3 +250,6 @@ L["warm4_guides"] = [
        support=_S(["Build 36 and 23 with rods and cubes.", "Push the cubes together, then the rods."], ["Draw sticks and dots for both.", "Count the sticks, then the dots."],
                   "“5 tens and 9 ones is 59.”", {"k": "bundles", "tens": 5, "ones": 9})),
 ]
+
+# Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
+L["enrichment"] = "Beyond the Grade 2 CCSS: Division as an unknown-factor problem is Grade 3 (3.OA.B.6)."

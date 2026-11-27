@@ -264,3 +264,6 @@ _support(L, {
          support=SC(["Build towers of 4, 6 and 8 cubes.", "Move 2 cubes from the 8 to the 4: all are 6."], ["Bar graph of 4, 6, 8 with a line at 6."], "“The mean makes all the towers the same.”",
                     [{"k": "barchart", "cats": ["A", "B", "C"], "vals": [4, 6, 8]}])),
 ])
+
+# Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
+L["enrichment"] = "Beyond the Grade 5 CCSS: Nets of 3-D shapes are Grade 6 (6.G.A.4)."

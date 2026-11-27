@@ -297,3 +297,6 @@ L["warm4_guides"] = [
         support=_S(["Make 3 groups of 5 cubes.", "Count in 5s: 5, 10, 15."], ["Draw 3 rings with 5 dots each.", "Count in 5s."],
                    "“3 groups of 5 is 15.”", [{"k": "equalgroups", "groups": 3, "each": 5, "total": 15}, {"k": "array", "rows": 3, "cols": 5}])),
 ]
+
+# Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
+L["enrichment"] = "Beyond the Grade 2 CCSS: Mass word problems are Grade 3 (3.MD.A.2)."

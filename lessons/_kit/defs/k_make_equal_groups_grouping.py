@@ -287,6 +287,9 @@ L["warm4_guides"] = [
          "“89 and 1 more is 90.”", [{"k": "bundles", "tens": 8, "ones": 9}, {"k": "hundred", "window": [81, 90], "hide": [90]}])),
 ]
 
+# Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
+L["enrichment"] = "Beyond the Kindergarten CCSS: Grouping into equal groups is division (3.OA.A.2)."
+
 # ---------- best tools (27 Nov; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------
 # Grouping: the total is known, the number of groups is the "?". Equal groups (hoops) first, then the same counters
 # laid in rows of the group size (one row = one group), then the skip count (jumps of the group size). Warm-ups: own skill.

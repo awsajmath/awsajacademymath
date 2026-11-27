@@ -254,3 +254,6 @@ close_gaps(L, {
          ell="Frame: “There are ___ dirhams.”", tier2="Use play coins.", watch="Writing 4. Response: “What is each coin worth?”", tools=[{"k": "coins", "coins": [25, 25, 10, 5]}],
          support=S(["Use play coins. Count on: 25, 50, 60, 65."], ["Write the total under each coin."], "“Count the value.”", [{"k": "coins", "coins": [25, 25, 10, 5]}])),
 ])
+
+# Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
+L["enrichment"] = "Beyond the Grade 2 CCSS: Fractions on a number line are Grade 3 (3.NF.A.2)."

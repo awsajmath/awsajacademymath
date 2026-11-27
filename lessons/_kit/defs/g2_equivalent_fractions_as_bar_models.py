@@ -317,3 +317,6 @@ close_gaps(L, {
          tools=[{"k": "ruler", "unit": "cm", "start": 0, "end": 7, "length": 10, "object": "crayon"}],
          support=S(["Lay a crayon on a ruler at 0. Read the end."], ["Draw the crayon on a line from 0. Count the spaces."], "“Start at 0.”", [{"k": "ruler", "unit": "cm", "start": 0, "end": 7, "length": 10, "object": "crayon"}])),
 ])
+
+# Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
+L["enrichment"] = "Beyond the Grade 2 CCSS: Equivalent fractions are Grade 3 (3.NF.A.3b)."
