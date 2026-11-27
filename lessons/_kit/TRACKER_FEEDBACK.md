@@ -66,3 +66,22 @@ async function handleFeedback(request, env, cors) {
 ## 3. Check it
 Open any customized lesson on the site, press 💬, send a note, then open
 `https://awsaj-math-tracker-api.tjm-my-worker.workers.dev/api/feedback` in the browser: the note is listed.
+
+## 4. Problem-specific feedback (27 Nov, player pl1)
+Every note now says which problem it is about, and tool windows have their own 💬. The POST body has these extra keys:
+`tags` (array: Too hard, Too easy, Mistake/error, Tool problem, Wording, Other), `problem` (the data-q id, e.g. `youdo-2`,
+or the label), `problemLabel` ("You Do 3"), `problemText` (the problem's words), `tool` (tool key, e.g. `pvchart`),
+`toolCfg` (the values the tool was loaded with), `text` (the teacher's note alone).
+Until the Worker stores them, nothing is lost: `kind` = the tags joined, `section` = "<section> · <problem label>", and
+`note` = the teacher's note followed by "Problem: ..." and "Tool: ... {values}" lines.
+To store them as columns (optional):
+```sql
+ALTER TABLE feedback ADD COLUMN tags TEXT;
+ALTER TABLE feedback ADD COLUMN problem TEXT;
+ALTER TABLE feedback ADD COLUMN problem_label TEXT;
+ALTER TABLE feedback ADD COLUMN problem_text TEXT;
+ALTER TABLE feedback ADD COLUMN tool TEXT;
+ALTER TABLE feedback ADD COLUMN tool_cfg TEXT;
+```
+and add to the INSERT: `JSON.stringify(b.tags || [])`, `b.problem`, `b.problemLabel`, `b.problemText`, `b.tool`,
+`b.toolCfg ? JSON.stringify(b.toolCfg) : null`.
