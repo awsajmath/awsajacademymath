@@ -497,7 +497,7 @@
    "path": "lessons/g1-draw-pictograms-2-5-and-10/",
    "sheet": "lessons/g1-draw-pictograms-2-5-and-10/sheet.pdf",
    "extra": "lessons/g1-draw-pictograms-2-5-and-10/extra.pdf",
-   "slides": 18,
+   "slides": 17,
    "wrm": "WRM Year 2 · Summer Block 3 · Step 6",
    "ccss": "1.MD.C.4, 2.MD.D.10"
   },
@@ -532,6 +532,17 @@
    "slides": 23,
    "wrm": "WRM Year 2 · Autumn Block 2 · Step 2",
    "ccss": "1.OA.B.3, 1.OA.B.4, 1.OA.C.6"
+  },
+  {
+   "id": "G1_Find_a_half",
+   "grade": "G1",
+   "title": "Find a half",
+   "path": "lessons/g1-find-a-half/",
+   "sheet": "lessons/g1-find-a-half/sheet.pdf",
+   "extra": "lessons/g1-find-a-half/extra.pdf",
+   "slides": 23,
+   "wrm": "WRM Year 2 · Summer Block 1 · Step 4",
+   "ccss": "1.G.A.3"
   },
   {
    "id": "G1_Find_a_quarter",
