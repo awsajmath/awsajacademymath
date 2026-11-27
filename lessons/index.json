@@ -622,6 +622,17 @@
    "ccss": "3.MD.A.2"
   },
   {
+   "id": "G1_Hours_in_a_day",
+   "grade": "G1",
+   "title": "Hours in a day",
+   "path": "lessons/g1-hours-in-a-day/",
+   "sheet": "lessons/g1-hours-in-a-day/sheet.pdf",
+   "extra": "lessons/g1-hours-in-a-day/extra.pdf",
+   "slides": 22,
+   "wrm": "WRM Year 2 · Summer Block 2 · Step 7",
+   "ccss": "1.MD.B.3 (readiness), 2.MD.C.7 (readiness)"
+  },
+  {
    "id": "G1_Interpret_pictograms_1_1",
    "grade": "G1",
    "title": "Interpret pictograms (1-1)",
@@ -704,7 +715,7 @@
    "path": "lessons/g1-make-equal-groups/",
    "sheet": "lessons/g1-make-equal-groups/sheet.pdf",
    "extra": "lessons/g1-make-equal-groups/extra.pdf",
-   "slides": 21,
+   "slides": 24,
    "wrm": "WRM Year 2 · Spring Block 2 · Step 2",
    "ccss": "3.OA.A.1"
   },
@@ -773,6 +784,17 @@
    "slides": 21,
    "wrm": "WRM Year 2 · Spring Block 3 · Step 1",
    "ccss": "1.MD.A.2, 2.MD.A.1"
+  },
+  {
+   "id": "G1_Measure_in_grams",
+   "grade": "G1",
+   "title": "Measure in grams",
+   "path": "lessons/g1-measure-in-grams/",
+   "sheet": "lessons/g1-measure-in-grams/sheet.pdf",
+   "extra": "lessons/g1-measure-in-grams/extra.pdf",
+   "slides": 22,
+   "wrm": "WRM Year 2 · Spring Block 4 · Step 2",
+   "ccss": "K.MD.A.2, 2.MD.A.1 (readiness)"
   },
   {
    "id": "G1_Measure_in_kilograms",
