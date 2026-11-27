@@ -397,3 +397,82 @@ L["warm4_guides"] = [
                      say="“Make 10. 10 and 3 is 13.”", tools=[TF(7, 6), {"k": "numberline", "from": 0, "to": 20, "jumps": [[7, 10, "+3"], [10, 13, "+3"]]}])),
 ]
 for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g
+
+
+# ---- 27 Nov (best tools, G1 wave): every problem's 2-3 best tools, ranked (lesson model first), pre-loaded with its
+# values, and each Visual / concrete support card's concrete + visual tool (handoff/team/BESTTOOLS.md). Keep this LAST.
+from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
+_sb(L, {
+    "warm": [
+        [{"k": "tenframe", "count": 10, "count2": 2}, {"k": "numberline", "from": 0, "to": 12, "jumps": [[12, 10, "−2"], [10, 8, "−2"]]}, {"k": "partwhole", "whole": 12, "parts": [4, "?"], "answer": 8}],
+        [{"k": "bundles", "tens": 6, "ones": 3}, {"k": "pvchart", "cols": ["T", "O"], "digits": 63}, {"k": "base10", "a": 63, "op": "show", "cols": ["T", "O"]}],
+        [{"k": "shapes2d", "shapes": ["circle", "square", "triangle"], "show": ["vertices"]}, {"k": "geoboard", "size": 5, "shapes": [[[0, 0], [3, 0], [3, 3], [0, 3]], [[0, 4], [4, 4], [2, 0]]], "show": ["vertices"]}, {"k": "patternblocks", "pieces": ["square", "triangle"]}],
+        [{"k": "tenframe", "count": 7, "count2": 6}, {"k": "numberline", "from": 0, "to": 20, "jumps": [[7, 10, "+3"], [10, 13, "+3"]]}, {"k": "partwhole", "whole": "?", "parts": [7, 6], "answer": 13}],
+    ],
+    "prereq": [
+        [{"k": "numberline", "from": 0, "to": 12, "jumps": [[5, 10, "+5"], [10, 11, "+1"]]}, {"k": "tenframe", "count": 5, "count2": 6}, {"k": "partwhole", "whole": "?", "parts": [5, 6], "answer": 11}],
+        [{"k": "base10", "a": 14, "op": "show", "cols": ["T", "O"]}, {"k": "bundles", "tens": 1, "ones": 4}, {"k": "pvchart", "cols": ["T", "O"], "digits": 14}],
+        [{"k": "base10", "a": 35, "b": 21, "op": "+", "cols": ["T", "O"], "answer": 56}, {"k": "bundles", "tens": 3, "ones": 5}, {"k": "column", "op": "+", "a": 35, "b": 21}],
+    ],
+    "ido": [
+        [{"k": "base10", "a": 14, "op": "show", "cols": ["T", "O"]}, {"k": "bundles", "tens": 0, "ones": 14}, {"k": "pvchart", "cols": ["T", "O"], "digits": 14}],
+        [{"k": "base10", "a": 45, "b": 37, "op": "+", "cols": ["T", "O"], "answer": 82}, {"k": "bundles", "tens": 4, "ones": 5}, {"k": "column", "op": "+", "a": 45, "b": 37}],
+    ],
+    "wedo": [
+        [{"k": "base10", "a": 38, "b": 24, "op": "+", "cols": ["T", "O"], "answer": 62}, {"k": "bundles", "tens": 3, "ones": 8}, {"k": "column", "op": "+", "a": 38, "b": 24}],
+        [{"k": "tenframe", "count": 2, "count2": 4}, {"k": "partwhole", "whole": 6, "parts": [2, 4]}, {"k": "rekenrek", "beads": 20, "show": 6}],
+        [{"k": "base10", "a": 28, "b": 19, "op": "+", "cols": ["T", "O"], "answer": 47}, {"k": "bundles", "tens": 2, "ones": 8}, {"k": "column", "op": "+", "a": 28, "b": 19}],
+        [{"k": "base10", "a": 36, "op": "show", "cols": ["T", "O"]}, {"k": "bundles", "tens": 3, "ones": 6}, {"k": "column", "op": "+", "a": 36, "b": 27}],
+    ],
+    "youdo": [
+        [{"k": "base10", "a": 12, "op": "show", "cols": ["T", "O"]}, {"k": "bundles", "tens": 0, "ones": 12}, {"k": "pvchart", "cols": ["T", "O"], "digits": 12}],
+        [{"k": "base10", "a": 47, "b": 15, "op": "+", "cols": ["T", "O"], "answer": 62}, {"k": "bundles", "tens": 4, "ones": 7}, {"k": "column", "op": "+", "a": 47, "b": 15}],
+        [{"k": "base10", "a": 18, "op": "show", "cols": ["T", "O"]}, {"k": "bundles", "tens": 1, "ones": 8}, {"k": "column", "op": "+", "a": 18, "b": 64}],
+        [{"k": "base10", "a": 26, "b": 15, "op": "+", "cols": ["T", "O"], "answer": 41}, {"k": "bundles", "tens": 2, "ones": 6}, {"k": "column", "op": "+", "a": 26, "b": 15}],
+        [{"k": "base10", "a": 63, "op": "show", "cols": ["T", "O"]}, {"k": "bundles", "tens": 6, "ones": 3}, {"k": "column", "op": "+", "a": 16, "b": 47}],
+        [{"k": "base10", "a": 28, "op": "show", "cols": ["T", "O"]}, {"k": "bundles", "tens": 2, "ones": 8}, {"k": "column", "op": "+", "a": 28, "b": 6}],
+        [{"k": "base10", "a": 62, "op": "show", "cols": ["T", "O"]}, {"k": "bundles", "tens": 6, "ones": 2}, {"k": "column", "op": "+", "a": "?9", "b": "?3"}],
+        [{"k": "base10", "a": 46, "b": 2, "op": "+", "cols": ["T", "O"], "answer": 48}, {"k": "bundles", "tens": 4, "ones": 6}, {"k": "column", "op": "+", "a": 46, "b": 27}],
+    ],
+    "exit": [
+        [{"k": "base10", "a": 35, "b": 26, "op": "+", "cols": ["T", "O"], "answer": 61}, {"k": "bundles", "tens": 3, "ones": 5}, {"k": "column", "op": "+", "a": 35, "b": 26}],
+        [{"k": "tenframe", "count": 3, "count2": 1}, {"k": "partwhole", "whole": 4, "parts": [3, 1]}, {"k": "rekenrek", "beads": 20, "show": 4}],
+    ],
+})
+_sst(L, {
+    "warm": [
+        ({"k": "tenframe", "count": 10, "count2": 2}, {"k": "numberline", "from": 0, "to": 12, "jumps": [[12, 10, "−2"], [10, 8, "−2"]]}),
+        ({"k": "base10", "a": 63, "op": "show", "cols": ["T", "O"]}, {"k": "bundles", "tens": 6, "ones": 3}),
+        ({"k": "shapes2d", "shapes": ["circle", "square", "triangle"], "show": ["vertices"]}, {"k": "geoboard", "size": 5, "shapes": [[[0, 0], [3, 0], [3, 3], [0, 3]], [[0, 4], [4, 4], [2, 0]]], "show": ["vertices"]}),
+        ({"k": "tenframe", "count": 7, "count2": 6}, {"k": "numberline", "from": 0, "to": 20, "jumps": [[7, 10, "+3"], [10, 13, "+3"]]}),
+    ],
+    "prereq": [
+        ({"k": "tenframe", "count": 5, "count2": 6}, {"k": "numberline", "from": 0, "to": 12, "jumps": [[5, 10, "+5"], [10, 11, "+1"]]}),
+        ({"k": "tenframe", "count": 10, "count2": 4}, {"k": "bundles", "tens": 1, "ones": 4}),
+        ({"k": "base10", "a": 35, "b": 21, "op": "+", "cols": ["T", "O"], "answer": 56}, {"k": "bundles", "tens": 3, "ones": 5}),
+    ],
+    "ido": [
+        ({"k": "tenframe", "count": 10, "count2": 4}, {"k": "bundles", "tens": 0, "ones": 14}),
+        ({"k": "base10", "a": 45, "b": 37, "op": "+", "cols": ["T", "O"], "answer": 82}, {"k": "bundles", "tens": 4, "ones": 5}),
+    ],
+    "wedo": [
+        ({"k": "base10", "a": 38, "b": 24, "op": "+", "cols": ["T", "O"], "answer": 62}, {"k": "bundles", "tens": 3, "ones": 8}),
+        ({"k": "tenframe", "count": 2, "count2": 4}, {"k": "tenframe", "count": 7, "count2": 6}),
+        ({"k": "base10", "a": 28, "b": 19, "op": "+", "cols": ["T", "O"], "answer": 47}, {"k": "bundles", "tens": 2, "ones": 8}),
+        ({"k": "base10", "a": 36, "op": "show", "cols": ["T", "O"]}, {"k": "bundles", "tens": 3, "ones": 6}),
+    ],
+    "youdo": [
+        ({"k": "tenframe", "count": 10, "count2": 2}, {"k": "bundles", "tens": 0, "ones": 12}),
+        ({"k": "base10", "a": 47, "b": 15, "op": "+", "cols": ["T", "O"], "answer": 62}, {"k": "bundles", "tens": 4, "ones": 7}),
+        ({"k": "base10", "a": 18, "op": "show", "cols": ["T", "O"]}, {"k": "bundles", "tens": 1, "ones": 8}),
+        ({"k": "base10", "a": 26, "b": 15, "op": "+", "cols": ["T", "O"], "answer": 41}, {"k": "bundles", "tens": 2, "ones": 6}),
+        ({"k": "base10", "a": 63, "op": "show", "cols": ["T", "O"]}, {"k": "column", "op": "+", "a": 16, "b": 47}),
+        ({"k": "base10", "a": 28, "op": "show", "cols": ["T", "O"]}, {"k": "bundles", "tens": 2, "ones": 8}),
+        ({"k": "base10", "a": 62, "op": "show", "cols": ["T", "O"]}, {"k": "bundles", "tens": 6, "ones": 2}),
+        ({"k": "base10", "a": 46, "b": 2, "op": "+", "cols": ["T", "O"], "answer": 48}, {"k": "bundles", "tens": 4, "ones": 6}),
+    ],
+    "exit": [
+        ({"k": "base10", "a": 35, "b": 26, "op": "+", "cols": ["T", "O"], "answer": 61}, {"k": "bundles", "tens": 3, "ones": 5}),
+        ({"k": "tenframe", "count": 3, "count2": 1}, {"k": "tenframe", "count": 7, "count2": 5}),
+    ],
+})
