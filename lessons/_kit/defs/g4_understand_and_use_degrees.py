@@ -15,13 +15,7 @@ KR = lambda *ds: "".join(fr(f"{d}°&nbsp; " + pick("acute", "right", "obtuse")) 
 
 WARM4 = [
     calc("8 × 7 =", "56", "Multiply", "fluency"),
-<<<<<<< ours
-    Wm(wq("Write 0.7 as a fraction.", None, "{B}"), "7/10", "0.7 = ___", "Decimals", "last week"),
-||||||| base
-    Wm(wq("Write 0.7 as a percentage.", None, "{B} %"), "70%", "0.7 = ___ %", "Percentages", "last week"),
-=======
     Wm(wq("How many seconds are in 2 minutes?", None, "{B} seconds"), "120", "2 minutes = ___ seconds", "Time", "last week"),
->>>>>>> theirs
     Wm(wq("Circle the greater decimal.", None, '<span class="pick">0.63</span> <span class="pick">0.7</span>'), "0.7",
        "0.63 or 0.7: which is greater?", "Compare decimals", "last month"),
     calc("456 + 375 =", "831", "Add", "last term"),
@@ -97,13 +91,7 @@ L["guide"] = guide(
     dnm="link each turn to its degrees through quarters: 360 ÷ 4 = 90. A right angle is exactly 90°: 89° is acute, 91° is obtuse.",
     model="A circle with the turn shaded; a compass; the minute hand of a clock.",
     avoid="Measuring with a protractor (next steps); reflex angles; reading the wrong scale.",
-<<<<<<< ours
-    strands=["multiply (fluency)", "decimals (last week)", "compare decimals (last month)", "add 4-digit numbers (last term)"],
-||||||| base
-    strands=["multiply (fluency)", "percentages (last week)", "compare decimals (last month)", "add 4-digit numbers (last term)"],
-=======
     strands=["multiply (fluency)", "time (last week)", "compare decimals (last month)", "add (last term)"],
->>>>>>> theirs
     checks=["Describes a quarter turn clockwise.", "90 + 90 = 180.", "Finds the obtuse angle."],
     gate="if quarter, half and three-quarter turns are not secure, turn bodies and arrows first (G3 turns lesson).",
     vocab=[("degree (°)", "the unit we use to measure a turn"), ("right angle", "a quarter turn: 90°"),

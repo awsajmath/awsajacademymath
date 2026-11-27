@@ -61,18 +61,8 @@ TOUCH_W2 = sum(cov_w2[:3])
 
 WARM4 = [
     calc("7 × 8 =", "56", "Multiply", "fluency"),
-<<<<<<< ours
-    calc("6 tenths + 3 hundredths =", "0.63", "Decimals", "last month"),
-    Wm(f'Find the perimeter.{vis(rect_lab(6, 4, w=240, hpx=110))}{big("{B} cm")}', "20 cm", "A rectangle is 6 cm long and 4 cm wide. Find the perimeter.",
-       "Perimeter", "last week"),
-||||||| base
-    calc("0.6 + 0.3 =", "0.9", "Decimals", "last month"),
-    Wm(f'Find the perimeter.{vis(rect_lab(6, 4, w=240, hpx=110))}{big("{B} cm")}', "20 cm", "A rectangle is 6 cm long and 4 cm wide. Find the perimeter.",
-       "Perimeter", "last week"),
-=======
     calc("456 + 278 =", "734", "Addition", "last month"),
     Wm(f'Round 347 to the nearest 10.{big("{B}")}', "350", "Round 347 to the nearest 10.", "Rounding", "last term"),
->>>>>>> theirs
     Wm(big(sf(2, 3) + " = " + sf("{B}", 6)), "4", "2/3 = ___ sixths", "Fractions", "last term"),
 ]
 
