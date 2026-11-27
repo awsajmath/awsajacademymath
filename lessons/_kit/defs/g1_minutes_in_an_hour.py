@@ -170,3 +170,81 @@ attach(L, {
           "Read aloud.", "Writing 115. Note it.", reveals="Adds 1 hour and minutes."),
     ],
 })
+
+
+# ---- 27 Nov (content gaps): Visual / concrete support and tools on every problem, warm-up box notes
+from defs._gapg1 import S, add_support, warm_guides, W, TF, NL, BUN, HUND, CLOCK, BARPW, CMP, COL  # noqa: E402
+_CK = lambda t: CLOCK(t, digital=False, hands=True)
+_N5 = lambda a, b, *j: NL(a, b, *j, step=5, labels="all")
+_TIMER = {"k": "timer", "label": "Timer: 1 minute"}
+
+
+def _hm(extra, say=None):
+    t = 60 + extra
+    return S([f"Make a train of 6 rods: 60 minutes (1 hour).", f"Add {extra} more minutes: {extra // 10} rods" + (f" and {extra % 10} cubes." if extra % 10 else "."), f"Count in 10s: {t}."],
+             [f"Draw a bar: 60 and {extra}.", f"The whole bar is 60 + {extra} = {t}."], say or f"“1 hour is 60 minutes. 60 + {extra} = {t}.”",
+             [BARPW("?", [60, extra], "minutes"), NL(0, t + 10, [0, 60, "1 hour"], [60, t, f"+{extra}"], step=10, labels="all")])
+
+
+def _part(t, name, say=None):
+    return S([f"Set a toy clock to 12 o’clock.", f"Move the minute hand {name}.", f"Count in 5s as it moves: {t} minutes."],
+             [f"Draw a clock. Shade {name}.", f"Count the 5s in the shaded part: {t}."], say or f"“{name.capitalize()} is {t} minutes.”",
+             [_CK(f"12:{t:02d}"), _N5(0, 60, [0, t, f"{t} minutes"])])
+
+
+add_support(L, {
+    "prereq": [
+        S(["Set a toy clock to half past 6.", "Point to the hour hand: past 6."], ["Draw the clock face.", "Draw the hour hand just past 6, the minute hand on 6."],
+          "“The hour hand is just past 6.”", [_CK("6:30")]),
+        S(["Hold up hands one at a time.", "Count 5 fingers each: 5, 10, 15, 20."], ["Draw a number line in 5s.", "Jump 5 each time."], "“5 more each time.”",
+          [_N5(0, 30, [0, 5, "+5"], [5, 10, "+5"], [10, 15, "+5"], [15, 20, "+5"])]),
+        S(["Use a timer: wait 1 minute.", "1 hour is like a whole lesson: much longer."], ["Draw a short bar for 1 minute.", "Draw a long bar for 1 hour."],
+          "“1 hour is 60 minutes. It is longer.”", [_TIMER, CMP(1, 60)]),
+    ],
+    "ido": [
+        S(["Move the minute hand round a toy clock.", "Count in 5s at each number: 5, 10 ... 60."], ["Draw a clock. Write 5, 10, 15 ... round the edge.", "All the way round: 60."],
+          "“All the way round is 60 minutes.”", [_CK("12:00"), _N5(0, 60, [0, 15, "15"], [15, 30, "15"], [30, 45, "15"], [45, 60, "15"])]),
+        _part(30, "half way round", "“Half of 60 is 30. Half an hour is 30 minutes.”"),
+        _hm(20),
+    ],
+    "wedo": [
+        _part(15, "a quarter of the way round", "“A quarter of an hour is 15 minutes.”"),
+        _part(45, "three quarters of the way round", "“3 quarters: 15 + 15 + 15 = 45 minutes.”"),
+        _hm(30),
+        S(["Move the minute hand round a toy clock.", "Count in 5s: it stops at 60, not 100."], ["Draw a clock with 5, 10 ... 60.", "There is no 100."],
+          "“1 hour is 60 minutes, not 100.”", [_CK("12:00"), CMP(60, 100)]),
+    ],
+    "youdo": [
+        S(["Move the minute hand all the way round.", "Count in 5s: 60."], ["Draw a clock with 5, 10 ... 60."], "“1 hour is 60 minutes.”", [_CK("12:00"), _N5(0, 60)]),
+        _part(30, "half way round"),
+        _part(15, "a quarter of the way round", "“A quarter of an hour: 15 minutes.”"),
+        _hm(10),
+        S(["Make 85 with rods and cubes: 8 rods and 5 cubes.", "Take 6 rods for 1 hour.", "What is left: 2 rods and 5 cubes, 25."], ["Draw a bar of 85.", "Mark 60. The rest is 25."],
+          "“Take 60 for 1 hour. 25 minutes are left.”", [BARPW(85, [60, "?"], "minutes"), NL(60, 90, [60, 85, "+25"], step=5, labels="all")]),
+        S(["Make 6 rods (1 hour) and 5 rods (50 minutes).", "Line them up: 6 rods is longer."], ["Draw 2 bars: 60 and 50."], "“1 hour is 60 minutes. 60 > 50.”",
+          [CMP(60, 50), {"k": "barmodel", "mode": "compare", "bars": [{"label": "1 hour", "value": 60}, {"label": "50 minutes", "value": 50}], "diff": "?"}]),
+        S(["Amir: 6 rods and 5 cubes: 65.", "Ann: 7 rods: 70.", "Line them up: Ann's is longer."], ["Draw 2 bars: 65 and 70.", "The longer bar is Ann."],
+          "“Change 1 hour 5 minutes to 65 minutes. Then compare.”", [BARPW("?", [60, 5], "minutes"), CMP(65, 70)]),
+        S(["Move the minute hand half way round.", "Count in 5s: 30."], ["Draw a clock. Shade half.", "Half of 60 is 30."], "“1 hour is 60. Half of 60 is 30.”", [_CK("12:30"), _N5(0, 60, [0, 30, "half"])]),
+    ],
+    "exit": [
+        S(["Move the minute hand all the way round: 60.", "Move it a quarter of the way: 15."], ["Draw a clock. Shade a quarter.", "Count the 5s: 15."],
+          "“1 hour is 60 minutes. A quarter is 15.”", [_CK("12:15"), _N5(0, 60, [0, 15, "15"])]),
+        _hm(15),
+    ],
+})
+
+warm_guides(L, [
+    W("In this box we double 9.", ["9 + 9.", "Fill a ten frame: 9 + 1 = 10.", "10 and 8 is 18."], "Double 9 is 18.",
+      "Frame: “9 + 9 = ___.”", "Use two ten frames.", "Writing 17 or 99. Response: “Show 9 and 9 more. Count them.”", [TF(9, 9)],
+      S(["Put 9 counters on each ten frame.", "Move 1 to fill the first frame: 10 and 8."], ["Draw 2 ten frames with 9 dots.", "Count: 18."], "“9 and 9 is 18.”", [TF(9, 9)])),
+    W("In this box we tell the time.", ["The minute hand points to 12.", "The hour hand points to 3.", "It is 3 o’clock."], "Minute hand on 12 means o’clock.",
+      "Frame: “It is ___ o’clock.”", "Use a toy clock.", "Writing 12 o’clock. Response: “Read the short hand, the hour hand.”", [_CK("3:00")],
+      S(["Set a toy clock to 3 o’clock.", "Point to the short hand: 3. The long hand: 12."], ["Draw the clock. Hour hand to 3, minute hand to 12."], "“The hour hand points to 3.”", [_CK("3:00")])),
+    W("In this box we count in 5s.", ["Say 20, 25, 30.", "Add 5 each time.", "Next is 35."], "Counting in 5s: 5 more each time.",
+      "Frame: “After 30 comes ___.”", "Count fingers in 5s.", "Writing 31. Response: “We count in 5s.”", [_N5(15, 40, [20, 25, "+5"], [25, 30, "+5"], [30, 35, "+5"]), HUND([20, 25, 30, 35])],
+      S(["Hold up hands: count in 5s from 20.", "25, 30, 35."], ["Draw jumps of 5 on a number line."], "“5 more each time.”", [_N5(15, 40, [20, 25, "+5"], [25, 30, "+5"], [30, 35, "+5"])])),
+    W("In this box we take 2 tens from 60.", ["60 is 6 tens.", "Take away 2 tens: 4 tens.", "Write 40."], "6 tens take away 2 tens is 4 tens.",
+      "Frame: “60 − 20 = ___.”", "Build 60 with rods. Take 2.", "Writing 58 (took 2 ones). Response: “20 is 2 tens.”", [BUN(60), NL(0, 60, [60, 40, "−20"], step=10, labels="all")],
+      S(["Put out 6 rods.", "Take 2 away. Count in 10s: 40."], ["Draw 6 sticks. Cross out 2."], "“6 tens take 2 tens is 4 tens.”", [BUN(60), NL(0, 60, [60, 40, "−20"], step=10, labels="all")])),
+])
