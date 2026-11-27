@@ -945,7 +945,8 @@
    "title": "Order objects and numbers",
    "path": "lessons/g1-order-objects-and-numbers/",
    "sheet": "lessons/g1-order-objects-and-numbers/sheet.pdf",
-   "slides": 17,
+   "extra": "lessons/g1-order-objects-and-numbers/extra.pdf",
+   "slides": 22,
    "wrm": "WRM Year 2 · Autumn Block 1 · Step 14",
    "ccss": "1.NBT.B.3"
   },
@@ -1449,7 +1450,8 @@
    "title": "Add two numbers (across a 100)",
    "path": "lessons/g2-add-two-numbers-across-a-100/",
    "sheet": "lessons/g2-add-two-numbers-across-a-100/sheet.pdf",
-   "slides": 17,
+   "extra": "lessons/g2-add-two-numbers-across-a-100/extra.pdf",
+   "slides": 24,
    "wrm": "WRM Year 3 · Autumn Block 2 · Step 14",
    "ccss": "2.NBT.B.7"
   },
