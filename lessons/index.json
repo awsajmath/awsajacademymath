@@ -4106,7 +4106,7 @@
    "path": "lessons/g3-related-facts-multiplication-and-division/",
    "sheet": "lessons/g3-related-facts-multiplication-and-division/sheet.pdf",
    "extra": "lessons/g3-related-facts-multiplication-and-division/extra.pdf",
-   "slides": 21,
+   "slides": 19,
    "wrm": "WRM Year 4 · Spring Block 1 · Step 7",
    "ccss": "3.NBT.A.3, 3.OA.B.6"
   },
@@ -4284,6 +4284,17 @@
    "ccss": "3.NF.A.1, 4.NF.B.3"
   },
   {
+   "id": "G3_Tenths_as_fractions",
+   "grade": "G3",
+   "title": "Tenths as fractions",
+   "path": "lessons/g3-tenths-as-fractions/",
+   "sheet": "lessons/g3-tenths-as-fractions/sheet.pdf",
+   "extra": "lessons/g3-tenths-as-fractions/extra.pdf",
+   "slides": 22,
+   "wrm": "WRM Year 4 · Spring Block 4 · Step 1",
+   "ccss": "3.NF.A.1"
+  },
+  {
    "id": "G3_Tenths_on_a_number_line",
    "grade": "G3",
    "title": "Tenths on a number line",
@@ -4454,6 +4465,17 @@
    "slides": 20,
    "wrm": "WRM Year 5 · Autumn Block 1 · Step 7",
    "ccss": "4.NBT.A.1"
+  },
+  {
+   "id": "G4_3D_shapes",
+   "grade": "G4",
+   "title": "3D shapes",
+   "path": "lessons/g4-3d-shapes/",
+   "sheet": "lessons/g4-3d-shapes/sheet.pdf",
+   "extra": "lessons/g4-3d-shapes/extra.pdf",
+   "slides": 20,
+   "wrm": "WRM Year 5 · Summer Block 1 · Step 10",
+   "ccss": "1.G.A.1"
   },
   {
    "id": "G4_Add_and_subtract_decimals_across_1",
@@ -5226,6 +5248,17 @@
    "ccss": "4.G.A.3"
   },
   {
+   "id": "G4_Measure_angles_up_to_180",
+   "grade": "G4",
+   "title": "Measure angles up to 180°",
+   "path": "lessons/g4-measure-angles-up-to-180/",
+   "sheet": "lessons/g4-measure-angles-up-to-180/sheet.pdf",
+   "extra": "lessons/g4-measure-angles-up-to-180/extra.pdf",
+   "slides": 23,
+   "wrm": "WRM Year 5 · Summer Block 1 · Step 4",
+   "ccss": "4.MD.C.6"
+  },
+  {
    "id": "G4_Measurement_word_problems",
    "grade": "G4",
    "title": "Measurement word problems: distance, time, mass, money and capacity",
@@ -5589,7 +5622,7 @@
    "title": "Powers of 10",
    "path": "lessons/g4-powers-of-10/",
    "sheet": "lessons/g4-powers-of-10/sheet.pdf",
-   "extra": null,
+   "extra": "lessons/g4-powers-of-10/extra.pdf",
    "slides": 15,
    "wrm": "WRM Year 5 · Autumn Block 1 · Step 6",
    "ccss": "4.NBT.A.1, 5.NBT.A.2"
@@ -5691,6 +5724,17 @@
    "slides": 18,
    "wrm": "WRM Year 5 · Summer Block 2 · Step 6",
    "ccss": "4.G.A.1, 5.G.A.1"
+  },
+  {
+   "id": "G4_Regular_and_irregular_polygons",
+   "grade": "G4",
+   "title": "Regular and irregular polygons",
+   "path": "lessons/g4-regular-and-irregular-polygons/",
+   "sheet": "lessons/g4-regular-and-irregular-polygons/sheet.pdf",
+   "extra": "lessons/g4-regular-and-irregular-polygons/extra.pdf",
+   "slides": 20,
+   "wrm": "WRM Year 5 · Summer Block 1 · Step 9",
+   "ccss": "4.G.A.2, 5.G.B.3"
   },
   {
    "id": "G4_Roman_numerals_to_1000",
