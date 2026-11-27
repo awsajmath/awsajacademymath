@@ -4708,7 +4708,7 @@
    "path": "lessons/k-1-more-and-1-less/",
    "sheet": "lessons/k-1-more-and-1-less/sheet.pdf",
    "extra": "lessons/k-1-more-and-1-less/extra.pdf",
-   "slides": 20,
+   "slides": 24,
    "wrm": "WRM Year 1 · Spring Block 1 · Step 7",
    "ccss": "K.CC.B.4"
   },
@@ -4755,6 +4755,17 @@
    "slides": 24,
    "wrm": "WRM Year 1 · Spring Block 2 · Step 1",
    "ccss": "K.OA.A.1, 1.OA.C.6"
+  },
+  {
+   "id": "K_Add_equal_groups",
+   "grade": "K",
+   "title": "Add equal groups",
+   "path": "lessons/k-add-equal-groups/",
+   "sheet": "lessons/k-add-equal-groups/sheet.pdf",
+   "extra": "lessons/k-add-equal-groups/extra.pdf",
+   "slides": 23,
+   "wrm": "WRM Year 1 · Summer Block 1 · Step 5",
+   "ccss": "K.OA.A.1, 3.OA.A.1 (readiness)"
   },
   {
    "id": "K_Add_or_subtract_1_or_2",
