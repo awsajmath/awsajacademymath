@@ -287,3 +287,5 @@ L["warm4_guides"] = [
           support=_S(["Put a ball in a box. Say “in”.", "Put it next to the box. Say “next to”."], ["Point to the box in each picture.", "Is the ball inside it?"],
                      "“In means inside.”", [{"k": "position", "obj": "ball"}])),
 ]
+
+L["student_intro"] = "In this lesson we will show 4 and 5 in different ways."

@@ -278,3 +278,5 @@ L["warm4_guides"] = [
         support=_S(["Put 2 toy cars and an apple on the table.", "Put the 2 the same together."], ["Point to each picture: car, apple, car.", "Circle the 2 cars."],
                    "“The same go together: 2 cars.”", [{"k": "objects", "items": [{"kind": "car", "n": 2}, {"kind": "apple", "n": 1}]}])),
 ]
+
+L["student_intro"] = "In this lesson we will find 4 and 5. We touch and count each one."

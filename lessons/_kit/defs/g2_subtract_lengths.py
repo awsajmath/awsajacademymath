@@ -104,11 +104,11 @@ L["learn_guide"] = gd(intro="In this part we learn 3 words: difference, convert 
                       student="“The difference between the lengths is ___.” Choral, partner, alone.",
                       tier2="Lay 2 strips side by side, ends lined up. Measure the part that sticks out.")
 finish_warm(L, [
-    wcalc("3 × 8 =", "24", "Multiply", "fluency"),
+    wcalc("16 − 8 =", "8", "Subtract", "fluency"),
     Wm(f'How many m is 300 cm?{fr("{B} m")}', "3 m", "300 cm = ___ m", "Length", "last week"),
     wcalc("83 − 30 =", "53", "Subtract 10s", "last term"),
-    Wm(big("45 cm + 38 cm = {B} cm"), "83 cm", "45 cm + 38 cm = ___ cm", "Add lengths", "last week"),
-], "A 3 times table chart for box 1; a meter stick for box 2; base 10 for boxes 3 and 4.")
+    Wm(big("45 cm + 30 cm = {B} cm"), "75 cm", "45 cm + 30 cm = ___ cm", "Add lengths", "last week"),
+], "A double ten frame for box 1; a meter stick for box 2; base 10 for boxes 3 and 4.")
 
 N = note
 attach(L, {
@@ -183,3 +183,85 @@ attach(L, {
           "Writing 15 or 3 mm. Note it; reteach converting first.", reveals="Converts before subtracting."),
     ],
 })
+
+L["student_intro"] = "In this lesson we will subtract lengths. We find the difference between 2 lengths."
+
+
+# ---- 27 Nov (new design): Visual / concrete support card on every problem; warm-up wording and tools (pre-loaded)
+from defs._yb34s import S, add_support, warm_guides, BUN
+
+add_support(L, {
+    "prereq": [
+        S(["Look at 1 cm on a ruler: 10 small marks.", "Count 3 cm in 10s: 10, 20, 30 mm."], ["Draw 3 cm on a ruler line.", "Write 10 mm under each cm."],
+          "“Each cm is 10 mm.”", [CONV("cm-mm", [1, 2, 3])]),
+        S(["Make a tower of 6 cubes and a tower of 2 cubes.", "Stand them side by side. Count the extra cubes: 4."], ["Draw 2 and 6 on a number line.", "Count the jumps from 2 to 6: 4."],
+          "“The difference is the gap between them.”", [NL(0, 10, marks=[2, 6]), BAR_CMP("6", 6, "2", 2, "?")]),
+        S(["Build 72 with base 10.", "Not enough ones: swap 1 ten for 10 ones.", "Take away 45: 27 is left."], ["Draw 7 sticks and 2 dots.", "Break a stick into 10 dots. Cross out 4 sticks and 5 dots."],
+          "“Not enough ones? Exchange 1 ten.”", [BUN(72), COL("-", 72, 45)]),
+    ],
+    "ido": [
+        S(["Put a ribbon on a ruler from 2 to 5.", "Slide it back to 0: it ends at 3."], ["Draw the ruler. Count the cm from 2 to 5: 3 jumps."],
+          "“Count the gaps from start to end.”", [RULER(2, 5, 10, "ribbon")]),
+        S(["Lay 4 meter sticks and 50 cm of string for the red car.", "Lay 145 cm of string for the blue car next to it.", "Measure the extra: 305 cm."], ["Draw a long bar of 450 and a short bar of 145.", "The gap is the difference."],
+          "“Same unit first: 450 cm.”", [BAR_CMP("red car", 450, "blue car", 145, "?", "cm"), CONV("m-cm", [1, 4])]),
+        S(["Put a 3 cm strip on a ruler.", "Cut off 10 mm (1 cm): 2 cm is left."], ["Draw 3 cm. Cross out 1 cm at the end.", "Write 10 mm = 1 cm."],
+          "“Convert first, then subtract.”", [CONV("cm-mm", [1, 2, 3]), RULER(0, 3, 5, mm=True)]),
+    ],
+    "wedo": [
+        S(["Lay a 74 cm rope and a 38 cm string side by side.", "Measure the part of the rope that sticks out: 36 cm."], ["Draw the 2 bars, lined up on the left.", "Write ? in the gap. 74 − 38."],
+          "“How much longer? Find the gap.”", [BAR_CMP("rope", 74, "string", 38, "?", "cm"), BUN(74)]),
+        S(["Put a mark at 17 and 54 on a tape on the floor.", "Walk 3 steps to 20, then 30 to 50, then 4 to 54."], ["Draw a number line. Jump 17 to 20, 20 to 50, 50 to 54.", "Add the jumps: 3 + 30 + 4 = 37."],
+          "“Count on from 17 to 54.”", [NL(10, 60, 1, marks=[17, 54], labels=[10, 17, 20, 30, 40, 50, 54, 60])]),
+        S(["Build 82 with base 10.", "Swap 1 ten for 10 ones: 12 ones.", "Take away 36: 46 is left."], ["Draw the place value chart.", "Break a ten. Cross out 3 tens and 6 ones."],
+          "“2 − 6? Not enough. Exchange 1 ten.”", [COL("-", 82, 36), BUN(82)]),
+        S(["Row 1: put a 6 cm strip on a ruler. Cut off 2 cm (20 mm): 4 cm.", "Row 2: cut 30 cm off a meter stick length of string: 70 cm."], ["Draw each row as a bar.", "Write each length in the same unit first."],
+          "“Same unit? Then check the answer and its unit.”", [CONV("cm-mm", [1, 2]), CONV("m-cm", [1])]),
+    ],
+    "youdo": [
+        S(["Put a pencil on a ruler from 3 to 7.", "Slide it back to 0: it ends at 4."], ["Draw the ruler. Count the jumps from 3 to 7: 4."],
+          "“Start at 3, not 0. Count the gaps.”", [RULER(3, 7, 10, "pencil")]),
+        S(["Build 65 with base 10.", "Take away 2 tens and 3 ones: 42."], ["Draw 6 sticks and 5 dots.", "Cross out 2 sticks and 3 dots."],
+          "“Take away the ones, then the tens.”", [BUN(65), COL("-", 65, 23)]),
+        S(["Build 94 with base 10.", "Swap 1 ten for 10 ones: 14 ones.", "Take away 57: 37 is left."], ["Draw the place value chart.", "Break a ten. Cross out 5 tens and 7 ones."],
+          "“Not enough ones? Exchange 1 ten.”", [COL("-", 94, 57), BUN(94)]),
+        S(["Lay 2 meter sticks of string: 200 cm.", "Cut off 65 cm. Then cut off 40 cm.", "Measure what is left: 95 cm."], ["Draw a bar of 200 cm.", "Cross out 65, then 40. The rest is ?"],
+          "“2 m is 200 cm. Subtract one piece at a time.”", [BAR_PW(200, [65, 40, "?"], "cm"), CONV("m-cm", [1, 2])]),
+        S(["Put an 8 cm strip on a ruler.", "30 mm is 3 cm. Cut off 3 cm: 5 cm."], ["Draw 8 cm. Cross out 3 cm.", "Write 30 mm = 3 cm."],
+          "“30 mm is 3 cm. Then subtract.”", [CONV("cm-mm", [1, 2, 3]), RULER(0, 8, 10, mm=True)]),
+        S(["Hold a 1 m string. Cut off 25 cm.", "Measure the rest: 75 cm."], ["Draw a bar of 100 cm.", "Cross out 25 cm. 75 cm is left."],
+          "“1 m is 100 cm. 100 − 25 = 75.”", [BAR_PW(100, [25, "?"], "cm"), CONV("m-cm", [1])]),
+        S(["Put a crayon on a ruler from 2 to 7.", "Slide it back to 0: it ends at 5."], ["Draw the ruler. Count the jumps from 2 to 7: 5."],
+          "“The crayon starts at 2. 7 − 2 = 5.”", [RULER(2, 7, 10, "crayon")]),
+        S(["Measure the book: line up 0 with the edge.", "Write the length and the width.", "Find the gap between them."], ["Draw 2 bars for the length and the width.", "The gap is the difference."],
+          "“Subtract the shorter from the longer.”", [RULER(0, 28, 30, "stick"), BAR_CMP("length", 28, "width", 21, "?", "cm")]),
+    ],
+    "exit": [
+        S(["3 meter sticks and 60 cm: 360 cm.", "Lay 125 cm next to it. Measure the extra: 235 cm."], ["Draw bars of 360 and 125.", "The gap is the difference."],
+          "“Same unit first: 360 cm.”", [BAR_CMP("desk", 360, "table", 125, "?", "cm"), CONV("m-cm", [1, 3])]),
+        S(["Put a 5 cm strip on a ruler.", "Cut off 20 mm (2 cm): 3 cm."], ["Draw 5 cm. Cross out 2 cm."],
+          "“20 mm is 2 cm.”", [CONV("cm-mm", [1, 2]), RULER(0, 5, 6, mm=True)]),
+    ],
+})
+
+warm_guides(L, [
+    dict(intro="In this box we subtract 8 from 16.", steps=["Think: double 8 is 16.", "So 16 − 8 = 8.", "Write 8."],
+         point="16 − 8 = 8, because 8 + 8 = 16.", ell="Frame: “16 take away 8 is 8.”", tier2="Fill 2 ten frames to 16. Take away 8.",
+         watch="Writing 24 (added). Response: “Minus means take away.”", tools=[{"k": "tenframe", "count": 16, "frames": 2}],
+         support=S(["Make 16 with counters in 2 ten frames.", "Take away 8 counters. Count what is left: 8."], ["Draw 16 dots. Cross out 8."],
+                   "“8 + 8 = 16, so 16 − 8 = 8.”", [{"k": "tenframe", "count": 16, "frames": 2}])),
+    dict(intro="In this box we change cm to m.", steps=["100 cm is 1 m.", "300 cm is 3 lots of 100 cm.", "Write 3 m."],
+         point="Every 100 cm is 1 m, so 300 cm = 3 m.", ell="Frame: “300 cm = 3 m.”", tier2="Lay 3 meter sticks end to end.",
+         watch="Writing 30 m. Response: “How many 100s in 300?”", tools=[CONV("m-cm", [1, 2, 3])],
+         support=S(["Lay 3 meter sticks end to end.", "Count in 100s: 100, 200, 300 cm."], ["Draw 3 long bars. Write 100 cm in each."],
+                   "“Each meter is 100 cm.”", [CONV("m-cm", [1, 2, 3])])),
+    dict(intro="In this box we take away 3 tens.", steps=["83 is 8 tens and 3 ones.", "Take away 3 tens: 5 tens.", "The ones stay 3: 53."],
+         point="Subtracting tens changes only the tens digit.", ell="Frame: “8 tens take away 3 tens is 5 tens.”", tier2="Build 83 with base 10. Take away 3 rods.",
+         watch="Writing 80 (took 3 ones). Response: “30 is 3 tens. Take 3 rods.”", tools=[BUN(83), {"k": "hundred", "shade": [83, 73, 63, 53]}],
+         support=S(["Build 83 with rods and cubes.", "Take away 3 rods. Count: 53."], ["Find 83 on a hundred square.", "Jump up 3 rows: 53."],
+                   "“Only the tens change.”", [BUN(53), {"k": "hundred", "shade": [83, 73, 63, 53]}])),
+    dict(intro="In this box we add 2 lengths.", steps=["Same unit: cm.", "Add 3 tens to 45.", "Write 75 cm."],
+         point="Both are cm, so we add: 45 + 30 = 75 cm.", ell="Frame: “45 cm + 30 cm = 75 cm.”", tier2="Build 45 with base 10. Add 3 rods.",
+         watch="Leaving out the unit. Response: “75 what? Write cm.”", tools=[BAR_PW("?", [45, 30], "cm"), BUN(75)],
+         support=S(["Lay a 45 cm strip and a 30 cm strip end to end.", "Measure the whole: 75 cm."], ["Draw 2 bars end to end.", "Write ? over the whole."],
+                   "“Same unit. Add.”", [BAR_PW("?", [45, 30], "cm")])),
+])

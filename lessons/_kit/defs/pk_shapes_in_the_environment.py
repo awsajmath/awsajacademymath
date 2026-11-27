@@ -311,3 +311,5 @@ L["warm4_guides"] = [
         support=_S(["Put 2 counters down. Add 1 more.", "Count them all: 1, 2, 3."], ["Point to each apple, the dashed one too.", "Circle the number you said last."],
                    "“1 more than 2 is 3: the next number.”", [_AP, {"k": "numbertrack", "from": 1, "to": 5, "marker": 2}])),
 ]
+
+L["student_intro"] = "In this lesson we will find circles and triangles around us."

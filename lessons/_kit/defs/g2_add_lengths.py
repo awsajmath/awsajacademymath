@@ -101,10 +101,10 @@ L["learn_guide"] = gd(intro="In this part we learn 3 words: total, convert and a
                       tier2="Lay 2 real ribbons end to end on a meter stick. Read the total, then write it.")
 finish_warm(L, [
     Wm(big("1 m = {B} cm<br>2 m = {B} cm"), "100 cm. 200 cm.", "1 m = ___ cm. 2 m = ___ cm.", "Length", "last week"),
-    wcalc("4 × 6 =", "24", "Multiply", "last month"),
-    wcalc("47 + 36 =", "83", "Add", "last term"),
+    wcalc("8 + 8 =", "16", "Doubles", "last month"),
+    wcalc("47 + 30 =", "77", "Add tens", "last term"),
     Wm(f'Circle the longer length.{choices(["90 cm", "1 m"])}', "1 m (1 m = 100 cm)", "Which is longer: 90 cm or 1 m?", "Compare lengths", "last week"),
-], "Meter stick for boxes 1 and 4; a 4 times table chart for box 2; base 10 for box 3.")
+], "Meter stick for boxes 1 and 4; ten frames for box 2; base 10 for box 3.")
 
 N = note
 attach(L, {
@@ -180,3 +180,84 @@ attach(L, {
           "Writing 58. Note it; reteach converting first.", reveals="Converts before adding."),
     ],
 })
+
+L["student_intro"] = "In this lesson we will add lengths. We check the units are the same first."
+
+
+# ---- 27 Nov (new design): Visual / concrete support card on every problem; warm-up wording and tools (pre-loaded)
+from defs._yb34s import S, add_support, warm_guides, BUN
+from defs._yb34 import BAR_PW, BAR_CMP, COL, RULER, CONV
+
+add_support(L, {
+    "prereq": [
+        S(["Look at 1 cm on a ruler.", "Count the small marks inside it: 10."], ["Draw 1 cm. Draw 10 small marks inside it."],
+          "“10 mm make 1 cm.”", [RULER(0, 1, 5, mm=True)]),
+        S(["Lay 10 rulers of 10 cm along a meter stick.", "Count in 10s: 10, 20 ... 100."], ["Draw a long bar for 1 m.", "Split it into 10 parts of 10 cm."],
+          "“100 cm make 1 m.”", [CONV("m-cm", [1, 2])]),
+        S(["Build 53 and 18 with base 10.", "Put the ones together: 11. Swap 10 ones for 1 ten.", "Count: 7 tens, 1 one."], ["Draw sticks and dots for 53 and 18.", "Circle 10 dots: 1 new ten. 71."],
+          "“10 ones make 1 ten.”", [BUN(71), COL("+", 53, 18)]),
+    ],
+    "ido": [
+        S(["Stack 2 boxes, or 2 books.", "Measure each one in cm. Add the 2 heights."], ["Draw a bar of 53 and a bar of 18 end to end.", "The whole bar is 71 cm."],
+          "“Same unit, cm. We can add.”", [BAR_PW("?", [53, 18], "cm"), BUN(71)]),
+        S(["Cut a 2 cm strip and a 10 cm strip.", "Lay them end to end on a ruler: 12 cm."], ["Draw the 2 bars on a ruler line.", "Write 20 mm = 2 cm under the short bar."],
+          "“mm and cm are not the same size. Convert first.”", [RULER(0, 12, 15, mm=True), CONV("cm-mm", [1, 2])]),
+        S(["Lay a meter stick on the floor.", "Put a 45 cm strip and a 63 cm strip end to end next to it.", "It goes past 1 m by 8 cm."], ["Draw a bar of 108 cm.", "Mark 100 cm: that part is 1 m. 8 cm is left."],
+          "“100 cm is 1 m. 108 cm is 1 m and 8 cm.”", [BAR_PW("?", [45, 63], "cm"), CONV("m-cm", [1])]),
+    ],
+    "wedo": [
+        S(["Build 36 and 47 with base 10.", "13 ones: swap 10 ones for 1 ten.", "Count: 8 tens, 3 ones."], ["Draw the place value chart.", "Draw the ones, circle 10, move 1 ten across."],
+          "“13 ones is 1 ten and 3 ones.”", [COL("+", 36, 47), BUN(83)]),
+        S(["Cut strips of 23, 17 and 12 cm.", "Lay 23 and 17 end to end first: 40 cm.", "Add the 12 cm strip: 52 cm."], ["Draw 3 bars end to end.", "Loop 23 and 17: 40. Then 40 + 12."],
+          "“3 and 7 make 10. Add those first.”", [BAR_PW("?", [23, 17, 12], "cm")]),
+        S(["Row 1: lay a 2 cm strip and a 10 cm strip on a ruler: 12 cm.", "Row 2: lay 1 m 80 cm of string, add 20 cm: 2 m."], ["Draw each row as a bar.", "Write each length in cm first."],
+          "“Make the units the same, then check.”", [CONV("cm-mm", [1, 2]), CONV("m-cm", [1, 2])]),
+    ],
+    "youdo": [
+        S(["Build 34 and 25 with base 10.", "Count the tens: 5. Count the ones: 9."], ["Draw sticks and dots for both.", "Count all: 59 cm."],
+          "“Same unit. Add the ones, then the tens.”", [COL("+", 34, 25), BUN(59)]),
+        S(["Build 48 and 35 with base 10.", "13 ones: swap 10 for 1 ten. 83."], ["Draw the dots in the ones column.", "Circle 10 dots. Write the small 1 in the tens."],
+          "“Look out for 10 or more ones.”", [COL("+", 48, 35), BUN(83)]),
+        S(["Lay a 26 cm ribbon and a 14 cm ribbon end to end.", "Measure the whole: 40 cm."], ["Draw the 2 bars end to end.", "Write ? over the whole. 26 + 14 = 40."],
+          "“Total means add.”", [BAR_PW("?", [26, 14], "cm")]),
+        S(["Lay strips of 85 cm and 47 cm next to a meter stick.", "It goes past 1 m by 32 cm."], ["Draw a bar of 132 cm.", "Mark 100 cm: 1 m. 32 cm is left."],
+          "“Add first. Then 100 cm is 1 m.”", [BAR_PW("?", [85, 47], "cm"), COL("+", 85, 47)]),
+        S(["Look at 40 mm on a ruler: it ends at 4 cm.", "Add a 5 cm strip: 9 cm."], ["Draw a ruler line. Mark 40 mm at 4 cm.", "Jump on 5 cm to 9 cm."],
+          "“40 mm is 4 cm. Then add.”", [CONV("cm-mm", [1, 2, 3, 4]), RULER(0, 9, 12, mm=True)]),
+        S(["Lay 60 cm and 50 cm strips by a meter stick.", "1 m and 10 cm more."], ["Draw a bar of 110 cm.", "Split it: 100 cm and 10 cm."],
+          "“110 cm is 1 m and 10 cm.”", [BAR_PW("?", [60, 50], "cm"), CONV("m-cm", [1])]),
+        S(["Put a 30 mm strip on a ruler: it ends at 3 cm.", "Add a 6 cm strip: it ends at 9 cm."], ["Draw both strips on a ruler line.", "Write 30 mm = 3 cm."],
+          "“Check the units before you agree.”", [CONV("cm-mm", [1, 2, 3]), RULER(0, 9, 12, mm=True)]),
+        S(["Lay out 3 red sticks and 2 blue sticks.", "Add the red: 27 cm. Add the blue: 24 cm.", "Add both: 51 cm."], ["Draw 5 bars end to end. Label each one.", "Loop the red, then the blue."],
+          "“Count every stick. Add in 2 steps.”", [BAR_PW("?", [9, 9, 9, 12, 12], "cm")]),
+    ],
+    "exit": [
+        S(["Lay 54 cm and 72 cm strips by a meter stick.", "1 m and 26 cm more."], ["Draw a bar of 126 cm.", "Split it: 100 cm and 26 cm."],
+          "“100 cm is 1 m.”", [BAR_PW("?", [54, 72], "cm"), CONV("m-cm", [1])]),
+        S(["Look at 50 mm on a ruler: it ends at 5 cm.", "Add an 8 cm strip: 13 cm."], ["Draw a ruler line. Mark 5 cm.", "Jump on 8 cm to 13 cm."],
+          "“Convert first, then add.”", [CONV("cm-mm", [1, 5]), RULER(0, 13, 15, mm=True)]),
+    ],
+})
+
+warm_guides(L, [
+    dict(intro="In this box we change meters to cm.", steps=["1 m is 100 cm.", "2 m is 2 groups of 100 cm.", "Write 200 cm."],
+         point="1 m = 100 cm, so 2 m = 200 cm.", ell="Frame: “1 m = 100 cm.”", tier2="Show a meter stick. Count in 10s to 100.",
+         watch="Writing 10 cm. Response: “Look at the meter stick. Count the cm.”", tools=[CONV("m-cm", [1, 2])],
+         support=S(["Lay 2 meter sticks end to end.", "Count in 100s: 100, 200."], ["Draw 2 long bars. Write 100 cm in each."],
+                   "“Each meter is 100 cm.”", [CONV("m-cm", [1, 2])])),
+    dict(intro="In this box we double 8.", steps=["Double means 2 lots of the same.", "8 + 8.", "Write 16."],
+         point="Double 8 is 8 + 8 = 16.", ell="Frame: “Double 8 is 16.”", tier2="Fill 2 ten frames with 8 counters each.",
+         watch="Writing 88 or 10. Response: “Show 8 and 8 more. Count them.”", tools=[{"k": "tenframe", "count": 8, "count2": 8, "frames": 2}],
+         support=S(["Put 8 counters in each ten frame.", "Move 2 counters to fill the first frame: 10 and 6."], ["Draw 2 ten frames with 8 dots each.", "Count: 10 and 6 is 16."],
+                   "“8 and 8 is 16.”", [{"k": "tenframe", "count": 8, "count2": 8, "frames": 2}])),
+    dict(intro="In this box we add 3 tens.", steps=["47 is 4 tens and 7 ones.", "Add 3 tens: 7 tens.", "The ones stay 7: 77."],
+         point="Adding tens changes only the tens digit: 47 + 30 = 77.", ell="Frame: “4 tens and 3 tens is 7 tens.”", tier2="Build 47 with base 10. Add 3 rods.",
+         watch="Writing 50 (added 3 ones). Response: “30 is 3 tens. Add 3 rods.”", tools=[BUN(47), {"k": "hundred", "shade": [47, 57, 67, 77]}],
+         support=S(["Build 47 with rods and cubes.", "Add 3 more rods. Count in 10s from 47: 57, 67, 77."], ["Find 47 on a hundred square.", "Jump down 3 rows: 77."],
+                   "“Only the tens change.”", [BUN(77), {"k": "hundred", "shade": [47, 57, 67, 77]}])),
+    dict(intro="In this box we compare 90 cm and 1 m.", steps=["Change 1 m to cm: 100 cm.", "Compare 90 cm and 100 cm.", "Circle 1 m."],
+         point="1 m is 100 cm, and 100 cm is longer than 90 cm.", ell="Frame: “1 m is longer than 90 cm.”", tier2="Lay a meter stick and a 90 cm string side by side.",
+         watch="Circling 90 cm (90 is bigger than 1). Response: “Same unit first. 1 m is 100 cm.”", tools=[CONV("m-cm", [1])],
+         support=S(["Lay a 90 cm string by a meter stick.", "The stick is longer."], ["Draw a bar of 100 cm and a bar of 90 cm.", "The 1 m bar is longer."],
+                   "“Change to the same unit, then compare.”", [BAR_CMP("1 m", 100, "90 cm", 90, unit="cm")])),
+])

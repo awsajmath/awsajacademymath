@@ -99,10 +99,10 @@ L["learn_guide"] = gd(intro="In this part we learn 3 words: fact family, inverse
                       tier2="Build 5 + 3 with cubes, then with rods. Same count, bigger unit.")
 finish_warm(L, [
     wcalc("9 + 6 =", "15", "Add", "fluency"),
-    Wm(big("3 × 7 = {B}"), "21", "3 × 7 = ___", "3 times table", "last month"),
+    Wm(big("17 − 9 = {B}"), "8", "17 − 9 = ___", "Subtract", "last month"),
     Wm(f'Circle the longer length.{choices(["2 m", "150 cm"])}', "2 m (200 cm)", "Which is longer: 2 m or 150 cm?", "Compare lengths", "last week"),
     Wm(f'Count in 50s. What comes after 150?{fr("{B}")}', "200", "Count in 50s. What comes after 150?", "Count in 50s", "last term"),
-], "Counters for box 1; a 3 times table chart for box 2; a meter stick for box 3; a number line in 50s for box 4.")
+], "Counters for box 1; a double ten frame for box 2; a meter stick for box 3; a number line in 50s for box 4.")
 
 N = note
 attach(L, {
@@ -165,3 +165,80 @@ attach(L, {
           "Writing 124. Note it; reteach saying numbers in tens.", reveals="Derives a related fact and explains it."),
     ],
 })
+
+L["student_intro"] = "In this lesson we will use a fact we know to find facts with tens and hundreds."
+
+
+# ---- 27 Nov (new design): Visual / concrete support card on every problem; warm-up wording and tools (pre-loaded)
+from defs._yb34s import S, add_support, warm_guides, BUN
+from defs._yb34 import CONV, NL
+
+
+def fact(a, b, op="+"):
+    """support for: I know a op b, so a tens op b tens and a hundreds op b hundreds."""
+    r = a + b if op == "+" else a - b
+    w = "and" if op == "+" else "take away"
+    return S([f"Make {a} {w} {b} with cubes: {r}.", f"Make the same with rods: {a} tens {w} {b} tens = {r} tens = {r * 10}.",
+              f"Then with hundred flats: {r} hundreds = {r * 100:,}."],
+             [f"Draw {a} {'+' if op == '+' else '−'} {b} = {r} 3 times: dots, sticks, squares.", "Write ones, tens, hundreds under each row."],
+             f"“Same digits, bigger unit: {r} ones, {r} tens, {r} hundreds.”", [PV(r * 10), PV(r * 100)])
+
+
+add_support(L, {
+    "prereq": [
+        S(["Make 8 cubes. Take away 3.", "Count what is left: 5."], ["Draw 8 dots. Cross out 3.", "Count the rest: 5."], "“8 take away 3 is 5.”",
+          [BAR_PW(8, [3, "?"]), {"k": "tenframe", "count": 8}]),
+        S(["Lay 10 rods on a hundred flat.", "They cover it: 10 tens = 100."], ["Draw a hundred square. Split it into 10 rows.", "Each row is 1 ten."],
+          "“10 tens make 100.”", [PV(100), BUN(100)]),
+        S(["Build 120 with 1 flat and 2 rods.", "Take away the flat: 2 rods = 20 is left."], ["Draw a part-whole model: 120 at the top, 100 and ? below."],
+          "“120 is 100 and 20.”", [PV(120), {"k": "partwhole", "whole": 120, "parts": [100, "?"]}]),
+    ],
+    "ido": [fact(5, 3),
+            S(["Build 500 and 400 with hundred flats.", "Put them together: 9 flats = 900.", "Take 5 flats away: 4 flats = 400."], ["Draw the bar model: 900 on top, 500 and 400 below.", "Cover one part: the other part is left."],
+              "“The parts make the whole. Take a part away: the other part is left.”", [BAR_PW(900, [500, 400]), PV(900)]),
+            S(["Build 83 with rods and cubes. Take away 5 cubes: 78.", "Build 830 with flats and rods. Take away 5 rods: 780."], ["Write 83 − 5 = 78.", "Under it: 83 tens − 5 tens = 78 tens = 780."],
+              "“83 − 5 = 78, so 83 tens − 5 tens = 78 tens.”", [PV(830), PV(780)])],
+    "wedo": [fact(7, 2),
+             S(["Row 1: 5 rods and 6 rods = 11 rods = 110, not 111.", "Row 2: 7 rods take away 3 rods = 4 rods = 40.", "Row 3: 9 flats take away 4 flats = 5 flats = 500."],
+               ["Write each row in tens or hundreds: 5 tens + 6 tens = 11 tens.", "Check each answer."], "“Say it in tens. Then check.”", [PV(110), PV(500)]),
+             S(["Build 350 and 240 with base 10.", "Put them together: 5 flats, 9 rods, 0 ones = 590."], ["Write 35 + 24 = 59.", "Under it: 35 tens + 24 tens = 59 tens = 590."],
+               "“35 + 24 = 59, so 350 + 240 = 590.”", [COL("+", 350, 240), PV(590)])],
+    "youdo": [fact(2, 7),
+              S(["Make a tower of 7 cubes: 4 red, 3 blue.", "Take the red away: 3 left. Take the blue away: 4 left.", "Now say it in tens: 70 − 40 = 30, 70 − 30 = 40."],
+                ["Cover the 40 part of the bar: 30 is left.", "Cover the 30 part: 40 is left."], "“Whole take away a part is the other part.”", [BAR_PW(70, [40, 30]), PV(70)]),
+              fact(15, 8, "−"),
+              S(["Lay out 8 rods, then 5 more rods.", "Count the rods: 13 tens. Swap 10 rods for a flat: 130."], ["Draw 8 sticks and 5 sticks.", "Circle 10 sticks: 1 hundred. 3 tens left: 130."],
+                "“13 tens is 130.”", [BUN(130), PV(130)]),
+              S(["Use 5 + 4 = 9: build 500 and 400 with flats: 900.", "Use 7 − 3 = 4: 7 flats take away 3 flats: 400."], ["Draw a bar of 900: 500 and ?", "Draw a bar of ?: 300 and 400."],
+                "“5 + 4 = 9, so 500 + 400 = 900.”", [BAR_PW(900, [500, "?"]), BAR_PW("?", [300, 400])]),
+              S(["Build 325 with 3 flats, 2 rods and 5 cubes.", "Put each set on a card: 300, 20, 5."], ["Draw the place value chart: 3, 2, 5.", "Write 300 + 20 + 5 under it."],
+                "“3 hundreds, 2 tens and 5 ones is 325.”", [PV(325), {"k": "partwhole", "whole": 325, "parts": [300, 20, 5]}]),
+              S(["Lay 6 rods and 5 rods. Count: 11 rods.", "Swap 10 rods for a flat: 1 flat and 1 rod = 110."], ["Write 6 tens + 5 tens = 11 tens.", "11 tens = 110, not 1,100."],
+                "“11 tens is 110.”", [BUN(110), PV(110)]),
+              ],
+    "exit": [fact(6, 4),
+             fact(13, 6, "−")],
+})
+
+warm_guides(L, [
+    dict(intro="In this box we add 9 and 6.", steps=["Make 10: 9 + 1 = 10.", "6 is 1 and 5.", "10 + 5 = 15."],
+         point="Make 10 first: 9 + 6 = 10 + 5 = 15.", ell="Frame: “9 + 6 = 15.”", tier2="Fill a ten frame with 9 counters. Add 6.",
+         watch="Writing 14. Response: “Count the counters again.”", tools=[{"k": "tenframe", "count": 9, "count2": 6, "frames": 2}],
+         support=S(["Put 9 counters in a ten frame and 6 in the next.", "Move 1 counter to fill the first frame: 10 and 5."], ["Draw 2 ten frames.", "Fill the first. Count: 15."],
+                   "“Make 10 first.”", [{"k": "tenframe", "count": 9, "count2": 6, "frames": 2}])),
+    dict(intro="In this box we subtract 9 from 17.", steps=["Take 7 to get to 10.", "Take 2 more: 8.", "Write 8."],
+         point="17 − 9: take 7 to make 10, then 2 more: 8.", ell="Frame: “17 − 9 = 8.”", tier2="Make 17 on a double ten frame. Take 9 away.",
+         watch="Writing 26 (added) or 12. Response: “Minus: take away. Count what is left.”", tools=[{"k": "tenframe", "count": 17, "frames": 2}, NL(0, 20, 1, marks=[8, 17])],
+         support=S(["Make 17 with counters: a full ten frame and 7.", "Take away 7, then 2 more. Count: 8."], ["Draw a number line. Start at 17.", "Jump back 7 to 10, then 2 to 8."],
+                   "“Back to 10 first.”", [{"k": "tenframe", "count": 17, "frames": 2}, NL(0, 20, 1, marks=[8, 17])])),
+    dict(intro="In this box we compare 2 m and 150 cm.", steps=["Change 2 m to cm: 200 cm.", "Compare 200 cm and 150 cm.", "Circle 2 m."],
+         point="2 m = 200 cm, and 200 cm is longer than 150 cm.", ell="Frame: “2 m is longer than 150 cm.”", tier2="Lay 2 meter sticks next to 150 cm of string.",
+         watch="Circling 150 cm (150 is bigger than 2). Response: “Same unit first.”", tools=[CONV("m-cm", [1, 2])],
+         support=S(["Lay 2 meter sticks end to end.", "Lay 150 cm of string next to them: shorter."], ["Draw a bar of 200 cm and a bar of 150 cm.", "The 2 m bar is longer."],
+                   "“Same unit, then compare.”", [CONV("m-cm", [1, 2])])),
+    dict(intro="In this box we count in 50s.", steps=["Say 50, 100, 150.", "Add 50 more.", "Write 200."],
+         point="Counting in 50s: each number is 50 more. 150 + 50 = 200.", ell="Frame: “After 150 comes 200.”", tier2="Count 50 dh coins in 50s.",
+         watch="Writing 160. Response: “We count in 50s, not 10s.”", tools=[NL(0, 300, 50)],
+         support=S(["Count 50 dh coins: 50, 100, 150, 200 dh."], ["Draw a number line in 50s.", "Jump from 150 to the next mark: 200."],
+                   "“50 more each time.”", [NL(0, 300, 50), {"k": "coins", "coins": [50, 50, 50, 50], "total": True}])),
+])

@@ -24,7 +24,7 @@ L = dict(
         dict(q=f'Write 6/5 as a mixed number.{ffr("{M}")}', a="1 1/5", slide="Write 6/5 as a mixed number."),
     ],
     intro=dict(
-        vocab=[("mixed number", "a whole number and a fraction: 2 3/5"), ("partition", "split into parts"), ("integer", "a whole number")],
+        vocab=[("mixed number", "a whole number and a fraction, like 2 and 3 fifths"), ("partition", "split into parts"), ("integer", "a whole number")],
         svg=mixed_tree(2, 3, 5),
         rule="Partition the mixed number. Multiply the whole part. Multiply the fraction part. Add them. Fraction part more than 1? Convert it first.",
         stem="I partition ___ into ___ and ___. Whole × integer, fraction × integer, then add.",
@@ -258,3 +258,5 @@ L["warm4_guides"] = [
                     ["Number line 34,000 to 35,000 in 100s. Mark 34,500 and 34,567."], "“Past the middle, so round up.”",
                     [{"k": "numberline", "from": 34000, "to": 35000, "step": 100, "marks": [34500, 34567]}])),
 ]
+
+L["student_intro"] = "In this lesson we will multiply a mixed number by a whole number. We multiply the whole number part and the fraction part, then add."

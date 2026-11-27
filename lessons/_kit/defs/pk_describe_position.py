@@ -288,3 +288,5 @@ L["warm4_guides"] = [
           support=_S(["Make the pattern with a toy car and a ball: car, ball, car, ball.", "Say it. Put the next one: a car."], ["Point to each picture and say it.", "Say the next one: car."],
                      "“Car, ball, car, ball ... car comes next.”", [{"k": "patternmaker", "pattern": "AB", "repeats": 2, "blanks": 1, "items": "objects"}])),
 ]
+
+L["student_intro"] = "In this lesson we will say where things are: in, on, under, behind and between."

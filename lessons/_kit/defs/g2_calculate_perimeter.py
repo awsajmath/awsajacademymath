@@ -114,11 +114,11 @@ L["learn_guide"] = gd(intro="In this part we learn 3 words: perimeter, opposite 
                       student="“Opposite sides are equal. The perimeter is ___ cm.” Choral, partner, alone.",
                       tier2="Fold a paper rectangle: the opposite sides lie on top of each other.")
 finish_warm(L, [
-    wcalc("6 × 4 =", "24", "Multiply", "fluency"),
+    wcalc("9 + 9 =", "18", "Doubles", "fluency"),
     Wm(fr("40 mm = {B} cm"), "4 cm", "40 mm = ___ cm", "Length", "last week"),
-    Wm(big("100 cm − 35 cm = {B} cm"), "65 cm", "100 cm − 35 cm = ___ cm", "Subtract lengths", "last week"),
-    Wm(big("Half of 48 = {B}"), "24", "Half of 48 = ___", "Halving", "last month"),
-], "A 4 times table chart for box 1; a ruler for box 2; a meter stick for box 3; base 10 for box 4.")
+    Wm(big("100 cm − 30 cm = {B} cm"), "70 cm", "100 cm − 30 cm = ___ cm", "Subtract lengths", "last week"),
+    Wm(big("Half of 40 = {B}"), "20", "Half of 40 = ___", "Halving", "last month"),
+], "A double ten frame for box 1; a ruler for box 2; a meter stick for box 3; base 10 for box 4.")
 
 N = note
 attach(L, {
@@ -186,3 +186,89 @@ attach(L, {
           "Allow counting in 5s on fingers.", "Writing 5 or 13. Note it; reteach equal sides.", reveals="Uses equal sides (the CCSS test format)."),
     ],
 })
+
+L["student_intro"] = "In this lesson we will calculate the perimeter of a shape. We add every side once."
+
+
+# ---- 27 Nov (new design): Visual / concrete support card on every problem; warm-up wording and tools (pre-loaded)
+from defs._yb34s import S, add_support, warm_guides, BUN, SHAPE
+from defs._yb34 import BAR_PW, RULER
+
+
+def rect(w, h, u="cm"):
+    p = 2 * (w + h)
+    return S([f"Make the rectangle with straws or strips: {w}, {h}, {w}, {h} {u}.", f"Lay them in a line and measure: {p} {u}."],
+             ["Label the 2 missing sides: opposite sides are equal.", f"{w} + {w} = {2 * w}, {h} + {h} = {2 * h}, {2 * w} + {2 * h} = {p}."],
+             "“Opposite sides are equal. Add every side once.”", [SHAPE("rectangle"), BAR_PW("?", [w, h, w, h], u)])
+
+
+def reg(n, s, name, u="cm"):
+    return S([f"Make the {name} with {n} straws of the same length.", f"Count on in {s}s as you touch each side."],
+             [f"Draw the {name}. Write {s} {u} on every side.", "Tick each side as you add it."],
+             f"“{n} equal sides of {s} {u}.”", [SHAPE(name), {"k": "equalgroups", "groups": n, "each": s, "total": n * s, "item": u}])
+
+
+def shape6(sides):
+    return S(["Make the shape with 6 straws cut to the lengths.", f"Lay them in a line and measure: {sum(sides)} cm."],
+             ["Put a dot at one corner. Go round and tick each side as you add it.", "Stop when you are back at the dot."],
+             "“Start at a corner. Add every side once.”", [BAR_PW("?", sides, "cm"), GRID(8, 6)])
+
+
+add_support(L, {
+    "prereq": [
+        S(["Look at 30 mm on a ruler: it ends at 3 cm."], ["Draw 3 cm on a ruler line.", "Write 10 mm under each cm."], "“10 mm is 1 cm.”", [CONV("cm-mm", [1, 2, 3])]),
+        S(["Put 7 counters in each ten frame.", "Move 3 to fill a frame: 10 and 4."], ["Draw 2 rows of 7 dots.", "Count: 14."], "“Double 7 is 14.”",
+          [{"k": "tenframe", "count": 7, "count2": 7, "frames": 2}]),
+        S(["Cut a paper rectangle. Fold it top to bottom.", "The top and bottom match."], ["Draw a rectangle. Mark opposite sides with the same tick."],
+          "“Opposite sides are equal.”", [SHAPE("rectangle")]),
+    ],
+    "ido": [rect(7, 3),
+            S(["Look at 30 mm on a ruler: 3 cm.", "Make a square with 4 straws of 3 cm. Measure: 12 cm."], ["Write 3 cm on all 4 sides.", "Count on: 3, 6, 9, 12."],
+              "“Convert first, then add the 4 sides.”", [CONV("cm-mm", [1, 2, 3]), SHAPE("square")]),
+            shape6([2, 3, 4, 2, 6, 5])],
+    "wedo": [rect(6, 2),
+             S(["Make the rectangle with strips of 6, 4, 6 and 4 cm.", "Rosie used only 2 strips. Lay all 4 in a line: 20 cm."], ["Label all 4 sides.", "6 + 4 + 6 + 4 = 20."],
+               "“Perimeter is all 4 sides, not 2.”", [SHAPE("rectangle"), BAR_PW("?", [6, 4, 6, 4], "cm")]),
+             reg(8, 4, "octagon", "in"),
+             S(["Make the rectangle with 2 strips of 6 cm and string for the 2 short sides.", "The string left from 18 cm is 6 cm. Fold it in half: 3 cm."],
+               ["Draw a bar of 18. Take away 6 and 6: 6 left.", "Split 6 into 2 equal sides: 3 and 3."], "“Take away the 2 long sides. Share the rest.”",
+               [BAR_PW(18, [6, 6, 3, 3], "cm"), SHAPE("rectangle")])],
+    "youdo": [rect(5, 3),
+              S(["Lay strips of 4, 9, 4 and 9 cm end to end.", "Measure: 26 cm."], ["Pair the 4s and the 9s.", "4 + 4 = 8, 9 + 9 = 18, 8 + 18 = 26."],
+                "“Add pairs first.”", [BAR_PW("?", [4, 9, 4, 9]), BUN(26)]),
+              reg(4, 7, "square", "m"),
+              shape6([3, 3, 4, 2, 7, 5]),
+              reg(5, 6, "pentagon"),
+              S(["Make each shape with strips.", "Measure each one in a line."], ["Draw each shape. Label all 4 sides.", "Add each one. Circle the ones that make 16."],
+                "“Find each perimeter, then compare with 16.”", [SHAPE("rectangle"), SHAPE("square")]),
+              S(["Take a 24 cm string. Lay 2 sides of 8 cm.", "16 cm is used. 8 cm is left for 2 sides: 4 cm each."],
+                ["Draw a bar of 24. Take away 8 and 8.", "Split the 8 left into 2 equal parts: 4 and 4."], "“Take away the long sides. Halve the rest.”",
+                [BAR_PW(24, [8, 8, 4, 4], "cm"), SHAPE("rectangle")]),
+              S(["Look at 20 mm on a ruler: 2 cm.", "Make the rectangle with strips of 5, 2, 5, 2 cm. Measure: 14 cm."],
+                ["Write 20 mm = 2 cm first.", "Label all 4 sides. Add: 14."], "“Same unit first, then add.”", [CONV("cm-mm", [1, 2]), SHAPE("rectangle")]),
+              ],
+    "exit": [rect(7, 4), reg(8, 5, "octagon", "in")],
+})
+
+warm_guides(L, [
+    dict(intro="In this box we double 9.", steps=["9 + 9.", "Think 10 + 10 = 20.", "Take away 2: 18."],
+         point="Double 9 is 9 + 9 = 18.", ell="Frame: “9 + 9 = 18.”", tier2="Put 9 counters in each ten frame.",
+         watch="Writing 99 or 19. Response: “Show 9 and 9. Count them.”", tools=[{"k": "tenframe", "count": 9, "count2": 9, "frames": 2}],
+         support=S(["Put 9 counters in each ten frame.", "1 space is empty in each. 20 take away 2 is 18."], ["Draw 2 ten frames with 9 dots each.", "Count: 10 and 8 is 18."],
+                   "“9 and 9 is 18.”", [{"k": "tenframe", "count": 9, "count2": 9, "frames": 2}])),
+    dict(intro="In this box we change mm to cm.", steps=["10 mm is 1 cm.", "40 mm is 4 lots of 10 mm.", "Write 4 cm."],
+         point="Every 10 mm is 1 cm, so 40 mm = 4 cm.", ell="Frame: “40 mm = 4 cm.”", tier2="Count 10 small marks for each cm on a ruler.",
+         watch="Writing 40 cm. Response: “mm are small. Count the cm on the ruler.”", tools=[CONV("cm-mm", [1, 2, 3, 4])],
+         support=S(["Look at a ruler. Find 40 mm.", "It ends at the 4 cm mark."], ["Draw 4 cm. Write 10 mm under each cm.", "Count in 10s to 40."],
+                   "“40 mm is 4 cm.”", [RULER(0, 4, 5, mm=True)])),
+    dict(intro="In this box we take 30 cm from 100 cm.", steps=["100 is 10 tens.", "Take away 3 tens: 7 tens.", "Write 70 cm."],
+         point="100 − 30 = 70: 10 tens take away 3 tens is 7 tens.", ell="Frame: “100 cm − 30 cm = 70 cm.”", tier2="Lay 10 rods. Take away 3.",
+         watch="Writing 130 (added). Response: “Minus means take away.”", tools=[BUN(100), BAR_PW(100, [30, "?"], "cm")],
+         support=S(["Lay a meter stick. Cover 30 cm.", "Read what is left: 70 cm."], ["Draw a bar of 100. Cross out 30.", "Count the rest in 10s: 70."],
+                   "“10 tens take away 3 tens is 7 tens.”", [BAR_PW(100, [30, "?"], "cm")])),
+    dict(intro="In this box we find half of 40.", steps=["Half means 2 equal parts.", "40 is 4 tens. Half is 2 tens.", "Write 20."],
+         point="Half of 40 is 20, because 20 + 20 = 40.", ell="Frame: “Half of 40 is 20.”", tier2="Share 4 rods into 2 groups.",
+         watch="Writing 80 (doubled). Response: “Half: share into 2 equal groups.”", tools=[{"k": "barmodel", "mode": "share", "total": 40, "groups": 2, "each": 20}],
+         support=S(["Share 4 rods into 2 groups.", "Each group has 2 rods: 20."], ["Draw a bar of 40. Split it into 2 equal parts.", "Write 20 in each part."],
+                   "“Half: 2 equal parts.”", [{"k": "barmodel", "mode": "share", "total": 40, "groups": 2, "each": 20}])),
+])

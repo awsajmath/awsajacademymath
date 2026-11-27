@@ -331,3 +331,5 @@ L["warm4_guides"] = [
                      ["Draw a line from the top teddy to the teddy below."], "“Same shape, same color: the same.”",
                      [{"k": "objects", "items": [{"kind": "teddy", "n": 2}, {"kind": "ball", "n": 1}]}])),
 ]
+
+L["student_intro"] = "In this lesson we will find 1 less. 1 less is the number just before."

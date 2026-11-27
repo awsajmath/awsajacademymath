@@ -50,9 +50,9 @@ L = dict(
         dict(prompt="Find 3,456 + 2,389. Kim rounds to the nearest 100. Mo rounds to the nearest 1,000. The exact answer is 5,845. Whose estimate is closer?",
              work=True, a="Kim: 3,500 + 2,400 = 5,900. Mo: 3,000 + 2,000 = 5,000. Kim's is closer.",
              notes="Work both on the grid. 5,900 is 55 away from 5,845; 5,000 is 845 away. “Rounding to the nearest 100 is closer.”"),
-        dict(prompt="Ali says 4,527 + 1,386 = 5,813. Estimate to check. Is Ali right?", work=fr("4,500 + 1,400 = {B}") + yes_no(),
-             a="5,900. No: 5,813 is far from 5,900. Ali forgot an exchange: 5,913.",
-             notes="Estimate to the nearest 100: 5,900. “Is 5,813 close? It is 87 away: check again.” Exact: 5,913."),
+        dict(prompt="Ali says 4,527 + 1,386 = 3,141. Estimate to check. Is Ali right?", work=fr("4,500 + 1,400 = {B}") + yes_no(),
+             a="5,900. No: 3,141 is far from 5,900. Ali subtracted. The exact answer is 5,913.",
+             notes="Estimate to the nearest 100: 5,900. “Is 3,141 close to 5,900? No: it is too small. Ali took away.” Exact: 5,913."),
     ],
     youdo=[
         dict(stars=1, prompt="Estimate 682 + 219. Round to the nearest 100. Then find the exact answer.", work=True,
@@ -105,11 +105,11 @@ L["learn_guide"] = gd(intro="In this part we learn 3 words: estimate, round and 
                       student="“437 rounds to 400.” Choral, partner, alone.",
                       tier2="Number line 400 to 500: mark 450 halfway, then place 437.")
 finish_warm(L, [
-    wcalc("6 × 7 =", "42", "Multiply", "fluency"),
+    wcalc("4 × 8 =", "32", "Multiply", "fluency"),
     Wm(fr("1,000 more than 3,450: {B}"), "4,450", "1,000 more than 3,450 is ___", "Place value", "last month"),
-    wcalc("5,231 − 1,415 =", "3,816", "Subtract", "last week"),
-    Wm(f'Circle the bigger fraction.{choices(["3/4", "2/4"])}', "3/4", "Which is bigger: 3 quarters or 2 quarters?", "Fractions", "last term"),
-], "A times table chart for box 1; a place value chart for box 2; base 10 for box 3; fraction strips for box 4.")
+    wcalc("531 − 215 =", "316", "Subtract", "last week"),
+    Wm(f'Circle the bigger fraction.{choices(["3/4", "2/4"])}', "3 quarters", "Which is bigger: 3 quarters or 2 quarters?", "Fractions", "last term"),
+], "A 4 times table chart for box 1; a place value chart for box 2; base 10 for box 3; fraction strips for box 4.")
 
 N = note
 attach(L, {
@@ -143,8 +143,8 @@ attach(L, {
           "Draw a number line 5,000 to 6,000 on the grid; mark all 3.", "Thinking 1,000s are better. Response: “Which is nearer 5,845?”",
           steps="1. Kim: 3,500 + 2,400 = 5,900. 2. Mo: 3,000 + 2,000 = 5,000. 3. Compare with 5,845. 4. Kim is closer.",
           tools=[NL(5000, 6000, 100, marks=[5000, 5845, 5900], labels=[5000, 5500, 6000])]),
-        N("In this problem we check Ali's answer with an estimate.", "About 5,900; 5,813 is not close, so check: exact 5,913.", "Frame: “Ali is not right because ___.”",
-          "Column method on the grid after the estimate.", "Agreeing with Ali. Response: “Is 5,813 close to 5,900?”", tools=[COL("+", 4527, 1386)]),
+        N("In this problem we check Ali's answer with an estimate.", "About 5,900; 3,141 is not close, so Ali is wrong. Adding makes a bigger number: exact 5,913.", "Frame: “Ali is not right because ___.”",
+          "Column method on the grid after the estimate.", "Agreeing with Ali. Response: “Is 3,141 close to 5,900?”", tools=[COL("+", 4527, 1386)]),
     ],
     "youdo": [
         N("In this problem we estimate, then find the exact answer.", "700 + 200 = 900; exact 901: close, so it makes sense.", "Frame: “About ___. Exactly ___.”",
@@ -182,3 +182,101 @@ attach(L, {
           "Saying no because they are not equal. Note it; reteach “close”.", reveals="Compares an estimate with the exact answer."),
     ],
 })
+
+L["student_intro"] = "In this lesson we will estimate answers by rounding. We use the estimate to check our answer."
+
+
+# ---- 27 Nov (new design): Visual / concrete support card on every problem; warm-up wording and tools (pre-loaded)
+from defs._yb34s import S, add_support, warm_guides, PV, MULT
+from defs._yb34 import FBAR
+
+R100 = lambda n, lo: NL(lo, lo + 100, 10, marks=[n], labels=[lo, lo + 50, lo + 100])
+R1000 = lambda n, lo: NL(lo, lo + 1000, 100, marks=[n], labels=[lo, lo + 500, lo + 1000])
+
+
+def rnd(n, lo, to, unit=100):
+    """support for rounding n (between lo and lo + unit) to the nearest unit."""
+    half = lo + unit // 2
+    return S([f"Make a number line on the floor with tape: {lo:,} to {lo + unit:,}.", f"Stand on {n:,}. Which end is nearer?"],
+             [f"Draw a line from {lo:,} to {lo + unit:,}. Mark the halfway {half:,}.", f"Mark {n:,}. It is {'before' if n < half else 'past'} halfway."],
+             f"“{n:,} is nearer {to:,}.”", [R100(n, lo) if unit == 100 else R1000(n, lo)])
+
+
+add_support(L, {
+    "prereq": [rnd(437, 400, 400), rnd(795, 700, 800),
+               S(["Build 37 and 26 with base 10.", "13 ones: swap 10 ones for 1 ten.", "Count: 6 tens, 3 ones."], ["Draw sticks and dots.", "Circle 10 dots: a new ten. 63."],
+                 "“10 ones make 1 ten.”", [COL("+", 37, 26), PV(63)])],
+    "ido": [
+        S(["Use play notes: QR 400 for the bike and QR 300 for the helmet.", "Count them: about QR 700.", "Put QR 900 next to it: 700 is less."],
+          ["Draw 2 number lines. Round 437 to 400 and 266 to 300.", "400 + 300 = 700. Draw 700 and 900 on a line: 700 is smaller."],
+          "“About QR 700 is less than QR 900, so yes.”", [NL(400, 500, 10, marks=[437]), NL(200, 300, 10, marks=[266])]),
+        S(["Build 6 thousand blocks. Take away 2.", "4 thousands are left: about 4,000."], ["Draw a line from 5,000 to 6,000. Mark 5,867: nearer 6,000.", "6,000 − 2,000 = 4,000."],
+          "“Round first, then subtract.”", [R1000(5867, 5000), PV(4000)]),
+        S(["Build 400 and 600 with hundred flats: 10 flats = 1,000.", "Build 385 + 567 with base 10: 952.", "952 is close to 1,000."],
+          ["Draw a line from 900 to 1,000. Mark 952 and 1,000.", "They are close: the answer is sensible."],
+          "“The exact answer is close to the estimate.”", [COL("+", 385, 567), NL(900, 1000, 10, marks=[952, 1000])]),
+    ],
+    "wedo": [
+        S(["Round each number with a number line on the floor.", "2,345 is nearer 2,000. 3,612 is nearer 4,000.", "Add the thousand blocks: 6."],
+          ["Draw 2 lines in thousands. Mark each number.", "2,000 + 4,000 = 6,000."], "“2 thousands and 4 thousands is 6 thousands.”",
+          [R1000(2345, 2000), R1000(3612, 3000)]),
+        S(["Round 498 to 500 and 307 to 300 on number lines.", "Add hundred flats: 5 + 3 = 8 flats: 800."], ["Draw 2 short lines. Mark 498 near 500, 307 near 300.", "500 + 300 = 800."],
+          "“Round each number, then add.”", [R100(498, 400), R100(307, 300)]),
+        S(["Kim: round to 100s. 3,500 + 2,400 = 5,900.", "Mo: round to 1,000s. 3,000 + 2,000 = 5,000.", "Stand both on a floor line with 5,845."],
+          ["Draw a line from 5,000 to 6,000. Mark 5,000, 5,845 and 5,900.", "5,900 is nearer 5,845."], "“Rounding to 100s is closer.”",
+          [NL(5000, 6000, 100, marks=[5000, 5845, 5900], labels=[5000, 5500, 6000])]),
+        S(["Round: 4,500 + 1,400. Build it with base 10: about 5,900.", "Ali's answer, 3,141, is smaller than 4,527: it cannot be right."],
+          ["Draw a line from 3,000 to 6,000. Mark 3,141 and 5,900.", "They are far apart."], "“Adding makes a bigger number. 3,141 is too small.”",
+          [COL("+", 4527, 1386), NL(3000, 6000, 1000, marks=[3141, 5900])]),
+    ],
+    "youdo": [
+        S(["Round with a floor number line: 682 to 700, 219 to 200.", "7 flats and 2 flats: 900.", "Build the exact answer with base 10: 901."],
+          ["Draw 2 lines. Round each number.", "700 + 200 = 900. Exact 901: close."], "“Estimate first, then check the exact answer.”",
+          [COL("+", 682, 219), R100(682, 600)]),
+        rnd(682, 600, 700),
+        S(["Round with a floor number line: 791 to 800, 312 to 300.", "8 flats take away 3 flats: 5 flats."], ["Draw 2 lines. Round each number.", "800 − 300 = 500."],
+          "“Round first, then subtract.”", [R100(791, 700), R100(312, 300)]),
+        S(["Round 1,476 to 1,500 and 2,318 to 2,300.", "Build 15 hundreds and 23 hundreds: 38 hundreds = 3,800.", "Use the column method for the exact answer."],
+          ["Draw a bar of 2 parts: 1,476 and 2,318.", "Write 1,500 and 2,300 under the parts."], "“The exact answer should be close to 3,800.”",
+          [COL("+", 1476, 2318), {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [1476, 2318]}]),
+        S(["Round with a floor number line: 4,762 to 5,000, 3,195 to 3,000.", "5 thousand blocks and 3 more: 8."], ["Draw 2 lines in thousands. Mark each number.", "5,000 + 3,000 = 8,000."],
+          "“Round to the nearest 1,000. Then add.”", [R1000(4762, 4000), R1000(3195, 3000)]),
+        S(["Row 1: 600 + 300 with hundred flats: 900. True.", "Row 2: 4,000 − 1,000 with thousand blocks: 3,000, not 1,000. False."],
+          ["Round each number on a line.", "Write the rounded sum under each row."], "“Round, work it out, then compare.”",
+          [R100(615, 600), R1000(3812, 3000)]),
+        S(["Round each pair with hundred flats.", "a) 3 + 3 = 6 flats. b) 8 − 2 = 6. c) 5 + 3 = 8. d) 10 − 4 = 6."], ["Write the rounded numbers under each one.", "Circle the ones that make 600."],
+          "“Round each number to the nearest 100.”", [NL(200, 400, 10, marks=[289, 312]), PV(600)]),
+        S(["Round: 2,600 + 1,700. Build it with hundred flats: 43 hundreds = 4,300.", "Sam's 3,213 is far from 4,300."],
+          ["Draw a line from 3,000 to 5,000. Mark 3,213 and 4,300.", "They are about 1,000 apart."], "“The estimate shows Sam is wrong.”",
+          [COL("+", 2568, 1745), NL(3000, 5000, 100, marks=[3213, 4300], labels=[3000, 4000, 5000])]),
+    ],
+    "exit": [
+        S(["Round with a floor number line: 607 to 600, 395 to 400.", "6 flats and 4 flats: 10 flats = 1,000."], ["Draw 2 lines. Round each number.", "600 + 400 = 1,000."],
+          "“Round each number, then add.”", [R100(607, 600), R100(395, 300)]),
+        S(["Put 1,000 and 1,002 on a floor number line.", "They are only 2 apart."], ["Draw a line from 900 to 1,100.", "Mark 1,000 and 1,002: very close."],
+          "“Close to the estimate means sensible.”", [NL(900, 1100, 10, marks=[1000, 1002], labels=[900, 1000, 1100])]),
+    ],
+})
+
+warm_guides(L, [
+    dict(intro="In this box we multiply 4 × 8.", steps=["4 × 8 is double 2 × 8.", "2 × 8 = 16.", "Double 16 = 32."],
+         point="4 × 8 is 4 groups of 8: double 16 = 32.", ell="Frame: “4 groups of 8 is 32.”", tier2="Read the multiplication chart down the 8 column to row 4.",
+         watch="Writing 36. Response: “Count in 8s: 8, 16, 24, 32.”", tools=[MULT(8, 4)],
+         support=S(["Make 4 rows of 8 counters.", "Count in 8s: 8, 16, 24, 32."], ["Draw a 4 by 8 array.", "Split it: 2 by 8 and 2 by 8: 16 + 16."],
+                   "“4 eights is double 2 eights.”", [{"k": "array", "rows": 4, "cols": 8, "split": 2, "showTotal": True}])),
+    dict(intro="In this box we find 1,000 more.", steps=["Find the thousands digit: 3.", "1,000 more: 3 becomes 4.", "The other digits stay: 4,450."],
+         point="1,000 more changes only the thousands digit.", ell="Frame: “1,000 more than 3,450 is 4,450.”", tier2="Build 3,450 on a place value chart. Add 1 thousand.",
+         watch="Writing 3,451 or 3,550. Response: “Which column is the thousands?”", tools=[PV(3450)],
+         support=S(["Build 3,450 with place value counters.", "Add 1 thousand counter. Read: 4,450."], ["Draw the place value chart with 3,450.", "Cross out 3 thousands, write 4."],
+                   "“Only the thousands digit changes.”", [PV(4450)])),
+    dict(intro="In this box we subtract in columns.", steps=["Ones: 1 − 5? Exchange 1 ten.", "11 − 5 = 6. Tens: 2 − 1 = 1.", "Hundreds: 5 − 2 = 3. 316."],
+         point="Exchange 1 ten for 10 ones when there are not enough ones.", ell="Frame: “Not enough ones. Exchange 1 ten.”", tier2="Build 531 with base 10 and take away 215.",
+         watch="Writing 324 (5 − 1 in the ones). Response: “Top take away bottom. 1 − 5? Exchange.”", tools=[COL("-", 531, 215)],
+         support=S(["Build 531 with base 10.", "Break 1 ten into 10 ones.", "Take away 2 hundreds, 1 ten, 5 ones: 316."], ["Draw the place value chart with 531.", "Cross out to take away 215."],
+                   "“Not enough ones? Exchange 1 ten.”", [COL("-", 531, 215), PV(531)])),
+    dict(intro="In this box we compare 3 quarters and 2 quarters.", steps=["Both are quarters: the same size parts.", "3 parts is more than 2 parts.", "Circle 3 quarters."],
+         point="Same denominator: the bigger numerator is the bigger fraction.", ell="Frame: “3 quarters is bigger than 2 quarters.”", tier2="Shade 2 fraction strips in quarters.",
+         watch="Circling 2 quarters. Response: “Shade both. Which covers more?”", tools=[FBAR(4, 3), FBAR(4, 2)],
+         support=S(["Take 2 strips cut in quarters.", "Shade 3 parts on one and 2 parts on the other.", "Lay them side by side."], ["Draw 2 bars in 4 equal parts.", "Shade 3 and 2. Compare."],
+                   "“Same size parts. 3 parts is more than 2 parts.”", [FBAR(4, 3), FBAR(4, 2)])),
+])

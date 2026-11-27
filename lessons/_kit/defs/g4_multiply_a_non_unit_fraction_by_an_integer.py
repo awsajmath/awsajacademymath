@@ -266,3 +266,5 @@ L["warm4_guides"] = [
                  "“Only 1 and 29 multiply to make 29.”", [{"k": "counters", "n": 29}, {"k": "array", "rows": 1, "cols": 29}])),
 ]
 for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g
+
+L["student_intro"] = "In this lesson we will multiply a fraction by a whole number. We write big answers as mixed numbers."

@@ -119,9 +119,9 @@ L["learn_guide"] = gd(intro="In this part we learn 3 words: perimeter, sides and
                       tier2="Lay a string around a book. Straighten it on a ruler: that length is the perimeter.")
 finish_warm(L, [
     wcalc("5 + 5 + 5 + 5 =", "20", "Add", "fluency"),
-    Wm(big("Double 35 = {B}"), "70", "Double 35 = ___", "Doubling", "last month"),
+    Wm(big("Double 30 = {B}"), "60", "Double 30 = ___", "Doubling", "last month"),
     Wm(f'Is 47 odd or even? Circle.{choices(["odd", "even"])}', "odd", "Is 47 odd or even?", "Odd and even", "last month"),
-    Wm(big("82 cm − 47 cm = {B} cm"), "35 cm", "82 cm − 47 cm = ___ cm", "Subtract lengths", "last week"),
+    Wm(big("82 cm − 40 cm = {B} cm"), "42 cm", "82 cm − 40 cm = ___ cm", "Subtract lengths", "last week"),
 ], "Counters for boxes 1 and 2; a hundred square for box 3; base 10 for box 4.")
 
 N = note
@@ -188,3 +188,84 @@ attach(L, {
           "Show an open shape to trace.", "Leaving it blank. Note it; trace an open shape together.", reveals="Uses the closed rule and the meaning of perimeter."),
     ],
 })
+
+L["student_intro"] = "In this lesson we will learn what perimeter is. Perimeter is the distance all the way around a shape."
+
+
+# ---- 27 Nov (new design): Visual / concrete support card on every problem; warm-up wording and tools (pre-loaded)
+from defs._yb34s import S, add_support, warm_guides, BUN, SHAPE, TILES
+from defs._yb34 import RULER, BAR_PW
+
+add_support(L, {
+    "prereq": [
+        S(["Put 6 counters in a ten frame and 6 in another.", "Fill the first frame: 10 and 2 more is 12."], ["Draw 2 rows of 6 dots.", "Count them all: 12."],
+          "“Double 6 is 12.”", [{"k": "tenframe", "count": 6, "count2": 6, "frames": 2}]),
+        S(["Hold a rectangle card.", "Run a finger along each side and count: 4."], ["Trace each side of a rectangle in a new color.", "Count the colors: 4."],
+          "“A side is a straight edge.”", [SHAPE("rectangle")]),
+        S(["Hold a pentagon card.", "Put a cube on each side. Count the cubes: 5."], ["Draw a pentagon.", "Number each side 1 to 5."],
+          "“A pentagon has 5 sides.”", [SHAPE("pentagon")]),
+    ],
+    "ido": [
+        S(["Make shape A and shape B with string on the table.", "Walk a toy car around each one.", "A has a gap: the car falls off."], ["Trace each shape with a finger.", "Circle the gap in A."],
+          "“Closed: you can go all the way around.”", [GRID(8, 4)]),
+        S(["Make a square with 4 straws of 2 cm.", "Lay the straws in a line and measure: 8 cm."], ["Draw the square. Write 2 cm on every side.", "Count on: 2, 4, 6, 8."],
+          "“Go all the way around. Add every side.”", [SHAPE("square"), RULER(0, 8, 10)]),
+        S(["Build the shape with 6 square tiles.", "Put a small counter on each edge of a tile on the outside.", "Count the counters: 10."], ["Put a dot on each square side along the thick edge.", "Count the dots: 10."],
+          "“Count the edge, not the squares inside.”", [TILES(3, 2), GRID(5, 4)]),
+    ],
+    "wedo": [
+        S(["Make the rectangle with straws of 5, 3, 5 and 3 cm.", "Lay them in a line and measure: 16 cm."], ["Trace each side and say it: 5, 3, 5, 3.", "Add: 5 + 5 = 10, 3 + 3 = 6, 16."],
+          "“Add all 4 sides.”", [SHAPE("rectangle"), RULER(0, 16, 20)]),
+        S(["Build the shape with 4 square tiles.", "Put a counter on each outside edge. Count: 10."], ["Put a dot on each square side on the edge.", "Corner squares have 2 or 3 dots."],
+          "“Count every side on the outside edge.”", [TILES(3, 2), GRID(5, 4)]),
+        S(["Make the 4 shapes with string.", "Walk a finger around each one. Stop at a gap."], ["Trace each shape.", "Put a cross on each gap. Circle the shapes with no cross."],
+          "“No gap: closed. It has a perimeter.”", [SHAPE("triangle"), SHAPE("pentagon")]),
+    ],
+    "youdo": [
+        S(["Make a square with 4 straws of 3 cm.", "Lay them in a line and measure: 12 cm."], ["Write 3 cm on every side.", "Count on: 3, 6, 9, 12."],
+          "“4 sides of 3 cm.”", [SHAPE("square"), RULER(0, 12, 15)]),
+        S(["Build a 2 by 2 square with tiles.", "Put a counter on each outside edge. Count: 8."], ["Put a dot on each square side on the edge.", "Count the dots: 8."],
+          "“Count the edge, not the inside.”", [TILES(2, 2), GRID(4, 4)]),
+        S(["Make the 3 shapes with string.", "Walk a finger around each. Which one has no gap?"], ["Trace each shape. Cross each gap.", "Circle the shape with no cross."],
+          "“Closed means no gaps.”", [SHAPE("pentagon"), SHAPE("triangle")]),
+        S(["Make the triangle with straws of 4, 3 and 5 cm.", "Lay them in a line and measure: 12 cm."], ["Trace each side and say it.", "Add: 4 + 3 + 5 = 12."],
+          "“A triangle has 3 sides. Add all 3.”", [SHAPE("right triangle"), RULER(0, 12, 15)]),
+        S(["Build a 4 by 2 rectangle with tiles.", "Put a counter on each outside edge. Count: 12."], ["Dot each square side on the edge.", "4 + 2 + 4 + 2 = 12."],
+          "“Count the top, the side, the bottom, the other side.”", [TILES(4, 2), GRID(6, 4)]),
+        S(["Build the shape with 6 tiles.", "Count the tiles: 6. Count the counters on the edge: 10."], ["Dot each square side on the edge: 10.", "6 is the inside, not the edge."],
+          "“Perimeter is the edge, not the inside.”", [TILES(3, 2), GRID(5, 4)]),
+        S(["Walk around a rectangle drawn on the floor.", "Say each side: 6, 4, 6, 4."], ["Draw the garden. Write 6 m and 4 m on all 4 sides.", "Add: 6 + 6 = 12, 4 + 4 = 8, 20."],
+          "“All the way around: 4 sides.”", [SHAPE("rectangle")]),
+        S(["Make a shape with 4 square tiles in a 2 by 2 block.", "Count the counters on the edge: 8."], ["Draw a 2 by 2 square on the grid.", "Dot each side on the edge: 8."],
+          "“A different shape can have the same perimeter.”", [TILES(2, 2), GRID(8, 4)]),
+    ],
+    "exit": [
+        S(["Make a square with 4 straws of 4 cm.", "Lay them in a line and measure: 16 cm."], ["Write 4 cm on every side.", "Count on: 4, 8, 12, 16."],
+          "“4 sides of 4 cm.”", [SHAPE("square"), RULER(0, 16, 20)]),
+        S(["Make an open shape with string.", "Walk a finger round: it stops at the gap."], ["Draw an open shape. Circle the gap."],
+          "“An open shape has a gap. You cannot go all the way around.”", [SHAPE("rectangle")]),
+    ],
+})
+
+warm_guides(L, [
+    dict(intro="In this box we add four 5s.", steps=["5 + 5 = 10.", "10 + 5 = 15.", "15 + 5 = 20."],
+         point="Count in 5s: 5, 10, 15, 20.", ell="Frame: “5 + 5 + 5 + 5 = 20.”", tier2="Hold up 4 hands. Count the fingers in 5s.",
+         watch="Writing 25 (counted 5 fives). Response: “How many 5s? Touch each one.”", tools=[{"k": "equalgroups", "groups": 4, "each": 5, "total": 20, "item": "counters"}],
+         support=S(["Make 4 groups of 5 counters.", "Count in 5s: 5, 10, 15, 20."], ["Draw 4 circles with 5 dots each.", "Count in 5s."],
+                   "“4 fives make 20.”", [{"k": "equalgroups", "groups": 4, "each": 5, "total": 20, "item": "counters"}])),
+    dict(intro="In this box we double 30.", steps=["30 is 3 tens.", "Double 3 tens is 6 tens.", "Write 60."],
+         point="Double 30 is 30 + 30 = 60.", ell="Frame: “Double 30 is 60.”", tier2="Lay out 3 rods, then 3 more rods.",
+         watch="Writing 6. Response: “6 what? 6 tens.”", tools=[BUN(60)],
+         support=S(["Lay out 3 rods. Lay out 3 more.", "Count in 10s: 60."], ["Draw 3 sticks and 3 more sticks.", "Count in 10s: 60."],
+                   "“3 tens and 3 tens is 6 tens.”", [BUN(60)])),
+    dict(intro="In this box we say if 47 is odd or even.", steps=["Look at the ones digit: 7.", "7 is odd.", "Circle odd."],
+         point="The ones digit tells odd or even: 7 is odd, so 47 is odd.", ell="Frame: “47 is odd.”", tier2="Make 7 counters in pairs. 1 is left over.",
+         watch="Circling even. Response: “Pair up 7 counters. Is one left over?”", tools=[{"k": "hundred", "multiples": 2}],
+         support=S(["Make 7 with counters in pairs.", "1 counter has no partner: odd."], ["Draw 7 dots in pairs.", "Circle the dot with no partner."],
+                   "“One left over means odd.”", [{"k": "counters", "n": 7, "rows": 2}])),
+    dict(intro="In this box we take away 4 tens.", steps=["Same unit: cm.", "8 tens take away 4 tens is 4 tens.", "The ones stay 2: 42 cm."],
+         point="82 − 40 = 42: only the tens change.", ell="Frame: “82 cm − 40 cm = 42 cm.”", tier2="Build 82 with base 10. Take away 4 rods.",
+         watch="Writing 78 (took 4 ones). Response: “40 is 4 tens.”", tools=[BUN(82), BAR_PW(82, [40, "?"], "cm")],
+         support=S(["Build 82 with rods and cubes.", "Take away 4 rods. Count: 42."], ["Draw 8 sticks and 2 dots.", "Cross out 4 sticks."],
+                   "“Only the tens change.”", [BUN(42)])),
+])

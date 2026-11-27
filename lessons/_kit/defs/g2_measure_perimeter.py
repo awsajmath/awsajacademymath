@@ -106,11 +106,11 @@ L["learn_guide"] = gd(intro="In this part we learn 3 words: measure, side and to
                       student="“I measured each side and added them.” Choral, partner, alone.",
                       tier2="Measure a real sticky note together: one side at a time, a tick on each.")
 finish_warm(L, [
-    wcalc("4 × 5 =", "20", "Multiply", "fluency"),
-    Wm(big("36 cm + 25 cm = {B} cm"), "61 cm", "36 cm + 25 cm = ___ cm", "Add lengths", "last week"),
-    Wm(big("4, 8, 12, {B}"), "16", "4, 8, 12, ___", "4 times table", "last month"),
+    wcalc("7 + 7 =", "14", "Doubles", "fluency"),
+    Wm(big("36 cm + 20 cm = {B} cm"), "56 cm", "36 cm + 20 cm = ___ cm", "Add lengths", "last week"),
+    Wm(big("5, 10, 15, {B}"), "20", "5, 10, 15, ___", "Count in 5s", "last month"),
     Wm(f'Is 63 odd or even? Circle.{choices(["odd", "even"])}', "odd", "Is 63 odd or even?", "Odd and even", "last month"),
-], "A 4 times table chart for boxes 1 and 3; base 10 for box 2; a hundred square for box 4.")
+], "A double ten frame for box 1; base 10 for box 2; a hundred square for boxes 3 and 4.")
 
 N = note
 attach(L, {
@@ -175,3 +175,80 @@ attach(L, {
           "Writing 16 or 12. Note it; reteach equal sides.", reveals="Works back from a perimeter to a side."),
     ],
 })
+
+L["student_intro"] = "In this lesson we will measure each side of a shape. We add the sides to find the perimeter."
+
+
+# ---- 27 Nov (new design): Visual / concrete support card on every problem; warm-up wording and tools (pre-loaded)
+from defs._yb34s import S, add_support, warm_guides, BUN, SHAPE, TILES
+from defs._yb34 import BAR_PW
+
+
+def rr(w, h, sq=False):
+    """support for reading the rulers of a w x h rectangle and adding the 4 sides."""
+    p = 2 * (w + h)
+    return S([f"Make the shape with straws or paper strips: {w}, {h}, {w}, {h} cm." if not sq else f"Make the square with 4 straws of {w} cm.",
+              f"Lay the 4 straws in a line on a ruler: {p} cm."],
+             ["Read each ruler from 0 to the end of the side.", "Write the length on every side. Add: " + " + ".join(str(x) for x in ([w, h, w, h])) + f" = {p}."],
+             "“Start at 0. Read the end. Add every side.”", [RULER(0, w, 10, "stick"), SHAPE("square" if sq else "rectangle")])
+
+
+add_support(L, {
+    "prereq": [
+        S(["Hold a square card.", "Put a cube on each side. Count: 4."], ["Draw a square. Number each side 1 to 4."], "“A square has 4 equal sides.”", [SHAPE("square")]),
+        S(["Build 22 twice with base 10.", "Count the tens: 4. Count the ones: 4. 44."], ["Draw 2 sticks and 2 dots, twice.", "Count all: 44."],
+          "“2 tens and 2 tens, 2 ones and 2 ones.”", [BUN(44)]),
+        S(["Put a pencil on a ruler. Line up the end with 0.", "Read the number at the other end."], ["Draw a ruler. Circle the 0.", "Draw an arrow from 0 to the end of the pencil."],
+          "“We start at 0, not 1.”", [RULER(0, 5, 10, "pencil")]),
+    ],
+    "ido": [rr(6, 4),
+            S(["Mark a 6 m square on the playground with cones.", "Walk around it: 6, 12, 18, 24 steps of 1 m."], ["Draw the square. Write 6 m on all 4 sides.", "Count on: 6, 12, 18, 24."],
+              "“4 equal sides of 6 m.”", [SHAPE("square"), BAR_PW("?", [6, 6, 6, 6], "m")])],
+    "wedo": [rr(5, 3),
+             S(["Line up 0 with one edge of the sticky note.", "Read the other edge. Do the next side.", "Add all 4 sides."], ["Draw the sticky note. Write each side you measure.", "Add the 4 sides."],
+               "“Measure each side, then add them all.”", [RULER(0, 8, 15, "stick"), SHAPE("square")]),
+             S(["Cut a paper rectangle. Fold it so the top meets the bottom.", "They match: the same length."], ["Draw a rectangle. Mark the top and bottom with the same tick.", "8 and 6 cannot both be right."],
+               "“Opposite sides of a rectangle are equal.”", [SHAPE("rectangle")]),
+             S(["Make a square with 4 straws of 4 cm.", "Lay them in a line on a ruler: 16 cm."], ["Draw the square. Write 4 cm on each side.", "Count on: 4, 8, 12, 16."],
+               "“4 sides of 4 cm.”", [SHAPE("square"), RULER(0, 16, 20, "stick")])],
+    "youdo": [rr(4, 2), rr(3, 3, sq=True),
+              S(["Lay straws of 7, 3, 7 and 3 cm end to end.", "Measure them all: 20 cm."], ["Pair the 7s and the 3s.", "7 + 7 = 14, 3 + 3 = 6, 14 + 6 = 20."],
+                "“Add pairs: 7 and 7, 3 and 3.”", [BAR_PW("?", [7, 3, 7, 3])]),
+              S(["Make the rectangle with strips of 8, 5, 8 and 5 cm.", "Lay the strips end to end on a ruler: 26 cm."], ["Draw the rectangle on the grid. Label all 4 sides.", "8 + 8 = 16, 5 + 5 = 10, 26."],
+                "“Draw it. Label every side. Add.”", [SHAPE("rectangle"), BAR_PW("?", [8, 5, 8, 5], "cm")]),
+              S(["Line up 0 with one end of the eraser.", "Measure the length, then the width.", "Add length + width + length + width."], ["Draw the eraser. Write the length and width on all 4 sides.", "Add the 4 sides."],
+                "“Opposite sides are equal. Add all 4.”", [RULER(0, 6, 10, "stick"), SHAPE("rectangle")]),
+              S(["Row 1: make a square with 4 straws of 5 cm. Measure: 20 cm.", "Row 2: make 6, 2, 6, 2 cm. Measure: 16 cm."], ["Draw each shape. Label every side.", "Add the sides. Compare with the sentence."],
+                "“Add all 4 sides, not 2.”", [SHAPE("square"), SHAPE("rectangle")]),
+              S(["Take 12 cubes. Share them into 4 equal sides.", "Each side gets 3 cubes."], ["Draw a 3 by 3 square on the grid.", "Count the edge: 3 + 3 + 3 + 3 = 12."],
+                "“4 equal sides make 12. Each side is 3.”", [{"k": "equalgroups", "groups": 4, "each": 3, "total": 12, "item": "cm"}, GRID(8, 5)]),
+              S(["Take a 12 cm piece of string. Make a rectangle with it.", "Measure the sides. Make a different one."], ["Draw a 1 by 5 rectangle on the grid. Count the edge: 12.", "Then draw 2 by 4."],
+                "“Long side + short side = 6, because half of 12 is 6.”", [TILES(5, 1), TILES(4, 2), GRID(10, 6)]),
+              ],
+    "exit": [rr(5, 2),
+             S(["Take 16 cubes. Share them into 4 equal sides.", "Each side gets 4 cubes."], ["Draw a square. Write ? on each side.", "? + ? + ? + ? = 16. Try 4."],
+               "“4 equal sides make 16. Each side is 4 cm.”", [{"k": "equalgroups", "groups": 4, "each": 4, "total": 16, "item": "cm"}, SHAPE("square")])],
+})
+
+warm_guides(L, [
+    dict(intro="In this box we double 7.", steps=["7 + 7.", "Make 10: 7 + 3 = 10.", "4 more: 14."],
+         point="Double 7 is 7 + 7 = 14.", ell="Frame: “7 + 7 = 14.”", tier2="Put 7 counters in each ten frame.",
+         watch="Writing 77 or 13. Response: “Show 7 and 7. Count them.”", tools=[{"k": "tenframe", "count": 7, "count2": 7, "frames": 2}],
+         support=S(["Put 7 counters in each ten frame.", "Move 3 to fill the first frame: 10 and 4."], ["Draw 2 ten frames with 7 dots each.", "Count: 10 and 4 is 14."],
+                   "“7 and 7 is 14.”", [{"k": "tenframe", "count": 7, "count2": 7, "frames": 2}])),
+    dict(intro="In this box we add 2 lengths.", steps=["Same unit: cm.", "Add 2 tens to 36: 56.", "Write 56 cm."],
+         point="Both lengths are cm, so we add: 36 + 20 = 56 cm.", ell="Frame: “36 cm + 20 cm = 56 cm.”", tier2="Build 36 with base 10. Add 2 rods.",
+         watch="Writing 38 (added 2 ones). Response: “20 is 2 tens.”", tools=[BUN(36), BAR_PW("?", [36, 20], "cm")],
+         support=S(["Lay a 36 cm strip and a 20 cm strip end to end.", "Measure the whole: 56 cm."], ["Draw 2 bars end to end.", "Count on in 10s from 36: 46, 56."],
+                   "“Same unit. Add the tens.”", [BAR_PW("?", [36, 20], "cm")])),
+    dict(intro="In this box we count in 5s.", steps=["Say 5, 10, 15.", "Add 5 more.", "Write 20."],
+         point="Counting in 5s: each number is 5 more.", ell="Frame: “After 15 comes 20.”", tier2="Count fingers on hands in 5s.",
+         watch="Writing 16. Response: “We count in 5s, not 1s.”", tools=[{"k": "hundred", "multiples": 5}],
+         support=S(["Hold up hands one at a time.", "Count the fingers in 5s: 5, 10, 15, 20."], ["Shade 5, 10, 15 on a hundred square.", "Find the next shaded number."],
+                   "“5 more each time.”", [{"k": "hundred", "multiples": 5}])),
+    dict(intro="In this box we say if 63 is odd or even.", steps=["Look at the ones digit: 3.", "3 is odd.", "Circle odd."],
+         point="The ones digit tells odd or even: 3 is odd, so 63 is odd.", ell="Frame: “63 is odd.”", tier2="Make 3 counters in pairs. 1 is left over.",
+         watch="Circling even (looking at the 6). Response: “Look at the ones digit.”", tools=[{"k": "hundred", "multiples": 2}],
+         support=S(["Make 3 with counters in pairs.", "1 counter has no partner: odd."], ["Draw 3 dots in pairs.", "Circle the dot with no partner."],
+                   "“One left over means odd.”", [{"k": "counters", "n": 3, "rows": 2}])),
+])

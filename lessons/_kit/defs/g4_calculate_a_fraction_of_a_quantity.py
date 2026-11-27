@@ -269,3 +269,5 @@ L["warm4_guides"] = [
                      {"k": "numberline", "from": 400, "to": 800, "step": 50, "open": True, "jumps": [[426, 726, "+300"], [726, 776, "+50"], [776, 783, "+7"]]}])),
 ]
 for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g
+
+L["student_intro"] = "In this lesson we will find a fraction of an amount. We divide by the denominator, then multiply by the numerator."
