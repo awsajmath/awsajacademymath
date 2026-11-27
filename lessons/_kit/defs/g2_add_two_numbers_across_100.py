@@ -325,3 +325,84 @@ close_gaps(L, {
          watch="Writing 3 (counts coins). Response: “What is each coin worth?”", tools=[{"k": "coins", "coins": [25, 10, 5]}],
          support=S(["Use play coins: 25, 10, 5.", "Count on: 25, 35, 40."], ["Draw the coins. Write the total under each one."], "“Count the value.”", [{"k": "coins", "coins": [25, 10, 5]}])),
 ])
+
+# ---------- best tools (best-tools wave G2; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------
+# Base-ten blocks exchange first, then the column method it explains, then the place value chart.
+from lessons import set_best, set_support_tools  # noqa: E402
+set_best(L, {
+    "warm": [
+        [{"k": "bundles", "tens": 13, "ones": 0}, {"k": "base10", "a": 90, "b": 40, "op": "+"}, {"k": "pvchart", "digits": 130}],
+        [{"k": "array", "rows": 5, "cols": 6, "showTotal": True}, {"k": "equalgroups", "groups": 6, "each": 5, "total": 30}, {"k": "grid", "cols": 6, "rows": 5}],
+        [{"k": "shapes2d", "shape": "triangle", "show": ["vertices"]}, {"k": "geoboard", "size": 5, "shapes": [[[0, 0], [4, 0], [2, 3]]], "show": ["sides"]}, {"k": "dots"}],
+        [{"k": "coins", "coins": [25, 10, 5]}, {"k": "numberline", "from": 25, "to": 40, "step": 5, "labels": [25, 35, 40], "jumps": [[25, 35, "+10"], [35, 40, "+5"]]}],
+    ],
+    "prereq": [
+        [{"k": "base10", "a": 130, "op": "show"}, {"k": "pvchart", "digits": 130}, {"k": "bundles", "tens": 13, "ones": 0}],
+        [{"k": "base10", "a": 130, "op": "show"}, {"k": "pvchart", "digits": 130}],
+        [{"k": "base10", "a": 156, "b": 128, "op": "+"}, {"k": "column", "op": "+", "a": 156, "b": 128}, {"k": "pvchart", "digits": 156}],
+    ],
+    "ido": [
+        [{"k": "base10", "a": 243, "b": 172, "op": "+"}, {"k": "column", "op": "+", "a": 243, "b": 172}, {"k": "pvchart", "digits": 243}],
+        [{"k": "base10", "a": 371, "b": 263, "op": "+"}, {"k": "column", "op": "+", "a": 371, "b": 263}, {"k": "pvchart", "digits": 371}],
+    ],
+    "wedo": [
+        [{"k": "pvchart", "digits": 254}, {"k": "base10", "a": 254, "b": 162, "op": "+"}, {"k": "column", "op": "+", "a": 254, "b": 162}],
+        [{"k": "base10", "a": 365, "op": "show"}, {"k": "column", "op": "+", "a": 438, "b": 245, "mode": "steps"}, {"k": "pvchart", "digits": 365}],
+        [{"k": "base10", "a": 637, "b": 295, "op": "+"}, {"k": "column", "op": "+", "a": 637, "b": 295}, {"k": "pvchart", "digits": 637}],
+        [{"k": "base10", "a": 346, "b": 281, "op": "+"}, {"k": "column", "op": "+", "a": 346, "b": 281}, {"k": "pvchart", "digits": 346}],
+        [{"k": "base10", "a": 257, "b": 161, "op": "+"}, {"k": "column", "op": "+", "a": 257, "b": 161}, {"k": "pvchart", "digits": 257}],
+    ],
+    "youdo": [
+        [{"k": "column", "op": "+", "a": 281, "b": 436}, {"k": "base10", "a": 281, "b": 436, "op": "+"}, {"k": "pvchart", "digits": 281}],
+        [{"k": "pvchart", "digits": 187}, {"k": "base10", "a": 187, "b": 471, "op": "+"}, {"k": "column", "op": "+", "a": 187, "b": 471}],
+        [{"k": "base10", "a": 392, "b": 144, "op": "+"}, {"k": "column", "op": "+", "a": 392, "b": 144}, {"k": "pvchart", "digits": 392}],
+        [{"k": "base10", "a": 248, "b": 390, "op": "+"}, {"k": "column", "op": "+", "a": 248, "b": 390}, {"k": "pvchart", "digits": 248}],
+        [{"k": "base10", "a": 345, "b": 258, "op": "+"}, {"k": "column", "op": "+", "a": 345, "b": 258}, {"k": "pvchart", "digits": 345}],
+        [{"k": "base10", "a": 482, "op": "show"}, {"k": "column", "op": "+", "a": 134, "b": 209, "mode": "steps"}, {"k": "pvchart", "digits": 482}],
+        [{"k": "base10", "a": 466, "b": 253, "op": "+"}, {"k": "column", "op": "+", "a": 466, "b": 253}, {"k": "pvchart", "digits": 466}],
+        [{"k": "base10", "a": 277, "b": 114, "op": "+"}, {"k": "column", "op": "+", "a": 277, "b": 114}, {"k": "pvchart", "digits": 277}],
+    ],
+    "exit": [
+        [{"k": "base10", "a": 284, "b": 135, "op": "+"}, {"k": "column", "op": "+", "a": 284, "b": 135}, {"k": "pvchart", "digits": 284}],
+        [{"k": "base10", "a": 245, "b": 356, "op": "+"}, {"k": "column", "op": "+", "a": 245, "b": 356}, {"k": "pvchart", "digits": 245}],
+    ],
+})
+# the Visual / concrete support card's own tools: (concrete_tool, visual_tool) per problem
+set_support_tools(L, {
+    "warm": [
+        ([{"k": "base10", "a": 90, "b": 40, "op": "+"}, {"k": "pvchart", "digits": 90}], {"k": "bundles", "tens": 13, "ones": 0}),
+        ({"k": "equalgroups", "groups": 6, "each": 5, "total": 30}, {"k": "array", "rows": 5, "cols": 6, "showTotal": True}),
+        ({"k": "shapes2d", "shape": "triangle", "show": ["vertices"]}, {"k": "dots"}),
+        ({"k": "coins", "coins": [25, 10, 5]}, {"k": "numberline", "from": 25, "to": 40, "step": 5, "labels": [25, 35, 40], "jumps": [[25, 35, "+10"], [35, 40, "+5"]]}),
+    ],
+    "prereq": [
+        ([{"k": "base10", "a": 130, "op": "show"}, {"k": "pvchart", "digits": 130}], {"k": "bundles", "tens": 13, "ones": 0}),
+        ([{"k": "base10", "a": 130, "op": "show"}, {"k": "pvchart", "digits": 130}], {"k": "pvchart", "digits": 130}),
+        ([{"k": "base10", "a": 156, "b": 128, "op": "+"}, {"k": "pvchart", "digits": 156}], {"k": "pvchart", "digits": 156}),
+    ],
+    "ido": [
+        ([{"k": "base10", "a": 243, "b": 172, "op": "+"}, {"k": "pvchart", "digits": 243}], {"k": "pvchart", "digits": 243}),
+        ([{"k": "base10", "a": 371, "b": 263, "op": "+"}, {"k": "pvchart", "digits": 371}], {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [371, 263], "unit": "points"}),
+    ],
+    "wedo": [
+        ([{"k": "base10", "a": 254, "b": 162, "op": "+"}, {"k": "pvchart", "digits": 254}], {"k": "pvchart", "digits": 254}),
+        ({"k": "pvchart", "digits": 365}, {"k": "column", "op": "+", "a": 438, "b": 245, "mode": "steps"}),
+        ([{"k": "base10", "a": 637, "b": 295, "op": "+"}, {"k": "pvchart", "digits": 637}], {"k": "column", "op": "+", "a": 637, "b": 295}),
+        ([{"k": "base10", "a": 346, "b": 281, "op": "+"}, {"k": "pvchart", "digits": 346}], {"k": "column", "op": "+", "a": 346, "b": 281}),
+        ([{"k": "base10", "a": 257, "b": 161, "op": "+"}, {"k": "pvchart", "digits": 257}], {"k": "column", "op": "+", "a": 257, "b": 161}),
+    ],
+    "youdo": [
+        ([{"k": "base10", "a": 281, "b": 436, "op": "+"}, {"k": "pvchart", "digits": 281}], {"k": "pvchart", "digits": 281}),
+        ([{"k": "base10", "a": 187, "b": 471, "op": "+"}, {"k": "pvchart", "digits": 187}], {"k": "pvchart", "digits": 187}),
+        ([{"k": "base10", "a": 392, "b": 144, "op": "+"}, {"k": "pvchart", "digits": 392}], {"k": "pvchart", "digits": 392}),
+        ([{"k": "base10", "a": 248, "b": 390, "op": "+"}, {"k": "pvchart", "digits": 248}], {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [248, 390], "unit": "stickers"}),
+        ([{"k": "base10", "a": 345, "b": 258, "op": "+"}, {"k": "pvchart", "digits": 345}], {"k": "column", "op": "+", "a": 345, "b": 258}),
+        ({"k": "pvchart", "digits": 482}, {"k": "column", "op": "+", "a": 134, "b": 209, "mode": "steps"}),
+        ([{"k": "base10", "a": 466, "b": 253, "op": "+"}, {"k": "pvchart", "digits": 466}], {"k": "column", "op": "+", "a": 466, "b": 253}),
+        ([{"k": "base10", "a": 277, "b": 114, "op": "+"}, {"k": "pvchart", "digits": 277}], {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [277, 114], "answer": 391}),
+    ],
+    "exit": [
+        ([{"k": "base10", "a": 284, "b": 135, "op": "+"}, {"k": "pvchart", "digits": 284}], {"k": "pvchart", "digits": 284}),
+        ([{"k": "base10", "a": 245, "b": 356, "op": "+"}, {"k": "pvchart", "digits": 245}], {"k": "column", "op": "+", "a": 245, "b": 356, "mode": "steps"}),
+    ],
+})
