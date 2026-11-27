@@ -258,3 +258,52 @@ L["warm4_guides"] = [
         support=_S(["Put a feather and a brick on a balance.", "Watch which side goes down: the brick."], ["Point to the low side of the balance.", "Circle what is on it."],
                    "“The heavier side goes down.”", [{"k": "scale", "mode": "balance", "left": ["leaf"], "right": ["cube", "cube", "cube"]}])),
 ]
+
+
+# ---------- best tools (handoff/team/BESTTOOLS.md, Tim 27 Nov): each problem's 2-3 best tools, ranked, pre-loaded with its
+# values (rank 1 = the lesson's own model, then the bridge, then another view), and the support card's concrete / visual tools
+from lessons import set_best, set_support_tools  # noqa: E402
+from defs import _bpka as b  # noqa: E402
+_M = lambda w, p, **k: b.MAT(w, p, kind=k.pop("kind", "beanbag"), **k)
+_P = lambda w, p, **k: b.PW(w, p, **k)
+_DL = lambda w, p: b.DC(w, "line", parts=list(p))
+set_best(L, {
+    "warm": [
+        [b.NT(1, 5, marker=4, hide=[5]), b.FG(4), b.NC(1, 5, hide=[5])],
+        [b.CM(4, "ball", "line"), b.OB("ball", 4, "red"), b.NC(3, 5)],
+        [b.S2("triangle", "circle", "right triangle", show=["vertices"], hide=True), b.HUNT(["plate", "clock", "pizza slice"], ["circle"], mode="2d", ask="circle")],
+        [b.BAL(["leaf"], ["cube", "cube", "cube"]), b.BAL(["leaf"], ["cube"])],
+    ],
+    "prereq": [
+        [b.FV(3, 2), b.DC(5, "frame", parts=[3, 2]), _P(5, [3, 2])],
+        [b.CM(4, "beanbag", "line"), b.CN(4, color="red"), b.FG(4)],
+    ],
+    "ido": [
+        [_M(5, [3, 2]), _P(5, [3, 2]), b.FV(3, 2)],
+        [_M(5, [4, 1]), _P(5, [4, 1]), b.FV(4, 1)],
+    ],
+    "wedo": [
+        [_M(4, [2, 2]), _P(4, [2, 2]), b.FV(2, 2)],
+        [_M(3, [1, 2]), _P(3, [1, 2]), b.FV(1, 2)],
+        [_M(5, [5, 0]), _P(5, [5, 0]), b.FV(5)],
+        [_M(5, [3, 2], kind="teddy", hide="part"), _P(5, [3, "?"], answers=[2]), b.FG(5)],
+    ],
+    "youdo": [
+        [_P(4, [3, 1]), _M(4, [3, 1], start="parts"), b.FV(3, 1)],
+        [_P(3, [1, 2]), _M(3, [1, 2], start="parts"), b.FV(1, 2)],
+        [b.CT(2, 2), _P(4, [2, 2]), b.FV(2, 2)],
+        [b.FV(2), _P(5, [2, "?"], answers=[3]), _M(5, [2, 3], hide="part")],
+    ],
+    "exit": [
+        [_P(5, [1, "?"], answers=[4]), b.FG(5), _M(5, [1, 4], hide="part")],
+    ],
+})
+set_support_tools(L, {
+    "warm": [(b.FG(4), b.NT(1, 5, marker=4, hide=[5])), (b.CN(4, color="red"), b.NC(3, 5)), (b.PB(["triangle"]), b.S2("triangle", "circle", "right triangle", show=["vertices"])),
+             (b.BAL(["leaf"], ["cube", "cube", "cube"]), b.BAL(["leaf"], ["cube", "cube", "cube"]))],
+    "prereq": [(b.FV(3, 2), b.DC(5, "frame", parts=[3, 2])), (b.CM(4, "beanbag", "line"), b.FG(4))],
+    "ido": [(_M(5, [3, 2]), _DL(5, [3, 2])), (_M(5, [4, 1]), _DL(5, [4, 1]))],
+    "wedo": [(_M(4, [2, 2]), _DL(4, [2, 2])), (_M(3, [1, 2]), _DL(3, [1, 2])), (_M(5, [5, 0]), _DL(5, [5, 0])), (_M(5, [3, 2], kind="teddy", hide="part"), b.FG(5))],
+    "youdo": [(_M(4, [3, 1]), _DL(4, [3, 1])), (_M(3, [1, 2]), _DL(3, [1, 2])), (b.CT(2, 2), [_P(4, [2, 2]), _P(4, [1, 3])]), (b.FV(2), _P(5, [2, "?"], answers=[3]))],
+    "exit": [(b.FG(5), _P(5, [1, "?"], answers=[4]))],
+})

@@ -482,7 +482,7 @@ P('paperfold', 'Paper folding (strips and squares)', 25, 700, '1-5', '1.G.A.3, 2
   'the creases become the tick marks), count the folds (n - 1) and the parts (n). Square mode folds columns one way and '
   'rows the other way and shades each in its own color, so the double-shaded overlap is a fraction of a fraction '
   '(2/3 x 4/5 = 8/15). The same moves the class did with real paper, slowed down and kept on the board.',
-  'shape ("strip"|"square"), parts (n) or folds (["half", "half"]), shade (parts), cols, rows, shadeCols, shadeRows (square mode), line (true: lay the strip on a 0 to 1 number line)',
+  'shape ("strip"|"square"|"rectangle"), parts (n) or folds (["half", "half"]; "diagonal" folds corner to corner), cut (true: cut on the folds into loose pieces), shade (parts), cols, rows, shadeCols, shadeRows (square mode), line (true: lay the strip on a 0 to 1 number line)',
   {'shape': 'strip', 'parts': 4, 'shade': 3, 'line': True},
   'Real paper folded in class -> the same fold on screen (creases -> ticks, overlap -> product) -> the fraction written.',
   near='fractionbar, numberline (den), grid')
@@ -588,10 +588,21 @@ P('sequence', 'Sequence cards (first, then, next; day and night)', 36, 100, 'PK-
   '(first, then, next, last). Sets: growing plant, getting dressed, making a sandwich, the school day, morning / afternoon / '
   'night, day and night sky, before and after. A "which comes first?" mode shows 2 cards to choose from. Builds the '
   'language of order and time before clocks.',
-  'set ("plant"|"dressing"|"sandwich"|"school day"|"day and night"|"morning-night"), cards (number of cards, 2-5), ask ("first"|"next"|"last"|"day"|"night"), order ("shuffle")',
+  'set ("plant"|"egg to chick"|"dressing"|"sandwich"|"school day"|"house to school"|"day and night"|"morning-night"), cards (number of cards, 2-5), ask ("first"|"next"|"last"|"day"|"night"), order ("shuffle")',
   {'set': 'plant', 'cards': 3, 'order': 'shuffle', 'ask': 'first'},
   'Acting out a routine and ordering real photos -> dragging the cards into order -> telling it with first, then, next.',
   near='numcards (order), clock, calendar')
+P('shapepicture', 'Shape pictures (copy, make, spot the difference)', 37, 120, 'PK-1', 'K.G.B.6, K.G.A.1, 1.G.A.2',
+  'A picture made of shapes (dog, house, rocket, boat, flower) beside a mat of the same loose shapes: copy it (same shape, same place, same turn), build on its outline, or spot the difference.',
+  'Model on the left, workspace on the right (or the model as a faint outline to build on). Shapes snap when they match '
+  'the model\'s shape, place and turn; a ✓ appears on each matched shape. Modes: copy (empty mat), outline (build on top), '
+  'spot ("Is my copy the same?": one shape missing, turned or swapped, tap it), missing (draw or drag the missing shape), '
+  'describe (tap a shape: "the triangle is above the square"). Teaches shape names, position words and turning in one place, '
+  'between real shape tiles and drawing a shape picture.',
+  'picture ("dog"|"house"|"rocket"|"boat"|"flower"|"car"|"tree" or a list of shapes [{name, x, y, rotate, color}]), mode ("copy"|"outline"|"spot"|"missing"|"describe"), diff ({shape, kind: "turned"|"missing"|"swapped"}), colors (true: match colors too)',
+  {'picture': 'house', 'mode': 'copy'},
+  'Putting real shape tiles on a printed picture -> dragging shapes to copy on screen -> drawing the shape picture and describing it.',
+  near='patternblocks (outline), tangram, shapes2d, geoboard (planned, copy)')
 
 # build priority = rank by estimated use (ties: the order above); best_tools_report.py gives the real counts
 for _i, _t in enumerate(sorted(PLANNED.values(), key=lambda t: (-t['est_problems'], t['priority']))): _t['priority'] = _i + 1

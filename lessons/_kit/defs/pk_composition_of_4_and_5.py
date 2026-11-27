@@ -249,3 +249,35 @@ L["warm4_guides"] = [
           support=_S(["Fill a cup with water to the top: full.", "Pour it all out: empty."], ["Point to the water in each cup.", "No water: empty. Circle it."],
                      "“Full is to the top. Empty has nothing in it.”", [{"k": "jug", "scale": False, "jugs": [1, 0]}])),
 ]
+
+
+# ---------- best tools (handoff/team/BESTTOOLS.md, Tim 27 Nov): each problem's 2-3 best tools, ranked, pre-loaded with its
+# values (rank 1 = the lesson's own model, then the bridge, then another view), and the support card's concrete / visual tools
+from lessons import set_best, set_support_tools  # noqa: E402
+from defs import _bpka as b  # noqa: E402
+_F = "frog"
+set_best(L, {
+    "warm": [
+        [b.NT(1, 5, marker=3, hide=[4]), b.CT(1, 2, 3, 4), b.FG(3)],
+        [b.S2("triangle", "circle", {"name": "triangle", "rotate": 180}, show=["vertices"]), b.PB(["triangle"]), b.GB([[[0, 0], [4, 0], [2, 3]]], show=["sides"])],
+        [b.POS("teddy"), b.PS("table", [["cat", "on", "box"]], ask="on")],
+        [b.JUG(1, 0), b.POUR(["cup", "cup"], [1, 0], ask="empty")],
+    ],
+    "prereq": [
+        [b.CM(5, "frog", "scatter"), b.CN(5, color="red"), b.FV(5)],
+        [b.FD(4, "dice"), b.DC(4, flash=2), b.NC(3, 5)],
+    ],
+    "ido": [b.PWB(5, 4, _F), b.PWB(5, 3, _F)],
+    "wedo": [b.PWB(5, 0, _F), b.PWB(5, 1, _F), b.PWB(4, 3, _F), [b.CT(2, 2), b.PW(4, [2, 2]), b.MAT(4, [2, 2], kind="cube")]],
+    "youdo": [b.PWB(4, 1, _F, q=True), b.PWB(4, 2, _F, q=True), b.PWB(5, 3), b.PWB(4, 1, "apple", q=True)],
+    "exit": [b.PWB(5, 2, _F, q=True)],
+})
+set_support_tools(L, {
+    "warm": [(b.CT(1, 2, 3, 4), b.NT(1, 5, marker=3, hide=[4])), (b.PB(["triangle"]), b.S2("triangle", "circle", {"name": "triangle", "rotate": 180}, show=["vertices"])),
+             (b.PS("table", [["cat", "on", "box"], ["cat", "in", "box"]], ask="on"), b.POS("teddy")), (b.POUR(["cup"], [1], ask="empty"), b.JUG(1, 0))],
+    "prereq": [(b.CM(5, "frog", "scatter"), b.FV(5)), (b.FD(4, "dice"), b.NC(3, 5))],
+    "ido": [b.PWS(5, 4, _F), b.PWS(5, 3, _F)],
+    "wedo": [b.PWS(5, 0, _F), b.PWS(5, 1, _F), b.PWS(4, 3, _F), (b.CT(2, 2), b.PW(4, [2, 2]))],
+    "youdo": [b.PWS(4, 1, _F), b.PWS(4, 2, _F), b.PWS(5, 3), b.PWS(4, 1, "apple")],
+    "exit": [b.PWS(5, 2, _F)],
+})

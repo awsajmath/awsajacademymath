@@ -1,7 +1,7 @@
 """Short tool-setup builders for the PK best-tools wave (set_best / set_support_tools blocks at the end of PK defs).
 Each returns one tool setup dict for lessons/_kit/tools_catalog.py (built and planned keys). Brief:
 handoff/team/BESTTOOLS.md (PK and K section). Planned keys here: countmat, flashdots, storymat, matchline, numeralwrite,
-partmat, equationbalance, geoboard, partition, sharemat, pour, placescene."""
+partmat, equationbalance, geoboard, partition, sharemat, pour, placescene, shapehunt, sequence, shapepicture."""
 
 
 def _d(k, **kw):
@@ -98,6 +98,47 @@ def GMAP(**k): return _d("gridmap", **k)
 def TALLY(cats, counts, **k): return _d("tally", cats=list(cats), counts=list(counts), **k)
 
 
+def PWB(w, a, kind=None, q=False, third=None):
+    """best row for a part-whole problem (whole w, known part a): the part-whole mat with counters (planned partmat),
+    the drawn part-whole model, then a five / ten frame in 2 colors; q=True: the other part is the unknown."""
+    c = w - a
+    mat = MAT(w, [a, c], kind=kind, **({"hide": "part"} if q else {}))
+    pw = PW(w, [a, "?"], answer=c) if q else PW(w, [a, c])
+    return [mat, pw, third or TF(a, c, five=True if w <= 5 else None)]
+
+
+def PATB(pattern, repeats=2, blanks=1, items="colors", mistake=None, colors=("red", "blue", "yellow", "green")):
+    """best row for a repeating pattern: the pattern maker as on the page, the same rule in another medium (colors <->
+    shapes / objects: the rule is what repeats, not the things), and real cubes in those colors to build it."""
+    alt = "shapes" if items != "shapes" else "colors"
+    cubes = OBI(*[("cube", pattern.count(L) * max(1, repeats), colors[i]) for i, L in enumerate(sorted(set(pattern)))])
+    return [PAT(pattern, items=items, repeats=repeats, blanks=blanks, mistake=mistake), PAT(pattern, items=alt, repeats=repeats, blanks=blanks), cubes]
+
+
+def PATS(pattern, repeats=2, blanks=1, items="colors", mistake=None, colors=("red", "blue", "yellow", "green")):
+    """support pair for a pattern card: real cubes / objects in the pattern's colors (concrete), the pattern drawn (visual)."""
+    cubes = OBI(*[("cube", pattern.count(L) * max(1, repeats), colors[i]) for i, L in enumerate(sorted(set(pattern)))])
+    return (cubes, PAT(pattern, items=items, repeats=repeats, blanks=blanks, mistake=mistake))
+
+
+def note_tools(L, sec, i=None):
+    """the tool setups already in a problem's note (its gtools row, not the support card's): ("warm", 0) or ("ido", 1)."""
+    import re, json, html
+    import tools_catalog as TC
+    if sec == "warm":
+        W = L.get("warm4") or []; wg = list(L.get("warm4_guides") or [])
+        g = (W[i].get("guide") if isinstance(W[i], dict) else "") or (wg[i] if i < len(wg) else "")
+    else:
+        g = L[sec][i].get("guide", "")
+    m = TC.GTOOLS_RE.search(TC.GSUP_RE.sub("", str(g or "")))
+    return json.loads(html.unescape(m.group(1))) if m else []
+
+
+def PWS(w, a, kind=None):
+    """support pair for a part-whole card: counters on the mat (concrete), dots in a frame in 2 colors (visual)."""
+    return (MAT(w, [a, w - a], kind=kind), DC(w, "frame", parts=[a, w - a]))
+
+
 # ---------------------------------------------------------------- planned (coming soon chips; setup keys from the catalogue)
 def CM(n, kind=None, layout=None, **k):
     """countmat: tap each object once to count it (one-to-one + how many)."""
@@ -159,6 +200,11 @@ def HUNT(objects, shapes=None, mode="3d", ask=None, **k):
 def SEQ(set_, cards=None, ask=None, order="shuffle"):
     """sequence (planned): order picture cards (first, then, next; day and night)."""
     return _d("sequence", set=set_, cards=cards, ask=ask, order=order)
+
+
+def SP(picture, mode="copy", **k):
+    """shapepicture (planned): copy / build / spot the difference in a picture made of shapes."""
+    return _d("shapepicture", picture=picture, mode=mode, **k)
 
 
 def PS(scene, items=None, ask=None, hide=True, **k):

@@ -275,3 +275,36 @@ L["warm4_guides"] = [
           support=_S(["Hold a real rectangle, triangle and circle.", "Count the sides of each with a finger."], ["Number the sides in the picture: 1, 2, 3, 4.", "4 sides: the rectangle."],
                      "“4 sides, 4 corners: a rectangle.”", [{"k": "shapes2d", "shapes": ["triangle", "rectangle", "circle"], "show": ["sides"]}])),
 ]
+
+
+# ---------- best tools (handoff/team/BESTTOOLS.md, Tim 27 Nov): each problem's 2-3 best tools, ranked, pre-loaded with its
+# values (rank 1 = the lesson's own model, then the bridge, then another view), and the support card's concrete / visual tools
+from lessons import set_best, set_support_tools  # noqa: E402
+from defs import _bpka as b  # noqa: E402
+_SB = lambda w, a, s=2: [b.FD(w, "random", s, parts=[a, w - a]), b.DC(w, "frame", parts=[a, w - a], flash=s), b.PW(w, [a, w - a])]
+_SS = lambda w, a, s=2: (b.DC(w, "frame", parts=[a, w - a], flash=s), b.PW(w, [a, w - a]))
+set_best(L, {
+    "warm": [
+        [b.CM(4, "counter", "array"), b.DC(4, "dice"), b.CN(4, rows=2, color="yellow")],
+        [b.DI(3, 3, doubles=True), b.FG(6), b.DC(6, "dice", parts=[3, 3])],
+        [b.TF(6), b.NT(1, 10, marker=6, hide=[5]), b.FG(6)],
+        [b.S2("triangle", "rectangle", "circle", show=["sides"], hide=True), b.GB([[[0, 0], [4, 0], [4, 2], [0, 2]]], show=["sides"])],
+    ],
+    "prereq": [
+        [b.FD(5, "dice", 2), b.DC(5, "dice", flash=2), b.DI(5)],
+        [b.MAT(5, [2, 3], start="parts"), b.PW(5, [2, 3]), b.DC(5, "frame", parts=[2, 3])],
+    ],
+    "ido": [_SB(6, 4), _SB(6, 3)],
+    "wedo": [_SB(8, 2), _SB(8, 5), _SB(7, 5), _SB(7, 4)],
+    "youdo": [_SB(6, 5), _SB(6, 4), [b.DC(7, "frame", parts=[4, 3]), b.PW(7, [4, 3]), b.TF(4, 3)], [b.FD(8, "random", 2, parts=[4, 4]), b.DC(8, "frame", parts=[4, 4]), b.DC(7, "frame", parts=[4, 3])]],
+    "exit": [[b.FD(7, "random", 2, parts=[6, 1]), b.DC(7, "frame", parts=[6, 1], flash=2), b.PW(7, [4, 3])]],
+})
+set_support_tools(L, {
+    "warm": [(b.CN(4, rows=2, color="yellow"), b.DC(4, "dice")), (b.FG(6), b.DC(6, "dice", parts=[3, 3])), (b.TF(6), b.NT(1, 10, marker=6, hide=[5])),
+             (b.PB(["square", "triangle"]), b.S2("triangle", "rectangle", "circle", show=["sides"]))],
+    "prereq": [(b.DC(5, "dice", flash=2), b.DI(5)), (b.MAT(5, [2, 3], start="parts"), b.DC(5, "frame", parts=[2, 3]))],
+    "ido": [_SS(6, 4), _SS(6, 3)],
+    "wedo": [_SS(8, 2), _SS(8, 5), _SS(7, 5), _SS(7, 4)],
+    "youdo": [_SS(6, 5), _SS(6, 4), (b.TF(4, 3), b.PW(7, [4, 3])), (b.DC(8, "frame", parts=[4, 4], flash=2), b.DC(7, "frame", parts=[4, 3]))],
+    "exit": [(b.DC(7, "frame", parts=[6, 1], flash=2), [b.PW(7, [6, 1]), b.PW(7, [4, 3])])],
+})

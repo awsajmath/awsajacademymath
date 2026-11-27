@@ -290,3 +290,51 @@ L["warm4_guides"] = [
           support=_S(["Put 3 counters on each wing of a paper ladybug.", "Match them one to one: none left over."], ["Draw a line from each spot to a spot on the other wing.", "All match: a double."],
                      "“Same on both wings: a double.”", [{"k": "dotcards", "n": 6, "layout": "domino", "parts": [3, 3]}, {"k": "dice", "n": 2, "values": [3, 3], "doubles": True}])),
 ]
+
+
+# ---------- best tools (handoff/team/BESTTOOLS.md, Tim 27 Nov): each problem's 2-3 best tools, ranked, pre-loaded with its
+# values (rank 1 = the lesson's own model, then the bridge, then another view), and the support card's concrete / visual tools
+from lessons import set_best, set_support_tools  # noqa: E402
+from defs import _bpka as b  # noqa: E402
+_TT = lambda n: b.TF(10, n, frames=2)
+set_best(L, {
+    "warm": [
+        [b.S3("sphere", "cube", "cylinder", show=["faces2d"], hide=True), b.HUNT(["dice", "ball", "tin"], ["cube"], ask="cube")],
+        [b.JUG(0.2, 1), b.POUR(["glass", "glass"], [0.2, 1], ask="full")],
+        [b.PAT("AB", repeats=2, blanks=0, items="shapes"), b.PAT("AB", repeats=2, blanks=0, items="colors")],
+        [b.DI(3, 3, doubles=True), b.DC(6, "domino", parts=[3, 3]), b.ML(3, 3)],
+    ],
+    "prereq": [
+        [b.NT(1, 10, marker=9, hide=[10]), b.TF(9), b.NC(6, 10, hide=[10])],
+        [_TT(2), b.RK(12), b.NT(8, 13, marker=10, hide=[12])],
+    ],
+    "ido": [
+        [b.NT(8, 13, marker=10, hide=[11]), _TT(1), b.RK(11)],
+        [b.NT(10, 13, marker=12, hide=[13]), _TT(3), b.NC(10, 13, hide=[13])],
+    ],
+    "wedo": [
+        [b.NT(9, 13, marker=12, hide=[13]), b.CT(10, 2), _TT(3)],
+        [_TT(1), _TT(3), b.RK(12)],
+        [b.NT(1, 13, marker=10, jumps=[[10, 11, ""], [11, 12, ""]]), b.DI(2), {"k": "numberline", "from": 8, "to": 13, "marks": [10], "jumps": [[10, 11, "+1"], [11, 12, "+1"]]}],
+        [b.NC(9, 13, hide=[12]), b.NT(9, 13, hide=[12]), _TT(2)],
+    ],
+    "youdo": [
+        [b.NT(9, 12, marker=11, hide=[12]), b.CT(10, 1), _TT(2)],
+        [b.NT(10, 13, marker=12, hide=[13]), _TT(3), b.RK(13)],
+        [b.NC(9, 13, hide=[11]), b.NT(9, 13, hide=[11]), _TT(1)],
+        [_TT(3), b.CT(10, 3), b.RK(13)],
+    ],
+    "exit": [
+        [b.NT(9, 13, marker=10, hide=[11, 13]), b.NC(9, 13, hide=[11, 13]), _TT(3)],
+    ],
+})
+set_support_tools(L, {
+    "warm": [(b.S3("sphere", "cube", "cylinder", show=["faces2d"]), b.HUNT(["dice", "ball", "tin"], ["cube"])), (b.POUR(["glass"], [0.2], ask="full"), b.JUG(0.2, 1)),
+             (b.PAT("AB", repeats=2, blanks=0, items="shapes"), b.PAT("AB", repeats=2, blanks=0, items="shapes")), (b.ML(3, 3, "spot", "spot"), b.DC(6, "domino", parts=[3, 3]))],
+    "prereq": [(b.CT(9), b.NT(1, 10, marker=9, hide=[10])), (_TT(2), b.NT(8, 13, marker=10, hide=[12]))],
+    "ido": [(b.NT(8, 13, marker=10, hide=[11]), b.NT(8, 13, marker=10, hide=[11])), (b.NT(10, 13, marker=12, hide=[13]), _TT(3))],
+    "wedo": [(b.CT(10, 3), b.NT(9, 13, marker=12, hide=[13])), ([_TT(1), _TT(3)], [_TT(1), _TT(3)]), (b.DI(2), b.NT(1, 13, marker=10, jumps=[[10, 11, ""], [11, 12, ""]])),
+             (b.NC(9, 13, hide=[12]), b.NT(9, 13, hide=[12]))],
+    "youdo": [(b.CT(10, 2), b.NT(9, 12, marker=11, hide=[12])), (b.CT(10, 3), b.NT(10, 13, marker=12, hide=[13])), (b.NC(9, 13, hide=[11]), b.NT(9, 13, hide=[11])), (_TT(3), _TT(3))],
+    "exit": [(b.NT(9, 13, marker=10, hide=[11, 13]), b.NT(9, 13, marker=10, hide=[11, 13]))],
+})

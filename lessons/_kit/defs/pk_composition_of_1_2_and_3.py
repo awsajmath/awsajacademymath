@@ -263,3 +263,53 @@ L["warm4_guides"] = [
         support=_S(["Put 3 counters in one row and 1 under it.", "Match one to one: 2 are left over."], ["Draw lines to match the apples.", "Circle the plate with some left over."],
                    "“3 is more than 1.”", [{"k": "compare", "a": 3, "b": 1}, {"k": "objects", "kind": "apple", "n": 4, "color": "red"}])),
 ]
+
+
+# ---------- best tools (handoff/team/BESTTOOLS.md, Tim 27 Nov): each problem's 2-3 best tools, ranked, pre-loaded with its
+# values (rank 1 = the lesson's own model, then the bridge, then another view), and the support card's concrete / visual tools
+from lessons import set_best, set_support_tools  # noqa: E402
+from defs import _bpka as b  # noqa: E402
+_M = lambda w, p, **k: b.MAT(w, p, **k)
+_P = lambda w, p, **k: b.PW(w, p, **k)
+_DL = lambda w, p: b.DC(w, "line", parts=list(p))
+set_best(L, {
+    "warm": [
+        [b.FG(3, hide=True), b.DC(3, "dice"), b.FD(3, "fingers")],
+        [{"k": "objects", "items": [{"kind": "teddy", "n": 1, "color": "brown"}, {"kind": "teddy", "n": 1, "color": "brown", "size": "small"}]}, b.UM(("big teddy", 6, "brown"), ("small teddy", 3, "brown"), mode="height")],
+        [b.CM(3, "counter", "line"), b.CN(3, color="yellow"), b.NC(1, 3)],
+        [b.ML(3, 1, "apple", "apple"), b.CMP(3, 1), b.CT(3, 1)],
+    ],
+    "prereq": [
+        [b.CM(3, "cube", "line"), b.CT(3), b.FG(3)],
+        [b.FD(2, "dice"), b.DC(2, flash=1.5), b.FG(2)],
+    ],
+    "ido": [
+        [_M(2, [1, 1], kind="sheep"), _P(2, [1, 1]), _DL(2, [1, 1])],
+        [_M(3, [2, 1], kind="sheep"), _P(3, [2, 1]), _DL(3, [2, 1])],
+    ],
+    "wedo": [
+        [_M(3, [3, 0], kind="sheep"), _P(3, [3, 0]), b.FV(3)],
+        [_M(3, [1, 2], kind="beanbag"), _P(3, [1, 2]), _DL(3, [1, 2])],
+        [b.CN(3), _P(3, [1, 2]), b.FV(1, 2)],
+        [b.SH(3, 3, "apple"), _P(3, [1, 1, 1]), b.OB("apple", 3, "red")],
+    ],
+    "youdo": [
+        [_M(3, [2, 1], kind="sheep"), _P(3, [2, 1]), _P(3, [3, 0])],
+        [_P(3, [1, 2]), b.FV(1, 2), _M(3, [1, 2], kind="apple", start="parts")],
+        [b.CN(3), _P(3, [2, 1]), _DL(3, [2, 1])],
+        [_M(3, [1, 2]), _P(3, [1, 2]), _P(3, [0, 3])],
+    ],
+    "exit": [
+        [_M(3, [1, 2], kind="cube"), _P(3, [1, 2]), b.CT(1, 2)],
+    ],
+})
+set_support_tools(L, {
+    "warm": [(b.FG(3), b.DC(3, "dice")),
+             ({"k": "objects", "items": [{"kind": "teddy", "n": 1, "color": "brown"}, {"kind": "teddy", "n": 1, "color": "brown", "size": "small"}]}, b.UM(("big teddy", 6, "brown"), ("small teddy", 3, "brown"), mode="height")),
+             (b.CN(3, color="yellow"), b.NC(1, 3)), (b.ML(3, 1, "counter", "counter"), b.ML(3, 1, "apple", "apple"))],
+    "prereq": [(b.CM(3, "cube", "line"), b.FG(3)), (b.FD(2, "dice"), b.FG(2))],
+    "ido": [(_M(2, [1, 1], kind="sheep"), _DL(2, [1, 1])), (_M(3, [2, 1], kind="sheep"), _DL(3, [2, 1]))],
+    "wedo": [(_M(3, [3, 0], kind="sheep"), b.FV(3)), (_M(3, [1, 2], kind="beanbag"), _DL(3, [1, 2])), (b.CN(3), _DL(3, [1, 2])), (b.SH(3, 3, "apple"), b.OB("apple", 3, "red"))],
+    "youdo": [(_M(3, [2, 1]), [_P(3, [2, 1]), _P(3, [3, 0])]), (_M(3, [1, 2], kind="apple", start="parts"), _DL(3, [1, 2])), (b.CN(3), _DL(3, [2, 1])), (_M(3, [1, 2]), [_P(3, [1, 2]), _P(3, [0, 3])])],
+    "exit": [(_M(3, [1, 2], kind="cube"), _DL(3, [1, 2]))],
+})
