@@ -65,3 +65,8 @@ Rendered lesson folders: took ours on conflict, then re-rendered each lesson who
   whole-number resolution (same problems; refined wording, convert rows [1, 10, 13], compare bar for the tree,
   money tool for the notes box). Took qw5's version for all 7 hunks: whole numbers kept, no decimals.
 - 12 lessons re-rendered: audit 0 missing, check_decimals 0 FAIL, check_layout 0 FAIL.
+
+## qw6 round 2 (G5)
+- 6 conflicting files, all rendered (g5-reasoning-tasks, g5-solve-problems-with-two-unknowns: index.html,
+  sheet.pdf, extra.pdf); no def conflicts and no def changes vs drafts-w09 (qw6 logs only).
+- Both lessons re-rendered: audit 0 missing, check_decimals 0 FAIL, check_layout 0 FAIL.
