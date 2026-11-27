@@ -3316,7 +3316,8 @@
    "extra": "lessons/g3-checking-strategies/extra.pdf",
    "slides": 23,
    "wrm": "WRM Year 4 · Autumn Block 2 · Step 10",
-   "ccss": "3.NBT.A.2"
+   "ccss": "3.NBT.A.2",
+   "enrichment": true
   },
   {
    "id": "G3_Compare_amounts_of_money",
@@ -3338,7 +3339,8 @@
    "extra": "lessons/g3-compare-and-order-angles/extra.pdf",
    "slides": 17,
    "wrm": "WRM Year 4 · Summer Block 4 · Step 3",
-   "ccss": "4.MD.C.5 (readiness)"
+   "ccss": "4.MD.C.5 (readiness)",
+   "enrichment": true
   },
   {
    "id": "G3_Compare_and_order_mixed_numbers",
@@ -3392,7 +3394,8 @@
    "extra": "lessons/g3-compare-numbers-to-10000/extra.pdf",
    "slides": 20,
    "wrm": "WRM Year 4 · Autumn Block 1 · Step 11",
-   "ccss": "4.NBT.A.2"
+   "ccss": "4.NBT.A.2",
+   "enrichment": true
   },
   {
    "id": "G3_Comparison_sum_and_difference",
@@ -3414,7 +3417,8 @@
    "extra": "lessons/g3-complete-a-symmetric-figure/extra.pdf",
    "slides": 22,
    "wrm": "WRM Year 4 · Summer Block 4 · Step 8",
-   "ccss": "3.G.A.1, 4.G.A.3"
+   "ccss": "3.G.A.1, 4.G.A.3",
+   "enrichment": true
   },
   {
    "id": "G3_Convert_between_analogue_and_digital_times",
@@ -3458,7 +3462,8 @@
    "extra": "lessons/g3-convert-improper-fractions-to-mixed-numbers/extra.pdf",
    "slides": 21,
    "wrm": "WRM Year 4 · Spring Block 3 · Step 8",
-   "ccss": "3.NF.A.1, 4.NF.B.3.B"
+   "ccss": "3.NF.A.1, 4.NF.B.3.B",
+   "enrichment": true
   },
   {
    "id": "G3_Convert_mixed_numbers_to_improper_fractions",
@@ -3524,7 +3529,8 @@
    "extra": "lessons/g3-describe-position-using-coordinates/extra.pdf",
    "slides": 23,
    "wrm": "WRM Year 4 · Summer Block 6 · Step 1",
-   "ccss": "5.G.A.1"
+   "ccss": "5.G.A.1",
+   "enrichment": true
   },
   {
    "id": "G3_Describe_translation_on_a_grid",
@@ -3535,7 +3541,8 @@
    "extra": "lessons/g3-describe-translation-on-a-grid/extra.pdf",
    "slides": 22,
    "wrm": "WRM Year 4 · Summer Block 6 · Step 5",
-   "ccss": ""
+   "ccss": "",
+   "enrichment": true
   },
   {
    "id": "G3_Distributive_and_additive_area",
@@ -3601,7 +3608,8 @@
    "extra": "lessons/g3-divide-a-2-digit-number-by-a-1-digit-number-2/extra.pdf",
    "slides": 19,
    "wrm": "WRM Year 4 · Spring Block 1 · Step 12",
-   "ccss": "3.OA.B.5, 4.NBT.B.6"
+   "ccss": "3.OA.B.5, 4.NBT.B.6",
+   "enrichment": true
   },
   {
    "id": "G3_Divide_a_3_digit_number_by_a_1_digit_number",
@@ -3612,7 +3620,8 @@
    "extra": "lessons/g3-divide-a-3-digit-number-by-a-1-digit-number/extra.pdf",
    "slides": 17,
    "wrm": "WRM Year 4 · Spring Block 1 · Step 13",
-   "ccss": "4.NBT.B.6"
+   "ccss": "4.NBT.B.6",
+   "enrichment": true
   },
   {
    "id": "G3_Divide_a_number_by_1_and_itself",
