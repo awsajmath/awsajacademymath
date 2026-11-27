@@ -79,3 +79,10 @@
 - [tools] check C ruler preloaded to the 6 cm line; exit tools added
 - [support] support cards on 20 problems + 4 warm4_guides with tools; tools preloaded with each angle
 - answers recomputed / pictures checked (bigger; 50°; 6 cm; 50° dot at 50 on the scale from the line; Tiny's arm at 150°; Omar's dot at 160°; T F T; acute; obtuse): correct. CCSS "Use a protractor. Draw a 65° angle" present (You Do ★★).
+
+## G4_Efficient_division
+- [other] check boxes printed in the order C, A, B (the wide C frame is laid out first) -> prereq reordered so the page reads A, B, C (guide Check list in the same order)
+- [practice-level] warm4 box 2: 5,862 ÷ 5 = 1,172 r 2 (G4, and a copy of a Divide with remainders You Do) -> 56 ÷ 8 = 7; box 3: 4,508 vs 4,580 (G4) -> 508 vs 580; strands updated
+- [tools] no problem had tools -> preloaded bar models (share by each split divisor), short division, arrays, place value charts on all 20 problems
+- [support] support cards on 20 problems + 4 warm4_guides with tools
+- answers recomputed (20; 4; 213; 40 ÷ 8 = 5; 23; No 42; 4; Both 21; 30, 300, 303; 117; 12, 4, 4; ÷ 2 then ÷ 4; 16; 27; 57; 60, 600, 606; 806, 63; 2, 3, 4, 6, 7; 66; 300): correct. No CCSS gaps listed. (Old ¢ warm literal is overwritten by the QR warm4; not shown.)

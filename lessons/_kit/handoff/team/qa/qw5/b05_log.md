@@ -76,3 +76,10 @@
 - [wording-sped-ell] check A "How long is the line?" -> "Find the length of the line."; check B "Add the 4 numbers." -> "Complete."
 - [tools] barmodel mode "parts" (not a tool mode) in check B and We Do 3 -> "partwhole" with the whole and answer; youdo[6] equal bar missing each/answer -> added; check C multchart col 7 -> hit [2, 7]; ruler -> start 0 end 5; grid tools not the problem's size (10 by 7 for 8 by 5 etc., 8 problems) -> each grid = the rectangle's length by width
 - [support] support cards on 21 problems + 4 warm4_guides (6 × 9, right angle 90°, 250 + 500, column 530 − 147); tools preloaded
+
+## G4_Powers_of_10
+- answers all recomputed (8, 35 min, 24 cm, 4, 10, 60, H, 5,130/51,300, 60/6,000, 20/100, 10, 43, False 600, 2,740, 20/52, 720, 3,500, 2,561, 80/150/1,200, 3,000, 400/80, 200, 83): correct; shift charts and Gattegno rings (6; 400 + 30; 800 + 30) match. NBT Q1 test item (digit worth 10 times) already in.
+- [wording-sped-ell] warm4 box 2 "How many minutes from 7:15 to 7:50?" -> "Find the minutes ..."; box 4 "How many right angles does a square have?" -> "Count the right angles in a square."; check A "How many ones make 1 ten?" -> "Complete. ___ ones make 1 ten."; exit 1 "How many tens are there in 2,000?" -> "Find the number of tens in 2,000."; exit 2 "What is one-tenth ..." -> "Find one-tenth ..."
+- [tools] wedo[0], wedo[1], youdo[1], youdo[2], youdo[4] loaded 1 number -> both numbers of the problem; youdo[5] and both exits had no tools -> pv charts with the problem's numbers
+- [support] support cards on 21 problems + 4 warm4_guides (48 ÷ 6, clock 7:15 to 7:50, 6 cm square bar, square right angles); tools preloaded
+- practice-level: warm-up 48 ÷ 6, elapsed time, square perimeter, right angles: G3 level, no change

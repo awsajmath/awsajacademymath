@@ -18,7 +18,6 @@
 ## G4_Multi_step_addition_and_subtraction_problems
 - [picture-mismatch] wedo[3] (Extra 2): the "40" part of the girls bar was drawn 16 px wide; the label spilled out of the bar -> part drawn wider (labeled 40)
 - [wording-sped-ell] check B slide "How many more does Dora have?" -> "Find how many more Dora has."
-- [money] warm support: no dh coins in G4 (counted 25s with cube towers / number line instead)
 - [support] support cards on 20 problems + 4 warm4_guides (multchart/array 9 x 6, fraction lines 3 and 6 with 2/3, number line 0 to 100 in 25s, grid 8 x 6 for the perimeter); tools preloaded (bar models with each problem's numbers, column 7,114 − 2,009, QR notes for QR 1,000 / QR 479)
 - [practice-level] warm-up already G3 level (9 × 6, 2/3 = 4/6, count in 25s, perimeter): no change
 - [work-area] most We Do / You Do have bar models + step boxes but no grid (multistep=False) -> not fixed: sheet is at the 5-page cap and Extra at 2 pages; the step frames give the 2 steps
@@ -89,3 +88,10 @@
 - [support] support cards on 20 problems + 4 warm4_guides (array 9 x 7, pvchart / number line 83,950 + 100, number line 600 + 350, equal groups 36 ÷ 4); each number-line card uses the problem's own ends, number of intervals, interval value and arrow; tools preloaded (numberline from/to/step with the arrow marked)
 - [practice-level] warm-up already G3 level (9 × 7, 600 + 350, 36 ÷ 4; box 2 is place value): no change
 - answers recomputed (10,000; 5,000; 100,000; 100,000; 20,000 / 260,000; 2,000 / 64,000; 250: 4,250 4,500 4,750; about 35,000; False 600,000; 450,000; 10,000 / 70,000; 400,000; 530,000 / 570,000; 250,000 / 750,000; arrow at 550,000; 280,000; False 1,500; 100,000; 20,000; 53,000): correct. Line pictures checked (interval counts and arrow positions match). No CCSS gaps listed. No fractions.
+
+## Needs shared fix
+- render_site.py / player: L["warm4_guides"] (4 per-box warm-up notes with tools and support cards, now in all 11 b04 defs) is not exported to the lesson page (index.html has no trace of it); the per-box warm-up guides only show once the player session (PLAYER.md item 9) reads them.
+- Slides (render_slides / player): warm-up slide boxes show the slide text and the sheet q both ("25, 50, 75, ___" twice) and the strand label overlaps the text in box 4 (G4_Multi_step_addition_and_subtraction_problems slide 2); We Do 3 bar model (15,600 concert) is cut off at the bottom of its slide (HANDOFF item 7, whole problem visible).
+- defs/g4_multiples_of_10_100_1000.py keeps a dead old warm-up with ¢ / quarters / pennies (replaced by warm4 in upgrade28 and never rendered); harmless, can be deleted in a cleanup.
+
+COUNTS reviewed=11 found=58 fixed=56 by type: math=1, picture-mismatch=2, count-mismatch=0, unanswerable=0, wording-sped-ell=27, teacher-notes=3, omission=0, fraction-slash=0, money=1, layout-overflow=0, layout-fill=1, layout-pages=0, work-area=3, ccss-test-type=0, spelling-style=1, repeat=6, other=2, tools=4, practice-level=7, support=11 lessons (212 problem cards + 44 warm4_guides)

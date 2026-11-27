@@ -54,3 +54,9 @@
 - [wording-sped-ell] yes/no questions with no command verb (check C, I Do 2 and 3, We Do 2 to 4, You Do 2 to 5, exit 1) -> "... Circle Yes or No."; "List the common factors" -> "Write ..."; exit 2 "Which are equal to 5/7: ...? Circle them." -> "Circle the fractions equivalent to 5/7."; "Show how." -> "Write the missing numbers."
 - [tools] no problem had tools -> fraction bars with each problem's fractions, fraction lines, multiplication chart columns; [support] support cards on 20 problems + 4 warm-up notes (warm4_guides + each box's guide)
 - answers recomputed (3; 1, 2, 4; Yes; 6/8; Yes × 4; No × 4 / × 5; 4/6, 8/12; × 4 Yes; ÷ 4 Yes; No × 6 / × 5; 2/4, 4/8; 2/6; × 5 Yes; × 2 / × 3 No; ÷ 3 Yes; 4/32, 100/800, 5/40; both 4/5; 18/24, 81/108, 3/4; × 4 Yes; 10/14, 50/70): correct. No CCSS gaps listed.
+
+## G4_Reflection_in_horizontal_and_vertical_lines
+- reviewed: every image recomputed (A′ (8, 6); triangle (9, 2), (7, 2), (7, 5); rectangle (2, 3), (5, 3), (5, 1), (2, 1); A is the flip; L shape; (2, 3), (6, 3), (2, 1); True; (7, 3); (9, 3), (7, 3), (7, 7), (9, 7); (4, 3), (6, 3), (6, 1), (4, 1); (8, 3); (3, 3), (7, 3), (5, 1); (7, 2) with 2 vertices on the line; x = 5; 4 and 9; exit 3 squares right, y-coordinate): correct; pictures match; wording uses command verbs; warm-up is not today's skill and is at practice level (8 × 9, translate, right angle, rounding)
+- [tools] 8 problems had an empty coordinate grid (CG([])) and 3 had none -> every problem: coordgrid with the shape's vertices, plus a second coordgrid with the image vertices to plot (plot: true)
+- [support] support cards on 20 problems (fold and pin / mirror; count squares to the line) + 4 warm-up notes (warm4_guides + each box's guide)
+- No CCSS gaps listed. No fractions.

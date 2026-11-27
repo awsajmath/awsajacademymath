@@ -73,3 +73,12 @@
 - [tools] tools were generic ({"k": "turns", "start": "up"} on 6 problems, protractor 180 for a full turn, clock without the turn) -> every problem pre-loaded: turns with the turn size, direction and compass words, clock from 12:00 to the end time, angle maker at each angle's degrees
 - [support] support cards on 20 problems + 4 warm4_guides (also warm4[i]["guide"])
 - answers all recomputed (quarter clockwise, 180, C, 360°, 90°, 270°, 180°, east, 90°, c) 135°, 90° / 180°, 270°, west, acute right obtuse obtuse, 180°, T F T, 270° three-quarter, False full, 89 acute 91 obtuse 174 obtuse 90 right, 270°): correct. CCSS classify-by-degrees item present (exit).
+
+## G4_Understand_negative_numbers
+- [repeat] exit[0] "Read the temperature" (−3 °C) was the same thermometer as ido[0] -> −5 °C
+- [repeat] exit[1] "Which is colder, −2 °C or −5 °C?" was the same pair as ido[2] -> −1 °C or −6 °C (−6 °C); notes and guide Exit line updated
+- [practice-level] warm4 box 2: "Round 6.47 to 1 decimal place" (G5 skill) -> "Round 6.47 to the nearest whole number" (6)
+- [practice-level] warm4 box 3: "5,000 − 1,250" (4-digit, G4) -> "500 − 125" (375, G3)
+- [tools] every problem's number line now marks its own temperatures / numbers with the problem's jumps (prereq C had none: counters 23)
+- [support] support cards on 20 problems + 4 warm4_guides (also warm4[i]["guide"])
+- answers all recomputed (0, 6 °C, 0, −3 °C, −1 −3 −5, B −5 °C, −7 °C, −2 −6, False −1, −8 °C, −4 °C, −3, −1 −2, −6 and −12, −5 −1 3, −2 °C, 7, False −1, −5 °C, −6 °C): correct.

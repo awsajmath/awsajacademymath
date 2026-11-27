@@ -66,3 +66,12 @@
 - [layout-pages] side effect: the taller I Do 3 row pushes one more item to Extra Practice, and the renderer then leaves out We Do 4 (Sara, 12/8 vs 12/5) of the 2-page Extra Practice by design (extra We Do dropped first); it stays on the slides -> not fixed (would need the fraction-only boxes back)
 - answers recomputed (14/10; 2; all comparisons; orders 15/6, 7/3, 1 1/3, 5/6 and 1 3/8, 3/2, 9/4, 2 1/2; Mona, Omar): correct.
 - [support] support cards on 20 problems + 4 warm4_guides (set as each box's guide); tools preloaded
+
+## G4_Compare_volume
+- [practice-level] warm4 box 3: 0.3 + 0.45 (decimal addition, G5) -> 438 + 275 = 713 (3-digit); strands, tier2, Rotate line updated
+- [omission] We Do 4 (Jo, "Explain.") had only True / False boxes -> "because" + a writing line
+- [other] check letters showed C, A, B on the page (full-width compare packed first) -> reordered so the compare is A
+- [layout-fill] cube solids drawn small in half-width cells -> cube size 34 -> 40 (pages unchanged)
+- [teacher-notes] exit Points were answers only -> say why (same-size cubes; 3 groups of 4 layers); tools added to We Do 3, We Do 4, You Do 3 and both exits (had none)
+- answers recomputed (cube counts of every solid from its build list: 5, 7, 6, 8, 12, 6=6, 8&lt;12, 4/7/6, 6, 5&lt;6, 7/9, 16, 24, 12&gt;8, 13 to 17, 24 = 4 × 3 × 2, 5&lt;6, 12): correct. CCSS types (count cubes, cubic inches by layers, lengths for a volume) present.
+- [support] support cards on 20 problems + 4 warm4_guides (set as each box's guide); tools preloaded (cube n, volume l/w/h, compare a/b)

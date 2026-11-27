@@ -75,3 +75,11 @@
 - [support] support cards on 20 problems (floor number line walk: jump to 0, then from 0; thermometer; vertical floors) + 4 warm4_guides (multchart 9 × 6, fraction lines 3/8 vs 5/8, number line 480 to 490, grid 7 × 7)
 - [layout-fill] check A/B number lines are small in their narrow cells -> not fixed (fixed width nline; check_layout passes)
 - answers recomputed (54, 5/8, 490, 28 cm; −3, 4, 7; 5, 17, 15 °C; 3, 12, Kim false (4), 4; 5, 7, 6, 12, 21 floors, −4 and 6, 97, 101; 9, 4): correct.
+
+## G4_Follow_a_given_rule_to_extend_a_number_pattern
+- [practice-level] warm4 box 2 "52 × 100 = 5,200" (G4/G5) -> "A rectangle is 6 cm by 4 cm. Find the perimeter." (20 cm, G3); warm tier2 updated
+- [wording-sped-ell] check A "Count in 5s." -> "Count in 5s. Write the next 2 numbers."; We Do 4 "What is the mistake?" (no command verb) -> "Circle the wrong jump. Complete."
+- [layout-fill] I Do 1, We Do 1, You Do 3 hop lines are small (fixed-size hopline + track in a half cell) -> not fixed (width-limited; 5-page cap)
+- [omission] no Extra Practice PDF: the whole lesson fits in 5 pages, and the renderer only makes Extra Practice from moved items -> not fixed in the def (see Needs shared fix)
+- [support] support cards on 20 problems (hop a counter on a number line with the rule; doubling counters for × 2) + 4 warm4_guides (multchart 6 × 8, grid 6 × 4, number line 4,000 to 5,000 with 4,682, clock 8:45 to 9:00)
+- answers recomputed (48, 20 cm, 5,000, 8:45; 25 30, 53, 52; 6..16, 71..55, 3..48; 18..58, 30 20, − 2: 19 17, Tiny 15 to 21 -> 20; 15 20 25, 34, 14..20, 63 56 49, + 3: 15 18, T F T, 42 36, no (27, 31); 15..33, − 4: 34): correct.
