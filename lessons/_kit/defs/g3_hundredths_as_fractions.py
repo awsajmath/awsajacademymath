@@ -40,7 +40,8 @@ def two(a, b, gap=40):
 
 WARM4 = [
     calc("8 × 7 =", "56", "Multiply", "fluency"),
-    Wm(f'What fraction is shaded?{vis(tbar(3, w=300, h=44))}{big("{F}")}', "3/10", "3 of 10 equal parts are shaded. What fraction is shaded?",
+    # (was "what fraction is shaded?" with a tenths bar, the same as check B: page 1 had no room for both)
+    Wm('Count on in tenths.' + fr("6 tenths, 7 tenths, {B} tenths"), "8", "Count on in tenths: 6 tenths, 7 tenths, ___ tenths",
        "Fractions", "last week"),
     calc("452 − 138 =", "314", "Subtract", "last term"),
     calc("36 ÷ 4 =", "9", "Divide", "last month"),
@@ -134,7 +135,7 @@ L["guide"] = guide(
     stems="“___ out of 100 is ___ hundredths.” “There are 10 hundredths in 1 tenth.” “___ hundredths is ___ tenths and ___ hundredths.”",
     support="Hundred squares, colored pencils, fraction bars in tenths, a 100-bead Rekenrek.",
 )
-finish_warm(L, WARM4, "Multiplication chart for box 1; fraction bars for box 2; base 10 blocks for box 3; counters for box 4.")
+finish_warm(L, WARM4, "Multiplication chart for box 1; a tenths fraction bar for box 2; base 10 blocks for box 3; counters for box 4.")
 L["learn_guide"] = gd(intro="In this part we learn 3 words: hundredth, tenth and equivalent.",
                       point="A hundred square is 1 whole split into 100 equal parts. 1 square is 1 hundredth; a column of 10 squares is 1 tenth, so 10 hundredths = 1 tenth.",
                       ell="Point to 1 square: “1 hundredth.” Point to a column: “1 tenth.” Students echo. Stress the end: hundred-THS.",

@@ -18,7 +18,8 @@ FB = lambda s: {"k": "fractionbar", "den": 4, "shaded": s}
 
 WARM4 = [
     calc("8 + 6 =", "14", "Addition", "fluency"),
-    Wm(wq("Find a quarter of 8.", plates([2, 2, 2, 2], r=13)) + big(f"{Q} of 8 = {{B}}"), "2", "A quarter of 8 = ___", "Fractions", "last week"),
+    # (was "a quarter of 8", the same as check A: page 1 had no room for both)
+    Wm(wq("Find half of 10.", plates([5, 5], r=13)) + fr("half of 10 = {B}"), "5", "Half of 10 = ___", "Fractions", "last month"),
     calc("45 + 10 =", "55", "Place value", "last month"),
     calc("20 − 7 =", "13", "Subtraction", "last term"),
 ]
@@ -34,7 +35,7 @@ L = dict(
     ccss="3.NF.A.1",
     wrm="WRM Year 2 · Summer Block 1 · Step 14",
     prereq=[
-        dict(q=wq("Share 8 into 4 equal groups.", plates([2, 2, 2, 2], ring=(0,), r=14)) + big(f"{Q} of 8 = {{B}}"), a="2",
+        dict(q=wq("Share 8 into 4 equal groups.", plates([2, 2, 2, 2], ring=(0,), r=14)) + fr("1 quarter of 8 = {B}"), a="2",
              slide="Share 8 into 4 equal groups. How many in each group?"),
         dict(q=wq("How many quarters are shaded?", numbar(4, shade=(0, 1, 2), w=300, h=70)) + fr("{B} quarters"), a="3 quarters",
              slide="How many quarters are shaded?"),
@@ -85,7 +86,7 @@ L = dict(
     ],
 )
 L["student_intro"] = "In this lesson we will find three quarters of an amount."
-finish_warm(L, WARM4, "Number line for box 1; counters on 4 plates for box 2; tens and ones blocks for box 3; a number line for box 4.")
+finish_warm(L, WARM4, "Number line for box 1; counters on 2 plates for box 2; tens and ones blocks for box 3; a number line for box 4.")
 
 L["guide_src"] = "Guide D · WRM Y2 · Summer · Block 1 · Step 14 · Find three-quarters"
 L["guide_url"] = "https://drive.google.com/file/d/1C06hFsjvbbciRmH5DD82azoxTQYU2v6E/view"
@@ -94,7 +95,7 @@ L["guide"] = guide(
     dnm="3 quarters is 3 of the 4 equal groups. Find 1 quarter first, then count 3 groups. Do not stop at 1 quarter; 3 quarters of a number is not always 3.",
     model="Counters shared onto 4 plates (or a bar model in 4 equal parts): ring 3 plates and count them.",
     avoid="Written division or number lines; use sharing into 4 equal groups.",
-    strands=["addition (fluency)", "fractions (last week)", "place value (last month)", "subtraction (last term)"],
+    strands=["addition (fluency)", "fractions (last month)", "place value (last month)", "subtraction (last term)"],
     checks=["Share 8 into 4 equal groups: 2 in each.", "3 of 4 equal parts shaded: 3 quarters.", "Groups of 3, 3, 2, 4 are not equal."],
     gate="if finding 1 quarter is not secure, share 8, then 12, into 4 equal groups and name 1 quarter first (TA pre-teach).",
     vocab=[("quarter", "one of 4 equal parts"), ("equal parts", "parts that are the same size"), ("whole", "all of it")],

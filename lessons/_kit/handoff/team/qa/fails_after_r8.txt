@@ -1,0 +1,12 @@
+# Lessons still failing the publish gate after round 8 (branch r8, 27 Nov)
+# Checked: the 72 in r8_fail_ids.txt (publish_main.py gate: audit + check_layout + contain()), plus 40 lessons that
+# passed before (all grades, 12 of them fraction / decimal lessons) as the regression set: 0 new FAIL.
+# 70 of the 72 now pass and were re-rendered (render_site.py; audit 0 missing, check_decimals 0 FAIL).
+# id | reasons
+
+PK_3_D_shapes_in_the_environment | page cap: 3 pages, cap for PK4 is 2. NEEDS TIM.
+    The PK sheet has no I Do / We Do on it, so slides-only moves do not help. With every allowed move (the ★★★
+    and the second ★ You Do to Extra Practice; the first ★ and first ★★ stay, PK rule) page 2 holds You Do 1
+    (37% of a page) + You Do 3 (★★, 42%) + the exit ticket (bottom half): 2 pages only if the ★★ You Do also
+    leaves the sheet, or pictures shrink (not allowed). Tim: allow the ★★ to move for PK, or accept 3 pages.
+PK_Play_with_and_build_doubles | page cap: 3 pages, cap for PK4 is 2. NEEDS TIM. Same as above (stars 1, 1, 2, 3).

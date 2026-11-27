@@ -41,7 +41,8 @@ L = dict(
         dict(prompt="Complete the sentences.", svg=plates(2, 3, r=16, color=GRN),
              work=groups_frames(6) + eq("{B} + {B} = 6"), a="2 groups of 3 · 2 × 3 = 6 · 3 + 3 = 6",
              notes="ASK: 'How many groups? How many in each group?' Choral: '2 groups of 3. 3 + 3. 2 × 3.'"),
-        dict(prompt="Complete the sentences.", svg=plates(3, 6, r=12, shape="box", color=RED),
+        dict(extra=True,  # page cap 5: this We Do goes to Extra Practice (two tall sentence We Dos cannot share a page)
+             prompt="Complete the sentences.", svg=plates(3, 6, r=12, shape="box", color=RED),
              work=groups_frames(18) + eq("{B} + {B} + {B} = 18"), a="3 groups of 6 · 3 × 6 = 18 · 6 + 6 + 6 = 18",
              notes="SAY: 'Each box is one group.' Partners: A counts the boxes, B counts one box. Then write the × together."),
         dict(prompt="Write the addition as a multiplication.", work=eq("5 + 5 + 5 = {B} × {B}"), a="3 × 5",
