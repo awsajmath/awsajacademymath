@@ -209,3 +209,84 @@ finish(L, {
              watch="Circling ruler. Note it.", reveals="Chooses a longer tool for a long length."),
     ],
 })
+
+
+# ---- 27 Nov (G2 gaps, half B): Visual / concrete support card on every problem; tools on every problem;
+# teacher wording and pre-loaded tools for each of the 4 warm-up boxes (defs/_g2b.py)
+from defs._g2b import S, sup, W, warm, RUL, NL, CV, PW, EQ, ARR, CLK, MONEY, COL, BUN
+
+
+def _rl(n, obj="ribbon", start=0, what="line"):
+    if start:
+        return S([f"Lay a {n} cm strip on a ruler with one end at {start}.", f"Count the 1 cm spaces from {start} to {start + n}: {n}."],
+                 [f"Draw a ruler line. Mark {start} and {start + n}.", f"Jump in 1s from {start}: {n} jumps."],
+                 "“Count the spaces from the start, not from 0.”", [RUL(start + n, start=start, obj=obj), NL(0, 15, marks=[start, start + n])])
+    return S([f"Lay a real {what} (or a strip of {n} cm) on a ruler.", "Put one end on 0.", f"Count the 1 cm spaces to the end: {n}."],
+             [f"Draw a ruler line from 0. Shade {n} spaces.", f"The end is at {n}: {n} cm."],
+             "“Start at 0. Count the spaces. The number at the end is the length.”", [RUL(n, obj=obj), NL(0, 15, marks=[n])])
+
+
+def _mcm(cm, what):
+    return S([f"Stand a meter stick by the {what}. It is taller than 1 m.", f"Put a ruler on top of the stick. Read {cm - 100} cm more."],
+             [f"Draw a bar of 100 cm and a short bar of {cm - 100} cm on top.", f"1 m and {cm - 100} cm is {cm} cm."],
+             f"“1 meter, then {cm - 100} centimeters more.”", [CV("m-cm", [1, 2]), PW(cm, [100, cm - 100], "cm")])
+
+
+sup(L, {
+    "prereq": [
+        _rl(6, "pencil", what="pencil"),
+        S(["Hold up a meter stick and a 1 cm cube.", "Lay them side by side: the stick is much longer."], ["Draw a long bar for 1 m and a tiny bar for 1 cm."],
+          "“1 m is 100 cm. It is longer.”", [CV("m-cm", [1]), RUL(1, obj="ribbon")]),
+        S(["Lay 10 rulers of 10 cm along a meter stick.", "Count in 10s: 10, 20 ... 100."], ["Draw a bar for 1 m. Split it into 10 parts of 10 cm."],
+          "“100 cm make 1 m.”", [CV("m-cm", [1, 2]), NL(0, 100, 10, marks=[100])]),
+    ],
+    "ido": [_rl(7, "pencil"), _rl(13, "ribbon"), _mcm(160, "bookcase")],
+    "wedo": [
+        _rl(12, "stick", what="paintbrush"),
+        S(["Put a ruler on the paper with 0 at the dot.", "Run a finger along 9 spaces. Mark the end at 9.", "Join the dot and the mark."],
+          ["Draw 9 jumps of 1 cm on a ruler line from 0."], "“Start at 0. Stop at 9.”", [RUL(9), NL(0, 10, marks=[9])]),
+        _rl(5, "stick", start=1),
+        _mcm(130, "plant"),
+    ],
+    "youdo": [
+        _rl(5), _rl(8, "crayon", what="crayon"),
+        S(["Hold a ruler by a real door. Hold a meter stick by it.", "The ruler is too short. The meter stick fits better."],
+          ["Draw a door. Draw a short ruler and a long meter stick beside it."], "“Long things: use a meter stick.”", [RUL(15), CV("m-cm", [1, 2])]),
+        _rl(11, "stick", what="marker"), _mcm(190, "door"),
+        S(["Put a ruler on the paper with 0 at the dot.", "Count 12 spaces. Mark the end at 12.", "Join the dot and the mark."],
+          ["Draw 12 jumps of 1 cm on a ruler line from 0."], "“Start at 0. Stop at 12.”", [RUL(12), NL(0, 15, marks=[12])]),
+        S(["Stand by the class door with a meter stick.", "It is about 2 sticks tall: about 2 m."], ["Draw the door. Draw 2 meter sticks stacked beside it."],
+          "“A door is about 2 meter sticks tall.”", [CV("m-cm", [1, 2]), NL(0, 200, 20, marks=[200])]),
+        _rl(9, "stick", start=4),
+    ],
+    "exit": [
+        _rl(9),
+        S(["Hold a 15 cm ruler by a bookcase.", "It is too short. Use the meter stick."], ["Draw a tall bookcase. Draw a ruler and a meter stick beside it."],
+          "“The ruler is too short. Use a meter stick.”", [RUL(15), CV("m-cm", [1, 2])]),
+    ],
+})
+
+warm(L, [
+    W("In this box we read the time.", ["Look at the long hand.", "It points to 6: half past.", "The short hand is past 9: half past 9."],
+      "When the long hand points to 6, it is half past.", "Frame: “It is half past ___.”", "Use a real clock. Move the long hand from 12 to 6.",
+      "Reading 6 o’clock. Response: “The long hand shows the minutes. Look at the short hand for the hour.”", [CLK("9:30", digital=False, hands=True)],
+      S(["Turn the hands of a toy clock to 9 o’clock.", "Move the long hand half way round, to 6."], ["Draw a clock. Shade the half from 12 to 6."],
+        "“Half way round is half past.”", [CLK("9:30", digital=False, hands=True)])),
+    W("In this box we count dirham coins.", ["Start with the biggest coin: 10.", "Count on: 20, 25, 26.", "Write 26 dirhams."],
+      "Count the biggest coins first, then count on.", "Frame: “There are ___ dirhams.”", "Real coins. Touch each one as you count.",
+      "Counting 4 coins as 4 dirhams. Response: “Each coin has a value. Read it.”", [MONEY(coins=[10, 10, 5, 1])],
+      S(["Lay out 10 dh, 10 dh, 5 dh and 1 dh coins.", "Count on as you touch: 10, 20, 25, 26."],
+        ["Draw 4 circles. Write the value in each.", "Jump on a number line: 10, 20, 25, 26."],
+        "“Start with the big coins. Count on.”", [MONEY(coins=[10, 10, 5, 1]), NL(0, 30, 5, marks=[10, 20, 25, 26])])),
+    W("In this box we find 3 rows of 5.", ["Count the dots in one row: 5.", "There are 3 rows.", "5, 10, 15. Write 15."],
+      "3 rows of 5 is 3 equal groups of 5: count in 5s.", "Frame: “3 rows of 5 is ___.”", "Build 3 rows of 5 cubes.",
+      "Writing 8 (3 + 5). Response: “3 rows, each with 5. Count in 5s.”", [ARR(3, 5)],
+      S(["Make 3 rows of 5 counters.", "Count in 5s along the rows: 5, 10, 15."], ["Draw 3 rows of 5 dots.", "Loop each row. Write 5, 10, 15."],
+        "“3 groups of 5 is 15.”", [ARR(3, 5), EQ(3, 5)])),
+    W("In this box we subtract 27 from 54.", ["Ones: 4 take 7? Not enough.", "Exchange 1 ten: 14 ones. 14 − 7 = 7.", "Tens: 4 − 2 = 2. Write 27."],
+      "When there are not enough ones, exchange 1 ten for 10 ones.", "Frame: “I exchange 1 ten for 10 ones.”", "Build 54 with base 10. Swap a ten for 10 ones.",
+      "Writing 33 (7 − 4). Response: “We take 7 from 4: not enough. Exchange.”", [COL("-", 54, 27)],
+      S(["Build 54 with 5 rods and 4 cubes.", "Swap 1 rod for 10 cubes. Take away 2 rods and 7 cubes.", "Count what is left: 27."],
+        ["Draw 5 sticks and 4 dots.", "Cross out 1 stick, draw 10 dots. Cross out 2 sticks and 7 dots."], "“Not enough ones: exchange a ten.”",
+        [BUN(54), COL("-", 54, 27)])),
+])

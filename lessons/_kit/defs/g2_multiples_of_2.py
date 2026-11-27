@@ -351,3 +351,93 @@ L["exit"][0]["a"] = "32 · 28"
 _TF = '<p class="frame"><span class="pick">True</span> <span class="pick">False</span></p>'
 L["youdo"][7]["work"] = (f'<p class="big">2 × 8 = 16</p>{_TF}<p class="big">2 × 9 = 19</p>{_TF}'
                          f'<p class="frame">19 is {BOX}, so it is not a multiple of 2.</p>')
+
+
+# ---- 27 Nov (G2 gaps, half B): Visual / concrete support card on every problem; tools on every problem;
+# teacher wording and pre-loaded tools for each of the 4 warm-up boxes (defs/_g2b.py)
+from defs._g2b import S, sup, W, warm, NL, EQ, ARR, BUN, TF, HUND, MONEY, PV, CNT, TRACK, MCH, PW
+
+
+def _ones(n):
+    o = n % 10
+    ev = o % 2 == 0
+    return S([f"Build {n} with base 10.", f"Look only at the ones: {o} cubes.", f"Put the {o} cubes in pairs: " + ("no cube left over." if ev else "1 left over.")],
+             [f"Draw {o} dots in pairs.", "Hundreds and tens always make pairs. Only the ones decide."],
+             f"“The ones digit is {o}. " + ("It is even, so it is a multiple of 2.”" if ev else "It is odd, so it is not a multiple of 2.”"),
+             [PV(n), CNT(o, 2) if o else PV(n)])
+
+
+def _jumps(a, b):
+    return [[x, x + 2, "+2"] for x in range(a, b, 2)]
+
+
+sup(L, {
+    "prereq": [
+        S(["Make 3 pairs of counters.", "Count in 2s: 2, 4, 6."], ["Draw 3 jumps of 2 on a number line."], "“3 twos is 6.”", [EQ(3, 2), NL(0, 8, jumps=_jumps(0, 6))]),
+        S(["Hop a counter on a number track from 24 in 2s.", "26, 28, 30."], ["Draw jumps of 2 from 24 on a number line."], "“2 more each time.”",
+          [TRACK(24, 30, hide=[30]), NL(24, 30, jumps=_jumps(24, 30))]),
+        S(["Put the 8 objects in pairs.", "Count the pairs: 4."], ["Draw 8 dots. Loop them in 2s. Count the loops."], "“4 groups of 2 is 8.”", [EQ(4, 2), CNT(8, 2)]),
+    ],
+    "ido": [
+        S(["Hop a counter along a number line in 2s from 0.", "Say each number you land on: 2, 4 ... 20."], ["Draw jumps of 2. Write each number under a jump."],
+          "“Count in 2s: skip one number each time.”", [NL(0, 20, jumps=_jumps(0, 20)), HUND(window=[1, 20], multiples=2)]),
+        S(["Put 16 counters into pairs.", "Count the pairs: 8. No counter is left over."], ["Draw 16 dots in 2 rows of 8.", "8 columns of 2: 8 × 2 = 16."],
+          "“8 groups of 2 is 16. 16 is a multiple of 2.”", [EQ(8, 2), ARR(8, 2)]),
+        _ones(194),
+    ],
+    "wedo": [
+        S(["Hop on a number track in 2s from 72: 74, 76, 78, 80.", "Hop back in 2s from 106: 104, 102, 100."], ["Draw jumps of 2 forwards, then backwards."],
+          "“On: add 2. Back: take 2.”", [TRACK(68, 82, hide=[74, 76, 78, 80]), TRACK(108, 98, hide=[104, 102, 100])]),
+        S(["Put a counter on every 2nd square of a 1 to 30 square.", "Look down the columns: the counters line up."], ["Shade 2, 4, 6 ... 30. Look at the last digit."],
+          "“They end in 0, 2, 4, 6 or 8.”", [HUND(window=[1, 30], multiples=2)]),
+        S(["Put a counter on 198 on a number line.", "Jump 2 on: 200. Jump 2 back: 196."], ["Draw 196, 198, 200 with jumps of 2."],
+          "“The next one is 2 more. The one before is 2 less.”", [NL(194, 202, jumps=[[198, 200, "+2"], [198, 196, "−2"]])]),
+        S(["Write each number on a card.", "Look at the ones digit. Make pairs of cubes for it.", "No cube left: even. 1 left: odd."], ["Draw 2 boxes: even and odd. Put each card in a box."],
+          "“The ones digit tells us.”", [PV(772), CNT(9, 2)]),
+    ],
+    "youdo": [
+        S(["Hop on a number track in 2s from 2.", "Say the missing numbers: 8, 10, 14, 16."], ["Draw jumps of 2 from 2 to 16."], "“2 more each time.”",
+          [TRACK(2, 16, hide=[8, 10, 14, 16]), NL(0, 16, jumps=_jumps(2, 16))]),
+        S(["Hop back on a number track in 2s from 18.", "Say the missing numbers: 14, 10, 8, 4."], ["Draw jumps of 2 back from 18 to 4."], "“2 less each time.”",
+          [TRACK(18, 4, hide=[14, 10, 8, 4]), NL(0, 18, jumps=[[x, x - 2, "−2"] for x in range(18, 4, -2)])]),
+        S(["Put 12 counters into pairs.", "Count the pairs: 6."], ["Draw 12 dots. Loop them in 2s. 6 loops."], "“6 groups of 2 is 12.”", [EQ(6, 2), ARR(6, 2)]),
+        S(["Write each number on a card. Look at its ones digit.", "Build the ones with cubes. Pairs, none left: a multiple of 2."], ["Circle the ones digit of each number: 8, 3, 2, 9, 6, 7."],
+          "“Even ones digit: a multiple of 2.”", [PV(636), CNT(8, 2)]),
+        S(["Hop on a number line from 80 in 2s: 82, 84, 86.", "Stop before 100."], ["Draw 80 to 100. Mark the 2s."], "“Every 2nd number is a multiple of 2.”",
+          [NL(80, 100, 2, labels="all"), HUND(window=[81, 100], multiples=2)]),
+        S(["Make 5 pairs: 10. Add 1 more pair: 12.", "Make 10 pairs: 20. Add 5 more pairs: 30."], ["Draw 6 groups of 2: 5 groups and 1 more.", "Draw 15 groups: 10 groups and 5 more."],
+          "“Use a fact you know. Add the extra groups.”", [EQ(6, 2), MCH(2, 6)]),
+        S(["Make 3 and 5 with cubes in pairs. Each has 1 left over.", "Put them together: the 2 left over make a pair. 8 is even."], ["Draw 3 dots and 5 dots in pairs.", "Join the 2 single dots."],
+          "“2 odd numbers: the 2 spares make a pair.”", [CNT(8, 2), CNT(16, 2)]),
+        S(["Make 8 pairs of cubes: 16.", "Make 9 pairs: 18, not 19."], ["Count in 2s on a number line to 18.", "19 is not on a jump."],
+          "“19 is odd. It is not in the 2s.”", [NL(0, 20, jumps=_jumps(0, 18)), MCH(2, 9)]),
+    ],
+    "exit": [
+        S(["Put a counter on 30 on a number line.", "Jump 2 on: 32. Jump 2 back: 28."], ["Draw 28, 30, 32 with jumps of 2."], "“2 more and 2 less.”",
+          [NL(26, 34, jumps=[[30, 32, "+2"], [30, 28, "−2"]])]),
+        _ones(354),
+    ],
+})
+
+warm(L, [
+    W("In this box we add 8 and 7.", ["Make 10 first: 8 + 2 = 10.", "7 is 2 and 5.", "10 + 5 = 15."],
+      "Make 10 first, then add the rest.", "Frame: “8 and 2 make 10. 10 and 5 is 15.”", "Use 2 ten frames.",
+      "Writing 14 (counting slip). Response: “Fill the ten frame first.”", [TF(8, 7)],
+      S(["Put 8 counters in a ten frame and 7 in another.", "Move 2 to fill the first: 10 and 5."], ["Draw a number line. Jump 2 to 10, then 5 to 15."],
+        "“Make 10 first.”", [TF(8, 7), NL(0, 20, jumps=[[8, 10, "+2"], [10, 15, "+5"]])])),
+    W("In this box we find multiples of 10.", ["Count in 10s: 10, 20, 30 ... 70.", "30 and 70 are in the count.", "45 is not."],
+      "Multiples of 10 end in 0.", "Frame: “___ is a multiple of 10. It ends in 0.”", "Count in 10s on a 100 square.",
+      "Circling 45. Response: “Count in 10s. Do we say 45?”", [HUND(multiples=10)],
+      S(["Count rods of 10: 3 rods is 30, 7 rods is 70.", "45 needs 5 single cubes."], ["Shade the 10s column on a 100 square.", "30 and 70 are shaded."],
+        "“Multiples of 10 end in 0.”", [HUND(multiples=10), BUN(70)])),
+    W("In this box we find the bond to 100.", ["60 is 6 tens.", "10 tens make 100.", "6 tens and 4 tens: 40."],
+      "Bonds to 10 help: 6 + 4 = 10, so 60 + 40 = 100.", "Frame: “60 and ___ make 100.”", "Use 10 rods. Hide 6.",
+      "Writing 50 or 4. Response: “6 and 4 make 10, so 60 and 40 make 100.”", [PW(100, [60, "?"], answer=40), BUN(100)],
+      S(["Lay 10 rods. Cover 6 of them.", "Count the rods you can see: 4 tens, 40."], ["Draw a bar of 100. Mark 60. The rest is 40."],
+        "“6 tens and 4 tens make 10 tens.”", [PW(100, [60, "?"], answer=40), NL(0, 100, 10, jumps=[[60, 100, "+40"]])])),
+    W("In this box we count the dirhams.", ["Start with 25: 25, 50.", "Count on 10: 60.", "Write 60 dirhams."],
+      "Count the biggest coins first, then count on.", "Frame: “There are ___ dirhams.”", "Real coins. Touch each one as you count.",
+      "Writing 3 (coins). Response: “Read the value on each coin.”", [MONEY(coins=[25, 25, 10])],
+      S(["Lay out 25 dh, 25 dh and 10 dh.", "Count on: 25, 50, 60."], ["Draw the 3 coins. Jump on a number line: 25, 50, 60."],
+        "“Big coins first. Count on.”", [MONEY(coins=[25, 25, 10]), NL(0, 60, 5, marks=[25, 50, 60])])),
+])

@@ -69,7 +69,7 @@ L = dict(
              a="False. QR 4 and 5 dh = 400 dh + 5 dh = 405 dh."),
         dict(stars=2, prompt="Circle all the amounts equal to 120 dh.", work=choices(["QR 12", "100 dh + 20 dh", "QR 1 and 20 dh", "QR 1 and 2 dh"]),
              a="100 dh + 20 dh and QR 1 and 20 dh"),
-        dict(stars=3, prompt="Ali has a QR 3 note and 250 dh in coins. How much money does he have in riyals and dirhams?",
+        dict(stars=3, prompt="Ali has 3 notes of QR 1 and 250 dh in coins. How much money does he have in riyals and dirhams?",
              work=fr("QR {B} and {B} dh"), a="QR 5 and 50 dh", multistep=True),
         dict(stars=3, prompt="Order the amounts. Start with the smallest. 315 dh, QR 3 and 50 dh, QR 3 and 5 dh",
              work=fr("{B}, {B}, {B}"), a="QR 3 and 5 dh (305 dh), 315 dh, QR 3 and 50 dh (350 dh)", multistep=True),
@@ -185,3 +185,75 @@ attach(L, {
     ],
 })
 keep_amounts(L)
+
+# ---------- 27 Nov gap fix: warm-up box notes, a support card on every problem (defs/_g3gap.py)
+from defs._g3gap import done, S, W, wmul, wadd, PV, MON, CLK, NL, PW  # noqa: E402
+
+CONV = lambda *rows: {"k": "convert", "from": "riyals", "to": "dirhams", "factor": 100, "rows": list(rows)}
+
+
+def coins_for(d):
+    out = []
+    for c in (50, 25, 10, 5, 1):
+        while d >= c: out.append(c); d -= c
+    return out
+
+
+def r2d(r, d=0):
+    """support card: riyals (and dirhams) to dirhams."""
+    t = r * 100 + d
+    a = f"QR {r} and {d} dh" if d else f"QR {r}"
+    return S([f"Lay {r} play QR 1 note{'s' if r > 1 else ''}" + (f" and {d} dh in coins." if d else "."), f"Each note is 100 dh: count in hundreds to {r * 100}." + (f" Count on the coins: {t}." if d else ""), f"{a} = {t} dh."],
+             [f"Draw an H T O chart. {r} in the hundreds" + (f", then {d} as tens and ones." if d else ", 0 tens, 0 ones."), f"Read it: {t} dh."],
+             "“Each riyal is 100 dirhams.”", [MON([1] * r, coins_for(d)), PV(t, ["H", "T", "O"])])
+
+
+def d2r(t):
+    r, d = divmod(t, 100)
+    return S([f"Count out {t} dh in coins.", f"Make piles of 100 dh. Swap each pile for a QR 1 note: {r} notes.", f"{d} dh are left: QR {r} and {d} dh."],
+             [f"Draw a part-whole model: {t} dh = {r * 100} dh + {d} dh.", f"{r * 100} dh is QR {r}."], "“Every 100 dirhams makes 1 riyal.”",
+             [PW(f"{t} dh", [f"{r * 100} dh", f"{d} dh"]), PV(t, ["H", "T", "O"])])
+
+
+done(L, warm=[
+    wmul(9, 6),
+    W("In this box we read the time 7:45.", ["The hour hand is between 7 and 8: 7.", "The minute hand is on 9: count in 5s to 45.", "7:45."],
+      "Read the hour, then the minutes past.", "Frame: “It is ___ : ___.”", "Set a real clock to 7:45 and count the minutes in 5s.",
+      "Writing 8:45 (reads the nearer number). Response: “Has the hour hand reached 8 yet?”", [CLK("7:45")],
+      S(["Set a real clock to 7:45.", "Count the minute hand in 5s: 45. The hour hand has not reached 8: 7."], ["Draw a clock. Write 5, 10 … 45 to the 9.", "Write 7:45."],
+        "“Hour first. Then the minutes past.”", [CLK("7:45")])),
+    W("In this box we round 68 to the nearest 10.", ["68 is between 60 and 70.", "The ones digit is 8: 5 or more rounds up.", "70."],
+      "Find the 2 tens on each side. Which is nearer?", "Frame: “68 is nearer ___.”", "Use a number line from 60 to 70.",
+      "Writing 60. Response: “Is 68 past halfway, 65?”", [NL(60, 70, 1, labels="ends", marks=[68])],
+      S(["Make a floor line from 60 to 70. Stand on 68.", "Walk to the nearer end: 70."], ["Draw the line. Mark the halfway 65.", "68 is past halfway: round up."],
+        "“68 is nearer 70.”", [NL(60, 70, 1, labels="ends", marks=[65, 68])])),
+    wadd(435, 287),
+], sup={
+    "prereq": [
+        S(["Build 522 with base 10: 5 hundreds, 2 tens, 2 ones.", "Take away the 5 hundreds. What is left? 22."], ["Draw a part-whole model: 522 = 500 + ?.", "Write the tens and ones: 22."], "“522 is 500 and 22.”", [PW(522, [500, "?"]), PV(522)]),
+        S(["Build 300 with hundred flats.", "Count the flats: 3."], ["Draw 300 in an H T O chart.", "3 is in the hundreds."], "“300 is 3 hundreds.”", [PV(300)]),
+        S(["Put a QR 1 note next to 2 coins of 50 dh.", "They are worth the same."], ["Draw the note. Write = 100 dh.", "Draw 2 coins of 50 dh: 50 + 50 = 100."], "“100 dirhams make 1 riyal.”", [MON([1], [50, 50])]),
+    ],
+    "ido": [r2d(4), r2d(2, 15), d2r(387)],
+    "wedo": [
+        r2d(3, 65), d2r(405),
+        S(["Count out 250 dh in coins.", "Make piles of 100 dh: 2 piles and 50 dh left.", "250 dh = QR 2 and 50 dh."], ["Draw 250 in an H T O chart.", "2 hundreds is QR 2. 50 is left."],
+          "“Every 100 dirhams makes 1 riyal.”", [CONV(2, 25), PV(250, ["H", "T", "O"])]),
+        S(["Lay the coins: 50, 50, 25, 25, 10.", "Count on: 50, 100, 125, 150, 160 dh.", "100 dh is QR 1: QR 1 and 60 dh."], ["Draw the coins. Write the running total under each.", "Split 160 into 100 and 60."],
+          "“Count the big coins first.”", [MON([], [50, 50, 25, 25, 10])]),
+    ],
+    "youdo": [
+        r2d(6), r2d(5, 40), d2r(724),
+        S(["Make QR 2 and 30 dh with play money. Count in dirhams: 230.", "Count out 905 dh in coins. Make piles of 100 dh: 9 piles and 5 dh left."], ["Draw 230 and 905 in an H T O chart.", "Hundreds are riyals. Tens and ones are dirhams."],
+          "“The hundreds are the riyals.”", [CONV(2, 9), PV(905, ["H", "T", "O"])]),
+        S(["Make QR 4 and 5 dh: 4 notes and one 5 dh coin.", "Count: 400, then 5 more: 405, not 450."], ["Draw 405 in an H T O chart.", "5 dh is 5 ones. The tens are 0."],
+          "“5 dirhams is 5 ones, not 5 tens.”", [PV(405, ["H", "T", "O"]), PV(450, ["H", "T", "O"])]),
+        S(["Make 120 dh with coins. Make each card's amount.", "Put the matching piles together: 100 dh + 20 dh and QR 1 and 20 dh."], ["Write each card in dirhams: 1,200, 120, 120, 102.", "Circle the cards that say 120."],
+          "“Change each amount to dirhams. Then compare.”", [CONV(1, 12), PV(120, ["H", "T", "O"])]),
+        S(["Lay 3 QR 1 notes and 250 dh in coins.", "Make piles of 100 dh from the coins: QR 2 and 50 dh.", "3 + 2 = 5 riyals. QR 5 and 50 dh."], ["Draw a bar: QR 3 and 250 dh.", "Change 250 dh to QR 2 and 50 dh. Add the riyals."],
+          "“Change the dirhams to riyals first.”", [MON([1, 1, 1], [50, 50, 50, 50, 50]), PV(550, ["H", "T", "O"])]),
+        S(["Write each amount in dirhams: 315, 350, 305.", "Make each with play money and line them up."], ["Draw the 3 numbers in an H T O chart, one under the other.", "Hundreds the same. Compare the tens: 0, 1, 5."],
+          "“Change them all to dirhams. Then compare.”", [CONV(3), NL(300, 360, 10, labels="all", marks=[305, 315, 350])]),
+    ],
+    "exit": [r2d(3, 65), d2r(458)],
+})

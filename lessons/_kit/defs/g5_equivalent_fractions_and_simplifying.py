@@ -49,7 +49,7 @@ L = dict(
     intro=dict(
         vocab=[("simplify", "divide the numerator and the denominator by the same number"),
                ("common factor", "a factor of both numbers: 3 is a factor of 6 and 9"),
-               ("equivalent fractions", "fractions with the same value: 6/9 = 2/3")],
+               ("equivalent fractions", "fractions with the same value: 6 ninths = 2 thirds")],
         svg=stack(bars2((6, 9), (2, 3), unit=270), E((6, 9), "=", (2, 3), fs=36), gap=10),
         rule="Divide the numerator and the denominator by the same common factor. Stop when the only common factor is 1: that is the simplest form.",
         stem="Both ___ and ___ can be divided by ___. The simplest form is ___.",
@@ -98,7 +98,7 @@ L["guide"] = guide(
     checks=["Equivalent fractions: 3/4 = 9/12.", "Factors of 12.", "A common factor of 6 and 9."],
     gate="if students cannot find a common factor, list the factors of both numbers and ring the shared ones (TA pre-teach) before simplifying.",
     vocab=[("simplify", "divide the numerator and the denominator by the same number"), ("common factor", "a factor of both numbers"),
-           ("equivalent fractions", "same value: 6/9 = 2/3")],
+           ("equivalent fractions", "same value: 6 ninths = 2 thirds")],
     words=["“What is a common factor of the numerator and the denominator?”", "“Divide both numbers by the same factor.”",
            "“Is there still a common factor? Then simplify again.”", "“How do you know it is in its simplest form?”"],
     routine="List the factors, ring the common ones, divide top and bottom, check again. Choral, partner, alone.",

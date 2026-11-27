@@ -197,3 +197,65 @@ attach(L, {
           "Read aloud.", "Circling square. Note it.", reveals="Uses all the attributes, not one."),
     ],
 })
+
+# ---------- 27 Nov gap fix: warm-up box notes, a support card and tools on every problem (defs/_g3gap.py)
+from defs._g3gap import done, S, W, wmul, wsub, SH, NL, GRID  # noqa: E402
+
+SA = lambda *n: SH(*n, show=("sides", "angles"))
+TEST = "Fold a paper corner to test for right angles. Lay a ruler on the sides to compare lengths."
+
+
+def nm(shape, clues):
+    """support card: name one quadrilateral from its attributes."""
+    return S([f"Make the shape on a geoboard or with straws.", TEST, f"Check the clues: {clues}. It is a {shape}."],
+             ["Trace the shape. Mark equal sides with the same tick. Mark right angles with a small square.", "Read the marks to name it."],
+             "“Count the sides. Check the angles. Check which sides are equal.”", [SA(shape)])
+
+
+done(L, warm=[
+    wmul(9, 4),
+    W("In this box we subtract 1,000 dh − 650 dh.", ["Count on from 650 to 700: 50.", "Count on from 700 to 1,000: 300.", "50 + 300 = 350 dh."],
+      "Subtraction is the difference: count on to friendly numbers.", "Frame: “1,000 − 650 = ___.”", "Use a number line from 650 to 1,000.",
+      "Writing 450 or 1,650. Response: “Count on from 650 to 1,000.”", [NL(600, 1000, 50, labels="all", jumps=[[650, 700, "+50"], [700, 1000, "+300"]])],
+      S(["Show 1,000 dh as 10 piles of 100 dh. Take away 650 dh: break 1 pile.", "Count what is left: 350 dh."], ["Draw a number line from 650 to 1,000.", "Jump +50, then +300."], "“Count on to a friendly number first.”",
+        [NL(600, 1000, 50, labels="all", jumps=[[650, 700, "+50"], [700, 1000, "+300"]])])),
+    W("In this box we multiply 4 × 5 cm: the perimeter of a square.", ["A square has 4 equal sides.", "4 sides of 5 cm: 4 × 5.", "20 cm."],
+      "Perimeter of a square: 4 times one side.", "Frame: “4 sides of 5 cm is ___ cm.”", "Make a square with 4 straws of 5 cm.",
+      "Writing 9 (4 + 5) or 25. Response: “4 sides of 5. Count in 5s.”", [GRID(5, 5)],
+      S(["Make a square with 4 straws of 5 cm.", "Lay them end to end: 5, 10, 15, 20."], ["Draw the square. Write 5 on each side.", "Count in 5s: 20."], "“4 equal sides of 5 cm.”", [GRID(5, 5)])),
+    W("In this box we round 4,385 to the nearest 100.", ["4,385 is between 4,300 and 4,400.", "The tens digit is 8: 5 or more rounds up.", "4,400."],
+      "Find the 2 hundreds on each side. Which is nearer?", "Frame: “4,385 is nearer ___.”", "Use a number line from 4,300 to 4,400.",
+      "Writing 4,390 (nearest 10). Response: “Nearest 100: look at the tens.”", [NL(4300, 4400, 10, labels=[4300, 4350, 4400], marks=[4385])],
+      S(["Make a floor line from 4,300 to 4,400. Stand on 4,385.", "Walk to the nearer end: 4,400."], ["Draw the line. Mark the halfway 4,350.", "4,385 is past halfway."], "“4,385 is nearer 4,400.”", [NL(4300, 4400, 10, labels=[4300, 4350, 4400], marks=[4350, 4385])])),
+], sup={
+    "prereq": [
+        S(["Make the shape with straws.", "Count the straws: 5."], ["Trace it. Tick each side.", "5 ticks."], "“Count each side once.”", [SH("pentagon")]),
+        S(["Put a paper corner in each corner of a book.", "It fits 4 times."], ["Draw a rectangle. Draw a small square in each corner.", "Count: 4."], "“A rectangle has 4 right angles.”", [SA("rectangle")]),
+        S(["Make the shape with 3 straws.", "3 sides, 3 corners: a triangle."], ["Trace it. Tick each side: 3.", "Tri means 3."], "“3 sides is a triangle.”", [SH("triangle")]),
+    ],
+    "ido": [
+        S(["Make each shape with straws. Count the straws.", "4 straws and closed: a quadrilateral."], ["Trace each shape. Tick each side.", "Circle the shapes with 4 ticks and no gaps."], "“Quad means 4: 4 straight sides.”", [SH("pentagon", "square", show=("sides", "vertices"))]),
+        nm("rectangle", "4 sides, 4 right angles, opposite sides equal"),
+        nm("rhombus", "4 equal sides, no right angles"),
+    ],
+    "wedo": [
+        S(["Make each shape with straws. Count the straws.", "Keep the shapes with 4 straight sides."], ["Trace each shape. Tick each side.", "Circle the shapes with 4 ticks."], "“4 straight sides: a quadrilateral.”", [SH("square", "kite", "hexagon", "trapezoid")]),
+        nm("trapezoid", "4 sides, 1 pair of parallel sides"),
+        S(["Make a square and a rectangle with straws.", "Test the corners of the square: 4 right angles, just like a rectangle."], ["Draw both. Mark the right angles.", "The square has every rectangle mark, and its sides are equal too."], "“A square is a special rectangle.”", [SA("square", "rectangle")]),
+        S(["Make the shape with straws.", TEST], ["Trace it. Mark equal sides and right angles.", "Write 2 things you see: 4 sides, 4 right angles."], "“Attributes are the sides and angles.”", [SA("rectangle")]),
+    ],
+    "youdo": [
+        nm("square", "4 equal sides, 4 right angles"),
+        nm("parallelogram", "2 pairs of parallel sides, opposite sides equal, no right angles"),
+        S(["Make the shape on a geoboard.", "Test each corner with a paper corner. Count the ones that fit: 2."], ["Trace it. Draw a small square in each right angle.", "Count the small squares."], "“Test every corner.”", [SH("trapezoid", show=("angles",))]),
+        S(["Make each shape with straws.", TEST, "Keep the rectangles, rhombuses and squares."], ["Trace each shape. Mark equal sides and right angles.", "Circle the shapes you keep."], "“Check the sides and the angles.”", [SA("rectangle", "rhombus", "square", "kite")]),
+        S(["Make the shape with straws.", "Lay a ruler along the top and the bottom: they never meet."], ["Trace it. Draw arrows on the parallel sides.", "Write: 4 sides, 1 pair of parallel sides."], "“Parallel sides never meet.”", [SA("trapezoid")]),
+        S(["Make the shape with 4 equal straws.", "Test the corners: no right angles."], ["Draw a square and a rhombus.", "Both have 4 equal sides. Only the square has right angles."], "“4 equal sides is not enough for a square.”", [SA("rhombus", "square")]),
+        S(["Make 2 shapes with 4 straws each: a square and a kite.", "Make 2 shapes with 3 and 5 straws."], ["Draw them on dot paper.", "Tick the sides to check."], "“A quadrilateral has 4 sides.”", [{"k": "dots"}]),
+        S(["Make the shape: 4 sides, 4 right angles, sides not all equal.", "That is a rectangle, not a square."], ["Draw it on grid paper: 2 long sides, 2 short sides.", "Mark the right angles."], "“4 right angles and unequal sides: a rectangle.”", [SA("square", "rectangle", "rhombus")]),
+    ],
+    "exit": [
+        S(["Make each shape with straws.", TEST, "Keep the rectangles, rhombuses and squares."], ["Trace each shape. Mark equal sides and right angles.", "Circle the shapes you keep."], "“Check the sides and the angles.”", [SA("square", "trapezoid", "rhombus", "kite")]),
+        nm("rhombus", "4 equal sides, no right angles"),
+    ],
+})

@@ -185,3 +185,56 @@ attach(L, {
           "Read aloud.", "Circling True. Note it.", reveals="Knows acute is less than a right angle."),
     ],
 })
+
+# ---------- 27 Nov gap fix: warm-up box notes, a support card on every problem (defs/_g3gap.py)
+from defs._g3gap import done, S, W, wmul, wdiv, ANG, SH, CLK, GRID  # noqa: E402
+
+
+def name(deg, nm):
+    """support card: name one angle by testing it with a paper right angle."""
+    cmp = {"right": "It fits the corner exactly.", "acute": "It is smaller than the corner: it fits inside.", "obtuse": "It is bigger than the corner: it opens wider."}[nm]
+    return S(["Fold a paper circle into quarters to make a right angle tester.", "Put the corner of the tester on the vertex. Line up one arm.", cmp],
+             ["Trace the angle. Draw a square corner at the vertex in pencil.", f"Compare the arms with the square corner: {nm}."],
+             "“Less than a right angle is acute. More is obtuse.”", [ANG(deg)])
+
+
+TURN = lambda **k: dict({"k": "turns", "start": "up"}, **k)
+
+done(L, warm=[
+    wmul(9, 6),
+    W("In this box we find the perimeter: 2 × (7 + 2).", ["Add one long side and one short side: 7 + 2 = 9.", "There are 2 of each: 2 × 9.", "18 cm."],
+      "Perimeter of a rectangle: add a long side and a short side, then double.", "Frame: “The perimeter is ___ cm.”", "Draw a 7 by 2 rectangle on cm grid paper.",
+      "Writing 14 or 16 (doubles one side only). Response: “Do the brackets first: 7 + 2.”", [GRID(7, 2)],
+      S(["Make the rectangle with straws: 2 of 7 cm and 2 of 2 cm.", "Lay them end to end: 18 cm."], ["Draw the rectangle. Write 7, 2, 7, 2 on the sides.", "7 + 2 + 7 + 2 = 18."], "“All 4 sides.”", [GRID(7, 2)])),
+    wdiv(72, 3),
+    W("In this box we name the turn of the arrow.", ["The arrow starts pointing up.", "It turns clockwise to point right.", "1 quarter turn."],
+      "From up to right clockwise is a quarter turn.", "Frame: “It makes a ___ turn clockwise.”", "Stand up and face the front. Turn to face the right wall.",
+      "Saying half turn. Response: “A half turn faces the back. Did it turn that far?”", [TURN(turn=1, dir="clockwise")],
+      S(["Stand facing the board. Turn to face the right wall.", "That is 1 quarter of a full turn."], ["Draw a circle. Shade 1 quarter from 12 to 3.", "The arrow moves through 1 quarter."], "“A quarter turn is a right angle.”", [TURN(turn=1, dir="clockwise")])),
+], sup={
+    "prereq": [
+        S(["Stand facing the front. Make a quarter turn.", "Find the angle that makes the same square corner."], ["Draw a square corner. Lay each angle on it.", "The one that matches is a quarter turn."], "“A quarter turn makes a right angle.”", [ANG(90)]),
+        S(["Put a paper corner in each corner of a rectangle (a book).", "It fits 4 times."], ["Draw the rectangle. Draw a small square in each corner.", "Count: 4."], "“A rectangle has 4 right angles.”", [SH("rectangle", show=("angles",))]),
+        S(["Stand facing the front. Turn until you face the back.", "That is 2 quarter turns: a half turn."], ["Draw a circle. Shade half of it.", "The arrow points the other way."], "“A half turn faces the opposite way.”", [TURN(turn="half")]),
+    ],
+    "ido": [name(90, "right"), name(40, "acute"), name(125, "obtuse")],
+    "wedo": [
+        S(["Test each angle with the paper right angle tester.", "A and C fit inside the corner: acute."], ["Trace each angle. Draw a square corner on each.", "Circle the ones smaller than the square corner."], "“Acute is less than a right angle.”", [ANG(60), ANG(30), ANG(90)]),
+        S(["Test each corner of the shape with the tester.", "Sort: right, acute, obtuse."], ["Trace the shape. Mark each corner R, A or O.", "Write the letters in the table."], "“Test every corner.”", [SH("trapezoid", show=("angles",))]),
+        S(["Make an obtuse angle with 2 straws.", "Lay the tester on it: the angle opens wider than the corner."], ["Draw a right angle and an obtuse angle from the same vertex.", "The obtuse one is bigger."], "“Obtuse is more than a right angle.”", [ANG(120), ANG(90)]),
+        S(["Set a real clock to 3:00.", "Put the tester between the hands: it fits."], ["Draw the clock. Shade from 12 to 3: 1 quarter.", "The hands make a right angle."], "“A quarter of the clock is a right angle.”", [CLK("3:00"), ANG(90)]),
+    ],
+    "youdo": [
+        name(70, "acute"), name(90, "right"), name(150, "obtuse"),
+        S(["Open 2 straws less than the tester corner.", "Do it twice: 2 acute angles."], ["Draw a square corner lightly. Draw 2 arms inside it.", "Rub out the square corner."], "“Acute fits inside the corner.”", [ANG(45)]),
+        S(["Use the corner of the tester to draw 2 right angles.", "Draw the small square at each vertex."], ["Draw along the edge of a ruler and the tester.", "Mark each with a small square."], "“A right angle is a square corner.”", [ANG(90)]),
+        S(["Test each angle with the tester.", "A and C open wider than the corner: obtuse."], ["Trace each angle. Draw a square corner on each.", "Circle the ones bigger than the square corner."], "“Obtuse opens wider than a right angle.”", [ANG(100), ANG(160), ANG(90)]),
+        S(["Test each corner of the shape with the tester.", "Count the right angles and the obtuse angles."], ["Trace the shape. Mark each corner R or O.", "Count each letter."], "“Test every corner.”", [SH("pentagon", show=("angles",))]),
+        S(["Make angle B with 2 short straws, then with 2 long straws. Open them the same amount.", "The tester shows the same angle both times: acute."], ["Draw the same angle with short arms and long arms.", "The turn is the same."],
+          "“The turn matters, not the length of the arms.”", [ANG(40)]),
+    ],
+    "exit": [
+        S(["Test each angle with the paper tester.", "Inside: acute. Fits: right. Wider: obtuse."], ["Trace each angle. Draw a square corner on each.", "Write acute, right or obtuse."], "“Compare with a right angle.”", [ANG(50), ANG(90), ANG(130)]),
+        S(["Make a right angle and an acute angle with straws.", "The acute angle turns less."], ["Draw both from one vertex.", "The acute angle is inside the right angle."], "“Acute is less than a quarter turn.”", [ANG(40), ANG(90)]),
+    ],
+})

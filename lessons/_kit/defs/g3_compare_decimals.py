@@ -204,3 +204,83 @@ attach(L, {
 })
 big_boxes(L)
 finish(L)
+
+# ---------- 27 Nov gap fix: warm-up box notes, a support card on every problem (defs/_g3gap.py)
+from defs._g3gap import done, S, W, wmul, wadd, PV, PVD, DG, NL, CMP  # noqa: E402
+
+_PL = ["ones", "tenths", "hundredths"]
+
+
+def _dg(x):
+    w, _, f = x.partition(".")
+    f = (f + "00")[:2]
+    return [int(w), int(f[0]), int(f[1])]
+
+
+def cmpd(a, b):
+    """support card: compare 2 decimals (strings) place by place."""
+    da, db = _dg(a), _dg(b)
+    i = next((k for k in range(3) if da[k] != db[k]), None)
+    if i is None:
+        step, sym = f"Ones, tenths and hundredths are all the same: {a} = {b}.", "="
+    else:
+        sym = ">" if da[i] > db[i] else "<"
+        same = f"The {', '.join(_PL[:i])} are the same. " if i else ""
+        step = f"{same}Compare the {_PL[i]}: {da[i]} and {db[i]}. So {a} {sym} {b}."
+    return S([f"Build {a} and {b} with place value counters (ones, tenths, hundredths).", "Start on the left. Compare the ones first.", step],
+             [f"Write {a} and {b} in a place value chart, one under the other.", "Line up the decimal points. Ring the first column that is different."],
+             "“Compare from the left. The first different digit decides.”", [PVD(a), PVD(b)])
+
+
+done(L, warm=[
+    wmul(8, 7),
+    W("In this box we write 34 hundredths as a decimal.", ["34 hundredths is 3 tenths and 4 hundredths.", "Write 0 ones, then the point.", "0.34."],
+      "Hundredths are the second place after the decimal point.", "Frame: “34 hundredths is 0.___.”", "Shade 34 squares on a hundred square.",
+      "Writing 34 or 0.034. Response: “3 tenths, 4 hundredths. 2 places after the point.”", [DG(34), PVD("0.34")],
+      S(["Shade 34 squares of a hundred square: 3 columns and 4 more.", "3 columns are 3 tenths. 4 squares are 4 hundredths."], ["Write 0, 3, 4 in an O t h chart.", "Read it: 0.34."],
+        "“3 tenths and 4 hundredths is 0.34.”", [DG(34), PVD("0.34")])),
+    W("In this box we compare 4,307 and 4,370.", ["Thousands: 4 and 4, the same.", "Hundreds: 3 and 3, the same.", "Tens: 0 and 7. 0 < 7, so 4,307 < 4,370."],
+      "Compare from the biggest place. The first different digit decides.", "Frame: “4,307 is less than 4,370.”", "Write both in a Th H T O chart, one under the other.",
+      "Writing > because 7 ones is more. Response: “Start on the left. Which column is different first?”", [CMP(4307, 4370)],
+      S(["Build both numbers with place value counters.", "Line up the columns. The tens are different: 0 tens and 7 tens."], ["Write both in a chart. Ring the first different column.", "0 tens < 7 tens."],
+        "“Start with the biggest place.”", [PV(4307), PV(4370)])),
+    wadd(345, 278),
+], sup={
+    "prereq": [
+        S(["Build 27 and 21 with tens and ones.", "The tens are the same: 2. Compare the ones: 7 > 1."], ["Write both in a T O chart.", "Ring the ones: 7 and 1."], "“Same tens. Compare the ones.”", [CMP(27, 21)]),
+        S(["Build 6.51 with counters: 6 ones, 5 tenths, 1 hundredth.", "The 5 is 5 tenth counters: 0.5."], ["Write 6.51 in an O t h chart.", "The 5 is in the tenths column."], "“Which column is the 5 in? Tenths.”", [PVD("6.51")]),
+        S(["Put 4 one counters, 2 tenth counters and 3 hundredth counters in a chart.", "Read the digits: 4.23."], ["Draw the O t h chart with dots: 4, 2, 3.", "Write each count under its column."], "“4 ones, 2 tenths, 3 hundredths is 4.23.”", [PVD("4.23")]),
+    ],
+    "ido": [cmpd("2.35", "1.62"), cmpd("3.42", "3.27"), cmpd("4.56", "4.52")],
+    "wedo": [
+        S(["Shade 16 squares on one hundred square and 3 columns on another.", "0.16 is 1 column and 6 squares. 0.3 is 3 columns."], ["Draw both in an O t h chart.", "Tenths: 1 and 3. 1 tenth < 3 tenths."],
+          "“Compare the tenths first, not the whole number of hundredths.”", [DG(16), DG(30)]),
+        S(["Shade 4 columns of one hundred square. Shade 40 squares of another.", "They cover the same: 0.4 = 0.40."], ["Write both in a chart. 0.40 has 0 hundredths.", "A 0 at the end adds nothing."],
+          "“0 hundredths adds nothing.”", [DG(40), PVD("0.4"), PVD("0.40")]),
+        S(["Build 3.16 and 2.76 with counters: 3 ones beats 2 ones.", "Build 5.34 and 5.39: same ones, same tenths, 4 < 9 hundredths."], ["Write each pair in a chart.", "Ring the first different column in each pair."],
+          "“Compare from the left.”", [PVD("3.16"), PVD("2.76"), PVD("5.39")]),
+    ],
+    "youdo": [
+        cmpd("1.47", "0.76"),
+        S(["Build 6.73 and 2.98: 6 ones beats 2 ones.", "Build 4.5 and 4.8: same ones, 5 tenths < 8 tenths."], ["Write each pair in a chart.", "Ring the first different column."],
+          "“Compare from the left.”", [PVD("6.73"), PVD("2.98"), NL(4, 5, 0.1, decimals=1, labels="ends", marks=[4.5, 4.8])]),
+        S(["Shade 0.63 and 0.7 on 2 hundred squares: 6 tenths < 7 tenths.", "Shade 0.4 and 0.40: the same.", "0.5 and 0.29: 5 tenths > 2 tenths."], ["Write each pair in a chart.", "Compare the tenths first."],
+          "“Tenths first. 0 at the end adds nothing.”", [DG(63), DG(70), DG(29)]),
+        S(["Build each number with tenths and hundredths counters.", "Line them up. Look at the tenths: 7, 8, 0, 5. 8 tenths is the most."], ["Write all 4 in a chart, one under the other.", "Ring the tenths column."],
+          "“The most tenths wins when there are 0 ones.”", [PVD("0.8"), PVD("0.75")]),
+        S(["Make a floor number line from 2 to 3.2 in tenths. Stand on 2.5.", "Stand on each number: is it to the right of 2.5?"], ["Draw the line. Mark 2.5.", "Mark 2.48, 2.6, 2.05, 3.1, 2.52. Circle the ones to the right."],
+          "“Greater than 2.5 means to the right of 2.5.”", [NL(2, 3.2, 0.1, decimals=1, labels="all", marks=[2.5, 2.48, 2.6, 2.05, 3.1, 2.52])]),
+        S(["Shade 0.5 and 0.72 on 2 hundred squares: 5 columns < 7 columns.", "Build 3.08 and 3.8 with counters: 0 tenths < 8 tenths."], ["Write each pair in a chart. Ring the tenths.", "3.08 has 0 tenths."],
+          "“Same ones? Compare the tenths.”", [DG(50), DG(72), PVD("3.08"), PVD("3.8")]),
+        S(["Build 0.34. Try each digit card in 0.3_.", "Keep the cards that make a number bigger than 0.34.", "For 2.4_, keep the cards that make a number less than 2.42."],
+          ["Draw a 0.3 to 0.4 number line in hundredths. Mark 0.34.", "Every number to the right is greater."], "“Same tenths. Compare the hundredths.”",
+          [NL(0.3, 0.4, 0.01, decimals=2, labels="ends", marks=[0.34]), NL(2.4, 2.5, 0.01, decimals=2, labels="ends", marks=[2.42])]),
+        S(["Make a floor line from 3 to 3.2 in hundredths. Stand on 3.04 and 3.19.", "Step to any mark between them."], ["Draw the line. Mark 3.04 and 3.19.", "Write a number for one mark between them."],
+          "“Between means bigger than one and smaller than the other.”", [NL(3, 3.2, 0.01, decimals=2, labels="ends", marks=[3.04, 3.19])]),
+    ],
+    "exit": [
+        S(["Shade 0.43 and 0.6 on hundred squares: 4 tenths < 6 tenths.", "Build 7.04 and 7.09: same ones and tenths, 4 < 9 hundredths.", "0.4 and 0.40 cover the same."],
+          ["Write each pair in a chart.", "Ring the first different column."], "“Compare from the left.”", [DG(43), DG(60), PVD("7.04"), PVD("7.09")]),
+        S(["Shade 0.5 and 0.72 on 2 hundred squares.", "5 full columns is less than 7 full columns."], ["Write both in a chart.", "Tenths: 5 < 7."], "“5 tenths is less than 7 tenths.”", [DG(50), DG(72)]),
+    ],
+})

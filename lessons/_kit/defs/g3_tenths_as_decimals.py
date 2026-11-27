@@ -77,7 +77,7 @@ L["warm4"] = [
     Wm("Circle the greater fraction." + choices(["4/7", "4/9"]), "4/7", "Which is greater, 4/7 or 4/9?", "Fractions", "last month"),
     Wm(wq("How many minutes are in half an hour?", None, "{B} minutes"), "30", "How many minutes are in half an hour?", "Time", "last term"),
 ]
-L["student_intro"] = "In this lesson we will write tenths as fractions and as decimals. We see that 1 tenth has two names: 1/10 and 0.1."
+L["student_intro"] = "In this lesson we will write tenths as fractions and as decimals. We see that 1 tenth can be written 2 ways: as a fraction and as 0.1."
 
 # ---------- Guide D (Y4 Spr B4 Step 2), keyed to problem types ----------
 L["guide_src"] = "Guide D · WRM Y4 · Spring · Block 4 · Step 2 · Tenths as decimals"
@@ -195,3 +195,60 @@ for p, g in zip(L["exit"], [
         watch="Circling 0.10. Note who for tomorrow.", reveals="Knows 10 tenths make 1 whole."),
 ]): p["guide"] = g
 finish(L)
+
+# ---------- 27 Nov gap fix: warm-up box notes, a support card on every problem (defs/_g3gap.py)
+from defs._g3gap import done, S, W, wmul, wadd, PV, DG, NL, FB, CLK  # noqa: E402
+
+OT = lambda x: PV(str(x), ["O", "t"])
+NL1 = lambda *m: NL(0, 1, 0.1, decimals=1, labels="ends", marks=list(m))
+
+
+def td(n, extra=None):
+    """support card: n tenths as a decimal."""
+    return S([f"Fold a strip into 10 equal parts. Shade {n}.", f"Each part is 1 tenth: {n} tenth{'s' if n != 1 else ''}.", f"Write 0 ones, then the point, then {n}: 0.{n}."],
+             [f"Draw an O t chart. Write 0 in the ones and {n} in the tenths.", f"Read: 0.{n}."], f"“{n} tenth{'s' if n != 1 else ''} is 0.{n}.”", [DG(n, grid=10), OT(f"0.{n}")], extra)
+
+
+def arrow(n):
+    return S(["Make a floor line from 0 to 1 with 10 equal steps.", f"Start at 0. Count the steps to the arrow: {n}.", f"{n} tenths: 0.{n}."],
+             ["Draw the line. Write 0.1, 0.2 … under each mark.", f"The arrow is {n} jumps from 0: 0.{n}."], "“Count the jumps from 0.”", [NL1(round(n / 10, 1))])
+
+
+done(L, warm=[
+    wmul(7, 4),
+    wadd(2346, 1528),
+    W("In this box we compare 4 sevenths and 4 ninths.", ["Both have 4 parts.", "Sevenths are bigger parts than ninths.", "4 sevenths is greater."],
+      "Same numerator: fewer parts in the whole means bigger parts.", "Frame: “4 sevenths is greater than 4 ninths.”", "Fold 2 strips: 7 parts and 9 parts. Shade 4 of each.",
+      "Circling 4 ninths because 9 is bigger. Response: “More parts means smaller parts.”", [FB(7, 4), FB(9, 4)],
+      S(["Fold one strip into 7 parts and one into 9. Shade 4 of each.", "Lay them side by side."], ["Draw 2 bars the same length: 7 parts and 9 parts.", "Shade 4 of each. Which is longer?"], "“Sevenths are bigger than ninths.”", [FB(7, 4), FB(9, 4)])),
+    W("In this box we find the minutes in half an hour.", ["1 hour is 60 minutes.", "Half of 60 is 30.", "30 minutes."],
+      "Half an hour: the minute hand goes halfway round.", "Frame: “Half an hour is ___ minutes.”", "Move the minute hand of a real clock from 12 to 6.",
+      "Writing 50 or 12. Response: “Count in 5s from 12 to 6.”", [CLK("3:00", "3:30")],
+      S(["Move the minute hand from 12 to 6, counting in 5s: 30."], ["Draw a clock. Shade half of it.", "Count in 5s on the shaded half: 30."], "“Half an hour is 30 minutes.”", [CLK("3:00", "3:30")])),
+], sup={
+    "prereq": [
+        S(["Fold a strip into 10 equal parts. Shade 3.", "3 out of 10 parts: 3/10."], ["Draw the bar. Shade 3.", "Write 3 on top, 10 under."], "“3 out of 10 equal parts.”", [FB(10, 3)]),
+        S(["Count 10 cubes. Snap them into a ten rod.", "10 ones make 1 ten."], ["Draw 10 dots. Ring them: 1 ten.", "10 ones = 1 ten."], "“10 ones make 1 ten.”", [PV(10, ["T", "O"])]),
+        S(["Make a floor line from 0 to 1 with 10 equal steps.", "Each step is 1 tenth."], ["Draw the line in 10 jumps.", "Write 1/10 over one jump."], "“10 equal intervals: each is 1 tenth.”", [NL1()]),
+    ],
+    "ido": [td(1), td(8, "8 tenths = 8/10 = 0.8: 3 ways to write the same amount."), arrow(3)],
+    "wedo": [
+        td(4), td(6),
+        S(["Fold a strip into 10 parts. Shade all 10.", "10 tenths fill the whole strip: 1 whole, not 0.10."], ["Draw an O t chart. 10 tenths: exchange for 1 one.", "Write 1 in the ones, 0 in the tenths: 1."], "“10 tenths make 1 whole.”", [DG(10, grid=10), OT(1)]),
+        S(["Make a floor line from 0 to 1 in tenths.", "Count 7 steps from 0 and put a counter. Count 2 steps and put another."], ["Draw the line. Draw an arrow at the 7th mark and the 2nd mark.", "Label 0.7 and 0.2."], "“Count the jumps from 0.”", [NL1(0.7, 0.2)]),
+    ],
+    "youdo": [
+        td(5),
+        S(["Shade 2 parts of a tenths strip: 0.2.", "Shade 9 parts of another: 9/10."], ["Draw both strips.", "Write each as a decimal and a fraction."], "“2 tenths is 0.2. 9 tenths is 9/10.”", [DG(2, grid=10), DG(9, grid=10)]),
+        arrow(6),
+        td(7, "In words: 7 tenths."),
+        td(3),
+        S(["Shade 5 parts of a tenths strip.", "Match it to each card: 5/10 and 0.5 show the same."], ["Draw the strip. Write 5/10 and 0.5 under it.", "0.05 is 5 hundredths: different."], "“5 tenths is 5/10 and 0.5.”", [DG(5, grid=10)]),
+        S(["Make a floor line from 0 to 1 in tenths.", "Count the steps to each empty box: 4 and 9."], ["Draw the line. Write 0.1, 0.2 … under each mark.", "Fill the boxes."], "“Count in tenths.”", [NL1(0.4, 0.9)]),
+        S(["Write each number on a card. Put each one on a floor line in tenths.", "Read them from left to right: 0.2, 0.4, 0.7, 0.9."], ["Draw the line. Mark each number.", "Left to right is smallest to greatest."], "“Further right is greater.”", [NL1(0.7, 0.2, 0.9, 0.4)]),
+    ],
+    "exit": [
+        td(7, "7 tenths = 7/10 = 0.7."),
+        S(["Fold a strip into 10 parts. Shade all 10.", "10 tenths fill the strip: 1 whole."], ["Draw an O t chart. Exchange 10 tenths for 1 one.", "Write 1."], "“10 tenths make 1 whole.”", [DG(10, grid=10)]),
+    ],
+})

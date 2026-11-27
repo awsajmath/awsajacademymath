@@ -185,3 +185,75 @@ attach(L, {
     ],
 })
 keep_amounts(L)
+
+# ---------- 27 Nov gap fix: warm-up box notes, a support card and tools on every problem (defs/_g3gap.py)
+from defs._g3gap import done, S, W, wmul, wadd, wdiv, MON, NL, COL  # noqa: E402
+
+BM = lambda **k: dict({"k": "barmodel", "unit": "dh"}, **k)
+
+
+def amt(d):
+    r, x = divmod(d, 100)
+    return f"QR {r} and {x} dh" if x else f"QR {r}"
+
+
+def add(parts, extra=None):
+    t = sum(parts)
+    return S(["Make each amount with play notes and coins.", "Push them together. Add the riyals, then the dirhams.", f"Swap 100 dh for QR 1 if you can. Total: {amt(t)}."],
+             [f"Draw a bar model: " + " + ".join(amt(p) for p in parts) + ".", "Write each part in dirhams and add: " + " + ".join(str(p) for p in parts) + f" = {t} dh."],
+             "“Add riyals to riyals and dirhams to dirhams.”", [BM(mode="partwhole", whole="?", parts=list(parts)), COL("+", parts[0], parts[1])], extra)
+
+
+def diff(a, b, extra=None):
+    hi, lo = max(a, b), min(a, b)
+    return S([f"Make {amt(lo)} with play money.", f"Count on to {amt(hi)}: to the next riyal, then riyals, then the dirhams left.", f"The difference is {amt(hi - lo)}."],
+             [f"Draw a number line in dirhams from {lo} to {hi}.", "Jump to the next 100, then 100s, then the rest. Add the jumps."], "“Count on from the smaller amount.”",
+             [BM(mode="compare", bars=[{"label": "A", "value": hi}, {"label": "B", "value": lo}], diff="?"), NL(lo // 100 * 100, (hi // 100 + 1) * 100, 10, labels="ends", marks=[lo, hi])], extra)
+
+
+def times(n, each, extra=None):
+    t = n * each
+    return S([f"Make {amt(each)} {n} times with play money.", f"Add the riyals: {n} × {each // 100} = {n * (each // 100)}. Add the dirhams: {n} × {each % 100} = {n * (each % 100)}.", f"Swap 100 dh for QR 1. Total: {amt(t)}."],
+             [f"Draw {n} equal bars of {amt(each)}.", f"Write each in dirhams: {n} × {each} = {t} dh."], "“Equal groups: multiply.”", [BM(mode="equal", groups=n, each=each, total="?"), COL("x", each, n)], extra)
+
+
+done(L, warm=[
+    wmul(4, 9),
+    wadd(345, 230, "dh"),
+    W("In this box we change 1 m to centimeters.", ["A meter stick has 100 cm.", "Count in tens: 10, 20 … 100.", "1 m = 100 cm."],
+      "1 meter is 100 centimeters.", "Frame: “1 m is ___ cm.”", "Hold up a meter stick. Count the cm in tens.",
+      "Writing 10. Response: “Count the tens on the meter stick.”", [{"k": "convert", "pair": "m-cm", "rows": [1, 2]}],
+      S(["Lay a meter stick on the floor.", "Count the cm in tens: 100."], ["Draw a bar in 10 parts of 10 cm.", "10 × 10 = 100."], "“1 meter is 100 centimeters.”", [{"k": "convert", "pair": "m-cm", "rows": [1, 2]}])),
+    wdiv(36, 4),
+], sup={
+    "prereq": [
+        S(["Swap a QR 1 note for 2 coins of 50 dh.", "Take away 1 coin: 50 dh left."], ["Draw QR 1 as a bar of 100 dh.", "Cross out 50: 50 left."], "“QR 1 is 100 dirhams.”", [MON([1], []), MON([], [50, 50])]),
+        S(["Lay coins of 25 dh and 10 dh: 35 dh.", "Add coins until you reach 100 dh: 65 dh more."], ["Draw a number line from 35 to 100.", "Jump +5 to 40, +60 to 100: 65."], "“Count on to 100.”", [NL(30, 100, 5, labels="all", jumps=[[35, 40, "+5"], [40, 100, "+60"]])]),
+        S(["Lay 3 groups of QR 2 in notes.", "Count: 2, 4, 6. QR 6."], ["Draw 3 bars of QR 2.", "3 × 2 = 6."], "“3 groups of QR 2.”", [BM(mode="equal", groups=3, each=200, total="?")]),
+    ],
+    "ido": [
+        add([240, 300], "QR 3 more than the pen: add QR 3."),
+        times(3, 360),
+        diff(370, 845),
+    ],
+    "wedo": [
+        add([150, 150, 425]),
+        S(["Make QR 15 and 50 dh with play money.", "Share it into 5 piles: QR 3 each, then 10 dh each.", "Each friend gets QR 3 and 10 dh."], ["Draw a bar of 1,550 dh split into 5 equal parts.", "1,550 ÷ 5 = 310 dh."], "“Share the riyals, then the dirhams.”",
+          [BM(mode="share", total=1550, groups=5, each="?"), COL("/", 1550, 5)]),
+        S(["Make QR 10 with play money. Take away QR 6 and 75 dh.", "Count the change: QR 3 and 25 dh."], ["Draw a bar of 1,000 dh. One part is 675 dh.", "1,000 − 675 = 325 dh."], "“Change is what is left.”", [BM(mode="partwhole", whole=1000, parts=[675, "?"]), COL("-", 1000, 675)]),
+        diff(795, 450, "Tiny is right: the book is QR 3 and 45 dh cheaper."),
+    ],
+    "youdo": [
+        add([225, 350]),
+        S(["Make QR 10 with play money. Take away QR 6 and 40 dh.", "Count what is left: QR 3 and 60 dh."], ["Draw a bar of 1,000 dh. One part is 640.", "1,000 − 640 = 360 dh."], "“What is left?”", [BM(mode="partwhole", whole=1000, parts=[640, "?"]), COL("-", 1000, 640)]),
+        times(4, 125),
+        diff(820, 1550),
+        S(["Make QR 6 and 50 dh. Share it into 2 equal piles.", "QR 3 each, then 25 dh each: QR 3 and 25 dh."], ["Draw a bar of 650 dh split into 2.", "650 ÷ 2 = 325 dh: not QR 3 and 50 dh."], "“Half means 2 equal parts.”", [BM(mode="share", total=650, groups=2, each="?")]),
+        S(["Work out each total with play money.", "2 × QR 4 and 80 dh = QR 9 and 60 dh. QR 6 and 50 dh + QR 3 and 75 dh = QR 10 and 25 dh. 3 × QR 3 and 20 dh = QR 9 and 60 dh."],
+          ["Write each total in dirhams: 960, 1,025, 960.", "Compare each with 1,000 dh."], "“Work out each total. Then compare with QR 10.”", [BM(mode="equal", groups=2, each=480, total="?"), BM(mode="equal", groups=3, each=320, total="?")]),
+        times(3, 360, "Then take away QR 5: QR 10 and 80 dh − QR 5 = QR 5 and 80 dh."),
+        S(["Make QR 15. Take away 2 books of QR 4 and 75 dh: QR 9 and 50 dh.", "QR 5 and 50 dh is left. Share it into 2 piles: QR 2 and 75 dh each."], ["Draw a bar of 1,500 dh: 950 and the rest.", "1,500 − 950 = 550. 550 ÷ 2 = 275."], "“3 steps: books, what is left, share.”",
+          [BM(mode="partwhole", whole=1500, parts=[950, "?"]), BM(mode="share", total=550, groups=2, each="?")]),
+    ],
+    "exit": [diff(370, 845), add([150, 150, 425])],
+})

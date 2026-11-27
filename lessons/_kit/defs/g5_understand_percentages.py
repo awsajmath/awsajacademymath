@@ -18,7 +18,7 @@ WHB = lambda: hsq(0, cell=30).replace("<svg ", '<svg data-write="1" ', 1)
 WARM4 = [
     calc("7 × 8 =", "56", "Multiply facts", "fluency"),
     Wm(big("Solve: <i>a</i> + 15 = 42") + big("<i>a</i> = {B}"), "27", "Solve: a + 15 = 42", "Algebra", "last week"),
-    Wm(big(f"Simplify {sf(6, 8)}.") + big("{F}"), "3/4", "Simplify 6 eighths.", "Fractions", "last month"),
+    Wm(big(f"Simplify {sf(6, 8)}.") + big("{F}"), "3 quarters", "Simplify 6 eighths.", "Fractions", "last month"),
     calc("3.6 × 10 =", "36", "Decimals", "last term"),
 ]
 

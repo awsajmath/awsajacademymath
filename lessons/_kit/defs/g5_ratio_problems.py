@@ -18,7 +18,7 @@ WARM4 = [
        "It is 3 °C. It gets 5 °C colder. What is the temperature now?", "Negative numbers", "last week"),
     Wm(wq("2 angles in a triangle are 70° and 50°. Find the third angle.") + big("{B} °"), "60°",
        "A triangle has angles 70° and 50°. Find the third angle.", "Angles", "last month"),
-    calc("3/4 of 20 =", "15", "Fractions of amounts", "last term"),
+    dict(calc("3/4 of 20 =", "15", "Fractions of amounts", "last term"), slide="3 quarters of 20 = ___"),
 ]
 
 L = dict(

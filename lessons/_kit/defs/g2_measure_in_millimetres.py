@@ -24,7 +24,7 @@ L = dict(
     wrm="WRM Year 3 · Spring Block 2 · Step 2",
     student_intro="In this lesson we will measure lines in millimeters. 10 millimeters make 1 centimeter.",
     warm4=[
-        dict(q=f'Write the number that is 10 more.{frame(f"345 → {BOX}")}', a="355", slide="10 more than 345 is ___",
+        dict(q=f'Write the number that is 10 more.{frame(f"45 → {BOX}")}', a="55", slide="10 more than 45 is ___",
              strand="Place value", when="last term"),
         dict(q='<p class="big">4 × 5 =</p>', a="20", slide="4 × 5 = ___", strand="Multiply", when="last month", calc=True),
         dict(q=f'Count the sides.{pic(poly(6))}{frame(f"A hexagon has {BOX} sides.")}', a="6", slide="A hexagon has ___ sides.",
@@ -209,3 +209,88 @@ finish(L, {
              watch="Writing 7 or 7.5. Note who reads cm only.", reveals="Reads part of a cm in mm.", tools=[RU(0, 7.5)]),
     ],
 })
+
+
+# ---- 27 Nov (G2 gaps, half B): Visual / concrete support card on every problem; tools on every problem;
+# teacher wording and pre-loaded tools for each of the 4 warm-up boxes (defs/_g2b.py)
+from defs._g2b import S, sup, W, warm, RUL, NL, CV, EQ, ARR, COL, BUN, HUND, SH2
+
+
+def _mm(n, obj="ribbon", what="line"):
+    cm, r = divmod(n, 10)
+    more = f" Then count {r} small marks: {n}." if r else ""
+    return S([f"Lay a real {what} on a ruler with mm marks. One end on 0.", f"Count the cm in 10s: 10, 20 ... {cm * 10}.{more}"],
+             [f"Draw a ruler line. Mark {cm} cm" + (f" and {r} small marks." if r else "."), f"{cm} tens of mm" + (f" and {r} more" if r else "") + f" is {n} mm."],
+             "“Each cm is 10 mm. Count in 10s, then 1s.”", [RUL(n / 10 if r else n // 10, length=10, obj=obj, mm=True), CV("cm-mm", [1, cm])])
+
+
+def _arrow(vals):
+    v = " and ".join(str(x) for x in vals)
+    return S(["Put a finger on 0 on a ruler with mm marks.", f"Count the small marks to {v}. 10 is the 1 cm mark."],
+             [f"Draw a line from 0 to 20 with 20 small marks.", f"Mark {v}. Count on from 10 for numbers past 10."],
+             "“Each small mark is 1 mm. 10 mm is 1 cm.”", [NL(0, 20, marks=list(vals)), RUL(2, length=3, mm=True)])
+
+
+def _draw(n):
+    cm, r = divmod(n, 10)
+    return S(["Put the ruler 0 on the dot.", f"Count {cm} cm (that is {cm * 10} mm), then {r} small marks.", f"Mark {n} mm. Join the dot and the mark."],
+             [f"Draw a ruler line: {cm} big jumps of 10 mm, then {r} small jumps."], f"“{cm * 10} mm and {r} more is {n} mm.”",
+             [RUL(n / 10, length=10, mm=True), NL(0, 100, 10, marks=[n])])
+
+
+sup(L, {
+    "prereq": [
+        S(["Lay the line on a ruler. One end on 0.", "Count the cm spaces: 9."], ["Draw a ruler line. Shade 9 cm from 0."],
+          "“Start at 0. Count the cm.”", [RUL(9, length=10), NL(0, 10, marks=[9])]),
+        S(["Hold a real pencil by a ruler: about 15 cm.", "Hold it by a meter stick: much shorter than 1 m."], ["Draw a short bar for a pencil and a very long bar for 1 m."],
+          "“A pencil is a little longer than a ruler.”", [RUL(15, obj="pencil"), CV("m-cm", [1])]),
+        S(["Make 4 rods of 10 cubes. Add a rod each time: 50, 60, 70."], ["Draw a number line in 10s. Jump on from 60 to 70."],
+          "“Count in 10s: 10 more each time.”", [NL(0, 100, 10, marks=[40, 50, 60, 70]), BUN(70)]),
+    ],
+    "ido": [_mm(40), _mm(64), _arrow([15])],
+    "wedo": [
+        _mm(55, "crayon", "crayon"), _arrow([4, 19]),
+        S(["Put a 52 mm strip on a ruler, starting at 1 cm (10 mm).", "It ends at 62 mm. Count only the marks it covers: 52."],
+          ["Draw a ruler line. Mark 10 and 62.", "62 − 10 = 52."], "“It does not start at 0. Count from the start.”",
+          [RUL(6.2, start=1, length=10, mm=True), NL(0, 70, 10, marks=[10, 62])]),
+        _draw(68),
+    ],
+    "youdo": [
+        _mm(30), _mm(50, "pencil", "pencil"),
+        S(["Look at 1 cm on a ruler. Count the small marks inside: 10 mm.", "1 mm is just one small space."], ["Draw 1 cm as a bar. Split it into 10 tiny parts. 1 part is 1 mm."],
+          "“1 cm is 10 mm, so 1 cm is longer.”", [CV("cm-mm", [1]), RUL(1, length=3, mm=True)]),
+        _mm(46), _arrow([8, 13]), _draw(39),
+        S(["Lay a 9 cm strip on a ruler.", "Count the mm in 10s: 10, 20 ... 90."], ["Draw 9 bars of 10 mm end to end.", "9 tens is 90."],
+          "“Each cm is 10 mm. 9 cm is 9 tens of mm.”", [CV("cm-mm", [1, 5, 9]), RUL(9, length=10, mm=True)]),
+        S(["Cut a 4 cm strip. Lay it by a 40 mm line.", "They end at the same mark."], ["Draw 4 bars of 10 mm. Draw a 4 cm bar under it: the same length."],
+          "“4 cm is 4 tens of mm: 40 mm.”", [CV("cm-mm", [1, 4]), RUL(4, length=10, mm=True)]),
+    ],
+    "exit": [
+        S(["Look at 1 cm on a ruler.", "Count the small marks inside it: 10."], ["Draw 1 cm. Draw 10 small marks inside it."],
+          "“10 mm make 1 cm.”", [CV("cm-mm", [1, 2]), RUL(1, length=3, mm=True)]),
+        _mm(75),
+    ],
+})
+
+warm(L, [
+    W("In this box we find 10 more than 45.", ["45 is 4 tens and 5 ones.", "Add 1 ten: 5 tens.", "The ones stay 5: 55."],
+      "10 more changes only the tens digit.", "Frame: “10 more than 45 is ___.”", "Build 45 with base 10. Add 1 rod.",
+      "Writing 46 (1 more). Response: “10 more is 1 more ten, not 1 more one.”", [BUN(45), HUND([45, 55])],
+      S(["Build 45 with 4 rods and 5 cubes.", "Add 1 rod. Count: 55."], ["Find 45 on a 100 square.", "Jump down 1 row: 55."],
+        "“1 more ten. The ones stay the same.”", [BUN(55), HUND([45, 55])])),
+    W("In this box we find 4 × 5.", ["4 groups of 5.", "Count in 5s: 5, 10, 15, 20.", "Write 20."],
+      "4 × 5 means 4 equal groups of 5.", "Frame: “4 groups of 5 is ___.”", "Hold up 4 hands. Count the fingers in 5s.",
+      "Writing 9 (4 + 5). Response: “× means groups of. Count in 5s 4 times.”", [EQ(4, 5), ARR(4, 5)],
+      S(["Make 4 groups of 5 counters.", "Count in 5s: 5, 10, 15, 20."], ["Draw 4 rows of 5 dots. Write 5, 10, 15, 20."],
+        "“4 fives is 20.”", [EQ(4, 5), ARR(4, 5)])),
+    W("In this box we count the sides of a hexagon.", ["Put a dot on one side.", "Count each side once, round the shape.", "Stop at the dot: 6."],
+      "A hexagon has 6 straight sides.", "Frame: “A hexagon has ___ sides.”", "Give a real hexagon block. Trace each side with a finger.",
+      "Counting a side twice. Response: “Mark where you start.”", [SH2(["hexagon"])],
+      S(["Hold a hexagon pattern block.", "Touch each side as you count: 6."], ["Draw the hexagon. Tick each side as you count."],
+        "“Mark the start. Count each side once.”", [SH2(["hexagon"])])),
+    W("In this box we add 36 and 47.", ["Ones: 6 + 7 = 13.", "Exchange 10 ones for 1 ten. Write 3.", "Tens: 3 + 4 + 1 = 8. Write 83."],
+      "13 ones is 1 ten and 3 ones, so the tens get 1 more.", "Frame: “13 ones is 1 ten and 3 ones.”", "Build both numbers with base 10.",
+      "Writing 713 or 73. Response: “13 ones: exchange 10 for 1 ten.”", [COL("+", 36, 47)],
+      S(["Build 36 and 47 with rods and cubes.", "Put the ones together: 13. Swap 10 cubes for 1 rod.", "Count: 8 tens and 3 ones."],
+        ["Draw sticks and dots for both numbers.", "Circle 10 dots: 1 new ten. 83."], "“10 ones make 1 ten.”", [BUN(83), COL("+", 36, 47)])),
+])

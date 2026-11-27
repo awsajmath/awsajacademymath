@@ -179,3 +179,58 @@ attach(L, {
           "Read aloud.", "Writing 4.2 (in 0.1s). Note it.", reveals="Finds the interval before labeling."),
     ],
 })
+
+# ---------- 27 Nov gap fix: warm-up box notes, a support card and tools on every problem (defs/_g3gap.py)
+from defs._g3gap import done, S, W, wmul, wsub, PV, DG, NL, CLK  # noqa: E402
+
+
+def NLD(a, b, step=0.1, marks=()):
+    return NL(a, b, step, decimals=1, labels="ends", marks=list(marks))
+
+
+def line(a, b, marks, step=0.1, extra=None):
+    """support card: complete or read a number line from a to b counting in step."""
+    st = "tenths" if step == 0.1 else f"steps of {step}"
+    return S([f"Make a floor line from {a} to {b}. Put a sticky note at each mark.", f"Count on in {st} from {a}, one step for each mark.", "Write the number on each note: " + ", ".join(str(m) for m in marks) + "."],
+             [f"Draw the line. Write {a} and {b} at the ends.", f"Count the intervals. Each one is {step}."], "“Count the jumps, not the marks.”", [NLD(a, b, step, marks)], extra)
+
+
+def size(a, b, n, marks, extra=None):
+    st = round((b - a) / n, 1); tot = round((b - a) * 10)
+    return S([f"Make a floor line from {a} to {b} with {n} equal steps.", f"{n} steps cover {tot} tenths: each step is {st}.", "Count on in " + str(st) + "s: " + ", ".join(f"{round(a + st * k, 1):g}" for k in range(1, n + 1)) + "."],
+             [f"Draw the line. Draw {n} jumps.", f"Split {tot} tenths into {n} equal jumps: {tot // n} tenths each."], "“Find what each interval is worth first.”", [NLD(a, b, st, marks)], extra)
+
+
+done(L, warm=[
+    wmul(7, 8),
+    W("In this box we write 2 ones and 3 tenths.", ["Write 2 in the ones.", "Write 3 in the tenths.", "2.3."],
+      "The point goes between the ones and the tenths.", "Frame: “2 ones and 3 tenths is ___.”", "Put 2 one counters and 3 tenth counters in a chart.",
+      "Writing 23 or 0.23. Response: “Where does the point go?”", [PV("2.3", ["O", "t"])],
+      S(["Put 2 one counters and 3 tenth counters in an O t chart.", "Read: 2.3."], ["Draw the chart. Write 2 and 3.", "Put the point after the ones."], "“Ones, point, tenths.”", [PV("2.3", ["O", "t"])])),
+    W("In this box we find the minutes in 1 hour.", ["The minute hand goes all the way round once.", "Count in 5s: 5, 10 … 60.", "60 minutes."],
+      "1 hour is 60 minutes.", "Frame: “1 hour is ___ minutes.”", "Count in 5s round a real clock.",
+      "Writing 100 or 12. Response: “Count the minutes round the clock in 5s.”", [CLK("3:00", "4:00")],
+      S(["Turn the minute hand of a real clock once round.", "Count in 5s on each number: 60."], ["Draw a clock face. Write 5, 10 … by each number.", "The last one is 60."], "“1 hour is 60 minutes.”", [CLK("3:00", "4:00")])),
+    wsub(504, 238),
+], sup={
+    "prereq": [
+        line(0, 1, [0.6, 0.7, 0.8, 0.9]),
+        S(["Fold a strip into 10 parts. Shade 9: 0.9.", "Shade 1 more: 10 tenths fill the strip: 1."], ["Draw a 0 to 1 line in tenths.", "After 0.9 comes 1."], "“10 tenths make 1 whole.”", [DG(9, grid=10), NLD(0, 1, 0.1, [0.9, 1])]),
+        S(["Fold a strip into 10 parts. Shade 3.", "3 tenths: 0.3."], ["Draw an O t chart: 0, 3.", "Read: 0.3."], "“3 tenths is 0.3.”", [PV("0.3", ["O", "t"])]),
+    ],
+    "ido": [line(0, 1, [0.3, 0.6, 0.8]), line(4, 5, [4.3, 4.7]), size(0, 1, 5, [0.2, 0.6])],
+    "wedo": [
+        line(2, 3, [2.4]), line(1.5, 2.5, [1.9, 2, 2.1]),
+        S(["Make a floor line from 1 to 2.5 in tenths. Walk 1.7, 1.8, 1.9.", "1 more tenth: 10 tenths make 1 whole: 2."], ["Draw the line. Write 1.9, then 2.", "1.10 is not on this line."], "“After 1.9 comes 2.”", [NLD(1, 2.5, 0.1, [1.9, 2])]),
+        size(0, 1, 5, [0.2]),
+    ],
+    "youdo": [
+        line(0, 1, [0.2, 0.5, 0.9]), line(0, 1, [0.7]), line(6, 7, [6.4, 6.8]),
+        size(0, 1.5, 5, [0.3, 0.9]),
+        S(["Make a floor line from 1 to 4. Put notes on 2 and 3.", "Stand on each number: is it between the notes?"], ["Draw the line. Mark 2 and 3.", "Circle the numbers between them."], "“Between 2 and 3.”", [NLD(1, 4, 0.1, [2, 3])]),
+        line(1, 2, [1.6]),
+        S(["Make a floor line from 2 to 3. Fold it in half: the midpoint.", "Halfway from 2 to 3 is 2.5."], ["Draw the line. Mark the midpoint.", "5 tenths after 2: 2.5."], "“Halfway is 5 tenths.”", [NLD(2, 3, 0.1, [2.5])]),
+        line(0, 1, [0.4, 0.9, 0.1]),
+    ],
+    "exit": [line(1, 2, [1.3, 1.4, 1.5]), size(4, 5, 5, [4.4])],
+})

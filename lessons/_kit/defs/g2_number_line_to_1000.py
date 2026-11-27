@@ -171,3 +171,76 @@ for p, g in zip(L["exit"], [
     _gd(intro="In this problem the arrow is at the middle mark.", steps=["200 to 400.", "The middle is 300."], tools=[NLT(200, 400, 100, labels="ends", marks=[{"at": 300, "show": "?"}], answer=300)],
         point="Reads an exact value at the midpoint.", reveals="300.", ell="Read the prompt aloud.", tier2="Allow counting in 100s.", watch="Writing 250 or 301. Note it for tomorrow."),
 ]): p["guide"] = g
+
+
+# ---- 27 Nov (G2 gaps, half B): Visual / concrete support card on every problem; tools on every problem;
+# teacher wording and pre-loaded tools for each of the 4 warm-up boxes (defs/_g2b.py)
+from defs._g2b import S, sup, W, warm, NL, EQ, ARR, BUN, PV, TF, COL, HUND
+
+
+def _int(a, b, n):
+    step = (b - a) // n
+    return S([f"Lay a string from {a} to {b} on the floor.", f"Count the gaps between the marks: {n}.", f"{b - a} shared into {n} gaps is {step} each."],
+             [f"Draw the line {a} to {b}. Count the gaps.", f"Jump in {step}s from {a} to check you reach {b}."], f"“Count the gaps. Each gap is {step}.”",
+             [NL(a, b, step, labels="ends"), PV(step)])
+
+
+def _miss(a, b, step, vals):
+    v = " and ".join(str(x) for x in vals)
+    return S([f"Put a counter on {a}. Hop along the marks in {step}s.", f"Say each number. Stop at {v}."],
+             [f"Draw the line {a} to {b}. Write the {step}s under the marks.", f"Circle {v}."], f"“Each jump is {step}.”",
+             [NL(a, b, step, labels=[a, b], marks=[{"at": x, "show": "?"} for x in vals]), PV(vals[0])])
+
+
+def _half(a, b):
+    m = (a + b) // 2
+    return S([f"Cut a strip from {a} to {b}. Fold it in half.", f"The fold is half way: {m}."], [f"Draw {a} and {b}. Mark the middle.", f"{a} and {m - a} more is {m}."],
+             f"“Half way between {a} and {b} is {m}.”", [NL(a, b, (b - a) // 10, labels="ends", marks=[{"at": m, "show": "?"}]), PV(m)])
+
+
+def _arrow(a, b, step, v):
+    return S([f"Put a finger on {a}. Count the marks in {step}s to {v}.", f"Draw the arrow at {v}."], [f"Draw the line {a} to {b} with marks every {step}.", f"Mark {v}."],
+             f"“Count the jumps of {step} to {v}.”", [NL(a, b, step, labels="ends", marks=[v]), PV(v)])
+
+
+sup(L, {
+    "prereq": [
+        S(["Put a counter on 0. Hop in 10s to the arrow: 70."], ["Draw 0 to 100 in 10s. Write the 10s under the marks."], "“Each jump is 10.”",
+          [NL(0, 100, 10, labels=[0, 50, 100], marks=[{"at": 70, "show": "?"}]), BUN(70)]),
+        S(["Lay out hundred flats one at a time: 100, 200, 300, 400."], ["Draw jumps of 100 on a line from 0 to 1,000."], "“Count in 100s.”",
+          [NL(0, 1000, 100), PV(400)]),
+        S(["Lay out 50 dh coins: 50, 100, 150."], ["Draw jumps of 50 on a line from 0."], "“Each jump is 50.”", [NL(0, 300, 50), PV(150)]),
+    ],
+    "ido": [_miss(0, 1000, 100, [400, 700]), _half(600, 700), _miss(0, 500, 50, [150, 350])],
+    "wedo": [_miss(200, 300, 10, [240, 270]), _arrow(0, 1000, 100, 600), _half(500, 900),
+             S(["Put a finger on 210. Count the small marks in 1s: 211, 212, 213, 214."], ["Draw 210 to 220 with 10 small jumps.", "Mark 214."],
+               "“Each jump is 1.”", [NL(210, 220, 1, labels="ends", marks=[{"at": 214, "show": "?"}]), PV(214)])],
+    "youdo": [_miss(0, 1000, 100, [200, 500, 800]), _half(300, 400), _int(400, 500, 10), _miss(100, 200, 10, [130, 180]),
+              _arrow(400, 500, 10, 480), _int(0, 200, 10),
+              S(["Count the gaps from 0 to 1,000: 20.", "1,000 ÷ 20 is 50, not 100.", "Hop in 50s to check."], ["Draw 0 to 1,000 with 20 gaps.", "Jump in 50s: 50, 100, 150 ..."],
+                "“Count the gaps. Each gap is 50.”", [NL(0, 1000, 50, labels=[0, 1000]), NL(0, 1000, 100)]),
+              S(["Put a counter on 450.", "Jump back 100: 350."], ["Draw 0 to 1,000 in 50s. Mark 450. Jump back 2 marks to 350."], "“100 less: the hundreds go down by 1.”",
+                [NL(0, 1000, 50, labels=[0, 500, 1000], marks=[450, 350], jumps=[[450, 350, "−100"]]), PV(350)])],
+    "exit": [_int(0, 1000, 10), _half(200, 400)],
+})
+
+warm(L, [
+    W("In this box we find 4 × 5.", ["4 groups of 5.", "Count in 5s: 5, 10, 15, 20.", "Write 20."],
+      "4 × 5 is 4 equal groups of 5.", "Frame: “4 groups of 5 is ___.”", "Hold up 4 hands. Count the fingers in 5s.",
+      "Writing 9 (4 + 5). Response: “× means groups. Count in 5s.”", [EQ(4, 5), ARR(4, 5)],
+      S(["Make 4 groups of 5 counters.", "Count in 5s: 5, 10, 15, 20."], ["Draw 4 rows of 5 dots."], "“4 fives is 20.”", [ARR(4, 5)])),
+    W("In this box we double 7.", ["Double means 2 lots of the same.", "7 + 7.", "Write 14."],
+      "Double 7 is 7 + 7 = 14.", "Frame: “Double 7 is ___.”", "Show 7 fingers, then 7 more.",
+      "Writing 9 (7 + 2). Response: “Double is 2 lots of 7.”", [TF(7, 7)],
+      S(["Put 7 counters in each ten frame.", "Move 3 to fill the first frame: 10 and 4."], ["Draw 2 ten frames with 7 dots each. Count: 14."],
+        "“7 and 7 is 14.”", [TF(7, 7)])),
+    W("In this box we find 3 rows of 4.", ["Count one row: 4.", "There are 3 rows.", "4, 8, 12. Write 12."],
+      "3 rows of 4 is 3 equal groups of 4.", "Frame: “3 rows of 4 is ___.”", "Build 3 rows of 4 cubes.",
+      "Writing 7 (3 + 4). Response: “3 rows, each with 4. Add 4 three times.”", [ARR(3, 4)],
+      S(["Make 3 rows of 4 counters.", "Count along: 4, 8, 12."], ["Draw 3 rows of 4 dots. Write 4, 8, 12."], "“4 + 4 + 4 is 12.”", [ARR(3, 4), EQ(3, 4)])),
+    W("In this box we add 64 and 25.", ["Ones: 4 + 5 = 9.", "Tens: 6 + 2 = 8.", "Write 89."],
+      "Add the ones, then the tens.", "Frame: “6 tens and 2 tens is 8 tens.”", "Build both numbers with base 10.",
+      "Writing 69 (added 5 only). Response: “25 has 2 tens too.”", [COL("+", 64, 25)],
+      S(["Build 64 and 25 with rods and cubes.", "Count the tens: 8. Count the ones: 9."], ["Draw sticks and dots for both. Count: 89."],
+        "“Tens with tens. Ones with ones.”", [BUN(89), COL("+", 64, 25)])),
+])

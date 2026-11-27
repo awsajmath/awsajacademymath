@@ -302,3 +302,14 @@ L["warm4_guides"] = [
 ]
 
 L["warm4_guides"] = [L["warm4_guides"][i] for i in (0, 2, 1, 3)]   # boxes: 7 × 5, 56 − 20, clock, half of 30
+
+
+# ---- 27 Nov (G2 gaps, half B): a tools row (the problem's own values) on the 2 problems that had none
+import html as _hh
+import json as _jj
+
+for _p, _t in ((L["youdo"][0], [{"k": "convert", "pair": "wk-d", "rows": [1]}, {"k": "convert", "pair": "d-h", "rows": [1, 7]}]),
+               (L["exit"][1], [{"k": "clock", "time": "1:30", "to": "2:45"}, {"k": "numberline", "from": 0, "to": 75, "step": 15, "labels": "all",
+                                                                           "jumps": [[0, 30, "1:30 to 2:00"], [30, 75, "2:00 to 2:45"]]}])):
+    if 'class="gtools"' not in str(_p.get("guide", "")).split("gsupport")[0]:
+        _p["guide"] = f'<div class="gtools" data-tools="{_hh.escape(_jj.dumps(_t))}"></div>' + str(_p.get("guide", ""))

@@ -196,3 +196,62 @@ attach(L, {
           "A rectangle diagonal style line on the rhombus. Note it.", reveals="Draws a line of symmetry on each shape."),
     ],
 })
+
+# ---------- 27 Nov gap fix: warm-up box notes, a support card and tools on every problem (defs/_g3gap.py)
+from defs._g3gap import done, S, W, wmul, wsub, SH, GRID, MON, PV  # noqa: E402
+
+SY = lambda *n: SH(*n, show=("symmetry",))
+MIRROR = "Stand a small mirror on the line. The shape in the mirror must match the half behind it."
+
+
+def fold(shape, ans, tools, extra=None):
+    """support card: test a line of symmetry by folding a paper cut-out."""
+    return S([f"Cut out the {shape} in paper.", "Fold it on the line. Do the 2 halves match exactly?", ans],
+             ["Trace the shape. Draw the line.", MIRROR], "“A line of symmetry folds the shape into 2 matching halves.”", tools, extra)
+
+
+done(L, warm=[
+    wmul(8, 4),
+    W("In this box we move (2, 3) 3 squares right.", ["Put a finger on (2, 3).", "Move right 3 squares: the first number goes up by 3.", "(5, 3)."],
+      "Right or left changes the first number. Up or down changes the second.", "Frame: “The new point is (___, ___).”", "Move a counter on a coordinate grid.",
+      "Writing (2, 6). Response: “Right changes the across number.”", [{"k": "coordgrid", "xmax": 8, "ymax": 6, "points": [[2, 3, "A"]]}],
+      S(["Put a counter on (2, 3) on a big grid.", "Slide it right 3 squares, counting: (5, 3)."], ["Draw an arrow 3 squares right.", "Only the first number changes: 2 + 3 = 5."], "“Right adds to the first number.”",
+        [{"k": "coordgrid", "xmax": 8, "ymax": 6, "points": [[2, 3, "A"], [5, 3, "B"]]}])),
+    W("In this box we change QR 2 and 5 dh to dirhams.", ["QR 2 is 200 dh.", "Add the 5 dh in the ones.", "205 dh."],
+      "Riyals are hundreds of dirhams. 5 dh goes in the ones: 205, not 250.", "Frame: “QR 2 and 5 dh is ___ dh.”", "Show 2 play QR 1 notes and a 5 dh coin.",
+      "Writing 25 or 250. Response: “5 dirhams is 5 ones. Where does the 5 go?”", [MON([1, 1], [5]), PV(205, ["H", "T", "O"])],
+      S(["Lay 2 QR 1 notes and a 5 dh coin.", "Count: 100, 200, then 5 more: 205."], ["Draw an H T O chart: 2, 0, 5.", "0 tens: write 0."], "“5 dirhams is 5 ones.”", [PV(205, ["H", "T", "O"])])),
+    wsub(503, 268),
+], sup={
+    "prereq": [
+        fold("heart", "Yes: the halves match.", [SY("heart")]),
+        S(["Hold 3 straws: one up and down, one across, one on a slant.", "The slanted straw is diagonal."], ["Draw a vertical line, a horizontal line and a slanted line.", "Label the slanted one diagonal."], "“Diagonal lines slant from corner to corner.”", [GRID(4, 4)]),
+        S(["Make a pentagon with 5 straws.", "Count the straws: 5."], ["Draw a pentagon. Tick each side.", "5 ticks."], "“A pentagon has 5 sides.”", [SH("pentagon")]),
+    ],
+    "ido": [
+        fold("rectangle", "Fold on the diagonal: the halves do not match. No.", [SY("rectangle")]),
+        fold("L shape", "Yes: the halves match.", [GRID(6, 6)]),
+        fold("square", "Fold it 4 ways: up and down, across, and on both diagonals. 4 lines.", [SY("square")]),
+    ],
+    "wedo": [
+        S(["Cut out each shape. Try to fold each one into matching halves.", "A, C and E fold into matching halves."], ["Trace each shape.", MIRROR], "“Find a fold that matches.”", [SY("triangle", "right triangle", "pentagon", "parallelogram", "circle")]),
+        S(["Cut out each shape. Fold to find a line on each.", "Draw the line on the fold."], ["Trace each shape.", MIRROR], "“Draw the line where the fold is.”", [SY("kite", "trapezoid", "hexagon")]),
+        S(["Cut out a regular triangle, pentagon and hexagon. Fold each every way that works.", "Count the folds: 3, 5, 6."], ["Draw each shape. Draw a line from each vertex through the center.", "Lines = sides."], "“A regular shape has as many lines as sides.”", [SY("equilateral", "pentagon", "hexagon")]),
+        S(["Cut out a paper circle. Fold it in half many different ways.", "Every fold through the center works."], ["Draw a circle. Draw lines through the center.", "Every one is a line of symmetry."], "“A circle has lines in every direction.”", [SY("circle")]),
+    ],
+    "youdo": [
+        fold("triangle", "Fold from the top vertex down the middle: 1 line.", [SY("triangle")]),
+        fold("square", "Fold on the diagonal: the halves match. Yes.", [SY("square")]),
+        fold("rectangle", "Up and down and across work. The diagonals do not. 2 lines.", [SY("rectangle")]),
+        fold("regular triangle", "Fold from each vertex to the middle of the opposite side: 3 lines.", [SY("equilateral")]),
+        S(["Fold squared paper on the line. Shade a square.", "Its partner is the same number of squares from the line, on the other side.", "Do this for every shaded square."],
+          ["Count squares from the line for each shaded square.", "Shade the same count on the other side."], "“Same distance from the line, other side.”", [GRID(8, 6)]),
+        S(["Cut out each shape. Fold every way that works.", "Count the folds for each: more than 1?"], ["Trace each shape and draw its lines.", MIRROR], "“Count every line.”", [SY("rectangle", "kite", "square", "octagon")]),
+        S(["Cut out the shape. Fold it on a diagonal.", "The halves match: the line of symmetry is diagonal."], ["Trace the shape. Draw the diagonal line.", MIRROR], "“A line of symmetry can be diagonal.”", [GRID(6, 6)]),
+        fold("regular octagon", "Fold from each vertex across, and from the middle of each side across: 8 lines.", [SY("octagon")]),
+    ],
+    "exit": [
+        S(["Cut out each shape. Try to fold each into matching halves.", "A and C fold into matching halves."], ["Trace each shape.", MIRROR], "“Find a fold that matches.”", [SY("rectangle", "scalene", "kite", "parallelogram")]),
+        S(["Cut out each shape. Fold to find a line on each.", "Draw the line on the fold."], ["Trace each shape.", MIRROR], "“Draw the line where the fold is.”", [SY("circle", "trapezoid", "rhombus", "square")]),
+    ],
+})

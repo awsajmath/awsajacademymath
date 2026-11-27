@@ -224,3 +224,51 @@ finish(L)
 
 # R7 (page cap: the last I Do is taught on the slides only)
 L["ido"][-1]["sheet"] = False
+
+# ---------- 27 Nov gap fix: warm-up box notes, a support card and tools on every problem (defs/_g3gap.py)
+from defs._g3gap import done, S, W, wmul, wdiv, wsub, ARR, GRID, COL, PV  # noqa: E402
+
+
+def make(n, cols, rows, start=0, extra=None):
+    """support card: make (or finish) a shape with an area of n square units."""
+    con = [f"Take {n - start} square tiles" + (f" to add to the {start} shaded squares." if start else "."), "Join each tile to another along a full side, not only at a corner.", f"Count all the squares: {n}."]
+    vis = ["Shade squares on grid paper" + (f": {n - start} more next to the {start} already shaded." if start else "."), "Write 1, 2, 3 … in each square as you shade it."]
+    return S(con, vis, f"“Area is how many squares. {n} squares is {n} square units.”", [GRID(cols, rows)], extra)
+
+
+done(L, warm=[
+    wmul(9, 3),
+    W("In this box we multiply 34 × 2.", ["Partition 34 into 30 and 4.", "30 × 2 = 60. 4 × 2 = 8.", "60 + 8 = 68."],
+      "Multiply the tens and the ones, then add.", "Frame: “34 × 2 is 2 groups of 34.”", "Build 2 groups of 34 with base 10 blocks.",
+      "Writing 38 or 608. Response: “Multiply both parts. Then add 60 and 8.”", [COL("x", 34, 2)],
+      S(["Build 34 twice with base 10 blocks.", "Push the tens together: 6 tens. Push the ones together: 8 ones. 68."], ["Draw 2 rows: 3 tens and 4 ones in each.", "Count: 60 + 8 = 68."],
+        "“2 groups of 34. Tens, then ones.”", [COL("x", 34, 2), PV(68, ["T", "O"])])),
+    wdiv(40, 5),
+    wsub(406, 158),
+], sup={
+    "prereq": [
+        S(["Make 3 towers of 4 cubes.", "Count in 4s: 4, 8, 12."], ["Draw 3 rows of 4 dots.", "Write 4 by each row. Add."], "“3 lots of 4 is 12.”", [ARR(3, 4, showTotal=True)]),
+        S(["Make 3 rows of 4 counters.", "Count in 4s: 4, 8, 12."], ["Draw a 3 by 4 array.", "Count row by row."], "“3 rows of 4 is 12.”", [ARR(3, 4, showTotal=True)]),
+        S(["Make 2 rows of 6 counters.", "Count in 6s: 6, 12."], ["Draw a 2 by 6 array.", "Count row by row."], "“2 rows of 6 is 12.”", [ARR(2, 6, showTotal=True)]),
+    ],
+    "ido": [
+        make(5, 7, 4),
+        S(["Build both shapes with 6 tiles each.", "Move the tiles of one shape to make the other. Still 6 tiles."], ["Number the squares in each shape: 6 and 6.", "Different shape, same area."], "“Moving squares changes the shape, not the area.”", [GRID(9, 3)]),
+    ],
+    "wedo": [
+        make(11, 7, 5, start=6),
+        S(["Put 4 tiles corner to corner.", "Try to pick them up as one piece: they fall apart."], ["Draw 4 squares that touch only at corners.", "Draw 4 squares that share full sides."], "“Squares must join along a full side.”", [GRID(4, 4)]),
+        S(["Build each shape with tiles. Count the tiles in each.", "a 10, b 8, c 10, d 9."], ["Number the squares in each shape.", "Circle the shapes whose last number is 10."], "“Count every square once.”", [GRID(5, 3)]),
+        make(7, 9, 5),
+    ],
+    "youdo": [
+        make(6, 9, 4), make(9, 6, 4, start=4),
+        S(["Cover the shape with tiles.", "Count the tiles: 8."], ["Number each square on the grid.", "The last number is the area: 8."], "“Area is how many squares cover the shape.”", [GRID(4, 3)]),
+        S(["Build each shape with tiles. Count the tiles.", "a, b and d have 8. c has 7."], ["Number the squares in each shape.", "Circle the one that is not 8."], "“Count every square once.”", [GRID(8, 3)]),
+        S(["Take 12 tiles. Make a rectangle: 3 rows of 4.", "Make another: 2 rows of 6, or 1 row of 12."], ["Draw 2 rectangles on grid paper.", "Count rows × squares in a row: 12."], "“Different rectangles, the same area.”", [ARR(3, 4, showTotal=True), ARR(2, 6, showTotal=True)]),
+        S(["Put tiles on the shaded squares. Add tiles to make 3 rows of 3.", "You add 4 tiles. Count all: 9."], ["Draw a 3 by 3 square on the grid. Shade the missing squares.", "3 × 3 = 9."], "“A square has the same number of rows and columns.”", [GRID(5, 5), ARR(3, 3, showTotal=True)]),
+        S(["Build Dora's shape with 6 tiles. Pick it up and turn it.", "It now looks like Tommy's shape: the same shape."], ["Trace Dora's shape on paper. Turn the paper.", "It fits on Tommy's shape."], "“Turning a shape does not make a new shape.”", [GRID(6, 4)]),
+        S(["Take 9 tiles. Make 3 rows of 3.", "9 is odd. It makes a square."], ["Draw a 3 by 3 square. Count: 9.", "Try 1 and 25 too."], "“An odd number of squares can make a square.”", [ARR(3, 3, showTotal=True), GRID(5, 5)]),
+    ],
+    "exit": [make(8, 8, 4, start=3), make(5, 10, 3)],
+})

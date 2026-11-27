@@ -195,3 +195,89 @@ exit_swap(L, dict(wide=True, prompt="Explain why 325 = 300 + 20 + 5. Complete th
         watch="Writing 3 for “3 hundreds =”. Note it for tomorrow.")))
 # This sheet's exit ticket holds 1 problem: the test-format problem goes first (the other exit problem prints on Extra Practice).
 L["exit"][0], L["exit"][1] = L["exit"][1], L["exit"][0]
+
+
+# ---- 27 Nov (G2 gaps, half B): Visual / concrete support card on every problem; tools on every problem;
+# teacher wording and pre-loaded tools for each of the 4 warm-up boxes (defs/_g2b.py)
+from defs._g2b import S, sup, W, warm, NL, BUN, PV, PWM, MONEY, CLK, COL, FB, HUND
+
+_ONES = "zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen".split()
+_TENS = "_ _ twenty thirty forty fifty sixty seventy eighty ninety".split()
+
+
+def words(n):
+    h, r = divmod(n, 100)
+    out = [f"{_ONES[h]} hundred"] if h else []
+    if r >= 20: out.append(_TENS[r // 10] + (f"-{_ONES[r % 10]}" if r % 10 else ""))
+    elif r: out.append(_ONES[r])
+    return " ".join(out)
+
+
+def _parts(n):
+    h, t, o = n // 100 * 100, n // 10 % 10 * 10, n % 10
+    return [x for x in (h, t, o) if x]
+
+
+def _exp(n):
+    ps = _parts(n)
+    return S([f"Build {n} with base 10 on a place value chart.", f"Count each column: {n // 100} hundreds, {n // 10 % 10} tens, {n % 10} ones.",
+              f"Write what each column is worth: {' + '.join(map(str, ps))}."],
+             [f"Draw a part-whole model: {n} in the middle, the parts {', '.join(map(str, ps))} round it."], "“Each digit is worth its place.”",
+             [PV(n, show="hidden"), PWM(n, ps)])
+
+
+def _num(n, said):
+    zero = " Write 0 for an empty column." if 0 in (n // 10 % 10, n % 10) else ""
+    return S([f"Say {said} slowly. Build each part with base 10.", f"Put the pieces on a place value chart.{zero}", f"Read the digits: {n}."],
+             ["Draw the H T O chart. Write a digit in each column."], "“Hundreds, then tens, then ones.”", [PV(n, show="hidden")])
+
+
+def _wrd(n):
+    return S([f"Build {n} with base 10.", f"Say the hundreds: {words(n // 100 * 100)}.", f"Then say the rest: {words(n % 100)}."],
+             [f"Write {n} in a place value chart. Under it write the words for each part."], f"“{words(n)}.”", [PV(n, show="number")])
+
+
+sup(L, {
+    "prereq": [
+        S(["Count the rods in 10s, then the cubes in 1s: 10, 20, 30, 31 ... 36."], ["Draw 3 sticks and 6 dots. Count: 36."], "“Tens first, then ones.”",
+          [BUN(36), PV(36, show="hidden")]),
+        S(["Lay 10 rods on a hundred flat. They cover it exactly."], ["Draw a 100 square. Shade each row of 10. Count the rows: 10."], "“10 tens make 100.”",
+          [HUND(multiples=10), BUN(100)]),
+        _num(342, "3 hundreds, 4 tens and 2 ones"),
+    ],
+    "ido": [_exp(246), _wrd(317), _exp(508)],
+    "wedo": [_num(423, "four hundred twenty-three"), _exp(762), _num(605, "600 + 5"),
+             S(["Build each number with base 10: 615, 650, 6,050.", "Which one has 6 hundreds and 5 tens? 650."], ["Draw each one in a place value chart."],
+               "“Six hundred fifty: 6 hundreds, 5 tens, 0 ones.”", [PV(650, show="hidden")])],
+    "youdo": [S(["Build the chart with base 10: 1 hundred, 5 tens, 3 ones.", "Read the digits from the left: 153."], ["Write a digit under each column: H 1, T 5, O 3."],
+                "“1 hundred, 5 tens and 3 ones is 153.”", [PV(153, show="hidden")]),_exp(482), _num(239, "two hundred thirty-nine"), _wrd(560), _num(947, "900 + 40 + 7"), _exp(805),
+              _exp(325),
+              S(["Build three hundred four: 3 flats and 4 cubes.", "The tens column is empty: write 0. 304."], ["Draw H T O. Write 3, 0, 4.", "3004 has 4 digits: too many."],
+                "“304 has 3 hundreds, 0 tens, 4 ones.”", [PV(304, show="hidden")]),
+              S(["Build 470 with base 10: 4 flats, 7 rods.", "Match each card to the build. 400 + 70 and four hundred seventy match."], ["Draw 470 in a place value chart."],
+                "“470 is 4 hundreds and 7 tens.”", [PV(470, show="hidden"), PWM(470, [400, 70])])],
+    "exit": [_exp(325), _exp(359)],
+})
+
+warm(L, [
+    W("In this box we read the time.", ["The long hand points to 6: half past.", "The short hand is past 7.", "Half past 7."],
+      "When the long hand points to 6, it is half past.", "Frame: “It is half past ___.”", "Use a real clock.",
+      "Saying half past 8. Response: “The short hand has just passed 7.”", [CLK("7:30", digital=False, hands=True)],
+      S(["Set a toy clock to 7 o’clock.", "Move the long hand half way round, to 6."], ["Draw a clock. Shade the half from 12 to 6."],
+        "“Half way round is half past.”", [CLK("7:30", digital=False, hands=True)])),
+    W("In this box we find 2 equal parts.", ["Look at each shape.", "Are the 2 parts the same size?", "Circle the equal one."],
+      "Halves are 2 equal parts.", "Frame: “The parts are equal. It shows halves.”", "Fold a paper square in half. Check the parts match.",
+      "Circling 2 parts that are not equal. Response: “Fold it. Do the parts match?”", [FB(2, 1)],
+      S(["Fold a paper shape. Lay one part on the other.", "They match: 2 equal parts."], ["Draw a line down the middle. Check both sides are the same."],
+        "“Equal parts match exactly.”", [FB(2, 1)])),
+    W("In this box we count the money.", ["Start with the 10s: 10, 20.", "Count on 5: 25.", "Write 25 dirhams."],
+      "Count the biggest coins first, then count on.", "Frame: “There are ___ dirhams.”", "Real coins. Touch each one as you count.",
+      "Writing 3 (coins). Response: “Read the value on each coin.”", [MONEY(coins=[10, 10, 5])],
+      S(["Lay out 10, 10 and 5 dh.", "Count on: 10, 20, 25."], ["Draw the coins. Jump on a number line: 10, 20, 25."], "“Big coins first. Count on.”",
+        [MONEY(coins=[10, 10, 5]), NL(0, 30, 5, marks=[10, 20, 25])])),
+    W("In this box we subtract 23 from 56.", ["Ones: 6 − 3 = 3.", "Tens: 5 − 2 = 3.", "Write 33."],
+      "Subtract the ones, then the tens.", "Frame: “5 tens take away 2 tens is 3 tens.”", "Build 56 with base 10. Take away 23.",
+      "Writing 79 (added). Response: “The sign is minus. Take away.”", [COL("-", 56, 23)],
+      S(["Build 56. Take away 2 rods and 3 cubes.", "Count what is left: 33."], ["Draw 5 sticks and 6 dots. Cross out 2 sticks and 3 dots."],
+        "“Take away the ones, then the tens.”", [BUN(56), COL("-", 56, 23)])),
+])

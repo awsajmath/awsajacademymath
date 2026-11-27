@@ -192,3 +192,63 @@ attach(L, {
           "Read aloud.", "Writing 3. Note it.", reveals="Knows .5 rounds up."),
     ],
 })
+
+# ---------- 27 Nov gap fix: warm-up box notes, a support card and tools on every problem (defs/_g3gap.py)
+from defs._g3gap import done, S, W, wmul, wsub, PV, DG, NL, MULT  # noqa: E402
+
+
+def NLW(x):
+    lo = int(x // 1)
+    return NL(lo, lo + 1, 0.1, decimals=1, labels=[lo, lo + 0.5, lo + 1], marks=[x])
+
+
+def rw(x, extra=None):
+    """support card: round a number with 1 decimal place to the nearest whole number."""
+    lo = int(x // 1)
+    t = round((x - lo) * 10)
+    to = lo + 1 if t >= 5 else lo
+    where = "exactly halfway: halfway rounds up" if t == 5 else ("past halfway" if t > 5 else "before halfway")
+    return S([f"Make a floor line from {lo} to {lo + 1} in tenths. Put a sticky note at {lo}.5.", f"Stand on {x}. It is {where}.", f"Walk to the nearer whole number: {to}."],
+             [f"Draw the line. Mark {lo}, {lo}.5 and {lo + 1}.", f"Look at the tenths digit: {t}. {'5 or more rounds up.' if t >= 5 else 'Less than 5 rounds down.'}"],
+             "“Find the 2 whole numbers. Which is nearer?”", [NLW(x)], extra)
+
+
+def two(a, b):
+    ra, rb = round(a + 1e-9), round(b + 1e-9)
+    ra = int(a // 1) + (1 if round((a % 1) * 10) >= 5 else 0); rb = int(b // 1) + (1 if round((b % 1) * 10) >= 5 else 0)
+    return S([f"Make a floor line for each number.", f"Stand on {a}: walk to the nearer whole number, {ra}.", f"Stand on {b}: walk to the nearer whole number, {rb}."],
+             ["For each number write the 2 whole numbers on each side.", "Look at the tenths digit: 5 or more rounds up."], "“Look at the tenths digit.”", [NLW(a), NLW(b)])
+
+
+done(L, warm=[
+    wmul(9, 6),
+    W("In this box we write 7 tenths as a decimal.", ["Tenths are the first place after the point.", "0 ones, 7 tenths.", "0.7."],
+      "7 tenths is 0.7.", "Frame: “7 tenths is 0.___.”", "Shade 7 of 10 parts on a tenths strip.",
+      "Writing 7.0 or 0.07. Response: “1 place after the point is tenths.”", [DG(7, grid=10)],
+      S(["Fold a strip into 10 parts. Shade 7.", "7 tenths."], ["Draw an O t chart: 0, 7.", "Read: 0.7."], "“7 tenths is 0.7.”", [DG(7, grid=10)])),
+    W("In this box we multiply 3 × 40.", ["3 × 4 = 12.", "40 is 4 tens: 3 × 4 tens = 12 tens.", "120."],
+      "Use a fact you know: 3 × 4 tens = 12 tens.", "Frame: “3 × 4 tens is ___ tens.”", "Make 3 groups of 4 ten rods.",
+      "Writing 12 or 1,200. Response: “3 × 4 TENS. How many is 12 tens?”", [MULT(4, 3), PV(120, ["H", "T", "O"])],
+      S(["Make 3 groups of 4 ten rods.", "Count the rods: 12 tens = 120."], ["Draw 3 rows of 4 tens.", "12 tens is 120."], "“3 × 4 tens is 12 tens.”", [PV(120, ["H", "T", "O"])])),
+    wsub(500, 236),
+], sup={
+    "prereq": [
+        S(["Make a floor line from 30 to 40. Stand on 32.", "Walk to the nearer ten: 30."], ["Draw the line. Mark the halfway 35.", "32 is before halfway."], "“32 is nearer 30.”", [NL(30, 40, 1, labels=[30, 35, 40], marks=[32])]),
+        rw(4.3),
+        S(["Build 6.7 with 6 one counters and 7 tenth counters.", "Count the tenth counters: 7."], ["Write 6.7 in an O t chart.", "The 7 is in the tenths."], "“6.7 has 7 tenths.”", [PV("6.7", ["O", "t"])]),
+    ],
+    "ido": [rw(6.7), rw(3.2), rw(9.5)],
+    "wedo": [rw(4.3), rw(7.4, "7.4 is between 7 and 8."), rw(8.2, "8.2 is between 8 and 9, not 7 and 8."), rw(21.8)],
+    "youdo": [
+        rw(2.4), rw(15.8), two(1.8, 4.2),
+        S(["Make a floor line from 4 to 6. Put notes on 4.5 and 5.5.", "Stand on each number. Between the notes rounds to 5."], ["Draw the line. Shade from 4.5 up to 5.4.", "Circle the numbers in the shading."], "“From 4.5 up to 5.4 rounds to 5.”",
+          [NL(4, 6, 0.1, decimals=1, labels=[4, 4.5, 5, 5.5, 6], marks=[4.6, 5.4, 5.5, 4.4])]),
+        two(0.9, 99.8),
+        S(["Make QR 3 and 60 dh with play money.", "Make a floor line from QR 3 to QR 4. 60 dh is past the halfway (50 dh)."], ["Draw the line in dirhams: 300 to 400. Mark 350 and 360.", "360 is past halfway: QR 4."], "“50 dh or more rounds up.”",
+          [NL(3, 4, 0.1, decimals=1, labels=[3, 3.5, 4], marks=[3.6])]),
+        S(["Make a floor line from 31 to 33. Put notes on 31.5 and 32.5.", "Any number from 31.5 up to 32.4 rounds to 32."], ["Draw the line. Shade from 31.5 to 32.4.", "Pick 2 marks in the shading."], "“From 31.5 up to 32.4 rounds to 32.”",
+          [NL(31, 33, 0.1, decimals=1, labels=[31, 31.5, 32, 32.5, 33])]),
+        rw(3.5, "Halfway rounds up: 4, not 3."),
+    ],
+    "exit": [two(4.2, 13.7), rw(3.5, "Halfway rounds up.")],
+})

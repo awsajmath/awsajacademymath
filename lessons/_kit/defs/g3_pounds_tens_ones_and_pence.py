@@ -335,3 +335,63 @@ attach(L, {
     ],
 })
 keep_amounts(L)
+
+# ---------- 27 Nov gap fix: warm-up box notes, a support card and tools on every problem (defs/_g3gap.py)
+from defs._g3gap import done, S, W, wmul, MON, PV, DG, FB, SH, NL, GRID  # noqa: E402
+
+RD = ["T", "O"]
+
+
+def amt(r, d):
+    return f"QR {r} and {d} dh" if d else f"QR {r}"
+
+
+def count(bills, coins, extra=None):
+    """support card: count notes and coins as riyals and dirhams."""
+    r, d = sum(bills), sum(coins)
+    return S(["Lay the notes in one row and the coins in another.", f"Count the notes: QR {r}." if bills else "There are no notes: QR 0.", f"Count on the coins, biggest first: {d} dh. It is {amt(r, d)}."],
+             ["Draw a chart: riyals (tens, ones) and dirhams (tens, ones).", f"Write {r} under riyals and {d} under dirhams."], "“Notes are riyals. Coins are dirhams.”", [MON(bills, coins)], extra)
+
+
+done(L, warm=[
+    wmul(8, 7),
+    W("In this box we name the fraction: 3 of 8 equal parts.", ["Count all the equal parts: 8.", "Count the shaded parts: 3.", "3/8."],
+      "The denominator is the parts in the whole. The numerator is the shaded parts.", "Frame: “3 out of 8 equal parts is ___.”", "Fold a strip into 8 parts. Shade 3.",
+      "Writing 3/5 (shaded over white). Response: “Count ALL the parts for the bottom.”", [FB(8, 3)],
+      S(["Fold a strip into 8 parts. Shade 3.", "3 out of 8 parts."], ["Draw the bar. Write 1 to 8 in the parts.", "Circle the shaded ones: 3."], "“3 out of 8 equal parts is 3 eighths.”", [FB(8, 3)])),
+    W("In this box we find the perimeter of a square with sides of 6 cm.", ["A square has 4 equal sides.", "6 + 6 + 6 + 6.", "24 cm."],
+      "Perimeter is all the way round. A square has 4 equal sides.", "Frame: “The perimeter is ___ cm.”", "Make a square with 4 straws of 6 cm.",
+      "Writing 6 or 36. Response: “How many sides? Add them all.”", [SH("square"), GRID(6, 6)],
+      S(["Make a square with 4 straws of 6 cm.", "Lay them end to end: 24 cm."], ["Draw the square. Write 6 on every side.", "4 × 6 = 24."], "“4 equal sides.”", [GRID(6, 6)])),
+    W("In this box we round 4,362 to the nearest 100.", ["4,362 is between 4,300 and 4,400.", "The tens digit is 6: 5 or more rounds up.", "4,400."],
+      "Find the 2 hundreds on each side. Which is nearer?", "Frame: “4,362 is nearer ___.”", "Use a number line from 4,300 to 4,400.",
+      "Writing 4,300. Response: “Is 4,362 past the halfway, 4,350?”", [NL(4300, 4400, 10, labels=[4300, 4350, 4400], marks=[4362])],
+      S(["Make a floor line from 4,300 to 4,400. Stand on 4,362.", "Walk to the nearer end: 4,400."], ["Draw the line. Mark the halfway 4,350.", "4,362 is past halfway."], "“4,362 is nearer 4,400.”", [NL(4300, 4400, 10, labels=[4300, 4350, 4400], marks=[4350, 4362])])),
+], sup={
+    "prereq": [
+        S(["Put a QR 1 note next to 2 coins of 50 dh.", "They are worth the same."], ["Draw the note. Write = 100 dh.", "50 + 50 = 100."], "“100 dirhams make 1 riyal.”", [MON([1], [50, 50])]),
+        S(["Shade 34 small squares: 3 columns and 4 more.", "Each square is 1 dh: 34 dh."], ["Count the columns in tens: 10, 20, 30. Then 31 … 34.", "Write 34 dh."], "“Count the tens, then the ones.”", [DG(34), MON([], [10, 10, 10, 1, 1, 1, 1])]),
+        S(["Build 376 with base 10 blocks.", "The 7 is 7 ten rods: 70."], ["Write 376 in an H T O chart.", "The 7 is in the tens."], "“7 tens is 70.”", [PV(376, ["H", "T", "O"])]),
+    ],
+    "ido": [
+        S(["Each hundred square is QR 1. Count the full squares: QR 2.", "Count the small squares on the last one: 34 dh."], ["Write the amount in the chart: riyals 2, dirhams 34.", "QR 2 and 34 dh is 234 dh."], "“A full hundred square is QR 1.”", [DG(100), DG(34), PV(234, ["H", "T", "O"])]),
+        count([5], [50, 25, 10, 1, 1]),
+        S(["Make A: QR 1 note and a 10 dh coin. Make B: QR 1 note and a 1 dh coin.", "10 dh is 1 ten of dirhams. 1 dh is 1 one."], ["Write both in the chart.", "A: dirhams 1 ten, 0 ones. B: 0 tens, 1 one."], "“10 dh and 1 dh are different.”", [MON([1], [10]), MON([1], [1])]),
+    ],
+    "wedo": [
+        count([10, 1, 1, 1], [5], "Riyals: 1 ten, 3 ones. Dirhams: 0 tens, 5 ones."),
+        S(["Make 41 dh with 4 coins of 10 dh and 1 coin of 1 dh.", "Sort them: 40 dh and 1 dh."], ["Write 41 in a T O chart.", "4 tens = 40. 1 one = 1."], "“41 is 40 and 1.”", [MON([5, 1, 1], [10, 10, 10, 10, 1]), PV(41, RD)]),
+    ],
+    "youdo": [
+        S(["Shade 59 small squares: 5 columns and 9 more.", "Each square is 1 dh: 59 dh."], ["Count the columns in tens, then the ones.", "Write 59 dh."], "“Count the tens, then the ones.”", [DG(59)]),
+        count([1] * 6, [10, 10, 10]),
+        count([10, 1], [50, 10, 10]),
+        S(["Make QR 3 and 7 dh: 3 notes of QR 1 and 7 dh in coins.", "Make each card's amount. Which matches?"], ["Write each card in the chart.", "7 dh is 7 ones, not 7 tens."], "“7 dh is 7 ones of dirhams.”", [MON([1, 1, 1], [5, 1, 1])]),
+        S(["Make QR 2 and 50 dh with play money.", "Make each card. Put the matching piles together."], ["Write each card in the chart: riyals and dirhams.", "Circle the cards that make QR 2 and 50 dh."], "“Same riyals, same dirhams.”", [MON([1, 1], [50])]),
+        S(["Make QR 1 and 10 dh and QR 1 and 1 dh.", "Compare the coins: 10 dh is more than 1 dh."], ["Write both in the chart.", "Dirhams: 1 ten and 1 one are different."], "“10 dh is 1 ten. 1 dh is 1 one.”", [MON([1], [10]), MON([1], [1])]),
+        S(["Huda: QR 5 note and 3 coins of 25 dh: QR 5 and 75 dh.", "Ali: QR 1 note and 2 coins of 10 dh: QR 1 and 20 dh.", "Riyals: 5 + 1 = 6. Dirhams: 75 + 20 = 95. QR 6 and 95 dh."],
+          ["Draw both purses. Write each amount.", "Add the riyals. Add the dirhams."], "“Add riyals to riyals, dirhams to dirhams.”", [MON([5], [25, 25, 25]), MON([1], [10, 10]), MON([5, 1], [25, 25, 25, 10, 10])]),
+        S(["Take play coins. Pick 4 coins that make 110 dh.", "Try 50, 25, 25, 10: 50, 75, 100, 110."], ["Draw 4 circles. Write a value in each.", "Add them: 110 dh = QR 1 and 10 dh."], "“4 coins, 110 dh.”", [MON([], [50, 25, 25, 10]), MON([], [50, 50, 5, 5])]),
+    ],
+    "exit": [count([1, 1, 1], [10, 10]), count([1, 1, 1, 1], [5])],
+})

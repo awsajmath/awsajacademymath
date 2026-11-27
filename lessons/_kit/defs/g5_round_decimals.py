@@ -19,7 +19,7 @@ def line(lo, hi, step, x, lab=True, mid=True, ends_box=False, every=None, w=420,
 WARM4 = [
     calc("7 × 9 =", "63", "Multiplication facts", "fluency"),
     Wm(wq("Write &lt;, &gt; or =.") + big("289.68 {B} 289.7"), "&lt;", "Write <, > or =. 289.68 ___ 289.7", "Compare decimals", "last week"),
-    Wm(wq("Find 3/4 of 24.") + big("{B}"), "18", "Find 3/4 of 24.", "Fractions of amounts", "last term"),
+    Wm(wq("Find 3/4 of 24.") + big("{B}"), "18", "Find 3 quarters of 24.", "Fractions of amounts", "last term"),
     calc("56 × 47 =", "2,632", "Multiply 2-digit by 2-digit", "last month"),
 ]
 

@@ -20,7 +20,7 @@ WARM4 = [
     Wm(wq("Is the angle acute or obtuse? Circle.", angle(130, R=120)) + f'<p class="frame">{"".join(pick(x) for x in ("acute", "obtuse"))}</p>', "obtuse",
        "Is a 130° angle acute or obtuse?", "Angles", "last week"),
     dict(q='<p class="big">4,250 + 1,875 =</p>', a="6,125", slide="4,250 + 1,875 = ___", strand="Add", when="last month", calc=True),
-    dict(q='<p class="big">3/4 of 20 =</p>', a="15", slide="3/4 of 20 = ___", strand="Fractions", when="last term", calc=True),
+    dict(q='<p class="big">3/4 of 20 =</p>', a="15", slide="3 quarters of 20 = ___", strand="Fractions", when="last term", calc=True),
 ]
 
 L = dict(

@@ -188,3 +188,74 @@ attach(L, {
           "One direction only. Note it.", reveals="Describes a 2-way move."),
     ],
 })
+
+# ---------- 27 Nov gap fix: warm-up box notes, a support card on every problem (defs/_g3gap.py)
+from defs._g3gap import done, S, W, wmul, wadd, CLK, NL  # noqa: E402
+
+
+def CG(*pts):
+    return {"k": "coordgrid", "xmax": 8, "ymax": 6, "points": [list(p) for p in pts]}
+
+
+def mv(dx, dy):
+    parts = []
+    if dx: parts.append(f"{abs(dx)} square{'s' if abs(dx) > 1 else ''} {'right' if dx > 0 else 'left'}")
+    if dy: parts.append(f"{abs(dy)} square{'s' if abs(dy) > 1 else ''} {'up' if dy > 0 else 'down'}")
+    return " and ".join(parts)
+
+
+def tr(a, b, na="A", nb="B", shape=False):
+    """support card: describe the translation from point a to point b."""
+    dx, dy = b[0] - a[0], b[1] - a[1]
+    thing = f"a corner of {na}" if shape else na
+    st = [f"Put a counter on {thing}."]
+    if dx: st.append(f"Slide it {'right' if dx > 0 else 'left'} 1 square at a time. Count: {abs(dx)}.")
+    if dy: st.append(f"Then slide it {'up' if dy > 0 else 'down'}. Count: {abs(dy)}.")
+    st.append(f"It is on {nb}: {mv(dx, dy)}.")
+    return S(st, [f"Draw an arrow across from {na}, then an arrow {'up' if dy > 0 else 'down'}." if dx and dy else f"Draw one arrow from {na} to {nb}.",
+                  "Count the squares under each arrow, not the dots."],
+             "“Across first, then up or down. Count the squares.”", [CG((*a, na), (*b, nb))])
+
+
+done(L, warm=[
+    wmul(7, 6),
+    W("In this box we find the time from 3:15 to 4:00.", ["Start at 3:15.", "Count on to 4:00 in 15s: 3:30, 3:45, 4:00.", "45 minutes."],
+      "Count on from the start time to the end time.", "Frame: “From 3:15 to 4:00 is ___ minutes.”", "Move the minute hand of a real clock from 3 to 12.",
+      "Writing 15 or 85. Response: “Count on from 3:15 to the o'clock.”", [CLK("3:15", "4:00")],
+      S(["Set a clock to 3:15.", "Move the minute hand to 12, counting in 5s: 45 minutes."], ["Draw a number line: 3:15, 3:30, 3:45, 4:00.", "3 jumps of 15: 45 minutes."],
+        "“3 quarters of an hour is 45 minutes.”", [CLK("3:15", "4:00"), NL(0, 60, 15, labels="all", jumps=[[15, 30, "+15"], [30, 45, "+15"], [45, 60, "+15"]])])),
+    wadd(250, 125, "dh"),
+    W("In this box we round 367 to the nearest 10.", ["367 is between 360 and 370.", "The ones digit is 7: 5 or more rounds up.", "370."],
+      "Find the 2 tens on each side. Which is nearer?", "Frame: “367 is nearer ___.”", "Use a number line from 360 to 370.",
+      "Writing 400 (rounds to 100) or 360. Response: “Nearest 10: look at the ones.”", [NL(360, 370, 1, labels="ends", marks=[367])],
+      S(["Make a floor line from 360 to 370. Stand on 367.", "Walk to the nearer end: 370."], ["Draw the line. Mark the halfway 365.", "367 is past halfway: round up."],
+        "“367 is nearer 370.”", [NL(360, 370, 1, labels="ends", marks=[365, 367])])),
+], sup={
+    "prereq": [
+        S(["Put a counter on 0. Walk it 3 across, then 2 up.", "Across first, then up: (3, 2)."], ["Draw a dashed line down from A to the bottom: 3.", "Draw a dashed line across to the side: 2."],
+          "“Along the corridor, then up the stairs.”", [CG((3, 2, "A"))]),
+        S(["Put a counter on (1, 3).", "Slide it 2 squares right: (3, 3)."], ["Draw an arrow 2 squares right.", "Only the first number changes."], "“Right adds to the first number.”", [CG((1, 3, "A"), (3, 3, "?"))]),
+        S(["Put a counter on A. Slide it to B, counting each square.", "4 squares."], ["Draw the arrow from A to B.", "Count the squares, not the lines."], "“Count the jumps, not the dots.”", [CG((1, 2, "A"), (5, 2, "B"))]),
+    ],
+    "ido": [tr((1, 4), (4, 4), "A", "B"), tr((4, 4), (1, 2), "B", "C"), tr((1, 1), (5, 3), "triangle A", "triangle B", True)],
+    "wedo": [
+        tr((2, 1), (2, 5), "P", "Q"), tr((1, 5), (4, 2), "D", "E"),
+        S(["Put a counter on B. Slide it back to A.", "Going back, every move turns round: left, not right; down, not up."], ["Draw the arrows from B to A.", "The arrows point the other way."],
+          "“Going back, the directions swap.”", [CG((2, 1, "A"), (5, 3, "B"))]),
+        tr((1, 1), (5, 3), "X", "Y"),
+    ],
+    "youdo": [
+        tr((2, 3), (6, 3), "A", "B"), tr((5, 5), (5, 2), "C", "D"), tr((1, 1), (3, 4), "E", "F"), tr((6, 5), (2, 3), "G", "H"),
+        tr((5, 4), (1, 1), "rectangle A", "rectangle B", True),
+        S(["Put counters on A, B and C.", "Slide a counter for each sentence and check it.", "C to A: 3 left and 3 down."], ["Draw arrows for each move.", "Count the squares under each arrow."],
+          "“Check each move with a counter.”", [CG((1, 2, "A"), (4, 2, "B"), (4, 5, "C"))]),
+        S(["Slide a counter from X to Y: 2 right, 3 up.", "Slide it back from Y to X: 2 left, 3 down."], ["Draw the arrows both ways.", "The numbers stay. The directions swap."],
+          "“Going back, the directions swap.”", [CG((2, 1, "X"), (4, 4, "Y"))]),
+        S(["Put a counter on M at (2, 1). Slide it to (5, 3): 3 right, 2 up.", "Move each other corner the same way."], ["Draw the same arrows from each corner.", "Join the new corners."],
+          "“Every corner moves the same way.”", [CG((2, 1, "M"), (5, 3, "M"))]),
+    ],
+    "exit": [
+        S(["Put a counter on A.", "Slide it right 1 square at a time: 2."], ["Draw one arrow from A to B.", "Count the squares: 2."], "“Count the squares.”", [CG((1, 1, "A"), (3, 1, "B"))]),
+        S(["Put a counter on X. Slide it right: 2.", "Then up: 5."], ["Draw an arrow across, then an arrow up.", "Count the squares under each arrow."], "“Across first, then up.”", [{"k": "coordgrid", "xmax": 8, "ymax": 7, "points": [[2, 1, "X"], [4, 6, "Y"]]}]),
+    ],
+})

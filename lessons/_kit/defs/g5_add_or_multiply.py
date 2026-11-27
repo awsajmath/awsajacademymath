@@ -21,7 +21,7 @@ L = dict(
     student_intro="In this lesson we will link 2 numbers in 2 ways: how much more, and how many times the size.",
     warm4=[
         C("12 × 6 =", "72", "Multiply", "fluency"),
-        Wb(f'Simplify.{big(f"6/8 = {SFB}")}', "3/4", "Simplify 6/8.", "Fractions", "last month"),
+        Wb(f'Simplify.{big(f"6/8 = {SFB}")}', "3 quarters", "Simplify 6 eighths.", "Fractions", "last month"),
         C("4,358 + 2,764 =", "7,122", "Addition", "last month"),
         Wb(f'Round 4,567,890 to the nearest million.{big(BOX)}', "5,000,000", "Round 4,567,890 to the nearest million.", "Place value", "last term"),
     ],

@@ -13,7 +13,7 @@ LWH = lambda u="cm³": fr("{B} × {B} × {B} = {B} " + u)
 WARM4 = [
     calc("12 × 4 =", "48", "Multiply", "fluency"),
     Wm(f'Round 3,462 to the nearest 100.{big("{B}")}', "3,500", "Round 3,462 to the nearest 100.", "Rounding", "last week"),
-    Wm(big(sf(1, 4) + " + " + sf(2, 4) + " = " + sf("{B}", 4)), "3", "1/4 + 2/4 = ___ fourths", "Fractions", "last month"),
+    Wm(big(sf(1, 4) + " + " + sf(2, 4) + " = " + sf("{B}", 4)), "3", "1 fourth + 2 fourths = ___ fourths", "Fractions", "last month"),
     calc("3.25 − 1.1 =", "2.15", "Decimals", "last term"),
 ]
 

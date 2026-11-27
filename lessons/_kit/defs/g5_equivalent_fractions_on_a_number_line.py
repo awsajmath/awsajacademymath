@@ -33,7 +33,7 @@ L = dict(
         dict(q='<p class="big">4/10 =</p>', a="2/5", slide="Write 4/10 in its simplest form.", calc=True),
     ],
     intro=dict(
-        vocab=[("equivalent fractions", "fractions with the same value: 2/6 = 1/3"), ("interval", "one equal gap between two marks"),
+        vocab=[("equivalent fractions", "fractions with the same value: 2 sixths = 1 third"), ("interval", "one equal gap between two marks"),
                ("simplify", "divide the numerator and the denominator by the same number")],
         svg=fl2(6, 3, 2, 1, fs=26, lab1={1, 3, 4, 5}, lab2={2}, given1=(2, 6), given2=(1, 3)),
         rule="Count the intervals from 0 to 1. Each interval is 1 out of that many. One point can have two names: they are equivalent fractions.",
@@ -81,7 +81,7 @@ L["guide"] = guide(
     strands=["divide facts", "converting units", "sequences", "decimals"],
     checks=["Count the intervals from 0 to 1.", "Equivalent fractions: 1/3 = 3/9.", "Simplify: 4/10 = 2/5."],
     gate="if students cannot say what one interval is worth, stop: count the gaps (not the marks) on a halves line, then sixths (TA pre-teach).",
-    vocab=[("equivalent fractions", "same value: 2/6 = 1/3"), ("interval", "one equal gap between two marks"),
+    vocab=[("equivalent fractions", "same value: 2 sixths = 1 third"), ("interval", "one equal gap between two marks"),
            ("simplify", "divide the numerator and the denominator by the same number")],
     words=["“How many equal parts? What is one part worth?”", "“Split the same line into more parts. Is it the same point?”",
            "“What did you do to the top? Do the same to the bottom.”", "“Can you write it in its simplest form?”"],

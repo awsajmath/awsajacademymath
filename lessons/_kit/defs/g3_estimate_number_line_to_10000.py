@@ -244,3 +244,67 @@ upgrade_all(L, "exit", [
     ("In this problem we find the midpoint and draw an arrow to about 7,500.", SD, _nl(0, 10000, 2500, [5000, 7500], labels="all")),
     ("In this problem we estimate the arrow.", SE, _nl(0, 10000, 1000, [6000])),
 ])
+
+# ---------- 27 Nov gap fix: warm-up box notes, a support card on every problem (defs/_g3gap.py)
+from defs._g3gap import done, S, W, wmul, NL, CLK, FB, MON, c  # noqa: E402
+
+
+def est(a, b, step, marks, labels=None, ask="the arrow", extra=None):
+    """support card: estimate on a number line from a to b."""
+    mid = (a + b) // 2
+    return S([f"Make a floor line with tape from {c(a)} to {c(b)}. Put a sticky note at the midpoint, {c(mid)}.", f"Mark the steps of {c(step)}.", f"Stand on {ask}. Is it before or after the midpoint? Which mark is it nearest?"],
+             [f"Draw the line. Mark {c(a)}, {c(mid)} and {c(b)}.", f"Fold the gaps in half again to find more marks. Place {ask} between 2 marks."],
+             "“Find the midpoint first. Then the nearest mark.”", [NL(a, b, step, labels=labels or [a, mid, b], marks=list(marks))], extra)
+
+
+done(L, warm=[
+    wmul(9, 3),
+    W("In this box we read the time 9:45.", ["The hour hand is between 9 and 10: 9.", "The minute hand is on 9: count in 5s to 45.", "9:45, quarter to 10."],
+      "Read the hour, then the minutes past.", "Frame: “It is ___ : ___.”", "Set a real clock to 9:45.",
+      "Writing 10:45 or 9:09. Response: “The hour hand has not reached 10. The minute hand on 9 means 45.”", [CLK("9:45")],
+      S(["Set a real clock to 9:45.", "Count the minute hand in 5s: 45."], ["Draw a clock. Shade 3 quarters from 12.", "45 minutes past 9: 9:45."], "“3 quarters past is 45 minutes.”", [CLK("9:45")])),
+    W("In this box we find the fraction not shaded.", ["Count all the parts: 10.", "6 are shaded. 10 − 6 = 4 are not.", "4/10."],
+      "The parts not shaded are a fraction of the whole too.", "Frame: “___ out of 10 parts are not shaded.”", "Fold a strip into 10. Shade 6.",
+      "Writing 6/10. Response: “Count the white parts.”", [FB(10, 6)],
+      S(["Fold a strip into 10 parts. Shade 6.", "Count the white parts: 4."], ["Draw the bar. Put a dot in each white part.", "4 dots out of 10 parts."], "“4 out of 10 parts are not shaded.”", [FB(10, 6)])),
+    W("In this box we count QR 1, QR 1, 25 dh and 10 dh.", ["Count the notes: QR 2.", "Count the coins: 25, 35 dh.", "QR 2 and 35 dh."],
+      "Count the notes, then the coins.", "Frame: “QR ___ and ___ dh.”", "Give play money: 2 QR 1 notes, 25 dh and 10 dh.",
+      "Writing 37 (counting each piece as 1). Response: “Read the number on each note and coin.”", [MON([1, 1], [25, 10])],
+      S(["Lay the notes, then the coins.", "Notes: QR 2. Coins: 25, 35 dh."], ["Draw the notes and coins.", "Write QR 2 and 35 dh."], "“Notes first, then coins.”", [MON([1, 1], [25, 10])])),
+], sup={
+    "prereq": [
+        S(["Make a floor line from 0 to 1,000.", "Fold the tape in half: the midpoint is 500."], ["Draw the line. Split it into 2 equal parts.", "1,000 ÷ 2 = 500."], "“Half of 1,000 is 500.”", [NL(0, 1000, 100, labels=[0, 500, 1000], marks=[500])]),
+        S(["Make a floor line from 0 to 10,000.", "Fold the tape in half: the midpoint is 5,000."], ["Draw the line. Split it into 2 equal parts.", "10,000 ÷ 2 = 5,000."], "“Half of 10,000 is 5,000.”", [NL(0, 10000, 1000, labels=[0, 5000, 10000], marks=[5000])]),
+        S(["Make a line from 0 to 100. Fold it in half, then in half again.", "4 equal parts: each is 25."], ["Draw the line in 4 parts.", "1 quarter of 100 is 25."], "“1 quarter of 100 is 25.”", [NL(0, 100, 25, labels="all", marks=[25])]),
+    ],
+    "ido": [
+        est(0, 100, 10, [50], ask="the midpoint", extra="100 ÷ 2 = 50."),
+        est(0, 10000, 1000, [1500]),
+        S(["Make a floor line 0 to 10,000. Count the marks: each interval is 2,000.", "The arrow is halfway between 6,000 and 8,000: 7,000."], ["Draw the line. Write each mark: 0, 2,000, 4,000 … 10,000.", "Teddy counted the marks as 1,000s."],
+          "“Find the size of each interval first.”", [NL(0, 10000, 2000, labels="all", marks=[7000])]),
+    ],
+    "wedo": [
+        est(0, 10000, 2500, [4500], labels="all", ask="4,500"),
+        est(0, 10000, 2500, [7300], labels="all", ask="7,300"),
+        est(0, 10000, 1000, [1200, 2900, 9900], ask="each number"),
+        S(["Make a floor line. The midpoint is 4,000.", "Walk from 0 to 4,000. Walk the same again: 8,000."], ["Draw the line. Mark 0 and 4,000 in the middle.", "4,000 + 4,000 = 8,000."], "“Double the midpoint to find the end.”",
+          [NL(0, 8000, 1000, labels=[0, 4000, 8000], marks=[4000])]),
+    ],
+    "youdo": [
+        est(0, 1000, 100, [500], ask="the midpoint", extra="1,000 ÷ 2 = 500."),
+        est(0, 10000, 1000, [3000]),
+        S(["Make a floor line 0 to 10,000. Stand on 5,000.", "3,000 is before 5,000: left. 9,000 is after 5,000: right."], ["Draw the line. Mark 5,000.", "Smaller numbers go left. Bigger go right."],
+          "“Less than the midpoint: left.”", [NL(0, 10000, 1000, labels=[0, 5000, 10000], marks=[3000, 9000])]),
+        est(6000, 7000, 100, [6250, 6800], ask="each arrow"),
+        est(3000, 4000, 100, [3450, 3900], ask="3,450 and 3,900"),
+        est(0, 10000, 1000, [1000, 7000, 9900], ask="A, B and C"),
+        S(["Make a floor line 0 to 10,000. Stand where the arrow is: past 5,000, near 10,000.", "900 is near 0. 9,000 is near 10,000."], ["Draw the line. Mark 900 and 9,000.", "Which mark is at the arrow?"],
+          "“Check: is it near 0 or near 10,000?”", [NL(0, 10000, 1000, labels=[0, 5000, 10000], marks=[900, 9000])]),
+        S(["Make a floor line. The midpoint is 3,000.", "Walk 0 to 3,000. Walk the same again: 6,000."], ["Draw the line. Mark 0 and 3,000 in the middle.", "3,000 + 3,000 = 6,000."], "“Double the midpoint.”",
+          [NL(0, 6000, 1000, labels=[0, 3000, 6000], marks=[3000])]),
+    ],
+    "exit": [
+        est(0, 10000, 2500, [5000, 7500], labels="all", ask="7,500", extra="7,500 is halfway between 5,000 and 10,000."),
+        est(0, 10000, 1000, [6000]),
+    ],
+})

@@ -373,3 +373,74 @@ L["ido"][-1]["sheet"] = False
 
 # R7 (page cap: I Do 2 is taught on the slides only too)
 L["ido"][1]["sheet"] = False
+
+# ---------- 27 Nov gap fix: warm-up box notes, a support card on every problem (defs/_g3gap.py)
+from defs._g3gap import done, S, W, wmul, wsub, PV, FB, NL, MIX, MULT  # noqa: E402
+from defs._yb24 import fword as _fw  # noqa: E402
+
+PLU = {2: "halves", 3: "thirds", 4: "quarters", 5: "fifths", 6: "sixths", 7: "sevenths", 8: "eighths"}
+
+
+def m2i(w, n, d, extra=None):
+    """support card: mixed number w n/d to an improper fraction."""
+    t = w * d + n; p = PLU[d]
+    return S([f"Take {w} whole paper strip{'s' if w > 1 else ''} cut into {d} {p}, and {n} more {p if n > 1 else _fw(1, d).split(' ', 1)[1]}.",
+              f"Count the {p} in the wholes: {w} × {d} = {w * d}.", f"Add the {n} more: {w * d} + {n} = {t}. So {w} {n}/{d} = {t}/{d}."],
+             [f"Draw {w} bar{'s' if w > 1 else ''} in {d} parts, all shaded, and 1 bar with {n} parts shaded.", f"Write a number in every shaded part: 1 to {t}."],
+             f"“Each whole is {d} {p}. Count all the {p}.”", [MIX(w, n, d, "improper"), FB(d, t, bars=w + 1)], extra)
+
+
+done(L, warm=[
+    wmul(8, 4),
+    W("In this box we change 1 m to centimeters.", ["A meter stick has 100 small spaces.", "Each space is 1 cm.", "1 m = 100 cm."],
+      "1 meter is 100 centimeters.", "Frame: “1 m is ___ cm.”", "Hold up a meter stick. Count the cm in tens.",
+      "Writing 10. Response: “Count the tens on the meter stick: 10, 20 … 100.”", [{"k": "ruler", "unit": "cm", "length": 30}],
+      S(["Lay a meter stick on the floor.", "Count the cm in tens: 10, 20 … 100."], ["Draw a long bar. Split it into 10 parts of 10 cm.", "10 × 10 = 100 cm."],
+        "“1 meter is 100 centimeters.”", [{"k": "convert", "pair": "m-cm", "rows": [1, 2]}])),
+    W("In this box we write 4 thousands, 0 hundreds, 6 tens, 2 ones.", ["Write each digit in its column.", "0 hundreds: write 0 to hold the place.", "4,062."],
+      "A 0 holds an empty place.", "Frame: “The number is ___.”", "Build it with place value counters in a Th H T O chart.",
+      "Writing 462. Response: “There are 0 hundreds. Write a 0 to hold the place.”", [PV(4062)],
+      S(["Put 4 thousand counters, 0 hundreds, 6 tens and 2 ones in a chart.", "Read each column: 4, 0, 6, 2."], ["Draw the Th H T O chart. Write the digits.", "Write 0 in the empty column."],
+        "“0 hundreds still needs a 0.”", [PV(4062)])),
+    wsub(5236, 1415),
+], sup={
+    "prereq": [
+        S(["Fold a strip into 5 equal parts.", "Count the parts: 5 fifths fill the whole."], ["Draw a bar in 5 parts. Shade all 5.", "Write 5/5 = 1."], "“5 fifths make 1 whole.”", [FB(5, 5)]),
+        S(["Make towers of 3 cubes. Count in 3s as you add each tower.", "3, 6, 9, 12, 15."], ["Draw a number line. Jump in 3s from 0.", "Write where each jump lands."], "“Count on 3 each time.”",
+          [NL(0, 15, 3, labels="all", jumps=[[0, 3, "+3"], [3, 6, "+3"], [6, 9, "+3"], [9, 12, "+3"], [12, 15, "+3"]])]),
+        S(["Make 1 3/4 with 1 whole quarter strip and 3 more quarters.", "A mixed number has wholes and a fraction."], ["Draw 1 whole bar and 3 quarters.", "1 3/4 shows the whole. 7/4 counts only quarters."],
+          "“A mixed number has a whole number and a fraction.”", [MIX(1, 3, 4)]),
+    ],
+    "ido": [
+        m2i(1, 2, 3),
+        S(["Take 3 strips cut into quarters.", "Count the quarters in each whole: 4, 8, 12.", "1 = 4/4, 2 = 8/4, 3 = 12/4."], ["Draw a 0 to 3 number line in quarters.", "Write the quarters under 1, 2 and 3."],
+          "“Each whole is 4 quarters.”", [FB(4, 12, bars=3), NL(0, 4, den=4, labels="all")]),
+        m2i(3, 4, 5, "Multiply, then add: 3 × 5 + 4 = 19."),
+    ],
+    "wedo": [
+        m2i(2, 3, 6),
+        S(["Make a floor line from 0 to 2 in quarters.", "Hop from 0 in quarters to 1 3/4. Count the hops: 7."], ["Draw the line. Write 4/4 under 1.", "Count on 3 quarters: 5/4, 6/4, 7/4."],
+          "“Count the quarters from 0.”", [NL(0, 2, den=4, labels="all", marks=["7/4"])]),
+        m2i(2, 1, 3, "Teddy forgot the 2 wholes. Alex forgot the 1 more third."),
+        S(["Make 2 4/6, 5 1/3 and 3 1/5 with strips.", "Count all the parts in each: 16, 16, 16."], ["Draw the bars for each one.", "2 × 6 + 4, 5 × 3 + 1, 3 × 5 + 1: all 16."],
+          "“Wholes times parts, then add the extra parts.”", [MIX(2, 4, 6, "improper"), MIX(5, 1, 3, "improper"), MIX(3, 1, 5, "improper")]),
+    ],
+    "youdo": [
+        m2i(2, 2, 3),
+        S(["Take quarter strips: count 4 wholes in quarters: 16.", "Do the same for halves (8 wholes), fifths (3 wholes) and sixths (5 wholes)."], ["Draw the bars.", "Wholes × parts in each whole."],
+          "“A whole number is a number of full strips.”", [FB(4, 16, bars=4), MULT(4, 4)]),
+        m2i(2, 1, 4),
+        S(["Make a floor line from 0 to 4 in quarters.", "Hop to 2 2/4: 10 hops. Hop to 3 3/4: 15 hops."], ["Draw the line. Write 4/4, 8/4, 12/4 under 1, 2, 3.", "Count on the extra quarters."],
+          "“Count the quarters from 0.”", [NL(0, 4, den=4, labels="all", marks=["10/4", "15/4"])]),
+        m2i(3, 1, 6, "Multiply, then add: 3 × 6 + 1 = 19."),
+        m2i(5, 2, 3),
+        S(["Make 4 5/8 with strips: 37 eighths.", "Take away 1 eighth: 4 4/8 = 36/8.", "Add 1 whole (8 eighths) to 4 5/8: 5 5/8 = 45/8."], ["Draw 4 5/8 as bars.", "Cross out 1 part. Then draw 1 more whole bar."],
+          "“1 less part is 1 less eighth. 1 more whole is 8 more eighths.”", [MIX(4, 5, 8, "improper"), MIX(5, 5, 8, "improper")]),
+        S(["Make 3 5/7 and 5 2/7 with strips: 26 and 37 sevenths.", "Any number of sevenths from 27 to 36 is between them."], ["Draw a number line in sevenths from 3 to 6.", "Mark 26/7 and 37/7. Pick a mark between them."],
+          "“Change both to sevenths. Then find a number between.”", [MIX(3, 5, 7, "improper"), MIX(5, 2, 7, "improper")]),
+    ],
+    "exit": [
+        m2i(2, 3, 5),
+        m2i(3, 1, 4, "Teddy counted only 1 whole."),
+    ],
+})

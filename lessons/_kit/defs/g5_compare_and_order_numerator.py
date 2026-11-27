@@ -79,7 +79,7 @@ L = dict(
         pcmp((3, 5), (3, 8), split=False, a="3/5 &gt; 3/8"),
         dict(prompt="Order from smallest to greatest.", svg=stack(bars3([(2, 3), (2, 9), (2, 5)]), order_row(3, "<", fs=36)), a="2/9, 2/5, 2/3"),
         dict(prompt="Write &lt;, &gt; or =.", svg=cnum((2, 5), (4, 9), 4), a="2/5 = 4/10; 4/10 &lt; 4/9, so 2/5 &lt; 4/9"),
-        dict(prompt="Tiny says 1/4 &lt; 1/5 because 4 &lt; 5. Is Tiny right? Circle Yes or No.", svg=cmp_bars((1, 4), (1, 5)), work=choices(["Yes", "No"]),
+        dict(prompt="Tiny says 1/4 is less than 1/5 because 4 is less than 5. Is Tiny right? Circle Yes or No.", svg=cmp_bars((1, 4), (1, 5)), work=choices(["Yes", "No"]),
              a="No. Fourths are bigger than fifths, so 1/4 &gt; 1/5."),
     ],
     youdo=[

@@ -194,3 +194,75 @@ done(L, ["multiply facts", "improper fractions", "add 4-digit numbers", "time"],
           student="“___ ÷ ___ = ___ remainder ___.” Choral, partner, alone.",
           tier2="Cubes and place value counters in a chart before any picture. Start with no remainder, then change one digit.",
           watch="Students who leave a ten as the remainder. Response: “A ten can be shared. Exchange it.”"))
+
+# ---------- 27 Nov gap fix: warm-up box notes, a support card on every problem (defs/_g3gap.py)
+from defs._g3gap import done, S, W, wmul, wadd, PV, EG, MULT, COL, FB, CLK, PW  # noqa: E402
+
+TO = ["T", "O"]
+
+
+def share(t, d, word="rows"):
+    """support card: share a 2-digit number t into d equal groups with place value counters (tens, then ones)."""
+    tens, ones = divmod(t, 10)
+    qt, rt = divmod(tens, d)
+    left = rt * 10 + ones
+    qo, r = divmod(left, d)
+    q = qt * 10 + qo
+    st = [f"Build {t} with {tens} tens and {ones} ones.", f"Share the tens into {d} {word}: {qt} in each" + (f", {rt} ten left." if rt else ".")]
+    if rt: st.append(f"Exchange the {rt} ten{'s' if rt > 1 else ''} for {rt * 10} ones: {left} ones.")
+    st.append(f"Share the {left} ones: {qo} in each" + (f", {r} left over." if r else ".") + f" {t} ÷ {d} = {q}" + (f" r {r}." if r else "."))
+    return S(st, [f"Draw {d} {word}. Draw tens as sticks and ones as dots, one at a time.", "Cross out each piece as you share it."],
+             "“Share the tens first. Exchange a ten you cannot share.”", [PV(t, TO), EG(d, q, t, r), COL("/", t, d)])
+
+
+def groups(t, d):
+    q, r = divmod(t, d)
+    return S([f"Count out {t} cubes.", f"Make groups of {d} until you cannot: {q} groups.", f"{r} cube{'s' if r != 1 else ''} left over. {t} ÷ {d} = {q} r {r}."],
+             [f"Draw {t} dots. Ring groups of {d}.", f"Count the rings: {q}. Count the dots left: {r}."],
+             f"“The remainder is less than {d}.”", [EG(q, d, t, r), MULT(d, q)])
+
+
+def pw(t, d, a, b):
+    qa, (qb, r) = a // d, divmod(b, d)
+    return S([f"Split {t} into {a} and {b} with counters.", f"Share {a} into {d} groups: {qa} each.", f"Share {b} into {d} groups: {qb} each, {r} left. {t} ÷ {d} = {qa + qb} r {r}."],
+             [f"Draw a part-whole model: {t} = {a} + {b}.", f"Divide each part by {d}. Add the answers."], f"“Split into numbers you can divide by {d}.”",
+             [PW(t, [a, b]), MULT(d), EG(d, qa + qb, t, r)])
+
+
+done(L, warm=[
+    wmul(8, 7),
+    W("In this box we find the improper fraction.", ["Look at each fraction: is the top bigger than the bottom?", "5 quarters: 5 is more than 4.", "5/4 is improper."],
+      "An improper fraction is more than 1 whole: the numerator is bigger.", "Frame: “5/4 is improper because 5 is more than 4.”", "Shade quarter strips: 5 quarters fill more than 1 strip.",
+      "Circling 1/4. Response: “Is the top number bigger than the bottom?”", [FB(4, 5, bars=2)],
+      S(["Fold 2 strips into quarters. Shade 5 quarters.", "1 strip fills up. 1 quarter goes on the next: more than 1."], ["Draw 3 quarters, 5 quarters and 1 quarter as bars.", "Only 5 quarters goes past 1 whole."],
+        "“More than 1 whole is improper.”", [FB(4, 5, bars=2)])),
+    wadd(2345, 1236),
+    W("In this box we read the time 9:40.", ["The hour hand is between 9 and 10: 9.", "The minute hand is on 8: count in 5s to 40.", "9:40."],
+      "Read the hour, then the minutes past.", "Frame: “It is ___ : ___.”", "Set a real clock to 9:40.",
+      "Writing 10:40. Response: “Has the hour hand reached 10 yet?”", [CLK("9:40")],
+      S(["Set a real clock to 9:40.", "Count the minute hand in 5s: 40. The hour hand has not reached 10."], ["Draw a clock. Write 5, 10 … 40 to the 8.", "Write 9:40."],
+        "“Hour first. Then the minutes past.”", [CLK("9:40")])),
+], sup={
+    "prereq": [
+        share(72, 3),
+        S(["Take 1 ten rod. Break it into cubes.", "Count the cubes: 10 ones."], ["Draw 1 ten stick. Draw 10 dots next to it.", "1 ten = 10 ones."], "“1 ten is 10 ones.”", [PV(10, TO)]),
+        S(["Build 73 with 7 tens and 3 ones.", "Take 1 ten and break it into 10 ones: 6 tens and 13 ones."], ["Draw a part-whole model: 73 = 60 + ?.", "73 − 60 = 13."], "“73 is 60 and 13.”", [PW(73, [60, 13])]),
+    ],
+    "ido": [groups(16, 5), share(73, 3), pw(87, 4, 80, 7)],
+    "wedo": [
+        groups(23, 4), share(58, 3),
+        S(["Build 56: 5 tens, 6 ones. Share the tens into 4 groups: 1 each, 1 ten left.", "Exchange the ten: 16 ones. Share: 4 each, none left.", "56 ÷ 4 = 14."],
+          ["Draw 4 groups. Share the tens, then the ones.", "Tiny forgot to exchange the ten that was left."], "“A ten left over is not a remainder. Exchange it.”", [PV(56, TO), EG(4, 14, 56), COL("/", 56, 4)]),
+        S(["Share 11 cubes into groups of 4: 2 groups, 3 left.", "Add 1 more cube: 4 left makes a new group."], ["Draw groups of 4 dots.", "Leftovers: 1, 2 or 3. 4 makes a group."], "“The remainder is always less than 4.”", [EG(2, 4, 11, 3)]),
+    ],
+    "youdo": [
+        groups(17, 5), share(79, 3), share(65, 2), pw(74, 3, 60, 14), share(89, 4), groups(50, 6),
+        S(["Count 75 cubes (eggs). Fill boxes of 6.", "12 boxes, 3 eggs left."], ["Draw a part-whole model: 75 = 60 + 15.", "60 ÷ 6 = 10. 15 ÷ 6 = 2 r 3. 12 r 3."],
+          "“Boxes of 6: how many full boxes? What is left?”", [EG(12, 6, 75, 3), PW(75, [60, 15]), MULT(6)]),
+        S(["Check each with cubes: make groups.", "38 in groups of 5: 7 groups, 3 left. Not 7 r 2."], ["Read the 5 column of the chart: 35 is 7 × 5.", "38 − 35 = 3."], "“Find the biggest fact that fits. The rest is the remainder.”", [MULT(5, 7), EG(7, 5, 38, 3)]),
+    ],
+    "exit": [
+        share(47, 3),
+        S(["Count 50 dates. Fill boxes of 6.", "8 full boxes, 2 dates left."], ["Read the 6 column: 6 × 8 = 48.", "50 − 48 = 2. 8 boxes are full."], "“How many FULL boxes?”", [EG(8, 6, 50, 2), MULT(6, 8)]),
+    ],
+})

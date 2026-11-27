@@ -15,7 +15,7 @@ WARM4 = [
     Wm(wq("Round 6,482 to the nearest 100.") + fr("{B}"), "6,500", "Round 6,482 to the nearest 100.", "Rounding", "last year"),
     Wm(wq("2 angles are on a straight line. 1 angle is 130°. Find the other angle.") + fr("{B}°"), "50°",
        "2 angles on a straight line. 1 is 130°. Find the other.", "Angles", "last month"),
-    calc("3/4 of 12 =", "9", "Fractions of amounts", "last term"),
+    dict(calc("3/4 of 12 =", "9", "Fractions of amounts", "last term"), slide="3 quarters of 12 = ___"),
 ]
 
 L = dict(

@@ -280,3 +280,66 @@ L["ido"][-1]["sheet"] = False
 
 # R7 (page cap: I Do 2 is taught on the slides only too)
 L["ido"][1]["sheet"] = False
+
+# ---------- 27 Nov gap fix: warm-up box notes, a support card on every problem (defs/_g3gap.py)
+from defs._g3gap import done, S, W, wsub, ARR, MON, SH, FB, NL  # noqa: E402
+
+PLU = {3: "thirds", 4: "quarters", 5: "fifths", 7: "sevenths", 8: "eighths", 10: "tenths"}
+
+
+def mn(t, d):
+    w, r = divmod(t, d)
+    return (f"{w} {r}/{d}" if r else f"{w}") if w else f"{r}/{d}"
+
+
+def wsubf(w, k, d, extra=None):
+    """support card: w wholes − k/d."""
+    t = w * d - k
+    return S([f"Take {w} whole strip{'s' if w > 1 else ''}. Cut {'each' if w > 1 else 'it'} into {d} {PLU[d]}: {w * d}/{d}.", f"Take away {k} {PLU[d]}.", f"Count what is left: {t}/{d} = {mn(t, d)}."],
+             [f"Draw {w} bar{'s' if w > 1 else ''} in {PLU[d]}. Cross out {k} parts from the end.", f"Count the parts left: {mn(t, d)}."], f"“{w} whole{'s' if w > 1 else ''} is {w * d} {PLU[d]}.”",
+             [FB(d, w * d, bars=w), NL(0, w, den=d, labels="all", marks=[f"{t}/{d}"])], extra)
+
+
+def miss(w, d, start):
+    """support card: w − ? = start (a mixed number given as total parts)."""
+    k = w * d - start
+    return S([f"Make a floor line from {w - 1} to {w} in {PLU[d]}.", f"Stand on {w}. Jump back until you reach {mn(start, d)}.", f"Count the jumps: {k}/{d}."],
+             [f"Draw the line. Mark {w} and {mn(start, d)}.", "Count the jumps between them."], "“Count back from the whole number.”", [NL(w - 1, w, den=d, labels="all", marks=[f"{start}/{d}"])])
+
+
+done(L, warm=[
+    wsub(81, 46),
+    W("In this box we multiply 3 rows of 6.", ["Count the rows: 3.", "Each row has 6.", "3 × 6 = 18."],
+      "Equal rows show multiplication.", "Frame: “3 rows of 6 is ___.”", "Make 3 rows of 6 counters.",
+      "Writing 9 (3 + 6). Response: “3 rows of 6. Count in 6s.”", [ARR(3, 6, showTotal=True)],
+      S(["Make 3 rows of 6 counters.", "Count in 6s: 6, 12, 18."], ["Draw a 3 by 6 array.", "Write 6 by each row. Add."], "“3 rows of 6 is 18.”", [ARR(3, 6, showTotal=True)])),
+    W("In this box we count the sides of a pentagon.", ["Put a finger on one side.", "Count each side as you go round: 5.", "5 sides."],
+      "A pentagon has 5 straight sides.", "Frame: “A pentagon has ___ sides.”", "Make a pentagon with 5 straws.",
+      "Counting a side twice. Response: “Put a dot on the side you start on.”", [SH("pentagon")],
+      S(["Make a pentagon with 5 straws.", "Count the straws: 5."], ["Draw a pentagon. Tick each side.", "5 ticks."], "“Penta means 5.”", [SH("pentagon")])),
+    W("In this box we count a QR 5 note and a 25 dh coin.", ["The note is QR 5.", "The coin is 25 dh.", "QR 5 and 25 dh."],
+      "Notes are riyals. Coins are dirhams.", "Frame: “QR ___ and ___ dh.”", "Give a play QR 5 note and a 25 dh coin.",
+      "Writing 30. Response: “Riyals and dirhams are different. Write each one.”", [MON([5], [25])],
+      S(["Lay the note and the coin.", "Say the note: QR 5. Say the coin: 25 dh."], ["Draw the note and the coin.", "Write QR 5 and 25 dh."], "“Note first, then coins.”", [MON([5], [25])])),
+], sup={
+    "prereq": [
+        S(["Fold a strip into 5 equal parts.", "All 5 fifths fill the whole."], ["Draw a bar in 5 parts. Shade all 5.", "5/5 = 1."], "“5 fifths make 1 whole.”", [FB(5, 5)]),
+        S(["Fold a strip into 8 parts. Shade all 8.", "Cross out 2: 6 eighths left."], ["Draw a bar in 8 parts. Cross out 2.", "6/8 are left."], "“Take eighths from eighths.”", [FB(8, 8)]),
+        S(["Shade 8 quarters on quarter strips.", "4 quarters fill 1 strip. 8 quarters fill 2 strips."], ["Draw 2 bars in quarters. Shade all 8 parts.", "8/4 = 2."], "“4 quarters make 1 whole.”", [FB(4, 8, bars=2)]),
+    ],
+    "ido": [wsubf(1, 3, 10), wsubf(2, 3, 5), wsubf(2, 10, 8, "10/8 is 1 whole and 2 eighths, so take away more than 1 bar.")],
+    "wedo": [
+        wsubf(1, 5, 8), wsubf(3, 5, 3),
+        wsubf(3, 2, 5, "Huan took 2 fifths from 3 fifths. 3 is 3 wholes, not 3 fifths."),
+        miss(2, 8, 13),
+    ],
+    "youdo": [
+        wsubf(1, 2, 3), wsubf(2, 2, 3), wsubf(2, 5, 7), wsubf(4, 5, 7), wsubf(3, 8, 5),
+        S(["Make 4 paper pies. Cut 1 pie into 8 slices.", "Give away 5 slices: 3 slices are left from that pie.", "3 whole pies and 3/8 of a pie."], ["Draw 4 circles. Split 1 into 8. Cross out 5 parts.", "Count: 3 3/8."],
+          "“Cut 1 whole into eighths. Take away 5 eighths.”", [{"k": "fractioncircles", "den": 8, "shaded": 32}, FB(8, 32, bars=4)]),
+        S(["Fill 4 liter jugs (strips cut into quarters).", "Pour 3/4 three times: 9 quarters = 2 1/4 liters.", "Count the quarters left: 7 = 1 3/4 liters."], ["Draw 4 bars in quarters. Cross out 3 quarters, 3 times.", "Count the parts left."],
+          "“First find what is poured. Then take it from 4.”", [FB(4, 16, bars=4), NL(0, 4, den=4, labels="all", marks=["9/4"])]),
+        miss(4, 8, 27),
+    ],
+    "exit": [wsubf(2, 5, 8), miss(3, 10, 23)],
+})

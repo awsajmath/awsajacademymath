@@ -231,3 +231,92 @@ keep_amounts(L)
 
 # R7 (page cap: answer-sized boxes made the sheet longer; the last I Do is taught on the slides only)
 L["ido"][-1]["sheet"] = False
+
+# ---------- 27 Nov gap fix: warm-up box notes, a support card on every problem (defs/_g3gap.py)
+from defs._g3gap import done, S, W, wmul, PV, MON, CMP, NL, GRID  # noqa: E402
+
+
+def amt(r, d):
+    return f"QR {r} and {d} dh" if d else f"QR {r}"
+
+
+def cmpm(r1, d1, r2, d2):
+    """support card: compare 2 amounts in riyals and dirhams."""
+    a, b = amt(r1, d1), amt(r2, d2)
+    sym = ">" if r1 * 100 + d1 > r2 * 100 + d2 else "<" if r1 * 100 + d1 < r2 * 100 + d2 else "="
+    if r1 != r2:
+        step = f"Compare the riyals: {r1} and {r2}. {max(r1, r2)} riyals is more, so we do not need the dirhams."
+    else:
+        step = f"The riyals are the same: {r1}. Compare the dirhams: {d1} dh and {d2} dh."
+    return S([f"Make {a} and {b} with play notes and coins.", step, f"{a} {sym} {b}."],
+             [f"Write both amounts in dirhams on a place value chart: {r1 * 100 + d1} dh and {r2 * 100 + d2} dh.", "Compare from the left: the biggest place first."],
+             "“Riyals first. Then dirhams.”", [CMP(r1 * 100 + d1, r2 * 100 + d2)])
+
+
+def order(items, big_first=False):
+    """support card: order amounts (list of (riyals, dirhams))."""
+    s = sorted(items, key=lambda x: x[0] * 100 + x[1], reverse=big_first)
+    return S(["Write each amount on a card. Make each with play money.", "Sort the cards by the riyals first.", "Same riyals? Sort those by the dirhams."],
+             ["Write each amount in dirhams: " + ", ".join(f"{r * 100 + d} dh" for r, d in items) + ".", ("Greatest" if big_first else "Smallest") + " first: " + ", ".join(amt(r, d) for r, d in s) + "."],
+             "“Riyals first. Then dirhams.”", [CMP(s[0][0] * 100 + s[0][1], s[1][0] * 100 + s[1][1]), CMP(s[2][0] * 100 + s[2][1], s[3][0] * 100 + s[3][1])])
+
+
+done(L, warm=[
+    wmul(9, 6),
+    W("In this box we change QR 5 and 8 dh to dirhams.", ["QR 1 is 100 dh, so QR 5 is 500 dh.", "Add the 8 dh.", "508 dh."],
+      "Riyals are hundreds of dirhams. 8 dh goes in the ones: 508, not 580.", "Frame: “QR 5 and 8 dh is ___ dh.”", "Show 5 play QR 1 notes and 8 coins of 1 dh.",
+      "Writing 58 or 580. Response: “QR 5 is 500 dh. 8 dh is 8 ones. Where does the 8 go?”", [MON([1, 1, 1, 1, 1], [5, 1, 1, 1]), PV(508, ["H", "T", "O"])],
+      S(["Lay 5 QR 1 notes and 8 dh in coins.", "Count the notes in hundreds: 100, 200 … 500. Then 8 more."], ["Draw an H T O chart. 5 in the hundreds, 0 tens, 8 ones.", "Read: 508."],
+        "“5 riyals is 500 dirhams. 8 dirhams more is 508.”", [PV(508, ["H", "T", "O"])])),
+    W("In this box we find the perimeter of a rectangle 5 cm by 3 cm.", ["Label all 4 sides: 5, 3, 5, 3.", "Add them: 5 + 3 + 5 + 3.", "16 cm."],
+      "Perimeter is the distance all the way round: add every side.", "Frame: “The perimeter is ___ cm.”", "Draw the rectangle on cm grid paper and count round the edge.",
+      "Writing 8 (2 sides only) or 15 (multiplied). Response: “Walk a finger round. How many sides?”", [GRID(5, 3)],
+      S(["Make the rectangle with straws: 2 straws of 5 cm and 2 of 3 cm.", "Lay the straws end to end. Measure: 16 cm."], ["Draw the rectangle. Write 5, 3, 5, 3 on the sides.", "Tick each side as you add it."],
+        "“All 4 sides. Opposite sides are equal.”", [GRID(5, 3)])),
+    W("In this box we round 2,748 to the nearest 10.", ["2,748 is between 2,740 and 2,750.", "The ones digit is 8: 5 or more rounds up.", "2,750."],
+      "Find the two tens on each side. Which is nearer?", "Frame: “2,748 is nearer ___.”", "Use a number line from 2,740 to 2,750.",
+      "Writing 2,700 (rounds to 100). Response: “Nearest 10: look at the ones.”", [NL(2740, 2750, 1, labels="ends", marks=[2748])],
+      S(["Make a floor line from 2,740 to 2,750 with 10 steps.", "Stand on 2,748. Which end is nearer? 2,750."], ["Draw the line. Mark the halfway 2,745.", "2,748 is past halfway: round up."],
+        "“2,748 is nearer 2,750.”", [NL(2740, 2750, 1, labels="ends", marks=[2745, 2748])])),
+], sup={
+    "prereq": [
+        S(["Build 651 and 372 with base 10 blocks.", "Compare the hundreds first: 6 is more than 3."], ["Write both in an H T O chart.", "Compare the hundreds digits: 6 > 3."],
+          "“Compare the biggest place first.”", [CMP(651, 372)]),
+        S(["Make QR 3 and 24 dh with play money: 3 notes, 2 coins of 10 dh, 4 coins of 1 dh.", "The 2 is 2 coins of 10 dh: 20 dh."], ["Draw an H T O chart in dirhams: 324.", "The 2 is in the tens: 20 dh."],
+          "“The 2 is 2 tens of dirhams: 20 dh.”", [MON([1, 1, 1], [10, 10, 1, 1, 1, 1]), PV(324, ["H", "T", "O"])]),
+        S(["Put a QR 1 note next to 2 coins of 50 dh.", "They are worth the same: 100 dh."], ["Draw the note and 100 dh in coins.", "Write QR 1 = 100 dh."], "“100 dirhams make 1 riyal.”", [MON([1], [50, 50])]),
+    ],
+    "ido": [
+        S(["Make QR 5 and 35 dh with play money.", "The 3 can be 3 notes of QR 1, or 3 coins of 10 dh."], ["Write the amounts in the chart.", "Point to the 3. Read its column: riyals or tens of dirhams."],
+          "“Where is the 3? That tells you what it is worth.”", [PV(535, ["H", "T", "O"])]),
+        cmpm(6, 19, 6, 75),
+        S(["Lay 4 QR 1 notes in a row.", "Make 10 coins of 25 dh. Group 4 coins: each group is QR 1. 2 groups and 2 coins: QR 2 and 50 dh."], ["Draw 4 notes and 10 coins.", "Ring each 4 coins: QR 1."],
+          "“4 coins of 25 dh make QR 1.”", [MON([1, 1, 1, 1], []), MON([], [25] * 10), CMP(400, 250)]),
+    ],
+    "wedo": [
+        cmpm(37, 40, 37, 4),
+        S(["Make a floor number line from QR 0 to QR 10.", "Stand at each amount: QR 1 and 99 dh is just before 2; QR 4 and 50 dh is halfway from 4 to 5; QR 6 is on 6; QR 9 and 30 dh is just past 9."],
+          ["Draw the line in dirhams: 0 to 1,000 dh, one mark for each 100 dh (QR 1).", "Mark 199 dh, 450 dh, 600 dh and 930 dh."], "“The riyals tell you the gap. The dirhams tell you where in the gap.”",
+          [NL(0, 1000, 100, labels="all", marks=[199, 450, 600, 930])]),
+        order([(13, 40), (3, 4), (13, 4), (3, 44)]),
+        cmpm(24, 17, 27, 41),
+    ],
+    "youdo": [
+        cmpm(7, 43, 7, 34), cmpm(4, 7, 4, 70),
+        S(["Make box A: a QR 10 note, 50 dh and 5 dh. Make box B: 2 QR 5 notes, 50 dh and 5 dh.", "2 QR 5 notes are QR 10. Both are QR 10 and 55 dh."], ["Draw both boxes. Write the total under each.", "The totals match: =."],
+          "“Different notes can make the same amount.”", [MON([10], [50, 5]), MON([5, 5], [50, 5])]),
+        S(["Make each amount with play money or write it in dirhams.", "Look at the riyals: 4, 46, 6, 45. 46 is the most riyals."], ["Write each in dirhams: 465, 4,650, 645, 4,560.", "Compare the biggest place first."],
+          "“The most riyals wins.”", [CMP(4650, 4560)]),
+        order([(5, 5), (50, 50), (5, 50), (55, 5)], big_first=True),
+        cmpm(3, 8, 3, 80),
+        S(["Noor: QR 5 note and 2 coins of 50 dh. 2 coins of 50 dh make QR 1. Noor has QR 6.", "Omar: 3 QR 1 notes and 10 coins of 25 dh. 4 coins make QR 1: QR 2 and 50 dh. Omar has QR 5 and 50 dh."],
+          ["Draw each purse. Write the total in dirhams: 600 dh and 550 dh.", "Compare: 600 > 550."], "“Count each purse. Then compare.”",
+          [MON([5], [50, 50]), MON([1, 1, 1], [25] * 10), CMP(600, 550)]),
+        S(["Make a floor line from QR 6 and 50 dh to QR 6 and 80 dh in steps of 5 dh.", "Stand on 55 dh (Hamad) and 73 dh (Ali). Step between them."], ["Draw the line. Mark 55 and 73.", "Circle the amounts that sit between the 2 marks."],
+          "“More than Hamad and less than Ali: between them.”", [NL(650, 680, 5, labels="all", marks=[655, 673])]),
+    ],
+    "exit": [
+        cmpm(40, 7, 40, 3),
+        order([(7, 20), (2, 70), (27, 0), (20, 7)]),
+    ],
+})

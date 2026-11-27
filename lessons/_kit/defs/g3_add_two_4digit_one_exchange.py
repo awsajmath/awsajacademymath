@@ -204,3 +204,47 @@ for p, g in zip(L["exit"], [
         watch="Circling thousands. Note who for tomorrow.", reveals="Knows when an exchange is needed."),
 ]): p["guide"] = g
 finish(L)
+
+# ---------- 27 Nov gap fix: warm-up box notes, a support card on every problem (defs/_g3gap.py)
+from defs._g3gap import done, S, W, wmul, addcol, PV, COL, FB, MON, BAR  # noqa: E402
+
+done(L, warm=[
+    wmul(8, 7),
+    W("In this box we count money.", ["Start with the note: QR 1.", "Count the coins: 50, 75, 80 dh.", "QR 1 and 80 dh."],
+      "Count the biggest amount first. 100 dh make QR 1.", "Frame: “QR ___ and ___ dh.”", "Give play money: a QR 1 note and 50, 25 and 5 dh coins.",
+      "Writing 81 (counting each coin as 1). Response: “Read the number on each coin. Count on: 50, 75, 80.”", [MON([1], [50, 25, 5])],
+      S(["Lay out the QR 1 note and the coins.", "Count on from 50: 75, 80 dh."], ["Draw the note and 3 circles: 50, 25, 5.", "Write the running total under each: 50, 75, 80."],
+        "“The note is QR 1. The coins make 80 dh.”", [MON([1], [50, 25, 5])])),
+    W("In this box we compare 3 fifths and 3 eighths.", ["Both have 3 parts.", "Fifths are bigger parts than eighths.", "3 fifths is greater."],
+      "Same numerator: fewer parts in the whole means bigger parts.", "Frame: “3 fifths is greater than 3 eighths.”", "Fold 2 strips: 5 parts and 8 parts. Shade 3 of each.",
+      "Circling 3 eighths because 8 is bigger. Response: “More parts means smaller parts.”", [FB(5, 3), FB(8, 3)],
+      S(["Fold one strip into 5 parts and one into 8 parts.", "Shade 3 parts of each. Lay them side by side."], ["Draw 2 bars the same length: 5 parts and 8 parts.", "Shade 3 of each. Which is longer?"],
+        "“Fifths are bigger than eighths, so 3 fifths is more.”", [FB(5, 3), FB(8, 3)])),
+    W("In this box we find the value of the 6 in 4,682.", ["Say the columns: thousands, hundreds, tens, ones.", "The 6 is in the hundreds.", "It is worth 600."],
+      "A digit's value depends on its column.", "Frame: “The 6 is in the ___ column. It is worth ___.”", "Put 4,682 on a place value chart with counters.",
+      "Writing 6. Response: “6 what? Which column is it in?”", [PV(4682)],
+      S(["Build 4,682 with place value counters.", "Point to the 6 hundreds counters: 600."], ["Write 4,682 in a Th H T O chart.", "Circle the 6. Read the column name."],
+        "“6 in the hundreds is 600.”", [PV(4682)])),
+], sup={
+    "prereq": [
+        addcol(355, 137),
+        S(["Count out 25 cubes.", "Make towers of 10: 2 towers and 5 left."], ["Draw 25 dots.", "Ring groups of 10: 2 rings, 5 dots left."], "“25 ones is 2 tens and 5 ones.”", [PV(25, ["T", "O"])]),
+        S(["Count 10 hundred flats.", "Stack them: the same as 1 thousand cube."], ["Draw 10 hundreds in the hundreds column.", "Ring them. Draw 1 thousand."], "“10 hundreds make 1 thousand.”", [PV(1000, ["Th", "H", "T", "O"])]),
+    ],
+    "ido": [addcol(2151, 4352), addcol(1025, 2346),
+            S(["Build 2,146 and 2,336 with counters.", "Ones: 6 + 6 = 12. Swap 10 ones for 1 ten. 2 ones stay.", "Only 1 digit goes in each column: 4,482."],
+              ["Draw the column sum.", "Write 2 in the ones. Write a small 1 under the tens.", "Tiny wrote 12 in one column: that gives 44,712."],
+              "“Only 1 digit in each column. Exchange the ten.”", [COL("+", 2146, 2336), PV(4482)])],
+    "wedo": [addcol(3245, 1326), addcol(4563, 2281), addcol(1351, 2263, "m"),
+             S(["Build 3,256 with counters. Build 2 thousands, 1 ten and 4 ones next to it.", "Stop when the hundreds make the total 5,470."],
+               ["Draw the column sum. Ones: 4 + 6 = 10: write 0, exchange 1 ten.", "Tens: 1 + 5 + 1 = 7. Hundreds: ? + 2 = 4."], "“Work from the ones. Use the total.”", [COL("+", 2214, 3256)])],
+    "youdo": [
+        addcol(3427, 2355), addcol(1264, 4173), addcol(4825, 3641), addcol(2346, 1528, "books"), addcol(3650, 2730), addcol(3509, 2416),
+        S(["Build Mo: 1,215. Build Amir: 1,215 and 2,130 more: 3,345.", "Push both piles together: 4,560."],
+          ["Draw 2 bars. Mo: 1,215. Amir: the same and 2,130 more.", "Add Amir first, then add both bars."], "“First find Amir. Then add both.”",
+          [BAR([1215, 3345]), COL("+", 1215, 2130), COL("+", 1215, 3345)]),
+        S(["Build 2,516 with counters. Build 3 thousands, 4 tens and 7 ones next to it.", "Add hundreds 1 at a time until the total is 5,763."],
+          ["Draw the column sum. Ones: 7 + 6 = 13: write 3, exchange 1 ten.", "Tens: 4 + 1 + 1 = 6. Hundreds: ? + 5 = 7."], "“Work from the ones. Use the total.”", [COL("+", 3247, 2516)]),
+    ],
+    "exit": [addcol(2437, 3218), addcol(4652, 1734)],
+})
