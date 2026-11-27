@@ -247,3 +247,6 @@ Plan: tool catalogue (existing + planned with build specs) in lessons/_kit/tools
 Also (Tim, 27 Nov): "for the visual concrete portion try to have a tool that is made to correspond to each of these as well." Each support card's concrete idea and visual idea gets its own matching tool button (existing, pre-loaded with the problem's values, or a planned tool chip).
 PK/K (Tim, 27 Nov): effective visual tools for every PK and K lesson "or at least conceptions of them". Catalogue now has early-years planned tools (countmat, flashdots, storymat, matchline, numeralwrite, partmat); PK and K go first in the best-tools wave (BESTTOOLS.md).
 Player/tools redesign plan (27 Nov): lessons/_kit/handoff/fable/PLAN.md — stages 0–8 (stabilise → prep pack → tool specs → baseline → Fable audit → redesign incl. the lesson container and menu ("do not feel smooth") → Fable builds the foundation + 3 model tools → Opus builds the rest to the template → Fable review → release).
+
+## 27 Nov — Redesign mockups A/B/C (branch mockups)
+Clickable mockups of the lesson container, menu/toolbar, guide and tool windows for Tim to compare: lessons/_kit/handoff/fable/mockups/index.html (A Calm stage, B Split board, C Focus mode; real G2 Hundreds + G4 tenths content; rebuild content with build_content.py; check with test_mockups.js).
