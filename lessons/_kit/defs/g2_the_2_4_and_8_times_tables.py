@@ -1,0 +1,162 @@
+"""Grade 2 · The 2, 4 and 8 times-tables (G2 W32).
+Sources: WRM Year 3 Autumn Block 3 (Multiplication and division) Step 15 teaching slides, worksheet, TA pre-teach,
+answers and its Guide D teaching guide (Curriculum Hub). A connecting step: the 4s are double the 2s and the 8s are
+double the 4s (2 × 3 = 6, 4 × 3 = 12, 8 × 3 = 24), so × 8 = × 2 × 2 × 2 and ÷ 8 = halve 3 times. Every multiple of 8
+is also a multiple of 4 and of 2. Pictures: arrays that double, a × 2 / × 4 / × 8 table. Simplified for Grade 2
+(SPED / ELL). Test formats practised: 4-option multiple choice, "circle all", True / False, missing numbers, a 2-step
+word problem with its own working grid, "Explain". Year build yb64."""
+import svg
+from defs._yb64 import (N, attach, finish_warm, guide, gd, big, fr, frs, TF, wq, Wm, calc, mc, tf_rows, vis, arr, table,
+                        coins_svg, MC_T, ARR_T, EQG_T, BAR_T, BOX)
+
+SP = "&nbsp;&nbsp;&nbsp;"
+DBL = lambda c: svg.side_by_side(arr(2, c, r=15, gap=10), arr(4, c, r=15, gap=10, col="#2f6fd1"), gap=50)
+TAB = lambda n, a2, a4, a8: table([f"{n} × 2", f"{n} × 4", f"{n} × 8"], [[a2, a4, a8]], cw=[170, 170, 170])
+
+WARM4 = [
+    calc("9 × 3 =", "27", "Multiply", "fluency"),
+    calc("40 ÷ 8 =", "5", "Divide by 8", "last week"),
+    Wm(wq("Count the right angles in a square.", None, "{B} right angles"), "4", "A square has ___ right angles.", "Shape", "last month"),
+    Wm(wq("Find the total.", coins_svg([25, 25, 10, 5], grade="Grade 2"), "{B} dh"), "65 dh", "Find the total: 25, 25, 10 and 5 dh.", "Money", "last term"),
+]
+
+L = dict(
+    id="G2_The_2_4_and_8_times_tables", warm_h=30, check_h=46,
+    tools=["multchart", "array", "hundred", "equalgroups"],
+    grade="Grade 2",
+    title="The 2, 4 and 8 times-tables",
+    ican="I can use doubling to link the 2, 4 and 8 times-tables.",
+    ccss="3.OA.B.5, 3.OA.C.7",
+    wrm="WRM Year 3 · Autumn Block 3 · Step 15",
+    prereq=[
+        calc("5 × 2 =", "10", "Multiply", "check"),
+        calc("6 + 6 =", "12", "Double", "check"),
+        calc("3 × 4 =", "12", "Multiply", "check"),
+    ],
+    intro=dict(
+        vocab=[("double", "2 times as many: double 6 is 12"), ("halve", "split into 2 equal parts: half of 12 is 6"),
+               ("multiple", "a number in a times-table: 8, 16, 24 are multiples of 8")],
+        svg=TAB(3, "6", "12", "24"),
+        rule="The 4s are double the 2s. The 8s are double the 4s.",
+        stem="___ × 2 = ___, so ___ × 4 = ___ and ___ × 8 = ___.",
+    ),
+    ido=[
+        dict(prompt="2 rows of 3, then 4 rows of 3. Find the facts.", svg=DBL(3), work=fr(SP.join(["2 × 3 = {B}", "4 × 3 = {B}", "8 × 3 = {B}"])),
+             a="6; 12; 24", notes="2 rows of 3 is 6. Double the rows: 4 rows of 3 is 12. Double again: 8 rows of 3 is 24."),
+        dict(prompt="Use 7 × 2 = 14. Double, then double again.", work=fr(SP.join(["7 × 4 = {B}", "7 × 8 = {B}"])), a="28; 56",
+             notes="7 × 2 = 14. Double 14 is 28, so 7 × 4 = 28. Double 28 is 56, so 7 × 8 = 56."),
+    ],
+    wedo=[
+        dict(prompt="Complete the table.", svg=TAB(5, "10", "?", "?"), work=fr(SP.join(["5 × 4 = {B}", "5 × 8 = {B}"])), a="20; 40"),
+        dict(prompt="Find 48 ÷ 8. Halve 3 times.", work=fr(SP.join(["48 ÷ 2 = {B}", "{B} ÷ 2 = {B}", "{B} ÷ 2 = {B}"])), a="24; 12; 6. 48 ÷ 8 = 6."),
+        dict(prompt="Circle all the multiples of 8.", work=mc(["16", "20", "32", "36"]), a="a) 16 and c) 32"),
+    ],
+    youdo=[
+        dict(stars=1, prompt="Use 4 × 2 = 8. Double.", work=fr(SP.join(["4 × 4 = {B}", "4 × 8 = {B}"])), a="16; 32"),
+        dict(stars=1, prompt="Find the answers.", work=frs("6 × 4 =", "9 × 8 ="), a="24; 72"),
+        dict(stars=1, prompt="Complete the table.", svg=TAB(10, "20", "?", "?"), work=fr(SP.join(["10 × 4 = {B}", "10 × 8 = {B}"])), a="40; 80"),
+        dict(stars=2, prompt="Which fact is double 6 × 4? Circle.", work=mc(["6 × 2", "6 × 8", "12 × 8", "6 × 6"]), a="b) 6 × 8"),
+        dict(stars=2, prompt="Write the missing numbers.", work=fr(SP.join(["{B} × 8 = 40", "8 × {B} = 64"])), a="5; 8"),
+        dict(stars=2, prompt="Circle True or False.", work=tf_rows("3 × 8 = 24", "7 × 4 = 24", "10 × 8 = 80"), a="True, False (28), True"),
+        dict(stars=3, prompt="Stickers come in packs of 8. Sara buys 6 packs. She uses 20 stickers. How many stickers are left?",
+             work=frs("6 × 8 = {B}", "{B} − 20 = {B} stickers"), a="48; 48 − 20 = 28 stickers", multistep=True),
+        dict(stars=3, prompt="Tiny says: “8 × 6 = 46.” Explain why Tiny is wrong. Use 4 × 6.", work=fr(SP.join(["4 × 6 = {B}", "8 × 6 = {B}"])),
+             a="24; double 24 is 48, so 8 × 6 = 48, not 46.", multistep=True),
+    ],
+    exit=[
+        dict(wide=True, prompt="Use 6 × 2 = 12.", work=fr(SP.join(["6 × 4 = {B}", "6 × 8 = {B}"])), a="24; 48"),
+        dict(wide=True, prompt="Find 5 × 8. Double 3 times.", work=fr(SP.join(["5 × 2 = {B}", "5 × 4 = {B}", "5 × 8 = {B}"])), a="10; 20; 40"),
+    ],
+)
+L["student_intro"] = "In this lesson we will link the 2, 4 and 8 times-tables. We double to find new facts."
+finish_warm(L, WARM4, "Give a multiplication chart for boxes 1 and 2, a paper square for box 3 and coins for box 4.")
+
+L["guide_src"] = "Guide D · WRM Y3 · Autumn · Block 3 · Step 15 · The 2, 4 and 8 times-tables"
+L["guide"] = guide(
+    one="The 4s are double the 2s and the 8s are double the 4s, so the 3 tables are linked by doubling: “Double ___ is ___.” “___ × 8 = ___ × 2 × 2 × 2.”",
+    dnm="double the ANSWER, keep the other number: 4 × 3 is double 2 × 3 (not double 4). ÷ 8 is halve 3 times.",
+    model="An array that doubles (2 rows, then 4 rows, then 8 rows of the same number) and a × 2 / × 4 / × 8 table.",
+    avoid="Teaching the 8s alone (the point is the link); doubling only twice for × 8; halving only twice for ÷ 8.",
+    strands=["multiply (fluency)", "divide by 8 (last week)", "right angles (last month)", "money (last term)"],
+    checks=["5 × 2 = 10.", "Double 6 = 12.", "3 × 4 = 12."],
+    gate="if doubling numbers to 20 is not secure, practice doubles with cubes first (TA pre-teach).",
+    vocab=[("double", "2 times as many"), ("halve", "split into 2 equal parts"), ("multiple", "a number in a times-table")],
+    words=["“Double ___ is ___.”", "“How many times did we double?”", "“× 8 is double, double, double.”"],
+    routine="Find the × 2 fact, double for × 4, double again for × 8, check on the chart.",
+    route=["2 × 3 = 6, 4 × 3 = 12, 8 × 3 = 24 with arrays.", "7 × 2 = 14, double 28, double 56.", "5 in a × 2 / × 4 / × 8 table.",
+           "÷ 8: halve 3 times (48, 24, 12, 6).", "Multiples of 8 are also multiples of 4 and 2."],
+    ido_watch=["<b>Doubles the 3 (6 × 3):</b> “Double the rows, keep 3 in each row.”", "<b>Doubles only twice for × 8:</b> “× 8 is double 3 times.”"],
+    talk="Partner A says the × 2 fact, partner B doubles it for × 4, partner A doubles again for × 8.",
+    wedo_watch=["<b>Halves only twice (12):</b> “÷ 8: halve 3 times.”", "<b>Circles 20 or 36:</b> “Count in 8s: 8, 16, 24, 32.”"],
+    stuck="Build the array with cubes: copy the rows to double. Give a multiplication chart (read down the columns).",
+    indep="Check every student's first ★ problem within 2 minutes. Multiplication charts and cubes on the tables.",
+    skip="Protect: doubling for × 4 and × 8 (★). Leave the word problem and Explain until doubling is secure.",
+    exits=["24 and 48. Shows: doubles a known fact.", "10, 20, 40. Shows: × 8 is double 3 times."],
+    show="Show 3 × 2 = 6. “Use doubling. What is 3 × 4? What is 3 × 8? How do you know?”",
+    stems="“Double ___ is ___.” “___ × 4 is double ___ × 2.” “___ × 8 is double ___ × 4.”",
+    support="Cubes, an array mat, a multiplication chart, a hundred square to shade multiples.",
+)
+L["learn_guide"] = gd(intro="In this part we learn 3 words: double, halve, multiple.",
+                      point="4 groups is 2 groups and 2 more groups, so 4 × 3 is double 2 × 3. 8 groups is double 4 groups.",
+                      ell="Show 2 hands: “double”. Students echo “Double 6 is 12.”",
+                      student="“2 × 3 = 6, so 4 × 3 = 12 and 8 × 3 = 24.” Rehearse: choral, partner, on your own.",
+                      tier2="Build 2 rows of 3 cubes; copy them to make 4 rows; copy again to make 8 rows.",
+                      watch="Students who double both numbers. Response: “Double the rows only.”")
+
+attach(L, {
+    "prereq": [
+        N("In this problem we recall a fact.", "5 × 2 = 10.", ["Count in 2s: 2, 4, 6, 8, 10."], "Frame: “5 × 2 = ___.”", "Count on fingers in 2s.",
+          "Writing 7. Response: “5 groups of 2.”", tools=[MC_T(2)]),
+        N("In this problem we double 6.", "Double 6 is 6 + 6 = 12.", ["6 + 6.", "Write 12."], "Frame: “Double 6 is ___.”", "6 cubes and 6 more.",
+          "Writing 8 (adds 2). Response: “Double means 2 times as many.”", stuck="Gate: if doubles are not secure, practice doubles with cubes first.",
+          tools=[EQG_T(2, 6)]),
+        N("In this problem we recall a fact.", "3 × 4 = 12.", ["Count in 4s: 4, 8, 12."], "Frame: “3 × 4 = ___.”", "Use the multiplication chart.",
+          "Writing 7. Response: “3 groups of 4.”", tools=[MC_T(4)]),
+    ],
+    "ido": [
+        N("In this problem we double an array.", "2 rows of 3 is 6. 4 rows is 2 rows and 2 more rows, so double: 12. 8 rows is double 4 rows: 24.",
+          ["2 × 3 = 6.", "Double the rows: 4 × 3 = 12.", "Double again: 8 × 3 = 24."], "Point to the 2 rows, then the 4 rows.",
+          "Cubes: build 2 rows, copy them.", "Writing 4 × 3 = 7. Response: “Double 6 is 12.”", say="“Double ___ is ___.”", tools=[ARR_T(4, 3)]),
+        N("In this problem we use 7 × 2 = 14.", "7 × 4 is double 7 × 2: 28. 7 × 8 is double 7 × 4: 56.", ["7 × 2 = 14.", "Double 14 = 28.", "Double 28 = 56."],
+          "Frame: “Double ___ is ___.”", "Partition to double: 20 + 8, double each part.", "Doubling 7 instead of 14. Response: “Double the answer.”",
+          student="“7 × 8 is double, double, double.”", tools=[MC_T(8)]),
+    ],
+    "wedo": [
+        N("In this problem we complete a table.", "5 × 2 = 10; double: 20; double: 40.", ["5 × 2 = 10.", "Double: 5 × 4 = 20.", "Double: 5 × 8 = 40."],
+          "Partners say “Double ___ is ___.”", "Cubes in 5s.", "Writing 5 × 8 = 30. Response: “Double 20.”", tools=[MC_T(4)]),
+        N("In this problem we divide by 8.", "÷ 8 is halve 3 times: 48, 24, 12, 6.", ["Halve 48: 24.", "Halve 24: 12.", "Halve 12: 6."],
+          "Frame: “Half of ___ is ___.”", "48 cubes: split, split, split.", "Halving only twice (12). Response: “÷ 8: halve 3 times.”",
+          tools=[BAR_T(48, 8, 6)]),
+        N("In this problem we find multiples of 8.", "Count in 8s: 8, 16, 24, 32, 40. 16 and 32 are multiples of 8.", ["Count in 8s.", "Circle 16 and 32."],
+          "Frame: “___ is a multiple of 8.”", "Shade 8s on a hundred square.", "Circling 20 (a multiple of 4). Response: “Is 20 in the 8s?”",
+          tools=[{"k": "hundred", "multiples": 8}]),
+    ],
+    "youdo": [
+        N("In this problem we double 4 × 2 = 8.", "Double 8 is 16; double 16 is 32.", ["Double 8.", "Double 16."], "Frame: “Double ___ is ___.”",
+          "Cubes.", "Writing 4 × 8 = 24. Response: “Double 16.”", tell="“Double the answer.”", tools=[MC_T(4)]),
+        N("In this problem we multiply.", "6 × 2 = 12, double: 24. 9 × 2 = 18, double 36, double 72.", ["Find × 2.", "Double.", "Double again for × 8."],
+          "Frame: “___ × 4 = ___.”", "Multiplication chart.", "Writing 9 × 8 = 64. Response: “Double 36.”", tell="“Start with × 2.”", tools=[MC_T(8)]),
+        N("In this problem we complete a table.", "10 × 2 = 20; 40; 80.", ["Double 20.", "Double 40."], "Frame: “Double ___ is ___.”", "Tens rods.",
+          "Writing 60. Response: “Double 40.”", tell="“Double each time.”", tools=[MC_T(8)]),
+        N("In this problem we choose a double.", "8 groups is double 4 groups, so 6 × 8 is double 6 × 4.", ["Keep the 6.", "Double the 4: 8.", "Circle b)."],
+          "Frame: “6 × 8 is double 6 × 4.”", "Arrays: 6 rows of 4, 6 rows of 8.", "Circling 12 × 8. Response: “Double only 1 number.”", tell="“Double 1 number.”",
+          tools=[ARR_T(6, 8)]),
+        N("In this problem we find missing numbers.", "5 × 8 = 40; 8 × 8 = 64.", ["Count in 8s to 40.", "Count in 8s to 64."], "Frame: “___ × 8 = 40.”",
+          "Multiplication chart, column 8.", "Writing 32 (40 − 8). Response: “How many 8s make 40?”", tell="“Count in 8s.”", tools=[MC_T(8)]),
+        N("In this problem we check 3 facts.", "3 × 8 = 24 (True); 7 × 4 = 28 (False); 10 × 8 = 80 (True).", ["Check each fact.", "Circle."],
+          "Frame: “This is false because ___.”", "Multiplication chart.", "Circling True for 7 × 4 = 24. Response: “Double 14.”", tell="“Check each line.”",
+          tools=[MC_T(4)]),
+        N("In this problem we use stickers.", "6 × 8 = 48 stickers; 48 − 20 = 28 left.", ["6 × 8 = 48.", "48 − 20 = 28.", "Write 28 stickers."],
+          "Pre-teach “packs”, “left”. Frame: “___ stickers are left.”", "A bar model: 6 parts of 8.", "Stopping at 48. Response: “She used some.”",
+          tell="“2 steps: multiply, then subtract.”", reveals="Uses × 8 in a 2-step story. Skip if overloaded.", tools=[EQG_T(6, 8)]),
+        N("In this problem we explain Tiny's mistake.", "4 × 6 = 24; double 24 is 48, so 8 × 6 = 48. 46 is not double 24.",
+          ["4 × 6 = 24.", "Double 24 = 48.", "Write why."], "Frame: “8 × 6 is double ___, so it is ___.”", "Arrays.",
+          "Agreeing with Tiny. Response: “Is 46 double 24?”", tell="“Use doubling to check.”", reveals="Checks with doubling. Skip if overloaded.", tools=[MC_T(8)]),
+    ],
+    "exit": [
+        N("In this problem we double 6 × 2 = 12.", "24, then 48.", ["Double, double."], "Read the question aloud.", "Read aloud; no prompting.",
+          "Writing 36. Note it.", reveals="Doubles a known fact."),
+        N("In this problem we find 5 × 8.", "10, 20, 40.", ["Double 3 times."], "Read the question aloud.", "Read aloud.",
+          "Writing 30. Note it.", reveals="× 8 is double 3 times."),
+    ],
+})

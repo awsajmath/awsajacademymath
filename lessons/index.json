@@ -1904,6 +1904,17 @@
    "ccss": "2.NBT.A.1"
   },
   {
+   "id": "G2_Right_angles",
+   "grade": "G2",
+   "title": "Right angles",
+   "path": "lessons/g2-right-angles/",
+   "sheet": "lessons/g2-right-angles/sheet.pdf",
+   "extra": "lessons/g2-right-angles/extra.pdf",
+   "slides": 20,
+   "wrm": "WRM Year 3 · Summer Block 4 · Step 2",
+   "ccss": "2.G.A.1"
+  },
+  {
    "id": "G2_Pounds_and_pence",
    "grade": "G2",
    "title": "Riyals and dirhams",
@@ -1926,6 +1937,17 @@
    "ccss": ""
   },
   {
+   "id": "G2_Sharing_and_grouping",
+   "grade": "G2",
+   "title": "Sharing and grouping",
+   "path": "lessons/g2-sharing-and-grouping/",
+   "sheet": "lessons/g2-sharing-and-grouping/sheet.pdf",
+   "extra": "lessons/g2-sharing-and-grouping/extra.pdf",
+   "slides": 18,
+   "wrm": "WRM Year 3 · Autumn Block 3 · Step 5",
+   "ccss": "3.OA.A.2"
+  },
+  {
    "id": "G2_Show_measurement_data_on_a_line_plot",
    "grade": "G2",
    "title": "Show measurement data on a line plot",
@@ -1935,6 +1957,17 @@
    "slides": 19,
    "wrm": "Custom CCSS lesson · #18",
    "ccss": "2.MD.D.9"
+  },
+  {
+   "id": "G2_Solve_shorter_by_problems_bar_models",
+   "grade": "G2",
+   "title": "Solve 'shorter by' problems using bar models",
+   "path": "lessons/g2-solve-shorter-by-problems-using-bar-models/",
+   "sheet": "lessons/g2-solve-shorter-by-problems-using-bar-models/sheet.pdf",
+   "extra": "lessons/g2-solve-shorter-by-problems-using-bar-models/extra.pdf",
+   "slides": 20,
+   "wrm": "Custom CCSS lesson · #20",
+   "ccss": "2.MD.B.5"
   },
   {
    "id": "G2_One_step_word_problems_bar_models",
@@ -1957,6 +1990,17 @@
    "slides": 21,
    "wrm": "Custom CCSS lesson · #11",
    "ccss": "2.OA.A.1"
+  },
+  {
+   "id": "G2_Spot_the_pattern",
+   "grade": "G2",
+   "title": "Spot the pattern",
+   "path": "lessons/g2-spot-the-pattern/",
+   "sheet": "lessons/g2-spot-the-pattern/sheet.pdf",
+   "extra": "lessons/g2-spot-the-pattern/extra.pdf",
+   "slides": 22,
+   "wrm": "WRM Year 3 · Autumn Block 2 · Step 5",
+   "ccss": "2.NBT.B.5, 2.NBT.B.8"
   },
   {
    "id": "G2_Subtract_10s_across_a_100",
@@ -1992,6 +2036,17 @@
    "ccss": "2.NBT.B.7"
   },
   {
+   "id": "G2_Subtract_fractions",
+   "grade": "G2",
+   "title": "Subtract fractions",
+   "path": "lessons/g2-subtract-fractions/",
+   "sheet": "lessons/g2-subtract-fractions/sheet.pdf",
+   "extra": "lessons/g2-subtract-fractions/extra.pdf",
+   "slides": 18,
+   "wrm": "WRM Year 3 · Summer Block 1 · Step 2",
+   "ccss": "4.NF.B.3"
+  },
+  {
    "id": "G2_Subtract_two_numbers_across_a_10",
    "grade": "G2",
    "title": "Subtract two numbers (across a 10)",
@@ -2013,6 +2068,17 @@
    "ccss": "2.NBT.B.7"
   },
   {
+   "id": "G2_Tell_the_time_to_5_minutes",
+   "grade": "G2",
+   "title": "Tell the time to 5 minutes",
+   "path": "lessons/g2-tell-the-time-to-5-minutes/",
+   "sheet": "lessons/g2-tell-the-time-to-5-minutes/sheet.pdf",
+   "extra": "lessons/g2-tell-the-time-to-5-minutes/extra.pdf",
+   "slides": 19,
+   "wrm": "WRM Year 3 · Summer Block 3 · Step 2",
+   "ccss": "2.MD.C.7"
+  },
+  {
    "id": "G2_Tell_the_time_to_the_minute",
    "grade": "G2",
    "title": "Tell the time to the minute",
@@ -2022,6 +2088,17 @@
    "slides": 20,
    "wrm": "WRM Year 3 · Summer Block 3 · Step 3",
    "ccss": "2.MD.C.7, 3.MD.A.1"
+  },
+  {
+   "id": "G2_The_2_4_and_8_times_tables",
+   "grade": "G2",
+   "title": "The 2, 4 and 8 times-tables",
+   "path": "lessons/g2-the-2-4-and-8-times-tables/",
+   "sheet": "lessons/g2-the-2-4-and-8-times-tables/sheet.pdf",
+   "extra": "lessons/g2-the-2-4-and-8-times-tables/extra.pdf",
+   "slides": 17,
+   "wrm": "WRM Year 3 · Autumn Block 3 · Step 15",
+   "ccss": "3.OA.B.5, 3.OA.C.7"
   },
   {
    "id": "G2_The_3_times_table",
@@ -2056,6 +2133,28 @@
    "ccss": "3.OA.C.7, 3.OA.A.3"
   },
   {
+   "id": "G2_Turns_and_angles",
+   "grade": "G2",
+   "title": "Turns and angles",
+   "path": "lessons/g2-turns-and-angles/",
+   "sheet": "lessons/g2-turns-and-angles/sheet.pdf",
+   "extra": "lessons/g2-turns-and-angles/extra.pdf",
+   "slides": 18,
+   "wrm": "WRM Year 3 · Summer Block 4 · Step 1",
+   "ccss": "2.G.A.1"
+  },
+  {
+   "id": "G2_Two_way_tables",
+   "grade": "G2",
+   "title": "Two-way tables",
+   "path": "lessons/g2-two-way-tables/",
+   "sheet": "lessons/g2-two-way-tables/sheet.pdf",
+   "extra": "lessons/g2-two-way-tables/extra.pdf",
+   "slides": 21,
+   "wrm": "WRM Year 3 · Summer Block 5 · Step 6",
+   "ccss": "2.MD.D.10"
+  },
+  {
    "id": "G2_Understand_the_denominators_of_unit_fractions",
    "grade": "G2",
    "title": "Understand the denominators of unit fractions",
@@ -2067,6 +2166,28 @@
    "ccss": "2.G.A.3, 3.NF.A.1"
   },
   {
+   "id": "G2_Understand_the_numerators_of_non_unit_fractions",
+   "grade": "G2",
+   "title": "Understand the numerators of non-unit fractions",
+   "path": "lessons/g2-understand-the-numerators-of-non-unit-fractions/",
+   "sheet": "lessons/g2-understand-the-numerators-of-non-unit-fractions/sheet.pdf",
+   "extra": "lessons/g2-understand-the-numerators-of-non-unit-fractions/extra.pdf",
+   "slides": 21,
+   "wrm": "WRM Year 3 · Spring Block 3 · Step 3",
+   "ccss": "2.G.A.3, 3.NF.A.1"
+  },
+  {
+   "id": "G2_Unit_fractions_of_a_set_of_objects",
+   "grade": "G2",
+   "title": "Unit fractions of a set of objects",
+   "path": "lessons/g2-unit-fractions-of-a-set-of-objects/",
+   "sheet": "lessons/g2-unit-fractions-of-a-set-of-objects/sheet.pdf",
+   "extra": "lessons/g2-unit-fractions-of-a-set-of-objects/extra.pdf",
+   "slides": 22,
+   "wrm": "WRM Year 3 · Summer Block 1 · Step 4",
+   "ccss": "3.NF.A.1, 3.OA.A.2"
+  },
+  {
    "id": "G2_Units_of_time",
    "grade": "G2",
    "title": "Units of time",
@@ -2075,6 +2196,17 @@
    "extra": "lessons/g2-units-of-time/extra.pdf",
    "slides": 22,
    "wrm": "WRM Year 3 · Summer Block 3 · Step 11",
+   "ccss": "2.MD.C.7"
+  },
+  {
+   "id": "G2_Use_am_and_pm",
+   "grade": "G2",
+   "title": "Use am and pm",
+   "path": "lessons/g2-use-am-and-pm/",
+   "sheet": "lessons/g2-use-am-and-pm/sheet.pdf",
+   "extra": "lessons/g2-use-am-and-pm/extra.pdf",
+   "slides": 18,
+   "wrm": "WRM Year 3 · Summer Block 3 · Step 5",
    "ccss": "2.MD.C.7"
   },
   {
@@ -2111,6 +2243,17 @@
    "ccss": "3.OA.B.6, 3.OA.C.7"
   },
   {
+   "id": "G3_12_times_table_and_division_facts",
+   "grade": "G3",
+   "title": "12 times-table and division facts",
+   "path": "lessons/g3-12-times-table-and-division-facts/",
+   "sheet": "lessons/g3-12-times-table-and-division-facts/sheet.pdf",
+   "extra": "lessons/g3-12-times-table-and-division-facts/extra.pdf",
+   "slides": 21,
+   "wrm": "WRM Year 4 · Autumn Block 4 · Step 10",
+   "ccss": "3.OA.B.6, 3.OA.C.7"
+  },
+  {
    "id": "G3_7_times_table_and_division_facts",
    "grade": "G3",
    "title": "7 times-table and division facts",
@@ -2133,6 +2276,17 @@
    "ccss": "3.OA.B.6, 3.OA.C.7"
   },
   {
+   "id": "G3_Add_and_subtract_1s_10s_100s_and_1000s",
+   "grade": "G3",
+   "title": "Add and subtract 1s, 10s, 100s and 1,000s",
+   "path": "lessons/g3-add-and-subtract-1s-10s-100s-and-1000s/",
+   "sheet": "lessons/g3-add-and-subtract-1s-10s-100s-and-1000s/sheet.pdf",
+   "extra": "lessons/g3-add-and-subtract-1s-10s-100s-and-1000s/extra.pdf",
+   "slides": 23,
+   "wrm": "WRM Year 4 · Autumn Block 2 · Step 1",
+   "ccss": "3.NBT.A.2"
+  },
+  {
    "id": "G3_Add_fractions_and_mixed_numbers",
    "grade": "G3",
    "title": "Add fractions and mixed numbers",
@@ -2141,6 +2295,28 @@
    "slides": 17,
    "wrm": "WRM Year 4 · Spring Block 3 · Step 12",
    "ccss": "3.NF.A.1, 4.NF.B.3"
+  },
+  {
+   "id": "G3_Add_two_4digit_numbers_more_than_one_exchange",
+   "grade": "G3",
+   "title": "Add two 4-digit numbers - more than one exchange",
+   "path": "lessons/g3-add-two-4-digit-numbers-more-than-one-exchange/",
+   "sheet": "lessons/g3-add-two-4-digit-numbers-more-than-one-exchange/sheet.pdf",
+   "extra": "lessons/g3-add-two-4-digit-numbers-more-than-one-exchange/extra.pdf",
+   "slides": 18,
+   "wrm": "WRM Year 4 · Autumn Block 2 · Step 4",
+   "ccss": "3.NBT.A.2, 4.NBT.B.4"
+  },
+  {
+   "id": "G3_Add_two_4digit_numbers_one_exchange",
+   "grade": "G3",
+   "title": "Add two 4-digit numbers - one exchange",
+   "path": "lessons/g3-add-two-4-digit-numbers-one-exchange/",
+   "sheet": "lessons/g3-add-two-4-digit-numbers-one-exchange/sheet.pdf",
+   "extra": "lessons/g3-add-two-4-digit-numbers-one-exchange/extra.pdf",
+   "slides": 21,
+   "wrm": "WRM Year 4 · Autumn Block 2 · Step 3",
+   "ccss": "3.NBT.A.2, 4.NBT.B.4"
   },
   {
    "id": "G3_Add_two_or_more_fractions",
@@ -2162,6 +2338,17 @@
    "slides": 20,
    "wrm": "WRM Year 4 · Autumn Block 2 · Step 2",
    "ccss": "3.NBT.A.2, 4.NBT.B.4"
+  },
+  {
+   "id": "G3_Build_a_line_plot_from_inch_measurements",
+   "grade": "G3",
+   "title": "Build a line plot from inch measurements",
+   "path": "lessons/g3-build-a-line-plot-from-inch-measurements/",
+   "sheet": "lessons/g3-build-a-line-plot-from-inch-measurements/sheet.pdf",
+   "extra": "lessons/g3-build-a-line-plot-from-inch-measurements/extra.pdf",
+   "slides": 18,
+   "wrm": "Custom CCSS lesson · #32",
+   "ccss": "3.MD.B.4"
   },
   {
    "id": "G3_Calculate_with_money",

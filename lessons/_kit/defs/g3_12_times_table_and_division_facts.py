@@ -1,0 +1,334 @@
+"""Grade 3 · 12 times-table and division facts.
+Sources: WRM Y4 Autumn Block 4 (Multiplication and division A) Step 10 teaching slides, worksheet, answers, true or
+false, TA pre-teach and its Guide D teaching guide (Curriculum Hub). 12 is 10 and 2, so n × 12 = n × 10 + n × 2; also
+n × 12 is double n × 6. Division by 12 as grouping (how many 12s?) and sharing (how many in each?). Pictures are our
+own: base 10 (1 ten rod and 2 ones per 12), place value counters in rows of 10, 1, 1, egg boxes of 12, bar models.
+CCSS test item (3.OA.C.7, OA Q10): a mixed × and ÷ fact check to 12 × 12 in the exit ticket. Test formats: multiple
+choice, "circle all that apply", True / False with "Explain", multi-step word problems with a working grid, QR
+money. Year build yb74."""
+import svg
+from defs._yb74 import (N, attach, finish_warm, guide, gd, big, fr, frs, TF, wq, Wm, calc, mc, cq, T, INK, RED, BLU,
+                        nc)
+
+YROD = "#f2c300"
+TEN_C, ONE_C = "#f2c300", "#e04a3a"
+MCH = lambda c: {"k": "multchart", "col": c}
+EQG = lambda g, e: {"k": "equalgroups", "groups": g, "each": e, "total": g * e}
+
+
+# ---------------------------------------------------------------- pictures (this lesson only)
+def rod(x, y, s=22):
+    """a base 10 ten rod standing up: 10 small squares, top-left at (x, y)."""
+    b = ""
+    for i in range(10):
+        b += f'<rect x="{x}" y="{y + i * s}" width="{s}" height="{s}" fill="{YROD}" stroke="{INK}" stroke-width="1.5"/>'
+    return b
+
+
+def cube1(x, y, s=22):
+    return f'<rect x="{x}" y="{y}" width="{s}" height="{s}" fill="{ONE_C}" stroke="{INK}" stroke-width="1.5"/>'
+
+
+def twelves(n, s=22, gap=34):
+    """n lots of 12 in base 10: each 12 is 1 ten rod with 2 ones beside its foot."""
+    gw = s * 2 + 8
+    b = ""
+    for k in range(n):
+        x = 6 + k * (gw + gap)
+        b += rod(x, 6, s)
+        b += cube1(x + s + 8, 6 + 8 * s, s) + cube1(x + s + 8, 6 + 9 * s, s)
+    return nc(svg._svg(12 + n * (gw + gap) - gap, 12 + 10 * s, b))
+
+
+def ctr(cx, cy, r, v):
+    fill, col = (TEN_C, INK) if v == 10 else (ONE_C, "white")
+    return (f'<circle cx="{cx}" cy="{cy}" r="{r}" fill="{fill}" stroke="{INK}" stroke-width="1.8"/>'
+            + T(cx, cy + r * 0.36, str(v), r * (0.9 if v == 10 else 1.05), fill=col))
+
+
+def pvc12(n, r=22, gap=8, head=True):
+    if n > 4:
+        a, c = pvc12((n + 1) // 2, r, gap, head), pvc12(n // 2, r, gap, head)
+        wa = float(a.split('viewBox="0 0 ')[1].split()[0])
+        ha = float(a.split('viewBox="0 0 ')[1].split()[1].rstrip('"'))
+        ia, ic = a[a.index('>') + 1:a.rindex('</svg>')], c[c.index('>') + 1:c.rindex('</svg>')]
+        return nc(svg._svg(round(2 * wa + 30), round(ha), ia + f'<g transform="translate({wa + 30:.0f},0)">{ic}</g>'))
+    """n rows of place value counters for 12: a 10 counter, then two 1 counters (column heads Tens | Ones)."""
+    d = 2 * r + gap
+    top = 40 if head else 6
+    x10, x1 = 8 + r + 30, 8 + r + 30 + d + 40
+    b = ""
+    if head:
+        b += T(x10, 28, "Tens", 24) + T(x1 + d / 2, 28, "Ones", 24)
+        b += f'<line x1="{x10 + r + 20}" y1="6" x2="{x10 + r + 20}" y2="{top + n * d}" stroke="#7a8794" stroke-width="2" stroke-dasharray="6 5"/>'
+    for k in range(n):
+        cy = top + r + k * d
+        b += ctr(x10, cy, r, 10) + ctr(x1, cy, r, 1) + ctr(x1 + d, cy, r, 1)
+    return nc(svg._svg(round(x1 + d + r + 38), round(top + n * d + 4), b))
+
+
+def loose_pvc(tens, ones, r=24, gap=10, per=6):
+    """tens 10-counters on top and ones 1-counters below, in rows (students circle groups of 12)."""
+    d = 2 * r + gap
+    b = ""
+    for k in range(tens):
+        b += ctr(8 + r + k * d, 8 + r, r, 10)
+    for k in range(ones):
+        rr, cc = divmod(k, per)
+        b += ctr(8 + r + cc * d, 8 + r + d + 14 + rr * d, r, 1)
+    rows = 1 + (ones + per - 1) // per
+    return nc(svg._svg(round(16 + max(tens, min(ones, per)) * d), round(16 + rows * d + 14), b))
+
+
+def eggbox(k, eggs=12, label=False):
+    """k egg boxes, each with `eggs` eggs in 2 rows of 6."""
+    ew, eh, bw = 30, 38, 6 * 34 + 20
+    b = ""
+    for j in range(k):
+        x0 = 6 + (j % 2) * (bw + 26)
+        y0 = (j // 2) * 130
+        b += f'<rect x="{x0}" y="{6 + y0}" width="{bw}" height="{2 * 44 + 22}" rx="14" fill="#c9d6c8" stroke="{INK}" stroke-width="2.4"/>'
+        for e in range(eggs):
+            rr, cc = divmod(e, 6)
+            b += f'<ellipse cx="{x0 + 10 + 17 + cc * 34}" cy="{y0 + 6 + 14 + 22 + rr * 46}" rx="{ew / 2}" ry="{eh / 2}" fill="#fbe7b2" stroke="{INK}" stroke-width="1.6"/>'
+        if label:
+            b += T(x0 + bw / 2, 6 + 2 * 44 + 22 + 30, "12 eggs", 24)
+    nr = (k + 1) // 2
+    return nc(svg._svg(12 + min(k, 2) * (bw + 26) - 26, (nr - 1) * 130 + 6 + 2 * 44 + 22 + (44 if label else 8), b))
+
+
+def barm(total, parts, val, w=640, h=52, fs=26, name=None):
+    """a bar model: the whole on top, `parts` equal parts below, each labeled `val` (None = empty)."""
+    x0 = 46 if name else 6
+    b = f'<rect x="{x0}" y="4" width="{w}" height="{h}" fill="#cfe6fa" stroke="{INK}" stroke-width="2.4"/>'
+    b += T(x0 + w / 2, 4 + h / 2 + fs * 0.36, str(total), fs)
+    pw = w / parts
+    for i in range(parts):
+        b += f'<rect x="{x0 + i * pw:.1f}" y="{8 + h}" width="{pw:.1f}" height="{h}" fill="#ffe3a3" stroke="{INK}" stroke-width="2"/>'
+        if val is not None:
+            b += T(x0 + i * pw + pw / 2, 8 + h + h / 2 + fs * 0.36, str(val), fs * (0.85 if parts > 9 else 1))
+    if name:
+        b += T(20, 8 + h + fs * 0.36, name, fs * 1.1, fill=BLU)
+    return svg._svg(x0 + w + 6, 2 * h + 14, b)
+
+
+def bars3(specs, total=84, w=600, h=44, fs=26):
+    """the whole bar (total) on top, then option bars A, B, C under it, the same length: parts × each."""
+    x0 = 50
+    b = f'<rect x="{x0}" y="4" width="{w}" height="{h}" fill="#cfe6fa" stroke="{INK}" stroke-width="2.4"/>'
+    b += T(x0 + w / 2, 4 + h / 2 + fs * 0.36, str(total), fs)
+    y = 4 + h + 16
+    for name, (parts, val) in zip("ABC", specs):
+        pw = w / parts
+        for i in range(parts):
+            b += f'<rect x="{x0 + i * pw:.1f}" y="{y}" width="{pw:.1f}" height="{h}" fill="#ffe3a3" stroke="{INK}" stroke-width="2"/>'
+            b += T(x0 + i * pw + pw / 2, y + h / 2 + fs * 0.33, str(val), fs * (0.85 if parts > 9 else 1))
+        b += T(22, y + h / 2 + fs * 0.4, name, fs * 1.1, fill=BLU)
+        y += h + 10
+    return nc(svg._svg(x0 + w + 6, y, b))
+
+
+def track(nums, blanks=(), cw=62, h=56, fs=26, ring=()):
+    """a number track (one row of cells); blanks = indexes left empty; ring = indexes circled."""
+    b = ""
+    for i, v in enumerate(nums):
+        x = 6 + i * cw
+        b += f'<rect x="{x}" y="6" width="{cw}" height="{h}" fill="white" stroke="{INK}" stroke-width="2"/>'
+        if i not in blanks:
+            b += T(x + cw / 2, 6 + h / 2 + fs * 0.36, str(v), fs)
+        if i in ring:
+            b += f'<circle cx="{x + cw / 2}" cy="{6 + h / 2}" r="{h / 2 - 3}" fill="none" stroke="{RED}" stroke-width="3"/>'
+    return svg._svg(12 + len(nums) * cw, h + 12, b)
+
+
+def tracks_6_12():
+    """the 6s track over the 12s track: 3 × 6 = 18 links to 3 × 12 = 36 (double)."""
+    a = track([6 * k for k in range(1, 7)], ring=(2,), cw=78)
+    c = track([12 * k for k in range(1, 7)], ring=(2,), cw=78)
+    ia = a[a.index('>') + 1:a.rindex('</svg>')]
+    ic = c[c.index('>') + 1:c.rindex('</svg>')]
+    b = (T(30, 44, "6s", 26, fill=BLU) + f'<g transform="translate(60,0)">{ia}</g>'
+         + T(30, 154, "12s", 26, fill=RED) + f'<g transform="translate(60,110)">{ic}</g>'
+         + f'<line x1="{60 + 6 + 2.5 * 78}" y1="64" x2="{60 + 6 + 2.5 * 78}" y2="110" stroke="{RED}" stroke-width="3"/>'
+         + f'<polygon points="{60 + 6 + 2.5 * 78},{116} {60 + 6 + 2.5 * 78 - 8},{102} {60 + 6 + 2.5 * 78 + 8},{102}" fill="{RED}"/>'
+         + T(60 + 6 + 2.5 * 78 + 70, 95, "double", 24, fill=RED))
+    return svg._svg(60 + 12 + 6 * 78, 178, b)
+
+
+WARM4 = [
+    calc("4 × 7 =", "28", "Multiplication facts", "fluency"),
+    calc("11 × 6 =", "66", "Times tables", "last week"),
+    calc("356 + 247 =", "603", "Add 3-digit numbers", "last month"),
+    Wm(wq("Round 467 to the nearest 10.") + big("{B}"), "470", "Round 467 to the nearest 10.", "Rounding", "last term"),
+]
+
+L = dict(
+    id="G3_12_times_table_and_division_facts", warm_h=30, check_h=46,
+    tools=["multchart", "counters", "equalgroups", "barmodel", "pvchart"],
+    grade="Grade 3",
+    title="12 times-table and division facts",
+    ican="I can multiply and divide by 12.",
+    ccss="3.OA.B.6, 3.OA.C.7",
+    wrm="WRM Year 4 · Autumn Block 4 · Step 10",
+    prereq=[
+        calc("7 × 10 =", "70", "Multiply by 10", "check"),
+        calc("7 × 2 =", "14", "Multiply by 2", "check"),
+        dict(q=big("double 18 = {B}"), a="36", slide="Double 18 = ___"),
+    ],
+    intro=dict(
+        vocab=[("dozen", "12 things"), ("partition", "split a number into parts: 12 = 10 + 2"),
+               ("double", "2 equal groups: double 6 is 12")],
+        svg=pvc12(3),
+        rule="12 is 10 and 2. To find 3 × 12, find 3 × 10 and 3 × 2. Then add: 30 + 6 = 36.",
+        stem="___ × 12 = ___ × 10 + ___ × 2 = ___ + ___ = ___",
+    ),
+    ido=[
+        dict(prompt="Find 3 × 12. Each 12 is 1 ten and 2 ones.", svg=twelves(3), work=fr("3 × 12 = {B}"), a="36",
+             notes="3 tens = 30. 6 ones = 6. 30 + 6 = 36."),
+        dict(prompt="Find 6 × 12. Partition 12 into 10 and 2.", svg=pvc12(6), work=frs("6 × 10 = {B}", "6 × 2 = {B}", "60 + 12 = {B}"),
+             a="60, 12, 72", notes="6 tens = 60. 12 ones = 12. 60 + 12 = 72. So 6 × 12 = 72."),
+        dict(prompt="1 box holds 12 eggs. How many boxes for 24 eggs?", svg=eggbox(2), work=big("24 ÷ 12 = {B}"), a="2 boxes",
+             notes="Grouping: how many 12s make 24? 2 × 12 = 24, so 24 ÷ 12 = 2."),
+    ],
+    wedo=[
+        dict(prompt="12s are double 6s. Use 3 × 6 to find 3 × 12.", svg=tracks_6_12(), work=fr("3 × 6 = {B}&emsp;&emsp;3 × 12 = {B}"),
+             a="18, 36 (double 18 = 36)"),
+        dict(wide=True, prompt="Which bar model shows 84 ÷ 12 as groups of 12? Circle it.",
+             svg=bars3([(12, 12), (7, 12), (6, 12)]), work=mc(["A", "B", "C"]),
+             a="B: 7 groups of 12 make 84, so 84 ÷ 12 = 7."),
+        dict(prompt="Circle groups of 12. Each group is 1 ten and 2 ones.", svg=loose_pvc(4, 8, per=8),
+             work=fr("48 ÷ 12 = {B}"), a="4"),
+        dict(prompt="Tiny says 7 × 12 = 7 × 10 + 2. Circle True or False. Explain.", work=TF + fr("7 × 12 = 70 + {B} = {B}"),
+             a="False. Both parts get 7: 7 × 10 + 7 × 2 = 70 + 14 = 84."),
+    ],
+    youdo=[
+        cq("", "5 × 12 =", "60 (50 + 10)", stars=1),
+        dict(stars=1, prompt="Find 4 × 12. Use the counters.", svg=pvc12(4, r=20, head=False),
+             work=frs("4 × 10 = {B}", "4 × 2 = {B}", "4 × 12 = {B}"), a="40, 8, 48"),
+        dict(stars=1, prompt="1 box holds 12 eggs. How many boxes for 36 eggs?", svg=eggbox(3),
+             work=big("36 ÷ 12 = {B}"), a="3 boxes"),
+        dict(stars=2, prompt="Circle all the facts that equal 96.", work=mc(["8 × 12", "12 × 8", "9 × 12", "10 × 12"]),
+             a="a) 8 × 12 and b) 12 × 8"),
+        dict(stars=2, prompt="Complete. Partition 12 into 10 and 2.", work=frs("9 × 12 = 9 × 10 + 9 × 2", "= {B} + {B} = {B}"),
+             a="90 + 18 = 108"),
+        dict(stars=2, prompt="1 pack has 12 pens. The teacher buys 6 packs. The teacher gives 20 pens to Class A. How many pens are left?",
+             work=fr("{B} pens"), a="52 pens (6 × 12 = 72, 72 − 20 = 52)", multistep=True),
+        dict(stars=3, prompt="Use Tiny's method: 13 × 12 = 13 × 10 + 13 × 2.", work=frs("13 × 12 = {B} + {B}", "= {B}"),
+             a="130 + 26 = 156"),
+        dict(stars=3, prompt="1 notebook costs QR 12. Ali buys 3 notebooks. Ali pays with QR 50. How much change does Ali get?",
+             work=fr("QR {B}"), a="QR 14 (3 × 12 = 36, 50 − 36 = 14)", multistep=True),
+    ],
+    exit=[
+        dict(wide=True, prompt="Multiply or divide.", work=frs("7 × 2 = {B}&emsp;&emsp;24 ÷ 8 = {B}", "12 × 3 = {B}&emsp;&emsp;90 ÷ 9 = {B}"),
+             a="14, 3, 36, 10"),
+        dict(wide=True, prompt="Find 8 × 12. Partition 12 into 10 and 2.", work=frs("8 × 10 + 8 × 2 = {B} + {B} = {B}"),
+             a="80 + 16 = 96"),
+    ],
+)
+L["student_intro"] = "In this lesson we will multiply and divide by 12. 12 is 10 and 2, so we use the 10s and the 2s."
+finish_warm(L, WARM4, "Give a multiplication chart for box 1, a number line in 11s for box 2, the column method for box 3 and a number line in 10s for box 4.")
+
+L["guide_src"] = "Guide D · WRM Y4 · Autumn · Block 4 · Step 10 · 12 times-table and division facts"
+L["guide_url"] = "https://drive.google.com/file/d/1kKvVMOf9sDBUwWc5fu05sl0vzVBpIqyc/view"
+L["guide"] = guide(
+    one="We find 12 × facts from facts we know: 12 is 10 and 2, so n × 12 = n × 10 + n × 2 (or double n × 6), and we use them to divide by 12.",
+    dnm="both parts get n: 7 × 12 is 7 × 10 + 7 × 2 = 84, not 7 × 10 + 2. Build it, do not just recite the table.",
+    model="Base 10 and place value counters in rows of 10, 1, 1; egg boxes of 12 for dividing; a bar model for grouping.",
+    avoid="Formal written division; counting up 12, 24, 36 ... to reach a fact; splitting 12 into hard parts like 5 and 7.",
+    strands=["multiplication facts (fluency)", "times tables in 11s (last week)", "add 3-digit numbers (last month)", "rounding (last term)"],
+    checks=["7 × 10 = 70.", "7 × 2 = 14.", "Double 18 = 36."],
+    gate="if × 10 and × 2 are not secure, the 10 + 2 strategy will not work. Practice them with counters first.",
+    vocab=[("dozen", "12 things"), ("partition", "split a number into parts: 12 = 10 + 2"), ("double", "2 equal groups: double 6 is 12")],
+    words=["“How can you split 12 to make it easier?”", "“What is 6 lots of 10? And 6 lots of 2?”",
+           "“You know 3 × 6. How does that help with 3 × 12?”", "“Is this grouping or sharing? How many 12s?”"],
+    routine="Build n rows of 10, 1, 1. Say “n tens and n twos.” Write n × 10 + n × 2. Add.",
+    route=["Build 3 × 12 with base 10: 3 tens and 6 ones.", "Name it: 3 × 10 + 3 × 2 = 36.", "Show 6 × 12 with counters: 60 + 12 = 72.",
+           "Turn it around: 24 eggs, 12 in a box, how many boxes? 24 ÷ 12 = 2.", "Show the second way: × 12 is double × 6."],
+    ido_watch=["<b>n × 10 + 2:</b> “Every row has 2 ones. How many rows?”", "<b>Counts up in 12s:</b> “Start from 10s and 2s. You know those.”"],
+    talk="Partner A builds rows of 10, 1, 1. Partner B says “___ tens and ___ twos” and writes the fact.",
+    wedo_watch=["<b>Picks bar A:</b> “12 parts of 12 is 144. We need 84.”", "<b>Says True for Tiny:</b> “7 rows, each with 2 ones. Is that 2 or 14?”"],
+    stuck="Give the counters. Cover all but 1 row: “1 ten and 2 ones is 12.” Then add rows.",
+    indep="Check every student's first ★ problem within 2 minutes. Read each problem aloud. Word problems have a grid to work on.",
+    skip="Protect: n × 10 + n × 2 and ÷ 12 as grouping. Leave 13 × 12 and the change problem (★★★) until the facts are secure.",
+    exits=["8 × 12 = 80 + 16 = 96.", "7 × 2 = 14, 24 ÷ 8 = 3, 12 × 3 = 36, 90 ÷ 9 = 10."],
+    show="Show 7 × 12. “Show me 2 ways: partition and double.” (70 + 14 = 84; double 42 = 84.)",
+    stems="“12 is 10 and 2.” “___ lots of 12 = ___ lots of 10 add ___ lots of 2.” “12s are double 6s.” “There are ___ 12s in ___.”",
+    support="Place value counters, base 10, a multiplication chart, egg boxes, grid paper.",
+)
+L["learn_guide"] = gd(intro="In this part we learn 3 words: dozen, partition and double.",
+                      point="Each row is 1 ten and 2 ones, so 3 rows are 3 tens and 3 twos: 30 + 6 = 36. We build 12s from facts we know.",
+                      ell="Point to the 10 counter: “ten”. Point to the 1 counters: “2 ones”. Students echo “12 is 10 and 2.”",
+                      student="“3 × 12 = 3 × 10 + 3 × 2 = 30 + 6 = 36.” Choral, partner, alone.",
+                      tier2="Real counters: build 1 row (12), then 2 rows, then 3. Count the tens, then the ones.",
+                      watch="Students who add only 2 at the end. Response: “Every row has 2 ones. Count them.”")
+
+attach(L, {
+    "prereq": [
+        N("In this problem we multiply by 10.", "7 tens are 70: the 7 moves to the tens place.", ["Say “7 tens.”", "Write 70."],
+          "Frame: “7 × 10 = ___.”", "Show 7 ten rods.", "Writing 17. Response: “7 lots of 10, not 7 add 10.”", tools=[MCH(10)]),
+        N("In this problem we multiply by 2.", "7 × 2 is double 7: 14.", ["7 and 7 more.", "14."], "Frame: “Double 7 is ___.”",
+          "Count 7 counters, then 7 more.", "Writing 9. Response: “× 2 is 2 groups of 7, not 7 + 2.”", tools=[MCH(2)]),
+        N("In this problem we double.", "Double 18: double 10 is 20, double 8 is 16. 20 + 16 = 36.", ["Double the tens: 20.", "Double the ones: 16.", "Add: 36."],
+          "Frame: “Double 18 is ___.”", "Base 10: 2 rows of 1 ten and 8 ones.", "Writing 26. Response: “Double the 8 too: 16.”"),
+    ],
+    "ido": [
+        N("In this problem we find 3 × 12 with base 10.", "Each 12 is 1 ten and 2 ones. 3 tens = 30, 6 ones = 6. 30 + 6 = 36.",
+          ["Point to each 12: “1 ten, 2 ones.”", "Count the tens: 30.", "Count the ones: 6.", "Add: 36."], "Frame: “3 × 12 = 30 + 6 = ___.”",
+          "Build it with real base 10.", "Counting 1, 2, 3 ... 36 one by one. Response: “Count the tens first.”",
+          say="“12 is 10 and 2. 3 lots of 12 is 3 lots of 10 and 3 lots of 2.”", tools=[EQG(3, 12)]),
+        N("In this problem we find 6 × 12.", "6 rows of 10, 1, 1. 6 tens = 60. 6 twos = 12. 60 + 12 = 72.",
+          ["6 × 10 = 60.", "6 × 2 = 12.", "60 + 12 = 72."], "Frame: “6 × 12 = 6 × 10 + 6 × 2.”",
+          "Cover the ones column, then the tens column.", "Writing 60 + 2. Response: “6 rows each have 2 ones.”", tools=[MCH(12)]),
+        N("In this problem we divide by 12 by grouping.", "How many 12s make 24? 2 boxes of 12 make 24, so 24 ÷ 12 = 2.",
+          ["Read: 24 eggs, 12 in a box.", "Ask: “How many 12s?”", "2 × 12 = 24.", "24 ÷ 12 = 2."], "Point to “box”. Frame: “There are ___ 12s in 24.”",
+          "Real eggs or counters into boxes of 12.", "Writing 12. Response: “12 is in each box. How many boxes?”",
+          tools=[{"k": "barmodel", "mode": "group", "total": 24, "each": 12, "groups": "?", "answer": 2}]),
+    ],
+    "wedo": [
+        N("In this problem we double the 6s.", "12 is double 6, so 3 × 12 is double 3 × 6. 3 × 6 = 18. Double 18 = 36.",
+          ["3 × 6 = 18.", "Double 18: 36.", "3 × 12 = 36."], "Frame: “12s are double 6s.”", "Point down the 2 tracks with a finger.",
+          "Writing 18 for 3 × 12. Response: “That is 3 × 6. Now double it.”", tools=[MCH(6)]),
+        N("In this problem we choose a bar model.", "84 ÷ 12 as grouping: groups of 12 that make 84. 7 × 12 = 84, so bar B.",
+          ["Check each bar: parts × 12.", "A: 12 × 12 = 144.", "B: 7 × 12 = 84.", "Circle B."], "Frame: “Bar ___ is correct because ___ × 12 = 84.”",
+          "Use the bar model tool.", "Picking A (12 parts). Response: “12 parts of 12 is 144. Is that 84?”",
+          tools=[{"k": "barmodel", "mode": "group", "total": 84, "each": 12, "groups": "?", "answer": 7}]),
+        N("In this problem we circle groups of 12.", "Each 12 is 1 ten and 2 ones. 4 tens and 8 ones make 4 groups: 48 ÷ 12 = 4.",
+          ["Circle 1 ten and 2 ones.", "Again until none are left.", "Count the groups: 4."], "Frame: “There are ___ 12s in 48.”",
+          "Real counters: move each group.", "Circling 10 + 1. Response: “12 is 10 and 2.”", tools=[{"k": "pvchart", "cols": ["T", "O"], "digits": 48}]),
+        N("In this problem we test Tiny's work.", "7 rows of 10, 1, 1: 7 tens and 7 twos. 70 + 14 = 84. Tiny added only 2.",
+          ["7 × 10 = 70.", "7 × 2 = 14.", "84, so False."], "Frame: “Tiny is wrong because ___.”",
+          "Build 7 rows of counters.", "Circling True. Response: “How many ones are there in 7 rows?”"),
+    ],
+    "youdo": [
+        N("In this problem we multiply 5 by 12.", "5 × 10 = 50, 5 × 2 = 10. 50 + 10 = 60.", ["5 × 10 = 50.", "5 × 2 = 10.", "Add: 60."],
+          "Frame: “5 × 12 = ___ + ___.”", "Counters in 5 rows.", "Writing 52. Response: “5 rows, each 2 ones.”",
+          tell="“12 is 10 and 2.”", tools=[MCH(12)]),
+        N("In this problem we use counters for 4 × 12.", "4 tens = 40. 4 twos = 8. 40 + 8 = 48.", ["Count the tens.", "Count the ones.", "Add."],
+          "Frame: “4 × 12 = 40 + 8.”", "Point to each row.", "Writing 42. Response: “Count all the ones.”", tell="“Tens first, then ones.”"),
+        N("In this problem we divide eggs into boxes.", "How many 12s in 36? 3 × 12 = 36, so 3 boxes.", ["Ask: how many 12s?", "3 × 12 = 36.", "3 boxes."],
+          "Frame: “There are ___ 12s in 36.”", "Counters into boxes of 12.", "Writing 12. Response: “How many boxes?”",
+          tell="“How many 12s make 36?”", tools=[EQG(3, 12)]),
+        N("In this problem we circle all facts that equal 96.", "8 × 12 = 80 + 16 = 96. 12 × 8 is the same. 9 × 12 = 108, 10 × 12 = 120.",
+          ["Work out each fact.", "Circle every 96."], "Frame: “___ equals 96.”", "Multiplication chart.",
+          "Circling only 1. Response: “12 × 8 and 8 × 12 have the same product.”", tell="“Check every fact.”"),
+        N("In this problem we partition 9 × 12.", "9 × 10 = 90. 9 × 2 = 18. 90 + 18 = 108.", ["9 × 10.", "9 × 2.", "Add."],
+          "Frame: “9 × 12 = ___ + ___ = ___.”", "Counters in 9 rows.", "Adding 90 + 2. Response: “9 × 2, not 2.”", tell="“Both parts are × 9.”"),
+        N("In this problem we find the pens left.", "6 packs of 12: 60 + 12 = 72 pens. 72 − 20 = 52 pens left.",
+          ["6 × 12 = 72.", "72 − 20 = 52."], "Point to “each” and “left”. Frame: “There are ___ pens left.”",
+          "Bar model on the grid: 6 parts of 12.", "Stopping at 72. Response: “The teacher gives 20 away. Subtract.”", tell="“2 steps: ×, then −.”",
+          tools=[EQG(6, 12)]),
+        N("In this problem we use Tiny's method for 13 × 12.", "13 × 10 = 130. 13 × 2 = 26. 130 + 26 = 156.", ["13 × 10 = 130.", "13 × 2 = 26.", "Add: 156."],
+          "Frame: “13 × 12 = 130 + 26.”", "Write the 2 parts on the grid.", "Writing 130 + 2. Response: “13 × 2 is 26.”",
+          tell="“× 10, × 2, then add.”", reveals="Uses the partition beyond 12 × 12."),
+        N("In this problem we find the change.", "3 notebooks: 3 × 12 = QR 36. Change: 50 − 36 = QR 14.", ["3 × 12 = 36.", "50 − 36 = 14."],
+          "Point to “change”. Frame: “Ali gets QR ___ change.”", "Money tool: QR notes.", "Writing QR 36. Response: “That is the cost. Find the change.”",
+          tell="“Cost first, then change.”", tools=[{"k": "coins", "bills": [10, 10, 10, 10, 10]}]),
+    ],
+    "exit": [
+        N("In this problem we check mixed facts.", "7 × 2 = 14. 24 ÷ 8 = 3 (8 × 3 = 24). 12 × 3 = 36. 90 ÷ 9 = 10.",
+          ["Read the sign first.", "Use a known fact."], "Read each fact aloud.", "Read aloud.", "Multiplying for a ÷ sign. Note it.",
+          reveals="Fluency with × and ÷ facts to 12 × 12."),
+        N("In this problem we partition 8 × 12.", "8 × 10 = 80, 8 × 2 = 16, 80 + 16 = 96.", ["× 10.", "× 2.", "Add."],
+          "Read the question aloud.", "Read aloud; no prompting.", "Writing 82. Note it.", reveals="Uses the 10 + 2 partition."),
+    ],
+})
