@@ -68,3 +68,16 @@
 - [repeat] exit 2 (7 apples, 0 pears) is close to We Do 3 / You Do 7 (zero as a part) -> not fixed: Guide D exit item, different numbers
 - [support] support cards on 19 problems + 4 warm4_guides; tools preloaded
 - [practice-level] none needed (warm-ups within 10)
+
+## K_Measure_capacity
+- [repeat] "4 cups fill 1 jug. How many cups fill 2 jugs?" was We Do 3, You Do 5 and exit 1 (same item 3 times) -> You Do 5 = 3 cups fill 1 bottle, 2 bottles (6); exit 1 = 2 cups fill 1 glass, 2 glasses (4); notes, tools, Guide exit line updated
+- [repeat] exit 2 (Tiny: jug, 3 cups not full) was the same item as We Do 2 -> Tiny: bucket, 4 cups not full (No)
+- [other] tools: plain counters for "count the cups" -> picture counters of cups with the problem's number; exit tools added
+- [support] support cards on 19 problems + 4 warm4_guides; tools preloaded (cups, jugs, equal groups of cups)
+- [practice-level] none needed (warm-up 5 + 3 within 10)
+
+## K_Number_bonds_within_10
+- [omission] warm-up box 3 "Count backwards 18, 17, 16" (numbers to 20: Spring) and box 4 "arrow on 50" on a 0 to 100 line (Summer) were not taught yet in Autumn Block 2 -> box 3 = count back 8, 7, 6, ___ (last month), box 4 = greater of 4 and 7 (compare, last month); length marked "earlier grade"; Rotate line, warm_domains and warm tier2 updated
+- [teacher-notes] You Do steps were one "1. ... 2. ..." string -> plain lists
+- [support] support cards on 17 problems + 4 warm4_guides; tools preloaded (part-whole with each whole and parts, ten frames, dot cards)
+- [practice-level] none needed (warm-ups within 10)
