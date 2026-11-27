@@ -105,7 +105,7 @@ html.aplus #apEdge{position:absolute;left:-14px;top:0;bottom:0;width:28px;z-inde
 html.aplus #apEdge i{display:block;width:6px;height:72px;border-radius:3px;background:var(--c-line);transition:background .15s,height .15s}
 html.aplus #apEdge:hover i,html.aplus #apdeck.resizing #apEdge i{background:var(--c-acc);height:110px}
 html.aplus #apTabbar{position:absolute;left:0;right:0;top:0;height:68px;display:flex;align-items:flex-end;gap:2px;padding-right:4px;background:var(--c-tabbar);border-bottom:2px solid var(--c-line);z-index:4}
-html.aplus #apTabbar>.ap-ib{align-self:center;color:var(--c-ink)}
+html.aplus #apTabbar>.ap-ib{align-self:center;color:var(--c-ink);width:48px}
 html.aplus #apTabs{flex:1;min-width:0;height:100%;display:flex;align-items:flex-end;gap:6px;padding:0 0 0 6px}
 html.aplus #apPins,html.aplus #apScroll{display:flex;align-items:flex-end;gap:4px;height:100%}
 html.aplus #apPins{flex:none}
@@ -339,6 +339,10 @@ html.aplus .ap-tb .tn b{white-space:nowrap;overflow:hidden;text-overflow:ellipsi
 html.aplus .ap-tb.planned{border-style:dashed;opacity:.8}
 html.aplus #apFbB .ct{position:absolute;top:2px;right:2px;min-width:18px;height:18px;border-radius:9px;background:#e8720c;color:#fff;font-size:11px;line-height:18px}
 html.aplus #apFbB .ct:empty{display:none}
+/* the You Do pop-up on a small slide: its title bar and buttons grow (in slide units) so they stay >= 46 px on screen */
+html.aplus #ydhead{height:calc(78px * var(--ap-k,1))}
+html.aplus #ydhead .ypx,html.aplus #ydhead .ypp,html.aplus #ydhead .ypf{height:calc(60px * var(--ap-k,1));font-size:calc(30px * var(--ap-k,1));padding:0 calc(22px * var(--ap-k,1));border-radius:calc(14px * var(--ap-k,1))}
+html.aplus #ydpop .ypb{margin-top:calc(78px * var(--ap-k,1));height:calc(100% - 78px * var(--ap-k,1))}
 /* pop-overs above the bar */
 html.aplus .ap-pop{position:fixed;bottom:calc(var(--ap-bar) + 8px);z-index:46;background:var(--c-panel);border-radius:18px;box-shadow:var(--shadow);padding:10px;display:flex;gap:8px;align-items:center;
   opacity:0;transform:translateY(8px);pointer-events:none;transition:opacity .2s var(--ease),transform .2s var(--ease)}

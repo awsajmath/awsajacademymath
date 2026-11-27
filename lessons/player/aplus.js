@@ -123,7 +123,6 @@
     deck.innerHTML = `<div id="apEdge" title="Drag to make the deck wider or narrower" aria-label="Resize the side deck"><i></i></div>
       <div id="apTabbar"><div id="apTabs" role="tablist" aria-label="Open tabs"><div id="apPins"></div><div id="apScroll"></div></div>
         <button class="ap-ib" id="apMore" title="All tabs and more" aria-label="All tabs and more">▾<b></b></button>
-        <button class="ap-ib" data-tidy title="Tidy: bring every tool back into its tab" aria-label="Tidy">⇲</button>
         <button class="ap-ib" id="apCollapse" title="Fold the deck to a thin rail" aria-label="Fold the deck">⟩</button></div>
       <div id="apMoreMenu" role="menu"></div>
       <div id="apBody"><div id="apOut"><p class="on-t"></p><p>Tap the tab to bring it into the deck. Tap it again to send it back out.</p><button class="ap-btn" data-bring>⇲ Bring it in</button></div></div>`;
@@ -189,7 +188,12 @@
     const defW = () => (innerWidth <= 1500 ? Math.min(520, Math.max(360, innerWidth * 0.34)) : Math.min(640, Math.max(440, innerWidth * 0.3)));
     const maxW = () => Math.max(340, Math.min(innerWidth * 0.6, innerWidth - 560));
     const openW = () => Math.round(Math.min(maxW(), Math.max(340, S.width || defW())));
-    const deckW = () => (S.collapsed ? RAIL : openW());
+    // a split beside the problem on a narrow screen would leave the problem too small to read: the deck folds to its rail
+    // by itself (not remembered); a tap on a tab or ⟩ opens it again (then it stays open for that tool)
+    let autoFold = false, autoKeep = null;
+    const folded = () => S.collapsed || autoFold;
+    const unfold = () => { if (autoFold) { autoKeep = S.stage; autoFold = false; } S.collapsed = false; };
+    const deckW = () => (folded() ? RAIL : openW());
     const mainR = () => ({ x: 0, y: HDR, w: innerWidth, h: innerHeight - HDR - BAR });
     const slideCells = () => view === 'slides' && !P.popOpen() && P.probs().length > 1;
     const camW = () => (view !== 'slides' || slideCells() ? CAMW : 0);
@@ -249,6 +253,8 @@
       if (hr) Object.assign(hole.style, { left: hr.x + 'px', top: hr.y + 'px', width: hr.w + 'px', height: hr.h + 'px' });
       stage.style.transform = `translate(${T.x.toFixed(1)}px,${T.y.toFixed(1)}px) scale(${T.s.toFixed(4)})`;
       slideT = T;
+      // the You Do pop-up's buttons (in slide units) stay a real touch size (>= 46 px on screen) however small the slide is drawn
+      stage.style.setProperty('--ap-k', Math.max(1, Math.min(2.4, 46 / (60 * T.s))).toFixed(3));
       if (animNext) { clearTimeout(A._ft); A._ft = setTimeout(() => { stage.classList.remove('ap-anim'); N.fit(); }, DUR + 40); }
       animNext = false;
       return T.s;
@@ -256,6 +262,13 @@
     let layQ = 0;
     // lay everything out again (deck width, stage tool, camera column, the problem's fit), animated or not
     function layout(anim = true) {
+      const k = stageW(); if (!k) autoKeep = null;
+      let af = false;
+      if (k && !S.collapsed && autoKeep !== k && !bandE(edgeOf(W[k].k))) {
+        const sw = innerWidth - openW() - camW(), ww = Math.min(sw - 360, Math.max(320, sw * sizeOf(W[k].k, 'right')));
+        af = sw - ww < 560;
+      }
+      if (af !== autoFold) { autoFold = af; render(); }
       deck.style.width = deckW() + 'px';
       $('#apBody').style.width = openW() + 'px';
       const b = curBox();
@@ -545,25 +558,25 @@
       $$('.appane', deckBody).forEach(p => p.classList.toggle('on', p.dataset.id === S.active && !actOut));
       const note = $('#apOut'); note.classList.toggle('on', !!actOut);
       if (actOut) { const m = meta(act.id); $('.on-t', note).innerHTML = `<b>${esc(m.icon)} ${esc(m.full)}</b> is ${esc(whereName(W[kOf(act.id)]))}.`; }
-      deck.classList.toggle('collapsed', S.collapsed);
+      deck.classList.toggle('collapsed', folded());
       $$('[data-tidy]').forEach(b => { b.disabled = !Object.values(W).some(isOut); });
-      $('#apCollapse').title = S.collapsed ? 'Open the deck' : 'Fold the deck to a thin rail'; $('#apCollapse').setAttribute('aria-label', $('#apCollapse').title);
-      $$('[data-open]').forEach(b => b.classList.toggle('primary', S.active === b.dataset.open && !S.collapsed));
+      $('#apCollapse').title = folded() ? 'Open the deck' : 'Fold the deck to a thin rail'; $('#apCollapse').setAttribute('aria-label', $('#apCollapse').title);
+      $$('[data-open]').forEach(b => b.classList.toggle('primary', S.active === b.dataset.open && !folded()));
       Object.values(W).forEach(chromeBtns);
       requestAnimationFrame(overflow);
     }
     function overflow() {
       const r = scrollEl.getBoundingClientRect();
-      const hidden = S.collapsed ? 0 : $$('.ap-tab:not(.closing)', scrollEl).filter(e => { const b = e.getBoundingClientRect(); return b.right > r.right + 2 || b.left < r.left - 2; }).length;
+      const hidden = folded() ? 0 : $$('.ap-tab:not(.closing)', scrollEl).filter(e => { const b = e.getBoundingClientRect(); return b.right > r.right + 2 || b.left < r.left - 2; }).length;
       $('#apMore b').textContent = hidden ? '+' + hidden : '';
-      scrollEl.classList.toggle('more-r', !S.collapsed && scrollEl.scrollLeft + scrollEl.clientWidth < scrollEl.scrollWidth - 2);
+      scrollEl.classList.toggle('more-r', !folded() && scrollEl.scrollLeft + scrollEl.clientWidth < scrollEl.scrollWidth - 2);
     }
     scrollEl.addEventListener('scroll', overflow);
     function activate(id, o = {}) {
       const t = tab(id); if (!t) return;
       S.active = id;
       if (isTool(id)) { const w = W[kOf(id)]; if (w) { w.upd = false; w.used = Date.now(); } }
-      if (S.collapsed && o.expand !== false) { S.collapsed = false; schedule(); }
+      if (folded() && o.expand !== false) { unfold(); schedule(); }
       render(); save();
       if (id === 'support') renderSupport(); if (id === 'contents') renderContents();
       if (isTool(id)) setTimeout(fitHosted, 30);
@@ -983,13 +996,13 @@
       if (!td.moved && Math.hypot(dx, dy) < 10) return;
       td.moved = true; td.el.classList.add('dragging');
       const tb = $('#apTabbar').getBoundingClientRect(), tool = isTool(td.id) ? W[kOf(td.id)] : null;
-      td.pop = !!tool && !isOut(tool) && (S.collapsed ? e.clientX < tb.left - 60 : e.clientY > tb.bottom + 60);
+      td.pop = !!tool && !isOut(tool) && (folded() ? e.clientX < tb.left - 60 : e.clientY > tb.bottom + 60);
       td.zone = td.pop ? zoneAt(e.clientX, e.clientY) : null; if (td.zone === 'tab') td.zone = null;
       td.el.classList.toggle('will-pop', td.pop);
       showZones(td.pop, td.zone, tool);
       if (td.pop) return;
       const pin = PINNED.includes(td.id); if (pin) return;
-      const over = $$('.ap-tab:not(.closing)', scrollEl).find(x => { if (x === td.el) return false; const r = x.getBoundingClientRect(); return S.collapsed ? e.clientY > r.top && e.clientY < r.bottom : e.clientX > r.left && e.clientX < r.right; });
+      const over = $$('.ap-tab:not(.closing)', scrollEl).find(x => { if (x === td.el) return false; const r = x.getBoundingClientRect(); return folded() ? e.clientY > r.top && e.clientY < r.bottom : e.clientX > r.left && e.clientX < r.right; });
       if (over) { const from = S.tabs.findIndex(x => x.id === td.id), to = S.tabs.findIndex(x => x.id === over.dataset.id); if (from >= 0 && to >= 0) { const [x] = S.tabs.splice(from, 1); S.tabs.splice(to, 0, x); render(); } }
     });
     function tabEnd(e, cancel) {
@@ -1016,12 +1029,12 @@
       else if (e.key === 'Delete' && isTool(el.dataset.id)) { e.stopPropagation(); const w = W[kOf(el.dataset.id)]; if (w) { w.el.remove(); reconcile(); } }
     });
     $('#apOut').addEventListener('click', e => { if (e.target.closest('[data-bring]') && isTool(S.active)) bringIn(kOf(S.active)); });
-    $$('[data-open]').forEach(b => { b.onclick = () => { if (S.active === b.dataset.open && !S.collapsed) { S.collapsed = true; render(); schedule(); save(); } else activate(b.dataset.open); }; });
+    $$('[data-open]').forEach(b => { b.onclick = () => { if (S.active === b.dataset.open && !folded()) { S.collapsed = true; render(); schedule(); save(); } else activate(b.dataset.open); }; });
     // fold, resize, ▾ menu
-    $('#apCollapse').onclick = () => { S.collapsed = !S.collapsed; moreMenu(false); render(); schedule(); save(); };
+    $('#apCollapse').onclick = () => { if (folded()) unfold(); else S.collapsed = true; moreMenu(false); render(); schedule(); save(); };
     (function () {
       const edge = $('#apEdge'); let d = null, raf = 0;
-      edge.addEventListener('pointerdown', e => { d = { sx: e.clientX, w0: deckW() }; if (S.collapsed) { S.collapsed = false; S.width = RAIL + 300; d.w0 = RAIL; } edge.setPointerCapture(e.pointerId); deck.classList.add('resizing'); e.stopPropagation(); });
+      edge.addEventListener('pointerdown', e => { d = { sx: e.clientX, w0: deckW() }; if (folded()) { unfold(); S.width = RAIL + 300; d.w0 = RAIL; } edge.setPointerCapture(e.pointerId); deck.classList.add('resizing'); e.stopPropagation(); });
       edge.addEventListener('pointermove', e => { if (!d) return; S.width = Math.round(Math.max(280, Math.min(maxW(), d.w0 - (e.clientX - d.sx)))); cancelAnimationFrame(raf); raf = requestAnimationFrame(() => { render(); layout(false); }); });
       const up = () => { if (!d) return; d = null; deck.classList.remove('resizing'); if (S.width < 330) { S.collapsed = true; S.width = null; } render(); layout(false); save(); setTimeout(fitHosted, 30); };
       edge.addEventListener('pointerup', up); edge.addEventListener('pointercancel', up);
@@ -1300,7 +1313,7 @@
     document.addEventListener('keydown', e => {
       if (['INPUT', 'TEXTAREA', 'SELECT'].includes(e.target.tagName) || e.ctrlKey || e.metaKey || e.altKey) return;
       if ($('#fbm').classList.contains('open')) return;
-      if (e.key === 'g') { e.stopImmediatePropagation(); e.preventDefault(); if (S.active === 'guide' && !S.collapsed) { S.collapsed = true; render(); schedule(); save(); } else activate('guide'); }
+      if (e.key === 'g') { e.stopImmediatePropagation(); e.preventDefault(); if (S.active === 'guide' && !folded()) { S.collapsed = true; render(); schedule(); save(); } else activate('guide'); }
       else if (e.key === 'c' || e.key === 'C') { e.stopImmediatePropagation(); e.preventDefault(); activate('contents'); }
       else if (e.key === 'Escape') { if (setDlg.classList.contains('on')) { settings(false); e.stopImmediatePropagation(); } else if (drawer.classList.contains('on')) { openDrawer(false); e.stopImmediatePropagation(); } showTools(false); moreMenu(false); }
       else if (e.key.startsWith('Arrow')) released = false;
@@ -1312,7 +1325,7 @@
 
     /* ================================================================ start */
     A.ready = true;
-    A.state = () => ({ view, tabs: S.tabs.map(t => t.id), active: S.active, collapsed: S.collapsed, deckW: deck.getBoundingClientRect().width, stage: S.stage,
+    A.state = () => ({ view, tabs: S.tabs.map(t => t.id), active: S.active, collapsed: folded(), autoFold, deckW: deck.getBoundingClientRect().width, stage: S.stage,
       tools: Object.values(W).map(w => ({ id: w.id, k: w.k, where: w.where, tucked: !!w.tucked, upd: !!w.upd })), released, pick: P.pick(), slide: N.cur(),
       free: view !== 'slides' ? camFor(view).free : false, sheetQ: N.sheetQ() ? N.sheetQ().q : null, penOff, slideT: Object.assign({}, slideT) });
     A.view = () => view; A.setView = setView; A.free = () => (view !== 'slides' ? camFor(view).free : false); A.cam = () => camFor(view); A.releaseSlide = releaseSlide;
