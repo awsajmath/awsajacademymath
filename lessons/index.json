@@ -7482,6 +7482,17 @@
    "ccss": ""
   },
   {
+   "id": "K_Count_objects",
+   "grade": "K",
+   "title": "Count objects",
+   "path": "lessons/k-count-objects/",
+   "sheet": "lessons/k-count-objects/sheet.pdf",
+   "extra": "lessons/k-count-objects/extra.pdf",
+   "slides": 18,
+   "wrm": "WRM Year 1 · Autumn Block 1 · Step 2",
+   "ccss": "K.CC.B.4, K.CC.B.5"
+  },
+  {
    "id": "K_Count_objects_from_a_larger_group",
    "grade": "K",
    "title": "Count objects from a larger group",
