@@ -223,7 +223,7 @@ L["youdo"].insert(3, dict(stars=2, wide=True, prompt="Ali starts on the 17-meter
     svg=field_line(17, 54), work=frame(f"17 + {BOX} = 54") + frame(f"Ali runs {BOX} m"),
     a="17 + ? = 54 · 54 − 17 = 37 · Ali runs 37 m",
     guide=_gd(intro="In this problem Ali runs on a field. We know where he starts and where he stops. We find how far he runs.",
-        point="★★ How far = the gap between the start and the stop, like the difference between 2 lengths. "
+        point="How far = the gap between the start and the stop, like the difference between 2 lengths. "
               "17 + ? = 54, so we can count on from 17 to 54, or subtract 54 − 17. Both find the gap: 37 m.",
         steps=["Find the start on the field: 17.", "Find the stop: 54.", "Write it as 17 + ? = 54.",
                "Count on: 17 + 3 = 20, 20 + 30 = 50, 50 + 4 = 54.", "Add the jumps: 3 + 30 + 4 = 37.", "Write: Ali runs 37 m."],
@@ -235,6 +235,8 @@ L["youdo"].insert(3, dict(stars=2, wide=True, prompt="Ali starts on the 17-meter
 # Page caps: the field problem takes the place of the paper strip problem (the same "___ longer, find the length" type is in
 # We Do 3, You Do ★★★ 2 and Exit 2), so the Extra Practice sheet stays within 2 pages.
 L["youdo"] = [p for p in L["youdo"] if not p["prompt"].startswith("The paper strip is 25 cm.")]
+# 27 Nov (review6): the older bar-model copy of Ali's run (17 m to 54 m) duplicated the field problem above; keep the field one
+L["youdo"] = [p for p in L["youdo"] if not p["prompt"].startswith("Ali starts at the 17 m line.")]
 
 
 # ---- 27 Nov (G2 gaps, half B): Visual / concrete support card on every problem; tools on every problem;
@@ -275,9 +277,6 @@ sup(L, {
                 ["Draw an open number line: 17 to 20 to 50 to 54. Add the jumps."], "“How far is the gap from the start to the stop.”",
                 [NL(17, 54, 1, labels=[17, 20, 50, 54], jumps=[[17, 20, "+3"], [20, 50, "+30"], [50, 54, "+4"]]), PW(54, [17, "?"], answer=37)]),
               _diff("Ali", 34, "Noor", 61, "in"),
-              S(["Walk a number line on the floor from 17 to 54.", "Jump 3 to 20, 30 to 50, 4 to 54. Add: 37 m."], ["Draw the jumps on an open number line. Add them."],
-                "“Count on from the start to the stop.”", [NL(17, 54, 1, labels=[17, 20, 50, 54], jumps=[[17, 20, "+3"], [20, 50, "+30"], [50, 54, "+4"]]),
-                                                           CMP("start", 17, "stop", 54, "m", answer=37)]),
               S(["Cut a 47 cm strip for Fatima.", "Cut off 9 cm: the rest is Yusuf’s ribbon, 38 cm."], ["Draw Fatima’s bar: 47. Draw Yusuf’s bar 9 shorter.", "47 − 9 = 38."],
                 "“Fatima is longer. Yusuf is 47 take away 9.”", [CMP("Yusuf", "?", "Fatima", 47, "cm", answer=38), COL("-", 47, 9)]),
               _more("blue rope", 56, "red rope", 17, "in")],

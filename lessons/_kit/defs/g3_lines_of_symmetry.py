@@ -13,7 +13,10 @@ from defs._yb59_geo import pshape, LSHAPE, LSHAPE_LINE, RED, sgrid
 SR = lambda kinds, write=False, s=70: sgrid([sshape(k, s=s) for k in kinds], per=len(kinds), gap=24, write=write)
 
 YN = choices(["Yes", "No"])
-S2 = lambda *names: {"k": "shapes2d", "shapes": list(names), "show": ["symmetry"]}
+# names the 2D shapes tool (player/tools3d.js shape2) knows, for this lesson's pictures: the sheet's "triangle" is isosceles
+# (1 line), "scalene" is an irregular triangle; the tool has no heart, so the heart check uses a kite (1 vertical line too)
+T2 = {"heart": "kite", "triangle": "isosceles triangle", "scalene": {"name": "triangle", "regular": False}}
+S2 = lambda *names: {"k": "shapes2d", "shapes": [T2.get(n, n) for n in names], "show": ["symmetry"]}
 GR = {"k": "grid", "cols": 8, "rows": 6}
 V = f'<div class="vis">{{}}</div>'
 
@@ -200,7 +203,7 @@ attach(L, {
 # ---------- 27 Nov gap fix: warm-up box notes, a support card and tools on every problem (defs/_g3gap.py)
 from defs._g3gap import done, S, W, wmul, wsub, SH, GRID, MON, PV  # noqa: E402
 
-SY = lambda *n: SH(*n, show=("symmetry",))
+SY = lambda *n: SH(*[T2.get(x, x) for x in n], show=("symmetry",))
 MIRROR = "Stand a small mirror on the line. The shape in the mirror must match the half behind it."
 
 

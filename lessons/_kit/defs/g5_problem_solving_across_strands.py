@@ -1,4 +1,4 @@
-"""Grade 5 · Problem solving across strands. End-of-year review (G5 W38), custom lesson (no WRM step), CCSS 5.OA.A.1.
+"""Grade 5 · Problem solving across strands. End-of-year review (G5 W38), custom lesson (no WRM step), CCSS 5.MD.A.1 (multi-step conversions), 5.NBT.B.7, 5.NF.B.6.
 Multi-step word problems that mix the year's strands: money (Qatari riyals, QR 12.50), measures and conversion, time,
 area and perimeter, volume, fractions of amounts, the mean. One routine every time: read, underline
 the question, plan the steps, solve 1 step at a time, check. Every multi-step problem has its own working grid.
@@ -6,13 +6,14 @@ Pictures are our own: bar models and labeled rectangles. Test formats practised:
 "Explain". Year build yb71."""
 from defs._yb71 import N, attach, finish_warm, guide, gd, fr, frs, TF, wq, Wm, calc, mc, choices, cq, cbars
 from defs._yb54 import rect_lab
+from lessons import lines
 
 BM = lambda **k: dict({"k": "barmodel"}, **k)
 GRID = {"k": "grid"}
 
 WARM4 = [
     calc("8 × 7 =", "56", "Multiplication facts", "fluency"),
-    Wm(wq("A net has 6 squares. Circle the 3D shape.") + choices(["cube", "cuboid", "pyramid"]), "cube", "A net has 6 squares. Which 3D shape?", "Nets", "last week"),
+    Wm(wq("A net has 6 squares. Circle the 3D shape.") + choices(["cube", "rectangular prism", "pyramid"]), "cube", "A net has 6 squares. Which 3D shape?", "Nets", "last week"),
     calc("250 ÷ 5 =", "50", "Division", "last month"),
     calc("3,600 + 2,750 =", "6,350", "Addition", "last term"),
 ]
@@ -23,7 +24,7 @@ L = dict(
     grade="Grade 5",
     title="Problem solving across strands",
     ican="I can plan and solve problems with more than 1 step.",
-    ccss="5.OA.A.1",
+    ccss="5.MD.A.1, 5.NBT.B.7, 5.NF.B.6",
     wrm="Custom end-of-year lesson · no WRM step",
     prereq=[
         calc("5.00 − 1.75 =", "3.25", "Subtract decimals", "check"),
@@ -53,7 +54,7 @@ L = dict(
         dict(prompt="A bus leaves at 8:45. The trip takes 1 hour 25 minutes. When does the bus arrive?", work=fr("{B}"),
              a="10:10 (8:45 + 1 hour = 9:45; + 25 minutes = 10:10)", multistep=True),
         dict(prompt="A box is 5 cm long, 4 cm wide and 3 cm tall. Circle its volume.", work=mc(["12 cm³", "60 cm³", "47 cm³", "20 cm³"]), a="b) 60 cm³"),
-        dict(prompt="Tiny says: “Half of 30 is more than 2/5 of 30.” Circle True or False. Explain.", work=TF,
+        dict(prompt="Tiny says: “Half of 30 is more than 2/5 of 30.” Circle True or False. Explain.", work=TF + lines(1),
              a="True. Half of 30 is 15. 2/5 of 30 is 12. 15 > 12."),
     ],
     youdo=[
@@ -78,7 +79,7 @@ L = dict(
 )
 L["student_intro"] = "In this lesson we will solve problems with more than 1 step. We plan the steps first."
 
-L["guide_src"] = "Awsaj custom guide (Guide D format) · 5.OA.A.1"
+L["guide_src"] = "Awsaj custom guide (Guide D format) · 5.MD.A.1, 5.NBT.B.7, 5.NF.B.6"
 L["guide_url"] = ""
 L["guide"] = guide(
     one="A multi-step problem is solved by planning the steps and doing 1 at a time: “First I find ___. Then I find ___. My answer is ___.”",
@@ -155,7 +156,7 @@ attach(L, {
           "Meter stick: 100 cm.", "Writing 0.5. Response: “The answer must be in cm.”", tell="“Look at the unit in the question.”", tools=[{"k": "convert", "pair": "m-cm"}]),
         N("In this problem we find the mean.", "Add: 6 + 8 + 10 = 24. Share equally: 24 ÷ 3 = 8.", ["Add the numbers: 24.", "Divide by 3: 8."], "Frame: “The mean is 8.”",
           "Towers of 6, 8 and 10 cubes; level them.", "Writing 24. Response: “Now share it into 3.”", tell="“Add, then divide by how many.”", tools=[{"k": "barchart", "cats": ["A", "B", "C"], "vals": [6, 8, 10], "step": 2, "max": 12}]),
-        N("In this problem we share money.", "QR 50 ÷ 4 = QR 12.50.", ["50 ÷ 4 = 12 r 2.", "QR 2 = 200 dirhams ÷ 4 = 50 dirhams.", "QR 12.50."],
+        N("In this problem we share money.", "QR 50 ÷ 4 = QR 12.50.", ["50 ÷ 4 = 12 r 2.", "QR 2 = 200 dirhams. 200 ÷ 4 = 50 dirhams.", "QR 12 and 50 dirhams: QR 12.50."],
           "Frame: “Each friend gets QR 12.50.”", "Play money notes and coins to share.", "Writing 12 r 2. Response: “Share the QR 2 too.”", tell="“Share every riyal.”",
           tools=[{"k": "coins", "bills": [10, 10, 10, 10, 10]}]),
         N("In this problem we find a side, then the perimeter.", "Width = 48 ÷ 8 = 6 cm. Perimeter = 8 + 6 + 8 + 6 = 28 cm.", ["48 ÷ 8 = 6.", "8 + 6 + 8 + 6 = 28."],
@@ -242,7 +243,7 @@ L["warm4_guides"] = [
           ell="Frame: “8 times 7 is ___.”", tier2="Multiplication chart, column 7.", watch="Writing 54 or 63. Response: “5 eights and 2 eights.”", tools=[{"k": "multchart", "col": 7, "hit": [8, 7]}],
           support=_S(["Make 7 rows of 8 counters.", "Split after 5 rows: 40 and 16."], ["Draw a 7 by 8 array split after 5 rows."], "“5 eights and 2 eights.”", [{"k": "array", "rows": 7, "cols": 8}])),
     _gd26(intro="In this box we find the 3D shape with a net of 6 squares.", steps=["Fold the net.", "6 square faces: a cube."], point="A cube has 6 square faces, so its net has 6 squares.",
-          ell="Frame: “It is a ___.”", tier2="A paper cube net to fold.", watch="Circling cuboid. Response: “Are all the faces squares?”", tools=[{"k": "shapes3d", "shape": "cube", "show": ["faces2d"]}],
+          ell="Frame: “It is a ___.”", tier2="A paper cube net to fold.", watch="Circling rectangular prism. Response: “Are all the faces squares?”", tools=[{"k": "shapes3d", "shape": "cube", "show": ["faces2d"]}],
           support=_S(["Fold a paper net of 6 squares.", "It makes a cube."], ["Draw the net. Number the faces 1 to 6."], "“6 square faces: a cube.”", [{"k": "shapes3d", "shape": "cube", "show": ["faces"]}])),
     _gd26(intro="In this box we divide 250 by 5.", steps=["25 tens ÷ 5 = 5 tens.", "50."], point="250 is 25 tens; 25 tens shared into 5 groups is 5 tens each.",
           ell="Frame: “250 divided by 5 is ___.”", tier2="Ten rods in 5 groups.", watch="Writing 5 or 500. Response: “25 tens shared into 5.”",
