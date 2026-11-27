@@ -166,9 +166,9 @@ L = dict(
     warm4=[
         dict(q=big("6 × 4 ="), a="24", slide="6 × 4 = ___", strand="Multiply", when="fluency", calc=True),
         dict(q=f'Write the number.{big("XIV")}{fr(f"XIV = {BOX}")}', a="14", slide="Write XIV as a number.", strand="Roman numerals", when="last week"),
-        dict(q=big("2/7 + 3/7 ="), a="5/7", slide="2/7 + 3/7 = ___", strand="Fractions", when="last month", calc=True),
-        dict(q=f'Write 2 factor pairs of 12.{fr(f"{BOX} × {BOX} = 12")}{fr(f"{BOX} × {BOX} = 12")}', a="Any 2 of: 1 × 12, 2 × 6, 3 × 4",
-             slide="Write 2 factor pairs of 12: ___ × ___ = 12", strand="Factors", when="last term"),
+        dict(q=big("85 − 42 ="), a="43", slide="85 − 42 = ___", strand="Subtract", when="last month", calc=True),
+        dict(q=f'Write the time 30 minutes after 4:15.{fr(f"{BOX}")}', a="4:45",
+             slide="What time is 30 minutes after 4:15?", strand="Time", when="last term"),
     ],
     prereq=[
         dict(q=f'Add.<div class="vis">{colsum(327, 251, heads=False, ans_col=3, sq=44)}</div>', a="578",
@@ -226,7 +226,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> line up the digits by place value (ones under ones), most of all when one number has 3 digits. Always start with the ones, even with no exchange. Write 0 when a place is empty.</div>
 <h4>Key model</h4><p>A Th | H | T | O chart with both numbers as counters, one number in each row, next to the column method on squared paper.</p>
 <h4>Avoid</h4><p>Any exchange (next lesson). Adding from the left as “the method”: it breaks once a place makes 10.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Rotate: multiply, Roman numerals, fractions, factor pairs.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Rotate: multiply, Roman numerals, subtract, time.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Column method with two 3-digit numbers: 327 + 251.</li><li>Name the place of a digit: the 5 in 2,532.</li><li>Facts within 10: 6 + 3.</li></ul>
 <div class="dnm"><b>Gate:</b> if 3-digit column addition is not secure, run the TA pre-teach first: 327 + 251 with counters, then the column method.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>column method</b> = line up ones under ones; start with the ones</li><li><b>exchange</b> = swap 10 ones for 1 ten (not needed today)</li><li><b>placeholder</b> = a 0 that holds an empty place</li></ul>
@@ -246,9 +246,9 @@ L["guide"] = {
 }
 L["warm_guide"] = _gd(intro="In this warm-up we practice 4 skills from before.",
     steps=["Read each box aloud.", "Students do box 1 and box 2.", "Then box 3 and box 4.", "Check the answers together."],
-    point="Review, not today's lesson. Rotate: multiply, Roman numerals, fractions, factor pairs.",
-    ell="Point to the key word in each box: “factor pairs”, “add”.",
-    tier2="Read the boxes aloud. Have a multiplication chart and fraction strips ready.",
+    point="Review, not today's lesson. Rotate: multiply, Roman numerals, subtract, time.",
+    ell="Point to the key word in each box: “subtract”, “minutes after”.",
+    tier2="Read the boxes aloud. Have a multiplication chart and a clock ready.",
     watch="Students who stop at box 1. Response: “Do box 2 next. Then try box 3.”")
 L["learn_guide"] = _gd(intro="In this lesson we will add two 4-digit numbers. We line up the digits and start with the ones.",
     point="Each place is added on its own because ones only join ones, tens only join tens. Today no place makes 10, so each total is one digit.",
@@ -257,7 +257,7 @@ L["learn_guide"] = _gd(intro="In this lesson we will add two 4-digit numbers. We
     tier2="Concrete first: make both numbers with counters on the chart, push each place together, then write the digit.",
     watch="Students who add from the left. Response: “Start with the ones. That habit helps when we exchange.”")
 
-finish(L, {
+_NOTES = {
     "prereq": [
         dict(intro="In this problem we add two 3-digit numbers.", point="Add each place from the ones: 578.",
              steps=["Ones: 7 + 1 = 8.", "Tens: 2 + 5 = 7.", "Hundreds: 3 + 2 = 5."],
@@ -360,4 +360,100 @@ finish(L, {
              ell="Point to “line up”.", tier2="Allow a Th H T O label.",
              watch="573 lined up on the left. Note it.", reveals="Lines up different-length numbers.", tools=[COL(6214, 573)]),
     ],
-})
+}
+
+# Visual / concrete support card for every problem (26 Nov), in the order of the lists above.
+S = lambda concrete, visual, say, ideas, tools: dict(concrete=concrete, visual=visual, say=say, ideas=ideas, tools=tools)
+
+
+def SA(a, b):
+    """support card for a column addition a + b with no exchange, with this problem's numbers."""
+    return S([f"Make {fmt(a)} with place value counters on a Th H T O chart.", f"Make {fmt(b)} in the row under it.",
+              "Push the ones together and count. Then the tens, hundreds, thousands.", f"Read the total: {fmt(a + b)}."],
+             [f"Write {fmt(a)} and {fmt(b)} on squared paper, ones under ones.", "Label the columns Th H T O.",
+              "Add each column from the ones. Write 1 digit under each column."],
+             "“Ones join ones, tens join tens. No place makes 10, so each total is 1 digit.”",
+             "Cover every column but the ones with a card. Slide the card left after each place.", [PV(a), COL(a, b)])
+
+
+_SUP = {
+    "prereq": [
+        S(["Make 327 and 251 with base 10 blocks.", "Join the ones: 8. Join the tens: 7. Join the hundreds: 5."],
+          ["Draw 327 and 251 as hundreds, tens and ones.", "Ring each place and count."],
+          "“Start with the ones. Each place is added on its own.”", "Do 27 + 51 first, then add the hundreds.",
+          [{"k": "pvchart", "digits": 327}, COL(327, 251)]),
+        S(["Make 2,532 with place value counters: 2 thousands, 5 hundreds, 3 tens, 2 ones.", "Point to the 5 counters: they are hundreds."],
+          ["Write 2,532 in a Th H T O chart.", "Ring the 5. Read the heading over it."],
+          "“The place tells the value. The 5 is under H, so it is 5 hundreds.”", "Say the places from the ones: ones, tens, hundreds.", [PV(2532)]),
+        S(["Take 6 counters. Add 3 more.", "Count on from 6: 7, 8, 9."], ["Draw a ten frame with 6 dots.", "Draw 3 more dots. Count: 9."],
+          "“Start at 6 and count on 3.”", "Use fingers: hold up 3 and count on from 6.",
+          [{"k": "tenframe", "count": 6}, {"k": "numberline", "from": 0, "to": 10, "step": 1, "labels": "all", "jumps": [[6, 9, "+3"]]}]),
+    ],
+    "ido": [
+        SA(2151, 4312), SA(5231, 358),
+        S(["Make 3,123 m and 3,075 m with place value counters, one row each.", "Join each place from the ones: 6,198."],
+          ["Draw a bar: Monday 3,123 and Tuesday 3,075 side by side.", "The whole bar is “in total”. Add in columns."],
+          "“In total means add the 2 parts. 3,075 has 0 hundreds: the 0 holds the place.”", "Act it out: walk 2 parts of a line, then say the total.",
+          [{"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [3123, 3075], "answer": 6198, "unit": "m"}, COL(3123, 3075)]),
+    ],
+    "wedo": [
+        SA(3214, 5122), SA(4122, 2605),
+        S(["Make 125 with counters: 1 hundred, 2 tens, 5 ones.", "Put each counter under its own heading on the chart.", "Add to 5,702: 5,827."],
+          ["Write 125 under 5,702 two ways: lined up on the left, then on the right.", "Which way puts the 5 under the ones?"],
+          "“Line up the right side. The ones go under the ones, so 125 has no thousands.”", "Use a smaller one first: 52 + 7 lined up wrong and right.",
+          [PV(125), COL(5702, 125)]),
+        S(["Make 2,431 with counters but hide the hundreds.", "Add hundreds to 5 hundreds until you have 9: 4.", "Tens: 3 tens and how many more make 5? 2."],
+          ["Draw a part-whole model for the hundreds: whole 9, parts ? and 5.", "Draw one for the tens: whole 5, parts 3 and ?."],
+          "“The answer digit is the whole. The digit we know is one part. Find the other part.”", "Count on with fingers from the known digit to the answer digit.",
+          [{"k": "partwhole", "whole": 9, "parts": ["?", 5]}, COL(2431, 4526)]),
+    ],
+    "youdo": [
+        SA(1423, 2354), SA(6105, 3452), SA(2312, 1431), SA(1032, 247), SA(3007, 560),
+        S(["Make 1,550 books with place value counters.", "Add 1,302 more under it.", "Join each place from the ones: 2,852."],
+          ["Draw a bar: 1,550 and 1,302 as 2 parts.", "The whole is the books now."],
+          "“Gets more books: the number goes up. Add the 2 parts.”", "Use 150 + 102 first, then the 4-digit numbers.",
+          [{"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [1550, 1302], "answer": 2852, "unit": "books"}, COL(1550, 1302)]),
+        S(["Make Mariam's 1,323 with counters.", "Make Yusuf: 1,323 and 2 more hundreds and 3 more tens: 1,553.", "Put both together: 2,876."],
+          ["Draw 2 bars: Mariam 1,323, Yusuf the same and 230 more.", "Find Yusuf's bar, then add both bars."],
+          "“First find Yusuf's points. Then altogether means add both.”", "Do step 1 only, check, then step 2.",
+          [{"k": "barmodel", "mode": "compare", "bars": [{"label": "Mariam", "value": 1323}, {"label": "Yusuf", "value": 1553}], "diff": 230}, COL(1323, 230), COL(1323, 1553)]),
+        S(["Ones: 7 counters. Add counters until there are 8: 1.", "Hundreds: what joins 8 hundreds to make 9? 1."],
+          ["Draw a part-whole model for the ones: whole 8, parts 7 and ?.", "Draw one for the hundreds: whole 9, parts ? and 8."],
+          "“Each place is its own addition. The answer digit is the whole.”", "Check by adding the full numbers: 5,107 + 3,801.",
+          [{"k": "partwhole", "whole": 8, "parts": [7, "?"]}, COL(5107, 3801)]),
+    ],
+    "exit": [SA(4135, 2614), SA(6214, 573)],
+}
+for _sec, _ss in _SUP.items():
+    assert len(_ss) == len(_NOTES[_sec]), _sec
+    for _n, _s in zip(_NOTES[_sec], _ss):
+        _s.setdefault("ideas", "")
+        _n["support"] = _s
+_SUP["exit"][0]["ideas"] = _SUP["exit"][1]["ideas"] = "Exit ticket: support only after the student tries alone."
+finish(L, _NOTES)
+
+# Warm-up teacher wording, tools and support for each of the 4 boxes (26 Nov).
+L["warm4_guides"] = [
+    _gd(intro="In this box we multiply 6 by 4.", steps=["Read 6 × 4.", "6 groups of 4: count in 4s 6 times.", "Write 24."],
+        point="6 × 4 is 6 equal groups of 4.", ell="Frame: “6 × 4 = ___.”", tier2="Give a multiplication chart, 4s column.",
+        watch="Writing 10 (6 + 4). Response: “6 groups of 4, not 6 add 4.”",
+        tools=[{"k": "multchart", "col": 4, "hit": [6, 4]}, {"k": "array", "rows": 6, "cols": 4, "showTotal": True}],
+        support=S(["Make 6 groups of 4 counters.", "Count in 4s: 4, 8, 12, 16, 20, 24."], ["Draw 6 rows of 4 dots.", "Count each row in 4s."],
+                  "“× means groups of. 6 groups of 4 is 24.”", "Double 3 × 4 = 12: 24.", [{"k": "equalgroups", "groups": 6, "each": 4, "total": "?", "answer": 24}])),
+    _gd(intro="In this box we read a Roman numeral.", steps=["X is 10.", "IV is 4 (1 before 5).", "10 + 4 = 14."],
+        point="Roman numerals add their parts; I before V means 1 less than 5.", ell="Frame: “XIV is ___.”", tier2="Give a card: I = 1, V = 5, X = 10.",
+        watch="Writing 16 (10 + 1 + 5). Response: “I before V takes 1 away: IV is 4.”", tools=[{"k": "numberline", "from": 0, "to": 20, "step": 1, "labels": [0, 5, 10, 14, 15, 20], "jumps": [[0, 10, "X"], [10, 14, "IV"]]}],
+        support=S(["Use cards: X = 10, I = 1, V = 5.", "Put X and IV in 2 groups: 10 and 4.", "Add: 14."], ["Write X | IV.", "Write 10 under X and 4 under IV.", "Add."],
+                  "“X is 10. IV is 1 less than 5, so 4.”", "Read XV (15) first, then XIV.", [{"k": "numberline", "from": 0, "to": 20, "step": 1, "labels": [0, 5, 10, 14, 15, 20], "jumps": [[0, 10, "X"], [10, 14, "IV"]]}])),
+    _gd(intro="In this box we subtract 42 from 85.", steps=["Write 85 − 42 in columns.", "Ones: 5 − 2 = 3.", "Tens: 8 − 4 = 4.", "Write 43."],
+        point="Subtract each place from the ones; no exchange is needed here.", ell="Frame: “85 − 42 = ___.”", tier2="Give base 10 blocks to make 85.",
+        watch="Writing 127 (adding). Response: “The sign is minus: take away.”", tools=[{"k": "column", "op": "-", "a": 85, "b": 42}, {"k": "numberline", "from": 40, "to": 90, "step": 5, "marks": [85], "jumps": [[85, 45, "−40"], [45, 43, "−2"]]}],
+        support=S(["Make 85 with 8 tens and 5 ones.", "Take away 4 tens and 2 ones.", "Count what is left: 43."], ["Draw a number line.", "Jump back 40 from 85 to 45.", "Jump back 2 to 43."],
+                  "“Take away the tens, then the ones.”", "Do 85 − 40 first, then take 2 more.", [{"k": "bundles", "tens": 8, "ones": 5}])),
+    _gd(intro="In this box we find a time 30 minutes later.", steps=["Show 4:15 on the clock.", "Move the minute hand on 30 minutes.", "Read 4:45."],
+        point="30 minutes is half an hour: the minute hand moves half way round.", ell="Frame: “30 minutes after 4:15 is ___.”", tier2="Give a clock to move the hands.",
+        watch="Writing 4:30 (adding 15). Response: “Start at 4:15 and count on 30 minutes.”", tools=[{"k": "clock", "time": "4:15", "to": "4:45"}],
+        support=S(["Set a clock to 4:15.", "Count on in 5s round the clock: 6 jumps of 5 minutes.", "Read 4:45."], ["Draw a time line from 4:15.", "Jump + 30 minutes to 4:45."],
+                  "“15 minutes and 30 minutes make 45 minutes.”", "Count on in 10s: 4:25, 4:35, 4:45.", [{"k": "clock", "time": "4:15", "to": "4:45"}])),
+]
+for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g
