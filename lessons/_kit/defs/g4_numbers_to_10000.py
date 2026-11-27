@@ -182,3 +182,122 @@ attach(L, {
           "Read the question aloud.", "Read aloud.", "Changing the tens. Note it.", reveals="− 100 changes the hundreds."),
     ],
 })
+
+# ---- 27 Nov QA (qw5 b05): visual / concrete support cards, warm-up notes and pre-loaded tools
+from lessons import _gd as _gd0  # noqa: E402
+
+
+def S(concrete, visual, say, tools, ideas=None, ptools=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas:
+        d["ideas"] = ideas
+    return (d, ptools)
+
+
+def _sup(L, d):
+    for sec, lst in d.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, (s, pt) in zip(L[sec], lst):
+            kw = dict(getattr(p["guide"], "kw", {}) or {})
+            kw["support"] = s
+            if pt is not None:
+                kw["tools"] = pt
+            p["guide"] = gd(**kw)
+
+
+_sup(L, {
+    "prereq": [
+        S(["Put 2 hundreds, 5 tens and 3 ones counters on a H T O mat.", "Count each column.", "Write the digit under each column."],
+          ["Draw 2 squares (hundreds), 5 sticks (tens), 3 dots (ones).", "Write 200 + 50 + 3 under them."],
+          "“Each column tells how many of that place. 2 hundreds is 200.”", [PVT(253, ["H", "T", "O"])]),
+        S(["Build 348 with base 10 blocks: 3 flats, 4 rods, 8 cubes.", "Hold up the 4 rods. Count them in tens: 10, 20, 30, 40."],
+          ["Write 348 in a H T O chart.", "Ring the 4. Write 40 under it."],
+          "“The 4 is 4 rods. 4 tens are 40.”", [PVT(348, ["H", "T", "O"])]),
+        S(["Put 1 flat, 6 rods and 5 cubes on the table.", "Count: 100, 110, 120 ... 160, 161 ... 165."],
+          ["Draw a part-whole model: parts 100, 60, 5.", "Write the whole: 165."],
+          "“The parts go in their places. Together they make 165.”", [{"k": "partwhole", "whole": 165, "parts": [100, 60, 5]}]),
+    ],
+    "ido": [
+        S(["Put 5, 4, 4 and 2 counters in the Th, H, T, O columns.", "Count each column.", "Say “5 thousands, 4 hundreds, 4 tens, 2 ones.”"],
+          ["Write 5,000 + 400 + 40 + 2 under the chart.", "Write 5,442 with the comma after the thousands."],
+          "“Each counter is worth its place. 5 counters in thousands are 5,000.”", [PVT(5442, C4)]),
+        S(["Build 3,741 with counters.", "Add 1 hundred counter: 8 hundreds. Read 3,841.", "Build 3,711. Take 1 ten counter: no tens. Read 3,701."],
+          ["Draw the chart. Cross out 7 hundreds, write 8.", "Draw 3,711; cross out the 1 ten; write 0 in the tens."],
+          "“We change only the place we add to. An empty place needs a 0.”", [PVT(3741, C4), PVT(3711, C4)]),
+    ],
+    "wedo": [
+        S(["Write 7,692, 1,074 and 1,711 on 3 place value mats.", "Put a counter on the 7 in each one.", "Say the place, then the value."],
+          ["Draw each number in a Th H T O chart.", "Ring the 7. Write its value under it."],
+          "“Same digit 7, different places. The place gives the value.”", [PVT(7692, C4), PVT(1074, C4), PVT(1711, C4)]),
+        S(["Build 2,607 with counters: 2 thousands, 6 hundreds, 0 tens, 7 ones.", "Move each column into its own part."],
+          ["Draw the part-whole model: 2,000, 600, 7.", "No tens, so no tens part."],
+          "“The parts are the places. 6 hundreds are 600.”", [{"k": "partwhole", "whole": 2607, "parts": [2000, 600, 7]}]),
+        S(["Build 2,950 with counters. Add 1 hundred: 10 hundreds.", "Exchange 10 hundred counters for 1 thousand counter.", "Read 3,050."],
+          ["Draw a number line from 2,900 to 3,100 in hundreds.", "Jump 100 from 2,950 to 3,050."],
+          "“10 hundreds make 1 thousand, so 2 places change.”",
+          [PVT(2950, C4), {"k": "numberline", "from": 2900, "to": 3100, "step": 50, "labels": [2900, 3000, 3100], "marks": [2950, 3050], "jumps": [[2950, 3050, "+ 100"]]}]),
+        S(["Build 6,510 with counters.", "Take away 1 ten counter.", "Read the chart: 6,500. Compare with 650."],
+          ["Draw 6,510 and 6,500 in 2 charts.", "Ring the empty tens: it needs a 0."],
+          "“Sam lost the thousands. 6,500 still has 6 thousands.”", [PVT(6510, C4), {"k": "compare", "a": 6500, "b": 650}]),
+    ],
+    "youdo": [
+        S(["Put 2, 4, 1 and 6 counters in the Th, H, T, O columns.", "Count each column. Write the digits."],
+          ["Write 2,000 + 400 + 10 + 6.", "Write 2,416."], "“How many in each place? That is the digit.”", [PVT(2416, C4)]),
+        S(["Build 4,382 with counters.", "Add 1 thousand counter: read 5,382.", "Build 4,382 again. Add 1 ten counter: read 4,392."],
+          ["Draw the chart. Ring the place that changes each time."], "“Adding 1,000 changes the thousands. Adding 10 changes the tens.”",
+          [PVT(4382, C4)]),
+        S(["Build 6,215 with base 10 blocks or counters.", "Point to the 6. Name its place: thousands."],
+          ["Write 6,215 in a chart.", "Write 6,000 under the 6."], "“6 thousands are worth 6,000.”", [PVT(6215, C4)]),
+        S(["Write each number on a Th H T O mat.", "Put a counter in the hundreds column of each.", "Is the digit there a 2?"],
+          ["Draw 4 charts. Shade the hundreds column.", "Circle the numbers with 2 in the shaded column."],
+          "“The hundreds are the 3rd place from the right.”", [PVT(295, C4), PVT(2095, C4), PVT(8216, C4), PVT(1207, C4)]),
+        S(["Build 5,094 with counters.", "Split the counters into places: 5 thousands, 9 tens, 4 ones."],
+          ["Draw a part-whole model: ?, 90, 4.", "The missing part is 5,000."], "“5 thousands are 5,000.”",
+          [{"k": "partwhole", "whole": 5094, "parts": [5000, 90, 4]}]),
+        S(["Build 6,904. Add 1 hundred: 10 hundreds.", "Exchange 10 hundreds for 1 thousand.", "Read 7,004."],
+          ["Draw a number line from 6,900 to 7,100.", "Jump 100 from 6,904 to 7,004."], "“10 hundreds make 1 thousand.”",
+          [PVT(6904, C4), {"k": "numberline", "from": 6900, "to": 7100, "step": 100, "marks": [6904, 7004], "jumps": [[6904, 7004, "+ 100"]]}]),
+        S(["Build 4,250 with counters.", "Add 1 hundred counter: 4,350.", "Take away 1 thousand counter: 3,350."],
+          ["Draw a bar: 4,250 + 100 = 4,350.", "Then 4,350 − 1,000 = 3,350."], "“First the library gets books, then gives books.”",
+          [PVT(4250, C4), {"k": "barmodel", "mode": "partwhole", "whole": 4350, "parts": [4250, 100], "unit": "books"}]),
+        S(["Build 3,050 with counters: hundreds column empty.", "Take the 0 away. Read 350. Is it the same?"],
+          ["Write 3,050 and 350 in 2 charts.", "Ring the 3: 3,000 or 300?"], "“The 0 keeps the 3 in the thousands.”",
+          [PVT(3050, C4), {"k": "compare", "a": 3050, "b": 350}]),
+    ],
+    "exit": [
+        S(["Build 7,004 with counters.", "Point to the 7. Name its place."], ["Write 7,004 in a chart. Write 7,000 under the 7."],
+          "“7 thousands are worth 7,000.”", [PVT(7004, C4)], ptools=[PVT(7004, C4)]),
+        S(["Build 1,256 with counters.", "Take away 1 hundred counter.", "Read 1,156."], ["Draw the chart. Cross out 2 hundreds, write 1."],
+          "“Taking 100 changes the hundreds.”", [PVT(1256, C4)], ptools=[PVT(1256, C4)]),
+    ],
+})
+L["wedo"][0]["guide"] = gd(**{**L["wedo"][0]["guide"].kw, "tools": [PVT(7692, C4), PVT(1074, C4), PVT(1711, C4)]})
+L["youdo"][3]["guide"] = gd(**{**L["youdo"][3]["guide"].kw, "tools": [PVT(295, C4), PVT(2095, C4), PVT(8216, C4), PVT(1207, C4)]})
+
+L["warm4_guides"] = [
+    _gd0(intro="In this box we multiply 7 × 3.", steps=["Read 7 × 3 as 7 groups of 3.", "Count in 3s 7 times.", "Write 21."],
+         point="7 × 3 is 7 equal groups of 3: 3, 6, 9, 12, 15, 18, 21.", ell="Frame: “7 groups of 3 is ___.”",
+         tier2="Use the multiplication chart: row 7, column 3.", watch="Writing 10 (adds). Response: “Times means groups of.”",
+         tools=[{"k": "array", "rows": 7, "cols": 3, "showTotal": True}, {"k": "multchart", "hit": [7, 3]}],
+         support=dict(concrete=["Make 7 groups of 3 counters.", "Count them in 3s."], visual=["Draw a 7 by 3 array of dots.", "Count each row: 3, 6, 9 ... 21."],
+                      say="“7 rows of 3 make 21.”", tools=[{"k": "equalgroups", "groups": 7, "each": 3, "total": 21}])),
+    _gd0(intro="In this box we read the time.", steps=["The short hand is just past 3.", "The long hand points to 3: 15 minutes.", "Write 3:15."],
+         point="The long hand counts minutes in 5s: 3 on the clock is 15 minutes past.", ell="Frame: “It is ___ fifteen.”",
+         tier2="Count the 5s round the clock with a finger.", watch="Writing 3:03. Response: “Count the minutes in 5s.”",
+         tools=[{"k": "clock", "time": "3:15"}],
+         support=dict(concrete=["Set 3:15 on a toy clock.", "Count in 5s to the long hand: 5, 10, 15."], visual=["Draw a clock. Shade a quarter from 12 to 3."],
+                      say="“Quarter past 3 is 3:15.”", tools=[{"k": "clock", "time": "3:15"}])),
+    _gd0(intro="In this box we find the perimeter.", steps=["Write the 4 sides: 6, 4, 6, 4.", "Add them: 20.", "Write cm."],
+         point="Perimeter is the distance all the way round, so we add all 4 sides.", ell="Frame: “The perimeter is ___ cm.”",
+         tier2="Trace the sides with a finger and say each length.", watch="Writing 10 (2 sides only). Response: “How many sides?”",
+         tools=[{"k": "grid", "cols": 6, "rows": 4}],
+         support=dict(concrete=["Make a 6 by 4 rectangle with string on cm grid paper.", "Count the cm all round."],
+                      visual=["Draw the rectangle. Write 6, 4, 6, 4 on the sides.", "Add: 6 + 4 + 6 + 4 = 20."],
+                      say="“We walk all the way round: 20 cm.”", tools=[{"k": "grid", "cols": 6, "rows": 4}])),
+    _gd0(intro="In this box we name a fraction.", steps=["Count all the parts: 4.", "Count the shaded parts: 3.", "Write 3 over 4."],
+         point="The bottom number says how many equal parts; the top number says how many are shaded.", ell="Frame: “___ out of ___ parts are shaded.”",
+         tier2="Fold a paper strip into 4 and color 3.", watch="Writing 3 over 1 (shaded over not shaded). Response: “How many parts in all?”",
+         tools=[{"k": "fractionbar", "den": 4, "shaded": 3}],
+         support=dict(concrete=["Fold a strip into 4 equal parts.", "Color 3 parts."], visual=["Draw a bar in 4 parts. Shade 3."],
+                      say="“3 of the 4 equal parts are shaded: 3 quarters.”", tools=[{"k": "fractionbar", "den": 4, "shaded": 3}])),
+]

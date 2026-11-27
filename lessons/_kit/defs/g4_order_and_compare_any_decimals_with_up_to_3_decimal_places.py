@@ -23,12 +23,12 @@ L = dict(
     warm4=[
         calc("8 × 9 =", "72", "Multiply", "fluency"),
         Wm(f'Write the value of<br>the 5 in 2.035.{big("{B}")}', "0.005", "Write the value of the 5 in 2.035.", "Decimals", "last week"),
-        Wm(f'Find {sf(5, 6)} of 24.{big("{B}")}', "20", "Find 5 sixths of 24.", "Fractions", "last month"),
-        calc("5,203 − 2,476 =", "2,727", "Subtract", "last term"),
+        Wm(f'Find {sf(1, 4)} of 24.{big("{B}")}', "6", "Find 1 quarter of 24.", "Fractions", "last month"),
+        calc("503 − 276 =", "227", "Subtract", "last term"),
     ],
     prereq=[
-        dict(q=big("965 {B} 987") + '<p>Write &lt; or &gt;.</p>', a="<", slide="Write < or >. 965 ___ 987"),
-        dict(q=f'0.3 is how many<br>hundredths?{big("{B}")}', a="30", slide="0.3 = ___ hundredths"),
+        dict(q='<p>Write &lt; or &gt;.</p>' + big("965 {B} 987"), a="<", slide="Write < or >. 965 ___ 987"),
+        dict(q=f'Write the number of hundredths in 0.3.{big("{B}")}', a="30", slide="Write the number of hundredths in 0.3. ___"),
         dict(q=f'Write the value of<br>the 6 in 0.463.{big("{B}")}', a="0.06", slide="Write the value of the 6 in 0.463."),
     ],
     intro=dict(
@@ -186,3 +186,113 @@ for p, g in zip(L["exit"], [
 ]): p["guide"] = g
 big_boxes(L)
 finish(L)
+
+# ---- 27 Nov QA (qw5 b05): visual / concrete support cards, warm-up notes and pre-loaded tools
+from defs._yb24 import fwords as _fw  # noqa: E402
+
+
+def S(concrete, visual, say, tools, ideas=None, ptools=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas:
+        d["ideas"] = ideas
+    return (d, ptools)
+
+
+def _sup(L, d):
+    """append the support card to each (plain html) note; ptools adds a tools row on top of a note that had none."""
+    for sec, lst in d.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, (s, pt) in zip(L[sec], lst):
+            g = p["guide"]
+            if pt is not None:
+                g = _gd(tools=pt) + g
+            p["guide"] = _fw(g + _gd(support=s))
+
+DG = lambda n, n2=None: {"k": "decimalgrid", "shaded": n, **({"shaded2": n2} if n2 is not None else {})}
+NLd = lambda a, b, st, m, pl=2: {"k": "numberline", "from": a, "to": b, "step": st, "marks": m, "decimals": pl}
+_sup(L, {
+    "prereq": [
+        S(["Build 965 and 987 with base 10 blocks.", "Hundreds: same. Compare the rods: 6 tens and 8 tens."],
+          ["Write both in a H T O chart.", "Ring the tens column."], "“The first place that is different decides.”",
+          [{"k": "compare", "a": 965, "b": 987}, {"k": "pvchart", "cols": ["H", "T", "O"], "digits": 965}],
+          ptools=[{"k": "compare", "a": 965, "b": 987}]),
+        S(["Shade 3 columns on a hundredths grid.", "Count the small squares: 30."], ["Draw a 10 by 10 grid. Shade 3 columns.", "Write 0.3 = 0.30."],
+          "“1 tenth is 10 hundredths, so 3 tenths are 30 hundredths.”", [DG(30)]),
+        S(["Put 0.463 on a place value chart with counters.", "Point to the 6. Name the column."], ["Write 0.4 + 0.06 + 0.003."],
+          "“6 hundredths are worth 0.06.”", [PV("0.463")]),
+    ],
+    "ido": [
+        S(["Build 0.441 and 0.463 with counters, one under the other.", "Tenths: 4 and 4. Hundredths: 4 and 6."],
+          ["Number line 0.44 to 0.47. Mark both numbers.", "0.441 is further left."], "“Same tenths, so the hundredths decide.”",
+          [PV("0.441"), NLd(0.44, 0.47, 0.001, [0.441, 0.463], 3)]),
+        S(["Build 3.41 and 3.063 with counters. Put a 0 card in the empty thousandths.", "Ones: same. Tenths: 4 counters and 0."],
+          ["Write 3.410 and 3.063 in one chart.", "Ring the tenths."], "“4 tenths are more than 0 tenths.”",
+          [PV("3.410"), PV("3.063"), {"k": "compare", "a": 3.41, "b": 3.063}]),
+    ],
+    "wedo": [
+        S(["Shade 0.2 and 0.13 on 2 hundredths grids.", "Which grid has more shaded?"], ["Write 0.20 and 0.13 in a chart. Compare the tenths."],
+          "“2 tenths cover more than 1 tenth and 3 hundredths.”", [DG(20), DG(13)]),
+        S(["Build 0.32 with counters. Put a 0 card in the thousandths: 0.320.", "Build 0.302 under it. Compare the hundredths."],
+          ["Write 0.320 and 0.302 in one chart. Ring the hundredths."], "“The 0 at the end does not change the value.”",
+          [PV("0.320"), PV("0.302")]),
+        S(["Cut 4 paper strips: 1.5 m, 1.45 m, 1.405 m, 1.54 m on a meter stick scale.", "Line them up from the shortest."],
+          ["Write all 4 with 3 decimal places in one chart.", "Order by tenths, then hundredths."], "“Give every number 3 places first.”",
+          [NLd(1.4, 1.55, 0.01, [1.405, 1.45, 1.5, 1.54], 3), PV("1.405")]),
+        S(["Shade 2.5 on grids: 2 whole grids and 5 columns.", "Shade 2.05: 2 grids and 5 small squares. Compare."],
+          ["Write each choice in a chart. Ring the tenths."], "“2.5, 2.50 and 2.500 all have 5 tenths.”", [PV("2.5"), PV("2.05")]),
+    ],
+    "youdo": [
+        S(["Build 4.8 and 4.75 with counters.", "Put a 0 card after 4.8: 4.80. Compare the tenths."], ["Number line 4.7 to 4.9: mark 4.75 and 4.8."],
+          "“8 tenths are more than 7 tenths.”", [PV("4.80"), NLd(4.7, 4.9, 0.01, [4.75, 4.8])]),
+        S(["Shade 0.5 and 0.48 on 2 hundredths grids.", "Count the full columns: 5 and 4."], ["Write 0.50 and 0.48 in a chart."],
+          "“5 tenths are more than 4 tenths.”", [DG(50), DG(48)]),
+        S(["Write 135.40 and 135.4 on a chart with H, T, O.", "Cover the 0 at the end. Is anything different?"],
+          ["Line up 289.68 and 289.70. Ring the tenths: 6 and 7."], "“A 0 at the end does not change the value.”",
+          [PV("135.40", ["H", "T", "O", "t", "h"]), PV("289.70", ["H", "T", "O", "t", "h"])]),
+        S(["Write each mass on a card with 3 decimal places (3.200, 3.020 ...).", "Put the cards in a chart, one under the other.", "Order by tenths, then hundredths."],
+          ["Number line 3.0 to 3.3: mark the 4 masses."], "“Compare from the left: tenths first.”",
+          [NLd(3.0, 3.25, 0.01, [3.02, 3.022, 3.2, 3.202], 3), PV("3.022")]),
+        S(["Write 0.700 on a card.", "Put each choice under it on a chart.", "Which has fewer than 7 tenths?"],
+          ["Number line 0.6 to 0.8: mark 0.698 and 0.7."], "“0.698 has only 6 tenths.”", [NLd(0.6, 0.8, 0.01, [0.698, 0.7, 0.71]), PV("0.698")]),
+        S(["Shade 0.09 and 0.1 on grids.", "Shade 0.25 and 0.205: count the columns."], ["Write each pair in one chart with zeros added."],
+          "“Make the places the same, then compare.”", [DG(9), DG(10), PV("0.250"), PV("0.205")]),
+        S(["Write 0.400 and 0.410 on cards.", "Count on in thousandths: 0.401, 0.402 ..."], ["Number line 0.400 to 0.410 in thousandths."],
+          "“There are 9 numbers between them in thousandths.”", [NLd(0.4, 0.41, 0.001, [0.4, 0.41], 3)]),
+        S(["Shade 0.8 and 0.75 on 2 hundredths grids.", "Count the columns: 8 and 7."], ["Write 0.80 and 0.75 in a chart."],
+          "“8 tenths are more than 7 tenths, so 0.8 is greater.”", [DG(80), DG(75)], ptools=[DG(80), DG(75), PV("0.80")]),
+    ],
+    "exit": [
+        S(["Build 2.7 and 2.55 with counters. Add a 0 card: 2.70."], ["Line up 46.30 and 46.3. Cover the last 0."],
+          "“Same tenths? Then hundredths.”", [PV("2.70"), PV("2.55")], ptools=[PV("2.70"), PV("2.55")]),
+        S(["Write the 4 numbers on cards with 3 places.", "Order them by tenths."], ["Number line 0.4 to 0.7: mark all 4."],
+          "“Tenths first: 4, 4, 5, 6.”", [NLd(0.4, 0.7, 0.01, [0.405, 0.45, 0.546, 0.654], 3)],
+          ptools=[PV("0.405"), NLd(0.4, 0.7, 0.01, [0.405, 0.45, 0.546, 0.654], 3)]),
+    ],
+})
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we multiply 8 × 9.", steps=["Think 8 × 10 = 80.", "Take away 1 group of 8.", "Write 72."],
+        point="8 × 9 is 8 groups of 9, which is 8 less than 8 groups of 10.", ell="Frame: “8 times 9 is ___.”",
+        tier2="Use the multiplication chart: row 8, column 9.", watch="Writing 63 or 81. Response: “Count in 9s 8 times.”",
+        tools=[{"k": "multchart", "hit": [8, 9]}, {"k": "array", "rows": 8, "cols": 9, "showTotal": True}],
+        support=dict(concrete=["Make 8 rows of 9 counters.", "Count in 9s."], visual=["Draw an 8 by 10 array. Cross out 1 column: 80 − 8 = 72."],
+                     say="“8 groups of 9 make 72.”", tools=[{"k": "array", "rows": 8, "cols": 9, "split": 5}])),
+    _gd(intro="In this box we find the value of the 5 in 2.035.", steps=["Write 2.035 in a chart.", "The 5 is in the thousandths.", "Write 0.005."],
+        point="The thousandths is the 3rd place after the point, so 5 thousandths are 0.005.", ell="Frame: “The 5 is worth ___.”",
+        tier2="Name each column: ones, tenths, hundredths, thousandths.", watch="Writing 5 or 0.05. Response: “Which column is the 5 in?”",
+        tools=[PV("2.035")], support=dict(concrete=["Put 2.035 on a chart with counters.", "Point to the 5 counters: thousandths."],
+                                          visual=["Write 2 + 0.03 + 0.005."], say="“5 thousandths are 0.005.”", tools=[PV("2.035")])),
+    _gd(intro="In this box we find 1 quarter of 24.", steps=["Share 24 into 4 equal groups.", "Count 1 group: 6.", "Write 6."],
+        point="1 quarter means 1 of 4 equal parts, so we divide 24 by 4.", ell="Frame: “1 quarter of 24 is ___.”",
+        tier2="Share 24 counters into 4 cups.", watch="Writing 96 (multiplied). Response: “A quarter is smaller than the whole.”",
+        tools=[{"k": "barmodel", "mode": "share", "total": 24, "groups": 4, "each": "?", "answer": 6}],
+        support=dict(concrete=["Share 24 counters into 4 cups, 1 at a time.", "Count 1 cup."], visual=["Draw a bar of 24 in 4 equal parts. Write 6 in each."],
+                     say="“4 equal parts of 24 are 6 each.”", tools=[{"k": "equalgroups", "groups": 4, "each": 6, "total": 24}])),
+    _gd(intro="In this box we subtract 503 − 276.", steps=["Ones: 3 − 6: exchange.", "Tens: 0 tens, so exchange 1 hundred first.", "Subtract each column: 227."],
+        point="We exchange 1 hundred for 10 tens, then 1 ten for 10 ones; the value of 503 stays the same.", ell="Frame: “503 − 276 = ___.”",
+        tier2="Build 503 with base 10 blocks and exchange.", watch="Writing 373 (took the small digit from the big one). Response: “Can we take 6 from 3? Exchange.”",
+        tools=[{"k": "column", "op": "-", "a": 503, "b": 276}],
+        support=dict(concrete=["Build 503 with base 10 blocks.", "Exchange 1 hundred for 10 tens, then 1 ten for 10 ones.", "Take away 276."],
+                     visual=["Number line: 503 − 3 = 500, − 273 = 227."], say="“We exchange so each column has enough.”",
+                     tools=[{"k": "column", "op": "-", "a": 503, "b": 276}, {"k": "pvchart", "cols": ["H", "T", "O"], "digits": 503}])),
+]

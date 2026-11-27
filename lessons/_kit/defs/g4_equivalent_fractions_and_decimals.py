@@ -7,6 +7,7 @@ decimal, scale a unit fact for a non-unit fraction (1/5 = 0.2, so 3/5 = 0.6)."""
 from defs._yb39 import (BOX, SFB, big, fr, vis, NC, hgrid, fline, xeq, row, choices, mc, tf_rows, done, guide, C, Wb,
                         DG_T, PV_T, NL_T, FB_T)
 from defs._yb05 import rect
+from defs._yb39 import MC_T, CNT_T
 
 HG = lambda n, cell=24: NC(hgrid(n, cell=cell))
 FD = lambda d: f'<span class="sfrac fbox"><span class="fn">{BOX}</span><span class="fd">{d}</span></span>'   # box over a fixed denominator
@@ -24,7 +25,7 @@ L = dict(
     student_intro="In this lesson we will write fractions like 1/4 and 3/5 as decimals. We make an equivalent fraction over 100 first.",
     warm4=[
         C("8 × 4 =", "32", "Multiply", "fluency"),
-        C("3,600 ÷ 10 =", "360", "Divide by 10", "last month"),
+        C("56 ÷ 7 =", "8", "Divide", "last month"),
         Wb(f'Find the perimeter.{vis(rect("9 cm", "4 cm"))}{big(f"{BOX} cm")}', "26 cm", "A rectangle is 9 cm by 4 cm. Find the perimeter.", "Perimeter", "last term"),
         Wb(f'Circle the fraction equal to 1/2.{choices(["3/8", "4/8", "5/8"])}', "4/8", "Which fraction is equal to 1/2: 3/8, 4/8 or 5/8?", "Fractions", "last month"),
     ],
@@ -78,6 +79,119 @@ L = dict(
     ],
 )
 
+
+def SP(concrete, visual, say, tools, ideas=None):
+    """Visual / concrete support card for one problem (Tim, 25 Nov): hands-on way, picture way, teacher words, tools."""
+    return dict(concrete=concrete, visual=visual, say=say, tools=tools, **({"ideas": ideas} if ideas else {}))
+
+
+def SUPPORT(L):
+    S = dict(
+        prereq=[
+            SP(["Put 25 hundredths counters in the h column of a place value chart.", "Exchange 20 of them for 2 tenths.", "Read it: 0 ones, 2 tenths, 5 hundredths."],
+               ["Shade 25 squares of a hundred square.", "Count 2 full columns (tenths) and 5 more.", "Write 0.25."],
+               "“25 hundredths is less than 1 whole, so it is 0.25.”", [DG_T(25), PV_T("0.25", D3)]),
+            SP(["Cut a paper hundred square in half.", "Count the squares in one half: 50."],
+               ["Shade half of a hundred square: 5 columns.", "Write 50 over 100."],
+               "“Half of 100 squares is 50 squares. 1/2 = 50/100.”", [DG_T(50), FB_T(2, 1)]),
+            SP(["Lay 4 equal strips end to end from 0 to 1.", "Count the strips, not the joins: 4."],
+               ["Draw an arc over each gap on the line.", "Count the arcs: 4."],
+               "“An interval is a gap. Count the gaps.”", [NL_T(0, 1, 0.25, den=4)]),
+        ],
+        ido=[
+            SP(["Fold a paper hundred square in half.", "Count the squares in one half: 50.", "50 hundredths = 5 tenths."],
+               ["Shade 5 columns of a hundred square.", "Label it 50/100 and 0.5."],
+               "“The same half, 2 names: 50/100 and 0.5.”", [DG_T(50), FB_T(2, 1)]),
+            SP(["Share 100 cubes into 4 equal groups.", "Count one group: 25.", "1/4 of 100 is 25: 25/100 = 0.25."],
+               ["Split a hundred square into 4 equal parts.", "Shade 1 part: 25 squares.", "Write 0.25."],
+               "“4 groups of 25 make 100, so 1/4 is 25 hundredths.”", [DG_T(25), FB_T(4, 1)]),
+            SP(["Make 5 towers of 20 cubes (100 cubes).", "1 tower is 1/5: 20 hundredths, 0.2.", "Take 3 towers: 60 cubes, 0.6."],
+               ["Shade 3 blocks of 20 on a hundred square.", "Count in 0.2s: 0.2, 0.4, 0.6."],
+               "“3 fifths is 3 lots of 1 fifth. 3 lots of 0.2 is 0.6.”", [DG_T(60), FB_T(5, 3)]),
+        ],
+        wedo=[
+            SP(["Share 100 cubes into 4 groups of 25.", "Take 3 groups: 75 cubes.", "75 hundredths = 0.75."],
+               ["Shade 3 quarters of a hundred square: 75 squares.", "Write 75/100 = 0.75."],
+               "“1 quarter is 25 hundredths, so 3 quarters is 75 hundredths.”", [DG_T(75), FB_T(4, 3)]),
+            SP(["Lay 5 equal fifth strips from 0 to 1.", "Count the strips: 5. Each one is 1/5.", "Put a decimal strip under it: 1/5 lines up with 0.2."],
+               ["Draw an arc over each of the 5 gaps.", "Write 1/5 above the first mark and 0.2 below."],
+               "“5 equal gaps, so each gap is 1 fifth: 0.2.”", [NL_T(0, 1, 0.2, decimals=1), FB_T(5, 1)]),
+            SP(["Make 20 groups of 5 cubes (100 cubes).", "3/20 is 3 of the groups: 15 cubes.", "15 hundredths = 0.15, not 0.3."],
+               ["Shade 15 squares of a hundred square.", "Shade 0.3 (30 squares) beside it. They are not equal."],
+               "“0.3 is 30 hundredths. 3/20 is only 15 hundredths.”", [DG_T(15, 15), MC_T(5)]),
+            SP(["Build each fraction with 100 cubes: half, quarter, fifth.", "Count each part: 50, 25, 20."],
+               ["Shade 1/2, 1/4 and 1/5 on 3 hundred squares.", "Write the decimal under each: 0.5, 0.25, 0.2."],
+               "“Make each one over 100. Then read the decimal.”", [DG_T(50), DG_T(25), DG_T(20)]),
+        ],
+        youdo=[
+            SP(["Put fifths strips under tenths strips.", "2 fifths line up with 4 tenths."],
+               ["Shade 2/5 of a bar. Split each fifth in 2.", "Count: 4 tenths, 0.4."],
+               "“Each fifth is 2 tenths, so 2 fifths is 4 tenths.”", [FB_T(5, 2), FB_T(10, 4)]),
+            SP(["Lay 4 quarter strips from 0 to 1.", "Count on in quarters under the line: 1/4, 2/4, 3/4."],
+               ["Write 0.25 under each quarter mark, counting on: 0.25, 0.5, 0.75."],
+               "“Each quarter is 0.25. Count on in 0.25s.”", [NL_T(0, 1, 0.25, den=4), NL_T(0, 1, 0.25, decimals=2)]),
+            SP(["Make 5 towers of 20 cubes.", "Take 4 towers: 80 cubes = 80 hundredths."],
+               ["Shade 4 blocks of 20 on a hundred square.", "Write 80/100 = 0.8."],
+               "“4 fifths is 4 lots of 20 hundredths.”", [DG_T(80), FB_T(5, 4)]),
+            SP(["Make 20 groups of 5 cubes.", "Take 9 groups: 45 cubes = 45 hundredths."],
+               ["Shade 9 blocks of 5 squares on a hundred square.", "Write 45/100 = 0.45."],
+               "“20 groups of 5 make 100. 9 groups make 45.”", [DG_T(45), MC_T(5)]),
+            SP(["Share 100 cubes into 4 groups of 25. Take 3 groups.", "Count: 75. Find 0.75 in the choices."],
+               ["Shade 75 squares of a hundred square.", "Compare with 34 squares: not the same."],
+               "“3 quarters is 75 hundredths, not 34.”", [DG_T(75), FB_T(4, 3)]),
+            SP(["Put a tenths strip under a halves strip.", "5 tenths line up with 1 half."],
+               ["Shade 5 tenths of a bar.", "Draw the half line: the same amount."],
+               "“0.5 is 5 tenths, and 5 tenths is the same as 1 half.”", [FB_T(10, 5), FB_T(2, 1)]),
+            SP(["Make 5 towers of 20 cubes. 1 tower is 20 hundredths.", "0.5 is 50 hundredths: not the same."],
+               ["Shade 20 squares and 50 squares on 2 grids.", "Shade 2.50 and 2.5: 2 wholes and 5 columns each."],
+               "“1/5 is 20 hundredths: 0.2. 2.50 and 2.5 shade the same.”", [DG_T(20), DG_T(50)]),
+            SP(["Share 100 cubes into 4 groups.", "1 group is 25 cubes, not 40."],
+               ["Shade 1/4 of a hundred square: 25 squares.", "Shade 0.4 (40 squares) beside it. Not equal."],
+               "“Kim used the 4. A quarter of 100 is 25.”", [DG_T(25), FB_T(4, 1)]),
+        ],
+        exit=[
+            SP(["Share 100 cubes into 4 groups: 25 in each.", "Make 5 towers of 20: take 3 towers."],
+               ["Shade 25 squares, then 60 squares on 2 grids.", "Write 0.25 and 0.6."],
+               "“Make each one over 100 first.”", [DG_T(25), DG_T(60)]),
+            SP(["Lay 5 equal strips from 0 to 1.", "The first mark is after 1 strip: 1/5."],
+               ["Draw arcs over the 5 gaps.", "First mark: 1/5 above, 0.2 below."],
+               "“Count the gaps: 5. The first mark is 1 fifth.”", [NL_T(0, 1, 0.2, decimals=1), FB_T(5, 1)]),
+        ],
+    )
+    for sec, cards in S.items():
+        assert len(cards) == len(L[sec]), sec
+        for p, c in zip(L[sec], cards):
+            p["g"]["support"] = c
+
+
+def WARM(L):
+    from lessons import _gd
+    W = [
+        _gd(intro="In this box we multiply 8 by 4.", steps=["Count in 4s: 4, 8, 12 … 8 times.", "Or double 8 × 2 = 16: 32."],
+            point="8 × 4 is 8 groups of 4, or double 8 × 2.", ell="Frame: “8 groups of 4 is ___.”", tier2="Multiplication chart, column 4.",
+            watch="Writing 12 (added). Response: “× means groups of.”", tools=[{"k": "array", "rows": 8, "cols": 4, "showTotal": True}, MC_T(4)],
+            support=SP(["Make 8 groups of 4 counters.", "Count in 4s."], ["Draw an 8 by 4 array.", "Split it into 2 groups of 4 rows: 16 + 16."],
+                       "“8 fours. Double 16 is 32.”", [{"k": "equalgroups", "groups": 8, "each": 4, "total": 32}, {"k": "array", "rows": 8, "cols": 4}])),
+        _gd(intro="In this box we divide 56 by 7.", steps=["Think: 7 × ___ = 56.", "7 × 8 = 56, so 56 ÷ 7 = 8."],
+            point="Division is the inverse of multiplication: use the times table.", ell="Frame: “7 times ___ is 56.”", tier2="Multiplication chart, column 7.",
+            watch="Writing 7 or 9. Response: “Check: 7 × 8 = 56.”", tools=[MC_T(7), {"k": "equalgroups", "groups": 7, "each": 8, "total": 56}],
+            support=SP(["Share 56 counters into 7 equal groups.", "Count one group: 8."], ["Draw a bar of 56 split into 7 equal parts.", "Each part is 8."],
+                       "“56 shared into 7 groups is 8 in each group.”", [{"k": "barmodel", "mode": "share", "total": 56, "groups": 7, "each": "?", "answer": 8}, CNT_T(56, 7)])),
+        _gd(intro="In this box we find the perimeter of a rectangle.", steps=["Write the 4 sides: 9, 4, 9, 4.", "Add: 9 + 4 + 9 + 4 = 26 cm."],
+            point="Perimeter is the distance all the way around: add all 4 sides.", ell="Frame: “The perimeter is ___ cm.”", tier2="Trace the sides with a finger.",
+            watch="Writing 36 (area) or 13 (2 sides). Response: “Go all the way around.”", tools=[{"k": "grid", "cols": 9, "rows": 4}],
+            support=SP(["Make the rectangle with 9 cm and 4 cm strips.", "Walk a finger round: 9, 4, 9, 4."], ["Draw it on squared paper.", "Label all 4 sides, then add."],
+                       "“Around the outside: 9 + 4 + 9 + 4 = 26.”", [{"k": "grid", "cols": 9, "rows": 4}])),
+        _gd(intro="In this box we find a fraction equal to 1/2.", steps=["Half of 8 eighths is 4 eighths.", "Circle 4/8."],
+            point="1/2 of 8 equal parts is 4 parts, so 4/8 = 1/2.", ell="Frame: “4 out of 8 is ___.”", tier2="Fraction strips: halves and eighths.",
+            watch="Circling 5/8. Response: “Is 5 half of 8?”", tools=[FB_T(8, 4), FB_T(2, 1)],
+            support=SP(["Put an eighths strip under a halves strip.", "4 eighths line up with 1 half."], ["Draw a bar in 8 parts. Shade 4.", "Draw the half line."],
+                       "“4 out of 8 equal parts is half.”", [FB_T(8, 4), FB_T(2, 1)])),
+    ]
+    L["warm4_guides"] = W
+    for w, g in zip(L["warm4"], W):
+        w["guide"] = g
+
 L["guide_src"] = "Guide D · WRM Y5 · Spring · Block 3 · Step 4 · Equivalent fractions and decimals"
 L["guide_url"] = "https://drive.google.com/file/d/1ONQIHY1l_BhutMU_SmYqOZ3_y3f9ukY2/view"
 L["guide"] = guide(
@@ -85,7 +199,7 @@ L["guide"] = guide(
     dnm="Never read the numerator as the decimal (3/20 is not 0.3). Make the denominator 100 first. Count intervals, not marks.",
     model="The hundred square to build the fact (1/2 = 50/100 = 0.5), then a number line with fractions above and decimals below.",
     avoid="Guessing the decimal. Skipping the equivalent fraction step. Counting the marks on a number line.",
-    rotate="multiply facts (fluency), divide by 10 (last month), perimeter (last term), equivalent fractions (last month)",
+    rotate="multiply facts (fluency), division facts (last month), perimeter (last term), equivalent fractions (last month)",
     checks=["25/100 = 0.25.", "1/2 = 50/100.", "0 to 1 with 4 intervals."],
     gate="if making equivalent fractions (× top and bottom) is shaky, do not start converting: reteach 1/2 = 50/100 on the hundred square.",
     vocab=[("equivalent", "same value, different form"), ("numerator", "the top number"), ("denominator", "the bottom number")],
@@ -176,7 +290,8 @@ for p, g in zip(L["exit"], [
          tier2="No prompting.", watch="1/6 or 0.5. Note who counts marks.", reveals="Counts intervals and links the fraction to the decimal.", tools=[NL_T(0, 1, 0.2, decimals=1)]),
 ]): p["g"] = g
 
-done(L, ["multiply facts", "divide by 10", "perimeter", "equivalent fractions"],
+SUPPORT(L)
+done(L, ["multiply facts", "division facts", "perimeter", "equivalent fractions"],
      "Read the boxes aloud. Have a multiplication chart, a place value chart, a ruler and fraction strips.",
      dict(intro="In this lesson we will write fractions like 1/4 and 3/5 as decimals. We make an equivalent fraction over 100 first.",
           point="An equivalent fraction names the same amount. When the denominator is 10 or 100, the decimal can be read straight off: 25/100 is 0.25. The hundred square shows the amounts are equal.",
@@ -184,3 +299,4 @@ done(L, ["multiply facts", "divide by 10", "perimeter", "equivalent fractions"],
           student="“___ is equivalent to ___ hundredths, which is the decimal ___.” Choral, partner, alone.",
           tier2="Build each fact on a hundred square before writing it. Give a multiplication chart.",
           watch="Students who read the numerator or denominator as the decimal. Response: “Make it over 100 first.”"))
+WARM(L)

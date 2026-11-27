@@ -11,7 +11,8 @@ from defs._yb56 import (N, attach, finish_warm, guide, gd, big, fr, choices, wq,
 
 YN = choices(["Yes", "No"])
 S2 = lambda *names: {"k": "shapes2d", "shapes": list(names), "show": ["symmetry"]}
-GR = {"k": "grid", "cols": 10, "rows": 8}
+GR = {"k": "grid", "cols": 8, "rows": 6}
+GR9 = {"k": "grid", "cols": 9, "rows": 7}
 
 WARM4 = [
     calc("9 × 7 =", "63", "Multiply", "fluency"),
@@ -77,8 +78,8 @@ L = dict(
              svg=sshape("parallelogram", s=100, extra=[((0, -.85), (0, .85), RED)]), work=fr("When I fold, the 2 parts do not {B}."), a="match"),
     ],
     exit=[
-        dict(wide=True, prompt="Draw all the lines of symmetry. Write how many.", svg=sshape("rectangle", s=95, write=True), work=fr("{B} lines"), a="2"),
-        dict(wide=True, prompt="Is the dashed line a line of symmetry? Circle Yes or No.", svg=sshape("right triangle", s=95, extra=[((-.75, -1.1), (.8, 1.1), RED)]), work=YN,
+        dict(wide=True, prompt="Draw all the lines of symmetry. Write how many.", svg=sshape("house", s=95, write=True), work=fr("{B} lines"), a="1"),
+        dict(wide=True, prompt="Is the dashed line a line of symmetry? Circle Yes or No.", svg=sshape("right triangle", s=95, extra=[((-.7, 1.1), (.22, -.3), RED)]), work=YN,
              a="No"),
     ],
 )
@@ -110,7 +111,7 @@ L["guide"] = guide(
     stuck="Give the paper shape to fold; or a small mirror on the line. Ask: “Does the mirror show the whole shape?”",
     indep="Check every student's first ★ problem within 2 minutes. Paper shapes and mirrors on desks. Read each question aloud.",
     skip="Protect: the fold test, vertical and horizontal lines, more than one line. Leave the ★★★ drawing problem until the fold test is secure.",
-    exits=["Rectangle: 2 lines (vertical and horizontal).", "The slanted line on a right triangle is not a line of symmetry."],
+    exits=["House shape: 1 line (vertical).", "The slanted line on a right triangle is not a line of symmetry."],
     show="“Is the diagonal of a rectangle a line of symmetry?” Fold a paper rectangle corner to corner to prove: no.",
     stems="“The shape has ___ lines of symmetry.” “When I fold, the 2 halves match.” “Equal parts is not enough: they must be mirror images.”",
     support="Paper shapes to fold, small mirrors, tracing paper, square grid paper.",
@@ -172,15 +173,113 @@ attach(L, {
           tools=[S2("kite", "square", "hexagon")]),
         N("In this problem we draw our own shape.", "A kite or a trapezoid with 2 equal slanted sides has exactly 1 line of symmetry.", ["Draw a vertical line first.", "Draw 2 sides on the left.", "Mirror them on the right."],
           "Frame: “My shape has 4 sides and 1 line of symmetry.”", "Start from the line: draw half, then mirror it.", "Drawing a square (4 lines). Response: “Exactly 1 line.”",
-          tell="“Draw the line first. Then mirror.”", reveals="Builds a shape from its line. Skip if overloaded.", tools=[GR]),
+          tell="“Draw the line first. Then mirror.”", reveals="Builds a shape from its line. Skip if overloaded.", tools=[GR9]),
         N("In this problem Tiny is wrong.", "The 2 parts of the parallelogram are equal but not mirror images, so they do not match when folded.", ["Fold on the line in your head.", "The corners do not meet.", "Write match."],
           "Frame: “When I fold, the 2 parts do not match.”", "Cut out a parallelogram and fold.", "Writing equal. Response: “Equal is not enough. Do they match?”",
           tell="“Think about folding.”", reveals="Explains equal parts versus symmetry. Skip if overloaded.", tools=[S2("parallelogram")]),
     ],
     "exit": [
-        N("In this problem we draw lines on a rectangle.", "Vertical and horizontal: 2 lines.", ["Fold both ways."], "Read the question aloud.", "Read aloud; no prompting.",
-          "Drawing diagonals or only 1 line. Note it.", reveals="Finds more than one line."),
-        N("In this problem we check a slanted line.", "The 2 parts of the right triangle do not match: No.", ["Fold in your head."], "Read the question aloud.", "Read aloud.", "Circling Yes. Note it.",
-          reveals="Rejects equal-looking parts; uses the fold test."),
+        N("In this problem we draw lines on a house shape.", "Only the vertical line through the roof point folds it into matching halves: 1 line.", ["Try vertical, horizontal and diagonal folds."], "Read the question aloud.", "Read aloud; no prompting.",
+          "Drawing a horizontal line or writing 2. Note it.", reveals="Checks every direction and keeps only lines that match.", tools=[{"k": "grid", "cols": 8, "rows": 8}]),
+        N("In this problem we check a slanted line.", "The line cuts the right triangle into 2 triangles that are not mirror images: No.", ["Fold in your head."], "Read the question aloud.", "Read aloud.", "Circling Yes. Note it.",
+          reveals="Rejects equal-looking parts; uses the fold test.", tools=[S2("right triangle")]),
     ],
 })
+
+# ---- 26 Nov: visual / concrete support card on every problem, warm-up wording + tools (def-only)
+from lessons import _gd as _gd0
+
+
+def SP(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def add_support(L, d):
+    for sec, lst in d.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, s in zip(L[sec], lst):
+            g = p.get("guide", "")
+            if "gsupport" not in g:
+                p["guide"] = g + _gd0(support=s)
+
+
+FOLD = "Fold the paper shape on the line. Hold it up to the light."
+add_support(L, {
+    "prereq": [
+        SP(["Cut out a paper square.", "Fold it on the dashed line.", "Do the edges meet exactly? Yes."], ["Draw the square.", "Color the left half blue.", "Is the right half the same shape, flipped? Yes."],
+           "“Fold it. If the halves land on top of each other, it is a line of symmetry.”", [S2("square")]),
+        SP(["Hold a pencil straight up, like a flagpole: vertical.", "Lay it flat across the desk: horizontal.", "Match the pencil to line B."], ["Draw a flagpole next to line B.", "Draw the ground next to line A."],
+           "“Vertical stands up. Horizontal lies down.”", []),
+        SP(["Take a hexagon pattern block.", "Touch each side and count: 1 to 6."], ["Draw a hexagon.", "Number each side 1 to 6."], "“Hexa means 6. A hexagon has 6 sides.”", [S2("hexagon")]),
+    ],
+    "ido": [
+        SP(["Cut out a paper rectangle.", "Fold it 3 ways: up and down, side to side, corner to corner.", "Keep only the folds where the edges meet: 2."], ["Draw the rectangle.", "Draw each fold line in a different color.", "Cross out the diagonal: the halves do not match."],
+           "“A fold that matches is a line of symmetry. We count only those.”", [S2("rectangle")]),
+        SP(["Cut out the right triangle.", "Fold it on Tiny's line.", "The 2 parts do not land on each other: No."], ["Trace the left part.", "Flip the tracing paper over the line.", "It does not cover the right part."],
+           "“The line is in the middle, but the parts do not match. Middle is not enough.”", [S2("right triangle")]),
+        SP(["Cut out a paper square.", "Fold it 4 ways: up and down, side to side, 2 corner to corner.", "Every fold matches: 4."], ["Draw the square.", "Draw the 4 fold lines.", "Count them: 4."],
+           "“A square has equal sides and equal corners, so it folds 4 ways.”", [S2("square")]),
+    ],
+    "wedo": [
+        SP(["Put square tiles on grid paper like the picture.", "Stand a small mirror on the red line.", "Copy what you see in the mirror with more tiles."], ["Point to a blue square.", "Count squares to the red line.", "Shade a square the same count on the other side."],
+           "“Close to the line stays close to the line. Far stays far.”", [GR]),
+        SP(["Give paper copies of the 5 shapes.", "Fold each one.", "Circle the ones where the halves match: B, C, E."], ["Draw a dashed line on each shape where you think it folds.", "Check: is each side a mirror image?"],
+           "“If any fold matches, the shape has a line of symmetry.”", [S2("right triangle", "rectangle", "parallelogram", "octagon")]),
+        SP(["Give paper copies of the 4 shapes.", "Fold each one until the halves match.", "Draw on the fold line with a ruler."], ["Circle: through the middle. Trapezoid: up and down.", "Octagon: corner to corner. Rhombus: up and down."],
+           "“Find a fold that matches. Draw along the fold.”", [S2("circle", "trapezoid", "octagon", "rhombus")]),
+        SP(["Cut out a paper rectangle.", "Fold it corner to corner.", "The corners stick out: No."], ["Draw the rectangle and its diagonal.", "Trace one triangle and flip it over the line.", "It does not cover the other triangle."],
+           "“2 equal triangles, but not a mirror image. Equal is not enough.”", [S2("rectangle")]),
+    ],
+    "youdo": [
+        SP(["Cut out the triangle.", "Fold it so the 2 equal sides meet.", "Draw on the fold: top vertex straight down."], ["Mark the top vertex.", "Mark the middle of the bottom side.", "Join them with a ruler."],
+           "“The 2 equal sides fold onto each other.”", [S2("triangle")]),
+        SP(["Cut out a paper heart.", "Fold it on the dashed line.", "The halves match: Yes."], ["Color the left half.", "Is the right half the same, flipped? Yes."], "“Each side is a mirror image of the other.”", [{"k": "grid", "cols": 8, "rows": 8}]),
+        SP(["Put square tiles on grid paper like the picture.", "Stand a mirror on the red line.", "Copy the mirror image below the line."], ["Point to a blue square.", "Count rows up to the line.", "Shade the same number of rows below the line."],
+           "“1 row above the line means 1 row below the line.”", [GR]),
+        SP(["Take a hexagon pattern block and a mirror.", "Stand the mirror corner to corner: 3 ways.", "Stand it side to side: 3 more ways. 6 lines."], ["Draw the hexagon.", "Join opposite corners: 3 lines.", "Join middles of opposite sides: 3 lines."],
+           "“Corner to corner, then side to side. Count them all.”", [S2("hexagon")]),
+        SP(["Cut out the pentagon.", "Fold from each corner to the middle of the opposite side.", "5 corners, 5 folds."], ["Draw the pentagon.", "From each corner draw a line to the opposite side.", "Count: 5."],
+           "“Every corner gives 1 line: 5 corners, 5 lines.”", [S2("pentagon")]),
+        SP(["Give paper copies of the kite, square, arrow and hexagon.", "Fold each one every way you can.", "Count the folds that match."], ["Write the number of lines under each shape: 1, 4, 1, 6.", "Circle the numbers more than 1."],
+           "“More than 1 means 2 or more lines.”", [S2("kite", "square", "hexagon")]),
+        SP(["Fold a paper square in half.", "Cut a shape with 2 straight cuts from the fold.", "Open it: a kite with 1 line."], ["Draw a vertical line on the dot grid.", "Draw 2 sides on the left.", "Draw the mirror sides on the right."],
+           "“Draw the line first. Then make each side a mirror image.”", [GR9]),
+        SP(["Cut out a paper parallelogram.", "Fold it on the line.", "The corners do not meet: the parts do not match."], ["Trace the left part.", "Flip the tracing over the line.", "It does not cover the right part."],
+           "“Equal parts can be a turn, not a flip. Symmetry needs a flip that matches.”", [S2("parallelogram")]),
+    ],
+    "exit": [
+        SP(["Cut out the house shape.", "Fold it up and down: match.", "Fold side to side: no match. 1 line."], ["Draw the house.", "Draw a vertical line through the roof point.", "Try other lines: they do not match."],
+           "“Only one fold matches.”", [{"k": "grid", "cols": 8, "rows": 8}]),
+        SP(["Cut out the right triangle.", "Fold it on the dashed line.", "The parts do not match: No."], ["Trace one part.", "Flip the tracing over the line.", "It does not cover the other part."],
+           "“Fold it. Do the parts land on each other?”", [S2("right triangle")]),
+    ],
+})
+
+L["warm4_guides"] = [
+    _gd0(intro="In this box we multiply 9 × 7.", steps=["Find the 9 column on the multiplication chart.", "Read down to 7: 63.", "Write 63."],
+         point="9 × 7 is 9 groups of 7. 10 groups of 7 is 70, so 9 groups is 70 − 7 = 63.",
+         ell="Frame: “9 times 7 is ___.”", tier2="Count 7 rows of 9 on an array.", watch="Writing 56 or 72. Response: “Use 10 × 7 = 70. Take away 1 group of 7.”",
+         tools=[{"k": "multchart", "col": 9, "hit": [7, 9]}],
+         support=SP(["Make 9 rows of 7 counters.", "Count in 7s: 7, 14, ... 63."], ["Draw a 9 by 7 array.", "Split it: 10 × 7 = 70, take 1 row: 63."], "“9 groups of 7 is 1 group less than 70.”",
+                    [{"k": "array", "rows": 9, "cols": 7, "showTotal": True}])),
+    _gd0(intro="In this box we move the point (2, 3) 4 squares right.", steps=["Put your finger on (2, 3).", "Count 4 squares right: 3, 4, 5, 6.", "Up and down stays the same: (6, 3)."],
+         point="Moving right changes only the first number (across). 2 + 4 = 6; the second number stays 3.",
+         ell="Frame: “The new point is (___, ___).”", tier2="Move a counter on a grid, one square at a time.", watch="Writing (2, 7). Response: “Right is across. Which number tells across?”",
+         tools=[{"k": "coordgrid", "xmax": 8, "ymax": 6, "points": [[2, 3, "A"], [6, 3, "B"]], "plot": True}],
+         support=SP(["Put a counter on (2, 3) on a grid.", "Slide it 4 squares right.", "Read the new point."], ["Draw an arrow of 4 squares to the right.", "Write the new point at its end."], "“Across first, then up.”",
+                    [{"k": "coordgrid", "xmax": 8, "ymax": 6, "points": [[2, 3, "A"], [6, 3, "B"]], "plot": True}])),
+    _gd0(intro="In this box we name a 120° angle.", steps=["Compare 120° with a right angle, 90°.", "120 is more than 90.", "Circle obtuse."],
+         point="An obtuse angle is bigger than a right angle (90°) and less than 180°. 120° is between them.",
+         ell="Frame: “120° is more than 90°, so it is ___.”", tier2="Hold a right-angle card on the angle.", watch="Circling acute. Response: “Is 120 more or less than 90?”",
+         tools=[{"k": "angle", "deg": 120}],
+         support=SP(["Open 2 rulers to a right angle.", "Open them wider to 120°.", "Wider than a right angle: obtuse."], ["Draw a right angle.", "Draw a wider angle next to it."], "“More than a right angle is obtuse.”",
+                    [{"k": "angle", "deg": 120}])),
+    _gd0(intro="In this box we write 25% as a decimal.", steps=["25% means 25 out of 100.", "25 hundredths.", "Write 0.25."],
+         point="Percent means out of 100. 25 out of 100 is 25 hundredths, 0.25.",
+         ell="Frame: “25% is 25 out of 100. It is ___.”", tier2="Shade 25 squares on a hundred grid.", watch="Writing 25.0 or 2.5. Response: “25 out of 100: how many hundredths?”",
+         tools=[{"k": "decimalgrid", "shaded": 25}],
+         support=SP(["Take a hundred grid.", "Shade 25 squares.", "25 of 100 squares: 0.25."], ["Draw a 10 by 10 grid.", "Shade 2 columns and 5 squares."], "“Percent means out of 100.”",
+                    [{"k": "decimalgrid", "shaded": 25}])),
+]

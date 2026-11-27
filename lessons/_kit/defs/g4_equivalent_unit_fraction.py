@@ -29,8 +29,8 @@ L = dict(
     prereq=[
         dict(q=f'A unit fraction has 1 on top. Circle the unit fractions.{choices(["1/4", "3/4", "1/7", "2/5"])}', a="1/4 and 1/7",
              slide="Circle the unit fractions: 1/4, 3/4, 1/7, 2/5"),
-        dict(q=f'What fraction is shaded?{bar(6, 1, w=200, h=40, label="box")}', a="1/6", slide="What fraction is shaded?"),
-        dict(q=f'Is 1/2 the same amount as 2/4?{bars([(2, 1), (4, 2)])}{choices(["Yes", "No"])}', a="Yes", slide="Is 1/2 the same amount as 2/4?"),
+        dict(q=f'Write the fraction that is shaded.{bar(6, 1, w=260, h=56, label="box")}', a="1/6", slide="What fraction is shaded?"),
+        dict(q=f'Is 1/2 the same amount as 2/4? Circle.{bars([(2, 1), (4, 2)])}{choices(["Yes", "No"])}', a="Yes", slide="Is 1/2 the same amount as 2/4?"),
     ],
     intro=dict(
         vocab=[("unit fraction", "1 on top, like 1/2, 1/3, 1/4"), ("equivalent", "the same amount, different numbers"),
@@ -66,11 +66,11 @@ L = dict(
              notes="ASK: '1 × what = 5?' (× 5). 'So 5 × 5 = 25.' Eva's way: 'In 1/5 the bottom is 5 times the top. So in 5/25 the bottom is 5 times 5.'"),
     ],
     youdo=[
-        dict(stars=1, prompt="Use the bars. Complete 1/4 = ?/16.", svg=col(split_bars(4, 1, 4, w=360), eqm([(1, 4), "=", (None, 16)], fs=40), gap=8),
+        dict(stars=1, prompt="Use the bars. Complete.", svg=col(split_bars(4, 1, 4, w=360), eqm([(1, 4), "=", (None, 16)], fs=40), gap=8),
              a="1/4 = 4/16"),
-        dict(stars=1, prompt="Use the bars. Complete 1/5 = ?/10.", svg=col(split_bars(5, 1, 2, w=360), eqm([(1, 5), "=", (None, 10)], fs=40), gap=8),
+        dict(stars=1, prompt="Use the bars. Complete.", svg=col(split_bars(5, 1, 2, w=360), eqm([(1, 5), "=", (None, 10)], fs=40), gap=8),
              a="1/5 = 2/10"),
-        dict(stars=1, prompt="Use the number line. Complete 1/2 = ?/8.", svg=col(fline(2, split=4, w=420), eqm([(1, 2), "=", (None, 8)], fs=40), gap=6),
+        dict(stars=1, prompt="Use the number line. Complete.", svg=col(fline(2, split=4, w=420), eqm([(1, 2), "=", (None, 8)], fs=40), gap=6),
              a="1/2 = 4/8"),
         dict(stars=2, prompt="Write the missing numbers.", svg=arrows((1, 7), (None, 28), ("×", None), ("×", None), ask=False),
              a="× 4: 1/7 = 4/28"),
@@ -97,7 +97,7 @@ L["guide_src"] = "Guide D · WRM Y5 · Autumn · Block 4 · Step 1 · Find fract
 L["guide_url"] = "https://drive.google.com/file/d/1VqNd8oGaFJNofrJZfIpl1bTrlu2ResGW/view"
 L["guide"] = {
     "Title": """<h4>Lesson in one sentence</h4><p>Splitting every part of a unit fraction into more equal parts gives an equivalent fraction, and this equals multiplying the numerator and denominator by the same number: “It is the same amount, just more equal parts.”</p>
-<div class="dnm"><b>Do not miss:</b> multiply, never add. Tiny's 1/6 = 3/8 adds 2 to both; the real answer is 3/18.</div>
+<div class="dnm"><b>Do not miss:</b> multiply, never add. Tiny's 1/5 = 3/7 adds 2 to both; 1 × 3 = 3, so the real answer is 3/15.</div>
 <h4>Key model</h4><p>A fraction strip or bar split again, then a number line, then the × arrows.</p>
 <h4>Avoid</h4><p>Do not jump to the × rule before the strip shows the split. Do not use a different multiplier top and bottom.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: place value, measure, shapes, subtract.</p>""",
@@ -107,14 +107,14 @@ L["guide"] = {
 <h4>Teacher words</h4><ul><li>“Is it still the same amount? How many parts now?”</li><li>“Split each part into ___ more equal parts.”</li><li>“Multiply the numerator and the denominator by the same number.”</li><li>“Do we multiply or add? Show me on the strip.”</li></ul>
 <h4>Routine</h4><p>Read it, split the strip, count the parts, say the stem, write it, then check with × arrows.</p>""",
     "I Do": """<h4>Teaching route</h4><ol><li>Split each quarter into 2: 1/4 = 2/8.</li><li>Split the number line: 1/3 = 2/6.</li><li>Link to ×: 1/2 = 3/6, both × 3.</li></ol>
-<h4>Watch for</h4><ul><li><b>Counts all the parts as the numerator:</b> “Count only the shaded parts.”</li><li><b>Adds the same number:</b> “Show 1/6 on a strip. Is 3/8 the same amount?”</li></ul>""",
+<h4>Watch for</h4><ul><li><b>Counts all the parts as the numerator:</b> “Count only the shaded parts.”</li><li><b>Adds the same number:</b> “Show 1/5 on a strip. Is 3/7 the same amount?”</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>Partner A finds the bottom arrow, partner B finds the top arrow. Together: “Same number? Equivalent!”</p>
 <h4>Watch for</h4><ul><li><b>Different multiplier top and bottom:</b> “Same number top and bottom.”</li><li><b>Miscounts the parts on the strip:</b> count together, label each part.</li></ul>
 <h4>If stuck</h4><p>Forced choice: “Multiply or add?” Check on the strip, then explain.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Fraction strips and a times table square on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: strip split and the × same number method. Leave the ★★★ problems until the strips are secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>1/4 = 3/12 with × 3 arrows. Shows: multiplies both parts by the same number.</li><li>A fraction equivalent to 1/3 from the bars: 4/12. Shows: reads equivalence from a model.</li></ul>
-<h4>Show call</h4><p>Show Tiny's 1/6 = 3/8: “What mistake did Tiny make?” (Added 2 to both instead of multiplying.)</p>""",
+<h4>Show call</h4><p>Show Tiny's 1/5 = 3/7: “What mistake did Tiny make?” (Added 2 to both instead of multiplying.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stem</h4><p>“It is the same amount, just more equal parts. ___ is equivalent to ___.”</p><h4>Support</h4><p>Fraction strips, a fraction wall and a times table square.</p>""",
 }
@@ -235,7 +235,7 @@ for p, g in zip(L["exit"], [
 from lessons import BOX
 from defs._yb05 import intros, fit_boxes, warm_guide
 L["warm4"] = [
-    dict(q='<p class="big">4 × 6 =</p>', a="24", slide="4 × 6 = ___", strand="Multiply", when="fluency", calc=True),
+    dict(q='<p class="big">732 − 458 =</p>', a="274", slide="732 − 458 = ___", strand="Subtract", when="last term", calc=True),
     dict(q=f'A box holds 6 eggs. How many eggs are in 5 boxes?<p class="frame">{BOX} eggs</p>', a="30",
          slide="A box holds 6 eggs. How many eggs are in 5 boxes?", strand="Multiply", when="last week", calc=False),
     dict(q=f'Circle the bigger fraction.{choices(["1/3", "1/5"])}', a="1/3", slide="Which is bigger: 1/3 or 1/5?",
@@ -244,7 +244,7 @@ L["warm4"] = [
          strand="Prime numbers", when="last month", calc=False),
 ]
 L["student_intro"] = "In this lesson we will find fractions equivalent to a unit fraction. We split each part into equal smaller parts."
-warm_guide(L, ["multiply", "word problems", "compare fractions", "prime numbers"])
+warm_guide(L, ["subtract", "multiply word problems", "compare fractions", "prime numbers"])
 intros(L,
     learn="In this part we learn 3 words: unit fraction, equivalent, numerator and denominator.",
     prereq=["In this problem we find the unit fractions.", "In this problem we name the shaded fraction.",
@@ -253,9 +253,68 @@ intros(L,
          "In this problem we multiply the top and the bottom by 3."],
     wedo=["In this problem we split sixths to find a fraction equal to 1/6.", "In this problem we shade a bar to find a fraction equal to 1/3.",
           "In this problem we multiply to complete a fraction equal to 1/5.", "In this problem we use the times 5 pattern."],
-    youdo=["In this problem we use bars to complete 1/4 = ?/16.", "In this problem we use bars to complete 1/5 = ?/10.",
-           "In this problem we use a number line to complete 1/2 = ?/8.", "In this problem we find the missing numbers for 1/7.",
+    youdo=["In this problem we use bars to find a fraction equal to 1/4.", "In this problem we use bars to find a fraction equal to 1/5.",
+           "In this problem we use a number line to find a fraction equal to 1/2.", "In this problem we find the missing numbers for 1/7.",
            "In this problem we complete equivalent fractions.", "In this problem we write three fractions equal to 1/3.",
            "In this problem we find Tiny's mistake.", "In this problem we find fractions equal to 1/8."],
     exit=["In this problem we complete a fraction equal to 1/4.", "In this problem we use bars to find a fraction equal to 1/3."])
 fit_boxes(L)
+
+# ---------- QA qw5 b03 (27 Nov): tools pre-loaded with each problem's numbers + Visual / concrete support card (Tim, 25 Nov 1-3)
+FB = lambda d, k: {"k": "fractionbar", "den": d, "shaded": k}
+FL = lambda dens, marks: {"k": "fractionlines", "dens": dens, "marks": marks}
+MCT = lambda c: {"k": "multchart", "col": c}
+def SP(concrete, visual, say, tools):
+    return dict(concrete=concrete, visual=visual, say=say, tools=tools)
+def add_tools(p, tools, sup):
+    p["guide"] = _gd(tools=tools) + p["guide"] + _gd(support=sup)
+TS = dict(
+    prereq=[([FB(4, 1), FB(7, 1)], SP(["Hold up 1 fraction strip piece: 1 part.", "Sort the cards: 1 on top or not."], ["Shade 1 part of a bar for 1/4 and 1/7.", "Shade 3 parts for 3/4: not a unit fraction."], "“A unit fraction is 1 equal part.”", [FB(4, 1), FB(7, 1)])),
+            ([FB(6, 1)], SP(["Fold a paper strip into 6 equal parts.", "Color 1 part. Count all 6 parts."], ["Number every part of the bar 1 to 6.", "1 shaded out of 6: 1/6."], "“1 part out of 6 equal parts.”", [FB(6, 1)])),
+            ([FL([2, 4], ["1/2", "2/4"])], SP(["Fold a strip in half, then in half again.", "1 half covers 2 quarters."], ["Draw a halves bar over a quarters bar.", "Draw a line down from 1/2: it meets 2/4."], "“Same length, so the same amount.”", [FL([2, 4], ["1/2", "2/4"]), FB(4, 2)]))],
+    ido=[([FB(8, 2), FL([4, 8], ["1/4", "2/8"])], SP(["Fold a strip into 4. Shade 1 quarter.", "Fold each quarter in half: 8 parts.", "Count the shaded parts: 2."], ["Draw dashed lines splitting each quarter into 2.", "Write 1/4 = 2/8."], "“Same amount, just more equal parts.”", [FB(8, 2), FL([4, 8], ["1/4", "2/8"])])),
+         ([{"k": "numberline", "from": 0, "to": 1, "den": 6, "marks": ["1/3"]}, FL([3, 6], ["1/3", "2/6"])], SP(["Lay 3 third strips from 0 to 1.", "Under them lay 6 sixth strips.", "1 third is as long as 2 sixths."], ["Split each third on the line into 2 jumps.", "Count jumps from 0 to 1/3: 2 sixths."], "“1/3 and 2/6 are the same point on the line.”", [FL([3, 6], ["1/3", "2/6"]), {"k": "numberline", "from": 0, "to": 1, "den": 6}])),
+         ([FL([2, 6], ["1/2", "3/6"]), MCT(3)], SP(["Fold a strip in half. Shade 1 half.", "Fold each half into 3: 6 parts, 3 shaded."], ["Draw a halves bar. Split each half into 3.", "Shaded: 3 out of 6."], "“3 times as many parts, and 3 times as many shaded.”", [FB(6, 3), MCT(3)]))],
+    wedo=[([FB(12, 2), FL([6, 12], ["1/6", "2/12"])], SP(["Lay 1 sixth strip on top of twelfth strips.", "It covers 2 twelfths."], ["Split each sixth of the bar into 2.", "Count shaded small parts: 2 of 12."], "“Each sixth is 2 twelfths.”", [FL([6, 12], ["1/6", "2/12"]), FB(12, 2)])),
+          ([FB(9, 3), FL([3, 9], ["1/3", "3/9"])], SP(["Lay 1 third strip on ninth strips.", "It covers 3 ninths."], ["Shade small parts up to the end of the first third.", "Count: 3 of 9."], "“Shade up to the same line: 3 ninths match 1 third.”", [FL([3, 9], ["1/3", "3/9"]), FB(9, 3)])),
+          ([MCT(5), FL([5, 20], ["1/5", "4/20"])], SP(["Make 1 tower of 5 cubes.", "Make 4 towers: 20 cubes. 1 cube in each tower is red: 4 red."], ["Draw a bar in 5. Split each fifth into 4.", "Shaded: 4 of 20."], "“5 × 4 = 20, so the top is 1 × 4 = 4.”", [MCT(5), FB(20, 4)])),
+          ([MCT(5), FB(25, 5)], SP(["Make 5 towers of 5 cubes: 25 cubes.", "Color 1 tower: 5 of 25."], ["Draw a bar in 5. Split each fifth into 5.", "Shade 1 fifth: 5 of 25."], "“The bottom is 5 times the top: 5 × 5 = 25.”", [FB(25, 5), MCT(5)]))],
+    youdo=[([FB(16, 4), FL([4, 16], ["1/4", "4/16"])], SP(["Fold a strip into quarters, then each quarter into 4.", "Count the small shaded parts: 4."], ["Count the 16 small parts. Count the shaded ones: 4."], "“Each quarter is 4 sixteenths.”", [FB(16, 4)])),
+           ([FB(10, 2), FL([5, 10], ["1/5", "2/10"])], SP(["Lay 1 fifth strip on tenth strips.", "It covers 2 tenths."], ["Split each fifth into 2. Count shaded: 2 of 10."], "“1 fifth is 2 tenths.”", [FL([5, 10], ["1/5", "2/10"])])),
+           ([{"k": "numberline", "from": 0, "to": 1, "den": 8, "marks": ["1/2"]}, FL([2, 8], ["1/2", "4/8"])], SP(["Lay 8 eighth strips from 0 to 1.", "Count strips to the half way: 4."], ["Count the small jumps from 0 to 1/2: 4 eighths."], "“1 half is 4 eighths: the same point.”", [{"k": "numberline", "from": 0, "to": 1, "den": 8, "marks": ["1/2"]}])),
+           ([MCT(7), FB(28, 4)], SP(["Make 7 towers of 4 cubes: 28 cubes.", "Color 1 tower: 4 of 28."], ["Draw a bar in 7. Split each seventh into 4.", "Shade 1 seventh: 4 of 28."], "“7 × 4 = 28, so 1 × 4 = 4.”", [MCT(7), FB(28, 4)])),
+           ([MCT(6), MCT(3)], SP(["1/4: make 4 towers of 6 cubes. 1 tower is 6 of 24.", "1/9: make 9 towers of 3. 1 tower is 3 of 27."], ["Draw the × arrows. Write × 6, then × 3."], "“Same number on the top and the bottom.”", [FB(24, 6), FB(27, 3)])),
+           ([FL([3, 6, 9, 12], ["1/3"]), FB(12, 4)], SP(["Lay 1 third strip on sixths, ninths and twelfths.", "It covers 2 sixths, 3 ninths, 4 twelfths."], ["Draw the fraction wall rows: thirds, sixths, ninths, twelfths.", "Draw a line down from 1/3."], "“Split each third into 2, 3 or 4 parts.”", [FL([3, 6, 9, 12], ["1/3", "2/6", "3/9", "4/12"])])),
+           ([FL([5, 15], ["1/5", "3/15"]), FB(7, 3)], SP(["Lay 1 fifth strip next to 3 sevenths.", "They are not the same length."], ["Draw 1/5 and 3/7 bars. 3/7 is much longer.", "Split each fifth into 3: 3/15."], "“Adding changes the amount. Multiplying keeps it the same.”", [FB(5, 1), FB(7, 3), FB(15, 3)])),
+           ([MCT(8), FL([8, 16], ["1/8", "2/16"])], SP(["For each card, make towers of 8 cubes.", "2/16: 2 towers of 8 is 16. Yes."], ["Write ‘top × 8’ under each card.", "Circle the cards where it makes the bottom."], "“For 1/8 the bottom is 8 times the top.”", [MCT(8)]))],
+    exit=[([MCT(4), FL([4, 12], ["1/4", "3/12"])], SP(["Fold quarters, then each quarter into 3.", "Count: 3 of 12."], ["Split each quarter of a bar into 3.", "Shade 1 quarter: 3 of 12."], "“4 × 3 = 12, so 1 × 3 = 3.”", [FB(12, 3), MCT(4)])),
+          ([FB(12, 4), FL([3, 12], ["1/3", "4/12"])], SP(["Lay 1 third strip on twelfths.", "It covers 4 twelfths."], ["Count the shaded small parts: 4 of 12."], "“Each third is 4 twelfths.”", [FL([3, 12], ["1/3", "4/12"])]))],
+)
+for sec, lst in TS.items():
+    assert len(lst) == len(L[sec]), sec
+    for p, (tools, sup) in zip(L[sec], lst):
+        add_tools(p, tools, sup)
+L["warm4_guides"] = [
+    _gd(intro="In this box we subtract 458 from 732.", steps=["Line up the ones, tens and hundreds.", "Ones: 2 − 8, exchange 1 ten: 12 − 8 = 4.", "Tens: 2 − 5, exchange 1 hundred: 12 − 5 = 7.", "Hundreds: 6 − 4 = 2. 274."],
+        point="Exchange 1 ten for 10 ones when there are not enough ones: the number stays the same.", ell="Frame: “I exchange 1 ___ for 10 ___.”", tier2="Place value counters.",
+        watch="Writing 326 (takes the smaller digit from the bigger). Response: “Top take away bottom. Exchange.”", tools=[{"k": "column", "op": "-", "a": 732, "b": 458}],
+        support=SP(["Build 732 with place value counters.", "Exchange 1 ten for 10 ones and 1 hundred for 10 tens.", "Take away 458."], ["Draw a number line: 458 + 42 = 500, + 232 = 732.", "42 + 232 = 274."], "“Exchanging keeps the same number, just in different pieces.”",
+                   [{"k": "pvchart", "digits": 732}, {"k": "numberline", "from": 458, "to": 732, "step": 1, "open": True, "jumps": [[458, 500, "+42"], [500, 732, "+232"]]}])),
+    _gd(intro="In this box we find eggs in 5 boxes of 6.", steps=["5 boxes, 6 in each.", "5 × 6 = 30 eggs."],
+        point="Equal groups: 5 groups of 6 is 5 × 6.", ell="Frame: “5 boxes of 6 is ___ eggs.”", tier2="Draw 5 boxes with 6 dots.",
+        watch="Writing 11 (added). Response: “Is it 5 and 6, or 5 groups of 6?”", tools=[{"k": "equalgroups", "groups": 5, "each": 6, "total": 30, "item": "eggs"}],
+        support=SP(["Put 6 counters in each of 5 cups.", "Count in 6s: 6, 12, 18, 24, 30."], ["Draw a bar of 5 equal parts, 6 in each.", "5 × 6 = 30."], "“5 groups of 6 is 30.”",
+                   [{"k": "equalgroups", "groups": 5, "each": 6, "total": 30, "item": "eggs"}, {"k": "barmodel", "mode": "equal", "groups": 5, "each": 6, "total": "?", "answer": 30}])),
+    _gd(intro="In this box we compare 1/3 and 1/5.", steps=["Both have 1 part.", "Thirds are bigger parts than fifths.", "Circle 1/3."],
+        point="The whole split into 3 parts gives bigger parts than split into 5.", ell="Frame: “1/3 is bigger because ___.”", tier2="Fraction strips: thirds and fifths.",
+        watch="Circling 1/5 (5 is bigger). Response: “More parts means smaller parts.”", tools=[FL([3, 5], ["1/3", "1/5"])],
+        support=SP(["Lay 1 third strip next to 1 fifth strip.", "The third is longer."], ["Draw 2 bars the same length: one in 3, one in 5.", "Shade 1 part of each."], "“Fewer parts, so each part is bigger.”", [FB(3, 1), FB(5, 1)])),
+    _gd(intro="In this box we check if 29 is prime.", steps=["Try 2, 3, 4, 5: none go into 29 exactly.", "Only 1 × 29: prime. Yes."],
+        point="A prime number has exactly 2 factors: 1 and itself.", ell="Frame: “29 has ___ factors.”", tier2="Multiplication chart: look for 29.",
+        watch="Saying no (odd numbers are not prime?). Response: “Find a factor pair other than 1 × 29.”", tools=[{"k": "array", "rows": 1, "cols": 29}, {"k": "hundred", "shade": [29]}],
+        support=SP(["Take 29 counters.", "Try rows of 2, 3, 4, 5: always some left over.", "Only 1 row of 29 works."], ["Draw arrays for 29: only 1 by 29."], "“Only 1 row works, so 29 has only 2 factors.”",
+                   [{"k": "counters", "n": 29}, {"k": "array", "rows": 1, "cols": 29}])),
+]
+for w, g in zip(L["warm4"], L["warm4_guides"]):
+    w["guide"] = g
+

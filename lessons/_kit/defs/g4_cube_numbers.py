@@ -15,7 +15,7 @@ COL = lambda a, b: {"k": "column", "op": "×", "a": a, "b": b, "mode": "steps"}
 WARM4 = [
     calc("7 × 8 =", "56", "Multiplication facts", "fluency"),
     Wm(wq("Find the square number.") + fr("6² = {B}"), "36", "6 squared = ___", "Square numbers", "last week"),
-    calc("3,476 + 2,315 =", "5,791", "Add 4-digit numbers", "last month"),
+    calc("476 + 315 =", "791", "Add 3-digit numbers", "last month"),
     Wm(wq("Find 1/4 of 20.") + big("{B}"), "5", "1/4 of 20 = ___", "Fractions of amounts", "last term"),
 ]
 
@@ -69,12 +69,12 @@ L = dict(
         dict(stars=3, prompt="Find the missing number.", work=big("{B}³ = 1,000"), a="10 (10 × 10 × 10 = 1,000)"),
     ],
     exit=[
-        dict(wide=True, prompt="Complete.", work=fr("3 × 3 × 3 = {B}, so {B} is a cube number."), a="27; 27"),
-        dict(wide=True, prompt="3³ = 9. Circle True or False.", work=TF + fr("3³ = {B}"), a="False. 3³ = 27"),
+        dict(wide=True, prompt="Find 7³ in 2 steps. Complete.", work=frs("7 × 7 = {B}", "{B} × 7 = {B}, so {B} is a cube number."), a="49; 49 × 7 = 343; 343"),
+        dict(wide=True, prompt="4³ = 12. Circle True or False.", work=TF + fr("4³ = {B}"), a="False. 4³ = 64"),
     ],
 )
 L["student_intro"] = "In this lesson we will find cube numbers. A cube number is a number × itself × itself."
-finish_warm(L, WARM4, "Give a multiplication chart for boxes 1 and 2, a place value chart for box 3 and a bar model for box 4.")
+finish_warm(L, WARM4, "Give a multiplication chart for boxes 1 and 2, the column method on grid paper for box 3 and a bar model for box 4.")
 
 L["guide_src"] = "Guide D · WRM Y5 · Autumn · Block 3 · Step 7 · Cube numbers"
 L["guide_url"] = "https://drive.google.com/file/d/1wy_h0FdHXlyOyxqUXx_gsRUX61g2Y8_s/view"
@@ -83,7 +83,7 @@ L["guide"] = guide(
     dnm="the small 3 means 3 of the same number multiplied: 5³ = 5 × 5 × 5 = 125, never 5 × 3 = 15. Work it out in 2 steps.",
     model="Interlocking cubes built into a solid cube (layer by layer), beside a flat square: 2² = 4 is flat, 2³ = 8 is solid.",
     avoid="Powers above 3; reading n³ as “n times 3”.",
-    strands=["multiplication facts (fluency)", "square numbers (last week)", "add 4-digit numbers (last month)", "fractions of amounts (last term)"],
+    strands=["multiplication facts (fluency)", "square numbers (last week)", "add 3-digit numbers (last month)", "fractions of amounts (last term)"],
     checks=["3² = 3 × 3 = 9.", "6 × 6 = 36.", "16 × 4 = 64."],
     gate="if students read 5² as 5 × 2, stop. Build 5 × 5 squares with tiles, then say “5 squared is 5 × 5”.",
     vocab=[("cube number", "a number × itself × itself: 2 × 2 × 2 = 8"), ("cubed", "2³ means 2 × 2 × 2"), ("square", "flat: 2² = 2 × 2 = 4")],
@@ -98,7 +98,7 @@ L["guide"] = guide(
     stuck="Give interlocking cubes. Build 1 layer, count it, then stack the same layer again.",
     indep="Check every student's first ★ problem within 2 minutes. Read each problem aloud. The box problem has a grid to work on.",
     skip="Protect: build, write n³, work out in 2 steps. Leave the missing number (★★★) until the 2 steps are secure.",
-    exits=["3 × 3 × 3 = 27: 27 is a cube number.", "False: 3³ = 27."],
+    exits=["7 × 7 × 7 = 343: 343 is a cube number.", "False: 4³ = 64, not 4 × 3."],
     show="Show Kim's “1³ is 1, and 3³ is 9.” “What mistake has she made? Why is 3³ = 27?”",
     stems="“___ cubed is ___ × ___ × ___.” “___ is a cube number because ___.” “1 layer is ___. ___ layers is ___.”",
     support="Interlocking cubes, a multiplication chart, the column method for the second step.",
@@ -116,7 +116,7 @@ attach(L, {
           "Frame: “3 squared is 3 × 3 = 9.”", "Draw 3 rows of 3 squares.", "Writing 3 × 2 = 6. Response: “The small 2 means 2 threes multiplied.”",
           tools=[MCH(3)]),
         N("In this problem we multiply.", "6 rows of 6 = 36.", ["Count in 6s 6 times.", "36."], "Frame: “6 × 6 = 36.”", "Multiplication chart: the 6 column.",
-          "Writing 12. Response: “× means groups of.”", tools=[MCH(6)]),
+          "Writing 12. Response: “× means groups of.”", tools=[MCH(6), {"k": "array", "rows": 6, "cols": 6, "showTotal": True}]),
         N("In this problem we multiply a 2-digit number.", "16 × 4: 10 × 4 = 40 and 6 × 4 = 24. 40 + 24 = 64.", ["10 × 4 = 40.", "6 × 4 = 24.", "64."],
           "Frame: “16 × 4 = 64.”", "Partition 16 into 10 and 6.", "Writing 44. Response: “6 × 4 is 24.”", tools=[COL(16, 4)]),
     ],
@@ -138,16 +138,16 @@ attach(L, {
           ["5 × 5 = 25.", "25 × 5 = 125.", "Circle False."], "Frame: “Tiny is wrong because ___.”", "Build 5 × 5 × 5 in the volume tool.",
           "Circling True. Response: “What does the small 3 tell us?”", tools=[V(5)]),
         N("In this problem we choose the same as 2 cubed.", "2³ means 3 twos multiplied: 2 × 2 × 2.", ["Count the 2s: 3.", "Circle c)."],
-          "Frame: “2 cubed is 2 × 2 × 2.”", "Read each choice aloud.", "Circling a). Response: “2 × 3 is 6. 2³ is 8.”"),
+          "Frame: “2 cubed is 2 × 2 × 2.”", "Read each choice aloud.", "Circling a). Response: “2 × 3 is 6. 2³ is 8.”", tools=[V(2)]),
         N("In this problem we compare a square and a cube.", "3² = 9. 2³ = 8. 9 > 8.", ["3² = 3 × 3 = 9.", "2³ = 2 × 2 × 2 = 8.", "9 > 8."],
-          "Frame: “___ is greater than ___.”", "Draw the flat 3 × 3 and the solid 2 × 2 × 2.", "Writing < because 3 > 2 and 2 < 3. Response: “Work out both first.”"),
+          "Frame: “___ is greater than ___.”", "Draw the flat 3 × 3 and the solid 2 × 2 × 2.", "Writing < because 3 > 2 and 2 < 3. Response: “Work out both first.”", tools=[V(2), {"k": "array", "rows": 3, "cols": 3, "showTotal": True}]),
     ],
     "youdo": [
         N("In this problem we count layers.", "1 layer is 3 × 3 = 9. 3 layers: 9 × 3 = 27.", ["Count the top layer: 9.", "3 layers: 27."],
           "Frame: “1 layer is ___. 3 layers is ___.”", "Cover all but the top layer.", "Counting only the faces you see. Response: “Count 1 whole layer.”",
           tell="“1 layer first, then the layers.”", tools=[V(3)]),
         N("In this problem we find 1 cubed.", "1 × 1 × 1 = 1. 1 small cube is a cube, so 1 is a cube number.", ["1 × 1 = 1.", "1 × 1 = 1."],
-          "Frame: “1 cubed is 1.”", "Hold up 1 cube.", "Writing 3. Response: “1 × 1 × 1. Multiply, do not add.”", tell="“Multiply, do not add.”"),
+          "Frame: “1 cubed is 1.”", "Hold up 1 cube.", "Writing 3. Response: “1 × 1 × 1. Multiply, do not add.”", tell="“Multiply, do not add.”", tools=[V(1)]),
         N("In this problem we find 5 cubed in steps.", "5 × 5 = 25. 25 × 5 = 125.", ["5 × 5 = 25.", "25 × 5 = 125.", "5³ = 125."],
           "Frame: “5 cubed is ___.”", "Count in 25s 5 times.", "Writing 15. Response: “Is it 5 × 3? Look at the steps.”", tell="“Use your first answer in the next step.”",
           tools=[MCH(5)]),
@@ -156,21 +156,84 @@ attach(L, {
           tools=[COL(36, 6)]),
         N("In this problem we circle all the cube numbers.", "8 = 2 × 2 × 2 and 27 = 3 × 3 × 3. 9 and 36 are square numbers.", ["Test 1³, 2³, 3³ ...", "Circle 8 and 27."],
           "Frame: “___ is a cube number because ___.”", "List 1, 8, 27, 64.", "Circling 9. Response: “9 is 3 × 3. Is there a third 3?”",
-          tell="“Make a list of cube numbers first.”"),
+          tell="“Make a list of cube numbers first.”", tools=[V(2), V(3)]),
         N("In this problem we count cubes in a box.", "1 layer: 5 × 5 = 25. 5 layers: 25 × 5 = 125.", ["1 layer: 25.", "5 layers: 25 × 5 = 125."],
           "Point to “layer”. Frame: “The box has ___ small cubes.”", "Draw 1 layer on the grid.", "Writing 15 (5 × 3). Response: “How many in 1 layer?”",
           tell="“1 layer, then all the layers.”", tools=[V(5)]),
         N("In this problem we check Kim's answers.", "1³ = 1 × 1 × 1 = 1 is right. 3³ = 3 × 3 × 3 = 27, not 9.", ["Check 1³: 1.", "Check 3³: 27.", "Circle False."],
           "Frame: “Kim is wrong because ___.”", "Build 3 × 3 × 3 with cubes.", "Circling True. Response: “9 is 3 × 3. Cubed needs 1 more × 3.”",
-          tell="“Check both numbers.”", reveals="Separates square and cube."),
+          tell="“Check both numbers.”", reveals="Separates square and cube.", tools=[V(3)]),
         N("In this problem we find the missing number.", "10 × 10 = 100. 100 × 10 = 1,000. So 10³ = 1,000.", ["Try 10.", "10 × 10 × 10 = 1,000."],
           "Frame: “___ cubed is 1,000.”", "List cube numbers: 1, 8, 27 ... try 10.", "Writing 100. Response: “Test it: 100 × 100 × 100 is too big.”",
-          tell="“Guess, then check.”", reveals="Works backwards from a cube number."),
+          tell="“Guess, then check.”", reveals="Works backwards from a cube number.", tools=[V(10)]),
     ],
     "exit": [
-        N("In this problem we use the stem.", "3 × 3 × 3 = 27, so 27 is a cube number.", ["3 × 3 = 9.", "9 × 3 = 27."], "Read the stem aloud.",
-          "Read aloud; no prompting.", "Writing 9. Note it.", reveals="Uses the stem; works out n × n × n."),
-        N("In this problem we check a cube.", "3³ = 3 × 3 × 3 = 27, so 3³ = 9 is false.", ["Circle False.", "Write 27."], "Read the question aloud.",
-          "Read aloud.", "Circling True. Note it.", reveals="Guards against “cubed = × 3”."),
+        N("In this problem we find 7 cubed and use the stem.", "7 × 7 = 49 is 1 layer; 7 layers: 49 × 7 = 343, so 343 is a cube number.", ["7 × 7 = 49.", "49 × 7 = 343."], "Read the stem aloud.",
+          "Read aloud; no prompting.", "Writing 49 or 21. Note it.", reveals="Uses the stem; works out n × n × n.", tools=[COL(49, 7)]),
+        N("In this problem we check a cube.", "4³ = 4 × 4 × 4 = 64, so 4³ = 12 (4 × 3) is false.", ["Circle False.", "Write 64."], "Read the question aloud.",
+          "Read aloud.", "Circling True. Note it.", reveals="Guards against “cubed = × 3”.", tools=[V(4)]),
     ],
 })
+
+
+from lessons import _gd
+
+
+def sup(c, v, say, tools):
+    return dict(concrete=c, visual=v, say=say, tools=tools)
+
+
+CUBES = "Give interlocking cubes."
+SUP = {
+    "prereq": [
+        sup(["Make 3 rows of 3 tiles: a flat square.", "Count the tiles: 9."], ["Draw a 3 by 3 square on grid paper."], "“3 squared is 3 rows of 3.”", [{"k": "array", "rows": 3, "cols": 3, "showTotal": True}]),
+        sup(["Make 6 rows of 6 counters.", "Count in 6s down the rows."], ["Draw a 6 by 6 array."], "“6 rows of 6 is 36.”", [{"k": "array", "rows": 6, "cols": 6, "showTotal": True}]),
+        sup(["Place value counters: 4 rows of 16 (1 ten and 6 ones).", "4 tens is 40, 24 ones is 24."], ["Area model: 10 and 6 across, 4 down: 40 + 24."], "“Split 16 into 10 and 6.”", [{"k": "array", "rows": 4, "cols": 16, "split": 10, "showTotal": True}]),
+    ],
+    "ido": [
+        sup([CUBES, "Try to make a cube with 6: it is flat.", "Add 2 more: 2 long, 2 wide, 2 high."], ["Draw the 2 × 2 layer twice, one on top of the other."], "“A cube has the same length, width and height.”", [V(2)]),
+        sup([CUBES, "Build 1 layer of 4 rows of 4: 16.", "Stack 4 layers: 16, 32, 48, 64."], ["Draw 4 squares of 16, one per layer, and add."], "“Each layer is 4 × 4. There are 4 layers.”", [V(4)]),
+        sup(["Base 10: 1 layer is 8 × 8 = 64 cubes (6 tens 4 ones).", "8 layers: 64 × 8 with place value counters."], ["Area model 60 + 4 by 8: 480 + 32 = 512."], "“1 layer is 64. 8 layers is 64 × 8.”", [V(8), COL(64, 8)]),
+    ],
+    "wedo": [
+        sup([CUBES, "Build 3 × 3 = 9 in one layer.", "Stack 3 layers: 9, 18, 27."], ["Draw 3 squares of 9 dots; add them."], "“1 layer is 9; 3 layers is 27.”", [V(3)]),
+        sup(["Make 5 × 3 with 3 rows of 5 counters: 15 (flat, only 2 numbers).", "Build 5 × 5 × 5 in the tool: 125."], ["Draw 5 layers of 25."], "“The small 3 means three 5s multiplied.”", [V(5)]),
+        sup([CUBES, "Build 2 × 2 × 2: count 8.", "Check each choice: only 2 × 2 × 2 makes 8."], ["Draw the 2 by 2 square twice."], "“Count the 2s: there are 3 of them.”", [V(2)]),
+        sup(["Build 3 × 3 flat (9 tiles) and 2 × 2 × 2 solid (8 cubes).", "Line them up and count."], ["Draw both; write 9 and 8 under them."], "“Work out both numbers, then compare.”", [V(2), {"k": "array", "rows": 3, "cols": 3, "showTotal": True}]),
+    ],
+    "youdo": [
+        sup([CUBES, "Build the top layer: 9.", "Add 2 more layers: 27."], ["Shade 1 layer on the picture; write 9 beside each layer."], "“Count 1 whole layer first.”", [V(3)]),
+        sup(["Hold up 1 cube: 1 long, 1 wide, 1 high."], ["Draw 1 square."], "“1 × 1 × 1 is still 1.”", [V(1)]),
+        sup([CUBES, "1 layer of 5 rows of 5: 25.", "5 layers: 25, 50, 75, 100, 125."], ["Count in 25s on a number line 5 times."], "“1 layer is 25; 5 layers.”", [V(5), {"k": "numberline", "from": 0, "to": 125, "step": 25}]),
+        sup(["1 layer: 6 × 6 = 36 counters.", "6 layers: 36 × 6 with place value counters."], ["Area model 30 + 6 by 6: 180 + 36 = 216."], "“1 layer is 36. 6 layers.”", [V(6), COL(36, 6)]),
+        sup([CUBES, "Try to build a cube with 8, 9, 27, 36 cubes."], ["List 1³ = 1, 2³ = 8, 3³ = 27, 4³ = 64."], "“Only 8 and 27 make solid cubes.”", [V(2), V(3)]),
+        sup([CUBES, "Build 1 layer of 5 by 5.", "Stack 5 layers; count in 25s."], ["Draw 1 layer as a 5 by 5 grid; write 25 five times."], "“25 in a layer, 5 layers.”", [V(5)]),
+        sup([CUBES, "Build 3 × 3 (flat): 9.", "Add 2 more layers: 27."], ["Draw the 3 by 3 square, then 3 layers."], "“9 is only 1 layer.”", [V(3)]),
+        sup(["Try 10: 1 layer is 10 × 10 = 100 (a hundred square).", "10 layers: 1,000."], ["Draw 10 hundred squares stacked."], "“10 layers of 100 is 1,000.”", [V(10)]),
+    ],
+    "exit": [
+        sup([CUBES, "1 layer 7 × 7 = 49.", "7 layers: 49 × 7."], ["Area model 40 + 9 by 7: 280 + 63 = 343."], "“1 layer is 49; 7 layers.”", [V(7), COL(49, 7)]),
+        sup([CUBES, "Build 4 × 4 × 4: count 64.", "Compare with 4 × 3 = 12 counters."], ["Draw 4 layers of 16."], "“Cubed is not × 3.”", [V(4)]),
+    ],
+}
+for sec, lst in SUP.items():
+    assert len(lst) == len(L[sec]), (sec, len(lst))
+    for p, sp in zip(L[sec], lst):
+        p["guide"] = gd(**{**p["guide"].kw, "support": sp})
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we multiply 7 × 8.", steps=["Think 7 × 4 = 28.", "Double it: 56."], point="8 groups of 7 is 2 lots of 4 groups of 7.",
+        ell="Frame: “7 × 8 = 56.”", tier2="Multiplication chart: row 7, column 8.", watch="Writing 54. Response: “Double 28.”", tools=[{"k": "multchart", "hit": [7, 8]}],
+        support=sup(["7 rows of 8 counters; split after 4 columns."], ["Draw a 7 by 8 array split in half."], "“28 and 28 is 56.”", [{"k": "array", "rows": 7, "cols": 8, "split": 4, "showTotal": True}])),
+    _gd(intro="In this box we find 6 squared.", steps=["6² means 6 × 6.", "6 × 6 = 36."], point="A square number makes a square: 6 rows of 6.",
+        ell="Frame: “6 squared is 36.”", tier2="Multiplication chart: the 6 column.", watch="Writing 12 (6 × 2). Response: “The small 2 means two 6s multiplied.”", tools=[MCH(6)],
+        support=sup(["Make a 6 by 6 square of tiles; count them."], ["Draw a 6 by 6 square on grid paper."], "“6 rows of 6 is 36.”", [{"k": "array", "rows": 6, "cols": 6, "showTotal": True}])),
+    _gd(intro="In this box we add 476 + 315.", steps=["Ones: 6 + 5 = 11: write 1, exchange 1 ten.", "Tens: 7 + 1 + 1 = 9.", "Hundreds: 4 + 3 = 7. Answer 791."],
+        point="10 ones make 1 ten, so we exchange them into the tens column.", ell="Frame: “476 plus 315 is 791.”", tier2="Place value counters.",
+        watch="Writing 781 (lost exchange). Response: “Where did the ten go?”", tools=[{"k": "column", "op": "+", "a": 476, "b": 315}],
+        support=sup(["Show 476 and 315 with place value counters.", "Join the ones: 11 ones; exchange 10 ones for 1 ten."], ["Bar model: parts 476 and 315, whole ?"], "“10 ones make 1 ten.”", [{"k": "pvchart", "digits": 791}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [476, 315], "answer": 791}])),
+    _gd(intro="In this box we find one quarter of 20.", steps=["Share 20 into 4 equal groups.", "1 group is 5."], point="One quarter is 1 of 4 equal parts, so we divide by 4.",
+        ell="Frame: “One quarter of 20 is 5.”", tier2="Share 20 counters into 4 cups.", watch="Writing 16 or 80. Response: “Share into 4 equal parts.”",
+        tools=[{"k": "barmodel", "mode": "share", "total": 20, "groups": 4, "each": "?", "answer": 5}],
+        support=sup(["Share 20 counters into 4 cups, one at a time.", "Count 1 cup: 5."], ["Bar model of 20 split into 4 equal parts."], "“4 equal parts; 1 part is a quarter.”", [{"k": "barmodel", "mode": "share", "total": 20, "groups": 4, "each": "?", "answer": 5}, {"k": "fractionbar", "den": 4, "shaded": 1}])),
+]

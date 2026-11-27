@@ -23,7 +23,7 @@ WARM4 = [
     calc("7 × 8 =", "56", "Multiplication", "fluency"),
     Wm(big("1 hour = {B} minutes"), "60", "1 hour = ___ minutes", "Time", "last week"),
     Wm(big("Perimeter of a 6 cm by 4 cm rectangle = {B} cm"), "20", "Perimeter of a 6 cm by 4 cm rectangle = ___ cm", "Perimeter", "last month"),
-    calc("4,215 − 1,830 =", "2,385", "Subtraction", "last term"),
+    calc("615 − 238 =", "377", "Subtraction", "last term"),
 ]
 
 L = dict(
@@ -81,8 +81,8 @@ L = dict(
              a="3, 2, 1, 0, −1, −2: she ends at −2. She owes QR 2."),
     ],
     exit=[
-        dict(wide=True, prompt="Write the missing numbers.", svg=track([2, 1, None, None, -2]), a="0, −1"),
-        dict(wide=True, prompt="Continue the count.", svg=track([-6, -7, -8, -9, None]), a="−10"),
+        dict(wide=True, prompt="Write the missing numbers.", svg=track([1, 0, None, None, -3]), a="−1, −2"),
+        dict(wide=True, prompt="Count on. Write the missing numbers.", svg=track([-3, None, -1, 0, None]), a="−2, 1"),
     ],
 )
 L["student_intro"] = "In this lesson we will count forwards and backwards through zero in 1s."
@@ -111,7 +111,7 @@ L["guide"] = guide(
     stuck="Count together landing on 0, then let them take one step at a time.",
     indep="Check every student's first ★ problem within 2 minutes. Number lines on the table.",
     skip="Protect: count through 0 both ways without skipping 0. Leave the money problem (★★★) until counting is secure.",
-    exits=["2, 1, 0, −1, −2: counts down through 0.", "−9, −10: extends a negative count."],
+    exits=["1, 0, −1, −2, −3: counts down through 0.", "−3, −2, −1, 0, 1: counts up through 0."],
     show="Show Jack's count “4, 3, 2, 1, −1, −2”. “What mistake has Jack made?” (He skipped 0.)",
     stems="“One less than ___ is ___.” “After 0 comes −1.” “The numbers are getting greater / smaller.”",
     support="Number line −10 to 10, a thermometer, a number track, mini whiteboards.",
@@ -173,10 +173,96 @@ attach(L, {
           "Number line in riyals.", "Saying 2. Response: “Did you cross 0?”", tell="“Show the jumps on the grid.”", reveals="Applies negatives to money. Skip if overloaded.", tools=[NL(-3, 4, back(3, 5))]),
     ],
     "exit": [
-        N("In this problem we count back through 0.", "2, 1, 0, −1, −2.", ["Count back.", "Write 0 and −1."], "Read the problem aloud.", "Allow a number line.",
-          "Skipping 0. Note it for tomorrow.", reveals="0, −1. Counts down through zero."),
-        N("In this problem we continue the count.", "−6, −7, −8, −9, −10.", ["Going down.", "Write −10."], "Read the problem aloud.", "Allow a number line.",
-          "Writing −8. Note it for tomorrow.", reveals="−10. Extends a negative count."),
+        N("In this problem we count back through 0.", "1, 0, −1, −2, −3: after 0 going down comes −1.", ["Count back from 1.", "Write −1 and −2."], "Read the problem aloud.", "Allow a number line.",
+          "Writing 1, 2 after 0. Note it for tomorrow.", reveals="−1, −2. Counts down through zero.", tools=[NL(-4, 2)]),
+        N("In this problem we count on through 0.", "−3, −2, −1, 0, 1: counting on, the numbers get greater.", ["Count on from −3.", "Write −2 and 1."], "Read the problem aloud.", "Allow a number line.",
+          "Writing −4 or skipping 0. Note it for tomorrow.", reveals="−2, 1. Counts up through zero.", tools=[NL(-4, 2)]),
     ],
 })
+from lessons import _gd
+
+
+def sup(c, v, say, tools):
+    return dict(concrete=c, visual=v, say=say, tools=tools)
+
+
+def NT(a, b, **k):
+    return {"k": "numbertrack", "from": a, "to": b, **k}
+
+
+SUP = {
+    "prereq": [
+        sup(["Make a track of 5 cards: 5, 4, 3, 2 and a blank card.", "Step a finger back one card at a time, saying each number.", "1 less than 2 is 1: write it."],
+            ["Draw 5 dots. Cross one out at a time: 5, 4, 3, 2, 1."], "“Each step back is 1 less.”", [NT(5, 1, hide=[1])]),
+        sup(["Make a tower of 6 cubes and a tower of 2 cubes.", "Stand them side by side.", "The shorter tower is the smaller number."],
+            ["Mark 2 and 6 on a number line.", "The number further left is smaller."], "“Which tower is shorter? That number is smaller.”", [NL(0, 8, marks=[2, 6])]),
+        sup(["Put 1 counter on the table.", "Take 1 away.", "How many are left? None: 0."], ["Number line 0 to 5: start at 1, jump back 1, land on 0."],
+            "“1 take away 1 leaves nothing. Nothing is 0.”", [{"k": "counters", "n": 1}, NL(0, 5, back(1, 1))]),
+    ],
+    "ido": [
+        sup(["Lay a floor number line −5 to 5 with tape.", "A student stands on 3 and steps back 1 each time, saying the number.", "Stop on 0, then keep going: −1, −2, −3."],
+            ["Draw the line −5 to 5.", "Draw a jump back for each step from 3 to −3.", "Count the jumps: 6."], "“0 is a number. We land on it. Then the numbers are negative.”", [NL(-5, 5, back(3, 6))]),
+        sup(["Use a real or paper thermometer with a clip at 2 °C.", "Move the clip down 1 mark for each degree: 1, 0, −1, −2.", "Count 4 moves."],
+            ["Draw a vertical line from 3 to −3.", "Draw 4 jumps down from 2.", "Write where you land: −2."], "“Colder means the number goes down. Below 0 the temperature is negative.”", [NL(-6, 6, back(2, 4))]),
+    ],
+    "wedo": [
+        sup(["Number cards 3 to −3 in a row, face up.", "Point and say 2, 1, then find the next card: 0, −1."], ["Draw the number line −3 to 3 under the track.", "Match each box to a mark."],
+            "“1 less than 1 is 0. 1 less than 0 is −1.”", [NT(2, -3, hide=[0, -1])]),
+        sup(["Floor number line: start on −4 and step right.", "Say each number: −4, −3, −2, −1, 0, 1, 2."], ["Draw jumps forward from −4 to 2 on a line.", "Write each landing number."],
+            "“Counting on we move right. The numbers get greater.”", [NL(-5, 3, on(-4, 6))]),
+        sup(["Act out Jack's count on the floor line: 3, 2, 1, then jump to −1.", "Did he stand on 0?"], ["Draw jumps back from 3 on a line.", "Circle the mark Jack missed: 0."],
+            "“Every step back is 1. From 1 back 1 is 0, so Jack skipped a number.”", [NL(-3, 4, back(3, 5))]),
+        sup(["Hold a ruler up and down, with sticky notes 2 to −4.", "Slide a finger down 1 note at a time: 2, 1, 0, −1, −2."], ["Draw the vertical line.", "Up is greater, down is less."],
+            "“A vertical line works like a thermometer: greater at the top.”", [NL(-4, 2)]),
+    ],
+    "youdo": [
+        sup(["Cards 3 to −2 in a row; turn two face down.", "Say the count and turn each card over to check."], ["Draw a number line 3 to −2 and write the missing marks."],
+            "“After 1 comes 0, then −1.”", [NT(3, -2, hide=[0, -1])]),
+        sup(["Floor line: start on 0 and step left, counting −1, −2, −3, −4."], ["Number the marks left of 0: −1, −2, −3, −4.", "Find the empty boxes."],
+            "“Left of 0 each step is 1 less: the numbers are negative.”", [NL(-5, 3, marks=[{"at": -1, "show": "?"}, {"at": -4, "show": "?"}])]),
+        sup(["Floor line: start on −5 and step right 1 each time."], ["Draw jumps forward from −5 to 0 and write each number."],
+            "“Counting on, −4 then −3: the numbers get closer to 0.”", [NL(-5, 1, on(-5, 5))]),
+        sup(["Cards −6 to −11 in order; step along saying each one."], ["Draw jumps back from −6 to −11 on a line."],
+            "“The numbers go down by 1. 1 less than −9 is −10.”", [NL(-12, -5, back(-6, 5))]),
+        sup(["Paper thermometer with a clip on 1 °C.", "Move the clip down 5 marks, counting each move."], ["Draw a line 2 to −5 and 5 jumps down from 1."],
+            "“5 degrees colder is 5 steps down.”", [NL(-6, 6, back(1, 5))]),
+        sup(["Floor line: stand on 4 and take 6 steps back, counting the steps."], ["Draw 6 jumps back from 4.", "Land on −2."],
+            "“Count the jumps, not the marks.”", [NL(-4, 5, back(4, 6))]),
+        sup(["Floor line: test each sentence by standing and stepping.", "1 less than −3: step left from −3."], ["Mark −3, −4 and −5 on a line; count jumps from −5 to 0."],
+            "“Less means move left on the line.”", [NL(-6, 6, marks=[-4, -5])]),
+        sup(["Give 3 riyal coins, then pay 5: she pays 3 and still needs 2 more.", "Write −2 for the 2 she owes."], ["Draw 5 jumps back from 3 on a line: land on −2."],
+            "“Below 0 means she owes money.”", [NL(-3, 4, back(3, 5)), {"k": "coins", "bills": [1, 1, 1]}]),
+    ],
+    "exit": [
+        sup(["Cards 1 to −3; turn two face down; count back to check."], ["Draw jumps back from 1 to −3."], "“After 0 comes −1.”", [NL(-4, 2, back(1, 4))]),
+        sup(["Floor line: step right from −3 to 1."], ["Draw jumps forward from −3 to 1."], "“Counting on, we cross 0 to 1.”", [NL(-4, 2, on(-3, 4))]),
+    ],
+}
+for sec, lst in SUP.items():
+    assert len(lst) == len(L[sec]), (sec, len(lst))
+    for p, sp in zip(L[sec], lst):
+        p["guide"] = gd(**{**p["guide"].kw, "support": sp})
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we multiply 7 × 8.", steps=["Think 7 × 8 as 8 groups of 7.", "Use a fact you know: 7 × 4 = 28.", "Double it: 56."],
+        point="7 × 8 is double 7 × 4, because 8 groups is 2 lots of 4 groups.", ell="Frame: “7 times 8 is 56.”", tier2="Use the multiplication chart: row 7, column 8.",
+        watch="Writing 54 or 48. Response: “Double 28.”", tools=[{"k": "multchart", "hit": [7, 8]}, {"k": "array", "rows": 7, "cols": 8, "split": 4}],
+        support=sup(["Make 8 rows of 7 counters.", "Split into 2 groups of 4 rows: 28 and 28."], ["Draw a 7 by 8 array split after 4 columns."], "“Two 28s make 56.”",
+                    [{"k": "array", "rows": 7, "cols": 8, "split": 4, "showTotal": True}])),
+    _gd(intro="In this box we remember how many minutes are in 1 hour.", steps=["Look at a clock.", "The minute hand goes all the way round once.", "That is 60 minutes."],
+        point="The minute hand goes round once in 1 hour, passing 60 minute marks.", ell="Frame: “1 hour is 60 minutes.”", tier2="Count the 5s around a clock: 5, 10 ... 60.",
+        watch="Writing 100. Response: “Count the minute marks.”", tools=[{"k": "clock", "time": "8:00", "to": "9:00"}],
+        support=sup(["Move the minute hand of a geared clock from 8:00 to 9:00.", "Count in 5s at each number."], ["Draw a clock face and write 5, 10, ... 60 around it."],
+                    "“From 8 o'clock to 9 o'clock is 1 hour: 60 minutes.”", [{"k": "clock", "time": "8:00", "to": "9:00"}])),
+    _gd(intro="In this box we find the perimeter of a rectangle.", steps=["Sketch the rectangle: 6 cm and 4 cm.", "Label all 4 sides: 6, 4, 6, 4.", "Add: 6 + 4 + 6 + 4 = 20."],
+        point="Perimeter is the distance all the way round, so we add all 4 sides, not only 2.", ell="Frame: “The perimeter is 20 cm.”", tier2="Trace round the rectangle with a finger, saying each side.",
+        watch="Writing 10 (only 2 sides) or 24 (area). Response: “Go all the way round.”", tools=[{"k": "grid", "cols": 8, "rows": 6}],
+        support=sup(["Make the rectangle with straws: two 6 cm and two 4 cm.", "Lay the straws end to end along a ruler: 20 cm."], ["Draw the rectangle on cm grid paper; count the edge lengths."],
+                    "“Perimeter is the length of the edge all the way round.”", [{"k": "grid", "cols": 8, "rows": 6}, {"k": "ruler", "unit": "cm", "length": 20, "start": 0, "end": 20}])),
+    _gd(intro="In this box we subtract 615 − 238.", steps=["Write 615 above 238, ones under ones.", "Ones: 5 − 8 needs an exchange: 15 − 8 = 7.", "Tens: 0 − 3 needs an exchange: 10 − 3 = 7.", "Hundreds: 5 − 2 = 3. Answer 377."],
+        point="When a column has too few, we exchange 1 from the next column for 10, so the value stays 615.", ell="Frame: “615 minus 238 is 377.”", tier2="Use place value counters and exchange.",
+        watch="Taking the smaller digit from the bigger (5 − 8 as 8 − 5). Response: “Top minus bottom. Exchange.”", tools=[{"k": "column", "op": "-", "a": 615, "b": 238}],
+        support=sup(["Show 615 with place value counters.", "Take away 238, exchanging 1 hundred for 10 tens and 1 ten for 10 ones."], ["Bar model: 615 whole, 238 one part, ? the other part."],
+                    "“We exchange, we do not change the number: 615 is still 615.”", [{"k": "pvchart", "digits": 615}, {"k": "barmodel", "mode": "partwhole", "whole": 615, "parts": [238, "?"], "answer": 377}])),
+]
 finish(L)
