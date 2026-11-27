@@ -289,3 +289,79 @@ L["warm4_guides"] = [
                      tools=[{"k": "pvchart", "cols": ["H", "T", "O", "t"], "digits": 4.7}, {"k": "pvchart", "cols": ["H", "T", "O", "t"], "digits": 470}])),
 ]
 for w, g in zip(L["warm4"], L["warm4_guides"]): w["guide"] = g
+
+# ---------- best tools (G5 wave, 27 Nov; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------
+# fractionbar paperfold equalgroups barmodel (lesson order); word problems: barbuilder (planned) then barmodel. Support: (concrete_tool, visual_tool).
+from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
+_sb(L, {
+    "warm": [
+        [{"k": "multchart", "col": 7}, {"k": "array", "rows": 8, "cols": 7, "showTotal": True}, {"k": "areamodel", "mode": "divide", "a": "?", "b": 7, "area": 56, "answer": 8}],
+        [{"k": "fractionbar", "den": 5, "shaded": 2, "bars": 1}, {"k": "mixedfrac", "num": 6, "den": 5}, {"k": "fractionstrips", "dens": [1, 5], "shade": {"5": 2}}],
+        [{"k": "functionmachine", "input": 4, "rules": ["× 3", "+ 2"], "output": "?", "answer": 14}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [4, 4, 4, 2], "answer": 14}, {"k": "ruletable", "rule": "× 3 + 2", "inputs": [4, 5, 6, 7]}],
+        [{"k": "pvchart", "cols": ["H", "T", "O", "t"], "digits": 4.7}, {"k": "numberline", "from": 4, "to": 5, "step": 0.1, "decimals": 1, "labels": "ends", "marks": [4.7]}, {"k": "base10", "a": "4.7", "op": "show", "whole": "flat"}],
+    ],
+    "prereq": [
+        [{"k": "equalgroups", "groups": 3, "each": 2, "total": 6}, {"k": "array", "rows": 3, "cols": 2, "showTotal": True}, {"k": "sharemat", "total": 6, "groups": 3, "mode": "share"}],
+        [{"k": "fractionbar", "den": 7, "shaded": 6}, {"k": "paperfold", "shape": "strip", "parts": 7, "shade": 6}, {"k": "equalgroups", "groups": 2, "each": 3, "total": 6, "item": "7ths"}],
+        [{"k": "fractionbar", "den": 5, "shaded": 3}, {"k": "paperfold", "shape": "strip", "parts": 5, "shade": 3}, {"k": "fractionstrips", "dens": [1, 5], "shade": {"5": 3}}],
+    ],
+    "ido": [
+        [{"k": "fractionbar", "den": 7, "shaded": 6}, {"k": "paperfold", "shape": "strip", "parts": 7, "shade": 6}, {"k": "equalgroups", "groups": 2, "each": 3, "total": 6, "item": "7ths"}],
+        [{"k": "fractionbar", "den": 27, "shaded": 1}, {"k": "fractionstrips", "dens": [1, 9, 27], "shade": {"27": 1, "9": 1}}],
+    ],
+    "wedo": [
+        [{"k": "fractionbar", "den": 10, "shaded": 9}, {"k": "paperfold", "shape": "strip", "parts": 10, "shade": 9}, {"k": "equalgroups", "groups": 3, "each": 3, "total": 9, "item": "10ths"}],
+        [{"k": "fractionbar", "den": 16, "shaded": 8}, {"k": "fractionstrips", "dens": [1, 4, 16], "shade": {"16": 8, "4": 2}}],
+        [{"k": "fractionbar", "den": 8, "shaded": 1}, {"k": "paperfold", "shape": "strip", "parts": 8, "shade": 1}, {"k": "fractionstrips", "dens": [1, 4, 8], "shade": {"8": 1, "4": 1}}],
+    ],
+    "youdo": [
+        [{"k": "fractionbar", "den": 5, "shaded": 4}, {"k": "paperfold", "shape": "strip", "parts": 5, "shade": 4}, {"k": "equalgroups", "groups": 2, "each": 2, "total": 4, "item": "5ths"}],
+        [{"k": "fractionbar", "den": 11, "shaded": 6}, {"k": "paperfold", "shape": "strip", "parts": 11, "shade": 6}, {"k": "equalgroups", "groups": 3, "each": 2, "total": 6, "item": "11ths"}],
+        [{"k": "fractionbar", "den": 13, "shaded": 12, "bars": 1}, {"k": "multchart", "hit": [3, 4]}, {"k": "fractionstrips", "dens": [1, 13, 17], "shade": {"13": 12, "17": 10}}],
+        [{"k": "fractionbar", "den": 10, "shaded": 1}, {"k": "paperfold", "shape": "strip", "parts": 10, "shade": 1}, {"k": "fractionstrips", "dens": [1, 10, 27], "shade": {"10": 1, "27": 1}}],
+        [{"k": "fractionbar", "den": 9, "shaded": 8}, {"k": "paperfold", "shape": "strip", "parts": 9, "shade": 8}, {"k": "equalgroups", "groups": 2, "each": 4, "total": 8, "item": "9ths"}],
+        [{"k": "fractionbar", "den": 12, "shaded": 8}, {"k": "paperfold", "shape": "strip", "parts": 12, "shade": 8}, {"k": "fractionstrips", "dens": [1, 6, 7, 12], "shade": {"12": 8, "7": 6, "6": 1}}],
+        [{"k": "barbuilder", "target": {"mode": "share", "total": "6/10", "groups": 3, "each": "?", "k": "barmodel"}}, {"k": "barmodel", "mode": "share", "total": "6/10", "groups": 3, "each": "?"}, {"k": "fractionbar", "den": 9, "shaded": 5, "bars": 1}],
+        [{"k": "barbuilder", "target": {"mode": "share", "total": "6/10", "groups": 3, "each": "?", "answer": "2/10", "k": "barmodel"}}, {"k": "barmodel", "mode": "share", "total": "6/10", "groups": 3, "each": "?", "answer": "2/10"}, {"k": "fractionbar", "den": 27, "shaded": 5}],
+    ],
+    "exit": [
+        [{"k": "fractionbar", "den": 7, "shaded": 6}, {"k": "paperfold", "shape": "strip", "parts": 7, "shade": 6}, {"k": "equalgroups", "groups": 3, "each": 2, "total": 6, "item": "7ths"}],
+        [{"k": "fractionbar", "den": 27, "shaded": 1}, {"k": "fractionstrips", "dens": [1, 9, 27], "shade": {"27": 1, "9": 1}}],
+    ],
+})
+_sst(L, {
+    "warm": [
+        ({"k": "counters", "n": 56, "rows": 7}, {"k": "array", "rows": 8, "cols": 7, "showTotal": True}),
+        ({"k": "pvchart", "digits": "5", "cols": ["O"]}, {"k": "numberline", "from": 0, "to": 2, "den": 5, "jumps": [[0, 0.4, ""], [0.4, 0.8, ""], [0.8, 1.2, ""]]}),
+        ({"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [4, 4, 4, 2], "answer": 14}, {"k": "functionmachine", "input": 4, "rules": ["× 3", "+ 2"], "output": "?", "answer": 14}),
+        ({"k": "pvchart", "cols": ["H", "T", "O", "t"], "digits": 4.7}, {"k": "numberline", "from": 4, "to": 5, "step": 0.1, "decimals": 1, "labels": "ends", "marks": [4.7]}),
+    ],
+    "prereq": [
+        ({"k": "sharemat", "total": 6, "groups": 3, "mode": "share"}, {"k": "equalgroups", "groups": 3, "each": 2, "total": 6}),
+        ({"k": "fractionstrips", "dens": [1, 7], "shade": {"7": 6}}, {"k": "fractionbar", "den": 7, "shaded": 6, "bars": 1}),
+        ({"k": "fractionstrips", "dens": [1, 5], "shade": {"5": 3}}, {"k": "fractionbar", "den": 5, "shaded": 3, "bars": 1}),
+    ],
+    "ido": [
+        ({"k": "fractionstrips", "dens": [1, 7], "shade": {"7": 6}}, {"k": "fractionbar", "den": 7, "shaded": 6, "bars": 1}),
+        ({"k": "paperfold", "shape": "strip", "parts": 9, "shade": 1}, {"k": "fractionbar", "den": 9, "shaded": 1, "bars": 1}),
+    ],
+    "wedo": [
+        ({"k": "fractionstrips", "dens": [1, 10], "shade": {"10": 9}}, {"k": "fractionbar", "den": 10, "shaded": 9, "bars": 1}),
+        ({"k": "pvchart", "digits": "16", "cols": ["T", "O"]}, {"k": "fractionbar", "den": 16, "shaded": 8, "bars": 1}),
+        ({"k": "paperfold", "shape": "strip", "parts": 4, "shade": 1}, {"k": "fractionbar", "den": 4, "shaded": 1, "bars": 1}),
+    ],
+    "youdo": [
+        ({"k": "fractionstrips", "dens": [1, 5], "shade": {"5": 4}}, {"k": "fractionbar", "den": 5, "shaded": 4, "bars": 1}),
+        ({"k": "fractionstrips", "dens": [1, 11], "shade": {"11": 6}}, {"k": "fractionbar", "den": 11, "shaded": 6, "bars": 1}),
+        ({"k": "pvchart", "digits": "13", "cols": ["T", "O"]}, {"k": "fractionbar", "den": 13, "shaded": 12, "bars": 1}),
+        ({"k": "paperfold", "shape": "strip", "parts": 10, "shade": 1}, {"k": "fractionbar", "den": 10, "shaded": 1, "bars": 1}),
+        ({"k": "fractionstrips", "dens": [1, 9], "shade": {"9": 8}}, {"k": "fractionbar", "den": 9, "shaded": 8, "bars": 1}),
+        ({"k": "fractionstrips", "dens": [1, 6, 7, 12], "shade": {"7": 6, "12": 8, "6": 1}}, {"k": "fractionbar", "den": 7, "shaded": 6, "bars": 1}),
+        ({"k": "paperfold", "shape": "strip", "parts": 9, "shade": 5}, {"k": "barmodel", "mode": "share", "total": "6/10", "groups": 3, "each": "?"}),
+        ({"k": "barmodel", "mode": "share", "total": "6/10", "groups": 3, "each": "?", "answer": "2/10"}, {"k": "fractionbar", "den": 10, "shaded": 8, "bars": 1}),
+    ],
+    "exit": [
+        ({"k": "fractionstrips", "dens": [1, 7], "shade": {"7": 6}}, {"k": "fractionbar", "den": 7, "shaded": 6, "bars": 1}),
+        ({"k": "paperfold", "shape": "strip", "parts": 9, "shade": 1}, {"k": "fractionbar", "den": 9, "shaded": 1, "bars": 1}),
+    ],
+})

@@ -291,3 +291,83 @@ L["warm4_guides"] = [
                       "“Divide by the denominator. Multiply by the numerator.”", [{"k": "barmodel", "mode": "share", "total": 28, "groups": 4, "each": "?", "answer": 7}, {"k": "fractionbar", "den": 4, "shaded": 3}])),
 ]
 for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g
+
+# ---------- best tools (G5 wave, 27 Nov; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------
+# angle protractor barmodel numberline (lesson order); word problems: barbuilder (planned) then barmodel. Support: (concrete_tool, visual_tool).
+from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
+_sb(L, {
+    "warm": [
+        [{"k": "multchart", "col": 9, "row": 8}, {"k": "array", "rows": 9, "cols": 8, "showTotal": True}, {"k": "areamodel", "a": 8, "b": 9, "split": [[8], [5, 4]]}],
+        [{"k": "barmodel", "mode": "share", "total": 18, "groups": 3, "each": "?", "answer": 6}, {"k": "barchart", "cats": ["A", "B", "C"], "vals": [4, 6, 8]}, {"k": "barbuilder", "story": "Find the mean of 4, 6 and 8.", "target": {"mode": "share", "total": 18, "groups": 3, "each": "?", "answer": 6, "k": "barmodel"}}],
+        [{"k": "grid", "cols": 8, "rows": 5}, {"k": "array", "rows": 5, "cols": 8, "showTotal": True}, {"k": "perimeter", "sides": [8, 5, 8, 5], "show": "both", "units": True}],
+        [{"k": "barmodel", "mode": "share", "total": 28, "groups": 4, "each": "?", "answer": 7}, {"k": "fractionbar", "den": 4, "shaded": 3}, {"k": "barbuilder", "target": {"mode": "share", "total": 28, "groups": 4, "each": "?", "answer": 7, "k": "barmodel"}}],
+    ],
+    "prereq": [
+        [{"k": "numberline", "open": True, "from": 98, "to": 180, "jumps": [[98, 100, "+2"], [100, 180, "+80"]]}, {"k": "pvchart", "digits": "180", "cols": ["H", "T", "O"]}],
+        [{"k": "numberline", "open": True, "from": 275, "to": 360, "jumps": [[275, 300, "+25"], [300, 360, "+60"]]}, {"k": "pvchart", "digits": "360", "cols": ["H", "T", "O"]}],
+        [{"k": "angle", "deg": 180}, {"k": "protractor", "deg": 180}],
+    ],
+    "ido": [
+        [{"k": "angle", "deg": 90, "split": 23}, {"k": "protractor", "deg": 90}, {"k": "barmodel", "mode": "partwhole", "whole": 90, "parts": [23, "?"]}],
+        [{"k": "angle", "deg": 180, "split": 98}, {"k": "protractor", "deg": 180}, {"k": "barmodel", "mode": "partwhole", "whole": 180, "parts": [98, "?"]}],
+        [{"k": "barmodel", "mode": "partwhole", "whole": 360, "parts": [162, 113, "?"]}, {"k": "barbuilder", "story": "Find a.", "target": {"mode": "partwhole", "whole": 360, "parts": [162, 113, "?"], "k": "barmodel"}}],
+    ],
+    "wedo": [
+        [{"k": "angle", "deg": 180, "split": 90}, {"k": "protractor", "deg": 180}, {"k": "barmodel", "mode": "partwhole", "whole": 360, "parts": [90, 90, 90, 90]}],
+        [{"k": "angle", "deg": 180, "split": 105}, {"k": "protractor", "deg": 180}, {"k": "barmodel", "mode": "partwhole", "whole": 180, "parts": [35, "?", 70]}],
+        [{"k": "barmodel", "mode": "partwhole", "whole": 360, "parts": [90, 125, "?"]}, {"k": "barbuilder", "story": "Find a.", "target": {"mode": "partwhole", "whole": 360, "parts": [90, 125, "?"], "k": "barmodel"}}],
+        [{"k": "angle", "deg": 155, "split": 75}, {"k": "protractor", "deg": 155}, {"k": "barmodel", "mode": "partwhole", "whole": 155, "parts": [75, "?"]}],
+    ],
+    "youdo": [
+        [{"k": "angle", "deg": 90, "split": 62}, {"k": "protractor", "deg": 90}, {"k": "barmodel", "mode": "partwhole", "whole": 90, "parts": [62, "?"]}],
+        [{"k": "angle", "deg": 180, "split": 47}, {"k": "protractor", "deg": 180}, {"k": "barmodel", "mode": "partwhole", "whole": 180, "parts": [47, "?"]}],
+        [{"k": "angle", "deg": 180, "split": 120}, {"k": "protractor", "deg": 180}, {"k": "barmodel", "mode": "partwhole", "whole": 180, "parts": ["?", 60]}],
+        [{"k": "barmodel", "mode": "partwhole", "whole": 360, "parts": [130, 120, "?"]}, {"k": "barbuilder", "story": "Find a.", "target": {"mode": "partwhole", "whole": 360, "parts": [130, 120, "?"], "k": "barmodel"}}],
+        [{"k": "angle", "deg": 180, "split": 100}, {"k": "protractor", "deg": 180}, {"k": "barmodel", "mode": "partwhole", "whole": 180, "parts": [28, 72, "?"]}],
+        [{"k": "angle", "deg": 70, "split": 30}, {"k": "protractor", "deg": 70}, {"k": "barmodel", "mode": "partwhole", "whole": 70, "parts": [30, "?"]}],
+        [{"k": "angle", "deg": 180, "split": 64}, {"k": "protractor", "deg": 180}],
+        [{"k": "angle", "deg": 180, "split": 45}, {"k": "protractor", "deg": 180}, {"k": "barmodel", "mode": "partwhole", "whole": 180, "parts": ["b", "a", "a", "a"]}],
+    ],
+    "exit": [
+        [{"k": "angle", "deg": 180, "split": 58}, {"k": "protractor", "deg": 180}, {"k": "barmodel", "mode": "partwhole", "whole": 180, "parts": [58, "?"]}],
+        [{"k": "barmodel", "mode": "partwhole", "whole": 360, "parts": [150, 115, "?"]}, {"k": "barbuilder", "story": "Find a.", "target": {"mode": "partwhole", "whole": 360, "parts": [150, 115, "?"], "k": "barmodel"}}],
+    ],
+})
+_sst(L, {
+    "warm": [
+        ({"k": "counters", "n": 72, "rows": 8}, {"k": "array", "rows": 9, "cols": 8, "showTotal": True}),
+        ({"k": "cubes", "towers": [4, 6, 8]}, {"k": "barmodel", "mode": "share", "total": 18, "groups": 3, "each": "?", "answer": 6}),
+        ({"k": "counters", "n": 40, "rows": 8}, {"k": "array", "rows": 5, "cols": 8, "showTotal": True}),
+        ({"k": "sharemat", "total": 28, "groups": 4, "mode": "share"}, {"k": "barmodel", "mode": "share", "total": 28, "groups": 4, "each": "?", "answer": 7}),
+    ],
+    "prereq": [
+        ({"k": "pvchart", "digits": "180", "cols": ["H", "T", "O"]}, {"k": "numberline", "open": True, "from": 98, "to": 180, "jumps": [[98, 100, "+2"], [100, 180, "+80"]]}),
+        ({"k": "base10", "a": 360, "b": 275, "op": "-"}, {"k": "numberline", "open": True, "from": 275, "to": 360, "jumps": [[275, 300, "+25"], [300, 360, "+60"]]}),
+        ({"k": "protractor", "deg": 180}, {"k": "angle", "deg": 180, "split": 90}),
+    ],
+    "ido": [
+        ({"k": "protractor", "deg": 90}, {"k": "barmodel", "mode": "partwhole", "whole": 90, "parts": [23, "?"]}),
+        ({"k": "protractor", "deg": 180}, {"k": "barmodel", "mode": "partwhole", "whole": 180, "parts": [98, "?"]}),
+        ({"k": "barmodel", "mode": "partwhole", "whole": 360, "parts": [162, 113, "?"]}, {"k": "barbuilder", "story": "Find a.", "target": {"mode": "partwhole", "whole": 360, "parts": [162, 113, "?"], "k": "barmodel"}}),
+    ],
+    "wedo": [
+        ({"k": "protractor", "deg": 180}, {"k": "angle", "deg": 180, "split": 90}),
+        ({"k": "protractor", "deg": 180}, {"k": "barmodel", "mode": "partwhole", "whole": 180, "parts": [35, 70, "?"]}),
+        ({"k": "barmodel", "mode": "partwhole", "whole": 360, "parts": [90, 125, "?"]}, {"k": "barbuilder", "story": "Find a.", "target": {"mode": "partwhole", "whole": 360, "parts": [90, 125, "?"], "k": "barmodel"}}),
+        ({"k": "protractor", "deg": 155}, {"k": "barmodel", "mode": "partwhole", "whole": 155, "parts": [75, "?"]}),
+    ],
+    "youdo": [
+        ({"k": "protractor", "deg": 90}, {"k": "barmodel", "mode": "partwhole", "whole": 90, "parts": [62, "?"]}),
+        ({"k": "protractor", "deg": 180}, {"k": "barmodel", "mode": "partwhole", "whole": 180, "parts": [47, "?"]}),
+        ({"k": "protractor", "deg": 180}, {"k": "barmodel", "mode": "partwhole", "whole": 180, "parts": ["?", 60]}),
+        ({"k": "barmodel", "mode": "partwhole", "whole": 360, "parts": [130, 120, "?"]}, {"k": "barbuilder", "story": "Find a.", "target": {"mode": "partwhole", "whole": 360, "parts": [130, 120, "?"], "k": "barmodel"}}),
+        ({"k": "protractor", "deg": 180}, {"k": "barmodel", "mode": "partwhole", "whole": 180, "parts": [28, 72, "?"]}),
+        ({"k": "protractor", "deg": 70}, {"k": "barmodel", "mode": "partwhole", "whole": 70, "parts": [30, "?"]}),
+        ({"k": "protractor", "deg": 180}, {"k": "angle", "deg": 180, "split": 64}),
+        ({"k": "protractor", "deg": 180}, {"k": "barmodel", "mode": "partwhole", "whole": 180, "parts": ["b", "a", "a", "a"]}),
+    ],
+    "exit": [
+        ({"k": "protractor", "deg": 180}, {"k": "barmodel", "mode": "partwhole", "whole": 180, "parts": [58, "?"]}),
+        ({"k": "barmodel", "mode": "partwhole", "whole": 360, "parts": [150, 115, "?"]}, {"k": "barbuilder", "story": "Find a.", "target": {"mode": "partwhole", "whole": 360, "parts": [150, 115, "?"], "k": "barmodel"}}),
+    ],
+})
