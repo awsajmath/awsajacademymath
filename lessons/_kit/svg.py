@@ -6,6 +6,21 @@ def _svg(w, h, body):
 RING = "#1f6fd6"   # Tim (25 Nov, request 8): a whole (e.g. 10/10) shows a blue ring around all its parts
 
 
+# Andika advance widths per 100 px (ASCII 32..126, measured in Chromium), for sizing an svg to its own labels
+_AW = {w: dict(zip(map(chr, range(32, 127)), map(int, s.split(",")))) for w, s in (
+    ("400", "27,37,50,59,59,75,60,30,39,39,50,59,32,42,31,49,59,59,59,59,59,59,59,59,59,59,31,32,59,59,59,51,83,68,63,66,70,57,56,69,72,48,47,64,53,88,73,71,58,72,64,57,62,70,67,102,65,64,60,39,49,39,42,62,28,56,56,50,58,53,37,55,57,28,29,51,28,82,58,56,57,55,43,47,41,58,52,76,53,52,51,49,34,49,54"),
+    ("700", "27,38,53,61,61,76,66,31,42,42,51,59,32,44,35,53,61,61,61,61,61,61,61,61,61,61,35,35,59,59,59,53,85,73,68,68,73,59,59,72,74,51,50,70,55,91,75,73,62,75,67,61,62,73,72,104,67,67,61,42,53,42,43,63,31,61,59,50,62,54,39,58,60,31,33,56,31,86,61,57,60,59,49,51,43,61,54,77,58,54,52,51,34,51,54"))}
+_AW_X = {"−": 59, "×": 59, "÷": 59, "□": 60, "○": 60, "·": 37, "–": 54, "—": 87, "½": 84, "¼": 84, "¾": 84, "°": 35}
+
+
+def text_w(t, fs=24, weight="700"):
+    """width in px of text t (plain or with &lt; &gt; &amp; &nbsp; entities, tags ignored) at font size fs in Andika."""
+    import re, html
+    t = html.unescape(re.sub(r"<[^>]*>", "", str(t))).replace("\xa0", " ")
+    tb = _AW["700" if str(weight) in ("700", "bold", "800", "900") else "400"]
+    return sum(tb.get(c, _AW_X.get(c, 62)) for c in t) * fs / 100
+
+
 def ring_rect(x, y, w, h, pad=6, r=10):
     """the blue 'one whole' ring: a rounded outline pad px outside the box (x, y, w, h)."""
     return (f'<rect x="{x - pad:.1f}" y="{y - pad:.1f}" width="{w + 2 * pad:.1f}" height="{h + 2 * pad:.1f}" rx="{r}" '
@@ -70,10 +85,11 @@ def base10(tens, ones, s=13):
             body += f'<rect x="{x}" y="{4+i*s}" width="{s}" height="{s}" fill="#f2c300" stroke="#222" stroke-width="1.3"/>'
         x += s + 7
     x += 10
+    nc = max(2, -(-ones // ((10 * s + 6) // (s + 6))))   # cubes in pairs; more columns once two would pass the top
     for o in range(ones):
-        cx, cy = x + (o % 2) * (s + 6), 4 + 10 * s - (o // 2 + 1) * (s + 6) + 6
+        cx, cy = x + (o % nc) * (s + 6), 4 + 10 * s - (o // nc + 1) * (s + 6) + 6
         body += f'<rect x="{cx}" y="{cy}" width="{s}" height="{s}" fill="#d62828" stroke="#222" stroke-width="1.3"/>'
-    w = x + 2 * (s + 6) + 4
+    w = x + nc * (s + 6) + 4
     return _svg(w, 10 * s + 8, body)
 
 def two_lines(long_first=True):
@@ -263,10 +279,11 @@ def base10_hto(h, t, o, s=7):
     for _ in range(t):
         body += _rod(x, 4, s); x += s + 6
     if t: x += 8
+    nc = max(2, -(-o // ((10 * s + 5) // (s + 5))))         # pairs; more columns once two would pass the top
     for i in range(o):
-        cx, cy = x + (i % 2) * (s + 5), 4 + 10 * s - (i // 2 + 1) * (s + 5) + 5
+        cx, cy = x + (i % nc) * (s + 5), 4 + 10 * s - (i // nc + 1) * (s + 5) + 5
         body += f'<rect x="{cx}" y="{cy}" width="{s}" height="{s}" fill="#d62828" stroke="#222" stroke-width="1.3"/>'
-    if o: x += 2 * (s + 5)
+    if o: x += nc * (s + 5)
     return _svg(x + 2, 10 * s + 8, body)
 
 def _counter(cx, cy, r, kind, label=True):

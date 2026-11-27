@@ -172,7 +172,7 @@ def share(n, k, kind="counter", s=46, per=None, pl_s=30):
 def diff_rows(a, b, kind="counter", names=("A", "B"), s=50, gap=10, cols=(RED, BLU), mark=False, write=False):
     """two rows lined up from the left (one to one), a name on the left of each row.
     mark=True: a dashed blue box round the extra ones in the longer row (the difference)."""
-    lw = 16 + max(len(names[0]), len(names[1])) * 15
+    lw = round(max(16 + max(len(names[0]), len(names[1])) * 15, 12 + 6 + max(svg.text_w(nm, 27) for nm in names)))  # names fit
     body = ""
     for ri, (n, nm) in enumerate(((a, names[0]), (b, names[1]))):
         cy = 8 + s / 2 + ri * (s + 22)

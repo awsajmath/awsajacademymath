@@ -143,8 +143,9 @@ def lines_abc(lengths, letters="ABC", unit=26, gap=56, lab=None, h=18, dotted=Fa
     lab = labels written at the right end (for example '7 cm'), None = none."""
     b, y = "", 14
     x0 = 44
+    H = 14 + (len(lengths) - 1) * gap + 30           # the svg height: the start line stops at its bottom edge
     if start_line:
-        b += f'<line x1="{x0}" y1="4" x2="{x0}" y2="{14 + len(lengths) * gap}" stroke="#888" stroke-width="2" stroke-dasharray="5 4"/>'
+        b += f'<line x1="{x0}" y1="4" x2="{x0}" y2="{H - 4}" stroke="#888" stroke-width="2" stroke-dasharray="5 4"/>'
     for i, L in enumerate(lengths):
         c = LCOL[i % len(LCOL)]
         b += _t(18, y + 11, letters[i], 32)
@@ -156,8 +157,9 @@ def lines_abc(lengths, letters="ABC", unit=26, gap=56, lab=None, h=18, dotted=Fa
         if lab:
             b += _t(x0 + L * unit + 12, y + 12, lab[i], 28, "700", _INK, "start")
         y += gap
-    wmax = max(lengths) * unit + x0 + (110 if lab else 16)
-    return _s._svg(wmax, y - gap + 30, b)
+    # wide enough for the longest line plus its label (a label like '2 m = 200 cm' needs more than a fixed 110)
+    wmax = max(L * unit + x0 + (12 + _s.text_w(lab[i], 28) + 6 if lab else 16) for i, L in enumerate(lengths))
+    return _s._svg(round(wmax), H, b)
 
 
 import re as _re

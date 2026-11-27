@@ -345,7 +345,8 @@ def wbal(item, wts, tip="level", s=110, W_=400, item_s=None):
         nn = min(n - rw * 3, 3)
         x = rx + (col - (nn - 1) / 2) * 58 * ws
         b += _wt(x, ry + 10 - rw * 46 * ws, t, ws)
-    return nc(svg._svg(W_, cy + 84, b))
+    ext = rx + (min(n, 3) - 1) / 2 * 58 * ws + 26 * ws + 4      # the right edge of the widest row of weights
+    return nc(svg._svg(round(max(W_, ext)), cy + 84, b))
 
 
 def beaker(value, maxv=100, major=10, minor=10, label_every=20, h=230, w=230, write=False, unit="mL", fs=32):

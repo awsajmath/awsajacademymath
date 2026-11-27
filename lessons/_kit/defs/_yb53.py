@@ -108,6 +108,8 @@ def tri(pts, s=60, fs=26, labels=None, ticks=None, right=None, fill=FILL, write=
         labs.append((lx, ly, str(labels[i])))
         xs += [lx - hw - 4, lx + hw + 4]
         ys += [ly - fs * 0.7, ly + fs * 0.7]
+    for (x1, y1), (x2, y2) in dash:                   # dashed lines may reach past the shape: keep them in the view
+        xs += [x1 * s, x2 * s]; ys += [y1 * s, y2 * s]
     pad = 10
     minx, miny = min(xs) - pad, min(ys) - pad
     Wd, Hd = max(xs) + pad - minx, max(ys) + pad - miny

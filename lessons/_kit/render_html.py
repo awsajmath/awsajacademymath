@@ -57,7 +57,7 @@ def visual(p, cls="vis"):
     o = outer_svg(p.get("q", ""))
     return f'<div class="{cls}">{o}</div>' if o else ""
 
-def esc(t): return H.escape(t)
+def esc(t): return H.escape(H.unescape(str(t)))   # author text already holds &lt; &gt; &nbsp;: never show them literally
 def lines_html(t): return "<br>".join(esc(x) for x in t.split("\n"))
 
 def bar(label, title, sec):

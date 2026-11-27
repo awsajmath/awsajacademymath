@@ -15,6 +15,9 @@ def pvd(counts, cols=("O", "t", "h"), mode="counters", cw=150, r=19, per=3, dot=
     """Ones / Tenths / Hundredths chart. counts: one value per column (int count of counters, or a digit string for
     mode="digits"). mode: counters | digits | blank (empty chart to write in). dot: a decimal point between O and t."""
     hh = 38
+    if mode == "counters":                        # more rows once the counters' columns would run out of the cell
+        fit = max(1, int((cw - 8) // (2 * r + 6)))
+        per = max([per] + [-(-n // fit) for n in counts if isinstance(n, int) and n])
     bh = max(3, per) * (2 * r + 6) + 14 if mode == "counters" else 80
     b = ""
     for i, (c, n) in enumerate(zip(cols, counts)):
