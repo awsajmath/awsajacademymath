@@ -60,7 +60,7 @@ RULES = [
     ('K', 'CC', r'within 10$', ('counting', None, [])),
     ('K', 'CC', r'within 20$', ('counting', None, ['place_value'])),
     (None, None, r'Four Operations', ('mult_div', None, ['add_sub'])),
-    (None, None, r'Fractions, Decimals', ('fractions', None, ['decimals'])),
+    (None, None, r'Fractions(,| and) Decimals', ('fractions', None, ['decimals'])),
     (None, None, r'Decimals', ('decimals', None, [])),
     (None, None, r'Fractions', ('fractions', None, [])),
     (None, None, r'Negative', ('place_value', None, [])),
@@ -128,7 +128,17 @@ def ccss_strand(c):
     return (None, None)
 
 
+TAGG = {'Rec/PK4': 'PK', 'Y1/KG': 'K', 'Y2/Gr.1': 'G1', 'Y3/Gr.2': 'G2', 'Y4/Gr.3': 'G3', 'Y5/Gr.4': 'G4', 'Y6/Gr.5': 'G5'}
+
+
+def split_tag(t):
+    """'Y4/Gr.3 · Tenths as fractions' (a step copied in from another grade) -> ('G3', 'Tenths as fractions')."""
+    a, sep, b = (t or '').partition(' · ')
+    return (TAGG[a], b) if sep and a in TAGG else (None, t)
+
+
 def norm(s):
+    s = split_tag(s)[1]
     s = (s or '').lower().replace('&', 'and')
     s = re.sub(r'\s*\([^)]*\)\s*$', '', s)          # "(US: dollars & cents)", "(riyals and dirhams)"
     return re.sub(r'[^a-z0-9]', '', s)
@@ -197,7 +207,7 @@ def main():
                     id=uid, grade=g, domain=dm['code'], domain_name=dm['name'], num=u['num'], name=u['name'],
                     kind='supplement' if supp else 'core', strand=strand, sub=sub, also=sec,
                     weeks=[weeks[0], weeks[-1]] if weeks else None, other_weeks=later,
-                    steps=len(steps), built=sum(1 for s in steps if norm(s['title']) in built[g]),
+                    steps=len(steps), built=sum(1 for s in steps if norm(s['title']) in built[split_tag(s['title'])[0] or g]),
                     step_titles=[s['title'] for s in steps],
                     ccss_grade=[c for c in codes if c.startswith(('K.' if g in ('PK', 'K') else gl + '.'))],
                     ccss_other=[c for c in codes if not c.startswith(('K.' if g in ('PK', 'K') else gl + '.'))],

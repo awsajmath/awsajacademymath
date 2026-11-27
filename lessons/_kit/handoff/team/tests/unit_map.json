@@ -3585,8 +3585,6 @@
    "flows_into": [
     "G4.NBT.1",
     "G3.NBT.2",
-    "G3.NF.2",
-    "G3.NF.3",
     "G3.MD.1",
     "G3.MD.2",
     "G3.MD.3",
@@ -3751,109 +3749,7 @@
     "G3.OA.2"
    ],
    "flows_into": [
-    "G4.NF.1",
-    "G3.NF.2",
-    "G3.NF.3",
-    "G4.NBT.4"
-   ]
-  },
-  {
-   "id": "G3.NF.2",
-   "grade": "G3",
-   "domain": "NF",
-   "domain_name": "Number & Operations - Fractions",
-   "num": 2,
-   "name": "Decimals A",
-   "kind": "core",
-   "strand": "decimals",
-   "sub": null,
-   "also": [],
-   "weeks": [
-    "W33",
-    "W35"
-   ],
-   "other_weeks": [],
-   "steps": 10,
-   "built": 3,
-   "step_titles": [
-    "Tenths as fractions",
-    "Tenths as decimals",
-    "Tenths on a place value chart",
-    "Tenths on a number line",
-    "Divide a 1-digit number by 10",
-    "Divide a 2-digit number by 10",
-    "Hundredths as fractions",
-    "Hundredths as decimals",
-    "Hundredths on a place value chart",
-    "Divide a 1- or 2-digit number by 100"
-   ],
-   "ccss_grade": [
-    "3.NF.A.1",
-    "3.NF.A.2"
-   ],
-   "ccss_other": [
-    "4.NF.C.5",
-    "4.NF.C.6",
-    "5.NBT.A.2"
-   ],
-   "pacing_unit": "Number & Operations: Fractions (W07-W11)",
-   "domain_exam": "Number & Operations: Fractions test, W11",
-   "exam_items": [],
-   "comes_from": [
-    "G3.NBT.1",
-    "G3.NF.1"
-   ],
-   "flows_into": [
-    "G3.NF.3"
-   ]
-  },
-  {
-   "id": "G3.NF.3",
-   "grade": "G3",
-   "domain": "NF",
-   "domain_name": "Number & Operations - Fractions",
-   "num": 3,
-   "name": "Decimals B",
-   "kind": "core",
-   "strand": "decimals",
-   "sub": null,
-   "also": [],
-   "weeks": [
-    "W35",
-    "W37"
-   ],
-   "other_weeks": [],
-   "steps": 8,
-   "built": 1,
-   "step_titles": [
-    "Make a whole with tenths",
-    "Make a whole with hundredths",
-    "Partition decimals",
-    "Flexibly partition decimals",
-    "Compare decimals",
-    "Order decimals",
-    "Round to the nearest whole number",
-    "Halves and quarters as decimals"
-   ],
-   "ccss_grade": [
-    "3.NF.A.1"
-   ],
-   "ccss_other": [
-    "4.NF.C.6",
-    "4.NF.C.7",
-    "5.NBT.A.3.A",
-    "5.NBT.A.4"
-   ],
-   "pacing_unit": "Number & Operations: Fractions (W07-W11)",
-   "domain_exam": "Number & Operations: Fractions test, W11",
-   "exam_items": [],
-   "comes_from": [
-    "G3.NF.2",
-    "G3.NBT.1",
-    "G3.NF.1"
-   ],
-   "flows_into": [
-    "G4.NBT.4"
+    "G4.NF.1"
    ]
   },
   {
@@ -3970,16 +3866,13 @@
     "W22",
     "W23"
    ],
-   "other_weeks": [
-    "W37"
-   ],
-   "steps": 7,
+   "other_weeks": [],
+   "steps": 6,
    "built": 0,
    "step_titles": [
     "Convert between riyals and dirhams",
     "Riyals, tens, ones and dirhams",
     "Compare amounts of money",
-    "Write money using decimals",
     "Solve problems with money (riyals and dirhams)",
     "Estimate with money (riyals and dirhams)",
     "Calculate with money (riyals and dirhams)"
@@ -3991,8 +3884,7 @@
    "ccss_other": [
     "2.MD.C.8",
     "4.MD.A.1",
-    "4.MD.A.2",
-    "4.NF.C.6"
+    "4.MD.A.2"
    ],
    "pacing_unit": "Measurement & Data (W19-W28)",
    "domain_exam": "Measurement & Data test, W28",
@@ -4335,7 +4227,9 @@
    "test_with": "G4.OA.1",
    "exam_items": [
     "OA Q1: Fill in: '40 is 5 times as many as __' (multiplicative comparison statements) [fill blank]",
-    "OA Q2: Write a comparison statement as a multiplication equation ('27 is 9 times as many as 3' -> 27 = 9 x 3) [write equation]"
+    "OA Q2: Write a comparison statement as a multiplication equation ('27 is 9 times as many as 3' -> 27 = 9 x 3) [write equation]",
+    "OA Q11: Number pattern: write the rule and the next 2 terms (85,78,71,64; 19,35,51,67) [rule + terms]",
+    "OA Q12: Shape pattern: draw the next figure in a growing square-tile pattern [draw]"
    ]
   },
   {
@@ -4440,7 +4334,6 @@
     "G4.OA.1",
     "G4.NBT.2",
     "G4.NBT.3",
-    "G4.NBT.4",
     "G4.NF.3",
     "G4.MD.1",
     "G4.MD.3",
@@ -4567,66 +4460,6 @@
     "G4.MD.1",
     "G4.MD.3",
     "G4.MD.4"
-   ]
-  },
-  {
-   "id": "G4.NBT.4",
-   "grade": "G4",
-   "domain": "NBT",
-   "domain_name": "Number & Operations in Base Ten",
-   "num": 4,
-   "name": "Decimals",
-   "kind": "core",
-   "strand": "decimals",
-   "sub": null,
-   "also": [],
-   "weeks": [
-    "W05",
-    "W06"
-   ],
-   "other_weeks": [
-    "W34",
-    "W35",
-    "W36"
-   ],
-   "steps": 12,
-   "built": 3,
-   "step_titles": [
-    "Multiply by 10, 100 and 1,000",
-    "Use known facts to add and subtract decimals within 1",
-    "Complements to 1",
-    "Add and subtract decimals across 1",
-    "Add decimals with the same number of decimal places",
-    "Subtract decimals with the same number of decimal places",
-    "Add decimals with different numbers of decimal places",
-    "Subtract decimals with different numbers of decimal places",
-    "Efficient strategies for adding and subtracting decimals",
-    "Decimal sequences",
-    "Divide by 10, 100 and 1,000",
-    "Multiply and divide decimals - missing values"
-   ],
-   "ccss_grade": [
-    "4.NBT.A.1",
-    "4.NBT.B.4",
-    "4.OA.C.5"
-   ],
-   "ccss_other": [
-    "5.NBT.A.2",
-    "5.NBT.B.7"
-   ],
-   "pacing_unit": "Number & Operations in Base Ten (W01-W08)",
-   "domain_exam": "Number & Operations in Base Ten test, W08",
-   "exam_items": [
-    "OA Q11: Number pattern: write the rule and the next 2 terms (85,78,71,64; 19,35,51,67) [rule + terms]",
-    "OA Q12: Shape pattern: draw the next figure in a growing square-tile pattern [draw]"
-   ],
-   "comes_from": [
-    "G3.NF.3",
-    "G4.NBT.1",
-    "G3.NF.1"
-   ],
-   "flows_into": [
-    "G4.NF.3"
    ]
   },
   {
@@ -4820,7 +4653,7 @@
    "domain": "NF",
    "domain_name": "Number & Operations - Fractions",
    "num": 3,
-   "name": "Decimals and Percentages",
+   "name": "Decimals (tenths and hundredths)",
    "kind": "core",
    "strand": "decimals",
    "sub": null,
@@ -4829,39 +4662,33 @@
     "W17",
     "W20"
    ],
-   "other_weeks": [
-    "W33"
-   ],
+   "other_weeks": [],
    "steps": 15,
-   "built": 11,
+   "built": 8,
    "step_titles": [
+    "Y4/Gr.3 · Tenths as fractions",
+    "Y4/Gr.3 · Tenths as decimals",
+    "Y4/Gr.3 · Tenths on a place value chart",
+    "Y4/Gr.3 · Tenths on a number line",
+    "Y4/Gr.3 · Hundredths as fractions",
+    "Y4/Gr.3 · Hundredths as decimals",
+    "Y4/Gr.3 · Hundredths on a place value chart",
     "Decimals up to 2 decimal places",
     "Equivalent fractions and decimals (tenths)",
     "Equivalent fractions and decimals (hundredths)",
     "Equivalent fractions and decimals",
-    "Thousandths as fractions",
-    "Thousandths as decimals",
-    "Thousandths on a place value chart",
-    "Order and compare decimals (same number of decimal places)",
-    "Order and compare any decimals with up to 3 decimal places",
-    "Round to the nearest whole number",
-    "Round to 1 decimal place",
-    "Understand percentages",
-    "Percentages as decimals",
-    "Percentages as fractions",
-    "Equivalent fractions, decimals and percentages"
+    "Y4/Gr.3 · Halves and quarters as decimals",
+    "Y4/Gr.3 · Compare decimals",
+    "Y4/Gr.3 · Order decimals",
+    "Y4/Gr.3 · Write money using decimals"
    ],
    "ccss_grade": [
-    "4.NBT.A.1",
+    "4.MD.A.2",
     "4.NF.C.5",
     "4.NF.C.6",
     "4.NF.C.7"
    ],
-   "ccss_other": [
-    "5.NBT.A.3",
-    "5.NBT.A.4",
-    "6.RP.A.3"
-   ],
+   "ccss_other": [],
    "pacing_unit": "Number & Operations: Fractions (W11-W21)",
    "domain_exam": "Number & Operations: Fractions test, W21",
    "exam_items": [
@@ -4872,7 +4699,6 @@
     "NF Q12: Compare decimals to hundredths with >, <, = (0.63 vs 0.7; 0.4 vs 0.40; 0.5 vs 0.29) [symbol in circle]"
    ],
    "comes_from": [
-    "G4.NBT.4",
     "G4.NBT.1",
     "G4.NF.2"
    ],
@@ -4896,7 +4722,7 @@
    ],
    "weeks": [
     "W13",
-    "W18"
+    "W19"
    ],
    "other_weeks": [],
    "steps": 2,
@@ -5499,9 +5325,7 @@
    "pacing_unit": "Operations & Algebraic Thinking (W09-W13)",
    "domain_exam": "Operations & Algebraic Thinking test, W13",
    "test_with": "G5.OA.2",
-   "exam_items": [
-    "OA Q6: Two rules table: X add 3, Y add 2 from (0,0): fill the table, write ordered pairs, plot on a coordinate grid [table + pairs + plot]"
-   ]
+   "exam_items": []
   },
   {
    "id": "G5.OA.90",
@@ -5691,9 +5515,13 @@
     "W05",
     "W09"
    ],
-   "other_weeks": [],
-   "steps": 9,
-   "built": 6,
+   "other_weeks": [
+    "W35",
+    "W36",
+    "W37"
+   ],
+   "steps": 17,
+   "built": 9,
    "step_titles": [
     "Place value within 1",
     "Place value - integers and decimals",
@@ -5703,14 +5531,23 @@
     "Divide by 10, 100 and 1,000",
     "Multiply decimals by integers",
     "Divide decimals by integers",
-    "Multiply and divide decimals in context"
+    "Multiply and divide decimals in context",
+    "Y5/Gr.4 · Use known facts to add and subtract decimals within 1",
+    "Y5/Gr.4 · Complements to 1",
+    "Y5/Gr.4 · Add and subtract decimals across 1",
+    "Y5/Gr.4 · Add decimals with different numbers of decimal places",
+    "Y5/Gr.4 · Subtract decimals with different numbers of decimal places",
+    "Y5/Gr.4 · Efficient strategies for adding and subtracting decimals",
+    "Y5/Gr.4 · Decimal sequences",
+    "Y5/Gr.4 · Multiply and divide decimals - missing values"
    ],
    "ccss_grade": [
     "5.NBT.A.1",
     "5.NBT.A.2",
     "5.NBT.A.3",
     "5.NBT.A.4",
-    "5.NBT.B.7"
+    "5.NBT.B.7",
+    "5.OA.B.3"
    ],
    "ccss_other": [],
    "pacing_unit": "Number & Operations in Base Ten (W01-W09)",
@@ -5718,7 +5555,8 @@
    "exam_items": [
     "NBT Q3: Write a decimal to thousandths in expanded form with fractions (7 x 1 + 4 x 1/10 + ...) and in word form [expanded + words]",
     "NBT Q4: Compare decimals with >, <, = incl. trailing zero (135.40 vs 135.4) and different lengths (289.68 vs 289.7) [symbol in circle]",
-    "NBT Q5: Round a decimal to the whole number, tenths and hundredths (3,086.157) [3 rounded numbers]"
+    "NBT Q5: Round a decimal to the whole number, tenths and hundredths (3,086.157) [3 rounded numbers]",
+    "OA Q6: Two rules table: X add 3, Y add 2 from (0,0): fill the table, write ordered pairs, plot on a coordinate grid [table + pairs + plot]"
    ],
    "comes_from": [
     "G4.NF.3",
@@ -5876,7 +5714,7 @@
    "domain": "NF",
    "domain_name": "Number & Operations - Fractions",
    "num": 3,
-   "name": "Fractions, Decimals and Percentages",
+   "name": "Fractions and Decimals",
    "kind": "core",
    "strand": "fractions",
    "sub": null,
@@ -5887,30 +5725,18 @@
     "W19",
     "W19"
    ],
-   "other_weeks": [
-    "W35",
-    "W36"
-   ],
-   "steps": 9,
+   "other_weeks": [],
+   "steps": 2,
    "built": 1,
    "step_titles": [
     "Decimal and fraction equivalents",
-    "Fractions as division",
-    "Understand percentages",
-    "Fractions to percentages",
-    "Equivalent fractions, decimals and percentages",
-    "Order fractions, decimals and percentages",
-    "Percentage of an amount – one step",
-    "Percentage of an amount – multi-step",
-    "Percentages - missing values"
+    "Fractions as division"
    ],
    "ccss_grade": [
     "5.NF.B.3"
    ],
    "ccss_other": [
-    "4.NF.A.2",
-    "4.NF.C.6",
-    "6.RP.A.3"
+    "4.NF.C.6"
    ],
    "pacing_unit": "Number & Operations: Fractions (W14-W19)",
    "domain_exam": "Number & Operations: Fractions test, W19",
@@ -6107,14 +5933,13 @@
     "W36",
     "W37"
    ],
-   "steps": 6,
+   "steps": 5,
    "built": 2,
    "step_titles": [
     "Dual bar charts",
     "Read and interpret pie charts",
     "The mean",
     "Line graphs",
-    "Pie charts with percentages",
     "Draw pie charts"
    ],
    "ccss_grade": [

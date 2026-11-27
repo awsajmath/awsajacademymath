@@ -39,7 +39,7 @@ uses 12 maths strands, 2 with sub-strands:
 | Addition & subtraction | | PK-G4 (G5 inside "Four Operations") |
 | Multiplication & division | | PK-G5 |
 | Fractions | | K-G5 |
-| Decimals & percentages | | G3-G5 |
+| Decimals (no percentages: Grade 6) | | G4-G5 (CCSS: none in G3) |
 | Patterns, algebra & ratio | | PK, G5 (K-G4 only as patterns inside other units) |
 | Measurement | length & perimeter; mass & capacity; area & volume; converting units | PK-G5 |
 | Money | | K-G3 |
@@ -56,7 +56,7 @@ uses 12 maths strands, 2 with sub-strands:
 | Add & subtract | OA.1 W29 | OA.1 W10, OA.2 W15 | OA.1 W01 | NBT.2 W04 | NBT.2 W14 | NBT.2 W03 | · |
 | Multiply & divide | CC.8 W32 | OA.3 W08 | OA.2 W29 | OA.2 W09, OA.1 W10 | OA.1 W02, OA.2 W04 | OA.1 W06, NBT.3 W06 | NBT.2 W02 |
 | Fractions | · | G.2 W33 | G.2 W16 | G.1 W26, NF.1 W35 | NF.1 W07 | NF.1 W11, NF.2 W16 | NF.1 W14, NF.2 W16, NF.3 W19 |
-| Decimals & % | · | · | · | · | NF.2 W33, NF.3 W35 | NBT.4 W05, NF.3 W17 | NBT.3 W05 |
+| Decimals | · | · | · | · | · | NF.3 W17 | NBT.3 W05 |
 | Patterns, algebra, ratio | G.7 W39 | · | · | · | · | · | OA.2 W12, OA.1 W31, OA.3 W38 |
 | Length & perimeter | MD.2 W18 | MD.1 W21 | MD.2 W20 | MD.1 W14 | MD.2 W20 | · | · |
 | Mass & capacity | G.1 W03, MD.1 W12 | MD.2 W22 | MD.3 W22 | MD.2 W18 | · | · | · |
@@ -88,14 +88,19 @@ Full names, weeks, CCSS, step counts and flows for every unit: `unit_map.md` sec
   The diagnostics for money and time end at G3.
 - **Length stops at G3**, then continues as converting units (G4-G5); mass and capacity stop at G2.
 - **Fractions start in Geometry** in K-G2 (K.G.2, G1.G.2, G2.G.1) and move to NF in G2 unit "Fractions B".
-- **Decimals start in G3** (White Rose Year 4 order) although CCSS starts them in G4: G3 decimals are pre-teaching,
-  so G3 decimal tests are "after" only (no pre-test needed), and the decimals ladder starts at G3.
+- **Decimals start in G4, where the CCSS starts them** (Tim, 27 Nov: "decimals need to start both for lessons and
+  also for assessment where they do in the CCSS not in WRM"). No G3 decimal unit, test, pre-test, ladder rung or
+  item: Grade 3 tests (and every Grade 3 money item) use no decimal point (money is "QR 3 and 45 dh"). G4.NF.3 is
+  tenths and hundredths only (4.NF.C.5-7, money and measures 4.MD.A.2), introduced from fractions with denominators
+  10 and 100; its pre-test "Ready?" part draws on fractions (G4.NF.1/NF.2), not on decimals. Thousandths, rounding
+  decimals and decimal + − × ÷ are G5.NBT.3 (5.NBT.A.1-4, 5.NBT.B.7). Percentages are Grade 6 (6.RP.A.3c): no
+  percentage item in any K-G5 test. The decimals ladder starts at G4.NF.3.
 - **Algebra has a gap K-G4**: patterns live inside other units (4.OA.C in the G4 OA supplement). The algebra ladder
   is short (PK patterns, then G4 patterns/rules, then G5).
 - **Units split across the year**: some units have steps taught far from the rest (field `other_weeks`, e.g.
   G3.OA.2 W04-W07 plus W17-W18 and W32). The post-test tests only the main weeks; later steps are tested in the unit
   they are taught with.
-- **Units taught after the domain exam** (e.g. K.MD.3 Money W36, K.G.2 Fractions W33, G3.NF.2 Decimals W33): their
+- **Units taught after the domain exam** (e.g. K.MD.3 Money W36, K.G.2 Fractions W33): their
   post-tests are the only check; no exam items to mirror.
 - One unit (G2.MD.3 Money) matched only 2 of 5 step titles to the calendar (the calendar uses "Count money - pence");
   its weeks W19-W20 are right.
@@ -162,7 +167,7 @@ start-of-year check for that strand.
   (Tiny, Amir, Noor, Sara, Ali, Mo). Explain items give the sentence frame. Read-aloud is always allowed (the test
   checks maths, not reading); K-G2 are always read aloud.
 - **Stacked fractions** everywhere (the `sfrac` markup from `fstack`, never a/b), mixed numbers with the whole beside.
-- **Money** in QR and dh only, our coin and note pictures.
+- **Money** in QR and dh only, our coin and note pictures; no decimal point before Grade 4 (G3 writes "QR 3 and 45 dh").
 - **Answer boxes**: landscape (wider than tall), sized from the answer (request 10: width >= characters x 9 mm
   in G3-5, 11 mm in K-2, plus margin); answers of 5+ characters or any decimal get the **digit strip** (one square
   per digit, printed comma or decimal point). Items that need working get the graph-paper work area beside them,
@@ -213,7 +218,7 @@ through their sub-strands in order):
 | Add & subtract | PK.OA.1, K.OA.1, K.OA.2, G1.OA.1, G2.NBT.2, G3.NBT.2, G4.NBT.2 | 7 |
 | Multiply & divide | PK.CC.8, K.OA.3, G1.OA.2, G2.OA.2, G2.OA.1, G3.OA.1, G3.OA.2, G4.OA.1, G4.NBT.3, G5.NBT.2 | 10 |
 | Fractions | K.G.2, G1.G.2, G2.G.1, G2.NF.1, G3.NF.1, G4.NF.1, G4.NF.2, G5.NF.1, G5.NF.2, G5.NF.3 | 10 |
-| Decimals & % | G3.NF.2, G3.NF.3, G4.NBT.4, G4.NF.3, G5.NBT.3 | 5 |
+| Decimals | G4.NF.3, G5.NBT.3 (no G3 rung; no percentages) | 2 |
 | Patterns, algebra, ratio | PK.G.7, (G4.OA.2 supplement), G5.OA.2, G5.OA.1 | 4 |
 | Measurement | length PK-G3, mass/capacity PK-G2, area/volume G3-G5, converting G4-G5 | 17 |
 | Money | K.MD.3, G1.MD.1, G2.MD.3, G3.MD.3 | 4 |

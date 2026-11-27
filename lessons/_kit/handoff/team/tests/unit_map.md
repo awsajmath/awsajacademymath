@@ -10,8 +10,8 @@ Made by `build_unit_map.py` from the site (index.html Units tab + pacing), `sche
 | **Place value (incl. compare, round, negative numbers)** | · | Place Value within 50 (W19)<br>Place Value within 100 (W20)<br>_also: Place Value within 20_ | Place Value (W04) | Place Value (W01) | Place Value (W11) | Place Value (W01)<br>Negative Numbers (W37) | Place Value (W01) |
 | **Addition & subtraction** | Addition & Subtraction (W29)<br>_also: Numbers 6, 7 & 8; Doubles_<br>_also: Numbers 9 & 10; Bonds to 10_<br>_also: Sharing & Grouping; Doubles_ | Addition and Subtraction within 10 (W10)<br>Addition and Subtraction within 20 (W15) | Addition and Subtraction (W01) | Addition and Subtraction (W04) | Addition and Subtraction (W14) | Addition and Subtraction (W03) | _also: Four Operations_ |
 | **Multiplication & division** | Sharing & Grouping; Doubles (W32) | Multiplication and Division (W08) | Multiplication and Division (W29) | Multiplication and Division B (W09)<br>Multiplication and Division A (W10) | Multiplication and Division A (W02)<br>Multiplication and Division B (W04) | Multiplication and Division A (W06)<br>Multiplication and Division B (W06) | Four Operations (W02)<br>_also: Ratio_ |
-| **Fractions** | · | Fractions (W33) | Fractions (W16) | Fractions A (W26)<br>Fractions B (W35) | Fractions (W07) | Fractions A (W11)<br>Fractions B (W16) | Fractions A (W14)<br>Fractions B (W16)<br>Fractions, Decimals and Percentages (W19) |
-| **Decimals & percentages** | · | · | · | · | Decimals A (W33)<br>Decimals B (W35) | Decimals (W05)<br>Decimals and Percentages (W17) | Decimals (W05)<br>_also: Fractions, Decimals and Percentages_ |
+| **Fractions** | · | Fractions (W33) | Fractions (W16) | Fractions A (W26)<br>Fractions B (W35) | Fractions (W07) | Fractions A (W11)<br>Fractions B (W16) | Fractions A (W14)<br>Fractions B (W16)<br>Fractions and Decimals (W19) |
+| **Decimals & percentages** | · | · | · | · | · | Decimals (tenths and hundredths) (W17) | Decimals (W05)<br>_also: Fractions and Decimals_ |
 | **Patterns, algebra & ratio** | Consolidation: Patterns & Relationships (W39)<br>_also: Compare Size, Mass & Capacity; Patterns_<br>_also: 3-D Shapes & Patterns_<br>_also: Patterns, Position & Maps_ | · | · | · | · | · | Algebra (W12)<br>Ratio (W31)<br>Projects & Taskmaster (W38) |
 | **Measurement: length** | Length, Height & Time (W18) | Length and Height (W21) | Length and Height (W20) | Length and Perimeter (W14) | Length and Perimeter (W20) | · | · |
 | **Measurement: mass capacity** | Compare Size, Mass & Capacity; Patterns (W03)<br>Mass & Capacity (W12) | Mass and Volume (W22) | Mass, Capacity and Temperature (W22) | Mass and Capacity (W18) | · | · | · |
@@ -98,32 +98,29 @@ Made by `build_unit_map.py` from the site (index.html Units tab + pacing), `sche
 | G3.OA.2 | Multiplication and Division B | mult_div | W04-W07 | 17 (8) | 3.NBT.A.3, 3.OA.A.3, 3.OA.A.4, 3.OA.B.5, 3.OA.B.6, 3.OA.D.8 | G3.OA.1, G2.NBT.2, G2.NBT.1 | G4.OA.1, G3.NF.1, G3.MD.1 | 7 |
 | G3.OA.90 | Awsaj supplement lessons (domain tests) _(tested with G3.OA.2)_ | mult_div | W05-W05 | 2 (2) | 3.OA.B.5, 3.OA.D.9 | | | 0 |
 | G3.OA.3 | Awsaj supplement lessons _(tested with G3.OA.2)_ | mult_div | W06-W06 | 1 (1) | 3.OA.D.8 | | | 0 |
-| G3.NF.1 | Fractions | fractions | W07-W11 | 16 (15) | 3.NF.A.1, 3.NF.A.2, 3.NF.A.3, 3.NF.A.3.A, 3.NF.A.3.B, 3.NF.A.3.C | G2.NF.1, G3.OA.2 | G4.NF.1, G3.NF.2, G3.NF.3, G4.NBT.4 | 11 |
-| G3.NBT.1 | Place Value | place_value | W11-W14 | 18 (13) | 3.NBT.A.1 | G2.NBT.1 | G4.NBT.1, G3.NBT.2, G3.NF.2, G3.NF.3, G3.MD.1, G3.MD.2, G3.MD.3, G3.MD.4 | 4 |
+| G3.NF.1 | Fractions | fractions | W07-W11 | 16 (15) | 3.NF.A.1, 3.NF.A.2, 3.NF.A.3, 3.NF.A.3.A, 3.NF.A.3.B, 3.NF.A.3.C | G2.NF.1, G3.OA.2 | G4.NF.1 | 11 |
+| G3.NBT.1 | Place Value | place_value | W11-W14 | 18 (13) | 3.NBT.A.1 | G2.NBT.1 | G4.NBT.1, G3.NBT.2, G3.MD.1, G3.MD.2, G3.MD.3, G3.MD.4 | 4 |
 | G3.NBT.2 | Addition and Subtraction | add_sub | W14-W17 | 10 (3) | 3.NBT.A.1, 3.NBT.A.2 | G2.NBT.2, G3.NBT.1 | G4.NBT.2, G3.MD.3, G3.MD.5 | 4 |
 | G3.NBT.90 | Awsaj supplement lessons (domain tests) _(tested with G3.NBT.2)_ | add_sub (+mult_div) | W17-W17 | 1 (1) | 3.NBT.A.2, 3.OA.D.8 | | | 0 |
 | G3.MD.1 | Area | measurement/area_perimeter_volume | W19-W19 | 4 (0) | 3.MD.C.5, 3.MD.C.6 | G3.NBT.1, G3.OA.2, G2.MD.1 | G4.MD.1 | 2 |
 | G3.MD.2 | Length and Perimeter | measurement/length | W20-W22 | 9 (9) | 3.MD.D.8 | G2.MD.1, G3.NBT.1 | G4.MD.1, G4.MD.3, G4.MD.4 | 1 |
 | G3.MD.6 | Awsaj supplement lessons _(tested with G3.MD.2)_ | measurement/area_perimeter_volume (+data, fractions) | W20-W28 | 6 (6) | 3.G.A.2, 3.MD.A.2, 3.MD.B.4, 3.MD.C.7, 3.MD.C.7.A, 3.MD.C.7.B, 3.MD.C.7.C, 3.MD.C.7.D | | | 7 |
-| G3.MD.3 | Money | money | W22-W23 | 7 (0) | 3.NBT.A.1, 3.OA.D.8 | G2.MD.3, G3.NBT.2, G3.NBT.1 | · | 0 |
+| G3.MD.3 | Money | money | W22-W23 | 6 (0) | 3.NBT.A.1, 3.OA.D.8 | G2.MD.3, G3.NBT.2, G3.NBT.1 | · | 0 |
 | G3.MD.4 | Time | time | W24-W26 | 6 (5) | 3.MD.A.1 | G2.MD.4, G3.NBT.1 | · | 1 |
 | G3.MD.5 | Statistics | data | W26-W27 | 7 (2) | 3.MD.B.3 | G2.MD.5, G3.NBT.2 | G4.MD.2 | 1 |
 | G3.G.1 | Shape | geometry/shape | W28-W30 | 8 (6) | 3.G.A.1 | G2.G.2 | G4.G.1 | 4 |
-| G3.NF.2 | Decimals A | decimals | W33-W35 | 10 (3) | 3.NF.A.1, 3.NF.A.2 | G3.NBT.1, G3.NF.1 | G3.NF.3 | 0 |
-| G3.NF.3 | Decimals B | decimals | W35-W37 | 8 (1) | 3.NF.A.1 | G3.NF.2, G3.NBT.1, G3.NF.1 | G4.NBT.4 | 0 |
 | G3.G.2 | Position and Direction | geometry/position | W38-W38 | 5 (4) | 3.G.A.1 | G1.G.3 | G4.G.2 | 0 |
-| G4.NBT.1 | Place Value | place_value | W01-W03 | 15 (0) | 4.NBT.A.1, 4.NBT.A.2, 4.NBT.A.3 | G3.NBT.1 | G4.NBT.5, G4.OA.1, G4.NBT.2, G4.NBT.3, G4.NBT.4, G4.NF.3, G4.MD.1, G4.MD.3, G4.MD.4 | 5 |
+| G4.NBT.1 | Place Value | place_value | W01-W03 | 15 (0) | 4.NBT.A.1, 4.NBT.A.2, 4.NBT.A.3 | G3.NBT.1 | G4.NBT.5, G4.OA.1, G4.NBT.2, G4.NBT.3, G4.NF.3, G4.MD.1, G4.MD.3, G4.MD.4 | 5 |
 | G4.NBT.2 | Addition and Subtraction | add_sub | W03-W10 | 8 (2) | 4.NBT.A.3, 4.NBT.B.4, 4.OA.A.3 | G3.NBT.2, G4.NBT.1 | G4.OA.1, G4.NBT.3, G4.MD.2, G5.NBT.2, G5.MD.3 | 4 |
-| G4.NBT.4 | Decimals | decimals | W05-W06 | 12 (3) | 4.NBT.A.1, 4.NBT.B.4, 4.OA.C.5 | G3.NF.3, G4.NBT.1, G3.NF.1 | G4.NF.3 | 2 |
 | G4.NBT.90 | Awsaj supplement lessons (domain tests) _(tested with G4.NBT.1)_ | place_value (+mult_div) | W05-W06 | 2 (2) | 4.NBT.A.1, 4.NBT.B.5, 4.NBT.B.6 | | | 0 |
 | G4.NBT.3 | Multiplication and Division B | mult_div | W06-W10 | 11 (9) | 4.NBT.B.5, 4.NBT.B.6, 4.OA.A.2, 4.OA.A.3 | G4.OA.1, G4.NBT.2, G4.NBT.1 | G5.NBT.2, G4.NF.1, G4.NF.2, G4.MD.1, G4.MD.3, G4.MD.4 | 7 |
 | G4.OA.1 | Multiplication and Division A | mult_div | W06-W09 | 10 (7) | 4.NBT.A.1, 4.OA.B.4 | G3.OA.2, G4.NBT.2, G4.NBT.1 | G4.NBT.3 | 3 |
-| G4.OA.2 | Awsaj supplement lessons _(tested with G4.OA.1)_ | algebra (+mult_div) | W09-W10 | 3 (3) | 4.OA.A.1, 4.OA.C.5 | | | 2 |
+| G4.OA.2 | Awsaj supplement lessons _(tested with G4.OA.1)_ | algebra (+mult_div) | W09-W10 | 3 (3) | 4.OA.A.1, 4.OA.C.5 | | | 4 |
 | G4.OA.90 | Awsaj supplement lessons (domain tests) _(tested with G4.OA.1)_ | mult_div (+algebra) | W10-W11 | 3 (3) | 4.OA.A.2, 4.OA.A.3, 4.OA.C.5 | | | 0 |
 | G4.NF.1 | Fractions A | fractions | W11-W15 | 18 (12) | 4.NF.A.1, 4.NF.A.2, 4.NF.B.3 | G3.NF.1, G4.NBT.3 | G4.NF.2 | 6 |
-| G4.NF.90 | Awsaj supplement lessons (domain tests) _(tested with G4.NF.1)_ | fractions (+decimals) | W13-W18 | 2 (2) | 4.NF.B.3, 4.NF.C.5 | | | 0 |
+| G4.NF.90 | Awsaj supplement lessons (domain tests) _(tested with G4.NF.1)_ | fractions (+decimals) | W13-W19 | 2 (2) | 4.NF.B.3, 4.NF.C.5 | | | 0 |
 | G4.NF.2 | Fractions B | fractions | W16-W17 | 7 (0) | 4.NF.B.4 | G4.NF.1, G4.NBT.3 | G5.NF.1, G4.NF.3, G5.NBT.3 | 1 |
-| G4.NF.3 | Decimals and Percentages | decimals | W17-W20 | 15 (11) | 4.NBT.A.1, 4.NF.C.5, 4.NF.C.6, 4.NF.C.7 | G4.NBT.4, G4.NBT.1, G4.NF.2 | G5.NBT.3, G4.MD.3 | 5 |
+| G4.NF.3 | Decimals (tenths and hundredths) | decimals | W17-W20 | 15 (8) | 4.MD.A.2, 4.NF.C.5, 4.NF.C.6, 4.NF.C.7 | G4.NBT.1, G4.NF.2 | G5.NBT.3, G4.MD.3 | 5 |
 | G4.G.1 | Shape | geometry/shape | W21-W23 | 10 (4) | 4.G.A.1, 4.G.A.2, 4.MD.C.6, 4.MD.C.7 | G3.G.1 | G5.G.1 | 11 |
 | G4.G.90 | Awsaj supplement lessons (domain tests) _(tested with G4.G.1)_ | geometry/shape | W21-W21 | 1 (1) | 4.G.A.1 | | | 0 |
 | G4.G.2 | Position and Direction | geometry/position | W23-W25 | 6 (6) | 4.G.A.1, 4.G.A.3 | G3.G.2 | G5.G.2 | 2 |
@@ -136,21 +133,21 @@ Made by `build_unit_map.py` from the site (index.html Units tab + pacing), `sche
 | G4.NBT.5 | Negative Numbers | place_value | W37-W38 | 5 (4) |  | G4.NBT.1 | G5.NBT.1 | 0 |
 | G5.NBT.1 | Place Value | place_value | W01-W02 | 8 (1) | 5.NBT.A.1, 5.NBT.A.2 | G4.NBT.5 | G5.NBT.2, G5.NBT.3, G5.MD.1, G5.MD.2 | 2 |
 | G5.NBT.2 | Four Operations | mult_div (+add_sub) | W02-W11 | 21 (11) | 5.NBT.A.2, 5.NBT.B.5, 5.NBT.B.6, 5.NBT.B.7, 5.OA.A.1, 5.OA.A.2 | G4.NBT.3, G4.NBT.2, G5.NBT.1 | G5.OA.1, G5.OA.2, G5.OA.3, G5.NF.1, G5.NF.2, G5.NF.3, G5.MD.1, G5.MD.2 | 3 |
-| G5.NBT.3 | Decimals | decimals | W05-W09 | 9 (6) | 5.NBT.A.1, 5.NBT.A.2, 5.NBT.A.3, 5.NBT.A.4, 5.NBT.B.7 | G4.NF.3, G5.NBT.1, G4.NF.2 | G5.MD.1 | 3 |
+| G5.NBT.3 | Decimals | decimals | W05-W09 | 17 (9) | 5.NBT.A.1, 5.NBT.A.2, 5.NBT.A.3, 5.NBT.A.4, 5.NBT.B.7, 5.OA.B.3 | G4.NF.3, G5.NBT.1, G4.NF.2 | G5.MD.1 | 4 |
 | G5.NBT.90 | Awsaj supplement lessons (domain tests) _(tested with G5.NBT.3)_ | decimals (+place_value) | W06-W08 | 5 (5) | 5.NBT.A.1, 5.NBT.A.2, 5.NBT.A.3.A, 5.NBT.B.7 | | | 0 |
 | G5.OA.90 | Awsaj supplement lessons (domain tests) _(tested with G5.OA.2)_ | algebra | W11-W11 | 2 (2) | 5.OA.A.1, 5.OA.A.2 | | | 0 |
 | G5.OA.2 | Algebra | algebra | W12-W12 | 10 (7) | 5.OA.A.2 | PK.G.7, G5.NBT.2 | G5.OA.1 | 2 |
-| G5.OA.4 | Awsaj supplement lessons _(tested with G5.OA.2)_ | algebra | W13-W13 | 2 (2) | 5.OA.B.3 | | | 1 |
+| G5.OA.4 | Awsaj supplement lessons _(tested with G5.OA.2)_ | algebra | W13-W13 | 2 (2) | 5.OA.B.3 | | | 0 |
 | G5.NF.1 | Fractions A | fractions | W14-W16 | 9 (5) | 5.NF.A.1, 5.NF.A.2 | G4.NF.2, G5.NBT.2 | G5.NF.2 | 4 |
 | G5.NF.2 | Fractions B | fractions | W16-W18 | 7 (2) | 5.NF.B.4, 5.NF.B.6, 5.NF.B.7 | G5.NF.1, G5.NBT.2 | G5.NF.3 | 4 |
 | G5.NF.4 | Awsaj supplement lessons _(tested with G5.NF.2)_ | fractions | W16-W18 | 2 (2) | 5.NF.B.5, 5.NF.B.5.A, 5.NF.B.5.B, 5.NF.B.7, 5.NF.B.7.B, 5.NF.B.7.C | | | 0 |
 | G5.NF.90 | Awsaj supplement lessons (domain tests) _(tested with G5.NF.2)_ | fractions | W17-W17 | 1 (1) | 5.NF.B.4.B | | | 0 |
-| G5.NF.3 | Fractions, Decimals and Percentages | fractions (+decimals) | W19-W19 | 9 (1) | 5.NF.B.3 | G5.NF.2, G5.NBT.2 | · | 2 |
+| G5.NF.3 | Fractions and Decimals | fractions (+decimals) | W19-W19 | 2 (1) | 5.NF.B.3 | G5.NF.2, G5.NBT.2 | · | 2 |
 | G5.MD.1 | Converting Units | measurement/conversion | W20-W21 | 5 (1) | 5.MD.A.1 | G4.MD.3, G5.NBT.1, G5.NBT.2, G5.NBT.3 | · | 2 |
 | G5.MD.2 | Area, Perimeter and Volume | measurement/area_perimeter_volume | W21-W23 | 8 (3) | 5.MD.C.4, 5.MD.C.5 | G4.MD.4, G5.NBT.1, G5.NBT.2 | · | 4 |
 | G5.MD.90 | Awsaj supplement lessons (domain tests) _(tested with G5.MD.2)_ | measurement/conversion | W21-W21 | 1 (1) | 5.MD.A.1 | | | 0 |
 | G5.MD.4 | Awsaj supplement lessons _(tested with G5.MD.2)_ | measurement/area_perimeter_volume (+data) | W24-W25 | 2 (2) | 5.MD.B.2, 5.MD.C.5, 5.MD.C.5.C | | | 1 |
-| G5.MD.3 | Statistics | data | W25-W28 | 6 (2) | 5.G.A.2 | G4.MD.2, G4.NBT.2 | · | 0 |
+| G5.MD.3 | Statistics | data | W25-W28 | 5 (2) | 5.G.A.2 | G4.MD.2, G4.NBT.2 | · | 0 |
 | G5.G.1 | Shape | geometry/shape | W26-W28 | 11 (6) |  | G4.G.1 | · | 0 |
 | G5.G.2 | Position and Direction | geometry/position | W29-W30 | 5 (1) | 5.G.A.1, 5.G.A.2 | G4.G.2 | · | 2 |
 | G5.G.3 | Awsaj supplement lessons _(tested with G5.G.2)_ | geometry/shape | W29-W29 | 1 (1) | 5.G.B.3, 5.G.B.4 | | | 3 |
