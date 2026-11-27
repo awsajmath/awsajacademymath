@@ -52,3 +52,19 @@
 - [support] support cards on 20 problems + 4 warm4_guides; tools preloaded
 - [practice-level] Warm-up 1 is 4 + 4 (PK level); none changed
 - 4 pages + Extra 2, audit 0, 0 FAIL.
+
+## K_Less_than_greater_than_equal_to
+- [support] support cards on 21 problems + 4 warm4_guides; tools preloaded (compare mat + track with each problem's numbers; We Do 3, You Do 8 and exits had no tools: support tools give them)
+- [layout-fill] Extra Practice 5 (You Do 6, Tiny 7 > 4): the towers draw very small in a short Extra cell -> made the cell wide; still small because Extra page 2 is full -> not fixed fully (the question is answerable from "7 > 4"; moving it would need a 3rd Extra page)
+- [practice-level] no operations in warm-ups; none changed
+- 4 pages + Extra 2, audit 0, 0 FAIL.
+
+## K_Measure_length_in_centimetres
+- [layout-fill] half-width cells drew long 10-15 cm rulers under 3-6 cm objects, so rulers and digits were tiny (We Do 1, You Do 1, Extra 1-6) -> each ruler now just longer than its object (n 5 to 11)
+- [tools] ruler tool set "length" to the object's length (TOOLS_SPEC: length = the ruler) and objects not in the tool (marker, eraser, glue, straw, tower) -> 15 cm ruler with start / end on the object, object pencil / ribbon / crayon / stick; Check A/B generic unitmeasure / cube -> pencils 10 and 6, cube train of 6
+- [support] support cards on 22 problems + 4 warm4_guides; tools preloaded
+- [practice-level] Warm-up 3 is 4 + 3 (PK level); none changed
+- note: Extra 7 (two upright towers) is still small in its short Extra cell; answerable from the stem numbers. 4 pages + Extra 2, audit 0, 0 FAIL.
+
+## Steps format (coordinator, 27 Nov)
+- [teacher-notes] steps written as one "1. ... 2. ..." string or list items starting "1. " (double numbered / split in the player) -> plain lists with no leading numbers in K_Add_or_subtract_1_or_2 (8 You Do), K_Count_in_10s (9), K_Count_within_20 (7), K_Estimate_on_a_number_line_to_50 (8), K_Find_a_quarter (helper prefixed numbers on 8 You Do). Re-rendered.

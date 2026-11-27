@@ -42,8 +42,10 @@ def tower(h, n=10, ppu=30, col="#f2a900"):
 
 
 def CMT(length, start=0, kind="pencil"):
-    """the ruler tool set up with this object."""
-    return {"k": "ruler", "unit": "cm", "length": length, "start": start, "object": kind, "max": N}
+    """the ruler tool set up with this object: a 15 cm ruler, the object from `start` to `start + length` (TOOLS_SPEC ruler:
+    `length` is the ruler's length; the tool draws a pencil, ribbon, crayon or stick)."""
+    obj = kind if kind in ("pencil", "ribbon", "crayon", "stick") else "stick"
+    return {"k": "ruler", "unit": "cm", "length": N, "start": start, "end": start + length, "object": obj}
 
 
 L = dict(
@@ -87,25 +89,25 @@ L = dict(
                    "Slide a real strip so its start touches 0: now the end is on 4. 'It is 4 cm long.'"),
     ],
     wedo=[
-        dict(prompt="How long is the crayon?", svg=cm("crayon", 6), work=fr("The crayon is {B} cm long."), a="6 cm",
+        dict(prompt="How long is the crayon?", svg=cm("crayon", 6, n=8), work=fr("The crayon is {B} cm long."), a="6 cm",
              notes="Partner A checks the start: 'Is it lined up with 0?' Partner B reads the end and says the stem. Swap roles for the next problem."),
-        dict(prompt="Which line is longer? Circle.", svg=two(7, 10), work=choices(["A (green)", "B (red)"]), a="B. B is 10 cm. A is 7 cm. 10 is greater than 7.",
+        dict(prompt="Which line is longer? Circle.", svg=two(7, 10, n=11), work=choices(["A (green)", "B (red)"]), a="B. B is 10 cm. A is 7 cm. 10 is greater than 7.",
              notes="Measure each line: A ends on 7, B ends on 10. ASK: 'Which number is greater?' SAY: 'B is longer because 10 is greater than 7.'"),
-        dict(prompt="The end is between 2 marks. How long is it to the nearest cm?", svg=cm("ribbon", 5.3, n=8, color="#2e9e4f"),
+        dict(prompt="The end is between 2 marks. How long is it to the nearest cm?", svg=cm("ribbon", 5.3, n=7, color="#2e9e4f"),
              work=fr("It is about {B} cm long."), a="about 5 cm (nearer to 5 than to 6)",
              notes="ASK: 'Is the end on a mark?' (No, between 5 and 6.) 'Is it nearer to 5 or to 6?' (5.) SAY: 'It is 5 cm to the nearest cm.'"),
-        dict(prompt="Tiny's line is longer than 7 cm. It is shorter than 10 cm. Circle how long it could be.", svg=two(7, 10),
+        dict(prompt="Tiny's line is longer than 7 cm. It is shorter than 10 cm. Circle how long it could be.", svg=two(7, 10, n=11),
              work=choices([6, 8, 11]), a="8 cm (8 or 9 cm are both right)",
              notes="ASK: 'Longer than 7: bigger than 7. Shorter than 10: smaller than 10.' Test each card. SAY: '8 cm or 9 cm can both be right.'"),
     ],
     youdo=[
-        dict(stars=1, prompt="How long is the marker?", svg=cm("marker", 4, n=10), work=fr("{B} cm"), a="4 cm"),
-        dict(stars=1, prompt="How long is the eraser?", svg=cm("eraser", 3, n=10), work=fr("{B} cm"), a="3 cm"),
-        dict(stars=1, prompt="How long is the red ribbon?", svg=cm("ribbon", 9, n=12, color="#e04a3a"), work=fr("{B} cm"), a="9 cm"),
+        dict(stars=1, prompt="How long is the marker?", svg=cm("marker", 4, n=6), work=fr("{B} cm"), a="4 cm"),
+        dict(stars=1, prompt="How long is the eraser?", svg=cm("eraser", 3, n=5), work=fr("{B} cm"), a="3 cm"),
+        dict(stars=1, prompt="How long is the red ribbon?", svg=cm("ribbon", 9, n=10, color="#e04a3a"), work=fr("{B} cm"), a="9 cm"),
         dict(stars=2, prompt="How tall is the tower?", svg=tower(7, n=9, col="#2e9e4f"), work=fr("{B} cm tall"), a="7 cm"),
         dict(stars=2, prompt="Which ribbon is longer? Circle.", svg=two(6, 11, n=12), work=choices(["A (green)", "B (red)"]), a="B (11 cm is longer than 6 cm)"),
-        dict(stars=2, prompt="How long is the glue stick to the nearest cm?", svg=cm("glue", 7.2, n=10), work=fr("about {B} cm"), a="about 7 cm"),
-        dict(stars=3, prompt="Jo says the strip is 10 cm long. True or false? Circle.", svg=cm("ribbon", 9, start=1, n=12, color="#9a6bd1"),
+        dict(stars=2, prompt="How long is the glue stick to the nearest cm?", svg=cm("glue", 7.2, n=9), work=fr("about {B} cm"), a="about 7 cm"),
+        dict(stars=3, prompt="Jo says the strip is 10 cm long. True or false? Circle.", svg=cm("ribbon", 9, start=1, n=11, color="#9a6bd1"),
              work=choices(["True", "False"]), a="False. It does not start at 0. It is 9 cm long."),
         dict(stars=3, prompt="Mo's tower is 9 cm. Ron's tower is 5 cm. Sam's is taller than Ron's and shorter than Mo's. Circle Sam's.",
              svg=svg.side_by_side(tower(9, n=10, col="#e04a3a"), tower(5, n=10, col="#d63aa0"), gap=30),
@@ -113,7 +115,7 @@ L = dict(
     ],
     exit=[
         dict(wide=True, prompt="How long is the straw?", svg=cm("straw", 11), work=fr("The straw is {B} cm long."), a="11 cm"),
-        dict(wide=True, prompt="Which line is longer? Circle.", svg=two(5, 8, n=10), work=choices(["A (green)", "B (red)"]), a="B (8 cm is longer than 5 cm)"),
+        dict(wide=True, prompt="Which line is longer? Circle.", svg=two(5, 8, n=9), work=choices(["A (green)", "B (red)"]), a="B (8 cm is longer than 5 cm)"),
     ],
 )
 
@@ -220,7 +222,8 @@ add_intros(L,
            "In this problem we measure a tower.", "In this problem we compare 2 ribbons.", "In this problem we find the nearest cm.",
            "In this problem we check Jo. Does the strip start at 0?", "In this problem we find how tall Sam's tower could be."],
     exit=["In this problem we measure a straw.", "In this problem we compare 2 lines."])
-add_tools(L, "prereq", [[{"k": "unitmeasure"}], [{"k": "cube"}, {"k": "unitmeasure"}], [{"k": "numberline", "from": 0, "to": 15, "marks": [{"at": 8, "show": "?"}]}]])
+add_tools(L, "prereq", [[{"k": "unitmeasure", "mode": "length", "items": [{"name": "top pencil", "len": 10, "color": "yellow"}, {"name": "bottom pencil", "len": 6, "color": "yellow"}]}],
+                        [{"k": "unitmeasure", "mode": "length", "items": [{"name": "cube train", "len": 6, "color": "blue"}], "unit": "cubes", "units": True}], [{"k": "numberline", "from": 0, "to": 15, "marks": [{"at": 8, "show": "?"}]}]])
 add_tools(L, "ido", [[CMT(8)], [CMT(4, 2, "ribbon")]])
 add_tools(L, "wedo", [[CMT(6, 0, "crayon")], [CMT(7, 0, "ribbon"), CMT(10, 0, "ribbon")], [CMT(5.3, 0, "ribbon")], [{"k": "numberline", "from": 0, "to": 12, "marks": [7, 10]}]])
 add_tools(L, "youdo", [[CMT(4, 0, "marker")], [CMT(3, 0, "eraser")], [CMT(9, 0, "ribbon")], [CMT(7, 0, "tower")], [CMT(6, 0, "ribbon"), CMT(11, 0, "ribbon")],
@@ -235,3 +238,79 @@ L["warm4"] = [
     dict(q=f'20, 19, ... Count back. Circle the next number.{choices([21, 18])}', a="18", slide="Count back: 20, 19, ___", strand="Number line to 20", when="last month", calc=False),
 ]
 L["student_intro"] = "In this lesson we will measure length in centimeters. We start at 0 on the ruler."
+
+
+# ---- 26 Nov additions: visual / concrete support card on every problem, warm-up teacher wording and tools
+def _m(thing, n, start=0, kind=None, near=None, tall=False):
+    """support: measure `thing` (n cm) with a ruler."""
+    end = start + n
+    con = [f"Give a real ruler and a {thing} (or a paper strip {n if near is None else near} cm long).",
+           ("Stand the ruler up next to it. 0 is at the bottom." if tall else "Slide it so the start touches 0."),
+           (f"Read the number at the end: {n if near is None else near}." if near is None else f"The end is between {int(near)} and {int(near) + 1}: nearer {near}.")]
+    if near is None:
+        con.append(f"Check with {n} cubes in a line: they fit from 0 to {n}.")
+    vis = ["Put a finger on 0 under the start.", "Follow the dashed line from the end down to the ruler.", f"Read the number: {n if near is None else near}. Write {n if near is None else near} cm."]
+    if start:
+        vis = [f"The start is on {start}, not 0.", f"Count the cm from {start} to {end}: {n}.", f"It is {n} cm long."]
+    say = f"“The start is lined up with 0. The end is lined up with {n if near is None else near}. It is {n if near is None else near} cm {'tall' if tall else 'long'}.”"
+    return dict(concrete=con, visual=vis, say=say, ideas="Lay 1 cm cubes along the object: each cube is 1 cm, the same as 1 step on the ruler.",
+                tools=[CMT(n, start, kind or thing), {"k": "unitmeasure", "mode": ("height" if tall else "length"), "items": [{"name": thing, "len": round(n)}], "unit": "cubes", "units": True}])
+
+
+def _two(a, b, la="A", lb="B"):
+    lo, hi = (la, lb) if a < b else (lb, la)
+    return dict(concrete=[f"Cut 2 paper strips: {a} cm and {b} cm.", "Line up the starts.", f"The longer strip sticks out: {hi}."],
+                visual=[f"Measure {la}: {a} cm. Measure {lb}: {b} cm.", f"{max(a, b)} is greater than {min(a, b)}.", f"Circle {hi}."],
+                say=f"“{hi} is longer because {max(a, b)} is greater than {min(a, b)}.”",
+                tools=[CMT(a, 0, "ribbon"), CMT(b, 0, "ribbon"), {"k": "unitmeasure", "mode": "length", "items": [{"name": la, "len": a, "color": "green"}, {"name": lb, "len": b, "color": "red"}], "units": True}])
+
+
+_SUP = {
+    "prereq": [dict(concrete=["Hold 2 real pencils.", "Line up one end on the table.", "The one that sticks out further is longer."],
+                    visual=["Draw a line down at the start of both pencils.", "Which tip goes further? Circle it."], say="“Line up the start. The top pencil is longer.”",
+                    tools=[{"k": "unitmeasure", "mode": "length", "items": [{"name": "top pencil", "len": 10, "color": "yellow"}, {"name": "bottom pencil", "len": 6, "color": "yellow"}]}]),
+               dict(concrete=["Build a train of 6 cubes.", "Touch and count each cube.", "It is 6 cubes long."], visual=["Cross each cube in the picture as you count.", "Write 6."],
+                    say="“1 number for each cube: 6 cubes long.”", tools=[{"k": "unitmeasure", "mode": "length", "items": [{"name": "cube train", "len": 6, "color": "blue"}], "unit": "cubes", "units": True}]),
+               dict(concrete=["Put a finger on 6 on a real ruler.", "Slide to the next number: 7, then 8."], visual=["Point to 6, 7 on a number line.", "The next number is 8."],
+                    say="“6, 7, 8. The ruler numbers go up in 1s.”", tools=[{"k": "numberline", "from": 0, "to": 15, "marks": [6, 7, {"at": 8, "show": "?"}]}])],
+    "ido": [_m("pencil", 8), dict(_m("ribbon", 4, start=2), concrete=["Put a paper strip on a ruler from 2 to 6.", "Slide it so its start touches 0.", "Now the end is on 4: it is 4 cm, not 6."],
+                                  say="“Tiny read the end, 6, but the start was on 2. It is 4 cm long.”")],
+    "wedo": [_m("crayon", 6), _two(7, 10), _m("ribbon", 5.3, near=5),
+             dict(concrete=["Cut strips of 6, 8 and 11 cm.", "Lay each next to the 7 cm and 10 cm lines.", "Only 8 is longer than 7 and shorter than 10."],
+                  visual=["Ring 7 and 10 on a ruler.", "The answer is between them: 8 or 9."], say="“Longer than 7 and shorter than 10: 8 cm.”",
+                  tools=[{"k": "numberline", "from": 0, "to": 12, "marks": [7, 10]}, CMT(8, 0, "ribbon")])],
+    "youdo": [_m("marker", 4), _m("eraser", 3), _m("ribbon", 9), _m("tower", 7, tall=True), _two(6, 11), _m("glue stick", 7.2, near=7),
+              dict(_m("ribbon", 9, start=1), concrete=["Put a paper strip on a ruler from 1 to 10.", "Slide it so its start touches 0.", "The end is now on 9: 9 cm, not 10. False."],
+                   say="“The strip starts on 1, not 0. It is 9 cm long. Jo is wrong.”"),
+              dict(concrete=["Build towers of 9 and 5 cubes.", "Build a tower between them: taller than 5, shorter than 9.", "6, 7 or 8 cubes. Circle 7."],
+                   visual=["Ring 5 and 9 on a number line.", "Test 4, 7, 10: only 7 is between."], say="“7 cm is taller than 5 cm and shorter than 9 cm.”",
+                   tools=[{"k": "numberline", "from": 0, "to": 10, "marks": [5, 9]}, {"k": "unitmeasure", "mode": "height", "items": [{"name": "Mo", "len": 9}, {"name": "Ron", "len": 5}], "unit": "cubes", "units": True}])],
+    "exit": [_m("straw", 11), _two(5, 8)],
+}
+for _sec, _lst in _SUP.items():
+    assert len(_lst) == len(L[_sec]), (_sec, len(_lst), len(L[_sec]))
+    for _p, _s in zip(L[_sec], _lst):
+        _p["guide"] = _p["guide"] + _gd(support=_s)
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we count stars.", steps=["Touch each star once.", "Say 1 number for each.", "Write 7."], point="The last number we say is how many: 7.",
+        ell="Frame: “There are 7 stars.”", tier2="Put a counter on each star.", watch="Counting a star twice. Response: “Touch each one once.”",
+        tools=[{"k": "objects", "kind": "star", "n": 7}],
+        support=dict(concrete=["Put a counter on each star.", "Move them to a ten frame: 7."], visual=["Cross each star as you count."], say="“4 and 3 more is 7.”",
+                     tools=[{"k": "tenframe", "count": 7}])),
+    _gd(intro="In this box we find the square.", steps=["Look at each shape.", "Count the sides of the middle shape: 4.", "Circle the square."],
+        point="A square has 4 straight sides, all the same length.", ell="Frame: “This is a square.”", tier2="Trace real shapes.",
+        watch="Circling the circle. Response: “Count its sides.”", tools=[{"k": "shapes2d", "shapes": ["circle", "square", "triangle"], "hideNames": True}],
+        support=dict(concrete=["Give a circle, square and triangle block.", "Count the sides of each.", "4 same sides: the square."], visual=["Dot each side.", "4 dots: the square."],
+                     say="“A square has 4 sides, all the same.”", tools=[{"k": "shapes2d", "shapes": ["circle", "square", "triangle"], "show": ["sides"]}])),
+    _gd(intro="In this box we put 4 and 3 together.", steps=["Show 4 fingers.", "Put up 3 more: 5, 6, 7.", "Circle 7."], point="4 and 3 more make 7: more makes the number bigger.",
+        ell="Frame: “4 and 3 more is 7.”", tier2="Use 4 red and 3 yellow counters.", watch="Circling 1 (took away). Response: “More: bigger or smaller?”",
+        tools=[{"k": "tenframe", "count": 7}],
+        support=dict(concrete=["Put 4 red and 3 yellow counters on a ten frame.", "Count on from 4: 5, 6, 7."], visual=["Draw 4 dots and 3 dots.", "Count: 7."],
+                     say="“4 and 3 more is 7.”", tools=[{"k": "tenframe", "count": 7}, {"k": "partwhole", "whole": 7, "parts": [4, 3]}])),
+    _gd(intro="In this box we count back from 20.", steps=["Read 20, 19.", "Say the next number going back.", "Circle 18."], point="Counting back: each number is 1 less.",
+        ell="Frame: “After 19 comes 18 when we count back.”", tier2="Step back on a number line.", watch="Circling 21. Response: “Back means smaller.”",
+        tools=[{"k": "numberline", "from": 15, "to": 21, "marks": [20, 19, {"at": 18, "show": "?"}]}],
+        support=dict(concrete=["Stand on 20 on a floor number line.", "Step back: 19, 18."], visual=["Point to 20, 19 on a line.", "1 more step back: 18."],
+                     say="“20, 19, 18. 1 less each time.”", tools=[{"k": "numbertrack", "from": 20, "to": 15}])),
+]
