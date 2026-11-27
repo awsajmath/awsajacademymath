@@ -5607,6 +5607,17 @@
    "ccss": "K.OA.A.1, 1.OA.C.6"
   },
   {
+   "id": "K_Subtraction_counting_back",
+   "grade": "K",
+   "title": "Subtraction - counting back",
+   "path": "lessons/k-subtraction-counting-back/",
+   "sheet": "lessons/k-subtraction-counting-back/sheet.pdf",
+   "extra": "lessons/k-subtraction-counting-back/extra.pdf",
+   "slides": 25,
+   "wrm": "WRM Year 1 · Spring Block 2 · Step 7",
+   "ccss": "K.OA.A.1, 1.OA.C.5"
+  },
+  {
    "id": "K_Subtraction_find_a_part",
    "grade": "K",
    "title": "Subtraction - find a part",
