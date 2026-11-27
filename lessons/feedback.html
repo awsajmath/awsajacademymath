@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Lesson feedback</title>
+<!-- Teacher page: the 💬 feedback sent from the lessons and the site (tracker GET /api/feedback, lessons/_kit/TRACKER_FEEDBACK.md).
+     Uses the tracker sign-in saved by the home page (localStorage awsaj_trk). Shows this browser's waiting notes too
+     (localStorage awsaj_feedback_queue), so notes can be read before the tracker route is installed. -->
+<style>
+:root{--ink:#1a1614;--ink2:#555;--line:#d9d2c5;--paper:#fff;--bg:#f6f2ea;--blue:#1F5FA8;--warn:#8a4b00;--warnbg:#fff4e0}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.45 system-ui,-apple-system,'Segoe UI',sans-serif}
+header{background:#1d2a3a;color:#fff;padding:14px 20px;display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center}
+header h1{margin:0;font-size:20px}header .who{font-size:13px;opacity:.85;margin-left:auto}
+header a{color:#ffd84d}
+main{max-width:1200px;margin:0 auto;padding:16px}
+.banner{border-radius:10px;padding:12px 14px;margin:0 0 14px;border:1px solid}
+.banner.warn{background:var(--warnbg);border-color:#e8b46a;color:#5a3300}
+.banner.err{background:#fdecea;border-color:#e6a39b;color:#7a1d14}
+.banner.ok{background:#eaf4ec;border-color:#a9d3b1;color:#1d4d27}
+.banner code{background:rgba(0,0,0,.06);padding:1px 4px;border-radius:4px}
+.filters{display:flex;flex-wrap:wrap;gap:8px 10px;align-items:flex-end;background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:10px 12px;margin-bottom:12px}
+.filters label{display:flex;flex-direction:column;font-size:12px;color:var(--ink2);gap:3px}
+.filters select,.filters input{font:14px system-ui,sans-serif;padding:6px 8px;border:1px solid #bbb;border-radius:7px;min-width:120px;max-width:220px;background:#fff}
+.filters button,.act button{font:14px system-ui,sans-serif;padding:7px 12px;border:1px solid #999;border-radius:7px;background:#f3f3f3;cursor:pointer}
+.filters .n{margin-left:auto;font-size:13px;color:var(--ink2);align-self:center}
+.grid{display:grid;grid-template-columns:280px 1fr;gap:14px;align-items:start}
+@media (max-width:820px){.grid{grid-template-columns:1fr}}
+.side .card{background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:10px 12px;margin-bottom:12px}
+.side h2{font-size:13px;letter-spacing:.06em;text-transform:uppercase;margin:0 0 6px;color:var(--ink2)}
+.side ol{list-style:none;margin:0;padding:0}
+.side li{display:flex;gap:8px;justify-content:space-between;padding:3px 0;border-bottom:1px dashed #eee;font-size:13px;cursor:pointer}
+.side li:hover{color:var(--blue)}.side li b{font-variant-numeric:tabular-nums}
+.side li span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.side .empty{font-size:13px;color:var(--ink2)}
+.items{display:flex;flex-direction:column;gap:10px}
+.it{background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:10px 12px}
+.it.done{opacity:.6}
+.it .top{display:flex;flex-wrap:wrap;gap:6px;align-items:center;font-size:13px;color:var(--ink2)}
+.chip{display:inline-block;border-radius:10px;padding:1px 8px;font-size:12px;font-weight:600;border:1px solid}
+.t-problem{background:#e8f0fb;border-color:#9bb7e0;color:#1F4E8C}.t-tool{background:#f3e8fb;border-color:#c4a3e0;color:#5b2a86}
+.t-slide{background:#e8f6f0;border-color:#9fd0b6;color:#1d6b45}.t-general{background:#f1f1f1;border-color:#bbb;color:#444}
+.tag{background:#fff;border-color:#9aaabd;color:#1d2a3a;font-weight:500}
+.q{background:#fff4e0;border-color:#e8b46a;color:#5a3300}
+.it .what{margin:6px 0 2px;font-weight:600}
+.it .ptext{font-size:13px;color:var(--ink2);margin:0 0 4px}
+.it .note{white-space:pre-wrap;margin:6px 0;font-size:15px}
+.it .meta{font-size:12px;color:#777;display:flex;flex-wrap:wrap;gap:4px 12px}
+.it .meta a{color:var(--blue)}
+.it .cfg{font:12px ui-monospace,Menlo,Consolas,monospace;color:#555;word-break:break-word}
+.act{margin-top:6px;display:flex;gap:6px;flex-wrap:wrap}
+.act button{padding:4px 10px;font-size:13px}
+h2.sec{font-size:16px;margin:20px 0 8px}
+.loading{color:var(--ink2);padding:20px 0}
+</style>
+</head>
+<body>
+<header><h1>💬 Lesson feedback</h1><a href="../index.html">← Home</a><span class="who" id="who"></span></header>
+<main>
+  <div id="banner"></div>
+  <div class="filters" id="filters">
+    <label>Type<select id="fType"><option value="">All</option><option value="problem">Problem</option><option value="tool">Tool</option><option value="slide">Slide / page</option><option value="general">General</option></select></label>
+    <label>Grade<select id="fGrade"><option value="">All</option></select></label>
+    <label>Lesson<select id="fLesson"><option value="">All</option></select></label>
+    <label>Tool<select id="fTool"><option value="">All</option></select></label>
+    <label>Tag<select id="fTag"><option value="">All</option></select></label>
+    <label>Status<select id="fStatus"><option value="open">Open</option><option value="done">Done</option><option value="wontfix">Won't fix</option><option value="all">All</option></select></label>
+    <label>Search<input id="fText" type="search" placeholder="Words in the note"></label>
+    <button type="button" id="fClear">Clear</button>
+    <button type="button" id="xCopy" title="Copy the notes shown, as text to paste into Claude">📋 Copy for Claude</button>
+    <button type="button" id="xJson" title="Download the notes shown (JSON)">⬇ JSON</button>
+    <button type="button" id="xCsv" title="Download the notes shown (spreadsheet)">⬇ CSV</button>
+    <span class="n" id="count"></span>
+  </div>
+  <div class="grid">
+    <div class="side">
+      <div class="card"><h2>By type</h2><ol id="byType"></ol></div>
+      <div class="card"><h2>By tool</h2><ol id="byTool"></ol></div>
+      <div class="card"><h2>By problem</h2><ol id="byProblem"></ol></div>
+      <div class="card"><h2>By lesson</h2><ol id="byLesson"></ol></div>
+    </div>
+    <div>
+      <div class="items" id="items"><div class="loading">Loading feedback…</div></div>
+      <div id="localBox"></div>
+    </div>
+  </div>
+</main>
+<script>
+(function () {
+  'use strict';
+  const TRACKER = 'https://awsaj-math-tracker-api.tjm-my-worker.workers.dev';
+  const QKEY = 'awsaj_feedback_queue';
+  const $ = id => document.getElementById(id);
+  const esc = s => String(s == null ? '' : s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
+  const auth = () => { try { return JSON.parse(localStorage.getItem('awsaj_trk') || 'null') || {}; } catch (e) { return {}; } };
+  const queue = () => { try { const q = JSON.parse(localStorage.getItem(QKEY) || '[]'); return Array.isArray(q) ? q : []; } catch (e) { return []; } };
+  const A = auth();
+  $('who').innerHTML = A.teacher ? 'Signed in as <b>' + esc(A.teacher.name || A.teacher.email || 'teacher') + '</b>' : 'Not signed in: sign in on the <a href="../index.html">home page</a> (My Teaching) to mark notes done.';
+
+  const parseJ = (v, d) => { if (v == null || v === '') return d; if (typeof v !== 'string') return v; try { return JSON.parse(v); } catch (e) { return d; } };
+  // one shape for a tracker row (snake_case columns) and a waiting note (the player's camelCase keys)
+  function norm(r, local) {
+    let tags = parseJ(r.tags, null);
+    if (!Array.isArray(tags)) tags = String(r.kind || '').split(',').map(s => s.trim()).filter(Boolean);
+    let type = r.type || (r.tool ? 'tool' : (r.problem || r.problem_label || r.problemLabel) ? 'problem' : 'slide');
+    const grade = r.grade || (String(r.lesson || '').match(/^(PK|K|G\d)/) || [])[1] || '';
+    return { id: r.id, local: !!local, type, lesson: r.lesson || '', grade, title: r.title || '',
+      problem: r.problem || '', problemLabel: r.problem_label || r.problemLabel || '', problemText: r.problem_text || r.problemText || '',
+      tool: r.tool || '', toolCfg: parseJ(r.tool_cfg != null ? r.tool_cfg : r.toolCfg, null), toolState: parseJ(r.tool_state != null ? r.tool_state : r.toolState, null),
+      view: r.view || '', slide: r.slide, section: r.section || '', page: r.page, tags,
+      text: r.text != null && r.text !== '' ? r.text : String(r.note || '').split('\n\n')[0], note: r.note || '',
+      name: r.name || '', teacher: r.teacher || '', at: r.created_at || r.at || '', url: r.url || '', ua: r.ua || '', device: r.device || '',
+      version: r.version || '', status: local ? 'waiting' : (r.status || 'open'), reply: r.reply || '' };
+  }
+  let rows = [], state = 'loading', localRows = queue().map(x => norm(x, true));
+  const F = () => ({ type: $('fType').value, grade: $('fGrade').value, lesson: $('fLesson').value, tool: $('fTool').value, tag: $('fTag').value, status: $('fStatus').value, text: $('fText').value.trim().toLowerCase() });
+  const match = (r, f) => (!f.type || r.type === f.type) && (!f.grade || r.grade === f.grade) && (!f.lesson || r.lesson === f.lesson) &&
+    (!f.tool || r.tool === f.tool) && (!f.tag || r.tags.includes(f.tag)) && (r.local || f.status === 'all' || r.status === f.status) &&
+    (!f.text || (r.note + ' ' + r.problemLabel + ' ' + r.problemText + ' ' + r.name + ' ' + r.title).toLowerCase().includes(f.text));
+  function fillSelect(sel, values, labelOf) {
+    const v = sel.value, first = sel.options[0].outerHTML;
+    sel.innerHTML = first + [...new Set(values.filter(Boolean))].sort().map(x => `<option value="${esc(x)}">${esc(labelOf ? labelOf(x) : x)}</option>`).join('');
+    if ([...sel.options].some(o => o.value === v)) sel.value = v;
+  }
+  function options() {
+    const all = rows.concat(localRows), titles = {};
+    all.forEach(r => { if (r.lesson && r.title) titles[r.lesson] = r.title; });
+    fillSelect($('fGrade'), all.map(r => r.grade));
+    fillSelect($('fLesson'), all.map(r => r.lesson), x => titles[x] ? titles[x] + ' (' + x + ')' : x);
+    fillSelect($('fTool'), all.map(r => r.tool));
+    fillSelect($('fTag'), [].concat(...all.map(r => r.tags)));
+  }
+  function counts(list, key, el, setF) {
+    const m = new Map(); list.forEach(r => { const k = key(r); if (k) m.set(k, (m.get(k) || 0) + 1); });
+    const top = [...m.entries()].sort((a, b) => b[1] - a[1]).slice(0, 25);
+    el.innerHTML = top.length ? top.map(([k, n]) => `<li data-k="${esc(k)}" title="${esc(k)}"><span>${esc(k)}</span><b>${n}</b></li>`).join('') : '<li class="empty">None yet</li>';
+    el.onclick = e => { const li = e.target.closest('li[data-k]'); if (li && setF) { setF(li.dataset.k); render(); } };
+  }
+  const when = s => { const d = new Date(s); return isNaN(d) ? s : d.toLocaleString(undefined, { dateStyle: 'medium', timeStyle: 'short' }); };
+  const short = o => { if (!o) return ''; const c = Object.assign({}, o); delete c.k; const s = JSON.stringify(c); return s === '{}' ? '' : s.slice(0, 300); };
+  function card(r) {
+    const where = r.view === 'sheet' ? 'Sheet page ' + (r.page || '?') : r.view === 'home' ? 'Home page' : r.slide ? 'Slide ' + r.slide + (r.section ? ' · ' + r.section : '') : r.section;
+    const what = r.type === 'problem' ? (r.problemLabel || r.problem || 'A problem') : r.type === 'tool' ? 'Tool: ' + (r.tool || '?') + (r.problemLabel ? ' · for ' + r.problemLabel : '')
+      : r.type === 'general' ? 'General (the site / player)' : (where || 'This slide');
+    const link = r.url ? `<a href="${esc(r.url)}" target="_blank" rel="noopener">open</a>` : '';
+    const acts = !r.local && A.token && r.id != null ? `<div class="act">${r.status !== 'done' ? `<button data-st="done" data-id="${r.id}">✓ Mark done</button>` : `<button data-st="open" data-id="${r.id}">↺ Reopen</button>`}${r.status !== 'wontfix' ? `<button data-st="wontfix" data-id="${r.id}">Won't fix</button>` : ''}</div>` : '';
+    return `<div class="it${r.status === 'done' || r.status === 'wontfix' ? ' done' : ''}">
+<div class="top"><span class="chip t-${esc(r.type)}">${esc(r.type)}</span>${r.local ? '<span class="chip q">waiting on this device</span>' : r.status !== 'open' ? `<span class="chip tag">${esc(r.status)}</span>` : ''}
+${r.tags.map(t => `<span class="chip tag">${esc(t)}</span>`).join('')}<span>${esc(r.grade)} · ${esc(r.title || r.lesson)}</span><span>· ${esc(where || '')}</span><span>· ${esc(when(r.at))}</span></div>
+<div class="what">${esc(what)}</div>${r.problemText ? `<div class="ptext">${esc(r.problemText)}</div>` : ''}
+<div class="note">${esc(r.text || '(no note)')}</div>
+${r.tool && (r.toolCfg || r.toolState) ? `<div class="cfg">${r.toolCfg ? 'values ' + esc(short(r.toolCfg)) : ''}${r.toolState ? ' · now ' + esc(short(r.toolState)) : ''}</div>` : ''}
+${r.reply ? `<div class="ptext">Reply: ${esc(r.reply)}</div>` : ''}
+<div class="meta"><span>${esc(r.name || r.teacher || 'no name')}</span>${r.device ? `<span>${esc(r.device)}</span>` : ''}${r.version ? `<span>${esc(r.version)}</span>` : ''}${r.ua ? `<span title="${esc(r.ua)}">${esc(r.ua.split(' · ').slice(0, 2).join(' · '))}</span>` : ''}${link}</div>${acts}</div>`;
+  }
+  function render() {
+    const f = F(), list = (state === 'ok' ? rows : []).concat(localRows).filter(r => match(r, f));
+    $('count').textContent = list.length + ' note' + (list.length === 1 ? '' : 's');
+    counts(list, r => r.type, $('byType'), k => $('fType').value = k);
+    counts(list, r => r.tool, $('byTool'), k => $('fTool').value = k);
+    counts(list, r => (r.problemLabel || r.problem) ? (r.title || r.lesson) + ' · ' + (r.problemLabel || r.problem) : '', $('byProblem'), null);
+    counts(list, r => r.lesson, $('byLesson'), k => $('fLesson').value = k);
+    const server = list.filter(r => !r.local), local = list.filter(r => r.local);
+    $('items').innerHTML = state === 'loading' ? '<div class="loading">Loading feedback…</div>'
+      : state === 'ok' ? (server.length ? server.map(card).join('') : '<div class="loading">No feedback matches these filters.</div>') : '';
+    $('localBox').innerHTML = localRows.length ? `<h2 class="sec">Waiting in this browser (${localRows.length})</h2>
+<div class="act" style="margin-bottom:8px"><button type="button" id="dlLocal">⬇ Download these notes (JSON)</button></div><div class="items">${local.map(card).join('') || '<div class="loading">None match these filters.</div>'}</div>` : '';
+    const dl = $('dlLocal'); if (dl) dl.onclick = () => { const a = document.createElement('a');
+      a.href = URL.createObjectURL(new Blob([JSON.stringify(queue(), null, 2)], { type: 'application/json' })); a.download = 'feedback-waiting.json'; a.click(); };
+  }
+  // export the notes that match the filters: text for Claude, JSON, CSV
+  const shown = () => { const f = F(); return (state === 'ok' ? rows : []).concat(localRows).filter(r => match(r, f)); };
+  function digest(list) {
+    const out = ['# Awsaj lesson feedback (' + list.length + ' notes, exported ' + new Date().toISOString().slice(0, 16).replace('T', ' ') + ')', ''];
+    const by = new Map(); list.forEach(r => { const k = (r.grade ? r.grade + ' · ' : '') + (r.title || r.lesson || 'site'); if (!by.has(k)) by.set(k, []); by.get(k).push(r); });
+    [...by.keys()].sort().forEach(k => {
+      out.push('## ' + k + (by.get(k)[0].lesson ? ' (' + by.get(k)[0].lesson + ')' : ''));
+      by.get(k).forEach(r => {
+        const where = r.view === 'sheet' ? 'sheet p' + (r.page || '?') : r.view === 'home' ? 'home page' : r.slide ? 'slide ' + r.slide + (r.section ? ' · ' + r.section : '') : (r.section || '');
+        out.push('- [' + (r.id != null ? '#' + r.id : 'waiting') + ' · ' + r.type + (r.tags.length ? ' · ' + r.tags.join(', ') : '') + ' · ' + r.status + '] ' +
+          (r.problemLabel ? r.problemLabel + ': ' : '') + (r.text || '(no note)').replace(/\s+/g, ' '));
+        const d = [];
+        if (r.problemText) d.push('problem: ' + r.problemText.replace(/\s+/g, ' '));
+        if (r.tool) d.push('tool: ' + r.tool + (r.toolCfg ? ' ' + JSON.stringify(r.toolCfg) : '') + (r.toolState ? ' now ' + JSON.stringify(r.toolState) : ''));
+        if (where) d.push('where: ' + where);
+        d.push((r.name || r.teacher || 'no name') + (r.device ? ' · ' + r.device : '') + ' · ' + (r.at || '').slice(0, 16) + (r.version ? ' · ' + r.version : ''));
+        out.push('  ' + d.join(' | '));
+      });
+      out.push('');
+    });
+    return out.join('\n');
+  }
+  function save(name, text, type) { const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([text], { type })); a.download = name; a.click(); }
+  const stamp = () => new Date().toISOString().slice(0, 10);
+  $('xCopy').onclick = async () => {
+    const t = digest(shown());
+    try { await navigator.clipboard.writeText(t); $('xCopy').textContent = '✓ Copied — paste it into Claude'; }
+    catch (e) { save('feedback-for-claude-' + stamp() + '.md', t, 'text/markdown'); $('xCopy').textContent = '✓ Saved as a file'; }
+    setTimeout(() => { $('xCopy').textContent = '📋 Copy for Claude'; }, 3000);
+  };
+  $('xJson').onclick = () => save('feedback-' + stamp() + '.json', JSON.stringify(shown(), null, 2), 'application/json');
+  $('xCsv').onclick = () => {
+    const cols = ['id', 'status', 'type', 'grade', 'lesson', 'title', 'problemLabel', 'problemText', 'tool', 'toolCfg', 'tags', 'text', 'view', 'slide', 'page', 'name', 'teacher', 'device', 'at', 'url', 'version'];
+    const cell = v => { v = v == null ? '' : typeof v === 'object' ? JSON.stringify(v) : String(v); return /[",\n]/.test(v) ? '"' + v.replace(/"/g, '""') + '"' : v; };
+    save('feedback-' + stamp() + '.csv', '\ufeff' + [cols.join(',')].concat(shown().map(r => cols.map(c => cell(r[c])).join(','))).join('\r\n'), 'text/csv');
+  };
+  function banner(kind, html) { $('banner').innerHTML = html ? `<div class="banner ${kind}">${html}</div>` : ''; }
+  async function load() {
+    state = 'loading'; render();
+    const h = {}; if (A.token) h.authorization = 'Bearer ' + A.token;
+    const st = $('fStatus').value;
+    try {
+      const r = await fetch(TRACKER + '/api/feedback?status=' + encodeURIComponent(st) + '&limit=2000', { headers: h });
+      if (r.status === 404) {
+        state = 'missing';
+        banner('warn', '<b>The tracker has not been set up for feedback yet</b> — see <a href="https://github.com/timjmills/awsajacademymath/blob/drafts-w09/lessons/_kit/TRACKER_FEEDBACK.md" target="_blank" rel="noopener">TRACKER_FEEDBACK.md</a> (steps for the Cloudflare dashboard). ' +
+          (localRows.length ? `Until then, notes wait in each teacher's browser. This browser has <b>${localRows.length}</b>, shown below.` : 'Until then, notes wait in each teacher\'s browser. This browser has none waiting.'));
+      } else if (r.status === 401 || r.status === 403) {
+        state = 'auth'; banner('err', 'Please sign in first: open the <a href="../index.html">home page</a>, then My Teaching, and come back to this page.');
+      } else if (!r.ok) {
+        state = 'error'; banner('err', 'The tracker answered with an error (' + r.status + '). Try again later.');
+      } else {
+        const d = await r.json(); rows = (Array.isArray(d) ? d : d.items || []).map(x => norm(x, false)); state = 'ok'; banner('', '');
+      }
+    } catch (e) {
+      state = 'error'; banner('err', 'Could not reach the tracker (' + esc(e.message) + '). Check the internet connection.' + (localRows.length ? ' This browser\'s waiting notes are shown below.' : ''));
+    }
+    options(); render();
+  }
+  $('items').addEventListener('click', async e => {
+    const b = e.target.closest('button[data-st]'); if (!b) return;
+    b.disabled = true;
+    try {
+      const r = await fetch(TRACKER + '/api/feedback/status', { method: 'POST', headers: { 'content-type': 'application/json', authorization: 'Bearer ' + A.token },
+        body: JSON.stringify({ id: +b.dataset.id, status: b.dataset.st }) });
+      if (!r.ok) throw new Error('tracker ' + r.status);
+      const row = rows.find(x => String(x.id) === b.dataset.id); if (row) row.status = b.dataset.st; render();
+    } catch (err) { b.disabled = false; banner('err', 'Could not change it (' + esc(err.message) + ').'); }
+  });
+  ['fType', 'fGrade', 'fLesson', 'fTool', 'fTag', 'fText'].forEach(id => $(id).addEventListener('input', render));
+  $('fStatus').addEventListener('change', load);
+  $('fClear').onclick = () => { ['fType', 'fGrade', 'fLesson', 'fTool', 'fTag', 'fText'].forEach(id => $(id).value = ''); render(); };
+  const qs = new URLSearchParams(location.search);
+  [['type', 'fType'], ['status', 'fStatus'], ['q', 'fText']].forEach(([k, id]) => { if (qs.get(k)) $(id).value = qs.get(k); });
+  load();
+})();
+</script>
+</body>
+</html>
