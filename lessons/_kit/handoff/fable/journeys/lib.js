@@ -73,14 +73,24 @@ const OVERLAY = () => {
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', mk); else mk();
 };
 let FF = null; const hasFfmpeg = () => { if (FF === null) { try { require('child_process').execFileSync('ffmpeg', ['-version'], { stdio: 'ignore' }); FF = true; } catch (e) { FF = false; } } return FF; };
-const TARGET_MIN = 44;               // px, WCAG 2.5.5 / Tim's board: 56 wanted for the pen palette
+const TARGET_MIN = 44;
+// APLUS=1: run the journeys with the new layout (A+, lessons/_kit/handoff/team/APLUS.md) switched on. The old buttons are
+// hidden there; each tap goes to the A+ button that does the same (the map below), and tool windows may sit in a tab of the
+// side deck or on the stage (not only body > .panel).
+const APLUS = process.env.APLUS === '1';
+const PANEL = APLUS ? '.panel' : 'body > .panel';
+const APMAP = [[/^#next$/, '#apNext'], [/^#prev$/, '#apPrev'], [/^#pkDn$/, '#apNext'], [/^#pkUp$/, '#apPrev'], [/^#modeSlides$/, '#apViews [data-v=slides]'],
+  [/^#modeSheet$/, '#apViews [data-v=sheet]'], [/^#navToc$/, '#aphdr [data-open=contents]'], [/^#guideBtn$/, '#aphdr [data-open=guide]'], [/^#guideX$/, '#aphdr [data-open=guide]'],
+  [/^#moreBtn$/, '#apAll'], [/^#fbBtn$/, '#apFbB'], [/^#bar \[data-tool="(\w+)"\]$/, '#apTeach [data-ink="$1"]'], [/^#undo$/, '#apUndo'], [/^#clear$/, '#apPen [data-clear]'],
+  [/^#navPrint$/, '#apPrint'], [/^#xpBtn$/, '#apHdrXp'], [/^#bar \.sw\[data-col="([^"]+)"\]$/, '#apPen [data-col="$1"]']];
+const apSel = sel => { if (!APLUS) return sel; for (const [re, to] of APMAP) if (re.test(sel)) return sel.replace(re, to); return sel; };               // px, WCAG 2.5.5 / Tim's board: 56 wanted for the pen palette
 
 /* ---------------- server ---------------- */
 function freePort(start) {
   return new Promise(res => { const s = net.createServer(); s.once('error', () => res(freePort(start + 1)));
     s.listen(start, '127.0.0.1', () => { const p = s.address().port; s.close(() => res(p)); }); });
 }
-async function serve(root = REPO, start = 8790) {
+async function serve(root = REPO, start = +process.env.JOURNEY_PORT || 8790) {
   let port = await freePort(start); if (port === 8765) port = await freePort(8766);
   const ps = spawn('python3', ['-m', 'http.server', String(port), '--bind', '127.0.0.1', '--directory', root], { stdio: 'ignore' });
   for (let i = 0; i < 50; i++) { // wait until it answers
@@ -129,6 +139,7 @@ class Teacher {
     this.pace = this.run.opt.pace != null ? +this.run.opt.pace : this.video ? 1 : 0;
     if (this.video) c.recordVideo = { dir: path.join(this.run.out, 'videos', 'tmp'), size: c.viewport };
     this.ctx = await b.newContext(c);
+    if (APLUS) await this.ctx.addInitScript(() => { try { if (!localStorage.getItem('awsajPlayer:layout')) localStorage.setItem('awsajPlayer:layout', 'aplus'); } catch (e) { } });
     if (this.video) await this.ctx.addInitScript(OVERLAY);
     // never reach the internet (feedback tracker, fonts): answer the tracker with OK and record what was sent
     this.sent = [];
@@ -212,7 +223,7 @@ class Teacher {
   async settle(max = 4000) {
     const t0 = Date.now();
     await this.page.evaluate(max => new Promise(res => {
-      const sig = () => [...document.querySelectorAll('#stage, #sheet, #guide, body > .panel, .sfocus, #ydpop')].map(e => { const r = e.getBoundingClientRect(); return [r.left, r.top, r.width, r.height].map(Math.round).join(','); }).join('|') + document.querySelectorAll('#sheet .spage').length;
+      const sig = () => [...document.querySelectorAll('#stage, #sheet, #guide, ' + (document.documentElement.classList.contains('aplus') ? '.panel' : 'body > .panel') + ', .sfocus, #ydpop')].map(e => { const r = e.getBoundingClientRect(); return [r.left, r.top, r.width, r.height].map(Math.round).join(','); }).join('|') + document.querySelectorAll('#sheet .spage').length;
       let last = '', same = 0; const t = performance.now();
       const f = () => { const s = sig(); same = s === last ? same + 1 : 0; last = s; if (same >= 3 || performance.now() - t > max) return res(); requestAnimationFrame(f); };
       setTimeout(() => requestAnimationFrame(f), 60);
@@ -250,13 +261,15 @@ class Teacher {
       const sq = N.sheetQ && N.sheetQ();
       return { mode: N.mode(), slide: N.cur(), sec: (document.querySelectorAll('#stage section')[N.cur()] || {}).dataset?.sec,
         pick: [...document.querySelectorAll('#stage section.on .picked')].length ? [...document.querySelectorAll('#stage section.on ' + '.wcell, .acell, .ccell, .ylist > li, .ecell')].findIndex(e => e.classList.contains('picked')) : -1,
-        pop, sheetQ: sq ? sq.q : null, panels: document.querySelectorAll('body > .panel').length, guide: document.body.classList.contains('guideopen'),
+        pop, sheetQ: sq ? sq.q : null, panels: document.querySelectorAll('' + (document.documentElement.classList.contains('aplus') ? '.panel' : 'body > .panel') + '').length, guide: document.body.classList.contains('guideopen'),
         dock: window.AwsajDock ? window.AwsajDock.state() : null };
     });
   }
 
   /* ----- low-level input (counts taps) ----- */
   async tapSel(sel, opt = {}) {
+    sel = apSel(sel);
+    if (APLUS && sel === '#pkBig') { await this.page.evaluate(() => document.getElementById('pkBig').click()); this.taps++; return; }
     const el = this.page.locator(sel).filter({ visible: true }).first();
     await el.waitFor({ state: 'visible', timeout: opt.timeout || 4000 });
     this.taps++;
@@ -282,6 +295,13 @@ class Teacher {
   }
   /** Contents menu: go to a part ("I Do") or one of its problems ("I Do 1"), in the current view */
   async contents(part, item) {
+    if (APLUS) {          // A+: ☰ Contents is a tab of the side deck; a tap goes there in the current view
+      await this.tapSel('#aphdr [data-open=contents]');
+      const pi = await this.page.evaluate(src => { const re = new RegExp(src, 'i'); return window.AwsajNav.toc.findIndex(p => re.test(p.title) || re.test(p.sec)); }, part);
+      if (pi < 0) throw new Error('no part ' + part + ' in Contents');
+      const sel = `.appane[data-id=contents] [data-cp="${pi}"]` + (item != null && await this.page.locator(`.appane[data-id=contents] [data-cp="${pi}"][data-ci="${item}"]`).count() ? `[data-ci="${item}"]` : '');
+      await this.tapSel(sel); await this.page.waitForTimeout(900); return;
+    }
     await this.tapSel('#navToc');
     const scope = this.page.locator('#navTocBox .ntp').filter({ has: this.page.locator('.ntsec', { hasText: new RegExp(part, 'i') }) }).first();
     if (item == null) { this.taps++; await scope.locator('.ntsec').click(); }
@@ -311,11 +331,18 @@ class Teacher {
 
   /* ----- the guide ----- */
   async guideOpen(on = true) {
+    if (APLUS) {          // A+: the guide is the 📘 tab of the side deck (one guide); open = that tab shown, close = deck folded
+      const is = await this.page.evaluate(() => { const s = window.AwsajAplus.state(); return s.active === 'guide' && !s.collapsed; });
+      if (is !== on) await this.tapSel('#aphdr [data-open=guide]');
+      this.state.guide = on; return;
+    }
     const is = await this.page.evaluate(() => document.body.classList.contains('guideopen'));
     if (is !== on) await this.tapSel(on ? '#guideBtn' : '#guideX');
     this.state.guide = on;
   }
-  async guidePos(pos) { await this.guideOpen(true); await this.tapSel(`#guide .gpos button[data-p="${pos}"]`); }
+  async guidePos(pos) {
+    if (APLUS) { await this.guideOpen(true); return { note: "A+: one guide, in the side deck (no side / top / bottom)" }; }
+    await this.guideOpen(true); await this.tapSel(`#guide .gpos button[data-p="${pos}"]`); }
   /** read what the guide says for this problem: the Say lines, steps and student line; returns text (also logged) */
   async readGuide() {
     const g = await this.page.evaluate(() => {
@@ -335,7 +362,7 @@ class Teacher {
 
   /* ----- tools ----- */
   async panels() {
-    return this.page.evaluate(() => [...document.querySelectorAll('body > .panel')].map(p => { const r = p.getBoundingClientRect();
+    return this.page.evaluate(() => [...document.querySelectorAll('' + (document.documentElement.classList.contains('aplus') ? '.panel' : 'body > .panel') + '')].map(p => { const r = p.getBoundingClientRect();
       return { id: p.id, tool: p.dataset.tool || '', title: (p.querySelector('.pt') || {}).textContent, docked: p.dataset.docked === '1', r: [r.left, r.top, r.width, r.height].map(Math.round) }; }));
   }
   async pieces() { return this.page.evaluate(() => document.querySelectorAll('#manip > *').length); }
@@ -370,13 +397,13 @@ class Teacher {
     const label = await this.page.evaluate(k => (window.AwsajPlayer.TOOLS[k] || [])[0], key);
     if (!label) return { skip: 'tool ' + key + ' not in this build' };
     await this.tapSel('#moreBtn');
-    const b = this.page.locator('#more button').filter({ hasText: label }).first(); this.taps++; await b.click();
+    const b = APLUS ? this.page.locator(`#apTools [data-tool*='"k":"${key}"']`).first() : this.page.locator('#more button').filter({ hasText: label }).first(); this.taps++; await b.click();
     this.state.expectTool = key; return this.expectOpened(key);
   }
   async expectOpened(k, cfg) {
     await this.page.waitForTimeout(500);
     const r = await this.page.evaluate(([k, cfg]) => {
-      const ps = [...document.querySelectorAll('body > .panel')], p = ps.find(x => x.dataset.tool === k) || ps[ps.length - 1];
+      const ps = [...document.querySelectorAll('' + (document.documentElement.classList.contains('aplus') ? '.panel' : 'body > .panel') + '')], p = ps.find(x => x.dataset.tool === k) || ps[ps.length - 1];
       const pcs = document.querySelectorAll('#manip > *').length;
       if (!p) return { panel: false, pieces: pcs };
       const text = p.innerText + ' ' + [...p.querySelectorAll('svg text, input')].map(e => e.value || e.textContent).join(' ');
@@ -393,12 +420,18 @@ class Teacher {
   /** mark the tool window to act on (tool key k, or the top-most one) and return a CSS selector for it */
   async ps(k) {
     await this.page.evaluate(k => { document.querySelectorAll('[data-fl]').forEach(e => e.removeAttribute('data-fl'));
-      const ps = [...document.querySelectorAll('body > .panel')].filter(p => !k || p.dataset.tool === k || p.id === 'p-' + k);
-      const p = ps.sort((a, b) => (+a.style.zIndex || 0) - (+b.style.zIndex || 0)).pop(); if (p) p.setAttribute('data-fl', '1'); }, k || null);
-    return 'body > .panel[data-fl="1"]';
+      const ps = [...document.querySelectorAll('' + (document.documentElement.classList.contains('aplus') ? '.panel' : 'body > .panel') + '')].filter(p => !k || p.dataset.tool === k || p.id === 'p-' + k);
+      const vis = p => !p.closest('.appane:not(.on), #apdeck.collapsed');
+      const p = ps.sort((a, b) => (vis(a) - vis(b)) || (+a.style.zIndex || 0) - (+b.style.zIndex || 0)).pop(); if (p) p.setAttribute('data-fl', '1'); }, k || null);
+    if (APLUS) {
+      const hid = await this.page.evaluate(() => { const p = document.querySelector('[data-fl="1"]'); return p && p.closest('.appane:not(.on), #apdeck.collapsed') ? p.id : null; });
+      if (hid) { await this.tapSel(`#apTabs .ap-tab[data-id="tool:${hid}"]`); await this.page.waitForTimeout(300); }
+    }
+    return PANEL + '[data-fl="1"]';
   }
   async closeTool(k) { await this.tapSel(`${await this.ps(k)} .ph .x`); }
-  async closeAllTools() { for (let i = 0; i < 8; i++) { if (!(await this.page.locator('body > .panel').count())) break; await this.tapSel(`${await this.ps(null)} .ph .x`); } }
+  async closeAllTools() {
+    if (APLUS) { if (await this.page.evaluate(() => Object.keys(window.AwsajAplus.W).length)) { await this.tapSel('#apMore'); await this.tapSel('#apMoreMenu [data-mm=closetools]'); } return; } for (let i = 0; i < 8; i++) { if (!(await this.page.locator(PANEL).count())) break; await this.tapSel(`${await this.ps(null)} .ph .x`); } }
   async toolZoom(k, dir = '+', times = 1) {
     const sel = `${await this.ps(k)} .ph ${dir === '+' ? '.zp' : '.zm'}`;
     if (!(await this.page.locator(sel).isVisible())) return { skip: `A${dir === '+' ? '+' : '−'} is not shown on this tool (docked tools hide A+ / A−)` };
@@ -464,6 +497,11 @@ class Teacher {
   }
   /** resize from the ⇲ corner handle */
   async resizeTool(k, dx, dy) {
+    if (APLUS && await this.page.evaluate(() => { const p = document.querySelector('[data-fl="1"]') || document.querySelector('.ap-host > .panel'); return !!p && !!p.closest('.ap-host'); })) {
+      const e = this.page.locator('#apStage.on .st-edge').first(), eb = await e.boundingBox().catch(() => null);
+      if (!eb) return { skip: 'A+: the tool fills its tab (resize the deck by its edge)' };
+      await this.pointerDrag([[eb.x + eb.width / 2, eb.y + eb.height / 2], [eb.x + eb.width / 2 - dx, eb.y + eb.height / 2 - dy]]); return { note: 'A+: resized the stage tool with its divider' };
+    }
     const h = this.page.locator(`${await this.ps(k)} .rz`).first(); const b = await h.boundingBox();
     if (!b) return { skip: 'no visible resize handle (docked tools have none)' };
     await this.pointerDrag([[b.x + b.width / 2, b.y + b.height / 2], [b.x + b.width / 2 + dx, b.y + b.height / 2 + dy]]);
@@ -483,6 +521,11 @@ class Teacher {
   }
   /** Visual / concrete support card of the current problem, then its concrete or visual tool */
   async supportCard() {
+    if (APLUS) {          // A+: the support card is the 🧩 Support tab
+      await this.tapSel('#aphdr [data-open=support]');
+      if (!(await this.page.locator('#apSupport .ap-sup').count())) return { skip: 'no support card for this problem (data not filled yet)' };
+      return { note: 'Support tab opened' };
+    }
     await this.guideOpen(true);
     const s = this.page.locator('#guideBody .gq.gpick details.gsupport > summary, #guideBody .gthis details.gsupport > summary').first();
     if (!(await s.count())) return { skip: 'no support card for this problem (data not filled yet)' };
@@ -490,7 +533,7 @@ class Teacher {
     return { note: 'support card opened' };
   }
   async supportTool(role = 'concrete') {
-    const b = this.page.locator(`#guideBody details.gsupport[open] .gstool[data-role="${role}"] .gbb`).first();
+    const b = this.page.locator(APLUS ? `#apSupport .gstool[data-role="${role}"] .gbb` : `#guideBody details.gsupport[open] .gstool[data-role="${role}"] .gbb`).first();
     if (!(await b.count())) return { skip: `no ${role} tool on the support card` };
     const k = await b.getAttribute('data-k'); const planned = await b.evaluate(e => e.classList.contains('planned'));
     await b.scrollIntoViewIfNeeded(); this.taps++; await b.click();
@@ -499,10 +542,11 @@ class Teacher {
   }
 
   /* ----- ink: pen, colours, highlighter, eraser, magic ink ----- */
-  async penTool(t = 'pen') { await this.tapSel(`#bar [data-tool="${t}"]`); }
+  async penTool(t = 'pen') { await this.tapSel(`#bar [data-tool="${t}"]`); if (APLUS) await this.page.waitForTimeout(300); }   // A+: the pen colours pop up above the bar and the stage moves up (220 ms)
   /** pick a pen colour: the bar's swatch, or (when the bar hides its swatches on screens under 1500 px) the pen palette */
   async color(c) {
     const m = { black: '#111111', blue: '#1F5FA8', red: '#C0392B', green: '#2E7D32' }, col = m[c] || c;
+    if (APLUS) { if (!(await this.page.locator(`#apPen [data-col="${col}"]`).isVisible())) await this.penTool('pen'); return this.tapSel(`#apPen [data-col="${col}"]`); }
     if (await this.page.locator(`#bar .sw[data-col="${col}"]`).isVisible()) return this.tapSel(`#bar .sw[data-col="${col}"]`);
     if (!(await this.page.locator(`#penpal .pc[data-c="${col}"]`).isVisible())) await this.penTool('pen');
     this.note('colour swatches are not on the bar at this width: used the pen palette');
@@ -647,15 +691,17 @@ class Teacher {
       out.hscroll = document.scrollingElement.scrollWidth - W;
       const vis = el => { if (!el) return false; const cs = getComputedStyle(el), r = el.getBoundingClientRect(); return cs.display !== 'none' && cs.visibility !== 'hidden' && r.width > 4 && r.height > 4 && r.right > 0 && r.bottom > 0 && r.left < W && r.top < Hh; };
       out.guides = ['#guide.open', '#dockStrip', '#notes'].filter(s => vis(document.querySelector(s))).map(s => s);
+      out.aplus = document.documentElement.classList.contains('aplus');
       // the problem in focus
       const N = window.AwsajPlayer.nav, pop = !document.getElementById('ydpop').hidden;
       let el = null, key = '';
       if (pop) { el = document.querySelector('#ydpop .ypi'); key = 'You Do pop-up'; }
-      else if (N.mode() === 'sheet') { el = document.querySelector('.sfocus'); key = 'sheet ' + ((N.sheetQ() || {}).q || ''); }
+      else if (N.mode() === 'sheet') { el = document.querySelector('body.ap-v-pdf .apfocus') || document.querySelector('.sfocus'); key = 'sheet ' + ((N.sheetQ() || {}).q || ''); }
       else { const s = document.querySelector('#stage section.on'); el = s.querySelector('.picked') || s; key = el === s ? 'slide ' + (N.cur() + 1) : 'picked problem'; }
       out.focus = key;
       if (el) {
-        const r = el.getBoundingClientRect(), top = (window.AwsajNav && !document.body.classList.contains('dock-zoom') ? 52 : 0), bot = Hh - 64;
+        const ap = document.documentElement.classList.contains('aplus');
+        const r = el.getBoundingClientRect(), top = ap ? 64 : (window.AwsajNav && !document.body.classList.contains('dock-zoom') ? 52 : 0), bot = Hh - (ap ? 92 : 64);
         out.rect = [r.left, r.top, r.right, r.bottom].map(Math.round);
         out.inView = r.left >= -2 && r.top >= top - 2 && r.right <= W + 2 && r.bottom <= bot + 2;
         out.visFrac = Math.max(0, Math.min(r.right, W) - Math.max(r.left, 0)) * Math.max(0, Math.min(r.bottom, bot) - Math.max(r.top, top)) / (r.width * r.height || 1);
@@ -665,7 +711,7 @@ class Teacher {
           const x = r.left + r.width * i / 7, y = r.top + r.height * j / 7; if (x < 0 || y < 0 || x > W || y > Hh) continue; n++;
           const stack = document.elementsFromPoint(x, y).filter(e => !e.matches('#ink, canvas.sink, #manip, .sfocus, #paper, html, body'));
           const t = stack[0]; if (!t) continue;
-          const over = t.closest('#fableCap, body > .panel, #guide, #dockStrip, #bar, #navbar, .dk-dim, #penpal, #more.open, #dockMenu, .navpop, #fbm, #toast');
+          const over = t.closest('#fableCap, body > .panel:not(.ap-ovl), .ap-host > .panel, .ap-ui, #guide, #dockStrip, #bar, #navbar, .dk-dim, #penpal, #more.open, #dockMenu, .navpop, #fbm, #toast');
           if (over) { const k = over.id ? '#' + over.id : '.' + [...over.classList].join('.'); by[k] = (by[k] || 0) + 1; if (over.id === 'penpal') palN++; else cov++; }
         }
         out.covered = n ? cov / n : 0; out.coveredBy = by; out.palCovered = n ? palN / n : 0;
@@ -674,7 +720,7 @@ class Teacher {
         const fz = el.closest('section') && el.closest('section').querySelector(':scope > .fitz'); out.fitZoom = fz && fz.style.zoom ? +fz.style.zoom : 1;
       }
       // tool windows
-      out.panels = [...document.querySelectorAll('body > .panel')].map(p => {
+      out.panels = [...document.querySelectorAll('' + (document.documentElement.classList.contains('aplus') ? '.panel' : 'body > .panel') + '')].filter(p => !p.closest('.appane:not(.on), #apdeck.collapsed')).map(p => {
         const r = p.getBoundingClientRect(), x = p.querySelector('.ph .x'), xr = x && x.getBoundingClientRect(), b2 = p.querySelector('.pb2');
         const hit = xr && document.elementFromPoint(xr.left + xr.width / 2, xr.top + xr.height / 2);
         const inner = b2 ? [b2, ...b2.querySelectorAll('*')].filter(e => { const cs = getComputedStyle(e); return /(auto|scroll)/.test(cs.overflowX) && e.scrollWidth > e.clientWidth + 2; }).length : 0;
@@ -684,7 +730,7 @@ class Teacher {
           xSize: xr ? Math.round(Math.min(xr.width, xr.height)) : 0, innerH: inner, cut, vScroll: b2 ? b2.scrollHeight > b2.clientHeight + 4 : false };
       });
       // touch targets in the teacher's main controls
-      const small = []; document.querySelectorAll('#bar button, #navbar button, body > .panel .ph button, .gbest-top .gbb, #ydhead button, .tws-all, .tws-chip, #guide .gh button').forEach(b => {
+      const small = []; document.querySelectorAll('#bar button, #navbar button, .panel .ph button, .gbest-top .gbb, #ydhead button, .tws-all, .tws-chip, #guide .gh button, #aphdr > button, .ap-cl button, .ap-tab').forEach(b => {
         if (!vis(b)) return; const r = b.getBoundingClientRect(); if (Math.min(r.width, r.height) < MIN) small.push((b.id ? '#' + b.id : (b.className || b.tagName).toString().split(' ')[0]) + ':' + Math.round(r.width) + 'x' + Math.round(r.height)); });
       out.small = [...new Set(small)];
       out.dock = window.AwsajDock ? window.AwsajDock.state() : null;
@@ -692,7 +738,7 @@ class Teacher {
     }, [PROB_SEL, TARGET_MIN]);
     add('no-hscroll', v.hscroll <= 1, `page scrolls sideways by ${v.hscroll}px`);
     const wantGuide = this.state.guide;
-    add('one-guide', v.guides.length <= 1 && (!wantGuide || v.guides.length === 1), `guides visible: ${v.guides.join(', ') || 'none'}${wantGuide ? ' (one expected)' : ''}`);
+    add('one-guide', v.guides.length <= 1 && (!wantGuide || v.guides.length === 1 || v.aplus), `guides visible: ${v.guides.join(', ') || 'none'}${wantGuide ? ' (one expected)' : ''}`);
     if (v.rect) {
       add('problem-visible', v.inView && v.visFrac > 0.97, `${v.focus} not fully on screen (${Math.round(v.visFrac * 100)}% visible, rect ${v.rect})`);
       add('problem-not-covered', v.covered <= 0.05, `${v.focus} ${Math.round(v.covered * 100)}% covered by ${JSON.stringify(v.coveredBy)}`);
