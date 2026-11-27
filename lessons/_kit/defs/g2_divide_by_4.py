@@ -14,7 +14,7 @@ D = lambda a: big(f"{a} ÷ 4 = {{B}}")
 G4 = lambda n, **k: ring_groups(n, 4, r=15, **k)
 
 WARM4 = [
-    calc("6 × 4 =", "24", "Multiply", "fluency"),
+    calc("6 × 5 =", "30", "Multiply", "fluency"),
     Wm(wq("Share 10 into 2 equal groups.", plates([5, 5], r=11)) + big("{B} in each group"), "5", "10 shared into 2 groups. How many in each?", "Divide", "last week"),
     calc("Half of 16 =", "8", "Halves", "last month"),
     calc("72 − 28 =", "44", "Subtract", "last term"),
@@ -48,33 +48,33 @@ L = dict(
              notes="8 rows of 4 make 32. So 32 in groups of 4 makes 8 groups."),
     ],
     wedo=[
-        dict(prompt="24 apples go into 4 bags equally. How many in each bag?", svg=plates([0, 0, 0, 0], empty=True), work=fr("{B} apples in each bag") + D(24),
+        dict(prompt="24 apples go into 4 bags equally. Find how many in each bag.", svg=plates([0, 0, 0, 0], empty=True), work=fr("{B} apples in each bag") + D(24),
              a="6; 24 ÷ 4 = 6"),
-        dict(wide=True, prompt="20 muffins. 4 muffins fit in 1 box. How many boxes?", svg=nl0(0, 20, 4, W_=460, fs=28, jumps=[(20, 16, "4")]),
+        dict(wide=True, prompt="20 muffins. 4 muffins fit in 1 box. Find how many boxes.", svg=nl0(0, 20, 4, W_=460, fs=28, jumps=[(20, 16, "4")]),
              work=fr("{B} boxes") + D(20), a="5 boxes; 20 ÷ 4 = 5"),
         dict(prompt="Halve. Then halve again.", work=frs("16 ÷ 2 = {B}", "8 ÷ 2 = {B}", "16 ÷ 4 = {B}"), a="8. 4. 4."),
         dict(prompt="Mo says: “Every even number makes groups of 4.” Is Mo right? Explain with 10.", work=yes_no() + lines(1),
              a="No. 10 makes 2 groups of 4 and 2 are left over."),
     ],
     youdo=[
-        dict(stars=1, prompt="How many groups of 4?", svg=G4(5, per_row=3), work=D(20), a="5"),
-        dict(stars=1, prompt="Share 8 onto 4 plates.", svg=plates([2, 2, 2, 2], r=13), work=D(8), a="2"),
+        dict(stars=1, prompt="Find how many groups of 4.", svg=G4(5, per_row=3), work=D(20), a="5"),
+        dict(stars=1, prompt="Share 8 dots onto 4 plates. Draw them.", svg=plates([0, 0, 0, 0], empty=True), work=D(8), a="2 on each plate"),
         dict(stars=1, prompt="Complete the bar model.", svg=numbar(4, [None] * 4, whole="28", w=400, h=76, fs=32), work=D(28), a="7 (each part is 7)"),
         dict(stars=2, prompt="Use the fact to divide.", work=frs("9 × 4 = 36") + D(36), a="9"),
-        dict(stars=2, prompt="How many groups of 4 can you make from 28? Circle 1.", work=mc(["4", "7", "24"]), a="b) 7"),
-        dict(stars=2, prompt="40 pencils go into 4 pots equally. How many in each pot?", work=fr("{B} pencils") + D(40), a="10 pencils"),
+        dict(stars=2, prompt="Circle how many groups of 4 you can make from 28.", work=mc(["4", "7", "24"]), a="b) 7"),
+        dict(stars=2, prompt="40 pencils go into 4 pots equally. Find how many in each pot.", work=fr("{B} pencils") + D(40), a="10 pencils"),
         dict(stars=3, wide=True, prompt="Circle True or False for each one.", work=tf_rows("24 ÷ 4 = 6", "18 ÷ 4 = 4", "48 ÷ 4 = 12"),
              a="True. False (18 does not make equal groups of 4). True."),
-        dict(stars=3, wide=True, work=True, prompt="Sara has 20 stickers. She buys 12 more. She puts them in 4 equal rows. How many stickers are in each row?",
+        dict(stars=3, wide=True, work=True, prompt="Sara has 20 stickers. She buys 12 more. She puts them in 4 equal rows. Find how many stickers are in each row.",
              a="20 + 12 = 32; 32 ÷ 4 = 8 stickers"),
     ],
     exit=[
-        dict(wide=True, prompt="Complete.", work=frs("24 shared into 4 equal groups is {B}.", "There are {B} groups of 4 in 24."), a="6. 6."),
-        dict(wide=True, prompt="Use halving to find 16 ÷ 4.", work=frs("16 ÷ 2 = {B}", "{B} ÷ 2 = {B}", "16 ÷ 4 = {B}"), a="8. 8 ÷ 2 = 4. 4."),
+        dict(wide=True, prompt="Complete.", work=frs("44 shared into 4 equal groups is {B}.", "There are {B} groups of 4 in 44."), a="11. 11."),
+        dict(wide=True, prompt="Use halving to find 32 ÷ 4.", work=frs("32 ÷ 2 = {B}", "{B} ÷ 2 = {B}", "32 ÷ 4 = {B}"), a="16. 16 ÷ 2 = 8. 8."),
     ],
 )
 L["student_intro"] = "In this lesson we will divide by 4. We share into 4 groups or make groups of 4."
-finish_warm(L, WARM4, "Counters in groups of 4 for box 1; deal counters onto 2 plates for box 2; fold 16 counters into 2 rows for box 3; a number line for box 4.")
+finish_warm(L, WARM4, "Counters in groups of 5 for box 1; deal counters onto 2 plates for box 2; fold 16 counters into 2 rows for box 3; a number line for box 4.")
 
 L["guide_src"] = "Guide D · WRM Y3 · Autumn · Block 3 · Step 10 · Divide by 4"
 L["guide_url"] = gurl("G2", 3, 10)
@@ -97,7 +97,7 @@ L["guide"] = guide(
     stuck="Real counters and 4 paper plates; deal one at a time, then count 1 plate.",
     indep="Check every student's first ★ problem within 2 minutes. Counters, plates and a multiplication chart on the tables. Read each question aloud. The ★★★ word problem has grid paper.",
     skip="Protect: share into 4, groups of 4, use the 4s fact. Leave the true or false and the 2-step problem until ÷ 4 is secure.",
-    exits=["24 ÷ 4 both ways: 6 and 6.", "16 ÷ 4 by halving twice: 4."],
+    exits=["44 ÷ 4 both ways: 11 and 11.", "32 ÷ 4 by halving twice: 8."],
     show="Show 12 on 4 plates and 12 in groups of 4. “What is the same?” (Both 12 ÷ 4 = 3.)",
     stems="“___ shared into 4 equal groups is ___.” “There are ___ groups of 4 in ___.” “___ × 4 = ___, so ___ ÷ 4 = ___.”",
     support="Counters, 4 paper plates, cubes, a multiplication chart (read down the 4 column), a number line in 4s.",
@@ -163,10 +163,72 @@ attach(L, {
           tell="“2 steps: add, then divide.”", reveals="Solves a 2-step problem. Skip if overloaded.", tools=[SH(32)]),
     ],
     "exit": [
-        N("In this problem we divide 24 both ways.", "6 and 6.", ["Share; then group."], "Read the question aloud.", "Read aloud.", "Different answers. Note it.",
+        N("In this problem we divide 44 both ways.", "11 and 11 (11 × 4 = 44).", ["Share; then group."], "Read the question aloud.", "Read aloud.", "Different answers. Note it.",
           reveals="Both meanings of ÷ 4."),
-        N("In this problem we halve twice.", "8, then 4.", ["Halve 16.", "Halve 8."], "Read the question aloud.", "Read aloud.", "Stopping at 8. Note it.",
+        N("In this problem we halve twice.", "16, then 8.", ["Halve 32.", "Halve 16."], "Read the question aloud.", "Read aloud.", "Stopping at 8. Note it.",
           reveals="Halve and halve again."),
     ],
 })
 finish36(L)
+
+# ---------- 26 Nov: visual / concrete support card on every problem; warm-up guides (def-only) ----------
+from lessons import _gd as _G26  # noqa: E402
+
+
+def _S(c, v, s, t):
+    return _G26(support=dict(concrete=c, visual=v, say=s, tools=t))
+
+
+def _add_support(L, cards):
+    for k, lst in cards.items():
+        assert len(lst) == len(L[k]), (L["id"], k, len(lst), len(L[k]))
+        for p, c in zip(L[k], lst):
+            p["guide"] = p.get("guide", "") + c
+
+
+SHARE = lambda t: _S([f"Count out {t} counters.", "Deal 1 to each of 4 plates, round and round.", f"Count 1 plate: {t // 4}."],
+                     [f"Draw a bar of {t} in 4 equal parts.", f"Write {t // 4} in each part."], f"“{t} shared into 4 equal groups is {t // 4}.”", [SH(t), EG(4, t // 4)])
+GROUP = lambda t: _S([f"Count out {t} counters.", "Push them into groups of 4.", f"Count the groups: {t // 4}."],
+                     [f"Draw jumps of 4 from 0 to {t}.", f"Count the jumps: {t // 4}."], f"“There are {t // 4} groups of 4 in {t}.”", [GRP(t), NL(t)])
+FACT = lambda n: _S([f"Build {n} rows of 4 cubes.", f"Count all: {4 * n}.", f"So {4 * n} makes {n} rows of 4."],
+                    [f"Draw an array: {n} rows of 4.", f"{n} × 4 = {4 * n}, so {4 * n} ÷ 4 = {n}."], "“Which 4s fact helps?”", [AR(n), {"k": "multchart", "col": 4, "hit": [n, 4]}])
+_add_support(L, {
+    "prereq": [
+        _S(["Make 5 groups of 4 counters.", "Count in 4s: 4, 8, 12, 16, 20."], ["Draw 5 jumps of 4 on a number line.", "Read the end: 20."], "“5 groups of 4 is 20.”", [EG(5, 4), NL(20)]),
+        _S(["Build towers of 4 cubes.", "Count in 4s: 4, 8, 12, 16."], ["Draw jumps of 4.", "Write the next number: 16."], "“We jump 4 each time.”", [NL(16)]),
+        _S(["Deal 12 counters onto 2 plates.", "Count 1 plate: 6."], ["Draw a bar of 12 in 2 equal parts.", "Each part: 6."], "“Half of 12 is 6.”", [EG(2, 6)]),
+    ],
+    "ido": [SHARE(12), GROUP(16), FACT(8)],
+    "wedo": [SHARE(24), GROUP(20),
+             _S(["Make 16 counters into 2 equal rows: 8.", "Split each row in 2: 4.", "Now 4 equal groups of 4."], ["Draw a bar of 16.", "Cut it in half: 8 and 8.", "Cut again: 4, 4, 4, 4."],
+                "“Halve, then halve again: 4 equal parts.”", [SH(16), EG(4, 4)]),
+             _S(["Count out 10 counters.", "Make groups of 4: 2 groups.", "2 are left over."], ["Draw 10 dots.", "Ring 4, then 4: 2 dots left."], "“Not every even number makes equal groups of 4.”",
+                [EG(2, 4), {"k": "equalgroups", "groups": 2, "each": 4, "remainder": 2}])],
+    "youdo": [GROUP(20), SHARE(8), SHARE(28), FACT(9), GROUP(28), SHARE(40),
+              _S(["Check each with counters in groups of 4.", "18: 4 groups and 2 left over."], ["Find each on the multiplication chart, column 4.", "Is 18 in the 4 column? No."],
+                 "“Check with the 4s.”", [{"k": "multchart", "col": 4}, EG(4, 4)]),
+              _S(["Count 20 stickers, then add 12: 32.", "Deal 32 into 4 rows.", "Count 1 row: 8."], ["Draw a bar: 20 and 12 make 32.", "Draw a bar of 32 in 4 equal parts: 8 each."],
+                 "“First add. Then share into 4.”", [{"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [20, 12], "answer": 32}, SH(32)])],
+    "exit": [SHARE(44),
+             _S(["Make 32 counters into 2 equal rows: 16.", "Split each row in 2: 8."], ["Draw a bar of 32.", "Halve: 16. Halve again: 8."], "“Halve, then halve again.”", [SH(32), EG(4, 8)])],
+})
+
+L["warm4_guides"] = [
+    _G26(intro="In this box we multiply 6 by 5.", steps=["Count in 5s 6 times.", "5, 10, 15, 20, 25, 30.", "Write 30."], point="6 × 5 is 6 groups of 5, so 6 jumps of 5.",
+         ell="Frame: “6 fives are 30.”", tier2="6 hands of 5 fingers.", watch="Writing 11 (added). Response: “× means groups of.”", tools=[EG(6, 5)],
+         support=dict(concrete=["Make 6 towers of 5 cubes.", "Count in 5s."], visual=["Draw 6 jumps of 5.", "Read the end: 30."], say="“6 groups of 5.”",
+                      tools=[{"k": "numberline", "from": 0, "to": 30, "step": 5, "labels": "all", "jumps": [[5 * i, 5 * i + 5, "5"] for i in range(6)]}])),
+    _G26(intro="In this box we share 10 into 2 groups.", steps=["Deal 1 to each group, round and round.", "Count 1 group: 5.", "Write 5."], point="Sharing equally gives the same number in each group: 5 and 5 make 10.",
+         ell="Frame: “10 shared into 2 groups is 5.”", tier2="10 counters, 2 plates.", watch="Writing 2. Response: “How many in EACH group?”", tools=[EG(2, 5)],
+         support=dict(concrete=["Deal 10 counters onto 2 plates.", "Count 1 plate: 5."], visual=["Draw a bar of 10 in 2 parts.", "5 in each."], say="“Share equally.”",
+                      tools=[{"k": "barmodel", "mode": "share", "total": 10, "groups": 2, "each": "?"}])),
+    _G26(intro="In this box we find half of 16.", steps=["Share 16 into 2 equal groups.", "8 in each.", "Write 8."], point="Half is 1 of 2 equal parts: 8 and 8 make 16.",
+         ell="Frame: “Half of 16 is 8.”", tier2="16 counters in 2 rows.", watch="Writing 32 (double). Response: “Half is smaller.”", tools=[EG(2, 8)],
+         support=dict(concrete=["Put 16 counters in 2 equal rows.", "Count 1 row: 8."], visual=["Draw a bar of 16 in 2 parts.", "8 in each."], say="“Half: 2 equal parts.”",
+                      tools=[{"k": "barmodel", "mode": "share", "total": 16, "groups": 2, "each": "?"}])),
+    _G26(intro="In this box we subtract 28 from 72.", steps=["Take away 20: 52.", "Take away 2: 50.", "Take away 6: 44."], point="Take 28 in parts: tens first, then ones to 50, then the rest.",
+         ell="Frame: “72 take away 28 is ___.”", tier2="Base 10: exchange 1 ten for 10 ones.", watch="Writing 56 (8 − 2). Response: “Can we take 8 from 2? Exchange.”",
+         tools=[{"k": "numberline", "from": 40, "to": 75, "step": 5, "labels": "all", "jumps": [[72, 52, "−20"], [52, 50, "−2"], [50, 44, "−6"]]}],
+         support=dict(concrete=["Make 72: 7 rods, 2 cubes.", "Swap 1 rod for 10 cubes.", "Take away 2 rods and 8 cubes: 44."], visual=["Draw a number line.", "Jump back 20, 2, then 6."],
+                      say="“Take 28 away in small jumps.”", tools=[{"k": "pvchart", "cols": ["T", "O"], "digits": 72}])),
+]

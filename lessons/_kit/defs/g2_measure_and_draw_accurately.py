@@ -9,10 +9,12 @@ from lessons import yes_no
 from defs._yb52 import (N, attach, finish_warm, guide, gd, finish, big, fr, wq, Wm, calc, choices, on_ruler, RUL, CMP)
 
 DRAW = '<div class="drawbox"></div>'
+CIRC4 = ('<svg width="300" height="80" viewBox="0 0 300 80">'
+         + "".join(f'<circle cx="{40 + 72 * i}" cy="40" r="30" fill="#f2c300" stroke="#222" stroke-width="3"/>' for i in range(4)) + '</svg>')
 
 WARM4 = [
     calc("10 × 6 =", "60", "Multiply by 10", "fluency"),
-    Wm(wq("Count the circles. 1 circle = 2.") + fr("4 circles = {S}"), "8", "1 circle = 2. 4 circles = ___", "Pictograms", "last week"),
+    Wm(wq("Count the circles. 1 circle = 2.", CIRC4) + fr("4 circles = {S}"), "8", "1 circle = 2. 4 circles = ___", "Pictograms", "last week"),
     calc("100 − 30 =", "70", "Subtract tens", "last month"),
     Wm(wq("Write the time 15 minutes later.") + fr("2:30 → {S}"), "2:45", "What time is 15 minutes after 2:30?", "Time", "last month"),
 ]
@@ -66,7 +68,7 @@ L = dict(
              a="Line A. 4 cm = 40 mm. 40 − 30 = 10 mm longer (1 cm)."),
     ],
     exit=[
-        dict(prompt="How long is the line?", svg=on_ruler(7, n=9, ppc=46), work=big("{B} cm"), a="7 cm"),
+        dict(wide=True, prompt="How long is the line?", svg=on_ruler(7, n=9, ppc=46), work=big("{B} cm"), a="7 cm"),
         dict(prompt="Use your ruler. Draw a line 5 cm long.", work=DRAW, a="a 5 cm line"),
     ],
 )
@@ -133,7 +135,7 @@ attach(L, {
         N("In this problem we draw a 6 cm line.", "Start at 0 and stop at 6.", ["Mark a dot.", "Put 0 on the dot.", "Mark 6.", "Join with the ruler."],
           "Frame: “My line is 6 cm long.”", "Ruler with 0 colored.", "Starting at the ruler's edge. Response: “Start at 0.”", tools=[RUL(0, 6)]),
         N("In this problem we draw 40 mm.", "40 mm = 4 cm: draw from 0 to 4.", ["40 mm is 4 cm.", "Draw from 0 to 4."], "Frame: “40 mm is 4 cm.”",
-          "Count 10 mm in each cm.", "Drawing 40 cm. Response: “mm is the small unit.”", tools=[{"k": "convert", "pair": "cm-mm"}, RUL(0, 4)]),
+          "Count 10 mm in each cm.", "Drawing 40 cm. Response: “mm is the small unit.”", tools=[{"k": "convert", "pair": "cm-mm", "rows": [4]}, RUL(0, 4)]),
     ],
     "youdo": [
         N("In this problem we measure a line.", "Starts at 0, ends at 9: 9 cm.", ["Check 0.", "Read 9."], "Frame: “The line is 9 cm long.”",
@@ -147,7 +149,7 @@ attach(L, {
         N("In this problem the line starts at 3.", "★★ 3 to 7 is 4 spaces: 4 cm.", ["Start: 3.", "End: 7.", "7 − 3 = 4."], "Frame: “The line is 4 cm long.”",
           "Count spaces with a finger.", "Writing 7. Response: “Where does it start?”", tell="“Count the spaces.”", tools=[RUL(3, 7)]),
         N("In this problem we draw 80 mm.", "★★ 80 mm = 8 cm.", ["Change: 80 mm is 8 cm.", "Draw 0 to 8."], "Frame: “80 mm is 8 cm.”",
-          "Count 10s of mm.", "Drawing 80 cm. Response: “mm is small.”", tell="“Change mm to cm first.”", tools=[{"k": "convert", "pair": "cm-mm"}, RUL(0, 8)]),
+          "Count 10s of mm.", "Drawing 80 cm. Response: “mm is small.”", tell="“Change mm to cm first.”", tools=[{"k": "convert", "pair": "cm-mm", "rows": [8]}, RUL(0, 8)]),
         N("In this problem we draw a rectangle.", "★★★ 2 long sides of 6 cm, 2 short sides of 3 cm, square corners.", ["Draw 6 cm.", "Draw 3 cm up from each end.", "Join the top."],
           "Frame: “My rectangle is 6 cm long and 3 cm wide.”", "Draw on cm grid paper first.", "Sides not straight. Response: “Use the ruler for every side.”",
           tell="“Measure every side.”", reveals="Draws a shape to size. Skip if overloaded.", tools=[{"k": "grid", "cols": 8, "rows": 5}]),
@@ -163,3 +165,85 @@ attach(L, {
     ],
 })
 finish(L)
+
+
+# ---------------- 26 Nov: visual / concrete support card on every problem, warm-up teacher wording + tools (def-only)
+from lessons import _gd as _gd_s
+
+
+def S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _add_support(L, cards):
+    for sec, lst in cards.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, s in zip(L[sec], lst):
+            g = p.get("guide") or ""
+            ng = type(g)(g + _gd_s(support=s))
+            if hasattr(g, "kw"): ng.kw = {**g.kw, "support": s}
+            p["guide"] = ng
+
+
+def WG(intro, steps, point, ell, tier2, watch, tools, support):
+    return _gd_s(intro=intro, steps=steps, point=point, ell=ell, tier2=tier2, watch=watch, tools=tools, support=support)
+
+
+def _read(a, b, mm=False):
+    L_ = round(b - a, 1)
+    if mm:
+        c, m = int(b), round((b - int(b)) * 10)
+        return S([f"Lay a paper strip on the line. Mark its end.", f"Put the strip on a real ruler at 0. It ends after {c} cm.", f"Count {c} tens of mm, then {m} small marks: {c * 10 + m} mm."],
+                 [f"Draw {c} bars of 10 mm and a short bar of {m} mm.", f"Count in 10s: {c * 10}, then {c * 10 + m} mm."],
+                 f"“Each cm is 10 mm, so {c} cm is {c * 10} mm. Then the small marks.”", [RUL(0, b), {"k": "convert", "pair": "cm-mm", "rows": [c]}])
+    if a:
+        return S([f"Put a finger on {a}. Hop 1 cm at a time to {b}.", f"Count the hops, not the numbers: {int(L_)}."], [f"Draw the jumps from {a} to {b} on a number line.", f"Or {b} − {a} = {int(L_)}."],
+                 "“Length is the spaces between the ends, not the end number.”",
+                 [RUL(a, b), {"k": "numberline", "from": 0, "to": 10, "step": 1, "labels": "all", "jumps": [[i, i + 1, ""] for i in range(int(a), int(b))]}])
+    return S([f"Lay a cube train next to the line: 1 cube = 1 cm.", f"Count the cubes: {int(L_)}.", f"Check on a real ruler from 0: it ends at {int(L_)}."],
+             [f"Draw the line under a ruler. Draw a dashed line down from each end.", f"Read the end: {int(L_)} cm."],
+             "“The ruler counts equal cm from 0, so the end number is the length.”", [RUL(0, b, mm=False)])
+
+
+def _draw(c, mm=False):
+    first = [f"{c * 10} mm is {c} cm: {c} tens of mm."] if mm else []
+    return S(first + ["Mark a dot. Put 0 on the dot.", f"Make a cube train of {c} cubes along the ruler to see the length.", f"Mark {c}. Join the dots with the ruler held still."],
+             [f"On cm grid paper, draw along {c} squares.", "Check it with a ruler."], f"“We start at 0 so all {c} cm are counted.”",
+             [RUL(0, c)] + ([{"k": "convert", "pair": "cm-mm", "rows": [c]}] if mm else []))
+
+
+_add_support(L, {
+    "prereq": [_read(0, 5), S(["Look at 0 to 1 cm on a real ruler.", "Count the small marks: 10."], ["Draw 1 cm split into 10 tiny parts."], "“10 mm fill 1 cm.”", [RUL(0, 1)]),
+               S(["Take 4 rods and 6 cubes.", "Count: 10, 20, 30, 40, 41 … 46."], ["Draw 4 sticks and 6 dots."], "“4 tens and 6 ones is 46.”", [{"k": "bundles", "tens": 4, "ones": 6}])],
+    "ido": [_read(0, 8), _read(0, 4.5, mm=True)],
+    "wedo": [_read(2, 8), _read(0, 6.3, mm=True), _draw(6), _draw(4, mm=True)],
+    "youdo": [_read(0, 9), _read(0, 3), _draw(7), _read(0, 5.6, mm=True), _read(3, 7), _draw(8, mm=True),
+              S(["Make a 6 cm cube train and a 3 cm cube train.", "Lay them as the sides of a rectangle: 2 of each.", "Draw around them with a ruler."],
+                ["On cm grid paper, draw 6 squares across and 3 squares up.", "Join to make a rectangle."], "“A rectangle has 2 long sides the same and 2 short sides the same.”",
+                [{"k": "grid", "cols": 8, "rows": 5}, RUL(0, 6)]),
+              S(["Make line A: 4 cm = 40 mm. Make line B: 30 mm = 3 cm.", "Lay them side by side from 0.", "A is longer by 1 cm = 10 mm."],
+                ["Bar model: A 40 mm, B 30 mm.", "The difference: 10 mm."], "“Use the same unit, then compare.”", [CMP(40, 30, "A (mm)", "B (mm)"), RUL(0, 4)])],
+    "exit": [_read(0, 7), _draw(5)],
+})
+
+L["warm4_guides"] = [
+    gd(intro="In this box we multiply by 10.", steps=["10 × 6 is 6 tens.", "Count in 10s 6 times.", "Write 60."],
+       point="6 groups of 10 is 6 tens, which is 60.", ell="Frame: “6 tens is ___.”", tier2="Use 6 base 10 rods.",
+       watch="Writing 16. Response: “6 groups of 10.”", tools=[{"k": "bundles", "tens": 6, "ones": 0}],
+       support=S(["Lay 6 rods. Count in 10s: 60."], ["Draw 6 sticks. Count in 10s."], "“6 tens is 60.”", [{"k": "array", "rows": 6, "cols": 10}])),
+    gd(intro="In this box we read a picture graph key.", steps=["1 circle = 2.", "Count the circles: 4.", "Count in 2s: 2, 4, 6, 8."],
+       point="Each circle stands for 2, so we count in 2s, not 1s.", ell="Frame: “4 circles is ___.”", tier2="Put 2 cubes on each circle.",
+       watch="Writing 4. Response: “Each circle is 2.”", tools=[{"k": "pictogram", "mode": "picture", "cats": ["circles"], "vals": [8], "key": 2}],
+       support=S(["Put 2 cubes on each circle.", "Count all the cubes: 8."], ["Write 2 under each circle.", "Count in 2s: 8."], "“1 circle stands for 2.”", [{"k": "equalgroups", "groups": 4, "each": 2, "total": 8}])),
+    gd(intro="In this box we subtract tens: 100 − 30.", steps=["100 is 10 tens.", "Take 3 tens.", "7 tens is 70."],
+       point="10 tens − 3 tens = 7 tens, so 100 − 30 = 70.", ell="Frame: “10 tens take away 3 tens is ___.”", tier2="Use 10 rods.",
+       watch="Writing 97. Response: “30 is 3 tens.”", tools=[{"k": "numberline", "from": 0, "to": 100, "step": 10, "labels": "all", "jumps": [[100, 70, "−30"]]}],
+       support=S(["Lay 10 rods. Take away 3.", "Count: 70."], ["Number line in 10s: jump back 3 tens from 100."], "“3 tens fewer than 10 tens is 7 tens.”", [{"k": "bundles", "tens": 10, "ones": 0}])),
+    gd(intro="In this box we find the time 15 minutes later.", steps=["Start at 2:30.", "Count on 15: 2:35, 2:40, 2:45.", "Write 2:45."],
+       point="15 minutes is 3 jumps of 5 on the clock.", ell="Frame: “15 minutes after 2:30 is ___.”", tier2="Use a clock with hands.",
+       watch="Writing 2:15. Response: “Later means count on.”", tools=[{"k": "clock", "time": "2:30", "to": "2:45"}],
+       support=S(["Set a clock to 2:30.", "Turn the long hand 3 jumps of 5.", "Read: 2:45."], ["Draw a time line from 2:30 with 3 jumps of 5."], "“Later means the minute hand moves on.”",
+                 [{"k": "clock", "time": "2:30", "to": "2:45"}])),
+]

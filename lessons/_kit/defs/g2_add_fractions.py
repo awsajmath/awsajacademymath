@@ -89,8 +89,8 @@ L = dict(
         dict(stars=1, prompt="Shade the bar. Then add.", svg=pic(bar(6, [], w=260, write=True), E((1, 6), "+", (4, 6), "=", (None, None))), work="",
              a="5 sixths (5 parts shaded)"),
         dict(stars=2, prompt="Complete the part-whole model.", svg=pwf(None, [(4, 9), (3, 9)], r=52, fs=26), work="", a="7 ninths"),
-        dict(stars=2, prompt="Find the total. Circle the answer.", svg=BIG(pic(E((3, 8), "+", (4, 8), "=", "?", fs=34), choice_cards([(7, 16), (7, 8), (1, 8), (12, 8)])), 26),
-             work=choices(["a", "b", "c", "d"]), a="b) 7 eighths"),
+        dict(stars=2, prompt="Find the total. Circle the answer.", svg=BIG(pic(E((1, 4), "+", (2, 4), "=", "?", fs=34), choice_cards([(3, 8), (3, 4), (1, 4), (5, 4)])), 26),
+             work=choices(["a", "b", "c", "d"]), a="b) 3 quarters"),
         dict(stars=2, wide=True, prompt="Add. Use the number line.", svg=BIG(pic(fnl(10, labels="ends", hops=[(0, 2), (2, 7)], grow=False), E((2, 10), "+", (5, 10), "=", (None, None))), 26),
              work="", a="7 tenths"),
         dict(stars=3, prompt="Find the missing numerator.", svg=E((None, 9), "+", (4, 9), "=", (7, 9), fs=36), work="", a="3"),
@@ -98,7 +98,7 @@ L = dict(
              a="6 sevenths"),
     ],
     exit=[
-        dict(wide=True, prompt="Add.", svg=E((3, 8), "+", (4, 8), "=", (None, None), fs=40), work="", a="7 eighths"),
+        dict(wide=True, prompt="Add.", svg=E((5, 8), "+", (2, 8), "=", (None, None), fs=40), work="", a="7 eighths"),
         dict(wide=True, prompt="True or false? Circle. Explain why.", svg=E((2, 5), "+", (1, 5), "=", (3, 10), fs=40),
              work=TF + fr(f'The total is {FBOX}'), a="False. The total is 3 fifths: add the numerators, keep the denominator."),
     ],
@@ -128,7 +128,7 @@ L["guide"] = {
 <h4>If stuck</h4><p>Give a strip already cut into parts: “How many parts shaded? What kind of part?”</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Fraction strips and colored pencils on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: add the numerators and keep the denominator on a bar. Leave the missing numerator and 3 fractions (★★★) until this is secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>3 eighths + 4 eighths = 7 eighths. Shows: adds the numerators, keeps the denominator.</li><li>2 fifths + 1 fifth = 3 tenths? False: 3 fifths. Shows: catches the “add the denominators” error.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>5 eighths + 2 eighths = 7 eighths. Shows: adds the numerators, keeps the denominator.</li><li>2 fifths + 1 fifth = 3 tenths? False: 3 fifths. Shows: catches the “add the denominators” error.</li></ul>
 <h4>Show call</h4><p>Show Tiny's 2 sevenths + 4 sevenths = 6 fourteenths. “Do you agree? How do you know?” (No: 6 sevenths.)</p>""",
     "Sheet": sheet_guide("“___ sevenths and ___ more sevenths is ___ sevenths altogether.” “I add the numerators. The denominator stays the same.”",
                          "Fraction strips, a fraction number line, colored pencils."),
@@ -209,11 +209,11 @@ finish(L, {
              tell="“The whole is the biggest. Add the parts.”", ell="Frame: “The whole is ___ ninths.”",
              tier2="Shade 4, then 3 parts on a 9-part strip.", watch="Writing 7 over 18. Response: “The parts are ninths, so the whole is ninths.”",
              tools=[PW(9, 4, 3), FB(9, 7)]),
-        dict(intro="In this problem we choose the right total.", point="Add the numerators, keep the denominator: 7 eighths. 7 sixteenths adds the denominators.",
-             steps=["1. Add the numerators: 3 + 4 = 7.", "2. Keep the denominator: 8.", "3. Circle b."],
-             tell="“Look for the answer that keeps eighths.”", ell="Read the 4 choices aloud as words: “7 sixteenths, 7 eighths ...”.",
-             tier2="Shade 3, then 4 parts on an 8-part strip; compare with the choices.", watch="Circling a) 7 sixteenths. Response: “Is the bar cut into 16 parts?”",
-             reveals="Avoids adding the denominators.", tools=[FB(8, 7)]),
+        dict(intro="In this problem we choose the right total.", point="Add the numerators, keep the denominator: 3 quarters. 3 eighths adds the denominators.",
+             steps=["1. Add the numerators: 1 + 2 = 3.", "2. Keep the denominator: 4.", "3. Circle b."],
+             tell="“Look for the answer that keeps quarters.”", ell="Read the 4 choices aloud as words: “3 eighths, 3 quarters ...”.",
+             tier2="Shade 1, then 2 parts on a 4-part strip; compare with the choices.", watch="Circling a) 3 eighths. Response: “Is the bar cut into 8 parts?”",
+             reveals="Avoids adding the denominators.", tools=[FB(4, 3)]),
         dict(intro="In this problem we add on a number line.", point="Hop 2 tenths, then 5 more tenths: 7 tenths.",
              steps=["1. Start at 0.", "2. Hop 2 tenths.", "3. Hop 5 more tenths.", "4. Write 7 over 10."],
              tell="“Count the hops, not the ticks.”", ell="Count aloud: “1 tenth, 2 tenths ...”.",
@@ -230,11 +230,111 @@ finish(L, {
              reveals="Adds more than 2 fractions.", tools=[FB(7, 6)]),
     ],
     "exit": [
-        dict(intro="In this problem we add 3 eighths and 4 eighths.", point="3 + 4 = 7 eighths.",
+        dict(intro="In this problem we add 5 eighths and 2 eighths.", point="Eighths stay eighths, so we add the numerators: 5 + 2 = 7 eighths.",
              ell="Read the task aloud once.", tier2="No prompting. A strip may be used.", watch="Writing 7 over 16. Note it for tomorrow.",
              reveals="Adds the numerators, keeps the denominator.", tools=[FB(8, 7)]),
         dict(intro="In this problem we decide true or false and explain.", point="False: 2 fifths and 1 fifth is 3 fifths, not 3 tenths.",
              ell="Frame: “False, because ___.”", tier2="No prompting.", watch="Circling True. Note it for tomorrow.",
              reveals="Catches the “add the denominators” error.", tools=[FB(5, 3)]),
     ],
+})
+
+
+# ---------------------------------------------------------------- 26 Nov: support cards, warm-up guides (def-only)
+from lessons import _gd as _gd_s
+
+
+class _Gs(str):
+    pass
+
+
+def _S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _G(**kw):
+    g = _Gs(_gd_s(**kw)); g.kw = kw
+    return g
+
+
+def _add_support(L, cards):
+    for sec, lst in cards.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, s in zip(L[sec], lst):
+            g = p.get("guide")
+            kw = dict(getattr(g, "kw", None) or {})
+            if kw:
+                kw["support"] = s
+                p["guide"] = _G(**kw)
+            else:                                   # an older note string: add the card after it
+                assert g, (L["id"], sec, "no guide")
+                p["guide"] = str(g) + _gd_s(support=s)
+
+
+def _fs(d, a, b, extra=None):
+    """support card for a + b (same denominator d): strips, then a bar picture."""
+    w = {2: "halves", 3: "thirds", 4: "quarters", 5: "fifths", 6: "sixths", 7: "sevenths", 8: "eighths", 9: "ninths", 10: "tenths", 12: "twelfths"}[d]
+    return _S([f"Take a fraction strip cut into {d} equal parts.", f"Cover {a} parts with yellow cubes.", f"Cover {b} more parts with blue cubes.",
+               f"Count all the covered parts: {a + b} {w}."],
+              [f"Draw a bar with {d} equal parts.", f"Shade {a}, then {b} more in a new color.", f"Write {a + b} over {d}."],
+              f"“The parts are still {w}. We count {w}: {a} and {b} more is {a + b}.”", [FB(d, a + b), NL(d, a, b)], extra)
+
+
+L["warm4_guides"] = [
+    _G(intro="In this box we write a number from its parts.", steps=["6 hundreds: write 6 first.", "3 tens: write 3 next.", "2 ones: write 2 last."],
+       point="Each digit shows how many of each place: 6 hundreds, 3 tens, 2 ones is 632.", ell="Frame: “6 hundreds, 3 tens and 2 ones is ___.”",
+       tier2="A place value chart with counters.", watch="Writing 600302. Response: “One digit in each column.”", tools=[{"k": "pvchart", "digits": 632}],
+       support=_S(["Put 6 hundred flats, 3 ten rods and 2 cubes on a chart.", "Read each column: 6, 3, 2."], ["Draw H | T | O.", "Write 6, 3, 2 in the columns."],
+                  "“The 6 is in the hundreds column, so it means 6 hundreds.”", [{"k": "pvchart", "digits": 632}])),
+    _G(intro="In this box we add 45 and 38.", steps=["Add the ones: 5 + 8 = 13.", "13 is 1 ten and 3 ones.", "Add the tens: 4 + 3 + 1 = 8.", "Write 83."],
+       point="13 ones make 1 new ten and 3 ones, so the tens go up by 1.", ell="Frame: “45 + 38 = ___.”", tier2="Base 10 rods and cubes.",
+       watch="Writing 713. Response: “13 ones: make a new ten.”", tools=[{"k": "column", "op": "+", "a": 45, "b": 38}, {"k": "bundles", "tens": 4, "ones": 5}],
+       support=_S(["Show 45 and 38 with rods and cubes.", "Put the cubes together: 13.", "Swap 10 cubes for 1 rod.", "Count: 8 rods, 3 cubes is 83."],
+                  ["Draw a line from 45.", "Jump +30 to 75.", "Jump +5 to 80, then +3 to 83."], "“10 ones make a new ten.”",
+                  [{"k": "bundles", "tens": 4, "ones": 5}, {"k": "numberline", "from": 45, "to": 85, "step": 5, "jumps": [[45, 75, "+30"], [75, 80, "+5"], [80, 83, "+3"]]}])),
+    _G(intro="In this box we count the money.", steps=["Start with 50 dh.", "Count on 10, 10: 60, 70.", "Count on 5: 75. Then 1: 76."],
+       point="We start with the biggest coin and count on: fewer steps.", ell="Frame: “The total is ___ dirhams.”", tier2="Coin circles to touch.",
+       watch="Writing 5 (counts the coins). Response: “Count the dirhams.”", tools=[{"k": "coins", "coins": [50, 10, 10, 5, 1]}],
+       support=_S(["Lay out the 5 coins, biggest first.", "Touch each one and count on: 50, 60, 70, 75, 76."], ["Draw a number line 50 to 80.", "Jump +10, +10, +5, +1."],
+                  "“Each coin is worth its number of dirhams.”", [{"k": "coins", "coins": [50, 10, 10, 5, 1]}])),
+    _G(intro="In this box we write the time.", steps=["The short hand is just before 9: the hour is 8.", "The long hand is on 9: 45 minutes.", "Write 8:45."],
+       point="The minute hand counts 5 minutes for each number: 9 fives is 45.", ell="Frame: “It is ___ : ___.”", tier2="A real clock to move.",
+       watch="Writing 9:45. Response: “The hour hand has not reached 9 yet.”", tools=[{"k": "clock", "time": "8:45"}],
+       support=_S(["Set a real clock to 8:45.", "Move the long hand round in 5s: 5, 10 ... 45."], ["Draw a clock face.", "Write 5, 10, 15 ... by each number."],
+                  "“The hour hand is between 8 and 9, so it is still 8.”", [{"k": "clock", "time": "8:45"}])),
+]
+
+_add_support(L, {
+    "prereq": [
+        _S(["Put 2 apples (or cubes), then 4 more.", "Count them all: 6 apples."], ["Draw 2 circles and 4 circles.", "Count all: 6."],
+           "“Apples and apples make apples. The word stays the same.”", [{"k": "objects", "kind": "apple", "n": 6}]),
+        _S(["Take a strip of 5 equal parts.", "Cover the shaded parts with cubes: 4."], ["Count all the parts: 5. Write 5 on the bottom.", "Count the shaded: 4. Write 4 on top."],
+           "“The bottom number is all the parts. The top is the shaded parts.”", [FB(5, 4)]),
+        _S(["Take a strip of 7 equal parts.", "Put a cube on 3 parts."], ["Count the 7 parts.", "Shade 3 of them."], "“7 parts in all. We shade 3.”", [FB(7, 3)]),
+    ],
+    "ido": [_fs(7, 1, 2),
+            _S(["Lay one strip of 7 parts.", "Cover 2, then 4 more: 6 covered.", "Count the parts in the strip: still 7, not 14."],
+               ["Draw one bar of 7 parts. Shade 2 and 4.", "Write 6 over 7. Compare with Tiny's 6 over 14."],
+               "“We did not make new parts. The bar still has 7.”", [FB(7, 6)])],
+    "wedo": [_fs(9, 2, 4),
+             _S(["Take a strip of 5 parts.", "Cover 2 parts, then 1 more.", "The whole is the covered parts: 3 fifths."], ["Draw the part-whole model.", "Add the numerators of the parts: 2 + 1 = 3."],
+                "“The parts make the whole. Fifths and fifths make fifths.”", [PW(5, 2, 1), FB(5, 3)]),
+             _S(["Use a strip of 8 parts under a number line.", "Walk a counter 3 parts, then 4 more."], ["Draw a 0 to 1 line with 8 equal hops.", "Hop 3, then 4: land on 7 eighths."],
+                "“Each hop is 1 eighth. We count the hops.”", [NL(8, 3, 4), FB(8, 7)]),
+             _fs(12, 5, 1)],
+    "youdo": [_fs(3, 1, 1), _fs(5, 1, 2), _fs(6, 1, 4),
+              _S(["Take a strip of 9 parts.", "Cover 4 parts, then 3 more.", "The whole is 7 ninths."], ["Draw the part-whole model.", "4 + 3 = 7. Keep ninths."],
+                 "“The parts make the whole.”", [PW(9, 4, 3), FB(9, 7)]),
+              _fs(4, 1, 2, "Hold the strip by each choice: only 3 quarters matches."),
+              _S(["Lay a strip of 10 parts under the line.", "Walk a counter 2 parts, then 5 more."], ["Draw 10 equal hops 0 to 1.", "Hop 2, then 5: 7 tenths."],
+                 "“We count tenths. 2 and 5 more is 7.”", [NL(10, 2, 5), FB(10, 7)]),
+              _S(["Take a strip of 9 parts. Cover 7.", "Take away the 4 ninths given.", "Count what is left: 3."], ["Draw a 9-part bar. Shade 7.", "Mark 4 of them. The others are 3."],
+                 "“4 and what make 7? 3 ninths.”", [FB(9, 7), {"k": "barmodel", "mode": "partwhole", "whole": 7, "parts": ["?", 4], "unit": "ninths"}]),
+              _S(["Take a strip of 7 parts.", "Cover 2, then 3, then 1 with 3 colors.", "Count all: 6 sevenths."], ["Draw a 7-part bar. Shade 2, 3, 1 in 3 colors.", "Write 6 over 7."],
+                 "“3 fractions: still count sevenths.”", [FB(7, 6)])],
+    "exit": [_fs(8, 5, 2),
+             _S(["Take a strip of 5 parts.", "Cover 2, then 1: 3 fifths.", "Is the strip now 10 parts? No."], ["Draw a 5-part bar. Shade 2 and 1.", "Write 3 over 5, not 3 over 10."],
+                "“The parts are still fifths.”", [FB(5, 3)])],
 })

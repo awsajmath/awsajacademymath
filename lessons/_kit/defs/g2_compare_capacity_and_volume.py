@@ -9,12 +9,12 @@ own: measuring jugs with scales in mL, glasses and everyday containers. US spell
 from defs._yb38 import (N, attach, finish_warm, guide, gd, vis, big, fr, choices, pick, TF, wq, Wm, calc, nc, labeled,
                         mc, tf_rows, jug, glasses, rect_parts, svg)
 
-SYM = lambda a, b: big(f'{a} {{B}} {b}')
+SYM = lambda a, b: big(f'{a} {{B}} {b}'.replace(' mL', '&nbsp;mL').replace(' L ', '&nbsp;L ').replace('a liter', 'a&nbsp;liter'))
 
 
 def jugs(*specs, gap=30):
     """jugs side by side with letters A, B: specs = (value, maxv, major, minor)."""
-    return labeled([jug(v, maxv=m, major=M, minor=n, h=200, w=130) for v, m, M, n in specs], gap=gap)
+    return labeled([jug(v, maxv=m, major=M, minor=n, h=250, w=160) for v, m, M, n in specs], gap=gap)
 
 
 def rect(w, h, s=26):
@@ -26,7 +26,7 @@ def rect(w, h, s=26):
 
 WARM4 = [
     calc("5 × 3 =", "15", "Multiply", "fluency"),
-    dict(q='<p class="big">256 + 132</p>', a="388", slide="256 + 132 = ___ (column method)", strand="Add 3-digit numbers", when="last term", calc=True),
+    dict(q='<p class="big">56 + 32</p>', a="88", slide="56 + 32 = ___ (column method)", strand="Add 2-digit numbers", when="last term", calc=True),
     Wm(wq("Find the perimeter.", rect(5, 3), "{B} cm"), "16 cm", "A rectangle 5 cm by 3 cm. Perimeter = ___ cm", "Perimeter", "last month"),
     Wm(wq("Circle. 1 foot is the same as:", None, None) + choices(["10 inches", "12 inches"]), "12 inches",
        "1 foot is the same as 10 inches or 12 inches?", "Length", "last week"),
@@ -43,7 +43,7 @@ L = dict(
     prereq=[
         dict(q=wq("Write &lt;, &gt; or =.", None, "350 {B} 400"), a="<", slide="350 ___ 400"),
         dict(q=wq("Complete.", None, "1 L = {B} mL"), a="1,000", slide="1 liter = ___ milliliters"),
-        dict(q=wq("How much water?", jug(300, maxv=500, major=100, minor=50, h=170, w=110), "{B} mL"), a="300 mL", slide="Read the jug. ___ mL"),
+        dict(q=wq("How much water?", jug(300, maxv=500, major=100, minor=50, h=220, w=150), "{B} mL"), a="300 mL", slide="Read the jug. ___ mL"),
     ],
     intro=dict(
         vocab=[("capacity", "the most a container can hold"), ("volume", "how much liquid is in it now"), ("milliliter", "a small unit of liquid volume (mL)")],
@@ -52,16 +52,16 @@ L = dict(
         stem="The volume in A is ___ than the volume in B because ___.",
     ),
     ido=[
-        dict(prompt="Read the jug.", svg=jug(600, maxv=1000, major=200, minor=100, h=220, w=150),
+        dict(prompt="Read the jug.", svg=jug(600, maxv=1000, major=200, minor=100, h=280, w=190),
              work=fr("The capacity is {B} mL.") + fr("The volume is {B} mL."), a="capacity 1,000 mL; volume 600 mL",
              notes="The top mark is the most it can hold: capacity 1,000 mL. The water is at 600 mL: the volume."),
-        dict(prompt="Write &lt;, &gt; or =.", svg=jugs((400, 1000, 200, 100), (700, 1000, 200, 100)), work=SYM("400 mL", "700 mL"), a="400 mL < 700 mL",
+        dict(wide=True, prompt="Write &lt;, &gt; or =.", svg=jugs((400, 1000, 200, 100), (700, 1000, 200, 100)), work=SYM("400 mL", "700 mL"), a="400 mL < 700 mL",
              notes="Same unit (mL), so compare the numbers: 400 is less than 700."),
         dict(prompt="Write &lt;, &gt; or =.", svg=None, work=fr("3 L = {B} mL") + SYM("3 L", "300 mL"), a="3,000 mL. 3 L > 300 mL",
              notes="Make the units the same: 3 L is 3,000 mL. 3,000 mL is more than 300 mL."),
     ],
     wedo=[
-        dict(prompt="Read the jug.", svg=jug(250, maxv=500, major=100, minor=50, h=220, w=150), work=fr("{B} mL"), a="250 mL"),
+        dict(prompt="Read the jug.", svg=jug(250, maxv=500, major=100, minor=50, h=280, w=190), work=fr("{B} mL"), a="250 mL"),
         dict(prompt="Write &lt;, &gt; or =.", svg=jugs((600, 1000, 200, 100), (400, 500, 100, 50)), work=SYM("A", "B"), a="A > B (600 mL > 400 mL)"),
         dict(prompt="Tiny says: “500 mL is more than 1 L because 500 is more than 1.” Circle True or False.", svg=None,
              work=TF + fr("1 L = {B} mL"), a="False. 1 L = 1,000 mL, so 1 L is more."),
@@ -69,9 +69,9 @@ L = dict(
              a="1 L, 750 mL, 300 mL"),
     ],
     youdo=[
-        dict(stars=1, prompt="Read the jug.", svg=jug(400, maxv=500, major=100, minor=50, h=220, w=150), work=fr("{B} mL"), a="400 mL"),
-        dict(stars=1, prompt="Write &lt;, &gt; or =.", svg=None, work=SYM("200 mL", "500 mL"), a="200 mL < 500 mL"),
-        dict(stars=1, prompt="Read the jug.", svg=jug(300, maxv=500, major=100, minor=50, h=220, w=150), work=fr("The capacity is {B} mL."), a="500 mL"),
+        dict(stars=1, prompt="Read the jug.", svg=jug(400, maxv=500, major=100, minor=50, h=280, w=190), work=fr("{B} mL"), a="400 mL"),
+        dict(stars=1, wide=True, prompt="Write &lt;, &gt; or =.", svg=None, work=SYM("200 mL", "500 mL"), a="200 mL < 500 mL"),
+        dict(stars=1, prompt="Read the jug.", svg=jug(300, maxv=500, major=100, minor=50, h=280, w=190), work=fr("The capacity is {B} mL."), a="500 mL"),
         dict(stars=2, prompt="Circle the jug with more water.", svg=jugs((700, 1000, 200, 100), (300, 500, 100, 50)), work=choices(["A", "B"]),
              a="A (700 mL > 300 mL)"),
         dict(stars=2, prompt="Write &lt;, &gt; or =.", svg=None, work=SYM("1 L", "900 mL"), a="1 L > 900 mL (1,000 mL > 900 mL)"),
@@ -83,8 +83,8 @@ L = dict(
     ],
     exit=[
         dict(wide=True, prompt="Write &lt;, &gt; or =.", svg=None, work=SYM("5 L", "200 mL"), a="5 L > 200 mL"),
-        dict(wide=True, prompt="Which is more: half a liter or 600 mL? Explain why.", svg=None,
-             work=choices(["half a liter", "600 mL"]) + fr("Half a liter is {B} mL."), a="600 mL, because half a liter is 500 mL"),
+        dict(wide=True, prompt="Which is more: half a liter or 400 mL? Explain why.", svg=None,
+             work=choices(["half a liter", "400 mL"]) + fr("Half a liter is {B} mL."), a="half a liter, because half a liter is 500 mL"),
     ],
 )
 L["student_intro"] = "In this lesson we will read jugs and compare volumes. We make the units the same, then compare."
@@ -97,7 +97,7 @@ L["guide"] = guide(
     dnm="compare the numbers, not the height of the jug or the water. 300 mL is NOT more than 3 L: 3 L = 3,000 mL.",
     model="Two jug scales read as number lines: find what each mark is worth, read the water, then compare the mL values.",
     avoid="Comparing liters and milliliters without changing to the same unit; adding volumes (next step).",
-    strands=["multiply (fluency)", "add 3-digit numbers (last term)", "perimeter (last month)", "length (last week)"],
+    strands=["multiply (fluency)", "add 2-digit numbers (last term)", "perimeter (last month)", "length (last week)"],
     checks=["350 < 400.", "1 L = 1,000 mL.", "Read a jug: 300 mL."],
     gate="if 1 L = 1,000 mL is not secure, stay with same-unit pairs (mL and mL) and label a real 1 L jug.",
     vocab=[("capacity", "the most a container can hold"), ("volume", "how much liquid is in it now"), ("milliliter", "a small unit of liquid volume (mL)")],
@@ -111,7 +111,7 @@ L["guide"] = guide(
     stuck="Forced choice: “1 L or 600 mL: which is more?” Then “How do you know?”",
     indep="Check every student's first ★ problem within 2 minutes. A 1 L jug and a 500 mL jug with water on the table. Read each question aloud.",
     skip="Protect: read a scale and compare same-unit amounts. Leave half a liter and True or False until same-unit comparing is secure.",
-    exits=["5 L > 200 mL: changes 5 L to 5,000 mL.", "600 mL: half a liter is 500 mL."],
+    exits=["5 L > 200 mL: changes 5 L to 5,000 mL.", "Half a liter: it is 500 mL, more than 400 mL."],
     show="Show Tiny: “500 mL is more than 1 L because 500 > 1.” “Do you agree? Why not?”",
     stems="“There are 1,000 mL in 1 L.” “I made the units the same first.” “3 L is 3,000 mL, so 3 L > 300 mL.”",
     support="A 1 liter jug, a 500 mL jug, water, a place value chart, sticky notes for the water line.",
@@ -181,8 +181,113 @@ attach(L, {
     ],
     "exit": [
         N("In this problem the units are different.", "5 L = 5,000 mL > 200 mL.", ["Change 5 L to mL.", "Write >."], "Read the question aloud.",
-          "Read aloud; no prompting.", "Writing <. Note it.", reveals="Changes units before comparing."),
-        N("In this problem we compare half a liter.", "500 mL < 600 mL.", ["Half a liter = 500 mL.", "Circle 600 mL."], "Read the question aloud.",
-          "Read aloud.", "Circling half a liter. Note it.", reveals="Explains with units."),
+          "Read aloud; no prompting.", "Writing <. Note it.", reveals="Changes units before comparing.", tools=[CMP(5000, 200)]),
+        N("In this problem we compare half a liter.", "Half a liter is 500 mL, and 500 mL > 400 mL.", ["Half a liter = 500 mL.", "Circle half a liter."], "Read the question aloud.",
+          "Read aloud.", "Circling 400 mL. Note it.", reveals="Explains with units.", tools=[JG(500), CMP(500, 400)]),
     ],
+})
+
+
+# ---------------------------------------------------------------- 26 Nov: support cards, warm-up guides (def-only)
+from lessons import _gd as _gd_s
+
+
+class _Gs(str):
+    pass
+
+
+def _S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _G(**kw):
+    g = _Gs(_gd_s(**kw)); g.kw = kw
+    return g
+
+
+def _add_support(L, cards):
+    for sec, lst in cards.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, s in zip(L[sec], lst):
+            g = p.get("guide")
+            kw = dict(getattr(g, "kw", None) or {})
+            if kw:
+                kw["support"] = s
+                p["guide"] = _G(**kw)
+            else:                                   # an older note string: add the card after it
+                assert g, (L["id"], sec, "no guide")
+                p["guide"] = str(g) + _gd_s(support=s)
+
+
+def _cmp(a, ua, b, ub, sym):
+    """support card: compare 2 amounts (in mL after changing L to mL)."""
+    ma, mb = a * (1000 if ua == "L" else 1), b * (1000 if ub == "L" else 1)
+    conc = [f"Fill a jug to {ma:,} mL and another to {mb:,} mL (or use the jug pictures).", "Stand them side by side on the table.",
+            f"Read the numbers: {ma:,} mL {sym} {mb:,} mL."]
+    if "L" in (ua, ub):
+        conc.insert(0, "Show a 1 liter jug: it holds 1,000 mL.")
+    vis = [f"Draw a number line 0 to {max(ma, mb):,}.", f"Mark {ma:,} and {mb:,}.", "The one further right is more."]
+    tl = [JG(ma, max(1000, ma)), JG(mb, max(1000, mb)), CMP(ma, mb)] if max(ma, mb) <= 1000 else [CMP(ma, mb), {"k": "convert", "pair": "l-ml", "rows": [1, 2, 3, 4, 5]}]
+    return _S(conc[:4], vis, "“Make the units the same. Then compare the numbers.”", tl)
+
+
+def _read(v, m, st, what="volume"):
+    return _S([f"Pour water into a {m} mL jug up to the {v} mark.", "Put a sticky note on the water line.", "Read the number by the note."],
+              [f"Draw the jug scale as a number line standing up: 0 to {m}.", f"Count the marks in {st}s up to the water.", f"The {what} is {v if what == 'volume' else m} mL."],
+              "“The top mark is the capacity. The water line is the volume.”", [JG(v, m, st)])
+
+
+L["warm4_guides"] = [
+    _G(intro="In this box we multiply 5 by 3.", steps=["Make 3 groups of 5.", "Count in 5s: 5, 10, 15.", "Write 15."],
+       point="5 × 3 means 3 groups of 5, so we count in 5s 3 times.", ell="Frame: “3 groups of 5 is ___.”", tier2="Counters in 3 rows of 5.",
+       watch="Writing 8 (adds). Response: “× means groups of. Count the groups.”", tools=[{"k": "array", "rows": 3, "cols": 5}],
+       support=_S(["Put 5 counters on each of 3 plates.", "Count in 5s: 5, 10, 15."], ["Draw 3 rows of 5 dots.", "Count each row: 5, 10, 15."],
+                  "“3 groups of 5 is 15.”", [{"k": "equalgroups", "groups": 3, "each": 5, "total": 15}, {"k": "array", "rows": 3, "cols": 5}])),
+    _G(intro="In this box we add 56 and 32 in columns.", steps=["Line up tens and ones.", "Add the ones: 6 + 2 = 8.", "Add the tens: 5 + 3 = 8.", "Write 88."],
+       point="We add ones to ones and tens to tens, because they are the same kind of thing.", ell="Frame: “56 + 32 = ___.”", tier2="Base 10 on a place value chart.",
+       watch="Adding 5 + 2 (wrong columns). Response: “Line up the ones under the ones.”", tools=[{"k": "column", "op": "+", "a": 56, "b": 32}],
+       support=_S(["Show 56 and 32 with rods and cubes.", "Put the cubes together: 8.", "Put the rods together: 8 tens.", "Read: 88."],
+                  ["Draw a line from 56.", "Jump +30 to 86, then +2 to 88."], "“Tens with tens, ones with ones.”",
+                  [{"k": "bundles", "tens": 5, "ones": 6}, {"k": "column", "op": "+", "a": 56, "b": 32}])),
+    _G(intro="In this box we find the perimeter.", steps=["Write the 4 sides: 5, 3, 5, 3.", "Add: 5 + 3 = 8. 8 + 8 = 16.", "Write 16 cm."],
+       point="Perimeter is the distance all the way round, so we add all 4 sides, not 2.", ell="Frame: “The perimeter is ___ cm.”", tier2="Trace round the shape with a finger.",
+       watch="Writing 8 (2 sides only). Response: “How many sides does a rectangle have?”", tools=[{"k": "grid", "cols": 7, "rows": 5}],
+       support=_S(["Make the rectangle with a string or cubes: 5 by 3.", "Walk a finger round and count each cm: 16."], ["Draw it on grid paper.", "Write the length on all 4 sides. Add them."],
+                  "“Perimeter goes all the way round.”", [{"k": "grid", "cols": 7, "rows": 5}, {"k": "ruler", "unit": "cm", "start": 0, "end": 5}])),
+    _G(intro="In this box we remember feet and inches.", steps=["Show a foot ruler.", "Count the inches: 12.", "Circle 12 inches."],
+       point="A foot ruler is 12 inches long, so 1 foot = 12 inches.", ell="Frame: “1 foot is ___ inches.”", tier2="A real foot ruler.",
+       watch="Circling 10 (thinks in tens). Response: “Count the inches on the ruler.”", tools=[{"k": "ruler", "unit": "in", "length": 12, "start": 0, "end": 12}],
+       support=_S(["Hold a 1 foot ruler.", "Count the inch marks: 1 to 12."], ["Draw a long bar. Split it into 12 inches."], "“12 inches make 1 foot.”",
+                  [{"k": "ruler", "unit": "in", "length": 12, "start": 0, "end": 12}, {"k": "convert", "pair": "ft-in", "rows": [1, 2]}])),
+]
+
+_add_support(L, {
+    "prereq": [
+        _S(["Show 350 and 400 with flats and rods.", "Compare the flats: 3 < 4."], ["Draw a line 300 to 400.", "Mark 350: it is before 400."], "“Fewer hundreds is less.”",
+           [CMP(350, 400), {"k": "numberline", "from": 300, "to": 400, "step": 10, "marks": [350]}]),
+        _S(["Fill a 1 liter jug from a 100 mL cup: count the cups, 10.", "10 hundreds is 1,000."], ["Draw a jug 0 to 1,000 with marks every 100.", "The top is 1 liter."],
+           "“1 liter is 1,000 milliliters.”", [JG(1000), {"k": "convert", "pair": "l-ml", "rows": [1, 2]}]),
+        _read(300, 500, 100),
+    ],
+    "ido": [
+        _S(["Show a 1,000 mL jug with water to 600.", "Point to the top mark: capacity.", "Point to the water line: volume."],
+           ["Draw the jug as a number line 0 to 1,000.", "Ring the top: 1,000. Ring the water: 600."], "“Capacity: the most it holds. Volume: the water now.”", [JG(600)]),
+        _cmp(400, "mL", 700, "mL", "<"), _cmp(3, "L", 300, "mL", ">"),
+    ],
+    "wedo": [_read(250, 500, 50), _cmp(600, "mL", 400, "mL", ">"), _cmp(500, "mL", 1, "L", "<"),
+             _S(["Write each amount on a card in mL: 300, 1,000, 750.", "Order the cards: greatest first."], ["Draw a line 0 to 1,000.", "Mark 300, 750, 1,000.", "Read from the right."],
+                "“1 L is 1,000 mL, so it is the greatest.”", [{"k": "numberline", "from": 0, "to": 1000, "step": 250, "marks": [300, 750, 1000]}, JG(750)])],
+    "youdo": [_read(400, 500, 100), _cmp(200, "mL", 500, "mL", "<"), _read(300, 500, 100, "capacity"), _cmp(700, "mL", 300, "mL", ">"),
+              _cmp(1, "L", 900, "mL", ">"),
+              _S(["Write each in mL on a card: 450, 1,000, 800.", "Point to the greatest card."], ["Mark 450, 800 and 1,000 on a line 0 to 1,000."],
+                 "“Change 1 L to 1,000 mL first.”", [{"k": "numberline", "from": 0, "to": 1000, "step": 100, "marks": [450, 800, 1000]}, CMP(800, 1000)]),
+              _S(["Fill a 1 liter jug. Pour half into a second jug: 500 mL.", "Fill a third jug to 600 mL. Compare."], ["Draw a jug 0 to 1,000. Mark half: 500.", "Mark 600. 500 < 600."],
+                 "“Half of 1,000 mL is 500 mL.”", [JG(500), JG(600), CMP(500, 600)]),
+              _S(["Show 2 one-liter jugs: 2,000 mL.", "Show 4 one-liter jugs: 4,000 mL. That is more than 400."], ["Write 2 L = 2,000 mL.", "Write 4 L = 4,000 mL. Compare 4,000 and 400."],
+                 "“Change liters to mL, then check.”", [{"k": "convert", "pair": "l-ml", "rows": [1, 2, 3, 4]}, CMP(4000, 400)])],
+    "exit": [_cmp(5, "L", 200, "mL", ">"),
+             _S(["Fill a 1 liter jug. Pour half into a second jug: 500 mL.", "Fill a third jug to 400 mL. Compare."], ["Draw a jug 0 to 1,000. Mark half: 500.", "Mark 400. 500 > 400."],
+                "“Half of 1,000 mL is 500 mL.”", [JG(500), JG(400), CMP(500, 400)])],
 })

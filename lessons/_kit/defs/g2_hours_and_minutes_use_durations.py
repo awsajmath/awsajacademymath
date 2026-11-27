@@ -77,12 +77,12 @@ L = dict(
         dict(stars=2, prompt="Math ends at 10:50 a.m. It lasts 30 minutes. Find the start time.", svg=None, work=fr("{B} a.m."), a="10:20 a.m."),
         dict(stars=3, prompt="Ali drives 1 hour and 10 minutes to work. He gets there at 7:10 a.m. 1. Count back 1 hour. 2. Count back 10 minutes. Find the start time.",
              multistep=True, work=True, a="6:00 a.m. (7:10 back 1 hour is 6:10, back 10 minutes is 6:00)"),
-        dict(stars=3, prompt="A show starts at 5:00 p.m. It lasts 75 minutes. Omar says: “It ends at 6:15.” Is Omar right? Explain why.", svg=None,
-             work=choices(["Yes", "No"]) + fr("I know because ___."), a="Yes: 75 minutes = 60 + 15, so 1 hour and 15 minutes after 5:00 is 6:15"),
+        dict(stars=3, prompt="A show starts at 3:00 p.m. It lasts 90 minutes. Omar says: “It ends at 4:30.” Is Omar right? Explain why.", svg=None,
+             work=choices(["Yes", "No"]) + fr("I know because ___."), a="Yes: 90 minutes = 60 + 30, so 1 hour and 30 minutes after 3:00 is 4:30"),
     ],
     exit=[
         dict(wide=True, prompt="Football starts at 3:40 p.m. It lasts 45 minutes. Find the end time.", svg=None, work=fr("{B} p.m."), a="4:25 p.m. (20 + 25)"),
-        dict(wide=True, prompt="A concert lasts 1 hour and 30 minutes. It ends at 8:45 p.m. Find the start time.", svg=None, work=fr("{B} p.m."), a="7:15 p.m."),
+        dict(wide=True, prompt="A game lasts 1 hour and 20 minutes. It ends at 5:50 p.m. Find the start time.", svg=None, work=fr("{B} p.m."), a="4:30 p.m."),
     ],
 )
 L["student_intro"] = "In this lesson we will use how long something takes. We count on to find the end time and count back to find the start time."
@@ -113,7 +113,7 @@ L["guide"] = guide(
     stuck="Give a clock with movable hands and a time line with the o’clock marked. Do the first jump with them.",
     indep="Check every student's first ★ problem within 2 minutes. Clocks and time lines on every desk. Read each question aloud.",
     skip="Protect: count on to an end time inside the hour and across the o’clock. Leave the count-back and Explain items until counting on is secure.",
-    exits=["4:25 p.m.: counts on across the hour (20 + 25).", "7:15 p.m.: counts back to a start time."],
+    exits=["4:25 p.m.: counts on across the hour (20 + 25).", "4:30 p.m.: counts back to a start time."],
     show="Show the time line from 3:40. “Where is the o’clock? How many minutes are left after 4:00?”",
     stems="“I start at ___. I count on ___ minutes. The end time is ___.” “I count back ___ from ___.”",
     support="A clock with movable hands, time lines with the o’clock marked, a 60-minute strip in 5s.",
@@ -149,7 +149,7 @@ attach(L, {
           tools=[CK("7:15", "8:45")]),
     ],
     "wedo": [
-        N("In this problem we cross the o’clock.", "4:10 + 45 minutes: 4:10 to 4:55 stays in the hour.", ["Start at 4:10.", "Count on 45 in 5s.", "Write 4:55."],
+        N("In this problem we count on inside the hour.", "4:10 + 45 minutes: 4:10 to 4:55 stays in the hour.", ["Start at 4:10.", "Count on 45 in 5s.", "Write 4:55."],
           "Frame: “The end time is 4:55 p.m.”", "Move the minute hand 9 jumps of 5.", "Writing 4:45. Response: “Count 9 jumps of 5.”", tools=[CK("4:10", "4:55")]),
         N("In this problem we draw the hands across the hour.", "11:49 to 12:00 is 11 minutes; 52 − 11 = 41 more, so 12:41.",
           ["Jump to 12:00: 11 minutes.", "52 − 11 = 41.", "Count on 41: 12:41.", "Draw the long hand on 41, the short hand just past 12."],
@@ -185,16 +185,108 @@ attach(L, {
         N("In this problem we count back 2 steps.", "Back 1 hour from 7:10 is 6:10; back 10 minutes is 6:00.", ["Back 1 hour: 6:10.", "Back 10 minutes: 6:00.", "Write 6:00 a.m."],
           "Frame: “Ali starts at 6:00 a.m.”", "Draw a time line on the grid.", "Counting on to 8:20. Response: “He gets there at 7:10. Go back.”",
           tell="“Do step 1, then step 2.”", reveals="Counts back hours and minutes. Skip if overloaded.", tools=[CK("6:00", "7:10"), GR]),
-        N("In this problem we check Omar’s idea.", "75 minutes = 1 hour and 15 minutes; 5:00 + 1 hour 15 = 6:15, so Omar is right.",
-          ["75 = 60 + 15.", "5:00 + 1 hour = 6:00.", "+ 15 = 6:15.", "Circle Yes."],
-          "Frame: “Omar is right because 75 minutes is 1 hour and 15 minutes.”", "Show it on a clock.", "Circling No (5:75). Response: “60 minutes make 1 hour.”",
-          tell="“Change the minutes to hours and minutes.”", tools=[CK("5:00", "6:15"), HM]),
+        N("In this problem we check Omar’s idea.", "90 minutes = 1 hour and 30 minutes; 3:00 + 1 hour 30 = 4:30, so Omar is right.",
+          ["90 = 60 + 30.", "3:00 + 1 hour = 4:00.", "+ 30 = 4:30.", "Circle Yes."],
+          "Frame: “Omar is right because 90 minutes is 1 hour and 30 minutes.”", "Show it on a clock.", "Circling No (3:90). Response: “60 minutes make 1 hour.”",
+          tell="“Change the minutes to hours and minutes.”", tools=[CK("3:00", "4:30"), HM]),
     ],
     "exit": [
         N("In this problem we count on across the hour.", "3:40 to 4:00 is 20; 25 more: 4:25.", ["Jump to 4:00.", "Jump the rest.", "Write the time."],
           "Read the question aloud.", "Read aloud; no prompting.", "Writing 3:85. Note it.", reveals="Counts on across the hour."),
-        N("In this problem we count back.", "8:45 back 1 hour is 7:45; back 30 minutes is 7:15.", ["Back 1 hour.", "Back 30 minutes.", "Write 7:15."],
+        N("In this problem we count back.", "5:50 back 1 hour is 4:50; back 20 minutes is 4:30.", ["Back 1 hour.", "Back 20 minutes.", "Write 4:30."],
           "Read the question aloud.", "Read aloud.", "Counting on (10:15). Note it.", reveals="Counts back to a start time."),
     ],
 })
 finish(L)
+
+
+# ---------------- 26 Nov: visual / concrete support card on every problem, warm-up teacher wording + tools (def-only)
+from lessons import _gd as _gd_s
+
+
+def S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _add_support(L, cards):
+    for sec, lst in cards.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, s in zip(L[sec], lst):
+            g = p.get("guide") or ""
+            ng = type(g)(g + _gd_s(support=s))
+            if hasattr(g, "kw"): ng.kw = {**g.kw, "support": s}
+            p["guide"] = ng
+
+
+def WG(intro, steps, point, ell, tier2, watch, tools, support):
+    return _gd_s(intro=intro, steps=steps, point=point, ell=ell, tier2=tier2, watch=watch, tools=tools, support=support)
+
+
+MIN = lambda a, b, *j: {"k": "numberline", "from": a, "to": b, "step": 5, "labels": "all", "jumps": [list(x) for x in j]}
+
+
+def _on(a, b, d, jumps, back=False):
+    """support card: move real clock hands, and draw the jumps on a time line."""
+    verb = "back" if back else "on"
+    return S([f"Set a clock with movable hands to {b if back else a}.", f"Turn the minute hand {verb} in jumps: {jumps}.", f"Read the clock: {a if back else b}."],
+             [f"Draw a time line. Mark {b if back else a}{' and the o’clock' if ':00' not in (a + b) else ''}.", f"Draw the jumps {verb}: {jumps}.", f"Write the {'start' if back else 'end'} time: {a if back else b}."],
+             f"“The duration is {d}. We count {verb} from the {'end' if back else 'start'} time. The o’clock is a stop.”",
+             [CK(a, b)])
+
+
+_add_support(L, {
+    "prereq": [S(["Set a clock to 4:45. The long hand points to 9.", "Turn it to 12 in jumps of 5: 50, 55, 60.", "Count the jumps: 3 jumps of 5 is 15."],
+                 ["Draw a 5-minute strip from 45 to 60.", "Count the jumps: 15."], "“From 9 to 12 on the clock is 15 minutes.”", [CK("4:45", "5:00"), MIN(45, 60, (45, 60, "15"))]),
+               S(["Turn the minute hand once around a clock.", "Count in 5s at each number: 5 to 60."], ["Draw a clock. Write 5, 10 … 60 by the numbers."],
+                 "“Once around is 60 minutes, 1 hour.”", [CK("3:00", "4:00")]),
+               S(["Build 45 with 4 rods and 5 cubes.", "Take away 1 rod and 5 cubes.", "Count: 30."], ["Number line: back 10 to 35, back 5 to 30."],
+                 "“15 is 1 ten and 5 ones.”", [{"k": "bundles", "tens": 4, "ones": 5}, MIN(25, 50, (45, 35, "−10"), (35, 30, "−5"))])],
+    "ido": [_on("4:10", "4:35", "25 minutes", "10, 10, 5"),
+            _on("6:45", "8:08", "1 hour and 23 minutes", "1 hour, 15, 8"),
+            _on("7:15", "8:45", "1 hour and 30 minutes", "1 hour, 30", back=True)],
+    "wedo": [_on("4:10", "4:55", "45 minutes", "10, 10, 10, 10, 5"),
+             S(["Set the clock to 11:49.", "Turn the long hand to 12: 11 minutes. The short hand moves to 12.", "Turn on 41 more: 12:41."],
+               ["Time line: 11:49 to 12:00 is 11, then 41 to 12:41.", "Draw the long hand on 41 minutes, the short hand just past 12."],
+               "“52 is 11 and 41. We stop at the o’clock.”", [CK("11:49", "12:41")]),
+             S(["Take a 60 strip (1 hour) and a 15 strip.", "Put them together: 75 minutes."], ["Bar: 75 split into 60 and 15.", "60 minutes = 1 hour. Write 1 hour and 15 minutes."],
+               "“60 minutes make 1 hour. What is left stays minutes.”", [HM, {"k": "barmodel", "mode": "partwhole", "whole": 75, "parts": [60, 15]}]),
+             S(["Set the clock to 5:00. Turn the minute hand once around: 6:00.", "Turn on 15 more: 6:15.", "Can the clock show 5:75? No."],
+               ["Time line: 5:00, + 1 hour to 6:00, + 15 to 6:15."], "“75 minutes is 1 hour and 15 minutes.”", [CK("5:00", "6:15"), HM])],
+    "youdo": [_on("9:15", "9:45", "30 minutes", "15, 15"),
+              S(["Set a clock to 3:10.", "Turn the minute hand on 20 minutes to 6.", "See the short hand: half way past 3."], ["Draw the long hand on 6.", "Draw the short hand half way from 3 to 4."],
+                "“20 minutes later, the hour hand moves a little.”", [CK("3:10", "3:30")]),
+              _on("12:00", "12:40", "40 minutes", "10, 10, 10, 10"),
+              _on("1:30", "2:15", "45 minutes", "30 to 2:00, then 15"),
+              S(["Set the clock to 10:50.", "Turn to 11:00: 10 minutes.", "Turn on 25 more: 11:25."], ["Time line: 10:50, + 10 to 11:00, + 25 to 11:25.", "Draw the hands."],
+                "“35 is 10 and 25. Stop at the o’clock.”", [CK("10:50", "11:25")]),
+              _on("10:20", "10:50", "30 minutes", "30", back=True),
+              _on("6:00", "7:10", "1 hour and 10 minutes", "1 hour, 10", back=True),
+              S(["Set the clock to 3:00. Turn once around: 4:00.", "Turn on 30 more: 4:30."], ["Bar: 90 split into 60 and 30.", "Time line: 3:00, + 1 hour, + 30 to 4:30."],
+                "“90 minutes is 1 hour and 30 minutes, so Omar is right.”", [CK("3:00", "4:30"), HM])],
+    "exit": [_on("3:40", "4:25", "45 minutes", "20 to 4:00, then 25"), _on("4:30", "5:50", "1 hour and 20 minutes", "1 hour, 20", back=True)],
+})
+
+L["warm4_guides"] = [
+    gd(intro="In this box we multiply: 9 groups of 2.", steps=["Count in 2s 9 times.", "2, 4, 6 … 18.", "Write 18."],
+       point="9 × 2 is 9 groups of 2, the same as double 9.", ell="Frame: “9 groups of 2 is ___.”", tier2="Use 9 pairs of cubes.",
+       watch="Writing 11 (added). Response: “× means groups of.”", tools=[{"k": "equalgroups", "groups": 9, "each": 2, "total": 18}],
+       support=S(["Make 9 pairs of cubes.", "Count in 2s: 18."], ["Draw 9 pairs of dots. Count in 2s."], "“9 twos is double 9: 18.”", [{"k": "array", "rows": 9, "cols": 2}])),
+    gd(intro="In this box we say the hours in 1 day.", steps=["Morning to noon: 12 hours.", "Noon to midnight: 12 hours.", "12 + 12 = 24."],
+       point="The hour hand goes around twice in 1 day, so 2 × 12 = 24 hours.", ell="Frame: “1 day is ___ hours.”", tier2="Use a day time line.",
+       watch="Writing 12. Response: “The hour hand goes around twice.”", tools=[{"k": "convert", "pair": "d-h", "rows": [1]}],
+       support=S(["Turn the hour hand on a clock all the way around twice.", "Count 12, then 24."], ["Draw a day time line: 12 a.m. hours, then 12 p.m. hours."],
+                 "“a.m. 12 hours and p.m. 12 hours make 24.”", [{"k": "convert", "pair": "d-h", "rows": [1, 2]}])),
+    gd(intro="In this box we add 56 + 37.", steps=["Ones: 6 + 7 = 13: 1 ten and 3 ones.", "Tens: 5 + 3 + 1 = 9.", "Write 93."],
+       point="13 ones is 1 ten and 3 ones, so the new ten joins the tens.", ell="Frame: “56 plus 37 is ___.”", tier2="Use base 10 rods and cubes.",
+       watch="Writing 813. Response: “13 ones: make a ten.”", tools=[{"k": "column", "op": "+", "a": 56, "b": 37, "mode": "steps"}],
+       support=S(["Build 56 and 37 with rods and cubes.", "Put the 13 cubes together: swap 10 for a rod.", "Count: 9 rods and 3 cubes is 93."],
+                 ["Number line: 56 + 30 = 86, then + 4 = 90, + 3 = 93."], "“10 ones make 1 ten.”",
+                 [{"k": "bundles", "tens": 5, "ones": 6}, {"k": "numberline", "from": 50, "to": 100, "step": 5, "labels": "all", "jumps": [[56, 86, "+30"], [86, 90, "+4"], [90, 93, "+3"]]}])),
+    gd(intro="In this box we compare 900 g and 2 kg.", steps=["1 kg = 1,000 g.", "2 kg = 2,000 g.", "2,000 g is more than 900 g. Circle 2 kg."],
+       point="Compare in the same unit: 2 kg is 2,000 g, more than 900 g.", ell="Frame: “___ is heavier.”", tier2="Hold a 1 kg weight.",
+       watch="Circling 900 g (bigger number). Response: “Is 1 kg more or less than 900 g?”", tools=[{"k": "convert", "pair": "kg-g", "rows": [1, 2]}],
+       support=S(["Hold a 1 kg bag in one hand and 900 g of cubes in the other.", "2 kg is two 1 kg bags: even heavier."], ["Draw a balance: 2 kg side goes down."],
+                 "“900 g is less than 1 kg, so 2 kg is heavier.”", [{"k": "scale", "mode": "dial", "value": 900, "max": 2000, "step": 500}])),
+]
