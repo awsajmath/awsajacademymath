@@ -175,3 +175,74 @@ attach(L, {
 })
 
 keep_amounts(L)
+
+
+# ---- 27 Nov (player QA gaps): Visual / concrete support card on every problem; wording and tools for each warm-up box
+from defs._g2gap import S, close_gaps, NLJ, PV, BUN, ARR, BAR_PW, COL  # noqa: E402
+
+
+def _money(bills, coins=()):
+    return {"k": "coins", "bills": list(bills), "coins": list(coins)}
+
+
+def _up(price, paid, unit="dh"):
+    """count up from price to paid (in dirhams): to the next riyal, then the riyals."""
+    nxt = -(-price // 100) * 100
+    j = []
+    if nxt > price: j.append([price, nxt, f"+{nxt - price} dh"])
+    if paid > nxt: j.append([nxt, paid, f"+QR {(paid - nxt) // 100}"])
+    return NLJ(price - price % 100, paid, 10, j, labels=sorted({price - price % 100, price, nxt, paid}))
+
+
+def _ch(price, paid, say="“Count up from the cost to what you paid.”"):
+    p, q = price, paid
+    nxt = -(-p // 100) * 100
+    first = [f"Lay out the cost with play money. Add coins to make the next riyal: {nxt - p} dh."] if nxt > p else []
+    return S(["Play shop: the teacher sells, the student pays."] + first + [f"Add riyal notes up to what was paid. The coins and notes you added are the change."],
+             ["Draw a line from the cost to what was paid.", "Jump to the next riyal, then jump the riyals. Add the jumps."], say, [_up(p, q), _money([q // 100])])
+
+
+close_gaps(L, {
+    "prereq": [
+        S(["Build 65 with base 10. Add cubes to 70: 5.", "Add rods to 100: 3 rods. 5 + 30 = 35."], ["Draw a line 65, 70, 100. Jump +5, then +30."], "“Count up to 100.”", [NLJ(60, 100, 5, [[65, 70, "+5"], [70, 100, "+30"]])]),
+        S(["Put out 10 one-riyal notes. Take away 4.", "6 are left."], ["Draw 10 notes. Cross out 4."], "“10 take away 4 is 6.”", [NLJ(0, 10, 1, [[4, 10, "+6"]]), _money([1] * 10)]),
+        S(["Count play coins: 50, 75, 85, 90."], ["Draw the coins. Write the total under each."], "“Biggest coin first, then count on.”", [{"k": "coins", "bills": [], "coins": [50, 25, 10, 5]}]),
+    ],
+    "ido": [
+        S(["Play shop: the bag costs QR 6. Pay with a QR 10 note.", "Count up from 6 with QR 1 notes: 7, 8, 9, 10. 4 notes."], ["Draw a line 0 to 10. Jump from 6 to 10: +4."], "“Count up from the cost to what you paid.”", [NLJ(0, 10, 1, [[6, 10, "+4"]]), _money([10])]),
+        _ch(260, 500),
+    ],
+    "wedo": [
+        S(["Play shop: ice cream QR 2. Pay QR 10.", "Count up with QR 1 notes from 2 to 10: 8."], ["Draw a line. Jump from 2 to 10."], "“Count up: 8 riyals.”", [NLJ(0, 10, 1, [[2, 10, "+8"]]), _money([10])]),
+        _ch(850, 1000),
+        S(["Lay out QR 5 and 25 dh. Add 75 dh in coins.", "Swap 100 dh for QR 1: QR 6."], ["Draw a line: QR 5 and 25 dh to QR 6. One jump of 75 dh."], "“25 dh and 75 dh make 100 dh, 1 riyal.”", [_up(525, 600), {"k": "coins", "bills": [5], "coins": [25, 50, 25]}]),
+        S(["Lay out QR 5. Take away the change: QR 3 and 40 dh.", "What is left is the cost."], ["Draw a bar: QR 5 is the whole. The change is one part. The cost is the other."], "“Cost and change make what you paid.”", [BAR_PW("500 dh", ["?", 340], "dh"), _up(160, 500)]),
+    ],
+    "youdo": [
+        S(["Play shop: ball QR 4. Pay QR 10. Count up with QR 1 notes: 6."], ["Draw a line. Jump from 4 to 10."], "“Count up from the cost.”", [NLJ(0, 10, 1, [[4, 10, "+6"]]), _money([10])]),
+        S(["QR 1 is 100 dh. Lay out 70 dh. Add 10 dh coins to 100: 30."], ["Draw a line 0 to 100. Jump from 70 to 100."], "“1 riyal is 100 dirhams.”", [NLJ(0, 100, 10, [[70, 100, "+30"]]), {"k": "coins", "coins": [50, 10, 10]}]),
+        S(["Build 100 with base 10. Take away 35: swap a rod for 10 cubes first.", "65 is left."], ["Draw the column. Exchange from the hundreds, then the tens."], "“Count up to check: 35 + 65 = 100.”", [COL("-", 100, 35), NLJ(30, 100, 5, [[35, 40, "+5"], [40, 100, "+60"]])]),
+        _ch(875, 1000),
+        _ch(360, 500, "“Count up, then pick the match.”"),
+        _ch(250, 500, "“Count up: is it QR 2 and 50 dh?”"),
+        S(["Lay out QR 9. Take away QR 4 and 25 dh change.", "What is left is the cost: QR 4 and 75 dh. Find it on the menu."], ["Draw a bar: QR 9 is the whole. Change and cost are the parts."], "“Cost and change make what she had.”", [BAR_PW("900 dh", ["?", 425], "dh"), _up(475, 900)]),
+        S(["Step 1: add the 2 tickets with play money: QR 6 and 45 dh.", "Step 2: count up to QR 10: 55 dh, then QR 3."], ["Draw a bar for the 2 tickets. Then a line from QR 6 and 45 dh to QR 10."], "“Add the costs first. Then count up.”", [_up(645, 1000), _money([10])]),
+    ],
+    "exit": [
+        S(["Play shop: cap QR 6. Pay QR 10. Count up with QR 1 notes."], ["Draw a line. Jump from 6 to 10."], "“Count up from the cost.”", [NLJ(0, 10, 1, [[6, 10, "+4"]])]),
+        _ch(130, 500),
+    ],
+}, [
+    dict(intro="In this box we find 100 − 40.", steps=["10 tens take away 4 tens.", "6 tens: 60."], point="Use the fact 10 − 4 = 6.",
+         ell="Frame: “100 − 40 = ___.”", tier2="Use 10 rods.", watch="Writing 6. Response: “6 tens. Write 60.”", tools=[BUN(100), NLJ(0, 100, 10, [[100, 60, "−40"]])],
+         support=S(["Put out 10 rods. Take away 4: 6 rods."], ["Draw 10 sticks. Cross out 4."], "“10 − 4 = 6, so 100 − 40 = 60.”", [BUN(100)])),
+    dict(intro="In this box we find what makes 100 with 50.", steps=["5 tens and how many tens make 10 tens?", "5 tens: 50."], point="5 and 5 make 10, so 50 and 50 make 100.",
+         ell="Frame: “50 and ___ make 100.”", tier2="Use 10 rods.", watch="Writing 5. Response: “5 tens. Write 50.”", tools=[NLJ(0, 100, 10, [[50, 100, "+50"]])],
+         support=S(["Put out 5 rods. Add rods to make 10: 5 more."], ["Draw a bar of 100 split in 2 halves."], "“2 fifties make 100.”", [BAR_PW(100, [50, "?"])])),
+    dict(intro="In this box we compare 512 and 521.", steps=["Hundreds: 5 and 5, the same.", "Tens: 1 and 2. 1 is less.", "512 < 521."], point="Same hundreds: compare the tens.",
+         ell="Frame: “512 is less than 521.”", tier2="Build both with base 10.", watch="Writing > because 2 ones is more than 1. Response: “Tens first.”", tools=[PV(512), PV(521)],
+         support=S(["Build 512 and 521. Same flats. Rods: 1 and 2."], ["Draw both on a chart. Ring the tens."], "“Fewer tens: less.”", [PV(512), PV(521)])),
+    dict(intro="In this box we find 5 × 10.", steps=["5 groups of 10.", "Count in 10s: 10, 20, 30, 40, 50."], point="5 tens is 50.",
+         ell="Frame: “5 groups of 10 is ___.”", tier2="Use 5 rods.", watch="Writing 15. Response: “5 groups of 10. Count in 10s.”", tools=[BUN(50)],
+         support=S(["Put out 5 rods. Count in 10s."], ["Draw 5 sticks of 10."], "“5 tens is 50.”", [BUN(50), ARR(5, 10)])),
+])

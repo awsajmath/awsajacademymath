@@ -185,3 +185,60 @@ attach(L, {
     ],
 })
 finish(L)
+
+
+# ---- 27 Nov (player QA gaps): Visual / concrete support card on every problem; tools on every problem; warm-up wording
+from defs._g2gap import S, close_gaps, CLK, NLJ, COL, BUN, ARR, CONV  # noqa: E402
+
+
+def _d(a, b, say="“Count on from the start time to the end time.”", line=None):
+    t = [CLK(a, b)]
+    return S([f"Set a clock to {a}. Move the minute hand on in 5s to {b}.", "Count the jumps of 5 minutes (past the hour: keep counting)."],
+             [line or f"Draw a time line from {a} to {b}.", "Jump to the next hour first if you pass it. Add the jumps."], say, t)
+
+
+close_gaps(L, {
+    "prereq": [
+        S(["Move the minute hand all the way round once, counting in 5s.", "12 jumps of 5: 60."], ["Draw a clock. Write 5, 10 ... 60 by the numbers."], "“1 hour is 60 minutes.”", [CLK("3:00", "4:00"), CONV("h-min", [1])]),
+        _d("3:00", "3:30", "“Half way round: 30 minutes.”"),
+        S(["Build 60 with 6 rods. Swap 1 rod for 10 cubes.", "Take away 35: 25 left."], ["Draw a line 35 to 60. Jump +5 to 40, +20 to 60."], "“Count on from 35 to 60.”", [NLJ(30, 60, 5, [[35, 40, "+5"], [40, 60, "+20"]]), COL("-", 60, 35)]),
+    ],
+    "ido": [
+        _d("2:10", "2:40"),
+        _d("3:35", "4:12", "“Get to the hour first: 25 minutes. Then 12 more.”", "Draw a time line 3:35, 4:00, 4:12."),
+        _d("1:20", "2:45", "“1 hour from 1:20 is 2:20. Then 25 more minutes.”", "Draw a time line 1:20, 2:20, 2:45."),
+    ],
+    "wedo": [
+        _d("5:25", "5:50"),
+        _d("3:50", "4:20", "“10 minutes to 4:00, then 20 more.”", "Draw a time line 3:50, 4:00, 4:20."),
+        _d("9:45", "10:15", "“An hour has 60 minutes, not 100.”", "Draw a time line 9:45, 10:00, 10:15."),
+        S(["Set 2 clocks: 9:00 to 9:40, then 2:10 to 2:45.", "Count each in 5s: 40 and 35."], ["Draw 2 time lines. Write the minutes on each."], "“Find each duration, then compare.”", [CLK("9:00", "9:40"), CLK("2:10", "2:45")]),
+    ],
+    "youdo": [
+        _d("6:00", "6:30", "“Half way round: 30 minutes.”"),
+        _d("1:05", "1:50"),
+        S(["Set a clock to 7:00. Move the minute hand all the way round.", "The hour hand moves to 8."], ["Draw a time line 7:00 to 8:00."], "“All the way round is 1 hour.”", [CLK("7:00", "8:00")]),
+        _d("7:40", "8:15", "“20 minutes to 8:00, then 15 more.”", "Draw a time line 7:40, 8:00, 8:15."),
+        _d("11:45", "12:30", "“15 minutes to 12:00, then 30 more.”", "Draw a time line 11:45, 12:00, 12:30."),
+        _d("2:50", "4:35", "“Jump 1 hour first: 3:50. Then 45 minutes.”", "Draw a time line 2:50, 3:50, 4:35."),
+        S(["Set clocks for each film. Jump 1 hour, then count the minutes.", "A: 1 hour 35. B: 1 hour 45."], ["Draw 2 time lines. Write the jumps on each."], "“Find each duration, then compare.”", [CLK("5:15", "6:50"), CLK("4:55", "6:40")]),
+        _d("4:50", "5:10", "“10 minutes to 5:00, then 10 more.”", "Draw a time line 4:50, 5:00, 5:10."),
+    ],
+    "exit": [
+        _d("7:35", "8:21", "“25 minutes to 8:00, then 21 more.”", "Draw a time line 7:35, 8:00, 8:21."),
+        S(["Set 2 clocks: 3:00 to 3:40, then 3:10 to 3:45.", "Count each in 5s: 40 and 35."], ["Draw 2 time lines. Write the minutes on each."], "“Compare the durations, not the end times.”", [CLK("3:00", "3:40"), CLK("3:10", "3:45")]),
+    ],
+}, [
+    dict(intro="In this box we find 8 × 5.", steps=["8 groups of 5.", "Count in 5s: 5, 10 ... 40."], point="8 × 5 is 8 fives.",
+         ell="Frame: “8 groups of 5 is ___.”", tier2="Count in 5s on fingers.", watch="Writing 13 (adds). Response: “8 groups. Count in 5s.”", tools=[ARR(8, 5)],
+         support=S(["Make 8 towers of 5 cubes. Count in 5s."], ["Draw 8 rows of 5 dots."], "“8 fives is 40.”", [ARR(8, 5)])),
+    dict(intro="In this box we choose a.m. or p.m.", steps=["a.m. is from midnight to midday.", "p.m. is after midday.", "Lunch at 12:30 is after midday: p.m."], point="12:30 is just after midday.",
+         ell="Frame: “Lunch is at 12:30 p.m.”", tier2="Show a day time line: night, morning, afternoon.", watch="Circling a.m. Response: “Is lunch in the night or the day?”", tools=[CLK("12:30")],
+         support=S(["Act out the day: wake up (a.m.), lunch, home (p.m.)."], ["Draw a day line. Mark midday. Put lunch just after it."], "“After midday: p.m.”", [CLK("12:30")])),
+    dict(intro="In this box we find 92 − 47.", steps=["Ones: 2 − 7 cannot. Exchange 1 ten.", "12 − 7 = 5.", "Tens: 8 − 4 = 4. 45."], point="Exchange 1 ten for 10 ones.",
+         ell="Frame: “92 − 47 = ___.”", tier2="Build 92 with base 10.", watch="Writing 55 (takes 2 from 7). Response: “Top number first. Exchange.”", tools=[COL("-", 92, 47)],
+         support=S(["Build 92. Swap 1 rod for 10 cubes.", "Take 7 cubes and 4 rods: 45."], ["Draw sticks and dots. Break 1 stick."], "“1 ten is 10 ones.”", [BUN(92), COL("-", 92, 47)])),
+    dict(intro="In this box we say how many hours in a day.", steps=["The hour hand goes round 2 times in a day.", "12 + 12 = 24."], point="1 day is 24 hours: 12 a.m. hours and 12 p.m. hours.",
+         ell="Frame: “1 day = ___ hours.”", tier2="Count the hours on a clock twice.", watch="Writing 12. Response: “The clock goes round twice in a day.”", tools=[CONV("d-h", [1])],
+         support=S(["Move the hour hand round a clock twice. Count: 24."], ["Draw 2 clocks: a.m. and p.m. 12 + 12."], "“2 lots of 12 hours.”", [CONV("d-h", [1])])),
+])

@@ -294,3 +294,75 @@ L["warm4"] = [
 ]
 L["student_intro"] = "In this lesson we will add two numbers in columns. When the ones make 10 or more, we exchange 10 ones for 1 ten."
 slide_pics(L)
+
+
+# ---- 27 Nov (player QA gaps): Visual / concrete support card on every problem; wording and tools for each warm-up box
+from defs._g2gap import S, close_gaps, PV, COL, TF, CLK, NLJ, BAR_PW, CONV  # noqa: E402
+
+close_gaps(L, {
+    "prereq": [
+        S(["Put 7 counters in one ten frame and 6 in another.", "Move 3 over to fill the frame: 10 and 3."], ["Draw 2 ten frames. Move 3 dots."],
+          "“7 and 3 make 10. 10 and 3 is 13.”", [TF(7, 6)]),
+        S(["Count out 14 cubes. Snap 10 into a rod.", "4 cubes are left."], ["Draw 1 stick and 4 dots."], "“14 is 1 ten and 4 ones.”", [PV(14), TF(10, 4)]),
+        S(["Build 23 and 14 with base 10.", "Push the ones together: 7. The tens: 3."], ["Draw sticks and dots in a T O chart.", "Count the ones, then the tens."],
+          "“Ones with ones, tens with tens.”", [COL("+", 23, 14), PV(23)]),
+    ],
+    "ido": [
+        S(["Use counters: 138 and 124 on a place value chart.", "12 ones: swap 10 ones for 1 ten.", "Count: 2 hundreds, 6 tens, 2 ones: 262."], ["Draw the counters in H T O.", "Ring 10 ones. Draw an arrow to the tens."],
+          "“10 ones make 1 ten.”", [PV(138), COL("+", 138, 124)]),
+        S(["Build 243 and 108 with counters.", "11 ones: swap 10 for 1 ten.", "3 hundreds, 5 tens, 1 one: 351."], ["Draw the chart. Ring 10 ones and move them."],
+          "“11 ones is 1 ten and 1 one.”", [PV(243), COL("+", 243, 108)]),
+    ],
+    "wedo": [
+        S(["Build 256 and 128 with counters.", "14 ones: swap 10 for 1 ten. Now 8 tens.", "384, not 374."], ["Draw Tiny's column. Ring the missing small 1."],
+          "“Where did the exchanged ten go?”", [COL("+", 256, 128), PV(256)]),
+        S(["Build 225 and 147 with counters.", "12 ones: swap 10 for 1 ten.", "3 hundreds, 7 tens, 2 ones."], ["Draw the chart. Ring 10 ones."],
+          "“12 ones: write 2, exchange 1 ten.”", [COL("+", 225, 147), PV(225)]),
+        S(["Build 456 and 134 with counters.", "10 ones: swap all 10 for 1 ten. 0 ones left."], ["Draw the chart. Ring all 10 ones. Write 0."],
+          "“10 ones is exactly 1 ten, 0 ones.”", [COL("+", 456, 134), PV(456)]),
+        S(["Build 226 with counters.", "Add counters until the chart shows 762. Count what you added: 536."], ["Draw the column. Fill one column at a time, ones first."],
+          "“Ones first. Did the ones make 10 or more?”", [COL("+", 226, 536), PV(226)]),
+    ],
+    "youdo": [
+        S(["Build 46 and 37. 13 ones: swap 10 for 1 ten: 83.", "Build 517 and 234. 11 ones: swap: 751."], ["Draw each in a chart. Ring 10 ones."],
+          "“10 or more ones? Exchange.”", [COL("+", 46, 37), COL("+", 517, 234)]),
+        S(["Put a 526 g bag and a 239 g bag on a scale together.", "Build both with counters: 15 ones, exchange: 765."], ["Draw a bar model: 526 and 239, ? on top."],
+          "“Total means add.”", [BAR_PW("?", [526, 239], "g"), COL("+", 526, 239)]),
+        S(["Build 235 and 157 with counters.", "12 ones: swap 10 for 1 ten: 392."], ["Draw the chart. Ring 10 ones."],
+          "“Write 2, exchange 1 ten.”", [COL("+", 235, 157), PV(235)]),
+        S(["Put the ones of each sum in 2 ten frames.", "Fills a frame (10 or more)? Exchange."], ["Draw 2 ten frames for 7 + 8. Then 8 + 4, 8 + 1, 2 + 5."],
+          "“Only the ones decide.”", [TF(7, 8), TF(8, 4)]),
+        S(["Build 348 and 127. 15 ones: swap 10 for 1 ten.", "Now 7 tens, not 6: 475."], ["Draw Tiny's column. Write the small 1 under the tens."],
+          "“Add the exchanged ten.”", [COL("+", 348, 127), PV(348)]),
+        S(["Build 349 and 135. 14 ones: swap 10 for 1 ten: 484."], ["Draw the chart. Ring 10 ones."],
+          "“14 ones is 1 ten and 4 ones.”", [COL("+", 349, 135), PV(349)]),
+        S(["Build 436 with counters.", "Add counters until you have 672. Count what you added: 236."], ["Fill the column one place at a time, ones first."],
+          "“What do I add to 6 ones to make 12 ones?”", [COL("+", 436, 236), PV(436)]),
+        S(["Put the ones of each sum in ten frames.", "Exactly 10 ones: the total ends in 0."], ["Draw ten frames for 7 + 3 and 5 + 5. Both full."],
+          "“Ones make exactly 10: 0 ones left.”", [TF(7, 3), COL("+", 317, 203)]),
+    ],
+    "exit": [
+        S(["Build 136 and 457. 13 ones: exchange: 593."], ["Draw the chart. Ring 10 ones."], "“Ones first.”", [COL("+", 136, 457), PV(136)]),
+        S(["Build 28 and 43. 11 ones: exchange: 71."], ["Draw 2 ten frames: 8 and 3. 1 frame full."], "“10 or more ones: exchange.”", [COL("+", 28, 43), TF(8, 3)]),
+    ],
+}, [
+    dict(intro="In this box we add 8 + 5.", steps=["Take 2 from 5 to make 10 with 8.", "10 + 3 = 13."],
+         point="Make 10 first: 8 + 2 = 10, then 3 more.", ell="Frame: “8 + 5 = ___.”", tier2="Use 2 ten frames.",
+         watch="Writing 12. Response: “Count on from 8: 9, 10, 11, 12, 13.”", tools=[TF(8, 5)],
+         support=S(["Put 8 and 5 counters in 2 ten frames.", "Move 2 over: 10 and 3."], ["Draw 2 ten frames. Move 2 dots."], "“8 and 2 make 10.”", [TF(8, 5)])),
+    dict(intro="In this box we say how many minutes in half an hour.", steps=["1 hour is 60 minutes.", "Half of 60 is 30.", "Write 30."],
+         point="The long hand goes half way round in half an hour: 30 minutes.", ell="Frame: “Half an hour is ___ minutes.”", tier2="Count in 5s from 12 to 6 on a clock.",
+         watch="Writing 50 or 15. Response: “Count in 5s to the 6.”", tools=[CLK("3:00", "3:30")],
+         support=S(["Set a clock to 3:00. Move the long hand to 6.", "Count in 5s: 30."], ["Draw a clock. Shade from 12 to 6: half."],
+                   "“Half way round is 30 minutes.”", [CLK("3:00", "3:30")])),
+    dict(intro="In this box we compare 452 and 425.", steps=["Hundreds: 4 and 4, the same.", "Tens: 5 and 2. 5 is more.", "452 > 425."],
+         point="Same hundreds, so compare the tens.", ell="Frame: “452 is greater than 425.”", tier2="Build both with base 10.",
+         watch="Writing < because 5 ones is more than 2. Response: “Compare the tens first.”", tools=[PV(452), PV(425)],
+         support=S(["Build 452 and 425 with base 10.", "Same flats. Count the rods: 5 and 2."], ["Draw both on a chart. Ring the tens."],
+                   "“More tens: greater.”", [PV(452), PV(425)])),
+    dict(intro="In this box we add 10 to 395.", steps=["9 tens and 1 ten is 10 tens.", "10 tens is 1 hundred.", "395 + 10 = 405."],
+         point="10 tens make 1 hundred, so 395 goes to 405.", ell="Frame: “10 more than 395 is ___.”", tier2="Build 395 and add 1 rod.",
+         watch="Writing 3105 or 305. Response: “10 tens: swap for 1 hundred.”", tools=[PV(395), NLJ(390, 410, 1, [[395, 405, "+10"]], labels=[390, 395, 400, 405, 410])],
+         support=S(["Build 395. Add 1 rod: 10 rods.", "Swap 10 rods for 1 flat: 405."], ["Draw a line 390 to 410. Jump 10 from 395."],
+                   "“10 tens make 1 hundred.”", [PV(395)])),
+])

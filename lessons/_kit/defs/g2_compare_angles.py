@@ -187,3 +187,69 @@ attach(L, {
 })
 big_boxes(L)
 finish(L)
+
+
+# ---- 27 Nov (player QA gaps): Visual / concrete support card on every problem; wording and tools for each warm-up box
+from defs._g2gap import S, close_gaps, CLK, EQG, ARR, COL, BUN, CNT, HUND  # noqa: E402
+
+CHK = "Hold a paper corner (a right-angle checker) on the angle."
+
+
+def _a(d):
+    return {"k": "angle", "deg": d, "hideDeg": True}
+
+
+def _ao(d, word):
+    small = d < 90
+    return S([CHK, "The lines are inside the corner: acute." if small else "A line goes past the corner: obtuse."],
+             ["Draw the angle. Draw a square corner on it.", "Smaller than the corner: acute. Bigger: obtuse."],
+             f"“This angle is {'smaller' if small else 'greater'} than a right angle, so it is {word}.”", [_a(d)])
+
+
+close_gaps(L, {
+    "prereq": [
+        S([CHK, "It fits the corner exactly: a right angle."], ["Draw a small square in the corner."], "“A square corner is a right angle.”", [_a(90)]),
+        S(["Make a tower of 8 cubes and a tower of 5.", "The taller tower is greater."], ["Draw 8 dots and 5 dots. Match them up."], "“8 is greater than 5.”", [{"k": "compare", "a": 8, "b": 5}]),
+        S(["Build 34 and 43 with base 10.", "Count the rods: 3 and 4."], ["Find both on a hundred square. 43 is further on."], "“More tens: greater.”", [BUN(43), HUND([34, 43])]),
+    ],
+    "ido": [
+        _ao(45, "acute"), _ao(140, "obtuse"),
+        S(["Make 2 angles with 2 pairs of straws: long and short.", "Lay one on the other at the corner: the turn is the same."], ["Draw both angles. Lay a checker on each.", "The opening is the same."],
+          "“Longer lines do not make a bigger turn.”", [_a(60)]),
+    ],
+    "wedo": [
+        S([CHK + " Test each one.", "Mark each angle A or O."], ["Draw a square corner on each angle.", "Circle the smaller ones."], "“Smaller than the corner: acute.”", [_a(30), _a(75), _a(120), _a(100)]),
+        S(["Make each angle with 2 straws.", "Lay them on top of each other at the corner.", "Smallest opening first."], ["Test each with the checker: acute, right, obtuse."],
+          "“Acute, then right, then obtuse.”", [_a(40), _a(90), _a(110)]),
+        S(["Set a clock to 2:00.", "Hold the checker on the hands: the angle is inside the corner."], ["Draw the 2 hands. Draw a square corner from 12 to 3."], "“The hands make an angle.”", [CLK("2:00")]),
+    ],
+    "youdo": [
+        _ao(70, "acute"), _ao(150, "obtuse"),
+        S([CHK + " Test each one.", "Mark the ones that go past the corner."], ["Draw a square corner on each angle."], "“Greater than the corner: obtuse.”", [_a(100), _a(145), _a(20), _a(60)]),
+        S(["Make both angles with straws. Lay one on the other.", "B opens more."], ["Test each with the checker."], "“Acute is less than obtuse.”", [_a(50), _a(120)]),
+        S(["Set a clock to 4:00.", "Hold the checker on the hands: a hand goes past the corner."], ["Draw the hands. Draw a square corner from 12 to 3."], "“Past the corner: obtuse.”", [CLK("4:00")]),
+        S(["Make an angle with 2 short straws and 2 long straws, the same opening.", "Check each sentence with the checker."], ["Draw a right angle, a smaller and a bigger one."],
+          "“The turn makes the angle, not the lines.”", [_a(60), _a(90), _a(130)]),
+        S(["Make an acute angle with 2 straws: close them inside the checker.", "Open them past the checker: obtuse."], ["Draw a square corner first. Draw one angle inside, one outside."],
+          "“Inside the corner: acute. Outside: obtuse.”", [_a(45), _a(130)]),
+        S(["Make each angle with straws. Lay them on top at the corner.", "Line them up from smallest opening."], ["Test each with the checker: acute, right, obtuse."],
+          "“Smallest turn first.”", [_a(30), _a(60), _a(90), _a(160)]),
+    ],
+    "exit": [
+        S(["Set a clock to 10:00.", "Hold the checker on the hands: inside the corner."], ["Draw the hands. Draw a square corner."], "“Smaller than a right angle: acute.”", [CLK("10:00")]),
+        S(["Make an acute and an obtuse angle with straws.", "Lay them on top: the obtuse one opens more."], ["Draw both with a square corner."], "“Acute is less than obtuse.”", [_a(50), _a(130)]),
+    ],
+}, [
+    dict(intro="In this box we find 7 × 2.", steps=["7 groups of 2.", "Count in 2s: 2, 4, 6, 8, 10, 12, 14."], point="7 × 2 is double 7: 14.",
+         ell="Frame: “7 groups of 2 is ___.”", tier2="Make 7 pairs of cubes.", watch="Writing 9 (adds). Response: “7 groups of 2. Count in 2s.”", tools=[EQG(7, 2)],
+         support=S(["Put 2 cubes on each of 7 plates.", "Count in 2s: 14."], ["Draw 7 pairs of dots."], "“7 twos is 14.”", [EQG(7, 2), ARR(7, 2)])),
+    dict(intro="In this box we check a right angle.", steps=["Hold a paper corner on the angle.", "It fits exactly: yes."], point="A right angle is a square corner.",
+         ell="Frame: “It is a right angle.”", tier2="Fold a paper corner to use as a checker.", watch="Saying no because it is turned. Response: “Turn the checker too.”", tools=[_a(90)],
+         support=S(["Fold paper twice to make a corner.", "Put it on the angle: it fits."], ["Draw a small square in the corner."], "“It fits the square corner.”", [_a(90)])),
+    dict(intro="In this box we add 45 + 45.", steps=["Tens: 40 + 40 = 80.", "Ones: 5 + 5 = 10.", "80 + 10 = 90."], point="Double 45: 5 and 5 make a new ten.",
+         ell="Frame: “45 + 45 = ___.”", tier2="Build it with base 10.", watch="Writing 810. Response: “10 ones make 1 ten.”", tools=[COL("+", 45, 45)],
+         support=S(["Build 45 twice. 10 cubes: swap for a rod.", "9 rods: 90."], ["Draw sticks and dots. Ring 10 dots."], "“5 and 5 make 10.”", [BUN(90), COL("+", 45, 45)])),
+    dict(intro="In this box we find half of 12.", steps=["Share 12 into 2 equal groups.", "Each group has 6."], point="Half means 2 equal parts.",
+         ell="Frame: “Half of 12 is ___.”", tier2="Share 12 cubes onto 2 plates.", watch="Writing 24 (doubles). Response: “Half: share into 2.”", tools=[EQG(2, 6)],
+         support=S(["Share 12 cubes onto 2 plates, one at a time.", "Count one plate: 6."], ["Draw 12 dots. Draw a line down the middle."], "“2 equal groups of 6.”", [CNT(12, 6), EQG(2, 6)])),
+])

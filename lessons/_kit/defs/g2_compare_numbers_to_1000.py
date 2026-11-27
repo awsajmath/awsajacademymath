@@ -168,3 +168,61 @@ attach(L, {
           "Read aloud.", "Circling 445. Note it for tomorrow.", reveals="Compares many numbers to one."),
     ],
 })
+
+
+# ---- 27 Nov (player QA gaps): Visual / concrete support card on every problem; wording and tools for each warm-up box
+from defs._g2gap import S, close_gaps, PV, BUN, NLJ, COL, ARR, EQG, HUND  # noqa: E402
+
+
+def _cmp(a, b):
+    return {"k": "compare", "a": a, "b": b, "towers": False}
+
+
+def _nl(lo, hi, step, marks):
+    return {"k": "numberline", "from": lo, "to": hi, "step": step, "labels": [lo, hi], "marks": marks}
+
+
+close_gaps(L, {
+    "prereq": [
+        S(["Build 46 and 64 with base 10.", "Count the rods: 4 and 6."], ["Draw sticks for each. 6 sticks is more."], "“More tens: greater.”", [PV(64), PV(46)]),
+        S(["Put 3 flats and 5 cubes on the chart. No rods.", "Write 3, 0, 5."], ["Draw the H T O chart. Write 0 in the tens."], "“0 tens: write a 0.”", [PV(305)]),
+        S(["Build 38 and 83 with base 10.", "3 rods and 8 rods: 83 has more."], ["Mark both on a 0 to 100 line. 38 is further left."], "“Further left is less.”", [_nl(0, 100, 10, [38, 83]), _cmp(38, 83)]),
+    ],
+    "ido": [
+        S(["Build 324 and 267 with base 10.", "Compare the flats: 3 and 2."], ["Draw both on a chart. Ring the hundreds."], "“Start with the hundreds.”", [PV(324), PV(267)]),
+        S(["Build 401 and 426. Flats are the same: 4 and 4.", "Rods: 0 and 2."], ["Mark both on a 400 to 430 line."], "“Same hundreds. Compare the tens.”", [PV(401), _nl(400, 430, 10, [401, 426])]),
+    ],
+    "wedo": [
+        S(["Build 476 and 467. Same flats.", "Rods: 7 and 6. 476 has more."], ["Draw both on a chart. Ring the tens."], "“Same hundreds: look at the tens.”", [PV(476), PV(467)]),
+        S(["Mark 350 on a 0 to 1,000 line.", "Put each number card on the line: right of 350 is greater."], ["Compare each number with 350: hundreds first."], "“Greater than 350: further right.”", [_nl(0, 1000, 100, [350, 396, 400, 700])]),
+        S(["Build 328 and 344. Same flats.", "Rods: 2 and 4. 328 has fewer."], ["Draw both. Ring the tens."], "“Fewer tens: less than.”", [PV(328), PV(344)]),
+        S(["Mark 153 and 160 on a line 150 to 170.", "153 is further left."], ["Draw both on the line. The mouth eats the bigger number."], "“Further left is less.”", [_nl(150, 170, 1, [153, 160]), _cmp(153, 160)]),
+    ],
+    "youdo": [
+        S(["Build 295 and 372 with base 10.", "Flats: 2 and 3."], ["Draw both. Ring the hundreds."], "“Hundreds first.”", [PV(295), PV(372)]),
+        S(["Build 203 and 198. Flats: 2 and 1.", "198 has more rods, but fewer flats."], ["Draw both. Ring the hundreds."], "“The hundreds decide first.”", [PV(203), PV(198)]),
+        S(["Build 757 and 747. Same flats.", "Rods: 5 and 4."], ["Draw both. Ring the tens."], "“Same hundreds: compare the tens.”", [PV(757), PV(747)]),
+        S(["Mark 718 on a 0 to 1,000 line.", "Put each number card on the line: left of 718 is less."], ["Compare each number with 718: hundreds first."], "“Less than 718: further left.”", [_nl(0, 1000, 100, [66, 634, 715, 718])]),
+        S(["Build 300 + 90 + 2 with base 10.", "Read it: 392. The same."], ["Write 300, 90, 2 in the H T O chart."], "“The parts make the same number.”", [PV(392)]),
+        S(["Build all 4 numbers. Find the most flats: 849 and 839.", "Then the most rods: 849."], ["Write them in a chart, one under the other."], "“Hundreds first, then tens.”", [PV(849), PV(839)]),
+        S(["Build 200 and 185 with base 10.", "200 has 2 flats. 185 has 1 flat."], ["Mark both on a 100 to 200 line."], "“More hundreds: longer.”", [_nl(100, 200, 10, [185, 200]), PV(185)]),
+        S(["Build 621. Build 6 _ 4 with 6 flats.", "Try 0, 1, 2 rods. Which are less than 2 rods?"], ["Write both in a chart. Compare the tens."], "“Same hundreds: the tens must be smaller.”", [PV(621), PV(614)]),
+    ],
+    "exit": [
+        S(["Build 538 and 583. Same flats.", "Rods: 3 and 8."], ["Draw both. Ring the tens."], "“Same hundreds: compare the tens.”", [PV(538), PV(583)]),
+        S(["Mark 450 on a 0 to 1,000 line.", "Put each number on the line."], ["Compare each number with 450: hundreds first."], "“Greater than 450: further right.”", [_nl(0, 1000, 100, [450, 454, 540])]),
+    ],
+}, [
+    dict(intro="In this box we add 30 to 45.", steps=["4 tens and 3 tens is 7 tens.", "The ones stay 5.", "Write 75."], point="Adding tens changes the tens digit only.",
+         ell="Frame: “45 + 30 = ___.”", tier2="Build 45. Add 3 rods.", watch="Writing 48. Response: “30 is 3 tens.”", tools=[BUN(45), HUND([45, 55, 65, 75])],
+         support=S(["Build 45. Add 3 rods.", "Count in 10s: 55, 65, 75."], ["Find 45 on a hundred square. Move down 3 rows."], "“3 tens more.”", [BUN(75), HUND([45, 55, 65, 75])])),
+    dict(intro="In this box we find 3 × 5.", steps=["3 groups of 5.", "Count in 5s: 5, 10, 15."], point="3 × 5 is 3 groups of 5.",
+         ell="Frame: “3 groups of 5 is ___.”", tier2="Count in 5s on one hand at a time.", watch="Writing 8 (adds). Response: “3 groups. Count in 5s.”", tools=[EQG(3, 5)],
+         support=S(["Make 3 towers of 5 cubes.", "Count in 5s: 15."], ["Draw 3 rows of 5 dots."], "“3 fives is 15.”", [ARR(3, 5)])),
+    dict(intro="In this box we count on 50 from 150.", steps=["150 and 50 more.", "50 and 50 make 100.", "150 + 50 = 200."], point="2 fifties make 100, so 150 + 50 = 200.",
+         ell="Frame: “50 more than 150 is ___.”", tier2="Count in 50s on a number line.", watch="Writing 155. Response: “50 more, not 5 more.”", tools=[NLJ(0, 300, 50, [[150, 200, "+50"]])],
+         support=S(["Use 50 dh coins: 3 coins is 150.", "Add 1 more coin: 200."], ["Draw a line in 50s. Jump 1 step from 150."], "“2 fifties make 100.”", [{"k": "coins", "coins": [50, 50, 50, 50]}])),
+    dict(intro="In this box we find 10 more than 46.", steps=["Add 1 ten.", "4 tens become 5 tens.", "Write 56."], point="10 more: the tens digit goes up by 1.",
+         ell="Frame: “10 more than 46 is ___.”", tier2="Build 46. Add 1 rod.", watch="Writing 47. Response: “10 more, not 1 more.”", tools=[BUN(46), HUND([46, 56])],
+         support=S(["Build 46. Add 1 rod: 56."], ["Find 46 on a hundred square. Move down 1 row."], "“The tens go up by 1.”", [BUN(56), HUND([46, 56])])),
+])

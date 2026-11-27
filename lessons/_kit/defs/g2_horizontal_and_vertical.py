@@ -264,3 +264,8 @@ for _k in ("prereq", "ido", "wedo", "youdo", "exit"):
         if "data-tools" not in _g.split("<details")[0]:
             _m = _re.search(r'<details class="gsupport"><summary>[^<]*</summary><div class="gtools" data-tools="([^"]*)"', _g)
             if _m: _p["guide"] = f'<div class="gtools" data-tools="{_m.group(1)}"></div>' + _g
+
+
+# ---- 27 Nov (player QA gaps): each warm-up box shows its own wording, tools and support card (L['warm4_guides'])
+from defs._g2gap import close_gaps  # noqa: E402
+close_gaps(L)

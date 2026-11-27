@@ -40,8 +40,8 @@ L = dict(
              high=dict(q='<p class="big">6 × 2 =</p>', a="12", slide="6 × 2 = ___")),
         dict(low=dict(q='Circle the time.', a="9 o’clock", slide="Circle the time."),
              high=dict(q='Circle the time.', a="9 o’clock", slide="Circle the time.")),
-        dict(low=dict(q='Color 1/2 of the bar.', a="2 of the 4 parts", slide="Color 1/2 of the bar."),
-             high=dict(q='Color 1/2 of the bar.', a="2 of the 4 parts", slide="Color 1/2 of the bar.")),
+        dict(low=dict(q='Color 1/2 of the bar.', a="2 of the 4 parts", slide="Color 1 half of the bar."),
+             high=dict(q='Color 1/2 of the bar.', a="2 of the 4 parts", slide="Color 1 half of the bar.")),
         dict(low=dict(q='4 groups of 4 = ___', a="16", slide="4 groups of 4 = ___"),
              high=dict(q='4 groups of 4 = ___', a="16", slide="4 groups of 4 = ___")),
     ],
@@ -272,8 +272,94 @@ L["warm4"] = [
     dict(q=f'Circle the time.<div class="vis">{svg.clock(9, 0, r=70)}</div>{choices(["9 o’clock", "half past 9"])}', a="9 o’clock",
          slide="Circle the time: 9 o’clock or half past 9?", strand="Time", when="last term", calc=False),
     dict(q=f'Color 1/2 of the bar.<div class="vis">{write(frac_bar(4, 0, W=400, h=62))}</div>', a="2 of the 4 parts",
-         slide="Color 1/2 of the bar.", strand="Fractions", when="last month", calc=False),
+         slide="Color 1 half of the bar.", strand="Fractions", when="last month", calc=False),
     dict(q=f'Count the counters. 4 groups of 4.<div class="vis">{groups(4, 4, r=9)}</div><p class="frame">{BOX} counters</p>', a="16",
          slide="4 groups of 4 = ___", strand="4 times table", when="last week", calc=False),
 ]
 L["student_intro"] = "In this lesson we will add and subtract on a number line. We will jump the tens, then the ones."
+
+
+# ---- 27 Nov (player QA gaps): Visual / concrete support card on every problem; wording and tools for each warm-up box
+from defs._g2gap import S, close_gaps, BUN, NLJ, CLK, FBAR, EQG, ARR, HUND  # noqa: E402
+
+
+def _j(a, tens, ones, sign=1):
+    """jumps of 10 then 1 from a (sign -1 jumps back)."""
+    out, x = [], a
+    for _ in range(tens): out.append([x, x + 10 * sign, ("+" if sign > 0 else "−") + "10"]); x += 10 * sign
+    for _ in range(ones): out.append([x, x + sign, ("+" if sign > 0 else "−") + "1"]); x += sign
+    return out
+
+
+def _nl(a, tens, ones, sign=1):
+    b = a + sign * (10 * tens + ones)
+    lo, hi = (min(a, b) // 10) * 10, (max(a, b) // 10 + 1) * 10
+    return NLJ(lo, hi, 1, _j(a, tens, ones, sign), labels=sorted({lo, a, b, hi}))
+
+
+close_gaps(L, {
+    "prereq": [
+        S(["Build 44: 4 rods, 4 cubes.", "Add 1 rod. Count: 54."], ["Find 44 on a hundred square.", "Move down 1 row: 54."],
+          "“10 more: the tens go up by 1.”", [BUN(44), HUND([44, 54])]),
+        S(["Put out 2 rods and 3 cubes.", "Count: 10, 20, 21, 22, 23."], ["Draw 2 sticks and 3 dots."],
+          "“2 tens and 3 ones is 23.”", [BUN(23)]),
+        S(["Walk on a floor number line: stand on 37.", "Step 1 forward: 38."], ["Draw a short line 35 to 40.", "Draw one small hop from 37."],
+          "“+1 is one small jump forward.”", [NLJ(35, 40, 1, [[37, 38, "+1"]], marks=[37])]),
+    ],
+    "ido": [
+        S(["Build 34. Add 2 rods: 44, 54.", "Add 3 cubes: 55, 56, 57."], ["Draw a line from 34.", "2 big jumps of 10, then 3 small jumps of 1."],
+          "“23 is 2 tens and 3 ones. Big jumps, then small jumps.”", [_nl(34, 2, 3), BUN(34)]),
+        S(["Build 68. Take away 2 rods: 58, 48.", "Take away 5 cubes: 47 ... 43."], ["Draw a line from 68.", "2 big jumps back, then 5 small jumps back."],
+          "“Take away means jump back.”", [_nl(68, 2, 5, -1), BUN(68)]),
+    ],
+    "wedo": [
+        S(["Build 41. Add 2 rods, then 3 cubes.", "Count: 51, 61, 62, 63, 64."], ["Draw a line from 41.", "2 jumps of 10, 3 jumps of 1."],
+          "“23 is 2 tens and 3 ones.”", [_nl(41, 2, 3), BUN(41)]),
+        S(["Build 74. Take 1 rod: 64.", "Take 2 cubes: 63, 62."], ["Draw a line from 74.", "1 jump back of 10, 2 jumps back of 1."],
+          "“12 is 1 ten and 2 ones.”", [_nl(74, 1, 2, -1), BUN(74)]),
+        S(["Build 57. Take away the rods and cubes the jumps show: 2 rods, 2 cubes.", "35 is left."], ["Count the big jumps: 2 tens. Count the small jumps: 2 ones.", "57 − 22 = 35."],
+          "“Big jumps are tens. Small jumps are ones.”", [_nl(57, 2, 2, -1)]),
+        S(["Use play coins: 52 dirhams. Add 2 ten coins.", "Count: 62, 72."], ["Draw a line from 52.", "2 jumps of 10."],
+          "“Gets more means add.”", [_nl(52, 2, 0), {"k": "coins", "coins": [10, 10], "price": "52 dh"}]),
+    ],
+    "youdo": [
+        S(["Build 32. Add 2 rods: 42, 52."], ["Draw a line from 32. 2 jumps of 10."], "“20 is 2 tens.”", [_nl(32, 2, 0), BUN(32)]),
+        S(["Build 14. Add 2 rods: 24, 34."], ["Draw a line from 14. 2 jumps of 10."], "“Only the tens change.”", [_nl(14, 2, 0), BUN(14)]),
+        S(["Build 56. Take 2 rods: 46, 36."], ["Draw a line from 56. 2 jumps back of 10."], "“Jump back 2 tens.”", [_nl(56, 2, 0, -1), BUN(56)]),
+        S(["Build 23. Add the jumps with base 10: 3 rods, 2 cubes.", "Count: 55."], ["Count the big jumps: 3. The small jumps: 2.", "23 + 32 = 55."],
+          "“3 tens and 2 ones is 32.”", [_nl(23, 3, 2)]),
+        S(["Build 37. Add 2 rods, then 2 cubes.", "Count: 47, 57, 58, 59."], ["Draw a line from 37.", "2 jumps of 10, 2 jumps of 1."],
+          "“22 is 2 tens and 2 ones.”", [_nl(37, 2, 2), BUN(37)]),
+        S(["Build 49. Take 2 rods, then 1 cube.", "Count: 39, 29, 28."], ["Draw a line from 49.", "2 jumps back of 10, 1 jump back of 1."],
+          "“21 is 2 tens and 1 one.”", [_nl(49, 2, 1, -1), BUN(49)]),
+        S(["Stand on 65 on a floor line. Minus means walk back.", "Walk back 1 ten, then 3 ones: 52."], ["Draw the line. Draw the jumps going back, not forward."],
+          "“Take away: which way do we jump?”", [_nl(65, 1, 3, -1)]),
+        S(["Build 38. Add 2 rods, then 5 cubes.", "At 40 make a new ten. Count: 63."], ["Draw a line from 38.", "2 jumps of 10, 5 jumps of 1, past 60."],
+          "“25 is 2 tens and 5 ones.”", [_nl(38, 2, 5), BUN(38)]),
+    ],
+    "exit": [
+        S(["Build 43. Add 2 rods, then 5 cubes: 68."], ["Draw a line from 43. 2 jumps of 10, 5 jumps of 1."],
+          "“Tens first, then ones.”", [_nl(43, 2, 5), BUN(43)]),
+        S(["Build 86. Take 3 rods, then 4 cubes: 52."], ["Draw a line from 86. 3 jumps back of 10, 4 jumps back of 1."],
+          "“Jump back for take away.”", [_nl(86, 3, 4, -1), BUN(86)]),
+    ],
+}, [
+    dict(intro="In this box we find 6 × 2.", steps=["6 groups of 2.", "Count in 2s: 2, 4, 6, 8, 10, 12.", "Write 12."],
+         point="6 × 2 is 6 groups of 2: double 6.", ell="Frame: “6 groups of 2 is ___.”", tier2="Make 6 pairs of cubes.",
+         watch="Writing 8 (adds). Response: “6 groups of 2. Count in 2s.”", tools=[EQG(6, 2)],
+         support=S(["Put 2 cubes on each of 6 plates.", "Count in 2s: 12."], ["Draw 6 circles with 2 dots each."], "“6 twos is 12.”", [EQG(6, 2), ARR(6, 2)])),
+    dict(intro="In this box we read the clock.", steps=["The long hand is on 12.", "That is o'clock.", "Circle 9 o'clock."],
+         point="Long hand on 12: o'clock. Long hand on 6: half past.", ell="Frame: “It is ___ o'clock.”", tier2="Move the hands on a clock.",
+         watch="Circling half past 9. Response: “Where is the long hand? On 12 or on 6?”", tools=[CLK("9:00")],
+         support=S(["Set a clock to 9 o'clock, then to half past 9.", "Compare the long hand."], ["Draw both clocks. Ring the long hand."],
+                   "“Long hand on 12: o'clock.”", [CLK("9:00")])),
+    dict(intro="In this box we color half of a bar.", steps=["The bar has 4 equal parts.", "Half is 2 of the 4 parts.", "Color 2 parts."],
+         point="Half the bar: 2 parts out of 4 is the same as 1 of 2.", ell="Frame: “I colored ___ parts. That is half.”", tier2="Fold a paper strip in 4, then in half.",
+         watch="Coloring 1 part. Response: “Is 1 part half the bar? Fold it in 2.”", tools=[FBAR(4, 2)],
+         support=S(["Fold a paper strip in 4 parts.", "Fold it in half: 2 parts on each side. Color one side."], ["Draw a bar of 4 parts. Draw a line down the middle."],
+                   "“Half: the same on each side.”", [FBAR(4, 2), FBAR(2, 1)])),
+    dict(intro="In this box we find 4 groups of 4.", steps=["4 groups. 4 in each group.", "Count in 4s: 4, 8, 12, 16.", "Write 16."],
+         point="4 groups of 4 is 16. Double 4 is 8, double 8 is 16.", ell="Frame: “4 groups of 4 is ___.”", tier2="Make 4 groups of 4 cubes.",
+         watch="Writing 8. Response: “Count every group.”", tools=[EQG(4, 4)],
+         support=S(["Put 4 cubes on each of 4 plates.", "Count in 4s: 16."], ["Draw a 4 by 4 array. Count the rows."], "“4 fours is 16.”", [ARR(4, 4)])),
+])

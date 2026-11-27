@@ -250,3 +250,70 @@ finish(L, {
              watch="No because the numbers are different. Response: note it; reteach with the bars: look where the shading ends.", reveals="Judges the amount, not the digits."),
     ],
 })
+
+
+# ---- 27 Nov (player QA gaps): Visual / concrete support card on every problem; tools on every problem; warm-up wording
+from defs._g2gap import S, close_gaps, FBAR, ARR, COL, BUN  # noqa: E402
+
+STRIP = "Fold 2 paper strips the same length."
+
+
+def _w(*dens, marks=None):
+    t = {"k": "fractionlines", "dens": list(dens)}
+    if marks: t["marks"] = marks
+    return t
+
+
+def _eq(top, tn, bot, bn, why):
+    """support card: shade tn of top parts on one strip; find bn of bot parts on the other."""
+    return S([STRIP, f"Fold one into {top} parts. Color {tn}.", f"Fold the other into {bot} parts. Color the same length: {bn} parts."],
+             ["Draw the 2 bars the same length, one above the other.", "Draw a line down where the shading ends."],
+             why, [FBAR(top, tn), FBAR(bot, bn)])
+
+
+close_gaps(L, {
+    "prereq": [
+        S(["Fold a paper strip into 4 equal parts. Color 1."], ["Draw a bar of 4. Shade 1."], "“1 of 4 equal parts: 1 quarter.”", [FBAR(4, 1)]),
+        S(["Fold a strip in half, half again, half again: 8 parts.", "Count the parts: 8."], ["Draw a bar. Split it into 8."], "“8 eighths make 1 whole.”", [FBAR(8, 0)]),
+        S(["Fold a strip into 4 equal parts. Lay it on each bar.", "Which bar matches?"], ["Look at each part. Are they all the same size?"], "“Equal parts are all the same size.”", [FBAR(4, 0)]),
+    ],
+    "ido": [
+        _eq(2, 1, 4, 2, "“The shading ends in the same place, so 1 half is 2 quarters.”"),
+        _eq(2, 1, 8, 4, "“Each half is 4 eighths.”"),
+        S([STRIP + " Fold one into 3 parts.", "Fold each third into 3 again: 9 parts.", "1 third covers 3 small parts."], ["Draw a bar of 3. Split each part into 3."], "“Each third is 3 ninths.”", [FBAR(3, 1), FBAR(9, 3)]),
+    ],
+    "wedo": [
+        _eq(2, 1, 4, 2, "“Same amount: 1 half is 2 quarters.”"),
+        S([STRIP + " Fold one into 3. Color 2.", "Fold each third in 2: 6 parts. 2 thirds cover 4."], ["Draw a bar of 3. Split each part in 2."], "“Each third is 2 sixths.”", [FBAR(3, 2), FBAR(6, 4)]),
+        S(["Fold strips into halves and fifths. Lay them one above the other.", "3 fifths goes past the half."], ["Draw a line down from the half. Where do 3 fifths end?"], "“Equivalent means the same amount.”", [_w(2, 5), FBAR(5, 3)]),
+        S([STRIP + " Color 2 fifths on one, 2 quarters on the other.", "Lay them one above the other: not the same."], ["Draw both bars. Draw a line where each shading ends."], "“Same top number is not the same amount.”", [FBAR(5, 2), FBAR(4, 2)]),
+    ],
+    "youdo": [
+        _eq(2, 1, 4, 2, "“1 half is 2 quarters.”"),
+        _eq(3, 1, 6, 2, "“1 third is 2 sixths.”"),
+        _eq(2, 1, 6, 3, "“1 half is 3 sixths.”"),
+        _eq(3, 2, 9, 6, "“Each third is 3 ninths, so 2 thirds is 6 ninths.”"),
+        S(["Fold strips into quarters and tenths. Lay them one above the other.", "2 tenths stops before 1 quarter."], ["Draw a line down from the end of 1 quarter."], "“Not the same amount: not equivalent.”", [_w(4, 10), FBAR(10, 2)]),
+        _eq(5, 2, 10, 4, "“Each fifth is 2 tenths.”"),
+        S(["Fold strips into 4, 8, 6 and 12 parts.", "Lay each under 3 quarters. Does a fold land on the end?"], ["Draw a line down from 3 quarters. Does it hit a line on each bar?"], "“The line must land on a part line.”", [FBAR(4, 3), FBAR(8, 6), FBAR(12, 9), FBAR(6, 0)]),
+        S([STRIP + " Fold into 2, 4, 6 and 8 parts.", "Color half of each one."], ["Draw the 4 bars. Draw a line down the middle."], "“Half of the parts is 1 half.”", [_w(2, 4, 6, 8), FBAR(8, 4)]),
+    ],
+    "exit": [
+        _eq(4, 1, 8, 2, "“Each quarter is 2 eighths.”"),
+        _eq(3, 1, 6, 2, "“Same amount: equivalent.”"),
+    ],
+}, [
+    dict(intro="In this box we find 4 × 5.", steps=["4 groups of 5.", "Count in 5s: 5, 10, 15, 20."], point="4 × 5 is 4 groups of 5.",
+         ell="Frame: “4 groups of 5 is ___.”", tier2="Count in 5s on fingers.", watch="Writing 9 (adds). Response: “4 groups. Count in 5s.”", tools=[ARR(4, 5)],
+         support=S(["Make 4 towers of 5 cubes. Count in 5s."], ["Draw 4 rows of 5 dots."], "“4 fives is 20.”", [ARR(4, 5)])),
+    dict(intro="In this box we count the money.", steps=["25 + 25 = 50.", "50 + 10 = 60.", "Write 60."], point="Count the biggest coins first.",
+         ell="Frame: “There are ___ dirhams.”", tier2="Use play coins.", watch="Writing 3. Response: “What is each coin worth?”", tools=[{"k": "coins", "coins": [25, 25, 10]}],
+         support=S(["Use play coins: 25, 25, 10. Count on: 25, 50, 60."], ["Draw the coins. Write the total under each."], "“2 twenty-fives make 50.”", [{"k": "coins", "coins": [25, 25, 10]}])),
+    dict(intro="In this box we find 63 − 27.", steps=["Ones: 3 − 7 cannot. Exchange 1 ten.", "13 − 7 = 6.", "Tens: 5 − 2 = 3. 36."], point="Exchange 1 ten for 10 ones.",
+         ell="Frame: “63 − 27 = ___.”", tier2="Build 63 with base 10.", watch="Writing 44. Response: “Top number first. Exchange.”", tools=[COL("-", 63, 27)],
+         support=S(["Build 63. Swap 1 rod for 10 cubes.", "Take 7 cubes and 2 rods: 36."], ["Draw sticks and dots. Break 1 stick."], "“1 ten is 10 ones.”", [BUN(63), COL("-", 63, 27)])),
+    dict(intro="In this box we measure a crayon.", steps=["The crayon starts at 0.", "It ends at 7.", "Write 7 cm."], point="Start at 0. The end mark is the length.",
+         ell="Frame: “The crayon is ___ cm long.”", tier2="Count the spaces from 0.", watch="Writing 8 (counts marks). Response: “Count the spaces, not the marks.”",
+         tools=[{"k": "ruler", "unit": "cm", "start": 0, "end": 7, "length": 10, "object": "crayon"}],
+         support=S(["Lay a crayon on a ruler at 0. Read the end."], ["Draw the crayon on a line from 0. Count the spaces."], "“Start at 0.”", [{"k": "ruler", "unit": "cm", "start": 0, "end": 7, "length": 10, "object": "crayon"}])),
+])

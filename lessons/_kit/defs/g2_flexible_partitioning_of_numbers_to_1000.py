@@ -174,3 +174,60 @@ for p, g in zip(L["exit"], [
     _gd(intro="In this problem we check if two partitions are equal.", steps=["400 + 50 + 4 = 454.", "300 + 150 + 4 = 454.", "Circle True."], tools=[PV(454)],
         point="Different partitions, same whole.", reveals="True: both make 454.", ell="Read the prompt aloud.", tier2="Allow blocks.", watch="Circling False (different parts). Note it for tomorrow."),
 ]): p["guide"] = g
+
+
+# ---- 27 Nov (player QA gaps): Visual / concrete support card on every problem; wording and tools for each warm-up box
+from defs._g2gap import S, close_gaps, PV, BUN, PWT, TF, SHAPE, NLJ  # noqa: E402
+
+PVC = "Build the number with base 10 on a place value chart."
+
+
+def _swap(n, what, res, say):
+    return S([PVC, what, "Count the parts again: the number is still " + str(n) + "."], ["Draw the chart. Cross out the piece you swap. Draw the new pieces.", "Write the parts under each column."], say, [PV(n)])
+
+
+close_gaps(L, {
+    "prereq": [
+        S(["Lay 10 rods on top of a flat. They cover it."], ["Draw a 10 by 10 square. Shade 1 row at a time."], "“10 tens make 1 hundred.”", [BUN(100), {"k": "hundred", "multiples": 10}]),
+        S(["Build 234. Point to the 3 rods: 30."], ["Draw the chart. Write 234. Ring the tens."], "“3 tens is worth 30.”", [PV(234)]),
+        S(["Snap 10 cubes into a rod. They match."], ["Draw a rod next to 10 dots."], "“1 ten is 10 ones.”", [BUN(10)]),
+    ],
+    "ido": [
+        _swap(234, "Swap 1 flat for 10 rods: now 1 flat, 13 rods, 4 cubes.", "100 + 130 + 4", "“1 hundred is 10 tens. The number stays the same.”"),
+        _swap(226, "Swap 1 rod for 10 cubes: now 2 flats, 1 rod, 16 cubes.", "200 + 10 + 16", "“1 ten is 10 ones.”"),
+        S(["Put out 18 rods. Swap 10 rods for 1 flat.", "1 flat and 8 rods: 180."], ["Draw 18 sticks. Ring 10: 1 hundred."], "“18 tens is 180.”", [BUN(180), PV(180)]),
+    ],
+    "wedo": [
+        S(["Build 352. Swap 1 flat for 10 rods.", "Now 2 flats, 15 rods, 2 cubes: 200 + 150 + 2."], ["Draw the part-whole: 352 at the top, 200, ? and 2."], "“The parts still make 352.”", [PWT(352, [200, "?", 2]), PV(352)]),
+        _swap(461, "Swap 1 flat for 10 rods: 3 flats, 16 rods, 1 cube.", "300 + 160 + 1", "“1 hundred is 10 tens.”"),
+        S(["Build the pieces shown. Swap 10 rods or 10 cubes if you can.", "Read the number: 223."], ["Write each column's value. Add them."], "“Count each place, then add.”", [PV(223)]),
+        S(["Build 315. Swap 1 flat for 10 rods: 200 + 110 + 5.", "Build 200 + 10 + 5: only 215."], ["Add the parts of each one."], "“Do the parts make 315?”", [PV(315)]),
+    ],
+    "youdo": [
+        S(["Build 243. Swap 1 flat for 10 rods: 1 flat, 14 rods, 3 cubes."], ["Draw the part-whole: 243, 100, ? and 3."], "“14 tens is 140.”", [PWT(243, [100, "?", 3]), PV(243)]),
+        _swap(274, "Swap 1 flat for 10 rods: 1 flat, 17 rods, 4 cubes.", "100 + 170 + 4", "“17 tens is 170.”"),
+        S(["Build the pieces shown. Swap 10 rods or 10 cubes if you can.", "Read the number: 257."], ["Write each column's value. Add them."], "“Count each place, then add.”", [PV(257)]),
+        _swap(538, "Swap 1 flat for 10 rods: 4 flats, 13 rods, 8 cubes.", "400 + 130 + 8", "“13 tens is 130.”"),
+        _swap(427, "Swap 1 rod for 10 cubes: 4 flats, 1 rod, 17 cubes.", "400 + 10 + 17", "“1 ten is 10 ones.”"),
+        S(["Put out 25 rods. Swap 10 rods for a flat, twice.", "2 flats, 5 rods: 250."], ["Draw 25 sticks. Ring 2 groups of 10."], "“25 tens is 250.”", [BUN(250), PV(250)]),
+        S(["Put out 18 rods: 180.", "18 cubes is only 18."], ["Draw 18 sticks and 18 dots."], "“180 is 18 tens, not 18 ones.”", [BUN(180)]),
+        S(["Build 352. Swap a flat for 10 rods. Write it.", "Start again. Swap a rod for 10 cubes. Write it."], ["Draw the chart. Write the new parts each time."], "“Many ways, the same number.”", [PV(352)]),
+    ],
+    "exit": [
+        _swap(345, "Swap 2 flats for 20 rods: 1 flat, 24 rods, 5 cubes.", "100 + 240 + 5", "“24 tens is 240.”"),
+        S(["Build 454. Swap 1 flat for 10 rods: 3 flats, 15 rods, 4 cubes."], ["Add the parts of each side."], "“Both make 454.”", [PV(454)]),
+    ],
+}, [
+    dict(intro="In this box we add 9 + 5.", steps=["Take 1 from 5 to make 10 with 9.", "10 + 4 = 14."], point="Make 10 first.",
+         ell="Frame: “9 + 5 = ___.”", tier2="Use 2 ten frames.", watch="Writing 13. Response: “Count on from 9.”", tools=[TF(9, 5)],
+         support=S(["Put 9 and 5 counters in 2 ten frames. Move 1 over: 10 and 4."], ["Draw 2 ten frames. Move 1 dot."], "“9 and 1 make 10.”", [TF(9, 5)])),
+    dict(intro="In this box we count the sides.", steps=["Put a dot on one side.", "Count each side once: 6."], point="Count each straight side once.",
+         ell="Frame: “It has ___ sides.”", tier2="Touch each side.", watch="Counting a side twice. Response: “Start at the dot.”", tools=[SHAPE("hexagon")],
+         support=S(["Make it with 6 straws."], ["Number each side."], "“6 sides.”", [SHAPE("hexagon")])),
+    dict(intro="In this box we count the money.", steps=["10, 20.", "25.", "26, 27."], point="Count the biggest coins first, then count on.",
+         ell="Frame: “There are ___ dirhams.”", tier2="Touch each coin as you count.", watch="Writing 5 (counts coins). Response: “What is each coin worth?”", tools=[{"k": "coins", "coins": [10, 10, 5, 1, 1]}],
+         support=S(["Use play coins. Count on: 10, 20, 25, 26, 27."], ["Write the total under each coin."], "“Count the value.”", [{"k": "coins", "coins": [10, 10, 5, 1, 1]}])),
+    dict(intro="In this box we find 75 − 40.", steps=["7 tens take away 4 tens: 3 tens.", "The ones stay 5.", "Write 35."], point="Take away tens: only the tens change.",
+         ell="Frame: “75 − 40 = ___.”", tier2="Build 75. Take 4 rods.", watch="Writing 71. Response: “40 is 4 tens.”", tools=[BUN(75), NLJ(30, 80, 10, [[75, 35, "−40"]], labels=[30, 35, 75, 80])],
+         support=S(["Build 75. Take away 4 rods: 35."], ["Draw 7 sticks and 5 dots. Cross out 4 sticks."], "“Only the tens change.”", [BUN(75)])),
+])
