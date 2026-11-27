@@ -1,0 +1,731 @@
+/* Awsaj tool kit: the "Touch + Context" (WY) shell every new tool is built on.
+   Spec: lessons/_kit/handoff/fable/TOOL_DESIGN.md (design system, template API). Guide for new tools: lessons/_kit/handoff/team/TOOLKIT.md.
+   Loaded by tools.js right after tools2.js (before player.js), with tk.css. A tool is one def:
+     AwsajTool.define({ key, title, icon, place, init, read, edit, draw, parts, part, partLabel, getCol, setCol, tap, mount, help, tips, coach, ... })
+   The shell gives every tool the same window chrome (? ✎ 💬 A− A+ dock ✕), header band (values as fields: "?" until shown,
+   tap to change with a keypad / digit picker / choice list), 👁 show answer, Undo (30), Start again, context bubbles with
+   hints and why-disabled toasts, recolour (bubble Colour ▸ and the 🪄 magic pen through partAt / getColour / setColour),
+   ink drawn on the tool in drawing units, ? help with Show me, first-time coach marks, keyboard access, light / dark tokens,
+   and remembering (problem setup -> saved state for this lesson + problem -> device preferences -> defaults).
+   Two ways to show a tool: AwsajTK.open(key, cfg) (a floating player window, the default today) and
+   AwsajTK.mount(key, container, cfg, opts) (any box: the A+ layout's tab / band / split).
+   The switch: ⚙ "New tools (beta)" (on by default; remembered on this device) picks the kit tool or the old one. */
+(function () {
+  'use strict';
+  if (window.AwsajTK) return;
+  const ME = (document.currentScript && document.currentScript.src) || '';
+  const DIR = ME.replace(/tk\.js(\?.*)?$/, '');
+  if (DIR && !document.querySelector('link[href*="tk/tk.css"]')) {
+    const l = document.createElement('link'); l.rel = 'stylesheet'; l.href = DIR + 'tk.css'; (document.head || document.documentElement).appendChild(l);
+  }
+  const NS = 'http://www.w3.org/2000/svg';
+  const RM = () => !!(window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches);
+  const esc = s => String(s == null ? '' : s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+  const clamp = (v, a, b) => Math.max(a, Math.min(b, v));
+  const fmt = (n, dp) => { if (typeof n !== 'number' || !isFinite(n)) return String(n == null ? '' : n); if (Math.abs(n) < 1e-9) n = 0;
+    return n.toLocaleString('en-US', dp != null ? { minimumFractionDigits: dp, maximumFractionDigits: dp } : { maximumFractionDigits: 6 }).replace('-', '−'); };
+  const fracHTML = (n, d) => `<span class="fr"><span>${esc(n)}</span><span>${esc(d)}</span></span>`;
+  const fracText = s => esc(s).replace(/(\d+)\/(\d+)/g, '<span class="fr"><span>$1</span><span>$2</span></span>');
+  const T = (x, y, s, size, cls = 't-ink', anchor = 'middle', weight = 700) =>
+    `<text x="${x}" y="${y}" font-size="${size}" text-anchor="${anchor}" font-weight="${weight}" dominant-baseline="middle" class="${cls}">${esc(s)}</text>`;
+  function parseNum(v) {                     // 12, "12", "1,200", "3/4", "1 1/4", "−2", "0.5"
+    if (typeof v === 'number') return v;
+    if (typeof v !== 'string') return NaN;
+    const s = v.trim().replace(/[−–]/g, '-').replace(/,/g, '');
+    let m = s.match(/^(-?)(\d+)\s+(\d+)\/(\d+)$/); if (m) return (m[1] ? -1 : 1) * (+m[2] + m[3] / m[4]);
+    m = s.match(/^(-?\d*\.?\d+)\/(\d*\.?\d+)$/); if (m) return m[1] / m[2];
+    return s === '' ? NaN : +s;
+  }
+  const num = (v, d) => { const x = parseNum(v); return Number.isFinite(x) ? x : d; };
+  const int = (v, d) => { const x = parseNum(v); return Number.isFinite(x) ? Math.round(x) : d; };
+  // a cfg from the guide is a plain object; a click from a toolbar button passes an Event
+  function norm(cfg) {
+    if (!cfg || typeof cfg !== 'object' || Array.isArray(cfg) || typeof cfg.preventDefault === 'function' || cfg.nodeType) return {};
+    try { return JSON.parse(JSON.stringify(cfg)); } catch (e) { return {}; }
+  }
+  const grade = () => String((window.LESSON || {}).grade || '').toUpperCase();
+  const LS = {
+    get(k, d) { try { const v = localStorage.getItem(k); return v == null ? d : JSON.parse(v); } catch (e) { return d; } },
+    set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) { /* private mode */ } },
+    del(k) { try { localStorage.removeItem(k); } catch (e) { /* private mode */ } },
+    keys(pre) { try { return Object.keys(localStorage).filter(x => x.startsWith(pre)); } catch (e) { return []; } },
+  };
+  const K_BETA = 'awsajPlayer:newTools', K_TIPS = 'awsajPlayer:toolTips', K_THEME = 'awsajPlayer:toolTheme', K_COACH = 'awsajPlayer:coach:';
+  const K_PREF = 'awsajTK:pref:', K_STATE = 'awsajTK:s:';
+  // the player's magic-colour palette (lessons/player/magic.js), so tool colours and slide colours match
+  const COLORS = [['#E53935', 'Red'], ['#FB8C00', 'Orange'], ['#FDD835', 'Yellow'], ['#43A047', 'Green'], ['#1E88E5', 'Blue'], ['#D81B60', 'Pink']];
+  const INKC = [['ink', 'Black']].concat(COLORS);
+
+  /* ---------- icons (inline SVG, currentColor) ---------- */
+  const P = {
+    chat: '<path d="M4 5h16v11H9l-5 4z"/>', close: '<path d="M6 6l12 12M18 6L6 18"/>',
+    eye: '<path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/>',
+    eyeoff: '<path d="M3 3l18 18M10.6 5.1A10 10 0 0 1 12 5c6 0 10 7 10 7a17 17 0 0 1-3.2 4M6.6 6.6C3.8 8.4 2 12 2 12s4 7 10 7c1.6 0 3-.4 4.3-1"/>',
+    plus: '<path d="M12 5v14M5 12h14"/>', minus: '<path d="M5 12h14"/>',
+    undo: '<path d="M9 14L4 9l5-5"/><path d="M4 9h10a6 6 0 0 1 0 12h-3"/>',
+    reset: '<path d="M4 4v6h6"/><path d="M20 12a8 8 0 1 1-2.3-5.7L20 8"/>',
+    make: '<path d="M7 3v13M10 3v13M13 3v13M16 3v13"/><path d="M5 10h13"/><path d="M12 22v-3"/>',
+    brk: '<path d="M5 3v8M9 3v8M15 13v8M19 13v8"/><path d="M3 7h8M13 17h8"/>',
+    split: '<rect x="3" y="3" width="18" height="18" rx="1"/><path d="M9 3v18M15 3v18M3 9h18M3 15h18"/>',
+    join: '<rect x="3" y="3" width="18" height="18" rx="1"/><path d="M9 3v18M15 3v18"/>',
+    jump: '<path d="M3 18c3-10 15-10 18 0"/><path d="M17 14l4 4-5 1"/>', next: '<path d="M5 12h12M13 6l6 6-6 6"/>',
+    tap: '<path d="M9 11V5a2 2 0 0 1 4 0v6"/><path d="M13 9a2 2 0 0 1 4 0v2a2 2 0 0 1 4 0v3a7 7 0 0 1-7 7h-1a6 6 0 0 1-5-3l-3-5a2 2 0 0 1 3-2l2 2"/>',
+    pencil: '<path d="M4 20l4-1 11-11-3-3L5 16z"/><path d="M14 6l3 3"/>', mark: '<path d="M12 3l7 9h-14z"/><path d="M12 12v9"/>',
+    hi: '<path d="M9 15l-4 5h6l1-2"/><path d="M9 15l7-11 4 3-7 11z"/>',
+    eraser: '<path d="M8 20h12"/><path d="M4 15l9-9 6 6-8 8H8z"/><path d="M9 10l6 6"/>',
+    wand: '<path d="M4 20L15 9"/><path d="M15 3v3M19 5l-2 2M21 9h-3M13 5l1 2"/>', check: '<path d="M5 12l5 5 9-10"/>',
+    trash: '<path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13"/>', back: '<path d="M15 6l-6 6 6 6"/>', fwd: '<path d="M9 6l6 6-6 6"/>',
+    palette: '<path d="M12 3a9 9 0 1 0 0 18c1.5 0 2-1 2-2s-1-1.5-1-2.5S14 15 15 15h2a4 4 0 0 0 4-4c0-4.4-4-8-9-8z"/><circle cx="7.5" cy="11" r="1.2"/><circle cx="10" cy="7" r="1.2"/><circle cx="15" cy="7.5" r="1.2"/>',
+    none: '<circle cx="12" cy="12" r="8"/><path d="M6.5 17.5l11-11"/>', fill: '<rect x="4" y="4" width="16" height="16" rx="2"/><path d="M4 14l6-6 10 10"/>',
+  };
+  const icon = n => `<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${P[n] || ''}</svg>`;
+  const HAND = '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#fff" stroke="#1f4f9f" stroke-width="1.6" stroke-linejoin="round" d="M9 11V5a2 2 0 0 1 4 0v4a2 2 0 0 1 4 .5 2 2 0 0 1 4 .5v4a7 7 0 0 1-7 7h-1a6 6 0 0 1-5-3l-3-5a2 2 0 0 1 3-2l1 1z"/></svg>';
+  const pt = e => ({ left: e.clientX - 4, top: e.clientY - 4, right: e.clientX + 4, bottom: e.clientY + 4, width: 8, height: 8 });
+  const rectAt = el => el.getBoundingClientRect();
+  const svgPt = (svg, e) => { const p = svg.createSVGPoint(); p.x = e.clientX; p.y = e.clientY; const q = p.matrixTransform(svg.getScreenCTM().inverse()); return [q.x, q.y]; };
+  const hitAt = (x, y, sel) => { const el = document.elementFromPoint(x, y); return el && el.closest ? el.closest(sel) : null; };
+
+  /* ---------- theme (tools only; the lesson stays as it is) ---------- */
+  const theme = {
+    get() { const t = LS.get(K_THEME, 'light'); return ['light', 'dark', 'auto'].includes(t) ? t : 'light'; },
+    apply() {
+      const t = theme.get(), dark = t === 'dark' || (t === 'auto' && window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches);
+      document.documentElement.dataset.tkTheme = dark ? 'dark' : 'light';
+    },
+    set(t) { LS.set(K_THEME, t); theme.apply(); },
+  };
+  theme.apply();
+
+  /* ---------- popovers: one at a time (bubble, keypad, help, feedback) ---------- */
+  let pop = null, popClose = null;
+  function closePops() { if (pop) { const el = pop; pop = null; el.remove(); const c = popClose; popClose = null; if (c) c(); } }
+  document.addEventListener('pointerdown', e => { if (pop && !pop.contains(e.target) && !(e.target.closest && e.target.closest('[data-keep-pop]'))) closePops(); }, true);
+  document.addEventListener('keydown', e => { if (e.key === 'Escape' && pop) { closePops(); e.stopPropagation(); } }, true);
+  function place(el, r, pref = 'below') {
+    const pw = el.offsetWidth, ph = el.offsetHeight, m = 8;
+    let x = r.left + r.width / 2 - pw / 2, y = pref === 'above' ? r.top - ph - 12 : r.bottom + 12;
+    if (pref !== 'above' && y + ph > innerHeight - m) y = r.top - ph - 12;
+    if (pref === 'above' && y < m) y = r.bottom + 12;
+    if (pref === 'right') { x = r.right + 12; y = r.top + r.height / 2 - ph / 2; if (x + pw > innerWidth - m) x = r.left - pw - 12; }
+    el.style.left = clamp(x, m, Math.max(m, innerWidth - pw - m)) + 'px'; el.style.top = clamp(y, m, Math.max(m, innerHeight - ph - m)) + 'px';
+  }
+  function popup(html, r, cls, pref, onClose) {
+    closePops();
+    pop = document.createElement('div'); pop.className = 'wy wy-pop ' + (cls || ''); pop.innerHTML = html; document.body.appendChild(pop);
+    popClose = onClose || null; place(pop, r, pref); return pop;
+  }
+  function keypad({ anchor, title = 'Type a number', value = '', dot = false, neg = false, onOk, pref }) {
+    let v = String(value == null ? '' : value);
+    const r = anchor.getBoundingClientRect ? anchor.getBoundingClientRect() : anchor;
+    const keys = ['1', '2', '3', '4', '5', '6', '7', '8', '9', dot ? '.' : neg ? '−' : 'C', '0', '⌫'];
+    const el = popup(`<div class="kp-title">${esc(title)}</div><div class="kp-disp" aria-live="polite"></div><div class="kp-keys">` +
+      keys.map(k => `<button type="button" data-k="${k}" aria-label="${k === '⌫' ? 'Delete' : k === 'C' ? 'Clear' : k}">${k}</button>`).join('') +
+      `<button type="button" class="cx" data-k="x">Cancel</button><button type="button" class="ok" data-k="ok" style="grid-column:span 2">OK ✓</button></div>`, r, 'wy-kp', pref);
+    el.setAttribute('role', 'dialog'); el.setAttribute('aria-label', title);
+    const disp = el.querySelector('.kp-disp'), show = () => { disp.textContent = v || ' '; };
+    let fresh = true; show();
+    const press = k => {
+      if (k === 'x') return closePops();
+      if (k === 'ok') { const out = v.replace('−', '-'); closePops(); if (out !== '' && out !== '-') onOk(out); return; }
+      if (k === '⌫') v = fresh ? '' : v.slice(0, -1);
+      else if (k === 'C') v = '';
+      else if (k === '−') { v = v.startsWith('−') ? v.slice(1) : '−' + (fresh ? '' : v); }
+      else if (k === '.') { if (fresh) v = '0'; if (!v.includes('.')) v += '.'; }
+      else { if (fresh) v = ''; if (v.replace(/[.−]/g, '').length < 6) v += k; }
+      fresh = false; show();
+    };
+    el.addEventListener('click', e => { const b = e.target.closest('[data-k]'); if (b) press(b.dataset.k); });
+    el.tabIndex = -1; el.focus();
+    el.addEventListener('keydown', e => { if (/^[0-9]$/.test(e.key) || (dot && e.key === '.')) press(e.key); else if (e.key === '-' && neg) press('−'); else if (e.key === 'Backspace') press('⌫'); else if (e.key === 'Enter') { e.preventDefault(); press('ok'); } });
+    return el;
+  }
+  function digits({ anchor, value, onPick, title = 'Pick a digit', max = 9 }) {
+    let h = `<div class="kp-title">${esc(title)}</div><div class="kp-keys">`;
+    for (let d = 0; d <= 9; d++) h += `<button type="button" data-d="${d}"${d > max ? ' disabled' : ''}${+value === d ? ' class="ok"' : ''}>${d}</button>`;
+    const el = popup(h + '</div>', anchor.getBoundingClientRect(), 'wy-kp digits');
+    el.setAttribute('role', 'dialog'); el.setAttribute('aria-label', title);
+    el.addEventListener('click', e => { const b = e.target.closest('[data-d]'); if (!b) return; closePops(); onPick(+b.dataset.d); });
+    el.tabIndex = -1; el.focus();
+    el.addEventListener('keydown', e => { if (/^[0-9]$/.test(e.key) && +e.key <= max) { closePops(); onPick(+e.key); } });
+    return el;
+  }
+  function choice({ anchor, value, options, onPick, title = 'Choose' }) {
+    const el = popup(`<div class="kp-title">${esc(title)}</div><div class="kp-keys" role="menu">` + options.map(([v, l]) => `<button type="button" role="menuitem" data-v="${esc(v)}"${String(v) === String(value) ? ' class="ok"' : ''}>${esc(l)}</button>`).join('') + '</div>',
+      anchor.getBoundingClientRect(), 'wy-kp choice');
+    el.addEventListener('click', e => { const b = e.target.closest('[data-v]'); if (!b) return; closePops(); onPick(b.dataset.v); });
+    const f = el.querySelector('button'); if (f) f.focus({ preventScroll: true });
+    return el;
+  }
+
+  /* ---------- live tools ---------- */
+  const DEFS = {};
+  const LIVE = new Set();
+  let coachEl = null, ringEl = null, coachCtx = null;
+  const dropCoach = () => { if (coachEl) coachEl.remove(); if (ringEl) ringEl.remove(); coachEl = ringEl = coachCtx = null; };
+  // a first-time tip stays while the tool is used; a press anywhere else (the title bar, the lesson, a dialog) puts it away for now
+  document.addEventListener('pointerdown', e => { if (coachEl && coachCtx && !coachEl.contains(e.target) && !coachCtx.root.contains(e.target)) dropCoach(); }, true);
+  const SKIP = ['ink'];
+  const snap = s => JSON.stringify(s, function (k, v) { return this === s && SKIP.includes(k) ? undefined : v; });
+  const hash = o => { const s = JSON.stringify(o || {}); let h = 5381; for (let i = 0; i < s.length; i++) h = ((h << 5) + h + s.charCodeAt(i)) | 0; return (h >>> 0).toString(36); };
+  const lessonId = () => (window.LESSON || {}).id || location.pathname;
+  function probKey() {
+    try { const q = window.AwsajPlayer && window.AwsajPlayer.currentProblem && window.AwsajPlayer.currentProblem(); return q ? (q.key || q.label || 'slide') : 'none'; } catch (e) { return 'none'; }
+  }
+
+  /* mount(key, host, cfg, opts): draws the tool into host and returns its ctx.
+     opts: { win (the .panel when in a floating window), chrome (true: own ? ✎ 💬 A− A+ row, for the A+ deck), problem, store } */
+  function mount(key, host, cfgRaw, opts) {
+    opts = opts || {};
+    const def = DEFS[key]; if (!def) throw new Error('No kit tool ' + key);
+    const cfg = norm(cfgRaw);
+    const root = document.createElement('div');
+    root.className = 'wy wyt' + (opts.win ? '' : ' mounted'); root.dataset.tool = def.key;
+    root.innerHTML = (opts.chrome ? `<div class="wy-mbar"><button type="button" class="wyhelp" title="How to use this tool" aria-label="How to use this tool">?</button>` +
+      `<button type="button" class="wyink" title="Draw on this tool" aria-label="Draw on this tool" aria-pressed="false">${icon('pencil')}</button>` +
+      `<button type="button" class="wyfb" title="Tell us about this tool" aria-label="Tell us about this tool">💬</button>` +
+      `<button type="button" class="wyzo" title="Smaller writing" aria-label="Smaller writing">A−</button><button type="button" class="wyzi" title="Bigger writing" aria-label="Bigger writing">A+</button></div>` : '') +
+      `<div class="wy-top"><div class="wy-vals"></div><div class="wy-inkbar" hidden></div></div><div class="wy-note" aria-live="polite"></div>` +
+      `<div class="wy-main"><div class="wy-host"><div class="wy-pic"><div class="wy-head" style="height:${def.headH || 0}px"></div>` +
+      `<div class="wy-psvg"><div class="wy-svg"></div><div class="wy-pen" hidden></div></div></div></div></div>`;
+    host.appendChild(root);
+    const q = x => root.querySelector(x);
+    const v = { root, vals: q('.wy-vals'), inkbar: q('.wy-inkbar'), note: q('.wy-note'), head: q('.wy-head'), box: q('.wy-svg'), pen: q('.wy-pen'), host: q('.wy-host'), pic: q('.wy-pic') };
+    const pkey = opts.problem != null ? opts.problem : (Object.keys(cfg).length ? probKey() : 'menu');
+    const store = opts.store || (K_STATE + lessonId() + ':' + pkey + ':' + def.key + ':' + hash(cfg));
+    const pref = LS.get(K_PREF + def.key, {}) || {};
+    const ctx = { k: def.key, key, def, cfg, v, root, win: opts.win || null, opts, store, sel: null, hist: [], grade: grade(),
+      z: clamp(+pref.zoom || 1, 0.7, 1.45), ink: { on: false, player: false, tool: pref.inktool || 'pen', c: pref.inkc || 'ink' }, W: 1, H: 1 };
+    // the model: the problem's setup (def.init), then the class's saved moves for this lesson + problem
+    let s = def.init(cfg, ctx) || {};
+    s.rev = s.rev || {}; s.all = !!s.all; s.col = s.col || (def.col0 ? def.col0(s) : {}); s.ink = [];
+    ctx.s = s; ctx.start = snap(s);
+    const saved = LS.get(store, null);
+    if (saved && saved.v === 1 && saved.s && typeof saved.s === 'object') { try { restore(ctx, saved.s); ctx.s.ink = Array.isArray(saved.s.ink) ? saved.s.ink : []; } catch (e) { ctx.s = s; } }
+    else if (def.load) def.load(ctx);
+    root.style.setProperty('--z', ctx.z);
+    ctx.svg = () => v.box.querySelector('svg');
+    ctx.toast = m => toast(root, m);
+    ctx.save = () => { ctx.hist.push(snap(ctx.s)); if (ctx.hist.length > 30) ctx.hist.shift(); };
+    ctx.act = fn => { ctx.save(); let r; try { r = fn(); } catch (e) { ctx.hist.pop(); throw e; } if (r === false) ctx.hist.pop(); ctx.draw(); return r; };
+    ctx.undo = () => { const j = ctx.hist.pop(); if (!j) return; const ink = ctx.s.ink; restore(ctx, JSON.parse(j)); ctx.s.ink = ink; ctx.sel = null; ctx.draw(); };
+    ctx.reset = () => { ctx.save(); restore(ctx, JSON.parse(ctx.start)); ctx.s.ink = []; ctx.sel = null; if (def.onReset) def.onReset(ctx); ctx.draw(); };
+    ctx.draw = () => { def.draw(ctx); paintInk(ctx); focusables(ctx); header(ctx); persist(ctx); };
+    ctx.bubble = (at, spec, onClose) => bubble(ctx, at, spec, onClose);
+    ctx.toScreen = (x, y) => P2S(ctx, x, y);
+    ctx.shown = k => !!(ctx.s.all || ctx.s.rev[k]);
+    // the magic-pen bridge (TOOL_DESIGN 5.1): colours belong to the tool, by stable part id
+    ctx.partAt = el => (el && def.part) ? def.part(ctx, el) : null;
+    ctx.getColour = id => def.getCol ? def.getCol(ctx, id) : null;
+    ctx.setColour = (id, c) => { if (!def.setCol || !id) return false; ctx.save(); def.setCol(ctx, id, c || null); ctx.draw(); return true; };
+    ctx.summary = () => def.summary ? def.summary(ctx) : JSON.parse(snap(ctx.s));
+    ctx.setZoom = z => { ctx.z = clamp(+(+z).toFixed(2), 0.7, 1.45); root.style.setProperty('--z', ctx.z); savePref(ctx); fit(ctx); if (ctx.win && ctx.win._wyFit) ctx.win._wyFit(); };
+    ctx.inkMode = on => setInk(ctx, on);
+    ctx.help = (i, tab) => help(ctx, i || 0, tab);
+    ctx.coach = force => coach(ctx, force);
+    ctx.destroy = () => { if (!LIVE.has(ctx)) return; clearTimeout(ctx._saveT); persist(ctx, true); LIVE.delete(ctx); if (coachCtx === ctx) dropCoach(); if (ctx.ro) ctx.ro.disconnect(); if (pop && pop._ctx === ctx) closePops(); };
+    ctx.close = () => { ctx.s.ink = []; persist(ctx, true); ctx.destroy(); };    // ✕: keeps the values, clears the ink (Tim)
+    root._tk = ctx;
+    if (ctx.win) ctx.win._tk = ctx;
+    // the picture keeps its shape inside its box
+    ctx.ro = window.ResizeObserver ? new ResizeObserver(() => fit(ctx)) : null; if (ctx.ro) ctx.ro.observe(v.host);
+    v.vals.addEventListener('click', e => headClick(ctx, e));
+    inkBar(ctx); pen(ctx);
+    // a magic pen over the tool: magic.js colours the part (partAt / setColour), so the tool's own gestures stand aside
+    root.addEventListener('pointerdown', e => { if (document.body.classList.contains('mg-color') && v.box.contains(e.target)) e.stopPropagation(); }, true);
+    v.box.addEventListener('keydown', e => {
+      if (e.key !== 'Enter' && e.key !== ' ') return;
+      const el = document.activeElement; if (!el || !v.box.contains(el)) return;
+      e.preventDefault(); def.tap(ctx, el, rectAt(el));
+    });
+    if (opts.chrome) chromeRow(ctx);
+    if (def.mount) def.mount(ctx);
+    ctx.draw();
+    LIVE.add(ctx); syncPlayerPen();
+    window.AwsajTK.last = ctx;
+    coach(ctx, false);
+    return ctx;
+  }
+  function restore(ctx, o) { const s = ctx.s; Object.keys(s).forEach(x => delete s[x]); Object.assign(s, o); s.rev = s.rev || {}; s.col = s.col || {}; s.ink = s.ink || []; if (ctx.def.fix) ctx.def.fix(ctx); }
+  let saveT = 0;
+  function persist(ctx, now) {
+    const go = () => LS.set(ctx.store, { v: 1, at: Date.now(), s: JSON.parse(JSON.stringify(ctx.s)) });
+    if (now) return go();
+    clearTimeout(ctx._saveT); ctx._saveT = setTimeout(go, 150); void saveT;
+  }
+  function savePref(ctx) { const p = LS.get(K_PREF + ctx.def.key, {}) || {}; Object.assign(p, { zoom: ctx.z, inktool: ctx.ink.tool, inkc: ctx.ink.c }); LS.set(K_PREF + ctx.def.key, p); }
+  function fit(ctx) {
+    const { v, def } = ctx, headH = (def.headH || 0) * (def.headZoom === false ? 1 : 1);
+    const aw = v.host.clientWidth, ah = v.host.clientHeight - headH;
+    const rw = ctx.root.clientWidth; ctx.root.classList.toggle('narrow', rw > 0 && rw < 600); ctx.root.classList.toggle('compact', rw > 0 && rw < 1700);
+    if (aw <= 0) return;
+    const w = Math.max(10, Math.min(aw, Math.max(40, ah) * ctx.W / ctx.H));
+    v.pic.style.width = Math.floor(w) + 'px'; v.pic.style.height = Math.floor(w * ctx.H / ctx.W + headH) + 'px';
+  }
+  ctxSize.fit = fit;
+  function ctxSize(ctx, W, H) { if (ctx.W !== W || ctx.H !== H) { ctx.W = W; ctx.H = H; } fit(ctx); }
+  function toast(host, msg) {
+    host.querySelectorAll('.wy-toast').forEach(t => t.remove());
+    const t = document.createElement('div'); t.className = 'wy-toast'; t.setAttribute('role', 'status'); t.textContent = msg; host.appendChild(t);
+    setTimeout(() => t.remove(), 1900);
+  }
+
+  /* ---------------- header: value fields, settings, Undo, Start again, Show answer */
+  function header(ctx) {
+    const { s, def, v } = ctx, items = def.read ? def.read(ctx) : [], all = !!s.all;
+    v.vals.innerHTML = '<div class="wy-fields">' + items.map((it, i) => {
+      const on = ctx.shown(it.k), ed = def.edit && def.edit[it.k];
+      return (it.big && i ? '<span class="wy-eq">=</span>' : '') + `<label class="wy-f${it.big ? ' big' : ''}${it.small ? ' small' : ''}"><span>${esc(it.label)}</span>` +
+        `<button type="button" data-k="${esc(it.k)}" class="${on ? 'on' : 'q'}" aria-label="${esc(it.label)}${on ? ': ' + esc(it.val) + (ed ? ', tap to change' : '') : ', hidden, tap to show'}">${on ? (it.html || esc(it.val)) : '?'}</button></label>`;
+    }).join('') + '</div><div class="wy-right">' + (def.extras ? def.extras(ctx) : '') +
+      `<button type="button" class="wy-tb" data-t="undo" title="Undo" aria-label="Undo"${ctx.hist.length ? '' : ' disabled'}>${icon('undo')}<span>Undo</span></button>` +
+      `<button type="button" class="wy-tb" data-t="reset" title="Start again: back to the problem's own numbers" aria-label="Start again">${icon('reset')}<span>Start again</span></button>` +
+      `<button type="button" class="wy-eye" data-t="eye" aria-pressed="${all}" title="${all ? 'Hide answer' : 'Show answer'}">${icon(all ? 'eyeoff' : 'eye')}<span>${all ? 'Hide answer' : 'Show answer'}</span></button></div>`;
+    v.note.innerHTML = def.note ? def.note(ctx) || '' : '';
+  }
+  function headClick(ctx, e) {
+    const { s, def } = ctx, b = e.target.closest('button'); if (!b) return;
+    const t = b.dataset.t;
+    if (t === 'undo') return ctx.undo();
+    if (t === 'reset') { ctx.reset(); return ctx.toast('Back to the start'); }
+    if (t === 'eye') {
+      const all = b.getAttribute('aria-pressed') === 'true';
+      ctx.save();
+      if (all) { s.all = false; s.rev = s.revBefore || {}; delete s.revBefore; if (def.answer) def.answer(ctx, false); }
+      else { s.revBefore = Object.assign({}, s.rev); s.all = true; if (def.answer) def.answer(ctx, true); }
+      return ctx.draw();
+    }
+    const kk = b.dataset.k, f = b.dataset.f;
+    if (kk && !ctx.shown(kk)) { s.rev[kk] = true; return ctx.draw(); }
+    const ed = kk ? def.edit && def.edit[kk] : f ? def.settings && def.settings[f] : null;
+    if (ed) return askValue(ctx, b, ed(ctx));
+    if (kk) { s.all = false; s.rev[kk] = false; return ctx.draw(); }
+    if (def.headClick) def.headClick(ctx, b);
+  }
+  // big keypad, the 0-9 digit picker for a single digit, or a choice list; ok() returns false when the value does not fit
+  function askValue(ctx, anchor, ed) {
+    if (!ed) return;
+    const done = n => { ctx.save(); if (ed.ok(n) === false) { ctx.hist.pop(); ctx.toast(ed.bad || 'That number does not fit'); } ctx.draw(); };
+    if (ed.choice) return choice({ anchor, title: ed.title, value: ed.value, options: ed.choice, onPick: done });
+    if (ed.digits) return digits({ anchor, value: ed.value, title: ed.title, max: ed.max != null ? ed.max : 9, onPick: done });
+    keypad({ anchor, title: ed.title, value: ed.value, dot: ed.dot, neg: ed.neg, onOk: x => { const n = ed.text ? x : parseNum(x); if (!ed.text && !Number.isFinite(n)) return ctx.toast(ed.bad || 'That number does not fit'); done(n); } });
+  }
+
+  /* ---------------- the context bubble: 2-4 actions, each with a hint; disabled actions say why */
+  function bubble(ctx, at, spec, onClose) {
+    let view = 'acts', colId = null;
+    const el = popup('', at, 'wy-bub', 'above', () => { ctx.sel = null; unmark(ctx); if (onClose) onClose(); });
+    el._ctx = ctx; el.setAttribute('role', 'menu');
+    const paint = () => {
+      const sp = spec(); if (!sp) return closePops();
+      if (view === 'col') {
+        const a = sp.acts.find(x => x.id === colId), cur = a.colour.get(), sw = ctx.def.swatches || COLORS;
+        el.innerHTML = `<div class="wy-bt">${esc(a.colTitle || 'Pick a colour')}</div><div class="wy-sw">` +
+          sw.map(([c, n]) => `<button type="button" data-c="${c}" title="${n}" aria-label="${n}" style="--sw:${c}"${cur === c ? ' aria-pressed="true"' : ''}></button>`).join('') +
+          `<button type="button" data-c="" class="none" title="No colour" aria-label="No colour">${icon('none')}</button></div>` +
+          `<button type="button" class="wy-back" data-v="acts">${icon('back')}<span>Back</span></button>`;
+      } else {
+        el.innerHTML = `<div class="wy-bt">${esc(sp.title)}</div>` + sp.acts.map(a => `<button type="button" class="wy-act${a.pri ? ' pri' : ''}" role="menuitem" data-a="${a.id}"${a.dis ? ' aria-disabled="true"' : ''}>` +
+          `${icon(a.ic)}<span><b>${esc(a.label)}</b>${a.hint ? `<small>${esc(a.hint)}</small>` : ''}</span>${a.colour ? icon('fwd') : ''}</button>`).join('');
+      }
+      place(el, at, 'above');
+    };
+    el.addEventListener('click', e => {
+      const b = e.target.closest('button'); if (!b) return;
+      const sp = spec(); if (!sp) return closePops();
+      if (b.dataset.v) { view = 'acts'; return paint(); }
+      if (b.dataset.c != null) { const a = sp.acts.find(x => x.id === colId); ctx.save(); a.colour.set(b.dataset.c || null); view = 'acts'; ctx.draw(); return paint(); }
+      const a = sp.acts.find(x => x.id === b.dataset.a); if (!a) return;
+      if (a.dis) return ctx.toast(a.why || 'Not now');
+      if (a.colour) { view = 'col'; colId = a.id; return paint(); }
+      ctx.act(a.run);
+      if (a.close) return closePops();
+      paint();
+    });
+    el.addEventListener('keydown', e => {
+      if (e.key !== 'ArrowDown' && e.key !== 'ArrowUp') return;
+      const bs = [...el.querySelectorAll('button')], i = bs.indexOf(document.activeElement);
+      e.preventDefault(); const n = bs[(i + (e.key === 'ArrowDown' ? 1 : -1) + bs.length) % bs.length]; if (n) n.focus();
+    });
+    paint();
+    const f = el.querySelector('button'); if (f) f.focus({ preventScroll: true });
+    return el;
+  }
+  const unmark = ctx => ctx.v.box.querySelectorAll('.hi, .sel').forEach(x => x.classList.remove('hi', 'sel'));
+  // keyboard: every tappable part is a focusable button (Enter / Space opens its bubble)
+  function focusables(ctx) {
+    if (!ctx.def.parts) return;
+    ctx.v.box.querySelectorAll(ctx.def.parts).forEach(el => { el.setAttribute('tabindex', '0'); el.setAttribute('role', 'button'); el.setAttribute('aria-label', ctx.def.partLabel ? ctx.def.partLabel(ctx, el) : 'Part'); });
+  }
+
+  /* ---------------- chrome: the window's ? ✎ 💬 A− A+ (or the mounted tool's own row) */
+  function chromeRow(ctx) {
+    const bar = ctx.root.querySelector('.wy-mbar');
+    bar.addEventListener('click', e => {
+      const b = e.target.closest('button'); if (!b) return;
+      if (b.classList.contains('wyhelp')) help(ctx, 0, 'use', b);
+      if (b.classList.contains('wyink')) setInk(ctx, !ctx.ink.on);
+      if (b.classList.contains('wyfb')) feedback(ctx, b);
+      if (b.classList.contains('wyzo')) ctx.setZoom(ctx.z - 0.15);
+      if (b.classList.contains('wyzi')) ctx.setZoom(ctx.z + 0.15);
+    });
+  }
+  function feedback(ctx, anchor) {
+    dropCoach(); closePops();
+    const AP = window.AwsajPlayer;
+    const tool = Object.assign({ k: ctx.key, cfg: Object.keys(ctx.cfg).length ? Object.assign({ k: ctx.key }, ctx.cfg) : null, q: AP && AP.currentProblem ? AP.currentProblem() : null },
+      ctx.win && ctx.win._tool ? ctx.win._tool : {}, { state: ctx.summary() });
+    if (AP && AP.feedback) return AP.feedback({ type: 'tool', tool, title: ctx.def.title });
+    const p = popup(`<textarea aria-label="Feedback" placeholder="What should change in this tool?"></textarea><button type="button" class="wy-back send">Send to the team</button>`, anchor.getBoundingClientRect(), 'wy-fb');
+    p.querySelector('textarea').focus();
+    p.querySelector('.send').onclick = () => { closePops(); ctx.toast('Thanks, your note is saved'); };
+  }
+
+  /* ---------------- ink on the tool (pen, highlighter, eraser, 🪄 colour parts) */
+  function inkBtn(ctx) { return ctx.win ? ctx.win.querySelector('.wyink') : ctx.root.querySelector('.wy-mbar .wyink'); }
+  function setInk(ctx, on) {
+    ctx.ink.on = on; closePops();
+    ctx.v.inkbar.hidden = !on; ctx.v.vals.hidden = on; ctx.v.pen.hidden = !(on || ctx.ink.player);
+    const b = inkBtn(ctx); if (b) b.setAttribute('aria-pressed', String(on));
+    paintInkBar(ctx); fit(ctx);
+  }
+  function paintInkBar(ctx) {
+    const t = ctx.ink.tool, c = ctx.ink.c, sw = c === 'ink' ? 'var(--ink)' : c;
+    const B1 = (id, ico, lab) => `<button type="button" data-ink="${id}" aria-pressed="${t === id}" title="${lab}" aria-label="${lab}">${icon(ico)}<span>${lab}</span></button>`;
+    ctx.v.inkbar.innerHTML = `<div class="wy-ib">${B1('pen', 'pencil', 'Pen')}${B1('hi', 'hi', 'Highlighter')}${B1('eraser', 'eraser', 'Eraser')}${B1('magic', 'wand', 'Colour parts')}` +
+      `<button type="button" data-ink="c" title="Colour" aria-label="Pick the colour"><i class="wy-dot" style="--sw:${sw}"></i></button></div>` +
+      `<span class="wy-inkhint">${t === 'magic' ? 'Tap or drag over parts to colour them' : 'Draw on the tool. Done = use the tool again'}</span>` +
+      `<div class="wy-ib"><button type="button" data-ink="clear" title="Clear the ink" aria-label="Clear the ink">${icon('trash')}<span>Clear</span></button><button type="button" class="done" data-ink="done" title="Done drawing" aria-label="Done drawing">${icon('check')}<span>Done</span></button></div>`;
+  }
+  function inkBar(ctx) {
+    ctx.v.inkbar.addEventListener('click', e => {
+      const b = e.target.closest('[data-ink]'); if (!b) return;
+      const k = b.dataset.ink;
+      if (k === 'done') return setInk(ctx, false);
+      if (k === 'clear') { ctx.s.ink = []; paintInk(ctx); persist(ctx); return ctx.toast('Ink cleared'); }
+      if (k === 'c') {
+        const p = popup(`<div class="wy-bt">Colour</div><div class="wy-sw">` + INKC.map(([c, n]) => `<button type="button" data-c="${c}" title="${n}" aria-label="${n}" style="--sw:${c === 'ink' ? 'var(--ink)' : c}"${ctx.ink.c === c ? ' aria-pressed="true"' : ''}></button>`).join('') + '</div>', rectAt(b), 'wy-bub', 'below');
+        p.onclick = ev => { const sb = ev.target.closest('[data-c]'); if (!sb) return; ctx.ink.c = sb.dataset.c; savePref(ctx); closePops(); paintInkBar(ctx); };
+        return;
+      }
+      ctx.ink.tool = k; savePref(ctx); paintInkBar(ctx);
+    });
+  }
+  const pathD = d => d.map((p, i) => (i ? 'L' : 'M') + p[0] + ' ' + p[1]).join('') + (d.length === 1 ? 'l.1 0' : '');
+  function paintInk(ctx) {
+    const svg = ctx.svg(); if (!svg) return;
+    const old = svg.querySelector('.wy-ink'); if (old) old.remove();
+    const g = document.createElementNS(NS, 'g'); g.setAttribute('class', 'wy-ink');
+    g.innerHTML = (ctx.s.ink || []).map((st, i) => `<path data-ink="${i}" class="${st.t}" d="${pathD(st.d)}" style="stroke:${st.c === 'ink' ? 'var(--ink)' : esc(st.c)}"/>`).join('');
+    svg.appendChild(g);
+  }
+  function under(ctx, e) { const p = ctx.v.pen; p.style.pointerEvents = 'none'; const el = document.elementFromPoint(e.clientX, e.clientY); p.style.pointerEvents = ''; return el; }
+  function pen(ctx) {
+    const { v, def } = ctx; let cur = null, mode = null, last = null;
+    const Pt = e => svgPt(ctx.svg(), e).map(n => Math.round(n));
+    const erase = p => { const s = ctx.s, n = s.ink.length; s.ink = s.ink.filter(st => !st.d.some(q => Math.hypot(q[0] - p[0], q[1] - p[1]) < 24)); if (s.ink.length !== n) paintInk(ctx); };
+    const magic = (e, first) => {
+      const el = under(ctx, e), id = el && def.part ? def.part(ctx, el) : null; if (!id || id === last) return;
+      last = id; const c = ctx.ink.c === 'ink' ? COLORS[0][0] : ctx.ink.c;
+      def.setCol(ctx, id, first && def.getCol(ctx, id) === c ? null : c); ctx.draw();
+    };
+    const tool = () => ctx.ink.on ? ctx.ink.tool : playerTool();
+    v.pen.addEventListener('pointerdown', e => {
+      if (e.button || !ctx.svg()) return; v.pen.setPointerCapture(e.pointerId); mode = tool(); last = null; e.stopPropagation();
+      const col = ctx.ink.on ? ctx.ink.c : playerColour();
+      if (mode === 'pen' || mode === 'hi') { cur = { t: mode, c: col, d: [Pt(e)] }; ctx.s.ink.push(cur); paintInk(ctx); }
+      else if (mode === 'eraser') erase(Pt(e));
+      else if (mode === 'magic') { ctx.save(); magic(e, true); }
+    });
+    v.pen.addEventListener('pointermove', e => {
+      if (!mode) return;
+      if (cur) { const p = Pt(e), l = cur.d[cur.d.length - 1]; if (Math.hypot(p[0] - l[0], p[1] - l[1]) < 3) return; cur.d.push(p); const el = ctx.svg().querySelector(`.wy-ink [data-ink="${ctx.s.ink.length - 1}"]`); if (el) el.setAttribute('d', pathD(cur.d)); }
+      else if (mode === 'eraser') erase(Pt(e));
+      else if (mode === 'magic') magic(e, false);
+    });
+    const up = () => { if (mode) persist(ctx); cur = null; mode = null; last = null; };
+    v.pen.addEventListener('pointerup', up); v.pen.addEventListener('pointercancel', up);
+  }
+  // the player's own pen / highlighter / eraser over a tool window draws into the tool's ink (TOOL_DESIGN 5.2)
+  function playerTool() { const t = (window.AwsajPlayer && window.AwsajPlayer.tool && window.AwsajPlayer.tool()) || 'pen'; return t === 'eraser' ? 'eraser' : /^h/.test(t) ? 'hi' : 'pen'; }
+  function playerColour() { const sw = document.querySelector('#bar .sw.on'); return (sw && sw.dataset.col) || 'ink'; }
+  function syncPlayerPen() {
+    const on = document.body.classList.contains('inking');
+    LIVE.forEach(ctx => { ctx.ink.player = on; ctx.v.pen.hidden = !(ctx.ink.on || on); });
+  }
+  new MutationObserver(syncPlayerPen).observe(document.documentElement.contains(document.body) ? document.body : document.documentElement, { attributes: true, attributeFilter: ['class'] });
+  document.addEventListener('DOMContentLoaded', () => { new MutationObserver(syncPlayerPen).observe(document.body, { attributes: true, attributeFilter: ['class'] }); });
+
+  /* ---------------- help: ? popover with steps, tiny demos, Show me, teacher tips */
+  function helpAnchor(ctx) { return (ctx.win && ctx.win.querySelector('.wyhelp')) || ctx.root.querySelector('.wyhelp') || ctx.root; }
+  function help(ctx, i, tab = 'use', anchor) {
+    const { def } = ctx, steps = def.help || [], n = steps.length; if (!n) return;
+    i = clamp(i, 0, n - 1);
+    const st = steps[i]; anchor = anchor || helpAnchor(ctx);
+    dropCoach();
+    const body = tab === 'use'
+      ? `<div class="wy-demo">${demo(st.demo)}</div><p class="wy-say"><span class="wy-n">${i + 1}</span><span>${esc(st.say)}</span></p>` +
+        `<div class="wy-hnav"><button type="button" data-h="back"${i ? '' : ' disabled'}>${icon('back')}Back</button><button type="button" class="pri" data-h="show">${icon('tap')}Show me</button>` +
+        `<button type="button" data-h="next">${i < n - 1 ? 'Next' : 'Done'}${icon(i < n - 1 ? 'fwd' : 'check')}</button></div>` +
+        `<div class="wy-dots">${steps.map((_, j) => `<i${j === i ? ' class="on"' : ''}></i>`).join('')}<span>Step ${i + 1} of ${n}</span></div>`
+      : `<ul class="wy-tips">${(def.tips || []).map(t => `<li><span>${esc(t)}</span></li>`).join('')}</ul>` +
+        `<button type="button" class="wy-again" data-h="again">${icon('reset')}Show the first-time tips again</button>`;
+    const el = popup(`<div class="wy-hh"><b>How to use</b>${esc(def.title)}</div><div class="wy-htabs" role="tablist">` +
+      `<button type="button" role="tab" data-ht="use" aria-selected="${tab === 'use'}">For students</button><button type="button" role="tab" data-ht="teach" aria-selected="${tab === 'teach'}">For the teacher</button></div>` + body,
+    rectAt(anchor), 'wy-help', 'below');
+    el._ctx = ctx; el.setAttribute('role', 'dialog'); el.setAttribute('aria-label', 'How to use ' + def.title); el.dataset.step = i; el.dataset.tab = tab;
+    el.addEventListener('click', e => {
+      const b = e.target.closest('button'); if (!b) return;
+      if (b.dataset.ht) return help(ctx, i, b.dataset.ht, anchor);
+      const h = b.dataset.h;
+      if (h === 'back') help(ctx, i - 1, 'use', anchor);
+      if (h === 'next') { if (i < n - 1) help(ctx, i + 1, 'use', anchor); else closePops(); }
+      if (h === 'show') showMe(ctx, st, () => { if (ctx.root.isConnected) help(ctx, i, 'use', anchor); });
+      if (h === 'again') { LS.del(K_COACH + ctx.def.key); closePops(); coach(ctx, true); }
+    });
+    const f = el.querySelector('[data-h="show"], [data-h="again"]'); if (f) f.focus({ preventScroll: true });
+  }
+  // tiny looping demos for the help steps (SMIL; still pictures when "reduce motion" is on)
+  function demo(kind) {
+    const rm = RM(), A = x => rm ? '' : x;
+    const tip = path => `<circle r="13" class="d-tip" cx="0" cy="0">${A(`<animateMotion dur="2.6s" repeatCount="indefinite" path="${path}"/>`)}</circle>`;
+    const sticks = (x, y, n, w = 8) => Array.from({ length: n }, (_, i) => `<rect class="d-stick" x="${x + i * (w + 3)}" y="${y}" width="${w}" height="60" rx="2"/>`).join('');
+    const ten = (x, y) => sticks(x, y, 10, 3.2) + `<rect x="${x - 2}" y="${y + 26}" width="66" height="7" rx="2" fill="var(--band10)"/>`;
+    const D = {
+      tap: `${ten(70, 45)}<g opacity="${rm ? 1 : 0}"><rect class="d-box" x="140" y="22" width="150" height="96" rx="14"/><rect x="152" y="34" width="126" height="22" rx="7" fill="var(--accent)"/>` +
+        `<rect x="152" y="62" width="126" height="22" rx="7" fill="var(--win2)" stroke="var(--line)"/><rect x="152" y="90" width="126" height="18" rx="7" fill="var(--win2)" stroke="var(--line)"/>` +
+        A('<animate attributeName="opacity" values="0;0;1;1" keyTimes="0;.4;.5;1" dur="2.6s" repeatCount="indefinite"/>') + `</g>${tip('M140 140 L88 78 L88 78 L88 78')}`,
+      drag: `<rect class="d-box" x="18" y="20" width="130" height="110" rx="14"/><rect class="d-box" x="172" y="20" width="130" height="110" rx="14"/>` +
+        `<text x="83" y="40" text-anchor="middle" class="d-mut" font-size="13">from</text><text x="237" y="40" text-anchor="middle" class="d-mut" font-size="13">to</text>` +
+        `<g>${ten(64, 55)}${A('<animateTransform attributeName="transform" type="translate" values="0 0;0 0;150 0;150 0" keyTimes="0;.2;.75;1" dur="2.6s" repeatCount="indefinite"/>')}</g>${tip('M82 85 L82 85 L232 85 L232 85')}`,
+      circle: `${sticks(70, 45, 10)}<ellipse cx="124" cy="75" rx="76" ry="46" class="d-acc" pathLength="100" stroke-dasharray="100" stroke-dashoffset="${rm ? 0 : 100}">${A('<animate attributeName="stroke-dashoffset" values="100;0;0" keyTimes="0;.7;1" dur="2.6s" repeatCount="indefinite"/>')}</ellipse>` +
+        `<text x="250" y="80" class="d-ink" font-size="22" font-weight="700">= 1 ten</text>${tip('M124 29 A76 46 0 1 1 123.9 29')}`,
+      paint: Array.from({ length: 8 }, (_, i) => { const t = (0.08 + i * 0.09).toFixed(2); return `<rect class="d-cell" x="${24 + i * 34}" y="30" width="34" height="90"/>` +
+        `<rect x="${24 + i * 34}" y="30" width="34" height="90" fill="#9ecbe8" stroke="var(--grid-line)" opacity="${rm && i < 5 ? 1 : 0}">${A(`<animate attributeName="opacity" values="0;0;1;1" keyTimes="0;${t};${(+t + 0.02).toFixed(2)};1" dur="2.6s" repeatCount="indefinite"/>`)}</rect>`; }).join('') + tip('M40 75 L290 75 L290 75'),
+      colour: Array.from({ length: 7 }, (_, i) => `<rect class="d-cell" x="${30 + i * 30}" y="20" width="30" height="80" style="fill:${i < 3 ? '#E53935' : '#1E88E5'}"/>`).join('') +
+        COLORS.map(([c], i) => `<circle cx="${42 + i * 34}" cy="122" r="12" fill="${c}"/>`).join('') + `<text x="250" y="66" class="d-ink" font-size="20" font-weight="700">0.3 + 0.4</text>${tip('M45 60 L105 60 L105 60 L165 60 L165 60')}`,
+      field: `<rect class="d-q" x="100" y="40" width="120" height="70" rx="14"/><text x="160" y="88" text-anchor="middle" font-size="40" font-weight="700" fill="var(--q)">?` +
+        `${A('<animate attributeName="opacity" values="1;1;0;0" keyTimes="0;.45;.5;1" dur="2.6s" repeatCount="indefinite"/>')}</text>` +
+        `<text x="160" y="88" text-anchor="middle" font-size="40" font-weight="700" class="d-ink" opacity="${rm ? 1 : 0}">264${A('<animate attributeName="opacity" values="0;0;1;1" keyTimes="0;.45;.5;1" dur="2.6s" repeatCount="indefinite"/>')}</text>${tip('M240 140 L170 80 L170 80 L170 80')}`,
+      jump: `<line x1="20" y1="110" x2="300" y2="110" class="d-line"/>` + [40, 110, 180, 250].map(x => `<line x1="${x}" y1="100" x2="${x}" y2="120" class="d-line"/>`).join('') +
+        `<path d="M40 104 Q110 10 180 104" class="d-acc" pathLength="100" stroke-dasharray="100" stroke-dashoffset="${rm ? 0 : 100}" style="stroke:var(--jump);stroke-dasharray:100">${A('<animate attributeName="stroke-dashoffset" values="100;0;0" keyTimes="0;.7;1" dur="2.6s" repeatCount="indefinite"/>')}</path>${tip('M40 104 Q110 10 180 104')}`,
+      step: `<circle cx="100" cy="75" r="28" class="d-box"/><text x="100" y="84" text-anchor="middle" font-size="30" class="d-ink">−</text><circle cx="220" cy="75" r="28" class="d-box"/>` +
+        `<text x="220" y="85" text-anchor="middle" font-size="30" class="d-ink">+</text><text x="160" y="86" text-anchor="middle" font-size="30" font-weight="700" class="d-ink">Tens</text>${tip('M260 140 L220 75 L220 75 L240 100 L220 75')}`,
+      ink: `<rect class="d-box" x="40" y="20" width="240" height="110" rx="14"/><path d="M80 90 C110 40 150 40 170 80 S230 110 250 60" class="d-line" style="stroke:#E53935;stroke-width:5" pathLength="100" stroke-dasharray="100" stroke-dashoffset="${rm ? 0 : 100}">${A('<animate attributeName="stroke-dashoffset" values="100;0;0" keyTimes="0;.7;1" dur="2.6s" repeatCount="indefinite"/>')}</path>${tip('M80 90 C110 40 150 40 170 80 S230 110 250 60')}`,
+    };
+    return `<svg viewBox="0 0 320 150" aria-hidden="true">${D[kind] || D.tap}</svg>`;
+  }
+  // "Show me": a ghost finger plays the step's gesture on the real tool (nothing changes in the tool)
+  function showMe(ctx, st, after) {
+    closePops(); dropCoach();
+    const sh = st.show && st.show(ctx); if (!sh || !sh.pts.length || sh.pts.some(p => !p)) { if (after) after(); return; }
+    const p0 = sh.pts[0], pts = sh.tap ? [[p0[0] + 80, p0[1] + 90], p0, p0, p0, p0] : sh.pts;
+    const tr = document.createElementNS(NS, 'svg'); tr.setAttribute('class', 'wy wy-trail');
+    if (!sh.tap) tr.innerHTML = `<polyline points="${pts.map(p => p.join(',')).join(' ')}"/>`;
+    const hand = document.createElement('div'); hand.className = 'wy wy-hand'; hand.innerHTML = HAND;
+    document.body.append(tr, hand); document.body.classList.add('wy-showing');
+    const kf = pts.map((p, i) => ({ transform: `translate(${p[0]}px, ${p[1]}px) scale(${sh.tap && (i === 2 || i === 4) ? 0.82 : 1})` }));
+    ctx.toast(st.say);
+    const rm = RM(), an = hand.animate(kf, { duration: rm ? 500 : (sh.tap ? 1400 : 2000), easing: 'ease-in-out', fill: 'forwards' });
+    an.onfinish = () => setTimeout(() => { hand.remove(); tr.remove(); document.body.classList.remove('wy-showing'); if (after) after(); }, rm ? 100 : 400);
+  }
+
+  /* ---------------- first-time coach marks: one at a time, remembered per tool, reset in ⚙ Settings or the help */
+  const tipsOn = () => LS.get(K_TIPS, 1) !== 0;
+  function coach(ctx, force) {
+    if (!force && (!tipsOn() || LS.get(K_COACH + ctx.def.key, 0))) return;
+    const marks = ctx.def.coach || [], n = marks.length; if (!n) return;
+    let i = 0;
+    const done = () => { dropCoach(); LS.set(K_COACH + ctx.def.key, 1); };
+    const show = () => {
+      dropCoach(); if (!ctx.root.isConnected || !ctx.root.offsetParent) return;
+      const m = marks[i], r = m.at(ctx); if (!r || !(r.width > 0)) { i++; return i < n ? show() : done(); }
+      coachCtx = ctx;
+      ringEl = document.createElement('div'); ringEl.className = 'wy wy-ring';
+      Object.assign(ringEl.style, { left: r.left - 8 + 'px', top: r.top - 8 + 'px', width: r.width + 16 + 'px', height: r.height + 16 + 'px' });
+      coachEl = document.createElement('div'); coachEl.className = 'wy wy-coach'; coachEl.setAttribute('role', 'dialog'); coachEl.setAttribute('aria-live', 'polite'); coachEl.setAttribute('aria-label', 'Tip ' + (i + 1) + ' of ' + n);
+      coachEl.innerHTML = `<p><span class="wy-cn">Tip ${i + 1} of ${n}</span>${esc(m.say)}</p><div><button type="button" data-c="skip">Skip tips</button>` +
+        `<button type="button" class="pri" data-c="ok">${i < n - 1 ? 'Next tip' : 'Got it'} ✓</button></div>`;
+      document.body.append(ringEl, coachEl);
+      place(coachEl, { left: r.left - 8, top: r.top - 8, right: r.right + 8, bottom: r.bottom + 8, width: r.width + 16, height: r.height + 16 }, m.side || 'below');
+      coachEl.addEventListener('click', e => { const b = e.target.closest('[data-c]'); if (!b) return; if (b.dataset.c === 'skip') return done(); i++; if (i < n) show(); else done(); });
+    };
+    setTimeout(show, force ? 30 : 450);
+  }
+  function resetCoach() { LS.keys(K_COACH).forEach(LS.del); }
+
+  /* ---------------- helpers for help steps and coach marks: drawing units -> screen */
+  function P2S(ctx, x, y) { const svg = ctx.svg(); if (!svg || !svg.getScreenCTM()) return null; const p = svg.createSVGPoint(); p.x = x; p.y = y; const q = p.matrixTransform(svg.getScreenCTM()); return [q.x, q.y]; }
+  function R2S(ctx, x, y, w, h) { const a = P2S(ctx, x, y), b = P2S(ctx, x + w, y + h); return a && b && { left: a[0], top: a[1], right: b[0], bottom: b[1], width: b[0] - a[0], height: b[1] - a[1] }; }
+  const scope = ctx => ctx.win || ctx.root;
+  const elC = (ctx, sel) => { const el = scope(ctx).querySelector(sel); if (!el) return null; const r = rectAt(el); return r.width ? [r.left + r.width / 2, r.top + r.height / 2] : null; };
+  const elR = (ctx, sel) => { const el = scope(ctx).querySelector(sel); return el ? rectAt(el) : null; };
+  const ellipse = (ctx, cx, cy, rx, ry) => Array.from({ length: 25 }, (_, i) => { const a = i / 24 * 2 * Math.PI - Math.PI / 2; return P2S(ctx, cx + rx * Math.cos(a), cy + ry * Math.sin(a)); });
+  const HELPBTN = { at: ctx => elR(ctx, '.wyhelp'), say: 'Stuck? Tap ? any time for step-by-step help.', side: 'below' };
+
+  /* ================================================================ the floating window (a player .panel) */
+  const navTop = () => (window.AwsajNav && window.AwsajNav.top && !document.body.classList.contains('dock-zoom')) ? window.AwsajNav.top : 0;
+  const area = () => ({ l: 4, t: navTop() + 4, r: window.innerWidth - 4, b: window.innerHeight - 64 - 4 });
+  // the problem in view (the picked one, the You Do pop-up, the sheet's problem): the window tries not to cover it
+  function problemRect() {
+    const pick = document.querySelector('#ydpop:not([hidden]) .ypi') || document.querySelector('#sheet .sfocus') || document.querySelector('#stage section.on .picked');
+    const el = pick || document.querySelector('#stage section.on .wcell, #stage section.on .acell, #stage section.on .ccell, #stage section.on .ylist > li, #stage section.on .ecell');
+    if (!el) return null;
+    const r = el.getBoundingClientRect(); return r.width ? r : null;
+  }
+  function keepOn(p) {
+    if (!p || !p.isConnected || p.dataset.docked === '1') return;
+    const A = area();
+    let w = p.offsetWidth, h = p.offsetHeight;
+    if (w > A.r - A.l) { w = A.r - A.l; p.style.width = w + 'px'; }
+    if (h > A.b - A.t) { h = A.b - A.t; p.style.height = h + 'px'; }
+    let x = p.offsetLeft, y = p.offsetTop;
+    if (x + w > A.r) x = A.r - w; if (x < A.l) x = A.l;
+    if (y + h > A.b) y = A.b - h; if (y < A.t) y = A.t;
+    p.style.left = Math.round(x) + 'px'; p.style.top = Math.round(y) + 'px';
+    p.style.maxWidth = 'none'; p.style.maxHeight = 'none';
+    const b = p.querySelector('.pb2'); if (b) { b.style.maxHeight = 'none'; b.style.zoom = ''; }
+  }
+  // the window's natural height for a width: title bar + header + the picture at its own shape
+  function naturalH(p, ctx, w) {
+    const ph = (p.querySelector('.ph') || {}).offsetHeight || 64, top = ctx.v.vals.parentNode.offsetHeight || 80, note = ctx.v.note.offsetHeight || 0;
+    const picW = Math.max(100, w - 34);
+    return Math.round(ph + top + note + 22 + (ctx.def.headH || 0) + picW * ctx.H / ctx.W);
+  }
+  function placeWin(p, ctx, keep) {
+    const A = area(), AW = A.r - A.l, AH = A.b - A.t, def = ctx.def;
+    if (keep && keep.width) {
+      p.style.width = keep.width; p.style.height = keep.height; p.style.left = keep.left; p.style.top = keep.top; keepOn(p); return;
+    }
+    const band = def.place === 'band';
+    let w = clamp(def.winW ? def.winW(ctx, AW) : (band ? Math.min(1400, AW) : Math.min(860, AW * 0.5)), 420, AW);
+    p.style.width = Math.round(w) + 'px'; fit(ctx);
+    let h = clamp(naturalH(p, ctx, w), 260, AH);
+    const pr = problemRect(), MINH = Math.min(AH, band ? 380 : 420);
+    // the window sits beside or under the problem in view when the free space there is big enough to use the tool
+    let x = A.r - w, y = band ? A.b - h : A.t + Math.max(0, (AH - h) * 0.15);
+    if (pr) {
+      const right = A.r - pr.right - 10, left = pr.left - A.l - 10, below = A.b - pr.bottom - 10, above = pr.top - A.t - 10;
+      const ov = (xx, yy, ww, hh) => Math.max(0, Math.min(xx + ww, pr.right) - Math.max(xx, pr.left)) * Math.max(0, Math.min(yy + hh, pr.bottom) - Math.max(yy, pr.top));
+      const opts = [];
+      if (!band && right >= 420) { const ww = Math.min(w, right), hh = clamp(naturalH(p, ctx, ww), 260, AH); opts.push([A.r - ww, A.t + Math.max(0, Math.min(pr.top - A.t, AH - hh)), ww, hh]); }
+      if (!band && left >= 420) { const ww = Math.min(w, left), hh = clamp(naturalH(p, ctx, ww), 260, AH); opts.push([A.l, A.t + Math.max(0, Math.min(pr.top - A.t, AH - hh)), ww, hh]); }
+      if (below >= MINH) { const hh = Math.min(h, below); opts.push([A.r - w, A.b - hh, w, hh]); }
+      if (above >= MINH) { const hh = Math.min(h, above); opts.push([A.r - w, A.t, w, hh]); }
+      opts.push([x, y, w, h], [A.l, y, w, h], [x, band ? A.t : A.b - h, w, h], [A.l, band ? A.t : A.b - h, w, h]);
+      let best = opts[0], bo = Infinity; opts.forEach(o => { const v = ov(o[0], o[1], o[2], o[3]); if (v < bo - 1) { bo = v; best = o; } });
+      [x, y, w, h] = best;
+    }
+    p.style.width = Math.round(w) + 'px'; p.style.height = Math.round(h) + 'px';
+    p.style.left = Math.round(x) + 'px'; p.style.top = Math.round(y) + 'px';
+    keepOn(p);
+  }
+  function winChrome(p, ctx) {
+    const ph = p.querySelector('.ph'), pt = p.querySelector('.ph .pt'), btns = p.querySelector('.ph .pbtns');
+    p.classList.add('wyp', 'wy'); p.dataset.tk = ctx.def.key; p.dataset.place = ctx.def.place || 'tab';
+    p.style.setProperty('--z', ctx.z);
+    if (pt && ctx.def.icon && !pt.querySelector('.wyico')) pt.insertAdjacentHTML('afterbegin', `<span class="wyico" aria-hidden="true">${ctx.def.icon}</span>`);
+    const extra = document.createElement('span'); extra.className = 'wybtns pbx';
+    extra.innerHTML = `<button type="button" class="wyhelp" title="How to use this tool" aria-label="How to use this tool">?</button>` +
+      `<button type="button" class="wyink" title="Draw on this tool" aria-label="Draw on this tool" aria-pressed="false">${icon('pencil')}</button>`;
+    ph.insertBefore(extra, btns);
+    extra.addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; e.stopPropagation();
+      if (b.classList.contains('wyhelp')) help(ctx, 0, 'use', b); if (b.classList.contains('wyink')) setInk(ctx, !ctx.ink.on); });
+    const lab = (sel, t) => { const b = p.querySelector(sel); if (b) { b.title = t; b.setAttribute('aria-label', t); } return b; };
+    lab('.ph .pfb', 'Tell us about this tool').onclick = e => { e.stopPropagation(); feedback(ctx, e.currentTarget); };
+    lab('.ph .zm', 'Smaller writing').onclick = e => { e.stopPropagation(); ctx.setZoom(ctx.z - 0.15); };
+    lab('.ph .zp', 'Bigger writing').onclick = e => { e.stopPropagation(); ctx.setZoom(ctx.z + 0.15); };
+    const x = lab('.ph .x', 'Close');
+    x.innerHTML = icon('close');
+    x.onclick = e => { e.stopPropagation(); closeWin(p, true); };
+    // resize: the round ⇲ handle sets the window's size (the tool is redrawn to fit, never scaled)
+    const rz = document.createElement('b'); rz.className = 'wyrz'; rz.title = 'Drag to make the tool bigger or smaller'; rz.textContent = '⇲'; p.appendChild(rz);
+    let r0 = null;
+    rz.addEventListener('pointerdown', e => { e.stopPropagation(); e.preventDefault(); rz.setPointerCapture(e.pointerId); if (p.dataset.docked === '1' && window.AwsajDock) window.AwsajDock.undock(p); r0 = { x: e.clientX, y: e.clientY, w: p.offsetWidth, h: p.offsetHeight }; });
+    rz.addEventListener('pointermove', e => { if (!r0) return; e.stopPropagation(); const A = area();
+      p.style.width = clamp(r0.w + e.clientX - r0.x, 380, A.r - p.offsetLeft) + 'px'; p.style.height = clamp(r0.h + e.clientY - r0.y, 240, A.b - p.offsetTop) + 'px'; });
+    const end = () => { if (r0) { r0 = null; keepOn(p); } };
+    rz.addEventListener('pointerup', end); rz.addEventListener('pointercancel', end);
+    p._fit = () => keepOn(p);
+    p._wyFit = () => { if (p.dataset.docked === '1') return; const h = naturalH(p, ctx, p.offsetWidth), A = area(); if (Math.abs(h - p.offsetHeight) > 4) p.style.height = clamp(h, 240, A.b - A.t) + 'px'; keepOn(p); };
+    p._tkH = w => naturalH(p, ctx, w);
+  }
+  function closeWin(p, byX) {
+    const ctx = p._tk; if (ctx) { if (byX) ctx.close(); else { persist(ctx, true); ctx.destroy(); } }
+    if (coachCtx === ctx) dropCoach();
+    if (pop && pop._ctx === ctx) closePops();
+    p.remove();
+  }
+  // open (or replace) the tool's window; with no cfg a second press closes it, like every player tool
+  function openWin(key, cfgRaw) {
+    const AP = window.AwsajPlayer, def = DEFS[key]; if (!AP || !AP.panel || !def) return null;
+    const cfg = norm(cfgRaw), has = Object.keys(cfg).length > 0, id = def.winId || ('p-' + def.key);
+    const old = document.getElementById(id);
+    let keep = null;
+    if (old) {
+      if (!has) { closeWin(old, false); return null; }
+      keep = old.dataset.docked === '1' ? null : { left: old.style.left, top: old.style.top, width: old.style.width, height: old.style.height };
+      closeWin(old, false);
+    }
+    const title = cfg.label ? fracText(String(cfg.label)) : esc(def.title);
+    let ctx = null;
+    AP.panel(id, title, body => {
+      const p = body.closest('.panel') || body.parentNode;
+      p.classList.add('wyp', 'wy'); p.style.width = '860px'; p.style.height = '600px';
+      ctx = mount(key, body, cfg, { win: p });
+    });
+    const p = document.getElementById(id);
+    if (!p || !ctx) return ctx;
+    winChrome(p, ctx);          // after panel() has wired its own title-bar buttons: the kit's A− / A+ / 💬 / ✕ replace them
+    const body = p.querySelector('.pb2'); if (body) body.style.zoom = '';
+    placeWin(p, ctx, keep);
+    fit(ctx);
+    requestAnimationFrame(() => { if (p.isConnected) { if (!keep) { const A = area(), h = clamp(naturalH(p, ctx, p.offsetWidth), 260, A.b - A.t); if (h < p.offsetHeight - 4) p.style.height = h + 'px'; } keepOn(p); fit(ctx); } });
+    return ctx;
+  }
+  window.addEventListener('resize', () => LIVE.forEach(ctx => { if (ctx.win) keepOn(ctx.win); fit(ctx); }));
+
+  /* ================================================================ registry, switch, settings */
+  const beta = () => LS.get(K_BETA, 1) !== 0;
+  function wants(k) { const d = DEFS[k]; return !!d && beta() && d.beta !== false; }
+  const AwsajTool = window.AwsajTool = {
+    define(def) {
+      if (!def || !def.key) return;
+      DEFS[def.key] = def; (def.aliases || []).forEach(a => { DEFS[a] = def; });
+      // the old implementation stays selectable: ⚙ "New tools (beta)" off opens it
+      const X = window.LESSON_TOOLS_EXTRA;
+      [def.key].concat(def.aliases || []).forEach(k => {
+        if (!X || !X[k] || X[k]._wy) return;
+        const old = X[k][1];
+        X[k][1] = function (c) { return wants(k) ? openWin(k, c) : old.apply(this, arguments); };
+        X[k]._wy = true; X[k]._old = old;
+      });
+      return def;
+    },
+    defs: DEFS,
+  };
+  function addSettings() {
+    const m = document.getElementById('dockMenu'); if (!m || m.querySelector('.wyset')) return !!m;
+    const box = document.createElement('div'); box.className = 'wyset';
+    box.innerHTML = `<div class="dmg">Tools:</div><label><input type="checkbox" data-wy="beta"> ✨ New tools (beta): number line, bundles and decimal grid in the new touch design</label>` +
+      `<label><input type="checkbox" data-wy="tips"> Tool tips: show 3 first-time tips when a new tool opens</label>` +
+      `<div class="dmg">Tool colours:</div><label class="dmi"><input type="radio" name="wyTheme" value="light"> Light</label><label class="dmi"><input type="radio" name="wyTheme" value="dark"> Dark</label><label class="dmi"><input type="radio" name="wyTheme" value="auto"> Like this device</label>` +
+      `<div><button type="button" data-wy="again">Show the tool tips again</button></div>`;
+    m.appendChild(box);
+    const sync = () => { box.querySelector('[data-wy="beta"]').checked = beta(); box.querySelector('[data-wy="tips"]').checked = tipsOn(); box.querySelectorAll('[name="wyTheme"]').forEach(r => { r.checked = r.value === theme.get(); }); };
+    box.querySelector('[data-wy="beta"]').onchange = e => { LS.set(K_BETA, e.target.checked ? 1 : 0); toastP(e.target.checked ? 'New tools on: open a tool again to see it' : 'Old tools on: open a tool again to see it'); };
+    box.querySelector('[data-wy="tips"]').onchange = e => LS.set(K_TIPS, e.target.checked ? 1 : 0);
+    box.querySelectorAll('[name="wyTheme"]').forEach(r => { r.onchange = () => theme.set(r.value); });
+    box.querySelector('[data-wy="again"]').onclick = () => { resetCoach(); LS.set(K_TIPS, 1); sync(); toastP('The tips show again the next time each tool opens'); };
+    const cfgBtn = document.getElementById('dockCfg'); if (cfgBtn) cfgBtn.addEventListener('click', sync);
+    sync(); return true;
+  }
+  const toastP = t => { try { window.AwsajPlayer.nav.toast(t); } catch (e) { /* no player */ } };
+  (function waitMenu() { let n = 0; const iv = setInterval(() => { if (addSettings() || ++n > 120) clearInterval(iv); }, 250); })();
+
+  window.AwsajTK = {
+    define: AwsajTool.define, defs: DEFS, open: openWin, mount, wants, beta, setBeta: on => LS.set(K_BETA, on ? 1 : 0),
+    live: () => [...LIVE], closePops, resetCoach, theme, place: k => (DEFS[k] || {}).place || null,
+    // for tool defs
+    util: { esc, clamp, fmt, num, int, parseNum, norm, grade, fracHTML, fracText, T, icon, NS, COLORS, P2S, R2S, elC, elR, ellipse, HELPBTN, svgPt, hitAt, pt, rectAt, size: ctxSize, LS },
+  };
+})();
