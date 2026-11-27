@@ -61,3 +61,17 @@
 - [tools] no problem had tools -> arrays with each factor pair, counters with the number, multiplication chart columns (with hit), equal groups with remainder (18 ÷ 4, 32 ÷ 5), 100 square 31 to 40 on all 20 problems
 - [support] support cards on 20 problems (counters into equal rows -> factor pairs; arrays -> rainbow) + 4 warm4_guides (multchart 9 × 6, pvchart 47 -> 470, column 736 − 258, coins 0.50 0.25 0.10 0.10)
 - answers recomputed (54, 470, 478, QR 0.95; 27, 2 × 7, yes 4 r 2; 1 3 7 21, 1 2 4 7 14 28, 9 factors of 36; 1 2 11 22, 6 × 7, 1 3 5 9 15 45, Mo no (1, 3, 9); 3 × 5, 1 2 13 26, 1 5 7 35, 1 2 5 10 25 50, 7 × 8, T F T, 31/37, 42/84; 54's 8 factors, 17 has 1 and 17): correct.
+
+## G4_Find_emergent_features
+- [wording-sped-ell] check A "Is 36 odd or even?", check B "The units digit of 274." and check C "Start at 1. Add 3." had no command verb -> "Circle. …", "Write the units digit of 274.", "… Write the next number."
+- [layout-fill] pattern tracks in I Do 1/2, We Do 1/2/4, You Do 4/5 and exit 1/2 are small for their cells (fixed-size strack, fillpics does not scale them) -> not fixed: enlarging needs wider cells and would break the 5-page cap; check_layout passes
+- [support] support cards on 20 problems (pair counters for odd/even + number-line hops; 100-square columns for units digit cycles) + 4 warm4_guides (multchart 8 × 7 split, pvchart 350 ÷ 10, number line 3,740 to 3,750, grid 7 × 5); existing tools already pre-loaded
+- answers recomputed (56, 35, 3,750, 24 cm; even, 4, 10; O/E alternate, 2 6 0 4 8, 5/0; all odd, 4 0 6 2 8 4, 7 2 alternate, Ann yes 22; all even, 13 18 23, 4, all odd, alternate, next 0, 47 no, never even; alternate, 4 8 2 6 0): correct.
+
+## G4_Find_the_difference
+- [repeat] warm4 box 2 "Count back in 2s: 4, 2, 0, ___" (negative numbers: what today's lesson builds on) -> "Write the bigger fraction: 3/8 or 5/8" (Fractions)
+- [practice-level] warm4 box 3 "3.6 × 10" (decimal × 10, above G3) -> "Round 486 to the nearest 10" (490); rotate + warm tier2 updated
+- [tools] check C and exit 1/2 had no tools -> number line 3 + 4, jumps −4 to 0 to 5, −11 to −7
+- [support] support cards on 20 problems (floor number line walk: jump to 0, then from 0; thermometer; vertical floors) + 4 warm4_guides (multchart 9 × 6, fraction lines 3/8 vs 5/8, number line 480 to 490, grid 7 × 7)
+- [layout-fill] check A/B number lines are small in their narrow cells -> not fixed (fixed width nline; check_layout passes)
+- answers recomputed (54, 5/8, 490, 28 cm; −3, 4, 7; 5, 17, 15 °C; 3, 12, Kim false (4), 4; 5, 7, 6, 12, 21 floors, −4 and 6, 97, 101; 9, 4): correct.

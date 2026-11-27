@@ -40,9 +40,9 @@ L = dict(
              high=dict(q=f'A triangle has sides of 13 cm, 9 cm and 9 cm. Perimeter =<p class="big">{SBOX} cm</p>', a="31 cm", slide="A triangle has sides of 13 cm, 9 cm and 9 cm. Perimeter = ___ cm")),
     ],
     prereq=[
-        dict(q=f'Is 36 odd or even?{choices(["Odd", "Even"])}', a="Even (ends in 6)", slide="Is 36 odd or even?"),
-        dict(q=f'The units digit of 274.<p class="big">{SBOX}</p>', a="4", slide="What is the units digit of 274?"),
-        dict(q=f'Start at 1. Add 3. {strack(["1", "4", "7", None], rule="+ 3", cw=56, ch=52, fs=24, gap=10)}', a="10", slide="Start at 1. Add 3: 1, 4, 7, ___"),
+        dict(q=f'Circle. Is 36 odd or even?{choices(["Odd", "Even"])}', a="Even (ends in 6)", slide="Is 36 odd or even?"),
+        dict(q=f'Write the units digit of 274.<p class="big">{SBOX}</p>', a="4", slide="What is the units digit of 274?"),
+        dict(q=f'Start at 1. Add 3. Write the next number. {strack(["1", "4", "7", None], rule="+ 3", cw=56, ch=52, fs=24, gap=10)}', a="10", slide="Start at 1. Add 3: 1, 4, 7, ___"),
     ],
     intro=dict(
         vocab=[("feature", "something you notice that the rule does not say"), ("units digit", "the ones digit: 4 in 274"),
@@ -277,3 +277,68 @@ L["wedo"][3]["wide"] = True
 for _i in (6, 7):
     L["youdo"][_i]["work"] = yes_no() + _lines(1)
     L["youdo"][_i]["prompt"] += " Explain why."
+
+
+# ---------- QA qw5 b03 (27 Nov): Visual / concrete support card on every problem, warm-up notes + tools (Tim, 25 Nov 1-3)
+def SP(concrete, visual, say, tools):
+    return dict(concrete=concrete, visual=visual, say=say, tools=tools)
+
+
+def OEP(start, step, n, extra=""):
+    """odd / even support: pair counters for each number on a number line."""
+    nums = [start + step * i for i in range(n)]
+    return SP([f"Make each number with counters: {', '.join(map(str, nums[:4]))} …", "Put the counters in pairs.", "1 left over: odd. None left over: even."],
+              [f"Hop + {step} on a number line from {start}.", "Write O or E under each landing number." + extra],
+              f"“Adding {step} {'keeps odd or even the same' if step % 2 == 0 else 'swaps odd and even'}, because {step} is {'even' if step % 2 == 0 else 'odd'}.”",
+              [JL(start, step, n - 1), {"k": "counters", "n": start, "rows": 2}])
+
+
+def UNITS(start, step, n):
+    nums = [start + step * i for i in range(n)]
+    return SP(["Hop a counter along a 100 square, + " + str(step) + " each time.", "Read only the ones digit of each square you land on."],
+              [f"Shade {', '.join(map(str, nums))} on a 100 square.", "Look down the columns: the same columns come back."],
+              "“The units digit repeats because adding " + str(step) + " moves the same way along each row of 10.”",
+              [HS(shade=nums, window=[1, (max(nums) // 10 + 1) * 10]), JL(start, step, n - 1)])
+
+
+SUPP = {
+    "prereq": [SP(["Make 36 with counters in pairs.", "None left over: even."], ["Look at the last digit: 6 is even."], "“Only the ones digit tells odd or even.”", [{"k": "counters", "n": 36, "rows": 2}]),
+               SP(["Build 274 with place value counters.", "The ones column has 4."], ["Write 274 in a chart. Circle the ones digit."], "“The units digit is the ones digit.”", [{"k": "pvchart", "digits": "274"}]),
+               SP(["Hop a counter on a number track: 1, 4, 7.", "Hop 3 more: 10."], ["Draw jumps of + 3 on a number line."], "“Add 3 each time.”", [JL(1, 3, 3, 12)])],
+    "ido": [OEP(1, 3, 6), UNITS(2, 4, 7), UNITS(5, 5, 6)],
+    "wedo": [OEP(3, 2, 6), UNITS(4, 6, 6), UNITS(7, 5, 6),
+             SP(["Make the pattern with counters: 1, 4, 7 …", "Put a red counter on every even number: 2nd, 4th, 6th."], ["Write O E O E O E O E under the 8 boxes.", "The 8th is E: 22."], "“Every 2nd number is even, so the 8th is even.”", [JL(1, 3, 7, 24), HS(shade=[4, 10, 16, 22], window=[1, 30])])],
+    "youdo": [OEP(2, 2, 5),
+              SP(["Hop a counter on a 100 square: 3, 8, 13, 18, 23.", "Put a cube on each one."], ["Write the units digits: 3, 8, 3, 8, 3.", "15 and 20 end in 5 and 0: not in."], "“The units digit is always 3 or 8.”", [JL(3, 5, 4), HS(shade=[3, 8, 13, 18, 23], window=[1, 30])]),
+              SP(["Hop + 10 on a 100 square from 4.", "You go straight down the same column."], ["Shade 4, 14, 24, 34, 44. One column."], "“Adding 10 changes the tens, not the ones.”", [HS(shade=[4, 14, 24, 34, 44], window=[1, 50]), {"k": "pvchart", "digits": "44"}]),
+              OEP(1, 4, 6), OEP(3, 3, 6), UNITS(6, 4, 7),
+              SP(["Hop + 4 on a 100 square from 2.", "You only land on even numbers."], ["Shade the pattern to 50. Is 47 shaded?", "All units digits are 2, 6, 0, 4, 8."], "“Even + 4 is always even, so odd 47 never comes.”", [HS(shade=[2, 6, 10, 14, 18, 22, 26, 30, 34, 38, 42, 46, 50], window=[1, 50])]),
+              SP(["Hop + 10 on a 100 square from 5.", "Same column every time: ends in 5."], ["Shade 5, 15, 25, 35, 45, 55."], "“Adding 10 never changes the 5, so every number is odd.”", [HS(shade=[5, 15, 25, 35, 45, 55], window=[1, 60])])],
+    "exit": [OEP(2, 3, 5), UNITS(4, 4, 5)],
+}
+for sec, cards in SUPP.items():
+    assert len(cards) == len(L[sec])
+    for p, c in zip(L[sec], cards):
+        p["guide"] = p["guide"] + _gd(support=c)
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we multiply 8 by 7.", steps=["Think 8 × 5 = 40.", "8 × 2 = 16.", "40 + 16 = 56."], point="7 is 5 + 2, so 8 × 7 is 8 fives and 8 twos.",
+        ell="Frame: “8 groups of 7 is ___.”", tier2="Multiplication chart, column 7.", watch="Writing 54 or 63. Response: “8 × 5 = 40, add 8 × 2.”",
+        tools=[{"k": "multchart", "col": 7, "hit": [8, 7]}, {"k": "array", "rows": 8, "cols": 7, "split": 5, "showTotal": True}],
+        support=SP(["Make 8 rows of 7 counters.", "Split each row into 5 and 2."], ["Draw an 8 by 7 array with a line after 5 columns.", "40 + 16 = 56."], "“8 sevens is 8 fives and 8 twos.”", [{"k": "array", "rows": 8, "cols": 7, "split": 5}])),
+    _gd(intro="In this box we divide 350 by 10.", steps=["350 is 35 tens.", "35 tens ÷ 10 = 35."], point="÷ 10 makes each digit 10 times smaller: it moves 1 place right.",
+        ell="Frame: “350 is ___ tens.”", tier2="Place value chart.", watch="Writing 3,500 or 3.5. Response: “How many tens in 350?”",
+        tools=[{"k": "pvchart", "digits": 350, "cols": ["H", "T", "O"]}],
+        support=SP(["Build 350: 3 hundreds and 5 tens.", "Swap each piece for one 10 times smaller: 3 tens and 5 ones."], ["Draw the chart. Arrows move 3 and 5 one place right."], "“÷ 10: the digits move right.”", [{"k": "pvchart", "digits": 350, "cols": ["H", "T", "O"]}, {"k": "pvchart", "digits": 35, "cols": ["H", "T", "O"]}])),
+    _gd(intro="In this box we round 3,749 to the nearest 10.", steps=["3,749 is between 3,740 and 3,750.", "Halfway is 3,745.", "3,749 is past halfway: 3,750."], point="Round to the ten that is closer on the number line.",
+        ell="Frame: “3,749 is closer to ___.”", tier2="Number line 3,740 to 3,750.", watch="Writing 3,740 or 3,700. Response: “Which ten is closer?”",
+        tools=[{"k": "numberline", "from": 3740, "to": 3750, "step": 1, "labels": [3740, 3745, 3750], "marks": [3749]}],
+        support=SP(["Build 3,749 with place value counters.", "9 ones is more than half a ten."], ["Draw 3,740 to 3,750. Mark 3,745 and 3,749."], "“Past halfway, so it rounds up.”", [{"k": "numberline", "from": 3740, "to": 3750, "step": 1, "labels": "all", "marks": [3749]}])),
+    _gd(intro="In this box we find the perimeter of a 7 cm by 5 cm rectangle.", steps=["Sides: 7, 5, 7, 5.", "7 + 5 = 12. 12 + 12 = 24 cm."], point="Perimeter is the distance all the way around: add all 4 sides.",
+        ell="Frame: “The perimeter is ___ cm.”", tier2="Trace the sides with a finger.", watch="Writing 35 (area) or 12 (2 sides). Response: “Go all the way around.”",
+        tools=[{"k": "grid", "cols": 7, "rows": 5}],
+        support=SP(["Make the rectangle with 7 cm and 5 cm strips.", "Walk a finger round: 7, 5, 7, 5."], ["Draw it on squared paper. Label all 4 sides."], "“Around the outside: 7 + 5 + 7 + 5 = 24.”", [{"k": "grid", "cols": 7, "rows": 5}])),
+]
+for w, g in zip(L["warm4"], L["warm4_guides"]):
+    w["guide"] = g
+

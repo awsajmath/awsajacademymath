@@ -46,3 +46,44 @@
 - [tools] wedo[2] number line 5,000 to 10,000 had no step or jumps -> step 1,000, open, jumps +2, +30, +600, +4,000; youdo[4] no tools -> number line with the 4 sums and column tools
 - answers all recomputed (616, 1 ten 2 ones, 9,275, 39,785, 39,815, 337,321, 12,039, 20,589, 4,632, 66,570, 68,647, 57,785, 61,113, 378,221, b and d, QR 32,125, 110,600, 74,894, 36,813, 78,529): correct. CCSS NBT Q6 item (8,113 + 3,926) present. Practice level OK.
 - [support] support cards on 20 problems (counters on a place value chart with the exchanges named per problem, headed columns) + 4 warm4_guides
+
+## G4_Area_of_rectangles
+- [practice-level] warm4 box 4: 236 × 4 (3-digit × 1-digit, G4) -> 36 × 4 = 144
+- [omission] exit: exit 2 (garden, no picture) was pushed to Extra Practice -> both exits half width; both on page 5. wedo[2] made half width too.
+- [omission] wedo[3] (Tiny's 4 + 3) still moves to Extra Practice -> not fixed: the page-cap rule keeps the first ★, ★★ and ★★★ You Do (the ★★★ same-area problem has its grid) and then moves the last We Do; 3 We Do stay on the sheet
+- [tools] youdo[5] multiplication chart with no setup -> arrays of the 4 rectangles; ido[0], wedo[2], youdo[4] got arrays with the rectangle's rows and columns; exits got arrays
+- answers all recomputed (8, 24, 15, 18, 24, 48, 14, 40, 27/24, 12, 12, 10, 18, 36, 35/24, a b d, 36 and 4 cm, 72 square feet, 42, 30): correct; picture sizes match the labels. CCSS MD Q4 (area and perimeter) and G3 MD Q8 (rug) present.
+- [support] support cards on 20 problems (square tiles in rows, array drawing with the problem's sides) + 4 warm4_guides
+
+## G4_Calculate_angles_around_a_point
+- [practice-level] warm4 box 4: 5,002 − 1,348 (4-digit, G4) -> 502 − 148 = 354; warm tier2 note "base 10 for box 4"
+- [fraction-slash] warm4 box 3: "Write 0.7 as a fraction" with a single plain answer box for 7/10 -> "0.7 = [ ] tenths" (7)
+- [omission] exit: exit 2 was pushed to Extra Practice -> both exits half width; both on page 5
+- [teacher-notes] youdo steps numbered twice -> plain
+- answers all recomputed (360, 110, 230, 230, 66, 120, 285, 70, 80, False 230, 300, 190, 90, 145, 40, 3 sets, 57, 70, 180, 150): correct; pictures match. CCSS MD Q10 type (adjacent angles to a whole) present.
+- [support] support cards on 20 problems (paper circle, bar model of 360 with the known angles) + 4 warm4_guides; tools preloaded (bar model parts, angle tool)
+
+## G4_Calculate_angles_on_a_straight_line
+- [practice-level] warm4 box 4: 3.4 + 1.8 (decimal addition with an exchange, G4/G5) -> "0.6 = [ ] tenths" (6); warm tier2 note updated
+- [picture-mismatch] check B slide "2 right angles = ___°" did not match the sheet ("1 straight line = ___°") -> slide text matches the sheet
+- [omission] exit: exit 2 was pushed to Extra Practice -> both exits half width; both on page 5
+- answers all recomputed (90, 180, 120, 110, 122/58, 60, 45, 50, False 80, 45, 130, 105, 155, 65, 95/85, 36, 45 and 135, 90 and 60, 115, 48): correct; pictures match.
+- [support] support cards on 20 problems (folded paper half circle, bar of 180) + 4 warm4_guides; exits got tools
+
+## G4_Calculate_with_timetables
+- [practice-level] warm4 box 4: 6,034 − 2,758 (4-digit, G4) -> 604 − 275 = 329
+- [repeat] exit[0] was the I Do 1 problem (09:54 to 11:12) -> 10:48 to 12:05 = 1 h 17 min (time line, note and guide exit line updated)
+- [wording-sped-ell] 11 prompts were questions with no command verb ("When does...?", "How long...?", "Why is...?", "Which train...?") -> "Find when ...", "Find how long ...", "Circle why ...", "Circle the train that ..."
+- [omission] exit 2 (next bus at the Souq) was pushed to Extra Practice (exit 1 printed with a grid) -> exit 1 multistep=False, both exits half width; both on page 5. wedo[2] multistep=False (its 2 frames are the working).
+- [omission] wedo[3] (Omar's 920 − 840) still moves to Extra Practice -> not fixed: same page-cap rule as Area of rectangles (first ★/★★/★★★ You Do stay, then the last We Do moves); 3 We Do stay
+- [tools] timetable problems had a blank grid as the tool -> Table tool (datatable) pre-loaded with the bus or metro timetable and the cell highlighted; exit 2 got it too
+- answers all recomputed (10:10, 6, 5 pm, 1 h 18 min, 08:37, 27, 29, does not stop, Bus B 08:55, False 40, 25, 10:48, 1 h 15 min, 45, Train 3, 45, Train 2 45 min, 08:15 08:40 09:05, 1 h 17 min, 08:23): correct.
+- [support] support cards on 20 problems (geared clock counting on to the o'clock, time line; ruler along the timetable row) + 4 warm4_guides
+
+## Needs shared fix
+- defs/_yb17.py n_add / n_gen (and defs/_yb51-style N helpers used by angles lessons): You Do steps are written "1. ...", "2. ..." inside a list the note already numbers, so the guide shows "1. 1. ...". Proposed: drop the f"{i + 1}. " prefix in n_add/n_gen (defs here strip it locally). Same pattern in several older defs' hand-written steps.
+- render_html.py guide_parts(): the regex takes everything after the last <h4> up to the end of the note, so the new support card (<details class="gsupport">) text is appended to the last section (usually "Watch for" / "This shows") in the slide notes. Proposed: stop the section body at "<details" too: (?=<h4|<details|$).
+- Warm-up guides: the brief asks for L["warm4_guides"], but nothing in the renderer reads that key; render_site.py reads each warm4 box's own "guide". These defs set both (L["warm4_guides"] and L["warm4"][i]["guide"]). Proposed: have render_site.py fall back to L["warm4_guides"][i] when a box has no guide, so defs need only one.
+- render_sheet_weasy.py move_order(): the first ★, ★★ and ★★★ You Do always stay, so when a ★★★ multi-step problem with a grid is kept, the last We Do is moved to Extra Practice instead (G4 Area of rectangles wedo 4, G4 Calculate with timetables wedo 4). Proposed: move ★★★ You Do problems before any We Do.
+
+COUNTS reviewed=10 found=40 fixed=38 by type: math=0, picture-mismatch=1, count-mismatch=0, unanswerable=0, wording-sped-ell=4, teacher-notes=7, omission=10 (2 not fixed: We Do moved by the page-cap rule), fraction-slash=3, money=0, layout-overflow=1, layout-fill=0, layout-pages=0, work-area=0, ccss-test-type=0, spelling-style=0, repeat=1, other=0, practice-level=8, tools=5, support=10 lessons (200 problems + 40 warm4_guides)

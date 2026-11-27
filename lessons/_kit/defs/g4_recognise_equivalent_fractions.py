@@ -212,13 +212,13 @@ L = dict(
     ],
     prereq=[
         dict(q=f'Complete. {eq([(1, 2), "=", (None, 6)], fs=30, write=True)}', a="3", slide="1/2 = ___/6"),
-        dict(q=f'List the common factors of 20 and 24.<p class="frame"><span class="box" style="min-width:40mm;min-height:14mm"></span></p>', a="1, 2, 4",
-             slide="List the common factors of 20 and 24."),
-        dict(q=f'Are the shaded parts the same size?{bars([(2, 1), (4, 2)])}{choices(["Yes", "No"])}',
+        dict(q=f'Write the common factors of 20 and 24.<p class="frame"><span class="box" style="min-width:40mm;min-height:14mm"></span></p>', a="1, 2, 4",
+             slide="Write the common factors of 20 and 24."),
+        dict(q=f'Are the shaded parts the same size? Circle Yes or No.{bars([(2, 1), (4, 2)])}{choices(["Yes", "No"])}',
              a="Yes. 1/2 = 2/4", slide="1/2 and 2/4: are the shaded parts the same size?"),
     ],
     intro=dict(
-        vocab=[("equivalent", "the same value, different numbers"), ("numerator / denominator", "the top number / the bottom number"),
+        vocab=[("equivalent", "the same value, different numbers"), ("numerator / denominator", "how many parts / the parts in 1 whole"),
                ("common factor", "a number that divides both")],
         svg=svg.stack(wall([(4, 3), (8, 6)], w=440), eq([(3, 4), "=", (6, 8)], fs=34), gap=8),
         rule="Multiply (or divide) the numerator AND the denominator by the SAME number. Then the fractions are equivalent.",
@@ -229,10 +229,10 @@ L = dict(
              svg=row(wall([(4, 3), (8, 6)], w=380), eq([(3, 4), "=", (None, 8)], fs=44, write=True), gap=24),
              work="", a="6/8. 3/4 = 6/8",
              notes="DO: Run your finger along the 3 shaded quarters, then along the shaded eighths. SAY: 'They take up the same amount. 3 quarters is the same as 6 eighths.' Write 3/4 = 6/8. Then show 3 × 2 = 6 and 4 × 2 = 8: 'Both are × 2.'"),
-        dict(prompt="Is 3/5 equivalent to 12/20?", svg=arrows((3, 5), (12, 20), ("×", None), ("×", None)),
+        dict(prompt="Is 3/5 equivalent to 12/20? Circle Yes or No.", svg=arrows((3, 5), (12, 20), ("×", None), ("×", None)),
              a="Yes. Both are × 4.",
              notes="THINK ALOUD: 'What is 3 multiplied by to get 12? × 4. What is 5 multiplied by to get 20? × 4. Both are × 4, the same number. So they are equivalent.' Trace the top arrow, then the bottom arrow."),
-        dict(prompt="Is 2/3 equivalent to 8/15?", svg=arrows((2, 3), (8, 15), ("×", None), ("×", None)),
+        dict(prompt="Is 2/3 equivalent to 8/15? Circle Yes or No.", svg=arrows((2, 3), (8, 15), ("×", None), ("×", None)),
              a="No. The top is × 4 but the bottom is × 5.",
              notes="SAY: 'Check BOTH arrows.' 2 × 4 = 8, so the top is × 4. 3 × 5 = 15, so the bottom is × 5. 'They are not the same number, so the fractions are NOT equivalent.' Write the ✗."),
     ],
@@ -241,13 +241,13 @@ L = dict(
              svg=svg.stack(wall([(3, 2), (6, 4), (12, 8)], w=380, h=40, whole=False), row(eq([(2, 3), "=", (None, 6), "=", (None, 12)], fs=40, write=True)), gap=6).replace("<svg ", '<svg data-write="1" ', 1),
              work="", a="2/3 = 4/6 = 8/12",
              notes="ASK: 'Line up the rows. How many sixths take up the same space as 2 thirds? How many twelfths?' Partners point along each row, then say the stem."),
-        dict(prompt="Write the missing numbers. Are the fractions equivalent?", svg=arrows((1, 3), (4, 12), ("×", None), ("×", None)),
+        dict(prompt="Write the missing numbers. Circle Yes or No.", svg=arrows((1, 3), (4, 12), ("×", None), ("×", None)),
              a="× 4 and × 4. Yes, equivalent.",
              notes="ASK: 'What is 1 multiplied by to get 4? What is 3 multiplied by to get 12?' Both × 4. Partners say: 'They are equivalent because both are × 4.'"),
-        dict(prompt="Divide to check. Is 8/12 equivalent to 2/3?", svg=arrows((8, 12), (2, 3), ("÷", None), ("÷", None)),
+        dict(prompt="Divide to check. Is 8/12 equivalent to 2/3? Circle Yes or No.", svg=arrows((8, 12), (2, 3), ("÷", None), ("÷", None)),
              a="÷ 4 and ÷ 4. Yes, 8/12 = 2/3.",
              notes="ASK: 'What can we divide 8 and 12 by?' (4 is a common factor). 8 ÷ 4 = 2, 12 ÷ 4 = 3. 'Both ÷ 4, so they are equivalent.'"),
-        dict(prompt="Is 2/5 equivalent to 12/25?", svg=arrows((2, 5), (12, 25), ("×", None), ("×", None)),
+        dict(prompt="Is 2/5 equivalent to 12/25? Circle Yes or No.", svg=arrows((2, 5), (12, 25), ("×", None), ("×", None)),
              a="No. The top is × 6, the bottom is × 5.",
              notes="Cold call: 'What is the top × by? The bottom?' × 6 and × 5. 'Not the same, so not equivalent.' Students show yes / no on fingers first."),
     ],
@@ -255,13 +255,13 @@ L = dict(
         dict(stars=1, prompt="Complete the equivalent fractions.",
              svg=svg.stack(wall([(2, 1), (4, 2), (8, 4)], w=360, h=40, whole=False), eq([(1, 2), "=", (None, 4), "=", (None, 8)], fs=40, write=True), gap=6).replace("<svg ", '<svg data-write="1" ', 1),
              a="1/2 = 2/4 = 4/8"),
-        dict(stars=1, prompt="Are the shaded parts the same size? Complete.",
+        dict(stars=1, prompt="Are the shaded parts the same size? Circle Yes or No. Complete.",
              svg=svg.stack(bar(3, 1, w=240, h=40, label=(1, 3), fs=34), bar(6, 2, w=240, h=40, label=(None, 6), fs=34), gap=12), work=yes_no(), a="Yes. 1/3 = 2/6"),
-        dict(stars=1, prompt="Write the missing numbers. Are they equivalent? Circle.", svg=arrows((1, 5), (5, 25), ("×", None), ("×", None)),
+        dict(stars=1, prompt="Write the missing numbers. Circle Yes or No.", svg=arrows((1, 5), (5, 25), ("×", None), ("×", None)),
              a="× 5 and × 5. Yes."),
-        dict(stars=2, prompt="Write the missing numbers. Are they equivalent? Circle.", svg=arrows((4, 7), (8, 21), ("×", None), ("×", None)),
+        dict(stars=2, prompt="Write the missing numbers. Circle Yes or No.", svg=arrows((4, 7), (8, 21), ("×", None), ("×", None)),
              a="× 2 and × 3. No."),
-        dict(stars=2, prompt="Divide. Write the missing numbers. Are they equivalent? Circle.", svg=arrows((3, 21), (1, 7), ("÷", None), ("÷", None)),
+        dict(stars=2, prompt="Divide. Write the missing numbers. Circle Yes or No.", svg=arrows((3, 21), (1, 7), ("÷", None), ("÷", None)),
              a="÷ 3 and ÷ 3. Yes."),
         dict(stars=2, prompt="Circle the fractions equivalent to 1/8.", svg=cards([(4, 32), (3, 10), (100, 800), (10, 18), (5, 40)]),
              a="4/32, 100/800, 5/40"),
@@ -272,9 +272,9 @@ L = dict(
              a="18/24, 81/108, 3/4"),
     ],
     exit=[
-        dict(wide=True, prompt="Is 3/4 equivalent to 12/16? Show how.", svg=arrows((3, 4), (12, 16), ("×", None), ("×", None)),
+        dict(wide=True, prompt="Write the missing numbers. Is 3/4 equivalent to 12/16? Circle Yes or No.", svg=arrows((3, 4), (12, 16), ("×", None), ("×", None)),
              work="", a="Yes. Both are × 4."),
-        dict(wide=True, prompt="Which are equal to 5/7: 10/14, 6/8 or 50/70? Circle them.", svg=cards([(10, 14), (6, 8), (50, 70)]),
+        dict(wide=True, prompt="Circle the fractions equivalent to 5/7.", svg=cards([(10, 14), (6, 8), (50, 70)]),
              work="", a="10/14 and 50/70"),
     ],
 )
@@ -422,11 +422,11 @@ from lessons import BOX
 from defs._yb05 import intros, fit_boxes, warm_guide
 L["warm4"] = [
     dict(q='<p class="big">9 × 7 =</p>', a="63", slide="9 × 7 = ___", strand="Multiply", when="fluency", calc=True),
-    dict(q=f'1 quarter is the same as 2 eighths.{bars([(4, 1), (8, 2)], w=260, h=36)}<p class="frame">1/4 = {BOX}/8</p>', a="2",
-         slide="1/4 = ___/8", strand="Fractions", when="last week", calc=False),
+    dict(q=f'Circle the greater fraction.{bars([(3, 1), (5, 1)], w=260, h=36)}{choices(["1/3", "1/5"])}', a="1/3",
+         slide="Circle the greater fraction: 1/3 or 1/5.", strand="Fractions", when="last week", calc=False),
     dict(q=f'Round 6,750 to the nearest 1,000.<p class="frame">{BOX}</p>', a="7,000", slide="Round 6,750 to the nearest 1,000.",
          strand="Rounding", when="last term", calc=False),
-    dict(q='<p class="big">84 ÷ 3 =</p>', a="28", slide="84 ÷ 3 = ___", strand="Divide", when="last month", calc=True),
+    dict(q='<p class="big">56 ÷ 7 =</p>', a="8", slide="56 ÷ 7 = ___", strand="Divide", when="last month", calc=True),
 ]
 L["student_intro"] = "In this lesson we will decide if two fractions are equivalent. We will check the numerator and the denominator."
 warm_guide(L, ["multiply", "fractions", "rounding", "divide"], "Read each box aloud. Allow a times table square and a fraction wall.")
@@ -444,3 +444,134 @@ intros(L,
            "In this problem we explain why Tiny is wrong.", "In this problem we find fractions equal to 9/12."],
     exit=["In this problem we check if 3/4 and 12/16 are equivalent.", "In this problem we find fractions equal to 5/7."])
 fit_boxes(L)
+
+
+# ---------- QA qw5 b06 (27 Nov): tools pre-loaded with each problem's numbers, Visual / concrete support cards,
+# warm-up teacher notes (Tim's requests 1, 2, 3, 9). Steps written "1. .. 2. .." become a numbered list.
+import re as _re
+from lessons import _gd as _g26
+
+
+def _steps_ol(h):
+    def fix(m):
+        t = m.group(1)
+        if not t.startswith("1. "): return m.group(0)
+        parts, pos, i = [], 3, 1
+        while True:
+            j = t.find(f" {i + 1}. ", pos)
+            if j < 0: parts.append(t[pos:].strip()); break
+            parts.append(t[pos:j].strip()); pos = j + len(f" {i + 1}. "); i += 1
+        if len(parts) < 2: return m.group(0)
+        return "<h4>How to do it</h4><ol>" + "".join(f"<li>{x}</li>" for x in parts) + "</ol>"
+    return _re.sub(r"<h4>How to do it</h4><p>(.*?)</p>", fix, h, flags=_re.S)
+
+
+def _sup(p, tools, concrete, visual, say, ideas=None):
+    """Set this problem's tools (pre-loaded with its numbers; replaces a generic Tools row) and add its Visual /
+    concrete support card."""
+    g = _re.sub(r'<div class="gtools" data-tools="[^"]*"></div>', "", _steps_ol(p.get("guide", "")))
+    ol = lambda v: [_re.sub(r"^\d+\.\s+", "", x) for x in v] if isinstance(v, list) else v    # the card numbers its lists
+    p["guide"] = g + _g26(tools=tools, support=dict(concrete=ol(concrete), visual=ol(visual), say=say, ideas=ideas, tools=tools))
+
+
+def _warm(L, guides):
+    """Teacher notes for the 4 warm-up boxes (the sheet view reads each box's own guide)."""
+    L["warm4_guides"] = guides
+    guides = [_re.sub(r"<li>\d+\.\s+", "<li>", g) for g in guides]          # the lists number themselves
+    L["warm4_guides"] = guides
+    for w, g in zip(L["warm4"], guides): w["guide"] = g
+
+
+def FB(n, d): return {"k": "fractionbar", "den": d, "shaded": n, "bars": 1, "label": f"Fraction bar: {n}/{d}"}
+def FL(dens, marks): return {"k": "fractionlines", "dens": dens, "marks": marks}
+
+
+def ARROW(p, a, b, k, op, yes):
+    """support for an arrows problem a = (n, d), b = (n, d): k = the multiplier on top (and bottom if yes)."""
+    (an, ad), (bn, bd) = a, b
+    big_, small = (b, a) if op == "×" else (a, b)
+    tools = [FB(an, ad), FB(bn, bd), {"k": "multchart", "col": min(ad, bd), "row": max(ad, bd) // min(ad, bd) if max(ad, bd) % min(ad, bd) == 0 else 1}]
+    if yes:
+        c = [f"1. Make {an}/{ad} with fraction strips.", f"2. Lay strips for {bn}/{bd} under it.", "3. Same length: equivalent."]
+        v = [f"1. Draw 2 bars of the same length: one in {ad} parts, one in {bd} parts.", f"2. Shade {an} and {bn}.",
+             f"3. Each 1/{min(ad, bd) if op == '×' else ad} part is split into {k} equal parts, so both numbers are {op} {k}."]
+        say = f"“Splitting every part into {k} makes {k} times as many parts and {k} times as many shaded. The amount stays the same.”"
+    else:
+        c = [f"1. Make {an}/{ad} with fraction strips.", f"2. Make {bn}/{bd} under it.", "3. The shaded lengths are not the same: not equivalent."]
+        v = [f"1. Draw 2 bars of the same length: {ad} parts and {bd} parts.", f"2. Shade {an} and {bn}. Compare the lengths."]
+        say = "“The top and the bottom must change by the same number. If not, the amount changes.”"
+    _sup(p, tools, c, v, say)
+
+
+_sup(L["prereq"][0], [FB(1, 2), FB(3, 6), FL([2, 6], ["1/2"])],
+     ["1. Lay 1 half strip on the table.", "2. Lay sixth strips under it until they are the same length: 3."],
+     ["1. Draw a bar in halves and a bar in sixths, the same length.", "2. Shade 1 half. Shade sixths to the same point: 3."],
+     "“Each half splits into 3 sixths, so 1 half is 3 sixths.”")
+_sup(L["prereq"][1], [{"k": "array", "rows": 4, "cols": 5, "showTotal": True}, {"k": "array", "rows": 4, "cols": 6, "showTotal": True}, {"k": "multchart", "col": 4}],
+     ["1. Make 20 counters into equal rows: 1, 2, 4, 5, 10, 20 rows work.", "2. Do the same with 24: 1, 2, 3, 4, 6, 8, 12, 24.", "3. Circle the numbers in both lists."],
+     ["1. Write the 2 factor lists.", "2. Ring the shared ones: 1, 2, 4."], "“A common factor divides both numbers with no remainder.”")
+_sup(L["prereq"][2], [FB(1, 2), FB(2, 4)], ["1. Lay a half strip on 2 quarter strips.", "2. They are the same length: yes."],
+     ["1. Draw the 2 bars the same length.", "2. Draw a line down from the end of the shading."], "“Same shaded length means the same amount.”")
+_sup(L["ido"][0], [FB(3, 4), FB(6, 8), FL([4, 8], ["3/4"])],
+     ["1. Lay 3 quarter strips in a row.", "2. Lay eighth strips under them until the lengths match: 6."],
+     ["1. On the fraction wall, put a ruler down from the end of 3 quarters.", "2. Count the eighths before the ruler: 6."],
+     "“Each quarter is 2 eighths, so 3 quarters is 6 eighths.”")
+ARROW(L["ido"][1], (3, 5), (12, 20), 4, "×", True)
+ARROW(L["ido"][2], (2, 3), (8, 15), 4, "×", False)
+_sup(L["wedo"][0], [FB(2, 3), FB(4, 6), FB(8, 12), FL([3, 6, 12], ["2/3"])],
+     ["1. Lay 2 third strips.", "2. Under them, lay sixths to the same length: 4.", "3. Under them, lay twelfths: 8."],
+     ["1. Put a ruler down from the end of 2 thirds on the wall.", "2. Count the sixths and the twelfths before it."],
+     "“Each third is 2 sixths and 4 twelfths, so 2 thirds = 4 sixths = 8 twelfths.”")
+ARROW(L["wedo"][1], (1, 3), (4, 12), 4, "×", True)
+ARROW(L["wedo"][2], (8, 12), (2, 3), 4, "÷", True)
+ARROW(L["wedo"][3], (2, 5), (12, 25), 5, "×", False)
+_sup(L["youdo"][0], [FB(1, 2), FB(2, 4), FB(4, 8), FL([2, 4, 8], ["1/2"])],
+     ["1. Lay 1 half strip.", "2. Lay quarters under it to the same length: 2. Then eighths: 4."],
+     ["1. Put a ruler down from the end of the half on the wall.", "2. Count the quarters and eighths before it."],
+     "“1 half is 2 quarters and 4 eighths: the same length.”")
+_sup(L["youdo"][1], [FB(1, 3), FB(2, 6)], ["1. Lay a third strip on 2 sixth strips.", "2. Same length: Yes. Write 2 sixths."],
+     ["1. Draw a line down from the end of the shaded third.", "2. Count the shaded sixths: 2."], "“Each third splits into 2 sixths.”")
+ARROW(L["youdo"][2], (1, 5), (5, 25), 5, "×", True)
+ARROW(L["youdo"][3], (4, 7), (8, 21), 2, "×", False)
+ARROW(L["youdo"][4], (3, 21), (1, 7), 3, "÷", True)
+_sup(L["youdo"][5], [FB(1, 8), FB(4, 32), {"k": "multchart", "col": 8}],
+     ["1. Lay 1 eighth strip.", "2. For each card, ask: is the denominator 8 times the numerator?", "3. 4 × 8 = 32, 100 × 8 = 800, 5 × 8 = 40: circle those."],
+     ["1. Read down the 8 column of the multiplication chart: 8, 16, 24, 32, 40.", "2. 1/8 = 2/16 = 3/24 = 4/32 = 5/40."],
+     "“In every fraction equal to 1 eighth, the denominator is 8 times the numerator.”")
+_sup(L["youdo"][6], [FB(16, 20), FB(20, 25), FB(4, 5)],
+     ["1. Make 16/20 and 4/5 with fraction strips: same length.", "2. Make 20/25 and 4/5: same length.", "3. So 16/20 and 20/25 are the same amount."],
+     ["1. Divide: 16/20 ÷ 4 is 4/5. 20/25 ÷ 5 is 4/5.", "2. Both are 4/5, so they are equivalent."],
+     "“Two fractions equal to the same fraction are equal to each other.”")
+_sup(L["youdo"][7], [FB(9, 12), FB(3, 4), {"k": "multchart", "col": 3}],
+     ["1. Make 9/12 and 3/4 with fraction strips: the same length.", "2. Test each card with × or ÷ on top and bottom."],
+     ["1. 3/4 × 6 = 18/24; 3/4 × 27 = 81/108.", "2. 12/15 is + 3 (not equivalent); 36/60 is 3/5 (not)."],
+     "“We find the number for the top and check the bottom uses the same number.”")
+ARROW(L["exit"][0], (3, 4), (12, 16), 4, "×", True)
+_sup(L["exit"][1], [FB(5, 7), FB(10, 14), {"k": "multchart", "col": 7}],
+     ["1. Make 5/7 and 10/14 with strips: the same length.", "2. 6/8 is not: + 1 is adding."],
+     ["1. 5 × 2 = 10 and 7 × 2 = 14. 5 × 10 = 50 and 7 × 10 = 70.", "2. 5 + 1 = 6 and 7 + 1 = 8: adding changes the amount."],
+     "“Multiply top and bottom by the same number. Adding does not keep the amount.”")
+
+_warm(L, [
+    _gd(intro="In this box we multiply 9 × 7.", point="9 × 7 is 10 groups of 7 take away 1 group: 70 − 7 = 63.",
+        steps=["10 × 7 = 70.", "Take away 1 seven: 63."], ell="Frame: “9 times 7 is ___.”", tier2="Multiplication chart: column 9, down to row 7.",
+        watch="Writing 72 or 56. Response: “10 sevens, then take 1 seven away.”", tools=[{"k": "multchart", "col": 9, "row": 7}],
+        support=dict(concrete=["Make 10 rows of 7 counters.", "Take 1 row away. Count: 63."], visual=["Draw a 10 by 7 array. Cross out 1 row."],
+                     say="“9 sevens is 1 seven less than 10 sevens.”", tools=[{"k": "array", "rows": 9, "cols": 7, "showTotal": True}])),
+    _gd(intro="In this box we compare 1 third and 1 fifth.", point="The same whole split into 3 parts gives bigger parts than split into 5, so 1 third is greater.",
+        steps=["Look at the 2 bars.", "Thirds are bigger parts.", "Circle 1/3."], ell="Frame: “1/3 is greater because ___.”", tier2="Fraction strips: lay 1 third on 1 fifth.",
+        watch="Circling 1/5 because 5 is bigger. Response: “More parts means smaller parts.”", tools=[{"k": "fractionbar", "den": 3, "shaded": 1}, {"k": "fractionbar", "den": 5, "shaded": 1}],
+        support=dict(concrete=["Cut 2 same paper strips into 3 and 5 equal parts.", "Compare 1 part of each."], visual=["Draw 2 bars the same length: thirds and fifths.", "Shade 1 part of each."],
+                     say="“The more parts we cut, the smaller each part.”", tools=[{"k": "fractionlines", "dens": [3, 5], "marks": ["1/3", "1/5"]}])),
+    _gd(intro="In this box we round 6,750 to the nearest 1,000.", point="6,750 is between 6,000 and 7,000. It is past 6,500, halfway, so it rounds to 7,000.",
+        steps=["Find the 2 thousands: 6,000 and 7,000.", "Halfway is 6,500.", "6,750 is past it: 7,000."], ell="Frame: “6,750 is closer to ___.”",
+        tier2="A number line from 6,000 to 7,000.", watch="Writing 6,000. Response: “Is 6,750 before or after 6,500?”",
+        tools=[{"k": "numberline", "from": 6000, "to": 7000, "step": 100, "labels": [6000, 6500, 7000], "marks": [6750]}],
+        support=dict(concrete=["Put a counter at 6,750 on a 6,000 to 7,000 number line.", "Which end is closer?"], visual=["Draw the number line with 6,500 in the middle.", "Mark 6,750."],
+                     say="“Past halfway rounds up.”", tools=[{"k": "numberline", "from": 6000, "to": 7000, "step": 100, "labels": [6000, 6500, 7000], "marks": [6750]}])),
+    _gd(intro="In this box we divide 56 by 7.", point="56 ÷ 7 asks how many 7s make 56. 7 × 8 = 56, so the answer is 8.",
+        steps=["Think: 7 times what is 56?", "7 × 8 = 56.", "Write 8."], ell="Frame: “56 divided by 7 is ___.”", tier2="Multiplication chart: column 7, find 56.",
+        watch="Writing 7 or 9. Response: “Check: 7 × 8.”", tools=[{"k": "multchart", "col": 7, "row": 8}],
+        support=dict(concrete=["Share 56 counters into 7 equal groups.", "Count one group: 8."], visual=["Draw 7 groups. Put 8 dots in each. Count to 56."],
+                     say="“Division undoes multiplication: 7 × 8 = 56, so 56 ÷ 7 = 8.”", tools=[{"k": "equalgroups", "groups": 7, "each": 8, "total": 56}])),
+])

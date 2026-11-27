@@ -9,14 +9,14 @@ from defs._yb51 import (N, attach, finish_warm, guide, gd, vis, big, fr, frs, ch
                         lines, yes_no, finish, rect, ruler_cm)
 
 GR = lambda c=10, r=6: {"k": "grid", "cols": c, "rows": r}
-RU = {"k": "ruler", "unit": "cm", "length": 10}
+RU = {"k": "ruler", "unit": "cm", "length": 10, "start": 0, "end": 5}
 PER = lambda u="cm": fr("Perimeter = {B} " + u)
 
 WARM4 = [
     calc("6 × 9 =", "54", "Multiplication", "fluency"),
     Wm(big("A right angle is {B}°."), "90", "A right angle is ___ degrees.", "Angles", "last week"),
-    Wm(big("0.25 + 0.5 = {B}"), "0.75", "0.25 + 0.5 = ___", "Decimals", "last month"),
-    calc("5,302 − 1,476 =", "3,826", "Subtraction", "last term"),
+    calc("250 + 500 =", "750", "Addition", "last month"),
+    calc("530 − 147 =", "383", "Subtraction", "last term"),
 ]
 
 L = dict(
@@ -28,8 +28,8 @@ L = dict(
     ccss="4.MD.A.3, 3.MD.D.8",
     wrm="WRM Year 5 · Spring Block 4 · Step 1",
     prereq=[
-        dict(q=wq("How long is the line?", ruler_cm(8, 0, 5, cm=40), "{B} cm"), a="5", slide="How long is the blue line?"),
-        dict(q=wq("Add the 4 numbers.", None, "8 + 3 + 8 + 3 = {B}"), a="22", slide="8 + 3 + 8 + 3 = ___"),
+        dict(q=wq("Find the length of the line.", ruler_cm(8, 0, 5, cm=40), "{B} cm"), a="5", slide="Find the length of the blue line."),
+        dict(q=wq("Complete.", None, "8 + 3 + 8 + 3 = {B}"), a="22", slide="8 + 3 + 8 + 3 = ___"),
         dict(q=big("2 × 7 = {B}"), a="14", slide="2 × 7 = ___"),
     ],
     intro=dict(
@@ -77,7 +77,7 @@ L = dict(
     ],
 )
 L["student_intro"] = "In this lesson we will find the perimeter of rectangles and squares. We add all 4 sides."
-finish_warm(L, WARM4, "Multiplication chart for box 1; a paper right angle for box 2; a hundredths grid for box 3; column method on grid paper for box 4.")
+finish_warm(L, WARM4, "Multiplication chart for box 1; a paper right angle for box 2; base 10 blocks for box 3; column method on grid paper for box 4.")
 
 L["guide_src"] = "Guide D · WRM Y5 · Spring · Block 4 · Step 1 · Perimeter of rectangles"
 L["guide_url"] = "https://drive.google.com/file/d/1F5GXIUWtAxcn2Noe56Vvz298XqkkSmuG/view"
@@ -86,7 +86,7 @@ L["guide"] = guide(
     dnm="label the 2 missing sides before adding, so no side is missed. Perimeter is a length: cm, not square cm.",
     model="A rectangle with 2 sides labeled; students write the 2 opposite sides, then add all 4.",
     avoid="Area (a later step). Rectilinear shapes (next steps).",
-    strands=["multiplication (fluency)", "angles (last week)", "decimals (last month)", "subtraction (last term)"],
+    strands=["multiplication (fluency)", "angles (last week)", "addition (last month)", "subtraction (last term)"],
     checks=["Reads a ruler: 5 cm.", "Adds 4 numbers: 22.", "2 × 7 = 14."],
     gate="if students add only the 2 labeled sides, stop: walk a finger around a real rectangle and count the 4 sides.",
     vocab=[("perimeter", "the distance around a shape"), ("side", "one edge of a shape"), ("opposite", "across from each other")],
@@ -117,47 +117,47 @@ attach(L, {
         N("In this problem we read a ruler.", "The line starts at 0 and ends at 5: 5 cm.", ["Start: 0.", "End: 5.", "5 cm."], "Frame: “The line is 5 cm.”",
           "Finger along the ruler.", "Counting marks (6). Response: “Count the spaces.”", tools=[RU]),
         N("In this problem we add 4 numbers.", "8 + 8 = 16, 3 + 3 = 6, 16 + 6 = 22.", ["Add the 8s.", "Add the 3s.", "Add: 22."], "Frame: “The total is 22.”",
-          "Pair equal numbers first.", "Writing 11. Response: “Add all 4 numbers.”", tools=[{"k": "barmodel", "mode": "parts", "parts": [8, 3, 8, 3], "total": "?"}]),
+          "Pair equal numbers first.", "Writing 11. Response: “Add all 4 numbers.”", tools=[{"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [8, 3, 8, 3], "answer": 22}]),
         N("In this problem we double.", "2 × 7 is 7 + 7 = 14.", ["7 + 7.", "14."], "Frame: “Double 7 is 14.”", "Cubes.", "Writing 9. Response: “2 times means double.”",
-          stuck="Gate: if adding 4 sides is not secure, walk around a real rectangle first.", tools=[{"k": "multchart", "col": 7}]),
+          stuck="Gate: if adding 4 sides is not secure, walk around a real rectangle first.", tools=[{"k": "multchart", "hit": [2, 7]}]),
     ],
     "ido": [
         N("In this problem we label and add.", "Opposite sides are equal, so the unlabeled sides are 8 and 5. Every side counts once: 26 cm.",
           ["Label the other 2 sides: 8, 5.", "Add: 8 + 5 + 8 + 5.", "26 cm."], "Point and echo: “opposite sides”.", "Write each length on the picture.",
-          "Writing 13. Response: “Walk around. 4 sides.”", say="“Did you add all 4 sides?”", student="“The perimeter is 26 cm.”", tools=[GR(10, 7)]),
+          "Writing 13. Response: “Walk around. 4 sides.”", say="“Did you add all 4 sides?”", student="“The perimeter is 26 cm.”", tools=[GR(8, 5)]),
         N("In this problem we use a short cut.", "2 long sides and 2 short sides: 2 × 12 + 2 × 3 = 30, the same as adding.",
           ["Add: 30.", "2 × 12 = 24.", "2 × 3 = 6.", "24 + 6 = 30."], "Frame: “2 long sides and 2 short sides.”", "Color the long sides one color.",
-          "Writing 2 × 12 + 3. Response: “How many short sides?”", tools=[GR(14, 5)]),
+          "Writing 2 × 12 + 3. Response: “How many short sides?”", tools=[GR(12, 3)]),
         N("In this problem we find a square's perimeter.", "A square has 4 equal sides, so 4 × 7 = 28 cm.", ["4 sides of 7.", "4 × 7 = 28.", "28 cm."],
-          "Frame: “4 sides of 7 cm.”", "Count in 7s 4 times.", "Writing 14. Response: “How many sides?”", tools=[GR(8, 8)]),
+          "Frame: “4 sides of 7 cm.”", "Count in 7s 4 times.", "Writing 14. Response: “How many sides?”", tools=[GR(7, 7)]),
     ],
     "wedo": [
         N("In this problem we label and add.", "10 + 2 + 10 + 2 = 24 cm.", ["Label 10 and 2.", "Add."], "Partner A labels; B adds.", "Tick each side.",
-          "Writing 12. Response: “4 sides.”", tools=[GR(12, 4)]),
+          "Writing 12. Response: “4 sides.”", tools=[GR(10, 2)]),
         N("In this problem we find a square's perimeter.", "4 × 9 = 36 m.", ["4 sides of 9.", "36 m."], "Frame: “4 sides of 9 m.”", "Count in 9s.",
           "Writing 18. Response: “How many sides?”", tools=[GR(9, 9)]),
         N("In this problem we find a missing width.", "Take away both lengths (20), then share the rest (6) between the 2 widths: 3 cm.",
           ["10 + 10 = 20.", "26 − 20 = 6.", "6 ÷ 2 = 3.", "Check: 26."], "Frame: “The 2 widths are 6, so 1 width is 3.”", "Bar model: 26 split into 10, ?, 10, ?.",
-          "Writing 16 (26 − 10). Response: “There are 2 lengths.”", reveals="Works backwards.", tools=[{"k": "barmodel", "mode": "parts", "parts": [10, "?", 10, "?"], "total": 26}]),
+          "Writing 16 (26 − 10). Response: “There are 2 lengths.”", reveals="Works backwards.", tools=[{"k": "barmodel", "mode": "partwhole", "whole": 26, "parts": [10, "?", 10, "?"], "answer": 3, "unit": "cm"}]),
         N("In this problem we decide true or false.", "Add all 4 sides each time: 16, 12, 24.", ["5 + 3 + 5 + 3 = 16: true.", "4 + 2 + 4 + 2 = 12: false.", "4 × 6 = 24: true."],
           "Read each line aloud.", "Sketch each rectangle.", "Marking the second true. Response: “4 + 2 is only 2 sides.”", tools=[GR(6, 6)]),
     ],
     "youdo": [
         N("In this problem we add 4 sides.", "6 + 3 + 6 + 3 = 18 cm.", ["Label the 2 sides.", "Add all 4.", "18 cm."], "Frame: “The perimeter is 18 cm.”",
-          "Tick each side.", "Writing 9. Response: “4 sides.”", tell="“Label all 4 sides first.”", tools=[GR(8, 5)]),
+          "Tick each side.", "Writing 9. Response: “4 sides.”", tell="“Label all 4 sides first.”", tools=[GR(6, 3)]),
         N("In this problem we find a square's perimeter.", "4 × 5 = 20 cm.", ["4 sides of 5.", "20 cm."], "Frame: “4 sides of 5 cm.”", "Count in 5s.",
-          "Writing 10. Response: “How many sides?”", tell="“A square has 4 equal sides.”", tools=[GR(6, 6)]),
+          "Writing 10. Response: “How many sides?”", tell="“A square has 4 equal sides.”", tools=[GR(5, 5)]),
         N("In this problem we label and add.", "4 + 2 + 4 + 2 = 12 cm.", ["Label.", "Add.", "12 cm."], "Frame: “The sides are 4, 2, 4 and 2.”",
-          "Tick each side.", "Writing 8 (4 × 2, area). Response: “Around means add.”", tell="“Around: add.”", tools=[GR(6, 4)]),
+          "Tick each side.", "Writing 8 (4 × 2, area). Response: “Around means add.”", tell="“Around: add.”", tools=[GR(4, 2)]),
         N("In this problem we find the perimeter (test question).", "9 + 3 + 9 + 3 = 24 cm.", ["Label 9 and 3.", "Add all 4.", "24 cm."],
-          "Frame: “The perimeter is 24 cm.”", "Tick each side.", "Writing 27 (area). Response: “Perimeter: around, add.”", tell="“Write cm, not square cm.”", tools=[GR(11, 5)]),
+          "Frame: “The perimeter is 24 cm.”", "Tick each side.", "Writing 27 (area). Response: “Perimeter: around, add.”", tell="“Write cm, not square cm.”", tools=[GR(9, 3)]),
         N("In this problem the unit is m.", "15 + 4 + 15 + 4 = 38 m.", ["2 × 15 = 30.", "2 × 4 = 8.", "38 m."], "Frame: “2 long and 2 short sides.”",
-          "Write the 4 sides.", "Writing 19. Response: “4 sides.”", tell="“Check the unit.”", tools=[GR(12, 5)]),
+          "Write the 4 sides.", "Writing 19. Response: “4 sides.”", tell="“Check the unit.”", tools=[GR(15, 4)]),
         N("In this problem we circle all that fit.", "Length + width must be 10: 6 + 4, 8 + 2, 5 + 5. 10 by 10 is 40.", ["Add 4 sides of each.", "Circle every 20."],
           "Read: “circle ALL”.", "Sketch each one.", "Circling only a). Response: “Check every one.”", tell="“There can be more than 1 answer.”", tools=[GR(10, 10)]),
         N("In this problem we find a side of a square.", "4 equal sides make 100, so 1 side is 100 ÷ 4 = 25 mm.", ["4 equal sides.", "100 ÷ 4 = 25.", "25 mm."],
           "Frame: “4 sides of ___ make 100.”", "Bar model of 4 equal parts.", "Writing 50. Response: “How many sides share the 100?”",
-          tell="“Share the perimeter between 4 sides.”", reveals="Works backwards. Skip if overloaded.", tools=[{"k": "barmodel", "mode": "equal", "groups": 4, "total": 100}]),
+          tell="“Share the perimeter between 4 sides.”", reveals="Works backwards. Skip if overloaded.", tools=[{"k": "barmodel", "mode": "equal", "groups": 4, "each": "?", "total": 100, "answer": 25, "unit": "mm"}]),
         N("In this problem we draw rectangles.", "Half the perimeter is length + width: 9. So 5 by 4, 6 by 3, 7 by 2 or 8 by 1.",
           ["Half of 18 is 9.", "Pick 2 numbers that add to 9.", "Draw and label.", "Check: add 4 sides."], "Frame: “___ + ___ = 9.”", "Use an 18-cube string bent into a rectangle.",
           "Making length + width = 18. Response: “Add all 4 sides. Is it 18?”", tell="“Check by adding all 4 sides.”", reveals="Reasons about perimeter. Skip if overloaded.", tools=[GR(12, 8)]),
@@ -169,3 +169,102 @@ attach(L, {
     ],
 })
 finish(L)
+
+# ---- 27 Nov QA (qw5 b05): visual / concrete support cards, warm-up notes and pre-loaded tools
+from defs._yb24 import fwords as _fw  # noqa: E402
+from lessons import _gd  # noqa: E402
+
+
+def S(concrete, visual, say, tools, ideas=None, ptools=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas:
+        d["ideas"] = ideas
+    return (d, ptools)
+
+
+def _sup(L, d):
+    """append the support card to each (plain html) note; ptools adds a tools row on top of a note that had none."""
+    for sec, lst in d.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, (s, pt) in zip(L[sec], lst):
+            g = p["guide"]
+            if pt is not None:
+                g = _gd(tools=pt) + g
+            p["guide"] = _fw(g + _gd(support=s))
+
+RUL = lambda n: {"k": "ruler", "unit": "cm", "length": min(max(n + 2, 10), 30), "start": 0, "end": min(n, 28)}
+PWB = lambda parts, whole="?", ans=None, u="cm": {"k": "barmodel", "mode": "partwhole", "whole": whole, "parts": parts, "unit": u, **({"answer": ans} if ans else {})}
+R4 = lambda l, w, u="cm": PWB([l, w, l, w], "?", 2 * (l + w), u)
+_sup(L, {
+    "prereq": [
+        S(["Lay a ruler under a 5 cm strip of paper. Start at 0.", "Read the end: 5."], ["Count the spaces between the marks: 5."], "“We count spaces from 0.”", [RU]),
+        S(["Make 2 rods of 8 cubes and 2 rods of 3 cubes.", "Put them end to end. Count: 22."], ["Bar: 8, 3, 8, 3 in one bar."], "“Pair the 8s and the 3s: 16 + 6.”",
+          [PWB([8, 3, 8, 3], "?", 22, "")]),
+        S(["Make 2 towers of 7 cubes.", "Count them all: 14."], ["Draw 2 rows of 7 dots."], "“2 groups of 7 is double 7.”", [{"k": "array", "rows": 2, "cols": 7, "showTotal": True}]),
+    ],
+    "ido": [
+        S(["Make an 8 by 5 rectangle on cm grid paper.", "Lay string all the way round. Measure the string: 26 cm."], ["Bar: 8, 5, 8, 5."],
+          "“Every side counts once.”", [GR(8, 5), R4(8, 5)]),
+        S(["Make the 12 by 3 rectangle with 4 paper strips.", "Put the 2 long strips together: 24. The 2 short: 6."], ["Bar: 12, 12 then 3, 3."],
+          "“2 long sides and 2 short sides.”", [R4(12, 3)]),
+        S(["Use 4 straws of 7 cm. Lay them end to end: 28 cm."], ["Bar: 4 equal parts of 7."], "“4 equal sides: 4 × 7.”",
+          [{"k": "barmodel", "mode": "equal", "groups": 4, "each": 7, "total": "?", "answer": 28, "unit": "cm"}]),
+    ],
+    "wedo": [
+        S(["Make a 10 by 2 rectangle on grid paper.", "Count the cm all round: 24."], ["Bar: 10, 2, 10, 2."], "“Label the 2 missing sides first.”", [GR(10, 2), R4(10, 2)]),
+        S(["Use 4 equal straws of 9 (1 straw = 1 m).", "Lay them end to end: 36."], ["Bar: 4 equal parts of 9."], "“4 sides of 9 m.”",
+          [{"k": "barmodel", "mode": "equal", "groups": 4, "each": 9, "total": "?", "answer": 36, "unit": "m"}]),
+        S(["Cut a 26 cm string. Bend it into a rectangle with 10 cm sides.", "Measure the short sides: 3 cm."], ["Bar 26: 10, 10 and 2 equal parts for the widths."],
+          "“26 − 20 = 6 for 2 widths, so 3 each.”", [PWB([10, "?", 10, "?"], 26, 3)]),
+        S(["Draw each rectangle on grid paper.", "Count the cm all round."], ["Write all 4 sides of each. Add."], "“4 + 2 is only 2 sides.”",
+          [R4(5, 3), R4(4, 2), {"k": "barmodel", "mode": "equal", "groups": 4, "each": 6, "total": "?", "answer": 24, "unit": "cm"}],
+          ptools=[GR(5, 3), GR(4, 2), GR(6, 6)]),
+    ],
+    "youdo": [
+        S(["Make a 6 by 3 rectangle on grid paper. Count all round."], ["Bar: 6, 3, 6, 3."], "“18 cm all the way round.”", [GR(6, 3), R4(6, 3)]),
+        S(["Use 4 straws of 5 cm end to end."], ["Bar: 4 equal parts of 5."], "“4 × 5 = 20.”", [{"k": "barmodel", "mode": "equal", "groups": 4, "each": 5, "total": "?", "answer": 20, "unit": "cm"}]),
+        S(["Make a 4 by 2 rectangle on grid paper. Count all round."], ["Bar: 4, 2, 4, 2."], "“Around means add, not multiply.”", [GR(4, 2), R4(4, 2)]),
+        S(["Make a 9 by 3 rectangle on grid paper.", "Lay string round it. Measure: 24 cm."], ["Bar: 9, 3, 9, 3."], "“Perimeter is a length: cm.”", [GR(9, 3), R4(9, 3)]),
+        S(["Use paper strips: 2 of 15 and 2 of 4 (1 cm = 1 m).", "Lay them end to end."], ["Bar: 15, 4, 15, 4."], "“2 × 15 + 2 × 4 = 38.”", [R4(15, 4, "m")]),
+        S(["Make each rectangle on grid paper.", "Count all round. Circle the ones with 20."], ["Write length + width for each: 10, 10, 10, 20."],
+          "“Length + width must be 10.”", [GR(6, 4), GR(8, 2), GR(5, 5), GR(10, 10)], ptools=[GR(6, 4), GR(8, 2), GR(5, 5), GR(10, 10)]),
+        S(["Cut 100 mm (10 cm) of string. Fold it into 4 equal parts.", "Measure 1 part: 25 mm."], ["Bar: 100 in 4 equal parts."], "“4 equal sides share the 100.”",
+          [{"k": "barmodel", "mode": "equal", "groups": 4, "each": "?", "total": 100, "answer": 25, "unit": "mm"}]),
+        S(["Bend an 18 cm string into rectangles on grid paper.", "Record each length and width."], ["Bar: 18 split into 2 halves of 9; 9 = length + width."],
+          "“Length + width = 9.”", [GR(8, 5), PWB([5, 4, 5, 4], 18, None)], ideas="Make all 4: 8 by 1, 7 by 2, 6 by 3, 5 by 4."),
+    ],
+    "exit": [
+        S(["Make a 7 by 4 rectangle on grid paper. Count all round."], ["Bar: 7, 4, 7, 4."], "“22 cm.”", [GR(7, 4), R4(7, 4)], ptools=[GR(7, 4)]),
+        S(["Fold a 36 cm string into 4 equal parts. Measure 1 part."], ["Bar: 36 in 4 equal parts."], "“36 ÷ 4 = 9.”",
+          [{"k": "barmodel", "mode": "equal", "groups": 4, "each": "?", "total": 36, "answer": 9, "unit": "cm"}],
+          ptools=[{"k": "barmodel", "mode": "equal", "groups": 4, "each": "?", "total": 36, "answer": 9, "unit": "cm"}]),
+    ],
+})
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we multiply 6 × 9.", steps=["Think 6 × 10 = 60.", "Take away 1 group of 6.", "Write 54."],
+        point="6 × 9 is 6 groups of 9, which is 6 less than 6 groups of 10.", ell="Frame: “6 times 9 is ___.”",
+        tier2="Use the multiplication chart: row 6, column 9.", watch="Writing 45 or 56. Response: “Count in 9s 6 times.”",
+        tools=[{"k": "multchart", "hit": [6, 9]}],
+        support=dict(concrete=["Make 6 rows of 9 counters."], visual=["Draw a 6 by 10 array. Cross out 1 column: 60 − 6 = 54."],
+                     say="“6 groups of 9 make 54.”", tools=[{"k": "array", "rows": 6, "cols": 9, "showTotal": True}])),
+    _gd(intro="In this box we remember a right angle.", steps=["A right angle is a square corner.", "It is a quarter turn.", "Write 90."],
+        point="A full turn is 360°, so a quarter turn (a square corner) is 90°.", ell="Frame: “A right angle is ___ degrees.”",
+        tier2="Fold a paper corner: a square corner.", watch="Writing 180 or 100. Response: “Is a right angle a straight line?”",
+        tools=[{"k": "angle", "deg": 90}],
+        support=dict(concrete=["Fold a paper circle in half, then in half again: a square corner.", "4 corners make a full turn."],
+                     visual=["Draw a square corner with the right angle mark."], say="“A quarter turn is 90°.”", tools=[{"k": "protractor", "deg": 90, "protractor": True}])),
+    _gd(intro="In this box we add 250 + 500.", steps=["Hundreds: 200 + 500 = 700.", "Tens: 50.", "Write 750."],
+        point="We add the same places: hundreds with hundreds, tens with tens.", ell="Frame: “250 + 500 = ___.”",
+        tier2="Build both with base 10 blocks.", watch="Writing 255 or 300. Response: “500 is 5 hundreds.”",
+        tools=[{"k": "column", "op": "+", "a": 250, "b": 500}],
+        support=dict(concrete=["Build 250 and 500 with base 10 blocks.", "Count the flats: 7. Rods: 5."], visual=["Number line: jump 500 from 250 to 750."],
+                     say="“7 hundreds and 5 tens: 750.”", tools=[{"k": "numberline", "from": 200, "to": 800, "step": 50, "marks": [250, 750], "jumps": [[250, 750, "+ 500"]]}])),
+    _gd(intro="In this box we subtract 530 − 147.", steps=["Ones: 0 − 7: exchange 1 ten. 10 − 7 = 3.", "Tens: 2 − 4: exchange 1 hundred. 12 − 4 = 8.", "Hundreds: 4 − 1 = 3. Write 383."],
+        point="We exchange so each column has enough; 530 keeps its value.", ell="Frame: “530 − 147 = ___.”",
+        tier2="Build 530 with base 10 blocks and exchange.", watch="Writing 417 (took the small digit from the big one). Response: “Can we take 7 from 0? Exchange.”",
+        tools=[{"k": "column", "op": "-", "a": 530, "b": 147}],
+        support=dict(concrete=["Build 530 with base 10 blocks.", "Exchange 1 ten for 10 ones, 1 hundred for 10 tens.", "Take away 147."],
+                     visual=["Number line: count on from 147 to 150 (3), to 530 (380). 383."], say="“We exchange so each column has enough.”",
+                     tools=[{"k": "column", "op": "-", "a": 530, "b": 147}])),
+]

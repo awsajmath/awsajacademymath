@@ -45,3 +45,12 @@
 - [tools] gridmap rows kept as problem tools were replaced by coordgrid with each problem's points (plot: true where students plot); [support] support cards on 20 problems + 4 warm-up notes (warm4_guides + each box's guide)
 - answers recomputed ((2, 4), A/(9, 4), (7, 4)/(9, 4), (2, 4)/(2, 8), D (2, 7), No (5, 4), A (1, 7) B (6, 9) C (8, 2), Q, (x, 5), (7, 8), D (1, 5), (2, 6), (6, 3)): correct. CCSS gap (label blank axes, 5.G.A.1) belongs to G5_The_first_quadrant; none listed for this id.
 - [layout-fill] half-width grids print small (renderer); left
+
+## G4_Recognise_equivalent_fractions
+- [fraction-slash] warm4 box 2 "1/4 = [ ]/8" (blank numerator, not stacked) -> replaced (see repeat)
+- [repeat] warm4 box 2 practised today's skill (1/4 = 2/8 equivalence) -> "Circle the greater fraction: 1/3 or 1/5" with 2 bars (G3 compare)
+- [practice-level] warm4 box 4: 84 ÷ 3 (G4) -> 56 ÷ 7 = 8
+- [spelling-style] vocab "numerator / denominator = the top number / the bottom number" (fixed words: no top / bottom alone after G3) -> "how many parts / the parts in 1 whole"
+- [wording-sped-ell] yes/no questions with no command verb (check C, I Do 2 and 3, We Do 2 to 4, You Do 2 to 5, exit 1) -> "... Circle Yes or No."; "List the common factors" -> "Write ..."; exit 2 "Which are equal to 5/7: ...? Circle them." -> "Circle the fractions equivalent to 5/7."; "Show how." -> "Write the missing numbers."
+- [tools] no problem had tools -> fraction bars with each problem's fractions, fraction lines, multiplication chart columns; [support] support cards on 20 problems + 4 warm-up notes (warm4_guides + each box's guide)
+- answers recomputed (3; 1, 2, 4; Yes; 6/8; Yes × 4; No × 4 / × 5; 4/6, 8/12; × 4 Yes; ÷ 4 Yes; No × 6 / × 5; 2/4, 4/8; 2/6; × 5 Yes; × 2 / × 3 No; ÷ 3 Yes; 4/32, 100/800, 5/40; both 4/5; 18/24, 81/108, 3/4; × 4 Yes; 10/14, 50/70): correct. No CCSS gaps listed.

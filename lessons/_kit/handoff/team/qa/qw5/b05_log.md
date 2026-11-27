@@ -53,3 +53,26 @@
 - [practice-level] warm4 box 4: "234 × 3" (3-digit × 1-digit, G4) -> "34 × 3" (102)
 - [tools] wedo[3], youdo[2], youdo[3], youdo[4], youdo[6], youdo[7], exits loaded only 1 value (or none) -> every value of the problem (decimal grids for each side, the 32 + 60 grid)
 - [support] support cards on 21 problems + 4 warm4_guides (6 × 8, 3 tenths grid, 460 + 350 number line, column 34 × 3); tools preloaded
+
+## G4_Percentages_as_fractions
+- answers all recomputed (56, 37%, 21 hundredths, 30, 56%, 50/100 = 50% = 1/2, 30/100 = 30%, 41/100 =, No 30%, 20/100 = 20%, 35% 4/10 42/100 43%, 24/100, 70/100 = 70%, 90/100 = 90%, &gt; &lt; =, 25%, A C D, Dora, No, 24/100, Yes): correct; hundred squares (21, 56, 50, 70) and bars (3 tenths, 1 fifth, 1 fourth) match. No CCSS gaps listed. All fractions stacked.
+- [practice-level] warm4 box 3: "Find 3 fourths of 20" (non-unit fraction of an amount, G4) -> "Find 1 fourth of 20" (5)
+- [practice-level] warm4 box 4: "5,032 − 1,647" (4-digit, G4) -> "532 − 164" (368)
+- [wording-sped-ell] check A "How many hundredths are shaded?" -> "Count the shaded hundredths."
+- [tools] wedo[3], youdo[3], youdo[5], youdo[6], youdo[7], exits loaded 1 value or none -> every value (a grid per card / side, fifths bar + 20% and 30% grids)
+- [support] support cards on 21 problems + 4 warm4_guides (7 × 8, 37 grid, share 20 into 4, column 532 − 164); tools preloaded
+
+## G4_Perimeter_of_polygons
+- answers recomputed (63, 4, 22, regular, 18, 21, 24, 22 m, 35, 18, 22, 18, 24, 24, 7, 34, False 30, 56, 25, 24): correct; side labels match the shapes.
+- [math] youdo[4] "Circle all the shapes where you can multiply 1 side by the number of sides": answer A, C, E left out the rhombus (F, 4 equal sides marked: 4 × side works) -> answer "A, C, E and F (all sides equal)"; teacher note rewritten (all sides equal, the rhombus is not regular but its sides are equal; watch for the rectangle)
+- [practice-level] warm4 box 3: "2.5 + 3.5" (decimal addition) -> "250 + 350" (600); box 4: "5,000 − 1,250" (4-digit, G4) -> "500 − 125" (375); strands + warm tier2 updated
+- [wording-sped-ell] warm4 box 2 "How many lines of symmetry?" -> "Count the lines of symmetry."
+- [tools] 5 problems used tool key "areatiles" (not a player tool, shows "Coming soon") -> grid sized to the shape (8 by 3, 6 by 6, 12 by 5, 10 by 5) + ruler; lesson tool list "areatiles" -> "grid"; exits had no tools -> shape + equal-parts bar / ruler; regular polygons get an equal-groups bar model with the side and count
+- [support] support cards on 21 problems + 4 warm4_guides (7 × 9, square symmetry, 250 + 350, column 500 − 125); tools preloaded
+
+## G4_Perimeter_of_rectangles
+- answers all recomputed (54, 90, 5, 22, 14, 26, 30 both ways, 28, 24, 36 m, 3 cm, T F T, 18, 20, 12, 24, 38 m, a b c, 25 mm, length + width = 9, 22, 9): correct. MD Q4 test type (9 cm by 3 cm) already in.
+- [practice-level] warm4 box 3: "0.25 + 0.5" (decimal addition) -> "250 + 500" (750); box 4: "5,302 − 1,476" (4-digit, G4) -> "530 − 147" (383); strands + warm tier2 updated
+- [wording-sped-ell] check A "How long is the line?" -> "Find the length of the line."; check B "Add the 4 numbers." -> "Complete."
+- [tools] barmodel mode "parts" (not a tool mode) in check B and We Do 3 -> "partwhole" with the whole and answer; youdo[6] equal bar missing each/answer -> added; check C multchart col 7 -> hit [2, 7]; ruler -> start 0 end 5; grid tools not the problem's size (10 by 7 for 8 by 5 etc., 8 problems) -> each grid = the rectangle's length by width
+- [support] support cards on 21 problems + 4 warm4_guides (6 × 9, right angle 90°, 250 + 500, column 530 − 147); tools preloaded

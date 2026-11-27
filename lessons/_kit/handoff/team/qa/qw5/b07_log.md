@@ -54,3 +54,22 @@
 - [support] support cards on 20 problems + 4 warm4_guides (also warm4[i]["guide"])
 - [omission] no Extra Practice sheet (everything fits on 5 pages) -> not fixed: renderer only makes Extra Practice from overflow (Needs shared fix)
 - answers all recomputed ((4, 3), slide, 4, (5, 4), (10, 8), rectangle (4, 6) (7, 6) (7, 8) (4, 8), (8, 4), (6, 4), False (7, 2), (3, 7), (5, 3), (6, 5), triangle (5, 2) (7, 2) (5, 5), b) (2, 8), (25, 15), 4 right 2 up, (5, 5) (9, 5) (9, 8) (5, 8), x / (8, 8), (7, 7), (5, 1)); all images fit their grids.
+
+## G4_Two_way_tables
+- [repeat] youdo[4] "Find a and b" used the same SPORT table and answers (13; 20) as exit[1] (both also on Extra Practice) -> new Cat / Dog table (a = 26 − 10 = 16, b = 11 + 16 = 27); note updated
+- [picture-mismatch] wedo[3] "Complete the table" (TRIP with gaps) was the full TRIP table shown in wedo[0] on the same page, so the picture gave the answers away -> new Bus / Walk table (boys walk 8, girls bus 15, walk total 19); note updated
+- [practice-level] warm4 box 4: "2,450 + 1,375" (4-digit, G4) -> "450 + 375" (825, G3)
+- [wording-sped-ell] warm4 box 3 "180 − 95" labeled Angles with no angle -> "180° − 95° =" (85°)
+- [tools] tools were generic ({"k": "grid", "cols": 3, "rows": 3}, number line 60 to 100 with no marks) -> every problem's tools pre-loaded: datatable with the problem's own table, cell highlighted, "?" cells with answers; part-whole / compare bars with its numbers
+- [support] support cards on 20 problems + 4 warm4_guides (also warm4[i]["guide"])
+- answers all recomputed (9, 34, 19, 11, 6, 19, 12, 13 / 28, False, 8 / 15 / 19, 29, 38, 9, 24, 16 / 27, 13, clues table 20 / 12 / 7 / 13 / 21, 36 / 2, 18, 13 / 20): correct; every table's rows and columns add up.
+
+## G4_Understand_and_use_degrees
+- [practice-level] warm4 box 2: "Write 0.7 as a percentage" (percentages are not taught before G5/G6) -> "How many seconds are in 2 minutes?" (120, time); strand list and tier 2 updated
+- [practice-level] warm4 box 4: "2,456 + 3,875" (4-digit, G4) -> "456 + 375" (831, G3)
+- [repeat] youdo[1] "three-quarter turn = ___°" repeated ido[2] -> "The minute hand turns from 12 to 9. How many degrees?" (270°); note rebuilt
+- [repeat] exit[1] "A full turn = ___°, a quarter turn = ___°" repeated ido[0] / youdo[0] -> "Sara faces north. Sara turns clockwise to face west. How many degrees?" (270°, compass); note and guide Exit line updated
+- [layout-fill] check C: the 3 angles were drawn tiny (2 per row in a narrow cell) -> one row of 3 (cols=3), now readable
+- [tools] tools were generic ({"k": "turns", "start": "up"} on 6 problems, protractor 180 for a full turn, clock without the turn) -> every problem pre-loaded: turns with the turn size, direction and compass words, clock from 12:00 to the end time, angle maker at each angle's degrees
+- [support] support cards on 20 problems + 4 warm4_guides (also warm4[i]["guide"])
+- answers all recomputed (quarter clockwise, 180, C, 360°, 90°, 270°, 180°, east, 90°, c) 135°, 90° / 180°, 270°, west, acute right obtuse obtuse, 180°, T F T, 270° three-quarter, False full, 89 acute 91 obtuse 174 obtuse 90 right, 270°): correct. CCSS classify-by-degrees item present (exit).

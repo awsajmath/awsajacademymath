@@ -71,3 +71,21 @@
 - [practice-level] warm4 box 3: 2,456 + 1,375 (G4 4-digit) -> 456 + 375 = 831 (G3); warm tier2 note updated
 - [support] support cards on 15 problems + 4 warm4_guides (array 6 x 9, pvchart 4.3 -> 43, column 456 + 375, angle 45°); missing-operator cards name the digit that moves and the places; missing-start cards walk the inverse back with the problem's numbers; tools preloaded (pvchart start and end numbers)
 - answers recomputed (2; right; ÷ 100; × 100 for 6.2 -> 620; 43.2; divided 1 place right; 1,000 / 100; 59.4; 1 left × 10; 100; 10; 3.8; 0.65 / 24; T F T; 3.72; 100; 9.5): correct. Charts checked (6.2 -> 620, 27.5 -> 2.75, 8.1 -> 81). No CCSS gaps listed. No fractions.
+
+## G4_Multiply_up_to_4digit_by_1digit
+- [repeat] exit[0] 2,420 × 4 (same as We Do 1) -> 1,430 × 6 = 8,580; exit[1] estimate and multiply 3,504 × 5 (same as I Do 3) -> 2,607 × 4 (about 10,400; 10,428); notes (with tools) and guide exits updated
+- [repeat] warm4 box 2 243 × 3 was the same item as check A -> 56 × 3 = 168 (also fixes practice level)
+- [practice-level] warm4 box 2: 243 × 3 (G4 3-digit × 1-digit) -> 56 × 3 (G3); box 4: 4,526 + 2,318 (G4 4-digit) -> 526 + 318 = 844 (G3); strand list and warm tier2 updated
+- [wording-sped-ell] youdo[5] "How many people come in all?" -> "Find how many people come in all."; youdo[6] "How much change does it get?" -> "Find the change."
+- [work-area] youdo[5] stadium 2,214 × 4 word problem had no working space -> multistep=True (grid)
+- [tools] pvchart digits were given as lists ([0, 0, 1, 0, 0], [0, 4, 2, 3, 2], [0, 6, 6, 3, 9]; TOOLS_SPEC wants a string or number) -> 100, 4232, 6639
+- [support] support cards on 20 problems + 4 warm4_guides (array 8 x 6, 56 × 3 area/array, pvchart 34,605, column 526 + 318); each column-multiplication card lists this problem's column products (e.g. 20 ones, 0 tens, 25 hundreds, 15 thousands) and the exchanges; tools preloaded (column a × b, pvchart with the product, bar models for the word problems)
+- answers recomputed (729; 1; 800; 8,464; 6,342; 17,520; 9,680; 6,639; False 5,728; 20,772; 9,378; 7,510; 10,000; 5,232; 24,792; 8,856; QR 1,205; False 0; 8,580; 10,428): correct. CCSS NBT Q8 (5,193 × 4, 872 × 6 in columns) present. No fractions.
+
+## G4_Number_line_to_1000000
+- [repeat] exit[0] "A line from 0 to 100,000 has 10 intervals" (each interval 10,000: same line and question as You Do 1; also no command verb) -> "Find the value of each interval." on a 0 to 80,000 line with 4 intervals (20,000); note, tools and guide exits updated
+- [wording-sped-ell] 6 prompts "What number is at the arrow?" -> "Write the number at the arrow."; wedo[3] "What is the midpoint ...? Circle it." -> "Circle the midpoint of 400,000 and 500,000."
+- [teacher-notes] check A / C and youdo[1] watch responses "Count the zeros" (trick) -> "÷ 10 moves each digit 1 place right" / "Each interval is worth 100,000. 4 of them?"
+- [support] support cards on 20 problems + 4 warm4_guides (array 9 x 7, pvchart / number line 83,950 + 100, number line 600 + 350, equal groups 36 ÷ 4); each number-line card uses the problem's own ends, number of intervals, interval value and arrow; tools preloaded (numberline from/to/step with the arrow marked)
+- [practice-level] warm-up already G3 level (9 × 7, 600 + 350, 36 ÷ 4; box 2 is place value): no change
+- answers recomputed (10,000; 5,000; 100,000; 100,000; 20,000 / 260,000; 2,000 / 64,000; 250: 4,250 4,500 4,750; about 35,000; False 600,000; 450,000; 10,000 / 70,000; 400,000; 530,000 / 570,000; 250,000 / 750,000; arrow at 550,000; 280,000; False 1,500; 100,000; 20,000; 53,000): correct. Line pictures checked (interval counts and arrow positions match). No CCSS gaps listed. No fractions.

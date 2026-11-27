@@ -56,3 +56,13 @@
 - [wording-sped-ell] We Do 4 "Is Tiny right?" had no command verb -> "Is Tiny right? Circle Yes or No."
 - answers recomputed (8/20; 3; yes; all 14 comparisons; Esther; 3/18 &lt; 7/10): correct. All fractions on sheet and slides stacked (checked pages). Notes and tools already complete; no CCSS gaps listed.
 - [support] support cards on 20 problems + 4 warm4_guides (set as each box's guide); tools preloaded (fraction lines with the problem's denominators and marks, fraction bars, number lines, bar model for "3 times as many")
+
+## G4_Compare_and_order_fractions_greater_than_1
+- [repeat] warm4 box 2 "2/3 ○ 2/5" (comparing fractions = today's skill / last lesson, 4.NF.A.2) -> length "1 m = ___ cm" (100)
+- [practice-level] warm4 box 3: QR 3.40 + QR 2.35 (decimal addition) -> time "Find how many minutes from 2:15 to 2:50." (35, G3 elapsed time)
+- [practice-level] warm4 box 4: 5,876 + 2,349 (4-digit) -> 576 + 249 = 825; warm guide strands and Rotate line updated
+- [omission] no problem had a Tools row (no tools= in any note) -> tools added to all 20 problems (fraction lines with the problem's denominators and marks, mixed-number tool, multiplication chart)
+- [picture-mismatch] I Do 3 and You Do 5 / 6 order mixed numbers (1 7/8, 1 1/3, 2 1/2 ...) but the write-in row had only stacked fraction boxes (no box for the whole) -> order rows for sets with mixed numbers now have a whole-number box before each stacked box
+- [layout-pages] side effect: the taller I Do 3 row pushes one more item to Extra Practice, and the renderer then leaves out We Do 4 (Sara, 12/8 vs 12/5) of the 2-page Extra Practice by design (extra We Do dropped first); it stays on the slides -> not fixed (would need the fraction-only boxes back)
+- answers recomputed (14/10; 2; all comparisons; orders 15/6, 7/3, 1 1/3, 5/6 and 1 3/8, 3/2, 9/4, 2 1/2; Mona, Omar): correct.
+- [support] support cards on 20 problems + 4 warm4_guides (set as each box's guide); tools preloaded

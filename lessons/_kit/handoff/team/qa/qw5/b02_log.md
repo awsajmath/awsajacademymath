@@ -65,3 +65,17 @@
 - [tools] no problem had tools -> preloaded short division / equal groups (with remainder) / bar model / hundred square tools on all 20 problems
 - [support] support cards on 20 problems + 4 warm4_guides with tools
 - answers recomputed (3 r 1; True; 5; 5 r 2; 1,563 r 1; No 925 r 3; 785 r 2; 1,623 r 5; 6, 3, 8; 32; 6 r 3; 1,315 r 2; 1,172 r 2; 926 r 7; B; 4,326, 6,781, 3,551; 1,080 r 5; 303/310/317/324; 2,101 r 3; No): correct. No CCSS gaps listed. Note: an unused old `warm` literal with ¢ coins stays in the def but is overwritten by the QR warm4 (never shown).
+
+## G4_Draw_line_graphs
+- [repeat] exit 1 "data 30, 55, 70, 100: best scale" (10s) repeated I Do 2 and We Do 2 (both 10s) -> "data 4, 7, 9, 12" (1s); note, tools, guide exits updated
+- [practice-level] warm4 box 4: round 73,499 to the nearest 10,000 (G4) -> round 734 to the nearest 10 = 730
+- [tools] check C, You Do 2, We Do 4, exit tools added (data table with the biscuit row, coordinate grids with the points to plot)
+- [support] support cards on 19 problems + 4 warm4_guides with tools; tools preloaded (coordinate grid points, data tables, number lines in the scale)
+- answers recomputed (20, 25; (3, 4); 51; horse points; 10s; day points; 10s; No; F F T; plant points; horizontal; 60, 80; temperatures; 100s; 30; water graph; 40, 30, 20, hour 5; 1s; car points): correct. CCSS 5.G.A.2 table-to-graph with axis titles present (We Do 1, You Do ★★★). Tiny's 51 graph is small in its half cell (WARN only).
+
+## G4_Draw_lines_and_angles_accurately
+- [repeat] exit 1 "Use a protractor. Draw a 65° angle" was the same as You Do ★★ (65°, the CCSS item) -> exit draws 75°; exit 2 "130°: acute or obtuse" repeated We Do 4 (130°) -> 110°; notes, tools, guide exits updated
+- [practice-level] warm4 box 3: 0.6 + 0.25 (G4 decimals) -> perimeter of a 5 cm square = 20; box 4: 3,456 + 2,875 (G4) -> 456 + 287 = 743; strands and warm tier2 note updated
+- [tools] check C ruler preloaded to the 6 cm line; exit tools added
+- [support] support cards on 20 problems + 4 warm4_guides with tools; tools preloaded with each angle
+- answers recomputed / pictures checked (bigger; 50°; 6 cm; 50° dot at 50 on the scale from the line; Tiny's arm at 150°; Omar's dot at 160°; T F T; acute; obtuse): correct. CCSS "Use a protractor. Draw a 65° angle" present (You Do ★★).
