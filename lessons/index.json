@@ -3892,6 +3892,17 @@
    "ccss": "3.NF.A.2, 4.NF.C.6"
   },
   {
+   "id": "G3_Tenths_on_a_place_value_chart",
+   "grade": "G3",
+   "title": "Tenths on a place value chart",
+   "path": "lessons/g3-tenths-on-a-place-value-chart/",
+   "sheet": "lessons/g3-tenths-on-a-place-value-chart/sheet.pdf",
+   "extra": "lessons/g3-tenths-on-a-place-value-chart/extra.pdf",
+   "slides": 22,
+   "wrm": "WRM Year 4 · Spring Block 4 · Step 3",
+   "ccss": "4.NF.C.6, 4.NBT.A.1"
+  },
+  {
    "id": "G3_The_3_6_and_9_times_tables",
    "grade": "G3",
    "title": "The 3, 6 and 9 times-tables",
@@ -3922,6 +3933,17 @@
    "slides": 23,
    "wrm": "WRM Year 4 · Summer Block 6 · Step 4",
    "ccss": "4.G.A.1, 5.G.A.1"
+  },
+  {
+   "id": "G3_Triangles",
+   "grade": "G3",
+   "title": "Triangles",
+   "path": "lessons/g3-triangles/",
+   "sheet": "lessons/g3-triangles/sheet.pdf",
+   "extra": "lessons/g3-triangles/extra.pdf",
+   "slides": 20,
+   "wrm": "WRM Year 4 · Summer Block 4 · Step 4",
+   "ccss": "3.G.A.1"
   },
   {
    "id": "G3_Understand_improper_fractions",
@@ -3965,6 +3987,17 @@
    "ccss": "3.OA.B.5, 4.OA.B.4"
   },
   {
+   "id": "G3_What_is_area",
+   "grade": "G3",
+   "title": "What is area?",
+   "path": "lessons/g3-what-is-area/",
+   "sheet": "lessons/g3-what-is-area/sheet.pdf",
+   "extra": "lessons/g3-what-is-area/extra.pdf",
+   "slides": 22,
+   "wrm": "WRM Year 4 · Autumn Block 3 · Step 1",
+   "ccss": "3.MD.C.5"
+  },
+  {
    "id": "G3_Write_money_using_decimals",
    "grade": "G3",
    "title": "Write money using decimals",
@@ -3981,10 +4014,21 @@
    "title": "10 / 100 / 1,000 / 10,000 / 100,000 more or less",
    "path": "lessons/g4-10-100-1000-10000-100000-more-or-less/",
    "sheet": "lessons/g4-10-100-1000-10000-100000-more-or-less/sheet.pdf",
-   "extra": null,
-   "slides": 16,
+   "extra": "lessons/g4-10-100-1000-10000-100000-more-or-less/extra.pdf",
+   "slides": 19,
    "wrm": "WRM Year 5 · Autumn Block 1 · Step 7",
    "ccss": "4.NBT.A.1"
+  },
+  {
+   "id": "G4_Add_and_subtract_decimals_across_1",
+   "grade": "G4",
+   "title": "Add and subtract decimals across 1",
+   "path": "lessons/g4-add-and-subtract-decimals-across-1/",
+   "sheet": "lessons/g4-add-and-subtract-decimals-across-1/sheet.pdf",
+   "extra": "lessons/g4-add-and-subtract-decimals-across-1/extra.pdf",
+   "slides": 21,
+   "wrm": "WRM Year 5 · Summer Block 3 · Step 3",
+   "ccss": "4.NBT.B.4, 5.NBT.B.7"
   },
   {
    "id": "G4_Add_subtract_fractions_same_denominator",
@@ -4003,9 +4047,64 @@
    "path": "lessons/g4-add-decimals-with-different-numbers-of-decimal-places/",
    "sheet": "lessons/g4-add-decimals-with-different-numbers-of-decimal-places/sheet.pdf",
    "extra": "lessons/g4-add-decimals-with-different-numbers-of-decimal-places/extra.pdf",
-   "slides": 21,
+   "slides": 20,
    "wrm": "WRM Year 5 · Summer Block 3 · Step 6",
    "ccss": "4.NBT.B.4, 5.NBT.B.7"
+  },
+  {
+   "id": "G4_Add_decimals_with_the_same_number_of_decimal_places",
+   "grade": "G4",
+   "title": "Add decimals with the same number of decimal places",
+   "path": "lessons/g4-add-decimals-with-the-same-number-of-decimal-places/",
+   "sheet": "lessons/g4-add-decimals-with-the-same-number-of-decimal-places/sheet.pdf",
+   "extra": "lessons/g4-add-decimals-with-the-same-number-of-decimal-places/extra.pdf",
+   "slides": 21,
+   "wrm": "WRM Year 5 · Summer Block 3 · Step 4",
+   "ccss": "4.NBT.B.4, 5.NBT.B.7"
+  },
+  {
+   "id": "G4_Add_fractions_within_1",
+   "grade": "G4",
+   "title": "Add fractions within 1",
+   "path": "lessons/g4-add-fractions-within-1/",
+   "sheet": "lessons/g4-add-fractions-within-1/sheet.pdf",
+   "extra": "lessons/g4-add-fractions-within-1/extra.pdf",
+   "slides": 21,
+   "wrm": "WRM Year 5 · Autumn Block 4 · Step 10",
+   "ccss": "4.NF.B.3"
+  },
+  {
+   "id": "G4_Add_tenths_and_hundredths",
+   "grade": "G4",
+   "title": "Add tenths and hundredths (rename tenths as hundredths)",
+   "path": "lessons/g4-add-tenths-and-hundredths-rename-tenths-as-hundredths/",
+   "sheet": "lessons/g4-add-tenths-and-hundredths-rename-tenths-as-hundredths/sheet.pdf",
+   "extra": "lessons/g4-add-tenths-and-hundredths-rename-tenths-as-hundredths/extra.pdf",
+   "slides": 20,
+   "wrm": "Custom CCSS lesson · #28",
+   "ccss": "4.NF.C.5"
+  },
+  {
+   "id": "G4_Add_to_a_mixed_number",
+   "grade": "G4",
+   "title": "Add to a mixed number",
+   "path": "lessons/g4-add-to-a-mixed-number/",
+   "sheet": "lessons/g4-add-to-a-mixed-number/sheet.pdf",
+   "extra": "lessons/g4-add-to-a-mixed-number/extra.pdf",
+   "slides": 23,
+   "wrm": "WRM Year 5 · Autumn Block 4 · Step 12",
+   "ccss": "4.NF.B.3"
+  },
+  {
+   "id": "G4_Add_two_mixed_numbers",
+   "grade": "G4",
+   "title": "Add two mixed numbers",
+   "path": "lessons/g4-add-two-mixed-numbers/",
+   "sheet": "lessons/g4-add-two-mixed-numbers/sheet.pdf",
+   "extra": "lessons/g4-add-two-mixed-numbers/extra.pdf",
+   "slides": 21,
+   "wrm": "WRM Year 5 · Autumn Block 4 · Step 13",
+   "ccss": "4.NF.B.3"
   },
   {
    "id": "G4_Add_whole_numbers_more_than_four_digits",
@@ -4019,6 +4118,28 @@
    "ccss": "4.NBT.B.4"
   },
   {
+   "id": "G4_Angles_are_additive",
+   "grade": "G4",
+   "title": "Angles are additive: find an unknown angle in a decomposed angle",
+   "path": "lessons/g4-angles-are-additive-find-an-unknown-angle-in-a-decomposed-angle/",
+   "sheet": "lessons/g4-angles-are-additive-find-an-unknown-angle-in-a-decomposed-angle/sheet.pdf",
+   "extra": null,
+   "slides": 16,
+   "wrm": "Custom CCSS lesson · #45",
+   "ccss": "4.MD.C.7"
+  },
+  {
+   "id": "G4_Area_of_compound_shapes",
+   "grade": "G4",
+   "title": "Area of compound shapes",
+   "path": "lessons/g4-area-of-compound-shapes/",
+   "sheet": "lessons/g4-area-of-compound-shapes/sheet.pdf",
+   "extra": "lessons/g4-area-of-compound-shapes/extra.pdf",
+   "slides": 22,
+   "wrm": "WRM Year 5 · Spring Block 4 · Step 5",
+   "ccss": ""
+  },
+  {
    "id": "G4_Calculate_angles_around_a_point",
    "grade": "G4",
    "title": "Calculate angles around a point",
@@ -4028,6 +4149,17 @@
    "slides": 18,
    "wrm": "WRM Year 5 · Summer Block 1 · Step 6",
    "ccss": "4.MD.C.7"
+  },
+  {
+   "id": "G4_Classify_angles",
+   "grade": "G4",
+   "title": "Classify angles",
+   "path": "lessons/g4-classify-angles/",
+   "sheet": "lessons/g4-classify-angles/sheet.pdf",
+   "extra": "lessons/g4-classify-angles/extra.pdf",
+   "slides": 18,
+   "wrm": "WRM Year 5 · Summer Block 1 · Step 2",
+   "ccss": "4.G.A.1"
   },
   {
    "id": "G4_Common_factors",
@@ -4062,6 +4194,17 @@
    "ccss": "4.NF.A.2"
   },
   {
+   "id": "G4_Compare_and_order_negative_numbers",
+   "grade": "G4",
+   "title": "Compare and order negative numbers",
+   "path": "lessons/g4-compare-and-order-negative-numbers/",
+   "sheet": "lessons/g4-compare-and-order-negative-numbers/sheet.pdf",
+   "extra": "lessons/g4-compare-and-order-negative-numbers/extra.pdf",
+   "slides": 19,
+   "wrm": "WRM Year 5 · Summer Block 4 · Step 4",
+   "ccss": ""
+  },
+  {
    "id": "G4_Compare_and_order_numbers_to_1000000",
    "grade": "G4",
    "title": "Compare and order numbers to 1,000,000",
@@ -4078,8 +4221,8 @@
    "title": "Compare and order numbers to 100,000",
    "path": "lessons/g4-compare-and-order-numbers-to-100000/",
    "sheet": "lessons/g4-compare-and-order-numbers-to-100000/sheet.pdf",
-   "extra": null,
-   "slides": 16,
+   "extra": "lessons/g4-compare-and-order-numbers-to-100000/extra.pdf",
+   "slides": 20,
    "wrm": "WRM Year 5 · Autumn Block 1 · Step 10",
    "ccss": "4.NBT.A.2"
   },
