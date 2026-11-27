@@ -16,8 +16,8 @@ def drawn(name=None):
     return frame(f'I drew a {nm}. It has {BOX} sides.')
 
 
-SQ = dict(cols=10, rows=7, cell=30, minh=46)
-WIDE = dict(cols=20, rows=8, cell=30, minh=58)
+SQ = dict(cols=10, rows=6, cell=30, minh=30)
+WIDE = dict(cols=20, rows=6, cell=30, minh=40)
 
 L = dict(
     id="G1_Draw_2D_shapes", warm_h=30, check_h=46,
@@ -94,7 +94,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> start on a dot or corner, draw straight along the grid, count each side as you draw, stop at the right number and join back to the start.</div>
 <h4>Key model</h4><p>Squared or dotty paper and a ruler: count each side as you draw it.</p>
 <h4>Avoid</h4><p>Accepting a shape by its name only. Always count the sides and check they are straight. Tilted shapes are fine.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Review only: subtract facts, tens to 100, a take-away story, order numbers.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Review only: subtract facts (fluency), time (last month), length (last week), order numbers (last term).</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Name a shape: a turned square is still a square.</li><li>Count sides: a hexagon has 6.</li><li>Count vertices: a triangle has 3.</li></ul>
 <div class="dnm"><b>Gate:</b> if counting sides and vertices is not secure, stay there. Run the WR TA pre-teach: hold up a hexagon, “6 vertices and 6 sides”.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>side</b> = one straight edge</li><li><b>vertex</b> = where two sides meet</li><li><b>straight</b> = no bends</li></ul>
@@ -186,11 +186,105 @@ for p, g in zip(L["exit"], [
 # ---------- Spaced warm-up: 4 boxes, 1-2 easier, 3-4 harder (Tim, 24 Nov). Never today's skill.
 L["warm4"] = [
     dict(q='<p class="big">10 − 3 =</p>', a="7", slide="10 − 3 = ___", strand="Subtract", when="fluency", calc=True),
-    dict(q=f'Complete.<p class="frame">30 + {BOX} = 100</p>', a="70",
-         slide="30 + ___ = 100", strand="Add", when="last month", calc=False),
-    dict(q=f'There are 48 dates. 6 are eaten. How many are left?<p class="frame">{BOX} dates</p>', a="42 dates",
-         slide="There are 48 dates. 6 are eaten. How many are left?", strand="Subtract", when="last week", calc=False),
+    dict(q=f'Write the time.<p class="frame">1 hour after 5 o’clock is {SBOX} o’clock.</p>', a="6 o’clock",
+         slide="1 hour after 5 o’clock is ___ o’clock.", strand="Time", when="last month", calc=False),
+    dict(q=f'Ali is taller than Omar. Omar is taller than Sara. Circle the <b>shortest</b>.{choices(["Ali", "Omar", "Sara"])}', a="Sara",
+         slide="Ali is taller than Omar. Omar is taller than Sara. Who is the shortest?", strand="Length", when="last week", calc=False),
     dict(q=f'Order from smallest to greatest.<div class="vis">{svg.digit_cards([41, 14, 40], w=64, h=52).replace('fill="white"', 'fill="#fff3c4"')}</div><p class="frame">{BOX} {BOX} {BOX}</p>', a="14, 40, 41",
-         slide="Order from smallest to greatest: 41, 14, 40", strand="Compare", when="last term", calc=False),
+         slide="Order from smallest to greatest: 41, 14, 40", strand="Place value", when="last term", calc=False),
 ]
 L["student_intro"] = "In this lesson we will draw 2D shapes with straight sides."
+
+# 26 Nov (Tim): tools pre-loaded with each problem's shape, a visual / concrete support card on every problem, and
+# teacher wording + tools for each warm-up box.
+SH = lambda *names, show=("sides", "vertices"), **k: {"k": "shapes2d", "shapes": list(names), "show": list(show), **k}
+GR = lambda c=10, r=6: {"k": "grid", "cols": c, "rows": r}
+DT = {"k": "dots"}
+
+
+def S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return _gd(support=d)
+
+
+def DRAW(name, n, paper=GR(), extra=None):
+    """support card for drawing a shape with n straight sides."""
+    return S([f"Make the {name} on a geoboard with an elastic band.", f"Touch and count each side: 1 to {n}.", f"Put a counter on each vertex: {n}."],
+             ["Draw it on squared or dotty paper, dot to dot.", "Make a tick on each side as you count.", "Check: is it joined back to the start?"],
+             f"“A {name} has {n} straight sides and {n} vertices. We count them to check.”", [SH(name), paper] + (extra or []))
+
+
+TOOLS = {
+    "prereq": [[SH({"name": "square", "rotate": 30})], [SH("hexagon")], [SH("triangle")]],
+    "ido": [[GR(), SH("rectangle")], [DT, SH("triangle", "right triangle")]],
+    "wedo": [[GR(), SH("hexagon", {"name": "hexagon", "regular": False})], [SH("triangle")], [DT, SH("kite", "trapezoid")], [SH("triangle", "pentagon")]],
+    "youdo": [[GR(), SH("square")], [GR(), SH("rectangle")], [DT, SH("isosceles triangle")], [GR(), SH("square")], [DT, SH("hexagon", {"name": "hexagon", "regular": False})],
+              [SH("triangle")], [GR(20, 6), SH("octagon")], [DT, SH("rectangle", "triangle", "square")]],
+    "exit": [[GR(), SH("pentagon")], [DT, SH("rectangle")]],
+}
+SUP = {
+    "prereq": [
+        S(["Hold a square tile. Turn it.", "Count the sides: still 4, all the same length."], ["Draw a square. Draw it again, tilted.", "Count the sides of both."],
+          "“Turning a shape does not change it. It is still a square.”", [SH({"name": "square", "rotate": 30})]),
+        S(["Hold a hexagon pattern block.", "Put a finger on one side. Count each side round to the start: 6."], ["Make a tick on each side of the picture.", "Count the ticks."],
+          "“Start at one side, go round, stop at the start.”", [SH("hexagon"), {"k": "patternblocks", "pieces": ["hexagon"]}]),
+        S(["Hold a triangle tile.", "Put a counter on each corner: 3."], ["Draw a dot on each vertex of the picture.", "Count the dots."],
+          "“A vertex is where 2 sides meet.”", [SH("triangle")]),
+    ],
+    "ido": [DRAW("rectangle", 4), DRAW("triangle", 3, DT)],
+    "wedo": [
+        DRAW("hexagon", 6),
+        S(["Lay a ruler along each side of Tiny's shape.", "The ruler does not touch all the side: it bends."], ["Trace the sides with a finger: curved.", "Draw a real triangle beside it with a ruler."],
+          "“A triangle has 3 straight sides. Curved sides do not count.”", [SH("triangle")]),
+        S(["Put 4 counters on dots, not in a box shape.", "Join them with an elastic band on a geoboard.", "Count: 4 sides, 4 vertices."],
+          ["Draw 4 dots, then join them.", "Check: are the sides equal? Square corners? If not, it is not a square or a rectangle."],
+          "“4 vertices means 4 sides. Many shapes have 4 sides.”", [DT, SH("kite", "trapezoid")]),
+        S(["Cover part of a pentagon tile with paper.", "Count the sides you can see: 4.", "Take the paper off: 5 sides."], ["Tick each side you can see in the picture.", "Count the ticks: 4. A triangle has only 3."],
+          "“It has at least 4 sides, so it can not be a triangle.”", [SH("triangle", "pentagon")]),
+    ],
+    "youdo": [
+        DRAW("square", 4),
+        S(["Lay 6 cubes in a row for a long side, 2 cubes for a short side.", "Make the rectangle with cubes."], ["On squared paper, count 6 squares along, 2 squares down.", "Draw the 4 sides along the grid lines."],
+          "“The long sides are the same. The short sides are the same.”", [GR(), SH("rectangle")]),
+        DRAW("triangle", 3, DT),
+        S(["Make a small square and a big square on a geoboard.", "Count the sides of each: 4."], ["Draw a 2 by 2 square and a 4 by 4 square.", "Count the squares on each side: all the same."],
+          "“A square can be big or small. It always has 4 equal sides.”", [GR(), SH("square")]),
+        DRAW("hexagon", 6, DT),
+        S(["Make Sam's shape on a geoboard.", "Count the sides with a finger: 4."], ["Tick each side in the picture.", "Count the ticks: 4, not 3."],
+          "“It looks pointed, but it has 4 sides. A triangle has 3.”", [SH("triangle")]),
+        DRAW("octagon", 8, GR(20, 6)),
+        S(["Put a rectangle tile in the middle of the table.", "Put a triangle above it, a square below it."], ["Draw the rectangle first, in the middle.", "Then draw above, then below."],
+          "“Above is higher. Below is lower.”", [DT, {"k": "position"}]),
+    ],
+    "exit": [DRAW("pentagon", 5),
+             S(["Make a rectangle on a geoboard.", "Make the same one on a second geoboard."], ["Draw a 3 by 2 rectangle.", "Draw a 3 by 2 rectangle again."],
+               "“We can draw the same shape again.”", [DT, SH("rectangle")])],
+}
+for sec in SUP:
+    assert len(SUP[sec]) == len(L[sec]) == len(TOOLS[sec]), sec
+    for p, t, c in zip(L[sec], TOOLS[sec], SUP[sec]): p["guide"] = _gd(tools=t) + p["guide"] + c
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we take 3 from 10.", steps=["Start at 10.", "Count back 3: 9, 8, 7.", "Write 7."], point="10 take away 3 is 7, because 7 and 3 make 10.",
+        ell="Frame: “10 − 3 = 7.”", tier2="Show 10 fingers; fold down 3.", watch="Writing 8. Response: “Say the numbers you jump to.”", tools=[{"k": "tenframe", "count": 10}],
+        support=dict(concrete=["Fill a ten frame with 10 counters.", "Take away 3.", "Count what is left: 7."], visual=["Draw 10 dots. Cross out 3.", "Count the rest."],
+                     say="“7 and 3 make 10, so 10 take away 3 is 7.”", tools=[{"k": "tenframe", "count": 10}, {"k": "numberline", "from": 0, "to": 10, "jumps": [[10, 7, "−3"]]}])),
+    _gd(intro="In this box we find the time 1 hour later.", steps=["Show 5 o'clock.", "Move the short hand to the next number.", "6 o'clock."], point="1 hour later the short hand moves to the next number; the long hand goes all the way round.",
+        ell="Frame: “1 hour after 5 o'clock is 6 o'clock.”", tier2="Use a geared clock.", watch="Writing 4 o'clock. Response: “After means later.”", tools=[{"k": "clock", "time": "5:00", "to": "6:00"}],
+        support=dict(concrete=["Set a geared clock to 5 o'clock.", "Turn the long hand all the way round once.", "Read the short hand: 6."], visual=["Draw a time line: 5 o'clock, then 6 o'clock.", "Draw 1 jump: 1 hour."],
+                     say="“The long hand goes round once in 1 hour.”", tools=[{"k": "clock", "time": "5:00", "to": "6:00"}])),
+    _gd(intro="In this box we find the shortest child.", steps=["Ali is taller than Omar.", "Omar is taller than Sara.", "Sara is the shortest."], point="Put them in order: Ali, Omar, Sara. The last one is the shortest.",
+        ell="Frame: “___ is the shortest.”", tier2="Act it out with 3 cube towers.", watch="Circling Ali (the first name). Response: “Who is taller than nobody?”",
+        tools=[{"k": "unitmeasure", "mode": "height", "items": [{"name": "Ali", "len": 9}, {"name": "Omar", "len": 7}, {"name": "Sara", "len": 5}], "unit": "cubes"}],
+        support=dict(concrete=["Build 3 cube towers: Ali 9, Omar 7, Sara 5.", "Line them up from the floor.", "Point to the shortest."], visual=["Draw 3 bars, tall to short.", "Label Ali, Omar, Sara."],
+                     say="“Omar is shorter than Ali. Sara is shorter than Omar. So Sara is the shortest.”",
+                     tools=[{"k": "unitmeasure", "mode": "height", "items": [{"name": "Ali", "len": 9}, {"name": "Omar", "len": 7}, {"name": "Sara", "len": 5}], "unit": "cubes"}])),
+    _gd(intro="In this box we order 3 numbers.", steps=["Look at the tens.", "14 has 1 ten: smallest.", "40 and 41: 4 tens. 40 has 0 ones."], point="Compare the tens first, then the ones.",
+        ell="Frame: “___ is smallest.”", tier2="Build each number with rods and cubes.", watch="Putting 40 before 14 (reading digits). Response: “How many tens?”",
+        tools=[{"k": "numberline", "from": 10, "to": 45, "step": 5, "marks": [14, 40, 41]}],
+        support=dict(concrete=["Build 41, 14 and 40 with ten rods and cubes.", "Count the rods: 4, 1, 4.", "14 has the fewest tens. 40 has fewer ones than 41."],
+                     visual=["Mark 14, 40, 41 on a number line.", "Read them from left to right."], say="“Fewer tens means smaller.”",
+                     tools=[{"k": "bundles", "tens": 4, "ones": 1}, {"k": "numberline", "from": 10, "to": 45, "step": 5, "marks": [14, 40, 41]}])),
+]
+for w, g in zip(L["warm4"], L["warm4_guides"]): w["guide"] = g

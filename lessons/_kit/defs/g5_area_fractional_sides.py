@@ -23,7 +23,7 @@ L = dict(
     warm4=[
         dict(q='<p class="big">8 × 6 =</p>', a="48", slide="8 × 6 = ___", strand="Multiply", when="fluency", calc=True),
         dict(q=f'<p class="big">5/6 − 2/6 = {BOX}</p>', a="3/6", slide="5/6 − 2/6 = ___", strand="Fractions", when="last month", calc=False),
-        dict(q='<p class="big">0.6 × 4 =</p>', a="2.4", slide="0.6 × 4 = ___", strand="Decimals", when="last term", calc=True),
+        dict(q='<p class="big">4,206 − 1,358 =</p>', a="2,848", slide="4,206 − 1,358 = ___", strand="Subtract", when="last term", calc=True),
         dict(q='<p class="big">(5 + 3) × 2 =</p>', a="16", slide="(5 + 3) × 2 = ___", strand="Expressions", when="last month", calc=True),
     ],
     prereq=[
@@ -88,7 +88,7 @@ L["guide"] = guide(
     dnm="the denominator of the area is the number of small parts in 1 unit square; the numerator is the number of shaded parts.",
     model="One unit square cut into columns (the length's denominator) and rows (the width's denominator), the rectangle shaded from the bottom left.",
     avoid="Adding the sides (that is part of the perimeter). Say: “Area: multiply.”",
-    strands=["multiply facts", "subtract fractions", "decimals", "expressions"],
+    strands=["multiply facts", "subtract fractions", "subtract", "expressions"],
     checks=["Area of a 4 cm by 3 cm rectangle: 12 cm².", "1/2 × 1/3 = 1/6.", "3/4 × 2/5 = 6/20."],
     gate="if students add the sides for area, practice whole number areas on grid paper first.",
     vocab=[("area", "the space inside, in square units"), ("unit square", "a square with sides of 1 unit"), ("side length", "how long one side is")],
@@ -106,7 +106,7 @@ L["guide"] = guide(
     stems="“The area is ___ × ___ = ___ square units.” “There are ___ parts in 1 unit square. ___ are shaded.”",
     support="Unit squares cut into columns and rows, grid paper, and colored pencils.",
 )
-L["warm_guide"] = warm_guide(["multiply facts", "subtract fractions", "decimals", "expressions"], "Give a multiplication chart for box 1 and fraction bars for box 2.")
+L["warm_guide"] = warm_guide(["multiply facts", "subtract fractions", "subtract", "expressions"], "Give a multiplication chart for box 1 and fraction bars for box 2.")
 L["learn_guide"] = learn_guide(
     intro="In this lesson we will find the area of a rectangle with fraction sides.",
     point="Area = length × width, also for fractions. Check by counting the parts of 1 unit square.",
@@ -147,7 +147,7 @@ finish(L, {
           "Pre-teach “tile” and “m²” (square meters).", "Draw a unit square: 4 columns, 2 rows, shade 3.", "Writing 5/4 (adding the sides). Response: “Area: multiply.”",
           tools=[AR(4, 2, 3)]),
         N("We find the shaded area: 1 1/4 by 1/2.", "Name the parts by ONE unit square (8 parts), not the whole picture; 5 are shaded.", ["1 unit square: 4 × 2 = 8 parts.", "Shaded: 5.", "Write 5/8."],
-          "Frame: “1 unit square has ___ parts.”", "Outline 1 unit square in color.", "Writing 5/16. Response: “Count the parts in ONE unit square.”", tools=[AR(5, 1, 5)]),
+          "Frame: “1 unit square has ___ parts.”", "Outline 1 unit square in color.", "Writing 5/16. Response: “Count the parts in ONE unit square.”", tools=[FB(8, 5), GR(8, 2)]),
     ],
     "youdo": [
         N("We find the shaded area: 1/2 by 1/4.", "★ 2 × 4 = 8 equal parts; 1 is shaded.", ["Parts: 2 × 4 = 8.", "Shaded: 1.", "Write 1/8."],
@@ -178,3 +178,87 @@ finish(L, {
           "Read the problem aloud once.", "Allow a blank unit square to draw.", "Writing 4/7. Response: “Area: multiply the numerators and the denominators.” Note who adds the sides.", reveals="Finds the area without a picture."),
     ],
 })
+
+
+# ---- 27 Nov (QA qw7): Visual / concrete support card on every problem, warm-up wording and tools (pre-loaded)
+def _sup(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _as(n1, d1, n2, d2, unit="unit"):
+    """support for n1/d1 × n2/d2: fold a paper unit square into d1 columns and d2 rows, shade n1 columns by n2 rows."""
+    P, S = d1 * d2, n1 * n2
+    return _sup([f"Fold a paper 1 {unit} square into {d1} columns, then {d2} rows.", f"Unfold it: {d1} × {d2} = {P} equal parts.",
+                 f"Color {n1} columns by {n2} rows: {n1} × {n2} = {S} parts. Area {S}/{P}."],
+                [f"Draw a square. Cut it into {d1} columns and {d2} rows.", f"Shade a rectangle {n1} columns wide and {n2} rows high.", f"Count the shaded parts: {S} of {P}."],
+                f"“The {P} parts fill 1 square {unit}. {S} of them are inside the rectangle.”",
+                [AR(d1, d2, S), FB(P, S)])
+
+
+def _add_support(L, sup):
+    for sec, lst in sup.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, s_ in zip(L[sec], lst):
+            p["guide"] = p.get("guide", "") + _gd(support=s_)
+
+
+_add_support(L, {
+    "prereq": [
+        _sup(["Cover a 4 cm by 3 cm rectangle with 1 cm squares.", "Count: 3 rows of 4 = 12."], ["Draw it on grid paper.", "4, 8, 12."],
+             "“Area counts the squares inside.”", [GR(4, 3), {"k": "array", "rows": 3, "cols": 4, "showTotal": True}]),
+        _as(1, 2, 1, 3), _as(3, 4, 2, 5),
+    ],
+    "ido": [
+        _as(1, 2, 1, 3), _as(3, 4, 2, 3),
+        _sup(["Put 2 paper unit squares side by side. Fold each into 2 columns and 3 rows: 6 parts in 1 square.", "Color 3 columns (1 1/2) by 2 rows (2/3).", "6 parts are colored: 6 sixths = 1."],
+             ["Draw 2 unit squares, each cut into 2 columns and 3 rows.", "Shade 3 columns by 2 rows: 6 parts.", "6/6 = 1 square unit."],
+             "“We name the parts by ONE unit square: sixths.”", [AR(3, 2, 6), FB(6, 6)]),
+    ],
+    "wedo": [
+        _as(2, 3, 1, 2), _as(3, 5, 1, 2), _as(3, 4, 1, 2, "m"),
+        _sup(["Put 2 paper unit squares side by side. Fold each into 4 columns and 2 rows: 8 parts in 1 square.", "Color 5 columns (1 1/4) by 1 row (1/2): 5 parts.", "Area 5/8."],
+             ["Draw 2 unit squares cut into 4 columns and 2 rows.", "Shade 5 columns by 1 row.", "5 of the 8 parts in 1 square: 5/8."],
+             "“The parts are eighths of ONE unit square.”", [FB(8, 5), GR(8, 2)]),
+    ],
+    "youdo": [
+        _as(1, 2, 1, 4), _as(2, 3, 1, 3), _as(3, 4, 1, 2), _as(2, 5, 1, 2, "m"), _as(3, 4, 3, 4, "ft"), _as(4, 5, 2, 3),
+        _sup(["Put 2 paper 1 m squares side by side. Fold each into 2 columns and 2 rows: 4 parts in 1 square.", "Color 3 columns (1 1/2 m) by 1 row (1/2 m): 3 parts.", "Area 3/4 m²."],
+             ["Draw 2 unit squares, each in 2 by 2 parts.", "Shade 3 by 1: 3 quarters."], "“1 1/2 is 3 halves. 3 halves by 1 half is 3 quarters.”",
+             [{"k": "array", "rows": 2, "cols": 4, "label": "3 of 4 parts in 1 square shaded"}, FB(4, 3)]),
+        _sup(["Fold 2 paper 1 m squares into 4 by 4 small squares: 16 parts in each.", "A: color 2 by 2 small squares of a 4 by 4 grid: 4 of 16 = 1/4.", "B: color 1 row of 4: 4 of 16 = 1/4."],
+             ["Draw A and B in a unit square each.", "Shade both: the same number of parts."], "“Different shapes can have the same area.”",
+             [AR(2, 2, 1), AR(4, 1, 1)]),
+    ],
+    "exit": [_as(2, 3, 3, 4), _as(3, 5, 1, 2, "m")],
+})
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we multiply 8 × 6.", steps=["Find 8 groups of 6.", "Use 5 × 6 = 30 and 3 × 6 = 18.", "30 + 18 = 48."],
+        point="8 × 6 is 8 groups of 6: 5 sixes and 3 sixes make 48.", ell="Frame: “8 times 6 is 48.”",
+        tier2="Multiplication chart: read down the 8s column to 6.", watch="Writing 42 or 56. Response: “5 sixes and 3 more sixes.”",
+        tools=[{"k": "multchart", "col": 8, "row": 6}, {"k": "array", "rows": 8, "cols": 6, "split": 5, "showTotal": True}],
+        support=_sup(["Make 8 rows of 6 counters.", "Count 5 rows: 30. Then 3 rows: 18. 48."], ["Draw an 8 by 6 array split after 5 rows.", "30 + 18 = 48."],
+                     "“8 sixes: 5 sixes and 3 sixes.”", [{"k": "array", "rows": 8, "cols": 6, "split": 5, "showTotal": True}])),
+    _gd(intro="In this box we subtract 5/6 − 2/6.", steps=["Both are sixths.", "5 − 2 = 3.", "Write 3/6."],
+        point="The parts are the same size, so we take away parts: 5 sixths − 2 sixths = 3 sixths.", ell="Frame: “5 sixths take away 2 sixths is 3 sixths.”",
+        tier2="Fraction bar in sixths.", watch="Writing 3/0. Response: “The parts are still sixths.”", tools=[FB(6, 5)],
+        support=_sup(["Lay 5 sixth strips.", "Take 2 away. Count: 3 sixths."], ["Draw a bar in 6. Shade 5. Cross out 2.", "3 shaded parts are left."],
+                     "“Sixths take away sixths leaves sixths.”", [FB(6, 5)])),
+    _gd(intro="In this box we subtract 4,206 − 1,358.", steps=["Ones: 6 − 8: exchange 1 ten. 16 − 8 = 8.", "Tens: 0 − 5: exchange 1 hundred. 9 − 5 = 4.", "Hundreds: 1 − 3: exchange 1 thousand. 11 − 3 = 8.", "Thousands: 3 − 1 = 2. Write 2,848."],
+        point="When the top digit is too small, exchange 1 from the next place for 10.", ell="Frame: “6 − 8? Not enough. I exchange.”",
+        tier2="Place value counters on a Th H T O chart.", watch="Writing 3,152 (bottom minus top). Response: “Top minus bottom. Exchange first.”",
+        tools=[{"k": "column", "op": "-", "a": "4,206", "b": "1,358"}],
+        support=_sup(["Build 4,206 with place value counters.", "Exchange where a column is not enough.", "Take away 1,358. Read 2,848."],
+                     ["Open number line: 1,358 to 1,400 (+42), to 4,200 (+2,800), to 4,206 (+6).", "42 + 2,800 + 6 = 2,848."], "“Exchange 1 for 10 when a column is not enough.”",
+                     [{"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": "4,206"},
+                      {"k": "numberline", "open": True, "from": 1358, "to": 4206, "jumps": [[1358, 1400, "+42"], [1400, 4200, "+2,800"], [4200, 4206, "+6"]]}])),
+    _gd(intro="In this box we work out (5 + 3) × 2.", steps=["Brackets first: 5 + 3 = 8.", "Then 8 × 2 = 16.", "Write 16."],
+        point="Brackets tell us what to do first: 5 + 3 is one group of 8, and we have 2 groups.", ell="Frame: “First 5 + 3. Then × 2.”",
+        tier2="Cover × 2 with a finger. Do the brackets, then uncover.", watch="Writing 11 (5 + 3 × 2). Response: “What do the brackets tell you?”",
+        tools=[{"k": "barmodel", "mode": "equal", "groups": 2, "each": 8, "total": "?", "answer": 16}],
+        support=_sup(["Make 5 red and 3 yellow counters: 1 group of 8.", "Make the same group again. Count: 16."], ["Draw 2 bars, each 5 + 3.", "2 bars of 8: 16."],
+                     "“The brackets make one group. Then we double it.”", [{"k": "barmodel", "mode": "equal", "groups": 2, "each": 8, "total": "?", "answer": 16}])),
+]
+for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g

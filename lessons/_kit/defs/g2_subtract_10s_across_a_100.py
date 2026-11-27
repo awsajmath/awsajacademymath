@@ -34,10 +34,10 @@ L = dict(
     student_intro="In this lesson we will subtract 10s across a 100. We will jump back to the hundred first.",
     warm4=[
         W(big("15 − 8 ="), "7", "15 − 8 = ___", "Subtract facts", "fluency", calc=True),
-        W(big("380 + 50 ="), "430", "380 + 50 = ___", "Add 10s", "last week", calc=True),
+        W(big("38 + 50 ="), "88", "38 + 50 = ___", "Add 10s", "last week", calc=True),
         W(f'Count the money.{vis(coins_svg([50, 25, 10, 5], grade="Grade 2"))}{fr(BOX + " dirhams")}', "90 dirhams",
           "Count the money: 50, 25, 10 and 5 dirhams.", "Money", "last month"),
-        W(f'Count in 10s back.{vis(track(["460", "450", "440", ""], w=74, h=60, fs=26))}', "430", "Count back in 10s: 460, 450, 440, ___",
+        W(f'Count in 10s back.{vis(track(["90", "80", "70", ""], w=74, h=60, fs=26))}', "60", "Count back in 10s: 90, 80, 70, ___",
           "Place value", "last term"),
     ],
     prereq=[
@@ -82,8 +82,8 @@ L = dict(
         dict(stars=2, prompt="Use the number line. Work out 615 − 50.", svg=back(615, 50, 605), work="", a="−10 to 605 · −40 to 565 · 565"),
         dict(stars=2, prompt="True or false?", work=big("403 − 20 = 383") + TF, a="True: 403 − 20 = 383"),
         dict(stars=2, prompt="Circle the missing digit.", work=big("5?2 − 60 = 462") + choices(["0", "1", "2"]), a="2 (522 − 60 = 462)"),
-        dict(stars=3, prompt="Explain why 430 − 80 crosses a hundred.", work='<div class="wline"></div><div class="wline"></div>',
-             a="430 has only 3 tens. We take away 8 tens, so we go past 400."),
+        dict(stars=3, prompt="Explain why 520 − 70 crosses a hundred.", work='<div class="wline"></div><div class="wline"></div>',
+             a="520 has only 2 tens. We take away 7 tens, so we go past 500 (520 − 70 = 450)."),
         dict(stars=3, work=True, multistep=True, prompt="A shop has 325 pens. It sells 40 pens on Sunday. It sells 50 pens on Monday. How many pens are left?",
              a="325 − 40 = 285 · 285 − 50 = 235 pens"),
     ],
@@ -190,10 +190,10 @@ finish(L, {
           ["1. Add back: 462 + 40 = 502.", "2. 502 + 20 = 522.", "3. Circle 2."], "Frame: “462 + 60 = ___.”", "Try each digit with a 10s track.",
           "Circling 0. Response: “Check: 502 − 60. Is it 462?”", tell="“Use the inverse: add 60 to 462.”", tools=[NL(522, 462, [(522, 500), (500, 462)])],
           reveals="Uses the inverse to reason about place value."),
-        N("In this problem we explain why 430 − 80 crosses a hundred.", "430 has only 3 tens. Taking 8 tens means we go past 400 into the 300s.",
-          ["1. 430 has 3 tens.", "2. We take 8 tens.", "3. 8 is more than 3, so we pass 400."], "Frame: “It crosses because ___ has ___ tens.”",
-          "Build 430 with base 10: 3 rods are not enough.", "Writing the answer only. Response: “Tell me why, with the tens.”",
-          tell="“Use the word tens.”", tools=[PV(430)], reveals="Explains crossing a hundred."),
+        N("In this problem we explain why 520 − 70 crosses a hundred.", "520 has only 2 tens. Taking 7 tens means we go past 500 into the 400s.",
+          ["1. 520 has 2 tens.", "2. We take 7 tens.", "3. 7 is more than 2, so we pass 500."], "Frame: “It crosses because ___ has ___ tens.”",
+          "Build 520 with base 10: 2 rods are not enough.", "Writing the answer only. Response: “Tell me why, with the tens.”",
+          tell="“Use the word tens.”", tools=[PV(520), NL(520, 450, [(520, 500), (500, 450)])], reveals="Explains crossing a hundred."),
         N("In this problem we solve a 2-step word problem about pens.", "Two subtractions: 325 − 40 = 285, then 285 − 50 = 235.",
           ["1. Sells 40: 325 − 40 = 285.", "2. Sells 50: 285 − 50 = 235.", "3. Write 235 pens."], "Pre-teach “sells” and “left”. Frame: “After Sunday there are ___.”",
           "Draw two jumps on the grid.", "Doing only one step. Response: “What happens on Monday?”",
@@ -207,4 +207,101 @@ finish(L, {
           ["260 − 90 = 170.", "Circle the tens and the hundreds."], "Frame: “The ___ changed.”", "Accept a number line drawing.",
           "Circling only the tens. Note it: reteach crossing a hundred.", tools=[NL(260, 170, [(260, 200), (200, 170)])], reveals="Knows the hundreds digit changes."),
     ],
+})
+
+
+# ---------------------------------------------------------------- 26 Nov: support cards, warm-up guides (def-only)
+from lessons import _gd as _gd_s
+
+
+class _Gs(str):
+    pass
+
+
+def _S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _G(**kw):
+    g = _Gs(_gd_s(**kw)); g.kw = kw
+    return g
+
+
+def _add_support(L, cards):
+    for sec, lst in cards.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, s in zip(L[sec], lst):
+            g = p.get("guide")
+            kw = dict(getattr(g, "kw", None) or {})
+            if kw:
+                kw["support"] = s
+                p["guide"] = _G(**kw)
+            else:                                   # an older note string: add the card after it
+                assert g, (L["id"], sec, "no guide")
+                p["guide"] = str(g) + _gd_s(support=s)
+
+
+def _bk(a, sub, extra=None):
+    """support card: a − sub (tens) jumping back to the hundred (or the multiple of 10 above it when there are ones)."""
+    o = a % 10
+    h = (a // 100) * 100 + o            # the stop just after crossing: e.g. 247 -> 207, 430 -> 400
+    first, rest = a - h, sub - (a - h)
+    end = a - sub
+    t = a // 10 % 10
+    return _S([f"Build {a}: {a // 100} flats, {t} rods, {o} cubes." if o else f"Build {a}: {a // 100} flats, {t} rods.",
+               f"Take away {first // 10} rods: {h}.", f"Swap 1 flat for 10 rods. Take away {rest // 10} more rods: {end}."],
+              [f"Draw an empty line with {end}, {h} and {a}.", f"Jump back −{first} to {h}, then −{rest} to {end}."],
+              f"“{sub} is {first} and {rest}. The first jump stops at {h}.”" + (f" “The ones stay {o}.”" if o else ""),
+              [NL(a, end, [(a, h), (h, end)]), PV(a), PW(sub, [first, rest])], extra)
+
+
+L["warm4_guides"] = [
+    _G(intro="In this box we take 8 from 15.", steps=["Take 5 to get to 10.", "Take 3 more: 7.", "Write 7."],
+       point="8 is 5 and 3: taking 5 first stops at 10, then 3 more is easy.", ell="Frame: “15 − 8 = ___.”", tier2="2 ten frames with 15 counters.",
+       watch="Writing 13 or 23. Response: “Take away 8: count back.”", tools=[{"k": "tenframe", "count": 10, "count2": 5}],
+       support=_S(["Put 15 counters on 2 ten frames.", "Take the 5 from the second frame.", "Take 3 from the first: 7 left."], ["Draw a line 7 to 15.", "Jump −5 to 10, then −3 to 7."],
+                  "“Back to 10 first.”", [{"k": "tenframe", "count": 10, "count2": 5}, {"k": "numberline", "from": 5, "to": 15, "step": 1, "jumps": [[15, 10, "−5"], [10, 7, "−3"]]}])),
+    _G(intro="In this box we add 5 tens to 38.", steps=["50 is 5 tens.", "38, 48, 58, 68, 78, 88.", "Write 88."],
+       point="Adding tens changes the tens digit only; the 8 ones stay.", ell="Frame: “38 + 50 = ___.”", tier2="3 rods and 8 cubes; add 5 rods.",
+       watch="Writing 43 (adds 5 ones). Response: “50 is 5 tens.”", tools=[{"k": "bundles", "tens": 3, "ones": 8}],
+       support=_S(["Show 38: 3 rods, 8 cubes.", "Add 5 rods: 8 rods, 8 cubes.", "Read 88."], ["Draw a line 38 to 88.", "Jump +50 (or 5 jumps of 10)."], "“The ones stay 8.”",
+                  [{"k": "bundles", "tens": 3, "ones": 8}, {"k": "numberline", "from": 30, "to": 90, "step": 10, "jumps": [[38, 88, "+50"]]}])),
+    _G(intro="In this box we count the money.", steps=["50 and 25 is 75.", "75 and 10 is 85.", "85 and 5 is 90."],
+       point="Start with the biggest coin and count on.", ell="Frame: “There are ___ dirhams.”", tier2="Coin circles.",
+       watch="Writing 4. Response: “Count the dirhams.”", tools=[{"k": "coins", "coins": [50, 25, 10, 5]}],
+       support=_S(["Lay the 4 coins, biggest first.", "Count on: 50, 75, 85, 90."], ["Draw a line 50 to 90.", "Jump +25, +10, +5."], "“Count the dirhams on each coin.”",
+                  [{"k": "coins", "coins": [50, 25, 10, 5]}])),
+    _G(intro="In this box we count back in 10s.", steps=["Read 90, 80, 70.", "Take 1 ten.", "Write 60."],
+       point="Counting back in 10s takes 1 ten each time, so the tens digit goes down by 1.", ell="Frame: “10 less than 70 is ___.”", tier2="Rods to take one at a time.",
+       watch="Writing 69. Response: “10 less, not 1 less.”", tools=[{"k": "numbertrack", "from": 90, "to": 60}],
+       support=_S(["Lay 9 rods.", "Take 1 rod at a time: 80, 70, 60."], ["Draw a line 60 to 90.", "Jump back 10 each time."], "“1 less rod is 10 less.”",
+                  [{"k": "bundles", "tens": 9, "ones": 0}, {"k": "numbertrack", "from": 90, "to": 60}])),
+]
+
+_add_support(L, {
+    "prereq": [_S(["Build 320 with 3 flats and 2 rods.", "Take 1 rod: 310. Take 1 rod: 300.", "Swap a flat for 10 rods. Take 1: 290."], ["Draw a line 280 to 330.", "Jump back 10 each time."],
+                  "“10 less than 300 is 290.”", [{"k": "numbertrack", "from": 330, "to": 280}, PV(320)]),
+               _S(["Lay 10 rods: 100.", "Take 4 rods away.", "Count the rest: 6 rods, 60."], ["Draw a bar of 100 split into 40 and ?.", "4 and 6 make 10, so 40 and 60 make 100."],
+                  "“4 tens and 6 tens make 10 tens.”", [NL(0, 100, [(100, 60)]), PW(100, [40, "?"])]),
+               _S(["Lay 8 rods: 80.", "Move 3 rods away: 30.", "Count the rest: 50."], ["Draw a part-whole: 80, 30 and ?."], "“80 is 30 and 50.”", [PW(80, [30, "?"])])],
+    "ido": [_S(["Build 330: 3 flats, 3 rods.", "Take 3 rods: 300.", "Swap a flat for 10 rods. Take 3 more: 270."], ["Point to each box on the track as you count back 6 tens."],
+               "“We passed 300, so the hundreds digit changed.”", [{"k": "numbertrack", "from": 330, "to": 270}, PV(330)]),
+            _bk(430, 80)],
+    "wedo": [_bk(247, 70),
+             _S(["Build each first number with rods.", "Are there enough rods to take away? If not, it crosses."], ["Write the tens digit and the tens to take.", "Ring the ones where we take more tens."],
+                "“420 has 2 tens. We take 5 tens: we pass 400.”", [PV(420), PV(610)]),
+             _S(["Build 530.", "Take rods away until 470 is left: 3 rods to 500, swap, 3 more.", "Count the rods taken: 6 tens, 60."], ["Count the jumps back: −30 and −30."],
+                "“3 tens and 3 tens is 6 tens.”", [NL(530, 470, [(530, 500), (500, 470)])]),
+             _bk(728, 50, "Nijah took 5 cubes. Take 5 rods instead.")],
+    "youdo": [_S(["Build 520. Take a rod: 510. Take a rod: 500.", "Swap a flat for 10 rods. Take a rod: 490."], ["Draw a line 480 to 520. Jump back 10."], "“10 less than 500 is 490.”",
+                 [{"k": "numbertrack", "from": 520, "to": 480}]),
+              _bk(340, 60), _bk(210, 30), _bk(615, 50), _S(["Build 403: 4 flats, 0 rods, 3 cubes.", "No rods: swap 1 flat for 10 rods.", "Take 2 rods: 3 flats, 8 rods, 3 cubes, 383."],
+                 ["Draw a line 383 to 403.", "Jump back 10 twice: 393, 383."], "“403 has 0 tens, so we cross 400 at once. The ones stay 3.”",
+                 [NL(403, 383, [(403, 393), (393, 383)]), PV(403)]), _bk(522, 60, "Work back: 462 + 60 = 522, so the digit is 2."),
+              _bk(520, 70, "520 has only 2 rods: we must swap a flat, so we cross 500."),
+              _S(["Build 325 with base 10.", "Take 4 rods: 285 (swap a flat).", "Take 5 rods: 235."], ["Draw 2 jumps back on the grid: −40, then −50."],
+                 "“Sunday, then Monday: 2 take aways.”", [NL(325, 235, [(325, 285), (285, 235)])])],
+    "exit": [_bk(436, 70), _bk(260, 90)],
 })

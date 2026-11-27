@@ -129,44 +129,44 @@ L["learn_guide"] = _gd(intro="In this lesson we will make a sorting rule and gue
                        watch="Making a rule that only some objects fit. Response: “Does every one fit your rule?”")
 for p, g in zip(L["ido"], [
     _gd(intro="I have a rule. Watch my set and guess.", steps=["Put in one button.", "Ask: “What could my rule be?”", "Add more.", "Say: “My rule is: all red.”"],
-        tools=[{"k": "counters", "n": 4, "color": "red"}], point="Guess the rule from the set: find what every button has.", say="“Can you guess my rule? How do you know?”", student="“Your rule is: all red.”",
+        tools=[{"k": "counters", "n": 4, "color": "red"}, {"k": "objects", "items": [{"kind": "cube", "n": 4, "color": "red"}, {"kind": "cube", "n": 1, "color": "blue"}], "label": "Sorting hoops: 4 red, 1 blue"}], point="Guess the rule from the set: find what every button has.", say="“Can you guess my rule? How do you know?”", student="“Your rule is: all red.”",
         ell="Frame: “Your rule is ___.”", tier2="Use real buttons; add them slowly.", watch="Guessing “hearts” from one button. Response: “Wait. Look at the next one. Is it a heart too? What is the same in all?”"),
     _gd(intro="Here is a new set. Guess my rule.", steps=["Look: the colors are different.", "Look at the holes.", "Say: “My rule is: all have 2 holes.”"],
-        tools=[{"k": "objects"}], point="Ignore the differences. Find what is the same in every one: 2 holes.", say="“Different colors. What is the same in every button?”", student="“All the buttons have 2 holes.”",
+        tools=[{"k": "objects", "items": [{"kind": "cube", "n": 1, "color": "blue"}, {"kind": "cube", "n": 1, "color": "yellow"}, {"kind": "cube", "n": 1, "color": "red"}, {"kind": "cube", "n": 1, "color": "green"}], "label": "Picture counters: 4 colors"}, {"k": "dotcards", "n": 2, "label": "Dot cards: 2 holes"}], point="Ignore the differences. Find what is the same in every one: 2 holes.", say="“Different colors. What is the same in every button?”", student="“All the buttons have 2 holes.”",
         ell="Point to the holes: “2 holes.”", tier2="Give a magnifier and real buttons.", watch="Saying “colors”. Response: “Are they all one color? No. What is the same in every one?”"),
 ]): p["guide"] = g
 for p, g in zip(L["wedo"], [
     _gd(intro="Guess my rule. Tell a partner first.", steps=["Look at each button.", "Find what is the same.", "Whisper to a partner.", "Share."],
-        tools=[{"k": "shapes2d", "shapes": ["circle"]}], point="The rule is what every button has: all are round, though the colors are different.", say="“What is my rule? How do you know?”", student="“My rule is: all the buttons are round.”",
+        tools=[{"k": "shapes2d", "shapes": ["circle", "circle", "circle", "circle"]}], point="The rule is what every button has: all are round, though the colors are different.", say="“What is my rule? How do you know?”", student="“My rule is: all the buttons are round.”",
         ell="Draw a circle in the air: round.", tier2="Trace each button.", watch="Saying “colors”. Response: “Different colors, so color is not the rule. What shape are they all?”"),
     _gd(intro="Look at the 4 things. One does not belong.", steps=["Name each thing.", "Find what is the same: fruit.", "Find the odd one out: the car."],
-        tools=[{"k": "objects"}], point="The odd one out does not fit the rule. All the others are fruit; the car is not.", say="“Which is the odd one out? Why?”", student="“The car does not belong. It is not fruit.”",
+        tools=[{"k": "objects", "items": [{"kind": "apple", "n": 1, "color": "red"}, {"kind": "apple", "n": 1, "color": "green"}, {"kind": "apple", "n": 1, "color": "orange"}, {"kind": "car", "n": 1, "color": "blue"}]}], point="The odd one out does not fit the rule. All the others are fruit; the car is not.", say="“Which is the odd one out? Why?”", student="“The car does not belong. It is not fruit.”",
         ell="Frame: “The ___ does not belong because ___.”", tier2="Use real fruit and a toy car.", watch="Picking the orange (a different color). Response: “Is it fruit? Then it fits the rule. It belongs.”"),
     _gd(intro="My set has a rule. Which button can go in?", steps=["Say the rule: all square.", "Look at each button below.", "Find the square one."],
-        tools=[{"k": "shapes2d", "shapes": ["square", "circle"]}], point="Use a rule to choose what belongs: only a button that is square fits.", say="“Does it belong? How do you know?”", student="“It belongs. It is square.”",
+        tools=[{"k": "shapes2d", "shapes": ["square", "square", "square", "circle", "square"]}], point="Use a rule to choose what belongs: only a button that is square fits.", say="“Does it belong? How do you know?”", student="“It belongs. It is square.”",
         ell="Thumbs up or down for each button.", tier2="Trace each shape first.", watch="Choosing the red star (red like the set). Response: “The rule is square, not red. Is it square?”"),
     _gd(intro="Make your own rule for pens and pencils.", steps=["Choose a rule.", "Sort to your rule.", "Say: “My rule is ___.”", "Friends guess."],
-        tools=[{"k": "objects"}], point="A sorting rule must fit every thing in the group.", say="“What will the rule be? Does every one fit? How do you know?”", student="“My rule is: all pencils.”",
+        tools=[{"k": "objects", "items": [{"kind": "cube", "n": 2, "color": "yellow"}, {"kind": "cube", "n": 2, "color": "blue"}, {"kind": "cube", "n": 1, "color": "red"}], "label": "Sorting hoops: 2 pencils, 2 pens, 1 crayon"}], point="A sorting rule must fit every thing in the group.", say="“What will the rule be? Does every one fit? How do you know?”", student="“My rule is: all pencils.”",
         ell="Frame: “My rule is: all ___.”", tier2="Offer 2 rule cards: pencils, blue.", watch="A rule that some do not fit. Response: “Check each one. Does it fit the rule?”"),
 ]): p["guide"] = g
 for p, g in zip(L["youdo"], [
     _gd(intro="Look at the 4 pictures. One does not belong.", steps=["Name each one.", "Find what is the same: ducks.", "Circle the odd one out."],
-        tools=[{"k": "objects"}], point="★ The ball is the odd one out: it is not a duck like the others.", ell="Frame: “The ball does not belong.”", tier2="Use 3 toy ducks and a ball.",
+        tools=[{"k": "objects", "items": [{"kind": "fish", "n": 3, "color": "yellow"}, {"kind": "ball", "n": 1, "color": "red"}]}], point="★ The ball is the odd one out: it is not a duck like the others.", ell="Frame: “The ball does not belong.”", tier2="Use 3 toy ducks and a ball.",
         tell="“Find the one that is different.”", watch="Circling a duck. Response: “Is it the same as the others? Then it belongs.”"),
     _gd(intro="My rule is: all red. One does not belong.", steps=["Say the rule: all red.", "Check each button: red?", "Circle the one that is not red."],
-        tools=[{"k": "counters", "n": 4, "color": "red"}], point="★ The rule is all red, so the blue button does not belong.", ell="Frame: “It is not red.”", tier2="Hold a red card next to each.",
+        tools=[{"k": "objects", "items": [{"kind": "cube", "n": 3, "color": "red"}, {"kind": "cube", "n": 1, "color": "blue"}], "label": "Sorting hoops: 3 red, 1 blue"}], point="★ The rule is all red, so the blue button does not belong.", ell="Frame: “It is not red.”", tier2="Hold a red card next to each.",
         tell="“Look at the color only.”", watch="Circling the heart (a different shape). Response: “The rule is about color. Is it red? Then it belongs.”"),
     _gd(intro="My rule is: all round. Which button belongs?", steps=["Look at my set: all round.", "Look at each button below.", "Circle the round one."],
-        tools=[{"k": "shapes2d", "shapes": ["circle", "square"]}], point="★★ The rule is all round, so the round button belongs.", ell="Frame: “It belongs. It is round.”", tier2="Trace each button.",
+        tools=[{"k": "shapes2d", "shapes": ["circle", "circle", "circle", "square", "circle"]}], point="★★ The rule is all round, so the round button belongs.", ell="Frame: “It belongs. It is round.”", tier2="Trace each button.",
         tell="“Round like a circle.”", watch="Circling the red button because of color. Response: “The rule is round. Is the square round?”"),
     _gd(intro="My rule is: all have 4 holes. Draw 1 more.", steps=["Look at the holes: 4.", "Draw a button.", "Draw 4 holes in it."],
-        tools=[{"k": "objects"}], point="★★★ Add to a group by the rule: 4 holes. Color and shape do not matter.", ell="Frame: “It has 4 holes. It belongs.”", tier2="Give a real 4-hole button to copy.",
+        tools=[{"k": "dotcards", "n": 4, "label": "Dot cards: 4 holes"}, {"k": "objects", "items": [{"kind": "cube", "n": 1, "color": "red"}, {"kind": "cube", "n": 1, "color": "blue"}, {"kind": "cube", "n": 1, "color": "yellow"}], "label": "Sorting hoops: the set"}], point="★★★ Add to a group by the rule: 4 holes. Color and shape do not matter.", ell="Frame: “It has 4 holes. It belongs.”", tier2="Give a real 4-hole button to copy.",
         tell="“Any color. Any shape. 4 holes.”", watch="Drawing 2 holes. Response: “Look at the rule: 4 holes. Count the holes on yours.”",
         reveals="Follows a rule to add to a group. Skip if overloaded."),
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [
     _gd(intro="Look at the buttons. One does not belong.", steps=["Find what is the same: stars.", "Find the odd one out.", "Say: “My rule is: all the buttons are stars.”"],
-        tools=[{"k": "objects"}], point="Find the odd one out and name the rule that every other one fits.", reveals="Finds the round button and says the rule.",
+        tools=[{"k": "objects", "items": [{"kind": "star", "n": 1, "color": "yellow"}, {"kind": "star", "n": 1, "color": "red"}, {"kind": "ball", "n": 1, "color": "blue"}, {"kind": "star", "n": 1, "color": "green"}]}], point="Find the odd one out and name the rule that every other one fits.", reveals="Finds the round button and says the rule.",
         ell="Frame: “My rule is: all the ___.”", tier2="Allow the child to sort real buttons first.",
         watch="Choosing by color. Note it; do not correct during the exit ticket."),
 ]): p["guide"] = g
@@ -176,3 +176,89 @@ from defs import _pk_w4 as w
 _E = L["warm4"]
 # odd one out and sorting by size are today's skill and what it builds on: matching and counting instead (QA)
 w.w4(L, [w.color("car", "blue", ["red", "green"], 0), w.dots(2), w.same("teddy", ["ball", "car", "teddy"], when="last week"), w.fingers(4)])
+
+
+# ---- qw7 (26 Nov additions): intro + pre-loaded tools + Visual / concrete support card on every problem; warm4_guides
+from lessons import _gd as _gd26
+
+
+def _S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _add26(L, cards):
+    """cards: {section: [(intro, tools, support), ...]}; adds an intro and tools at the top (if the note has none) and the card."""
+    for sec, lst in cards.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, (intro, tools, sup) in zip(L[sec], lst):
+            g = str(p.get("guide", ""))
+            head = _gd26(intro=intro if "<h4>Introduce</h4>" not in g else None,
+                         tools=tools if "gtools" not in g.split("gsupport")[0] else None)
+            p["guide"] = head + g + _gd26(support=sup)
+
+_C = lambda col, n=1: {"kind": "cube", "n": n, "color": col}
+_O = lambda items, label=None: dict(k="objects", items=items, **({"label": label} if label else {}))
+_add26(L, {
+    "prereq": [
+        (None, [_O([_C("red", 3)], "Picture counters: 3 red")], _S(["Put 3 red buttons on a tray: round, square, heart.", "Hold a red card next to each one.", "Say: “They are all red.”"],
+                        ["Point to each button.", "Say its color: red, red, red."], "“The shapes are different. The color is the same: all red.”", [_O([_C("red", 3)], "Picture counters: 3 red")])),
+        (None, [_O([_C("red"), _C("blue"), _C("blue"), _C("red")], "Sorting hoops: 4 buttons")], _S(["Put 4 real buttons in 2 hoops by color.", "Tip them out.", "Sort them again by size: big, small."],
+                        ["Draw 2 circles (hoops).", "Draw the big ones in one, the small ones in the other."], "“The same buttons can go in groups another way.”",
+                        [_O([_C("red"), _C("blue"), _C("blue"), _C("red")], "Sorting hoops: 4 buttons")])),
+    ],
+    "ido": [
+        (None, None, _S(["Put red buttons in a hoop, one at a time.", "After each one, ask: what is the same?", "Hold up a blue one: it does not belong."],
+                        ["Point to each button in the set.", "Say its color: red."], "“Every button in my set is red. That is my rule.”", [_O([_C("red", 4), _C("blue")], "Sorting hoops: 4 red, 1 blue")])),
+        (None, None, _S(["Give real buttons with 2 holes in 4 colors.", "Count the holes in each one: 2.", "Put them in the hoop."],
+                        ["Point to the holes in each button.", "Count: 1, 2."], "“The colors are different. Every one has 2 holes.”", [{"k": "dotcards", "n": 2, "label": "Dot cards: 2 holes"}])),
+    ],
+    "wedo": [
+        (None, None, _S(["Trace each button with a finger: round.", "Hold up a square button. Is it round? No."], ["Draw a circle around each button.", "All round."],
+                        "“Different colors, all round. Round is the rule.”", [{"k": "shapes2d", "shapes": ["circle", "circle", "circle", "circle"]}])),
+        (None, None, _S(["Put an apple, a pear, an orange and a toy car on a tray.", "Put the fruit together.", "The car is left: the odd one out."], ["Point to each picture: fruit?", "Circle the one that is not fruit."],
+                        "“3 are fruit. The car is not fruit, so it does not belong.”", [_O([{"kind": "apple", "n": 1, "color": "red"}, {"kind": "apple", "n": 1, "color": "green"}, {"kind": "apple", "n": 1, "color": "orange"}, {"kind": "car", "n": 1, "color": "blue"}])])),
+        (None, None, _S(["Put square buttons in a hoop.", "Hold each button below next to the hoop: square?", "Put the square one in."], ["Trace each button below.", "Thumbs up for the square one."],
+                        "“The rule is all square, so only a square button belongs.”", [{"k": "shapes2d", "shapes": ["square", "square", "square", "circle", "square"]}])),
+        (None, None, _S(["Put pens, pencils and a crayon on the table.", "Choose a rule: all pencils.", "Put only the pencils in the hoop."], ["Draw a hoop.", "Draw the things that fit your rule in it."],
+                        "“My rule must fit every one in the hoop.”", [_O([_C("yellow", 2), _C("blue", 2), _C("red")], "Sorting hoops: 2 pencils, 2 pens, 1 crayon")])),
+    ],
+    "youdo": [
+        (None, None, _S(["Put 3 toy ducks and a ball in a line.", "Put the ducks together. The ball is left."], ["Point to each picture: duck?", "Circle the one that is not a duck."],
+                        "“3 ducks are the same. The ball is the odd one out.”", [_O([{"kind": "fish", "n": 3, "color": "yellow"}, {"kind": "ball", "n": 1, "color": "red"}], "Picture counters: 3 the same, 1 odd one out")])),
+        (None, None, _S(["Put real buttons in a line: 3 red, 1 blue.", "Hold a red card next to each one."], ["Point to each button: red?", "Circle the one that is not red."],
+                        "“The rule is all red. Blue does not belong.”", [_O([_C("red", 3), _C("blue")], "Sorting hoops: 3 red, 1 blue")])),
+        (None, None, _S(["Put round buttons in a hoop.", "Try each button below: round?", "Put the round one in."], ["Trace each button below with a finger.", "Circle the round one."],
+                        "“The rule is all round. Only the round one belongs.”", [{"k": "shapes2d", "shapes": ["circle", "circle", "circle", "square", "circle"]}])),
+        (None, None, _S(["Give real buttons with 4 holes.", "Count the holes: 1, 2, 3, 4.", "Pick one more with 4 holes."], ["Draw a button.", "Draw 4 holes. Count them."],
+                        "“Any color, any shape. It needs 4 holes.”", [{"k": "dotcards", "n": 4, "label": "Dot cards: 4 holes"}])),
+    ],
+    "exit": [
+        (None, None, _S(["Put 3 star buttons and 1 round button in a line.", "Put the stars together. The round one is left."], ["Point to each button: star?", "Circle the one that is not a star."],
+                        "“All stars, so the round button does not belong.”", [_O([{"kind": "star", "n": 1, "color": "yellow"}, {"kind": "star", "n": 1, "color": "red"}, {"kind": "ball", "n": 1, "color": "blue"}, {"kind": "star", "n": 1, "color": "green"}])])),
+    ],
+})
+
+L["warm4_guides"] = [
+    _gd26(intro="In this box we find the blue car.", steps=["Look at the 3 cars.", "Say each color.", "Circle the blue car."],
+          point="We look at the color only: the blue car.", ell="Frame: “This car is blue.”", tier2="Hold a blue card next to each car.",
+          watch="Circling the green car. Response: “Is it blue? Look at the blue card.”", tools=[_O([{"kind": "car", "n": 1, "color": "blue"}, {"kind": "car", "n": 1, "color": "red"}, {"kind": "car", "n": 1, "color": "green"}])],
+          support=_S(["Put a blue, a red and a green toy car on the table.", "Hold a blue card next to each one."], ["Point to each car and say its color.", "Circle the blue one."],
+                     "“Blue like the card.”", [_O([{"kind": "car", "n": 1, "color": "blue"}, {"kind": "car", "n": 1, "color": "red"}, {"kind": "car", "n": 1, "color": "green"}])])),
+    _gd26(intro="In this box we count the dots.", steps=["Touch each dot.", "Say one number for each dot.", "The last number is how many: 2."],
+          point="The last number we say tells how many: 2.", ell="Frame: “There are 2 dots.”", tier2="Put a counter on each dot.",
+          watch="Saying 1, 2, 3. Response: “Touch each dot once.”", tools=[{"k": "dice", "n": 1, "value": 2}],
+          support=_S(["Put a counter on each dot.", "Count: 1, 2."], ["Draw 2 dots.", "Tick each dot as you count."], "“The last number tells how many: 2.”",
+                     [{"k": "dotcards", "n": 2}, {"k": "fingers", "n": 2}])),
+    _gd26(intro="In this box we find the one that is the same.", steps=["Look at the teddy.", "Look at the ball, the car, the teddy.", "Circle the teddy."],
+          point="Matching means finding one that is the same: teddy and teddy.", ell="Frame: “The teddy is the same.”", tier2="Hold a real teddy next to each picture.",
+          watch="Circling the ball. Response: “Is it a teddy? Same or different?”", tools=[_O([{"kind": "teddy", "n": 2}, {"kind": "ball", "n": 1}, {"kind": "car", "n": 1}])],
+          support=_S(["Hold a toy teddy.", "Put it next to a ball, a car and a teddy.", "Which is the same?"], ["Point to the teddy, then each picture.", "Same? Circle it."],
+                     "“Same means it looks the same: a teddy and a teddy.”", [_O([{"kind": "teddy", "n": 2}, {"kind": "ball", "n": 1}, {"kind": "car", "n": 1}])])),
+    _gd26(intro="In this box we count the fingers.", steps=["Touch each finger that is up.", "Say one number for each finger.", "The last number is how many: 4."],
+          point="Each finger up is one. The last number tells how many: 4.", ell="Frame: “There are 4 fingers.”", tier2="Show the same fingers on your hand.",
+          watch="Counting the thumb that is down. Response: “Count only the fingers that are up.”", tools=[{"k": "fingers", "n": 4}],
+          support=_S(["Show 4 fingers on your hand.", "Touch each one and count: 1, 2, 3, 4."], ["Draw 4 lines.", "Tick each one as you count."],
+                     "“4 fingers up: the last number is 4.”", [{"k": "fingers", "n": 4}, {"k": "dotcards", "n": 4}])),
+]

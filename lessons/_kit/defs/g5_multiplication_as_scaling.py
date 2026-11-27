@@ -66,7 +66,7 @@ L = dict(
     warm4=[
         dict(q='<p class="big">9 × 7 =</p>', a="63", slide="9 × 7 = ___", strand="Multiply", when="fluency", calc=True),
         dict(q=f'<p class="big">3/8 + 2/8 = {BOX}</p>', a="5/8", slide="3/8 + 2/8 = ___", strand="Fractions", when="last week", calc=False),
-        dict(q='<p class="big">4 + 3 × 5 =</p>', a="19", slide="4 + 3 × 5 = ___", strand="Order of operations", when="last month", calc=True),
+        dict(q='<p class="big">5,204 − 1,368 =</p>', a="3,836", slide="5,204 − 1,368 = ___", strand="Subtract", when="last month", calc=True),
         dict(q=f'Find the area.<div class="vis">{rect_sides("8 cm", "3 cm", W=210, H=110)}</div>{frame(f"{BOX} cm²")}', a="24 cm²",
              slide="Find the area of a rectangle 8 cm by 3 cm.", strand="Area", when="last term", calc=False),
     ],
@@ -104,8 +104,8 @@ L = dict(
         dict(stars=2, prompt="Compare. Circle >, < or =.", work=cmp("6/5 × 20", "20"), a=">"),
         dict(stars=2, prompt="Circle the product that is greater than 15.", work=choices(["3/4 × 15", "5/3 × 15", "1/10 × 15"]), a="5/3 × 15"),
         dict(stars=2, prompt="Do not multiply. Circle the greater product. Explain.",
-             work=choices(["A: 3/8 × 1/2", "B: 3/8 × 1/3"]) + frame(f'Explain: 1/2 is {BOX} than 1/3.'),
-             a="A · greater (1/2 is greater than 1/3, so 3/8 × 1/2 is greater)"),
+             work=choices(["A: 4/5 × 1/4", "B: 4/5 × 1/2"]) + frame(f'Explain: 1/2 is {BOX} than 1/4.'),
+             a="B · greater (1/2 is greater than 1/4, so 4/5 × 1/2 is greater)"),
         dict(stars=3, prompt="Mona's plant is 30 cm tall. Omar's plant is 2/3 as tall. 1. Circle. 2. Find the height of Omar's plant.",
              svg=scale_bars(30, "× 2/3", 20, base_lab="30 cm", res_lab="?", top="Mona", bot="Omar"),
              work=choices(["taller", "shorter"]) + frame(f'{BOX} cm'), a="shorter · 20 cm"),
@@ -125,7 +125,7 @@ L["guide"] = guide(
     dnm="compare the factor with 1 first. Students do not need to multiply to answer “greater or less?”.",
     model="A start bar and the scaled bar under it, lined up at the left, with a dashed line at the end of the start bar.",
     avoid="“Multiplying always makes bigger.” Show 1/2 × 6 = 3 with the bars.",
-    strands=["multiply facts", "add fractions", "order of operations", "area (Grade 4)"],
+    strands=["multiply facts", "add fractions", "subtract (4-digit)", "area (Grade 4)"],
     checks=["1/2 × 6 = 3.", "3/4 × 1/2 = 3/8.", "5/4 is greater than 1."],
     gate="if students cannot tell whether a fraction is greater or less than 1, compare the numerator and denominator with fraction bars first.",
     vocab=[("scale", "make greater or less by multiplying"), ("factor", "a number we multiply"), ("product", "the answer when we multiply")],
@@ -143,7 +143,7 @@ L["guide"] = guide(
     stems="“___ is less than 1, so the product is less than ___.” “___ is greater than 1, so the product is greater than ___.”",
     support="Fraction bars to compare a fraction with 1, and the start bar picture.",
 )
-L["warm_guide"] = warm_guide(["multiply facts", "add fractions", "order of operations", "area"], "Give a multiplication chart for box 1 and fraction bars for box 2.")
+L["warm_guide"] = warm_guide(["multiply facts", "add fractions", "subtract", "area"], "Give a multiplication chart for box 1 and fraction bars for box 2.")
 L["learn_guide"] = learn_guide(
     intro="In this lesson we will see how multiplying can make a number greater or less.",
     point="Compare the factor with 1: greater than 1 makes it greater, less than 1 makes it less.",
@@ -205,11 +205,11 @@ finish(L, {
         N("We find the product greater than 15.", "★★ Only 5/3 is more than 1 whole, so only 5/3 × 15 is more than 15.", ["Check each fraction with 1.", "5/3 is greater than 1.", "Circle 5/3 × 15."],
           "Read the 3 choices aloud.", "Sort the fractions: less than 1, greater than 1.", "Circling 3/4 × 15. Response: “Is 3/4 more than 1?”",
           tell="“Find the fraction greater than 1.”", tools=[FB(3, 5)]),
-        N("We compare 2 products without multiplying.", "★★ Both products start with 3/8. Half of 3/8 is more than 1 third of 3/8, because 1/2 is greater than 1/3. So A is greater.",
-          ["Both products start with 3/8.", "Compare the other factors: 1/2 and 1/3.", "1/2 is greater: circle A.", "Write “greater” in the box."],
-          "Frame: “1/2 is greater than 1/3, so A is greater.”", "Fraction strips: 1 half and 1 third under 1 whole. Ask: “Which part is longer?”",
-          "Circling B because 3 is greater than 2. Response: “More equal parts make each part smaller. Look at the strips.”",
-          tell="“Find the factor that changes. Compare it. Do not multiply.”", tools=[FB(2, 1), FB(3, 1)]),
+        N("We compare 2 products without multiplying.", "★★ Both products start with 4/5. Half of 4/5 is more than 1 quarter of 4/5, because 1/2 is greater than 1/4. So B is greater.",
+          ["Both products start with 4/5.", "Compare the other factors: 1/4 and 1/2.", "1/2 is greater: circle B.", "Write “greater” in the box."],
+          "Frame: “1/2 is greater than 1/4, so B is greater.”", "Fraction strips: 1 half and 1 quarter under 1 whole. Ask: “Which part is longer?”",
+          "Circling A because 4 is greater than 2. Response: “More equal parts make each part smaller. Look at the strips.”",
+          tell="“Find the factor that changes. Compare it. Do not multiply.”", tools=[FB(5, 4), FB(2, 1), FB(4, 1)]),
         N("We find the height of Omar's plant.", "★★★ 2/3 is less than 1, so shorter; 2/3 of 30 = 20.", ["2/3 is less than 1: shorter.", "30 ÷ 3 = 10.", "10 × 2 = 20 cm."],
           "Pre-teach “as tall”. Frame: “Omar's plant is shorter. It is ___ cm.”", "Bar of 30 in 3 equal parts.", "Writing 45 (30 + 15). Response: “2/3 as tall: less than 1.”",
           tell="“Circle first. Then find the height.”", tools=[{"k": "barmodel", "mode": "share", "total": 30, "groups": 3, "each": "?", "unit": "cm", "answer": 10}]),
@@ -241,3 +241,108 @@ L["youdo"].insert(6, dict(stars=3, prompt="Do not multiply. Which product is gre
         ell="Frame: “A is greater because 1/2 is greater than 1/3.” Read 1/2 as “one half”.",
         tier2="Fold 2 paper strips with 3/8 shaded. Fold one in half and one in thirds. Which piece is bigger?",
         watch="Circling B because 3 is greater than 2. Response: “Is 1 third bigger or smaller than 1 half? Fold a strip.”")))
+
+
+# ---------- 26 Nov (qw7): visual / concrete support card on every problem + warm-up guides (def-only) ----------
+from lessons import _gd as _gd_s
+
+
+def _S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _add_support(L, S):
+    for sec, lst in S.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, s in zip(L[sec], lst):
+            g = p.get("guide", "")
+            ng = type(g)(g + _gd_s(support=s))
+            if hasattr(g, "kw"): ng.kw = dict(g.kw, support=s)
+            p["guide"] = ng
+
+
+CT = lambda n: {"k": "counters", "n": n}
+_add_support(L, {
+    "prereq": [
+        _S(["Take 6 counters.", "Share them into 2 equal groups.", "One group is 3."], ["Draw a bar of 6 cut into 2 equal parts.", "One part is 3."],
+           "“1/2 × 6 is half of 6.”", [CT(6), {"k": "barmodel", "mode": "share", "total": 6, "groups": 2, "each": "?", "answer": 3}]),
+        _S(["Fold a paper square in half: 1/2.", "Fold it into 4 the other way. Shade 3 of the 4 in one half.", "Open it: 3 of 8 parts."],
+           ["Draw an area model 4 columns by 2 rows.", "Shade 3 columns in 1 row: 3 eighths."], "“3/4 of a half: the half is cut into 4, we take 3.”",
+           [{"k": "array", "rows": 2, "cols": 4}, FB(8, 3)]),
+        _S(["Take 4 quarter strips: 1 whole.", "Add 1 more quarter.", "5 quarters is more than 1 whole."], ["Draw 1 whole bar of 4 quarters.", "Draw 1 more quarter after it."],
+           "“4 quarters make 1. 5 quarters is more than 1.”", [FB(4, 5), {"k": "numberline", "from": 0, "to": 2, "den": 4, "marks": ["5/4"]}]),
+    ],
+    "ido": [
+        _S(["Make a train of 6 cubes.", "Make 2 trains of 6 and join them: 12.", "It is longer than 6."], ["Draw the 6 bar.", "Draw 2 bars of 6 under it: twice as long."],
+           "“× 2 makes 2 copies. The product is greater.”", [BM(6, "2 × 6", 12), {"k": "array", "rows": 2, "cols": 6}]),
+        _S(["Make a train of 6 cubes.", "Break it into 2 equal parts.", "One part is 3: shorter than 6."], ["Draw the 6 bar.", "Draw half of it under: 3."],
+           "“× 1/2 takes half. The product is less.”", [BM(6, "1/2 × 6", 3), CT(6)]),
+        _S(["Make a train of 8 cubes.", "Split it into 4 equal parts of 2.", "Keep 3 parts: 6, less than 8."], ["Draw a bar of 8 in 4 parts.", "Shade 3 parts: not the whole bar."],
+           "“3/4 is not a whole, so 3/4 of 8 is less than 8.”", [FB(4, 3), BM(8, "3/4 × 8", 6)]),
+    ],
+    "wedo": [
+        _S(["Make a train of 10 cubes: that is 4 quarters.", "Split it into 4 parts and add 1 more part.", "It is longer than 10."], ["Draw 1 whole bar of 4 quarters, then 1 more quarter.", "5/4 is more than 1."],
+           "“5/4 is more than 1 whole, so the product is greater.”", [FB(4, 5), BM(10, "5/4 × 10", 12.5)]),
+        _S(["Make a train of 9 cubes.", "Split it into 3 parts of 3.", "Keep 2 parts: 6, less than 9."], ["Draw a bar of 9 in 3 parts.", "Shade 2 parts."],
+           "“2/3 is less than 1, so 2/3 of 9 is less than 9.”", [FB(3, 2), BM(9, "2/3 × 9", 6)]),
+        _S(["Make a train of 12 cubes.", "Split it into 4 parts. Keep all 4.", "It is still 12."], ["Draw a bar of 4 quarters, all shaded.", "4/4 is 1 whole."],
+           "“4/4 is 1. × 1 keeps it the same.”", [FB(4, 4), BM(12, "4/4 × 12", 12)]),
+        _S(["Cut a red paper strip of 8 squares.", "Make 3 red strips end to end: the blue rope.", "Count: 24."], ["Draw the red bar 8 m.", "Draw 3 bars of 8 under it: 24 m."],
+           "“3 times as long means × 3, not + 3.”", [{"k": "barmodel", "mode": "equal", "groups": 3, "each": 8, "total": "?", "unit": "m", "answer": 24}]),
+    ],
+    "youdo": [
+        _S(["Make a train of 4 cubes.", "Make 3 trains of 4 and join them: 12."], ["Draw the 4 bar and 3 copies under it.", "12 is longer than 4."],
+           "“3 is greater than 1, so 3 × 4 is greater than 4.”", [BM(4, "3 × 4", 12), {"k": "array", "rows": 3, "cols": 4}]),
+        _S(["Make a train of 10 cubes.", "Break it in half: 5."], ["Draw the 10 bar.", "Draw half of it: 5."],
+           "“1/2 is less than 1, so the product is less.”", [BM(10, "1/2 × 10", 5), CT(10)]),
+        _S(["Make a train of 7 cubes.", "Ask: “Is 1 third of it the whole train?” No."], ["Draw a bar of 3 parts, 1 shaded.", "Not the whole bar: less than 1."],
+           "“1/3 of 7 is a part of 7, so less than 7.”", [FB(3, 1), {"k": "numberline", "from": 0, "to": 7, "marks": [7], "jumps": [[0, 2.33, "1/3 of 7"]]}]),
+        _S(["Take 5 fifth strips: 1 whole. Add 1 more fifth.", "6/5 is more than 1 whole.", "So 6/5 of 20 is more than 20."], ["Draw a bar of 20 in 5 parts of 4.", "Add 1 more part: 24."],
+           "“6/5 is 1 whole and 1 fifth more.”", [FB(5, 6), BM(20, "6/5 × 20", 24)]),
+        _S(["Take fraction strips for 3/4, 5/3 and 1/10.", "Lay each next to a whole strip.", "Only 5/3 is longer than 1 whole."], ["Draw a number line 0 to 2.", "Mark 1/10, 3/4 and 5/3. Only 5/3 is past 1."],
+           "“Only a factor greater than 1 makes the product greater than 15.”", [{"k": "fractionlines", "dens": [3, 4, 10], "to": 2, "marks": ["5/3", "3/4", "1/10"]}, FB(3, 5)]),
+        _S(["Shade 4/5 on 2 paper strips.", "Fold one strip in half, one in quarters.", "Half of it is a bigger piece than a quarter of it."], ["Draw a half strip and a quarter strip under 1 whole.", "The half is longer: B is greater."],
+           "“Same 4/5. Half of it is more than a quarter of it.”", [FB(5, 4), FB(2, 1), FB(4, 1)]),
+        _S(["Shade 3/8 on 2 paper strips.", "Fold one in half, one in thirds.", "The half piece is bigger: A."], ["Draw 1 half and 1 third under 1 whole.", "1/2 is longer, so A is greater."],
+           "“Same 3/8. Half of it is more than a third of it.”", [FB(8, 3), FB(2, 1), FB(3, 1)]),
+        _S(["Make a 30 cm strip of paper.", "Fold it into 3 equal parts of 10 cm.", "Keep 2 parts: 20 cm, shorter."], ["Draw Mona's bar 30 in 3 parts.", "Omar's bar: 2 parts, 20 cm."],
+           "“2/3 is less than 1, so Omar's plant is shorter.”", [{"k": "barmodel", "mode": "share", "total": 30, "groups": 3, "each": "?", "unit": "cm", "answer": 10}, BM(30, "2/3 × 30", 20, "cm")]),
+        _S(["Make a train of 8 cubes.", "Break it in half: 4.", "4 is less than 8, so × can make less."], ["Draw the 8 bar.", "Draw half of it: 4."],
+           "“× 1/2 makes less. One example shows Khalid is wrong.”", [BM(8, "8 × 1/2", 4), CT(8)]),
+    ],
+    "exit": [
+        _S(["Make a train of 40 cubes in 5 parts of 8.", "Keep 3 parts: 24, less than 40."], ["Draw a bar of 5 parts, 3 shaded.", "Not the whole: less than 1."],
+           "“3/5 is less than 1, so the product is less.”", [FB(5, 3), BM(40, "3/5 × 40", 24)]),
+        _S(["Take 9 quarter strips.", "4 quarters make 1 whole: 9 quarters is 2 wholes and 1 quarter.", "More than 1, so the product is more than 40."],
+           ["Draw 2 whole bars and 1 quarter.", "Number line: 9/4 is past 2."], "“9/4 is greater than 1, so the product is greater.”",
+           [FB(4, 9), BM(40, "9/4 × 40", 90)]),
+    ],
+})
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we multiply 9 × 7.", steps=["Think 10 × 7 = 70.", "Take away one 7: 63.", "Write 63."],
+        point="9 groups of 7 is one group less than 10 groups of 7.", ell="Frame: “9 times 7 is ___.”", tier2="Multiplication chart: column 7, row 9.",
+        watch="Writing 56 or 72. Response: “10 sevens is 70. Take one 7 away.”", tools=[{"k": "multchart", "col": 7, "hit": [9, 7]}, {"k": "array", "rows": 9, "cols": 7}],
+        support=_S(["Make 9 rows of 7 counters.", "Count 10 rows of 7, then take 1 row away."], ["Draw an array 9 by 7.", "Split it: 10 by 7 minus 1 row."],
+                   "“9 × 7 is 9 equal rows of 7.”", [{"k": "array", "rows": 9, "cols": 7, "showTotal": True}])),
+    _gd(intro="In this box we add eighths.", steps=["Same denominator: eighths.", "3 + 2 = 5.", "Write 5/8."],
+        point="Eighths and eighths: the parts stay eighths, we count them all.", ell="Frame: “3 eighths and 2 eighths is ___ eighths.”", tier2="Fraction bar of 8: shade 3, then 2.",
+        watch="Writing 5/16. Response: “The parts are still eighths.”", tools=[FB(8, 5)],
+        support=_S(["Take 3 eighth strips and 2 more.", "Count: 5 eighths."], ["Draw a bar of 8. Shade 3, then 2 more.", "5 shaded parts."],
+                   "“We count the parts. The size stays eighths.”", [FB(8, 5), {"k": "numberline", "from": 0, "to": 1, "den": 8, "jumps": [[0.375, 0.625, "+ 2/8"]]}])),
+    _gd(intro="In this box we subtract 1,368 from 5,204.", steps=["Ones: 4 − 8 cannot; exchange a ten: 14 − 8 = 6.", "Tens: 9 − 6 = 3 (after exchanging a hundred).", "Hundreds: 11 − 3 = 8. Thousands: 4 − 1 = 3.", "Write 3,836."],
+        point="When a column is too small we exchange 1 from the next place for 10, so the value stays the same.", ell="Frame: “5,204 take away 1,368 is ___.”",
+        tier2="Place value counters for 5,204.", watch="Writing 4,164 (taking the small digit from the big one). Response: “Top take away bottom. Exchange if you need to.”",
+        tools=[{"k": "column", "op": "-", "a": "5,204", "b": "1,368"}, {"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": 5204}],
+        support=_S(["Show 5,204 with place value counters.", "Exchange 1 hundred for 10 tens, then 1 ten for 10 ones.", "Take away 1,368 column by column."],
+                   ["Bar model: whole 5,204, part 1,368, part ?", "Count up on a number line: 1,368 to 5,368 is 4,000; back 164: 3,836."], "“Exchange keeps the value the same.”",
+                   [{"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": 5204}, {"k": "barmodel", "mode": "partwhole", "whole": 5204, "parts": [1368, "?"], "answer": 3836}])),
+    _gd(intro="In this box we find the area of a rectangle 8 cm by 3 cm.", steps=["Area = length × width.", "8 × 3 = 24.", "Write 24 cm²."],
+        point="Area counts the squares inside: 3 rows of 8 squares.", ell="Frame: “The area is ___ square centimeters.”", tier2="Grid paper: draw 8 by 3 and count.",
+        watch="Writing 22 cm (the perimeter). Response: “Area is the squares inside.”", tools=[{"k": "array", "rows": 3, "cols": 8, "showTotal": True}, {"k": "grid", "cols": 8, "rows": 3}],
+        support=_S(["Cover the rectangle with square tiles: 3 rows of 8.", "Count the tiles: 24."], ["Draw the rectangle on grid paper.", "Count in 8s: 8, 16, 24."],
+                   "“Area is how many squares cover the shape.”", [{"k": "grid", "cols": 8, "rows": 3}])),
+]
+for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g

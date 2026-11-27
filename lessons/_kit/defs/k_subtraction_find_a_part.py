@@ -24,7 +24,11 @@ def sub(w="{B}", a="{B}", b="{B}"):
 
 
 def PW(whole, parts):
-    return {"k": "partwhole", "whole": whole, "parts": parts}
+    """the part-whole tool; a missing part (None) is a "?" that shows its answer on a tap."""
+    d = {"k": "partwhole", "whole": whole, "parts": ["?" if x is None else x for x in parts]}
+    if None in parts:
+        d["answer"] = whole - sum(x for x in parts if x is not None)
+    return d
 
 
 W4, WARM = w4([
@@ -244,3 +248,99 @@ for p, g in zip(L["exit"], [
         tools=[PW(5, [3, None])], point=f"whole {M} part = part: the order.", reveals=f"Writes 5 {M} 3 = 2 with the whole first.",
         ell="Read the prompt aloud.", tier2="Allow fingers.", watch=f"Writing 3 {M} 5 or 3 + 2 = 5. Note it; reteach “the whole comes first”."),
 ]): p["guide"] = g
+
+# ---- 26 Nov: Visual / concrete support card on every problem, warm-up teacher wording and tools (QA qw7)
+def S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def add_support(L, cards):
+    for sec, lst in cards.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, s in zip(L[sec], lst):
+            p["guide"] = str(p["guide"]) + _gd(support=s)
+
+
+DC = lambda a, b: {"k": "dotcards", "n": a + b, "layout": "frame", "parts": [a, b]}
+BM = lambda w, part: {"k": "barmodel", "mode": "partwhole", "whole": w, "parts": [part, "?"], "answer": w - part}
+NT = lambda a, b, **k: {"k": "numbertrack", "from": a, "to": b, **k}
+
+# problems with no tool yet: pre-load one (tools row first in the note)
+L["prereq"][1]["guide"] = _gd(tools=[PW(9, [5, 4])]) + str(L["prereq"][1]["guide"])
+L["wedo"][1]["guide"] = _gd(tools=[PW(5, [2, 3]), BM(5, 2)]) + str(L["wedo"][1]["guide"])
+
+def card(w, part, thing="counters"):
+    """the standard hands-on and picture way for whole − part = part."""
+    o = w - part
+    return (["Put " + str(w) + " " + thing + " on the whole of a part-whole mat.", "Move " + str(part) + " to one part.", "Count the rest: " + str(o) + "."],
+            ["Draw " + str(w) + " dots. Ring " + str(part) + " of them.", "Count the dots not ringed: " + str(o) + ".", "Write " + str(w) + " − " + str(part) + " = " + str(o) + "."])
+
+
+def C(w, part, say, thing="counters", extra=()):
+    c, v = card(w, part, thing)
+    return S(c, v, say, [PW(w, [part, None]), DC(part, w - part), *extra])
+
+
+add_support(L, {
+    "prereq": [
+        C(6, 4, "“4 and 2 make 6, so the other part is 2.”"),
+        S(["Put 9 counters on the top circle of a mat.", "Split them: 5 in one part, 4 in the other.", "The 9 is all of them: the whole."], ["Draw the model.", "Color the top circle: it joins both parts."],
+          "“The whole is all of it. It is the biggest number.”", [PW(9, [5, 4]), DC(5, 4)]),
+        S(["Build a tower: 2 red cubes and 3 green cubes.", "Snap off the green part. Count: 3."], ["Draw the tower.", "Tick each green cube as you count: 3."], "“Count only the green part: 3.”",
+          [{"k": "objects", "items": [{"kind": "cube", "n": 2, "color": "red"}, {"kind": "cube", "n": 3, "color": "green"}]}]),
+    ],
+    "ido": [
+        S(["Put 2 red and 4 green counters: 6 balloons.", "Cover the 2 red with your hand.", "Count what you see: 4."], ["Draw 6 circles. Color 2 red.", "Count the ones not red: 4.", "Write 6 − 2 = 4."],
+          "“6 is 2 and 4. 6 minus 2 is 4.”", [PW(6, [2, None]), DC(2, 4)]),
+        C(8, 5, "“Start at the whole, 8. Take away the part, 5. The other part is 3.”", extra=[BM(8, 5)]),
+    ],
+    "wedo": [
+        C(5, 3, "“5 tanks, 3 with fish. 5 minus 3 is 2 with no fish.”", thing="counters (tanks)"),
+        S(["Hold 2 counters. Try to take 5 away: you cannot.", "Hold 5 counters. Take 2 away: 3 are left."], ["Draw the model 5, 2, 3.", "Trace: whole, then part, then part. Write 5 − 2 = 3."],
+          "“We start with the whole. The whole comes first.”", [PW(5, [2, None]), BM(5, 2)]),
+        C(8, 4, "“The whole is the circle with 2 lines: 8. 8 minus 4 is 4.”", extra=[{"k": "tenframe", "count": 8}]),
+        S(["Put 4 blue and 2 red cubes: 6 shirts.", "Hide the 4 blue. Count the rest: 2."], ["Draw 6 shirts. Color 4 blue.", "Count the ones not blue: 2.", "Write 6 − 4 = 2."],
+          "“Not blue is the other part: 6 minus 4 is 2.”", [PW(6, [4, None]), DC(4, 2)]),
+    ],
+    "youdo": [
+        C(5, 2, "“5 children, 2 with hats. 5 minus 2 is 3 with no hats.”", thing="counters (children)"),
+        C(7, 4, "“7 ice creams, 4 with sprinkles. 7 minus 4 is 3.”", thing="counters (ice creams)"),
+        C(6, 4, "“The parts must make 6. 4 and 2 make 6.”", extra=[{"k": "tenframe", "count": 4}]),
+        C(8, 7, "“8 is 7 and 1. 8 minus 7 is 1.”", extra=[NT(5, 10, marker=7)]),
+        C(10, 3, "“The whole is at the bottom: 10. 10 minus 3 is 7.”", extra=[{"k": "tenframe", "count": 10}]),
+        S(["Put 5 red and 3 blue cubes: 8 shapes.", "Take away the 5 red. Count the rest: 3."], ["Draw 8 shapes: 5 triangles, 3 squares.", "Cross out the triangles. Count: 3.", "Write 8 − 5 = 3."],
+          "“8 is all the shapes. Take away the triangles: 3 squares are left.”", [PW(8, [5, None]), DC(5, 3)]),
+        S(["Put 9 counters on a mat: 6 and 3.", "Cover 6: 3 are left. Cover 3: 6 are left."], ["Draw 9 dots: 6 red, 3 blue.", "Write 9 − 6 = 3 and 9 − 3 = 6."],
+          "“Both start with the whole, 9. Take away either part.”", [PW(9, [6, 3]), DC(6, 3)]),
+        S(["Hold 2 counters. Try to take 5 away: you cannot.", "Hold 5 counters. Take 2 away: 3 are left."], ["Draw the model 5, 2, 3.", "Ring the whole. Write it first: 5 − 2 = 3."],
+          "“Tiny has the right numbers in the wrong order. The whole comes first.”", [PW(5, [2, 3]), BM(5, 2)]),
+    ],
+    "exit": [
+        C(6, 2, "“6 minus 2 is 4.”"),
+        C(5, 3, "“Write the whole first: 5 minus 3 is 2.”"),
+    ],
+})
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we find the triangle.", steps=["Look at the 3 shapes.", "Count the sides: 3 is a triangle.", "Circle it."],
+        point="A triangle has 3 straight sides and 3 corners.", ell="Frame: “This is a triangle. It has 3 sides.”", tier2="Trace each shape with a finger.",
+        watch="Circling the square. Response: “Count the sides: 3 or 4?”", tools=[{"k": "shapes2d", "shapes": ["square", "triangle", "circle"], "show": ["sides"], "hideNames": True}],
+        support=S(["Hold a square, a triangle and a circle tile.", "Put a counter on each side. Find the one with 3."], ["Draw the 3 shapes.", "Number the sides. Ring the one with 3."],
+                  "“3 sides: a triangle.”", [{"k": "shapes2d", "shapes": ["square", "triangle", "circle"], "show": ["sides"]}])),
+    _gd(intro="In this box we find the longer pencil.", steps=["Look at the 2 pencils.", "Line up the ends.", "Circle the longer one."],
+        point="When the ends line up, the longer pencil goes further.", ell="Frame: “This pencil is longer.”", tier2="Lay cubes along each pencil. More cubes is longer.",
+        watch="Circling the shorter one. Response: “Which one goes further?”", tools=[{"k": "unitmeasure", "mode": "length", "items": [{"name": "top pencil", "len": 5, "color": "red"}, {"name": "bottom pencil", "len": 8, "color": "blue"}]}],
+        support=S(["Put 2 real pencils side by side.", "Line up the ends. Which one goes further?"], ["Draw the 2 pencils from the same start.", "Ring the one that goes further."],
+                  "“Line up the ends. The longer one goes further.”", [{"k": "unitmeasure", "mode": "length", "items": [{"name": "top pencil", "len": 5, "color": "red"}, {"name": "bottom pencil", "len": 8, "color": "blue"}], "units": True}])),
+    _gd(intro="In this box we find the smaller number.", steps=["Find 14 and 11 on a track.", "11 comes first.", "Circle 11."],
+        point="Both have 1 ten. 11 has 1 one, 14 has 4 ones, so 11 is smaller.", ell="Frame: “11 is smaller than 14.”", tier2="Build 11 and 14 with cubes.",
+        watch="Circling 14. Response: “Which has fewer ones?”", tools=[{"k": "compare", "a": 14, "b": 11}, NT(10, 15)],
+        support=S(["Build 11: a ten frame full and 1. Build 14: a ten frame full and 4.", "Compare the ones: 1 is fewer."], ["Draw 2 cube towers: 11 and 14.", "Ring the shorter: 11."],
+                  "“Same tens. Fewer ones makes 11 smaller.”", [{"k": "tenframe", "frames": 2, "count": 10, "count2": 1}, {"k": "compare", "a": 14, "b": 11}])),
+    _gd(intro="In this box we count backwards from 12.", steps=["Say 12, 11.", "1 less each time.", "Write 10."],
+        point="Counting back, each number is 1 less: after 11 comes 10.", ell="Frame: “12, 11, 10.”", tier2="Point back along a number track.",
+        watch="Writing 1 or 01. Response: “1 less than 11 is 10.”", tools=[NT(12, 8, hide=[10], marker=11)],
+        support=S(["Build a tower of 12 cubes.", "Take 1 off: 11. Take 1 off: 10."], ["Draw the track 12, 11, ___.", "Hop back 1 box: 10."], "“Back 1 box is 1 less.”", [NT(12, 8, hide=[10], marker=11)])),
+]

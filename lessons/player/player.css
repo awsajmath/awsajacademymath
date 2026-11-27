@@ -166,8 +166,8 @@ body.sheetmode #sheet{display:block}body.sheetmode #wrap{display:none}
 #guide .gq{border-left:4px solid #9cc3f0;padding:2px 0 2px 10px;margin:8px 0}
 #guide .gqh{font:700 14px Lexend,sans-serif;color:#1F5FA8}
 #guide .gb p{margin:2px 0 6px}#guide .gsrc a{color:#1F5FA8}
-body.guideopen #wrap{right:calc(min(330px,28vw) + 10px)}
-body.guideopen.sheetmode #sheet{right:calc(min(330px,28vw) + 10px)}
+body.guideopen:not(.gpos-top):not(.gpos-bottom) #wrap{right:calc(min(330px,28vw) + 10px)}
+body.guideopen.sheetmode:not(.gpos-top):not(.gpos-bottom) #sheet{right:calc(min(330px,28vw) + 10px)}
 #bar{scrollbar-width:thin}
 
 .stephide{visibility:hidden}
@@ -177,7 +177,8 @@ body.guideopen.sheetmode #sheet{right:calc(min(330px,28vw) + 10px)}
 .piece{transform-origin:0 0}
 .piece .rz{position:absolute;right:-9px;bottom:-9px;width:18px;height:18px;border-radius:50%;background:#1f5fa8;border:2px solid #fff;box-shadow:0 0 0 1px #1f5fa8;cursor:nwse-resize;opacity:.35;touch-action:none}
 .piece:hover .rz{opacity:1}
-.panel .rz{position:absolute;right:-2px;bottom:-2px;width:22px;height:22px;cursor:nwse-resize;touch-action:none;background:linear-gradient(135deg,transparent 50%,#333 50%);border-radius:0 0 10px 0}
+.panel .rz{position:absolute;right:-14px;bottom:-14px;width:34px;height:34px;cursor:nwse-resize;touch-action:none;border-radius:50%;background:#1F5FA8;color:#fff;border:3px solid #fff;box-shadow:0 2px 8px rgba(0,0,0,.45);display:flex;align-items:center;justify-content:center;font:700 18px/1 Lexend,sans-serif;font-style:normal;z-index:2}
+.panel .rz:hover{background:#174a85}
 .panel .ph button.zm,.panel .ph button.zp{font-size:14px;font-weight:700;border:1px solid #888;border-radius:6px;padding:0 6px}
 .hpal{display:flex;gap:6px;align-items:center;margin-bottom:6px}
 .hpal .sw{width:30px;height:30px;border-radius:50%;border:2px solid #555;cursor:pointer;padding:0;font-size:15px}
@@ -279,3 +280,75 @@ body.popopen #pkBig{background:#FFC400;color:#111}
 #guide .gq > .gtools,#guide .gthis > .gtools{margin-top:6px}
 #bar #xpBtn{background:#2E7D32;border-color:#4b9b50}
 @media (max-width:1440px){#bar #xpBtn .xl{display:none}#bar{gap:3px}#bar .sep{margin:0 1px}}
+
+/* ===== tool windows (pl1): move by the title bar or frame, resize only from the ⇲ corner, always on screen ===== */
+.panel{display:flex;flex-direction:column;touch-action:none;width:max-content}
+.panel .ph{flex:none;gap:8px;min-width:0}
+.panel .ph .pt{flex:1 1 auto;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.panel .ph .pbtns{flex:none;display:flex;align-items:center;white-space:nowrap}
+.panel .ph .pbtns button{min-width:30px;height:30px;line-height:1}
+.panel .ph button.x{background:#C0392B;border-radius:8px;font-size:18px;margin-left:8px;padding:0 8px}
+.panel .ph button.x:hover{background:#e04a3a}
+.panel .ph button.pfb{font-size:17px;border:1px solid #888;border-radius:6px;padding:0 4px}
+.panel .pb2{flex:1 1 auto;overflow:auto;min-height:0;touch-action:auto}
+.panel.moving{opacity:.92;box-shadow:0 14px 40px rgba(0,0,0,.5)}
+/* feedback: what it is about, and quick tags */
+#fbOn{background:#f2f7ff;border:2px solid #1F5FA8;border-radius:10px;padding:8px 10px;margin:0 0 10px}
+#fbOn .fbon{display:flex;align-items:flex-start;gap:8px;margin:0;font-size:16px;cursor:pointer}
+#fbOn .fbon input{width:20px;height:20px;margin:2px 0 0;flex:none}
+#fbOn b{color:#1F4E8C}
+#fbOnText{font-size:15px;color:#333;margin:4px 0 0 28px}#fbOnText:empty,#fbOnTool:empty{display:none}
+#fbOnTool{font-size:13px;color:#555;margin:3px 0 0 28px;word-break:break-word}
+.fbtags{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 10px}
+#fbm .fbtags button{border-radius:18px;padding:7px 14px;font:15px Lexend,sans-serif;background:#fff;border:2px solid #9aaabd;color:#1d2a3a}
+#fbm .fbtags button.on{background:#1F5FA8;border-color:#1F5FA8;color:#fff}
+
+/* the one teacher guide at the top or the bottom (a band; the slide or sheet gets shorter, never covered) */
+#guide .gh{gap:8px}#guide #guideTitle{flex:1 1 auto;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#guide .gpos{display:inline-flex;gap:2px;flex:none}
+#guide .gpos button{font-size:17px;width:30px;height:28px;border-radius:6px;border:1px solid rgba(255,255,255,.5)!important;padding:0;line-height:1}
+#guide .gpos button.on{background:#ffd23f!important;color:#1b1b1b!important;border-color:#ffd23f!important}
+body.gpos-top #guide,body.gpos-bottom #guide{left:6px;right:6px;width:auto;height:calc(var(--gband,220px) - 8px)}
+body.gpos-top #guide{top:6px;bottom:auto}body.hasnav.gpos-top #guide{top:58px}body.dock-zoom.hasnav.gpos-top #guide{top:6px}
+body.gpos-bottom #guide{top:auto;bottom:70px}
+body.guideopen.gpos-top #wrap,body.guideopen.gpos-top #sheet{top:var(--gband)}
+body.hasnav.guideopen.gpos-top #wrap,body.hasnav.guideopen.gpos-top #sheet{top:calc(52px + var(--gband))}
+body.guideopen.gpos-bottom #wrap,body.guideopen.gpos-bottom #sheet{bottom:calc(64px + var(--gband))}
+body.gpos-top #guide .gb,body.gpos-bottom #guide .gb{flex:1 1 auto;min-height:0;column-width:330px;column-gap:18px;column-fill:auto;overflow-x:auto;overflow-y:hidden}
+body.gpos-top #guide .gb :is(.gblk,.tws-line,.gq,.gtools,.gsupport),body.gpos-bottom #guide .gb :is(.gblk,.tws-line,.gq,.gtools,.gsupport){break-inside:avoid-column}
+body.gpos-top #guide .gsrc,body.gpos-bottom #guide .gsrc{display:none}
+
+/* Visual / concrete support card: closed until the teacher taps it (lessons._gd(support=...)) */
+#guide details.gsupport{margin:10px 0 4px;border:2px solid #2e7d5b;border-radius:10px;background:#f1f8f4;break-inside:avoid-column}
+#guide details.gsupport>summary{list-style:none;cursor:pointer;padding:8px 12px;font:700 15px Lexend,sans-serif;color:#1f6b4a;display:flex;align-items:center;gap:8px;border-radius:8px}
+#guide details.gsupport>summary::-webkit-details-marker{display:none}
+#guide details.gsupport>summary::before{content:"🧩"}
+#guide details.gsupport>summary::after{content:"Tap to open ▸";margin-left:auto;font:400 12px Lexend,sans-serif;color:#2e7d5b}
+#guide details.gsupport[open]>summary{background:#2e7d5b;color:#fff;border-radius:8px 8px 0 0}
+#guide details.gsupport[open]>summary::after{content:"Close ▾";color:#e6f4ea}
+#guide details.gsupport>summary:hover{background:#dff0e6}#guide details.gsupport[open]>summary:hover{background:#25694c}
+#guide details.gsupport h5{font:700 12px Lexend,sans-serif;letter-spacing:.05em;text-transform:uppercase;color:#1f6b4a;margin:8px 12px 2px}
+#guide details.gsupport p,#guide details.gsupport ol,#guide details.gsupport ul{margin:0 12px 4px}#guide details.gsupport ol{padding-left:20px}
+#guide details.gsupport .gtools{margin:8px 12px 2px}
+#guide details.gsupport>:last-child{margin-bottom:10px}
+
+/* ===== pen on a touch board (pl1) ===== */
+#ink.active,.spage canvas.sink.active{touch-action:none;-ms-touch-action:none}
+body.inking{overscroll-behavior:none}
+body.inking #wrap{touch-action:none}
+#penpal{position:fixed;left:8px;top:50%;transform:translateY(-50%);z-index:48;display:none;grid-template-columns:60px 60px;gap:6px;padding:8px;background:rgba(29,29,29,.94);border:2px solid #555;border-radius:16px;box-shadow:0 8px 30px rgba(0,0,0,.45);touch-action:none}
+#penpal.show{display:grid}#penpal.right{left:auto;right:8px}
+#penpal button{width:60px;height:60px;border-radius:12px;border:2px solid #555;background:#333;color:#fff;font-size:28px;line-height:1;cursor:pointer;display:flex;align-items:center;justify-content:center;padding:0}
+#penpal button.on{background:#1F5FA8;border-color:#9cc3f0}
+#penpal button.pc i{display:block;width:34px;height:34px;border-radius:50%;background:var(--c);border:3px solid #fff}
+#penpal button.pc.on{background:#555;border-color:#ffd23f;box-shadow:0 0 0 3px #ffd23f inset}
+#penpal .psz{display:block;border-radius:50%;background:#fff}
+#penpal.folded{grid-template-columns:60px}
+#penpal.folded button:not([data-p="pen"]){display:none}
+@media print{#penpal{display:none!important}}
+/* laptop / Chromebook width: the pen colors and sizes live in the big pen palette (it opens with the pen), so the toolbar
+   keeps 💬 Feedback and ⚙ Settings on screen */
+@media (max-width:1500px){#bar .sw,#bar .sizes{display:none}}
+body.gpos-bottom #guide{top:auto!important;bottom:70px!important}
+body.gpos-top #guide .gthis,body.gpos-bottom #guide .gthis{border:0;padding:0;background:none}
+#ink{width:1600px;height:900px}

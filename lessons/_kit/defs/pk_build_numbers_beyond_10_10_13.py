@@ -201,3 +201,83 @@ attach(L,
             watch="Building 3 or 13 loose counters. Note it; do not correct during the exit ticket."),
     ],
 )
+
+
+# ---- qw7 (26 Nov additions): intro + pre-loaded tools + Visual / concrete support card on every problem; warm4_guides
+from lessons import _gd as _gd26
+
+
+def _S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _add26(L, cards):
+    """cards: {section: [(intro, tools, support), ...]}; adds an intro and tools at the top (if the note has none) and the card."""
+    for sec, lst in cards.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, (intro, tools, sup) in zip(L[sec], lst):
+            g = str(p.get("guide", ""))
+            head = _gd26(intro=intro if "<h4>Introduce</h4>" not in g else None,
+                         tools=tools if "gtools" not in g.split("gsupport")[0] else None)
+            p["guide"] = head + g + _gd26(support=sup)
+
+
+def _ten(n, what="pom-poms"):
+    k = n - 10
+    return _S([f"Fill an egg box (or ten frame) with 10 {what}. Say: “10.”", f"Put {k} more in a second box.", f"Count on from 10: {', '.join(str(10 + i) for i in range(1, k + 1))}."],
+              [f"Point to the full ten frame: 10.", f"Point to 10 on the number track. Step on {k}: {n}."], f"“{n} has 10 and {k}.”",
+              [TF(n), {"k": "numbertrack", "from": 8, "to": 14, "marker": 10}])
+
+
+_add26(L, {
+    "prereq": [
+        (None, None, _S(["Put 1 counter in each box of a ten frame.", "Count: 10. No box is empty."], ["Point to each box in the picture.", "Every box is full: 10."],
+                        "“A full ten frame is 10.”", [{"k": "tenframe", "count": 10}, {"k": "fingers", "n": 10}])),
+        (None, None, _S(["Put a counter on each apple.", "Move each one as you count: 1 to 9."], ["Point to each apple in the picture.", "The last number is how many: 9."],
+                        "“One number for each apple. The last number tells how many: 9.”", [{"k": "objects", "kind": "apple", "n": 9}, {"k": "tenframe", "count": 9}])),
+    ],
+    "ido": [(None, None, _ten(13)), (None, None, _ten(11))],
+    "wedo": [
+        (None, None, _ten(12)),
+        (None, None, _S(["Build a tower of 10 yellow cubes.", "Build towers of 10 and 1, 10 and 2, 10 and 3 blue cubes.", "Stand them in a row: 10, 11, 12, 13."],
+                        ["Point along a number track 10 to 13.", "Each step is 1 more cube."], "“Each tower is 10 and 1 more cube than the last.”",
+                        [{"k": "numbertrack", "from": 10, "to": 13}, TF(13)])),
+        (None, None, _ten(12)),
+        (None, None, _S(["Walk along a floor number track: 8, 9, 10.", "Keep going: 11, 12, 13.", "Stand on each and say it."], ["Point to 10 on the track.", "Touch 11, 12, 13 and say them."],
+                        "“After 10 we say eleven, twelve, thirteen.”", [{"k": "numbertrack", "from": 8, "to": 13, "marker": 10}, TF(13)])),
+    ],
+    "youdo": [
+        (None, None, _ten(11)),
+        (None, None, _ten(12)),
+        (None, None, _S(["Make 13: a full ten frame and 3 more counters.", "Make 11: a full ten frame and 1 more.", "Put each next to its number card."],
+                        ["Point to the full frame in each picture: 10.", "Count on the rest: 13 and 11."], "“10 and 3 is 13. 10 and 1 is 11.”", [TF(13), TF(11)])),
+        (None, None, _ten(11, "counters")),
+    ],
+    "exit": [(None, None, _ten(13, "counters"))],
+})
+
+L["warm4_guides"] = [
+    _gd26(intro="In this box we find what comes next.", steps=["Say the pattern: red, blue, red, blue, red.", "Say what comes next: blue.", "Circle the blue circle."],
+          point="A pattern repeats: red, blue, red, blue, so blue comes after red.", ell="Say it together with a clap: red, blue, red, blue, red, blue.",
+          tier2="Make the pattern with red and blue cubes.", watch="Circling red. Response: “What came after red before? Blue.”",
+          tools=[{"k": "patternmaker", "pattern": "AB", "repeats": 2, "blanks": 2, "items": "colors"}],
+          support=_S(["Lay out red, blue, red, blue, red cubes.", "Say it. Put the next cube: blue."], ["Point to each circle and say its color.", "Color the next circle blue."],
+                     "“Red, blue repeats. After red comes blue.”", [{"k": "patternmaker", "pattern": "AB", "repeats": 2, "blanks": 2, "items": "colors"}])),
+    _gd26(intro="In this box we find the taller tower.", steps=["Look at the 2 towers.", "Check they stand on the same line.", "Circle the taller one: the green tower."],
+          point="The taller tower goes up higher from the same line.", ell="Frame: “The green tower is taller.” Reach up for “taller”.", tier2="Build a tower of 4 and a tower of 7 cubes.",
+          watch="Circling the shorter one. Response: “Which one goes up higher?”", tools=[{"k": "unitmeasure", "mode": "height", "items": [{"name": "blue", "len": 4, "color": "blue"}, {"name": "green", "len": 7, "color": "green"}]}],
+          support=_S(["Build towers of 4 and 7 cubes.", "Stand them side by side.", "Point to the top that is higher."], ["Draw a line across the tops.", "The green tower goes higher."],
+                     "“Same bottom line. The taller tower goes up higher.”", [{"k": "unitmeasure", "mode": "height", "items": [{"name": "blue", "len": 4, "color": "blue"}, {"name": "green", "len": 7, "color": "green"}]}])),
+    _gd26(intro="In this box we find the cube.", steps=["Look at the 3 shapes.", "Find the one with flat square faces.", "Circle the cube."],
+          point="A cube has 6 flat faces and every face is a square.", ell="Frame: “This is a cube. Its faces are squares.”", tier2="Hold a real cube, sphere and cylinder.",
+          watch="Circling the cylinder. Response: “Does it have circle faces or square faces?”", tools=[{"k": "shapes3d", "shapes": ["sphere", "cube", "cylinder"], "hideNames": True}],
+          support=_S(["Hold a sphere, a cube and a cylinder.", "Feel the faces. Find the one with all square faces."], ["Point to a face of each shape.", "Trace the square face."],
+                     "“All square faces: a cube.”", [{"k": "shapes3d", "shapes": ["sphere", "cube", "cylinder"], "show": ["faces2d"]}])),
+    _gd26(intro="In this box we count the empty boxes.", steps=["Look at the ten frame.", "Put a finger in each empty box.", "Count: 3. Circle 3."],
+          point="7 boxes are full and 3 are empty. 7 and 3 make 10.", ell="Frame: “3 boxes are empty.”", tier2="Fill a real ten frame with 7 counters.",
+          watch="Circling 7. Response: “7 are full. Count the empty ones.”", tools=[{"k": "tenframe", "count": 7}],
+          support=_S(["Put 7 counters on a ten frame.", "Put a different counter in each empty box: 3."], ["Point to each empty box in the picture.", "Count them: 3."],
+                     "“7 and 3 make 10. 3 are empty.”", [{"k": "tenframe", "count": 7}, {"k": "partwhole", "whole": 10, "parts": [7, "?"], "answer": 3}])),
+]

@@ -24,7 +24,7 @@ L = dict(
     warm4=[
         dict(q=big("7 × 8 ="), a="56", slide="7 × 8 = ___", strand="Multiply", when="fluency", calc=True),
         dict(q=f'Complete.{big("1 m = {B} cm")}', a="100", slide="1 m = ___ cm", strand="Length", when="last term"),
-        dict(q=big("1/4 + 2/4 ="), a="3/4", slide="1/4 + 2/4 = ___", strand="Fractions", when="last month", calc=True),
+        dict(q=f'Complete.{big("4 quarters = {B} whole")}', a="1", slide="4 quarters = ___ whole", strand="Fractions", when="last month"),
         dict(q=f'Write the time.<div class="vis">{__import__("svg").clock(7, 20, r=58)}</div>{fr("{B}")}', a="7:20",
              slide="What time does the clock show?", strand="Time", when="last week"),
     ],
@@ -42,7 +42,7 @@ L = dict(
         stem="The difference between ___ and ___ is ___.",
     ),
     ido=[
-        dict(wide=True, prompt="Find 3,008 − 2,990. Count on from 2,990.", svg=nline([2990, 3000, 3008], ["+10", "+8"]),
+        dict(prompt="Find 3,008 − 2,990. Count on from 2,990.", svg=nline([2990, 3000, 3008], ["+10", "+8"], W=400),
              work=fr(f"3,008 − 2,990 = {BOX}"), a="18"),
         dict(prompt="Look at the towers. What stays the same?", svg=towers([(6, 4), (5, 3), (4, 2)]),
              work=frs(f"6 − 4 = {SBOX}", f"5 − 3 = {SBOX}", f"4 − 2 = {SBOX}"), a="2, 2, 2: the difference stays the same."),
@@ -75,12 +75,12 @@ L = dict(
              a="4,150 (5,147 − 1,000 = 4,147, then add 3)"),
         dict(stars=3, prompt="A mall has 3,002 lights. 1,785 lights are blue. How many lights are not blue? Subtract 3 from both numbers.",
              work=True, multistep=True, a="2,999 − 1,782 = 1,217 lights"),
-        dict(stars=3, prompt="Eva works out 7,385 − 1,999. Eva subtracts 2,000. Then Eva adds 1. Explain why Eva adds 1.",
-             work=lines(2), a="2,000 is 1 more than 1,999, so Eva took away 1 too many. Eva adds 1 back: 5,386."),
+        dict(stars=3, prompt="Eva works out 4,562 − 1,999. Eva subtracts 2,000. Then Eva adds 1. Explain why Eva adds 1.",
+             work=lines(2), a="2,000 is 1 more than 1,999, so Eva took away 1 too many. Eva adds 1 back: 2,563."),
     ],
     exit=[
-        dict(wide=True, prompt="Work out 2,907 − 1,999. Use a quick way.", work=big(f"2,907 − 1,999 = {BOX}"), a="908"),
-        dict(wide=True, prompt="True or false? To work out 5,000 − 3,724, I can work out 4,999 − 3,723.", work=TF,
+        dict(prompt="Find 2,907 − 1,999. Use a quick way.", work=big(f"2,907 − 1,999 = {BOX}"), a="908"),
+        dict(prompt="True or false? To work out 5,000 − 3,724, I can work out 4,999 − 3,723.", work=TF,
              a="True. Both numbers are 1 less, so the difference is the same (1,276)."),
     ],
 )
@@ -123,7 +123,7 @@ L["learn_guide"] = _gd(intro="In this lesson we will choose a quick way to subtr
     tier2="Concrete first: two cube towers; take 1 cube off each and see the gap stays the same.",
     watch="Students who always use the column method. Response: “Try both. Which was quicker for these numbers?”")
 
-finish(L, {
+_NOTES = {
     "prereq": [
         dict(intro="In this problem we go back to 100.", point="105 is 5 more than 100, so take away 5.",
              steps=["105 is 100 and 5.", "Take away the 5.", "Write 5."], ell="Frame: “105 − 5 = 100.”",
@@ -215,8 +215,8 @@ finish(L, {
         dict(intro="In this problem we explain Eva's method.", point="2,000 is 1 more than 1,999, so Eva took away 1 too many and adds it back.",
              steps=["1. Compare 1,999 and 2,000.", "2. Which is more? By how much?", "3. Write: “Eva adds 1 because ___.”"],
              tell="“Say why, not only the answer.”", ell="Frame: “Eva adds 1 because she took away 1 too many.”",
-             tier2="Number line: back 2,000, then forward 1.", watch="Writing only 5,386. Response: “Why does Eva add 1?”",
-             tools=[NLT(5300, 7400, 100, [[7385, 5385, "−2,000"], [5385, 5386, "+1"]])], reveals="Explains adjusting and correcting."),
+             tier2="Number line: back 2,000, then forward 1.", watch="Writing only 2,563. Response: “Why does Eva add 1?”",
+             tools=[NLT(2500, 4600, 100, [[4562, 2562, "−2,000"], [2562, 2563, "+1"]])], reveals="Explains adjusting and correcting."),
     ],
     "exit": [
         dict(intro="In this problem we work out 2,907 − 1,999.", point="Adjust: 2,908 − 2,000 = 908.",
@@ -226,5 +226,91 @@ finish(L, {
              ell="Point to “true” and “false”.", tier2="Allow cubes.",
              watch="Circling False. Note it.", reveals="Understands the same difference.", tools=[SUBT(4999, 3723)]),
     ],
-})
+}
+
+# Visual / concrete support card for every problem (27 Nov), in the order of the lists above.
+SP = lambda c, v, say, ideas, tools: dict(concrete=c, visual=v, say=say, ideas=ideas, tools=tools)
+TW = lambda a, b: {"k": "barmodel", "mode": "compare", "bars": [{"label": "A", "value": a}, {"label": "B", "value": b}], "diff": "?", "answer": a - b}
+_SUP = {
+    "prereq": [
+        SP(["Make 105 with 1 hundred and 5 ones.", "Take away ones until only the hundred is left.", "Count what you took: 5."], ["Draw a number line from 100 to 105.", "Jump back to 100. Count the steps."],
+           "“105 is 100 and 5. Take away the 5.”", "Do 15 − ? = 10 first.", [NLT(98, 106, 1, [[105, 100, "−5"]])]),
+        SP(["Count back 1 on a number line from 2,000.", "Say the number just before: 1,999."], ["Draw a line from 1,997 to 2,001.", "Circle the number before 2,000."],
+           "“1 less is the number just before.”", "Do 1 less than 200 first: 199.", [NLT(1997, 2002, 1, [[2000, 1999, "−1"]])]),
+        SP(["Make 700 with 7 hundred counters.", "Exchange 1 hundred for 10 tens, 1 ten for 10 ones.", "Take away 3 hundreds, 4 tens, 8 ones: 352."], ["Draw a number line.", "Count on from 348 to 350 (+2), to 400 (+50), to 700 (+300)."],
+           "“0 ones and 0 tens: we exchange twice. It is slow.”", "Count on from 348 instead: 2 + 50 + 300.", [SUBT(700, 348), {"k": "pvchart", "digits": 700}]),
+    ],
+    "ido": [
+        SP(["Walk a floor number line from 2,990 to 3,000: 10 steps of 1 ten.", "Walk on to 3,008: 8 more steps.", "10 + 8 = 18."], ["Draw an open number line.", "Jump to 3,000, then to 3,008.", "Add the jumps."],
+           "“The numbers are close. The gap is small. Count on.”", "Do 308 − 290 first.", [NLT(2990, 3010, 2, [[2990, 3000, "+10"], [3000, 3008, "+8"]])]),
+        SP(["Build towers of 6 and 4 cubes.", "Take 1 cube off each tower. Compare: still 2 more.", "Do it again."], ["Draw 2 bars: 6 and 4. Mark the gap.", "Draw 5 and 3. Mark the gap."],
+           "“Take the same from both. The gap stays the same.”", "Use 2 children's heights: both sit down, the gap stays.", [TW(6, 4), TW(5, 3)]),
+        SP(["Build towers of 7 and 3 cubes (700 and 348 made small).", "Take 1 off each: the gap stays the same.", "Now subtract 699 − 347: no exchange."], ["Draw a number line with 348 and 700.", "Slide both back 1: 347 and 699. The gap is the same."],
+           "“Both numbers 1 less: the same difference, and no exchange.”", "Do 100 − 48 and 99 − 47 first.", [SUBT(699, 347), NLT(340, 710, 10, [[348, 700, "352"], [347, 699, "352"]])]),
+    ],
+    "wedo": [
+        SP(["Walk a number line from 696 to 700: 4 steps.", "Walk on to 704: 4 steps.", "4 + 4 = 8."], ["Draw an open number line.", "Jump to 700, then to 704."],
+           "“Jump to the round number first.”", "Count on fingers from 696.", [NLT(694, 706, 1, [[696, 700, "+4"], [700, 704, "+4"]])]),
+        SP(["Write 5,900 and 1,652 on cards.", "Take 1 from each: 5,899 and 1,651.", "Subtract in columns: no exchange."], ["Write both subtractions in columns.", "Look: 5,899 has no zeros to exchange from."],
+           "“Both numbers 1 less. The difference stays the same.”", "Do 900 − 652 and 899 − 651 first.", [SUBT(5899, 1651), SUBT(5900, 1652)]),
+        SP(["Make 7,385 with counters.", "Take away 2 thousands: 5,385.", "We took 1 too many. Put 1 back: 5,386."], ["Draw a number line from 7,385.", "Jump back 2,000, then forward 1."],
+           "“1,999 is 1 less than 2,000. Take 2,000, then add 1 back.”", "Do 385 − 199 first: take 200, add 1.", [NLT(5300, 7400, 100, [[7385, 5385, "−2,000"], [5385, 5386, "+1"]])]),
+        SP(["Build towers of 8 and 5 cubes.", "Take 1 off each. Is the gap the same?", "So 6,800 − 4,538 = 6,799 − 4,537."], ["Draw 2 number lines: 4,538 to 6,800 and 4,537 to 6,799.", "Both gaps are the same."],
+           "“Both numbers are 1 less, so the difference is the same.”", "Use thumbs up for True, thumbs down for False.", [SUBT(6799, 4537), TW(8, 5)]),
+    ],
+    "youdo": [
+        SP(["Walk a number line from 897 to 900: 3 steps.", "Walk on to 902: 2 steps.", "3 + 2 = 5."], ["Draw an open number line.", "Write +3 and +2 on the jumps."],
+           "“The numbers are close, so we count on.”", "Count on with fingers from 897.", [NLT(895, 904, 1, [[897, 900, "+3"], [900, 902, "+2"]])]),
+        SP(["Walk a number line from 1,894 to 1,900: 6 steps.", "Walk on to 1,902: 2 steps.", "6 + 2 = 8."], ["Draw an open number line.", "Jump to 1,900, then to 1,902."],
+           "“Jump to the round number first.”", "Do 102 − 94 first.", [NLT(1892, 1904, 1, [[1894, 1900, "+6"], [1900, 1902, "+2"]])]),
+        SP(["Make 2,027 with counters.", "Take away 2 thousands: 27.", "We took 1 too many. Put 1 back: 28."], ["Draw a number line from 1,999 to 2,027.", "Jump +1 to 2,000, then +27."],
+           "“2,000 is 1 more than 1,999, so add 1 back.”", "Count on from 1,999 to check.", [NLT(1995, 2030, 5, [[1999, 2000, "+1"], [2000, 2027, "+27"]])]),
+        SP(["Write 6,000 and 2,145 on cards.", "Take 1 from each: 5,999 and 2,144.", "Subtract in columns: no exchange."], ["Write 5,999 − 2,144 in columns.", "9 − 4, 9 − 4, 9 − 1, 5 − 2."],
+           "“6,000 has zeros. 5,999 has none, so no exchange.”", "Do 1,000 − 145 as 999 − 144 first.", [SUBT(5999, 2144), SUBT(6000, 2145)]),
+        SP(["Build towers of 5 and 3 cubes.", "Take 1 off both. Add 1 to both. The gap stays.", "Take 1 off only one tower: the gap changes."], ["For each card, write the change under each number: −1 −1, +1 +1.", "Same change on both: circle it."],
+           "“The same change to both numbers keeps the difference.”", "Check one card at a time.", [SUBT(3000, 1276), SUBT(2999, 1275)]),
+        SP(["Make 5,147 with counters.", "Take away 1 thousand: 4,147.", "997 is 3 less than 1,000: put 3 back: 4,150."], ["Draw a number line from 5,147.", "Jump back 1,000, then forward 3."],
+           "“We took 3 too many, so we add 3 back.”", "Do 147 − 97 first: take 100, add 3.", [NLT(4100, 5200, 100, [[5147, 4147, "−1,000"], [4147, 4150, "+3"]]), SUBT(5147, 997)]),
+        SP(["Write 3,002 and 1,785 on cards.", "Take 3 from each: 2,999 and 1,782.", "Subtract in columns: 1,217."], ["Draw a part-whole bar: whole 3,002, part 1,785 blue.", "The other part is not blue."],
+           "“The lights that are not blue are the other part. Find the difference.”", "Count on from 1,785 to 3,002 to check.", [{"k": "partwhole", "whole": 3002, "parts": [1785, "?"]}, SUBT(2999, 1782)]),
+        SP(["Make 4,562 with counters.", "Take away 2 thousands: 2,562.", "1,999 is 1 less than 2,000. Put 1 back: 2,563."], ["Draw a number line from 4,562.", "Jump back 2,000, forward 1. Ring the + 1."],
+           "“Eva took away 1 too many, so she adds 1 back.”", "Try it with 12 − 9: take 10, add 1.", [NLT(2500, 4600, 100, [[4562, 2562, "−2,000"], [2562, 2563, "+1"]])]),
+    ],
+    "exit": [
+        SP(["Make 2,907. Take away 2 thousands: 907.", "Put 1 back: 908."], ["Draw a number line: back 2,000, forward 1."],
+           "“1,999 is 1 less than 2,000.”", "Exit ticket: support only after the student tries alone.", [NLT(900, 2950, 50, [[2907, 907, "−2,000"], [907, 908, "+1"]])]),
+        SP(["Build towers of 5 and 3 cubes.", "Take 1 off each. Is the gap the same?"], ["Write −1 under 5,000 and under 3,724."],
+           "“The same change to both numbers keeps the difference.”", "Exit ticket: support only after the student tries alone.", [SUBT(4999, 3723)]),
+    ],
+}
+for _sec, _ss in _SUP.items():
+    assert len(_ss) == len(_NOTES[_sec]), _sec
+    for _n, _s in zip(_NOTES[_sec], _ss):
+        _n["support"] = _s
+finish(L, _NOTES)
+
+# Warm-up teacher wording, tools and support for each of the 4 boxes (27 Nov).
+L["warm4_guides"] = [
+    _gd(intro="In this box we multiply 7 by 8.", steps=["Read 7 × 8.", "Use 5 × 8 = 40.", "2 × 8 = 16. 40 + 16 = 56."],
+        point="7 × 8 is 7 groups of 8. Split 7 into 5 and 2.", ell="Frame: “7 × 8 = ___.”", tier2="Give a multiplication chart, 8s column.",
+        watch="Writing 54 or 15 (7 + 8). Response: “7 groups of 8. Use 5 × 8 first.”", tools=[{"k": "multchart", "col": 8, "hit": [7, 8]}, {"k": "array", "rows": 7, "cols": 8, "split": 5, "showTotal": True}],
+        support=SP(["Make 7 rows of 8 counters.", "Count 5 rows: 40. Count 2 rows: 16.", "Add: 56."], ["Draw an array of 7 rows of 8.", "Draw a line after 5 rows."],
+                   "“5 eights and 2 eights make 7 eights.”", "Count in 8s on fingers.", [{"k": "equalgroups", "groups": 7, "each": 8}])),
+    _gd(intro="In this box we change meters to centimeters.", steps=["1 meter is 100 centimeters.", "Write 100."],
+        point="A meter stick has 100 centimeters on it.", ell="Frame: “1 m = ___ cm.”", tier2="Show a meter stick.",
+        watch="Writing 10 or 1,000. Response: “Count the 10s on the meter stick.”", tools=[{"k": "ruler", "unit": "cm", "length": 30}, {"k": "convert", "pair": "m-cm", "rows": [1, 2, 3]}],
+        support=SP(["Lay 10 rods of 10 cm along a meter stick.", "Count in 10s: 100 cm."], ["Draw a long bar for 1 m.", "Split it into 10 parts of 10 cm."],
+                   "“1 meter is 100 centimeters.”", "Count in 10s to 100 first.", [{"k": "convert", "pair": "m-cm", "rows": [1, 2, 3]}])),
+    _gd(intro="In this box we make a whole from quarters.", steps=["A whole has 4 quarters.", "4 quarters make 1 whole.", "Write 1."],
+        point="When all 4 equal parts are there, we have 1 whole.", ell="Frame: “4 quarters = ___ whole.”", tier2="Give a circle cut into 4 quarters.",
+        watch="Writing 4. Response: “Put the 4 parts together. How many wholes?”", tools=[{"k": "fractionbar", "den": 4, "shaded": 4}, {"k": "fractioncircles"}],
+        support=SP(["Put 4 quarter pieces together.", "They make 1 whole circle."], ["Draw a bar with 4 parts.", "Shade all 4: 1 whole."],
+                   "“4 quarters make 1 whole.”", "Fold a paper square into quarters and open it.", [{"k": "fractionbar", "den": 4, "shaded": 4}])),
+    _gd(intro="In this box we read the time.", steps=["The short hand is just past 7.", "The long hand is on 4: 4 fives is 20.", "Write 7:20."],
+        point="The long hand counts minutes in 5s: 4 is 20 minutes.", ell="Frame: “It is ___ : ___.”", tier2="Give a clock to move the hands.",
+        watch="Writing 4:35 (hands swapped). Response: “The short hand is the hour.”", tools=[{"k": "clock", "time": "7:20"}],
+        support=SP(["Set 7:20 on a clock.", "Count the minutes in 5s: 5, 10, 15, 20."], ["Draw the clock face.", "Write 5, 10, 15, 20 next to 1, 2, 3, 4."],
+                   "“The short hand shows the hour. The long hand shows the minutes.”", "Read the hour first, then the minutes.", [{"k": "clock", "time": "7:20", "digital": True}])),
+]
+for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g
 nofrac(L)

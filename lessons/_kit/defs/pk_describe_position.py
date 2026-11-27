@@ -155,16 +155,16 @@ for p, g in zip(L["wedo"], [
 ]): p["guide"] = g
 for p, g in zip(L["youdo"], [
     _gd(point="On means on top. The cat on the table is on its top.", ell="Frame: “The cat is on the table.”", tier2="Put a real toy on a table first.",
-        steps="1. Look at both pictures. 2. Find the table top. 3. Which cat is on top? 4. Circle it.", tell="“On is on top.”",
+        steps=["Look at both pictures.", "Find the table top.", "Which cat is on top?", "Circle it."], tell="“On is on top.”",
         watch="Circling the cat under the table. Response: “Is it on top or lower down? Lower down is under.”"),
     _gd(point="Under means lower down. The duck under the chair is below the seat.", ell="Frame: “The duck is under the chair.”", tier2="Put a real toy under a real chair.",
-        steps="1. Look at both ducks. 2. Find the seat. 3. Which duck is lower down? 4. Color that duck.", tell="“Under is lower down.”",
+        steps=["Look at both ducks.", "Find the seat.", "Which duck is lower down?", "Color that duck."], tell="“Under is lower down.”",
         watch="Coloring the duck on the chair. Response: “Is that duck on the seat or lower down?”"),
     _gd(point="★★ Draw on: the ball goes on the top of the table.", ell="Frame: “The ball is on the table.”", tier2="Put a real ball on a real table first, then draw.",
-        steps="1. Find the top of the table. 2. Draw a ball sitting on top. 3. Say: The ball is on the table.", tell="“On is on top.”",
+        steps=["Find the top of the table.", "Draw a ball sitting on top.", "Say: The ball is on the table."], tell="“On is on top.”",
         watch="Drawing under the table. Response: “Where is the top? On means on top.”"),
     _gd(point="★★★ Behind means at the back: we see only part of teddy.", ell="Frame: “Teddy is behind the box.”", tier2="Act it with a real toy and box.",
-        steps="1. Look at all 3. 2. Which teddy is at the back, part hidden? 3. Circle it.", tell="“Behind is at the back. We see only part of it.”",
+        steps=["Look at all 3 pictures.", "Which teddy is at the back, part hidden?", "Circle it."], tell="“Behind is at the back. We see only part of it.”",
         watch="Circling the teddy on the box. Response: “Is it on top or at the back? Can we see all of it?”", reveals="Can tell behind from in front of and on. Skip if overloaded."),
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [
@@ -175,4 +175,116 @@ for p, g in zip(L["exit"], [
 
 # ---------- 4-box warm-up, 2x2, easy to hard (Tim, 24 Nov: PK uses 4 boxes like other grades) ----------
 from defs import _pk_w4 as w
-w.w4(L, [w.dots(3), w.shape_pick("triangle", ["square", "circle", "triangle"], "triangle", when="last week"), w.old(L, 1, "last month"), w.old(L, 0, "last month")])
+w.w4(L, [w.dots(3), w.shape_pick("triangle", ["square", "circle", "triangle"], "triangle", when="last week"), w.old(L, 1, "last month"),
+         w.pattern_next(["car", "ball", "car", "ball"], ["ball", "car", "teddy"], "car", when="last month")])  # was a 2nd counting box (QA qw7)
+
+
+# ---- qw7 (26 Nov additions): intro + pre-loaded tools + Visual / concrete support card on every problem; warm4_guides
+from lessons import _gd as _gd26
+
+
+def _S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _add26(L, cards):
+    """cards: {section: [(intro, tools, support), ...]}; adds an intro and tools at the top (if the note has none) and the card."""
+    for sec, lst in cards.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, (intro, tools, sup) in zip(L[sec], lst):
+            g = str(p.get("guide", ""))
+            head = _gd26(intro=intro if "<h4>Introduce</h4>" not in g else None,
+                         tools=tools if "gtools" not in g.split("gsupport")[0] else None)
+            p["guide"] = head + g + _gd26(support=sup)
+
+
+def _add26s(L, cards):
+    """cards: {section: [(intro, steps, tools, support), ...]}: Introduce, How to do it (when missing) and Tools at the top, the card at the end."""
+    for sec, lst in cards.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, (intro, steps, tools, sup) in zip(L[sec], lst):
+            g = str(p.get("guide", ""))
+            head = _gd26(intro=intro, steps=steps if "How to do it" not in g else None, tools=tools)
+            p["guide"] = head + g + _gd26(support=sup)
+
+
+POS = lambda obj="teddy", hide=True: {"k": "position", "obj": obj, "hide": hide}
+_add26s(L, {
+    "prereq": [
+        ("In this problem we find the teddy.", ["Look at the 3 toys.", "Name each one: ball, car, teddy.", "Circle the teddy."],
+         [{"k": "objects", "items": [{"kind": "ball", "n": 1, "color": "yellow"}, {"kind": "car", "n": 1, "color": "red"}, {"kind": "teddy", "n": 1}]}],
+         _S(["Put a real ball, car and teddy on the table.", "Say each name. Give me the teddy."], ["Point to each picture and say its name.", "Circle the teddy."],
+            "“This is a teddy.”", [{"k": "objects", "items": [{"kind": "ball", "n": 1, "color": "yellow"}, {"kind": "car", "n": 1, "color": "red"}, {"kind": "teddy", "n": 1}]}])),
+        ("In this problem we point to the table and the teddy.", ["Say: “Point to the table.”", "Say: “Point to the teddy.”", "Ask: “Is the teddy near the table?”"],
+         [POS(hide=False)],
+         _S(["Touch a real table. Say “table”.", "Put a teddy next to it. Touch the teddy. Say “teddy”."], ["Point to the table in the picture.", "Point to the teddy."],
+            "“First we name things. Then we can say where they are.”", [POS(hide=False)])),
+    ],
+    "ido": [
+        ("In this problem we say where teddy is: under the table.", ["Point to the table top.", "Move your finger down to teddy.", "Say: “Teddy is under the table.”"],
+         [POS()], _S(["Put a real teddy under a real table.", "Crouch low and point: under."], ["Point to the table top, then down to teddy.", "Say: “Teddy is lower down.”"],
+                     "“The table is on top. Teddy is lower down: under.”", [POS()])),
+        ("In this problem teddy is between 2 cones.", ["Point to one cone.", "Point to teddy.", "Point to the other cone.", "Say: “Teddy is between the cones.”"],
+         [{"k": "objects", "items": [{"kind": "cup", "n": 2, "color": "orange"}, {"kind": "teddy", "n": 1}], "label": "Picture counters: 2 cones and teddy"}],
+         _S(["Stand 2 cups (cones) apart. Put a teddy in the middle.", "Touch cone, teddy, cone."], ["Point to each cone, then to teddy in the middle."],
+            "“A cone on each side. Teddy is in the middle: between.”", [{"k": "objects", "items": [{"kind": "cup", "n": 2, "color": "orange"}, {"kind": "teddy", "n": 1}], "label": "Picture counters: 2 cones and teddy"}])),
+    ],
+    "wedo": [
+        ("In this problem teddy is in the box.", ["Point to the box.", "Is teddy inside?", "Say: “Teddy is in the box.”"],
+         [POS()], _S(["Put a real teddy inside a real box.", "Cup your hands: in."], ["Trace the box around teddy with a finger."],
+                     "“The box is all round teddy: in.”", [POS()])),
+        ("In this problem we find teddy behind the bush.", ["Look: we see only teddy's head.", "Teddy is at the back.", "Say: “Teddy is behind the bush.”"],
+         [POS()], _S(["Hide a real teddy behind a chair.", "Find it. Say: “Teddy is behind the chair.”"], ["Point to the bush, then to teddy's head.", "Teddy is at the back, part hidden."],
+                     "“Behind means at the back. We see only part of it.”", [POS()])),
+        ("In this problem we find the duck on the box.", ["Look at both ducks.", "Find the box top.", "Point to the duck on top.", "Say: “This duck is on the box.”"],
+         [POS("cup")], _S(["Put a cube on a cup, then in the cup.", "Flat hand for on, cupped hands for in."], ["Point to the top of each box.", "Is the duck on the top or inside?"],
+                          "“On is on top. In is inside.”", [POS("cup")])),
+        ("In this problem we listen and move teddy.", ["Say: “Put teddy in the box.”", "Then behind the box.", "Then on the box.", "Say the sentence after each move."],
+         [POS(hide=False)], _S(["Give a child a real teddy and box.", "Say one word at a time: in, behind, on.", "The child moves teddy. All say the sentence."],
+                               ["Show a picture card for each word.", "The child copies the picture with teddy."], "“The word tells where teddy goes.”", [POS(hide=False)])),
+    ],
+    "youdo": [
+        ("In this problem we find the cat on the table.", None, [POS("cup")],
+         _S(["Put a toy cat on a real table, then under it.", "Say on, under."], ["Point to the table top in each picture.", "Circle the cat on the top."],
+            "“On is on top.”", [POS("cup")])),
+        ("In this problem we find the duck under the chair.", None, [POS("ball")],
+         _S(["Put a toy duck on a chair, then under it.", "Say on, under."], ["Point to the seat in each picture.", "Color the duck lower down."],
+            "“Under is lower down, below the seat.”", [POS("ball")])),
+        ("In this problem we draw a ball on the table.", None, [POS("ball")],
+         _S(["Put a real ball on a real table.", "Touch the top. Say “on”."], ["Trace the table top with a finger.", "Draw the ball sitting on it."],
+            "“On is on top.”", [POS("ball")])),
+        ("In this problem we find the teddy behind the box.", None, [POS()],
+         _S(["Put a real teddy in front of, behind and on a box.", "Ask: “Can you see all of teddy?”"], ["Point to each picture.", "Find the teddy that is part hidden. Circle it."],
+            "“Behind is at the back. We see only part of it.”", [POS()])),
+    ],
+    "exit": [
+        ("In this problem we say where teddy is.", ["Point to the chair.", "Point to teddy.", "Say: “Teddy is under the chair.”", "Put a real teddy behind a box."],
+         [POS()], _S(["Put a real teddy under a real chair.", "Crouch low: under.", "Then put teddy behind a box."], ["Point to the seat, then down to teddy."],
+                     "“Teddy is lower down: under the chair.”", [POS()])),
+    ],
+})
+
+L["warm4_guides"] = [
+    _gd26(intro="In this box we count the dots.", steps=["Touch each dot.", "Say one number for each dot.", "The last number is how many: 3."],
+          point="The last number we say tells how many: 3.", ell="Frame: “There are 3 dots.”", tier2="Put a counter on each dot.",
+          watch="Counting a dot twice. Response: “Touch each dot once.”", tools=[{"k": "dice", "n": 1, "value": 3}],
+          support=_S(["Put a counter on each dot.", "Count: 1, 2, 3."], ["Draw 3 dots.", "Tick each dot as you count."], "“The last number tells how many: 3.”",
+                     [{"k": "dotcards", "n": 3}, {"k": "fingers", "n": 3}])),
+    _gd26(intro="In this box we find the triangle.", steps=["Look at the 3 shapes.", "Count the corners.", "Circle the shape with 3 corners."],
+          point="A triangle has 3 straight sides and 3 corners.", ell="Frame: “This is a triangle. It has 3 corners.”", tier2="Trace each shape with a finger.",
+          watch="Circling the square. Response: “Count the corners: 3 or 4?”", tools=[{"k": "shapes2d", "shapes": ["square", "circle", "triangle"], "hideNames": True}],
+          support=_S(["Hold a square, a circle and a triangle block.", "Touch each corner and count."], ["Draw a triangle.", "Dot its 3 corners."],
+                     "“3 corners, 3 sides: a triangle.”", [{"k": "shapes2d", "shapes": ["square", "circle", "triangle"], "show": ["vertices"]}])),
+    _gd26(intro="In this box we find the full cup.", steps=["Look at both cups.", "Find the one with water to the top.", "Circle it."],
+          point="Full means it holds as much as it can: water to the top.", ell="Frame: “This cup is full.”", tier2="Pour water into a real cup until it is full.",
+          watch="Circling the empty cup. Response: “Is there any water in it?”", tools=[{"k": "jug", "scale": False, "jugs": [0, 1]}],
+          support=_S(["Pour water into a clear cup to the top.", "Put an empty cup next to it. Say full, empty."], ["Point to each cup.", "Circle the one with water to the top."],
+                     "“Full means to the top.”", [{"k": "jug", "scale": False, "jugs": [0, 1]}])),
+    _gd26(intro="In this box we find what comes next in the pattern.", steps=["Say the pattern: car, ball, car, ball.", "Say what comes next: car.", "Circle the car."],
+          point="An AB pattern repeats: car, ball, again and again. After ball comes car.", ell="Clap and say: “car, ball, car, ball, car.”", tier2="Point to each picture as you say it.",
+          watch="Circling the ball. Response: “What comes after ball? Say it again.”", tools=[{"k": "patternmaker", "pattern": "AB", "repeats": 2, "blanks": 1, "items": "objects"}],
+          support=_S(["Make the pattern with a toy car and a ball: car, ball, car, ball.", "Say it. Put the next one: a car."], ["Point to each picture and say it.", "Say the next one: car."],
+                     "“Car, ball, car, ball ... car comes next.”", [{"k": "patternmaker", "pattern": "AB", "repeats": 2, "blanks": 1, "items": "objects"}])),
+]

@@ -22,7 +22,7 @@ L = dict(
     warm4=[
         C("12 × 6 =", "72", "Multiply", "fluency"),
         Wb(f'Simplify.{big(f"6/8 = {SFB}")}', "3/4", "Simplify 6/8.", "Fractions", "last month"),
-        C("3.45 + 2.7 =", "6.15", "Decimals", "last month"),
+        C("4,358 + 2,764 =", "7,122", "Addition", "last month"),
         Wb(f'Round 4,567,890 to the nearest million.{big(BOX)}', "5,000,000", "Round 4,567,890 to the nearest million.", "Place value", "last term"),
     ],
     prereq=[
@@ -84,7 +84,7 @@ L["guide"] = guide(
     dnm="The SAME pair has both links. A sequence rule can be + or ×: 3, 6 can go on to 9 or to 12. Never “add the two terms”.",
     model="Two-way arrows on one pair, comparison bars (added on, or copied), then a double number line read across (+) and down (×).",
     avoid="The ratio symbol (:) and the word “ratio” (later steps). Treating a sequence rule as fixed after 2 terms.",
-    rotate="multiply facts (fluency), simplifying fractions (last month), adding decimals (last month), rounding (last term)",
+    rotate="multiply facts (fluency), simplifying fractions (last month), column addition (last month), rounding (last term)",
     checks=["30 is 6 times the size of 5.", "The inverse of × 4 is ÷ 4.", "4, 8, 12, 16."],
     gate="if “times the size” is not secure, stay here: get from 5 to 30 by × 6 and by + 25 with cubes (TA pre-teach).",
     vocab=[("times the size", "how many of one fit in the other"), ("inverse", "the operation that undoes it"), ("multiply", "make equal groups")],
@@ -174,7 +174,7 @@ for p, g in zip(L["exit"], [
          tier2="No prompting.", watch="28 again. Note who adds the terms.", reveals="Uses one rule consistently.", tools=[MC_T(3)]),
 ]): p["g"] = g
 
-done(L, ["multiply facts", "simplify fractions", "add decimals", "rounding"],
+done(L, ["multiply facts", "simplify fractions", "column addition", "rounding"],
      "Read the boxes aloud. Have a multiplication chart, fraction strips and a place value chart.",
      dict(intro="In this lesson we will link 2 numbers in 2 ways: how much more, and how many times the size.",
           point="Adding compares by a difference; multiplying compares by a scale. The bars show it: add a piece, or make copies. Both are true for the same pair.",
@@ -182,3 +182,96 @@ done(L, ["multiply facts", "simplify fractions", "add decimals", "rounding"],
           student="“8 is ___ more than 2. 8 is ___ times the size of 2.” Choral, partner, alone.",
           tier2="Cube towers or bar strips for every pair before the arrows.",
           watch="Students who see only the add link. Response: “Now how many times the size?”"))
+
+
+# ---------- 26 Nov: Visual / concrete support card on every problem + warm-up guides (QA qw6 part 4)
+from lessons import _gd as _gd26
+from defs._yb39 import FB_T, PV_T, COL_T
+def _S(c, v, s, t, i=None):
+    return dict(concrete=c, visual=v, say=s, tools=t, **({"ideas": i} if i else {}))
+_SUP = {
+    "prereq": [
+        _S(["Make 6 towers of 5 cubes.", "Stand a tower of 30 cubes beside them.", "Count the towers: 6."],
+           ["Draw a bar of 30.", "Split it into parts of 5.", "Count the parts: 6."], "“How many 5s make 30? 6 fives, so 6 times the size.”", [EQB(6, 5)]),
+        _S(["Make 2 towers of 4 cubes: 8 cubes. That is × 4 (4 in each of 2 groups).", "Now share the 8 cubes into 4 groups: 2 each.", "÷ 4 takes us back."],
+           ["Draw 2 → 8 with an arrow × 4.", "Draw the arrow back: ÷ 4."], "“Multiply makes it 4 times bigger. Divide by 4 takes it back.”", [EQB(4, 2), MC_T(4)]),
+        _S(["Build towers of 4, 8 and 12 cubes.", "Add 4 more cubes for the next tower: 16."],
+           ["Mark 4, 8, 12 on a number line.", "Jump + 4 each time: 16."], "“Each tower is 4 more. The next is 12 + 4.”", [NL_T(0, 20, 4, marks=[4, 8, 12])]),
+    ],
+    "ido": [
+        _S(["Make a tower of 2 and a tower of 8.", "Stand them side by side.", "Count the extra cubes on the 8 tower: 6."],
+           ["Draw bars of 2 and 8 lined up at the left.", "Shade the extra part: 6."], "“The extra part is how much MORE: 6.”", [CMP(2, 8)]),
+        _S(["Make a tower of 2.", "Make 4 copies of it.", "Put them together: 8."],
+           ["Draw the 2 bar 4 times in a row.", "Under it draw a bar of 8: the same length."], "“4 copies of 2 make 8. 8 is 4 times the size of 2.”", [EQB(4, 2)]),
+        _S(["Build towers of 3 and 6.", "Add 3 cubes for the next: 9.", "Or make the 6 tower twice: 12."],
+           ["Number line: jump + 3 from 6 to 9.", "Bars: 6, then 2 copies of 6: 12."], "“2 numbers fit more than one rule: + 3 or × 2.”", [NL_T(0, 15, 3, marks=[3, 6]), EQB(2, 6)]),
+    ],
+    "wedo": [
+        _S(["Make towers of 4 and 12.", "Count the extra cubes: 8.", "Fit 4-towers into the 12 tower: 3."],
+           ["Draw bars of 4 and 12.", "Show the extra 8.", "Then split 12 into parts of 4: 3 parts."], "“How much more? How many copies?”", [CMP(4, 12), EQB(3, 4)]),
+        _S(["Build towers of 4 and 12.", "Add 8 more for the next: 20.", "Or make 3 copies of 12: 36."],
+           ["Number line from 0 to 40 in 4s.", "Jump + 8 from 12: 20."], "“Use the same step again. Do not add the 2 numbers.”", [NL_T(0, 40, 4, marks=[4, 12])]),
+        _S(["Put 2 cubes and 6 cubes side by side.", "Each 2 matches 6: 3 times. Then 4 matches 12, 6 matches 18, 8 matches 24."],
+           ["Draw arrows down from each top number.", "Write × 3 on every arrow."], "“Down is always × 3.”", [{"k": "ruletable", "rule": "× 3", "inputs": [2, 4, 6, 8], "outputs": [6, "?", "?", "?"]}, MC_T(3)]),
+        _S(["Make 10 rods of 10 to show 100.", "Compare with 1 rod of 10.", "Count the extra rods: 9 rods = 90. Count all rods: 10 copies."],
+           ["Draw bars of 10 and 100.", "Mark 10 parts of 10 in the 100 bar."], "“Test each card with a calculation.”", [CMP(10, 100), EQB(10, 10)]),
+    ],
+    "youdo": [
+        _S(["Make towers of 5 and 15.", "Count the extra cubes: 10."],
+           ["Draw bars of 5 and 15.", "Shade the extra 10."], "“Top arrow adds 10. Bottom arrow takes 10 away.”", [CMP(5, 15)]),
+        _S(["Make a tower of 5.", "Make copies until you reach 15: 3 copies."],
+           ["Draw the 5 bar 3 times.", "Under it, a 15 bar the same length."], "“3 copies of 5 make 15: × 3, and back ÷ 3.”", [EQB(3, 5)]),
+        _S(["Make a tower of 3.", "Make copies to match B: 4 copies."],
+           ["Count the 3-parts in the B bar: 4."], "“Count the copies, not the extra.”", [EQB(4, 3)]),
+        _S(["Build towers of 5 and 10.", "Add 5 each time: 15, 20.", "Double each time: 20, 40."],
+           ["Number line in 5s for + 5.", "Bars that double for × 2."], "“Keep the same step every time.”", [NL_T(0, 40, 5, marks=[5, 10])]),
+        _S(["3 cubes match 12 cubes: 4 times.", "Then 6 matches 24, 9 matches 36, 12 matches 48."],
+           ["Draw arrows down. Write × 4 on each."], "“Down is always × 4.”", [{"k": "ruletable", "rule": "× 4", "inputs": [3, 6, 9, 12], "outputs": [12, "?", "?", "?"]}, MC_T(4)]),
+        _S(["Make a tower of 6.", "Make 4 copies: 24 cubes."],
+           ["Draw the 6 bar 4 times under a 24 bar."], "“6 × 4 = 24. So 24 is 4 times the size of 6.”", [EQB(4, 6)]),
+        _S(["Make 3 copies of a 3-tower: 9 cubes. True.", "Make a 4-tower and add 5: 9 cubes, not 20. False."],
+           ["Bars: 3 copies of 3 = 9.", "Bars: 4 and 20. The extra is 16."], "“Do what the sentence says. Does it make the number?”", [EQB(3, 3), CMP(4, 20)]),
+        _S(["Build towers of 2 and 6.", "Mo adds 4: 6 + 4 = 10.", "Amir makes 3 copies: 6 × 3 = 18."],
+           ["Number line: 2, 6, 10 (jumps of 4).", "Bars: 6, then 3 copies of 6."], "“Both rules fit 2 and 6.”", [NL_T(0, 20, 2, marks=[2, 6]), EQB(3, 6)]),
+    ],
+    "exit": [
+        _S(["Make towers of 3 and 9.", "Count the extra: 6. Count the copies of 3: 3."],
+           ["Draw bars of 3 and 9.", "Show the extra 6, then 3 parts of 3."], "“How much more? How many times the size?”", [CMP(3, 9), EQB(3, 3)]),
+        _S(["Find the step from 7 to 21: + 14 or × 3.", "Use the same step: 21 + 14 = 35, 21 × 3 = 63."],
+           ["Number line: jumps of 14 from 7.", "Bars: 3 copies of 21."], "“Same step again. Do not add the 2 numbers.”", [NL_T(0, 70, 7, marks=[7, 21]), EQB(3, 21)]),
+    ],
+}
+for _k, _rows in _SUP.items():
+    assert len(_rows) == len(L[_k]), (_k, len(_rows), len(L[_k]))
+    for _p, _s in zip(L[_k], _rows):
+        _p["guide"] = _p["guide"] + _gd26(support=_s)
+L["warm4_guides"] = [
+    _gd26(intro="In this box we multiply 12 by 6.", steps=["Split 12 into 10 and 2.", "10 × 6 = 60, 2 × 6 = 12.", "60 + 12 = 72."],
+          point="12 × 6 is 10 sixes and 2 sixes: we can split a factor and add the parts.", ell="Frame: “12 times 6 is ___.”",
+          tier2="Use the multiplication chart, row 12.", watch="Writing 62 (2 × 6 not added right). Response: “What is 2 × 6?”",
+          tools=[{"k": "array", "rows": 6, "cols": 12, "split": 10}, MC_T(6)],
+          support=_S(["Make 6 rows of 12 counters.", "Split each row after 10.", "Count 60 and 12: 72."], ["Draw a 6 by 12 array.", "Split it into 6 × 10 and 6 × 2."],
+                     "“10 sixes and 2 sixes make 12 sixes.”", [{"k": "array", "rows": 6, "cols": 12, "split": 10}])),
+    _gd26(intro="In this box we simplify 6 eighths.", steps=["Find a number that divides 6 and 8: 2.", "6 ÷ 2 = 3, 8 ÷ 2 = 4.", "3 quarters."],
+          point="6 eighths and 3 quarters cover the same part of a whole: we group the eighths in 2s.", ell="Frame: “6 eighths is the same as ___.”",
+          tier2="Fraction strips: lay 6 eighths under quarters.", watch="Writing 3 over 8. Response: “Divide the top AND the bottom by 2.”",
+          tools=[FB_T(8, 6), FB_T(4, 3)],
+          support=_S(["Lay 6 eighth strips in a row.", "Lay quarter strips under them.", "3 quarters match."], ["Draw a bar in 8 parts. Shade 6.", "Circle the parts in pairs: 3 of 4 pairs."],
+                     "“2 eighths make 1 quarter. 6 eighths make 3 quarters.”", [{"k": "fractionlines", "dens": [4, 8], "marks": ["6/8", "3/4"]}, FB_T(8, 6)])),
+    _gd26(intro="In this box we add 4,358 and 2,764.", steps=["Line up the places.", "Add the ones, tens, hundreds, thousands.", "Exchange each 10 for 1 in the next place."],
+          point="We add each place. 10 ones make 1 ten, 10 tens make 1 hundred, 10 hundreds make 1 thousand.", ell="Frame: “The total is ___.”",
+          tier2="Place value counters on a chart.", watch="Not exchanging (writing 12 in the ones). Response: “10 ones make 1 ten.”",
+          tools=[COL_T("+", "4,358", "2,764")],
+          support=_S(["Make 4,358 and 2,764 with place value counters.", "Put the ones together: 12. Exchange 10 ones for 1 ten.", "Do the same in each place: 7,122."],
+                     ["Draw a place value chart with both numbers.", "Ring each group of 10 and move 1 to the next place."], "“10 in one place is 1 in the next place.”",
+                     [PV_T("4,358", ["Th", "H", "T", "O"]), COL_T("+", "4,358", "2,764")])),
+    _gd26(intro="In this box we round 4,567,890 to the nearest million.", steps=["Find the millions: 4 and 5 million.", "Look at the hundred thousands digit: 5.", "5 rounds up: 5,000,000."],
+          point="4,567,890 is past halfway (4,500,000) between 4 million and 5 million, so it is closer to 5 million.", ell="Frame: “It rounds to ___.”",
+          tier2="Number line from 4,000,000 to 5,000,000.", watch="Writing 4,000,000. Response: “Is it past halfway?”",
+          tools=[NL_T(4000000, 5000000, 100000, labels="ends", marks=[4567890])],
+          support=_S(["Put 4,567,890 on a place value chart.", "Cover all digits after the hundred thousands.", "5 or more: round up to 5 million."],
+                     ["Draw a number line from 4 million to 5 million.", "Mark the halfway point and 4,567,890."], "“Which million is it closer to?”",
+                     [PV_T("4,567,890"), NL_T(4000000, 5000000, 100000, labels="ends", marks=[4500000, 4567890])])),
+]
+for _w, _g in zip(L["warm4"], L["warm4_guides"]):
+    _w["guide"] = _g

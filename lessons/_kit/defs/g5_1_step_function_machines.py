@@ -41,7 +41,7 @@ L = dict(
         stem="If the input is ___, then the output is ___.",
     ),
     ido=[
-        dict(prompt="Dora's dogs. Each dog has 4 legs. Complete the table. What is the rule?",
+        dict(prompt="Dora's dogs. Each dog has 4 legs. Complete the table. Write the rule.",
              svg=io_table([1, 2, 3, 5, 10], [4, 8, None, None, None], ("Dogs", "Legs")),
              work=f'<p class="frame">The rule is {SBOX} 4.</p>', a="12, 20, 40. The rule is × 4.",
              notes="SAY: 'Every dog has 4 legs. 1 dog, 4 legs. 2 dogs, 8 legs.' ASK: 'What do we do to the dogs to get the legs?' (× 4). SAY: 'The rule is the same for every number. That is a function.' Fill 3 → 12, 5 → 20, 10 → 40."),
@@ -62,7 +62,7 @@ L = dict(
         dict(prompt="Find the missing function.", svg=tall_machine([(60, 75), (112, 127)], [None]),
              work=f'<p class="frame">The rule is {W}</p>', a="+ 15",
              notes="ASK: '60 went in, 75 came out. Did it get bigger or smaller?' (bigger, by 15). 'Does + 15 work for 112?' (112 + 15 = 127, yes). Always check the rule on a second pair."),
-        dict(prompt="Tiny says the rule is + 10. Is there another rule?",
+        dict(prompt="Tiny says the rule is + 10. Find another rule.",
              svg=machine(5, [None], 15),
              work=f'<p class="frame">5 + 10 = 15</p><p class="frame">5 {SBOX} {SBOX} = 15</p>', a="Yes: × 3. 5 × 3 = 15.",
              notes="SAY: 'Tiny is right: 5 + 10 = 15. Can another rule make 15?' Partners try ×. 5 × 3 = 15. SAY: 'With only one input, more than one rule can work.'"),
@@ -84,7 +84,7 @@ L = dict(
              work="", a="18 · 4 · 35 · 30"),
         dict(stars=3, prompt="Find the missing function.", svg=tall_machine([(2, 10), (5, 25), (10, 50)], [None]),
              work=f'<p class="frame">The rule is {W}</p>', a="× 5"),
-        dict(stars=3, prompt="Dora says the rule is + 9. Dexter says the rule is × 2.5. Who is correct?",
+        dict(stars=3, prompt="Dora says the rule is + 9. Dexter says the rule is × 2.5. Circle who is correct.",
              svg=machine(6, [None], 15),
              work=choices(["Dora", "Dexter", "Both"]), a="Both: 6 + 9 = 15 and 6 × 2.5 = 15."),
     ],
@@ -237,7 +237,8 @@ for p, g in zip(L["exit"], [
 
 
 # ---------- New design (Tim, 24 Nov): intro lines, tools, spaced warm-up ----------
-FM = lambda inp, rule, out, **k: dict(k="functionmachine", input=inp, rules=[rule], output=out, **k)
+# the function machine opens as the built Rule table (IN -> rule -> OUT machine) with this problem's numbers
+FM = lambda inp, rule, out, **k: dict(k="ruletable", rule=rule, inputs=[inp], outputs=[out], **({"hideRule": True} if k.pop("hide", False) else {}), **k)
 add_intros(L,
     prereq=["In this problem we subtract 9 from 45.", "In this problem we find what undoes + 9.", "In this problem we find a missing number."],
     ido=["In this problem we find the rule for dogs and legs.", "In this problem we find the output. The rule is × 6.",
@@ -256,7 +257,7 @@ add_tools(L, "ido", [[{"k": "ruletable", "inputs": [1, 2, 3, 5, 10], "rule": "×
 add_tools(L, "wedo", [[FM(27, "+ 9", "?", answer=36), {"k": "numberline", "from": 25, "to": 40, "jumps": [[27, 37, "+ 10"], [37, 36, "− 1"]]}],
                       [FM("?", "+ 15", 32, answer=17), {"k": "numberline", "from": 15, "to": 35, "jumps": [[32, 22, "− 10"], [22, 17, "− 5"]]}],
                       [{"k": "ruletable", "inputs": [60, 112], "outputs": [75, 127], "rule": "?"}],
-                      [FM(5, "?", 15, answers=["+ 10", "× 3"]), {"k": "multchart", "col": 3}]])
+                      [FM(5, "+ 10", 15, hide=True), {"k": "multchart", "col": 3}]])
 add_tools(L, "youdo", [[FM(50, "− 7", "?", answer=43), {"k": "numberline", "from": 40, "to": 50}],
                        [FM(50, "÷ 10", "?", answer=5), {"k": "multchart", "col": 10}],
                        [{"k": "ruletable", "inputs": [1, 2, 5, "?", 16], "outputs": [2, "?", "?", 18, "?"], "rule": "× 2"}],
@@ -264,7 +265,7 @@ add_tools(L, "youdo", [[FM(50, "− 7", "?", answer=43), {"k": "numberline", "fr
                        [FM("?", "× 10", 350, answer=35), {"k": "pvchart", "digits": 350}],
                        [{"k": "ruletable", "inputs": [8, "?", 25, "?"], "outputs": ["?", 14, "?", 40], "rule": "+ 10"}],
                        [{"k": "ruletable", "inputs": [2, 5, 10], "outputs": [10, 25, 50], "rule": "?"}, {"k": "multchart", "col": 5}],
-                       [FM(6, "?", 15, answers=["+ 9", "× 2.5"])]])
+                       [FM(6, "+ 9", 15, hide=True), FM(6, "× 2.5", 15, hide=True)]])
 add_tools(L, "exit", [[FM(50, "× 2", "?", answer=100)], [FM("?", "+ 9", 45, answer=36)]])
 
 # Spaced warm-up: 4 large boxes in a 2x2 grid, boxes 1-2 easier, 3-4 harder (Tim, 24 Nov, Q1, Q2, Q11).
@@ -275,3 +276,125 @@ L["warm4"] = [
     dict(q=f'<p class="big">672 ÷ 4 = {BOX}</p>', a="168", slide="672 ÷ 4 = ___", strand="Division", when="last term", calc=True),
 ]
 L["student_intro"] = "In this lesson we will use function machines. We find the output. We work backwards to find the input."
+
+
+# ---------- 26 Nov: visual / concrete support card on every problem + warm-up guides (def-only) ----------
+def _S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _add_support(L, S):
+    for sec, lst in S.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, s in zip(L[sec], lst):
+            g = p.get("guide", "")
+            ng = type(g)(g + _gd(support=s))
+            if hasattr(g, "kw"): ng.kw = dict(g.kw, support=s)
+            p["guide"] = ng
+
+
+RT = lambda rule, ins, outs, **k: dict(k="ruletable", rule=rule, inputs=ins, outputs=outs, **k)
+_add_support(L, {
+    "prereq": [
+        _S(["Show 45 with 4 ten rods and 5 cubes.", "Take away 1 ten rod: 35.", "Give back 1 cube: 36."],
+           ["Draw a number line from 30 to 50.", "Jump back 10 from 45 to 35.", "Jump on 1 to 36."],
+           "“− 9 is − 10, then + 1. We took 1 too many.”", [{"k": "bundles", "tens": 4, "ones": 5}, {"k": "numberline", "from": 30, "to": 50, "jumps": [[45, 35, "− 10"], [35, 36, "+ 1"]]}]),
+        _S(["Put 5 counters in a cup. Add 9 more: 14.", "Ask: “How do I get back to 5?”", "Take 9 out: 5 again."],
+           ["Draw 5 on a number line.", "Jump + 9 to 14.", "Jump − 9 back to 5."],
+           "“− 9 undoes + 9. We get back to where we started.”", [{"k": "counters", "n": 14, "rows": 7}, {"k": "numberline", "from": 0, "to": 20, "jumps": [[5, 14, "+ 9"], [14, 5, "− 9"]]}]),
+        _S(["Make 84 counters in rows of 12.", "Count the rows: 7.", "So 12 × 7 = 84."],
+           ["Draw an array 7 rows of 12.", "Or count in 12s on a number line: 12, 24 ... 84."],
+           "“How many 12s make 84? 84 ÷ 12 undoes × 12.”", [{"k": "array", "rows": 7, "cols": 12}, {"k": "multchart", "col": 12, "hit": [7, 12]}]),
+    ],
+    "ido": [
+        _S(["Give each dog card 4 cubes for legs.", "Count the cubes for 1, 2, 3 dogs.", "Say each pair: 3 dogs, 12 legs."],
+           ["Draw 3 dogs, 4 legs each: 4, 8, 12.", "Write the pairs in the table: 5 → 20, 10 → 40."],
+           "“Each dog adds 4 legs. The rule is × 4 for every row.”", [RT("× 4", [1, 2, 3, 5, 10], [4, 8, "?", "?", "?"]), {"k": "equalgroups", "groups": 3, "each": 4, "item": "legs"}]),
+        _S(["Be the machine: a student gives you 5 on a card.", "Make 5 groups of 6 cubes.", "Give back 30."],
+           ["Draw input box 5, rule × 6, output box.", "Draw a bar of 5 equal parts of 6: 30."],
+           "“The machine does × 6 to whatever goes in. 5 × 6 = 30.”", [RT("× 6", [5], ["?"]), {"k": "array", "rows": 5, "cols": 6}]),
+        _S(["Make 49 with rods and cubes. Take 3 away: 46.", "Ask: “How do we get back?” Put the 3 cubes back: 49."],
+           ["Number line 40 to 50.", "Start at 46. Jump + 3 back to 49."],
+           "“The machine took 3 away. To go back, we add 3.”", [{"k": "numberline", "from": 40, "to": 50, "jumps": [[46, 49, "+ 3"]]}, RT("− 3", [49], [46], hideRule=False)]),
+    ],
+    "wedo": [
+        _S(["Show 27 with 2 rods and 7 cubes.", "Add 1 rod (+ 10): 37.", "Take 1 cube away: 36."],
+           ["Number line 25 to 40.", "Jump + 10 to 37, back 1 to 36."],
+           "“+ 9 is + 10, then − 1.”", [{"k": "bundles", "tens": 2, "ones": 7}, {"k": "numberline", "from": 25, "to": 40, "jumps": [[27, 37, "+ 10"], [37, 36, "− 1"]]}]),
+        _S(["Show 32 with rods and cubes.", "Undo + 15: take away 1 rod and 5 cubes.", "17 is left."],
+           ["Bar model: whole 32, one part 15, the other part ?.", "32 − 15 = 17. Check: 17 + 15 = 32."],
+           "“The machine added 15. We take 15 away to go back.”", [{"k": "barmodel", "mode": "partwhole", "whole": 32, "parts": ["?", 15], "answer": 17}, {"k": "numberline", "from": 15, "to": 35, "jumps": [[32, 22, "− 10"], [22, 17, "− 5"]]}]),
+        _S(["Build 60 and 75 with rods.", "Count how many cubes to add to 60 to get 75: 15.", "Test 112: add 15. Is it 127?"],
+           ["Number line from 60: jump + 15 to 75.", "Number line from 112: jump + 15 to 127."],
+           "“The rule must work for both rows.”", [RT("+ 15", [60, 112], [75, 127], hideRule=True), {"k": "numberline", "from": 60, "to": 80, "jumps": [[60, 75, "+ 15"]]}]),
+        _S(["Put out 5 counters. Add 10: 15.", "Start again with 5. Make 3 groups of 5: 15.", "Two rules, one output."],
+           ["Number line: 5 to 15 with one jump of + 10.", "Array 3 rows of 5 = 15."],
+           "“With only one input, more than one rule can work.”", [{"k": "array", "rows": 3, "cols": 5}, {"k": "numberline", "from": 0, "to": 15, "jumps": [[5, 15, "+ 10"]]}]),
+    ],
+    "youdo": [
+        _S(["Show 50 with 5 ten rods.", "Exchange 1 rod for 10 cubes.", "Take away 7 cubes: 43."],
+           ["Number line 40 to 50.", "Jump back 7 from 50: 43."],
+           "“Minus makes the number smaller. 50 − 7 = 43.”", [{"k": "bundles", "tens": 5, "ones": 0}, {"k": "numberline", "from": 40, "to": 50, "jumps": [[50, 43, "− 7"]]}]),
+        _S(["Take 50 cubes.", "Make groups of 10.", "Count the groups: 5."],
+           ["Draw a bar of 50 cut into 10s.", "Count the parts: 5."],
+           "“÷ 10: how many 10s are in 50?”", [{"k": "equalgroups", "groups": 5, "each": 10, "item": "cubes"}, {"k": "barmodel", "mode": "group", "total": 50, "each": 10, "groups": "?", "answer": 5}]),
+        _S(["Give each bicycle card 2 counters for wheels.", "Count the counters for 2 and 5 bicycles.", "For 18 wheels: put 18 counters in pairs. Count the pairs: 9."],
+           ["Draw 2 wheels under each bicycle.", "Fill the table: × 2 forwards, ÷ 2 backwards."],
+           "“Each bicycle adds 2 wheels. The rule is × 2.”", [RT("× 2", [1, 2, 5, 9, 16], [2, "?", "?", 18, "?"]), {"k": "equalgroups", "groups": 9, "each": 2, "item": "wheels"}]),
+        _S(["Show 21 with 2 rods and 1 cube.", "The machine took 2 away. Put 2 cubes back.", "23 cubes in all."],
+           ["Number line 18 to 25.", "Start at 21. Jump + 2 to 23."],
+           "“The machine took 2 away. We add 2 to go back.”", [{"k": "numberline", "from": 18, "to": 25, "jumps": [[21, 23, "+ 2"]]}, {"k": "bundles", "tens": 2, "ones": 1}]),
+        _S(["Show 350 on a place value chart: 3 hundreds, 5 tens.", "Undo × 10: each counter moves one place right.", "3 tens, 5 ones: 35."],
+           ["Draw a bar of 350 cut into 10 equal parts.", "One part is 35."],
+           "“× 10 made it 10 times as big. ÷ 10 undoes it.”", [{"k": "pvchart", "cols": ["H", "T", "O"], "digits": 350}, {"k": "pvchart", "cols": ["H", "T", "O"], "digits": 35}]),
+        _S(["Make each input with rods and cubes.", "Rows with an input: add 1 rod (+ 10).", "Rows with an output: take 1 rod away (− 10)."],
+           ["Number line 0 to 40 in 10s.", "Jump + 10 from 8 and 25; jump − 10 from 14 and 40."],
+           "“Is the input or the output empty? Then go forwards or backwards.”", [RT("+ 10", [8, 4, 25, 30], ["?", 14, "?", 40]), {"k": "numberline", "from": 0, "to": 40, "step": 2, "jumps": [[8, 18, "+ 10"], [14, 4, "− 10"], [25, 35, "+ 10"], [40, 30, "− 10"]]}]),
+        _S(["Make 2 groups of 5 cubes: 10.", "Make 5 groups of 5: 25. 10 groups of 5: 50.", "The same × 5 every time."],
+           ["Draw arrays 2 × 5, 5 × 5 and 10 × 5.", "Test + 8: 5 + 8 = 13, not 25."],
+           "“A rule must work for every pair.”", [RT("× 5", [2, 5, 10], [10, 25, 50], hideRule=True), {"k": "multchart", "col": 5}]),
+        _S(["Put out 6 counters. Add 9: 15.", "Make 6 groups of 2.5: 6 groups of 2 (12) and 6 halves (3).", "Both make 15."],
+           ["Number line 6 to 15: one jump + 9.", "Bar of 6 equal parts, each 2.5: 2.5 + 2.5 + ... = 15."],
+           "“Test each rule on 6. Two rules can both be right.”", [{"k": "numberline", "from": 0, "to": 15, "jumps": [[6, 15, "+ 9"]]}, {"k": "barmodel", "mode": "equal", "groups": 6, "each": 2.5, "total": "?", "answer": 15}]),
+    ],
+    "exit": [
+        _S(["Show 50 with 5 ten rods.", "× 2: make 2 groups of 5 rods.", "10 rods = 100."],
+           ["Draw 2 bars of 50.", "50 + 50 = 100."],
+           "“× 2 is double. Double 50 is 100.”", [RT("× 2", [50], ["?"]), {"k": "barmodel", "mode": "equal", "groups": 2, "each": 50, "total": "?", "answer": 100}]),
+        _S(["Show 45 with 4 rods and 5 cubes.", "Undo + 9: take 1 rod away, give 1 cube back.", "36."],
+           ["Number line 30 to 50.", "Jump − 10 from 45 to 35, + 1 to 36."],
+           "“The machine added 9. We take 9 away to go back.”", [{"k": "numberline", "from": 30, "to": 50, "jumps": [[45, 35, "− 10"], [35, 36, "+ 1"]]}, RT("+ 9", [36], [45])]),
+    ],
+})
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we multiply 9 × 6.", steps=["Think 10 × 6 = 60.", "Take away one 6: 54.", "Write 54."],
+        point="9 groups of 6 is one group less than 10 groups of 6.", ell="Frame: “9 times 6 is ___.”", tier2="Multiplication chart: column 6, down to row 9.",
+        watch="Writing 56 or 45. Response: “10 sixes is 60. Take one 6 away.”", tools=[{"k": "multchart", "col": 6, "hit": [9, 6]}, {"k": "array", "rows": 9, "cols": 6}],
+        support=_S(["Make 9 rows of 6 counters.", "Count in 6s: 6, 12 ... 54."], ["Draw an array 9 rows of 6.", "Split it: 10 rows of 6 minus 1 row."],
+                   "“9 × 6 is 9 equal groups of 6.”", [{"k": "array", "rows": 9, "cols": 6}])),
+    _gd(intro="In this box we find the prime numbers.", steps=["Take each number.", "Find its factors.", "Only 1 and itself? Circle it."],
+        point="A prime number has exactly 2 factors: 1 and itself. 9 = 3 × 3 and 21 = 3 × 7 are not prime.", ell="Frame: “___ is prime. Its factors are 1 and ___.”",
+        tier2="Give the multiplication chart to find factors.", watch="Circling 9 or 21 because they are odd. Response: “Odd is not the same as prime. Is 21 in the 3 times table?”",
+        tools=[{"k": "array", "rows": 1, "cols": 13}, {"k": "array", "rows": 3, "cols": 7}],
+        support=_S(["Take 13 counters. Try to make rows of 2, 3, 4 ... Only 1 row works.", "Take 21 counters: 3 rows of 7 works, so 21 is not prime."],
+                   ["Draw the arrays you can make for each number.", "Only one array (1 row): prime."], "“Prime: only one rectangle, 1 row.”", [{"k": "array", "rows": 1, "cols": 29}, {"k": "array", "rows": 3, "cols": 3}])),
+    _gd(intro="In this box we find common factors of 12 and 18.", steps=["List the factors of 12.", "List the factors of 18.", "Circle numbers in both lists."],
+        point="A common factor divides both numbers with no remainder: 2 and 6 go into 12 and 18.", ell="Frame: “___ is a factor of 12 and 18.”",
+        tier2="Factor pairs on the multiplication chart.", watch="Circling 4 (only a factor of 12) or 9 (only of 18). Response: “Does it go into both?”",
+        tools=[{"k": "array", "rows": 2, "cols": 6}, {"k": "array", "rows": 3, "cols": 6}],
+        support=_S(["Make 12 and 18 counters.", "Share each into equal groups of 2, 4, 6, 9.", "Keep the sizes that work for both."],
+                   ["Draw arrays 2 × 6 and 3 × 6 for 12 and 18.", "Both have rows of 6 and rows of 2."], "“A common factor shares both numbers equally.”", [{"k": "array", "rows": 2, "cols": 9}, {"k": "multchart", "col": 6}])),
+    _gd(intro="In this box we divide 672 by 4.", steps=["Divide the hundreds: 6 ÷ 4 = 1 r 2.", "Exchange: 27 tens ÷ 4 = 6 r 3.", "Exchange: 32 ones ÷ 4 = 8.", "Write 168."],
+        point="We share each place equally into 4 groups and exchange what is left into the next place.", ell="Frame: “672 divided by 4 is ___.”",
+        tier2="Place value counters on a chart, shared into 4 rows.", watch="Writing 1,068 (not exchanging). Response: “2 hundreds left: exchange for 20 tens.”",
+        tools=[{"k": "column", "op": "÷", "a": 672, "b": 4, "layout": "short"}, {"k": "pvchart", "cols": ["H", "T", "O"], "digits": 672}],
+        support=_S(["Show 672 with place value counters.", "Share the hundreds into 4 groups; exchange the 2 left for 20 tens.", "Share the tens, exchange, share the ones."],
+                   ["Draw 4 circles. Share 600, then 70, then 2 with exchanges.", "Each circle: 168."], "“We share equally, one place at a time.”",
+                   [{"k": "pvchart", "cols": ["H", "T", "O"], "digits": 672}, {"k": "column", "op": "÷", "a": 672, "b": 4, "layout": "short"}])),
+]
+
+# the renderer reads each warm-up box guide from L["warm4"][i]["guide"]
+for w, g in zip(L["warm4"], L["warm4_guides"]): w["guide"] = g

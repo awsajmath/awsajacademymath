@@ -16,9 +16,9 @@ O4 = "{B}, {B}, {B}, {B}"
 
 WARM4 = [
     calc("7 × 9 =", "63", "Times tables", "fluency"),
-    Wm(wq("In 4,597,093, what is the 5 worth?", None, "{B}"), "500,000", "In 4,597,093, what is the 5 worth?", "Place value", "last week"),
-    calc("8,113 + 3,926 =", "12,039", "Addition", "this week"),
-    Wm(wq("Compare. Write &lt;, &gt; or =.", None, f"543 {SBOX} 554"), "&lt;", "543 ___ 554", "Compare", "last term"),
+    Wm(wq("Convert to centimeters.", None, "3 m = {B} cm"), "300", "3 m = ___ cm", "Measurement", "last week"),
+    calc("8,113 + 3,926 =", "12,039", "Addition", "last month"),
+    Wm(wq("How many right angles does a rectangle have?", None, "{B}"), "4", "How many right angles does a rectangle have?", "Geometry", "last term"),
 ]
 
 L = dict(
@@ -32,7 +32,7 @@ L = dict(
     prereq=[
         dict(q=CMP("45,312", "45,321") + fr("Write &lt;, &gt; or =."), a="&lt;", slide="45,312 ___ 45,321"),
         dict(q=wq("Circle the greatest.", None) + choices(["96,211", "96,121", "92,611"]), a="96,211", slide="Greatest: 96,211, 96,121 or 92,611?"),
-        dict(q=wq("Which column is the 7 in?", None) + choices(["M", "HTh", "TTh"]) + fr("7,021,340"), a="M", slide="In 7,021,340, which column is the 7 in?"),
+        dict(q=wq("Circle the column of the 7.", None) + choices(["M", "HTh", "TTh"]) + fr("7,021,340"), a="M", slide="In 7,021,340, which column is the 7 in?"),
     ],
     intro=dict(
         vocab=[("greater than", "worth more: &gt;"), ("less than", "worth less: &lt;"), ("descending", "greatest to smallest")],
@@ -81,7 +81,7 @@ L = dict(
 L["exit"][1] = dict(wide=True, prompt="Order from smallest to greatest. Write the letters.", svg=order_pic(["3,402,110", "342,110", "3,420,011", "432,110"]), work="",
                     a="B, D, A, C (342,110, 432,110, 3,402,110, 3,420,011)")
 L["student_intro"] = "In this lesson we will compare and order whole numbers to 10,000,000. We line up the columns first."
-finish_warm(L, WARM4, "A multiplication chart for box 1; a place value chart to M for box 2; the column method for box 3; a number line for box 4.")
+finish_warm(L, WARM4, "A multiplication chart for box 1; a meter stick for box 2; the column method for box 3; a paper rectangle and a square corner for box 4.")
 
 L["guide_src"] = "Guide D · WRM Y6 · Autumn · Block 1 · Step 6 · Compare and order any integers"
 L["guide_url"] = ""
@@ -90,7 +90,7 @@ L["guide"] = guide(
     dnm="a bigger first digit does not mean a bigger number: 73,421 &lt; 132,812. Line up the ones, then compare from the greatest column; move right while equal.",
     model="A place value chart (M to O) with the digits aligned by the ones and the deciding column shaded.",
     avoid="Comparing before aligning; judging by the leading digit alone; mixing up ascending and descending.",
-    strands=["times tables (fluency)", "place value (last week)", "addition (this week)", "comparing (last term)"],
+    strands=["times tables (fluency)", "measurement (last week)", "addition (last month)", "geometry (last term)"],
     checks=["45,312 &lt; 45,321.", "96,211 is greatest.", "The 7 in 7,021,340 is in the millions."],
     gate="if “compare the greatest place first” is not secure, compare 5- and 6-digit numbers with the same number of digits first.",
     vocab=[("greater than", "worth more: &gt;"), ("less than", "worth less: &lt;"), ("descending", "greatest to smallest")],
@@ -133,7 +133,7 @@ attach(L, {
         N("In this problem the hundreds decide.", "Equal columns cannot decide, so we move right until the hundreds: 6 &gt; 1.", ["HTh, TTh, Th: same.", "H: 6 and 1.", "Write &gt;."],
           "Frame: “They are equal here, so I look at the next column.”", "Ring each equal column.", "Comparing the tens. Response: “The hundreds came first.”", tools=[PV(247612)]),
         N("In this problem we order descending.", "987,654 has 6 digits: smallest. Then compare the 7-digit numbers column by column.",
-          ["Smallest: 987,654.", "HTh: 3 is greatest: 1,345,000.", "1,287,943 and 1,287,394: tens 4 and 9... hundreds 9 and 3.", "Write greatest first."],
+          ["Smallest: 987,654.", "HTh: 3 is greatest: 1,345,000.", "1,287,943 and 1,287,394: hundreds 9 and 3.", "Write greatest first."],
           "Frame: “Descending means greatest first.”", "Number cards in a chart.", "Writing smallest first. Response: “Descending: greatest first.”", tools=[PV(1287943)]),
     ],
     "wedo": [
@@ -175,3 +175,111 @@ attach(L, {
           "Ordering by first digit. Note it.", reveals="Orders by highest place first."),
     ],
 })
+
+
+# ---------- 26 Nov: visual / concrete support card on every problem + warm-up guides (def-only) ----------
+from lessons import _gd
+
+
+def _S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _add_support(L, S):
+    for sec, lst in S.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, s in zip(L[sec], lst):
+            g = p.get("guide", "")
+            ng = type(g)(g + _gd(support=s))
+            if hasattr(g, "kw"): ng.kw = dict(g.kw, support=s)
+            p["guide"] = ng
+
+
+def CS(a, b, col, say, cols=COLS7, nl=None):
+    """compare 2 numbers: number cards in a place value chart, then a number line."""
+    t = [PV(a.replace(",", ""), cols), PV(b.replace(",", ""), cols)]
+    if nl: t.append(nl)
+    return _S([f"Put {a} in a place value chart with number cards, ones under ones.", f"Put {b} in the row under it.",
+               f"Start at the left. Move right while the cards match. Ring the {col} column."],
+              [f"Draw both numbers in a chart. Shade the {col} column.", "Or mark both on a number line: the one further right is greater."], say, t)
+
+
+def OS(nums, order, say):
+    """order 4 numbers: cards in a chart, sort by digits then by the greatest column."""
+    return _S(["Write each number on a card. Put the cards in a place value chart, ones under ones.", "Sort by how many digits first.",
+               "Then compare the greatest column; move right while equal.", order],
+              ["Draw a chart with the 4 numbers lined up.", "Ring the first column that is different in each pair."], say,
+              [PV(n.replace(",", "").replace(" m", ""), COLS7 if len(n.replace(",", "")) > 6 else COLS6) for n in nums[:2]])
+
+
+_add_support(L, {
+    "prereq": [
+        CS("45,312", "45,321", "tens", "“Same, same, same. The tens are different: 1 ten is less than 2 tens.”", COLS6),
+        _S(["Put 96,211, 96,121 and 92,611 in a chart with number cards.", "Thousands: 6, 6, 2. Cross out 92,611.", "Hundreds: 2 and 1. 96,211 is greatest."],
+           ["Draw the 3 numbers in a chart. Ring the thousands, then the hundreds."], "“Compare from the left, one column at a time.”", [PV(96211, COLS6), PV(96121, COLS6)]),
+        _S(["Put 7,021,340 in a place value chart with counters.", "Point to each column from the right: O, T, H, Th, TTh, HTh, M.", "The 7 is in M."],
+           ["Draw the chart. Write each digit under its column."], "“7 digits: the first digit is in the millions.”", [PV(7021340)]),
+    ],
+    "ido": [
+        CS("73,421", "132,812", "hundred thousands", "“73,421 has no hundred thousands. 132,812 has 1. More digits, greater.”", COLS6, NL(0, 200000, 10000)),
+        CS("247,612", "247,162", "hundreds", "“Equal columns do not decide. Move right until they are different.”", COLS6),
+        OS(["1,287,394", "987,654", "1,345,000", "1,287,943"], "Greatest first: C, D, A, B.", "“Descending: greatest first.”"),
+    ],
+    "wedo": [
+        CS("3,218,000", "399,875", "millions", "“7 digits against 6 digits: the 7-digit number is greater.”", nl=NL(0, 4000000, 500000)),
+        _S(["Build 127,345 with number cards in a chart.", "Under it, build 12?,345 and try digit cards 9, 8, 7 ... in the thousands.", "Keep the digits that make it smaller: 0 to 6."],
+           ["Draw both numbers in a chart. Ring the thousands.", "List the digits less than 7."], "“For &gt; to be true, the missing digit must be less than 7.”", [PV(127345, COLS6), PV(126345, COLS6)]),
+        OS(["8,849 m", "6,190 m", "8,611 m", "5,895 m"], "Tallest first: A, C, B, D.", "“Thousands first. A and C both have 8; the hundreds decide.”"),
+        _S(["Show 9,999,999 on a place value chart.", "Add 1 counter to the ones and exchange all the way: 10,000,000.", "It has 1 more digit."],
+           ["Number line 9,999,990 to 10,000,000.", "10,000,000 is 1 jump to the right."], "“10,000,000 is 1 more than 9,999,999.”", [PV(9999999), NL(9999990, 10000000, 1)]),
+    ],
+    "youdo": [
+        CS("726,189", "725,189", "thousands", "“6 thousands is more than 5 thousands.”", COLS6),
+        CS("96,121", "96,211", "hundreds", "“1 hundred is less than 2 hundreds.”", COLS6),
+        CS("4,597,093", "4,597,093", "every", "“Every column is the same, so the numbers are equal.”"),
+        OS(["6,503,102", "651,300", "6,550,021", "690,210"], "Smallest first: B, D, A, C.", "“Ascending: smallest first. Count the digits first.”"),
+        _S(["Mark 2,500,000 on a number line from 2,000,000 to 3,000,000.", "Put each card on the line.", "Circle the cards to the right of 2,500,000."],
+           ["Number line 2,000,000 to 3,000,000 in hundred thousands.", "999,999 is off the line to the left."], "“Greater numbers are to the right.”",
+           [NL(2000000, 3000000, 100000), PV(2050000)]),
+        _S(["Put the 3 numbers in a chart with number cards.", "M: all 1. HTh: 0, 0, 1: cross out c).", "TTh: 1 and 0: b) is smallest."],
+           ["Draw the chart. Ring the first different column for each pair."], "“Compare from the left, one column at a time.”", [PV(1010101), PV(1001110)]),
+        _S(["Write Eva's 4 numbers on cards.", "Make a staircase: each card one step higher.", "The steps go up: ascending."],
+           ["Draw a bar for each number: the bars get taller.", "Ascending goes up; descending goes down."], "“Eva's list goes from smallest to greatest: ascending.”",
+           [PV(45000, COLS7), PV(4500000)]),
+        _S(["Build 5,648,000 with cards.", "Under it, build 5,?48,000. Try digit cards in the hundred thousands.", "Keep 7, 8, 9: they make it greater."],
+           ["Draw both numbers in a chart. Ring the hundred thousands.", "List the digits greater than 6."], "“Equal is not greater, so 6 does not work.”", [PV(5648000), PV(5748000)]),
+    ],
+    "exit": [
+        CS("3,218,000", "3,281,000", "ten thousands", "“1 ten thousand is less than 8 ten thousands.”"),
+        OS(["3,402,110", "342,110", "3,420,011", "432,110"], "Smallest first: B, D, A, C.", "“Count the digits, then compare from the left.”"),
+    ],
+})
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we multiply 7 × 9.", steps=["Think 7 × 10 = 70.", "Take away one 7: 63.", "Write 63."],
+        point="7 groups of 9 is 7 groups of 10 with 7 taken away.", ell="Frame: “7 times 9 is ___.”", tier2="Multiplication chart: column 9, down to row 7.",
+        watch="Writing 56 or 72. Response: “7 tens is 70. Take away 7.”", tools=[{"k": "multchart", "col": 9, "hit": [7, 9]}, {"k": "array", "rows": 7, "cols": 9}],
+        support=_S(["Make 7 rows of 9 counters.", "Add 1 counter to each row: 7 rows of 10 = 70. Take the 7 off: 63."], ["Draw a 7 by 9 array."],
+                   "“7 × 9 = 7 × 10 − 7.”", [{"k": "array", "rows": 7, "cols": 9}])),
+    _gd(intro="In this box we convert meters to centimeters.", steps=["1 m = 100 cm.", "3 m = 3 × 100 cm.", "Write 300."],
+        point="Each meter is 100 centimeters, so 3 meters is 3 groups of 100.", ell="Frame: “3 meters is ___ centimeters.”", tier2="Conversion table: 1, 2, 3 m.",
+        watch="Writing 30 or 3,000. Response: “1 meter is 100 centimeters.”", tools=[{"k": "convert", "pair": "m-cm", "rows": [1, 2, 3]}],
+        support=_S(["Lay 3 meter sticks end to end.", "Count the centimeters in 100s: 100, 200, 300."], ["Draw 3 bars of 100 cm. Count in 100s."], "“3 meters is 3 hundred centimeters.”",
+                   [{"k": "convert", "pair": "m-cm", "rows": [1, 2, 3]}, {"k": "barmodel", "mode": "equal", "groups": 3, "each": 100, "total": "?", "unit": "cm", "answer": 300}])),
+    _gd(intro="In this box we add 8,113 + 3,926.", steps=["Ones: 3 + 6 = 9.", "Tens: 1 + 2 = 3.", "Hundreds: 1 + 9 = 10: exchange 10 hundreds for 1 thousand.", "Thousands: 8 + 3 + 1 = 12. Write 12,039."],
+        point="10 hundreds make 1 thousand, and 10 thousands make 1 ten thousand.", ell="Frame: “8,113 plus 3,926 is ___.”", tier2="Place value counters on a chart.",
+        watch="Writing 11,039 (lost exchange). Response: “10 hundreds: exchange for 1 thousand.”",
+        tools=[{"k": "column", "op": "+", "a": "8,113", "b": "3,926"}, PV(8113, ("TTh", "Th", "H", "T", "O"))],
+        support=_S(["Show both numbers with place value counters.", "Join each place, ones first.", "10 hundreds: exchange for 1 thousand."], ["Column method on squared paper."],
+                   "“We exchange 10 for 1 in the next place.”", [PV(8113, ("TTh", "Th", "H", "T", "O")), {"k": "column", "op": "+", "a": "8,113", "b": "3,926"}])),
+    _gd(intro="In this box we count the right angles in a rectangle.", steps=["Find each corner.", "Check it with a square corner.", "Count: 4."],
+        point="A rectangle has 4 square corners: every angle is a right angle.", ell="Frame: “A rectangle has ___ right angles.”", tier2="Use a paper square corner to test each angle.",
+        watch="Writing 2. Response: “Check every corner.”", tools=[{"k": "shapes2d", "shape": "rectangle", "show": ["angles"]}],
+        support=_S(["Give a paper rectangle and a folded square corner.", "Test each corner: it fits.", "Count 4."], ["Draw a rectangle. Mark each square corner."],
+                   "“Every corner of a rectangle is a right angle.”", [{"k": "shapes2d", "shape": "rectangle", "show": ["angles"]}, {"k": "angle", "deg": 90}])),
+]
+
+# the renderer reads each warm-up box guide from L["warm4"][i]["guide"]
+for w, g in zip(L["warm4"], L["warm4_guides"]): w["guide"] = g

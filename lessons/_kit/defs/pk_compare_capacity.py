@@ -124,44 +124,44 @@ L["learn_guide"] = _gd(intro="In this lesson we will find the one that holds mor
                        watch="Saying “bigger” for “holds more”. Response: “Yes, it is bigger. It holds more.”")
 for p, g in zip(L["ido"], [
     _gd(intro="Look at the box. What could be inside?", steps=["Look at the box.", "Try the frog: it fits.", "Look at the camel: too big."],
-        tools=[{"k": "objects"}], point="A thing fits inside when it is smaller than the box. A frog is small; a camel is too big.", say="“It could be a frog. It could not be a camel. Why not?”", student="“It could be a ___.”",
+        tools=[{"k": "objects", "label": "Small toys to try in the box", "items": [{"kind": "teddy", "n": 1, "size": "small"}, {"kind": "car", "n": 1}, {"kind": "ball", "n": 1, "size": "small"}]}], point="A thing fits inside when it is smaller than the box. A frog is small; a camel is too big.", say="“It could be a frog. It could not be a camel. Why not?”", student="“It could be a ___.”",
         ell="Frame: “It could be a ___. It could not be a ___.”", tier2="Put a real toy into a real box.", watch="Saying the camel fits. Response: “Is the camel bigger than the box? Then it cannot go inside.”"),
     _gd(intro="Look at the 3 boxes. What fits in each?", steps=["Hold up a toy.", "Try it in each box.", "Say which box it fits in."],
-        tools=[{"k": "objects"}], point="Different boxes hold different things. A long thing needs a long box; a tall thing needs a tall box.", say="“Which box could it fit in? Why?”", student="“The pencil fits in the long box.”",
+        tools=[{"k": "objects", "label": "Things to fit in the boxes", "items": [{"kind": "car", "n": 1}, {"kind": "spoon", "n": 1}, {"kind": "cup", "n": 1}]}], point="Different boxes hold different things. A long thing needs a long box; a tall thing needs a tall box.", say="“Which box could it fit in? Why?”", student="“The pencil fits in the long box.”",
         ell="Name the boxes: small, long, tall.", tier2="Try real objects in real boxes.", watch="Choosing the small box for the pencil. Response: “The pencil is long. Is the small box long? Try it.”"),
 ]): p["guide"] = g
 for p, g in zip(L["wedo"], [
     _gd(intro="Look at the big bottle and the small bottle.", steps=["Fill both bottles to the top.", "Pour each into a jug.", "Say: “The big bottle holds more.”"],
-        tools=[{"k": "jug"}], point="Fill one bottle and pour it into the other. If it all fits, the second bottle holds more.", say="“Which bottle holds more? How do you know?”", student="“The big bottle holds more. The small bottle holds less.”",
+        tools=[{"k": "jug", "scale": False, "jugs": [1, 1]}, {"k": "jug", "scale": False, "jugs": [0.5, 1]}], point="Fill one bottle and pour it into the other. If it all fits, the second bottle holds more.", say="“Which bottle holds more? How do you know?”", student="“The big bottle holds more. The small bottle holds less.”",
         ell="Frame: “The ___ holds more.”", tier2="Pour real water.", watch="Comparing bottles that are not full. Response: “Fill to the top first, so we know how much it holds.”"),
     _gd(intro="Look at the bucket and the cup.", steps=["Fill the cup.", "Tip it into the bucket.", "Do it again and again.", "Say: “The bucket holds more.”"],
-        tools=[{"k": "jug"}], point="The bucket holds more: many cups of sand go in before it is full.", say="“Which holds the most? How do you know?”", student="“The bucket holds more.”",
+        tools=[{"k": "jug", "scale": False, "jugs": [0.3, 1]}], point="The bucket holds more: many cups of sand go in before it is full.", say="“Which holds the most? How do you know?”", student="“The bucket holds more.”",
         ell="Count the cups out loud together.", tier2="Use the sand tray.", watch="Saying the cup holds more (it was full first). Response: “It was full first because it holds less. Pour the cup in. Is the bucket full?”"),
     _gd(intro="Look at the bottles. Full or empty?", steps=["Point to the full bottle.", "Point to the empty bottle.", "Say each word."],
-        tools=[{"k": "jug"}], point="Full: no more can go in. Empty: nothing inside. Half full is in between.", say="“Is it full or empty? How do you know?”", student="“It is full.” “It is empty.”",
+        tools=[{"k": "jug", "scale": False, "jugs": [1, 0.5, 0]}], point="Full: no more can go in. Empty: nothing inside. Half full is in between.", say="“Is it full or empty? How do you know?”", student="“It is full.” “It is empty.”",
         ell="Gesture: hand at the top, hand at the bottom.", tier2="Fill and empty a real bottle.", watch="Calling the middle bottle full. Response: “Can more go in? Yes. So it is not full.”"),
     _gd(intro="Look at the tall bottle and the wide cup.", steps=["Guess which holds more.", "Fill one.", "Pour it into the other.", "Say what you find."],
-        tools=[{"k": "jug"}], point="Tall does not always hold more. A wide one can hold more. Pour to find out.", say="“How can you find out? Why can we not just look?”", student="“I poured it. The ___ holds more.”",
+        tools=[{"k": "jug", "scale": False, "jugs": [0, 0]}], point="Tall does not always hold more. A wide one can hold more. Pour to find out.", say="“How can you find out? Why can we not just look?”", student="“I poured it. The ___ holds more.”",
         ell="Frame: “I think ___. I found ___.”", tier2="Do the pour with a partner.", watch="Choosing the tall one without testing. Response: “Tall is one way to be big. Wide is another. Let's pour and see.”"),
 ]): p["guide"] = g
 for p, g in zip(L["youdo"], [
     _gd(intro="Look at the cup and the bucket.", steps=["Look at both.", "Find the one more can go into.", "Circle it."],
-        tools=[{"k": "jug"}], point="★ The bucket holds more: the cup of water fits in it many times.", ell="Frame: “The bucket holds more.”", tier2="Fill a real cup and bucket.",
+        tools=[{"k": "jug", "scale": False, "jugs": [0, 0]}], point="★ The bucket holds more: the cup of water fits in it many times.", ell="Frame: “The bucket holds more.”", tier2="Fill a real cup and bucket.",
         tell="“Which one can more go into?”", watch="Circling the cup. Response: “Pour the cup into the bucket. Is the bucket full? So it holds more.”"),
     _gd(intro="Look at the 3 cups. Find the full cup.", steps=["Look at the water in each.", "Find the one up to the top.", "Circle it."],
-        tools=[{"k": "jug"}], point="★ Full means up to the top: no more can go in.", ell="Frame: “This cup is full.”", tier2="Show a real full cup.",
+        tools=[{"k": "jug", "scale": False, "jugs": [0, 1, 0.4]}], point="★ Full means up to the top: no more can go in.", ell="Frame: “This cup is full.”", tier2="Show a real full cup.",
         tell="“Full is up to the top.”", watch="Circling the empty cup. Response: “Is there water in it? Can more go in?”"),
     _gd(intro="Each toy needs a box it fits in.", steps=["Look at the teddy.", "Find the box it fits in.", "Draw a line.", "Do the ball."],
-        tools=[{"k": "objects"}], point="★★ An object fits in a box that is bigger than it.", ell="Frame: “The teddy fits in the big box.”", tier2="Try real toys in real boxes.",
+        tools=[{"k": "objects", "items": [{"kind": "teddy", "n": 1}, {"kind": "ball", "n": 1, "size": "small"}]}], point="★★ An object fits in a box that is bigger than it.", ell="Frame: “The teddy fits in the big box.”", tier2="Try real toys in real boxes.",
         tell="“Will it fit?”", watch="Teddy to the small box. Response: “Is the box bigger than the teddy? Then it will not fit.”"),
     _gd(intro="Draw something that fits in the box.", steps=["Look at the box.", "Think of something smaller.", "Draw it inside the box."],
-        tools=[{"k": "objects"}], point="★★★ Choose something smaller than the box, so it fits inside.", ell="Frame: “The ___ fits in the box.”", tier2="Offer small toys to choose from and copy.",
+        tools=[{"k": "objects", "label": "Small things for the box", "items": [{"kind": "car", "n": 1, "size": "small"}, {"kind": "ball", "n": 1, "size": "small"}, {"kind": "apple", "n": 1, "size": "small"}]}], point="★★★ Choose something smaller than the box, so it fits inside.", ell="Frame: “The ___ fits in the box.”", tier2="Offer small toys to choose from and copy.",
         tell="“Draw it inside the box.”", watch="Drawing a camel bigger than the box. Response: “Is it smaller than the box? Then it fits inside.”",
         reveals="Knows what can fit inside. Skip if overloaded."),
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [
     _gd(intro="Look at the 2 cups.", steps=["Look at both cups.", "Show the one that holds more.", "Say: “The big cup holds more.”"],
-        tools=[{"k": "jug"}], point="Compare capacity and say the stem; say how you know (pour or fill).", reveals="Points to the big cup and says the stem.",
+        tools=[{"k": "jug", "scale": False, "jugs": [0, 0]}], point="Compare capacity and say the stem; say how you know (pour or fill).", reveals="Points to the big cup and says the stem.",
         ell="Frame: “The ___ holds more.”", tier2="Allow the child to pour water.",
         watch="Choosing the small cup. Note it; do not correct during the exit ticket."),
 ]): p["guide"] = g
@@ -169,4 +169,96 @@ for p, g in zip(L["exit"], [
 # ---------- 4-box warm-up, 2x2, easy to hard (Tim, 24 Nov: PK uses 4 boxes like other grades) ----------
 from defs import _pk_w4 as w
 _E = L["warm4"]
-w.w4(L, [w.fingers(2), _E[0], _E[1], w.more("apple", 4, 2, when="last week")])
+# qw7: boxes 2 and 3 were small camel (size) and heavier (mass): the same area as today (comparing size, mass and capacity,
+# Block 2) -> matching and colors (Block 1)
+w.w4(L, [w.fingers(2), w.same("ball", ["teddy", "ball", "duck"], when="2 weeks ago"), dict(w.color("sock", "blue", ["red", "yellow"], 0), strand="Colors", when="2 weeks ago"),
+          w.more("apple", 4, 2, when="last week")])
+
+
+# ---- qw7 (26 Nov additions): intro + pre-loaded tools + Visual / concrete support card on every problem; warm4_guides
+from lessons import _gd as _gd26
+
+
+def _S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _add26(L, cards):
+    """cards: {section: [(intro, tools, support), ...]}; adds an intro and tools at the top (if the note has none) and the card."""
+    for sec, lst in cards.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, (intro, tools, sup) in zip(L[sec], lst):
+            g = str(p.get("guide", ""))
+            head = _gd26(intro=intro if "<h4>Introduce</h4>" not in g else None,
+                         tools=tools if "gtools" not in g.split("gsupport")[0] else None)
+            p["guide"] = head + g + _gd26(support=sup)
+
+
+J = lambda *l: {"k": "jug", "scale": False, "jugs": list(l)}
+OBJ = lambda *its, **k: {"k": "objects", "items": [dict(kind=a, n=1, **({"size": "small"} if sm else {})) for a, sm in its], **k}
+POUR = lambda big, small: _S([f"Fill the {small} to the top with water or sand.", f"Pour it into the {big}.", f"The {big} is not full yet, so it holds more."],
+                             [f"Draw the {big} and the {small}.", f"Color the water from the {small} inside the {big}: it fills only part."],
+                             f"“The {big} holds more. The {small} holds less.”", [J(0.4, 1)])
+_add26(L, {
+    "prereq": [
+        ("In this problem we say full or empty.", [J(1, 0)],
+         _S(["Fill a cup to the top: full.", "Tip it out: empty."], ["Color water to the top of one cup.", "Leave the other cup white: empty."],
+            "“Full: no more can go in. Empty: nothing inside.”", [J(1, 0)])),
+        ("In this problem we find the bigger box.", [OBJ(("cube", True), ("cube", False))],
+         _S(["Put a small box and a big box side by side.", "Put the small box inside the big box: it fits."], ["Draw round both boxes.", "Color the bigger one."],
+            "“The small box fits inside the big box, so the big box is bigger.”", [OBJ(("cube", True), ("cube", False))])),
+    ],
+    "ido": [
+        (None, None, _S(["Hold a gift box.", "Put a small toy inside: it fits.", "Hold up a big toy: it does not fit."], ["Draw the box.", "Draw the frog inside it."],
+                        "“It fits when it is smaller than the box. A camel is too big.”", [OBJ(("teddy", True), ("teddy", False))])),
+        (None, None, _S(["Show a small, a long and a tall box.", "Try a toy car, a pencil and a bottle in each.", "Put each in the box it fits."],
+                        ["Draw a line from each thing to its box."], "“A long thing needs a long box. A tall thing needs a tall box.”",
+                        [OBJ(("car", True), ("spoon", False), ("cup", False))])),
+    ],
+    "wedo": [
+        (None, None, POUR("big bottle", "small bottle")),
+        (None, None, _S(["Fill a cup with sand.", "Tip it into the bucket. Do it again and again.", "Count the cups: the bucket is still not full."],
+                        ["Draw the bucket.", "Draw a line for each cup poured in."], "“Many cups go in the bucket. The bucket holds more.”", [J(0.3, 1)])),
+        (None, None, _S(["Fill a bottle to the top: full.", "Pour half out: half full.", "Tip it all out: empty."], ["Color water: to the top, to the middle, none.", "Say full, half full, empty."],
+                        "“Full is to the top. Empty is nothing inside.”", [J(1, 0.5, 0)])),
+        (None, None, _S(["Fill the tall bottle to the top.", "Pour it into the wide cup.", "Is the cup full, or is there water left? That tells which holds more."],
+                        ["Draw the 2 containers.", "Draw the water after you pour."], "“We cannot tell by looking. We pour to find out.”", [J(1, 0)])),
+    ],
+    "youdo": [
+        (None, None, POUR("bucket", "cup")),
+        (None, None, _S(["Fill 3 cups: one to the top, one a little, one with none.", "Point to the one where no more can go in."], ["Point to the water line in each cup.", "Circle the one up to the top."],
+                        "“Full is up to the top.”", [J(0, 1, 0.4)])),
+        (None, None, _S(["Put a teddy and a ball by a big box and a small box.", "Try each toy in each box."], ["Draw a line from the teddy to the big box.", "Draw a line from the ball to the small box."],
+                        "“The teddy is big, so it needs the big box.”", [OBJ(("teddy", False), ("ball", True))])),
+        (None, None, _S(["Pick a small toy.", "Put it in a box. Does it fit?", "Draw it."], ["Draw the toy inside the box.", "Check: it is smaller than the box."],
+                        "“Smaller than the box fits inside.”", [OBJ(("car", True), ("ball", True), ("apple", True))])),
+    ],
+    "exit": [(None, None, POUR("big cup", "small cup"))],
+})
+
+L["warm4_guides"] = [
+    _gd26(intro="In this box we count the fingers.", steps=["Touch each finger.", "Count: 1, 2.", "There are 2."],
+          point="One number for each finger. The last number tells how many: 2.", ell="Frame: “There are 2 fingers.”", tier2="Show 2 fingers on your hand.",
+          watch="Saying 3. Response: “Touch each finger once.”", tools=[{"k": "fingers", "n": 2}],
+          support=_S(["Show 2 fingers.", "Touch each one and count: 1, 2."], ["Draw 2 dots.", "Tick each one as you count."], "“The last number tells how many: 2.”",
+                     [{"k": "fingers", "n": 2}, {"k": "dotcards", "n": 2}])),
+    _gd26(intro="In this box we find the one that is the same.", steps=["Look at the top picture: a ball.", "Look at the 3 pictures.", "Circle the ball."],
+          point="The same means it looks just like it: same shape, same color.", ell="Frame: “This is the same. It is a ball.”",
+          tier2="Hold a real ball. Find the picture that matches it.", watch="Circling the teddy. Response: “Is a teddy the same as a ball?”",
+          tools=[{"k": "objects", "items": [{"kind": "ball", "n": 2}, {"kind": "teddy", "n": 1}]}],
+          support=_S(["Put a teddy, a ball and a toy duck on the table.", "Hold up a second ball. Put it next to the one that is the same."],
+                     ["Draw a line from the top ball to the ball below."], "“Same shape, same color: the same.”",
+                     [{"k": "objects", "items": [{"kind": "ball", "n": 2}, {"kind": "teddy", "n": 1}]}])),
+    _gd26(intro="In this box we find the blue sock.", steps=["Look at the 3 socks.", "Say each color.", "Circle the blue sock."],
+          point="We look at the color to find the blue one.", ell="Point and say each color: blue, red, yellow.", tier2="Hold up red, blue and yellow cubes.",
+          watch="Circling the red sock. Response: “Is it blue?”", tools=[{"k": "objects", "items": [{"kind": "sock", "n": 1, "color": "blue"}, {"kind": "sock", "n": 1, "color": "red"}, {"kind": "sock", "n": 1, "color": "yellow"}]}],
+          support=_S(["Put a blue, a red and a yellow sock on the table.", "Pick up the blue one."], ["Point to each sock and say its color.", "Circle the blue one."],
+                     "“This sock is blue.”", [{"k": "objects", "items": [{"kind": "sock", "n": 1, "color": "blue"}, {"kind": "sock", "n": 1, "color": "red"}, {"kind": "sock", "n": 1, "color": "yellow"}]}])),
+    _gd26(intro="In this box we find the set with more.", steps=["Look at the 2 sets of apples.", "Match them, one with one.", "Circle the set with some left over: 4 apples."],
+          point="The set with some left over when we match has more.", ell="Frame: “This set has more.”", tier2="Build both sets with counters.",
+          watch="Circling the set of 2. Response: “Match them. Which set has some left over?”", tools=[{"k": "compare", "a": 4, "b": 2}, {"k": "objects", "kind": "apple", "n": 6}],
+          support=_S(["Put 4 counters in a line and 2 under them.", "2 counters have no partner."], ["Join each apple to an apple in the other set.", "Ring the ones left over."],
+                     "“4 apples have some left over: more.”", [{"k": "compare", "a": 4, "b": 2}])),
+]

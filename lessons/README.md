@@ -26,7 +26,106 @@ Two tools at once (Tim, 24 Nov): several tools can be open together (e.g. the co
 📄 Sheet (S): the student sheet page by page, to write on with the same pens; printing a marked copy is in the top bar's 🖨 Print menu.
 📘 Guide (G): a sidebar with Guide D notes for this problem, this part of the lesson, or the whole guide.
 💬 Feedback (K): a note on the exact slide or sheet page, sent to the tracker (see `_kit/TRACKER_FEEDBACK.md`).
+Player rules (Tim, 25 to 27 Nov; built on pl1):
+- Tool windows: drag the title bar (or the frame) to MOVE; the size never changes while dragging. Resize only with the
+  round blue ⇲ handle at the bottom-right corner (or A− / A+). A window is always kept on screen, below the top bar and
+  above the toolbar, so its ✕ and the other buttons can always be reached; its body scrolls if it is bigger than the
+  screen. Dragging a docked (side by side) tool floats it. Each tool window has 💬: feedback about that tool, with the
+  lesson, slide, problem (data-q id and label, e.g. "You Do 3") and the tool's key and loaded values filled in.
+- One teacher guide only. It sits at the side, the top or the bottom (◧ ⬒ ⬓ on the guide's title bar, or ⚙ Settings;
+  remembered). The slide or sheet shrinks so the guide never covers it. Zoom to the problem uses the same guide
+  (it opens it if it was closed, and closes it again on zoom out); there is no second notes strip.
+- The whole current problem is always visible: a slide, or a problem box on it, whose content runs past its edge is
+  scaled down to fit (player.js fitSlide).
+- Visual / concrete support card (lessons._gd(support=...), `<details class="gsupport">`): a green card at the end of
+  the problem's note, closed until tapped; its tools open pre-loaded like the others. Printed teacher wording shows it
+  (Cards: a green box in the card; Table: a row under the problem).
+- Warm-up: L['warm4_guides'] = 4 _gd(...) (or a warm4 box's own 'guide') gives each box its own note and tools
+  (guide panel and data-q warm-0..3 on the sheet); boxes without one use L['warm_guide'].
+- Feedback (slide 💬 and tool 💬): "Feedback on: <problem>" with its words, a tick to confirm it is about that problem,
+  quick tags (Too hard, Too easy, Mistake / error, Tool problem, Wording, Other) and a note. See TRACKER_FEEDBACK.md.
+- Print (🖨 in the top bar, or lessons/<slug>/#print, or 🖨 Print… in the site's READY popup): tick Warm-up /
+  prerequisites, Lesson (student sheet), Extra Practice, Teacher wording (Lesson / Extra Practice; Cards or Table);
+  presets Lesson only and Everything; "Open in new tab" builds ONE document (from sheet.html / extra.html, or the
+  PDF pages as pictures) to print or save as PDF. Original sheet page numbers are kept.
+- Pen (Promethean board): Pointer Events with coalesced points, no page scroll or zoom while a pen tool is on, palm
+  rejection (one drawing pointer; a stylus beats a finger; a big contact or a finger just after the stylus is
+  ignored; two fingers scroll the student sheet), canvases drawn at the screen's real resolution and redrawn from the
+  strokes on resize. On a touch screen a big pen palette (60 px buttons: pointer, pen, highlighter, eraser, 4 colors,
+  size, undo, clear, ⇆ side) stays at the edge; with a mouse it shows while a pen tool is on. Default pen 8 px.
+- Tests: lessons/_kit/handoff/team/tests/pl1_player_test.js, pl1_pen_test.js, tools_preload_test.js (serve the repo
+  root with python3 -m http.server).
 Marks and pieces are saved in that browser only. Link to a slide with `#slide=8`, to the sheet with `#sheet`.
+
+## Tool setup keys
+A guide note's `<div class="gtools" data-tools='[{"k": "pvchart", "digits": "3,748,215"}, ...]'>` gives each problem its tool buttons.
+Each button opens the tool `k` already set up with that problem's values (`window.AwsajPlayer.TOOLS[k][1](cfg)`); from the 🧰 Tools menu
+(no cfg) every tool opens with its own defaults. Any number may be `"?"`: drawn as a "?" box the teacher taps to show (the value comes
+from `answers[i]`, then `answer`, then is worked out). `label` (any panel tool) replaces the panel title. Fractions are written "3/4" or
+"1 1/4" in a cfg and always drawn stacked. A fully shaded whole in a fraction tool gets a blue ring and a "1 whole" tag.
+Test: `node lessons/_kit/handoff/team/tests/tools_preload_test.js` (with `python3 -m http.server 8765` running at the repo root).
+
+- `angle`: deg (the angle), split (a ray at this many degrees, for 2 parts), hideDeg (degrees as "?"), protractor (show the protractor).
+- `areatiles`: cols, rows (a grid of square tiles to shade; same as `grid`).
+- `array`: rows, cols (dots, either may be "?" with total), split (a dashed line after this column, two colors), showTotal (false hides rows × cols = total), total.
+- `balance`: left, right (lists of things on each pan: cube, apple, teddy, ball, cup, star, car, book, fish, leaf); the scale in balance mode.
+- `bar`: parts ([41, 19]); a part-whole bar model whose whole is the parts' total (or whole, if given).
+- `barchart` / `bargraph` / `picturegraph`: cats, vals (or vals2 / series for double bars), step, max, axis (y-axis words), xlabel, title, mode ("picture"), key (each picture is worth), unit.
+- `barmodel`: mode ("partwhole" whole, parts; "compare" bars [{label, value}] or a, b, and diff; "equal" / "share" / "group" total, groups, each), unit, labels (under the parts), answer / answers.
+- `bundles`: tens, ones (bundles of 10 sticks and single sticks; tap a bundle to break it).
+- `calendar`: month, start (weekday of the 1st), days, highlight (dates), mode ("year": the months of the year).
+- `clock`: time ("3:45", "1:07 p.m."), to (an end time: two clocks and the time between), digital (true always, false off, else tap to show), hands (false: hands hidden until tapped).
+- `coins` / `money`: coins (dh: 50, 25, 10, 5, 1), bills / notes (QR: 1, 5, 10, 50, 100, 200, 500), price ("45 dh", "QR 4.50"), grade (dirhams up to Grade 2; Grade 3 "QR 4 and 50 dh", no decimal point; riyal decimals from Grade 4), total (true shows the total). No coins or notes given: a starter purse. Money is always Qatari (QR and dh); currency is ignored.
+- `column`: op ("+", "−", "×", "÷"), a, b (the numbers, decimals allowed), mode ("steps": one step at a time; "manual": the class fills it in), layout.
+- `compare`: a, b (the two numbers), towers (false hides the cube towers); tap the box for <, > or =.
+- `convert`: pair ("l-ml", "km-m", "ft-in", ...) or from, to, factor (any two units), rows (the amounts in the first unit), value.
+- `coordgrid`: xmax, ymax, points ([[x, y, "A"]]), plot (true hides the points: tap to plot them).
+- `counters`: n (how many), color ("red" or "yellow"), rows (counters in each row).
+- `cube` / `cubes`: towers ([4, 6]: cube towers side by side) or n / count (one tower); no cfg adds one loose cube.
+- `datatable`: cols, rows, data (rows of cells, "?" to tap), corner (top-left words), totals / hideTotals, title.
+- `decimalgrid`: shaded (yellow, in hundredths or tenths), shaded2 (then blue), grid (100 or 10), show ("hidden": tap to show the reading).
+- `dice`: n (how many dice), values (the faces), doubles (true: both the same), value.
+- `dotcards`: n (0 to 10 dots), layout ("dice", "domino", "frame", "line", "scatter"), parts ([3, 4]: two colors), flash (seconds).
+- `dots`: n gives dot cards (as `dotcards`, with layout); with no n it turns the dot paper background on or off.
+- `equalgroups`: groups, each, total (any may be "?"), remainder, item (the things' name), answer.
+- `factfamily`: whole, parts ([a, b]); the part-whole model with its 4 facts (facts 8: the 8 facts), each a "?" to tap.
+- `factorpairs`: n (every factor pair as a "?" to tap, and its array).
+- `fingers`: n (fingers up on two hands), hide.
+- `fractionbar`: den (parts in each bar), shaded (parts shaded across the bars; "?" leaves the bars empty and answer is what Show answer shades), bars (how many bars, each one whole), labelParts (each part labeled as a unit fraction).
+- `fractioncircles`: den, shaded (circles cut into den parts, shaded parts filled, one reading "Shaded").
+- `fractionlines`: dens ([2, 4, 8]: one line for each), to (wholes, 1 to 3), marks (["3/4", {at: "2/3", show: "?"}]), labels (false hides them).
+- `functionmachine`: input, rules (["× 6"] or ["+ 2", "× 3"]), output; any may be "?", with answer or answers (more than one right rule).
+- `grid`: cols, rows (grid paper on the slide, tap squares to shade), split (the first columns shaded); with no size it turns the grid paper background on or off.
+- `gridmap`: cols, rows (or size), items ([[x, y, "tree"]]), start ([x, y]), face, char ("none" for no character), mode ("arrows" or "turns"), route ("6 right"), showRoute, goal, coords (axes), toPlot.
+- `hundred`: end (100 or 120), start (0 for a 0 to 99 chart), window ([51, 60]: only those rows), shade, hide (numbers as blanks), multiples (shade the multiples of n).
+- `jug`: value, max, step, minor (the scale), unit; scale false with jugs ([1, 0.4]: how full each container is) to compare.
+- `lineplot`: from, to, den (marks between whole numbers), data (the values with an X each), title.
+- `mixedfrac`: whole, num, den (a mixed number, or num over den as an improper fraction), shape ("circle" or squares), show ("mixed" or "improper": which reading is the "?").
+- `multchart`: col (go down this column), row, hit ([row, col]: the product), upTo (chart size).
+- `numberline`: from, to, step (a unit fraction step "1/4" draws fraction ticks), den (fraction ticks), decimals (places), labels ("all", "ends", "none" or [values]), marks ([6, {at: 96, show: "?", label, answer}]) or mark, answer / answers (for the "?" marks), jumps ([[from, to, "+10"]], "?" to tap; shown one at a time), open (an open number line).
+- `numbertrack`: from, to (from more than to counts back), hide (numbers as blanks), marker (or marks [n]): the marker on that number.
+- `numcards`: from, to (up to 21 cards), hide (cards turned over), order ("shuffle").
+- `objects`: kind ("apple", "star", ...), n, or items ([{kind, n, color}]); hoops.
+- `partwhole`: whole, parts (2 to 4), answer / answers; facts (true: the fact family under it).
+- `patternblocks`: set ("tangram"), outline (a shape to fill), pieces (the blocks offered), big.
+- `patternmaker`: pattern ("AB", "ABB", "ABC"), items ("shapes", colors, ...), repeats, blanks (what comes next), mistake (the place of a wrong item).
+- `position`: obj (the thing to place: "teddy", "ball", "car"), color, hide.
+- `protractor`: deg; the angle maker with the protractor on.
+- `pvchart`: digits (or n / value: the number, "3,748,215" or "3045.27"), cols (["M", "HTh", "TTh", "Th", "H", "T", "O", "t", "h", "th"]; columns are added so no digit is lost), show ("number": always shown, "hidden": no reading; else tap to show).
+- `rekenrek`: beads (20 or 100), show (beads pushed to the left).
+- `rod`: n (ten rods side by side); `flat`, `pv100`, `pv10`, `pv1`: one piece, no setup.
+- `ruler`: unit ("cm" or "in"), length, start, end (the object's ends), object ("pencil", "ribbon"), mm (millimeter marks).
+- `ruletable`: rule ("× 2 + 1", or "?" to find), inputs, outputs (given ones; blank or "?" to find), hideRule.
+- `scale`: mode ("balance" with left, right; "dial"), value, max, step (may be "1/4"), minor, unit.
+- `shapes2d`: shape or shapes (names, or {name, rotate}), show (["sides", "vertices", "angles", "symmetry"]), rotate, hideNames.
+- `shapes3d`: shape or shapes (cube, cuboid, cylinder, cone, sphere, square pyramid, ...), show (["faces2d"] for the flat faces, ["net"]), hideNames.
+- `sorter`: items (cards), groups (box names), sort ("ones": ones digit 0, 5, other; "even"), answers (the box for each card); default: numbers by the ones digit.
+- `tally`: cats, counts (or n for one count), hide (the count is a "?"), table.
+- `tenframe`: count (or n), count2 (a second number in the other color), frames (2: a double ten frame; 3 or more, or count over 20: one frame for each 10), five (a five frame).
+- `timer`: no setup.
+- `turns`: start ("up"), turn (1 to 4 quarter turns, or "half"), dir ("clockwise" / "counterclockwise"), end (show the end), hide (the turn's name is a "?"), char.
+- `unitmeasure`: mode ("length" or "height"), items ([{name, len, color}]), unit ("cubes" or "clips").
+- `volume`: l, w, h (a cuboid of cubes), unit, layers (build it layer by layer), capacity ({ml: 600}).
 
 ## Teacher notes and tools (every problem)
 Teacher's rules: "for each problem ... have suggested tools that should be used like multiplication table, number lines,

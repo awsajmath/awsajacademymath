@@ -23,9 +23,9 @@ def order_line(n):
 
 WARM4 = [
     calc("9 × 6 =", "54", "Multiplication", "fluency"),
-    Wm(wq("Count back.", track([2, 1, 0, None])), "−1", "Count back: 2, 1, 0, ___", "Negative numbers", "last week"),
+    Wm(big("2 hours = {B} minutes"), "120", "2 hours = ___ minutes", "Time", "last term"),
     Wm(big("Area of a 5 cm by 3 cm rectangle = {B} square cm"), "15", "Area of a 5 cm by 3 cm rectangle = ___ square cm", "Area", "last month"),
-    calc("3.45 + 2.7 =", "6.15", "Decimals", "last term"),
+    calc("345 + 278 =", "623", "Addition", "earlier grade"),
 ]
 
 L = dict(
@@ -84,11 +84,11 @@ L = dict(
     ],
     exit=[
         dict(wide=True, prompt="Write < or >.", work=cq(-6, -2), a="−6 < −2"),
-        dict(wide=True, prompt="Order from smallest to greatest (ascending).", svg=cards([3, -5, 0, -1]), work=order_line(4), a="−5, −1, 0, 3"),
+        dict(wide=True, prompt="Order from smallest to greatest (ascending).", svg=cards([2, -6, 0, -3]), work=order_line(4), a="−6, −3, 0, 2"),
     ],
 )
 L["student_intro"] = "In this lesson we will compare and order numbers, including negative numbers, on a number line."
-finish_warm(L, WARM4, "Multiplication chart for box 1; a number line through 0 for box 2; squared paper for box 3; a place value chart for box 4.")
+finish_warm(L, WARM4, "Multiplication chart for box 1; a clock or a time number line for box 2; squared paper for box 3; base-10 blocks for box 4.")
 
 L["guide_src"] = "Guide D · WRM Y5 · Summer · Block 4 · Step 4 · Compare and order negative numbers"
 L["guide_url"] = "https://drive.google.com/file/d/1KkHmVEmPjrq8-kI5PRIDfouRAd6ZD57_/view"
@@ -97,7 +97,7 @@ L["guide"] = guide(
     dnm="order by position, not by the digit: −10 is less than −3 because it is further left.",
     model="A horizontal number line through 0, and the thermometer (higher = warmer = greater).",
     avoid="Saying “minus”; saying “bigger” (say greater, further right). Finding the difference (a later step).",
-    strands=["multiplication (fluency)", "negative numbers (last week)", "area (last month)", "decimals (last term)"],
+    strands=["multiplication (fluency)", "time (last term)", "area (last month)", "addition (earlier grade)"],
     checks=["24 < 42.", "1, 0, −1, −2.", "The greatest of 35, 53, 5 is 53."],
     gate="if a student says −10 > −3 “because 10 > 3”, stop: build 0 to 10, then −10 to 0, and read greater = further right.",
     vocab=[("less than", "further left on the number line"), ("greater than", "further right on the number line"),
@@ -113,7 +113,7 @@ L["guide"] = guide(
     stuck="Give a number line −10 to 10. Put a finger on each number; the right finger is greater.",
     indep="Check every student's first ★ problem within 2 minutes. Number lines on the table.",
     skip="Protect: compare 2 numbers on the line and order a small set ascending. Leave ★★★ until comparing is secure.",
-    exits=["−6 < −2: further left is less (negatives).", "−5, −1, 0, 3: orders a mixed set."],
+    exits=["−6 < −2: further left is less (negatives).", "−6, −3, 0, 2: orders a mixed set."],
     show="Show “−45, −81, 0, 56 is in ascending order”. True or false? (False: −81 is less than −45.)",
     stems="“___ is less than ___ because it is further left.” “Positive numbers are always greater than negative numbers.” “Ascending means smallest to greatest.”",
     support="Number line −10 to 10, thermometer pictures, number cards, mini whiteboards.",
@@ -176,10 +176,104 @@ attach(L, {
           reveals="Reasons about a range. Skip if overloaded.", tools=[NL(-6, 2)]),
     ],
     "exit": [
-        N("In this problem we compare 2 negatives.", "−6 is further left: −6 < −2.", ["Place both.", "Write <."], "Read the problem aloud.", "Allow a number line.",
-          "Writing >. Note it for tomorrow.", reveals="−6 < −2. Compares negatives by position."),
-        N("In this problem we order 4 numbers.", "−5, −1, 0, 3.", ["Place them.", "Read left to right."], "Read the problem aloud.", "Allow a number line.",
-          "Ordering by digit. Note it for tomorrow.", reveals="−5, −1, 0, 3. Orders a mixed set."),
+        N("In this problem we compare 2 negatives.", "−6 is further left, 4 steps below −2, so −6 < −2.", ["Place both.", "Write <."], "Read the problem aloud.", "Allow a number line.",
+          "Writing >. Note it for tomorrow.", reveals="−6 < −2. Compares negatives by position.", tools=[NL(-7, 1, marks=[-6, -2]), CMP(-6, -2)]),
+        N("In this problem we order 4 numbers.", "Each number has one place on the line; reading left to right gives smallest to greatest: −6, −3, 0, 2.", ["Place them.", "Read left to right."], "Read the problem aloud.", "Allow a number line.",
+          "Ordering by digit. Note it for tomorrow.", reveals="−6, −3, 0, 2. Orders a mixed set.", tools=[NL(-7, 3, marks=[2, -6, 0, -3])]),
     ],
 })
 finish(L)
+
+
+# ---------------------------------------------------------------- 26 Nov: support cards + warm-up guides (QA qw5)
+from lessons import _gd as _gd0
+
+
+def _S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _add_support(L, S):
+    for sec, lst in S.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, s in zip(L[sec], lst):
+            p["guide"] = (p.get("guide") or "") + _gd0(support=s)
+
+
+FLOOR = "Make a floor number line with tape: −10 to 10, 0 in the middle."
+
+
+def _cmp(a, b, lo, hi):
+    lt = a if a < b else b
+    return _S([FLOOR, f"One student stands on {a}, one on {b}.", f"The student further left ({lt}) is on the less number."],
+              [f"Draw a number line from {lo} to {hi}.", f"Mark {a} and {b} with dots.", "The open side of the sign faces the dot further right."],
+              "“Further left is less, further right is greater.”", [NL(lo, hi, marks=[a, b]), CMP(a, b)])
+
+
+def _ord(nums, lo, hi, desc=False):
+    first = "right" if desc else "left"
+    return _S([FLOOR, "Give each student one number card: " + ", ".join(str(n).replace("-", "−") for n in nums) + ".", "Students stand on their numbers.", f"Read the names from the {first}."],
+              [f"Draw a number line {lo} to {hi}.", "Mark each number with a dot.", f"Write them from the {first} end."],
+              "“The number line puts them in order for us.”", [NL(lo, hi, marks=list(nums)), {"k": "numcards", "from": lo, "to": hi}])
+
+
+_add_support(L, {
+    "prereq": [
+        _S(["Build 24 and 42 with base-10 blocks.", "42 has more tens."], ["Mark 24 and 42 on a 0 to 50 number line."], "“42 is further right, so 24 < 42.”", [NL(0, 50, step=2, marks=[24, 42]), CMP(24, 42)]),
+        _S([FLOOR, "Walk back 1 step at a time: 1, 0, −1, −2."], ["Draw a number line −3 to 3. Jump back from 1."], "“1 less than 0 is −1.”",
+           [NL(-3, 3, jumps=[[1, 0, "−1"], [0, -1, "−1"], [-1, -2, "−1"]])]),
+        _S(["Build 35, 53 and 5 with base-10 blocks.", "53 has the most tens."], ["Mark 5, 35 and 53 on a 0 to 60 number line."], "“53 is furthest right.”", [NL(0, 60, step=5, marks=[5, 35, 53])]),
+    ],
+    "ido": [
+        _cmp(-7, -4, -8, 2),
+        _S(["Stand a ruler upright as a thermometer, 0 in the middle.", "Put a clip at −3 and at −1.", "The higher clip is warmer."], ["Draw a thermometer from −6 to 2.", "Color up to −3 and −1."],
+           "“Higher is warmer is greater.”", [NL(-6, 2, marks=[-3, -1]), CMP(-3, -1)]),
+        _ord([3, -5, 0, -1], -6, 4),
+    ],
+    "wedo": [
+        _S([FLOOR, "Stand on −2 and 1, then −6 and −9.", "The student further right is on the greater number."], ["Draw −10 to 2. Mark all 4 numbers."], "“Positive is right of 0, so it is greater.”",
+           [NL(-10, 2, marks=[-2, 1, -6, -9])]),
+        _cmp(-10, 5, -10, 10),
+        _ord([-4, 6, -7, 0, 3], -8, 7, desc=True),
+        _S([FLOOR, "One student stands on −3.", "Students with −1, −8, 2, −5, −3 cards step on.", "Who is left of −3?"], ["Draw −9 to 3. Shade everything left of −3."],
+           "“Less than −3 is further left. −3 is not less than itself.”", [NL(-9, 3, marks=[-1, -8, 2, -5, -3])]),
+    ],
+    "youdo": [
+        _cmp(-5, -2, -6, 0),
+        _S([FLOOR, "Stand on −3 and 2, then 0 and −4."], ["Draw −5 to 3. Mark the 4 numbers."], "“0 is right of every negative number.”", [NL(-5, 3, marks=[-3, 2, 0, -4])]),
+        _S(["Stand a ruler upright as a thermometer.", "Clip −6 and −2. The higher clip is warmer."], ["Draw a thermometer −8 to 0. Color to −6 and to −2."],
+           "“−2 is closer to 0, so it is warmer.”", [NL(-8, 0, marks=[-6, -2])]),
+        _ord([-2, 4, -8, 1], -9, 5),
+        _ord([-3, -9, 5, -1], -10, 6, desc=True),
+        _S([FLOOR, "Stand on −4, 0, −10 and 3.", "Who is furthest left?"], ["Draw −10 to 4. Mark the 4 choices."], "“The smallest number is furthest left.”", [NL(-10, 4, marks=[-4, 0, -10, 3])]),
+        _S(["Use the floor line for −8 and −3, then −1 and 0.", "For −45 and −81 use cards on a −90 to 60 line drawn in 10s."], ["Draw −90 to 60 in steps of 10. Mark −81, −45, 0, 56."],
+           "“−81 is further left than −45, so it comes first.”", [NL(-90, 60, step=10, marks=[-81, -45, 0, 56])]),
+        _S([FLOOR, "One student on −4, one on 0.", "Other students stand between them."], ["Draw −6 to 2. Shade between −4 and 0."], "“Between −4 and 0 means right of −4 and left of 0.”",
+           [NL(-6, 2, marks=[-4, 0])]),
+    ],
+    "exit": [
+        _cmp(-6, -2, -7, 1),
+        _ord([2, -6, 0, -3], -7, 3),
+    ],
+})
+
+L["warm4_guides"] = [
+    _gd0(intro="We find 9 × 6.", steps=["10 × 6 = 60.", "Take away 1 six: 60 − 6.", "54."], point="9 sixes is 1 six less than 10 sixes.", ell="Frame: “9 groups of 6 is ___.”",
+         tier2="Multiplication chart: read down the 6 column.", watch="Writing 56. Response: “10 sixes take away 1 six.”", tools=[{"k": "multchart", "col": 6, "hit": [9, 6]}],
+         support=_S(["Make 10 rows of 6 counters. Take 1 row away.", "Count: 54."], ["Draw a 9 by 6 array.", "Count in 6s down the rows."], "“9 × 6 = 54.”", [{"k": "array", "rows": 9, "cols": 6, "showTotal": True}])),
+    _gd0(intro="We change 2 hours to minutes.", steps=["1 hour = 60 minutes.", "2 hours = 60 + 60.", "120 minutes."], point="Each hour is 60 minutes, so 2 hours is 2 groups of 60.", ell="Frame: “2 hours is ___ minutes.”",
+         tier2="Clock: turn the minute hand round 2 times.", watch="Writing 200. Response: “How many minutes in 1 hour?”", tools=[{"k": "convert", "pair": "h-min", "rows": [1, 2]}],
+         support=_S(["Turn the minute hand of a clock round 2 full times.", "Count 60, 120."], ["Draw a bar of 2 parts, 60 in each."], "“2 groups of 60 is 120.”",
+                    [{"k": "clock", "time": "8:00", "to": "10:00"}, {"k": "convert", "pair": "h-min", "rows": [1, 2]}])),
+    _gd0(intro="We find the area of a 5 cm by 3 cm rectangle.", steps=["3 rows of 5 squares.", "5 + 5 + 5 = 15.", "15 square cm."], point="Area counts the squares inside: 3 rows of 5 is 3 × 5.",
+         ell="Frame: “The area is ___ square cm.”", tier2="Square tiles.", watch="Writing 16 (perimeter). Response: “Count the squares inside.”", tools=[{"k": "areatiles"}, {"k": "array", "rows": 3, "cols": 5}],
+         support=_S(["Cover a 5 by 3 rectangle with square tiles.", "Count the tiles: 15."], ["Draw it on squared paper. Count 3 rows of 5."], "“Area is the squares inside.”", [{"k": "grid", "cols": 5, "rows": 3}])),
+    _gd0(intro="We add 345 and 278.", steps=["Ones: 5 + 8 = 13. Write 3, exchange 1 ten.", "Tens: 4 + 7 + 1 = 12. Write 2, exchange 1 hundred.", "Hundreds: 3 + 2 + 1 = 6."],
+         point="10 ones make 1 ten and 10 tens make 1 hundred, so we exchange.", ell="Frame: “I exchange 10 ___ for 1 ___.”", tier2="Base-10 blocks.", watch="Writing 513 (no exchange). Response: “13 ones is 1 ten and 3 ones.”",
+         tools=[{"k": "column", "op": "+", "a": 345, "b": 278}],
+         support=_S(["Build 345 and 278 with base-10 blocks.", "Put the ones together: 13. Exchange 10 ones for 1 ten.", "Do the same with the tens."], ["Draw the blocks as squares, sticks and dots. Ring 10 to exchange."],
+                    "“345 + 278 = 623.”", [{"k": "column", "op": "+", "a": 345, "b": 278}, {"k": "pvchart", "cols": ["H", "T", "O"], "digits": 345}])),
+]
+for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g

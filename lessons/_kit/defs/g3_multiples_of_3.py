@@ -24,7 +24,7 @@ L = dict(
     student_intro="In this lesson we will count in 3s. We find multiples of 3: they make equal groups of 3 with none left over.",
     warm4=[
         W(calc("62 + 29 ="), "91", "62 + 29 = ___", "Add", "fluency", calc=True),
-        W(calc("4,385 − 1,142 ="), "3,243", "4,385 − 1,142 = ___", "Subtract", "last week", calc=True),
+        W(calc("485 − 142 ="), "343", "485 − 142 = ___", "Subtract", "last week", calc=True),
         W(f'Circle the greater number.{choices(["4,068", "4,608"])}', "4,608", "Which is greater: 4,068 or 4,608?", "Place value", "last month"),
         W(f'Write the time.{vis(svg.clock(4, 25, r=70))}{fr(f"{BOX} : {BOX}")}', "4:25", "What time does the clock show?", "Time", "last term"),
     ],
@@ -63,7 +63,7 @@ L = dict(
     youdo=[
         dict(stars=1, prompt="", work=calc("7 × 3 ="), calc=True, a="21"),
         dict(stars=1, prompt="Count in 3s. Complete.", svg=track(["21", "24", "", "30", "", "36"], w=76, h=56, fs=26), a="27 and 33"),
-        dict(stars=1, prompt="Circle all the multiples of 3.", work=all_of(["9", "14", "15", "20", "27"]), a="9, 15 and 27"),
+        dict(stars=1, prompt="Circle all the multiples of 3.", work=all_of(["9", "14", "15", "20", "18"]), a="9, 15 and 18"),
         dict(stars=2, prompt="Find 5 × 3 + 1 × 3. Circle the answer.", work=mc(["15", "16", "18", "21"]), a="c) 18 (6 groups of 3)"),
         dict(stars=2, prompt="Find 15 × 3. Partition 15 into 10 and 5.", svg=split_mult(15, 3),
              work=fr(f"15 × 3 = {BOX}"), a="10 × 3 = 30, 5 × 3 = 15. 30 + 15 = 45."),
@@ -90,7 +90,7 @@ L["guide"] = guide(
     dnm="the last digit does not show a multiple of 3 (13 and 16 are not; 9 and 27 are). Count in 3s or make groups of 3 to check.",
     model="Number line with +3 jumps and equal groups of 3, then partition: 19 × 3 = 10 × 3 + 9 × 3.",
     avoid="Proving the digit-sum rule (only notice it: 12 → 1 + 2 = 3). “Lots of”: say “groups of”.",
-    strands=["add (fluency)", "subtract 4-digit numbers", "compare numbers to 10,000", "time"],
+    strands=["add (fluency)", "subtract 3-digit numbers", "compare numbers to 10,000", "time"],
     checks=["Count in 3s: 3, 6, 9, 12, 15.", "4 × 3 = 12.", "12 ÷ 3 = 4."],
     gate="if counting in 3s is not secure, stay here: count 0 to 36 in 3s on a number track, then build cube towers of 3 (TA pre-teach).",
     vocab=[("multiple", "a number in the 3 times table: 3, 6, 9 ..."), ("equal groups", "the same number in each group"),
@@ -114,7 +114,7 @@ L["guide"] = guide(
     show="Show the track 27, 30, 33 ... 54. “Is this going up in 3s? How do you know?” (Yes: +3 each time.)",
     stems="“___ groups of 3 is ___.” “___ × 3 = ___.” “It is a multiple of 3 because there is none left over.”",
     support="Counters, cube towers of 3, a number line in 3s, a hundred square to 30.")
-L["warm_guide"] = warm_guide(["add (fluency)", "subtract 4-digit numbers", "compare numbers to 10,000", "time"],
+L["warm_guide"] = warm_guide(["add (fluency)", "subtract 3-digit numbers", "compare numbers to 10,000", "time"],
                              "Grid paper for boxes 1 and 2; a place value chart for box 3; a teaching clock for box 4.")
 L["learn_guide"] = gd(intro="In this lesson we will count in 3s and find multiples of 3.",
                       point="Each jump of 3 is 1 more group of 3. The numbers we land on are the multiples of 3: equal groups of 3, none left over.",
@@ -128,7 +128,7 @@ EG = lambda g, t=None: {"k": "equalgroups", "groups": g, "each": 3, **({"total":
 MC = lambda r: {"k": "multchart", "col": 3, "row": r}
 BM = lambda **k: dict({"k": "barmodel"}, **k)
 
-finish(L, {
+_NOTES = {
     "prereq": [
         N("In this problem we count in 3s.", "Counting in 3s adds 1 more group of 3 each time: 9 + 3 = 12.",
           ["Read 3, 6, 9.", "Add 1 more group of 3.", "Write 12."], "Choral count in 3s with claps.", "Count on a number line in 3s.",
@@ -180,7 +180,7 @@ finish(L, {
           ["Read 21, 24.", "Add 3: 27.", "Read 30. Add 3: 33."], "Frame: “3 more than ___ is ___.”", "Hop on a number line.",
           "Writing 25 and 31. Response: “Each box is +3.”", tell="“Check: is each box 3 more?”", tools=[NL(21, 36)]),
         N("In this problem we circle all the multiples of 3.", "A multiple of 3 makes equal groups of 3 with none left over.",
-          ["Count in 3s to 30.", "Circle each number you say.", "Check: 9, 15, 27."],
+          ["Count in 3s to 30.", "Circle each number you say.", "Check: 9, 15, 18."],
           "Teach “circle all”: more than 1 answer.", "Hundred square with the multiples of 3 colored.",
           "Circling only 1 number, or 14 and 20. Response: “Count in 3s. Do you say 14?”",
           tell="“There can be more than 1 answer.”", tools=[HS()]),
@@ -218,4 +218,81 @@ finish(L, {
           ["Count in 3s to 27.", "Count the groups: 9.", "Write Yes and 9."], "Point to the box.", "No adult prompting.",
           "Saying No because 27 ends in 7. Response: note it; reteach with counters.", tools=[EG(9, 27)], reveals="Explains with groups of 3."),
     ],
-})
+}
+
+# Visual / concrete support card for every problem (26 Nov), in the order of the lists above.
+S = lambda concrete, visual, say, ideas, tools: dict(concrete=concrete, visual=visual, say=say, ideas=ideas, tools=tools)
+EX = "Exit ticket: support only after the student tries alone."
+TOW = "Build cube towers of 3 and line them up."
+_SUP = {
+    "prereq": [
+        S(["Make cube towers of 3.", "Add 1 tower at a time. Count: 3, 6, 9, 12."], ["Draw a number line.", "Jump 3 each time."], "“Each jump is 1 more group of 3.”", TOW, [NL(0, 15)]),
+        S(["Make 4 towers of 3 cubes.", "Count in 3s: 3, 6, 9, 12."], ["Draw 4 circles with 3 dots each."], "“4 × 3 is 4 groups of 3.”", TOW, [EG(4, 12)]),
+        S(["Take 12 counters.", "Make groups of 3.", "Count the groups: 4."], ["Draw 12 dots.", "Ring groups of 3.", "Count the rings."], "“How many groups of 3 make 12?”", "Count in 3s on fingers to 12.", [EG(4, 12), NL(0, 12)]),
+    ],
+    "ido": [
+        S(["Make 4 groups of 3 counters.", "Tap each group: 3, 6, 9, 12."], ["Draw 4 circles with 3 dots.", "Write 3, 6, 9, 12 under the circles."], "“Count the groups in 3s, not the dots in 1s.”", TOW, [EG(4, 12)]),
+        S(["Make 10 towers of 3: 30.", "Make 9 towers of 3: 27.", "Put them together: 57."], ["Draw an array, 19 rows of 3.", "Draw a line after 10 rows.", "Find each part, then add."],
+          "“19 is 10 and 9. 10 × 3 and 9 × 3.”", "Do 10 × 3 first. Then 9 × 3 = 30 − 3.", [{"k": "array", "rows": 19, "cols": 3, "split": 10}]),
+    ],
+    "wedo": [
+        S(["Make cube towers of 3.", "Add 1 tower for each jump.", "Count: 15, 18, 21, 24."], ["Draw the jumps of 3.", "Write the number under each jump."], "“+ 3 each jump.”", TOW, [NL(0, 24)]),
+        S(["Put a counter on 3 on a hundred square.", "Hop 3 squares. Put a counter on 6.", "Keep going to 30."], ["Color every third square."], "“Count in 3s. Color the numbers you say.”",
+          "Say the 3s aloud as you hop.", [HS()]),
+        S(["Take 33 counters.", "Make groups of 3.", "Count the groups: 11."], ["Draw a bar of 33.", "Split it into parts of 3.", "Count the parts."], "“÷ undoes ×. 33 ÷ 3 = 11.”",
+          "Try 30 ÷ 3 = 10 first, then 1 more group.", [EG(11, 33), BM(mode="group", total=33, each=3, groups="?", answer=11)]),
+        S(["Put out QR 3 for each week, 5 times.", "Count the notes in 3s: 3, 6, 9, 12, 15."], ["Draw 5 boxes. Write QR 3 in each.", "Count in 3s."], "“5 weeks of QR 3 is 5 × 3.”",
+          "Use real play notes.", [BM(mode="equal", groups=5, each=3, total="?", unit="QR", answer=15)]),
+    ],
+    "youdo": [
+        S(["Make 7 towers of 3 cubes.", "Count in 3s: 21."], ["Draw 7 circles with 3 dots."], "“7 groups of 3.”", TOW, [EG(7, 21), NL(0, 21)]),
+        S(["Make towers of 3 from 21.", "Add 1 tower at a time: 24, 27, 30, 33, 36."], ["Draw jumps of 3 from 21.", "Write each number."], "“Each box is 3 more.”", "Count on 3 fingers from 24.", [NL(21, 36)]),
+        S(["Take each number of counters.", "Make groups of 3.", "None left over: circle it."], ["Color the 3s on a hundred square.", "Circle the colored numbers."], "“A multiple of 3 has no counters left over.”",
+          "Try 14: 4 groups and 2 left over.", [HS()]),
+        S(["Make 5 towers of 3 cubes.", "Add 1 more tower.", "Count: 18."], ["Draw 5 circles of 3 dots, then 1 more."], "“5 groups and 1 more group is 6 groups of 3.”", TOW, [EG(6, 18)]),
+        S(["Make 10 towers of 3: 30.", "Make 5 towers of 3: 15.", "Put them together: 45."], ["Draw an array, 15 rows of 3.", "Draw a line after 10 rows."], "“15 is 10 and 5.”",
+          "Do 10 × 3 first.", [{"k": "array", "rows": 15, "cols": 3, "split": 10}]),
+        S(["Make 8 towers of 3: 24.", "Make 12 towers of 3: 36.", "Make 21 towers of 3: 63, not 60."], ["Draw 20 rows of 3, then 1 more row."], "“Work out each one. Same answer: True.”",
+          "Do 1 line at a time.", [MC(8), {"k": "array", "rows": 21, "cols": 3, "split": 20}]),
+        S(["Take 16 counters.", "Make groups of 3.", "1 is left over: not a multiple."], ["Draw a number line in 3s.", "Mark 16: it is between 15 and 18."], "“The last digit does not tell us. Count in 3s.”",
+          "Ask: “Is 6 a multiple of 3? Is 16?”", [EG(5, 16), NL(0, 18)]),
+        S(["Build a tower of 7 cubes.", "Build 3 towers of 7 and stack them: 21.", "Stand them side by side: 14 more."], ["Draw the 2 bars.", "Mark the extra part: 14."],
+          "“3 times as tall is 3 × 7. Then find how much taller.”", "Do step 1, then check the bar, then step 2.",
+          [BM(mode="compare", bars=[{"label": "Omar", "value": 7}, {"label": "Mariam", "value": 21}], diff="?", unit="cm", answer=14)]),
+    ],
+    "exit": [
+        S(["Make 4 towers of 3, then 1 more.", "Count: 15."], ["Draw 5 circles of 3 dots."], "“4 groups and 1 more group of 3.”", EX, [EG(5, 15)]),
+        S(["Take 27 counters.", "Make groups of 3: 9 groups, none left over."], ["Jump in 3s on a number line to 27."], "“None left over means a multiple of 3.”", EX, [EG(9, 27)]),
+    ],
+}
+for _sec, _ss in _SUP.items():
+    assert len(_ss) == len(_NOTES[_sec]), _sec
+    for _n, _s in zip(_NOTES[_sec], _ss):
+        _n["support"] = _s
+_NOTES["prereq"][0]["support"]["tools"] = [NL(0, 15)]
+finish(L, _NOTES)
+
+# Warm-up teacher wording, tools and support for each of the 4 boxes (26 Nov).
+L["warm4_guides"] = [
+    gd(intro="In this box we add.", steps=["Add the tens: 60 + 20 = 80.", "Add the ones: 2 + 9 = 11.", "80 + 11 = 91."], point="Add tens and ones; 11 ones is 1 ten and 1 one.",
+       ell="Frame: “62 + 29 = ___.”", tier2="Give base 10 blocks.", watch="Writing 81 (forgets the ten). Response: “2 + 9 = 11: 1 more ten.”",
+       tools=[{"k": "column", "op": "+", "a": 62, "b": 29}, {"k": "numberline", "from": 60, "to": 95, "step": 5, "jumps": [[62, 82, "+20"], [82, 91, "+9"]]}],
+       support=S(["Make 62 and 29 with base 10.", "Put the ones together: 11. Exchange 10 ones for 1 ten.", "Count: 91."], ["Draw a number line.", "Jump 20 from 62, then 9."],
+                 "“10 ones make 1 ten.”", "Try 62 + 30 − 1.", [{"k": "column", "op": "+", "a": 62, "b": 29}])),
+    gd(intro="In this box we subtract.", steps=["Write 485 − 142 in columns.", "5 − 2 = 3, 8 − 4 = 4, 4 − 1 = 3.", "Write 343."], point="No exchange: each top digit is bigger.",
+       ell="Frame: “485 − 142 = ___.”", tier2="Give base 10 blocks.", watch="Adding (627). Response: “Read the sign: −.”",
+       tools=[{"k": "column", "op": "-", "a": 485, "b": 142}],
+       support=S(["Make 485 with base 10.", "Take away 1 hundred, 4 tens, 2 ones.", "Count: 343."], ["Draw a number line.", "Jump back 100, 40, then 2."], "“Take away each place: hundreds, tens, ones.”",
+                 "Try 485 − 100 first.", [{"k": "column", "op": "-", "a": 485, "b": 142}])),
+    gd(intro="In this box we compare 2 numbers.", steps=["Thousands: 4 and 4, the same.", "Hundreds: 0 and 6.", "6 hundreds is more: 4,608."], point="Compare from the greatest place: the first digit that is different decides.",
+       ell="Frame: “4,608 is greater than 4,068.”", tier2="Give a place value chart.", watch="Circling 4,068 (sees 6 and 8). Response: “Look at the hundreds first.”",
+       tools=[{"k": "compare", "a": 4068, "b": 4608}, {"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": 4608}],
+       support=S(["Build both numbers with place value counters.", "Compare the hundreds: 0 and 6."], ["Write both numbers in a place value chart.", "Circle the first digits that are different."],
+                 "“Same thousands. More hundreds is greater.”", "Cover the ones and tens with a card.", [{"k": "compare", "a": 4068, "b": 4608}])),
+    gd(intro="In this box we read the time.", steps=["The short hand is just past 4.", "The long hand is on 5: 25 minutes.", "Write 4 : 25."], point="The hour hand shows the hour; count the minute hand in 5s.",
+       ell="Frame: “It is ___ : ___.”", tier2="Give a clock to move the hands.", watch="Writing 5:20 (reads the hands the wrong way). Response: “The short hand is the hour.”",
+       tools=[{"k": "clock", "time": "4:25"}],
+       support=S(["Set a clock to 4:25.", "Count the minutes in 5s: 5 ... 25."], ["Draw a clock.", "Write 5, 10, 15 ... by each number."], "“Short hand: hour. Long hand: minutes.”",
+                 "Color the hour hand red.", [{"k": "clock", "time": "4:25"}])),
+]
+for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g

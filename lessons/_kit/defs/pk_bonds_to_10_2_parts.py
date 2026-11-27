@@ -226,3 +226,92 @@ for p, g in zip(L["exit"], [
 from defs import _pk_w4 as w
 _E = L["warm4"]
 w.w4(L, [w.dots(5), _E[0], w.shape_pick("square", ["square", "triangle", "circle"], "square", when="last term"), _E[1]])
+
+
+# ---- qw7 (26 Nov additions): intro + pre-loaded tools + Visual / concrete support card on every problem; warm4_guides
+from lessons import _gd as _gd26
+
+
+def _S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _add26(L, cards):
+    """cards: {section: [(intro, tools, support), ...]}; adds an intro and tools at the top (if the note has none) and the card."""
+    for sec, lst in cards.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, (intro, tools, sup) in zip(L[sec], lst):
+            g = str(p.get("guide", ""))
+            head = _gd26(intro=intro if "<h4>Introduce</h4>" not in g else None,
+                         tools=tools if "gtools" not in g.split("gsupport")[0] else None)
+            p["guide"] = head + g + _gd26(support=sup)
+
+
+TF2 = lambda a, b: {"k": "tenframe", "count": a + b}
+DC = lambda a, b: {"k": "dotcards", "n": a + b, "layout": "frame", "parts": [a, b]}
+_add26(L, {
+    "prereq": [
+        (None, None, _S(["Put 6 counters in a pile: the whole.", "Make the plates with counters: 4, 1 and 2.", "Push 2 plates together. Count all. 4 and 2 make 6."],
+                        ["Draw the 3 plates.", "Join 2 plates with a line. Count all the dots: 6?"], "“The parts together make the whole: 4 and 2 make 6.”",
+                        [{"k": "partwhole", "whole": 6, "parts": [4, 2]}, DC(4, 2)])),
+        (None, None, _S(["Put 1 counter in each box of a ten frame.", "Count: 10. No box is empty."], ["Point to each box in the picture.", "Every box is full: 10."],
+                        "“A full ten frame is 10.”", [TF(10), {"k": "fingers", "n": 10}])),
+    ],
+    "ido": [
+        (None, None, _S(["Count 10 cubes.", "Put 6 on one plate and 4 on the other.", "Push them together. Count all: still 10."], ["Color 6 boxes red and 4 yellow on a ten frame.", "The full frame is 10."],
+                        "“6 is a part and 4 is a part. The whole is 10.”", [PW(6, 4), DC(6, 4)])),
+        (None, None, _S(["Start with 6 and 4 on the plates.", "Move 2 cubes across: 8 and 2.", "Count all: still 10."], ["Color 8 red and 2 yellow on a ten frame.", "It is still full: 10."],
+                        "“We only moved them, so the whole is still 10.”", [PW(8, 2), DC(8, 2)])),
+    ],
+    "wedo": [
+        (None, None, _S(["Share 10 cubes one at a time: one for you, one for me.", "Count each plate: 5 and 5."], ["Show 2 hands of 5 fingers.", "Color 5 red and 5 yellow on a ten frame."],
+                        "“5 and 5 is the same on each plate. 5 and 5 make 10.”", [PW(5, 5), {"k": "fingers", "n": 10}])),
+        (None, None, _S(["Put 3 counters on a ten frame.", "Fill the empty boxes with another color, counting: 4, 5, ... 10.", "Count the new color: 7."],
+                        ["Draw a ten frame. Color 3 boxes.", "Count the empty boxes: 7."], "“If 3 is a part, the other part is the empty boxes: 7.”",
+                        [{"k": "partwhole", "whole": 10, "parts": [3, "?"], "answer": 7}, TF(3)])),
+        (None, None, _S(["Put 6 pom poms or counters in an egg box with 10 holes.", "Put a finger in each empty hole: 4.", "Fill them: 10."],
+                        ["Point to each empty box on a ten frame of 6.", "Count the empty ones: 4."], "“The empty holes are how many more make 10: 4.”",
+                        [TF(6), {"k": "partwhole", "whole": 10, "parts": [6, "?"], "answer": 4}])),
+        (None, None, _S(["Park 10 toy cars in 2 car parks: 9 and 1.", "Move 1 car: 8 and 2.", "Count all each time: 10."], ["Color 9 red and 1 yellow on a ten frame.", "Then 8 red and 2 yellow."],
+                        "“We move cars, we never lose one: always 10.”", [PW(9, 1), DC(9, 1)])),
+    ],
+    "youdo": [
+        (None, None, _S(["Put 6 counters on a ten frame.", "Put 1 counter in each empty box: 4.", "Count all: 10."], ["Point to each empty box in the picture.", "Draw 1 counter in each."],
+                        "“Every empty box needs a counter. 6 and 4 make 10.”", [TF(6), {"k": "partwhole", "whole": 10, "parts": [6, "?"], "answer": 4}])),
+        (None, None, _S(["Put 8 pom poms in an egg box with 10 holes.", "Put a finger in each empty hole: 2."], ["Point to each empty hole in the picture.", "Count them: 2. Circle 2."],
+                        "“8 and 2 more make 10.”", [TF(8), {"k": "partwhole", "whole": 10, "parts": [8, "?"], "answer": 2}])),
+        (None, None, _S(["Put 7 counters on a ten frame. Fill it with another color: 3.", "Put 4 counters on a ten frame. Fill it: 6."], ["Draw a line from 7 to 3.", "Draw a line from 4 to 6."],
+                        "“The 2 parts fill the ten frame: 7 and 3, 4 and 6.”", [DC(7, 3), DC(4, 6)])),
+        (None, None, _S(["Fill a ten frame with red and yellow counters.", "Count each color.", "Say: “7 and 3 are a bond to 10.” (or your own parts)"],
+                        ["Color some boxes red, the rest blue.", "Count each color."], "“Each color is a part. The full frame is the whole: 10.”", [TF2(7, 3), PW(7, 3)])),
+    ],
+    "exit": [
+        (None, None, _S(["Fill a ten frame with 2 colors. Say the parts.", "Put 8 counters on a ten frame. Count the empty boxes: 2."], ["Point to the empty boxes in the 8 frame.", "Count them: 2."],
+                        "“8 is a part. The empty boxes are the other part: 2.”", [TF(8), {"k": "partwhole", "whole": 10, "parts": [8, "?"], "answer": 2}])),
+    ],
+})
+
+L["warm4_guides"] = [
+    _gd26(intro="In this box we count the dots.", steps=["Touch each dot.", "Say one number for each dot.", "The last number is how many: 5."],
+          point="We see 5 dots like a dice: 4 corners and 1 in the middle.", ell="Frame: “There are 5 dots.”", tier2="Put a counter on each dot.",
+          watch="Counting the middle dot twice. Response: “Touch each dot once.”", tools=[{"k": "dice", "n": 1, "value": 5}],
+          support=_S(["Put 5 counters on the dots.", "Move each one as you count: 1 to 5."], ["Draw the 5 dots.", "Tick each one as you count."],
+                     "“The last number tells how many: 5.”", [{"k": "dotcards", "n": 5}, {"k": "fingers", "n": 5}])),
+    _gd26(intro="In this box we find what happens first.", steps=["Look at the 2 pictures.", "A seed grows: first a small sprout, then a big plant.", "Circle the sprout."],
+          point="First is what happens before. A plant starts small, then grows.", ell="Frame: “First the sprout. Then the plant.”", tier2="Act it out: crouch small, then grow tall.",
+          watch="Circling the big plant. Response: “Does a plant start big or small?”", tools=[{"k": "objects", "items": [{"kind": "leaf", "n": 1}, {"kind": "flower", "n": 1}]}],
+          support=_S(["Crouch down small like a sprout.", "Grow up tall like a plant.", "Which came first? Small."], ["Put the 2 pictures in order: first, then.", "Point and say “first”, “then”."],
+                     "“First small, then big. The sprout is first.”", [{"k": "objects", "items": [{"kind": "leaf", "n": 1}, {"kind": "flower", "n": 1}]}])),
+    _gd26(intro="In this box we find the square.", steps=["Look at the 3 shapes.", "Count the sides: 4, all the same.", "Circle the square."],
+          point="A square has 4 straight sides, all the same, and 4 corners.", ell="Frame: “This is a square. It has 4 sides.”", tier2="Trace each shape with a finger.",
+          watch="Circling the triangle. Response: “Count the sides: 3 or 4?”", tools=[{"k": "shapes2d", "shapes": ["square", "triangle", "circle"], "hideNames": True}],
+          support=_S(["Hold a square, a triangle and a circle block.", "Run a finger round each. Count the sides."], ["Draw a square.", "Number its 4 sides."],
+                     "“4 sides, all the same: a square.”", [{"k": "shapes2d", "shapes": ["square", "triangle", "circle"], "show": ["sides"]}])),
+    _gd26(intro="In this box we count 8 counters and 1 more.", steps=["Count the red counters: 8.", "1 more: count on, 9.", "Circle 9."],
+          point="1 more is the next number: 8 and 1 more is 9.", ell="Frame: “1 more than 8 is 9.”", tier2="Put 1 more real counter on the frame.",
+          watch="Circling 8. Response: “We put 1 more. Count on: 9.”", tools=[{"k": "tenframe", "count": 9}, {"k": "numbertrack", "from": 1, "to": 10, "marker": 8}],
+          support=_S(["Put 8 counters on a ten frame.", "Add 1 more. Count on from 8: 9."], ["Point to 8 on a number track.", "Step 1 box along: 9."],
+                     "“1 more than 8 is 9.”", [{"k": "tenframe", "count": 9}, {"k": "numbertrack", "from": 1, "to": 10, "marker": 8, "hide": [9]}])),
+]

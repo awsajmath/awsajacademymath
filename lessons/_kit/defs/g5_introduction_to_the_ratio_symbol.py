@@ -15,8 +15,8 @@ BAR = lambda *parts: {"k": "barmodel", "mode": "parts", "parts": list(parts), "t
 
 WARM4 = [
     calc("9 × 8 =", "72", "Multiplication", "fluency"),
-    Wm(big("For every 1 red, there are 3 blue. 4 red means {B} blue."), "12", "For every 1 red, there are 3 blue. 4 red means ___ blue.", "Ratio", "last week"),
-    Wm(big("Area of a triangle: base 8 cm, height 5 cm = {B} square cm"), "20", "Area of a triangle with base 8 cm and height 5 cm = ___ square cm", "Area", "last month"),
+    Wm(big("⅗ + ⅕ = {B}"), "⅘", "⅗ + ⅕ = ___", "Fractions", "last week"),
+    Wm(big("5 km = {B} m"), "5,000", "5 km = ___ m", "Measurement", "last month"),
     calc("4,826 + 3,597 =", "8,423", "Addition", "last term"),
 ]
 
@@ -29,8 +29,8 @@ L = dict(
     ccss="6.RP.A.1",
     wrm="WRM Year 6 · Spring Block 1 · Step 3",
     prereq=[
-        dict(q=wq("For every 1 yellow, how many red?", groups([(2, RED), (1, YEL)], 2, r=24), "{B} red"), a="2",
-             slide="For every 1 yellow, how many red?"),
+        dict(q=wq("For every 1 yellow, find the number of red.", groups([(2, RED), (1, YEL)], 2, r=24), "{B} red"), a="2",
+             slide="For every 1 yellow, find the number of red."),
         dict(q=big("8 is {B} times as many as 4."), a="2", slide="8 is ___ times as many as 4."),
         dict(q=big("A common factor of 6 and 9 is {B}"), a="3", slide="A common factor of 6 and 9 is ___"),
     ],
@@ -76,18 +76,18 @@ L = dict(
              work=tf_rows("3 : 2 is read “3 to 2”.", "In 4 red to 6 blue, red : blue = 6 : 4.", "4 : 5 is the same as 8 : 10."),
              a="True · False (4 : 6) · True"),
         dict(stars=3, wide=True, work=True, multistep=True,
-             prompt="A box has red pens and blue pens in the ratio 3 : 5. There are 15 red pens. 1. How many groups of 3? 2. How many blue pens?",
+             prompt="A box has red pens and blue pens in the ratio 3 : 5. There are 15 red pens. 1. Find the number of groups of 3. 2. Find the number of blue pens.",
              a="15 ÷ 3 = 5 groups. 5 × 5 = 25 blue pens."),
     ],
     exit=[
         dict(wide=True, prompt="For every 4 red, there are 5 yellow. Write red : yellow. Then write yellow : red.",
              work=RT("red", "yellow") + RT("yellow", "red"), a="4 : 5 and 5 : 4"),
-        dict(wide=True, prompt="Circle True or False: 2 : 3 is the same as 3 : 2. Explain.", work=TF + fr("because {B}"),
+        dict(wide=True, prompt="Circle True or False: 4 : 1 is the same as 1 : 4. Explain.", work=TF + fr("because {B}"),
              a="False. The order shows which amount comes first."),
     ],
 )
 L["student_intro"] = "In this lesson we will write ratios with the symbol : and read it as “to”."
-finish_warm(L, WARM4, "Multiplication chart for box 1; counters for box 2; draw the triangle for box 3; column method on grid paper for box 4.")
+finish_warm(L, WARM4, "Multiplication chart for box 1; fraction strips in fifths for box 2; a conversion table for box 3; column method on grid paper for box 4.")
 
 L["guide_src"] = "Guide D · WRM Y6 · Spring · Block 1 · Step 3 · Introduction to the ratio symbol"
 L["guide_url"] = "https://drive.google.com/file/d/1y2PTaez1QtfFMiyCs6_kyHuXy3Etgb_k/view"
@@ -96,7 +96,7 @@ L["guide"] = guide(
     dnm="say “to” for the colon, and write the first amount named first: red : yellow = 3 : 2, yellow : red = 2 : 3.",
     model="Two-color counters, then the sentence, then the ratio; bars and a double number line to scale.",
     avoid="Reading : as a decimal point; formal simplifying (keep it to “multiply both and it stays the same”).",
-    strands=["multiplication (fluency)", "ratio language (last week)", "area (last month)", "addition (last term)"],
+    strands=["multiplication (fluency)", "fractions (last week)", "measurement (last month)", "addition (last term)"],
     checks=["For every 2 red, there is 1 yellow.", "8 is 2 times as many as 4.", "A common factor of 6 and 9 is 3."],
     gate="if students still describe with addition (“4 more blue”), stop: build 3 red for every 4 yellow, then 6 and 8, before the symbol.",
     vocab=[("ratio", "how two amounts compare, like 3 : 2"), ("colon", "the symbol : ; we say “to”"),
@@ -112,7 +112,7 @@ L["guide"] = guide(
     stuck="Give 1 : 2 with two counters, then build up to the problem's numbers.",
     indep="Check every student's first ★ problem within 2 minutes. Counters on the tables.",
     skip="Protect: read, write and order a 2-part ratio. Leave 3-part ratios and scaling until the 2-part symbol is secure.",
-    exits=["4 : 5 and 5 : 4: writes and orders a ratio.", "2 : 3 is not 3 : 2: reasons about order."],
+    exits=["4 : 5 and 5 : 4: writes and orders a ratio.", "4 : 1 is not 1 : 4: reasons about order."],
     show="Show 3 red and 2 yellow. “Write red to yellow, then yellow to red. Why are they different?”",
     stems="“The ratio of ___ to ___ is ___ : ___.” “The colon means to.” “The order matters, so 2 : 3 is not 3 : 2.”",
     support="Two-color counters, cubes, ratio bars, rule table, mini whiteboards.",
@@ -182,3 +182,93 @@ attach(L, {
     ],
 })
 finish(L)
+
+
+# ---------- qw7 (27 Nov): every problem's tools pre-loaded + a visual / concrete support card; warm-up guides ----------
+import json as _json, html as _html, re as _re
+
+
+def _sup(L, S):
+    """S: {part: [(tools, concrete, visual, say), ...]} one per problem. tools None keeps the problem's own pre-loaded
+    tools row. Tools row first, support card last (def-only)."""
+    for sec, lst in S.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, (tools, conc, vis, say) in zip(L[sec], lst):
+            g0 = p.get("guide", "")
+            m = _re.match(r'^<div class="gtools" data-tools="([^"]*)"></div>', str(g0))
+            if tools is None:
+                tools = _json.loads(_html.unescape(m.group(1)))
+            g = str(g0)[m.end():] if m else str(g0)
+            g = (f'<div class="gtools" data-tools="{_html.escape(_json.dumps(tools))}"></div>' + g
+                 + _gd(support=dict(concrete=conc, visual=vis, say=say, tools=tools)))
+            ng = type(g0)(g) if isinstance(g0, str) else g
+            if hasattr(g0, "kw"): ng.kw = dict(g0.kw, tools=tools, support=dict(concrete=conc, visual=vis, say=say, tools=tools))
+            p["guide"] = ng
+
+
+_W = lambda intro, steps, point, ell, tier2, watch, tools, sup: _gd(intro=intro, steps=steps, point=point, ell=ell, tier2=tier2, watch=watch,
+                                                                     tools=tools, support=dict(zip(("concrete", "visual", "say"), sup), tools=tools))
+from lessons import _gd
+OB = lambda *grp: {"k": "objects", "items": [{"kind": k, "n": n, "color": c} for n, c, k in [(g + ("cube",))[:3] for g in grp]]}
+PW = lambda *parts: {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": list(parts)}
+DT = lambda ra, a, rb, b, ans: {"k": "datatable", "corner": "", "cols": [str(i) for i in range(len(a))], "rows": [ra, rb], "data": [a, b], "answers": ans}
+_sup(L, {
+    "prereq": [
+        ([OB((4, "red"), (2, "yellow"))], ["Make 2 rings. Put 2 red and 1 yellow cube in each.", "Look in 1 ring: 2 red for 1 yellow."], ["Draw 1 ring: 2 red dots, 1 yellow dot.", "Write 2."], "“For every 1 yellow, there are 2 red.”"),
+        ([{"k": "barmodel", "mode": "compare", "bars": [{"label": "8", "value": 8}, {"label": "4", "value": 4}], "diff": "?"}, {"k": "barmodel", "mode": "equal", "groups": 2, "each": 4, "total": 8}],
+         ["Make a tower of 4 cubes and a tower of 8.", "Two 4-towers make the 8-tower."], ["Bar of 8 made of 2 bars of 4."], "“8 is 2 times 4: two groups of 4.”"),
+        ([{"k": "factorpairs", "n": 6}, {"k": "factorpairs", "n": 9}], ["Share 6 counters into 3 groups: 2 each. Share 9 into 3 groups: 3 each.", "3 shares both with none left."], ["List factors of 6: 1, 2, 3, 6. Of 9: 1, 3, 9.", "Ring the one in both lists."], "“A common factor divides both numbers exactly.”"),
+    ],
+    "ido": [
+        ([OB((3, "red"), (2, "yellow")), PW(3, 2)], ["Put 3 red and 2 yellow cubes in a row.", "Point to red, say 3. Point to yellow, say 2: 3 to 2.", "Swap the cards: yellow first, 2 to 3."], ["Write red above 3 and yellow above 2.", "Write 3 : 2. Then 2 : 3 with the words swapped."], "“The colon means to. The first amount named is written first.”"),
+        ([PW(3, 5, 2)], ["Put out 3 carrot cards, 5 apple cards and 2 banana cards in that order.", "Count each group in order."], ["Write carrots, apples, bananas above 3 : 5 : 2."], "“Each part keeps its place in the order we name it.”"),
+    ],
+    "wedo": [
+        ([OB((4, "blue", "ball"), (5, "green", "cube"))], ["Count the circles: 4. Count the triangles: 5.", "Put the circle card first."], ["Write circles above 4, triangles above 5.", "4 : 5."], "“Circles are named first.”"),
+        ([DT("red", ["0", "4", "8", "12"], "blue", ["0", "5", "?", "?"], ["10", "15"]), {"k": "ruletable", "rule": "× 5", "inputs": [1, 2, 3], "outputs": ["?", "?", "?"]}],
+         ["Make a group of 4 red and 5 blue cubes.", "Make 2 groups, then 3 groups.", "Count blue: 10, then 15."], ["Double number line: red up in 4s, blue up in 5s.", "Fill 10 and 15."], "“Each new group adds 4 red and 5 blue.”"),
+        ([OB((2, "red"), (3, "yellow"))], ["Put 2 red and 3 yellow cubes out.", "red : yellow is 2 : 3. yellow : red is 3 : 2.", "Different orders, different comparisons."], ["Write both with the color words above."], "“The order tells which amount comes first.”"),
+        ([PW(2, 6)], ["Count the green parts: 2. Count the purple parts: 6.", "Green is named first."], ["Write green above 2, purple above 6.", "Cross out 2 : 8: that is the total."], "“Part to part: 2 : 6.”"),
+    ],
+    "youdo": [
+        ([OB((5, "red"), (3, "blue"))], ["Count red: 5. Count blue: 3.", "Red card first."], ["Write red above 5, blue above 3."], "“Red to blue is 5 to 3.”"),
+        ([OB((2, "yellow", "star"), (7, "purple", "ball"))], ["Count the stars: 2. Count the circles: 7."], ["Write stars above 2, circles above 7."], "“Stars are named first: 2 to 7.”"),
+        ([OB((1, "orange"), (4, "green"))], ["Count orange: 1. Count green: 4.", "The question names orange first."], ["Write orange above 1, green above 4."], "“Orange to green is 1 to 4.”"),
+        ([PW(2, 4, 1)], ["Count the parts of A, B and C in order: 2, 4, 1."], ["Write A, B, C above 2 : 4 : 1."], "“3 bars, 3 numbers, in order.”"),
+        ([DT("boats", ["0", "3", "6", "?", "?"], "cars", ["0", "4", "?", "12", "?"], ["9", "12", "8", "16"]), {"k": "ruletable", "rule": "× 4", "inputs": [1, 2, 3, 4], "outputs": ["?", "?", "?", "?"]}],
+         ["Make a group of 3 boats and 4 cars (cubes).", "Add groups: 6 and 8, 9 and 12, 12 and 16."], ["Double number line: boats in 3s, cars in 4s.", "Fill the boxes."], "“Each group adds 3 boats and 4 cars.”"),
+        ([OB((1, "red"), (2, "blue")), {"k": "ruletable", "rule": "× 2", "inputs": [1, 2, 5, 3], "outputs": ["?", "?", "?", "?"]}],
+         ["Make 1 red and 2 blue. Make 2 groups: 2 : 4. Make 5 groups: 5 : 10.", "Check 2 : 1 and 3 : 5: the blue is not double."], ["For each ratio: is the second number double the first?", "Circle the ones that are."], "“Multiplying both parts by the same number keeps the ratio.”"),
+        ([OB((4, "red"), (6, "blue")), {"k": "ruletable", "rule": "× 2", "inputs": [4, 5], "outputs": ["?", "?"]}],
+         ["Put 4 red and 6 blue cubes out: red : blue is 4 : 6, not 6 : 4.", "Make 2 groups of 4 red and 5 blue: 8 : 10."], ["Write each line with the color words above.", "Check the order, then the scaling."], "“Check the order first. Then check if both parts were multiplied.”"),
+        ([{"k": "barmodel", "mode": "group", "total": 15, "each": 3, "groups": "?", "answer": 5}, {"k": "barmodel", "mode": "equal", "groups": 5, "each": 5, "total": "?", "answer": 25}],
+         ["Make groups of 3 red and 5 blue cubes.", "Keep adding groups until there are 15 red: 5 groups.", "Count the blue: 25."], ["Bar of 15 red cut into 3s: 5 groups.", "5 groups of 5 blue: 25."], "“Find the number of groups first. Each group has 5 blue.”"),
+    ],
+    "exit": [
+        ([OB((4, "red"), (5, "yellow"))], ["Put 4 red and 5 yellow cubes out.", "Read red first, then yellow first."], ["Write the color words above the numbers."], "“The order of the words is the order of the numbers.”"),
+        ([OB((4, "red"), (1, "yellow"))], ["Put 4 red and 1 yellow cube out.", "Say red to yellow, then yellow to red."], ["Write 4 : 1 and 1 : 4 with the words above."], "“The order matters.”"),
+    ],
+})
+
+L["warm4_guides"] = [
+    _W("In this box we multiply 9 × 8.", ["Think 10 × 8 = 80.", "Take away one 8: 72.", "Write 72."],
+       "9 groups of 8 is one group less than 10 groups of 8.", "Frame: “9 times 8 is ___.”", "Multiplication chart: column 8, down to row 9.",
+       "Writing 63 or 81. Response: “10 eights is 80. Take one 8 away.”", [{"k": "multchart", "col": 8, "hit": [9, 8]}, {"k": "array", "rows": 9, "cols": 8}],
+       (["Make 9 rows of 8 counters.", "Count in 8s: 8, 16 ... 72."], ["Draw an array 10 by 8.", "Cross out one row: 80 − 8."], "“9 × 8 is 9 equal groups of 8.”")),
+    _W("In this box we add fifths.", ["Both are fifths.", "Add the numerators: 3 + 1 = 4.", "Write 4 fifths."],
+       "Fifths are the same size, so we count them: 3 fifths and 1 fifth is 4 fifths.", "Frame: “3 fifths plus 1 fifth is ___ fifths.”", "Fraction strips in fifths.",
+       "Writing 4 tenths (adding the denominators). Response: “Are the parts still fifths?”",
+       [{"k": "fractionbar", "den": 5, "shaded": 4}, {"k": "numberline", "from": 0, "to": 1, "den": 5, "jumps": [[0, 0.6, "3 fifths"], [0.6, 0.8, "1 fifth"]]}],
+       (["Take a strip of 5 equal parts.", "Shade 3 parts, then 1 more.", "Count: 4 fifths."], ["Draw a bar in 5 parts.", "Shade 3, then 1."], "“We count fifths. The size of the part stays the same.”")),
+    _W("In this box we change 5 km to meters.", ["1 km = 1,000 m.", "5 km = 5 × 1,000.", "Write 5,000."],
+       "A kilometer is 1,000 meters, so 5 kilometers is 5 groups of 1,000 meters.", "Frame: “5 kilometers is ___ meters.”", "Conversion table km to m.",
+       "Writing 500 or 50. Response: “1 km is 1,000 m. How many thousands?”",
+       [{"k": "convert", "pair": "km-m", "rows": [1, 2, 5]}, {"k": "barmodel", "mode": "equal", "groups": 5, "each": 1000, "total": "?", "answer": 5000, "unit": "m"}],
+       (["Count 5 strips, each labeled 1,000 m.", "Count in thousands: 5,000 m."], ["Bar of 5 equal parts, each 1,000 m."], "“Each kilometer is 1,000 meters.”")),
+    _W("In this box we add 4,826 and 3,597.", ["Ones: 6 + 7 = 13: write 3, regroup 1 ten.", "Tens: 2 + 9 + 1 = 12: write 2, regroup 1 hundred.", "Hundreds: 8 + 5 + 1 = 14: write 4, regroup. Thousands: 4 + 3 + 1 = 8."],
+       "We add the same place values; 10 of one place make 1 of the next place.", "Frame: “4,826 plus 3,597 is ___.”", "Column method mat.",
+       "Writing 7,313 (no regrouping). Response: “13 ones: 1 ten and 3 ones.”",
+       [{"k": "column", "op": "+", "a": "4,826", "b": "3,597"}, {"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": 4826}],
+       (["Make both numbers with place value counters.", "Join each column; exchange 10 for 1 in the next column."], ["Draw both numbers in a place value chart.", "Add column by column, exchanging."], "“10 ones make 1 ten; 10 tens make 1 hundred.”")),
+]
+for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g

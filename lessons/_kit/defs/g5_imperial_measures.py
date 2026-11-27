@@ -17,7 +17,7 @@ FACTS = ["1 foot = 12 inches", "1 pound = 16 ounces", "1 gallon = 8 pints", "1 i
 WARM4 = [
     calc("12 × 4 =", "48", "Multiply", "fluency"),
     Wm(wq("5 miles ≈ 8 km. Convert 10 miles to km.", None, None) + fr("{B} km"), "16", "5 miles ≈ 8 km, so 10 miles ≈ ___ km", "Miles and kilometers", "last week"),
-    calc("3.5 × 100 =", "350", "Decimals", "last term"),
+    calc("2,450 ÷ 5 =", "490", "Divide", "last term"),
     Wm(wq("Complete.", None, None) + fr("1 m = {B} cm"), "100", "1 m = ___ cm", "Convert metric units", "last month"),
 ]
 
@@ -70,14 +70,17 @@ L = dict(
              multistep=True, work=True, a="4 gallons = 32 pints"),
         dict(stars=3, prompt="Sara is 5 feet 2 inches tall. 1. Convert to inches. 2. Use 1 inch ≈ 2.5 cm. About how tall is she in cm?",
              multistep=True, work=True, a="62 inches ≈ 155 cm"),
+        dict(stars=2, prompt="Convert 7 pounds to ounces.", svg=TBL("pounds", "ounces", [[1, 16], [7, None]]), work=fr("{B} ounces"), a="112"),
+        dict(stars=2, prompt="Compare. Write &lt;, &gt; or =.", wide=True, svg=None, work=fr("3 feet {B} 40 inches"), a="&lt; (3 feet = 36 inches)"),
+        dict(stars=3, prompt="A recipe needs 2 pounds 4 ounces of flour. How many ounces is that?", multistep=True, work=True, a="36 ounces (32 + 4)"),
     ],
     exit=[
-        dict(wide=True, prompt="1 foot = 12 inches. Convert 10 feet to inches.", svg=None, work=fr("10 feet = {B} inches"), a="120"),
-        dict(wide=True, prompt="1 pound = 16 ounces. Convert 240 ounces to pounds.", svg=None, work=fr("240 ounces = {B} pounds"), a="15"),
+        dict(wide=True, prompt="1 foot = 12 inches. Convert 7 feet to inches.", svg=None, work=fr("7 feet = {B} inches"), a="84"),
+        dict(wide=True, prompt="1 pound = 16 ounces. Convert 160 ounces to pounds.", svg=None, work=fr("160 ounces = {B} pounds"), a="10"),
     ],
 )
 L["student_intro"] = "In this lesson we will learn the imperial units and convert between them."
-finish_warm(L, WARM4, "Give a multiplication chart for box 1, the 5 miles ≈ 8 km bars for box 2, a place value chart for box 3 and a meter stick for box 4.")
+finish_warm(L, WARM4, "Give a multiplication chart for box 1, the 5 miles ≈ 8 km bars for box 2, place value counters for box 3 and a meter stick for box 4.")
 
 L["guide_src"] = "Guide D · WRM Y6 · Autumn · Block 5 · Step 5 · Imperial measures"
 L["guide_url"] = "https://drive.google.com/file/d/1st5kkkmB-s6RzkBK8sjovh-DMfExeiRb/view"
@@ -86,7 +89,7 @@ L["guide"] = guide(
     dnm="scale both columns of the table the same way: big to small, multiply; small to big, divide. 1 inch ≈ 2.5 cm is the only approximate fact; the others are exact.",
     model="A ratio table (feet | inches) scaled by × 2, × 5, × 10, and the fact box: 12 inches, 16 ounces, 8 pints, 2.5 cm.",
     avoid="Calling every conversion approximate; adding units; stones (not a US unit).",
-    strands=["multiply (fluency)", "miles and kilometers (last week)", "decimals (last term)", "convert metric units (last month)"],
+    strands=["multiply (fluency)", "miles and kilometers (last week)", "divide (last term)", "convert metric units (last month)"],
     checks=["12 × 5 = 60.", "16 × 3 = 48.", "A centimeter is metric."],
     gate="if students cannot scale both columns of a ratio table, stop: build the feet and inches table (× 2, × 5) before any imperial calculation.",
     vocab=[("imperial units", "feet, inches, pounds, ounces, gallons, pints"), ("ounce (oz)", "16 ounces = 1 pound"), ("pint", "8 pints = 1 gallon")],
@@ -103,7 +106,7 @@ L["guide"] = guide(
     stuck="Keep the fact box in view. Scale from 1 (1 foot = 12 inches) by × 2, then return to the problem.",
     indep="Check every student's first ★ problem within 2 minutes. Fact box on every desk. Read each question aloud.",
     skip="Protect: the key facts and scaling both columns. Leave the 2-step tank and height problems until single conversions are secure.",
-    exits=["120: scales big to small (× 10).", "15: divides small to big (÷ 16)."],
+    exits=["84: scales big to small (× 7).", "10: divides small to big (÷ 16)."],
     show="Show 240 ounces. “Which fact? Do we multiply or divide? How do you know?”",
     stems="“There are ___ ___ in 1 ___, so ___ ___ = ___ ___.” “I scaled both numbers by ___.” “1 inch is approximately 2.5 cm.”",
     support="A fact box, ratio tables, a ruler in inches and cm, a measuring jug, a multiplication chart.",
@@ -118,9 +121,9 @@ L["learn_guide"] = gd(intro="In this part we learn 3 words: imperial units, ounc
 attach(L, {
     "prereq": [
         N("In this problem we multiply 12 by 5.", "5 groups of 12: 10 × 5 = 50 and 2 × 5 = 10, so 60.", ["10 × 5 = 50.", "2 × 5 = 10.", "50 + 10 = 60."],
-          "Frame: “12 × 5 = 60.”", "Use a multiplication chart.", "Writing 17. Response: “5 groups of 12.”", tools=[GR]),
+          "Frame: “12 × 5 = 60.”", "Use a multiplication chart.", "Writing 17. Response: “5 groups of 12.”", tools=[{"k": "array", "rows": 5, "cols": 12, "split": 10}]),
         N("In this problem we multiply 16 by 3.", "10 × 3 = 30 and 6 × 3 = 18; 30 + 18 = 48.", ["10 × 3 = 30.", "6 × 3 = 18.", "Add: 48."],
-          "Frame: “16 × 3 = 48.”", "Use base 10.", "Writing 19. Response: “3 groups of 16.”", tools=[GR]),
+          "Frame: “16 × 3 = 48.”", "Use base 10.", "Writing 19. Response: “3 groups of 16.”", tools=[{"k": "array", "rows": 3, "cols": 16, "split": 10}]),
         N("In this problem we find a metric unit.", "Metric units are based on 10s: centimeter.", ["Read the 3 words.", "Which is metric?", "Circle centimeter."],
           "Frame: “A centimeter is a metric unit.”", "Sort word cards into metric and imperial.", "Circling foot. Response: “Which goes in 10s and 100s?”"),
     ],
@@ -166,12 +169,110 @@ attach(L, {
         N("In this problem we do 2 steps.", "5 × 12 + 2 = 62 inches; 62 × 2.5 = 155 cm (approximately).", ["5 × 12 = 60; + 2 = 62.", "62 × 2.5 ≈ 155."],
           "Frame: “Sara is about 155 cm tall.”", "Use 62 × 2 = 124 and 62 × 0.5 = 31.", "Writing 52 × 2.5. Response: “Change the feet to inches first.”",
           tell="“Do step 1, then step 2. Use ≈ for cm.”", reveals="Chains imperial to metric. Skip if overloaded.", tools=[CT("ft-in", [1, 5]), GR]),
+        N("In this problem we convert pounds to ounces.", "7 pounds is 7 times 1 pound: 16 × 7 = 112.", ["Fact: 1 pound = 16 ounces.", "Factor: × 7.", "16 × 7 = 112."],
+          "Frame: “7 pounds = 112 ounces.”", "16 × 7 as 10 × 7 + 6 × 7.", "Writing 23 (16 + 7). Response: “Multiply both.”", tell="“Big to small: multiply.”",
+          tools=[CT("lb-oz", [1, 7])]),
+        N("In this problem we compare feet and inches.", "3 feet = 36 inches; 36 is less than 40.", ["3 × 12 = 36.", "Compare 36 and 40.", "Write &lt;."],
+          "Frame: “3 feet is less than 40 inches.”", "Lay 3 rulers end to end.", "Writing &gt; (3 is small but feet are big). Response: “Change to inches first.”",
+          tell="“Make the units the same first.”", tools=[CT("ft-in", [1, 3])]),
+        N("In this problem we convert pounds and ounces.", "2 pounds = 32 ounces; add the 4 ounces: 36.", ["2 × 16 = 32.", "32 + 4 = 36."],
+          "Frame: “2 pounds 4 ounces = 36 ounces.”", "Bar model: 16, 16 and 4.", "Writing 24 (2 pounds as 20). Response: “Change the pounds first: 2 × 16.”",
+          tell="“Change the pounds, then add the ounces.”", reveals="Mixed units to one unit. Skip if overloaded.", tools=[CT("lb-oz", [1, 2]), GR]),
     ],
     "exit": [
-        N("In this problem we convert feet to inches.", "12 × 10 = 120.", ["Fact: 12.", "Multiply by 10."], "Read the question aloud.",
-          "Read aloud; no prompting.", "Writing 22. Note it.", reveals="Scales big to small."),
-        N("In this problem we convert ounces to pounds.", "240 ÷ 16 = 15.", ["Fact: 16.", "Divide."], "Read the question aloud.",
-          "Read aloud.", "Writing 3,840. Note it.", reveals="Reverses the direction."),
+        N("In this problem we convert feet to inches.", "12 × 7 = 84.", ["Fact: 12.", "Multiply by 7."], "Read the question aloud.",
+          "Read aloud; no prompting.", "Writing 19 (12 + 7). Note it.", reveals="Scales big to small.", tools=[CT("ft-in", [1, 7])]),
+        N("In this problem we convert ounces to pounds.", "160 ÷ 16 = 10.", ["Fact: 16.", "Divide."], "Read the question aloud.",
+          "Read aloud.", "Writing 2,560 (160 × 16). Note it.", reveals="Reverses the direction.", tools=[CT("lb-oz", [1, 10])]),
     ],
 })
 finish(L)
+
+L["youdo"] = [L["youdo"][i] for i in (0, 1, 2, 3, 4, 5, 8, 9, 6, 7, 10)]   # ★★ before ★★★
+
+# ---------- 26 Nov: Visual / concrete support card on every problem + warm-up guides (QA qw6 part 4)
+from lessons import _gd as _gd26
+def _S(c, v, s, t, i=None):
+    return dict(concrete=c, visual=v, say=s, tools=t, **({"ideas": i} if i else {}))
+BM = lambda g, e, u: {"k": "barmodel", "mode": "equal", "groups": g, "each": e, "total": g * e, "unit": u}
+def _UP(n, big, k, small, obj, tools):
+    return _S([f"{obj}", f"Count on in {k}s, {n} times: {n * k:,} {small}."],
+              [f"Draw a bar of {n} parts. Write {k} in each part.", f"{n} × {k} = {n * k:,} {small}."],
+              f"“Each {big} is {k} {small}, so {n} {big}s is {n} groups of {k}.”", tools)
+def _DN(n, k, big, small, obj, tools):
+    return _S([f"{obj}", f"Make groups of {k} from {n} counters. Count the groups: {n // k}."],
+              [f"Draw a bar of {n} split into parts of {k}.", f"Count the parts: {n // k} {big}."],
+              f"“How many {k}s are in {n}? That is how many {big}.”", tools)
+RUL = "Lay 12-inch rulers end to end (1 ruler = 1 foot)."
+JUG = "Use a 1-pint cup and a gallon jug (8 cups fill it)."
+BAG = "Use 16 cubes in a bag as 1 pound (each cube is 1 ounce)."
+_SUP = {
+    "prereq": [
+        _S(["Make 5 rows of 12 counters.", "Split each row after 10: 50 and 10.", "60."], ["Draw a 5 by 12 array split at 10."], "“5 groups of 12.”", [{"k": "array", "rows": 5, "cols": 12, "split": 10}]),
+        _S(["Make 3 groups of 16 with base-10: 3 tens and 3 groups of 6 ones.", "30 + 18 = 48."], ["Draw 3 bars of 16."], "“3 groups of 16.”", [BM(3, 16, "")]),
+        _S(["Show a meter stick (cm) and a foot ruler.", "The meter stick goes in 10s and 100s: metric."], ["Sort word cards: metric / imperial."], "“Centimeters are metric.”", [{"k": "ruler", "unit": "cm", "length": 30}]),
+    ],
+    "ido": [
+        _S(["Show real things: a scale in pounds, a ruler in inches, a liter bottle, a gram weight.", "Sort them into metric and imperial."], ["Draw a 2-column table: metric, imperial.", "Write each unit in its column."],
+           "“Imperial units: pound, ounce, inch.”", [{"k": "ruler", "unit": "in", "length": 12}]),
+        _UP(10, "foot", 12, "inches", RUL, [CT("ft-in", [1, 2, 10]), BM(10, 12, "inches")]),
+        _DN(240, 16, "pounds", "ounces", BAG, [CT("lb-oz", [1, 5, 10, 15]), {"k": "barmodel", "mode": "group", "total": 240, "each": 16, "groups": 15}]),
+    ],
+    "wedo": [
+        _DN(40, 8, "gallons", "pints", JUG, [GP("gallons", "pints", 8, [1, 5]), {"k": "barmodel", "mode": "group", "total": 40, "each": 8, "groups": 5}]),
+        _S([RUL, "5 rulers: count on in 12s: 60. Add 8 more inches: 68."], ["Bar: 5 parts of 12 and a part of 8.", "60 + 8 = 68."], "“Change the feet first, then add the inches.”",
+           [CT("ft-in", [1, 5]), {"k": "ruler", "unit": "in", "length": 12, "start": 0, "end": 8}]),
+        _S([BAG, "96 cubes make 6 bags: 6 pounds. 14 pounds is more."], ["Bar: 96 split into 16s: 6 parts.", "Compare 14 and 6."], "“Same unit first, then compare.”",
+           [CT("lb-oz", [1, 6, 14])]),
+        _S(["Hold a ruler with inches and cm.", "Look at 1 inch: it is a little more than 2.5 cm."], ["Draw 1 inch next to 2.5 cm. They are almost the same."], "“≈ means about, not exactly.”",
+           [{"k": "ruler", "unit": "cm", "length": 10, "mm": True, "start": 0, "end": 2.5}]),
+    ],
+    "youdo": [
+        _S([RUL, "Count the inch marks on 1 ruler: 12."], ["Draw a ruler with 12 parts."], "“1 foot is 12 inches.”", [{"k": "ruler", "unit": "in", "length": 12}]),
+        _S([BAG, "Count the cubes in the bag: 16."], ["Draw a bar of 16 small parts."], "“1 pound is 16 ounces.”", [CT("lb-oz", [1])]),
+        _UP(3, "gallon", 8, "pints", JUG, [GP("gallons", "pints", 8, [1, 3]), BM(3, 8, "pints")]),
+        _DN(48, 8, "gallons", "pints", JUG, [GP("gallons", "pints", 8, [1, 6]), {"k": "barmodel", "mode": "group", "total": 48, "each": 8, "groups": 6}]),
+        _UP(20, "foot", 12, "inches", RUL, [CT("ft-in", [1, 2, 20]), BM(20, 12, "inches")]),
+        _S([JUG, "26 gallons: count on in 8s or 25 × 8 = 200, + 8 = 208.", "208 pints is more than 200."], ["Bar: 26 parts of 8 = 208.", "Compare 208 and 200."], "“Same unit first.”",
+           [GP("gallons", "pints", 8, [1, 25, 26])]),
+        _UP(7, "pound", 16, "ounces", BAG, [CT("lb-oz", [1, 7]), BM(7, 16, "ounces")]),
+        _S([RUL, "3 rulers = 36 inches. Lay 40 inch marks beside: 40 is longer."], ["Number line: 36 and 40."], "“Change feet to inches, then compare.”",
+           [CT("ft-in", [1, 3]), {"k": "numberline", "from": 30, "to": 42, "step": 1, "marks": [36, 40]}]),
+        _S(["Draw a tank as a bar of 16 gallons. Fold it in 4: 4 gallons.", JUG + " 4 gallons: 32 pints."], ["Bar of 16 in 4 parts.", "Then a bar of 4 parts of 8 = 32."],
+           "“First the quarter, then the pints.”", [{"k": "barmodel", "mode": "share", "total": 16, "groups": 4, "each": 4}, GP("gallons", "pints", 8, [1, 4])]),
+        _S([RUL, "5 rulers and 2 more inches: 62 inches.", "Each inch is about 2.5 cm: 62 × 2 = 124, 62 × 0.5 = 31, 155."], ["Bar: 5 parts of 12 and 2: 62.", "Then 62 × 2.5 ≈ 155."],
+           "“Inches first, then about cm.”", [CT("ft-in", [1, 5]), {"k": "ruler", "unit": "cm", "length": 10, "start": 0, "end": 2.5}]),
+        _S([BAG, "2 bags = 32 cubes. Add 4 more: 36."], ["Bar: 16, 16 and 4.", "32 + 4 = 36."], "“Change the pounds, then add the ounces.”", [CT("lb-oz", [1, 2]), BM(2, 16, "ounces")]),
+    ],
+    "exit": [
+        _UP(7, "foot", 12, "inches", RUL, [CT("ft-in", [1, 7])]),
+        _DN(160, 16, "pounds", "ounces", BAG, [CT("lb-oz", [1, 10])]),
+    ],
+}
+for _k, _rows in _SUP.items():
+    assert len(_rows) == len(L[_k]), (_k, len(_rows), len(L[_k]))
+    for _p, _s in zip(L[_k], _rows):
+        _p["guide"] = _p["guide"] + _gd26(support=_s)
+L["warm4_guides"] = [
+    _gd26(intro="In this box we multiply 12 by 4.", steps=["10 × 4 = 40.", "2 × 4 = 8.", "40 + 8 = 48."], point="12 fours is 10 fours and 2 fours.",
+          ell="Frame: “12 times 4 is ___.”", tier2="Multiplication chart.", watch="Writing 16 (12 + 4). Response: “4 groups of 12.”",
+          tools=[{"k": "array", "rows": 4, "cols": 12, "split": 10}],
+          support=_S(["Make 4 rows of 12 counters.", "Split after 10: 40 and 8."], ["Draw a 4 by 12 array split at 10."], "“4 groups of 12.”", [{"k": "array", "rows": 4, "cols": 12, "split": 10}])),
+    _gd26(intro="In this box we change 10 miles to km.", steps=["5 miles ≈ 8 km.", "10 miles is 2 times 5 miles.", "8 × 2 = 16 km."],
+          point="We scale both numbers by the same factor: × 2.", ell="Frame: “10 miles is about ___ km.”", tier2="Ratio table: 5 | 8, 10 | ?.",
+          watch="Writing 13 (added 5). Response: “10 is 2 times 5. Do the same to 8.”", tools=[{"k": "convert", "from": "miles", "to": "km", "factor": 1.6, "rows": [5, 10]}],
+          support=_S(["Lay 2 strips of 5 miles; under each lay a strip of 8 km.", "Count: 16 km."], ["Double number line: 0, 5, 10 miles; 0, 8, 16 km."], "“Double both.”",
+                     [{"k": "convert", "from": "miles", "to": "km", "factor": 1.6, "rows": [5, 10]}])),
+    _gd26(intro="In this box we divide 2,450 by 5.", steps=["Share 24 hundreds into 5: 4 each, 4 left.", "Exchange: 45 tens ÷ 5 = 9.", "0 ones: 490."],
+          point="We share each place equally and exchange what is left into the next place.", ell="Frame: “2,450 divided by 5 is ___.”", tier2="Place value counters in 5 groups.",
+          watch="Writing 49 (lost the 0). Response: “Check: 490 × 5 = 2,450.”", tools=[{"k": "column", "op": "÷", "a": 2450, "b": 5}],
+          support=_S(["Make 2,450 with place value counters.", "Share into 5 groups. Exchange what is left.", "Each group: 490."], ["Bar of 2,450 in 5 equal parts. Write 490 in each."],
+                     "“Share each place equally.”", [{"k": "barmodel", "mode": "share", "total": 2450, "groups": 5, "each": 490}])),
+    _gd26(intro="In this box we write how many cm are in 1 m.", steps=["A meter stick has 100 cm.", "1 m = 100 cm."], point="Metric units go in 10s, 100s and 1,000s: 100 cm make 1 meter.",
+          ell="Frame: “1 meter is ___ cm.”", tier2="Show a meter stick.", watch="Writing 10 or 1,000. Response: “Count the 10s on the meter stick.”",
+          tools=[{"k": "convert", "pair": "m-cm", "rows": [1, 2]}],
+          support=_S(["Lay 10 rulers of 10 cm along a meter stick.", "10 × 10 = 100 cm."], ["Draw a meter bar split into 10 parts of 10 cm."], "“100 cm make 1 meter.”",
+                     [{"k": "convert", "pair": "m-cm", "rows": [1]}])),
+]
+for _w, _g in zip(L["warm4"], L["warm4_guides"]):
+    _w["guide"] = _g

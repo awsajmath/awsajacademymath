@@ -32,9 +32,9 @@ L = dict(
              high=dict(q=f'Circle the <b>shortest</b> cube train.<div class="vis">{trains(6, 9, 4)}</div>', a="the bottom train", slide="Circle the shortest cube train.")),
     ],
     prereq=[
-        dict(q=f'What number is missing?<div class="vis">{nl(41, 46, 5, labels=[41, 42, 43, 45, 46], boxes=(44,), W=360, fs=22)}</div>', a="44", slide="41, 42, 43, ___, 45, 46"),
-        dict(q=f'What number is <b>halfway</b>?<div class="vis">{nl(0, 10, 10, labels=[0, 10], boxes=(5,), W=380, fs=22)}</div>', a="5", slide="What number is halfway between 0 and 10?"),
-        dict(q=f'Is 7 to the left or right of 5?<div class="vis">{nl(0, 10, 10, labels="all", red=[5], W=380, fs=20)}</div><p class="frame">{pick("left", "right")}</p>', a="right", slide="Is 7 to the left or right of 5?"),
+        dict(q=f'What number is missing?<div class="vis">{nl(41, 46, 5, labels=[41, 42, 43, 45, 46], boxes=(44,), W=360, fs=40)}</div>', a="44", slide="41, 42, 43, ___, 45, 46"),
+        dict(q=f'What number is <b>halfway</b>?<div class="vis">{nl(0, 10, 10, labels=[0, 10], boxes=(5,), W=380, fs=40)}</div>', a="5", slide="What number is halfway between 0 and 10?"),
+        dict(q=f'Is 7 to the left or right of 5?<div class="vis">{nl(0, 10, 10, labels=[0, 5, 7, 10], red=[5], W=380, fs=36)}</div><p class="frame">{pick("left", "right")}</p>', a="right", slide="Is 7 to the left or right of 5?"),
     ],
     intro=dict(
         vocab=[("estimate", "a good guess"), ("halfway", "the middle of the line"), ("closer to", "nearer to")],
@@ -121,7 +121,7 @@ L["guide"] = {
 L["warm_guide"] = _gd(intro="In this warm-up we practice 4 skills from before.",
     steps=["Read each box aloud.", "Students do box 1 and box 2.", "Then box 3 and box 4.", "Check the answers together."],
     point="Warm-up is review, not new learning. Boxes 1 and 2 are easier. Boxes 3 and 4 are harder.",
-    tier2="Read every box aloud. Let students point first. Help: touch and count each picture once; trace each shape with a finger; count all the apples; count forwards on the hundred square.")
+    tier2="Read every box aloud. Let students point first. Help: touch and count each picture once; trace each shape with a finger; count all the apples; count forwards from 19 on a number track.")
 for p, g in zip(L["prereq"], [
     _gd(point="Read a number line to 50.", say="“Count on from 43.”", ell="Touch each mark and say it together.", tier2="Put a counter on each mark from 41.",
         watch="Writing 45 (skipping a mark). Response: “Touch every mark.”"),
@@ -151,28 +151,28 @@ for p, g in zip(L["wedo"], [
 ]): p["guide"] = g
 for p, g in zip(L["youdo"], [
     _gd(point="Find halfway between 20 and 40.", ell="Frame: “Halfway is 30.”", tier2="Fold a 20 to 40 paper strip in half.",
-        steps="1. Read the ends: 20 and 40. 2. Count the jumps to the middle mark. 3. The middle is 30.", tell="“Halfway is the middle.”",
+        steps=["Read the ends: 20 and 40.", "Count the jumps to the middle mark.", "The middle is 30."], tell="“Halfway is the middle.”",
         watch="Writing 25 (halfway on a 20 to 30 line). Response: “Read both ends: 20 and 40. The middle is 30.”"),
     _gd(point="A number between 30 and 35.", ell="Teach “between” with two hands.", tier2="Use a 30 to 40 line with every mark.",
-        steps="1. Find 30 and 35. 2. Count the marks between: 31, 32, 33, 34. 3. Write one of them.", tell="“Many answers can be right.”",
+        steps=["Find 30 and 35.", "Count the marks between: 31, 32, 33, 34.", "Write one of them."], tell="“Many answers can be right.”",
         watch="Writing 35 or 30. Response: “Between means not the end numbers.”"),
     _gd(point="Left or right of halfway.", ell="Point left for less, right for more.", tier2="Forced choice for each number.",
-        steps="1. Halfway is 45. 2. Is 43 less or more than 45? Less. 3. Less goes left: circle left of 45.", tell="“Less goes left. More goes right.”",
+        steps=["Halfway is 45.", "Is 43 less or more than 45? Less.", "Less goes left: circle left of 45."], tell="“Less goes left. More goes right.”",
         watch="Circling right of 45. Response: “Is 43 more or less than 45?”"),
     _gd(point="★★ Draw arrows using halfway.", ell="Frame: “22 is to the left of halfway.”", tier2="Put a finger on 25 first.",
-        steps="1. Halfway is 25. 2. 22 is less: draw left of 25. 3. 27 is more: draw right of 25.", tell="“Find halfway first.”",
+        steps=["Halfway is 25.", "22 is less: draw left of 25.", "27 is more: draw right of 25."], tell="“Find halfway first.”",
         watch="Drawing 22 on 20 exactly. Response: “22 is a little more than 20.”"),
     _gd(point="★★ Estimate numbers at arrows.", ell="Frame: “It is about ___.”", tier2="Fold the line in half to find 35.",
-        steps="1. Halfway is 35. 2. The first arrow is close to 30: about 31. 3. The second is past halfway: about 37.", tell="“Close answers are right: 31 or 32, and 36 to 38.”",
+        steps=["Halfway is 35.", "The first arrow is close to 30: about 31.", "The second is past halfway: about 37."], tell="“Close answers are right: 31 or 32, and 36 to 38.”",
         watch="Writing 30 and 40. Response: “Is the arrow exactly on 30?”"),
     _gd(point="★★ Choose the arrow for 46.", ell="Read A, B, C aloud.", tier2="Find halfway (45) first.",
-        steps="1. Halfway is 45. 2. 46 is just past halfway. 3. Circle B.", tell="“46 is just a bit more than 45.”",
+        steps=["Halfway is 45.", "46 is just past halfway.", "Circle B."], tell="“46 is just a bit more than 45.”",
         watch="Circling C. Response: “Is 46 close to 50?”"),
     _gd(point="★★★ Read both ends before placing.", ell="Frame: “31 goes just past halfway.”", tier2="Cover the arrow; find halfway (30) first.",
-        steps="1. The ends are 20 and 40. 2. Halfway is 30. 3. 31 is just past 30: circle it.", tell="“Read both ends first.”",
+        steps=["The ends are 20 and 40.", "Halfway is 30.", "31 is just past 30: circle it."], tell="“Read both ends first.”",
         watch="Choosing near 20. Response: “What is the first number? Is 31 close to 20?”", reveals="Reads the ends before estimating. Skip if overloaded."),
     _gd(point="★★★ Estimate three arrows on 30 to 50.", ell="Frame: “A is about 34.”", tier2="Mark halfway (40) first.",
-        steps="1. Halfway is 40. 2. A is left of halfway: about 34. 3. B is on halfway: 40. 4. C is close to 50: about 47.", tell="“Close answers are right: 33 to 35 for A, 46 to 48 for C.”",
+        steps=["Halfway is 40.", "A is left of halfway: about 34.", "B is on halfway: 40.", "C is close to 50: about 47."], tell="“Close answers are right: 33 to 35 for A, 46 to 48 for C.”",
         watch="Writing 35 for B. Response: “Halfway between 30 and 50 is 40.”", reveals="Uses halfway on a longer line. Skip if overloaded."),
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [
@@ -211,6 +211,88 @@ L["warm4"] = [
     dict(q=f'How many stars?<div class="vis">{objs("star", 8, per=4, s=40)}</div><p class="big">{SBOX}</p>', a="8", slide="How many stars?", strand="Count", when="fluency", calc=False),
     dict(q=f'Circle the circle.<div class="vis">{wshapes("square", "tri", "circle")}</div>', a="the circle (3rd shape)", slide="Circle the circle.", strand="Shape", when="last term", calc=False),
     dict(q=f'How many apples altogether?<div class="vis">{two_groups("apple", 4, 3, s=34)}</div><p class="big">{SBOX}</p>', a="7", slide="4 apples and 3 apples. How many apples altogether?", strand="Add together", when="last week", calc=False),
-    dict(q=f'<b>1 more</b> than 59 is<p class="big">{SBOX}</p>', a="60", slide="1 more than 59 is ___", strand="1 more", when="last month", calc=False),
+    dict(q=f'<b>1 more</b> than 19 is<p class="big">{SBOX}</p>', a="20", slide="1 more than 19 is ___", strand="1 more", when="last month", calc=False),
 ]
 L["student_intro"] = "In this lesson we will estimate where numbers go on a number line. We find halfway first."
+
+
+# ---- 26 Nov additions: visual / concrete support card on every problem, warm-up teacher wording and tools
+def _half(a, b, n=None, side=None):
+    """support: place / judge n on an a to b line using halfway."""
+    h = (a + b) // 2
+    con = [f"Lay number cards {a} to {b} in a row on the floor.", f"Fold the row in half: the middle card is {h}."]
+    vis = [f"Draw a line. Write {a} and {b} at the ends.", f"Fold the paper strip in half. Mark {h} at the fold."]
+    if n is not None:
+        rel = "less" if n < h else ("more" if n > h else "the same")
+        end = a if n - a < b - n else b
+        con.append(f"Stand on {h}. Is {n} {rel} than {h}? Walk {'left' if n < h else 'right'} to {n}." if n != h else f"{n} is halfway.")
+        vis.append(f"{n} is {'left' if n < h else 'right'} of {h}, closer to {end}. Draw the arrow there." if n != h else f"Write {h} at the fold.")
+        say = f"“Halfway is {h}. {n} is {rel} than {h}, so it goes {'left' if n < h else 'right'}, near {end}.”" if n != h else f"“Halfway between {a} and {b} is {h}.”"
+        marks = [n]
+    else:
+        con.append("Point to the place of the arrow on your card row. Read the card there.")
+        vis.append("Is the arrow left or right of halfway? Which end is it near?")
+        say = f"“Halfway is {h}. Which end is the arrow closer to? It is about ___.”"
+        marks = []
+    return dict(concrete=con, visual=vis, say=say, ideas="Use a long skipping rope as the line; children stand at the ends and halfway.",
+                tools=[{"k": "numberline", "from": a, "to": b, "step": 1, "labels": [a, h, b], "marks": marks}, {"k": "numbertrack", "from": a, "to": b}])
+
+
+def _arrow(a, b, at, ans):
+    d = _half(a, b)
+    h = (a + b) // 2
+    d["visual"] = [f"Write {a}, {h} and {b} under the line.", f"The arrow is {'left' if at < h else ('right' if at > h else 'on')} of {h}, near {a if at - a < b - at else b}.",
+                   f"Count on along the marks: about {ans}."]
+    d["say"] = f"“The arrow is near {a if at - a < b - at else b}. It is about {ans}. Close answers are right.”"
+    d["tools"] = [{"k": "numberline", "from": a, "to": b, "step": 1, "labels": "all", "marks": [at]}]
+    return d
+
+
+_SUP = {
+    "prereq": [
+        dict(concrete=["Lay number cards 41 to 46; turn 44 face down.", "Count along: 41, 42, 43 ...", "The hidden card is 44."],
+             visual=["Touch each mark and say its number.", "The empty box comes after 43: write 44."], say="“43, 44, 45. 44 is missing.”",
+             tools=[{"k": "numbertrack", "from": 41, "to": 46, "hide": [44]}]),
+        dict(concrete=["Make a 0 to 10 paper strip.", "Fold it in half.", "The fold is on 5."], visual=["Draw 0 and 10 at the ends.", "Count 5 marks from each end: they meet at 5."],
+             say="“Halfway between 0 and 10 is 5: 5 steps from each end.”", tools=[{"k": "numberline", "from": 0, "to": 10, "labels": "all", "marks": [5]}]),
+        dict(concrete=["Stand on 5 on a floor number line.", "Walk to 7. Which way did you go?", "Right: bigger numbers are to the right."],
+             visual=["Ring 5 and 7 on a line.", "7 is after 5: it is on the right."], say="“7 is more than 5, so 7 is to the right of 5.”",
+             tools=[{"k": "numberline", "from": 0, "to": 10, "labels": "all", "marks": [5, 7]}]),
+    ],
+    "ido": [dict(concrete=["Lay a 0 to 10 strip above a 20 to 30 strip.", "Put a counter on 4 and on 9.", "Put counters straight below: 24 and 29."],
+                 visual=["Draw both lines, one under the other.", "Draw lines straight down from 4 and 9.", "Label 24 and 29."],
+                 say="“24 is in the same place as 4. 29 is in the same place as 9: close to the end.”",
+                 tools=[{"k": "numberline", "from": 0, "to": 10, "labels": [0, 5, 10], "marks": [4, 9]}, {"k": "numberline", "from": 20, "to": 30, "labels": [20, 25, 30], "marks": [24, 29]}]),
+            _half(30, 40, 32)],
+    "wedo": [_half(20, 30, 24), _arrow(30, 50, 43, "42 or 43"), _arrow(30, 40, 39, 39), _half(20, 30, 28)],
+    "youdo": [_half(20, 40, 30), dict(_half(30, 40, 32), say="“Between 30 and 35: 31, 32, 33 or 34.”"), _half(40, 50, 43), _half(20, 30, 22),
+              _arrow(30, 40, 31, "31 and 37"), _half(40, 50, 46), _half(20, 40, 31), _arrow(30, 50, 40, "34, 40 and 47")],
+    "exit": [_half(30, 40, 38), _arrow(40, 50, 41, 41)],
+}
+for _sec, _lst in _SUP.items():
+    assert len(_lst) == len(L[_sec]), (_sec, len(_lst), len(L[_sec]))
+    for _p, _s in zip(L[_sec], _lst):
+        _p["guide"] = _p["guide"] + _gd(support=_s)
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we count stars.", steps=["Touch each star once.", "Say 1 number for each.", "Write 8."], point="The last number we say is how many: 8.",
+        ell="Frame: “There are 8 stars.”", tier2="Put a counter on each star.", watch="Counting a star twice. Response: “Touch each one once.”",
+        tools=[{"k": "objects", "kind": "star", "n": 8}],
+        support=dict(concrete=["Put a counter on each star.", "Move the counters to a ten frame.", "Count: 8."], visual=["Cross each star as you count.", "4 and 4: 8."],
+                     say="“4 on top, 4 below: 8.”", tools=[{"k": "tenframe", "count": 8}])),
+    _gd(intro="In this box we find the circle.", steps=["Look at each shape.", "Find the round one.", "Circle it."], point="A circle is round, with no corners.",
+        ell="Frame: “This is a circle.”", tier2="Trace real shapes.", watch="Circling the square. Response: “Does it have corners?”",
+        tools=[{"k": "shapes2d", "shapes": ["square", "triangle", "circle"], "hideNames": True}],
+        support=dict(concrete=["Give a square, triangle and circle block.", "Feel for corners.", "No corners: circle."], visual=["Dot each corner.", "The shape with no dots is the circle."],
+                     say="“A circle is round. It has no corners.”", tools=[{"k": "shapes2d", "shapes": ["square", "triangle", "circle"], "show": ["vertices"]}])),
+    _gd(intro="In this box we put 4 apples and 3 apples together.", steps=["Count the first group: 4.", "Count on the second group: 5, 6, 7.", "Write 7."],
+        point="Altogether means both groups: 4 and 3 make 7.", ell="Frame: “4 and 3 make 7 altogether.”", tier2="Use 4 red and 3 yellow counters.",
+        watch="Writing 4 or 3. Response: “Count both groups.”", tools=[{"k": "partwhole", "whole": 7, "parts": [4, 3]}],
+        support=dict(concrete=["Put 4 red and 3 yellow counters on a ten frame.", "Count on from 4: 5, 6, 7."], visual=["Draw 4 dots and 3 dots.", "Count them all: 7."],
+                     say="“4 and 3 more make 7.”", tools=[{"k": "tenframe", "count": 7}, {"k": "partwhole", "whole": 7, "parts": [4, 3]}])),
+    _gd(intro="In this box we find 1 more than 19.", steps=["Say 19.", "Say the next number.", "Write 20."], point="1 more is the next number: 19 and 1 more make 2 full tens: 20.",
+        ell="Frame: “1 more than 19 is 20.”", tier2="Count along a number track from 15.", watch="Writing 110 or 10. Response: “Say it: nineteen, twenty.”",
+        tools=[{"k": "numbertrack", "from": 16, "to": 21, "marker": 19}],
+        support=dict(concrete=["Show 1 full ten frame and 9 counters: 19.", "Add 1 counter.", "Now 2 full frames: 20."], visual=["Ring 19 on a track.", "Hop 1 box right: 20."],
+                     say="“19 and 1 more make 2 tens: 20.”", tools=[{"k": "tenframe", "count": 10, "count2": 9, "frames": 2}, {"k": "numbertrack", "from": 16, "to": 21, "marker": 19}])),
+]

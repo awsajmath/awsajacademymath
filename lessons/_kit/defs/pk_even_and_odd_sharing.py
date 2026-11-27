@@ -218,3 +218,94 @@ attach(L,
             watch="Says even or odd without sharing. Note it; do not correct during the exit ticket."),
     ],
 )
+
+# ---- qw7 b15 (26 Nov additions): Visual / concrete support card on every problem; warm4_guides
+from lessons import _gd as _gd26
+
+
+def _S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _sup26(L, cards):
+    """cards: {section: [support, ...]}; adds the support card to the end of each problem's note."""
+    for sec, lst in cards.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, sup in zip(L[sec], lst):
+            p["guide"] = str(p.get("guide", "")) + _gd26(support=sup)
+
+
+_EG = lambda n: {"k": "equalgroups", "groups": 2, "each": n // 2, "total": n, **({"remainder": 1} if n % 2 else {}), "item": "counters"}
+_sup26(L, {
+    "prereq": [
+        _S(["Put 3 counters on one plate, 3 on the other.", "Take one from each plate at the same time.", "Both plates run out together: the same."],
+           ["Draw a line from each counter to one on the other plate.", "Every counter has a partner: yes."],
+           "“Every counter has a partner, so the plates are the same.”", [_EG(6)]),
+        _S(["Make a line of 6 counters and a line of 5.", "Touch and count each line.", "Put the card 6 by the line of 6."],
+           ["Tick each counter as you count.", "Write the number under each group: 6 and 5."],
+           "“The last number we say tells how many.”", [{"k": "counters", "n": 6, "color": "red", "rows": 3}, {"k": "counters", "n": 5, "color": "yellow", "rows": 3}]),
+    ],
+    "ido": [
+        _S(["Count out 6 counters.", "Deal them onto 2 plates: one to you, one to me.", "Count each plate: 3 and 3. None left: even."],
+           ["Draw 6 dots in 2 rows of 3.", "Each dot has a partner: even."],
+           "“Every counter has a partner. 6 is even.”", [_EG(6)]),
+        _S(["Count out 5 counters.", "Deal them onto 2 plates.", "2 and 2, and 1 has no plate: odd."],
+           ["Draw 5 dots in pairs.", "Ring the dot with no partner: odd."],
+           "“One counter has no partner. 5 is odd.”", [_EG(5)]),
+    ],
+    "wedo": [
+        _S(["Count out 8 counters.", "Deal them onto 2 plates.", "4 and 4, none left: even."],
+           ["Draw 8 dots in 2 rows of 4.", "Join each dot to its partner."],
+           "“4 and 4. Every counter has a partner. 8 is even.”", [_EG(8)]),
+        _S(["Count out 3 counters.", "Deal them onto 2 plates.", "1 and 1, and 1 left over: odd."],
+           ["Draw 3 dots: a pair and one alone.", "Ring the one alone."],
+           "“1 left over. 3 is odd.”", [_EG(3)]),
+        _S(["Share 4 counters: 2 and 2. Put card 4 in the even hoop.", "Share 7 counters: 3 and 3, 1 left. Put card 7 in the odd hoop."],
+           ["Draw 4 dots in pairs, then 7 dots in pairs.", "Ring any dot with no partner."],
+           "“Share first. Then choose the hoop.”", [_EG(4), _EG(7)]),
+    ],
+    "youdo": [
+        _S(["Put 4 real counters on 2 real plates: one here, one there.", "Count each plate: 2 and 2."],
+           ["Draw one dot on each plate, then one more on each.", "Count: 2 and 2."],
+           "“One for this plate, one for that plate.”", [_EG(4)]),
+        _S(["Put 3 counters on each of 2 plates.", "Pair them: one from each plate.", "No counter is left alone: even."],
+           ["Draw a line from each counter on one plate to one on the other.", "No one alone: circle even."],
+           "“3 and 3, every counter has a partner: even.”", [_EG(6)]),
+        _S(["Put 2 counters on each plate and 1 to the side.", "Can the extra one go on a plate and stay fair? No: odd."],
+           ["Point to the counter in the ring.", "It has no partner: circle odd."],
+           "“1 left over, so 5 is odd.”", [_EG(5)]),
+        _S(["Count out 9 counters.", "Deal them onto 2 plates: 4 and 4.", "1 is left over: odd."],
+           ["Cross out each counter as you draw it on a plate.", "Ring the 1 left over."],
+           "“4 and 4 and 1 left over. 9 is odd.”", [_EG(9), {"k": "counters", "n": 9, "color": "red", "rows": 3}]),
+    ],
+    "exit": [
+        _S(["Count out 8 counters.", "Deal them onto 2 plates: 4 and 4.", "None left over: even."],
+           ["Draw 4 dots on each plate.", "Join each dot to a partner."],
+           "“2 equal groups, none left over: even.”", [_EG(8), _EG(7)]),
+    ],
+})
+
+L["warm4_guides"] = [
+    _gd26(intro="In this box we count the dots on the dice.", steps=["Touch each dot.", "Say one number for each dot.", "The last number is how many: 6."],
+          point="The last number we say tells how many. 6 dots: 2 rows of 3.", ell="Frame: “There are 6 dots.”", tier2="Put a counter on each dot as you count.",
+          watch="Counting a dot twice and saying 7. Response: “Touch each dot once.”", tools=[{"k": "dice", "n": 1, "value": 6}],
+          support=_S(["Put a counter on each of the 6 dots.", "Move each one off as you count: 1 to 6."], ["Draw the 6 dots.", "Tick each dot as you count."],
+                     "“The last number tells how many: 6.”", [{"k": "dotcards", "n": 6}, {"k": "counters", "n": 6, "color": "red", "rows": 3}])),
+    _gd26(intro="In this box we find the full glass.", steps=["Look at the water in each glass.", "Find the glass with water to the top.", "Circle it."],
+          point="Full means the water is at the top. The other glass is nearly empty.", ell="Frame: “This glass is full.” Hand flat at the top: full.", tier2="Fill a real cup to the top, and one only a little.",
+          watch="Circling the glass with less water. Response: “Where is the water? At the top?”", tools=[{"k": "jug", "scale": False, "jugs": [0.3, 1]}],
+          support=_S(["Pour water into a cup up to the top: full.", "Pour a little into another cup: not full."], ["Point to the top of each glass.", "Is the water at the top? Circle that glass."],
+                     "“The water is at the top, so the glass is full.”", [{"k": "jug", "scale": False, "jugs": [1, 0.3]}])),
+    _gd26(intro="In this box we find the ball on the table.", steps=["Look at the ball in each picture.", "Find the ball on top of the table.", "Circle it."],
+          point="On means on top of. Under means below.", ell="Frame: “The ball is on the table.” Put a hand on the desk: on.", tier2="Put a real ball on, then under, a table.",
+          watch="Circling the ball under the table. Response: “Is the ball on top?”", tools=[{"k": "position", "obj": "ball", "hide": True}],
+          support=_S(["Put a ball on a real table.", "Put it under the table.", "Say on or under each time."], ["Point to the table top in each picture.", "Is the ball there? Circle it."],
+                     "“The ball is on top of the table, so it is on.”", [{"k": "position", "obj": "ball"}])),
+    _gd26(intro="In this box we find what comes next in the pattern.", steps=["Say the pattern: apple, ball, apple, ball.", "Say what comes next: apple.", "Draw an apple."],
+          point="An AB pattern repeats: apple, ball, again and again. After ball comes apple.", ell="Clap and say: “apple, ball, apple, ball, apple.”", tier2="Point to each picture as you say it.",
+          watch="Drawing a ball. Response: “What comes after ball? Say it again.”", tools=[{"k": "patternmaker", "pattern": "AB", "repeats": 2, "blanks": 1, "items": "objects"}],
+          support=_S(["Make the pattern with red and blue cubes: red, blue, red, blue.", "Say it. Add the next cube: red."], ["Point to each picture and say it.", "Say the next one: apple."],
+                     "“Apple, ball, apple, ball ... apple comes next.”", [{"k": "patternmaker", "pattern": "AB", "repeats": 2, "blanks": 1, "items": "colors"}])),
+]

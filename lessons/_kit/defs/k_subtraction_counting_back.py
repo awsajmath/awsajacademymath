@@ -6,12 +6,14 @@ counting the jumps (13 − ? = 8). CCSS test format added: "Start at __. Count b
 Pictures are our own: big number lines (a stretch of 0 to 20) with the start circled and red jumps going left.
 Year build yb33."""
 from lessons import _gd
-from defs._k_w09 import trk
+import svg
+from defs._k_w09 import trk, tfn
 from defs._yb01 import (w4, wcount, wshape, warrow, dbl_frame, nl10, group, vis, big, fr, frs, choices, TF, MINUS)
 from defs._yb33 import gurl
 
 M = MINUS
 T = dict(cell=62, h=58, fs=27)
+TC = dict(cell=44, h=46, fs=24)   # smaller tracks so the 3 checks share page 1 (QA qw1: page 1 overflowed)
 
 
 def sub(a, b):
@@ -37,8 +39,6 @@ NL = lambda lo, hi, a, b: {"k": "numberline", "from": lo, "to": hi, "step": 1, "
 
 def note(a, b, lo, hi, you=True, **kw):
     steps = [f"Find {a}. Circle it.", f"Jump back 1, {b} times: count “1, 2 …”.", f"I land on {a - b}.", f"Write {a - b}."]
-    if you:
-        steps = [f"{i + 1}. {s}" for i, s in enumerate(steps)]
     d = dict(intro=f"In this problem we find {a} {M} {b} by counting back.", steps=steps, tools=[NL(lo, hi, a, b)],
              point=f"Subtract means take away, so we move back. Each jump back is 1 less. {b} jumps back from {a} lands on {a - b}.",
              ell=f"Frame: “Start at {a}. Count back {b}. I land on {a - b}.” Point to each jump as you count.",
@@ -51,8 +51,8 @@ def note(a, b, lo, hi, you=True, **kw):
 
 
 W4, WARM = w4([
-    wcount(9),
-    dict(q=f'Double 5 is{vis(dbl_frame(5, cell=34))}{big("{B}")}', a="10", slide="Double 5 is ___", strand="Doubles", when="last week"),
+    dict(q=f'Count the dots.{vis(svg.dots(9, per_row=5, r=14, gap=38))}{big("{B}")}', a="9", slide="Count the dots.", strand="Counting", when="fluency"),
+    dict(q=f'Double 5 is{big("5 + 5 = {B}")}', a="10", slide="Double 5 is 5 + 5 = ___", strand="Doubles", when="last week"),
     wshape("triangle", ("circle", "tri", "square"), "the triangle (2nd shape)"),
     warrow(60),
 ])
@@ -69,8 +69,8 @@ L = dict(
     warm4=W4, warm=WARM,
     student_intro="In this lesson we will subtract by counting back on a number line.",
     prereq=[
-        dict(q=f'Count back.{vis(trk([15, 14, 13, None], **T))}', a="12", slide="Count back: 15, 14, 13, ___"),
-        dict(q=f'Find 1 less than 11.{vis(trk([None, 11], **T))}', a="10", slide="1 less than 11 is ___"),
+        dict(q=f'Count back.{fr("15, 14, 13, {B}")}', a="12", slide="Count back: 15, 14, 13, ___"),
+        dict(q=f'Find 1 less.{big("1 less than 11 is {B}")}', a="10", slide="1 less than 11 is ___"),
         dict(q=f'Cross out 3. Count how many are left.{vis(group("counter", 8, s=34, per=4))}{big("{B}")}', a="5", slide="8 counters. Cross out 3. How many are left?"),
     ],
     intro=dict(
@@ -106,8 +106,8 @@ L = dict(
     ],
     exit=[
         P(16, 9, 5, 17, drawn=False, prompt="Use the number line. Find 16 − 9."),
-        dict(prompt="Count the jumps from 13 to 8. Complete.", svg=nl10(lo=7, hi=14, start=None, back=0, rings=(13, 8), unit=64, fs=32),
-             work=fr(f"13 {M} {{B}} = 8"), a="5"),
+        dict(prompt="Count the jumps from 14 to 10. Complete.", svg=nl10(lo=9, hi=15, start=None, back=0, rings=(14, 10), unit=64, fs=32),
+             work=fr(f"14 {M} {{B}} = 10"), a="4"),
     ],
 )
 
@@ -130,7 +130,7 @@ L["guide"] = {
 <h4>Watch for</h4><ul><li><b>Agreeing with Tiny:</b> “Is 14 a jump? Where is the first jump?”</li><li><b>Missing part:</b> count the jumps from 13 to 8, not the numbers.</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Number tracks and counters on the tables. Read each question aloud.</p>
 <h4>Skip if overloaded</h4><p>Protect: jumps drawn, count the jumps, write the landing number. Leave the missing number and the birds (★★★) until counting back is secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>16 − 9 = 7. Shows: counts back the right number of jumps.</li><li>13 − ___ = 8: 5. Shows: finds a missing part by counting the jumps.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>16 − 9 = 7. Shows: counts back the right number of jumps.</li><li>14 − ___ = 10: 4. Shows: finds a missing part by counting the jumps.</li></ul>
 <h4>Show call</h4><p>Show Tiny's 14 − 3 = 12: “True or false? Where is the first jump?” (False: 13, 12, 11. 14 − 3 = 11.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: the 4 warm-up boxes and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“Start at ___. Count back ___. I land on ___.” “___ subtract ___ is equal to ___.”</p><h4>Support</h4><p>A floor number line, number tracks, counters.</p>""",
@@ -173,22 +173,91 @@ notes = {
                  ell="Frame: “From 13 to 8 is 5 jumps.”", tier2="Put a counter on each jump as you count.",
                  watch="Writing 8 or 13. Response: “How many jumps?”")],
     "youdo": [note(9, 3, 0, 10), note(11, 2, 4, 13), note(14, 4, 7, 16), note(16, 5, 8, 17),
-              _gd(intro="In this problem we start at 12 and count back 5.", steps=["1. Circle 12.", "2. Jump back 5 times.", "3. I end on 7.", "4. Write 7."],
+              _gd(intro="In this problem we start at 12 and count back 5.", steps=["Circle 12.", "Jump back 5 times.", "I end on 7.", "Write 7."],
                   tools=[NL(4, 13, 12, 5)], tell="“Circle the start first.”", point="★★ Start at 12, 5 jumps back: 12 − 5 = 7. This is the test format: “Where do you end?”",
                   ell="Frame: “I start at 12. I count back 5. I end on 7.”", tier2="A number track and a counter: move it 5 times.",
                   watch="Ending on 8 (counted the start). Response: “Count the jumps, not the numbers.”"),
               note(18, 6, 10, 19),
-              _gd(intro="In this problem we find 15 − ___ = 9.", steps=["1. Circle 15.", "2. Count the jumps back to 9.", "3. 6 jumps: write 6."],
+              _gd(intro="In this problem we find 15 − ___ = 9.", steps=["Circle 15.", "Count the jumps back to 9.", "6 jumps: write 6."],
                   tools=[NL(7, 16, 15, 6)], tell="“Count the jumps from 15 to 9.”", point="★★★ The jumps between 15 and 9 are the missing part: 6.",
                   ell="Frame: “From 15 to 9 is ___ jumps.”", tier2="Draw each jump and count them.", watch="Writing 9. Response: “How many jumps?”",
                   reveals="Finds a missing part. Skip if overloaded."),
               note(13, 4, 6, 14, intro="In this problem 13 birds, 4 fly away.", reveals="Story to number line. Skip if overloaded.",
                    ell="Frame: “4 fly away. 9 are left.” Act it out with 13 counters.")],
     "exit": [note(16, 9, 5, 17, you=False, reveals="7: counts back the right number of jumps."),
-             _gd(intro="In this problem we find 13 − ___ = 8.", steps=["Circle 13.", "Count the jumps to 8.", "Write 5."], tools=[NL(5, 14, 13, 5)],
-                 point="Count the jumps between 13 and 8.", reveals="5: finds a missing part.", ell="Read it aloud.", tier2="Read aloud; allow a number track.",
+             _gd(intro="In this problem we find 14 − ___ = 10.", steps=["Circle 14.", "Count the jumps to 10.", "Write 4."], tools=[NL(8, 15, 14, 4)],
+                 point="Count the jumps between 14 and 10.", reveals="4: finds a missing part.", ell="Read it aloud.", tier2="Read aloud; allow a number track.",
                  watch="Writing 8. Note it for tomorrow.")],
 }
 for sec, lst in notes.items():
     for p, g in zip(L[sec], lst):
         p["guide"] = g if isinstance(g, str) else _gd(**g)
+
+# ---------- Visual / concrete support cards + warm-up wording and tools (QA qw1, 26 Nov additions) ----------
+# The notes are plain _gd strings, so each card (_gd(support=...) alone) is added at the end of its note.
+def S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def CB(a, b, ideas=None):
+    """support card: a − b by counting back."""
+    lo, hi = max(0, a - b - 1), min(20, a + 1)
+    return S([f"Stand on {a} on a floor number line.", f"Step back 1 at a time, {b} steps, counting “1, 2 …”.", f"You stand on {a - b}."]
+             + ([f"Or: make a tower of {a} cubes, take {b} off one at a time, count what is left: {a - b}."] if a <= 12 else []),
+             [f"Circle {a} on the line.", f"Draw {b} small jumps to the left, one for each number we take away.", f"Write the number you land on: {a - b}."],
+             f"“Start at {a}. Count back {b}. I land on {a - b}.”", [NL(lo, hi, a, b), {"k": "numbertrack", "from": hi, "to": lo, "marker": a}], ideas)
+
+
+def GAP(a, c, ideas=None):
+    """support card: a − ___ = c by counting the jumps."""
+    b = a - c
+    return S([f"Stand on {a} on a floor number line.", f"Step back to {c}, counting each step: {', '.join(str(i) for i in range(1, b + 1))}.", f"{b} steps: the missing number is {b}."],
+             [f"Circle {a} and {c}.", f"Draw the jumps from {a} back to {c}.", f"Count the jumps: {b}."],
+             f"“From {a} to {c} is {b} jumps. {a} − {b} = {c}.”", [NL(max(0, c - 1), min(20, a + 1), a, b), {"k": "counters", "n": a}], ideas)
+
+
+_cards = {
+    "prereq": [S(["Walk back on a floor number track: 15, 14, 13.", "One more step back: 12."], ["Point to 15, 14, 13 on a number track.", "The box before 13 is 12."],
+                 "“Count back: each number is 1 less.”", [{"k": "numbertrack", "from": 20, "to": 1, "marker": 13}]),
+               S(["Make a tower of 11 cubes.", "Take 1 off. Count: 10."], ["Find 11 on a number track.", "Step 1 back: 10."], "“1 less than 11 is 10.”",
+                 [{"k": "numbertrack", "from": 1, "to": 20, "marker": 11}, {"k": "counters", "n": 11}]),
+               S(["Put 8 counters on a ten frame.", "Push 3 away.", "Count the ones left: 5."], ["Cross out 3 counters.", "Count the ones not crossed out: 5."],
+                 "“8 take away 3 leaves 5.”", [{"k": "counters", "n": 8}, {"k": "tenframe", "count": 8}])],
+    "ido": [CB(15, 4, "Act it out: 15 cookie cards, 4 are eaten."), CB(13, 5, "Act it out: 13 star cards, 5 go away."), CB(20, 7)],
+    "wedo": [CB(12, 3), CB(17, 6),
+             S(["Stand on 14. Do not step yet: that is the start.", "Step back 3: 13, 12, 11.", "You stand on 11, not 12."],
+               ["Circle 14.", "Draw 3 jumps: land on 13, 12, 11.", "Tiny counted 14 as a jump: False."], "“The start is not a jump.”", [NL(10, 15, 14, 3)]),
+             GAP(13, 8)],
+    "youdo": [CB(9, 3), CB(11, 2), CB(14, 4), CB(16, 5), CB(12, 5), CB(18, 6), GAP(15, 9), CB(13, 4, "Act it out: 13 counters are birds, 4 fly away.")],
+    "exit": [CB(16, 9), GAP(14, 10)],
+}
+for _sec, _lst in _cards.items():
+    assert len(_lst) == len(L[_sec]), (_sec, len(_lst), len(L[_sec]))
+    for _p, _c in zip(L[_sec], _lst):
+        _p["guide"] = _p["guide"] + _gd(support=_c)
+
+L["warm4_guides"] = [
+    _gd(intro="Count the dots.", steps=["Count the top row: 5.", "Count on: 6, 7, 8, 9.", "Write 9."], point="The last number we say tells how many.",
+        ell="Frame: “There are 9 dots.”", tier2="Put a counter on each dot.", watch="Counting a dot twice. Response: “Touch each one once.”",
+        tools=[{"k": "dotcards", "n": 9, "layout": "frame"}],
+        support=S(["Put 9 counters on a ten frame.", "Count: 5 on top, then 6, 7, 8, 9."], ["Cross off each dot as you count it."], "“5, then count on.”",
+                  [{"k": "tenframe", "count": 9}])),
+    _gd(intro="Double 5.", steps=["Show 5 fingers on one hand.", "Show 5 on the other hand.", "Count all: 10.", "Write 10."], point="Double means the same again: 5 and 5.",
+        ell="Frame: “Double 5 is 10.”", tier2="Use 2 rows of 5 counters.", watch="Writing 6 (1 more). Response: “Double means the same again.”",
+        tools=[{"k": "fingers", "n": 10}, {"k": "tenframe", "count": 10}],
+        support=S(["Put 5 red and 5 yellow counters on a ten frame.", "The frame is full: 10."], ["Draw 5 dots and 5 dots.", "Count all: 10."],
+                  "“Double 5 is 5 and 5 more: 10.”", [{"k": "fingers", "n": 10}])),
+    _gd(intro="Find the triangle.", steps=["Look at each shape.", "Count the sides: 3.", "Circle the triangle."],
+        point="A triangle has 3 straight sides and 3 corners.", ell="Frame: “This is a triangle. It has 3 sides.”",
+        tier2="Hold a real triangle block.", watch="Circling the square. Response: “Count the sides.”",
+        tools=[{"k": "shapes2d", "shapes": ["circle", "triangle", "square"]}],
+        support=S(["Feel a triangle, a circle and a square block.", "Count the sides of each."], ["Trace the triangle. Number its sides 1, 2, 3."],
+                  "“A triangle has 3 sides.”", [{"k": "shapes2d", "shape": "triangle", "show": ["sides"]}])),
+    _gd(intro="What number is the arrow on?", steps=["The line counts in 10s.", "Count the marks: 10, 20, 30, 40, 50, 60.", "Write 60."],
+        point="Each mark on this line is 10 more.", ell="Frame: “The arrow is on 60.”", tier2="Count in 10s on fingers.",
+        watch="Writing 6. Response: “The line counts in 10s.”", tools=[{"k": "numberline", "from": 0, "to": 100, "step": 10, "marks": [{"at": 60, "show": "?"}], "answer": 60}],
+        support=S(["Lay down bundles of 10 straws along the line, one per mark.", "Count in 10s to the arrow: 60."], ["Write 10, 20, 30 ... under each mark.", "Read the number under the arrow: 60."],
+                  "“Count in 10s to the arrow.”", [{"k": "bundles", "tens": 6, "ones": 0}])),
+]

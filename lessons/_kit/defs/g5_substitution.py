@@ -13,11 +13,11 @@ MC = lambda col: {"k": "multchart", "col": col, "upTo": 12}
 
 WARM4 = [
     calc("6 × 8 =", "48", "Multiplication facts", "fluency"),
-    Wm(wq("For every 1 red bead there are 4 blue beads. There are 3 red beads.") + fr("{B} blue beads"), "12",
-       "For every 1 red bead there are 4 blue beads. 3 red beads: how many blue?", "Ratio", "last week"),
+    Wm(wq("For every 1 red bead there are 4 blue beads. There are 3 red beads. Find the number of blue beads.") + fr("{B} blue beads"), "12",
+       "For every 1 red bead there are 4 blue beads. There are 3 red beads. Find the number of blue beads.", "Ratio", "last week"),
     Wm(wq("A rectangle is 7 cm long and 5 cm wide. Find the area.") + fr("Area = {B} cm²"), "35 cm²",
        "A rectangle is 7 cm long and 5 cm wide. Find the area.", "Area", "last month"),
-    calc("0.4 + 0.35 =", "0.75", "Add decimals", "last term"),
+    Wm(wq("Write 35 hundredths as a decimal.") + fr("{B}"), "0.35", "Write 35 hundredths as a decimal.", "Decimals", "last term"),
 ]
 
 L = dict(
@@ -30,8 +30,8 @@ L = dict(
     wrm="WRM Year 6 · Spring Block 2 · Step 4",
     prereq=[
         dict(q=wq("Each cube is worth 5. Find the total.", xcubes(3, letter="5")) + fr("{B}"), a="15",
-             slide="Each cube is worth 5. What are 3 cubes worth?"),
-        dict(q=wq("Circle what 4x means.") + mc(["4 + x", "4 × x", "44"]), a="b) 4 × x", slide="What does 4x mean? 4 + x, 4 × x or 44?"),
+             slide="Each cube is worth 5. Find the total of 3 cubes."),
+        dict(q=wq("Circle what 4x means.") + mc(["4 + x", "4 × x", "44"]), a="b) 4 × x", slide="Circle what 4x means: 4 + x, 4 × x or 44."),
         calc("3 × 5 + 1 =", "16", "Multiply first", "check"),
     ],
     intro=dict(
@@ -54,7 +54,7 @@ L = dict(
         dict(prompt="Complete the table.", svg=stable(["a", "5a"], [["1", None], ["5", None], ["10", None]]), a="5 · 25 · 50"),
         dict(prompt="a = 5. Kim says: “2a = 25.” Circle True or False. Explain.", work=TF + fr("2a means 2 × a, so 2a = {B}."),
              a="10 · False: 2 times 5 is 10, not 25"),
-        dict(prompt="m = 6. What is the value of 20 − 2m? Circle it.", work=mc(["8", "18", "12", "26"]), a="a) 8 (20 − 12)"),
+        dict(prompt="m = 6. Circle the value of 20 − 2m.", work=mc(["8", "18", "12", "26"]), a="a) 8 (20 − 12)"),
     ],
     youdo=[
         dict(stars=1, prompt="a = 6. Find the value of a + 9.", work=fr("a + 9 = {B}"), a="15"),
@@ -63,19 +63,19 @@ L = dict(
         dict(stars=2, prompt="Complete the table.", svg=stable(["x", "3x + 5"], [["2", None], ["4", None], ["10", None]]), a="11 · 17 · 35"),
         dict(stars=2, prompt="y = 8. Circle all the expressions with a value of 16.", work=choices(["2y", "y + 8", "y × y", "24 − y"]),
              a="2y, y + 8 and 24 − y (y × y = 64)"),
-        cq("p = 7 and q = 3", "2p + q =", "17 (14 + 3)", stars=2, multistep=True),
+        cq("p = 7 and q = 3. Find the value of 2p + q.", "2p + q =", "17 (14 + 3)", stars=2, multistep=True),
         dict(stars=3, prompt="The rule for a pattern is 4n + 1. Complete the table.", svg=stable(["n", "4n + 1"], [["1", None], ["2", None], ["10", None]]),
              a="5 · 9 · 41"),
         dict(stars=3, prompt="a = 4. Tiny says: “3a + 1 = 4, because a is 1.” Circle True or False. Explain.",
              work=TF + fr("a = 4, so 3a + 1 = {B}."), a="13 · False: the value of a is given as 4"),
     ],
     exit=[
-        dict(wide=True, prompt="a = 4. Find the value of 3a + 1. Show the substitution.", work=frs("3 × 4 = {B}", "3a + 1 = {B}"), a="12; 13"),
-        dict(wide=True, prompt="a = 5 and b = 12. Find the value of 2b − a.", work=frs("2b = {B}", "2b − a = {B}"), a="24; 19", multistep=True),
+        dict(prompt="a = 4. Find the value of 3a + 1. Show the substitution.", work=frs("3 × 4 = {B}", "3a + 1 = {B}"), a="12; 13"),
+        dict(prompt="a = 5 and b = 12. Find the value of 2b − a.", work=frs("2b = {B}", "2b − a = {B}"), a="24; 19"),
     ],
 )
 L["student_intro"] = "In this lesson we will substitute a number for a letter. Then we find the value of the expression."
-finish_warm(L, WARM4, "Give a multiplication chart for box 1, counters in 2 colors for box 2, squared paper for box 3 and a place value chart for box 4.")
+finish_warm(L, WARM4, "Give a multiplication chart for box 1, counters in 2 colors for box 2, squared paper for box 3 and a place value chart to hundredths for box 4.")
 
 L["guide_src"] = "Guide D · WRM Y6 · Spring · Block 2 · Step 4 · Substitution"
 L["guide_url"] = "https://drive.google.com/file/d/1Al71GLmqpHpTrojj9H5t6alfQIHw5tv6/view"
@@ -84,7 +84,7 @@ L["guide"] = guide(
     dnm="3a means 3 × a, never “3 and a” (2a with a = 5 is 10, not 25). The value of the letter is given; it is not its place in the alphabet.",
     model="A cube stands for the letter (cube = a), counters are 1s; then a substitution table: expression, value, substitute, answer.",
     avoid="Writing digits side by side; adding before multiplying; forming or solving equations (later steps).",
-    strands=["multiplication facts (fluency)", "ratio (last week)", "area (last month)", "add decimals (last term)"],
+    strands=["multiplication facts (fluency)", "ratio (last week)", "area (last month)", "decimals (last term)"],
     checks=["3 cubes worth 5 are 15.", "4x means 4 × x.", "3 × 5 + 1 = 16 (multiply first)."],
     gate="if a student thinks a = 1 because it is the first letter, stop. “1 cube is worth 5 counters. What are 3 cubes worth?” The value is given.",
     vocab=[("substitute", "put the value in place of the letter"), ("expression", "numbers and letters with no = sign, like 3a + 1"),
@@ -186,3 +186,89 @@ attach(L, {
           "Read aloud.", "Writing 7 (12 − 5) or 117. Note it.", reveals="Substitutes 2 letters."),
     ],
 })
+
+
+# ---- 26 Nov additions: Visual / concrete support card on every problem + warm-up notes (qw6 part 3) ----
+from lessons import _gd
+
+
+def _S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _sub(k, letter, v, c=0, op="+"):
+    tot = k * v + c if op == "+" else c - k * v
+    expr = (f"{k if k != 1 else ''}{letter}" + (f" + {c}" if c and op == "+" else "")) if op == "+" else f"{c} − {k}{letter}"
+    con = [f"Build {expr} with {k} letter cube{'s' if k > 1 else ''} ({letter})" + (f" and {c} counters." if c and op == "+" else "."),
+           f"{letter} = {v}: swap each cube for {v} counters.", f"Count all the counters: {tot}."]
+    if op == "−":
+        con = [f"Put out {c} counters.", f"2{letter} is 2 groups of {v}: take away {k * v} counters.", f"Count what is left: {tot}."]
+    return _S(con, [f"Draw a bar of {k} equal parts, each {letter} = {v}" + (f", and a part of {c}." if c and op == "+" else "."), f"Write {k} × {v}" + (f" + {c}" if c and op == "+" else "") + f" = {tot}."],
+              f"“{letter} is {v}, so each cube is worth {v}. Multiply first.”",
+              [{"k": "barmodel", "mode": "equal", "groups": k, "each": v, "total": "?", "answer": k * v}, CT(tot if tot <= 50 else 50)])
+
+
+SUP = {
+    "prereq": [_sub(3, "cube", 5),
+               _S(["Show 4 cubes each with an x sticker: 4 groups of x.", "4x is 4 × x, not 4 + x."], ["Draw 4 equal boxes labelled x."], "“A number next to a letter means multiply.”",
+                  [{"k": "barmodel", "mode": "equal", "groups": 4, "each": "x", "total": "?"}]),
+               _S(["Make 3 groups of 5 counters: 15. Add 1 more: 16."], ["Cover the + 1 with a card. Work out 3 × 5 first."], "“Multiply first, then add.”", [CT(16), MC(3)])],
+    "ido": [_sub(2, "a", 5, 1),
+            _S(["Write 10 on a card. Put it over x in each expression.", "10 + 4 = 14. 2 cards of 10 make 20, then + 1 = 21."], ["Draw a bar: 10 and 4. Draw 2 bars of 10 and 1."],
+               "“Replace x with 10 every time.”", [RT("+ 4", [10]), RT("× 2 + 1", [10])]),
+            _S(["Build 3 blue cubes (t) and 4 red cubes (g).", "Swap each blue cube for 5 counters and each red cube for 6 counters.", "15 + 24 = 39."],
+               ["Draw 3 bars of 5 and 4 bars of 6."], "“Each letter has its own value.”",
+               [{"k": "barmodel", "mode": "equal", "groups": 3, "each": 5, "total": "?", "answer": 15}, {"k": "barmodel", "mode": "equal", "groups": 4, "each": 6, "total": "?", "answer": 24}])],
+    "wedo": [_sub(3, "a", 4, 1),
+             _S(["Build 5 cubes for 5a. Swap each cube for 1, then 5, then 10 counters.", "5, 25, 50."], ["Draw 5 equal boxes; write a in each, then the number."], "“When a changes, the value changes.”",
+                [RT("× 5", [1, 5, 10])]),
+             _S(["Make 2 groups of 5 counters: 10.", "25 would be 2 and 5 written side by side."], ["Draw 2 bars of 5: 10."], "“2a means 2 × a.”",
+                [{"k": "barmodel", "mode": "equal", "groups": 2, "each": 5, "total": "?", "answer": 10}]),
+             _sub(2, "m", 6, 20, "−")],
+    "youdo": [_S(["Put a card with 6 over a. Count on 9 from 6: 15."], ["Draw a bar: 6 and 9."], "“Replace a with 6.”", [{"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [6, 9], "answer": 15}]),
+              _sub(4, "a", 6), _sub(3, "n", 4, 2),
+              _S(["Build 3 cubes (x) and 5 counters.", "Swap each cube for 2, then 4, then 10 counters: 11, 17, 35."], ["Draw 3 boxes of x and a part of 5 for each row."], "“Multiply first, then add 5.”",
+                 [RT("× 3 + 5", [2, 4, 10])]),
+              _S(["Write 8 on 4 cards. Put a card over every y.", "2 × 8 = 16, 8 + 8 = 16, 8 × 8 = 64, 24 − 8 = 16."], ["Write 8 under every y, then work each out."], "“Check every one.”",
+                 [{"k": "barmodel", "mode": "equal", "groups": 2, "each": 8, "total": "?", "answer": 16}]),
+              _S(["Build 2 blue cubes (p) and 1 red cube (q).", "Swap blue for 7 counters and red for 3: 14 + 3 = 17."], ["Draw 2 bars of 7 and 1 bar of 3."], "“Match each letter to its value.”",
+                 [{"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [7, 7, 3], "answer": 17}]),
+              _S(["Build 4 cubes (n) and 1 counter.", "Swap each cube for 1, 2, then 10 counters: 5, 9, 41."], ["Draw the table with a × 4 + 1 machine."], "“Substitute each n.”", [RT("× 4 + 1", [1, 2, 10])]),
+              _sub(3, "a", 4, 1)],
+    "exit": [_sub(3, "a", 4, 1),
+             _S(["Put out 2 cubes worth 12: 24 counters.", "Take away a = 5 counters: 19."], ["Draw a bar of 24: 5 and ?."], "“2b first, then take away a.”",
+                [{"k": "barmodel", "mode": "partwhole", "whole": 24, "parts": [5, "?"], "answer": 19}])],
+}
+for _k, _lst in SUP.items():
+    assert len(_lst) == len(L[_k]), (_k, len(_lst), len(L[_k]))
+    for _p, _s in zip(L[_k], _lst):
+        _p["guide"] = _p["guide"] + _gd(support=_s)
+for _k, _i, _t in (("prereq", 1, [{"k": "barmodel", "mode": "equal", "groups": 4, "each": "x", "total": "?"}]), ("wedo", 2, [{"k": "barmodel", "mode": "equal", "groups": 2, "each": 5, "total": "?", "answer": 10}]),
+                   ("wedo", 3, [RT("× 2", [6]), {"k": "barmodel", "mode": "partwhole", "whole": 20, "parts": [12, "?"], "answer": 8}]), ("youdo", 0, [RT("+ 9", [6])]),
+                   ("youdo", 4, [RT("× 2", [8])]), ("youdo", 5, [RT("× 2 + 3", [7])]), ("youdo", 7, [RT("× 3 + 1", [4])]),
+                   ("exit", 0, [RT("× 3 + 1", [4])]), ("exit", 1, [RT("× 2", [12]), {"k": "barmodel", "mode": "partwhole", "whole": 24, "parts": [5, "?"], "answer": 19}])):
+    L[_k][_i]["guide"] = _gd(tools=_t) + L[_k][_i]["guide"]
+
+L["warm4_guides"] = [
+    _gd(intro="We multiply 6 by 8.", steps=["6 × 4 = 24.", "Double: 48."], point="8 is 2 fours, so 6 × 8 is double 6 × 4.", ell="Frame: “6 times 8 is ___.”",
+        tier2="Read down the 8 column of the chart.", watch="Writing 46. Response: “Double 24.”", tools=[MC(8)],
+        support=_S(["Build 6 rows of 8 cubes: 48."], ["Draw a 6 by 8 array split in half."], "“Double 6 fours.”", [{"k": "array", "rows": 6, "cols": 8, "showTotal": True}])),
+    _gd(intro="We use a ratio.", steps=["1 red : 4 blue.", "3 red: 3 groups of 4 blue.", "12 blue."], point="Each red bead comes with 4 blue beads, so 3 red beads come with 3 × 4 blue beads.",
+        ell="Frame: “For every 1 red there are 4 blue.”", tier2="Build it with 2 colors of counters.", watch="Writing 7 (3 + 4). Response: “4 blue for EACH red.”",
+        tools=[{"k": "barmodel", "mode": "equal", "groups": 3, "each": 4, "total": "?", "answer": 12}],
+        support=_S(["Lay 1 red counter and 4 blue counters in a group. Make 3 groups.", "Count the blue: 12."], ["Draw 3 boxes: 1 red, 4 blue in each."], "“The same group, again and again.”",
+                   [{"k": "counters", "n": 15, "rows": 5}])),
+    _gd(intro="We find the area of a rectangle.", steps=["7 × 5 = 35.", "Write 35 cm²."], point="Area counts the squares inside: 5 rows of 7.", ell="Frame: “The area is ___ cm².”",
+        tier2="Draw it on squared paper.", watch="Writing 24 (perimeter). Response: “Inside, not around.”", tools=[{"k": "array", "rows": 5, "cols": 7, "showTotal": True}],
+        support=_S(["Cover a 7 by 5 rectangle with square tiles: 35."], ["Draw 5 rows of 7 squares."], "“Squares inside.”", [{"k": "array", "rows": 5, "cols": 7, "showTotal": True}])),
+    _gd(intro="We write hundredths as a decimal.", steps=["35 hundredths = 3 tenths and 5 hundredths.", "Write 0.35."], point="The 2nd place after the point is hundredths.",
+        ell="Frame: “35 hundredths is 0.35.”", tier2="Use a place value chart.", watch="Writing 3.5 or 0.035. Response: “2 places after the point.”",
+        tools=[{"k": "pvchart", "cols": ["O", "t", "h"], "digits": "0.35"}, {"k": "decimalgrid", "shaded": 35}],
+        support=_S(["Shade 35 squares of a hundred grid."], ["Put 3 tenths and 5 hundredths counters on a chart."], "“Tenths, then hundredths.”",
+                   [{"k": "decimalgrid", "shaded": 35}, {"k": "pvchart", "cols": ["O", "t", "h"], "digits": "0.35"}])),
+]
+
+# the renderer shows a warm-up box note from L["warm4"][i]["guide"]
+for w, g in zip(L["warm4"], L["warm4_guides"]): w["guide"] = g

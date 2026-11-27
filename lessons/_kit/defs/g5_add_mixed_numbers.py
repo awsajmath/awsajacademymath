@@ -21,7 +21,7 @@ L = dict(
     student_intro="In this lesson we will add mixed numbers: the wholes, then the parts.",
     warm4=[
         calc("9 × 4 =", "36", strand="Multiply", when="fluency"),
-        calc("1/3 + 1/4 =", "7/12", strand="Add fractions", when="last week"),
+        calc("3/8 + 4/8 =", "7/8", strand="Add fractions", when="last week"),
         dict(q=f'Circle the greatest.{choices(["0.6", "0.06", "0.66"])}', a="0.66", slide="Circle the greatest: 0.6, 0.06, 0.66.",
              strand="Decimals", when="last month"),
         calc("36 × 24 =", "864", strand="Multiply", when="last term"),
@@ -159,3 +159,96 @@ finish(L, {
         n_add(M(7, 5, 8), M(1, 2, 3), you=False, reveals="Carries a fraction over 1 whole: 9 7/24."),
     ],
 })
+
+
+# ---- 27 Nov (QA qw7): Visual / concrete support card on every problem, warm-up wording and tools (pre-loaded)
+from lessons import _gd as _gd0
+from math import lcm as _lcm
+
+
+def _sup(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _ms(a, b):
+    """support for mixed a + b: whole strips and part strips, bars cut into the common denominator, carry a whole."""
+    _, w1, n1, d1 = a; _, w2, n2, d2 = b
+    D = _lcm(d1, d2); x, y = n1 * D // d1, n2 * D // d2; s = x + y; W = w1 + w2 + s // D; r = s % D
+    tot = f"{W} {r}/{D}" if r else f"{W}"
+    carry = f" {s}/{D} is more than 1: ring {D} parts as 1 whole." if s > D else ""
+    return _sup([f"Build {w1} {n1}/{d1} and {w2} {n2}/{d2} with whole strips and fraction strips.", f"Put the whole strips together: {w1 + w2}.",
+                 f"Lay {D}-part strips under the parts: {x} + {y} = {s} parts.{carry}", f"Read the total: {tot}."],
+                [f"Draw {w1 + w2} whole bars, then the 2 part bars cut into {D}.", f"Shade {x} and {y} parts.", "Wholes, parts, total: 3 lines."],
+                "“Wholes with wholes, parts with parts. The parts must be the same size.”",
+                [tools_mx(w1 + w2 + (1 if s > D else 0), r if s > D else s, D) if D <= 12 else tools_fb(D, s, 2),
+                 tools_fl([d1, d2, D] if D <= 12 else [d1, d2], to=2 if s > D else 1)])
+
+
+def _add_support(L, sup):
+    for sec, lst in sup.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, s_ in zip(L[sec], lst):
+            p["guide"] = p.get("guide", "") + _gd0(support=s_)
+
+
+_add_support(L, {
+    "prereq": [
+        _sup(["Lay 19 fifteenth strips.", "Ring 15 of them: 1 whole.", "4 are left: 1 4/15."], ["Draw 2 bars cut in 15. Shade 15, then 4.", "1 full bar and 4 parts."],
+             "“15 fifteenths make 1 whole.”", [tools_fb(15, 19, 2)]),
+        _sup(["Lay 2/3 with strips.", "Lay twelfths under it until they match: 8."], ["Draw a bar in 3, shade 2.", "Cut each third into 4: 8 of 12."],
+             "“Each third is 4 twelfths.”", [tools_fl([3, 12], marks=["2/3", "8/12"])]),
+        _sup(["Lay 2/3 and 1/4 strips.", "Lay twelfths under each: 8 and 3.", "Count: 11 twelfths."], ["Draw bars in 3 and in 4. Cut both into 12.", "Shade 8 + 3 = 11."],
+             "“Make the parts the same size: twelfths.”", [tools_fl([3, 4, 12]), tools_fb(12, 11)]),
+    ],
+    "ido": [_ms(M(2, 1, 3), M(1, 1, 2)), _ms(M(1, 3, 4), M(3, 2, 5)), _ms(M(3, 5, 6), M(2, 1, 4))],
+    "wedo": [
+        _ms(M(1, 1, 2), M(2, 1, 5)), _ms(M(2, 1, 4), M(1, 1, 3)),
+        _sup(["Lay 3 whole strips and 17 twelfth strips.", "Ring 12 twelfths: 1 more whole.", "Count: 4 wholes and 5 twelfths."],
+             ["Draw 3 whole bars and 2 bars in 12 with 17 shaded.", "The first 12 make a whole bar: 4 5/12."],
+             "“A part over 1 is not finished. Make the whole.”", [tools_mx(4, 5, 12)]),
+        _ms(M(4, 3, 5), M(1, 1, 2)),
+    ],
+    "youdo": [
+        _ms(M(1, 1, 4), M(2, 1, 3)), _ms(M(3, 1, 2), M(1, 1, 3)), _ms(M(1, 1, 2), M(2, 1, 4)),
+        _ms(M(2, 3, 4), M(1, 2, 3)), _ms(M(5, 4, 5), M(2, 1, 3)), _ms(M(1, 3, 4), M(2, 1, 3)),
+        _sup(["Cut 3 paper strips 2 1/2, 1 2/3 and 3 1/4 units long (1 unit = 12 squares).", "Lay them end to end: 6 wholes.", "Count the twelfths: 6 + 8 + 3 = 17 = 1 5/12."],
+             ["Draw the triangle and label each side.", "Line 1: wholes 6. Line 2: parts 17/12 = 1 5/12. Line 3: 7 5/12 cm."],
+             "“Perimeter is all the way round: add the 3 sides.”", [tools_fl([2, 3, 4, 12], to=2), tools_fb(12, 17, 2)]),
+        _sup(["Build 1 2/5 with strips. Count on to 4 1/2.", "Wholes: 1 to 4 is 3.", "Parts in tenths: 4/10 to 5/10 is 1/10."],
+             ["Number line 1 to 5 in tenths. Mark 1 4/10 and 4 5/10.", "Jump 3 wholes, then 1 tenth."],
+             "“Work back: what do we add to 1 2/5 to make 4 1/2?”", [{"k": "numberline", "from": 1, "to": 5, "den": 10, "marks": ["1 4/10", "4 5/10"], "jumps": [["1 4/10", "4 4/10", "+3"], ["4 4/10", "4 5/10", "+1/10"]]}, tools_mx(4, 5, 10)]),
+    ],
+    "exit": [_ms(M(2, 2, 3), M(1, 1, 6)), _ms(M(7, 5, 8), M(1, 2, 3))],
+})
+
+L["warm4_guides"] = [
+    _gd0(intro="In this box we multiply 9 × 4.", steps=["Find 10 × 4 = 40.", "Take away 1 four: 36.", "Write 36."],
+         point="9 × 4 is 9 groups of 4: 1 group less than 10 groups.", ell="Frame: “9 times 4 is 36.”",
+         tier2="Multiplication chart: read down the 9s column to 4.", watch="Writing 32 or 40. Response: “10 fours take away 1 four.”",
+         tools=[{"k": "multchart", "col": 9, "row": 4}, {"k": "array", "rows": 4, "cols": 9, "showTotal": True}],
+         support=_sup(["Make 4 rows of 9 counters.", "Count in 9s: 9, 18, 27, 36."], ["Draw a 4 by 9 array.", "Each row is 9: 36 in all."],
+                      "“4 nines are the same as 9 fours.”", [{"k": "array", "rows": 4, "cols": 9, "showTotal": True}])),
+    _gd0(intro="In this box we add 3/8 + 4/8.", steps=["Both are eighths.", "3 + 4 = 7.", "Write 7/8."],
+         point="The parts are the same size, so we count them: 3 eighths and 4 eighths make 7 eighths.", ell="Frame: “3 eighths and 4 eighths make 7 eighths.”",
+         tier2="Fraction strips in eighths.", watch="Writing 7/16. Response: “Are the parts still eighths?”",
+         tools=[{"k": "fractionbar", "den": 8, "shaded": 7}],
+         support=_sup(["Lay 3 eighth strips and 4 more.", "Count: 7 eighths."], ["Draw a bar in 8. Shade 3 in one color, 4 in another.", "7 of 8 parts are shaded."],
+                      "“The denominator names the part. It stays 8.”", [{"k": "fractionbar", "den": 8, "shaded": 7}])),
+    _gd0(intro="In this box we find the greatest of 0.6, 0.06 and 0.66.", steps=["Line up the decimal points.", "Compare the tenths: 6, 0, 6.", "Compare the hundredths of 0.6 and 0.66: 0 and 6. Circle 0.66."],
+         point="Compare the biggest place first. 0.66 is 6 tenths and 6 hundredths, more than 0.60.", ell="Frame: “0.66 is the greatest.”",
+         tier2="Decimal grid: shade each number.", watch="Circling 0.06 or 0.6. Response: “Write 0.6 as 0.60. Compare.”",
+         tools=[{"k": "pvchart", "cols": ["O", "t", "h"], "digits": "0.66"}, {"k": "decimalgrid", "shaded": 66}],
+         support=_sup(["Build 0.60, 0.06 and 0.66 with counters, point under point.", "Count the tenths, then the hundredths."],
+                      ["Decimal grids: shade 60, 6 and 66 squares.", "66 squares is the most."], "“Compare the tenths first.”",
+                      [{"k": "decimalgrid", "shaded": 60, "shaded2": 6}])),
+    _gd0(intro="In this box we multiply 36 × 24.", steps=["36 × 4 = 144.", "36 × 20 = 720.", "144 + 720 = 864."],
+         point="Split 24 into 20 and 4. Multiply 36 by each part, then add.", ell="Frame: “36 × 20 = 720. 36 × 4 = 144.”",
+         tier2="Area model: 30 + 6 by 20 + 4.", watch="Writing 216 (forgot the 20). Response: “24 is 20 and 4. Multiply by both.”",
+         tools=[{"k": "column", "op": "x", "a": 36, "b": 24}],
+         support=_sup(["Draw a 36 by 24 rectangle on grid paper.", "Split it into 30 and 6 by 20 and 4: 600, 120, 80, 24.", "Add: 864."],
+                      ["Area model with 4 boxes: 600, 120, 80, 24.", "600 + 120 + 80 + 24 = 864."], "“Split the numbers. Multiply each part. Add.”",
+                      [{"k": "grid", "cols": 36, "rows": 24}, {"k": "column", "op": "x", "a": 36, "b": 24}])),
+]
+for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g

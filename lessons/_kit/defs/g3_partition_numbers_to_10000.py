@@ -59,7 +59,7 @@ L = dict(
              a="4,000, 500, 10 and 6"),
         dict(prompt="There are 0 hundreds and 0 ones. Complete the part-whole model.", svg=BIG(pwm(3050, [None, None])), work="",
              a="3,000 and 50"),
-        dict(wide=True, prompt="1. Write 3,472 in expanded form. 2. Write it in words.",
+        dict(wide=True, prompt="Write 3,472 in expanded form. Then write it in words.",
              work=frs("3,472 = {B} + {B}", "+ {B} + {B}") + lines(1),
              a="3,000 + 400 + 70 + 2. three thousand, four hundred seventy-two"),
         dict(wide=True, prompt="Write the number in standard form.", work=big("8,000 + 200 + 60 + 3 = {B}"), a="8,263"),
@@ -77,15 +77,15 @@ L = dict(
         dict(stars=2, wide=True, prompt="Circle all that make 4,285.",
              work=choices(["4,000 + 200 + 80 + 5", "4 + 2 + 8 + 5", "5 + 80 + 200 + 4,000", "4,000 + 28 + 5"]),
              a="4,000 + 200 + 80 + 5 and 5 + 80 + 200 + 4,000"),
-        dict(stars=3, wide=True, prompt="1. Write 6,054 in expanded form. 2. Write it in words.",
+        dict(stars=3, wide=True, prompt="Write 6,054 in expanded form. Then write it in words.",
              work=fr("6,054 = {B} + {B} + {B}") + lines(1), a="6,000 + 50 + 4. six thousand, fifty-four"),
         dict(stars=3, wide=True, prompt="Tiny says 7,000 + 3 + 20 + 700 = 7,327. Is Tiny right? Explain.",
              work=YN + lines(2), a="No. 700 is 7 hundreds, 20 is 2 tens, 3 is 3 ones. The number is 7,723."),
     ],
     exit=[
-        dict(wide=True, prompt="1. Write 8,294 in expanded form. 2. Write it in words.",
-             work=frs("8,294 = {B} + {B}", "+ {B} + {B}") + lines(1), a="8,000 + 200 + 90 + 4. eight thousand, two hundred ninety-four"),
-        dict(wide=True, prompt="Which is equal to 9,108? Circle.",
+        dict(prompt="Write 8,294 in expanded form.",
+             work=frs("8,294 = {B} + {B}", "+ {B} + {B}"), a="8,000 + 200 + 90 + 4"),
+        dict(prompt="Which is equal to 9,108? Circle.",
              work=mc(["9,000 + 100 + 80", "9,000 + 100 + 8", "900 + 100 + 8", "9,000 + 10 + 8"]), a="b) 9,000 + 100 + 8"),
     ],
 )
@@ -116,7 +116,7 @@ L["guide"] = guide(
     stuck="Cover all but one column. Ask the value of that column only. Then join the parts.",
     indep="Check every student's first ★ problem within 2 minutes. Keep counters and a chart on every table. Read each question aloud.",
     skip="Protect: build, count the columns, write Th + H + T + O, including a 0 case. Leave the ★★★ problems until the standard partition is secure.",
-    exits=["8,294 = 8,000 + 200 + 90 + 4 and in words: expanded form and word form.", "9,108 = 9,000 + 100 + 8: value of each digit with a 0 ten."],
+    exits=["8,294 = 8,000 + 200 + 90 + 4: expanded form.", "9,108 = 9,000 + 100 + 8: value of each digit with a 0 ten."],
     show="Show a part-whole model: 8,000, 600, 40 and 1. “Does it show 8,641? How do you know?” (Yes: the order of the parts does not matter.)",
     stems="“There are ___ thousands, ___ hundreds, ___ tens and ___ ones.” “The 3 is worth 300 because it is in the hundreds column.” “6,038 = 6,000 + 30 + 8.”",
     support="Place value counters, base-10, a Th | H | T | O chart mat, mini whiteboards.",
@@ -129,7 +129,36 @@ L["learn_guide"] = gd(intro="In this part we learn 3 words: partition, value and
                       tier2="Build 2,144 with counters on a chart mat. Cover 3 columns; say the value of 1 column at a time.",
                       watch="Writing 2 + 1 + 4 + 4. Response: “What is the 2 worth here? Look at the column.”")
 
-attach(L, {
+# Visual / concrete support card for every problem (26 Nov).
+S = lambda concrete, visual, say, ideas, tools: dict(concrete=concrete, visual=visual, say=say, ideas=ideas, tools=tools)
+def _cols(n):
+    d = f"{n:04d}"
+    names = ["thousands", "hundreds", "tens", "ones"]
+    return [(int(c), names[i], int(c) * 10 ** (3 - i)) for i, c in enumerate(d)]
+def PS(n, parts=None):
+    cs = _cols(n)
+    vals = [v for c, _, v in cs if c]
+    say = ", ".join(f"{c} {nm}" for c, nm, _ in cs)
+    return S([f"Build {n:,} with place value counters on a chart mat.", f"Count each column: {say}.", "Swap each column's counters for 1 card with its value."],
+             ["Draw the Th | H | T | O chart.", f"Write the value under each column: {' + '.join(f'{v:,}' for v in vals)}.", "An empty column gives no part."],
+             f"“Each digit is worth its column. {n:,} = {' + '.join(f'{v:,}' for v in vals)}.”", "Cover all but 1 column. Say its value. Then the next.",
+             [PV(n), PWT(n, parts if parts else vals)])
+SUP = {
+    "prereq": [PS(342), PS(2401), PS(4315)],
+    "ido": [PS(2144), PS(6238, [8, 30, "?", "?"]), PS(6038)],
+    "wedo": [PS(4516), PS(3050), PS(3472), PS(8263)],
+    "youdo": [PS(2156), PS(3421), PS(7039), PS(2348), PS(5308),
+              S(["Build 4,285 with counters.", "Make each choice with counters too.", "Same counters? Circle it."], ["Add each choice on paper.", "Circle the ones that make 4,285."],
+                "“The parts can be in any order. 4 + 2 + 8 + 5 uses digits, not values.”", "Check 1 choice at a time.", [PV(4285)]),
+              PS(6054),
+              S(["Put each of Tiny's parts on the chart: 7,000, 3, 20, 700.", "Read the chart: 7,723."], ["Write each part in its column.", "Read the number."],
+                "“Put each part in its column first. Then read.”", "Sort the parts biggest first: 7,000 + 700 + 20 + 3.", [PV(7723)])],
+    "exit": [PS(8294),
+             S(["Build 9,108.", "Build each choice: which matches?"], ["Write 9,108 in a chart.", "Write the value of each column."], "“0 tens gives no part.”",
+               "Exit ticket: support only after the student tries alone.", [PV(9108)])],
+}
+
+_NOTES = {
     "prereq": [
         N("In this problem we partition a 3-digit number.", "342 is 3 hundreds, 4 tens and 2 ones: the missing part is 4 tens, 40.",
           ["Say the parts: 300, 40, 2.", "300 and 2 are given.", "Write 40."], "Frame: “342 = 300 + 40 + 2.”",
@@ -165,7 +194,7 @@ attach(L, {
           ["Build 3,050.", "Say the columns: 3 thousands, 0 hundreds, 5 tens, 0 ones.", "Write 3,000 and 50."], "Frame: “3,050 is 3,000 and 50.”",
           "Point to the empty columns.", "Writing 300 and 5. Response: “Which column is the 3 in? The 5?”", tools=[PWT(3050, ["?", "?"])]),
         N("In this problem we write expanded form and word form.", "Expanded form shows each value: 3,000 + 400 + 70 + 2. Words say the thousands first, then the rest.",
-          ["1. Write 3,000 + 400 + 70 + 2.", "2. Say it: three thousand, four hundred seventy-two.", "3. Write the words."],
+          ["Write 3,000 + 400 + 70 + 2.", "Say it: three thousand, four hundred seventy-two.", "Write the words."],
           "Word bank on the board: three, four, seventy, thousand, hundred.", "Say the number together before writing.",
           "Writing “three four seven two.” Response: “Say the value: three thousand …”", tools=[PV(3472)]),
         N("In this problem we write a number in standard form.", "8,000 + 200 + 60 + 3: each part goes in its column, so the number is 8,263.",
@@ -192,7 +221,7 @@ attach(L, {
           ["Add each one.", "Circle the ones that make 4,285."], "Frame: “___ makes 4,285.”", "Build 4,285 to check.",
           "Circling 4 + 2 + 8 + 5. Response: “That is 19. Use the values.”", tell="“There can be more than 1 answer.”", tools=[PV(4285)]),
         N("In this problem we write expanded form and word form.", "★★★ 6,054 has 0 hundreds: 6,000 + 50 + 4, six thousand, fifty-four.",
-          ["1. Write the 3 parts.", "2. Say the number.", "3. Write the words."], "Word bank: six, fifty, four, thousand.", "Say it with a partner first.",
+          ["Write the 3 parts.", "Say the number.", "Write the words."], "Word bank: six, fifty, four, thousand.", "Say it with a partner first.",
           "Writing six hundred fifty-four. Response: “The 6 is in the thousands.”", tell="“Say the thousands first.”",
           reveals="Expanded and word form with a 0. Skip if overloaded.", tools=[PV(6054)]),
         N("In this problem we check what Tiny says.", "★★★ The parts are out of order: put each in its column. 7,000, 700, 20, 3 make 7,723.",
@@ -201,12 +230,42 @@ attach(L, {
           reveals="Values, not positions. Skip if overloaded.", tools=[PV(7723)]),
     ],
     "exit": [
-        N("In this problem we write expanded form and word form.", "8,000 + 200 + 90 + 4. eight thousand, two hundred ninety-four.",
-          ["Write the parts.", "Write the words."], "Read the question aloud.", "Read aloud.",
-          "Writing digits, not values. Note it; reteach with the chart.", reveals="Expanded form and word form."),
-        N("In this problem we choose the number that equals 9,108.", "b) 9,000 + 100 + 8.", ["Check each choice."], "Read each choice aloud.",
-          "Read aloud.", "Choosing a) (80). Note it for tomorrow.", reveals="Value of each digit with a 0 ten."),
+        N("In this problem we write expanded form.", "Each digit gives a part worth its column: 8 thousands is 8,000, 2 hundreds 200, 9 tens 90, 4 ones 4.",
+          ["Say each column.", "Write each value with +."], "Read the question aloud.", "Read aloud.",
+          "Writing digits, not values. Note it; reteach with the chart.", reveals="Expanded form.", tools=[PV(8294), PWT(8294, ["?", "?", "?", "?"])]),
+        N("In this problem we choose the number that equals 9,108.", "9,108 is 9 thousands, 1 hundred, 0 tens, 8 ones: 9,000 + 100 + 8. The 0 ten gives no part.",
+          ["Say the columns of 9,108.", "Check each choice.", "Circle b."], "Read each choice aloud.",
+          "Read aloud.", "Choosing a) (80). Note it for tomorrow.", reveals="Value of each digit with a 0 ten.", tools=[PV(9108)]),
     ],
-})
+}
+for _sec, _ss in SUP.items():
+    assert len(_ss) == len(_NOTES[_sec]), _sec
+    for _n, _s in zip(_NOTES[_sec], _ss):
+        _n["support"] = _s
+attach(L, _NOTES)
 big_boxes(L)
 finish(L)
+
+L["warm4_guides"] = [
+    gd(intro="In this box we multiply.", steps=["Read 8 × 6.", "5 × 6 = 30, 3 × 6 = 18.", "30 + 18 = 48."], point="8 × 6 is 8 groups of 6: split 8 into 5 and 3.",
+       ell="Frame: “8 × 6 = ___.”", tier2="Give a multiplication chart.", watch="Writing 14 (8 + 6). Response: “8 groups of 6.”",
+       tools=[{"k": "multchart", "col": 6, "hit": [8, 6]}, {"k": "array", "rows": 8, "cols": 6, "showTotal": True}],
+       support=S(["Make 8 rows of 6 counters.", "Count in 6s: 6, 12 ... 48."], ["Draw 8 rows of 6 dots.", "Ring 5 rows (30) and 3 rows (18)."], "“5 sixes and 3 sixes make 8 sixes.”",
+                 "Double 4 × 6 = 24.", [{"k": "array", "rows": 8, "cols": 6, "showTotal": True}])),
+    gd(intro="In this box we count right angles.", steps=["Look at each corner.", "Check it with a paper corner.", "A square has 4 right angles."],
+       point="A right angle is a square corner. A square has 4 square corners.", ell="Frame: “A square has ___ right angles.”", tier2="Give a paper right-angle checker.",
+       watch="Writing 2. Response: “Check every corner.”", tools=[{"k": "shapes2d", "shapes": ["square"]}, {"k": "angle", "deg": 90}],
+       support=S(["Fold a paper to make a right-angle checker.", "Put it in each corner of a square tile.", "Count: 4."], ["Draw a square.", "Mark each corner with a small square."],
+                 "“A square corner is a right angle.”", "Find right angles in the classroom first.", [{"k": "angle", "deg": 90}])),
+    gd(intro="In this box we recall a time fact.", steps=["The long hand goes once around the clock in 1 hour.", "Count in 5s around: 60.", "Write 60."],
+       point="There are 60 minutes in 1 hour: the minute hand goes all the way around.", ell="Frame: “1 hour = ___ minutes.”", tier2="Give a geared clock.",
+       watch="Writing 100 or 12. Response: “Count the minutes around the clock in 5s.”", tools=[{"k": "clock", "time": "3:00", "to": "4:00"}],
+       support=S(["Turn the long hand on a geared clock from 12 all the way around.", "Count in 5s: 5, 10 ... 60."], ["Write 5, 10, 15 ... around a clock face."],
+                 "“One full turn of the long hand is 60 minutes, 1 hour.”", "Use a timer for 1 minute first.", [{"k": "clock", "time": "3:00", "to": "4:00"}])),
+    gd(intro="In this box we find the perimeter.", steps=["Write each side: 6, 3, 6, 3.", "Add: 6 + 3 + 6 + 3 = 18.", "Write 18 cm."], point="Perimeter is the distance all around: add all 4 sides.",
+       ell="Frame: “The perimeter is ___ cm.”", tier2="Walk a finger round the sides.", watch="Writing 9 (2 sides) or 18 square cm. Response: “All 4 sides. Perimeter is in cm.”",
+       tools=[{"k": "grid", "cols": 6, "rows": 3}],
+       support=S(["Lay a string round the rectangle.", "Measure the string: 18 cm."], ["Write the length on every side.", "Tick each side as you add."], "“All the way around: 4 sides.”",
+                 "Double 6 + 3 = 9.", [{"k": "grid", "cols": 6, "rows": 3}])),
+]
+for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g

@@ -21,10 +21,10 @@ L = dict(
     student_intro="In this lesson we will find equivalent fractions on a number line.",
     warm4=[
         dict(q='<p class="big">63 ÷ 9 =</p>', a="7", slide="63 ÷ 9 = ___", strand="Divide", when="fluency", calc=True),
-        dict(q='<p class="big">4 + 6 × 2 =</p>', a="16", slide="4 + 6 × 2 = ___", strand="Order of operations", when="last month", calc=True),
+        dict(q=f'<p class="big">2 kg = {BOX} g</p>', a="2,000", slide="2 kg = ___ g", strand="Converting units", when="last month"),
         dict(q=f'The rule is add 3. Find the next 2 terms.<div class="vis">{seq([0, 3, 6, None, None], "+ 3", fs=34, bw=80, gap=40)}</div>', a="9, 12",
              slide="Rule: add 3. 0, 3, 6, ___, ___", strand="Sequences", when="last week"),
-        dict(q='<p class="big">0.6 × 4 =</p>', a="2.4", slide="0.6 × 4 = ___", strand="Decimals", when="last term", calc=True),
+        dict(q=f'Write &lt;, &gt; or =.<p class="big">0.6 {BOX} 0.58</p>', a="&gt;", slide="Compare. 0.6 ___ 0.58", strand="Decimals", when="last term"),
     ],
     prereq=[
         dict(q=f'Count the equal parts from 0 to 1.<div class="vis">{fl(6, fs=30)}</div><p class="frame">{BOX} equal parts</p>', a="6",
@@ -49,7 +49,7 @@ L = dict(
         dict(prompt="Write the point two ways.", svg=fl2(5, 10, 2, 4), a="2/5 = 4/10"),
         dict(prompt="Count on in 3/5. Write each fraction.", svg=nline(5, hi=2, w=280, fs=30, labels="ends", hops=[(3, C1, None), (3, C2, None), (3, C3, None)]),
              a="3/5, 6/5 = 1 1/5, 9/5 = 1 4/5"),
-        dict(prompt="Tiny says the point is 3/6. Is Tiny right?", svg=fl(5, k=3, given=(3, 6)), work=choices(["Yes", "No"]),
+        dict(prompt="Tiny says the point is 3/6. Is Tiny right? Circle Yes or No.", svg=fl(5, k=3, given=(3, 6)), work=choices(["Yes", "No"]),
              a="No. There are 5 intervals, not 6. The point is 3/5."),
     ],
     youdo=[
@@ -78,7 +78,7 @@ L["guide"] = guide(
     dnm="count the intervals (gaps), not the marks. Split the same length into more parts: the point stays, the name changes. × or ÷ the same number top and bottom.",
     model="Two number lines of the same length, one over the other (A and B), so equal points line up; a fraction strip over the line.",
     avoid="Teaching × and ÷ as a rule before the lines show why the value does not change. Counting the marks.",
-    strands=["divide facts", "order of operations", "sequences", "multiply decimals"],
+    strands=["divide facts", "converting units", "sequences", "decimals"],
     checks=["Count the intervals from 0 to 1.", "Equivalent fractions: 1/3 = 3/9.", "Simplify: 4/10 = 2/5."],
     gate="if students cannot say what one interval is worth, stop: count the gaps (not the marks) on a halves line, then sixths (TA pre-teach).",
     vocab=[("equivalent fractions", "same value: 2/6 = 1/3"), ("interval", "one equal gap between two marks"),
@@ -98,8 +98,8 @@ L["guide"] = guide(
     stems="“The whole is split into ___ equal parts.” · “This point is ___, which is the same as ___.”",
     support="Fraction strips, a ruler to line up the two lines, the Compare fraction lines tool.",
 )
-L["warm_guide"] = warm_guide(["divide facts", "order of operations", "sequences", "multiply decimals"],
-                             "Give a multiplication chart for box 1. For box 2: “Multiply first.”")
+L["warm_guide"] = warm_guide(["divide facts", "converting units", "sequences", "decimals"],
+                             "Give a multiplication chart for box 1. For box 2: “1 kg = 1,000 g.” For box 4: a place value chart to hundredths.")
 L["learn_guide"] = learn_guide(
     intro="In this lesson we will find equivalent fractions on a number line.",
     point="Line A has 6 equal parts, line B has 3. The point is 2 sixths and also 1 third: the same length from 0, so 2/6 = 1/3.",
@@ -213,3 +213,90 @@ finish(L, {
               [FL([5, 10], ["6/10"])], you=False, reveals="Simplifies with a common factor."),
     ],
 })
+
+
+# ---- 26 Nov additions: Visual / concrete support card on every problem + warm-up notes (qw6 part 3) ----
+from lessons import _gd
+
+
+def _S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _two(d1, d2, k1, k2):
+    return _S([f"Lay a strip folded into {d1} under a strip folded into {d2} (the same length).", f"Shade {k1} parts on the first and {k2} on the second.",
+               "The shading ends at the same place: the same amount, 2 names."],
+              [f"Draw line A in {d1} gaps and line B in {d2} gaps, the same length.", f"Draw a ruler line down through the point: {k1}/{d1} = {k2}/{d2}."],
+              "“Same length from 0, so the same value.”",
+              [{"k": "fractionlines", "dens": sorted([d1, d2]), "to": 1, "marks": [f"{k1}/{d1}", f"{k2}/{d2}"]}, {"k": "fractionbar", "den": d1, "shaded": k1}])
+
+
+def _one(d, k, sn=None, sd=None, hi=1):
+    c = [f"Lay a strip folded into {d} along the line from 0 to 1.", f"Shade {k} parts: the shading ends at the point: {k}/{d}."]
+    v = [f"Color each gap from 0 as you count: 1, 2 ... {k}.", f"Write {k}/{d}."]
+    t = [NLf(d, hi)]
+    if sn:
+        c.append(f"Lay a {sd}ths strip under it: {sn} parts end at the same place, so {k}/{d} = {sn}/{sd}.")
+        v.append(f"Ring the gaps in groups of {k // sn}: {sn} groups of {sd}.")
+        t.append({"k": "fractionlines", "dens": sorted({sd, d}), "to": hi, "marks": [f"{k}/{d}"]})
+    return _S(c, v, "“Count the gaps from 0, not the marks.”", t)
+
+
+def _hop(d, step, ans):
+    return _S([f"Lay {d}ths fraction pieces along a 0 to 2 line, {step} pieces at a time.", f"Say the total after each hop: {ans}.", f"{d} pieces make 1 whole."],
+              [f"Draw 3 hops of {step} small gaps each on the line.", "Write each landing point."], f"“Each hop adds {step} {d}ths.”",
+              [NLf(d, 2, [[0, step / d, f"+{step}/{d}"], [step / d, 2 * step / d, f"+{step}/{d}"], [2 * step / d, 3 * step / d, f"+{step}/{d}"]]),
+               {"k": "fractionbar", "den": d, "shaded": 3 * step, "bars": 2}])
+
+
+SUP = {
+    "prereq": [
+        _S(["Lay a 1 m paper strip on the line. Fold it to match the marks.", "Count the folded parts: 6."], ["Color the gaps one by one: 6."], "“Count the gaps between 0 and 1.”", [NLf(6)]),
+        _two(3, 9, 1, 3),
+        _S(["Shade 4 tenths on a tenths strip.", "Lay a fifths strip under it: 2 fifths end at the same place."], ["Ring the 4 tenths in pairs: 2 pairs. Each pair is 1 fifth."],
+           "“÷ 2 top and bottom: fewer, bigger parts, the same amount.”", [{"k": "fractionlines", "dens": [5, 10], "marks": ["4/10", "2/5"]}]),
+    ],
+    "ido": [_one(6, 4), _two(6, 3, 2, 1), _two(3, 9, 1, 3)],
+    "wedo": [_two(4, 8, 3, 6), _two(5, 10, 2, 4), _hop(5, 3, "3/5, 6/5, 9/5"),
+             _S(["Lay a fifths strip on the line: 5 parts fit from 0 to 1, not 6.", "Shade up to the point: 3 parts."], ["Color the gaps: 5 gaps. The point is after gap 3."],
+                "“6 marks make 5 gaps.”", [NLf(5), {"k": "fractionbar", "den": 5, "shaded": 3}])],
+    "youdo": [_two(4, 2, 2, 1), _two(3, 6, 2, 4), _one(8, 2, 1, 4), _one(12, 9, 3, 4), _one(10, 8, 4, 5), _hop(3, 2, "2/3, 4/3, 6/3 = 2"),
+              _one(8, 12, 1, 2, hi=2),
+              _S(["Fold an eighths strip. Fold every eighth in half: 16 parts.", "Count 3 small parts: the end is halfway between 1/8 and 2/8."],
+                 ["Draw a small mark in the middle of each eighth.", "Count 3 sixteenths. Draw the arrow."], "“Halve every eighth: sixteenths.”",
+                 [{"k": "fractionlines", "dens": [8, 16], "marks": ["3/16"]}])],
+    "exit": [_two(6, 3, 4, 2),
+             _S(["Shade 6 tenths on a tenths strip.", "Lay a fifths strip under it: 3 fifths end at the same place."], ["Ring the 6 tenths in pairs: 3 pairs. Each pair is 1 fifth."],
+                "“÷ 2 top and bottom.”", [{"k": "fractionlines", "dens": [5, 10], "marks": ["6/10", "3/5"]}])],
+}
+for _k, _lst in SUP.items():
+    assert len(_lst) == len(L[_k]), (_k, len(_lst), len(L[_k]))
+    for _p, _s in zip(L[_k], _lst):
+        _p["guide"] = _p["guide"] + _gd(support=_s)
+
+L["warm4_guides"] = [
+    _gd(intro="We divide 63 by 9.", steps=["Think: 9 times what is 63?", "9 × 7 = 63.", "Write 7."], point="Division undoes multiplication: 63 in groups of 9.", ell="Frame: “63 divided by 9 is ___.”",
+        tier2="Read down the 9 column of the chart to 63.", watch="Writing 8. Response: “Check: 9 × 8 = 72.”",
+        tools=[{"k": "multchart", "col": 9, "hit": [7, 9]}], support=_S(["Make groups of 9 from 63 cubes: 7 groups."], ["Draw a bar of 63 in groups of 9."], "“How many 9s make 63?”",
+                                                                          [{"k": "barmodel", "mode": "group", "total": 63, "each": 9, "groups": "?", "answer": 7}])),
+    _gd(intro="We change kilograms to grams.", steps=["1 kg = 1,000 g.", "2 kg = 2 × 1,000.", "Write 2,000."], point="Each kilogram is 1,000 grams, so 2 kilograms is 2 groups of 1,000.",
+        ell="Frame: “2 kilograms is ___ grams.”", tier2="Use the conversion table.", watch="Writing 200. Response: “1 kg is 1,000 g.”",
+        tools=[{"k": "convert", "pair": "kg-g", "rows": [1, 2, 3]}],
+        support=_S(["Hold a 1 kg bag. Say: 1,000 grams.", "Hold 2 bags: 2,000 grams."], ["Draw 2 bars of 1,000: 2,000."], "“1 kilogram is 1,000 grams.”",
+                   [{"k": "convert", "pair": "kg-g", "rows": [1, 2]}, {"k": "scale", "mode": "dial", "value": 2000, "max": 3000, "step": 500, "unit": "g"}])),
+    _gd(intro="We continue a sequence.", steps=["The rule is add 3.", "6 + 3 = 9.", "9 + 3 = 12."], point="Each term is 3 more than the term before.", ell="Frame: “The next terms are ___ and ___.”",
+        tier2="Jump in 3s on a number line.", watch="Writing 7, 8. Response: “Add 3 each time.”",
+        tools=[{"k": "numberline", "from": 0, "to": 15, "step": 1, "labels": "all", "jumps": [[0, 3, "+ 3"], [3, 6, "+ 3"], [6, 9, "+ 3"], [9, 12, "+ 3"]]}],
+        support=_S(["Build towers of 0, 3, 6 cubes. Add 3 for each new tower: 9, 12."], ["Draw jumps of + 3 on a number line."], "“Same jump every time.”",
+                   [{"k": "numberline", "from": 0, "to": 15, "step": 1, "labels": "all", "jumps": [[0, 3, "+ 3"], [3, 6, "+ 3"], [6, 9, "+ 3"], [9, 12, "+ 3"]]}])),
+    _gd(intro="We compare 2 decimals.", steps=["0.6 = 0.60.", "60 hundredths and 58 hundredths.", "60 > 58: write >."], point="0.6 is 6 tenths, which is 60 hundredths, more than 58 hundredths.",
+        ell="Frame: “0.6 is greater than 0.58.”", tier2="Shade both on decimal grids.", watch="Writing < because 58 > 6. Response: “Compare the tenths first.”",
+        tools=[{"k": "decimalgrid", "shaded": 60}, {"k": "compare", "a": 0.6, "b": 0.58}],
+        support=_S(["Shade 0.6 on one hundred grid and 0.58 on another.", "0.6 fills 6 columns; 0.58 fills 5 columns and 8 squares."], ["Put both on a place value chart: tenths 6 and 5."],
+                   "“Compare the tenths first.”", [{"k": "decimalgrid", "shaded": 60}, {"k": "decimalgrid", "shaded": 58}, {"k": "pvchart", "cols": ["O", "t", "h"], "digits": "0.58"}])),
+]
+
+# the renderer shows a warm-up box note from L["warm4"][i]["guide"]
+for w, g in zip(L["warm4"], L["warm4_guides"]): w["guide"] = g

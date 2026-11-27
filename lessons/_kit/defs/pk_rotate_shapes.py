@@ -196,7 +196,7 @@ attach(L,
     ],
     youdo=[
         _gd(intro="In this problem we find the shape that fits the space.", steps=["Look at the space.", "Count its sides: 3.", "Circle the triangle."],
-            tools=S(shapes=["hexagon", "triangle"]),
+            tools=S(shapes=["square", "circle", "triangle"]),
             point="The space has 3 sides, so the triangle fits. It needs a turn.", ell="Frame: “The triangle fits. I turn it.”", tier2="Try a real triangle block on the picture.",
             tell="“It may need a turn.”", watch="Circling the square. Response: “Count the sides of the space.”"),
         _gd(intro="In this problem we find the 3 triangles. Some are turned.", steps=["Look at each shape.", "Count the sides.", "Circle each shape with 3 sides."],
@@ -216,9 +216,91 @@ attach(L,
     exit=[
         _gd(intro="The door is missing. Which shape fits?",
             steps=["Look at the space: tall.", "Circle the shape that fits.", "Say how it must turn.", "Then name a turned triangle."],
-            tools=S(shapes=["rectangle", {"name": "rectangle", "rotate": 90}, {"name": "triangle", "rotate": 90}]),
+            tools=S(shapes=["rectangle", {"name": "rectangle", "rotate": 90}, "circle", "triangle"]),
             point="Turn a shape to fit; know a turned shape by name.", reveals="Chooses the rectangle and turns it to stand up; says “It is a triangle. It is turned.”",
             ell="Frame: “I need to turn the shape to make it fit.”", tier2="Let the child turn a real block.",
             watch="Choosing by color only. Note it; do not correct during the exit ticket."),
     ])
 set_warm(L, "rotate")
+
+# ---- qw7 b18 (26 Nov additions): Visual / concrete support card on every problem; warm4_guides with tools
+from lessons import _gd as _gd26
+
+
+def _S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _add26(L, cards):
+    for sec, lst in cards.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, sup in zip(L[sec], lst):
+            p["guide"] = str(p.get("guide", "")) + _gd26(support=sup)
+
+
+S2 = lambda *sh, **k: {"k": "shapes2d", "shapes": list(sh), **k}
+PB = lambda pieces, outline=None: {"k": "patternblocks", "set": "blocks", "pieces": pieces, **({"outline": outline} if outline else {})}
+TQ = lambda turn="half", **k: {"k": "turns", "turn": turn, "dir": "clockwise", **k}
+_add26(L, {
+    "prereq": [
+        _S(["Hold a circle, a triangle and a square block.", "Run a finger along each side. Count."], ["Point to each side of the square.", "4 sides, all the same."],
+           "“4 sides, all the same: a square.”", [S2("circle", "triangle", "square", show=["sides"])]),
+        _S(["Hold a hexagon block.", "Lay it on each shape on the page.", "Find the one it covers exactly."], ["Count the sides of the yellow shape: 6.", "Find another shape with 6 sides."],
+           "“Same shape, same number of sides: a hexagon.”", [S2("hexagon", "square", "circle", show=["sides"]), PB(["hexagon"])]),
+    ],
+    "ido": [
+        _S(["Put a triangle block next to the space.", "Try it: it does not fit.", "Turn it until the point is down. It fits."], ["Point to the point of the space: down.", "Point to the triangle's point: up. Turn it."],
+           "“I turn the shape. It is still a triangle. Now it fits.”", [PB(["triangle", "triangle", "triangle", "triangle"], "triangle"), TQ("half")]),
+        _S(["Hold a square block flat.", "Turn it onto a corner.", "Count the sides: still 4."], ["Point to the kite space: a square on its corner.", "Count the sides: 4."],
+           "“Turned onto its corner, it is still a square.”", [S2("square", {"name": "square", "rotate": 45}, show=["sides"])]),
+    ],
+    "wedo": [
+        _S(["Hold the triangle roof point down.", "Turn it a half turn: point up.", "Put it on the house."], ["Point to the roof space: point up.", "Turn the triangle until its point is up."],
+           "“A half turn makes the point go up.”", [S2({"name": "triangle", "rotate": 180}), TQ("half")]),
+        _S(["Hold a triangle block next to the mast.", "Turn it a little at a time.", "Stop when the long side matches the space."], ["Point to the space for the sail.", "Turn the triangle in small steps."],
+           "“Turn a little, check, turn again.”", [S2({"name": "right triangle", "rotate": 180}), TQ("quarter")]),
+        _S(["Hold a triangle tile.", "Turn it on its side, like my shape.", "Turn it back: the same triangle."], ["Count the sides of my shape: 3.", "Find the triangle. Turn it in your head."],
+           "“It is a triangle. It is turned.”", [S2({"name": "triangle", "rotate": 90}, "triangle", show=["sides"])]),
+        _S(["Hold a red trapezoid block, long side down.", "Turn it a half turn: long side up.", "Fit it in the boat."], ["Point to the space: long side at the top.", "Turn the shape so its long side is at the top."],
+           "“A half turn puts the long side at the top.”", [PB(["trapezoid"]), TQ("half")]),
+    ],
+    "youdo": [
+        _S(["Hold a square, a circle and a triangle block.", "Try each in the space.", "The triangle fits when you turn it."], ["Count the sides of the space: 3.", "Find the shape with 3 sides."],
+           "“The space has 3 sides, so the triangle fits.”", [S2("square", "circle", "triangle", show=["sides"])]),
+        _S(["Put 3 triangle blocks on the table: point up, down, to the side.", "Count the sides of each: 3."], ["Point to each shape.", "Count the sides. Circle each one with 3."],
+           "“A turned triangle is still a triangle: 3 sides.”", [S2({"name": "triangle", "rotate": 180}, {"name": "triangle", "rotate": 90}, "triangle", show=["sides"])]),
+        _S(["Hold a long rectangle block lying down.", "Stand it up: a quarter turn.", "Lay it on the shapes on the page."], ["Point to the long sides of the yellow box shape.", "Find the shape with long sides, standing up."],
+           "“It is the same rectangle, turned.”", [S2("rectangle", {"name": "rectangle", "rotate": 90}), TQ("quarter")]),
+        _S(["Hold a triangle block point down.", "Turn it point up.", "Trace round it in the rocket space."], ["Point to the space: point up.", "Draw the triangle with its point up."],
+           "“Turn it so the point goes up. Then draw.”", [S2({"name": "triangle", "rotate": 180}), TQ("half")]),
+    ],
+    "exit": [
+        _S(["Hold a rectangle block lying down.", "Stand it up: it fits the tall door space."], ["Point to the tall door space.", "Find the rectangle. Turn it to stand up."],
+           "“Turn the rectangle to stand up. It fits the door.”", [S2({"name": "rectangle", "rotate": 90}, "circle", "triangle"), TQ("quarter")]),
+    ],
+})
+
+L["warm4_guides"] = [
+    _gd26(intro="In this box we count fingers.", steps=["Touch each finger.", "Count: 1, 2, 3.", "Say 3."],
+          point="The last number we say tells how many: 3.", ell="Frame: “There are 3 fingers.”", tier2="Show the same fingers on your hand. Count them.",
+          watch="Counting the thumb that is down. Response: “Count only the fingers that are up.”", tools=[{"k": "fingers", "n": 3}],
+          support=_S(["Show 3 fingers on your hand.", "Touch each one as you count."], ["Point to each finger in the picture.", "Count: 1, 2, 3."],
+                     "“3 fingers are up: 3.”", [{"k": "fingers", "n": 3}, {"k": "counters", "n": 3, "color": "red"}])),
+    _gd26(intro="In this box we count the balloons left.", steps=["Count all the balloons: 5.", "1 pops: it is crossed out.", "Count the rest: 4."],
+          point="1 balloon went away, so there is 1 less: 4.", ell="Frame: “4 balloons are left.”", tier2="Hold 5 counters. Take 1 away. Count.",
+          watch="Saying 5. Response: “Do not count the one that popped.”", tools=[{"k": "tenframe", "count": 5, "frames": 1}, {"k": "fingers", "n": 5}],
+          support=_S(["Put 5 counters on a five frame.", "Take 1 off. Count: 4."], ["Point to each balloon.", "Skip the crossed-out one. Count: 4."],
+                     "“5 take away 1 leaves 4.”", [{"k": "tenframe", "count": 5, "frames": 1}, {"k": "fingers", "n": 5}])),
+    _gd26(intro="In this box we find the missing number.", steps=["Say 11, 12.", "Say the next number: 13.", "Check: then 14, 15."],
+          point="Counting goes up by 1: after 12 comes 13.", ell="Frame: “After 12 comes 13.”", tier2="Count along a floor number track.",
+          watch="Saying 31. Response: “Say it: thir-teen. 1 ten and 3.”", tools=[{"k": "numbertrack", "from": 11, "to": 15, "hide": [13]}],
+          support=_S(["Fill a ten frame. Put 3 more counters next to it.", "Say 10, then 11, 12, 13."], ["Point to 11, 12 on the track.", "Step 1 box along: 13."],
+                     "“10 and 3 more is 13.”", [{"k": "numbertrack", "from": 11, "to": 15, "hide": [13], "marker": 12}, {"k": "tenframe", "count": 10, "count2": 3, "frames": 2}])),
+    _gd26(intro="In this box we find the heavier one.", steps=["Look at the balance.", "Find the side that is down.", "Circle the brick."],
+          point="The heavier thing pushes its side down.", ell="Frame: “The brick is heavier.”", tier2="Hold a brick and a sweet, one in each hand.",
+          watch="Circling the sweet. Response: “Which side is down? Down is heavier.”", tools=[{"k": "scale", "mode": "balance", "left": ["leaf"], "right": ["cube", "cube", "cube"]}],
+          support=_S(["Put a sweet on one pan and a brick on the other.", "Watch the brick side go down."], ["Point to the low side: heavier.", "Circle what is on it."],
+                     "“Down is heavier.”", [{"k": "scale", "mode": "balance", "left": ["leaf"], "right": ["cube", "cube", "cube"]}])),
+]

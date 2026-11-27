@@ -15,8 +15,8 @@ SEQ = lambda *v: fr(", ".join(v) + ", {B}, {B}, {B}")
 
 WARM4 = [
     calc("7 × 8 =", "56", "Multiply", "fluency"),
-    calc("5.4 − 2.15 =", "3.25", "Subtract decimals", "last week"),
-    Wm(big("Round 3.47 to 1 decimal place. {B}"), "3.5", "Round 3.47 to 1 decimal place.", "Rounding", "last month"),
+    calc("653 − 248 =", "405", "Subtract", "last week"),
+    Wm(big("Round 347 to the nearest 10. {B}"), "350", "Round 347 to the nearest 10.", "Rounding", "last month"),
     Wm(wq("A rectangle is 6 cm long and 4 cm wide. Find the area.", None, "{B} square cm"), "24", "Area of a 6 cm by 4 cm rectangle", "Area", "last term"),
 ]
 
@@ -71,7 +71,7 @@ L = dict(
              work=fr("2, {B}, {B}") + fr("because") + lines(1), a="−3, −8. 2 takes him to 0, then 3 more takes him to −3.", multistep=True),
     ],
     exit=[
-        dict(wide=True, prompt="Count back in 3s. Write the missing numbers.", svg=NLN(-9, 9, 3, boxes=(0, -3, -6, -9)), a="0, −3, −6, −9"),
+        dict(wide=True, prompt="Count back in 4s. Write the missing numbers.", svg=NLN(-12, 8, 4, boxes=(0, -4, -8, -12)), a="0, −4, −8, −12"),
         dict(wide=True, prompt="Write the next 3 numbers.", work=SEQ("−20", "−15", "−10"), a="−5, 0, 5"),
     ],
 )
@@ -84,7 +84,7 @@ L["guide"] = guide(
     dnm="the step stays the same through 0 (1, −3 in 4s, not 1, −1). 6 to −6 is a jump of 12: 6 to 0, then 0 to −6.",
     model="A number line through 0 with equal jumps of the multiple; partition the step to land on 0 when the count misses 0.",
     avoid="Saying “minus four” for −4 (say “negative four”). Comparing, ordering and finding differences of negatives (later steps).",
-    strands=["multiply (fluency)", "subtract decimals (last week)", "rounding (last month)", "area (last term)"],
+    strands=["multiply (fluency)", "subtract (last week)", "rounding (last month)", "area (last term)"],
     checks=["2, 1, 0, −1.", "0, 3, 6, 9.", "20 ÷ 4 = 5."],
     gate="if counting through 0 in 1s is not secure (3, 2, 1, 0, −1), practice on a number line with 0 in the middle first.",
     vocab=[("negative number", "a number less than 0: −4"), ("multiple", "a number in a times table: 2, 4, 6"), ("interval", "the gap between 2 marks")],
@@ -99,12 +99,12 @@ L["guide"] = guide(
     stuck="Use a counting stick with 0 in the middle. Count in 1s through 0 first, then in the multiple.",
     indep="Check every student's first ★ problem within 2 minutes. Number lines through 0 on the tables.",
     skip="Protect: the number lines (★) and the sequences (★★). Leave the Explain items (★★★) until the step is secure.",
-    exits=["0, −3, −6, −9. Shows: same step through 0.", "−5, 0, 5. Shows: counts forwards through 0."],
+    exits=["0, −4, −8, −12. Shows: same step through 0.", "−5, 0, 5. Shows: counts forwards through 0."],
     show="“9, 5, 1, −1.” Is that counting back in 4s? (No: 1 − 4 = −3.)",
     stems="“The step is ___.” “The numbers are decreasing, so I count back.” “I split ___ into ___ and ___ to land on 0.” “−___ is as far from 0 as ___.”",
     support="Number lines through 0 (−20 to 20), a counting stick, a thermometer, grid paper.",
 )
-finish_warm(L, WARM4, "Give a multiplication chart for box 1, a place value chart for box 2, a number line in tenths for box 3 and a grid for box 4.")
+finish_warm(L, WARM4, "Give a multiplication chart for box 1, column method on grid paper for box 2, a number line 340 to 350 for box 3 and a grid for box 4.")
 L["learn_guide"] = gd(intro="In this part we learn 3 words: negative number, multiple, interval.",
                       point="Each jump is 2, before and after 0: 10, 8, 6, 4, 2, 0, −2, −4. −4 is as far from 0 as 4.",
                       ell="Say “negative four”, not “minus four”. Point left of 0: “negative”. Students echo.",
@@ -120,7 +120,7 @@ attach(L, {
         N("In this problem we count in 3s.", "Add 3 each time: 6 + 3 = 9.", ["Find the step: 3.", "6 + 3 = 9."], "Frame: “I count in 3s.”",
           "A hundred square.", "Writing 7. Response: “Jump 3 each time.”", tools=[NL_T(0, 15, 3)]),
         N("In this problem we share 20 into 4 equal parts.", "20 ÷ 4 = 5: 4 equal gaps of 5 make 20.", ["Think 4 × ? = 20.", "4 × 5 = 20."],
-          "Frame: “20 ÷ 4 = 5.”", "A multiplication chart.", "Writing 4. Response: “4 × 4 = 16, not 20.”", tools=[{"k": "multchart"}]),
+          "Frame: “20 ÷ 4 = 5.”", "A multiplication chart.", "Writing 4. Response: “4 × 4 = 16, not 20.”", tools=[{"k": "multchart", "row": 4, "hit": [4, 5]}]),
     ],
     "ido": [
         N("In this problem we count back in 2s through 0.", "The jump stays 2 after 0, so the negatives mirror the positives: −2, −4, −6, −8.",
@@ -177,9 +177,74 @@ attach(L, {
           tools=[NL_T(-10, 5, 1, jumps=[[2, 0, "2"], [0, -3, "3"], [-3, -8, "5"]])]),
     ],
     "exit": [
-        N("In this problem we count back in 3s.", "9, 6, 3, 0, −3, −6, −9.", ["Step 3, back through 0."], "Read the question aloud.", "Read aloud; no prompting.",
-          "Writing −1 after 0. Note it.", reveals="Same step through 0."),
+        N("In this problem we count back in 4s.", "8, 4, 0, −4, −8, −12: the jump stays 4 through 0.", ["Step 4, back through 0."], "Read the question aloud.", "Read aloud; no prompting.",
+          "Writing −1 or −2 after 0. Note it.", reveals="Same step through 0.", tools=[NL_T(-12, 8, 4, hide=(0, -4, -8, -12))]),
         N("In this problem we continue a sequence.", "−20, −15, −10 go up 5: −5, 0, 5.", ["Step 5, count on through 0."], "Read the question aloud.", "Read aloud.",
-          "Writing −15 (wrong way). Note it.", reveals="Counts forwards through 0."),
+          "Writing −15 (wrong way). Note it.", reveals="Counts forwards through 0.", tools=[NL_T(-20, 10, 5)]),
     ],
 })
+
+
+from lessons import _gd
+
+
+def sup(c, v, say, tools):
+    return dict(concrete=c, visual=v, say=say, tools=tools)
+
+
+FLOOR = "Lay a floor number line with 0 in the middle; a student walks it."
+SUP = {
+    "prereq": [
+        sup(["Floor number line −5 to 5.", "Stand on 2 and step back: 1, 0, −1."], ["Draw a line through 0 and 3 jumps back from 2."], "“After 0 we keep going: −1.”", [NL_T(-5, 5, jumps=[[2, 1, "−1"], [1, 0, "−1"], [0, -1, "−1"]])]),
+        sup(["Make towers of 3 cubes; add one tower at a time: 3, 6, 9."], ["Draw jumps of 3 on a line from 0."], "“Each jump is 3 more.”", [NL_T(0, 15, 3, jumps=[[0, 3, "+3"], [3, 6, "+3"], [6, 9, "+3"]])]),
+        sup(["Share 20 counters into 4 equal groups.", "Count one group: 5."], ["Draw a bar of 20 split into 4 equal parts."], "“4 equal groups of 5 make 20.”", [{"k": "barmodel", "mode": "share", "total": 20, "groups": 4, "each": "?", "answer": 5}]),
+    ],
+    "ido": [
+        sup([FLOOR, "Start on 6 and take 2 small steps each jump, saying 4, 2, 0, −2, −4, −6, −8."], ["Draw the jumps of 2 on the line.", "Fold the line at 0: −2 meets 2, −4 meets 4."], "“The jump is 2 on both sides of 0.”", [NL_T(-8, 8, 2, hide=(-2, -4, -6, -8))]),
+        sup(["Put 4 equal rods (5 cubes each) from 0 to 20.", "Copy a rod to the left of 0: −5, then −10."], ["Draw 4 equal gaps from 0 to 20 and label each 5."], "“Equal gaps: 20 shared into 4 is 5 each.”", [NL_T(-10, 20, 5, hide=(-5, -10, 5, 10, 15))]),
+        sup([FLOOR, "Stand on 2. Take 2 steps to 0 and 3 more steps: −3. That is 5 steps.", "Keep taking 5 steps: −8, −13."], ["Draw one jump of 5 split into a hop of 2 and a hop of 3."], "“5 is 2 and 3. 2 gets us to 0.”", [NL_T(-15, 5, 1, labels=[-15, -10, -5, 0, 5], jumps=[[2, 0, "2"], [0, -3, "3"], [-3, -8, "5"], [-8, -13, "5"]])]),
+    ],
+    "wedo": [
+        sup([FLOOR, "Start on 6 and step back 3 each jump."], ["Draw the jumps of 3 left past 0."], "“The jump is 3 every time, past 0 too.”", [NL_T(-12, 6, 3, hide=(-3, -6, -9, -12))]),
+        sup(["Number cards −34 to −20 in a row; step back 2 cards each time."], ["Draw −26 on a line and jumps of 2 to the left."], "“The numbers get smaller, so we count backwards.”", [NL_T(-34, -20, 2, jumps=[[-26, -28, "−2"], [-28, -30, "−2"], [-30, -32, "−2"]])]),
+        sup([FLOOR, "Stand on −7 and step 3 at a time: −4, −1, 2, 5."], ["Draw jumps of 3 from −7 to 5 and count each jump."], "“−1 to 2 is 1 to 0 and 2 more: 3.”", [NL_T(-7, 5, 1, jumps=[[-7, -4, "+3"], [-4, -1, "+3"], [-1, 2, "+3"], [2, 5, "+3"]])]),
+        sup(["Hold a ruler upright: the diver clip at −15.", "Move it up 3 at a time, one cube for each minute."], ["Draw a vertical line −15 to 0 with jumps of 3; count the jumps."], "“1 jump is 1 minute. 5 jumps is 5 minutes.”", [NL_T(-15, 0, 3, jumps=[[-15, -12, "1"], [-12, -9, "2"], [-9, -6, "3"], [-6, -3, "4"], [-3, 0, "5"]])]),
+    ],
+    "youdo": [
+        sup([FLOOR, "Start on 6 and step back 2 each time."], ["Draw jumps of 2 from 6 to −6."], "“0 is a stop on the count.”", [NL_T(-8, 6, 2, hide=(0, -2, -4, -6))]),
+        sup([FLOOR, "Start on −16 and step forward 4 each time."], ["Draw jumps of 4 from −16 to 8."], "“Counting on, the numbers get greater.”", [NL_T(-16, 8, 4, hide=(-8, -4, 4))]),
+        sup(["Number cards −20 to 0; step forward 2 cards from −12."], ["Draw jumps of 2 to the right from −12."], "“−10 is greater than −12: it is closer to 0.”", [NL_T(-20, 0, 2, jumps=[[-12, -10, "+2"], [-10, -8, "+2"], [-8, -6, "+2"]])]),
+        sup(["Rods of 6 cubes: lay them back from 24 past 0."], ["Draw jumps of 6 from 24 to −6."], "“Keep the jump 6 past 0.”", [NL_T(-12, 24, 6, jumps=[[12, 6, "−6"], [6, 0, "−6"], [0, -6, "−6"]])]),
+        sup([FLOOR, "Step back 4 from 9, from 5, from 1."], ["Draw the jump of 4 from 1: 1 to 0, then 3 more."], "“4 is 1 and 3.”", [NL_T(-5, 10, 1, jumps=[[9, 5, "−4"], [5, 1, "−4"], [1, -3, "−4"]])]),
+        sup([FLOOR, "Start on 15, step back 5 and say each number; put a counter on it."], ["Draw jumps of 5 from 15 to −10 and ring each landing."], "“We only land on multiples of 5.”", [NL_T(-15, 15, 5)]),
+        sup([FLOOR, "Act out Tiny's count: from 1 to −1 is only 2 steps."], ["Draw Tiny's jumps and measure each one."], "“Every jump must be 4.”", [NL_T(-8, 10, 1, jumps=[[9, 5, "4"], [5, 1, "4"], [1, -3, "4"], [-3, -7, "4"]])]),
+        sup([FLOOR, "Stand on 2: 2 steps to 0, 3 more to −3. Then 5 more: −8."], ["Draw a jump of 5 split into 2 and 3."], "“2 gets us to 0. The rest of the 5 goes past 0.”", [NL_T(-10, 5, 1, jumps=[[2, 0, "2"], [0, -3, "3"], [-3, -8, "5"]])]),
+    ],
+    "exit": [
+        sup([FLOOR, "Start on 8 and step back 4 each time."], ["Draw jumps of 4 from 8 to −12."], "“The jump stays 4 through 0.”", [NL_T(-12, 8, 4, hide=(0, -4, -8, -12))]),
+        sup(["Number cards −20 to 5; step forward 5 cards from −10."], ["Draw jumps of 5 from −10 to 5."], "“The numbers get greater: count on.”", [NL_T(-20, 10, 5, jumps=[[-10, -5, "+5"], [-5, 0, "+5"], [0, 5, "+5"]])]),
+    ],
+}
+for sec, lst in SUP.items():
+    assert len(lst) == len(L[sec]), (sec, len(lst))
+    for p, sp in zip(L[sec], lst):
+        p["guide"] = gd(**{**p["guide"].kw, "support": sp})
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we multiply 7 × 8.", steps=["Think 8 groups of 7.", "7 × 4 = 28.", "Double it: 56."],
+        point="7 × 8 is double 7 × 4, because 8 groups is 2 lots of 4 groups.", ell="Frame: “7 times 8 is 56.”", tier2="Multiplication chart: row 7, column 8.",
+        watch="Writing 54. Response: “Double 28.”", tools=[{"k": "multchart", "hit": [7, 8]}],
+        support=sup(["Make 7 rows of 8 counters; split after 4 columns: 28 and 28."], ["Draw a 7 by 8 array split in half."], "“Two 28s make 56.”", [{"k": "array", "rows": 7, "cols": 8, "split": 4, "showTotal": True}])),
+    _gd(intro="In this box we subtract 653 − 248.", steps=["Line up ones under ones.", "Ones: 3 − 8: exchange 1 ten. 13 − 8 = 5.", "Tens: 4 − 4 = 0.", "Hundreds: 6 − 2 = 4. Answer 405."],
+        point="We exchange 1 ten for 10 ones so there are enough ones; the number is still 653.", ell="Frame: “653 minus 248 is 405.”", tier2="Place value counters on a chart.",
+        watch="Writing 415 (8 − 3 in the ones). Response: “Top minus bottom: exchange.”", tools=[{"k": "column", "op": "-", "a": 653, "b": 248}],
+        support=sup(["Show 653 with place value counters.", "Exchange 1 ten for 10 ones, then take away 248."], ["Bar model: 653 whole, 248 one part."], "“We need more ones, so we exchange a ten.”", [{"k": "pvchart", "digits": 653}, {"k": "barmodel", "mode": "partwhole", "whole": 653, "parts": [248, "?"], "answer": 405}])),
+    _gd(intro="In this box we round 347 to the nearest 10.", steps=["347 is between 340 and 350.", "The halfway number is 345.", "347 is past 345, so it rounds to 350."],
+        point="We round to the nearer ten: 347 is 3 away from 350 and 7 away from 340.", ell="Frame: “347 rounds to 350.”", tier2="Number line 340 to 350.",
+        watch="Writing 340. Response: “Which ten is closer?”", tools=[{"k": "numberline", "from": 340, "to": 350, "marks": [347, 345]}],
+        support=sup(["Show 347 with base 10: 3 hundreds, 4 tens, 7 ones.", "Is it nearer to 34 tens or 35 tens?"], ["Draw 340 to 350; mark 345 and 347."], "“347 is closer to 350.”", [{"k": "numberline", "from": 340, "to": 350, "marks": [347, 345]}])),
+    _gd(intro="In this box we find the area of a rectangle.", steps=["6 cm long, 4 cm wide.", "4 rows of 6 squares.", "4 × 6 = 24 square cm."],
+        point="Area counts the squares that cover the shape: 4 rows of 6 squares is 4 × 6.", ell="Frame: “The area is 24 square cm.”", tier2="Count the squares on grid paper.",
+        watch="Writing 20 (perimeter). Response: “Count the squares inside.”", tools=[{"k": "array", "rows": 4, "cols": 6, "showTotal": True}],
+        support=sup(["Cover a 6 cm by 4 cm rectangle with 1 cm squares.", "Count them in rows of 6."], ["Draw it on cm grid paper: 4 rows of 6."], "“Area is how many squares cover it.”", [{"k": "array", "rows": 4, "cols": 6, "showTotal": True}, {"k": "grid", "cols": 6, "rows": 4}])),
+]

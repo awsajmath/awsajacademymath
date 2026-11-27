@@ -111,7 +111,7 @@ L["guide"] = {
     "I Do": """<h4>Teaching route</h4><ol><li>119 + 486: two number lines, estimate 600, exact 605.</li><li>Tiny's answer 327: the estimate 530 shows it is not sensible.</li></ol>
 <h4>Watch for</h4><ul><li><b>Rounding by the first digit only (486 to 400):</b> “Look at the line. Is 486 past halfway?”</li><li><b>Changing 22 to 0:</b> “22 is close to 20. Keep the tens.”</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>A gives the close number for the first number, B for the second, both say the estimate; swap.</p>
-<h4>Watch for</h4><ul><li><b>93 to 90 in 307 − 93, then 300 − 90:</b> fine. “Both are good estimates. Which is easier?”</li><li><b>Bus problem: “Yes, 60 fits”:</b> “The estimate is right at the limit. Work it out exactly.”</li></ul>
+<h4>Watch for</h4><ul><li><b>38 to 0 in 604 + 38:</b> “38 is close to 40. Keep the tens.”</li><li><b>Bus problem: “Yes, 60 fits”:</b> “The estimate is right at the limit. Work it out exactly.”</li></ul>
 <h4>If stuck</h4><p>Draw a number line for each number with the hundreds at the ends and the halfway mark in red.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep number lines on the tables. Exact calculations have grid paper.</p>
 <h4>Skip if overloaded</h4><p>Protect: find the close hundred, estimate, compare. Leave the ★★★ juice and money problems until estimates are secure.</p>""",
@@ -126,16 +126,16 @@ L["learn_guide"] = _gd(point="An estimate is a close, easy answer. Use it to che
                        student="“___ is close to ___, so the answer is about ___.” Choral, partner, alone.",
                        tier2="Model before procedure: put the number on a line between two hundreds and point to the halfway mark.")
 for p, g in zip(L["prereq"], [
-    _gd(point="Add hundreds.", say="“3 hundreds and 5 hundreds.”",
+    _gd(point="3 hundreds and 5 hundreds are 8 hundreds, because hundreds add like ones: 800.", say="“3 hundreds and 5 hundreds.”",
         ell="Frame: “3 hundreds and 5 hundreds is ___ hundreds.”",
         tier2="Hundred flats.",
         watch="Writing 8. Response: “8 hundreds is 800.”"),
-    _gd(point="Which hundred is a number closer to?", say="“599 is 1 away from 600.”",
+    _gd(point="599 is only 1 away from 600 but 99 away from 500, so it is closer to 600.", say="“599 is 1 away from 600.”",
         ell="Frame: “599 is closer to ___.”",
         tier2="A number line from 500 to 600.",
         watch="Choosing 500 (first digit is 5). Response: “Look at the line. Where is 599?”",
         stuck="Gate: if this is not secure, practice on number lines before the lesson."),
-    _gd(point="Subtract hundreds.", say="“7 hundreds take away 2 hundreds.”",
+    _gd(point="7 hundreds take away 2 hundreds leaves 5 hundreds, because hundreds subtract like ones: 500.", say="“7 hundreds take away 2 hundreds.”",
         ell="Frame: “7 hundreds take away 2 hundreds is ___ hundreds.”",
         tier2="Hundred flats.",
         watch="Writing 900 (adding). Response: “Take away. Start at 7 hundreds.”"),
@@ -228,12 +228,12 @@ for p, g in zip(L["youdo"], [
         reveals="Chooses a sensible estimate. Skip if overloaded."),
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [
-    _gd(point="Estimate a subtraction.",
+    _gd(point="Close hundreds are easy to subtract, so 800 − 300 = 500 tells us about how big 806 − 291 is.",
         ell="Read the task aloud once.",
         tier2="Number lines on the desk; no adult prompting.",
         watch="800 − 200 = 600 (291 to 200). Note it for tomorrow.",
         reveals="Finds the close hundreds."),
-    _gd(point="Estimate, then the exact answer.",
+    _gd(point="The estimate (500 + 40) shows about how big the answer is, so we can see if the exact answer 531 is sensible.",
         ell="Read the task aloud once.",
         tier2="No adult prompting.",
         watch="Estimate 500 (39 to 0). Note who drops the 2-digit number.",
@@ -313,9 +313,118 @@ _up(L, {
               dict(intro="In this problem we check Yousef's answer.", tools=[COL("+", 195, 412)]),
               dict(intro="In this problem juice is poured out of a jug.", tools=[{"k": "jug", "value": 318}, COL("-", 813, 495)]),
               dict(intro="In this problem Sara wants to buy 2 things.", tools=[{"k": "coins", "bills": [100, 100], "price": "213 dirhams", "grade": "G2"}, COL("+", 135, 78)])],
-    "exit": [dict(intro="In this problem we estimate 806 − 291.", steps=["806 is close to 800.", "291 is close to 300.", "800 − 300 = 500."]),
-             dict(intro="In this problem we estimate, then work out 492 + 39.", steps=["Estimate: 500 + 40 = 540.", "Exact: 531.", "531 is close to 540."])],
+    "exit": [dict(intro="In this problem we estimate 806 − 291.", steps=["806 is close to 800.", "291 is close to 300.", "800 − 300 = 500."], tools=[NL(800, 900, 806), NL(200, 300, 291)]),
+             dict(intro="In this problem we estimate, then work out 492 + 39.", steps=["Estimate: 500 + 40 = 540.", "Exact: 531.", "531 is close to 540."], tools=[NL(400, 500, 492), COL("+", 492, 39)])],
 }, WARM4, "In this lesson we will estimate. We change numbers to close tens or hundreds. Then we check if an answer is sensible.",
    "Count on from 8 with fingers; jump to 70, then to 100 on a number line; build each number with base 10; count in 5s on the hundred square.",
    learn=dict(intro="In this part we learn 3 words: estimate, closer to, about.",
               point="An estimate uses close, easy numbers. It is not exact, but it shows about how big the answer is, so we can spot an answer that is far away."))
+
+# ---------------------------------------------------------------- qw3 (27 Nov): page cap without dropping problems from paper
+# The renderer left 4 problems on the slides only (We Do 3 and 4, You Do 3 and 6: the Extra Practice PDF was full).
+# Taken out instead: We Do 307 − 93 (the same estimate-only type as We Do 604 + 38), You Do ★ 412 + 279 (the same type
+# as 195 + 308 and 705 − 194) and You Do ★★ school trip 511 − 97 (the same skill as 705 − 194), and the
+# ★★ Yousef check (the same type as I Do Tiny). The bus problem's exact
+# sum (32 + 31) is a box, no grid.
+L["wedo"][3].update(multistep=False, work=ES("+") + eqn("Exact: 32 + 31 = {S}") + frame(pick("Yes", "No")))
+L["youdo"].pop(5)   # Yousef 195 + 412 = 5107: the same "is it sensible?" type as I Do Tiny 547 − 22
+L["youdo"].pop(4)
+L["youdo"].pop(1)
+L["wedo"].pop(1)
+
+# ---------------------------------------------------------------- 26 Nov: support card on every problem + warm-up guides
+from lessons import _gd as _gd0
+
+
+def _S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _add_support(L, sup):
+    for sec, lst in sup.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, s in zip(L[sec], lst):
+            p["guide"] = p["guide"] + _gd0(support=s)
+
+
+def _near(n, lo, hi, step=10):
+    return _S([f"Make {n} with base 10.", f"Put it on a floor number line from {lo} to {hi}.", f"Stand on {n}. Walk to {lo} and to {hi}: which walk is shorter?"],
+              [f"Draw a line from {lo} to {hi}. Mark the halfway point {(lo + hi) // 2} in red.", f"Mark {n}.", "Past halfway: the bigger one. Before: the smaller one."],
+              f"“Which is {n} closer to: {lo} or {hi}?”", [NL(lo, hi, n)])
+
+
+PV = lambda n: {"k": "pvchart", "cols": ["H", "T", "O"], "digits": n}
+_add_support(L, {
+    "prereq": [
+        _S(["Put out 3 hundreds flats.", "Add 5 more flats.", "Count the flats: 8 hundreds. 800."], ["Draw a number line 0 to 1,000 in hundreds.", "Start at 300. Jump 500: 800."],
+           "“3 hundreds and 5 hundreds make 8 hundreds.”", [PV(300), {"k": "numberline", "from": 0, "to": 1000, "step": 100, "labels": "all", "jumps": [[300, 800, "+500"]]}]),
+        _near(599, 500, 600),
+        _S(["Put out 7 hundreds flats.", "Take away 2 flats.", "Count: 5 hundreds. 500."], ["Draw a number line 0 to 1,000.", "Start at 700. Jump back 200: 500."],
+           "“7 hundreds take away 2 hundreds is 5 hundreds.”", [PV(700), {"k": "numberline", "from": 0, "to": 1000, "step": 100, "labels": "all", "jumps": [[700, 500, "−200"]]}]),
+    ],
+    "ido": [
+        _S(["Make 119 and 486 with base 10.", "119 is 1 flat and a bit: about 1 flat (100).", "486 is nearly 5 flats (500).", "Count the flats: 6. About 600."],
+           ["Draw 2 lines: 100 to 200 and 400 to 500.", "Mark 119 and 486 and the red halfway marks.", "100 + 500 = 600."],
+           "“Use the closer hundreds. 100 + 500 is easy.”", [NL(100, 200, 119), NL(400, 500, 486), COL("+", 119, 486)]),
+        _S(["Make 547 with base 10.", "Take away 2 tens and 2 ones.", "Still about 5 flats: about 530, not 327."], ["Draw a line 300 to 600.", "Mark 530 (estimate) and 327 (Tiny).", "They are far apart: not sensible."],
+           "“Taking away 22 is a small change. The answer stays near 550.”", [{"k": "numberline", "from": 300, "to": 600, "step": 10, "labels": [300, 400, 500, 600], "marks": [327, 525, 530]}, COL("-", 547, 22)]),
+    ],
+    "wedo": [
+        _S(["Make 604 with base 10: 6 flats, 4 ones.", "Make 38: 3 rods, 8 ones: nearly 4 rods.", "6 flats and 4 rods: about 640."],
+           ["Draw a line 30 to 40. Mark 38 and the halfway 35.", "38 is closer to 40.", "600 + 40 = 640."], "“604 is nearly 600. 38 is nearly 40.”", [NL(600, 700, 604), NL(30, 40, 38)]),
+        _S(["Make 296: nearly 3 flats.", "Make 48: nearly 5 rods.", "About 350.", "Now add exactly with base 10: 344."],
+           ["Draw lines 200 to 300 and 40 to 50.", "Mark 296 and 48.", "300 + 50 = 350. Compare with 344."], "“Estimate first. Then check the exact answer is close.”",
+           [NL(200, 300, 296), NL(40, 50, 48), COL("+", 296, 48)]),
+        _S(["Make towers: 32 cubes and 31 cubes.", "Put them next to a tower of 60.", "32 + 31 is taller than 60: 63."],
+           ["Draw a bar of 60 seats.", "Draw a bar of 32 + 31 under it.", "It is 3 longer: no."], "“The estimate is 60, right at the limit. Work it out exactly.”",
+           [{"k": "barmodel", "mode": "compare", "bars": [{"label": "children", "value": 63}, {"label": "seats", "value": 60}], "diff": "?", "answer": 3}, COL("+", 32, 31)]),
+    ],
+    "youdo": [
+        _S(["Make 195: nearly 2 flats.", "Make 308: just over 3 flats.", "2 flats + 3 flats = 5 flats: about 500."],
+           ["Draw lines 100 to 200 and 300 to 400.", "Mark 195 and 308 and the halfway marks.", "200 + 300 = 500."], "“195 is nearly 200. 308 is nearly 300.”",
+           [NL(100, 200, 195), NL(300, 400, 308)]),
+        _S(["Put each number on a floor number line between its hundreds.", "Find the halfway: 450, 250, 650.", "Past halfway: the bigger hundred."],
+           ["Draw 3 lines: 400 to 500, 200 to 300, 600 to 700.", "Mark 486, 219, 651 and the halfway marks."], "“Is it past halfway?”",
+           [NL(400, 500, 486), NL(200, 300, 219), NL(600, 700, 651)]),
+        _S(["Make 705: 7 flats, 5 ones.", "194 is nearly 2 flats: take away 2 flats. About 500.", "Now take away 194 exactly: exchange a flat for 10 rods. 511."],
+           ["Draw lines 700 to 800 and 100 to 200.", "Mark 705 and 194.", "700 − 200 = 500. 511 is close."], "“Estimate first. Is 511 close to 500?”",
+           [NL(700, 800, 705), NL(100, 200, 194), COL("-", 705, 194)]),
+        _S(["Fill a jug to 813 ml (or make 813 with base 10).", "Pour out about 500: about 300 left.", "Too close to 300 to be sure: subtract exactly, 318."],
+           ["Draw a bar: 813 split into 495 and ?.", "Estimate 800 − 500 = 300.", "Exact: 318. 318 is more than 300: yes."], "“Close to the limit? Work it out exactly.”",
+           [{"k": "jug", "value": 813, "max": 1000, "step": 100}, {"k": "barmodel", "mode": "partwhole", "whole": 813, "parts": [495, "?"], "unit": "ml", "answer": 318}, COL("-", 813, 495)]),
+        _S(["Use play notes: 2 notes of 100 dh (200 dh).", "Price tags: 135 dh and 78 dh: about 140 + 80 = 220.", "220 is more than 200: not enough."],
+           ["Draw a bar of 200 dh.", "Draw 135 + 78 under it.", "It is longer: no."], "“Close tens give a better estimate here.”",
+           [{"k": "coins", "bills": [100, 100], "price": "213 dirhams", "grade": "G2"}, COL("+", 135, 78)]),
+    ],
+    "exit": [
+        _S(["Make 806 and 291 with base 10.", "806 is about 8 flats. 291 is about 3 flats.", "8 − 3 = 5 flats: about 500."], ["Draw lines 800 to 900 and 200 to 300.", "Mark 806 and 291.", "800 − 300 = 500."],
+           "“806 is nearly 800. 291 is nearly 300.”", [NL(800, 900, 806), NL(200, 300, 291)]),
+        _S(["Make 492: nearly 5 flats.", "Make 39: nearly 4 rods.", "About 540. Add exactly: 531."], ["Draw lines 400 to 500 and 30 to 40.", "Mark 492 and 39.", "500 + 40 = 540."],
+           "“Estimate, then check: 531 is close to 540.”", [NL(400, 500, 492), NL(30, 40, 39), COL("+", 492, 39)]),
+    ],
+})
+
+L["warm4_guides"] = [
+    _gd0(intro="Box 1: we add 8 and 7.", steps=["Start at 8.", "Add 2 to make 10.", "5 more: 15."], point="Making 10 first is easier: 8 + 2 = 10, then 10 + 5 = 15.",
+         ell="Frame: “8 + 7 = ___.”", tier2="Use a double ten frame.", watch="Writing 14. Response: “Count on 7 from 8.”",
+         tools=[{"k": "tenframe", "count": 8, "count2": 7, "frames": 2}],
+         support=_S(["Put 8 counters in a ten frame.", "Add 7: 2 fill the frame, 5 go in the next.", "10 and 5: 15."], ["Number line 0 to 20: jump 8 to 10, then 10 to 15."],
+                    "“Make 10 first.”", [{"k": "tenframe", "count": 8, "count2": 7, "frames": 2}])),
+    _gd0(intro="Box 2: we find the missing part of 100.", steps=["Start at 64.", "Jump to 70: 6.", "Jump to 100: 30.", "6 + 30 = 36."], point="64 and the missing part make 100, so we count on from 64 to 100.",
+         ell="Frame: “64 and ___ make 100.”", tier2="Use a hundred square.", watch="Writing 46. Response: “Count on from 64 to 100.”",
+         tools=[{"k": "numberline", "from": 60, "to": 100, "step": 5, "labels": "all", "jumps": [[64, 70, "+6"], [70, 100, "+30"]]}],
+         support=_S(["Make 64 with 6 rods and 4 cubes.", "Add cubes to make 70: 6.", "Add rods to make 100: 3 rods.", "Added: 36."], ["Hundred square: start on 64, count on to 100."],
+                    "“How much more to make 100?”", [{"k": "hundred", "shade": [64]}])),
+    _gd0(intro="Box 3: we order 3 numbers.", steps=["All have 3 hundreds or 2 hundreds: 235 is smallest.", "325 and 352: look at the tens.", "2 tens &lt; 5 tens: 325 next."], point="We compare the biggest place first: hundreds, then tens.",
+         ell="Frame: “___ is the smallest.”", tier2="Build each with base 10.", watch="Ordering by the last digit. Response: “Look at the hundreds first.”",
+         tools=[{"k": "pvchart", "cols": ["H", "T", "O"], "digits": 235}, {"k": "pvchart", "cols": ["H", "T", "O"], "digits": 325}, {"k": "pvchart", "cols": ["H", "T", "O"], "digits": 352}],
+         support=_S(["Build 325, 352 and 235 with base 10.", "Count the flats: 235 has the fewest.", "Same flats? Count the rods."], ["Draw a number line 200 to 400.", "Mark the 3 numbers. Read left to right."],
+                    "“Hundreds first, then tens.”", [{"k": "numberline", "from": 200, "to": 400, "step": 10, "labels": [200, 250, 300, 350, 400], "marks": [235, 325, 352]}])),
+    _gd0(intro="Box 4: we count in 5s.", steps=["35, 40, 45.", "5 more: 50."], point="Each number is 5 more than the one before.", ell="Frame: “After 45 comes ___.”",
+         tier2="Use a hundred square with the 5s shaded.", watch="Writing 46. Response: “Count in 5s, not 1s.”",
+         tools=[{"k": "hundred", "multiples": 5, "window": [31, 60]}],
+         support=_S(["Count 5 cubes at a time onto towers: 35, 40, 45, 50."], ["Number line 30 to 60: jump 5 each time."], "“Add 5 each time.”",
+                    [{"k": "numberline", "from": 30, "to": 60, "step": 5, "labels": "all", "jumps": [[35, 40, "+5"], [40, 45, "+5"], [45, 50, "+5"]]}])),
+]

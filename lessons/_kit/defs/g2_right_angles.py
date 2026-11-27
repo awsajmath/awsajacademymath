@@ -23,8 +23,8 @@ WARM4 = [
     calc("6 × 5 =", "30", "Multiply", "fluency"),
     Wm(f'The arrow makes a quarter turn clockwise. Which way does it face now?{vis(compass(None, ghost="N", turn=1, r=70))}{choices(["N", "E", "S", "W"])}',
        "E", "The arrow faces N. It makes a quarter turn clockwise. Which way does it face now?", "Turns", "last week"),
-    calc("54 − 27 =", "27", "Subtract", "last month"),
-    calc("36 + 47 =", "83", "Add", "last term"),
+    calc("54 − 23 =", "31", "Subtract", "last month"),
+    calc("36 + 42 =", "78", "Add", "last term"),
 ]
 
 L = dict(
@@ -68,7 +68,7 @@ L = dict(
              work=tf_rows("A right angle is a quarter turn.", "A half turn is 2 right angles.", "A turned right angle is not a right angle."),
              a="True. True. False (it is still a right angle)."),
         dict(stars=3, prompt="Draw a shape with exactly 2 right angles.", svg=blank_grid(10, 6, cell=34, scale=None), a="Any, e.g. a house shape or a trapezoid with 2 square corners."),
-        dict(stars=3, work=True, multistep=True,
+        dict(stars=3, work=fr("{B} right angles"), multistep=True,
              prompt="Sam makes a quarter turn. Then Sam makes a half turn. How many right angles did Sam turn?",
              a="A quarter turn is 1 right angle. A half turn is 2. 1 + 2 = 3 right angles."),
     ],
@@ -173,3 +173,88 @@ attach(L, {
 })
 big_boxes(L)
 finish(L)
+
+# ---------- qw3 (27 Nov): visual / concrete support card on every problem, warm-up guides, tools preloaded ----------
+from lessons import _gd as _g0  # noqa: E402
+
+
+def _S(c, v, s, *t, i=None):
+    d = dict(concrete=c, visual=v, say=s, tools=list(t))
+    if i: d["ideas"] = i
+    return d
+
+
+def _sup(L, sups):
+    for sec, lst in sups.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, s in zip(L[sec], lst):
+            kw = getattr(p.get("guide"), "kw", None)
+            if kw is not None:
+                kw = dict(kw); kw.setdefault("tools", s["tools"])
+                p["guide"] = _g0(**{**kw, "support": s})
+            else:
+                p["guide"] = p.get("guide", "") + _g0(support=s)
+
+
+def _chk(deg, turned=False):
+    """support card: test one angle with a paper right-angle checker"""
+    fit = deg == 90
+    return _S(["Fold a paper circle in half, then in half again: a right-angle checker.", "Put its corner on the angle's corner. Line up 1 side.",
+               "Does the other side fit exactly?" + (" Yes: a right angle." if fit else (" No: there is a gap, so it is smaller." if deg < 90 else " No: the side goes past, so it is bigger."))],
+              ["Trace the checker's corner on the picture.", "Draw the square symbol if it fits."],
+              "“A right angle is a quarter turn." + (" Turning the page does not change the turn.”" if turned else "”"), AN(deg), {"k": "angle", "deg": 90, "hideDeg": True, "label": "Right angle (checker)"})
+
+
+def _turns(q, total):
+    return _S([f"Stand up. Face the board. Make {q}.", "Count the quarter turns on your fingers."], ["Draw a circle split in 4 quarters.", "Shade 1 quarter for each quarter turn."],
+              f"“Each quarter turn is 1 right angle. {total}.”", TU(q if isinstance(q, int) else "quarter"), {"k": "fractionbar", "den": 4, "shaded": q if isinstance(q, int) else 1, "bars": 1})
+
+
+def _shape(name, tool, n):
+    return _S([f"Hold a card {name}.", "Test each corner with the right-angle checker.", f"Put a sticker on each corner that fits: {n}."],
+              ["Draw the shape. Mark each square corner with the square symbol.", "Count the symbols."], f"“A square corner is a right angle. This {name} has {n}.”", SH(tool))
+
+
+_sup(L, {
+    "prereq": [_S(["Stand up. Make 4 quarter turns.", "You face the start again."], ["Draw a circle in 4 quarters. Shade all 4."], "“4 quarter turns go all the way round: a full turn.”", TU(4), {"k": "fractionbar", "den": 4, "shaded": 4, "bars": 1}),
+               _S(["Hold a book. Touch each corner.", "Count: 4."], ["Draw the rectangle. Dot each corner. Number them."], "“A rectangle has 4 corners.”", SH("rectangle")),
+               _S(["Stand up. Make 2 quarter turns.", "You face the back."], ["Draw a circle in 4 quarters. Shade 2."], "“2 quarter turns make a half turn.”", TU(2), {"k": "fractionbar", "den": 4, "shaded": 2, "bars": 1})],
+    "ido": [_chk(90, True),
+            _S(["Stand up. Make a quarter turn: 1 right angle.", "Make 4 quarter turns: a full turn. Count: 4 right angles."], ["Draw a circle in 4 quarters. Each quarter is 1 right angle."],
+               "“1 quarter turn is 1 right angle. A full turn is 4.”", TU(4), {"k": "fractionbar", "den": 4, "shaded": 4, "bars": 1}),
+            _shape("rectangle", "rectangle", 4)],
+    "wedo": [_S(["Test A, B, C and D with the checker.", "Turn the page for C: it still fits."], ["Mark the square symbol on each angle that fits."], "“A right angle stays a right angle when it is turned.”",
+                AN(90), AN(60), AN(125)),
+             _shape("house shape", "pentagon", 2), _chk(90, True)],
+    "youdo": [_chk(90), _chk(50),
+              _S(["Test each angle with the checker.", "Turn the page for the turned ones."], ["Mark the square symbol on each angle that fits."], "“Check with the checker, not by looking.”", AN(90), AN(130), AN(35)),
+              _shape("square", "square", 4), _shape("triangle", "right triangle", 1),
+              _S(["Make each turn with your body: quarter, half.", "Hold the checker. Turn it: does it still fit?"], ["Draw a circle in quarters. Shade 1, then 2."], "“A turned right angle is still a right angle.”",
+                 TU("half"), {"k": "fractionbar", "den": 4, "shaded": 2, "bars": 1}),
+              _S(["Make a shape with straws on a grid mat.", "Make 2 square corners at the bottom. Join the top with 2 slanted straws.", "Test each corner with the checker."],
+                 ["Draw along the grid lines for the square corners.", "Mark the 2 square symbols."], "“Grid lines meet in square corners.”", {"k": "geoboard"}, {"k": "grid", "cols": 10, "rows": 6}),
+              _turns(3, "1 + 2 = 3 right angles")],
+    "exit": [_S(["Stand up. Make a quarter turn, then 4 quarter turns.", "Count the right angles."], ["Draw a circle in 4 quarters."], "“Quarter turn: 1 right angle. Full turn: 4.”",
+                TU(4), {"k": "fractionbar", "den": 4, "shaded": 4, "bars": 1}),
+             _chk(90, True)],
+})
+
+L["warm4_guides"] = [
+    gd(intro="We multiply by 5.", steps=["6 × 5 is 6 groups of 5.", "Count in 5s 6 times: 5, 10 ... 30.", "Write 30."],
+       point="Multiplying counts equal groups: 6 fives make 30.", ell="Frame: “6 groups of 5 is ___.”", tier2="Count in 5s on hands.",
+       watch="Writing 11 (added). Response: “× means groups.”", tools=[{"k": "array", "rows": 6, "cols": 5, "showTotal": True}],
+       support=_S(["Make 6 towers of 5 cubes.", "Count in 5s."], ["Draw 6 rows of 5 dots.", "Count in 5s."], "“6 groups of 5 is 30.”", {"k": "equalgroups", "groups": 6, "each": 5, "total": 30})),
+    gd(intro="We make a quarter turn.", steps=["The arrow faces N.", "Turn a quarter clockwise, the way clock hands go.", "It faces E."],
+       point="A quarter turn is 1 of 4 equal turns round a full circle.", ell="Frame: “It faces ___.”", tier2="Stand and turn your body.",
+       watch="Choosing W (turned the other way). Response: “Clockwise: the way the clock hands go.”", tools=[{"k": "turns", "start": "up", "turn": "quarter", "dir": "clockwise", "around": ["N", "E", "S", "W"]}],
+       support=_S(["Stand up facing N (the board).", "Make a quarter turn clockwise. What do you face?"], ["Draw a circle with N, E, S, W. Draw the quarter turn arrow."], "“A quarter turn clockwise from N faces E.”",
+                  {"k": "turns", "start": "up", "turn": "quarter", "dir": "clockwise", "around": ["N", "E", "S", "W"], "end": True})),
+    gd(intro="We subtract 23 from 54.", steps=["Ones: 4 − 3 = 1.", "Tens: 5 − 2 = 3.", "Write 31."],
+       point="We take ones from ones and tens from tens because they are different sizes.", ell="Frame: “54 take away 23 is ___.”", tier2="Build 54 with rods and cubes.",
+       watch="Writing 77 (added). Response: “Take away.”", tools=[{"k": "column", "op": "-", "a": 54, "b": 23}],
+       support=_S(["Build 54: 5 rods, 4 cubes.", "Take away 2 rods and 3 cubes."], ["Draw 5 sticks and 4 dots. Cross out 2 sticks and 3 dots."], "“Ones from ones, tens from tens.”", {"k": "bundles", "tens": 5, "ones": 4})),
+    gd(intro="We add 36 and 42.", steps=["Ones: 6 + 2 = 8.", "Tens: 3 + 4 = 7.", "Write 78."],
+       point="We add ones to ones and tens to tens because they are different sizes.", ell="Frame: “36 and 42 is ___.”", tier2="Build both with rods and cubes.",
+       watch="Writing 87 (swapped). Response: “Tens on the left.”", tools=[{"k": "column", "op": "+", "a": 36, "b": 42}],
+       support=_S(["Build 36 and 42.", "Push the cubes together, then the rods."], ["Draw sticks and dots for both. Count."], "“7 tens and 8 ones is 78.”", {"k": "bundles", "tens": 7, "ones": 8})),
+]

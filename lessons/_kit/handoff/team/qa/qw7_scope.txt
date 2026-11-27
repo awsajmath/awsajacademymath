@@ -1,0 +1,240 @@
+# qw7 scope (27 Nov): PK, K, G4, G5. id <tab> def file <tab> mode <tab> why
+# mode full = not reviewed in any qa log: full QA3 review + 26 Nov additions; additions-only = already reviewed before 26 Nov (qa1/qa2) or listed in r7_fail_ids.txt (r7 owns layout): the 26 Nov additions (support cards, warm4_guides, tools pre-loaded, practice level) plus any content error seen, no layout work
+G4_Calculate_a_fraction_of_a_quantity	g4_calculate_a_fraction_of_a_quantity.py	full	no-warm4_guides nosupport=20/20 html-gsupport=0
+G4_Multiply_a_mixed_number_by_an_integer	g4_multiply_a_mixed_number_by_an_integer.py	full	no-warm4_guides nosupport=20/20 html-gsupport=0
+G4_Multiply_a_non_unit_fraction_by_an_integer	g4_multiply_a_non_unit_fraction_by_an_integer.py	full	no-warm4_guides nosupport=20/20 html-gsupport=0
+G5_Factors	g5_factors.py	full	no-warm4_guides nosupport=20/20 html-gsupport=0
+PK_1_less	pk_1_less.py	full	no-warm4_guides nosupport=13/13 html-gsupport=0
+PK_Describe_position	pk_describe_position.py	full	no-warm4_guides nosupport=13/13 html-gsupport=0
+PK_Find_4_and_5	pk_find_4_and_5.py	full	no-warm4_guides nosupport=13/13 html-gsupport=0
+PK_Represent_4_and_5	pk_represent_4_and_5.py	full	no-warm4_guides nosupport=13/13 html-gsupport=0
+PK_Shapes_in_the_environment	pk_shapes_in_the_environment.py	full	no-warm4_guides nosupport=13/13 html-gsupport=0
+G4_3D_shapes	g4_3d_shapes.py	r7-additions-only	no-warm4_guides nosupport=20/20 html-gsupport=0
+G4_Add_decimals_with_the_same_number_of_decimal_places	g4_add_decimals_with_the_same_number_of_decimal_places.py	r7-additions-only	no-warm4_guides nosupport=20/20 html-gsupport=0
+G4_Add_fractions_within_1	g4_add_fractions_within_1.py	r7-additions-only	no-warm4_guides nosupport=20/20 html-gsupport=0
+G4_Add_tenths_and_hundredths	g4_add_tenths_and_hundredths.py	additions-only	no-warm4_guides nosupport=20/20 html-gsupport=0 logged-before-26nov
+G4_Add_to_a_mixed_number	g4_add_to_a_mixed_number.py	r7-additions-only	no-warm4_guides nosupport=20/20 html-gsupport=0
+G4_Add_two_mixed_numbers	g4_add_two_mixed_numbers.py	r7-additions-only	no-warm4_guides nosupport=20/20 html-gsupport=0
+G4_Angles_are_additive	g4_angles_are_additive.py	additions-only	no-warm4_guides nosupport=20/20 html-gsupport=0 logged-before-26nov
+G4_Area_of_compound_shapes	g4_area_of_compound_shapes.py	r7-additions-only	no-warm4_guides nosupport=20/20 html-gsupport=0
+G4_Common_multiples	g4_common_multiples.py	r7-additions-only	no-warm4_guides nosupport=20/20 html-gsupport=0
+G4_Convert_between_metric_and_imperial_units	g4_convert_between_metric_and_imperial_units.py	r7-additions-only	no-warm4_guides nosupport=20/20 html-gsupport=0
+G4_Convert_mixed_numbers_to_improper_fractions	g4_convert_mixed_to_improper.py	r7-additions-only	no-warm4_guides nosupport=20/20 html-gsupport=0
+G4_Convert_units_of_length	g4_convert_units_of_length.py	r7-additions-only	no-warm4_guides nosupport=20/20 html-gsupport=0
+G4_Customary_capacity	g4_customary_capacity.py	additions-only	no-warm4_guides nosupport=20/20 html-gsupport=0 logged-before-26nov
+G4_Customary_length_and_weight	g4_customary_length_and_weight.py	r7-additions-only	no-warm4_guides nosupport=21/21 html-gsupport=0 logged-before-26nov
+G4_Divide_and_interpret_the_remainder	g4_divide_interpret_remainder.py	r7-additions-only	no-warm4_guides nosupport=20/20 html-gsupport=0
+G4_Divide_by_10_100_and_1000	g4_divide_by_10_100_and_1000.py	r7-additions-only	no-warm4_guides nosupport=19/19 html-gsupport=0
+G4_Equivalent_fractions_and_decimals_tenths	g4_equivalent_fractions_and_decimals_tenths.py	r7-additions-only	no-warm4_guides nosupport=16/16 html-gsupport=0
+G4_Equivalent_fractions_decimals_and_percentages	g4_equivalent_fractions_decimals_and_percentages.py	r7-additions-only	no-warm4_guides nosupport=17/17 html-gsupport=0
+G4_Equivalent_to_a_non_unit_fraction	g4_equivalent_non_unit_fraction.py	r7-additions-only	no-warm4_guides nosupport=20/20 html-gsupport=0
+G4_Estimate_capacity	g4_estimate_capacity.py	r7-additions-only	no-warm4_guides nosupport=18/18 html-gsupport=0
+G4_Find_missing_numbers	g4_find_missing_numbers.py	r7-additions-only	no-warm4_guides nosupport=20/20 html-gsupport=0
+G4_Find_the_whole	g4_find_the_whole.py	r7-additions-only	no-warm4_guides nosupport=19/19 html-gsupport=0
+G4_Fraction_of_an_amount	g4_fraction_of_an_amount.py	r7-additions-only	no-warm4_guides nosupport=19/19 html-gsupport=0
+G4_Inverse_operations_add_sub	g4_inverse_operations_add_sub.py	r7-additions-only	no-warm4_guides nosupport=20/20 html-gsupport=0
+G4_Kilograms_and_kilometres	g4_kilograms_and_kilometres.py	r7-additions-only	no-warm4_guides nosupport=20/20 html-gsupport=0
+G4_Line_plots_with_fractions	g4_line_plots_with_fractions.py	additions-only	no-warm4_guides nosupport=21/21 html-gsupport=0 logged-before-26nov
+G4_Measure_angles_up_to_180	g4_measure_angles_up_to_180.py	r7-additions-only	no-warm4_guides nosupport=20/20 html-gsupport=0
+G4_Measurement_word_problems	g4_measurement_word_problems.py	additions-only	no-warm4_guides nosupport=21/21 html-gsupport=0 logged-before-26nov
+G4_Mental_strategies	g4_mental_strategies.py	r7-additions-only	no-warm4_guides nosupport=20/20 html-gsupport=0
+G4_Multiples	lessons.py (locked)	additions-only	no-warm4_guides nosupport=19/19 html-gsupport=0 logged-before-26nov
+G4_Multiplicative_comparison_times_as_many	g4_multiplicative_comparison_times_as_many.py	r7-additions-only	no-warm4_guides nosupport=20/20 html-gsupport=0
+G4_Multiplicative_comparison_word_problems	g4_multiplicative_comparison_word_problems.py	r7-additions-only	no-warm4_guides nosupport=20/20 html-gsupport=0
+G4_Multiply_2digit_by_2digit	g4_multiply_2digit_by_2digit.py	r7-additions-only	no-warm4_guides nosupport=17/17 html-gsupport=0
+G4_Multiply_a_unit_fraction_by_an_integer	g4_multiply_a_unit_fraction_by_an_integer.py	r7-additions-only	no-warm4_guides nosupport=19/19 html-gsupport=0
+G4_Multiply_divide_multiples_of_10_basic_facts	g4_multiply_divide_multiples_of_10.py	additions-only	no-warm4_guides nosupport=20/20 html-gsupport=0 logged-before-26nov
+G4_Numbers_to_100000	g4_numbers_to_100000.py	r7-additions-only	no-warm4_guides nosupport=19/19 html-gsupport=0
+G4_Perimeter_of_rectilinear_shapes	g4_perimeter_of_rectilinear_shapes.py	r7-additions-only	no-warm4_guides nosupport=20/20 html-gsupport=0
+G4_Place_value_10_times_and_one_tenth	g4_place_value_10_times_one_tenth.py	additions-only	no-warm4_guides nosupport=22/22 html-gsupport=0 logged-before-26nov
+G4_Points_lines_line_segments_and_rays	g4_points_lines_segments_rays.py	r7-additions-only	no-warm4_guides nosupport=20/20 html-gsupport=0 logged-before-26nov
+G4_Problem_solving_with_coordinates	g4_problem_solving_with_coordinates.py	r7-additions-only	no-warm4_guides nosupport=20/20 html-gsupport=0
+G4_Read_and_write_numbers_to_1000000	g4_read_and_write_numbers_to_1000000.py	r7-additions-only	no-warm4_guides nosupport=19/19 html-gsupport=0
+G4_Regular_and_irregular_polygons	g4_regular_and_irregular_polygons.py	r7-additions-only	no-warm4_guides nosupport=20/20 html-gsupport=0
+G4_Round_to_check_answers	g4_round_to_check_answers.py	r7-additions-only	no-warm4_guides nosupport=20/20 html-gsupport=0
+G4_Round_within_100000	g4_round_within_100000.py	r7-additions-only	no-warm4_guides nosupport=17/17 html-gsupport=0
+G4_Solve_problems_mult_and_div	g4_solve_problems_mult_div.py	r7-additions-only	no-warm4_guides nosupport=20/20 html-gsupport=0
+G4_Subtract_decimals_with_different_numbers_of_decimal_places	g4_subtract_decimals_with_different_numbers_of_decimal_places.py	r7-additions-only	no-warm4_guides nosupport=20/20 html-gsupport=0
+G4_Subtract_from_a_mixed_number	g4_subtract_from_a_mixed_number.py	r7-additions-only	no-warm4_guides nosupport=20/20 html-gsupport=0
+G4_Subtract_from_a_mixed_number_breaking_the_whole	g4_subtract_from_a_mixed_number_breaking_the_whole.py	r7-additions-only	no-warm4_guides nosupport=20/20 html-gsupport=0
+G4_Subtract_two_mixed_numbers	g4_subtract_two_mixed_numbers.py	r7-additions-only	no-warm4_guides nosupport=20/20 html-gsupport=0
+G4_Thousandths_as_decimals	g4_thousandths_as_decimals.py	r7-additions-only	no-warm4_guides nosupport=19/19 html-gsupport=0
+G4_Thousandths_as_fractions	g4_thousandths_as_fractions.py	r7-additions-only	no-warm4_guides nosupport=20/20 html-gsupport=0
+G4_Thousandths_on_a_place_value_chart	g4_thousandths_on_a_place_value_chart.py	r7-additions-only	no-warm4_guides nosupport=19/19 html-gsupport=0
+G4_Translation	g4_translation.py	r7-additions-only	no-warm4_guides nosupport=20/20 html-gsupport=0
+G4_Understand_percentages	g4_understand_percentages.py	r7-additions-only	no-warm4_guides nosupport=19/19 html-gsupport=0
+G4_Use_known_facts_to_add_and_subtract_decimals_within_1	g4_use_known_facts_to_add_and_subtract_decimals_within_1.py	r7-additions-only	no-warm4_guides nosupport=20/20 html-gsupport=0
+G5_Add_and_subtract_any_two_fractions	g5_add_and_subtract_any_two_fractions.py	r7-additions-only	no-warm4_guides nosupport=20/20 html-gsupport=0
+G5_Add_and_subtract_decimals	g5_add_and_subtract_decimals.py	r7-additions-only	no-warm4_guides nosupport=17/17 html-gsupport=0
+G5_Add_and_subtract_simple_fractions	g5_add_and_subtract_simple_fractions.py	r7-additions-only	no-warm4_guides nosupport=20/20 html-gsupport=0
+G5_Add_mixed_numbers	g5_add_mixed_numbers.py	r7-additions-only	no-warm4_guides nosupport=20/20 html-gsupport=0
+G5_Angles_in_a_triangle	g5_angles_in_a_triangle.py	r7-additions-only	no-warm4_guides nosupport=20/20 html-gsupport=0
+G5_Area_of_a_triangle_counting_squares	g5_area_of_a_triangle_counting_squares.py	r7-additions-only	no-warm4_guides nosupport=20/20 html-gsupport=0
+G5_Area_rectangle_fractional_sides	g5_area_fractional_sides.py	r7-additions-only	no-warm4_guides nosupport=20/20 html-gsupport=0 logged-before-26nov
+G5_Calculate_angles	g5_calculate_angles.py	r7-additions-only	no-warm4_guides nosupport=20/20 html-gsupport=0
+G5_Calculate_with_metric_measures	g5_calculate_with_metric_measures.py	r7-additions-only	no-warm4_guides nosupport=19/19 html-gsupport=0
+G5_Classify_two_dimensional_figures_in_a_hierarchy	g5_classify_two_dimensional_figures.py	additions-only	no-warm4_guides nosupport=21/21 html-gsupport=0 logged-before-26nov
+G5_Compare_digit_values	g5_compare_digit_values.py	r7-additions-only	no-warm4_guides nosupport=22/22 html-gsupport=0 logged-before-26nov
+G5_Convert_customary_units_of_length	g5_convert_customary_length.py	additions-only	no-warm4_guides nosupport=22/22 html-gsupport=0 logged-before-26nov
+G5_Divide_decimals_by_integers	g5_divide_decimals_by_integers.py	r7-additions-only	no-warm4_guides nosupport=20/20 html-gsupport=0
+G5_Divide_whole_by_unit_fraction	g5_divide_whole_by_unit_fraction.py	r7-additions-only	no-warm4_guides nosupport=22/22 html-gsupport=0 logged-before-26nov
+G5_Find_pairs_of_values	g5_find_pairs_of_values.py	r7-additions-only	no-warm4_guides nosupport=18/18 html-gsupport=0
+G5_Form_equations	g5_form_equations.py	r7-additions-only	no-warm4_guides nosupport=20/20 html-gsupport=0
+G5_Form_expressions	g5_form_expressions.py	r7-additions-only	no-warm4_guides nosupport=19/19 html-gsupport=0
+G5_Form_ordered_pairs	g5_form_ordered_pairs.py	r7-additions-only	no-warm4_guides nosupport=18/18 html-gsupport=0
+G5_Fraction_line_plots	g5_fraction_line_plots.py	additions-only	no-warm4_guides nosupport=20/20 html-gsupport=0 logged-before-26nov
+G5_Fraction_of_an_amount	g5_fraction_of_an_amount.py	r7-additions-only	no-warm4_guides nosupport=20/20 html-gsupport=0
+G5_Generate_two_sequences	g5_generate_two_sequences.py	r7-additions-only	no-warm4_guides nosupport=20/20 html-gsupport=0
+G5_Introduction_to_the_ratio_symbol	g5_introduction_to_the_ratio_symbol.py	r7-additions-only	no-warm4_guides nosupport=19/19 html-gsupport=0
+G5_Mental_calculations_and_estimation	g5_mental_calculations_and_estimation.py	r7-additions-only	no-warm4_guides nosupport=20/20 html-gsupport=0
+G5_Metric_measures	g5_metric_measures.py	r7-additions-only	no-warm4_guides nosupport=19/19 html-gsupport=0
+G5_Miles_and_kilometres	g5_miles_and_kilometres.py	r7-additions-only	no-warm4_guides nosupport=20/20 html-gsupport=0
+G5_Mixed_questions_with_fractions	g5_mixed_questions_with_fractions.py	r7-additions-only	no-warm4_guides nosupport=19/19 html-gsupport=0
+G5_Multiplication_as_scaling	g5_multiplication_as_scaling.py	r7-additions-only	no-warm4_guides nosupport=21/21 html-gsupport=0 logged-before-26nov
+G5_Multiply_decimals_by_decimals	g5_multiply_decimals_by_decimals.py	r7-additions-only	no-warm4_guides nosupport=15/15 html-gsupport=0
+G5_Multiply_decimals_by_integers	g5_multiply_decimals_by_integers.py	r7-additions-only	no-warm4_guides nosupport=20/20 html-gsupport=0
+G5_Multiply_fractions_by_fractions	g5_multiply_fractions_by_fractions.py	r7-additions-only	no-warm4_guides nosupport=19/19 html-gsupport=0
+G5_Order_of_operations	g5_order_of_operations.py	r7-additions-only	no-warm4_guides nosupport=20/20 html-gsupport=0
+G5_Read_and_interpret_pie_charts	g5_read_and_interpret_pie_charts.py	r7-additions-only	no-warm4_guides nosupport=19/19 html-gsupport=0
+G5_Read_write_decimals_thousandths	g5_read_write_decimals_thousandths.py	r7-additions-only	no-warm4_guides nosupport=22/22 html-gsupport=0 logged-before-26nov
+G5_Solve_multi_step_problems	g5_solve_multi_step_problems.py	additions-only	no-warm4_guides nosupport=19/19 html-gsupport=0 logged-before-26nov
+G5_Subtract_mixed_numbers	g5_subtract_mixed_numbers.py	r7-additions-only	no-warm4_guides nosupport=20/20 html-gsupport=0
+G5_Volume_of_composite_solids	g5_volume_of_composite_solids.py	additions-only	no-warm4_guides nosupport=19/19 html-gsupport=0 logged-before-26nov
+K_20_30_40_and_50	k_20_30_40_and_50.py	r7-additions-only	no-warm4_guides nosupport=19/19 html-gsupport=0
+K_Add_subtract_within_5_column	k_add_subtract_within_5_column.py	additions-only	no-warm4_guides nosupport=20/20 html-gsupport=0 logged-before-26nov
+K_Addition_add_more	k_addition_add_more.py	r7-additions-only	no-warm4_guides nosupport=19/19 html-gsupport=0
+K_Addition_add_together	k_addition_add_together.py	r7-additions-only	no-warm4_guides nosupport=19/19 html-gsupport=0
+K_Addition_problems	k_addition_problems.py	r7-additions-only	no-warm4_guides nosupport=19/19 html-gsupport=0
+K_Build_and_draw_shapes	k_build_and_draw_shapes.py	additions-only	no-warm4_guides nosupport=19/19 html-gsupport=0 logged-before-26nov
+K_Compare_numbers	k_compare_numbers.py	additions-only	no-warm4_guides nosupport=20/20 html-gsupport=0 logged-before-26nov
+K_Compare_numbers_to_20	k_compare_numbers_to_20.py	r7-additions-only	no-warm4_guides nosupport=19/19 html-gsupport=0
+K_Compose_shapes	k_compose_shapes.py	additions-only	no-warm4_guides nosupport=19/19 html-gsupport=0 logged-before-26nov
+K_Count_from_50_to_100	k_count_from_50_to_100.py	additions-only	no-warm4_guides nosupport=20/20 html-gsupport=0 logged-before-26nov
+K_Count_objects	k_count_objects.py	r7-additions-only	no-warm4_guides nosupport=18/18 html-gsupport=0
+K_Describe_position_forwards_and_backwards	k_describe_position_forwards_and_backwards.py	r7-additions-only	no-warm4_guides nosupport=19/19 html-gsupport=0
+K_Doubles	k_doubles.py	additions-only	no-warm4_guides nosupport=17/17 html-gsupport=0 logged-before-26nov
+K_Fact_families_the_eight_facts	k_fact_families_the_eight_facts.py	r7-additions-only	no-warm4_guides nosupport=19/19 html-gsupport=0
+K_Find_a_half_of_an_object_or_a_shape	k_find_a_half_of_an_object_or_a_shape.py	additions-only	no-warm4_guides nosupport=19/19 html-gsupport=0 logged-before-26nov
+K_Groups_of_tens_and_ones	k_groups_of_tens_and_ones.py	additions-only	no-warm4_guides nosupport=17/17 html-gsupport=0 logged-before-26nov
+K_Measure_length_using_objects	k_measure_length_using_objects.py	additions-only	no-warm4_guides nosupport=19/19 html-gsupport=0 logged-before-26nov
+K_Missing_number_problems	k_missing_number_problems.py	additions-only	no-warm4_guides nosupport=16/16 html-gsupport=0 logged-before-26nov
+K_Partition_into_tens_and_ones	k_partition_into_tens_and_ones.py	r7-additions-only	no-warm4_guides nosupport=18/18 html-gsupport=0
+K_Patterns_with_2D_and_3D_shapes	k_patterns_with_2d_and_3d_shapes.py	r7-additions-only	no-warm4_guides nosupport=19/19 html-gsupport=0
+K_Recognise_a_half_of_an_object_or_a_shape	k_recognise_a_half_of_an_object_or_a_shape.py	additions-only	no-warm4_guides nosupport=19/19 html-gsupport=0 logged-before-26nov
+K_Recognise_and_name_2D_shapes	k_recognise_and_name_2d_shapes.py	r7-additions-only	no-warm4_guides nosupport=20/20 html-gsupport=0 logged-before-26nov
+K_Represent_objects	k_represent_objects.py	r7-additions-only	no-warm4_guides nosupport=18/18 html-gsupport=0
+K_Sort_2D_shapes	k_sort_2d_shapes.py	additions-only	no-warm4_guides nosupport=19/19 html-gsupport=0 logged-before-26nov
+K_Sort_count_find_total	k_sort_count_find_total.py	r7-additions-only	no-warm4_guides nosupport=20/20 html-gsupport=0 logged-before-26nov
+K_Sort_objects	k_sort_objects.py	r7-additions-only	no-warm4_guides nosupport=19/19 html-gsupport=0
+K_Subtraction_find_a_part	k_subtraction_find_a_part.py	r7-additions-only	no-warm4_guides nosupport=19/19 html-gsupport=0
+K_Subtraction_finding_the_difference	k_subtraction_finding_the_difference.py	r7-additions-only	no-warm4_guides nosupport=18/18 html-gsupport=0
+K_Subtraction_on_a_number_line	k_subtraction_on_a_number_line.py	additions-only	no-warm4_guides nosupport=20/20 html-gsupport=0 logged-before-26nov
+K_Subtraction_take_away_How_many_left	k_subtraction_take_away_how_many_left.py	additions-only	no-warm4_guides nosupport=19/19 html-gsupport=0 logged-before-26nov
+K_Subtraction_take_away_cross_out	k_subtraction_take_away_cross_out.py	additions-only	no-warm4_guides nosupport=17/17 html-gsupport=0 logged-before-26nov
+K_Tens_to_100	k_tens_to_100.py	r7-additions-only	no-warm4_guides nosupport=18/18 html-gsupport=0
+K_The_number_line_to_50	k_the_number_line_to_50.py	r7-additions-only	no-warm4_guides nosupport=18/18 html-gsupport=0
+PK_1_more	pk_1_more.py	additions-only	no-warm4_guides nosupport=13/13 html-gsupport=0 logged-before-26nov
+PK_3_D_shapes_in_the_environment	pk_3_d_shapes_in_the_environment.py	r7-additions-only	no-warm4_guides nosupport=13/13 html-gsupport=0 logged-before-26nov
+PK_Add_more	pk_add_more.py	additions-only	no-warm4_guides nosupport=13/13 html-gsupport=0 logged-before-26nov
+PK_Bonds_to_10_2_parts	pk_bonds_to_10_2_parts.py	additions-only	no-warm4_guides nosupport=13/13 html-gsupport=0 logged-before-26nov
+PK_Bonds_to_10_3_parts	pk_bonds_to_10_3_parts.py	additions-only	no-warm4_guides nosupport=13/13 html-gsupport=0 logged-before-26nov
+PK_Build_numbers_beyond_10_10_13	pk_build_numbers_beyond_10_10_13.py	additions-only	no-warm4_guides nosupport=13/13 html-gsupport=0 logged-before-26nov
+PK_Build_numbers_beyond_10_14_20	pk_build_numbers_beyond_10_14_20.py	additions-only	no-warm4_guides nosupport=13/13 html-gsupport=0 logged-before-26nov
+PK_Combine_2_groups	pk_combine_2_groups.py	additions-only	no-warm4_guides nosupport=13/13 html-gsupport=0 logged-before-26nov
+PK_Combine_shapes_with_4_sides	pk_combine_shapes_with_4_sides.py	additions-only	no-warm4_guides nosupport=13/13 html-gsupport=0 logged-before-26nov
+PK_Compare_amounts	pk_compare_amounts.py	additions-only	no-warm4_guides nosupport=13/13 html-gsupport=0 logged-before-26nov
+PK_Compare_capacity	pk_compare_capacity.py	additions-only	no-warm4_guides nosupport=13/13 html-gsupport=0 logged-before-26nov
+PK_Compare_capacity_spring	pk_compare_capacity_spring.py	additions-only	no-warm4_guides nosupport=13/13 html-gsupport=0 logged-before-26nov
+PK_Compare_circles_and_triangles	pk_compare_circles_and_triangles.py	additions-only	no-warm4_guides nosupport=13/13 html-gsupport=0 logged-before-26nov
+PK_Compare_height	pk_compare_height.py	additions-only	no-warm4_guides nosupport=13/13 html-gsupport=0 logged-before-26nov
+PK_Compare_length	pk_compare_length.py	additions-only	no-warm4_guides nosupport=13/13 html-gsupport=0 logged-before-26nov
+PK_Compare_mass	pk_compare_mass.py	additions-only	no-warm4_guides nosupport=13/13 html-gsupport=0 logged-before-26nov
+PK_Compare_mass_spring	pk_compare_mass_spring.py	additions-only	no-warm4_guides nosupport=13/13 html-gsupport=0 logged-before-26nov
+PK_Compare_numbers_to_10	pk_compare_numbers_to_10.py	additions-only	no-warm4_guides nosupport=13/13 html-gsupport=0 logged-before-26nov
+PK_Compare_size	pk_compare_size.py	additions-only	no-warm4_guides nosupport=13/13 html-gsupport=0 logged-before-26nov
+PK_Compose_shapes	pk_compose_shapes.py	additions-only	no-warm4_guides nosupport=13/13 html-gsupport=0 logged-before-26nov
+PK_Composition	pk_composition.py	additions-only	no-warm4_guides nosupport=13/13 html-gsupport=0 logged-before-26nov
+PK_Composition_of_1_2_and_3	pk_composition_of_1_2_and_3.py	additions-only	no-warm4_guides nosupport=13/13 html-gsupport=0 logged-before-26nov
+PK_Composition_of_1_5	pk_composition_of_1_5.py	additions-only	no-warm4_guides nosupport=13/13 html-gsupport=0 logged-before-26nov
+PK_Composition_of_4_and_5	pk_composition_of_4_and_5.py	additions-only	no-warm4_guides nosupport=13/13 html-gsupport=0 logged-before-26nov
+PK_Composition_of_6_7_and_8	pk_composition_of_6_7_and_8.py	additions-only	no-warm4_guides nosupport=13/13 html-gsupport=0 logged-before-26nov
+PK_Composition_to_10	pk_composition_to_10.py	additions-only	no-warm4_guides nosupport=13/13 html-gsupport=0 logged-before-26nov
+PK_Conceptual_subitising	pk_conceptual_subitising.py	additions-only	no-warm4_guides nosupport=13/13 html-gsupport=0 logged-before-26nov
+PK_Conceptual_subitising_to_10	pk_conceptual_subitising_to_10.py	additions-only	no-warm4_guides nosupport=13/13 html-gsupport=0 logged-before-26nov
+PK_Conceptual_subitising_to_5	pk_conceptual_subitising_to_5.py	additions-only	no-warm4_guides nosupport=12/12 html-gsupport=0 logged-before-26nov
+PK_Continue_patterns_beyond_10_10_13	pk_continue_patterns_beyond_10_10_13.py	additions-only	no-warm4_guides nosupport=13/13 html-gsupport=0 logged-before-26nov
+PK_Continue_patterns_beyond_10_14_20	pk_continue_patterns_beyond_10_14_20.py	additions-only	no-warm4_guides nosupport=13/13 html-gsupport=0 logged-before-26nov
+PK_Copy_2_D_shape_pictures	pk_copy_2_d_shape_pictures.py	additions-only	no-warm4_guides nosupport=13/13 html-gsupport=0 logged-before-26nov
+PK_Copy_and_continue_patterns	pk_copy_and_continue_patterns.py	additions-only	no-warm4_guides nosupport=13/13 html-gsupport=0 logged-before-26nov
+PK_Copy_and_continue_simple_patterns	pk_copy_and_continue_simple_patterns.py	additions-only	no-warm4_guides nosupport=13/13 html-gsupport=0 logged-before-26nov
+PK_Create_own_maps_and_plans_from_story_situations	pk_create_own_maps_and_plans_from_story_situations.py	additions-only	no-warm4_guides nosupport=13/13 html-gsupport=0 logged-before-26nov
+PK_Create_own_maps_from_familiar_places	pk_create_own_maps_from_familiar_places.py	additions-only	no-warm4_guides nosupport=13/13 html-gsupport=0 logged-before-26nov
+PK_Create_own_pattern_rules	pk_create_own_pattern_rules.py	additions-only	no-warm4_guides nosupport=13/13 html-gsupport=0 logged-before-26nov
+PK_Create_simple_patterns	pk_create_simple_patterns.py	additions-only	no-warm4_guides nosupport=12/12 html-gsupport=0 logged-before-26nov
+PK_Create_sorting_rules	pk_create_sorting_rules.py	additions-only	no-warm4_guides nosupport=13/13 html-gsupport=0 logged-before-26nov
+PK_Decompose_shapes	pk_decompose_shapes.py	additions-only	no-warm4_guides nosupport=13/13 html-gsupport=0 logged-before-26nov
+PK_Deepen_understanding	pk_deepen_understanding.py	additions-only	no-warm4_guides nosupport=13/13 html-gsupport=0 logged-before-26nov
+PK_Describe_positions	pk_describe_positions.py	additions-only	no-warm4_guides nosupport=12/12 html-gsupport=0 logged-before-26nov
+PK_Double_to_8_find_a_double	pk_double_to_8_find_a_double.py	additions-only	no-warm4_guides nosupport=12/12 html-gsupport=0 logged-before-26nov
+PK_Double_to_8_make_a_double	pk_double_to_8_make_a_double.py	additions-only	no-warm4_guides nosupport=12/12 html-gsupport=0 logged-before-26nov
+PK_Doubles_to_10_find_a_double	pk_doubles_to_10_find_a_double.py	additions-only	no-warm4_guides nosupport=13/13 html-gsupport=0 logged-before-26nov
+PK_Doubles_to_10_make_a_double	pk_doubles_to_10_make_a_double.py	additions-only	no-warm4_guides nosupport=13/13 html-gsupport=0 logged-before-26nov
+PK_Even_and_odd_sharing	pk_even_and_odd_sharing.py	additions-only	no-warm4_guides nosupport=12/12 html-gsupport=0 logged-before-26nov
+PK_Explain_shape_arrangements	pk_explain_shape_arrangements.py	additions-only	no-warm4_guides nosupport=13/13 html-gsupport=0 logged-before-26nov
+PK_Explore_capacity	pk_explore_capacity.py	additions-only	no-warm4_guides nosupport=12/12 html-gsupport=0 logged-before-26nov
+PK_Explore_even_and_odd	pk_explore_even_and_odd.py	additions-only	no-warm4_guides nosupport=13/13 html-gsupport=0 logged-before-26nov
+PK_Explore_grouping	pk_explore_grouping.py	additions-only	no-warm4_guides nosupport=13/13 html-gsupport=0 logged-before-26nov
+PK_Explore_height	pk_explore_height.py	additions-only	no-warm4_guides nosupport=13/13 html-gsupport=0 logged-before-26nov
+PK_Explore_length	pk_explore_length.py	additions-only	no-warm4_guides nosupport=13/13 html-gsupport=0 logged-before-26nov
+PK_Explore_mapping	pk_explore_mapping.py	additions-only	no-warm4_guides nosupport=13/13 html-gsupport=0 logged-before-26nov
+PK_Explore_own_pattern_rules	pk_explore_own_pattern_rules.py	additions-only	no-warm4_guides nosupport=13/13 html-gsupport=0 logged-before-26nov
+PK_Explore_sharing	pk_explore_sharing.py	additions-only	no-warm4_guides nosupport=13/13 html-gsupport=0 logged-before-26nov
+PK_Explore_simple_patterns	pk_explore_simple_patterns.py	additions-only	no-warm4_guides nosupport=13/13 html-gsupport=0 logged-before-26nov
+PK_Explore_sorting_techniques	pk_explore_sorting_techniques.py	additions-only	no-warm4_guides nosupport=13/13 html-gsupport=0 logged-before-26nov
+PK_Find_0_to_5	pk_find_0_to_5.py	additions-only	no-warm4_guides nosupport=12/12 html-gsupport=0 logged-before-26nov
+PK_Find_1_2_and_3	pk_find_1_2_and_3.py	additions-only	no-warm4_guides nosupport=12/12 html-gsupport=0 logged-before-26nov
+PK_Find_2_D_shapes_within_3_D_shapes	pk_find_2_d_shapes_within_3_d_shapes.py	additions-only	no-warm4_guides nosupport=13/13 html-gsupport=0 logged-before-26nov
+PK_Find_2_D_shapes_within_3_D_shapes_summer	pk_find_2_d_shapes_within_3_d_shapes_summer.py	additions-only	no-warm4_guides nosupport=13/13 html-gsupport=0 logged-before-26nov
+PK_Find_6_7_and_8	pk_find_6_7_and_8.py	additions-only	no-warm4_guides nosupport=13/13 html-gsupport=0 logged-before-26nov
+PK_Find_9_and_10	pk_find_9_and_10.py	additions-only	no-warm4_guides nosupport=13/13 html-gsupport=0 logged-before-26nov
+PK_Find_a_balance	pk_find_a_balance.py	additions-only	no-warm4_guides nosupport=12/12 html-gsupport=0 logged-before-26nov
+PK_Give_instructions_to_build	pk_give_instructions_to_build.py	additions-only	no-warm4_guides nosupport=13/13 html-gsupport=0 logged-before-26nov
+PK_Grouping	pk_grouping.py	additions-only	no-warm4_guides nosupport=13/13 html-gsupport=0 logged-before-26nov
+PK_How_many_did_I_add	pk_how_many_did_i_add.py	additions-only	no-warm4_guides nosupport=13/13 html-gsupport=0 logged-before-26nov
+PK_How_many_did_I_take_away	pk_how_many_did_i_take_away.py	additions-only	no-warm4_guides nosupport=13/13 html-gsupport=0 logged-before-26nov
+PK_Identify_a_set	pk_identify_a_set.py	additions-only	no-warm4_guides nosupport=13/13 html-gsupport=0 logged-before-26nov
+PK_Identify_and_name_circles_and_triangles	pk_identify_and_name_circles_and_triangles.py	additions-only	no-warm4_guides nosupport=13/13 html-gsupport=0 logged-before-26nov
+PK_Identify_and_name_shapes_with_4_sides	pk_identify_and_name_shapes_with_4_sides.py	additions-only	no-warm4_guides nosupport=13/13 html-gsupport=0 logged-before-26nov
+PK_Identify_more_complex_patterns	pk_identify_more_complex_patterns.py	additions-only	no-warm4_guides nosupport=13/13 html-gsupport=0 logged-before-26nov
+PK_Identify_units_of_repeating_patterns	pk_identify_units_of_repeating_patterns.py	additions-only	no-warm4_guides nosupport=13/13 html-gsupport=0 logged-before-26nov
+PK_Introduce_zero	pk_introduce_zero.py	additions-only	no-warm4_guides nosupport=12/12 html-gsupport=0 logged-before-26nov
+PK_Make_arrangements_of_10	pk_make_arrangements_of_10.py	additions-only	no-warm4_guides nosupport=13/13 html-gsupport=0 logged-before-26nov
+PK_Make_pairs_odd_and_even	pk_make_pairs_odd_and_even.py	additions-only	no-warm4_guides nosupport=12/12 html-gsupport=0 logged-before-26nov
+PK_Manipulate_shapes	pk_manipulate_shapes.py	additions-only	no-warm4_guides nosupport=13/13 html-gsupport=0 logged-before-26nov
+PK_Match_objects	pk_match_objects.py	additions-only	no-warm4_guides nosupport=13/13 html-gsupport=0 logged-before-26nov
+PK_Match_pictures_and_objects	pk_match_pictures_and_objects.py	additions-only	no-warm4_guides nosupport=13/13 html-gsupport=0 logged-before-26nov
+PK_My_day_and_night	pk_my_day_and_night.py	additions-only	no-warm4_guides nosupport=12/12 html-gsupport=0 logged-before-26nov
+PK_Order_and_sequence_time	pk_order_and_sequence_time.py	additions-only	no-warm4_guides nosupport=13/13 html-gsupport=0 logged-before-26nov
+PK_Patterns_and_relationships	pk_patterns_and_relationships.py	additions-only	no-warm4_guides nosupport=13/13 html-gsupport=0 logged-before-26nov
+PK_Patterns_in_the_environment	pk_patterns_in_the_environment.py	additions-only	no-warm4_guides nosupport=13/13 html-gsupport=0 logged-before-26nov
+PK_Play_with_and_build_doubles	pk_play_with_and_build_doubles.py	r7-additions-only	no-warm4_guides nosupport=12/12 html-gsupport=0 logged-before-26nov
+PK_Recognise_and_name_3_D_shapes	pk_recognise_and_name_3_d_shapes.py	additions-only	no-warm4_guides nosupport=13/13 html-gsupport=0 logged-before-26nov
+PK_Replicate_and_build_scenes_and_constructions	pk_replicate_and_build_scenes_and_constructions.py	additions-only	no-warm4_guides nosupport=13/13 html-gsupport=0 logged-before-26nov
+PK_Represent_0_to_5	pk_represent_0_to_5.py	additions-only	no-warm4_guides nosupport=12/12 html-gsupport=0 logged-before-26nov
+PK_Represent_1_2_and_3	pk_represent_1_2_and_3.py	additions-only	no-warm4_guides nosupport=13/13 html-gsupport=0 logged-before-26nov
+PK_Represent_6_7_and_8	pk_represent_6_7_and_8.py	additions-only	no-warm4_guides nosupport=13/13 html-gsupport=0 logged-before-26nov
+PK_Represent_9_and_10	pk_represent_9_and_10.py	additions-only	no-warm4_guides nosupport=13/13 html-gsupport=0 logged-before-26nov
+PK_Represent_maps_with_models	pk_represent_maps_with_models.py	additions-only	no-warm4_guides nosupport=13/13 html-gsupport=0 logged-before-26nov
+PK_Rotate_shapes	pk_rotate_shapes.py	additions-only	no-warm4_guides nosupport=13/13 html-gsupport=0 logged-before-26nov
+PK_Select_shapes_for_a_purpose	pk_select_shapes_for_a_purpose.py	additions-only	no-warm4_guides nosupport=13/13 html-gsupport=0 logged-before-26nov
+PK_Sharing	pk_sharing.py	additions-only	no-warm4_guides nosupport=13/13 html-gsupport=0 logged-before-26nov
+PK_Sort_objects_to_a_type	pk_sort_objects_to_a_type.py	additions-only	no-warm4_guides nosupport=13/13 html-gsupport=0 logged-before-26nov
+PK_Subitise_0_to_5	pk_subitise_0_to_5.py	additions-only	no-warm4_guides nosupport=12/12 html-gsupport=0 logged-before-26nov
+PK_Subitise_1_2_and_3	pk_subitise_1_2_and_3.py	additions-only	no-warm4_guides nosupport=13/13 html-gsupport=0 logged-before-26nov
+PK_Subitise_4_and_5	pk_subitise_4_and_5.py	additions-only	no-warm4_guides nosupport=13/13 html-gsupport=0 logged-before-26nov
+PK_Take_away	pk_take_away.py	additions-only	no-warm4_guides nosupport=13/13 html-gsupport=0 logged-before-26nov
+PK_Talk_about_time	pk_talk_about_time.py	additions-only	no-warm4_guides nosupport=13/13 html-gsupport=0 logged-before-26nov
+PK_Use_3_D_shapes_for_tasks	pk_use_3_d_shapes_for_tasks.py	additions-only	no-warm4_guides nosupport=13/13 html-gsupport=0 logged-before-26nov
+PK_Verbal_counting_beyond_20	pk_verbal_counting_beyond_20.py	additions-only	no-warm4_guides nosupport=13/13 html-gsupport=0 logged-before-26nov
+PK_Verbal_counting_patterns	pk_verbal_counting_patterns.py	additions-only	no-warm4_guides nosupport=13/13 html-gsupport=0 logged-before-26nov
+PK_Visualise_from_different_positions	pk_visualise_from_different_positions.py	additions-only	no-warm4_guides nosupport=12/12 html-gsupport=0 logged-before-26nov

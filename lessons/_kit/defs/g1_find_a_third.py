@@ -7,7 +7,7 @@ Test formats practiced: true or false, 3-option multiple choice, "explain why", 
 working grid (work=True). Pictures are our own (counters shared onto 3 plates, bars in 3 equal parts, arrays in 3 rows).
 Year build yb43 (24 Nov)."""
 import svg
-from lessons import yes_no
+from lessons import yes_no, coins_svg
 from defs._yb43 import (N, attach, finish_warm, guide, gd, fr, frs, TF, wq, Wm, nc, W, calc, mc, choices, big, plates, numbar, loose, array,
                         bar_parts, pick, finish36, SF, THIRD, clk)
 from defs._yb36 import dtable
@@ -17,7 +17,7 @@ OF = lambda n: big(f"{T3} of {n} = {{B}}")
 
 WARM4 = [
     calc("8 + 7 =", "15", "Addition", "fluency"),
-    Wm(wq(f"Find {SF(1, 4)} of 8.", plates([2, 2, 2, 2], r=9), "{B}"), "2", "Find a quarter of 8.", "Fractions", "last month"),
+    Wm(f'How much money?{coins_svg([10, 10, 1], grade="Grade 1")}' + big("{B} dh"), "21 dh", "How much money? 10 dh, 10 dh, 1 dh.", "Money", "last month"),
     Wm(wq("What time is it?", clk(3, 30, r=50), "half past {B}"), "3", "What time is it? half past ___", "Time", "last week"),
     calc("70 − 40 =", "30", "Subtraction", "last term"),
 ]
@@ -72,12 +72,12 @@ L = dict(
              a="A third of 18 = 6 red; 18 − 6 = 12 balls are not red"),
     ],
     exit=[
-        dict(wide=True, prompt="Share 9 into 3 equal groups. Find a third of 9.", svg=plates([0, 0, 0], empty=True), work=OF(9), a="3"),
+        dict(wide=True, prompt="Share 24 into 3 equal groups. Find a third of 24.", svg=plates([0, 0, 0], empty=True), work=OF(24), a="8"),
         dict(wide=True, prompt="Find a third of 18.", svg=W(numbar(3, whole=18, w=330)), work=OF(18), a="6"),
     ],
 )
 L["student_intro"] = "In this lesson we will find a third of an amount. We share it into 3 equal groups. 1 group is a third."
-finish_warm(L, WARM4, "Make 10 first with cubes; share 8 counters onto 4 plates; set half past 3 on a clock; count back 4 tens on a hundred square.")
+finish_warm(L, WARM4, "Make 10 first with cubes; touch and count on each coin; set half past 3 on a clock; count back 4 tens on a hundred square.")
 
 L["guide_src"] = "Guide D · WRM Y2 · Summer · Block 1 · Step 8 · Find a third"
 L["guide_url"] = "https://drive.google.com/file/d/1HSPL1cvU5bO0Ux7t4fFizXaRs6U045D5/view"
@@ -86,7 +86,7 @@ L["guide"] = guide(
     dnm="a third is ONE group, not the total, and not always 3. Make 3 groups, not 2 (not halving).",
     model="Objects shared into 3 groups, then a bar or an array split into 3.",
     avoid="Jumping to “divide by 3” as a rule; keep it as sharing into 3 groups.",
-    strands=["addition (fluency)", "fractions (last month)", "time (last week)", "subtraction (last term)"],
+    strands=["addition (fluency)", "money (last month)", "time (last week)", "subtraction (last term)"],
     checks=["A bar in 3 equal parts: thirds.", "9 shared onto 3 plates: 3 each.", "Half of 8 is 4."],
     gate="if sharing into 3 equal groups is not secure, stay here. Deal 9 counters one at a time into 3 groups before any recording.",
     vocab=[("third", "1 of 3 equal groups"), ("equal groups", "the same number in each group"), ("in each group", "how many 1 group has")],
@@ -103,7 +103,7 @@ L["guide"] = guide(
     stuck="Share 9 into 3 groups first, then 12, then go back to the bigger number.",
     indep="Check every student's first ★ problem within 2 minutes. Counters and 3 paper plates on the tables. Read each question aloud.",
     skip="Protect: share into 3, take 1 group, say the stem. Leave the table, Tiny and the 2-step problem until sharing is secure.",
-    exits=["A third of 9 is 3: shares into 3 and reads one group.", "A third of 18 is 6: uses a bar for a bigger amount."],
+    exits=["A third of 24 is 8: shares into 3 and reads one group.", "A third of 18 is 6: uses a bar for a bigger amount."],
     show="Show Tiny's 12 counters in 4 groups of 3. “Tiny says a third of 12 is 3. What went wrong?” (4 groups, not 3: a third of 12 is 4.)",
     stems="“The whole has been split into 3 equal groups.” “There are ___ in each group.” “A third of ___ is ___.”",
     support="Counters, 3 paper plates or hoops, a 3-part bar mat, paper strips to fold in 3.",
@@ -171,10 +171,80 @@ attach(L, {
           tell="“2 steps: find a third, then subtract.”", reveals="Solves a 2-step fraction problem. Skip if overloaded.", tools=[EG(3, 6), {"k": "counters", "n": 18}]),
     ],
     "exit": [
-        N("In this problem we find a third of 9.", "Share 9 into 3 equal groups: 3 in each.", ["Draw 9 counters, one on each plate at a time.", "Count 1 plate: 3."],
-          "Read the question aloud.", "Read aloud; allow counters.", "Writing 9. Note it.", reveals="Shares into 3 and reads one group."),
+        N("In this problem we find a third of 24.", "Share 24 into 3 equal groups: 8 in each.", ["Draw 24 counters, one on each plate at a time.", "Count 1 plate: 8."],
+          "Read the question aloud.", "Read aloud; allow counters.", "Writing 24 or 12. Note it.", reveals="Shares into 3 and reads one group.", tools=[EG(3, 8)]),
         N("In this problem we find a third of 18.", "3 equal parts of 18: 6 each.", ["Try 6: 6, 12, 18.", "Write 6."],
-          "Read the question aloud.", "Read aloud.", "Writing 9 (half). Note it.", reveals="Uses a bar for a bigger amount."),
+          "Read the question aloud.", "Read aloud.", "Writing 9 (half). Note it.", reveals="Uses a bar for a bigger amount.", tools=[FB(), EG(3, 6)]),
     ],
 })
 finish36(L)
+
+# 26 Nov (Tim): a visual / concrete support card on every problem and teacher wording + tools for each warm-up box.
+from lessons import _gd  # noqa: E402
+
+
+def S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return _gd(support=d)
+
+
+def THD(n, extra=None):
+    """support card: a third of n by sharing onto 3 plates, then a bar in 3 equal parts."""
+    t = n // 3
+    return S([f"Count out {n} counters.", "Deal them one at a time onto 3 plates.", f"Count 1 plate: {t}."],
+             [f"Draw a bar. Write {n} above it.", "Split it into 3 equal parts.", f"Write {t} in each part: {t} + {t} + {t} = {n}."],
+             f"“{n} shared into 3 equal groups is {t} in each group. 1 group is a third.”", [EG(3, t), FB()] + (extra or []))
+
+
+SUP = {
+    "prereq": [
+        S(["Fold a paper strip into 3 equal parts.", "Lay it on the picture: the parts match."], ["Count the parts: 3.", "Check they are the same size."], "“3 equal parts are thirds.”", [FB()]),
+        S(["Deal 9 counters onto 3 plates.", "Count 1 plate: 3."], ["Draw 3 circles. Draw 1 dot in each, round and round to 9."], "“Equal groups have the same number.”", [EG(3, 3)]),
+        S(["Share 8 counters onto 2 plates.", "Count 1 plate: 4."], ["Draw 8 dots. Draw a line down the middle."], "“Half is 1 of 2 equal groups.”", [EG(2, 4)]),
+    ],
+    "ido": [THD(9), THD(15)],
+    "wedo": [
+        S(["Build 12 cubes in 3 equal rows.", "Cover 2 rows with a card.", "Count the row you see: 4."], ["Draw 3 rows of 4 dots.", "Ring 1 row."], "“3 equal rows. 1 row is a third.”", [AR(3, 4), EG(3, 4)]),
+        THD(6),
+        S(["Share 12 counters onto 3 plates: 4 each.", "Share 12 onto 2 plates: 6 each.", "6 is a half, not a third: false."], ["Draw 12 dots in 3 equal groups.", "Count 1 group: 4."],
+          "“A third has 3 groups, so each group is smaller than a half.”", [EG(3, 4), EG(2, 6)]),
+        S(["Put 4 counters on 1 plate.", "Put 4 on the other 2 plates too.", "Count all: 12."], ["Draw a bar in 3 equal parts.", "Write 4 in every part: 4, 8, 12."], "“All 3 thirds are the same. 3 groups of 4 make 12.”", [EG(3, 4), FB()]),
+    ],
+    "youdo": [THD(6),
+              S(["Build 15 cubes in 3 equal rows of 5.", "Cover 2 rows.", "Count the row you see: 5."], ["Draw 3 rows of 5 dots.", "Ring 1 row."], "“3 equal rows. 1 row is a third.”", [AR(3, 5), EG(3, 5)]),
+              THD(9), THD(18),
+              S(["Share 9, then 18, then 21 counters onto 3 plates.", "Count 1 plate each time: 3, 6, 7."], ["Draw a bar in 3 parts for each amount.", "Write the number in 1 part."],
+                "“Share into 3 every time. 1 group is a third.”", [EG(3, 3), EG(3, 6), EG(3, 7)]),
+              THD(21),
+              S(["Put Tiny's 12 counters on plates: 4 plates of 3.", "Move them onto 3 plates instead.", "Count 1 plate: 4."], ["Draw 3 circles. Share 12 dots into them.", "Count 1 circle."],
+                "“A third needs 3 equal groups. Tiny made 4 groups.”", [EG(3, 4), EG(4, 3)]),
+              S(["Take 18 counters. Share them onto 3 plates: 6 each.", "1 plate is red: 6.", "Take the red plate away. Count the rest: 12."],
+                ["Draw a bar of 18 in 3 parts: 6, 6, 6.", "Shade 1 part red.", "Add the other 2 parts: 6 + 6 = 12."], "“First find the third. Then find what is left.”",
+                [EG(3, 6), {"k": "barmodel", "mode": "partwhole", "whole": 18, "parts": [6, 12]}])],
+    "exit": [THD(24), THD(18)],
+}
+for sec in SUP:
+    assert len(SUP[sec]) == len(L[sec]), sec
+    for p, c in zip(L[sec], SUP[sec]): p["guide"] = p["guide"] + c
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we add 8 and 7.", steps=["Start at 8.", "Make 10: 8 + 2.", "5 more: 15."], point="8 + 7 is 10 + 5: we move 2 to make a ten.",
+        ell="Frame: “8 + 7 = 15.”", tier2="Give 2 ten frames and counters.", watch="Answering 14. Response: “Start at 8, count on 7.”", tools=[{"k": "tenframe", "count": 8, "count2": 7}],
+        support=dict(concrete=["Put 8 counters in a ten frame.", "Add 7: 2 fill the frame, 5 go in the next.", "1 ten and 5: 15."], visual=["Draw a number line 8 to 15.", "Jump 2 to 10, then 5 to 15."],
+                     say="“Fill the ten first, then count the rest.”", tools=[{"k": "tenframe", "count": 8, "count2": 7}, {"k": "numberline", "from": 7, "to": 16, "jumps": [[8, 10, "+2"], [10, 15, "+5"]]}])),
+    _gd(intro="In this box we count the money.", steps=["10, 20.", "Then 1 more: 21.", "Write 21."], point="Count the biggest coins first, then count on.",
+        ell="Frame: “There is 21 dh.”", tier2="Give real or paper coins.", watch="Writing 3 (the number of coins). Response: “How much is each coin worth?”",
+        tools=[{"k": "coins", "coins": [10, 10, 1]}],
+        support=dict(concrete=["Lay the coins in order: 10, 10, 1.", "Touch and count on: 10, 20, 21."], visual=["Draw a number line 0 to 25.", "Jump 10, 10, then 1."],
+                     say="“Each coin has its own value. We count on.”", tools=[{"k": "coins", "coins": [10, 10, 1]}, {"k": "numberline", "from": 0, "to": 25, "step": 5, "jumps": [[0, 10, "+10"], [10, 20, "+10"], [20, 21, "+1"]]}])),
+    _gd(intro="In this box we read half past 3.", steps=["The long hand points to 6: half past.", "The short hand is past 3.", "Write 3."], point="At half past, the long hand has gone half way round from 12.",
+        ell="Frame: “It is half past 3.”", tier2="Use a geared clock.", watch="Writing 6 (the long hand). Response: “The short hand tells the hour.”", tools=[{"k": "clock", "time": "3:30"}],
+        support=dict(concrete=["Set a geared clock to 3 o'clock.", "Turn the long hand half way round to 6.", "The short hand moves half way to 4."], visual=["Draw a clock. Shade the half the long hand went round."],
+                     say="“Half past 3 is half an hour after 3 o'clock.”", tools=[{"k": "clock", "time": "3:00", "to": "3:30"}])),
+    _gd(intro="In this box we take 4 tens from 7 tens.", steps=["70 is 7 tens.", "Take away 4 tens.", "3 tens: 30."], point="7 tens take away 4 tens is 3 tens, like 7 − 4 = 3.",
+        ell="Frame: “70 − 40 = 30.”", tier2="Give 7 ten rods.", watch="Writing 3. Response: “3 tens: how much is that?”", tools=[{"k": "bundles", "tens": 7, "ones": 0}],
+        support=dict(concrete=["Lay down 7 ten rods: 70.", "Take away 4 rods.", "Count the rods left in 10s: 30."], visual=["Draw a number line in 10s.", "Jump back 40 from 70."],
+                     say="“7 − 4 = 3, so 7 tens − 4 tens = 3 tens.”", tools=[{"k": "bundles", "tens": 7, "ones": 0}, {"k": "numberline", "from": 0, "to": 80, "step": 10, "jumps": [[70, 30, "−40"]]}])),
+]
+for w, g in zip(L["warm4"], L["warm4_guides"]): w["guide"] = g

@@ -237,7 +237,7 @@ upgrade(L, warm4=[
     W(f'Write the multiplication.{vis(svg.dot_array(3, 6, r=11, gap=30))}{fr(f"3 × 6 = {BOX}")}', "18", "3 rows of 6: 3 × 6 = ___", "Multiply", "last month"),
     W(f'Count the sides.{vis(PENT)}{fr(f"{BOX} sides")}',
       "5 sides", "How many sides does a pentagon have?", "Shapes", "last term"),
-    W(f'Write the total.{vis(money_svg([5], [25], grade="Grade 3"))}{fr(f"QR {BOX}")}', "QR 5.25", "A QR 5 note and a 0.25 coin. Total = QR ___",
+    W(f'Write the total.{vis(money_svg([5], [25], grade="Grade 3"))}{fr(f"QR {BOX} and {BOX} dh")}', "QR 5 and 25 dh", "A QR 5 note and a 25 dh coin. Total = QR ___ and ___ dh",
       "Money", "last term"),
 ], student_intro="In this lesson we will subtract a fraction from a whole number. We change the wholes into equal parts first.",
    warm_tier2="Read the boxes aloud. Have a 100 square, counters, shape cards, and play QR notes and coins.",

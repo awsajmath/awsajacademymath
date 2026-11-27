@@ -26,8 +26,8 @@ L = dict(
         calc("8 × 7 =", "56", strand="Multiply", when="fluency"),
         dict(q=f'Simplify.<div class="vis">{E((8, 12), "=", (None, None), fs=44)}</div>', a="2/3", slide="Simplify 8/12.",
              strand="Simplify", when="last week"),
-        dict(q='Round 4.67 to the nearest tenth.<p class="big">4.67 ≈ <span class="box"></span></p>', a="4.7",
-             slide="Round 4.67 to the nearest tenth.", strand="Decimals", when="last month"),
+        dict(q='Round 4,672 to the nearest hundred.<p class="big">4,672 ≈ <span class="box"></span></p>', a="4,700",
+             slide="Round 4,672 to the nearest hundred.", strand="Round", when="last month"),
         calc("1,248 ÷ 4 =", "312", strand="Divide", when="last term"),
     ],
     prereq=[
@@ -84,7 +84,7 @@ L["guide"] = guide(
     dnm="both fractions usually change now (neither denominator is a multiple of the other). Multiply the numerator and the denominator by the same number. Write an answer over 1 as a mixed number; simplify.",
     model="Two bars of the same length, then both cut into the common denominator. Lists of multiples with the first common one circled.",
     avoid="Adding the denominators (1/4 + 1/3 = 2/7). Changing only one fraction. Changing the numerator only.",
-    strands=["multiply facts (fluency)", "simplify (last week)", "round decimals (last month)", "divide (last term)"],
+    strands=["multiply facts (fluency)", "simplify (last week)", "round numbers (last month)", "divide (last term)"],
     checks=["A common multiple of 4 and 6: 12.", "1/3 = 4/12.", "Related denominators: 5/8 + 1/4 = 7/8."],
     gate="if students cannot list multiples or find equivalent fractions, practice with a multiplication chart and strips first (TA pre-teach).",
     vocab=[("denominator", "the equal parts in 1 whole"), ("common multiple", "a number in both times tables"), ("simplify", "divide top and bottom by the same number")],
@@ -104,8 +104,8 @@ L["guide"] = guide(
     stems="“___ and ___ both go into ___.” · “I change ___ to ___.” · “The answer is more than 1, so ___.”",
     support="Multiplication chart, fraction strips, the Compare fraction lines tool, mini whiteboards.",
 )
-L["warm_guide"] = warm_guide(["multiply facts", "simplify", "round decimals", "divide"],
-                             "Give a multiplication chart for boxes 1 and 2, a number line in tenths for box 3 and place value counters for box 4.")
+L["warm_guide"] = warm_guide(["multiply facts", "simplify", "round numbers", "divide"],
+                             "Give a multiplication chart for boxes 1 and 2, a number line 4,600 to 4,700 for box 3 and place value counters for box 4.")
 L["learn_guide"] = learn_guide(
     intro="In this lesson we will add and subtract fractions when the denominators are different.",
     point="Quarters and sixths are different sizes, so we cannot count them together. Cut both into twelfths (the same size): 1/4 = 3/12, 1/6 = 2/12, so 5/12.",
@@ -164,3 +164,104 @@ finish(L, {
         n_frac((2, 3), (3, 4), you=False, reveals="Adds and writes an answer over 1 as a mixed number: 1 5/12 (CCSS test type)."),
     ],
 })
+
+
+# ---- 27 Nov (QA qw7): Visual / concrete support card on every problem, warm-up wording and tools (pre-loaded)
+from lessons import _gd as _gd0
+from defs._yb33 import ft as _ft, mt as _mt
+from math import lcm as _lcm
+
+
+def _sup(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _fs(a, b, op="+"):
+    """support for a op b with unlike denominators: strips cut into the common denominator, bars drawn the same length."""
+    D = _lcm(a[1], b[1]); x, y = a[0] * D // a[1], b[0] * D // b[1]; r = x + y if op == "+" else x - y
+    A, B = _ft(a), _ft(b)
+    res = f"{r}/{D}" + (f" = {_mt(r // D, r % D, D)}" if r > D else "")
+    act = "Put the 2 sets of parts together" if op == "+" else f"Take {y}/{D} away from {x}/{D}"
+    return _sup([f"Take fraction strips: {A} and {B}.", f"Lay {D}-part strips under each: {A} = {x}/{D}, {B} = {y}/{D}.",
+                 f"{act}. Count the parts: {res}."],
+                [f"Draw 2 bars the same length: one cut in {a[1]}, one cut in {b[1]}.", f"Cut both bars into {D} equal parts.",
+                 f"Shade and count the {D}-parts: {x} {op} {y} = {r}."],
+                f"“We can only {'add' if op == '+' else 'subtract'} parts of the same size. {a[1]} and {b[1]} both go into {D}.”",
+                [tools_fl([a[1], b[1], D] if D <= 12 else [a[1], b[1]], to=2 if r > D else 1), tools_fb(D, r if op == "+" else x, 2 if r > D else 1)])
+
+
+def _add_support(L, sup):
+    for sec, lst in sup.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, s in zip(L[sec], lst):
+            p["guide"] = p.get("guide", "") + _gd0(support=s)
+
+
+_add_support(L, {
+    "prereq": [
+        _sup(["Make 4 rows of cubes in 4s: 4, 8, 12.", "Make towers of 6: 6, 12.", "Both reach 12."],
+             ["Write the 4s and the 6s in 2 rows.", "Ring the first number in both rows: 12."],
+             "“A common multiple is in both times tables.”", [MC(4, 6), {"k": "numberline", "from": 0, "to": 24, "step": 2, "marks": [12, 24]}]),
+        _sup(["Lay a 1/3 strip.", "Lay twelfths under it until they match: 4 twelfths.", "1/3 = 4/12."],
+             ["Draw a bar cut in 3. Shade 1 part.", "Cut each third into 4: 12 parts, 4 shaded."],
+             "“Each third is cut into 4. The size does not change.”", [tools_fl([3, 12], marks=["1/3", "4/12"])]),
+        _sup(["Lay 5/8 with eighth strips.", "Lay 1/4: it matches 2 eighths.", "Count the eighths: 7."],
+             ["Draw a bar cut in 8. Shade 5.", "1/4 is 2 more eighths. Shade 2 more: 7/8."],
+             "“Quarters cut in 2 make eighths, so 1/4 = 2/8.”", [tools_fl([4, 8]), tools_fb(8, 7)]),
+    ],
+    "ido": [_fs((1, 3), (1, 4)), _fs((1, 4), (5, 6)), _fs((3, 4), (2, 5), "−")],
+    "wedo": [
+        _fs((2, 3), (1, 5)), _fs((5, 6), (1, 4), "−"),
+        _sup(["Lay 1/4 and 1/3 strips end to end.", "Compare with a 2/7 strip: 2/7 is shorter than 1/3 alone.", "Lay twelfths under: 3 + 4 = 7 twelfths."],
+             ["Draw bars in 4 and in 3. Cut both into 12.", "Shade 3 twelfths and 4 twelfths: 7/12."],
+             "“The total must be more than 1/3. 2/7 is less, so Tiny is not right.”", [tools_fl([3, 4, 12]), tools_fb(12, 7)]),
+        _sup(["Lay 1/4 + 5/6 with twelfths: 3 + 10 = 13 twelfths.", "Lay it again with twenty-fourths: 6 + 20 = 26.", "Both reach 1 whole and a bit more: the same length."],
+             ["Draw 2 bars of 1 whole: one in 12, one in 24.", "Shade 13 twelfths and 26 twenty-fourths. They end at the same place."],
+             "“Any common multiple works. 12 gives smaller numbers.”", [tools_fl([4, 6, 12]), tools_fb(12, 13, 2)]),
+    ],
+    "youdo": [
+        _fs((1, 2), (1, 3)), _fs((3, 4), (1, 3), "−"),
+        _sup(["Lay 1/5 and 1/2 strips.", "Lay tenths under each: 2 tenths and 5 tenths.", "Count: 7 tenths."],
+             ["Draw bars in 5 and in 2. Cut both into 10.", "Shade 2 + 5 = 7 tenths.", "2/7 is smaller than 1/2: it cannot be."],
+             "“Make the parts the same size: tenths.”", [tools_fl([2, 5, 10]), tools_fb(10, 7)]),
+        _fs((1, 4), (5, 6)), _fs((7, 8), (2, 3), "−"), _fs((1, 5), (3, 4)), _fs((4, 5), (5, 4)),
+        _sup(["Take a twelfths strip for the tank. Lay 10 twelfths (5/6).", "Take 3 twelfths away (1/4): 7 left.", "Add 4 twelfths (1/3): 11 twelfths."],
+             ["Draw a bar in 12 for the tank.", "Shade 10. Cross out 3. Shade 4 more.", "Count the shaded parts: 11/12."],
+             "“Uses is take away. Adds is add. Use twelfths for both steps.”", [tools_fb(12, 11), tools_fl([3, 4, 6, 12])]),
+    ],
+    "exit": [_fs((1, 5), (3, 4)), _fs((2, 3), (3, 4))],
+})
+
+L["warm4_guides"] = [
+    _gd0(intro="In this box we multiply 8 × 7.", steps=["Find 8 groups of 7.", "Use 8 × 5 = 40 and 8 × 2 = 16.", "40 + 16 = 56. Write 56."],
+         point="8 × 7 is 8 groups of 7. Split 7 into 5 and 2: 40 + 16 = 56.", ell="Frame: “8 times 7 is 56.”",
+         tier2="Multiplication chart: read down the 8s column to 7.", watch="Writing 54 or 48. Response: “Count on 7 from 49: 7 × 7 + 7.”",
+         tools=[{"k": "multchart", "col": 8, "row": 7}, {"k": "array", "rows": 8, "cols": 7, "split": 5, "showTotal": True}],
+         support=_sup(["Make 8 rows of 7 counters.", "Split each row into 5 and 2.", "Count 40 and 16: 56."], ["Draw an 8 by 7 array split after 5 columns.", "40 + 16 = 56."],
+                      "“8 sevens: 8 fives and 8 twos.”", [{"k": "array", "rows": 8, "cols": 7, "split": 5, "showTotal": True}])),
+    _gd0(intro="In this box we simplify 8/12.", steps=["Find a number that goes into 8 and 12: 4.", "8 ÷ 4 = 2. 12 ÷ 4 = 3.", "Write 2/3."],
+         point="Dividing the numerator and the denominator by the same number makes bigger parts, not a different amount: 8/12 = 2/3.",
+         ell="Frame: “8 and 12 both divide by 4.”", tier2="Fraction strips: 8 twelfths match 2 thirds.",
+         watch="Writing 4/6 and stopping. Response: “Can you divide again?”", tools=[tools_fl([3, 12], marks=["8/12", "2/3"])],
+         support=_sup(["Lay 8 twelfth strips.", "Find the thirds strip that matches: 2 thirds."], ["Draw a bar in 12, shade 8.", "Ring groups of 4 parts: 3 groups, 2 shaded."],
+                      "“Same amount, bigger parts.”", [tools_fl([3, 12], marks=["8/12", "2/3"]), tools_fb(12, 8)])),
+    _gd0(intro="In this box we round 4,672 to the nearest hundred.", steps=["Find the hundreds before and after: 4,600 and 4,700.", "Look at the tens: 7 tens. That is past 4,650.", "Write 4,700."],
+         point="4,672 is between 4,600 and 4,700. It is past the middle, 4,650, so it is closer to 4,700.", ell="Frame: “4,672 is closer to 4,700.”",
+         tier2="Number line 4,600 to 4,700: mark the middle.", watch="Writing 4,600 or 4,670. Response: “Which hundred is closer?”",
+         tools=[{"k": "numberline", "from": 4600, "to": 4700, "step": 10, "labels": "ends", "marks": [4650, 4672]}],
+         support=_sup(["Build 4,672 with place value counters.", "Look at the tens: 7 tens is more than 5 tens.", "Round up: 4,700."],
+                      ["Number line 4,600 to 4,700. Mark 4,650 and 4,672.", "4,672 is past the middle."],
+                      "“Past the middle, so it rounds up.”", [{"k": "numberline", "from": 4600, "to": 4700, "step": 10, "labels": "ends", "marks": [4650, 4672]},
+                                                             {"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": "4,672"}])),
+    _gd0(intro="In this box we divide 1,248 by 4.", steps=["Share 12 hundreds: 3 hundreds each.", "Share 4 tens: 1 ten each.", "Share 8 ones: 2 each. Write 312."],
+         point="Division shares each place equally into 4 groups: 1,200 ÷ 4 = 300, 40 ÷ 4 = 10, 8 ÷ 4 = 2.", ell="Frame: “1,248 shared into 4 is 312.”",
+         tier2="Place value counters on a chart, shared into 4 rows.", watch="Writing 3,12 or 302. Response: “How many tens in each group?”",
+         tools=[{"k": "column", "op": "÷", "a": "1,248", "b": 4, "layout": "short"}],
+         support=_sup(["Build 1,248 with counters. Exchange 1 thousand for 10 hundreds: 12 hundreds.", "Share into 4 groups: 3 hundreds, 1 ten, 2 ones each."],
+                      ["Bar model: 1,248 split into 4 equal parts.", "Each part: 312."],
+                      "“Share each place equally.”", [{"k": "barmodel", "mode": "share", "total": 1248, "groups": 4, "each": "?", "answer": 312},
+                                                     {"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": "1,248"}])),
+]
+for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g

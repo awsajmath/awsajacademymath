@@ -295,5 +295,104 @@ L["warm4"] = [
 ]
 L["student_intro"] = "In this lesson we will add together. We put 2 parts together to find the whole."
 
+# ---- 26 Nov (qw7 b08): Visual / concrete support card on every problem, warm-up teacher wording and tools
+
+
+def S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def add_support(L, cards):
+    for sec, lst in cards.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, s in zip(L[sec], lst):
+            p["guide"] = str(p["guide"]) + _gd(support=s)
+
+
+TFA = lambda a, b: {"k": "dotcards", "n": a + b, "layout": "frame", "parts": [a, b]}
+
+
+def AT(a, b, what):
+    """support card for 'a and b altogether' with real objects and a part-whole drawing"""
+    return S([f"Put {a} counters of one color and {b} of another on a ten frame.", "Count one part, then the other part.", f"Count them all: {a + b}."],
+             [f"Draw a part-whole model: {a} and {b} in the parts.", f"Draw {a} dots and {b} dots. Count all: {a + b}."],
+             f"“The parts are {a} and {b}. Together they make the whole: {a + b} {what}.”", [TFA(a, b), PW(a + b, [a, b])])
+
+
+add_support(L, {
+    "prereq": [
+        S(["Put 5 counters in the top row of a ten frame.", "Count them once: 5."], ["Draw a ten frame. Fill the top row with dots.", "A full row is 5."],
+          "“A full row is always 5, so we know it without counting.”", [TFT(5)]),
+        S(["Put 9 counters on a ten frame.", "Point to the 1 empty box.", "10 boxes, 1 empty: 9."], ["Draw a full ten frame.", "Rub out 1 dot. 10, 1 empty: 9."],
+          "“A full frame is 10. 1 space empty is 1 less: 9.”", [TFT(9), {"k": "numbertrack", "from": 5, "to": 10, "marker": 10}]),
+        S(["Put 7 cubes in the whole circle.", "Move 5 cubes into one part.", "The cubes left go in the other part: 2."], ["Draw 7 dots.", "Ring 5. Count the dots not ringed: 2."],
+          "“The whole is 7. 5 is one part, so the other part is what is left: 2.”", [PW(7, [5, "?"]), TFA(5, 2)]),
+    ],
+    "ido": [
+        S(["Build a tower: 5 red cubes, then 2 green cubes.", "Count the red: 5. Count the green: 2.", "Count the whole tower: 7."], ["Draw a tower of 5 red and 2 green squares.", "Write 5 and 2 in the parts and 7 in the whole."],
+          "“2 parts, one tower. The whole tower is 7.”", [PW(7, [5, 2]), TFA(5, 2)]),
+        AT(5, 1, "animals"),
+    ],
+    "wedo": [
+        AT(2, 4, "sweets"),
+        S(["Put 3 red and 6 yellow counters on a ten frame.", "Point to the 1 empty box.", "A full frame is 10, 1 empty: 9."], ["Draw 3 red dots and 6 yellow dots on a ten frame.", "Count all: 9."],
+          "“3 red and 6 yellow make 9 cars. 1 space is empty, so it is 1 less than 10.”", [TFA(3, 6), PW(9, [3, 6])]),
+        AT(6, 1, "sweets"),
+        S(["Put 2 cubes and 3 cubes in the part circles.", "Push them into the whole circle.", "Count: 5, not 10."], ["Draw 2 dots and 3 dots.", "Count all the dots once: 5."],
+          "“The whole is made of the parts. We count each cube once: 5.”", [PW("?", [2, 3]), TFA(2, 3)]),
+    ],
+    "youdo": [
+        AT(4, 3, "bears"),
+        S(["Put 5 yellow and 5 blue counters on a ten frame.", "Both rows are full: 10."], ["Draw 5 dots and 5 dots in 2 rows.", "Count all: 10."], "“5 and 5 fill the frame: 10 balls.”",
+          [TFA(5, 5), PW(10, [5, 5])]),
+        S(["Put 6 red and 2 yellow counters on a ten frame.", "Push them into the whole circle of a part-whole mat.", "Count all: 8."], ["Draw 6 dots and 2 dots.", "Write 8 in the top circle."],
+          "“6 and 2 are the parts. The whole goes in the top circle: 8.”", [PW("?", [6, 2]), TFA(6, 2)]),
+        AT(1, 8, "cars"),
+        AT(3, 7, "pieces of fruit"),
+        AT(1, 4, "pets"),
+        S(["Put 2 red and 7 yellow counters on a ten frame.", "Count all: 9.", "1 box is empty, so it is not 10."], ["Draw 2 dots and 7 dots.", "Count all: 9, not 8."],
+          "“2 and 7 make 9. Tiny is wrong.”", [TFA(2, 7), PW(9, [2, 7])]),
+        S(["Take 6 cubes.", "Split them into 2 piles: 2 and 4.", "Push them back together: 6. Try 1 and 5, 3 and 3."], ["Draw 6 dots on a ten frame.", "Color some red and the rest blue."],
+          "“We can split 6 into 2 parts in many ways. The whole is still 6.”", [PW(6, ["?", "?"]), TFT(6)]),
+    ],
+    "exit": [
+        AT(5, 3, "counters"),
+        S(["Put 4 cubes and 5 cubes in the part circles.", "Push them into the whole. Count: 9."], ["Draw 4 dots and 5 dots.", "Count all: 9. Write 9 in the top circle."],
+          "“4 and 5 are the parts. The whole is 9.”", [PW("?", [4, 5]), TFA(4, 5)]),
+    ],
+})
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we count on from 15.", steps=["Say 15, 16, 17.", "Say the next number: 18.", "Write 18."],
+        point="Counting on, each number is 1 more: 17, then 18.", ell="Frame: “15, 16, 17, 18.”",
+        tier2="Point along a number track as you say each number.", watch="Writing 81. Response: “1 ten first, then 8: 18.”",
+        tools=[{"k": "numbertrack", "from": 15, "to": 18, "hide": [18]}],
+        support=S(["Show 1 ten rod and 7 cubes: 17.", "Add 1 cube: 18."], ["Draw the track 15, 16, 17, ___.", "Hop on 1 box: 18."],
+                  "“1 more than 17 is 18.”", [{"k": "numbertrack", "from": 15, "to": 18, "hide": [18]}, {"k": "bundles", "tens": 1, "ones": 8}])),
+    _gd(intro="In this box we compare 2 pencils.", steps=["Look at the ends: they line up.", "Look at the other ends.", "Circle the pencil that goes further: the top one."],
+        point="When the ends line up, the longer pencil goes further.", ell="Frame: “The top pencil is longer.”",
+        tier2="Lay 2 real pencils side by side.", watch="Circling the bottom pencil. Response: “Which one goes further?”",
+        tools=[{"k": "unitmeasure", "items": [{"name": "top", "len": 9, "color": "red"}, {"name": "bottom", "len": 5, "color": "blue"}]}],
+        support=S(["Lay 2 pencils with the ends lined up.", "Run a finger to the other ends."], ["Draw 2 lines that start at the same place.", "Ring the one that goes further."],
+                  "“Line up the ends. The one that goes further is longer.”",
+                  [{"k": "unitmeasure", "items": [{"name": "top", "len": 9, "color": "red"}, {"name": "bottom", "len": 5, "color": "blue"}], "units": True}])),
+    _gd(intro="In this box we find the bigger number: 12 or 18.", steps=["Both have 1 ten.", "Compare the ones: 2 and 8.", "8 is more, so circle 18."],
+        point="12 and 18 both have 1 ten, so the ones tell which is bigger.", ell="Frame: “18 is bigger than 12.”",
+        tier2="Find 12 and 18 on a number track.", watch="Circling 12. Response: “Which comes later when we count?”",
+        tools=[{"k": "compare", "a": 12, "b": 18}],
+        support=S(["Build 12 and 18 with a ten rod and cubes.", "Line up the rods. Compare the cubes: 2 and 8."], ["Draw a track 10 to 20.", "Ring 12 and 18. 18 is further along."],
+                  "“Same tens. 8 ones is more than 2 ones, so 18 is bigger.”", [{"k": "compare", "a": 12, "b": 18}, {"k": "numbertrack", "from": 10, "to": 20}])),
+    _gd(intro="In this box we count tens and ones.", steps=["Touch each rod: 10, 20, 30, 40.", "Count on the ones: 41, 42.", "Write 42."],
+        point="A rod is 1 ten. Count the tens first, then count on the ones.", ell="Frame: “4 tens and 2 ones is 42.”",
+        tier2="Lay real rods and cubes on the picture.", watch="Writing 24. Response: “Tens first: 4 tens, then 2 ones: 42.”",
+        tools=[{"k": "bundles", "tens": 4, "ones": 2}],
+        support=S(["Put 4 tens rods and 2 cubes on the table.", "Touch the rods: 10, 20, 30, 40. Touch the cubes: 41, 42."], ["Draw 4 long sticks and 2 dots.", "Write 10, 20, 30, 40 under the sticks. Count on."],
+                  "“4 tens is 40. 2 more ones make 42.”", [{"k": "bundles", "tens": 4, "ones": 2}, {"k": "pvchart", "cols": ["T", "O"], "digits": 42}])),
+]
+
 # R7 (page cap: the last I Do is taught on the slides only)
 L["ido"][-1]["sheet"] = False
+# R7/qw7 merge (page cap 4): K pictures stay full size, so the I Do model is on the slides only too
+L["ido"][0]["sheet"] = False

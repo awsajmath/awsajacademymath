@@ -170,3 +170,84 @@ attach(L, {
           "Writing 4. Note it.", reveals="Counts jumps, not numbers."),
     ],
 })
+
+# ---------- 26 Nov additions (QA qw1 w4): per-problem tools + Visual / concrete support card ----------
+from lessons import _gd
+J = lambda a, b: [[x, x + (1 if b > a else -1), ""] for x in (range(a, b) if b > a else range(a, b, -1))]
+
+
+def _find(n):
+    return dict(concrete=["Lay a floor number line 0 to 10 (tape and number cards).", f"Stand on 0. Step on each mark and say the number up to {n}.",
+                          f"Stop on {n}."],
+                visual=["Put a finger on 0.", f"Touch each mark and say the number: 0 to {n}.", f"Ring {n}."],
+                say=f"“Each number sits on a mark. {n} is {n} jumps from 0.”", tools=[NL_T(0, 10, jumps=J(0, n))])
+
+
+def _jumps(a, b):
+    k = abs(b - a)
+    return dict(concrete=["Lay a floor number line 0 to 10.", f"Stand on {a}. Jump to {b}.", f"Say 1 each time you land: {k} jumps."],
+                visual=[f"Ring {a} and {b}.", f"Draw a hop for each jump from {a} to {b}.", f"Count the hops: {k}."],
+                say=f"“We count when we land, not where we start. {a} to {b} is {k} jumps.”", tools=[NL_T(0, 10, jumps=J(a, b))])
+
+
+def _miss(lo, hi, vals):
+    return dict(concrete=[f"Lay number cards {lo} to {hi} on a line. Turn {', '.join(map(str, vals))} face down.", "Count along and say each number.",
+                          "Turn each card over to check."],
+                visual=[f"Point to each mark from {lo}.", "Say the numbers in order.", f"Write {', '.join(map(str, vals))} in the boxes."],
+                say="“The numbers go up by 1. Say them in order to find the missing ones.”",
+                tools=[NL_T(lo, hi, hide=tuple(vals)), {"k": "numcards", "from": lo, "to": hi, "hide": list(vals)}])
+
+
+def _onemore(a, more=True):
+    b = a + 1 if more else a - 1
+    return dict(concrete=[f"Put a counter on {a} on a floor number line.", f"Jump 1 {'forward' if more else 'back'}.", f"Read the mark: {b}."],
+                visual=[f"Ring {a}.", f"Draw 1 hop {'right' if more else 'left'}.", f"Write {b}."],
+                say=f"“1 {'more' if more else 'less'} is 1 jump {'on' if more else 'back'}. 1 {'more' if more else 'less'} than {a} is {b}.”",
+                tools=[NL_T(0, 10, jumps=[[a, b, "+1" if more else "−1"]]), {"k": "numbertrack", "from": 0, "to": 10, "marker": a}])
+
+
+_SUP = {
+    "prereq": [_miss(0, 4, [3]), _onemore(8), _onemore(3, more=False)],
+    "ido": [_find(6), _onemore(6), _jumps(8, 5)],
+    "wedo": [_miss(0, 10, [7, 8, 9, 10]), _onemore(5, more=False),
+             dict(concrete=["Lay a floor number line with only 0 and 10 labeled.", "Step from 0 and count the marks: 1, 2, 3, 4, 5.", "The arrow mark is 5: True."],
+                  visual=["Put a finger on 0.", "Count each mark to the arrow: 5."], say="“The arrow is 5 marks from 0, so it points to 5.”",
+                  tools=[NL_T(0, 10, labels="ends", hide=(5,))])],
+    "youdo": [_find(2),
+              dict(concrete=["Put a counter on 8 on a floor number line.", "Step to the right: 9, 10.", "Both are greater than 8."], visual=["Ring 8.", "Ring a number to the right of 8: 9 or 10."],
+                   say="“Greater numbers are further along the line, to the right.”", tools=[NL_T(0, 10, jumps=[[8, 9, ""], [9, 10, ""]])]),
+              _miss(0, 10, [3, 4, 5]), _miss(2, 8, [4, 5, 6]), _jumps(1, 5),
+              dict(concrete=["Put counters on 4, 9 and 6 on a floor number line.", "The one furthest along is the greatest: 9."], visual=["Ring 4, 9 and 6 on the line.", "9 is furthest right."],
+                   say="“The further along the line, the greater the number. 9 is the greatest.”", tools=[NL_T(0, 10, jumps=[[0, 4, ""], [0, 6, ""], [0, 9, ""]]), {"k": "compare", "a": 6, "b": 9}]),
+              _jumps(8, 2), _onemore(9)],
+    "exit": [_find(7), _jumps(3, 6)],
+}
+for _k, _lst in _SUP.items():
+    assert len(_lst) == len(L[_k]), (_k, len(_lst), len(L[_k]))
+    for _p, _s in zip(L[_k], _lst):
+        _g = _p["guide"]
+        if not _g.startswith('<div class="gtools"'): _g = _gd(tools=_s["tools"]) + _g
+        _p["guide"] = _g + _gd(support=_s)
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we count 9 counters.", steps=["Count the top row: 5.", "Count on: 6, 7, 8, 9.", "Write 9."],
+        point="The last number we say tells how many: 9.", ell="Frame: “There are 9 counters.”", tier2="Count real counters on a ten frame.",
+        watch="Counting the empty box. Say: “Count only the counters.”", tools=[{"k": "tenframe", "count": 9}],
+        support=dict(concrete=["Put 9 counters on a ten frame.", "Touch each one once."], visual=["Draw a ten frame with 9 dots.", "1 box is empty: 10 take 1 is 9."],
+                     say="“5 on top, 4 below: 9.”", tools=[{"k": "tenframe", "count": 9}])),
+    _gd(intro="In this box we find the circle.", steps=["Look at each shape.", "Find the round one.", "Circle it."],
+        point="A circle is round. It has no corners.", ell="Frame: “This is a circle.”", tier2="Trace real shapes.",
+        watch="Circling the square. Say: “Does it have corners?”", tools=[{"k": "shapes2d", "shapes": ["square", "circle", "triangle"]}],
+        support=dict(concrete=["Give a square, circle and triangle block.", "Run a finger around each edge."], visual=["Put a dot on each corner.", "0 dots: the circle."],
+                     say="“A circle is round. It has no corners.”", tools=[{"k": "shapes2d", "shapes": ["square", "circle", "triangle"], "show": ["vertices"]}])),
+    _gd(intro="In this box we count back from 5.", steps=["Say 5, 4, 3.", "Say the next number back: 2.", "Write 2."],
+        point="Counting back, each number is 1 less.", ell="Frame: “After 3 comes 2 when we count back.”", tier2="Fold down fingers: 5, 4, 3, 2.",
+        watch="Writing 4. Say: “We are counting back: 3, then 2.”", tools=[{"k": "numbertrack", "from": 5, "to": 1, "hide": [2]}],
+        support=dict(concrete=["Hold up 5 fingers.", "Fold 1 down at a time: 4, 3, 2."], visual=["Draw a track 5 to 1.", "Write 2 in the empty box."],
+                     say="“Each step back is 1 less: 5, 4, 3, 2.”", tools=[{"k": "fingers", "n": 5}, {"k": "numbertrack", "from": 5, "to": 1, "marker": 3}])),
+    _gd(intro="In this box we add 4 and 2.", steps=["Start at 4.", "Count on 2: 5, 6.", "Write 6."],
+        point="4 and 2 make 6: we put the parts together.", ell="Frame: “4 and 2 make 6.”", tier2="Use 4 and 2 cubes.",
+        watch="Writing 42 or 2. Say: “Plus means put together.”", tools=[{"k": "fingers", "n": 6}],
+        support=dict(concrete=["Put 4 red and 2 yellow counters on a ten frame.", "Count all: 6."], visual=["Draw 4 dots and 2 dots.", "Count all: 6."],
+                     say="“4 and 2 more make 6.”", tools=[{"k": "partwhole", "whole": 6, "parts": [4, 2]}, NL_T(0, 10, jumps=[[4, 5, ""], [5, 6, ""]])])),
+]

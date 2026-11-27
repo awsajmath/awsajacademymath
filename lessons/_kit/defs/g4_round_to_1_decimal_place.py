@@ -22,8 +22,8 @@ def rl(lo, val, txt=None):
 
 WARM4 = [
     calc("7 × 6 =", "42", "Multiplication facts", "fluency"),
-    Wm(wq("Round 4.7 to the nearest whole number.") + big("{B}"), "5", "Round 4.7 to the nearest whole number.", "Rounding decimals", "last week"),
-    calc("2,413 × 21 =", "50,673", "Multiply 4-digit by 2-digit", "last month"),
+    Wm(wq("Round 8.3 to the nearest whole number.") + big("{B}"), "8", "Round 8.3 to the nearest whole number.", "Rounding decimals", "last week"),
+    calc("34 × 6 =", "204", "Multiply 2-digit by 1-digit", "last month"),
     Wm(wq("Write the decimal.") + big("7/10 = {B}"), "0.7", "7 tenths as a decimal", "Decimals", "last term"),
 ]
 
@@ -38,7 +38,7 @@ L = dict(
     prereq=[
         dict(q=wq("Write the number at the arrow.", nline(4.1, 4.2, 0.01, label_list=[4.1, 4.2], arrows=[(4.15, "")], w=560, fs=30, dp=2)) + big("{B}"),
              a="4.15", slide="The line goes from 4.10 to 4.20 in hundredths. What number is at the arrow?"),
-        dict(q=wq("Is 12.30 the same as 12.3? Circle it.") + f'<p class="frame">{pick("Yes", "No")}</p>', a="Yes",
+        dict(q=wq("Is 12.30 the same as 12.3? Circle Yes or No.") + f'<p class="frame">{pick("Yes", "No")}</p>', a="Yes",
              slide="Is 12.30 the same as 12.3?"),
         dict(q=wq("Round 4.7 to the nearest whole number.") + big("{B}"), a="5", slide="Round 4.7 to the nearest whole number."),
     ],
@@ -78,7 +78,7 @@ L = dict(
     ],
     exit=[
         dict(wide=True, prompt="Round 6.51 to the nearest tenth.", work=fr("6.51: {B}"), a="6.5"),
-        dict(wide=True, prompt="Round 10.65 to 1 decimal place.", work=fr("10.65: {B}"), a="10.7"),
+        dict(wide=True, prompt="Round 8.45 to 1 decimal place.", work=fr("8.45: {B}"), a="8.5"),
     ],
 )
 L["student_intro"] = "In this lesson we will round a number to 1 decimal place. We find the closest tenth."
@@ -91,7 +91,7 @@ L["guide"] = guide(
     dnm="name the 2 tenths with a placeholder 0 (3.70 and 3.80) and mark halfway (3.75). Keep 1 decimal place in the answer: 34.0, 7.0.",
     model="A number line from one tenth to the next in hundredths, halfway dashed, the number marked with an arrow.",
     avoid="Rounding to the nearest whole number by mistake; a rule with no number line.",
-    strands=["multiplication facts (fluency)", "rounding decimals (last week)", "multiply 4-digit by 2-digit (last month)", "decimals (last term)"],
+    strands=["multiplication facts (fluency)", "rounding decimals (last week)", "multiply 2-digit by 1-digit (last month)", "decimals (last term)"],
     checks=["The arrow is at 4.15.", "12.30 is the same as 12.3.", "4.7 rounds to 5."],
     gate="if 12.30 = 12.3 is not secure, stop. Show both on a place value chart: the 0 hundredths adds nothing.",
     vocab=[("round", "find the closest number with 1 decimal place"), ("tenth", "1 of 10 equal parts: 0.1"),
@@ -107,7 +107,7 @@ L["guide"] = guide(
     stuck="Give a number line strip with the 2 tenths and halfway already marked.",
     indep="Check every student's first ★ problem within 2 minutes. Read each problem aloud.",
     skip="Protect: 2 tenths, halfway, closer, 1 decimal place. Leave the smallest and largest problem (★★★) until rounding is secure.",
-    exits=["6.51 rounds to 6.5.", "10.65 rounds to 10.7."],
+    exits=["6.51 rounds to 6.5.", "8.45 rounds to 8.5 (halfway rounds up)."],
     show="Show 3.75 on a line from 3.70 to 3.80. “Which tenth is it nearer? What is the rule at halfway?” 3.8.",
     stems="“___ lies between ___ and ___.” “It is closer to ___.” “___ rounds to ___.” “At halfway we round up.”",
     support="Number line strips in hundredths, a place value chart (ones, tenths, hundredths), a decimal grid.",
@@ -178,7 +178,114 @@ attach(L, {
     "exit": [
         N("In this problem we round 6.51.", "6.51 is before halfway (6.55): 6.5.", ["6.50 and 6.60.", "6.5."], "Read the question aloud.",
           "Read aloud; no prompting.", "Writing 7. Note it.", reveals="Rounds to the nearest tenth."),
-        N("In this problem we round a halfway number.", "10.65 is halfway: round up to 10.7.", ["Halfway rounds up.", "10.7."], "Read the question aloud.",
-          "Read aloud.", "Writing 10.6. Note it.", reveals="Applies the halfway rule."),
+        N("In this problem we round a halfway number.", "8.45 is halfway between 8.40 and 8.50: round up to 8.5.", ["Halfway rounds up.", "8.5."], "Read the question aloud.",
+          "Read aloud.", "Writing 8.4. Note it.", reveals="Applies the halfway rule."),
     ],
 })
+
+
+# ---------- QA qw5 b06 (27 Nov): tools pre-loaded with each problem's numbers, Visual / concrete support cards,
+# warm-up teacher notes (Tim's requests 1, 2, 3, 9). Steps written "1. .. 2. .." become a numbered list.
+import re as _re
+from lessons import _gd as _g26
+
+
+def _steps_ol(h):
+    def fix(m):
+        t = m.group(1)
+        if not t.startswith("1. "): return m.group(0)
+        parts, pos, i = [], 3, 1
+        while True:
+            j = t.find(f" {i + 1}. ", pos)
+            if j < 0: parts.append(t[pos:].strip()); break
+            parts.append(t[pos:j].strip()); pos = j + len(f" {i + 1}. "); i += 1
+        if len(parts) < 2: return m.group(0)
+        return "<h4>How to do it</h4><ol>" + "".join(f"<li>{x}</li>" for x in parts) + "</ol>"
+    return _re.sub(r"<h4>How to do it</h4><p>(.*?)</p>", fix, h, flags=_re.S)
+
+
+def _sup(p, tools, concrete, visual, say, ideas=None):
+    """Set this problem's tools (pre-loaded with its numbers; replaces a generic Tools row) and add its Visual /
+    concrete support card."""
+    g = _re.sub(r'<div class="gtools" data-tools="[^"]*"></div>', "", _steps_ol(p.get("guide", "")))
+    ol = lambda v: [_re.sub(r"^\d+\.\s+", "", x) for x in v] if isinstance(v, list) else v    # the card numbers its lists
+    p["guide"] = g + _g26(tools=tools, support=dict(concrete=ol(concrete), visual=ol(visual), say=say, ideas=ideas, tools=tools))
+
+
+def _warm(L, guides):
+    """Teacher notes for the 4 warm-up boxes (the sheet view reads each box's own guide)."""
+    L["warm4_guides"] = guides
+    guides = [_re.sub(r"<li>\d+\.\s+", "<li>", g) for g in guides]          # the lists number themselves
+    L["warm4_guides"] = guides
+    for w, g in zip(L["warm4"], guides): w["guide"] = g
+
+
+def RD(p, lo, val, ans, unit=""):
+    """support for rounding val (2 decimal places) between lo and lo + 0.1."""
+    hi, mid = round(lo + 0.1, 2), round(lo + 0.05, 2)
+    h = round((val - lo) * 100)
+    near = "halfway, so it rounds up" if h == 5 else ("before halfway" if h < 5 else "after halfway")
+    _sup(p, [NL(lo, val), PVC(val), {"k": "decimalgrid", "shaded": round((val % 1) * 100)}],
+         [f"1. Lay a strip from {lo:.2f} to {hi:.2f} with 10 equal marks (hundredths).", f"2. Put a counter on {val:.2f}: {h} marks from {lo:.2f}, {10 - h} marks from {hi:.2f}.",
+          f"3. It is {near}: {ans}{unit}."],
+         [f"1. Draw a number line from {lo:.2f} to {hi:.2f}. Mark halfway: {mid:.2f}.", f"2. Mark {val:.2f}. Which end is it closer to?",
+          f"3. Write {ans}{unit} with 1 decimal place."],
+         f"“{val:.2f} is between {lo:.2f} and {hi:.2f}. Halfway is {mid:.2f}. The hundredths tell us which tenth is closer.”")
+
+
+_sup(L["prereq"][0], [NL(4.1, 4.15), PVC(4.15)], ["1. Lay a strip from 4.10 to 4.20 with 10 marks.", "2. Count the marks to the arrow: 4.11, 4.12 ... 4.15."],
+     ["1. Each mark is 1 hundredth.", "2. 5 marks after 4.10 is 4.15."], "“10 hundredths make 1 tenth, so each small mark is 0.01.”")
+_sup(L["prereq"][1], [PVC(12.3), {"k": "decimalgrid", "shaded": 30}], ["1. Make 12.3 on a place value chart.", "2. Add 0 hundredths: nothing changes. 12.30 = 12.3."],
+     ["1. Shade 3 columns of a hundred grid: 0.3 = 0.30.", "2. The same amount is shaded."], "“0 hundredths adds nothing, so 12.30 and 12.3 are the same.”")
+_sup(L["prereq"][2], [{"k": "numberline", "from": 4, "to": 5, "step": 0.1, "decimals": 1, "labels": [4, 4.5, 5], "marks": [4.7]}],
+     ["1. Lay a strip from 4 to 5 in tenths.", "2. Put a counter on 4.7: it is past 4.5."], ["1. Draw 4 to 5 with halfway 4.5.", "2. Mark 4.7: closer to 5."],
+     "“4.7 is 3 tenths from 5 and 7 tenths from 4.”")
+RD(L["ido"][0], 3.7, 3.72, "3.7")
+RD(L["ido"][1], 3.4, 3.48, "3.5")
+RD(L["ido"][2], 6.9, 6.95, "7.0")
+RD(L["wedo"][0], 5.6, 5.63, "5.6")
+RD(L["wedo"][1], 3.7, 3.75, "3.8")
+RD(L["wedo"][2], 34.0, 34.04, "34.0")
+RD(L["wedo"][3], 10.6, 10.65, "10.7")
+RD(L["youdo"][0], 2.3, 2.31, "2.3")
+RD(L["youdo"][1], 8.5, 8.57, "8.6")
+_sup(L["youdo"][2], [NL(4.2, 4.26), NL(7.9, 7.92)],
+     ["1. Strip from 4.20 to 4.30: 4.26 is 6 marks along, past halfway: 4.3.", "2. Strip from 7.90 to 8.00: 7.92 is 2 marks along, before halfway: 7.9."],
+     ["1. Draw 2 number lines with halfway marked.", "2. Mark each number. Write the closer tenth."], "“The hundredths digit tells us if we are past halfway.”")
+_sup(L["youdo"][3], [{"k": "numberline", "from": 2.4, "to": 2.6, "step": 0.01, "decimals": 2, "labels": [2.4, 2.45, 2.5, 2.55, 2.6], "marks": [2.45, 2.54, 2.56, 2.49]}],
+     ["1. Lay a strip from 2.40 to 2.60. Mark 2.45 and 2.55: the edges of the 2.5 zone.", "2. Put a counter on each number. Is it from 2.45 up to before 2.55?"],
+     ["1. Shade from 2.45 to 2.54 on a number line.", "2. Circle the numbers in the shaded part: 2.45, 2.54, 2.49."], "“Every number from 2.45 to 2.54 rounds to 2.5.”")
+_sup(L["youdo"][4], [PVC("3,086.157") | {"cols": ["Th", "H", "T", "O", "t", "h", "th"]}, {"k": "numberline", "from": 3086.1, "to": 3086.2, "step": 0.01, "decimals": 2, "labels": [3086.1, 3086.15, 3086.2], "marks": [3086.157]}],
+     ["1. Make 3,086.157 on a place value chart.", "2. Look at the tenths: 1. The next tenth up is 2.", "3. Look at the hundredths: 5 (and more): round up to 3,086.2."],
+     ["1. Draw a number line from 3,086.10 to 3,086.20.", "2. 3,086.157 is past halfway (3,086.15)."], "“Only the tenths and the digit after them decide.”")
+RD(L["youdo"][5], 1.6, 1.68, "1.7", " L")
+_sup(L["youdo"][6], [{"k": "numberline", "from": 4.2, "to": 4.4, "step": 0.01, "decimals": 2, "labels": [4.2, 4.25, 4.3, 4.35, 4.4], "marks": [4.25, 4.34]}],
+     ["1. Lay a strip from 4.20 to 4.40 in hundredths.", "2. Put counters on the 2 halfway points: 4.25 and 4.35.", "3. 4.25 rounds up to 4.3; 4.35 rounds up to 4.4, so stop at 4.34."],
+     ["1. Shade from 4.25 to 4.34.", "2. The ends are the smallest and largest."], "“Halfway below 4.3 rounds up to 4.3. Halfway above 4.3 rounds up past it.”")
+RD(L["youdo"][7], 9.9, 9.96, "10.0")
+RD(L["exit"][0], 6.5, 6.51, "6.5")
+RD(L["exit"][1], 8.4, 8.45, "8.5")
+
+_warm(L, [
+    gd(intro="In this box we multiply 7 × 6.", point="7 × 6 is 7 groups of 6: 5 × 6 = 30 and 2 × 6 = 12 make 42.", steps=["5 × 6 = 30.", "2 × 6 = 12.", "30 + 12 = 42."],
+       ell="Frame: “7 times 6 is ___.”", tier2="Multiplication chart: column 7, down to row 6.", watch="Writing 36 or 48. Response: “7 groups of 6.”",
+       tools=[{"k": "multchart", "col": 7, "row": 6}],
+       support=dict(concrete=["Make 7 rows of 6 counters.", "Split after 5 rows: 30 and 12."], visual=["Draw a 7 by 6 array split after 5 rows."],
+                    say="“7 rows of 6 is 42.”", tools=[{"k": "array", "rows": 7, "cols": 6, "split": 5, "showTotal": True}])),
+    gd(intro="In this box we round 8.3 to the nearest whole number.", point="8.3 is between 8 and 9. It is before 8.5, so it rounds to 8.",
+       steps=["Find 8 and 9.", "Halfway is 8.5.", "8.3 is before it: 8."], ell="Frame: “8.3 rounds to ___.”", tier2="Number line 8 to 9 in tenths.",
+       watch="Writing 9. Response: “Is 8.3 past 8.5?”", tools=[{"k": "numberline", "from": 8, "to": 9, "step": 0.1, "decimals": 1, "labels": [8, 8.5, 9], "marks": [8.3]}],
+       support=dict(concrete=["Put a counter on 8.3 on a strip from 8 to 9.", "Count the tenths to each end: 3 and 7."], visual=["Draw 8 to 9 with 8.5 marked.", "Mark 8.3."],
+                    say="“8.3 is only 3 tenths from 8.”", tools=[{"k": "numberline", "from": 8, "to": 9, "step": 0.1, "decimals": 1, "labels": [8, 8.5, 9], "marks": [8.3]}])),
+    gd(intro="In this box we multiply 34 × 6.", point="34 × 6 is 30 × 6 and 4 × 6: 180 + 24 = 204.", steps=["30 × 6 = 180.", "4 × 6 = 24.", "180 + 24 = 204."],
+       ell="Frame: “34 times 6 is ___.”", tier2="Area model with 30 and 4.", watch="Writing 184 (forgot the exchange). Response: “4 × 6 = 24: 2 tens to add.”",
+       tools=[{"k": "column", "op": "x", "a": 34, "b": 6}, {"k": "array", "rows": 6, "cols": 34, "split": 30}],
+       support=dict(concrete=["Make 6 rows of 34 with place value counters: 3 tens and 4 ones each.", "Count the tens: 18 tens = 180. Ones: 24."],
+                    visual=["Draw an area model: 30 and 4 across, 6 down.", "180 + 24 = 204."], say="“We multiply the tens and the ones, then add.”",
+                    tools=[{"k": "column", "op": "x", "a": 34, "b": 6}])),
+    gd(intro="In this box we write 7 tenths as a decimal.", point="7/10 is 7 tenths. The tenths digit is the first after the point: 0.7.", steps=["7 tenths.", "0 ones.", "Write 0.7."],
+       ell="Frame: “7 tenths is ___.”", tier2="Decimal grid: shade 7 columns.", watch="Writing 7.10 or 0.07. Response: “Tenths are the first place after the point.”",
+       tools=[{"k": "decimalgrid", "shaded": 70}, {"k": "pvchart", "cols": ["O", "t"], "digits": 0.7}],
+       support=dict(concrete=["Shade 7 of 10 strips on a tenths grid.", "Put 7 counters in the tenths column."], visual=["Draw a bar in 10 parts. Shade 7.", "Write 0.7."],
+                    say="“7 out of 10 equal parts is 7 tenths: 0.7.”", tools=[{"k": "decimalgrid", "grid": 10, "shaded": 7}])),
+])

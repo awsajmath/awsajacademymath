@@ -173,3 +173,78 @@ attach(L, {
           "Read the question aloud.", "Read aloud.", "Writing 33. Note it.", reveals="Chooses a method and interprets the answer."),
     ],
 })
+
+
+# ---------- 26 Nov: Visual / concrete support card on every problem + warm-up guides (QA qw6 part 4)
+from lessons import _gd as _gd26
+def _S(c, v, s, t, i=None):
+    return dict(concrete=c, visual=v, say=s, tools=t, **({"ideas": i} if i else {}))
+def _PW(n, a, b, d):
+    return _S([f"Make {n} with place value counters.", f"Split the counters into 2 piles: {a} and {b}.", f"Share each pile into {d} groups: {a // d} and {b // d}.", f"Put them together: {n // d}."],
+              [f"Draw a part-whole model: {n} on top, {a} and {b} below.", f"Write ÷ {d} under each part: {a // d} and {b // d}.", f"Add: {n // d}."],
+              f"“{a} and {b} both divide by {d}, and they make {n}.”", [PW_T(n, [a, b]), {"k": "equalgroups", "groups": d, "each": n // d, "total": n}])
+def _FA(n, d1, d2):
+    m = n // d1
+    return _S([f"Make {n} with counters. Share into {d1} groups: {m} in each.", f"Take one group of {m}. Share it into {d2}: {m // d2}."],
+              [f"Bar of {n} in {d1} parts: {m}.", f"Split one part into {d2}: {m // d2}."], f"“÷ {d1 * d2} is ÷ {d1}, then ÷ {d2}, because {d1} × {d2} = {d1 * d2}.”",
+              [{"k": "barmodel", "mode": "share", "total": n, "groups": d1, "each": m}, {"k": "barmodel", "mode": "share", "total": m, "groups": d2, "each": m // d2}])
+def _RM(n, d, unit, up):
+    q, r = divmod(n, d)
+    end = f"{r} are left, so 1 more {unit}: {q + 1}." if up else f"{r} are left: only {q} full {unit}s."
+    return _S([f"Use counters: make groups of {d} from {n} (use tens to go faster).", f"Count the full groups: {q}.", end],
+              [f"Bar model: {q} full bars of {d} and a part bar of {r}.", end], "“What does the remainder mean here?”",
+              [{"k": "barmodel", "mode": "group", "total": n, "each": d, "groups": q}, {"k": "column", "op": "÷", "a": n, "b": d}])
+_SUP = {
+    "prereq": [
+        _S(["Take 6 hundred counters. Share into 6 groups: 1 hundred each."], ["Draw 6 circles with 100 in each."], "“6 hundreds ÷ 6 = 1 hundred.”", [EQG_T(6, 100)]),
+        _S(["Take 18 ten counters. Share into 6 groups: 3 tens each = 30."], ["Draw 6 circles with 3 tens in each."], "“18 tens ÷ 6 = 3 tens.”", [EQG_T(6, 30)]),
+        _PW(84, 80, 4, 4),
+    ],
+    "ido": [_PW(560, 400, 160, 4), _FA(720, 2, 3), _RM(130, 40, "bus", True)],
+    "wedo": [
+        _PW(780, 600, 180, 6),
+        _S(["Take 48 counters. Halve 3 times: 24, 12, 6. That is ÷ 8, not ÷ 6.", "Now halve once (24) and share into 3 (8): 48 ÷ 6 = 8."], ["Write 2 × 2 × 2 = 8 and 2 × 3 = 6."],
+           "“The factors must multiply to 6.”", [{"k": "barmodel", "mode": "share", "total": 48, "groups": 6, "each": 8}]),
+        _S(["Show 68 thousands with counters. Share into 2: 34 thousands.", "÷ 10: slide each counter 1 place right: 3,400."], ["Write 20 = 2 × 10. 68,000 ÷ 2 = 34,000; ÷ 10 = 3,400."],
+           "“÷ 20 is ÷ 2, then ÷ 10.”", [{"k": "pvchart", "digits": "34,000", "cols": ["TTh", "Th", "H", "T", "O"]}]),
+    ],
+    "youdo": [
+        _PW(840, 800, 40, 4), _PW(636, 600, 36, 6), _FA(480, 2, 3), _PW(952, 700, 252, 7),
+        _S(["Check each with counters or a multiplication fact: 200 × 2.5 = 500, 300 × 4 = 1,200, 60 × 80 = 4,800, 5 × 18 = 90."], ["Write the multiplication check under each card."],
+           "“Check with multiplication.”", [{"k": "multchart", "col": 6}, {"k": "barmodel", "mode": "share", "total": 90, "groups": 5, "each": 18}]),
+        _RM(255, 6, "box", False),
+        _S(["Share QR 960 in play notes into 8 piles: QR 120 each (1 football).", "Make 5 piles of QR 120: QR 600."], ["Bar of 960 in 8 parts of 120.", "Then 5 parts of 120 = 600."],
+           "“First the price of 1, then 5.”", [{"k": "barmodel", "mode": "share", "total": 960, "groups": 8, "each": 120}, {"k": "barmodel", "mode": "equal", "groups": 5, "each": 120, "total": 600}]),
+        _RM(532, 24, "bus", True),
+    ],
+    "exit": [_PW(868, 800, 68, 4), _RM(768, 24, "coach", True)],
+}
+_SUP["exit"][1]["concrete"][2] = "No people are left: 32 coaches."
+_SUP["exit"][1]["visual"] = ["Bar model: 32 full bars of 24.", "No part bar: exactly 32 coaches."]
+for _k, _rows in _SUP.items():
+    assert len(_rows) == len(L[_k]), (_k, len(_rows), len(L[_k]))
+    for _p, _s in zip(L[_k], _rows):
+        _p["guide"] = _p["guide"] + _gd26(support=_s)
+L["warm4_guides"] = [
+    _gd26(intro="In this box we divide 72 by 8.", steps=["Think: 8 × ? = 72.", "8 × 9 = 72.", "72 ÷ 8 = 9."], point="Division undoes multiplication: 72 shared into 8 groups is 9 each.",
+          ell="Frame: “72 divided by 8 is ___.”", tier2="Multiplication chart, column 8.", watch="Writing 8 or 7. Response: “Check: 8 × 9.”", tools=[{"k": "multchart", "col": 8, "hit": [9, 8]}],
+          support=_S(["Take 72 counters. Share into 8 groups: 9 each."], ["Draw an 8 by 9 array. Count one row: 9."], "“8 groups of 9 make 72.”", [EQG_T(8, 9)])),
+    _gd26(intro="In this box we divide 1,368 by 4.", steps=["13 hundreds ÷ 4 = 3, 1 left: exchange.", "16 tens ÷ 4 = 4.", "8 ones ÷ 4 = 2: 342."], point="We share each place and exchange what is left into the next place.",
+          ell="Frame: “1,368 divided by 4 is ___.”", tier2="Place value counters in 4 groups.", watch="Writing 3,042 (a 0 for the thousands). Response: “1 thousand: exchange for 10 hundreds.”",
+          tools=[COL_T(1368, 4)],
+          support=_S(["Make 1,368 with counters. Exchange the thousand for 10 hundreds: 13 hundreds.", "Share into 4 groups, exchanging what is left.", "Each group: 342."],
+                     ["Part-whole: 1,368 = 1,200 + 160 + 8. ÷ 4: 300 + 40 + 2."], "“Share each place equally.”", [PW_T(1368, [1200, 160, 8])])),
+    _gd26(intro="In this box we subtract 1,236 from 5,000.", steps=["Count on from 1,236 to 1,300 (64), to 2,000 (700), to 5,000 (3,000).", "64 + 700 + 3,000 = 3,764."],
+          point="Counting on finds the difference without exchanging across all the zeros.", ell="Frame: “5,000 take away 1,236 is ___.”", tier2="Number line.",
+          watch="Writing 4,236 (took the smaller digit from the bigger). Response: “Count on from 1,236.”", tools=[{"k": "column", "op": "-", "a": "5,000", "b": "1,236"}],
+          support=_S(["Make 5,000 with thousands counters. Exchange 1 thousand for 10 hundreds, and so on.", "Take away 1,236. Count: 3,764."],
+                     ["Number line: 1,236 → 1,300 → 2,000 → 5,000. Add the jumps."], "“Count on to find the difference.”",
+                     [{"k": "numberline", "from": 1000, "to": 5000, "step": 250, "marks": [1236, 1300, 2000, 5000]}])),
+    _gd26(intro="In this box we round 4,567 to the nearest 100.", steps=["It is between 4,500 and 4,600.", "The tens digit is 6.", "6 rounds up: 4,600."], point="4,567 is past 4,550 (halfway), so it is closer to 4,600.",
+          ell="Frame: “It rounds to ___.”", tier2="Number line 4,500 to 4,600.", watch="Writing 4,500 or 5,000. Response: “Nearest 100: which hundreds is it between?”",
+          tools=[{"k": "numberline", "from": 4500, "to": 4600, "step": 10, "labels": "ends", "marks": [4550, 4567]}],
+          support=_S(["Floor line 4,500 to 4,600. Stand on 4,567.", "Which end is closer? 4,600."], ["Mark 4,500, 4,550, 4,600 and 4,567."], "“Which hundred is it closer to?”",
+                     [{"k": "numberline", "from": 4500, "to": 4600, "step": 10, "labels": "ends", "marks": [4550, 4567]}])),
+]
+for _w, _g in zip(L["warm4"], L["warm4_guides"]):
+    _w["guide"] = _g

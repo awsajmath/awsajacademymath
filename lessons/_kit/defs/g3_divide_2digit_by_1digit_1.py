@@ -26,9 +26,9 @@ L = dict(
         dict(q='<p class="big">46 + 38 =</p>', a="84", slide="46 + 38 = ___", strand="Add and subtract", when="fluency", calc=True),
         dict(q=f'Write the number.<div class="vis">{svg.base10_hto(3, 4, 2, s=8)}</div><p class="frame">{BOX}</p>', a="342",
              slide="Write the number: 3 hundreds, 4 tens, 2 ones.", strand="Place value", when="last week"),
-        dict(q='<p class="big">2 1/4 + 1 2/4 =</p>', a="3 3/4", slide="2 1/4 + 1 2/4 = ___", strand="Fractions", when="last month", calc=True),
-        dict(q=f'Find the total.<div class="vis">{coins_svg([50, 25, 10, 10], grade="Grade 3")}</div><p class="frame">QR {BOX}</p>', a="QR 0.95",
-             slide="Find the total: 0.50, 0.25, 0.10 and 0.10.", strand="Money", when="last term"),
+        dict(q='<p class="big">1/5 + 2/5 =</p>', a="3/5", slide="1/5 + 2/5 = ___", strand="Fractions", when="last month", calc=True),
+        dict(q=f'Find the total.<div class="vis">{coins_svg([50, 25, 10, 10], grade="Grade 3")}</div><p class="frame">{BOX} dh</p>', a="95 dh",
+             slide="Find the total: 50 dh, 25 dh, 10 dh and 10 dh.", strand="Money", when="last term"),
     ],
     prereq=[
         dict(q=f'Complete the part-whole model.<div class="vis">{svg.part_whole(84, [80, None], r=34)}</div>', a="4", slide="84 = 80 + ___"),
@@ -80,7 +80,7 @@ L = dict(
              work=frame(f'92 ÷ 4 = {BOX}'), a="23: 2 tens and 3 ones in each row (exchange 1 ten for 10 ones)"),
         dict(stars=2, prompt="Kim has 84 beads. Kim shares them equally between 6 friends. How many beads does each friend get?",
              svg=pwd(84, [None, None], 6), work=frame(f'{BOX} beads'), a="14 beads (60 and 24: 10 + 4)"),
-        dict(stars=3, prompt="Write <, > or =.", work=frame(f'51 ÷ 3 = {BOX}') + frame(f'64 ÷ 4 = {BOX}') + big('51 ÷ 3 ◯ 64 ÷ 4'), a="17 and 16. 17 > 16, so 51 ÷ 3 > 64 ÷ 4."),
+        dict(stars=3, prompt="Write <, > or =.", work=frame(f'90 ÷ 6 = {BOX}') + frame(f'64 ÷ 4 = {BOX}') + big('90 ÷ 6 ◯ 64 ÷ 4'), a="15 and 16. 15 < 16, so 90 ÷ 6 < 64 ÷ 4."),
         dict(stars=3, prompt="Which partition makes 78 ÷ 6 easier? Circle it.", work=choices(["70 and 8", "60 and 18"]) + frame(f'78 ÷ 6 = {BOX}'),
              a="60 and 18 (both in the 6 times table). 10 + 3 = 13"),
     ],
@@ -98,7 +98,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> tens first, then ones. A leftover ten does not mean “I can't”: exchange it. One row is one group: read one row for the answer.</div>
 <h4>Key model</h4><p>Place value counters shared into a Tens | Ones chart (one row per group), next to a part-whole model with ÷ on each part.</p>
 <h4>Avoid</h4><p>Short division notation (“bus stop”). It is a later step.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: add, place value, fractions, money.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: add and subtract (fluency), place value (last week), fractions (last month), money (last term).</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Partition: 84 = 80 + 4.</li><li>Divide a multiple of 10: 80 ÷ 4 = 20.</li><li>1 ten = 10 ones.</li></ul>
 <div class="dnm"><b>Gate:</b> if 1 ten = 10 ones is not secure, the leftover-ten problems (52 ÷ 4, 96 ÷ 4) will stall. Run the TA pre-teach: swap 1 ten counter for 10 ones with real counters.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>divide</b> = share equally into groups</li><li><b>exchange</b> = swap 1 ten for 10 ones</li><li><b>partition</b> = split a number into parts</li></ul>
@@ -234,11 +234,11 @@ for p, g in zip(L["youdo"], [
         tell="“Share equally: that means divide.”", ell="Pre-teach “equally” (the same for each). Frame: “Each friend gets ___ beads.”",
         tier2="Give the parts 60 and 24.", watch="Partitioning 80 + 4. Response: “Does 80 divide by 6?”"),
     _gd(intro="In this problem we compare two divisions.",
-        steps=["Work out 51 ÷ 3 = 17.", "Work out 64 ÷ 4 = 16.", "Compare: 17 is greater than 16.", "Write >."],
-        tools=[PW(51, [30, 21]), PW(64, [40, 24])],
-        point="★★★ Work out both sides, then compare the answers.", student="“17 is greater than 16, so 51 ÷ 3 is greater.”",
+        steps=["Work out 90 ÷ 6 = 15.", "Work out 64 ÷ 4 = 16.", "Compare: 15 is less than 16.", "Write <."],
+        tools=[PW(90, [60, 30]), PW(64, [40, 24])],
+        point="★★★ Work out both sides, then compare the answers.", student="“15 is less than 16, so 90 ÷ 6 is less.”",
         tell="“Work out both sides first.”", ell="Frame: “___ is greater than ___.”",
-        tier2="Give a multiplication chart.", watch="Choosing < because 51 < 64. Response: “Compare the answers, not the first numbers.”",
+        tier2="Give a multiplication chart.", watch="Choosing > because 90 > 64. Response: “Compare the answers, not the first numbers.”",
         reveals="Divides fluently and compares."),
     _gd(intro="In this problem we choose a good partition for 78 ÷ 6.",
         steps=["Check 70 and 8: does 70 divide by 6? No.", "Check 60 and 18: both are in the 6 times table.", "60 ÷ 6 = 10. 18 ÷ 6 = 3.", "10 + 3 = 13."],
@@ -262,3 +262,112 @@ for p, g in zip(L["exit"], [
         tier2="Counters allowed; no adult prompting.", watch="Writing 10 + 8 = 108. Note who joins the digits.",
         reveals="Uses an exchange partition (24 ones)."),
 ]): p["guide"] = g
+
+
+# ---------- 26 Nov: Visual / concrete support card on every problem, warm-up guides with tools ----------
+def S(concrete, visual, say, ideas, *tools):
+    return dict(concrete=concrete, visual=visual, say=say, ideas=ideas, tools=list(tools))
+
+
+SUP = {
+    "prereq": [
+        S(["Build 84 with 8 ten counters and 4 one counters.", "Move the tens to one side: 80.", "Count the ones left: 4."],
+          ["Draw 8 sticks and 4 dots.", "Ring the sticks: 80. Ring the dots: 4."],
+          "“84 is 8 tens and 4 ones. The parts are 80 and 4.”", "Try 64 = 60 + ___ first.", PW(84, [80, "?"]), PVC(84)),
+        S(["Put 8 ten counters on the table.", "Share them into 4 rows, one at a time.", "Each row has 2 tens: 20."],
+          ["Draw 4 circles.", "Draw 8 tens, one in each circle in turn.", "2 tens in each: 20."],
+          "“8 ÷ 4 = 2, so 8 tens ÷ 4 = 2 tens. 2 tens is 20.”", "Try 8 ÷ 4 with one counters first.", PVC(80), EQ(4, 20)),
+        S(["Put 1 ten rod next to 10 one cubes.", "Line them up: the same length.", "Swap the rod for the 10 cubes."],
+          ["Draw a ten frame.", "Fill it: 10 dots.", "A full ten frame is 1 ten."],
+          "“1 ten is the same as 10 ones. We can swap them.”", "Count the cubes in a rod with a partner.", {"k": "tenframe", "count": 10}, PVC(10)),
+    ],
+    "ido": [
+        S(["Build 84 with 8 tens and 4 ones.", "Make 4 rows. Deal the tens, one at a time.", "Deal the ones.", "Count one row: 21."],
+          ["Draw a Tens | Ones chart with 4 rows.", "Draw 2 tens and 1 one in each row.", "Read one row: 21."],
+          "“Share the tens first. Then share the ones. One row is one group.”", "Try 44 ÷ 4 first.", PVC(84), EQ(4, 21)),
+        S(["Build 96. Deal the 9 tens into 4 rows: 1 ten is left.", "Swap that ten for 10 ones: 16 ones.", "Deal the 16 ones: 4 each.", "Count one row: 24."],
+          ["Draw the chart with 4 rows.", "Cross out the left ten. Draw 10 ones.", "Share 16 ones."],
+          "“A ten that is left is 10 ones. 10 ones can be shared.”", "Try 48 ÷ 4 (no exchange) first.", PVC(96), PW(96, [80, 16])),
+        S(["Build 51. Deal 5 tens into 3 rows: 2 tens left.", "Swap 2 tens for 20 ones. Now 21 ones.", "Deal the 21 ones: 7 each.", "One row: 17."],
+          ["Draw the part-whole: 51 = 30 + 21.", "30 ÷ 3 = 10, 21 ÷ 3 = 7.", "10 + 7 = 17."],
+          "“2 tens are left. We exchange both of them.”", "Try 33 ÷ 3 first.", PVC(51), PW(51, [30, 21])),
+    ],
+    "wedo": [
+        S(["Build 66.", "Deal the 6 tens into 3 rows.", "Deal the 6 ones.", "One row: 22."],
+          ["Draw 2 tens and 2 ones in each row.", "Check: 3 rows of 22 is 66."],
+          "“Each row is the same. One row is the answer.”", "Partner A deals, partner B checks the rows are equal.", PVC(66), EQ(3, 22)),
+        S(["Build 52. Deal 4 tens: 1 ten and 2 ones left.", "Swap the ten for 10 ones: 12 ones.", "Deal 12 ones: 3 each.", "One row: 13."],
+          ["Draw the left ten crossed out and 10 ones.", "Share 12 ones into 4 rows."],
+          "“Tiny can do it. Exchange the ten, then share.”", "Act it out: one student is Tiny.", PVC(52), PW(52, [40, 12])),
+        S(["Build 30 and 27 with counters.", "Share 30 into 3 groups: 10.", "Share 27 into 3 groups: 9.", "10 + 9 = 19."],
+          ["Draw 3 circles.", "Put 10 and 9 in each circle.", "19 in each."],
+          "“30 and 27 are both in the 3 times table, so both share equally.”", "Try 50 and 7 to see why it is hard.", PW(57, [30, 27]), EQ(3, 19)),
+        S(["Build 60 with 6 tens. Deal into 4 rows: 2 tens left.", "Swap 2 tens for 20 ones. Deal 5 each: 15.", "Share 8 ones: 2 each.", "15 + 2 = 17."],
+          ["Draw the part-whole: 60 and 8.", "Write 15 and 2 under them.", "15 + 2 = 17."],
+          "“60 ÷ 4 needs an exchange too.”", "Check with 4 × 17 = 68.", PW(68, [60, 8]), EQ(4, 17)),
+    ],
+    "youdo": [
+        S(["Build 86: 8 tens and 6 ones.", "Deal into 2 rows.", "One row: 4 tens and 3 ones."],
+          ["Draw the part-whole: 80 and 6.", "80 ÷ 2 = 40, 6 ÷ 2 = 3.", "40 + 3 = 43."],
+          "“Halve the tens. Halve the ones. Put them together.”", "Try 46 ÷ 2 first.", PW(86, [80, 6]), EQ(2, 43)),
+        S(["Build 48 in 4 rows.", "Cover all rows but one.", "Count: 1 ten and 2 ones."],
+          ["Ring one row.", "Write 12."], "“One row is one group. Read one row.”", "Point and count with a partner.", PVC(48), EQ(4, 12)),
+        S(["Build 69.", "Split tens and ones: 60 and 9.", "Deal each into 3 rows."],
+          ["Draw the part-whole: 60 and 9.", "60 ÷ 3 = 20, 9 ÷ 3 = 3.", "23."],
+          "“Partition into tens and ones. Divide each part.”", "Try 36 ÷ 3 first.", PW(69, [60, 9]), PVC(69)),
+        S(["Build 72. Deal 7 tens into 3 rows: 1 ten left.", "Swap it for 10 ones: 12 ones.", "Deal 12 ones: 4 each. One row: 24."],
+          ["Draw the part-whole: 60 and 12.", "60 ÷ 3 = 20, 12 ÷ 3 = 4.", "24."],
+          "“70 does not share into 3, so we use 60 and 12.”", "Try 63 ÷ 3 first.", PW(72, [60, 12]), PVC(72)),
+        S(["Build 92. Deal 9 tens into 4 rows: 1 left.", "Swap it: 12 ones.", "Deal 3 each. One row: 23."],
+          ["Draw the chart with 4 rows.", "Draw 2 tens and 3 ones in each row."], "“Exchange the leftover ten, then share the ones.”",
+          "Try 82 ÷ 2 first.", PVC(92), SH(92, 4, 23)),
+        S(["Use 84 beads or counters.", "Share them onto 6 plates, 10 each first.", "Share the 24 left: 4 each. 14."],
+          ["Draw 6 circles.", "Write 10 in each, then 4 more.", "14 beads each."],
+          "“Shares equally means divide. Each friend gets the same.”", "Act it out with 6 students.", EQ(6, 14), PW(84, [60, 24])),
+        S(["Build 90 and share into 6 rows: 15.", "Build 64 and share into 4 rows: 16.", "Compare the rows."],
+          ["Draw two part-wholes: 60 and 30, 40 and 24.", "Write 15 and 16.", "15 < 16."],
+          "“Compare the answers, not the starting numbers.”", "Try 40 ÷ 2 ◯ 60 ÷ 2 first.", PW(90, [60, 30]), PW(64, [40, 24])),
+        S(["Build 78.", "Try 70 and 8: deal 70 into 6. It does not share equally.", "Try 60 and 18: both share. 10 + 3 = 13."],
+          ["Draw both part-wholes.", "Cross out 70 and 8.", "60 ÷ 6 = 10, 18 ÷ 6 = 3."],
+          "“A good partition uses numbers in the 6 times table.”", "Read down the 6s column first.", PW(78, [60, 18]), {"k": "multchart", "col": 6}),
+    ],
+    "exit": [
+        S(["Build 63.", "Split 60 and 3.", "Deal each into 3 rows: 21."], ["Draw the part-whole: 60 and 3.", "20 + 1 = 21."],
+          "“Divide the tens part, then the ones part.”", "Use only after the exit ticket, to reteach.", PW(63, [60, 3]), PVC(63)),
+        S(["Build 30 and 24.", "Deal each into 3 rows.", "10 + 8 = 18."], ["Draw 3 circles.", "Write 10 and 8 in each.", "18."],
+          "“24 is from an exchange. 24 ÷ 3 = 8.”", "Use only after the exit ticket, to reteach.", PW(54, [30, 24]), EQ(3, 18)),
+    ],
+}
+for _sec, _lst in SUP.items():
+    assert len(_lst) == len(L[_sec]), _sec
+    for _p, _s in zip(L[_sec], _lst): _p["guide"] += _gd(support=_s)
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we add.", steps=["Add the tens: 40 + 30 = 70.", "Add the ones: 6 + 8 = 14.", "70 + 14 = 84."],
+        point="Partition into tens and ones, then add the parts.", ell="Frame: “46 + 38 = ___.”", tier2="Use base 10 to build both numbers.",
+        watch="Writing 74 (forgets the exchanged ten). Response: “6 + 8 is 14: 1 ten and 4 ones.”",
+        tools=[{"k": "column", "op": "+", "a": 46, "b": 38}, {"k": "numberline", "from": 40, "to": 90, "step": 2, "jumps": [[46, 76, "+30"], [76, 84, "+8"]]}],
+        support=S(["Build 46 and 38 with base 10.", "Join the ones: 14. Exchange 10 ones for 1 ten.", "Count: 84."],
+                  ["Draw a number line from 46.", "Jump + 30 to 76, + 8 to 84."], "“10 ones make 1 ten, so we exchange.”", "Try 46 + 30 first.",
+                  {"k": "column", "op": "+", "a": 46, "b": 38})),
+    _gd(intro="In this box we write a number from base 10.", steps=["Count the hundreds: 3.", "Count the tens: 4.", "Count the ones: 2. Write 342."],
+        point="Each block shows a place: hundreds, tens, ones.", ell="Frame: “3 hundreds, 4 tens and 2 ones is ___.”", tier2="Touch each block as you count.",
+        watch="Writing 342 with gaps or 324. Response: “Hundreds, then tens, then ones.”",
+        tools=[{"k": "pvchart", "digits": 342}],
+        support=S(["Build 342 with base 10 blocks.", "Put them on a place value chart."], ["Draw H T O columns.", "Write 3, 4, 2."],
+                  "“The place tells us what the digit is worth.”", "Try 2 hundreds, 1 ten, 5 ones first.", {"k": "pvchart", "digits": 342})),
+    _gd(intro="In this box we add fractions with the same denominator.", steps=["The denominator is 5: fifths.", "Add the numerators: 1 + 2 = 3.", "Write 3 fifths."],
+        point="1 fifth + 2 fifths = 3 fifths. The denominator stays the same: the parts are the same size.", ell="Frame: “1 fifth and 2 fifths is ___ fifths.”",
+        tier2="Shade a fraction bar in fifths.", watch="Adding the denominators (3 tenths). Response: “Are the parts still fifths?”",
+        tools=[{"k": "fractionbar", "den": 5, "shaded": 3}],
+        support=S(["Take a strip cut into 5 equal parts.", "Color 1 part, then 2 more.", "Count: 3 fifths."],
+                  ["Draw a bar in 5 equal parts.", "Shade 1, then 2 more."], "“We count fifths: 1 fifth, 2 fifths, 3 fifths.”",
+                  "Try 1 fifth + 1 fifth first.", {"k": "fractionbar", "den": 5, "shaded": 3})),
+    _gd(intro="In this box we find the total of coins.", steps=["Start with the biggest coin: 50 dh.", "Count on: 75, 85, 95.", "Write 95 dh."],
+        point="Count on from the biggest coin: 95 dirhams.", ell="Frame: “The total is ___ dh.”", tier2="Use play coins and count on aloud.",
+        watch="Writing 4 (counts the coins). Response: “Count the value, not the coins.”",
+        tools=[{"k": "coins", "coins": [50, 25, 10, 10], "grade": 3}],
+        support=S(["Lay out play coins: 50 dh, 25 dh, 10 dh, 10 dh.", "Count on from the biggest."], ["Draw the coins in order.", "Write the running total under each."],
+                  "“Start with the biggest coin, then count on.”", "Try 50 dh + 25 dh first.", {"k": "coins", "coins": [50, 25, 10, 10], "grade": 3})),
+]
+for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g

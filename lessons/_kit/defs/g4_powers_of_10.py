@@ -16,10 +16,10 @@ GT = (1, 10, 100, 1000)
 
 WARM4 = [
     calc("48 ÷ 6 =", "8", "Divide", "fluency"),
-    Wm(wq("How many minutes from 7:15 to 7:50?", None, "{B} minutes"), "35", "7:15 to 7:50 is ___ minutes",
+    Wm(wq("Find the minutes from 7:15 to 7:50.", None, "{B} minutes"), "35", "7:15 to 7:50 is ___ minutes",
        "Time", "last term"),
     Wm(wq("Find the perimeter of the square.", square(6), "{B} cm"), "24", "A square with 6 cm sides. Perimeter = ___ cm", "Perimeter", "last term"),
-    Wm(wq("How many right angles does a square have?", None, "{B}"), "4", "A square has ___ right angles.", "Angles", "last term"),
+    Wm(wq("Count the right angles in a square.", None, "{B}"), "4", "Count the right angles in a square. ___", "Angles", "last term"),
 ]
 
 L = dict(
@@ -31,7 +31,7 @@ L = dict(
     ccss="4.NBT.A.1, 5.NBT.A.2",
     wrm="WRM Year 5 · Autumn Block 1 · Step 6",
     prereq=[
-        Q("How many ones make 1 ten?", "10", "How many ones make 1 ten?", None, "{B} ones"),
+        Q("Complete.", "10", "___ ones make 1 ten.", None, "{B} ones make 1 ten."),
         Q("Complete.", "60", "10 times the size of 6 is ___.", None, "6 × 10 = {B}"),
         Q("Name the places. Write the missing place.", "H", "Th, ___, T, O", None, "Th, {B}, T, O"),
     ],
@@ -71,8 +71,8 @@ L = dict(
              a="400 and 80. × 10 twice moves the digits 2 places: × 100."),
     ],
     exit=[
-        dict(wide=True, prompt="How many tens are there in 2,000?", work=fr("{B} tens"), a="200"),
-        dict(wide=True, prompt="What is one-tenth the size of 830?", svg=gat(GT, hl=[(100, 8), (10, 3)]), work=fr("{B}"), a="83"),
+        dict(wide=True, prompt="Find the number of tens in 2,000.", work=fr("{B} tens"), a="200"),
+        dict(wide=True, prompt="Find one-tenth the size of 830.", svg=gat(GT, hl=[(100, 8), (10, 3)]), work=fr("{B}"), a="83"),
     ],
 )
 L["student_intro"] = "In this lesson we will make numbers 10 times the size and one-tenth the size. The digits move 1 place."
@@ -173,3 +173,100 @@ attach(L, {
           "Writing 8,300. Note it.", reveals="One-tenth is 1 row down."),
     ],
 })
+
+# ---- 27 Nov QA (qw5 b05): visual / concrete support cards, warm-up notes and pre-loaded tools
+from lessons import _gd as _gd0  # noqa: E402
+
+
+def S(concrete, visual, say, tools, ideas=None, ptools=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas:
+        d["ideas"] = ideas
+    return (d, ptools)
+
+
+def _sup(L, d):
+    for sec, lst in d.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, (s, pt) in zip(L[sec], lst):
+            kw = dict(getattr(p["guide"], "kw", {}) or {})
+            kw["support"] = s
+            if pt is not None:
+                kw["tools"] = pt
+            p["guide"] = gd(**kw)
+
+C4 = ["Th", "H", "T", "O"]
+H3 = ["H", "T", "O"]
+_sup(L, {
+    "prereq": [
+        S(["Line up 10 unit cubes next to 1 rod.", "They are the same length: 10 ones = 1 ten."], ["Draw 10 dots in a ten frame. Ring it: 1 ten."], "“10 of these make 1 of those.”",
+          [PVT(10, ["T", "O"]), {"k": "tenframe", "count": 10}]),
+        S(["Make 6 rods of 10 cubes.", "Count in tens: 10, 20 ... 60."], ["Chart: 6 in the ones; arrow to 6 in the tens."], "“6 tens are 60: 10 times the size of 6.”",
+          [{"k": "array", "rows": 6, "cols": 10, "showTotal": True}, PVT(60, ["T", "O"])]),
+        S(["Lay place cards O, T, H, Th from right to left.", "Say each name."], ["Write the place headings over 1,234."], "“Each place is 10 times the place on its right.”", [PVT(1234, C4)]),
+    ],
+    "ido": [
+        S(["Put digit cards 5, 1, 3 on a chart.", "Slide every card 1 place left. Put a 0 card in the ones.", "Slide again: 51,300."],
+          ["Draw arrows from each digit 1 place left."], "“The digits move; the 0 holds the ones.”", [PVT(513, C5), PVT(5130, C5), PVT(51300, C5)]),
+        S(["Put a counter on 6 on the Gattegno chart.", "Move it up 1 row: 60. Up 2 more rows: 6,000."], ["Draw 6 → 60 → 600 → 6,000 with × 10 on each arrow."],
+          "“Each row up is 10 times the size.”", [PVT(6, C4), PVT(6000, C4)]),
+    ],
+    "wedo": [
+        S(["Build 200 with 2 flats.", "Swap each flat for 10 rods: 20 rods."], ["Count in tens on a number line to 200: 20 jumps."], "“Each hundred is 10 tens.”",
+          [PVT(200, H3), {"k": "numberline", "from": 0, "to": 200, "step": 10, "labels": [0, 100, 200]}], ptools=[PVT(200, H3), PVT(1000, C4)]),
+        S(["Put digit cards 4, 3 on a chart.", "Slide them 1 place left. Put 0 in the ones: 430."], ["Draw the arrows: 1 place left."], "“1 place left is 10 times the size.”",
+          [PVT(43, C5), PVT(430, C5)], ptools=[PVT(43, C5), PVT(430, C5)]),
+        S(["Put counters on 400 and 30 on the Gattegno chart.", "Move each down 1 row: 40 and 3."], ["Digit cards 4, 3, 0: slide 1 place right: 43."],
+          "“One-tenth: 1 place right, 1 row down.”", [PVT(430, C5), PVT(43, C5)]),
+        S(["Make 6 with 6 cubes. × 10: 6 rods. × 10 again: 6 flats = 600."], ["Draw 6 → 60 → 600. Compare 6 × 20 = 120."], "“× 10 twice is × 100.”",
+          [PVT(6, H3), PVT(600, H3), {"k": "compare", "a": 600, "b": 120}]),
+    ],
+    "youdo": [
+        S(["Put digit cards 2, 7, 4 on a chart.", "Slide each 1 place left. 0 in the ones."], ["Draw the arrows."], "“2,740 is 10 times the size of 274.”", [PVT(274, C5), PVT(2740, C5)]),
+        S(["Build 2,000 with 2 big cubes. Swap each for 10 flats: 20.", "5,200: 5 big cubes = 50 flats, + 2 flats = 52."], ["Cover the tens and ones in 5,200. Read 52."],
+          "“Each thousand is 10 hundreds.”", [PVT(2000, C4), PVT(5200, C4)], ptools=[PVT(2000, C4), PVT(5200, C4)]),
+        S(["Put digit cards 7, 2, 0, 0 on a chart.", "Slide each 1 place right: 720."], ["Gattegno: 7,000 → 700, 200 → 20."], "“One-tenth: 1 place right.”",
+          [PVT(7200, C4), PVT(720, C4)], ptools=[PVT(7200, C4), PVT(720, C4)]),
+        S(["Put digit cards 3, 5 on a chart.", "Slide them 2 places left: 3,500."], ["Draw 2 arrows: × 10, × 10."], "“100 times: 2 places left.”", [PVT(35, C5), PVT(3500, C5)]),
+        S(["Write 3,452 and 2,561 on charts.", "Put a counter on each 5. Read its value: 50 and 500."], ["Write the value under each 5."], "“500 is 10 times 50.”",
+          [PVT(3452, C4), PVT(2561, C4)], ptools=[PVT(3452, C4), PVT(2561, C4)]),
+        S(["Put digit cards 8, then 15, then 120 on a chart.", "Slide each 1 place left."], ["Write 8 → 80, 15 → 150, 120 → 1,200."], "“18 is 10 more, not 10 times.”",
+          [PVT(8, C4), PVT(15, C4), PVT(120, C4)], ptools=[PVT(80, C4), PVT(150, C4), PVT(1200, C4)]),
+        S(["Use flats: 1 flat = 100 pencils.", "Make 30 flats: 10 flats = 1,000. 30 flats = 3,000."], ["Digit cards 3, 0: slide 2 places left: 3,000."],
+          "“30 groups of 100 is 3,000.”", [PVT(30, C5), PVT(3000, C5), {"k": "barmodel", "mode": "equal", "groups": 30, "each": 100, "total": "?", "answer": 3000, "unit": "pencils"}]),
+        S(["Make 4 cubes. × 10: 4 rods (40). × 10 again: 4 flats (400).", "Make 4 × 20: 80. Compare."], ["Draw 4 → 40 → 400 and 4 → 80."],
+          "“Two × 10s move 2 places: × 100.”", [PVT(400, H3), {"k": "compare", "a": 400, "b": 80}]),
+    ],
+    "exit": [
+        S(["Build 2,000 with 2 big cubes. Each is 100 rods."], ["Cover the ones digit: read 200 tens."], "“2,000 is 200 tens.”", [PVT(2000, C4)], ptools=[PVT(2000, C4)]),
+        S(["Put counters on 800 and 30 on the Gattegno chart. Move down 1 row."], ["Slide 8, 3, 0 one place right: 83."], "“One-tenth: 1 row down.”",
+          [PVT(830, C4), PVT(83, C4)], ptools=[PVT(830, C4), PVT(83, C4)]),
+    ],
+})
+
+L["warm4_guides"] = [
+    _gd0(intro="In this box we divide 48 by 6.", steps=["Think: 6 times what is 48?", "6 × 8 = 48.", "Write 8."],
+         point="Division undoes multiplication: 48 in 6 equal groups is 8 in each.", ell="Frame: “48 ÷ 6 = ___ because 6 × ___ = 48.”",
+         tier2="Find 48 in the 6 column of a multiplication chart.", watch="Writing 7 or 9. Response: “Check: 6 × your answer.”",
+         tools=[{"k": "multchart", "col": 6, "hit": [8, 6]}],
+         support=dict(concrete=["Share 48 counters into 6 cups.", "Count 1 cup: 8."], visual=["Draw 6 groups. Count in 8s to 48."],
+                      say="“6 equal groups of 8 make 48.”", tools=[{"k": "equalgroups", "groups": 6, "each": 8, "total": 48}])),
+    _gd0(intro="In this box we find the time from 7:15 to 7:50.", steps=["Count on in 5s from 7:15.", "7:15 to 7:45 is 30 minutes. 7:45 to 7:50 is 5.", "Write 35."],
+         point="Elapsed time is how far the long hand moves: count on from the start to the end.", ell="Frame: “From 7:15 to 7:50 is ___ minutes.”",
+         tier2="Move the long hand on a toy clock and count in 5s.", watch="Writing 65 or 50 − 15 = 35 without checking. Response: “Count on round the clock.”",
+         tools=[{"k": "clock", "time": "7:15", "to": "7:50"}],
+         support=dict(concrete=["Set a toy clock to 7:15.", "Move the long hand to 7:50, counting in 5s."], visual=["Time line 7:15 to 7:50: jump 30, then 5."],
+                      say="“30 minutes and 5 minutes make 35 minutes.”", tools=[{"k": "clock", "time": "7:15", "to": "7:50"}])),
+    _gd0(intro="In this box we find the perimeter of a square.", steps=["A square has 4 equal sides.", "4 × 6 = 24.", "Write 24 cm."],
+         point="Perimeter is all the way around; 4 equal sides of 6 cm is 4 × 6.", ell="Frame: “The perimeter is ___ cm.”",
+         tier2="Trace each side and say 6.", watch="Writing 36 (area). Response: “Around the outside, not inside.”",
+         tools=[{"k": "grid", "cols": 6, "rows": 6}],
+         support=dict(concrete=["Make a 6 cm square on cm grid paper.", "Count the cm all round: 24."], visual=["Bar: 4 equal parts of 6."],
+                      say="“4 sides of 6 cm make 24 cm.”", tools=[{"k": "barmodel", "mode": "equal", "groups": 4, "each": 6, "total": "?", "answer": 24, "unit": "cm"}])),
+    _gd0(intro="In this box we count right angles in a square.", steps=["Check each corner with a paper corner.", "All 4 corners are square.", "Write 4."],
+         point="A square has 4 square corners, so it has 4 right angles.", ell="Frame: “A square has ___ right angles.”",
+         tier2="Use a folded paper corner as a right-angle checker.", watch="Writing 2. Response: “Check every corner.”",
+         tools=[{"k": "shapes2d", "shape": "square", "show": ["angles"]}],
+         support=dict(concrete=["Hold a paper corner in each corner of a square tile.", "Count the corners that match."], visual=["Draw a square. Mark each right angle."],
+                      say="“4 corners, 4 right angles.”", tools=[{"k": "shapes2d", "shape": "square", "show": ["angles"]}, {"k": "angle", "deg": 90}])),
+]

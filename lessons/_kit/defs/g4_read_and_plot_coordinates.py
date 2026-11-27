@@ -3,7 +3,7 @@ Sources: WRM Y5 Summer Block 2 (Position and direction) Step 1 teaching slides, 
 true or false and its Guide D teaching guide (Curriculum Hub). Pictures are redrawn: first-quadrant grids 0 to 10
 (x numbers blue, y numbers red), labeled points to read, grids to plot on, an orange across arrow and a green up
 arrow, dashed read-off lines, and big landscape ( □ , □ ) boxes colored to match the axes."""
-from lessons import choices
+from lessons import choices, BOX
 from defs._yb13 import (given, grid_plus, plotgrid, pbox, pboxes, wline, eqs, bubble, hstack, vstack, finish,
                         sheet_guide, warm_guide, _gd)
 
@@ -21,15 +21,15 @@ L = dict(
     student_intro="In this lesson we will read and plot points on a grid.",
     warm4=[
         dict(q='<p class="big">8 × 7 =</p>', a="56", slide="8 × 7 = ___", strand="Multiply", when="fluency", calc=True),
-        dict(q=f'Find the sum.<div class="vis">{eqs("3/8 + 2/8 = {B}", fs=40)}</div>', a="5/8", slide="3/8 + 2/8 = ___", strand="Fractions", when="last week"),
-        dict(q=f'Find the total.<div class="vis">{eqs("QR 2.50 + QR 1.25 = QR {B}", fs=34)}</div>', a="QR 3.75", slide="QR 2.50 + QR 1.25 = ___",
+        dict(q=f'Complete.<p class="frame">1 whole = {BOX} eighths</p>', a="8", slide="1 whole = ___ eighths", strand="Fractions", when="last week"),
+        dict(q=f'Find the total.<p class="frame">QR 25 + QR 50 = QR {BOX}</p>', a="QR 75", slide="QR 25 + QR 50 = QR ___",
              strand="Money", when="last month"),
-        dict(q=f'Round 4,567 to the nearest 100.<div class="vis">{eqs("4,567 is about {B}", fs=38)}</div>', a="4,600", slide="Round 4,567 to the nearest 100.",
+        dict(q=f'Round 567 to the nearest 100.<p class="frame">567 is about {BOX}</p>', a="600", slide="Round 567 to the nearest 100.",
              strand="Place value", when="last term"),
     ],
     prereq=[
-        dict(q=f'Where is the origin?{choices(["(0, 0)", "(1, 1)"])}', a="(0, 0)", slide="Where is the origin: (0, 0) or (1, 1)?"),
-        dict(q=f'Write the y-coordinate of (5, 7).<div class="vis">{eqs("y = {B}", fs=40)}</div>', a="7", slide="What is the y-coordinate of (5, 7)?"),
+        dict(q=f'Circle the origin.{choices(["(0, 0)", "(1, 1)"])}', a="(0, 0)", slide="Circle the origin: (0, 0) or (1, 1)."),
+        dict(q=f'Write the y-coordinate of (5, 7).<div class="vis">{eqs("y = {B}", fs=40)}</div>', a="7", slide="Write the y-coordinate of (5, 7)."),
         dict(q=f'Write the coordinates. 6 across, 8 up.<div class="vis">{pbox("", bh=60, fs=30)}</div>', a="(6, 8)", slide="6 across, 8 up: write the coordinates."),
     ],
     intro=dict(
@@ -57,7 +57,7 @@ L = dict(
         dict(wide=True, prompt="3 points are vertices of a rectangle. Plot the 4th vertex. Write it.", svg=hstack(plotgrid(10, 10, cell=30, pts=[(2, 3, "A"), (7, 3, "B"), (7, 7, "C")]),
                                                                                                       pbox("D"), gap=30),
              a="D (2, 7)"),
-        dict(wide=True, prompt="Tiny reads point P. Is Tiny right?", svg=hstack(grid_plus(10, 10, cell=30, pts=[(5, 4, "P")], dash=[(5, 4)]),
+        dict(wide=True, prompt="Tiny reads point P. Is Tiny right? Write Yes or No.", svg=hstack(grid_plus(10, 10, cell=30, pts=[(5, 4, "P")], dash=[(5, 4)]),
                                                                      vstack(bubble("Tiny", "P is (4, 5)."), wline(["Yes or No:", None]), gap=20, center=False), gap=30),
              a="No. P is (5, 4): 5 across, 4 up."),
     ],
@@ -75,7 +75,7 @@ L = dict(
              a="A straight line. Next: (7, 8)."),
         dict(stars=2, prompt="3 vertices of a square are plotted. Plot the 4th vertex. Write it.", svg=hstack(plotgrid(10, 10, cell=30, pts=[(1, 1, "A"), (5, 1, "B"), (5, 5, "C")]), pbox("D"), gap=30),
              a="D (1, 5)"),
-        dict(stars=3, prompt="A rectangle has vertices (2, 3), (9, 3) and (9, 6). Plot them. Find the 4th vertex.", svg=hstack(plotgrid(10, 10, cell=30), pbox(""), gap=30),
+        dict(stars=3, wide=True, multistep=False, prompt="A rectangle has vertices (2, 3), (9, 3) and (9, 6). Plot them. Find the 4th vertex.", svg=hstack(plotgrid(10, 10, cell=30), pbox(""), gap=30),
              a="(2, 6)"),
         dict(stars=3, prompt="Plot 4 points where x and y are the same. Write what you notice.", svg=hstack(plotgrid(10, 10, cell=30), pboxes(["", "", "", ""]), gap=30),
              a="For example (1, 1), (2, 2), (3, 3), (4, 4): they make a straight diagonal line from the origin."),
@@ -93,7 +93,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> (4, 9) and (9, 4) are different points. Points with the same y-coordinate make a horizontal line; the same x-coordinate, a vertical line.</div>
 <h4>Key model</h4><p>A 0 to 10 grid with blue x numbers and red y numbers, an orange arrow across, then a green arrow up.</p>
 <h4>Avoid</h4><p>Other quadrants and negative numbers.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>4 boxes, easy to hard. 4 minutes. Rotate: multiply facts, fractions, money, rounding.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>4 boxes, easy to hard. 4 minutes. Rotate: multiply facts, fractions (eighths in 1 whole), money (QR), rounding to 100.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>The origin is (0, 0).</li><li>The y-coordinate of (5, 7) is 7.</li><li>6 across, 8 up: (6, 8).</li></ul>
 <div class="dnm"><b>Gate:</b> if the order of the numbers is not secure, run the TA pre-teach: walk across, then up, on a floor grid.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>x-coordinate</b> = the first number: how far across</li><li><b>y-coordinate</b> = the second number: how far up</li><li><b>origin</b> = the point (0, 0)</li></ul>
@@ -187,3 +187,123 @@ finish(L, {
              watch="Plotting (7, 0). Response: “0 across: stay on the y-axis.”", reveals="Plots on an axis.", tools=[{"k": "gridmap", "coords": True, "cols": 10, "rows": 10, "toPlot": [[0, 7, "B"]], "char": "none"}]),
     ],
 })
+
+
+# ---------- QA qw5 b06 (27 Nov): tools pre-loaded with each problem's numbers, Visual / concrete support cards,
+# warm-up teacher notes (Tim's requests 1, 2, 3, 9). Steps written "1. .. 2. .." become a numbered list.
+import re as _re
+from lessons import _gd as _g26
+
+
+def _steps_ol(h):
+    def fix(m):
+        t = m.group(1)
+        if not t.startswith("1. "): return m.group(0)
+        parts, pos, i = [], 3, 1
+        while True:
+            j = t.find(f" {i + 1}. ", pos)
+            if j < 0: parts.append(t[pos:].strip()); break
+            parts.append(t[pos:j].strip()); pos = j + len(f" {i + 1}. "); i += 1
+        if len(parts) < 2: return m.group(0)
+        return "<h4>How to do it</h4><ol>" + "".join(f"<li>{x}</li>" for x in parts) + "</ol>"
+    return _re.sub(r"<h4>How to do it</h4><p>(.*?)</p>", fix, h, flags=_re.S)
+
+
+def _sup(p, tools, concrete, visual, say, ideas=None):
+    """Set this problem's tools (pre-loaded with its numbers; replaces a generic Tools row) and add its Visual /
+    concrete support card."""
+    g = _re.sub(r'<div class="gtools" data-tools="[^"]*"></div>', "", _steps_ol(p.get("guide", "")))
+    ol = lambda v: [_re.sub(r"^\d+\.\s+", "", x) for x in v] if isinstance(v, list) else v    # the card numbers its lists
+    p["guide"] = g + _g26(tools=tools, support=dict(concrete=ol(concrete), visual=ol(visual), say=say, ideas=ideas, tools=tools))
+
+
+def _warm(L, guides):
+    """Teacher notes for the 4 warm-up boxes (the sheet view reads each box's own guide)."""
+    L["warm4_guides"] = guides
+    guides = [_re.sub(r"<li>\d+\.\s+", "<li>", g) for g in guides]          # the lists number themselves
+    L["warm4_guides"] = guides
+    for w, g in zip(L["warm4"], guides): w["guide"] = g
+
+
+def CG(pts, plot=False):
+    return {"k": "coordgrid", "xmax": 10, "ymax": 10, "points": [list(p) for p in pts], **({"plot": True} if plot else {})}
+
+
+def READ(p, pts, ask):
+    """support for reading coordinates of labelled points."""
+    _sup(p, [CG(pts)],
+         ["1. Make a floor grid with tape (or use a geoboard).", "2. Start at the origin. Walk across the x-axis, then up.",
+          f"3. Say the 2 numbers you walked: {ask}."],
+         ["1. Trace with a finger from the point straight down to the x-axis: the first number.",
+          "2. Trace straight across to the y-axis: the second number.", "3. Write (x, y)."],
+         "“Across first, then up. The order matters: (2, 4) and (4, 2) are different points.”")
+
+
+def PLOT(p, pts, ask):
+    _sup(p, [CG(pts, plot=True)],
+         ["1. Put a counter on the origin.", "2. Slide it across the x number, then up the y number.", f"3. Leave it there. Do the next one: {ask}."],
+         ["1. Put a ruler standing up at the x number.", "2. Put a ruler lying across at the y number.", "3. Draw the cross where they meet."],
+         "“A 0 means we do not move that way, so the point is on an axis.”")
+
+
+_sup(L["prereq"][0], [CG([[0, 0, "O"], [1, 1, ""]])], ["1. Put your finger where the 2 axes meet.", "2. You have gone 0 across and 0 up: (0, 0)."],
+     ["1. Draw an L for the axes.", "2. Dot the corner. Label it (0, 0)."], "“The origin is the start. We have not moved yet.”")
+_sup(L["prereq"][1], [CG([[5, 7, ""]])], ["1. Walk 5 across and 7 up on a floor grid.", "2. The up number is the y-coordinate: 7."],
+     ["1. Color the first number blue and the second red.", "2. The red number is y."], "“x comes first, y comes second.”")
+_sup(L["prereq"][2], [CG([[6, 8, ""]], plot=True)], ["1. Move a counter 6 across, then 8 up.", "2. Write the across number first: (6, 8)."],
+     ["1. Draw an orange arrow across 6, then a green arrow up 8.", "2. Write (6, 8)."], "“Across first, then up.”")
+READ(L["ido"][0], [[2, 4, "A"]], "(2, 4)")
+READ(L["ido"][1], [[4, 9, "A"], [9, 4, "B"]], "A is (4, 9), B is (9, 4)")
+PLOT(L["ido"][2], [[2, 4, ""], [4, 2, ""], [5, 7, ""], [0, 6, ""], [9, 0, ""]], "(2, 4), (4, 2), (5, 7), (0, 6), (9, 0)")
+_sup(L["wedo"][0], [CG([[2, 4, "A"], [5, 4, "B"], [7, 4, "?"], [9, 4, "?"]])],
+     ["1. Lay a ruler across the grid at y = 4.", "2. Put counters on the ruler at any x: 7, 9.", "3. Read each: (7, 4), (9, 4)."],
+     ["1. Draw the line through A and B.", "2. Mark 2 more points on it. Write them."], "“On this line every point is 4 up, so y is always 4.”")
+READ(L["wedo"][1], [[2, 4, "A"], [2, 8, "B"]], "A (2, 4), B (2, 8)")
+_sup(L["wedo"][2], [CG([[2, 3, "A"], [7, 3, "B"], [7, 7, "C"], [2, 7, "D"]], plot=True)],
+     ["1. Put 2 rulers on a geoboard: one up from A, one across from C.", "2. The 4th vertex is where they cross: (2, 7)."],
+     ["1. Draw the 2 sides you know: A to B, B to C.", "2. D is above A (x = 2) and level with C (y = 7)."], "“A rectangle has opposite sides the same, so D lines up with A and with C.”")
+READ(L["wedo"][3], [[5, 4, "P"]], "(5, 4), not (4, 5)")
+READ(L["youdo"][0], [[1, 7, "A"], [6, 9, "B"], [8, 2, "C"]], "A (1, 7), B (6, 9), C (8, 2)")
+PLOT(L["youdo"][1], [[3, 8, "D"], [6, 2, "E"], [0, 4, "F"]], "D (3, 8), E (6, 2), F (0, 4)")
+READ(L["youdo"][2], [[2, 7, "P"], [7, 2, "Q"]], "(7, 2) is Q")
+_sup(L["youdo"][3], [CG([[1, 5, "A"], [4, 5, "B"], [6, 5, "?"], [9, 5, "?"]])],
+     ["1. Lay a ruler along the line at y = 5.", "2. Put 2 counters on it. Read them: (6, 5), (9, 5)."],
+     ["1. Mark 2 more points on the line.", "2. The second number is 5 every time."], "“A horizontal line keeps the same y-coordinate.”")
+_sup(L["youdo"][4], [CG([[1, 2, ""], [3, 4, ""], [5, 6, ""], [7, 8, "?"]], plot=True)],
+     ["1. Plot the 3 points with counters.", "2. From each one, move 2 across and 2 up to the next.", "3. Do it once more: (7, 8)."],
+     ["1. Draw the line through the points.", "2. Make a table: x 1, 3, 5, 7 and y 2, 4, 6, 8."], "“x goes up by 2 and y goes up by 2 each time, so the next point is (7, 8).”")
+_sup(L["youdo"][5], [CG([[1, 1, "A"], [5, 1, "B"], [5, 5, "C"], [1, 5, "D"]], plot=True)],
+     ["1. Make the 3 vertices with pegs on a geoboard.", "2. Stretch a band to make a square: the 4th peg is (1, 5)."],
+     ["1. Draw sides A to B and B to C: each 4 long.", "2. D is 4 up from A: (1, 5)."], "“A square has 4 equal sides, so D is 4 up from A.”")
+_sup(L["youdo"][6], [CG([[2, 3, ""], [9, 3, ""], [9, 6, ""], [2, 6, "?"]], plot=True)],
+     ["1. Plot the 3 vertices with counters.", "2. Lay a ruler up from (2, 3) and across from (9, 6).", "3. They meet at (2, 6)."],
+     ["1. Draw the 2 sides you know.", "2. Same x as (2, 3), same y as (9, 6): (2, 6)."], "“Opposite sides of a rectangle line up.”")
+_sup(L["youdo"][7], [CG([[1, 1, ""], [2, 2, ""], [3, 3, ""], [4, 4, ""]], plot=True)],
+     ["1. Choose a number. Move a counter that many across and the same up.", "2. Do it for 4 numbers."],
+     ["1. Plot (1, 1), (2, 2), (3, 3), (4, 4).", "2. Lay a ruler on them: a straight line from the origin."], "“Same across as up each time makes a straight diagonal line.”")
+READ(L["exit"][0], [[6, 3, "A"]], "(6, 3)")
+PLOT(L["exit"][1], [[0, 7, "B"]], "(0, 7)")
+
+from lessons import _gd
+_warm(L, [
+    _gd(intro="In this box we multiply 8 × 7.", point="8 × 7 is 8 groups of 7: 5 × 7 = 35 and 3 × 7 = 21 make 56.",
+        steps=["5 × 7 = 35.", "3 × 7 = 21.", "35 + 21 = 56."], ell="Frame: “8 times 7 is ___.”", tier2="Multiplication chart: column 8, down to row 7.",
+        watch="Writing 54. Response: “Check 5 × 7 and 3 × 7.”", tools=[{"k": "multchart", "col": 8, "row": 7}],
+        support=dict(concrete=["Make 8 rows of 7 counters.", "Split after 5 rows: 35 and 21."], visual=["Draw an 8 by 7 array split after 5 rows."],
+                     say="“8 rows of 7 is 56.”", tools=[{"k": "array", "rows": 8, "cols": 7, "split": 5, "showTotal": True}])),
+    _gd(intro="In this box we find the eighths in 1 whole.", point="The denominator 8 means 8 equal parts make 1 whole.",
+        steps=["Look at a bar split into eighths.", "Count the parts: 8."], ell="Frame: “1 whole is ___ eighths.”", tier2="Fraction strips: lay eighths on the 1 whole strip.",
+        watch="Writing 1. Response: “How many eighths fill the bar?”", tools=[{"k": "fractionbar", "den": 8, "shaded": 8}],
+        support=dict(concrete=["Lay eighth strips on a 1 whole strip.", "Count them: 8."], visual=["Draw a bar. Split it into 8 equal parts.", "Shade all 8."],
+                     say="“8 eighths fill 1 whole.”", tools=[{"k": "fractionbar", "den": 8, "shaded": 8}])),
+    _gd(intro="In this box we add QR 25 and QR 50.", point="25 + 50: add the tens, 2 tens + 5 tens = 7 tens, then 5 ones: QR 75.",
+        steps=["Add the tens: 20 + 50 = 70.", "Add the ones: 5.", "QR 75."], ell="Frame: “The total is QR ___.”", tier2="Play riyal notes.",
+        watch="Writing QR 70. Response: “Did you add the 5?”", tools=[{"k": "coins", "bills": [10, 10, 5, 50], "total": False, "grade": 4}],
+        support=dict(concrete=["Put out QR 10, QR 10, QR 5 and QR 50 notes.", "Count on from 50: 60, 70, 75."], visual=["Draw a bar: 25 and 50. The whole is 75."],
+                     say="“We count on from the bigger amount.”", tools=[{"k": "coins", "bills": [10, 10, 5, 50], "grade": 4}])),
+    _gd(intro="In this box we round 567 to the nearest 100.", point="567 is between 500 and 600. It is past 550, the halfway point, so it rounds to 600.",
+        steps=["Find the 2 hundreds: 500 and 600.", "Halfway is 550.", "567 is past 550: 600."], ell="Frame: “567 is closer to ___.”", tier2="A number line from 500 to 600.",
+        watch="Writing 500. Response: “Is 567 before or after 550?”", tools=[{"k": "numberline", "from": 500, "to": 600, "step": 10, "labels": [500, 550, 600], "marks": [567]}],
+        support=dict(concrete=["Put a counter at 567 on a 500 to 600 number line.", "Is it closer to 500 or 600?"], visual=["Draw a number line 500 to 600 with 550 in the middle.", "Mark 567."],
+                     say="“567 is past halfway, so it is nearer 600.”", tools=[{"k": "numberline", "from": 500, "to": 600, "step": 10, "labels": [500, 550, 600], "marks": [567]}])),
+])

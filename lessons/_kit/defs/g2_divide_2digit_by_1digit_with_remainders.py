@@ -15,8 +15,8 @@ PVC = lambda n: {"k": "pvchart", "cols": ["T", "O"], "digits": n}
 
 WARM4 = [
     calc("5 × 4 =", "20", "Multiplication facts", "fluency"),
-    calc("48 ÷ 3 =", "16", "Divide 2-digit by 1-digit", "last week"),
-    calc("32 × 3 =", "96", "Multiply 2-digit by 1-digit", "last month"),
+    calc("Half of 16 =", "8", "Halves", "last week"),
+    calc("35 + 24 =", "59", "Add", "last month"),
     Wm(wq("Write <, > or =.") + fr("345 {B} 354"), "<", "345 ___ 354. Write <, > or =.", "Compare numbers", "last term"),
 ]
 
@@ -31,8 +31,8 @@ L = dict(
     prereq=[
         dict(q=wq("Count the groups of 4.", groups(20, 4)) + fr("{B} groups"), a="5", slide="Count the groups of 4. How many groups?"),
         calc("18 ÷ 3 =", "6", "Divide", "check"),
-        dict(q=wq("Count in 3s. Which multiple of 3 is just below 25?") + fr("{B}"), a="24",
-             slide="Count in 3s. Which multiple of 3 is just below 25?"),
+        dict(q=wq("Count in 3s. Find the multiple of 3 just below 25.") + fr("{B}"), a="24",
+             slide="Count in 3s. Find the multiple of 3 just below 25."),
     ],
     intro=dict(
         vocab=[("divide", "make equal groups"), ("remainder", "what is left over: it cannot make another group"),
@@ -54,7 +54,7 @@ L = dict(
         dict(prompt="Draw jumps of 4 from 0. Find 22 ÷ 4.", svg=nline(0, 22, 1, 2), work=fr("22 ÷ 4 = {B} r {B}"), a="5 r 2"),
         dict(prompt="Tiny says: “23 ÷ 5 = 3 r 8.” Circle True or False. Explain.", work=TF + fr("23 ÷ 5 = {B} r {B}"),
              a="False. 8 is more than 5: make 1 more group. 23 ÷ 5 = 4 r 3."),
-        dict(prompt="We divide by 4. Which remainder is not possible? Circle it.", work=mc(["1", "3", "5"]),
+        dict(prompt="We divide by 4. Circle the remainder that is not possible.", work=mc(["1", "3", "5"]),
              a="c) 5 (5 is more than 4: it makes another group)"),
     ],
     youdo=[
@@ -64,7 +64,7 @@ L = dict(
         dict(stars=2, prompt="Find 26 ÷ 5.", work=fr("26 ÷ 5 = {B} r {B}"), a="5 r 1"),
         dict(stars=2, prompt="We divide by 4. Circle all the remainders that are possible.", work=mc(["1", "3", "4", "5"]),
              a="a) 1 and b) 3 (a remainder is less than 4)"),
-        dict(stars=2, prompt="Sara has 29 dates. She puts 3 dates in each bag. How many bags can she fill? How many dates are left?",
+        dict(stars=2, prompt="Sara has 29 dates. Sara puts 3 dates in each bag. 1. Find how many bags Sara fills. 2. Find how many dates are left.",
              work=frs("{B} bags", "{B} dates left"), a="9 bags, 2 dates left (29 ÷ 3 = 9 r 2)", multistep=True),
         dict(stars=3, prompt="Eva says: “34 ÷ 4 = 7 r 6.” Circle True or False. Explain.", work=TF + fr("34 ÷ 4 = {B} r {B}"),
              a="False. 6 is more than 4: 1 more group. 34 ÷ 4 = 8 r 2."),
@@ -72,12 +72,12 @@ L = dict(
     ],
     exit=[
         dict(wide=True, prompt="Find 26 ÷ 4.", work=fr("26 ÷ 4 = {B} r {B}"), a="6 r 2"),
-        dict(wide=True, prompt="Can 23 ÷ 5 have a remainder of 5? Circle it.", work=f'<p class="frame">{pick("Yes", "No")}</p>' + fr("23 ÷ 5 = {B} r {B}"),
+        dict(wide=True, prompt="1. Can 23 ÷ 5 have a remainder of 5? Circle Yes or No. 2. Find 23 ÷ 5.", work=f'<p class="frame">{pick("Yes", "No")}</p>' + fr("23 ÷ 5 = {B} r {B}"),
              a="No. 5 makes 1 more group. 23 ÷ 5 = 4 r 3."),
     ],
 )
 L["student_intro"] = "In this lesson we will divide and find the remainder. The remainder is what is left over."
-finish_warm(L, WARM4, "Give a multiplication chart for box 1, a part-whole mat for box 2, base 10 for box 3 and a place value chart for box 4.")
+finish_warm(L, WARM4, "Give a multiplication chart for box 1, 16 counters for box 2, base 10 for box 3 and a place value chart for box 4.")
 
 L["guide_src"] = "Guide D · WRM Y3 · Spring · Block 1 · Step 9 · Divide a 2-digit number by a 1-digit number - with remainders"
 L["guide_url"] = "https://drive.google.com/file/d/1ZhW1clajsO2efmAs8H1eUDcn3Cdb8gve/view"
@@ -86,7 +86,7 @@ L["guide"] = guide(
     dnm="the remainder is always less than the divisor. If 5 are left when we divide by 4, make 1 more group.",
     model="Equal groups in loops with the remainder outside, then jumps on a number line, then a Tens | Ones chart with the left-over ones beside it.",
     avoid="Short division; writing the remainder as a fraction or a decimal.",
-    strands=["multiplication facts (fluency)", "divide 2-digit by 1-digit (last week)", "multiply 2-digit by 1-digit (last month)",
+    strands=["multiplication facts (fluency)", "halves (last week)", "add (last month)",
              "compare numbers (last term)"],
     checks=["5 groups of 4 in 20.", "18 ÷ 3 = 6.", "24 is the multiple of 3 just below 25."],
     gate="if students cannot make equal groups and say what is left, stop. Group 22 cubes into 3s with them first.",
@@ -184,3 +184,76 @@ attach(L, {
           "Read the question aloud.", "Read aloud.", "Circling Yes. Note it.", reveals="Knows the remainder is less than the divisor."),
     ],
 })
+
+
+# ---------- 26 Nov: Visual / concrete support card on every problem; warm-up wording and tools ----------
+from lessons import _gd as _gdl
+def _sup(p, concrete, visual, say, tools, ideas=None):
+    s = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: s["ideas"] = ideas
+    p["guide"] = str(p.get("guide", "")) + _gdl(support=s)
+def CUPS(n, d):
+    q, r = divmod(n, d)
+    return [f"Count out {n} counters.", f"Fill cups with {d} counters each: {q} full cups.", f"Count the counters outside: {r}. That is the remainder."]
+def JUMPS(n, d):
+    q, r = divmod(n, d)
+    return [f"Draw a number line 0 to {n}.", f"Jump {d} at a time: {q} jumps land on {q * d}.", f"From {q * d} to {n} is {r}: the remainder."]
+for p, s in zip(L["prereq"] + L["ido"] + L["wedo"] + L["youdo"] + L["exit"], [
+    (["Count out 20 counters.", "Put 4 in each cup until none are left.", "Count the cups: 5."], ["Draw 20 dots.", "Ring groups of 4. Count the rings: 5."], "“20 in groups of 4 is 5 groups.”", [EG(5, 4, 0)]),
+    (["Count out 18 counters.", "Put 3 in each cup: 6 cups."], ["Number line 0 to 18.", "Jump in 3s: 6 jumps."], "“18 ÷ 3 = 6: 6 groups of 3.”", [EG(6, 3, 0), NL(18, 3, 6)]),
+    (["Make towers of 3 cubes: 3, 6, 9 ... 24.", "One more tower makes 27: past 25."], ["Hundred square: shade the 3s.", "The shaded number just before 25 is 24."], "“24 is in the 3s. 27 is too big.”", [MC(3), NL(27, 3, 8)]),
+    (CUPS(9, 4), ["Draw 9 dots.", "Ring groups of 4: 2 rings.", "1 dot is outside: remainder 1."], "“1 cannot make a group of 4, so it is left over.”", [EG(2, 4, 1)]),
+    (CUPS(25, 3), JUMPS(25, 3), "“Another jump of 3 goes past 25, so 1 is left.”", [NL(25, 3, 8), EG(8, 3, 1)]),
+    (["Build 47: 4 ten counters, 7 one counters.", "Share into 4 rows: 1 ten and 1 one in each row.", "3 ones are left over."], ["Draw the Tens | Ones chart with 4 rows.", "Write 1 ten and 1 one in each row: 11.", "Draw the 3 left over beside it."], "“Each row gets 11. 3 is less than 4, so it is the remainder.”", [PVC(47), EG(4, 11, 3)]),
+    (CUPS(17, 5), ["Draw 17 dots.", "Ring groups of 5: 3 rings.", "2 dots outside."], "“3 groups of 5 and 2 left over.”", [EG(3, 5, 2)]),
+    (CUPS(22, 4), JUMPS(22, 4), "“5 jumps of 4 is 20. 2 more to 22.”", [NL(22, 4, 5), EG(5, 4, 2)]),
+    (CUPS(23, 5) + ["8 outside is too many: 5 of them make another cup."], ["Draw 23 dots. Ring groups of 5: 4 rings.", "3 dots outside: 4 r 3."], "“The remainder must be less than 5.”", [EG(4, 5, 3)]),
+    (["Give 5 counters and a cup that holds 4.", "Fill the cup: 1 counter is left.", "So a remainder of 5 makes another group."], ["Draw groups of 4.", "Draw 1, 3 and 5 dots beside them.", "Ring 4 of the 5: it makes a group."], "“When we divide by 4, the remainder is 0, 1, 2 or 3.”", [EG(1, 4, 1), MC(4)]),
+    (CUPS(14, 3), ["Draw 14 dots.", "Ring groups of 3: 4 rings.", "2 dots outside."], "“4 groups of 3 and 2 left over.”", [EG(4, 3, 2)]),
+    (CUPS(19, 4), ["Draw 19 dots.", "Ring groups of 4: 4 rings.", "3 dots outside."], "“4 groups of 4 and 3 left over.”", [EG(4, 4, 3)]),
+    (CUPS(20, 3), JUMPS(20, 3), "“6 jumps of 3 is 18. 2 more to 20.”", [NL(20, 3, 6), EG(6, 3, 2)]),
+    (CUPS(26, 5), JUMPS(26, 5), "“5 groups of 5 is 25. 1 is left.”", [EG(5, 5, 1), NL(26, 5, 5)]),
+    (["Give 1, 3, 4 and 5 counters.", "Try to fill a cup of 4 with each.", "4 and 5 fill a cup: they are not remainders."], ["Draw a group of 4.", "Compare each number with 4.", "Less than 4: possible."], "“A remainder is less than the number we divide by.”", [EG(1, 4, 3), MC(4)]),
+    (["Count out 29 counters (dates).", "Put 3 in each bag (cup): 9 full bags.", "2 dates are left."], ["Draw bags of 3 on the grid.", "Count in 3s to 27: 9 bags.", "29 − 27 = 2 left."], "“Only full bags count. 2 dates are left.”", [EG(9, 3, 2), NL(29, 3, 9)]),
+    (CUPS(34, 4) + ["6 outside is too many: make 1 more cup."], JUMPS(34, 4), "“8 groups of 4 is 32. 2 left. 2 is less than 4.”", [EG(8, 4, 2), NL(34, 4, 8)]),
+    (["Make 6 cups of 5 counters: 30.", "Put 2 more counters outside.", "Count all: 32."], ["Draw 6 rings of 5 dots and 2 dots outside.", "6 × 5 = 30. 30 + 2 = 32."], "“Groups first, then add the left over.”", [EG(6, 5, 2), MC(5)]),
+    (CUPS(26, 4), JUMPS(26, 4), "“6 groups of 4 is 24. 2 is left.”", [EG(6, 4, 2), NL(26, 4, 6)]),
+    (CUPS(23, 5), ["Draw 23 dots. Ring groups of 5: 4 rings.", "3 outside. A 5 outside would make another ring."], "“A remainder of 5 makes another group, so No.”", [EG(4, 5, 3)]),
+]):
+    _sup(p, *s)
+
+L["warm4_guides"] = [
+    _gdl(intro="In this box we find 5 × 4.", steps=["5 groups of 4.", "Count in 4s or 5s: 20.", "Write 20."],
+         point="5 × 4 is 5 groups of 4. It is the same as 4 groups of 5: 5, 10, 15, 20.", ell="Frame: “5 groups of 4 is ___.”",
+         tier2="Use 4 hands of 5 fingers.", watch="Writing 9 (adds). Response: “5 groups of 4. Count them.”",
+         tools=[{"k": "array", "rows": 4, "cols": 5, "showTotal": True}],
+         support=dict(concrete=["Make 5 cups of 4 counters.", "Count all: 20."], visual=["Draw a 4 by 5 array.", "Count in 5s: 20."],
+                      say="“5 fours is 20.”", tools=[EG(5, 4, 0)])),
+    _gdl(intro="In this box we find half of 16.", steps=["Share 16 into 2 equal groups.", "Count one group: 8.", "Write 8."],
+         point="Half means 2 equal parts. 8 + 8 = 16, so half of 16 is 8.", ell="Frame: “Half of 16 is ___.”",
+         tier2="Share 16 counters onto 2 plates.", watch="Writing 32 (doubles). Response: “Half is smaller. Share into 2.”",
+         tools=[{"k": "barmodel", "mode": "share", "total": 16, "groups": 2, "each": "?", "answer": 8}],
+         support=dict(concrete=["Share 16 counters onto 2 plates, one at a time.", "Count one plate: 8."], visual=["Draw a bar of 16 split into 2 equal parts.", "Each part is 8."],
+                      say="“8 and 8 make 16.”", tools=[{"k": "equalgroups", "groups": 2, "each": 8, "total": 16}])),
+    _gdl(intro="In this box we find 35 + 24.", steps=["Add the tens: 30 + 20 = 50.", "Add the ones: 5 + 4 = 9.", "Write 59."],
+         point="Tens join tens and ones join ones: 5 tens and 9 ones is 59.", ell="Frame: “35 + 24 = ___.”",
+         tier2="Build both numbers with base 10.", watch="Writing 5 + 9 = 14. Response: “5 tens is 50.”",
+         tools=[{"k": "bundles", "tens": 5, "ones": 9}, {"k": "numberline", "from": 30, "to": 60, "step": 10, "labels": "all", "open": True, "jumps": [[35, 55, "+20"], [55, 59, "+4"]]}],
+         support=dict(concrete=["Build 35 and 24 with rods and cubes.", "Push the rods together: 5 tens. Cubes: 9."], visual=["Open number line from 35.", "Jump +20 to 55, then +4 to 59."],
+                      say="“5 tens and 9 ones is 59.”", tools=[{"k": "bundles", "tens": 5, "ones": 9}])),
+    _gdl(intro="In this box we compare 345 and 354.", steps=["Hundreds: 3 and 3, the same.", "Tens: 4 and 5. 4 is less.", "Write <."],
+         point="Compare from the biggest place: the hundreds match, so the tens decide. 4 tens is less than 5 tens.", ell="Frame: “345 is less than 354.”",
+         tier2="Build both numbers on a place value chart.", watch="Writing > because 5 ones is more than 4 ones. Response: “Start with the hundreds, then the tens.”",
+         tools=[{"k": "compare", "a": 345, "b": 354, "towers": False}, {"k": "pvchart", "digits": 345}],
+         support=dict(concrete=["Build 345 and 354 with flats, rods and cubes.", "Same flats. Count the rods: 4 and 5."], visual=["Number line 340 to 360.", "Mark 345 and 354. 345 comes first."],
+                      say="“The tens decide: 345 < 354.”", tools=[{"k": "numberline", "from": 340, "to": 360, "step": 1, "labels": "ends", "marks": [345, 354]}])),
+]
+
+# every problem gets a Tools row: problems without one take the pre-loaded tools of their support card
+import re as _re
+for _k in ("prereq", "ido", "wedo", "youdo", "exit"):
+    for _p in L[_k]:
+        _g = str(_p.get("guide", ""))
+        if "data-tools" not in _g.split("<details")[0]:
+            _m = _re.search(r'<details class="gsupport"><summary>[^<]*</summary><div class="gtools" data-tools="([^"]*)"', _g)
+            if _m: _p["guide"] = f'<div class="gtools" data-tools="{_m.group(1)}"></div>' + _g

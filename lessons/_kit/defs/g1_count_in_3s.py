@@ -42,7 +42,7 @@ L = dict(
         stem="I count in 3s: ___, ___, ___. I add 3 each time.",
     ),
     ido=[
-        dict(prompt="Count the cubes in 3s. Keep counting.", svg=cube_towers(3, 5, s=14), work=f'<div class="vis">{trk([3, 6, 9, 12, 15, None, None], **T)}</div>',
+        dict(prompt="Count the cubes in 3s. Keep counting.", svg=cube_towers(3, 5, s=14, nums=False).replace('<svg ', '<svg style="min-height:42mm" ', 1), work=f'<div class="vis">{trk([3, 6, 9, 12, 15, None, None], **T)}</div>',
              a="18, 21",
              notes="THINK ALOUD: 'Each tower has 3 more cubes.' Clap on each number: '3, 6, 9, 12, 15.' SAY: 'Add 3 each time: 18, 21.' Students echo."),
         dict(prompt="Count in 3s on the number line.", svg=jumps(3, 5, blanks=(3, 4, 5)), a="9, 12, 15",
@@ -189,10 +189,10 @@ L["warm4"] = [
     W(_calc("9 − 4"), "5", "9 − 4 = ___", "Subtract", "fluency", calc=True),
     W(f'Circle 2 tens and 7 ones.{_picks(72, 27, 207)}', "27", "Circle 2 tens and 7 ones: 72, 27, 207.", "Place value", "last month"),
     W(f'Circle the shape with 3 sides.<div class="vis">{_svg.shapes_row()}</div>', "the triangle", "Circle the shape with 3 sides.", "Shapes", "last term"),
-    W(_calc("46 + 30"), "76", "46 + 30 = ___", "Add", "last week", calc=True),
+    W(_calc("30 + 40"), "70", "30 + 40 = ___", "Add", "last week", calc=True),
 ]
 NT = lambda a, b, hide=(): {"k": "numbertrack", "from": a, "to": b, "hide": list(hide), "marker": a}
-H3 = lambda end, hide=(): {"k": "hundred", "end": end, "multiples": 3, "hide": list(hide)}
+H3 = lambda end, hide=(): {"k": "hundred", "window": [1, end], "multiples": 3, "hide": list(hide)}
 J3 = lambda a, n, back=False: {"k": "numberline", "from": min(a, a - 3 * n if back else a), "to": max(a, a + 3 * n if not back else a),
                                "jumps": [[a + (-3 if back else 3) * i, a + (-3 if back else 3) * (i + 1), "−3" if back else "+3"] for i in range(n)]}
 upall(L, {
@@ -202,7 +202,7 @@ upall(L, {
         dict(intro="In this problem we count the counters on one plate.", tools=[{"k": "equalgroups", "groups": 4, "each": 3, "total": 12}], steps=["There are 4 plates.", "Count one plate: 3.", "Circle 3."]),
     ],
     "ido": [
-        dict(intro="In this problem we count cube towers in 3s.", tools=[{"k": "cube"}, H3(30, (18, 21))],
+        dict(intro="In this problem we count cube towers in 3s.", tools=[{"k": "counters", "n": 21, "rows": 3}, H3(30, (18, 21))],
              steps=["Each tower has 3 more cubes.", "Say only the tower totals: 3, 6, 9, 12, 15.", "Add 3: 18. Add 3: 21."],
              point="Each tower has 3 more cubes, so the count goes up by 3 each time."),
         dict(intro="In this problem we jump in 3s on a number line.", tools=[J3(0, 5)],
@@ -229,10 +229,98 @@ upall(L, {
         dict(intro="In this problem we count in 3s past 30.", tools=[NT(18, 33, (24, 27, 30, 33))]),
         dict(intro="In this problem we check if we say a number.", tools=[H3(30)]),
         dict(intro="In this problem we count stickers in 3s.", tools=[J3(12, 4)]),
-        dict(intro="In this problem we find numbers in both counts.", tools=[{"k": "hundred", "end": 20}]),
+        dict(intro="In this problem we find numbers in both counts.", tools=[{"k": "hundred", "window": [1, 20], "multiples": 2, "shade": [3, 6, 9, 12, 15, 18]}]),
     ],
     "exit": [
         dict(intro="In this problem we count in 3s past 69.", steps=["Read 63, 66, 69.", "Add 3: 72, 75.", "Check: 75 add 3 is 78."]),
         dict(intro="In this problem we count back in 3s from 90.", steps=["Start at 90.", "Take away 3: 87, 84, 81."]),
     ],
 })
+
+# ---- 26 Nov: visual / concrete support card on every problem, warm-up guides, tools pre-loaded (def-only) ----
+def S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def add_support(L, sups):
+    """notes here are html strings: add the support card at the end (and the tools on top where a note has none)."""
+    for sec, lst in sups.items():
+        assert len(lst) == len(L[sec]), (sec, len(lst), len(L[sec]))
+        for p, s in zip(L[sec], lst):
+            g = p["guide"]
+            if 'class="gtools"' not in g: g = _gd(tools=s["tools"]) + g
+            p["guide"] = g + _gd(support=s)
+
+
+PL = lambda g, e=3: {"k": "equalgroups", "groups": g, "each": e, "total": g * e}
+add_support(L, {
+    "prereq": [
+        S(["Make 4 pairs of cubes.", "Touch each pair: 2, 4, 6, 8."], ["Draw jumps of 2 on a number line.", "Write 2, 4, 6, 8."], "“Add 2 each time. After 6 comes 8.”",
+          [{"k": "numberline", "from": 0, "to": 10, "jumps": [[0, 2, "+2"], [2, 4, "+2"], [4, 6, "+2"], [6, 8, "+2"]]}]),
+        S(["Put 6 counters in a ten frame.", "Add 3 more.", "Count: 9."], ["Draw 6 dots and 3 dots.", "Count on from 6: 7, 8, 9."], "“6 and 3 more is 9.”",
+          [{"k": "tenframe", "count": 6}, {"k": "numberline", "from": 0, "to": 10, "jumps": [[6, 9, "+3"]]}]),
+        S(["Put 3 counters on each of 4 plates.", "Count one plate: 3."], ["Draw 4 circles with 3 dots in each.", "Ring one plate."], "“Each plate has 3.”", [PL(4)]),
+    ],
+    "ido": [
+        S(["Build towers of 3, 6, 9, 12, 15 cubes.", "Add 3 cubes to make each new tower.", "Build 2 more: 18, 21."], ["Draw the towers as bars.", "Write the totals under them."],
+          "“Each tower is 3 more. 15, 18, 21.”", [{"k": "counters", "n": 21, "rows": 3}]),
+        S(["Put a counter on 0 on a number track.", "Hop 3 squares each time.", "Say where it lands."], ["Draw a number line 0 to 15.", "Draw jumps of 3."],
+          "“Each jump is 3. 6 add 3 is 9.”", [J3(0, 5)]),
+        S(["Put a counter on 36 on a 100 square.", "Hop 3 squares: 39, 42, 45."], ["Draw jumps of 3 from 30 to 45.", "Write the landing numbers."],
+          "“36 and 3 more is 39. Add 3 again: 42.”", [J3(30, 5)]),
+    ],
+    "wedo": [
+        S(["Put 3 counters on each plate.", "Add a plate each time and count to 27."], ["Draw jumps of 3 from 3 to 27.", "Write each landing number."],
+          "“3, 6, 9 ... 27. Add 3 each time.”", [J3(3, 8), PL(9)]),
+        S(["Make 13 plates of 3 (39).", "Take away 1 plate each time.", "Say how many are left."], ["Draw jumps of 3 back from 39 to 15."],
+          "“Take away 3 each time: 36, 33, 30.”", [J3(39, 8, back=True)]),
+        S(["Put counters on the 3s on a 100 square.", "Count in 3s and touch each counter.", "Which 3s number has no color?"], ["Color the 3s from 3 to 30.", "Find the gap after 15."],
+          "“15 and 3 more is 18. 18 is missing.”", [H3(30)]),
+        S(["Put counters on 22, 25, 28 on a 100 square.", "Hop 3 from 28.", "It lands on 31, not 30."], ["Draw jumps of 3 from 22.", "Write 25, 28, 31, 34, 37."],
+          "“28 add 3 is 31. 30 is wrong.”", [J3(22, 5)]),
+    ],
+    "youdo": [
+        S(["Put 3 counters on each of 5 plates.", "Touch each plate: 3, 6, 9, 12, 15."], ["Draw 5 plates of 3 dots.", "Write the count under each."], "“Each plate adds 3. 15.”", [PL(5)]),
+        S(["Hop a counter in 3s on a number track from 0 to 21."], ["Draw jumps of 3 from 0 to 21.", "Write 6, 9, 15, 18."], "“3 more than 3 is 6. 3 more than 12 is 15.”", [J3(0, 7)]),
+        S(["Put a counter on 0 on a number track.", "Hop 3 each time to 15.", "Put a cube on each landing number."], ["Draw jumps of 3 on the line.", "Circle the landing numbers."],
+          "“3, 6, 9, 12, 15. Each jump is 3.”", [J3(0, 5)]),
+        S(["Make 20 plates of 3 (60).", "Take away 1 plate each time."], ["Draw jumps of 3 back from 60 to 45."], "“60 take away 3 is 57. Then 54, 51, 48.”", [J3(60, 5, back=True)]),
+        S(["Put a counter on 18 on a 100 square.", "Hop 3 squares each time."], ["Draw jumps of 3 from 18 to 33."], "“21, then 24, 27, 30, 33.”", [J3(18, 5)]),
+        S(["Hop in 3s on a 100 square from 0.", "Does the counter land on 9? On 11?"], ["Color the 3s to 15.", "Is 11 colored?"], "“9 is in the 3s. 11 is between 9 and 12.”", [H3(30)]),
+        S(["Put 12 counters for Kim's stickers.", "Add 3 counters for each day, 4 times.", "Count: 24."], ["Draw a number line from 12.", "Draw 4 jumps of 3."],
+          "“12, then 15, 18, 21, 24. One jump for each day.”", [J3(12, 4)]),
+        S(["On a 100 square, put red counters on the 2s to 20.", "Put yellow counters on the 3s to 18.", "Find squares with both colors."], ["Color the 2s and ring the 3s.", "List the numbers with both: 6, 12, 18."],
+          "“6, 12 and 18 are in both counts.”", [{"k": "hundred", "window": [1, 20], "multiples": 2, "shade": [3, 6, 9, 12, 15, 18]}]),
+    ],
+    "exit": [
+        S(["Hop in 3s on a 100 square from 63."], ["Draw jumps of 3 from 63 to 78."], "“69 add 3 is 72. Then 75, 78.”", [J3(63, 5)]),
+        S(["Hop back in 3s on a 100 square from 90."], ["Draw jumps of 3 back from 90."], "“90 take away 3 is 87. Then 84, 81.”", [J3(90, 3, back=True)]),
+    ],
+})
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we take 4 from 9.", steps=["Show 9 counters.", "Take away 4.", "Count what is left: 5."],
+        point="9 is 5 and 4, so taking away the 4 leaves 5.", ell="Frame: “9 − 4 = 5.”", tier2="Give a ten frame and counters.",
+        watch="Writing 13. Response: “Take away makes it smaller.”", tools=[{"k": "tenframe", "count": 9}, {"k": "numberline", "from": 0, "to": 10, "jumps": [[9, 5, "−4"]]}],
+        support=S(["Put 9 counters in a ten frame.", "Take 4 out.", "Count the rest: 5."], ["Draw 9 dots.", "Cross out 4."], "“9 take away 4 leaves 5.”", [{"k": "tenframe", "count": 9}])),
+    _gd(intro="In this box we find 2 tens and 7 ones.", steps=["2 tens is 20.", "7 ones is 7.", "Circle 27."],
+        point="The tens digit says how many tens, so 2 tens and 7 ones is 27, not 72.", ell="Frame: “2 tens and 7 ones is 27.”", tier2="Build it with rods and cubes.",
+        watch="Circling 72. Response: “Which digit tells the tens?”", tools=[{"k": "pvchart", "cols": ["T", "O"], "digits": 27}],
+        support=S(["Put 2 ten rods and 7 cubes on the table.", "Count: 10, 20, 21 ... 27."], ["Draw 2 sticks and 7 dots.", "Write 2 in the tens, 7 in the ones."],
+                  "“2 tens, 7 ones: 27.”", [{"k": "bundles", "tens": 2, "ones": 7}])),
+    _gd(intro="In this box we find the shape with 3 sides.", steps=["Count the sides of each shape.", "Find 3.", "Circle the triangle."],
+        point="A triangle has 3 straight sides; we count each side once.", ell="Frame: “A triangle has 3 sides.”", tier2="Give paper shapes to touch.",
+        watch="Circling a shape with more sides. Response: “Count the sides.”", tools=[{"k": "shapes2d", "shapes": ["circle", "triangle", "square", "rectangle"], "show": ["sides"]}],
+        support=S(["Make a triangle with 3 straws.", "Count the straws: 3."], ["Number the sides of each shape."], "“1, 2, 3 sides: a triangle.”",
+                  [{"k": "shapes2d", "shape": "triangle", "show": ["sides"]}])),
+    _gd(intro="In this box we add tens: 30 + 40.", steps=["Show 3 tens.", "Add 4 tens.", "7 tens is 70."],
+        point="3 tens and 4 tens make 7 tens, like 3 + 4 = 7, so 30 + 40 = 70.", ell="Frame: “3 tens and 4 tens make 7 tens.”", tier2="Give 7 ten rods.",
+        watch="Writing 7 or 34. Response: “How many tens? 7 tens is 70.”", tools=[{"k": "bundles", "tens": 3, "ones": 0}, {"k": "numberline", "from": 0, "to": 80, "step": 10, "jumps": [[30, 70, "+40"]]}],
+        support=S(["Put out 3 ten rods.", "Add 4 ten rods.", "Count in tens: 10, 20 ... 70."], ["Draw 3 sticks and 4 sticks.", "Count in tens."],
+                  "“3 tens and 4 tens make 7 tens: 70.”", [{"k": "bundles", "tens": 7, "ones": 0}])),
+]
+
+# warm-up notes: render_site reads each warm4 box guide
+for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g

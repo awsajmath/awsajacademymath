@@ -179,3 +179,123 @@ attach(L, {
           "Read aloud.", "Read aloud.", "Writing 30,042 or 300,42. Note it.", reveals="Read in threes and 0 placeholders."),
     ],
 })
+
+# ---- 27 Nov QA (qw5 b05): visual / concrete support cards, warm-up notes and pre-loaded tools
+from lessons import _gd as _gd0  # noqa: E402
+
+
+def S(concrete, visual, say, tools, ideas=None, ptools=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas:
+        d["ideas"] = ideas
+    return (d, ptools)
+
+
+def _sup(L, d):
+    for sec, lst in d.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, (s, pt) in zip(L[sec], lst):
+            kw = dict(getattr(p["guide"], "kw", {}) or {})
+            kw["support"] = s
+            if pt is not None:
+                kw["tools"] = pt
+            p["guide"] = gd(**kw)
+
+C5 = ["TTh", "Th", "H", "T", "O"]
+NL = lambda a, b, st, m, j=None: {"k": "numberline", "from": a, "to": b, "step": st, "marks": m, **({"jumps": j} if j else {})}
+_sup(L, {
+    "prereq": [
+        S(["Put 4, 2, 3, 0 and 5 counters in the TTh, Th, H, T, O columns.", "Count each column. The tens column is empty: 0."],
+          ["Write 40,000 + 2,000 + 300 + 5.", "Write 42,305."], "“An empty place still gets a 0.”", [PVT(42305, C5)]),
+        S(["Put 10 ten thousand counters in a row.", "Exchange them for 1 counter in the next column left."],
+          ["Draw a place strip: O, T, H, Th, TTh, HTh.", "Each box is 10 times the box on its right."],
+          "“10 ten thousands make 1 hundred thousand.”", [PVT(100000, C6, show="number")]),
+        S(["Put 6 counters in the ten thousands and 2 in the tens.", "Read the chart. Write 0 in the empty places."],
+          ["Draw a part-whole model: 60,000 and 20 make 60,020."], "“The 2 goes in the tens. The 0s hold the other places.”",
+          [PVT(60020, C5), {"k": "partwhole", "whole": 60020, "parts": [60000, 20]}]),
+    ],
+    "ido": [
+        S(["Build 406,320 on a grouped chart with counters.", "Cover the ones group. Read “406 thousand”.", "Uncover. Read “320”."],
+          ["Write 400,000 + 6,000 + 300 + 20.", "Write 406,320 with the comma between the groups."],
+          "“Each group reads like a 3-digit number. The comma says “thousand”.”", [PVT(406320, C6)]),
+        S(["Build 406,320.", "Add 3 counters to the ten thousands.", "Read 436,320."],
+          ["Draw a number line 400,000 to 450,000.", "Jump 30,000 from 406,320 to 436,320."], "“3 ten thousands are 30,000 more.”",
+          [PVT(406320, C6), NL(400000, 450000, 10000, [406320, 436320], [[406320, 436320, "+ 30,000"]])]),
+    ],
+    "wedo": [
+        S(["Build 403,210 with counters.", "Build Tiny's 43,210 next to it.", "Compare the 4: hundred thousands or ten thousands?"],
+          ["Write both in charts. Ring the empty ten thousands in 403,210."], "“Without the 0, the 4 slides to a smaller place.”",
+          [PVT(403210, C6), {"k": "compare", "a": 403210, "b": 43210}]),
+        S(["Write each number on a place value mat.", "Put a counter on the 7.", "Name the place. Say the value."],
+          ["Draw 3 charts. Ring the 7. Write 70,000, 7,000, 70."], "“The 7 is worth more when it is further left.”",
+          [PVT(472692, C6), PVT(47964, C6), PVT(23671, C6)]),
+        S(["Write each number on a mat.", "Put a counter on the thousands column (4th from the right).", "Which one shows 8?"],
+          ["Draw 4 charts. Shade the thousands. Circle the 8."], "“The thousands is the 4th place from the right.”",
+          [PVT(834492, C6), PVT(6207, C6), PVT(328704, C6), PVT(180000, C6)]),
+        S(["Build 124,306 with counters.", "Move each column of counters into its own part."],
+          ["Draw the part-whole model with 5 parts.", "The 2 ten thousands are 20,000."], "“Each part is one place's value.”",
+          [{"k": "partwhole", "whole": 124306, "parts": [100000, 20000, 4000, 300, 6]}]),
+    ],
+    "youdo": [
+        S(["Put 2, 1, 5, 4, 0, 3 counters in the columns.", "Read the thousands group, then the ones group."],
+          ["Write 200,000 + 10,000 + 5,000 + 400 + 3."], "“215 thousand, 403.”", [PVT(215403, C6)]),
+        S(["Write 124,306 on a mat.", "Point to the 4. Count places from the right: ones, tens, hundreds, thousands."],
+          ["Write the value under each digit. The 4 is 4,000."], "“4 thousands are worth 4,000.”", [PVT(124306, C6)]),
+        S(["Read 690,018 in 2 groups: 690 thousand, 18.", "Put 6, 9, 0, 0, 1, 8 counters in the columns."],
+          ["Write one digit in each box. Write 0 where there are no counters."], "“Every place needs a digit, even 0.”", [PVT(690018, C6)]),
+        S(["Write each number on a mat.", "Put a counter on the hundred thousands column.", "Is it a 5?"],
+          ["Draw 4 charts. Shade the 6th place from the right."], "“50,300 has no hundred thousands place filled.”",
+          [PVT(512064, C6), PVT(152064, C6), PVT(500300, C6), PVT(50300, C6)]),
+        S(["Build 99,999 with counters. Add 1 more.", "Exchange all the way: 1 hundred thousand."],
+          ["Draw a number line 99,990 to 100,010.", "99,999 is just before 100,000."], "“99,999 + 1 = 100,000, so 99,999 is less.”",
+          [{"k": "compare", "a": 99999, "b": 100000}, NL(99990, 100010, 1, [99999, 100000])]),
+        S(["Build 304,521.", "Add 2 counters to the hundred thousands.", "Read 504,521."],
+          ["Number line 300,000 to 600,000. Jump 200,000."], "“2 hundred thousands are 200,000 more.”",
+          [PVT(304521, C6), NL(300000, 600000, 100000, [304521, 504521], [[304521, 504521, "+ 200,000"]])]),
+        S(["Build 578,620.", "Put a red ring on the 7 and the 8.", "Write each value under it."],
+          ["Write 70,000 and 8,000. Compare them."], "“Compare the values, not the digits.”",
+          [PVT(578620, C6), {"k": "compare", "a": 70000, "b": 8000}]),
+        S(["Build 99,999. Add 1 counter to the ones.", "Exchange 10 for 1 again and again.", "You get 1 hundred thousand."],
+          ["Number line 99,998 to 100,002: 100,000 is right after 99,999."], "“The smallest 6-digit number is 100,000.”",
+          [PVT(99999, C6), NL(99998, 100002, 1, [99999, 100000])], ptools=[PVT(99999, C6), {"k": "compare", "a": 100000, "b": 99999}]),
+    ],
+    "exit": [
+        S(["Write 245,812 on a mat.", "Point to the 4. Name its place."], ["Write the value under each digit."], "“The 4 is in the ten thousands.”",
+          [PVT(245812, C6)], ptools=[PVT(245812, C6)]),
+        S(["Put 3 counters in the hundred thousands, 4 in the tens, 2 in the ones.", "Write 0 in the empty places."],
+          ["Write 300,000 + 40 + 2 = 300,042."], "“300 thousand, then 042.”", [PVT(300042, C6)], ptools=[PVT(300042, C6)]),
+    ],
+})
+L["wedo"][1]["guide"] = gd(**{**L["wedo"][1]["guide"].kw, "tools": [PVT(472692, C6), PVT(47964, C6), PVT(23671, C6)]})
+L["wedo"][2]["guide"] = gd(**{**L["wedo"][2]["guide"].kw, "tools": [PVT(834492, C6), PVT(6207, C6), PVT(328704, C6), PVT(180000, C6)]})
+L["youdo"][3]["guide"] = gd(**{**L["youdo"][3]["guide"].kw, "tools": [PVT(512064, C6), PVT(152064, C6), PVT(500300, C6), PVT(50300, C6)]})
+L["youdo"][4]["guide"] = gd(**{**L["youdo"][4]["guide"].kw, "tools": [{"k": "compare", "a": 99999, "b": 100000}, PVT(99999, C6)]})
+L["youdo"][6]["guide"] = gd(**{**L["youdo"][6]["guide"].kw, "tools": [PVT(578620, C6)]})
+
+L["warm4_guides"] = [
+    _gd0(intro="In this box we divide 56 by 7.", steps=["Think: 7 times what is 56?", "7 × 8 = 56.", "Write 8."],
+         point="Division undoes multiplication: 56 shared into 7 equal groups is 8 in each group.", ell="Frame: “56 ÷ 7 = ___ because 7 × ___ = 56.”",
+         tier2="Find 56 in the 7 column of a multiplication chart.", watch="Writing 9 or 7. Response: “Check: 7 × your answer.”",
+         tools=[{"k": "multchart", "col": 7, "hit": [8, 7]}, {"k": "equalgroups", "groups": 7, "each": 8, "total": 56}],
+         support=dict(concrete=["Share 56 counters into 7 cups, 1 at a time.", "Count 1 cup: 8."], visual=["Draw 7 circles. Put dots in turn until 56."],
+                      say="“7 equal groups of 8 make 56.”", tools=[{"k": "barmodel", "mode": "share", "total": 56, "groups": 7, "each": "?", "answer": 8}])),
+    _gd0(intro="In this box we remember 1 hour.", steps=["The long hand goes once round.", "Count the minutes in 5s: 12 fives.", "Write 60."],
+         point="1 hour is the long hand going all the way round: 12 jumps of 5 minutes is 60 minutes.", ell="Frame: “1 hour = ___ minutes.”",
+         tier2="Count 5s round a clock with a finger.", watch="Writing 100 or 12. Response: “Count the minutes round the clock.”",
+         tools=[{"k": "clock", "time": "3:00", "to": "4:00"}],
+         support=dict(concrete=["Turn the long hand of a toy clock from 12 back to 12.", "Count in 5s each time it passes a number."],
+                      visual=["Draw a clock. Write 5, 10, 15 ... 60 round the outside."], say="“Once round is 60 minutes.”",
+                      tools=[{"k": "clock", "time": "3:00", "to": "4:00"}])),
+    _gd0(intro="In this box we find the area.", steps=["Count the rows: 3.", "Count the squares in a row: 4.", "3 × 4 = 12 squares."],
+         point="Area is how many squares cover the shape. Rows of equal squares make an array: 3 rows of 4.", ell="Frame: “The area is ___ squares.”",
+         tier2="Touch and count each square.", watch="Counting the sides (14). Response: “Count the squares inside.”",
+         tools=[{"k": "array", "rows": 3, "cols": 4, "showTotal": True}],
+         support=dict(concrete=["Cover a 4 by 3 rectangle with square tiles.", "Count the tiles."], visual=["Draw the grid. Number the squares 1 to 12."],
+                      say="“3 rows of 4 squares cover it: 12 squares.”", tools=[{"k": "grid", "cols": 4, "rows": 3}])),
+    _gd0(intro="In this box we name the sides of a hexagon.", steps=["Draw a hexagon.", "Number each side.", "Write 6."],
+         point="Hexa means 6: a hexagon has 6 straight sides and 6 vertices.", ell="Frame: “A hexagon has ___ sides.”",
+         tier2="Hold a hexagon pattern block. Count the sides with a finger.", watch="Counting a side twice. Response: “Mark each side as you count.”",
+         tools=[{"k": "shapes2d", "shape": "hexagon", "show": ["sides"]}],
+         support=dict(concrete=["Hold a hexagon pattern block.", "Put a sticker on each side as you count."], visual=["Draw a hexagon. Number the sides 1 to 6."],
+                      say="“A hexagon has 6 sides.”", tools=[{"k": "patternblocks", "pieces": ["hexagon"]}])),
+]

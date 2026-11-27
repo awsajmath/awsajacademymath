@@ -23,7 +23,7 @@ L = dict(
         dict(q='<p class="big">7 × 6 =</p>', a="42", slide="7 × 6 = ___", strand="Multiply", when="fluency", calc=True),
         dict(q=f'Write the x-coordinate of (3, 5).<div class="vis">{eqs("x = {B}", fs=40)}</div>', a="3", slide="What is the x-coordinate of (3, 5)?",
              strand="Position", when="last week"),
-        dict(q=f'Complete.<div class="vis">{eqs("0.35 = 0.3 + {B}", fs=40)}</div>', a="0.05", slide="0.35 = 0.3 + ___", strand="Decimals", when="last month"),
+        dict(q='<p class="big">83 − 27 =</p>', a="56", slide="83 − 27 = ___", strand="Subtract", when="last month", calc=True),
         dict(q=f'Round 682 to the nearest 100.<div class="vis">{eqs("682 is about {B}", fs=40)}</div>', a="700", slide="Round 682 to the nearest 100.",
              strand="Place value", when="last term"),
     ],
@@ -78,8 +78,8 @@ L = dict(
              a="For example (2, 1), (2, 3), (2, 5): they make a vertical line."),
     ],
     exit=[
-        dict(wide=True, prompt="Plot (5, 2). Label it P.", svg=hstack(plotgrid(6, 6, cell=40), given([("P", 5, 2)]), gap=30), a="P at 5 across, 2 up."),
-        dict(wide=True, prompt="Plot (0, 3). Label it Q.", svg=hstack(plotgrid(6, 6, cell=40), given([("Q", 0, 3)]), gap=30), a="Q on the y-axis at 3."),
+        dict(prompt="Plot (5, 2). Label it P.", svg=hstack(plotgrid(6, 6, cell=40), given([("P", 5, 2)]), gap=30), a="P at 5 across, 2 up."),
+        dict(prompt="Plot (0, 3). Label it Q.", svg=hstack(plotgrid(6, 6, cell=40), given([("Q", 0, 3)]), gap=30), a="Q on the y-axis at 3."),
     ],
 )
 
@@ -90,7 +90,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> plot on the lines where they cross, not in the squares. (3, 4) and (4, 3) are different points.</div>
 <h4>Key model</h4><p>A grid with blue x numbers and red y numbers, an orange arrow across, then a green arrow up.</p>
 <h4>Avoid</h4><p>Negative numbers and other quadrants.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>4 boxes, easy to hard. 4 minutes. Rotate: multiply facts, coordinates, decimals, rounding.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>4 boxes, easy to hard. 4 minutes. Rotate: multiply facts, coordinates, subtract, rounding.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>The x-axis goes across the bottom.</li><li>Read (1, 2).</li><li>Read (3, 1).</li></ul>
 <div class="dnm"><b>Gate:</b> if reading coordinates is not secure, go back to yesterday's routine: finger on 0, across, then up.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>plot</b> = mark a point on a grid</li><li><b>coordinates</b> = 2 numbers that tell where a point is</li><li><b>origin</b> = the point (0, 0)</li></ul>
@@ -107,7 +107,7 @@ L["guide"] = {
 <h4>Show call</h4><p>Show a cross at (2, 5) for (5, 2). “What went wrong?”</p>""",
     "Sheet": sheet_guide("“To plot (___, ___), I go across ___ and up ___.” “The cross goes where the lines meet.”", "Grids with colored axes, rulers, a sharp pencil."),
 }
-L["warm_guide"] = warm_guide(["multiply facts", "coordinates", "decimals", "rounding"], "Give a multiplication chart for box 1 and a number line to 1,000 for box 4.")
+L["warm_guide"] = warm_guide(["multiply facts", "coordinates", "subtract", "rounding"], "Give a multiplication chart for box 1 and a number line to 1,000 for box 4.")
 L["learn_guide"] = _gd(
     intro="In this lesson we will plot points on a grid.",
     point="The first number tells how far across, the second how far up. The cross goes where those 2 lines meet, so each pair of numbers has exactly one place.",
@@ -186,3 +186,64 @@ finish(L, {
              watch="Plotting (3, 0). Response: “0 across.”", reveals="Plots on an axis.", tools=[{"k": "gridmap", "coords": True, "cols": 6, "rows": 6, "toPlot": [[0, 3, "Q"]], "char": "none"}]),
     ],
 })
+
+# Visual / concrete support card for every problem (26 Nov), added to each problem's guide.
+S = lambda concrete, visual, say, ideas, tools: _gd(support=dict(concrete=concrete, visual=visual, say=say, ideas=ideas, tools=tools))
+GM = lambda n, pts, **k: dict({"k": "gridmap", "coords": True, "cols": n, "rows": n, "toPlot": [list(p) for p in pts], "char": "none"}, **k)
+WALK = lambda x, y: [f"Make a floor grid with tape. Start at 0.", f"Walk across {x} lines, then up {y} lines.", "Put a counter where you stop."]
+_SUP = {
+    "prereq": [
+        S(["Lay a ruler across the bottom of a grid: the x-axis.", "Stand a ruler up the side: the y-axis."], ["Color the x-axis blue and the y-axis red."], "“x goes across. y goes up.”", "x is a cross: x goes across.", [GR(4)]),
+        S(WALK(1, 2), ["Draw an arrow across 1, then up 2.", "Write (1, 2)."], "“Across first, then up.”", "Say “corridor, then stairs”.", [GM(4, [(1, 2, "A")])]),
+        S(WALK(3, 1), ["Draw an arrow across 3, then up 1.", "Write (3, 1)."], "“The across number is first.”", "Compare with (1, 3).", [GM(4, [(3, 1, "B")])]),
+    ],
+    "ido": [
+        S(WALK(3, 7), ["Lay a ruler up from 3 and a ruler across from 7.", "The cross goes where they meet."], "“3 across, 7 up. The cross is on the lines.”", "Use a toy car: drive across, then up.", [GM(8, [(3, 7, "A")])]),
+        S(["Put a counter on Tiny's cross.", "Count across from 0: 3. Count up: 4.", "So it is (3, 4), not (4, 3)."], ["Draw the across arrow and the up arrow to the cross.", "Write the 2 numbers."], "“Tiny went up first. Across comes first.”", "Plot (4, 3) next to it in another color.", [GM(6, [(3, 4, "T"), (4, 3, "")])]),
+        S(["Put counters on (1, 8), (3, 6) and (5, 4).", "Lay a ruler on the counters: a straight line."], ["Plot the points.", "Join them with a ruler.", "Write the next point: (7, 2)."], "“Each time: 2 across and 2 down.”", "Plot D, then check E is 2 across and 2 down.", [GM(8, [(1, 8, "D"), (3, 6, "E"), (5, 4, "F")])]),
+    ],
+    "wedo": [
+        S(["Floor grid: for G walk 0 across, then up 5.", "For H walk across 5, then 0 up."], ["Color the y-axis red. G sits on it.", "Color the x-axis blue. H sits on it."], "“0 means do not move that way.”", "Plot (0, 1) and (1, 0) first.", [GM(6, [(0, 5, "G"), (5, 0, "H")])]),
+        S(["Put counters on the 4 points.", "Lay a ruler on them: it is flat."], ["Plot the 4 points.", "Join them.", "Circle the y-coordinates: all 3."], "“The up number stays 3, so the line is flat.”", "Plot (5, 3) too.", [GM(6, [(1, 3, ""), (2, 3, ""), (3, 3, ""), (4, 3, "")])]),
+        S(["Put a counter on P.", "Slide it down to the x-axis: 1.", "Slide it across to the y-axis: 4."], ["Draw a line down from P to the x-axis.", "Read the number: 1."], "“The x-coordinate is how far across.”", "Say P as (1, 4).", [GM(6, [(1, 4, "P")])]),
+        S(["Plot (3, 4) with a red counter.", "Plot (4, 3) with a blue counter.", "2 counters: 2 different points."], ["Plot both in 2 colors.", "Draw the arrows for each."], "“The order matters.”", "Walk both on a floor grid.", [GM(6, [(3, 4, ""), (4, 3, "")])]),
+    ],
+    "youdo": [
+        S(WALK(4, 2), ["Draw an arrow across 4, then up 2.", "Draw the cross."], "“4 across, 2 up.”", "Use a ruler from 4 and from 2.", [GM(6, [(4, 2, "A")])]),
+        S(["Plot B with a red counter: across 3, up 1.", "Plot C with a blue counter: across 1, up 3."], ["Draw the arrows for each point.", "Label B and C."], "“Same numbers, different order: 2 places.”", "Do B, check it, then C.", [GM(6, [(3, 1, "B"), (1, 3, "C")])]),
+        S(["Put a counter on each point, one at a time.", "Tick each pair when it is plotted."], ["Draw the arrows for D, E and F."], "“Across first, every time.”", "Cover the other pairs with paper.", [GM(8, [(4, 4, "D"), (2, 3, "E"), (6, 5, "F")])]),
+        S(["Floor grid: G walk 0 across, up 5.", "H: across 9, 0 up.", "J: across 7, up 8."], ["Color the axes.", "G is on the y-axis, H on the x-axis."], "“0 means do not move that way.”", "Plot J first: it is not on an axis.", [GM(10, [(0, 5, "G"), (9, 0, "H"), (7, 8, "J")])]),
+        S(["Put counters on X, Y and Z.", "Lay a ruler on them."], ["Plot the points and join them.", "Draw the steps: 1 across, 2 up."], "“Each point is 1 across and 2 up from the last.”", "Plot the next point: (4, 9) is off the grid.", [GM(8, [(1, 3, "X"), (2, 5, "Y"), (3, 7, "Z")])]),
+        S(["Put a counter on Tiny's cross: it is (3, 4).", "Walk the right way: across 4, up 3.", "Put a new counter there."], ["Draw the across arrow first, then up.", "Draw the right cross."], "“Across comes first.”", "Read Tiny's cross aloud: across ___, up ___.", [GM(6, [(4, 3, "")], items=[[3, 4, "cross"]])]),
+        S(["Put counters on (1, 1) and (1, 5). Lay a ruler: a line straight up.", "Move the ruler across 2 squares.", "Read 2 points on it."], ["Draw the first line.", "Draw a line the same way next to it.", "Write 2 points."], "“A line straight up keeps the same x-coordinate.”", "Try x = 3: (3, 1) and (3, 5).", [GM(6, [(1, 1, ""), (1, 5, "")])]),
+        S(["Lay a ruler straight up from 2 on the x-axis.", "Put 3 counters on the ruler line.", "Read each one: (2, ___)."], ["Draw a line up from x = 2.", "Mark 3 points on it.", "Write each pair."], "“The first number is always 2.”", "Choose the up numbers 1, 3, 5.", [GM(6, [(2, 1, ""), (2, 3, ""), (2, 5, "")])]),
+    ],
+    "exit": [
+        S(WALK(5, 2), ["Draw the arrows: across 5, up 2."], "“Across first, then up.”", "Exit ticket: support only after the student tries alone.", [GM(6, [(5, 2, "P")])]),
+        S(WALK(0, 3), ["Color the y-axis. Q is on it."], "“0 across: stay on the y-axis.”", "Exit ticket: support only after the student tries alone.", [GM(6, [(0, 3, "Q")])]),
+    ],
+}
+for _sec, _ss in _SUP.items():
+    assert len(_ss) == len(L[_sec]), _sec
+    for _p, _s in zip(L[_sec], _ss):
+        _p["guide"] = str(_p.get("guide", "")) + _s
+
+# Warm-up teacher wording, tools and support for each of the 4 boxes (26 Nov).
+L["warm4_guides"] = [
+    _gd(intro="In this box we multiply 7 by 6.", steps=["Read 7 × 6.", "Use 5 × 6 = 30.", "Add 2 more 6s: 42."], point="7 × 6 is 7 groups of 6: 5 sixes and 2 more sixes.",
+        ell="Frame: “7 × 6 = ___.”", tier2="Multiplication chart.", watch="Writing 13 (adds). Response: “7 groups of 6.”", tools=[{"k": "multchart", "hit": [7, 6]}, {"k": "array", "rows": 7, "cols": 6, "showTotal": True}],
+        support=dict(concrete=["Make 7 rows of 6 counters.", "Count in 6s."], visual=["Draw 7 rows of 6 dots.", "Ring 5 rows: 30. 2 rows: 12."], say="“30 and 12 make 42.”", ideas="Double 7 × 3 = 21.", tools=[{"k": "array", "rows": 7, "cols": 6, "split": 3, "showTotal": True}])),
+    _gd(intro="In this box we read the x-coordinate.", steps=["(3, 5): the first number is x.", "Write 3."], point="The first number tells how far across: that is the x-coordinate.",
+        ell="Frame: “The x-coordinate is ___.”", tier2="A grid with the x-axis colored blue.", watch="Writing 5. Response: “x is the first number: across.”", tools=[{"k": "gridmap", "coords": True, "cols": 6, "rows": 6, "toPlot": [[3, 5, ""]], "char": "none"}],
+        support=dict(concrete=["Walk (3, 5) on a floor grid: across 3, up 5.", "The across number is x."], visual=["Color the 3 blue and the 5 red.", "Blue goes with the x-axis."], say="“x is first: across.”", ideas="Ask for the y-coordinate too: 5.",
+                     tools=[{"k": "gridmap", "coords": True, "cols": 6, "rows": 6, "toPlot": [[3, 5, ""]], "char": "none"}])),
+    _gd(intro="In this box we subtract 27 from 83.", steps=["Ones: 3 − 7? Exchange 1 ten.", "13 − 7 = 6.", "7 tens − 2 tens = 5 tens: 56."], point="Not enough ones, so we exchange 1 ten for 10 ones.",
+        ell="Frame: “83 − 27 = ___.”", tier2="Base 10 blocks.", watch="Writing 64 (7 − 3). Response: “Top number first: 3 − 7. Exchange.”", tools=[{"k": "column", "op": "-", "a": 83, "b": 27}],
+        support=dict(concrete=["Make 83 with 8 tens and 3 ones.", "Exchange 1 ten for 10 ones.", "Take away 2 tens and 7 ones: 56."], visual=["Draw a number line.", "Jump back 20 from 83 to 63, then 7 to 56."], say="“We exchange a ten when we need more ones.”",
+                     ideas="Check: 56 + 27 = 83.", tools=[{"k": "numberline", "from": 50, "to": 85, "step": 1, "labels": [50, 56, 63, 83], "jumps": [[83, 63, "−20"], [63, 56, "−7"]]}])),
+    _gd(intro="In this box we round 682 to the nearest 100.", steps=["682 is between 600 and 700.", "Halfway is 650.", "682 is past 650: round up to 700."], point="682 is closer to 700 than to 600, so it rounds to 700.",
+        ell="Frame: “682 is about ___.”", tier2="A number line 600 to 700.", watch="Writing 680 (nearest 10). Response: “Nearest 100: 600 or 700?”", tools=[{"k": "numberline", "from": 600, "to": 700, "step": 10, "marks": [650, 682]}],
+        support=dict(concrete=["Make 682 with blocks: 6 hundreds, 8 tens, 2 ones.", "8 tens is more than 5 tens: round up."], visual=["Draw a number line 600 to 700.", "Mark 650 and 682."], say="“Look at the tens digit: 8 is 5 or more, so round up.”",
+                     ideas="Round 618 too: 600.", tools=[{"k": "numberline", "from": 600, "to": 700, "step": 10, "marks": [650, 682]}])),
+]
+for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g

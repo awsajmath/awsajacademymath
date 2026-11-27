@@ -210,3 +210,56 @@ attach(L, {
           "Read the question aloud.", "Read aloud.", "Answering 43. Note it.", reveals="Reads the remainder in context."),
     ],
 })
+
+
+# ---------- 26 Nov: Visual / concrete support card on every problem + warm-up guides (QA qw6 part 4)
+from lessons import _gd as _gd26
+def _S(c, v, s, t, i=None):
+    return dict(concrete=c, visual=v, say=s, tools=t, **({"ideas": i} if i else {}))
+_PC = {4: ["Th", "H", "T", "O"], 5: ["TTh", "Th", "H", "T", "O"], 3: ["H", "T", "O"]}
+def _SD(n, d, extra=""):
+    q, r = divmod(n, d)
+    ans = f"{q:,}" + (f" r {r}" if r else "")
+    return _S([f"Make {n:,} with place value counters on a chart.", f"Start at the greatest place. Share the counters into {d} groups (or ring groups of {d}).",
+               "Exchange what is left for 10 counters in the next place. Write 0 if a place has no full group.", f"Each group: {ans}." + extra],
+              [f"Draw {d} circles. Share each place in turn, writing the digit above its place.", f"Check: {q:,} × {d}" + (f" + {r}" if r else "") + f" = {n:,}."],
+              "“Share one place at a time. Exchange what is left.”", [{"k": "pvchart", "digits": f"{n:,}", "cols": _PC.get(len(str(n)), ["Th", "H", "T", "O"])}, SD_T(n, d)])
+_SUP = {
+    "prereq": [
+        _S(["Take 42 counters. Share them into 6 groups: 7 each."], ["Multiplication chart: read down column 6 to 42."], "“6 groups of 7 make 42.”", [{"k": "equalgroups", "groups": 6, "each": 7, "total": 42}]),
+        _S(["Take 9 hundred counters. Share into 3 groups: 3 hundreds each = 300."], ["Draw 3 circles with 3 hundreds in each."], "“9 hundreds ÷ 3 = 3 hundreds.”", [{"k": "pvchart", "digits": 900, "cols": ["H", "T", "O"]}]),
+        _S(["Take 1 thousand cube. Exchange it for 10 hundred flats."], ["Draw 1 thousand = 10 hundreds on a chart."], "“1 in a place is 10 in the next place down.”", [{"k": "pvchart", "digits": 1000, "cols": ["Th", "H", "T", "O"]}]),
+    ],
+    "ido": [_SD(4884, 4), _SD(5291, 4), _SD(24642, 6)],
+    "wedo": [_SD(9369, 3), _SD(262, 3), _SD(8036, 4, " Tiny lost the 0s: 2,009, not 209.")],
+    "youdo": [_SD(8564, 4), _SD(7085, 5), _SD(637, 5), _SD(70827, 3),
+              _S(["Take 756, 757, 758 and 759 counters (or use a multiplication chart).", "Share each into 4: which leaves 2?"], ["756 is 189 × 4. Count on: 757 r 1, 758 r 2."], "“The remainder is what is left over.”",
+                 [SD_T(758, 4), {"k": "equalgroups", "groups": 4, "each": 189, "total": 758, "remainder": 2}]),
+              _SD(18451, 8, " Full boxes only: 2,306."), _SD(1136, 7, " 2 people are left, so 1 more ride: 163."), _SD(263, 3, " The remainder 2 is less than 3.")],
+    "exit": [_SD(6252, 4), _SD(349, 8, " 5 guests are left, so 1 more table: 44.")],
+}
+for _k, _rows in _SUP.items():
+    assert len(_rows) == len(L[_k]), (_k, len(_rows), len(L[_k]))
+    for _p, _s in zip(L[_k], _rows):
+        _p["guide"] = _p["guide"] + _gd26(support=_s)
+L["warm4_guides"] = [
+    _gd26(intro="In this box we multiply 9 by 8.", steps=["10 × 8 = 80.", "Take away one 8: 72."], point="9 eights is 10 eights take away 1 eight.",
+          ell="Frame: “9 times 8 is ___.”", tier2="Multiplication chart, column 8.", watch="Writing 63 or 81. Response: “10 eights take away 1 eight.”", tools=[MC_T(8)],
+          support=_S(["Make 10 rows of 8 counters: 80.", "Take away 1 row: 72."], ["Draw a 9 by 8 array."], "“1 eight less than 80.”", [{"k": "array", "rows": 9, "cols": 8}])),
+    _gd26(intro="In this box we round 4,562,318 to the nearest million.", steps=["It is between 4 million and 5 million.", "Look at the hundred thousands: 5.", "5 rounds up: 5,000,000."],
+          point="4,562,318 is past halfway (4,500,000), so it is closer to 5 million.", ell="Frame: “It rounds to ___.”", tier2="Number line 4 million to 5 million.",
+          watch="Writing 4,000,000. Response: “Is it past halfway?”", tools=[{"k": "numberline", "from": 4000000, "to": 5000000, "step": 100000, "labels": "ends", "marks": [4500000, 4562318]}],
+          support=_S(["Put 4,562,318 on a place value chart.", "Cover the digits after the millions; the next digit is 5: round up."], ["Number line 4 to 5 million. Mark halfway and the number."],
+                     "“Which million is it closer to?”", [{"k": "pvchart", "digits": "4,562,318"}])),
+    _gd26(intro="In this box we subtract 18,635 from 45,210.", steps=["Line up the places.", "Exchange where the top digit is smaller.", "26,575."],
+          point="When a place has too few, we exchange 1 from the next place for 10.", ell="Frame: “45,210 take away 18,635 is ___.”", tier2="Place value counters.",
+          watch="Writing 33,425 (took the smaller digit from the bigger). Response: “Top minus bottom. Exchange.”", tools=[{"k": "column", "op": "-", "a": "45,210", "b": "18,635"}],
+          support=_S(["Make 45,210 with place value counters.", "Exchange where needed. Take away 18,635.", "Count: 26,575."], ["Number line: count on from 18,635 to 19,000 (365), to 45,000 (26,000), to 45,210 (210)."],
+                     "“Count on to find the difference.”", [{"k": "numberline", "from": 18000, "to": 46000, "step": 1000, "labels": "ends", "marks": [18635, 19000, 45000, 45210]}])),
+    _gd26(intro="In this box we find the perimeter of a 12 cm by 7 cm rectangle.", steps=["Add all 4 sides.", "12 + 7 + 12 + 7 = 38 cm."], point="Perimeter is the distance around, so every side counts once.",
+          ell="Frame: “The perimeter is ___ cm.”", tier2="Draw the rectangle and tick each side.", watch="Writing 84 (12 × 7, the area) or 19. Response: “Around: add all 4 sides.”",
+          tools=[{"k": "grid", "cols": 14, "rows": 9}],
+          support=_S(["Lay string around a 12 by 7 tile rectangle.", "Measure the string: 38 cm."], ["Draw the rectangle. Write each side. Tick as you add."], "“Every side counts once.”", [{"k": "grid", "cols": 14, "rows": 9}])),
+]
+for _w, _g in zip(L["warm4"], L["warm4_guides"]):
+    _w["guide"] = _g

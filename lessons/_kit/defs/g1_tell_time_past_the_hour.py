@@ -17,7 +17,7 @@ WARM4 = [
     Wm(wq("What time is it?", clk(9, 15, r=50), "quarter past {B}"), "9", "What time is it? quarter past ___", "Time", "last week"),
     Wm(wq("Circle the turn.", turn("up", 0.5, s=120)) + f'<p class="frame">{pick("quarter turn", "half turn")}</p>', "half turn",
        "Is it a quarter turn or a half turn?", "Position", "last week"),
-    calc("34 + 25 =", "59", "Addition", "last term"),
+    calc("30 + 20 =", "50", "Add tens", "last term"),
 ]
 
 L = dict(
@@ -74,7 +74,7 @@ L = dict(
     ],
 )
 L["student_intro"] = "In this lesson we will tell the time in minutes past the hour. We count in 5s round the clock."
-finish_warm(L, WARM4, "Make 10 first with cubes; set quarter past 9 on a clock; turn your arm a half turn; add the tens, then the ones.")
+finish_warm(L, WARM4, "Make 10 first with cubes; set quarter past 9 on a clock; turn your arm a half turn; count in tens with ten rods.")
 
 L["guide_src"] = "Guide D · WRM Y2 · Summer · Block 2 · Step 3 · Tell time past the hour"
 L["guide_url"] = "https://drive.google.com/file/d/1g042dE4IgulLXXBNLhVfARtw_kJAIC7K/view"
@@ -83,7 +83,7 @@ L["guide"] = guide(
     dnm="say the MINUTES, not the number (on 1: 5 minutes past, not 1). The hour hand moves a little past the hour. 15 past is quarter past; 30 past is half past.",
     model="A geared clock with sticky notes 5, 10, 15 … 60 round the face.",
     avoid="Minutes to the hour (25 to, 20 to): the next step.",
-    strands=["addition (fluency)", "time (last week)", "position (last week)", "addition (last term)"],
+    strands=["addition (fluency)", "time (last week)", "position (last week)", "add tens (last term)"],
     checks=["Quarter past 6.", "5, 10, 15, 20, 25.", "The minute hand is the long hand."],
     gate="if quarter past and half past are not secure, run the TA pre-teach first (quarter past on 3, half past on 6 with the hour hand halfway).",
     vocab=[("minutes past", "minutes after the hour"), ("minute hand", "the long hand"), ("1 hour", "60 minutes")],
@@ -182,3 +182,71 @@ attach(L, {
     ],
 })
 finish36(L)
+
+
+# ---------- 26 Nov additions (qw2 part05): support cards, warm4_guides, tools pre-loaded ----------
+from lessons import _gd as _gd26
+
+
+def _s(c, v, say, tools, ideas=None):
+    d = dict(concrete=c, visual=v, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _add(sec, sups):
+    assert len(sups) == len(L[sec]), (sec, len(sups), len(L[sec]))
+    for p, s in zip(L[sec], sups): p["guide"] = p.get("guide", "") + _gd26(support=s)
+
+
+def NLm(m):
+    return {"k": "numberline", "from": 0, "to": 60, "step": 5, "labels": "all", "jumps": [[i, i + 5, ""] for i in range(0, m, 5)], "marks": [m]}
+
+
+def _read(h, m, draw=False):
+    n = m // 5
+    c = [f"Set a geared clock to {h} o’clock.", f"Turn the long hand to {n}, counting 5, 10 … {m}.", f"See the short hand move a little past {h}.", f"Say “{m} minutes past {h}.”"]
+    if draw: c[-1] = f"Copy it: long hand to {n}, short hand just past {h}."
+    return _s(c, [f"Draw a number line 0 to 60 in 5s.", f"Jump in 5s {n} times: {m}.", f"{n} jumps is the number {n} on the clock."],
+              f"“Each number is 5 minutes. The long hand on {n} is {m} minutes past {h}.”", [CLK(h, m), NLm(m)],
+              "Stick 5, 10, 15 … labels round a paper plate clock.")
+
+
+_add("prereq", [
+    _s(["Set a clock to 6 o’clock.", "Turn the long hand a quarter of the way round, to 3.", "The short hand is just past 6."], ["Shade a quarter of a clock face, 12 to 3."], "“A quarter of the way round is quarter past. The short hand tells the hour: 6.”", [CLK(6, 15)]),
+    _s(["Make towers of 5 cubes.", "Count the towers in 5s: 5, 10, 15, 20, 25."], ["Draw a number line 0 to 30 in 5s.", "Jump in 5s."], "“Each jump is 5 more.”", [NLm(25), {"k": "hundred", "multiples": 5, "window": [1, 30]}]),
+    _s(["Hold a long pencil and a short pencil on a clock.", "The long one goes round fast: minutes."], ["Draw a clock. Color the long hand blue."], "“The long hand is the minute hand. The short hand is the hour hand.”", [CLK(3, 0)]),
+])
+_add("ido", [_read(10, 5), _read(10, 20)])
+_add("wedo", [_read(3, 25), _read(7, 10), _read(6, 20, True),
+              _s(["Set a clock to 2 o’clock.", "Move the long hand to 1 and count the small marks: 5.", "It is 5 minutes past 2, not 1."], ["Draw a number line 0 to 60 in 5s.", "One jump of 5 reaches the 1 on the clock."], "“The number 1 on the clock means 5 minutes.”", [CLK(2, 5), NLm(5)])])
+_add("youdo", [_read(4, 10), _read(9, 25), _read(8, 5, True), _read(11, 20), _read(6, 25),
+               _s(["Set 12 o’clock. Turn the long hand to 3.", "Count: 5, 10, 15.", "A quarter of the face is gone: quarter past."], ["Shade 12 to 3 on a clock: a quarter.", "15 minutes past = quarter past."], "“15 minutes past is a quarter of the hour. 2 names, 1 time.”", [CLK(12, 15), NLm(15)]),
+               _s(["Set 3 o’clock.", "Count in 5s to 10: the long hand stops on 2.", "Compare with Tiny: on 10 is 50 minutes."], ["Draw a number line 0 to 60 in 5s.", "Mark 10 (2 jumps) and 50 (10 jumps)."], "“The clock number 10 means 50 minutes. 10 minutes is the 2.”", [CLK(3, 10), NLm(10)]),
+               _s(["Set 5 o’clock.", "Turn the long hand half way round to 6: 30.", "Fold a paper clock in half: same place."], ["Shade half a clock face, 12 to 6."], "“30 minutes is half of 60, so 30 minutes past is half past.”", [CLK(5, 30), NLm(30)])])
+_add("exit", [_read(2, 20),
+              _s(["Set 9 o’clock.", "Turn the long hand to 3: 15 minutes.", "A quarter of the way round: quarter past 9."], ["Shade 12 to 3 on a clock face."], "“15 minutes past is quarter past.”", [CLK(9, 15), NLm(15)])])
+for p, t in zip(L["exit"] + [L["prereq"][2]], [[CLK(2, 20), NLm(20)], [CLK(9, 15)], [CLK(3, 0)]]):
+    p["guide"] = _gd26(tools=t) + p["guide"]
+
+L["warm4_guides"] = [
+    _gd26(intro="In this box we add 7 and 8.", steps=["8 needs 2 to make 10.", "7 is 2 and 5.", "10 + 5 = 15."], point="Make 10 first: 8 + 2 = 10, then 5 more is 15.",
+          ell="Frame: “7 and 8 make ___.”", tier2="2 ten frames and counters.", watch="Writing 14. Response: “7 is 2 and 5. 10 and 5?”",
+          tools=[{"k": "tenframe", "count": 10, "frames": 2, "count2": 5}],
+          support=_s(["Put 8 counters on a ten frame.", "Add 7: 2 fill it, 5 go on the next frame.", "10 and 5: 15."], ["Draw a number line 6 to 16.", "Jump +2 to 10, then +5."], "“Fill the ten first. 10 and 5 make 15.”",
+                     [{"k": "tenframe", "count": 8}, {"k": "numberline", "from": 6, "to": 16, "jumps": [[8, 10, "+2"], [10, 15, "+5"]]}])),
+    _gd26(intro="In this box we read quarter past.", steps=["Long hand on 3: quarter past.", "Short hand just past 9.", "Write 9."], point="A quarter of the way round from 12 is quarter past; the short hand tells the hour.",
+          ell="Frame: “It is quarter past ___.”", tier2="A pupil clock set to the time.", watch="Writing 3. Response: “The short hand tells the hour.”",
+          tools=[CLK(9, 15)], support=_s(["Set a clock to 9 o’clock.", "Turn the long hand to 3.", "The short hand moves just past 9."], ["Shade 12 to 3: a quarter."], "“The long hand went a quarter of the way round. The short hand is just past 9.”", [CLK(9, 15)])),
+    _gd26(intro="In this box we name a turn.", steps=["Find where the arrow starts.", "Follow it round to where it ends.", "It points the other way: half turn."], point="A half turn faces the opposite way: 2 quarter turns.",
+          ell="Frame: “It is a ___ turn.”", tier2="Stand up and turn with the class.", watch="Choosing quarter turn. Response: “Does it face the other way?”",
+          tools=[{"k": "turns", "start": "up", "turn": "half", "end": True, "hide": True}],
+          support=_s(["Stand facing the board.", "Turn until you face the back wall.", "That is a half turn: 2 quarter turns."], ["Draw the arrow up, then down.", "Mark 2 quarter steps on the arc."], "“A half turn faces the other way.”", [{"k": "turns", "start": "up", "turn": "half", "end": True}])),
+    _gd26(intro="In this box we add 2 tens numbers.", steps=["30 is 3 tens. 20 is 2 tens.", "3 tens + 2 tens = 5 tens.", "Write 50."], point="We add tens like ones: 3 tens and 2 tens make 5 tens, 50.",
+          ell="Frame: “3 tens + 2 tens = ___ tens.”", tier2="Ten rods to join.", watch="Writing 5. Response: “5 tens. What is that worth?”",
+          tools=[{"k": "bundles", "tens": 5, "ones": 0}, {"k": "numberline", "from": 0, "to": 60, "step": 10, "jumps": [[30, 40, "+10"], [40, 50, "+10"]]}],
+          support=_s(["Put out 3 ten rods and 2 ten rods.", "Push them together.", "Count in tens: 10, 20, 30, 40, 50."], ["Draw a number line in tens.", "Start at 30, jump +10 two times."], "“3 tens and 2 tens make 5 tens: 50.”",
+                     [{"k": "bundles", "tens": 5, "ones": 0}, {"k": "hundred", "shade": [30, 40, 50]}])),
+]
+
+for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g

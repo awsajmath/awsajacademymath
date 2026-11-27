@@ -195,13 +195,13 @@ for p, g in zip(L["youdo"], [
         point="★★ Sort 3 groups.", tell="“One kind at a time.”", ell="Say each name first.", tier2="Cover the mat; show one kind at a time.", watch="Missing one. Response: “Is every one ticked?”"),
     _gd(intro="In this problem we find the group with more.", steps=["Count the balloons: 5.", "Count the bananas: 7.", "7 is more than 5.", "Circle bananas."], tools=[{"k": "counters", "n": 7}],
         point="★★ Compare groups.", tell="“Count first. Then compare.”", ell="Frame: “There are more bananas.”", tier2="Line them up one to one.", watch="Circling balloons. Response: “Which number is bigger: 5 or 7?”"),
-    _gd(intro="In this problem we count cookies and stars.", steps=["Count the cookies: 7.", "Count the stars: 5.", "Count on from 7: 8, 9, 10, 11, 12."], tools=[{"k": "hundred", "end": 20}, {"k": "counters", "n": 12}],
+    _gd(intro="In this problem we count cookies and stars.", steps=["Count the cookies: 7.", "Count the stars: 5.", "Count on from 7: 8, 9, 10, 11, 12."], tools=[{"k": "hundred", "window": [1, 20], "shade": [12]}, {"k": "counters", "n": 12}],
         point="★★ Total to 20.", tell="“Start at 7. Count on 5.”", ell="Frame: “The total is 12.”", tier2="Use 2 ten frames.", watch="Writing 11. Response: “Count on again, one finger each.”"),
     _gd(intro="In this problem we find the one in the wrong group.", steps=["Say the name of each one in each hoop.", "Find the dog in the cats hoop.", "Circle it."],
         point="★★★ Check a sort.", tell="“Is every one the same?”", ell="Frame: “The dog is in the wrong group.”", tier2="Forced choice: dog or cat.",
         watch="Circling a dog in the dogs hoop. Response: “Look at the cats hoop.”", reveals="Checks a sort by attribute. Skip if overloaded."),
     _gd(intro="In this problem we sort apples, pears and oranges.", steps=["Tick and count the apples: 5.", "The pears: 4.", "The oranges: 3.", "Count all: 12."],
-        tools=[{"k": "counters", "n": 12}, {"k": "hundred", "end": 20}], point="★★★ Sort 3 groups; total to 20.", tell="“Tick each fruit when you count it.”",
+        tools=[{"k": "counters", "n": 12}, {"k": "hundred", "window": [1, 20], "shade": [12]}], point="★★★ Sort 3 groups; total to 20.", tell="“Tick each fruit when you count it.”",
         ell="Teach pear and orange with the picture.", tier2="Give 12 counters, one for each fruit.", watch="Mixing pears and apples. Response: “Look at the shape and color.”", reveals="Sorts 3 groups and counts to 12. Skip if overloaded."),
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [
@@ -236,3 +236,103 @@ L["ido"][-1]["sheet"] = False
 
 # R7 (page cap: K pictures stay full size, so the I Do model is on the slides only)
 L["ido"][0]["sheet"] = False
+
+# ---- 26 Nov: Visual / concrete support card on every problem, warm-up teacher wording and tools (QA qw7)
+def S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def add_support(L, cards):
+    for sec, lst in cards.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, s in zip(L[sec], lst):
+            p["guide"] = str(p["guide"]) + _gd(support=s)
+
+
+def OBJ(*items):
+    """picture counters, one group a (kind, n, color) triple."""
+    return {"k": "objects", "items": [dict(kind=k, n=n, color=c) if c else dict(kind=k, n=n) for k, n, c in items]}
+
+
+TFR = lambda a, b: {"k": "tenframe", "count": a + b} if a + b <= 10 else {"k": "tenframe", "frames": 2, "count": 10, "count2": a + b - 10}
+DC = lambda a, b: {"k": "dotcards", "n": a + b, "layout": "frame", "parts": [a, b]}
+NT = lambda a, b, **k: {"k": "numbertrack", "from": a, "to": b, **k}
+
+# problems with no tool yet: pre-load one (tools row first in the note)
+for sec, i, t in [("prereq", 1, [OBJ(("apple", 3, "red"), ("car", 1, "blue"))]), ("wedo", 3, [OBJ(("apple", 3, "red"), ("ball", 1, "yellow"), ("car", 3, "red"))]),
+                  ("youdo", 7, [OBJ(("cube", 3, "brown"), ("cube", 3, "orange"), ("cube", 1, "brown"))])]:
+    L[sec][i]["guide"] = _gd(tools=t) + str(L[sec][i]["guide"])
+
+add_support(L, {
+    "prereq": [
+        S(["Put 6 teddies or counters in a row.", "Move each one as you count: 1 to 6."], ["Draw 6 dots.", "Tick each dot as you count."], "“The last number tells how many: 6.”", [OBJ(("teddy", 6, None))]),
+        S(["Put 3 apples and 1 toy car on the table.", "Name each one. Pick up the car."], ["Draw the 4 things.", "Ring the one that is not the same."], "“Apple, apple, car, apple. The car is not an apple.”",
+          [OBJ(("apple", 3, "red"), ("car", 1, "blue"))]),
+        S(["Put 3 yellow cubes and 2 yellow cubes.", "Push them together. Count all: 5."], ["Draw 3 dots and 2 dots.", "Count on from 3: 4, 5."], "“3 and 2 more is 5.”", [OBJ(("ball", 3, "yellow"), ("ball", 2, "yellow")), DC(3, 2)]),
+    ],
+    "ido": [
+        S(["Put apples and cars on a mat, mixed up.", "Move the apples to one hoop, the cars to another.", "Count each hoop: 3 and 2. Count all: 5."], ["Draw 2 rings. Draw 3 dots in one, 2 in the other.", "Count all the dots: 5."],
+          "“Sort, count each group, then count them all.”", [OBJ(("apple", 3, "red"), ("car", 2, "red")), DC(3, 2)]),
+        S(["Put 4 red and 3 blue counters in 2 hoops.", "Count red: 4. Count on the blue: 5, 6, 7."], ["Draw 4 red dots and 3 blue dots on a ten frame.", "Count all: 7."],
+          "“Start at 4. Count on 3 more: 7.”", [OBJ(("ball", 4, "red"), ("ball", 3, "blue")), DC(4, 3)]),
+    ],
+    "wedo": [
+        S(["Put 5 yellow and 3 red counters, mixed.", "Sort them by color. Count each: 5 and 3.", "Count on from 5: 6, 7, 8."], ["Draw a ten frame: 5 yellow on top, 3 red below.", "Count all: 8."],
+          "“Same color, same group. 5 and 3 is 8.”", [OBJ(("star", 5, "yellow"), ("star", 3, "red")), DC(5, 3)]),
+        S(["Put 6 brown cubes (cookies) and 4 green cubes (balls).", "Count each. Count on from 6: 7, 8, 9, 10."], ["Draw a ten frame: 6 dots, then 4 more.", "The frame is full: 10."],
+          "“6 and 4 fill the ten frame: 10.”", [OBJ(("cube", 6, "brown"), ("ball", 4, "green")), DC(6, 4)]),
+        S(["Make a line of 4 cars and a line of 6 teddies.", "Match them one to one.", "Cars run out first: fewer."], ["Draw 4 dots above 6 dots.", "Join pairs. Ring the row with fewer."],
+          "“4 is fewer than 6. The cars run out first.”", [OBJ(("car", 4, "blue"), ("teddy", 6, None)), {"k": "compare", "a": 4, "b": 6}]),
+        S(["Copy the apples hoop with real things.", "Say the name of each one. Take out the one that is not an apple."], ["Draw the hoop.", "Write A on each apple. Ring the one with no A."],
+          "“Every thing in this hoop must be an apple. The ball is not.”", [OBJ(("apple", 3, "red"), ("ball", 1, "yellow"), ("car", 3, "red"))]),
+    ],
+    "youdo": [
+        S(["Put 3 apples and 2 balls, mixed.", "Sort them. Count each: 3 and 2.", "Count all: 5."], ["Draw 3 dots and 2 dots.", "Count on from 3: 4, 5."], "“3 apples and 2 balls is 5 things.”",
+          [OBJ(("apple", 3, "red"), ("ball", 2, "yellow")), DC(3, 2)]),
+        S(["Put a red cube on each car, a blue cube on each ball.", "Count red: 3. Count blue: 4.", "Count all: 7."], ["Color the cars red and the balls blue.", "Count each color, then all: 7."],
+          "“Each thing gets 1 color. Count each color, then them all.”", [OBJ(("car", 3, "red"), ("ball", 4, "blue")), DC(3, 4)]),
+        S(["Put 4 green cubes (frogs) and 2 blue cubes (birds).", "Count on from 4: 5, 6."], ["Draw 4 dots and 2 dots.", "Count all: 6."], "“Start at 4. Count on 2: 6.”",
+          [OBJ(("cube", 4, "green"), ("cube", 2, "blue")), DC(4, 2)]),
+        S(["Put a red counter on each car, a blue counter on each boat.", "Count red: 3. Count blue: 4.", "Count all: 7."], ["Color the cars red and the boats blue.", "Count each color, then all: 7."],
+          "“Coloring sorts the row. 3 and 4 is 7.”", [OBJ(("car", 3, "red"), ("cube", 4, "blue")), DC(3, 4)]),
+        S(["Put 3 teddies, 4 balls and 2 cars, mixed.", "Make 3 groups. Count each: 3, 4, 2.", "Count all: 9."], ["Draw 3 rings with 3, 4 and 2 dots.", "Count all the dots: 9."],
+          "“One kind at a time. Then count them all: 9.”", [OBJ(("teddy", 3, None), ("ball", 4, "yellow"), ("car", 2, "red")), TFR(7, 2)]),
+        S(["Make a line of 5 cubes (balloons) and a line of 7 cubes (bananas).", "Match them one to one. Bananas have 2 left over."], ["Draw 5 dots above 7 dots.", "Join pairs. Ring the longer row."],
+          "“7 is more than 5. The bananas have more.”", [OBJ(("cube", 5, "red"), ("cube", 7, "yellow")), {"k": "compare", "a": 5, "b": 7}]),
+        S(["Put 7 brown cubes (cookies) and 5 yellow cubes (stars).", "Fill a ten frame, then start a new one.", "10 and 2 more: 12."], ["Draw 2 ten frames: 7 dots, then 5 more.", "Count: 10, 11, 12."],
+          "“Start at 7. Count on 5: 8, 9, 10, 11, 12.”", [OBJ(("cube", 7, "brown"), ("star", 5, "yellow")), TFR(7, 5), NT(7, 12, marker=7)]),
+        S(["Copy the 2 hoops with toy dogs and cats (or cards).", "Say the name of each one in the cats hoop.", "Take out the dog."], ["Draw the cats hoop.", "Write C on each cat. Ring the one that is not a cat."],
+          "“Every thing in the cats hoop must be a cat.”", [OBJ(("cube", 3, "brown"), ("cube", 3, "orange"), ("cube", 1, "brown"))]),
+        S(["Put 5 apples, 4 pears and 3 oranges (or cubes), mixed.", "Make 3 groups. Count each: 5, 4, 3.", "Count all: 12."], ["Draw 2 ten frames: 5, then 4, then 3 dots.", "Count: 10, 11, 12."],
+          "“5 and 4 is 9. 3 more: 10, 11, 12.”", [OBJ(("apple", 5, "red"), ("cube", 4, "green"), ("cube", 3, "orange")), TFR(9, 3)]),
+    ],
+    "exit": [
+        S(["Put 4 balls and 3 teddies, mixed.", "Sort. Count each: 4 and 3. Count all: 7."], ["Draw 4 dots and 3 dots.", "Count on from 4: 5, 6, 7."], "“Sort, count each, then count all.”",
+          [OBJ(("ball", 4, "red"), ("teddy", 3, None)), DC(4, 3)]),
+        S(["Put 5 green cubes (frogs) and 3 orange cubes (cats).", "Count on from 5: 6, 7, 8."], ["Draw a ten frame: 5 on top, 3 below.", "Count all: 8."], "“5 and 3 is 8.”",
+          [OBJ(("cube", 5, "green"), ("cube", 3, "orange")), DC(5, 3)]),
+    ],
+})
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we add 3 and 2.", steps=["Show 3 fingers.", "Show 2 more fingers.", "Count all: 5. Write 5."],
+        point="Adding puts 2 groups together: 3 and 2 is 5.", ell="Frame: “3 plus 2 is 5.”", tier2="Use 3 red and 2 blue cubes.",
+        watch="Writing 1. Response: “Plus means put together.”", tools=[{"k": "fingers", "n": 5}, DC(3, 2)],
+        support=S(["Put 3 red and 2 blue cubes.", "Push them together. Count: 5."], ["Draw 3 dots and 2 dots.", "Count all: 5."], "“Put them together and count them all.”", [DC(3, 2)])),
+    _gd(intro="In this box we compare 12 and 18.", steps=["Find 12 and 18 on a track.", "18 is further on.", "Circle 18."],
+        point="Both have 1 ten. 18 has 8 ones, 12 has 2 ones, so 18 is bigger.", ell="Frame: “18 is bigger than 12.”", tier2="Build 12 and 18 with a ten frame and ones.",
+        watch="Circling 12. Response: “Which has more ones?”", tools=[{"k": "compare", "a": 12, "b": 18}, NT(10, 20)],
+        support=S(["Build 12: 1 full ten frame and 2. Build 18: 1 full ten frame and 8.", "Compare the ones: 8 is more."], ["Draw both towers of cubes.", "Ring the taller: 18."],
+                  "“Same tens. More ones makes 18 bigger.”", [{"k": "tenframe", "frames": 2, "count": 10, "count2": 8}, {"k": "compare", "a": 12, "b": 18}])),
+    _gd(intro="In this box we count backwards from 15.", steps=["Say 15, 14, 13.", "1 less each time.", "Write 12."],
+        point="Counting back, each number is 1 less.", ell="Frame: “15, 14, 13, 12.”", tier2="Point back along a number track.",
+        watch="Writing 14 or 21. Response: “Back is 1 less.”", tools=[NT(15, 10, hide=[12], marker=13)],
+        support=S(["Build a tower of 15 cubes.", "Take 1 off each time: 14, 13, 12."], ["Draw the track 15, 14, 13, ___.", "Hop back 1 box: 12."], "“Back 1 box is 1 less.”", [NT(15, 10, hide=[12], marker=13)])),
+    _gd(intro="In this box we count a full ten frame and 6 more.", steps=["A full ten frame is 10.", "Count on 6: 11, 12, 13, 14, 15, 16.", "Write 16."],
+        point="10 and 6 more is 16: 1 ten and 6 ones.", ell="Frame: “10 and 6 is 16.”", tier2="Fill 2 ten frames with counters.",
+        watch="Counting all from 1 or writing 61. Response: “Start at 10. Count on.”", tools=[{"k": "tenframe", "frames": 2, "count": 10, "count2": 6}],
+        support=S(["Fill a ten frame with counters: 10.", "Put 6 on a second frame. Count on: 11 to 16."], ["Draw a full ten frame and 6 dots.", "Count on from 10: 16."], "“1 full ten and 6 ones is 16.”",
+                  [{"k": "tenframe", "frames": 2, "count": 10, "count2": 6}, {"k": "bundles", "tens": 1, "ones": 6}])),
+]

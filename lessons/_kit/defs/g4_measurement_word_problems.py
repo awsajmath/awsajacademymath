@@ -46,8 +46,8 @@ L = dict(
     student_intro="In this lesson we will solve word problems about measures. We will draw a bar model or a number line.",
     warm4=[
         dict(q='<p class="big">6 × 7 =</p>', a="42", slide="6 × 7 = ___", strand="Multiply", when="fluency", calc=True),
-        dict(q=f'<p class="big">2/8 + 5/8 = {BOX}</p>', a="7/8", slide="2/8 + 5/8 = ___", strand="Fractions", when="last term", calc=False),
-        dict(q='<p class="big">1,000 − 365 =</p>', a="635", slide="1,000 − 365 = ___", strand="Subtract", when="last term", calc=True),
+        dict(q=f'Round 467 to the nearest 10.<p class="big">{BOX}</p>', a="470", slide="Round 467 to the nearest 10.", strand="Rounding", when="last term", calc=False),
+        dict(q='<p class="big">500 − 365 =</p>', a="135", slide="500 − 365 = ___", strand="Subtract", when="last term", calc=True),
         dict(q=f'Find the area.<div class="vis">{rect_sides("7 m", "4 m", W=210, H=110)}</div>{frame(f"{BOX} m²")}', a="28 m²",
              slide="Find the area.", strand="Area", when="last month", calc=False),
     ],
@@ -114,7 +114,7 @@ L["guide"] = guide(
     dnm="make the units match first (2 kg = 2,000 g; 1 L = 1,000 mL; 1 hour = 60 minutes). Time crosses the hour on a time number line.",
     model="Bar models for distance, mass, capacity and money; an open time number line with jumps to the next hour.",
     avoid="Subtracting times like whole numbers (12:15 − 11:40 = 75). Use the number line and jump to 12:00.",
-    strands=["multiply facts", "subtract", "area", "fractions"],
+    strands=["multiply facts", "rounding", "subtract", "area"],
     checks=["1 kg = 1,000 g.", "1 hour = 60 minutes.", "350 + 475 = 825."],
     gate="if the unit facts are not known, give the fact card (1 kg = 1,000 g, 1 L = 1,000 mL, 1 hour = 60 minutes) on the table.",
     vocab=[("distance", "how far"), ("mass", "how heavy"), ("capacity", "how much a container can hold")],
@@ -132,7 +132,7 @@ L["guide"] = guide(
     stems="“I know ___. I need to find ___. I will ___.” “The answer is ___ (unit).”",
     support="Fact card, bar model frames, a time number line, play money (QR notes, dh coins), a measuring jug.",
 )
-L["warm_guide"] = warm_guide(["multiply facts", "subtract", "area", "fractions"], "Give a multiplication chart for box 1 and grid paper for box 2.")
+L["warm_guide"] = warm_guide(["multiply facts", "rounding", "subtract", "area"], "Give a multiplication chart for box 1 and a 460 to 470 number line for box 2.")
 L["learn_guide"] = learn_guide(
     intro="In this lesson we will solve word problems about measures.",
     point="Read, draw, choose the operation, answer with the unit.",
@@ -211,18 +211,116 @@ finish(L, {
           "Read the problem aloud once.", "Allow a real clock.", "Writing 7:35 (adding) or 6:95. Note who adds.", reveals="Counts back across the hour."),
     ],
 })
+# (27 Nov, qw7) the CCSS test gap item (6 books, 12 pounds, ounces) is You Do 7 above; a second copy inserted here was removed.
 
-# ---------- CCSS test gap (G4 MD test Q3): divide, then convert pounds to ounces (branch tgaps) ----------
-L["youdo"].insert(7, dict(stars=3, multistep=True, prompt="6 books have a mass of 12 pounds in all. Each book has the same mass. Find the mass of 1 book in ounces.",
-    svg=bm("12 lb", ["?"] * 6), work=frame(f'1. 1 book = {BOX} pounds') + frame(f'2. 1 book = {BOX} ounces'),
-    a="1. 12 ÷ 6 = 2 pounds 2. 2 × 16 = 32 ounces",
-    guide=_gd(intro="In this problem 6 books share 12 pounds. We find 1 book in pounds, then change it to ounces.",
-        point="★★★ Two steps. Equal parts: 12 pounds in 6 equal parts is 2 pounds each. Then convert: 1 pound is 16 ounces, "
-              "so 2 pounds is 2 groups of 16 = 32 ounces. A small unit gives a bigger number.",
-        steps=["Step 1: the bar is 12 pounds in 6 equal parts.", "12 ÷ 6 = 2. 1 book is 2 pounds.",
-               "Step 2: 1 pound = 16 ounces.", "2 pounds = 2 × 16 = 32 ounces.", "Write 32 ounces."],
-        tools=[GP(12, 2, "pounds"), EQ(2, 16, "ounces")],
-        tell="“Find 1 book first. Then change pounds to ounces.”",
-        ell="Frame: “1 book is ___ pounds. ___ pounds is ___ ounces.”",
-        tier2="Share 12 cubes into 6 cups: 2 each. Then show the pound bar of 16 ounces, 2 times.",
-        watch="Stopping at 2 (pounds) or writing 12 × 16. Response: “What unit does the question ask for? Is it 1 book or all 6?”")))
+
+# ---- 27 Nov (QA qw7): Visual / concrete support card on every problem, warm-up wording and tools (pre-loaded)
+from lessons import _gd as _gd0
+
+
+def _sup(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _add_support(L, sup):
+    """append the support card to each problem's note; a note with no Tools row gets the card's tools as its Tools row."""
+    for sec, lst in sup.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, s in zip(L[sec], lst):
+            g = str(p.get("guide") or "")
+            if 'class="gtools"' not in g.split("<details")[0]: g = _gd0(tools=s["tools"]) + g
+            p["guide"] = g + _gd0(support=s)
+
+
+JUG = lambda mL, mx=1000, step=100: {"k": "jug", "value": mL, "max": mx, "step": step, "unit": "ml"}
+NLT = lambda a, b, jumps: {"k": "numberline", "from": a, "to": b, "open": True, "jumps": jumps}
+
+_add_support(L, {
+    "prereq": [
+        _sup(["Hold a 1 kg bag of rice.", "Put 10 bags of 100 g on a balance: they match 1 kg.", "10 hundreds is 1,000 g."], ["Bar: 1 kg on top, 10 parts of 100 g below."],
+             "“Kilo means 1,000.”", [{"k": "convert", "pair": "kg-g", "rows": [1, 2, 3]}, {"k": "scale", "mode": "dial", "value": 1000, "max": 1000, "step": 100, "unit": "g"}]),
+        _sup(["Move the minute hand of a clock once around from 3:00.", "Count in 5s at each number: 5, 10 ... 60."], ["Draw a clock face. Write 5, 10, 15 ... 60 around it."],
+             "“Once around the clock is 60 minutes: 1 hour.”", [CL("3:00", "4:00")]),
+        _sup(["Build 350 and 475 with base 10.", "Ones: 5. Tens: 5 + 7 = 12: swap 10 tens for 1 hundred.", "Hundreds: 3 + 4 + 1 = 8. Read 825."],
+             ["Number line: 475, jump 300 to 775, jump 50 to 825."], "“10 tens make 1 hundred.”",
+             [{"k": "pvchart", "cols": ["H", "T", "O"], "digits": "350"}, NLT(470, 830, [[475, 775, "+300"], [775, 825, "+50"]])]),
+    ],
+    "ido": [
+        _sup(["Use 2 strips, each labeled 650 m (to school, home).", "Put them end to end: 600 + 600 = 1,200 and 50 + 50 = 100.", "Total: 1,300 m."],
+             ["Bar: ? on top, 650 and 650 below.", "Number line: 0, jump 650, jump 650: 1,300."], "“There and back: 2 parts. Add.”",
+             [PW("?", [650, 650], "m", 1300), NLT(0, 1300, [[0, 650, "650 m"], [650, 1300, "650 m"]])]),
+        _sup(["Set a clock to 4:15.", "Turn the minute hand once around: 5:15 (1 hour).", "Turn it half way: 5:45 (30 minutes)."],
+             ["Time line: 4:15, jump 1 hour to 5:15, jump 30 minutes to 5:45."], "“1 hour, then 30 minutes.”",
+             [CL("4:15", "5:45"), NLT(0, 90, [[0, 60, "1 hour"], [60, 90, "30 min"]])]),
+        _sup(["Put out QR 4 and 50 dh, then QR 2 and 25 dh.", "Count the notes: QR 6. Count the coins: 75 dh.", "Total: QR 6.75."],
+             ["Bar: ? on top, QR 4.50 and QR 2.25 below.", "Riyals + riyals, dirhams + dirhams."], "“Add riyals to riyals and dirhams to dirhams.”",
+             [{"k": "coins", "bills": [1, 1, 1, 1, 1, 1], "coins": [50, 25], "price": "QR 6.75"}, PW("?", [4.5, 2.25], "QR", 6.75)]),
+    ],
+    "wedo": [
+        _sup(["2 kg is 2 bags of 1,000 g. Open 1 bag.", "Take 750 g from it: 250 g left in it.", "1,000 + 250 = 1,250 g."],
+             ["Bar: 2,000 g on top, 750 and ? below.", "Count on from 750 to 1,000 (250), then to 2,000 (1,000): 1,250."], "“Same units first: 2 kg = 2,000 g.”",
+             [PW(2000, [750, "?"], "g", 1250), NLT(750, 2000, [[750, 1000, "250"], [1000, 2000, "1,000"]])]),
+        _sup(["Fill a 250 mL cup from a 1 L jug: 4 cups empty it.", "2 L is 2 jugs: 4 + 4 = 8 cups."], ["Bar: 2,000 mL in parts of 250. Count in 250s: 8 parts."],
+             "“How many 250s fit in 2,000?”", [GP(2000, 250, "ml"), JUG(2000, 2000, 250)]),
+        _sup(["Put out QR 10.", "Pay QR 3.75: change a QR 1 note for 100 dh, pay 75 dh and QR 3.", "Count what is left: QR 6 and 25 dh."],
+             ["Number line: count up from 3.75 to 4 (0.25), then to 10 (6). 6.25."], "“Change is money back: subtract.”",
+             [MON("QR 3.75"), PW(10, [3.75, "?"], "QR", 6.25)]),
+        _sup(["Make 4 rows of 45 cubes (or 4 strips of 45 minutes).", "45 + 45 = 90. 90 + 90 = 180."], ["Bar: 4 equal parts of 45. Double, then double again."],
+             "“4 days of the same time: multiply.”", [EQ(4, 45, "minutes"), {"k": "convert", "pair": "h-min", "rows": [1, 2, 3]}]),
+    ],
+    "youdo": [
+        _sup(["Use 2 strips of 25 km.", "Put them end to end: 50 km."], ["Bar: ? on top, 25 and 25 below."], "“There and back: add.”", [PW("?", [25, 25], "km", 50)]),
+        _sup(["Put 4 cards of 150 g in a row.", "150 + 150 = 300. 300 + 300 = 600 g."], ["Bar: 4 equal parts of 150 g."], "“4 equal apples: multiply.”",
+             [EQ(4, 150, "g"), {"k": "scale", "mode": "dial", "value": 600, "max": 1000, "step": 100, "unit": "g"}]),
+        _sup(["Fill a jug to 1,000 mL (1 L).", "Pour out 400 mL.", "Read the jug: 600 mL."], ["Bar: 1,000 mL on top, 400 and ? below."],
+             "“1 L is 1,000 mL. Take away what Hana drinks.”", [JUG(1000), PW(1000, [400, "?"], "ml", 600)]),
+        _sup(["Set a clock to 11:40.", "Move to 12:00: 20 minutes.", "Move to 12:15: 15 more. 20 + 15 = 35."],
+             ["Time line: 11:40, jump 20 to 12:00, jump 15 to 12:15."], "“Jump to the next hour first.”",
+             [CL("11:40", "12:15"), NLT(0, 35, [[0, 20, "20 min"], [20, 35, "15 min"]])]),
+        _sup(["Put out 3 groups of QR 2 and 50 dh.", "Notes: QR 6. Coins: 150 dh = QR 1.50.", "Total: QR 7.50."], ["Bar: 3 equal parts of QR 2.50."],
+             "“3 notebooks at the same price: 3 equal groups.”", [MON("QR 7.50"), EQ(3, 2.5, "QR")]),
+        _sup(["Take 2 strips, each with 3 quarter pieces.", "Put them together: 6 quarter pieces.", "4 quarters make 1 whole: 1 whole and 2 quarters."],
+             ["Number line 0 to 2 in quarters: jump 3/4 twice. Land on 6/4 = 1 2/4."], "“Quarters + quarters = quarters.”",
+             [{"k": "fractionbar", "den": 4, "shaded": 6, "bars": 2}, {"k": "numberline", "from": 0, "to": 2, "step": 1, "den": 4, "labels": "all", "jumps": [[0, "3/4", "3/4"], ["3/4", "6/4", "3/4"]]}]),
+        _sup(["Share 12 cubes (pounds) into 6 cups: 2 in each.", "Each cube is 1 pound = 16 ounces.", "2 cubes: 16 + 16 = 32 ounces."],
+             ["Bar: 12 pounds in 6 parts: 2 each.", "Table: 1 pound 16 ounces, 2 pounds 32 ounces."], "“Share first. Then change pounds to ounces.”",
+             [GP(12, 2, "pounds"), {"k": "convert", "pair": "lb-oz", "rows": [1, 2, 3]}]),
+        _sup(["Put out 2 groups of QR 6 and 50 dh: QR 13.", "Take QR 13 from QR 20.", "Count what is left: QR 7."],
+             ["Bar 1: 2 equal parts of QR 6.50. Bar 2: QR 20 on top, 13 and ? below."], "“Cost first, then the change.”",
+             [EQ(2, 6.5, "QR"), PW(20, [13, "?"], "QR", 7)]),
+    ],
+    "exit": [
+        _sup(["Fill a jug to 1,000 mL.", "Pour 3 cups of 200 mL: 600 mL out.", "Read the jug: 400 mL left."],
+             ["Bar: 1,000 mL on top; 200, 200, 200 and ? below."], "“Find the 3 cups, then what is left.”",
+             [JUG(1000), PW(1000, [200, 200, 200, "?"], "ml", 400)]),
+        _sup(["Set a clock to 7:15.", "Move back 15 minutes: 7:00.", "Move back 5 more: 6:55."], ["Time line: 7:15 back to 7:00 (15), back to 6:55 (5)."],
+             "“Early means before: jump back.”", [CL("6:55", "7:15")]),
+    ],
+})
+
+L["warm4_guides"] = [
+    _gd0(intro="In this box we multiply 6 × 7.", steps=["Think 5 × 7 = 35.", "Add 1 more seven: 42.", "Write 42."],
+         point="6 sevens is 5 sevens and 1 more seven: 35 + 7 = 42.", ell="Frame: “6 × 7 = 42.”", tier2="Count in 7s on a multiplication chart.",
+         watch="Writing 36 or 48. Response: “Count 6 groups of 7.”", tools=[{"k": "multchart", "hit": [6, 7]}],
+         support=_sup(["Make 6 rows of 7 counters.", "5 rows: 35. 1 more row: 42."], ["Draw a 6 by 7 array split after 5 rows."],
+                      "“5 sevens and 1 more seven.”", [{"k": "array", "rows": 6, "cols": 7, "split": 5, "showTotal": True}])),
+    _gd0(intro="In this box we round 467 to the nearest 10.", steps=["467 is between 460 and 470.", "The ones digit is 7: past the middle, 465.", "Write 470."],
+         point="467 is closer to 470 than to 460, so it rounds to 470.", ell="Frame: “467 is closer to 470.”", tier2="Count the steps on a 460 to 470 number line.",
+         watch="Writing 460 or 500. Response: “Which ten is closer?”", tools=[{"k": "numberline", "from": 460, "to": 470, "step": 1, "labels": "all", "marks": [467]}],
+         support=_sup(["Build 467 with 4 hundreds, 6 tens, 7 ones.", "3 more ones make 470. 7 ones back make 460.", "3 is less: 470."],
+                      ["Number line 460 to 470. Mark 467 and the middle, 465."], "“Closer to 470, so 467 rounds to 470.”",
+                      [{"k": "numberline", "from": 460, "to": 470, "step": 1, "labels": "all", "marks": [465, 467]}])),
+    _gd0(intro="In this box we subtract 500 − 365.", steps=["No ones and no tens: exchange 1 hundred for 10 tens, then 1 ten for 10 ones.", "10 − 5 = 5. Tens: 9 − 6 = 3.", "Hundreds: 4 − 3 = 1. Write 135."],
+         point="When places have 0, we exchange from the hundreds first.", ell="Frame: “500 − 365 = 135.”", tier2="Count up from 365: 35 to 400, then 100 to 500.",
+         watch="Writing 265. Response: “Exchange first.”", tools=[{"k": "column", "op": "-", "a": 500, "b": 365}],
+         support=_sup(["Build 500 with 5 hundred flats.", "Swap 1 flat for 10 tens, then 1 ten for 10 ones.", "Take 365 away. Read 135."],
+                      ["Number line: from 365 jump 35 to 400, then 100 to 500. 35 + 100 = 135."], "“Count up from the smaller number.”",
+                      [{"k": "pvchart", "cols": ["H", "T", "O"], "digits": "500"}, NLT(360, 500, [[365, 400, "35"], [400, 500, "100"]])])),
+    _gd0(intro="In this box we find the area of a 7 m by 4 m rectangle.", steps=["Area: rows × columns of squares.", "7 × 4 = 28.", "Write 28 m²."],
+         point="Area counts the squares inside: 4 rows of 7 squares is 28 squares.", ell="Frame: “The area is 28 square meters.”", tier2="Draw the rectangle on grid paper and count.",
+         watch="Writing 22 (perimeter). Response: “Count the squares inside, not the edge.”", tools=[{"k": "array", "rows": 4, "cols": 7, "showTotal": True}, {"k": "grid", "cols": 9, "rows": 6}],
+         support=_sup(["Cover a 7 by 4 rectangle with square tiles.", "Count the rows of 7: 7, 14, 21, 28."], ["Draw a 7 by 4 rectangle on grid paper. Count in 7s."],
+                      "“Area is the squares inside.”", [{"k": "array", "rows": 4, "cols": 7, "showTotal": True}])),
+]

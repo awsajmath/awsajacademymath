@@ -17,7 +17,7 @@ WARM4 = [
     Wm(wq("Write the time.", clock(4, 35, r=96), "{B}"), "4:35", "What time does the clock show?", "Time", "last term"),
     Wm(wq("Find the perimeter. The rectangle is 6 cm long and 4 cm wide.", None, "{B} cm"), "20", "Perimeter of a 6 cm by 4 cm rectangle?",
        "Perimeter", "last month"),
-    dict(q='<p class="big">3,456 + 1,275 =</p>', a="4,731", slide="3,456 + 1,275 = ___", strand="Add 4-digit numbers", when="last term", calc=True),
+    dict(q='<p class="big">456 + 275 =</p>', a="731", slide="456 + 275 = ___", strand="Add 3-digit numbers", when="last term", calc=True),
 ]
 
 L = dict(
@@ -72,8 +72,8 @@ L = dict(
              work=fr("2 minutes = {B} seconds.") + fr("90 seconds is {B} than 2 minutes."), a="120; shorter (90 < 120)"),
     ],
     exit=[
-        dict(wide=True, prompt="Convert 4 minutes to seconds.", svg=None, work=fr("4 minutes = {B} seconds"), a="240"),
-        dict(wide=True, prompt="Circle the longer time.", svg=None, work=choices(["360 seconds", "5 minutes"]), a="360 seconds (6 minutes)"),
+        dict(prompt="Convert 4 minutes to seconds.", svg=None, work=fr("4 minutes = {B} seconds"), a="240"),
+        dict(prompt="Circle the longer time.", svg=None, work=choices(["360 seconds", "5 minutes"]), a="360 seconds (6 minutes)"),
     ],
 )
 L["student_intro"] = "In this lesson we will change hours to minutes and minutes to seconds. We will compare times."
@@ -86,7 +86,7 @@ L["guide"] = guide(
     dnm="Time is not base 10: 60 seconds make a minute, not 100. Change both times to one unit before you compare them.",
     model="A conversion table (ladder): 1 minute = 60 seconds on top, then × 2, × 3 down the rows. A time line with a jump to the next o'clock for elapsed time.",
     avoid="100 seconds in a minute. Adding (60 + 3) instead of multiplying (60 × 3). The 24-hour clock (later step).",
-    strands=["multiply (fluency)", "time (last term)", "perimeter (last month)", "add 4-digit numbers (last term)"],
+    strands=["multiply (fluency)", "time (last term)", "perimeter (last month)", "add 3-digit numbers (last term)"],
     checks=["1 hour = 60 minutes.", "6 × 60 = 360.", "Reads 3:10 on a clock."],
     gate="if a student says a minute has 100 seconds, stop: count 60 seconds together with a timer before any converting.",
     vocab=[("second", "a very short time: 60 seconds make 1 minute"), ("minute", "60 minutes make 1 hour"), ("convert", "change to another unit")],
@@ -116,12 +116,12 @@ L["learn_guide"] = gd(intro="In this part we learn 3 words: second, minute, conv
                       tier2="Run a 60-second timer while students count; then fill the table row by row with counters in groups of 60.",
                       watch="Students who think there are 100 seconds in a minute. Response: “Watch the timer: 60 seconds, then 1 minute.”")
 
-attach(L, {
+_NOTES = {
     "prereq": [
         N("In this problem we recall a time fact.", "The minute hand goes around the clock once in 1 hour: 60 minutes.", ["Count in 5s around the clock.", "Write 60."],
           "Frame: “1 hour = 60 minutes.”", "Count the 5s on a clock face with a finger.", "Writing 100. Response: “Count in 5s around the clock: 60.”", tools=[CL("3:00", "4:00")]),
         N("In this problem we multiply by 60.", "6 × 6 = 36, so 6 × 60 is 10 times as much: 360.", ["Find 6 × 6 = 36.", "6 × 60 is 36 tens.", "Write 360."],
-          "Frame: “6 × 6 = 36, so 6 × 60 = 360.”", "Use the multiplication chart for 6 × 6.", "Writing 36. Response: “It is 6 × 60, not 6 × 6.”", tools=[{"k": "multchart"}]),
+          "Frame: “6 × 6 = 36, so 6 × 60 = 360.”", "Use the multiplication chart for 6 × 6.", "Writing 36. Response: “It is 6 × 60, not 6 × 6.”", tools=[{"k": "multchart", "col": 6, "hit": [6, 6]}, {"k": "equalgroups", "groups": 6, "each": 60}]),
         N("In this problem we read a clock.", "The hour hand is just past 3; the minute hand on 2 is 10 minutes past.", ["Read the hour hand.", "Count the minutes in 5s.", "Write 3:10."],
           "Frame: “The time is 3:10.”", "Count in 5s with a finger.", "Writing 2:10. Response: “The short hand shows the hour.”", tools=[CL("3:10")]),
     ],
@@ -153,7 +153,8 @@ attach(L, {
         N("In this problem we change days to hours.", "1 day is 24 hours, so 3 days is 24 × 3 = 72.", ["1 day = 24 hours.", "Multiply: 24 × 3.", "Write 72."], "Frame: “3 days = 72 hours.”",
           "Add 24 + 24 + 24 on the grid.", "Writing 27. Response: “3 lots of 24.”", tell="“1 day is 24 hours, not 60.”", tools=[CV("d-h", [1, 2, 3])]),
         N("In this problem we choose a sensible time.", "Brushing teeth takes a few minutes: seconds is too short, hours too long.", ["Think: how long do I brush?", "Circle 2 minutes."],
-          "Act it out with a timer for 2 minutes.", "Give 3 picture cards: a blink, brushing, a school day.", "Circling 2 hours. Response: “Is that the whole morning?”", tell="“Think about how long it really takes.”"),
+          "Act it out with a timer for 2 minutes.", "Give 3 picture cards: a blink, brushing, a school day.", "Circling 2 hours. Response: “Is that the whole morning?”", tell="“Think about how long it really takes.”",
+          tools=[{"k": "timer"}]),
         N("In this problem we change seconds to minutes.", "300 has five 60s: 300 ÷ 60 = 5 minutes.", ["Small to big: divide.", "300 ÷ 60 = 5.", "Write 5."], "Frame: “300 seconds = 5 minutes.”",
           "Count up in 60s: 60, 120, 180, 240, 300.", "Writing 3. Response: “Count in 60s, not 100s.”", tell="“Small unit to big unit: divide by 60.”", tools=[CV("min-s", [1, 2, 3, 4, 5])]),
         N("In this problem we compare 2 times.", "4 minutes = 240 seconds, and 240 < 250.", ["Change 4 minutes to seconds: 240.", "Compare 240 and 250.", "Write <."], "Frame: “240 is less than 250.”",
@@ -169,8 +170,92 @@ attach(L, {
     ],
     "exit": [
         N("In this problem we convert minutes.", "4 lots of 60: 240.", ["Multiply 60 × 4."], "Read the question aloud.", "Read aloud; no prompting.", "Writing 64 or 400. Note it.",
-          reveals="Multiplies by 60."),
+          reveals="Multiplies by 60.", tools=[CV("min-s", [1, 2, 4])]),
         N("In this problem we compare times.", "360 seconds = 6 minutes, longer than 5 minutes.", ["Change 360 seconds to minutes.", "Compare."], "Read the question aloud.",
-          "Read aloud.", "Circling 5 minutes. Note it.", reveals="Converts to one unit to compare."),
+          "Read aloud.", "Circling 5 minutes. Note it.", reveals="Converts to one unit to compare.", tools=[CV("min-s", [1, 5, 6])]),
     ],
-})
+}
+
+# Visual / concrete support card for every problem (27 Nov), in the order of the lists above.
+SP = lambda c, v, say, ideas, tools: dict(concrete=c, visual=v, say=say, ideas=ideas, tools=tools)
+EG = lambda g, e: {"k": "equalgroups", "groups": g, "each": e}
+_SUP = {
+    "prereq": [
+        SP(["Move the minute hand of a geared clock once around.", "Count in 5s on each number: 5, 10 ... 60."], ["Draw a clock face.", "Write 5, 10, 15 ... 60 around it."],
+           "“The minute hand goes around once in 1 hour: 60 minutes.”", "Count in 5s on fingers 12 times.", [CL("3:00", "4:00")]),
+        SP(["Make 6 groups of 6 tens with ten rods.", "Count the tens: 36 tens.", "36 tens is 360."], ["Draw 6 bars of 60.", "Count in 60s: 60, 120 ... 360."],
+           "“6 × 6 = 36, so 6 × 60 = 36 tens = 360.”", "Do 6 × 6 first.", [EG(6, 60), {"k": "multchart", "col": 6, "hit": [6, 6]}]),
+        SP(["Set 3:10 on a geared clock.", "Point to the short hand: 3. Count the long hand in 5s: 10."], ["Draw the hands.", "Write 5, 10 next to the 1 and 2."],
+           "“Short hand: the hour. Long hand: the minutes.”", "Read the hour first.", [CL("3:10")]),
+    ],
+    "ido": [
+        SP(["Make 3 bags of 60 counters (or 3 cups with 6 ten rods each).", "Count in 60s: 60, 120, 180."], ["Draw 3 bars of 60.", "Write the total: 180."],
+           "“3 minutes is 3 lots of 60 seconds.”", "Run a 1-minute timer, then count 60 × 3.", [EG(3, 60), CV("min-s", [1, 2, 3])]),
+        SP(["Take 36 ten rods (360).", "Make groups of 6 rods (60).", "Count the groups: 6."], ["Draw a bar of 360.", "Split it into parts of 60. Count the parts."],
+           "“How many 60s in 360? That is the number of minutes.”", "Count up in 60s on fingers to 360.", [{"k": "barmodel", "mode": "group", "total": 360, "each": 60, "groups": "?", "answer": 6}, CV("min-s", [1, 2, 6])]),
+        SP(["Set 11:49 on a geared clock.", "Turn the minute hand to 12:00: 11 minutes.", "Turn on 41 more minutes: 12:41."], ["Draw a time line: 11:49, 12:00, 12:41.", "Write +11 and +41 on the jumps."],
+           "“Jump to the next o'clock first. Then add the rest.”", "Do 11:55 and 10 minutes later first.", [CL("11:49", "12:41"), NL(0, 60, [[0, 11, "+11"], [11, 52, "+41"]])]),
+    ],
+    "wedo": [
+        SP(["Make 4 bags of 60 counters (or 4 cups of 6 ten rods).", "Count in 60s: 60, 120, 180, 240."], ["Draw 4 bars of 60.", "Count in 60s."],
+           "“4 hours is 4 lots of 60 minutes.”", "Fill the table row by row.", [EG(4, 60), CV("h-min", [1, 2, 4])]),
+        SP(["Make 3 hours as 3 bars of 60 cubes in tens: 180.", "Make a bar of 200.", "Line them up: 200 is longer."], ["Draw 2 bars: 200 minutes and 180 minutes.", "Circle the longer bar."],
+           "“Change 3 hours to minutes. Then compare.”", "Count 60, 120, 180 aloud.", [{"k": "barmodel", "mode": "compare", "bars": [{"label": "200 minutes", "value": 200}, {"label": "3 hours", "value": 180}], "diff": "?", "answer": 20}]),
+        SP(["Set 11:49 on a geared clock.", "Turn to 12:00, then 41 more minutes.", "Copy the hands onto the drawing."], ["Draw a time line: 11:49, 12:00, 12:41.", "41 minutes: the long hand is 1 mark past 8."],
+           "“After 12:00, the short hand is just past 12.”", "Count the minute marks from 8: 40, 41.", [CL("11:49", "12:41")]),
+        SP(["Start a 1-minute timer.", "Count the seconds with it.", "It stops at 60, not 100."], ["Look at a clock face: 60 small marks go around once."],
+           "“60 seconds make 1 minute. Time does not use 100.”", "Clap once each second for 1 minute.", [{"k": "timer"}]),
+    ],
+    "youdo": [
+        SP(["Make 2 bags of 60 counters.", "Count: 60, 120."], ["Draw 2 bars of 60.", "Add: 60 + 60."], "“2 minutes is 2 lots of 60 seconds.”", "Double 60.", [EG(2, 60)]),
+        SP(["Make 3 groups of 24 counters.", "Count: 24, 48, 72."], ["Draw 3 bars of 24.", "Add: 24 + 24 + 24."], "“1 day is 24 hours. 3 days is 3 lots of 24.”",
+           "Do 20 × 3 and 4 × 3, then add.", [EG(3, 24), CV("d-h", [1, 2, 3])]),
+        SP(["Run a 2-minute timer while students pretend to brush.", "Then a 2-second timer: too short."], ["Look at 3 pictures: a blink, brushing, a school day.", "Match each to seconds, minutes, hours."],
+           "“Seconds are very short. Hours are very long.”", "Act out each time.", [{"k": "timer"}]),
+        SP(["Take 30 ten rods (300).", "Make groups of 6 rods (60).", "Count the groups: 5."], ["Draw a bar of 300.", "Split it into parts of 60. Count: 5."],
+           "“How many 60s in 300?”", "Count up in 60s on fingers.", [{"k": "barmodel", "mode": "group", "total": 300, "each": 60, "groups": "?", "answer": 5}]),
+        SP(["Make 4 bags of 60 counters: 240.", "Make a pile of 250.", "Which is more? 250."], ["Draw 2 bars: 240 and 250.", "Write < between them."],
+           "“Change 4 minutes to seconds. Then compare.”", "Count 60, 120, 180, 240 aloud.", [{"k": "compare", "a": 240, "b": 250}, CV("min-s", [1, 2, 3, 4])]),
+        SP(["Make 2 bags of 60 counters.", "Count: 120.", "Find 120 minutes in the answers."], ["Draw 2 bars of 60.", "Write the total."],
+           "“2 hours is 2 lots of 60 minutes.”", "Cross out the answers that are not 60 + 60.", [EG(2, 60), CV("h-min", [1, 2])]),
+        SP(["Set 9:45 on a geared clock.", "Turn to 10:00: 15 minutes.", "Turn on 35 more: 10:35."], ["Draw a time line: 9:45, 10:00, 10:35.", "Write +15 and +35."],
+           "“Jump to the o'clock first. 15 and 35 make 50.”", "Do 9:45 + 15 minutes first.", [CL("9:45", "10:35"), NL(0, 60, [[0, 15, "+15"], [15, 50, "+35"]])]),
+        SP(["Run a timer to 90 seconds. Then run one to 2 minutes.", "Which took longer? 2 minutes."], ["Draw 2 bars: 90 and 120 seconds.", "Circle the shorter bar."],
+           "“2 minutes is 120 seconds. 90 is less than 120.”", "Change 2 minutes to seconds first.", [{"k": "compare", "a": 90, "b": 120}, CV("min-s", [1, 2])]),
+    ],
+    "exit": [
+        SP(["Make 4 bags of 60 counters.", "Count in 60s."], ["Draw 4 bars of 60."], "“4 lots of 60.”", "Exit ticket: support only after the student tries alone.", [EG(4, 60)]),
+        SP(["Count up in 60s to 360: 6 minutes.", "Compare 6 minutes and 5 minutes."], ["Draw 2 bars: 360 and 300 seconds."], "“Change to one unit. Then compare.”",
+           "Exit ticket: support only after the student tries alone.", [CV("min-s", [1, 5, 6])]),
+    ],
+}
+for _sec, _ss in _SUP.items():
+    assert len(_ss) == len(_NOTES[_sec]), _sec
+    for _n, _s in zip(_NOTES[_sec], _ss):
+        _n["support"] = _s
+attach(L, _NOTES)
+
+# Warm-up teacher wording, tools and support for each of the 4 boxes (27 Nov).
+L["warm4_guides"] = [
+    gd(intro="In this box we multiply 6 by 7.", steps=["Read 6 × 7.", "Use 5 × 7 = 35.", "Add 1 more 7: 42."],
+       point="6 × 7 is 6 groups of 7: 5 groups and 1 more group.", ell="Frame: “6 × 7 = ___.”", tier2="Give a multiplication chart, 7s column.",
+       watch="Writing 13 (6 + 7). Response: “6 groups of 7.”", tools=[{"k": "multchart", "col": 7, "hit": [6, 7]}, {"k": "array", "rows": 6, "cols": 7, "split": 5, "showTotal": True}],
+       support=SP(["Make 6 rows of 7 counters.", "Count 5 rows: 35. Add 1 row: 42."], ["Draw 6 rows of 7 dots.", "Ring 5 rows."],
+                  "“5 sevens and 1 more seven.”", "Count in 7s on fingers.", [EG(6, 7)])),
+    gd(intro="In this box we read the time.", steps=["The short hand is past 4.", "The long hand is on 7: 7 fives is 35.", "Write 4:35."],
+       point="The long hand counts minutes in 5s.", ell="Frame: “It is ___ : ___.”", tier2="Give a geared clock.",
+       watch="Writing 5:35 (the short hand is near 5). Response: “The short hand has not reached 5 yet.”", tools=[CL("4:35")],
+       support=SP(["Set 4:35 on a geared clock.", "Count the long hand in 5s: 5, 10 ... 35."], ["Write 5, 10 ... 35 next to the numbers 1 to 7."],
+                  "“The short hand is between 4 and 5, so the hour is 4.”", "Read the hour first.", [{"k": "clock", "time": "4:35", "digital": True}])),
+    gd(intro="In this box we find a perimeter.", steps=["The sides are 6, 4, 6 and 4 cm.", "Add: 6 + 4 + 6 + 4.", "Write 20 cm."],
+       point="Perimeter is the distance around the shape: add all the sides.", ell="Frame: “The perimeter is ___ cm.”", tier2="Draw the rectangle and label all 4 sides.",
+       watch="Writing 10 (only 2 sides) or 24 (multiplying). Response: “Go all the way around: 4 sides.”", tools=[{"k": "grid", "cols": 8, "rows": 6}, {"k": "ruler", "unit": "cm", "length": 10}],
+       support=SP(["Make the rectangle with straws: 6 cm, 4 cm, 6 cm, 4 cm.", "Lay the straws in a line and measure: 20 cm."], ["Draw a 6 by 4 rectangle on grid paper.", "Count the edges around it."],
+                  "“Perimeter is all the way around.”", "Trace the edge with a finger.", [{"k": "grid", "cols": 8, "rows": 6}])),
+    gd(intro="In this box we add 2 numbers.", steps=["Write 456 + 275 in columns.", "Ones: 6 + 5 = 11. Exchange.", "Tens: 5 + 7 + 1 = 13. Exchange.", "Hundreds: 4 + 2 + 1 = 7: 731."],
+       point="10 ones make 1 ten. 10 tens make 1 hundred.", ell="Frame: “456 + 275 = ___.”", tier2="Give base 10 blocks.",
+       watch="Writing 6111 (no exchange). Response: “11 ones: exchange 10 ones for 1 ten.”", tools=[{"k": "column", "op": "+", "a": 456, "b": 275}],
+       support=SP(["Make 456 and 275 with base 10 blocks.", "Put the ones together and exchange, then the tens.", "Count: 731."], ["Draw a number line from 456.", "Jump + 200, + 70, + 5."],
+                  "“When a place has 10 or more, exchange.”", "Add the hundreds first: 400 + 200.", [{"k": "pvchart", "digits": 456}])),
+]
+for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g

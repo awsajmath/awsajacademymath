@@ -70,8 +70,8 @@ L = dict(
              svg=hthermo(20, 1, 2, value=19, w=520), work=TF, a="True"),
     ],
     exit=[
-        dict(wide=True, prompt="Each mark is worth the same. Read the arrow.", svg=hthermo(20, 2, 10, arrow=14, liquid=False, value=0),
-             work=big("1 mark = {B}") + big("{B} °C"), a="2 · 14 °C"),
+        dict(wide=True, prompt="Each mark is worth the same. Read the arrow.", svg=hthermo(20, 2, 10, arrow=12, liquid=False, value=0),
+             work=big("1 mark = {B}") + big("{B} °C"), a="2 · 12 °C"),
         dict(wide=True, prompt="It is 17 °C. It gets 3 °C colder. Find the new temperature.", work=fr("{B} °C"), a="14 °C"),
     ],
 )
@@ -100,7 +100,7 @@ L["guide"] = guide(
     stuck="Lay a number line beside the thermometer and count up together.",
     indep="Check every child's first ★ problem within 2 minutes. Read each question aloud. A ruler helps to read across to the scale.",
     skip="Protect: find the mark value and read the temperature. Leave the Doha difference (★★★) until reading is secure.",
-    exits=["Each mark is 2; it is 14 °C.", "17 − 3 = 14 °C."],
+    exits=["Each mark is 2; it is 12 °C.", "17 − 3 = 14 °C."],
     show="Show a thermometer at 38 °C (marks of 2). “Tiny says 35. Is it halfway? Count the marks.”",
     stems="“Each mark is worth ___.” “The temperature is ___ °C.” “___ °C is warmer than ___ °C.”",
     support="A real or paper thermometer, a number line, red crayons.",
@@ -161,9 +161,83 @@ attach(L, {
           reveals="Reads between numbered marks."),
     ],
     "exit": [
-        N("In this problem we find the mark value.", "0 to 20 has 10 jumps: 2 each. The arrow is at 14.", ["Each mark is 2.", "Count up: 14."], "Read the question aloud.",
-          "Read aloud; no prompting.", "Writing 7 (counted marks). Note it.", reveals="Mark value, then reading."),
+        N("In this problem we find the mark value.", "0 to 20 has 10 jumps: 2 each. The arrow is at 12.", ["Each mark is 2.", "Count up: 12."], "Read the question aloud.",
+          "Read aloud; no prompting.", "Writing 6 (counted marks). Note it.", reveals="Mark value, then reading."),
         N("In this problem it gets colder.", "Colder goes down: 17 − 3 = 14 °C.", ["Colder: subtract.", "14."], "Read the question aloud.", "Read aloud.",
           "Writing 20. Note it.", reveals="Drop means subtract."),
     ],
 })
+
+
+# ---------- 26 Nov additions (qw2 part05): support cards, warm4_guides, tools pre-loaded ----------
+from lessons import _gd as _gd26
+
+
+def _s(c, v, say, tools, ideas=None):
+    d = dict(concrete=c, visual=v, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _add(sec, sups):
+    assert len(sups) == len(L[sec]), (sec, len(sups), len(L[sec]))
+    for p, s in zip(L[sec], sups): p["guide"] = p.get("guide", "") + _gd26(support=s)
+
+
+def TH(hi, step, val):
+    """a thermometer as a number line: the same marks, the reading marked."""
+    return {"k": "numberline", "from": 0, "to": hi, "step": step, "labels": "all", "marks": [val], "label": f"Thermometer 0 to {hi}: {val} °C"}
+
+
+def _rd(hi, step, val, color=False):
+    c = [f"Lay a paper strip number line 0 to {hi} beside the thermometer.", f"Count the jumps between 2 numbers: each mark is {step}.",
+         f"Run a finger up in {step}s to the end of the red line: {val}." if not color else f"Put a finger on {val}. Color from the bulb up to it."]
+    return _s(c, [f"Draw a number line 0 to {hi} with marks of {step}.", f"Jump in {step}s to {val}. Mark it."],
+              f"“Each mark is worth {step}. {'The temperature is' if not color else 'I color to'} {val} °C.”", [TH(hi, step, val)],
+              "Feel warm and cold water in 2 cups: the warmer one has the longer red line.")
+
+
+_add("prereq", [
+    _s(["Make towers of 10 cubes.", "Count the towers in 10s: 10, 20, 30, 40, 50."], ["Draw a number line 0 to 50 in 10s.", "Jump 10 each time."], "“Each jump is 10 more.”", [NL(50, 10), {"k": "hundred", "multiples": 10, "window": [1, 50]}]),
+    _s(["Put counters in pairs.", "Count the pairs in 2s: 2, 4, 6, 8."], ["Draw a number line 0 to 10 in 2s.", "Jump 2 each time."], "“Each jump is 2 more.”", [NL(10, 2), {"k": "counters", "n": 8, "rows": 2}]),
+    _s(["Build 25 and 18 with tens rods and cubes.", "25 has 2 tens; 18 has 1 ten."], ["Mark 18 and 25 on a number line 0 to 30.", "25 is further along."], "“More tens means a greater number.”", [{"k": "compare", "a": 25, "b": 18}, {"k": "numberline", "from": 0, "to": 30, "marks": [18, 25]}]),
+])
+_add("ido", [_rd(20, 2, 14), _rd(50, 5, 35), _rd(50, 5, 30, True)])
+_add("wedo", [_rd(100, 10, 70),
+              _s(["Lay a number line 0 to 40 in 2s by the thermometer.", "Count up from 30 in 2s: 32, 34, 36, 38.", "The line is at 38, not halfway."], ["Draw marks of 2 from 30 to 40.", "Circle 38 and 35: 35 is not a mark."], "“Each mark is 2, so we count 32, 34, 36, 38.”", [TH(40, 2, 38)]),
+              _s(["Cut 2 red paper strips: 18 and 24 long on a number line.", "Stand them side by side.", "The longer strip is warmer: B."], ["Mark 18 and 24 on a number line 0 to 30.", "24 is further: warmer."], "“A longer red line is a higher temperature.”", [{"k": "numberline", "from": 0, "to": 30, "step": 2, "marks": [18, 24]}, {"k": "compare", "a": 24, "b": 18}]),
+              _s(["Put a finger on 12 on a number line.", "Count up 5: 13, 14, 15, 16, 17."], ["Draw a number line 10 to 20.", "Jump +5 from 12."], "“Warmer means the red line goes up. We add.”", [{"k": "numberline", "from": 10, "to": 20, "jumps": [[12, 17, "+5"]]}])])
+_add("youdo", [_rd(20, 1, 9), _rd(50, 10, 40), _rd(100, 10, 60), _rd(20, 2, 16), _rd(50, 5, 45, True),
+               _s(["Mark 9, 25 and 31 on a floor number line.", "Stand on each one.", "The one nearest 0 is coldest: 9."], ["Mark 9, 25, 31 on a number line 0 to 40.", "Circle the smallest."], "“Colder is a smaller number, a shorter red line.”", [{"k": "numberline", "from": 0, "to": 40, "step": 5, "marks": [9, 25, 31]}]),
+               _s(["Put a finger on 14 on a number line.", "Count on to 20: 6.", "Count on from 20 to 32: 12.", "6 and 12 make 18."], ["Draw a number line 14 to 32.", "Jump +6 to 20, then +12 to 32."], "“How much warmer is the gap between 14 and 32.”",
+                  [{"k": "numberline", "from": 10, "to": 35, "jumps": [[14, 20, "+6"], [20, 32, "+12"]]}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "Doha", "value": 32}, {"label": "London", "value": 14}], "diff": "?", "answer": 18}]),
+               _rd(20, 1, 19)])
+_add("exit", [_rd(20, 2, 12), _s(["Put a finger on 17 on a number line.", "Count back 3: 16, 15, 14."], ["Draw a number line 10 to 20.", "Jump −3 from 17."], "“Colder means the red line goes down. We subtract.”", [{"k": "numberline", "from": 10, "to": 20, "jumps": [[17, 14, "−3"]]}])])
+for sec, i, t in [("ido", 2, [TH(50, 5, 30)]), ("wedo", 2, [{"k": "numberline", "from": 0, "to": 30, "step": 2, "marks": [18, 24]}]), ("youdo", 4, [TH(50, 5, 45)]),
+                  ("youdo", 5, [{"k": "numberline", "from": 0, "to": 40, "step": 5, "marks": [9, 25, 31]}]), ("youdo", 7, [TH(20, 1, 19)]), ("exit", 0, [TH(20, 2, 12)]),
+                  ("exit", 1, [{"k": "numberline", "from": 10, "to": 20, "jumps": [[17, 14, "−3"]]}])]:
+    L[sec][i]["guide"] = _gd26(tools=t) + L[sec][i]["guide"]
+
+L["warm4_guides"] = [
+    _gd26(intro="In this box we add 8 and 6.", steps=["8 needs 2 to make 10.", "6 is 2 and 4.", "10 + 4 = 14."], point="Make 10 first: 8 + 2 = 10, then 4 more is 14.",
+          ell="Frame: “8 and 6 make ___.”", tier2="2 ten frames and counters.", watch="Writing 13. Response: “6 is 2 and 4. 10 and 4?”",
+          tools=[{"k": "tenframe", "count": 10, "frames": 2, "count2": 4}],
+          support=_s(["Put 8 counters on a ten frame.", "Add 6: 2 fill it, 4 go on the next frame.", "10 and 4: 14."], ["Draw a number line 6 to 16.", "Jump +2 to 10, then +4."], "“Fill the ten first. 10 and 4 make 14.”",
+                     [{"k": "tenframe", "count": 8}, {"k": "numberline", "from": 6, "to": 16, "jumps": [[8, 10, "+2"], [10, 14, "+4"]]}])),
+    _gd26(intro="In this box we find half of 14.", steps=["Share 14 cubes into 2 equal groups.", "Count 1 group: 7.", "Write 7."], point="Half is 1 of 2 equal groups; 7 and 7 make 14.",
+          ell="Frame: “Half of 14 is ___.”", tier2="14 cubes and 2 plates.", watch="Writing 12 (subtracted 2). Response: “Share into 2 equal groups.”",
+          tools=[{"k": "equalgroups", "groups": 2, "each": 7, "total": 14}],
+          support=_s(["Put 14 cubes in a line.", "Share them onto 2 plates, 1 each turn.", "Count 1 plate: 7."], ["Draw a bar of 14 split into 2 equal parts.", "Write 7 in each part."], "“7 and 7 make 14, so half of 14 is 7.”",
+                     [{"k": "equalgroups", "groups": 2, "each": 7, "total": 14}, {"k": "barmodel", "mode": "share", "total": 14, "groups": 2, "each": "?", "answer": 7}])),
+    _gd26(intro="In this box we count money.", steps=["Start with the 10 dh coin: 10.", "Count on 5: 15.", "Count on 5: 20."], point="Count what each coin is worth, biggest first.",
+          ell="Frame: “There are ___ dirhams.”", tier2="Play coins to touch.", watch="Writing 3 (counted coins). Response: “What is each coin worth?”",
+          tools=[{"k": "coins", "coins": [10, 5, 5], "price": "20 dh"}],
+          support=_s(["Put out 10 dh, 5 dh and 5 dh coins.", "Touch each coin and count on: 10, 15, 20."], ["Draw a number line 0 to 20 in 5s.", "Jump 10, then 5, then 5."], "“We count the value of each coin, not the number of coins.”",
+                     [{"k": "coins", "coins": [10, 5, 5]}, {"k": "numberline", "from": 0, "to": 20, "step": 5, "jumps": [[0, 10, "+10"], [10, 15, "+5"], [15, 20, "+5"]]}])),
+    _gd26(intro="In this box we count in 2s.", steps=["Say 2, 4, 6.", "Add 2 more.", "Write 8."], point="Counting in 2s adds 2 each time.",
+          ell="Frame: “After 6 comes ___.”", tier2="Number line in 2s.", watch="Writing 7. Response: “Jump 2, not 1.”",
+          tools=[{"k": "numberline", "from": 0, "to": 10, "step": 2, "jumps": [[2, 4, "+2"], [4, 6, "+2"], [6, 8, "+2"]]}],
+          support=_s(["Put counters in pairs: 1 pair, 2 pairs, 3 pairs.", "Add 1 more pair and count in 2s: 8."], ["Draw a number line 0 to 10.", "Jump 2 each time."], "“Each pair is 2 more.”", [{"k": "counters", "n": 8, "rows": 2}, {"k": "hundred", "multiples": 2, "window": [1, 20]}])),
+]
+
+for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g

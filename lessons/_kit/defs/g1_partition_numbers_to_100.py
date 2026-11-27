@@ -54,7 +54,7 @@ W4, WARM = w4([
          strand="Counting", when="last month"),
     dict(q=f'Circle the <b>longer</b> line.{vis(svg.two_lines(long_first=False))}', a="the bottom line",
          slide="Which line is longer: the top line or the bottom line?", strand="Length", when="last term"),
-    dict(q=big("45 − 12 = {B}"), a="33", slide="45 − 12 = ___", strand="Subtract", when="last week", calc=True),
+    dict(q=big("50 − 20 = {B}"), a="30", slide="50 − 20 = ___", strand="Subtract", when="last week", calc=True),
 ])
 
 L = dict(
@@ -68,8 +68,8 @@ L = dict(
     warm_domains=["Add", "Counting", "Length", "Subtract"],
     warm4=W4, warm=WARM,
     prereq=[
-        dict(q=f'What number is shown?{vis(svg.base10(3, 5, s=10))}{big("{B}")}', a="35", slide="3 tens and 5 ones. What number is shown?"),
-        dict(q=f'How many tens are in 67?{big("{B} tens")}', a="6", slide="How many tens are in 67?"),
+        dict(q=f'Write the number.{vis(svg.base10(3, 5, s=10))}{big("{B}")}', a="35", slide="3 tens and 5 ones. What number is shown?"),
+        dict(q=f'Write the tens in 67.{big("67 has {B} tens")}', a="6", slide="How many tens are in 67?"),
         dict(q=f'Find the missing part.{vis(PW(17, [None, 5], r=30))}', a="12", slide="The whole is 17. One part is 5. What is the other part?"),
     ],
     intro=dict(
@@ -89,7 +89,7 @@ L = dict(
              notes="ASK: “How many tens? How many ones?” Partners say the stem. Write 40, not 4: 4 tens is worth 40."),
         dict(prompt="Complete the sentence.", work=fr("79 has {B} tens and {B} ones."), a="7 tens and 9 ones (79 = 70 + 9)",
              notes="ASK: “Which digit is the tens? What is it worth?” Show it on a place value chart: T 7, O 9."),
-        dict(prompt="Tiny partitions 32 into 3 and 2. Is Tiny right?", svg=PW(32, [3, 2]), work=yes_no() + fr("32 = {B} + 2"), a="No. 32 = 30 + 2",
+        dict(prompt="Tiny partitions 32 into 3 and 2. Is Tiny right? Circle.", svg=PW(32, [3, 2]), work=yes_no() + fr("32 = {B} + 2"), a="No. 32 = 30 + 2",
              notes="SAY: “3 and 2 make 5, not 32.” Build 32: 3 rods are worth 30. The tens part is 30."),
         dict(prompt="Circle the one that makes 87.", work=choices(["8 + 7", "80 + 7", "70 + 8"]), a="80 + 7",
              notes="ASK: “87: how many tens? What are they worth?” (80.) 8 + 7 is only 15."),
@@ -100,7 +100,7 @@ L = dict(
         dict(stars=1, prompt="Find the missing part.", svg=PW(86, [80, None]), work=fr("86 = 80 + {B}"), a="6"),
         dict(stars=2, calc=False, prompt="Complete the sentences.", work=frs("93 has {B} tens and {B} ones.", "{B} has 8 tens and 5 ones."), a="9 tens and 3 ones · 85"),
         dict(stars=2, prompt="Find the whole.", svg=PW(None, [50, 9]), work=fr("50 + 9 = {B}"), a="59"),
-        dict(stars=2, prompt="Tiny says the whole is 39. Is Tiny right?", svg=PW("39", [90, 3]), work=yes_no() + fr("The whole is {B}."), a="No. 90 + 3 = 93"),
+        dict(stars=2, prompt="Tiny says the whole is 39. Is Tiny right? Circle.", svg=PW("39", [90, 3]), work=yes_no() + fr("The whole is {B}."), a="No. 90 + 3 = 93"),
         dict(stars=3, wide=True, prompt="Circle the models that show 45.",
              svg=models([(45, ["4 tens", "5 ones"]), (45, [40, 5]), (45, [50, 4]), (45, ["5 ones", "4 tens"])], r=44),
              work=choices(["A", "B", "C", "D"]), a="A, B and D"),
@@ -140,7 +140,7 @@ L["guide"] = {
 }
 L["warm_guide"] = _gd(intro="In this warm-up we practice 4 skills from before.",
     steps=["Read each box aloud.", "Students do box 1 and box 2.", "Then box 3 and box 4.", "Check the answers together."],
-    tools=[{"k": "numbertrack", "from": 106, "to": 110, "hide": [110], "marker": 108}, {"k": "numberline", "from": 30, "to": 45, "jumps": [[45, 35, "−10"], [35, 33, "−2"]]}],
+    tools=[{"k": "numbertrack", "from": 106, "to": 110, "hide": [110], "marker": 108}, {"k": "numberline", "from": 0, "to": 60, "step": 10, "jumps": [[50, 40, "−10"], [40, 30, "−10"]]}],
     point="Warm-up is review, not new learning. Boxes 1 and 2 are easier. Boxes 3 and 4 are harder.",
     ell="Read each box aloud; point to the key word (longer, count on).",
     tier2="Read every box aloud. Allow cubes, a 120 chart and base 10.",
@@ -281,3 +281,87 @@ for p, g in zip(L["exit"], [
 ]): p["guide"] = g
 
 L["student_intro"] = "In this lesson we will partition a number into tens and ones."
+
+
+# ---------------------------------------------------------------- 26 Nov: support cards, warm-up guides
+def S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def S_part(n):
+    """support card: partition n into tens and ones with rods and cubes, then a part-whole sketch."""
+    t, o = n // 10, n % 10
+    return S([f"Build {n} with {t} ten rods and {o} one cubes.", "Put the rods in one part circle on a mat.", "Put the cubes in the other part circle.",
+              f"Count the rods in tens: {', '.join(str(10 * i) for i in range(1, t + 1))}. Count the cubes: {o}."],
+             [f"Draw a part-whole model with {n} on top.", f"Draw {t} sticks in one part. Write {t * 10}.", f"Draw {o} dots in the other part. Write {o}."],
+             f"“{t} tens is worth {t * 10}. {t * 10} and {o} make {n} again: the parts make the whole.”",
+             [T_B(n), T_PW(n, [t * 10, o]), T_PV(n)])
+
+
+SUPPORT = {
+    "prereq": [
+        S(["Build 3 rods and 5 cubes.", "Count the rods: 10, 20, 30.", "Count on the cubes: 31 ... 35."], ["Draw 3 sticks and 5 dots.", "Write 10, 20, 30 under the sticks.", "Count on: 35."],
+          "“Each rod is 10 cubes stuck together, so we count rods in tens.”", [T_B(35), T_PV(35)]),
+        S(["Build 67 with rods and cubes.", "Count the rods: 6.", "Put the rods on the T side of a chart."], ["Draw a T | O chart.", "Write 6 under T and 7 under O.", "6 is the tens."],
+          "“The tens digit tells how many rods: 6 tens.”", [T_PV(67), T_B(67)]),
+        S(["Count out 17 counters.", "Move 5 to one side.", "Count the rest: 12."], ["Draw a part-whole model: 17 on top, 5 in a part.", "Draw a bar of 17. Mark off 5.", "The other part is 12."],
+          "“The whole is 17. Take away the part we know: 12 is left.”", [T_PW(17, ["?", 5]), {"k": "tenframe", "count": 10, "frames": 2, "count2": 7}]),
+    ],
+    "ido": [S_part(25), S_part(63)],
+    "wedo": [S_part(48), S_part(79),
+             S(["Build 32: 3 rods and 2 cubes.", "Count Tiny's parts: 3 cubes and 2 cubes is only 5.", "Count the rods: 10, 20, 30."],
+               ["Draw 3 sticks and 2 dots.", "Write 30 under the sticks, 2 under the dots.", "Check: 30 + 2 = 32."],
+               "“The parts must make the whole. 3 + 2 is 5, but 30 + 2 is 32.”", [T_B(32), T_PW(32, [30, 2])]),
+             S(["Build 87: 8 rods and 7 cubes.", "Count the rods: 80.", "Find the card that says 80 + 7."], ["Draw 8 sticks and 7 dots.", "Write 80 and 7.", "Check 8 + 7: only 15."],
+               "“8 tens is worth 80, not 8.”", [T_B(87), T_PW(87, [80, 7])])],
+    "youdo": [S_part(34),
+              S(["Build the picture: 5 rods and 2 cubes.", "Count in tens: 10 ... 50.", "Count on: 51, 52."], ["Draw 5 sticks and 2 dots.", "Write 50 + 2 = 52."],
+                "“5 tens and 2 ones is fifty-two.”", [T_B(52), T_PV(52)]),
+              S(["Build 86.", "Cover the 8 rods: that is the 80 part.", "Count the cubes left: 6."], ["Draw a bar of 86.", "Split it: 80 and ___.", "Write 6."],
+                "“80 is the tens part. The ones part is 6.”", [T_PW(86, [80, "?"]), T_B(86)]),
+              S(["Build 93: 9 rods, 3 cubes.", "Then build 8 rods and 5 cubes.", "Count it: 85."], ["Draw a T | O chart.", "Write 9 | 3, then 8 | 5.", "Read each number."],
+                "“The rods tell the tens digit. The cubes tell the ones digit.”", [T_PV(93), T_PV(85), T_B(85)]),
+              S(["Take 5 rods and 9 cubes.", "Count the rods: 50.", "Count on the cubes: 51 ... 59."], ["Draw a part-whole model: 50 and 9 in the parts.", "Draw 5 sticks and 9 dots.", "Write 59 on top."],
+                "“Put the parts back together: 50 and 9 is 59.”", [T_PW("?", [50, 9]), T_B(59)]),
+              S(["Take 9 rods (90) and 3 cubes.", "Count in tens: 10 ... 90.", "Count on: 91, 92, 93."], ["Draw 9 sticks and 3 dots.", "Write 93 on top.", "Compare with 39: 3 sticks and 9 dots."],
+                "“90 is 9 tens, so the tens digit is 9: 93.”", [T_PW("?", [90, 3]), T_B(93), T_B(39)]),
+              S(["Build 45: 4 rods, 5 cubes.", "Lay each model on a mat with the rods and cubes.", "Swap the 2 parts: still 45."], ["Draw 4 sticks and 5 dots.", "Write 40 and 5 or 4 tens and 5 ones.", "Tick each model that matches."],
+                "“The order of the parts does not change the whole.”", [T_PW(45, [40, 5]), T_PW(45, [5, 40]), T_B(45)]),
+              S(["Pick 2 digit cards, e.g. 5 and 9.", "Build 59: 5 rods, 9 cubes.", "Split into 50 and 9."], ["Draw a T | O chart.", "Put the first card in T, the second in O.", "Write tens + ones."],
+                "“The first card is the tens, so it is worth tens.”", [T_PV(59), T_PW(59, [50, 9]), T_B(15)])],
+    "exit": [S_part(74),
+             S(["Take 5 rods and 8 cubes.", "Count in tens: 50.", "Count on: 51 ... 58."], ["Draw 5 sticks and 8 dots.", "Write 50 + 8 = 58."],
+               "“5 tens and 8 ones is fifty-eight.”", [T_B(58), T_PV(58)])],
+}
+for _sec, _lst in SUPPORT.items():
+    assert len(_lst) == len(L[_sec]), (_sec, len(_lst), len(L[_sec]))
+    for _p, _s in zip(L[_sec], _lst):
+        _p["guide"] = _p["guide"] + _gd(support=_s)
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we add 7 and 3.", steps=["Start at 7.", "Count on 3: 8, 9, 10.", "Write 10."],
+        point="7 and 3 is a number bond to 10: they fill a ten frame.", ell="Frame: “7 and 3 is ___.”", tier2="Fill a ten frame: 7 red, 3 yellow.",
+        watch="Writing 9. Response: “Count on from 7, not from 1.”", tools=[{"k": "tenframe", "count": 10}, {"k": "partwhole", "whole": 10, "parts": [7, 3]}],
+        support=S(["Put 7 red counters on a ten frame.", "Add 3 yellow counters.", "The frame is full: 10."], ["Draw a ten frame.", "Draw 7 dots and 3 crosses.", "Write 7 + 3 = 10."],
+                  "“7 and 3 fill the frame, so they make 10.”", [{"k": "tenframe", "count": 10}, {"k": "counters", "n": 10, "rows": 5}])),
+    _gd(intro="In this box we count on from 108.", steps=["Say 108, 109.", "Next is 110.", "Write 110."],
+        point="After 109 the ones go back to 0 and we have 1 more ten: 110.", ell="Frame: “After 109 comes ___.”", tier2="Point along a 120 chart.",
+        watch="Writing 200 or 1010. Response: “109 and 1 more is 110.”", tools=[{"k": "numbertrack", "from": 106, "to": 110, "hide": [110], "marker": 108}],
+        support=S(["Show 109 with 1 flat, 0 rods and 9 cubes.", "Add 1 cube: 10 cubes make a new rod.", "Read 110."], ["Draw a number line 105 to 112.", "Jump 1 from 108 to 109, then to 110."],
+                  "“10 ones make a new ten: 109 and 1 more is 110.”", [{"k": "numbertrack", "from": 106, "to": 112, "hide": [110]}, {"k": "hundred", "end": 120, "window": [101, 120], "shade": [108, 109, 110]}])),
+    _gd(intro="In this box we find the longer line.", steps=["Look where the lines start.", "Look where they end.", "Circle the longer line."],
+        point="Lines that start together: the one that goes further is longer.", ell="Frame: “The ___ line is longer.”", tier2="Lay 2 strips of paper on the lines.",
+        watch="Circling the top line. Response: “Which one goes further?”", tools=[{"k": "unitmeasure", "items": [{"name": "top", "len": 5, "color": "red"}, {"name": "bottom", "len": 8, "color": "blue"}]}],
+        support=S(["Lay 2 strips of paper on the lines.", "Line up the starts.", "The strip that sticks out is longer."], ["Draw a start line.", "Count squares along each line.", "More squares: longer."],
+                  "“Line up the starts, then look at the ends.”", [{"k": "unitmeasure", "items": [{"name": "top", "len": 5, "color": "red"}, {"name": "bottom", "len": 8, "color": "blue"}], "units": True}])),
+    _gd(intro="In this box we subtract 20 from 50.", steps=["50 is 5 tens.", "Take away 2 tens.", "3 tens is 30.", "Write 30."],
+        point="We subtract tens like ones: 5 − 2 = 3, so 5 tens − 2 tens = 3 tens, 30.", ell="Frame: “5 tens take away 2 tens is ___ tens.”", tier2="Take 2 rods away from 5 rods.",
+        watch="Writing 3. Response: “3 what? 3 tens is 30.”", tools=[{"k": "bundles", "tens": 5, "ones": 0}, {"k": "numberline", "from": 0, "to": 60, "step": 10, "jumps": [[50, 40, "−10"], [40, 30, "−10"]]}],
+        support=S(["Take 5 bundles of 10 straws.", "Take away 2 bundles.", "Count the rest in tens: 30."], ["Draw 5 sticks.", "Cross out 2 sticks.", "Count in tens: 10, 20, 30."],
+                  "“5 tens take away 2 tens leaves 3 tens: 30.”", [{"k": "bundles", "tens": 5, "ones": 0}, {"k": "barmodel", "mode": "partwhole", "whole": 50, "parts": [20, "?"], "answer": 30}])),
+]
+
+# warm-up notes: render_site reads each warm4 box guide
+for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g

@@ -50,8 +50,8 @@ L = dict(
         dict(prompt="Complete the sentence.", svg=plates4([4, 4, 4, 4]), work=QOF(16), a="4"),
         dict(prompt="Share 8 counters. Draw them on the plates.", svg=nc(svg.stack(loose(8, s=34, per=8), plates4([0] * 4, empty=True), gap=20)),
              work=QOF(8), a="2 on each plate. A quarter of 8 is 2."),
-        dict(prompt="Tiny says: “A quarter of 12 is 12.” Circle True or False.", svg=plates4([3, 3, 3, 3]),
-             work=TF + QOF(12), a="False. A quarter of 12 is 3."),
+        dict(prompt="Tiny says: “A quarter of 8 is 4.” Circle True or False.", svg=plates4([2, 2, 2, 2]),
+             work=TF + QOF(8), a="False. A quarter of 8 is 2. 4 is half of 8."),
         dict(prompt="Complete the sentence.", svg=cbar(4, whole=20, num=[5, None, None, None]), work=QOF(20), a="5"),
     ],
     youdo=[
@@ -66,8 +66,8 @@ L = dict(
         dict(stars=3, prompt="Complete the sentences.", svg=loose(12, s=34, per=6), work=fr("Half of 12 is {B}.") + QOF(12), a="6. 3."),
     ],
     exit=[
-        dict(wide=True, prompt="Share 8 into 4 equal groups.", svg=nc(svg.stack(loose(8, s=34, per=8), plates4([0] * 4, empty=True, r=54), gap=16)),
-             work=QOF(8), a="2"),
+        dict(wide=True, prompt="Share 16 into 4 equal groups.", svg=nc(svg.stack(loose(16, s=30, per=8), plates4([0] * 4, empty=True, r=54), gap=16)),
+             work=QOF(16), a="4"),
         dict(wide=True, prompt="A quarter is 5. How many altogether?", svg=plates4([5, 0, 0, 0], ghost=0, r=58, s=28),
              work=fr("There are {B} altogether."), a="20"),
     ],
@@ -93,11 +93,11 @@ L["guide"] = guide(
     ido_watch=["<b>Gives all 4 groups (12):</b> “A quarter is only 1 of the 4 groups. Point to one.”",
                "<b>Shares into 2:</b> “Quarter means 4 equal groups. Count the plates.”"],
     talk="Partner A shares the counters onto 4 plates. Partner B checks they are equal and says the stem. Swap.",
-    wedo_watch=["<b>Unequal groups when drawing:</b> “Give 1 to each plate, then go again.”", "<b>Agrees with Tiny (12):</b> “Point to 1 group. How many?”"],
+    wedo_watch=["<b>Unequal groups when drawing:</b> “Give 1 to each plate, then go again.”", "<b>Agrees with Tiny (4):</b> “4 is 2 plates: a half. Point to 1 plate. How many?”"],
     stuck="Use 4 small numbers first (4, then 8) with real counters and plates.",
     indep="Check every student's first ★ problem within 2 minutes. Counters and 4 paper plates on each table. Read each question aloud.",
     skip="Protect: share into 4 equal groups, take 1, say the stem. Leave the reverse (★★★) until sharing is secure.",
-    exits=["2: shares 8 into 4 and takes 1 group.", "20: a quarter is 5, so 4 groups of 5."],
+    exits=["4: shares 16 into 4 and takes 1 group.", "20: a quarter is 5, so 4 groups of 5."],
     show="Share 12 counters onto 4 plates on the board. “Where is a quarter? A quarter of 12 is ___?” (3)",
     stems="“There are ___ altogether.” “There are ___ in each group.” “A quarter of ___ is ___.”",
     support="Counters, 4 paper plates or hoops, a strip folded into 4.",
@@ -133,8 +133,8 @@ attach(L, {
           "Use real plates.", "Writing 16. Response: “Only 1 plate.”", tools=[EG(4)]),
         N("In this problem we share 8.", "8 shared into 4: 2 each.", ["Draw 1 on each plate.", "Go again.", "Count 1 plate: 2."],
           "Frame: “There are 2 in each group.”", "Cross out each counter as you share.", "Unequal plates. Response: “1 each, then again.”", tools=[EG(2)]),
-        N("In this problem we check Tiny's idea.", "12 is the whole; a quarter is 1 group of 3.", ["Point to 1 plate.", "Count: 3.", "Circle False."],
-          "Frame: “False. A quarter of 12 is 3.”", "Cover 3 plates.", "Circling True. Response: “Is 12 one group or all?”", tools=[EG(3)]),
+        N("In this problem we check Tiny's idea.", "8 is shared into 4 equal groups of 2. 4 is half of 8 (2 groups), so a quarter is 2, not 4.", ["Point to 1 plate.", "Count: 2.", "Circle False."],
+          "Frame: “False. A quarter of 8 is 2.”", "Cover 3 plates.", "Circling True. Response: “How many plates make a quarter? 1 plate or 2?”", tools=[EG(2)]),
         N("In this problem the bar is 20 in 4 equal parts.", "Each part is the same: 5.", ["The whole: 20.", "1 part is 5.", "Write 5."],
           "Frame: “A quarter of 20 is 5.”", "Put 20 cubes on the bar.", "Writing 20. Response: “1 part only.”", tools=[BM(20, 5)]),
     ],
@@ -161,12 +161,87 @@ attach(L, {
           tell="“A quarter is half of a half.”", reveals="Links halving to quarters. Skip if overloaded.", tools=[BM(12, 3)]),
     ],
     "exit": [
-        N("In this problem we share 8.", "2 in each group.", ["Share.", "Write 2."], "Read the question aloud.",
-          "Read aloud; no prompting.", "Writing 8. Note it.", reveals="Shares into 4 and takes 1 group."),
+        N("In this problem we share 16.", "16 shared into 4 equal groups: 4 in each.", ["Share 1 at a time.", "Count 1 plate: 4.", "Write 4."], "Read the question aloud.",
+          "Read aloud; no prompting.", "Writing 16. Note it.", reveals="Shares into 4 and takes 1 group.", tools=[EG(4)]),
         N("In this problem a quarter is 5.", "4 groups of 5: 20.", ["Count 5, 10, 15, 20."], "Read the question aloud.",
-          "Read aloud.", "Writing 5. Note it.", reveals="Reverse: quarter to whole."),
+          "Read aloud.", "Writing 5. Note it.", reveals="Reverse: quarter to whole.", tools=[EG(5)]),
     ],
 })
+
+# ---- 26 Nov: Visual / concrete support card on every problem, warm-up teacher wording and tools (QA qw1)
+from lessons import _gd
+
+
+def S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def add_support(L, cards):
+    for sec, lst in cards.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, s in zip(L[sec], lst):
+            p["guide"] = str(p["guide"]) + _gd(support=s)
+
+
+def WG(intro, steps, point, ell, tier2, watch, tools, support):
+    return _gd(intro=intro, steps=steps, point=point, ell=ell, tier2=tier2, watch=watch, tools=tools, support=support)
+
+def SH(n):
+    return [f"Put 4 paper plates out. Count {n} counters.", "Give 1 to each plate, again and again, until none are left.", f"Count 1 plate: {n // 4}."]
+
+
+def SV(n):
+    return [f"Draw 4 circles. Share {n} dots: 1 in each circle, then again.", f"Ring 1 circle. Count its dots: {n // 4}."]
+
+
+add_support(L, {
+    "prereq": [
+        S(["Fold a paper square in half, then in half again.", "Open it: 4 equal parts. Color 1."], ["Draw a square with 4 equal parts.", "Shade 1 part."], "“A quarter is 1 of 4 equal parts.”", [{"k": "fractionbar", "den": 4, "shaded": 1}, {"k": "partition"}]),
+        S(["Put 2 plates out. Share 8 cubes: 1 each, again and again.", "Count 1 plate: 4."], ["Draw 2 circles. Share 8 dots.", "Count 1 circle: 4."], "“Half is 1 of 2 equal groups.”", [{"k": "equalgroups", "groups": 2, "each": 4, "total": 8}]),
+        S(["Put out 12 counters in 2 rows of 6.", "Touch each one: 1 to 12."], ["Draw 12 dots in 2 rows.", "Tick each dot as you count."], "“Altogether means all of them: 12.”", [{"k": "counters", "n": 12, "rows": 6}]),
+    ],
+    "ido": [
+        S(SH(12), SV(12), "“12 shared equally into 4 groups is 3 in each. 1 group is a quarter: 3.”", [EG(3)]),
+        S(["Put 8 cubes in a line. Split them into 2 equal groups: 4 and 4.", "Split each 4 again: 2 and 2.", "1 small group is a quarter: 2."], ["Draw a bar of 8. Draw a line in the middle: 4 and 4.", "Draw a line in each half: 4 parts of 2."], "“Half of a half is a quarter: half of 8 is 4, half of 4 is 2.”", [BM(8, 2), {"k": "fractionbar", "den": 4, "shaded": 1}]),
+    ],
+    "wedo": [
+        S(SH(16), SV(16), "“16 shared into 4 equal groups is 4 in each: a quarter of 16 is 4.”", [EG(4)]),
+        S(SH(8), SV(8), "“1 to each plate, then again. 2 on each plate.”", [EG(2)]),
+        S(["Share 8 counters onto 4 plates: 2 each.", "Push 2 plates together: 4. That is half.", "1 plate is a quarter: 2."], ["Draw 4 circles with 2 dots.", "Ring 1 circle: 2. Ring 2 circles: 4, a half."], "“A quarter is 1 plate of 2. 4 is half, so Tiny is wrong.”", [EG(2), {"k": "fractionbar", "den": 4, "shaded": 1}]),
+        S(["Put 20 cubes on a strip folded into 4.", "Share them: 5 in each part."], ["Draw a bar of 20 in 4 equal parts.", "Write 5 in each part."], "“The 4 parts are equal. 1 part of 20 is 5.”", [BM(20, 5), EG(5)]),
+    ],
+    "youdo": [
+        S(SH(4), SV(4), "“4 shared into 4 is 1 each: a quarter of 4 is 1.”", [EG(1)]),
+        S(SH(8), SV(8), "“Each group has the same: 2.”", [EG(2)]),
+        S(["Put 1, 3, 1, 3 counters on 4 plates.", "Line each plate's counters up side by side. Are they the same?"], ["Draw the 4 plates with 1, 3, 1, 3 dots.", "Write the number under each. Not the same."], "“Equal means the same in each group. 1 and 3 are not equal.”", [{"k": "counters", "n": 8}]),
+        S(SH(12), SV(12), "“Share 1 at a time until none are left: 3 each.”", [EG(3)]),
+        S(["Put 16 cubes on a strip folded into 4.", "Share them: 4 in each part."], ["Draw a bar of 16 in 4 parts.", "Write 4 in each part."], "“Equal parts: each is 4.”", [BM(16, 4), EG(4)]),
+        S(["Share 8 apples (or counters) onto 4 plates.", "Hold up 1 plate: 2 apples."], ["Draw 4 plates with 2 apples each.", "Ring 1 plate."], "“A quarter is 1 plate, not all of them.”", [EG(2, "apples")]),
+        S(["Put 2 counters on 1 plate.", "Put 2 on each of the other 3 plates.", "Count all: 2, 4, 6, 8."], ["Draw 4 circles with 2 dots each.", "Count all the dots: 8."], "“A quarter is 2, so 4 equal groups of 2 make 8.”", [EG(2), BM(8, 2)]),
+        S(["Split 12 cubes into 2 equal groups: 6 and 6.", "Split 1 group of 6 again: 3 and 3."], ["Draw a bar of 12. Split it in 2: 6, 6.", "Split each half: 3, 3, 3, 3."], "“Half of 12 is 6. Half of 6 is 3: a quarter of 12.”", [BM(12, 3)]),
+    ],
+    "exit": [
+        S(SH(16), SV(16), "“16 shared into 4 equal groups: 4 in each.”", [EG(4)]),
+        S(["Put 5 counters on 1 plate.", "Put 5 on each of the other 3 plates.", "Count all: 5, 10, 15, 20."], ["Draw 4 circles with 5 dots each.", "Count all: 20."], "“A quarter is 5, so 4 groups of 5 make 20.”", [EG(5)]),
+    ],
+})
+
+L["warm4_guides"] = [
+    WG("In this box we take away 1.", ["Count the cubes: 5.", "Take 1 away.", "Count what is left: 4."], "Take away makes fewer: 5 take away 1 leaves 4.",
+       "Frame: “5 take away 1 is 4.”", "Use a real tower of 5 cubes.", "Writing 6. Response: “Take away: fewer or more?”", [{"k": "objects", "kind": "cube", "n": 5}],
+       S(["Build a tower of 5.", "Take 1 cube off. Count: 4."], ["Draw 5 squares.", "Cross out 1. Count the rest: 4."], "“1 less than 5 is 4.”", [{"k": "tenframe", "count": 5}])),
+    WG("In this box we find the smaller number.", ["Find 12 and 8 on a number track.", "8 comes first.", "Circle 8."], "8 is smaller than 12: it comes before 12 when we count.",
+       "Frame: “8 is smaller than 12.”", "Build 12 and 8 with cubes.", "Circling 12. Response: “Which tower is shorter?”", [{"k": "compare", "a": 12, "b": 8}],
+       S(["Build towers of 12 and 8 cubes.", "Stand them side by side."], ["Draw the track 1 to 12.", "Ring 8 and 12. 8 comes first."], "“8 is smaller than 12.”", [{"k": "compare", "a": 12, "b": 8}])),
+    WG("In this box we add 2 more.", ["Say 6 (the stars).", "Count on 2: 7, 8.", "Write 8."], "Count on from the bigger number: 6, then 7, 8.",
+       "Frame: “6 and 2 more is 8.”", "Use 6 red and 2 yellow counters.", "Writing 7. Response: “Count on 2: 7, 8.”", [{"k": "tenframe", "count": 8}],
+       S(["Put 6 counters on a ten frame.", "Add 2 more. Count: 8."], ["Draw 6 stars and 2 more.", "Count on: 7, 8."], "“6 and 2 make 8.”", [{"k": "partwhole", "whole": "?", "parts": [6, 2], "answer": 8}])),
+    WG("In this box we double 3.", ["Count the dots on one side: 3.", "The other side is the same: 3.", "3 and 3 make 6."], "Double means 2 groups the same: 3 and 3 make 6.",
+       "Frame: “Double 3 is 6.”", "Show 3 fingers on each hand.", "Writing 3. Response: “Double means 2 groups of 3.”", [{"k": "dotcards", "n": 6, "layout": "domino", "parts": [3, 3]}],
+       S(["Show 3 fingers on each hand.", "Count all: 6."], ["Draw 3 dots and 3 dots.", "Count all: 6."], "“Double 3 is 6.”", [{"k": "fingers", "n": 6}])),
+]
 
 # R7 (page cap: answer-sized boxes made the sheet longer; the last I Do is taught on the slides only)
 L["ido"][-1]["sheet"] = False

@@ -200,3 +200,86 @@ attach(L,
             watch="Adding 1 instead of the same again. Note it; do not correct during the exit ticket."),
     ],
 )
+
+
+# ---- qw7 (26 Nov additions): intro + pre-loaded tools + Visual / concrete support card on every problem; warm4_guides
+from lessons import _gd as _gd26
+
+
+def _S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _add26(L, cards):
+    """cards: {section: [(intro, tools, support), ...]}; adds an intro and tools at the top (if the note has none) and the card."""
+    for sec, lst in cards.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, (intro, tools, sup) in zip(L[sec], lst):
+            g = str(p.get("guide", ""))
+            head = _gd26(intro=intro if "<h4>Introduce</h4>" not in g else None,
+                         tools=tools if "gtools" not in g.split("gsupport")[0] else None)
+            p["guide"] = head + g + _gd26(support=sup)
+
+_PW = lambda a, b: {"k": "partwhole", "whole": a + b, "parts": [a, b]}
+_DC = lambda a, b: {"k": "dotcards", "n": a + b, "layout": "domino", "parts": [a, b]}
+_add26(L, {
+    "prereq": [
+        (None, [{"k": "dice", "n": 2, "values": [2, 2]}], _S(["Put 2 counters on each dice.", "Line up the 2 rows. None left over: the same."], ["Count each dice: 2 and 2.", "Same: thumb up."],
+                        "“2 and 2 are the same: a double.”", [{"k": "dice", "n": 2, "values": [2, 2]}, _DC(2, 2)])),
+        (None, None, _S(["Make towers of 2, 3 and 4 cubes.", "Count each tower. Find 3."], ["Touch each cube and count.", "Circle the group of 3."],
+                        "“Stop counting at 3.”", [{"k": "counters", "n": 3, "color": "red"}, {"k": "objects", "kind": "cube", "n": 3, "color": "blue"}])),
+    ],
+    "ido": [
+        (None, None, _S(["Put 1 strawberry in a pot.", "Put in 1 more the same: 2 come out."], ["Draw 1 strawberry and 1 again.", "Count: 2."],
+                        "“Double means the same again: double 1 is 2.”", [_PW(1, 1), {"k": "fingers", "n": 2}])),
+        (None, None, _S(["Put 4 counters on a ten frame.", "Put 4 more the same: count all, 8."], ["Draw 4 dots and 4 dots.", "Count all: 8."],
+                        "“4 and 4 the same: double 4 is 8.”", [{"k": "tenframe", "count": 8}, _DC(4, 4)])),
+    ],
+    "wedo": [
+        (None, None, _S(["Put 3 cubes in the pot.", "Make 3 more the same. Count all: 6."], ["Draw 3 dots and 3 dots.", "Count all: 6."],
+                        "“3 and 3 the same: double 3 is 6.”", [_PW(3, 3), _DC(3, 3)])),
+        (None, None, _S(["Put 2 apples in the pot.", "Put 2 more the same. Count all: 4."], ["Draw 2 apples and 2 apples.", "Count all: 4."],
+                        "“2 and 2 the same: double 2 is 4.”", [_PW(2, 2), _DC(2, 2)])),
+        (None, None, _S(["Put 3 counters in the top row.", "Put 3 under them, one under each. Count: 6."], ["Point to each top counter, then the box under it.", "Draw 3 more. Count: 6."],
+                        "“The same again in the bottom row makes the double: 6.”", [{"k": "tenframe", "count": 3}, _PW(3, 3)])),
+    ],
+    "youdo": [
+        (None, None, _S(["Put 2 apples (or counters) on the table.", "Make the same again: 2 more. Count: 4."], ["Draw 2 apples in the empty box.", "Count all: 4."],
+                        "“The same again makes the double: 4.”", [_PW(2, 2), {"k": "counters", "n": 4, "color": "red"}])),
+        (None, None, _S(["Put 3 counters on a ten frame.", "Put 3 more under them. Count: 6."], ["Draw 1 counter under each one.", "Count all: 6."],
+                        "“3 and 3 more is double 3: 6.”", [{"k": "tenframe", "count": 3}, _PW(3, 3)])),
+        (None, None, _S(["Put 4 counters in a pot.", "Put 4 more the same. Count all: 8."], ["Draw 4 dots and 4 dots.", "Count all: 8. Circle 8."],
+                        "“Double 4 is 8.”", [_PW(4, 4), {"k": "tenframe", "count": 8}])),
+        (None, None, _S(["Put 3 counters on one wing of a paper ladybug.", "Put 3 on the other wing, one for each. Count: 6."], ["Draw 1 spot for each spot on the other wing.", "Count all: 6."],
+                        "“Same on both wings: double 3 is 6.”", [_PW(3, 3), _DC(3, 3)])),
+    ],
+    "exit": [
+        (None, None, _S(["Put 4 counters in the top row of a ten frame.", "Put 4 under them. Count all: 8.", "Then make double 3 with cubes."], ["Draw 1 counter under each one.", "Count all: 8."],
+                        "“4 and 4 the same: double 4 is 8.”", [{"k": "tenframe", "count": 4}, _PW(4, 4)])),
+    ],
+})
+
+L["warm4_guides"] = [
+    _gd26(intro="In this box we count the ducks.", steps=["Touch each duck.", "Say one number for each duck.", "The last number is how many: 5."],
+          point="The last number we say tells how many: 5.", ell="Frame: “There are 5 ducks.”", tier2="Put a counter on each duck.",
+          watch="Counting a duck twice. Response: “Touch each duck once.”", tools=[{"k": "dotcards", "n": 5}],
+          support=_S(["Put a counter on each duck.", "Move each one as you count: 1 to 5."], ["Draw 5 dots.", "Tick each dot as you count."],
+                     "“The last number tells how many: 5.”", [{"k": "dotcards", "n": 5}, {"k": "tenframe", "count": 5, "frames": 1}])),
+    _gd26(intro="In this box we find the pair of socks.", steps=["Look at each pair.", "Are both socks the same?", "Circle the 2 red socks."],
+          point="A pair is 2 things that are the same.", ell="Frame: “2 red socks. They are a pair.”", tier2="Use 2 real socks.",
+          watch="Circling the red and blue socks. Response: “Are they the same color?”", tools=[{"k": "objects", "kind": "sock", "n": 2, "color": "red"}],
+          support=_S(["Put out a red sock, a blue sock and another red sock.", "Find 2 that are the same."], ["Point to each sock and say its color.", "Circle the 2 red ones."],
+                     "“2 the same make a pair.”", [{"k": "objects", "items": [{"kind": "sock", "n": 3, "color": "red"}, {"kind": "sock", "n": 1, "color": "blue"}]}])),
+    _gd26(intro="In this box we find the empty glass.", steps=["Look at both glasses.", "Find the one with no water.", "Circle it."],
+          point="Empty means there is nothing in it.", ell="Frame: “This glass is empty.”", tier2="Show a real full and empty cup.",
+          watch="Circling the full glass. Response: “Is there water in it?”", tools=[{"k": "jug", "scale": False, "jugs": [1, 0]}],
+          support=_S(["Put a full cup and an empty cup side by side.", "Tip each one: water comes out of only one."], ["Point to each glass.", "Circle the one with no water."],
+                     "“Empty means nothing in it.”", [{"k": "jug", "scale": False, "jugs": [1, 0]}])),
+    _gd26(intro="In this box we find what comes next.", steps=["Say the pattern: car, ball, car.", "Say what comes next: ball.", "Circle the ball."],
+          point="An AB pattern repeats: car, ball, again and again. After car comes ball.", ell="Clap and say: “car, ball, car, ball.”", tier2="Point to each picture as you say it.",
+          watch="Circling the car. Response: “What comes after car? Say it again.”", tools=[{"k": "patternmaker", "pattern": "AB", "repeats": 1, "blanks": 2, "items": "objects"}],
+          support=_S(["Make car, ball, car with toys.", "Say it. Put the next one: a ball."], ["Point to each picture and say it.", "Say the next one: ball."],
+                     "“Car, ball, car ... ball comes next.”", [{"k": "patternmaker", "pattern": "AB", "repeats": 1, "blanks": 2, "items": "objects"}])),
+]

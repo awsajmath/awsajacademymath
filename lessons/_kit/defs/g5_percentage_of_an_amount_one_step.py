@@ -11,9 +11,9 @@ from defs._yb70_pct import pb, SF, BAR_T, GRID_T, COL_T, MC_T
 
 WARM4 = [
     calc("480 ÷ 4 =", "120", "Divide", "fluency"),
-    Wm(big("0.25 = {B}%"), "25", "Write 0.25 as a percent.", "Percentages", "last week"),
+    Wm(wq("Convert to milliliters.", None, "4 L = {B} mL"), "4,000", "4 L = ___ mL", "Measurement", "last week"),
     Wm(wq("Solve.", None, "x + 15 = 40&nbsp;&nbsp; x = {B}"), "25", "Solve x + 15 = 40.", "Equations", "last month"),
-    Wm(big(f"{SF(3, 4)} of 200 = {{B}}"), "150", "Find 3 quarters of 200.", "Fractions", "last term"),
+    Wm(wq("How many vertices does a cube have?", None, "{B}"), "8", "How many vertices does a cube have?", "Geometry", "last term"),
 ]
 
 L = dict(
@@ -62,9 +62,9 @@ L = dict(
         dict(stars=2, prompt="Complete.", work=frs("50% of 3,000 = {B}", "50% of 1,500 = {B}", "50% of 500 = {B}"), a="1,500; 750; 250"),
         dict(stars=2, prompt="Circle all that equal 10% of 250.", work=choices(["250 ÷ 10", "250 ÷ 100", "25", "half of 50"]),
              a="250 ÷ 10, 25, half of 50"),
-        dict(stars=2, wide=True, prompt="True or False? Circle.", work=tf_rows("1% of 600 = 6", "25% of 80 = 4", "20% of 90 = 18"),
+        dict(stars=2, wide=True, prompt="Circle True or False.", work=tf_rows("1% of 600 = 6", "25% of 80 = 4", "20% of 90 = 18"),
              a="True. False (20). True."),
-        dict(stars=3, prompt="The library has 2,560 books to label. On Sunday, they label 50%. On Monday, they label 10%. How many books are left?",
+        dict(stars=3, prompt="The library has 2,560 books to label. On Sunday, they label 50%. On Monday, they label 10%. Find how many books are left.",
              work=frs("50% of 2,560 = {B}", "10% of 2,560 = {B}", "Left: {B} books"), a="1,280; 256; 1,024 books", multistep=True),
         dict(stars=3, prompt="Explain why 20% of 150 is not 150 ÷ 20.", work=frs("10% of 150 = {B}", "20% of 150 = {B}") + fr("because") + lines(1),
              a="15; 30. 20% is 2 lots of 10%, so 15 × 2 = 30. 150 ÷ 20 = 7.5 is only 5%.", multistep=True),
@@ -75,7 +75,7 @@ L = dict(
     ],
 )
 L["student_intro"] = "In this lesson we will find a percent of an amount. The percent tells us how many equal parts to make."
-finish_warm(L, WARM4, "Give a multiplication chart for box 1, a hundred square for box 2, cubes and counters for box 3 and a bar model for box 4.")
+finish_warm(L, WARM4, "Give a multiplication chart for box 1, a 1 L jug for box 2, cubes and counters for box 3 and a cube to touch for box 4.")
 
 L["guide_src"] = "Guide D · WRM Y6 · Spring · Block 4 · Step 7 · Percentage of an amount – one step"
 L["guide_url"] = "https://drive.google.com/file/d/1QL0W1iKHhhj3n5UZTdcqD0SqjtxyAlvr/view"
@@ -84,7 +84,7 @@ L["guide"] = guide(
     dnm="the percent tells how many equal parts, not always the number to divide by: 20% is 2 lots of 10% (÷ 5 or find 10% and double), never ÷ 20.",
     model="A bar for 100% split into 2, 4 or 10 equal parts, the percent under each part, the shaded part is the answer.",
     avoid="Dividing by the percent number for every percent; “÷ 100 then ×” when one step (halve, ÷ 10) is simpler; percent increase and decrease (later).",
-    strands=["divide (fluency)", "percentages (last week)", "equations (last month)", "fractions (last term)"],
+    strands=["divide (fluency)", "measurement (last week)", "equations (last month)", "geometry (last term)"],
     checks=["624 ÷ 2 = 312.", "1 quarter of 20 = 5.", "10% = 1 tenth."],
     gate="if fraction of an amount is not secure, share a bar of 20 into 4 equal parts first (TA pre-teach).",
     vocab=[("percent", "out of 100"), ("the whole", "all of it: 100%"), ("divide", "share into equal parts")],
@@ -186,3 +186,88 @@ attach(L, {
           "380 ÷ 20 = 19. Note it.", reveals="20% from 10%, not ÷ 20."),
     ],
 })
+
+
+# ---------- 26 Nov: visual / concrete support card on every problem + warm-up guides (def-only) ----------
+from lessons import _gd
+
+
+def _S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _add_support(L, S):
+    for sec, lst in S.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, s in zip(L[sec], lst):
+            g = p.get("guide", "")
+            ng = type(g)(g + _gd(support=s))
+            if hasattr(g, "kw"): ng.kw = dict(g.kw, support=s)
+            p["guide"] = ng
+
+
+def PS(pct, whole, parts, ans, take=1, unit="", say=None):
+    """pct% of whole: fold a paper strip (the whole = 100%) into equal parts, share counters, then the bar."""
+    u = f"{unit} " if unit else ""
+    t = f"Take {take} part{'s' if take > 1 else ''}: {u}{ans}." if take > 1 else f"One part is {u}{ans}."
+    return _S([f"Fold a paper strip into {parts} equal parts. Write {u}{whole:,} on the whole strip: 100%.", f"Share {u}{whole:,} (place value counters) equally into the {parts} parts.", t],
+              [f"Draw a bar of {u}{whole:,} in {parts} equal parts. Write the percent under each part.", f"Shade {pct}%: {u}{ans}."],
+              say or f"“There are {parts} lots of {100 // parts}% in 100%, so I divide by {parts}.”",
+              [BAR_T(whole, parts, **({"unit": unit} if unit else {})), GRID_T(pct)])
+
+
+_add_support(L, {
+    "prereq": [
+        _S(["Show 624 with place value counters.", "Share them into 2 groups: 3 hundreds, 1 ten, 2 ones each.", "312 in each group."], ["Bar of 624 in 2 parts: 312 each."],
+           "“Halving shares into 2 equal groups.”", [BAR_T(624, 2), {"k": "pvchart", "cols": ["H", "T", "O"], "digits": 624}]),
+        _S(["Take 20 counters.", "Share into 4 groups: 5 each."], ["Bar of 20 in 4 parts: 5 each."], "“1 quarter: 4 equal parts, take 1.”", [BAR_T(20, 4), {"k": "equalgroups", "groups": 4, "each": 5}]),
+        _S(["Shade 1 column of a hundred square: 10 of 100 squares.", "Count the columns: 10. 1 column is 1 of 10."], ["Hundred square with 1 column shaded."],
+           "“10% is 10 out of 100, the same as 1 out of 10.”", [GRID_T(10), {"k": "fractionbar", "den": 10, "shaded": 1}]),
+    ],
+    "ido": [PS(50, 120, 2, 60), PS(25, 120, 4, 30, say="“4 lots of 25% make 100%: halve, then halve again.”"),
+            PS(20, 120, 10, 24, take=2, say="“10% is 12. 20% is 2 lots of 10%: 24.”")],
+    "wedo": [PS(10, 380, 10, 38, unit="QR", say="“10 lots of 10% make 100%: QR 380 ÷ 10 = QR 38.”"),
+             _S(["Take a hundred square for 4,000: each small square is 40.", "1 square is 1%: 40."], ["Bar of 4,000 in 100 tiny parts; or 4,000 on a place value chart moved 2 places right."],
+                "“100 lots of 1% make 100%: ÷ 100.”", [GRID_T(1), {"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": 4000}]),
+             _S(["Fold a strip in half: 2 parts, each 50%.", "Fold another into 50 parts? Each would be only 2%."], ["Bar in 2 parts: 50%, 50%."],
+                "“50% is half: divide by 2.”", [BAR_T(100, 2), GRID_T(50)]),
+             PS(25, 640, 4, 160)],
+    "youdo": [PS(50, 624, 2, 312), PS(25, 624, 4, 156), PS(10, 3420, 10, 342),
+              _S(["Fold 3 strips in half.", "Write 3,000, 1,500, 500 on them.", "Half of each: 1,500, 750, 250."], ["3 bars, each in 2 parts."],
+                 "“50% is half of the whole.”", [BAR_T(3000, 2), BAR_T(1500, 2), BAR_T(500, 2)]),
+              PS(10, 250, 10, 25, say="“10% of 250 is 25. Half of 50 is also 25.”"),
+              _S(["Use a strip for each: 600 in 100 parts, 80 in 4 parts, 90 in 10 parts.", "Find one part each: 6, 20, 9. Double 9 for 20%: 18."], ["Draw the 3 bars and shade the percent."],
+                 "“Work it out, then decide true or false.”", [BAR_T(80, 4), BAR_T(90, 10)]),
+              _S(["Make 2,560 with place value counters on a 10-part strip: 256 in each part.", "Sunday: 5 parts (1,280). Monday: 1 part (256).", "4 parts are left: 1,024."],
+                 ["Bar of 2,560 in 10 parts. Shade 5, then 1 more. Count the empty parts."], "“50% and 10% are 6 of 10 parts. 4 parts are left.”", [BAR_T(2560, 10)]),
+              PS(20, 150, 10, 30, take=2, say="“150 ÷ 20 makes 20 parts: that is 5% each. 20% is 2 lots of 10%.”")],
+    "exit": [PS(25, 240, 4, 60, say="“25%: ÷ 4 = 60. 10%: ÷ 10 = 24.”"), PS(20, 380, 10, 76, take=2)],
+})
+
+L["warm4_guides"] = [
+    gd(intro="In this box we divide 480 by 4.", steps=["Halve 480: 240.", "Halve again: 120.", "Write 120."],
+       point="÷ 4 shares into 4 equal groups: halving twice does it, because 4 = 2 × 2.", ell="Frame: “480 divided by 4 is ___.”", tier2="Place value counters in 4 groups.",
+       watch="Writing 12 or 1,200. Response: “48 tens ÷ 4 is 12 tens.”", tools=[COL_T("÷", 480, 4), BAR_T(480, 4)],
+       support=_S(["Show 480 as 48 ten rods.", "Share them into 4 groups: 12 rods each.", "12 tens = 120."], ["Bar of 480 in 4 parts."], "“48 tens shared into 4 is 12 tens.”",
+                  [{"k": "bundles", "tens": 48, "ones": 0}, BAR_T(480, 4)])),
+    gd(intro="In this box we convert liters to milliliters.", steps=["1 L = 1,000 mL.", "4 L = 4 × 1,000 mL.", "Write 4,000."],
+       point="Each liter is 1,000 milliliters, so 4 liters is 4 groups of 1,000.", ell="Frame: “4 liters is ___ milliliters.”", tier2="Conversion table: 1, 2, 3, 4 L.",
+       watch="Writing 400. Response: “1 liter is 1,000 milliliters.”", tools=[{"k": "convert", "pair": "l-ml", "rows": [1, 2, 3, 4]}],
+       support=_S(["Pour 1 L of water into a jug marked 1,000 mL.", "Do it 4 times: 4,000 mL."], ["Draw 4 jugs of 1,000 mL."], "“4 liters is 4 thousand milliliters.”",
+                  [{"k": "convert", "pair": "l-ml", "rows": [1, 2, 3, 4]}, {"k": "jug", "value": 1000, "max": 1000, "step": 100}])),
+    gd(intro="In this box we solve x + 15 = 40.", steps=["What adds to 15 to make 40?", "Undo + 15: 40 − 15 = 25.", "Check: 25 + 15 = 40."],
+       point="Subtraction undoes addition, so x = 40 − 15.", ell="Frame: “x is ___ because ___ + 15 = 40.”", tier2="Bar model: 40 split into x and 15.",
+       watch="Writing 55 (40 + 15). Response: “Check: is 55 + 15 equal to 40?”", tools=[{"k": "barmodel", "mode": "partwhole", "whole": 40, "parts": ["?", 15], "answer": 25}],
+       support=_S(["Put 40 cubes in a cup. Take out 15.", "25 are left: that is x."], ["Bar of 40: parts x and 15."], "“The parts make the whole: x + 15 = 40.”",
+                  [{"k": "barmodel", "mode": "partwhole", "whole": 40, "parts": ["?", 15], "answer": 25}, {"k": "numberline", "from": 0, "to": 40, "step": 5, "jumps": [[25, 40, "+ 15"]]}])),
+    gd(intro="In this box we count the vertices of a cube.", steps=["Count the 4 vertices on the top face.", "Count the 4 on the bottom face.", "4 + 4 = 8."],
+       point="A vertex is a corner point where edges meet; a cube has 4 on top and 4 on the bottom.", ell="Frame: “A cube has ___ vertices.”", tier2="A real cube: put a sticker on each vertex.",
+       watch="Writing 6 (faces) or 12 (edges). Response: “Vertices are the corner points.”", tools=[{"k": "shapes3d", "shape": "cube", "show": ["vertices"]}],
+       support=_S(["Hold a cube. Put a small sticker on each corner point.", "Count the stickers: 8."], ["Draw a cube. Dot each vertex."], "“Vertices are where the edges meet.”",
+                  [{"k": "shapes3d", "shape": "cube", "show": ["vertices"]}])),
+]
+
+# the renderer reads each warm-up box guide from L["warm4"][i]["guide"]
+for w, g in zip(L["warm4"], L["warm4_guides"]): w["guide"] = g

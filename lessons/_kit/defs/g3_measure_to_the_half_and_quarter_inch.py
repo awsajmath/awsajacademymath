@@ -23,7 +23,7 @@ L = dict(
     student_intro="In this lesson we will measure with a ruler to the nearest half inch and quarter inch.",
     warm4=[
         dict(q=f'<p class="big">63 ÷ 7 = {SBOX}</p>', a="9", slide="63 ÷ 7 = ___", strand="Division", when="fluency", calc=True),
-        dict(q=f'Find the total.{money_svg([5, 1], [50], grade="Grade 3")}<p class="big">QR {SBOX}</p>', a="QR 6.50", slide="A QR 5 note, a QR 1 note and a QR 0.50 coin. Find the total.",
+        dict(q=f'Find the total.{money_svg([5, 1], [50])}<p class="big">QR {SBOX} and {SBOX} dh</p>', a="QR 6 and 50 dh", slide="A QR 5 note, a QR 1 note and a 50 dh coin. Find the total.",
              strand="Money", when="last month"),
         dict(q=f'School starts at 7:30. Break is 2 hours later. Write the time of the break.<p class="big">{SBOX}</p>', a="9:30",
              slide="School starts at 7:30. Break is 2 hours later. What time is the break?", strand="Time", when="last week"),
@@ -75,8 +75,8 @@ L = dict(
              work=FR(f'pencil: {BOX} in&nbsp; crayon: {BOX} in') + FR(f'{BOX} inches longer'), a="4 1/2 in and 2 1/2 in. The pencil is 2 inches longer.", multistep=True),
     ],
     exit=[
-        dict(prompt="Measure the pencil to the nearest half inch.", svg=R(3.5, quarter=False, u=96), work="", a="3 1/2 inches"),
-        dict(prompt="Measure the crayon to the nearest quarter inch.", svg=R(2.75, kind="bar", fill=C1), work="", a="2 3/4 inches"),
+        dict(prompt="Measure the pencil to the nearest half inch.", svg=R(5.5, quarter=False, u=72), work=IN, a="5 1/2 inches"),
+        dict(prompt="Measure the crayon to the nearest quarter inch.", svg=R(1.75, kind="bar", fill=C1), work=IN, a="1 3/4 inches"),
     ],
 )
 L["warm"] = [dict(low=L["warm4"][0], high=L["warm4"][2]), dict(low=L["warm4"][1], high=L["warm4"][3])]
@@ -89,7 +89,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> each inch has 4 equal parts: quarters. The middle mark is 2 quarters, which is 1 half. Write lengths as mixed numbers: 2 1/4 inches.</div>
 <h4>Key model</h4><p>An inch ruler: long lines for inches, middle lines for halves, short lines for quarters. Real rulers and objects.</p>
 <h4>Avoid</h4><p>Eighths. Line plots (next lesson).</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>4 boxes, 4 minutes: 1 and 2 first, then 3 and 4. 63 ÷ 7 (fluency), money in QR (last month), time (last week), area (last term).</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>4 boxes, 4 minutes: 1 and 2 first, then 3 and 4. 63 ÷ 7 (fluency), money in QR and dh (last month), time (last week), area (last term).</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>4 quarters make 1 whole.</li><li>3/4 shaded.</li><li>The pencil is 3 inches.</li></ul>
 <div class="dnm"><b>Gate:</b> if measuring whole inches from 0 is not secure, measure real objects in whole inches first (EE.3.MD.4).</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>inch (in)</b> = a unit of length</li><li><b>half inch</b> = halfway between 2 inch marks</li><li><b>quarter inch</b> = 1 of 4 equal parts of an inch</li></ul>
@@ -102,7 +102,7 @@ L["guide"] = {
 <h4>If stuck</h4><p>Half inches only. Fold a 1 inch paper strip into halves, then quarters.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Real inch rulers and pencils on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: half inches, then quarter inches from 0. Leave the ★★★ problems (not starting at 0, compare) until reading is secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>3 1/2 inches. Shows: reads a half inch.</li><li>2 3/4 inches. Shows: reads quarters.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>5 1/2 inches. Shows: reads a half inch.</li><li>1 3/4 inches. Shows: reads quarters.</li></ul>
 <h4>Show call</h4><p>“Tiny says the crayon is 2 3/4 inches. Amal says 2 1/2.” Put a real ruler under it: who is right?</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“The ___ is ___ inches long.” “It is between ___ and ___ inches.”</p><h4>Support</h4><p>Inch rulers, a 1 inch paper strip to fold, pencils and crayons to measure.</p>""",
@@ -169,8 +169,74 @@ for p, g in zip(L["youdo"], [
         tier2="Lay both on one ruler and count the gap.", watch="Writing 7 (adds). Response: “How much LONGER: the gap.”", reveals="Uses measurement data."),
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [
-    _gd(intro="We measure to the half inch.", steps=["Last inch mark: 3.", "Halfway: 3 1/2."], tools=[RU(3.5)], point="The pencil ends halfway between 3 and 4.", ell="Read the task aloud once.",
-        tier2="No prompting.", watch="Writing 4. Note who rounds up.", reveals="Reads a half inch."),
-    _gd(intro="We measure to the quarter inch.", steps=["Last inch mark: 2.", "3 quarters: 2 3/4."], tools=[RU(2.75)], point="The crayon ends 3 quarters past 2.", ell="Read the task aloud once.",
-        tier2="No prompting.", watch="Writing 3 3/4. Note it for tomorrow.", reveals="Reads quarters."),
+    _gd(intro="We measure to the half inch.", steps=["Last inch mark: 5.", "Halfway: 5 1/2."], tools=[RU(5.5)], point="The pencil ends halfway between 5 and 6.", ell="Read the task aloud once.",
+        tier2="No prompting.", watch="Writing 6. Note who rounds up.", reveals="Reads a half inch."),
+    _gd(intro="We measure to the quarter inch.", steps=["Last inch mark: 1.", "3 quarters: 1 3/4."], tools=[RU(1.75)], point="The crayon ends 3 quarters past 1.", ell="Read the task aloud once.",
+        tier2="No prompting.", watch="Writing 2 3/4. Note it for tomorrow.", reveals="Reads quarters."),
 ]): p["guide"] = g
+
+# Visual / concrete support card for every problem (27 Nov): appended to each problem's note.
+S = lambda concrete, visual, say, ideas, tools: dict(concrete=concrete, visual=visual, say=say, ideas=ideas, tools=tools)
+_FR = {0.25: "1 quarter", 0.5: "1 half", 0.75: "3 quarters"}
+def MEAS(v, obj="pencil", half=False):
+    w, f = int(v), round(v - int(v), 2)
+    q = "1 half" if half else _FR[f]
+    return S([f"Put a real {obj} on an inch ruler with its end on 0.", f"Find the last inch mark before the other end: {w}.",
+              f"Fold a 1 inch paper strip into {'2' if half else '4'} equal parts. Lay it after {w}: the {obj} covers {q}."],
+             ["Draw the ruler.", f"Color each {'half' if half else 'quarter'} space after {w}.", "Count the colored spaces."],
+             f"“Start at 0. Find the last inch mark. Count the {'halves' if half else 'quarters'} after it.”",
+             "Count the spaces, not the lines.", [RU(v), NLQ(0, w + 1, v)])
+_SUP = {
+    "prereq": [
+        S(["Fold a paper square in half, then in half again.", "Open it: count the parts: 4."], ["Draw a bar.", "Split it into 4 equal parts.", "Count them."], "“4 quarters make 1 whole.”", "Cut a paper strip into 4 equal parts.",
+          [{"k": "fractionbar", "den": 4, "shaded": 4, "bars": 1, "labelParts": True}]),
+        S(["Use 4 fraction tiles of 1 quarter.", "Put 3 on the bar."], ["Draw a bar with 4 equal parts.", "Shade 3."], "“3 of 4 equal parts are shaded: 3 quarters.”", "Count the parts first, then the shaded parts.",
+          [{"k": "fractionbar", "den": 4, "shaded": 3, "bars": 1}]),
+        S(["Put a real pencil on a ruler at 0.", "Read the mark at the end: 3."], ["Draw jumps of 1 inch from 0 to 3.", "Count the jumps: 3."], "“Count the inch spaces from 0.”", "Use 1 inch cubes in a line.", [RU(3)]),
+    ],
+    "ido": [MEAS(3.5, half=True), MEAS(2.25), MEAS(4.75, "crayon")],
+    "wedo": [MEAS(1.5, half=True), MEAS(3.25),
+             S(["Put a real pencil from 1 to 4 on a ruler.", "Slide it so its end is on 0.", "Read the other end: 3."], ["Draw jumps of 1 inch from 1 to 4.", "Count the jumps: 3."],
+               "“Length is the inches from the start to the end.”", "Ask: “Where does it start?”", [RU(3, start=1)]),
+             S(["Put a finger on the arrow on a real ruler.", "Find the inch mark before it: 2.", "Count the quarter spaces: 3."], ["Draw the inch from 2 to 3.", "Split it into 4 parts. Shade 3."],
+               "“2 and 3 quarters: 2 3/4.”", "Is it closer to 2 or 3?", [NLQ(0, 4, 2.75)])],
+    "youdo": [MEAS(4.5, half=True), MEAS(2.5),
+              S(["Put a finger on the arrow on a real ruler.", "Find the inch mark before it: 1.", "It is halfway: 1 1/2."], ["Draw the inch from 1 to 2.", "Split it into 2 parts. Shade 1."], "“1 and 1 half.”", "Fold a paper inch in half.", [NLQ(0, 3, 1.5)]),
+              MEAS(3.75, "crayon"), MEAS(5.25),
+              S(["Put a finger on the arrow.", "Find the inch mark before it: 3.", "Count the quarter spaces: 1."], ["Draw the inch from 3 to 4.", "Split it into 4 parts. Shade 1."], "“3 and 1 quarter.”", "Count spaces with a pencil tip.", [NLQ(0, 4, 3.25)]),
+              S(["Put a crayon from 1 to 3 1/2 on a real ruler.", "Slide it so its end is on 0.", "Read the other end: 2 1/2."], ["Draw jumps from 1: 1 inch, 1 inch, 1 half.", "Add them: 2 1/2."],
+                "“Count from where it starts.”", "Ask: “Where does it start? Where does it end?”", [RU(2.5, start=1)]),
+              S(["Lay the pencil and the crayon side by side with both ends at 0.", "Measure the gap between their other ends: 2 inches."], ["Draw both bars on one ruler.", "Shade the gap.", "Count the inches in the gap."],
+                "“How much longer: the gap between the ends.”", "Measure both first.", [RU(4.5), RU(2.5)])],
+    "exit": [S(["Use a real ruler."], ["Draw the halves after 5."], "“Start at 0. Count the halves.”", "Exit ticket: support only after the student tries alone.", [RU(5.5)]),
+             S(["Use a real ruler."], ["Draw the quarters after 1."], "“Start at 0. Count the quarters.”", "Exit ticket: support only after the student tries alone.", [RU(1.75)])],
+}
+for _sec, _ss in _SUP.items():
+    assert len(_ss) == len(L[_sec]), _sec
+    for _p, _s in zip(L[_sec], _ss):
+        _p["guide"] = _p["guide"] + _gd(support=_s)
+
+# Warm-up teacher wording, tools and support for each of the 4 boxes (27 Nov).
+L["warm4_guides"] = [
+    _gd(intro="In this box we divide by 7.", steps=["Read 63 ÷ 7.", "Think: 7 × what = 63?", "7 × 9 = 63. Write 9."],
+        point="÷ undoes ×: 7 × 9 = 63, so 63 ÷ 7 = 9.", ell="Frame: “63 ÷ 7 = ___.”", tier2="Give a multiplication chart.",
+        watch="Writing 56 or 70. Response: “7 times what makes 63?”", tools=[{"k": "multchart", "col": 7}, {"k": "barmodel", "mode": "share", "total": 63, "groups": 7, "each": "?", "answer": 9}],
+        support=S(["Take 63 counters.", "Share them into 7 cups.", "Count 1 cup: 9."], ["Draw a bar of 63 with 7 equal parts.", "Count in 7s to 63: 9 jumps."], "“Think 7 × what.”", "Use 7 × 10 = 70, then 1 seven less.",
+                  [{"k": "barmodel", "mode": "share", "total": 63, "groups": 7, "each": "?", "answer": 9}])),
+    _gd(intro="In this box we find the total money.", steps=["QR 5 + QR 1 = QR 6.", "Add the 50 dh coin.", "Write QR 6 and 50 dh."],
+        point="Count the notes first, then the coins.", ell="Frame: “The total is QR ___ and ___ dh.”", tier2="Give play notes and coins.",
+        watch="Writing QR 56 or QR 7. Response: “50 dh is not a whole riyal. Write the dh.”", tools=[{"k": "money", "notes": [5, 1], "coins": [50], "total": True}],
+        support=S(["Put a QR 5 note, a QR 1 note and a 50 dh coin on the table.", "Count the notes: QR 6.", "Add the coin: QR 6 and 50 dh."], ["Draw the notes and the coin.", "Count on: QR 5, QR 6, then 50 dh."],
+                  "“Notes first, then coins.”", "QR 1 is 100 dh, so 50 dh is half a riyal.", [{"k": "money", "notes": [5, 1], "coins": [50], "total": True}])),
+    _gd(intro="In this box we find a time 2 hours later.", steps=["Start at 7:30.", "1 hour later: 8:30.", "2 hours later: 9:30."],
+        point="Hours later: the hour goes up; the minutes stay the same.", ell="Frame: “The break is at ___.”", tier2="Give a geared clock.",
+        watch="Writing 7:32. Response: “2 hours, not 2 minutes.”", tools=[{"k": "clock", "time": "7:30", "to": "9:30"}],
+        support=S(["Set a geared clock to 7:30.", "Turn the minute hand all the way round 2 times."], ["Draw a time line: 7:30, 8:30, 9:30."], "“Each turn of the long hand is 1 hour.”", "Count the hours on fingers.",
+                  [{"k": "clock", "time": "7:30", "to": "9:30"}])),
+    _gd(intro="In this box we find the area.", steps=["Count the rows: 3.", "Count the squares in a row: 8.", "3 × 8 = 24 square units."],
+        point="Area is the number of unit squares that cover the shape: 3 rows of 8.", ell="Frame: “The area is ___ square units.”", tier2="Give square tiles.",
+        watch="Writing 22 (perimeter). Response: “Count the squares inside.”", tools=[{"k": "areatiles", "cols": 8, "rows": 3}],
+        support=S(["Cover the rectangle with 3 rows of 8 square tiles.", "Count in 8s: 8, 16, 24."], ["Draw the 3 rows.", "Write 8 next to each row. Add."], "“Area counts the squares inside.”", "Count 1 row, then multiply.",
+                  [{"k": "areatiles", "cols": 8, "rows": 3}])),
+]
+for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g

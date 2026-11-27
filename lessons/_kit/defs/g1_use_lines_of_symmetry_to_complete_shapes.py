@@ -12,7 +12,7 @@ from defs._yb15 import track, poly
 from defs._g1_shapes import (pic, pics, paper, RED, INK, SQUARE, PENT, HEX, RECT, HOUSE, RIGHT_TRI, ISO, DIAMOND, TRAP, PARA, KITE)
 
 TF = choices(["True", "False"])
-GT = lambda: {"k": "grid"}
+GT = lambda: {"k": "grid", "cols": 6, "rows": 6}
 
 
 def half(pts, cols=6, rows=6, fill="blue", cell=32):
@@ -48,7 +48,7 @@ L = dict(
     warm4=[
         W(big("7 + 6 ="), "13", "7 + 6 = ___", "Add facts", "fluency", calc=True),
         W(f'Count the sides.{vis(poly(6, r=50))}{fr(BOX + " sides")}', "6 sides", "Count the sides of the shape.", "Shape", "last week"),
-        W(big("56 − 20 ="), "36", "56 − 20 = ___", "Subtract 10s", "last month", calc=True),
+        W(big("50 − 20 ="), "30", "50 − 20 = ___", "Subtract 10s", "last month", calc=True),
         W(f'Count in 2s.{vis(track(["2", "4", "6", ""], w=74, h=60, fs=28))}', "8", "Count in 2s: 2, 4, 6, ___", "Count", "last term"),
     ],
     prereq=[
@@ -73,7 +73,7 @@ L = dict(
     ],
     wedo=[
         dict(prompt="Complete the shape. Count the squares.", wide=True, svg=half([(1, 1), (3, 1), (3, 5), (2, 5), (2, 3), (1, 3)], fill="green"), work="",
-             a="the mirror: vertices at 4 and 5 squares; an upside-down L on each side",
+             a="the mirror on the right: vertices 1 and 2 squares right of the line; a T shape",
              notes="Partners: A counts the squares to each vertex, B marks the vertex on the other side. Join with a ruler."),
         dict(prompt="Tiny completed the shape. Is Tiny right?", wide=True,
              svg=full([(3, 1), (1, 5), (3, 5)], [(5, 1), (3, 5), (5, 5)], fill="pink"), work=choices(["Yes", "No"]),
@@ -167,7 +167,7 @@ finish(L, {
           "Frame: “Tiny is not right because ___.”", "Mirror on the line.", "Agreeing with Tiny. Response: “Fold it. Does it land on top?”", tools=[GT()]),
         N("In this problem we circle the shapes that have a line of symmetry.", "A shape has a line of symmetry when it folds onto itself: the rectangle, house and hexagon do.",
           ["Fold each in your mind.", "Do the halves match?", "Circle B, C, E."], "Frame: “___ has a line of symmetry.”", "Cut-out shapes to fold.",
-          "Circling the parallelogram. Response: “Fold it. Do the slants match?”", tools=[{"k": "patternblocks"}]),
+          "Circling the parallelogram. Response: “Fold it. Do the slants match?”", tools=[{"k": "shapes2d", "shapes": ["right triangle", "rectangle", "pentagon", "parallelogram", "hexagon"], "show": ["symmetry"]}]),
         N("In this problem we draw a line of symmetry on each shape.", "The line goes straight down the middle, so both halves match.", ["Find the middle.", "Draw a vertical line with a ruler.", "Fold to check."],
           "Frame: “The line is in the middle.”", "Fold paper shapes.", "A line off the middle. Response: “Are both sides the same?”", tools=[GT()]),
     ],
@@ -184,7 +184,7 @@ finish(L, {
           reveals="Draws lines of symmetry (test format)."),
         N("In this problem we circle the shapes that have a line of symmetry.", "Square, pentagon and circle fold onto themselves; the parallelogram and right triangle do not.",
           ["1. Fold each in your mind.", "2. Do the halves match?", "3. Circle A, C, E."], "Frame: “___ has a line of symmetry.”", "Cut-out shapes.",
-          "Circling the parallelogram. Response: “Fold it. Do the slants match?”", tell="“More than one is right.”", tools=[{"k": "patternblocks"}], reveals="Identifies symmetric shapes (test format)."),
+          "Circling the parallelogram. Response: “Fold it. Do the slants match?”", tell="“More than one is right.”", tools=[{"k": "shapes2d", "shapes": ["square", "parallelogram", "pentagon", "right triangle", "circle"], "show": ["symmetry"]}], reveals="Identifies symmetric shapes (test format)."),
         N("In this problem we complete an I shape.", "Count to every vertex, including the inside corners.", ["1. Count to each vertex.", "2. Mark each on the other side.", "3. Join in order."],
           "Frame: “I count ___ squares.”", "Mirror.", "Missing the inside corners. Response: “Count all the vertices.”", tell="“Count every corner.”", tools=[GT()]),
         N("In this problem we complete an arrow.", "The arrow tip is on the line; the other vertices are 2 and 1 squares from the line.", ["1. Count to each vertex.", "2. Mark each on the other side.", "3. Join."],
@@ -201,3 +201,77 @@ finish(L, {
           "Ruler allowed.", "A line off the middle. Note it.", tools=[GT()], reveals="Draws lines of symmetry."),
     ],
 })
+
+
+# ---------- 26 Nov additions (qw2 part05): support cards, warm4_guides, tools pre-loaded ----------
+from lessons import _gd as _gd26
+
+
+def _s(c, v, say, tools, ideas=None):
+    d = dict(concrete=c, visual=v, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _add(sec, sups):
+    assert len(sups) == len(L[sec]), (sec, len(sups), len(L[sec]))
+    for p, s in zip(L[sec], sups): p["guide"] = p.get("guide", "") + _gd26(support=s)
+
+
+GEO = {"k": "geoboard"}
+
+
+def _comp(name, counts, extra=None):
+    return _s([f"Make the half {name} on a geoboard with a band, a ruler on the line as the mirror.", "Stand a small mirror on the line and look in it.",
+               f"Stretch a second band to match what you see: each peg {counts} from the line."],
+              ["On squared paper, put a finger on a vertex. Count squares to the red line.", "Count the same squares on the other side. Mark a dot.", "Mark every vertex, then join the dots with a ruler."],
+              "“Each vertex has a partner the same number of squares from the line. That is why the halves match.”", [GT(), GEO] + (extra or []),
+              "Fold the paper on the line and hold it to the window to check.")
+
+
+def _which(names):
+    return _s(["Cut out the shapes on paper.", "Fold each one in half, up and down.", "Do the halves land on top? Then it has a line of symmetry."], ["Draw a dashed line down the middle of each shape.", "Do both sides look the same?"],
+              "“A line of symmetry folds a shape onto itself.”", [{"k": "shapes2d", "shapes": names, "show": ["symmetry"]}, {"k": "patternblocks"}])
+
+
+def _draw(names):
+    return _s(["Fold a paper copy of each shape so the halves match.", "Open it: the fold is the line of symmetry.", "Draw on the fold with a ruler."], ["Find the middle of the top and the bottom. Join them with a ruler."],
+              "“The line goes where the fold makes both halves match.”", [{"k": "shapes2d", "shapes": names, "show": ["symmetry"]}])
+
+
+_add("prereq", [
+    _s(["Hold a pencil straight up and down, like the edge of the door.", "Lay it on the picture: same way? Yes."], ["Draw a vertical line and a flat line. Point to the up and down one."], "“Vertical means straight up and down.”", [GT()]),
+    _s(["Fold a paper triangle on the line.", "The halves land on top of each other."], ["Look in a mirror on the line: you see the whole triangle."], "“Both halves match, so the line is a line of symmetry.”", [{"k": "shapes2d", "shape": "isosceles triangle", "show": ["symmetry"]}]),
+    _s(["Put a cube on each square from the line to the dot.", "Count the cubes: 3."], ["Touch each square from the line and count: 1, 2, 3."], "“We count squares, not lines.”", [GT()]),
+])
+_add("ido", [_comp("rectangle", "2 squares"), _comp("triangle", "2 squares")])
+_add("wedo", [_comp("L shape", "1 or 2 squares"),
+              _s(["Make Tiny's 2 halves with pattern blocks.", "Stand a mirror on the line: the reflection leans the other way.", "Tiny copied the half: No."], ["Fold the picture on the line: the halves do not match."], "“A reflection is a mirror picture, not a copy.”", [GT(), {"k": "patternblocks"}]),
+              _which(["right triangle", "rectangle", "pentagon", "parallelogram", "hexagon"]), _draw(["circle", "trapezoid", "rhombus"])])
+_add("youdo", [_comp("rectangle", "2 squares"), _comp("triangle", "1 square"), _comp("trapezoid", "1 and 2 squares"), _draw(["rectangle", "hexagon", "kite", "isosceles triangle"]),
+               _which(["square", "parallelogram", "pentagon", "right triangle", "circle"]), _comp("I shape", "1 or 2 squares"), _comp("arrow", "2 and 1 squares"),
+               _s(["Put a dot 2 squares from the line.", "Stand a mirror on the line: the mirror dot is 2 squares away too."], ["Draw the dot and its partner. Count both: 2 and 2."], "“A mirror keeps the same distance on both sides. True.”", [GT()])])
+_add("exit", [_comp("house shape", "2 squares"), _draw(["trapezoid", "rectangle"])])
+
+L["warm4_guides"] = [
+    _gd26(intro="In this box we add 7 and 6.", steps=["7 needs 3 to make 10.", "6 is 3 and 3.", "10 + 3 = 13."], point="Make 10 first: 7 + 3 = 10, then 3 more is 13.",
+          ell="Frame: “7 and 6 make ___.”", tier2="2 ten frames.", watch="Writing 12. Response: “6 is 3 and 3. 10 and 3?”",
+          tools=[{"k": "tenframe", "count": 10, "frames": 2, "count2": 3}],
+          support=_s(["Put 7 counters on a ten frame.", "Add 6: 3 fill it, 3 go on the next frame.", "10 and 3: 13."], ["Draw a number line 6 to 14.", "Jump +3 to 10, then +3."], "“Fill the ten first.”",
+                     [{"k": "tenframe", "count": 7}, {"k": "numberline", "from": 6, "to": 14, "jumps": [[7, 10, "+3"], [10, 13, "+3"]]}])),
+    _gd26(intro="In this box we count the sides.", steps=["Put a finger on one side.", "Count each side once: 6.", "Write 6."], point="A hexagon has 6 straight sides.",
+          ell="Frame: “It has ___ sides.”", tier2="Tick each side as you count.", watch="Counting a side twice (7). Response: “Mark where you start.”",
+          tools=[{"k": "shapes2d", "shape": "hexagon", "show": ["sides"]}],
+          support=_s(["Take a hexagon pattern block.", "Run a finger along each side and count: 6."], ["Tick each side of the drawing as you count."], "“Each straight edge is a side. 6 sides.”", [{"k": "shapes2d", "shape": "hexagon", "show": ["sides"]}, {"k": "patternblocks", "pieces": ["hexagon"]}])),
+    _gd26(intro="In this box we take 20 from 50.", steps=["50 is 5 tens. 20 is 2 tens.", "5 tens − 2 tens = 3 tens.", "Write 30."], point="We take away tens like ones: 5 − 2 = 3, so 5 tens − 2 tens = 3 tens.",
+          ell="Frame: “5 tens − 2 tens = ___ tens.”", tier2="Ten rods.", watch="Writing 3. Response: “3 tens. What is that worth?”",
+          tools=[{"k": "bundles", "tens": 5, "ones": 0}],
+          support=_s(["Show 5 ten rods.", "Take away 2 rods.", "Count in tens: 10, 20, 30."], ["Draw a number line in tens. Jump back 10 two times from 50."], "“5 tens take away 2 tens is 3 tens: 30.”",
+                     [{"k": "bundles", "tens": 5, "ones": 0}, {"k": "numberline", "from": 0, "to": 60, "step": 10, "jumps": [[50, 40, "−10"], [40, 30, "−10"]]}])),
+    _gd26(intro="In this box we count in 2s.", steps=["Say 2, 4, 6.", "Add 2 more.", "Write 8."], point="Counting in 2s adds 2 each time.",
+          ell="Frame: “After 6 comes ___.”", tier2="Counters in pairs.", watch="Writing 7. Response: “Jump 2, not 1.”",
+          tools=[{"k": "numberline", "from": 0, "to": 10, "step": 2, "jumps": [[2, 4, "+2"], [4, 6, "+2"], [6, 8, "+2"]]}],
+          support=_s(["Put counters in pairs.", "Count the pairs in 2s: 2, 4, 6, 8."], ["Draw a number line 0 to 10. Jump 2 each time."], "“Each pair is 2 more.”", [{"k": "counters", "n": 8, "rows": 2}])),
+]
+
+for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g

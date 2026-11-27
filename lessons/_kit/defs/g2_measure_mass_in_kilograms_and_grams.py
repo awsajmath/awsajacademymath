@@ -148,12 +148,12 @@ attach(L, {
           "Frame: “1 kg is 1,000 g, so it is heavier.”", "Hold a 1 kg bag and a 900 g packet.", "Circling 900 g (bigger number). Response: “Which unit is heavier?”", tools=[{"k": "compare", "a": 900, "b": 1000}]),
     ],
     "youdo": [
-        N("In this problem we read whole kilograms.", "The arrow points to 2: 2 kg.", ["Find the arrow.", "Read the number.", "Write 2."],
+        N("In this problem we read whole kilograms.", "The numbers on this dial are kilograms, so the arrow on 2 shows 2 kg.", ["Find the arrow.", "Read the number.", "Write 2."],
           "Frame: “The mass is 2 kg.”", "Trace the dial.", "Writing 20. Response: “The numbers are kg.”", tell="“The numbers are kilograms.”", tools=[SC(2, 5)]),
         N("In this problem we read a kg scale.", "7 intervals of 100 g past 1 kg: 1 kg and 700 g.", ["Start at 1 kg.", "Count in 100s to the arrow.", "Write 1 kg 700 g."],
           "Frame: “The mass is 1 kg and 700 g.”", "Count on with a finger.", "Writing 7 kg. Response: “Start at 1 kg.”", tell="“Each interval is 100 g.”", tools=[NL(1000, 2000, 100)]),
         N("In this problem we choose the unit.", "A pencil is very light, so we use grams.", ["Think: light or heavy?", "Light: grams.", "Circle g."],
-          "Frame: “A pencil is light, so I use grams.”", "Hold a pencil and a 1 kg bag.", "Circling kg. Response: “Is 5 kg light?”", tell="“Light things: grams. Heavy things: kilograms.”"),
+          "Frame: “A pencil is light, so I use grams.”", "Hold a pencil and a 1 kg bag.", "Circling kg. Response: “Is 5 kg light?”", tell="“Light things: grams. Heavy things: kilograms.”", tools=[{"k": "scale", "mode": "balance", "left": ["cube"], "right": ["ball"]}, G1000(5)]),
         N("In this problem we read kg and g on a dial.", "The arrow is 4 intervals past 3 kg: 3 kg and 400 g.", ["Find the last kg: 3.", "Count 100, 200, 300, 400.", "Write 3 kg 400 g."],
           "Frame: “The mass is 3 kg and 400 g.”", "Count the small marks with a finger.", "Writing 3 kg 4 g. Response: “Each interval is 100 g.”", tell="“Find the last kg, then count on.”", tools=[SC(3.4)]),
         N("In this problem 1 kg has 5 intervals.", "1,000 g shared into 5 intervals is 200 g each.", ["1 kg = 1,000 g.", "Count the intervals: 5.", "1,000 ÷ 5 = 200."],
@@ -169,8 +169,86 @@ attach(L, {
     ],
     "exit": [
         N("In this problem we read a kg scale.", "1,000 ÷ 10 = 100 g; 5 intervals: 1 kg and 500 g.", ["Find 1 interval.", "Count on."], "Read the question aloud.",
-          "Read aloud; no prompting.", "Writing 5 kg or 1.5 kg. Note it.", reveals="Finds the interval and reads kg and g."),
+          "Read aloud; no prompting.", "Writing 5 kg or 1.5 kg. Note it.", reveals="Finds the interval and reads kg and g.", tools=[NL(1000, 2000, 100), SC(1.5, 2)]),
         N("In this problem we compare masses.", "1 kg = 1,000 g, more than 900 g.", ["Change 1 kg to g.", "Circle."], "Read the question aloud.",
-          "Read aloud.", "Circling 900 g. Note it.", reveals="Uses 1 kg = 1,000 g to compare."),
+          "Read aloud.", "Circling 900 g. Note it.", reveals="Uses 1 kg = 1,000 g to compare.", tools=[{"k": "compare", "a": 900, "b": 1000}, CV]),
     ],
 })
+
+# ---------------------------------------------------------------- 26 Nov: support card on every problem + warm-up guides
+from lessons import _gd as _gd0
+
+
+def _S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _add_support(L, sup):
+    for sec, lst in sup.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, s in zip(L[sec], lst):
+            p["guide"] = p["guide"] + _gd0(support=s)
+
+
+def _kgg(kg, g, step=100):
+    n = g // step
+    return _S([f"Put {kg} kg bags on a kitchen scale.", f"Add {step} g weights one at a time: {', '.join(str(step * i) for i in range(1, n + 1))}.", f"Read: {kg} kg and {g} g."],
+              [f"Draw a line from {kg} kg to {kg + 1} kg in {1000 // step} equal jumps of {step} g.", f"Count on {n} jumps from {kg} kg.", f"{kg} kg {g} g."],
+              f"“Start at {kg} kg. Count on in {step}s.”", [{"k": "numberline", "from": kg * 1000, "to": kg * 1000 + 1000, "step": step, "labels": "ends", "marks": [kg * 1000 + g]}, SC(kg + g / 1000, max(kg + 1, 4))])
+
+
+def _whole(v, m):
+    return _S([f"Put {v} bags of 1 kg on a kitchen scale.", f"Watch the pointer move to {v}."], [f"Draw the dial 0 to {m}.", f"Count 1, 2 ... {v} round to the pointer."],
+              "“The numbers on this dial are kilograms.”", [SC(v, m)])
+
+
+_add_support(L, {
+    "prereq": [
+        _S(["Put a 1 kg bag on a balance.", "Add 100 g weights to the other side until it balances: 10.", "Count in 100s: 1,000 g."], ["Draw a bar for 1 kg split into 10 parts.", "Write 100 in each; count to 1,000."],
+           "“1 kg balances 1,000 g.”", [CV, G1000(1000)]),
+        _S(["Lay out 10 hundreds flats: 1,000.", "Share them into 10 piles.", "1 flat in each: 100."], ["Draw a bar of 1,000 split into 10 equal parts.", "Each part is 100."],
+           "“1,000 shared into 10 equal parts is 100 each.”", [{"k": "barmodel", "mode": "share", "total": 1000, "groups": 10, "each": "?", "answer": 100}, NL(0, 1000, 100)]),
+        _S(["Put 3 hundred-gram weights on a scale.", "Watch the pointer go to 300."], ["Draw the dial.", "Count 100, 200, 300 round to the pointer."], "“Each long mark is 100 g.”", [G1000(300)]),
+    ],
+    "ido": [_whole(3, 5),
+            _S(["Take a strip 1 kg long. Fold it into 10 equal parts.", "Put 1,000 g of weights along it: 100 g on each part."], ["Draw the 1 kg to 2 kg line.", "Share 1,000 g into the 10 gaps: 100 each."],
+               "“1,000 g shared into 10 intervals.”", [NL(1000, 2000, 100), CV]),
+            _kgg(2, 100)],
+    "wedo": [_kgg(1, 500), _kgg(1, 300),
+             _S(["Lay a 1 kg to 2 kg strip on the table.", "Put a counter on each mark: 100, 200, 300.", "Put the arrow at the 3rd counter."], ["Draw the line. Write 100, 200, 300 under the first 3 marks.", "Draw the arrow at 300."],
+                "“Start at 1 kg, not at the end.”", [{"k": "numberline", "from": 1000, "to": 2000, "step": 100, "labels": "ends", "marks": [{"at": 1300, "show": "?"}]}]),
+             _S(["Hold a 1 kg bag in one hand and a 900 g packet in the other.", "Put both on a balance: the 1 kg side goes down."], ["Draw a bar of 1,000 g and a bar of 900 g.", "1,000 is longer."],
+                "“1 kg is 1,000 g, so it is heavier than 900 g.”", [{"k": "compare", "a": 900, "b": 1000}, CV])],
+    "youdo": [_whole(2, 5), _kgg(1, 700),
+              _S(["Hold a pencil, then a 1 kg bag.", "The pencil is very light: grams."], ["Draw a pencil and a bag of rice.", "Write g under the light one, kg under the heavy one."], "“Light: grams. Heavy: kilograms.”",
+                 [{"k": "scale", "mode": "balance", "left": ["cube"], "right": ["ball"]}, G1000(5)]),
+              _kgg(3, 400),
+              _S(["Take a 1 kg strip. Fold it into 5 equal parts.", "Share 10 hundred-gram weights onto the 5 parts: 2 each, 200 g."], ["Draw a bar of 1,000 split into 5 parts.", "1,000 ÷ 5 = 200."],
+                 "“Count the gaps: 5. Share 1,000 g into 5.”", [{"k": "barmodel", "mode": "share", "total": 1000, "groups": 5, "each": "?", "answer": 200}, NL(2000, 3000, 200)]),
+              _kgg(2, 600, 200),
+              _S(["Lay a 1 kg to 2 kg strip on the table.", "Put a counter on each mark: 100 ... 800.", "Put the arrow at the 8th counter."], ["Draw the line. Write 100 to 800 under the marks.", "Draw the arrow at 800."],
+                 "“Count from 1 kg.”", [{"k": "numberline", "from": 1000, "to": 2000, "step": 100, "labels": "ends", "marks": [{"at": 1800, "show": "?"}]}]),
+              _S(["Put 3 kg on a 0 to 4 kg scale and 5 kg on a 0 to 10 kg scale.", "Read the numbers: 3 kg and 5 kg.", "5 kg is heavier, though the arrow went less far."],
+                 ["Draw both dials. Write the biggest number on each.", "Write 3 kg and 5 kg under them."], "“Read the numbers, not how far the arrow goes.”", [SC(3, 4), SC(5, 10)])],
+    "exit": [_kgg(1, 500),
+             _S(["Hold a 1 kg bag and a 900 g packet.", "Balance them: 1 kg goes down."], ["Bars of 1,000 g and 900 g."], "“1 kg = 1,000 g.”", [{"k": "compare", "a": 900, "b": 1000}, CV])],
+})
+
+L["warm4_guides"] = [
+    _gd0(intro="Box 1: we multiply 5 by 4.", steps=["5 × 4 is 4 groups of 5.", "Count in 5s: 5, 10, 15, 20."], point="4 equal groups of 5: counting in 5s 4 times gives 20.", ell="Frame: “4 groups of 5 is ___.”",
+         tier2="Use 4 hands.", watch="Writing 9. Response: “× means groups.”", tools=[{"k": "equalgroups", "groups": 4, "each": 5, "total": 20}],
+         support=_S(["Make 4 towers of 5 cubes.", "Count in 5s: 20."], ["Draw 4 rings of 5 dots."], "“4 fives is 20.”", [{"k": "equalgroups", "groups": 4, "each": 5, "total": 20}])),
+    _gd0(intro="Box 2: we tell the time.", steps=["The hour hand is just past 6.", "The minute hand is on 3: 15 minutes.", "6:15."], point="The minute hand moves 5 minutes from one number to the next, so 3 numbers is 15 minutes.",
+         ell="Frame: “It is ___ p.m.”", tier2="Count in 5s round a real clock.", watch="Writing 3:30 (reads the hands the wrong way). Response: “The short hand is the hour.”",
+         tools=[{"k": "clock", "time": "6:15"}],
+         support=_S(["Set a geared clock to 6:00.", "Turn the minute hand to 3: 5, 10, 15."], ["Draw a clock. Write 5, 10, 15 by 1, 2, 3."], "“Short hand: hour. Long hand: minutes in 5s.”", [{"k": "clock", "time": "6:15"}])),
+    _gd0(intro="Box 3: we subtract 47 from 81.", steps=["81 − 40 = 41.", "41 − 7 = 34."], point="Take away the tens, then the ones; 1 one is not enough for 7, so cross the ten.", ell="Frame: “81 − 47 = ___.”",
+         tier2="Use base 10.", watch="Writing 46 (7 − 1). Response: “1 one: is there enough to take 7?”", tools=[{"k": "column", "op": "-", "a": 81, "b": 47}],
+         support=_S(["Make 81 with 8 rods and 1 cube.", "Take away 4 rods: 41.", "Swap a rod for 10 cubes; take away 7: 34."], ["Number line 30 to 90: back 40 from 81 to 41, back 7 to 34."],
+                    "“Not enough ones: exchange a ten.”", [{"k": "numberline", "from": 30, "to": 90, "step": 5, "labels": "all", "jumps": [[81, 41, "−40"], [41, 34, "−7"]]}])),
+    _gd0(intro="Box 4: we count in 100s.", steps=["600, 700, 800.", "100 more: 900."], point="Each number is 1 hundred more, so only the hundreds digit goes up.", ell="Frame: “After 800 comes ___.”",
+         tier2="Use hundreds flats.", watch="Writing 801. Response: “Count in hundreds.”", tools=[NL(0, 1000, 100)],
+         support=_S(["Lay out 6 flats. Add 1 flat at a time: 700, 800, 900."], ["Number line 0 to 1,000 in 100s: jump from 800."], "“1 more hundred each time.”", [NL(0, 1000, 100)])),
+]

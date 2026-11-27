@@ -13,7 +13,11 @@ FL = lambda dens, marks=None: tools_fl(dens, 1, marks)
 
 def order3(fr, D, asc=True):
     """three fractions: the change line (to D) and the order row."""
-    lines = [xeq([t, "=", (None, D)], fs=34) for t in fr if t[1] != D]
+    given = []
+    for t in fr:
+        given += [t, ","]
+    lines = [xeq(given[:-1], fs=40, write=False, gap=16)]          # the 3 fractions to order (qw6: 3/8, 5/9, 7/9 were not shown)
+    lines += [xeq([t, "=", (None, D)], fs=34) for t in fr if t[1] != D]
     lines.append(order_row(3, "<" if asc else ">", fs=36, asc=asc))
     return W(col(*lines, gap=8))
 
@@ -205,3 +209,91 @@ finish(L, {
               reveals="States the same-denominator rule."),
     ],
 })
+
+
+# ---------- 26 Nov additions (qw6): support card on every problem, warm-up guides with tools ----------
+from lessons import _gd
+
+
+def _sup(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return _gd(support=d)
+
+
+def _cards(kind, cards):
+    assert len(cards) == len(L[kind]), (kind, len(cards), len(L[kind]))
+    for p, c in zip(L[kind], cards):
+        p["guide"] = p.get("guide", "") + c
+
+
+def _fbar(D, k):
+    return {"k": "fractionbar", "den": D, "shaded": k, "bars": 1}
+
+
+def SC(a, b, D):
+    """support card: compare a and b with denominator D."""
+    x, y = a[0] * D // a[1], b[0] * D // b[1]
+    w = "less than" if x < y else ("greater than" if x > y else "equal to")
+    chg = [t for t in (a, b) if t[1] != D]
+    m = " and ".join(f"{t[0]}/{t[1]} into {D} parts (each part cut into {D // t[1]})" for t in chg)
+    return _sup([f"Take fraction strips: {a[0]}/{a[1]} and {b[0]}/{b[1]}, one under the other.", f"Cut (or swap for) {m}.",
+                 f"Count the parts: {x} and {y}.", f"{x}/{D} is {w} {y}/{D}."],
+                [f"Draw 2 bars of the same length, both cut into {D}.", f"Shade {x} and {y}. The longer shading is the greater fraction."],
+                f"“Same size parts first. Then {x} parts and {y} parts: which is more?”",
+                [FL(sorted({a[1], b[1], D}) if D <= 12 else sorted({a[1], b[1]}), [f"{a[0]}/{a[1]}", f"{b[0]}/{b[1]}"]), _fbar(D, x), _fbar(D, y)])
+
+
+def SO(fr, D):
+    """support card: order fractions with denominator D."""
+    cv = [(t, t[0] * D // t[1]) for t in fr]
+    order = [t for t, _ in sorted(cv, key=lambda z: z[1])]
+    return _sup([f"Make each fraction with fraction strips cut into {D}: " + ", ".join(f"{t[0]}/{t[1]} = {n}/{D}" for t, n in cv) + ".",
+                 "Line the strips up at the left.", "Order them from shortest to longest: " + ", ".join(f"{t[0]}/{t[1]}" for t in order) + "."],
+                [f"Number line 0 to 1 in {D}ths.", "Mark each fraction. The one on the left is the smallest."],
+                "“When the parts are the same size, the fewest parts is the smallest.”",
+                [FL(sorted({t[1] for t in fr} | ({D} if D <= 12 else set())), [f"{t[0]}/{t[1]}" for t in fr]),
+                 {"k": "numberline", "from": 0, "to": 1, "den": D, "marks": [f"{t[0]}/{t[1]}" for t in fr]}])
+
+
+_cards("prereq", [
+    _sup(["Take a 2/5 strip.", "Cut each fifth into 4 equal parts.", "Count: 8 parts out of 20."], ["Bar in 5 parts, 2 shaded. Draw lines to make 20 parts: 8 shaded."],
+         "“4 times as many parts, and 4 times as many shaded. The same amount.”", [_fbar(5, 2), _fbar(20, 8)]),
+    _sup(["Build towers of 4 cubes and towers of 6 cubes.", "Stand them side by side and add towers.", "First same height: 12."],
+         ["Number line 0 to 24: jumps of 4 above, jumps of 6 below. They meet first at 12."], "“A common multiple is in both lists.”",
+         [{"k": "numberline", "from": 0, "to": 24, "step": 1, "labels": [0, 4, 6, 8, 12, 16, 18, 20, 24], "marks": [12]}, {"k": "multchart", "col": 4}]),
+    _sup(["Take 2 strips cut into 8.", "Shade 3 and 5.", "5 parts is more."], ["Two bars of 8: 3 shaded and 5 shaded."], "“Same size parts. 3 parts is less than 5 parts.”",
+         [FL([8], ["3/8", "5/8"]), _fbar(8, 3), _fbar(8, 5)]),
+])
+_cards("ido", [SC((2, 3), (11, 18), 18), SC((2, 3), (3, 4), 12), SO([(1, 2), (3, 8), (3, 4)], 8)])
+_cards("wedo", [SC((3, 5), (7, 10), 10), SC((5, 6), (7, 12), 12), SC((2, 3), (4, 5), 15), SC((7, 12), (2, 3), 12)])
+_cards("youdo", [SC((1, 2), (3, 8), 8), SC((2, 5), (3, 10), 10), SC((3, 4), (7, 8), 8), SC((5, 6), (2, 3), 6), SC((3, 4), (5, 6), 12),
+                 SO([(2, 3), (5, 9), (7, 9)], 9), SC((5, 6), (4, 5), 30), SO([(3, 4), (5, 8), (7, 12)], 24)])
+_cards("exit", [SC((3, 5), (2, 3), 15),
+                _sup(["Take 2 strips cut into 5.", "Shade 3 and 2.", "The same size parts: 3 parts is more."], ["Two bars of 5: 3 shaded and 2 shaded."],
+                     "“Same denominator, same size parts. More parts is greater.”", [FL([5], ["2/5", "3/5"])])])
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we use a times fact.", steps=["7 × 12 is 7 × 10 and 7 × 2.", "70 + 14 = 84."], point="12 groups of 7 split into 10 groups and 2 groups.",
+        ell="Frame: “7 times 12 is ___.”", tier2="Multiplication chart: row 7, column 12.", watch="Writing 74 or 72.", tools=[{"k": "multchart", "row": 7, "col": 12}],
+        support=dict(concrete=["Make 7 rows of 12 counters.", "Split after 10 columns.", "70 + 14 = 84."], visual=["Array 7 by 12 split into 10 and 2."],
+                     say="“10 sevens and 2 sevens.”", tools=[{"k": "array", "rows": 7, "cols": 12, "split": 10, "showTotal": True}])),
+    _gd(intro="In this box we use parentheses.", steps=["Parentheses first: 12 − 4 = 8.", "Then 8 × 3 = 24."], point="Parentheses group a part we do first: 8 groups of 3.",
+        ell="Frame: “First I ___, then I ___.”", tier2="Circle the parentheses first.", watch="Writing 0 (12 − 12) by doing 4 × 3 first.",
+        tools=[{"k": "expression", "expr": "(12 − 4) × 3"}],
+        support=dict(concrete=["Take 12 cubes. Take 4 away: 8.", "Make 3 groups of 8.", "Count: 24."], visual=["Bar of 12 with 4 crossed out; then 3 bars of 8."],
+                     say="“Parentheses first. Then 3 groups of 8.”", tools=[{"k": "equalgroups", "groups": 3, "each": 8, "total": 24}])),
+    _gd(intro="In this box we read coordinates.", steps=["Start at 0.", "Go across to B: 5.", "Go up to B: 1.", "Write (5, 1)."], point="The first number is across, the second is up.",
+        ell="Frame: “Across ___, up ___.”", tier2="Finger walks along the x-axis first.", watch="Writing (1, 5).",
+        tools=[{"k": "coordgrid", "xmax": 6, "ymax": 5, "points": [[5, 1, "B"]]}],
+        support=dict(concrete=["Put a counter at 0 on a floor grid.", "Walk 5 squares across, then 1 up.", "That is B: (5, 1)."], visual=["Draw an arrow across, then up."],
+                     say="“Along the corridor, then up the stairs.”", tools=[{"k": "coordgrid", "xmax": 6, "ymax": 5, "points": [[5, 1, "B"]], "plot": True}])),
+    _gd(intro="In this box we round to the nearest tenth.", steps=["4.67 is between 4.6 and 4.7.", "Look at the hundredths: 7.", "7 is 5 or more: 4.7."],
+        point="4.67 is 3 hundredths from 4.7 and 7 hundredths from 4.6, so it is closer to 4.7.", ell="Frame: “4.67 is closer to ___.”",
+        tier2="Number line from 4.6 to 4.7 in hundredths.", watch="Choosing 5.0.",
+        tools=[{"k": "numberline", "from": 4.6, "to": 4.7, "step": 0.01, "decimals": 2, "marks": [4.67]}],
+        support=dict(concrete=["Shade 4.67 on decimal grids: 4 wholes and 67 hundredths.", "67 is closer to 70 than to 60.", "So 4.7."],
+                     visual=["Number line 4.6 to 4.7. Mark 4.67. Count steps to each end."], say="“Which tenth is closer?”",
+                     tools=[{"k": "numberline", "from": 4.6, "to": 4.7, "step": 0.01, "decimals": 2, "marks": [4.67]}, {"k": "decimalgrid", "shaded": 67}])),
+]
+for w, g in zip(L["warm4"], L["warm4_guides"]): w["guide"] = g

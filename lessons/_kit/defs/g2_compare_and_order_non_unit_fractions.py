@@ -41,7 +41,7 @@ L = dict(
              notes="Partner A counts the shaded parts in each bar; partner B writes the sign. Both say: '5/9 is less than 7/9 because 5 parts is less than 7 parts.'"),
         dict(prompt="Shade the bars. Write &lt; or &gt;.", svg=pair((2, 3), (2, 5), write=True), work="", a="2/3 > 2/5",
              notes="ASK: 'Same numerator. Which parts are bigger, thirds or fifths?' (Thirds.) Shade 2 of each. 'The 2/3 bar is longer.'"),
-        dict(prompt="Dexter says 5/8 is greater than 5/6 because 8 is greater than 6. True or false?", svg=bars([(5, 8), (5, 6)], unit=300, h=48, big=True), work=TF,
+        dict(prompt="Dexter says 5/8 is greater than 5/6 because 8 is greater than 6. Circle True or False.", svg=bars([(5, 8), (5, 6)], unit=280, h=40), work=TF,
              a="False. Eighths are smaller parts, so 5/8 < 5/6.",
              notes="Fold two equal strips: one into 8, one into 6. SAY: 'More parts, so each part is smaller.' The 5/6 bar is longer."),
         dict(prompt="Order from smallest to greatest.", svg=ordr([(3, 10), (7, 10), (1, 10), (9, 10)]), work="", a="1/10, 3/10, 7/10, 9/10",
@@ -55,12 +55,12 @@ L = dict(
         dict(stars=2, prompt="Same numerator. Write &lt; or &gt;.", svg=vstack(cmpc((2, 9), (2, 5), fs=46), cmpc((4, 7), (4, 12), fs=46), gap=16), work="", a="2/9 < 2/5 and 4/7 > 4/12"),
         dict(stars=2, prompt="Circle all the fractions that are greater than 3/8.", svg="", work=choices(["5/8", "1/8", "7/8", "2/8"]), a="5/8 and 7/8"),
         dict(stars=3, prompt="Order from smallest to greatest.", svg=ordr([(2, 3), (2, 9), (2, 5), (2, 7)]), work="", a="2/9, 2/7, 2/5, 2/3"),
-        dict(stars=3, prompt="Which is greater, 5/6 or 5/9? Explain why.", svg=bars([(5, 6), (5, 9)], unit=300, h=46, big=True),
+        dict(stars=3, prompt="Find which is greater: 5/6 or 5/9. Explain why.", svg=bars([(5, 6), (5, 9)], unit=300, h=46, big=True),
              work=fr("{B} is greater because") + lines(1), a="5/6: sixths are bigger parts than ninths."),
     ],
     exit=[
         dict(wide=True, prompt="Write &lt;, &gt; or =.", svg=vstack(cmpc((6, 8), (3, 8), fs=44), cmpc((4, 9), (4, 9), fs=44), gap=14), work="", a="6/8 > 3/8 and 4/9 = 4/9"),
-        dict(wide=True, prompt="Which is greater, 3/5 or 3/7?", svg="", work=fr("{B} is greater because") + lines(1), a="3/5: fifths are bigger parts than sevenths"),
+        dict(wide=True, prompt="Find which is greater: 3/5 or 3/7. Explain why.", svg="", work=fr("{B} is greater because") + lines(1), a="3/5: fifths are bigger parts than sevenths"),
     ],
 )
 
@@ -157,10 +157,10 @@ for p, g in zip(L["wedo"], [
 ]): p["guide"] = g
 
 for p, g in zip(L["youdo"], [
-    _gd(intro="In this problem we compare 4 sixths and 1 sixth.", tools=[FBT(6, 4)], point="Same denominator: more parts is greater.",
+    _gd(intro="In this problem we compare 4 sixths and 1 sixth.", tools=[FBT(6, 4), FBT(6, 1)], point="Same denominator: more parts is greater.",
         steps="1. Both are sixths. 2. 4 parts is more than 1 part. 3. Write &gt;.", tell="“Same denominator: look at the numerators.”",
         ell="Frame: “4/6 is greater than 1/6.”", tier2="Count the shaded parts.", watch="Writing &lt;. Response: “Which bar has more shaded?”"),
-    _gd(intro="In this problem we compare 2 fifths and 4 fifths.", tools=[FBT(5, 2)], point="Same denominator: fewer parts is smaller.",
+    _gd(intro="In this problem we compare 2 fifths and 4 fifths.", tools=[FBT(5, 2), FBT(5, 4)], point="Same denominator: fewer parts is smaller.",
         steps="1. Both are fifths. 2. 2 parts is less than 4 parts. 3. Write &lt;.", tell="“The open side faces the greater fraction.”",
         ell="Frame: “2/5 is less than 4/5.”", tier2="Count the shaded parts.", watch="Writing &gt;. Response: “Which is greater?”"),
     _gd(intro="In this problem we write &lt;, &gt; or =.", tools=[CMPT("5/7", "2/7"), CMPT("3/8", "3/8")], point="The same fraction on both sides is equal: =.",
@@ -196,3 +196,83 @@ for p, g in zip(L["exit"], [
         watch="Choosing 3/7. Note who for tomorrow.", reveals="Uses the same-numerator rule."),
 ]): p["guide"] = g
 finish(L)
+
+# ---------- 26 Nov: visual / concrete support card on every problem; warm-up guides (def-only) ----------
+from lessons import _gd as _G26  # noqa: E402
+
+
+def _S(c, v, s, t):
+    return _G26(support=dict(concrete=c, visual=v, say=s, tools=t))
+
+
+def _add_support(L, cards):
+    for k, lst in cards.items():
+        assert len(lst) == len(L[k]), (L["id"], k, len(lst), len(L[k]))
+        for p, c in zip(L[k], lst):
+            p["guide"] = p.get("guide", "") + c
+
+
+SAME_D = lambda a, b, d: _S([f"Fold 2 paper strips of the same length into {d} equal parts.", f"Shade {a} parts on one, {b} parts on the other.", "Lay them together: which is longer?"],
+                            [f"Draw 2 bars of the same length, each in {d} parts.", f"Shade {a} and {b}.", "The longer shading is the greater fraction."],
+                            "“Same size parts, so more parts is more.”", [FBT(d, a), FBT(d, b), CMPT(f"{a}/{d}", f"{b}/{d}")])
+SAME_N = lambda n, d1, d2: _S([f"Fold one strip into {d1} parts, one into {d2} parts.", f"Shade {n} parts on each.", "Lay them together: which is longer?"],
+                              [f"Draw 2 bars of the same length: {d1} parts and {d2} parts.", f"Shade {n} of each.", "Fewer parts in the whole make bigger parts."],
+                              "“Same number of parts. Which parts are bigger?”", [FLT(d1, d2), CMPT(f"{n}/{d1}", f"{n}/{d2}")])
+_add_support(L, {
+    "prereq": [
+        _S(["Fold a strip into 7 equal parts.", "Color 3 parts.", "Count all parts: 7. Count colored: 3."], ["Draw a bar in 7 parts.", "Shade 3.", "Write 3 over 7."],
+           "“3 of 7 equal parts are shaded.”", [FBT(7, 3)]),
+        _S(["Fold a strip into 8 parts. Shade 5.", "Put a 5 card on top, an 8 card below."], ["Draw the bar: 5 of 8 shaded.", "Point: 5 shaded parts is the numerator."],
+           "“The numerator tells how many parts we have.”", [FBT(8, 5)]),
+        SAME_N(1, 4, 6),
+    ],
+    "ido": [SAME_D(4, 2, 7), SAME_N(3, 8, 5)],
+    "wedo": [
+        SAME_D(5, 7, 9), SAME_N(2, 3, 5), SAME_N(5, 8, 6),
+        _S(["Fold 4 strips into 10 parts each.", "Shade 3, 7, 1 and 9 parts.", "Line them up from shortest to longest."],
+           ["Draw a 0 to 1 number line in tenths.", "Mark 1/10, 3/10, 7/10, 9/10.", "Read them left to right."], "“All tenths: order the numerators.”",
+           [{"k": "numberline", "from": 0, "to": 1, "den": 10, "labels": "all", "marks": [0.1, 0.3, 0.7, 0.9]}]),
+    ],
+    "youdo": [
+        SAME_D(4, 1, 6), SAME_D(2, 4, 5),
+        _S(["Fold strips in 7: shade 5 and 2. Compare.", "Fold 2 strips in 8: shade 3 on each. They match: =."], ["Draw 2 bars for each pair.", "Same length shaded: write =."],
+           "“The same fraction is equal.”", [CMPT("5/7", "2/7"), CMPT("3/8", "3/8"), FBT(8, 3)]),
+        SAME_N(3, 4, 8),
+        _S(["Fold strips into 9 and 5. Shade 2 of each.", "Fold strips into 7 and 12. Shade 4 of each."], ["Draw same-length bars for each pair.", "Shade. The longer shading wins."],
+           "“Same numerator: bigger parts make the greater fraction.”", [FLT(5, 9), FLT(7, 12)]),
+        _S(["Fold a strip into 8 parts. Shade 3.", "Shade each card's parts on its own strip.", "Keep the strips longer than the 3/8 strip."],
+           ["Draw a bar in 8 parts. Mark 3.", "Greater: more than 3 shaded parts."], "“Greater than 3/8 means more than 3 eighths.”",
+           [FBT(8, 3), {"k": "numberline", "from": 0, "to": 1, "den": 8, "labels": "all", "marks": [0.375]}]),
+        _S(["Fold 4 strips: in 3, 9, 5 and 7 parts.", "Shade 2 parts on each.", "Line them up: shortest first."], ["Draw 4 bars of the same length.", "Shade 2 parts of each.", "Order by the length shaded."],
+           "“Same numerator: the smallest parts make the smallest fraction.”", [FLT(3, 5, 7, 9)]),
+        SAME_N(5, 6, 9),
+    ],
+    "exit": [
+        _S(["Fold 2 strips in 8: shade 6 and 3.", "Fold 2 strips in 9: shade 4 and 4."], ["Draw same-length bars.", "Compare the shading."], "“Same denominator: compare the numerators.”",
+           [CMPT("6/8", "3/8"), CMPT("4/9", "4/9")]),
+        SAME_N(3, 5, 7),
+    ],
+})
+
+_B10 = lambda n: {"k": "pvchart", "cols": ["H", "T", "O"], "digits": n}
+L["warm4_guides"] = [
+    _G26(intro="In this box we add 8 and 5.", steps=["Start at 8.", "Add 2 to make 10.", "Add 3 more: 13."], point="Make 10 first: 5 is 2 and 3, so 8 + 2 = 10 and 10 + 3 = 13.",
+         ell="Frame: “8 and 5 make 13.”", tier2="2 ten frames: 8 counters and 5 counters.", watch="Writing 12. Response: “Count on from 8: 9, 10, 11, 12, 13.”",
+         tools=[{"k": "tenframe", "count": 8, "count2": 5}],
+         support=dict(concrete=["Put 8 counters in a ten frame.", "Move 2 of the 5 to fill it.", "10 and 3 more: 13."], visual=["Draw a number line.", "Jump 2 from 8 to 10, then 3 to 13."],
+                      say="“Make 10 first.”", tools=[{"k": "numberline", "from": 0, "to": 20, "step": 1, "labels": "all", "jumps": [[8, 10, "+2"], [10, 13, "+3"]]}])),
+    _G26(intro="In this box we count dirham coins.", steps=["Start with the biggest: 25, 50.", "Add 10: 60.", "Add 1: 61."], point="Count on from the biggest coin so we count fewer steps.",
+         ell="Frame: “There are ___ dirhams.”", tier2="Real or paper coins to touch.", watch="Counting 4 coins as 4 dirhams. Response: “Read each coin.”",
+         tools=[{"k": "coins", "coins": [25, 25, 10, 1]}],
+         support=dict(concrete=["Lay out 25 dh, 25 dh, 10 dh, 1 dh.", "Touch each coin and count on: 25, 50, 60, 61."], visual=["Draw a number line.", "Jump 25, 25, 10, 1."],
+                      say="“Count on from the biggest coin.”", tools=[{"k": "numberline", "from": 0, "to": 70, "step": 5, "labels": "all", "jumps": [[0, 25, "+25"], [25, 50, "+25"], [50, 60, "+10"], [60, 61, "+1"]]}])),
+    _G26(intro="In this box we find what the 4 is worth.", steps=["Find the place of the 4: tens.", "4 tens = 40.", "Circle 40."], point="A digit's value depends on its place: the 4 is in the tens place, so it is 4 tens.",
+         ell="Frame: “The 4 is in the tens. It is worth 40.”", tier2="Build 347 with base 10.", watch="Circling 4. Response: “Which place is it in?”", tools=[_B10(347)],
+         support=dict(concrete=["Build 347: 3 flats, 4 rods, 7 cubes.", "Point to the 4 rods: 40."], visual=["Draw a place value chart: H, T, O.", "Write 3, 4, 7.", "The 4 under T is 40."],
+                      say="“4 tens is 40.”", tools=[_B10(347)])),
+    _G26(intro="In this box we subtract 17 from 52.", steps=["Take away 10: 42.", "Take away 2: 40.", "Take away 5: 35."], point="Taking 17 in parts (10, 2, 5) keeps each jump easy; stopping at 40 avoids an exchange.",
+         ell="Frame: “52 take away 17 is ___.”", tier2="Base 10 for 52: exchange 1 ten for 10 ones.", watch="Writing 45 (7 − 2). Response: “Take 7 away from 2? Exchange a ten.”",
+         tools=[{"k": "numberline", "from": 30, "to": 55, "step": 1, "labels": "all", "jumps": [[52, 42, "−10"], [42, 40, "−2"], [40, 35, "−5"]]}],
+         support=dict(concrete=["Make 52: 5 rods, 2 cubes.", "Swap 1 rod for 10 cubes.", "Take away 1 rod and 7 cubes: 35."], visual=["Draw a number line from 52.", "Jump back 10, 2, then 5."],
+                      say="“Take 17 away in small jumps.”", tools=[_B10(52)])),
+]

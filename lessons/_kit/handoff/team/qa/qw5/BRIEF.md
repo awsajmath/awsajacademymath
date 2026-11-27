@@ -30,3 +30,14 @@ lessons/_kit/handoff/team/QA2.md + QA3.md, with these changes:
   lesson must show audit "problems missing something: 0" and check_layout 0 FAIL.
 - End the log with "## Needs shared fix" and the COUNTS line. Final answer: the COUNTS line, lessons still failing anything
   (with why), Needs shared fix items. Keep it short.
+
+## Restart 27 Nov (supersedes the scratch dir above; adds the 26 Nov work)
+- Scratch output dir: /tmp/claude-0/-home-user-awsajacademymath/e7757724-75de-5c31-8686-8b4fbafffe6e/scratchpad/qa
+- No bNN_log.md entries were saved by the 25 Nov session, so review every lesson in your bNN.tsv fully.
+- Also read lessons/_kit/handoff/team/QA3.md "Added 26 Nov" and do it for every lesson, exactly as described in
+  lessons/_kit/handoff/team/qa/qw6/BRIEF.md section "26 Nov additions (every lesson, every problem)" (items 1 to 5;
+  for G4, practice-level means operations practice that is not today's skill is at most G3 level, e.g. 3-digit + and -,
+  times tables to 10 x 10, 2-digit x 1-digit, simple fractions; today's skill stays G4). Also read lessons/_kit/TOOLS_SPEC.md
+  and lessons/HANDOFF.md "NEW REQUESTS from Tim" items 1, 2, 3, 9, 10.
+- Log the additions per lesson (types support, practice-level, tools, added to the COUNTS line), as in qw6/BRIEF.md.
+- After each lesson:  must still work; audit 0 missing; check_layout 0 FAIL.

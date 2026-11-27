@@ -31,8 +31,8 @@ WARM4 = [
     calc("8 × 4 =", "32", "Multiplication facts", "fluency"),
     Wm(wq("Lunch starts at 11:40. It lasts 30 minutes. When does it end?") + big("{B}"), "12:10", "11:40 plus 30 minutes.",
        "Problems with time", "last week"),
-    calc("QR 5 − QR 1.50 =", "QR 3.50", "Money", "last month"),
-    Wm(wq("Round 4,260 to the nearest 100.") + big("{B}"), "4,300", "Round 4,260 to the nearest 100.", "Rounding", "last term"),
+    Wm(wq("You have QR 5. You spend QR 1 and 50 dh. How much is left?") + big("{B}"), "QR 3 and 50 dh", "QR 5 − QR 1 and 50 dh = ___", "Money", "last month"),
+    Wm(wq("Round 260 to the nearest 100.") + big("{B}"), "300", "Round 260 to the nearest 100.", "Rounding", "last term"),
 ]
 
 L = dict(
@@ -44,7 +44,7 @@ L = dict(
     ccss="",
     wrm="WRM Year 4 · Summer Block 6 · Step 3",
     prereq=[
-        dict(q=wq("Plot (3, 5). Label it P.", g()), a="P at (3, 5)", slide="Plot (3, 5): 3 across, then 5 up."),
+        dict(q=wq("Plot (3, 5). Label it P.", g(xmax=5, ymax=6, cell=48)), a="P at (3, 5)", slide="Plot (3, 5): 3 across, then 5 up."),
         dict(q=wq("Write the coordinates of B.", g([(5, 2, "B")], xmax=6, ymax=5)) + big(PAIR), a="(5, 2)", slide="Write the coordinates of B."),
         dict(q=wq("A triangle has how many vertices?") + choices(["3", "4", "5"]), a="3", slide="How many vertices does a triangle have?"),
     ],
@@ -88,9 +88,9 @@ L = dict(
              a="False. It is a square turned: 4 equal sides and 4 right angles."),
     ],
     exit=[
-        dict(wide=True, prompt="Plot A (2, 1), B (6, 1), C (4, 5). Join them in order. Name the shape.", svg=g(), work=fr("It is a {B}."), a="a triangle (3 vertices)"),
-        dict(wide=True, prompt="(3, 1) and (3, 3) are 2 vertices of a square. Write the other 2.", svg=g([(3, 1, "A"), (3, 3, "B")], cell=34),
-             work=fr(PAIR + " and " + PAIR), a="(1, 1) and (1, 3), or (5, 1) and (5, 3)"),
+        dict(prompt="Plot A (1, 1), B (3, 4), C (6, 1). Join them in order. Name the shape.", svg=g(), work=fr("It is a {B}."), a="a triangle (3 vertices)"),
+        dict(prompt="(2, 3) and (4, 3) are 2 vertices of a square. Write the other 2.", svg=g([(2, 3, "A"), (4, 3, "B")]),
+             work=fr(PAIR) + fr(PAIR), a="(2, 5) and (4, 5), or (2, 1) and (4, 1)"),
     ],
 )
 L["student_intro"] = "In this lesson we will plot vertices on a grid, join them and name the shape."
@@ -118,7 +118,7 @@ L["guide"] = guide(
     stuck="Mark all the vertices with crosses first; give a ruler and join 2 at a time. Tell them the shape name first.",
     indep="Rulers on every table. Check every student's first ★ problem within 2 minutes. Read each problem aloud.",
     skip="Protect: plot, join in order, name. Leave the 2-ways and turned-square items until it is secure.",
-    exits=["A triangle.", "(1, 1) and (1, 3), or (5, 1) and (5, 3)."],
+    exits=["A triangle.", "(2, 5) and (4, 5), or (2, 1) and (4, 1)."],
     show="Show (3, 3) (7, 3) (3, 5) (7, 5). “Plot and join in order. What shape? How do you know?”",
     stems="“I plot each vertex, then join them in order.” “It has ___ vertices, so it is a ___.” “There is more than one answer.”",
     support="Grid paper, rulers, colored pencils, the coordinate grid tool.",
@@ -130,7 +130,7 @@ L["learn_guide"] = gd(intro="In this part we learn 3 words: vertex, plot, join."
                       tier2="Plot with stickers first, then join with a ruler.",
                       watch="Students who say “vertexes”. Response: “One vertex, two vertices.”")
 
-attach(L, {
+_NOTES = {
     "prereq": [
         N("In this problem we plot a point.", "Across 3, then up 5: a cross on the grid point.", ["Go across: 3.", "Go up: 5.", "Draw a cross. Label P."],
           "Frame: “Across 3, up 5.”", "Slide a finger along, then up.", "Plotting (5, 3). Response: “Across first.”", tools=GM([(3, 5, "P")], plot=True)),
@@ -195,7 +195,95 @@ attach(L, {
     "exit": [
         N("In this problem we draw and name.", "3 vertices: a triangle.", ["Plot, join, count."], "Read the question aloud.", "Read aloud; no prompting.",
           "Joining out of order. Note it.", reveals="Plots, joins and names by vertices."),
-        N("In this problem we find 2 vertices.", "(1, 1) and (1, 3), or (5, 1) and (5, 3).", ["Use equal sides."], "Read the question aloud.", "Read aloud.",
+        N("In this problem we find 2 vertices.", "AB is 2 squares long: (2, 5) and (4, 5), or (2, 1) and (4, 1).", ["Use equal sides."], "Read the question aloud.", "Read aloud.",
           "Wrong length side. Note it.", reveals="Uses properties to find vertices."),
     ],
-})
+}
+
+# Tools for the problems that had none, and the Visual / concrete support card for every problem (27 Nov).
+_NOTES["wedo"][1]["tools"] = GM([(1, 1), (5, 1), (4, 4), (2, 3)]) + [{"k": "shapes2d", "shape": "quadrilateral", "show": ["vertices"]}]
+_NOTES["wedo"][3]["tools"] = GM([(1, 1, "1"), (4, 4, "2"), (4, 1, "3"), (1, 4, "4")]) + [{"k": "shapes2d", "shape": "square", "show": ["sides", "vertices"]}]
+_NOTES["youdo"][2]["tools"] = GM([(1, 1), (5, 1), (6, 3), (3, 5), (0, 3)]) + [{"k": "shapes2d", "shape": "pentagon", "show": ["vertices"]}]
+_NOTES["youdo"][7]["tools"] = GM([(1, 2), (3, 4), (5, 2), (3, 0)]) + [{"k": "shapes2d", "shape": "square", "rotate": 45, "show": ["sides", "angles"]}]
+_NOTES["exit"][0]["tools"] = GM([(1, 1, "A"), (3, 4, "B"), (6, 1, "C")], plot=True)
+_NOTES["exit"][1]["tools"] = GM([(2, 3, "A"), (4, 3, "B")])
+S = lambda concrete, visual, say, ideas, tools: dict(concrete=concrete, visual=visual, say=say, ideas=ideas, tools=tools)
+PLOT = lambda pts, name: S(["Use a floor grid or a geoboard.", "Walk across first, then up, to each point. Put a sticker on it.", "Join the stickers in order with string."],
+                           ["Draw a cross at each point.", "Join them with a ruler.", f"Count the vertices: it is a {name}."],
+                           "“Across first, then up. Plot every vertex, then join them in order.”", "Plot 1 point at a time; check each with a partner.", GM(pts, plot=True))
+_SUP = {
+    "prereq": [
+        S(["Walk on a floor grid: 3 steps across, then 5 steps up.", "Stand on the point."], ["Put a finger on 0.", "Slide 3 across, then 5 up.", "Draw a cross."],
+          "“Across first, then up.”", "Say “along the corridor, up the stairs”.", GM([(3, 5, "P")], plot=True)),
+        S(["Put a counter on B.", "Count the steps across to it: 5. Count the steps up: 2."], ["Trace from 0 along the bottom to under B.", "Trace up to B."],
+          "“Across first, then up: (5, 2).”", "Write the across number first, in the first box.", GM([(5, 2, "B")])),
+        S(["Hold a paper triangle.", "Put a counter on each corner: 3."], ["Draw a triangle.", "Circle each corner and count."], "“A vertex is a corner. A triangle has 3.”", "Tri means 3.",
+          [{"k": "shapes2d", "shape": "triangle", "show": ["vertices"]}]),
+    ],
+    "ido": [
+        PLOT([(1, 1, "A"), (1, 5, "B"), (4, 5, "C"), (4, 1, "D")], "rectangle"),
+        PLOT([(2, 1, "A"), (6, 1, "B"), (4, 5, "C")], "triangle"),
+        S(["On a geoboard, put bands on A, B and C.", "Move a ruler across from A and down from C.", "Put the 4th peg where they meet."], ["Draw a line across from A.", "Draw a line down from C.", "D is where they cross."],
+          "“Opposite sides of a rectangle are equal.”", "Use a paper rectangle: put 3 corners on A, B and C.", GM([(1, 1, "A"), (1, 4, "B"), (5, 4, "C")])),
+    ],
+    "wedo": [
+        PLOT([(2, 1, "A"), (4, 1, "B"), (4, 3, "C"), (2, 3, "D")], "square"),
+        S(["Put a counter on each corner of the shape.", "Count the counters: 4."], ["Circle each vertex.", "Write 1, 2, 3, 4 next to them."], "“4 vertices: a quadrilateral.”", "Quad means 4.",
+          GM([(1, 1), (5, 1), (4, 4), (2, 3)])),
+        S(["Use a paper square with sides of 3 squares.", "Put 3 corners on A, B and C.", "The 4th corner is D."], ["Count the squares from A to B: 3.", "Count 3 up from A.", "D is at (2, 4)."],
+          "“All 4 sides of a square are equal.”", "Count the side AB first.", GM([(2, 1, "A"), (5, 1, "B"), (5, 4, "C")])),
+        S(["Put 4 pegs on a geoboard.", "Join them with a band in Tiny's order: it crosses.", "Join them around the outside: a square."], ["Draw Tiny's shape.", "Draw the shape again going around the outside."],
+          "“Join the vertices in order around the outside.”", "Walk around the 4 points on a floor grid.", GM([(1, 1), (4, 1), (4, 4), (1, 4)])),
+    ],
+    "youdo": [
+        PLOT([(1, 1, "A"), (5, 1, "B"), (5, 3, "C"), (1, 3, "D")], "rectangle"),
+        PLOT([(1, 1, "A"), (5, 1, "B"), (3, 4, "C")], "triangle"),
+        S(["Put a counter on each corner.", "Count: 5."], ["Circle each vertex.", "Number them 1 to 5."], "“5 vertices: a pentagon.”", "Penta means 5.", GM([(1, 1), (5, 1), (6, 3), (3, 5), (0, 3)])),
+        S(["Put a paper rectangle on A, B and C.", "The 4th corner is D."], ["Draw a line across from A.", "Draw a line down from C.", "D is where they cross."],
+          "“D is level with A and under C.”", "Use a ruler along the grid lines.", GM([(2, 2, "A"), (2, 5, "B"), (6, 5, "C")])),
+        S(["Put a finger on 0.", "Slide across to under A, count; then up, count.", "Do the same for B and C."], ["Draw an arrow across, then up, for each vertex."],
+          "“Across first, then up.”", "Do A with a partner first.", GM([(1, 1, "A"), (4, 1, "B"), (1, 4, "C")])),
+        S(["Put a paper square with sides of 2 squares on the 3 points.", "Read the 4th corner."], ["Plot each choice.", "Which one makes 4 equal sides?"], "“All sides of a square are equal.”", "Count the side from (1, 1) to (3, 1): 2.",
+          GM([(1, 1, "A"), (3, 1, "B"), (3, 3, "C")])),
+        S(["Cut a paper square, 2 squares by 2 squares.", "Put one side on A and B.", "Flip it to the left, then to the right."], ["Draw the square on the left.", "Draw it again on the right."],
+          "“There is more than one answer.”", "Ask: “Could it go on the other side?”", GM([(3, 1, "A"), (3, 3, "B")])),
+        S(["Turn a paper square so a corner points down.", "Is it still a square? Check the sides and the corners."], ["Measure each side with a strip of paper.", "Check each corner with a square corner of paper."],
+          "“Turning a shape does not change it.”", "Turn the page so the sides go along the lines.", GM([(1, 2), (3, 4), (5, 2), (3, 0)])),
+    ],
+    "exit": [
+        S(["Use stickers on a grid.", "Join them with a ruler."], ["Draw a cross at each point.", "Count the vertices."], "“Plot, join, count.”", "Exit ticket: support only after the student tries alone.",
+          GM([(1, 1, "A"), (3, 4, "B"), (6, 1, "C")], plot=True)),
+        S(["Put a paper square with sides of 2 squares on A and B.", "Flip it up or down."], ["Count the side AB: 2.", "Go 2 up (or 2 down) from A and B."], "“All sides of a square are equal.”",
+          "Exit ticket: support only after the student tries alone.", GM([(2, 3, "A"), (4, 3, "B")])),
+    ],
+}
+for _sec, _ss in _SUP.items():
+    assert len(_ss) == len(_NOTES[_sec]), _sec
+    for _n, _s in zip(_NOTES[_sec], _ss):
+        _n["support"] = _s
+attach(L, _NOTES)
+
+# Warm-up teacher wording, tools and support for each of the 4 boxes (27 Nov).
+L["warm4_guides"] = [
+    gd(intro="In this box we multiply by 4.", steps=["Read 8 × 4.", "Double 8: 16. Double 16: 32.", "Write 32."],
+       point="× 4 is double, then double again.", ell="Frame: “8 × 4 = ___.”", tier2="Give a multiplication chart, 4s column.",
+       watch="Writing 12 (8 + 4). Response: “8 groups of 4.”", tools=[{"k": "multchart", "hit": [8, 4]}, {"k": "array", "rows": 8, "cols": 4, "showTotal": True}],
+       support=S(["Make 8 rows of 4 counters.", "Count in 4s: 32."], ["Draw 8 rows of 4 dots.", "Count in 4s."], "“8 × 4 is 8 groups of 4.”", "Double 8, then double again.",
+                 [{"k": "array", "rows": 8, "cols": 4, "showTotal": True}])),
+    gd(intro="In this box we find an end time.", steps=["Start at 11:40.", "20 minutes to 12:00.", "10 more minutes: 12:10."],
+       point="Jump to the next o'clock first: 11:40 + 20 minutes = 12:00, then 10 more.", ell="Frame: “Lunch ends at ___.”", tier2="Give a geared clock.",
+       watch="Writing 11:70. Response: “60 minutes make 1 hour.”", tools=[{"k": "clock", "time": "11:40", "to": "12:10"}],
+       support=S(["Set a geared clock to 11:40.", "Turn the minute hand 30 minutes: 12:10."], ["Draw a time line: 11:40, 12:00, 12:10.", "Write +20 and +10."],
+                 "“Jump to 12:00 first.”", "Count in 5s on the clock.", [{"k": "clock", "time": "11:40", "to": "12:10"}])),
+    gd(intro="In this box we find the change.", steps=["Start with QR 5.", "Take away QR 1: QR 4.", "Take away 50 dh: QR 3 and 50 dh."],
+       point="QR 1 is 100 dh, so we can break a riyal into dirhams.", ell="Frame: “QR 5 − QR 1 and 50 dh = ___.”", tier2="Give play notes and coins.",
+       watch="Writing QR 4 and 50 dh. Response: “Take away the QR 1 too.”", tools=[{"k": "money", "notes": [1, 1, 1, 1, 1], "grade": "Grade 3"}],
+       support=S(["Take 5 QR 1 notes.", "Give back QR 1.", "Swap 1 note for 2 coins of 50 dh. Give back 50 dh."], ["Draw 5 notes.", "Cross out 1 note and half of another."],
+                 "“QR 1 is 100 dh.”", "Count up from QR 1 and 50 dh to QR 5.", [{"k": "money", "notes": [1, 1, 1, 1, 1], "grade": "Grade 3"}])),
+    gd(intro="In this box we round to the nearest 100.", steps=["260 is between 200 and 300.", "Look at the tens digit: 6.", "6 is 5 or more: round up.", "Write 300."],
+       point="260 is closer to 300 than to 200.", ell="Frame: “260 rounds to ___.”", tier2="Give a number line 200 to 300.",
+       watch="Writing 200. Response: “Which hundred is 260 closer to?”", tools=[{"k": "numberline", "from": 200, "to": 300, "step": 10, "marks": [260]}],
+       support=S(["Put a counter on 260 on a 200 to 300 number line.", "Count the steps to 200 and to 300."], ["Draw the number line.", "Mark 250 in the middle.", "260 is past the middle."],
+                 "“Past the middle, round up.”", "Round 26 to the nearest 10 first.", [{"k": "numberline", "from": 200, "to": 300, "step": 10, "marks": [250, 260]}])),
+]
+for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g

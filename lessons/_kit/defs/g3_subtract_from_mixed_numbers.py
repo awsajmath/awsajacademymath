@@ -223,7 +223,7 @@ FB = lambda d, sh, bars: {"k": "fractionbar", "den": d, "shaded": sh, "bars": ba
 upgrade(L, warm4=[
     W(big("72 − 35 ="), "37", "72 − 35 = ___", "Add and subtract", "fluency", calc=True),
     W(f'Write the multiplication.{vis(svg.dot_array(4, 5, r=11, gap=30))}{fr(f"4 × 5 = {BOX}")}', "20", "4 rows of 5: 4 × 5 = ___", "Multiply", "last month"),
-    W(f'Write the total.{vis(money_svg([1], [50, 10], grade="Grade 3"))}{fr(f"QR {BOX}")}', "QR 1.60", "A QR 1 note, a 0.50 coin and a 0.10 coin. Total = QR ___",
+    W(f'Write the total.{vis(money_svg([1], [50, 10], grade="Grade 3"))}{fr(f"QR {BOX} and {BOX} dh")}', "QR 1 and 60 dh", "A QR 1 note, a 50 dh coin and a 10 dh coin. Total = QR ___ and ___ dh",
       "Money", "last term"),
     W(f'Write the time.{vis(svg.clock(8, 15, r=70))}{fr(f"{BOX} : {BOX}")}', "8:15", "What time is it? (8:15)", "Time", "last term"),
 ], student_intro="In this lesson we will subtract a whole number or a fraction from a mixed number.",

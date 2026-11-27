@@ -119,7 +119,7 @@ L["learn_guide"] = learn_guide(
     tier2="EE M.EE.4.MD.1 (identify the smaller unit in a larger unit): count the 12 inches on a real ruler before using a table.",
     watch="Adding the fact instead of multiplying. Response: “4 feet: 4 groups of 12.”")
 
-finish(L, {
+NOTES = {
     "prereq": [
         N("We multiply 3 by 12.", "3 groups of 12: split 12 into 10 and 2 to multiply.", ["3 × 10 = 30.", "3 × 2 = 6.", "30 + 6 = 36."], "Frame: “3 times 12 is ___.”",
           "Multiplication chart, column 3.", "Writing 15 (3 + 12). Response: “3 groups of 12.”", tools=[MC(3)], stuck="Gate: give the multiplication chart."),
@@ -182,7 +182,82 @@ finish(L, {
         N("We complete a feet and inches table.", "Each foot is 12 inches, so feet × 12 gives inches.", ["8 × 12 = 96.", "10 × 12 = 120."], "Read the headings aloud once.", "Allow the fact card.",
           "Writing 20 and 22 (adding). Response: “Each foot is 12 inches: multiply by 12.”", reveals="Records equivalents in a two-column table."),
     ],
-})
+}
+
+# ---- 26 Nov additions (qw7): tools pre-loaded, support card on every problem (before finish), warm-up guides below
+FI = lambda rows: {"k": "convert", "pair": "ft-in", "rows": rows}
+YF = lambda rows: {"k": "convert", "pair": "yd-ft", "rows": rows}
+LO = lambda rows: {"k": "convert", "pair": "lb-oz", "rows": rows}
+RUL = {"k": "ruler", "unit": "in", "length": 12, "start": 0, "end": 12, "object": "ribbon"}
+
+
+def _sup(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+NOTES["prereq"][0]["tools"] = [MC(3), CV(3, 12, "")]
+NOTES["prereq"][2]["tools"] = [RUL, FI([1])]
+NOTES["ido"][0]["tools"] = [FI([1, 2, 3, 4]), CV(4, 12, "inches")]
+NOTES["ido"][1]["tools"] = [LO([1, 2]), CV(2, 16, "ounces")]
+NOTES["ido"][2]["tools"] = [YF([1, 2, 5]), CV(5, 3, "feet")]
+NOTES["wedo"][0]["tools"] = [{"k": "scale", "mode": "dial", "value": 5, "max": 16, "step": 2, "minor": 2, "unit": "oz"}]
+NOTES["wedo"][1]["tools"] = [LO([1, 2, 3]), CV(3, 16, "ounces"), {"k": "scale", "mode": "dial", "value": 3, "max": 10, "unit": "lb"}]
+NOTES["wedo"][2]["tools"] = [YF([2, 4, 6]), CV(6, 3, "feet")]
+NOTES["wedo"][3]["tools"] = [FI([1, 2]), {"k": "barmodel", "mode": "compare", "bars": [{"label": "2 feet", "value": 24}, {"label": "20 inches", "value": 20}], "diff": "?", "unit": "inches"}]
+for _i, _t in enumerate([FI([1, 2]), YF([1, 2]), LO([1, 4]), FI([5, 6, 7]), LO([6, 7]), LO([1, 3]), LO([1, 5]), FI([1, 4])]):
+    NOTES["youdo"][_i]["tools"] = [_t] + NOTES["youdo"][_i]["tools"]
+NOTES["exit"][1]["tools"] = [FI([1, 8, 10]), CV(10, 12, "inches")]
+SUP = {
+    "prereq": [
+        _sup(["Make 3 groups of 12 cubes (a ten stick and 2 cubes each).", "Count the tens: 30. Count the ones: 6. 36."], ["Draw 3 bars of 12. Split each into 10 and 2.", "3 × 10 = 30, 3 × 2 = 6."],
+             "“3 groups of 12: 3 tens and 3 twos.”", [CV(3, 12, ""), {"k": "array", "rows": 3, "cols": 12, "split": 10, "showTotal": True}]),
+        _sup(["Make 2 groups of 16 with base 10 (1 ten, 6 ones each).", "Join them: 2 tens, 12 ones. Exchange 10 ones: 32."], ["Bar: 2 parts of 16. 16 + 16 = 32."],
+             "“2 groups of 16 is double 16.”", [CV(2, 16, "")]),
+        _sup(["Hold a 1-foot ruler. Count the inches with a finger: 1 to 12."], ["Draw a ruler from 0 to 12 inches. Label the end 1 foot."],
+             "“1 foot is 12 inches.”", [RUL]),
+    ],
+    "ido": [
+        _sup(["Lay 1 ruler (12 inches) for 1 foot, then 2, 3, 4 rulers end to end.", "Count the inches in 12s: 12, 24, 36, 48."], ["Table: each row adds 12.", "Bar: 4 parts of 12 inches."],
+             "“Each foot is 12 inches. 4 feet is 4 groups of 12.”", [FI([1, 2, 3, 4]), CV(4, 12, "inches")]),
+        _sup(["Put 16 ounce cubes in a bag for 1 pound. Make 2 bags.", "Count: 16, 32."], ["Draw 2 pound bars, each 16 ounces.", "16 + 16 = 32."],
+             "“1 pound is 16 ounces. 2 pounds is 2 groups of 16.”", [LO([1, 2]), CV(2, 16, "ounces")]),
+        _sup(["Lay 3 foot rulers on a yardstick: 1 yard = 3 feet.", "Count feet for 2 yards (6) and 5 yards (15)."], ["Draw 5 yard bars, each cut into 3 feet.", "5 × 3 = 15."],
+             "“Each yard is 3 feet.”", [YF([1, 2, 5]), CV(5, 3, "feet")]),
+    ],
+    "wedo": [
+        _sup(["Hold an apple and a 1-pound bag.", "The apple is lighter than 1 pound, so it is ounces."], ["Draw the dial scale: 1 pound = 16 ounces. Mark 5 ounces.", "5 pounds is 80 ounces: far too heavy."],
+             "“An apple is lighter than 1 pound. We use ounces.”", NOTES["wedo"][0]["tools"]),
+        _sup(["Make 3 bags of 16 ounce cubes.", "Count in 16s: 16, 32, 48."], ["Bar: 3 parts of 16 ounces. 3 × 16 = 48."], "“3 pounds is 3 groups of 16 ounces.”", [LO([1, 2, 3]), CV(3, 16, "ounces")]),
+        _sup(["Lay foot rulers on yardsticks: 3 feet each.", "2 yards: 6 feet. 4 yards: 12 feet. 6 yards: 18 feet."], ["Table: yards × 3. Count in 3s."], "“Each yard is 3 feet.”", [YF([2, 4, 6]), CV(6, 3, "feet")]),
+        _sup(["Lay 2 foot rulers end to end: 24 inches.", "Lay a 20-inch strip beside them. 2 feet is longer."], ["Two bars in inches: 24 and 20.", "24 > 20."],
+             "“Same unit first: 2 feet is 24 inches.”", NOTES["wedo"][3]["tools"]),
+    ],
+    "youdo": [
+        _sup(["Lay 2 foot rulers end to end.", "Count the inches: 12, 24."], ["Bar: 2 parts of 12. 12 + 12 = 24."], "“2 feet is 2 groups of 12 inches.”", [FI([1, 2]), CV(2, 12, "inches")]),
+        _sup(["Lay 3 foot rulers on each of 2 yardsticks.", "Count the rulers: 6."], ["Draw 2 yard bars, each 3 feet. 2 × 3 = 6."], "“Each yard is 3 feet.”", [YF([1, 2]), CV(2, 3, "feet")]),
+        _sup(["Make 4 bags of 16 ounce cubes.", "Count in 16s: 16, 32, 48, 64."], ["Bar: 4 parts of 16. Double 16 = 32, double 32 = 64."], "“4 pounds is 4 groups of 16 ounces.”", [LO([1, 4]), CV(4, 16, "ounces")]),
+        _sup(["Lay 5 foot rulers: 60 inches.", "Add 1 ruler: 72. Add 1 more: 84."], ["Table: feet × 12. Each row adds 12."], "“Each foot adds 12 inches.”", [FI([5, 6, 7]), CV(7, 12, "inches")]),
+        _sup(["Make 6 bags of 16 ounce cubes: 96.", "1 more bag: 112."], ["Bar: 6 parts of 16 = 96. Add 16: 112."], "“Each pound adds 16 ounces.”", [LO([6, 7]), CV(7, 16, "ounces")]),
+        _sup(["Make 3 bags of 16 ounce cubes: 48.", "Put 50 cubes beside them. 48 is fewer."], ["Two bars in ounces: 48 and 50.", "48 < 50."], "“Same unit first: 3 pounds is 48 ounces.”",
+             [LO([1, 3]), {"k": "barmodel", "mode": "compare", "bars": [{"label": "3 pounds", "value": 48}, {"label": "50 ounces", "value": 50}], "diff": "?", "unit": "ounces"}]),
+        _sup(["Make 5 bags of 16 ounce cubes.", "Count in 16s: 16, 32, 48, 64, 80."], ["Bar: 5 parts of 16. 5 × 16 = 80."], "“5 pounds is 5 groups of 16 ounces.”", [LO([1, 5]), CV(5, 16, "ounces")]),
+        _sup(["Lay 4 foot rulers end to end (48 inches) and 6 more inches.", "Count: 48 + 6 = 54."], ["Bar: 12, 12, 12, 12 and 6.", "48 + 6 = 54."],
+             "“Change the feet to inches. Then add the 6 inches.”", [FI([1, 4]), {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [48, 6], "unit": "inches", "answer": 54}]),
+    ],
+    "exit": [
+        _sup(["Hold a 1-pound bag. Hold a laptop (or a big book).", "They feel about the same, times 4."], ["Draw a dial scale to 10 pounds. Mark 4."], "“A laptop is a few pounds.”",
+             [{"k": "scale", "mode": "dial", "value": 4, "max": 10, "unit": "lb"}]),
+        _sup(["Lay 8 foot rulers: count in 12s to 96.", "Add 2 more rulers: 108, 120."], ["Table: feet × 12. 8 × 12 = 96, 10 × 12 = 120."], "“Each foot is 12 inches.”", [FI([1, 8, 10]), CV(10, 12, "inches")]),
+    ],
+}
+for _sec, _lst in NOTES.items():
+    for _i, _n in enumerate(_lst):
+        _n["support"] = SUP[_sec][_i]
+L["warm4"][3] = dict(q=f'Write &lt;, &gt; or =.<div class="vis">{xeq([(3, 5), "o", (4, 5)], fs=40)}</div>', a="3/5 &lt; 4/5", slide="Write <, > or =.",
+                     strand="Fractions", when="earlier grade", calc=False)
+finish(L, NOTES)
 
 # ---------- CCSS test gap (G4 MD test Q2): best estimate, 4 choices across units (branch tgaps) ----------
 from defs._tgaps import exit_swap
@@ -196,3 +271,46 @@ exit_swap(L, dict(wide=True, prompt="Find the best estimate for the mass of a la
         reveals="b). Students who circle a) or c) do not yet have benchmarks for small units.",
         ell="Read the choices aloud. Show a 1-pound bag.", tier2="Read aloud; hold a 1-pound bag and a real laptop.",
         watch="Circling a) 4 ounces. Note it for tomorrow.")))
+
+# ---- qw7: exit 1 repeated exit 2 (both "best estimate for the mass of a laptop") -> a length benchmark item, same format
+L["exit"][0].update(prompt="Circle the best estimate for the height of a classroom door.", work=choices(["a) 7 inches", "b) 7 feet", "c) 7 yards", "d) 7 miles"]), a="b) 7 feet",
+                    guide=_gd(intro="In this problem all 4 choices say 7. Only the unit changes. We picture each unit.",
+                              point="Same number, different units: the unit decides the size. 1 foot is about a ruler; a door is about 7 rulers tall.",
+                              steps=["Picture 7 inches: shorter than a ruler. Too short.", "Picture 7 feet: 7 rulers stacked. About a door.", "7 yards and 7 miles are far too long. Circle b)."],
+                              ell="Read each choice aloud once. Hold up a 1-foot ruler. Frame: “A door is about ___.”", tier2="Allow a ruler to hold up against a door.",
+                              watch="Circling a) 7 inches or c) 7 yards. Note it: benchmarks for each unit.", reveals="Has a sense of 1 foot.",
+                              tools=[RUL, YF([1, 2])],
+                              support=_sup(["Hold a 1-foot ruler against the door. Move it up: about 7 times.", "A yardstick fits about 2 times: 7 yards is too tall."],
+                                           ["Draw a door with 7 ruler marks up its side.", "Label 1 foot, 2 feet ... 7 feet."], "“A door is about 7 rulers tall: 7 feet.”", [RUL, YF([1, 2])])))
+L["exit"][1]["guide"] += _gd(support=_sup(["Hold a 1-pound bag; picture 4 of them: about a laptop.", "4 ounces is a slice or two of bread: too light. 4 tons is 2 cars."],
+                                          ["Draw a dial scale to 10 pounds. Mark 4 pounds."], "“The number is the same. The unit decides the size.”",
+                                          [{"k": "scale", "mode": "dial", "value": 4, "max": 10, "unit": "lb"}]))
+L["guide"]["Exit"] = L["guide"]["Exit"].replace("Best estimate for a laptop: 4 pounds. Shows: a sense of how heavy 1 pound is.", "Best estimate for a door: 7 feet. Shows: a sense of how long 1 foot is.")
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we multiply 9 × 4.", steps=["Find 10 × 4 = 40.", "Take away 1 group of 4.", "40 − 4 = 36."],
+        point="9 × 4 is 9 groups of 4: 10 groups of 4 is 40, and 1 group less is 36.", ell="Frame: “9 groups of 4 is 36.”",
+        tier2="Multiplication chart: column 4, down to row 9.", watch="Writing 32 or 13. Response: “9 groups of 4.”", tools=[{"k": "multchart", "col": 4, "hit": [9, 4]}],
+        support=_sup(["Make 9 rows of 4 counters.", "Count in 4s: 4, 8, ... 36."], ["Draw a 9 by 4 array. Split after 5 rows: 20 + 16."], "“9 fours: 5 fours and 4 fours.”",
+                     [{"k": "array", "rows": 9, "cols": 4, "split": 5, "showTotal": True}])),
+    _gd(intro="In this box we find the missing angle on a straight line.", steps=["A straight line is 180°.", "180 − 130 = 50.", "Write 50°."],
+        point="The two angles fill a straight line, so they add to 180°: 130° + 50° = 180°.", ell="Frame: “The missing angle is 50°.”",
+        tier2="Count on from 130 to 180 in 10s.", watch="Writing 230 or 60. Response: “The two angles make 180°.”",
+        tools=[{"k": "angle", "deg": 180, "split": 130, "hideDeg": True}],
+        support=_sup(["Fold a paper strip into a straight line. Open it to 130° with a protractor.", "Measure the other angle: 50°."], ["Number line 130 to 180 in 10s: 5 jumps of 10 = 50."],
+                     "“A straight line is 180°. The parts add to 180°.”", [{"k": "protractor", "deg": 180, "split": 130, "protractor": True}, {"k": "numberline", "from": 130, "to": 180, "step": 10, "labels": "all", "jumps": [[130, 180, "+50"]]}])),
+    _gd(intro="In this box we round 7,451 to the nearest hundred.", steps=["The hundreds before and after: 7,400 and 7,500.", "The middle is 7,450. 7,451 is past it.", "Write 7,500."],
+        point="7,451 is closer to 7,500 than to 7,400, so it rounds to 7,500.", ell="Frame: “7,451 is closer to 7,500.”",
+        tier2="Number line 7,400 to 7,500.", watch="Writing 7,400 or 7,450. Response: “Which hundred is closer?”",
+        tools=[{"k": "numberline", "from": 7400, "to": 7500, "step": 10, "labels": [7400, 7450, 7500], "marks": [7451]}],
+        support=_sup(["Build 7,451 with place value counters.", "Is it nearer 74 hundreds or 75 hundreds? Look at the tens: 5 tens, 1 one, past halfway."],
+                     ["Number line 7,400 to 7,500. Mark 7,450 (middle) and 7,451."], "“Past the middle, so round up to 7,500.”",
+                     [{"k": "numberline", "from": 7400, "to": 7500, "step": 10, "labels": [7400, 7450, 7500], "marks": [7450, 7451]}, {"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": "7451"}])),
+    _gd(intro="In this box we compare 3/5 and 4/5.", steps=["Both are fifths.", "3 fifths is less than 4 fifths.", "Write <."],
+        point="The parts are the same size (fifths), so the fraction with more parts is greater: 3/5 < 4/5.", ell="Frame: “3/5 is less than 4/5.”",
+        tier2="Two fraction bars in fifths.", watch="Writing >. Response: “Count the shaded fifths.”",
+        tools=[{"k": "fractionlines", "dens": [5], "marks": ["3/5", "4/5"]}, {"k": "compare", "a": "3/5", "b": "4/5"}],
+        support=_sup(["Take 3 fifth strips and 4 fifth strips.", "Line them up: 4 fifths is longer."], ["Draw 2 bars in fifths. Shade 3 and 4."], "“Same size parts. More parts is greater.”",
+                     [{"k": "fractionbar", "den": 5, "shaded": 3}, {"k": "fractionbar", "den": 5, "shaded": 4}])),
+]
+for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g

@@ -8,18 +8,19 @@ Year build yb75."""
 from defs._yb75 import (N, attach, finish_warm, guide, gd, fr, TF, wq, Wm, nc, choices, trk, tfn, lmt, dice, tower_off,
                         stairs, NT_T)
 from defs._yb18 import wshapes, group
+from defs._yb76_k import wcards
 
 TRK = lambda vals, cell=74, **k: trk(vals, cell=cell, h=68, fs=36, **k)
 TRC = lambda vals: trk(vals, cell=62, h=60, fs=32)
 TF10 = lambda n, take=0: nc(tfn(n, cell=58, take=take))
-CUBE_T = lambda n: {"k": "cube", "n": n}
+CUBE_T = lambda n: {"k": "objects", "kind": "cube", "n": n, "color": "green"}
 TFR_T = lambda n: {"k": "tenframe", "count": n}
 
 WARM4 = [
     Wm(wq("Count the apples.", nc(group("apple", 5, s=50, per=5)), "{B}"), "5", "How many apples?", "Counting", "fluency"),
-    Wm(wq("Circle the square.", wshapes("circle", "square", "tri")), "the square (in the middle)", "Circle the square.", "Shape", "last term"),
+    Wm(wq("Circle the square.", wshapes("circle", "square", "tri")), "the square (in the middle)", "Circle the square.", "Shape", "earlier grade"),
     Wm(wq("Find 1 more than 4.", TRK([2, 3, 4, None])), "5", "1 more than 4 is ___.", "1 more", "last week"),
-    Wm(wq("Count back. What comes next?", TRK([6, 5, 4, None])), "3", "6, 5, 4, ___", "Count back", "last week"),
+    Wm(wq("Circle the word for 3.", wcards(["five", "three", "two"], w=120, h=64, fs=32, gap=14)), "three", "Circle the word for 3.", "Number words", "2 weeks ago"),
 ]
 
 L = dict(
@@ -36,7 +37,7 @@ L = dict(
         dict(q=wq("Write the number before 5.", TRC([3, None, 5])), a="4", slide="What comes before 5?"),
     ],
     intro=dict(
-        vocab=[("less", "a smaller amount: 1 less cube"), ("before", "the number just behind: before 7 is 6"),
+        vocab=[("less", "a smaller amount: 1 less cube"), ("before", "1 step back on the track: before 7 is 6"),
                ("count back", "count the other way: 7, 6, 5")],
         svg=tower_off(7),
         rule="Take 1 cube away. Count what is left. 1 less than 7 is 6.",
@@ -81,10 +82,10 @@ L["guide"] = guide(
     dnm="1 less = take 1 away = the number before = count back 1. 1 less is the opposite of 1 more.",
     model="A cube tower with the top cube lifted off (walking down the stairs), then a number track (step back 1), then a ten frame.",
     avoid="The − sign and “take away” recording (later). Numbers over 10.",
-    strands=["counting (fluency)", "shape (last term)", "1 more (last week)", "count back (last week)"],
+    strands=["counting (fluency)", "shape (earlier grade)", "1 more (last week)", "number words (2 weeks ago)"],
     checks=["5, 4, 3, 2.", "1 more than 3 is 4.", "Before 5 is 4."],
     gate="if a child cannot count back from 10 or say the number before on a track, stay there: chant back along the track, pointing.",
-    vocab=[("less", "a smaller amount"), ("before", "the number just behind"), ("count back", "count the other way")],
+    vocab=[("less", "a smaller amount"), ("before", "1 step back on the track"), ("count back", "count the other way")],
     words=["“What does 1 less mean?”", "“How can you show 1 less?”", "“Where is 1 less than ___ on the track?”",
            "“What is the same and what is different about 1 more and 1 less?”"],
     routine="See it (tower), touch it (lift 1 cube off), say it (the stem), write it.",
@@ -102,7 +103,7 @@ L["guide"] = guide(
     stems="“1 less than ___ is ___.” “___ is 1 less than ___.” “1 less is the number before.”",
     support="Cubes, a 0 to 10 number track, ten frames, a dice.",
 )
-finish_warm(L, WARM4, "Touch each apple; trace the square; use a number track for boxes 3 and 4.")
+finish_warm(L, WARM4, "Touch each apple; trace the square; use a number track for box 3; read the 3 words aloud for box 4.")
 L["learn_guide"] = gd(intro="In this part we learn 3 words: less, before and count back.",
                       point="When we take 1 cube away, the tower is 1 cube shorter, so the number is 1 less: 7, then 6. 6 comes just before 7.",
                       ell="Lift 1 cube off and say “1 less”. Students echo: “1 less than 7 is 6.” Point down for “less”.",
@@ -115,7 +116,7 @@ attach(L, {
         N("In this problem we count back.", "5, 4, then 3, then 2.", ["Say 5, 4.", "Write 3."], "Frame: “5, 4, 3, 2.”",
           "Point along a number track.", "Writing 6. Response: “Back is smaller.”", tools=[NT_T(5, 1)]),
         N("In this problem we find 1 more.", "1 more than 3 is the next number: 4.", ["Find 3.", "Step on 1: 4."], "Frame: “1 more than 3 is 4.”",
-          "Add 1 cube to a tower of 3.", "Writing 2. Response: “More is bigger.”", tools=[CUBE_T(4)]),
+          "Add 1 cube to a tower of 3.", "Writing 2. Response: “More is bigger.”", tools=[CUBE_T(3)]),
         N("In this problem we find the number before.", "Before 5 is 1 step back: 4.", ["Find 5.", "Step back 1: 4."], "Frame: “Before 5 is 4.”",
           "Hop a finger back 1 box.", "Writing 6. Response: “Before is 1 step back.”",
           stuck="Gate: if this is not secure, chant back along the track first.", tools=[NT_T(1, 10)]),
@@ -132,7 +133,7 @@ attach(L, {
     ],
     "wedo": [
         N("In this problem we roll a dice.", "5 dots. 1 less than 5 is 4.", ["Count the dots: 5.", "1 less: 4."], "Partners say: “1 less than 5 is 4.”",
-          "Cover 1 dot with a finger and count the rest.", "Writing 6. Response: “Less is smaller.”", tools=[{"k": "dice", "n": 5}]),
+          "Cover 1 dot with a finger and count the rest.", "Writing 6. Response: “Less is smaller.”", tools=[{"k": "dice", "n": 1, "value": 5}]),
         N("In this problem we count stairs.", "6, 5, 4: each tower is 1 less. 1 less than 4 is 3.", ["Count each tower.", "Next: 1 less than 4.", "Write 3."],
           "Frame: “1 less than 4 is 3.”", "Build the stairs with cubes.", "Writing 5. Response: “The stairs go down.”", tools=[CUBE_T(4)]),
         N("In this problem we complete a table.", "The 1 less box is the number before 8: 7.", ["Read the number: 8.", "1 less is before: 7."],
@@ -152,17 +153,100 @@ attach(L, {
         N("In this problem we complete a table.", "1 less than 6 is 5. 1 less than 2 is 1.", ["Read 6: write 5.", "Read 2: write 1."], "Frame: “1 less than ___ is ___.”",
           "Number track.", "Writing 7 and 3. Response: “Look at the heading: 1 less.”", tell="“The 1 less box is the number before.”", tools=[NT_T(0, 10)]),
         N("In this problem we say it the other way.", "3 dots. 2 is 1 less than 3.", ["Count 3 dots.", "1 less: 2."], "Frame: “2 is 1 less than 3.”",
-          "Cover 1 dot.", "Writing 4. Response: “Less means smaller.”", tell="“Same idea, other order.”", tools=[{"k": "dice", "n": 3}]),
+          "Cover 1 dot.", "Writing 4. Response: “Less means smaller.”", tell="“Same idea, other order.”", tools=[{"k": "dice", "n": 1, "value": 3}]),
         N("In this problem we check Tiny.", "1 cube, lift it off: none left, 0. True.", ["Find 1.", "Step back: 0.", "Circle True."], "Frame: “1 less than 1 is 0.”",
-          "Take the last cube off a tower of 1.", "Circling False. Response: “No cubes left is 0.”", tell="“0 means none.”", reveals="Knows 0 is 1 less than 1."),
+          "Take the last cube off a tower of 1.", "Circling False. Response: “No cubes left is 0.”", tell="“0 means none.”", reveals="Knows 0 is 1 less than 1.", tools=[NT_T(0, 2)]),
         N("In this problem we find 1 less again and again.", "10, 9, 8, 7, 6, 5: 1 less each time.", ["Say 10, 9.", "Write 8.", "Say 7, write 6 and 5."],
           "Frame: “1 less than ___ is ___.”", "Cube stairs or fingers.", "Writing 8, 9, 10. Response: “1 less each time: smaller.”",
-          tell="“Say each number aloud.”", reveals="1 less is counting back."),
+          tell="“Say each number aloud.”", reveals="1 less is counting back.", tools=[NT_T(10, 5, hide=[8, 6, 5])]),
     ],
     "exit": [
         N("In this problem we take 1 cube away.", "5.", ["Lift 1 off. Count."], "Read the question aloud.", "Read aloud; no prompting.",
-          "Writing 7. Note it.", reveals="Takes 1 away to find 1 less."),
+          "Writing 7. Note it.", reveals="Takes 1 away to find 1 less.", tools=[CUBE_T(6)]),
         N("In this problem we find 1 less than 9.", "8.", ["The number before 9."], "Read the question aloud.", "Read aloud.",
-          "Writing 10. Note it.", reveals="Finds 1 less with no picture."),
+          "Writing 10. Note it.", reveals="Finds 1 less with no picture.", tools=[NT_T(5, 10)]),
     ],
 })
+
+# ---- 26 Nov: Visual / concrete support card on every problem, warm-up teacher wording and tools (QA qw1)
+from lessons import _gd
+
+
+def S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def add_support(L, cards):
+    for sec, lst in cards.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, s in zip(L[sec], lst):
+            p["guide"] = str(p["guide"]) + _gd(support=s)
+
+
+add_support(L, {
+    "prereq": [
+        S(["Make cube towers of 5, 4, 3, 2 in a row.", "Point to each tower. Say the numbers back."], ["Draw the track 5, 4, ___, 2.", "Hop a finger back 1 box each time."],
+          "“Back means 1 smaller each time: 5, 4, 3, 2.”", [NT_T(5, 1, hide=[3])]),
+        S(["Build a tower of 3 cubes.", "Add 1 cube. Count: 4."], ["Draw 3 dots. Draw 1 more dot.", "Count all the dots: 4."], "“1 more makes the tower 1 taller.”", [CUBE_T(3)]),
+        S(["Make cube towers of 3, 4, 5 in a row.", "Point to 5. Step back 1 tower: 4."], ["Draw the track 3, ___, 5.", "Put a finger on 5. Hop back 1 box."], "“Before 5 is 1 step back: 4.”", [NT_T(1, 5, hide=[4])]),
+    ],
+    "ido": [
+        S(["Build a tower of 7 cubes. Count: 7.", "Lift the top cube off.", "Count what is left: 6."], ["Draw 7 squares in a tower.", "Cross out the top one. Count the rest: 6."],
+          "“The tower is 1 cube shorter, so the number is 1 less: 6.”", [CUBE_T(7), NT_T(0, 10, marker=7)]),
+        S(["Put 9 counters on a ten frame.", "Take 1 counter off.", "Count the rest: 8."], ["Draw 9 dots on a ten frame.", "Cross out 1 dot. Count the rest: 8."],
+          "“9 take 1 away leaves 8. 8 is 1 less than 9.”", [TFR_T(9)]),
+        S(["Make cube towers of 0 to 5 cubes in a row.", "Point to 3. Step back 1 tower: 2."], ["Draw a number track 0 to 5.", "Ring 3. Draw a hop back to 2."],
+          "“1 less is the number before. 1 step back from 3 is 2.”", [NT_T(0, 5, marker=3)]),
+    ],
+    "wedo": [
+        S(["Put 5 counters in a dice pattern.", "Cover 1 counter with your hand.", "Count the rest: 4."], ["Draw the 5 dots.", "Cross out 1 dot. Count: 4."],
+          "“5 dots, 1 gone: 4 dots. 1 less than 5 is 4.”", [{"k": "dice", "n": 1, "value": 5}, TFR_T(5)]),
+        S(["Build towers of 6, 5 and 4 cubes.", "Build the next tower: 1 cube less than 4.", "Count it: 3."], ["Draw 3 steps going down: 6, 5, 4.", "Draw the next step: 3 squares."],
+          "“Each tower is 1 less. The stairs go down by 1.”", [CUBE_T(4), NT_T(10, 0, marker=4)]),
+        S(["Build a tower of 8 cubes.", "Lift 1 off. Count: 7.", "Add 1 back and 1 more: 9."], ["Draw a track 6 to 10.", "Ring 8. Hop back 1 to 7. Hop on 1 to 9."],
+          "“1 less is 1 step back. 1 more is 1 step on.”", [NT_T(6, 10, marker=8, hide=[7])]),
+        S(["Build a tower of 6 cubes.", "Lift 1 off. Count: 5, not 7."], ["Draw a track 5, 6, 7.", "Ring 6. Point back 1: 5. Point on 1: 7."],
+          "“7 is 1 more than 6. 1 less is 5. Tiny is wrong.”", [CUBE_T(6), NT_T(4, 8, marker=6)]),
+    ],
+    "youdo": [
+        S(["Build a tower of 5 cubes.", "Lift 1 cube off.", "Count what is left: 4."], ["Draw 5 squares in a tower.", "Cross out the top one. Count: 4."],
+          "“The tower got shorter, so the number is less: 4.”", [CUBE_T(5)]),
+        S(["Put 4 counters on a ten frame.", "Take 1 off. Count: 3."], ["Draw 4 dots.", "Cross out 1. Count the rest: 3."], "“4 counters, 1 gone: 3 are left.”", [TFR_T(4)]),
+        S(["Make cube towers of 5 to 10 in a row.", "Point to 8. Step back 1 tower: 7."], ["Draw a track 5 to 10.", "Ring 8. Draw a hop back to 7."], "“Back 1 box is 1 less: 7.”", [NT_T(5, 10, marker=8)]),
+        S(["Show 10 fingers.", "Put 1 finger down. Count: 9."], ["Draw 10 dots in a ten frame.", "Cross out 1 dot. Count: 9."], "“1 less than 10 is 9. 11 is 1 more.”", [{"k": "fingers", "n": 10}, TFR_T(10)]),
+        S(["Build a tower of 6. Lift 1 off: 5.", "Build a tower of 2. Lift 1 off: 1."], ["Draw a track 0 to 7.", "Hop back 1 from 6, then 1 from 2."], "“The 1 less box is 1 step back.”", [NT_T(0, 7)]),
+        S(["Put 3 counters in a dice pattern.", "Cover 1. Count the rest: 2."], ["Draw 3 dots. Cross out 1.", "Count: 2."], "“2 is 1 less than 3. Same idea, other order.”", [{"k": "dice", "n": 1, "value": 3}, TFR_T(3)]),
+        S(["Build a tower of 1 cube.", "Lift it off. How many are left? None: 0."], ["Draw a track 0, 1, 2.", "Ring 1. Hop back to 0."], "“No cubes left is 0. 1 less than 1 is 0.”", [CUBE_T(1), NT_T(0, 2, marker=1)]),
+        S(["Build cube stairs 10, 9, 8, 7, 6, 5.", "Lift 1 cube off each time. Say the number."], ["Draw the track 10 to 5.", "Hop back 1 box each time. Write each number."],
+          "“1 less each time is counting back: 10, 9, 8, 7, 6, 5.”", [NT_T(10, 5, hide=[8, 6, 5])]),
+    ],
+    "exit": [
+        S(["Build a tower of 6 cubes.", "Lift 1 off. Count: 5."], ["Draw 6 squares.", "Cross out 1. Count: 5."], "“Take 1 away. Count what is left.”", [CUBE_T(6)]),
+        S(["Show 9 fingers.", "Put 1 down. Count: 8."], ["Draw a track 5 to 10.", "Ring 9. Hop back 1: 8."], "“1 less than 9 is the number before 9: 8.”", [NT_T(5, 10, marker=9), {"k": "fingers", "n": 9}]),
+    ],
+})
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we count apples.", steps=["Touch each apple.", "Say one number for each apple.", "Write the last number: 5."],
+        point="The last number we say tells how many: 5.", ell="Frame: “There are 5 apples.”", tier2="Move a counter onto each apple as you count.",
+        watch="Counting an apple twice. Response: “Touch each apple once.”", tools=[{"k": "objects", "kind": "apple", "n": 5}],
+        support=S(["Put 5 real apples or counters in a line.", "Move each one as you count: 1, 2, 3, 4, 5."], ["Draw 5 dots.", "Tick each dot as you count."],
+                  "“The last number tells how many.”", [{"k": "objects", "kind": "apple", "n": 5}])),
+    _gd(intro="In this box we find the square.", steps=["Look at the 3 shapes.", "Find 4 straight sides, all the same.", "Circle the square."],
+        point="A square has 4 straight sides that are the same length and 4 corners.", ell="Frame: “This is a square. It has 4 sides.”",
+        tier2="Trace each shape with a finger. Count the sides.", watch="Circling the triangle. Response: “Count the sides: 3 or 4?”",
+        tools=[{"k": "shapes2d", "shapes": ["circle", "square", "triangle"], "hideNames": True}],
+        support=S(["Hold a circle, a square and a triangle block.", "Run a finger round each. Count the sides."], ["Draw a square.", "Number its 4 sides."],
+                  "“4 sides, all the same: a square.”", [{"k": "shapes2d", "shapes": ["circle", "square", "triangle"], "show": ["sides"]}])),
+    _gd(intro="In this box we find 1 more than 4.", steps=["Find 4 on the track.", "Step on 1 box.", "Write 5."],
+        point="1 more is the next number: the tower gets 1 cube taller.", ell="Frame: “1 more than 4 is 5.”", tier2="Add 1 cube to a tower of 4. Count.",
+        watch="Writing 3. Response: “More is bigger. Step on, not back.”", tools=[NT_T(2, 5, hide=[5], marker=4)],
+        support=S(["Build a tower of 4 cubes.", "Add 1 cube. Count: 5."], ["Draw 4 dots. Draw 1 more.", "Count all: 5."], "“1 more makes 1 bigger: 5.”", [CUBE_T(4)])),
+    _gd(intro="In this box we read number words.", steps=["Read each word aloud.", "Find the word for 3.", "Circle “three”."],
+        point="A number word says the number in letters: three means 3.", ell="Say each word, point to the number: “three, 3”.", tier2="Show 3 fingers. Match to the word card “three”.",
+        watch="Circling “two”. Response: “two is 2. Which word is 3?”", tools=[{"k": "fingers", "n": 3}],
+        support=S(["Put 3 counters next to word cards five, three, two.", "Read each card. Match 3 counters to “three”."], ["Draw 3 dots under the word “three”."],
+                  "“three is the word for 3.”", [{"k": "fingers", "n": 3}, {"k": "numcards", "from": 1, "to": 5}])),
+]

@@ -27,7 +27,7 @@ CU, PY, SP, CY, CO = ("cube", "yellow"), ("pyramid", "purple"), ("sphere", "red"
 WARM4 = [
     Wm(wq("Count the balls.", group("ball", 7, s=44), "{B}"), "7", "Count the balls.", "Counting", "fluency"),
     Wm(wq("Circle the <b>longer</b> pencil.", lens([("A", 240), ("B", 150)], kind="pencil", fs=34, h=40)), "A", "Which pencil is longer: A or B?", "Length", "last week"),
-    Wm(big("9 + 2 = {B}"), "11", "Count on from 9. 9 + 2 = ___", "Count on", "last month"),
+    Wm(big("7 + 2 = {B}"), "9", "Count on from 7. 7 + 2 = ___", "Count on", "last month"),   # qw7: within 10 (was 9 + 2 = 11)
     Wm(wq("Circle the <b>sphere</b>.", nc(hstack(shape(*CU, s=60), shape(*SP, s=60), shape(*CO, s=60), gap=22, write=False))),
        "the sphere (in the middle)", "Circle the sphere.", "3D shapes", "last term"),
 ]
@@ -103,7 +103,7 @@ L = dict(
     ],
 )
 L["student_intro"] = "In this lesson we will find patterns with shapes. We say the part that repeats and what comes next."
-finish_warm(L, WARM4, "Touch each ball as you count; line up 2 real pencils; count on with fingers from 9; hold a real ball (sphere).")
+finish_warm(L, WARM4, "Touch each ball as you count; line up 2 real pencils; count on with fingers from 7; hold a real ball (sphere).")
 
 # ---------- Guide D (Y1 Aut B3 Step 5), keyed to problem types ----------
 L["guide_src"] = "Guide D · WRM Y1 · Autumn · Block 3 · Step 5 · Patterns with 2-D and 3-D shapes"
@@ -143,7 +143,7 @@ attach(L, {
     "prereq": [
         N("In this problem we find the 3D shape.", "A 3D shape is solid. We can hold it. A 2D shape is flat.",
           ["A is flat: a triangle.", "B is solid: a pyramid.", "Circle B."], "Gesture: flat hand for 2D, cupped hands for 3D.", "Real triangle and pyramid to hold.",
-          "Circling A. Response: “Can you hold it like a ball? Which one is solid?”", tools=[S3("pyramid")],
+          "Circling A. Response: “Can you hold it like a ball? Which one is solid?”", tools=[S3("square pyramid")],
           stuck="Gate: if shape names are not secure, run the TA pre-teach first."),
         N("In this problem we name a 3D shape.", "A cube has 6 square faces.", ["Look at the faces: squares.", "It is a cube.", "Circle cube."],
           "Read the 3 names aloud with the teacher.", "Hold a real cube.", "Circling sphere. Response: “Can it roll? A sphere rolls.”", tools=[S3("cube")]),
@@ -164,7 +164,7 @@ attach(L, {
         N("In this problem 3D shapes make a pattern.", "cube, pyramid, sphere repeats, so after the cube comes a pyramid, then a sphere.",
           ["Say: cube, pyramid, sphere, cube.", "It repeats.", "Next: pyramid, sphere.", "A fits."],
           "Name each 3D shape with the class.", "Real cube, pyramid and sphere in a row.",
-          "Choosing B (cube, pyramid). Response: “What comes right after the cube?”", tools=[PM("ABC"), S3("cube", "pyramid", "sphere")]),
+          "Choosing B (cube, pyramid). Response: “What comes right after the cube?”", tools=[PM("ABC"), S3("cube", "square pyramid", "sphere")]),
     ],
     "wedo": [
         N("In this problem cylinder and cone repeat.", "cylinder, cone repeats: after a cylinder comes a cone.",
@@ -176,7 +176,7 @@ attach(L, {
         N("In this problem we check Tiny's pattern.", "The order changed, so it does not repeat: it is not a pattern.",
           ["Say: cube, pyramid, sphere.", "Then: sphere, pyramid, cube.", "The order changed.", "Tiny is not correct."],
           "Frame: “It is not a pattern because ___.”", "Real shapes; compare the two halves.",
-          "Agreeing with Tiny. Response: “Is the order the same both times?”", tools=[S3("cube", "pyramid", "sphere")]),
+          "Agreeing with Tiny. Response: “Is the order the same both times?”", tools=[S3("cube", "square pyramid", "sphere")]),
         N("In this problem we draw a pattern.", "rectangle, square, triangle is the unit; we draw it 2 times.",
           ["Draw rectangle, square, triangle.", "Draw them again in the same order."], "Partners say each shape as they draw.", "Shape cards to copy.",
           "Changing the order. Response: “Say the pattern. What comes first?”", tools=[PM("ABC"), S2("rectangle", "square", "triangle")]),
@@ -212,10 +212,10 @@ attach(L, {
     "exit": [
         N("In this problem 2 circles and a square repeat.", "circle, circle, square repeats: next are circle, circle.",
           ["Ring circle, circle, square.", "Next: circle, circle.", "Draw them."], "Read it aloud once.", "No prompting.",
-          "Drawing a square. Note it for tomorrow's warm-up.", reveals="Finds the unit and continues it."),
+          "Drawing a square. Note it for tomorrow's warm-up.", reveals="Finds the unit and continues it.", tools=[PM("AAB"), S2("circle", "square")]),
         N("In this problem we name the repeating part.", "square, triangle is the part that repeats.",
           ["Say the shapes.", "square, triangle repeats.", "Circle square, triangle."], "Read both choices aloud once.", "No prompting.",
-          "Circling square, square. Note who does not see the unit.", reveals="Names the repeating part."),
+          "Circling square, square. Note who does not see the unit.", reveals="Names the repeating part.", tools=[PM("AB", blanks=0), S2("square", "triangle")]),
     ],
 })
 # K page cap 4 (Tim, Q5): 2 I Do problems share one row; "draw the next 2" is practised in You Do 1 and the exit.
@@ -224,3 +224,95 @@ done(L)
 
 # R7 (page cap: the last I Do is taught on the slides only)
 L["ido"][-1]["sheet"] = False
+
+
+# ---- 26 Nov (qw7): Visual / concrete support card on every problem, warm-up teacher wording and tools
+from lessons import _gd
+
+
+def S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def add_support(L, cards):
+    for sec, lst in cards.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, s in zip(L[sec], lst):
+            p["guide"] = str(p["guide"]) + _gd(support=s)
+
+
+def NEXT(row, unit, nxt, pat, tools):
+    """copy the row with real shapes, ring the unit, say what comes next."""
+    return S([f"Lay real shapes in a row: {row}.", f"Put a hoop or string round each {unit}.", f"Say it again. The next one is {nxt}."],
+             ["Draw the row as small shapes.", f"Ring each {unit}.", f"Draw {nxt} at the end."],
+             f"“{unit[0].upper() + unit[1:]} repeats, so we can say what comes next: {nxt}.”", tools)
+
+
+add_support(L, {
+    "prereq": [
+        S(["Hold a flat paper triangle and a solid pyramid.", "Lay them on the table. Only the pyramid stands up.", "The solid one is 3D: B."], ["Draw the triangle flat.", "Draw the pyramid with its back edges dashed."],
+          "“A 3D shape is solid. We can hold it all round.”", [S3("square pyramid"), S2("triangle")]),
+        S(["Hold a real cube.", "Touch its faces: all squares.", "Try to roll it: it does not roll."], ["Draw a square face.", "Count the faces on the tool: 6."],
+          "“6 square faces: a cube.”", [{"k": "shapes3d", "shape": "cube", "show": ["faces"]}]),
+        S(["Do the actions: hand up, hand down, up, down.", "Stop. What comes next? Hand up."], ["Draw arrows ↑ ↓ ↑ ↓.", "Draw the next arrow: ↑."],
+          "“up, down repeats. After down comes up.”", [PM("AB", blanks=1)]),
+    ],
+    "ido": [
+        NEXT("square, triangle, square, triangle, square, triangle", "square, triangle", "a square", "AB", [PM("AB"), S2("square", "triangle")]),
+        NEXT("cube, pyramid, sphere, cube", "cube, pyramid, sphere", "a pyramid, then a sphere", "ABC", [PM("ABC"), S3("cube", "square pyramid", "sphere")]),
+    ],
+    "wedo": [
+        NEXT("cylinder, cone, cylinder, cone, cylinder", "cylinder, cone", "a cone", "AB", [PM("AB", blanks=1), S3("cylinder", "cone")]),
+        NEXT("circle, circle, square, circle", "circle, circle, square", "a circle", "AAB", [PM("AAB", blanks=1), S2("circle", "square")]),
+        S(["Lay real shapes: cube, pyramid, sphere, sphere, pyramid, cube.", "Put the first 3 in a hoop.", "Put the last 3 under them. The order is not the same."],
+          ["Draw the 2 groups of 3, one under the other.", "Draw lines to match. They do not match in order."], "“The order changed, so it does not repeat. Tiny is not correct.”",
+          [S3("cube", "square pyramid", "sphere")]),
+        S(["Lay a rectangle, a square and a triangle card.", "Lay the same 3 cards again in the same order."], ["Draw the 3 shapes.", "Draw them again in the same order."],
+          "“A pattern repeats the same shapes in the same order.”", [PM("ABC", blanks=3), S2("rectangle", "square", "triangle")]),
+    ],
+    "youdo": [
+        NEXT("blue, yellow, blue, yellow counters", "blue, yellow", "blue, then yellow", "AB", [PM("AB", "colors")]),
+        NEXT("rectangle, square, rectangle", "rectangle, square", "a square", "AB", [PM("AB", blanks=1), S2("rectangle", "square")]),
+        NEXT("triangle, square, triangle, square, triangle", "triangle, square", "a square", "AB", [PM("AB", blanks=1), S2("triangle", "square")]),
+        NEXT("triangle, circle, triangle, circle", "triangle, circle", "a triangle, then a circle", "AB", [PM("AB"), S2("triangle", "circle")]),
+        NEXT("cube, cylinder, cube, cylinder, cube", "cube, cylinder", "a cylinder", "AB", [PM("AB", blanks=1), S3("cube", "cylinder")]),
+        S(["Lay circle, circle, square cards.", "Lay the same 3 cards again.", "Count: 6 cards."], ["Draw circle, circle, square.", "Draw it again. Count: 6."],
+          "“The unit is circle, circle, square. We draw it 2 times.”", [PM("AAB", blanks=3), S2("circle", "square")]),
+        S(["Lay real shapes: triangle, square, triangle, square, square, triangle.", "Ring each triangle, square.", "The square, square does not fit."], ["Draw the row.", "Ring each triangle, square. Cross the shape that breaks it."],
+          "“The order breaks at the end, so it is not a repeating pattern.”", [PM("AB", blanks=0), S2("triangle", "square")]),
+        S(["Choose 2 real shapes.", "Lay them in an order.", "Lay the same 2 again and again."], ["Draw your 2 shapes.", "Draw them again 2 more times. Ring each unit."],
+          "“Choose a part, then repeat it in the same order.”", [PM("AB", blanks=4), S2("circle", "square", "triangle", "rectangle")]),
+    ],
+    "exit": [
+        NEXT("circle, circle, square, circle, circle, square", "circle, circle, square", "circle, circle", "AAB", [PM("AAB"), S2("circle", "square")]),
+        S(["Lay real shapes: square, triangle, square, triangle.", "Put a hoop round the first 2.", "The same 2 come again: square, triangle."], ["Draw the row.", "Ring square, triangle each time."],
+          "“The part that repeats is square, triangle.”", [PM("AB", blanks=0), S2("square", "triangle")]),
+    ],
+})
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we count balls.", steps=["Touch each ball once.", "Say one number for each ball.", "Write the last number: 7."],
+        point="The last number we say tells how many: 7.", ell="Frame: “There are 7 balls.”", tier2="Put a counter on each ball as you count.",
+        watch="Counting a ball twice. Response: “Touch each ball once.”", tools=[{"k": "objects", "kind": "ball", "n": 7}],
+        support=S(["Put 7 counters in a line.", "Move each one as you count: 1 to 7."], ["Draw 7 dots.", "Tick each dot as you count."],
+                  "“The last number tells how many: 7.”", [{"k": "objects", "kind": "ball", "n": 7}, {"k": "tenframe", "count": 7}])),
+    _gd(intro="In this box we find the longer pencil.", steps=["Look at the left ends: they line up.", "Look at the right ends.", "Circle A: it goes further."],
+        point="When the ends line up, the longer pencil goes further at the other end.", ell="Frame: “Pencil A is longer.”",
+        tier2="Line up 2 real pencils.", watch="Circling B. Response: “Look at the ends.”",
+        tools=[{"k": "unitmeasure", "mode": "length", "items": [{"name": "A", "len": 8, "color": "green"}, {"name": "B", "len": 5, "color": "blue"}], "unit": "cubes"}],
+        support=S(["Lay 2 real pencils side by side.", "Line up the left ends.", "Touch the end that sticks out: longer."], ["Draw 2 lines from one start line.", "Ring the one that goes further."],
+                  "“Line up the ends. The longer one goes further.”", [{"k": "unitmeasure", "mode": "length", "items": [{"name": "A", "len": 8, "color": "green"}, {"name": "B", "len": 5, "color": "blue"}], "unit": "cubes", "units": True}])),
+    _gd(intro="In this box we count on from 7.", steps=["Say 7.", "Count on 2: 8, 9.", "Write 9."],
+        point="Start at the bigger number and count on: 7, then 8, 9.", ell="Frame: “7 plus 2 is equal to 9.”", tier2="Show 7 fingers. Put up 2 more.",
+        watch="Writing 8 (counts 7 again). Response: “Say 7 in your head. Count on: 8, 9.”", tools=[{"k": "numbertrack", "from": 5, "to": 10, "marker": 7}],
+        support=S(["Put 7 counters on a ten frame.", "Add 2 more, counting on: 8, 9."], ["Draw a track 5 to 10.", "Ring 7. Draw 2 hops: 9."],
+                  "“7 and 2 more is 9.”", [{"k": "tenframe", "count": 9}, {"k": "numbertrack", "from": 5, "to": 10, "marker": 7}])),
+    _gd(intro="In this box we find the sphere.", steps=["Look at the 3 shapes.", "Find the round one, like a ball.", "Circle the sphere."],
+        point="A sphere is round all over, like a ball. It has no flat faces.", ell="Frame: “This is a sphere. It is like a ball.”",
+        tier2="Hold a real ball, a cube and a cone.", watch="Circling the cone. Response: “Is it round all over?”",
+        tools=[S3("cube", "sphere", "cone")],
+        support=S(["Hold a cube, a ball and a cone.", "Try to roll each one.", "The ball rolls every way: a sphere."], ["Draw a circle.", "Shade it like a ball: a sphere."],
+                  "“Round all over, like a ball: a sphere.”", [{"k": "shapes3d", "shapes": ["cube", "sphere", "cone"], "show": ["faces"]}])),
+]

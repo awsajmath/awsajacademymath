@@ -6,7 +6,7 @@ order ascending (smallest first) or descending (greatest first).
 CCSS test type added (G4 NBT test Q4): write >, < or = for 5- and 6-digit numbers (726,189 and 725,189; 96,121 and
 96,211), in You Do and Exit. Also practised: multiple choice, circle all that apply, True / False with Explain, missing
 digit. Pictures are our own: place value charts with the deciding column in yellow, a number line. Year build yb77."""
-from lessons import SBOX
+from lessons import SBOX, lines
 from defs._yb77 import (N, attach, finish_warm, guide, gd, big, fr, frs, TF, wq, Wm, calc, mc, choices, pvchart, nl, COLS5, COLS6)
 
 C4 = ("Th", "H", "T", "O")
@@ -17,9 +17,9 @@ O4 = "{B}, {B}, {B}, {B}"
 
 WARM4 = [
     calc("8 × 6 =", "48", "Times tables", "fluency"),
-    Wm(big("10 more than 45,627 is {B}."), "45,637", "10 more than 45,627 is ___", "Place value", "last week"),
+    Wm(big("1 kg = {B} g"), "1,000", "1 kg = ___ g", "Mass", "last term"),
     calc("700 − 250 =", "450", "Subtraction", "last term"),
-    Wm(big("1,000 less than 20,417 is {B}."), "19,417", "1,000 less than 20,417 is ___", "Place value", "last week"),
+    Wm(big("A rectangle has {B} right angles."), "4", "A rectangle has ___ right angles.", "Shape", "earlier grade"),
 ]
 
 L = dict(
@@ -54,7 +54,7 @@ L = dict(
              notes="TTh the same. Th: 1 and 0. 81,227 is greater, even though 80,999 has more 9s."),
         dict(wide=True, prompt="Order from greatest to smallest.", work=choices(["11,022", "5,109", "99", "5,122"]) + fr(O4), a="11,022, 5,122, 5,109, 99",
              notes="Descending: greatest first. 11,022 has 5 digits. 5,122 and 5,109: tens 2 and 0."),
-        dict(wide=True, prompt="Jack says: “9,345 is greater than 34,975 because 9 is greater than 3.” Circle True or False. Explain.", work=TF,
+        dict(wide=True, prompt="Jack says: “9,345 is greater than 34,975 because 9 is greater than 3.” Circle True or False. Explain.", work=TF + fr("because") + lines(1),
              a="False. 34,975 has 5 digits, 9,345 has 4. 34,975 is greater.",
              notes="Line them up: 34,975 has 3 ten thousands, 9,345 has 0. Compare columns, not first digits."),
         dict(wide=True, prompt="Which is greater? Circle it.", svg=nl(30000, 40000, 10, labels="ends", arrows=(30500, 38890), arrow_labels=("A", "B")),
@@ -68,16 +68,16 @@ L = dict(
              a="6,241, 62,401, 62,410, 64,210"),
         dict(stars=2, prompt="Write &lt;, &gt; or =.", work=CMP("4,000 + 10,000", "13,000"), a="&gt; (14,000 &gt; 13,000)"),
         dict(stars=2, prompt="Circle all the numbers greater than 50,500.", work=choices(["50,050", "55,000", "50,499", "51,000"]), a="55,000 and 51,000"),
-        dict(stars=3, prompt="Write a digit to make it true. Find 2 ways.", work=big(f"6,473 &gt; 6,{SBOX}73"), a="0, 1, 2 or 3 (not 4 to 9)"),
-        dict(stars=3, wide=True, prompt="“32,011 &gt; 31,520.” Circle True or False. Explain.", work=TF, a="True. Same ten thousands; thousands 2 &gt; 1."),
+        dict(stars=3, prompt="Write a digit to make it true.", work=big(f"6,473 &gt; 6,{SBOX}73"), a="0, 1, 2 or 3 (not 4 to 9)"),
+        dict(stars=3, wide=True, prompt="“32,011 &gt; 31,520.” Circle True or False. Explain.", work=TF + fr("because") + lines(1), a="True. Same ten thousands; thousands 2 &gt; 1."),
     ],
     exit=[
-        dict(wide=True, prompt="Write &lt;, &gt; or =.", work=CMP("34,975", "9,345"), a="&gt;"),
+        dict(wide=True, prompt="Write &lt;, &gt; or =.", work=CMP("418,532", "418,352"), a="&gt;"),
         dict(wide=True, prompt="Order from smallest to greatest.", work=choices(["9,000", "908", "90,000", "972"]) + fr(O4), a="908, 972, 9,000, 90,000"),
     ],
 )
 L["student_intro"] = "In this lesson we will compare and order numbers to 100,000. We start at the greatest column."
-finish_warm(L, WARM4, "A multiplication chart for box 1; a place value chart for boxes 2 and 4; a number line for box 3.")
+finish_warm(L, WARM4, "A multiplication chart for box 1; a 1 kg bag and gram weights for box 2; a number line for box 3; a paper corner for box 4.")
 
 L["guide_src"] = "Guide D · WRM Y5 · Autumn · Block 1 · Step 10 · Compare and order numbers to 100,000"
 L["guide_url"] = ""
@@ -86,7 +86,7 @@ L["guide"] = guide(
     dnm="line up the ones first. Compare from the LEFT (greatest column), not from the ones. A number with more digits is greater. The open side of &lt; and &gt; faces the greater number.",
     model="A column-aligned place value chart (TTh Th H T O) with the deciding column shaded.",
     avoid="Comparing the first digits you see (9 &gt; 3); counting counters instead of value; comparing from the ones.",
-    strands=["times tables (fluency)", "place value (last week)", "subtraction (last term)", "place value (last week)"],
+    strands=["times tables (fluency)", "mass (last term)", "subtraction (last term)", "shape (earlier grade)"],
     checks=["3,562 &gt; 3,526.", "7,345 is greatest.", "In 45,302 the 5 is worth 5,000."],
     gate="if children cannot order 3 numbers to 10,000 by place value, stay there. Build 3,562, 7,345 and 4,012 and ask: “Which column do I look at first?”",
     vocab=[("compare", "find which number is greater"), ("ascending", "smallest to greatest"), ("descending", "greatest to smallest")],
@@ -101,7 +101,7 @@ L["guide"] = guide(
     stuck="Write both numbers in a chart, one under the other. Shade each equal column, then stop at the first different one.",
     indep="Check every child's first ★ problem within 2 minutes. Charts on tables. Say the stem before writing the symbol.",
     skip="Protect: line up, compare from the left, write &lt; &gt; =, order. Leave the missing digit (★★★) until secure.",
-    exits=["34,975 &gt; 9,345: different digit counts.", "908, 972, 9,000, 90,000: orders by place value."],
+    exits=["418,532 &gt; 418,352: the hundreds decide (test format).", "908, 972, 9,000, 90,000: orders by place value."],
     show="Show 81,227 and 80,999 lined up. “Which is greater? Which column is different first?” (Th: 1 and 0.)",
     stems="“The first column that is different is ___.” “___ is greater than ___ because ___.” “The digits are equal, so I look at the next column.”",
     support="Place value charts, number cards, number lines, place value counters.",
@@ -176,9 +176,90 @@ attach(L, {
           reveals="Explains a comparison. Skip if overloaded.", tools=[PV(32011)]),
     ],
     "exit": [
-        N("In this problem we compare different lengths.", "34,975 has 5 digits: greater.", ["Line up the ones.", "Write &gt;."], "Read the question aloud.", "Read aloud; no prompting.",
-          "Writing &lt; (9 &gt; 3). Note it.", reveals="Compares from the highest column."),
-        N("In this problem we order 4 numbers.", "908, 972, 9,000, 90,000.", ["Count the digits.", "Order."], "Read the question aloud.", "Read aloud.", "Ordering by first digit. Note it.",
-          reveals="Orders using column comparison."),
+        N("In this problem we compare 6-digit numbers. This is a test question.", "Line up the columns: HTh, TTh and Th are the same, so they cannot decide; the hundreds decide: 5 &gt; 3.", ["Line up the columns.", "Move right while the digits are the same.", "H: 5 and 3. Write &gt;."], "Read the question aloud.", "Read aloud; no prompting.",
+          "Writing &lt; or =. Note it.", reveals="Compares from the highest column.", tools=[PV(418532, COLS6)]),
+        N("In this problem we order 4 numbers.", "More digits means a greater number, so 3-digit numbers come first: 908, 972, 9,000, 90,000.", ["Count the digits.", "Order."], "Read the question aloud.", "Read aloud.", "Ordering by first digit. Note it.",
+          reveals="Orders using column comparison.", tools=[PV(9000)]),
     ],
 })
+
+
+# ---------------------------------------------------------------- 26 Nov: support cards + warm-up guides (QA qw5)
+from lessons import _gd as _gd0
+
+
+def _S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _add_support(L, S):
+    for sec, lst in S.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, s in zip(L[sec], lst):
+            p["guide"] = (p.get("guide") or "") + _gd0(support=s)
+
+
+def _n(x):
+    return int(str(x).replace(",", ""))
+
+
+def _cols(x):
+    n = len(str(_n(x)))
+    return list(COLS6) if n > 5 else list(COLS5) if n == 5 else list(C4)
+
+
+def _cmp(a, b, step):
+    A, B = _n(a), _n(b)
+    lo, hi = (min(A, B) // step) * step, (max(A, B) // step + 1) * step
+    return _S([f"Build {a} with place value counters in a chart.", f"Build {b} in the row below. Line up the ones.", "Start at the left. Move right while the counters match.",
+               "The first column with more counters is the greater number."],
+              [f"Draw a number line from {lo:,} to {hi:,}.", f"Mark {a} and {b}.", "The one further right is greater."],
+              "“The first column that is different decides.”", [PV(a, _cols(max(A, B))), PV(b, _cols(max(A, B))), NL(lo, hi, step)])
+
+
+def _ord(nums, desc=False):
+    big_ = max(_n(x) for x in nums)
+    return _S(["Write each number on a card.", "Put the cards in a place value chart, ones under ones.", "Count the digits first, then compare from the left.",
+               "Line the cards up " + ("greatest first." if desc else "smallest first.")],
+              ["Draw a chart with a row for each number.", "Shade the first column that is different."],
+              "“More digits is greater. Same digits: compare from the left.”", [PV(n, _cols(big_)) for n in nums[:2]])
+
+
+_add_support(L, {
+    "prereq": [_cmp("3,562", "3,526", 10), _ord(["4,012", "7,345", "3,562"]),
+               _S(["Build 45,302 with place value counters.", "Point to the 5 counters in the thousands."], ["Write 45,302 in a chart. Read the column of the 5."],
+                  "“5 counters in the thousands column is 5,000.”", [PV(45302)])],
+    "ido": [_cmp("22,566", "22,421", 100), _cmp("7,996", "21,253", 1000), _ord(["3,210", "2,302", "2,213", "321"])],
+    "wedo": [_cmp("81,227", "80,999", 1000), _ord(["11,022", "5,109", "99", "5,122"], desc=True), _cmp("9,345", "34,975", 5000),
+             _S(["Make a floor number line 30,000 to 40,000 in 1,000s.", "Stand on about 30,500 and about 38,890."], ["Draw the line. Mark A and B."],
+                "“Further right on the line is greater.”", [NL(30000, 40000, 1000)])],
+    "youdo": [_cmp("45,312", "45,321", 10), _cmp("96,121", "96,211", 100), _cmp("726,189", "725,189", 1000), _ord(["62,410", "6,241", "62,401", "64,210"]),
+              _S(["Build 4,000 + 10,000 with counters: 1 ten thousand and 4 thousands.", "Build 13,000 below it.", "Compare the thousands."], ["Draw a number line 10,000 to 15,000. Mark 14,000 and 13,000."],
+                 "“Work out each side first, then compare.”", [PV(14000), PV(13000), NL(10000, 15000, 1000)]),
+              _S(["Make a floor line 50,000 to 56,000.", "Stand at 50,500.", "Place each card: right of you is greater."], ["Draw the line. Mark 50,500 and the 4 numbers."],
+                 "“Greater than 50,500 means further right.”", [NL(50000, 56000, 1000), PV(50500)]),
+              _S(["Build 6,473 in a chart.", "Build 6,_73 below it with a blank hundreds column.", "Try 0, 1, 2, 3, 4 hundreds counters. Which keep the top number greater?"],
+                 ["Draw a number line 6,000 to 6,500 in 100s. Mark 6,473."], "“The hundreds decide, so the digit must be less than 4.”", [PV(6473, C4), NL(6000, 6500, 100)]),
+              _cmp("32,011", "31,520", 1000)],
+    "exit": [_cmp("418,532", "418,352", 100), _ord(["9,000", "908", "90,000", "972"])],
+})
+
+L["warm4_guides"] = [
+    _gd0(intro="We find 8 × 6.", steps=["5 × 6 = 30.", "3 × 6 = 18.", "30 + 18 = 48."], point="8 sixes is 5 sixes and 3 more sixes.", ell="Frame: “8 groups of 6 is ___.”",
+         tier2="Multiplication chart: read down the 6 column.", watch="Writing 42. Response: “Count in 6s.”", tools=[{"k": "multchart", "col": 6, "hit": [8, 6]}],
+         support=_S(["Make 8 rows of 6 counters.", "Count 5 rows: 30. Then 3 rows: 18."], ["Draw an 8 by 6 array split after 5 rows."], "“30 + 18 = 48.”", [{"k": "array", "rows": 8, "cols": 6, "split": 5, "showTotal": True}])),
+    _gd0(intro="We remember how many grams are in 1 kilogram.", steps=["1 kg = 1,000 g.", "Write 1,000."], point="Kilo means 1,000, so 1 kilogram is 1,000 grams.", ell="Frame: “1 kg is ___ g.”",
+         tier2="Hold a 1 kg bag and a 1 g cube.", watch="Writing 100. Response: “Kilo means 1,000.”", tools=[{"k": "convert", "pair": "kg-g", "rows": [1, 2]}],
+         support=_S(["Hold a 1 kg bag of rice.", "Balance it with gram weights: 1,000 g."], ["Draw a scale dial 0 to 1,000 g."], "“1 kg balances 1,000 g.”",
+                    [{"k": "scale", "mode": "dial", "value": 1000, "max": 1000, "step": 100, "unit": "g"}])),
+    _gd0(intro="We subtract 250 from 700.", steps=["700 − 200 = 500.", "500 − 50 = 450."], point="Take away the hundreds, then the tens.", ell="Frame: “700 take away 250 is ___.”",
+         tier2="Number line in 50s.", watch="Writing 550. Response: “Take 200, then 50.”", tools=[{"k": "numberline", "from": 400, "to": 700, "step": 50, "labels": "all", "jumps": [[700, 500, "−200"], [500, 450, "−50"]]}],
+         support=_S(["Build 700 with 7 hundred flats.", "Exchange 1 flat for 10 tens.", "Take away 2 flats and 5 tens."], ["Draw a number line 400 to 700. Jump back 200, then 50."], "“700 − 250 = 450.”",
+                    [{"k": "numberline", "from": 400, "to": 700, "step": 50, "labels": "all", "jumps": [[700, 500, "−200"], [500, 450, "−50"]]}])),
+    _gd0(intro="We count the right angles in a rectangle.", steps=["Put a paper corner in each corner.", "All 4 fit.", "Write 4."], point="A rectangle has 4 square corners, so 4 right angles.",
+         ell="Frame: “A rectangle has ___ right angles.”", tier2="Paper corner.", watch="Writing 2. Response: “Check every corner.”", tools=[{"k": "shapes2d", "shape": "rectangle", "show": ["angles"]}],
+         support=_S(["Fold a paper corner.", "Fit it in each corner of a book."], ["Draw a rectangle. Mark each square corner."], "“4 corners, 4 right angles.”", [{"k": "shapes2d", "shape": "rectangle", "show": ["angles"]}])),
+]
+for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g

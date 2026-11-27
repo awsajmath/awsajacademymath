@@ -68,13 +68,13 @@ L = dict(
              work=YN, a="No. 4 and 2 are not equal."),
         dict(stars=3, prompt="Tiny says each plate is half. Is Tiny right?", svg=plates([3, 4], "orange", s=28),
              work=YN + fr("{B} and {B} are not equal."), a="No. 3 and 4 are not equal."),
-        dict(stars=3, prompt="Circle half of the counters.", svg=rows_of(10, 10, "counter", s=34, write=True),
+        dict(stars=3, prompt="Circle half of the counters.", svg=rows_of(10, 5, "counter", s=56, write=True),
              work=EACH(10), a="Circle 5. Each group is half of 10."),
     ],
     exit=[
-        dict(wide=True, prompt="6 grapes are split into 2 groups of 3. Is each group half?", svg=ringed([3, 3], "counter", s=46, cols=["#7cc16b", "#7cc16b"]),
-             work=YN, a="Yes. 2 equal groups of 3."),
-        dict(wide=True, prompt="One group has 4. One group has 2. Are they halves?", svg=ringed([4, 2], "counter", s=46),
+        dict(wide=True, prompt="12 grapes are split into 2 groups of 6. Is each group half?", svg=ringed([6, 6], "counter", s=36, cols=["#7cc16b", "#7cc16b"]),
+             work=YN, a="Yes. 2 equal groups of 6."),
+        dict(wide=True, prompt="One group has 5. One group has 2. Are they halves?", svg=ringed([5, 2], "counter", s=46),
              work=YN, a="No. The groups are not equal."),
     ],
 )
@@ -99,7 +99,7 @@ L["guide"] = guide(
     stuck="Move the counters in the 2 groups into 2 lines, one under the other: are any left without a partner?",
     indep="Check every student's first ★ problem within 2 minutes. Counters on the tables. Read each problem aloud.",
     skip="Protect: 2 groups, equal or not, halves or not. Leave Tiny's plates and circling half of 10 until this is secure.",
-    exits=["Yes: 3 and 3 are halves. Shows: recognises half as 2 equal groups.", "No: 4 and 2 are not halves. Shows: justifies with “equal groups”."],
+    exits=["Yes: 6 and 6 are halves. Shows: recognises half as 2 equal groups.", "No: 5 and 2 are not halves. Shows: justifies with “equal groups”."],
     show="Show 8 counters in groups of 5 and 3: “Tiny says each group is half. Is Tiny right? How do you know?”",
     stems="“There are 2 equal groups. Each group is half of ___.” “They are not halves because the groups are not equal.”",
     support="Counters, string rings or hoops, plates, mini whiteboards.",
@@ -143,32 +143,99 @@ fin(L, {
           "Pair the balls one to one.", "Circling Yes. Response: “Are the 2 groups equal?”", tools=[CNT(5)]),
     ],
     "youdo": [
-        N("In this problem the groups are 2 and 2.", "2 and 2 are equal: halves.", ["1. Count each group.", "2. Equal? Yes.", "3. Circle Yes."],
+        N("In this problem the groups are 2 and 2.", "2 and 2 are equal: halves.", ["Count each group.", "Equal? Yes.", "Circle Yes."],
           "Frame: “2 and 2 are equal.”", "Counters on the apples.", "Circling No. Response: “Count each group.”", tell="“Count each group.”", tools=[EQG(2, 2)]),
-        N("In this problem the groups are 1 and 3.", "1 and 3 are not equal: not halves.", ["1. Count each group.", "2. Equal? No.", "3. Circle No."],
+        N("In this problem the groups are 1 and 3.", "1 and 3 are not equal: not halves.", ["Count each group.", "Equal? No.", "Circle No."],
           "Frame: “1 and 3 are not equal.”", "Pair them one to one.", "Circling Yes. Response: “Same number in each?”", tell="“2 groups is not enough. Equal?”", tools=[CNT(4)]),
-        N("In this problem 2 plates of 4 cookies.", "4 and 4 are equal, so each plate is half of 8.", ["1. Count each plate: 4.", "2. Count them all: 8.", "3. Write 8."],
+        N("In this problem 2 plates of 4 cookies.", "4 and 4 are equal, so each plate is half of 8.", ["Count each plate: 4.", "Count them all: 8.", "Write 8."],
           "Frame: “Each group is half of 8.”", "Count on from 4.", "Writing 4. Response: “Half of what? Count them all.”", tell="“Count all the cookies.”", tools=[EQG(2, 4)]),
         N("In this problem we find the picture with halves.", "★★ Only A has 2 equal groups (a test format: circle 1 answer).",
-          ["1. Count each group in A, B and C.", "2. Find 2 equal groups.", "3. Circle A."], "Read A, B, C aloud.",
+          ["Count each group in A, B and C.", "Find 2 equal groups.", "Circle A."], "Read A, B, C aloud.",
           "Cover the other rows.", "Circling C (8 counters). Response: “Are 6 and 2 equal?”", tell="“Look for 2 groups that are the same.”", tools=[EQG(2, 4)]),
-        N("In this problem 5 counters are circled.", "★★ 5 circled and 5 not: half is circled.", ["1. Count the circled: 5.", "2. Count the others: 5.", "3. Equal: Yes."],
+        N("In this problem 5 counters are circled.", "★★ 5 circled and 5 not: half is circled.", ["Count the circled: 5.", "Count the others: 5.", "Equal: Yes."],
           "Frame: “Half is circled. 5 and 5.”", "Cover the ring; count the rest.", "Circling No. Response: “Count outside the ring.”", tell="“Count both groups.”", tools=[EQG(2, 5)]),
-        N("In this problem 4 counters are circled.", "★★ 4 circled and 2 not: not equal, so not half.", ["1. Count the circled: 4.", "2. Count the others: 2.", "3. Not equal: No."],
+        N("In this problem 4 counters are circled.", "★★ 4 circled and 2 not: not equal, so not half.", ["Count the circled: 4.", "Count the others: 2.", "Not equal: No."],
           "Frame: “Not half. 4 and 2 are not equal.”", "Pair them up.", "Circling Yes. Response: “Equal?”", tell="“Both groups must be the same.”", tools=[CNT(6)]),
-        N("In this problem Tiny says each plate is half.", "★★★ 3 and 4 are not equal: Tiny is wrong.", ["1. Count each plate: 3 and 4.", "2. Not equal: circle No.", "3. Write 3 and 4."],
+        N("In this problem Tiny says each plate is half.", "★★★ 3 and 4 are not equal: Tiny is wrong.", ["Count each plate: 3 and 4.", "Not equal: circle No.", "Write 3 and 4."],
           "Frame: “3 and 4 are not equal.”", "Pair the oranges.", "Circling Yes. Response: “Is 1 left over?”", tell="“Check equal.”",
           reveals="Justifies with equal groups. Skip if overloaded.", tools=[CNT(7)]),
         N("In this problem we circle half of 10.", "★★★ 5 circled and 5 not: equal groups, so each is half of 10.",
-          ["1. Circle 5 counters.", "2. Check: 5 left.", "3. Write 10."], "Frame: “Each group is half of 10.”",
+          ["Circle 5 counters.", "Check: 5 left.", "Write 10."], "Frame: “Each group is half of 10.”",
           "Share 10 real counters into 2 groups first.", "Circling 4 or 6. Response: “Are the 2 groups equal?”", tell="“Circle some. Check the rest is the same.”",
           reveals="Makes halves. Skip if overloaded.", tools=[EQG(2, 5)]),
     ],
     "exit": [
-        N("In this problem 6 grapes in 2 groups of 3.", "3 and 3 are equal: each is half.", ["Count each group.", "Equal: Yes."],
-          "Read the problem aloud.", "No prompting.", "Circling No. Note it for tomorrow.", reveals="Yes. Recognises half as 2 equal groups."),
-        N("In this problem groups of 4 and 2.", "4 and 2 are not equal: not halves.", ["Count each group.", "Not equal: No."],
-          "Read the problem aloud.", "No prompting.", "Circling Yes (2 groups). Note it for tomorrow.", reveals="No. Checks the groups are equal."),
+        N("In this problem 12 grapes in 2 groups of 6.", "6 and 6 are equal: each is half of 12.", ["Count each group.", "Equal: Yes."],
+          "Read the problem aloud.", "No prompting.", "Circling No. Note it for tomorrow.", reveals="Yes. Recognises half as 2 equal groups.", tools=[EQG(2, 6)]),
+        N("In this problem groups of 5 and 2.", "5 and 2 are not equal: not halves.", ["Count each group.", "Not equal: No."],
+          "Read the problem aloud.", "No prompting.", "Circling Yes (2 groups). Note it for tomorrow.", reveals="No. Checks the groups are equal.", tools=[CNT(7)]),
     ],
 })
 wide3(L)
+
+# ---------- Visual / concrete support cards + warm-up wording and tools (QA qw1, 26 Nov additions) ----------
+# The notes are plain _gd strings, so each card (_gd(support=...) alone) is added at the end of its note.
+from lessons import _gd
+
+
+def S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def H(a, b, thing="counters"):
+    """support card: are a and b halves? Line the 2 groups up one to one."""
+    eq = a == b
+    return S([f"Put {a} {thing} in one hoop and {b} in another.", "Line the 2 groups up, one under the other, 1 to 1.",
+              "None left over: equal, halves." if eq else f"{abs(a - b)} left over: not equal, not halves."],
+             [f"Write the number under each group: {a} and {b}.", "Draw a line from each one in the top group to one in the bottom group.",
+              f"Same number? {'Yes: each group is half of ' + str(a + b) + '.' if eq else 'No: not halves.'}"],
+             f"“{a} and {b} are {'equal. Each group is half of ' + str(a + b) if eq else 'not equal, so they are not halves'}.”",
+             [EQG(2, a) if eq else CNT(a + b), {"k": "objects", "items": [{"kind": "cube", "n": a, "color": "red"}, {"kind": "cube", "n": b, "color": "blue"}]}])
+
+
+cards = {
+    "prereq": [S(["Put a counter on each apple.", "Slide each one off as you count: 1 to 5."], ["Cross off each apple as you count."], "“Touch each one once.”", [CNT(5)]),
+               H(3, 2), S(["Put 2 hoops on the table with 2 stars in each.", "Count the hoops: 1, 2."], ["Trace each ring with a finger.", "Count the rings: 2."],
+                          "“Each ring is 1 group.”", [EQG(2, 2)])],
+    "ido": [H(3, 3, "oranges")],
+    "wedo": [H(2, 4), S(["Build A (1 and 5), B (3 and 3) and C (2, 2 and 2) with counters.", "Which has just 2 groups? A and B.", "Which 2 groups match 1 to 1? B."],
+                        ["Write the numbers under each row.", "Find 2 numbers that are the same: B, 3 and 3."], "“Halves: 2 groups, the same number.”", [EQG(2, 3), CNT(6)]),
+             H(4, 4, "stars"), H(2, 3, "balls")],
+    "youdo": [H(2, 2, "apples"), H(1, 3), H(4, 4, "cookies"),
+              S(["Build A (4 and 4), B (5 and 3), C (6 and 2) with cubes.", "Line each pair up 1 to 1.", "Only A has none left over."],
+                ["Write the numbers under each row.", "Circle the row where the 2 numbers match: A."], "“4 and 4 are equal: halves.”", [EQG(2, 4), CNT(8)]),
+              H(5, 5), H(4, 2), H(3, 4, "oranges"),
+              S(["Put 10 counters in a row.", "Share them into 2 hoops: 1 for this hoop, 1 for that hoop.", "Each hoop has 5: half of 10."],
+                ["Circle 5 counters.", "Count the ones outside the ring: 5. Equal."], "“5 and 5: each group is half of 10.”", [EQG(2, 5), CNT(10, 5)])],
+    "exit": [H(6, 6, "grapes"), H(5, 2)],
+}
+for sec, lst in cards.items():
+    assert len(lst) == len(L[sec]), (sec, len(lst), len(L[sec]))
+    for p, c in zip(L[sec], lst):
+        p["guide"] = p["guide"] + _gd(support=c)
+
+L["warm4_guides"] = [
+    _gd(intro="Count the cubes.", steps=["Touch each cube once.", "Say one number for each cube.", "Write 5."],
+        point="The last number we say tells how many.", ell="Frame: “There are 5 cubes.”", tier2="Count real cubes in a tower.",
+        watch="Counting a cube twice. Response: “Touch each one once.”", tools=[{"k": "counters", "n": 5}],
+        support=S(["Build a tower of 5 cubes.", "Take each cube off as you count it."], ["Put a dot on each cube as you count."], "“Touch, then say the number.”",
+                  [{"k": "fingers", "n": 5}])),
+    _gd(intro="Find the triangle.", steps=["Look at each shape.", "Count the sides: 3.", "Circle the triangle."],
+        point="A triangle has 3 straight sides and 3 corners.", ell="Frame: “This is a triangle. It has 3 sides.”",
+        tier2="Hold a real triangle block.", watch="Circling the square. Response: “Count the sides.”",
+        tools=[{"k": "shapes2d", "shapes": ["square", "circle", "triangle"]}],
+        support=S(["Feel a triangle, a square and a circle block.", "Count the sides of each."], ["Trace the triangle. Number its sides 1, 2, 3."],
+                  "“A triangle has 3 sides.”", [{"k": "shapes2d", "shape": "triangle", "show": ["sides"]}])),
+    _gd(intro="Which number is greater: 12 or 21?", steps=["Find 12 and 21 on a number track.", "21 comes later.", "Circle 21."],
+        point="21 is 2 tens and 1 one; 12 is 1 ten and 2 ones. 21 is greater.", ell="Frame: “21 is greater than 12.”", tier2="Build both with bundles of 10.",
+        watch="Circling 12 (sees the 2). Response: “How many tens in each?”", tools=[{"k": "compare", "a": 12, "b": 21}, {"k": "numbertrack", "from": 10, "to": 22}],
+        support=S(["Build 12 and 21 with bundles of 10 straws and single straws.", "21 has 2 bundles; 12 has 1. 21 is greater."], ["Find 12 and 21 on a number track.", "21 is further along."],
+                  "“21 comes after 12, so 21 is greater.”", [{"k": "bundles", "tens": 2, "ones": 1}, {"k": "compare", "a": 12, "b": 21}])),
+    _gd(intro="Double 4.", steps=["Show 4 fingers on one hand.", "Show 4 on the other hand.", "Count all: 8.", "Write 8."], point="Double means the same again: 4 and 4.",
+        ell="Frame: “Double 4 is 8.”", tier2="Use 2 groups of 4 cubes.", watch="Writing 5 (1 more). Response: “Double means the same again.”",
+        tools=[{"k": "fingers", "n": 8}, {"k": "tenframe", "count": 4, "count2": 4, "frames": 2}],
+        support=S(["Put 4 counters on one plate and 4 on another.", "Count them all: 8."], ["Draw 4 dots and 4 dots.", "Count all: 8."],
+                  "“Double 4 is 4 and 4 more: 8.”", [{"k": "fingers", "n": 8}])),
+]

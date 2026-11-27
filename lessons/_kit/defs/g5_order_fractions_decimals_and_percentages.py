@@ -17,7 +17,7 @@ WARM4 = [
     calc("12 × 5 =", "60", "Multiply facts", "fluency"),
     Wm(big("0.35 = {B}%"), "35%", "0.35 = ___%", "Percentages", "last week"),
     Wm(big("Solve: <i>d</i> ÷ 4 = 9") + big("<i>d</i> = {B}"), "36", "Solve: d ÷ 4 = 9", "Algebra", "last month"),
-    calc("2.5 × 3 =", "7.5", "Decimals", "last term"),
+    calc("2,508 × 3 =", "7,524", "Multiply", "last term"),
 ]
 
 L = dict(
@@ -60,8 +60,8 @@ L = dict(
         dict(stars=1, prompt="Write &lt;, &gt; or =.", svg=None, work=big(f'{sf(1, 2)} {{B}} 50%'), a="="),
         dict(stars=1, prompt="Circle all the amounts that are less than 1 half.", wide=True, svg=None,
              work=choices(["0.45", "51%", sf(2, 5), "0.6", "9%"]), a="0.45, 2/5, 9%"),
-        dict(stars=2, prompt="Order in ascending order (smallest first).", wide=True, svg=pcards(["0.6", (2, 5), "11%"]),
-             work=big("{B}, {B}, {B}"), a="11%, 2/5, 0.6"),
+        dict(stars=2, prompt="Order in ascending order (smallest first).", wide=True, svg=pcards(["0.7", (3, 5), "18%"]),
+             work=big("{B}, {B}, {B}"), a="18%, 3/5, 0.7"),
         dict(stars=2, prompt="Order in descending order (greatest first).", wide=True, svg=pcards([(3, 4), "0.8", "72%"]),
              work=big("{B}, {B}, {B}"), a="0.8, 3/4, 72%"),
         dict(stars=2, prompt="Circle True or False for each one.", wide=True,
@@ -72,13 +72,13 @@ L = dict(
            work=fr("{B} eats the most.") + fr("{B}% is left."), a="25%, 30%, 20%: Bea eats the most. 25 + 30 + 20 = 75, so 25% is left."),
     ],
     exit=[
-        dict(wide=True, prompt="Write &lt;, &gt; or =.", work=big(f'{sf(3, 5)} {{B}} 35%'), a="> (3 fifths = 60%)"),
+        dict(wide=True, prompt="Write &lt;, &gt; or =.", work=big(f'{sf(4, 5)} {{B}} 85%'), a="< (4 fifths = 80%)"),
         dict(wide=True, prompt="Order from smallest to greatest.", svg=pcards(["21%", "0.9", (7, 10), (13, 100)]), work=big("{B}, {B}, {B}, {B}"),
              a="13/100, 21%, 7/10, 0.9"),
     ],
 )
 L["student_intro"] = "In this lesson we will compare and order fractions, decimals and percents."
-finish_warm(L, WARM4, "Multiplication chart for box 1; a hundred square for box 2; a bar model for box 3; a place value chart for box 4.")
+finish_warm(L, WARM4, "Multiplication chart for box 1; a hundred square for box 2; a bar model for box 3; place value counters for box 4.")
 
 L["guide_src"] = "Guide D · WRM Y6 · Spring · Block 4 · Step 6 · Order fractions, decimals and percentages"
 L["guide_url"] = "https://drive.google.com/file/d/1z0DmUXHs33hNrwymyn_Ia8RFyRFewZ2Y/view"
@@ -87,7 +87,7 @@ L["guide"] = guide(
     dnm="same form before comparing, never the raw digits (11% is less than 0.6). 1 half = 0.5 = 50% is a quick benchmark. Ascending = smallest first; descending = greatest first.",
     model="A 0 to 1 number line with 0.5 marked, and a table that writes every amount as hundredths.",
     avoid="Comparing 3 fifths and 35% without changing them first. Mixed numbers and improper fractions.",
-    strands=["multiply facts (fluency)", "percentages (last week)", "algebra (last month)", "decimals (last term)"],
+    strands=["multiply facts (fluency)", "percentages (last week)", "algebra (last month)", "multiply (last term)"],
     checks=["3 fifths = 60%.", "0.45 is less than 0.5.", "1 half = 0.5 = 50%."],
     gate="if changing between forms (yesterday) is not secure, compare 3 fifths and 0.3 by making both tenths first (TA pre-teach).",
     vocab=[("order", "put in size order"), ("ascending", "smallest first"), ("descending", "greatest first")],
@@ -103,7 +103,7 @@ L["guide"] = guide(
     stuck="Order 0.2, 0.4 and 0.6 first, then 0.5, 1 half and 50% (all the same), then come back.",
     indep="Check every student's first ★ problem within 2 minutes. Number lines and hundred squares on every desk.",
     skip="Protect: change to hundredths, compare, order on the line. Leave Aisha and the cake (★★★) until ordering is secure.",
-    exits=["3 fifths &gt; 35% (60% is greater than 35%).", "13 hundredths, 21%, 7 tenths, 0.9: all as hundredths first."],
+    exits=["4 fifths &lt; 85% (80% is less than 85%).", "13 hundredths, 21%, 7 tenths, 0.9: all as hundredths first."],
     show="Show 0.6, 2 fifths and 11%. “Order smallest to greatest. Show your work.” (11%, 2 fifths, 0.6: 11, 40, 60 hundredths.)",
     stems="“I write them all as hundredths first.” “___ is ___ hundredths, so it is greater.” “It is more than a half.” “In order: ___, ___, ___.”",
     support="A 0 to 1 number line, hundred squares, a place value chart, value cards to move.",
@@ -120,7 +120,7 @@ attach(L, {
         N("In this problem we change fifths to a percent.", "5 × 20 = 100, so × 20: 3 fifths = 60 hundredths = 60%.", ["× 20 top and bottom.", "Write 60%."],
           "Frame: “3 fifths = 60%.”", "Count in 20s.", "Writing 3%. Response: “Make it out of 100 first.”", tools=[{"k": "fractionbar", "den": 5, "shaded": 3}]),
         N("In this problem we compare 2 decimals.", "0.5 is 50 hundredths. 45 hundredths is less, so 0.45 &lt; 0.5.", ["Write both as hundredths: 45 and 50.", "45 is less: &lt;."],
-          "Frame: “0.45 is less than 0.5.”", "Shade both on hundred squares.", "Saying 45 &gt; 5. Response: “0.5 is 50 hundredths.”", tools=[DG(45), PV]),
+          "Frame: “0.45 is less than 0.5.”", "Shade both on hundred squares.", "Saying 45 &gt; 5. Response: “0.5 is 50 hundredths.”", tools=[DG(45), {"k": "pvchart", "digits": "0.45", "cols": ["O", "t", "h"]}]),
         N("In this problem we name 1 half 3 ways.", "1 half = 5 tenths = 50 hundredths: 0.5 and 50%.", ["Half of 100 is 50.", "Write 0.5 and 50%."],
           "Frame: “1 half = 0.5 = 50%.”", "Shade half a hundred square.", "Writing 0.2. Response: “Half of 1 whole is 0.5.”",
           stuck="Gate: if changing between forms is not secure, compare by making tenths first.", tools=[DG(50)]),
@@ -157,15 +157,15 @@ attach(L, {
         N("In this problem we use 1 half.", "★ Less than 50 hundredths: 0.45 (45), 2 fifths (40), 9% (9). 51% and 0.6 are more.",
           ["Change each to hundredths.", "Is it less than 50?", "Circle all that are."], "Read each card aloud.", "Mark 0.5 on a number line.",
           "Circling only 1. Response: “Check every card.”", tell="“There can be more than 1 answer.”", tools=[NL]),
-        N("In this problem we order ascending.", "★★ 11% = 11, 2 fifths = 40, 0.6 = 60 hundredths: 11%, 2 fifths, 0.6.", ["Write each as hundredths.", "Smallest first."],
-          "Frame: “In ascending order: ___, ___, ___.”", "Place them on a number line.", "Starting with 0.6. Response: “Ascending: smallest first.”",
+        N("In this problem we order ascending.", "★★ 18% = 18, 3 fifths = 60, 0.7 = 70 hundredths: 18%, 3 fifths, 0.7.", ["Write each as hundredths.", "Smallest first."],
+          "Frame: “In ascending order: ___, ___, ___.”", "Place them on a number line.", "Starting with 0.7. Response: “Ascending: smallest first.”",
           tell="“Ascending: smallest first.”", tools=[NL]),
         N("In this problem we order descending.", "★★ 3 fourths = 75, 0.8 = 80, 72% = 72 hundredths: 0.8, 3 fourths, 72%.", ["Write each as hundredths.", "Greatest first."],
           "Frame: “In descending order: ___, ___, ___.”", "Place them on a number line.", "Smallest first. Response: “Descending: greatest first.”",
           tell="“Descending: greatest first.”", tools=[NL]),
         N("In this problem we check 3 sentences.", "★★ 0.4 = 40% &gt; 14%: true. 3 tenths = 0.3: true. 0.09 = 9%, less than 10%: false.",
           ["Change to the same form.", "Compare.", "Circle True or False."], "Teach True = right, False = not right.", "Use a place value chart.",
-          "Calling line 3 true. Response: “0.09 is 9 hundredths: 9%.”", tell="“Same form first.”", tools=[PV]),
+          "Calling line 3 true. Response: “0.09 is 9 hundredths: 9%.”", tell="“Same form first.”", tools=[{"k": "pvchart", "digits": "0.09", "cols": ["O", "t", "h"]}, DG(9)]),
         N("In this problem we explain why.", "★★★ 40 fiftieths × 2 = 80 hundredths = 80%. 80% &gt; 78%, so Aisha is not right.",
           ["Change 40 fiftieths to a %: × 2.", "Compare 80% and 78%.", "Write why."], "Frame: “Aisha is not right because 40 fiftieths = 80%.”",
           "Use a multiplication chart for × 2.", "Agreeing with Aisha. Response: “Is 40 fiftieths out of 100?”", tell="“Check what each number is out of.”",
@@ -176,8 +176,8 @@ attach(L, {
           tell="“Step 1: same form. Step 2: compare. Step 3: what is left.”", reveals="Uses ordering in a problem. Skip if overloaded.", tools=[DG(75)]),
     ],
     "exit": [
-        N("In this problem we compare.", "3 fifths = 60%: &gt;.", ["Change 3 fifths."], "Read it aloud.", "Allow a 5-part bar.",
-          "Writing &lt;. Note it; reteach “same form first”.", reveals="Compares after changing."),
+        N("In this problem we compare.", "4 fifths = 80%: &lt; 85%.", ["Change 4 fifths: × 20 = 80%.", "Compare 80% and 85%."], "Read it aloud.", "Allow a 5-part bar.",
+          "Writing &gt; (4 fifths looks big). Note it; reteach “same form first”.", reveals="Compares after changing.", tools=[{"k": "fractionbar", "den": 5, "shaded": 4}]),
         N("In this problem we order 4 amounts.", "13, 21, 70, 90 hundredths: 13 hundredths, 21%, 7 tenths, 0.9.", ["Change all to hundredths."], "Read it aloud.",
           "Allow a number line.", "Ordering by the digits. Note it for tomorrow.", reveals="Orders a mixed set."),
     ],
@@ -185,3 +185,74 @@ attach(L, {
 big_boxes(L)
 finish(L)
 unstack(L)
+
+
+# ---------- 26 Nov: Visual / concrete support card on every problem + warm-up guides (QA qw6 part 4)
+from lessons import _gd as _gd26
+def _S(c, v, s, t, i=None):
+    return dict(concrete=c, visual=v, say=s, tools=t, **({"ideas": i} if i else {}))
+NLM = lambda marks: {"k": "numberline", "from": 0, "to": 1, "step": 0.1, "labels": "all", "marks": marks}
+def _HS(items, res, say="“Same form first: hundredths. Then compare.”"):
+    """items: [(label, hundredths)]"""
+    shade = "; ".join(f"{a}: {h}" for a, h in items)
+    return _S(["Give a hundred square for each amount.", f"Shade the hundredths: {shade}.", f"Lay the squares side by side and compare: {res}."],
+              ["Draw a 0 to 1 number line in tenths.", "Mark each amount as hundredths.", f"Read from left to right: {res}."],
+              say, [DG(items[0][1]), NLM([round(h / 100, 2) for _, h in items])])
+_SUP = {
+    "prereq": [
+        _S(["Take a strip of 5 parts on a hundred square: each part is 20 squares.", "Shade 3 parts: 60 squares = 60%."], ["Draw a bar of 5 parts. Write 20% in each.", "3 parts: 60%."],
+           "“Each fifth is 20 hundredths.”", [{"k": "fractionbar", "den": 5, "shaded": 3}, DG(60)]),
+        _HS([("0.45", 45), ("0.5", 50)], "0.45 < 0.5"),
+        _S(["Fold a hundred square in half.", "Count the squares in half: 50 = 0.5 = 50%."], ["Shade half a hundred square. Write 50 hundredths, 0.5, 50%."], "“Half of 100 is 50.”", [DG(50)]),
+    ],
+    "ido": [
+        _HS([("3 fourths", 75), ("95%", 95), ("0.97", 97)], "3 fourths, 95%, 0.97"),
+        _HS([("0.45", 45), ("1 half", 50), ("51%", 51)], "0.45 is less than a half, 51% is more", "“1 half is 50 hundredths: the benchmark.”"),
+    ],
+    "wedo": [
+        _HS([("1 tenth", 10), ("0.55", 55), ("3 fourths", 75), ("90%", 90)], "D, A, C, B"),
+        _HS([("11%", 11), ("2 fifths", 40), ("0.6", 60)], "0.6 is the greatest", "“Compare hundredths, not digits.”"),
+        _HS([("35%", 35), ("3 fifths", 60)], "3 fifths > 35%"),
+        _HS([("0.29", 29), ("0.3", 30), ("33%", 33), ("7 twentieths", 35)], "7 twentieths is the greatest"),
+    ],
+    "youdo": [
+        _HS([("65%", 65), ("0.7", 70)], "0.7 > 65%"),
+        _HS([("1 half", 50), ("50%", 50)], "1 half = 50%", "“Equal: the same amount shaded.”"),
+        _HS([("9%", 9), ("2 fifths", 40), ("0.45", 45), ("51%", 51), ("0.6", 60)], "9%, 2 fifths and 0.45 are less than 50", "“Is it less than 50 hundredths?”"),
+        _HS([("18%", 18), ("3 fifths", 60), ("0.7", 70)], "18%, 3 fifths, 0.7"),
+        _HS([("72%", 72), ("3 fourths", 75), ("0.8", 80)], "descending: 0.8, 3 fourths, 72%"),
+        _HS([("0.09", 9), ("10%", 10), ("14%", 14), ("0.3", 30), ("0.4", 40)], "0.4 > 14%, 3 tenths = 0.3, 0.09 < 10%"),
+        _S(["Take 50 cubes in 2 colors: 40 red (40 fiftieths).", "Double everything to make it out of 100: 80 red out of 100 = 80%.", "80% is more than 78%."],
+           ["Bar of 50 parts with 40 shaded; double to 100 parts with 80 shaded.", "Compare 80 and 78."], "“Check what each number is out of.”", [DG(80), DG(78)]),
+        _S(["Shade a hundred square in 3 colors: Ali 25, Bea 30, Cal 20.", "Count the white squares: 25 = 25% left."], ["Bar of 100: 25, 30, 20 and ? left.", "100 − 75 = 25."],
+           "“Same form first, then compare, then what is left.”", [{"k": "decimalgrid", "shaded": 25, "shaded2": 50}, {"k": "barmodel", "mode": "partwhole", "whole": 100, "parts": [25, 30, 20, "?"], "unit": "%", "answer": 25}]),
+    ],
+    "exit": [
+        _HS([("4 fifths", 80), ("85%", 85)], "4 fifths < 85%"),
+        _HS([("13 hundredths", 13), ("21%", 21), ("7 tenths", 70), ("0.9", 90)], "13 hundredths, 21%, 7 tenths, 0.9"),
+    ],
+}
+for _k, _rows in _SUP.items():
+    assert len(_rows) == len(L[_k]), (_k, len(_rows), len(L[_k]))
+    for _p, _s in zip(L[_k], _rows):
+        _p["guide"] = _p["guide"] + _gd26(support=_s)
+L["warm4_guides"] = [
+    _gd26(intro="In this box we multiply 12 by 5.", steps=["10 × 5 = 50.", "2 × 5 = 10.", "50 + 10 = 60."], point="12 fives is 10 fives and 2 fives.",
+          ell="Frame: “12 times 5 is ___.”", tier2="Multiplication chart.", watch="Writing 17. Response: “5 groups of 12.”", tools=[{"k": "array", "rows": 5, "cols": 12, "split": 10}],
+          support=_S(["Make 5 rows of 12 counters.", "Split after 10: 50 and 10."], ["Draw a 5 by 12 array split at 10."], "“10 fives and 2 fives.”", [{"k": "array", "rows": 5, "cols": 12, "split": 10}])),
+    _gd26(intro="In this box we write 0.35 as a percent.", steps=["0.35 is 35 hundredths.", "Percent means out of 100.", "35%."], point="0.35 and 35% are both 35 out of 100.",
+          ell="Frame: “0.35 is ___%.”", tier2="Hundred square: shade 35.", watch="Writing 3.5% or 0.35%. Response: “How many hundredths?”", tools=[DG(35)],
+          support=_S(["Shade 35 squares of a hundred square.", "Read it: 35 hundredths = 0.35 = 35%."], ["Draw a hundred square. Shade 3 columns and 5 more squares."], "“35 out of 100.”", [DG(35)])),
+    _gd26(intro="In this box we solve d ÷ 4 = 9.", steps=["d shared into 4 groups gives 9 in each.", "So d = 4 × 9.", "d = 36."], point="Multiplying undoes dividing: 4 groups of 9 make d.",
+          ell="Frame: “d is ___.”", tier2="Counters: 4 groups of 9.", watch="Writing 13 (9 + 4). Response: “4 groups of 9.”",
+          tools=[{"k": "barmodel", "mode": "share", "total": "?", "groups": 4, "each": 9, "answer": 36}],
+          support=_S(["Make 4 groups of 9 counters.", "Put them together: 36."], ["Draw a bar of 4 parts with 9 in each. The whole is d."], "“4 groups of 9 make d.”",
+                     [{"k": "equalgroups", "groups": 4, "each": 9, "total": 36}])),
+    _gd26(intro="In this box we multiply 2,508 by 3.", steps=["8 × 3 = 24: write 4, exchange 2 tens.", "0 tens × 3 = 0, + 2 = 2. 5 hundreds × 3 = 15: write 5, exchange 1.", "2 thousands × 3 = 6, + 1 = 7: 7,524."],
+          point="We multiply each place by 3 and exchange 10 of a place for 1 of the next.", ell="Frame: “2,508 times 3 is ___.”", tier2="Place value counters: 3 rows of 2,508.",
+          watch="Writing 6,524 (lost the exchanged thousand). Response: “15 hundreds: exchange 10.”", tools=[{"k": "column", "op": "x", "a": 2508, "b": 3}],
+          support=_S(["Make 2,508 with place value counters 3 times.", "Put each place together and exchange: 7,524."], ["Area model: 2,000, 500, 8 across, 3 down.", "6,000 + 1,500 + 24 = 7,524."],
+                     "“Multiply each place, then add.”", [{"k": "pvchart", "digits": "2,508", "cols": ["Th", "H", "T", "O"]}, {"k": "column", "op": "x", "a": 2508, "b": 3}])),
+]
+for _w, _g in zip(L["warm4"], L["warm4_guides"]):
+    _w["guide"] = _g

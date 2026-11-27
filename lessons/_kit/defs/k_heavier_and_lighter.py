@@ -77,8 +77,8 @@ L = dict(
              work=choices(["A", "B"]), a="A (the heavier book goes down)"),
     ],
     exit=[
-        dict(wide=True, prompt="The apple side went down. Circle the word.", svg=balance("apple", "sweet", "left", s=80),
-             work='<p class="frame">The apple is ' + pick("heavier", "lighter") + ' than the sweets.</p>', a="heavier"),
+        dict(wide=True, prompt="The bucket side went down. Circle the word.", svg=balance("bucket", "ball", "left", s=80),
+             work='<p class="frame">The bucket is ' + pick("heavier", "lighter") + ' than the ball.</p>', a="heavier"),
         dict(wide=True, prompt="Circle all the words for the melon.", svg=one("melon", s=120), work=WORDS, a="heavy, large"),
     ],
 )
@@ -178,9 +178,108 @@ attach(L, {
           reveals="Predicts the tilt. Skip if overloaded.", tools=[SC(["apple"], ["cube"])]),
     ],
     "exit": [
-        N("In this problem the apple side went down.", "Down is heavier.", ["Circle heavier."], "Read the sentence aloud.",
+        N("In this problem the bucket side went down.", "The heavier side pulls down, so the bucket is heavier.", ["Find the lower side.", "Circle heavier."], "Read the sentence aloud.",
           "Read aloud; no prompting.", "Circling lighter. Note it.", reveals="Reads the tilt."),
         N("In this problem we describe a melon.", "A melon is heavy and large.", ["Read each word.", "Circle 2 words."], "Read each word aloud.",
           "Read aloud.", "Circling one word. Note it.", reveals="Describes an object with 2 attributes."),
     ],
 })
+
+# ---------- 26 Nov (Tim 1, 2, 3, 9): Visual / concrete support card on every problem, warm-up guides, pre-loaded tools ----------
+from lessons import _gd
+
+
+def S(concrete, visual, say, tools, ideas=None, ptools=None):
+    """one support card; ptools (optional) replaces the problem's own tools with pre-loaded ones."""
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    if ptools: d["_ptools"] = ptools
+    return d
+
+
+def add_support(L, cards):
+    for sec, lst in cards.items():
+        assert len(lst) == len(L[sec]), (sec, len(lst), len(L[sec]))
+        for p, c in zip(L[sec], lst):
+            kw = dict(p["guide"].kw)
+            c = dict(c)
+            if "_ptools" in c: kw["tools"] = c.pop("_ptools")
+            kw["support"] = c
+            p["guide"] = gd(**kw)
+
+
+def WG(intro, steps, point, ell, tier2, watch, tools, support):
+    return _gd(intro=intro, steps=steps, point=point, ell=ell, tier2=tier2, watch=watch, tools=tools, support=support)
+
+
+ARMS = "Stand with arms out like a scale."
+
+
+def HOLD(a, b, down):
+    """hands-on: hold the two things, then put them on a real balance."""
+    return [f"Hold a real {a} in one hand and a {b} in the other.", f"Feel which pulls your hand down: the {down}.",
+            f"Put both on a real balance scale: the {down} side goes down."]
+
+
+def DRAW(down, up):
+    return ["Draw the balance: a triangle and a line on top.", f"Draw the {down} on the low end and the {up} on the high end.",
+            f"Draw an arrow ↓ on the {down} side: heavier. Draw ↑ on the {up} side: lighter."]
+
+
+add_support(L, {
+    "prereq": [
+        S(HOLD("melon (or a big bottle of water)", "paper clip", "melon"), ["Draw the melon and the clip.", "Draw a big arrow ↓ under the melon: heavy."],
+          "“Heavy is hard to lift.”", [SC(["apple"], ["leaf"])]),
+        S(["Put out 5 red and 3 blue counters in 2 rows.", "Match each blue to a red.", "Red has 2 extra: more."], ["Draw lines from each blue dot to a red dot.", "Ring the red dots left over."],
+          "“The row with extra has more.”", [{"k": "compare", "a": 5, "b": 3}]),
+        S(HOLD("book", "pencil", "book"), ["Draw the book and the pencil.", "Draw a small arrow ↑ over the pencil: light."], "“Light is easy to lift.”", [SC(["cube"], ["leaf"])]),
+    ],
+    "ido": [
+        S(HOLD("apple", "sweet", "apple"), DRAW("apple", "sweet"), "“The apple pulls more, so its side goes down. The apple is heavier.”", [SC(["apple"], ["leaf"])]),
+        S(HOLD("book", "pencil", "book"), DRAW("book", "pencil"), "“The pencil side went up, so the pencil is lighter.”", [SC(["cube", "cube", "cube"], ["leaf"])]),
+        S(["Put 2 cubes on each side of a real balance.", "Look: neither side goes down.", "Add 1 cube to one side: now it goes down."], ["Draw the balance flat.", "Draw 2 cubes on each side.", "Write = between them."],
+          "“Level means the same mass.”", [SC(["cube", "cube"], ["cube", "cube"])]),
+    ],
+    "wedo": [
+        S(HOLD("can", "melon", "melon"), DRAW("melon", "can"), "“The melon side is lower: the melon is heavier.”", [SC(["cube"], ["apple"])]),
+        S(HOLD("blown-up balloon", "full can", "can"), DRAW("can", "balloon"), "“The balloon is bigger but lighter. The scale decides, not the size.”", [SC(["leaf"], ["cup"])]),
+        S(HOLD("bottle of water", "small ball", "bottle"), DRAW("bottle", "ball"), "“The ball is higher, so it is lighter.”", [SC(["cup"], ["ball"])]),
+        S(["Show a toy car and a real car picture.", "Ask: can you lift a real car? Is it big?", "Hold up a card for each word that fits: heavy, large."], ["Draw a car.", "Write heavy and large next to it.", "Cross out light and small."],
+          "“A real car is heavy and large: 2 words fit.”", [SC(["car"], ["ball"])]),
+    ],
+    "youdo": [
+        S(HOLD("book", "paper clip", "book"), DRAW("book", "clip"), "“Heavier goes down: the book.”", [SC(["cube", "cube", "cube"], ["leaf"])]),
+        S(HOLD("bucket of sand", "spoon", "bucket"), DRAW("bucket", "spoon"), "“Lighter goes up: the spoon.”", [SC(["cup", "cup"], ["leaf"])]),
+        S(["Put 3 cubes on each side of a real balance.", "Neither side goes down.", "Say: “the same”."], ["Draw the balance flat.", "Draw 3 cubes each side.", "Write = between them."],
+          "“Level means the same mass.”", [SC(["cube", "cube", "cube"], ["cube", "cube", "cube"])]),
+        S(HOLD("toy car", "ball", "car"), DRAW("car", "ball"), "“The car side is lower: the car is heavier than the ball.”", [SC(["car"], ["ball"])]),
+        S([ARMS, "Hold a ball in one hand and a bottle of water in the other.", "Let the bottle hand drop: the ball hand goes up. Match to picture A."], ["Draw the ball high and the bottle low.", "Find the picture that looks the same: A."],
+          "“Lighter goes up: in A the ball is up.”", [SC(["ball"], ["cup", "cup"])]),
+        S(HOLD("big empty bag", "full can", "can"), DRAW("can", "bag"), "“Bigger is not always heavier. The can side went down.”", [SC(["leaf"], ["cup"])]),
+        S(["Hold a real paper clip.", "Is it easy to lift? Is it small?", "Hold up the cards light and small."], ["Draw a paper clip.", "Write light and small next to it."],
+          "“A paper clip is light and small.”", [SC(["leaf"], ["cube"])]),
+        S(HOLD("book", "pencil", "book"), DRAW("book", "pencil") + ["Find the picture with the book low: A."], "“The heavier book goes down.”", [SC(["cube", "cube", "cube"], ["leaf"])]),
+    ],
+    "exit": [
+        S(HOLD("bucket of sand", "ball", "bucket") + ["(Reteach after the exit ticket.)"], DRAW("bucket", "ball"), "“Down is heavier: the bucket.”", [SC(["cup", "cup"], ["ball"])],
+          ptools=[SC(["cup", "cup"], ["ball"])]),
+        S(["Hold a real melon (or show one).", "Hard to lift? Big?", "Hold up heavy and large. (Reteach after the exit ticket.)"], ["Draw a melon.", "Write heavy and large next to it."],
+          "“A melon is heavy and large.”", [SC(["apple", "apple"], ["leaf"])], ptools=[SC(["apple", "apple"], ["leaf"])]),
+    ],
+})
+
+L["warm4_guides"] = [
+    WG("In this box we add 2 and 2.", ["Count the dots on one side: 2.", "Count on the other side: 3, 4.", "Write 4."], "Adding puts the two parts together: 2 and 2 make 4.",
+       "Frame: “2 and 2 make ___.”", "Put a cube on each dot.", "Writing 2. Response: “Count both sides.”", [{"k": "dotcards", "n": 4, "layout": "domino", "parts": [2, 2]}],
+       S(["Put 2 cubes and 2 cubes together.", "Count all: 4."], ["Draw 2 dots and 2 dots.", "Count all: 4."], "“2 and 2 make 4.”", [{"k": "fingers", "n": 4}])),
+    WG("In this box we count on to 50.", ["Read 47, 48, 49.", "Say the next number: 50.", "Write 50."], "After 49 the tens change: 4 tens and 9 ones, then 5 tens.",
+       "Frame: “After 49 comes ___.”", "Point along the hundred square.", "Writing 410. Response: “After 49 comes 50.”", [{"k": "hundred", "window": [41, 50], "hide": [50]}],
+       S(["Stand on 47 on a floor track.", "Step and say 48, 49, 50."], ["Draw boxes 47, 48, 49 and an empty box.", "Write 50."], "“49 and 1 more is 50.”", [{"k": "numbertrack", "from": 45, "to": 50, "hide": [50], "marker": 49}])),
+    WG("In this box we take 1 away from 6.", ["Count the balls: 6.", "Cross out 1.", "Count what is left: 5.", "Write 5."], "Taking away 1 leaves the number before: 5.",
+       "Frame: “6 take away 1 is ___.”", "Use 6 real counters and push 1 away.", "Writing 7. Response: “Take away makes it smaller.”", [{"k": "tenframe", "count": 6, "frames": 1}],
+       S(["Put 6 counters out.", "Take 1 away.", "Count what is left: 5."], ["Draw 6 dots.", "Cross out 1.", "Count the dots left: 5."], "“6 take away 1 leaves 5.”", [{"k": "fingers", "n": 6}])),
+    WG("In this box we find the difference between 7 and 4.", ["Line up the towers.", "Count the extra cubes on 7: 3.", "Write 3."], "The difference is how many more one tower has: the extra cubes.",
+       "Frame: “The difference is ___.”", "Build real towers of 7 and 4.", "Writing 7 or 11. Response: “Count only the extra cubes.”", [{"k": "compare", "a": 7, "b": 4}],
+       S(["Build towers of 7 and 4 cubes.", "Stand them side by side.", "Count the cubes sticking up: 3."], ["Draw 7 dots and 4 dots in 2 rows.", "Match them with lines.", "Count the dots left over: 3."],
+         "“7 is 3 more than 4.”", [{"k": "compare", "a": 7, "b": 4}, {"k": "counters", "n": 11}])),
+]

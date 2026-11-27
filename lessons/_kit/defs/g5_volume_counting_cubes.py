@@ -18,10 +18,9 @@ S_e2 = solid((0, 0, 0, 2, 2, 1), (0, 1, 1, 2, 2, 2), (0, 0, 1, 1, 1, 2), col="B"
 
 WARM4 = [
     calc("7 × 9 =", "63", "Multiply", "fluency"),
-    Wm(f'Find the area.{vis(para_lab(6, 4, w=220, hpx=110, off=60))}{big("{B} cm²")}', "24 cm²", "A parallelogram has base 6 cm and height 4 cm. Find the area.",
-       "Area", "last week"),
+    Wm(f'Convert to seconds.{big("3 minutes = {B} seconds")}', "180", "3 minutes = ___ seconds", "Time", "last week"),
     Wm(big(sf(3, 4) + " of 12 = {B}"), "9", "3/4 of 12 = ___", "Fractions", "last month"),
-    calc("0.6 × 4 =", "2.4", "Decimals", "last term"),
+    calc("5,204 − 1,867 =", "3,337", "Subtraction", "last term"),
 ]
 
 L = dict(
@@ -54,7 +53,7 @@ L = dict(
     wedo=[
         dict(prompt="Each cube is 1 cm³. Find the volume.", svg=cuboid(5, 2, 2, col="C"), work=LAY, a="10 × 2 = 20 cm³"),
         dict(prompt="Find the volume. Some cubes are hidden.", svg=S_w2, work=fr("{B} cubic units"), a="2 layers of 6 = 12, and 2 on top: 14 cubic units"),
-        dict(prompt="Tiny says the volume is 11 cm³. Is Tiny right? Explain.", svg=cuboid(3, 3, 2, col="B"), work=yes_no() + lines(1),
+        dict(prompt="Tiny says the volume is 11 cm³. Circle Yes or No. Explain.", svg=cuboid(3, 3, 2, col="B"), work=yes_no() + lines(1),
              a="No. 9 cubes in each layer and 2 layers: 9 × 2 = 18 cm³."),
     ],
     youdo=[
@@ -69,7 +68,7 @@ L = dict(
              work=tf_rows("3 long, 2 wide, 2 tall is 12 cubes.", "Hidden cubes do not count.", "4 layers of 5 cubes is 20 cm³."),
              a="True. False (hidden cubes fill space too). True."),
         dict(stars=3, work=True, multistep=True,
-             prompt="A box holds 3 layers of cubes. Each layer has 4 rows of 5 cubes. How many cubes fill the box?",
+             prompt="A box holds 3 layers of cubes. Each layer has 4 rows of 5 cubes. Find how many cubes fill the box.",
              a="1 layer: 4 × 5 = 20. 3 layers: 20 × 3 = 60 cubes."),
         dict(stars=3, prompt="Sara has 24 cubes. She makes a cuboid with all of them. Write a length, width and height.",
              work=fr("{B} × {B} × {B} = 24"), a="Any, e.g. 4 × 3 × 2, 6 × 2 × 2, 2 × 2 × 6, 8 × 3 × 1."),
@@ -88,7 +87,7 @@ L["guide"] = guide(
     dnm="Every layer of a cuboid is the same, so cubes in 1 layer × layers = volume. Hidden cubes fill space too. 1 cube = 1 cm³ (or 1 cubic inch).",
     model="Real cubes built into a cuboid, then pulled apart into layers; the picture with the layers drawn apart.",
     avoid="The formula length × width × height before layers make sense (next step). Counting only the faces you can see.",
-    strands=["multiply (fluency)", "area (last week)", "fractions (last month)", "decimals (last term)"],
+    strands=["multiply (fluency)", "time (last week)", "fractions (last month)", "subtraction (last term)"],
     checks=["Count 6 cubes.", "4 rows of 3 squares: 12.", "12 × 3 = 36."],
     gate="if counting cubes in a picture is not secure, build every shape with real cubes. Run the TA pre-teach: build 2 layers of 6 and count.",
     vocab=[("volume", "how many cubes fill a 3D shape"), ("cubic centimeter (cm³)", "1 cube, 1 cm on each edge"), ("layer", "1 flat level of cubes")],
@@ -107,7 +106,7 @@ L["guide"] = guide(
     stems="“There are ___ cubes in each layer.” “There are ___ layers.” “___ × ___ = ___ cm³.” “There is a hidden cube under ___.”",
     support="Centimeter cubes, inch cubes, the volume explorer tool, a cuboid to pull apart.",
 )
-finish_warm(L, WARM4, "Multiplication chart for box 1; grid paper for box 2; fraction bars for box 3; place value chart for box 4.")
+finish_warm(L, WARM4, "Multiplication chart for box 1; a clock with a second hand for box 2; fraction bars for box 3; place value counters for box 4.")
 L["learn_guide"] = gd(intro="In this part we learn 3 words: volume, cubic centimeter and layer.",
                       point="A cuboid is made of equal layers. Count the cubes in 1 layer, count the layers, multiply: that is the volume, because every layer is the same.",
                       ell="Lift 1 layer of real cubes: “1 layer.” Count the layers with fingers. Students echo “layer”.",
@@ -123,7 +122,7 @@ attach(L, {
           "Frame: “3 rows of 4 is 12.”", "Draw it on grid paper.", "Counting 1 by 1 and losing count. Response: “Count 1 row, then the rows.”", tools=[{"k": "grid", "cols": 4, "rows": 3}]),
         N("In this problem we multiply.", "12 × 3: 10 × 3 = 30 and 2 × 3 = 6, so 36.", ["10 × 3 = 30.", "2 × 3 = 6.", "30 + 6 = 36."],
           "Frame: “12 times 3 is 36.”", "Use base 10 blocks: 3 groups of 12.", "Writing 15. Response: “Times, not plus.”",
-          stuck="Gate: if counting cubes is not secure, build every shape.", tools=[{"k": "multchart"}]),
+          stuck="Gate: if counting cubes is not secure, build every shape.", tools=[{"k": "multchart", "col": 3, "hit": [12, 3]}]),
     ],
     "ido": [
         N("In this problem we count in layers.", "Each layer is 3 by 2 = 6 cubes. 3 equal layers: 6 × 3 = 18 cm³.", ["Count 1 layer: 6.", "Count the layers: 3.", "6 × 3 = 18.", "Write cm³."],
@@ -131,7 +130,7 @@ attach(L, {
           say="“How many cubes are in 1 layer? How many layers?”", tools=[V(3, 2, 3)]),
         N("In this problem some cubes are hidden.", "Count level by level from the bottom: 6, then 4, then 2. The bottom cubes hold up the top ones, so they are there: 12 cm³.",
           ["Bottom level: 3 by 2 = 6.", "Middle level: 2 by 2 = 4.", "Top level: 2.", "6 + 4 + 2 = 12."], "Frame: “There is a hidden cube under ___.”",
-          "Build it from the bottom up.", "Writing 9 (only seen cubes). Response: “What holds up the top cubes?”", say="“Are any cubes hidden? How do you know?”", tools=[CU]),
+          "Build it from the bottom up.", "Writing 9 (only seen cubes). Response: “What holds up the top cubes?”", say="“Are any cubes hidden? How do you know?”", tools=[V(3, 2, 1), V(2, 2, 1), V(1, 2, 1)]),
         N("In this problem the unit is cubic inches.", "Same counting, new unit: 4 by 3 = 12 in a layer, 2 layers: 24 cubic inches.",
           ["Count 1 layer: 12.", "Count the layers: 2.", "12 × 2 = 24.", "Write cubic inches."], "Frame: “The volume is 24 cubic inches.”",
           "Hold an inch cube and a centimeter cube.", "Writing cm³. Response: “Each cube is 1 cubic inch.”", tools=[V(4, 3, 2, "cubes")]),
@@ -140,7 +139,7 @@ attach(L, {
         N("In this problem we find the volume together.", "1 layer is 5 by 2 = 10. 2 layers: 10 × 2 = 20 cm³.", ["Count 1 layer.", "Count the layers.", "Multiply."],
           "Frame: “___ × ___ = ___ cm³.”", "Build 1 layer.", "Counting only the front. Response: “The layer goes back too.”", tools=[V(5, 2, 2)]),
         N("In this problem we count a stacked solid.", "The big part is 2 layers of 6 = 12. 2 more cubes on top: 14 cubic units.", ["Count the big part in layers.", "Count the cubes on top.", "Add."],
-          "Frame: “The volume is 14 cubic units.”", "Build it.", "Missing the hidden back cubes. Response: “Each layer is 3 by 2.”", tools=[CU]),
+          "Frame: “The volume is 14 cubic units.”", "Build it.", "Missing the hidden back cubes. Response: “Each layer is 3 by 2.”", tools=[V(3, 2, 2), V(1, 2, 1)]),
         N("In this problem we check what Tiny says.", "1 layer is 3 by 3 = 9. 2 layers: 18. Tiny added 9 + 2.", ["Count 1 layer: 9.", "Count the layers: 2.", "9 × 2 = 18.", "Tiny is not right."],
           "Frame: “Tiny is not right because ___.”", "Build 2 layers of 9.", "Agreeing with Tiny. Response: “2 layers of 9: is that 11?”", tools=[V(3, 3, 2)]),
     ],
@@ -155,7 +154,7 @@ attach(L, {
           "Frame: “The volume is 30 cubic inches.”", "Build it with inch cubes.", "Writing cm³. Response: “Read the unit.”", tell="“Check the unit: cubic inches.”", tools=[V(5, 2, 3, "cubes")]),
         N("In this problem we count a stacked solid.", "★★ Bottom 4 by 2 = 8, middle 2 by 2 = 4, top 1: 13 cubic units.", ["Count the bottom level.", "Count the middle level.", "Count the top.", "Add."],
           "Frame: “There is a hidden cube under ___.”", "Build from the bottom up.", "Missing hidden cubes. Response: “What holds up the top?”",
-          tell="“Count from the bottom up. Each level goes back too.”", tools=[CU]),
+          tell="“Count from the bottom up. Each level goes back too.”", tools=[V(4, 2, 1), V(2, 2, 1), V(1, 1, 1)]),
         N("In this problem we check 3 sentences.", "★★ 3 × 2 × 2 = 12 is true; hidden cubes count; 5 × 4 = 20 is true.", ["Read one sentence.", "Picture the cubes.", "Circle True or False."],
           "Teach True = right, False = not right.", "Build each one.", "Calling sentence 2 true. Response: “Does a hidden cube take up space?”", tell="“Build it in your mind.”", tools=[V(3, 2, 2)]),
         N("In this problem we solve a 2-step problem.", "★★★ 1 layer: 4 rows of 5 = 20. 3 layers: 20 × 3 = 60 cubes.", ["Find 1 layer: 4 × 5.", "Multiply by the layers: × 3.", "Write 60 cubes."],
@@ -174,3 +173,91 @@ attach(L, {
 })
 big_boxes(L)
 finish(L)
+
+
+# ---------- 26 Nov: visual / concrete support card on every problem + warm-up guides (def-only) ----------
+from lessons import _gd
+
+
+def _S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _add_support(L, S):
+    for sec, lst in S.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, s in zip(L[sec], lst):
+            g = p.get("guide", "")
+            ng = type(g)(g + _gd(support=s))
+            if hasattr(g, "kw"): ng.kw = dict(g.kw, support=s)
+            p["guide"] = ng
+
+
+def CS(l, w, h, unit="cm³"):
+    """a cuboid l × w × h: build 1 layer of cubes, stack the layers."""
+    lay = l * w
+    return _S([f"Build 1 layer: {w} rows of {l} cubes = {lay} cubes.", f"Build {h} layer{'s' if h > 1 else ''} the same and stack them.", f"Count: {lay} × {h} = {lay * h}."],
+              [f"Draw 1 layer on squared paper: {w} rows of {l}.", f"Write {lay} for each of the {h} layer{'s' if h > 1 else ''}."],
+              f"“Every layer is the same: {lay} cubes in each, {h} layer{'s' if h > 1 else ''}, {lay * h} {unit}.”",
+              [V(l, w, h, unit if unit in ("cm³", "cubes") else "cubes"), {"k": "array", "rows": w, "cols": l, "showTotal": True}])
+
+
+def ST(levels, say):
+    """a stacked solid: build level by level from the bottom."""
+    tot = sum(a * b for a, b in levels)
+    txt = " + ".join(str(a * b) for a, b in levels)
+    return _S(["Build the bottom level first with cubes.", "Build each level on top. Hidden cubes hold the top ones up.", f"Count level by level: {txt} = {tot}."],
+              ["Draw each level apart, like a plan from above.", f"Write the count under each level: {txt}."], say,
+              [V(a, b, 1) for a, b in levels][:3])
+
+
+_add_support(L, {
+    "prereq": [
+        CS(3, 1, 2, "cubes"),
+        _S(["Cover the rectangle with square tiles: 3 rows of 4.", "Count 1 row, then the rows: 12."], ["Draw it on squared paper: 4 × 3 = 12."], "“Rows times squares in a row.”",
+           [{"k": "array", "rows": 3, "cols": 4, "showTotal": True}]),
+        _S(["Make 3 groups of 12 with ten rods and cubes.", "3 tens and 6 ones: 36."], ["Area model: 10 × 3 and 2 × 3."], "“12 × 3 = 30 + 6.”",
+           [{"k": "multchart", "col": 3, "hit": [12, 3]}, {"k": "array", "rows": 3, "cols": 12}]),
+    ],
+    "ido": [CS(3, 2, 3), ST([(3, 2), (2, 2), (1, 2)], "“6 + 4 + 2 = 12. The bottom cubes are hidden but they are there.”"), CS(4, 3, 2, "cubic inches")],
+    "wedo": [CS(5, 2, 2), ST([(3, 2), (3, 2), (1, 2)], "“2 layers of 6 and 2 on top: 14.”"),
+             _S(["Build 1 layer: 3 rows of 3 = 9 cubes. Build a second layer.", "Count: 9 × 2 = 18, not 11."], ["Draw the 2 layers apart: 9 and 9."], "“Tiny added 9 + 2. 2 layers of 9 is 18.”",
+                [V(3, 3, 2), {"k": "array", "rows": 3, "cols": 3, "showTotal": True}])],
+    "youdo": [CS(4, 2, 1), CS(2, 2, 3),
+              _S(["Build A (3 by 2 by 2), B (4 by 1 by 2) and C (3 by 2 by 1).", "Count each: 12, 8, 6."], ["Draw each layer apart and count."], "“Count the cubes, not how tall it looks.”",
+                 [V(3, 2, 2), V(4, 1, 2), V(3, 2, 1)]),
+              CS(5, 2, 3, "cubic inches"), ST([(4, 2), (2, 2), (1, 1)], "“8 + 4 + 1 = 13. Count from the bottom up.”"),
+              _S(["Build 3 × 2 × 2: 12 cubes.", "Hide a cube behind others: it still fills space.", "Build 4 layers of 5: 20."], ["Draw each one in layers."], "“Hidden cubes count.”",
+                 [V(3, 2, 2), V(5, 1, 4)]),
+              CS(5, 4, 3, "cubes"),
+              _S(["Take 24 cubes. Build a layer (for example 4 by 3 = 12).", "Stack layers until all 24 are used: 2 layers.", "Try another: 6 by 2 and 2 layers."],
+                 ["Draw the layer and write the number of layers."], "“3 numbers that multiply to 24.”", [V(4, 3, 2), V(6, 2, 2)])],
+    "exit": [CS(3, 3, 2), ST([(2, 2), (1, 2), (1, 1)], "“4 + 2 + 1 = 7. The hidden cube counts.”")],
+})
+
+L["warm4_guides"] = [
+    gd(intro="In this box we multiply 7 × 9.", steps=["Think 7 × 10 = 70.", "Take away one 7: 63.", "Write 63."],
+       point="7 groups of 9 is 7 groups of 10 with 7 taken away.", ell="Frame: “7 times 9 is ___.”", tier2="Multiplication chart: column 9, down to row 7.",
+       watch="Writing 56 or 72. Response: “7 tens is 70. Take away 7.”", tools=[{"k": "multchart", "col": 9, "hit": [7, 9]}, {"k": "array", "rows": 7, "cols": 9}],
+       support=_S(["Make 7 rows of 9 counters.", "Add 1 to each row: 70. Take the 7 off: 63."], ["Draw a 7 by 9 array."], "“7 × 9 = 7 × 10 − 7.”", [{"k": "array", "rows": 7, "cols": 9}])),
+    gd(intro="In this box we convert 3 minutes to seconds.", steps=["1 minute = 60 seconds.", "3 minutes = 3 × 60.", "Write 180."],
+       point="Each minute is 60 seconds, so 3 minutes is 3 groups of 60.", ell="Frame: “3 minutes is ___ seconds.”", tier2="Conversion table: 1, 2, 3 minutes.",
+       watch="Writing 300. Response: “1 minute is 60 seconds.”", tools=[{"k": "convert", "pair": "min-s", "rows": [1, 2, 3]}, {"k": "timer"}],
+       support=_S(["Watch the second hand go round 3 times.", "Count 60, 120, 180."], ["Bar of 3 parts, 60 each."], "“3 groups of 60 seconds.”",
+                  [{"k": "convert", "pair": "min-s", "rows": [1, 2, 3]}, {"k": "barmodel", "mode": "equal", "groups": 3, "each": 60, "total": "?", "answer": 180}])),
+    gd(intro="In this box we find 3 quarters of 12.", steps=["Share 12 into 4 equal groups: 3 each.", "Take 3 groups: 9.", "Write 9."],
+       point="3 quarters is 3 of the 4 equal parts.", ell="Frame: “3 quarters of 12 is ___.”", tier2="12 counters in 4 groups.",
+       watch="Writing 3 (1 quarter only). Response: “That is 1 quarter. We need 3.”", tools=[{"k": "barmodel", "mode": "share", "total": 12, "groups": 4, "each": "?", "answer": 3}, {"k": "fractionbar", "den": 4, "shaded": 3}],
+       support=_S(["Take 12 counters. Share into 4 cups.", "Tip 3 cups together: 9."], ["Bar of 12 in 4 parts; shade 3."], "“Find 1 quarter, then take 3 of them.”",
+                  [{"k": "equalgroups", "groups": 4, "each": 3}, {"k": "fractionbar", "den": 4, "shaded": 3}])),
+    gd(intro="In this box we subtract 1,867 from 5,204.", steps=["Ones: 4 − 7. 0 tens: exchange 1 hundred, then 1 ten. 14 − 7 = 7.", "Tens: 9 − 6 = 3.", "Hundreds: 1 − 8: exchange 1 thousand. 11 − 8 = 3.", "Thousands: 4 − 1 = 3. Write 3,337."],
+       point="When a place does not have enough, we exchange 1 from the next place.", ell="Frame: “5,204 minus 1,867 is ___.”", tier2="Place value counters on a chart.",
+       watch="Writing 4,663 (smaller digit from bigger). Response: “4 − 7: do we have enough ones? Exchange.”",
+       tools=[{"k": "column", "op": "-", "a": "5,204", "b": "1,867"}, {"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": 5204}],
+       support=_S(["Show 5,204 with place value counters.", "Exchange where a place does not have enough.", "Take away 1,867."],
+                  ["Number line: 1,867 to 1,900 (33), to 5,200 (3,300), to 5,204 (4)."], "“33 + 3,300 + 4 = 3,337.”",
+                  [{"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": 5204}, {"k": "numberline", "from": 1800, "to": 5300, "step": 100, "labels": [1867, 1900, 5200, 5204], "jumps": [[1867, 1900, "+ 33"], [1900, 5200, "+ 3,300"], [5200, 5204, "+ 4"]]}])),
+]
+for w, g in zip(L["warm4"], L["warm4_guides"]): w["guide"] = g

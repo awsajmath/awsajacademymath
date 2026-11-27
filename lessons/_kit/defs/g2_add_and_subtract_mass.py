@@ -14,10 +14,10 @@ KG = fr("{B} kg {B} g")
 G = fr("{B} g")
 
 WARM4 = [
-    calc("400 + 300 =", "700", "Addition", "fluency"),
+    calc("40 + 30 =", "70", "Addition", "fluency"),
     Wm(wq("Read the mass.", dial(600, r=110, label_every=100)) + big("{B} g"), "600 g", "Read the mass. The pointer is on 600 g.", "Mass", "last week"),
     Wm(big("1 hour =") + big("{B} minutes"), "60", "1 hour = ___ minutes", "Time", "last month"),
-    calc("8 × 3 =", "24", "Multiplication", "last term"),
+    calc("5 × 3 =", "15", "Multiplication", "last term"),
 ]
 
 L = dict(
@@ -76,7 +76,7 @@ L = dict(
     ],
 )
 L["student_intro"] = "In this lesson we will add and subtract masses. We work with the kilograms and the grams apart."
-finish_warm(L, WARM4, "Use hundreds flats for 400 + 300; trace the dial from 0; use a clock with gears; count in 3s.")
+finish_warm(L, WARM4, "Use tens rods for 40 + 30; trace the dial from 0; use a clock with gears; count in 5s.")
 
 L["guide_src"] = "Guide D · WRM Y3 · Spring · Block 4 · Step 6 · Add and subtract mass"
 L["guide_url"] = "https://drive.google.com/file/d/1EhrwXnqp2dKr9z8LL2E6i50qvZWsoAP0/view"
@@ -177,9 +177,123 @@ attach(L, {
           tell="“Change kg to g. Then decide. Write why.”", reveals="Uses 1 kg = 1,000 g. Skip if overloaded.", tools=[CV, NL(0, 1000, 100, [[400, 1000, "+600"]])]),
     ],
     "exit": [
-        N("In this problem we find a total mass.", "3 kg 800 g.", ["Kilograms: 3.", "Grams: 800."], "Read the question aloud.", "Read aloud.",
-          "Writing 3 kg 8 g or 1 kg 200 g. Note it; do not correct now.", reveals="Adds kg and g apart."),
-        N("In this problem we find a difference.", "300 g.", ["Count on from 200 to 500."], "Read the question aloud.", "Read aloud.",
-          "Writing 700 g (adds). Note it for tomorrow.", reveals="Finds a difference by counting on."),
+        N("In this problem we find a total mass.", "Kilograms and grams are different sizes, so we add each part apart: 2 + 1 = 3 kg, 300 + 500 = 800 g.", ["Kilograms: 2 + 1 = 3.", "Grams: 300 + 500 = 800.", "3 kg 800 g."], "Read the question aloud.", "Read aloud.",
+          "Writing 3 kg 8 g or 1 kg 200 g. Note it; do not correct now.", reveals="Adds kg and g apart.", tools=[PW("?", "2 kg 300 g", "1 kg 500 g", "kg")]),
+        N("In this problem we find a difference.", "The difference is the gap between the 2 masses, so we count on from 200 g to 500 g: 300 g.", ["Start at 200.", "Count on 300, 400, 500: 3 hundreds.", "300 g."], "Read the question aloud.", "Read aloud.",
+          "Writing 700 g (adds). Note it for tomorrow.", reveals="Finds a difference by counting on.", tools=[NL(0, 600, 100, [[200, 500, "+300"]])]),
     ],
 })
+
+# ---------------------------------------------------------------- 26 Nov: support card on every problem + warm-up guides
+from lessons import _gd
+
+
+def _S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _add_support(L, sup):
+    for sec, lst in sup.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, s in zip(L[sec], lst):
+            p["guide"] = p["guide"] + _gd(support=s)
+
+
+_add_support(L, {
+    "prereq": [
+        _S(["Lay out 1 hundreds flat.", "Lay out 9 more flats.", "Count the flats: 10 hundreds.", "10 hundreds is 1,000."],
+           ["Draw a number line 0 to 1,000 in hundreds.", "Start at 100. Jump 900.", "Land on 1,000."],
+           "“1 hundred and 9 hundreds make 10 hundreds. 10 hundreds is 1,000.”", [NL(0, 1000, 100, [[100, 1000, "+900"]])]),
+        _S(["Make 400 with 4 hundreds flats.", "Add flats one at a time to make 700.", "Count the flats you added: 3.", "3 hundreds = 300."],
+           ["Draw a number line 0 to 1,000.", "Mark 400 and 700.", "Jump in 100s: 3 jumps.", "The gap is 300."],
+           "“The difference is the gap. How many hundreds from 400 to 700?”", [NL(0, 1000, 100, [[400, 700, "+300"]])]),
+        _S(["Hold a 1 kg bag of rice.", "Put ten 100 g weights on the other pan.", "The scale balances.", "Count in 100s to 1,000 g."],
+           ["Draw a bar for 1 kg.", "Split it into 10 parts of 100 g.", "Count the parts in 100s: 1,000 g."],
+           "“1 kg and 1,000 g are the same mass.”", [CV, SC(1000)]),
+    ],
+    "ido": [
+        _S(["Put 1 kg and 2 kg weights in one pile: 3 kg.", "Put 100 g and 700 g weights in another pile: 800 g.", "Say both piles: 3 kg 800 g."],
+           ["Draw a bar with 2 parts: 1 kg 100 g and 2 kg 700 g.", "Add the kg: 3 kg.", "Add the g: 800 g."],
+           "“Kilograms with kilograms. Grams with grams.”", [PW("?", "1 kg 100 g", "2 kg 700 g", "kg")]),
+        _S(["Put 700 g on one pan and 400 g on the other.", "Add 100 g weights to the 400 g pan until it balances.", "Count the weights: 3. 300 g."],
+           ["Draw a number line 0 to 800.", "Mark 400 and 700.", "Jump 100, 100, 100.", "The gap is 300 g."],
+           "“How much more do the crayons weigh? Count on from 400.”", [SC(700), SC(400), NL(0, 800, 100, [[400, 700, "+300"]])]),
+        _S(["Put a glass on the scale: 200 g.", "Pour in juice: 500 g.", "The juice made it go up from 200 to 500.", "500 − 200 = 300 g."],
+           ["Draw a bar: whole 500 g.", "Mark one part 200 g (glass).", "The other part is the juice: 300 g."],
+           "“The whole is glass and juice. Take away the glass. The rest is juice.”", [SC(200), SC(500), PW(500, 200)]),
+    ],
+    "wedo": [
+        _S(["Make 450 with 4 flats and 5 rods.", "Add 3 flats.", "Count: 7 flats, 5 rods. 750."],
+           ["Draw a number line 400 to 800.", "Start at 450. Jump 100, 100, 100.", "Land on 750."],
+           "“300 is 3 hundreds. Add 3 to the hundreds.”", [PW("?", 450, 300), NL(400, 800, 50, [[450, 750, "+300"]])]),
+        _S(["Show 2 kg weights and 9 hundred-gram weights.", "Take away 1 kg and 3 hundred-gram weights.", "Left: 1 kg and 6 hundred-gram weights."],
+           ["Draw a bar: whole 2 kg 900 g, part 1 kg 300 g.", "kg: 2 − 1 = 1.", "g: 900 − 300 = 600."],
+           "“Take away the kilograms. Then take away the grams.”", [PW("2 kg 900 g", "1 kg 300 g", "?", "kg")]),
+        _S(["Put out 7 and 3 hundred-gram weights: 10 of them.", "Swap the 10 weights for one 1 kg weight.", "Add it to the 5 kg: 6 kg."],
+           ["Draw 10 boxes of 100 g in a row.", "Ring all 10: 1,000 g = 1 kg.", "5 kg + 1 kg = 6 kg."],
+           "“5 kg 1,000 g and 6 kg are the same. 1,000 g is 1 kg.”", [CV, PW("?", "1 kg 700 g", "4 kg 300 g", "kg")]),
+    ],
+    "youdo": [
+        _S(["Put out 3 hundred-gram weights.", "Add 5 more.", "Count: 8 hundreds. 800 g."],
+           ["Draw a number line 0 to 1,000 in hundreds.", "Start at 300. Jump 500.", "Land on 800."],
+           "“3 hundreds and 5 hundreds make 8 hundreds.”", [PW("?", 300, 500), NL(0, 1000, 100, [[300, 800, "+500"]])]),
+        _S(["Put 4 cubes, 2 cubes and 1 cube in a line (1 cube = 1 kg).", "Count all the cubes: 7.", "7 kg."],
+           ["Draw a bar with 3 parts: 4, 2, 1.", "4 + 2 = 6. 6 + 1 = 7.", "The whole is 7 kg."],
+           "“Add all 3 bags. Touch each one.”", [NL(0, 10, 1, [[0, 4, "+4"], [4, 6, "+2"], [6, 7, "+1"]]), {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [4, 2, 1], "unit": "kg"}]),
+        _S(["Make 164 with base 10: 1 flat, 6 rods, 4 ones.", "Take away 6 ones: exchange 1 rod for 10 ones first.", "Take away 9 tens: exchange the flat for 10 rods.", "Left: 6 rods and 8 ones. 68."],
+           ["Draw a number line 96 to 164.", "Jump 4 to 100. Jump 64 to 164.", "4 + 64 = 68."],
+           "“Not enough ones? Exchange 1 ten for 10 ones.”", [col("-", 164, 96), NL(90, 170, 10, [[96, 100, "+4"], [100, 164, "+64"]])]),
+        _S(["Put 1 kg and 5 kg weights together: 6 kg.", "Put 250 g and 300 g together: 550 g.", "Say both: 6 kg 550 g."],
+           ["Draw a bar: 1 kg 250 g and 5 kg 300 g.", "Add the kg: 6.", "Add the g: 550."],
+           "“kg with kg. g with g.”", [PW("?", "1 kg 250 g", "5 kg 300 g", "kg")]),
+        _S(["Show 15 kg with cubes (1 cube = 1 kg). Take away 11: 4 cubes.", "Show 960 g with flats and rods. Take away 260: 700.", "4 kg 700 g."],
+           ["Draw a bar: whole 15 kg 960 g, part 11 kg 260 g.", "kg: 15 − 11 = 4.", "g: 960 − 260 = 700."],
+           "“Minus means take away. Take away the kg, then the g.”", [PW("15 kg 960 g", "11 kg 260 g", "?", "kg")]),
+        _S(["Put 3 kg and 1 kg weights together: 4 kg.", "Put 200 g and 600 g together: 800 g.", "Find 4 kg 800 g in the choices."],
+           ["Draw a bar: flour 3 kg 200 g, sugar 1 kg 600 g.", "Add kg, add g.", "Circle the match."],
+           "“Total means all together. Add.”", [PW("?", "3 kg 200 g", "1 kg 600 g", "kg")]),
+        _S(["Put the 2 boxes on a scale: 3 kg 700 g.", "Take out 500 g of apples.", "700 g − 500 g = 200 g. 3 kg 200 g."],
+           ["Bar 1: 2 kg 400 g + 1 kg 300 g = 3 kg 700 g.", "Bar 2: whole 3 kg 700 g, part 500 g.", "The rest: 3 kg 200 g."],
+           "“First all together. Then take some out.”", [PW("?", "2 kg 400 g", "1 kg 300 g", "kg"), PW("3 kg 700 g", "500 g", "?", "kg")]),
+        _S(["Put a 1 kg weight on one pan.", "Balance it with ten 100 g weights.", "Take away 4 of them: 6 left. 600 g."],
+           ["Draw a number line 0 to 1,000 g.", "Start at 1,000. Jump back 400.", "Land on 600: true."],
+           "“Change 1 kg into 1,000 g first.”", [CV, NL(0, 1000, 100, [[1000, 600, "−400"]])]),
+    ],
+    "exit": [
+        _S(["Put 2 kg and 1 kg weights together: 3 kg.", "Put 300 g and 500 g together: 800 g.", "3 kg 800 g."],
+           ["Draw a bar: 2 kg 300 g and 1 kg 500 g.", "Add kg. Add g."],
+           "“Kilograms with kilograms. Grams with grams.”", [PW("?", "2 kg 300 g", "1 kg 500 g", "kg")]),
+        _S(["Put 200 g on one pan and 500 g on the other.", "Add 100 g weights to the 200 g pan until it balances: 3."],
+           ["Draw a number line 0 to 600.", "Jump from 200 to 500 in 100s: 3 jumps."],
+           "“Count on from the smaller mass.”", [SC(200), SC(500), NL(0, 600, 100, [[200, 500, "+300"]])]),
+    ],
+})
+
+L["warm4_guides"] = [
+    _gd(intro="Box 1: we add 2 tens numbers.", steps=["4 tens and 3 tens.", "4 + 3 = 7.", "7 tens = 70."],
+        point="40 is 4 tens and 30 is 3 tens. Tens add like ones: 4 tens + 3 tens = 7 tens.",
+        ell="Frame: “40 + 30 = ___.”", tier2="Give tens rods to count.", watch="Writing 7. Response: “7 tens. How much is 7 tens?”",
+        tools=[{"k": "bundles", "tens": 7, "ones": 0}, NL(0, 100, 10, [[40, 70, "+30"]])],
+        support=_S(["Lay out 4 tens rods.", "Add 3 more rods.", "Count in tens: 10, 20 ... 70."], ["Draw a number line 0 to 100 in tens.", "Start at 40. Jump 3 tens.", "Land on 70."],
+                   "“4 tens and 3 tens make 7 tens.”", [{"k": "bundles", "tens": 7, "ones": 0}, NL(0, 100, 10, [[40, 70, "+30"]])])),
+    _gd(intro="Box 2: we read a scale.", steps=["Find 0.", "Count the numbers in 100s.", "Stop at the pointer: 600 g."],
+        point="Each number on the dial is 100 g more, so we count in 100s to the pointer.", ell="Frame: “The mass is ___ g.”",
+        tier2="Trace round the dial with a finger from 0.", watch="Reading the next number (700). Response: “Where does the pointer touch?”",
+        tools=[SC(600)],
+        support=_S(["Put 6 hundred-gram weights on a kitchen scale.", "Watch the pointer go to 600."], ["Draw the dial.", "Count 100, 200 ... 600 to the pointer."],
+                   "“Count in 100s round the dial.”", [SC(600)])),
+    _gd(intro="Box 3: we say a time fact.", steps=["The minute hand goes all the way round.", "That takes 60 minutes.", "Write 60."],
+        point="The minute hand goes round once in 1 hour, and the clock has 60 minutes round it.", ell="Frame: “1 hour = 60 minutes.”",
+        tier2="Turn a geared clock once from 3:00 to 4:00.", watch="Writing 100 or 12. Response: “Count the minutes in 5s round the clock.”",
+        tools=[{"k": "clock", "time": "3:00", "to": "4:00"}, {"k": "convert", "pair": "h-min", "rows": [1, 2]}],
+        support=_S(["Turn a clock's minute hand once round.", "Count in 5s at each number: 5, 10 ... 60."], ["Draw a clock face.", "Write 5, 10 ... 60 at the numbers."],
+                   "“One whole turn of the minute hand is 1 hour.”", [{"k": "clock", "time": "3:00", "to": "4:00"}])),
+    _gd(intro="Box 4: we multiply by 5.", steps=["5 × 3 is 3 groups of 5.", "Count in 5s: 5, 10, 15.", "Write 15."],
+        point="5 × 3 means 3 equal groups of 5, so we count in 5s 3 times.", ell="Frame: “3 groups of 5 is ___.”",
+        tier2="Use 3 hands of 5 fingers.", watch="Writing 8 (adds). Response: “× means groups. How many groups of 5?”",
+        tools=[{"k": "equalgroups", "groups": 3, "each": 5, "total": 15}],
+        support=_S(["Make 3 groups of 5 cubes.", "Count in 5s: 5, 10, 15."], ["Draw 3 rings with 5 dots each.", "Count in 5s."],
+                   "“3 groups of 5 is 15.”", [{"k": "equalgroups", "groups": 3, "each": 5, "total": 15}, {"k": "array", "rows": 3, "cols": 5}])),
+]

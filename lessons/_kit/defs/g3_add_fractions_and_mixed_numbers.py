@@ -417,7 +417,7 @@ L["guide"] = {
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep fraction strips and a number line on the tables.</p>
 <h4>Test formats practiced</h4><p>True or false equations (★ 2), “Explain why” (★★ 4), multiple choice (★★ 5 and We Do 2), a 2-step word problem with a working grid (★★★ 7).</p>
 <h4>Skip if overloaded</h4><p>Protect: fraction + whole number, then fraction + mixed number without crossing a whole. Leave the number line crossing and ★★★ until that is secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>1 and 4 fifths + 3 fifths = 2 and 2 fifths. Shows: crossing a whole and regrouping.</li><li>2 and 3 tenths + 6 tenths = 2 and 9 tenths. Shows: adding to a mixed number, no crossing (on the Extra Practice sheet when the exit does not fit in half a page).</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>1 and 4 fifths + 3 fifths = 2 and 2 fifths. Shows: crossing a whole and regrouping.</li><li>2 and 3 tenths + 6 tenths = 2 and 9 tenths. Shows: adding to a mixed number, no crossing.</li></ul>
 <h4>Show call</h4><p>Whitney: 1 and 2 fifths + 1 fifth = 4 fifths. “What mistake has Whitney made?” (Whitney added the whole number to the numerator; the total is 1 and 3 fifths.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: the 4 warm-up boxes and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“The denominators are the same, so I add the numerators.” · “I can partition ___ into ___ and ___.”</p><h4>Support</h4><p>Fraction strips and a number line.</p>""",
@@ -567,11 +567,104 @@ add_tools(L, "prereq", [[fbar(5, 17, 4)], [fbar(5, 4)], [fbar(5, 7, 2)]])
 add_tools(L, "ido", [[fbar(5, 7, 2)], [fbar(7, 13, 2)], [ntool(8, 2, 4, 6, [(2.75, 3), (3, 3.375)]), fbar(8, 27, 4)]])
 add_tools(L, "wedo", [[fbar(8, 29, 4)], [fbar(5, 9, 2)], [ntool(7, 1, 3, 4, [(11 / 7, 2), (2, 17 / 7)]), fbar(7, 17, 3)],
                       [fbar(9, 15, 2)]])
-add_tools(L, "youdo", [[fbar(8, 14, 2)], [fbar(4, 11, 3)], [fbar(5, 9, 2)], [fbar(8, 23, 3)], [ntool(9, 1, 3, 7), fbar(9, 21, 3)],
+add_tools(L, "youdo", [[fbar(8, 14, 2)], [fbar(4, 11, 3)], [fbar(5, 9, 2)], [fbar(8, 23, 3)], [ntool(9, 1, 3, 7, [(16 / 9, 2), (2, 21 / 9)]), fbar(9, 21, 3)],
                        [fbar(6, 32, 6)], [fbar(10, 63, 7)], [fbar(6, 15, 3), {"k": "grid", "cols": 16, "rows": 10}]])
-add_tools(L, "exit", [[fbar(10, 29, 3)], [ntool(5, 1, 3, 4)]])
+add_tools(L, "exit", [[fbar(10, 29, 3)], [ntool(5, 1, 3, 4, [(1.8, 2), (2, 2.4)]), fbar(5, 12, 3)]])
 big_boxes(L)
 fix_prompts(L)
+
+# ---------- Visual / concrete support card for every problem (QA 27 Nov), in the def order above ----------
+S = lambda concrete, visual, say, ideas, tools: dict(concrete=concrete, visual=visual, say=say, ideas=ideas, tools=tools)
+_SUP = {
+    "prereq": [
+        S(["Make 3 and 2 fifths: 3 whole strips and 2 fifth pieces.", "Push the 3 wholes to one side: 3.", "Push the 2 fifths to the other side: 2 fifths."],
+          ["Draw 3 full bars and 1 bar with 2 of 5 parts shaded.", "Ring the full bars: the whole number.", "Ring the 2 parts: the fraction."],
+          "“A mixed number is a whole number and a fraction. 3 and 2 fifths is 3 and 2 fifths more.”", "Start with 1 and 2 fifths.", [fbar(5, 17, 4)]),
+        S(["Take a fifths strip.", "Put 2 fifth pieces on it, then 2 more.", "Count the pieces: 4 fifths."], ["Draw a bar in 5 parts.", "Shade 2 parts, then 2 more in a new color.", "Count the shaded parts."],
+          "“The parts are fifths. We count how many fifths: 2 + 2 = 4.”", "Say it in words: 2 fifths and 2 fifths is 4 fifths.", [fbar(5, 4)]),
+        S(["Take 7 fifth pieces.", "Fill a fifths strip with 5 pieces: 1 whole.", "Put the 2 pieces left on a new strip."], ["Draw 2 bars in 5 parts.", "Shade 7 parts: fill the first bar first.", "Read it: 1 whole and 2 fifths."],
+          "“5 fifths make 1 whole. 7 fifths is 1 whole and 2 fifths.”", "Count the pieces aloud: 1 fifth ... 5 fifths is 1 whole.", [fbar(5, 7, 2)]),
+    ],
+    "ido": [
+        S(["Put 1 whole strip on the table.", "Put 2 fifth pieces next to it.", "Say: 1 and 2 fifths."], ["Draw 1 full bar.", "Draw a bar with 2 of 5 parts shaded.", "Write 1, then 2 over 5."],
+          "“The 1 is a whole bar. The 2 fifths sit next to it. Nothing joins the 1.”", "Hold up the whole, then the fifths: “1 ... and 2 fifths.”", [fbar(5, 7, 2)]),
+        S(["Make 1 and 3 sevenths with strips.", "Add 3 more seventh pieces.", "Count the sevenths: 6. The whole stays."], ["Draw 1 full bar and 1 bar in 7 parts.", "Shade 3 parts, then 3 more.", "Write 1 and 6 sevenths."],
+          "“Keep the whole. Add only the sevenths: 3 + 3 = 6.”", "Cover the whole bar with a card while you add the sevenths.", [fbar(7, 13, 2)]),
+        S(["Make 2 and 6 eighths with strips.", "Add 2 eighth pieces: the bar is full. That is 3.", "Add the last 3 eighths on a new strip."], ["Draw the number line from 2 to 4 in eighths.", "Jump 2 eighths to 3.", "Jump 3 more eighths: 3 and 3 eighths."],
+          "“2 more eighths make a whole. We split 5 eighths into 2 and 3.”", "Count each jump aloud: 7 eighths, 8 eighths is 3.", [ntool(8, 2, 4, 6, [(2.75, 3), (3, 3.375)])]),
+    ],
+    "wedo": [
+        S(["Make 3 whole strips and 3 eighth pieces.", "Add 2 eighth pieces.", "Count the eighths: 5. The 3 wholes stay."], ["Draw 3 full bars and a bar in 8 parts.", "Shade 3 parts, then 2 more.", "Write 3 and 5 eighths."],
+          "“The 3 is 3 whole bars. We only add the eighths: 3 + 2 = 5.”", "Cover the 3 full bars. Count only the eighths.", [fbar(8, 29, 4)]),
+        S(["Make 1 and 1 fifth with strips.", "Add 3 fifth pieces.", "Count: 1 whole and 4 fifths."], ["Draw 1 full bar and a bar in 5 parts.", "Shade 1 part, then 3 more.", "Find the choice that matches the bars."],
+          "“Keep the 1. Add the fifths: 1 + 3 = 4 fifths. The parts are still fifths.”", "Cross out each choice that lost the whole or changed the fifths.", [fbar(5, 9, 2)]),
+        S(["Make 1 and 4 sevenths with strips.", "Add 3 sevenths: the bar is full. That is 2.", "Add the last 3 sevenths on a new strip."], ["Draw the number line from 1 to 3 in sevenths.", "Jump 3 sevenths to 2.", "Jump 3 more sevenths: 2 and 3 sevenths."],
+          "“How many sevenths to make the next whole? 3. Then 3 more.”", "Fill the second bar first, then use the next bar.", [ntool(7, 1, 3, 4, [(11 / 7, 2), (2, 17 / 7)])]),
+        S(["Make 1 and 4 ninths with strips.", "Add 2 ninth pieces.", "Compare with Whitney: 7 ninths is less than 1 whole."], ["Draw 1 full bar and a bar in 9 parts.", "Shade 4 parts, then 2 more.", "Write 1 and 6 ninths. Compare with 7 ninths."],
+          "“The 1 is 1 whole bar, not 1 ninth. Whitney added it to the ninths.”", "Ask: is 7 ninths more or less than 1 whole?", [fbar(9, 15, 2)]),
+    ],
+    "youdo": [
+        S(["Make 1 and 1 eighth with strips.", "Add 5 eighth pieces.", "Count the eighths: 6. The whole stays."], ["Draw 1 full bar and a bar in 8 parts.", "Shade 1 part, then 5 more.", "Write 1 and 6 eighths."],
+          "“The whole bar stays. Add only the eighths: 1 + 5 = 6.”", "Count the eighths aloud as you add each piece.", [fbar(8, 14, 2)]),
+        S(["Put 2 whole fourths strips on the table.", "Put 3 fourth pieces next to them.", "Say: 2 and 3 fourths."], ["Draw 2 full bars.", "Draw a bar with 3 of 4 parts shaded.", "Write 2, then 3 over 4."],
+          "“The 2 is 2 whole bars. The 3 fourths sit next to them.”", "Hold up the wholes, then the fourths: “2 ... and 3 fourths.”", [fbar(4, 11, 3)]),
+        S(["Build each left side with strips.", "Add the pieces.", "Does it match the right side? Circle True or False."], ["Draw bars for one row.", "Shade the whole bars and the parts.", "Compare the bars with the right side."],
+          "“3 + 1 sixth keeps 3 wholes: 3 and 1 sixth, not 4 sixths.”", "Check one row at a time. Cover the other rows.", [fbar(6, 19, 4), fbar(5, 9, 2)]),
+        S(["Make 2 whole eighths strips.", "Put 4 eighth pieces on a third strip, then 3 more.", "Count: 2 and 7 eighths."], ["Shade 2 full bars.", "Shade 4 parts of the third bar, then 3 more.", "Count the shaded eighths in the third bar: 7."],
+          "“2 means 2 whole bars. Shade every part of them first.”", "Shade the 2 full bars together with the student.", [fbar(8, 23, 3)]),
+        S(["Make 1 and 7 ninths with strips.", "Add 2 ninths: the bar is full. That is 2.", "Add the last 3 ninths on a new strip."], ["Draw the number line from 1 to 3 in ninths.", "Jump 2 ninths to 2.", "Jump 3 more ninths: 2 and 3 ninths."],
+          "“Start on 1 and 7 ninths. 2 ninths make 2. Then 3 more.”", "Count each jump aloud. Stop at 5 jumps.", [ntool(9, 1, 3, 7, [(16 / 9, 2), (2, 21 / 9)])]),
+        S(["Make 4 and 3 sixths with strips.", "Add 5 sixth pieces: fill the bar with 3, that is 5.", "Put the last 2 sixths on a new strip: 5 and 2 sixths."], ["Draw 2 bars in 6 parts.", "Shade 3 parts, then 5 more: fill the first bar first.", "Count: 1 more whole and 2 sixths."],
+          "“8 sixths is more than 1 whole. Add that whole to the 4.”", "Do 3 sixths + 5 sixths first. Then add the 4.", [fbar(6, 32, 6)]),
+        S(["Take 13 tenth pieces.", "Fill a tenths strip with 10: 1 whole.", "3 pieces are left: 1 and 3 tenths. Add it to the 5."], ["Draw 2 bars in 10 parts.", "Shade 13 parts: fill the first bar.", "Write 5 + 1 and 3 tenths = 6 and 3 tenths."],
+          "“10 tenths make 1 whole. 13 tenths has 1 whole in it.”", "Ask: is 13 tenths more than 10 tenths?", [fbar(10, 13, 2), fbar(10, 63, 7)]),
+        S(["Make each day with sixths strips: 1 and 2 sixths, 3 sixths, 4 sixths.", "Put all the sixth pieces together: 9 sixths.", "Fill a strip with 6: 1 whole. 3 are left.", "Add the 1 whole from Sunday: 2 and 3 sixths."],
+          ["Draw a bar in 6 parts for each day.", "Shade 2, then 3, then 4 parts.", "Fill whole bars first. Count the wholes and the sixths."],
+          "“Add the sixths first: 2 + 3 + 4 = 9 sixths. 6 sixths make 1 whole.”", "Add 2 days first, then the third day.", [fbar(6, 15, 3)]),
+    ],
+    "exit": [
+        S(["Make 2 and 3 tenths with strips.", "Add 6 tenth pieces.", "Count the tenths: 9. The 2 wholes stay."], ["Draw 2 full bars and a bar in 10 parts.", "Shade 3 parts, then 6 more.", "Write 2 and 9 tenths."],
+          "“Keep the whole. Add the tenths: 3 + 6 = 9.”", "Exit ticket: support only after the student tries alone.", [fbar(10, 29, 3)]),
+        S(["Make 1 and 4 fifths with strips.", "Add 1 fifth: the bar is full. That is 2.", "Add the last 2 fifths on a new strip."], ["Draw the number line from 1 to 3 in fifths.", "Jump 1 fifth to 2.", "Jump 2 more fifths: 2 and 2 fifths."],
+          "“1 more fifth makes a whole. Then 2 more fifths.”", "Exit ticket: support only after the student tries alone.", [ntool(5, 1, 3, 4, [(1.8, 2), (2, 2.4)])]),
+    ],
+}
+for _sec, _ss in _SUP.items():
+    assert len(_ss) == len(L[_sec]), _sec
+    for _p, _s in zip(L[_sec], _ss):
+        _p["guide"] = _p.get("guide", "") + _gd(support=_s)
+
+# ---------- Warm-up teacher wording, tools and support for each of the 4 boxes (QA 27 Nov) ----------
+L["warm4_guides"] = [
+    _gd(intro="In this box we find the total of the QR notes.", steps=["Find the QR 5 note.", "Count on QR 1, then QR 1: 6, 7.", "Write QR 7."],
+        point="Start with the biggest note, then count on. QR 5 + QR 1 + QR 1 = QR 7.", ell="Frame: “The total is QR ___.”", tier2="Give play QR notes: QR 5 and 2 × QR 1.",
+        watch="Writing QR 3 (counting the notes). Response: “Count the value on each note, not the notes.”",
+        tools=[{"k": "coins", "bills": [5, 1, 1], "grade": "Grade 3", "total": False}],
+        support=dict(concrete=["Put down play notes: QR 5, QR 1, QR 1.", "Touch the QR 5 and say 5.", "Touch each QR 1 and count on: 6, 7."],
+                     visual=["Draw 3 rectangles: 5, 1, 1.", "Draw jumps on a number line: 5, then +1, +1."],
+                     say="“Start with the biggest note. Count on the rest.”", ideas="Swap the order: QR 1 + QR 1 + QR 5 is still QR 7.",
+                     tools=[{"k": "coins", "bills": [5, 1, 1], "grade": "Grade 3", "total": False}])),
+    _gd(intro="In this box we multiply 7 × 6.", steps=["Read 7 × 6: 7 groups of 6.", "Use 5 × 6 = 30.", "Add 2 more 6s: 30 + 12 = 42."],
+        point="7 × 6 is 7 groups of 6. 5 groups of 6 is 30, and 2 more groups is 12, so 42.", ell="Frame: “7 × 6 = ___.”", tier2="Give a multiplication chart, 6s column.",
+        watch="Writing 13 (7 + 6). Response: “× means groups. 7 groups of 6.”", tools=[{"k": "multchart", "col": 6, "hit": [7, 6]}, {"k": "array", "rows": 7, "cols": 6, "split": 5}],
+        support=dict(concrete=["Make 7 cups with 6 counters in each.", "Count in 6s: 6, 12 ... 42."], visual=["Draw an array: 7 rows of 6 dots.", "Draw a line after 5 rows: 30 and 12."],
+                     say="“7 × 6 is 5 sixes and 2 more sixes: 30 + 12.”", ideas="Use 6 × 6 = 36, then 1 more 6.", tools=[{"k": "array", "rows": 7, "cols": 6, "split": 5}])),
+    _gd(intro="In this box we add 356 + 248.", steps=["Write the numbers in columns.", "Ones: 6 + 8 = 14. Write 4, exchange 1 ten.", "Tens: 5 + 4 + 1 = 10. Write 0, exchange 1 hundred.", "Hundreds: 3 + 2 + 1 = 6. Answer: 604."],
+        point="When a column makes 10 or more, we exchange 10 for 1 in the next column.", ell="Frame: “356 + 248 = ___.”", tier2="Give base 10 blocks and a place value chart.",
+        watch="Writing 594 (forgets the exchanged ten). Response: “Did you add the 1 you exchanged?”", tools=[{"k": "column", "op": "+", "a": 356, "b": 248}],
+        support=dict(concrete=["Build 356 and 248 with base 10.", "Put the ones together: 14. Exchange 10 ones for 1 ten.", "Put the tens together: 10 tens. Exchange for 1 hundred.", "Count: 6 hundreds, 0 tens, 4 ones."],
+                     visual=["Draw a place value chart H T O.", "Write both numbers.", "Show each exchange with a small 1."],
+                     say="“10 ones make 1 ten. 10 tens make 1 hundred.”", ideas="Estimate first: 350 + 250 = 600.", tools=[{"k": "column", "op": "+", "a": 356, "b": 248}, {"k": "pvchart", "digits": 604, "cols": ["H", "T", "O"]}])),
+    _gd(intro="In this box we solve a 2-step problem about dates.", steps=["Find all the dates: 3 × 8 = 24.", "Ali eats 5: 24 − 5 = 19.", "Write 19 dates."],
+        point="2 steps: multiply to find all the dates, then subtract the dates Ali eats.", ell="Pre-teach “bag” and “eats”. Frame: “___ dates are left.”", tier2="Give 3 cups and 24 counters.",
+        watch="Writing 24 (stops after step 1). Response: “Read again: Ali eats 5. What is left?”",
+        tools=[{"k": "equalgroups", "groups": 3, "each": 8, "total": 24, "item": "dates"}, {"k": "barmodel", "mode": "partwhole", "whole": 24, "parts": [5, "?"], "answer": 19}],
+        support=dict(concrete=["Put 8 counters in each of 3 cups.", "Count all: 24.", "Take away 5 counters. Count what is left: 19."],
+                     visual=["Draw 3 bags with 8 dots in each.", "Cross out 5 dots.", "Count the dots left."],
+                     say="“First find all the dates. Then take away the dates Ali eats.”", ideas="Act it out: one student is Ali and eats 5 counters.",
+                     tools=[{"k": "equalgroups", "groups": 3, "each": 8, "total": 24, "item": "dates"}])),
+]
+for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g
 
 # You Do order: the first ★, ★★ (explain why) and ★★★ (word problem with a working grid) always stay on the sheet
 L["youdo"] = [L["youdo"][i] for i in (0, 2, 1, 6, 5, 3, 7, 4)]

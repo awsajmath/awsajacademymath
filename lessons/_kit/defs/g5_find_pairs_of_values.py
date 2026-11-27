@@ -36,9 +36,10 @@ def ptab(a, b, avals, bvals, cw=78, rh=64, fs=36):
 
 WARM4 = [
     calc("12 × 12 =", "144", "Multiply", "fluency"),
-    calc("−3 + 8 =", "5", "Negative numbers", "last week"),
-    Wm(wq("Simplify the ratio.", None, "4 : 8 = 1 : {B}"), "2", "4 : 8 = 1 : ___", "Ratio", "last week"),
-    Wm(wq("Find the mean of 3, 5 and 7.", None, "{B}"), "5", "The mean of 3, 5 and 7 = ___", "Statistics", "last term"),
+    Wm(wq("Round 7,350 to the nearest thousand.", None, "{B}"), "7,000", "Round 7,350 to the nearest thousand.", "Place value", "last term"),
+    Wm(wq("Convert to grams.", None, "2 kg = {B} g"), "2,000", "2 kg = ___ g", "Measurement", "last month"),
+    Wm(wq("A right angle is split into 2 angles. One is 35°. Find the other.", None, "{B}°"), "55°",
+       "A right angle is split into 2 angles. One is 35°. Find the other.", "Geometry", "last term"),
 ]
 
 L = dict(
@@ -93,7 +94,7 @@ L = dict(
     ],
 )
 L["student_intro"] = "In this lesson we will find pairs of values. We fix one number, then work out the other."
-finish_warm(L, WARM4, "Give a multiplication chart for box 1, a number line for box 2, counters for box 3 and grid paper for box 4.")
+finish_warm(L, WARM4, "Give a multiplication chart for box 1, a number line for box 2, a conversion table for box 3 and a square corner card for box 4.")
 
 L["guide_src"] = "Guide D · WRM Y6 · Spring · Block 2 · Step 9 · Find pairs of values"
 L["guide"] = guide(
@@ -101,7 +102,7 @@ L["guide"] = guide(
     dnm="go in order from 0 so no pair is missed; 0 counts; a = 1, b = 4 and a = 4, b = 1 are different pairs. ab means a × b.",
     model="A 2-row table: the first unknown fixed in order (0, 1, 2 ...), the second written underneath. Shapes first (circle + square = 5), then letters.",
     avoid="Negative numbers and decimals (not the focus); guessing pairs at random; reading ab as a 2-digit number.",
-    strands=["multiply (fluency)", "negative numbers (last week)", "ratio (last week)", "the mean (last term)"],
+    strands=["multiply (fluency)", "place value (last term)", "measurement (last month)", "geometry (last term)"],
     checks=["18 ÷ 3 = 6.", "a + 3 = 10, so a = 7.", "A factor pair of 12: 3 × 4."],
     gate="if one-unknown equations (a + 3 = 10) are not secure, solve those with a bar model first.",
     vocab=[("unknown", "a letter for a number we do not know"), ("pair of values", "2 numbers that make it true"), ("systematic", "in order")],
@@ -182,3 +183,112 @@ attach(L, {
           "Writing sums. Note it.", reveals="Uses factor pairs."),
     ],
 })
+
+
+# ---------- qw7 (27 Nov): every problem's tools pre-loaded + a visual / concrete support card; warm-up guides ----------
+import json as _json, html as _html, re as _re
+
+
+def _sup(L, S):
+    """S: {part: [(tools, concrete, visual, say), ...]} one per problem. tools None keeps the problem's own pre-loaded
+    tools row. Tools row first, support card last (def-only)."""
+    for sec, lst in S.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, (tools, conc, vis, say) in zip(L[sec], lst):
+            g0 = p.get("guide", "")
+            m = _re.match(r'^<div class="gtools" data-tools="([^"]*)"></div>', str(g0))
+            if tools is None:
+                tools = _json.loads(_html.unescape(m.group(1)))
+            g = str(g0)[m.end():] if m else str(g0)
+            g = (f'<div class="gtools" data-tools="{_html.escape(_json.dumps(tools))}"></div>' + g
+                 + _gd(support=dict(concrete=conc, visual=vis, say=say, tools=tools)))
+            ng = type(g0)(g) if isinstance(g0, str) else g
+            if hasattr(g0, "kw"): ng.kw = dict(g0.kw, tools=tools, support=dict(concrete=conc, visual=vis, say=say, tools=tools))
+            p["guide"] = ng
+
+
+_W = lambda intro, steps, point, ell, tier2, watch, tools, sup: _gd(intro=intro, steps=steps, point=point, ell=ell, tier2=tier2, watch=watch,
+                                                                     tools=tools, support=dict(zip(("concrete", "visual", "say"), sup), tools=tools))
+from lessons import _gd
+
+
+def DT(a, b, avals, bvals, title=""):
+    """a 2-row table tool: row a fixed, row b tap-to-show."""
+    return {"k": "datatable", "corner": a, "cols": [str(v) for v in avals], "rows": [b], "data": [["?"] * len(bvals)],
+            "answers": [str(v) for v in bvals], **({"title": title} if title else {})}
+
+
+PW = lambda whole, parts: {"k": "barmodel", "mode": "partwhole", "whole": whole, "parts": parts}
+FP = lambda n: {"k": "factorpairs", "n": n}
+_sup(L, {
+    "prereq": [
+        ([{"k": "multchart", "col": 3, "hit": [6, 3]}, {"k": "barmodel", "mode": "share", "total": 18, "groups": 3, "each": "?", "answer": 6}],
+         ["Take 18 counters.", "Share into 3 equal groups.", "Count one group: 6."], ["Draw a bar of 18 cut into 3 equal parts.", "Each part is 6."], "“18 ÷ 3 asks: 3 groups of what make 18?”"),
+        ([PW(10, ["a", 3]), {"k": "numberline", "from": 0, "to": 10, "jumps": [[3, 10, "7"]]}],
+         ["Put 10 counters in a cup.", "Take out 3 that we know.", "Count the rest: 7 is a."], ["Part-whole bar: whole 10, parts a and 3.", "10 − 3 = 7."], "“a and 3 make 10, so a is 10 take away 3.”"),
+        ([{"k": "array", "rows": 3, "cols": 4, "showTotal": True}, FP(12)],
+         ["Take 12 counters.", "Make 3 rows of 4.", "Try 5 rows of 2: only 10. Not 12."], ["Draw a 3 by 4 rectangle of dots.", "Rows × columns = 12."], "“A factor pair multiplies to make 12. 6 + 6 adds.”"),
+    ],
+    "ido": [
+        ([DT("a", "b", [0, 1, 2, 3, 4, 5], [5, 4, 3, 2, 1, 0]), {"k": "partwhole", "whole": 5, "parts": [0, 5]}],
+         ["Take 5 counters and 2 cups, a and b.", "Put 0 in a, 5 in b. Move 1 counter at a time from b to a.", "Write each pair: 6 pairs."],
+         ["Draw the table a = 0 to 5.", "Under each a write 5 − a."], "“Each move keeps 5 counters in all, so every pair makes 5.”"),
+        ([DT("a", "b", [1, 3, 5, 15], [15, 5, 3, 1]), FP(15)],
+         ["Take 15 counters.", "Make equal rows: 1 row of 15, 3 rows of 5.", "Turn each array: 5 rows of 3, 15 rows of 1."], ["Draw the arrays 1 × 15 and 3 × 5.", "2 and 4 rows leave some over."], "“Only factor pairs work, because a and b are whole numbers.”"),
+    ],
+    "wedo": [
+        ([DT("e", "f", [6, 7, 8, 9, 10], [0, 1, 2, 3, 4]), {"k": "numberline", "from": 0, "to": 10, "jumps": [[10, 4, "− 6"]]}],
+         ["Make e with counters (6, then 7 ... 10).", "Take away 6 each time.", "What is left is f."], ["Number line 0 to 10.", "Jump back 6 from each e: f is where you land."], "“e − f = 6, so f is always 6 less than e.”"),
+        ([DT("a", "b", [1, 2, 3], [18, 9, 6]), FP(18)],
+         ["Take 18 counters.", "Make 1 row, then 2 rows, then 3 rows.", "Count in each row: 18, 9, 6."], ["Draw arrays 1 × 18, 2 × 9, 3 × 6.", "The rows are a. The columns are b."], "“ab means a × b. Each array is a pair.”"),
+        ([DT("pair", "2a + b", ["a)", "b)", "c)", "d)"], [9, 10, 11, 9]), {"k": "barmodel", "mode": "partwhole", "whole": 10, "parts": [3, 3, 4]}],
+         ["Take 10 counters.", "For a = 3: make 2 groups of 3 (6).", "4 counters are left: b = 4."], ["Bar of 10: two parts of a, one part b.", "3 + 3 + 4 = 10."], "“2a is 2 groups of a. Then add b.”"),
+    ],
+    "youdo": [
+        ([DT("a", "b", [0, 1, 2, 3, 4], [4, 3, 2, 1, 0]), {"k": "partwhole", "whole": 4, "parts": [0, 4]}],
+         ["Take 4 counters and 2 cups.", "Start with 0 in a. Move 1 at a time.", "Write each pair."], ["Table a = 0 to 4.", "b = 4 − a under each."], "“In order from 0, so we miss no pair.”"),
+        ([DT("m", "n", [1, 2, 3], [12, 6, 4]), FP(12)],
+         ["Take 12 counters.", "Make 1, 2, 3 equal rows.", "Count in each row: 12, 6, 4."], ["Draw arrays 1 × 12, 2 × 6, 3 × 4."], "“m × n = 12: the rows and columns make a factor pair.”"),
+        ([DT("x", "y", [3, 7], [7, 3]), PW(10, [3, "y"])],
+         ["Take 10 counters.", "Put 3 in x. Count the rest for y: 7.", "Put 7 in x. The rest: 3."], ["Part-whole bar: whole 10, parts x and y."], "“x and y always make 10.”"),
+        ([DT("pair", "p − q", ["a)", "b)", "c)", "d)"], [5, 5, "no", 5]), {"k": "numberline", "from": 0, "to": 12, "jumps": [[4, 9, "5"], [7, 12, "5"]]}],
+         ["Make p with counters.", "Take away q.", "5 left? Circle it."], ["Number line: from q, count on to p.", "A jump of 5 is a pair."], "“p − q = 5: p is 5 more than q. 4 − 9 does not work.”"),
+        ([{"k": "array", "rows": 3, "cols": 3, "showTotal": True}, {"k": "multchart", "col": 3, "hit": [3, 3]}],
+         ["Test each line with counters.", "4 + 5: 9 counters. 3 rows of 3: 9, not 6.", "6 shared into 2 groups: 3 each."], ["Draw 3 rows of 3 dots: 9.", "So ab = 6 is false."], "“ab means a × b: 3 × 3 = 9.”"),
+        ([DT("a", "b", [0, 1, 2, 3, 4], [12, 9, 6, 3, 0]), {"k": "barmodel", "mode": "partwhole", "whole": 12, "parts": [2, 2, 2, 6]}],
+         ["Take 12 counters.", "Make 3 groups of a (a = 2: 3 groups of 2 = 6).", "The rest is b: 6."], ["Bar of 12: three parts of a, one part b.", "Fill the table from a = 0."], "“3a is 3 groups of a. b is what is left of 12.”"),
+        ([DT("pens", "pencils", [1, 2, 3], [5, 3, 1]), {"k": "coins", "bills": [1, 1, 1, 1, 1, 1, 1], "price": "QR 7", "grade": "Grade 5"}],
+         ["Take 7 QR 1 notes.", "1 pen: pay 2 notes, 5 notes left: 5 pencils.", "2 pens: 4 notes, 3 left. 3 pens: 6 notes, 1 left."], ["Bar of QR 7: pen parts of 2, pencil parts of 1.", "Fill the table."], "“Fix the pens first. The money left buys pencils.”"),
+        ([DT("a", "b", [2], [6]), {"k": "barmodel", "mode": "partwhole", "whole": 18, "parts": [6, 6, 6]}],
+         ["Make 2 groups of 6 counters (ab = 2 × 6).", "Add 6 more (+ b).", "Count: 18. Both 2 and 6 are even."], ["Bar of 18: 2 parts of 6, then 1 more 6."], "“One example that works with even numbers shows Tiny is wrong.”"),
+    ],
+    "exit": [
+        ([DT("a", "b", list(range(9)), [8, 7, 6, 5, 4, 3, 2, 1, 0]), {"k": "partwhole", "whole": 8, "parts": [0, 8]}],
+         ["Take 8 counters and 2 cups.", "Start with 0 in a. Move 1 at a time.", "Write all 9 pairs."], ["Table a = 0 to 8.", "b = 8 − a."], "“In order from 0 to 8: 9 pairs.”"),
+        ([FP(24), {"k": "array", "rows": 4, "cols": 6, "showTotal": True}],
+         ["Take 24 counters.", "Make equal rows: 1, 2, 3, 4 rows.", "Write each pair."], ["Draw arrays 1 × 24, 2 × 12, 3 × 8, 4 × 6."], "“Each array is a pair for ab = 24.”"),
+    ],
+})
+
+L["warm4_guides"] = [
+    _W("In this box we multiply 12 × 12.", ["Think 10 × 12 = 120.", "Add 2 × 12 = 24.", "Write 144."],
+       "12 groups of 12 is 10 groups of 12 and 2 more groups of 12.", "Frame: “12 times 12 is ___.”", "Multiplication chart: column 12, down to row 12.",
+       "Writing 124 or 142. Response: “10 twelves is 120. 2 more twelves?”", [{"k": "multchart", "col": 12, "hit": [12, 12]}, {"k": "array", "rows": 12, "cols": 12}],
+       (["Make 12 rows of 12 on grid paper.", "Shade 10 rows (120), then 2 rows (24)."], ["Area model: 12 split into 10 and 2.", "120 + 24 = 144."], "“12 × 12 is 10 twelves and 2 twelves.”")),
+    _W("In this box we round 7,350 to the nearest thousand.", ["Find the thousands before and after: 7,000 and 8,000.", "Look at the hundreds: 3.", "Closer to 7,000."],
+       "7,350 is less than halfway (7,500), so it is closer to 7,000.", "Frame: “7,350 is closer to ___.”", "Number line 7,000 to 8,000.",
+       "Writing 8,000 or 7,400. Response: “Thousands only. Is it past 7,500?”",
+       [{"k": "numberline", "from": 7000, "to": 8000, "step": 100, "labels": [7000, 7500, 8000], "marks": [7350]}, {"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": 7350}],
+       (["Show 7,350 with place value counters.", "Ask: 7 thousands or 8 thousands? 3 hundreds is less than 5."], ["Draw a line from 7,000 to 8,000 with 7,500 in the middle.", "Mark 7,350: before the middle."], "“Before the middle, so we round to 7,000.”")),
+    _W("In this box we change 2 kg to grams.", ["1 kg = 1,000 g.", "2 kg = 2 × 1,000.", "Write 2,000."],
+       "A kilogram is 1,000 grams, so 2 kilograms is 2 groups of 1,000 grams.", "Frame: “2 kilograms is ___ grams.”", "Conversion table kg to g.",
+       "Writing 200 or 20. Response: “1 kg is 1,000 g. How many thousands?”",
+       [{"k": "convert", "pair": "kg-g", "rows": [1, 2]}, {"k": "barmodel", "mode": "equal", "groups": 2, "each": 1000, "total": "?", "answer": 2000, "unit": "g"}],
+       (["Hold two 1 kg bags.", "Each is 1,000 g: count 1,000, 2,000."], ["Bar of 2 equal parts, each 1,000 g.", "Total 2,000 g."], "“Each kilogram is 1,000 grams.”")),
+    _W("In this box we find a missing angle in a right angle.", ["A right angle is 90°.", "90 − 35 = 55.", "Write 55°."],
+       "The 2 angles fill the right angle, so they add up to 90°.", "Frame: “35° and ___° make 90°.”", "A square corner card and an angle maker.",
+       "Writing 145 (180 − 35) or 65. Response: “A right angle is 90°, not 180°.”",
+       [{"k": "angle", "deg": 90, "split": 35}, {"k": "barmodel", "mode": "partwhole", "whole": 90, "parts": [35, "?"], "answer": 55, "unit": "°"}],
+       (["Fold a square corner card.", "Draw a ray at 35° with a protractor.", "Measure the other part: 55°."], ["Part-whole bar: whole 90, parts 35 and ?.", "Count on from 35 to 90."], "“The parts make the whole right angle: 90°.”")),
+]
+for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g

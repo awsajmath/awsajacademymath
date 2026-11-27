@@ -67,7 +67,7 @@ L = dict(
     warm4=[
         dict(q=f'Write the number.{big(f"300 + 40 + 6 = {BOX}")}', a="346", slide="300 + 40 + 6 = ___",
              strand="Place value", when="last month", calc=False),
-        dict(q=calc("64 − 28 ="), a="36", slide="64 − 28 = ___", strand="Subtract", when="last week", calc=True),
+        dict(q=calc("64 − 23 ="), a="41", slide="64 − 23 = ___", strand="Subtract", when="last week", calc=True),
         dict(q=f'Count the money.<div class="vis">{coins_svg([50, 25, 10], grade="Grade 2")}</div>{big(f"{BOX} dirhams")}',
              a="85 dirhams", slide="Count the money: 50 dh, 25 dh, 10 dh.", strand="Money", when="last term", calc=False),
         dict(q=f'Write the time.<div class="vis">{clock(4, 15, r=84)}</div>{big(f"{BOX} : {BOX}")}', a="4:15",
@@ -277,3 +277,85 @@ finish(L, {
 
 # the name-the-partition item (CCSS G test Q5) first among the ★ You Do, so it stays on the student sheet
 L["youdo"][0], L["youdo"][2] = L["youdo"][2], L["youdo"][0]
+
+# ---------- qw3 (27 Nov): visual / concrete support card on every problem, warm-up guides, tools preloaded ----------
+from lessons import _gd as _g0  # noqa: E402
+
+
+def _S(c, v, s, *t, i=None):
+    d = dict(concrete=c, visual=v, say=s, tools=list(t))
+    if i: d["ideas"] = i
+    return d
+
+
+def _sup(L, sups):
+    for sec, lst in sups.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, s in zip(L[sec], lst):
+            kw = getattr(p.get("guide"), "kw", None)
+            if kw is not None:
+                kw = dict(kw); kw.setdefault("tools", s["tools"])
+                p["guide"] = _g0(**{**kw, "support": s})
+            else:
+                p["guide"] = p.get("guide", "") + _g0(support=s)
+
+
+NM = {2: "half", 3: "third", 4: "fourth", 5: "fifth", 6: "sixth"}
+NMS = {2: "halves", 3: "thirds", 4: "fourths", 5: "fifths", 6: "sixths"}
+
+
+def _den(d, shape="paper strip", tool=None):
+    """support card: count the equal parts of a whole split into d"""
+    return _S([f"Fold a {shape} into {d} equal parts. Open it.", "Lay the parts on top of each other: same size? Then they are equal.", f"Put a counter on every part. Count: {d}."],
+              [f"Draw the whole. Number every part 1 to {d}.", f"Write 1 over {d} under the shaded part."],
+              f"“The whole is split into {d} equal parts, so each part is 1 {NM[d]}. The denominator is {d}.”", tool or FB(d), FB(d))
+
+
+def _neq():
+    return _S(["Cut the parts out of a paper copy.", "Lay them on top of each other. Are they the same size?"], ["Draw the shape. Color the parts that are not the same size."],
+              "“A fraction needs equal parts. Not equal: it is not a unit fraction.”", FB(3, 0))
+
+
+_sup(L, {
+    "prereq": [_S(["Fold 3 paper strips: into 2 equal parts, into 3 parts, into 2 parts that are not equal.", "Which one is 2 equal parts with 1 shaded?"],
+                  ["Draw a bar split into 2 equal parts. Shade 1."], "“1 half: 2 equal parts, 1 shaded.”", FB(2)),
+               _neq(), _den(4)],
+    "ido": [_den(3, "paper circle", {"k": "fractioncircles", "den": 3, "shaded": 1}), _den(6, "hexagon of 6 pattern-block triangles", {"k": "patternblocks", "outline": "hexagon", "pieces": ["triangle"]})],
+    "wedo": [_den(4, "paper square (corner to corner, twice)", PT("square")), _den(3),
+             _S(["Cut out each shape from a paper copy. Fold or cut the parts.", "Stack the 4 parts: same size? Then it is fourths."],
+                 ["Count the parts in each shape. Mark the ones that are not equal."], "“4 equal parts are fourths. 4 parts that are not equal are not fourths.”", FB(4, 0),
+                 {"k": "fractioncircles", "den": 4, "shaded": 0}),
+             _neq()],
+    "youdo": [_den(4, "paper circle", {"k": "fractioncircles", "den": 4, "shaded": 0}), _den(5), _den(2),
+              _S(["Fold strips into 3 equal parts and into 4 equal parts. Shade 1 part of each.", "Compare with A, B, C, D: 3 equal parts and 1 shaded?"],
+                 ["Count the parts in each shape. Check they are equal."], "“1 third: 3 equal parts, 1 shaded.”", FB(3), {"k": "fractioncircles", "den": 3, "shaded": 1}),
+              _den(6), _den(2, "paper square"),
+              _S(["Put 4 green pattern-block triangles on the big triangle.", "Count every small triangle, the middle one too: 4."], ["Draw the triangle. Number every part 1 to 4."],
+                 "“4 equal parts, so 1 part is 1 fourth, not 1 third.”", {"k": "patternblocks", "outline": "triangle", "big": True}, FB(4)),
+              _S(["Fold one paper rectangle into 4 strips.", "Fold another in half, then in half the other way (2 by 2).", "Stack the parts: all the same size."],
+                 ["Draw 4 strips in one rectangle and a 2 by 2 grid in the other.", "Shade 1 part of each."], "“Fourths can look different. Each part is still 1 of 4 equal parts.”",
+                 {"k": "grid", "cols": 8, "rows": 4}, FB(4))],
+    "exit": [_den(4, "paper circle", {"k": "fractioncircles", "den": 4, "shaded": 0}), _den(6, "hexagon of 6 pattern-block triangles", {"k": "patternblocks", "outline": "hexagon", "pieces": ["triangle"]})],
+})
+
+L["warm4_guides"] = [
+    _g0(intro="We put the parts together.", steps=["3 hundreds: 3.", "4 tens: 4.", "6 ones: 6. Write 346."],
+        point="Each part goes in its place, so 300 + 40 + 6 is 346.", ell="Frame: “300 and 40 and 6 is ___.”", tier2="Build it with base 10.",
+        watch="Writing 30046. Response: “One digit in each place.”", tools=[{"k": "pvchart", "digits": 346}],
+        support=_S(["Build 300, 40 and 6 with flats, rods and cubes.", "Put them on a chart. Read the number."], ["Use arrow cards: lay 40 and 6 on top of 300."], "“3 hundreds, 4 tens, 6 ones: 346.”",
+                   {"k": "pvchart", "digits": 346})),
+    _g0(intro="We subtract 23 from 64.", steps=["Ones: 4 − 3 = 1.", "Tens: 6 − 2 = 4.", "Write 41."],
+        point="Ones from ones, tens from tens, because they are different sizes.", ell="Frame: “64 take away 23 is ___.”", tier2="Build 64 with rods and cubes.",
+        watch="Writing 87 (added). Response: “Take away.”", tools=[{"k": "column", "op": "-", "a": 64, "b": 23}],
+        support=_S(["Build 64: 6 rods, 4 cubes.", "Take away 2 rods and 3 cubes."], ["Draw 6 sticks and 4 dots. Cross out 2 sticks and 3 dots."], "“4 tens and 1 one: 41.”",
+                   {"k": "bundles", "tens": 6, "ones": 4})),
+    _g0(intro="We count coins.", steps=["Start with 50.", "Count on 25: 75.", "Count on 10: 85."],
+        point="We count the value of each coin, biggest first.", ell="Frame: “There are ___ dirhams.”", tier2="Touch each coin and say the total so far.",
+        watch="Writing 3 (counted coins). Response: “What is each coin worth?”", tools=[{"k": "coins", "coins": [50, 25, 10]}],
+        support=_S(["Lay out 50 dh, 25 dh, 10 dh.", "Count on from 50."], ["Draw a number line. Jump +25 and +10 from 50."], "“We count the value: 85 dirhams.”",
+                   {"k": "numberline", "from": 50, "to": 90, "step": 5, "labels": "all", "jumps": [[50, 75, "+25"], [75, 85, "+10"]]})),
+    _g0(intro="We read the clock.", steps=["The short hand is just past 4: the hour is 4.", "The long hand is on 3: 15 minutes.", "Write 4:15."],
+        point="The long hand counts minutes in 5s; on the 3 it is 15 minutes, a quarter past.", ell="Frame: “It is ___ : ___.”", tier2="Count in 5s to the 3.",
+        watch="Writing 3:20. Response: “Short hand: the hour. Long hand: the minutes.”", tools=[{"k": "clock", "time": "4:15"}],
+        support=_S(["Set a clock to 4:00. Move the long hand to the 3, counting 5, 10, 15."], ["Draw the clock. Write 5, 10, 15 by the 1, 2, 3."], "“A quarter past 4 is 4:15.”", {"k": "clock", "time": "4:15"})),
+]

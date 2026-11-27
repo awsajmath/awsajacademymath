@@ -35,7 +35,7 @@ L = dict(
     prereq=[
         dict(q=wq("How much money?", M((), (50, 25, 10)), "{B} dh"), a="85 dh", slide="How much money? 50 dh, 25 dh, 10 dh"),
         dict(q=big("50 dh + 30 dh = {B} dh"), a="80 dh", slide="50 dh + 30 dh = ___ dh"),
-        dict(q=big("QR 4 + QR 3 = QR {B}"), a="QR 7", slide="QR 4 + QR 3 = QR ___"),
+        dict(q=big("QR 4 + QR 3 =") + big("QR {B}"), a="QR 7", slide="QR 4 + QR 3 = QR ___"),
     ],
     intro=dict(
         vocab=[("riyal", "QR: 100 dirhams"), ("dirham", "dh: the coins"), ("total", "all added together")],
@@ -44,7 +44,7 @@ L = dict(
         stem="QR ___ + QR ___ = QR ___. ___ dh + ___ dh = ___ dh. The total is QR ___ and ___ dh.",
     ),
     ido=[
-        dict(prompt="Dana buys 2 cards. How much does she spend?", svg=shop([("book", "QR 2 and 20 dh"), ("book", "QR 2 and 15 dh")], s=60),
+        dict(prompt="Dana buys 2 books. How much does she spend?", svg=shop([("book", "QR 2 and 20 dh"), ("book", "QR 2 and 15 dh")], s=60),
              work=QD2, a="QR 4 and 35 dh",
              notes="Partition each price into riyals and dirhams. Riyals: 2 + 2 = 4. Dirhams: 20 + 15 = 35. Put them together: QR 4 and 35 dh."),
         dict(prompt="Add the money.", work=sumq("QR 2 and 50 dh", "QR 7 and 50 dh"), a="QR 10 and 0 dh (QR 10)",
@@ -62,11 +62,11 @@ L = dict(
         dict(stars=1, prompt="How much money? QR 1, QR 1, 25 dh, 25 dh, 10 dh, 5 dh, 1 dh", work=QD2, a="QR 2 and 66 dh"),
         dict(stars=1, prompt="Find the total cost.", svg=shop([("ball", "QR 3 and 20 dh"), ("car", "QR 2 and 40 dh")], s=60), work=QD2, a="QR 5 and 60 dh"),
         dict(stars=1, prompt="Add the money.", work=sumq("QR 5 and 10 dh", "QR 3 and 45 dh"), a="QR 8 and 55 dh"),
-        dict(stars=2, prompt="Complete the bar model. Write the total at the top.", svg=bar2(["QR 2 and 50 dh", "QR 3 and 40 dh"]), work=QD2, a="QR 5 and 90 dh"),
+        dict(stars=2, prompt="Complete the bar model. Write the total at the top.", svg=bar2(["QR 2 and 50 dh", "QR 3 and 40 dh"], w=300, h=70, fs=15), work=QD2, a="QR 5 and 90 dh"),
         dict(stars=2, prompt="QR 1 and 50 dh + QR 1 and 50 dh. Circle the total.", work=choices(["QR 2", "QR 3", "QR 2 and 50 dh"]), a="QR 3"),
         dict(stars=2, prompt="True or false? QR 2 and 60 dh + QR 1 and 30 dh = QR 3 and 90 dh", work=TF, a="True. QR 3 and 90 dh."),
         dict(stars=3, prompt="Eva has QR 6. Circle 2 things she can buy.",
-             svg=shop([("ball", "QR 3 and 80 dh"), ("cap", "QR 2 and 50 dh"), ("pencil", "99 dh"), ("book", "QR 1 and 35 dh")], s=54, gap=16),
+             svg=shop([("ball", "QR 3 and 80 dh"), ("cap", "QR 2 and 50 dh"), ("pencil", "99 dh"), ("book", "QR 1 and 35 dh")], s=80, gap=20), wide=True,
              a="Any 2 except the ball and the cap (QR 6 and 30 dh is too much)."),
         dict(stars=3, prompt="Mariam has QR 10. She buys potato wedges and a vegetable pizza. Does she have enough money? Explain.",
              svg=menu([("Tomato pizza", "QR 5 and 40 dh"), ("Vegetable pizza", "QR 7 and 75 dh"), ("Potato wedges", "QR 1 and 75 dh")], w=400),
@@ -125,7 +125,7 @@ attach(L, {
           "Count on with fingers.", "Writing 43. Response: “Add them.”", stuck="Gate: if counting money is not secure, run the TA pre-teach first.", tools=[C((1, 1, 1, 1, 1, 1, 1))]),
     ],
     "ido": [
-        N("In this problem Dana buys 2 cards.", "Partition each price; add riyals, then dirhams.", ["Riyals: 2 + 2 = 4.", "Dirhams: 20 + 15 = 35.", "Total: QR 4 and 35 dh."],
+        N("In this problem Dana buys 2 books.", "Partition each price; add riyals, then dirhams.", ["Riyals: 2 + 2 = 4.", "Dirhams: 20 + 15 = 35.", "Total: QR 4 and 35 dh."],
           "Point to “QR” and “dh” in each price.", "Make each price with notes and coins on a mat.", "Writing QR 37 (2 + 20 + 15). Response: “Riyals with riyals.”",
           say="“Add the riyals. Add the dirhams.”", student="“The total is QR 4 and 35 dh.”", tools=[C((2, 2), (10, 10, 10, 5)), PW("QR 2 and 20 dh", "QR 2 and 15 dh")]),
         N("In this problem the dirhams make 100.", "100 dh is QR 1, so we exchange: QR 9 + QR 1 = QR 10.", ["Riyals: 2 + 7 = 9.", "Dirhams: 50 + 50 = 100.", "Exchange 100 dh for QR 1.", "QR 10."],
@@ -140,7 +140,7 @@ attach(L, {
         N("In this problem we find money altogether.", "Altogether means add: QR 8 and 80 dh.", ["Riyals: 6 + 2 = 8.", "Dirhams: 55 + 25 = 80.", "QR 8 and 80 dh."],
           "Pre-teach “altogether”.", "Draw a bar with 2 parts.", "Subtracting. Response: “Altogether: add.”", tools=[PW("QR 6 and 55 dh", "QR 2 and 25 dh")]),
         N("In this problem the dirhams are more than 100.", "125 dh is QR 1 and 25 dh. Add the QR 1 to the riyals.", ["Riyals: 4 + 5 = 9.", "Dirhams: 50 + 75 = 125.", "125 dh = QR 1 and 25 dh.", "QR 10 and 25 dh."],
-          "Frame: “125 dirhams is QR 1 and 25 dh.”", "Swap 100 dh of coins for a QR 1 note.", "Writing QR 9 and 125 dh. Response: “100 dh is QR 1.”", tools=[C((4, 5), (50, 50, 25, 50))]),
+          "Frame: “125 dirhams is QR 1 and 25 dh.”", "Swap 100 dh of coins for a QR 1 note.", "Writing QR 9 and 125 dh. Response: “100 dh is QR 1.”", tools=[C((4, 5), (50, 50, 25))]),
     ],
     "youdo": [
         N("In this problem we count a list of money.", "2 riyal notes and 66 dh of coins: QR 2 and 66 dh.", ["Count the notes: QR 2.", "Coins: 25, 50, 60, 65, 66.", "QR 2 and 66 dh."],
@@ -160,7 +160,7 @@ attach(L, {
           "Frame: “It is true because ___.”", "Use a mat.", "Circling false. Response: “Work it out first.”", tell="“Work it out. Then decide.”", tools=[PW("QR 2 and 60 dh", "QR 1 and 30 dh")]),
         N("In this problem Eva chooses 2 things.", "Add 2 prices; the total must be QR 6 or less.", ["Pick 2 tags.", "Add them.", "QR 6 or less? Circle them."],
           "Frame: “___ and ___ cost ___.”", "Try pairs with notes and coins.", "Choosing ball and cap (QR 6 and 30 dh). Response: “Is that more than QR 6?”",
-          tell="“Add. Then check: is it QR 6 or less?”", reveals="Adds and checks a limit. Skip if overloaded.", tools=[C((3, 2), (50, 25, 5))]),
+          tell="“Add. Then check: is it QR 6 or less?”", reveals="Adds and checks a limit. Skip if overloaded.", tools=[C((3, 2), (50, 25, 5, 50))]),
         N("In this problem Mariam checks her money.", "Two steps: add the 2 prices, then compare with QR 10.", ["Riyals: 7 + 1 = 8.", "Dirhams: 75 + 75 = 150 = QR 1 and 50 dh.", "Total QR 9 and 50 dh.", "Less than QR 10: yes."],
           "Frame: “Yes, because QR 9 and 50 dh is less than QR 10.”", "Use notes and coins.", "Saying no (sees 2 big prices). Response: “Find the total first.”",
           tell="“Step 1: add. Step 2: compare with QR 10.”", reveals="Plans 2 steps. Skip if overloaded.", tools=[C((7, 1), (50, 25, 50, 25))]),
@@ -174,3 +174,93 @@ attach(L, {
 })
 
 keep_amounts(L)
+
+# ---------- qw3 (27 Nov): visual / concrete support card on every problem, warm-up guides, tools preloaded ----------
+from lessons import _gd as _g0  # noqa: E402
+
+
+def _S(c, v, s, *t, i=None):
+    d = dict(concrete=c, visual=v, say=s, tools=list(t))
+    if i: d["ideas"] = i
+    return d
+
+
+def _sup(L, sups):
+    for sec, lst in sups.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, s in zip(L[sec], lst):
+            kw = getattr(p.get("guide"), "kw", None)
+            if kw is not None:
+                kw = dict(kw); kw.setdefault("tools", s["tools"])
+                p["guide"] = _g0(**{**kw, "support": s})
+            else:
+                p["guide"] = p.get("guide", "") + _g0(support=s)
+
+
+def _split(n, vals):
+    out = []
+    for v in vals:
+        while n >= v: out.append(v); n -= v
+    return out
+
+
+def _cash(r, d):
+    """the coins tool loaded with QR r (notes) and d dh (coins)"""
+    return {"k": "coins", "bills": _split(r, (10, 5, 1)), "coins": _split(d, (50, 25, 10, 5, 1)), "total": False}
+
+
+def _m(r1, d1, r2, d2):
+    """support card for QR r1 and d1 dh + QR r2 and d2 dh"""
+    ex = d1 + d2 >= 100
+    return _S([f"Make QR {r1} and {d1} dh with notes and coins. Make QR {r2} and {d2} dh under it.",
+               "Push the notes together. Count the riyals.", "Push the coins together. Count the dirhams."
+               + (" 100 dh? Swap them for a QR 1 note." if ex else "")],
+              ["Draw a part-whole model: 2 parts, 1 whole.", "Write the riyals in one row and the dirhams in another.", "Add each row."],
+              "“Riyals add to riyals. Dirhams add to dirhams." + (" 100 dirhams make 1 riyal.”" if ex else "”"),
+              _cash(r1 + r2, d1 + d2), {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [f"QR {r1} and {d1} dh", f"QR {r2} and {d2} dh"]})
+
+
+def _count(r, coins):
+    return _S(["Sort: notes in one pile, coins in another.", "Count the notes in riyals.", "Count the coins from the biggest: " + ", ".join(str(sum(coins[:i + 1])) for i in range(len(coins))) + "."],
+              ["Draw the notes and coins in a row, biggest first.", "Write the running total under each coin."],
+              "“Each coin has a value. We count the value, not the coins.”", {"k": "coins", "bills": [1] * r if r < 5 else [r], "coins": list(coins)})
+
+
+_sup(L, {
+    "prereq": [_count(0, (50, 25, 10)),
+               _S(["Make 50 dh with 5 coins of 10 dh.", "Add 3 more coins of 10 dh. Count in 10s: 10, 20 ... 80."], ["Draw 5 tens and 3 tens on a number line in 10s.", "Jump +30 from 50 to 80."],
+                  "“5 tens and 3 tens make 8 tens. 80 dh.”", {"k": "numberline", "from": 0, "to": 100, "step": 10, "labels": "all", "jumps": [[50, 80, "+30"]]}),
+               _S(["Put down 4 QR 1 notes. Add 3 more.", "Count on from 4: 5, 6, 7."], ["Draw 4 notes and 3 notes.", "Count them all."], "“4 riyals and 3 riyals make 7 riyals.”",
+                  {"k": "coins", "bills": [1, 1, 1, 1, 1, 1, 1]})],
+    "ido": [_m(2, 20, 2, 15), _m(2, 50, 7, 50)],
+    "wedo": [_m(3, 12, 5, 20), _m(6, 30, 1, 41), _m(6, 55, 2, 25), _m(4, 50, 5, 75)],
+    "youdo": [_count(2, (25, 25, 10, 5, 1)), _m(3, 20, 2, 40), _m(5, 10, 3, 45), _m(2, 50, 3, 40), _m(1, 50, 1, 50), _m(2, 60, 1, 30),
+              _S(["Make each price with notes and coins.", "Pick 2 prices. Put them together.", "Is it QR 6 or less? Then she can buy them."],
+                 ["Draw a bar of QR 6.", "Draw the 2 prices under it. Do they fit?"], "“She can buy them if the total is not more than QR 6.”",
+                 {"k": "coins", "bills": [1, 1, 1], "coins": [50, 25, 5], "label": "Ball: QR 3 and 80 dh"}, {"k": "coins", "bills": [1], "coins": [25, 10], "label": "Book: QR 1 and 35 dh"}),
+              _S(["Make QR 7 and 75 dh and QR 1 and 75 dh with notes and coins.", "Put them together. Swap 100 dh for QR 1: QR 9 and 50 dh.", "Put QR 10 beside it. Which is more?"],
+                 ["Draw a bar of QR 10.", "Draw the total bar under it: QR 9 and 50 dh is shorter."], "“First find the total. Then compare it with QR 10.”",
+                 _cash(8, 150), {"k": "barmodel", "mode": "compare", "bars": [{"label": "Money", "value": 1000}, {"label": "Food", "value": 950}], "diff": "?", "answer": 50, "unit": "dh"})],
+    "exit": [_m(4, 25, 2, 30), _count(5, (50, 25, 10))],
+})
+
+L["warm4_guides"] = [
+    _g0(intro="We add tens.", steps=["60 is 6 tens. 30 is 3 tens.", "6 tens + 3 tens = 9 tens.", "9 tens is 90."],
+        point="We add tens like ones because each ten is one group of 10.", ell="Frame: “6 tens and 3 tens is ___ tens.”", tier2="Give 9 rods to count in 10s.",
+        watch="Writing 9. Response: “9 tens. What is 9 tens?”", tools=[{"k": "numberline", "from": 0, "to": 100, "step": 10, "labels": "all", "jumps": [[60, 90, "+30"]]}],
+        support=_S(["Make 60 with 6 rods. Add 3 rods.", "Count in 10s: 10, 20 ... 90."], ["Draw 6 sticks and 3 sticks.", "Count the sticks in 10s."], "“6 tens and 3 tens make 9 tens.”",
+                   {"k": "bundles", "tens": 9, "ones": 0})),
+    _g0(intro="We compare 384 and 348.", steps=["Hundreds: 3 and 3, the same.", "Tens: 8 and 4.", "8 tens is more: 384 > 348."],
+        point="We start with the biggest place, because 1 ten is more than 9 ones.", ell="Frame: “___ is greater than ___.”", tier2="Build both numbers with base 10.",
+        watch="Choosing by the ones (4 > 8?). Response: “Hundreds first, then tens.”", tools=[{"k": "compare", "a": 384, "b": 348}],
+        support=_S(["Build 384 and 348 with base 10.", "Match the flats. Then compare the rods."], ["Draw both on place value charts.", "Ring the tens: 8 and 4."],
+                   "“Same hundreds. 8 tens is more than 4 tens.”", {"k": "pvchart", "digits": 384}, {"k": "pvchart", "digits": 348})),
+    _g0(intro="We count coins.", steps=["Start with the biggest coin: 25.", "Count on 25: 50.", "Count on 10: 60."],
+        point="We count the value of each coin, not how many coins.", ell="Frame: “There are ___ dirhams.”", tier2="Touch each coin and say the total so far.",
+        watch="Writing 3 (counted coins). Response: “What is this coin worth?”", tools=[{"k": "coins", "coins": [25, 25, 10]}],
+        support=_count(0, (25, 25, 10))),
+    _g0(intro="We multiply by 10.", steps=["4 × 10 is 4 groups of 10.", "Count in 10s 4 times: 10, 20, 30, 40.", "Write 40."],
+        point="4 groups of 10 make 4 tens, which is 40.", ell="Frame: “4 groups of 10 is ___.”", tier2="Count 4 rods in 10s.",
+        watch="Writing 14. Response: “4 groups of 10. Count in 10s.”", tools=[{"k": "equalgroups", "groups": 4, "each": 10, "total": 40}],
+        support=_S(["Put out 4 rods of 10 cubes.", "Count in 10s."], ["Draw 4 sticks of 10.", "Count 10, 20, 30, 40."], "“4 tens is 40.”", {"k": "bundles", "tens": 4, "ones": 0})),
+]

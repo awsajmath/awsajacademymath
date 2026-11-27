@@ -122,14 +122,14 @@ L["warm_guide"] = _gd(intro="In this warm-up we practice 2 skills from before.",
 for p, g in zip(L["prereq"], [
     _gd(intro="In this problem we say what comes next.",
         steps=["Say the beads: red, blue, red, blue ...", "Blue was last.", "Red comes next.", "Circle red."],
-        tools=[{"k": "cube"}, {"k": "counters", "n": 6, "color": "red"}],
+        tools=[{"k": "patternmaker", "pattern": "AB", "repeats": 2, "blanks": 1, "items": "colors"}],
         point="In a pattern the same part repeats: red, blue, then red, blue again. So red comes next.", say="“Red, blue, red, blue ... what comes next? How do you know?”", ell="Frame: “Red comes next.”",
         tier2="Thread real beads and add the next one.",
         watch="Circling blue. Response: “Say it with me. The part red, blue repeats. What comes after blue?”",
         stuck="Gate: if a child cannot continue AB, lay a short AB line with real beads first."),
     _gd(intro="In this problem we find a mistake.",
         steps=["Say each cube: red, blue, red, blue, blue ...", "Red should come after blue.", "Circle the wrong cube."],
-        tools=[{"k": "cube"}],
+        tools=[{"k": "patternmaker", "pattern": "AB", "repeats": 3, "blanks": 0, "items": "colors", "mistake": 5}],
         point="A pattern repeats the same part every time, so one wrong cube breaks it.", say="“Is this pattern right? Where does it break? How do you know?”", ell="Frame: “This one is wrong.”",
         tier2="Build the right pattern under it with real cubes.",
         watch="Circling the last cube. Response: “Say it from the start. Where does the part stop repeating?”"),
@@ -141,14 +141,14 @@ L["learn_guide"] = _gd(intro="In this part we learn 3 words: copy, continue, com
 for p, g in zip(L["ido"], [
     _gd(intro="In this problem we find what comes next: blue, pink, pink.",
         steps=["Say each bead.", "Loop the part that repeats: blue, pink, pink.", "Pink, pink was last.", "Blue comes next."],
-        tools=[{"k": "cube"}],
+        tools=[{"k": "patternmaker", "pattern": "ABB", "repeats": 3, "blanks": 1, "items": "colors"}],
         point="Find the part that repeats: blue, pink, pink. After the last pink, the part starts again: blue.", say="“What will come next? How do you know?”",
         student="“The pattern is blue, pink, pink. Blue comes next.”",
         ell="Point and say each color.", tier2="Thread real beads with the child.",
         watch="Saying pink. Response: “How many pinks in the part that repeats? 2. We have 2. So the part starts again: blue.”"),
     _gd(intro="In this problem we find what comes next: blue, blue, yellow.",
         steps=["Say each bead.", "Loop blue, blue, yellow.", "Yellow was last.", "Blue comes next."],
-        tools=[{"k": "cube"}],
+        tools=[{"k": "patternmaker", "pattern": "AAB", "repeats": 3, "blanks": 1, "items": "colors"}],
         point="The part blue, blue, yellow repeats. After yellow it starts again, so blue comes next.", say="“Which bit repeats? So what comes next? Why?”",
         student="“The pattern is blue, blue, yellow. Blue comes next.”",
         ell="Frame: “The ___ comes next.”", tier2="Copy just one part first, then the next.",
@@ -157,28 +157,28 @@ for p, g in zip(L["ido"], [
 for p, g in zip(L["wedo"], [
     _gd(intro="In this problem we find what comes next: blue, pink, yellow.",
         steps=["Say it together.", "Blue was last.", "After blue comes pink.", "Add a pink bead."],
-        tools=[{"k": "cube"}],
+        tools=[{"k": "patternmaker", "pattern": "ABC", "repeats": 2, "blanks": 2, "items": "colors"}],
         point="The part blue, pink, yellow repeats. After blue in the part comes pink.", say="“What comes after blue every time? How do you know?”",
         student="“The pattern is blue, pink, yellow. Pink comes next.”",
         ell="Choral, then partner: say the colors.", tier2="Use 3 colors of real beads.",
         watch="Saying yellow. Response: “Say it from the start: blue, pink ... Pink is always after blue.”"),
     _gd(intro="In this problem we copy a cube tower pattern.",
         steps=["Look at the first cube: red.", "Put a red under it.", "Go cube by cube.", "Check: same as mine?"],
-        tools=[{"k": "cube"}],
+        tools=[{"k": "patternmaker", "pattern": "ABBA", "repeats": 2, "blanks": 0, "items": "colors"}],
         point="A copy is the same pattern cube by cube: the same part repeats in the same order.", say="“Make one just like mine. How do you know it is the same?”",
         student="“I copied it: red, blue, blue, red.”",
         ell="Frame: “I copied it.”", tier2="Place each cube right under its match.",
         watch="Putting red, blue, red, blue. Response: “Check cube by cube. The part is red, blue, blue, red. Is it the same?”"),
     _gd(intro="In this problem we find what comes next with loose parts.",
         steps=["Say it: shell, button, flower, star ...", "The shell was last.", "The button comes next.", "Copy it with your own loose parts."],
-        tools=[{"k": "cube"}],
+        tools=[{"k": "patternmaker", "pattern": "ABCD", "repeats": 2, "blanks": 2, "items": "objects"}],
         point="The part has 4 things: shell, button, flower, star. After the shell, the button always comes.", say="“What comes after the shell? How do you know?”",
         student="“The pattern is shell, button, flower, star. The button comes next.”",
         ell="Name each loose part as you lay it.", tier2="Use only 3 kinds at first.",
         watch="Saying star. Response: “Find the shell. What comes after it every time? The button.”"),
     _gd(intro="In this problem we find what comes next outside.",
         steps=["Walk and say: ball, ball, block, block.", "One ball is there.", "Another ball comes next.", "Add it."],
-        tools=[{"k": "cube"}],
+        tools=[{"k": "patternmaker", "pattern": "AABB", "repeats": 2, "blanks": 2, "items": "objects"}],
         point="The part ball, ball, block, block repeats. One ball is there, so the second ball comes next.", say="“One ball is there. What comes next? Why?”",
         student="“The pattern is ball, ball, block, block. The ball comes next.”",
         ell="Frame: “The ___ comes next.”", tier2="Walk the pattern holding an adult's hand.",
@@ -187,25 +187,25 @@ for p, g in zip(L["wedo"], [
 for p, g in zip(L["youdo"], [
     _gd(intro="In this problem we color the next bead.",
         steps=["Say it: red, blue, red, blue ...", "Red was last.", "Blue comes next.", "Color the bead blue."],
-        tools=[{"k": "cube"}],
+        tools=[{"k": "patternmaker", "pattern": "AB", "repeats": 3, "blanks": 2, "items": "colors"}],
         point="The part red, blue repeats. After red comes blue.", ell="Frame: “Blue comes next.”", tier2="Thread real beads first.",
         tell="“Say the pattern, then color the next one.”",
         watch="Coloring red. Response: “Say the part: red, blue. What comes after red?”"),
     _gd(intro="In this problem we copy a cube pattern.",
         steps=["Look at the first cube: red.", "Color the cube under it red.", "Go cube by cube.", "Check each one."],
-        tools=[{"k": "cube"}],
+        tools=[{"k": "patternmaker", "pattern": "ABB", "repeats": 2, "blanks": 0, "items": "colors"}],
         point="A copy matches cube by cube: red, yellow, yellow, then the part again.", ell="Frame: “I copied it.”", tier2="Build it with real cubes first.",
         tell="“Color each cube the same as the one above.”",
         watch="Coloring red, yellow, red, yellow. Response: “Check: how many yellows in the part? 2.”"),
     _gd(intro="In this problem we draw the next 2.",
         steps=["Say it: apple, banana, banana ...", "The apple was last.", "Next: banana, banana.", "Draw 2 bananas."],
-        tools=[{"k": "cube"}],
+        tools=[{"k": "patternmaker", "pattern": "ABB", "repeats": 2, "blanks": 3, "items": "objects"}],
         point="★★ The part apple, banana, banana repeats. After the apple come 2 bananas.", ell="Frame: “The banana comes next.”", tier2="Use real fruit or cubes.",
         tell="“Say the part that repeats first.”",
         watch="Drawing an apple second. Response: “After apple comes banana, banana. That is the part.”"),
     _gd(intro="In this problem we keep a pattern going.",
         steps=["Say it: red, blue, blue, red ...", "Loop the part that repeats.", "Start again: red, blue, blue.", "Color 3 beads."],
-        tools=[{"k": "cube"}],
+        tools=[{"k": "patternmaker", "pattern": "ABBA", "repeats": 2, "blanks": 3, "items": "colors"}],
         point="★★★ The part red, blue, blue, red repeats. When it ends, it starts again with red.", ell="Frame: “The pattern is red, blue, blue, red.”",
         tier2="Thread real beads; copy one part at a time.",
         tell="“It starts and ends with red, then starts again.”",
@@ -214,7 +214,7 @@ for p, g in zip(L["youdo"], [
 for p, g in zip(L["exit"], [
     _gd(intro="In this problem we copy red, blue, blue. We add 2 more.",
         steps=["Say it: red, blue, blue ...", "Copy it with beads.", "Add the next 2: red, blue.", "Say: “The pattern is red, blue, blue.”"],
-        tools=[{"k": "cube"}],
+        tools=[{"k": "patternmaker", "pattern": "ABB", "repeats": 3, "blanks": 2, "items": "colors"}],
         point="Copy and continue an ABB pattern; name the part that repeats and say why it comes next.",
         reveals="Adds red, blue and names red, blue, blue. Note who adds by color feel.",
         ell="Frame: “The pattern is ___, ___, ___.”", tier2="Allow real beads.",
@@ -225,3 +225,85 @@ for p, g in zip(L["exit"], [
 from defs import _pk_w4 as w
 _E = L["warm4"]
 w.w4(L, [w.dots(6), _E[0], w.count("duck", 8, [7, 8, 9], when="last month"), _E[1]])
+
+
+# ---- qw7 b13 (26 Nov additions): Visual / concrete support card on every problem (tools pre-loaded); warm4_guides
+from lessons import _gd as _gd26
+
+
+def _S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _add26(L, cards):
+    for sec, lst in cards.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, sup in zip(L[sec], lst):
+            p["guide"] = str(p.get("guide", "")) + _gd26(support=sup)
+
+
+def _PM(pat, rep, bl, items="colors", **k):
+    return dict({"k": "patternmaker", "pattern": pat, "repeats": rep, "blanks": bl, "items": items}, **k)
+
+
+def _next(unit, what, nxt, pm, things="beads"):
+    """continue a pattern: unit = the part that repeats (list of words), nxt = what comes next."""
+    u = ", ".join(unit)
+    return _S([f"Make the pattern with real {things}: {u}, {u} ...", f"Say it aloud as you touch each one.", f"Push each {u} group apart: the part that repeats.", f"Add the next one: {nxt}."],
+              [f"Draw a ring around each {u} in the picture.", f"The last ring is not finished. What comes next? {nxt}."],
+              f"“The pattern is {u}. The {nxt} comes next.” The same part repeats, so we know what comes next.",
+              [pm, {"k": "cube", "towers": [len(unit)] * 3, "label": f"Cube towers: the unit of {len(unit)}"}])
+
+
+def _cp(unit, pm, things="cubes"):
+    u = ", ".join(unit)
+    return _S([f"Build the model with real {things}: {u}, {u}.", "Build your copy under it, one at a time.", "Check each one: same as above?"],
+              ["Point to a cube in the model, then the one under it.", "Same color? Color it the same."],
+              f"“My copy is the same: {u}, {u}.” Copy one at a time, in the same order.", [pm])
+
+
+_add26(L, {
+    "prereq": [_next(["red", "blue"], "", "red", _PM("AB", 2, 1), "cubes"),
+               _S(["Build red, blue, red, blue, blue, blue with real cubes.", "Say it aloud: red, blue, red, blue, blue ... stop!", "Swap the 5th cube for red."],
+                  ["Ring each red, blue pair.", "The 3rd pair is blue, blue: the 5th cube is the mistake."],
+                  "“Red, blue repeats. The 5th cube should be red.”", [_PM("AB", 3, 0, mistake=5)])],
+    "ido": [_next(["blue", "pink", "pink"], "", "blue", _PM("ABB", 3, 1)), _next(["blue", "blue", "yellow"], "", "blue", _PM("AAB", 3, 1))],
+    "wedo": [_next(["blue", "pink", "yellow"], "", "pink", _PM("ABC", 2, 2)), _cp(["red", "blue", "blue", "red"], _PM("ABBA", 2, 0)),
+             _next(["shell", "button", "flower", "star"], "", "button", _PM("ABCD", 2, 2, "objects"), "loose parts"),
+             _next(["ball", "ball", "block", "block"], "", "ball", _PM("AABB", 2, 2, "objects"), "balls and blocks")],
+    "youdo": [_next(["red", "blue"], "", "blue", _PM("AB", 3, 2)), _cp(["red", "yellow", "yellow"], _PM("ABB", 2, 0)),
+              _S(["Make apple, banana, banana with real or toy fruit, 2 times.", "Put 1 more apple.", "Say what comes next: banana, banana."],
+                 ["Ring each apple, banana, banana.", "The last ring has only the apple: draw 2 bananas."],
+                 "“The pattern is apple, banana, banana. Banana, banana comes next.”", [_PM("ABB", 2, 3, "objects")]),
+              _S(["Thread red, blue, blue, red, 2 times on a lace.", "Say it aloud. Thread the next 3 beads: red, blue, blue."],
+                 ["Ring each red, blue, blue, red.", "Start a new ring: red, blue, blue."],
+                 "“The pattern is red, blue, blue, red. Next: red, blue, blue.”", [_PM("ABBA", 2, 3)])],
+    "exit": [_S(["Thread red, blue, blue 3 times on a lace.", "Thread the same pattern on your lace.", "Add the next 2: red, blue."],
+                ["Ring each red, blue, blue.", "Color the next 2: red, blue."],
+                "“The pattern is red, blue, blue. Red and blue come next.”", [_PM("ABB", 3, 2)])],
+})
+
+L["warm4_guides"] = [
+    _gd26(intro="In this box we count the dots.", steps=["Touch each dot.", "Say one number for each dot.", "The last number is 6."],
+          point="One touch, one number. 6 on a dice is 2 lines of 3.", ell="Frame: “There are 6 dots.”", tier2="Put a counter on each dot.",
+          watch="Counting a dot twice. Response: “Touch each dot once.”", tools=[{"k": "dotcards", "n": 6, "layout": "dice"}],
+          support=_S(["Put a counter on each dot.", "Move them into a line and count: 1 to 6."], ["Look: 3 and 3 make 6."],
+                     "“3 and 3: 6 dots.”", [{"k": "dotcards", "n": 6, "layout": "dice"}, {"k": "dice", "n": 1, "value": 6}])),
+    _gd26(intro="In this box we find the triangle.", steps=["Look at each shape.", "Count the corners.", "Circle the shape with 3 corners."],
+          point="A triangle has 3 sides and 3 corners.", ell="Frame: “It has 3 corners. It is a triangle.”", tier2="Trace each shape with a finger.",
+          watch="Circling the square. Response: “Count the corners: 4. A triangle has 3.”", tools=[{"k": "shapes2d", "shapes": ["square", "circle", "triangle"], "show": ["vertices"]}],
+          support=_S(["Hold a real square, circle and triangle.", "Count the corners of each with a finger."], ["Put a dot on each corner in the picture.", "3 dots: the triangle."],
+                     "“3 corners: a triangle.”", [{"k": "shapes2d", "shapes": ["square", "circle", "triangle"], "show": ["vertices"]}])),
+    _gd26(intro="In this box we count the ducks.", steps=["Touch each duck.", "Count: 1 to 8.", "Circle 8."],
+          point="One touch, one number. The last number tells how many.", ell="Frame: “There are 8 ducks.”", tier2="Put a counter on each duck.",
+          watch="Missing a duck. Response: “Put a counter on each duck. Count the counters.”", tools=[{"k": "counters", "n": 8, "color": "yellow"}, {"k": "tenframe", "count": 8}],
+          support=_S(["Put a counter on each duck.", "Move the counters into a ten frame: 5 and 3."], ["Count the frame: 5, then 6, 7, 8.", "Circle 8."],
+                     "“5 and 3 more: 8 ducks.”", [{"k": "counters", "n": 8, "color": "yellow"}, {"k": "tenframe", "count": 8}])),
+    _gd26(intro="In this box we find the best shape for the bottom.", steps=["Look at the cone and the cuboid.", "Which has a flat face to stand on and to stack on?", "Circle the cuboid."],
+          point="A cuboid has flat faces, so other shapes can stand on it. A cone has a point on top.", ell="Frame: “The cuboid is best. It has flat faces.”", tier2="Try to stack a block on a real cone and a real box.",
+          watch="Circling the cone. Response: “Can a block stand on the point?”", tools=[{"k": "shapes3d", "shapes": ["cone", "cuboid"], "show": ["faces2d"]}],
+          support=_S(["Put a block on top of a real box: it stays.", "Put a block on a cone: it falls."], ["Point to the flat top of the cuboid.", "Circle the cuboid."],
+                     "“Flat faces stack. The cuboid is best for the bottom.”", [{"k": "shapes3d", "shapes": ["cone", "cuboid"], "show": ["faces2d"]}])),
+]

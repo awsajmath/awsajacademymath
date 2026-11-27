@@ -31,13 +31,13 @@ L = dict(
     warm=[],
     prereq=[
         dict(q=f'<p class="big">3 + 5 = {SBOX}</p>', a="8", slide="3 + 5 = ___"),
-        dict(q=f'How many?<div class="vis">{svg.base10(4, 0)}</div><p class="big">{SBOX}</p>', a="40", slide="4 tens rods. How many?"),
+        dict(q=f'Count the tens.<div class="vis">{svg.base10(4, 0)}</div><p class="big">{SBOX}</p>', a="40", slide="4 tens rods. How many?"),
         dict(q=f'<p class="big">8 {M} 3 = {SBOX}</p>', a="5", slide=f"8 {M} 3 = ___"),
     ],
     intro=dict(
         vocab=[("related facts", "facts that use the same pattern"), ("tens", "groups of 10"), ("fact family", "the facts for the same 3 numbers")],
-        svg=pair(3, 5),
-        rule="3 + 5 = 8, so 3 tens + 5 tens = 8 tens. 30 + 50 = 80. The ones fact tells us the tens fact.",
+        svg=pair(2, 5),
+        rule="2 + 5 = 7, so 2 tens + 5 tens = 7 tens. 20 + 50 = 70. The ones fact tells us the tens fact.",
         stem="If ___ + ___ = ___, then ___ + ___ = ___.",
     ),
     ido=[
@@ -55,7 +55,7 @@ L = dict(
              notes="ASK: '1 + 8 = 9. What is the tens fact?' (10 + 80 = 90.) 'Which number is missing?' Point to the ones fact for help."),
         dict(prompt="Complete. Use the same 3 numbers.", work=eqs("{B} + 7 = 13", f"13 {M} 7 = {{B}}"), a="6 · 6",
              notes=f"SAY: 'What goes with 7 to make 13? Count on: 8, 9, 10, 11, 12, 13. 6.' Then '13 {M} 7: the same 3 numbers, so 6.' Tests ask it this way."),
-        dict(prompt="Mo says: “If 3 + 1 = 4, then 30 + 10 = 400 because there are 2 zeros.” Is Mo right?", work=yes_no() + eq("30 + 10 = {B}"),
+        dict(prompt="Mo says: “If 3 + 1 = 4, then 30 + 10 = 400 because there are 2 zeros.” Is Mo right? Circle.", work=yes_no() + eq("30 + 10 = {B}"),
              a="No. 3 tens + 1 ten = 4 tens = 40.",
              notes="ASK: 'How many tens? 3 tens and 1 ten. That is 4 tens: 40.' Build it with rods. 400 is far too big."),
     ],
@@ -176,7 +176,7 @@ for p, g in zip(L["exit"], [
 
 finish(L, "In this lesson we will use a fact we know to find related facts with tens.",
        [W(big("9 + 1 ="), "10", "9 + 1 = ___", "Add", "fluency", calc=True),
-        W(f'How much money?<div class="vis">{coins_row(4, 5, r=26)}</div><p class="big">{BOX} dirhams</p>', "20 dirhams", "How much money? 4 coins of 5 dh.", "Money", "last term"),
+        W(f'Count the money.<div class="vis">{coins_row(4, 5, r=26)}</div><p class="big">{BOX} dirhams</p>', "20 dirhams", "How much money? 4 coins of 5 dh.", "Money", "last term"),
         W(f'Circle the <b>greater</b> number.{choices([39, 93])}', "93", "Circle the greater number: 39 or 93.", "Compare", "last month"),
         W(big("16 + 4 ="), "20", "16 + 4 = ___", "Add to the next 10", "last week", calc=True)],
        "add, money, compare, add to the next 10",
@@ -186,3 +186,85 @@ finish(L, "In this lesson we will use a fact we know to find related facts with 
 L["youdo"][6], L["youdo"][7] = L["youdo"][7], L["youdo"][6]    # the 2-step story stays on the sheet (first ★★★), with its grid
 # Extra Practice cap (2 pages): drop the second take-away list
 del L["youdo"][4]
+
+
+# ---------------------------------------------------------------- 26 Nov: support cards, warm-up guides
+def S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def S_rel(a, b, op="+"):
+    """support card: a ones fact with cubes, then the same fact with tens rods."""
+    r = a + b if op == "+" else a - b
+    w = "add" if op == "+" else "take away"
+    return S([f"Make {a} cubes. {w.capitalize()} {b} cubes: {r} ones.", f"Swap each cube for a ten rod: {a} rods, {w} {b} rods.",
+              f"Count the rods in tens: {r} tens is {10 * r}."],
+             [f"Draw a part-whole model for {a} {op.replace('-', M)} {b}.", "Draw the same model under it with tens.",
+              f"Write {a} {op.replace('-', M)} {b} = {r} and {10 * a} {op.replace('-', M)} {10 * b} = {10 * r}."],
+             f"“{a} ones {w} {b} ones is {r} ones, so {a} tens {w} {b} tens is {r} tens: {10 * r}.”",
+             [BU(a), BU(b) if op == "+" else BU(r), PW(10 * a if op == "-" else 10 * r, 10 * b if op == "-" else 10 * a, 10 * r if op == "-" else 10 * b)])
+
+
+def S_add(a, w):
+    """support card: ___ + a = w and w − a = ___ (the same 3 numbers)."""
+    m = w - a
+    return S([f"Put {a} red counters on 2 ten frames.", f"Add yellow counters until there are {w}.", f"Count the yellow: {m}.", f"Take the {a} red away: {m} left."],
+             [f"Draw a number line {a - 1} to {w + 1}.", f"Jump from {a} to 10, then to {w}.", f"Add the jumps: {m}."],
+             f"“{m} and {a} make {w}, so {w} take away {a} is {m}. The same 3 numbers.”",
+             [{"k": "tenframe", "count": 10, "frames": 2, "count2": w - 10}, PW(w, a, "?"), {"k": "numberline", "from": a - 1, "to": w + 1, "jumps": [[a, 10, f"+{10 - a}"], [10, w, f"+{w - 10}"]]}])
+
+
+SUPPORT = {
+    "prereq": [
+        S(["Make a tower of 5 cubes.", "Add 3 cubes.", "Count on: 6, 7, 8."], ["Draw 5 dots and 3 dots.", "Count on from 5."], "“Start at the bigger number and count on.”",
+          [{"k": "tenframe", "count": 8}, PW(8, 3, 5)]),
+        S(["Lay 4 ten rods.", "Put 10 cubes by one rod: same length.", "Count in tens: 10, 20, 30, 40."], ["Draw 4 sticks.", "Write 10, 20, 30, 40 under them."],
+          "“Each rod is worth 10.”", [BU(4)]),
+        S(["Put 8 counters in a row.", "Take away 3.", "Count what is left: 5."], ["Draw 8 dots.", "Cross out 3.", "Count the rest: 5."], "“8 take away 3 leaves 5.”",
+          [{"k": "tenframe", "count": 8}, PW(8, 3, "?")]),
+    ],
+    "ido": [S_rel(3, 5), S_rel(7, 1, "-")],
+    "wedo": [S_rel(1, 7), S_rel(1, 8), S_add(7, 13),
+             S(["Make 3 rods and 1 rod.", "Count the rods in tens: 10, 20, 30, 40.", "400 would be 40 rods: far too many."], ["Draw 3 sticks and 1 stick.", "Count in tens: 40."],
+               "“3 tens and 1 ten make 4 tens. 4 tens is 40.”", [BU(3), BU(1), {"k": "numberline", "from": 0, "to": 50, "step": 10, "jumps": [[30, 40, "+10"]]}])],
+    "youdo": [S_rel(4, 2), S_rel(5, 3, "-"), S_rel(6, 2), S_add(8, 15),
+              S(["Build 4 + 5 with cubes: 9.", "Build each choice with rods and cubes.", "Only 4 rods and 5 rods make 9 rods: 90."], ["Draw 4 sticks and 5 sticks.", "Count in tens: 90."],
+                "“Both numbers must be tens, like the ones fact.”", [BU(4), BU(5)]),
+              S(["Make 3 rods and 5 rods: 8 rods, 80.", "Take away 1 rod: 7 rods.", "Count in tens: 70."], ["Draw a bar of 30 and 50.", "Write 80 on top.", "Cross out 10 from 80: 70."],
+                "“2 steps: add the tens, then take away a ten.”", [{"k": "barmodel", "mode": "partwhole", "whole": 80, "parts": [30, 50]}, BU(8),
+                                                                  {"k": "numberline", "from": 0, "to": 90, "step": 10, "jumps": [[30, 80, "+50"], [80, 70, "−10"]]}]),
+              S(["Build each fact with rods.", "Count the answer in tens.", "60 take away 20 leaves 4 rods: 40, not 4."], ["Cover the zeros: 2 + 7, 6 − 2, 8 − 3.", "Then say each answer as tens."],
+                "“The answer is tens too: 4 tens is 40.”", [BU(6), BU(8)])],
+    "exit": [S_rel(6, 3), S_add(4, 11)],
+}
+for _sec, _lst in SUPPORT.items():
+    assert len(_lst) == len(L[_sec]), (_sec, len(_lst), len(L[_sec]))
+    for _p, _s in zip(L[_sec], _lst):
+        _p["guide"] = _p["guide"] + _gd(support=_s)
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we add 9 and 1.", steps=["Start at 9.", "1 more is 10.", "Write 10."], point="9 and 1 is a number bond to 10: they fill a ten frame.",
+        ell="Frame: “9 and 1 is ___.”", tier2="Fill a ten frame.", watch="Writing 91. Response: “1 more than 9.”", tools=[{"k": "tenframe", "count": 10}],
+        support=S(["Put 9 counters on a ten frame.", "Add 1: the frame is full."], ["Draw a ten frame with 9 dots.", "Draw 1 more: 10."], "“9 and 1 fill the frame.”",
+                  [{"k": "tenframe", "count": 10}, PW(10, 9, 1)])),
+    _gd(intro="In this box we count the money.", steps=["Each coin is 5 dh.", "Count in 5s: 5, 10, 15, 20.", "Write 20."],
+        point="All the coins are the same, so we count in 5s: 4 coins of 5 dh is 20 dirhams.", ell="Frame: “There are ___ dirhams.”",
+        tier2="Count real 5 dh coins.", watch="Writing 4 (the coins). Response: “Each coin is 5 dirhams.”", tools=[{"k": "coins", "coins": [5, 5, 5, 5]}],
+        support=S(["Lay out 4 coins of 5 dh.", "Count in 5s: 5, 10, 15, 20."], ["Draw 4 circles. Write 5 in each.", "Write 5, 10, 15, 20 under them."],
+                  "“We count the value, not the coins.”", [{"k": "coins", "coins": [5, 5, 5, 5]}, {"k": "numberline", "from": 0, "to": 25, "jumps": [[0, 5, "+5"], [5, 10, "+5"], [10, 15, "+5"], [15, 20, "+5"]]}])),
+    _gd(intro="In this box we compare 39 and 93.", steps=["Look at the tens: 3 and 9.", "9 tens is more.", "Circle 93."],
+        point="We compare the tens first: 93 has 9 tens, 39 has only 3 tens.", ell="Frame: “___ is greater than ___.”", tier2="Build both with rods and cubes.",
+        watch="Circling 39 (9 ones). Response: “Look at the tens first.”", tools=[{"k": "compare", "a": 39, "b": 93}],
+        support=S(["Build 39 and 93 with rods and cubes.", "Count the rods: 3 and 9.", "More rods: 93 is greater."], ["Draw 3 sticks and 9 dots; 9 sticks and 3 dots.", "Compare the sticks."],
+                  "“Tens are worth more than ones.”", [{"k": "compare", "a": 39, "b": 93}, BU(9, 3)])),
+    _gd(intro="In this box we add 16 and 4.", steps=["16 is 1 ten and 6 ones.", "6 and 4 make 10.", "1 ten and 1 ten: 20."],
+        point="6 + 4 = 10, so the ones make a new ten: 16 + 4 = 20.", ell="Frame: “16 and 4 is ___.”", tier2="2 ten frames: 10 and 6, add 4.",
+        watch="Writing 110. Response: “6 and 4 make a new ten.”", tools=[{"k": "tenframe", "count": 10, "frames": 2, "count2": 10}],
+        support=S(["Put 16 counters on 2 ten frames.", "Add 4: the second frame fills.", "2 full frames: 20."], ["Draw a number line 15 to 20.", "Jump 4 from 16 to 20."],
+                  "“6 and 4 make 10, so 16 and 4 make 20.”", [{"k": "tenframe", "count": 10, "frames": 2, "count2": 10}, {"k": "numberline", "from": 10, "to": 20, "jumps": [[16, 20, "+4"]]}])),
+]
+
+# warm-up notes: render_site reads each warm4 box guide
+for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g

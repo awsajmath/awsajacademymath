@@ -147,7 +147,7 @@ attach(L, {
             ell="Name the colors first: red, yellow.", tier2="Sort the counters into 2 lines.",
             watch="Recounting all as red. Response: “Only the red ones are that part. How many red?”"),
         _gd(intro="There are 3 children. Each one gets 1 apple.", steps=["Give 1 apple to each child.", "Count: 1 and 1 and 1.", "Say: “3 is made up of 1 and 1 and 1.”"],
-            tools=[{"k": "counters", "n": 3, "color": "red"}], point="3 can have 3 parts: 1 and 1 and 1. Each child is a part; all the apples are the whole.", say="“How many apples altogether? How do you know?”",
+            tools=[{"k": "partwhole", "whole": 3, "parts": [1, 1, 1]}, {"k": "counters", "n": 3, "color": "red"}], point="3 can have 3 parts: 1 and 1 and 1. Each child is a part; all the apples are the whole.", say="“How many apples altogether? How do you know?”",
             student="“3 is made up of 1 and 1 and 1.”", ell="Point to each child: “1 and 1 and 1.”", tier2="Act it out with real apples.",
             watch="Saying 1 for the whole. Response: “1 is one child's part. Count all the apples: 3.”"),
     ],
@@ -178,3 +178,88 @@ attach(L, {
 from defs import _pk_w4 as w
 _E = L["warm4"]
 w.w4(L, [w.fingers(3), _E[1], w.count("chick", 3, [1, 2, 3], when="last week"), _E[0]])
+
+
+# ---- qw7 (26 Nov additions): intro + pre-loaded tools + Visual / concrete support card on every problem; warm4_guides
+from lessons import _gd as _gd26
+
+
+def _S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _add26(L, cards):
+    """cards: {section: [(tools, support), ...]}; adds tools at the top (if the note has none) and the support card."""
+    for sec, lst in cards.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, (tools, sup) in zip(L[sec], lst):
+            g = str(p.get("guide", ""))
+            head = _gd26(tools=tools) if tools and "gtools" not in g else ""
+            p["guide"] = head + g + _gd26(support=sup)
+
+
+PWT = lambda w, *parts: {"k": "partwhole", "whole": w, "parts": list(parts)}
+DC = lambda *parts: {"k": "dotcards", "n": sum(parts), "layout": "line", "parts": list(parts)}
+_add26(L, {
+    "prereq": [
+        (None, _S(["Line up 3 cubes.", "Move each cube as you count: 1, 2, 3."], ["Draw 3 dots.", "Tick each dot as you count."], "“One touch, one number. The last number is 3.”",
+                  [{"k": "counters", "n": 3, "color": "red"}, {"k": "fingers", "n": 3}])),
+        (None, _S(["Flash a plate with 2 dots.", "Show 1 finger for each dot: 2."], ["Draw the 2 dots.", "Draw a finger under each dot."], "“I can see 2. 2 fingers.”",
+                  [{"k": "dotcards", "n": 2, "flash": 1.5}, {"k": "fingers", "n": 2}])),
+    ],
+    "ido": [
+        (None, _S(["Put 2 toy sheep and 2 paper fields on the table.", "Put 1 sheep in each field.", "Count all: 2."], ["Draw 2 fields with 1 dot in each.", "Count all the dots: 2."],
+                  "“1 here and 1 there. 2 is made up of 1 and 1.”", [PWT(2, 1, 1), DC(1, 1)])),
+        (None, _S(["Put 3 toy sheep in 2 fields: 2 and 1.", "Move 1 sheep across: 1 and 2.", "Count all again: still 3."], ["Draw 2 dots and 1 dot.", "Loop each part. Count all: 3."],
+                  "“3 is made up of 2 and 1. Still 3 altogether.”", [PWT(3, 2, 1), DC(2, 1)])),
+    ],
+    "wedo": [
+        (None, _S(["Put all 3 sheep in one field.", "Point to the empty field: none, 0."], ["Draw 3 dots in one field.", "Write 0 under the empty field."],
+                  "“3 and 0. 3 is made up of 3 and 0.”", [PWT(3, 3, 0), DC(3)])),
+        (None, _S(["Throw 3 beanbags into 2 hoops.", "Count each hoop: 1 and 2.", "Count all: 3."], ["Draw 2 hoops: 1 dot and 2 dots.", "Count all the dots: 3."],
+                  "“3 is made up of 1 and 2.”", [PWT(3, 1, 2), DC(1, 2)])),
+        (None, _S(["Shake 3 two-color counters and drop them.", "Put the red in one line and the yellow in another."], ["Color 1 dot red and 2 dots yellow.", "Count all: 3."],
+                  "“1 red and 2 yellow. 3 is made up of 1 and 2.”", [PWT(3, 1, 2), DC(1, 2), {"k": "counters", "n": 3, "color": "red"}])),
+        (None, _S(["Give 1 apple to each of 3 children.", "Count the apples: 1 and 1 and 1, 3."], ["Draw 3 children with 1 dot each.", "Count all the dots: 3."],
+                  "“3 is made up of 1 and 1 and 1.”", [PWT(3, 1, 1, 1), {"k": "objects", "kind": "apple", "n": 3, "color": "red"}])),
+    ],
+    "youdo": [
+        (None, _S(["Put 3 counters in 2 paper fields.", "Count all: 3."], ["Draw a dot for each sheep.", "Count all the dots: 3."],
+                  "“Any way works. There are 3 sheep altogether.”", [PWT(3, 2, 1), PWT(3, 3, 0)])),
+        (None, _S(["Put 1 counter and 2 counters on 2 plates.", "Count all: 1, 2, 3."], ["Draw 1 dot and 2 dots.", "Count all the dots: 3."],
+                  "“1 and 2 make 3 altogether.”", [PWT(3, 1, 2), DC(1, 2)])),
+        (None, _S(["Shake and drop 3 two-color counters.", "Copy the colors onto the circles."], ["Color some red and the rest yellow.", "Count each color, then all: 3."],
+                  "“Each color is a part. 3 is the whole.”", [PWT(3, 2, 1), DC(2, 1)])),
+        (None, _S(["Put 3 counters on 2 paper plates.", "Move one across to make a new way."], ["Draw dots on the plates: a new split.", "Count all: 3."],
+                  "“A new way. Still 3 altogether.”", [PWT(3, 1, 2), PWT(3, 0, 3)])),
+    ],
+    "exit": [
+        (None, _S(["Give the child 3 cubes and 2 hoops.", "Put the cubes in. Count each hoop, then all.", "Move one: still 3."], ["Draw 2 hoops.", "Draw the cubes in them. Count all: 3."],
+                  "“3 is made up of ___ and ___.”", [PWT(3, 1, 2), DC(1, 2)])),
+    ],
+})
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we count the fingers.", steps=["Touch each finger.", "Count: 1, 2, 3.", "Say 3."],
+        point="One number for each finger. The last number is how many: 3.", ell="Frame: “There are 3 fingers.”", tier2="Show 3 fingers and count them together.",
+        watch="Counting a finger twice. Response: “Touch each finger once.”", tools=[{"k": "fingers", "n": 3, "hide": True}],
+        support=_S(["Hold up 3 fingers.", "Touch each one and count: 1, 2, 3."], ["Draw 3 dots.", "Tick each dot as you count."],
+                   "“The last number tells how many: 3.”", [{"k": "fingers", "n": 3}, {"k": "dotcards", "n": 3}])),
+    _gd(intro="In this box we find the small teddy.", steps=["Look at both teddies.", "Find the one that takes less space.", "Circle it."],
+        point="Small takes up less space than big.", ell="Frame: “This teddy is small.” Hands close for “small”.", tier2="Hold a big and a small teddy.",
+        watch="Circling the big teddy. Response: “Which one is small?”", tools=[{"k": "objects", "items": [{"kind": "teddy", "n": 1, "color": "brown"}, {"kind": "teddy", "n": 1, "color": "brown", "size": "small"}]}],
+        support=_S(["Stand a big and a small teddy side by side.", "Touch the one that takes less space."], ["Draw round both teddies.", "Point to the smaller drawing."],
+                   "“The small teddy takes up less space.”", [{"k": "objects", "items": [{"kind": "teddy", "n": 1, "color": "brown"}, {"kind": "teddy", "n": 1, "color": "brown", "size": "small"}]}])),
+    _gd(intro="In this box we count the chicks.", steps=["Touch each chick.", "Count: 1, 2, 3.", "Circle 3."],
+        point="One number for each chick. The last number is how many: 3.", ell="Frame: “There are 3 chicks.”", tier2="Put a counter on each chick.",
+        watch="Counting a chick twice. Response: “Touch each chick once.”", tools=[{"k": "counters", "n": 3, "color": "yellow"}],
+        support=_S(["Put a counter on each chick.", "Move each one as you count: 1, 2, 3."], ["Draw 3 dots.", "Tick each dot as you count."],
+                   "“The last number tells how many: 3.”", [{"k": "counters", "n": 3, "color": "yellow"}, {"k": "numcards", "from": 1, "to": 3}])),
+    _gd(intro="In this box we find the plate with more.", steps=["Count each plate: 3 and 1.", "Find the plate with a bigger number.", "Circle the plate with 3."],
+        point="More means a bigger number. Match the apples one to one: the plate with some left over has more.", ell="Frame: “3 is more than 1.”", tier2="Line up counters for each plate.",
+        watch="Circling the plate with 1. Response: “Which plate has some left over?”", tools=[{"k": "compare", "a": 3, "b": 1}],
+        support=_S(["Put 3 counters in one row and 1 under it.", "Match one to one: 2 are left over."], ["Draw lines to match the apples.", "Circle the plate with some left over."],
+                   "“3 is more than 1.”", [{"k": "compare", "a": 3, "b": 1}, {"k": "objects", "kind": "apple", "n": 4, "color": "red"}])),
+]

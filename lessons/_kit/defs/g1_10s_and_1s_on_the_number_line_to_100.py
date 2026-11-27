@@ -43,9 +43,9 @@ L = dict(
     ],
     prereq=[
         dict(q=f'Count on.<div class="vis">{trk([57, 58, 59, None], cell=50, h=48, fs=23)}</div>', a="60", slide="57, 58, 59, ___"),
-        dict(q=f'What number is the arrow pointing to?<div class="vis">{nl(0, 100, 10, labels=[0, 50, 100], arrows=[(70, "")], W=460, fs=20)}</div><p class="frame">It is {BOX}</p>', a="70",
-             slide="0 to 100 in 10s. What number is the arrow pointing to?"),
-        dict(q=f'How many intervals (gaps) from 30 to 40?<div class="vis">{nl(30, 40, 10, W=460, fs=20)}</div><p class="frame">{BOX} intervals</p>', a="10", slide="How many intervals from 30 to 40?"),
+        dict(q=f'Write the number the arrow points to.<div class="vis">{nl(0, 100, 10, labels=[0, 50, 100], arrows=[(70, "")], W=460, fs=20)}</div><p class="frame">It is {BOX}</p>', a="70",
+             slide="0 to 100 in 10s. Write the number the arrow points to."),
+        dict(q=f'Count the intervals (gaps) from 30 to 40.<div class="vis">{nl(30, 40, 10, W=460, fs=20)}</div><p class="frame">{BOX} intervals</p>', a="10", slide="Count the intervals from 30 to 40."),
     ],
     intro=dict(
         vocab=[("interval", "the gap between two marks"), ("start, end", "the first and last numbers"), ("count on", "keep counting in 1s")],
@@ -57,13 +57,13 @@ L = dict(
         dict(prompt="Fill in the number line.", svg=nl(20, 30, 10, labels=[20, 21, 22, 25, 30], boxes=[23, 24, 26, 27, 28, 29], **W),
              a="23, 24 · 26, 27, 28, 29",
              notes="SAY: 'This line goes from 20 to 30. There are 10 intervals. Each one is worth 1.' DO: Finger on 22, count on: 23, 24. Then from 25: 26, 27, 28, 29. Check: the next mark is 30."),
-        dict(prompt="What number is the arrow pointing to?", svg=nl(40, 50, 10, arrows=[(47, None)], **W), work=eq(STEM), a="Between 40 and 50. It is 47.",
+        dict(prompt="Write the number the arrow points to.", svg=nl(40, 50, 10, arrows=[(47, None)], **W), work=eq(STEM), a="Between 40 and 50. It is 47.",
              notes="THINK ALOUD: 'Start 40, end 50. Each interval is 1. The arrow is between 40 and 50. I start at 40 and count on: 41, 42 ... 47.' Touch every mark."),
     ],
     wedo=[
-        dict(prompt="What numbers are the arrows pointing to?", svg=nl(70, 80, 10, arrows=[(72, None), (78, None)], **W), work=eq("The arrows show {B} and {B}."), a="72 and 78",
+        dict(prompt="Write the numbers the arrows point to.", svg=nl(70, 80, 10, arrows=[(72, None), (78, None)], **W), work=eq("The arrows show {B} and {B}."), a="72 and 78",
              notes="Choral: start and end. ASK: 'Which 10 is 72 closer to?' (count on from 70). 'For 78, count back from 80: 79, 78.' Partners check."),
-        dict(prompt="Tiny says the arrow is on 58. What mistake has Tiny made?", svg=nl(28, 38, 10, arrows=[(31, "")], **W), work=eq("The arrow is on {B}.") + lines(1),
+        dict(prompt="Tiny says the arrow is on 58. Find the mistake.", svg=nl(28, 38, 10, arrows=[(31, "")], **W), work=eq("The arrow is on {B}.") + lines(1),
              a="Tiny counted in 10s. Each interval is 1, so the arrow is on 31.",
              notes="ASK: 'What are the start and end? So is each interval 10 or 1?' Count on from 28: 29, 30, 31. SAY: 'Tiny counted 38, 48, 58. That is counting in 10s.'"),
         dict(prompt="Fill in the number line.", svg=nl(45, 55, 10, labels=[45, 46, 47, 50, 55], boxes=[48, 49, 51, 52, 53, 54], **W),
@@ -76,21 +76,21 @@ L = dict(
     youdo=[
         dict(stars=1, prompt="Fill in the number line.", svg=nl(30, 40, 10, labels=[30, 31, 32, 35, 40], boxes=[33, 34, 36, 37, 38, 39], **W),
              a="33, 34 · 36, 37, 38, 39"),
-        dict(stars=1, prompt="What number is the arrow pointing to?", svg=nl(80, 90, 10, arrows=[(83, None)], **W), work=eq(STEM), a="Between 80 and 90. It is 83."),
-        dict(stars=1, prompt="What number is the arrow pointing to?", svg=nl(10, 20, 10, arrows=[(16, None)], **W), work=eq(STEM), a="Between 10 and 20. It is 16."),
+        dict(stars=1, prompt="Write the number the arrow points to.", svg=nl(80, 90, 10, arrows=[(83, None)], **W), work=eq(STEM), a="Between 80 and 90. It is 83."),
+        dict(stars=1, prompt="Write the number the arrow points to.", svg=nl(10, 20, 10, arrows=[(16, None)], **W), work=eq(STEM), a="Between 10 and 20. It is 16."),
         dict(stars=2, prompt="Fill in the number line.", svg=nl(34, 44, 10, labels=[34, 35, 39, 44], boxes=[36, 37, 38, 40, 41, 42, 43], **W),
              a="36, 37, 38 · 40, 41, 42, 43"),
         dict(stars=2, prompt="Draw arrows to show 25, 29 and 30.", svg=nl(24, 34, 10, room=58, draw=True, **W),
              a="25: 1 mark after 24. 29: 5 marks after 24. 30: 6 marks after 24."),
-        dict(stars=2, prompt="What numbers are the arrows pointing to?", svg=nl(90, 100, 10, arrows=[(91, None), (96, None)], **W), work=eq("The arrows show {B} and {B}."),
+        dict(stars=2, prompt="Write the numbers the arrows point to.", svg=nl(90, 100, 10, arrows=[(91, None), (96, None)], **W), work=eq("The arrows show {B} and {B}."),
              a="91 and 96"),
-        dict(stars=3, prompt="Tiny says the arrow is on 45. Is Tiny correct?", svg=nl(15, 25, 10, arrows=[(18, "")], **W),
+        dict(stars=3, prompt="Tiny says the arrow is on 45. Circle Yes or No.", svg=nl(15, 25, 10, arrows=[(18, "")], **W),
              work=yes_no() + eq("The arrow is on {B}."), a="No. Each interval is 1, not 10. The arrow is on 18."),
         dict(stars=3, prompt="Draw arrows to show eighty, eighty-three and eighty-seven.", svg=nl(78, 88, 10, room=58, draw=True, **W),
              a="80: 2 marks after 78. 83: 5 marks after 78. 87: 1 mark before 88."),
     ],
     exit=[
-        dict(wide=True, prompt="What number is the arrow pointing to?", svg=nl(50, 60, 10, arrows=[(53, None)], **W), work=eq("The arrow is on {B}."), a="53"),
+        dict(wide=True, prompt="Write the number the arrow points to.", svg=nl(50, 60, 10, arrows=[(53, None)], **W), work=eq("The arrow is on {B}."), a="53"),
         dict(wide=True, prompt="Draw an arrow to show fifty-nine.", svg=nl(55, 65, 10, room=58, draw=True, **W), work=eq("59 is between {S} and {S}."),
              a="4 marks after 55 (1 mark before 60). 59 is between 50 and 60."),
     ],
@@ -210,3 +210,110 @@ for k in ("ido", "wedo", "youdo"):        # every number line here needs the who
     for p in L[k]:
         p["wide"] = True
 L["student_intro"] = "In this lesson we will read numbers on a number line. Each interval is worth 1."
+
+
+# ---------- 26 Nov (Tim, HANDOFF 1, 2, 3): problem tools, visual / concrete support card on every problem, warm-up guides ----------
+def _sup(p, concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    g = p.get("guide", "")
+    if not g.startswith('<div class="gtools"'): g = _gd0(tools=tools) + g      # Tools row pre-loaded with this problem
+    p["guide"] = g + _gd0(support=d)
+
+
+def _nl(a, b, marks=(), hide=False, **k):
+    d = {"k": "numberline", "from": a, "to": b, "step": 1, "labels": "ends" if hide else "all"}
+    if marks: d["marks"] = [{"at": m, "show": "?"} for m in marks] if hide else list(marks)
+    d.update(k); return d
+
+
+def _read(a, n):
+    """support card: read the arrow at n on a line from a to a + 10."""
+    near = n - a <= 5
+    return dict(concrete=[f"Make a track of 10 cubes. Label the start {a}, the end {a + 10}.",
+                          f"Move a counter 1 cube at a time from {a if near else a + 10}.", f"Stop at the arrow: {n}."],
+                visual=[f"Write {a} and {a + 10} at the ends.", "Write every number under the marks.",
+                        f"Count {'on' if near else 'back'} to the arrow: {n}."],
+                say=f"“Each interval is worth 1. {n} is between {a // 10 * 10} and {a // 10 * 10 + 10}.”",
+                tools=[_nl(a, a + 10, [n], hide=True, answer=n), {"k": "hundred", "window": [a // 10 * 10 + 1, a // 10 * 10 + 20], "shade": [n]}])
+
+
+def _fill(a, missing):
+    return dict(concrete=[f"Lay 10 cubes in a line from {a} to {a + 10}.", "Point to each cube and say its number.", "Write the numbers in the boxes."],
+                visual=["Draw a jump of 1 over each interval.", f"Write each number: {', '.join(map(str, missing))}."],
+                say="“Each jump is 1. After 9 ones comes a new ten.”",
+                tools=[_nl(a, a + 10, missing, hide=True), {"k": "numbertrack", "from": a, "to": a + 10, "hide": list(missing)}])
+
+
+def _draw(a, ns):
+    return dict(concrete=[f"Make a line of 10 cubes from {a} to {a + 10}.", "Count on from the start in 1s.", f"Put a counter on {', '.join(map(str, ns))}."],
+                visual=["Label every mark lightly in pencil.", "Draw each arrow on its mark, not in a gap."],
+                say="“The number lives on the mark. Count the jumps from the start.”",
+                tools=[_nl(a, a + 10, ns, hide=True), {"k": "numbertrack", "from": a, "to": a + 10, "marker": a}])
+
+
+_sup(L["prereq"][0], concrete=["Put cubes on a number track 55 to 60.", "Count on: 57, 58, 59.", "The next one starts a new ten: 60."],
+     visual=["Find 57 on the hundred square.", "Move right: 58, 59, 60. 60 ends the row."],
+     say="“After 59 comes a new ten: 60.”", tools=[{"k": "numbertrack", "from": 55, "to": 62, "hide": [60], "marker": 57}, {"k": "hundred", "window": [51, 70], "hide": [60]}])
+_sup(L["prereq"][1], concrete=["Lay 10 rods in a row.", "Count in 10s along them: 10, 20 ... 70.", "Stop at the arrow: 7 rods is 70."],
+     visual=["Write 10, 20, 30 ... under each mark.", "Read the mark under the arrow: 70."],
+     say="“Each interval is worth 10 here. 7 jumps of 10 is 70.”", tools=[_nl(0, 100, [70], hide=True, step=10, labels=[0, 50, 100]), {"k": "bundles", "tens": 7, "ones": 0}])
+_sup(L["prereq"][2], concrete=["Lay 10 cubes end to end from 30 to 40.", "Count the cubes: 10.", "Each cube is 1 interval."],
+     visual=["Color each gap on the line.", "Count the colored gaps: 10."],
+     say="“Count the gaps, not the marks.”", tools=[_nl(30, 40), {"k": "rekenrek", "beads": 20, "show": 10}])
+_sup(L["ido"][0], **_fill(20, [23, 24, 26, 27, 28, 29]))
+_sup(L["ido"][1], **_read(40, 47))
+_sup(L["wedo"][0], concrete=["Make a line of 10 cubes from 70 to 80.", "Count on from 70 to the first arrow: 72.", "Count back from 80 to the second arrow: 78."],
+     visual=["Write 70 and 80 at the ends.", "Count on 2 jumps: 72. Count back 2 jumps: 78."],
+     say="“Each interval is worth 1. Near 80? Count back.”", tools=[_nl(70, 80, [72, 78], hide=True), {"k": "hundred", "window": [61, 80], "shade": [72, 78]}])
+_sup(L["wedo"][1], concrete=["Make a line of 10 cubes from 28 to 38.", "Count on from 28: 29, 30, 31.", "Can 58 be on a line that ends at 38?"],
+     visual=["Label the marks 28 to 38.", "Read the mark under the arrow: 31."],
+     say="“Tiny counted in 10s. Each interval here is worth 1.”", tools=[_nl(28, 38, [31], hide=True, answer=31), {"k": "numbertrack", "from": 28, "to": 38, "marker": 28}])
+_sup(L["wedo"][2], **_fill(45, [48, 49, 51, 52, 53, 54]))
+_sup(L["wedo"][3], **_draw(60, [61, 68]))
+_sup(L["youdo"][0], **_fill(30, [33, 34, 36, 37, 38, 39]))
+_sup(L["youdo"][1], **_read(80, 83))
+_sup(L["youdo"][2], **_read(10, 16))
+_sup(L["youdo"][3], **_fill(34, [36, 37, 38, 40, 41, 42, 43]))
+_sup(L["youdo"][4], **_draw(24, [25, 29, 30]))
+_sup(L["youdo"][5], concrete=["Make a line of 10 cubes from 90 to 100.", "Count on 1 from 90: 91.", "Count back from 100: 99, 98, 97, 96."],
+     visual=["Write 90 and 100 at the ends.", "Label the marks. Read the 2 arrows: 91 and 96."],
+     say="“Each interval is worth 1. Near 100? Count back.”", tools=[_nl(90, 100, [91, 96], hide=True), {"k": "hundred", "window": [81, 100], "shade": [91, 96]}])
+_sup(L["youdo"][6], concrete=["Make a line of 10 cubes from 15 to 25.", "Count on from 15: 16, 17, 18.", "Can 45 be on a line that ends at 25?"],
+     visual=["Label the marks 15 to 25.", "Read the mark under the arrow: 18."],
+     say="“The end is 25. Each interval is worth 1, not 10.”", tools=[_nl(15, 25, [18], hide=True, answer=18), {"k": "numbertrack", "from": 15, "to": 25, "marker": 15}])
+_sup(L["youdo"][7], **_draw(78, [80, 83, 87]))
+_sup(L["exit"][0], **_read(50, 53))
+_sup(L["exit"][1], **_draw(55, [59]))
+
+L["warm4_guides"] = [
+    _gd0(intro="In this box we find the shape with 3 sides.", steps=["Point to each shape.", "Count the sides.", "Circle the triangle."],
+         point="A triangle has 3 straight sides. A circle has no straight sides.", ell="Frame: “It has ___ sides.”", tier2="Trace each side with a finger and count.",
+         watch="Circling the square. Response: “Count the sides with your finger: 1, 2, 3, 4.”",
+         tools=[{"k": "shapes2d", "shapes": ["square", "triangle", "circle"], "show": ["sides"]}],
+         support=dict(concrete=["Give a square, a triangle and a circle cut from card.", "Run a finger along each side and count.", "Hold up the one with 3."],
+                      visual=["Draw a tally for each side.", "Square 4, triangle 3, circle 0."],
+                      say="“A triangle has 3 sides.”", tools=[{"k": "shapes2d", "shapes": ["square", "triangle", "circle"], "show": ["sides"]}])),
+    _gd0(intro="In this box we add 8 and 5.", steps=["Show 8 on a ten frame.", "Move 2 from the 5 to make 10.", "10 and 3 is 13."],
+         point="Make 10 first: 5 is 2 and 3, so 8 + 5 = 10 + 3.", ell="Frame: “8 + 5 = ___.”", tier2="Use two ten frames and counters.",
+         watch="Answer 12 or 14. Response: “Fill the frame first. How many are left?”",
+         tools=[{"k": "tenframe", "count": 8, "count2": 5}],
+         support=dict(concrete=["Put 8 counters and 5 counters on two ten frames.", "Move 2 to fill the first frame.", "Count: 10 and 3 is 13."],
+                      visual=["Draw a number line 0 to 20.", "Jump from 8 to 10, then 3 more to 13."],
+                      say="“Make 10. 10 and 3 is 13.”", tools=[{"k": "tenframe", "count": 8, "count2": 5}, {"k": "numberline", "from": 0, "to": 20, "jumps": [[8, 10, "+2"], [10, 13, "+3"]]}])),
+    _gd0(intro="In this box we count in 10s.", steps=["Point to 30, 40, 50.", "Count 1 more ten.", "Write 60."],
+         point="Each box is 1 more ten.", ell="Count aloud together in 10s.", tier2="Lay down ten rods while counting.",
+         watch="Writing 51. Response: “We count in tens. 50, then 1 more ten.”",
+         tools=[{"k": "numbertrack", "from": 0, "to": 60, "hide": [60], "marker": 50}, {"k": "bundles", "tens": 6, "ones": 0}],
+         support=dict(concrete=["Lay down 3 rods: 30. Add rods: 40, 50.", "Add 1 more rod. Count: 60."],
+                      visual=["Shade the 10s column on a hundred square.", "Read down: 30, 40, 50, 60."],
+                      say="“1 more ten each time.”", tools=[{"k": "bundles", "tens": 6, "ones": 0}, {"k": "hundred", "multiples": 10, "hide": [60]}])),
+    _gd0(intro="In this box we find how much money.", steps=["Start with the 10 dh coin: 10.", "Count on 5: 15.", "Count on 1, 1: 16, 17."],
+         point="Start with the coin worth the most, then count on.", ell="Frame: “There is ___ dh.”", tier2="Use real-size coin cards.",
+         watch="Answer 4 (counted the coins). Response: “Read the number on each coin.”",
+         tools=[{"k": "coins", "coins": [10, 5, 1, 1], "price": "17 dh"}],
+         support=dict(concrete=["Use coin cards 10 dh, 5 dh, 1 dh, 1 dh.", "Swap each for cubes: 1 rod, 5 cubes, 1 cube, 1 cube.", "Count the cubes: 17."],
+                      visual=["Draw a number line 0 to 20.", "Jump 10, then 5, then 1 and 1."],
+                      say="“The coin's number tells its value. Count on from 10.”", tools=[{"k": "coins", "coins": [10, 5, 1, 1], "price": "17 dh"}, {"k": "numberline", "from": 0, "to": 20, "jumps": [[0, 10, "+10"], [10, 15, "+5"], [15, 16, "+1"], [16, 17, "+1"]]}])),
+]
+for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g

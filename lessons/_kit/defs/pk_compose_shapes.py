@@ -232,3 +232,88 @@ set_warm(L, "compose")
 from defs import _pk_w4 as w
 _E = L["warm4"]
 w.w4(L, [_E[0], _E[1], w.more("button", 7, 9, when="last term"), w.position("ball", "under", "table", "on", when="last term")])
+
+
+# ---- qw7 (26 Nov additions): intro + pre-loaded tools + Visual / concrete support card on every problem; warm4_guides
+from lessons import _gd as _gd26
+
+
+def _S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _add26(L, cards):
+    """cards: {section: [(tools, support), ...]}; adds tools at the top (if the note has none) and the support card."""
+    for sec, lst in cards.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, (tools, sup) in zip(L[sec], lst):
+            g = str(p.get("guide", ""))
+            head = _gd26(tools=tools) if tools and "gtools" not in g else ""
+            p["guide"] = head + g + _gd26(support=sup)
+
+
+PB = lambda *pieces, outline=None: {"k": "patternblocks", "set": "blocks", "pieces": list(pieces), **({"outline": outline} if outline else {})}
+FILL = "Put the pieces on the outline. Push the edges together: no gaps."
+_add26(L, {
+    "prereq": [
+        (None, _S(["Put 3 triangle blocks on the table.", "Touch each one and count: 1, 2, 3."], ["Draw a dot on each triangle.", "Count the dots: 3."],
+                  "“One number for each triangle: 3.”", [PB("triangle", "triangle", "triangle"), {"k": "counters", "n": 3, "color": "red"}])),
+        (None, _S(["Put a square tile cut into 2 triangles on the table. Take one out.", "Try a circle, a triangle and a rectangle in the space."], ["Count the sides of the space: 3.", "Circle the shape with 3 sides."],
+                  "“The space has 3 sides. The triangle fits.”", [{"k": "shapes2d", "shapes": ["circle", "right triangle", "rectangle"], "show": ["sides"]}])),
+    ],
+    "ido": [
+        (None, _S(["Put the red block in the big triangle outline.", "Put the green triangle on top.", "Count the pieces: 2."], ["Draw the outline.", "Draw a line where the 2 pieces meet."],
+                  "“2 shapes fit together. I used 2 shapes to make a triangle.”", [PB("trapezoid", "triangle", outline="triangle")])),
+        (None, _S([FILL, "Use 2 green triangles and 1 blue rhombus.", "Count: 3."], ["Draw the outline.", "Draw lines to show the 3 pieces."],
+                  "“Same triangle, new way. I used 3 shapes.”", [PB("triangle", "rhombus", "triangle", outline="triangle")])),
+    ],
+    "wedo": [
+        (None, _S(["Put 3 green triangles along the bottom of the outline.", "Turn the middle one: point down.", "Put 1 on top. Count: 4."], ["Draw the outline.", "Join the middle of each side: 4 triangles."],
+                  "“4 small triangles make the big triangle.”", [PB("triangle", "triangle", "triangle", "triangle", outline="triangle")])),
+        (None, _S(["Put the hexagon in the middle.", "Put a green triangle on 3 of its sides.", "Count the pieces: 4."], ["Draw the big triangle.", "Count its sides: 3. Still a triangle."],
+                  "“Same shape, bigger. It still has 3 sides.”", [PB("hexagon", "triangle", "triangle", "triangle")])),
+        (None, _S(["Put 2 red blocks on top of a hexagon block.", "Turn one so the long sides meet."], ["Draw the hexagon.", "Draw a line across the middle: 2 pieces."],
+                  "“I used 2 shapes to make a hexagon.”", [PB("trapezoid", "trapezoid", outline="hexagon")])),
+        (None, _S(["Cover a hexagon with 3 blue blocks. Count: 3.", "Cover another with green triangles. Count: 6."], ["Draw 2 hexagons.", "Draw lines: 3 pieces in one, 6 in the other."],
+                  "“The same hexagon, made a new way.”", [PB("rhombus", "rhombus", "rhombus", outline="hexagon"), PB(*["triangle"] * 6, outline="hexagon")])),
+    ],
+    "youdo": [
+        (None, _S(["Build the triangle with 2 green triangles and 1 blue block.", "Touch each piece and count: 3."], ["Put a dot on each piece in the picture.", "Count the dots: 3."],
+                  "“One number for each piece: 3.”", [PB("triangle", "rhombus", "triangle", outline="triangle")])),
+        (None, _S(["Cover a hexagon with green triangles.", "Mark where you start. Count round: 6."], ["Put a dot on each triangle.", "Count the dots: 6."],
+                  "“6 triangles make the hexagon.”", [PB(*["triangle"] * 6, outline="hexagon")])),
+        (None, _S(["Try each block on the big triangle outline.", "The red block fits the bottom; the green triangle fits the top."], ["Count the sides: the circle has no straight sides.", "Circle the red shape and the green triangle."],
+                  "“The red shape and the triangle fit together. No gaps.”", [PB("trapezoid", "triangle", "square", outline="triangle")])),
+        (None, _S(["Fill the big triangle with 4 green triangles.", "See the lines between them."], ["Join the 3 red dots with straight lines.", "Count the small triangles: 4."],
+                  "“3 lines make 4 small triangles.”", [PB("triangle", "triangle", "triangle", "triangle", outline="triangle")])),
+    ],
+    "exit": [
+        (None, _S(["Give the child the red block, the blue block and green triangles.", FILL, "Count the pieces. Try another way."], ["Draw the outline.", "Draw lines to show the pieces."],
+                  "“I used ___ shapes to make a triangle.”", [PB("trapezoid", "triangle", outline="triangle"), PB("triangle", "rhombus", "triangle", outline="triangle")])),
+    ],
+})
+
+L["warm4_guides"] = [
+    _gd26(intro="In this box we count the dots.", steps=["Touch each dot.", "Count: 1 to 6.", "Say 6."],
+          point="6 is 3 and 3 on a dice. One number for each dot; the last number is how many.", ell="Frame: “There are 6 dots.”", tier2="Put a counter on each dot.",
+          watch="Counting a dot twice. Response: “Touch each dot once.”", tools=[{"k": "dice", "n": 1, "value": 6}],
+          support=_S(["Put a counter on each dot.", "Count: 1 to 6."], ["Draw 6 dots: 3 and 3.", "Tick each dot as you count."],
+                     "“3 and 3 is 6.”", [{"k": "dotcards", "n": 6}, {"k": "fingers", "n": 6}])),
+    _gd26(intro="In this box we find 1 more than 4.", steps=["Count the apples: 4.", "1 more comes.", "Count: 5."],
+          point="1 more is the next number: after 4 comes 5.", ell="Frame: “4 and 1 more is 5.”", tier2="Put 4 real counters on a five frame and add 1.",
+          watch="Saying 4. Response: “Add the new apple. Count again.”", tools=[{"k": "tenframe", "count": 4, "frames": 1}],
+          support=_S(["Put 4 counters on a five frame.", "Put 1 more. It is full: 5."], ["Point to 4 on the track.", "Step 1 box along: 5."],
+                     "“4 and 1 more is 5.”", [{"k": "tenframe", "count": 4, "frames": 1}, {"k": "numbertrack", "from": 1, "to": 5, "marker": 4, "hide": [5]}])),
+    _gd26(intro="In this box we find the set with more.", steps=["Count each set: 7 and 9.", "Match them one to one.", "Circle the set with 9."],
+          point="More means a bigger number. Match one to one: the set with some left over has more.", ell="Frame: “9 is more than 7.”", tier2="Line up counters for each set.",
+          watch="Circling the 7. Response: “Match them. Which set has some left over?”", tools=[{"k": "compare", "a": 7, "b": 9}],
+          support=_S(["Make a row of 7 counters and a row of 9 under it.", "Match one to one: 2 are left over."], ["Draw lines to match the buttons.", "Circle the set with some left over."],
+                     "“9 is more than 7.”", [{"k": "compare", "a": 7, "b": 9}, {"k": "tenframe", "count": 7, "frames": 2, "count2": 9}])),
+    _gd26(intro="In this box we find the ball under the table.", steps=["Look at each picture.", "Find the ball below the table.", "Circle that picture."],
+          point="Under means below something: the table is over the ball.", ell="Frame: “The ball is under the table.”", tier2="Put a real ball under, then on, a table.",
+          watch="Circling the ball on the table. Response: “Is the ball below the table?”", tools=[{"k": "position", "obj": "ball", "hide": True}],
+          support=_S(["Put a ball under a table. Say “under”.", "Put it on the table. Say “on”."], ["Point to the table in each picture.", "Is the ball below it?"],
+                     "“Under means below.”", [{"k": "position", "obj": "ball", "hide": True}])),
+]

@@ -19,7 +19,7 @@ COL = lambda a, b: {"k": "column", "op": "÷", "a": a, "b": b, "mode": "steps"}
 
 WARM4 = [
     calc("9 × 12 =", "108", "Multiplication facts", "fluency"),
-    calc("598 ÷ 13 =", "46", "Long division", "last week"),
+    calc("936 ÷ 4 =", "234", "Short division", "last week"),
     Wm(wq("Write the value of the 4 in 2,048,300.") + big("{B}"), "40,000", "The value of the 4 in 2,048,300 is ___.",
        "Place value", "last month"),
     Wm(wq("A rectangle is 12 cm long and 7 cm wide. Find the perimeter.") + big("Perimeter = {B} cm"), "38 cm",
@@ -100,9 +100,9 @@ L["guide"] = guide(
     dnm="the remainder must be less than the divisor. In a story, ask “What happens to the ones left over?” before you write the answer.",
     model="Long division on squared paper with the multiples of the divisor; counters in equal groups with the remainder outside the loops.",
     avoid="Writing a remainder bigger than the divisor; always rounding down by habit; dropping the remainder in a story.",
-    strands=["multiplication facts (fluency)", "long division (last week)", "place value (last month)", "perimeter (last term)"],
+    strands=["multiplication facts (fluency)", "short division (last week)", "place value (last month)", "perimeter (last term)"],
     checks=["Multiples of 16: 48, 64, 80, 96, 112, 128.", "13 ÷ 4 = 3 r 1.", "834 ÷ 18 is about 800 ÷ 20 = 40."],
-    gate="if long division with no remainder (598 ÷ 13) is not fluent, stop. Do one together with the multiples list before adding remainders.",
+    gate="if long division with no remainder (for example 598 ÷ 13) is not fluent, stop. Do one together with the multiples list before adding remainders.",
     vocab=[("remainder", "what is left over after we divide"), ("divisor", "the number we divide by"),
            ("round", "round up: 1 more group is needed; round down: only full groups count")],
     words=["“Divide, multiply, subtract, bring down. What is left at the end?”", "“Is the remainder smaller than the number we divided by?”",
@@ -137,10 +137,10 @@ attach(L, {
           "Adding 10 only. Response: “Add 16: 10 and 6.”", tools=[{"k": "numberline", "from": 0, "to": 130, "step": 2, "labels": [0, 16, 32, 48, 64, 80, 96, 112, 128]}]),
         N("In this problem we find a remainder.", "13 counters in groups of 4: 3 full groups use 12. 1 counter is left over. 13 ÷ 4 = 3 r 1.",
           ["Loop groups of 4.", "Count the groups: 3.", "Count what is left: 1."], "Frame: “13 ÷ 4 = 3 r 1. 1 is left over.”",
-          "Real counters on the desk.", "Making a group of 1. Response: “A group needs 4. Is 1 a full group?”", tools=[{"k": "counters", "n": 13}]),
+          "Real counters on the desk.", "Making a group of 1. Response: “A group needs 4. Is 1 a full group?”", tools=[{"k": "counters", "n": 13, "rows": 4}, {"k": "equalgroups", "groups": 3, "each": 4, "total": 13, "remainder": 1}]),
         N("In this problem we estimate.", "834 is about 800. 18 is about 20. 800 ÷ 20 = 40, so the answer is about 40.",
-          ["Round each number.", "80 ÷ 2 = 40.", "So about 40."], "Frame: “834 ÷ 18 is about ___.”", "Cover the zeros: 80 ÷ 2.",
-          "Writing 400. Response: “800 ÷ 20: how many 20s in 800?”"),
+          ["Round each number.", "80 ÷ 2 = 40.", "So about 40."], "Frame: “834 ÷ 18 is about ___.”", "800 is 80 tens and 20 is 2 tens: 80 tens ÷ 2 tens = 40.",
+          "Writing 400. Response: “800 ÷ 20: how many 20s in 800?”", tools=[{"k": "column", "op": "÷", "a": 800, "b": 20}, {"k": "numberline", "from": 0, "to": 800, "step": 20, "labels": [0, 200, 400, 600, 800]}]),
     ],
     "ido": [
         N("In this problem we find a remainder with long division.", "35 ÷ 16 = 2, 3 left. Bring down 9: 39. 39 ÷ 16 = 2, 7 left. No digits left, 7 is less than 16: 22 r 7.",
@@ -164,7 +164,7 @@ attach(L, {
           "Counters: 19 counters make 1 group of 17 and 2 left.", "Circling True. Response: “Can 17 go into 19?”", tools=[COL(835, 17)]),
         N("In this problem we choose how many boxes.", "380 ÷ 15 = 25 r 5. 5 cupcakes still need a box, so 26 boxes.",
           ["Divide: 25 r 5.", "Every cupcake needs a box.", "Round up: 26."], "Frame: “I need 1 more box for the ___ cupcakes left over.”",
-          "Forced choice: “Do the 5 cupcakes need a box, yes or no?”", "Circling 25 r 5. Response: “Can you buy 25 r 5 boxes?”"),
+          "Forced choice: “Do the 5 cupcakes need a box, yes or no?”", "Circling 25 r 5. Response: “Can you buy 25 r 5 boxes?”", tools=[COL(380, 15)]),
         N("In this problem we divide 1,840 by 18.", "18 ÷ 18 = 1, 0 left. Bring down 4: 4 is too small, write 0. Bring down 0: 40 ÷ 18 = 2, 4 left. 102 r 4.",
           ["D: 18 ÷ 18 = 1.", "B: 4. 4 ÷ 18 = 0: write 0.", "B: 40. D: 2.", "M: 36. S: 4."], "Frame: “4 cannot be divided by 18, so I write 0.”",
           "Squared paper: 1 digit in each square.", "Writing 12 r 4. Response: “What did you write above the 4?”", tools=[COL(1840, 18)]),
@@ -180,7 +180,7 @@ attach(L, {
           tools=[COL(946, 15)]),
         N("In this problem we circle all possible remainders.", "A remainder is always less than the divisor. Less than 12: 5 and 11. 12 and 15 would make 1 more group.",
           ["Compare each with 12.", "Less than 12: possible.", "Circle all that are possible."], "Frame: “___ is less than 12, so it is possible.”",
-          "Counters: 12 counters make 1 more group.", "Circling 12. Response: “12 left makes 1 more group of 12.”", tell="“The remainder is less than the divisor.”"),
+          "Counters: 12 counters make 1 more group.", "Circling 12. Response: “12 left makes 1 more group of 12.”", tell="“The remainder is less than the divisor.”", tools=[{"k": "equalgroups", "groups": 2, "each": 12, "total": 29, "remainder": 5}, {"k": "counters", "n": 15, "rows": 12}]),
         N("In this problem we divide 2,924 by 68.", "292 ÷ 68 = 4, 20 left. Bring down 4: 204. 68 × 3 = 204. 0 left: no remainder, 43.",
           ["D: 292 ÷ 68 = 4.", "M: 272. S: 20.", "B: 204. D: 3.", "M: 204. S: 0."], "Frame: “There is 0 left, so it divides exactly.”",
           "Multiples list of 68.", "Writing 4 above the 2 (thousands). Response: “Which digits did you divide into? 292. Write it above the last one.”",
@@ -205,9 +205,88 @@ attach(L, {
     "exit": [
         N("In this problem we divide 834 by 18.", "83 ÷ 18 = 4, 11 left. Bring down 4: 114. 114 ÷ 18 = 6, 6 left. 46 r 6.",
           ["D, M, S.", "B: 114.", "D, M, S: r 6."], "Read the question aloud.", "Read aloud; no prompting.", "A remainder of 24. Note it.",
-          reveals="Long division with a remainder less than the divisor."),
+          reveals="Long division with a remainder less than the divisor.", tools=[COL(834, 18)]),
         N("In this problem we decide what the remainder means.", "500 ÷ 18 = 27 r 14. 14 cookies still need a box, so 28 boxes.",
           ["Divide: 27 r 14.", "Round up: 28."], "Read the question aloud.", "Read aloud.", "Writing 27. Note it.",
-          reveals="Interprets the remainder (round up)."),
+          reveals="Interprets the remainder (round up).", tools=[COL(500, 18)]),
     ],
 })
+
+
+# ---------- 26 Nov additions (qw6): support card on every problem, warm-up guides with tools ----------
+from lessons import _gd
+
+
+def _sup(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return _gd(support=d)
+
+
+def _cards(kind, cards):
+    assert len(cards) == len(L[kind]), (kind, len(cards), len(L[kind]))
+    for p, c in zip(L[kind], cards):
+        p["guide"] = p.get("guide", "") + c
+
+
+def LD(a, b, ctx=None, item="counters"):
+    """support: long division a ÷ b as sharing place value counters / repeated groups."""
+    q, r = divmod(a, b)
+    mult = [b * k for k in range(1, 6)]
+    conc = [f"Make {a:,} with place value counters.", f"Make groups of {b}: start with the biggest place, exchange what is left for the next place.",
+            f"Count the groups: {q}. Counters left: {r}" + (f", less than {b}." if r else ".")]
+    if ctx: conc.append(ctx)
+    return _sup(conc, [f"Multiples strip: {', '.join(str(m) for m in mult)}.", f"Bar model: {a:,} split into {q} groups of {b}" + (f" and {r} left." if r else ".")],
+                f"“How many groups of {b} fit in {a:,}? What is left must be less than {b}.”",
+                [COL(a, b), {"k": "equalgroups", "groups": q, "each": b, "total": a, "remainder": r, "item": item}])
+
+
+_cards("prereq", [
+    _sup(["Build towers of 16 cubes (a ten rod and 6 cubes).", "Add one tower at a time and count: 16, 32, 48 ... 128."], ["Number line in jumps of 16 from 0 to 128."],
+         "“Each jump adds 16: 1 ten and 6 ones.”", [{"k": "numberline", "from": 0, "to": 130, "step": 2, "labels": [0, 16, 32, 48, 64, 80, 96, 112, 128]}]),
+    _sup(["Take 13 counters.", "Put them in groups of 4: 3 groups.", "1 is left. It cannot make a group of 4."], ["Draw 3 rings of 4 and 1 dot outside."],
+         "“The remainder is what is left. It is less than 4.”", [{"k": "equalgroups", "groups": 3, "each": 4, "total": 13, "remainder": 1}]),
+    _sup(["Put 834 on a number line between 800 and 900: closer to 800.", "18 is close to 20.", "800 is 40 groups of 20."],
+         ["Number line 0 to 800 in jumps of 200: 10, 20, 30, 40 groups of 20."], "“About 40 groups. The real answer is near 40.”",
+         [{"k": "numberline", "from": 0, "to": 800, "step": 20, "labels": [0, 200, 400, 600, 800]}]),
+])
+_cards("ido", [LD(359, 16), LD(215, 14, "5 people are left: they need 1 more table. 16 tables.", "people"),
+               LD(200, 14, "4 stickers are left: not a full bag. 14 full bags.", "stickers")])
+_cards("wedo", [LD(764, 14), LD(835, 17, "Tiny's 19 left makes 1 more group of 17 and 2 left: 49 r 2."), LD(380, 15, "5 cupcakes are left: 1 more box. 26 boxes.", "cupcakes"),
+                LD(1840, 18, "After 18 hundreds, 4 tens will not make a group of 18: write 0 tens, exchange for 40 ones.")])
+_cards("youdo", [LD(760, 15), LD(946, 15),
+                 _sup(["Take 12 counters: they make 1 full group of 12.", "15 counters make 1 group and 3 left.", "Only 0 to 11 can be left over."],
+                      ["Number line 0 to 24 with a ring at 12 and 24: a remainder stops before 12."], "“If 12 or more are left, we can make another group.”",
+                      [{"k": "counters", "n": 15, "rows": 12}, {"k": "numberline", "from": 0, "to": 24, "step": 1, "labels": [0, 12, 24], "marks": [5, 11, 12, 15]}]),
+                 LD(2924, 68), LD(404, 12, "First 380 + 24 = 404 people. 8 people are left: 1 more table. 34 tables.", "people"),
+                 LD(650, 24, "2 balloons are left: not a full bag. 27 full bags.", "balloons"),
+                 LD(650, 15, "5 balloons short: buy 1 more pack, 44 packs. Then 44 × QR 12 = QR 528.", "balloons"),
+                 _sup(["Take away the 3 left over: 1,571 − 3 = 1,568.", "1,568 is shared into 49 equal groups.", "Make 49 groups with counters (or 49 × 30 = 1,470, 49 × 2 = 98): 32 in each."],
+                      ["Bar of 1,568 in 49 equal parts: 32 each."], "“Without the remainder, the groups are exact.”",
+                      [COL(1568, 49), {"k": "column", "op": "-", "a": "1,571", "b": 3}])])
+_cards("exit", [LD(834, 18), LD(500, 18, "14 cookies are left: 1 more box. 28 boxes.", "cookies")])
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we use a times fact.", steps=["9 × 12 is 9 × 10 and 9 × 2.", "90 + 18 = 108."], point="12 groups of 9 split into 10 groups and 2 groups.",
+        ell="Frame: “9 times 12 is ___.”", tier2="Multiplication chart: row 9, column 12.", watch="Writing 98.", tools=[{"k": "multchart", "row": 9, "col": 12}],
+        support=dict(concrete=["Make 9 rows of 12 counters.", "Split after 10 columns.", "90 + 18 = 108."], visual=["Array 9 by 12 split into 10 and 2."],
+                     say="“10 nines and 2 nines.”", tools=[{"k": "array", "rows": 9, "cols": 12, "split": 10, "showTotal": True}])),
+    _gd(intro="In this box we divide a 3-digit number by 4.", steps=["9 hundreds ÷ 4 = 2 r 1: exchange 1 hundred for 10 tens.", "13 tens ÷ 4 = 3 r 1: exchange for 10 ones.", "16 ones ÷ 4 = 4.", "234."],
+        point="We share each place value into 4 groups and exchange what is left.", ell="Frame: “___ shared into 4 is ___.”",
+        tier2="Place value counters in 4 groups.", watch="Writing 2,034 or 204.", tools=[{"k": "column", "op": "÷", "a": 936, "b": 4, "layout": "short"}],
+        support=dict(concrete=["Make 936 with counters: 9 hundreds, 3 tens, 6 ones.", "Share into 4 groups, hundreds first.", "Exchange what is left for the next place."],
+                     visual=["Bar of 936 in 4 equal parts: 234 each."], say="“Share, exchange, share again.”",
+                     tools=[{"k": "pvchart", "cols": ["H", "T", "O"], "digits": 936}, {"k": "barmodel", "mode": "share", "total": 936, "groups": 4, "each": "?", "answer": 234}])),
+    _gd(intro="In this box we find the value of a digit.", steps=["Find the 4 in 2,048,300.", "It is in the ten thousands column.", "4 ten thousands = 40,000."],
+        point="A digit's value depends on its place: 4 in the ten thousands place is 40,000.", ell="Frame: “The 4 is worth ___.”",
+        tier2="Place value chart with the number in it.", watch="Writing 4 or 4,000.", tools=[{"k": "pvchart", "cols": ["M", "HTh", "TTh", "Th", "H", "T", "O"], "digits": "2,048,300"}],
+        support=dict(concrete=["Put 2,048,300 in a place value chart with counters.", "Point to the column with 4 counters: ten thousands.", "4 × 10,000 = 40,000."],
+                     visual=["Label each column above the digits."], say="“Read the column name. 4 ten thousands.”",
+                     tools=[{"k": "pvchart", "cols": ["M", "HTh", "TTh", "Th", "H", "T", "O"], "digits": "2,048,300", "show": "number"}])),
+    _gd(intro="In this box we find the perimeter of a rectangle.", steps=["Add all 4 sides: 12 + 7 + 12 + 7.", "= 38 cm."], point="Perimeter is the distance all the way round: 2 long sides and 2 short sides.",
+        ell="Frame: “The perimeter is ___ cm.”", tier2="Trace round the rectangle with a finger.", watch="Writing 84 (the area) or 19 (only 2 sides).",
+        tools=[{"k": "grid", "cols": 14, "rows": 9}],
+        support=dict(concrete=["Make the rectangle with a string on a geoboard (12 by 7).", "Straighten the string along a ruler: 38 cm."], visual=["Bar: 12 | 7 | 12 | 7 = 38."],
+                     say="“All the way round.”", tools=[{"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [12, 7, 12, 7], "answer": 38}, {"k": "grid", "cols": 14, "rows": 9}])),
+]
+for w, g in zip(L["warm4"], L["warm4_guides"]): w["guide"] = g

@@ -17,9 +17,9 @@ L = dict(
     student_intro="In this lesson we will split every part of a fraction bar to divide any fraction by a whole number.",
     warm4=[
         calc("8 × 6 =", "48", "Multiply", "fluency"),
-        Wm(f'Find the answer.{big("1/2 × 3/4 = {F}")}', "3/8", "1/2 × 3/4 = ___", "Fractions", "last week"),
+        Wm(f'Find the answer.{big("3 × 2/5 = {F}")}', "6/5", "3 × 2/5 = ___", "Fractions", "last week"),
         Wm(f'Write the coordinates<br>of 3 right, 2 up.{big("( {B} , {B} )")}', "(3, 2)", "3 right, 2 up. Write the coordinates.", "Position", "last month"),
-        calc("3.6 + 2.75 =", "6.35", "Decimals", "last term"),
+        Wm(f'Write as a decimal.{big("4 and 27 hundredths = {B}")}', "4.27", "Write 4 and 27 hundredths as a decimal.", "Decimals", "last term"),
     ],
     prereq=[
         dict(q=big("8/9 ÷ 4 = {F}"), a="2/9", slide="8/9 ÷ 4 = ___"),
@@ -44,9 +44,9 @@ L = dict(
     wedo=[
         dict(prompt="Split every part into 4.", svg=split_bar(3, 1, 4, pick=1, w=440), work=fr("1/3 ÷ 4 = {F}"), a="1/12"),
         dict(prompt="Split every part into 3.", svg=split_bar(5, 4, 3, pick=1, w=440), work=fr("4/5 ÷ 3 = {F}"), a="4/15"),
-        dict(prompt="Is 3/8 ÷ 2 = 3/4 true? Explain.", work=f'<p class="frame"><span class="pick">True</span> <span class="pick">False</span></p>' + lines(1),
+        dict(prompt="3/8 ÷ 2 = 3/4. Circle True or False. Explain.", work=f'<p class="frame"><span class="pick">True</span> <span class="pick">False</span></p>' + lines(1),
              a="False. 3/4 is bigger than 3/8. 3/8 ÷ 2 = 3/16."),
-        dict(prompt="Dora has 3/5 of a cake. She shares it equally with 4 children. What fraction of the cake does each child get?",
+        dict(prompt="Dora has 3/5 of a cake. She shares it equally with 4 children. Find the fraction of the cake each child gets.",
              work=fr("{F} of the cake"), a="3/20"),
     ],
     youdo=[
@@ -59,14 +59,14 @@ L = dict(
              work=tf_rows("2/5 ÷ 4 = 2/20", "3/4 ÷ 3 = 1/4", "1/6 ÷ 2 = 1/3"), a="True. True. False (1/12)."),
         dict(stars=2, prompt="Find the missing numbers.", work=frs("{F} ÷ 3 = 1/12", "2/5 ÷ {B} = 2/15"), a="1/4 (or 3/12). 3."),
         dict(stars=3, wide=True, work=True, multistep=True,
-             prompt="Jack has 1/3 of a liter of orange juice. He has 1/3 of a liter of lemonade. He mixes them. He pours the drink into 4 glasses equally. How much is in each glass?",
+             prompt="Jack has 1/3 of a liter of orange juice. He has 1/3 of a liter of lemonade. He mixes them. He pours the drink into 4 glasses equally. Find how much is in each glass.",
              a="1/3 + 1/3 = 2/3. 2/3 ÷ 4 = 2/12 = 1/6 of a liter in each glass."),
-        dict(stars=3, prompt="Eva says: “3/7 ÷ 2 is bigger than 3/7 because 14 is bigger than 7.” Is Eva right? Explain.",
+        dict(stars=3, prompt="Eva says: “3/7 ÷ 2 is bigger than 3/7 because 14 is bigger than 7.” Is Eva right? Circle Yes or No. Explain.",
              work=yes_no() + lines(1), a="No. 3/7 ÷ 2 = 3/14. The parts are smaller, so the answer is smaller."),
     ],
     exit=[
         dict(wide=True, prompt="Find the answer.", work=fr("4/5 ÷ 3 = {F}"), a="4/15"),
-        dict(wide=True, prompt="2/3 of a pizza is shared equally by 3 children. What fraction of the pizza does each child get?",
+        dict(wide=True, prompt="2/3 of a pizza is shared equally by 3 children. Find the fraction of the pizza each child gets.",
              work=fr("{F} of the pizza"), a="2/9"),
     ],
 )
@@ -78,7 +78,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> split EVERY part, not only the shaded ones, or the parts are not equal. Dividing makes the answer smaller.</div>
 <h4>Key model</h4><p>A fraction bar with every part split (dashed lines); one small part of each shaded part is the answer.</p>
 <h4>Avoid</h4><p>Dividing the denominator (3/8 ÷ 2 = 3/4). Splitting only the shaded part.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: multiply facts (fluency), fraction × fraction (last week), coordinates (last month), add decimals (last term).</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: multiply facts (fluency), whole number × fraction (last week), coordinates (last month), decimals (last term).</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>8/9 ÷ 4 = 2/9 (share the numerator).</li><li>2/5 = 4/10.</li><li>1/12 is smaller than 1/6.</li></ul>
 <div class="dnm"><b>Gate:</b> if equivalent fractions are not secure, reteach them with fraction strips first.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>denominator</b> = how many equal parts in the whole</li><li><b>equal parts</b> = parts that are all the same size</li><li><b>integer</b> = a whole number</li></ul>
@@ -96,7 +96,7 @@ L["guide"] = {
     "Sheet": """<h4>Student sheet</h4><p>Page 1: the 4 warm-up boxes and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“I split each part into ___ equal parts, so the whole has ___ parts.” “The answer is smaller because the parts are smaller.”</p><h4>Support</h4><p>Fraction strips, paper strips to fold, grid paper.</p>""",
 }
-L["warm_guide"] = warm_guide("Multiplication chart for box 1; fraction strips for box 2; a coordinate grid for box 3; place value chart for box 4.")
+L["warm_guide"] = warm_guide("Multiplication chart for box 1; fraction strips for box 2; a coordinate grid for box 3; a place value chart to hundredths for box 4.")
 L["learn_guide"] = _gd(intro="In this part we learn 3 words: denominator, equal parts and integer.",
                        point="When the numerator will not share, split every part. The whole now has more, smaller parts, so the denominator is multiplied by the integer.",
                        ell="Teach “split” with a gesture: cut with your hand. Frame: “I split each part into ___ equal parts.”",
@@ -199,3 +199,92 @@ finish(L)
 from defs._yb24 import fwords as _fw
 for _w in L["warm4"]:
     _w["slide"], _w["a"] = _fw(_w["slide"]), _fw(_w["a"])
+
+
+# ---- 26 Nov additions: Visual / concrete support card on every problem + warm-up notes (qw6 part 3) ----
+def _S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _FB(den, sh):
+    return {"k": "fractionbar", "den": den, "shaded": sh, "bars": 1, "labelParts": True}
+
+
+def _div(n, d, k, ctx=""):
+    return _S([f"Fold a paper strip into {d} equal parts. Shade {n}.", f"Fold every part again into {k} (all the parts, not only the shaded ones).",
+               f"Now the whole has {d} × {k} = {d * k} parts. Color 1 small part in each shaded part: {n} of {d * k}."],
+              [f"Draw a bar of {d} parts, shade {n}.", f"Draw dashed lines to split every part into {k}.", f"Each share is {n}/{d * k}{ctx}."],
+              f"“I split each part into {k} equal parts, so the whole has {d * k} parts.”",
+              [_FB(d, n), _FB(d * k, n), {"k": "fractionlines", "dens": [d, d * k], "marks": [f"{n}/{d}", f"{n}/{d * k}"]}])
+
+
+SUP = {
+    "prereq": [
+        _S(["Lay 8 strips of 1/9.", "Share them into 4 piles: 2 in each.", "Each pile is 2/9."], ["Draw a bar of 9, shade 8.", "Ring the shaded parts in 4 groups of 2."],
+           "“8 ninths shares into 4: 2 ninths each.”", [_FB(9, 8), {"k": "barmodel", "mode": "share", "total": 8, "groups": 4, "each": "?", "answer": 2, "unit": "ninths"}]),
+        _S(["Shade 2 fifths on a strip.", "Fold every fifth in half: tenths.", "Count the shaded tenths: 4."], ["Draw a bar of 5, shade 2. Split every part into 2.", "4 of 10."],
+           "“Same amount, 2 times as many parts.”", [{"k": "fractionlines", "dens": [5, 10], "marks": ["2/5", "4/10"]}, _FB(5, 2)]),
+        _S(["Fold one strip into 6 and one into 12.", "Lay 1 part of each side by side: the twelfth is shorter."], ["Draw 2 bars the same length: 6 parts and 12 parts.", "Shade 1 part on each."],
+           "“More parts in the whole means smaller parts.”", [{"k": "fractionlines", "dens": [6, 12], "marks": ["1/6", "1/12"]}]),
+    ],
+    "ido": [_div(1, 4, 2), _div(3, 5, 2),
+            _S(["Shade 2/3 on a strip. Fold every third into 4: 8/12.", "Now share the 8 twelfths into 4 piles: 2 in each.", "2/3 ÷ 4 = 2/12."],
+               ["Draw a bar of 3, shade 2. Split every part into 4.", "Ring the 8 small parts in 4 groups of 2."], "“Make the numerator share, then share it.”",
+               [{"k": "fractionlines", "dens": [3, 12], "marks": ["2/3", "8/12", "2/12"]}, _FB(12, 8)])],
+    "wedo": [_div(1, 3, 4), _div(4, 5, 3),
+             _S(["Fold a strip into 8. Shade 3.", "Fold every eighth in half: 16 parts. One small part of each shaded eighth: 3/16.", "Lay 3/4 next to it: much bigger, so False."],
+                ["Draw a bar of 8 with 3 shaded. Split every part into 2.", "Draw 3/4 under it: bigger, not smaller."], "“Dividing makes the amount smaller.”",
+                [{"k": "fractionlines", "dens": [4, 8, 16], "marks": ["3/8", "3/16", "3/4"]}, _FB(16, 3)]),
+             _div(3, 5, 4, " of the cake")],
+    "youdo": [_div(1, 2, 3), _div(2, 7, 3),
+              _S(["Fold a 6ths strip; fold each part in 2: 1/12.", "Fold an 8ths strip, shade 5; fold each part in 2: 5/16."], ["Draw both bars. Split every part into 2.", "1/12 and 5/16."],
+                 "“Keep the numerator. The whole has 2 times as many parts.”", [_FB(12, 1), _FB(16, 5), {"k": "fractionlines", "dens": [8, 16], "marks": ["5/8", "5/16"]}]),
+              _S(["Shade 4/9. Share the 4 shaded ninths into 2 piles: 2/9.", "Or fold every ninth into 2: 4/18.", "Lay 2/9 and 4/18 together: the same length."],
+                 ["Draw a bar of 9, shade 4. Split every part into 2.", "Ring 2 ninths = 4 eighteenths."], "“2 ways, the same amount.”",
+                 [{"k": "fractionlines", "dens": [9, 18], "marks": ["2/9", "4/18"]}]),
+              _S(["Check each line with strips: 2/5 split into 4: 2/20.", "3/4 shared into 3: 1/4.", "1/6 folded in 2: 1/12, not 1/3."], ["Draw a bar for each line. Is the answer smaller than the start?"],
+                 "“Divide: the answer is smaller.”", [_FB(20, 2), _FB(4, 1), _FB(12, 1)]),
+              _S(["Lay 3 strips of 1/12 (3 groups of 1/12): 3/12 = 1/4.", "2/5 folded into 15 parts: each fifth is folded into 3, so the integer is 3."], ["Draw 1/12 three times: 3/12.", "5 × ? = 15."],
+                 "“Multiply to undo the divide.”", [{"k": "fractionlines", "dens": [4, 12], "marks": ["1/4", "3/12"]}, {"k": "multchart", "col": 5, "hit": [3, 5]}]),
+              _S(["Pour 1/3 and 1/3 of a jug: 2/3 of a liter.", "Fold the 3rds strip into 12: 8/12. Share into 4 glasses: 2/12 each.", "2/12 = 1/6 of a liter."],
+                 ["Draw a bar of 3, shade 2.", "Split every part into 4. Ring 4 equal shares: 2 small parts each."], "“First add. Then share.”",
+                 [{"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": ["1/3", "1/3"], "answer": "2/3"}, _FB(12, 8), {"k": "jug", "value": 667, "max": 1000, "step": 100, "unit": "ml"}]),
+              _S(["Shade 3/7 on a strip. Fold every seventh in 2: 3/14 is 1 small part of each.", "Lay 3/14 next to 3/7: shorter."], ["Draw a bar of 7 and a bar of 14. Shade 3 on each."],
+                 "“14 parts in the whole: smaller parts, smaller answer.”", [{"k": "fractionlines", "dens": [7, 14], "marks": ["3/7", "3/14"]}])],
+    "exit": [_div(4, 5, 3), _div(2, 3, 3, " of the pizza")],
+}
+for _k, _lst in SUP.items():
+    assert len(_lst) == len(L[_k]), (_k, len(_lst), len(L[_k]))
+    for _p, _s in zip(L[_k], _lst):
+        _p["guide"] = _p["guide"] + _gd(support=_s)
+L["exit"][0]["guide"] = _gd(tools=[_FB(15, 4)]) + L["exit"][0]["guide"]
+L["exit"][1]["guide"] = _gd(tools=[_FB(9, 2)]) + L["exit"][1]["guide"]
+L["youdo"][7]["guide"] = _gd(tools=[{"k": "fractionlines", "dens": [7, 14], "marks": ["3/7", "3/14"]}]) + L["youdo"][7]["guide"]
+
+L["warm4_guides"] = [
+    _gd(intro="We multiply 8 by 6.", steps=["Think 8 × 5 = 40.", "Add 1 more 8: 48."], point="8 × 6 is 8 × 5 and 1 more group of 8.", ell="Frame: “8 times 6 is ___.”",
+        tier2="Read down the 8 column of the chart.", watch="Writing 46. Response: “40 and 8 more.”",
+        tools=[{"k": "multchart", "col": 8, "hit": [6, 8]}, {"k": "array", "rows": 6, "cols": 8, "showTotal": True}],
+        support=_S(["Build 6 rows of 8 cubes.", "Count 5 rows: 40. One more row: 48."], ["Draw a 6 by 8 array. Split it into 5 rows and 1 row."], "“6 eights.”",
+                   [{"k": "array", "rows": 6, "cols": 8, "split": 5, "showTotal": True}])),
+    _gd(intro="We multiply a fraction by a whole number.", steps=["3 groups of 2/5.", "2 + 2 + 2 = 6 fifths.", "Write 6/5."], point="3 × 2/5 is 3 groups of 2 fifths: the parts stay fifths.",
+        ell="Frame: “3 times 2 fifths is ___ fifths.”", tier2="Shade 2 fifths on 3 bars.", watch="Writing 6/15. Response: “The parts are still fifths.”",
+        tools=[{"k": "fractionbar", "den": 5, "shaded": 6, "bars": 2}],
+        support=_S(["Take 3 groups of 2 fifth strips.", "Count the fifths: 6."], ["Draw 3 bars of 5 parts. Shade 2 on each. Count: 6 fifths."], "“Count the fifths.”",
+                   [{"k": "fractionbar", "den": 5, "shaded": 6, "bars": 2}, {"k": "mixedfrac", "num": 6, "den": 5}])),
+    _gd(intro="We write coordinates.", steps=["Go across 3.", "Go up 2.", "Write (3, 2)."], point="The first number is across, the second is up, so the order matters.",
+        ell="Frame: “Across ___, up ___.”", tier2="Walk a finger on the grid.", watch="Writing (2, 3). Response: “Across first.”",
+        tools=[{"k": "coordgrid", "xmax": 6, "ymax": 6, "points": [[3, 2, "A"]]}],
+        support=_S(["Put a counter at 0 on a grid mat. Move it 3 right, then 2 up."], ["Draw the moves as arrows on grid paper. Write (3, 2)."], "“Across the hall, then up the stairs.”",
+                   [{"k": "coordgrid", "xmax": 6, "ymax": 6, "points": [[3, 2, "A"]], "plot": True}])),
+    _gd(intro="We write a decimal.", steps=["4 ones.", "27 hundredths: 2 tenths and 7 hundredths.", "Write 4.27."], point="27 hundredths is 2 tenths and 7 hundredths, so they go in the tenths and hundredths columns.",
+        ell="Frame: “4 and 27 hundredths is ___.”", tier2="Use the place value chart.", watch="Writing 4.027. Response: “27 hundredths fills 2 columns.”",
+        tools=[{"k": "pvchart", "cols": ["O", "t", "h"], "digits": "4.27"}],
+        support=_S(["Put 4 ones counters, 2 tenths and 7 hundredths on a place value chart.", "Read 4.27."], ["Shade 4 hundred grids and 27 squares of another."],
+                   "“After the point: tenths, then hundredths.”", [{"k": "pvchart", "cols": ["O", "t", "h"], "digits": "4.27"}, {"k": "decimalgrid", "shaded": 27}])),
+]
+
+# the renderer shows a warm-up box note from L["warm4"][i]["guide"]
+for w, g in zip(L["warm4"], L["warm4_guides"]): w["guide"] = g

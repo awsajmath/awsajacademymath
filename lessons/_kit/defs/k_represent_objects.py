@@ -161,16 +161,16 @@ attach(L, {
         N("In this problem we check what Tiny says.", "★★ 5 on top and 3 below: 8, not 7.", ["Count the top: 5.", "Count on: 6, 7, 8.", "Circle False."], "Teach True = right, False = not right.",
           "Touch each counter.", "Circling True. Response: “Count them all.”", tell="“Count every counter.”", tools=[TFK(8)]),
         N("In this problem we count a big domino.", "★★★ 5 and 6: 11 dots.", ["Count the left: 5.", "Count on: 6, 7, 8, 9, 10, 11.", "Write 11."], "Frame: “There are 11 dots.”",
-          "Put a counter on each dot.", "Writing 10. Response: “Keep counting past 10.”", tell="“Count on past 10.”", reveals="Counts past 10. Skip if overloaded.", tools=[DOT(5, 6)]),
+          "Put a counter on each dot.", "Writing 10. Response: “Keep counting past 10.”", tell="“Count on past 10.”", reveals="Counts past 10. Skip if overloaded.", tools=[{"k": "tenframe", "count": 5, "count2": 6, "frames": 2}]),
         N("In this problem we check if the frame is full.", "★★★ 10 cookies, 10 counters: a full ten frame.", ["Count the cookies: 10.", "Count the counters: 10.", "Circle Yes."],
           "Frame: “The ten frame is full. There are 10.”", "Put a counter on each cookie.", "Circling No. Response: “Is there an empty space?”",
-          tell="“A full ten frame is 10.”", reveals="Knows a full frame is 10. Skip if overloaded.", tools=[OB("cookie", 10), TFK(10)]),
+          tell="“A full ten frame is 10.”", reveals="Knows a full frame is 10. Skip if overloaded.", tools=[CT(10), TFK(10)]),
     ],
     "exit": [
         N("In this problem we draw 7 counters.", "7 counters: 5 on top, 2 below.", ["Fill the top row.", "2 more below."], "Read the question aloud.", "Read aloud.",
-          "Scattered counters. Note it; reteach top left.", reveals="Represents 7 on a ten frame."),
+          "Scattered counters. Note it; reteach top left.", reveals="Represents 7 on a ten frame.", tools=[OB("car", 7), TFK(7)]),
         N("In this problem we write the number.", "5.", ["Count the counters."], "Read the question aloud.", "Read aloud.",
-          "Writing 10. Note it for tomorrow.", reveals="Writes the numeral for a set."),
+          "Writing 10. Note it for tomorrow.", reveals="Writes the numeral for a set.", tools=[TFK(5)]),
     ],
 })
 
@@ -179,3 +179,84 @@ L["ido"][-1]["sheet"] = False
 
 # R7 (page cap: K pictures stay full size, so the I Do model is on the slides only)
 L["ido"][0]["sheet"] = False
+
+# ---- 26 Nov: Visual / concrete support card on every problem, warm-up teacher wording and tools (QA qw7)
+from lessons import _gd
+
+
+def S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def add_support(L, cards):
+    for sec, lst in cards.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, s in zip(L[sec], lst):
+            p["guide"] = str(p["guide"]) + _gd(support=s)
+
+
+NT = lambda a, b, **k: {"k": "numbertrack", "from": a, "to": b, **k}
+add_support(L, {
+    "prereq": [
+        S(["Build cube towers of 5, 6 and 7 in a row.", "Build the next tower: 1 more cube. Count: 8."], ["Draw the track 5, 6, 7, ___.", "Hop a finger on 1 box: 8."],
+          "“After 7 comes 8. Each number is 1 more.”", [NT(5, 8, hide=[8], marker=7)]),
+        S(["Put 5 counters on a ten frame, top row.", "Touch each counter and count: 5."], ["Draw a ten frame. Draw 5 dots on the top row.", "Tick each dot as you count."],
+          "“A full top row is 5.”", [TFK(5)]),
+        S(["Put out 4 counters, 1 at a time: 1, 2, 3, 4.", "Stop at 4."], ["Draw 1 circle for each number you say.", "Stop at 4. Count the circles."],
+          "“1 circle for each number. The last number is 4.”", [CT(4), {"k": "dotcards", "n": 4, "layout": "line"}]),
+    ],
+    "ido": [
+        S(["Put 1 counter on each of 4 birds.", "Slide each counter to the ten frame, top left first.", "Count the counters: 4."], ["Draw a line from each bird to a box in the frame.", "Fill the top row from the left."],
+          "“1 bird, 1 counter. The counters show the same number: 4.”", [OB("teddy", 4), TFK(4)]),
+        S(["Put 1 counter on each of 7 toy cars.", "Move the counters to a ten frame: 5 on top, 2 below.", "Count both: 7 and 7."], ["Draw 7 dots for the cars.", "Draw a ten frame with 5 on top and 2 below."],
+          "“7 cars, 7 counters: the same number.”", [OB("car", 7), TFK(7)]),
+    ],
+    "wedo": [
+        S(["Put 1 counter on each of 6 apples.", "Move them to the ten frame: top row first.", "5 on top, 1 below: 6."], ["Draw a ten frame.", "Draw 5 dots on top, then 1 below. Count: 6."],
+          "“The top row is 5. 1 more is 6.”", [OB("apple", 6), TFK(6)]),
+        S(["Put a counter on each dot of the domino: 4 and 5.", "Count them all: 9."], ["Draw the domino 4 | 5.", "Count on from 4: 5, 6, 7, 8, 9."],
+          "“Count both halves. 4 and 5 more is 9.”", [DOT(4, 5)]),
+        S(["Make 8 and 9 on two ten frames with counters.", "Count each. Which has 9?"], ["Draw both frames.", "Ring the empty spaces: 9 has 1 empty space."],
+          "“A full frame is 10. 1 empty space means 9.”", [TFK(9), TFK(8)]),
+    ],
+    "youdo": [
+        S(["Put 1 counter on each star.", "Slide them to the top row: 5."], ["Draw a line from each star to a box.", "Count the dots: 5."], "“5 stars, 5 counters: the top row.”", [OB("star", 5), TFK(5)]),
+        S(["Copy the frame with 3 counters.", "Touch each counter: 1, 2, 3."], ["Draw 3 dots in a row.", "Tick each dot as you count."], "“Count the counters, not the empty spaces.”", [TFK(3)]),
+        S(["Make 6 and 4 on two ten frames.", "Count each frame."], ["Draw both frames.", "Ring the frame with a full top row and 1 more: 6."], "“5 and 1 more is 6.”", [TFK(6), TFK(4)]),
+        S(["Put a counter on each dot: 6 and 3.", "Count on from 6: 7, 8, 9."], ["Draw the domino 6 | 3.", "Count on from 6: 7, 8, 9."], "“Start at 6. Count on 3 more: 9.”", [DOT(6, 3)]),
+        S(["Put 1 counter on each of 8 balls.", "Move them to the frame: 5 on top, 3 below."], ["Draw a ten frame.", "Draw 5 dots on top and 3 below. Count: 8."], "“5 and 3 more is 8.”", [OB("ball", 8), TFK(8)]),
+        S(["Copy the frame: 5 on top, 3 below.", "Count all: 8. Tiny said 7."], ["Draw the frame.", "Number each dot 1 to 8."], "“There are 8 counters, not 7. Tiny is wrong.”", [TFK(8)]),
+        S(["Put a counter on each dot: 5 and 6.", "Fill one ten frame, then start a new one.", "10 and 1 more: 11."], ["Draw the domino 5 | 6.", "Count on from 5: 6, 7, 8, 9, 10, 11."],
+          "“Keep counting past 10: 11.”", [{"k": "tenframe", "count": 10, "count2": 1, "frames": 2}]),
+        S(["Put 1 counter for each of 10 cookies.", "Fill the ten frame. Is there an empty space?"], ["Draw a ten frame.", "Draw a dot for each cookie. No space is left."], "“10 fills the ten frame. It is full.”", [CT(10), TFK(10)]),
+    ],
+    "exit": [
+        S(["Put 7 counters on a ten frame.", "Fill the top row, then 2 below."], ["Draw 5 dots on top and 2 below.", "Count: 7."], "“1 counter for each car: 7.”", [OB("car", 7), TFK(7)]),
+        S(["Copy the frame with 5 counters.", "Touch and count: 5."], ["Draw a full top row of 5 dots.", "Count: 5."], "“A full top row is 5.”", [TFK(5)]),
+    ],
+})
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we count stars.", steps=["Touch each star.", "Say one number for each star.", "Write the last number: 7."],
+        point="The last number we say tells how many: 7.", ell="Frame: “There are 7 stars.”", tier2="Put a counter on each star as you count.",
+        watch="Counting a star twice. Response: “Touch each star once.”", tools=[{"k": "objects", "kind": "star", "n": 7}],
+        support=S(["Put 7 counters in a line.", "Move each one as you count: 1 to 7."], ["Draw 7 dots.", "Tick each dot as you count."], "“The last number tells how many.”",
+                  [{"k": "objects", "kind": "star", "n": 7}, TFK(7)])),
+    _gd(intro="In this box we count the corners of a square.", steps=["Put a finger on 1 corner.", "Go round the square. Count each corner.", "Write 4."],
+        point="A square has 4 corners, where 2 sides meet.", ell="Frame: “A square has 4 corners.”", tier2="Hold a square block. Touch each corner.",
+        watch="Counting a corner twice. Response: “Start at the dot. Stop when you get back.”", tools=[{"k": "shapes2d", "shape": "square", "show": ["vertices"]}],
+        support=S(["Hold a square block.", "Put a sticker on each corner. Count: 4."], ["Draw a square.", "Dot each corner. Count the dots: 4."], "“Each corner is where 2 sides meet.”",
+                  [{"k": "shapes2d", "shape": "square", "show": ["vertices"]}])),
+    _gd(intro="In this box we count on from 14.", steps=["Read 14, 15, 16.", "Say the next number.", "Write 17."],
+        point="When we count, each number is 1 more: after 16 comes 17.", ell="Frame: “After 16 comes 17.”", tier2="Point along a number track from 14.",
+        watch="Writing 71. Response: “1 ten and 7 ones: write 1 first, then 7.”", tools=[NT(14, 17, hide=[17], marker=16)],
+        support=S(["Build towers of 14, 15, 16 cubes (10 and some more).", "Add 1 cube: 17."], ["Draw the track 14, 15, 16, ___.", "Hop on 1 box: 17."], "“Each step on is 1 more.”",
+                  [NT(14, 17, hide=[17], marker=16)])),
+    _gd(intro="In this box we count 2 groups of apples.", steps=["Count the 3 apples.", "Count on the 2 apples: 4, 5.", "Write 5."],
+        point="When we put 2 groups together, we count them all: 3 and 2 is 5.", ell="Frame: “3 and 2 is 5.”", tier2="Push 3 counters and 2 counters together. Count.",
+        watch="Writing 3 or 2. Response: “Count them all.”", tools=[{"k": "objects", "kind": "apple", "n": 5}],
+        support=S(["Put 3 counters and 2 counters.", "Push them together. Count all: 5."], ["Draw 3 dots and 2 dots.", "Ring them all. Count: 5."], "“Put them together and count them all.”",
+                  [{"k": "objects", "items": [{"kind": "apple", "n": 3, "color": "red"}, {"kind": "apple", "n": 2, "color": "green"}]}, {"k": "dotcards", "n": 5, "parts": [3, 2]}])),
+]

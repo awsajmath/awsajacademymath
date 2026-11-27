@@ -14,8 +14,8 @@ XY = ("x", "y")
 
 W4, WARM = w4([
     dict(q='<p class="big">7 × 8 =</p>', a="56", slide="7 × 8 = ___", strand="Multiply", when="fluency", calc=True),
-    dict(q=f'Write the coordinates of A.<div class="vis">{grid(5, 5, cell=40, pts=[(3, 4, "A")])}</div><p class="big">( {SBOX} , {SBOX} )</p>', a="(3, 4)",
-         slide="Write the coordinates of point A.", strand="Coordinates", when="last week"),
+    dict(q=f'Round 3,452 to the nearest 100.<p class="big">{BOX}</p>', a="3,500",
+         slide="Round 3,452 to the nearest 100.", strand="Place value", when="last week"),
     dict(q='<p class="big">¾ of 24 =</p>', a="18", slide="¾ of 24 = ___", strand="Fractions", when="last month", calc=True),
     dict(q=f'<p class="big">2 L 400 mL = {SBOX} mL</p>', a="2,400", slide="2 L 400 mL = ___ mL", strand="Measurement", when="last term"),
 ])
@@ -76,7 +76,7 @@ L = dict(
              svg=TP([("Add 2", [0, 2, 4, 6, 8]), ("Add 1", [0, 1, 2, 3, 4])], [(None, None)] * 5),
              work="", a="(0, 0), (2, 1), (4, 2), (6, 3), (8, 4)",
              notes="Partner A points to a column, partner B says the pair: 'x is 2, y is 1: (2, 1).' Swap. SAY: 'Now x is the bigger pattern.'"),
-        dict(prompt="Tiny says (2, 1) is a pair from this table. Is Tiny correct?",
+        dict(prompt="Tiny says (2, 1) is a pair from this table. Circle Yes or No.",
              svg=big(tab([("Add 1", [0, 1, 2, 3]), ("Add 2", [0, 2, 4, 6])]), 30),
              work=f'{choices(["Yes", "No"])}<p class="frame">The pair is ( {SBOX} , {SBOX} )</p>', a="No. x is 1 and y is 2, so the pair is (1, 2).",
              notes="ASK: 'Which row is x?' (Add 1.) 'In the column with 1 and 2, x is 1.' So (1, 2). SAY: 'Tiny put y first. x always comes first.'"),
@@ -94,10 +94,10 @@ L = dict(
              work="", a="(0, 0), (3, 2), (6, 4), (9, 6) make a straight line."),
         dict(stars=1, prompt="Fill in the table. Then write the pairs.",
              svg=TP([("Add 1", [0, 1, None]), ("Add 4", [0, None, None])], [(None, None)] * 3), work="", a="x: 0, 1, 2 · y: 0, 4, 8 · (0, 0), (1, 4), (2, 8)"),
-        dict(stars=2, prompt="Read the points. Write the pairs. What are the two rules?",
+        dict(stars=2, prompt="Read the points. Write the pairs. Write the two rules.",
              svg=big(hstack(grid(cell=30, pts=[(0, 0, ""), (2, 3, ""), (4, 6, ""), (6, 9, "")]), vstack(pairs_row([(0, 0)] + [(None, None)] * 3, per=1, fs=24, bw=36), gap=8), gap=24), 56),
              work=f'<p class="frame">x: add {SBOX} &nbsp; y: add {SBOX}</p>', a="(0, 0), (2, 3), (4, 6), (6, 9). x: add 2, y: add 3."),
-        dict(stars=2, prompt="Tiny says the pair from the 3rd column is (6, 3). Is Tiny correct?",
+        dict(stars=2, prompt="Tiny says the pair from the 3rd column is (6, 3). Circle Yes or No.",
              svg=big(tab([("Add 3", [0, 3, 6]), ("Add 6", [0, 6, 12])]), 30),
              work=f'{choices(["Yes", "No"])}<p class="frame">The pair is ( {SBOX} , {SBOX} )</p>', a="No. The 3rd column is x = 6, y = 12: (6, 12). Tiny swapped the terms."),
         dict(stars=2, prompt="Ana saves QR 5 each week. Write the pairs (week, riyals).",
@@ -106,7 +106,7 @@ L = dict(
         dict(stars=3, prompt="x: Add 2 from 0. y: Add 4 from 0. Plot (0, 0), (2, 4), (4, 8), (6, 12), (8, 16). Then write the next pair.",
              svg=big(vstack(grid(10, 20, ystep=2, cell=28, write=True, fs=17), hstack(text_lines(["Next pair:"], fs=26), pairs_row([(None, None)], fs=26, bw=40), gap=10), gap=8), 60),
              work="", a="A straight line. Next pair: (10, 20)."),
-        dict(stars=3, prompt="x: Add 1 from 0. y: Add 3 from 0. Is (7, 21) on this graph? Explain.",
+        dict(stars=3, prompt="x: Add 1 from 0. y: Add 3 from 0. Is (7, 21) on this graph? Circle Yes or No.",
              svg=big(tab([("Add 1", [0, 1, 2, 3, "…"]), ("Add 3", [0, 3, 6, 9, "…"])]), 30),
              work=f'{choices(["Yes", "No"])}<p class="frame">Each y is {SBOX} times x.</p><p class="frame">{SBOX} × 7 = {SBOX}</p>', a="Yes. Each y is 3 times x, and 3 × 7 = 21."),
     ],
@@ -126,7 +126,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> keep the order: x term first, y term second, from the SAME column. (1, 2) and (2, 1) are different points.</div>
 <h4>Key model</h4><p>A two-row table: x row blue, y row red. Pair boxes in the same colors. A big grid; one grid counts in 2s on the y-axis.</p>
 <h4>Avoid</h4><p>Mixing terms from different columns. Start every pattern at 0 so the × relationship shows. No negative numbers.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Spaced review: multiplication facts, coordinates (last week), fractions of an amount (last month), units of capacity (last term).</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Spaced review: multiplication facts, place value (last week), fractions of an amount (last month), units of capacity (last term).</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Write a point from across and up: (2, 6).</li><li>Extend a pattern: add 3 from 0 gives 9 next.</li><li>Name y in (4, 8): 8.</li></ul>
 <div class="dnm"><b>Gate:</b> if students cannot read or plot a point across-then-up, re-teach The first quadrant routine (finger on the origin, across, up) before forming pairs.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>corresponding terms</b> = in the same column</li><li><b>ordered pair</b> = (x, y), x first</li><li><b>plot</b> = mark the point: across x, up y</li></ul>
@@ -147,7 +147,7 @@ L["guide"] = {
 L["warm_guide"] = _gd(intro="In this warm-up we practice 4 skills from before.",
     steps=["Read each box aloud.", "Students do box 1 and box 2.", "Then box 3 and box 4.", "Check the answers together: “How do you know?”"],
     point="Warm-up is review, not new learning. Boxes 1 and 2 are easier. Boxes 3 and 4 are harder.",
-    ell="Point to the key word in each box: times, coordinates, of, mL.",
+    ell="Point to the key word in each box: times, round, of, mL.",
     tier2="Read every box aloud. Allow the times chart; for ¾ of 24, draw 4 equal groups of 6, then take 3 of them.")
 for p, g in zip(L["prereq"], [
     _gd(point="Across, then up, gives (x, y).", say="“Across 2 is x. Up 6 is y.”", ell="Gesture across, then up; students say “across 2, up 6”.",
@@ -233,3 +233,94 @@ intros(L, "exit", ["In this problem we write the ordered pairs.", "In this probl
 L["student_intro"] = "In this lesson we will make ordered pairs from two patterns. We will plot them on a grid."
 # the first ★★ and first ★★★ stay on the sheet: put the shorter table problems first so the sheet holds 5 pages
 L["youdo"] = [L["youdo"][i] for i in (0, 1, 2, 4, 3, 5, 7, 6)]
+
+
+# ---------- qw7 (27 Nov): every problem's tools pre-loaded + a visual / concrete support card; warm-up guides ----------
+import json as _json, html as _html, re as _re
+
+
+def _sup(L, S):
+    """S: {part: [(tools, concrete, visual, say), ...]} one per problem. tools None keeps the problem's own pre-loaded
+    tools row. Tools row first, support card last (def-only)."""
+    for sec, lst in S.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, (tools, conc, vis, say) in zip(L[sec], lst):
+            g0 = p.get("guide", "")
+            m = _re.match(r'^<div class="gtools" data-tools="([^"]*)"></div>', str(g0))
+            if tools is None:
+                tools = _json.loads(_html.unescape(m.group(1)))
+            g = str(g0)[m.end():] if m else str(g0)
+            g = (f'<div class="gtools" data-tools="{_html.escape(_json.dumps(tools))}"></div>' + g
+                 + _gd(support=dict(concrete=conc, visual=vis, say=say, tools=tools)))
+            ng = type(g0)(g) if isinstance(g0, str) else g
+            if hasattr(g0, "kw"): ng.kw = dict(g0.kw, tools=tools, support=dict(concrete=conc, visual=vis, say=say, tools=tools))
+            p["guide"] = ng
+
+
+_W = lambda intro, steps, point, ell, tier2, watch, tools, sup: _gd(intro=intro, steps=steps, point=point, ell=ell, tier2=tier2, watch=watch,
+                                                                     tools=tools, support=dict(zip(("concrete", "visual", "say"), sup), tools=tools))
+
+
+CG = lambda pts, xmax=10, ymax=10, plot=True: {"k": "coordgrid", "xmax": xmax, "ymax": ymax, "points": [[x, y, ""] for x, y in pts], "plot": plot}
+TT = lambda rx, ry, xs, ys: {"k": "datatable", "corner": "", "cols": [str(v) for v in xs], "rows": [f"x: {rx}", f"y: {ry}"], "data": [[str(v) for v in xs], ["?"] * len(ys)], "answers": [str(v) for v in ys]}
+NLJ = lambda to, step: {"k": "numberline", "from": 0, "to": to, "step": step, "jumps": [[i, i + step, f"+ {step}"] for i in range(0, to, step)]}
+_sup(L, {
+    "prereq": [
+        ([CG([(2, 6)], 8, 8), {"k": "gridmap", "coords": True, "cols": 8, "rows": 8, "start": [0, 0], "route": "2 right, 6 up", "char": "bot"}],
+         ["Put a counter on the origin of a big floor grid.", "Walk it across 2.", "Walk it up 6. Say: “(2, 6).”"], ["Draw an arrow across 2, then up 6.", "Write the pair: across first."], "“Across is x, up is y. x comes first.”"),
+        ([NLJ(12, 3)], ["Make towers of 3 cubes.", "Count the cubes: 0, 3, 6, 9."], ["Number line from 0: jumps of 3.", "Land on 3, 6, 9."], "“The rule is add 3, so each term is 3 more.”"),
+        ([CG([(4, 8)], 10, 10, False)], ["Put a blue card on 4 and a red card on 8.", "Say: “x first, y second.”"], ["Write (4, 8). Color 4 blue, 8 red."], "“The second number tells how far up: y.”"),
+    ],
+    "ido": [
+        ([TT("add 1", "add 2", [0, 1, 2, 3, 4], [0, 2, 4, 6, 8]), CG([(0, 0), (1, 2), (2, 4), (3, 6), (4, 8)])],
+         ["Write the table on cards: one card a column.", "Hold up one column card.", "Read top then bottom: (1, 2)."], ["Draw a ring round one column.", "Write the pair under it: x first."], "“Corresponding terms are in the same column. Each column is one point.”"),
+        ([CG([(0, 0), (1, 2), (2, 4), (3, 6), (4, 8)]), TT("add 1", "add 2", [0, 1, 2, 3, 4], [0, 2, 4, 6, 8])],
+         ["Put a counter on each point: across x, up y.", "Lay a ruler along the counters."], ["Plot the dots.", "Join them: a straight line."], "“y grows 2 for every 1 x, so the points climb in a straight line.”"),
+    ],
+    "wedo": [
+        ([TT("add 2", "add 1", [0, 2, 4, 6, 8], [0, 1, 2, 3, 4]), CG([(0, 0), (2, 1), (4, 2), (6, 3), (8, 4)])],
+         ["Cover all but one column with two cards.", "Read top (x) then bottom (y)."], ["Ring each column.", "Write (x, y) under it."], "“x is the top row, even when it is bigger.”"),
+        ([CG([(1, 2), (2, 1)], 5, 5, False)], ["Put a counter on (1, 2) and one on (2, 1).", "They are in different places."], ["Plot both points.", "Label them: 2 places, 2 pairs."], "“Same numbers, different order, different point.”"),
+        ([TT("add 3", "add 6", [0, 3, 6, 9, 12], [0, 6, 12, 18, 24]), CG([(0, 0), (3, 6), (6, 12), (9, 18), (12, 24)], 12, 24)],
+         ["Count the y-axis aloud: 2, 4, 6 ...", "Put a counter: across 3, up to 6 on the axis.", "Do each pair."], ["Plot the 5 points.", "Join them: a straight line."], "“Read the numbers on the axis. Each square up is 2.”"),
+    ],
+    "youdo": [
+        ([TT("add 1", "add 3", [0, 1, 2, 3], [0, 3, 6, 9])], ["Cover all but one column.", "Read top then bottom."], ["Ring each column.", "Write (x, y)."], "“One column, one pair.”"),
+        (None, ["Put a counter on each pair: across, then up.", "Lay a ruler along them."], ["Plot the dots.", "Join them."], "“Across x first, then up y.”"),
+        ([TT("add 1", "add 4", [0, 1, 2], [0, 4, 8]), NLJ(8, 4)], ["Build the y row with towers: 0, 4, 8 cubes.", "Pair each tower with its x number."], ["Number line in 4s for y.", "Then ring each column."], "“Each row has its own rule. Then we pair the columns.”"),
+        ([TT("add 3", "add 6", [0, 3, 6], [0, 6, 12]), CG([(6, 12), (6, 3)], 12, 12, False)], ["Point to the 1st, 2nd, 3rd column.", "Read the 3rd: top 6, bottom 12."], ["Ring the 3rd column.", "Write (6, 12). Compare with (6, 3)."], "“Tiny swapped: the pair is (6, 12).”"),
+        (None, ["Put your finger on each dot.", "Count across, then up: write the pair.", "Look at how x and y grow."], ["Write the x numbers in a list: 0, 2, 4, 6.", "Write the y numbers: 0, 3, 6, 9."], "“The jump in each list is the rule.”"),
+        ([TT("add 1", "add 5", [0, 1, 2, 3, 4], [0, 5, 10, 15, 20]), {"k": "coins", "bills": [5, 5, 5, 5], "price": "QR 20", "grade": "Grade 5"}],
+         ["Put a QR 5 note down for each week.", "Count the notes: week 4 has 4 notes, QR 20."], ["Table: weeks across, riyals under.", "Write (week, riyals) pairs."], "“Each week adds one QR 5 note, so y is 5 times x.”"),
+        ([{"k": "ruletable", "rule": "× 3", "inputs": [1, 2, 3, 7], "outputs": [3, 6, 9, "?"]}, NLJ(21, 3)], ["Make towers of 3 cubes for x = 1, 2, 3.", "Make 7 towers of 3: 21 cubes."], ["Number line: 7 jumps of 3 land on 21.", "So (7, 21) is a pair."], "“Each y is 3 times x, so x = 7 gives 21.”"),
+        ([CG([(0, 0), (2, 4), (4, 8), (6, 12), (8, 16), (10, 20)], 10, 20), TT("add 2", "add 4", [0, 2, 4, 6, 8, 10], [0, 4, 8, 12, 16, 20])],
+         ["Count the y-axis: 2, 4, 6 ...", "Put counters on each pair.", "Lay a ruler: the next point is (10, 20)."], ["Plot and join the points.", "Add 2 to x and 4 to y for the next pair."], "“The line keeps going: the next pair follows both rules.”"),
+    ],
+    "exit": [
+        ([TT("add 2", "add 6", [0, 2, 4, 6], [0, 6, 12, 18])], ["Write the 2 lists on strips, one under the other.", "Read each column: top, then bottom."], ["Ring each column.", "Write (x, y)."], "“x first, y second, from the same column.”"),
+        ([{"k": "ruletable", "rule": "× 3", "inputs": [1, 2, 3], "outputs": [3, 6, 9], "hideRule": True}], ["Make 1, 2, 3 towers of 3 cubes.", "Count: 3, 6, 9."], ["Write x × ? = y for each pair.", "The ? is 3 each time."], "“Each y is 3 times x.”"),
+    ],
+})
+
+L["warm4_guides"] = [
+    _W("In this box we multiply 7 × 8.", ["Think 7 × 4 = 28.", "Double it: 56.", "Write 56."],
+       "7 groups of 8 is double 7 groups of 4.", "Frame: “7 times 8 is ___.”", "Multiplication chart: column 8, down to row 7.",
+       "Writing 54 or 58. Response: “7 fours is 28. Double it.”", [{"k": "multchart", "col": 8, "hit": [7, 8]}, {"k": "array", "rows": 7, "cols": 8}],
+       (["Make 7 rows of 8 counters.", "Count in 8s: 8, 16 ... 56."], ["Draw an array 7 rows of 8.", "Split it into two 7 × 4 arrays: 28 + 28."], "“7 × 8 is 7 equal groups of 8.”")),
+    _W("In this box we round 3,452 to the nearest 100.", ["Find the hundreds before and after: 3,400 and 3,500.", "Look at the tens: 5.", "50 or more: round up to 3,500."],
+       "3,452 is past 3,450, the middle, so it is closer to 3,500.", "Frame: “3,452 is closer to ___.”", "Number line 3,400 to 3,500.",
+       "Writing 3,400 or 3,450. Response: “Hundreds only. Is it past the middle?”",
+       [{"k": "numberline", "from": 3400, "to": 3500, "step": 10, "labels": [3400, 3450, 3500], "marks": [3452]}, {"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": 3452}],
+       (["Show 3,452 with place value counters.", "Ask: 34 hundreds or 35 hundreds? 52 is more than 50."], ["Draw a line from 3,400 to 3,500 with 3,450 in the middle.", "Mark 3,452: just past the middle."], "“Past the middle, so we round up to 3,500.”")),
+    _W("In this box we find three quarters of 24.", ["Share 24 into 4 equal parts: 6.", "Take 3 parts: 3 × 6.", "Write 18."],
+       "One quarter of 24 is 6, so 3 quarters is 3 lots of 6.", "Frame: “One quarter is ___. Three quarters is ___.”", "Bar model of 24 in 4 parts.",
+       "Writing 6 (one quarter) or 72. Response: “How many quarters do we need?”",
+       [{"k": "barmodel", "mode": "share", "total": 24, "groups": 4, "each": "?", "answer": 6}, {"k": "fractionbar", "den": 4, "shaded": 3}],
+       (["Take 24 counters.", "Share them into 4 equal groups: 6 each.", "Take 3 groups: 18."], ["Draw a bar of 24 in 4 equal parts.", "Shade 3 parts: 6 + 6 + 6."], "“Find one quarter first, then take 3.”")),
+    _W("In this box we change 2 L 400 mL to mL.", ["2 L = 2,000 mL.", "Add 400 mL.", "Write 2,400."],
+       "A liter is 1,000 mL, so 2 liters is 2,000 mL, and 400 mL more makes 2,400.", "Frame: “2 liters 400 milliliters is ___ milliliters.”", "A measuring jug and a conversion table.",
+       "Writing 2,004 or 240. Response: “2 L is 2,000 mL. Then add 400.”",
+       [{"k": "convert", "pair": "l-ml", "rows": [1, 2]}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [1000, 1000, 400], "answer": 2400, "unit": "mL"}],
+       (["Fill 2 jugs of 1 L and one to 400 mL.", "Count: 1,000, 2,000, 2,400 mL."], ["Bar: 1,000 + 1,000 + 400.", "Total 2,400 mL."], "“Each liter is 1,000 milliliters.”")),
+]
+for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g

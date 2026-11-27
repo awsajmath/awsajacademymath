@@ -64,7 +64,7 @@ L = dict(
         dict(prompt="Circle even or odd.", svg=None, work=f'<p class="big">6 × 7</p>' + EO(f'6 is {BOX}, so the product is'),
              a="even (6 is even, so 6 × 7 = 42 is even)",
              notes="ASK: 'Is 6 even or odd?' (even.) SAY: 'One factor is even, so the product is even.' Check: 6 × 7 = 42, it ends in 2."),
-        dict(prompt="Circle every 12 on the chart.", svg=mchart(rows=range(1, 5), cols=range(1, 9), cell=44),
+        dict(prompt="Circle every 12 on the chart.", svg=mchart(rows=range(1, 5), cols=range(1, 9), cell=58),
              work=f'<p class="frame">I found {BOX} twelves.</p>', a="3: 6 × 2, 4 × 3, 3 × 4",
              notes="Partners hunt for 12. ASK: 'Where is 3 × 4? Where is 4 × 3?' SAY: '3 × 4 = 4 × 3. Turned-around facts have the same product.'"),
         dict(prompt="Tiny says, “The 10 column is double the 5 column.” Circle Yes or No.", svg=mchart(rows=range(1, 5), cols=range(1, 11), cell=44, shade={**col_shade(5, range(1, 5), C1), **col_shade(10, range(1, 5), C3)}),
@@ -75,9 +75,9 @@ L = dict(
         dict(stars=1, prompt="Write the missing numbers in the 2 column.", svg=mchart(rows=range(1, 5), cols=range(1, 9), cell=44, blanks={(3, 2), (4, 2)}), a="6, 8"),
         dict(stars=1, prompt="Look at the 10 column. Write the last digit of every product.", svg=mchart(rows=range(1, 5), cols=range(1, 11), cell=44, shade=col_shade(10, range(1, 5))),
              work=f'<p class="frame">Every product ends in {BOX}.</p>', a="0"),
-        dict(stars=1, prompt="Circle even or odd.", work=EO("3 × 5 is") + EO("4 × 7 is") + EO("2 × 9 is"), a="odd, even, even"),
-        dict(stars=2, prompt="Write the missing numbers in the 9 column.", svg=mchart(rows=range(4, 8), cols=range(6, 11), cell=44, blanks={(5, 9), (6, 9), (7, 9)}, shade=col_shade(9, range(4, 8), "#fff6c9")),
-             work=f'<p class="frame">The tens digit goes up by 1. The ones digit goes {BOX} by 1.</p>', a="45, 54, 63. down"),
+        dict(stars=1, prompt="Circle even or odd.", work=EO("3 × 7 is") + EO("4 × 7 is") + EO("2 × 9 is"), a="odd, even, even"),
+        dict(stars=2, prompt="Write the missing numbers in the 9 column.", svg=mchart(rows=range(4, 8), cols=range(6, 11), cell=64, blanks={(5, 9), (6, 9), (7, 9)}, shade=col_shade(9, range(4, 8), "#fff6c9")),
+             work=f'<p class="frame">The ones go {BOX} by 1.</p>', a="45, 54, 63. down"),
         dict(stars=2, prompt="Circle every 24 on the chart.", svg=mchart(rows=range(3, 7), cols=range(1, 9), cell=58),
              work=f'<p class="frame">I found {BOX} twenty-fours.</p>', a="3: 8 × 3, 6 × 4, 4 × 6"),
         dict(stars=2, prompt="Circle even or odd.", work=f'<p class="big">7 × 9</p><p class="frame">7 is {BOX}. 9 is {BOX}.</p>' + EO("So the product is"),
@@ -103,7 +103,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> read the chart down the columns (3 × 4: column 3, down to row 4). Explain each pattern with a fact: “4 is double 2, so the 4 column is double the 2 column.”</div>
 <h4>Key model</h4><p>The multiplication chart, one column shaded at a time.</p>
 <h4>Avoid</h4><p>Long rule lists. One pattern at a time, always checked with a fact.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>4 boxes, 4 minutes: 1 and 2 first, then 3 and 4. Multiply by 0 (last week), equal groups (last month), coins in dirhams (earlier), add (fluency).</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>4 boxes, 4 minutes: 1 and 2 first, then 3 and 4. Multiply by 0 (last week), equal groups (last month), fractions (earlier), add (fluency).</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>4 more than 12: 16.</li><li>14 is even.</li><li>3 × 5 = 15.</li></ul>
 <div class="dnm"><b>Gate:</b> if even and odd are not secure, sort number cards 1 to 20 into even and odd (ends in 0, 2, 4, 6, 8) before the lesson.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>pattern</b> = a change that happens the same way every time</li><li><b>even number</b> = ends in 0, 2, 4, 6 or 8</li><li><b>odd number</b> = ends in 1, 3, 5, 7 or 9</li></ul>
@@ -123,7 +123,7 @@ L["guide"] = {
 }
 L["warm_guide"] = _gd(intro="In this warm-up we practice 4 problems from earlier lessons.",
                       point="Warm-up is review, not new learning. Boxes 1 and 2 first, then 3 and 4.",
-                      tier2="Read each box aloud. Give dirham coins for box 3 and counters for box 2.")
+                      tier2="Read each box aloud. Give counters for box 2 and fraction strips for box 3.")
 L["learn_guide"] = _gd(intro="In this lesson we will find patterns on the multiplication chart and explain them.",
                        point="Each step down a column adds 1 more group of that number, so the column grows by the same amount. Even or odd depends on the factors: equal pairs or 1 left over.",
                        ell="Pre-teach 3 words: pattern, even number, odd number. Point to the last digit for even and odd.",
@@ -225,3 +225,70 @@ for p, g in zip(L["exit"], [
         tools=[MC(col=5, row=8, hit=[8, 5])], point="8 is even, so 5 × 8 makes equal pairs: even.", ell="Read the task aloud once.",
         tier2="No prompting.", watch="Choosing odd (5 is odd). Note it for tomorrow.", reveals="Uses the even factor rule."),
 ]): p["guide"] = g
+
+# Visual / concrete support card for every problem (27 Nov): appended to each problem's note.
+S = lambda concrete, visual, say, ideas, tools: dict(concrete=concrete, visual=visual, say=say, ideas=ideas, tools=tools)
+COLS = lambda n, a, b: S([f"Build towers of {n} cubes: 1 tower, 2 towers, 3 towers ...", f"Count each new total: it goes up by {n}."],
+                         [f"Draw a number line from {a} to {b}.", f"Draw jumps of {n}.", "Write the numbers you land on."],
+                         f"“Down the {n} column, the numbers go up by {n} each time: 1 more group of {n}.”", f"Count in {n}s aloud with a partner.",
+                         [MC(col=n), {"k": "numberline", "from": a, "to": b, "step": n}])
+EOS = lambda a, b: S([f"Make {a} rows of {b} counters.", "Pair up the counters 2 by 2.", "None left over: even. 1 left over: odd."],
+                     [f"Draw the {a} by {b} array.", "Ring pairs of dots.", "Is 1 dot left alone?"],
+                     "“If one factor is even, the product is even. Odd × odd is odd.”", "Look at the factors before you multiply.",
+                     [{"k": "array", "rows": a, "cols": b, "showTotal": True}])
+DBL = lambda small, big, row: S([f"Build {small} × {row} with cubes: {small * row}.", f"Build it again beside it: {big} × {row} = {big * row}."],
+                                [f"Shade the {small} column and the {big} column.", "Draw an arrow across each row: × 2."],
+                                f"“{big} is double {small}, so the {big} column is double the {small} column.”", "Check 1 row, then 1 more row.",
+                                [MC(col=big), {"k": "array", "rows": row, "cols": big, "split": small, "showTotal": True}])
+_SUP = {
+    "prereq": [
+        S(["Make 12 with cubes.", "Add 4 cubes. Count: 16."], ["Draw a number line.", "Jump 4 from 12."], "“4 more: count on 4.”", "Count on with fingers: 13, 14, 15, 16.",
+          [{"k": "numberline", "from": 10, "to": 20, "step": 1, "jumps": [[12, 16, "+4"]]}]),
+        S(["Take 14 counters.", "Make pairs.", "No counter is left alone: even."], ["Draw 14 dots in 2 rows.", "Are the rows the same length?"], "“Even numbers make pairs with none left.”", "Look at the ones digit: 4.",
+          [{"k": "counters", "n": 14, "rows": 2}]),
+        S(["Make 3 groups of 5 cubes.", "Count in 5s: 15."], ["Draw 3 rows of 5 dots.", "Count in 5s."], "“3 groups of 5 = 15.”", "Use fingers: 3 hands of 5.", [{"k": "array", "rows": 3, "cols": 5, "showTotal": True}]),
+    ],
+    "ido": [COLS(5, 0, 20), DBL(2, 4, 3),
+            S(["Make 3 rows of 5 counters (odd × odd).", "Pair them: 1 left over.", "Make 2 rows of 5 (even × odd): no counter left."], ["Shade the odd columns and odd rows on a chart.", "Where they meet: odd products."],
+              "“Odd × odd = odd. An even factor makes the product even.”", "Try 1 × 1, 1 × 3, 3 × 3 first.", [{"k": "counters", "n": 15, "rows": 3}, MC()])],
+    "wedo": [COLS(3, 15, 24), EOS(6, 7),
+             S(["Make 3 rows of 4 counters: 12.", "Turn it: 4 rows of 3: 12.", "Make 2 rows of 6: 12."], ["Run a finger down each column on the chart.", "Circle each 12."],
+               "“Turned-around facts have the same product.”", "Look in the 3, 4 and 6 columns.", [{"k": "array", "rows": 3, "cols": 4, "showTotal": True}, MC(hit=[4, 3])]),
+             DBL(5, 10, 4)],
+    "youdo": [COLS(2, 0, 8),
+              S(["Make 4 bundles of 10 sticks.", "Count: 10, 20, 30, 40.", "Each total ends in 0."], ["Circle the ones digit of each number in the 10 column."], "“10 groups make whole tens: the ones digit is 0.”", "Count in 10s.", [MC(col=10)]),
+              EOS(3, 7), COLS(9, 36, 63),
+              S(["Make 4 rows of 6 counters: 24.", "Turn it: 6 rows of 4.", "Make 3 rows of 8: 24."], ["Run a finger down each column.", "Circle each 24."], "“Find one 24, then its turned-around fact.”", "Look in the 3, 4, 6 and 8 columns.",
+                [{"k": "array", "rows": 4, "cols": 6, "showTotal": True}]),
+              EOS(7, 9), DBL(3, 6, 4),
+              S(["Make towers of 5 cubes.", "2 towers: 10. 4 towers: 20.", "Even numbers of towers make tens."], ["Circle the even numbers in the 5 column.", "Look at the last digit."], "“2 fives make 10, so an even number of fives ends in 0.”", "List 5, 10, 15, 20 first.",
+                [MC(col=5)])],
+    "exit": [S(["Use cube towers of 4."], ["Count on in 4s from 12."], "“Down the 4 column: + 4.”", "Exit ticket: support only after the student tries alone.", [MC(col=4)]),
+             S(["Make 5 rows of 8 counters. Pair them."], ["Draw the array. Ring pairs."], "“8 is even, so the product is even.”", "Exit ticket: support only after the student tries alone.", [{"k": "array", "rows": 5, "cols": 8, "showTotal": True}])],
+}
+for _sec, _ss in _SUP.items():
+    assert len(_ss) == len(L[_sec]), _sec
+    for _p, _s in zip(L[_sec], _ss):
+        _p["guide"] = _p["guide"] + _gd(support=_s)
+
+# Warm-up teacher wording, tools and support for each of the 4 boxes (27 Nov).
+L["warm4_guides"] = [
+    _gd(intro="In this box we multiply by 0.", steps=["Read 7 × 0.", "7 groups of 0.", "Write 0."],
+        point="7 groups with nothing in each is nothing: 0.", ell="Frame: “7 × 0 = ___.”", tier2="Give 7 empty cups.",
+        watch="Writing 7. Response: “7 lots of 0. How many in all?”", tools=[{"k": "equalgroups", "groups": 7, "each": 0, "total": 0}],
+        support=S(["Put out 7 empty cups.", "Count the counters: 0."], ["Draw 7 empty circles."], "“Any number × 0 = 0.”", "Compare with 7 × 1 = 7.", [{"k": "equalgroups", "groups": 7, "each": 0, "total": 0}])),
+    _gd(intro="In this box we count equal groups.", steps=["3 groups.", "6 in each group.", "Count in 6s: 6, 12, 18."],
+        point="3 groups of 6 is 3 × 6 = 18.", ell="Frame: “3 groups of 6 = ___.”", tier2="Give 18 counters.",
+        watch="Writing 9 (3 + 6). Response: “Count all the dots.”", tools=[{"k": "equalgroups", "groups": 3, "each": 6, "total": 18}],
+        support=S(["Make 3 groups of 6 counters.", "Count in 6s."], ["Ring each group.", "Write 6 under each. Add: 6 + 6 + 6."], "“3 groups of 6.”", "Double 6 is 12, then 6 more.", [{"k": "equalgroups", "groups": 3, "each": 6, "total": 18}])),
+    _gd(intro="In this box we name the shaded fraction.", steps=["Count the equal parts: 4.", "Count the shaded parts: 1.", "Write 1 on top, 4 on the bottom."],
+        point="1 of 4 equal parts is shaded: 1 fourth.", ell="Frame: “1 out of 4 equal parts.”", tier2="Give fraction strips.",
+        watch="Writing 1 over 3 (shaded over unshaded). Response: “Count all the parts for the bottom.”", tools=[{"k": "fractionbar", "den": 4, "shaded": 1, "bars": 1}],
+        support=S(["Fold a paper strip into 4 equal parts.", "Color 1 part."], ["Draw a bar with 4 parts.", "Shade 1."], "“The bottom number is how many equal parts.”", "Count all the parts first.", [{"k": "fractionbar", "den": 4, "shaded": 1, "bars": 1}])),
+    _gd(intro="In this box we add.", steps=["Write 46 + 37 in columns.", "Ones: 6 + 7 = 13. Write 3, carry 1 ten.", "Tens: 4 + 3 + 1 = 8.", "Write 83."],
+        point="13 ones is 1 ten and 3 ones, so we regroup.", ell="Frame: “46 + 37 = ___.”", tier2="Give base 10 blocks.",
+        watch="Writing 713. Response: “13 ones: make a ten.”", tools=[{"k": "column", "op": "+", "a": 46, "b": 37, "mode": "steps"}],
+        support=S(["Make 46 and 37 with tens and ones.", "Swap 10 ones for 1 ten.", "Count: 83."], ["Draw a number line.", "Jump 30 from 46 to 76, then 7 to 83."], "“10 ones make 1 ten.”", "Add 46 + 30 first.",
+                  [{"k": "numberline", "from": 40, "to": 90, "step": 5, "marks": [46], "jumps": [[46, 76, "+30"], [76, 83, "+7"]]}])),
+]
+for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g

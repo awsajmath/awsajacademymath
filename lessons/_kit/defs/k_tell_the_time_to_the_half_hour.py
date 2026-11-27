@@ -21,7 +21,7 @@ WARM4 = [
     Wm(wq("Count the balls.", nc(group("ball", 8, s=56, per=4)), "{B}"), "8", "Count the balls.", "Counting", "fluency"),
     Wm(wq("Circle the turn.", turn("up", 0.5, s=150)) + f'<p class="frame">{pick("quarter turn", "half turn")}</p>', "half turn",
        "Is it a quarter turn or a half turn?", "Position", "last week"),
-    Wm(wq("What time is it?", clk(7, 0, r=70), "{B} o’clock"), "7", "What time is it? ___ o’clock", "Time", "last week"),
+    Wm(wq("Circle the <b>bigger</b> number.") + choices([9, 4]), "9", "Circle the bigger number: 9 or 4.", "Compare", "last month"),
     calc("6 + 2 =", "8", "Addition", "last month"),
 ]
 
@@ -78,7 +78,7 @@ L = dict(
     ],
 )
 L["student_intro"] = "In this lesson we will tell the time to half past. At half past the long hand points to 6."
-finish_warm(L, WARM4, "Touch each ball once; turn your arm a half turn; point to each hand on a clock; count on 2 from 6 with cubes.")
+finish_warm(L, WARM4, "Touch each ball once; turn your arm a half turn; build towers of 9 and 4 cubes; count on 2 from 6 with cubes.")
 
 L["guide_src"] = "Guide D · WRM Y1 · Summer · Block 6 · Step 6 · Tell the time to the half hour"
 L["guide_url"] = "https://drive.google.com/file/d/13j13HL7kXHrQ0PJ6RGqbUCTgGWujb9cJ/view"
@@ -87,7 +87,7 @@ L["guide"] = guide(
     dnm="read the EARLIER number (between 1 and 2: half past 1, not 2). At half past the hour hand is not on a number.",
     model="A geared clock (turn the long hand halfway round: the short hand moves halfway); a 1 to 12 number line with an arrow halfway.",
     avoid="Minutes past, digital times, “quarter”. Leaving the hour hand on a number.",
-    strands=["counting (fluency)", "position (last week)", "time (last week)", "addition (last month)"],
+    strands=["counting (fluency)", "position (last week)", "compare (last month)", "addition (last month)"],
     checks=["4 o’clock.", "The long hand is the minute hand.", "Halfway between 5 and 6."],
     gate="if “halfway between two numbers” is not secure, run the TA pre-teach number line first (halfway between 5 and 6, 9 and 10).",
     vocab=[("half past", "the minute hand points to 6"), ("halfway", "in the middle"), ("hour hand", "the short hand")],
@@ -184,3 +184,67 @@ attach(L, {
           "Read the question aloud.", "Read aloud.", "Short hand on 11 or 12. Note it.", reveals="Shows half past accurately."),
     ],
 })
+
+
+# ---- 26 Nov additions: visual / concrete support card on every problem, warm-up teacher wording and tools
+def _hp(h, task="read"):
+    """support: half past h on a geared clock and a 1 to 12 line."""
+    n = h % 12 + 1
+    con = [f"Set a geared clock to {h} o’clock.", "Turn the long hand half way round, to 6.", f"Watch the short hand move to halfway between {h} and {n}."]
+    if task == "draw":
+        con.append("Copy the hands onto the paper clock.")
+    vis = [f"Draw a 1 to 12 number line. Mark halfway between {h} and {n}.", f"The short hand has passed {h}, but not reached {n}.",
+           ("Draw the long hand to 6 and the short hand in the middle of " + f"{h} and {n}." if task == "draw" else f"Say: half past {h}.")]
+    return dict(concrete=con, visual=vis, say=f"“The long hand points to 6: half past. The short hand has passed {h}. It is half past {h}.”",
+                ideas="Fold a paper plate clock in half: the fold goes through 12 and 6. Half way round is 6.",
+                tools=[CLK(h, 30), {"k": "numberline", "from": 1, "to": 12, "labels": "all", "marks": [h + 0.5]}])
+
+
+_SUP = {
+    "prereq": [dict(concrete=["Set a pupil clock to 4 o’clock.", "Long hand on 12, short hand on 4.", "Read the short hand: 4."],
+                    visual=["Point to the short hand. Follow it to the number: 4."], say="“Long hand on 12: o’clock. Short hand on 4: 4 o’clock.”", tools=[CLK(4)]),
+               dict(concrete=["Lay a long pencil and a short pencil side by side.", "The long one is the minute hand.", "Point to the long hand on a pupil clock."],
+                    visual=["Trace the long hand in blue.", "Circle long."], say="“The minute hand is the long hand.”", tools=[CLK(3)]),
+               dict(concrete=["Walk from 5 to 6 on a floor number line.", "Stop in the middle.", "You are halfway between 5 and 6."],
+                    visual=["Point to 5 and 6 on the line.", "The arrow is in the middle: write 6."], say="“Halfway between 5 and 6.”",
+                    tools=[{"k": "numberline", "from": 3, "to": 8, "labels": "all", "marks": [5.5]}])],
+    "ido": [_hp(1), _hp(7)],
+    "wedo": [dict(_hp(3), visual=["Look for the long hand on 6: A and C.", "A: short hand between 3 and 4.", "Circle A."]), _hp(9), _hp(2, "draw"),
+             dict(_hp(1), say="“The short hand has passed 1, not 2. It is half past 1. Tiny is wrong.”")],
+    "youdo": [_hp(4), _hp(10), dict(_hp(6), visual=["Is the long hand on 12 or on 6?", "On 6: half past.", "Circle half past 6."]), _hp(5, "draw"),
+              dict(_hp(8), visual=["Look for the long hand on 6: B and C.", "C: short hand between 8 and 9.", "Circle C."]),
+              dict(concrete=["Turn the long hand of a clock from 12 half way round.", "Where does it stop? 6."], visual=["Draw a clock. Fold it in half from 12.", "The fold goes through 6."],
+                   say="“Half way round the clock is 6.”", tools=[CLK(12, 30)]),
+              dict(_hp(11), concrete=["Set a geared clock to half past 11.", "Compare with Tiny's clock: Tiny's short hand is on 11.", "At half past it must be between 11 and 12: False."]),
+              dict(concrete=["Set one clock to 7 o’clock and one to half past 7.", "Turn a clock from 7 o’clock: half past 7 comes after.", "Sam wakes up first."],
+                   visual=["Draw a time line: 7 o’clock, then half past 7.", "The first one on the line is earlier."], say="“7 o’clock comes before half past 7. Sam is first.”",
+                   tools=[{"k": "clock", "time": "7:00", "to": "7:30"}])],
+    "exit": [_hp(8), _hp(11, "draw")],
+}
+for _sec, _lst in _SUP.items():
+    assert len(_lst) == len(L[_sec]), (_sec, len(_lst), len(L[_sec]))
+    for _p, _s in zip(L[_sec], _lst):
+        _p["guide"] = _p["guide"] + gd(support=_s)
+
+L["warm4_guides"] = [
+    gd(intro="In this box we count balls.", steps=["Touch each ball once.", "Count 4, then 4 more: 8.", "Write 8."], point="2 rows of 4 make 8. The last number is how many.",
+       ell="Frame: “There are 8 balls.”", tier2="Put a counter on each ball.", watch="Counting a ball twice. Response: “Touch each one once.”",
+       tools=[{"k": "objects", "kind": "ball", "n": 8}],
+       support=dict(concrete=["Put a counter on each ball.", "Move them to a ten frame: 8."], visual=["Cross each ball as you count."], say="“4 and 4 make 8.”",
+                    tools=[{"k": "tenframe", "count": 8}])),
+    gd(intro="In this box we name the turn.", steps=["The arrow starts up.", "It ends down.", "Up to down is a half turn."], point="A half turn faces the opposite way.",
+       ell="Frame: “It is a half turn.”", tier2="Stand up and turn to face the back wall.", watch="Circling quarter turn. Response: “A quarter turn faces the side.”",
+       tools=[{"k": "turns", "start": "up", "turn": "half", "end": True, "hide": True}],
+       support=dict(concrete=["Stand facing the board.", "Turn to face the back wall: a half turn."], visual=["Draw the arrow up, then down.", "Half way round: a half turn."],
+                    say="“Up to down is a half turn.”", tools=[{"k": "turns", "start": "up", "turn": "half"}])),
+    gd(intro="In this box we compare 9 and 4.", steps=["Read 9 and 4.", "Which comes later when we count?", "Circle 9."], point="9 comes after 4, so 9 is bigger.",
+       ell="Frame: “9 is bigger than 4.”", tier2="Build towers of 9 and 4 cubes.", watch="Circling 4. Response: “Which tower is taller?”",
+       tools=[{"k": "compare", "a": 9, "b": 4}],
+       support=dict(concrete=["Build towers of 9 and 4 cubes.", "The taller tower is 9."], visual=["Draw 9 dots and 4 dots. Match them: 9 has more."],
+                    say="“9 is bigger than 4.”", tools=[{"k": "compare", "a": 9, "b": 4}])),
+    gd(intro="In this box we add 6 and 2.", steps=["Start at 6.", "Count on 2: 7, 8.", "Write 8."], point="Count on from the bigger number: 6, then 7, 8.",
+       ell="Frame: “6 + 2 = 8.”", tier2="6 cubes and 2 more.", watch="Writing 7 (counted on 1). Response: “Count on 2: 7, 8.”",
+       tools=[{"k": "numberline", "from": 0, "to": 10, "labels": "all", "jumps": [[6, 7, ""], [7, 8, ""]]}],
+       support=dict(concrete=["Put 6 counters on a ten frame.", "Add 2 more.", "Count: 8."], visual=["Ring 6 on a number line.", "Draw 2 jumps: 7, 8."],
+                    say="“6 and 2 more is 8.”", tools=[{"k": "tenframe", "count": 8}])),
+]

@@ -24,8 +24,8 @@ L = dict(
     warm4=[
         calc("9 × 6 =", "54", "Multiply", "fluency"),
         Wm(f'Write 47 hundredths as a decimal.{big("{B}")}', "0.47", "Write 47 hundredths as a decimal.", "Decimals", "last week"),
-        Wm(f'Find {sf(3, 4)} of 20.{big("{B}")}', "15", "Find 3 quarters of 20.", "Fractions", "last month"),
-        calc("3,624 + 2,758 =", "6,382", "Add", "last term"),
+        Wm(f'Find {sf(1, 4)} of 20.{big("{B}")}', "5", "Find 1 quarter of 20.", "Fractions", "last month"),
+        calc("624 + 758 =", "1,382", "Add", "last term"),
     ],
     prereq=[
         dict(q=f'Write 23 hundredths<br>as a decimal.{big("{B}")}', a="0.23", slide="Write 23 hundredths as a decimal."),
@@ -85,7 +85,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> 1 thousandth = 0.001 (not 0.01). 10 thousandths = 1 hundredth. An empty column needs a placeholder zero (2.402, not 2.42).</div>
 <h4>Key model</h4><p>A Ones / Tenths / Hundredths / Thousandths chart with counters (0.1, 0.01, 0.001) and a number line split into thousandths.</p>
 <h4>Avoid</h4><p>Reading digits with no place value (“point four three four” with no column names). Dropping the placeholder zero.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: multiply facts (fluency), hundredths as decimals (last week), fraction of an amount (last month), column addition (last term).</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: multiply facts (fluency), hundredths as decimals (last week), unit fraction of an amount (last month), column addition (last term).</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>23 hundredths = 0.23.</li><li>10 hundredths = 1 tenth.</li><li>The 4 in 0.34 is 0.04.</li></ul>
 <div class="dnm"><b>Gate:</b> if tenths and hundredths on the chart are not secure, build 2-place numbers with counters first.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>thousandths</b> = 1 whole split into 1,000 equal parts</li><li><b>placeholder zero</b> = a 0 that holds an empty place</li><li><b>partition</b> = split a number into parts</li></ul>
@@ -191,3 +191,105 @@ for p, g in zip(L["exit"], [
 ]): p["guide"] = g
 big_boxes(L)
 finish(L)
+
+
+# ---- 27 Nov (QA qw7): Visual / concrete support card on every problem, warm-up wording and tools (pre-loaded)
+from lessons import _gd as _gd0
+
+
+def _sup(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _add(L, sec, items):
+    """items: one (tools or None, support) per problem. tools are added only to a note with no Tools row."""
+    assert len(items) == len(L[sec]), (L["id"], sec, len(items), len(L[sec]))
+    for p, (tools, sup) in zip(L[sec], items):
+        g = p.get("guide", "")
+        if tools and 'class="gtools"' not in g:
+            g = _gd0(tools=tools) + g
+        p["guide"] = g + _gd0(support=sup)
+
+DG = lambda n: {"k": "decimalgrid", "shaded": n}
+NLM = lambda a, b, m: {"k": "numberline", "from": a, "to": b, "step": round((b - a) / 10, 4), "labels": "ends", "marks": m, "decimals": 3}
+_add(L, "prereq", [
+    (None, _sup(["Shade 23 small squares on a hundred grid: 2 full columns and 3 more.", "2 columns are 2 tenths. 3 squares are 3 hundredths."],
+                ["Draw an O | t | h chart. Write 0, 2, 3.", "Read it: 0.23."], "“23 hundredths is 2 tenths and 3 hundredths: 0.23.”", [DG(23), PV("0.23")])),
+    (None, _sup(["Put 10 hundredths counters in a row.", "Swap them for 1 tenth counter."], ["Shade 10 small squares on a hundred grid: 1 full column."],
+                "“10 hundredths fill 1 column. That is 1 tenth.”", [DG(10)])),
+    (None, _sup(["Build 0.34 with counters: 3 tenths, 4 hundredths.", "Point to the 4 hundredths counters: 4 × 0.01 = 0.04."], ["Write 0.34 in a chart. Shade the hundredths column."],
+                "“The 4 is in the hundredths column, so it is worth 0.04.”", [PV("0.34"), DG(34)])),
+])
+_add(L, "ido", [
+    (None, _sup(["Build 0.434: 4 counters of 0.1, 3 of 0.01, 4 of 0.001.", "Write one digit under each column: 0.434."],
+                ["Draw the O t h th chart. Write 0, 4, 3, 4 in the columns."], "“The third place after the point is thousandths.”", [PV("0.434")])),
+    (None, _sup(["Write 0.770 and 0.780 on cards at the ends of a floor line with 10 steps.", "Walk 3 steps from 0.770: 0.771, 0.772, 0.773."],
+                ["Number line 0.770 to 0.780. Number the steps 1 to 10.", "The arrow is on step 3."], "“Each step is 1 thousandth.”", [NLM(0.77, 0.78, [0.773])])),
+])
+_add(L, "wedo", [
+    (None, _sup(["Build 0.137 with counters.", "Move each column into its own group: 0.1, 0.03, 0.007."], ["Draw a part-whole model: whole 0.137, parts 0.1, 0.03, 0.007."],
+                "“Each column gives one part.”", [PV("0.137"), {"k": "partwhole", "whole": "0.137", "parts": ["0.1", "0.03", "0.007"]}])),
+    (None, _sup(["Build 0.137. Swap 1 hundredth counter for 10 thousandths counters.", "Now 1 tenth, 2 hundredths, 17 thousandths."],
+                ["Part-whole model: whole 0.137, parts 0.1, 0.02, ?."], "“1 hundredth is 10 thousandths. The total is the same.”",
+                [PV("0.137"), {"k": "partwhole", "whole": "0.137", "parts": ["0.1", "0.02", "?"]}])),
+    (None, _sup(["Put 7 tenths, 3 hundredths and 9 thousandths counters on a chart.", "Read the chart: 0.739."], ["Write each fraction's digit in its column of a blank chart."],
+                "“Each fraction tells us the column.”", [PV("0.739")])),
+    (None, _sup(["Build 3 ones, 5 tenths, 1 thousandth on a chart.", "The hundredths column is empty: write 0. Read 3.501.", "Build 3.51 too: the 1 is in the hundredths."],
+                ["Draw 2 charts: 3.501 and 3.51. Compare the 1."], "“An empty column needs a placeholder zero.”", [PV("3.501"), PV("3.51")])),
+])
+_add(L, "youdo", [
+    (None, _sup(["Build 0.216 with counters: 2 tenths, 1 hundredth, 6 thousandths.", "Write the digits in order: 0.216."], ["Chart with 0, 2, 1, 6 under O t h th."],
+                "“One digit for each column.”", [PV("0.216")])),
+    (None, _sup(["Write each choice in a chart with counters.", "Find the one with 1 counter in the thousandths column."], ["Chart: 0.1, 0.01, 0.001 in 3 rows. Shade the thousandths column."],
+                "“Thousandths is the third place after the point.”", [PV("0.001"), PV("0.01")])),
+    (None, _sup(["Put 5 tenths, 6 hundredths, 8 thousandths on a chart: 0.568.", "Then 3 tenths and 4 thousandths: the hundredths is empty, 0.304."],
+                ["Write each part in its column of a blank chart.", "Write 0 in any empty column."], "“Look at the column of each part.”", [PV("0.568"), PV("0.304")])),
+    (None, _sup(["Floor line with 10 steps from 0.530 to 0.540.", "Stand on step 2 (A), step 5 (B), step 8 (C)."],
+                ["Number the marks 1 to 10 under the line.", "Mark A, B, C on marks 2, 5, 8."], "“Each mark is 1 thousandth. 0.535 is halfway.”", [NLM(0.53, 0.54, [0.532, 0.535, 0.538])])),
+    (None, _sup(["Build 2 ones, 7 hundredths, 1 thousandth: 2.071.", "Build 2 tenths, 7 thousandths: 0.207."], ["Write each digit in its column. 0 in empty columns."],
+                "“Check every column after the point has a digit.”", [PV("2.071"), PV("0.207")])),
+    (None, _sup(["Build 7.462 with counters.", "Count each column: 7 ones, 4 tenths, 6 hundredths, 2 thousandths."], ["Chart above the expanded form: draw an arrow from each digit to its box."],
+                "“Each digit times its place value.”", [PV("7.462")])),
+    (None, _sup(["Build each number with counters on a chart.", "0.05: the 5 is in the hundredths. 0.47 and 0.470: the same counters."],
+                ["Shade a hundred grid for 0.47: 47 squares. 0.470 shades the same."], "“A 0 at the end does not change the value.”", [PV("0.05"), DG(47)])),
+    ([PV("0.504"), {"k": "partwhole", "whole": "0.504", "parts": ["0.4", "0.104"]}],
+     _sup(["Build 0.504: 5 tenths, 4 thousandths.", "Amir: split off 0.004. Noor: swap 1 tenth for 100 thousandths, split 0.4 and 0.104."],
+          ["Two part-whole models with whole 0.504.", "Check each: add the parts."], "“Both parts add to 0.504, so both are right.”",
+          [{"k": "partwhole", "whole": "0.504", "parts": ["0.5", "0.004"]}, {"k": "partwhole", "whole": "0.504", "parts": ["0.4", "0.104"]}])),
+])
+_add(L, "exit", [
+    ([PV("0.625")], _sup(["Put 6 tenths, 2 hundredths, 5 thousandths counters on a chart.", "Read it: 0.625."], ["Write each digit in its column of a blank chart."],
+                        "“Each fraction tells us the column.”", [PV("0.625")])),
+    ([PV("2.402")], _sup(["Build 2 ones, 4 tenths, 2 thousandths.", "The hundredths is empty: write 0. Read 2.402."], ["Chart with 2, 4, 0, 2. Circle the placeholder 0."],
+                        "“An empty column needs a placeholder zero.”", [PV("2.402")])),
+])
+
+L["warm4_guides"] = [
+    _gd0(intro="In this box we multiply 9 × 6.", steps=["Think 9 groups of 6.", "10 sixes are 60.", "Take 1 six away: 54."],
+         point="9 × 6 is 9 groups of 6: 10 groups are 60, so 9 groups are 6 less, 54.", ell="Frame: “9 groups of 6 is 54.”",
+         tier2="Read down the 6 column of the multiplication chart to row 9.", watch="Writing 56. Response: “10 sixes take away 1 six.”",
+         tools=[{"k": "multchart", "col": 6, "hit": [9, 6]}],
+         support=_sup(["Make 9 rows of 6 counters.", "Count 5 rows: 30, then 4 rows: 24. 54."], ["Draw a 9 by 6 array. Split it after 5 rows."],
+                      "“5 sixes and 4 sixes make 9 sixes.”", [{"k": "array", "rows": 9, "cols": 6, "split": 5, "showTotal": True}])),
+    _gd0(intro="In this box we write 47 hundredths as a decimal.", steps=["47 hundredths = 4 tenths and 7 hundredths.", "Write 0, the point, 4, 7.", "0.47."],
+         point="10 hundredths make 1 tenth, so 47 hundredths is 4 tenths and 7 hundredths: 0.47.", ell="Frame: “47 hundredths is 0.47.”",
+         tier2="Shade 47 squares on a hundred grid.", watch="Writing 0.047 or 47. Response: “Hundredths is the second place.”",
+         tools=[DG(47), {"k": "pvchart", "cols": ["O", "t", "h"], "digits": "0.47"}],
+         support=_sup(["Shade 47 squares on a hundred grid: 4 full columns and 7.", "4 columns are 4 tenths."], ["O t h chart: 0, 4, 7."],
+                      "“47 hundredths is 4 tenths and 7 hundredths.”", [DG(47)])),
+    _gd0(intro="In this box we find 1 quarter of 20.", steps=["Share 20 into 4 equal groups.", "Each group has 5.", "Write 5."],
+         point="1 quarter means 1 of 4 equal parts. 20 ÷ 4 = 5.", ell="Frame: “1 quarter of 20 is 5.”",
+         tier2="Share 20 counters onto 4 plates.", watch="Writing 4 or 80. Response: “Share 20 into 4 equal parts.”",
+         tools=[{"k": "barmodel", "mode": "share", "total": 20, "groups": 4, "each": "?", "answer": 5}],
+         support=_sup(["Share 20 counters onto 4 plates, 1 at a time.", "Count one plate: 5."], ["Draw a bar of 20 cut into 4 equal parts. Write 5 in each."],
+                      "“A quarter is 1 of 4 equal parts.”", [{"k": "equalgroups", "groups": 4, "each": 5, "total": 20}])),
+    _gd0(intro="In this box we add 624 + 758.", steps=["Ones: 4 + 8 = 12. Write 2, regroup 1 ten.", "Tens: 2 + 5 + 1 = 8.", "Hundreds: 6 + 7 = 13. Write 1,382."],
+         point="10 ones make 1 ten and 10 hundreds make 1 thousand, so we regroup.", ell="Frame: “10 ones make 1 ten.”",
+         tier2="Base 10 on a place value chart.", watch="Writing 1,372 (forgot the regrouped ten). Response: “Where did the extra ten go?”",
+         tools=[{"k": "column", "op": "+", "a": 624, "b": 758}],
+         support=_sup(["Build 624 and 758 with base 10.", "Join the ones: 12. Swap 10 ones for 1 ten.", "Join the tens: 8. Join the hundreds: 13: swap 10 for 1 thousand."],
+                      ["Column method on grid paper with the regrouped digits written small."], "“When a column makes 10 or more, we regroup.”",
+                      [{"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": 624}, {"k": "column", "op": "+", "a": 624, "b": 758}])),
+]

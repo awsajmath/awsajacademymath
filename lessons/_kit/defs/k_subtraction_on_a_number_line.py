@@ -29,7 +29,7 @@ def NL(start=None, back=0, marks=()):
 
 
 W4, WARM = w4([
-    wcount(10),
+    dict(wcount(10), q=f'Count the counters.{vis(group("counter", 10, s=36, per=7))}{big("{B}")}'),   # QA qw7: rows of 7 and 3, so page 1 fits
     dict(q=f'Circle the <b>longest</b> line.{vis(wlines(150, 90, 220))}', a="the bottom line", slide="Circle the longest line.", strand="Length", when="last term"),
     wtrack("Count forwards.", [27, 28, 29, None], 30),
     warrow(30),
@@ -254,3 +254,85 @@ L["warm"] = _json.loads(_json.dumps(L["warm"]).replace("What number is the arrow
 
 from defs._yb01 import wide3 as _wide3
 _wide3(L)
+
+# ---- 26 Nov: Visual / concrete support card on every problem, warm-up teacher wording and tools (QA qw7)
+def S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def add_support(L, cards):
+    for sec, lst in cards.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, s in zip(L[sec], lst):
+            p["guide"] = str(p["guide"]) + _gd(support=s)
+
+
+def J(a, b, say):
+    """a − b by jumping back: a floor number line and counters, then the drawn jumps."""
+    c = a - b
+    return S(["Stand on " + str(a) + " on a floor number line.", "Step back " + str(b) + ", 1 step for each one taken away. Count the steps.", "Say where you land: " + str(c) + "."],
+             ["Ring " + str(a) + " on a 0 to 10 line.", "Draw " + str(b) + " small jumps to the left, 1 number each.", "The last jump lands on " + str(c) + "."],
+             say, [NL(a, b), {"k": "counters", "n": a}, {"k": "numbertrack", "from": a, "to": 0, "marker": a}])
+
+
+add_support(L, {
+    "prereq": [
+        S(["Build towers of 8, 7 and 6 cubes.", "Take 1 more cube off: 5."], ["Draw the track 8, 7, 6, ___.", "Hop back 1 box: 5."], "“Back 1 is 1 less: 5.”", [{"k": "numbertrack", "from": 8, "to": 4, "hide": [5], "marker": 6}]),
+        S(["Walk along a floor number line from 0.", "Count each step: 1 to 6. Stop on 6."], ["Point to 0 on the line.", "Count along to 6. Ring it."], "“Count from 0. Each number has its own place.”", [NL(6)]),
+        S(["Put 7 counters in a row.", "Take 2 into a cup. Count the rest: 5."], ["Draw 7 dots.", "Cross out 2. Count the rest: 5."], "“The crossed out ones are gone. Count what is left.”",
+          [{"k": "counters", "n": 7}, {"k": "tenframe", "count": 7}]),
+    ],
+    "ido": [
+        J(7, 3, "“I start on 7. I jump back 3. I land on 4.”"),
+        J(8, 5, "“Do not count 8. Jump first: 1, 2, 3, 4, 5. I land on 3.”"),
+        J(6, 2, "“1 jump for each one taken away. 6 − 2 = 4.”"),
+    ],
+    "wedo": [
+        J(5, 4, "“4 jumps back from 5: only 1 is left.”"),
+        J(5, 2, "“Take away goes back. 5 − 2 = 3, not 7.”"),
+        J(10, 4, "“Start 10, 4 jumps, land on 6: 10 − 4 = 6.”"),
+        S(["Give 4 stickers (or counters). Give 2 away.", "Count what is left: 2.", "Step back 2 from 4 on a floor line: land on 2."], ["Ring 4 on the line.", "Draw 2 jumps back. Land on 2."],
+          "“Sam gives 2 away: fewer. 4 − 2 = 2.”", [NL(4, 2), {"k": "counters", "n": 4}]),
+    ],
+    "youdo": [
+        J(6, 4, "“The answer is where the last jump lands: 2.”"),
+        J(9, 2, "“2 jumps back from 9: 8, 7.”"),
+        J(8, 7, "“Start 8, 7 jumps, land on 1.”"),
+        J(6, 3, "“3 jumps back from 6: 5, 4, 3.”"),
+        J(10, 8, "“1 finger for each jump. 8 jumps from 10 land on 2.”"),
+        J(7, 7, "“All 7 taken away: none left. We land on 0.”"),
+        J(6, 2, "“Tiny counted 6 as a jump. Jump first: 5, 4.”"),
+        S(["Stand on 4 on a floor number line: where we land.", "Step forwards 5: 5, 6, 7, 8, 9.", "Check: from 9 step back 5 to 4."], ["Ring 4 on the line.", "Draw 5 jumps to the right. Land on 9."],
+          "“We landed on 4 after 5 jumps back, so we started on 9.”", [{"k": "numberline", "from": 0, "to": 10, "step": 1, "labels": "all", "marks": [4, {"at": 9, "show": "?"}],
+                                                                    "jumps": [[4 + i, 5 + i, ""] for i in range(5)]}]),
+    ],
+    "exit": [
+        J(9, 3, "“Ring 9, jump back 3, land on 6.”"),
+        J(8, 3, "“The landing number is the answer: 5.”"),
+    ],
+})
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we count 10 counters.", steps=["Touch each counter.", "Say one number for each.", "Write 10."],
+        point="The last number we say tells how many: 10.", ell="Frame: “There are 10 counters.”", tier2="Move each counter onto a ten frame.",
+        watch="Counting a counter twice. Response: “Touch each one once.”", tools=[{"k": "counters", "n": 10, "rows": 7}, {"k": "tenframe", "count": 10}],
+        support=S(["Put 10 counters on a ten frame, 1 at a time.", "The frame is full: 10."], ["Draw 10 dots.", "Tick each dot as you count."], "“A full ten frame is 10.”", [{"k": "tenframe", "count": 10}])),
+    _gd(intro="In this box we find the longest line.", steps=["Look at the 3 lines.", "Line up the starts.", "Circle the one that goes furthest."],
+        point="When the starts line up, the longest line goes furthest.", ell="Frame: “This line is the longest.”", tier2="Lay cubes along each line.",
+        watch="Circling the shortest. Response: “Longest goes furthest.”",
+        tools=[{"k": "unitmeasure", "mode": "length", "items": [{"name": "top", "len": 6, "color": "red"}, {"name": "middle", "len": 4, "color": "blue"}, {"name": "bottom", "len": 9, "color": "green"}]}],
+        support=S(["Lay 3 strings like the lines.", "Line up the starts. Find the one that goes furthest."], ["Draw the 3 lines from the same start.", "Ring the longest."], "“Line up the start. The longest goes furthest.”",
+                  [{"k": "unitmeasure", "mode": "length", "units": True, "items": [{"name": "top", "len": 6, "color": "red"}, {"name": "middle", "len": 4, "color": "blue"}, {"name": "bottom", "len": 9, "color": "green"}]}])),
+    _gd(intro="In this box we count forwards to 30.", steps=["Read 27, 28, 29.", "After 29 comes a new ten: 30.", "Write 30."],
+        point="After 9 ones we make a new ten: 2 tens and 9, then 3 tens.", ell="Frame: “After 29 comes 30.”", tier2="Count on along a hundred square from 27.",
+        watch="Writing 20 or 210. Response: “2 tens and 9 ones, 1 more makes 3 tens.”", tools=[{"k": "numbertrack", "from": 26, "to": 31, "hide": [30], "marker": 29}],
+        support=S(["Show 2 tens and 9 ones.", "Add 1 one: 10 ones make a new ten. 3 tens: 30."], ["Draw the track 27, 28, 29, ___.", "Hop on 1: 30."], "“1 more than 29 is 30.”",
+                  [{"k": "bundles", "tens": 2, "ones": 9}, {"k": "hundred", "window": [21, 40], "shade": [29]}])),
+    _gd(intro="In this box we read a number line in tens.", steps=["Count the tens along the line: 10, 20, 30.", "Stop at the arrow.", "Write 30."],
+        point="Each mark is 1 more ten: 0, 10, 20, 30.", ell="Frame: “The arrow is on 30.”", tier2="Count bundles of 10 straws: 10, 20, 30.",
+        watch="Writing 3. Response: “Each mark is 10. Count in tens.”", tools=[{"k": "numberline", "from": 0, "to": 100, "step": 10, "labels": "all", "marks": [{"at": 30, "show": "?"}]}],
+        support=S(["Lay 3 bundles of 10 straws in a line.", "Count in tens: 10, 20, 30."], ["Draw a line with marks 0, 10, 20, 30.", "Hop 3 tens from 0: 30."], "“3 tens is 30.”",
+                  [{"k": "bundles", "tens": 3, "ones": 0}, {"k": "numberline", "from": 0, "to": 100, "step": 10, "labels": "all", "jumps": [[0, 10, ""], [10, 20, ""], [20, 30, ""]]}])),
+]

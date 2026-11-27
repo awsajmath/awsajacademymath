@@ -240,3 +240,113 @@ exit_swap(L, dict(wide=True, prompt="Which number has an 8 worth 1/10 of the 8 i
         watch="Circling d) 0.8. Note it for tomorrow.")), tell="“Find the place first. Then 10 times or 1/10.”")
 # This sheet's exit ticket holds 1 problem: the test-format problem goes first (the other exit problem prints on Extra Practice).
 L["exit"][0], L["exit"][1] = L["exit"][1], L["exit"][0]
+
+# ---- 27 Nov (QA qw7) ----
+# You Do 8 (moved from the exit by exit_swap) asked the same question as the new exit (the 8 in 157.82): new numbers.
+L["youdo"][7].update(prompt="Which number has a 6 worth 1/10 of the 6 in 236.45? Circle it.", work=choices(["41.67", "6.14"]),
+                     a="41.67 (its 6 is worth 0.6, 1/10 of 6)")
+L["youdo"][7]["guide"] = _gd(
+    intro="We find the number with a 6 worth 1/10 of the 6 in 236.45.",
+    point="★★ The 6 in 236.45 is in the ones place: 6. 1 tenth is 1/10 of 1 one, so 1/10 of 6 is 0.6: 1 place to the right.",
+    steps=["1. Find the 6 in 236.45: ones, 6.", "2. 1/10 of 6 = 0.6: the tenths place.", "3. Find the 6 in each number.", "4. Circle 41.67."],
+    tell="“Find the place first. Then 10 times or 1/10.”", ell="Frame: “The 6 in ___ is worth ___.”",
+    tier2="Put each number in a place value chart. Point to each 6.", watch="Circling 6.14 (the 6 in the same place). Response: “1/10 of is 1 place to the right.”",
+    tools=[PV("236.45", ["H", "T", "O", "t", "h"]), PV("41.67", ["T", "O", "t", "h"])])
+
+
+def _sup(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _cmp(big, small, cols, num, unit_big, unit_small):
+    """support for 'big is 10 times small': place value counters, exchange 1 for 10; a place strip with × 10 arrows."""
+    return _sup([f"Build {num} with place value counters on the chart.", f"Take 1 counter from the {unit_big} column. Exchange it for 10 counters of the {unit_small}.",
+                 f"So {big} is 10 times {small}."],
+                [f"Draw the place strip: {unit_big} | {unit_small}.", f"Draw a × 10 arrow from {small} to {big} and a ÷ 10 arrow back."],
+                "“1 place to the left is worth 10 times as much.”", [PV(num, cols)])
+
+
+def _add_support(L, sup):
+    for sec, lst in sup.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, s_ in zip(L[sec], lst):
+            p["guide"] = p.get("guide", "") + _gd(support=s_)
+
+
+TH, HTO, OTH = ["Th", "H", "T", "O"], ["H", "T", "O"], ["O", "t", "h"]
+_add_support(L, {
+    "prereq": [
+        _sup(["Build 3,456 with counters: 3 thousands, 4 hundreds, 5 tens, 6 ones.", "Point to the 4 hundreds counters: 400."], ["Write 3,456 in a chart. Shade the H column.", "4 hundreds = 400."],
+             "“The place tells us what the digit is worth.”", [PV("3456", TH)]),
+        _sup(["Build 30 with 3 tens counters.", "Make 10 groups of it: 30 tens counters.", "Exchange each 10 tens for 1 hundred: 3 hundreds = 300."], ["Chart: 3 in the T column moves to the H column.", "30 × 10 = 300."],
+             "“× 10: each digit moves 1 place to the left.”", [PV("30", HTO), MC]),
+        _sup(["Build 500 with 5 hundreds counters.", "Exchange each hundred for 10 tens: 50 tens.", "Share into 10 groups: 5 tens each = 50."], ["Chart: 5 in the H column moves to the T column.", "500 ÷ 10 = 50."],
+             "“÷ 10: each digit moves 1 place to the right.”", [PV("500", HTO)]),
+    ],
+    "ido": [
+        _cmp("30", "3", ["T", "O"], "33", "tens", "ones"), _cmp("0.4", "0.04", OTH, "0.44", "tenths", "hundredths"), _cmp("500", "50", HTO, "550", "hundreds", "tens"),
+    ],
+    "wedo": [
+        _cmp("200", "20", HTO, "222", "hundreds", "tens"),
+        _sup(["Build 6 with 6 ones counters and 0.6 with 6 tenths counters.", "Exchange 1 one for 10 tenths: 1 tenth is 1/10 of 1.", "So 0.6 is 1/10 of 6."], ["Draw a bar of 6 split into 10 equal parts: each part 0.6.", "Place strip: ones | tenths, ÷ 10 arrow."],
+             "“1 place to the right is worth 1/10 as much.”", [PV("6.66", OTH), {"k": "decimalgrid", "grid": 10, "shaded": 6}]),
+        _sup(["Make 10 groups of 7 hundredths counters: 70 hundredths.", "Exchange each 10 hundredths for 1 tenth: 7 tenths.", "10 × 0.07 = 0.7."], ["Decimal grid: shade 7 small squares, 10 times: 70 squares = 7 columns.", "7 columns = 0.7."],
+             "“The digits move, the point stays.”", [PV("0.07", OTH), {"k": "decimalgrid", "shaded": 70}]),
+        _cmp("7,000", "700", TH, "7342", "thousands", "hundreds"),
+    ],
+    "youdo": [
+        _sup(["Build 55 with 5 rods (tens) and 5 cubes (ones).", "The rods are worth 50, the cubes 5."], ["Chart: T | O. Write 50 under the tens and 5 under the ones."],
+             "“Same digit, different place, different value.”", [PV("55", ["T", "O"]), {"k": "bundles", "tens": 5, "ones": 5}]),
+        _sup(["Build 40 with 4 tens counters.", "Make 10 groups: 40 tens. Exchange: 4 hundreds = 400."], ["Chart: 4 moves from T to H.", "10 × 40 = 400."],
+             "“× 10 moves each digit 1 place left.”", [PV("40", HTO)]),
+        _cmp("800", "80", HTO, "880", "hundreds", "tens"),
+        _sup(["Build 345.29 and 851.36 on charts, points lined up.", "Color each 5. The 5 in 345.29 is ones: 5.", "A 5 worth 50 is in the tens: 851.36."], ["Place strip with × 10 arrow from ones to tens.", "Mark the place of the 5 in each choice."],
+             "“10 times is 1 place to the left.”", [PV("345.29", ["H", "T", "O", "t", "h"]), PV("851.36", ["H", "T", "O", "t", "h"])]),
+        _cmp("0.3", "0.03", OTH, "0.33", "tenths", "hundredths"),
+        _sup(["Build 600 with 6 hundreds counters.", "Exchange each for 10 tens: 60 tens. Share into 10 groups: 6 tens = 60."], ["Bar of 600 split into 10 equal parts: 60 each.", "Chart: 6 moves from H to T."],
+             "“1/10 of means ÷ 10: 1 place right.”", [PV("600", HTO), {"k": "barmodel", "mode": "share", "total": 600, "groups": 10, "each": "?", "answer": 60}]),
+        _sup(["Build 0.5 with 5 tenths counters.", "Exchange each for 10 hundredths: 50. Share into 10 groups: 5 hundredths = 0.05."], ["Decimal grid: 0.5 is 50 squares. 1/10 of it is 5 squares.", "5 squares = 0.05."],
+             "“1/10 of a tenth is a hundredth.”", [PV("0.5", OTH), {"k": "decimalgrid", "shaded": 50}]),
+        _sup(["Build 236.45 and 41.67 on charts, points lined up.", "The 6 in 236.45 is ones: 6. 1/10 of it is 0.6, tenths.", "41.67 has a 6 in the tenths."], ["Place strip with ÷ 10 arrow from ones to tenths.", "Mark the 6 in each choice."],
+             "“1/10 of is 1 place to the right.”", [PV("236.45", ["H", "T", "O", "t", "h"]), PV("41.67", ["T", "O", "t", "h"])]),
+        _sup(["Build 527.31 and 4,613.82 on charts, points lined up.", "The 3 in 527.31 is tenths: 0.3. 10 times is 3, ones.", "4,613.82 has a 3 in the ones."], ["Place strip with × 10 arrow from tenths to ones.", "Mark the 3 in each choice."],
+             "“10 times is 1 place to the left.”", [PV("527.31", ["H", "T", "O", "t", "h"]), PV("4613.82", ["Th", "H", "T", "O", "t", "h"])]),
+        _sup(["Build 7.7: 7 ones and 7 tenths counters.", "Exchange 1 one for 10 tenths: a one is worth more.", "7 is 10 times 0.7, so Sami is wrong."], ["Place strip: ones | tenths. The × 10 arrow points left, to the ones."],
+             "“The digit on the left is worth more.”", [PV("7.7", ["O", "t"])]),
+    ],
+    "exit": [
+        _sup(["Build 157.82 on a chart. The 8 is tenths: 0.8.", "Exchange 1 tenth for 10 hundredths: 1/10 of 0.8 is 0.08.", "3.08 has an 8 in the hundredths."], ["Place strip with ÷ 10 arrow from tenths to hundredths.", "Mark the 8 in each choice."],
+             "“1/10 of is 1 place to the right.”", [PV("157.82", ["H", "T", "O", "t", "h"]), PV("3.08", OTH)]),
+        _cmp("4", "0.4", ["O", "t"], "4.4", "ones", "tenths"),
+    ],
+})
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we multiply 6 × 9.", steps=["Find 5 × 9 = 45.", "Add 1 more 9: 54.", "Write 54."],
+        point="6 × 9 is 6 groups of 9: 5 groups is 45, 1 more is 54.", ell="Frame: “6 times 9 is 54.”",
+        tier2="Multiplication chart: read down the 6s column to 9.", watch="Writing 56 or 63. Response: “5 nines and 1 more nine.”",
+        tools=[{"k": "multchart", "col": 6, "row": 9}, {"k": "array", "rows": 6, "cols": 9, "split": 5, "showTotal": True}],
+        support=_sup(["Make 6 rows of 9 counters.", "5 rows: 45. 1 more row: 54."], ["Draw a 6 by 9 array split after 5 rows.", "45 + 9 = 54."],
+                     "“6 nines: 5 nines and 1 more nine.”", [{"k": "array", "rows": 6, "cols": 9, "split": 5, "showTotal": True}])),
+    _gd(intro="In this box we divide 84 by 4.", steps=["Share 8 tens into 4 groups: 2 tens each.", "Share 4 ones into 4 groups: 1 each.", "Write 21."],
+        point="Division shares each place equally: 80 ÷ 4 = 20 and 4 ÷ 4 = 1.", ell="Frame: “84 shared into 4 is 21.”",
+        tier2="Base 10: share 8 rods and 4 cubes into 4 groups.", watch="Writing 12. Response: “Tens first: 8 tens into 4 groups.”",
+        tools=[{"k": "equalgroups", "groups": 4, "each": 21, "total": 84}],
+        support=_sup(["Build 84 with 8 rods and 4 cubes.", "Share into 4 groups: 2 rods and 1 cube each.", "Each group: 21."], ["Bar of 84 in 4 equal parts.", "Each part 21."],
+                     "“Share each place equally.”", [{"k": "barmodel", "mode": "share", "total": 84, "groups": 4, "each": "?", "answer": 21}, {"k": "bundles", "tens": 8, "ones": 4}])),
+    _gd(intro="In this box we find the fraction equal to 1/2.", steps=["1/2 is half of the whole.", "2/4: 2 of 4 parts is half.", "Circle 2/4."],
+        point="2/4 covers the same amount as 1/2: the parts are smaller but there are 2 of them.", ell="Frame: “2/4 is equal to 1/2.”",
+        tier2="Fraction strips: lay quarters under a half.", watch="Circling 1/3. Response: “Is 1 of 3 parts half?”",
+        tools=[{"k": "fractionlines", "dens": [2, 3, 4], "marks": ["1/2", "2/4"]}],
+        support=_sup(["Lay a 1/2 strip.", "Lay 2 quarter strips under it: they match."], ["Draw 2 bars the same length: one in 2, one in 4.", "Shade 1 half and 2 quarters: the same."],
+                     "“Equal fractions cover the same amount.”", [{"k": "fractionlines", "dens": [2, 4], "marks": ["1/2", "2/4"]}])),
+    _gd(intro="In this box we find the missing angle in a right angle.", steps=["A right angle is 90°.", "90 − 35 = 55.", "Write 55°."],
+        point="The 2 parts fill the right angle, so they add to 90°.", ell="Frame: “35 + 55 = 90.”",
+        tier2="Count on from 35 to 90.", watch="Writing 145 (used 180). Response: “The square means 90°.”",
+        tools=[{"k": "angle", "deg": 90, "split": 35}],
+        support=_sup(["Fold a paper square corner: 90°.", "Cover 35° with a paper wedge.", "The gap is 55°."], ["Bar of 90: 35 and ?", "90 − 35 = 55."],
+                     "“The parts fill the right angle.”", [{"k": "angle", "deg": 90, "split": 35}, {"k": "barmodel", "mode": "partwhole", "whole": 90, "parts": [35, "?"], "answer": 55}])),
+]
+for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g

@@ -278,14 +278,14 @@ _up(L, {
              dict(intro="In this problem we check Teddy's addition.", steps=["Take a part from the whole: 100 − 75 = 25.", "Teddy's other part is 35, not 25.", "Teddy is not correct."], tools=[BMT(110, 75, 35)])],
     "youdo": [dict(intro="In this problem we write a fact family for 9, 8 and 17.", tools=[BMT(17, 9, 8)]),
               dict(intro="In this problem we write 2 subtractions.", tools=[BMT(70, 30, 40)]),
-              dict(intro="In this problem we use the inverse.", tools=[{"k": "numberline", "from": 20, "to": 50, "jumps": [[26, 36, "+10"], [28, 48, "+20"]]}]),
+              dict(intro="In this problem we use the inverse.", tools=[{"k": "numberline", "from": 20, "to": 40, "jumps": [[26, 36, "+10"], [36, 26, "−10"]]}]),
               dict(intro="In this problem we check a subtraction.", tools=[BMT(56, 23, 33)]),
               dict(intro="In this problem we check and fix Sam's answer.", tools=[PWT(85, 32, 53)]),
               dict(intro="In this problem we use 3 numbers.", tools=[BMT(75, 24, 51)]),
               dict(intro="In this problem we check and fix Teddy's answer.", tools=[BMT(84, 46, 38)]),
               dict(intro="In this problem Kim reads a book.", tools=[{"k": "barmodel", "mode": "partwhole", "whole": 90, "parts": [35, 25, 30]}])],
-    "exit": [dict(intro="In this problem we write a fact family.", steps=["2 additions: 32 + 13, 13 + 32.", "2 subtractions: 45 − 32, 45 − 13."]),
-             dict(intro="In this problem we check Lee's subtraction.", steps=["Add: 22 + 28 = 50.", "50 is the whole: Yes."])],
+    "exit": [dict(intro="In this problem we write a fact family.", steps=["2 additions: 32 + 13, 13 + 32.", "2 subtractions: 45 − 32, 45 − 13."], tools=[BMT(45, 32, 13)]),
+             dict(intro="In this problem we check Lee's subtraction.", steps=["Add: 22 + 28 = 50.", "50 is the whole: Yes."], tools=[BMT(50, 22, 28)])],
 }, WARM4, "In this lesson we will check addition with subtraction, and subtraction with addition. They undo each other.",
    "Count back from 14 on a number line; jump to 70 then to 100; build 407 with base 10; count the coins in 25s, then 10s.",
    learn=dict(intro="In this part we learn 3 words: inverse, whole, part.",
@@ -306,3 +306,90 @@ L["ido"][0]["wide"] = True
 L["ido"][1]["wide"] = True
 L["youdo"][0]["wide"] = True
 L["youdo"][3]["wide"] = True
+
+
+# ---------------------------------------------------------------- 26 Nov: support cards, warm-up guides (def-only)
+from lessons import _gd as _gd_s
+
+
+class _Gs(str):
+    pass
+
+
+def _S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _G(**kw):
+    g = _Gs(_gd_s(**kw)); g.kw = kw
+    return g
+
+
+def _add_support(L, cards):
+    for sec, lst in cards.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, s in zip(L[sec], lst):
+            g = p.get("guide")
+            kw = dict(getattr(g, "kw", None) or {})
+            if kw:
+                kw["support"] = s
+                p["guide"] = _G(**kw)
+            else:                                   # an older note string: add the card after it
+                assert g, (L["id"], sec, "no guide")
+                p["guide"] = str(g) + _gd_s(support=s)
+
+
+def _pw(w, a, b, say, extra=None, steps=None):
+    """support card: one part-whole fact with cubes and a bar."""
+    return _S(steps or [f"Build the whole, {w}, with rods and cubes.", f"Split it into {a} and {b}.", f"Put them back together: {w} again."],
+              [f"Draw a bar: {w} on top, {a} and {b} below.", f"Cover {a}: the rest is {b}."], say, [BMT(w, a, b), PWT(w, a, b)], extra)
+
+
+L["warm4_guides"] = [
+    _G(intro="In this box we take 6 from 14.", steps=["Take 4 to get to 10.", "Take 2 more: 8.", "Write 8."],
+       point="We take 6 in 2 parts so we stop at 10 first: 14 − 4 = 10, 10 − 2 = 8.", ell="Frame: “14 − 6 = ___.”", tier2="2 ten frames with 14 counters.",
+       watch="Writing 12 (14 − 2). Response: “Take away 6 in all.”", tools=[{"k": "tenframe", "count": 10, "count2": 4}],
+       support=_S(["Put 14 counters on 2 ten frames.", "Take 4 from the second frame.", "Take 2 from the first: 8 left."], ["Draw a line 8 to 14.", "Jump −4 to 10, then −2 to 8."],
+                  "“Back to 10 first.”", [{"k": "tenframe", "count": 10, "count2": 4}, {"k": "numberline", "from": 6, "to": 14, "step": 1, "jumps": [[14, 10, "−4"], [10, 8, "−2"]]}])),
+    _G(intro="In this box we find the missing number.", steps=["Count on from 64 to 70: 6.", "Count on from 70 to 100: 30.", "6 + 30 = 36."],
+       point="100 − ___ = 64 means 64 and the missing part make 100.", ell="Frame: “100 − ___ = 64.”", tier2="A hundred square or number line.",
+       watch="Writing 46. Response: “Check: 64 + 46 is 110.”", tools=[{"k": "numberline", "from": 60, "to": 100, "step": 10, "jumps": [[64, 70, "+6"], [70, 100, "+30"]]}],
+       support=_S(["Build 64 with rods and cubes.", "Add cubes to make 70: 6.", "Add rods to make 100: 3 rods.", "6 cubes and 3 rods: 36."],
+                  ["Draw a bar: 100 split into 64 and ?.", "Count on from 64 to 100."], "“64 and 36 make 100.”",
+                  [{"k": "hundred", "shade": list(range(1, 65))}, {"k": "barmodel", "mode": "partwhole", "whole": 100, "parts": [64, "?"]}])),
+    _G(intro="In this box we write 4 hundreds and 7 ones.", steps=["4 hundreds: write 4.", "0 tens: write 0.", "7 ones: write 7. 407."],
+       point="There are no tens, so the tens digit is 0 to keep the 4 in the hundreds place.", ell="Frame: “4 hundreds and 7 ones is ___.”", tier2="Place value chart.",
+       watch="Writing 47. Response: “Where are the hundreds? Hold the tens place with 0.”", tools=[{"k": "pvchart", "digits": 407}],
+       support=_S(["Put 4 flats and 7 cubes on a chart.", "The tens column is empty: write 0."], ["Draw H | T | O. Write 4, 0, 7."], "“0 holds the tens place.”",
+                  [{"k": "pvchart", "digits": 407}])),
+    _G(intro="In this box we count the coins.", steps=["25 and 25 is 50.", "50 and 10 is 60.", "Write 60."],
+       point="2 coins of 25 dh make 50, then 10 more.", ell="Frame: “There are ___ dirhams.”", tier2="Coin circles.",
+       watch="Writing 3. Response: “Count the dirhams on the coins.”", tools=[{"k": "coins", "coins": [25, 25, 10]}],
+       support=_S(["Lay the 3 coin circles.", "Count: 25, 50, 60."], ["Draw a line 0 to 60. Jump +25, +25, +10."], "“Count the dirhams.”", [{"k": "coins", "coins": [25, 25, 10]}])),
+]
+
+_add_support(L, {
+    "prereq": [_pw(53, 50, 3, "“5 tens and 3 ones make 53.”", steps=["Put 5 rods and 3 cubes.", "Push them together: 53."]),
+               _pw(13, 5, 8, "“5 and 8 make 13, so 13 take away 8 is 5.”", steps=["Make 13: 5 red and 8 blue cubes.", "Take the 8 blue away.", "5 red are left."]),
+               _S(["Show 45 with rods and cubes.", "Add 1 rod: 55.", "Take the rod away again: 45."], ["Draw a line 40 to 60.", "Jump +10 to 55, then −10 back to 45."],
+                  "“Taking 10 away undoes adding 10.”", [{"k": "numberline", "from": 40, "to": 60, "jumps": [[45, 55, "+10"], [55, 45, "−10"]]}, {"k": "bundles", "tens": 4, "ones": 5}])],
+    "ido": [_pw(13, 5, 8, "“1 whole, 2 parts, 4 facts.”", steps=["Make 13: 5 red and 8 blue cubes.", "Join them: 5 + 8 and 8 + 5.", "Take red away: 8. Take blue away: 5."]),
+            _pw(82, 39, 43, "“Take a part from the whole. If the other part is left, the addition is right.”",
+                steps=["Build 82 with rods and cubes.", "Take away 39 (swap a rod for 10 cubes).", "Count what is left: 43. It matches."])],
+    "wedo": [_pw(58, 33, 25, "“We know the whole and a part. Whole take away part.”", steps=["Build 58.", "Take away 25.", "Count what is left: 33."]),
+             _S(["Build 100: 10 rods.", "Take away 75: 7 rods and 5 cubes (swap a rod).", "25 is left, not 35."], ["Draw a bar: 100 split into 75 and ?.", "Count on from 75 to 100: 25."],
+                "“If 75 + 35 were 100, then 100 − 75 would be 35. It is 25.”", [BMT(100, 75, "?"), {"k": "numberline", "from": 70, "to": 110, "step": 5, "jumps": [[75, 100, "+25"]]}])],
+    "youdo": [_pw(17, 9, 8, "“17 is the whole. Every subtraction starts with 17.”", steps=["Make 17: 9 red and 8 blue cubes.", "Join them both ways.", "Take each color away."]),
+              _S(["Build 26. Add 1 rod: 36.", "Take the rod away: back to 26."], ["Draw a line 20 to 40.", "Jump +10, then −10 back."], "“Subtracting 10 undoes adding 10.”",
+                 [{"k": "numberline", "from": 20, "to": 40, "jumps": [[26, 36, "+10"], [36, 26, "−10"]]}, {"k": "bundles", "tens": 2, "ones": 6}]),
+              _pw(85, 32, 53, "“63 and 32 make 95, not 85, so 63 is wrong.”", steps=["Build 63 and 32. Join them: 95.", "95 is not 85: wrong.", "Build 85. Take away 32: 53."]),
+              _pw(75, 24, 51, "“The biggest number is the whole.”", steps=["Write 24, 51, 75 on cards.", "Put the biggest card on top: the whole.", "Make 2 + facts and 2 − facts with the cards."]),
+              _pw(56, 23, 33, "“The 2 parts must make the whole.”", steps=["Build 33 and 23.", "Join them and count: 56.", "56 is the whole: correct."]),
+              _pw(84, 46, 38, "“Whole − part should give the other part.”", steps=["Build 74. Take away 46: 28.", "28 is not 38: wrong.", "Build 46 and 38. Join: 84."]),
+              _S(["Make 90 with 9 rods.", "Take away 35, then 25.", "Count what is left: 30."], ["Draw a bar of 90: 35, 25 and ?.", "35 + 25 = 60 read. 90 − 60 = 30."],
+                 "“Pages left: take away both amounts. Check by adding back.”", [{"k": "barmodel", "mode": "partwhole", "whole": 90, "parts": [35, 25, "?"]}])],
+    "exit": [_pw(45, 32, 13, "“Whole take away a part gives the other part.”", steps=["Build 45.", "Take away 32: 13. Put it back.", "Take away 13: 32."]),
+             _pw(50, 22, 28, "“22 and 28 make 50, so Lee is right.”", steps=["Build 22 and 28.", "Join them: 50.", "50 is the whole: correct."])],
+})

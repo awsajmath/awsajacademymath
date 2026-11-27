@@ -178,3 +178,78 @@ attach(L, {
           "Read aloud.", "Read aloud.", "Writing “five hundred, five thousand”. Note it.", reveals="505 is one part."),
     ],
 })
+
+
+# ---------- 26 Nov: Visual / concrete support card on every problem + warm-up guides (QA qw6 part 4)
+from lessons import _gd as _gd26
+def _S(c, v, s, t, i=None):
+    return dict(concrete=c, visual=v, say=s, tools=t, **({"ideas": i} if i else {}))
+PW = lambda n, parts: {"k": "partwhole", "whole": n, "parts": parts}
+def _RW(n, parts, words, todo="Read"):
+    a, b, c = (f"{p:,}" for p in parts)
+    return _S([f"Build {n:,} with place value counters on a grouped chart (millions, thousands, ones).", "Put a ruler at each comma to split the parts.", f"{todo} each part, then its label: {words}."],
+              [f"Draw a part-whole model: {a}, {b}, {c}.", "Write the words for each part under it.", "Join them with commas."],
+              "“Read the part, then say its label.”", [PVT(n, C7), PW(n, list(parts))])
+_SUP = {
+    "prereq": [
+        _S(["Build 326 with base-10: 3 hundreds, 2 tens, 6 ones.", "Say: three hundred, twenty-six."], ["Write 300 + 20 + 6. Write the word under each."], "“Hundreds, then tens and ones.”",
+           [{"k": "pvchart", "digits": 326, "cols": ["H", "T", "O"]}]),
+        _S(["Write each digit on a card: 4 3 2 6 5 0 9.", "From the ones, count 3 cards and put a comma card. Do it again."], ["Draw the digits in a grouped chart. Mark the commas between the groups."],
+           "“Group in 3s from the right.”", [PVT(4326509, C7)]),
+        _S(["Build 2,046,143 on a grouped chart.", "The 2 is in the millions: 2 millions = 2,000,000."], ["Circle the 2. Write its value under it."], "“Which group is it in?”", [PVT(2046143, C7)]),
+    ],
+    "ido": [
+        _RW(1250341, (1000000, 250000, 341), "one million, two hundred fifty thousand, three hundred forty-one"),
+        _RW(2046143, (2000000, 46000, 143), "2, 046, 143 (0 holds the hundred thousands)", "Write"),
+    ],
+    "wedo": [
+        _RW(4326509, (4000000, 326000, 509), "four million, three hundred twenty-six thousand, five hundred nine"),
+        _RW(5317418, (5000000, 317000, 418), "5, 317, 418", "Write"),
+        _S(["Lay a 0 to 1 million number line on the floor. Stand at halfway: 500,000.", "From 3 million, walk half a million more: 3,500,000."],
+           ["Number line 0 to 1,000,000 with 500,000 marked.", "3,000,000 + 500,000."], "“Half a million is 500,000.”",
+           [{"k": "numberline", "from": 0, "to": 1000000, "step": 100000, "marks": [500000]}, PW(3500000, [3000000, 500000])]),
+        _RW(7010005, (7000000, 10000, 5), "seven million, ten thousand, five"),
+    ],
+    "youdo": [
+        _RW(2615307, (2000000, 615000, 307), "two million, six hundred fifteen thousand, three hundred seven"),
+        _RW(4200060, (4000000, 200000, 60), "4, 200, 060", "Write"),
+        _S(["Build 3,704,215 with place value counters.", "Lift out each column and say its value: 3,000,000, 700,000, 4,000, 200, 10, 5."], ["Write each value under the chart. Skip the 0."],
+           "“Each digit is worth its place.”", [PVT(3704215, C7)]),
+        _RW(6013030, (6000000, 13000, 30), "6, 013, 030", "Write"),
+        _S(["Mark 500,000 on a floor number line to 1,500,000.", "Put each number card on the line. Which are to the right?"], ["Number line 0 to 1,500,000. Mark the 4 numbers."], "“Greater is further right.”",
+           [{"k": "numberline", "from": 0, "to": 1500000, "step": 100000, "marks": [50000, 499000, 500000, 550000, 1500000]}]),
+        _RW(9080800, (9000000, 80000, 800), "nine million, eighty thousand, eight hundred"),
+        _RW(1070012, (1000000, 70000, 12), "1, 070, 012", "Write"),
+        _S(["Build 1,505,000 on a grouped chart.", "Cover the millions and the ones parts. Read the thousands part as 1 number: 505.", "Say its label: five hundred five thousand."],
+           ["Part-whole model: 1,000,000 and 505,000.", "Write the words under each part."], "“The 3 digits between the commas are 1 number.”", [PVT(1505000, C7), PW(1505000, [1000000, 505000])]),
+    ],
+    "exit": [
+        _RW(2083012, (2000000, 83000, 12), "2, 083, 012", "Write"),
+        _RW(4505604, (4000000, 505000, 604), "four million, five hundred five thousand, six hundred four"),
+    ],
+}
+for _k, _rows in _SUP.items():
+    assert len(_rows) == len(L[_k]), (_k, len(_rows), len(L[_k]))
+    for _p, _s in zip(L[_k], _rows):
+        _p["guide"] = _p["guide"] + _gd26(support=_s)
+L["warm4_guides"] = [
+    _gd26(intro="In this box we divide 96 by 4.", steps=["80 ÷ 4 = 20.", "16 ÷ 4 = 4.", "20 + 4 = 24."], point="We split 96 into 80 and 16 and share each part into 4.",
+          ell="Frame: “96 divided by 4 is ___.”", tier2="Base-10 shared into 4 groups.", watch="Writing 21 or 92. Response: “Share 9 tens: exchange the 1 ten left.”",
+          tools=[{"k": "barmodel", "mode": "share", "total": 96, "groups": 4, "each": 24}],
+          support=_S(["Make 96 with 9 tens and 6 ones.", "Share into 4 groups: 2 tens each, exchange the last ten for 10 ones.", "Each group: 24."], ["Bar of 96 in 4 parts: 24 each."],
+                     "“Share the tens, then the ones.”", [{"k": "equalgroups", "groups": 4, "each": 24, "total": 96}])),
+    _gd26(intro="In this box we circle the factors of 12.", steps=["Find the pairs: 1 × 12, 2 × 6, 3 × 4.", "Circle 1, 2, 6, 12."], point="A factor makes 12 in equal rows with none left over; 5 and 8 leave some over.",
+          ell="Frame: “___ is a factor of 12 because ___ × ___ = 12.”", tier2="12 counters in rows.", watch="Circling 8. Response: “8 × what = 12?”",
+          tools=[{"k": "array", "rows": 2, "cols": 6}, {"k": "array", "rows": 3, "cols": 4}],
+          support=_S(["Take 12 counters.", "Try rows of 1, 2, 5, 6, 8, 12: keep the ones with none left over."], ["Draw arrays 1 by 12, 2 by 6, 3 by 4."], "“Factors make equal rows.”",
+                     [{"k": "array", "rows": 2, "cols": 6}])),
+    _gd26(intro="In this box we change 2 kg to grams.", steps=["1 kg = 1,000 g.", "2 kg = 2 × 1,000 = 2,000 g."], point="Kilo means 1,000, so each kilogram is 1,000 grams.",
+          ell="Frame: “2 kilograms is ___ grams.”", tier2="A 1 kg bag and a 1 g clip.", watch="Writing 200. Response: “Kilo means 1,000.”", tools=[{"k": "convert", "pair": "kg-g", "rows": [1, 2]}],
+          support=_S(["Hold two 1 kg bags.", "Each is 1,000 g: 2,000 g."], ["Bar: 2 parts of 1,000 g."], "“2 groups of 1,000.”", [{"k": "convert", "pair": "kg-g", "rows": [1, 2]}])),
+    _gd26(intro="In this box we compare 0.45 and 0.5.", steps=["0.5 = 50 hundredths.", "0.45 = 45 hundredths.", "0.5 is greater."], point="Write both as hundredths: 50 is more than 45.",
+          ell="Frame: “0.5 is greater than 0.45.”", tier2="Hundred squares.", watch="Circling 0.45 (more digits). Response: “Shade both. Which is more?”", tools=[{"k": "decimalgrid", "shaded": 45}],
+          support=_S(["Shade 45 squares on one hundred square and 50 on another.", "Compare: 50 is more."], ["Number line 0 to 1: mark 0.45 and 0.5."], "“Compare hundredths, not the number of digits.”",
+                     [{"k": "decimalgrid", "shaded": 50}, {"k": "numberline", "from": 0, "to": 1, "step": 0.05, "marks": [0.45, 0.5]}])),
+]
+for _w, _g in zip(L["warm4"], L["warm4_guides"]):
+    _w["guide"] = _g

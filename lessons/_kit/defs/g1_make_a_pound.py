@@ -94,7 +94,7 @@ L = dict(
              notes="50, 60, 70. 7 and 3 make 10, so 70 and 30 make 100. 30 dh more."),
         dict(prompt="Count on to find how much more makes QR 1.", svg=jline(56, 100, [60], [None, None]), work=fr("56 dh + {B} dh = 100 dh"), a="44 dh",
              notes="56 to 60 is 4. 60 to 100 is 40. 4 and 40 make 44 dh."),
-        dict(prompt="True or false? 50 dh + 25 dh + 25 dh is equal to QR 1. Explain.", svg=C(50, 25, 25),
+        dict(prompt="50 dh + 25 dh + 25 dh is equal to QR 1. Circle True or False. Explain why.", svg=C(50, 25, 25),
              work=TF + fr("I know because ___.") + lines(1), a="True. 50 + 25 + 25 = 100 dh = QR 1.",
              notes="50 and 25 make 75. 75 and 25 make 100. 100 dh is QR 1. True."),
     ],
@@ -109,7 +109,7 @@ L = dict(
         dict(stars=3, prompt="Draw coins to make QR 1. Use 3 coins.", svg=nc(svg._svg(420, 120, '<rect x="4" y="4" width="412" height="112" rx="10" fill="white" stroke="#222" stroke-width="2" stroke-dasharray="8 6"/>')).replace('<svg ', '<svg data-write="1" ', 1),
              a="50 dh, 25 dh, 25 dh"),
         dict(stars=3, prompt="Omar has 57 dh. He wants to buy 2 balls. Each ball costs QR 1. How much more money does he need?",
-             work=True, multistep=True, a="43 dh to make QR 1, then QR 1 more: QR 1 and 43 dh"),
+             work=True, multistep=True, a="2 balls cost 200 dh. 57 + 43 = 100, then 100 more: 143 dh"),
     ],
     exit=[
         dict(wide=True, prompt="How many 10 dh coins make QR 1?", svg=C(10), work=fr("{B} coins"), a="10 coins"),
@@ -157,7 +157,7 @@ NL = lambda a, b, j, step=10: {"k": "numberline", "from": a, "to": b, "step": st
 attach(L, {
     "prereq": [
         N("In this problem we find a bond to 10.", "6 and 4 make 10.", ["Start at 6.", "Count on to 10.", "4."], "Frame: “6 and 4 make 10.”",
-          "Use a ten frame.", "Writing 16. Response: “What makes 10?”", tools=[{"k": "tenframe", "n": 6}]),
+          "Use a ten frame.", "Writing 16. Response: “What makes 10?”", tools=[{"k": "tenframe", "count": 6}]),
         N("In this problem we find a bond to 100.", "6 and 4 make 10, so 60 and 40 make 100.", ["6 + 4 = 10.", "So 60 + 40 = 100.", "40."], "Frame: “60 and 40 make 100.”",
           "Use base 10 tens.", "Writing 4. Response: “We are counting tens.”", tools=[NL(0, 100, [[60, 100, "+40"]])]),
         N("In this problem we count coins.", "Start with the greatest coin: 25, 35, 45.", ["Start at 25.", "Add 10: 35.", "Add 10: 45."], "Frame: “There are 45 dirhams.”",
@@ -198,9 +198,9 @@ attach(L, {
         N("In this problem we use 3 coins.", "Try the big coin first: 50, then 2 coins that make 50.", ["Draw 50 dh.", "50 more: 25 and 25.", "50 + 25 + 25 = 100."],
           "Frame: “50 dh, 25 dh and 25 dh make QR 1.”", "Give play coins to try.", "Drawing 4 coins. Response: “Use 3 coins.”",
           tell="“Start with the biggest coin.”", reveals="Makes QR 1 a new way. Skip if overloaded.", tools=[CO((50, 25, 25))]),
-        N("In this problem Omar needs QR 2.", "Two steps: 57 to 100 is 43 dh (QR 1), then 1 more riyal.", ["57 to 60: 3.", "60 to 100: 40. 43 dh.", "Then QR 1 more.", "QR 1 and 43 dh."],
+        N("In this problem Omar needs QR 2.", "Two steps: 57 to 100 is 43 dh (makes QR 1), then 100 dh more for the second ball: 143 dh.", ["2 balls: 200 dh.", "57 to 60: 3. 60 to 100: 40. 43 dh.", "100 to 200: 100 dh more.", "43 + 100 = 143 dh."],
           "Frame: “He needs ___ to make QR 1. Then ___ more.”", "Draw 2 bars of QR 1.", "Stopping at 43 dh. Response: “He buys 2 balls.”",
-          tell="“Step 1: make QR 1. Step 2: 1 more riyal.”", reveals="Plans 2 steps. Skip if overloaded.", tools=[NL(50, 100, [[57, 60, "+3"], [60, 100, "+40"]], 5)]),
+          tell="“Step 1: make QR 1. Step 2: 1 more riyal.”", reveals="Plans 2 steps. Skip if overloaded.", tools=[NL(50, 200, [[57, 60, "+3"], [60, 100, "+40"], [100, 200, "+100"]], 10)]),
     ],
     "exit": [
         N("In this problem we count 10 dh coins.", "10 coins.", ["Count in 10s to 100."], "Read the question aloud.", "Read aloud; no prompting.",
@@ -211,4 +211,103 @@ attach(L, {
 })
 from defs._yb19 import keep_amounts
 keep_amounts(L)
+
+# ---- 26 Nov: visual / concrete support card on every problem, warm-up teacher wording (def-only)
+def SUP(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def add_support(L, sups):
+    for sec, lst in sups.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, sp in zip(L[sec], lst):
+            kw = dict(getattr(p["guide"], "kw", {}) or {})
+            assert kw, (L["id"], sec)
+            kw["support"] = sp
+            p["guide"] = gd(**kw)
+
+HS = lambda n: {"k": "hundred", "shade": list(range(1, n + 1))}
+
+
+def MORE(have, nxt, unit="dh"):
+    a, b = nxt - have, 100 - nxt
+    return SUP([f"Put {have} dh in play coins on the table.", f"Add 1 dh coins up to {nxt}: {a} dh.", f"Add 10 dh coins up to 100: {b} dh.", f"Count what you added: {a + b} dh."],
+               [f"Shade {have} squares on a 100 square.", f"Count the empty squares to {nxt}: {a}.", f"Count the empty rows of 10 to 100: {b}. Total {a + b}."],
+               f"“Go to the next ten first, then count in tens. {have} and {a + b} make 100 dh, QR 1.”",
+               [NL(have - have % 10, 100, [[have, nxt, f"+{a}"], [nxt, 100, f"+{b}"]], 2 if a < 5 else 5), HS(have)])
+
+
+def COUNT(coins, total):
+    run, part = [], 0
+    for c in coins:
+        part += c; run.append(str(part))
+    return SUP(["Lay the play coins in a row, greatest first.", f"Touch each coin and count on its value: {', '.join(run)}.", f"Total: {total} dh."],
+               ["Draw a number line.", f"Jump the value of each coin: {', '.join(run)}."], "“Count the value of each coin, not how many coins.”", [CO(coins, total=False)])
+
+
+def EQUAL(c, n):
+    return SUP([f"Put {n} play coins of {c} dh on the table.", f"Count in {c}s: {', '.join(str(c * i) for i in range(1, n + 1))}.", f"{n} coins make 100 dh, so QR 1."],
+               [f"Draw a bar of 100 split into {n} equal parts.", f"Write {c} in each part."], f"“{n} coins of {c} dh make 100 dh. 100 dh is equal to QR 1.”",
+               [CO([c] * n), {"k": "barmodel", "mode": "equal", "groups": n, "each": c, "total": 100}])
+
+
+def BOND(a):
+    b = 100 - a
+    return SUP([f"Lay {a // 10} ten rods.", "Add rods until there are 10 rods: 100.", f"Count the rods you added: {b // 10} tens, {b}."],
+               [f"Draw a part-whole model: whole 100, part {a}.", f"{a // 10} and {b // 10} make 10, so {a} and {b} make 100."],
+               f"“{a // 10} and {b // 10} make 10, so {a} and {b} make 100.”", [{"k": "partwhole", "whole": 100, "parts": [a, "?"]}, {"k": "bundles", "tens": a // 10, "ones": 0}])
+
+
+add_support(L, {
+    "prereq": [
+        SUP(["Put 6 counters on a ten frame.", "Fill the empty squares: 4."], ["Draw a ten frame with 6 dots.", "Count the empty boxes: 4."], "“6 and 4 make a full ten frame: 10.”",
+            [{"k": "tenframe", "count": 6}]),
+        BOND(60), COUNT([25, 10, 10], 45),
+    ],
+    "ido": [EQUAL(10, 10), MORE(32, 40)],
+    "wedo": [EQUAL(25, 4), BOND(70), MORE(56, 60),
+             SUP(["Put 50 dh, 25 dh and 25 dh play coins on the table.", "Count on: 50, 75, 100.", "100 dh is QR 1: true."],
+                 ["Draw a bar of 100.", "Split it into 50, 25 and 25.", "The parts fill the bar: true."], "“The coins add to 100 dh, so they are equal to QR 1.”",
+                 [CO([50, 25, 25]), {"k": "barmodel", "mode": "partwhole", "whole": 100, "parts": [50, 25, 25]}])],
+    "youdo": [EQUAL(50, 2), BOND(20), COUNT([25, 25, 25, 10, 10, 5], 100), MORE(45, 50),
+              SUP(["Build each set with play coins.", "Count each set on: a) 85, b) 100, c) 60.", "Only b makes 100 dh."],
+                  ["Draw a bar of 100 for each set.", "Only set b fills its bar."], "“Only 50, 25 and 25 add to 100 dh, so only b is QR 1.”",
+                  [CO([50, 25, 10]), CO([50, 25, 25]), CO([25, 25, 10])]),
+              MORE(64, 70),
+              SUP(["Start with a 50 dh coin.", "Find 2 coins that make 50: 25 and 25.", "Count: 50, 75, 100."],
+                  ["Draw a bar of 100: half is 50.", "Split the other half into 2: 25 and 25."], "“Start with the biggest coin. 50, 25 and 25 make QR 1.”",
+                  [CO([50, 25, 25]), {"k": "barmodel", "mode": "partwhole", "whole": 100, "parts": [50, 25, 25]}]),
+              SUP(["Put 57 dh of play coins out.", "Add coins to make 100 dh (QR 1): 43 dh.", "Add another QR 1 (100 dh) for the 2nd ball.", "Count what you added: 143 dh."],
+                  ["Draw 2 bars of 100 dh, one for each ball.", "Shade 57 in the first bar. Empty part: 43.", "The second bar is all empty: 100. 43 + 100 = 143."],
+                  "“Step 1: make the first QR 1. Step 2: the second ball needs 100 dh more.”",
+                  [{"k": "barmodel", "mode": "partwhole", "whole": 200, "parts": [57, 43, 100]}, NL(50, 200, [[57, 60, "+3"], [60, 100, "+40"], [100, 200, "+100"]], 10)])],
+    "exit": [EQUAL(10, 10), MORE(58, 60)],
+})
+for p, t in zip(L["exit"], [[CO([10] * 10)], [NL(50, 100, [[58, 60, "+2"], [60, 100, "+40"]], 2)]]):
+    kw = dict(p["guide"].kw); kw["tools"] = t; p["guide"] = gd(**kw)
+L["warm4_guides"] = [
+    gd(intro="In this box we add 7 and 3.", steps=["Start at 7.", "Count on 3: 8, 9, 10."], point="7 and 3 is a bond to 10: 7 counters and 3 more fill a ten frame.",
+       ell="Frame: “7 and 3 make 10.”", tier2="7 counters on a ten frame; fill it.", watch="Writing 9. Response: “Count on from 7: 3 more.”",
+       tools=[{"k": "tenframe", "count": 7}],
+       support=SUP(["Put 7 red counters on a ten frame.", "Add 3 yellow counters: the frame is full.", "10."], ["Draw 7 dots in a ten frame.", "Draw 3 more: full, 10."],
+                   "“A full ten frame is 10. 7 and 3 fill it.”", [{"k": "counters", "n": 10, "rows": 5}])),
+    gd(intro="In this box we count in 10s.", steps=["Say 40, 50, 60.", "Then 70, 80."], point="Each step adds 1 ten, so the tens digit goes up by 1 each time.",
+       ell="Frame: “After 60 comes 70, then 80.”", tier2="Lay ten rods and count them.", watch="Writing 61, 62. Response: “We count in 10s.”",
+       tools=[{"k": "numberline", "from": 0, "to": 100, "step": 10, "labels": "all", "jumps": [[40, 50, "+10"], [50, 60, "+10"], [60, 70, "+10"], [70, 80, "+10"]]}],
+       support=SUP(["Lay 4 ten rods: 40.", "Add 1 rod at a time: 50, 60, 70, 80."], ["On a 100 square, go down the 0 column: 40, 50, 60, 70, 80."],
+                   "“One more ten each time.”", [{"k": "hundred", "multiples": 10}])),
+    gd(intro="In this box we count the coins.", steps=["Start with the 10 dh coins: 10, 20.", "Add 5: 25.", "Add 1: 26."],
+       point="We count the value of each coin, greatest first, so 10, 20, 25, 26.", ell="Frame: “There are 26 dirhams.”",
+       tier2="Use play coins; touch each one.", watch="Writing 4 (the coins). Response: “What is each coin worth?”", tools=[CO([10, 10, 5, 1])],
+       support=COUNT([10, 10, 5, 1], 26)),
+    gd(intro="In this box we find a bond to 100.", steps=["3 + 7 = 10.", "So 30 + 70 = 100.", "Write 70."], point="3 tens and 7 tens make 10 tens, and 10 tens is 100.",
+       ell="Frame: “30 and 70 make 100.”", tier2="3 rods and 7 rods make 10 rods.", watch="Writing 7. Response: “We count in tens.”",
+       tools=[{"k": "partwhole", "whole": 100, "parts": [30, "?"], "answer": 70}], support=BOND(30)),
+]
+
 finish(L)
+
+# warm-up notes: render_site reads each warm4 box guide
+for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g

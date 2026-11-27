@@ -248,3 +248,101 @@ for p, g in zip(L["exit"], [
 from defs import _pk_w4 as w
 _E = L["warm4"]
 w.w4(L, [_E[0], _E[1], w.heavy("feather", "brick", "right", when="last term"), w.pattern_next(["apple", "pear", "apple", "pear"], ["pear", "apple", "banana"], "apple", when="last month")])
+
+
+# ---- qw7 (26 Nov additions): intro + pre-loaded tools + Visual / concrete support card on every problem; warm4_guides
+from lessons import _gd as _gd26
+
+
+def _S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _add26(L, cards):
+    """cards: {section: [(intro, tools, support), ...]}; adds an intro and tools at the top (if the note has none) and the card."""
+    for sec, lst in cards.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, (intro, tools, sup) in zip(L[sec], lst):
+            g = str(p.get("guide", ""))
+            head = _gd26(intro=intro if "<h4>Introduce</h4>" not in g else None,
+                         tools=tools if "gtools" not in g.split("gsupport")[0] else None)
+            p["guide"] = head + g + _gd26(support=sup)
+
+_MAP1 = MAPG([("tree", .25, .4), ("pond", .7, .6)], 4, 3)
+_add26(L, {
+    "prereq": [
+        (None, None, _S(["Put a toy tree and a blue plate (the pond) on a tray.", "Put the tree on the left, the pond on the right, like the map.", "Hold the tray next to each model. Which one is the same?"],
+                        ["Point to the tree on the map: left.", "Point to the tree on each model.", "Circle the model with the tree on the left."],
+                        "“Same place on the map, same place on the model.”", [_MAP1])),
+        (None, None, _S(["Put a “house” mat and a “school” mat on the floor.", "Walk from the house to the school.", "Say: “First the house. Next the school.”"],
+                        ["Point to the house: 1 finger, first.", "Point to the school: 2 fingers, next."],
+                        "“We start at home, so the house is first.”", [{"k": "numbertrack", "from": 1, "to": 2, "marker": 1}])),
+    ],
+    "ido": [
+        (None, None, _S(["Lay a paper road on the floor.", "Put a toy house at the start.", "Stand a toy person on the house: “Sara starts here.”"],
+                        ["Point to the start of the road.", "Draw the house there."],
+                        "“Sara starts at home, so the house goes at the start.”", [ROAD([("house", "up"), (None, "down"), (None, "down"), (None, "up")])])),
+        (None, None, _S(["Put 4 photo cards in a line on the paper road: house, trees, park, school.", "Walk a toy person along and touch each one."],
+                        ["Draw each place in order along the road.", "Number them 1, 2, 3, 4."],
+                        "“We draw each place in the order we pass it.”", [ROAD(WAY)])),
+    ],
+    "wedo": [
+        (None, None, _S(["Move a toy person from the house along the road.", "Stop at the first place: the trees.", "Move on and stop: the park."],
+                        ["Walk a finger along the road on the map.", "Hold up 1 finger at the trees, 2 at the park."],
+                        "“After the house, the first place is the trees.”", [ROAD(WAY)])),
+        (None, None, _S(["Stand on the real carpet. Look: what is it next to? The door.", "Put the carpet photo on the map next to the door."],
+                        ["Point to the door on the map.", "Point to the space next to it.", "Put the carpet there."],
+                        "“The map shows our room. The carpet is next to the door, on the map too.”", [{"k": "grid", "cols": 8, "rows": 6}])),
+        (None, None, _S(["Hold the map. Find the X.", "Walk to the real palm tree.", "Look next to it for the treasure."],
+                        ["Point to the X on the map.", "Point to what is next to the X: the palm tree."],
+                        "“The X is next to the palm tree, so the treasure is next to the tree.”", [MAPG([("palm", .18, .35), ("x", .45, .35), ("bush", .78, .35), ("park", .3, .78), ("house", .78, .76)], 6, 4)])),
+        (None, None, _S(["Put photo cards on a paper road: house, trees, park, school.", "Put the shop card next to the park."],
+                        ["Find the park on the map.", "Draw the shop in the dashed box next to it."],
+                        "“The shop is next to the park, so we draw it there.”", [ROAD([("house", "up"), ("palms", "down"), ("park", "down"), ("shop", "up"), ("school", "up")], gap_at=(3,))])),
+    ],
+    "youdo": [
+        (None, None, _S(["Walk a toy car along a paper road from the house to the school."],
+                        ["Trace the road with a finger first.", "Then trace the dots with a pencil."],
+                        "“The road takes us from the house to the school.”", [ROAD([("house", "up"), ("palms", "down"), ("school", "up")])])),
+        (None, None, _S(["Move a counter from the house along the road.", "Stop at the first thing: the trees."],
+                        ["Point to the house.", "Walk a finger to the next picture: the trees. Circle them."],
+                        "“Sara starts at the house. The first thing Sara passes is the trees.”", [ROAD([("house", "up"), ("palms", "down"), ("park", "down"), ("school", "up")])])),
+        (None, None, _S(["Put a park photo card next to the trees on a paper road."],
+                        ["Find the trees.", "Find the dashed box next to them.", "Draw a swing in the box."],
+                        "“The park is next to the trees.”", [ROAD([("house", "up"), ("palms", "down"), ("park", "down"), ("school", "up")], gap_at=(2,))])),
+        (None, None, _S(["Make your way to school with toys: a house block, a school block and one thing you pass.", "Walk a toy person along it."],
+                        ["Draw your house in the first box.", "Draw your school in the last box.", "Say what you pass first."],
+                        "“Your map shows the way you really go, in order.”", [ROAD([("house", "up"), (None, "down"), ("school", "up")])])),
+    ],
+    "exit": [
+        (None, None, _S(["Move a toy person along a paper road: house, shop, trees, school."],
+                        ["Walk a finger along the map.", "Hold up 1 finger at the shop, 2 at the trees."],
+                        "“First the shop, next the trees, last the school.”", [ROAD([("house", "up"), ("shop", "down"), ("palms", "up"), ("school", "down")])])),
+    ],
+})
+
+L["warm4_guides"] = [
+    _gd26(intro="In this box we count the dots and circle the number.", steps=["Touch each dot.", "Say one number for each dot.", "The last number is how many: 6.", "Circle 6."],
+          point="The last number we say tells how many. 6 dots: 2 rows of 3.", ell="Frame: “There are 6 dots.”", tier2="Put a counter on each dot as you count.",
+          watch="Counting a dot twice and circling 7. Response: “Touch each dot once.”", tools=[{"k": "dice", "n": 1, "value": 6}],
+          support=_S(["Put 6 counters on the 6 dots.", "Move each one as you count: 1 to 6.", "Find the card 6."], ["Draw 6 dots.", "Tick each dot as you count."],
+                     "“The last number tells how many: 6.”", [{"k": "dotcards", "n": 6}, {"k": "numcards", "from": 5, "to": 7}])),
+    _gd26(intro="In this box we find the square.", steps=["Look at the 3 shapes.", "Count the sides of each one.", "Circle the shape with 4 sides the same."],
+          point="A square has 4 straight sides, all the same length, and 4 corners.", ell="Frame: “This is a square. It has 4 sides.”", tier2="Trace each shape with a finger.",
+          watch="Circling the triangle. Response: “Count the sides: 3 or 4?”", tools=[{"k": "shapes2d", "shapes": ["circle", "triangle", "square"], "hideNames": True}],
+          support=_S(["Hold a circle, a triangle and a square block.", "Run a finger along each side and count."], ["Draw a square.", "Count its 4 sides."],
+                     "“4 sides, all the same: a square.”", [{"k": "shapes2d", "shapes": ["circle", "triangle", "square"], "show": ["sides"]}])),
+    _gd26(intro="In this box we find the heavier one.", steps=["Look at the balance.", "Find the side that is down.", "Circle the brick."],
+          point="The heavier one pushes its side of the balance down.", ell="Frame: “The brick is heavier.” Push a hand down for “heavier”.",
+          tier2="Hold a feather in one hand and a brick in the other.", watch="Circling the feather, the side that is up. Response: “Heavy goes down.”",
+          tools=[{"k": "scale", "mode": "balance", "left": ["leaf"], "right": ["cube", "cube", "cube"]}],
+          support=_S(["Put a leaf and a brick on a balance.", "Watch which side goes down: the brick."], ["Point to the low side of the balance.", "Circle what is on it."],
+                     "“The heavier side goes down.”", [{"k": "scale", "mode": "balance", "left": ["leaf"], "right": ["cube", "cube", "cube"]}])),
+    _gd26(intro="In this box we find what comes next in the pattern.", steps=["Say the pattern: apple, pear, apple, pear.", "Say what comes next: apple.", "Circle the apple."],
+          point="An AB pattern repeats: apple, pear, again and again. After pear comes apple.", ell="Clap and say: “apple, pear, apple, pear, apple.”", tier2="Point to each fruit as you say it.",
+          watch="Circling the pear or the banana. Response: “What comes after pear? Say it again.”", tools=[{"k": "patternmaker", "pattern": "AB", "repeats": 2, "blanks": 1, "items": "objects"}],
+          support=_S(["Make the pattern with red and green cubes: red, green, red, green.", "Say it. Add the next cube: red."], ["Point to each fruit and say it.", "Say the next one: apple."],
+                     "“Apple, pear, apple, pear ... apple comes next.”", [{"k": "patternmaker", "pattern": "AB", "repeats": 2, "blanks": 1, "items": "colors"}])),
+]

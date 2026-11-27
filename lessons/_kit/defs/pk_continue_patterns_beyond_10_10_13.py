@@ -170,7 +170,7 @@ attach(L,
             watch="Counting the full frame each time. Response: “It is full: 10. It does not change. Count on.”"),
         _gd(intro="In this problem we roll the dice and count on.",
             steps=["Put a counter on 10.", "Roll the dice: 2.", "Count on: 11, 12.", "Say where you land."],
-            tools=[NT(1, 13, marker=10), {"k": "dice"}],
+            tools=[NT(1, 13, marker=10), {"k": "dice", "n": 1, "value": 2}],
             point="Count on the number we roll: each jump is 1 more.", say="“Where do you land? How do you know?”", student="“I land on 12.”",
             ell="Count each jump aloud.", tier2="Roll a 1 or 2 only.",
             watch="Counting the square you are on. Response: “That square is already counted. Jump to the next square first.”"),
@@ -213,3 +213,80 @@ attach(L,
             watch="Saying 12 after 10. Note it; do not correct during the exit ticket."),
     ],
 )
+
+
+# ---- qw7 b13 (26 Nov additions): Visual / concrete support card on every problem (tools pre-loaded); warm4_guides
+from lessons import _gd as _gd26
+
+
+def _S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _add26(L, cards):
+    for sec, lst in cards.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, sup in zip(L[sec], lst):
+            p["guide"] = str(p.get("guide", "")) + _gd26(support=sup)
+
+
+def _after(n, a=9, b=13):
+    """what comes after n (n + 1), counted on along a track and built as 10 and some more."""
+    m = n + 1
+    return _S([f"Build {n} with cubes: a train of 10 and {n - 10} more." if n >= 10 else f"Build a cube train of {n}.", f"Add 1 more cube. Count on from {n}: {m}."],
+              [f"Point to {n} on the number track.", f"Step 1 box on: {m}."],
+              f"“{m} comes after {n}. It is 1 more.” Counting keeps going in the same order.",
+              [NT(a, b, marker=n, hide=[m]), TF(m) if m > 10 else {"k": "tenframe", "count": m}])
+
+
+_add26(L, {
+    "prereq": [_after(9, 1, 10),
+               _S(["Put 10 counters in one ten frame and 2 in the next.", "Say “10” for the full frame. Count on: 11, 12."], ["Point to the full frame: 10.", "Count on the 2 more: 11, 12. Circle 12."],
+                  "“10 and 2 is 12.” A full frame is 10, so we do not count it in ones.", [TF(12), NT(8, 13, marker=10, hide=[12])])],
+    "ido": [_S(["Stand in a circle. Each child says the next number.", "At 10, the next child says 11.", "Check on a floor number track."],
+               ["Point along the number track: 8, 9, 10.", "The next box is 11."], "“11 comes after 10.”", [NT(8, 13, marker=10, hide=[11]), TF(11)]),
+            _S(["Count around the circle from 10: 10, 11, 12.", "The next child says 13 and sits down."],
+               ["Point along the number track: 10, 11, 12.", "The next box is 13."], "“13 comes after 12.”", [NT(10, 13, marker=12, hide=[13]), TF(13)])],
+    "wedo": [_after(12),
+             _S(["Make 10 and 1, 10 and 2, 10 and 3 with counters in ten frames.", "Say each one: 11, 12, 13."],
+                ["Point to the full frame in each row: 10.", "Count the extra counters: 1, 2, 3. 1 more each time."],
+                "“10 and 1 is 11. 10 and 2 is 12. 10 and 3 is 13.” Each number is 1 more.", [TF(11), TF(12), TF(13)]),
+             _S(["Put a counter on 10 on a floor number track.", "Roll the dice: 2. Step on 2 boxes: 11, 12.", "Do not count the box you are on."],
+                ["Draw 2 jumps on the number track from 10.", "Land on 12."], "“I am on 10. I count on 2: 11, 12.”",
+                [NT(1, 13, marker=10, jumps=[[10, 11, ""], [11, 12, ""]]), {"k": "dice", "n": 1, "value": 2}]),
+             _S(["Lay number cards 9 to 13 in a line, without 12.", "Count along: 10, 11, ... the gap!", "Put the 12 card in the gap."],
+                ["Point to each box on the track.", "11, then 12, then 13. Write 12 in the gap."], "“12 comes after 11. Tiny missed 12.”",
+                [NT(9, 13, hide=[12]), {"k": "numcards", "from": 9, "to": 13, "hide": [12]}])],
+    "youdo": [_after(11, 9, 12), _after(12, 10, 13),
+              _S(["Lay number cards 9 to 13 with 11 face down.", "Count along: 9, 10, ... Turn it over: 11."], ["Point to 10 on the track.", "Step 1 box on: 11. Circle 11."],
+                 "“11 comes after 10 and before 12.”", [NT(9, 13, hide=[11]), {"k": "numcards", "from": 9, "to": 13, "hide": [11]}]),
+              _S(["Fill one ten frame with 10 counters.", "Put 3 counters in the next frame.", "Say “10” and count on: 11, 12, 13."],
+                 ["Draw 3 counters in the empty frame.", "10 and 3 is 13."], "“10 and 3 is 13.”", [TF(13), {"k": "bundles", "tens": 1, "ones": 3}])],
+    "exit": [_S(["Walk along a floor number track from 9.", "Say each number as you step: 10, 11, 12, 13."], ["Point to 10 on the track.", "Step on: 11, 12, 13."],
+                "“11 comes after 10. 11, 12, 13.”", [NT(9, 13, marker=10, hide=[11, 13]), TF(13)])],
+})
+
+L["warm4_guides"] = [
+    _gd26(intro="In this box we find the cube.", steps=["Look at the 3 shapes.", "Find the shape with flat square faces.", "Circle the cube."],
+          point="A cube has 6 flat square faces. A sphere is round all over.", ell="Frame: “This is a cube. It has flat faces.”", tier2="Hold a real cube, ball and tin.",
+          watch="Circling the cylinder. Response: “Does it have square faces all around?”", tools=[{"k": "shapes3d", "shapes": ["sphere", "cube", "cylinder"]}],
+          support=_S(["Hold a real cube, ball and tin.", "Feel the flat faces. The cube has squares on every side."], ["Point to a square face on each shape.", "Circle the cube."],
+                     "“A cube has flat square faces.”", [{"k": "shapes3d", "shapes": ["sphere", "cube", "cylinder"], "show": ["faces2d"]}])),
+    _gd26(intro="In this box we find the full glass.", steps=["Look at both glasses.", "Find the glass filled to the top.", "Circle it."],
+          point="Full means filled to the top. Nearly empty has only a little.", ell="Frame: “This glass is full.”", tier2="Pour water into a real glass.",
+          watch="Circling the nearly empty glass. Response: “Is the water at the top?”", tools=[{"k": "jug", "scale": False, "jugs": [0.2, 1]}],
+          support=_S(["Pour a little water into a glass.", "Keep pouring to the top: full."], ["Point to the water line in each glass.", "To the top: full. Circle it."],
+                     "“Full is to the top.”", [{"k": "jug", "scale": False, "jugs": [0.2, 1]}])),
+    _gd26(intro="In this box we find the pattern.", steps=["Look at both strips.", "Say each strip aloud.", "Circle the one that repeats."],
+          point="A pattern repeats in the same order: circle, triangle, circle, triangle.", ell="Frame: “Circle, triangle. It repeats.”", tier2="Build it with real shapes.",
+          watch="Circling the jumbled strip. Response: “Say it aloud. Does it repeat?”", tools=[{"k": "patternmaker", "pattern": "AB", "repeats": 2, "blanks": 0, "items": "shapes"}],
+          support=_S(["Lay out circle, triangle, circle, triangle with real shapes.", "Say it aloud. Point to the part that repeats."], ["Ring each circle, triangle pair.", "The same each time: a pattern."],
+                     "“Circle, triangle, again and again. It is a pattern.”", [{"k": "patternmaker", "pattern": "AB", "repeats": 2, "blanks": 0, "items": "shapes"}])),
+    _gd26(intro="In this box we find the double.", steps=["Look at each ladybug.", "Count the spots on each wing.", "Circle 3 and 3."],
+          point="A double has the same number on both sides: 3 and 3.", ell="Frame: “3 and 3 is a double.”", tier2="Put counters on each wing.",
+          watch="Circling 3 and 2. Response: “Are both wings the same?”", tools=[{"k": "dice", "n": 2, "values": [3, 3], "doubles": True}],
+          support=_S(["Put 3 counters on each wing of a paper ladybug.", "Match them one to one: none left over."], ["Draw a line from each spot to a spot on the other wing.", "All match: a double."],
+                     "“Same on both wings: a double.”", [{"k": "dotcards", "n": 6, "layout": "domino", "parts": [3, 3]}, {"k": "dice", "n": 2, "values": [3, 3], "doubles": True}])),
+]

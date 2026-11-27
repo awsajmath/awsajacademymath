@@ -26,8 +26,8 @@ L = dict(
     warm4=[
         dict(q=big("9 × 6 ="), a="54", slide="9 × 6 = ___", strand="Multiply", when="fluency", calc=True),
         dict(q=big("34 × 10 ="), a="340", slide="34 × 10 = ___", strand="Multiply", when="last week", calc=True),
-        dict(q=f'Count the money.<div class="vis">{money_svg([5, 5], [50], grade="Grade 3")}</div>{big(f"QR {BOX}")}', a="QR 10.50",
-             slide="Count the money: QR 5, QR 5 and 0.50.", strand="Money", when="last month"),
+        dict(q=f'Count the money.<div class="vis">{money_svg([5, 5], [50], grade="Grade 2")}</div>{big(f"QR {BOX} and {BOX} dh")}', a="QR 10 and 50 dh",
+             slide="Count the money: QR 5, QR 5 and 50 dh.", strand="Money", when="last month"),
         dict(q=f'Write the time.<div class="vis">{clock(2, 50, r=70)}</div>{big(f"{BOX} : {BOX}")}', a="2:50",
              slide="What time does the clock show?", strand="Time", when="last term"),
     ],
@@ -49,26 +49,26 @@ L = dict(
              work=choices(["100 + 7", "100 × 7", "7 + 100", "7 × 100"]), a="100 × 7 and 7 × 100 (700 crayons)"),
     ],
     wedo=[
-        dict(prompt="Complete. What do you notice?", svg="", work=big(f"5 × 1 = {BOX}") + big(f"5 × 10 = {BOX}") + big(f"5 × 100 = {BOX}"), a="5, 50, 500"),
+        dict(prompt="Complete. What do you notice?", svg="", work=big(f"5 × 1 = {BOX}") + big(f"5 × 10 = {BOX}") + big(f"5 × 100 = {BOX}"), a="5, 50, 500", calc=False),
         dict(prompt="Draw the counters after × 100. Complete.", svg=pvx(29, 100, cols=C4, after=False), work=big(f"29 × 100 = {BOX}"), a="2,900", calc=False),
         dict(prompt="Sara has 6 notes. How much money does she have?", svg=notes_svg([100] * 6, w=96, h=54), work=big(f"QR {BOX}"), a="QR 600"),
         dict(prompt="Compare. Write the sign in the circle.", svg="", work=CMP("45 × 100", "45 × 10"), a="45 × 100 > 45 × 10 (4,500 > 450)"),
     ],
     youdo=[
-        dict(stars=1, prompt="Complete.", svg="", work=big(f"2 × 100 = {BOX}") + big(f"100 × 8 = {BOX}"), a="200, 800"),
+        dict(stars=1, prompt="Complete.", svg="", work=big(f"2 × 100 = {BOX}") + big(f"100 × 8 = {BOX}"), a="200, 800", calc=False),
         dict(stars=1, prompt="Use the place value chart. Work out 32 × 100.", svg=pvx(32, 100, cols=C4), work=big(f"32 × 100 = {BOX}"), a="3,200", calc=False),
         dict(stars=1, multistep=False, prompt="A shop has 8 boxes. Each box has 100 pencils. How many pencils?", svg="", work=big(f"{BOX} pencils"), a="800 pencils"),
         dict(stars=2, prompt="Write the missing numbers.", svg="", work=big(f"{BOX} × 100 = 6,500") + big(f"100 × {BOX} = 3,000"), a="65, 30"),
         dict(stars=2, prompt="Compare. Write the sign in the circle.", svg="", work=CMP("36 × 100", "100 × 36") + CMP("30 × 10", "3 × 100"), a="= and ="),
-        dict(stars=2, prompt="Complete.", svg="", work=big(f"9 × 100 = {BOX}") + big(f"12 × 100 = {BOX}"), a="900, 1,200"),
+        dict(stars=2, prompt="Complete.", svg="", work=big(f"9 × 100 = {BOX}") + big(f"12 × 100 = {BOX}"), a="900, 1,200", calc=False),
         dict(stars=3, prompt="Kim thinks of an even 2-digit number. She multiplies it by 100. The answer is between 3,450 and 3,750. Circle her number.",
              svg="", work=choices(["34", "35", "36", "38"]), a="36 (36 × 100 = 3,600)"),
         dict(stars=3, multistep=True, work="", prompt="Eva has 17 hundreds. Ron has 15 hundreds and 8 tens. Who has the bigger number? How much bigger?",
              svg="", a="Eva: 1,700. Ron: 1,580. Eva by 120."),
     ],
     exit=[
-        dict(prompt="Work out 32 × 100.", svg="", work=big(f"32 × 100 = {BOX}"), a="3,200", calc=True),
-        dict(prompt="Compare. Write the sign in the circle.", svg="", work=CMP("45 × 100", "45 × 10"), a=">"),
+        dict(prompt="Work out 27 × 100.", svg="", work=big(f"27 × 100 = {BOX}"), a="2,700", calc=False),
+        dict(prompt="Compare. Write the sign in the circle.", svg="", work=CMP("60 × 100", "600 × 10"), a="= (6,000 = 6,000)"),
     ],
 )
 
@@ -92,13 +92,13 @@ L["guide"] = {
 <h4>If stuck</h4><p>× 10 first on the chart, then × 10 again.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Place value charts and counters on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: × 100 on the chart and 1-digit × 100. Leave the ★★★ problems until this is secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>32 × 100 = 3,200. Shows: × 100 by place value.</li><li>45 × 100 &gt; 45 × 10. Shows: knows × 100 is 10 times × 10.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>27 × 100 = 2,700. Shows: × 100 by place value.</li><li>60 × 100 = 600 × 10 (both 6,000). Shows: works out both sides, not “× 100 is always bigger”.</li></ul>
 <h4>Show call</h4><p>Tiny says, “23 × 100 = 230.” “What did Tiny do?” (× 10, 1 column. × 100 moves 2 columns: 2,300.)</p>""",
     "Sheet": sheet_guide("“___ ones become ___ hundreds.” “___ × 100 = ___.” “× 100 is × 10, then × 10 again.”",
                          "Place value charts (Th H T O) and counters, base ten flats, plain QR 100 notes."),
 }
 L["warm_guide"] = warm_guide(["multiply facts", "× 10", "money in QR", "time to 5 minutes"],
-                             "Read the boxes aloud. Have a multiplication chart, a place value chart, plain QR notes and coins, a real clock.")
+                             "Read the boxes aloud. Have a multiplication chart, a place value chart, plain QR notes and 50 dh coins, a real clock.")
 L["learn_guide"] = _gd(intro="In this lesson we will multiply by 100. Each digit moves 2 places to the left.",
     point="100 is 10 × 10, so × 100 makes every one a hundred and every ten a thousand: each digit moves 2 places to the left.",
     ell="Pre-teach 3 words. Point to the columns: “ones, tens, hundreds, thousands”. Chorus: “Each 1 becomes a 100.”",
@@ -106,7 +106,7 @@ L["learn_guide"] = _gd(intro="In this lesson we will multiply by 100. Each digit
     tier2="Build 14 with counters. Do × 10 (swap each counter), then × 10 again. Read 1,400.",
     watch="Students who say “add two zeros”. Response: “Show me on the chart. How many places does each digit move?”")
 
-finish(L, {
+_NOTES = {
     "prereq": [
         dict(intro="In this problem we count hundreds.", point="4 hundreds are 400.", ell="Frame: “4 hundreds is ___.”",
              tier2="Count the flats in 100s.", watch="Writing 4 or 40. Response: “Each flat is 100.”", tools=[{"k": "pv100"}],
@@ -180,17 +180,109 @@ finish(L, {
              steps=["1. Try each: 34 × 100 = 3,400.", "2. 35 is odd.", "3. 36 × 100 = 3,600: between. Circle 36."],
              tell="“Even numbers end in 0, 2, 4, 6, 8.”", ell="Pre-teach “between” and “even”.",
              tier2="Write each × 100 answer under the card.", watch="Circling 38 (3,800). Response: “Is 3,800 less than 3,750?”",
-             reveals="Uses × 100 and reasons with a range."),
+             reveals="Uses × 100 and reasons with a range.", tools=PV(3600) + [{"k": "numberline", "from": 3400, "to": 3800, "step": 50, "marks": [3450, 3750], "labels": [3400, 3600, 3800]}]),
         dict(intro="Solve the two-step problem.", point="Eva: 1,700. Ron: 1,500 + 80 = 1,580. 1,700 − 1,580 = 120.",
              steps=["1. Eva: 17 × 100 = 1,700.", "2. Ron: 1,500 + 80 = 1,580.", "3. Compare: Eva is bigger.", "4. 1,700 − 1,580 = 120."],
              tell="“Make each number first.”", ell="Frame: “___ has the bigger number by ___.”",
              tier2="Build both numbers with place value counters.", watch="Comparing 17 and 15 only. Response: “Ron also has 8 tens.”",
-             reveals="Solves a two-step problem with hundreds."),
+             reveals="Solves a two-step problem with hundreds.", tools=PV(1700) + PV(1580) + [{"k": "barmodel", "mode": "compare", "bars": [{"label": "Eva", "value": 1700}, {"label": "Ron", "value": 1580}], "diff": "?", "answer": 120}]),
     ],
     "exit": [
-        dict(intro="Multiply by 100.", point="32 × 100 = 3,200.", ell="Read the task aloud once.", tier2="Place value chart allowed.",
-             watch="Writing 320. Note it for tomorrow.", reveals="× 100 by place value.", calc=True),
-        dict(intro="Compare.", point="4,500 > 450.", ell="Read the task aloud once.", tier2="No prompting.",
-             watch="Writing &lt;. Note it for tomorrow.", reveals="Knows × 100 is 10 times × 10."),
+        dict(intro="In this problem we multiply by 100.", point="× 100: every digit moves 2 places to the left. 2 tens become 2 thousands, 7 ones become 7 hundreds: 2,700.",
+             steps=["Build 27: 2 tens, 7 ones.", "Move every digit 2 places left.", "Write 2,700."], ell="Read the task aloud once.", tier2="Place value chart allowed.",
+             watch="Writing 270. Note it for tomorrow.", reveals="× 100 by place value.", tools=PV(27)),
+        dict(intro="In this problem we compare.", point="Work out both sides: 60 × 100 = 6,000 and 600 × 10 = 6,000. They are equal.",
+             steps=["60 × 100 = 6,000.", "600 × 10 = 6,000.", "Write =."], ell="Read the task aloud once.", tier2="No prompting.",
+             watch="Writing &gt; (thinks × 100 always wins). Note it for tomorrow.", reveals="Works out both sides before comparing.", tools=PV(6000)),
     ],
-})
+}
+
+# Visual / concrete support card for every problem (27 Nov), in the order of the lists above.
+S = lambda concrete, visual, say, ideas, tools: dict(concrete=concrete, visual=visual, say=say, ideas=ideas, tools=tools)
+
+
+def _X(n, ideas):
+    """support for n × 100 on the place value chart."""
+    t, o = divmod(n, 10)
+    con = [f"Build {n} with counters on a Th H T O mat: {t} in the tens, {o} in the ones." if t else f"Build {n}: {o} counters in the ones.",
+           "× 10: slide every counter 1 column left.", "× 10 again: slide every counter 1 more column left.", f"Read the number: {n * 100:,}."]
+    vis_ = ["Draw a Th H T O chart.", f"Write {n} in it.", "Draw arrows 2 columns to the left.", "Write 0 in the tens and ones."]
+    return S(con, vis_, "“× 100 is × 10, then × 10 again. Every digit moves 2 places to the left.”", ideas, PV(n))
+
+
+_SUP = {
+    "prereq": [
+        S(["Count 4 hundred flats: 100, 200, 300, 400."], ["Draw 4 squares. Write 100 in each.", "Count in 100s."], "“Each flat is 100.”", "Count in 100s on fingers.", [{"k": "pv100"}]),
+        S(["Lay out 10 ten rods.", "Count in 10s to 100."], ["Draw 10 rods.", "Count in 10s."], "“10 groups of 10 is 100.”", "Put the 10 rods on a hundred flat.", MC(10)),
+        S(["Build 1,350 on a place value chart with counters.", "Point to the 3: it is in the hundreds."], ["Write 1,350 in a Th H T O chart.", "Read the column of the 3."],
+          "“The place tells the value: 3 hundreds is 300.”", "Cover the other digits.", PV(1350)),
+    ],
+    "ido": [
+        S(["Count 4 flats in 100s: 400."], ["Draw 4 squares of 100.", "Count in 100s."], "“4 groups of 100 is 4 hundreds.”", "Say “4 hundreds” then write 400.", [{"k": "pv100"}]),
+        _X(14, "Do × 10 first (140), then × 10 again (1,400)."),
+        S(["Put out 7 bags of 100 (or 7 flats).", "Count in 100s: 700."], ["Draw 7 bars. Write 100 on each.", "Write 7 × 100 and 100 × 7."],
+          "“7 groups of 100: multiply. Both orders give 700.”", "Ask: “Is 100 + 7 seven groups?”", [{"k": "equalgroups", "groups": 7, "each": 100, "total": 700}]),
+    ],
+    "wedo": [
+        S(["Put 1 counter in the ones: 5 × 1 = 5.", "Slide it to the tens: 50.", "Slide it to the hundreds: 500."], ["Write 5, 50, 500 under each other.", "Ring the 5 each time."],
+          "“Each × 10 moves the digit 1 place left.”", "Say: “5 ones, 5 tens, 5 hundreds.”", PV(5)),
+        _X(29, "Move the 2 tens first, then the 9 ones."),
+        S(["Count 6 play QR 100 notes in 100s: 600."], ["Draw 6 notes. Write 100 on each.", "Count in 100s."], "“6 notes of QR 100 is 6 × 100.”", "Count in 1s, then say “hundred” after each.",
+          [{"k": "coins", "bills": [100, 100, 100, 100, 100, 100]}]),
+        S(["Build 45 on the chart.", "× 10: slide 1 column (450).", "× 100: slide 2 columns (4,500)."], ["Write 450 and 4,500.", "Compare the thousands."],
+          "“× 100 is 10 times bigger than × 10.”", "Work out each side first.", PV(45)),
+    ],
+    "youdo": [
+        S(["Count 2 flats: 200. Count 8 flats: 800."], ["Draw the flats.", "Count in 100s."], "“A digit × 100 is that many hundreds.”", "100 × 8 is the same as 8 × 100.", [{"k": "pv100"}]),
+        _X(32, "Read the bottom chart: every counter moved 2 columns."),
+        S(["Put out 8 boxes of 100 (flats).", "Count in 100s: 800."], ["Draw 8 bars of 100.", "Count in 100s."], "“Equal groups: multiply. 8 × 100.”", "Act it out with 8 cups.",
+          [{"k": "equalgroups", "groups": 8, "each": 100, "total": 800}]),
+        S(["Build 6,500 on the chart.", "Slide every counter 2 columns right: 65.", "Do 3,000 the same: 30."], ["Write 6,500 in a chart.", "Draw arrows 2 columns right."],
+          "“Go back 2 places to undo × 100.”", "Check: 65 × 100 = 6,500?", PV(6500)),
+        S(["Build 36 × 100 and 100 × 36 on 2 charts: both 3,600.", "Build 30 × 10 and 3 × 100: both 300."], ["Write the answer under each side.", "Compare the answers."],
+          "“Work out both sides, then compare.”", "Do one row at a time.", PV(3600)),
+        S(["Count 9 flats: 900.", "Count 12 flats: 10 flats make 1,000, and 2 more: 1,200."], ["Write 9 × 100 and 12 × 100 on a chart.", "Move the digits 2 places."],
+          "“12 hundreds is 1 thousand and 2 hundreds.”", "Swap 10 flats for 1 thousand block.", PV(12)),
+        S(["Write each card × 100 under it: 3,400, 3,500, 3,600, 3,800.", "Find the one between 3,450 and 3,750.", "Check it is even."],
+          ["Draw a number line 3,400 to 3,800.", "Mark 3,450 and 3,750.", "Mark each answer."], "“Between means bigger than the first and smaller than the last.”",
+          "Cross out 35 first: it is odd.", PV(3600)),
+        S(["Build Eva's 17 hundreds: 1,700.", "Build Ron's 15 hundreds and 8 tens: 1,580.", "Count on from 1,580 to 1,700: 120."],
+          ["Draw 2 bars: Eva 1,700 and Ron 1,580.", "Find the difference: count on 20, then 100."], "“Make each number first, then compare.”", "Compare the hundreds first.",
+          [{"k": "barmodel", "mode": "compare", "bars": [{"label": "Eva", "value": 1700}, {"label": "Ron", "value": 1580}], "diff": "?", "answer": 120}]),
+    ],
+    "exit": [
+        dict(_X(27, "Exit ticket: support only after the student tries alone.")),
+        S(["Build 60 × 100 on a chart: 6,000.", "Build 600 × 10 on a chart: 6,000."], ["Write each answer under its side.", "Same: write =."],
+          "“Work out both sides, then compare.”", "Exit ticket: support only after the student tries alone.", PV(6000)),
+    ],
+}
+for _sec, _ss in _SUP.items():
+    assert len(_ss) == len(_NOTES[_sec]), _sec
+    for _n, _s in zip(_NOTES[_sec], _ss):
+        _n["support"] = _s
+finish(L, _NOTES)
+
+# Warm-up teacher wording, tools and support for each of the 4 boxes (27 Nov).
+L["warm4_guides"] = [
+    _gd(intro="In this box we multiply.", steps=["Read 9 × 6.", "Think 10 × 6 = 60.", "Take away 1 group of 6: 54.", "Write 54."],
+        point="9 × 6 is 9 groups of 6: 10 groups take away 1 group.", ell="Frame: “9 × 6 = ___.”", tier2="Give a multiplication chart, 6s column.",
+        watch="Writing 15 (9 + 6). Response: “9 groups of 6, not 9 + 6.”", tools=[{"k": "multchart", "hit": [9, 6]}, {"k": "array", "rows": 9, "cols": 6, "showTotal": True}],
+        support=S(["Make 10 rows of 6 counters: 60.", "Take away 1 row: 54."], ["Draw an array: 9 rows of 6.", "Count in 6s."], "“9 is 1 less than 10.”",
+                  "Count in 6s on the multiplication chart.", [{"k": "array", "rows": 9, "cols": 6, "showTotal": True}])),
+    _gd(intro="In this box we multiply by 10.", steps=["Read 34 × 10.", "Build 34 on a chart.", "Move every digit 1 place left.", "Write 340."],
+        point="× 10: every digit moves 1 place to the left. 0 holds the ones place.", ell="Frame: “34 × 10 = ___.”", tier2="Give a place value chart.",
+        watch="Writing 3,400 (2 places). Response: “× 10 is 1 place.”", tools=PV(34),
+        support=S(["Build 34 with counters.", "Slide each counter 1 column left: 340."], ["Write 34 in a chart.", "Draw arrows 1 column left."], "“× 10 makes each digit 10 times bigger.”",
+                  "Do 4 × 10 first.", PV(34))),
+    _gd(intro="In this box we count money.", steps=["Count the notes: QR 5 + QR 5 = QR 10.", "Count the coin: 50 dh.", "Write QR 10 and 50 dh."],
+        point="Count the notes (riyals) first, then the coins (dirhams).", ell="Frame: “There is QR ___ and ___ dh.”", tier2="Give play notes and coins.",
+        watch="Writing QR 60 (adds 50 to the riyals). Response: “50 dh is a coin, not QR 50.”", tools=[{"k": "coins", "bills": [5, 5], "coins": [50], "grade": "Grade 2"}],
+        support=S(["Put out 2 play QR 5 notes and a 50 dh coin.", "Count the notes: QR 10.", "Then the coin: 50 dh."], ["Draw the 2 notes and the coin.", "Write QR 10 and 50 dh."],
+                  "“Riyals first, then dirhams. 100 dh is QR 1.”", "Count the notes only first.", [{"k": "coins", "bills": [5, 5], "coins": [50], "grade": "Grade 2"}])),
+    _gd(intro="In this box we read the time.", steps=["The hour hand is past 2.", "Count the minutes in 5s: 50.", "Write 2:50."],
+        point="The short hand shows the hour. The long hand shows the minutes: count in 5s.", ell="Frame: “It is ___ : ___.”", tier2="Give a clock with movable hands.",
+        watch="Writing 3:50 (the hour hand is near 3). Response: “The hand has not reached 3 yet.”", tools=[{"k": "clock", "time": "2:50"}],
+        support=S(["Set a clock to 2:50.", "Move the long hand from 12 in 5s to 10: 50 minutes."], ["Draw a clock.", "Write 5, 10 ... 50 by the numbers."],
+                  "“Count the minutes in 5s.”", "Ask: “Has the hour hand reached 3?”", [{"k": "clock", "time": "2:50"}])),
+]
+for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g

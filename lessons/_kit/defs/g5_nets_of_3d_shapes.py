@@ -5,6 +5,7 @@ each face. Count the faces, name their shapes, then fold the net in your head: n
 gaps. A cube has 6 square faces, but not every 6 squares fold into a cube. Pictures are our own: nets drawn big on a
 square grid (and some that are NOT nets), 3D solids. Test formats practised: multiple choice, "circle all that apply",
 True / False with "Explain". Year build yb71."""
+from lessons import lines
 from defs._yb71 import (N, attach, finish_warm, guide, gd, fr, frs, TF, wq, Wm, calc, mc, choices, net, nets_row,
                         solids_row, shape3d, raw_row)
 
@@ -13,8 +14,8 @@ NET = lambda k, c=70: net(k, cell=c)
 
 WARM4 = [
     calc("48 ÷ 6 =", "8", "Division facts", "fluency"),
-    Wm(wq("Find 25% of 80.") + fr("25% of 80 = {B}"), "20", "Find 25% of 80.", "Percentages", "last week"),
-    Wm(wq("a = 4. Find the value of 3a + 2.") + fr("3a + 2 = {B}"), "14", "a = 4. Find the value of 3a + 2.", "Algebra", "last month"),
+    Wm(wq("Find 1/4 of 80.") + fr("{B}"), "20", "Find 1/4 of 80.", "Fractions of amounts", "last year"),
+    calc("7, 11, 15, 19,", "23", "Patterns: add 4", "last year"),
     Wm(wq("Find the mean of 4, 6 and 8.") + fr("The mean is {B}."), "6", "Find the mean of 4, 6 and 8.", "Statistics", "last term"),
 ]
 
@@ -71,7 +72,7 @@ L = dict(
         dict(stars=2, wide=True, prompt="The faces are 1 square and 4 triangles. Circle the 3D shape.",
              svg=solids_row(["cube", "pyramid", "prism"], size=120, names=["A", "B", "C"]), work=choices(["A", "B", "C"]), a="B (square-based pyramid)"),
         dict(stars=3, wide=True, prompt="Tiny says: “This net will make a square-based pyramid.” Circle True or False. Explain.", svg=NET("not_pyramid", 70),
-             work=TF, a="False. It has only 3 triangles. A square-based pyramid needs 4 triangles."),
+             work=TF + lines(1), a="False. It has only 3 triangles. A square-based pyramid needs 4 triangles."),
         dict(stars=3, prompt="Draw a net of a cube. Use 6 squares. Make it different from a cross.", multistep=True,
              a="any cube net, for example 4 squares in a row with 1 above the first and 1 below the last"),
     ],
@@ -90,7 +91,7 @@ L["guide"] = guide(
     dnm="The right number of faces is not enough: the faces must be arranged so they fold with no overlap and no gap. Count first, then fold in your head.",
     model="Real cut-out nets folded in front of the class, then nets drawn on a square grid beside the 3D shape they make.",
     avoid="Naming a shape from 1 face only. Saying any 6 squares make a cube.",
-    strands=["division facts (fluency)", "percentages (last week)", "algebra (last month)", "statistics (last term)"],
+    strands=["division facts (fluency)", "fractions of amounts (last year)", "patterns (last year)", "statistics (last term)"],
     checks=["A cube has 6 faces.", "Point to the triangular prism.", "The faces of a cube are squares."],
     gate="if students cannot name the faces of a cube, prism and pyramid, stop: hold up real solids and trace each face with a finger, naming its shape.",
     vocab=[("net", "a flat shape that folds to make a 3D shape"), ("face", "a flat surface of a 3D shape"), ("prism", "a 3D shape with the same face at each end")],
@@ -110,7 +111,7 @@ L["guide"] = guide(
     stems="“The net of a ___ has ___ and ___.” “I know this net makes a ___ because ___.”",
     support="Real 3D shapes, cut-out nets to fold, squared paper, scissors.",
 )
-finish_warm(L, WARM4, "Give a multiplication chart for box 1, a hundred square (100%) for box 2, letter cubes for box 3 and counters for box 4.")
+finish_warm(L, WARM4, "Give a multiplication chart for box 1, a bar of 4 parts for box 2, a number line for box 3 and counters for box 4.")
 L["learn_guide"] = gd(intro="In this part we learn 3 words: net, face and prism.",
                       point="A cube has 6 square faces, so its net has 6 squares. When the net folds, each square becomes 1 face of the cube.",
                       ell="Fold a real net while saying “face” for each square. Students echo: “The net of a cube has 6 squares.”",
@@ -190,3 +191,76 @@ attach(L, {
           "Read aloud.", "Circling cube. Note it.", reveals="Matches a net to a solid by its faces."),
     ],
 })
+
+
+# ---- 26 Nov additions: support card on every problem, warm-up guides, tools pre-loaded with each problem's numbers ----
+from lessons import _gd as _gdl
+
+
+def SC(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _support(L, cards, warm):
+    for sec, lst in cards.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, s in zip(L[sec], lst):
+            g = p.get("guide", "")
+            kw = getattr(g, "kw", None)
+            if kw is not None:
+                kw = dict(kw, support=s); kw.setdefault("tools", s["tools"])
+                g2 = type(g)(_gdl(**kw)); g2.kw = kw; p["guide"] = g2
+            else:
+                p["guide"] = ("" if "gtools" in g else _gdl(tools=s["tools"])) + g + _gdl(support=s)
+    assert len(warm) == 4
+    L["warm4_guides"] = [_gdl(**w) for w in warm]
+    for w, g in zip(L["warm4"], L["warm4_guides"]): w["guide"] = g
+
+FACES = {"cube": "6 squares", "cuboid": "2 squares and 4 rectangles", "triangular prism": "2 triangles and 3 rectangles",
+         "square pyramid": "1 square and 4 triangles", "triangular pyramid": "4 triangles"}
+def _net(shape, extra=""):
+    nm = shape.replace("square pyramid", "square-based pyramid").replace("triangular pyramid", "triangular-based pyramid")
+    return SC([f"Hold a real {nm}. Touch and count each face: {FACES[shape]}.", f"Cut out the net (squared paper). Fold it up around the {nm}." + (" " + extra if extra else ""),
+               "Check: every face is covered once, no overlap, no gap."],
+              [f"Draw the net. Color matching faces the same color ({FACES[shape]}).", "Mark with an arrow which way each face folds."],
+              f"“Each shape in the net becomes one face of the {nm}.”", [S3(shape), {"k": "shapes3d", "shape": shape, "show": ["faces2d"]}])
+CUBE_TEST = SC(["Cut out each 6-square net from squared paper.", "Fold it: does it close into a cube with no overlap?", "Keep the ones that work."],
+               ["Shade the square that will be the base.", "Number the other faces and mark where each lands: top, front, back, left, right.", "Two faces on the same place: not a net."],
+               "“6 squares is not enough. They must fold with no overlap and no gap.”", [S3("cube"), {"k": "grid", "cols": 8, "rows": 6}])
+_support(L, {
+    "prereq": [_net("cube", "Count: top, bottom and 4 sides."), _net("triangular prism"), _net("cube", "Trace one face: 4 equal sides, a square.")],
+    "ido": [CUBE_TEST, _net("triangular prism"),
+            SC(["Cut out the 5-square net. Fold it.", "It makes an open box: the top is missing."], ["Count the squares: 5. A cube needs 6."], "“A cube has 6 faces, so its net has 6 squares.”", [S3("cube")])],
+    "wedo": [_net("square pyramid"), _net("cuboid"), CUBE_TEST, _net("cuboid")],
+    "youdo": [_net("cube", "Number each square 1 to 6 as you count."), _net("triangular pyramid"), _net("cuboid"), CUBE_TEST, _net("triangular prism"),
+              _net("square pyramid"),
+              SC(["Hold a square-based pyramid: 1 square and 4 triangles.", "Cut out the net on the sheet and fold it: one side stays open."], ["Count the triangles in the net: 3.", "A square-based pyramid needs 4."],
+                 "“Count each kind of face. All must be there.”", [S3("square pyramid")]),
+              SC(["Make a cube net with 6 square tiles (or cut squared paper).", "Try 4 in a row with 1 above the first and 1 below the last. Fold it to check."],
+                 ["Draw it on squared paper. Number the faces.", "Check no two faces land in the same place."], "“There are 11 different nets of a cube. Find one that is not a cross.”",
+                 [S3("cube"), {"k": "grid", "cols": 8, "rows": 6}])],
+    "exit": [_net("cube"), _net("cuboid")],
+}, [
+    dict(intro="In this box we use a division fact.", point="48 ÷ 6 asks how many 6s make 48: 8 × 6 = 48, so 8.", steps=["Think: 6 × ___ = 48.", "6 × 8 = 48: 8."],
+         ell="Frame: “48 divided by 6 is ___.”", tier2="Multiplication chart: find 48 in the 6 column.", watch="Writing 7 or 9. Response: “Count in 6s to 48.”",
+         tools=[{"k": "multchart", "col": 6}],
+         support=SC(["Take 48 counters. Make groups of 6.", "Count the groups: 8."], ["Array of 8 rows of 6."], "“Division undoes multiplication.”",
+                    [{"k": "array", "rows": 8, "cols": 6, "showTotal": True}])),
+    dict(intro="In this box we find a quarter of 80.", point="A quarter is 1 of 4 equal parts: 80 ÷ 4 = 20.", steps=["Split 80 into 4 equal parts.", "1 part is 20."],
+         ell="Frame: “A quarter of 80 is ___.”", tier2="8 ten rods in 4 cups.", watch="Writing 320 or 76. Response: “4 equal parts: share.”",
+         tools=[{"k": "barmodel", "mode": "share", "total": 80, "groups": 4, "each": "?"}],
+         support=SC(["Share 8 ten rods into 4 cups: 2 tens each.", "2 tens = 20."], ["Bar of 80 in 4 equal parts: 20 each."], "“A quarter means 4 equal parts.”",
+                    [{"k": "barmodel", "mode": "share", "total": 80, "groups": 4, "each": "?"}])),
+    dict(intro="In this box we continue a pattern.", point="The rule is add 4: 19 + 4 = 23.", steps=["Check the rule: 7 + 4 = 11.", "19 + 4 = 23."],
+         ell="Frame: “The next number is ___.”", tier2="Number line: jumps of 4.", watch="Writing 22 (+3). Response: “What do we add each time?”",
+         tools=[{"k": "numberline", "from": 0, "to": 25, "step": 1, "labels": "all", "jumps": [[7, 11, "+4"], [11, 15, "+4"], [15, 19, "+4"], [19, 23, "+4"]]}],
+         support=SC(["Build towers of 7, 11, 15, 19 cubes.", "Each tower has 4 more: the next has 23."], ["Number line from 7 with jumps of 4."], "“A rule does the same thing every time.”",
+                    [{"k": "numberline", "from": 0, "to": 25, "step": 1, "labels": "all", "jumps": [[7, 11, "+4"], [11, 15, "+4"], [15, 19, "+4"], [19, 23, "+4"]]}])),
+    dict(intro="In this box we find the mean.", point="The mean shares the total equally: 4 + 6 + 8 = 18, 18 ÷ 3 = 6.", steps=["Add: 18.", "Divide by 3: 6."],
+         ell="Frame: “The mean is ___.”", tier2="Cube towers of 4, 6 and 8: level them.", watch="Dividing by 2. Response: “How many numbers?”",
+         tools=[{"k": "barchart", "cats": ["A", "B", "C"], "vals": [4, 6, 8]}],
+         support=SC(["Build towers of 4, 6 and 8 cubes.", "Move 2 cubes from the 8 to the 4: all are 6."], ["Bar graph of 4, 6, 8 with a line at 6."], "“The mean makes all the towers the same.”",
+                    [{"k": "barchart", "cats": ["A", "B", "C"], "vals": [4, 6, 8]}])),
+])

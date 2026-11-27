@@ -210,3 +210,88 @@ attach(L,
             watch="Saying no (a diamond). Note it; do not correct during the exit ticket."),
     ])
 set_warm(L, "select")
+
+
+# ---- qw7 (26 Nov additions): Visual / concrete support card on every problem; warm4_guides
+def _S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _add26(L, cards):
+    for sec, lst in cards.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, sup in zip(L[sec], lst):
+            p["guide"] = str(p.get("guide", "")) + _gd(support=sup)
+
+
+_TS = {"name": "square", "rotate": 45}
+_add26(L, {
+    "prereq": [
+        _S(["Hold a real square, circle and triangle tile.", "Run a finger along each side and count.", "Pick the one with 3 sides."],
+           ["Point to each shape in the picture.", "Count its corners: the triangle has 3."], "“3 sides, 3 corners: a triangle.”",
+           S(shapes=["square", "circle", "triangle"], show=["sides", "vertices"])),
+        _S(["Put 3 circle tiles in a row: small, big, small.", "Lay a small tile on top of each one.", "The one that sticks out is big."],
+           ["Point to each circle.", "Show its size with your hands.", "Circle the big one."], "“Same shape. This one takes up more space: big.”",
+           S(shapes=["circle", "circle", "circle"])),
+    ],
+    "ido": [
+        _S(["Put out 2 blue squares (small, turned) and 1 big orange square.", "Hold up 2 tiles. Same or different? Size, color, turned?", "Turn a tile: still a square."],
+           ["Point to the small square: only small one.", "Point to the orange square: only orange one.", "Point to the turned square: only turned one."],
+           "“Every answer can be right. The reason says how it is different.”", S(shapes=["square", "square", _TS])),
+        _S(["Put out a small blue circle, a big green circle, a green triangle.", "Sort by color, then by size, then by sides."],
+           ["Point to each shape.", "Say: blue or green? big or small? 3 sides or round?"], "“Look at color, then size, then sides.”",
+           S(shapes=["circle", "circle", "triangle"], show=["sides"])),
+    ],
+    "wedo": [
+        _S(["Put out the 4 tiles: red square, blue square, blue turned square, blue rectangle.", "Partners pick one and say why it is different."],
+           ["Point to each tile.", "Say how it is different: color, turned or long."], "“It does not belong because it is the only ___.”",
+           S(shapes=["square", "square", _TS, "rectangle"])),
+        _S(["Roll a real circle tile across the table.", "Try to roll a square and a triangle. They stop.", "Put the circle in the wheel space."],
+           ["Point to the round dashed space.", "Which shape is round with no corners?"], "“A circle has no corners, so it can roll.”",
+           S(shapes=["square", "circle", "triangle"], show=["vertices"])),
+        _S(["Hold each real tile on the roof space.", "Which one fits with no gaps?"], ["Look at the roof space: 3 sides and a point.", "Find the shape with 3 sides."],
+           "“The roof has 3 sides, so a triangle fits.”", S(shapes=["circle", "triangle", "square"], show=["sides"])),
+        _S(["Build the boat on top of the picture with pattern blocks.", "Try the circle: does it fit a part?"], ["Point to the bottom: 4 sides.", "Point to the sail: 3 sides."],
+           "“The sail has 3 sides, so I need a triangle.”", [{"k": "patternblocks", "set": "blocks", "pieces": ["trapezoid", "triangle"]}]),
+    ],
+    "youdo": [
+        _S(["Put 3 red and 1 blue circle tile in a row.", "Point to the one that is a different color."], ["Say the color of each circle.", "Circle the blue one."],
+           "“They are all circles. One is blue, so it does not belong.”", [{"k": "objects", "items": [{"kind": "ball", "n": 3, "color": "red"}, {"kind": "ball", "n": 1, "color": "blue"}]}]),
+        _S(["Stack the 4 triangle tiles on top of each other.", "The small one is covered by the others."], ["Point to each triangle.", "Show its size with your hands. Circle the small one."],
+           "“They are all triangles. One is small, so it does not belong.”", S(shapes=["triangle", "triangle", "triangle", "triangle"])),
+        _S(["Hold each real tile on the door space.", "Which one is tall with 4 sides?"], ["Trace the door space with a finger: 4 sides, 4 corners.", "Find the shape like that."],
+           "“A door is tall with 4 sides, so a tall rectangle fits.”", S(shapes=["triangle", "circle", "rectangle"], show=["sides", "vertices"])),
+        _S(["Lay a real triangle tile on the tent space.", "Trace around it."], ["Count the sides of the space: 3.", "Draw 3 straight lines on the dashes."],
+           "“The tent has 3 sides and a point, so I draw a triangle.”", S(shape="triangle", show=["sides", "vertices"])),
+    ],
+    "exit": [
+        _S(["Lay a square tile flat. Turn it a little.", "Count its sides and corners: still 4 and 4."], ["Point to both squares.", "Count the sides of each: 4."],
+           "“Same shape. I only turned it.”", S(shapes=["square", _TS], show=["sides"])),
+    ],
+})
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we count the dots.", steps=["Touch the first dot: 1.", "Touch each dot once: 2, 3, 4.", "Say: “4.”"],
+        point="Each dot gets one number. The last number we say is how many.", ell="Count together: “1, 2, 3, 4.”", tier2="Put a counter on each dot.",
+        watch="Touching a dot twice. Response: “One touch, one number.”", tools=[{"k": "dice", "n": 1, "value": 4}, {"k": "dotcards", "n": 4}],
+        support=_S(["Put a counter on each dot.", "Move each counter to the side as you count: 1, 2, 3, 4."], ["Point to each dot.", "Say the last number: 4."],
+                   "“The last number tells how many: 4.”", [{"k": "dotcards", "n": 4}, {"k": "tenframe", "count": 4}])),
+    _gd(intro="In this box 3 cars are parked and 2 more come.", steps=["Count the parked cars: 1, 2, 3.", "Count on as 2 more come: 4, 5.", "Say: “5 cars.”"],
+        point="When more come, there are more than before. We count them all.", ell="Frame: “3 and 2 more is 5.”", tier2="Use 5 real toy cars.",
+        watch="Saying 2. Response: “Count all the cars now.”", tools=[{"k": "objects", "items": [{"kind": "car", "n": 3}, {"kind": "car", "n": 2, "color": "blue"}]}, {"k": "tenframe", "count": 3, "count2": 2}],
+        support=_S(["Park 3 toy cars. Drive 2 more in.", "Count all the cars: 1, 2, 3, 4, 5."], ["Put a counter on each car.", "Count the counters: 5."],
+                   "“2 more came, so now there are 5.”", [{"k": "objects", "items": [{"kind": "car", "n": 3}, {"kind": "car", "n": 2, "color": "blue"}]}, {"k": "counters", "n": 5, "color": "red"}])),
+    _gd(intro="In this box we find the longer ribbon.", steps=["Look at the 2 ribbons.", "Check the ends line up.", "Circle the one that goes further."],
+        point="Line up the ends. The longer one goes further.", ell="Frame: “The red ribbon is longer.”", tier2="Lay 2 real ribbons side by side.",
+        watch="Circling the blue one. Response: “Line up the ends. Which goes further?”",
+        tools=[{"k": "unitmeasure", "mode": "length", "items": [{"name": "blue", "len": 4, "color": "blue"}, {"name": "red", "len": 7, "color": "red"}]}],
+        support=_S(["Lay 2 real ribbons side by side, ends together.", "Run a finger to the end of each."], ["Draw a line where the ends start.", "Point to the one that goes further."],
+                   "“Ends together. This one goes further, so it is longer.”", [{"k": "unitmeasure", "mode": "length", "items": [{"name": "blue", "len": 4, "color": "blue"}, {"name": "red", "len": 7, "color": "red"}]}])),
+    _gd(intro="In this box we find what comes next.", steps=["Read: red, blue, red, blue, red.", "Say what comes next.", "Circle the blue circle."],
+        point="A pattern repeats the same part again and again: after red comes blue.", ell="Frame: “Next is blue.”", tier2="Thread real red and blue beads.",
+        watch="Circling red. Response: “Read it with me: red, blue, red, blue, red ... ?”", tools=[{"k": "patternmaker", "pattern": "AB", "items": "colors", "repeats": 2, "blanks": 2}],
+        support=_S(["Make the pattern with red and blue cubes.", "Say the colors. Add the next cube."], ["Point and say each color.", "Circle the next one."],
+                   "“Red, blue, red, blue, red ... blue comes next.”", [{"k": "patternmaker", "pattern": "AB", "items": "colors", "repeats": 2, "blanks": 2}])),
+]

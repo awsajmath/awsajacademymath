@@ -10,12 +10,32 @@ from defs._yb60 import (N, attach, finish_warm, guide, gd, big, fr, frs, choices
 AN = lambda d, **k: {"k": "angle", "deg": d, "hideDeg": True, **k}
 KIND = choices(["acute", "obtuse", "reflex"])
 ABOUT = fr("about {B}°")
+from defs._yb60 import _wh
+import svg as _S, re as _re
+
+
+def STACK(a, b, gap=24):
+    """2 pictures, one above the other, centred."""
+    (wa, ha), (wb, hb) = _wh(a), _wh(b)
+    Wd = max(wa, wb)
+    strip = lambda p: _re.sub(r'^<svg[^>]*>|</svg>$', '', p.strip())
+    return _S._svg(round(Wd), round(ha + gap + hb), f'<g transform="translate({(Wd - wa) / 2:.1f},0)">{strip(a)}</g>'
+                   f'<g transform="translate({(Wd - wb) / 2:.1f},{ha + gap:.1f})">{strip(b)}</g>')
+
+
+# a right angle with a line cutting it in half; angle a is the lower half
+HALF = _S._svg(360, 300, '<line x1="40" y1="270" x2="340" y2="270" stroke="#222" stroke-width="5" stroke-linecap="round"/>'
+               '<line x1="40" y1="270" x2="40" y2="20" stroke="#222" stroke-width="5" stroke-linecap="round"/>'
+               '<line x1="40" y1="270" x2="245" y2="65" stroke="#222" stroke-width="5" stroke-linecap="round"/>'
+               '<path d="M40,240 L70,240 L70,270" fill="none" stroke="#2f6fd6" stroke-width="3"/>'
+               '<path d="M130,270 A90,90 0 0 0 103.6,206.4" fill="none" stroke="#2f6fd6" stroke-width="3.5"/>'
+               '<text x="150" y="235" font-size="40" font-style="italic" font-weight="700" fill="#2f6fd6" font-family="sans-serif">a</text>')
 
 WARM4 = [
     calc("9 × 7 =", "63", "Multiply", "fluency"),
-    Wm(wq("Find the missing angle. Angles around a point: 360° − 300° =", None, "{B}°"), "60", "360 − 300 = ___", "Angles", "last week"),
-    Wm(wq("A rectangle is 8 cm long and 3 cm wide. Find the perimeter.", None, "{B} cm"), "22", "Perimeter of 8 cm by 3 cm?", "Perimeter", "last month"),
-    calc("1,000 − 375 =", "625", "Subtraction", "last term"),
+    Wm(wq("Circle the fraction equal to 1/2.", None, "") + choices(["2/6", "3/6", "4/6"]), "3/6", "Which fraction is equal to 1/2: 2/6, 3/6 or 4/6?", "Fractions", "last month"),
+    Wm(wq("Round 682 to the nearest 100.", None, "{B}"), "700", "Round 682 to the nearest 100.", "Rounding", "last term"),
+    calc("800 − 375 =", "425", "Subtraction", "last term"),
 ]
 
 L = dict(
@@ -40,7 +60,7 @@ L = dict(
     ido=[
         dict(prompt="Circle the best estimate.", svg=angle(70, R=170), work=mc(["20°", "70°", "110°"]), a="b) 70°",
             notes="Compare with a right angle: it is a bit smaller, so not 110°. It is much bigger than 20°. About 70°."),
-        dict(prompt="The line cuts the right angle in half. Estimate angle a.", svg=angle(45, R=170, label="a"), work=ABOUT, a="45",
+        dict(prompt="The line cuts the right angle in half. Estimate angle a.", svg=HALF, work=ABOUT, a="45",
              notes="Half of a right angle: 90 ÷ 2 = 45. The angle is about 45°."),
         dict(prompt="Estimate the angle.", svg=angle(135, R=150), work=ABOUT, a="135 (accept 125 to 145)",
              notes="It is a right angle and half a right angle more: 90 + 45 = 135. About 135°."),
@@ -60,7 +80,7 @@ L = dict(
         dict(stars=1, prompt="Circle the best estimate.", svg=angle(10, R=180), work=mc(["10°", "80°", "100°"]), a="a) 10°"),
         dict(stars=2, prompt="Estimate the angle.", svg=angle(80, R=170), work=ABOUT, a="80 (accept 70 to 85)"),
         dict(stars=2, prompt="Estimate the angle.", svg=angle(150, R=150), work=ABOUT, a="150 (accept 140 to 160)"),
-        dict(stars=2, prompt="Circle all the angles that are about 90°.", svg=row([angle(d, R=120) for d in (85, 30, 95, 150)], gap=20, letters="ABCD", fs=44), work=choices(["A", "B", "C", "D"]),
+        dict(stars=2, prompt="Circle all the angles that are about 90°.", svg=STACK(row([angle(d, R=120) for d in (85, 30)], gap=40, letters="AB", fs=44), row([angle(d, R=120) for d in (95, 150)], gap=40, letters="CD", fs=44)), work=choices(["A", "B", "C", "D"]),
              a="A and C"),
         dict(stars=3, prompt="Draw an angle of about 170°.", svg=space(560, 380), work="", a="An obtuse angle, a bit less than a straight line."),
         dict(stars=3, prompt="Mo says: “This angle is about 60°.” Explain why Mo is wrong.", svg=angle(120, R=130),
@@ -72,7 +92,7 @@ L = dict(
     ],
 )
 L["student_intro"] = "In this lesson we will estimate angles. We compare each angle with 45°, 90°, 135° and 180°."
-finish_warm(L, WARM4, "Give a multiplication chart for box 1, an angle picture for box 2, grid paper for box 3 and a number line for box 4.")
+finish_warm(L, WARM4, "Give a multiplication chart for box 1, fraction strips for box 2 and a number line for boxes 3 and 4.")
 
 L["guide_src"] = "Guide D · WRM Y5 · Summer · Block 1 · Step 3 · Estimate angles"
 L["guide_url"] = "https://drive.google.com/file/d/1UwCp-ZG8_WVktDaSO5CrJN82aqd_JZK0/view"
@@ -81,7 +101,7 @@ L["guide"] = guide(
     dnm="Classify first: an acute angle cannot be about 150°. Always write the ° sign. Accept a sensible range, not one exact number.",
     model="A right angle (the corner of paper) as the main benchmark; halve it for 45°; add half for 135°.",
     avoid="Using a protractor (next steps). Expecting an exact answer. Estimating the other (unmarked) side of the angle.",
-    strands=["multiply (fluency)", "angles (last week)", "perimeter (last month)", "subtraction (last term)"],
+    strands=["multiply (fluency)", "fractions (last month)", "rounding (last term)", "subtraction (last term)"],
     checks=["Name the type: obtuse.", "90 ÷ 2 = 45.", "90 + 45 = 135."],
     gate="if students cannot name acute, obtuse and reflex against a right angle, sort angle cards with a paper corner first.",
     vocab=[("estimate", "a sensible guess, close to the real size"), ("benchmark", "an angle we know: 45°, 90°, 180°"), ("about", "close to, not exact")],
@@ -165,3 +185,61 @@ attach(L, {
           reveals="Gives a sensible estimate with °."),
     ],
 })
+
+
+# ---------- QA qw5 b03 (27 Nov): Visual / concrete support card on every problem, warm-up notes + tools (Tim, 25 Nov 1-3)
+def SP(concrete, visual, say, tools):
+    return dict(concrete=concrete, visual=visual, say=say, tools=tools)
+
+
+PC = "Hold a paper corner (a right angle) on the angle."
+SUP = {
+    "prereq": [SP([PC, "It sticks out past the corner, but is not a straight line: obtuse."], ["Draw the right angle inside it in pencil.", "The extra part shows it is more than 90°."], "“Wider than the corner, less than straight: obtuse.”", [AN(130), AN(90)]),
+               SP(["Fold a paper corner in half.", "Each half is 45°."], ["Draw a 90° angle and a line through the middle.", "Write 45° in each half."], "“2 halves make 90, so 1 half is 45.”", [AN(90, split=45)]),
+               SP(["Lay a paper corner, then a folded half corner next to it.", "90 and 45 together."], ["Number line: jump 90, then 45 more.", "Land on 135."], "“A right angle and a half: 135.”", [AN(135, split=90), {"k": "numberline", "from": 0, "to": 180, "step": 45, "jumps": [[0, 90, "+90"], [90, 135, "+45"]]}])],
+    "ido": [SP([PC, "The angle fits inside the corner with a gap: a bit less than 90°."], ["Draw the 90° line in pencil.", "The gap is small: about 70°."], "“A bit less than 90, so about 70.”", [AN(70), AN(90)]),
+            SP(["Fold a paper corner in half.", "Lay the half on angle a: it fits."], ["Shade angle a. It is 1 of 2 equal parts of 90°."], "“Half of 90 is 45.”", [AN(90, split=45)]),
+            SP(["Lay a paper corner, then a folded half corner, along the angle.", "Together they fill it."], ["Draw the right angle inside it.", "Label 90 and 45: 135."], "“90 and 45 more is 135.”", [AN(135, split=90)])],
+    "wedo": [SP(["Lay 2 paper corners side by side: a straight line, 180°.", "The angle is a bit less."], ["Draw the straight line on the angle.", "The gap is small: about 165°."], "“Nearly straight, so a bit less than 180.”", [AN(165), AN(180)]),
+             SP([PC, "The angle is just a bit wider."], ["Draw the 90° line. The extra part is thin."], "“Just more than 90: about 100.”", [AN(100), AN(90)]),
+             SP([PC, "The angle fits inside: acute."], ["Draw the 90° line. The angle is much smaller."], "“Acute is less than 90, so 150 is not right.”", [AN(30), AN(150)]),
+             SP(["Lay 3 paper corners round the point: 270°.", "The angle is a bit less."], ["Shade the side with the arc.", "Count right angles: almost 3."], "“Nearly 3 right angles: about 260.”", [AN(260), AN(270)])],
+    "youdo": [SP(["Fold a paper corner in half (45°).", "The angle is a bit smaller."], ["Draw a 45° line. The angle is just inside it."], "“A bit less than 45: about 40.”", [AN(40), AN(45)]),
+              SP([PC, "The angle is wider, but not half a corner wider."], ["Draw 90° and 135° lines. It is between them."], "“Between 90 and 135: about 120.”", [AN(120), AN(135, split=90)]),
+              SP(["Hold the paper corner: the angle is a tiny gap."], ["Compare with a 45° drawing: much smaller."], "“A tiny turn: about 10.”", [AN(10), AN(45)]),
+              SP([PC, "The angle fits inside with a small gap."], ["Draw the 90° line. The gap is small."], "“Just less than 90: about 80.”", [AN(80), AN(90)]),
+              SP(["Lay a paper corner and a half corner (135°).", "The angle is a bit wider."], ["Draw 135° and 180° lines. It is between."], "“Between 135 and 180: about 150.”", [AN(150), AN(135, split=90)]),
+              SP(["Hold the paper corner on A, B, C and D.", "A and C nearly match the corner."], ["Draw a 90° line on each angle.", "Tick the ones that nearly match."], "“About 90 means nearly the same as the corner.”", [AN(85), AN(95), AN(30), AN(150)]),
+              SP(["Lay 2 paper corners for a straight line.", "Lift one arm a little: about 170°."], ["Draw a straight line, then a second arm just above it.", "Mark the arc."], "“170 is a bit less than a straight line.”", [AN(170), AN(180)]),
+              SP([PC, "The angle is wider than the corner: more than 90."], ["Draw the 90° line inside it.", "60° would fit inside the corner."], "“It is obtuse, so it cannot be 60.”", [AN(120), AN(60)])],
+    "exit": [SP(["Lay a paper corner and a half corner (135°).", "The angle is just a bit wider."], ["Draw the 135° line. It is very close."], "“A bit more than 135: about 140.”", [AN(140), AN(135, split=90)]),
+             SP(["Fold a paper corner in half (45°).", "The angle is smaller."], ["Draw a 45° line. The angle is inside it."], "“Less than 45: about 30.”", [AN(30), AN(45)])],
+}
+ET = [[AN(140)], [AN(30)]]
+for sec, cards in SUP.items():
+    for i, (p, c) in enumerate(zip(L[sec], cards)):
+        kw = dict(p["guide"].kw)
+        kw["support"] = c
+        if sec == "exit" and not kw.get("tools"): kw["tools"] = ET[i]
+        p["guide"] = gd(**kw)
+
+L["warm4_guides"] = [
+    gd(intro="In this box we multiply 9 by 7.", steps=["Think 10 × 7 = 70.", "Take away 1 seven: 70 − 7 = 63."], point="9 × 7 is 9 groups of 7: 1 group less than 10 groups.",
+       ell="Frame: “9 groups of 7 is ___.”", tier2="Multiplication chart, column 7.", watch="Writing 56 or 72. Response: “10 sevens is 70. Take 1 seven away.”",
+       tools=[{"k": "multchart", "col": 7, "hit": [9, 7]}, {"k": "array", "rows": 9, "cols": 7, "showTotal": True}],
+       support=SP(["Make 9 rows of 7 counters.", "Add 1 more row: 70. Take it away: 63."], ["Draw a 10 by 7 array. Cross out 1 row."], "“9 sevens is 10 sevens take away 7.”", [{"k": "array", "rows": 9, "cols": 7}])),
+    gd(intro="In this box we find a fraction equal to 1/2.", steps=["6 sixths make 1 whole.", "Half of 6 is 3.", "Circle 3/6."], point="Half of 6 equal parts is 3 parts, so 3/6 = 1/2.",
+       ell="Frame: “3 out of 6 is ___.”", tier2="Fraction strips: halves and sixths.", watch="Circling 2/6 or 4/6. Response: “Is it half of 6?”",
+       tools=[{"k": "fractionlines", "dens": [2, 6], "marks": ["1/2", "3/6"]}],
+       support=SP(["Lay a half strip on sixth strips.", "It covers 3 sixths."], ["Draw a bar in 6. Shade 3. Draw the half line."], "“3 of 6 equal parts is half.”", [{"k": "fractionbar", "den": 6, "shaded": 3}, {"k": "fractionbar", "den": 2, "shaded": 1}])),
+    gd(intro="In this box we round 682 to the nearest 100.", steps=["682 is between 600 and 700.", "The halfway number is 650.", "682 is past 650: 700."], point="Round to the hundred that is closer on the number line.",
+       ell="Frame: “682 is closer to ___.”", tier2="Number line 600 to 700.", watch="Writing 600 or 680. Response: “Which hundred is closer?”",
+       tools=[{"k": "numberline", "from": 600, "to": 700, "step": 10, "labels": [600, 650, 700], "marks": [682]}],
+       support=SP(["Build 682 with base 10: 6 hundreds, 8 tens, 2 ones.", "8 tens is more than half of a hundred."], ["Draw a line from 600 to 700. Mark 650 and 682.", "682 is closer to 700."], "“Past halfway, so it rounds up to 700.”", [{"k": "numberline", "from": 600, "to": 700, "step": 10, "labels": [600, 650, 700], "marks": [682]}, {"k": "pvchart", "digits": 682}])),
+    gd(intro="In this box we subtract 375 from 800.", steps=["Count up: 375 + 25 = 400.", "400 + 400 = 800.", "25 + 400 = 425."], point="Subtraction is the difference: count up from 375 to 800.",
+       ell="Frame: “From 375 to 800 is ___.”", tier2="Number line.", watch="Writing 535 (0 − 5 = 5). Response: “Count up from 375 to check.”",
+       tools=[{"k": "column", "op": "-", "a": 800, "b": 375}, {"k": "numberline", "from": 375, "to": 800, "open": True, "jumps": [[375, 400, "+25"], [400, 800, "+400"]]}],
+       support=SP(["Build 800 with 8 hundred flats.", "Exchange 1 hundred for 10 tens, 1 ten for 10 ones.", "Take away 375."], ["Open number line: 375 to 400 to 800.", "25 + 400 = 425."], "“The difference is how far from 375 to 800.”", [{"k": "pvchart", "digits": 800}, {"k": "numberline", "from": 375, "to": 800, "open": True, "jumps": [[375, 400, "+25"], [400, 800, "+400"]]}])),
+]
+for w, g in zip(L["warm4"], L["warm4_guides"]):
+    w["guide"] = g

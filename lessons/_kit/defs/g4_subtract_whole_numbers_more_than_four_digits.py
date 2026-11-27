@@ -15,7 +15,7 @@ S = lambda a, b, **k: colpic(a, b, op="−", **k)
 
 WARM4 = [
     calc("56 ÷ 7 =", "8", "Division facts", "fluency"),
-    calc("38,724 + 15,368 =", "54,092", "Add with more than 4 digits", "last week"),
+    calc("472 + 365 =", "837", "Add", "last week"),
     Wm(wq("Round 67,450 to the nearest 10,000.") + big("{B}"), "70,000", "Round 67,450 to the nearest 10,000.", "Rounding", "last month"),
     Wm(wq("How many minutes are in 2 hours?") + big("{B} minutes"), "120", "2 hours = ___ minutes", "Time", "last term"),
 ]
@@ -85,7 +85,7 @@ L["guide"] = guide(
     dnm="always top digit subtract bottom digit. If the top digit is too small, exchange 1 from the next column (across a 0 too). Never take the smaller from the larger.",
     model="A place value chart with counters (TTh to O) beside the column method; the exchange shown on the chart and in the digits at the same time.",
     avoid="“Take the small number from the big one” in each column; digits not lined up; skipping the exchange across a 0. Say “exchange”, not “borrow”.",
-    strands=["division facts (fluency)", "add with more than 4 digits (last week)", "rounding (last month)", "time (last term)"],
+    strands=["division facts (fluency)", "add (last week)", "rounding (last month)", "time (last term)"],
     checks=["5,841 − 1,920 = 3,921.", "1 thousand = 10 hundreds.", "The ten thousands digit in 47,382 is 4."],
     gate="if 4-digit column subtraction (5,841 − 1,920) is not secure, stop. Run the TA pre-teach with place value counters first.",
     vocab=[("difference", "the answer when you subtract"), ("exchange", "swap 1 of a place for 10 of the next place"),
@@ -192,3 +192,129 @@ attach(L, {
           "Read the question aloud.", "Read aloud.", "Writing 7,456 or 7,654. Note it.", reveals="Exchange across 0."),
     ],
 })
+
+
+# ---------- QA qw5 b07 (27 Nov): tools pre-loaded, Visual / concrete support cards, warm-up teacher wording ----------
+from lessons import _gd as _gd0
+
+
+def _qa(p, tools, concrete, visual, say, ideas=None):
+    """this problem's pre-loaded tools first in its note, then the Visual / concrete support card."""
+    import re as _re
+    g = _re.sub(r'^<div class="gtools"[^>]*></div>', '', str(p.get("guide", "")))
+    p["guide"] = _gd0(tools=tools) + g + _gd0(support=dict(concrete=concrete, visual=visual, say=say, ideas=ideas, tools=tools))
+
+
+def _f(n):
+    return f"{n:,}"
+
+
+def _sub(a, b, ex=True):
+    """support for a − b in columns: place value counters and a counting-on number line, its own numbers."""
+    d = a - b
+    return ([COL(a, b), PVC(_f(a))],
+            [f"Make {_f(a)} with place value counters.", "Take away " + _f(b) + ", ones first.",
+             "Not enough in a column? Exchange 1 counter from the next column for 10." if ex else "Every column has enough: no exchange.",
+             f"Count what is left: {_f(d)}."],
+            [f"Draw a bar: whole {_f(a)}, one part {_f(b)}.", "The other part is the difference.", f"Check: {_f(b)} + {_f(d)} = {_f(a)}."],
+            "“Top subtract bottom in every column. If the top is too small, we exchange. The value stays the same.”")
+
+
+def _bar(whole, part, ans):
+    return {"k": "barmodel", "mode": "partwhole", "whole": whole, "parts": [part, "?"], "answer": ans}
+
+
+_SUP = {
+    "prereq": [
+        _sub(5841, 1920),
+        ([PVC("1,000"), {"k": "bundles", "tens": 10, "ones": 0}],
+         ["Take 1 thousand counter.", "Exchange it for hundred counters.", "Count them: 10 hundreds."],
+         ["Draw a thousand cube as 10 flats.", "Count the flats: 10.", "1 thousand = 10 hundreds."],
+         "“1 thousand is the same as 10 hundreds. We exchange, the value stays the same.”"),
+        ([PVC("47,382")],
+         ["Make 47,382 on a place value chart.", "Read the column names from the ones: O, T, H, Th, TTh.", "The TTh column has 4 counters."],
+         ["Write 47,382 in a labelled chart.", "Point to TTh.", "Circle the 4."],
+         "“The ten thousands place is the 5th place from the ones.”"),
+    ],
+    "ido": [_sub(36582, 13201, ex=False), _sub(31534, 3274), 
+            ([COL(30723, 4516), PVC("30,723")],
+             ["Make 30,723 with counters.", "Ones: exchange 1 ten for 10 ones.", "Thousands: there are none. Exchange 1 ten thousand for 10 thousands.", "Take away 4,516. Count: 26,207."],
+             ["Draw 30,723 in a chart.", "Draw an arrow for each exchange.", "Check: 4,516 + 26,207 = 30,723."],
+             "“There are no thousands, so we exchange 1 ten thousand for 10 thousands.”")],
+    "wedo": [_sub(4214, 2539),
+             ([COL(68945, 34758), PVC("68,945")],
+              ["Make 68,945 with counters.", "Ones: 5 − 8? Exchange 1 ten for 10 ones: 15 − 8 = 7.", "Finish the columns: 34,187.", "Amir got 34,213: he took 5 from 8."],
+              ["Write both numbers in columns.", "Circle each column where the top is too small.", "Exchange there. Compare with Amir."],
+              "“Top subtract bottom. Amir took the smaller digit from the bigger one.”"),
+             ([_bar(22658, 3600, 19058), COL(22658, 3600)],
+              ["Make QR 22,658 with place value counters.", "Take away QR 3,600: exchange 1 ten thousand for 10 thousands.", "Count: QR 19,058."],
+              ["Draw a bar: whole 22,658, part 3,600.", "The other part is what is left.", "22,658 − 3,600 = 19,058."],
+              "“Spend means take away. Line up the ones: 3,600 has 4 digits.”"),
+             ([COL(10000, 6727), {"k": "numberline", "from": 6700, "to": 10000, "step": 100, "labels": [6727, 7000, 10000], "open": True,
+                                  "jumps": [[6727, 6730, "+ 3"], [6730, 6800, "+ 70"], [6800, 7000, "+ 200"], [7000, 10000, "+ 3,000"]]}],
+              ["Make 10,000 with 1 ten thousand counter.", "Exchange down: 9 thousands, 9 hundreds, 9 tens, 10 ones.", "Take away 6,727: 3,273."],
+              ["Draw an open number line from 6,727 to 10,000.", "Jump + 3, + 70, + 200, + 3,000.", "Add the jumps: 3,273."],
+              "“We can count on from 6,727 to 10,000. The jumps make the difference.”")],
+    "youdo": [_sub(57315, 22104, ex=False), _sub(46832, 19024), _sub(34520, 679), _sub(245630, 128415),
+              ([COL(45000, 26000), COL(30000, 10500), PVC("20,000")],
+               ["Work out each difference with counters or columns.", "a) 19,000, b) 22,100, c) 19,500, d) 20,900.", "Keep the ones less than 20,000."],
+               ["Draw a number line 18,000 to 23,000.", "Mark each difference.", "Circle the ones left of 20,000."],
+               "“Work out every difference, then compare with 20,000.”"),
+              ([{"k": "barmodel", "mode": "compare", "bars": [{"label": "Plane A", "value": 14825}, {"label": "Plane B", "value": 9968}], "diff": "?", "unit": "km"}, COL(14825, 9968)],
+               ["Lay 2 strips: plane A long, plane B shorter.", "The extra part of A is how much farther.", "14,825 − 9,968 = 4,857 km."],
+               ["Draw 2 bars, one above the other.", "Mark the difference.", "Subtract: 4,857 km."],
+               "“Farther: find the difference between the 2 distances.”"),
+              ([{"k": "barmodel", "mode": "compare", "bars": [{"label": "Teddy", "value": 55890}, {"label": "Jack", "value": 19415}], "diff": 36475}, COL(55890, 36475)],
+               ["Teddy: 55,890 counters as a strip.", "Jack has 36,475 fewer: take that much off: 19,415.", "Put both strips end to end: 75,305."],
+               ["Draw Teddy's bar and a shorter bar for Jack.", "Label the difference 36,475.", "Jack = 55,890 − 36,475. Total = 55,890 + 19,415."],
+               "“Fewer means subtract to find Jack. Total means add.”"),
+              ([COL(45541, 25865), PVC("45,541")],
+               ["Make 45,541 with counters.", "Ones: 1 − 5? Exchange 1 ten: 11 − 5 = 6.", "Exchange in each column that is too small: 19,676.", "Rosie took the smaller digit from the bigger."],
+               ["Write both numbers in columns.", "Circle each column where the top is too small.", "Exchange there. Compare with Rosie."],
+               "“Top subtract bottom, every column. Rosie did not exchange.”")],
+    "exit": [_sub(52413, 18265),
+             ([COL(10000, 3456), {"k": "numberline", "from": 3400, "to": 10000, "step": 100, "labels": [3456, 3500, 4000, 10000], "open": True,
+                                  "jumps": [[3456, 3460, "+ 4"], [3460, 3500, "+ 40"], [3500, 4000, "+ 500"], [4000, 10000, "+ 6,000"]]}],
+              ["Make 10,000 with 1 ten thousand counter.", "Exchange down: 9 thousands, 9 hundreds, 9 tens, 10 ones.", "Take away 3,456: 6,544."],
+              ["Draw an open number line from 3,456 to 10,000.", "Jump + 4, + 40, + 500, + 6,000.", "Add the jumps: 6,544."],
+              "“The zeros cannot give, so we exchange from the ten thousand.”")],
+}
+for _k, _rows in _SUP.items():
+    for _p_, (_t, _c, _v, _s) in zip(L[_k], _rows):
+        _qa(_p_, _t, _c, _v, _s)
+
+L["warm4_guides"] = [
+    _gd0(intro="In this box we recall a division fact.", steps=["Read 56 ÷ 7.", "Think: 7 × ___ = 56.", "Write 8."],
+         point="Division is the inverse of multiplication: 7 × 8 = 56, so 56 ÷ 7 = 8.",
+         ell="Frame: “56 divided by 7 is ___.”", tier2="Multiplication chart: column 7, down to 56.",
+         watch="Writing 9 or 49. Response: “7 times what is 56?”", tools=[{"k": "multchart", "col": 7, "hit": [8, 7]}],
+         support=dict(concrete=["Take 56 counters.", "Make groups of 7.", "Count the groups: 8."],
+                      visual=["Draw a bar of 56 in parts of 7.", "Count in 7s: 7, 14, ... 56.", "8 parts."],
+                      say="“How many 7s make 56?”", tools=[{"k": "equalgroups", "groups": 8, "each": 7, "total": 56}])),
+    _gd0(intro="In this box we add with the column method.", steps=["Ones: 2 + 5 = 7.", "Tens: 7 + 6 = 13. Exchange 10 tens for 1 hundred.", "Hundreds: 4 + 3 + 1 = 8. Answer 837."],
+         point="Add each place. 10 tens make 1 hundred, so we exchange.",
+         ell="Frame: “472 plus 365 is ___.”", tier2="Grid paper with place value headings.",
+         watch="Writing 7,137 (no exchange). Response: “13 tens. Exchange 10 tens for 1 hundred.”",
+         tools=[{"k": "column", "op": "+", "a": "472", "b": "365"}],
+         support=dict(concrete=["Make 472 and 365 with base 10.", "Put the ones, tens, hundreds together.", "Exchange 10 tens for 1 hundred: 837."],
+                      visual=["Draw a number line from 472.", "Jump + 300 to 772, + 60 to 832, + 5 to 837.", "Write 837."],
+                      say="“13 tens is 1 hundred and 3 tens.”", tools=[{"k": "pvchart", "digits": 472, "cols": ["H", "T", "O"]}])),
+    _gd0(intro="In this box we round to the nearest 10,000.", steps=["67,450 is between 60,000 and 70,000.", "Look at the thousands: 7.", "5 or more: round up to 70,000."],
+         point="67,450 is past the halfway point 65,000, so it is closer to 70,000.",
+         ell="Frame: “67,450 rounds to ___.”", tier2="Number line 60,000 to 70,000.",
+         watch="Writing 60,000 or 67,000. Response: “Which ten thousand is closer?”",
+         tools=[{"k": "numberline", "from": 60000, "to": 70000, "step": 1000, "labels": [60000, 65000, 70000], "marks": [67450]}],
+         support=dict(concrete=["Make 67,450 with place value counters.", "Look at the thousands: 7 counters.", "7 is 5 or more: round up."],
+                      visual=["Draw a number line 60,000 to 70,000.", "Mark 65,000 halfway.", "Mark 67,450: closer to 70,000."],
+                      say="“67,450 is closer to 70,000 than to 60,000.”",
+                      tools=[{"k": "numberline", "from": 60000, "to": 70000, "step": 1000, "labels": [60000, 65000, 70000], "marks": [67450]}])),
+    _gd0(intro="In this box we change hours to minutes.", steps=["1 hour = 60 minutes.", "2 hours = 60 + 60.", "Write 120."],
+         point="Every hour is 60 minutes, so 2 hours is 2 lots of 60.",
+         ell="Frame: “2 hours = ___ minutes.”", tier2="Clock: move the minute hand round 2 times.",
+         watch="Writing 100 or 200. Response: “An hour is 60 minutes, not 100.”", tools=[{"k": "convert", "pair": "h-min", "rows": [1, 2]}],
+         support=dict(concrete=["Set a clock to 1:00.", "Turn the minute hand all the way round 2 times: 60, 120.", "It is 3:00: 120 minutes later."],
+                      visual=["Draw a time line 1:00 to 3:00.", "Draw 2 jumps of 60 minutes.", "60 + 60 = 120."],
+                      say="“1 hour is 60 minutes. 2 hours is 120 minutes.”", tools=[{"k": "clock", "time": "1:00", "to": "3:00"}])),
+]
+for _w, _g in zip(L["warm4"], L["warm4_guides"]):   # render_site.py reads each warm-up box's note from warm4[i]["guide"]
+    _w["guide"] = _g

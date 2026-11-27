@@ -17,8 +17,8 @@ DRAW = lambda c=14, r=7: blank(c, r, cell=34)
 WARM4 = [
     calc("7 × 8 =", "56", "Multiply", "fluency"),
     Wm(wq("Complete.", None, None) + fr("1 foot = {B} inches"), "12", "1 foot = ___ inches", "Imperial measures", "last week"),
-    calc("0.6 + 0.25 =", "0.85", "Decimals", "last month"),
-    Wm(wq("Circle all the factors of 12.", None, None) + choices(["3", "5", "6", "8"]), "3 and 6", "Which are factors of 12: 3, 5, 6, 8?", "Factors", "last term"),
+    Wm(wq("Complete.", None, None) + fr("0.6 = {B} hundredths"), "60", "0.6 = ___ hundredths", "Decimals", "last month"),
+    Wm(wq("Round 3,462 to the nearest 1,000.", None, "{B}"), "3,000", "Round 3,462 to the nearest 1,000.", "Rounding", "last term"),
 ]
 
 L = dict(
@@ -33,7 +33,7 @@ L = dict(
         dict(q=wq("Count the squares.", labmap(["###", "###"], cell=36)) + fr("{B} squares"), a="6", slide="Count the squares: 2 rows of 3."),
         calc("6 × 4 =", "24", "Multiply", "check"),
         dict(q=wq("Circle all the factor pairs of 8.", None, None) + choices(["1 × 8", "2 × 4", "3 × 3"]), a="1 × 8 and 2 × 4",
-             slide="Which are factor pairs of 8: 1 × 8, 2 × 4, 3 × 3?"),
+             slide="Circle all the factor pairs of 8: 1 × 8, 2 × 4, 3 × 3."),
     ],
     intro=dict(
         vocab=[("area", "the space inside a shape, counted in squares"), ("cm² (square centimeter)", "a square 1 cm by 1 cm"),
@@ -83,7 +83,7 @@ L = dict(
     ],
 )
 L["student_intro"] = "In this lesson we will find the area of shapes. We will see that different shapes can have the same area."
-finish_warm(L, WARM4, "Give a multiplication chart for box 1, a ruler in inches for box 2, a place value chart for box 3 and 12 cubes for box 4.")
+finish_warm(L, WARM4, "Give a multiplication chart for box 1, a ruler in inches for box 2, a decimal grid for box 3 and a number line 3,000 to 4,000 for box 4.")
 
 L["guide_src"] = "Guide D · WRM Y6 · Spring · Block 5 · Step 1 · Shapes - same area"
 L["guide_url"] = "https://drive.google.com/file/d/1OVPUFNsZPqE3bnoxCclQj3aJ1J5LLBON/view"
@@ -92,7 +92,7 @@ L["guide"] = guide(
     dnm="the same area does not mean the same shape. Multiply length × width only for rectangles; count (or split) rectilinear shapes.",
     model="Shapes on 1 cm squared paper; rectangles from the factor pairs of the area (12: 1 × 12, 2 × 6, 3 × 4).",
     avoid="Perimeter (next step); mixing cm and cm².",
-    strands=["multiply (fluency)", "imperial measures (last week)", "decimals (last month)", "factors (last term)"],
+    strands=["multiply (fluency)", "imperial measures (last week)", "decimals (last month)", "rounding (last term)"],
     checks=["6 squares.", "6 × 4 = 24.", "1 × 8 and 2 × 4 are factor pairs of 8."],
     gate="if students confuse area and perimeter, stop: shade the inside (area) and trace the edge (perimeter) of one rectangle first.",
     vocab=[("area", "the space inside, in squares"), ("cm²", "a 1 cm square"), ("rectilinear shape", "straight sides, square corners")],
@@ -144,11 +144,11 @@ attach(L, {
     "wedo": [
         N("In this problem we check Huda’s idea.", "The shape is not a full 3 by 8 rectangle; count: 2 + 2 + 8 = 12.", ["Is it a rectangle? No.", "Count each row: 2, 2, 8.", "12 cm²: circle False."],
           "Frame: “Huda is wrong because some squares are missing.”", "Shade the missing part of the 3 by 8 rectangle.", "Agreeing with 24. Response: “Count the squares.”",
-          tools=[GR]),
+          tools=[{"k": "grid", "cols": 8, "rows": 3}]),
         N("In this problem we circle all that fit.", "A: 2 × 4 = 8. B: 3 × 3 = 9. C: 2 + 2 + 4 = 8. D: 8.", ["Find each area.", "Which are 8?", "Circle A, C, D."],
           "Frame: “A, C and D have an area of 8 cm².”", "Count with a finger.", "Circling only A. Response: “Circle all that fit.”", tell="“There can be more than 1 answer.”"),
         N("In this problem we draw a rectangle.", "6 = 1 × 6 = 2 × 3: draw 1 by 6 or 2 by 3.", ["Find a factor pair of 6.", "Draw the length.", "Draw the width.", "Count: 6."],
-          "Frame: “My rectangle is 2 cm by 3 cm.”", "Use 6 tiles first.", "Drawing a 6 by 6 square. Response: “Count the squares inside.”", tools=[GR]),
+          "Frame: “My rectangle is 2 cm by 3 cm.”", "Use 6 tiles first.", "Drawing a 6 by 6 square. Response: “Count the squares inside.”", tools=[AR(2, 3), AR(1, 6)]),
         N("In this problem we link factors and rectangles.", "Factors of 8: 1, 2, 4, 8; pairs 1 × 8 and 2 × 4 each make a rectangle.",
           ["List the factors.", "Pair them: 1 and 8, 2 and 4.", "Circle True."], "Frame: “Each factor pair makes a rectangle.”",
           "Build with 8 tiles.", "Missing 1 or 8. Response: “Start with 1 × 8.”", tools=[AR(2, 4)]),
@@ -166,10 +166,10 @@ attach(L, {
           "Frame: “The area is 15 cm².”", "Split it into 2 rectangles.", "Writing 18 (6 × 3). Response: “Some squares are missing.”", tell="“Count row by row.”"),
         N("In this problem we draw 2 rectangles.", "Factor pairs of 12: 1 × 12, 2 × 6, 3 × 4.", ["Choose 2 factor pairs.", "Draw each.", "Count: 12."],
           "Frame: “My rectangles are 2 by 6 and 3 by 4.”", "Use 12 tiles.", "Drawing 2 the same. Response: “Different lengths and widths.”",
-          tell="“Count to check: 12 squares.”", tools=[GR]),
+          tell="“Count to check: 12 squares.”", tools=[AR(2, 6), AR(3, 4)]),
         N("In this problem we do 2 steps.", "6 × 4 = 24; any rectilinear shape with 24 squares.", ["Find the area: 24.", "Draw 24 squares in a new shape.", "Count to check."],
           "Frame: “My shape has an area of 24 cm².”", "Move 24 tiles.", "Drawing 23 squares. Response: “Count again.”", tell="“Do step 1, then step 2.”",
-          reveals="Same area, different shape. Skip if overloaded.", tools=[AR(4, 6), GR]),
+          reveals="Same area, different shape. Skip if overloaded.", tools=[AR(4, 6), {"k": "grid", "cols": 16, "rows": 8}]),
         N("In this problem we find all the factor pairs.", "24: 1 × 24, 2 × 12, 3 × 8, 4 × 6.", ["Start at 1.", "Try 2, 3, 4.", "Stop when the pairs repeat."],
           "Frame: “4 by 6 has an area of 24 cm².”", "Use a multiplication chart.", "Missing 3 × 8. Response: “Try each number in order.”",
           tell="“Work in order: 1, 2, 3, 4.”", reveals="Factor pairs give all the rectangles.", tools=[AR(4, 6)]),
@@ -182,3 +182,79 @@ attach(L, {
     ],
 })
 finish(L)
+
+
+# ---- 26 Nov additions: Visual / concrete support card on every problem + warm-up notes (qw6 part 3) ----
+from lessons import _gd
+
+
+def _S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _rect(l, w):
+    return _S([f"Cover a {l} by {w} rectangle with 1 cm square tiles.", f"Count 1 row: {l}. Count the rows: {w}.", f"{w} rows of {l}: {l * w} squares = {l * w} cm²."],
+              [f"Draw it on squared paper, {l} squares long and {w} wide.", f"Write {l} × {w} = {l * w}."], "“Area counts the squares inside: rows times squares in a row.”",
+              [AR(w, l), {"k": "grid", "cols": max(l + 2, 8), "rows": max(w + 2, 6)}])
+
+
+def _same(n, pairs):
+    ps = ", ".join(f"{a} by {b}" for a, b in pairs)
+    return _S([f"Take {n} square tiles.", f"Push them into rectangles: {ps}.", f"Count the tiles each time: always {n}."],
+              [f"Draw each rectangle on squared paper. Write {n} cm² inside each."], "“Different shapes can have the same area.”",
+              [AR(b, a) for a, b in pairs][:3])
+
+
+SUP = {
+    "prereq": [_rect(3, 2), _S(["Build 4 rows of 6 cubes. Count in 6s: 24."], ["Draw a 4 by 6 array."], "“4 groups of 6.”", [AR(4, 6)]),
+               _same(8, [(1, 8), (2, 4)])],
+    "ido": [_rect(5, 4),
+            _S(["Build A with 12 tiles (3 by 4). Move the same 12 tiles into B (6 by 2).", "The tiles did not change: same area."], ["Write 12 inside A and B."], "“Same squares, different shape.”",
+               [AR(4, 3), AR(2, 6)]),
+            _same(12, [(1, 12), (2, 6), (3, 4)])],
+    "wedo": [_S(["Build the L shape with tiles: rows of 2, 2 and 8.", "Count the tiles: 12, not 24.", "Show the 3 by 8 rectangle: 12 squares are missing."], ["Shade the shape; cross out the empty part of the rectangle."],
+                "“Multiply only for a full rectangle. Count the rest.”", [{"k": "grid", "cols": 8, "rows": 3}, AR(3, 8)]),
+             _S(["Build each shape with tiles and count: A 8, B 9, C 8, D 8."], ["Write the count inside each shape."], "“Count every shape.”", [AR(2, 4), AR(3, 3), AR(1, 8)]),
+             _same(6, [(1, 6), (2, 3)]),
+             _same(8, [(1, 8), (2, 4)])],
+    "youdo": [_rect(4, 3), _rect(6, 2), _rect(7, 2),
+              _S(["Build each shape with tiles and count: A 10, B 10, C 8, D 9."], ["Write the count inside each shape."], "“Circle every shape with 10.”", [AR(2, 5), AR(2, 4)]),
+              _S(["Build the shape with tiles: rows of 3, 6 and 6.", "Or split it: 3 by 1 and 6 by 2: 3 + 12 = 15."], ["Draw a line to split it into 2 rectangles."],
+                 "“Split a rectilinear shape into rectangles.”", [AR(1, 3), AR(2, 6)]),
+              _same(12, [(1, 12), (2, 6), (3, 4)]),
+              _S(["Build 6 by 4 with 24 tiles: 24 cm².", "Move the tiles into an L or a T shape. Still 24 tiles."], ["Draw the new shape. Count to check: 24."], "“Same tiles, new shape.”",
+                 [AR(4, 6), {"k": "grid", "cols": 16, "rows": 8}]),
+              _same(24, [(1, 24), (2, 12), (3, 8), (4, 6)])],
+    "exit": [_rect(7, 3), _same(12, [(1, 12), (2, 6), (3, 4)])],
+}
+for _k, _lst in SUP.items():
+    assert len(_lst) == len(L[_k]), (_k, len(_lst), len(L[_k]))
+    for _p, _s in zip(L[_k], _lst):
+        _p["guide"] = _p["guide"] + _gd(support=_s)
+for _k, _i, _t in (("prereq", 2, [AR(1, 8), AR(2, 4)]), ("wedo", 1, [AR(2, 4), AR(3, 3)]), ("youdo", 3, [AR(2, 5), AR(2, 4)]), ("youdo", 4, [AR(1, 3), AR(2, 6)]),
+                   ("exit", 0, [AR(3, 7)]), ("exit", 1, [AR(2, 6), AR(3, 4), {"k": "grid", "cols": 16, "rows": 5}])):
+    L[_k][_i]["guide"] = _gd(tools=_t) + L[_k][_i]["guide"]
+
+L["warm4_guides"] = [
+    _gd(intro="We multiply 7 by 8.", steps=["7 × 4 = 28.", "Double: 56."], point="8 is 2 fours, so 7 × 8 is double 7 × 4.", ell="Frame: “7 times 8 is ___.”",
+        tier2="Read down the 8 column of the chart.", watch="Writing 54. Response: “Double 28.”", tools=[{"k": "multchart", "col": 8, "hit": [7, 8]}],
+        support=_S(["Build 7 rows of 8 cubes. Split each row into 4 and 4: 28 and 28."], ["Draw a 7 by 8 array split down the middle."], "“Double 7 fours.”", [AR(7, 8)])),
+    _gd(intro="We recall feet and inches.", steps=["1 foot = 12 inches.", "Write 12."], point="A foot ruler has 12 inch marks.", ell="Frame: “1 foot is 12 inches.”",
+        tier2="Count the inches on a 1 foot ruler.", watch="Writing 10 or 100. Response: “Count the inches on the ruler.”", tools=[{"k": "convert", "pair": "ft-in", "rows": [1, 2]}],
+        support=_S(["Count the inch marks on a 1 foot ruler: 12."], ["Draw a bar of 1 foot split into 12 inches."], "“12 inches in 1 foot.”",
+                   [{"k": "ruler", "unit": "in", "length": 12, "start": 0, "end": 12}])),
+    _gd(intro="We write tenths as hundredths.", steps=["0.6 is 6 tenths.", "1 tenth = 10 hundredths.", "6 tenths = 60 hundredths."], point="Each tenth is 10 hundredths, so 6 tenths is 60 hundredths.",
+        ell="Frame: “0.6 is 60 hundredths.”", tier2="Shade 6 columns of a hundred grid.", watch="Writing 6. Response: “Count the small squares.”",
+        tools=[{"k": "decimalgrid", "shaded": 60}],
+        support=_S(["Shade 6 columns of a hundred grid.", "Count the small squares: 60."], ["Write 0.6 = 0.60."], "“1 tenth is 10 hundredths.”", [{"k": "decimalgrid", "shaded": 60}])),
+    _gd(intro="We round to the nearest 1,000.", steps=["3,462 is between 3,000 and 4,000.", "Look at the hundreds: 4.", "Round down: 3,000."], point="3,462 is before the halfway point 3,500, so it is nearer 3,000.",
+        ell="Frame: “3,462 is nearer ___.”", tier2="Use the number line.", watch="Writing 4,000. Response: “Is it past 3,500?”",
+        tools=[{"k": "numberline", "from": 3000, "to": 4000, "step": 100, "labels": "all", "marks": [3462, 3500]}],
+        support=_S(["Build 3,462 with base-10. Is it nearer 3 or 4 thousands?"], ["Draw the line 3,000 to 4,000. Mark 3,500 and 3,462."], "“Which thousand is it nearer?”",
+                   [{"k": "numberline", "from": 3000, "to": 4000, "step": 100, "labels": "all", "marks": [3462, 3500]}])),
+]
+
+# the renderer shows a warm-up box note from L["warm4"][i]["guide"]
+for w, g in zip(L["warm4"], L["warm4_guides"]): w["guide"] = g

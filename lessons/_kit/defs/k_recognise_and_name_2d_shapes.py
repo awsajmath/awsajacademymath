@@ -60,7 +60,7 @@ def sh(*shapes, show=("sides", "vertices")):
 W4, WARM = w4([
     dict(q=big("3 + 2 ="), a="5", slide="3 + 2 = ___", strand="Add", when="fluency", calc=True),
     dict(q=f'Count the counters.{vis(tfn(8, cell=40))}{big("{B}")}', a="8", slide="Count the counters.", strand="Number", when="last month"),
-    dict(q=f'Circle the <b>bigger</b> number.{choices([12, 17])}', a="17", slide="Circle the bigger number: 12 or 17.", strand="Compare", when="last term"),
+    dict(q=f'Circle the <b>bigger</b> number.{choices([6, 8])}', a="8", slide="Circle the bigger number: 6 or 8.", strand="Compare", when="last term"),   # qw7: within 10 (was 12 or 17)
     dict(q=f'Count in 10s.{vis(trk([10, 20, 30, None], cell=62, h=58, fs=27))}', a="40", slide="Count in 10s: 10, 20, 30, ___", strand="Count in 10s", when="last week"),
 ])
 
@@ -157,7 +157,7 @@ L["guide"] = {
 L["warm_guide"] = _gd(intro="In this warm-up we practice 4 skills from before.",
     steps=["Read each box aloud.", "Students do box 1 and box 2.", "Then box 3 and box 4.", "Check the answers together."],
     point="Warm-up is review, not new learning. Boxes 1 and 2 are easier. Boxes 3 and 4 are harder.",
-    tier2="Read every box aloud. Help: fingers for 3 + 2; touch each counter; find both numbers on a number track; count in 10s on fingers.")
+    tier2="Read every box aloud. Help: fingers for 3 + 2; touch each counter; find 6 and 8 on a number track; count in 10s on fingers.")
 for p, g in zip(L["prereq"], [
     _gd(intro="In this problem we find the flat shape.", steps=["Look at the cube and the square.", "Can you pick it up and hold it? The cube is solid.", "Circle the square."],
         tools=[{"k": "shapes3d", "shapes": ["cube"]}, sh("square")],
@@ -178,7 +178,7 @@ L["learn_guide"] = _gd(intro="In this part we learn 3 words: 2D shape, side and 
                        tier2="Give real shape cards to hold and turn. Keep a named card of each shape on the board.")
 for p, g in zip(L["ido"], [
     _gd(intro="In this problem we name an upside-down triangle.", steps=["Trace each side: 1, 2, 3.", "Write 3.", "3 straight sides: a triangle.", "Circle triangle."],
-        tools=[{"k": "shapes2d", "shapes": ["triangle"], "rotate": 180, "show": ["sides"]}],
+        tools=[{"k": "shapes2d", "shapes": [{"name": "triangle", "rotate": 180}], "show": ["sides"]}],
         point="Upside down is still a triangle, because it still has 3 straight sides.", say="“It is upside down. Count the sides.”", student="“This is a triangle. It has 3 straight sides.”",
         ell="Point to the stem card; students echo.", tier2="Turn a real triangle card upside down and back.", watch="Saying “not a triangle” because it points down. Response: “Count the sides. Still 3?”"),
     _gd(intro="In this problem we find the squares. One square is turned.", steps=["Count the sides of each shape.", "4 sides, all the same: a square.", "B has 4 sides: 2 long, 2 short. A rectangle.", "Circle A and C."],
@@ -224,11 +224,11 @@ for p, g in zip(L["youdo"], [
         tier2="Do one color at a time: find every triangle first.", tell="“Count the sides first. Then pick the color.”",
         watch="Coloring the turned square green. Response: “Are all 4 sides the same? It is a square: blue.”"),
     _gd(intro="In this problem we name a long thin shape.", steps=["Count the sides: 1, 2, 3.", "Write 3.", "3 sides: a triangle.", "Circle triangle."],
-        tools=[{"k": "shapes2d", "shapes": ["triangle"], "rotate": 90, "show": ["sides"]}],
+        tools=[{"k": "shapes2d", "shapes": [{"name": "triangle", "regular": False, "rotate": 90}], "show": ["sides"]}],
         point="★★ A long thin triangle on its side is still a triangle.", ell="Frame: “It has 3 sides. It is a triangle.”", tier2="Lay 3 sticks on the sides.",
         tell="“It is long and on its side. Count the sides.”", watch="Circling rectangle because it is long. Response: “How many sides?”"),
     _gd(intro="In this problem we check Tiny. Tiny says a turned square is not a square.", steps=["Count the sides: 4.", "Are they all the same? Yes.", "Circle false. Write 4."],
-        tools=[{"k": "shapes2d", "shapes": ["square"], "rotate": 45, "show": ["sides"]}],
+        tools=[{"k": "shapes2d", "shapes": [{"name": "square", "rotate": 45}], "show": ["sides"]}],
         point="★★★ Turning does not change the name.", ell="Frame: “False. It is still a square.”", tier2="Turn a real square card on its corner.",
         tell="“Turn your sheet. What do you see?”", watch="Agreeing with Tiny. Response: “Turn it back. 4 sides, all the same.”", reveals="Names a square in any turn. Skip if overloaded."),
     _gd(intro="In this problem we find a flat shape on a cube.", steps=["Look at one face of the cube.", "4 sides, all the same.", "Circle square."],
@@ -260,7 +260,7 @@ _p = dict(stars=2, prompt="Color the shapes. Use the key.",
                      "Color all the triangles red: count 3 sides first.", "Color all the squares blue: 4 equal sides.",
                      "Color all the rectangles green: 2 long sides, 2 short sides.", "Color the circles yellow.",
                      "Check: every shape has a color."],
-              tools=[{"k": "shapes2d"}],
+              tools=[sh("triangle", "square", "rectangle", "circle", show=()), sh({"name": "square", "rotate": 45}, {"name": "rectangle", "rotate": 90})],
               tell="“One shape at a time. Count the sides, then color.”",
               ell="Point to each key shape and say its name and color. Frame: “This is a ___. It has ___ sides.”",
               tier2="Give cut-out shapes. Turn a square: “Is it still a square? Count the sides.”",
@@ -269,3 +269,99 @@ L["youdo"].insert(3, _p)   # the first ★★ always stays on the main sheet
 
 # R7 (page cap: the last I Do is taught on the slides only)
 L["ido"][-1]["sheet"] = False
+
+
+# ---- 26 Nov (qw7): Visual / concrete support card on every problem, warm-up teacher wording and tools
+def S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def add_support(L, cards):
+    for sec, lst in cards.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, s in zip(L[sec], lst):
+            p["guide"] = str(p["guide"]) + _gd(support=s)
+
+
+def STICKS(n, name, extra=""):
+    return S([f"Lay {n} straws or sticks on the shape, one on each side.", f"Count the sticks: {n}." + extra, f"{n} sides: a {name}."],
+             ["Draw the shape.", "Number each side as you trace it.", f"Write {n} and the name."],
+             f"“We count the straight sides to name it. {n} sides: a {name}.”", None)
+
+
+def FIND(name, rule, letters, tools):
+    return S([f"Give paper copies of the shapes.", f"Lay sticks on the sides of each one. {rule}", f"Put the {name}s in a hoop: {letters}."],
+             ["Trace each shape with a finger.", "Write the number of sides in each one.", f"Ring the {name}s."],
+             f"“{rule} Turning and size do not change the name.”", tools)
+
+
+add_support(L, {
+    "prereq": [
+        S(["Hold a real cube and a paper square.", "Lay them on the table. Lift each one.", "The paper square is flat."], ["Draw the square.", "Draw a box for the cube."],
+          "“A 2D shape is flat. A cube is solid.”", [{"k": "shapes3d", "shapes": ["cube"], "show": ["faces2d"]}, sh("square")]),
+        S(["Lay 3 sticks on a paper triangle, one on each side.", "Count the sticks: 3."], ["Draw the triangle.", "Number each side: 1, 2, 3."], "“3 straight sides.”", [sh("triangle")]),
+        S(["Lay 4 sticks on a paper square, one on each side.", "Count the sticks: 4."], ["Draw the square.", "Number each side: 1, 2, 3, 4."], "“4 straight sides.”", [sh("square")]),
+    ],
+    "ido": [
+        S(["Hold a paper triangle upside down.", "Lay 3 sticks on its sides. Count: 3.", "Turn it the other way: still 3 sticks."], ["Draw the upside-down triangle.", "Number its sides: 1, 2, 3."],
+          "“Upside down, it still has 3 straight sides: a triangle.”", [{"k": "shapes2d", "shapes": [{"name": "triangle", "rotate": 180}], "show": ["sides"]}]),
+        S(["Lay 4 equal sticks round each square card.", "Turn card C back: it is a square.", "B needs 2 long and 2 short sticks: a rectangle."], ["Draw the 4 shapes.", "Mark each side long or short.", "Ring the ones with 4 equal sides: A and C."],
+          "“4 sides, all the same: a square, in any turn.”", [sh("square", "rectangle", {"name": "square", "rotate": 45})]),
+    ],
+    "wedo": [
+        FIND("circle", "A circle is round all the way, with no straight sides.", "A and D", [sh("circle", "oval", "semicircle")]),
+        FIND("triangle", "3 sticks: a triangle.", "A and C", [sh("triangle", "pentagon", {"name": "triangle", "rotate": 180})]),
+        S(["Lay sticks on the sides of the house shape.", "Count the sticks: 5.", "A triangle needs only 3 sticks."], ["Draw the house.", "Number its sides: 1 to 5."],
+          "“It has 5 sides, so it is not a triangle. Tiny is wrong.”", [sh("pentagon", "triangle")]),
+        S(["Press the end of a real can in play dough.", "Look at the print: round and flat."], ["Draw round the end of a can on paper.", "Name it: circle."],
+          "“The flat end of the can is a circle.”", [{"k": "shapes3d", "shapes": ["cylinder"], "show": ["faces2d"]}, sh("circle")]),
+    ],
+    "youdo": [
+        S(["Hold a paper circle.", "Run a finger round it: no corners, no straight sides."], ["Draw round a circle card.", "Write circle."], "“Round all the way: a circle.”", [sh("circle")]),
+        S(["Lay 2 long and 2 short sticks on the shape.", "Count: 4 sides."], ["Draw the shape.", "Mark the 2 long sides and the 2 short sides."], "“4 sides, 2 long and 2 short: a rectangle.”", [sh("rectangle")]),
+        FIND("triangle", "3 sticks: a triangle.", "A and C", [sh("triangle", "square", "right triangle", "circle")]),
+        S(["Give cut-out shapes like the picture.", "Lay sticks on each one and count the sides.", "Put each one on its color in the key."], ["Draw the key: 4 shapes, 4 colors.", "Write the number of sides in each shape, then color."],
+          "“Count the sides, then color. Turned or small, the name stays the same.”", [sh("triangle", "square", "rectangle", "circle", show=())]),
+        FIND("square", "4 equal sticks: a square. 2 long and 2 short: a rectangle.", "B and C", [sh({"name": "square", "rotate": 20}, "square", "rectangle")]),
+        S(["Give cut-out copies of the 8 shapes.", "Lay sticks on each one and count the sides.", "Sort them into 4 hoops: triangles, squares, rectangles, circles."], ["Write the number of sides in each shape.", "Color by the number of sides."],
+          "“The sides name the shape, so the color follows the name.”", [sh("triangle", "square", "rectangle", "circle")]),
+        dict(STICKS(3, "triangle", " It is long and on its side."), tools=[{"k": "shapes2d", "shapes": [{"name": "triangle", "regular": False, "rotate": 90}], "show": ["sides"]}]),
+        S(["Hold a square card on its corner.", "Lay 4 equal sticks on it.", "Turn it back: still a square."], ["Draw the turned square.", "Mark each side the same."],
+          "“Turning does not change the name. Tiny is wrong.”", [{"k": "shapes2d", "shapes": [{"name": "square", "rotate": 45}], "show": ["sides"]}]),
+        S(["Press a face of a real cube in play dough.", "Count the sides of the print: 4, all the same."], ["Draw round a face of a cube.", "Write square."],
+          "“Each flat face of a cube is a square.”", [{"k": "shapes3d", "shapes": ["cube"], "show": ["faces2d"]}, sh("square")]),
+    ],
+    "exit": [
+        S(["Hold a square card on its corner.", "Lay 4 equal sticks on it. Count: 4."], ["Draw the turned square.", "Number its sides: 1 to 4."],
+          "“4 sides, all the same: a square.”", [{"k": "shapes2d", "shapes": [{"name": "square", "rotate": 45}], "show": ["sides"]}]),
+        FIND("triangle", "3 sticks: a triangle.", "B and C", [sh("pentagon", "triangle", {"name": "triangle", "regular": False})]),
+    ],
+})
+for sec in ("prereq", "ido", "wedo", "youdo", "exit"):
+    for p in L[sec]:
+        assert "gsupport" in str(p["guide"])
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we add 3 and 2.", steps=["Show 3 fingers.", "Put up 2 more.", "Count all: 5."],
+        point="Adding puts 2 parts together: 3 and 2 make 5.", ell="Frame: “3 plus 2 is equal to 5.”", tier2="Use 3 and 2 cubes.",
+        watch="Writing 1 (takes away). Response: “Plus means put together.”", tools=[{"k": "fingers", "n": 5}, {"k": "partwhole", "whole": 5, "parts": [3, 2]}],
+        support=S(["Put 3 red and 2 yellow counters in a row.", "Count all: 5."], ["Draw 3 dots and 2 dots.", "Count all: 5."],
+                  "“3 and 2 more is 5.”", [{"k": "tenframe", "count": 5}, {"k": "partwhole", "whole": 5, "parts": [3, 2]}])),
+    _gd(intro="In this box we count counters.", steps=["Touch each counter once.", "Say one number for each.", "Write the last number: 8."],
+        point="The last number we say tells how many: 8.", ell="Frame: “There are 8 counters.”", tier2="Put real counters on a ten frame.",
+        watch="Counting a counter twice. Response: “Touch each one once.”", tools=[{"k": "tenframe", "count": 8}],
+        support=S(["Put 8 counters on a ten frame.", "Move each one as you count: 1 to 8."], ["Draw a ten frame with 8 dots.", "2 squares are empty: 8."],
+                  "“The last number tells how many: 8.”", [{"k": "tenframe", "count": 8}])),
+    _gd(intro="In this box we find the bigger number.", steps=["Read 6 and 8.", "Find them on a number track.", "8 comes later: circle 8."],
+        point="On a number track the bigger number comes later. 8 is more than 6.", ell="Frame: “8 is bigger than 6.”", tier2="Build towers of 6 and 8. Which is taller?",
+        watch="Circling 6. Response: “Bigger means more. Which tower is taller?”", tools=[{"k": "compare", "a": 6, "b": 8}],
+        support=S(["Build a tower of 6 cubes and a tower of 8.", "Stand them side by side.", "The taller tower is 8: bigger."], ["Draw a track 0 to 10.", "Ring 6 and 8. 8 comes later."],
+                  "“The bigger number has more: 8.”", [{"k": "compare", "a": 6, "b": 8}, {"k": "numbertrack", "from": 0, "to": 10}])),
+    _gd(intro="In this box we count in 10s.", steps=["Say 10, 20, 30.", "Say the next ten.", "Write 40."],
+        point="Counting in 10s adds 1 ten each time: 3 tens, then 4 tens.", ell="Frame: “10, 20, 30, 40.”", tier2="Count bundles of 10 straws.",
+        watch="Writing 31. Response: “We count in 10s, not 1s.”", tools=[{"k": "hundred", "multiples": 10, "window": [1, 50]}],
+        support=S(["Lay out bundles of 10 straws one at a time: 10, 20, 30.", "Add 1 more bundle: 40."], ["Point down the last column of the hundred square: 10, 20, 30.", "The next one: 40."],
+                  "“1 more ten each time: 40.”", [{"k": "bundles", "tens": 4, "ones": 0}, {"k": "hundred", "multiples": 10, "window": [1, 50]}])),
+]

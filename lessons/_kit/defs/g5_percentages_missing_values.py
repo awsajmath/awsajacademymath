@@ -43,7 +43,7 @@ L = dict(
         dict(prompt="25% of a number is 250. Find the number.", svg=pb(4, top="?", cells=["250", None, None, None], shade=1),
              work=fr("25% of {B} = 250"), a="1,000", notes="4 lots of 25% make 100%. 250 × 4 = 1,000."),
         dict(wide=True, prompt="30% of a number is 210. Find the number.", svg=pb(10, top="?", shade=3, brace=(0, 2, "30% = 210")),
-             work=frs("10% = 210 ÷ 3 = {B}", "100% = {B}"), a="70; 700",
+             work=frs("210 ÷ 3 = {B}", "So 10% = {B}", "100% = {B}"), a="70; 70; 700",
              notes="30% is 3 lots of 10%, so 10% is 210 ÷ 3 = 70. 10 lots of 10% make 100%: 70 × 10 = 700."),
     ],
     wedo=[
@@ -176,8 +176,108 @@ attach(L, {
     ],
     "exit": [
         N("In this problem we find the whole from 25%.", "45 × 4 = 180.", ["× 4."], "Read the question aloud.", "Read aloud; no prompting.",
-          "Writing 11.25. Note it.", reveals="The whole from a simple percent."),
+          "Writing 11.25. Note it.", reveals="The whole from a simple percent.", tools=[{"k": "barmodel", "mode": "share", "total": "?", "groups": 4, "each": 45, "answer": 180}]),
         N("In this problem we go through 1%.", "90 ÷ 15 = 6; 6 × 100 = 600.", ["÷ 15.", "× 100."], "Read the question aloud.", "Read aloud.",
-          "90 × 15. Note it.", reveals="The whole from a harder percent via 1%."),
+          "90 × 15. Note it.", reveals="The whole from a harder percent via 1%.", tools=[{"k": "decimalgrid", "grid": 100, "shaded": 15}, {"k": "column", "op": "÷", "a": 90, "b": 15}]),
     ],
 })
+
+
+# ---------- 26 Nov additions (qw6): support card on every problem, warm-up guides with tools ----------
+from lessons import _gd
+
+
+def _sup(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return _gd(support=d)
+
+
+def _cards(kind, cards):
+    assert len(cards) == len(L[kind]), (kind, len(cards), len(L[kind]))
+    for p, c in zip(L[kind], cards):
+        p["guide"] = p.get("guide", "") + c
+
+
+import json as _json, html as _html, re as _re
+
+
+def _whole_unknown(p):
+    """qw6: in a find-the-whole problem the bar model tool opened with the whole already shown; make it the "?" (tap to show)."""
+    def fix(m):
+        t = _json.loads(_html.unescape(m.group(1)))
+        for d in t:
+            if d.get("k") == "barmodel" and d.get("mode") == "share" and isinstance(d.get("total"), (int, float)):
+                d["answer"] = d["total"]; d["total"] = "?"
+        return f'data-tools="{_html.escape(_json.dumps(t))}"'
+    p["guide"] = _re.sub(r'data-tools="([^"]*)"', fix, p["guide"], count=1)
+
+
+for _k, _ix in (("ido", (0, 1, 2)), ("wedo", (0, 1, 3)), ("youdo", (0, 1, 2, 3, 6, 7))):
+    for _i in _ix:
+        _whole_unknown(L[_k][_i])
+
+SHW = lambda pct, part, whole: {"k": "barmodel", "mode": "share", "total": "?", "groups": 100 // pct if 100 % pct == 0 else 10, "each": part if 100 % pct == 0 else part * 10 // pct, "answer": whole}
+
+
+def WH(pct, part, whole, via=None):
+    """support: pct% of the whole is part; find the whole."""
+    if 100 % pct == 0:
+        n = 100 // pct
+        conc = [f"Make 1 tower of {part} cubes (or a {part} card): it is {pct}%.", f"{pct}% fits into 100% {n} times: make {n} equal towers.", f"Count them all: {n} × {part} = {whole:,}."]
+        vis = [f"Bar model: {n} equal parts, one labeled {part}.", f"The whole bar: {part} × {n} = {whole:,}."]
+        say = f"“{n} lots of {pct}% make 100%. So {n} lots of {part}.”"
+    else:
+        u = 10 if pct % 10 == 0 else 1
+        k = pct // u
+        one = part // k
+        conc = [f"{pct}% is {k} lots of {u}%. Share {part} counters into {k} groups: {u}% = {one}.", f"100% is {100 // u} lots of {u}%: {one} × {100 // u} = {whole:,}."]
+        vis = [f"Bar of 10 parts (or a hundred square): shade {pct}%. Label it {part}.", f"Each {u}% is {one}. Fill the whole bar."]
+        say = f"“Find {u}% first. Then make 100%.”"
+    if via: conc.append(via)
+    return _sup(conc, vis, say, [SHW(pct, part, whole), {"k": "decimalgrid", "grid": 100, "shaded": pct}])
+
+
+_cards("prereq", [
+    _sup(["Make 350 with counters: 3 hundreds, 5 tens.", "Share into 10 equal groups: 35 each."], ["Bar of 350 in 10 equal parts."], "“10% is 1 of 10 equal parts.”",
+         [{"k": "barmodel", "mode": "share", "total": 350, "groups": 10, "each": "?", "answer": 35}]),
+    _sup(["Cut a hundred square into 25% pieces.", "Count the pieces: 4."], ["Bar of 100% in 4 parts of 25%."], "“4 quarters make a whole.”",
+         [{"k": "barmodel", "mode": "share", "total": 100, "groups": "?", "each": 25, "answer": 4}, {"k": "decimalgrid", "grid": 100, "shaded": 25}]),
+    _sup(["Make 70 with 7 ten counters.", "Make it 10 times bigger: exchange each 10 for 100: 700."], ["Place value chart: 7 moves from tens to hundreds."],
+         "“10 times bigger: each digit is worth 10 times as much.”", [{"k": "pvchart", "cols": ["H", "T", "O"], "digits": 70}, {"k": "pvchart", "cols": ["H", "T", "O"], "digits": 700}]),
+])
+_cards("ido", [WH(50, 250, 500), WH(25, 250, 1000), WH(30, 210, 700)])
+_cards("wedo", [WH(10, 342, 3420), WH(10, 200, 2000, "Tiny divided, but the whole must be bigger than the part: 200 × 10."), WH(12, 36, 300), WH(25, 35, 140)])
+_cards("youdo", [WH(25, 60, 240), WH(50, 342, 684), WH(20, 30, 150),
+                 _sup(["20% = 60: 5 towers of 60 make 100%: 300.", "10% = 40: 10 towers of 40 make 100%: 400."], ["Two bars: 5 parts of 60; 10 parts of 40."],
+                      "“How many lots of the percent make 100%?”", [SHW(20, 60, 300), SHW(10, 40, 400)]),
+                 _sup(["Share 400 into equal parts until 1 part is 100: 4 parts, so 25%.", "Share 300 into parts of 30: 10 parts, so 10%."],
+                      ["Bar of 400 in 4 parts; bar of 300 in 10 parts."], "“How many of the part fit in the whole?”",
+                      [{"k": "barmodel", "mode": "share", "total": 400, "groups": "?", "each": 100, "answer": 4}, {"k": "barmodel", "mode": "share", "total": 300, "groups": "?", "each": 30, "answer": 10}]),
+                 _sup(["Check each one with counters: 80 in 2 groups (40).", "40 in 4 groups is 10, not 80.", "300 in 10 groups is 30. 40 in 4 groups is 10; 3 groups is 30."],
+                      ["Bar models for each line."], "“A part is never bigger than the whole.”",
+                      [{"k": "barmodel", "mode": "share", "total": 80, "groups": 2, "each": "?", "answer": 40}, {"k": "barmodel", "mode": "share", "total": 40, "groups": 4, "each": "?", "answer": 10}]),
+                 WH(40, 188, 470, "Girls are the other 60%: 470 − 188 = 282."),
+                 WH(60, 30, 50, "Hamad's 18 is smaller than 30. The whole must be bigger than the part.")])
+_cards("exit", [WH(25, 45, 180), WH(15, 90, 600)])
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we divide a 3-digit number by 6.", steps=["720 is 72 tens.", "72 tens ÷ 6 = 12 tens.", "120."], point="72 ÷ 6 = 12, so 72 tens ÷ 6 = 12 tens.",
+        ell="Frame: “720 divided by 6 is ___.”", tier2="Multiplication chart: 6 × 12.", watch="Writing 12 or 1,200.", tools=[{"k": "column", "op": "÷", "a": 720, "b": 6, "layout": "short"}],
+        support=dict(concrete=["Make 720 with 72 ten counters.", "Share into 6 groups: 12 tens each.", "12 tens = 120."], visual=["Bar of 720 in 6 parts of 120."],
+                     say="“Think in tens: 72 tens.”", tools=[{"k": "barmodel", "mode": "share", "total": 720, "groups": 6, "each": "?", "answer": 120}])),
+    _gd(intro="In this box we find 25% of an amount.", steps=["25% is 1 quarter.", "80 ÷ 4 = 20."], point="25 out of 100 is 1 out of 4 equal parts.",
+        ell="Frame: “25% of 80 is ___.”", tier2="Bar of 80 in 4 parts.", watch="Writing 25 or 320.", tools=[{"k": "barmodel", "mode": "share", "total": 80, "groups": 4, "each": "?", "answer": 20}],
+        support=dict(concrete=["Take 80 counters.", "Share into 4 groups: 20."], visual=["Bar of 80 in 4 parts of 20."], say="“25% is a quarter.”",
+                     tools=[{"k": "barmodel", "mode": "share", "total": 80, "groups": 4, "each": "?", "answer": 20}])),
+    _gd(intro="In this box we solve an equation.", steps=["4y means 4 × y.", "4 × ? = 36.", "y = 9."], point="4y = 36 means 4 equal groups make 36.",
+        ell="Frame: “y is ___.”", tier2="Bar of 36 in 4 parts.", watch="Writing 32 (36 − 4).", tools=[{"k": "barmodel", "mode": "share", "total": 36, "groups": 4, "each": "?", "answer": 9}],
+        support=dict(concrete=["Take 36 cubes.", "Share into 4 bags (4 y's).", "Each bag: 9."], visual=["Bar: y | y | y | y = 36."], say="“4 equal bags make 36.”",
+                     tools=[{"k": "equalgroups", "groups": 4, "each": 9, "total": 36}])),
+    _gd(intro="In this box we round to 1 decimal place.", steps=["4.67 is between 4.6 and 4.7.", "Look at the hundredths: 7.", "Round up: 4.7."], point="4.67 is closer to 4.7.",
+        ell="Frame: “4.67 is closer to ___.”", tier2="Number line 4.6 to 4.7.", watch="Writing 4.6 or 5.",
+        tools=[{"k": "numberline", "from": 4.6, "to": 4.7, "step": 0.01, "decimals": 2, "marks": [4.67]}],
+        support=dict(concrete=["Shade 4.67 on decimal grids.", "67 hundredths is closer to 70 than 60."], visual=["Number line 4.6 to 4.7 with 4.67 marked."], say="“Which tenth is closer?”",
+                     tools=[{"k": "numberline", "from": 4.6, "to": 4.7, "step": 0.01, "decimals": 2, "marks": [4.67]}, {"k": "decimalgrid", "shaded": 67}])),
+]
+for w, g in zip(L["warm4"], L["warm4_guides"]): w["guide"] = g

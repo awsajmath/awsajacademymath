@@ -138,11 +138,11 @@ for p, g in zip(L["prereq"], [
 
 for p, g in zip(L["ido"], [
     _gd(point="1 more in a story: add one, the next number.", say="“13 and 1 more is 14.”", student="“1 more than 13 is 14.”",
-        steps="1. Count the balls in fives: 5, 10, 11, 12, 13. 2. Point to the new ball. 3. Say the next number: 14.",
+        steps=["Count the balls in fives: 5, 10, 11, 12, 13.", "Point to the new ball.", "Say the next number: 14."],
         ell="Point to the yellow ring: “new, 1 more.” Students echo the stem.", tier2="Students take 13 cubes and add 1 cube.",
         watch="Counting all from 1. Say: “We know there are 13. Say 13, then the next number.”"),
     _gd(point="1 less in a story: take one, the number before.", say="“Max eats 1. 11, then 10.”", student="“1 less than 11 is 10.”",
-        steps="1. Count 11 apples. 2. Cross out 1. 3. Count back 1: 10.",
+        steps=["Count 11 apples.", "Cross out 1.", "Count back 1: 10."],
         ell="Gesture “take away”: lift one finger off. Frame: “1 less than 11 is 10.”", tier2="Students take 1 cube off a tower of 11 and count.",
         watch="Saying 12 (adding). Say: “Max eats 1. Are there more or fewer apples now?”"),
 ]): p["guide"] = g
@@ -164,29 +164,29 @@ for p, g in zip(L["wedo"], [
 ]): p["guide"] = g
 
 for p, g in zip(L["youdo"], [
-    _gd(point="1 more: 1 more child sits down. 14.", steps="1. Count the children in fives: 5, 10, 13. 2. 1 more sits down. 3. Say the next number: 14.",
+    _gd(point="1 more: 1 more child sits down. 14.", steps=["Count the children in fives: 5, 10, 13.", "1 more sits down.", "Say the next number: 14."],
         tell="“Count in fives first. Then say the next number.”", ell="Frame: “1 more than 13 is 14.”",
         tier2="Give 13 cubes and 1 more cube.", watch="Writing 13 (not adding). Say: “1 more child came. Is it more now?”"),
-    _gd(point="1 less: 1 car goes. 14.", steps="1. Count the cars: 5, 10, 15. 2. 1 car goes: cross it out. 3. Say the number before: 14.",
+    _gd(point="1 less: 1 car goes. 14.", steps=["Count the cars: 5, 10, 15.", "1 car goes: cross it out.", "Say the number before: 14."],
         tell="“1 car goes, so there are fewer. Count back 1.”", ell="Gesture “goes”: wave goodbye. Frame: “1 less than 15 is 14.”",
         tier2="Line up 15 toy cars or cubes and take 1 away.", watch="Writing 16. Say: “A car goes away. More or fewer cars?”"),
-    _gd(point="Track: 1 more than 14 is 1 step right: 15.", steps="1. Find 14. 2. Step 1 to the right. 3. Color 15. 4. Write 15.",
+    _gd(point="Track: 1 more than 14 is 1 step right: 15.", steps=["Find 14.", "Step 1 to the right.", "Color 15.", "Write 15."],
         tell="“1 more: step right. Color the number you land on.”", ell="Point right: “after”. Frame: “1 more than 14 is 15.”",
         tier2="Put a counter on 14, slide it 1 box, then color.", watch="Coloring 14 or 13. Say: “Start at 14. Move ONE box right.”"),
-    _gd(point="★★ Add 1 counter in your head or draw it: 1 more than 17 is 18.", steps="1. 1 full frame: 10. 2. Count on to 17. 3. Draw 1 more counter. 4. Write 18.",
+    _gd(point="★★ Add 1 counter in your head or draw it: 1 more than 17 is 18.", steps=["1 full frame: 10.", "Count on to 17.", "Draw 1 more counter.", "Write 18."],
         tell="“Draw the new counter in the next empty box.”", ell="Frame: “1 more than 17 is 18.”",
         tier2="Real counters on a ten frame: add 1.", watch="Writing 16 (taking). Say: “More: add one counter.”"),
-    _gd(point="★★ Track: 1 less than 20 is 1 step left: 19.", steps="1. Find 20. 2. Step 1 to the left. 3. Write 19.",
+    _gd(point="★★ Track: 1 less than 20 is 1 step left: 19.", steps=["Find 20.", "Step 1 to the left.", "Write 19."],
         tell="“Less: step left. Both digits change here.”", ell="Point left: “before”. Frame: “1 less than 20 is 19.”",
         tier2="Count back on fingers: 20, 19.", watch="Writing 21 or 10. Say: “One step left: the number before 20.”"),
-    _gd(point="★★ The table: 1 less and 1 more than 15 (1 ten and 5 ones).", steps="1. Count the base 10: 1 ten and 5 ones: 15. 2. 1 less: 14. 3. 1 more: 16.",
+    _gd(point="★★ The table: 1 less and 1 more than 15 (1 ten and 5 ones).", steps=["Count the base 10: 1 ten and 5 ones: 15.", "1 less: 14.", "1 more: 16."],
         tell="“Change a ONE, not the ten.”", ell="Point to the headings: “1 less”, “1 more”. Read them with students.",
         tier2="Build 15 with a rod and 5 cubes; take a cube, then add a cube.", watch="Writing 5 and 25 (changing the ten). Say: “1 is a small cube, not the rod.”"),
-    _gd(point="★★★ Work backwards: 1 less than Alex's number is 15, so the number is 16.", steps="1. 15 is 1 less than the number. 2. So the number is 1 more than 15. 3. Step right: 16. 4. Check: 1 less than 16 is 15.",
+    _gd(point="★★★ Work backwards: 1 less than Alex's number is 15, so the number is 16.", steps=["15 is 1 less than the number.", "So the number is 1 more than 15.", "Step right: 16.", "Check: 1 less than 16 is 15."],
         tell="“Check your answer: say the stem with your number.”", ell="Read Alex's words twice. Frame: “Alex's number is ___.”",
         tier2="Forced choice: 14 or 16? Check each with the track.", watch="Answering 14. Say: “Check: is 1 less than 14 equal to 15?”",
         reveals="Reasons backwards. Skip if overloaded."),
-    _gd(point="★★★ Numbers 2 apart make it true: 1 less than 12 is 11, and 1 more than 10 is 11.", steps="1. Pick a number, like 12. 2. Find 1 less: 11. 3. Find the number 1 more is 11: 10. 4. Write 12 and 10.",
+    _gd(point="★★★ Numbers 2 apart make it true: 1 less than 12 is 11, and 1 more than 10 is 11.", steps=["Pick a number, like 12.", "Find 1 less: 11.", "Find the number 1 more is 11: 10.", "Write 12 and 10."],
         tell="“Both sides must make the same number.”", ell="Frame: “1 less than 12 is 11. 1 more than 10 is 11.”",
         tier2="Give the first number (12). Students find the second with the track.", watch="Writing the same number twice (12 and 12). Say: “1 less than 12 is 11. 1 more than 12 is 13. Same?”",
         reveals="Sees that the 2 numbers are 2 apart. Skip if overloaded."),
@@ -210,3 +210,87 @@ intros(L,
            "In this problem we add 1 more counter.", "In this problem we find 1 less than 20.", "In this problem we find 1 less and 1 more than 15.",
            "In this problem we find Alex's number.", "In this problem we complete the sentence."],
     exit=["In this problem we find 1 more and 1 less.", "In this problem we say it both ways."])
+
+# ---------- 26 Nov additions (QA qw1 w4): per-problem tools + Visual / concrete support card ----------
+NT = lambda a, b, **k: dict(k="numbertrack", **{"from": a, "to": b}, **k)
+TF = lambda n: {"k": "tenframe", "count": n, "frames": 2 if n > 10 else 1}
+
+
+def _mo(a, less=False, story=None):
+    """Support for 1 more / 1 less than a (cubes + ten frame drawing)."""
+    b = a - 1 if less else a + 1
+    w = "1 less" if less else "1 more"
+    con = [f"Build {a} with cubes: a tower of 10 and {a - 10} more." if a > 10 else f"Put {a} cubes in a line.",
+           "Take 1 cube away." if less else "Add 1 cube.", f"Count: {b}."]
+    vis = [f"Draw a number track. Ring {a}.", f"Draw 1 hop to the {'left' if less else 'right'}.", f"Write {b}."]
+    say = (f"“We took 1 away, so there is 1 fewer. {w} than {a} is {b}, the number before.”" if less
+           else f"“We added 1, so there is 1 more. {w} than {a} is {b}, the next number.”")
+    return dict(concrete=con, visual=vis, say=say, tools=[TF(a), NT(max(a - 3, 0), min(a + 3, 20), marker=a)])
+
+
+_SUP = {
+    "prereq": [
+        dict(concrete=["Lay number cards 16 to 20 in a row.", "Point to 18.", "Pick up the next card: 19."],
+             visual=["Draw a track 16 to 20. Ring 18.", "Hop 1 box right: 19."], say="“After means the next number when we count: 18, 19.”",
+             tools=[NT(15, 20, marker=18), {"k": "numcards", "from": 15, "to": 20}]),
+        dict(concrete=["Lay number cards 7 to 12 in a row.", "Point to 10.", "Pick up the card just before: 9."],
+             visual=["Draw a track 7 to 12. Ring 10.", "Hop 1 box left: 9."], say="“Before means the number we say just before: 9, 10.”",
+             tools=[NT(7, 12, marker=10), {"k": "numcards", "from": 7, "to": 12}]),
+        _mo(6),
+    ],
+    "ido": [_mo(13), _mo(11, less=True)],
+    "wedo": [_mo(19, less=True), _mo(12), _mo(20, less=True),
+             dict(concrete=["Put a counter on 14 on a floor track.", "1 more than Mo's number is 14, so step 1 back.", "Read the box: 13. Check: 13 and 1 more is 14."],
+                  visual=["Draw a track 10 to 15. Ring 14.", "Draw 1 hop left to 13.", "Write 13."],
+                  say="“14 is 1 more. So Mo's number is 1 less: 13.”", tools=[NT(10, 15, marker=14), TF(13)])],
+    "youdo": [_mo(13), _mo(15, less=True), _mo(14), _mo(17), _mo(20, less=True),
+              dict(concrete=["Build 15: 1 rod (10) and 5 cubes.", "Take 1 cube: 14. Put it back.", "Add 1 cube: 16."],
+                   visual=["Draw a track 13 to 17. Ring 15.", "Hop left: 14. Hop right: 16.", "Write 14 and 16."],
+                   say="“Only the ones change. 1 less is 14. 1 more is 16.”", tools=[{"k": "bundles", "tens": 1, "ones": 5}, NT(13, 17, marker=15)]),
+              dict(concrete=["Put a counter on 15 on a floor track.", "15 is 1 less than Alex's number, so step 1 forward.", "Read the box: 16. Check: 1 less than 16 is 15."],
+                   visual=["Draw a track 13 to 17. Ring 15.", "Draw 1 hop right to 16.", "Write 16."],
+                   say="“15 is 1 less. So Alex's number is 1 more: 16.”", tools=[NT(13, 17, marker=15), TF(16)]),
+              dict(concrete=["Put counters on 10, 11 and 12 on a track.", "Hop from 12 one step left: 11.", "Hop from 10 one step right: 11. Both land on 11."],
+                   visual=["Draw a track 10 to 12.", "Draw a hop left from 12 and a hop right from 10.", "Both hops meet at 11."],
+                   say="“1 less than 12 is 11. 1 more than 10 is 11. They are the same.”", tools=[NT(10, 20, marker=11)])],
+    "exit": [dict(concrete=["Make 17 with cubes. Add 1: 18.", "Make 20 with cubes. Take 1: 19."],
+                  visual=["On the track, ring 17 and hop right: 18.", "Ring 20 and hop left: 19."],
+                  say="“More: add 1, step right. Less: take 1, step left.”", tools=[NT(14, 20, marker=17), TF(20)]),
+             dict(concrete=["Make 12 with cubes. Add 1: 13. So 13 is 1 more than 12.", "Take 1 off 13: 12. So 12 is 1 less than 13."],
+                  visual=["Draw a track 11 to 14.", "Ring 12 and 13. Draw a hop each way."],
+                  say="“12 and 13 are next to each other. 13 is 1 more. 12 is 1 less.”", tools=[NT(11, 14, marker=12)])],
+}
+for _k, _lst in _SUP.items():
+    assert len(_lst) == len(L[_k]), (_k, len(_lst), len(L[_k]))
+    for _p, _s in zip(L[_k], _lst):
+        _g = _p["guide"]
+        if not _g.startswith('<div class="gtools"'): _g = _gd(tools=_s["tools"]) + _g
+        _p["guide"] = _g + _gd(support=_s)
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we count the counters.", steps=["Count the full row: 5.", "Count on: 6, 7, 8.", "Write 8."],
+        point="The last number we say tells how many: 8.", ell="Frame: “There are 8 counters.”", tier2="Count real counters on a ten frame.",
+        watch="Counting the empty boxes. Say: “Count only the red counters.”", tools=[TF(8)],
+        support=dict(concrete=["Put 8 counters on a ten frame.", "Touch each one once and count.", "Say the last number: 8."],
+                     visual=["Draw a ten frame. Draw 5 dots on top and 3 below.", "5 and 3 more: 8."], say="“5 on top, then 6, 7, 8. There are 8.”",
+                     tools=[TF(8), {"k": "counters", "n": 8}])),
+    _gd(intro="In this box we find the circle.", steps=["Look at each shape.", "Find the round shape with no corners.", "Circle it."],
+        point="A circle is round. It has no straight sides and no corners.", ell="Frame: “This is a circle. It is round.”",
+        tier2="Hold a real circle, square and triangle. Trace the edges.", watch="Circling the square. Say: “Does it have corners?”",
+        tools=[{"k": "shapes2d", "shapes": ["square", "circle", "triangle"]}],
+        support=dict(concrete=["Give a square, circle and triangle block.", "Run a finger around each edge.", "The circle has no corners."],
+                     visual=["Put a dot on each corner.", "The shape with 0 dots is the circle."], say="“A circle is round. It has no corners.”",
+                     tools=[{"k": "shapes2d", "shapes": ["square", "circle", "triangle"], "show": ["vertices"]}])),
+    _gd(intro="In this box we compare 12 and 17.", steps=["Find 12 and 17 on the track.", "The one further on is bigger.", "Circle 17."],
+        point="17 comes after 12 when we count, so 17 is bigger.", ell="Frame: “17 is bigger than 12.”", tier2="Count on a 0 to 20 track with a finger.",
+        watch="Circling 12. Say: “Which do we say later when we count?”", tools=[{"k": "compare", "a": 12, "b": 17}],
+        support=dict(concrete=["Build towers of 12 and 17 cubes.", "Stand them side by side.", "The taller tower is 17."],
+                     visual=["Draw a track 10 to 20.", "Ring 12 and 17. 17 is further along."], say="“17 has more. 17 is bigger than 12.”",
+                     tools=[{"k": "compare", "a": 12, "b": 17}, NT(10, 20)])),
+    _gd(intro="In this box we put 5 and 3 together.", steps=["Count the red: 5.", "Count on the yellow: 6, 7, 8.", "Write 8."],
+        point="5 and 3 make 8: the parts go together to make the whole.", ell="Frame: “5 and 3 make 8.”", tier2="Use red and yellow counters on a ten frame.",
+        watch="Writing 3 or 5 (one part). Say: “How many in all? Count them all.”", tools=[{"k": "tenframe", "count": 8}],
+        support=dict(concrete=["Put 5 red counters on a ten frame.", "Add 3 yellow counters.", "Count all: 8."],
+                     visual=["Draw a part-whole: parts 5 and 3.", "Draw 5 dots and 3 dots. Count all: 8."], say="“5 and 3 more make 8 in all.”",
+                     tools=[{"k": "partwhole", "whole": 8, "parts": [5, 3]}, {"k": "dotcards", "n": 8, "parts": [5, 3]}])),
+]

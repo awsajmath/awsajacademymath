@@ -12,8 +12,8 @@ BAR = lambda a: mbar(1, [a, None], w=600, h=74, fs=34)
 
 WARM4 = [
     calc("8 × 7 =", "56", "Multiplication facts", "fluency"),
-    Wm(wq("Complete.") + big("0.6 + {B} = 0.9"), "0.3", "0.6 + ___ = 0.9", "Add decimals within 1", "last week"),
-    Wm(wq("Find the cube number.") + big("4 × 4 × 4 = {B}"), "64", "4 × 4 × 4 = ___", "Cube numbers", "last month"),
+    Wm(big("3 hours = {B} minutes"), "180", "3 hours = ___ minutes", "Time", "last term"),
+    Wm(wq("Find the lines of symmetry.") + big("A square has {B} lines of symmetry."), "4", "A square has ___ lines of symmetry.", "Symmetry", "last month"),
     Wm(wq("Write the fraction as a decimal.") + big("3/4 = {B}"), "0.75", "Write 3 quarters as a decimal.", "Fractions and decimals", "last term"),
 ]
 
@@ -66,12 +66,12 @@ L = dict(
              work=fr("QR {B}"), a="QR 0.35"),
     ],
     exit=[
-        dict(wide=True, prompt="Complete.", work=frs("0.35 + {B} = 1", "35 + {B} = 100"), a="0.65; 65"),
-        dict(wide=True, prompt="A ribbon is 1 m long. One piece is 0.744 m. How long is the rest?", work=fr("{B} m"), a="0.256 m"),
+        dict(wide=True, prompt="Complete.", work=frs("0.58 + {B} = 1", "58 + {B} = 100"), a="0.42; 42"),
+        dict(wide=True, prompt="A ribbon is 1 m long. One piece is 0.385 m. How long is the rest?", work=fr("{B} m"), a="0.615 m"),
     ],
 )
 L["student_intro"] = "In this lesson we will find the number that adds to a decimal to make 1 whole."
-finish_warm(L, WARM4, "Give a multiplication chart for box 1, a hundred square for box 2, cubes for box 3 and a fraction wall for box 4.")
+finish_warm(L, WARM4, "Give a multiplication chart for box 1, a clock for box 2, a paper square to fold for box 3 and a fraction wall for box 4.")
 
 L["guide_src"] = "Guide D · WRM Y5 · Summer · Block 3 · Step 2 · Complements to 1"
 L["guide_url"] = "https://drive.google.com/file/d/1LsoL5D_PhHvjt_TRbkTszx3kH3oQQjfq/view"
@@ -80,7 +80,7 @@ L["guide"] = guide(
     dnm="The hundredths must make 100, not 10: 0.22 + 0.88 is 110 hundredths, too much. The whole is 1, so the answer is 0.79, not 79.",
     model="A hundred square = 1 whole (shaded part + white part), then a bar model with 1 on top; the bond to 100 or 1,000 beside it.",
     avoid="Formal column subtraction: reason with bonds and the hundred square.",
-    strands=["multiplication facts (fluency)", "add decimals within 1 (last week)", "cube numbers (last month)", "fractions and decimals (last term)"],
+    strands=["multiplication facts (fluency)", "time (last term)", "symmetry (last month)", "fractions and decimals (last term)"],
     checks=["7 + 3 = 10.", "21 + 79 = 100.", "0.2 = 20 hundredths."],
     gate="if bonds to 100 are not fluent, practise “21 + ? = 100” on a hundred square first. Then name the same square in hundredths.",
     vocab=[("whole", "all of it: 1"), ("complement", "what we add to make 1 whole"), ("hundredths", "1 of 100 equal parts: 0.01")],
@@ -96,7 +96,7 @@ L["guide"] = guide(
     stuck="Give a hundred square. Shade the number. Count the white squares in 10s, then 1s. Say the decimal.",
     indep="Check every student's first ★ problem within 2 minutes. Read each problem aloud. The ribbon problem has a grid to work on.",
     skip="Protect: complements in tenths and hundredths with the hundred square. Leave thousandths (★★ 5, 6) and the ribbon (★★★ 7) until hundredths are secure.",
-    exits=["0.65; 65 hundredths.", "0.256 m (744 + 256 = 1,000)."],
+    exits=["0.42; 42 hundredths.", "0.615 m (385 + 615 = 1,000)."],
     show="Show Tiny's “0.13 + 0.97 = 1.” “Do you agree? Prove it.” No: 13 + 87 = 100, so 0.13 + 0.87 = 1.",
     stems="“___ hundredths + ___ hundredths = 100 hundredths.” “0.___ + 0.___ = 1.” “The complement of ___ is ___.”",
     support="Hundred squares, colored pencils, a bar model card, a place value chart, a number line from 0 to 1.",
@@ -146,7 +146,7 @@ attach(L, {
           "Shade 22, then 88 more: it does not fit.", "Circling True. Response: “Do the hundredths make 100?”", tools=[DG(22)]),
         N("In this problem we choose the complement.", "0.6 is 6 tenths. 6 tenths + 4 tenths = 10 tenths = 1. So 0.4.",
           ["0.6 = 6 tenths.", "6 + 4 = 10 tenths.", "Circle 0.4."], "Frame: “0.6 + 0.4 = 1.”",
-          "Hundred square: shade 6 columns.", "Circling 4. Response: “The whole is 1, not 10.”"),
+          "Hundred square: shade 6 columns.", "Circling 4. Response: “The whole is 1, not 10.”", tools=[DG(60)]),
     ],
     "youdo": [
         N("In this problem we find a complement on a square.", "70 hundredths shaded, 30 white: 0.7 + 0.3 = 1.", ["Count the white squares: 30.", "30 hundredths = 0.3."],
@@ -161,7 +161,7 @@ attach(L, {
         N("In this problem we circle all the pairs that make 1.", "12 + 88 = 100 and 21 + 79 = 100. 0.3 + 0.8 = 1.1 and 0.45 + 0.65 = 1.1.",
           ["Add each pair in hundredths.", "100 hundredths = 1: circle it.", "Check all 4."], "Frame: “___ + ___ = 100 hundredths.”",
           "Write each decimal as hundredths first.", "Circling only 1. Response: “There can be more than 1. Check every pair.”",
-          tell="“Check every pair. There can be more than 1.”"),
+          tell="“Check every pair. There can be more than 1.”", tools=[DG(12), DG(21)]),
         N("In this problem we find complements with 0 tenths.", "0.01 + 0.99 = 1 (1 + 99 = 100). 0.999 + 0.001 = 1 (999 + 1 = 1,000).",
           ["1 + 99 = 100, so 0.99.", "999 + 1 = 1,000, so 0.001."], "Frame: “1 = 0.01 + ___.”",
           "Hundred square: 1 shaded, 99 white.", "Writing 0.9 for 0.01. Response: “0.01 + 0.9 = 0.91. Not 1.”",
@@ -180,9 +180,84 @@ attach(L, {
           tell="“QR 1 is the whole. Find the part left.”", tools=[{"k": "coins", "coins": [50, 10, 5], "price": "QR 0.65", "total": True}]),
     ],
     "exit": [
-        N("In this problem we find a complement in hundredths.", "35 + 65 = 100 hundredths, so 0.35 + 0.65 = 1.", ["35 + 65 = 100.", "Write 0.65 and 65."],
-          "Read the question aloud.", "Read aloud; no prompting.", "Writing 0.75. Note it.", reveals="Knows the bond to 100 makes 1."),
-        N("In this problem we find a complement in thousandths.", "744 + 256 = 1,000, so the rest is 0.256 m.", ["744 + 256 = 1,000.", "0.256 m."],
-          "Read the question aloud.", "Read aloud.", "Writing 0.366 or 256. Note it.", reveals="Uses the bond to 1,000 in context."),
+        N("In this problem we find a complement in hundredths.", "1 whole is 100 hundredths, so the bond 58 + 42 = 100 gives 0.58 + 0.42 = 1.", ["58 + 42 = 100.", "Write 0.42 and 42."],
+          "Read the question aloud.", "Read aloud; no prompting.", "Writing 0.52 (each digit to 10). Note it.", reveals="Knows the bond to 100 makes 1.", tools=[DG(58)]),
+        N("In this problem we find a complement in thousandths.", "1 m is 1,000 thousandths of a meter, so the bond 385 + 615 = 1,000 gives the rest: 0.615 m.", ["385 + 615 = 1,000.", "0.615 m."],
+          "Read the question aloud.", "Read aloud.", "Writing 0.725 or 615. Note it.", reveals="Uses the bond to 1,000 in context.", tools=[PVC3(0.385)]),
     ],
 })
+
+
+# ---------------------------------------------------------------- 26 Nov: support cards + warm-up guides (QA qw5)
+from lessons import _gd as _gd0
+
+
+def _S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _add_support(L, S):
+    for sec, lst in S.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, s in zip(L[sec], lst):
+            p["guide"] = (p.get("guide") or "") + _gd0(support=s)
+
+
+def _h(n):
+    """complement of n hundredths."""
+    d, c = f"0.{n:02d}".rstrip("0") if n % 10 == 0 else f"0.{n:02d}", 100 - n
+    cd = f"0.{c:02d}".rstrip("0") if c % 10 == 0 else f"0.{c:02d}"
+    return _S([f"Use a hundred square (or a base-10 flat) as 1 whole.", f"Cover {n} small squares with counters: {d}.", f"Count the empty squares in 10s, then 1s: {c}."],
+              [f"Draw a bar of 1 whole. Split it into {d} and the missing part.", f"Write the bond {n} + {c} = 100 under it."],
+              f"“{n} hundredths and {c} hundredths fill the whole: {d} + {cd} = 1.”", [DG(n), {"k": "barmodel", "mode": "partwhole", "whole": 1, "parts": [n / 100, "?"], "answer": c / 100}])
+
+
+def _t(n):
+    """complement of n thousandths."""
+    c = 1000 - n
+    return _S([f"Build 0.{n:03d} with place value counters (tenths, hundredths, thousandths).", f"Count on to 1: to the next hundredth, the next tenth, then 1.", f"Add the jumps: {c} thousandths."],
+              [f"Draw a number line from 0.{n:03d} to 1.", "Jump to the next hundredth, then the next tenth, then 1."],
+              f"“{n} + {c} = 1,000, so 0.{n:03d} + 0.{c:03d} = 1.”", [PVC3(n / 1000), {"k": "barmodel", "mode": "partwhole", "whole": 1, "parts": [n / 1000, "?"], "answer": c / 1000}])
+
+
+_add_support(L, {
+    "prereq": [
+        _S(["Put 7 counters in a ten frame.", "Count the empty spaces: 3."], ["Draw a ten frame with 7 dots."], "“7 and 3 make 10.”", [{"k": "tenframe", "count": 7}]),
+        _S(["Cover 21 squares of a hundred square.", "Count the empty squares: 9 to 30, then 70."], ["Draw a number line: 21, 30, 100. Jump 9, then 70."], "“9 + 70 = 79.”",
+           [DG(21), {"k": "numberline", "from": 20, "to": 100, "step": 10, "labels": "all", "jumps": [[21, 30, "+9"], [30, 100, "+70"]]}]),
+        _S(["Shade 2 columns of a hundred square: 2 tenths.", "Count the small squares: 20."], ["Draw a 10 by 10 grid. Shade 2 columns."], "“1 tenth is 10 hundredths.”", [DG(20)]),
+    ],
+    "ido": [_h(30), _h(43), _t(744)],
+    "wedo": [_h(35), _h(49),
+             _S(["Cover 22 squares, then try to cover 88 more.", "They do not fit: 22 + 88 = 110."], ["Draw a bar of 100. Mark 22. The rest is 78."], "“The hundredths must make 100, not 110.”", [DG(22)]),
+             _h(60)],
+    "youdo": [_h(70), _h(25), _h(64),
+              _S(["Write each pair in hundredths: 12 + 88, 30 + 80, 21 + 79, 45 + 65.", "Cover the squares on a hundred square for each.", "Keep the pairs that fill it exactly."],
+                 ["Draw a bar of 100 for each pair."], "“Only pairs that make 100 hundredths make 1.”", [DG(12), DG(21)]),
+              _S(["Cover 1 square of a hundred square: 99 are empty.", "Then think in thousandths: 999 + 1 = 1,000."], ["Draw a number line 0.99 to 1. Then 0.999 to 1."], "“0.01 + 0.99 = 1 and 0.999 + 0.001 = 1.”", [DG(1), PVC3(0.999)]),
+              _t(236),
+              _S(["Build 0.4, 0.04 and 0.004 with place value counters: 0.444.", "Count on to 1: 0.556."], ["Draw a 1 m bar. Mark A, B, C, then D is the rest."],
+                 "“Add the 3 pieces, then find the complement to 1 m.”", [PVC3(0.444), {"k": "barmodel", "mode": "partwhole", "whole": 1, "parts": [0.4, 0.04, 0.004, "?"], "answer": 0.556, "unit": "m"}]),
+              _S(["Take QR 1 as 100 dirham coins (or 4 coins of 0.25).", "Pay 0.65: take away 0.50, 0.10, 0.05.", "Count what is left: QR 0.35."],
+                 ["Draw a bar of QR 1. Mark 0.65; the rest is 0.35."], "“65 + 35 = 100, so QR 0.35 is left.”", [{"k": "coins", "coins": [25, 25, 25, 25], "price": "QR 0.65"}])],
+    "exit": [_h(58), _t(385)],
+})
+
+L["warm4_guides"] = [
+    _gd0(intro="We find 8 × 7.", steps=["8 × 5 = 40.", "8 × 2 = 16.", "40 + 16 = 56."], point="8 sevens is 8 fives and 8 twos.", ell="Frame: “8 groups of 7 is ___.”",
+         tier2="Multiplication chart: read down the 7 column.", watch="Writing 54. Response: “Split 7 into 5 and 2.”", tools=[{"k": "multchart", "col": 7, "hit": [8, 7]}],
+         support=_S(["Make 8 rows of 7 counters.", "Cover 2 columns: 40. Uncover: 16 more."], ["Draw an 8 by 7 array split after 5 columns."], "“40 + 16 = 56.”", [{"k": "array", "rows": 8, "cols": 7, "split": 5, "showTotal": True}])),
+    _gd0(intro="We change 3 hours to minutes.", steps=["1 hour = 60 minutes.", "3 hours = 60 + 60 + 60.", "180 minutes."], point="Each hour is 60 minutes, so 3 hours is 3 groups of 60.",
+         ell="Frame: “3 hours is ___ minutes.”", tier2="Clock: turn the minute hand round 3 times.", watch="Writing 300. Response: “How many minutes in 1 hour?”", tools=[{"k": "convert", "pair": "h-min", "rows": [1, 2, 3]}],
+         support=_S(["Turn the minute hand round 3 full times.", "Count 60, 120, 180."], ["Draw 3 bars of 60."], "“3 groups of 60 is 180.”", [{"k": "clock", "time": "9:00", "to": "12:00"}])),
+    _gd0(intro="We count the lines of symmetry of a square.", steps=["Fold a square in half up and down.", "Fold it across, then on each diagonal.", "4 folds match: 4 lines."],
+         point="A line of symmetry folds a shape into 2 matching halves; a square folds 4 ways.", ell="Frame: “A square has ___ lines of symmetry.”", tier2="Paper square to fold.",
+         watch="Writing 2 (forgets the diagonals). Response: “Try folding corner to corner.”", tools=[{"k": "shapes2d", "shape": "square", "show": ["symmetry"]}],
+         support=_S(["Fold a paper square 4 ways.", "Draw a line on each fold."], ["Draw a square. Draw the 4 lines of symmetry."], "“Each fold makes matching halves.”", [{"k": "shapes2d", "shape": "square", "show": ["symmetry"]}])),
+    _gd0(intro="We write 3 quarters as a decimal.", steps=["1 quarter of 100 is 25.", "3 quarters is 75 hundredths.", "Write 0.75."], point="A quarter of 1 whole is 25 hundredths, so 3 quarters is 75 hundredths.",
+         ell="Frame: “3 quarters is ___ hundredths.”", tier2="Hundred square split into 4.", watch="Writing 0.34. Response: “How many hundredths in 1 quarter?”", tools=[DG(75)],
+         support=_S(["Split a hundred square into 4 equal parts (25 each).", "Shade 3 parts: 75 squares."], ["Draw a bar in 4 parts. Write 0.25 in each. Add 3 of them."], "“3 quarters is 0.75.”", [DG(75), {"k": "fractionbar", "den": 4, "shaded": 3}])),
+]
+for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g

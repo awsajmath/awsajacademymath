@@ -49,8 +49,8 @@ S3 = lambda *n: {"k": "shapes3d", "shapes": list(n)}
 W4, WARM = w4([
     dict(q=big("9 + 6 = {B}"), a="15", slide="9 + 6 = ___", strand="Add facts", when="fluency", calc=True),
     dict(q=f'<p>Count in 5s.</p>{fr("10, 15, {B}")}', a="20", slide="Count in 5s: 10, 15, ___", strand="Counting", when="last term"),
-    dict(q=f'Count. How many?{vis(svg.base10(4, 7, s=11))}{big("{B}")}', a="47", slide="4 tens and 7 ones. How many?", strand="Place value", when="last term"),
-    dict(q=big("23 + 14 = {B}"), a="37", slide="23 + 14 = ___", strand="Add 2-digit numbers", when="last month", calc=True),
+    dict(q=f'Count the tens and ones. Write the number.{vis(svg.base10(4, 7, s=11))}{big("{B}")}', a="47", slide="Count 4 tens and 7 ones. Write the number.", strand="Place value", when="last term"),
+    dict(q=big("50 + 30 = {B}"), a="80", slide="50 + 30 = ___", strand="Add tens", when="last month", calc=True),
 ])
 
 L = dict(
@@ -61,7 +61,7 @@ L = dict(
     ican="I can join shapes to make a new shape, and join those to make another shape.",
     ccss="1.G.A.2",
     wrm="Custom CCSS lesson · #7",
-    warm_domains=["Add facts", "Counting", "Place value", "Add 2-digit numbers"],
+    warm_domains=["Add facts", "Counting", "Place value", "Add tens"],
     warm4=W4, warm=WARM,
     prereq=[
         dict(q=f'Circle the <b>rectangle</b>.{vis(shapes_row([TRI, RECT, SQ], size=72, gap=16))}', a="the rectangle (2nd shape)", slide="Circle the rectangle."),
@@ -86,9 +86,9 @@ L = dict(
     wedo=[
         dict(prompt="Circle the shape the 2 trapezoids make.", svg=join(P(TRAP_T, "red", 84), P(TRAP_B, "red", 84)), work=choices(["hexagon", "triangle"]), a="hexagon",
              notes="Partners join 2 paper trapezoids along the long sides. ASK: “How many sides now?” (6: a hexagon.)"),
-        dict(prompt="Draw lines on the dashed lines. Show 4 triangles and 1 rhombus.", svg=tiles(HEX6, cell=62, mode="dash", out=H),
-             a="Trace 5 of the 6 dashed lines from the center. The 2 triangles with no line between them make the rhombus.",
-             notes="ASK: “How many triangles make 1 rhombus?” (2.) Trace every dashed line but 1. Count: 4 triangles and 1 rhombus."),
+        dict(prompt="Draw lines on the dashed lines. Show 2 triangles and 2 rhombuses.", svg=tiles(HEX6, cell=62, mode="dash", out=H),
+             a="Trace 4 of the 6 dashed lines. Leave out 2 lines that are not next to each other: each gap joins 2 triangles into a rhombus.",
+             notes="ASK: “How many triangles make 1 rhombus?” (2.) So 2 rhombuses use 4 triangles and 2 triangles are left. Leave out 2 lines that are not next to each other."),
         dict(prompt="Count the cubes.", svg=cubes([(0, 0, 0), (1, 0, 0), (1, 0, 1), (1, 0, 2), (2, 0, 0)], s=42), work=fr("{S}"), a="5 cubes",
              notes="Build it with real cubes. Count the bottom row, then up the tower."),
         dict(prompt="Draw 1 line. Make 2 triangles.", svg=tiles([(RECT, "white")], cell=70, mode="outline", out=RECT), a="a line from corner to corner",
@@ -100,8 +100,8 @@ L = dict(
         dict(stars=1, prompt="Count the cubes.", svg=cubes([(0, 0, z) for z in range(5)], s=40), work=fr("{S}"), a="5 cubes"),
         dict(stars=2, prompt="Circle the shape the 2 quarter circles make.", svg=join(P(QUART2, "purple", 110), P(QUART, "purple", 110)), work=choices(["half circle", "square"]),
              a="half circle"),
-        dict(stars=2, prompt="Draw lines on the dashed lines. Show 1 half circle and 2 quarter circles.", svg=tiles(CIRC4, cell=90, mode="dash", out=CIRC),
-             a="1 line across the middle (a half circle on top). 1 line from the center down (2 quarter circles below)."),
+        dict(stars=2, prompt="Draw a line on the dashed lines. Show 2 half circles.", svg=tiles(CIRC4, cell=90, mode="dash", out=CIRC),
+             a="1 line across the middle (or 1 line from top to bottom): 2 half circles."),
         dict(stars=2, prompt="Draw lines on the dashed lines. Show 1 trapezoid and 3 triangles.", svg=tiles(HEX6, cell=62, mode="dash", out=H),
              a="1 line across the middle (the trapezoid). 2 lines from the center in the other half (3 triangles)."),
         dict(stars=3, prompt="2 triangles make a square. Circle the shape the 2 squares make.", svg=tiles([(tri(0, 0, "bl"), "yellow"), (tri(0, 0, "tr"), "yellow"), (tri(1, 0, "bl"), "orange"), (tri(1, 0, "tr"), "orange")], cell=C),
@@ -124,7 +124,7 @@ L["guide"] = {
 <h4>Key model</h4><p>Paper or pattern-block pieces (squares, triangles, trapezoids, half and quarter circles) and real cubes.</p>
 <h4>Avoid</h4><p>Fraction names for the parts (later this unit). Hidden cubes in buildings.</p>
 <h4>Standard and EE</h4><p>1.G.A.2. EE.1.G.2: sort shapes of the same size and orientation, including circles, squares, rectangles and triangles.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: add facts, counting, place value, add 2-digit numbers.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: add facts, counting, place value, add tens.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Name a rectangle.</li><li>Sides of a hexagon.</li><li>Name a cube.</li></ul>
 <div class="dnm"><b>Gate:</b> if a student cannot name the 2D shapes, sort real shapes by name first (EE.1.G.2).</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>compose</b> = join shapes to make a new shape</li><li><b>composite shape</b> = a shape made of smaller shapes</li><li><b>half circle</b> = 1 of 2 equal parts of a circle</li></ul>
@@ -144,7 +144,7 @@ L["guide"] = {
 L["warm_guide"] = _gd(intro="In this warm-up we practice 4 skills from before.",
     steps=["Read each box aloud.", "Students do box 1 and box 2.", "Then box 3 and box 4.", "Check the answers together."],
     point="Warm-up is review, not new learning. Boxes 1 and 2 are easier. Boxes 3 and 4 are harder.",
-    tier2="Read every box aloud. Help: make 10 (9 + 1 + 5); count in 5s on fingers; count the rods in 10s; add the tens, then the ones.")
+    tier2="Read every box aloud. Help: make 10 (9 + 1 + 5); count in 5s on fingers; count the rods in 10s; 5 tens and 3 tens is 8 tens.")
 for p, g in zip(L["prereq"], [
     _gd(intro="In this problem we find the rectangle.", steps=["Count the sides of each shape.", "Find 4 sides: 2 long, 2 short.", "Circle it."], tools=[SH("triangle", "rectangle", "square")],
         point="Name a rectangle.", say="“Which one is a rectangle?”", ell="Name each shape together.", tier2="EE access: match a real rectangle to the picture.",
@@ -162,7 +162,7 @@ for p, g in zip(L["ido"], [
     _gd(intro="In this problem 2 half circles make a new shape.", steps=["Join the straight sides.", "No gaps.", "Circle circle."], tools=[SH("semicircle", "semicircle", "circle")],
         point="The 2 straight sides are the same length, so 2 half circles join with no gap to make a circle.", say="“Join the straight sides.”", student="“I joined a half circle and a half circle. I made a circle.”", ell="Gesture: 2 hands make a ball.",
         tier2="Join 2 real paper half circles.", watch="Joining the curved sides. Response: “The straight sides touch.”"),
-    _gd(intro="In this problem we count the cubes.", steps=["Count the bottom row: 3.", "Count up: 1 more.", "Write 4."], tools=[S3("cube")],
+    _gd(intro="In this problem we count the cubes.", steps=["Count the bottom row: 3.", "Count up: 1 more.", "Write 4."], tools=[S3("cube"), {"k": "counters", "n": 4, "rows": 3}],
         point="A new solid is made of cubes we can count: every cube counts once, even the ones on top.", say="“Bottom row, then up.”", student="“I made it with 4 cubes.”", ell="Frame: “I see 4 cubes.”", tier2="Build it with real cubes.",
         watch="Counting faces (7). Response: “Count cubes, not faces.”"),
     _gd(intro="In this problem 2 rectangles make a new shape.", steps=["2 blue squares make a rectangle.", "2 pink squares make a rectangle.", "Join the 2 rectangles.", "Circle square."],
@@ -173,12 +173,12 @@ for p, g in zip(L["wedo"], [
     _gd(intro="In this problem 2 trapezoids make a new shape.", steps=["Join the long sides.", "Count the sides: 6.", "Circle hexagon."], tools=[PB("trapezoid", "trapezoid", outline="hexagon"), SH("trapezoid", "hexagon")],
         point="Join the long sides: the 2 trapezoids are the 2 halves of a hexagon, so the new shape has 6 sides.", say="“How many sides now?”", student="“I joined 2 trapezoids. I made a hexagon.”", ell="Teach “trapezoid” with the picture.",
         tier2="Use 2 pattern-block trapezoids.", watch="Circling triangle. Response: “Count the sides.”"),
-    _gd(intro="In this problem we draw lines to show the pieces of a hexagon.", steps=["Count the dashed triangles: 6.", "2 triangles make 1 rhombus.", "Trace 5 dashed lines. Leave 1.", "Count: 4 triangles, 1 rhombus."],
-        tools=[PB("triangle", "triangle", "triangle", "triangle", "blue rhombus", outline="hexagon"), SH("hexagon", "rhombus")],
-        point="A hexagon can be made of different pieces. 2 triangles join to make 1 rhombus, so 6 triangles can be 4 triangles and 1 rhombus.",
-        say="“Which 2 triangles make the rhombus?”", student="“I see 4 triangles and 1 rhombus.”", ell="Teach “rhombus” with a pattern block. Frame: “I see ___ triangles and ___ rhombus.”",
-        tier2="Fill the hexagon with pattern blocks first, then draw the lines.", watch="Tracing all 6 lines (6 triangles). Response: “Where is the rhombus? 2 triangles with no line between.”"),
-    _gd(intro="In this problem we count the cubes.", steps=["Count the bottom row: 3.", "Count up the tower: 2 more.", "Write 5."], tools=[S3("cube")],
+    _gd(intro="In this problem we draw lines to show the pieces of a hexagon.", steps=["Count the dashed triangles: 6.", "2 triangles make 1 rhombus. 2 rhombuses use 4 triangles.", "Leave out 2 lines that are not next to each other. Trace the other 4.", "Count: 2 triangles, 2 rhombuses."],
+        tools=[PB("triangle", "triangle", "blue rhombus", "blue rhombus", outline="hexagon"), SH("hexagon", "rhombus")],
+        point="A hexagon can be made of different pieces. 2 triangles join to make 1 rhombus, so 6 triangles can be 2 rhombuses and 2 triangles.",
+        say="“Which 2 triangles make a rhombus?”", student="“I see 2 triangles and 2 rhombuses.”", ell="Teach “rhombus” with a pattern block. Frame: “I see ___ triangles and ___ rhombuses.”",
+        tier2="Fill the hexagon with pattern blocks first, then draw the lines.", watch="Leaving out 2 lines next to each other (3 triangles join: a trapezoid). Response: “A rhombus is only 2 triangles.”"),
+    _gd(intro="In this problem we count the cubes.", steps=["Count the bottom row: 3.", "Count up the tower: 2 more.", "Write 5."], tools=[S3("cube"), {"k": "counters", "n": 5, "rows": 3}],
         point="A new solid is made of cubes we can count: every cube counts once, even the ones on top.", say="“Bottom row, then up.”", student="“I see 5 cubes.”", ell="Partners count together.", tier2="Build it with real cubes.",
         watch="Writing 4 (misses one). Response: “Count the tower again.”"),
     _gd(intro="In this problem we split a rectangle into 2 triangles.", steps=["Find 2 corners across from each other.", "Draw 1 straight line.", "Count: 2 triangles."], tools=[SH("rectangle", "right triangle")],
@@ -190,14 +190,14 @@ for p, g in zip(L["youdo"], [
         point="★ 2 squares side by side make 2 long sides and 2 short sides: a rectangle.", tell="“Look at the sides: long and short.”", ell="Frame: “I made a rectangle.”", tier2="Join 2 real squares.", watch="Circling circle. Response: “Are the sides straight?”"),
     _gd(intro="In this problem we count the triangles in a square.", steps=["Find the dashed lines.", "Touch each triangle.", "Write 4."], tools=[SH("square", "right triangle")],
         point="★ A composite shape is made of smaller pieces; the dashed lines show 4 triangles.", tell="“Touch each piece once.”", ell="Frame: “I see 4 triangles.”", tier2="Color each piece as you count.", watch="Writing 2. Response: “Look for both dashed lines.”"),
-    _gd(intro="In this problem we count the cubes in a tower.", steps=["Start at the bottom.", "Count up: 1 to 5.", "Write 5."], tools=[S3("cube")],
+    _gd(intro="In this problem we count the cubes in a tower.", steps=["Start at the bottom.", "Count up: 1 to 5.", "Write 5."], tools=[S3("cube"), {"k": "counters", "n": 5, "rows": 1}],
         point="★ The tower is made of cubes; count each cube once from the bottom up.", tell="“Count from the bottom up.”", ell="Choral count.", tier2="Build a real tower.", watch="Writing 4. Response: “Touch the top cube too.”"),
     _gd(intro="In this problem 2 quarter circles make a new shape.", steps=["Join the straight sides.", "Look at the new shape.", "Circle half circle."], tools=[SH("semicircle")],
         point="★★ 2 quarter circles join along a straight side; the new shape has 1 straight side and 1 curve: a half circle.", tell="“2 quarter circles make a half circle.”", ell="Teach “quarter circle”.", tier2="Join 2 paper quarter circles.", watch="Circling square. Response: “Is one side curved?”"),
-    _gd(intro="In this problem we show a circle made of a half circle and 2 quarter circles.", steps=["1. Trace the line across the middle.", "2. The top part is a half circle.", "3. Trace the line from the center down.", "4. Count: 1 half circle, 2 quarter circles."],
-        tools=[SH("circle", "semicircle"), {"k": "fractioncircles", "den": 4}],
-        point="★★ 2 quarter circles make 1 half circle, so a circle can be 1 half circle and 2 quarter circles.", tell="“Draw the half circle first.”",
-        ell="Frame: “I see 1 half circle and 2 quarter circles.”", tier2="Fold a paper circle in half, then fold one half again.", watch="Tracing both dashed lines (4 quarter circles). Response: “Where is the half circle?”"),
+    _gd(intro="In this problem we show a circle made of 2 half circles.", steps=["1. Find a dashed line that goes all the way across.", "2. Trace that 1 line through the center.", "3. Count: 2 half circles, the same size."],
+        tools=[SH("circle", "semicircle")],
+        point="★★ 1 line through the center cuts the circle into 2 equal parts: 2 half circles make a circle.", tell="“Draw only 1 line, all the way across.”",
+        ell="Frame: “I see 2 half circles.”", tier2="Fold a paper circle in half and trace the fold.", watch="Tracing both dashed lines (4 quarter circles). Response: “How many pieces do you want? Rub out 1 line.”"),
     _gd(intro="In this problem we show a hexagon made of a trapezoid and 3 triangles.", steps=["1. Trace the line across the middle.", "2. One half is the trapezoid.", "3. In the other half, trace 2 lines from the center.", "4. Count: 1 trapezoid, 3 triangles."],
         tools=[PB("trapezoid", "triangle", "triangle", "triangle", outline="hexagon")],
         point="★★ 3 triangles make 1 trapezoid, so half the hexagon can stay 1 trapezoid and the other half can be 3 triangles.", tell="“Make the trapezoid first.”",
@@ -212,7 +212,7 @@ for p, g in zip(L["youdo"], [
 for p, g in zip(L["exit"], [
     _gd(intro="In this problem 2 triangles make a new shape.", steps=["Join the long sides.", "Circle square."], tools=[SH("right triangle", "square")],
         point="2 triangles joined on the long side make a square.", reveals="Square.", ell="Read the prompt aloud.", tier2="Allow paper triangles.", watch="Circling circle. Note it for tomorrow."),
-    _gd(intro="In this problem we count the cubes.", steps=["Count the bottom row: 2.", "Count the top row: 2.", "Write 4."], tools=[S3("cube")],
+    _gd(intro="In this problem we count the cubes.", steps=["Count the bottom row: 2.", "Count the top row: 2.", "Write 4."], tools=[S3("cube"), {"k": "counters", "n": 4, "rows": 2}],
         point="A new solid is made of cubes we can count: every cube counts once, even the ones on top.", reveals="4.", ell="Read the prompt aloud.", tier2="Allow real cubes.", watch="Counting faces. Note it for tomorrow."),
 ]): p["guide"] = g
 
@@ -238,7 +238,7 @@ L["wedo"].insert(2, dict(prompt="Draw lines in the hexagon. Show 4 triangles and
               "2 of those triangles together make 1 rhombus, so 4 triangles and 1 rhombus fill the hexagon with no gaps.",
         steps=["Find the center of the hexagon. Put a dot.", "Draw a line from the dot to a corner. Do it for 5 corners next to each other.",
                "Count the triangles: 4, and one wide shape with 4 sides: the rhombus.", "Check: 4 triangles and 1 rhombus. No gaps."],
-        tools=[{"k": "patternblocks"}, SH("hexagon", "equilateral triangle", "rhombus")],
+        tools=[PB("triangle", "triangle", "triangle", "triangle", "blue rhombus", outline="hexagon"), SH("hexagon", "equilateral triangle", "rhombus")],
         say="“Where do the pieces fit? Do they cover the hexagon with no gaps?”",
         student="“I see 4 triangles and 1 rhombus. They make the hexagon.”",
         ell="Point and name: hexagon, triangle, rhombus. Frame: “I drew ___ triangles and ___ rhombus.”",
@@ -251,8 +251,115 @@ L["youdo"].insert(4, dict(stars=2, prompt="Draw lines in the circle. Show 1 half
         point="★★ 2 quarter circles make 1 half circle, and 2 half circles make a whole circle. So 1 half and 2 quarters fill the circle.",
         steps=["Draw a line across the middle of the circle. Now there are 2 halves.", "Leave the top half.",
                "Draw a line from the center down to the edge. The bottom half is now 2 quarters.", "Count: 1 half, 2 quarters."],
-        tools=[{"k": "patternblocks"}, SH("circle", "half circle", "quarter circle")],
+        tools=[SH("circle", "semicircle")],
         tell="“Halves first. Then cut one half into 2 quarters.”",
         ell="Frame: “2 quarters make 1 half.” Show it with paper circles.",
         tier2="Fold a paper circle in half, then fold one half again. Open it and trace the folds.",
         watch="Drawing 4 quarters. Response: “Is there still a half circle? Rub out one line.”")))
+
+
+# ---------- 26 Nov (Tim, HANDOFF 1, 2, 3): visual / concrete support card on every problem, warm-up guides ----------
+def _sup(p, concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    if "guide" in p: p["guide"] = p["guide"] + _gd(support=d)
+    else: p["guide"] = _gd(support=d)
+
+
+def _cubes(n, how, rows):
+    return dict(concrete=[f"Build the same shape with {n} real cubes.", how, f"Take it apart and count the cubes in a line: {n}."],
+                visual=["Put a dot on each cube in the picture as you count.", "Count the bottom row first, then up."],
+                say=f"“Each cube counts once. The new solid is made of {n} cubes.”",
+                tools=[{"k": "counters", "n": n, "rows": rows}, S3("cube")])
+
+
+_sup(L["prereq"][0], concrete=["Hold a triangle, a rectangle and a square cut from card.", "Run a finger along the sides: 2 long, 2 short.", "Hold up the rectangle."],
+     visual=["Draw a tally for each side of each shape.", "Mark the long sides red: only the rectangle has 2 long and 2 short."],
+     say="“A rectangle has 4 sides: 2 long and 2 short.”", tools=[SH("triangle", "rectangle", "square"), PB("square", outline="rectangle")])
+_sup(L["prereq"][1], concrete=["Hold a hexagon pattern block.", "Put a counter on each side.", "Count the counters: 6."],
+     visual=["Mark the side where you start.", "Draw a tally for each side: 6."],
+     say="“Go around once. A hexagon has 6 sides.”", tools=[SH("hexagon"), PB("hexagon")])
+_sup(L["prereq"][2], concrete=["Hold a ball, a cube and a cone.", "Feel the faces: the cube has 6 flat square faces.", "Hold up the cube."],
+     visual=["Look for flat square faces in the picture.", "Circle the solid with only square faces."],
+     say="“A cube has 6 flat faces. Every face is a square.”", tools=[S3("sphere", "cube", "cone"), {"k": "shapes3d", "shape": "cube", "show": ["faces"]}])
+_sup(L["ido"][0], concrete=["Cut a paper circle in half along a fold.", "Join the 2 straight sides again.", "No gap: it is a circle."],
+     visual=["Draw a half circle.", "Draw the other half under the straight side.", "Trace round the outside: a circle."],
+     say="“The straight sides match, so 2 half circles make a circle.”", tools=[SH("semicircle", "semicircle", "circle")])
+_sup(L["ido"][1], **_cubes(4, "Put 3 cubes in a row and 1 on top of the end cube.", 3))
+_sup(L["ido"][2], concrete=["Join 2 blue squares: a rectangle.", "Join 2 pink squares: a rectangle.", "Push the 2 rectangles together: a big square."],
+     visual=["Draw a box round the blue rectangle and the pink rectangle.", "Trace round the outside: 4 equal sides, a square."],
+     say="“2 rectangles, each made of 2 squares, make a bigger square.”", tools=[PB("square", "square", "square", "square", outline="square"), SH("square", "rectangle")])
+_sup(L["wedo"][0], concrete=["Hold 2 trapezoid pattern blocks.", "Join the 2 long sides.", "Count the sides of the new shape: 6."],
+     visual=["Draw the 2 trapezoids touching on the long sides.", "Trace round the outside and tally the sides: 6, a hexagon."],
+     say="“2 trapezoids make a hexagon. Count the sides to check.”", tools=[PB("trapezoid", "trapezoid", outline="hexagon"), SH("trapezoid", "hexagon")])
+_sup(L["wedo"][1], concrete=["Fill a hexagon outline with 6 triangle blocks.", "Swap 2 triangles side by side for 1 rhombus.", "Swap 2 more for a rhombus: 2 rhombuses, 2 triangles."],
+     visual=["Color 2 triangles next to each other blue: a rhombus.", "Color 2 more blue, not touching the first.", "The 2 white ones are triangles."],
+     say="“2 triangles make 1 rhombus.”", tools=[PB("triangle", "triangle", "blue rhombus", "blue rhombus", outline="hexagon"), SH("hexagon", "rhombus", "equilateral triangle")])
+_sup(L["wedo"][2], concrete=["Lay 4 triangle blocks and 1 rhombus block on the hexagon.", "Push them together: no gaps.", "Trace round each block. Lift the blocks."],
+     visual=["Put a dot in the center of the hexagon.", "Draw lines from the dot to 5 corners next to each other.", "Count: 4 triangles and 1 rhombus."],
+     say="“The rhombus is 2 triangles with no line between them.”", tools=[PB("triangle", "triangle", "triangle", "triangle", "blue rhombus", outline="hexagon"), SH("hexagon", "rhombus")])
+_sup(L["wedo"][3], **_cubes(5, "Put 3 cubes in a row and 2 more on top of the middle cube.", 3))
+_sup(L["wedo"][4], concrete=["Fold a paper rectangle corner to corner.", "Open it and trace the fold.", "Cut on the fold: 2 triangles."],
+     visual=["Put a dot on 2 corners across from each other.", "Join the dots with 1 straight line.", "Count the 3-sided pieces: 2."],
+     say="“Corner to corner makes 2 triangles. Each piece has 3 sides.”", tools=[SH("rectangle", "right triangle"), PB(outline="rectangle")])
+_sup(L["youdo"][0], concrete=["Hold 2 square blocks.", "Join them on 1 side.", "Feel the sides: 2 long and 2 short."],
+     visual=["Draw 2 squares touching.", "Trace round the outside: a rectangle."],
+     say="“2 squares side by side make a rectangle.”", tools=[PB("square", "square", outline="rectangle"), SH("square", "rectangle")])
+_sup(L["youdo"][1], concrete=["Fold a paper square corner to corner, then the other way.", "Open it and cut on the folds.", "Count the pieces: 4 triangles."],
+     visual=["Color each triangle a different color.", "Count the colors: 4."],
+     say="“The 2 dashed lines cut the square into 4 triangles.”", tools=[SH("square", "right triangle"), {"k": "counters", "n": 4, "rows": 4}])
+_sup(L["youdo"][2], **_cubes(5, "Stack the cubes into a tower of 5.", 1))
+_sup(L["youdo"][3], concrete=["Fold a paper circle in half, then in half again. Cut: 4 quarter circles.", "Join 2 quarter circles on a straight side.", "It makes a half circle."],
+     visual=["Draw the 2 quarter circles touching.", "Trace round the outside: 1 straight side and 1 curve."],
+     say="“2 quarter circles make 1 half circle.”", tools=[SH("semicircle", "circle")])
+_sup(L["youdo"][4], concrete=["Cut a paper circle into 1 half and 2 quarters.", "Lay the pieces on the circle: no gaps.", "Trace round each piece."],
+     visual=["Draw 1 line across the middle.", "In the bottom half, draw 1 line from the center down.", "Count: 1 half, 2 quarters."],
+     say="“2 quarters make 1 half. 1 half and 2 quarters make a circle.”", tools=[SH("circle", "semicircle")])
+_sup(L["youdo"][5], concrete=["Fold a paper circle in half.", "Open it and trace the fold.", "Count the pieces: 2 halves."],
+     visual=["Choose 1 dashed line that goes right across.", "Trace it. Color each half a different color."],
+     say="“1 line through the center makes 2 half circles.”", tools=[SH("circle", "semicircle")])
+_sup(L["youdo"][6], concrete=["Lay 1 trapezoid block on half of the hexagon.", "Fill the other half with 3 triangle blocks.", "Trace round each block."],
+     visual=["Trace the dashed line across the middle.", "In the other half, trace 2 lines from the center.", "Count: 1 trapezoid, 3 triangles."],
+     say="“3 triangles make 1 trapezoid. Half stays a trapezoid, half is 3 triangles.”", tools=[PB("trapezoid", "triangle", "triangle", "triangle", outline="hexagon"), SH("hexagon", "trapezoid")])
+_sup(L["youdo"][7], concrete=["Join 2 yellow triangles: a square.", "Join 2 orange triangles: a square.", "Push the 2 squares together: a rectangle."],
+     visual=["Draw a box round each square.", "Trace round the outside: 2 long and 2 short sides."],
+     say="“Each square is 2 triangles. 2 squares make a rectangle.”", tools=[PB("square", "square", outline="rectangle"), SH("right triangle", "square", "rectangle")])
+_sup(L["youdo"][8], concrete=["Cut a paper square corner to corner: 2 triangles.", "Join them one way: a square.", "Join them the other way: a big triangle."],
+     visual=["Trace round Tiny's shape.", "Tally the sides: 3. It is a triangle."],
+     say="“The same 2 pieces can make different shapes.”", tools=[SH("right triangle", "square", "triangle")])
+_sup(L["exit"][0], concrete=["Cut a paper square corner to corner.", "Join the 2 long sides again.", "It is a square."],
+     visual=["Draw the 2 triangles touching on the long side.", "Trace round the outside: 4 equal sides."],
+     say="“2 triangles joined on the long side make a square.”", tools=[SH("right triangle", "square"), PB(outline="square")])
+_sup(L["exit"][1], **_cubes(4, "Put 2 cubes in a row and 2 more on top.", 2))
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we add 9 and 6.", steps=["Show 9 on a ten frame.", "Move 1 from the 6 to make 10.", "10 and 5 is 15."],
+        point="Make 10 first: 6 is 1 and 5, so 9 + 6 = 10 + 5.", ell="Frame: “9 + 6 = ___.”", tier2="Use two ten frames and counters.",
+        watch="Answer 14 or 16. Response: “Fill the frame first. How many are left?”",
+        tools=[{"k": "tenframe", "count": 9, "count2": 6}],
+        support=dict(concrete=["Put 9 counters and 6 counters on two ten frames.", "Move 1 to fill the first frame.", "Count: 10 and 5 is 15."],
+                     visual=["Draw a number line 0 to 20.", "Jump from 9 to 10, then 5 more to 15."],
+                     say="“Make 10. 10 and 5 is 15.”", tools=[{"k": "tenframe", "count": 9, "count2": 6}, {"k": "numberline", "from": 0, "to": 20, "jumps": [[9, 10, "+1"], [10, 15, "+5"]]}])),
+    _gd(intro="In this box we count in 5s.", steps=["Say 10, 15.", "Count 5 more.", "Write 20."],
+        point="Each step is 5 more.", ell="Count in 5s together with a clap.", tier2="Show hands of 5 fingers.",
+        watch="Writing 16. Response: “We count in 5s, not 1s.”",
+        tools=[{"k": "hundred", "multiples": 5, "window": [1, 30], "hide": [20]}],
+        support=dict(concrete=["Show 2 hands: 10. Add 1 hand: 15.", "Add 1 more hand: 20."],
+                     visual=["Draw a number line 0 to 30 in 5s.", "Jump 10, 15, 20."],
+                     say="“5 more each time.”", tools=[{"k": "fingers"}, {"k": "numberline", "from": 0, "to": 30, "step": 5, "labels": "all", "jumps": [[10, 15, "+5"], [15, 20, "+5"]], "marks": [{"at": 20, "show": "?"}]}])),
+    _gd(intro="In this box we count tens and ones.", steps=["Count the rods in 10s: 10, 20, 30, 40.", "Count on the cubes: 41 ... 47.", "Write 47."],
+        point="A rod is 1 ten. A cube is 1 one. 4 tens and 7 ones is 47.", ell="Frame: “___ tens and ___ ones is ___.”", tier2="Lay real rods and cubes on the picture.",
+        watch="Writing 11 (counted all the pieces). Response: “Is a rod 1 or 10?”",
+        tools=[{"k": "bundles", "tens": 4, "ones": 7}],
+        support=dict(concrete=["Lay 4 rods and 7 cubes.", "Touch each rod: 10, 20, 30, 40.", "Touch each cube: 41 to 47."],
+                     visual=["Draw 4 sticks and 7 dots.", "Write 4 tens 7 ones: 47."],
+                     say="“Tens first, then ones.”", tools=[{"k": "bundles", "tens": 4, "ones": 7}, {"k": "pvchart", "cols": ["T", "O"], "digits": 47}])),
+    _gd(intro="In this box we add 3 tens to 5 tens.", steps=["50 is 5 tens.", "30 is 3 tens.", "5 tens and 3 tens is 8 tens: 80."],
+        point="Add the tens like ones: 5 + 3 = 8, so 5 tens + 3 tens = 8 tens.", ell="Frame: “50 + 30 = ___.”", tier2="Use base 10 rods.",
+        watch="Answer 8 or 53. Response: “Count the rods in 10s.”",
+        tools=[{"k": "bundles", "tens": 5, "ones": 0}],
+        support=dict(concrete=["Lay 5 rods: 50.", "Add 3 rods.", "Count in 10s: 60, 70, 80."],
+                     visual=["Draw a number line 0 to 100 in 10s.", "Start at 50. Jump 3 tens: 60, 70, 80."],
+                     say="“5 tens and 3 tens is 8 tens.”", tools=[{"k": "bundles", "tens": 5, "ones": 0}, {"k": "numberline", "from": 0, "to": 100, "step": 10, "labels": "all", "jumps": [[50, 60, "+10"], [60, 70, "+10"], [70, 80, "+10"]]}])),
+]
+for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g

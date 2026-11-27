@@ -35,22 +35,11 @@ L = dict(
     ccss="1.NBT.B.3",
     wrm="WRM Year 2 · Autumn Block 1 · Step 12",
     warm_domains=["Add", "Shapes", "Time", "Money"],
-    warm=[
-        dict(low=dict(q=f'<p class="big">{SBOX} + 5 = 8</p>', a="3", slide="___ + 5 = 8"),
-             high=dict(q=f'<p class="big">9 + {SBOX} = 16</p>', a="7", slide="9 + ___ = 16")),
-        dict(low=dict(q=f'Which shape is <b>first</b>, on the left? <div class="vis">{shape_row(["triangle", "square", "circle", "hexagon"], s=46, gap=22)}</div>{choices(["triangle", "hexagon"])}', a="triangle",
-                      slide="Which shape is first, on the left: triangle or hexagon?"),
-             high=dict(q=f'Which shape is <b>between</b> the square and the hexagon? <div class="vis">{shape_row(["triangle", "square", "circle", "hexagon"], s=46, gap=22)}</div>{choices(["triangle", "circle"])}', a="circle",
-                       slide="Which shape is between the square and the hexagon: triangle or circle?")),
-        dict(low=dict(q=f'Which day comes <b>before</b> Friday?{choices(["Thursday", "Saturday"])}', a="Thursday", slide="Which day comes before Friday: Thursday or Saturday?"),
-             high=dict(q=f'What day is it <b>2 days after</b> Sunday?{choices(["Monday", "Tuesday"])}', a="Tuesday", slide="What day is 2 days after Sunday: Monday or Tuesday?")),
-        dict(low=dict(q=f'Which coin is worth the <b>most</b>?{choices(["penny", "nickel", "dime"])}', a="dime", slide="Which coin is worth the most: penny, nickel or dime?"),
-             high=dict(q=f'2 dimes<p class="big">{SBOX} cents</p>', a="20", slide="2 dimes = ___ cents")),
-    ],
+    warm=[],   # replaced by the 4-box spaced warm-up (yb18)
     prereq=[
-        dict(q=f'How many?<div class="vis">{b10(34, s=11)}</div> {SBOX}', a="34", slide="3 tens and 4 ones. How many?"),
-        dict(q=f'How many counters?<div class="vis">{tfn(28, cell=15, per=3)}</div> {SBOX}', a="28", slide="Ten frames. How many counters?"),
-        dict(q=f'How many tens are in 50?<p class="big">{SBOX} tens</p>', a="5", slide="How many tens are in 50?"),
+        dict(q=f'Write the number.<div class="vis">{b10(34, s=11)}</div> {SBOX}', a="34", slide="3 tens and 4 ones. Write the number."),
+        dict(q=f'Count the counters.<div class="vis">{tfn(28, cell=22, per=3)}</div> {SBOX}', a="28", slide="Ten frames. Count the counters."),
+        dict(q=f'Write how many tens are in 50.<p class="big">{SBOX} tens</p>', a="5", slide="Write how many tens are in 50."),
     ],
     intro=dict(
         vocab=[("greater than", "more"), ("less than", "fewer"), ("equal to", "the same")],
@@ -59,42 +48,42 @@ L = dict(
         stem="___ is greater than ___. ___ is less than ___.",
     ),
     ido=[
-        dict(prompt="Mo and Tiny have bags of 10 marbles. Who has more?", svg=row_lab([(bag(2, 3), "Mo"), (bag(1, 9), "Tiny")], gap=70),
+        dict(prompt="Mo and Tiny have bags of 10 marbles. Circle who has more.", svg=row_lab([(bag(2, 3), "Mo"), (bag(1, 9), "Tiny")], gap=70),
              work=eq("Mo has {S}. Tiny has {S}.") + choices(["Mo", "Tiny"]), a="Mo has 23. Tiny has 19. Mo has more.",
              notes="THINK ALOUD: 'Count the bags of 10 first. Mo has 2 tens, Tiny has 1 ten.' SAY: '2 tens is more than 1 ten, so Mo has more, even though Tiny has 9 loose ones.' Write 23 > 19."),
-        dict(prompt=SYM, svg=row_lab([(b10(17), "A"), (b10(21), "B")], gap=70), work=eq("17 {S} 21"), a="17 &lt; 21",
+        dict(prompt=SYM, svg=row_lab([(b10(17), "A"), (b10(21), "B")], gap=70), work=eq("17 {S} 21"), a="17 < 21",
              notes="SAY: 'A has 1 ten, B has 2 tens. A has fewer.' Model: '17 is less than 21.' Write &lt;. SAY: 'The open side faces the greater number.'"),
         dict(prompt=SYM, svg=row_lab([(b10(32), "A"), (tfn(32, cell=18, per=2), "B")], gap=60), work=eq("32 {S} 32"), a="32 = 32",
              notes="ASK: 'Do they look the same?' (No.) Count each: both are 32. SAY: 'Different pictures, same number. 32 is equal to 32.' Write =."),
     ],
     wedo=[
-        dict(prompt="Rosie and Mo collect shells. Who has fewer?", svg=row_lab([(b10(40), "Rosie"), (b10(38), "Mo")], gap=70),
+        dict(prompt="Rosie and Mo collect shells. Circle who has fewer.", svg=row_lab([(b10(40), "Rosie"), (b10(38), "Mo")], gap=70),
              work=eq("{S} has fewer.") + choices(["Rosie", "Mo"]), a="Mo. Rosie has 40, Mo has 38. 38 is less than 40.",
              notes="ASK: 'How many tens does each have?' (4 and 3). 'Who has fewer tens?' Partners decide, then say: '38 is less than 40.'"),
-        dict(prompt=SYM, svg=row_lab([(b10(45), "A"), (b10(54), "B")], gap=70), work=eq("45 {S} 54"), a="45 &lt; 54",
+        dict(prompt=SYM, svg=row_lab([(b10(45), "A"), (b10(54), "B")], gap=70), work=eq("45 {S} 54"), a="45 < 54",
              notes="SAY: 'Same digits, different places.' ASK: 'Tens in A? Tens in B?' (4 and 5). Choral: '45 is less than 54.'"),
-        dict(prompt="Ron says: “I have more beads, because 9 is more than 2.” True or false?", svg=row_lab([(bag(4, 2), "Dora"), (bag(3, 9), "Ron")], gap=70),
+        dict(prompt="Ron says: “I have more beads, because 9 is more than 2.” Circle True or False.", svg=row_lab([(bag(4, 2), "Dora"), (bag(3, 9), "Ron")], gap=70),
              work='<p class="frame"><span class="pick">True</span> <span class="pick">False</span></p>' + eq("{S} has more."), a="False. Dora has 42, Ron has 39. Dora has more.",
              notes="ASK: 'What did Ron compare first?' (the ones). 'What should we compare first?' (the tens). Cold call: 'Dora has 4 tens, so Dora has more.'"),
         dict(prompt="Draw base 10 to show 16 &gt; 12.", svg=draw2(16, 12, '&gt;'), a="16: 1 ten and 6 ones. 12: 1 ten and 2 ones.",
              notes="Partner A draws 16, partner B draws 12. ASK: 'Same tens. Who has more ones?' Choral: '16 is greater than 12.'"),
     ],
     youdo=[
-        dict(stars=1, prompt=SYM, svg=row_lab([(b10(10), "A"), (b10(7), "B")], gap=70), work=eq("10 {S} 7"), a="10 &gt; 7"),
-        dict(stars=1, prompt=SYM, svg=row_lab([(b10(26), "A"), (b10(31), "B")], gap=70), work=eq("26 {S} 31"), a="26 &lt; 31"),
+        dict(stars=1, prompt=SYM, svg=row_lab([(b10(10), "A"), (b10(7), "B")], gap=70), work=eq("10 {S} 7"), a="10 > 7"),
+        dict(stars=1, prompt=SYM, svg=row_lab([(b10(26), "A"), (b10(31), "B")], gap=70), work=eq("26 {S} 31"), a="26 < 31"),
         dict(stars=1, prompt=SYM, svg=row_lab([(tfn(15, cell=20, per=2), "A"), (b10(15), "B")], gap=70), work=eq("15 {S} 15"), a="15 = 15"),
         dict(stars=2, prompt="Write how many. Then write &lt;, &gt; or =.", svg=row_lab([(bag(4, 1), "A"), (bag(3, 7), "B")], gap=60),
-             work=eq("{S} {S} {S}"), a="41 &gt; 37"),
-        dict(stars=2, prompt="Ron and Jo have bags of 10 cookies. Who has fewer?", svg=row_lab([(bag(2, 4), "Ron"), (bag(1, 8), "Jo")], gap=70),
+             work=eq("{S} {S} {S}"), a="41 > 37"),
+        dict(stars=2, prompt="Ron and Jo have bags of 10 cookies. Circle who has fewer.", svg=row_lab([(bag(2, 4), "Ron"), (bag(1, 8), "Jo")], gap=70),
              work=eq("{S} is less than {S}.") + choices(["Ron", "Jo"]), a="18 is less than 24. Jo has fewer."),
         dict(stars=2, prompt="Draw base 10 to show 11 &lt; 21.", svg=draw2(11, 21, '&lt;'), a="11: 1 ten and 1 one. 21: 2 tens and 1 one."),
-        dict(stars=3, prompt="Mo has 29 marbles. Kim has 30. Mo says: “I have more, because 9 is more than 0.” Do you agree?",
-             work=yes_no() + lines(1), a="No. Kim has 3 tens, Mo has 2 tens. 30 &gt; 29, so Kim has more."),
-        dict(stars=3, prompt=SYM, work=eqs("2 tens 5 ones {S} 5 tens 2 ones", "4 tens {S} 40 ones"), a="25 &lt; 52 · 40 = 40, so ="),
+        dict(stars=3, prompt="Mo has 29 marbles. Kim has 30. Mo says: “I have more, because 9 is more than 0.” Circle Yes or No. Explain why.",
+             work=yes_no() + lines(1), a="No. Kim has 3 tens, Mo has 2 tens. 30 > 29, so Kim has more."),
+        dict(stars=3, prompt=SYM, work=eqs("2 tens 5 ones {S} 5 tens 2 ones", "4 tens {S} 40 ones"), a="25 < 52 · 40 = 40, so ="),
     ],
     exit=[
-        dict(wide=True, prompt=SYM, svg=row_lab([(b10(53), "A"), (b10(47), "B")], gap=70), work=eq("5 tens 3 ones {S} 4 tens 7 ones"), a="53 &gt; 47"),
-        dict(wide=True, prompt="Ali has 3 tens and 6 ones. Sara has 4 tens. Who has more stickers?", svg=row_lab([(bag(3, 6), "Ali"), (bag(4, 0), "Sara")], gap=70),
+        dict(wide=True, prompt=SYM, svg=row_lab([(b10(53), "A"), (b10(47), "B")], gap=70), work=eq("5 tens 3 ones {S} 4 tens 7 ones"), a="53 > 47"),
+        dict(wide=True, prompt="Ali has 3 tens and 6 ones. Sara has 4 tens. Circle who has more stickers.", svg=row_lab([(bag(3, 6), "Ali"), (bag(4, 0), "Sara")], gap=70),
              work=choices(["Ali", "Sara"]) + eq(STEM), a="Sara. 40 is greater than 36."),
     ],
 )
@@ -107,7 +96,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> a group with more loose ones can still have fewer objects (2 tens 3 ones is more than 1 ten 9 ones).</div>
 <h4>Key model</h4><p>Two groups side by side as base 10, ten frames or bags of 10, with a name underneath each.</p>
 <h4>Avoid</h4><p>Comparing the ones first. Judging by how big the picture looks.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Read every question aloud. Rotate: add, shapes, time, money.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Read every question aloud. Rotate: add, shape, missing number, number line.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Read base 10: 3 tens 4 ones is 34.</li><li>Count full ten frames in 10s, then the ones: 28.</li><li>50 is 5 tens.</li></ul>
 <div class="dnm"><b>Gate:</b> if students cannot read tens and ones from base 10, count the rods in 10s together before comparing.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>greater than</b> = more</li><li><b>less than</b> = fewer</li><li><b>equal to</b> = the same</li></ul>
@@ -203,7 +192,7 @@ WARM4 = [
     calc("8 + 6 =", "14", "Addition", "fluency"),
     Wm(wq("Circle the <b>hexagon</b>.", shape_row(["triangle", "square", "hexagon", "circle"], s=46, gap=22)), "the hexagon (3rd shape)", "Circle the hexagon.", "Shape", "last term"),
     Wm(big("7 + {B} = 15"), "8", "7 + ___ = 15", "Missing number", "last month"),
-    Wm(wq("What number is the arrow on?", nl100(60), "{B}"), "60", "What number is the arrow on?", "Number line", "last week"),
+    Wm(wq("Write the number the arrow is on.", nl100(60), "{B}"), "60", "Write the number the arrow is on.", "Number line", "last week"),
 ]
 BU = lambda n: {"k": "bundles", "tens": n // 10, "ones": n % 10}
 CMP = lambda a, b: {"k": "compare", "a": a, "b": b}
@@ -243,3 +232,84 @@ upgrade(L, {
    "Count on from 8 with fingers; trace each shape and count the sides; count on from 7 to 15; count in 10s along the line.",
    learn=dict(intro="In this part we learn 3 words: greater than, less than, equal to.",
               point="Tens are worth more than ones, so compare the tens first. Only when the tens are the same do we compare the ones."))
+
+
+# ---------- 26 Nov (Tim, HANDOFF 1, 2, 3): exit tools, support card on every problem, warm-up guides ----------
+import re as _re  # noqa: E402
+from lessons import _gd as _gdL  # noqa: E402
+
+
+def _settools(p, tools):
+    import json as _j, html as _h
+    new = f'<div class="gtools" data-tools="{_h.escape(_j.dumps(tools))}"></div>'
+    g = p.get("guide", "")
+    p["guide"] = _re.sub(r'^<div class="gtools" data-tools="[^"]*"></div>', lambda m: new, g, 1) if g.startswith('<div class="gtools"') else new + g
+
+
+def _sup(p, concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    p["guide"] = p.get("guide", "") + _gdL(support=d)
+
+
+def _c(a, b, la="A", lb="B"):
+    rel = "greater than" if a > b else ("less than" if a < b else "equal to")
+    same = a // 10 == b // 10
+    return dict(concrete=[f"Build {la}: {a // 10} rods and {a % 10} cubes. Build {lb}: {b // 10} rods and {b % 10} cubes.",
+                          "Line up the rods side by side." + (" Same rods: line up the cubes." if same else ""),
+                          f"{'More cubes' if same else 'More rods'} means more."],
+                visual=[f"Write {a} and {b} in a tens and ones chart.", f"Mark {a} and {b} on a number line: further right is greater."],
+                say=f"“{a} is {rel} {b}.” {'The tens are the same, so we compare the ones.' if same else 'Tens first: tens are worth more than ones.'}",
+                tools=[CMP(a, b), BU(a), BU(b)])
+
+
+_sup(L["prereq"][0], concrete=["Build 34: 3 rods and 4 cubes.", "Count the rods in 10s: 10, 20, 30.", "Count on the cubes: 31, 32, 33, 34."], visual=["Draw 3 sticks and 4 dots.", "Write 3 under T, 4 under O."],
+     say="“3 tens and 4 ones is 34.”", tools=[BU(34), {"k": "pvchart", "cols": ["T", "O"], "digits": 34}])
+_sup(L["prereq"][1], concrete=["Fill 2 ten frames with counters: 10, 20.", "Put 8 on the third frame. Count on: 21 ... 28."], visual=["Ring each full frame and write 10.", "Count on the rest."],
+     say="“A full frame is 10. 10, 20, then 21 to 28.”", tools=[{"k": "tenframe", "count": 28, "frames": 3}, BU(28)])
+_sup(L["prereq"][2], concrete=["Lay down rods while counting: 10, 20, 30, 40, 50.", "Count the rods: 5."], visual=["Draw a number line in 10s to 50.", "Count the jumps: 5."],
+     say="“50 is 5 tens.”", tools=[BU(50), {"k": "numberline", "from": 0, "to": 50, "step": 10, "labels": "all", "jumps": [[10 * i, 10 * i + 10, "+10"] for i in range(5)]}])
+_sup(L["ido"][0], **_c(23, 19, "Mo", "Tiny"))
+_sup(L["ido"][1], **_c(17, 21))
+_sup(L["ido"][2], **_c(32, 32) | dict(say="“Different pictures, same number: 32 is equal to 32.”", tools=[BU(32), {"k": "tenframe", "count": 32, "frames": 4}, CMP(32, 32)]))
+_sup(L["wedo"][0], **_c(40, 38, "Rosie", "Mo"))
+_sup(L["wedo"][1], **_c(45, 54))
+_sup(L["wedo"][2], **_c(42, 39, "Dora", "Ron") | dict(say="“Ron compared the ones. Tens first: Dora has 4 tens, so Dora has more. False.”"))
+_sup(L["wedo"][3], **_c(16, 12) | dict(visual=["Draw 16: 1 line (ten) and 6 dots.", "Draw 12: 1 line and 2 dots.", "Same tens: 6 dots is more."]))
+_sup(L["youdo"][0], **_c(10, 7))
+_sup(L["youdo"][1], **_c(26, 31))
+_sup(L["youdo"][2], **_c(15, 15))
+_sup(L["youdo"][3], **_c(41, 37))
+_sup(L["youdo"][4], **_c(24, 18, "Ron", "Jo"))
+_sup(L["youdo"][5], **_c(11, 21) | dict(visual=["Draw 11: 1 line and 1 dot.", "Draw 21: 2 lines and 1 dot.", "Compare the lines."]))
+_sup(L["youdo"][6], **_c(29, 30, "Mo", "Kim") | dict(say="“Kim has 3 tens, Mo has 2 tens. 30 is greater than 29, so Mo is wrong.”"))
+_sup(L["youdo"][7], concrete=["Build 2 tens 5 ones and 5 tens 2 ones with rods and cubes.", "Build 4 rods. Build 40 cubes and swap each 10 for a rod: 4 rods."], visual=["Write the number for each: 25, 52, 40, 40.", "Then compare."],
+     say="“Write the number first. 40 ones is the same as 4 tens.”", tools=[BU(25), BU(52), {"k": "bundles", "tens": 0, "ones": 40}, CMP(25, 52)])
+_settools(L["exit"][0], [BU(53), BU(47), CMP(53, 47)])
+_sup(L["exit"][0], **_c(53, 47))
+_settools(L["exit"][1], [BU(36), BU(40), CMP(36, 40)])
+_sup(L["exit"][1], **_c(36, 40, "Ali", "Sara"))
+
+L["warm4_guides"] = [
+    _gdL(intro="In this box we add 8 and 6.", steps=["Show 8 on a ten frame.", "Move 2 from the 6 to make 10.", "10 and 4 is 14."], point="Make 10 first: 6 is 2 and 4.",
+         ell="Frame: “8 + 6 = ___.”", tier2="Use two ten frames.", watch="Writing 13 or 15. Response: “Fill the frame first.”",
+         tools=[{"k": "tenframe", "count": 8, "count2": 6}],
+         support=dict(concrete=["Put 8 and 6 counters on two ten frames.", "Move 2 to fill the first frame.", "10 and 4 is 14."], visual=["Draw a number line 0 to 20.", "Jump 2 to 10, then 4 more."],
+                      say="“Make 10. 10 and 4 is 14.”", tools=[{"k": "tenframe", "count": 8, "count2": 6}, {"k": "numberline", "from": 0, "to": 20, "jumps": [[8, 10, "+2"], [10, 14, "+4"]]}])),
+    _gdL(intro="In this box we find the hexagon.", steps=["Count the sides of each shape.", "The hexagon has 6 sides.", "Circle it."], point="A hexagon has 6 straight sides.",
+         ell="Frame: “A hexagon has ___ sides.”", tier2="Trace each side.", watch="Circling the square. Response: “Count the sides: 6?”",
+         tools=[{"k": "shapes2d", "shapes": ["triangle", "square", "hexagon", "circle"], "show": ["sides"]}],
+         support=dict(concrete=["Give card shapes or pattern blocks.", "Count the sides of each.", "Hold up the one with 6."], visual=["Tally the sides of each shape.", "Circle the one with 6."],
+                      say="“6 sides: a hexagon.”", tools=[{"k": "patternblocks", "pieces": ["hexagon", "triangle"]}, {"k": "shapes2d", "shapes": ["triangle", "square", "hexagon", "circle"], "show": ["sides"]}])),
+    _gdL(intro="In this box we find the missing number.", steps=["Start at 7.", "Count on to 15: 8 jumps.", "Write 8."], point="7 and what make 15? Count on: 3 to make 10, then 5 more.",
+         ell="Frame: “7 + ___ = 15.”", tier2="Use two ten frames.", watch="Writing 22 (added). Response: “What goes with 7 to make 15?”",
+         tools=[{"k": "tenframe", "count": 7}, {"k": "numberline", "from": 0, "to": 15, "jumps": [[7, 10, "+3"], [10, 15, "+5"]]}],
+         support=dict(concrete=["Put 7 counters on a ten frame.", "Add counters until there are 15: 3 to fill, then 5.", "Count what you added: 8."], visual=["Draw a jump from 7 to 10 (3), then 10 to 15 (5).", "3 + 5 = 8."],
+                      say="“7 needs 8 more to make 15.”", tools=[{"k": "tenframe", "count": 7}, {"k": "numberline", "from": 0, "to": 15, "jumps": [[7, 10, "+3"], [10, 15, "+5"]]}])),
+    _gdL(intro="In this box we read a number line in 10s.", steps=["Count the marks in 10s.", "Stop at the arrow.", "Write 60."], point="Each interval is 10.",
+         ell="Frame: “The arrow is on ___.”", tier2="Touch each mark and count in 10s.", watch="Writing 6. Response: “Each jump is 10.”",
+         tools=[{"k": "numberline", "from": 0, "to": 100, "step": 10, "labels": "all", "marks": [{"at": 60, "show": "?"}]}],
+         support=dict(concrete=["Lay 6 rods end to end.", "Count in 10s: 60."], visual=["Write 10, 20, 30 ... under the marks.", "Read the mark under the arrow."],
+                      say="“6 jumps of 10 is 60.”", tools=[{"k": "numberline", "from": 0, "to": 100, "step": 10, "labels": "all", "marks": [{"at": 60, "show": "?"}]}, BU(60)])),
+]
+for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g

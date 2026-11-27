@@ -30,7 +30,7 @@ G = lambda cols, rows, pts, fill="o", **k: grid_shape(cols, rows, [(pts, fill)],
 WARM4 = [
     calc("9 × 8 =", "72", "Multiplication", "fluency"),
     Wm(wq("Find the area.", rect(6, 3, "6 cm", "3 cm", unit=30), "{B} square&nbsp;cm"), "18", "Area of a 6 cm by 3 cm rectangle", "Area", "last week"),
-    Wm(big("0.3 + 0.45 = {B}"), "0.75", "0.3 + 0.45 = ___", "Decimals", "last month"),
+    Wm(wq("Round 3,650 to the nearest thousand.", None, "3,650 ≈ {B}"), "4,000", "Round 3,650 to the nearest thousand.", "Rounding", "last month"),
     calc("1,248 ÷ 4 =", "312", "Division", "last term"),
 ]
 
@@ -96,7 +96,7 @@ L = dict(
     ],
 )
 L["student_intro"] = "In this lesson we will find the area of triangles. We count full squares and half squares."
-finish_warm(L, WARM4, "Multiplication chart for box 1; squared paper for box 2; a hundredths grid for box 3; place value counters for box 4.")
+finish_warm(L, WARM4, "Multiplication chart for box 1; squared paper for box 2; a number line 3,000 to 4,000 for box 3; place value counters for box 4.")
 
 L["guide_src"] = "Guide D · WRM Y6 · Spring · Block 5 · Step 3 · Area of a triangle – counting squares"
 L["guide_url"] = "https://drive.google.com/file/d/1Q4Gcw_-37vFAH4A9RISe-SedmJzyByhW/view"
@@ -105,7 +105,7 @@ L["guide"] = guide(
     dnm="mark each square as you count it (dot for full, line for half). 2 halves make 1. When parts are not halves, the answer is an estimate.",
     model="A triangle on 1 cm squared paper with full squares dotted and half squares marked.",
     avoid="The formula (next steps). Counting parts of squares as whole squares.",
-    strands=["multiplication (fluency)", "area (last week)", "decimals (last month)", "division (last term)"],
+    strands=["multiplication (fluency)", "area (last week)", "rounding (last month)", "division (last term)"],
     checks=["Counts 12 squares in a rectangle.", "2 halves make 1.", "Half of 16 is 8."],
     gate="if 2 halves make 1 is not secure, stop: cut paper squares in half and join them.",
     vocab=[("triangle", "a shape with 3 straight sides"), ("full square", "a whole square inside the shape"), ("half square", "a square cut in half by a side")],
@@ -190,3 +190,101 @@ attach(L, {
     ],
 })
 finish(L)
+
+
+# ---- 27 Nov (QA qw7): Visual / concrete support card on every problem, warm-up wording and tools (pre-loaded)
+from lessons import _gd as _gd0
+
+
+def _sup(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _cs(full, half, c, r, rect_=None):
+    """support for counting full and half squares: paper squares cut on the diagonal; a half of a rectangle check."""
+    A = full + half // 2
+    chk = [f"Check: the triangle is half of a {rect_[0]} by {rect_[1]} rectangle: {rect_[0] * rect_[1]} ÷ 2 = {A}."] if rect_ else []
+    return _sup([f"Cover the full squares with {full} paper squares.", f"Cover the half squares with {half} paper half squares (cut on the diagonal).",
+                 f"Join the halves in pairs: {half // 2} squares. {full} + {half // 2} = {A}."],
+                ["Dot each full square. Draw a line in each half square.", f"Count: {full} dots, {half} lines."] + chk,
+                "“2 half squares cover the same space as 1 full square.”",
+                [GR(c, r), {"k": "fractionbar", "den": 2, "shaded": half, "bars": half // 2}])
+
+
+def _add_support(L, sup):
+    for sec, lst in sup.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, s_ in zip(L[sec], lst):
+            p["guide"] = p.get("guide", "") + _gd0(support=s_)
+
+
+_add_support(L, {
+    "prereq": [
+        _sup(["Cover the rectangle with square tiles: 3 rows of 4.", "Count: 12."], ["Draw 3 rows of 4 squares.", "4, 8, 12."],
+             "“Count the squares inside, row by row.”", [{"k": "array", "rows": 3, "cols": 4, "showTotal": True}, GR(5, 4)]),
+        _sup(["Cut a paper square on the diagonal: 2 halves.", "Put them back together: 1 square."], ["Draw a square with a diagonal. Shade both halves.", "2 halves fill it."],
+             "“2 halves make 1 whole square.”", [{"k": "fractionbar", "den": 2, "shaded": 2}]),
+        _sup(["Make 16 cubes. Share them into 2 equal groups.", "Each group has 8."], ["Bar model: 16 split into 2 equal parts.", "8 and 8."],
+             "“Half means 2 equal parts.”", [{"k": "barmodel", "mode": "share", "total": 16, "groups": 2, "each": "?", "answer": 8}]),
+    ],
+    "ido": [
+        _cs(6, 4, 6, 5, (4, 4)), _cs(6, 6, 8, 4, (6, 3)),
+        _sup(["Cut out a 4 by 4 paper square (16 squares).", "Fold it on the diagonal: 2 equal triangles.", "Each triangle is 16 ÷ 2 = 8 squares."],
+             ["Draw the square and its diagonal.", "Shade 1 triangle: half of 16 is 8."], "“The diagonal cuts the square in half.”",
+             [GR(6, 5), {"k": "array", "rows": 4, "cols": 4, "showTotal": True}]),
+    ],
+    "wedo": [
+        _cs(15, 6, 8, 7, (6, 6)), _cs(1, 2, 6, 4, (2, 2)),
+        _sup(["Lay paper squares on the full squares.", "For a cut square, ask: more than half inside? Count 1. Less than half? Leave it.", "Total: about 10."],
+             ["Shade full squares in one color, big parts in another.", "Cross out the small parts. Count the shaded: about 10."],
+             "“When the parts are not halves, we estimate.”", [GR(7, 5)]),
+        _sup(["Lay a 6 by 5 rectangle of paper over the triangle.", "Cut the rectangle on the lines of the triangle: the 2 side pieces fill the triangle.", "Half of 30 = 15."],
+             ["Draw the 6 by 5 rectangle around the triangle.", "6 × 5 = 30. Half: 15."], "“The triangle is half of the rectangle around it.”",
+             [GR(8, 6), {"k": "array", "rows": 5, "cols": 6, "showTotal": True}]),
+    ],
+    "youdo": [
+        _cs(6, 4, 6, 5, (4, 4)), _cs(2, 4, 6, 3, (4, 2)),
+        _sup(["Take 3 paper squares and 4 paper half squares.", "Join the halves in pairs: 2 squares.", "3 + 2 = 5."], ["Draw 3 squares and 4 half squares.", "Ring the halves in pairs."],
+             "“4 halves make 2 squares.”", [GR(4, 4), {"k": "fractionbar", "den": 2, "shaded": 4, "bars": 2}]),
+        _cs(15, 6, 8, 7, (6, 6)), _cs(12, 8, 10, 5, (8, 4)),
+        _sup(["Count each triangle with paper squares and half squares.", "A: 8. B: 16. C: 8.", "Circle every 8."], ["Dot full squares, line half squares on each.", "A and C are halves of a 4 by 4 square."],
+             "“Check every triangle. More than 1 can be right.”", [GR(9, 5)]),
+        _sup(["Make a 4 by 4 square with 16 tiles.", "Lay a ruler on the diagonal: each side is 8.", "Draw that triangle."], ["Draw a 4 by 4 square lightly, then its diagonal.", "Or a rectangle 8 by 2 and its diagonal."],
+             "“Think: half of 16 is 8.”", [GR(12, 6), {"k": "array", "rows": 4, "cols": 4, "showTotal": True}]),
+        _sup(["Lay a 6 by 5 rectangle around the triangle: 30.", "Half is 15.", "Count full squares and big parts: about 15."], ["Shade full squares; cross out small parts.", "Some parts are not halves: estimate."],
+             "“The parts are not all halves, so the answer is an estimate.”", [GR(8, 6)]),
+    ],
+    "exit": [_cs(6, 4, 6, 5, (4, 4)), _cs(6, 6, 8, 4, (6, 3))],
+})
+
+L["warm4_guides"] = [
+    _gd0(intro="In this box we multiply 9 × 8.", steps=["Find 10 × 8 = 80.", "Take away 1 eight: 72.", "Write 72."],
+         point="9 × 8 is 1 group of 8 less than 10 × 8.", ell="Frame: “9 times 8 is 72.”",
+         tier2="Multiplication chart: read down the 9s column to 8.", watch="Writing 81 or 64. Response: “10 eights take away 1 eight.”",
+         tools=[{"k": "multchart", "col": 9, "row": 8}, {"k": "array", "rows": 9, "cols": 8, "showTotal": True}],
+         support=_sup(["Make 10 rows of 8 counters: 80.", "Take away 1 row: 72."], ["Draw a 9 by 8 array.", "80 − 8 = 72."],
+                      "“9 eights is 1 eight less than 10 eights.”", [{"k": "array", "rows": 9, "cols": 8, "showTotal": True}])),
+    _gd0(intro="In this box we find the area of a 6 cm by 3 cm rectangle.", steps=["Count 1 row: 6 squares.", "3 rows: 6 × 3 = 18.", "Write 18 square cm."],
+         point="Area counts the squares inside: 3 rows of 6.", ell="Frame: “The area is 18 square cm.”",
+         tier2="Squared paper: draw it and count.", watch="Writing 18 cm or 9. Response: “Count the squares inside.”",
+         tools=[{"k": "array", "rows": 3, "cols": 6, "showTotal": True}, GR(6, 3)],
+         support=_sup(["Cover a 6 by 3 rectangle with square tiles.", "Count: 6, 12, 18."], ["Draw it on grid paper. Shade it.", "3 rows of 6 = 18."],
+                      "“Area is the squares that cover it.”", [{"k": "array", "rows": 3, "cols": 6, "showTotal": True}])),
+    _gd0(intro="In this box we round 3,650 to the nearest thousand.", steps=["Find the thousands before and after: 3,000 and 4,000.", "The middle is 3,500. 3,650 is past it.", "Write 4,000."],
+         point="3,650 is between 3,000 and 4,000 and past the middle, so it is closer to 4,000.", ell="Frame: “3,650 is closer to 4,000.”",
+         tier2="Number line 3,000 to 4,000: mark 3,500.", watch="Writing 3,000 or 3,700. Response: “Which thousand is closer?”",
+         tools=[{"k": "numberline", "from": 3000, "to": 4000, "step": 100, "labels": "ends", "marks": [3500, 3650]}],
+         support=_sup(["Build 3,650 with place value counters.", "Look at the hundreds: 6 hundreds is more than 5.", "Round up: 4,000."],
+                      ["Number line 3,000 to 4,000. Mark 3,500 and 3,650.", "3,650 is past the middle."], "“Past the middle, so it rounds up.”",
+                      [{"k": "numberline", "from": 3000, "to": 4000, "step": 100, "labels": "ends", "marks": [3500, 3650]}, {"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": "3,650"}])),
+    _gd0(intro="In this box we divide 1,248 by 4.", steps=["Share 12 hundreds: 3 hundreds each.", "Share 4 tens: 1 ten each.", "Share 8 ones: 2 each. Write 312."],
+         point="Division shares each place equally into 4 groups: 1,200 ÷ 4 = 300, 40 ÷ 4 = 10, 8 ÷ 4 = 2.", ell="Frame: “1,248 shared into 4 is 312.”",
+         tier2="Place value counters shared into 4 rows.", watch="Writing 302 or 3,12. Response: “How many tens in each group?”",
+         tools=[{"k": "column", "op": "÷", "a": "1,248", "b": 4, "layout": "short"}],
+         support=_sup(["Build 1,248 with counters. Exchange 1 thousand for 10 hundreds.", "Share into 4 groups: 3 hundreds, 1 ten, 2 ones each."],
+                      ["Bar model: 1,248 split into 4 equal parts.", "Each part: 312."], "“Share each place equally.”",
+                      [{"k": "barmodel", "mode": "share", "total": 1248, "groups": 4, "each": "?", "answer": 312}])),
+]
+for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g

@@ -14,10 +14,10 @@ MC7 = {"k": "multchart", "col": 7}
 MC12 = {"k": "multchart", "col": 12}
 
 WARM4 = [
-    calc("6 × 7 =", "42", "Multiplication facts", "fluency"),
-    calc("450 g + 300 g =", "750 g", "Mass", "last week"),
+    Wm(big("6 × 7 = {B}"), "42", "6 × 7 = ___", "Multiplication facts", "fluency"),
+    Wm(big("450 g + 300 g = {B} g"), "750 g", "450 g + 300 g = ___ g", "Mass", "last week"),
     Wm(wq("Find the perimeter.", rect(6, 3, labels="all")) + big("{B} cm"), "18 cm", "6 + 3 + 6 + 3 = ___", "Perimeter", "last month"),
-    calc("23 × 4 =", "92", "Multiply 2-digit by 1-digit", "last term"),
+    calc("54 − 28 =", "26", "Subtract", "last term"),
 ]
 
 L = dict(
@@ -50,7 +50,7 @@ L = dict(
              a="2024. Yes", notes="Leap years come every 4 years: 2020, 2024, 2028."),
     ],
     wedo=[
-        dict(wide=True, prompt="Write &lt;, &gt; or =.", work=frs("1 week {B} 8 days", "12 months {B} 1 year"), a="&lt;; ="),
+        dict(wide=True, prompt="Write &lt;, &gt; or =.", work=frs("1 week {B} 8 days", "12 months {B} 1 year"), a="<; ="),
         dict(prompt="Jack's birthday is the third Friday in September. Write the date.", svg=calendar("September", 1, 30, cell=78, ch=48, fs=26),
              work=fr("September {B}"), a="September 19"),
         dict(prompt="Circle all the months with 31 days.", work=choices(["April", "May", "June", "July"]), a="May and July"),
@@ -66,7 +66,7 @@ L = dict(
         dict(stars=2, prompt="Complete the table.", svg=ttable(["Weeks", "Days"], [[2, None], [4, None], [6, None]], w0=150, w=150, rh=60, fs=30),
              work="", a="14, 28, 42"),
         dict(stars=2, prompt="Complete.", work=big("56 days = {B} weeks"), a="8"),
-        dict(stars=2, wide=True, prompt="Write &lt;, &gt; or =.", work=frs("15 days {B} 2 weeks", "20 months {B} 2 years"), a="&gt;; &lt;"),
+        dict(stars=2, wide=True, prompt="Write &lt;, &gt; or =.", work=frs("15 days {B} 2 weeks", "20 months {B} 2 years"), a=">; <"),
         dict(stars=3, prompt="2020 was a leap year. Is 2032 a leap year? Explain.", work=fr(pick("Yes", "No")) + frs("2032 − 2020 = {B}", "{B} ÷ 4 = {B}"),
              a="Yes. 2032 − 2020 = 12. 12 ÷ 4 = 3, so it is 3 jumps of 4.", multistep=True),
         dict(stars=3, prompt="Tiny says: “2 months is the same as 61 days.” Circle your answer. Explain.",
@@ -74,13 +74,13 @@ L = dict(
              a="b) sometimes true. March + April: 31 + 30 = 61 (July + August is 62)."),
     ],
     exit=[
-        dict(wide=True, prompt="Complete.", work=frs("6 weeks = {B} days", "60 months = {B} years"), a="42; 5"),
-        dict(wide=True, prompt="2016 was a leap year. Is 2040 a leap year? Circle Yes or No.", work=fr(pick("Yes", "No")) + fr("2040 − 2016 = {B}"),
+        dict(prompt="Complete.", work=frs("6 weeks = {B} days", "60 months = {B} years"), a="42; 5"),
+        dict(prompt="2016 was a leap year. Is 2040 a leap year? Circle Yes or No.", work=fr(pick("Yes", "No")) + fr("Gap: {B} years"),
              a="Yes. 2040 − 2016 = 24 and 24 ÷ 4 = 6."),
     ],
 )
 L["student_intro"] = "In this lesson we will change years, months, weeks and days. We use the facts 7 days = 1 week and 12 months = 1 year."
-finish_warm(L, WARM4, "Give a multiplication chart for boxes 1 and 4, base 10 blocks for box 2 and grid paper for box 3.")
+finish_warm(L, WARM4, "Give a multiplication chart for box 1, base 10 blocks for boxes 2 and 4 and grid paper for box 3.")
 
 L["guide_src"] = "Guide D · WRM Y4 · Summer · Block 3 · Step 1 · Years, months, weeks and days"
 L["guide_url"] = "https://drive.google.com/file/d/1Ze9g3q8n69dRkRnBvb6XJ0NaVYgyorcr/view"
@@ -89,7 +89,7 @@ L["guide"] = guide(
     dnm="convert by × or ÷ the fact, not by counting one by one. A month is about 4 weeks, never exactly 4 weeks.",
     model="A week strip (rows of 7 days) and the months chart, with the fact written above: 1 week = 7 days.",
     avoid="Hours, minutes and seconds (next lesson); saying “1 month = 4 weeks”.",
-    strands=["multiplication facts (fluency)", "mass (last week)", "perimeter (last month)", "multiply 2-digit by 1-digit (last term)"],
+    strands=["multiplication facts (fluency)", "mass (last week)", "perimeter (last month)", "subtract (last term)"],
     checks=["Says the months in order.", "1 week = 7 days.", "7 × 4 = 28."],
     gate="if 7 days = 1 week and 12 months = 1 year are not automatic, put them on the wall and practice before converting.",
     vocab=[("week", "7 days"), ("year", "12 months, or 365 days"), ("leap year", "366 days, February has 29 days")],
@@ -118,11 +118,11 @@ L["learn_guide"] = gd(intro="In this part we learn 3 words: week, year, leap yea
                       tier2="Give a week strip and the months chart to keep on the desk.",
                       watch="Students who say a month is 4 weeks. Response: “4 weeks is 28 days. Look at the chart.”")
 
-attach(L, {
+_NOTES = {
     "prereq": [
         N("In this problem we say the months in order.", "The months always come in the same order: January, February, March.",
           ["Say the months from January.", "Write the missing one."], "Frame: “After February comes March.”", "Use the months chart.",
-          "Writing May. Response: “Say them from January.”", tools=[{"k": "clock"}]),
+          "Writing May. Response: “Say them from January.”", tools=[{"k": "calendar", "mode": "year"}]),
         N("In this problem we count the days in a week.", "1 week is always 7 days: 1 row of the strip.", ["Count the squares.", "Write 7."],
           "Frame: “1 week = 7 days.”", "Touch each day and say its name.", "Writing 5 (school days). Response: “Count all 7 days.”",
           tools=[NL(0, 7)]),
@@ -150,7 +150,7 @@ attach(L, {
         N("In this problem we read a calendar.", "Fridays are in one column. The third one down is the 19th.",
           ["Find Fri at the top.", "Count down: 1st, 2nd, 3rd Friday.", "Read the date."], "Frame: “The third Friday is September 19.”",
           "Put a finger on the Friday column and move down.", "Counting from the first row with no Friday. Response: “Start at the first date in the column.”",
-          tools=[{"k": "calendar", "month": "September", "start": "Monday", "days": 30}, {"k": "clock"}]),
+          tools=[{"k": "calendar", "month": "September", "start": "Monday", "days": 30, "highlight": [5, 12, 19]}]),
         N("In this problem we circle all the months with 31 days.", "May and July have 31 days; April and June have 30.",
           ["Look at the months chart.", "Circle each month with 31 days."], "Frame: “May has 31 days.”", "Use the knuckles: a knuckle month has 31 days.",
           "Circling only one. Response: “Circle all. There may be more than 1.”"),
@@ -193,4 +193,101 @@ attach(L, {
         N("In this problem we test a leap year.", "24 years is 6 jumps of 4: yes.", ["Find the gap.", "Divide by 4."], "Read the question aloud.",
           "Read aloud.", "Circling No. Note it.", reveals="Tests a year with ÷ 4."),
     ],
-})
+}
+
+# 26 Nov: tools pre-loaded for every problem and a visual / concrete support card on every problem.
+S = lambda concrete, visual, say, ideas, tools: dict(concrete=concrete, visual=visual, say=say, ideas=ideas, tools=tools)
+CONV = lambda pair, rows: {"k": "convert", "pair": pair, "rows": rows}
+YEAR = {"k": "calendar", "mode": "year"}
+J7 = lambda n: NL(0, 7 * n, 7, [(7 * i, 7 * i + 7, "+7") for i in range(n)])
+LEAP = lambda a, b: NL(a, b, 4, [(y, y + 4, "+4") for y in range(a, b, 4)])
+_NOTES["ido"][0]["tools"] = [CONV("wk-d", [1, 2, 3]), J7(3)]
+_NOTES["ido"][1]["tools"] = [{"k": "convert", "from": "years", "to": "months", "factor": 12, "rows": [1, 2]}, MC12]
+_NOTES["wedo"][0]["tools"] = [CONV("wk-d", [1]), {"k": "compare", "a": 7, "b": 8}]
+_NOTES["wedo"][2]["tools"] = [YEAR]
+_NOTES["wedo"][3]["tools"] = [J7(2), NL(0, 20, 1, [(0, 14, "2 weeks"), (14, 17, "+3")])]
+_NOTES["youdo"][0]["tools"] = [CONV("wk-d", [5]), MC7]
+_NOTES["youdo"][1]["tools"].append(YEAR)
+_NOTES["youdo"][2]["tools"] = [{"k": "calendar", "month": "July", "start": "Sunday", "days": 31}, CONV("wk-d", [4])]
+_NOTES["youdo"][3]["tools"] = [CONV("wk-d", [2, 4, 6]), MC7]
+_NOTES["youdo"][4]["tools"] = [J7(8), {"k": "barmodel", "mode": "group", "total": 56, "each": 7, "groups": "?", "answer": 8}]
+_NOTES["youdo"][5]["tools"] = [CONV("wk-d", [2]), {"k": "compare", "a": 15, "b": 14}, {"k": "compare", "a": 20, "b": 24}]
+_NOTES["youdo"][7]["tools"] = [YEAR]
+_NOTES["exit"][0]["tools"] = [CONV("wk-d", [6]), {"k": "barmodel", "mode": "group", "total": 60, "each": 12, "groups": "?", "answer": 5}]
+_NOTES["exit"][1]["tools"] = [LEAP(2016, 2040)]
+_NOTES["ido"][2]["tools"] = [LEAP(2020, 2032)]
+_NOTES["youdo"][6]["tools"] = [LEAP(2020, 2032)]
+_SUP = {
+    "prereq": [
+        S(["Hold 12 month cards. Put them in order from January.", "Find the gap after February."], ["Look at the months chart.", "Point and say each month."],
+          "“The months always come in the same order.”", "Sing or chant the months.", [YEAR]),
+        S(["Touch each day on a week strip and say its name.", "Count: 7."], ["Look at 1 row of a calendar: 7 days."], "“1 week is always 7 days.”", "Count the school days and the weekend days: 5 + 2.", [NL(0, 7)]),
+        S(["Make 4 rows of 7 counters (4 weeks).", "Count in 7s: 7, 14, 21, 28."], ["Draw 4 rows of 7 squares."], "“7 × 4 is 4 groups of 7.”", "Double 7 × 2 = 14.", [MC7]),
+    ],
+    "ido": [
+        S(["Lay out 3 week strips (3 rows of 7).", "Count in 7s: 7, 14, 21."], ["Shade 3 rows of a calendar.", "Write 7 at the end of each row and add."],
+          "“Weeks to days: each week is 7 days, so multiply by 7.”", "Count in 7s on a number line.", [J7(3)]),
+        S(["Lay out the 12 month cards 2 times.", "Count all the cards: 24."], ["Draw 2 bars of 12 months."], "“1 year is 12 months, so 2 years is 2 groups of 12.”", "12 + 12.", [MC12]),
+        S(["Count on 4 on fingers from 2020: 2021, 2022, 2023, 2024."], ["Draw a number line in 4s from 2020.", "Mark 2024."], "“Leap years come every 4 years.”", "Say the next leap year after 2024: 2028.", [LEAP(2020, 2032)]),
+    ],
+    "wedo": [
+        S(["Make 1 week strip (7 squares) and a strip of 8 days.", "Which is longer? 8 days."], ["Write 7 days above 1 week.", "Compare 7 and 8."],
+          "“Change to the same unit, then compare.”", "12 months and 1 year: same length, so =.", [CONV("wk-d", [1]), {"k": "compare", "a": 7, "b": 8}]),
+        S(["Put a finger on Fri at the top of the calendar.", "Move down: 1st Friday 5, 2nd 12, 3rd 19."], ["Ring every Friday.", "Number them 1, 2, 3."],
+          "“The Fridays are in 1 column. The third one down is the third Friday.”", "Say first, second, third as you move.", [{"k": "calendar", "month": "September", "start": "Monday", "days": 30, "highlight": [5, 12, 19]}]),
+        S(["Make a fist. Say the months on the knuckles and the gaps.", "Knuckle months have 31 days: May and July."], ["Use the months chart. Ring each month with 31."],
+          "“Check each month. More than 1 can be right.”", "Do April first: 30 days.", [YEAR]),
+        S(["Lay out 2 week strips: 14 days.", "Add 3 more days: 17."], ["Draw 2 rows of 7 squares and 3 more squares.", "Count all: 17."], "“Change the weeks to days, then add the days.”",
+          "Step 1, check, then step 2.", [J7(2)]),
+    ],
+    "youdo": [
+        S(["Lay out 5 week strips.", "Count in 7s: 35."], ["Count the 5 rows in 7s."], "“5 weeks is 5 groups of 7.”", "Use 5 × 7 = 35 from the 5s.", [J7(5)]),
+        S(["Use the knuckles: March is a knuckle (31), November is a gap (30)."], ["Find March and November in the months chart."], "“Each month has its own number of days.”",
+          "Say the rhyme: 30 days has September ...", [YEAR]),
+        S(["Lay 4 week strips on a month of a calendar: 28 days.", "July has 31 days: 3 days are left over."], ["Shade 4 rows of a 31-day calendar. Count the days not shaded."],
+          "“4 weeks is 28 days. Most months are longer, so a month is about 4 weeks.”", "Try February: the only month that can be exactly 4 weeks.", [{"k": "calendar", "month": "July", "start": "Sunday", "days": 31}]),
+        S(["Lay out 2, then 4, then 6 week strips.", "Count each in 7s."], ["Write 7 × 2, 7 × 4, 7 × 6 next to the rows."], "“Each row multiplies by 7.”", "6 weeks is 4 weeks and 2 weeks: 28 + 14.", [CONV("wk-d", [2, 4, 6])]),
+        S(["Take 56 counters. Make groups of 7.", "Count the groups: 8."], ["Draw a number line in 7s to 56.", "Count the jumps: 8."], "“Days to weeks: how many groups of 7? Divide by 7.”",
+          "Use 7 × 8 = 56 from the chart.", [J7(8)]),
+        S(["Make 15 days and 2 weeks (14 days) with cubes.", "Compare the towers."], ["Write 14 above 2 weeks and 24 above 2 years.", "Compare."], "“Change to the same unit first.”",
+          "Do 1 comparison at a time.", [{"k": "compare", "a": 15, "b": 14}, {"k": "compare", "a": 20, "b": 24}]),
+        S(["Count on in 4s from 2020 on a number line: 2024, 2028, 2032."], ["Draw jumps of 4 from 2020 to 2032.", "Count the jumps: 3."], "“If you land on 2032 with jumps of 4, it is a leap year.”",
+          "12 ÷ 4 = 3: 3 jumps.", [LEAP(2020, 2032)]),
+        S(["Use month cards with their days.", "Add 2 months next to each other: March + April = 61, July + August = 62."], ["Write the days of 3 pairs. Ring a pair that makes 61."],
+          "“Some pairs make 61, some do not: sometimes true.”", "Try a pair with February: 59 or 60.", [YEAR]),
+    ],
+    "exit": [
+        S(["Lay out 6 week strips.", "Share 60 month cards into groups of 12."], ["Count in 7s 6 times. Count in 12s to 60."], "“Multiply or divide by the fact.”",
+          "Exit ticket: support only after the student tries alone.", [CONV("wk-d", [6])]),
+        S(["Count on in 4s from 2016."], ["Draw jumps of 4 from 2016 to 2040."], "“Leap years are 4 apart.”", "Exit ticket: support only after the student tries alone.", [LEAP(2016, 2040)]),
+    ],
+}
+for _sec, _ss in _SUP.items():
+    assert len(_ss) == len(_NOTES[_sec]), _sec
+    for _n, _s in zip(_NOTES[_sec], _ss):
+        _n["support"] = _s
+attach(L, _NOTES)
+
+L["warm4_guides"] = [
+    gd(intro="In this box we multiply 6 by 7.", steps=["Read 6 × 7.", "5 × 7 = 35, 1 more 7: 42.", "Write 42."], point="6 × 7 is 6 groups of 7.", ell="Frame: “6 × 7 = ___.”",
+       tier2="Give a multiplication chart, 7s column.", watch="Writing 13 (6 + 7). Response: “6 groups of 7.”", tools=[{"k": "multchart", "col": 7, "hit": [6, 7]}],
+       support=S(["Make 6 rows of 7 counters.", "Count 5 rows: 35. 1 more row: 42."], ["Draw 6 rows of 7 dots."], "“5 sevens and 1 more seven.”", "Count in 7s.",
+                 [{"k": "array", "rows": 6, "cols": 7, "split": 5, "showTotal": True}])),
+    gd(intro="In this box we add 2 masses.", steps=["Add the hundreds: 400 + 300 = 700.", "Add the 50: 750.", "Write 750 g."], point="Add masses like numbers; the unit g stays the same.",
+       ell="Frame: “450 g + 300 g = ___ g.”", tier2="Give base 10 blocks.", watch="Writing 480 (adding 3 tens). Response: “300 is 3 hundreds.”",
+       tools=[{"k": "scale", "mode": "dial", "value": 750, "max": 1000, "step": 100, "minor": 2, "unit": "g"}, {"k": "numberline", "from": 400, "to": 800, "step": 50, "labels": "all", "marks": [450], "jumps": [[450, 750, "+300"]]}],
+       support=S(["Make 450 with 4 flats and 5 rods. Add 3 flats.", "Count: 7 flats and 5 rods = 750."], ["Jump + 300 from 450 on a number line."], "“Add the hundreds: 4 + 3 = 7 hundreds.”",
+                 "Do 400 + 300 first.", [{"k": "scale", "mode": "dial", "value": 750, "max": 1000, "step": 100, "minor": 2, "unit": "g"}])),
+    gd(intro="In this box we find the perimeter of a rectangle.", steps=["Write the length on all 4 sides: 6, 3, 6, 3.", "Add: 6 + 3 + 6 + 3 = 18.", "Write 18 cm."],
+       point="Perimeter is the distance all the way around: add every side.", ell="Frame: “The perimeter is ___ cm.”", tier2="Give grid paper to draw the rectangle.",
+       watch="Writing 9 (2 sides) or 18 squares as area. Response: “All 4 sides.”", tools=[{"k": "areatiles", "w": 6, "h": 3}, {"k": "grid", "cols": 8, "rows": 5}],
+       support=S(["Lay strips of 6, 3, 6 and 3 squares round the rectangle.", "Count all the edge units: 18."], ["Draw the rectangle on grid paper. Count the edge units."],
+                 "“Go all the way round.”", "Double 6 + 3: 9 + 9.", [{"k": "areatiles", "w": 6, "h": 3}])),
+    gd(intro="In this box we subtract 28 from 54.", steps=["Ones: 4 − 8? Exchange 1 ten for 10 ones.", "14 − 8 = 6.", "4 tens − 2 tens = 2 tens: 26."],
+       point="We exchange 1 ten for 10 ones when there are not enough ones.", ell="Frame: “54 − 28 = ___.”", tier2="Give base 10 blocks to make 54.",
+       watch="Writing 34 (8 − 4). Response: “Top number first: 4 − 8. Exchange.”",
+       tools=[{"k": "column", "op": "-", "a": 54, "b": 28}, {"k": "numberline", "from": 20, "to": 55, "step": 5, "marks": [54], "jumps": [[54, 34, "−20"], [34, 26, "−8"]]}],
+       support=S(["Make 54 with 5 rods and 4 cubes.", "Exchange 1 rod for 10 cubes.", "Take away 2 rods and 8 cubes: 26."], ["Jump back 20 from 54, then 8."],
+                 "“Not enough ones: exchange a ten.”", "Do 54 − 20 first.", [{"k": "bundles", "tens": 5, "ones": 4}])),
+]
+for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g

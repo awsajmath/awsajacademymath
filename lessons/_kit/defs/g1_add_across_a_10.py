@@ -61,7 +61,7 @@ L = dict(
              notes="ASK: 'Jack used 2 of the 6. How many are left?' (4). 'So 80 + 4 = 84.'"),
     ],
     youdo=[
-        dict(stars=1, prompt="Use the number line.", svg=bridge_line(16, 22, unit=46, write=True), work=eqs("16 + 4 = {S}", "16 + 5 = {S}", "16 + 6 = {S}"), a="20 · 21 · 22"),
+        dict(stars=1, prompt="Use the number line.", svg=bridge_line(16, 22, unit=64, write=True), work=eqs("16 + 4 = {S}", "16 + 5 = {S}", "16 + 6 = {S}"), a="20 · 21 · 22"),
         dict(stars=1, prompt="Work out 7 + 5. Make the ten first.", svg=svg.stack(nowrite(tfn(7, cell=30, add=5, frames=2, per=1)), pw_split(5, 3, None, r=28), gap=14),
              work=eqs("7 + 3 = {S}", "10 + {S} = {S}"), a="7 + 3 = 10, 10 + 2 = 12"),
         dict(stars=1, prompt="Work out 9 + 6. Make the ten first.", svg=pw_split(6, None, None, r=28), work=eqs("9 + {S} = 10", "10 + {S} = {S}"), a="9 + 1 = 10, 10 + 5 = 15"),
@@ -199,7 +199,7 @@ from defs._yb26 import coins_row  # noqa: E402
 finish(L, "In this lesson we will add across a 10. We make the ten first, then add the rest.",
        [W(big("6 + 4 ="), "10", "6 + 4 = ___", "Add", "fluency", calc=True),
         W(f'How much money?<div class="vis">{coins_row(3, 5)}</div><p class="big">{BOX} dirhams</p>', "15 dirhams", "How much money? 3 coins of 5 dh.", "Money", "last term"),
-        W(f'Count the tens and ones.<div class="vis">{svg.base10(5, 2)}</div><p class="frame">{BOX} tens {BOX} ones</p>', "5 tens 2 ones (52)", "Count the tens and ones.", "Place value", "last month"),
+        W(f'Count the tens and ones.<div class="vis">{svg.base10(5, 2)}</div><p class="frame">{BOX} tens</p><p class="frame">{BOX} ones</p>', "5 tens 2 ones (52)", "Count the tens and ones.", "Place value", "last month"),
         W(big("40 + 30 ="), "70", "40 + 30 = ___", "Add tens", "last week", calc=True)],
        "add, money, place value, add tens",
        "Read every box aloud. Let students point first. Help: a ten frame for 6 + 4; count the coins in 5s; touch each rod, then each cube; 4 tens and 3 tens with rods.",
@@ -227,3 +227,105 @@ L["ido"] = _ido[:2]
 L["wedo"] = [_wd[0], _wd[2], _wd[1], _wd[4]]
 _col = _yd[9]; _col["stars"] = 2; _col["guide"] = _col["guide"].replace("★★★ ", "★★ ").replace(" Skip if overloaded.", "")
 L["youdo"] = _yd[:3] + [_col, _yd[4], _yd[3], _yd[5], _yd[7], _yd[8]]
+L["youdo"][7]["prompt"] = "Max says: “17 + 5 = 21.” Circle Yes or No."
+
+
+# ---------- 26 Nov (Tim, HANDOFF 1, 2, 3): visual / concrete support card on every problem, warm-up guides ----------
+import re as _re  # noqa: E402
+
+
+def _settools(p, tools):
+    """replace the problem's Tools row with tools pre-loaded with its own numbers."""
+    import json as _j, html as _h
+    new = f'<div class="gtools" data-tools="{_h.escape(_j.dumps(tools))}"></div>'
+    g = p.get("guide", "")
+    p["guide"] = _re.sub(r'^<div class="gtools" data-tools="[^"]*"></div>', lambda m: new, g, 1) if g.startswith('<div class="gtools"') else new + g
+
+
+def _sup(p, concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    p["guide"] = p.get("guide", "") + _gd(support=d)
+
+
+def _tf(a, b): return {"k": "tenframe", "count": a, "count2": b}
+
+
+def _br(a, b):
+    """bridge a + b through the next ten: number line with the two jumps."""
+    t = (a // 10 + 1) * 10
+    return {"k": "numberline", "from": a, "to": a + b, "jumps": [[a, t, f"+{t - a}"], [t, a + b, f"+{a + b - t}"]]}
+
+
+def _mk(a, b, small=True):
+    t = (a // 10 + 1) * 10; f = t - a; r = b - f
+    return dict(concrete=([f"Put {a} counters on a ten frame and {b} on another." if small else f"Build {a} with rods and cubes. Get {b} more cubes.",
+                           f"Move {f} to fill the ten: {t}.", f"Count the rest: {r}. {t} + {r} = {a + b}."]),
+                visual=[f"Draw a part-whole model: {b} is {f} and {r}.", f"Draw a jump from {a} to {t}.", f"Draw a jump of {r} to {a + b}."],
+                say=f"“{a} needs {f} to make {t}. Then I add {r} more.”",
+                tools=[_tf(a, b) if small else {"k": "bundles", "tens": a // 10, "ones": a % 10}, _br(a, b), {"k": "partwhole", "whole": b, "parts": [f, r]}])
+
+
+_sup(L["prereq"][0], concrete=["Put 8 counters on a ten frame.", "Count the empty squares: 2.", "8 and 2 make 10."],
+     visual=["Draw a ten frame with 8 dots.", "Draw 2 more to fill it."], say="“8 needs 2 to make 10.”", tools=[{"k": "tenframe", "count": 8}, {"k": "fingers", "n": 8}])
+_sup(L["prereq"][1], concrete=["Make a tower of 5 cubes.", "Snap off 4.", "Count the part left: 1."],
+     visual=["Draw a part-whole model.", "5 on top, 4 in one part. Draw 1 dot in the other."], say="“5 is 4 and 1.”", tools=[{"k": "partwhole", "whole": 5, "parts": [4, "?"]}, {"k": "counters", "n": 5}])
+_sup(L["prereq"][2], concrete=["Lay down 1 rod and 3 cubes.", "Count: 10, 11, 12, 13."], visual=["Draw a full ten frame and 3 dots.", "Write 1 ten and 3 ones: 13."],
+     say="“10 and 3 more is 13.”", tools=[_tf(10, 3), {"k": "bundles", "tens": 1, "ones": 3}])
+_sup(L["ido"][0], **_mk(6, 5))
+_sup(L["ido"][1], **_mk(18, 7, False))
+_sup(L["wedo"][0], **_mk(8, 4))
+_sup(L["wedo"][1], concrete=["Build 27 and 6 with rods and cubes on a tens and ones mat.", "Put the ones together: 13 cubes.", "Swap 10 cubes for 1 rod. Now 3 tens and 3 ones: 33."],
+     visual=["Sketch tens sticks and ones dots in 2 columns.", "Ring 10 ones dots and draw them as a ten stick."],
+     say="“13 ones is 1 ten and 3 ones. The new ten goes with the tens.”", tools=[{"k": "pvchart", "cols": ["T", "O"], "digits": 27}, {"k": "column", "op": "+", "a": 27, "b": 6}])
+_sup(L["wedo"][2], **_mk(25, 7, False))
+_sup(L["wedo"][3], **_mk(78, 6, False))
+_settools(L["wedo"][3], [_br(78, 6), {"k": "partwhole", "whole": 6, "parts": [2, "?"]}])
+_settools(L["youdo"][0], [{"k": "numberline", "from": 16, "to": 22, "marks": [20], "jumps": [[16, 20, "+4"], [20, 21, "+1"], [21, 22, "+1"]]}])
+_sup(L["youdo"][0], concrete=["Put 16 counters on 2 ten frames.", "Add 4 to fill the second frame: 20.", "Add 1 more: 21. Add 1 more: 22."],
+     visual=["On the number line, jump 4 from 16 to 20.", "Then 1 more and 1 more."], say="“16 needs 4 to make 20.”",
+     tools=[_tf(10, 6), {"k": "numberline", "from": 16, "to": 22, "jumps": [[16, 20, "+4"], [20, 21, "+1"], [21, 22, "+1"]]}])
+_sup(L["youdo"][1], **_mk(7, 5))
+_sup(L["youdo"][2], **_mk(9, 6))
+_settools(L["youdo"][2], [_tf(9, 6), {"k": "partwhole", "whole": 6, "parts": ["?", "?"]}])
+_sup(L["youdo"][3], concrete=["Build 38 and 5 with rods and cubes.", "Put the ones together: 13.", "Swap 10 cubes for a rod: 4 tens and 3 ones, 43."],
+     visual=["Sketch the tens and ones in columns.", "Ring 10 ones and move them to the tens."],
+     say="“13 ones is 1 ten and 3 ones.”", tools=[{"k": "pvchart", "cols": ["T", "O"], "digits": 38}, {"k": "column", "op": "+", "a": 38, "b": 5}])
+_sup(L["youdo"][4], concrete=["Put 5 and 6 counters on 2 ten frames.", "Move 5 to fill the first frame.", "1 is left: 10 + 1."],
+     visual=["Draw 2 ten frames for 8 + 7 and 9 + 4.", "Fill the first frame. Count what is left: 5 and 3."],
+     say="“Both sides are the same amount. Fill the ten. The rest goes in the box.”", tools=[_tf(5, 6), _tf(8, 7), _tf(9, 4)])
+_settools(L["youdo"][5], [_br(14, 7), _br(13, 9), _br(19, 6), _br(19, 4)])
+_sup(L["youdo"][5], concrete=["Build 14 with a rod and 4 cubes. Get 7 cubes.", "Add 6 to make 20. Then 1 more: 21.", "Do the same for 13 + 9, 19 + 6, 19 + 4."],
+     visual=["Draw a jump to the next ten.", "Then a jump of what is left."], say="“Make the next ten first. For 4 + 19, start with 19.”",
+     tools=[_br(14, 7), _br(13, 9), _br(19, 6), _br(19, 4)])
+_sup(L["youdo"][6], **_mk(47, 5, False))
+_sup(L["youdo"][7], **_mk(17, 5, False))
+_sup(L["youdo"][8], **_mk(76, 8, False))
+_settools(L["youdo"][8], [_br(76, 8), {"k": "partwhole", "whole": 8, "parts": [4, 4]}])
+_sup(L["exit"][0], **_mk(8, 5))
+_sup(L["exit"][1], **_mk(18, 4, False))
+_settools(L["exit"][1], [_br(18, 4)])
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we add 6 and 4.", steps=["Show 6 on a ten frame.", "Add 4: the frame is full.", "Write 10."],
+        point="6 and 4 is a bond to 10: the frame is full.", ell="Frame: “6 + 4 = ___.”", tier2="Use a ten frame and counters.",
+        watch="Writing 11. Response: “Count the empty squares. Is the frame full?”", tools=[_tf(6, 0), {"k": "fingers", "n": 6}],
+        support=dict(concrete=["Put 6 red counters on a ten frame.", "Add 4 yellow.", "The frame is full: 10."], visual=["Draw a ten frame with 6 dots.", "Draw 4 more. Count: 10."],
+                     say="“6 and 4 fill the frame. That is 10.”", tools=[{"k": "tenframe", "count": 10}, {"k": "partwhole", "whole": 10, "parts": [6, 4]}])),
+    _gd(intro="In this box we count the money.", steps=["Each coin is 5 dh.", "Count in 5s: 5, 10, 15.", "Write 15."],
+        point="Equal coins: count in 5s.", ell="Frame: “There are ___ dirhams.”", tier2="Touch each coin as you count.",
+        watch="Writing 3 (counted coins). Response: “Each coin is worth 5. Count in 5s.”", tools=[{"k": "coins", "coins": [5, 5, 5], "price": "15 dh"}],
+        support=dict(concrete=["Put out 3 coin cards of 5 dh.", "Put 5 cubes on each coin.", "Count the cubes in 5s: 15."], visual=["Draw a number line 0 to 15.", "Jump 5, 5, 5."],
+                     say="“Each coin is 5 dh. 5, 10, 15.”", tools=[{"k": "coins", "coins": [5, 5, 5], "price": "15 dh"}, {"k": "numberline", "from": 0, "to": 15, "step": 5, "jumps": [[0, 5, "+5"], [5, 10, "+5"], [10, 15, "+5"]]}])),
+    _gd(intro="In this box we count the tens and ones.", steps=["Count the rods in 10s: 10, 20, 30, 40, 50.", "Count the cubes: 2.", "Write 5 tens 2 ones."],
+        point="A rod is 1 ten. A cube is 1 one.", ell="Frame: “___ tens ___ ones.”", tier2="Touch each rod, then each cube.",
+        watch="Writing 2 tens 5 ones. Response: “Rods are tens. Count the rods first.”", tools=[{"k": "bundles", "tens": 5, "ones": 2}],
+        support=dict(concrete=["Build 52 with 5 rods and 2 cubes.", "Count the rods in 10s, then the cubes."], visual=["Sketch 5 sticks and 2 dots.", "Write T over sticks, O over dots."],
+                     say="“5 rods is 5 tens. 2 cubes is 2 ones.”", tools=[{"k": "bundles", "tens": 5, "ones": 2}, {"k": "pvchart", "cols": ["T", "O"], "digits": 52}])),
+    _gd(intro="In this box we add 40 and 30.", steps=["40 is 4 tens. 30 is 3 tens.", "4 tens + 3 tens = 7 tens.", "Write 70."],
+        point="Add tens like ones: 4 + 3 = 7, so 4 tens + 3 tens = 7 tens.", ell="Frame: “4 tens and 3 tens is ___ tens.”", tier2="Use rods.",
+        watch="Writing 7. Response: “7 what? 7 tens is 70.”", tools=[{"k": "bundles", "tens": 7, "ones": 0}],
+        support=dict(concrete=["Lay down 4 rods, then 3 rods.", "Count in 10s: 70."], visual=["Draw a number line 0 to 100 in 10s.", "Jump from 40 by 30 to 70."],
+                     say="“4 tens and 3 tens is 7 tens: 70.”", tools=[{"k": "bundles", "tens": 7, "ones": 0}, {"k": "numberline", "from": 0, "to": 100, "step": 10, "labels": "all", "jumps": [[40, 70, "+30"]]}])),
+]
+for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g

@@ -103,7 +103,7 @@ L = dict(
              work="", a="4/12 = 2/6 = 1/3",
              notes="Start at 4/12 at the bottom. Move up: 'How many sixths cover the same amount?' (2.) 'How many thirds?' (1.) SAY: '4/12, 2/6 and 1/3 are one family.'"),
         dict(prompt="Ali says 2/5 is equal to 2/4. Do you agree?", svg=pic(barsm(5, 2, w=320, h=40), barsm(4, 2, w=320, h=40)),
-             work=yes_no() + f'<p class="frame">The shaded amounts are {BOX}.</p>', a="No. The shaded amounts are different (2/5 is less than 2/4)",
+             work=yes_no() + f'<p class="frame">The shaded amounts are {SBOX}.</p>', wide=True, a="No. The shaded amounts are different (2/5 is less than 2/4)",
              notes="ASK: 'Same length bars? Same amount shaded?' (No.) SAY: 'The same numerator does not make them equal. The shading must end in the same place.'"),
     ],
     youdo=[
@@ -122,8 +122,9 @@ L = dict(
              work=yes_no(), a="No. 1/3 = 3/9 comes from splitting each part into 3, not halves"),
     ],
     exit=[
-        dict(wide=True, prompt="Split each part of 2/3 into 3 equal parts. 2/3 = ___/9", svg=pic(split_bars(3, 2, 3, w=340), E((2, 3), "=", (None, 9))), work="", a="2/3 = 6/9"),
-        dict(wide=True, prompt="Complete the family: 3/4 = ___/8 = ___/12", svg=E((3, 4), "=", (None, 8), "=", (None, 12)), work="", a="3/4 = 6/8 = 9/12"),
+        dict(prompt="Split each third into 3 equal parts. Complete.", svg=row(split_bars(3, 2, 3, w=180), E((2, 3), "=", (None, 9), fs=44)), work="", a="2/3 = 6/9"),
+        dict(prompt="Write one fraction equal to 4/6.", svg=E((4, 6), "=", (None, None), fs=44), work="",
+             a="2/3 or 8/12 (any equal fraction, e.g. 6/9, 12/18)"),
     ],
 )
 
@@ -148,7 +149,7 @@ L["guide"] = {
 <h4>If stuck</h4><p>Pre-fold a strip so the parts are equal. Ask “same shaded amount?” before naming the fraction.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep fraction strips and a fraction wall on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: split each part equally and build one family with the wall. Leave the ★★★ Mariam and Amir problems until splitting is secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>2/3 split into 3: 6/9. Shows: splits each part equally and recounts.</li><li>3/4 = 6/8 = 9/12. Shows: builds a family, not just one step.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>2/3 split into 3: 6/9. Shows: splits each part equally and recounts.</li><li>One fraction equal to 4/6: 2/3 or 8/12. Shows: chooses a split (or joins parts) to write any equivalent fraction (NF test Q9).</li></ul>
 <h4>Show call</h4><p>Noor splits each quarter of 1/4 into 4 equal parts and writes 1/16. “Do you agree?” (No: 16 parts, 4 of them shaded, so 1/4 = 4/16. Count the new shaded parts.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: the 4 warm-up boxes and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“If I divide each part into ___ equal parts, ___ is equivalent to ___.” “3/5 = 6/10 = 9/15: they are the same amount.”</p><h4>Support</h4><p>Fraction strips, a fraction wall and colored pencils.</p>""",
@@ -229,49 +230,49 @@ for p, g in zip(L["wedo"], [
         watch="Agreeing because both have 2 shaded. Response: “Are the parts the same size? Fifths are smaller.”"),
 ]): p["guide"] = g
 for p, g in zip(L["youdo"], [
-    _gd(intro="Shade the bottom bar. Show the same amount as 1/2.",
+    _gd(intro="In this problem we shade the bottom bar. Show the same amount as 1/2.",
         point="Shade the same amount on a split bar.",
         steps="1. Shade the same part as the top bar. 2. Count all the small parts. 3. Count the shaded small parts. 4. Write it.",
         tell="“Your shading must end in the same place as the top bar.”",
         ell="Frame: “1/2 is equivalent to ___.”",
         tier2="Lay a ruler down from the end of the top shading.",
         watch="Shading 1 small part. Response: “Shade under all of the top shading.”"),
-    _gd(intro="Shade the bottom bar. Show the same amount as 1/2.",
+    _gd(intro="In this problem we shade the bottom bar. Show the same amount as 1/2.",
         point="Shade the same amount: halves into eighths.",
         steps="1. Shade under the top shading. 2. Count all parts: 8. 3. Count shaded. 4. Write it.",
         tell="“Count the small parts, not the dashed lines.”",
         ell="Frame: “If I divide each part into 4 equal parts, 1/2 is ___.”",
         tier2="Number each small part 1 to 8.",
         watch="Writing 3/8 (counting lines). Response: “Count the shaded spaces, not the lines.”"),
-    _gd(intro="Shade the bottom bar. Show the same amount as 1/4.",
+    _gd(intro="In this problem we shade the bottom bar. Show the same amount as 1/4.",
         point="Shade the same amount: quarters into eighths.",
         steps="1. Shade under the top shading. 2. Count all parts. 3. Count shaded. 4. Write it.",
         tell="“Look at the top bar first. How much is shaded?”",
         ell="Frame: “1/4 is equivalent to ___.”",
         tier2="Cover the top bar except the shaded quarter.",
         watch="Writing 1/8. Response: “The shaded quarter is now 2 small parts.”"),
-    _gd(intro="Use the fraction wall. Complete the family of 1/2.",
+    _gd(intro="In this problem we use the fraction wall. Complete the family of 1/2.",
         point="★★ Read a family down the wall.",
         steps="1. Find 1/2 on the top row. 2. Go straight down. 3. Count the shaded parts in each row. 4. Write each one.",
         tell="“All the shading ends in the same place. Count it in each row.”",
         ell="Point down the wall: “all equal to 1/2.”",
         tier2="Lay a ruler on the edge of the shading.",
         watch="Writing 1/4 and 1/8 (copying the numerator). Response: “Count the shaded parts in that row.”"),
-    _gd(intro="Use the fraction wall. Complete the family of 1/5.",
+    _gd(intro="In this problem we use the fraction wall. Complete the family of 1/5.",
         point="★★ A family with fifths.",
         steps="1. Find 1/5. 2. Go straight down. 3. Count the tenths shaded. 4. Count the fifteenths shaded.",
         tell="“Each fifth splits into 2 tenths and into 3 fifteenths.”",
         ell="Frame: “1/5 = ___ = ___. They are a family.”",
         tier2="Use a ruler down the edge; count tenths first.",
         watch="Writing 2/15. Response: “Count the shaded parts in the bottom row: 3.”"),
-    _gd(intro="Count the parts in each bar. Complete the family of 2/5.",
+    _gd(intro="In this problem we count the parts in each bar. Complete the family of 2/5.",
         point="★★ Split the same fraction two ways.",
         steps="1. Middle bar: each fifth into 2. Count. 2. Bottom bar: each fifth into 3. Count. 3. Write the family.",
         tell="“All the bars show 2/5. Only the number of small parts changes.”",
         ell="Frame: “If I divide each part into ___ equal parts, 2/5 is ___.”",
         tier2="Do one bar at a time; cover the other.",
         watch="Writing 6/10 (counting unshaded). Response: “Count the shaded small parts.”"),
-    _gd(intro="Find Mariam's mistake.",
+    _gd(intro="In this problem we find Mariam's mistake.",
         point="★★★ Mariam split only one part.", student="“Mariam split only one part. Split every part: 1/3 = 2/6.”",
         steps="1. Look at each third. 2. Is every third split? 3. Say Mariam's mistake. 4. Split all of them: 2/6.",
         tell="“Check every part. Is every part split the same way?”",
@@ -279,7 +280,7 @@ for p, g in zip(L["youdo"], [
         tier2="Give a strip to split correctly, then compare.",
         watch="Agreeing because 2 parts are shaded. Response: “Are all 4 parts the same size?”",
         reveals="Whether the student knows all parts must be split equally."),
-    _gd(intro="Check what Amir says.",
+    _gd(intro="In this problem we check what Amir says.",
         point="★★★ You can split into 3, 4 … not only halves.", student="“I disagree. Split each part into 3: 1/3 = 3/9.”",
         steps="1. Read Amir. 2. Look at the bar: each third is split into 3. 3. Count: 3/9. 4. Can halving make ninths?",
         tell="“Look at how each part is split. Is it in half?”",
@@ -289,18 +290,98 @@ for p, g in zip(L["youdo"], [
         reveals="Whether the student sees splitting into any equal number."),
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [
-    _gd(intro="Split each third into 3 equal parts.",
+    _gd(intro="In this problem we split each third into 3 equal parts.",
         point="Split each part equally and recount.",
         ell="Read the prompt aloud. Frame: “2/3 is equivalent to ___.”",
         tier2="Allow a paper strip.",
         watch="Writing 2/9. Response: “Count the shaded small parts.”",
         reveals="Splits each part equally and recounts: 6/9."),
-    _gd(intro="Complete the family of 3/4.",
-        point="Build a family, not just one step.",
-        ell="Frame: “3/4 = ___ = ___.”",
+    _gd(intro="In this problem we write one fraction equal to 4/6.",
+        point="Split each sixth into 2 equal parts (8/12), or join the sixths in pairs (2/3): the shaded amount stays the same.",
+        steps=["Look at the bar: 4 of 6 parts shaded.", "Split each part into 2: 8 of 12. Or join pairs: 2 of 3.", "Write one of them."],
+        ell="Frame: “4/6 is equivalent to ___.”",
         tier2="Allow the fraction wall.",
-        watch="Writing 4/8 and 5/12 (adding 1). Response: “Split each quarter into 2: how many shaded?”",
-        reveals="Builds a family: 6/8 and 9/12."),
+        watch="Writing 5/7 (adding 1 to both). Response: “Split each part equally. How many parts now? How many shaded?”",
+        reveals="Writes any equivalent fraction (test format: list one equivalent fraction)."),
 ]): p["guide"] = g
 
 finish(L, {})
+
+
+# ---------- Visual / concrete support card for every problem (QA 27 Nov) ----------
+S = lambda concrete, visual, say, ideas, tools: dict(concrete=concrete, visual=visual, say=say, ideas=ideas, tools=tools)
+FB = lambda d, k, bars=1: {"k": "fractionbar", "den": d, "shaded": k, "bars": bars}
+FL = lambda *dens: {"k": "fractionlines", "dens": list(dens), "to": 1}
+
+
+def SPL(d, k, m, ideas=None):
+    """support: split each of d parts (k shaded) into m equal parts."""
+    return S([f"Fold a paper strip into {d} equal parts. Shade {k}.", f"Fold each part again into {m}.", f"Count all the small parts: {d * m}. Count the shaded ones: {k * m}."],
+             [f"Draw a bar in {d} parts. Shade {k}.", f"Draw {m - 1} dashed line{'s' if m > 2 else ''} in EVERY part.", f"Write {k * m} over {d * m}."],
+             f"“Split every part into {m}. The shading stays the same, so the fractions are equal.”",
+             ideas or "Lay the new strip on the old one: the shading ends in the same place.", [FB(d, k), FB(d * m, k * m)])
+
+
+_SUP = {
+    "prereq": [
+        S(["Take a halves strip and a quarters strip.", "Shade 1 half and 2 quarters.", "Lay one on the other: the same length."], ["Draw 2 bars the same length.", "Shade 1 of 2 and 2 of 4.", "Draw a line down: the shading ends in the same place."],
+          "“Equivalent means the same amount.”", "Fold a paper strip in half, then in half again.", [FB(2, 1), FB(4, 2)]),
+        S(["Put 6 cubes in a row. Make 2 of them red.", "Count all: 6. Count red: 2."], ["Number each part 1 to 6.", "Tick the shaded parts."],
+          "“All the equal parts first, then the shaded parts.”", "Touch each part as you count.", [FB(6, 2)]),
+        S(["Shade 3 parts of a fifths strip.", "Count all the parts: 5. That is the denominator."], ["Draw a bar in 5 parts. Shade 3.", "Write 5 under the line: all the parts."],
+          "“The bottom number tells how many equal parts in 1 whole.”", "Point: top is shaded, bottom is all.", [FB(5, 3)]),
+    ],
+    "ido": [SPL(5, 3, 2), SPL(5, 3, 3, "Keep the bar split in 2 next to it: 6 tenths and 9 fifteenths are the same amount."), SPL(4, 1, 3, "Tick each quarter once it has its 2 dashed lines.")],
+    "wedo": [
+        SPL(4, 2, 2, "Then split each quarter into 3: 6 of 12."),
+        S(["Lay thirds, sixths and twelfths strips under each other.", "Shade 2 thirds.", "Shade sixths and twelfths up to the same place: 4 and 8."], ["Draw a ruler line down from the end of 2 thirds.", "Count the parts before the line in each row."],
+          "“The shading ends in the same place, so they are equal.”", "Use a ruler on the edge of the shading.", [FL(3, 6, 12), FB(3, 2)]),
+        S(["Shade 4 twelfths on a strip.", "Lay a sixths strip above: 2 sixths cover the same.", "Lay a thirds strip above: 1 third covers the same."], ["Draw a line up from the end of 4 twelfths.", "Count the bigger parts before the line."],
+          "“Going up the wall, the parts are bigger, so there are fewer of them.”", "Use a ruler on the edge of the shading.", [FL(3, 6, 12), FB(12, 4)]),
+        S(["Shade 2 fifths and 2 quarters on 2 strips the same length.", "Lay them side by side.", "The shading ends in different places."], ["Draw 2 bars the same length.", "Shade 2 of 5 and 2 of 4.", "Draw a line down from the end of 2 quarters."],
+          "“Same numerator does not mean the same amount. Fifths are smaller parts.”", "Cut out both bars and lay one on the other.", [FB(5, 2), FB(4, 2)]),
+    ],
+    "youdo": [SPL(2, 1, 3), SPL(2, 1, 4), SPL(4, 1, 2),
+              S(["Lay halves, quarters and eighths strips under each other.", "Shade 1 half.", "Shade quarters and eighths to the same place: 2 and 4."], ["Draw a ruler line down from the end of 1 half.", "Count the shaded parts in each row."],
+                "“All the shading ends in the same place.”", "Use a ruler on the edge of the shading.", [FL(2, 4, 8), FB(2, 1)]),
+              S(["Lay fifths, tenths and fifteenths strips under each other.", "Shade 1 fifth.", "Shade tenths and fifteenths to the same place: 2 and 3."], ["Draw a ruler line down from the end of 1 fifth.", "Count the shaded parts in each row."],
+                "“Each fifth is 2 tenths, or 3 fifteenths.”", "Count the tenths first.", [FB(5, 1), FB(10, 2), FB(15, 3)]),
+              SPL(5, 2, 2, "Then split each fifth into 3: 6 of 15."),
+              S(["Fold a strip into thirds. Shade 1.", "Fold only the shaded third: the parts are not equal now.", "Fold EVERY third in 2: 2 of 6."], ["Draw Mariam's bar.", "Draw dashed lines in every third.", "Count: 2 shaded of 6."],
+                "“Split every part, or the parts are not equal.”", "Ask: are all the parts the same size?", [FB(3, 1), FB(6, 2)]),
+              S(["Fold a thirds strip: shade 1.", "Fold each third into 3: 3 of 9.", "Halving gives sixths or twelfths, never ninths."], ["Draw a bar in thirds with 2 dashed lines in each part.", "Count: 3 shaded of 9."],
+                "“We can split each part into 2, 3, 4 ... not only halves.”", "Halve a strip twice and look for ninths.", [FB(3, 1), FB(9, 3)])],
+    "exit": [SPL(3, 2, 3, "Exit ticket: support only after the student tries alone."),
+             S(["Fold a sixths strip. Shade 4.", "Fold each sixth in 2: 8 of 12. Or join the sixths in pairs: 2 of 3."], ["Draw a bar in 6 parts, 4 shaded.", "Draw a dashed line in every part. Count."],
+               "“Split every part equally, or join equal parts. The shading stays the same.”", "Exit ticket: support only after the student tries alone.", [FB(6, 4), FB(12, 8), FB(3, 2)])],
+}
+for _sec, _ss in _SUP.items():
+    assert len(_ss) == len(L[_sec]), _sec
+    for _p, _s in zip(L[_sec], _ss):
+        _p["guide"] = _p.get("guide", "") + _gd(support=_s)
+
+# ---------- Warm-up teacher wording, tools and support for each of the 4 boxes (QA 27 Nov) ----------
+L["warm4_guides"] = [
+    _gd(intro="In this box we divide 36 ÷ 4.", steps=["Share 36 into 4 equal groups.", "Think: 4 × ? = 36.", "4 × 9 = 36, so 9."],
+        point="Division undoes multiplication: 4 × 9 = 36, so 36 ÷ 4 = 9.", ell="Frame: “36 ÷ 4 = ___.”", tier2="Give a multiplication chart, 4s column.",
+        watch="Writing 32 (36 − 4). Response: “÷ means share into equal groups.”", tools=[{"k": "barmodel", "mode": "share", "total": 36, "groups": 4, "each": "?", "answer": 9}, {"k": "multchart", "col": 4}],
+        support=dict(concrete=["Share 36 counters into 4 cups, 1 at a time.", "Count 1 cup: 9."], visual=["Draw 4 circles.", "Draw dots in turn until 36.", "Count 1 circle."],
+                     say="“4 times what is 36?”", ideas="Count in 4s to 36 on fingers.", tools=[{"k": "equalgroups", "groups": 4, "each": "?", "total": 36, "answer": 9}])),
+    _gd(intro="In this box we read the time.", steps=["The short hand is just past 6: the hour is 6.", "The long hand is on 3: count in 5s, 15 minutes.", "Write 6:15."],
+        point="The long hand counts minutes in 5s: 3 numbers is 15 minutes.", ell="Frame: “It is ___ : ___.”", tier2="Give a clock with hands.",
+        watch="Writing 3:30 (hands swapped). Response: “The short hand shows the hour.”", tools=[{"k": "clock", "time": "6:15"}],
+        support=dict(concrete=["Set a play clock to 6:00.", "Move the long hand to 3: 5, 10, 15."], visual=["Draw the clock face.", "Write 5, 10, 15 next to 1, 2, 3."],
+                     say="“Short hand: hour. Long hand: minutes in 5s.”", ideas="15 minutes is a quarter of the way round.", tools=[{"k": "clock", "time": "6:15"}])),
+    _gd(intro="In this box we subtract 604 − 258.", steps=["Ones: 4 − 8? No tens to exchange: exchange 1 hundred for 10 tens.", "Exchange 1 ten for 10 ones: 14 − 8 = 6.", "Tens: 9 − 5 = 4.", "Hundreds: 5 − 2 = 3. Answer: 346."],
+        point="With 0 tens, we exchange a hundred first, then a ten.", ell="Frame: “604 − 258 = ___.”", tier2="Give base 10 blocks to make 604.",
+        watch="Writing 454 (smaller from bigger in each column). Response: “Top number first: 4 − 8. Exchange.”", tools=[{"k": "column", "op": "−", "a": 604, "b": 258}],
+        support=dict(concrete=["Make 604 with 6 hundreds and 4 ones.", "Exchange 1 hundred for 10 tens, then 1 ten for 10 ones.", "Take away 258. Count: 346."],
+                     visual=["Draw a number line.", "Count on from 258 to 300 (42), then to 600 (300), then to 604 (4).", "42 + 300 + 4 = 346."],
+                     say="“No tens? Exchange a hundred first.”", ideas="Count on from 258 instead of taking away.", tools=[{"k": "column", "op": "−", "a": 604, "b": 258}])),
+    _gd(intro="In this box we write a number from a place value chart.", steps=["Read each column: 3 thousands, 5 hundreds, 2 tens, 4 ones.", "Write the digits in order.", "Write 3,524."],
+        point="Each digit's place gives its value: the 3 is 3 thousands.", ell="Frame: “The number is ___.”", tier2="Give place value counters.",
+        watch="Writing 3524 with the digits mixed. Response: “Read from the thousands to the ones.”", tools=[{"k": "pvchart", "digits": 3524}],
+        support=dict(concrete=["Put 3 thousand, 5 hundred, 2 ten and 4 one counters on a chart.", "Read the counts in order: 3,524."], visual=["Copy the chart.", "Read it aloud: three thousand five hundred twenty-four."],
+                     say="“Thousands, hundreds, tens, ones: in that order.”", ideas="Use arrow cards: 3,000 + 500 + 20 + 4.", tools=[{"k": "pvchart", "digits": 3524}])),
+]
+for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g

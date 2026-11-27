@@ -11,8 +11,8 @@ GRID = {"k": "grid"}
 WARM4 = [
     calc("9 × 7 =", "63", "Multiplication facts", "fluency"),
     Wm(wq("Circle the 3D shape a net of 5 squares can make.") + choices(["cube", "open box", "pyramid"]), "open box", "A net of 5 squares makes ___.", "Nets", "last week"),
-    calc("10% of 90 =", "9", "Percentages", "last month"),
-    calc("2/3 + 1/6 =", "5/6", "Add fractions", "last term"),
+    calc("3,452 − 1,267 =", "2,185", "Subtraction", "last month"),
+    calc("3/8 + 4/8 =", "7/8", "Add fractions", "last term"),
 ]
 
 L = dict(
@@ -38,14 +38,14 @@ L = dict(
              a="always (3 + 5 = 8, 7 + 9 = 16: the 2 odd ones make a pair)", notes="Try examples: 3 + 5 = 8, 1 + 7 = 8, 11 + 9 = 20. Each odd number has 1 left over; 2 left overs make a pair."),
         dict(multistep=True, prompt="Tiny says: “Multiplying always makes a number bigger.” Circle True or False. Explain.", work=TF,
              a="False. 6 × 1 = 6 and 6 × 0.5 = 3. 1 example shows it is not always true.", notes="Look for a counterexample: × 1 keeps it the same; × 0.5 makes it smaller."),
-        dict(multistep=True, prompt="Circle the odd one out. Explain.", work=mc(["1/2", "0.5", "50%", "0.05"]), a="d) 0.05 (the others are all one half)",
-             notes="1/2 = 0.5 = 50%. 0.05 is 5 hundredths, not 5 tenths."),
+        dict(multistep=True, prompt="Circle the odd one out. Explain.", work=mc(["1/2", "0.5", "5/10", "0.05"]), a="d) 0.05 (the others are all one half)",
+             notes="1/2 = 0.5 = 5/10. 0.05 is 5 hundredths, not 5 tenths."),
     ],
     wedo=[
         dict(prompt="A multiple of 6 is a multiple of 3. Circle always, sometimes or never.", work=ASN, a="always (6 = 2 × 3, so every multiple of 6 is a multiple of 3)"),
         dict(prompt="A rectangle is a square. Circle always, sometimes or never.", work=ASN, a="sometimes (only when all 4 sides are equal)"),
         dict(multistep=True, prompt="Kim says: “3.4 × 10 = 3.40.” Circle True or False. Explain.", work=TF, a="False. Each digit moves 1 place to the left: 3.4 × 10 = 34."),
-        dict(prompt="Use the digits 1, 2 and 3 once each. How many 3-digit numbers can you make? Circle.", work=mc(["3", "6", "9", "12"]),
+        dict(prompt="Use the digits 1, 2 and 3 once each. Circle how many 3-digit numbers you can make.", work=mc(["3", "6", "9", "12"]),
              a="b) 6 (123, 132, 213, 231, 312, 321)"),
     ],
     youdo=[
@@ -56,7 +56,7 @@ L = dict(
              a="always (each even number has a factor 2, so 2 × 2 = 4 is a factor)"),
         dict(multistep=True, stars=2, prompt="Tiny says: “0.25 is greater than 0.3, because 25 is greater than 3.” Circle True or False. Explain.", work=TF,
              a="False. 0.3 = 0.30 and 30 hundredths is more than 25 hundredths."),
-        dict(stars=2, prompt="Circle all the numbers equal to 1/4.", work=choices(["0.25", "25%", "2/8", "0.4"]), a="0.25, 25% and 2/8"),
+        dict(stars=2, prompt="Circle all the numbers equal to 1/4.", work=choices(["0.25", "25/100", "2/8", "0.4"]), a="0.25, 25/100 and 2/8"),
         dict(stars=3, prompt="2 numbers have a sum of 20 and a product of 96. Find the numbers.", work=fr("{B} and {B}"), a="8 and 12 (8 + 12 = 20, 8 × 12 = 96)",
              multistep=True),
         dict(multistep=True, stars=3, prompt="Tiny says: “Add 1 to the numerator and the denominator. The fraction stays equal.” Circle True or False. Explain.", work=TF,
@@ -76,7 +76,7 @@ L["guide"] = guide(
     dnm="1 example that does not work proves “not always”. Many examples that work are a pattern; a model (pairs of counters, a fraction bar) shows why.",
     model="Counters in pairs for odd and even; place value charts for decimals; fraction bars for comparing fractions.",
     avoid="Answering from a feeling (“it looks bigger”). Saying “always” after only 1 example.",
-    strands=["multiplication facts (fluency)", "nets (last week)", "percentages (last month)", "add fractions (last term)"],
+    strands=["multiplication facts (fluency)", "nets (last week)", "subtraction (last month)", "add fractions (last term)"],
     checks=["0.5 + 0.25 = 0.75.", "15 is odd.", "24 is a multiple of 4."],
     gate="if students cannot sort odd and even numbers, stop: build each number with counters in pairs; an odd number has 1 left over.",
     vocab=[("reason", "explain why with math"), ("example", "one case that shows an idea"), ("always / sometimes / never", "true every time / some times / no times")],
@@ -96,7 +96,7 @@ L["guide"] = guide(
     stems="“It is ___ true because ___.” “For example, ___.” “This example does not work: ___.”",
     support="Counters, place value charts, fraction bars, a hundred square.",
 )
-finish_warm(L, WARM4, "Give a multiplication chart for box 1, a cut-out net for box 2, a bar of 10 parts for box 3 and fraction strips for box 4.")
+finish_warm(L, WARM4, "Give a multiplication chart for box 1, a cut-out net for box 2, place value counters for box 3 and eighths fraction strips for box 4.")
 L["learn_guide"] = gd(intro="In this part we learn 3 words: reason, example and always / sometimes / never.",
                       point="An example shows one case. To say “always” we need a reason that works for every case; to say “not always” 1 example that breaks it is enough.",
                       ell="Use 3 cards: always (every time), sometimes (some times), never (no times). Students hold up a card for simple statements.",
@@ -122,8 +122,8 @@ attach(L, {
         N("In this problem we find a counterexample.", "6 × 1 = 6 (the same) and 6 × 0.5 = 3 (smaller). 1 example is enough to show “not always”.",
           ["Try 6 × 2 = 12.", "Try 6 × 0.5 = 3.", "Circle False."], "Frame: “It is not always true. For example, 6 × 0.5 = 3.”",
           "Number line: 6, then half of 6.", "Circling True. Response: “Try × 1 and × 0.5.”", tools=[{"k": "numberline", "from": 0, "to": 12}]),
-        N("In this problem we find the odd one out.", "1/2 = 0.5 = 50%: all one half. 0.05 is 5 hundredths, so it is different.", ["Change each to a decimal.", "Which is different?", "Circle d)."],
-          "Frame: “0.05 is the odd one out because ___.”", "Hundred square: 50 shaded and 5 shaded.", "Circling 50%. Response: “50% is 50 out of 100: 0.5.”",
+        N("In this problem we find the odd one out.", "1/2 = 0.5 = 5/10: all one half. 0.05 is 5 hundredths, so it is different.", ["Change each to a decimal.", "Which is different?", "Circle d)."],
+          "Frame: “0.05 is the odd one out because ___.”", "Hundred square: 50 shaded and 5 shaded.", "Circling 5/10. Response: “5/10 is 5 tenths: 0.5.”",
           tools=[{"k": "decimalgrid", "shaded": 50}]),
     ],
     "wedo": [
@@ -156,7 +156,7 @@ attach(L, {
         N("In this problem we spot a mistake.", "0.3 = 0.30. 30 hundredths > 25 hundredths, so 0.3 is greater.", ["Write 0.3 as 0.30.", "Compare 30 and 25.", "Circle False."],
           "Frame: “0.30 is more than 0.25.”", "Hundred square: shade 30 and 25.", "Circling True. Response: “Write 0.3 with 2 decimal places.”",
           tell="“Give both numbers the same number of places.”", tools=[{"k": "decimalgrid", "shaded": 30}]),
-        N("In this problem we circle all equal to 1/4.", "1/4 = 0.25 = 25% = 2/8. 0.4 is 4 tenths: not a quarter.", ["Change each to a decimal.", "Which are 0.25?", "Circle 3."],
+        N("In this problem we circle all equal to 1/4.", "1/4 = 0.25 = 25/100 = 2/8. 0.4 is 4 tenths: not a quarter.", ["Change each to a decimal.", "Which are 0.25?", "Circle 3."],
           "Frame: “___ is equal to 1/4.”", "Hundred square: 25 shaded.", "Circling 0.4. Response: “0.4 is 40 hundredths.”", tell="“There can be more than 1 answer.”",
           tools=[{"k": "decimalgrid", "shaded": 25}]),
         N("In this problem we use 2 clues.", "Pairs that make 20: 10 and 10 (100), 9 and 11 (99), 8 and 12 (96). 8 and 12.", ["List pairs with sum 20.", "Find each product.", "8 × 12 = 96."],
@@ -173,3 +173,103 @@ attach(L, {
           "Circling False (58 > 6). Note it.", reveals="Decimal place value."),
     ],
 })
+
+
+# ---------- 26 Nov: visual / concrete support card on every problem + warm-up guides (def-only; fractions in words) ----------
+from lessons import _gd
+
+
+def _S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _add_support(L, S):
+    for sec, lst in S.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, s in zip(L[sec], lst):
+            g = p.get("guide", "")
+            ng = type(g)(g + _gd(support=s))
+            if hasattr(g, "kw"): ng.kw = dict(g.kw, support=s)
+            p["guide"] = ng
+
+
+DG = lambda n, n2=0: dict({"k": "decimalgrid", "shaded": n}, **({"shaded2": n2} if n2 else {}))
+CT = lambda n: {"k": "counters", "n": n, "rows": 2}
+_add_support(L, {
+    "prereq": [
+        _S(["Shade 50 squares of a hundred square yellow (0.5).", "Shade 25 more blue (0.25).", "Count all shaded: 75 = 0.75."], ["Hundred square: 5 columns, then 2 columns and 5 squares."],
+           "“0.5 is 50 hundredths. 50 + 25 = 75 hundredths.”", [DG(50, 25), {"k": "pvchart", "cols": ["O", "t", "h"], "digits": "0.75"}]),
+        _S(["Take 15 counters. Put them in pairs.", "1 is left over: odd."], ["Draw 15 dots in 2 rows: one dot has no partner."], "“Odd: 1 left over when we make pairs.”", [CT(15)]),
+        _S(["Make towers of 4 cubes.", "Try to make 18, 24 and 30 with towers of 4: only 24 works (6 towers)."], ["Number line: jumps of 4 from 0. 24 is on a jump."],
+           "“A multiple of 4 is in the 4s count.”", [{"k": "numberline", "from": 0, "to": 32, "step": 4, "jumps": [[0, 4, "+ 4"], [4, 8, "+ 4"], [8, 12, "+ 4"], [12, 16, "+ 4"], [16, 20, "+ 4"], [20, 24, "+ 4"]]}, {"k": "multchart", "col": 4}]),
+    ],
+    "ido": [
+        _S(["Build 3 and 5 with counters in pairs: each has 1 left over.", "Push them together: the 2 left overs make a pair.", "Try 7 + 9 the same way."],
+           ["Draw dot pairs for 3 and 5. Ring the 2 odd dots as a new pair."], "“2 left overs always make a pair, so the sum is even.”", [CT(8), CT(16)]),
+        _S(["Make 6 cubes. × 2: 12 cubes (bigger).", "× 1: still 6. × 0.5: half of 6 = 3 (smaller)."], ["Number line 0 to 12: mark 6, 12 and 3."],
+           "“1 example that breaks it is enough: 6 × 0.5 = 3.”", [{"k": "numberline", "from": 0, "to": 12, "marks": [3, 6, 12]}, {"k": "barmodel", "mode": "share", "total": 6, "groups": 2, "each": "?", "answer": 3}]),
+        _S(["Shade 1 half of a fraction bar, 50 squares of a hundred square, and 5 squares.", "Three show the same amount. 5 squares is much less."], ["Hundred squares: 50 and 5 shaded."],
+           "“1 half = 0.5 = 5/10. 0.05 is only 5 hundredths.”", [DG(50), DG(5)]),
+    ],
+    "wedo": [
+        _S(["Make towers of 6 cubes: 1 red group of 3 and 1 blue group of 3 in each.", "Every tower of 6 splits into 3s."], ["Hundred square: shade the 6s; they are all in the 3s too."],
+           "“6 is 2 lots of 3, so every multiple of 6 is a multiple of 3.”", [{"k": "hundred", "multiples": 6}, {"k": "multchart", "col": 3}]),
+        _S(["Build rectangles on a geoboard: a long one and a square.", "Both have 4 right angles. Only the square has 4 equal sides."], ["Draw a long rectangle and a square."],
+           "“Some rectangles are squares: sometimes.”", [{"k": "shapes2d", "shapes": ["rectangle", "square"], "show": ["sides", "angles"]}, {"k": "grid", "cols": 8, "rows": 6}]),
+        _S(["Put 3.4 on a place value chart with counters.", "× 10: swap each counter for one worth 10 times as much: 3 tens, 4 ones."], ["Draw arrows 1 place left: 34."],
+           "“3.40 is the same as 3.4. × 10 makes 34.”", [{"k": "pvchart", "cols": ["T", "O", "t"], "digits": "3.4"}, {"k": "pvchart", "cols": ["T", "O", "t"], "digits": 34}]),
+        _S(["Use digit cards 1, 2, 3.", "Put 1 first: 2 ways. 2 first: 2 ways. 3 first: 2 ways.", "6 numbers."], ["Draw a tree: 3 branches, each with 2."],
+           "“Work in order so you find them all.”", [{"k": "numcards", "from": 1, "to": 3}]),
+    ],
+    "youdo": [
+        _S(["Make 14, 30 and 58 with counters in pairs: none left over.", "Look at the ones digit each time."], ["Hundred square: color the evens; they make columns ending 0, 2, 4, 6, 8."],
+           "“Even numbers end in 0, 2, 4, 6 or 8.”", [{"k": "hundred", "multiples": 2}]),
+        _S(["Lay 3 quarter strips and 2 third strips side by side.", "Swap for twelfths: 9 twelfths and 8 twelfths."], ["Draw 2 bars the same length: 9 of 12 and 8 of 12 shaded."],
+           "“Same size parts: 9 twelfths is more than 8 twelfths.”", [{"k": "fractionlines", "dens": [3, 4, 12], "marks": ["3/4", "2/3"]}, {"k": "fractionbar", "den": 12, "shaded": 9}]),
+        _S(["Make towers of 6 cubes. Build 12, 18, 24 and 32.", "32 does not split into towers of 6."], ["Number line in 6s: 12, 18, 24 are on it; 32 is not."],
+           "“3 of them are multiples of 6.”", [{"k": "multchart", "col": 6}, {"k": "numberline", "from": 0, "to": 36, "step": 6, "marks": [12, 18, 24, 32]}]),
+        _S(["Make 2 × 6 as an array: 2 rows of 6.", "Each even number has a 2: split the array into groups of 4.", "Try 4 × 10 too."], ["Draw arrays 2 × 6 and 4 × 10; ring groups of 4."],
+           "“2 × 2 = 4 is a factor of every product of 2 even numbers.”", [{"k": "array", "rows": 2, "cols": 6}, {"k": "array", "rows": 4, "cols": 10}]),
+        _S(["Shade 30 squares (0.3) and 25 squares (0.25) on 2 hundred squares.", "Compare: 30 is more."], ["Place value chart: 0.30 and 0.25 lined up."],
+           "“0.3 is 30 hundredths, more than 25 hundredths.”", [DG(30), DG(25)]),
+        _S(["Shade 1 quarter of a hundred square: 25 squares.", "Check each card: 0.25, 25/100, 2 eighths all cover 25. 0.4 covers 40."], ["Draw the card amounts on hundred squares."],
+           "“3 names for the same amount; 0.4 is different.”", [DG(25), {"k": "fractionbar", "den": 8, "shaded": 2}]),
+        _S(["Make 20 counters into 2 groups: 10 and 10, 9 and 11, 8 and 12.", "Find each product with arrays: 100, 99, 96."], ["Table: pair, sum, product."],
+           "“Check both clues: 8 + 12 = 20 and 8 × 12 = 96.”", [{"k": "array", "rows": 8, "cols": 12, "showTotal": True}, {"k": "datatable", "cols": ["Pair", "Sum", "Product"], "data": [["10 and 10", 20, 100], ["9 and 11", 20, 99], ["8 and 12", 20, "?"]], "answers": [96]}]),
+        _S(["Shade 1 half of a fraction bar.", "Add 1 to the top and bottom: 2 thirds. Shade it on a bar the same length.", "The bars do not match."],
+           ["Draw 1 half and 2 thirds bars under each other."], "“1 example that does not work shows it is false.”", [{"k": "fractionlines", "dens": [2, 3], "marks": ["1/2", "2/3"]}]),
+    ],
+    "exit": [
+        _S(["Build 1, 3 and 5 with counters in pairs.", "Join them: 9, one left over."], ["Dot pairs: 2 left overs pair up, 1 stays."], "“3 odd numbers make an odd sum.”", [CT(9)]),
+        _S(["Shade 60 squares (0.6) and 58 squares (0.58).", "Compare: 60 is more."], ["Number line 0.5 to 0.7: 0.58 and 0.6 marked."], "“0.6 is 60 hundredths.”",
+           [DG(60), DG(58)]),
+    ],
+})
+
+L["warm4_guides"] = [
+    gd(intro="In this box we multiply 9 × 7.", steps=["Think 10 × 7 = 70.", "Take away one 7: 63.", "Write 63."],
+       point="9 groups of 7 is one group less than 10 groups of 7.", ell="Frame: “9 times 7 is ___.”", tier2="Multiplication chart: column 7, down to row 9.",
+       watch="Writing 56 or 72. Response: “10 sevens is 70. Take one 7 away.”", tools=[{"k": "multchart", "col": 7, "hit": [9, 7]}, {"k": "array", "rows": 9, "cols": 7}],
+       support=_S(["Make 9 rows of 7 counters.", "10 rows would be 70; take 1 row: 63."], ["Draw a 9 by 7 array."], "“9 × 7 = 10 × 7 − 7.”", [{"k": "array", "rows": 9, "cols": 7}])),
+    gd(intro="In this box we find the shape a net of 5 squares makes.", steps=["A cube needs 6 square faces.", "5 squares: one face is missing.", "Circle open box."],
+       point="A net folds into a 3D shape; 5 squares make a cube with no lid.", ell="Frame: “5 squares make an ___.”", tier2="Fold a paper net.",
+       watch="Circling cube. Response: “Count the faces of a cube: 6.”", tools=[{"k": "shapes3d", "shape": "cube", "show": ["net"]}],
+       support=_S(["Cut out a net of 5 squares.", "Fold it up: the top is open."], ["Draw the cross-shaped net and shade the missing lid."], "“A cube has 6 faces; 5 make an open box.”",
+                  [{"k": "shapes3d", "shape": "cube", "show": ["faces", "net"]}])),
+    gd(intro="In this box we subtract 1,267 from 3,452.", steps=["Ones: 2 − 7: exchange 1 ten. 12 − 7 = 5.", "Tens: 4 − 6: exchange 1 hundred. 14 − 6 = 8.", "Hundreds: 3 − 2 = 1.", "Thousands: 3 − 1 = 2. Write 2,185."],
+       point="When a place does not have enough, we exchange 1 from the next place.", ell="Frame: “3,452 minus 1,267 is ___.”", tier2="Place value counters on a chart.",
+       watch="Writing 2,215 (smaller digit from bigger). Response: “2 − 7: do we have enough ones? Exchange.”",
+       tools=[{"k": "column", "op": "-", "a": "3,452", "b": "1,267"}, {"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": 3452}],
+       support=_S(["Show 3,452 with place value counters.", "Exchange where a place does not have enough.", "Take away 1,267."], ["Number line: 1,267 to 1,300 (33), to 3,300 (2,000), to 3,452 (152)."],
+                  "“33 + 2,000 + 152 = 2,185.”", [{"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": 3452}, {"k": "numberline", "from": 1200, "to": 3500, "step": 100, "labels": [1267, 1300, 3300, 3452], "jumps": [[1267, 1300, "+ 33"], [1300, 3300, "+ 2,000"], [3300, 3452, "+ 152"]]}])),
+    gd(intro="In this box we add 3 eighths and 4 eighths.", steps=["The parts are the same size: eighths.", "3 + 4 = 7.", "Write 7 eighths."],
+       point="When the denominators are the same, we add the numerators: the size of each part does not change.", ell="Frame: “3 eighths plus 4 eighths is ___ eighths.”", tier2="Eighths fraction strips.",
+       watch="Writing 7 sixteenths (adding the denominators). Response: “The parts are still eighths.”", tools=[{"k": "fractionbar", "den": 8, "shaded": 7}],
+       support=_S(["Lay 3 eighth strips, then 4 more.", "Count the eighths: 7."], ["Bar of 8 parts: shade 3 in one color, 4 in another."], "“3 eighths and 4 eighths make 7 eighths.”",
+                  [{"k": "fractionbar", "den": 8, "shaded": 7}])),
+]
+
+# the renderer reads each warm-up box guide from L["warm4"][i]["guide"]
+for w, g in zip(L["warm4"], L["warm4_guides"]): w["guide"] = g

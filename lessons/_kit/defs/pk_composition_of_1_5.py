@@ -113,7 +113,7 @@ PW = lambda w, a, b: [{"k": "partwhole", "whole": w, "parts": [a, b]}, {"k": "te
 attach(L, {
     "prereq": [
         _gd(intro="Look at the five frame. How many red counters?", steps=["Look at the red counters.", "Count them: 3.", "Say: “3 is a part.”"],
-            tools=[{"k": "tenframe", "count": 5}], point="The red counters are one part of 5. The yellow ones are the other part.", ell="Name the colors first: red, yellow.",
+            tools=[{"k": "dotcards", "n": 5, "layout": "frame", "parts": [3, 2]}], point="The red counters are one part of 5. The yellow ones are the other part.", ell="Name the colors first: red, yellow.",
             tier2="Point to each red counter.", watch="Saying 5. Response: “5 is all of them, the whole. Red is one part. How many red?”", say="“How many red? Are the red ones all of them, or a part?”"),
         _gd(intro="Here are some beanbags. Touch and count.", steps=["Touch each beanbag.", "Count: 1, 2, 3, 4.", "Say: “4.”"],
             tools=[{"k": "counters", "n": 4, "color": "red"}], point="Count to 5: one touch, one number. The last number tells how many.", ell="Count together on fingers.",
@@ -172,3 +172,89 @@ attach(L, {
 from defs import _pk_w4 as w
 _E = L["warm4"]
 w.w4(L, [w.nextnum([2, 3, 4]), _E[1], _E[0], w.heavy("feather", "brick", "right", when="last term")])
+
+
+# ---- qw7 (26 Nov additions): intro + pre-loaded tools + Visual / concrete support card on every problem; warm4_guides
+from lessons import _gd as _gd26
+
+
+def _S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _add26(L, cards):
+    """cards: {section: [(tools, support), ...]}; adds tools at the top (if the note has none) and the support card."""
+    for sec, lst in cards.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, (tools, sup) in zip(L[sec], lst):
+            g = str(p.get("guide", ""))
+            head = _gd26(tools=tools) if tools and "gtools" not in g else ""
+            p["guide"] = head + g + _gd26(support=sup)
+
+
+PWT = lambda w, *parts, **k: {"k": "partwhole", "whole": w, "parts": list(parts), **k}
+DC = lambda *parts: {"k": "dotcards", "n": sum(parts), "layout": "line", "parts": list(parts)}
+
+
+def HOOP(a, b, w=None):
+    w = w if w is not None else a + b
+    return _S([f"Put a hoop on the floor. Count {w} beanbags.", f"Put {a} inside and {b} outside.", f"Count all again: {w}."],
+              [f"Draw a ring with {a} dots inside and {b} dots outside.", f"Count all the dots: {w}."],
+              f"“{a} is a part and {b} is a part. The whole is {w}.”", [PWT(w, a, b), DC(a, b)])
+
+
+_add26(L, {
+    "prereq": [
+        (None, _S(["Put 3 red and 2 yellow counters on a five frame.", "Count only the red: 3."], ["Color 3 dots red and 2 dots yellow.", "Count the red dots: 3."],
+                  "“The red counters are one part: 3.”", [{"k": "dotcards", "n": 5, "layout": "frame", "parts": [3, 2]}, PWT(5, 3, 2)])),
+        (None, _S(["Line up 4 beanbags.", "Move each one as you count: 1, 2, 3, 4."], ["Draw 4 dots.", "Tick each dot as you count."], "“One touch, one number: 4.”",
+                  [{"k": "counters", "n": 4, "color": "red"}, {"k": "fingers", "n": 4}])),
+    ],
+    "ido": [(None, HOOP(3, 2)), (None, HOOP(4, 1))],
+    "wedo": [
+        (None, HOOP(2, 2)), (None, HOOP(1, 2)), (None, HOOP(5, 0)),
+        (None, _S(["Put 5 teddies out. Hide 2 under a cloth.", "Count the ones you see: 3. Count on with fingers: 4, 5.", "Lift the cloth: 2."],
+                  ["Draw 3 teddies and 2 boxes for the hidden ones.", "Count on: 4, 5."], "“5 altogether. 3 we can see, so 2 are hiding.”",
+                  [PWT(5, 3, "?", answers=[2]), {"k": "fingers", "n": 5}])),
+    ],
+    "youdo": [
+        (None, _S(["Put 3 beanbags in a hoop and 1 outside.", "Point only outside. Count: 1."], ["Draw the ring and the dots.", "Circle the dot outside: 1."],
+                  "“Outside is one part: 1.”", [PWT(4, 3, 1), DC(3, 1)])),
+        (None, HOOP(1, 2)),
+        (None, _S(["Build a tower of 4 cubes in 2 colors.", "Count each color, then all: 4."], ["Color some cubes red and the rest blue.", "Say the 2 parts."],
+                  "“Each color is a part. The whole is 4.”", [PWT(4, 2, 2), PWT(4, 1, 3)])),
+        (None, _S(["Put 2 counters in a paper hoop.", "Add counters outside, counting on: 3, 4, 5.", "Count the outside ones: 3."], ["Draw 2 dots inside.", "Draw dots outside: 3, 4, 5. Stop at 5."],
+                  "“2 is a part. The other part is 3. The whole is 5.”", [PWT(5, 2, "?", answers=[3]), {"k": "tenframe", "count": 2, "frames": 1}])),
+    ],
+    "exit": [
+        (None, _S(["Put 1 beanbag in the hoop. Hold up 1 finger.", "Count on with fingers to 5: 2, 3, 4, 5.", "4 more fingers: 4 are outside."],
+                  ["Draw 1 dot inside the ring.", "Draw dots outside, counting on to 5."], "“1 is a part and 4 is a part. The whole is 5.”",
+                  [PWT(5, 1, "?", answers=[4]), {"k": "fingers", "n": 5}])),
+    ],
+})
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we find the next number.", steps=["Say the numbers: 2, 3, 4.", "Say the next one: 5.", "Point to 5."],
+        point="Counting on: the next number is 1 more. After 4 comes 5.", ell="Frame: “After 4 comes 5.”", tier2="Step along a floor number track: 2, 3, 4, 5.",
+        watch="Saying 3. Response: “Say it with me: 2, 3, 4 ... 5.”", tools=[{"k": "numbertrack", "from": 1, "to": 5, "marker": 4, "hide": [5]}],
+        support=_S(["Stand on 2 on a floor track.", "Step on: 3, 4, 5."], ["Point to 2, 3, 4 on the track.", "Step 1 box along: 5."],
+                   "“After 4 comes 5: 1 more.”", [{"k": "numbertrack", "from": 1, "to": 5, "marker": 4, "hide": [5]}, {"k": "fingers", "n": 4}])),
+    _gd(intro="In this box we count the balls.", steps=["Touch each ball.", "Count: 1, 2, 3, 4.", "Circle 4."],
+        point="One number for each ball. The last number is how many: 4.", ell="Frame: “There are 4 balls.”", tier2="Put a counter on each ball.",
+        watch="Counting a ball twice. Response: “Touch each ball once.”", tools=[{"k": "objects", "kind": "ball", "n": 4, "color": "red"}],
+        support=_S(["Put a counter on each ball.", "Move each one as you count: 1 to 4."], ["Draw 4 dots.", "Tick each dot as you count."],
+                   "“The last number tells how many: 4.”", [{"k": "counters", "n": 4, "color": "red"}, {"k": "numcards", "from": 3, "to": 5}])),
+    _gd(intro="In this box we find the shape with no corners.", steps=["Look at the 3 shapes.", "Count the corners of each.", "Circle the circle: 0 corners."],
+        point="A circle is round: it has no corners. Triangles have 3 corners.", ell="Frame: “The circle has no corners.”", tier2="Trace each shape with a finger.",
+        watch="Circling a triangle. Response: “Count its corners: 3. We want no corners.”", tools=[{"k": "shapes2d", "shapes": ["triangle", "circle", "right triangle"], "show": ["vertices"]}],
+        support=_S(["Hold a triangle and a circle tile.", "Touch each corner. The circle has none."], ["Dot the corners on each shape.", "The shape with no dots is the circle."],
+                   "“Round, no corners: a circle.”", [{"k": "shapes2d", "shapes": ["triangle", "circle", "right triangle"], "show": ["vertices"]}])),
+    _gd(intro="In this box we find the heavier one.", steps=["Look at the balance.", "Find the side that is down.", "Circle the brick."],
+        point="The heavier one pushes its side of the balance down.", ell="Frame: “The brick is heavier.” Push a hand down for “heavier”.",
+        tier2="Hold a feather in one hand and a brick in the other.", watch="Circling the side that is up. Response: “Heavy goes down.”",
+        tools=[{"k": "scale", "mode": "balance", "left": ["leaf"], "right": ["cube", "cube", "cube"]}],
+        support=_S(["Put a feather and a brick on a balance.", "Watch which side goes down: the brick."], ["Point to the low side of the balance.", "Circle what is on it."],
+                   "“The heavier side goes down.”", [{"k": "scale", "mode": "balance", "left": ["leaf"], "right": ["cube", "cube", "cube"]}])),
+]

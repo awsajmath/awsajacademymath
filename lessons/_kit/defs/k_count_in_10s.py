@@ -140,27 +140,27 @@ for p, g in zip(L["wedo"], [
 ]): p["guide"] = g
 for p, g in zip(L["youdo"], [
     _gd(point="Trays of 10: count the trays in 10s.", ell="Frame: “There are 3 trays of 10.”", tier2="Touch each tray as you say the ten.",
-        steps="1. Each tray has 10. 2. Count the trays: 3. 3. Count in 10s: 10, 20, 30.", tell="“Do not count every muffin. Each tray is 10.”",
+        steps=["Each tray has 10.", "Count the trays: 3.", "Count in 10s: 10, 20, 30."], tell="“Do not count every muffin. Each tray is 10.”",
         watch="Writing 3 for muffins. Response: “3 trays. How many muffins?”"),
     _gd(point="Groups of 10 apples.", ell="Point to each tray: “group.”", tier2="Count one tray in 1s to check it is 10, then count in 10s.",
-        steps="1. Count the groups: 2. 2. Count in 10s: 10, 20. 3. Write 2 and 20.", tell="“Groups first, then altogether.”",
+        steps=["Count the groups: 2.", "Count in 10s: 10, 20.", "Write 2 and 20."], tell="“Groups first, then altogether.”",
         watch="Writing 2 in both boxes. Response: “2 groups. How many apples altogether?”"),
     _gd(point="Full frames: count in 10s.", ell="Frame: “I have 2 full ten frames. I have 20 in total.”", tier2="Forced choice: “2 or 20?”",
-        steps="1. Count the frames: 2. 2. Touch each: 10, 20.", tell="“Look: are all the frames full?”", watch="Writing 2 in total. Response: “Each frame is 10.”"),
+        steps=["Count the frames: 2.", "Touch each: 10, 20."], tell="“Look: are all the frames full?”", watch="Writing 2 in total. Response: “Each frame is 10.”"),
     _gd(point="★★ Tens track forwards.", ell="Say the count aloud before writing.", tier2="Give a tens track with ten frames to copy.",
-        steps="1. Read 10, 20. 2. Say the next ten: 30. 3. Keep going: 40, 50.", tell="“Each box is 1 more ten. The last digit is 0.”",
+        steps=["Read 10, 20.", "Say the next ten: 30.", "Keep going: 40, 50."], tell="“Each box is 1 more ten. The last digit is 0.”",
         watch="Writing 21, 22. Response: “Count in 10s, not 1s.”"),
     _gd(point="★★ Tens track backwards, to 0.", ell="Point left: “backwards.”", tier2="Take away 1 full frame each time.",
-        steps="1. Read 40, then 20: the numbers get smaller. 2. Before 40: 50. 3. Between 40 and 20: 30. 4. After 20: 10, then 0.",
+        steps=["Read 40, then 20: the numbers get smaller.", "Before 40: 50.", "Between 40 and 20: 30.", "After 20: 10, then 0."],
         tell="“Each box is 1 ten less. The track ends at 0.”", watch="Writing 30 in the first box. Response: “What comes just before 40 when we count back? 50.”"),
     _gd(point="★★ 5 groups of 10 are equal to 50.", ell="Read the stem chorally: “5 groups of 10 are equal to ___.”", tier2="Count each frame with a finger.",
-        steps="1. Count the frames: 5. 2. Count in 10s: 10, 20, 30, 40, 50. 3. Write 50.", tell="“Each full frame is 10.”",
+        steps=["Count the frames: 5.", "Count in 10s: 10, 20, 30, 40, 50.", "Write 50."], tell="“Each full frame is 10.”",
         watch="Writing 5. Response: “5 groups. How many counters?”"),
     _gd(point="★★★ Count in 10s to answer a question.", ell="Teach “enough”: “as many as you need, or more.”", tier2="Use 5 real bags of 10.",
-        steps="1. Count the bags in 10s: 10, 20, 30, 40, 50. 2. Tom has 50. 3. 50 is more than 40, so yes.", tell="“Count first, then compare with 40.”",
+        steps=["Count the bags in 10s: 10, 20, 30, 40, 50.", "Tom has 50.", "50 is more than 40, so yes."], tell="“Count first, then compare with 40.”",
         watch="Saying no (5 bags is less than 40). Response: “Each bag is 10. Count in 10s.”", reveals="Uses counting in 10s to compare. Skip if overloaded."),
     _gd(point="★★★ Spot the mistake: frames are tens.", ell="Thumbs up for right, thumbs down for wrong. Frame: “Tiny is wrong. There are 30.”",
-        tier2="Count one frame in 1s to show it is 10.", steps="1. Count the frames: 3. 2. Each frame is 10. 3. 10, 20, 30. 4. Circle No, write 30.",
+        tier2="Count one frame in 1s to show it is 10.", steps=["Count the frames: 3.", "Each frame is 10.", "10, 20, 30.", "Circle No, write 30."],
         tell="“Tiny counted the frames, not the counters.”", watch="Agreeing with Tiny. Response: “How many counters in one frame?”", reveals="Unitizes a ten. Skip if overloaded."),
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [
@@ -186,14 +186,14 @@ L["warm4"] = [
 warm_text(L, "count objects (fluency), shape (last term), count to 50 (last week), compare groups (last month)")
 L["warm_guide"] = warm_guide("Touch and count each star once; trace each shape with a finger; count on from 36 on the hundred square; count both groups.")
 # test format (K.CC.A.1): 3-option choice "What comes next when we count in 10s?"
-L["youdo"][5] = dict(stars=2, prompt="Count in 10s. What comes next? Circle.", svg=trk([10, 20, 30, None], cell=66, h=58, fs=28),
-                     work=choices([31, 40, 50]), a="40",
-                     guide=_gd(point="★★ Each step in 10s adds one whole ten: 30, then 40.",
-                               steps="1. Say the track: 10, 20, 30. 2. One more ten. 3. Circle 40.",
+L["youdo"][5] = dict(stars=2, prompt="Count in 10s. What comes next? Circle.", svg=trk([20, 30, 40, None], cell=66, h=58, fs=28),
+                     work=choices([41, 50, 60]), a="50",
+                     guide=_gd(point="★★ Each step in 10s adds one whole ten: 40, then 50.",
+                               steps=["Say the track: 20, 30, 40.", "One more ten.", "Circle 50."],
                                tell="“Counting in 10s, the last digit stays 0.”",
-                               ell="Read the 3 choices aloud. Frame: “After 30 comes ___.”",
+                               ell="Read the 3 choices aloud. Frame: “After 40 comes ___.”",
                                tier2="Add a full ten frame for each number on the track; count the frames in 10s.",
-                               watch="Circling 31 (counted on 1). Response: “Are we counting in 1s or in 10s? Add a whole ten.”"))
+                               watch="Circling 41 (counted on 1). Response: “Are we counting in 1s or in 10s? Add a whole ten.”"))
 add_intros(L,
     prereq=["In this problem we count a full ten frame.", "In this problem we find fifty.", "In this problem we count in 10s."],
     ido=["In this problem we count the bead string in 10s.", "In this problem we count full ten frames.", "In this problem we count rows of 10."],
@@ -210,7 +210,7 @@ add_tools(L, "prereq", [[{"k": "tenframe", "count": 10}], [HS([15, 50])], [HS([1
 add_tools(L, "ido", [[{"k": "rekenrek", "beads": 100, "show": 50}], [{"k": "counters", "n": 40, "rows": 10}], [{"k": "counters", "n": 30, "rows": 10}]])
 add_tools(L, "wedo", [[HS([0, 10, 20, 30, 40, 50][1:])], [HS([10, 20, 30, 40])], [HS([10, 20, 30, 40, 50])], [HS([10, 20, 30, 40, 50])]])
 add_tools(L, "youdo", [[{"k": "counters", "n": 30, "rows": 10}], [{"k": "counters", "n": 20, "rows": 10}], [{"k": "counters", "n": 20, "rows": 10}],
-                       [HS([10, 20, 30, 40, 50])], [HS([10, 20, 30, 40, 50])], [HS([10, 20, 30, 40])], [{"k": "bundles", "tens": 5, "ones": 0}],
+                       [HS([10, 20, 30, 40, 50])], [HS([10, 20, 30, 40, 50])], [HS([20, 30, 40])], [{"k": "bundles", "tens": 5, "ones": 0}],
                        [{"k": "counters", "n": 30, "rows": 10}]])
 add_tools(L, "exit", [[HS([10, 20, 30, 40, 50])], [HS([6, 16, 26, 36, 46])]])
 big_boxes(L)
@@ -228,3 +228,95 @@ L["ido"].pop(2)  # groups of 10 objects are practised in You Do 1 and 2; K cap 4
 L["wedo"].pop(3)  # counting in 10s on the hundred square stays as a tool (Tools row); K cap 4 pages
 L["ido"][0]["wide"] = False; L["ido"][1]["wide"] = False
 L["ido"].pop(1)  # full ten frames are practised in You Do 3; K cap 4 pages
+
+
+# ---- 26 Nov additions: visual / concrete support card on every problem, warm-up teacher wording and tools
+def _S(con, vis, say, tools, ideas=None):
+    d = dict(concrete=con, visual=vis, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _frames(n, what="counters", grp="ten frame"):
+    """support: n groups of 10."""
+    tens = ", ".join(str(10 * i) for i in range(1, n + 1))
+    return _S([f"Fill {n} real ten frames with counters.", "Check 1 frame: count it in 1s, it is 10.", f"Touch each frame and say the tens: {tens}."],
+              [f"Draw {n} long boxes. Write 10 in each.", f"Count the boxes in 10s: {tens}.", f"Write {n} {grp}s and {n * 10}."],
+              f"“{n} groups of 10. {tens}. There are {n * 10} {what}.”",
+              [{"k": "tenframe", "count": 10, "frames": 2} if n == 2 else {"k": "bundles", "tens": n, "ones": 0}, HS([10 * i for i in range(1, n + 1)])],
+              ideas="Bundle straws in tens with an elastic band; each bundle is 10.")
+
+
+def _track(vals, missing, back=False):
+    """support: a tens track."""
+    lo, hi = min(vals + missing), max(vals + missing)
+    seq = sorted(set(vals + missing), reverse=back)
+    say = ", ".join(map(str, seq))
+    return _S([f"Put a bag of 10 cubes (or a ten rod) on each box you say.", ("Take 1 ten away each step." if back else "Add 1 ten each step."),
+               f"Say each ten aloud: {say}."],
+              [f"Ring the tens on a hundred square: {say}.", ("Each ring is 1 row up: 10 less." if back else "Each ring is 1 row down: 10 more."),
+               "Write the missing tens: " + ", ".join(map(str, missing)) + "."],
+              f"“{'Count back' if back else 'Count'} in 10s: {say}. The last digit stays 0.”",
+              [{"k": "bundles", "tens": hi // 10, "ones": 0}, HS([v for v in seq if v])])
+
+
+_SUP = {
+    "prereq": [
+        _S(["Fill a ten frame with counters, 1 in each box.", "Count them: 10.", "Every box is full: a full frame is 10."],
+           ["Draw a ten frame: 2 rows of 5.", "Draw a dot in every box. Count: 10."], "“A full ten frame is 10. 5 and 5.”", [{"k": "tenframe", "count": 10}]),
+        _S(["Show 5 full ten frames: fif-TY, 50.", "Show 1 full frame and 5 more: fif-TEEN, 15.", "Point to 50."],
+           ["Find 15 and 50 on a hundred square.", "50 ends in 0: 5 tens."], "“Fifty: 5 tens. Fifteen: 1 ten and 5.”", [HS([15, 50]), {"k": "bundles", "tens": 5, "ones": 0}]),
+        _S(["Put out ten rods one at a time: 10, 20, 30.", "Add 1 more rod: 40.", "31 is only 1 more cube, not 1 more ten."],
+           ["Point down the 10s column of a hundred square: 10, 20, 30.", "The next one down is 40."], "“10, 20, 30, 40. 1 more ten each time.”",
+           [HS([10, 20, 30, 40]), {"k": "bundles", "tens": 4, "ones": 0}]),
+    ],
+    "ido": [_S(["Use a real bead string of 50 in color blocks of 10.", "Slide 1 block at a time.", "Say 10, 20, 30, 40, 50."],
+               ["Draw 5 long boxes, each in a new color.", "Write 10 in each. Count the boxes in 10s."], "“Each color block is 10 beads: 10, 20, 30, 40, 50.”",
+               [{"k": "rekenrek", "beads": 100, "show": 50}, HS([10, 20, 30, 40, 50])])],
+    "wedo": [_track([0, 10, 40, 50], [20, 30]), _track([40, 30, 0], [20, 10], back=True),
+             _S(["Put 5 ten rods in a line: 50.", "Take 1 rod away at a time and say the number: 40, 30, 20, 10, 0.", "Circle only the numbers you said."],
+                ["Ring 50, 40, 30, 20, 10 on a hundred square.", "Check each card: is it ringed?", "12, 28, 45 are not tens."],
+                "“Counting back in 10s, each number ends in 0. 45 does not.”", [HS([10, 20, 30, 40, 50]), {"k": "bundles", "tens": 5, "ones": 0}])],
+    "youdo": [_frames(3, "muffins", "tray"), _frames(2, "apples", "group"), _frames(2, "counters", "full ten frame"),
+              _track([10, 20], [30, 40, 50]), _track([40, 20, 0], [50, 30, 10], back=True),
+              _S(["Put out ten rods: 20, 30, 40.", "Add 1 more rod.", "Count: 50. Not 41: that is 1 cube, not 1 ten."],
+                 ["Ring 20, 30, 40 on a hundred square.", "Go 1 row down: 50."], "“20, 30, 40, 50. 1 more ten is 50.”",
+                 [HS([20, 30, 40]), {"k": "bundles", "tens": 5, "ones": 0}]),
+              _S(["Give 5 bags of 10 cubes.", "Count the bags in 10s: 10, 20, 30, 40, 50.", "Line up 40 cubes next to 50: 50 is more. Yes, enough."],
+                 ["Draw 5 bags. Write 10 on each.", "Count in 10s: 50.", "Ring 40 and 50 on a track: 50 is after 40."],
+                 "“Tom has 50. 50 is more than 40, so Tom has enough.”", [{"k": "bundles", "tens": 5, "ones": 0}, {"k": "compare", "a": 50, "b": 40}]),
+              _frames(3, "counters", "full ten frame")],
+    "exit": [_track([50, 40, 10], [30, 20], back=True),
+             _S(["Put 6 cubes. Add a ten rod: 16.", "Add another ten rod: 26.", "Yes: Sam says 26."],
+                ["Ring 6 on a hundred square.", "Go 1 row down: 16. 1 more row: 26."], "“6, 16, 26, 36, 46. The last digit stays 6.”",
+                [HS([6, 16, 26, 36, 46]), {"k": "bundles", "tens": 2, "ones": 6}])],
+}
+for _sec, _lst in _SUP.items():
+    assert len(_lst) == len(L[_sec]), (_sec, len(_lst), len(L[_sec]))
+    for _p, _s in zip(L[_sec], _lst):
+        _p["guide"] = _p["guide"] + _gd(support=_s)
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we count stars.", steps=["Touch each star once.", "Say 1 number for each star.", "Write 7."],
+        point="The last number we say is how many: 7.", ell="Frame: “There are 7 stars.”", tier2="Count 7 real counters, moving each one.",
+        watch="Counting a star twice. Response: “Touch each one once.”", tools=[{"k": "objects", "kind": "star", "n": 7}],
+        support=_S(["Put a counter on each star.", "Move each counter off as you count.", "The last number: 7."], ["Cross each star as you count.", "Write 7."],
+                   "“1, 2, 3, 4, 5, 6, 7. There are 7 stars.”", [{"k": "objects", "kind": "star", "n": 7}, {"k": "tenframe", "count": 7}])),
+    _gd(intro="In this box we find the circle.", steps=["Look at each shape.", "Find the round shape with no corners.", "Circle it."],
+        point="A circle is round. It has no straight sides and no corners.", ell="Frame: “This is a circle. It is round.”", tier2="Roll a real circle shape.",
+        watch="Circling the square. Response: “Does it have corners?”", tools=[{"k": "shapes2d", "shapes": ["square", "triangle", "circle"], "hideNames": True}],
+        support=_S(["Give a square, triangle and circle block.", "Run a finger round each edge.", "The one with no corners is the circle."],
+                   ["Put a dot on each corner.", "The shape with no dots is the circle."], "“A circle is round. No corners.”",
+                   [{"k": "shapes2d", "shapes": ["square", "triangle", "circle"], "show": ["vertices"]}])),
+    _gd(intro="In this box we count on from 36.", steps=["Read 36, 37, 38.", "Say the next number: 39.", "Write 39."],
+        point="Counting on: each number is 1 more.", ell="Frame: “After 38 comes 39.”", tier2="Point along a hundred square row.",
+        watch="Writing 40. Response: “1 more than 38. Say it.”", tools=[{"k": "numbertrack", "from": 36, "to": 39, "hide": [39]}],
+        support=_S(["Show 3 ten rods and 8 cubes: 38.", "Add 1 cube.", "Now 3 tens and 9: 39."], ["Point to 36, 37, 38 on a hundred square.", "The next box: 39."],
+                   "“36, 37, 38, 39. 1 more each time.”", [HS([36, 37, 38]), {"k": "bundles", "tens": 3, "ones": 8}])),
+    _gd(intro="In this box we compare 2 groups of apples.", steps=["Count the first group: 6.", "Count the second group: 9.", "Circle the group with more: 9."],
+        point="More means the bigger amount: 9 is more than 6.", ell="Frame: “9 is more than 6.”", tier2="Match the apples 1 to 1 with counters.",
+        watch="Circling the first group. Response: “Count both. Which number is bigger?”", tools=[{"k": "compare", "a": 6, "b": 9}],
+        support=_S(["Make a row of 6 cubes and a row of 9.", "Match them 1 to 1.", "The row with cubes left over has more: 9."],
+                   ["Draw lines to match the apples.", "3 apples have no partner: that group has more."], "“9 is more than 6.”",
+                   [{"k": "compare", "a": 6, "b": 9}, {"k": "objects", "items": [{"kind": "apple", "n": 6, "color": "red"}, {"kind": "apple", "n": 9, "color": "green"}]}])),
+]

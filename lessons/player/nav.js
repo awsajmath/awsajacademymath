@@ -154,33 +154,163 @@
   const lsGet = (k, d) => { try { const v = localStorage.getItem('awsajPlayer:' + k); return v === null ? d : v; } catch (e) { return d; } };
   const lsSet = (k, v) => { try { localStorage.setItem('awsajPlayer:' + k, v); } catch (e) { } };
   let twLayout = lsGet('twLayout', 'cards') === 'table' ? 'table' : 'cards';
+  /* Print checklist (Tim, 25 Nov): tick the parts, then "Open in new tab": ONE document with them all, to print or save
+     as a PDF from that tab. Parts: Warm-up / prerequisites, Lesson (student sheet), Extra Practice, Teacher wording
+     (lesson / Extra Practice; Cards or Table). Presets: Lesson only (no warm-up, no Extra Practice), Everything.
+     Sources: sheet.html / extra.html (the PDFs' HTML twins); a lesson with only PDFs gets its pages as pictures. */
+  const PPARTS = [['warm', '🔥', 'Warm-up / prerequisites', 'The warm-up and the "what do I already know?" check'],
+    ['lesson', '📄', 'Lesson (student sheet)', 'I Do, We Do, You Do and the exit ticket'],
+    ['extra', '➕', 'Extra Practice', 'More problems for early finishers or another day'],
+    ['twl', '🗣', 'Teacher wording: Lesson', 'Every problem, with the Visual / concrete support cards'],
+    ['twx', '🗣', 'Teacher wording: Extra Practice', 'The Extra Practice problems']];
+  const hasStudent = !!(L.sheet || L.sheetHtml);
+  const canPart = k => k === 'warm' || k === 'lesson' ? hasStudent : k === 'extra' ? !!(extraUrl || L.extraHtml) : k === 'twx' ? hasXpWords : true;
+  let pick = (() => { try { const v = JSON.parse(lsGet('printPick', 'null')); if (v && typeof v === 'object') return v; } catch (e) { } return { warm: true, lesson: true, extra: false, twl: false, twx: false }; })();
+  const savePick = () => lsSet('printPick', JSON.stringify(pick));
   function renderPrint() {
     const sheetMode = mode() === 'sheet';
-    const item = (act, icon, title, sub, extra) => `<div class="npi-row"><button class="npi" data-a="${act}" role="menuitem"><span class="ic">${icon}</span><span><b>${title}</b><small>${sub}</small></span></button>${extra || ''}</div>`;
-    const open = url => url ? `<a class="npo" href="${esc(url)}" target="_blank" rel="noopener" title="Open the PDF in a new tab">Open ↗</a>` : '';
+    const open = (url, t) => url ? `<a class="npo" href="${esc(url)}" target="_blank" rel="noopener">${t} ↗</a>` : '';
     let h = `<div class="nph"><b>🖨 Print</b><button class="npx" data-x="1" title="Close (Esc)">✕</button></div><div class="npb">`;
-    h += '<div class="nps">For students</div>';
-    h += L.sheet ? item('sheet', '📄', 'Student sheet', 'The lesson sheet, ready to hand out', open(L.sheet)) : '';
-    h += extraUrl ? item('extra', '➕', 'Extra Practice', 'More problems for early finishers or another day', open(extraUrl)) : '';
-    if (sheetMode && document.getElementById('printBtn')) h += item('marked', '✏️', 'Student sheet with my writing', 'What is drawn on the sheet here, printed or saved as a PDF');
-    h += `<div class="nps">Teacher wording (small groups)</div>
-      <div class="twlay" role="group" aria-label="Layout"><button data-l="cards" class="${twLayout === 'cards' ? 'on' : ''}"><b>▦ Cards</b><small>2 per row · portrait</small></button>` +
+    h += `<div class="pp-pre" role="group" aria-label="Presets"><button data-pre="lesson">Lesson only</button><button data-pre="all">Everything</button><button data-pre="none">Clear</button></div>`;
+    h += '<div class="pp-list">' + PPARTS.map(([k, ic, tt, sub]) => { const ok = canPart(k);
+      return `<label class="pp-row${ok ? '' : ' off'}"><input type="checkbox" data-k="${k}" ${pick[k] && ok ? 'checked' : ''} ${ok ? '' : 'disabled'}><span class="ic">${ic}</span><span><b>${tt}</b><small>${ok ? sub : 'Not in this lesson'}</small></span></label>`; }).join('') + '</div>';
+    h += `<div class="twlay" role="group" aria-label="Teacher wording layout"><button data-l="cards" class="${twLayout === 'cards' ? 'on' : ''}"><b>▦ Cards</b><small>2 per row · portrait</small></button>` +
       `<button data-l="table" class="${twLayout === 'table' ? 'on' : ''}"><b>☰ Table</b><small>a row per problem · landscape</small></button></div>`;
-    h += item('tw-lesson', '🗣', 'Teacher wording: Lesson', 'Every problem, Warm-up to Exit ticket');
-    if (hasXpWords) { h += item('tw-xp', '🗣', 'Teacher wording: Extra Practice', 'The Extra Practice problems');
-      h += item('tw-both', '🗣', 'Teacher wording: Both', 'The lesson, then Extra Practice'); }
+    const n = PPARTS.filter(([k]) => pick[k] && canPart(k)).length;
+    h += `<button class="pp-go" data-go="1" ${n ? '' : 'disabled'}>Open in new tab ↗<small>${n ? n + ' part' + (n > 1 ? 's' : '') + ' in one document: print or save as PDF there' : 'Tick at least one part'}</small></button>`;
+    h += `<div class="pp-more">Just the PDF: ${open(L.sheet, 'Student sheet')}${extraUrl ? ' · ' + open(extraUrl, 'Extra Practice') : ''}</div>`;
+    if (sheetMode && document.getElementById('printBtn')) h += `<div class="npi-row"><button class="npi" data-a="marked" role="menuitem"><span class="ic">✏️</span><span><b>Student sheet with my writing</b><small>What is drawn on the sheet here, printed or saved as a PDF</small></span></button></div>`;
     printBox.innerHTML = h + '</div>';
   }
+  printBox.addEventListener('change', e => { const c = e.target.closest('input[data-k]'); if (!c) return; pick[c.dataset.k] = c.checked; savePick(); renderPrint(); });
   printBox.addEventListener('click', e => {
     const b = e.target.closest('button'); if (!b) return;
     if (b.dataset.x) return closeAll();
     if (b.dataset.l) { twLayout = b.dataset.l; lsSet('twLayout', twLayout); return renderPrint(); }
+    if (b.dataset.pre) {
+      const P = b.dataset.pre;
+      pick = P === 'all' ? { warm: true, lesson: true, extra: true, twl: true, twx: true } : P === 'lesson' ? { warm: false, lesson: true, extra: false, twl: false, twx: false } : {};
+      savePick(); return renderPrint();
+    }
+    if (b.dataset.go) { const sel = Object.assign({}, pick); closeAll(); return openCombined(sel, twLayout); }
     const a = b.dataset.a; closeAll();
-    if (a === 'sheet') printPdf(L.sheet, 'Student sheet');
-    else if (a === 'extra') printPdf(extraUrl, 'Extra Practice');
-    else if (a === 'marked') $('printBtn').click();
-    else if (a && a.startsWith('tw-')) printWords(a.slice(3), twLayout);
+    if (a === 'marked') $('printBtn').click();
   });
+
+  /* ---------- one document from the ticked parts ---------- */
+  const lessonBase = () => new URL('.', location.href).href;
+  // a sheet's A4 pages from its HTML twin: { css, bodyClass, level, pages: [element] } (laid out in a hidden frame)
+  function loadSheetPages(src) {
+    return new Promise((ok, no) => {
+      const fr = document.createElement('iframe');
+      fr.style.cssText = 'position:absolute;left:-10000px;top:0;width:210mm;height:297mm;border:0;visibility:hidden';
+      fr.onerror = () => { fr.remove(); no(new Error('not found')); };
+      fr.onload = async () => {
+        try {
+          const w = fr.contentWindow, d = fr.contentDocument;
+          for (let i = 0; i < 100 && !w.__report && d.readyState !== 'complete'; i++) await new Promise(r => setTimeout(r, 100));
+          await new Promise(r => setTimeout(r, 150));
+          const pages = [...d.querySelectorAll('#pages > .page, .page')].filter((x, i, a) => a.indexOf(x) === i).map(x => x.cloneNode(true));
+          const css = [...d.querySelectorAll('style')].map(x => x.textContent).join('\n');
+          const pg = d.querySelector('#pages'); const res = { css, bodyClass: d.body.className, level: pg ? pg.dataset.level || '' : '', pages };
+          fr.remove(); pages.length ? ok(res) : no(new Error('no pages'));
+        } catch (e) { fr.remove(); no(e); }
+      };
+      fr.src = src; document.body.appendChild(fr);
+    });
+  }
+  // the parts of a sheet page: what sits under the Warm-up / Check bars is "warm", everything else "lesson"
+  function splitPage(pg, want) {
+    let any = false;
+    pg.querySelectorAll('.blk').forEach(blk => {
+      let part = null;
+      [...blk.children].forEach(el => {
+        if (el.matches('.bar')) part = /sec-(warm|check|pre)/.test(el.className) ? 'warm' : 'lesson';
+        const p = el.matches('.ican') ? 'always' : el.matches('[data-q^="warm-"], [data-q^="pre-"]') || el.querySelector('[data-q^="warm-"], [data-q^="pre-"]') ? 'warm' : (part || 'lesson');
+        if (p === 'always') return;
+        if (!want[p]) el.style.display = 'none'; else any = true;
+      });
+      if (![...blk.children].some(el => el.style.display !== 'none' && !el.matches('.ican'))) blk.style.display = 'none';
+    });
+    return any;
+  }
+  async function pdfPages(url, maxW) {          // a PDF with no HTML twin: its pages as pictures
+    if (!window.pdfjsLib) throw new Error('no PDF viewer');
+    pdfjsLib.GlobalWorkerOptions.workerSrc = PLAYER_DIR + 'vendor/pdf.worker.min.js';
+    const pdf = await pdfjsLib.getDocument(url).promise, out = [];
+    for (let n = 1; n <= pdf.numPages; n++) {
+      const page = await pdf.getPage(n), vp = page.getViewport({ scale: (maxW || 1654) / page.getViewport({ scale: 1 }).width });
+      const c = document.createElement('canvas'); c.width = vp.width; c.height = vp.height;
+      await page.render({ canvasContext: c.getContext('2d'), viewport: vp }).promise;
+      out.push(c.toDataURL('image/png'));
+    }
+    return out;
+  }
+  // teacher wording CSS, scoped to its own wrapper so it does not touch the student pages (and theirs not it)
+  function scopeCss(css, scope) {
+    const d = document.implementation.createHTMLDocument(''), s = d.createElement('style'); s.textContent = css; d.head.appendChild(s);
+    const out = [];
+    [...s.sheet.cssRules].forEach(r => {
+      if (r.type === 1) out.push(r.selectorText.split(',').map(x => { x = x.trim(); return /^(html|body|\*)$/.test(x) ? scope : /^(html|body)\b/.test(x) ? x.replace(/^(html|body)/, scope) : scope + ' ' + x; }).join(',') + '{' + r.style.cssText + '}');
+      else if (r.type !== 6) out.push(r.cssText);          // @font-face and the like; its own @page rules are replaced below
+    });
+    return out.join('\n');
+  }
+  async function openCombined(sel, layout) {
+    const w = window.open('', '_blank');
+    if (!w) { toast('Allow pop-ups for this site to open the print document.'); return; }
+    w.document.write('<!doctype html><title>Preparing…</title><body style="font:20px Lexend,sans-serif;padding:40px;color:#333">Preparing the document to print…</body>');
+    try { w.document.title = 'Preparing…'; } catch (e) { }
+    const want = { warm: !!sel.warm, lesson: !!sel.lesson };
+    let css = '', bodyClass = '', main = '', notes = [];
+    const sheetSrc = L.sheetHtml || (/\.html?$/i.test(L.sheet || '') ? L.sheet : '');
+    try {
+      if (want.warm || want.lesson) {
+        if (sheetSrc) {
+          const S = await loadSheetPages(sheetSrc); css += S.css; bodyClass = S.bodyClass;
+          const kept = S.pages.filter(pg => splitPage(pg, want));
+          main += `<div id="pages" data-level="${esc(S.level)}">${kept.map(x => x.outerHTML).join('')}</div>`;
+        } else if (L.sheet) {
+          // pictures of the PDF pages; with the map, a page holding only warm-up / check problems is a warm-up page
+          const imgs = await pdfPages(L.sheet);
+          imgs.forEach((src, i) => { const on = SMAP.filter(m => m.p === i), warmOnly = on.length && on.every(m => /^(warm|pre)/.test(m.q));
+            if ((warmOnly && want.warm) || (!warmOnly && want.lesson)) main += `<div class="imgpage"><img src="${src}" alt=""></div>`; });
+          if (want.warm !== want.lesson) notes.push('This sheet is a PDF: pages are kept whole.');
+        }
+      }
+      if (sel.extra && (L.extraHtml || extraUrl)) {
+        if (L.extraHtml) { const X = await loadSheetPages(L.extraHtml); if (!css.includes(X.css)) css += '\n' + X.css; bodyClass = bodyClass || X.bodyClass;
+          main += `<div id="xpages" data-level="${esc(X.level)}">${X.pages.map(x => x.outerHTML).join('')}</div>`; }
+        else (await pdfPages(extraUrl)).forEach(src => { main += `<div class="imgpage"><img src="${src}" alt=""></div>`; });
+      }
+    } catch (e) { notes.push('Some student pages could not be loaded (' + e.message + ').'); }
+    let tw = '';
+    const which = sel.twl && sel.twx ? 'both' : sel.twl ? 'lesson' : sel.twx ? 'xp' : '';
+    if (which) {
+      const T = teacherParts(which, layout, { warm: !!sel.warm || !(sel.lesson || sel.extra) });
+      tw = `<style>${scopeCss(T.css, '.twdoc')}\n.twdoc{page:${T.portrait ? 'twport' : 'twland'};font:${T.portrait ? '10.5pt/1.35' : '10pt/1.3'} Lexend,'Segoe UI',sans-serif;color:#111;-webkit-print-color-adjust:exact;print-color-adjust:exact}</style><div class="twdoc">${T.body}</div>`;
+    }
+    const head = `${L.title || ''} · ${L.gradeName || L.grade || ''}`;
+    const parts = PPARTS.filter(([k]) => sel[k] && canPart(k)).map(p => p[2]).join(', ');
+    const html = `<!doctype html><html lang="en"><head><meta charset="utf-8"><base href="${esc(lessonBase())}"><title>${esc(head)} · Print</title>
+<style>${css}</style>
+<style>
+@page twport{size:A4 portrait;margin:12mm 12mm 14mm}@page twland{size:A4 landscape;margin:10mm 10mm 12mm}
+@font-face{font-family:Lexend;src:url(${PLAYER_DIR}fonts/lexend-400.woff) format('woff');font-weight:400}
+@font-face{font-family:Lexend;src:url(${PLAYER_DIR}fonts/lexend-700.woff) format('woff');font-weight:700}
+.imgpage{width:210mm;height:297mm;break-after:page;page-break-after:always;overflow:hidden}.imgpage img{width:100%;height:100%;object-fit:contain;display:block}
+#pages .page,#xpages .page{break-after:page;page-break-after:always}
+.twdoc{break-before:page;page-break-before:always}
+#ppbar{position:sticky;top:0;z-index:9;display:flex;gap:14px;align-items:center;background:#1d1d1d;color:#fff;padding:10px 16px;font:15px Lexend,sans-serif}
+#ppbar button{font:700 17px Lexend,sans-serif;background:#ffd23f;border:0;border-radius:10px;padding:9px 18px;cursor:pointer}
+#ppbar small{color:#ccc}
+@media screen{body{background:#666}#pages .page,#xpages .page,.imgpage{margin:14px auto;box-shadow:0 4px 18px rgba(0,0,0,.4);background:#fff}.twdoc{background:#fff;margin:14px auto;padding:12mm;max-width:${which && layout === 'table' ? '297mm' : '210mm'}}}
+@media print{#ppbar{display:none}body{background:#fff}}
+</style></head><body class="${esc(bodyClass)}"><div id="ppbar"><button onclick="print()">🖨 Print / Save as PDF</button><span><b>${esc(head)}</b> · ${esc(parts)}</span>${notes.length ? '<small>' + esc(notes.join(' ')) + '</small>' : ''}</div>
+${main}${tw}</body></html>`;
+    try { w.document.open(); w.document.write(html); w.document.close(); }
+    catch (e) { toast('The print document could not open: ' + e.message); }
+  }
   // a PDF prints through a hidden frame (Chrome and Edge print the PDF itself); if that is blocked, it opens in a new tab
   function printFrame(setup, what) {
     const old = $('navPrintFrame'); if (old) old.remove();
@@ -214,12 +344,13 @@
   const noteKind = t => { const k = GKIND.find(g => g[1].test(t.trim())); return k ? k : ['oth', null, t.trim()]; };
   const toolName = k => { const T = (window.AwsajPlayer || {}).TOOLS || {}; return T[k] ? T[k][0] : k; };
   function shapeHost(el) {                          // same blocks as player.js shapeHost (.gblk .gbh .gbl .gsub)
-    const lead = [], blocks = [], tools = []; let part = null;
+    const lead = [], blocks = [], tools = [], sup = []; let part = null;
     const blockOf = (kind, label) => { let b = blocks.find(x => x.kind === kind && (kind !== 'oth' || x.label === label));
       if (!b) { b = { kind, label, parts: [] }; blocks.push(b); } return b; };
     [...el.childNodes].forEach(n => {
       if (n.nodeType === 3 && !n.textContent.trim()) return;
       if (n.nodeType === 1 && n.matches('.gtools')) return tools.push(n);
+      if (n.nodeType === 1 && n.matches('.gsupport')) return sup.push(n);
       if (n.nodeType === 1 && n.tagName === 'H4') {
         const t = n.textContent.trim(), k = noteKind(t);
         const sub = k[0] === 'oth' || GMAIN.test(t) || k[2].toLowerCase() === t.toLowerCase() ? '' : (GSUB[t.toLowerCase()] || t);
@@ -244,6 +375,7 @@
     lead.forEach(n => el.appendChild(n));
     blocks.filter(b => b.kind !== 'stu').forEach(add);
     tools.forEach(n => el.appendChild(n));
+    sup.forEach(n => el.appendChild(n));
   }
   const withIntro = (html, intro) => {
     if (!intro || /<h4>\s*Introduce/i.test(html)) return html;
@@ -259,7 +391,7 @@
   }
   // the parts of one shaped note: { stu, point, steps, say, student, watch, ell, tier2, other: [{label, html}], tools }
   function parts(host) {
-    const P = { stu: [], point: [], steps: [], say: [], student: [], watch: [], ell: [], tier2: [], other: [], tools: null };
+    const P = { stu: [], point: [], steps: [], say: [], student: [], watch: [], ell: [], tier2: [], other: [], tools: null, support: null };
     const inner = gbl => { const c = gbl.cloneNode(true); const s = c.querySelector('.gsub'); const sub = s ? s.textContent.replace(/:\s*$/, '').trim() : '';
       if (s) s.remove(); let h = c.innerHTML.trim(); const m = h.match(/^<p>([\s\S]*)<\/p>$/); if (m && !/<p>/.test(m[1])) h = m[1].trim(); return { sub, h }; };
     const stepsOf = h => { const box = document.createElement('div'); box.innerHTML = h;
@@ -268,6 +400,7 @@
       return bits.length > 1 ? bits : [t]; };
     [...host.children].forEach(b => {
       if (b.matches('.gtools')) { P.tools = b; return; }
+      if (b.matches('.gsupport')) { P.support = b; return; }
       if (!b.matches('.gblk')) return;
       const kind = (b.className.match(/k-(\w+)/) || [])[1], label = ((b.querySelector('.gbh') || {}).textContent || '').trim();
       b.querySelectorAll(':scope > .gbl').forEach(g => { const { sub, h } = inner(g); if (!h) return;
@@ -311,12 +444,13 @@
     hosts.forEach(host => {
       const P = parts(host); if (!hasParts(P) || (!P.steps.length && !P.say.length && !P.student.length)) return;
       host.dataset.tws = '1';
-      const keep = [...host.children].filter(c => !c.matches('.gblk, .gtools'));   // headings (.gph, .gqh) stay on top
-      const tools = P.tools;
+      const keep = [...host.children].filter(c => !c.matches('.gblk, .gtools, .gsupport'));   // headings (.gph, .gqh) stay on top
+      const tools = P.tools, sup = P.support;
       host.textContent = '';
       keep.forEach(n => host.appendChild(n));
       const d = document.createElement('div'); d.className = 'tws'; d.innerHTML = scriptHtml(P); host.appendChild(d);
       if (tools) host.appendChild(tools);                                         // the same buttons, still wired to the tools
+      if (sup) host.appendChild(sup);                                             // Visual / concrete support card (closed until tapped)
     });
     if (gb.querySelector('[data-tws]') && !gb.querySelector('.tws-all')) {
       const b = document.createElement('button'); b.className = 'tws-all' + (expandAll ? ' on' : '');
@@ -349,6 +483,15 @@
   const toolsText = P => { if (!P.tools) return ''; let list = []; try { list = JSON.parse(P.tools.dataset.tools || '[]'); } catch (e) { }
     return list.length ? list.map(c => esc(c.label || toolName(c.k))).join(' · ') : ''; };
   const notePartsOf = (html, intro) => { const box = shapedBox(html, intro); return parts(box); };
+  // the Visual / concrete support card in print: its parts, and its tools by name
+  function supportHtml(P) {
+    const d = P.support; if (!d) return '';
+    const c = d.cloneNode(true); const sm = c.querySelector('summary'); if (sm) sm.remove();
+    let tl = ''; c.querySelectorAll('.gtools').forEach(g => { let l = []; try { l = JSON.parse(g.dataset.tools || '[]'); } catch (e) { }
+      if (l.length) tl = l.map(x => esc(x.label || toolName(x.k))).join(' · '); g.remove(); });
+    c.querySelectorAll('h5').forEach(h => { const b = document.createElement('b'); b.className = 'sh'; b.textContent = h.textContent + ': '; h.replaceWith(b); });
+    return c.innerHTML + (tl ? `<div class="tl"><b>Tools:</b> ${tl}</div>` : '');
+  }
   // one entry per problem: { label, q, P, same } (P = the note in parts; same = the label of the problem with the same note)
   function entries(p) {
     const out = [], seen = new Set(); let prev = null;
@@ -386,6 +529,7 @@
     if (P.watch.length) h += `<h5 class="watch">Watch for</h5><p>${P.watch.map(watchHtml).join('<br>')}</p>`;
     if (P.ell.length || P.tier2.length) h += `<h5 class="ell">ELL / Tier 2</h5><p>${P.ell.map(x => '<b>ELL:</b> ' + x).concat(P.tier2.map(x => '<b>Tier 2:</b> ' + x)).join('<br>')}</p>`;
     const t = toolsText(P); if (t) h += `<div class="tl"><b>Tools:</b> ${t}</div>`;
+    const s = supportHtml(P); if (s) h += `<div class="sup"><h5>🧩 Visual / concrete support</h5>${s}</div>`;
     return h + '</div>';
   }
   function row(e) {
@@ -398,11 +542,15 @@
     const c3 = P.say.map(s => `<b>${unq(s)}</b>`).join('<br>') + (P.student.length ? `<br>Students: ${P.student.map(unq).join(' ')}` : '');
     const c4 = P.watch.map(watchHtml).join('<br>');
     const c5 = P.ell.map(x => '<b>ELL:</b> ' + x).concat(P.tier2.map(x => '<b>Tier 2:</b> ' + x)).join('<br>');
-    return `<tr><td>${c1}</td><td>${c2}</td><td>${c3}</td><td>${c4}</td><td>${c5}</td></tr>`;
+    const s = supportHtml(P);
+    return `<tr><td>${c1}</td><td>${c2}</td><td>${c3}</td><td>${c4}</td><td>${c5}</td></tr>` + (s ? `<tr class="suprow"><td class="suph">🧩 Visual / concrete support</td><td colspan="4" class="sup">${s}</td></tr>` : '');
   }
-  function teacherDoc(which, layout) {
-    which = which || 'lesson'; layout = layout === 'table' ? 'table' : 'cards';
-    const parts_ = TOC.filter(p => which === 'both' || (which === 'xp' ? p.xp : !p.xp));
+  function teacherDoc(which, layout, opt) { const T = teacherParts(which, layout, opt); return T.doc; }
+  // the teacher wording as parts: { css, body, doc (a whole A4 document), portrait }; opt.warm === false leaves out the
+  // Warm-up and Check (the print checklist's "Lesson only")
+  function teacherParts(which, layout, opt) {
+    which = which || 'lesson'; layout = layout === 'table' ? 'table' : 'cards'; opt = opt || {};
+    const parts_ = TOC.filter(p => (which === 'both' || (which === 'xp' ? p.xp : !p.xp)) && !(opt.warm === false && (p.sec === 'Warm-up' || p.sec === 'Check')));
     const what = which === 'xp' ? 'Extra Practice' : which === 'both' ? 'Lesson and Extra Practice' : 'Lesson';
     let body = '';
     const THEAD = '<thead><tr><th>Problem</th><th class="do">Do</th><th class="say">Say</th><th class="watch">Watch for</th><th class="ell">ELL / Tier 2</th></tr></thead>';
@@ -411,7 +559,7 @@
       grp.forEach(p => {
         const es = entries(p); if (!es.length) return;
         const brk = gi && body ? ' brk' : '';                          // Both: Extra Practice starts on a new page
-        if (layout === 'cards') body += `<h2 class="sec${brk}" style="--pc:${esc(p.color)}">${esc(p.title)}</h2><div class="grid">${es.map(card).join('')}</div>`;
+        if (layout === 'cards') body += `<h2 class="sec${brk}" style="--pc:${esc(p.color)}">${esc(p.title)}</h2><div class="twgrid">${es.map(card).join('')}</div>`;
         else rows += `<tr class="sec" style="--pc:${esc(p.color)}"><td colspan="5">${esc(p.title)}</td></tr>${es.map(row).join('')}`;
       });
       if (rows) body += `<table class="${gi && body ? 'brk' : ''}">${THEAD}<tbody>${rows}</tbody></table>`;
@@ -419,7 +567,7 @@
     const font = f => `${PLAYER_DIR}fonts/${f}`;
     const head = `${L.title || ''} · ${L.gradeName || L.grade || ''}`.replace(/["\\<>]/g, '');
     const portrait = layout === 'cards';
-    return `<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Teacher wording · ${esc(head)}</title><style>
+    const css = `
 @font-face{font-family:Lexend;src:url(${font('lexend-400.woff')}) format('woff');font-weight:400}
 @font-face{font-family:Lexend;src:url(${font('lexend-700.woff')}) format('woff');font-weight:700}
 @font-face{font-family:Andika;src:url(${font('andika-400.woff')}) format('woff');font-weight:400}
@@ -435,7 +583,7 @@ body{font:${portrait ? '10.5pt/1.35' : '10pt/1.3'} Lexend,'Segoe UI',sans-serif;
 .kws{background:#f5f7fa;border-radius:2mm;padding:1.5mm 2.5mm;margin:1.5mm 0;font-size:9.5pt}.kws .ar{font-family:'Segoe UI',Tahoma,'Noto Naskh Arabic',sans-serif;font-size:10.5pt}.kws i{color:#555}
 h2.sec{font:700 11.5pt Lexend,sans-serif;color:#fff;background:var(--pc,#1f4e8c);border-radius:1.5mm;padding:1.2mm 3mm;margin:4mm 0 2.5mm;break-after:avoid}
 h2.sec:first-of-type{margin-top:0}.brk{break-before:page}
-.grid{display:grid;grid-template-columns:1fr 1fr;gap:3.5mm}
+.twgrid{display:grid;grid-template-columns:1fr 1fr;gap:3.5mm}
 .card{border:1.2px solid #1f4e8c;border-radius:3mm;padding:2.5mm 3.5mm;break-inside:avoid}
 .card .t{font:700 11pt Lexend,sans-serif;color:#1f4e8c}.card .q{font-size:9.5pt;color:#444;margin:.5mm 0 1.5mm;font-style:italic;font-family:Andika,Lexend,sans-serif}
 .stu{background:#eef4ff;border-radius:1.5mm;padding:1.2mm 2.5mm;font-weight:700;margin:1mm 0 1.5mm}
@@ -445,12 +593,17 @@ h2.sec:first-of-type{margin-top:0}.brk{break-before:page}
 table{width:100%;border-collapse:collapse}thead{display:table-header-group}
 th{font:700 9pt Lexend,sans-serif;text-transform:uppercase;text-align:left;padding:1.8mm 2mm;border-bottom:2px solid #333}
 td{vertical-align:top;padding:2mm;border-bottom:1px solid #ccc}tr{break-inside:avoid}
+.sup{background:#f1f8f4;border:1.2px solid #2e7d5b;border-radius:2mm;padding:1.5mm 2.5mm;margin-top:2mm;font-size:9.5pt}.card .sup h5{margin:0 0 .8mm;color:#1f6b4a}
+.sup p,.sup ol{margin:0 0 1mm}.sup ol{padding-left:5mm}.sup b.sh{color:#1f6b4a}tr.suprow td{border-bottom:1px solid #ccc}td.suph{font:700 9pt Lexend,sans-serif;color:#1f6b4a;text-align:right}td.sup{border-radius:0;margin:0}
 td:first-child{width:23%}td b.t{font:700 10.5pt Lexend,sans-serif;color:#1f4e8c;display:block}
 td .q{font-style:italic;color:#444;font-size:9pt;font-family:Andika,Lexend,sans-serif}.ptl{font-size:9pt;margin-top:1mm}
 tr.sec td{background:var(--pc,#1f4e8c);color:#fff;font:700 10pt Lexend,sans-serif;padding:1.3mm 2mm}
 .none{font:11pt Lexend,sans-serif;color:#666;margin-top:20px}
-</style></head><body><div class="hd"><h1>${esc(L.title || '')}</h1><span>${esc([L.gradeName || L.grade, 'Teacher wording', what].filter(Boolean).join(' · '))}${L.ccss ? ' · ' + esc(L.ccss) : ''}</span></div>
-${body || '<p class="none">No teacher wording for this part yet.</p>'}</body></html>`;
+`;
+    const bodyHtml = `<div class="hd"><h1>${esc(L.title || '')}</h1><span>${esc([L.gradeName || L.grade, 'Teacher wording', what].filter(Boolean).join(' · '))}${L.ccss ? ' · ' + esc(L.ccss) : ''}</span></div>
+${body || '<p class="none">No teacher wording for this part yet.</p>'}`;
+    return { css, body: bodyHtml, portrait, what, head,
+      doc: `<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Teacher wording · ${esc(head)}</title><style>${css}</style></head><body>${bodyHtml}</body></html>` };
   }
 
   /* ---------- open / close, where am I ---------- */
@@ -491,5 +644,7 @@ ${body || '<p class="none">No teacher wording for this part yet.</p>'}</body></h
   // the stage leaves room for the top bar
   const n = nav(); if (n && n.fit) n.fit(); else window.dispatchEvent(new Event('resize'));
 
-  Object.assign(window.AwsajNav, { toc: TOC, teacherDoc, openContents: () => toggle('toc'), openPrint: () => toggle('print'), printPdf, printWords });
+  // lessons/<slug>/#print (the site's READY popup: 🖨 Print) opens the print checklist
+  if (/(^#|&)print\b/.test(location.hash)) setTimeout(() => toggle('print'), 400);
+  Object.assign(window.AwsajNav, { toc: TOC, teacherDoc, teacherParts, openCombined, openContents: () => toggle('toc'), openPrint: () => toggle('print'), printPdf, printWords });
 })();

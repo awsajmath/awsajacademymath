@@ -361,3 +361,105 @@ upgrade(L, {
    learn=dict(intro="In this part we learn 3 words: two-step, operation, bar model.",
               point="Step 1 makes a new number. Step 2 starts from that new number. We decide add or subtract from what happens in the story, not from one word."))
 finish(L)
+
+# ---------------------------------------------------------------- qw3 (27 Nov): every problem on paper
+# The renderer left We Do 3 (Ben and Sam) and We Do 4 (Jo's shells) on the slides only (Extra Practice full: every
+# two-step problem has its own grid). Taken out instead: You Do ★ cookies (− then +, the same as the exit) and ★★ Lily
+# (− then −, the same as We Do 1 apples).
+L["youdo"].pop(3)
+L["youdo"].pop(1)
+
+# ---------------------------------------------------------------- qw3 (27 Nov): why on the brief teaching points
+from defs._yb03 import add_note as _why
+for p, w in [
+    (L["prereq"][1], "Some went away, so the number left is smaller: we subtract."),
+    (L["wedo"][0], "Selling takes apples away, so the number gets smaller twice: subtract, then subtract the second sale from what is left."),
+    (L["wedo"][1], "We cannot take 20 away until we know how many beads there are, so first add the red and the blue."),
+    (L["wedo"][2], "Sam's number is not in the story, so we find it first (more than: add 13), then add both children."),
+    (L["wedo"][3], "Finding more makes the number bigger (add); giving away makes it smaller (subtract), in the order of the story."),
+    (L["youdo"][0], "The boys and girls together make the whole in the gym; then 10 leave, so we take them from that whole."),
+    (L["youdo"][2], "Kim's number is hidden: more than Tom means add 9 first; altogether means add both children."),
+    (L["youdo"][4], "The empty seats are the seats left after the people sit down, so we need all the people first."),
+    (L["youdo"][5], "Working back undoes each step: 20 flew away, so add 20 back; 16 came, so take 16 away."),
+    (L["exit"][0], "Taken makes the books fewer (subtract); put back makes them more (add), in the order of the story."),
+    (L["exit"][1], "Amy's number is hidden: 15 more than Sara means add first; altogether means add both girls."),
+]:
+    p["guide"] = _why(p["guide"], None, w)
+
+# ---------------------------------------------------------------- 26 Nov: support card on every problem + warm-up guides
+from lessons import _gd as _gd0
+
+
+def _S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _add_support(L, sup):
+    for sec, lst in sup.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, s in zip(L[sec], lst):
+            p["guide"] = p["guide"] + _gd0(support=s)
+
+
+def _two(a, op1, b, op2, c, what):
+    r1 = a + b if op1 == "+" else a - b
+    r2 = r1 + c if op2 == "+" else r1 - c
+    v1 = "Add" if op1 == "+" else "Take away"
+    v2 = "add" if op2 == "+" else "take away"
+    return _S([f"Make {a} {what} with base 10 (or cubes).", f"Step 1: {v1.lower()} {b}: now {r1}.", f"Step 2: {v2} {c}: now {r2}."],
+              [f"Bar 1: {a} {op1} {b} = {r1}.", f"Bar 2 starts at {r1}: {r1} {op2} {c} = {r2}."],
+              f"“First I {'add' if op1 == '+' else 'subtract'}. Then I {'add' if op2 == '+' else 'subtract'}, starting from {r1}.”",
+              [COL(a, b, "+" if op1 == "+" else "-"), COL(r1, c, "+" if op2 == "+" else "-")])
+
+
+def _cmp(n1, a, n2, d, what):
+    b = a + d
+    return _S([f"Build {n1}: a tower of {a} cubes.", f"Build {n2}: {a} cubes and {d} more = {b}.", f"Put both towers together: {a + b}."],
+              [f"Draw 2 bars: {n1} {a}, {n2} longer by {d}.", f"Step 1: {a} + {d} = {b}.", f"Step 2: {a} + {b} = {a + b}."],
+              f"“{n2}'s number is hidden. Find it first.”", [CP(n1, a, n2, b, what), COL(a, b, "+")])
+
+
+_add_support(L, {
+    "prereq": [
+        _S(["Make 40 with 4 rods and 25 with 2 rods and 5 cubes.", "Push them together: 6 rods, 5 cubes. 65."], ["Bar: whole ?, parts 40 and 25.", "40 + 25 = 65."], "“The whole is both parts together.”", [PW("?", [40, 25])]),
+        _S(["Put out 10 counters.", "Take 4 away.", "Count what is left: some went away, so fewer."], ["Bar: whole 10, part 4 gone, part ? left."], "“Left: what stays after some go.”", [PW(10, [4, "?"])]),
+        _S(["Make 70 with 7 rods.", "Take rods away until 4 are left.", "You took 3 rods: 30."], ["Number line: 70 back to 40 in tens: 3 jumps."], "“How many tens did we take?”",
+           [{"k": "numberline", "from": 30, "to": 80, "step": 10, "labels": "all", "jumps": [[70, 60, "−10"], [60, 50, "−10"], [50, 40, "−10"]]}]),
+    ],
+    "ido": [
+        _two(28, "+", 15, "-", 9, "children"),
+        _S(["Give Mia 50 dh in play coins.", "Pay 15 dh and 20 dh: 35 dh spent.", "Count what is left: 15 dh."], ["Bar 1: 15 + 20 = 35.", "Bar 2: 50 split into 35 and ?: 15."], "“First what she spends. Then what is left.”",
+           [PW("?", [15, 20], "dirhams"), PW(50, [35, "?"], "dirhams"), {"k": "coins", "coins": [25, 25], "price": "50 dh"}]),
+    ],
+    "wedo": [_two(45, "-", 18, "-", 12, "apples"), _two(32, "+", 26, "-", 20, "beads"), _cmp("Ben", 24, "Sam", 13, "cards"), _two(36, "+", 17, "-", 20, "shells")],
+    "youdo": [
+        _two(21, "+", 14, "-", 10, "children"),
+        _S(["Make 30 hats with 3 rods.", "Gets 20 more: add 2 rods (bigger).", "Sells 15: take some away (smaller)."], ["Bar 1: 30 + 20 = 50.", "Bar 2: 50 − 15 = 35."], "“Bigger: add. Smaller: subtract.”",
+           [PW("?", [30, 20], "hats"), PW(50, [15, "?"], "hats")]),
+        _cmp("Tom", 18, "Kim", 9, "marbles"),
+        _two(62, "-", 25, "+", 14, "people"),
+        _S(["Make 38 and 27 with base 10: 65 people.", "Make 90 seats with 9 rods.", "Take 65 away: 25 empty."], ["Bar of 90 cut into 38, 27 and ?.", "38 + 27 = 65. 90 − 65 = 25."], "“All the people first. Then the empty seats.”",
+           [PW(90, [38, 27, "?"], "seats"), COL(38, 27, "+")]),
+        _S(["Put 41 counters on a roof picture.", "Bring back the 20 that flew away: 61.", "Send away the 16 that came: 45."], ["Number line from 41: jump +20 to 61, then −16 to 45."], "“Go backwards. Do the opposite.”",
+           [{"k": "numberline", "from": 40, "to": 65, "step": 1, "labels": "ends", "open": True, "jumps": [[41, 61, "+20"], [61, 45, "−16"]]}]),
+    ],
+    "exit": [_two(46, "-", 18, "+", 25, "books"), _cmp("Sara", 34, "Amy", 15, "beads")],
+})
+
+L["warm4_guides"] = [
+    _gd0(intro="Box 1: we multiply 2 by 6.", steps=["6 groups of 2.", "Count in 2s: 2, 4 ... 12."], point="2 × 6 is 6 groups of 2, the same as double 6: 12.", ell="Frame: “2 × 6 = ___.”",
+         tier2="Count pairs of socks.", watch="Writing 8. Response: “× means groups.”", tools=[{"k": "equalgroups", "groups": 6, "each": 2, "total": 12}],
+         support=_S(["Make 6 pairs of cubes.", "Count in 2s: 12."], ["Draw 6 rings of 2 dots."], "“6 twos are 12.”", [{"k": "equalgroups", "groups": 6, "each": 2, "total": 12}])),
+    _gd0(intro="Box 2: we find 10 more.", steps=["46 has 4 tens.", "1 more ten: 5 tens.", "56."], point="10 more is 1 more ten, so only the tens digit changes.", ell="Frame: “10 more than 46 is ___.”",
+         tier2="Use a hundred square: go down 1 row.", watch="Writing 47. Response: “10 more, not 1 more.”", tools=[{"k": "hundred", "shade": [46, 56]}],
+         support=_S(["Make 46 with 4 rods and 6 cubes.", "Add 1 rod: 56."], ["Hundred square: 46, go down 1 row: 56."], "“1 more ten.”", [{"k": "bundles", "tens": 5, "ones": 6}])),
+    _gd0(intro="Box 3: we count dirhams.", steps=["50.", "60, 70.", "75."], point="Start with the coin worth the most, then count on.", ell="Frame: “There are ___ dirhams.”",
+         tier2="Use play coins.", watch="Writing 4. Response: “What is each coin worth?”", tools=[{"k": "coins", "coins": [50, 10, 10, 5]}],
+         support=_S(["Lay out play coins 50, 10, 10, 5.", "Count on: 50, 60, 70, 75."], ["Write the count under each coin."], "“Start with the biggest coin.”", [{"k": "coins", "coins": [50, 10, 10, 5]}])),
+    _gd0(intro="Box 4: we find quarters.", steps=["Count the parts of each shape.", "Quarters: 4 equal parts.", "Circle the second shape."], point="Quarters means 4 equal parts of one whole.", ell="Frame: “It has 4 equal parts.”",
+         tier2="Fold a paper rectangle into 4.", watch="Circling the 3 parts. Response: “Count the parts.”", tools=[{"k": "fractionbar", "den": 4, "shaded": 0}],
+         support=_S(["Fold a paper rectangle in half, then in half again.", "Open it: 4 equal parts."], ["Draw a rectangle. Split it into 4 equal parts."], "“4 equal parts are quarters.”",
+                    [{"k": "fractionbar", "den": 4, "shaded": 0}, {"k": "fractionbar", "den": 3, "shaded": 0}])),
+]

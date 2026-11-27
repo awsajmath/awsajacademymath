@@ -211,3 +211,110 @@ for p, g in zip(L["exit"], [
     _gd(intro="In this problem we take away 3 marbles from 5 marbles.", steps=["Count 5 marbles.", "3 are crossed out.", "Count the marbles left: 2. Write 2."], tools=[{"k": "counters", "n": 5}],
         point="Take away in a column.", reveals="2. Takes away in a column.", ell="Read the prompt aloud.", tier2="Allow fingers.", watch="Writing 8 (adds). Note it for tomorrow."),
 ]): p["guide"] = g
+
+# ---- 26 Nov (qw7 b08): Visual / concrete support card on every problem, warm-up teacher wording, tools pre-loaded
+import re as _re, json as _json, html as _html
+
+
+def S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def set_tools(p, tools):
+    """replace the note's first Tools row with tools pre-loaded with this problem's numbers"""
+    attr = 'data-tools="' + _html.escape(_json.dumps(tools)) + '"'
+    g = str(p["guide"])
+    p["guide"] = _re.sub(r'data-tools="[^"]*"', lambda m: attr, g, count=1) if "data-tools=" in g else _gd(tools=tools) + g
+
+
+def add_support(L, cards):
+    for sec, lst in cards.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, s in zip(L[sec], lst):
+            set_tools(p, s["tools"])
+            p["guide"] = str(p["guide"]) + _gd(support=s)
+
+
+COL = lambda op, a, b: {"k": "column", "op": op, "a": a, "b": b}
+DOT = lambda a, b: {"k": "dotcards", "n": a + b, "layout": "line", "parts": [a, b]}
+TFR = lambda n: {"k": "tenframe", "count": n}
+NT = lambda **k: {"k": "numbertrack", "from": 0, "to": 5, **k}
+add_support(L, {
+    "prereq": [
+        S(["Put 2 cubes in a row.", "Push 1 more cube next to them.", "Count all: 1, 2, 3."], ["Draw 2 dots, then 1 dot in a new color.", "Count all the dots: 3."],
+          "“Add means put together. 2 and 1 more make 3.”", [DOT(2, 1), NT(marker=2)]),
+        S(["Put 4 cubes in a row.", "Take 1 cube off the table.", "Count the cubes left: 3."], ["Draw 4 dots.", "Cross out 1 dot. Count the rest: 3."],
+          "“Take away means some go. We count only what is left: 3.”", [TFR(4), NT(marker=4)]),
+        S(["Hold up 3 sign cards: +, −, =.", "Do the action: hands together for +, pull 1 hand away for −."], ["Draw 4 dots and cross out 1.", "Write − under the crossed-out dot."],
+          "“The take away sign is a short line. It means some go away.”", [TFR(4)]),
+    ],
+    "ido": [
+        S(["Put 2 cubes on the top row of a mat.", "Put 1 cube under them.", "Push them together under the line: 3."],
+          ["Draw the column: 2 dots on top, 1 dot under it.", "Draw the line. Draw all 3 dots under it."],
+          "“Down the column: 2, add 1. Under the line is all of them: 3.”", [COL("+", 2, 1), DOT(2, 1)]),
+        S(["Put 4 cubes in a row.", "Take 1 off. Count what is left: 3.", "Put 3 under the line."], ["Draw 4 dots on top.", "Cross out 1. Draw the 3 left under the line."],
+          "“The sign says take away. 4, take away 1, leaves 3.”", [COL("-", 4, 1), TFR(4)]),
+        S(["Lay number cards 1, +, 3 across.", "Move them into a column: 1 on top, + 3 under it.", "Count 1 cube and 3 cubes: 4."],
+          ["Write 1 + 3 across. Draw an arrow.", "Write it down: 1, + 3, line, 4."],
+          "“Same numbers, same sign, same answer. Only the way it goes is new.”", [COL("+", 1, 3), DOT(1, 3)]),
+    ],
+    "wedo": [
+        S(["Put 3 blue cubes and 2 red cubes in a column.", "Push them together under the line.", "Count all: 5."], ["Draw 3 blue dots, then 2 red dots.", "Count all the dots: 5."],
+          "“3 and 2 are the parts. All the cars together is 5.”", [COL("+", 3, 2), DOT(3, 2)]),
+        S(["Put 5 cubes in a row.", "Take 2 off the table.", "Count the cubes left: 3."], ["Draw 5 dots.", "Cross out 2. Count the rest: 3."],
+          "“5 take away 2 leaves 3. Taking away makes fewer.”", [COL("-", 5, 2), TFR(5)]),
+        S(["Show 2 fingers on one hand and 2 on the other.", "Count all the fingers: 4."], ["Draw 2 dots on top and 2 dots under them.", "Count all: 4. Write 4 under the line."],
+          "“The sign says add, so we count both hands: 4.”", [COL("+", 2, 2), DOT(2, 2)]),
+        S(["Make 4 with cubes.", "Add 3 cubes: 7. Start again: take 3 off 4: 1.", "Match: take away gives 1."],
+          ["Draw 4 dots. Cross out 3: 1 is left.", "Find the column with the − sign and 1 under the line."],
+          "“The sign tells us what to do. 4 take away 3 is 1.”", [COL("-", 4, 3), TFR(4)]),
+    ],
+    "youdo": [
+        S(["Put 1 cube on top and 1 cube under it.", "Push them together: 2."], ["Draw 1 dot and 1 more dot.", "Count: 2."], "“1 and 1 more make 2.”", [COL("+", 1, 1), DOT(1, 1)]),
+        S(["Put 3 cubes, then 1 more cube.", "Count on from 3: 4."], ["Draw 3 dots and 1 dot.", "Count on: 3, 4."], "“Start at 3. 1 more is 4.”", [COL("+", 3, 1), DOT(3, 1)]),
+        S(["Put 4 cubes in a row.", "Take 2 off. Count what is left: 2."], ["Draw 4 dots.", "Cross out 2. Count the rest: 2."], "“4 take away 2 leaves 2.”", [COL("-", 4, 2), TFR(4)]),
+        S(["Put 2 red cubes and 3 blue cubes on a ten frame.", "Count all: 5."], ["Draw 2 dots and 3 dots in the column.", "Count all: 5."],
+          "“The sign says add. 2 and 3 make 5.”", [COL("+", 2, 3), DOT(2, 3)]),
+        S(["Show 5 fingers.", "Put 1 finger down. Count: 4."], ["Draw 5 dots.", "Cross out 1. Count the rest: 4."], "“5 take away 1 leaves 4.”", [COL("-", 5, 1), TFR(5)]),
+        S(["Put an empty plate on top and 4 cubes under it.", "Push them together. Count: 4."], ["Draw an empty box for 0 and 4 dots.", "Count all: 4."],
+          "“0 is none. Adding none does not change 4.”", [COL("+", 0, 4), TFR(4)]),
+        S(["Put 2 red cubes on a ten frame.", "Add blue cubes until there are 5.", "Count the blue cubes: 3."], ["Draw 2 dots and 3 empty boxes to make 5.", "Fill the boxes. Count them: 3."],
+          "“2 and how many more make 5? Count on: 3, 4, 5. That is 3 more.”", [TFR(2), NT(marker=2, hide=[3, 4, 5])]),
+        S(["Put 4 cubes in a row.", "Take 1 off. Count: 3, not 5."], ["Draw 4 dots. Cross out 1.", "Count the rest: 3."], "“Take away makes fewer. 5 is more than 4, so Tiny is wrong.”",
+          [COL("-", 4, 1), TFR(4)]),
+    ],
+    "exit": [
+        S(["Put 3 cubes, then 1 more cube.", "Count all: 4."], ["Draw 3 dots and 1 dot.", "Count: 4."], "“3 add 1 is 4.”", [COL("+", 3, 1), DOT(3, 1)]),
+        S(["Put 5 cubes in a row.", "Take 3 off. Count what is left: 2."], ["Draw 5 dots.", "Cross out 3. Count the rest: 2."], "“5 take away 3 leaves 2.”", [COL("-", 5, 3), TFR(5)]),
+    ],
+})
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we find the triangle.", steps=["Look at each shape.", "Count the sides: 3 sides is a triangle.", "Circle the triangle."],
+        point="A triangle has 3 straight sides and 3 corners.", ell="Frame: “This is a triangle. It has 3 sides.”",
+        tier2="Trace each shape with a finger and count the sides.", watch="Circling the square. Response: “Count the sides: 3 or 4?”",
+        tools=[{"k": "shapes2d", "shapes": ["circle", "square", "triangle", "rectangle"], "hideNames": True}],
+        support=S(["Hold a circle, a square and a triangle block.", "Run a finger round each. Count the sides."], ["Draw a triangle.", "Number its 3 sides."],
+                  "“3 straight sides: a triangle.”", [{"k": "shapes2d", "shapes": ["circle", "square", "triangle", "rectangle"], "show": ["sides"]}])),
+    _gd(intro="In this box we find the bigger number.", steps=["Find 4 and 7 on a number track.", "7 comes later, so it is bigger.", "Circle 7."],
+        point="Counting on, each number is 1 more, so a number further along the track is bigger.", ell="Frame: “7 is bigger than 4.”",
+        tier2="Build towers of 4 and 7 cubes.", watch="Circling 4. Response: “Which tower is taller?”",
+        tools=[{"k": "compare", "a": 4, "b": 7}],
+        support=S(["Build a tower of 4 cubes and a tower of 7.", "Stand them side by side."], ["Draw a track 0 to 10.", "Ring 4 and 7. 7 is further along."],
+                  "“7 is more cubes, so 7 is bigger.”", [{"k": "compare", "a": 4, "b": 7}, {"k": "numbertrack", "from": 0, "to": 10}])),
+    _gd(intro="In this box we count 8 dots.", steps=["Touch each dot once.", "Say one number for each dot.", "Write the last number: 8."],
+        point="The last number we say tells how many: 8.", ell="Frame: “There are 8 dots.”",
+        tier2="Put a counter on each dot as you count.", watch="Missing a dot. Response: “Count the top row, then the bottom row.”",
+        tools=[{"k": "dotcards", "n": 8, "layout": "frame"}],
+        support=S(["Put 8 counters in 2 rows of 4.", "Move each one as you count."], ["Draw 8 dots on a ten frame.", "Tick each dot as you count: 8."],
+                  "“The last number tells how many: 8.”", [{"k": "tenframe", "count": 8}])),
+    _gd(intro="In this box we count forwards from 47.", steps=["Say 47, 48, 49.", "Say the next number: 50.", "Write 50."],
+        point="After 49 we start a new ten: 50.", ell="Frame: “47, 48, 49, 50.”",
+        tier2="Point along a hundred square row.", watch="Writing 40 or 410. Response: “After 49 comes a new ten: 50.”",
+        tools=[{"k": "hundred", "window": [41, 60], "hide": [50]}],
+        support=S(["Show 4 tens rods and 7 cubes: 47.", "Add 1 cube at a time: 48, 49.", "One more cube makes a new ten: 50."],
+                  ["Draw the track 47, 48, 49, ___.", "Hop on 1 box: 50."], "“1 more than 49 fills a new ten: 50.”",
+                  [{"k": "numbertrack", "from": 45, "to": 52, "hide": [50]}, {"k": "bundles", "tens": 4, "ones": 9}])),
+]

@@ -23,8 +23,9 @@ def choices(nums):
 
 # Qatari money (Tim, 24 Nov, Q7 and Q8): generic riyal (QR) notes and dirham coins (1, 5, 10, 25, 50 dh; 100 dh = QR 1),
 # plain circles and notes, no real designs. No $, ¢, cents, dollars or US coin names anywhere.
-# Amounts: up to Grade 2 write the small unit ("120 dirhams"; coins "25 dh"); from Grade 3 write riyals ("QR 1.20", "QR 0.75";
-# coins show the riyal decimal "0.25") (Tim, 24 Nov).
+# Amounts: up to Grade 3 write whole units with no decimal point ("120 dirhams"; G3 "QR 1 and 20 dh"; coins "25 dh"); from
+# Grade 4 write riyal decimals ("QR 1.20", "QR 0.75"; coins show "0.25"). Decimal notation for money is CCSS 4.MD.A.2 / 4.NF.C.6:
+# Tim, 27 Nov: "decimals need to start ... where they do in the CCSS" (this replaces the 24 Nov rule that started them in G3).
 # One neutral color scheme on purpose (Tim): plain light-gray circles and plain light-gray rectangles with only the value,
 # never the real Qatari coin or note colors, portraits, emblems or patterns. Bigger coins for bigger values, nothing else.
 _COIN = {1: 25, 5: 27, 10: 28, 25: 30, 50: 32}
@@ -43,26 +44,31 @@ def _gnum(grade):
 
 def money(amount_dirhams, grade, short=False):
     """The written form of an amount in dirhams for a grade.
-    money(25, 'Grade 1') -> '25 dirhams'; money(120, 'Grade 2') -> '120 dirhams'; money(120, 'Grade 3') -> 'QR 1.20';
-    money(2000, 'Grade 5') -> 'QR 20'; money(75, 'Grade 3') -> 'QR 0.75'; money(1, 'K') -> '1 dirham';
-    short=True writes 'dh' ('25 dh') up to Grade 2."""
+    money(25, 'Grade 1') -> '25 dirhams'; money(120, 'Grade 2') -> '120 dirhams'; money(120, 'Grade 3') -> 'QR 1 and 20 dh';
+    money(500, 'Grade 3') -> 'QR 5'; money(75, 'Grade 3') -> '75 dh'; money(120, 'Grade 4') -> 'QR 1.20'; money(2000, 'Grade 5') -> 'QR 20';
+    money(1, 'K') -> '1 dirham'. short=True writes 'dh' ('25 dh') up to Grade 2.
+    No decimal point before Grade 4 (CCSS: decimals start in 4.NF.C, money with decimals in 4.MD.A.2; Tim, 27 Nov)."""
     n = int(round(amount_dirhams))
-    if _gnum(grade) >= 3:                       # from Grade 3 coins read as riyal decimals, so amounts are in QR (QR 0.75)
-        r, d = divmod(n, 100)
+    g = _gnum(grade)
+    r, d = divmod(n, 100)
+    if g >= 4:                                  # from Grade 4 coins read as riyal decimals, so amounts are in QR (QR 0.75)
         return f'QR {r:,}' if d == 0 else f'QR {r:,}.{d:02d}'
+    if g == 3:                                  # Grade 3: riyals and dirhams, never a decimal point
+        if r and d: return f'QR {r:,} and {d} dh'
+        return f'QR {r:,}' if r else f'{d} dh'
     if short: return f'{n:,} dh'
     return f'{n:,} dirham' + ('' if n == 1 else 's')
 
 
 def coin_label(v, grade=None):
-    """The text on a coin: K to G2 whole dirhams ("25 dh"); from Grade 3 riyal decimals ("0.25") (Tim, 24 Nov)."""
-    return f'{v / 100:.2f}' if grade is not None and _gnum(grade) >= 3 else f'{v} dh'
+    """The text on a coin: K to G3 whole dirhams ("25 dh"); from Grade 4 riyal decimals ("0.25") (Tim, 24 and 27 Nov)."""
+    return f'{v / 100:.2f}' if grade is not None and _gnum(grade) >= 4 else f'{v} dh'
 
 
 def coins_svg(groups, gap=14, sep=34, grade=None):
     """Plain dirham coins: one neutral gray, only the value ("25 dh"), no real designs or colors. groups: a list of dirham values, or a list
     of such lists (groups drawn apart, e.g. to circle one). A value of 100 or more is drawn as a plain QR note.
-    grade: K to G2 (or None) label "25 dh"; Grade 3 and up label the riyal decimal "0.25"."""
+    grade: K to G3 (or None) label "25 dh"; Grade 4 and up label the riyal decimal "0.25"."""
     if groups and not isinstance(groups[0], (list, tuple)): groups = [groups]
     x, parts, H = 6, [], 70
     for gi, g in enumerate(groups):

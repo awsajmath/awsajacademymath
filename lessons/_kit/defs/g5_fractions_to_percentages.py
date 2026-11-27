@@ -15,10 +15,9 @@ MC = {"k": "multchart"}
 
 WARM4 = [
     calc("25 × 4 =", "100", "Multiply facts", "fluency"),
-    Wm(f'Find the percent that is shaded.{vis(hsq(46, cell=24))}{big("{B}%")}', "46%", "46 out of 100 squares are shaded. What percent?",
-       "Percentages", "last week"),
+    Wm(big("3 m = {B} cm"), "300", "3 m = ___ cm", "Measurement", "last week"),
     Wm(big("Solve: 3<i>b</i> = 21") + big("<i>b</i> = {B}"), "7", "Solve: 3b = 21", "Algebra", "last month"),
-    calc("4.56 + 2.3 =", "6.86", "Decimals", "last term"),
+    calc("1,250 + 3,680 =", "4,930", "Addition", "last term"),
 ]
 
 L = dict(
@@ -47,7 +46,7 @@ L = dict(
     ],
     wedo=[
         dict(prompt="Change 1 fourth to a percentage.", svg=scale100(1, 4, 25, show=()), work="", a="× 25: 25 hundredths = 25%."),
-        dict(prompt="Tiny says: “3 tenths is 3%.” Is Tiny right?", svg=pbar(3, lab=None, top="100%"),
+        dict(prompt="Tiny says: “3 tenths is 3%.” Is Tiny right? Circle Yes or No.", svg=pbar(3, lab=None, top="100%"),
              work=yes_no() + big(f'{sf(3, 10)} = {sf("{B}", 100)} = {{B}}%'), a="No. 3 tenths = 30 hundredths = 30%."),
         dict(prompt="Which percent is equal to the fraction? Circle it.", svg=None, work=big(sf(17, 20)) + mc(["17%", "20%", "85%", "37%"]), a="c) 85% (× 5: 85 hundredths)."),
         dict(prompt="Circle True or False for each one.", wide=True,
@@ -62,19 +61,19 @@ L = dict(
         dict(stars=2, prompt="Change 3 fourths to a percentage.", svg=scale100(3, 4, 25, show=()), work="", a="× 25: 75 hundredths = 75%."),
         dict(stars=2, prompt="Circle all the fractions that equal 20%.", wide=True,
              work=choices([sf(1, 5), sf(2, 10), sf(20, 100), sf(2, 100)]), a=f"1/5, 2/10, 20/100. Not 2/100 (2%)."),
-        dict(stars=3, prompt="Look at the fraction. Juan says: “It is 18%.” Dora says: “It is 36%.” Who is right? Explain why.", wide=True,
+        dict(stars=3, prompt="Look at the fraction. Juan says: “It is 18%.” Dora says: “It is 36%.” Circle who is right. Explain why.", wide=True,
              work=fr(f'{pick("Juan", "Dora")}') + big(f'{sf(18, 50)} = {sf("{B}", 100)} = {{B}}%') + lines(1), a="Dora. × 2 top and bottom: 36 hundredths = 36%."),
-        MS(stars=3, prompt="2 fifths of the students come by car. 37% come by bus. The rest walk. What percent walk?",
+        MS(stars=3, prompt="2 fifths of the students come by car. 37% come by bus. The rest walk. Find the percent who walk.",
            work=fr("{B}% walk."), a="2/5 = 40%. 40% + 37% = 77%. 100% − 77% = 23% walk."),
     ],
     exit=[
-        dict(wide=True, prompt="Change 7 tenths to a percentage.", work=big(f'{sf(7, 10)} = {sf("{B}", 100)} = {{B}}%'), a="70 hundredths = 70%."),
-        dict(wide=True, prompt="Change 3 fifths to a percentage. Show the × number.", work=big(f'{sf(3, 5)} = {sf("{B}", 100)} = {{B}}%') + fr("I multiplied by {B}."),
+        dict(prompt="Change 7 tenths to a percentage.", work=fr(f'{sf(7, 10)} = {sf("{B}", 100)} = {{B}}%'), a="70 hundredths = 70%."),
+        dict(prompt="Change 3 fifths to a percentage. Show the × number.", work=fr(f'{sf(3, 5)} = {sf("{B}", 100)} = {{B}}%') + fr("I multiplied by {B}."),
              a="× 20: 60 hundredths = 60%."),
     ],
 )
 L["student_intro"] = "In this lesson we will change fractions to percentages."
-finish_warm(L, WARM4, "Multiplication chart for box 1; a hundred square for box 2; a bar model for box 3; a place value chart for box 4.")
+finish_warm(L, WARM4, "Multiplication chart for box 1; a meter stick for box 2; a bar model for box 3; the column method for box 4.")
 
 L["guide_src"] = "Guide D · WRM Y6 · Spring · Block 4 · Step 4 · Fractions to percentages"
 L["guide_url"] = "https://drive.google.com/file/d/1Hbn5k6z5gTK5f2S62mH5yRXGGrIJ6_ac/view"
@@ -83,7 +82,7 @@ L["guide"] = guide(
     dnm="multiply the numerator AND the denominator by the same number. The numerator is the percent only when the denominator is 100 (3 tenths is 30%, not 3%).",
     model="The fraction with the same orange × arrow over the top and under the bottom, next to a hundred square.",
     avoid="Finding a percentage of an amount (a later step). Copying the numerator as the percent. Multiplying only the top.",
-    strands=["multiply facts (fluency)", "percentages (last week)", "algebra (last month)", "decimals (last term)"],
+    strands=["multiply facts (fluency)", "measurement (last week)", "algebra (last month)", "addition (last term)"],
     checks=["5 × 20 = 100.", "17 hundredths = 17%.", "3 fourths = 6 eighths (× 2 top and bottom)."],
     gate="if students say “the numerator is the percent” (3 tenths → 3%), shade 3 tenths on a hundred square first: 30 squares = 30% (TA pre-teach).",
     vocab=[("equivalent fractions", "same value, different numbers"), ("denominator", "the bottom number"), ("percent", "parts out of 100")],
@@ -116,7 +115,7 @@ L["learn_guide"] = gd(intro="In this part we learn 3 words: equivalent fractions
 attach(L, {
     "prereq": [
         N("In this problem we find what makes 100.", "Count in 20s: 20, 40, 60, 80, 100. That is 5 jumps, so 5 × 20 = 100.", ["Count in 20s to 100.", "Count the jumps: 5.", "Write 20."],
-          "Frame: “5 × 20 = 100.”", "Use a multiplication chart: find 100 in the 5 column.", "Writing 95. Response: “It is ×, not +.”", tools=[MC]),
+          "Frame: “5 × 20 = 100.”", "Use a multiplication chart: find 100 in the 5 column.", "Writing 95. Response: “It is ×, not +.”", tools=[{"k": "barmodel", "mode": "equal", "groups": 5, "each": "?", "total": 100, "answer": 20}, {"k": "numberline", "from": 0, "to": 100, "step": 20, "labels": "all"}]),
         N("In this problem we read hundredths as a percent.", "17 out of 100 is 17 hundredths: 17%.", ["The denominator is 100.", "The top is the percent: 17%."],
           "Frame: “17 out of 100 is 17%.”", "Shade 17 squares on a hundred square.", "Writing 0.17%. Response: “Percent means out of 100: just 17.”", tools=[DG(17)]),
         N("In this problem we find an equivalent fraction.", "4 × 2 = 8, so multiply the top by 2 too: 3 × 2 = 6. Same value, smaller parts.",
@@ -132,7 +131,7 @@ attach(L, {
         N("In this problem we change fifths to a percent.", "5 × 20 = 100, so multiply both by 20: 3 × 20 = 60. 3 fifths = 60 hundredths = 60%.",
           ["What × 5 makes 100? × 20.", "Write × 20 on both arrows.", "3 × 20 = 60.", "60%."], "Frame: “3 over 5 = 60 over 100, so it is 60%.”",
           "Use a multiplication chart to find 5 × 20.", "Multiplying only the bottom. Response: “Do the same to the top.”",
-          say="“Do the same to the top. What is the new numerator?”", tools=[FB(5, 3), MC]),
+          say="“Do the same to the top. What is the new numerator?”", tools=[FB(5, 3), {"k": "barmodel", "mode": "equal", "groups": 5, "each": 20, "total": 100}, DG(60)]),
     ],
     "wedo": [
         N("In this problem we change fourths to a percent.", "4 × 25 = 100, so × 25 on both: 1 × 25 = 25. 1 fourth = 25%.", ["What × 4 makes 100? × 25.", "1 × 25 = 25.", "25%."],
@@ -141,7 +140,7 @@ attach(L, {
           "Frame: “Tiny is not right because 3 tenths is 30 hundredths.”", "Shade 3 columns on a hundred square.",
           "Agreeing with Tiny. Response: “Is 3 tenths out of 100?”", tools=[DG(30)]),
         N("In this problem we pick the equal percent.", "20 × 5 = 100, so × 5: 17 × 5 = 85. 17 twentieths = 85%.", ["What × 20 makes 100? × 5.", "17 × 5 = 85.", "Circle 85%."],
-          "Read each choice aloud.", "Use a multiplication chart for 17 × 5.", "Picking 17%. Response: “Is it out of 100?”", tools=[MC]),
+          "Read each choice aloud.", "Use a multiplication chart for 17 × 5.", "Picking 17%. Response: “Is it out of 100?”", tools=[{"k": "column", "op": "x", "a": "17", "b": "5"}, DG(85)]),
         N("In this problem we check 3 sentences.", "1 half = 50 hundredths = 50%; 7 tenths = 70%, not 7%; 2 fifths = 40%.", ["Make each fraction out of 100.", "Compare.", "Circle True or False."],
           "Teach True = right, False = not right.", "Use a hundred square for each one.", "Calling line 2 true. Response: “7 tenths is 70 hundredths.”", tools=[FB(5, 2)]),
     ],
@@ -155,7 +154,7 @@ attach(L, {
         N("In this problem the denominator is already 100.", "★ 43 out of 100 = 43%.", ["Is it out of 100? Yes.", "Write 43%."], "Frame: “43 over 100 is 43%.”",
           "Shade 43 squares.", "Multiplying again. Response: “It is already out of 100.”", tell="“Look at the denominator first.”", tools=[DG(43)]),
         N("In this problem we change fifths to a percent.", "★★ 5 × 20 = 100, so × 20: 4 × 20 = 80. 80%.", ["Find × what makes 100.", "Write it on both arrows.", "Multiply the top.", "Write the %."],
-          "Frame: “4 over 5 = 80 over 100.”", "Count in 20s.", "Writing × 95. Response: “It is ×, not +.”", tell="“5 × ___ = 100.”", tools=[FB(5, 4), MC]),
+          "Frame: “4 over 5 = 80 over 100.”", "Count in 20s.", "Writing × 95. Response: “It is ×, not +.”", tell="“5 × ___ = 100.”", tools=[FB(5, 4), {"k": "barmodel", "mode": "equal", "groups": 5, "each": 20, "total": 100}, DG(80)]),
         N("In this problem we change fourths to a percent.", "★★ 4 × 25 = 100, so × 25: 3 × 25 = 75. 75%.", ["Find × what makes 100.", "Multiply both.", "Write the %."],
           "Frame: “3 over 4 = 75 over 100.”", "Count in 25s: 25, 50, 75.", "Writing 34%. Response: “× 25, not + 25.”", tell="“Count in 25s to 100.”", tools=[FB(4, 3)]),
         N("In this problem we find every fraction equal to 20%.", "★★ 1 fifth × 20, 2 tenths × 10 and 20 hundredths are all 20 hundredths. 2 hundredths is 2%.",
@@ -163,7 +162,7 @@ attach(L, {
           "Circling only 1. Response: “Circle all that apply: check every card.”", tell="“There can be more than 1 answer.”", tools=[DG(20)]),
         N("In this problem we explain who is right.", "★★★ 50 × 2 = 100, so × 2: 18 × 2 = 36. 18 fiftieths = 36%. Juan read the top as the percent.",
           ["Find × what makes 100: × 2.", "18 × 2 = 36.", "Circle Dora.", "Write why."], "Frame: “Dora is right because 18 over 50 = 36 over 100.”",
-          "Shade 18 squares, then double them.", "Picking Juan. Response: “Is it out of 100?”", tell="“Check the denominator before you read the top.”", tools=[MC]),
+          "Shade 18 squares, then double them.", "Picking Juan. Response: “Is it out of 100?”", tell="“Check the denominator before you read the top.”", tools=[{"k": "column", "op": "x", "a": "18", "b": "2"}, DG(36)]),
         N("In this problem we solve a 2-step problem.", "★★★ 2 fifths = 40%. Car and bus: 40% + 37% = 77%. Walk: 100% − 77% = 23%.",
           ["Change 2 fifths to a %.", "Add the car and bus.", "Take it from 100%."], "Frame: “___% walk.”", "Shade car and bus on a hundred square.",
           "Adding 2 + 37. Response: “Change the fraction to a % first.”", tell="“Step 1: change the fraction. Step 2: add. Step 3: take from 100%.”",
@@ -179,3 +178,81 @@ attach(L, {
 big_boxes(L)
 finish(L)
 unstack(L)
+
+
+# ---- 26 Nov additions: Visual / concrete support card on every problem + warm-up notes (qw6 part 3) ----
+from lessons import _gd
+
+
+def _S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _pc(n, d):
+    f = 100 // d; p = n * f
+    return _S([f"Lay a 100 square. Split it into {d} equal parts ({f} squares each), e.g. with string or color.", f"Shade {n} of the parts.",
+               f"Count the shaded squares: {n} × {f} = {p}. {p} out of 100 = {p}%."],
+              [f"Draw the fraction with × {f} arrows on the top and the bottom.", f"Draw a 100% bar split into {d} parts of {f}%. Shade {n}: {p}%."],
+              f"“{d} × {f} = 100, so each part is {f} squares. The same × on the top.”",
+              [DG(p), FB(d, n), {"k": "barmodel", "mode": "equal", "groups": d, "each": f, "total": 100, "unit": "%"}])
+
+
+SUP = {
+    "prereq": [
+        _S(["Count out 100 cubes in towers of 20.", "Count the towers: 5."], ["Draw a 100 bar in 5 equal parts. Each part is 20."], "“5 equal groups make 100. How big is each group?”",
+           [{"k": "barmodel", "mode": "equal", "groups": 5, "each": "?", "total": 100, "answer": 20}]),
+        _S(["Shade 17 squares of a hundred square.", "17 out of 100 is 17 percent."], ["Draw a 100% bar. Mark 17."], "“Percent means out of 100.”", [DG(17)]),
+        _S(["Shade 3 fourths of a strip.", "Fold every fourth in half: 6 eighths are shaded."], ["Draw × 2 arrows on the top and the bottom."], "“Same amount, cut into more parts.”",
+           [{"k": "fractionlines", "dens": [4, 8], "marks": ["3/4", "6/8"]}, FB(8, 6)]),
+    ],
+    "ido": [_pc(4, 10), _pc(3, 5)],
+    "wedo": [_pc(1, 4),
+             _S(["Shade 3 tenths: 3 whole columns of a hundred square.", "Count the squares: 30, not 3."], ["Draw a 100% bar in 10 parts of 10%. Shade 3: 30%."],
+                "“1 tenth is 10 squares, so 3 tenths is 30 squares.”", [DG(30), DG(3)]),
+             _S(["Split a hundred square into 20 parts of 5 squares.", "Shade 17 parts: 17 × 5 = 85 squares."], ["Draw × 5 arrows: 17 × 5 = 85, 20 × 5 = 100."],
+                "“20 × 5 = 100, so × 5 on the top too.”", [DG(85), {"k": "column", "op": "x", "a": "17", "b": "5"}]),
+             _S(["Shade 1 half, 7 tenths and 2 fifths on 3 hundred squares.", "Count: 50, 70, 40 squares."], ["Write each with × arrows to 100."], "“Make it out of 100, then compare.”",
+                [DG(50), DG(70), DG(40)])],
+    "youdo": [_pc(7, 10), _pc(9, 10),
+              _S(["Shade 43 squares on a hundred square."], ["It is already out of 100: 43%."], "“Out of 100 already: the top is the percent.”", [DG(43)]),
+              _pc(4, 5), _pc(3, 4),
+              _S(["Shade 20 squares of a hundred square.", "Check each card: 1 fifth (20 squares), 2 tenths (2 columns = 20), 20 hundredths (20). 2 hundredths is only 2."],
+                 ["Write each card × to 100: 20, 20, 20, 2."], "“Every card that makes 20 out of 100.”", [DG(20), DG(2)]),
+              _S(["Split a hundred square into 50 parts of 2 squares.", "Shade 18 parts: 36 squares."], ["Draw × 2 arrows: 18 × 2 = 36, 50 × 2 = 100."], "“50 × 2 = 100.”",
+                 [DG(36), {"k": "column", "op": "x", "a": "18", "b": "2"}]),
+              _S(["On a hundred square, shade 2 fifths (40 squares) red and 37 squares blue.", "Count the white squares: 23."], ["Draw a 100% bar: 40%, 37%, ?. 100 − 77 = 23."],
+                 "“All the students are 100%.”", [{"k": "barmodel", "mode": "partwhole", "whole": 100, "parts": [40, 37, "?"], "answer": 23, "unit": "%"}, DG(77)])],
+    "exit": [_pc(7, 10), _pc(3, 5)],
+}
+for _k, _lst in SUP.items():
+    assert len(_lst) == len(L[_k]), (_k, len(_lst), len(L[_k]))
+    for _p, _s in zip(L[_k], _lst):
+        _p["guide"] = _p["guide"] + _gd(support=_s)
+
+L["warm4_guides"] = [
+    _gd(intro="We multiply 25 by 4.", steps=["25 + 25 = 50.", "50 + 50 = 100."], point="4 groups of 25 is 2 fifties, which is 100.", ell="Frame: “25 times 4 is ___.”",
+        tier2="Count in 25s: 25, 50, 75, 100.", watch="Writing 80. Response: “Count in 25s.”",
+        tools=[{"k": "barmodel", "mode": "equal", "groups": 4, "each": 25, "total": "?", "answer": 100}],
+        support=_S(["Put 4 groups of 25 counters (or 4 quarter coins of QR 0.25).", "Count: QR 1 = 100 dirhams."], ["Draw a bar of 4 parts of 25."], "“4 quarters make 1 whole.”",
+                   [{"k": "coins", "coins": [25, 25, 25, 25]}, {"k": "barmodel", "mode": "equal", "groups": 4, "each": 25, "total": "?", "answer": 100}])),
+    _gd(intro="We change meters to centimeters.", steps=["1 m = 100 cm.", "3 × 100 = 300.", "Write 300."], point="Each meter is 100 centimeters, so 3 meters is 3 groups of 100.",
+        ell="Frame: “3 meters is ___ centimeters.”", tier2="Use the conversion table.", watch="Writing 30. Response: “1 m is 100 cm.”",
+        tools=[{"k": "convert", "pair": "m-cm", "rows": [1, 2, 3]}],
+        support=_S(["Lay 3 meter sticks end to end.", "Count in 100s: 100, 200, 300 cm."], ["Draw 3 bars of 100 cm."], "“1 meter is 100 centimeters.”",
+                   [{"k": "convert", "pair": "m-cm", "rows": [1, 2, 3]}])),
+    _gd(intro="We solve an equation.", steps=["3 times b is 21.", "3 × 7 = 21.", "b = 7."], point="3b means 3 groups of b; 21 shared into 3 equal groups is 7.", ell="Frame: “b is ___.”",
+        tier2="Share 21 counters into 3 groups.", watch="Writing 18 (21 − 3). Response: “3b means 3 times b.”",
+        tools=[{"k": "barmodel", "mode": "share", "total": 21, "groups": 3, "each": "?", "answer": 7}],
+        support=_S(["Share 21 counters into 3 cups.", "Each cup is b: 7."], ["Draw a bar of 21 in 3 equal parts, each b."], "“3 equal parts make 21.”",
+                   [{"k": "barmodel", "mode": "share", "total": 21, "groups": 3, "each": "?", "answer": 7}, {"k": "counters", "n": 21, "rows": 7}])),
+    _gd(intro="We add 4-digit numbers.", steps=["Ones 0 + 0 = 0. Tens 5 + 8 = 13: exchange.", "Hundreds 2 + 6 + 1 = 9.", "Thousands 1 + 3 = 4: 4,930."], point="Same columns hold the same value; 13 tens is 1 hundred and 3 tens.",
+        ell="Frame: “1,250 add 3,680 is ___.”", tier2="Use the column method.", watch="Writing 4,830. Response: “Where did the exchanged hundred go?”",
+        tools=[{"k": "column", "op": "+", "a": "1250", "b": "3680"}],
+        support=_S(["Build both numbers with base-10.", "Join each column; swap 10 tens for 1 hundred."], ["Write the column method, ones under ones."], "“10 tens make 1 hundred.”",
+                   [{"k": "column", "op": "+", "a": "1250", "b": "3680"}, {"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": "1250"}])),
+]
+
+# the renderer shows a warm-up box note from L["warm4"][i]["guide"]
+for w, g in zip(L["warm4"], L["warm4_guides"]): w["guide"] = g

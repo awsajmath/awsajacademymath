@@ -209,3 +209,106 @@ attach(L, {
           "Read the question aloud.", "Read aloud.", "Lands 1 short (counts the start). Note it.", reveals="Counts squares and moves the right way."),
     ],
 })
+
+# ---------- 26 Nov (Tim 1, 2, 3, 9): Visual / concrete support card on every problem, warm-up guides, pre-loaded tools ----------
+from lessons import _gd
+
+
+def S(concrete, visual, say, tools, ideas=None, ptools=None):
+    """one support card; ptools (optional) replaces the problem's own tools with pre-loaded ones."""
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    if ptools: d["_ptools"] = ptools
+    return d
+
+
+def add_support(L, cards):
+    for sec, lst in cards.items():
+        assert len(lst) == len(L[sec]), (sec, len(lst), len(L[sec]))
+        for p, c in zip(L[sec], lst):
+            kw = dict(p["guide"].kw)
+            c = dict(c)
+            if "_ptools" in c: kw["tools"] = c.pop("_ptools")
+            kw["support"] = c
+            p["guide"] = gd(**kw)
+
+
+def WG(intro, steps, point, ell, tier2, watch, tools, support):
+    return _gd(intro=intro, steps=steps, point=point, ell=ell, tier2=tier2, watch=watch, tools=tools, support=support)
+
+
+HANDS = "Hold up both hands, backs to you. The thumb and finger that make an L is the left hand."
+WH = lambda a, b: [f"Lay shape tiles on a paper track: the {a} and the {b}, as in the picture.", HANDS, f"Put the left hand on the table on the left. Which hand is next to the {a}?"]
+
+
+def MV(start, n, way):
+    arrow = "→" if way == "right" else "←"
+    return ([f"Put a counter on the shape's square on a paper track.", f"Hop it {n} squares to the {way} {arrow}, saying 1, 2 ... {n}.", "Put the shape tile where it stops."],
+            [f"Draw {n} hops {arrow} from the shape, one hop over each square.", "Number the hops 1 to " + str(n) + ".", "Draw the shape in the last square."])
+
+
+add_support(L, {
+    "prereq": [
+        S(["Hold a triangle, square and circle tile.", "Count the sides of each.", "Hold up the one with 4 equal sides."], ["Draw the 3 shapes.", "Dot each corner.", "4 dots and equal sides: the square."],
+          "“A square has 4 sides the same length.”", [{"k": "shapes2d", "shapes": ["triangle", "square", "circle"], "show": ["sides"]}]),
+        S(["Put a cube in each square of a 5-square paper track.", "Count the cubes: 5."], ["Draw the track.", "Write 1 to 5 in the squares."],
+          "“Each square gets one number.”", [NT(1, 5)]),
+        S(["Line up 4 toy cars.", "Touch each car once and count: 4."], ["Draw 4 dots, one for each car.", "Count the dots: 4."],
+          "“The last number tells how many.”", [{"k": "counters", "n": 4, "rows": 4}]),
+    ],
+    "ido": [
+        S(WH("triangle", "circle"), ["Draw the track with an arrow ← under the left end.", "Point from the circle toward the triangle.", "The arrow points ←: left."],
+          "“The triangle is on the left side of the circle.”", [LR(5, [(1, "triangle"), (3, "circle")]), {"k": "position", "obj": "ball"}]),
+        S(*MV(1, 3, "right"), "“We count the squares we move into: the next square is 1.”", [LR(6, [], (1, "star"), goal=4), NT(1, 6, 2)]),
+    ],
+    "wedo": [
+        S(WH("heart", "square"), ["Draw an arrow from the square to the heart.", "It points →: right."], "“The heart is to the right of the square.”",
+          [LR(5, [(0, "square"), (3, "heart")])]),
+        S(["Put a triangle tile on a paper track.", HANDS, "Put a circle tile on the left hand's side of the triangle."], ["Draw the arrow ← from the triangle.", "Draw the circle in a square that way."],
+          "“Left is this side ←, the side of our left hand.”", [LR(5, [(3, "triangle")], (0, "circle"))]),
+        S(*MV(4, 2, "left"), "“Count the squares we move into: 1, 2.”", [LR(6, [], (4, "square"), goal=2), NT(1, 6, 5)]),
+        S(WH("triangle", "circle"), ["Draw an arrow from the circle to the triangle.", "It points →: the triangle is to the right. True."],
+          "“The triangle is on the right side of the circle, so it is true.”", [LR(4, [(0, "circle"), (2, "triangle")])]),
+    ],
+    "youdo": [
+        S(WH("star", "circle"), ["Draw an arrow from the circle to the star.", "It points ←: left."], "“The star is to the left of the circle.”", [LR(4, [(0, "star"), (2, "circle")])]),
+        S(WH("square", "heart"), ["Draw an arrow from the heart to the square.", "It points →: right."], "“The square is to the right of the heart.”", [LR(4, [(1, "heart"), (3, "square")])]),
+        S(["Put a star tile on a paper track.", "Point with the right hand: that side →.", "Put a square tile on that side."], ["Draw the arrow → from the star.", "Draw the square in a square that way."],
+          "“Right is the side of our right hand.”", [LR(5, [(1, "star")], (0, "square"))]),
+        S(*MV(0, 4, "right"), "“4 hops to the right: the circle is in the 5th square.”", [LR(6, [], (0, "circle"), goal=4), NT(1, 6, 1)]),
+        S(*MV(5, 3, "left"), "“3 hops to the left: the triangle is in the 3rd square.”", [LR(6, [], (5, "triangle"), goal=2), NT(1, 6, 6)]),
+        S(["Put a counter on the heart's square.", "Hop it to the dot, counting each hop: 1, 2, 3.", "3 hops."], ["Draw a hop over each square from the heart to the dot.", "Count the hops: 3."],
+          "“We count the hops, not the start square.”", [LR(6, [], (1, "heart"), goal=4)]),
+        S(["Put a counter on the star's square.", "Hop 3 to the right →, then 1 to the left ←.", "Put the star tile where it stops: the 3rd square."],
+          ["Draw 3 hops → in one color.", "Draw 1 hop ← in another color.", "Draw the star where the last hop ends."],
+          "“Do one move, then the next move.”", [LR(6, [], (0, "star"), goal=2)]),
+        S(["Put a hand flat on the heart.", "Cover the left side with the other hand.", "The shapes you can see on the right: star and triangle."],
+          ["Draw a line through the heart.", "Shade the right side →.", "Circle every shape in the shaded side."], "“To the right means the whole side, not only the next one.”",
+          [LR(6, [(0, "circle"), (1, "square"), (2, "heart"), (3, "star"), (5, "triangle")])]),
+    ],
+    "exit": [
+        S(WH("circle", "square") + ["(Reteach after the exit ticket.)"], ["Draw an arrow from the square to the circle: ←, left."],
+          "“The circle is to the left of the square.”", [LR(4, [(0, "circle"), (1, "square")])], ptools=[LR(4, [(0, "circle"), (1, "square")])]),
+        S(MV(1, 2, "right")[0] + ["(Reteach after the exit ticket.)"], MV(1, 2, "right")[1], "“2 hops to the right: the 4th square.”",
+          [LR(6, [], (1, "triangle"), goal=3)], ptools=[LR(6, [], (1, "triangle"))]),
+    ],
+})
+
+L["warm4_guides"] = [
+    WG("In this box we add 2 and 2.", ["Show 2 fingers on each hand.", "Count them all: 4.", "Write 4."], "Adding puts the two groups together; we count them all.",
+       "Frame: “2 and 2 make ___.”", "Use 2 and 2 cubes.", "Writing 22. Response: “Count all the fingers.”", [{"k": "tenframe", "count": 4, "frames": 1}],
+       S(["Put 2 red and 2 yellow cubes together.", "Count all: 4."], ["Draw 2 dots and 2 dots.", "Count all: 4."], "“2 and 2 make 4.”", [{"k": "fingers", "n": 4}])),
+    WG("In this box we count the corners of a triangle.", ["Touch each corner.", "Count: 1, 2, 3.", "Write 3."], "A triangle has 3 corners where 2 sides meet.",
+       "Frame: “A triangle has ___ corners.”", "Trace the triangle with a finger and stop at each corner.", "Writing 4. Response: “Touch each corner once.”",
+       [{"k": "shapes2d", "shape": "triangle", "show": ["vertices"]}],
+       S(["Hold a triangle tile.", "Put a counter on each corner: 3."], ["Draw the triangle.", "Dot each corner and count: 3."], "“3 corners.”", [{"k": "shapes2d", "shape": "triangle", "show": ["vertices"]}])),
+    WG("In this box we write the number for 1 full ten and 5.", ["The full frame is 10.", "Count on: 11, 12, 13, 14, 15.", "Write 15."],
+       "A full ten frame is one ten, so we start at 10 and count on the 5 ones.", "Frame: “10 and 5 is ___.”", "Real ten frames and counters.",
+       "Writing 105 or 51. Response: “10 and 5 more: 15.”", [{"k": "tenframe", "count": 10, "frames": 2, "count2": 5}],
+       S(["Fill one ten frame. Put 5 in the next.", "Touch the full one: 10. Count on: 11 ... 15."], ["Draw a full frame: write 10.", "Draw 5 dots: count on to 15."],
+         "“10 and 5 make 15.”", [{"k": "tenframe", "count": 10, "frames": 2, "count2": 5}, {"k": "bundles", "tens": 1, "ones": 5}])),
+    WG("In this box we take 2 away from 8.", ["Show 8.", "Take away 2.", "Count what is left: 6.", "Write 6."], "Taking away makes the group smaller; we count what is left.",
+       "Frame: “8 take away 2 is ___.”", "Use 8 cubes and push 2 away.", "Writing 10. Response: “Take away makes it smaller.”", [{"k": "tenframe", "count": 8, "frames": 1}],
+       S(["Put 8 counters on a ten frame.", "Take 2 off.", "Count what is left: 6."], ["Draw 8 dots.", "Cross out 2.", "Count the dots left: 6."], "“8 take away 2 leaves 6.”",
+         [{"k": "tenframe", "count": 8, "frames": 1}, {"k": "fingers", "n": 8}])),
+]

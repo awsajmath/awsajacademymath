@@ -16,8 +16,8 @@ RU = {"k": "ruler", "unit": "cm", "length": 15}
 WARM4 = [
     calc("8 × 7 =", "56", "Multiplication", "fluency"),
     Wm(wq("Circle the obtuse angle.", angle_set([50, 120, 90], L=110)), "B (120°)", "Which angle is obtuse?", "Angles", "last week"),
-    Wm(big("0.6 + 0.25 = {B}"), "0.85", "0.6 + 0.25 = ___", "Decimals", "last month"),
-    calc("3,456 + 2,875 =", "6,331", "Addition", "last term"),
+    Wm(big("Perimeter of a square with 5 cm sides = {B} cm"), "20", "Perimeter of a square with 5 cm sides = ___ cm", "Perimeter", "last month"),
+    calc("456 + 287 =", "743", "Addition", "last term"),
 ]
 
 L = dict(
@@ -78,13 +78,13 @@ L = dict(
              a="3 acute angles of 55° in different positions (turn the paper to draw each)"),
     ],
     exit=[
-        dict(wide=True, prompt="Use a protractor. Draw a 65° angle on the line.", svg=start_line(L=300), a="An acute angle of 65° (within 2°)"),
-        dict(wide=True, prompt="You draw a 130° angle. Is it acute or obtuse? Circle one.", work=choices(["acute", "obtuse"]),
-             a="obtuse (130° is bigger than 90°)"),
+        dict(wide=True, prompt="Use a protractor. Draw a 75° angle on the line.", svg=start_line(L=300), a="An acute angle of 75° (within 2°)"),
+        dict(wide=True, prompt="You draw a 110° angle. Is it acute or obtuse? Circle one.", work=choices(["acute", "obtuse"]),
+             a="obtuse (110° is bigger than 90°)"),
     ],
 )
 L["student_intro"] = "In this lesson we will draw lines and angles. We use a ruler and a protractor."
-finish_warm(L, WARM4, "Multiplication chart for box 1; a right-angle corner (paper) for box 2; a hundredths grid for box 3; column method on grid paper for box 4.")
+finish_warm(L, WARM4, "Multiplication chart for box 1; a right-angle corner (paper) for box 2; cm grid paper for box 3; column method on grid paper for box 4.")
 
 L["guide_src"] = "Guide D · WRM Y5 · Summer · Block 1 · Step 5 · Draw lines and angles accurately"
 L["guide_url"] = "https://drive.google.com/file/d/1hbHPt67_RvXL8gM8cfGsOzPh1D-Jr5a8/view"
@@ -93,7 +93,7 @@ L["guide"] = guide(
     dnm="the center of the protractor on the end of the line (the vertex) and 0 along the line. Check “bigger or smaller than 90°?” before you mark.",
     model="A protractor on a start line: the red dot is the vertex; count up from the 0 that sits on the line.",
     avoid="Freehand angles. Reflex angles and missing angle sums (later steps).",
-    strands=["multiplication (fluency)", "angles (last week)", "decimals (last month)", "addition (last term)"],
+    strands=["multiplication (fluency)", "angles (last week)", "perimeter (last month)", "addition (last term)"],
     checks=["100° is bigger than a right angle.", "Reads a protractor: 50°.", "Reads a ruler: 6 cm."],
     gate="if a student cannot measure an angle (yesterday's step), they cannot mark one. Re-model measuring with a display protractor first.",
     vocab=[("protractor", "a tool to measure and draw angles"), ("vertex", "the point where 2 lines meet"), ("scale", "the numbers around the protractor")],
@@ -108,7 +108,7 @@ L["guide"] = guide(
     stuck="Give a protractor with the inner scale circled in color; draw acute angles only first.",
     indep="Check every student's first ★ angle within 2 minutes with a protractor (within 2°). Rulers and protractors on every desk.",
     skip="Protect: draw one angle on a given line. Leave the line + angle + line build (★★★) and the turned angles until one angle is secure.",
-    exits=["65° on the line: center, 0 line and scale right; mark within 2°.", "130°: bigger than 90°, so obtuse: uses the right-angle check."],
+    exits=["75° on the line: center, 0 line and scale right; mark within 2°.", "110°: bigger than 90°, so obtuse: uses the right-angle check."],
     show="Show Omar's dot at 160° for a 20° angle. “What has Omar done? How do you know before you measure?”",
     stems="“___° is bigger / smaller than 90°.” “The center is on the vertex.” “I count from the 0 on my line.” “I mark ___°, then join.”",
     support="Ruler, protractor (inner scale colored), display protractor, sharp pencil, paper to turn.",
@@ -129,7 +129,7 @@ attach(L, {
           ["Find the 0 on the line.", "Count up that scale.", "50°."], "Frame: “The angle is 50°.”", "Point to each 10 as you count.",
           "Reading 130. Response: “Is the angle sharp or wide? Then 50 or 130?”", stuck="Gate: if measuring is not secure, re-model with the angle tool first.", tools=[PR(50)]),
         N("In this problem we read a ruler.", "The line starts at 0 and ends at 6, so it is 6 cm long.", ["Check the start: 0.", "Read the end: 6.", "6 cm."],
-          "Frame: “The line is 6 cm long.”", "Run a finger along the line on the ruler.", "Reading 7 (counts marks). Response: “Count the spaces, not the marks.”", tools=[RU]),
+          "Frame: “The line is 6 cm long.”", "Run a finger along the line on the ruler.", "Reading 7 (counts marks). Response: “Count the spaces, not the marks.”", tools=[{"k": "ruler", "unit": "cm", "length": 10, "start": 0, "end": 6}]),
     ],
     "ido": [
         N("In this problem we draw a 50° angle.", "The angle opens from the line, so we count from the 0 on the line. 50 is smaller than 90, so the arm stays low.",
@@ -180,10 +180,70 @@ attach(L, {
           "Thinks a turned angle is different. Response: “Measure it. Still 55?”", tell="“Turn the paper.”", reveals="Angle size does not depend on position.", tools=[PR(55)]),
     ],
     "exit": [
-        N("In this problem we draw 65° alone.", "65°, within 2°.", ["Line up.", "Mark 65.", "Join."], "Read the question aloud.", "Read aloud; no prompting.",
-          "Marking 115. Note it.", reveals="Places the protractor and reads the right scale."),
-        N("In this problem we use the right-angle check.", "130 > 90: obtuse.", ["Compare with 90.", "Circle."], "Read aloud.", "Read aloud.",
-          "Circling acute. Note it for tomorrow.", reveals="Uses the right-angle check."),
+        N("In this problem we draw 75° alone.", "75 is smaller than 90, so the arm is low: count from the 0 on the line to 75 (within 2°).", ["Line up.", "Mark 75.", "Join."], "Read the question aloud.", "Read aloud; no prompting.",
+          "Marking 105. Note it.", reveals="Places the protractor and reads the right scale.", tools=[PR(75)]),
+        N("In this problem we use the right-angle check.", "110 > 90: obtuse.", ["Compare with 90.", "Circle."], "Read aloud.", "Read aloud.",
+          "Circling acute. Note it for tomorrow.", reveals="Uses the right-angle check.", tools=[AN(110)]),
     ],
 })
+from lessons import _gd as _gd0
+
+
+def sup(c, v, say, tools):
+    return dict(concrete=c, visual=v, say=say, tools=tools)
+
+
+def dsup(d, side="left"):
+    kind = "acute" if d < 90 else ("a right angle" if d == 90 else "obtuse")
+    return sup(["Paper right-angle corner: is " + f"{d}° smaller or bigger than the corner?", "Put the protractor center on the red dot, 0 along the line.",
+                f"Count from the 0 on the line to {d}; dot; join with a ruler."],
+               [f"Sketch first: {d}° is {kind}, so the arm is " + ("low." if d < 90 else ("straight up." if d == 90 else "past the middle.")),
+                "Then check the drawn angle with the protractor."],
+               f"“{d}° is {'smaller' if d < 90 else ('the same as' if d == 90 else 'bigger')} than 90°. I count from the 0 on my line.”", [PR(d), AN(d)])
+
+
+SUP = {
+    "prereq": [
+        sup(["Open a book wide; hold a paper corner (90°) against it.", "100° is wider than the corner."], ["Draw a right angle; draw a wider angle beside it."], "“Wider than a square corner is bigger than 90°.”", [AN(100), AN(90)]),
+        sup(["Lay a real protractor on the picture: find the 0 on the base line.", "Count up in 10s to the arm: 50."], ["Ring the 0 on the line and the 50."], "“The 0 on the line tells us the scale.”", [PR(50)]),
+        sup(["Lay a cm ruler on a 6 cm strip; start at 0."], ["Count the spaces, not the marks: 6."], "“Start at 0 and read the end.”", [{"k": "ruler", "unit": "cm", "length": 10, "start": 0, "end": 6}]),
+    ],
+    "ido": [dsup(50), dsup(100),
+            sup(["Ruler: draw 5 cm from 0.", "Protractor on the left end: mark 70°.", "Ruler: draw 3 cm along the new arm."], ["Sketch first: a long base, a sharp angle, a short arm."], "“Ruler, protractor, ruler.”",
+                [{"k": "ruler", "unit": "cm", "length": 10, "start": 0, "end": 5}, PR(70), {"k": "ruler", "unit": "cm", "length": 10, "start": 0, "end": 3}])],
+    "wedo": [dsup(40),
+             sup(["Lay a paper right angle on Tiny's angle: it is wider, so not 30°.", "Show 30° and 150° on the angle tool: they make a straight line together."], ["Sketch 30° (sharp) beside 150° (wide)."], "“30° and 150° use the same mark on different scales.”", [PR(150), AN(30)]),
+             dsup(120),
+             sup(["Paper right-angle corner against 65°, 130° and 90° angles from the angle tool."], ["Sort: smaller than 90°, 90°, bigger than 90°."], "“Compare each angle with 90°.”", [AN(65), AN(130), AN(90)])],
+    "youdo": [dsup(60), dsup(90),
+              sup(["Show 35° on the angle tool; hold a paper corner on it."], ["Sketch 35°: a sharp angle."], "“Smaller than 90° is acute.”", [AN(35)]),
+              dsup(65), dsup(145),
+              sup(["Lay a protractor on Omar's picture: the 0 on his line is on the right; read the dot: 160.", "Show 20° on the angle tool."], ["Sketch 20°: a very low arm."], "“A 20° angle is sharp, so the dot must be low.”", [PR(160), AN(20)]),
+              sup(["Ruler: draw 6 cm from 0.", "Protractor on the right end: mark 50°.", "Ruler: 4 cm along the new arm."], ["Sketch first: base, sharp angle on the right, short arm."], "“Ruler, protractor, ruler.”",
+                  [{"k": "ruler", "unit": "cm", "length": 10, "start": 0, "end": 6}, PR(50), {"k": "ruler", "unit": "cm", "length": 10, "start": 0, "end": 4}]),
+              sup(["Cut out a 55° paper wedge; turn it 3 ways and trace it."], ["Draw 3 lines in different directions; draw 55° on each."], "“Turning does not change the angle.”", [PR(55)])],
+    "exit": [dsup(75),
+             sup(["Show 110° on the angle tool; hold a paper corner on it."], ["Sketch 110°: wider than a square corner."], "“Bigger than 90° is obtuse.”", [AN(110)])],
+}
+for sec, lst in SUP.items():
+    assert len(lst) == len(L[sec]), (sec, len(lst))
+    for p, sp in zip(L[sec], lst):
+        p["guide"] = gd(**{**p["guide"].kw, "support": sp})
+
+L["warm4_guides"] = [
+    _gd0(intro="In this box we multiply 8 × 7.", steps=["4 × 7 = 28.", "Double it: 56."], point="8 sevens is 2 lots of 4 sevens.", ell="Frame: “8 × 7 = 56.”",
+         tier2="Multiplication chart: row 8, column 7.", watch="Writing 54. Response: “Double 28.”", tools=[{"k": "multchart", "hit": [8, 7]}],
+         support=sup(["8 rows of 7 counters, split after 4 rows."], ["Draw an 8 by 7 array."], "“28 and 28 make 56.”", [{"k": "array", "rows": 8, "cols": 7, "showTotal": True}])),
+    _gd0(intro="In this box we find the obtuse angle.", steps=["Hold a paper corner on each angle.", "Which one is wider than the corner?", "Circle B."], point="An obtuse angle is bigger than a right angle (90°).",
+         ell="Frame: “B is obtuse. It is bigger than 90°.”", tier2="Paper right-angle corner.", watch="Circling C (the right angle). Response: “Is it wider than the corner?”", tools=[AN(120), AN(50), AN(90)],
+         support=sup(["Paper corner on each angle: A is smaller, C matches, B is wider."], ["Sort the 3 angles: smaller, same, bigger than 90°."], "“Wider than a square corner is obtuse.”", [AN(120)])),
+    _gd0(intro="In this box we find a perimeter.", steps=["A square has 4 equal sides.", "5 + 5 + 5 + 5 = 20.", "20 cm."], point="Perimeter is the distance all the way round: add all 4 sides.",
+         ell="Frame: “The perimeter is 20 cm.”", tier2="Draw the square on cm grid paper.", watch="Writing 25 (area) or 10. Response: “Go all the way round.”", tools=[{"k": "grid", "cols": 7, "rows": 7}],
+         support=sup(["Make the square with 4 straws of 5 cm; lay them end to end on a ruler."], ["Draw the square on cm grid paper; count round the edge."], "“4 sides of 5 cm make 20 cm.”", [{"k": "grid", "cols": 7, "rows": 7}, {"k": "ruler", "unit": "cm", "length": 20, "start": 0, "end": 20}])),
+    _gd0(intro="In this box we add 456 + 287.", steps=["Ones: 6 + 7 = 13: write 3, exchange 1 ten.", "Tens: 5 + 8 + 1 = 14: write 4, exchange 1 hundred.", "Hundreds: 4 + 2 + 1 = 7. Answer 743."],
+         point="10 ones make a ten and 10 tens make a hundred.", ell="Frame: “456 plus 287 is 743.”", tier2="Base 10 blocks.", watch="Writing 633 (lost exchanges). Response: “Where did the 10 go?”",
+         tools=[{"k": "column", "op": "+", "a": 456, "b": 287}],
+         support=sup(["Base 10: build 456 and 287, join, exchange 10 ones and 10 tens."], ["Bar model: parts 456 and 287."], "“10 of one make 1 of the next.”", [{"k": "pvchart", "digits": 743}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [456, 287], "answer": 743}])),
+]
+
 finish(L)

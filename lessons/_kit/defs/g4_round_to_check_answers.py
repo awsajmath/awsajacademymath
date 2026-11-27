@@ -23,7 +23,7 @@ WARM4 = [
     Wm(big("9 × 6 ="), "54", "9 × 6 = ___", "Multiply", "fluency", calc=True),
     Wm(f'Circle all the multiples of 3.{mc(["12", "14", "21", "25"], letters=False)}', "12 and 21",
        "Circle all the multiples of 3: 12, 14, 21, 25.", "Multiples", "last week"),
-    Wm(big("4,616 + 2,375 ="), "6,991", "4,616 + 2,375 = ___", "Add", "last month", calc=True),
+    Wm(big("538 + 274 ="), "812", "538 + 274 = ___", "Add", "earlier grade", calc=True),
     Wm(f'What time is 15 minutes after 3:50?{big("{B}")}', "4:05", "What time is 15 minutes after 3:50?", "Time", "last term"),
 ]
 
@@ -54,7 +54,7 @@ L = dict(
              svg=two_lines((4000, 5000, 4616), (7000, 8000, 7475)),
              work=frs("4,616 → {B}", "7,475 → {B}", "{B} + {B} = {B}"), a="4,616 → 5,000. 7,475 → 7,000. 5,000 + 7,000 = 12,000.",
              notes="DO: Point to each arrow. SAY: “4,616 is between 4,000 and 5,000. It is past halfway, so 5,000.” “7,475 is before halfway, so 7,000.” Write 5,000 + 7,000 = 12,000. “The estimate is 12,000.”"),
-        dict(prompt="The actual answer is 12,091. Is it reasonable?",
+        dict(prompt="The actual answer is 12,091. Is it reasonable? Circle Yes or No.",
              svg=rl(12000, 13000, 12091, w=300, fs=30),
              work=yes_no() + fr("12,091 is close to {B}."), a="Yes. 12,091 is close to 12,000.",
              notes="ASK: “Is 12,091 close to our estimate of 12,000?” Point to the arrow: very close. SAY: “The actual answer is close to my estimate, so it is reasonable.”"),
@@ -63,13 +63,13 @@ L = dict(
              notes="SAY: “4,616 to the nearest 100 is 4,600. 7,475 is 7,500.” 4,600 + 7,500 = 12,100. ASK: “Which is closer to 12,091?” 12,100. “Rounding to 100 is closer. Rounding to 1,000 is easier.”"),
     ],
     wedo=[
-        dict(prompt="1. Estimate 2,937 + 1,870. Round to the nearest 1,000. 2. Find the actual answer. 3. Is it close?",
+        dict(prompt="1. Estimate 2,937 + 1,870. Round to the nearest 1,000. 2. Find the actual answer. 3. Check that it is close.",
              work=True, a="3,000 + 2,000 = 5,000. 2,937 + 1,870 = 4,807. 4,807 is close to 5,000: reasonable.",
              notes="Partner A rounds and estimates: 3,000 + 2,000 = 5,000. Partner B adds in columns: 4,807. Together: “4,807 is close to 5,000, so it is reasonable.”"),
-        dict(prompt="Mo says 31,207 + 6,529 = 96,497. Estimate. Is Mo correct?",
+        dict(prompt="Mo says 31,207 + 6,529 = 96,497. Estimate. Circle Yes or No.",
              work=fr("30,000 + 7,000 = {B}") + yes_no(), a="30,000 + 7,000 = 37,000. No: 96,497 is far too big. (Actual 37,736.)",
              notes="ASK: “Round 31,207 to the nearest 10,000? 6,529 to the nearest 1,000?” 30,000 + 7,000 = 37,000. “Is 96,497 close to 37,000? No. Mo made a mistake.”"),
-        dict(prompt="7,000 − 5,000 = 2,000. So 2,000 is a good estimate for 7,151 − 5,957. Is it true or false?",
+        dict(prompt="7,000 − 5,000 = 2,000. So 2,000 is a good estimate for 7,151 − 5,957. Circle True or False.",
              work=TF + fr("7,000 − {B} = {B}"), a="False. 5,957 rounds to 6,000. 7,000 − 6,000 = 1,000. (Actual 1,194.)",
              notes="ASK: “Round 5,957 to the nearest 1,000.” 6,000, not 5,000. “7,000 − 6,000 = 1,000. So 2,000 is not a good estimate: false.”"),
         dict(prompt="Estimate each shop's total. Round to the nearest 1,000. Which shop made the most money?",
@@ -84,30 +84,30 @@ L = dict(
              work=frs("3,912 → {B}", "2,104 → {B}", "Estimate: {B}"), a="4,000 + 2,000 = 6,000"),
         dict(stars=1, prompt="Estimate 8,207 − 2,950. Round to the nearest 1,000.",
              work=frs("8,207 → {B}", "2,950 → {B}", "Estimate: {B}"), a="8,000 − 3,000 = 5,000"),
-        dict(stars=1, prompt="Which is the best estimate for 6,789 + 2,870? Circle.",
-             work=mc(["8,000", "9,000", "10,000", "11,000"]), a="c) 10,000 (7,000 + 3,000)"),
-        dict(stars=2, prompt="Is it true or false? Round to the nearest 1,000.",
+        dict(stars=1, prompt="Circle the best estimate for 6,489 + 3,320.",
+             work=mc(["8,000", "9,000", "10,000", "11,000"]), a="b) 9,000 (6,000 + 3,000)"),
+        dict(stars=2, prompt="Circle True or False. Round to the nearest 1,000.",
              work=tf_line("4,821 + 3,109 is about 8,000"), a="True. 5,000 + 3,000 = 8,000. (Actual 7,930.)"),
-        dict(stars=2, prompt="Annie says 6,821 + 1,245 = 18,066. Estimate. Is Annie correct?",
+        dict(stars=2, prompt="Annie says 6,821 + 1,245 = 18,066. Estimate. Circle Yes or No.",
              work=fr("7,000 + 1,000 = {B}") + yes_no(), a="7,000 + 1,000 = 8,000. No: 18,066 is much too big. (Actual 8,066.)"),
         dict(stars=2, prompt="1. Find 2,348 + 3,519. 2. Estimate to check. Round to the nearest 1,000.",
              work=True, a="2,348 + 3,519 = 5,867. Estimate 2,000 + 4,000 = 6,000. Close: reasonable."),
         dict(stars=3, prompt="Class A has about 30 children. Class B has about 40. Both are rounded to the nearest 10. "
-                             "A bus has 75 seats. Can all the children fit for sure? Explain.",
+                             "A bus has 75 seats. Can all the children fit for sure? Circle Yes or No. Explain.",
              work=yes_no() + because("I know because", 2), a="No. Class A could have 34 and class B 44: 34 + 44 = 78, more than 75."),
-        dict(stars=3, prompt="2,348 + 4,336 = 6,684. Dexter estimates 2,000 + 4,000. Whitney estimates 2,300 + 4,300. Whose estimate is closer?",
+        dict(stars=3, prompt="2,348 + 4,336 = 6,684. Dexter estimates 2,000 + 4,000. Whitney estimates 2,300 + 4,300. Circle whose estimate is closer.",
              work=fr("Dexter: {B}") + fr("Whitney: {B}") + f'<p class="frame">{pick("Dexter", "Whitney")}</p>',
              a="Dexter 6,000. Whitney 6,600. Whitney is closer: rounding to the nearest 100 is more accurate."),
     ],
     exit=[
         dict(wide=True, prompt="Estimate 6,789 + 2,870. Round to the nearest 1,000. The actual answer is 9,659. Is it reasonable?",
              work=fr("{B} + {B} = {B}") + yes_no(), a="7,000 + 3,000 = 10,000. Yes: 9,659 is close to 10,000."),
-        dict(wide=True, prompt="Mo says 5,312 + 3,875 = 4,187. Estimate. Is Mo correct?",
+        dict(wide=True, prompt="Mo says 5,312 + 3,875 = 4,187. Estimate. Circle Yes or No.",
              work=fr("{B} + {B} = {B}") + yes_no(), a="5,000 + 4,000 = 9,000. No. (Actual 9,187.)"),
     ],
 )
 L["student_intro"] = "In this lesson we will round numbers to estimate. Then we check if the real answer is close."
-finish_warm(L, WARM4, "Multiplication chart for boxes 1 and 2; grid paper for box 3; clock for box 4.")
+finish_warm(L, WARM4, "Multiplication chart for boxes 1 and 2; base 10 for box 3; clock for box 4.")
 
 # ---------- Guide D (Y5 Aut B2 Step 4), keyed to problem types ----------
 L["guide_src"] = "Guide D · WRM Y5 · Autumn · Block 2 · Step 4 · Round to check answers"
@@ -117,7 +117,7 @@ L["guide"] = guide(
     dnm="the estimate is not the answer. Round first, estimate, then check the real answer is close (reasonable).",
     model="A number line from one multiple to the next with the number marked: which multiple is nearer?",
     avoid="Writing = for a rounded total (say “about”). The words “significant figures”. Rounding to a random place.",
-    strands=["multiply (fluency)", "multiples (last week)", "add (last month)", "time (last term)"],
+    strands=["multiply (fluency)", "multiples (last week)", "add (earlier grade)", "time (last term)"],
     checks=["Round 3,845 to the nearest 1,000: 4,000.", "Round 3,845 to the nearest 100: 3,800.", "5,000 + 7,000 = 12,000 in your head."],
     gate="if a student cannot place a number between two multiples and pick the nearer one, stop. Reteach rounding on a number line (TA pre-teach: 440,000 between 400,000 and 500,000).",
     vocab=[("round", "go to the nearest 10, 100 or 1,000"), ("estimate", "a close answer, not exact"), ("reasonable", "close to the estimate, so it makes sense")],
@@ -144,7 +144,7 @@ L["learn_guide"] = gd(intro="In this part we learn 3 words: round, estimate, rea
                       student="“4,616 rounded to the nearest 1,000 is 5,000. The estimate is 12,000.” Choral, partner, alone.",
                       tier2="Number line on the desk for every rounding. Round to 1,000 before 100.")
 
-attach(L, {
+NOTES = {
     "prereq": [
         N("In this problem we round 3,845 to the nearest 1,000.", "3,845 is between 3,000 and 4,000. It is past halfway (3,500), so it is nearer 4,000.",
           ["Find the two thousands: 3,000 and 4,000.", "Halfway is 3,500.", "3,845 is past halfway.", "Write 4,000."],
@@ -158,7 +158,7 @@ attach(L, {
         N("In this problem we add thousands in our head.", "5 thousands + 7 thousands = 12 thousands.",
           ["5 + 7 = 12.", "12 thousands = 12,000."],
           "Frame: “5 thousand and 7 thousand is ___ thousand.”", "Place value counters: 5 and 7 thousands.",
-          "Writing 1,200. Response: “How many thousands? Write 12 thousands.”", tools=[{"k": "pvchart", "n": 12000}]),
+          "Writing 1,200. Response: “How many thousands? Write 12 thousands.”", tools=[{"k": "pvchart", "cols": ["TTh", "Th", "H", "T", "O"], "digits": "12,000"}]),
     ],
     "ido": [
         N("In this problem we estimate 4,616 + 7,475.", "Rounded numbers are easy to add in our head, so the estimate comes fast.",
@@ -203,11 +203,11 @@ attach(L, {
           "1. 8,207 → 8,000. 2. 2,950 → 3,000. 3. 8,000 − 3,000 = 5,000.",
           "Frame: “The estimate is ___.”", "Number lines for each number.",
           "Rounding 2,950 to 2,000. Response: “2,950 is past 2,500.”", tell="“Round both numbers first.”", tools=[NL(2000, 3000, 100)]),
-        N("In this problem we choose the best estimate.", "★ 6,789 → 7,000 and 2,870 → 3,000, so about 10,000.",
-          "1. Round 6,789: 7,000. 2. Round 2,870: 3,000. 3. 7,000 + 3,000 = 10,000. 4. Circle c).",
+        N("In this problem we choose the best estimate.", "★ 6,489 → 6,000 and 3,320 → 3,000, so about 9,000.",
+          "1. Round 6,489: 6,000. 2. Round 3,320: 3,000. 3. 6,000 + 3,000 = 9,000. 4. Circle b).",
           "Read each choice aloud.", "Number lines; forced choice between 9,000 and 10,000.",
-          "Circling 8,000 (6,000 + 2,000). Response: “Round to the nearer thousand.”", tell="“Estimate first. Then find it in the list.”",
-          tools=[NL(6000, 7000, 100), NL(2000, 3000, 100)]),
+          "Circling 10,000 (6,489 → 7,000). Response: “Is 6,489 past halfway, 6,500?”", tell="“Estimate first. Then find it in the list.”",
+          tools=[NL(6000, 7000, 100), NL(3000, 4000, 100)]),
         N("In this problem we check if an estimate is true.", "★★ 4,821 → 5,000 and 3,109 → 3,000: 8,000, so it is true.",
           "1. Round 4,821: 5,000. 2. Round 3,109: 3,000. 3. 5,000 + 3,000 = 8,000. 4. Circle True.",
           "Teach “about” = close to.", "Number lines for each number.",
@@ -236,12 +236,117 @@ attach(L, {
     "exit": [
         N("In this problem we estimate and check 9,659.", "7,000 + 3,000 = 10,000; 9,659 is close.",
           ["Round 6,789: 7,000.", "Round 2,870: 3,000.", "7,000 + 3,000 = 10,000.", "9,659 is close: Yes."],
-          "Read it aloud once.", "Allow a number line.", "Writing 9,000 (rounds both down). Note it for tomorrow's warm-up.",
+          "Read it aloud once.", "Allow a number line.", "Writing 9,000 (rounds both down). Note it for tomorrow's warm-up.", tools=[NL(6000, 7000, 100), NL(2000, 3000, 100)],
           reveals="Rounds, estimates and compares."),
         N("In this problem we check Mo's answer.", "5,000 + 4,000 = 9,000, so 4,187 is wrong.",
           ["Round 5,312: 5,000.", "Round 3,875: 4,000.", "5,000 + 4,000 = 9,000.", "4,187 is not close: No."],
-          "Read it aloud once.", "Allow a number line.", "Saying yes. Note who does not compare.",
+          "Read it aloud once.", "Allow a number line.", "Saying yes. Note who does not compare.", tools=[NL(5000, 6000, 100), NL(3000, 4000, 100)],
           reveals="Uses an estimate to catch a mistake."),
     ],
-})
+}
+
+# ---- 26 Nov (QA qw7): Visual / concrete support card on every problem; warm-up wording and tools (pre-loaded)
+def S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def NM(a, b, step, *marks):
+    """a number line from a to b with the problem's numbers (and halfway) marked."""
+    return {"k": "numberline", "from": a, "to": b, "step": step, "labels": "ends", "marks": list(marks)}
+
+
+PV5 = lambda n: {"k": "pvchart", "cols": ["TTh", "Th", "H", "T", "O"], "digits": n}
+SUP = {
+    "prereq": [
+        S(["Make a paper strip 3,000 to 4,000; fold it in half: 3,500.", "Put a counter at 3,845: past the fold.", "Slide it to the nearer end: 4,000."],
+          ["Number line 3,000 to 4,000. Mark 3,500 and 3,845."], "“Past halfway: round up to 4,000.”", [NM(3000, 4000, 100, 3500, 3845)]),
+        S(["Make a paper strip 3,800 to 3,900; fold it: 3,850.", "Put a counter at 3,845: before the fold.", "Slide it to the nearer end: 3,800."],
+          ["Number line 3,800 to 3,900. Mark 3,850 and 3,845."], "“Before halfway: round down to 3,800.”", [NM(3800, 3900, 10, 3850, 3845)]),
+        S(["Put 5 thousand counters and 7 thousand counters together.", "Count: 12 thousands. Exchange 10 for 1 ten thousand: 12,000."],
+          ["Chart: 1 | 2 | 0 | 0 | 0."], "“5 + 7 = 12, so 5 thousand + 7 thousand = 12 thousand.”", [PV5("12,000")]),
+    ],
+    "ido": [
+        S(["Put a counter at 4,616 on a 4,000 to 5,000 strip, and at 7,475 on a 7,000 to 8,000 strip.", "Slide each to the nearer end: 5,000 and 7,000.", "Add the ends: 12,000."],
+          ["Two number lines with halfway marked.", "Write the rounded numbers, then add."], "“Round each number. Then add the easy numbers.”",
+          [NM(4000, 5000, 100, 4500, 4616), NM(7000, 8000, 100, 7500, 7475)]),
+        S(["Mark 12,000 (estimate) and 12,091 (actual) on one strip.", "They are very close together."], ["Number line 12,000 to 13,000: the 2 marks almost touch."],
+          "“Close to the estimate: reasonable.”", [NM(12000, 13000, 100, 12000, 12091)]),
+        S(["Round each number on 100s strips: 4,600 and 7,500.", "Add: 12,100.", "Mark 12,000, 12,091 and 12,100 on one strip."],
+          ["Number line 12,000 to 12,200. 12,091 is next to 12,100."], "“Rounding to 100 changes the numbers less, so it is closer.”",
+          [NM(12000, 12200, 10, 12000, 12091, 12100)]),
+    ],
+    "wedo": [
+        S(["Round on strips: 3,000 and 2,000. Estimate 5,000.", "Build 2,937 + 1,870 with base 10 and exchange: 4,807.", "Mark 4,807 and 5,000: close."],
+          ["Column method on grid paper.", "Number line 4,000 to 6,000 with 4,807 and 5,000."], "“Estimate first. Then check the real answer is close.”",
+          [COL("+", 2937, 1870), NM(4000, 6000, 100, 4807, 5000)]),
+        S(["Round: 30,000 and 7,000. Estimate 37,000.", "Mark 37,000 and 96,497 on a 0 to 100,000 strip: far apart."],
+          ["Number line 0 to 100,000 in 10,000s. Mark both."], "“96,497 is far from 37,000. Mo made a mistake.”",
+          [NM(0, 100000, 10000, 37000, 96497), COL("+", 31207, 6529)]),
+        S(["Put a counter at 5,957 on a 5,000 to 6,000 strip: almost at 6,000.", "7,000 − 6,000 = 1,000, not 2,000."],
+          ["Number line 5,000 to 6,000. Mark 5,500 and 5,957."], "“5,957 rounds to 6,000.”", [NM(5000, 6000, 100, 5500, 5957)]),
+        S(["Use thousand counters for each rounded amount: A 4 and 12, B 6 and 9, C 2 and 15.", "Count each shop's thousands: 16, 15, 17."],
+          ["Bar graph of the 3 estimates: 16,000, 15,000, 17,000."], "“Round each amount, then add each shop.”",
+          [{"k": "barchart", "cats": ["Shop A", "Shop B", "Shop C"], "vals": [16000, 15000, 17000], "step": 2000, "title": "Estimated totals (QR)"},
+           NM(11000, 12000, 100, 11500, 11613)]),
+    ],
+    "youdo": [
+        S(["Put counters at 3,912 and 2,104 on thousands strips.", "Slide each to the nearer end: 4,000 and 2,000. Add: 6,000."], ["Two number lines with halfway marked."],
+          "“Round, then add.”", [NM(3000, 4000, 100, 3500, 3912), NM(2000, 3000, 100, 2500, 2104)]),
+        S(["Put counters at 8,207 and 2,950 on thousands strips.", "Nearer ends: 8,000 and 3,000. Subtract: 5,000."], ["Two number lines with halfway marked."],
+          "“Round, then subtract.”", [NM(8000, 9000, 100, 8500, 8207), NM(2000, 3000, 100, 2500, 2950)]),
+        S(["Put counters at 6,489 and 3,320 on thousands strips.", "Nearer ends: 6,000 and 3,000. Add: 9,000."], ["Two number lines with halfway marked."],
+          "“6,489 is just before halfway: 6,000.”", [NM(6000, 7000, 100, 6500, 6489), NM(3000, 4000, 100, 3500, 3320)]),
+        S(["Round on strips: 5,000 and 3,000.", "5,000 + 3,000 = 8,000: about 8,000 is true."], ["Two number lines with halfway marked."],
+          "“About means close, not exact.”", [NM(4000, 5000, 100, 4500, 4821), NM(3000, 4000, 100, 3500, 3109)]),
+        S(["Round on strips: 7,000 and 1,000. Estimate 8,000.", "Mark 8,000 and 18,066 on a 0 to 20,000 strip: far apart."], ["Number line 0 to 20,000 in 1,000s."],
+          "“18,066 is not close to 8,000.”", [NM(0, 20000, 1000, 8000, 18066), COL("+", 6821, 1245)]),
+        S(["Build 2,348 + 3,519 with base 10: 5,867.", "Round: 2,000 + 4,000 = 6,000.", "Mark both: close."], ["Column method on grid paper. Number line 5,000 to 7,000."],
+          "“The estimate checks the column answer.”", [COL("+", 2348, 3519), NM(5000, 7000, 100, 5867, 6000)]),
+        S(["Make 34 cubes and 44 cubes: both still round to 30 and 40.", "Join them: 78 cubes. More than 75 seats."],
+          ["Number lines 25 to 35 and 35 to 45: the biggest numbers are 34 and 44."], "“Rounded numbers hide the real numbers. Check the biggest.”",
+          [{"k": "numberline", "from": 25, "to": 45, "step": 1, "labels": [25, 30, 35, 40, 45], "marks": [34, 44]},
+           {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [34, 44], "unit": "children", "answer": 78}]),
+        S(["Mark 6,000, 6,600 and 6,684 on a 6,000 to 7,000 strip.", "6,600 is much nearer 6,684."], ["Number line 6,000 to 7,000 with the 3 marks."],
+          "“Rounding to 100 is closer.”", [NM(6000, 7000, 100, 6000, 6600, 6684)]),
+    ],
+    "exit": [
+        S(["Round on strips: 7,000 and 3,000. Estimate 10,000.", "Mark 9,659 and 10,000: close."], ["Number line 9,000 to 11,000 with both marked."],
+          "“Close to the estimate: reasonable.”", [NM(6000, 7000, 100, 6500, 6789), NM(9000, 11000, 100, 9659, 10000)]),
+        S(["Round on strips: 5,000 and 4,000. Estimate 9,000.", "Mark 4,187 and 9,000: far apart."], ["Number line 0 to 10,000 in 1,000s."],
+          "“4,187 is far from 9,000. Mo is wrong.”", [NM(3000, 4000, 100, 3500, 3875), NM(0, 10000, 1000, 4187, 9000)]),
+    ],
+}
+for _sec, _l in SUP.items():
+    for _d, _s in zip(NOTES[_sec], _l): _d["support"] = _s
+attach(L, NOTES)
 done(L)
+
+L["warm4_guides"] = [
+    gd(intro="In this box we multiply 9 × 6.", steps=["Find column 9 on the chart.", "Go down to row 6.", "Write 54."],
+       point="9 × 6 is 9 groups of 6. 10 groups of 6 are 60; take away 6: 54.", ell="Frame: “9 times 6 is 54.”",
+       tier2="Use 10 × 6 = 60, then take away 6.", watch="Writing 56 or 45. Response: “Count 9 groups of 6.”",
+       tools=[{"k": "multchart", "col": 9, "hit": [6, 9]}, {"k": "array", "rows": 9, "cols": 6, "showTotal": True}],
+       support=S(["Make 10 rows of 6 counters: 60.", "Take 1 row away: 54."], ["Draw a 9 by 6 array. Split after 5 rows: 30 + 24."],
+                 "“9 sixes is 10 sixes take away 6.”", [{"k": "array", "rows": 9, "cols": 6, "split": 5, "showTotal": True}])),
+    gd(intro="In this box we find the multiples of 3.", steps=["Count in 3s: 3, 6, 9, 12, 15, 18, 21, 24.", "12 and 21 are in the count.", "Circle 12 and 21."],
+       point="A multiple of 3 is in the 3 times table: it makes equal groups of 3 with none left.", ell="Frame: “12 is a multiple of 3 because 4 × 3 = 12.”",
+       tier2="Shade the 3s on a 100 square.", watch="Circling 14 or 25. Response: “Count in 3s. Do you say 14?”",
+       tools=[{"k": "hundred", "multiples": 3, "window": [1, 30]}],
+       support=S(["Make 12 counters into groups of 3: none left.", "Try 14: 2 left over."], ["Shade the 3s on a 100 square up to 30."],
+                 "“Groups of 3 with none left: a multiple of 3.”", [{"k": "hundred", "multiples": 3, "window": [1, 30]}, {"k": "equalgroups", "groups": 4, "each": 3, "total": 12}])),
+    gd(intro="In this box we add 538 + 274.", steps=["Ones: 8 + 4 = 12. Exchange 10 ones for 1 ten.", "Tens: 3 + 7 + 1 = 11. Exchange 10 tens for 1 hundred.", "Hundreds: 5 + 2 + 1 = 8. Write 812."],
+       point="When a place has 10 or more, we exchange 10 of them for 1 in the next place.", ell="Frame: “538 + 274 = 812.”",
+       tier2="Build both numbers with base 10 and exchange.", watch="Writing 7,112 (no exchange). Response: “One digit in each place.”",
+       tools=[COL("+", 538, 274)],
+       support=S(["Build 538 and 274 with base 10.", "Ones: 12. Exchange 10 ones for 1 ten.", "Tens: 11. Exchange 10 tens for 1 hundred. Count: 812."],
+                 ["Column method: ones under ones. Write the exchanged 1s small under the line."], "“10 in a place: exchange.”", [COL("+", 538, 274)])),
+    gd(intro="In this box we find the time 15 minutes after 3:50.", steps=["3:50 + 10 minutes is 4:00.", "5 more minutes: 4:05.", "Write 4:05."],
+       point="Jump to the next o'clock first: 10 minutes. Then the 5 minutes left: 4:05.", ell="Frame: “15 minutes after 3:50 is 4:05.”",
+       tier2="Move the minute hand on a clock in 5s.", watch="Writing 3:65. Response: “60 minutes make 1 hour.”",
+       tools=[{"k": "clock", "time": "3:50", "to": "4:05"}],
+       support=S(["Set a clock to 3:50.", "Turn the minute hand 10 minutes: 4:00. Then 5 more: 4:05."], ["Time line 3:50, 4:00, 4:05. Jumps: 10 and 5."],
+                 "“Jump to the o'clock, then on.”", [{"k": "clock", "time": "3:50", "to": "4:05"}])),
+]
+for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g

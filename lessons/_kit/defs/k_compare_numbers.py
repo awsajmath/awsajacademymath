@@ -216,3 +216,113 @@ attach(L, {
           "Circling 8 or 9. Note it for tomorrow.", reveals="Circles 7 and 2."),
     ],
 })
+
+# ---- 26 Nov (qw7 b08): Visual / concrete support card on every problem, warm-up teacher wording and tools
+
+
+def S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def add_support(L, cards):
+    for sec, lst in cards.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, s in zip(L[sec], lst):
+            p["guide"] = gd(**{**p["guide"].kw, "support": s})
+
+
+CMP = lambda a, b: {"k": "compare", "a": a, "b": b}
+NT10 = lambda **k: {"k": "numbertrack", "from": 0, "to": 10, **k}
+
+
+def TW(a, b, word):
+    return S([f"Build a tower of {a} cubes and a tower of {b} cubes.", "Stand them side by side on the table.", f"Say: “{a} is {word} {b}.”"],
+             [f"Draw 2 towers: {a} squares and {b} squares.", "Draw lines to match the cubes. Look for cubes left over."],
+             f"“{a} is {word} {b}. The open side of the sign faces the greater number.”" if a != b else f"“{a} is equal to {b}: no cubes left over.”",
+             [CMP(a, b), NT10()])
+
+
+L["prereq"][2]["guide"] = gd(**{**L["prereq"][2]["guide"].kw, "tools": [CMP(3, 7)]})
+L["exit"][0]["guide"] = gd(**{**L["exit"][0]["guide"].kw, "tools": [CMP(3, 8), CMP(7, 7)]})
+L["exit"][1]["guide"] = gd(**{**L["exit"][1]["guide"].kw, "tools": [NT10(marker=8)]})
+add_support(L, {
+    "prereq": [
+        S(["Build a tower of 6 cubes.", "Take each cube off as you count: 1 to 6."], ["Draw 6 squares in a tower.", "Number them from the bottom: 1 to 6."],
+          "“The last number we say tells how many: 6.”", [{"k": "counters", "n": 6}]),
+        S(["Build towers of 3 and 7 cubes.", "Stand them side by side.", "Match the cubes. The 7 tower has 4 left over."], ["Draw 3 squares and 7 squares side by side.", "Ring the taller tower."],
+          "“7 is more cubes than 3, so the 7 tower has more.”", [CMP(3, 7)]),
+        S(["Hold up the 3 sign cards: &lt;, &gt;, =.", "Put 3 cubes and 7 cubes either side of &lt;.", "Read it: “3 is less than 7.”"],
+          ["Draw a small tower, then a tall tower.", "Draw &lt; between them: the open side faces the tall tower."],
+          "“&lt; means less than. The small, closed side is next to the smaller number.”", [CMP(3, 7)]),
+    ],
+    "ido": [
+        TW(4, 7, "less than"),
+        S(["Match the word cards five and two to number cards 5 and 2.", "Build towers of 5 and 2 cubes.", "Say: “5 is greater than 2.”"],
+          ["Write 5 under five and 2 under two.", "Draw 5 dots and 2 dots. Match them: 3 left over."], "“five is 5. 5 is greater than 2, so the open side faces 5.”",
+          [CMP(5, 2), {"k": "numcards", "from": 0, "to": 10}]),
+        TW(3, 3, "equal to"),
+    ],
+    "wedo": [
+        S(["Put 8 counters on one ten frame and 6 on another.", "Compare the empty boxes: 2 and 4."], ["Draw 2 ten frames with 8 and 6 dots.", "Match the dots row by row. 2 are left over."],
+          "“8 has 2 more than 6, so 8 is greater than 6.”", [{"k": "tenframe", "count": 8, "frames": 2, "count2": 6}, CMP(8, 6)]),
+        S(["Build each card with 2 cube towers.", "Check the sign against the towers.", "3 and 6: the 6 tower is taller, so 3 &gt; 6 is false."],
+          ["Draw dots for 3 and 6.", "Match them. 3 left over on the 6 side."], "“A card is true only when the sign matches the towers. 3 is less than 6.”",
+          [CMP(8, 4), CMP(3, 6), CMP(7, 10)]),
+        S(["Put a counter on each car.", "Pair a top car with a bottom car.", "2 bottom cars have no partner: 5 is more."], ["Draw 3 dots and 5 dots in 2 rows.", "Draw lines to pair them. Ring the 2 left over."],
+          "“3 is less than 5, so we write 3 &lt; 5.”", [CMP(3, 5), NT10(marker=3)]),
+        S(["Build a tower of 4.", "Build a shorter tower: 3, 2, 1 or none.", "Say: “4 is greater than ___.”"], ["Draw a track 0 to 10. Ring 4.", "Color a number before 4."],
+          "“Every number before 4 is less than 4. There is more than 1 answer.”", [NT10(marker=4), {"k": "counters", "n": 4}]),
+    ],
+    "youdo": [
+        TW(4, 5, "less than"),
+        TW(5, 9, "less than"),
+        S(["Put 7 counters on each of 2 ten frames.", "Match them row by row: none left over."], ["Draw 2 frames with 7 dots each.", "Pair the dots. None left over."],
+          "“Same number, no counters left over: 7 = 7.”", [{"k": "tenframe", "count": 7, "frames": 2, "count2": 7}, CMP(7, 7)]),
+        S(["Put 6 counters on a ten frame. Leave the other frame empty.", "Show an empty hand for 0."], ["Draw 6 dots and an empty frame.", "Write 0 under the empty frame."],
+          "“0 is none. 6 is more than none, so 6 &gt; 0.”", [{"k": "tenframe", "count": 6, "frames": 2, "count2": 0}, CMP(6, 0)]),
+        S(["Put a counter on 1 and on 2 on a track.", "Then on 9 and on 4. The one further along is greater."], ["Draw a track 0 to 10.", "Ring each pair. Point to the one further along."],
+          "“Further along the track is greater: 1 &lt; 2 and 9 &gt; 4.”", [CMP(1, 2), CMP(9, 4), NT10()]),
+        S(["Match the word card seven to the number card 7.", "Build 2 towers of 7."], ["Write 7 under seven.", "Draw 2 towers of 7: same height."], "“seven is 7, so 7 is equal to seven.”",
+          [CMP(7, 7), {"k": "numcards", "from": 0, "to": 10}]),
+        S(["Build a tower of 5.", "Build every shorter tower: 4, 3, 2, 1 and none."], ["Draw a track 0 to 10. Ring 5.", "Color every number before 5."],
+          "“5 is greater than every number before it: 0, 1, 2, 3 and 4.”", [NT10(marker=5)]),
+        S(["Build a tower of 2. Make a shorter one: 1 or none.", "Build a tower of 9. Make one the same: 9."], ["Draw a track. Ring 2. Color 0 and 1.", "Draw 2 towers of 9."],
+          "“Less than 2 is 0 or 1. Equal to 9 is 9.”", [NT10(marker=2), CMP(9, 9)]),
+    ],
+    "exit": [
+        S(["Build towers of 3 and 8, then 7 and 7.", "Compare each pair side by side."], ["Draw dots for each pair.", "Match them. Look for dots left over."],
+          "“3 is less than 8. 7 is equal to 7.”", [CMP(3, 8), CMP(7, 7)]),
+        S(["Build a tower of 8.", "Build towers of 9, 7, 8 and 2. Keep the shorter ones."], ["Draw a track 0 to 10. Ring 8.", "Color the numbers before 8."],
+          "“8 is greater than 7 and 2. It is not greater than 8 or 9.”", [NT10(marker=8)]),
+    ],
+})
+
+L["warm4_guides"] = [
+    gd(intro="In this box we count 7 balls.", steps=["Touch each ball once.", "Say one number for each ball.", "Write the last number: 7."],
+       point="The last number we say tells how many: 7.", ell="Frame: “There are 7 balls.”",
+       tier2="Move a counter onto each ball as you count.", watch="Counting a ball twice. Response: “Touch each ball once.”",
+       tools=[{"k": "objects", "kind": "ball", "n": 7}],
+       support=S(["Put 7 balls or counters in a line.", "Move each one as you count: 1 to 7."], ["Draw 7 dots on a ten frame.", "Tick each dot as you count."],
+                 "“The last number tells how many: 7.”", [{"k": "tenframe", "count": 7}])),
+    gd(intro="In this box we find the circle.", steps=["Look at each shape.", "Find the round shape with no corners.", "Circle it."],
+       point="A circle is round. It has no straight sides and no corners.", ell="Frame: “This is a circle. It is round.”",
+       tier2="Trace each shape with a finger. Feel for corners.", watch="Circling the square. Response: “Does it have corners?”",
+       tools=[{"k": "shapes2d", "shapes": ["square", "circle", "triangle"], "hideNames": True}],
+       support=S(["Hold a square, a circle and a triangle block.", "Roll each one. Only the circle rolls all the way."], ["Draw a circle.", "Run a finger round it: no corners."],
+                 "“A circle is round with no corners.”", [{"k": "shapes2d", "shapes": ["square", "circle", "triangle"], "show": ["vertices"]}])),
+    gd(intro="In this box 1 more frog comes.", steps=["Count the frogs: 4.", "Add 1 more.", "Say the next number: 5. Write 5."],
+       point="1 more is the next number when we count.", ell="Frame: “4 and 1 more is 5.”",
+       tier2="Use 4 counters. Add 1 and count again.", watch="Writing 4. Response: “1 more came. Count again.”",
+       tools=[{"k": "dotcards", "n": 5, "layout": "line", "parts": [4, 1]}],
+       support=S(["Put 4 counters for the frogs.", "Add 1 more counter. Count: 5."], ["Draw 4 dots. Draw 1 more dot.", "Count all: 5."],
+                 "“1 more than 4 is 5.”", [{"k": "tenframe", "count": 5}, {"k": "numbertrack", "from": 0, "to": 5, "marker": 4, "hide": [5]}])),
+    gd(intro="In this box we read a number line.", steps=["Find 10 at the start.", "Count the ticks: 11, 12, 13.", "Write 13."],
+       point="Each tick is 1 more. We count on from 10 to the arrow.", ell="Frame: “The arrow is on 13.”",
+       tier2="Put a finger on 10 and hop along the ticks.", watch="Writing 12 or 31. Response: “Count each tick once: 11, 12, 13.”",
+       tools=[{"k": "numberline", "from": 10, "to": 20, "labels": "ends", "marks": [{"at": 13, "show": "?"}], "answer": 13}],
+       support=S(["Make a floor line 10 to 20 with tape.", "Stand on 10. Hop and count: 11, 12, 13."], ["Draw a line 10 to 20 with ticks.", "Hop from 10 to the arrow, counting each tick."],
+                 "“3 hops after 10 is 13.”", [{"k": "numberline", "from": 10, "to": 20, "labels": "ends", "marks": [{"at": 13, "show": "?"}], "answer": 13},
+                                               {"k": "tenframe", "count": 13, "frames": 2}])),
+]

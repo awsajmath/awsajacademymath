@@ -42,7 +42,10 @@
   const Z = { wanted: false, box: null, busy: false };     // zoom: wanted (a tool opened or 🔍), box = the zoomed element
 
   const panels = () => [...document.querySelectorAll('body > .panel')].filter(p => p.isConnected);
-  const guideW = () => body.classList.contains('guideopen') ? Math.min(330, window.innerWidth * 0.28) + 10 : 0;
+  // the one teacher guide (player.js): at the side it takes width, at the top or bottom it takes height
+  const gbox = () => (window.AwsajPlayer && window.AwsajPlayer.guideBox) ? window.AwsajPlayer.guideBox() : { w: body.classList.contains('guideopen') ? Math.min(330, window.innerWidth * 0.28) + 10 : 0, top: 0, bottom: 0 };
+  const guideW = () => gbox().w;
+  const navTop = () => (window.AwsajNav && window.AwsajNav.top && !body.classList.contains('dock-zoom')) ? window.AwsajNav.top : 0;
   const px = v => parseFloat(body.style.getPropertyValue(v)) || 0;
 
   /* ---------- the column: width, and each panel's scale and place ---------- */
@@ -51,7 +54,8 @@
     if (!docked() || !list.length) return { W: 0, items: [] };
     const vw = window.innerWidth, vh = window.innerHeight;
     const maxW = Math.max(MIN_W, Math.min(MAX_W, vw * MAX_FRAC));
-    const availH = Math.max(120, vh - BAR - 2 * GAP);
+    const G = gbox(), y0 = navTop() + G.top + GAP;
+    const availH = Math.max(120, vh - BAR - G.bottom - y0 - GAP);
     const n = list.length, room = availH - GAP * (n - 1);
     const size = list.map(p => ({ p, w: p.offsetWidth || 300, h: p.offsetHeight || 200 }));
     // share the height: panels that need less than an even share (a folded panel, a small timer) keep only what they need
@@ -70,7 +74,7 @@
     const used = size.reduce((a, s) => a + s.h * s.s, 0);
     const gap = n > 1 ? Math.max(GAP, (availH - used) / (n - 1)) : 0;   // 2 panels: top and bottom; 3+: even gaps
     const colLeft = st.side === 'l' ? GAP : vw - guideW() - GAP - W;
-    let y = GAP;
+    let y = y0;
     const items = size.map(s => { const it = { p: s.p, s: s.s, x: Math.round(colLeft + (W - s.w * s.s) / 2), y: Math.round(y) }; y += s.h * s.s + gap; return it; });
     return { W, items };
   }
@@ -242,7 +246,7 @@
     Z.box = null; clearDim(); if (stripEl) { stripEl.remove(); stripEl = null; stripKey = ''; }
     if (body.classList.contains('dock-zoom')) body.classList.remove('dock-zoom');
   }
-  function zoomOut() { Z.wanted = false; zoomOff(); panels().forEach(label); }
+  function zoomOut() { Z.wanted = false; zoomOff(); panels().forEach(label); if (Z.openedGuide) { Z.openedGuide = false; if (window.AwsajPlayer && window.AwsajPlayer.guide) window.AwsajPlayer.guide(false); } }
   function zoom() {
     if (Z.busy) return; Z.busy = true;
     try {
@@ -256,20 +260,21 @@
       const vw = window.innerWidth, vh = window.innerHeight - BAR;
       const x0 = px('--dock-left'), x1 = vw - px('--dock-right');
       // the teacher wording strip: along the bottom, or the top when floating tools sit lower down (or the problem is low)
-      const w = wording(t);
-      const hs = w ? Math.round(Math.max(84, Math.min(190, vh * 0.24))) : 0;
+      // the teacher wording shows in the one guide (player.js), never in a second strip (Tim: only one guide at a time)
+      const w = null, hs = 0, G = gbox();
       let top = false;
       if (hs) {
         const band = (y0, y1) => panels().filter(p => p.dataset.docked !== '1').reduce((a, p) => { const q = p.getBoundingClientRect(); return a + Math.max(0, Math.min(q.bottom, y1) - Math.max(q.top, y0)) * Math.max(0, Math.min(q.right, x1) - Math.max(q.left, x0)); }, 0);
         const bt = band(0, hs + PAD), bb = band(vh - hs - PAD, vh);
         top = bt === bb ? (r.top + r.height / 2 > vh / 2) : bt < bb;
       }
-      const A = { x: x0 + PAD, y: PAD + (top && hs ? hs + GAP : 0), w: x1 - x0 - 2 * PAD, h: vh - 2 * PAD - (hs ? hs + GAP : 0) };
+      const A = { x: x0 + PAD, y: PAD + G.top, w: x1 - x0 - 2 * PAD, h: vh - 2 * PAD - G.top - G.bottom };
       if (A.w < 80 || A.h < 80) return zoomOff();
       const z = Math.min(ZMAX, A.w / r.width, A.h / r.height);
       const hole = { w: r.width * z, h: r.height * z }; hole.x = A.x + (A.w - hole.w) / 2; hole.y = A.y + (A.h - hole.h) / 2;
       const tx = hole.x - br.left - (r.left - br.left) * z, ty = hole.y - br.top - (r.top - br.top) * z;
       box.style.transform = `translate(${tx.toFixed(1)}px,${ty.toFixed(1)}px) scale(${z.toFixed(4)})`;
+      if (!Z.box && window.AwsajPlayer && window.AwsajPlayer.guide && !body.classList.contains('guideopen')) { Z.openedGuide = true; window.AwsajPlayer.guide(true); return; }
       Z.box = box; Z.z = z; Z.hole = hole; Z.top = top; if (!body.classList.contains('dock-zoom')) body.classList.add('dock-zoom');
       drawDim({ x: hole.x - 6, y: hole.y - 6, w: hole.w + 12, h: hole.h + 12 }, vw, vh);
       if (hs) {
@@ -289,7 +294,7 @@
   let menu = null;
   function addMenu() {
     const bar = $('bar'); if (!bar || $('dockCfg')) return;
-    const b = document.createElement('button'); b.id = 'dockCfg'; b.type = 'button'; b.textContent = '⚙'; b.title = 'Tool settings: side by side or popup, zoom to the problem';
+    const b = document.createElement('button'); b.id = 'dockCfg'; b.type = 'button'; b.textContent = '⚙'; b.title = 'Settings: tools side by side or popup, zoom to the problem, where the teacher guide goes';
     const fb = $('fbBtn'); if (fb && fb.parentNode === bar) bar.insertBefore(b, fb); else bar.appendChild(b);
     menu = document.createElement('div'); menu.id = 'dockMenu';
     menu.innerHTML = `<h3>⚙ Tool settings</h3>
@@ -299,13 +304,16 @@
 <label><input type="radio" name="dockLay" value="side"> ◫ Side by side, in a column</label>
 <label><input type="radio" name="dockLay" value="float"> ⧉ Popup (the tools float, and you can move them)</label>
 <div class="dmg">Column side:</div>
-<label class="dmi"><input type="radio" name="dockSide" value="r"> Right</label><label class="dmi"><input type="radio" name="dockSide" value="l"> Left</label>`;
+<label class="dmi"><input type="radio" name="dockSide" value="r"> Right</label><label class="dmi"><input type="radio" name="dockSide" value="l"> Left</label>
+<div class="dmg">Teacher guide (one at a time):</div>
+<label class="dmi"><input type="radio" name="guidePos" value="side"> ◧ Side</label><label class="dmi"><input type="radio" name="guidePos" value="top"> ⬒ Top</label><label class="dmi"><input type="radio" name="guidePos" value="bottom"> ⬓ Bottom</label>`;
     body.appendChild(menu);
     b.onclick = e => { e.stopPropagation(); menu.classList.toggle('open'); syncMenu(); };
     menu.addEventListener('click', e => e.stopPropagation());
     menu.querySelector('[data-k="zoom"]').onchange = e => { st.zoom = e.target.checked; write(); if (st.zoom && panels().length) Z.wanted = true; layout(); };
     menu.querySelectorAll('[name="dockLay"]').forEach(r => r.onchange = () => setLayout(r.value));
     menu.querySelectorAll('[name="dockSide"]').forEach(r => r.onchange = () => setSide(r.value));
+    menu.querySelectorAll('[name="guidePos"]').forEach(r => r.onchange = () => { const P = window.AwsajPlayer; if (P && P.setGuidePos) { P.setGuidePos(r.value); if (!body.classList.contains('guideopen')) P.guide(true); } });
     document.addEventListener('click', () => menu.classList.remove('open'));
     syncMenu();
   }
@@ -314,15 +322,19 @@
     menu.querySelector('[data-k="zoom"]').checked = st.zoom;
     menu.querySelectorAll('[name="dockLay"]').forEach(r => r.checked = r.value === st.layout);
     menu.querySelectorAll('[name="dockSide"]').forEach(r => r.checked = r.value === st.side);
+    const gp = window.AwsajPlayer && window.AwsajPlayer.guidePos ? window.AwsajPlayer.guidePos() : 'side';
+    menu.querySelectorAll('[name="guidePos"]').forEach(r => r.checked = r.value === gp);
   }
 
   /* ---------- watching the page ---------- */
-  // a docked panel stays in its place: dragging its title bar does nothing (choose Popup to move it)
-  document.addEventListener('pointerdown', e => {
-    const h = e.target && e.target.closest && e.target.closest('.panel .ph');
-    if (!h || e.target.closest('button')) return;
-    const p = h.closest('.panel'); if (p && p.dataset.docked === '1') e.stopPropagation();
-  }, true);
+  // dragging a docked tool moves it: the tools float again (Popup) and this one starts where it was on screen
+  function undock(p) {
+    const r = p.getBoundingClientRect();
+    st.layout = 'float'; write();
+    float(); wasDocked = false;
+    p.style.left = Math.round(r.left) + 'px'; p.style.top = Math.round(r.top) + 'px';
+    layout();
+  }
   // fold (▾) changes a panel's height: lay the column out again once the fold is done
   document.addEventListener('click', e => { if (e.target && e.target.closest && e.target.closest('.panel .ph .sm')) setTimeout(layout, 0); }, true);
 
@@ -353,7 +365,7 @@
   window.addEventListener('afterprint', () => layout());
 
   window.AwsajDock = {
-    reserve, layout, zoomOut,
+    reserve, layout, zoomOut, undock,
     zoomIn: () => { Z.wanted = true; layout(); },
     dock: () => setLayout('side'), float: () => setLayout('float'), auto: () => setLayout('auto'), side: setSide,
     setZoom: on => { st.zoom = !!on; write(); layout(); },

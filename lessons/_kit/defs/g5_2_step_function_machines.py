@@ -113,7 +113,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> two functions run left to right. A different order can give a different output. Backwards: start at the output and undo the last box first.</div>
 <h4>Key model</h4><p>Two linked boxes: input → [op] → [op] → output, with a small box for the number carried between the steps and red curved arrows for the inverse.</p>
 <h4>Avoid</h4><p>Writing the machine as algebra (2n + 1): that is Step 3. Keep it as machines and arithmetic.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Rotate: times facts (fluency), order of operations (last week), decimals × whole numbers (last month), rounding (last term).</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Rotate: times facts (fluency), order of operations (last week), 4-digit × 1-digit (last month), rounding (last term).</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>1-step machine (Step 1): 5 → × 3 → 15.</li><li>Inverse operations: × 5 is undone by ÷ 5.</li><li>Run a 1-step machine backwards: ? → − 8 → 2, the input is 10.</li></ul>
 <div class="dnm"><b>Gate:</b> if inverse operations are not secure, backward work will fail. Rehearse “What undoes this?” for ×, ÷, +, − before the lesson. TA pre-teach: 1-step machines with a missing function, then feed one output into the next machine.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>function</b> = a rule</li><li><b>inverse</b> = the operation that undoes it</li><li><b>in order</b> = one box, then the next</li></ul>
@@ -269,7 +269,122 @@ add_tools(L, "exit", [[FM(3, ["× 5", "+ 4"], "?", answer=19)], [FM("?", ["× 5"
 L["warm4"] = [
     dict(q=f'<p class="big">7 × 8 = {BOX}</p>', a="56", slide="7 × 8 = ___", strand="Times facts", when="fluency", calc=True),
     dict(q=f'<p class="big">4 + 3 × 5 = {BOX}</p>', a="19", slide="4 + 3 × 5 = ___", strand="Order of operations", when="last week", calc=True),
-    dict(q=f'<p class="big">1.25 × 4 = {BOX}</p>', a="5", slide="1.25 × 4 = ___", strand="Decimals × whole numbers", when="last month", calc=True),
+    dict(q=f'<p class="big">1,236 × 4 = {BOX}</p>', a="4,944", slide="1,236 × 4 = ___", strand="Multiply", when="last month", calc=True),
     dict(q=f'Round 3.47 to the nearest tenth.{choices([3.4, 3.5, 3.0])}', a="3.5", slide="Round 3.47 to the nearest tenth: 3.4, 3.5 or 3.0?", strand="Round decimals", when="last term", calc=False),
 ]
 L["student_intro"] = "In this lesson we will use 2-step function machines. We do the boxes in order. We work backwards to find the input."
+
+
+# ---------- 26 Nov additions (qw6): support card on every problem, warm-up guides with tools ----------
+def _sup(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return _gd(support=d)
+
+
+def _cards(kind, cards):
+    assert len(cards) == len(L[kind]), (kind, len(cards), len(L[kind]))
+    for p, c in zip(L[kind], cards):
+        p["guide"] = p.get("guide", "") + c
+
+
+NL = lambda a, b, st=1, **k: dict(k="numberline", **{"from": a, "to": b, "step": st}, **k)
+_cards("prereq", [
+    _sup(["Make 5 groups of 3 cubes.", "The machine puts 3 in each of the 5 groups.", "Count all the cubes: 15."],
+         ["Draw 5 jumps of 3 on a number line.", "0, 3, 6, 9, 12, 15."], "“× 3 means 5 groups of 3. 5 goes in, 15 comes out.”",
+         [FM(5, ["× 3"], "?", answer=15), {"k": "equalgroups", "groups": 5, "each": 3, "total": 15}]),
+    _sup(["Make 1 group of 2 cubes. × 5: make 5 groups of 2 (10 cubes).", "Share the 10 cubes into 5 groups: 2 in each.", "÷ 5 took us back to 2."],
+         ["Draw the bar: 5 parts of 2 make 10.", "÷ 5 finds 1 part again."], "“× 5 makes 5 groups. ÷ 5 shares into 5 groups. It undoes it.”",
+         [{"k": "equalgroups", "groups": 5, "each": 2, "total": 10}, {"k": "multchart", "col": 5}]),
+    _sup(["Hold the 2 cubes that came out.", "− 8 took 8 away. Put 8 cubes back: + 8.", "Count: 10 cubes went in."],
+         ["Number line: start at 2, jump forwards 8 to 10."], "“8 were taken away. Put them back to find what went in.”",
+         [FM("?", ["− 8"], 2, answer=10), NL(0, 12, marks=[2, 10], jumps=[[2, 10, "+ 8"]])]),
+])
+_cards("ido", [
+    _sup(["Put 3 cubes in the input box.", "× 2: make 2 groups of 3. Write 6 in the small box.", "+ 1: add 1 cube. 7 cubes come out."],
+         ["Bar model: 2 bars of 3 make 6.", "Add 1 more square: 7."], "“Box 1 first. The new number goes into box 2.”",
+         [FM(3, ["× 2", "+ 1"], "?", answer=7), {"k": "counters", "n": 7, "rows": 3}]),
+    _sup(["Hold 11 cubes (the output).", "Undo + 1: take 1 away. 10 cubes.", "Undo × 2: share 10 into 2 groups. 5 in each."],
+         ["Number line: 11 back 1 to 10.", "Bar of 10 cut into 2 equal parts: 5."], "“We walk back through the machine. The last box is undone first.”",
+         [FM("?", ["× 2", "+ 1"], 11, answer=5), {"k": "barmodel", "mode": "share", "total": 10, "groups": 2, "each": "?", "answer": 5}]),
+])
+_cards("wedo", [
+    _sup(["Top: 1 cube, × 2 is 2 cubes, + 1 is 3 cubes.", "Bottom: 1 cube, + 1 is 2 cubes, × 2 is 4 cubes.", "Put the two towers side by side: 3 and 4."],
+         ["Draw both machines with the small box filled: 2 then 3; 2 then 4."], "“Same boxes, different order. Count the towers: not the same.”",
+         [FM(1, ["× 2", "+ 1"], "?", answer=3), FM(1, ["+ 1", "× 2"], "?", answer=4)]),
+    _sup(["Input 1: make 5 groups of 1 cube, add 2: 7.", "Input 2: 5 groups of 2 (10), add 2: 12.", "Do 3 the same way: 17."],
+         ["Table with a middle row: 5, 10, 15, 50.", "Add 2 to each: 7, 12, 17, 52."], "“Every input goes through the same 2 boxes. Write the middle number first.”",
+         [{"k": "ruletable", "inputs": [1, 2, 3, 10], "rule": "× 5 + 2", "outputs": ["?", "?", "?", "?"]}, {"k": "multchart", "col": 5}]),
+    _sup(["Hold 8 cubes (the output).", "Undo − 3: put 3 back. 11 cubes.", "Undo + 10: take 10 away. 1 cube."],
+         ["Number line: 8 forwards 3 to 11, then back 10 to 1."], "“Undo − 3 with + 3. Undo + 10 with − 10.”",
+         [FM("?", ["+ 10", "− 3"], 8, answer=1), NL(0, 12, marks=[1, 8, 11], jumps=[[8, 11, "+ 3"], [11, 1, "− 10"]])]),
+    _sup(["Top: 2 cubes, × 4 is 8, × 6 is 6 groups of 8 = 48.", "Bottom: 2 cubes, × 2 is 4, × 12 is 12 groups of 4 = 48.", "Both make 48."],
+         ["Array: 2 rows of 24 = 48.", "× 4 × 6 is 24 groups; × 2 × 12 is 24 groups too."], "“Only multiplying? Both machines make 24 times as many.”",
+         [FM(2, ["× 4", "× 6"], "?", answer=48), FM(2, ["× 2", "× 12"], "?", answer=48), {"k": "array", "rows": 2, "cols": 24, "showTotal": True}]),
+])
+_cards("youdo", [
+    _sup(["Put 2 cubes in.", "× 5: make 5 groups of 2 (10).", "+ 2: add 2 cubes. 12."],
+         ["Bar model: 5 bars of 2 = 10, then 2 more."], "“Box 1 makes 10. Box 2 adds 2 to the 10.”",
+         [FM(2, ["× 5", "+ 2"], "?", answer=12), {"k": "equalgroups", "groups": 5, "each": 2, "total": 10}]),
+    _sup(["Put 13 cubes in.", "− 3: take 3 away. 10 left.", "÷ 2: share 10 into 2 groups. 5 in each."],
+         ["Number line: 13 back 3 to 10.", "Bar of 10 cut into 2 parts of 5."], "“Box 2 uses 10, the new number, not 13.”",
+         [FM(13, ["− 3", "÷ 2"], "?", answer=5), {"k": "barmodel", "mode": "share", "total": 10, "groups": 2, "each": "?", "answer": 5}]),
+    _sup(["Input 1: 5 groups of 1 cube, add 4: 9.", "Do 5 and 8 the same way: 29, 44.", "Output 39: take 4 away (35), share into 5 groups: 7."],
+         ["Table with a middle row: 5, 25, 40, 35.", "Last row: arrows go backwards."], "“The last row gives the output. Walk back through the machine.”",
+         [{"k": "ruletable", "inputs": [1, 5, 8, "?"], "outputs": ["?", "?", "?", 39], "rule": "× 5 + 4"}, {"k": "multchart", "col": 5}]),
+    _sup(["Hold 19 cubes.", "Undo + 4: take 4 away. 15.", "Undo × 3: share 15 into 3 groups. 5 in each."],
+         ["Bar of 19: cut off 4, then cut 15 into 3 equal parts of 5."], "“+ 4 was last, so we undo it first.”",
+         [FM("?", ["× 3", "+ 4"], 19, answer=5), {"k": "barmodel", "mode": "share", "total": 15, "groups": 3, "each": "?", "answer": 5}]),
+    _sup(["Hold 40 cubes in 4 equal groups.", "Undo × 4: keep 1 group. 10.", "Undo − 3: add 3 back. 13."],
+         ["Bar of 40 in 4 parts of 10.", "Number line: 10 forwards 3 to 13."], "“× 4 was last. ÷ 4 undoes it. Then + 3 undoes − 3.”",
+         [FM("?", ["− 3", "× 4"], 40, answer=13), {"k": "barmodel", "mode": "share", "total": 40, "groups": 4, "each": "?", "answer": 10}, NL(0, 15, marks=[10, 13], jumps=[[10, 13, "+ 3"]])]),
+    _sup(["Top: 1 cube, × 5 is 5, + 2 is 7.", "Bottom: 1 cube, + 2 is 3, × 5 is 15.", "Put the towers side by side: 7 and 15."],
+         ["Draw both machines. Fill the small boxes: 5 and 3."], "“Teddy guessed. We run both machines and check.”",
+         [FM(1, ["× 5", "+ 2"], "?", answer=7), FM(1, ["+ 2", "× 5"], "?", answer=15)]),
+    _sup(["Input 1 cube. × 5 then × 2: 10 cubes. One step: × 10.", "Input 1. + 12 then − 2: 11. That is 1 + 10.", "Input 1. × 8 (8) then ÷ 2 (4): × 4."],
+         ["Array: 5 groups of 2 make 10 groups of 1.", "Number line: + 12 then back 2 lands 10 to the right."], "“Try input 1. What one step gets the same output?”",
+         [FM(1, ["× 5", "× 2"], "?", answer=10), FM(1, ["+ 12", "− 2"], "?", answer=11), FM(1, ["× 8", "÷ 2"], "?", answer=4)]),
+    _sup(["4 tickets: lay QR 3 under each ticket (QR 12).", "Add the QR 2 delivery one time.", "Count: QR 14."],
+         ["Bar model: 4 parts of 3, then 1 part of 2.", "Total 14."], "“Each ticket costs 3, so × 3. Delivery is paid one time, so + 2.”",
+         [FM(4, ["× 3", "+ 2"], "?", answer=14), {"k": "coins", "bills": [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1], "price": "QR 14"}]),
+])
+_cards("exit", [
+    _sup(["Put 3 cubes in.", "× 5: 5 groups of 3 (15).", "+ 4: add 4 cubes. 19."],
+         ["Number line: 5 jumps of 3 to 15, then + 4 to 19."], "“Box 1 makes 15. Box 2 adds 4.”",
+         [FM(3, ["× 5", "+ 4"], "?", answer=19), NL(0, 20, marks=[15, 19], jumps=[[15, 19, "+ 4"]])]),
+    _sup(["Hold 51 cubes.", "Undo − 4: put 4 back. 55.", "Undo × 5: share 55 into 5 groups. 11 in each."],
+         ["Number line: 51 forwards 4 to 55.", "Bar of 55 in 5 parts of 11."], "“− 4 was last, so undo it first with + 4.”",
+         [FM("?", ["× 5", "− 4"], 51, answer=11), {"k": "barmodel", "mode": "share", "total": 55, "groups": 5, "each": "?", "answer": 11}]),
+])
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we use a times fact.", steps=["Read 7 × 8.", "Use a fact you know: 7 × 4 = 28.", "Double it: 28 + 28 = 56."],
+        point="7 × 8 is 8 groups of 7. Two groups of 7 × 4 make it, so double 28.", ell="Frame: “7 times 8 is ___.”",
+        tier2="Multiplication chart: read down the 8 column to row 7.", watch="Writing 54 or 48. Ask: “What is 7 × 4? Double it.”",
+        tools=[{"k": "multchart", "col": 8, "row": 7}],
+        support=dict(concrete=["Make 8 rows of 7 counters.", "Split it into 2 halves of 4 rows (28 each).", "28 + 28 = 56."],
+                     visual=["Array 7 by 8 with a line after 4 columns."], say="“Half the array is 28. Two halves make 56.”",
+                     tools=[{"k": "array", "rows": 7, "cols": 8, "split": 4, "showTotal": True}])),
+    _gd(intro="In this box we use the order of operations.", steps=["Find the × first: 3 × 5 = 15.", "Then add: 4 + 15 = 19."],
+        point="Multiply before we add, so 3 × 5 is one group of 15 that we add to 4.", ell="Frame: “First I ___, then I ___.”",
+        tier2="Circle 3 × 5 before starting.", watch="35 (adding first: 7 × 5). Ask: “Which do we do first?”",
+        tools=[{"k": "expression", "expr": "4 + 3 × 5"}],
+        support=dict(concrete=["Make 3 groups of 5 cubes (15).", "Put 4 more cubes next to them.", "Count: 19."],
+                     visual=["Bar model: 4, then 3 bars of 5.", "4 + 15 = 19."], say="“3 × 5 is the groups. Then we add the 4 extra.”",
+                     tools=[{"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [4, 15], "answer": 19}])),
+    _gd(intro="In this box we multiply a 4-digit number by 4.", steps=["Write it in columns.", "4 ones × 4 = 24: write 4, carry 2 tens.", "Go on: tens, hundreds, thousands.", "Answer 4,944."],
+        point="We multiply each place value: 1,000 × 4, 200 × 4, 30 × 4 and 6 × 4, then add them.", ell="Frame: “___ times 4 is ___.”",
+        tier2="Partition first: 4,000 + 800 + 120 + 24.", watch="Forgetting the carried 2 tens (4,924).",
+        tools=[{"k": "column", "op": "×", "a": "1,236", "b": 4}],
+        support=dict(concrete=["Show 1,236 with place value counters.", "Make 4 copies of it.", "Exchange 10 ones for 1 ten; count 4,944."],
+                     visual=["Area model: 1,000 | 200 | 30 | 6 by 4.", "4,000 + 800 + 120 + 24 = 4,944."], say="“4 groups of 1,236. We multiply each part, then add.”",
+                     tools=[{"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": "1,236"}, {"k": "column", "op": "×", "a": "1,236", "b": 4}])),
+    _gd(intro="In this box we round a decimal to the nearest tenth.", steps=["3.47 is between 3.4 and 3.5.", "Look at the hundredths: 7.", "7 is 5 or more, so round up to 3.5."],
+        point="3.47 is closer to 3.5 than to 3.4 on the number line: 3 hundredths away, not 7.", ell="Frame: “3.47 is closer to ___.”",
+        tier2="Number line from 3.4 to 3.5 in hundredths.", watch="Choosing 3.0 (rounding to the whole number).",
+        tools=[NL(3.4, 3.5, 0.01, decimals=2, marks=[3.47])],
+        support=dict(concrete=["Shade 3.47 on decimal grids: 3 wholes and 47 hundredths.", "47 is closer to 50 than to 40.", "So 3.47 is closer to 3.5."],
+                     visual=["Number line 3.4 to 3.5. Mark 3.47.", "Count steps to each end: 7 and 3."], say="“Which tenth is closer? 3.5 is only 3 hundredths away.”",
+                     tools=[NL(3.4, 3.5, 0.01, decimals=2, marks=[3.47]), {"k": "decimalgrid", "shaded": 47}])),
+]
+for w, g in zip(L["warm4"], L["warm4_guides"]): w["guide"] = g

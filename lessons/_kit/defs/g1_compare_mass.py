@@ -22,7 +22,7 @@ def balance(left, right, tip, w=360):
 
 WARM4 = [
     calc("9 + 6 =", "15", "Add within 20", "fluency"),
-    Wm(wq("How much money?", C(10, 10, 5)) + big("{B} dh"), "25 dh", "How much money? 10 dh, 10 dh, 5 dh", "Money", "last month"),
+    Wm(wq("Count the money.", C(10, 10, 5)) + big("{B} dh"), "25 dh", "Count the money: 10 dh, 10 dh, 5 dh", "Money", "last month"),
     Wm(wq("Count in 5s.", trk([30, 35, 40, None, None], cell=64, h=60, fs=30)), "45, 50", "Count in 5s: 30, 35, 40, ___, ___", "Count in 5s", "last week"),
     Wm(wq("Compare. Write &lt;, &gt; or =.", None, None) + big("45 {B} 54"), "<", "45 ___ 54", "Compare numbers", "last term"),
 ]
@@ -36,9 +36,9 @@ L = dict(
     ccss="K.MD.A.2",
     wrm="WRM Year 2 · Spring Block 4 · Step 1",
     prereq=[
-        dict(q=wq("Circle the bigger number.", None, None) + choices(["7", "4"]), a="7", slide="Which is bigger: 7 or 4?"),
+        dict(q=wq("Circle the bigger number.", None, None) + choices(["7", "4"]), a="7", slide="Circle the bigger number: 7 or 4."),
         calc("5 + 3 =", "8", "Add", "check"),
-        dict(q=wq("Circle the word that means harder to lift.", None, None) + choices(["heavy", "light"]), a="heavy", slide="Harder to lift: heavy or light?"),
+        dict(q=wq("Circle the word that means harder to lift.", None, None) + choices(["heavy", "light"]), a="heavy", slide="Circle the word that means harder to lift: heavy or light."),
     ],
     intro=dict(
         vocab=[("heavier", "harder to lift: its side goes down"), ("lighter", "easier to lift: its side goes up"),
@@ -66,13 +66,13 @@ L = dict(
         dict(stars=1, prompt="Circle the heavier object.", svg=balance("melon", "spoon", "left"), work=choices(["melon", "spoon"]), a="melon"),
         dict(stars=1, prompt="Circle the lighter object.", svg=balance("book", "pencil", "left"), work=choices(["book", "pencil"]), a="pencil"),
         dict(stars=1, prompt="Count the cubes.", svg=balance("car", CUBES(6), "level"), work=fr("The car balances {B} cubes."), a="6"),
-        dict(stars=2, prompt="Circle the words.", svg=balance("cup", "apple", "level"), work=choices(["heavier", "lighter", "the same mass"]), a="the same mass"),
+        dict(stars=2, prompt="Look at the scale. Circle the words that match the cup.", svg=balance("cup", "apple", "level"), work=choices(["heavier", "lighter", "the same mass"]), a="the same mass"),
         dict(stars=2, prompt="The bag balances 6 cubes. The cup balances 2 cubes. Circle the lighter.", svg=None, work=choices(["bag", "cup"]), a="cup"),
         dict(stars=2, prompt="Circle all that are true.", svg=balance("bottle", "pencil", "left"),
              work=choices(["The bottle is heavier.", "The pencil is lighter.", "The pencil is heavier."]), a="The bottle is heavier. The pencil is lighter."),
         dict(stars=3, prompt="The bag balances 7 cubes. The book balances 4 cubes. 1. Circle the heavier. 2. Find how many more cubes.",
              multistep=True, work=True, a="the bag; 3 more cubes (7 − 4 = 3)"),
-        dict(stars=3, prompt="Tiny says: “The ball is heavier. Its side is up.” Is Tiny right? Explain why.", svg=balance("ball", "book", "right"),
+        dict(stars=3, prompt="Tiny says: “The ball is heavier. Its side is up.” Circle Yes or No. Explain why.", svg=balance("ball", "book", "right"),
              work=choices(["Yes", "No"]) + fr("I know because ___."), a="No: the book side is down, so the book is heavier"),
     ],
     exit=[
@@ -182,3 +182,112 @@ attach(L, {
     ],
 })
 finish(L)
+
+
+# ---------- 26 Nov (Tim, HANDOFF 1, 2, 3): tools on every problem, support card on every problem, warm-up guides ----------
+import re as _re  # noqa: E402
+from lessons import _gd  # noqa: E402
+
+
+def _settools(p, tools):
+    import json as _j, html as _h
+    new = f'<div class="gtools" data-tools="{_h.escape(_j.dumps(tools))}"></div>'
+    g = p.get("guide", "")
+    p["guide"] = _re.sub(r'^<div class="gtools" data-tools="[^"]*"></div>', lambda m: new, g, 1) if g.startswith('<div class="gtools"') else new + g
+
+
+def _sup(p, concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    p["guide"] = p.get("guide", "") + _gd(support=d)
+
+
+SCL = lambda l, r, lab: dict(SC(l, r), label=f"Scale: {lab}")
+TW = lambda a, b, la, lb: {"k": "barmodel", "mode": "compare", "bars": [{"label": la, "value": a}, {"label": lb, "value": b}], "diff": "?", "unit": "cubes", "answer": abs(a - b)}
+
+
+def _bal(h, l, tool, level=False):
+    if level:
+        return dict(concrete=[f"Put a real {h} and a {l} (or cubes) on a balance.", "Watch the pans: they stop level.", "Level: neither side is down."],
+                    visual=["Draw a ruler across both pans.", "The line is flat: same mass."], say="“Level means the same mass.”", tools=[tool])
+    return dict(concrete=[f"Hold the {h} in one hand and the {l} in the other.", "Which hand feels pulled down?", f"Put them on a real balance: the {h} side goes down."],
+                visual=["Draw an arrow down on the low pan and up on the high pan.", f"Write “heavier” under the {h}, “lighter” under the {l}."],
+                say=f"“The {h} side is down, so the {h} is heavier than the {l}.”", tools=[tool])
+
+
+def _cubes(obj, n, tool):
+    return dict(concrete=[f"Put the {obj} on one pan of a real balance.", "Add cubes to the other pan, 1 at a time.", f"Stop when it is level. Count: {n} cubes."],
+                visual=[f"Touch and number each cube in the picture: 1 to {n}.", "Check the scale is level first."],
+                say=f"“Level, so the {obj} has the same mass as {n} cubes.”", tools=[tool, {"k": "counters", "n": n}])
+
+
+def _cmp(a, la, b, lb, want):
+    h, l = (la, lb) if a > b else (lb, la)
+    return dict(concrete=[f"Build a tower of {a} cubes for the {la} and {b} cubes for the {lb}.", "Stand them side by side.", f"The taller tower is heavier: the {h}."],
+                visual=[f"Draw 2 bars: {a} and {b} squares.", f"Circle the {'longer' if want == 'heavier' else 'shorter'} bar."],
+                say=f"“{max(a, b)} cubes is more than {min(a, b)}, so the {h} is heavier and the {l} is lighter.”", tools=[TW(a, b, la, lb)])
+
+
+_settools(L["prereq"][0], [{"k": "compare", "a": 7, "b": 4}])
+_sup(L["prereq"][0], concrete=["Build towers of 7 and 4 cubes.", "The taller tower is bigger."], visual=["Mark 4 and 7 on a number track.", "7 comes later: it is bigger."],
+     say="“7 is more than 4.”", tools=[{"k": "compare", "a": 7, "b": 4}, {"k": "numbertrack", "from": 0, "to": 10}])
+_settools(L["prereq"][1], [{"k": "tenframe", "count": 5, "count2": 3}])
+_sup(L["prereq"][1], concrete=["Put 5 counters and 3 more on a ten frame.", "Count on from 5: 6, 7, 8."], visual=["Draw a number line 0 to 10.", "Jump 3 from 5: 8."],
+     say="“5, then 6, 7, 8.”", tools=[{"k": "tenframe", "count": 5, "count2": 3}, {"k": "numberline", "from": 0, "to": 10, "jumps": [[5, 8, "+3"]]}])
+_settools(L["prereq"][2], [SCL(["teddy"], ["leaf"], "heavy and light")])
+_sup(L["prereq"][2], concrete=["Lift a book, then a pencil.", "The book is harder to lift: heavy."], visual=["Draw a person lifting a big box: heavy.", "Draw a feather: light."],
+     say="“Heavy means harder to lift.”", tools=[SCL(["teddy"], ["leaf"], "heavy and light")])
+_settools(L["ido"][0], [SCL(["ball", "ball"], ["apple"], "melon and apple")])
+_sup(L["ido"][0], **_bal("melon", "apple", SCL(["ball", "ball"], ["apple"], "melon and apple")))
+_settools(L["ido"][1], [SCL(["teddy"], CUBES(5), "book and 5 cubes")])
+_sup(L["ido"][1], **_cubes("book", 5, SCL(["teddy"], CUBES(5), "book and 5 cubes")))
+_settools(L["ido"][2], [TW(4, 2, "can", "cup")])
+_sup(L["ido"][2], **_cmp(2, "cup", 4, "can", "heavier"))
+_settools(L["wedo"][0], [SCL(["apple"], ["leaf"], "apple and pencil")])
+_sup(L["wedo"][0], **_bal("apple", "pencil", SCL(["apple"], ["leaf"], "apple and pencil")))
+_sup(L["wedo"][1], **_cubes("cup", 4, SC(["cup"], CUBES(4))))
+_settools(L["wedo"][2], [SCL(["cup"], CUBES(3), "can and 3 cubes")])
+_sup(L["wedo"][2], **_bal("3 cubes", "can", SCL(["cup"], CUBES(3), "can and 3 cubes")) | dict(say="“The cubes side is down, so the can is lighter. False.”"))
+_settools(L["wedo"][3], [TW(3, 5, "apple", "ball")])
+_sup(L["wedo"][3], **_cmp(3, "apple", 5, "ball", "lighter"))
+_settools(L["youdo"][0], [SCL(["ball", "ball"], ["leaf"], "melon and spoon")])
+_sup(L["youdo"][0], **_bal("melon", "spoon", SCL(["ball", "ball"], ["leaf"], "melon and spoon")))
+_settools(L["youdo"][1], [SCL(["teddy"], ["leaf"], "book and pencil")])
+_sup(L["youdo"][1], **_bal("book", "pencil", SCL(["teddy"], ["leaf"], "book and pencil")))
+_sup(L["youdo"][2], **_cubes("car", 6, SC(["car"], CUBES(6))))
+_sup(L["youdo"][3], **_bal("cup", "apple", SC(["cup"], ["apple"]), level=True))
+_settools(L["youdo"][4], [TW(6, 2, "bag", "cup")])
+_sup(L["youdo"][4], **_cmp(6, "bag", 2, "cup", "lighter"))
+_settools(L["youdo"][5], [SCL(["cup"], ["leaf"], "bottle and pencil")])
+_sup(L["youdo"][5], **_bal("bottle", "pencil", SCL(["cup"], ["leaf"], "bottle and pencil")) | dict(ideas="Read each sentence and point to the scale. 2 sentences are true."))
+_settools(L["youdo"][6], [TW(7, 4, "bag", "book"), GR])
+_sup(L["youdo"][6], **_cmp(7, "bag", 4, "book", "heavier") | dict(ideas="How many more: count the cubes above the shorter tower: 3."))
+_sup(L["youdo"][7], **_bal("book", "ball", SC(["ball"], ["teddy"])) | dict(say="“The ball side is up, so the ball is lighter. Tiny is wrong.”"))
+_settools(L["exit"][0], [SCL(["ball"], ["apple"], "ball and apple")])
+_sup(L["exit"][0], **_bal("ball", "apple", SCL(["ball"], ["apple"], "ball and apple")))
+_settools(L["exit"][1], [TW(3, 5, "apple", "melon")])
+_sup(L["exit"][1], **_cmp(3, "apple", 5, "melon", "heavier"))
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we add 9 and 6.", steps=["Show 9 on a ten frame.", "Move 1 from the 6 to make 10.", "10 and 5 is 15."], point="Make 10 first: 6 is 1 and 5.",
+        ell="Frame: “9 + 6 = ___.”", tier2="Use two ten frames.", watch="Writing 14 or 16. Response: “Fill the frame first.”",
+        tools=[{"k": "tenframe", "count": 9, "count2": 6}],
+        support=dict(concrete=["Put 9 and 6 counters on two ten frames.", "Move 1 to fill the first frame.", "10 and 5 is 15."], visual=["Draw a number line 0 to 20.", "Jump 1 to 10, then 5 more."],
+                     say="“Make 10. 10 and 5 is 15.”", tools=[{"k": "tenframe", "count": 9, "count2": 6}, {"k": "numberline", "from": 0, "to": 20, "jumps": [[9, 10, "+1"], [10, 15, "+5"]]}])),
+    _gd(intro="In this box we count the money.", steps=["Start with 10 dh.", "Count on: 20, 25.", "Write 25."], point="Count on from the biggest value.",
+        ell="Frame: “There are ___ dh.”", tier2="Use real coins.", watch="Writing 3 (coins). Response: “Read each value.”",
+        tools=[{"k": "coins", "coins": [10, 10, 5], "price": "25 dh"}],
+        support=dict(concrete=["Use coin cards 10, 10, 5.", "Count on: 10, 20, 25."], visual=["Jump 10, 10, 5 on a number line."],
+                     say="“10, 20, 25.”", tools=[{"k": "coins", "coins": [10, 10, 5], "price": "25 dh"}, {"k": "numberline", "from": 0, "to": 25, "step": 5, "jumps": [[0, 10, "+10"], [10, 20, "+10"], [20, 25, "+5"]]}])),
+    _gd(intro="In this box we count in 5s.", steps=["Say 30, 35, 40.", "5 more: 45.", "5 more: 50."], point="Each count is 5 more.",
+        ell="Count aloud in 5s.", tier2="Use a hundred square.", watch="Writing 41, 42. Response: “Jump 5 each time.”",
+        tools=[{"k": "hundred", "window": [21, 50], "multiples": 5, "hide": [45, 50]}],
+        support=dict(concrete=["Lay towers of 5 cubes: 6 towers is 30.", "Add a tower: 35, 40, 45, 50."], visual=["Shade the 5s on a hundred square.", "Read on from 40: 45, 50."],
+                     say="“5 more each time.”", tools=[{"k": "hundred", "window": [21, 50], "multiples": 5, "hide": [45, 50]}, {"k": "numbertrack", "from": 30, "to": 50}])),
+    _gd(intro="In this box we compare 45 and 54.", steps=["45 has 4 tens. 54 has 5 tens.", "4 tens is less.", "Write &lt;."], point="Compare the tens first.",
+        ell="Frame: “45 is less than 54.”", tier2="Build both with base 10.", watch="Writing &gt; (same digits). Response: “Count the tens.”",
+        tools=[{"k": "compare", "a": 45, "b": 54}],
+        support=dict(concrete=["Build 45 and 54 with rods and cubes.", "Count the rods: 4 and 5."], visual=["Mark 45 and 54 on a number line.", "45 comes first: less."],
+                     say="“The open side faces the greater number.”", tools=[{"k": "compare", "a": 45, "b": 54}, {"k": "bundles", "tens": 5, "ones": 4}])),
+]
+for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g

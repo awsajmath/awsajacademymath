@@ -46,6 +46,17 @@ def ring_row(kind, n, ring=(0,), s=50, gap=22):
     return nc(svg._svg(24 + n * (s + gap) - gap, s + 24, b))
 
 
+def ring_plates(groups, kind="ball", per=1, s=36, ring=0):
+    """plates() with a thick ring drawn round plate `ring` (the circled group)."""
+    pic = plates(groups, kind=kind, per=per, s=s)
+    pw = per * (s + 6) + 26
+    ph = max((n + per - 1) // per for n in groups) * (s + 4) + 30
+    x = 4 + ring * (pw + 16)
+    ell = (f'<ellipse cx="{x+pw/2}" cy="{4+ph/2}" rx="{pw/2+3}" ry="{ph/2+3}" fill="none" stroke="{INK}" '
+           f'stroke-width="5" data-cell="0"/>')
+    return pic.replace("</svg>", ell + "</svg>", 1)
+
+
 def hexagon(r=60):
     import math
     pts = " ".join(f"{4+r+r*math.cos(math.radians(60*i)):.1f},{4+r*0.87+r*math.sin(math.radians(60*i)):.1f}" for i in range(6))
@@ -72,7 +83,7 @@ L = dict(
     prereq=[
         dict(q=wq("Count the equal parts.", tri4(), "{B}"), a="4", slide="Count the equal parts."),
         dict(q=wq("Find 1/2 of 10.", cbar(2, fill=[5, 5]), "{B}"), a="5", slide="Find 1/2 of 10."),
-        dict(q=wq("Are the parts equal? Circle.", rect_parts([1, 2], w=180, h=90)) + yes_no(), a="no", slide="Are the parts equal?"),
+        dict(q=wq("Are the parts equal? Circle Yes or No.", rect_parts([1, 2], w=180, h=90)) + yes_no(), a="no", slide="Are the parts equal? Circle Yes or No."),
     ],
     intro=dict(
         vocab=[("equal parts", "parts that are the same size"), ("unit fraction", "1 equal part of a whole"), ("numerator", "the top number")],
@@ -112,11 +123,11 @@ L = dict(
         dict(stars=1, prompt="Write the fraction that is circled.", svg=ring_row("apple", 4, ring=(0,), s=46, gap=16), work=frs("{S} parts", "1/{S}"),
              a="4 equal parts. 1/4 is circled."),
         dict(stars=1, prompt="Write the fraction that is shaded.", svg=rect_parts([1, 1, 1, 1, 1], shaded=(0,), w=260, h=80), work=fr("1/{S}"), a="1/5 (5 equal parts, 1 shaded)"),
-        dict(stars=2, prompt="Circle the shapes with 1 equal part shaded.", svg=labeled([rect_parts([1, 1], (0,), w=120, h=80), tri_unequal((0,), s=110),
-                                                                                        circle_parts([90, 90, 90, 90], (0,), r=48)]),
+        dict(stars=2, prompt="Circle the shapes with 1 equal part shaded.", svg=labeled([rect_parts([1, 1], (0,), w=150, h=100), tri_unequal((0,), s=140),
+                                                                                        circle_parts([90, 90, 90, 90], (0,), r=62)]),
              a="A and C. B has 1 part shaded, but the parts are not equal."),
         dict(stars=2, prompt="Circle the unit fractions.", svg=frac_cards([(1, 2), (2, 3), (3, 4), (1, 4), (1, 3)]), a="1/2, 1/4 and 1/3"),
-        dict(stars=2, prompt="1 group is circled. Write the fraction that is circled.", svg=plates([2, 2, 2], kind="ball", per=1, s=36),
+        dict(stars=2, prompt="1 group is circled. Write the fraction that is circled.", svg=ring_plates([2, 2, 2], kind="ball", per=1, s=36),
              work=frs("{S} groups", "1/{S}"), a="3 equal groups. 1/3 is circled (the first group)."),
         dict(stars=3, prompt="Split the square into 4 equal parts. Shade 1 part. Write the fraction.", svg=blank("square", s=110),
              work=fr("1/{S}"), a="1/4 (4 equal parts, 1 shaded)"),
@@ -233,7 +244,7 @@ attach(L, {
         N("In this problem we find the unit fractions.", "A unit fraction has 1 on top: 1/2, 1/4, 1/3.",
           ["Look at the top number of each card.", "Is it 1?", "Circle 1/2, 1/4 and 1/3."], "Point to each top number and say it.",
           "Cover the bottom numbers with a card.", "Circling 3/4 (bottom 4). Response: “Look at the TOP number.”",
-          tell="“Look at the top number only.”", tools=[FB(4, 1), FB(3, 1)]),
+          tell="“Look at the top number only.”", tools=[FB(2, 1), FB(4, 1), FB(3, 1)]),
         N("In this problem 1 group of 3 is circled.", "3 equal groups; 1 group is 1/3 of all the balls.",
           ["Count the groups: 3.", "Are they equal? Yes, 2 in each.", "1 group: write 1/3."], "Frame: “1/3 is circled.”",
           "Put counters on 3 plates, 2 on each.", "Writing 1/6 (counting balls). Response: “Count the groups, not the balls.”",
@@ -249,8 +260,132 @@ attach(L, {
     ],
     "exit": [
         N("In this problem 1 part of 3 is shaded.", "3 equal parts, 1 shaded: 1/3.", ["Count the equal parts: 3.", "1 is shaded.", "Write 1/3."],
-          "Read the question aloud.", "Read aloud.", "Writing 3/1 or 1/2. Note it; do not correct during the exit ticket.", reveals="1/3."),
+          "Read the question aloud.", "Read aloud.", "Writing 3/1 or 1/2. Note it; do not correct during the exit ticket.", reveals="1/3.",
+          tools=[{"k": "shapes2d", "shape": "circle"}, FB(3)]),
         N("In this problem we find the unit fractions.", "A unit fraction has 1 on top.", ["Look at the top numbers.", "Circle 1/2 and 1/4."],
-          "Read the question aloud.", "Read aloud.", "Circling 3/4. Note it for tomorrow.", reveals="1/2 and 1/4."),
+          "Read the question aloud.", "Read aloud.", "Circling 3/4. Note it for tomorrow.", reveals="1/2 and 1/4.",
+          tools=[FB(2, 1), FB(3, 2), FB(4, 1), FB(4, 3)]),
     ],
 })
+
+
+# ---------- 26 Nov (Tim, HANDOFF 1, 2, 3): visual / concrete support card on every problem, warm-up guides ----------
+from lessons import _gd
+
+
+def _sup(p, concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    p["guide"] = p.get("guide", "") + _gd(support=d)
+
+
+_EQ = "Equal parts are the same size, so each part is a fair share of the whole."
+for _p, _s in zip(L["prereq"], [
+    (["Give a paper triangle cut into 4.", "Lay the 4 parts on top of each other: same size.", "Put a counter on each part. Count: 4."],
+     ["Draw the big triangle.", "Dot each small triangle as you count: 1, 2, 3, 4."],
+     "“All 4 parts are the same size. There are 4 equal parts.”", [{"k": "shapes2d", "shape": "triangle"}, FB(4, 0)]),
+    (["Put 10 counters in a line.", "Share them onto 2 plates, 1 at a time.", "Count one plate: 5."],
+     ["Draw 2 boxes.", "Draw 10 dots, 1 in each box in turn.", "Count the dots in one box: 5."],
+     "“Half means 2 equal parts. 10 shared into 2 is 5 in each.”", [{"k": "equalgroups", "groups": 2, "each": 5, "item": "counters"}, {"k": "counters", "n": 10}]),
+    (["Cut out the 2 parts of the paper rectangle.", "Put one part on top of the other.", "They do not match: not equal."],
+     ["Draw the rectangle.", "Color the small part red, the big part blue.", "Same size? No."],
+     "“One part is bigger. The parts are not equal.”", [{"k": "shapes2d", "shape": "rectangle"}, FB(2, 0)]),
+]):
+    _sup(_p, *_s)
+for _p, _s in zip(L["ido"], [
+    (["Fold a paper triangle into 4 equal parts.", "Shade 1 part.", "Count all the parts: 4 (bottom). Count shaded: 1 (top)."],
+     ["Draw a fraction bar of 4 parts.", "Shade 1 part.", "Write 1 over 4."],
+     "“4 equal parts. 1 part is shaded. 1/4 is shaded.” " + _EQ, [{"k": "shapes2d", "shape": "triangle"}, FB(4)]),
+    (["Build a tower of 3 cubes: 1 red, 2 white.", "Count all the cubes: 3.", "Count the red cube: 1. Say “one third”."],
+     ["Draw 3 boxes in a tower.", "Shade 1 box.", "Write 1 over 3."],
+     "“3 equal cubes. 1 is shaded. 1/3 is shaded.”", [FB(3), {"k": "counters", "n": 3}]),
+    (["Fold 3 paper strips: halves, thirds, quarters.", "Shade 1 part of each.", "Lay them side by side. Which shaded part is smallest?"],
+     ["Draw 3 bars the same length.", "Split them into 2, 3 and 4 equal parts.", "Shade 1 part of each; compare."],
+     "“All have 1 on top. More equal parts, so each part is smaller.”", [{"k": "fractionlines", "dens": [2, 3, 4]}, FB(2), FB(3), FB(4)]),
+]):
+    _sup(_p, *_s)
+for _p, _s in zip(L["wedo"], [
+    (["Put 3 balls (or counters) in a row.", "Put a hoop round 1 ball.", "Count all: 3. Count in the hoop: 1."],
+     ["Draw 3 circles.", "Ring 1 circle.", "Write 1 over 3."],
+     "“3 balls are 3 equal parts. 1 is circled: 1/3.”", [{"k": "counters", "n": 3}, FB(3)]),
+    (["Fold a paper circle into 4 equal parts.", "Shade 2 parts.", "Count the shaded parts: 2. Is it 1?"],
+     ["Draw a bar of 4 parts.", "Shade 2.", "Write 2 over 4. Top is 2, not 1."],
+     "“A unit fraction has 1 on top. 2/4 has 2 on top.”", [FB(4, 2)]),
+    (["Fold a paper circle into 4 equal parts.", "Shade 1 part.", "Count the shaded parts: 1."],
+     ["Draw a bar of 4 parts.", "Shade 1.", "Write 1 over 4. Top is 1."],
+     "“1 equal part is shaded. 1 on top: a unit fraction.”", [FB(4, 1)]),
+    (["Fold a paper square in half: the edges meet.", "Open it: 2 equal parts.", "Shade 1 part."],
+     ["Draw a square.", "Draw 1 line through the middle.", "Shade 1 part. Write 1 over 2."],
+     "“The parts fit on top of each other, so they are equal. 1 of 2 is 1/2.”", [{"k": "shapes2d", "shape": "square"}, FB(2)]),
+]):
+    _sup(_p, *_s)
+for _p, _s in zip(L["youdo"], [
+    (["Fold a paper kite down the middle.", "The 2 halves match: equal parts.", "Shade 1 part."],
+     ["Draw a bar of 2 parts.", "Shade 1.", "Write 1 over 2."],
+     "“2 equal parts. 1 shaded. 1/2.”", [FB(2)]),
+    (["Put 4 counters in a row.", "Put a ring round 1.", "Count all: 4. In the ring: 1."],
+     ["Draw 4 circles.", "Ring 1.", "Write 1 over 4."],
+     "“4 apples are 4 equal parts. 1 is circled: 1/4.”", [{"k": "counters", "n": 4}, FB(4)]),
+    (["Make a strip of 5 cubes: 1 red, 4 white.", "Count all: 5.", "Count red: 1."],
+     ["Draw a bar of 5 equal parts.", "Shade 1.", "Write 1 over 5."],
+     "“5 equal parts. 1 shaded. One fifth.”", [FB(5)]),
+    (["Cut out the parts of each paper shape.", "Lay the parts on top of each other.", "Match: equal. Do not match: not equal."],
+     ["Draw each shape.", "Put a tick on the shapes with equal parts.", "Circle A and C."],
+     "“B has 1 part shaded, but the parts are not equal, so it is not a unit fraction.”", [{"k": "shapes2d", "shapes": ["rectangle", "triangle", "circle"]}, FB(2), FB(4)]),
+    (["Make fraction cards with paper strips: 1/2, 2/3, 3/4, 1/4, 1/3.", "Count the shaded parts on each.", "1 shaded: a unit fraction."],
+     ["Draw a bar for each card.", "Shade the top number of parts.", "Circle the bars with 1 part shaded."],
+     "“A unit fraction has 1 on top: 1 equal part.”", [FB(2, 1), FB(3, 2), FB(4, 3), FB(4, 1), FB(3, 1)]),
+    (["Put 2 counters on each of 3 plates.", "Put a hoop round 1 plate.", "Count the plates: 3. In the hoop: 1 plate."],
+     ["Draw 3 circles with 2 dots each.", "Ring 1 circle.", "Write 1 over 3."],
+     "“We count the groups, not the balls. 3 equal groups. 1 group is 1/3.”", [{"k": "equalgroups", "groups": 3, "each": 2, "item": "balls"}, FB(3)]),
+    (["Fold a paper square in half, then in half again.", "Open it: 4 equal parts.", "Shade 1 part."],
+     ["Draw a square.", "Draw 1 line down and 1 line across the middle.", "Shade 1. Write 1 over 4."],
+     "“4 parts that are the same size. 1 of 4 is 1/4.”", [{"k": "shapes2d", "shape": "square"}, FB(4)]),
+    (["Make a strip of 3 cubes: 2 red, 1 white.", "Count the red cubes: 2.", "2 on top, not 1."],
+     ["Draw a bar of 3 parts.", "Shade 2.", "Write 2 over 3."],
+     "“2 parts are shaded, so the top is 2. Not a unit fraction.”", [FB(3, 2)]),
+]):
+    _sup(_p, *_s)
+for _p, _s in zip(L["exit"], [
+    (["Fold a paper circle into 3 equal parts.", "Shade 1 part.", "Count all: 3. Shaded: 1."],
+     ["Draw a bar of 3 parts.", "Shade 1.", "Write 1 over 3."],
+     "“3 equal parts. 1 shaded. 1/3.”", [{"k": "shapes2d", "shape": "circle"}, FB(3)]),
+    (["Make each card with a paper strip.", "Count the shaded parts.", "1 shaded: circle it."],
+     ["Draw a bar for each card: 1/2, 2/3, 1/4, 3/4.", "Shade the top number of parts.", "Circle 1/2 and 1/4."],
+     "“1 on top means 1 equal part: a unit fraction.”", [FB(2, 1), FB(3, 2), FB(4, 1), FB(4, 3)]),
+]):
+    _sup(_p, *_s)
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we double 7.", steps=["Show 7 on each hand (5 and 2).", "Put the 5s together: 10.", "Add the 2s: 4. 10 and 4 is 14."],
+        point="7 + 7 is 5 + 5 and 2 + 2: 10 and 4 make 14.", ell="Frame: “Double 7 is 14.”", tier2="Use two ten frames with 7 counters each.",
+        watch="Writing 13 or 15. Response: “Fill one frame to 10. How many left?”",
+        tools=[{"k": "tenframe", "count": 7, "count2": 7}],
+        support=dict(concrete=["Put 7 counters on each of 2 ten frames.", "Move 3 to fill the first frame.", "10 and 4 is 14."],
+                     visual=["Draw a number line 0 to 20.", "Jump 7 to 7, then 3 to 10, then 4 to 14."],
+                     say="“Double 7: 7 and 7. Make 10, then 4 more.”",
+                     tools=[{"k": "tenframe", "count": 7, "count2": 7}, {"k": "numberline", "from": 0, "to": 20, "jumps": [[0, 7, "+7"], [7, 10, "+3"], [10, 14, "+4"]]}])),
+    _gd(intro="In this box we count the sides of a hexagon.", steps=["Put a finger on 1 side.", "Count each side once, going round.", "Write 6."],
+        point="A side is a straight edge. Mark where you start so you count each side once.", ell="Frame: “It has 6 sides.”", tier2="Trace a paper hexagon with a finger.",
+        watch="Counting a side twice (7). Response: “Mark the first side with a dot.”",
+        tools=[{"k": "shapes2d", "shape": "hexagon", "show": ["sides"]}],
+        support=dict(concrete=["Give a pattern-block hexagon.", "Put a lolly stick on each side.", "Count the sticks: 6."],
+                     visual=["Draw the hexagon.", "Number each side 1 to 6 as you count."],
+                     say="“Each straight edge is 1 side. 6 sides.”", tools=[{"k": "shapes2d", "shape": "hexagon", "show": ["sides"]}])),
+    _gd(intro="In this box we write the number 60 + 2.", steps=["60 is 6 tens.", "2 is 2 ones.", "6 tens and 2 ones is 62."],
+        point="The tens digit tells the tens and the ones digit tells the ones, so 6 tens and 2 ones is 62.", ell="Frame: “6 tens and 2 ones is 62.”",
+        tier2="Build 6 rods and 2 cubes.", watch="Writing 602. Response: “6 tens: the 6 goes in the tens place.”",
+        tools=[{"k": "bundles", "tens": 6, "ones": 2}],
+        support=dict(concrete=["Build 6 rods of 10 and 2 cubes.", "Count the rods in 10s: 10, 20 ... 60.", "Count on the cubes: 61, 62."],
+                     visual=["Draw 6 sticks and 2 dots.", "Write 6 under the sticks, 2 under the dots: 62."],
+                     say="“60 is 6 tens. 2 more ones: 62.”", tools=[{"k": "bundles", "tens": 6, "ones": 2}, {"k": "pvchart", "cols": ["T", "O"], "digits": 62}])),
+    _gd(intro="In this box we read a number line in 10s.", steps=["Find 0.", "Count the jumps in 10s: 10, 20 ... 90.", "The arrow is on 90. Write 90."],
+        point="Each mark is 10 more, so we count in 10s to the arrow.", ell="Frame: “The arrow is on 90.”", tier2="Count in 10s with a finger on each mark.",
+        watch="Writing 9 (counting the marks). Response: “Each mark is 10. Count in 10s.”",
+        tools=[{"k": "numberline", "from": 0, "to": 100, "step": 10, "labels": "all", "marks": [{"at": 90, "show": "?"}]}],
+        support=dict(concrete=["Lay 10 rods of 10 in a line.", "Count in 10s along the rods.", "Stop at the 9th rod: 90."],
+                     visual=["Draw a line 0 to 100 with marks every 10.", "Jump 10 at a time to the arrow: 90."],
+                     say="“Each jump is 10. 10, 20, 30 ... 90.”",
+                     tools=[{"k": "numberline", "from": 0, "to": 100, "step": 10, "labels": "all", "marks": [{"at": 90, "show": "?"}]}, {"k": "bundles", "tens": 9, "ones": 0}])),
+]
+for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g

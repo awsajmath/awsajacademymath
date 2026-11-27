@@ -10,7 +10,7 @@ from defs._yb18 import towers
 
 CMP = lambda a, b: {"k": "compare", "a": a, "b": b}
 CT = lambda n: {"k": "counters", "n": n}
-TF = lambda n: {"k": "tenframe", "n": n}
+TF = lambda n: {"k": "tenframe", "count": n}
 FMS = choices(["fewer", "more", "same"])
 
 WARM4 = [
@@ -152,7 +152,7 @@ attach(L, {
         N("In this problem we draw fewer.", "Fewer than 7: 6 or less.", ["Draw 1 at a time.", "Stop before 7.", "Count."], "Frame: “I drew fewer.”",
           "Real counters.", "Drawing 7 or more. Response: “Is that fewer than 7?”", tell="“Stop before 7.”", tools=[TF(7)]),
         N("In this problem we use 2 clues.", "More than 3 and fewer than 6: 4 or 5.", ["After 3: 4, 5, 6.", "Before 6: 4 or 5."], "Frame: “Tom could have 4.”",
-          "Number track 1 to 10.", "Writing 6. Response: “Is 6 fewer than 6?”", tell="“Both clues must be true.”", reveals="Uses more and fewer together. Skip if overloaded.", tools=[CT(4)]),
+          "Number track 1 to 10.", "Writing 6. Response: “Is 6 fewer than 6?”", tell="“Both clues must be true.”", reveals="Uses more and fewer together. Skip if overloaded.", tools=[{"k": "numbertrack", "from": 1, "to": 10, "marker": 3}, CT(3)]),
         N("In this problem we circle all.", "3 and 2 are fewer than 5.", ["Count each box.", "Circle A and C."], "Read: “circle ALL”.", "Counters.",
           "Circling only A. Response: “Check every box.”", tell="“There can be more than 1.”", reveals="Compares to a number. Skip if overloaded.", tools=[CMP(3, 5)]),
     ],
@@ -162,3 +162,75 @@ attach(L, {
     ],
 })
 finish(L)
+
+# ---------- 26 Nov additions (QA qw1 w4): per-problem tools + Visual / concrete support card ----------
+from lessons import _gd
+
+
+def _m(a, b, na="A", nb="B", what="cubes"):
+    """Support: match 2 groups of a and b one to one."""
+    if a == b:
+        res, say = "Every one has a partner: same.", f"“{a} and {b}. No extra. They have the same.”"
+    else:
+        big_, sm = (na, nb) if a > b else (nb, na)
+        res, say = f"{big_} has {abs(a - b)} extra: {big_} has more. {sm} has fewer.", f"“{big_} has extra, so {big_} has more. {sm} has fewer.”"
+    return dict(concrete=[f"Make a row of {a} cubes for {na} and a row of {b} for {nb}, lined up from the left.", "Match each cube with a cube in the other row.", res],
+                visual=[f"Draw {a} dots in one row and {b} dots under them.", "Draw a line from each dot to a partner.", "Ring any dots with no partner."],
+                say=say, tools=[CMP(a, b), {"k": "objects", "items": [{"kind": "cube", "n": a, "color": "red"}, {"kind": "cube", "n": b, "color": "blue"}]}])
+
+
+_SUP = {
+    "prereq": [dict(concrete=["Line up 5 real cubes.", "Push each cube as you count it.", "Say the last number: 5."], visual=["Cross out each cube as you count.", "Write 5."],
+                    say="“The last number tells how many: 5.”", tools=[CT(5)]),
+               dict(concrete=["Make 2 piles: 3 balls and 5 balls.", "Count each pile.", "Point to the pile of 3: box A."], visual=["Put a dot on each ball as you count.", "A has 3 dots."],
+                    say="“Count each box. A has 3.”", tools=[{"k": "objects", "kind": "ball", "n": 3}, CT(5)]),
+               _m(2, 5, "2", "5")],
+    "ido": [_m(5, 7, "Ali", "Sara"), _m(4, 4, "Omar", "Huda"),
+            dict(concrete=["Make a row of 3 cubes for Jo.", "Make Mo's row: match 3, then add 1 more.", "Mo has 4: more than 3."],
+                 visual=["Draw 3 dots under Jo's cubes to match.", "Draw 1 more dot at the end.", "The extra dot shows more."], say="“Match Jo's 3, then add extra. Extra means more.”",
+                 tools=[CMP(3, 4), CT(4)])],
+    "wedo": [_m(5, 8), _m(3, 3, "Noor", "Ben", "stars"),
+             dict(concrete=["Put counters on a ten frame: 5 on top.", "Put 1 more below.", "Count: 6."], visual=["Draw 5 dots on the top row.", "Draw 1 dot below. Count: 6."],
+                  say="“5 and 1 more is 6. Stop at 6.”", tools=[TF(6)]),
+             _m(9, 6, "Mo", "Sam")],
+    "youdo": [_m(4, 7), _m(6, 3, "Ali", "Sara"), _m(5, 5, "Omar", "Huda"), _m(8, 6),
+              dict(concrete=["Make a row of 4 cubes for Ali.", "Make your row: match 4, then add 1 or 2 more.", "Count: 5 or 6."],
+                   visual=["Draw 4 dots to match Ali.", "Draw 1 more dot at the end."], say="“Match 4, then add extra. Extra means more.”", tools=[CMP(4, 5), CT(5)]),
+              dict(concrete=["Make a row of 7 counters for Omar.", "Make your row under it: stop before you match all 7.", "Count yours: fewer than 7."],
+                   visual=["Draw 7 dots for Omar.", "Draw your dots under them. Leave some with no partner."], say="“Omar has extra, so you have fewer.”", tools=[TF(7), CMP(7, 5)]),
+              dict(concrete=["Put a counter on 3 on a number track.", "Move to the numbers after 3 and before 6: 4 and 5."], visual=["Draw a track 1 to 10.", "Ring 3 and 6. Color the boxes between: 4, 5."],
+                   say="“More than 3 and fewer than 6: 4 or 5. Both clues are true.”", tools=[{"k": "numbertrack", "from": 1, "to": 10, "marker": 3}]),
+              dict(concrete=["Make a row of 5 cubes.", "Match each box's balls to the 5 cubes.", "Boxes with no extra and cubes left over: fewer than 5."],
+                   visual=["Draw 5 dots. Draw each box's balls under them.", "Ring the boxes that do not reach 5: A and C."], say="“3 and 2 are fewer than 5. 7 is more.”",
+                   tools=[CMP(3, 5), CMP(7, 5), CMP(2, 5)])],
+    "exit": [_m(6, 9), _m(5, 5, "Ali", "Sara")],
+}
+for _k, _lst in _SUP.items():
+    assert len(_lst) == len(L[_k]), (_k, len(_lst), len(L[_k]))
+    for _p, _s in zip(L[_k], _lst):
+        _g = _p["guide"]
+        if not _g.startswith('<div class="gtools"'): _g = _gd(tools=_s["tools"]) + _g
+        _p["guide"] = _g + _gd(support=_s)
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we count 6 stars.", steps=["Touch each star once.", "Count: 1 to 6.", "Write 6."],
+        point="The last number we say tells how many: 6.", ell="Frame: “There are 6 stars.”", tier2="Put a counter on each star.",
+        watch="Counting a star twice. Say: “Touch each one once.”", tools=[{"k": "objects", "kind": "star", "n": 6}],
+        support=dict(concrete=["Put a counter on each star.", "Move each counter to a ten frame as you count."], visual=["Cross out each star as you count.", "Write 6."],
+                     say="“The last number tells how many: 6.”", tools=[TF(6)])),
+    _gd(intro="In this box we find the number 7.", steps=["Read each number.", "Find 7.", "Circle 7."],
+        point="Each number has its own shape. 7 shows 7 things.", ell="Frame: “This is 7.”", tier2="Show 7 fingers, then find the card.",
+        watch="Circling 1 (looks like 7). Say: “7 has a line on top.”", tools=[{"k": "numcards", "from": 1, "to": 7}],
+        support=dict(concrete=["Hold up 7 fingers: 5 and 2.", "Trace a big 7 in the air.", "Find the card with 7."], visual=["Trace 7 with a finger: across, then down.", "Draw 7 dots next to it."],
+                     say="“This is 7. 5 and 2 more is 7.”", tools=[{"k": "fingers", "n": 7}, {"k": "numcards", "from": 1, "to": 7}])),
+    _gd(intro="In this box we count the cubes in a tower.", steps=["Start at the bottom.", "Touch each cube: 1 to 8.", "Write 8."],
+        point="Count each cube once, from the bottom up: 8.", ell="Frame: “There are 8 cubes.”", tier2="Build the same tower with real cubes.",
+        watch="Skipping a cube. Say: “Touch each one once.”", tools=[{"k": "objects", "kind": "cube", "n": 8}],
+        support=dict(concrete=["Build a tower of 8 real cubes.", "Take 1 cube off at a time and count."], visual=["Put a dot on each cube from the bottom.", "Count the dots: 8."],
+                     say="“The last number tells how many: 8.”", tools=[TF(8)])),
+    _gd(intro="In this box 4 balls and 1 more comes.", steps=["Count the balls: 4.", "1 more comes.", "Say the next number: 5."],
+        point="1 more is the next number: 4, then 5.", ell="Frame: “4 and 1 more is 5.”", tier2="Use 4 real balls or counters and add 1.",
+        watch="Writing 4. Say: “1 more came. Count again.”", tools=[CT(5)],
+        support=dict(concrete=["Put 4 counters on a ten frame.", "Add 1 counter.", "Count: 5."], visual=["Draw 4 dots.", "Draw 1 more dot. Count: 5."],
+                     say="“4 and 1 more is 5, the next number.”", tools=[TF(4), {"k": "numbertrack", "from": 1, "to": 6, "marker": 4}])),
+]

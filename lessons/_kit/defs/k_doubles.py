@@ -25,7 +25,7 @@ up8 = tfn(0, cell=44, write=True)   # QA g6: a smaller frame keeps the Extra Pra
 W4, WARM = w4([
     dict(q=f'Count the cubes.{vis(tower(6, 0, s=40))}{big("{B}")}', a="6", slide="Count the cubes.", strand="Counting", when="fluency"),
     wshape("square", ("circle", "square", "tri"), "the square (in the middle)"),
-    wcmp("smaller", [16, 11], 11),
+    wcmp("smaller", [9, 6], 6),   # qw7: compare within 10 (K.CC.C.7), was 16 and 11,
     wtrack("Write the number after 79.", [77, 78, 79, None], 80, strand="Count to 100", when="last week"),
 ])
 
@@ -254,3 +254,88 @@ from defs._kcap import pics_only as _pics_only, remove as _remove, wide_sents as
 _pics_only(L)
 # K cap: 1 sentence per problem except Double 5 (2 lines); 2 I Do (QA g6 above), 4 We Do, 5 You Do
 _remove(L, "youdo", [1, 2])       # double or not (as We Do 2) and hands 3 + 3 (as We Do 1)
+
+
+# ---- 26 Nov (qw7): Visual / concrete support card on every problem, warm-up teacher wording and tools
+def S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def add_support(L, cards):
+    for sec, lst in cards.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, s in zip(L[sec], lst):
+            p["guide"] = str(p["guide"]) + _gd(support=s)
+
+
+TWO = lambda n: {"k": "counters", "n": 2 * n, "rows": n}
+add_support(L, {
+    "prereq": [
+        S(["Put a counter on each dot.", "Move each counter as you count: 1 to 5."], ["Draw 5 dots.", "Tick each dot as you count."],
+          "“The last number tells how many: 5.”", [{"k": "dotcards", "n": 5}]),
+        S(["Put 4 red counters in a row.", "Put 1 yellow counter at the end.", "Count them all: 5."], ["Draw 4 dots and 1 dot.", "Count all the dots: 5."],
+          "“4 and 1 more is 5. We count them all.”", [{"k": "counters", "n": 5}, TFK(5)]),
+        S(["Hold up 5 fingers and 2 fingers.", "Say 5 for the full hand.", "Count on: 6, 7."], ["Draw a hand of 5 and 2 fingers.", "Write 5, then 6, 7."],
+          "“A full hand is 5. Count on from 5: 6, 7.”", [FING(7)]),
+    ],
+    "ido": [
+        S(["Put 5 counters on the top row of a ten frame.", "Put 5 on the bottom row.", "The rows are the same. Count all: 10."],
+          ["Draw a ten frame.", "Draw 5 dots on top and 5 below.", "The frame is full: 10."], "“5 and the same again is 10. Double 5 is 10.”", [TFK(10), DOTS(5, 5)]),
+        S(["Make a row of 7 red cubes.", "Make a row of 7 blue cubes under it.", "Match them in pairs. Count all: 14."],
+          ["Draw 2 rows of 7 dots.", "Draw lines to pair them.", "Count on from 7: 8 to 14."], "“Each row is 7, the same. Double 7 is 14.”", [TWO(7), {"k": "numbertrack", "from": 7, "to": 14, "marker": 7}]),
+    ],
+    "wedo": [
+        S(["Show 2 fingers on each hand.", "Put the hands together.", "Count all: 4."], ["Draw 2 dots and 2 dots.", "Count all: 4."], "“2 and the same again is 4. Double 2 is 4.”", [FING(4), DOTS(2, 2)]),
+        S(["Put a counter on each dot: 3 and 4.", "Pair the counters across.", "1 is left over: not the same."], ["Draw 3 dots and 4 dots in 2 rows.", "Draw lines to pair them. 1 has no partner."],
+          "“1 is left over, so they are not the same. Not a double.”", [DOTS(3, 4), {"k": "counters", "n": 7, "rows": 4}]),
+        S(["Put 4 counters on top and 4 below.", "Count all: 8.", "44 is a big number. 8 is not 44."], ["Draw 4 dots and 4 dots.", "Count all: 8."],
+          "“Double 4 is 4 and 4 more: 8. We count them, we do not write 4 twice.”", [TFK(8), DOTS(4, 4)]),
+        S(["Put 3 counters on the top row.", "Put the same, 3, on the bottom row.", "Count all: 6."], ["Draw 3 dots on top.", "Draw 3 dots below. Count: 6."],
+          "“The same on each row is a double. Double 3 is 6.”", [TFK(6), TWO(3)]),
+    ],
+    "youdo": [
+        S(["Put 1 counter on each side.", "Count all: 2."], ["Draw 1 dot and 1 dot.", "Count: 2."], "“1 and the same again is 2.”", [DOTS(1, 1), FING(2)]),
+        S(["Put counters on each domino.", "Pair the counters across each one.", "Only 4 and 4 have none left over."], ["Draw each domino's dots in 2 rows.", "Pair them. Ring the one with no extra."],
+          "“A double has the same on both sides: 4 and 4.”", [DOTS(4, 4), DOTS(2, 3), DOTS(1, 5)]),
+        S(["Take 4 counters.", "Share them into 2 rows, 1 at a time.", "Each row has 2."], ["Draw 4 dots in 2 rows, the same.", "Count 1 row: 2."],
+          "“4 is 2 and 2. Double 2 is 4.”", [TFK(4), TWO(2)]),
+        S(["Hold 2 empty cups.", "No counters in each cup.", "Count all: 0."], ["Draw 2 empty boxes.", "Count the dots: 0."], "“0 and 0 more is still 0.”", [DOTS(0, 0)]),
+        S(["Fill a ten frame with 10 counters.", "Count 1 row: 5.", "The other row is the same: 5."], ["Draw a full ten frame.", "Ring 1 row: 5."],
+          "“10 is 5 and 5. Double 5 is 10.”", [TFK(10), TWO(5)]),
+        S(["Put 1 counter for Mo.", "Double it: put 1 more. Count: 2.", "Mo has 3, not 2."], ["Draw 1 cookie and 1 more: 2.", "Draw Mo's 3 cookies. Compare."],
+          "“Double 1 is 2. 3 is not the same again, so Mo is wrong.”", [DOTS(1, 1), {"k": "counters", "n": 3}]),
+    ],
+    "exit": [
+        S(["Make a row of 6 counters.", "Make the same row of 6 below.", "Count all: 12."], ["Draw 2 rows of 6 dots.", "Count on from 6: 7 to 12."],
+          "“6 and the same again is 12. Double 6 is 12.”", [TWO(6)]),
+        S(["Take 8 counters.", "Share them into 2 rows: 4 and 4.", "Count 1 row: 4."], ["Draw 8 dots in 2 rows.", "Count 1 row: 4."],
+          "“8 is 4 and 4. Double 4 is 8.”", [TFK(8), TWO(4)]),
+    ],
+})
+
+CUBE6 = {"k": "objects", "kind": "cube", "n": 6, "color": "green"}
+SH3 = {"k": "shapes2d", "shapes": ["circle", "square", "triangle"], "hideNames": True}
+L["warm4_guides"] = [
+    _gd(intro="In this box we count cubes.", steps=["Touch each cube once.", "Say one number for each cube.", "Write the last number: 6."],
+        point="The last number we say tells how many: 6.", ell="Frame: “There are 6 cubes.”", tier2="Build the same tower with real cubes. Count them.",
+        watch="Counting a cube twice. Response: “Touch each cube once.”", tools=[CUBE6],
+        support=S(["Build a tower of 6 cubes.", "Take each cube off as you count: 1 to 6."], ["Draw 6 squares in a tower.", "Tick each one as you count."],
+                  "“The last number tells how many: 6.”", [CUBE6])),
+    _gd(intro="In this box we find the square.", steps=["Look at the 3 shapes.", "Find 4 straight sides, all the same.", "Circle the square."],
+        point="A square has 4 straight sides that are the same length and 4 corners.", ell="Frame: “This is a square. It has 4 sides.”",
+        tier2="Trace each shape with a finger. Count the sides.", watch="Circling the triangle. Response: “Count the sides: 3 or 4?”", tools=[SH3],
+        support=S(["Hold a circle, a square and a triangle block.", "Run a finger round each. Count the sides."], ["Draw a square.", "Number its 4 sides."],
+                  "“4 sides, all the same: a square.”", [{"k": "shapes2d", "shapes": ["circle", "square", "triangle"], "show": ["sides"]}])),
+    _gd(intro="In this box we find the smaller number.", steps=["Read 9 and 6.", "Find them on a number track.", "6 comes first: circle 6."],
+        point="On a number track the smaller number comes first. 6 is less than 9.", ell="Frame: “6 is smaller than 9.”", tier2="Build towers of 9 and 6. Which is shorter?",
+        watch="Circling 9. Response: “Smaller means less. Which tower is shorter?”", tools=[{"k": "compare", "a": 9, "b": 6}],
+        support=S(["Build a tower of 9 cubes and a tower of 6.", "Stand them side by side.", "The shorter tower is 6: smaller."], ["Draw a track 0 to 10.", "Ring 6 and 9. 6 comes first."],
+                  "“The smaller number has fewer: 6.”", [{"k": "compare", "a": 9, "b": 6}, {"k": "numbertrack", "from": 0, "to": 10}])),
+    _gd(intro="In this box we find the number after 79.", steps=["Read 77, 78, 79.", "Say the next number.", "Write 80."],
+        point="After 79 comes 80: the ones start again and we have 8 tens.", ell="Frame: “After 79 comes 80.”", tier2="Point along the hundred square: 77, 78, 79, 80.",
+        watch="Writing 710 or 70. Response: “Count on the hundred square: after 79 is the next row.”", tools=[{"k": "hundred", "shade": [77, 78, 79], "window": [71, 90]}],
+        support=S(["Make 7 bundles of 10 straws and 9 ones.", "Add 1 more one: 10 ones make a new bundle.", "Now 8 bundles: 80."], ["Point along the hundred square row: 77, 78, 79.", "Go to the next row: 80."],
+                  "“10 ones make a new ten. 79 and 1 more is 80.”", [{"k": "bundles", "tens": 7, "ones": 9}, {"k": "hundred", "shade": [79, 80], "window": [71, 90]}])),
+]

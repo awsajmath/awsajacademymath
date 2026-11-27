@@ -16,10 +16,10 @@ COL = lambda op, a, b: {"k": "column", "op": op, "a": a, "b": b}
 
 WARM4 = [
     calc("8 × 7 =", "56", "Multiplication facts", "fluency"),
-    Wm(wq("Round 3.46 to 1 decimal place.") + fr("{B}"), "3.5", "Round 3.46 to 1 decimal place.", "Rounding decimals", "last week"),
+    Wm(wq("Round 346 to the nearest 10.") + fr("{B}"), "350", "Round 346 to the nearest 10.", "Rounding", "earlier grade"),
     Wm(wq("A rectangle is 8 cm long and 5 cm wide. Find the perimeter.") + fr("{B} cm"), "26 cm",
        "A rectangle is 8 cm by 5 cm. Find the perimeter.", "Perimeter", "last month"),
-    dict(q='<p class="big">3,456 + 2,378</p>', a="5,834", slide="3,456 + 2,378 = ___ (column method)", strand="Add 4-digit numbers",
+    dict(q='<p class="big">456 + 378</p>', a="834", slide="456 + 378 = ___ (column method)", strand="Add 3-digit numbers",
          when="last term", calc=True),
 ]
 
@@ -80,7 +80,7 @@ L = dict(
     ],
 )
 L["student_intro"] = "In this lesson we will use facts we know to add and subtract decimals. We keep tenths with tenths and hundredths with hundredths."
-finish_warm(L, WARM4, "Give a multiplication chart for box 1, a number line from 3.4 to 3.5 for box 2, squared paper for box 3 and place value counters for box 4.")
+finish_warm(L, WARM4, "Give a multiplication chart for box 1, a number line from 340 to 350 for box 2, squared paper for box 3 and place value counters for box 4.")
 
 L["guide_src"] = "Guide D · WRM Y5 · Summer · Block 3 · Step 1 · Use known facts to add and subtract decimals within 1"
 L["guide_url"] = "https://drive.google.com/file/d/1OKzsjDN1MyikIObrnq72wlxhpOci1ued/view"
@@ -89,7 +89,7 @@ L["guide"] = guide(
     dnm="0.4 is 4 tenths (40 hundredths), not 4 hundredths: 0.5 + 0.12 = 0.62, not 0.17. Add or subtract the same units only.",
     model="A place value table (ones, tenths, hundredths) beside the known fact (3 + 4 = 7, so 0.3 + 0.4 = 0.7); a hundred square for hundredths.",
     avoid="The column algorithm with regrouping across 1 (next steps); lining digits up by eye; “carry”.",
-    strands=["multiplication facts (fluency)", "rounding decimals (last week)", "perimeter (last month)", "add 4-digit numbers (last term)"],
+    strands=["multiplication facts (fluency)", "rounding (earlier grade)", "perimeter (last month)", "add 3-digit numbers (last term)"],
     checks=["In 0.34 the 3 is 3 tenths.", "1 tenth = 10 hundredths.", "34 + 15 = 49."],
     gate="if students cannot say what each decimal digit is worth, put 0.56 in place value counters first, then take away 2 tenths, then 2 hundredths.",
     vocab=[("tenths", "1 whole split into 10 equal parts: 0.1"), ("hundredths", "1 whole split into 100 equal parts: 0.01"),
@@ -187,3 +187,106 @@ attach(L, {
           "Writing 0.17. Note it.", reveals="Lines up place value."),
     ],
 })
+
+
+# ---- 27 Nov (QA qw7): Visual / concrete support card on every problem, warm-up wording and tools (pre-loaded)
+from lessons import _gd as _gd0
+
+
+def _sup(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _add_support(L, sup):
+    for sec, lst in sup.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, s in zip(L[sec], lst):
+            g = p.get("guide", "")
+            kw = dict(getattr(g, "kw", {}) or {})
+            if kw:
+                kw.setdefault("tools", s["tools"]); kw["support"] = s
+                p["guide"] = gd(**kw)
+            else:
+                p["guide"] = g + _gd0(support=s)
+
+
+NLT = lambda marks: {"k": "numberline", "from": 0, "to": 1, "step": 0.1, "decimals": 1, "labels": "all", "marks": marks}
+_add_support(L, {
+    "prereq": [
+        _sup(["Build 0.34 with counters: 3 tenths, 4 hundredths.", "Point to the 3: it is in the tenths column."], ["O | t | h chart: 0, 3, 4. Circle the tenths column."],
+             "“The column tells us what the 3 is worth.”", [PV("0.34")]),
+        _sup(["Lay 10 hundredths counters.", "Swap them for 1 tenth counter."], ["Hundred grid: 1 column is 10 small squares."], "“10 hundredths make 1 tenth.”", [DG(10)]),
+        _sup(["Build 34 and 15 with base 10.", "Join the tens: 4. Join the ones: 9. 49."], ["Number line: 34, jump 10 to 44, jump 5 to 49."],
+             "“Tens with tens, ones with ones.”", [{"k": "numberline", "from": 30, "to": 50, "step": 1, "open": True, "jumps": [[34, 44, "+10"], [44, 49, "+5"]]}]),
+    ],
+    "ido": [
+        _sup(["Lay 3 tenth strips, then 4 more.", "Count the tenth strips: 7. 0.7."], ["Tenths number line 0 to 1: jump 0.3, then 0.4."],
+             "“3 tenths and 4 tenths make 7 tenths, like 3 and 4 make 7.”", [NLT([0.3, 0.7]), {"k": "fractionbar", "den": 10, "shaded": 7}]),
+        _sup(["Cover 34 squares of a hundred grid with blue counters, 15 with yellow.", "Count all: 49 hundredths."], ["Shade 34 and 15 in 2 colors. Count: 49."],
+             "“34 hundredths and 15 hundredths make 49 hundredths.”", [DG(34, 15)]),
+        _sup(["Build 0.56: 5 tenths, 6 hundredths.", "Take away 1 tenth and 2 hundredths.", "4 tenths and 4 hundredths are left: 0.44."],
+             ["O | t | h table: 0.56 above 0.12. Subtract each column."], "“Hundredths from hundredths, tenths from tenths.”", [PV("0.56"), DG(56)]),
+    ],
+    "wedo": [
+        _sup(["Cover 2 squares blue and 6 squares yellow on a hundred grid.", "Count: 8 hundredths."], ["Shade 2 and 6 small squares. 0.08."],
+             "“Hundredths stay hundredths.”", [DG(2, 6)]),
+        _sup(["Lay 8 tenth strips.", "Take away 3. Count: 5 tenths."], ["Part-whole model: whole 0.8, parts 0.3 and 0.5."],
+             "“8 tenths take away 3 tenths is 5 tenths.”", [{"k": "partwhole", "whole": 0.8, "parts": [0.3, "?"]}, NLT([0.3, 0.8])]),
+        _sup(["Build 0.15 and 0.4 with counters.", "0.4 is 4 tenths: put them in the tenths column.", "Count: 5 tenths, 5 hundredths: 0.55."],
+             ["Hundred grid: shade 15, then 4 more columns (40)."], "“0.4 is 4 tenths, 40 hundredths, not 4 hundredths.”", [DG(15, 40), PV("0.55")]),
+        _sup(["Cover 14 and 36 squares: 50 hundredths.", "Swap each 10 hundredths for 1 tenth: 5 tenths."], ["Hundred grid: shade 14 and 36. Count the full columns: 5."],
+             "“10 hundredths make 1 tenth. 50 hundredths is 5 tenths.”", [DG(14, 36)]),
+    ],
+    "youdo": [
+        _sup(["Lay 5 tenth strips, then 3 more. Count: 8 tenths."], ["Tenths number line: jump 0.5, then 0.3."], "“5 and 3 make 8, so 5 tenths and 3 tenths make 8 tenths.”", [NLT([0.5, 0.8])]),
+        _sup(["Cover 23 and 41 squares in 2 colors.", "Count: 64 hundredths."], ["Shade 23 and 41. Count the columns, then the squares."], "“23 + 41 = 64, so 0.23 + 0.41 = 0.64.”", [DG(23, 41)]),
+        _sup(["Cover 9 squares. Take 4 away.", "5 hundredths are left."], ["Shade 9 small squares. Cross out 4."], "“9 − 4 = 5, so 9 hundredths − 4 hundredths = 5 hundredths.”", [DG(9)]),
+        _sup(["Build 0.67 with counters.", "Take away 2 tenths and 5 hundredths: 0.42."], ["O | t | h table: 0.67 above 0.25. Subtract each column."],
+             "“67 − 25 = 42, so 0.67 − 0.25 = 0.42.”", [PV("0.67"), DG(67)]),
+        _sup(["Build 0.45. Add 3 tenth counters to the tenths column.", "7 tenths, 5 hundredths: 0.75."], ["Hundred grid: shade 45, then 3 more columns."],
+             "“0.3 is 3 tenths. Tenths with tenths.”", [DG(45, 30), PV("0.45")]),
+        _sup(["Make each sum with counters.", "Which ones make 6 tenths and 0 hundredths?"], ["Hundred grid for each: shade both parts. Which make 60 squares?"],
+             "“0.6 is 60 hundredths. Check all 4.”", [DG(20, 40), DG(25, 35)]),
+        _sup(["Cover 75 squares: the juice.", "Take away 2 columns (0.2): 55.", "Take away 15 squares: 40, that is 0.4."],
+             ["Bar model: whole 0.75, parts 0.2, 0.15 and ?."], "“Take away one drink, then the other.”",
+             [DG(75), {"k": "barmodel", "mode": "partwhole", "whole": 0.75, "parts": [0.2, 0.15, "?"], "unit": "L", "answer": 0.4}]),
+        _sup(["Build 0.63.", "Take away 1 tenth counter: 5 tenths, 3 hundredths: 0.53."], ["Hundred grid: shade 63, cross out 1 column (10)."],
+             "“0.1 is 1 tenth, 10 hundredths. Ron took 1 hundredth.”", [PV("0.63"), DG(63)]),
+    ],
+    "exit": [
+        _sup(["Cover 56 and 12 squares in 2 colors.", "Count: 68 hundredths."], ["Shade 56 and 12. Count: 68."], "“56 + 12 = 68, so 0.56 + 0.12 = 0.68.”", [DG(56, 12)]),
+        _sup(["Build 0.12. Add 5 tenth counters to the tenths column.", "6 tenths, 2 hundredths: 0.62."], ["Hundred grid: shade 12, then 5 more columns."],
+             "“0.5 is 5 tenths. Tenths with tenths.”", [DG(12, 50), PV("0.62")]),
+    ],
+})
+
+L["warm4_guides"] = [
+    gd(intro="In this box we multiply 8 × 7.", steps=["Think 8 groups of 7.", "5 sevens are 35. 3 sevens are 21.", "35 + 21 = 56."],
+       point="8 × 7 is 8 groups of 7: 35 + 21 = 56.", ell="Frame: “8 groups of 7 is 56.”",
+       tier2="Read down the 7 column of the multiplication chart to row 8.", watch="Writing 54 or 63. Response: “5 sevens and 3 sevens.”",
+       tools=[{"k": "multchart", "col": 7, "hit": [8, 7]}],
+       support=_sup(["Make 8 rows of 7 counters.", "Count 5 rows: 35. Then 3 rows: 21. 56."], ["Draw an 8 by 7 array. Split it after 5 rows."],
+                    "“5 sevens and 3 sevens.”", [{"k": "array", "rows": 8, "cols": 7, "split": 5, "showTotal": True}])),
+    gd(intro="In this box we round 346 to the nearest 10.", steps=["Name the tens: 340 and 350.", "Halfway is 345.", "346 is after halfway: 350."],
+       point="346 is between 340 and 350 and past halfway, so it is closer to 350.", ell="Frame: “346 is closer to 350.”",
+       tier2="Count the jumps: 6 back to 340, 4 on to 350.", watch="Writing 340. Response: “Which ten is closer?”",
+       tools=[{"k": "numberline", "from": 340, "to": 350, "step": 1, "labels": "all", "marks": [345, 346]}],
+       support=_sup(["Build 346: 3 hundreds, 4 tens, 6 ones.", "4 more ones make 350. 6 ones back make 340.", "4 is fewer: 350."], ["Number line 340 to 350. Mark 345 and 346."],
+                    "“After halfway, so it rounds to the next ten.”", [{"k": "numberline", "from": 340, "to": 350, "step": 1, "labels": "all", "marks": [345, 346]}])),
+    gd(intro="In this box we find the perimeter of a rectangle.", steps=["The sides are 8, 5, 8 and 5 cm.", "8 + 5 + 8 + 5 = 26.", "Write 26 cm."],
+       point="Perimeter is the distance all the way around: 2 long sides and 2 short sides, 26 cm.", ell="Frame: “The perimeter is 26 cm.”",
+       tier2="Draw it on squared paper and count round the edge.", watch="Writing 13 (2 sides) or 40 (the area). Response: “Go all the way round: 4 sides.”",
+       tools=[{"k": "grid", "cols": 10, "rows": 7}],
+       support=_sup(["Make the rectangle with straws: 2 of 8 cm, 2 of 5 cm.", "Lay them end to end on a ruler: 26 cm."], ["Draw it on cm squared paper. Label all 4 sides. Add them."],
+                    "“Perimeter is all the way around.”", [{"k": "grid", "cols": 10, "rows": 7}, {"k": "ruler", "unit": "cm", "length": 30, "start": 0, "end": 26}])),
+    gd(intro="In this box we add 456 + 378.", steps=["Ones: 6 + 8 = 14. Write 4, regroup 1 ten.", "Tens: 5 + 7 + 1 = 13. Write 3, regroup 1 hundred.", "Hundreds: 4 + 3 + 1 = 8. Write 834."],
+       point="10 ones make 1 ten and 10 tens make 1 hundred, so we regroup twice.", ell="Frame: “10 ones make 1 ten.”",
+       tier2="Base 10 on a place value chart.", watch="Writing 7,214. Response: “Can a column hold 14?”",
+       tools=[{"k": "column", "op": "+", "a": 456, "b": 378}],
+       support=_sup(["Build 456 and 378 with base 10.", "Join the ones: 14, swap 10 for a ten. Join the tens: 13, swap 10 for a hundred.", "Count: 834."],
+                    ["Column method on grid paper with the regrouped 1s written small."], "“A column of 10 or more: regroup.”",
+                    [{"k": "column", "op": "+", "a": 456, "b": 378}])),
+]
+for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g

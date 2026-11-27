@@ -229,3 +229,102 @@ upgrade(L, {
    "Touch each counter as you count; say the pattern aloud, “circle, square”; cover 1 counter and count again; count on from 10 along the line.",
    learn=dict(intro="In this part we learn 3 words: greater than, less than, equal to.",
               point="Further along the line is greater. Compare the tens first, then the ones: a number with more tens is greater."))
+
+# ---- 26 Nov (qw7 b08): Visual / concrete support card on every problem, warm-up teacher wording and tools
+
+
+def S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def add_support(L, cards):
+    for sec, lst in cards.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, s in zip(L[sec], lst):
+            p["guide"] = _gd(**{**p["guide"].kw, "support": s})
+
+
+BU = lambda t, o=0: {"k": "bundles", "tens": t, "ones": o}
+
+
+def C20(a, b, word):
+    """compare a and b to 20 with ten frames and the number line"""
+    return S([f"Build {a} and {b} on 2 ten frames each.", "Compare the full tens first, then the ones.", f"Say: “{a} is {word} {b}.”"],
+             [f"Draw a line 0 to 20. Ring {a} and {b}.", "The number further along is greater."],
+             f"“{a} is {word} {b}. Further along the line is greater.”", [TF20(a), TF20(b), NL(a, b)])
+
+
+L["exit"][0]["guide"] = _gd(**{**L["exit"][0]["guide"].kw, "tools": [CMP(15, 13), NL(15, 13)]})
+L["exit"][1]["guide"] = _gd(**{**L["exit"][1]["guide"].kw, "tools": [NL(12, 15), TF20(12), TF20(15)]})
+add_support(L, {
+    "prereq": [
+        S(["Fill 1 ten frame. Put 6 counters on the next.", "Say 10, then count on: 11 to 16."], ["Draw a full frame and 6 dots.", "Write 10 under the full frame. Count on."],
+          "“1 full ten and 6 more is 16.”", [TF20(16), BU(1, 6)]),
+        S(["Build towers of 3 and 8 cubes.", "Stand them side by side. Match the cubes: 5 left over."], ["Draw 3 squares and 8 squares side by side.", "Ring the taller tower."],
+          "“8 cubes is more than 3 cubes.”", [CMP(3, 8)]),
+        S(["Build towers of 6 and 9 cubes.", "Stand them side by side."], ["Draw a track 0 to 10.", "Ring 6 and 9. 9 is further along."], "“9 comes later when we count, so 9 is bigger.”",
+          [CMP(6, 9), {"k": "numbertrack", "from": 0, "to": 10}]),
+    ],
+    "ido": [
+        C20(17, 13, "greater than"),
+        S(["Make a floor number line 10 to 20.", "Stand on 13. Walk on to 19."], ["Draw a line 10 to 20.", "Ring 13 and 19. 19 is further along."],
+          "“19 is further along, so 19 is greater. 13 is less than 19: 13 &lt; 19.”", [NL(13, 19), CMP(13, 19)]),
+    ],
+    "wedo": [
+        C20(18, 10, "greater than"),
+        S(["Match the word card twenty to the number card 20.", "Build 20 twice on ten frames: same."], ["Write 20 under the word twenty.", "Draw 2 full frames for each."],
+          "“twenty is 20. Same number: equal to.”", [TF20(20, 20), CMP(20, 20)]),
+        S(["Build 19 and 20 on ten frames.", "20 fills both frames. 19 has 1 empty box."], ["Draw a line 10 to 20. Ring 19 and 20.", "20 is further along."],
+          "“19 is less than 20: 19 &lt; 20. The open side faces 20.”", [TF20(19), TF20(20), CMP(19, 20)]),
+        S(["Make a floor line 10 to 20.", "Put a cone on 12 and on 17.", "Stand on a number between them."], ["Draw a line 10 to 20. Ring 12 and 17.", "Color the numbers between: 13, 14, 15, 16."],
+          "“More than 12 and fewer than 17 is a number between them.”", [NL(12, 17)]),
+    ],
+    "youdo": [
+        C20(18, 11, "greater than"),
+        S(["Put a counter on 12 and on 19 on a floor line.", "Walk from 10 to each counter."], ["Draw a line 10 to 20.", "Ring 12 and 19. 19 is further along."],
+          "“Further along is greater: 19.”", [NL(12, 19), CMP(12, 19)]),
+        C20(8, 16, "less than"),
+        S(["Build 1 ten and 3 ones with a rod and cubes: 13.", "Build 14 next to it.", "Compare the ones: 3 and 4."], ["Write 13 for 1 ten and 3 ones.", "Draw a line. Ring 13 and 14."],
+          "“1 ten and 3 ones is 13. 13 is less than 14.”", [BU(1, 3), CMP(13, 14)]),
+        C20(9, 11, "less than"),
+        S(["Match the cards fifteen, 9, twenty, 10 to number cards.", "Put them on a floor line 0 to 20."], ["Write 15 and 20 under the words.", "Ring them on a line. Find the one furthest along."],
+          "“twenty is 20. 20 is the greatest.”", [{"k": "numberline", "from": 0, "to": 20, "marks": [15, 9, 20, 10]}]),
+        S(["Put a counter on 17 on a line.", "Choose any number before it.", "Do the same for 13."], ["Draw a line 0 to 20. Ring 17 and 13.", "Color a number before each."],
+          "“Any number before 17 is less than 17. There are many right answers.”", [NL(17, 13)]),
+        S(["Build 8 on 1 ten frame: no full ten.", "Build 14: 1 full ten and 4."], ["Draw 8 dots and 14 dots on ten frames.", "Ring the full ten in 14."],
+          "“14 has a full ten. 8 has no ten. 14 is greater. Tiny looked only at the ones.”", [TF20(8), TF20(14), CMP(8, 14)]),
+    ],
+    "exit": [
+        C20(15, 13, "greater than"),
+        C20(12, 15, "less than"),
+    ],
+})
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we count 8 counters.", steps=["Touch each counter once.", "Say one number for each.", "Write the last number: 8."],
+        point="The last number we say tells how many. 8 is 5 and 3 more on the ten frame.", ell="Frame: “There are 8 counters.”",
+        tier2="Count the row of 5, then count on: 6, 7, 8.", watch="Counting a counter twice. Response: “Touch each one once.”",
+        tools=[{"k": "tenframe", "count": 8}],
+        support=S(["Put 8 counters on a ten frame.", "Count the top row: 5. Count on: 6, 7, 8."], ["Draw 8 dots on a ten frame.", "Tick each dot as you count."],
+                  "“A full row is 5. 5 and 3 more is 8.”", [{"k": "tenframe", "count": 8}])),
+    _gd(intro="In this box we find what comes next in a pattern.", steps=["Say the pattern: circle, square, circle, square.", "Say what comes next: circle.", "Draw a circle."],
+        point="A pattern repeats. The unit is circle, square, so a circle comes next.", ell="Frame: “Next is a circle.”",
+        tier2="Build the pattern with real shapes and say it aloud.", watch="Drawing a square. Response: “Say the pattern again. What comes after square?”",
+        tools=[{"k": "patternmaker", "pattern": "AB", "repeats": 2, "blanks": 1, "items": "shapes"}],
+        support=S(["Lay circle, square, circle, square blocks.", "Say it aloud and clap each one.", "Put the next block: circle."], ["Draw the pattern.", "Ring each circle, square unit."],
+                  "“Circle, square repeats. After square comes circle.”", [{"k": "patternmaker", "pattern": "AB", "repeats": 2, "blanks": 1, "items": "shapes"}])),
+    _gd(intro="In this box we take away 1 from 9.", steps=["Count the counters: 9.", "1 is taken away.", "Count what is left: 8."],
+        point="Taking away 1 leaves 1 less: 8.", ell="Frame: “9 take away 1 is 8.”",
+        tier2="Use 9 real counters. Take 1 off.", watch="Writing 10. Response: “Take away makes fewer.”",
+        tools=[{"k": "tenframe", "count": 9}, {"k": "numbertrack", "from": 5, "to": 10, "marker": 9, "hide": [8]}],
+        support=S(["Put 9 counters on a ten frame.", "Take 1 off. Count what is left: 8."], ["Draw 9 dots.", "Cross out 1. Count the rest: 8."], "“9 take away 1 leaves 8.”",
+                  [{"k": "tenframe", "count": 9}, {"k": "numbertrack", "from": 5, "to": 10, "marker": 9, "hide": [8]}])),
+    _gd(intro="In this box we read a number line.", steps=["Find 10 at the start.", "Count the ticks: 11 to 16.", "Write 16."],
+        point="Each tick is 1 more. We count on from 10 to the arrow.", ell="Frame: “The arrow is on 16.”",
+        tier2="Put a finger on 10 and hop along the ticks.", watch="Writing 15 or 17. Response: “Count each tick once.”",
+        tools=[{"k": "numberline", "from": 10, "to": 20, "labels": "ends", "marks": [{"at": 16, "show": "?"}], "answer": 16}],
+        support=S(["Make a floor line 10 to 20 with tape.", "Stand on 10. Hop and count: 11 to 16."], ["Draw a line 10 to 20 with ticks.", "Hop from 10 to the arrow, counting each tick."],
+                  "“6 hops after 10 is 16.”", [{"k": "numberline", "from": 10, "to": 20, "labels": "ends", "marks": [{"at": 16, "show": "?"}], "answer": 16}, TF20(16)])),
+]

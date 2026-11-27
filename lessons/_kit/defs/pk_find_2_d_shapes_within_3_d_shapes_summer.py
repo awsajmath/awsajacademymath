@@ -181,3 +181,84 @@ attach(L,
             watch="Circles the triangle (the side view of a cone), or calls the face a cone. Note it; do not correct during the exit ticket."),
     ])
 set_warm(L, "find2d")
+
+
+# ---- qw7 (26 Nov additions): Visual / concrete support card on every problem; warm4_guides
+def _S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _add26(L, cards):
+    for sec, lst in cards.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, sup in zip(L[sec], lst):
+            p["guide"] = str(p.get("guide", "")) + _gd(support=sup)
+
+
+_3 = lambda *k: {"k": "shapes3d", "shapes": list(k), "show": ["faces2d"]}
+_2 = lambda *k: {"k": "shapes2d", "shapes": list(k), "show": ["sides"]}
+_add26(L, {
+    "prereq": [
+        _S(["Give a real tin, a cube and a cone.", "Feel each one for flat square faces.", "Hold up the cube."], ["Point to each shape.", "Find the one with all square faces. Circle it."],
+           "“All its faces are squares: a cube.”", [_3("cylinder", "cube", "cone")]),
+        _S(["Give a circle, a triangle and a square card.", "Run a finger along each side and count.", "The square has 4 sides, all the same."], ["Point to each shape.", "Count the sides. Circle the one with 4."],
+           "“4 sides, all the same: a square.”", [_2("circle", "triangle", "square")]),
+    ],
+    "ido": [
+        _S(["Put a cube and a tin in a feely bag.", "Feel for flat square faces.", "Take out the cube. Press a face in dough: a square."], ["Draw around a cube face on paper.", "Look: a square."],
+           "“Square faces, so it is a cube.”", [_3("cube"), _2("square")]),
+        _S(["Put a box (cuboid) and a cube in the feely bag.", "Feel for long flat faces.", "Take out the box. Draw around a face: a rectangle."], ["Trace the long sides, then the short sides of a face.", "It is a rectangle."],
+           "“Rectangle faces, so it is a cuboid.”", [_3("cuboid", "cube"), _2("rectangle")]),
+    ],
+    "wedo": [
+        _S(["Give a real tin. Touch the top and the bottom: 2 flat circles.", "Roll it: the side is curved."], ["Point to the cube, the tin and the pyramid.", "Find 2 circle faces: the tin."],
+           "“2 circle faces and a curved side: a cylinder.”", [_3("cube", "cylinder", "square pyramid"), _2("circle")]),
+        _S(["Press a cube face in paint or dough.", "Lift it and look at the mark."], ["Draw around a cube face.", "Count the sides: 4, all the same."],
+           "“The flat face prints a square.”", [_3("cube"), _2("square")]),
+        _S(["Press the flat end of a cone in dough: a circle.", "Press the point: just a dot."], ["Draw around the bottom of a cone.", "Look: a circle."],
+           "“Only the flat face prints a shape: a circle.”", [_3("cone"), _2("circle")]),
+        _S(["Press a tin and a box in dough.", "Put each one next to its mark."], ["Point to the tin, then the circle print.", "Point to the box, then the rectangle print."],
+           "“The tin prints a circle. The box prints a rectangle.”", [_3("cylinder", "cuboid"), _2("circle", "rectangle")]),
+    ],
+    "youdo": [
+        _S(["Press a real cube in dough.", "Lay circle, square and triangle cards by the mark. Which is the same?"], ["Count the sides of a cube face: 4.", "Circle the square."],
+           "“A cube face is a square.”", [_3("cube"), _2("circle", "square", "triangle")]),
+        _S(["Press the top of a real tin in dough.", "Lay the shape cards by the mark. Which is the same?"], ["Trace the top of the tin: round, no corners.", "Circle the circle."],
+           "“The flat top of a tin is a circle.”", [_3("cylinder"), _2("square", "triangle", "circle")]),
+        _S(["Give a cube, a tin and a pyramid.", "Feel each face. Find the pointy triangle faces."], ["Point to each 3-D shape.", "Find the triangle faces. Circle the pyramid."],
+           "“The pyramid has triangle faces.”", [_3("cube", "cylinder", "square pyramid"), _2("triangle")]),
+        _S(["Press a real box in dough.", "Look at the mark: long and short sides."], ["Draw around a face of a box.", "Then draw a rectangle in the box."],
+           "“The box has rectangle faces, so it prints a rectangle.”", [_3("cuboid"), _2("rectangle")]),
+    ],
+    "exit": [
+        _S(["Feel a real cone. Find the flat end.", "Press it in dough: a circle."], ["Point to the bottom of the cone.", "Circle the circle."],
+           "“The flat face of a cone is a circle.”", [_3("cone"), _2("square", "triangle", "circle")]),
+    ],
+})
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we count the counters.", steps=["Touch each counter.", "Say one number for each.", "The last number is how many: 9."],
+        point="The last number we say tells how many: 9.", ell="Frame: “There are 9 counters.”", tier2="Count the empty box too: 1 more makes 10.",
+        watch="Counting the empty box. Response: “Count only the counters.”", tools=[{"k": "tenframe", "count": 9}],
+        support=_S(["Put 9 counters in a real ten frame.", "Touch and count: 1 to 9.", "1 box is empty."], ["Cross off each counter as you count.", "Say the last number."],
+                   "“9 counters: 1 less than a full ten frame.”", [{"k": "tenframe", "count": 9}, {"k": "fingers", "n": 9}])),
+    _gd(intro="In this box we take away and count what is left.", steps=["Count all the apples: 7.", "Cover the 3 crossed apples.", "Count the apples left: 4."],
+        point="When some are eaten we take them away. We count only the ones left.", ell="Frame: “4 apples are left.”", tier2="Act it out with 7 real counters.",
+        watch="Counting all 7. Response: “The crossed ones are eaten. Count only the ones left.”",
+        tools=[{"k": "counters", "n": 7, "color": "red"}, {"k": "numbertrack", "from": 1, "to": 10, "marker": 7}],
+        support=_S(["Put out 7 counters.", "Take 3 away.", "Count the ones left: 4."], ["Point to each apple not crossed.", "Count them: 1, 2, 3, 4."],
+                   "“7 apples, 3 eaten, 4 left.”", [{"k": "counters", "n": 7, "color": "red"}, {"k": "fingers", "n": 7}])),
+    _gd(intro="In this box we find the sock with no partner.", steps=["Match the socks in pairs.", "Find the one left over.", "Circle the orange sock."],
+        point="Pairs are 2 the same. The sock left over has no partner.", ell="Frame: “This sock has no partner.”", tier2="Match real socks in pairs.",
+        watch="Circling a sock in a pair. Response: “Does it have a partner the same color?”", tools=[{"k": "objects", "items": [{"kind": "sock", "n": 2, "color": "red"}, {"kind": "sock", "n": 2, "color": "blue"}, {"kind": "sock", "n": 2, "color": "green"}, {"kind": "sock", "n": 1, "color": "orange"}]}],
+        support=_S(["Lay real socks on the table.", "Put 2 the same together.", "The one left over has no partner."], ["Draw a line between 2 socks the same.", "Circle the sock with no line."],
+                   "“2 the same make a pair. This one is left over.”", [{"k": "objects", "items": [{"kind": "sock", "n": 2, "color": "red"}, {"kind": "sock", "n": 2, "color": "blue"}, {"kind": "sock", "n": 2, "color": "green"}, {"kind": "sock", "n": 1, "color": "orange"}]}])),
+    _gd(intro="In this box we find the shorter ribbon.", steps=["Look at the 2 ribbons.", "The ends start together.", "Circle the one that stops first: shorter."],
+        point="Line up the ends. The one that stops first is shorter.", ell="Frame: “The purple ribbon is shorter.” Hands close together for short.",
+        tier2="Lay 2 real ribbons side by side, ends together.", watch="Circling the longer ribbon. Response: “Which one stops first?”",
+        tools=[{"k": "unitmeasure", "mode": "length", "items": [{"name": "green", "len": 8, "color": "green"}, {"name": "purple", "len": 4, "color": "purple"}]}],
+        support=_S(["Lay 2 real ribbons side by side.", "Line up the ends.", "Point to the one that stops first."], ["Put a finger at the start of both ribbons.", "Slide along. Which ends first?"],
+                   "“Ends together. The one that stops first is shorter.”", [{"k": "unitmeasure", "mode": "length", "items": [{"name": "green", "len": 8, "color": "green"}, {"name": "purple", "len": 4, "color": "purple"}]}])),
+]

@@ -314,6 +314,101 @@ L["warm4"] = [
          slide="Count on: 116, 117, ___, ___", strand="Count", when="last month", calc=False),
     dict(q=f'Complete.<div class="vis">{svg.base10(4, 7, s=17)}</div><p class="frame">47 = {BOX} + 7</p>', a="40",
          slide="47 = ___ + 7", strand="Place value", when="last term", calc=False),
-    dict(q='<p class="big">68 − 25 =</p>', a="43", slide="68 − 25 = ___", strand="Subtract", when="last week", calc=True),
+    dict(q='<p class="big">70 − 30 =</p>', a="40", slide="70 − 30 = ___", strand="Subtract tens", when="last week", calc=True),
 ]
 L["student_intro"] = "In this lesson we will count the vertices of 2D shapes. A vertex is where 2 sides meet."
+
+# ---- 26 Nov: visual / concrete support card on every problem, warm-up guides, tools pre-loaded (def-only) ----
+def S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def add_support(L, sups):
+    """notes here are html strings (they already carry their tools): add the support card at the end."""
+    for sec, lst in sups.items():
+        assert len(lst) == len(L[sec]), (sec, len(lst), len(L[sec]))
+        for p, s in zip(L[sec], lst):
+            p["guide"] = p["guide"] + _gd(support=s)
+
+
+def VX(n, name, tool, what="the shape"):
+    """support card: count n vertices with straws and counters."""
+    return S([f"Make {what} with straws on the table.", "Put a counter where 2 straws meet.", f"Count the counters: {n}."],
+             ["Draw the shape.", "Put a dot on each vertex and number it.", f"Stop at the first dot: {n}."],
+             f"“A vertex is where 2 sides meet. {n} vertices{', so it is a ' + name if name else ''}.”", [tool, {"k": "counters", "n": n, "rows": n}])
+
+
+IRR = lambda nm: _SV({"name": nm, "regular": False})
+add_support(L, {
+    "prereq": [
+        S(["Make a rectangle with 4 straws.", "Put a counter on each straw.", "Count: 4."], ["Draw the rectangle.", "Number the sides."], "“A rectangle has 4 straight sides.”",
+          [{"k": "shapes2d", "shape": "rectangle", "show": ["sides"]}]),
+        S(["Make a hexagon with 6 straws.", "Count the straws: 6."], ["Draw it. Number the sides 1 to 6."], "“6 sides: a hexagon.”", [{"k": "shapes2d", "shapes": ["hexagon", "pentagon"], "show": ["sides"]}]),
+        S(["Hold a square tile.", "Trace the red edge with a finger: straight.", "It is a side."], ["Color each side of a square a new color."], "“A side is a straight edge. Yes.”",
+          [{"k": "shapes2d", "shape": "square", "show": ["sides"]}]),
+    ],
+    "ido": [
+        S(["Make a square, pentagon, triangle and octagon with straws.", "Put a counter where each 2 straws meet.", "The octagon needs 8."], ["Draw each shape.", "Dot and number each vertex."],
+          "“Square 4, pentagon 5, triangle 3, octagon 8.”", [_SV("square", "pentagon", "triangle", "octagon"), {"k": "counters", "n": 8, "rows": 8}]),
+        VX(5, "pentagon", IRR("pentagon"), "Mo's shape"),
+    ],
+    "wedo": [
+        VX(6, None, IRR("hexagon"), "the bow shape"),
+        S(["Make a triangle and a square with straws.", "Put a red counter on each side, a yellow one on each vertex.", "Compare: 3 and 3, 4 and 4."], ["Draw both.", "Write sides and vertices under each."],
+          "“Each side ends at a vertex, so the numbers are the same.”", [_SV("triangle", "square", show=("sides", "vertices"))]),
+        S(["Make the star with 10 straws.", "Put a counter on each outside point: 5.", "Put a counter on each inside corner: 5 more."], ["Draw the star.", "Dot the points, then the inside corners. Count all."],
+          "“2 sides meet inside too. 5 and 5 make 10.”", [{"k": "counters", "n": 10, "rows": 5}, {"k": "partwhole", "whole": 10, "parts": [5, 5]}]),
+        S(["Give each shape a counter on every vertex.", "Put shapes with 4 counters in a hoop.", "The circle gets no counters."], ["Write the number of vertices in each shape.", "Circle each 4."],
+          "“Square, rectangle and kite have 4 vertices. A circle has none.”", [_SV("square", "triangle", "rectangle", "pentagon", "circle", "kite")]),
+    ],
+    "youdo": [
+        S(["Make a pentagon with 5 straws and a triangle with 3.", "Put a counter on each vertex."], ["Draw both. Dot each vertex."], "“5 vertices and 3 vertices.”",
+          [_SV({"name": "pentagon", "rotate": 36}, {"name": "triangle", "rotate": 90})]),
+        VX(4, "square", _SV({"name": "square", "rotate": 45})),
+        VX(6, "hexagon", _SV("hexagon")),
+        S(["Make the 4-point star with 8 straws.", "Put a counter on each point and each inside corner.", "Count: 8."], ["Draw the star.", "Dot the 4 points, then the 4 inside corners."],
+          "“4 points and 4 inside vertices: 8.”", [{"k": "counters", "n": 8, "rows": 4}]),
+        S(["Give each shape a counter on every vertex.", "Put shapes with 4 counters in a hoop."], ["Write the number of vertices in each shape.", "Circle each 4."], "“B, C and E have 4 vertices.”",
+          [_SV("triangle", "square", "kite", "rectangle", "pentagon")]),
+        S(["Give each shape a counter on every vertex.", "Put shapes with 6 counters in a hoop."], ["Write the number in each shape.", "Circle each 6."], "“A, C and D have 6 vertices.”",
+          [_SV("hexagon", "triangle", {"name": "hexagon", "regular": False}, "pentagon", "octagon")]),
+        S(["Make a triangle (3) and a hexagon (6) with straws.", "Make shapes with 4 and 5 straws.", "4 and 5 are between 3 and 6."], ["Draw a number line 3 to 6.", "Circle 4 and 5."],
+          "“More than 3, fewer than 6: 4 or 5 vertices.”", [_SV("triangle", "square", "pentagon", "hexagon"), {"k": "numberline", "from": 0, "to": 8, "marks": [3, 6]}]),
+        S(["Build each term with paper squares and triangles.", "Put a counter on every vertex.", "Add a triangle for term 4 and count."], ["Write 4, 7, 11 under the terms.", "Add 3 for the new triangle: 14."],
+          "“A square adds 4, a triangle adds 3. 11 + 3 = 14.”", [{"k": "numberline", "from": 0, "to": 16, "jumps": [[0, 4, "+4"], [4, 7, "+3"], [7, 11, "+4"], [11, 14, "+3"]]}]),
+    ],
+    "exit": [
+        S(["Make the house with 5 straws and the C shape with 6.", "Put a counter on each vertex."], ["Draw both. Dot and number each vertex."], "“5 vertices: pentagon. 6 vertices: hexagon.”",
+          [IRR("pentagon"), IRR("hexagon")]),
+        S(["Make the arrow with 7 straws.", "Put a counter where each 2 straws meet.", "Check where the head meets the stick."], ["Draw the arrow.", "Dot each vertex and number it."],
+          "“7 vertices.”", [{"k": "counters", "n": 7, "rows": 7}]),
+    ],
+})
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we add 7 and 8.", steps=["Start at 8.", "Make 10: 8 + 2.", "Add the 5 left: 15."],
+        point="8 needs 2 to make 10, so we split 7 into 2 and 5: 10 + 5 = 15.", ell="Frame: “7 + 8 = 15.”", tier2="Give 2 ten frames.",
+        watch="Writing 14. Response: “Make 10 first.”", tools=[{"k": "tenframe", "count": 8, "count2": 7}],
+        support=S(["Put 8 counters in a ten frame.", "Add 7: 2 fill it, 5 go in the next."], ["Draw 2 ten frames: 8 and 7 dots."], "“8 and 2 make 10. 10 and 5 make 15.”",
+                  [{"k": "tenframe", "count": 8, "count2": 7}])),
+    _gd(intro="In this box we count on from 117.", steps=["Read 116, 117.", "1 more: 118.", "1 more: 119."],
+        point="Counting on adds 1 each time; past 100 the ones still go 6, 7, 8, 9.", ell="Choral: “118, 119”.", tier2="Use a 120 chart.",
+        watch="Writing 1118. Response: “Say it: one hundred eighteen. Write 118.”", tools=[{"k": "numbertrack", "from": 114, "to": 120, "hide": [118, 119], "marker": 116}],
+        support=S(["Put a counter on 116 on a 120 chart.", "Move 1 square: 117, 118, 119."], ["Draw a number track 116 to 119."], "“1 more than 117 is 118.”",
+                  [{"k": "hundred", "end": 120, "window": [111, 120], "hide": [118, 119]}])),
+    _gd(intro="In this box we split 47.", steps=["Count the rods: 4 tens.", "4 tens is 40.", "Write 40."],
+        point="47 is 4 tens and 7 ones, so 47 = 40 + 7.", ell="Frame: “47 = 40 + 7.”", tier2="Give rods and cubes.",
+        watch="Writing 4. Response: “4 tens is 40.”", tools=[{"k": "bundles", "tens": 4, "ones": 7}],
+        support=S(["Build 47 with 4 rods and 7 cubes.", "Put the rods in one part, the cubes in the other."], ["Draw a part-whole model: 47, 40 and 7."], "“4 tens is 40. 40 and 7 make 47.”",
+                  [{"k": "partwhole", "whole": 47, "parts": [40, 7]}, {"k": "pvchart", "cols": ["T", "O"], "digits": 47}])),
+    _gd(intro="In this box we take tens: 70 − 30.", steps=["Show 7 tens.", "Take away 3 tens.", "4 tens is 40."],
+        point="7 tens take away 3 tens is 4 tens, like 7 − 3 = 4, so 70 − 30 = 40.", ell="Frame: “7 tens take away 3 tens is 4 tens.”", tier2="Give 7 ten rods.",
+        watch="Writing 4 or 100. Response: “How many tens are left? 4 tens is 40.”", tools=[{"k": "bundles", "tens": 7, "ones": 0}],
+        support=S(["Put out 7 ten rods.", "Take 3 away.", "Count in tens: 40."], ["Draw 7 sticks.", "Cross out 3."], "“7 tens, take away 3 tens: 4 tens, 40.”",
+                  [{"k": "bundles", "tens": 7, "ones": 0}, {"k": "numberline", "from": 0, "to": 80, "step": 10, "jumps": [[70, 40, "−30"]]}])),
+]
+
+# warm-up notes: render_site reads each warm4 box guide
+for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g

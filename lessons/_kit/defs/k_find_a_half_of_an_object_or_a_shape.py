@@ -32,7 +32,7 @@ W4, WARM = w4([
     dict(q='<p class="big">6 + 4 =</p>', a="10", slide="6 + 4 = ___", strand="Add", when="fluency", calc=True),
     dict(q=f'Circle the <b>longer</b> line.{vis(wlines(200, 120))}', a="the top line", slide="Circle the longer line.", strand="Length", when="last month"),
     dict(q=f'Count backwards.{vis(trk([20, 19, 18, None], cell=62, h=58, fs=27))}', a="17", slide="Count backwards: 20, 19, 18, ___", strand="Counting", when="last term"),
-    dict(q=f'Circle the <b>bigger</b> number.{choices([23, 32])}', a="32", slide="Circle the bigger number: 23 or 32.", strand="Compare", when="last week"),
+    dict(q=f'Circle the <b>bigger</b> number.{choices([6, 9])}', a="9", slide="Circle the bigger number: 6 or 9.", strand="Compare", when="last week"),   # qw7: within 10 (was 23 or 32)
 ])
 
 L = dict(
@@ -169,7 +169,7 @@ for p, g in zip(L["wedo"], [
         ell="Say “match” with 2 hands together.", tier2="Give a paper copy to fold.", watch="Line through one arm only. Response: “Are the 2 parts the same size?”"),
     _gd(intro="In this problem we draw the other half of the triangle.",
         steps=["The red line is the fold.", "Count the squares from the line to the corner.", "Count the same on the other side.", "Draw the matching half."],
-        tools=[{"k": "grid"}],
+        tools=[{"k": "grid", "cols": 8, "rows": 7}],
         point="2 halves make the whole. The other half is the same, on the other side of the fold.", say="“The other half is the same on the other side.”",
         student="“Now it is a whole triangle.”", ell="Frame: “I count ___ squares.”", tier2="Fold the paper on the red line and trace through.",
         watch="Drawing a different size. Response: “Count the squares from the line.”"),
@@ -197,7 +197,7 @@ for p, g in zip(L["youdo"], [
         tell="“Fold it in your head first.”", watch="Line across the heart. Response: “Are the top and the bottom the same?”"),
     _gd(intro="In this problem we draw the other half of the shape.",
         steps=["1. The red line is the fold.", "2. Count the squares from the line to each corner.", "3. Mark the same corners on the other side.", "4. Join them with straight lines."],
-        tools=[{"k": "grid"}],
+        tools=[{"k": "grid", "cols": 8, "rows": 7}],
         point="★★ 2 halves make a whole. The other half matches on the other side.", ell="Frame: “I count ___ squares.”", tier2="Fold on the red line and trace through.",
         tell="“Count the squares. Both halves are the same.”", watch="Drawing the half too wide. Response: “Count the squares from the line.”"),
     _gd(intro="In this problem we show a half in 3 different ways.",
@@ -221,3 +221,94 @@ for p, g in zip(L["exit"], [
         point="2 parts are halves only if they are equal.", reveals="No, not equal. Judges by equal parts.", ell="Read the task aloud once.",
         tier2="Read aloud; no other help.", watch="Circling yes because there are 2 parts. Note it for tomorrow."),
 ]): p["guide"] = g
+
+
+# ---- 26 Nov (qw7): Visual / concrete support card on every problem, warm-up teacher wording and tools
+def S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def add_support(L, cards):
+    for sec, lst in cards.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, s in zip(L[sec], lst):
+            p["guide"] = str(p["guide"]) + _gd(support=s)
+
+
+HALF = {"k": "fractionbar", "den": 2, "shaded": 1, "labelParts": False}
+GRID = {"k": "grid", "cols": 8, "rows": 7}
+FOLD = ["Cut out a paper copy.", "Fold it so the 2 parts sit on top of each other.", "Open it. Draw the line on the fold."]
+add_support(L, {
+    "prereq": [
+        S(["Cut a paper circle on the line.", "Lay one part on top of the other.", "They match: yes, a half."], ["Color one part red, one part blue.", "Point: the same size."],
+          "“The 2 parts match, so each part is a half.”", [tool("circle"), HALF]),
+        S(["Cut a paper rectangle like the picture.", "Lay the small part on the big part.", "They do not match: not equal."], ["Draw the rectangle.", "Ring the bigger part."],
+          "“One part is bigger, so the parts are not equal.”", [tool("rectangle"), {"k": "fractionbar", "den": 2}]),
+        S(["Cut 2 paper squares like A and B.", "Fold each on its line.", "Only B matches: B shows a half."], ["Draw A and B.", "Ring the one where shaded and white are the same size."],
+          "“A half has the shaded part and the white part the same size.”", [tool("square"), HALF]),
+    ],
+    "ido": [
+        S(["Cut out a paper house shape.", "Fold it from the top corner down: the parts match.", "Open it. Draw the line on the fold."], ["Draw the house.", "Draw the line top to bottom. Color one half."],
+          "“The fold makes 2 equal parts. Each part is a half.”", [tool("pentagon")]),
+        S(["Cut out 3 paper circles.", "Fold one up and down, one across, one on a slant.", "Each fold goes through the middle."], ["Draw 3 circles.", "Draw a different line through the middle of each."],
+          "“Every line through the middle makes 2 equal parts.”", [tool("circle"), HALF]),
+    ],
+    "wedo": [
+        S(["Use a real book or a paper rectangle.", "Fold it in the middle.", "Open it. Draw the line on the fold."], ["Draw the book.", "Draw a line across the middle. Color one half."],
+          "“Through the middle makes 2 equal parts.”", [tool("rectangle"), HALF]),
+        S(["Cut a paper rectangle on the dashed line.", "Lay one part on the other: they match.", "Color just 1 part."], ["Draw the rectangle and its line.", "Color 1 part. Leave 1 part white."],
+          "“A half is 1 of the 2 equal parts.”", [tool("rectangle"), HALF]),
+        S(["Cut out a paper plus shape.", "Fold it up and down: the arms match.", "Open it. Draw the line on the fold."], ["Draw the plus shape.", "Draw the line down the middle. Color one half."],
+          "“The fold makes 2 parts that match.”", [tool("square")]),
+        S(["Fold the paper on the red line.", "Hold it to the window and trace the half.", "Open it: the whole triangle."], ["Count the squares from the line to the corner: 2 and a half.", "Count the same on the other side. Join the lines."],
+          "“The other half is the same, on the other side of the line.”", [GRID, {"k": "shapes2d", "shape": "isosceles triangle", "show": ["symmetry"]}]),
+    ],
+    "youdo": [
+        S(["Use a paper circle for the ball.", "Fold it through the middle.", "Open it. Draw the line on the fold."], ["Draw the ball.", "Draw a line through the middle. Color one half."],
+          "“Any line through the middle makes 2 equal parts.”", [tool("circle"), HALF]),
+        S(FOLD, ["Draw the square.", "Draw a line up and down the middle. Color one half."], "“The fold makes 2 equal parts.”", [tool("square"), HALF]),
+        S(["Cut a paper rectangle on the dashed line.", "Lay one part on the other: they match.", "Color just 1 part."], ["Draw the rectangle and its line.", "Color 1 part."],
+          "“A half is 1 of the 2 equal parts.”", [tool("rectangle"), HALF]),
+        S(["Cut a paper rectangle corner to corner.", "Turn one triangle round. Lay it on the other: they match.", "Color 1 triangle."], ["Draw the rectangle and the slant line.", "Color 1 triangle."],
+          "“A slant line through the middle also makes 2 equal parts.”", [tool("rectangle"), HALF]),
+        S(["Cut out a paper heart.", "Fold it from the top dip to the point.", "Open it. Draw the line on the fold."], ["Draw the heart.", "Draw the line down the middle. Color one half."],
+          "“Top to bottom the 2 parts match.”", [HALF]),
+        S(["Fold the paper on the red line.", "Hold it to the window and trace the half.", "Open it: the whole shape."], ["Count the squares from the line to each corner.", "Count the same on the other side. Join the lines."],
+          "“Both halves are the same. Count the squares.”", [GRID]),
+        S(["Cut out 3 paper squares.", "Fold one up and down, one across, one corner to corner.", "Each fold makes 2 equal parts."], ["Draw 3 squares.", "Draw a different line in each. Color one half."],
+          "“A square has many ways to make a half.”", [tool("square"), HALF]),
+        S(["Cut a paper rectangle like Max did.", "Lay one part on the other.", "They do not match: not a half."], ["Draw the rectangle.", "Ring the bigger part."],
+          "“The parts are not equal, so Max is wrong.”", [tool("rectangle"), {"k": "fractionbar", "den": 2}]),
+    ],
+    "exit": [
+        S(FOLD, ["Draw the rectangle.", "Draw a line through the middle."], "“The fold makes 2 equal parts.”", [tool("rectangle"), HALF]),
+        S(["Cut a paper square like the picture.", "Lay one part on the other.", "They do not match: not equal."], ["Draw the square.", "Ring the bigger part."],
+          "“2 parts are halves only if they are equal.”", [tool("square"), {"k": "fractionbar", "den": 2}]),
+    ],
+})
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we add 6 and 4.", steps=["Show 6 fingers.", "Put up 4 more.", "Count all: 10."],
+        point="Adding puts 2 parts together: 6 and 4 make 10, a full ten frame.", ell="Frame: “6 plus 4 is equal to 10.”", tier2="Put 6 and 4 counters on a ten frame.",
+        watch="Writing 2 (takes away). Response: “Plus means put together.”", tools=[{"k": "tenframe", "count": 10}, {"k": "fingers", "n": 10}],
+        support=S(["Put 6 red counters on a ten frame.", "Add 4 yellow counters.", "The frame is full: 10."], ["Draw 6 dots and 4 dots.", "Count all: 10."],
+                  "“6 and 4 fill the ten frame: 10.”", [{"k": "tenframe", "count": 10}, {"k": "partwhole", "whole": 10, "parts": [6, 4]}])),
+    _gd(intro="In this box we find the longer line.", steps=["Look at the left ends: they line up.", "Look at the right ends.", "Circle the one that goes further."],
+        point="When the ends line up, the longer line goes further at the other end.", ell="Frame: “The top line is longer.”",
+        tier2="Lay 2 strips of paper side by side. Line up the ends.", watch="Choosing the lower one. Response: “Look at the ends.”",
+        tools=[{"k": "unitmeasure", "mode": "length", "items": [{"name": "top line", "len": 10, "color": "red"}, {"name": "bottom line", "len": 6, "color": "blue"}], "unit": "cubes"}],
+        support=S(["Cut 2 paper strips like the lines.", "Line up the left ends.", "Touch the end that sticks out: longer."], ["Draw 2 lines from one start line.", "Ring the one that goes further."],
+                  "“Line up the ends. The longer one goes further.”", [{"k": "unitmeasure", "mode": "length", "items": [{"name": "top line", "len": 10, "color": "red"}, {"name": "bottom line", "len": 6, "color": "blue"}], "unit": "cubes", "units": True}])),
+    _gd(intro="In this box we count backwards from 20.", steps=["Say 20, 19, 18.", "Say the next number back.", "Write 17."],
+        point="Counting back, each number is 1 less: after 18 comes 17.", ell="Frame: “20, 19, 18, 17.”", tier2="Point back along a number track.",
+        watch="Writing 19 or 81. Response: “Back means 1 less each time.”", tools=[{"k": "numbertrack", "from": 20, "to": 15, "hide": [17]}],
+        support=S(["Build towers of 20, 19 and 18 cubes, or use a bead string.", "Take 1 off each time.", "18, then 1 less: 17."], ["Draw the track 20 to 15.", "Hop back 1 box each time."],
+                  "“Counting back is 1 less each time.”", [{"k": "numbertrack", "from": 20, "to": 15, "hide": [17]}, {"k": "rekenrek", "beads": 20, "show": 18}])),
+    _gd(intro="In this box we find the bigger number.", steps=["Read 6 and 9.", "Find them on a number track.", "9 comes later: circle 9."],
+        point="On a number track the bigger number comes later. 9 is more than 6.", ell="Frame: “9 is bigger than 6.”", tier2="Build towers of 6 and 9. Which is taller?",
+        watch="Circling 6. Response: “Bigger means more. Which tower is taller?”", tools=[{"k": "compare", "a": 6, "b": 9}],
+        support=S(["Build a tower of 6 cubes and a tower of 9.", "Stand them side by side.", "The taller tower is 9: bigger."], ["Draw a track 0 to 10.", "Ring 6 and 9. 9 comes later."],
+                  "“The bigger number has more: 9.”", [{"k": "compare", "a": 6, "b": 9}, {"k": "numbertrack", "from": 0, "to": 10}])),
+]

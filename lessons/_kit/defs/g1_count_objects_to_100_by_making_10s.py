@@ -49,7 +49,7 @@ L = dict(
              a="2 groups of 10 and 3 more. 23.", notes="Circle 10 apples, then 10 more. 3 are left: 10, 20, 21, 22, 23."),
     ],
     wedo=[
-        dict(prompt="Count the stars.", svg=loops("star", 4, 5, s=30, gpr=2), work=frs(TO, NUM), a="4 groups of 10 and 5 more. 45."),
+        dict(prompt="Count the stars.", svg=loops("star", 4, 5, s=40, gpr=2), work=frs(TO, NUM), a="4 groups of 10 and 5 more. 45."),
         dict(prompt="Count the cubes. Write how many.", svg=cube_rows(48), work=fr(CUBES), a="48"),
         dict(prompt="Tiny says: “There are 24 straws.” Is Tiny correct? Explain.", svg=straws(4, 2, h=120), work=yes_no() + fr(LONG[1]),
              a="No. 4 groups of 10 is 40, and 2 more: 42."),
@@ -69,8 +69,8 @@ L = dict(
              work=yes_no() + fr(LONG[1]) + lines(1), a="No. 10 more is 1 more group of 10. 10 groups of 10 is 100."),
     ],
     exit=[
-        dict(wide=True, prompt="Count the straws.", svg=straws(3, 6, h=120), work=frs(*LONG), a="3 groups of 10 and 6 more. 36."),
-        dict(wide=True, prompt="Count the cubes. Write how many.", svg=cube_rows(42, s=30), work=fr(CUBES), a="42"),
+        dict(wide=True, prompt="Count the straws.", svg=straws(5, 4, h=120), work=frs(*LONG), a="5 groups of 10 and 4 more. 54."),
+        dict(wide=True, prompt="Count the cubes. Write how many.", svg=cube_rows(46, s=30), work=fr(CUBES), a="46"),
     ],
 )
 L["student_intro"] = "In this lesson we will count big groups. We make groups of 10 to count fast."
@@ -95,7 +95,7 @@ L["guide"] = guide(
     stuck="Use real straws and bands. Bundle 10, then count the bundles in tens.",
     indep="Check every student's first ★ problem within 2 minutes. Straws, bands and cubes on the tables.",
     skip="Protect: count groups in tens, then the ones (★). Leave the Explain problem until counting is secure.",
-    exits=["36. Shows: counts bundles in tens, then the ones.", "42. Shows: counts rows of 10, then the part row."],
+    exits=["54. Shows: counts bundles in tens, then the ones.", "46. Shows: counts rows of 10, then the part row."],
     show="Tiny's straws: 2 loose, then 4 bundles. “Tiny says 24. Do you agree? Why?” (4 tens and 2 more: 42.)",
     stems="“There are ___ groups of 10 and ___ more.” “The number is ___.” “I count in tens: 10, 20, 30.”",
     support="Straws and bands, cubes in rods of 10, ten frames, a hundred square.",
@@ -163,9 +163,81 @@ attach(L, {
           tell="“10 more makes 1 more group of 10.”", reveals="Knows 10 tens is 100. Skip if overloaded.", tools=[BU_T(9, 10)]),
     ],
     "exit": [
-        N("In this problem we count straws.", "3 bundles is 30; 6 more is 36.", ["10, 20, 30, then 31 ... 36."], "Read the question aloud.",
+        N("In this problem we count straws.", "5 bundles is 50; 4 more is 54.", ["10, 20, 30, 40, 50, then 51 ... 54."], "Read the question aloud.",
           "Read aloud; no prompting.", "Writing 9. Note it.", reveals="Counts groups in tens, then ones."),
-        N("In this problem we count cubes.", "4 full rows is 40; 2 more is 42.", ["Count rows, then the part row."], "Read the question aloud.",
+        N("In this problem we count cubes.", "4 full rows is 40; 6 more is 46.", ["Count rows, then the part row."], "Read the question aloud.",
           "Read aloud.", "Writing 50. Note it.", reveals="Counts rows of 10 and a part row."),
     ],
 })
+
+# ---- 26 Nov: visual / concrete support card on every problem, warm-up guides, tools pre-loaded (def-only) ----
+from lessons import _gd  # noqa: E402
+
+
+def S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def add_support(L, sups):
+    """rebuild each remembered note (defs._yb18.G) with its support card; give tools to notes that had none."""
+    for sec, lst in sups.items():
+        assert len(lst) == len(L[sec]), (sec, len(lst), len(L[sec]))
+        for p, s in zip(L[sec], lst):
+            kw = dict(p["guide"].kw)
+            kw["support"] = s
+            if not kw.get("tools"): kw["tools"] = s["tools"]
+            p["guide"] = gd(**kw)
+
+
+def G10(t, o, what="straws"):
+    """support card for t groups of 10 and o more."""
+    n = 10 * t + o
+    tens = ", ".join(str(10 * i) for i in range(1, t + 1))
+    return S([f"Make {t} bundles of 10 {what} with bands.", f"Put {o} loose {what} next to them.", f"Count the bundles in tens: {tens}.", f"Count on the loose ones to {n}."],
+             [f"Draw {t} long sticks and {o} dots.", f"Write {t} in the tens and {o} in the ones."],
+             f"“{t} groups of 10 and {o} more. The number is {n}.”", [BU_T(t, o), {"k": "pvchart", "cols": ["T", "O"], "digits": n}])
+
+
+add_support(L, {
+    "prereq": [
+        S(["Lay 5 ten rods in a row.", "Touch each one: 10, 20, 30, 40, 50."], ["Draw 5 jumps of 10 on a number line."], "“40 and 1 more ten is 50.”",
+          [{"k": "numberline", "from": 0, "to": 50, "step": 10, "jumps": [[i, i + 10, "+10"] for i in range(0, 50, 10)]}]),
+        S(["Fill a ten frame with 10 counters.", "Put 4 in a second frame.", "Say 10, then count on: 11, 12, 13, 14."], ["Draw a full ten frame and 4 dots."], "“The full frame is 10. 10 and 4 is 14.”", [TF_T(10, 4)]),
+        S(["Make 3 bundles of 10 straws.", "Count in tens: 10, 20, 30."], ["Draw 3 long sticks.", "Write 10, 20, 30 under them."], "“3 tens is 30.”", [BU_T(3, 0)]),
+    ],
+    "ido": [G10(3, 6), G10(2, 3, "counters")],
+    "wedo": [G10(4, 5, "counters"), G10(4, 8, "cubes"), G10(4, 2)],
+    "youdo": [G10(2, 7), G10(5, 1, "counters"), G10(3, 5, "cubes"), G10(3, 2, "counters"), G10(6, 7, "cubes"),
+              S(["Make 5 bundles and 3 loose straws: 53.", "Make 8 bundles: count in tens to 80."], ["Draw 8 sticks.", "Count 10, 20 ... 80."],
+                "“8 groups of 10 is 80, not 18.”", [BU_T(5, 3), BU_T(8, 0)]),
+              G10(6, 4, "cubes"),
+              S(["Make 9 bundles of 10 straws.", "Add 10 loose straws.", "Put a band on the 10 loose: 1 more bundle.", "Count the bundles: 10 bundles is 100."],
+                ["Color the last column of a 100 square: 10, 20 ... 100."], "“10 more makes 1 more group of 10. 10 groups of 10 is 100.”",
+                [BU_T(9, 10), HUN_T(multiples=10)])],
+    "exit": [G10(5, 4), G10(4, 6, "cubes")],
+})
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we add 10 and 4.", steps=["Show a full ten frame: 10.", "Add 4 more.", "10 and 4 is 14."],
+        point="10 and 4 more is 1 ten and 4 ones, so it is 14.", ell="Frame: “10 + 4 = 14.”", tier2="Give 2 ten frames.",
+        watch="Writing 104. Response: “1 ten and 4 ones is 14.”", tools=[TF_T(10, 4)],
+        support=S(["Fill a ten frame.", "Put 4 counters in the next frame.", "Count on from 10: 14."], ["Draw a full ten frame and 4 dots."], "“1 ten and 4 ones: 14.”", [TF_T(10, 4)])),
+    _gd(intro="In this box we count in tens.", steps=["Read 20, 30.", "Add 1 ten: 40."],
+        point="Each step is 1 more ten, so the tens digit goes up by 1.", ell="Choral count in tens.", tier2="Give ten rods.",
+        watch="Writing 31. Response: “Count in tens.”", tools=[HUN_T(multiples=10, window=[1, 50])],
+        support=S(["Lay 2 ten rods, then 1 more, then 1 more.", "Count: 20, 30, 40."], ["Draw jumps of 10 from 20 to 40."], "“30 and 10 more is 40.”", [BU_T(4, 0)])),
+    _gd(intro="In this box we find a bond to 10.", steps=["Put 6 in a ten frame.", "Count the empty squares: 4.", "Write 4."],
+        point="6 and the 4 empty squares fill the frame, so 6 + 4 = 10.", ell="Frame: “6 and 4 make 10.”", tier2="Give a ten frame.",
+        watch="Writing 16. Response: “How many more to fill the frame?”", tools=[TF_T(6)],
+        support=S(["Put 6 counters in a ten frame.", "Fill the gaps with another color.", "Count the new ones: 4."], ["Draw a ten frame with 6 dots.", "Draw dots in the gaps."], "“6 and 4 make 10.”",
+                  [TF_T(6), {"k": "partwhole", "whole": 10, "parts": [6, "?"]}])),
+    _gd(intro="In this box we count a teen number.", steps=["Say 10 for the full frame.", "Count on 3: 11, 12, 13."],
+        point="A full ten frame is 1 ten, so 1 ten and 3 ones is 13.", ell="Frame: “10 and 3 is 13.”", tier2="Give 2 ten frames.",
+        watch="Counting from 1. Response: “The full frame is 10.”", tools=[TF_T(10, 3)],
+        support=S(["Fill a ten frame and put 3 in the next.", "Say 10, then 11, 12, 13."], ["Draw a full frame and 3 dots."], "“1 ten and 3 ones: 13.”", [TF_T(10, 3)])),
+]
+
+# warm-up notes: render_site reads each warm4 box guide
+for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g

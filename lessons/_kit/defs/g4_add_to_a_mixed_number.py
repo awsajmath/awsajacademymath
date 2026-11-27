@@ -23,7 +23,7 @@ L = dict(
              slide="5, 9, 13, 17, ___ (add 4)", strand="Patterns", when="last month"),
         dict(q=f'Find the area. Count the squares.<div class="vis">{rect_grid(6, 4, cell=30)}</div><p class="frame">{BOX} square units</p>',
              a="24 square units", slide="Find the area of a 6 by 4 rectangle.", strand="Measurement", when="last term"),
-        dict(q='<p class="big">4,005 − 1,238 =</p>', a="2,767", slide="4,005 − 1,238 = ___", strand="Subtract", when="last term", calc=True),
+        dict(q='<p class="big">605 − 238 =</p>', a="367", slide="605 − 238 = ___", strand="Subtract", when="last term", calc=True),
     ],
     prereq=[
         dict(q=f'Complete.<div class="vis">{E(M(2, 1, 3), "=", "box", "+", (1, 3), fs=40)}</div>', a="2", slide="2 1/3 = ___ + 1/3"),
@@ -75,7 +75,7 @@ L["guide"] = guide(
     dnm="keep the parts apart: wholes with wholes, fractions with fractions. Keep the whole number (4 2/9 + 5/9 = 4 7/9, not 7/9). Make the denominators the same before adding fractions.",
     model="Fraction bars: one full bar for each whole, then a part bar for the fraction. Adding a whole adds full bars; adding a fraction adds parts.",
     avoid="Adding two mixed numbers (next lesson). Adding the denominators. Adding a whole number to the numerator.",
-    strands=["multiply facts", "number patterns", "area by counting squares", "subtract 4-digit numbers"],
+    strands=["multiply facts", "number patterns", "area by counting squares", "subtract 3-digit numbers"],
     checks=["Partition: 2 1/3 = 2 + 1/3.", "Add the same denominator: 1/5 + 3/5.", "Equivalent fractions: 1/5 = 2/10."],
     gate="if adding fractions with the same denominator is not secure, add 2 + 1/4, then 2 1/4 + 2/4 on bars first (TA pre-teach).",
     vocab=[("mixed number", "a whole number and a fraction: 2 3/5"), ("whole", "1 full shape, bar or amount"),
@@ -97,7 +97,7 @@ L["guide"] = guide(
     stems="“The whole is ___. The fraction is ___.” · “I add the wholes: ___. I add the fractions: ___.”",
     support="Fraction strips (several wholes), the Mixed numbers tool, colored pencils, multiplication chart.",
 )
-L["warm_guide"] = warm_guide(["multiply facts", "number patterns", "area by counting squares", "subtract 4-digit numbers"],
+L["warm_guide"] = warm_guide(["multiply facts", "number patterns", "area by counting squares", "subtract 3-digit numbers"],
                              "Give a multiplication chart for box 1 and grid paper for box 4.")
 L["learn_guide"] = learn_guide(
     intro="In this lesson we will add a whole number or a fraction to a mixed number.",
@@ -152,3 +152,117 @@ finish(L, {
         n_mix(M(2, 1, 3), (4, 9), you=False, reveals="Changes thirds to ninths, then adds."),
     ],
 })
+
+
+# ---- 27 Nov (QA qw7): Visual / concrete support card on every problem, warm-up wording and tools (pre-loaded)
+from lessons import _gd as _gd0
+from defs._yb17 import madd, mtxt
+
+_NM = {2: "halves", 3: "thirds", 4: "quarters", 5: "fifths", 6: "sixths", 7: "sevenths", 8: "eighths", 9: "ninths", 10: "tenths", 12: "twelfths"}
+
+
+def _sup(concrete, visual, say, tools):
+    return dict(concrete=concrete, visual=visual, say=say, tools=tools)
+
+
+def _pl(n, w):
+    return f"{n} {w}" + ("" if n == 1 else "s")
+
+
+def _sm(a, b, say=None):
+    """support card for a mixed number a + b (whole, fraction or mixed), with its own numbers."""
+    r = madd(a, b)
+    _, w1, n1, d1 = a
+    A = mtxt(w1, n1, d1)
+    con = [f"Build {A} with fraction strips: {_pl(w1, 'whole strip')} and {n1}/{d1}."]
+    vis_ = [f"Draw {_pl(w1, 'full bar')} and 1 bar with {n1} of {d1} parts shaded."]
+    if r["kind"] == "whole":
+        con += [f"Add {_pl(b, 'more whole strip')}: {_pl(r['W'], 'whole strip')}.", f"The {n1}/{d1} does not change. Read {mtxt(r['W'], n1, d1)}."]
+        vis_ += [f"Draw {_pl(b, 'more full bar')}.", f"Count the full bars: {r['W']}. Write {mtxt(r['W'], n1, d1)}."]
+        sy = say or f"“{b} is wholes. Wholes go with wholes. The fraction stays {n1}/{d1}.”"
+        tl = [tools_mx(w1, n1, d1)] + ([tools_mx(r["W"], n1, d1)] if r["W"] <= 6 else [])
+        return _sup(con, vis_, sy, tl)
+    D = r["D"]
+    if b[0] == "m":
+        _, w2, n2, d2 = b
+        con[0] = f"Build {A} and {mtxt(w2, n2, d2)} with fraction strips."
+        con.append(f"Put the whole strips together: {w1} + {w2} = {r['W0']}.")
+        vis_[0] = f"Draw {A} and {mtxt(w2, n2, d2)} as full bars and part bars."
+        vis_.append(f"Count the full bars: {r['W0']}.")
+    else:
+        n2, d2 = b
+        con.append(f"Keep the {_pl(w1, 'whole strip')}.")
+    if d1 != D: con.append(f"Lay {_NM[D]} under the {_NM[d1]}: {n1}/{d1} = {r['x']}/{D}.")
+    if d2 != D: con.append(f"Lay {_NM[D]} under the {_NM[d2]}: {n2}/{d2} = {r['y']}/{D}.")
+    con.append(f"Put the parts together: {r['x']} + {r['y']} = {r['s']} {_NM[D]}.")
+    vis_.append(f"Cut the part bars into {_NM[D]}. Shade {r['x']}, then {r['y']} more: {r['s']}/{D}.")
+    if r["cross"]:
+        con.append(f"{D} {_NM[D]} fill 1 whole strip: swap them. Total {mtxt(r['W'], r['n'], D)}.")
+        vis_.append(f"{D} parts make 1 more full bar. Total {mtxt(r['W'], r['n'], D)}.")
+    else:
+        con.append(f"Read the total: {mtxt(r['W0'], r['s'], D)}.")
+    sy = say or (f"“Wholes with wholes, parts with parts. Same size parts first: {_NM[D]}.”")
+    tl = [tools_mx(r["W"], r["n"], D) if r["W"] <= 6 else tools_mx(w1, n1, d1), tools_fb(D, r["s"], bars=2 if r["cross"] else None)]
+    return _sup(con, vis_, sy, tl)
+
+
+def _add_sup(L, sup):
+    for sec, lst in sup.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, s in zip(L[sec], lst):
+            p["guide"] = p.get("guide", "") + _gd0(support=s)
+
+_add_sup(L, {
+    "prereq": [
+        _sup(["Lay 2 whole strips and 1 third strip.", "Point to the whole strips: 2.", "Point to the part: 1/3."],
+             ["Draw 2 full bars and 1 bar with 1 of 3 parts shaded.", "Write 2 under the full bars, 1/3 under the part."],
+             "“2 1/3 is 2 wholes and 1 third.”", [tools_mx(2, 1, 3)]),
+        _sup(["Take 1 fifth strip and 3 fifth strips.", "Put them together: 4 fifths."],
+             ["Draw a bar of 5. Shade 1, then 3 more.", "Count: 4/5."],
+             "“Fifths + fifths = fifths. The parts stay the same size.”", [tools_fb(5, 4)]),
+        _sup(["Lay tenth strips under a fifth strip.", "2 tenths cover 1 fifth."],
+             ["Draw a bar in fifths and a bar in tenths, the same length.", "Shade 1 fifth. Shade the tenths under it: 2."],
+             "“Each fifth is 2 tenths, so 1/5 = 2/10.”", [tools_fl([5, 10], marks=["1/5"]), tools_fb(10, 2)]),
+    ],
+    "ido": [_sm(M(2, 3, 5), 5), _sm(M(4, 1, 7), (4, 7)), _sm(M(2, 1, 3), (5, 9))],
+    "wedo": [_sm(M(3, 2, 5), 4), _sm(M(1, 3, 8), (4, 8)), _sm(M(5, 3, 10), (1, 5)),
+             _sup(["Build 4 2/9: 4 whole strips and 2 ninths.", "Add 5 ninths: 7 ninths.", "The 4 whole strips are still there: 4 7/9."],
+                  ["Count the full bars in the picture: 4.", "Count the shaded ninths: 2 + 5 = 7.", "Tiny's 7/9 has no full bars."],
+                  "“Adding a fraction cannot make the wholes go away.”", [tools_mx(4, 7, 9), tools_fb(9, 7)])],
+    "youdo": [_sm(M(1, 1, 4), 2), _sm(M(2, 2, 6), (3, 6)), _sm(M(3, 1, 5), (2, 5)), _sm(M(1, 1, 4), (3, 8)), _sm(M(6, 1, 3), (1, 6)),
+              _sm(M(2, 1, 2), (1, 4), "“Sara runs more, so we add. 1/2 km is 2/4 km.”"), _sm(M(1, 2, 3), (5, 6)),
+              _sup(["Build 3 1/4: 3 whole strips and 1 quarter.", "Lay eighths under the quarter: 2 eighths.", "Add eighths one at a time until 7 eighths: 5 added."],
+                   ["Draw 3 full bars and a bar of 8 with 2 shaded.", "Shade on to 7. Count the new parts: 5/8."],
+                   "“The wholes match: 3 and 3. So only the parts change: 2 + 5 = 7.”", [tools_mx(3, 7, 8), tools_fl([4, 8], marks=["2/8", "7/8"])])],
+    "exit": [_sm(M(3, 4, 7), (2, 7)), _sm(M(2, 1, 3), (4, 9))],
+})
+
+L["warm4_guides"] = [
+    _gd0(intro="In this box we multiply 6 × 9.", steps=["Find 6 × 10 = 60.", "Take away 1 six: 60 − 6.", "Write 54."],
+         point="6 × 9 is 6 groups of 9, the same as 9 groups of 6. 10 sixes are 60, so 9 sixes are 54.", ell="Frame: “6 times 9 is 54.”",
+         tier2="Read the chart down the 9 column to row 6.", watch="Writing 56 or 45. Response: “10 sixes, then take 1 six.”",
+         tools=[MC(9, 6)],
+         support=_sup(["Make 6 rows of 9 counters.", "Add 1 counter to each row: 6 rows of 10 = 60.", "Take the 6 back: 54."], ["Draw a 6 by 9 array. Count by rows: 9, 18, 27, 36, 45, 54."],
+                      "“9 is 1 less than 10, so 6 × 9 is 6 less than 60.”", [{"k": "array", "rows": 6, "cols": 9, "showTotal": True}])),
+    _gd0(intro="In this box we find the next term.", steps=["Find the rule: add 4.", "17 + 4 = 21.", "Write 21."],
+         point="Each term is 4 more than the one before, so the next term is 17 + 4.", ell="Frame: “The rule is add 4. The next term is 21.”",
+         tier2="Count on 4 from 17 on fingers.", watch="Writing 18. Response: “What do we add each time?”",
+         tools=[{"k": "numberline", "from": 5, "to": 21, "step": 1, "labels": [5, 9, 13, 17, 21], "jumps": [[5, 9, "+4"], [9, 13, "+4"], [13, 17, "+4"], [17, 21, "+4"]]}],
+         support=_sup(["Make towers of 5, 9, 13 and 17 cubes.", "Each tower has 4 more.", "Build the next: 21."], ["Number line: jumps of 4 from 5 to 17. Jump once more."],
+                      "“Same jump every time: + 4.”", [{"k": "ruletable", "rule": "+ 4", "inputs": [5, 9, 13, 17], "outputs": [9, 13, 17, "?"]}])),
+    _gd0(intro="In this box we find the area of a 6 by 4 rectangle.", steps=["Count 1 row: 6 squares.", "Count the rows: 4.", "4 × 6 = 24 square units."],
+         point="Area is the number of squares that cover the shape. 4 rows of 6 squares is 24.", ell="Frame: “The area is 24 square units.”",
+         tier2="Count the squares in 1 row, then count on in 6s.", watch="Writing 20 (the perimeter). Response: “Count the squares inside.”",
+         tools=[{"k": "array", "rows": 4, "cols": 6, "showTotal": True}],
+         support=_sup(["Cover a 6 by 4 rectangle with square tiles.", "Count the tiles: 24."], ["Shade each row of the grid in a new color. Count in 6s."],
+                      "“Area: how many squares cover it.”", [{"k": "grid", "cols": 6, "rows": 4}])),
+    _gd0(intro="In this box we subtract 605 − 238.", steps=["Ones: 5 − 8. No tens to exchange, so exchange 1 hundred for 10 tens.", "Exchange 1 ten for 10 ones: 15 − 8 = 7.", "Tens: 9 − 3 = 6. Hundreds: 5 − 2 = 3. Write 367."],
+         point="605 has 0 tens, so we exchange 1 hundred for 10 tens first, then 1 ten for 10 ones.", ell="Frame: “605 − 238 = 367.”",
+         tier2="Base 10: build 605 and take away 238.", watch="Writing 433 (smaller from bigger). Response: “5 − 8: can we? Exchange.”",
+         tools=[{"k": "column", "op": "-", "a": 605, "b": 238}],
+         support=_sup(["Build 605 with base 10: 6 flats, 5 cubes.", "Swap 1 flat for 10 rods. Swap 1 rod for 10 cubes.", "Take away 238. Count: 367."],
+                      ["Number line: count on from 238 to 240 (2), to 600 (360), to 605 (5). 2 + 360 + 5 = 367."],
+                      "“0 tens: exchange 1 hundred first.”", [{"k": "pvchart", "cols": ["H", "T", "O"], "digits": 605},
+                                                            {"k": "numberline", "from": 200, "to": 650, "step": 50, "open": True, "jumps": [[238, 240, "+2"], [240, 600, "+360"], [600, 605, "+5"]]}])),
+]
+for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g

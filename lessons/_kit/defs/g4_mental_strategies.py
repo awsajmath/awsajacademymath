@@ -278,3 +278,113 @@ for k, i in [("ido", 0), ("ido", 1), ("wedo", 0), ("wedo", 1), ("youdo", 0), ("y
 # The sheet keeps the first You Do of each star level: column addition (★), round and adjust choice (★★) and the
 # 2-step word problem with its working grid (★★★). The rest go to Extra Practice.
 L["youdo"] = [L["youdo"][i] for i in (2, 0, 1, 3, 4, 5, 7, 6)]
+
+
+# ---- 27 Nov (QA qw7): Visual / concrete support card on every problem, warm-up wording and tools (pre-loaded)
+from lessons import _gd as _gd0
+
+
+def _sup(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _add_support(L, sup):
+    """append the support card to each problem's note; a note with no Tools row gets the card's tools as its Tools row."""
+    for sec, lst in sup.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, s in zip(L[sec], lst):
+            g = str(p.get("guide") or "")
+            if 'class="gtools"' not in g.split("<details")[0]: g = _gd0(tools=s["tools"]) + g
+            p["guide"] = g + _gd0(support=s)
+
+
+def _ra(a, b, rnd, adj, ans, op):
+    """support card: round and adjust a ± b as a big jump to the round number and a small jump back."""
+    big = f"{'+' if op == '+' else '−'} {rnd:,}"
+    small = f"{'−' if adj < 0 else '+'} {abs(adj)}"
+    return _sup([f"Build {a:,} with place value counters.", f"{'Add' if op == '+' else 'Take away'} {rnd:,} (easy: one digit changes).",
+                 f"{b:,} is {abs(adj)} {'less' if b < rnd else 'more'} than {rnd:,}, so {'take' if adj < 0 else 'give'} {abs(adj)} {'away' if adj < 0 else 'back'}: {ans:,}."],
+                [f"Number line: big jump {big} from {a:,}, then a small jump {small}.", f"Land on {ans:,}."],
+                f"“{b:,} is close to {rnd:,}. We {'added' if op == '+' else 'took away'} {abs(adj)} too {'much' if op == '+' else 'many'}, so we {'take it away' if op == '+' else 'give it back'}.”",
+                [NLJ(a, a + (rnd if op == '+' else -rnd), [big, small], ans), PV(f"{a}", ["Th", "H", "T", "O"])])
+
+
+_add_support(L, {
+    "prereq": [
+        _sup(["Put 9 counters in a ten frame and 7 in a second.", "Move 1 to fill the first frame: 10.", "6 are left: 10 + 6 = 16."], ["Number line: 9, jump 1 to 10, jump 6 to 16."],
+             "“Make 10 first.”", [{"k": "tenframe", "count": 9, "count2": 7}, {"k": "numberline", "from": 8, "to": 17, "labels": "all", "jumps": [[9, 10, "+1"], [10, 16, "+6"]]}]),
+        _sup(["Build 1,000 with 1 thousands counter.", "Exchange it down to 9 hundreds, 9 tens, 10 ones.", "Take 1 one: 999."], ["Number line 990 to 1,000: jump back 1."],
+             "“1 less: count back 1.”", [PV("1000", ["Th", "H", "T", "O"]), {"k": "numberline", "from": 990, "to": 1000, "labels": "all", "marks": [999]}]),
+        _sup(["Build 8,030: 8 thousands counters and 3 tens counters.", "Split them: 8,000 and 30."], ["Part-whole model: 8,030 on top, 8,000 and 30 below."],
+             "“8 thousands and 3 tens.”", [PV("8030", ["Th", "H", "T", "O"]), {"k": "partwhole", "whole": 8030, "parts": [8000, 30]}]),
+    ],
+    "ido": [
+        _sup(["Put 8 ones counters and 4 ones counters: 12 ones.", "Do it again with hundreds counters: 12 hundreds = 1,200.", "Then thousands counters: 12 thousands = 12,000."],
+             ["Place value chart: write 8 + 4 = 12 under the ones, the tens, the hundreds and the thousands."], "“Same fact, bigger unit. Say the unit.”",
+             [PV("12000", ["TTh", "Th", "H", "T", "O"]), {"k": "tenframe", "count": 8, "count2": 4}]),
+        _sup(["Build 502 and 305 with base 10.", "Put the hundreds together: 800. Put the ones together: 7.", "800 and 7: 807."],
+             ["Two part-whole models: 502 = 500 + 2, 305 = 300 + 5.", "500 + 300 = 800. 2 + 5 = 7."], "“Partition, add the parts, put them together.”",
+             [{"k": "partwhole", "whole": 502, "parts": [500, 2]}, {"k": "partwhole", "whole": 305, "parts": [300, 5]}]),
+        _ra(4368, 99, 100, -1, 4467, "+"),
+    ],
+    "wedo": [
+        _sup(["Put 7 hundreds counters. Take 3: 4 hundreds = 400.", "Put 7 ten thousands counters. Take 3: 4 ten thousands = 40,000."],
+             ["Place value chart: 7 − 3 = 4 in the hundreds, then in the ten thousands."], "“7 − 3 = 4. Say the unit.”", [PV("70000", ["TTh", "Th", "H", "T", "O"])]),
+        _sup(["Build 9,070 with counters.", "Take 3 thousands: 6,000 left. Take 6 tens: 1 ten left.", "Read 6,010."],
+             ["Part-whole: 9,070 = 9,000 + 70 and 3,060 = 3,000 + 60.", "9,000 − 3,000 = 6,000. 70 − 60 = 10."], "“Subtract the thousands, then the tens.”",
+             [PV("9070", ["Th", "H", "T", "O"]), {"k": "partwhole", "whole": 9070, "parts": [9000, 70]}]),
+        _ra(3241, 999, 1000, 1, 2242, "−"),
+        _sup(["Build 5,020 and 9,060 with counters: only thousands and tens. Join them: 14,080.", "Build 2,456 and 1,378: the ones and tens need exchanges."],
+             ["Underline the zeros in 5,020 and 9,060.", "Column method for 2,456 + 1,378: 3,834."], "“Easy parts: mental. Many exchanges: column.”",
+             [PV("5020", ["Th", "H", "T", "O"]), COL("+", "2456", "1378")]),
+    ],
+    "youdo": [
+        _sup(["Build 3,425 and 2,316 with counters in a Th H T O chart.", "Ones: 11: swap 10 ones for 1 ten.", "Count each column: 5,741."],
+             ["Column method on squared paper: ones under ones."], "“Start with the ones. 10 ones make 1 ten.”", [COL("+", "3425", "2316"), PV("3425", ["Th", "H", "T", "O"])]),
+        _sup(["6 hundreds counters and 3 hundreds counters: 9 hundreds.", "Do the same with thousands: 9 thousands."], ["Chart: 6 + 3 = 9 in the hundreds, then the thousands."],
+             "“6 + 3 = 9. Say the unit.”", [PV("9000", ["Th", "H", "T", "O"])]),
+        _sup(["Build 4,150.", "Add 1 hundreds counter: 4,250.", "Go back. Take 1 hundreds counter: 4,050."], ["Number line 4,000 to 4,300 in 100s: jump 100 each way from 4,150."],
+             "“Only the hundreds change.”", [PV("4150", ["Th", "H", "T", "O"]), {"k": "numberline", "from": 4000, "to": 4300, "step": 100, "marks": [4050, 4150, 4250]}]),
+        _ra(2360, 99, 100, -1, 2459, "+"),
+        _sup(["Row 1: 5,000 − 1,000 = 4,000, give 1 back: 4,001. True.", "Row 2: build 4,826, add 3 hundreds: 5,126. False.", "Row 3: take 100, give 2 back: the same as − 98. True."],
+             ["Number line for each row: a big jump, then a small jump."], "“Check each row in your head, then on the line.”",
+             [NLJ(5000, 4000, ["− 1,000", "+ 1"], 4001), PV("4826", ["Th", "H", "T", "O"]), NLJ(8240, 8140, ["− 100", "+ 2"], 8142)]),
+        _sup(["Build 6,254 with counters.", "Ones: 4 − 8? Swap 1 ten for 10 ones: 14 − 8 = 6.", "Take 3 tens, 1 hundred, 2 thousands. Read 4,116."],
+             ["Column method on squared paper.", "Check: 4,116 + 2,138 = 6,254."], "“Top minus bottom. Exchange first.”", [COL("-", "6254", "2138"), PV("6254", ["Th", "H", "T", "O"])]),
+        _sup(["Use QR notes: QR 5,300. Pay QR 2,000 (1 too much). Get QR 1 back: QR 3,301.", "Add QR 3,000: QR 6,301."],
+             ["Number line: 5,300, jump − 2,000, jump + 1: 3,301. Then jump + 3,000: 6,301."], "“Spend: subtract. Gets: add. 1,999 is 1 less than 2,000.”",
+             [NLJ(5300, 3300, ["− 2,000", "+ 1"], 3301), {"k": "barmodel", "mode": "partwhole", "whole": 5300, "parts": [1999, "?"], "unit": "QR", "answer": 3301}]),
+        _ra(5241, 999, 1000, 1, 4242, "−"),
+    ],
+    "exit": [
+        _sup(["7 ten thousands counters and 3 more: 10 ten thousands.", "Swap 10 ten thousands for 1 hundred thousand: 100,000."], ["Chart: 7 + 3 = 10 in the ten thousands."],
+             "“7 + 3 = 10. 10 ten thousands is 100,000.”", [PV("100000", ["HTh", "TTh", "Th", "H", "T", "O"])]),
+        _ra(3724, 999, 1000, 1, 2725, "−"),
+    ],
+})
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we multiply 9 × 8.", steps=["Think 10 × 8 = 80.", "Take away 1 eight: 72.", "Write 72."],
+        point="9 eights is 1 eight less than 10 eights: 80 − 8 = 72.", ell="Frame: “9 × 8 = 72.”", tier2="Count in 8s on a multiplication chart.",
+        watch="Writing 63 or 81. Response: “Count 9 groups of 8.”", tools=[{"k": "multchart", "hit": [9, 8]}],
+        support=_sup(["Make 9 rows of 8 counters.", "10 rows would be 80. 1 row less: 72."], ["Draw a 9 by 8 array split after 5 rows: 40 + 32."],
+                     "“1 eight less than 10 eights.”", [{"k": "array", "rows": 9, "cols": 8, "split": 5, "showTotal": True}])),
+    _gd(intro="In this box we find the value of the 7 in 47,215.", steps=["Write 47,215 in a place value chart.", "The 7 is in the thousands.", "Circle 7,000."],
+        point="A digit's value depends on its place: 7 thousands is 7,000.", ell="Frame: “The 7 is worth 7,000.”", tier2="Name the places from the right.",
+        watch="Circling 7. Response: “Which place is it in?”", tools=[PV("47215", ["TTh", "Th", "H", "T", "O"])],
+        support=_sup(["Build 47,215 with counters.", "Count the counters in the thousands: 7. 7 thousands = 7,000."], ["Chart with the thousands column shaded."],
+                     "“The place tells what the digit is worth.”", [PV("47215", ["TTh", "Th", "H", "T", "O"])])),
+    _gd(intro="In this box we recall meters in 1 kilometer.", steps=["Kilo means 1,000.", "1 km = 1,000 m.", "Circle 1,000."],
+        point="Kilo means 1,000, so 1 kilometer is 1,000 meters.", ell="Frame: “1 km is 1,000 m.”", tier2="Count 10 laps of a 100 m track.",
+        watch="Circling 100. Response: “Kilo means 1,000.”", tools=[{"k": "convert", "pair": "km-m", "rows": [1, 2, 3]}],
+        support=_sup(["Walk 100 m on the school track.", "10 of those walks is 1 km: 10 × 100 = 1,000 m."], ["Bar: 1 km on top, 10 parts of 100 m below."],
+                     "“Kilo means 1,000.”", [{"k": "convert", "pair": "km-m", "rows": [1, 2, 3]}])),
+    _gd(intro="In this box we find the area of the rectangle.", steps=["Count the squares in 1 row: 6.", "There are 3 rows.", "3 × 6 = 18 squares."],
+        point="Area counts the squares inside: 3 rows of 6 is 18.", ell="Frame: “The area is 18 squares.”", tier2="Touch and count each square.",
+        watch="Counting only the squares on the edge (14). Response: “Count every square inside.”",
+        tools=[{"k": "array", "rows": 3, "cols": 6, "showTotal": True}],
+        support=_sup(["Cover the rectangle with 18 square tiles: 3 rows of 6.", "Count in 6s: 6, 12, 18."], ["Draw the rectangle on grid paper. Count in rows."],
+                     "“Area is the squares inside.”", [{"k": "array", "rows": 3, "cols": 6, "showTotal": True}, {"k": "grid", "cols": 8, "rows": 5}])),
+]

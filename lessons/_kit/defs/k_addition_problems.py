@@ -273,7 +273,7 @@ L["warm4"] = [
     dict(q=f'How many balls?<div class="vis">{objs("ball", 9, per=5, s=36)}</div><p class="big">{SBOX}</p>', a="9", slide="How many balls?", strand="Count", when="fluency", calc=False),
     dict(q=f'Circle the triangle.<div class="vis">{wshapes("circle", "tri", "square")}</div>', a="the triangle (in the middle)", slide="Circle the triangle.", strand="Shape", when="last term", calc=False),
     dict(q=f'60, 61, 62, ... Circle the next number.{choices([63, 72])}', a="63", slide="60, 61, 62, ___", strand="Number line to 100", when="last week", calc=False),
-    dict(q=f'<b>1 less</b> than 70 is<p class="big">{SBOX}</p>', a="69", slide="1 less than 70 is ___", strand="1 less", when="last month", calc=False),
+    dict(q=f'<b>1 less</b> than 9 is<p class="big">{SBOX}</p>', a="8", slide="1 less than 9 is ___", strand="1 less", when="last month", calc=False),
 ]
 L["student_intro"] = "In this lesson we will solve stories by adding. We find the 2 parts and put them together."
 
@@ -285,3 +285,100 @@ L["ido"][0]["sheet"] = False
 
 # R7 (page cap: the 2-step We Do and its work grid go to Extra Practice)
 L["wedo"][1]["extra"] = True
+
+# ---- 26 Nov (qw7 b08): Visual / concrete support card on every problem, warm-up teacher wording and tools
+
+
+def S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def add_support(L, cards):
+    for sec, lst in cards.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, s in zip(L[sec], lst):
+            p["guide"] = str(p["guide"]) + _gd(support=s)
+
+
+TFA = lambda a, b: {"k": "dotcards", "n": a + b, "layout": "frame", "parts": [a, b]}
+JL = lambda a, b: {"k": "numberline", "from": 0, "to": 10, "labels": "all", "marks": [a], "jumps": [[v, v + 1, str(v + 1 - a)] for v in range(a, a + b)]}
+
+
+def ST(a, b, what, who=("one part", "the other part")):
+    return S([f"Act it out: {a} cubes for {who[0]}, {b} cubes for {who[1]}.", "Put them on a ten frame in 2 colors.", f"Count all: {a + b}."],
+             [f"Draw a bar: {a} and {b} in the parts.", f"Draw {a} dots and {b} dots. Count all: {a + b}."],
+             f"“{a} and {b} more is {a + b} {what} altogether.”", [TFA(a, b), BAR(a, b, what)])
+
+
+add_support(L, {
+    "prereq": [
+        S(["Put 3 red counters on a ten frame.", "Add yellow counters until there are 5.", "Count the yellow: 2."], ["Draw 3 dots and 2 empty circles to make 5.", "Fill the circles. Count them: 2."],
+          "“3 and how many make 5? Count on: 4, 5. That is 2.”", [{"k": "partwhole", "whole": 5, "parts": [3, "?"]}, TFA(3, 2)]),
+        S(["Put 4 red and 3 yellow counters in a row.", "Say 4, then count on the yellow: 5, 6, 7."], ["Draw 4 red dots and 3 yellow dots.", "Ring them all. Count: 7."],
+          "“Altogether means both colors: 7.”", [TFA(4, 3)]),
+        S(["Stand on 7 on a floor number line.", "Take 2 steps: 8, 9."], ["Draw a line 0 to 10. Ring 7.", "Draw 2 jumps: 8, 9."], "“Start on 7. 2 jumps land on 9.”", [JL(7, 2)]),
+    ],
+    "ido": [
+        ST(2, 4, "stickers", ("Kim", "Ron")),
+        S(["Put 4 cubes for Mo's cookies.", "Add 3 more cubes, counting on: 5, 6, 7."], ["Draw a line 0 to 10. Ring 4.", "Draw 3 jumps: 5, 6, 7."],
+          "“In total means add. Start on 4, 3 more: 7.”", [JL(4, 3), TFA(4, 3)]),
+    ],
+    "wedo": [
+        ST(3, 2, "cats", ("Ann", "Ben")),
+        S(["Put 2 red and 3 yellow counters for Mo: 5.", "Add 4 blue counters for Ron.", "Count on from 5: 6, 7, 8, 9."], ["Draw 2, 3 and 4 dots in 3 colors.", "Ring Mo's 5 first. Count on Ron's 4: 9."],
+          "“First find Mo's sweets: 5. Then add Ron's: 9.”", [{"k": "tenframe", "count": 9}, BAR(5, 4, "sweets")]),
+        S(["Put 7 red and 3 yellow counters on a ten frame.", "The frame is full: 10."], ["Draw 7 dots and 3 dots on a ten frame.", "No box is empty: 10."],
+          "“7 and 3 is a bond to 10. A full frame is 10, so we do not count from 1.”", [TFA(7, 3), {"k": "partwhole", "whole": 10, "parts": [7, 3]}]),
+        S(["Put 5 cubes, then 2 more: 7.", "Add cubes until there are 9: 8, 9.", "Count the new cubes: 2."], ["Draw a line. Ring 5 and 9.", "Jump 2 to 7. Then jump to 9: 2 more jumps."],
+          "“Kim has 7. Kim needs 9. 2 more jumps: 2 more stickers.”", [{"k": "numberline", "from": 0, "to": 10, "marks": [5, 9], "jumps": [[5, 7, "+ 2"], [7, 9, "?"]]}, TFA(7, 2)]),
+    ],
+    "youdo": [
+        ST(6, 4, "sweets", ("Max", "Jo")),
+        ST(6, 1, "marbles", ("one hand", "the other hand")),
+        S(["Put 3 cubes for Sam.", "Add 4 more cubes.", "Count on from 3: 4, 5, 6, 7."], ["Draw 3 dots, then 4 more dots.", "Count on: 7."], "“3 first, then 4 more. Now there are 7.”",
+          [TFA(3, 4), JL(3, 4)]),
+        S(["Put Ann's 2 cats and 2 dogs in one hoop: 4.", "Put Ben's 1 cat and 3 dogs in another hoop: 4.", "Count both hoops: 8."], ["Draw 2 rings. Draw Ann's 4 pets and Ben's 4 pets.", "Count all: 8."],
+          "“Pets means cats and dogs. 4 and 4 make 8.”", [BAR(4, 4, "pets"), TFA(4, 4)]),
+        S(["Give Dan 2 pens.", "Give Kay 2 pens and 3 more: 5.", "Put all the pens together: 7."], ["Draw Dan's 2 pens.", "Draw Kay's 2 pens and 3 more: 5. Count all: 7."],
+          "“Kay has the same as Dan and 3 more: 5. Together: 2 and 5 is 7.”", [BAR(2, 5, "pens"), TFA(2, 5)]),
+        S(["Stand on 7 on a floor number line.", "Take 2 steps: 8, 9."], ["Draw a line 0 to 10. Ring 7.", "Draw 2 jumps: 8, 9."], "“7 points, then 2 more: 9 points.”", [JL(7, 2), TFA(7, 2)]),
+        S(["Put 6 red and 3 yellow counters on a ten frame: 9.", "Point to the empty box: 1 more makes 10."], ["Draw 6 dots and 3 dots on a ten frame.", "Count the empty boxes: 1."],
+          "“6 and 3 is 9. 1 more fills the frame: 10. Kim needs 1 more.”", [TFA(6, 3), {"k": "partwhole", "whole": 10, "parts": [9, "?"]}]),
+        S(["Put Alex's 2 pink and 6 blue counters on a ten frame: 8.", "Put Mo's 7 pink and 1 blue on another: 8.", "Compare the frames."],
+          ["Draw both ten frames.", "Count each: 8 and 8."], "“Different parts can make the same whole: 2 and 6 is 8, 7 and 1 is 8.”", [TFA(2, 6), TFA(7, 1)]),
+    ],
+    "exit": [
+        ST(5, 3, "stickers", ("Dan", "Fay")),
+        S(["Put 6 counters for the children on the bus.", "Add 2 more. Count on: 7, 8."], ["Draw 6 dots and 2 more dots.", "Count on: 8."], "“6 on the bus, 2 more get on: 8 now.”",
+          [TFA(6, 2), JL(6, 2)]),
+    ],
+})
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we count 9 balls.", steps=["Touch each ball once.", "Say one number for each ball.", "Write the last number: 9."],
+        point="The last number we say tells how many: 9.", ell="Frame: “There are 9 balls.”",
+        tier2="Count the row of 5, then count on: 6, 7, 8, 9.", watch="Counting a ball twice. Response: “Touch each ball once.”",
+        tools=[{"k": "objects", "kind": "ball", "n": 9}],
+        support=S(["Put 9 balls or counters in a line.", "Move each one as you count: 1 to 9."], ["Draw 9 dots on a ten frame.", "Tick each dot as you count."],
+                  "“The last number tells how many: 9.”", [{"k": "tenframe", "count": 9}])),
+    _gd(intro="In this box we find the triangle.", steps=["Look at each shape.", "Count the sides.", "Circle the shape with 3 sides."],
+        point="A triangle has 3 straight sides and 3 corners.", ell="Frame: “This is a triangle. It has 3 sides.”",
+        tier2="Trace each shape with a finger.", watch="Circling the square. Response: “Count the sides: 3 or 4?”",
+        tools=[{"k": "shapes2d", "shapes": ["circle", "triangle", "square"], "hideNames": True}],
+        support=S(["Hold a circle, a triangle and a square block.", "Run a finger round each. Count the sides."], ["Draw a triangle.", "Number its 3 sides."],
+                  "“3 straight sides: a triangle.”", [{"k": "shapes2d", "shapes": ["circle", "triangle", "square"], "show": ["sides"]}])),
+    _gd(intro="In this box we count on from 60.", steps=["Say 60, 61, 62.", "Say the next number: 63.", "Circle 63."],
+        point="Counting on by ones, the ones go up 1 each time: 62, then 63.", ell="Frame: “60, 61, 62, 63.”",
+        tier2="Point along a hundred square row from 60.", watch="Circling 72. Response: “We count by ones. 1 more than 62?”",
+        tools=[{"k": "hundred", "window": [51, 70], "hide": [63]}],
+        support=S(["Show 6 tens rods and 2 cubes: 62.", "Add 1 cube: 63."], ["Draw the track 60, 61, 62, ___.", "Hop on 1 box: 63."],
+                  "“1 more than 62 is 63, not 72.”", [{"k": "numbertrack", "from": 60, "to": 64, "hide": [63]}, {"k": "bundles", "tens": 6, "ones": 3}])),
+    _gd(intro="In this box we find 1 less than 9.", steps=["Find 9 on the track.", "Step back 1 box.", "Write 8."],
+        point="1 less is the number before: 1 step back.", ell="Frame: “1 less than 9 is 8.”",
+        tier2="Show 9 fingers. Put 1 down.", watch="Writing 10. Response: “Less is smaller. Step back.”",
+        tools=[{"k": "numbertrack", "from": 5, "to": 10, "marker": 9, "hide": [8]}],
+        support=S(["Build a tower of 9 cubes.", "Lift 1 off. Count: 8."], ["Draw 9 dots.", "Cross out 1. Count the rest: 8."],
+                  "“1 less than 9 is the number before 9: 8.”", [{"k": "numbertrack", "from": 5, "to": 10, "marker": 9, "hide": [8]}, {"k": "fingers", "n": 9}])),
+]

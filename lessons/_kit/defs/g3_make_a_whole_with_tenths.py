@@ -4,7 +4,9 @@ A bond to 10 becomes a bond to 1 whole: 7 + 3 = 10, so 7 tenths + 3 tenths = 1 w
 our own plain drawings (defs/_yb12.py): ten frames with 0.1 counters, a whole square in 10 columns, a 100-bead rack
 (each row is 1 tenth) and part-whole models."""
 import svg
-from lessons import BOX, choices, notes_svg, _gd
+from lessons import BOX, SBOX, choices, notes_svg, _gd
+# stacked: box over 10. The hidden "/" lets the slide text (render_html.plain) read "___/10" and stack it there too.
+FB10 = f'<span class="sfrac fbox"><span class="fn">{SBOX}</span><span style="display:none">/</span><span class="fd">10</span></span>'
 from defs._yb12 import tframe, dgrid, beads, pw, bar10, polygon, frame, labeled, row, col
 
 L = dict(
@@ -83,7 +85,7 @@ L = dict(
              work=frame(f'Shaded: {BOX} &nbsp; Not shaded: {BOX}'), a="0.4 and 0.6"),
         dict(stars=1, prompt="Complete.", work=frame(f'0.5 + {BOX} = 1') + frame(f'0.9 + {BOX} = 1'), a="0.5 · 0.1"),
         dict(stars=2, prompt="Complete.", work=frame(f'{BOX} + 0.4 = 1') + frame(f'{BOX} + 0.1 = 1'), a="0.6 · 0.9"),
-        dict(stars=2, wide=True, prompt="Complete the fractions.", work=frame(f'3/10 + {BOX}/10 = 1 &nbsp;&nbsp; {BOX}/10 + 6/10 = 1'), a="7/10 · 4/10"),
+        dict(stars=2, wide=True, prompt="Complete the fractions.", work=frame(f'3/10 + {FB10} = 1 &nbsp;&nbsp; {FB10} + 6/10 = 1'), a="7/10 · 4/10"),
         dict(stars=2, prompt="Circle the 2 bonds that make 1 whole.",
              work=choices(["0.3 + 0.7", "0.4 + 0.5", "0.8 + 0.2", "0.6 + 0.6"]), a="0.3 + 0.7 and 0.8 + 0.2"),
         dict(stars=3, prompt="Mo thinks of a number. Mo adds 0.3. The answer is 1. What is Mo's number?",
@@ -91,9 +93,9 @@ L = dict(
         dict(stars=3, prompt="Complete.", svg=pw("1", ["0.2", "0.2", "?"], r=36, gap=14, fs=22), work=frame(f'0.2 + 0.2 + {BOX} = 1'), a="0.6"),
     ],
     exit=[
-        dict(wide=True, prompt="Complete.", svg=dgrid(2, s=150, tenths=True),
-             work=frame(f'0.2 + {BOX} = 1 &nbsp; {BOX}/10 + {BOX}/10 = 1'),
-             a="0.8 · 2/10 + 8/10 = 1"),
+        dict(wide=True, prompt="Complete.", svg=dgrid(1, s=150, tenths=True),
+             work=frame(f'0.1 + {BOX} = 1 &nbsp; {FB10} + {FB10} = 1'),
+             a="0.9 · 1/10 + 9/10 = 1"),
         dict(wide=True, prompt="Tiny says, “0.9 + 0.1 = 0.10.” Is Tiny correct?",
              calc=False, work=choices(["Yes", "No"]) + frame(f'0.9 + 0.1 = {BOX}'), a="No. 10 tenths = 1 whole. 0.9 + 0.1 = 1."),
     ],
@@ -120,8 +122,8 @@ L["guide"] = {
 <h4>If stuck</h4><p>Say the bond to 10 first (6 + 4 = 10), then read it as tenths.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Ten frames with 0.1 counters on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: 10 tenths = 1 whole, find the missing tenths with the ten frame or the square. Leave the ★★★ problems until the bonds with pictures are secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>0.2 + 0.8 = 1; 2/10 + 8/10 = 1. Shows: a tenths bond as a decimal and a fraction.</li><li>0.9 + 0.1 = 1, not 0.10. Shows: 10 tenths = 1 whole.</li></ul>
-<h4>Show call</h4><p>Show a whole square with 4 tenths shaded. “How many more tenths make 1? Write it two ways.” (0.6, 6/10.)</p>""",
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>0.1 + 0.9 = 1; 1/10 + 9/10 = 1. Shows: a tenths bond as a decimal and a fraction.</li><li>0.9 + 0.1 = 1, not 0.10. Shows: 10 tenths = 1 whole.</li></ul>
+<h4>Show call</h4><p>Draw a part-whole model: whole 1, parts 0.5 and 0.2. “What is the missing part? Write it two ways.” (0.3, 3/10.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“___ tenths + ___ tenths = 1 whole.” “10 tenths make 1 whole.”</p><h4>Support</h4><p>Ten frames with 0.1 counters, a whole square in 10 columns and a 100-bead rack.</p>""",
 }
@@ -258,10 +260,10 @@ for p, g in zip(L["youdo"], [
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [
     _gd(intro="In this problem we write a bond to 1 two ways.",
-        steps=["Count the shaded columns: 0.2.", "The white columns: 0.8.", "Write 2/10 + 8/10 = 1."],
-        tools=[{"k": "decimalgrid", "grid": 10, "shaded": 2}],
-        point="A tenths bond as a decimal and as a fraction.", ell="Read the prompt aloud.",
-        tier2="Allow counting the columns.", watch="Writing 0.8/10. Response: “The fraction is 8/10.”",
+        steps=["Count the shaded columns: 1 tenth, 0.1.", "Count the white columns: 9 tenths. Write 0.9.", "Write 1/10 + 9/10 = 1."],
+        tools=[{"k": "decimalgrid", "grid": 10, "shaded": 1}, {"k": "fractionbar", "den": 10, "shaded": 1, "bars": 1}],
+        point="A tenths bond as a decimal and as a fraction: 0.9 and 9/10 are the same 9 tenths.", ell="Read the prompt aloud. Frame: “1 tenth and ___ tenths make 1 whole.”",
+        tier2="Allow counting the columns.", watch="Writing 0.9 in the fraction boxes. Response: “The fraction is 9 tenths: 9 on top, 10 below.”",
         reveals="Tenths bonds as a decimal and a fraction."),
     _gd(intro="In this problem we check Tiny. Tiny says 0.9 + 0.1 = 0.10.",
         steps=["9 tenths + 1 tenth = 10 tenths.", "10 tenths is 1 whole.", "Circle No. Write 1."],
@@ -278,7 +280,150 @@ L["warm4"] = [
          slide="Count the sides of the shape. ___ sides", strand="Geometry", when="last term", calc=False),
     dict(q=f'Find the total.<div class="vis">{notes_svg([5, 1, 1], w=96, h=52)}</div><p class="frame">QR {BOX}</p>', a="QR 7",
          slide="Find the total: QR 5, QR 1, QR 1. QR ___", strand="Money", when="last month", calc=False),
-    dict(q=f'Write the multiplication for the array.<div class="vis">{svg.dot_array(3, 6, r=12, gap=32)}</div><p class="frame">{BOX} × {BOX} = 18</p>',
-         a="3 × 6 = 18 (or 6 × 3 = 18)", slide="Write the multiplication for the array: ___ × ___ = 18", strand="Multiply", when="last week", calc=False),
+    dict(q=f'3 rows of 6. How many dots?<div class="vis">{svg.dot_array(3, 6, r=10, gap=27)}</div><p class="frame">3 × 6 = {BOX}</p>',
+         a="18", slide="3 rows of 6. How many dots? 3 × 6 = ___", strand="Multiply", when="last week", calc=False),
 ]
 L["student_intro"] = "In this lesson we will find 2 numbers of tenths that make 1 whole. 10 tenths make 1 whole."
+
+# ---------- Warm-up teacher wording and tools, one per warm4 box (26 Nov) ----------
+L["warm4_guides"] = [
+    _gd(intro="In this box we subtract: 62 − 28.",
+        steps=["Count on from 28 to 30: 2.", "Count on from 30 to 60: 30.", "Count on from 60 to 62: 2.", "2 + 30 + 2 = 34."],
+        tools=[{"k": "numberline", "from": 20, "to": 70, "step": 1, "labels": [20, 28, 30, 40, 50, 60, 62, 70], "jumps": [[28, 30, "+2"], [30, 60, "+30"], [60, 62, "+2"]]},
+               {"k": "column", "op": "-", "a": 62, "b": 28}],
+        point="Subtraction is the difference: count on from 28 to 62 in friendly jumps.",
+        ell="Frame: “62 − 28 = ___.”", tier2="Use the number line jumps one at a time.",
+        watch="Writing 46 (8 − 2 in the ones). Response: “We cannot take 8 from 2. Exchange 1 ten, or count on.”",
+        support=dict(concrete=["Build 62 with 6 tens and 2 ones.", "Exchange 1 ten for 10 ones: 5 tens and 12 ones.", "Take away 2 tens and 8 ones.", "Count what is left: 34."],
+                     visual=["Draw an open number line from 28 to 62.", "Jump +2 to 30, +30 to 60, +2 to 62.", "Add the jumps: 34."],
+                     say="“The difference is the distance from 28 to 62. Jump to a ten first.”",
+                     ideas="Try 42 − 18 first with the same jumps.",
+                     tools=[{"k": "pvchart", "cols": ["T", "O"], "digits": 62}, {"k": "numberline", "from": 20, "to": 70, "step": 1, "labels": [28, 30, 60, 62], "open": True, "jumps": [[28, 30, "+2"], [30, 60, "+30"], [60, 62, "+2"]]}])),
+    _gd(intro="In this box we count the sides of a shape.",
+        steps=["Put a finger on one side.", "Count each side as you go round.", "Stop at the first side: 6 sides."],
+        tools=[{"k": "shapes2d", "shape": "hexagon", "show": ["sides"]}],
+        point="A side is a straight edge. A shape with 6 sides is a hexagon.",
+        ell="Frame: “It has ___ sides. It is a ___.”", tier2="Mark each side with a dot as you count.",
+        watch="Counting a side twice. Response: “Mark the first side. Stop when you get back to it.”",
+        support=dict(concrete=["Hold a hexagon pattern block.", "Run a finger along each side and count.", "Say: 6 sides."],
+                     visual=["Number each side 1 to 6 on the picture.", "The last number is how many sides."],
+                     say="“Each straight edge is one side. We count each side one time.”",
+                     ideas="Partners build a hexagon with 6 straws.",
+                     tools=[{"k": "shapes2d", "shape": "hexagon", "show": ["sides"]}, {"k": "patternblocks", "set": "blocks", "pieces": ["hexagon"]}])),
+    _gd(intro="In this box we find the total of 3 notes.",
+        steps=["Start with the biggest note: QR 5.", "Count on QR 1: 6.", "Count on QR 1: 7. Write QR 7."],
+        tools=[{"k": "coins", "bills": [5, 1, 1], "price": "QR 7"}],
+        point="Start with the biggest note, then count on.",
+        ell="Frame: “The total is QR ___.”", tier2="Touch each note as you count on.",
+        watch="Writing QR 3 (counting the notes). Response: “Read the number on each note.”",
+        support=dict(concrete=["Lay out play notes: QR 5, QR 1, QR 1.", "Say 5, then count on 6, 7.", "Write QR 7."],
+                     visual=["Draw the 3 notes in a row.", "Write the running total under each: 5, 6, 7."],
+                     say="“The number on the note is its value. Count the value, not the notes.”",
+                     ideas="Swap the QR 5 for five QR 1 notes and count again: still QR 7.",
+                     tools=[{"k": "coins", "bills": [5, 1, 1], "price": "QR 7"}])),
+    _gd(intro="In this box we find the total of an array: 3 rows of 6.",
+        steps=["Count the rows: 3.", "Count the dots in a row: 6.", "Count in 6s: 6, 12, 18. Write 18."],
+        tools=[{"k": "array", "rows": 3, "cols": 6, "showTotal": True}, {"k": "multchart", "col": 3, "hit": [6, 3]}],
+        point="An array is equal rows: 3 rows of 6 is 3 × 6.",
+        ell="Frame: “___ rows of ___ is ___.”", tier2="Count the dots in one row, then count in 6s: 6, 12, 18.",
+        watch="Writing 9 (3 + 6). Response: “3 rows, each row has 6. That is 3 × 6, not 3 + 6.”",
+        support=dict(concrete=["Build 3 rows of 6 counters.", "Count in 6s by rows: 6, 12, 18.", "Say: 3 rows of 6 is 18."],
+                     visual=["Ring each row of the array.", "Write 6 next to each ring.", "Count 6, 12, 18."],
+                     say="“Each row has the same number. So we multiply: 3 × 6.”",
+                     ideas="Turn the array: 6 rows of 3 is also 18.",
+                     tools=[{"k": "array", "rows": 3, "cols": 6, "showTotal": True}, {"k": "counters", "n": 18, "rows": 6}])),
+]
+for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g
+
+# ---------- Visual / concrete support card for every problem (26 Nov); _gd(support=...) returns only the card ----------
+_SUP = {
+    "prereq": [
+        dict(concrete=["Put 7 counters in a ten frame.", "Fill the empty squares, counting: 8, 9, 10.", "We added 3."],
+             visual=["Draw a ten frame with 7 dots.", "Draw dots in the empty squares: 3."],
+             say="“10 is a full frame. 7 and 3 make 10.”", ideas="Practice 6 + ___ = 10 first.",
+             tools=[{"k": "tenframe", "count": 7}]),
+        dict(concrete=["Show 8 ten rods.", "Add rods to make 10 rods: 2 more.", "2 rods is 20."],
+             visual=["Shade 8 rows on a hundred square.", "Count the white rows: 2 rows = 20."],
+             say="“8 tens and 2 tens make 10 tens. 10 tens is 100.”", ideas="Say the bond to 10 first: 8 + 2 = 10.",
+             tools=[{"k": "hundred", "shade": list(range(1, 81))}, {"k": "bundles", "tens": 8, "ones": 0}]),
+        dict(concrete=["Fold a paper strip into 10 equal parts.", "Count the parts: 10.", "The strip is 1 whole."],
+             visual=["Draw a bar. Split it into 10 equal parts.", "Number the parts 1 to 10."],
+             say="“1 whole cut into 10 equal parts: each part is 1 tenth. 10 tenths make 1 whole.”",
+             ideas="Cut a strip into 2 equal parts first: 2 halves make 1 whole.",
+             tools=[{"k": "fractionbar", "den": 10, "shaded": 0, "bars": 1, "labelParts": True}]),
+    ],
+    "ido": [
+        dict(concrete=["Put 7 counters labeled 1 in a ten frame. Add 3: 10.", "Swap in 7 counters labeled 0.1. Add 3: 10 tenths.", "10 tenths is 1 whole."],
+             visual=["Draw two ten frames side by side.", "Label one “ones”, one “tenths”.", "Fill both with 3 more."],
+             say="“The digits are the same. The value is different: ones or tenths.”", ideas="Partner A says the ones bond, partner B says the tenths bond.",
+             tools=[{"k": "tenframe", "count": 7}, {"k": "decimalgrid", "grid": 10, "shaded": 7}]),
+        dict(concrete=["Fold a square into 10 strips.", "Color 3 strips.", "Count the white strips: 7."],
+             visual=["Shade 3 columns of a 10-column square.", "Write 0.3 on the shaded part, 0.7 on the white part."],
+             say="“Shaded and not shaded together fill the whole square: 3 tenths + 7 tenths = 1.”", ideas="Cover the shaded part with your hand and count only the white.",
+             tools=[{"k": "decimalgrid", "grid": 10, "shaded": 3}]),
+    ],
+    "wedo": [
+        dict(concrete=["Slide 3 rows of 10 beads to the left.", "Count the rows left: 3. Right: 7.", "Say: 3 tenths and 7 tenths."],
+             visual=["Draw 10 lines for the 10 rows.", "Ring 3 rows and 7 rows."],
+             say="“100 beads is 1 whole. 1 row is 10 beads, 1 tenth of the whole.”", ideas="Use a 10-column square: shade 3 columns.",
+             tools=[{"k": "rekenrek", "beads": 100, "show": 30}]),
+        dict(concrete=["Put 6 yellow 0.1 counters in a ten frame.", "Add 4 blue: the frame is full.", "Full frame = 1 whole, not 0.10."],
+             visual=["Shade 6 columns yellow and 4 blue on a 10-column square.", "The square is full: 1."],
+             say="“6 tenths + 4 tenths = 10 tenths. 10 tenths is 1 whole.”", ideas="Say it in ones first: 6 + 4 = 10.",
+             tools=[{"k": "tenframe", "count": 10}, {"k": "decimalgrid", "grid": 10, "shaded": 6, "shaded2": 4}]),
+        dict(concrete=["Take 10 counters. Each is 0.1.", "Put 1 counter in the middle circle.", "Split the other 9 into 2 groups: 4 and 5."],
+             visual=["Draw a bar of 10 parts.", "Color 1 part, then split the other 9 parts in two colors."],
+             say="“1 whole is 10 tenths. 1 tenth is used, so the other two parts make 9 tenths.”", ideas="Find all the ways: 1 and 8, 2 and 7, 3 and 6, 4 and 5.",
+             tools=[{"k": "partwhole", "whole": 1, "parts": ["?", 0.1, "?"]}, {"k": "counters", "n": 10}]),
+        dict(concrete=["Fold a square into 10 strips. Color 2.", "Count colored: 2 tenths. White: 8 tenths."],
+             visual=["Shade 2 columns.", "Write 0.2 and 0.8 under the parts."],
+             say="“Each column is 1 tenth. The two parts fill the whole: 0.2 + 0.8 = 1.”", ideas="Build it on a ten frame: 2 counters, 8 empty.",
+             tools=[{"k": "decimalgrid", "grid": 10, "shaded": 2}]),
+    ],
+    "youdo": [
+        dict(concrete=["Put 8 counters labeled 0.1 in a ten frame.", "Fill it: 2 more counters.", "Write 0.2."],
+             visual=["Draw a ten frame with 8 dots.", "Count the empty squares: 2 tenths."],
+             say="“Each empty square is 1 tenth. 8 tenths + 2 tenths = 1 whole.”", ideas="Say the ones bond first: 8 + 2 = 10.",
+             tools=[{"k": "tenframe", "count": 8}]),
+        dict(concrete=["Fold a square into 10 strips. Color 4.", "Count colored: 4. White: 6."],
+             visual=["Shade 4 columns of a 10-column square.", "Write 0.4 and 0.6 on the parts."],
+             say="“4 tenths and 6 tenths fill the whole.”", ideas="Count the white columns with a finger.",
+             tools=[{"k": "decimalgrid", "grid": 10, "shaded": 4}]),
+        dict(concrete=["Put 5 counters in a ten frame: fill it with 5 more.", "Put 9 counters in a ten frame: fill it with 1 more."],
+             visual=["Shade 5 columns, count the white: 5.", "Shade 9 columns, count the white: 1."],
+             say="“5 + 5 = 10, so 0.5 + 0.5 = 1. 9 + 1 = 10, so 0.9 + 0.1 = 1.”", ideas="Do the ones bonds first, then add the 0 and the point.",
+             tools=[{"k": "tenframe", "count": 5}, {"k": "tenframe", "count": 9}]),
+        dict(concrete=["Put 4 counters in a ten frame.", "Count how many more fill it: 6. Write 0.6.", "Do the same with 1 counter: 9 more. Write 0.9."],
+             visual=["Draw a bar of 10 parts. Shade 4: the missing part is 6.", "Shade 1: the missing part is 9."],
+             say="“The missing part can come first. ___ + 4 tenths = 10 tenths.”", ideas="Turn it around: 0.4 + ___ = 1.",
+             tools=[{"k": "partwhole", "whole": 1, "parts": ["?", 0.4]}, {"k": "tenframe", "count": 4}]),
+        dict(concrete=["Fold a strip into 10 parts. Color 3.", "Count the white parts: 7. Write 7.", "Color 6 on a new strip: 4 white. Write 4."],
+             visual=["Draw a bar of 10 tenths. Shade 3.", "Write 3 tenths and 7 tenths under the parts."],
+             say="“1 whole is 10 tenths. The numerators add to 10. The denominator stays 10.”", ideas="Write each one as a decimal too: 0.3 + 0.7 = 1.",
+             tools=[{"k": "fractionbar", "den": 10, "shaded": 3, "bars": 1}, {"k": "fractionbar", "den": 10, "shaded": 6, "bars": 1}]),
+        dict(concrete=["Build each pair on a ten frame with 0.1 counters.", "Is the frame full? Then it makes 1 whole."],
+             visual=["Shade each pair on a 10-column square in two colors.", "Full square: circle it."],
+             say="“A bond to 1 makes exactly 10 tenths. Not 9, not 12.”", ideas="Check 0.4 + 0.5 first: 1 square is still white.",
+             tools=[{"k": "decimalgrid", "grid": 10, "shaded": 3, "shaded2": 7}, {"k": "decimalgrid", "grid": 10, "shaded": 4, "shaded2": 5}]),
+        dict(concrete=["Put 3 counters in a ten frame: that is the 0.3 Mo adds.", "Fill the frame: 7 more.", "Mo's number is 0.7."],
+             visual=["Draw a part-whole model: whole 1, parts ? and 0.3.", "Find the missing part: 0.7."],
+             say="“Mo's number and 0.3 make 1. So Mo's number is the missing part.”", ideas="Act it out: a partner adds 3 counters to your secret number to fill the frame.",
+             tools=[{"k": "partwhole", "whole": 1, "parts": ["?", 0.3]}, {"k": "tenframe", "count": 3}]),
+        dict(concrete=["Put 2 counters, then 2 more, in a ten frame: 4.", "Fill the frame: 6 more. Write 0.6."],
+             visual=["Shade 2 columns, then 2 more columns.", "Count the white columns: 6 tenths."],
+             say="“Add the parts we know: 4 tenths. 4 tenths + 6 tenths = 1 whole.”", ideas="Try 0.1 + 0.1 + ___ = 1 first.",
+             tools=[{"k": "partwhole", "whole": 1, "parts": [0.2, 0.2, "?"]}, {"k": "decimalgrid", "grid": 10, "shaded": 2, "shaded2": 2}]),
+    ],
+    "exit": [
+        dict(concrete=["Fold a square into 10 strips. Color 1.", "Count the white strips: 9. Write 0.9 and 9 tenths."],
+             visual=["Shade 1 column of a 10-column square.", "Write 0.1 and 0.9 on the parts, then 1 tenth and 9 tenths."],
+             say="“0.9 and 9 tenths are the same amount. Both fill the rest of the whole.”", ideas="Build it on a ten frame: 1 counter, 9 empty.",
+             tools=[{"k": "decimalgrid", "grid": 10, "shaded": 1}, {"k": "fractionbar", "den": 10, "shaded": 1, "bars": 1}]),
+        dict(concrete=["Put 9 counters labeled 0.1 in a ten frame.", "Add 1 more: the frame is full.", "A full frame is 1 whole."],
+             visual=["Shade 9 columns and 1 more column.", "The whole square is shaded: 1."],
+             say="“9 tenths + 1 tenth = 10 tenths. 10 tenths is 1 whole, not 0.10.”", ideas="Say it in ones first: 9 + 1 = 10.",
+             tools=[{"k": "tenframe", "count": 10}, {"k": "decimalgrid", "grid": 10, "shaded": 9, "shaded2": 1}]),
+    ],
+}
+for _k, _sl in _SUP.items():
+    for _p, _s in zip(L[_k], _sl): _p["guide"] += _gd(support=_s)

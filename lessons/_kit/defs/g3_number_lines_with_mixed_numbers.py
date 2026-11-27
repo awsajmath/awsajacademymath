@@ -26,7 +26,7 @@ L = dict(
         dict(q=f'What fraction is each interval? {iline(4, w=300, fs=20)}{xeq([(None, None)], fs=26, write=True)}', a="1/4", slide="What fraction is each interval?"),
     ],
     intro=dict(
-        vocab=[("mixed number", "a whole number and a fraction, like 4 1/2"), ("interval", "the space between two marks"),
+        vocab=[("mixed number", "a whole number and a fraction, like 4 and 1 half"), ("interval", "the space between two marks"),
                ("midpoint", "the point halfway between two whole numbers")],
         svg=mline(2, 4, 6, w=600, fs=26, show={1, 3}),
         rule="Find the whole numbers first. Count the equal intervals from one whole number to the next to find the fraction. Then count on from the whole number before.",
@@ -62,7 +62,7 @@ L = dict(
         dict(stars=2, prompt="What numbers are the arrows pointing to?", svg=mline(8, 2, 3, w=480, fs=22, arrows={3: None, 6: None}), a="2 3/8 and 2 6/8"),
         dict(stars=2, prompt="Draw arrows to 3 1/3 and 4 2/3.", svg=mline(3, 3, 5, w=320, fs=28, write=True),
              a="Arrows at the 1st mark after 3 and the 2nd mark after 4."),
-        dict(stars=2, prompt="Which letter shows 7 2/4? Circle it.", svg=mline(4, 6, 8, w=330, fs=32, arrows={2: "A", 6: "B", 7: "C"}), work=choices(["A", "B", "C"]), a="B (A is 6 2/4, C is 7 3/4)"),
+        dict(stars=2, prompt="Which letter shows 7 2/4? Circle it.", svg=mline(4, 6, 8, w=460, fs=32, arrows={2: "A", 6: "B", 7: "C"}), work=choices(["A", "B", "C"]), a="B (A is 6 2/4, C is 7 3/4)"),
         dict(stars=3, prompt="Circle all the numbers to the right of the midpoint.", svg=mline(1, 4, 5, w=400, fs=26, mid=True),
              work=choices(["4 1/4", "4 9/10", "4 2/8", "4 3/5"]),
              a="4 9/10 and 4 3/5 (4 1/4 and 4 2/8 are to the left)"),
@@ -190,8 +190,8 @@ for p, g in zip(L["exit"], [
 NL = lambda lo, hi, d, **k: dict({"k": "numberline", "from": lo, "to": hi, "den": d}, **k)
 WARM4 = [
     wcalc("7 × 6 =", "42", "Multiplication facts", "fluency"),
-    Wm(wq("Count the money.", coins_svg([100, 100, 50, 25], grade="Grade 3"), "QR {B}"), "QR 2.75",
-       "Count the money: QR 1, QR 1, 0.50, 0.25. QR ___", "Money", "last term"),
+    Wm(wq("Count the money.", coins_svg([100, 100, 50, 25], grade="Grade 2")) + fr(f"QR&nbsp;{SBOX} and {SBOX}&nbsp;dh"), "QR 2 and 75 dh",
+       "Count the money: QR 1, QR 1, 50 dh, 25 dh. QR ___ and ___ dh", "Money", "last term"),
     Wm(wq("What fraction is each interval?", iline(6, w=300, fs=20), None) + xeq([(None, None)], fs=26, write=True), "1/6",
        "A line from 0 to 1 has 6 equal intervals. What fraction is each interval?", "Fractions", "last week"),
     wcalc("8 × 30 =", "240", "Multiplication", "last month"),
@@ -246,3 +246,87 @@ upgrade(L, {
    learn=dict(intro="In this part we learn 3 words: mixed number, interval, midpoint.",
               point="Every whole on the line is split the same way as 0 to 1, so a mixed number is the wholes we pass plus the intervals into the next whole."))
 finish(L)
+
+
+# ---------- Visual / concrete support card for every problem (QA 27 Nov) ----------
+from lessons import _gd as _gd0
+S = lambda concrete, visual, say, ideas, tools: dict(concrete=concrete, visual=visual, say=say, ideas=ideas, tools=tools)
+_DW = {2: "halves", 3: "thirds", 4: "quarters", 5: "fifths", 6: "sixths", 8: "eighths", 10: "tenths"}
+
+
+def RD(lo, hi, d, w, k, ideas=None):
+    """support for reading or placing w and k d-ths on a line from lo to hi."""
+    return S([f"Make a floor line from {lo} to {hi} with tape. Put {d} equal steps in each whole.", f"Stand on {w}.", f"Take {k} small steps: {w} and {k} {_DW[d]}."],
+             [f"Draw the line from {lo} to {hi}.", f"Count the intervals from one whole number to the next: {d}.", f"Start at {w}. Draw {k} hops."],
+             f"“Start at the whole number before. Each hop is 1 of the {_DW[d]}.”",
+             ideas or "Cover the line before the whole number with a card.", [NL(lo, hi, d, marks=[f"{w} {k}/{d}"])])
+
+
+_SUP = {
+    "prereq": [
+        S(["Walk a floor line from 0 to 100 in 10s.", "Count each step: 10, 20, 30.", "Stop at the arrow: 30."], ["Draw the line.", "Write 10, 20, 30 under the marks."],
+          "“Each mark is 10. Count in 10s.”", "Count in 10s on fingers.", [{"k": "numberline", "from": 0, "to": 100, "step": 10, "marks": [30]}]),
+        S(["Put fifth pieces one after another past a whole strip.", "Count: 1, 1 and 1 fifth, 1 and 2 fifths."], ["Draw a line from 1 to 2 in 5 parts.", "Hop 2 parts from 1."],
+          "“Keep the 1. Count on the fifths.”", "Chorus the count with a clap on each fifth.", [NL(1, 2, 5, marks=["1 2/5"])]),
+        S(["Fold a paper strip into 4 equal parts.", "Count the parts: 4. Each part is 1 quarter."], ["Draw a line 0 to 1.", "Count the spaces, not the marks: 4."],
+          "“Count the intervals: the spaces between the marks.”", "Hop a finger along each space.", [NL(0, 1, 4)]),
+    ],
+    "ido": [
+        S(["Fold a strip into 5 equal parts. Lay it from 3 to 4.", "Count the parts: 5. Each is 1 fifth."], ["Draw a line from 3 to 4.", "Count the spaces: 5."],
+          "“3 to 4 is 1 whole, the same as 0 to 1.”", "Put a 0 to 1 strip next to the 3 to 4 part.", [NL(3, 4, 5)]),
+        RD(2, 4, 4, 3, 1), RD(5, 6, 8, 5, 3, "Mark the midpoint first: 4 hops after 5. Is 3 hops before it?"),
+    ],
+    "wedo": [
+        S(["Make a floor line 1 to 3 with 3 steps in each whole.", "Walk and say each step: 1 and 1 third, 1 and 2 thirds, 2 ..."], ["Draw the line 1 to 3.", "Write the number under each mark as you count."],
+          "“After 3 thirds we reach the next whole number.”", "Partners: one touches, one says.", [NL(1, 3, 3)]),
+        RD(6, 8, 6, 6, 4, "Do the first arrow, then the second: 1 hop after 7."),
+        RD(5, 7, 4, 5, 3, "Do 6 and 1 quarter next: start at 6, hop 1."),
+        S(["Fold a strip from 4 to 5 with 3 marks inside.", "Count the parts, not the marks: 4."], ["Draw the line 4 to 5.", "Number the spaces 1, 2, 3, 4."],
+          "“3 marks make 4 intervals: quarters.”", "Ask: how many spaces?", [NL(4, 5, 4)]),
+    ],
+    "youdo": [
+        RD(5, 6, 5, 5, 1, "Then 3 hops after 5: 5 and 3 fifths."),
+        S(["Make a floor line 3 to 5 with 4 steps in each whole.", "Walk and say each step.", "Change the whole number when you pass 4."], ["Draw the line 3 to 5.", "Write each quarter under its mark."],
+          "“Change the whole number after you pass it.”", "Chorus the count together first.", [NL(3, 5, 4)]),
+        RD(7, 9, 3, 7, 2, "Then the second arrow: 1 hop after 8."),
+        RD(2, 3, 8, 2, 3, "Then the second arrow: 6 hops after 2."),
+        RD(3, 5, 3, 3, 1, "Then 4 and 2 thirds: start at 4, hop 2."),
+        RD(6, 8, 4, 7, 2, "Cover the line before 7."),
+        S(["Fold a strip in half: that is the midpoint.", "For each number, fold a strip into its parts.", "More than half the parts: right of the midpoint."], ["Draw a line 4 to 5 and mark the middle.", "Place each number: 4 1/4, 4 9/10, 4 2/8, 4 3/5."],
+          "“The midpoint is half of the whole. More than half: right.”", "Compare each fraction with a half strip.", [NL(4, 5, 8, marks=["4 1/2"]), NL(4, 5, 10, marks=["4 9/10", "4 3/5"])]),
+        S(["Fold a strip from 4 to 5 into 8 parts.", "Count 7 parts: just before 5."], ["Draw the line 4 to 5.", "Split it in half, then in half again, then again: eighths.", "Mark 7 of 8 parts."],
+          "“4 and 7 eighths is 1 eighth before 5.”", "Ask: how far from 5?", [NL(4, 5, 8, marks=["4 7/8"])]),
+    ],
+    "exit": [RD(2, 3, 6, 2, 4, "Exit ticket: support only after the student tries alone."),
+             S(["Fold a strip from 3 to 4 in half: the midpoint.", "Fold another strip into thirds.", "1 third is shorter than 1 half: left."], ["Draw a line 3 to 4.", "Mark the midpoint and 3 and 1 third."],
+               "“1 third is less than half.”", "Exit ticket: support only after the student tries alone.", [NL(3, 4, 6, marks=["3 1/3", "3 1/2"])])],
+}
+for _sec, _ss in _SUP.items():
+    assert len(_ss) == len(L[_sec]), _sec
+    for _p, _s in zip(L[_sec], _ss):
+        _p["guide"] = str(_p.get("guide", "")) + _gd0(support=_s)
+
+# ---------- Warm-up teacher wording, tools and support for each of the 4 boxes (QA 27 Nov) ----------
+L["warm4_guides"] = [
+    _gd0(intro="In this box we multiply 7 × 6.", steps=["7 × 6 is 7 groups of 6.", "5 × 6 = 30.", "2 more 6s: 30 + 12 = 42."],
+         point="7 groups of 6 is 5 groups of 6 and 2 more groups.", ell="Frame: “7 × 6 = ___.”", tier2="Give a multiplication chart.",
+         watch="Writing 13 (7 + 6). Response: “× means groups of.”", tools=[{"k": "multchart", "col": 6, "hit": [7, 6]}],
+         support=S(["Make 7 cups of 6 counters.", "Count in 6s to 42."], ["Draw 7 rows of 6 dots.", "Draw a line after 5 rows: 30 and 12."],
+                   "“5 sixes and 2 more sixes.”", "Use 6 × 6 = 36, then 1 more 6.", [{"k": "array", "rows": 7, "cols": 6, "split": 5}])),
+    _gd0(intro="In this box we count the money.", steps=["QR 1 + QR 1 = QR 2.", "50 dh + 25 dh = 75 dh.", "Write QR 2 and 75 dh."],
+         point="Count the notes in riyals, then the coins in dirhams.", ell="Frame: “QR ___ and ___ dh.”", tier2="Give 2 play QR 1 notes and 50 dh and 25 dh coins.",
+         watch="Writing QR 4 (counting the pieces). Response: “Count the value on each one.”", tools=[{"k": "coins", "coins": [50, 25], "bills": [1, 1], "grade": "Grade 3", "total": False}],
+         support=S(["Put the 2 notes in one pile and the 2 coins in another.", "Count the notes: QR 2.", "Count the coins: 50, 75 dh."], ["Draw the notes and coins.", "Ring the notes, then the coins."],
+                   "“Riyals first, then dirhams.”", "Ask: is 75 dh more or less than QR 1?", [{"k": "coins", "coins": [50, 25], "bills": [1, 1], "grade": "Grade 3", "total": False}])),
+    _gd0(intro="In this box we name each interval.", steps=["Count the spaces from 0 to 1: 6.", "Each interval is 1 sixth.", "Write 1 over 6."],
+         point="1 whole is cut into 6 equal intervals, so each is 1 sixth.", ell="Frame: “Each interval is 1 ___.”", tier2="Fold a strip into 6.",
+         watch="Writing 1 fifth (counting marks). Response: “Count the spaces.”", tools=[NL(0, 1, 6)],
+         support=S(["Fold a paper strip into 6 equal parts.", "Count the parts: 6."], ["Draw the line 0 to 1.", "Number the spaces 1 to 6."],
+                   "“Count the intervals, not the marks.”", "Hop a finger along each space.", [NL(0, 1, 6)])),
+    _gd0(intro="In this box we multiply 8 × 30.", steps=["8 × 3 = 24.", "8 × 3 tens = 24 tens.", "24 tens = 240."],
+         point="30 is 3 tens, so 8 × 30 is 8 × 3 tens = 24 tens = 240.", ell="Frame: “8 × 3 tens = ___ tens.”", tier2="Give ten rods.",
+         watch="Writing 24. Response: “24 what? 24 tens.”", tools=[{"k": "equalgroups", "groups": 8, "each": 30, "total": 240}],
+         support=S(["Make 8 groups of 3 ten rods.", "Count the rods: 24.", "24 tens is 240."], ["Draw 8 rows of 3 rods.", "Count in 30s: 30, 60 ... 240."],
+                   "“3 tens × 8 = 24 tens.”", "Say 8 × 3 = 24 first.", [{"k": "equalgroups", "groups": 8, "each": 30, "total": 240}])),
+]
+for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g

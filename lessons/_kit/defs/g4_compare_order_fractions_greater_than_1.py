@@ -21,7 +21,16 @@ def wbars(a, b, nb=2, unit=190, h=44, fs=32, write=False):
 
 
 def order(items, asc=True):
-    return col(cards2(items, fs=40, write=False, ch=104), order_row(len(items), sym="<" if asc else ">", asc=asc, fs=44), gap=10)
+    """cards, then write-in boxes; a box for the whole in front of each stacked fraction when a card is a mixed number."""
+    if not any(isinstance(i, tuple) and i and i[0] == "m" for i in items):
+        return col(cards2(items, fs=40, write=False, ch=104), order_row(len(items), sym="<" if asc else ">", asc=asc, fs=44), gap=10)
+    from defs._g4_fractions_b import caption
+    sym, row_ = ("<" if asc else ">"), []
+    for i in range(len(items)):
+        row_.append(("m", None, None, None))
+        if i < len(items) - 1: row_.append(sym)
+    t = "smallest  →  greatest" if asc else "greatest  →  smallest"
+    return col(cards2(items, fs=28, write=False, ch=70), col(caption(t, fs=20), xeq(row_, fs=24, write=True, gap=6), gap=2), gap=4)
 
 
 L = dict(
@@ -35,11 +44,10 @@ L = dict(
     student_intro="In this lesson we will compare and order fractions greater than 1.",
     warm4=[
         dict(q='<p class="big">7 × 7 =</p>', a="49", slide="7 × 7 = ___", strand="Multiply", when="fluency", calc=True),
-        dict(q=f'Write &lt;, &gt; or =.<div class="vis">{xeq([(2, 3), O, (2, 5)], fs=40, write=True)}</div>', a="&gt; (2/3 &gt; 2/5)", slide="Write <, > or =: 2/3 ○ 2/5",
-             strand="Fractions", when="last week"),
-        dict(q='Find the total. QR 3.40 + QR 2.35<p class="big">QR <span class="box"></span></p>', a="QR 5.75", slide="QR 3.40 + QR 2.35 = ___",
-             strand="Money", when="last month"),
-        dict(q='<p class="big">5,876 + 2,349 =</p>', a="8,225", slide="5,876 + 2,349 = ___", strand="Add", when="last term", calc=True),
+        dict(q='<p class="big">1 m = <span class="box"></span> cm</p>', a="100", slide="1 m = ___ cm", strand="Length", when="last term"),
+        dict(q='Find how many minutes from 2:15 to 2:50.<p class="big"><span class="box"></span> minutes</p>', a="35", slide="How many minutes from 2:15 to 2:50?",
+             strand="Time", when="earlier grade"),
+        dict(q='<p class="big">576 + 249 =</p>', a="825", slide="576 + 249 = ___", strand="Add", when="earlier grade", calc=True),
     ],
     prereq=[
         dict(q=f'Complete. {xeq([(7, 5), "=", (None, 10)], fs=26)}', a="14/10", slide="7/5 = ___/10"),
@@ -118,7 +126,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> only compare numerators once the denominators match. A bar shows the true size: 12/8 &lt; 12/5 although 12 = 12.</div>
 <h4>Key model</h4><p>Rows of whole bars of the same length, each cut by its own denominator.</p>
 <h4>Avoid</h4><p>Adding or subtracting the fractions (next step).</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>4 boxes, easy to hard. 4 minutes. Rotate: multiply facts, fractions, money, add.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>4 boxes, easy to hard. 4 minutes. Rotate: multiply facts, length, time, add.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Equivalent fractions by scaling: 7/5 = 14/10.</li><li>Wholes in an improper fraction: 9/4 = 2 1/4.</li><li>Same denominator: 9/7 &lt; 11/7.</li></ul>
 <div class="dnm"><b>Gate:</b> if equivalent fractions by scaling are not secure, the lesson stalls. Re-run the get-ready (3/8 = 9/24) and rehearse “× 2 on top and bottom keeps the same value.”</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>improper fraction</b> = more than 1 whole, top greater than bottom</li><li><b>mixed number</b> = wholes and a fraction</li><li><b>compare the wholes</b> = more wholes is greater</li></ul>
@@ -136,7 +144,7 @@ L["guide"] = {
     "Sheet": """<h4>Student sheet</h4><p>Page 1: the 4 warm-up boxes and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stem</h4><p>“___ is greater than ___ because ___.”</p><h4>Support</h4><p>Fraction strips, a fraction wall and a times table square.</p>""",
 }
-L["warm_guide"] = warm_guide(['multiply facts', 'fractions', 'money', 'add'], "Give a multiplication chart for box 1 and play money for box 3.")
+L["warm_guide"] = warm_guide(['multiply facts', 'length', 'time', 'add'], "Give a multiplication chart for box 1, a meter stick for box 2 and a clock for box 3.")
 for p, g in zip(L["prereq"], [
     _gd(intro="We make an equivalent fraction.", point="Scale to an equivalent fraction: 7/5 = 14/10.", say="“Multiply top and bottom by the same number.”", ell="Say “times 2, times 2” pointing top and bottom.",
         tier2="Give the × 2 arrows.", watch="Writing 12/10 (adding 5). “We multiply, we never add.”",
@@ -207,3 +215,94 @@ for p, g in zip(L["exit"], [
     _gd(intro="Compare 2 3/7 and 2 9/14.", point="Equal wholes: 3/7 = 6/14 &lt; 9/14, so 2 3/7 &lt; 2 9/14.", ell="Frame: “The wholes are equal, so I compare ___.”", tier2="Cover the 2s.",
         watch="Writing &gt; without converting. “Change 3/7 to fourteenths.”", reveals="Compares fractional parts when the wholes are equal. Students who miss this need the wholes-first pre-teach tomorrow."),
 ]): p["guide"] = g
+
+
+# ---------------------------------------------------------------- 26 Nov: tools, support cards, warm-up guides (QA qw5)
+def _S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+FL = lambda dens, marks, to=3: {"k": "fractionlines", "dens": dens, "marks": marks, "to": to}
+MX = lambda num, den: {"k": "mixedfrac", "num": num, "den": den}
+FB = lambda d, n: {"k": "fractionbar", "den": d, "shaded": n, "bars": -(-n // d)}
+
+
+def _c(a, b, why, to=3):
+    """support + tools for comparing a and b, each "n/d" or "w n/d" text, with fraction-line marks."""
+    dens = sorted({int(x.split("/")[1]) for x in (a, b)})
+    return (_S(["Take whole fraction strips, all the same length.", f"Lay out {a} on one row and {b} on the row below (use as many wholes as you need).",
+                "Line up the left ends. The longer row is the greater fraction."],
+               ["Draw rows of whole bars, the same length, one row under the other.", f"Shade {a} and {b}.", "Compare the shaded lengths."],
+               f"“{why}”", [FL([d for d in dens if d <= 12], [m for m in (a, b) if int(m.split("/")[1]) <= 12], to)]),
+            [FL([d for d in dens if d <= 12], [m for m in (a, b) if int(m.split("/")[1]) <= 12], to)])
+
+
+def _o(cards, den, desc=False):
+    return (_S(["Write each card. Change each to " + {6: "sixths", 8: "eighths"}[den] + " with fraction strips.", "Line the strips up by length.",
+                "Read the cards " + ("longest first." if desc else "shortest first.")],
+               ["Draw a 0 to 3 number line in " + {6: "sixths", 8: "eighths"}[den] + ".", "Mark each card on it.", "Read " + ("right to left." if desc else "left to right.")],
+               "“The same size parts let us compare.”", [FL([den], cards, 3)]),
+            [FL([den], cards, 3)])
+
+
+T = {
+    "prereq": [
+        (_S(["Take a fifths strip and a tenths strip (2 wholes each).", "Lay out 7 fifths.", "Count the tenths under it: 14."], ["Draw 2 bars in fifths, shade 7.", "Split each fifth in 2: count 14 tenths."],
+            "“Each fifth is 2 tenths, so 7 fifths is 14 tenths.”", [FL([5, 10], ["7/5"], 2)]), [FL([5, 10], ["7/5"], 2), {"k": "multchart", "col": 2}]),
+        (_S(["Take 9 quarter pieces.", "Fill whole circles: 4 quarters each.", "2 full wholes and 1 quarter left."], ["Draw 3 bars in quarters. Shade 9 parts."], "“4 quarters make 1 whole.”", [MX(9, 4)]), [MX(9, 4)]),
+        _c("9/7", "11/7", "Same size parts: 9 sevenths is less than 11 sevenths.", 2),
+    ],
+    "ido": [
+        _c("11/7", "9/7", "Same size parts: 11 sevenths is more than 9 sevenths.", 2),
+        _c("7/5", "13/10", "Each fifth is 2 tenths, so 7/5 = 14/10, more than 13/10.", 2),
+        (_S(["Make 2 1/5, 1 7/8 and 4 3/4 with whole circles and parts.", "Count the whole circles: 2, 1, 4.", "Order by the wholes."], ["Draw a 0 to 5 number line. Mark each about where it goes."],
+            "“More wholes is greater. Here the wholes decide.”", [{"k": "numberline", "from": 0, "to": 5, "den": 8, "marks": [1.875, 2.2, 4.75]}]), [MX(11, 5), MX(15, 8), MX(19, 4)]),
+    ],
+    "wedo": [
+        _c("7/4", "9/4", "Same size parts: 7 quarters is less than 9 quarters."),
+        _c("5/3", "15/9", "Each third is 3 ninths, so 5/3 = 15/9: the rows are the same length.", 2),
+        _c("2 3/4", "2 7/12", "The wholes are the same, so compare 3/4 = 9/12 with 7/12."),
+        (_S(["Lay out 12 eighths and 12 fifths with strips.", "Line up the left ends.", "The fifths row is much longer."], ["Draw both rows of whole bars. Shade 12 parts of each."],
+            "“12 parts each, but fifths are bigger than eighths, so 12/5 is greater.”", [FL([5, 8], ["12/5", "12/8"])]), [FL([5, 8], ["12/5", "12/8"])]),
+    ],
+    "youdo": [
+        _c("5/3", "9/6", "Each third is 2 sixths, so 5/3 = 10/6, more than 9/6.", 2),
+        _c("7/4", "11/4", "Same size parts: compare the numerators. Then 13/9 and 10/9 the same way."),
+        (_S(["Show 2 5/8 and 3 1/8 with whole circles and eighths.", "Count the wholes: 2 and 3."], ["Draw bottles: 2 full and part, 3 full and part."], "“3 wholes is more than 2 wholes: Omar.”",
+            [MX(21, 8), MX(25, 8)]), [MX(21, 8), MX(25, 8)]),
+        _c("7/4", "22/12", "Each quarter is 3 twelfths, so 7/4 = 21/12, less than 22/12. Then 9/5 = 18/10."),
+        _o(["7/3", "5/6", "15/6", "1 1/3"], 6, desc=True),
+        _o(["9/4", "1 3/8", "3/2", "2 1/2"], 8),
+        _c("7/4", "7/8", "7 parts each, but quarters are bigger than eighths: 7/4 = 14/8.", 2),
+        _c("9/8", "5/3", "9/8 is 1 1/8 and 5/3 is 1 2/3: a bigger numerator can be a smaller fraction.", 2),
+    ],
+    "exit": [
+        _c("5/2", "9/4", "Each half is 2 quarters, so 5/2 = 10/4, more than 9/4."),
+        _c("2 3/7", "2 9/14", "The wholes are the same, so compare 3/7 = 6/14 with 9/14."),
+    ],
+}
+for sec, lst in T.items():
+    assert len(lst) == len(L[sec]), (sec, len(lst), len(L[sec]))
+    for p, (sup, tools) in zip(L[sec], lst):
+        p["guide"] = _gd(tools=tools) + (p.get("guide") or "") + _gd(support=sup)
+
+L["warm4_guides"] = [
+    _gd(intro="We find 7 × 7.", steps=["7 × 5 = 35.", "7 × 2 = 14.", "35 + 14 = 49."], point="7 sevens is 5 sevens and 2 more sevens.", ell="Frame: “7 groups of 7 is ___.”",
+        tier2="Multiplication chart: read down the 7 column.", watch="Writing 47. Response: “Split 7 into 5 and 2.”", tools=[{"k": "multchart", "col": 7, "hit": [7, 7]}],
+        support=_S(["Make 7 rows of 7 counters.", "Count 5 rows: 35. Then 2 rows: 14."], ["Draw a 7 by 7 array split after 5 rows."], "“35 + 14 = 49.”", [{"k": "array", "rows": 7, "cols": 7, "split": 5, "showTotal": True}])),
+    _gd(intro="We remember how many centimeters are in 1 meter.", steps=["1 m = 100 cm.", "Write 100."], point="A meter stick has 100 centimeter marks.", ell="Frame: “1 m is ___ cm.”",
+        tier2="Meter stick.", watch="Writing 10 or 1,000. Response: “Count the 10s on the meter stick: 10, 20 … 100.”", tools=[{"k": "convert", "pair": "m-cm", "rows": [1, 2]}],
+        support=_S(["Lay 10 rulers of 10 cm along a meter stick.", "Count in 10s: 100."], ["Draw a bar of 1 m cut into 10 parts of 10 cm."], "“10 tens make 100.”", [{"k": "ruler", "unit": "cm", "length": 30}])),
+    _gd(intro="We find the time from 2:15 to 2:50.", steps=["From 2:15 to 2:45 is 30 minutes.", "From 2:45 to 2:50 is 5 minutes.", "30 + 5 = 35."], point="Elapsed time is the jumps from the start to the end on a time line.",
+        ell="Frame: “It is ___ minutes.”", tier2="Clock.", watch="Writing 50 − 15 = 45 by mistake. Response: “Count on from 2:15 on the clock.”", tools=[{"k": "clock", "time": "2:15", "to": "2:50"}],
+        support=_S(["Set a clock to 2:15.", "Move the minute hand to 2:50, counting in 5s."], ["Draw a time line 2:15 to 2:50. Jump 30, then 5."], "“30 and 5 make 35 minutes.”",
+                   [{"k": "clock", "time": "2:15", "to": "2:50"}, {"k": "timeline"}])),
+    _gd(intro="We add 576 and 249.", steps=["Ones: 6 + 9 = 15. Write 5, exchange 1 ten.", "Tens: 7 + 4 + 1 = 12. Write 2, exchange 1 hundred.", "Hundreds: 5 + 2 + 1 = 8."],
+        point="10 ones make 1 ten and 10 tens make 1 hundred, so we exchange.", ell="Frame: “I exchange 10 ___ for 1 ___.”", tier2="Base-10 blocks.",
+        watch="Writing 7,115 (no exchange). Response: “15 ones is 1 ten and 5 ones.”", tools=[{"k": "column", "op": "+", "a": 576, "b": 249}],
+        support=_S(["Build 576 and 249 with base-10 blocks.", "Join the ones, exchange 10 ones for 1 ten.", "Join the tens, exchange 10 tens for 1 hundred."], ["Draw the blocks; ring each 10 to exchange."],
+                   "“576 + 249 = 825.”", [{"k": "column", "op": "+", "a": 576, "b": 249}])),
+]
+for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g

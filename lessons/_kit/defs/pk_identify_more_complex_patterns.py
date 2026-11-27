@@ -15,7 +15,7 @@ RED, BLUE = "#d62828", "#2f8fd8"
 
 L = dict(
     id="PK_Identify_more_complex_patterns", warm_h=30, check_h=46,
-    tools=["cube", "counters"],
+    tools=["patternmaker", "cube", "counters"],
     grade="PK4",
     title="Identify more complex patterns",
     ican="I can find the part of a pattern that repeats.",
@@ -117,14 +117,14 @@ L["warm_guide"] = _gd(intro="In this warm-up we practice 2 skills from before.",
 for p, g in zip(L["prereq"], [
     _gd(intro="In this problem we say what comes next.",
         steps=["Say the colors: red, blue, red, blue ...", "Blue was last.", "Next is red.", "Circle red."],
-        tools=[{"k": "cube"}, {"k": "counters", "n": 6, "color": "red"}],
+        tools=[{"k": "patternmaker", "pattern": "AB", "items": "colors", "repeats": 3, "blanks": 1}],
         point="The part red, blue repeats, so after blue comes red.", say="“Red, blue, red, blue ... what comes next? How do you know?”", ell="Frame: “Red comes next.”",
         tier2="Build it with real cubes and add the next one.",
         watch="Saying blue. Response: “Say it with me. The part is red, blue. What comes after blue?”",
         stuck="Gate: if a child cannot continue AB, rebuild AB patterns with cubes first."),
     _gd(intro="In this problem we find the part that repeats.",
         steps=["Say it: apple, banana, apple, banana ...", "What happens again? Apple, banana.", "Circle apple and banana."],
-        tools=[{"k": "counters", "n": 6, "color": "red"}],
+        tools=[{"k": "patternmaker", "pattern": "AB", "items": "objects", "repeats": 3, "blanks": 1}],
         point="A pattern has a part that repeats: apple, banana happens again and again.", say="“Which part happens again? How do you know?”", ell="Loop it with your hand: “repeat”.",
         tier2="Point to each fruit as you say it.",
         watch="Circling one apple. Response: “Say the part that happens again: apple, banana.”"),
@@ -136,14 +136,14 @@ L["learn_guide"] = _gd(intro="In this part we learn 3 words: pattern, repeat, th
 for p, g in zip(L["ido"], [
     _gd(intro="In this problem we copy clap, clap, stamp.",
         steps=["Point and say each card.", "Children copy: clap, clap, stamp.", "Ask: “What part happens again?”", "Loop clap, clap, stamp."],
-        tools=[{"k": "cube"}],
+        tools=[{"k": "patternmaker", "pattern": "AAB", "items": "colors", "repeats": 3, "blanks": 0}],
         point="A part that repeats can be 3 long: clap, clap, stamp, then it starts again.", say="“What do you notice? What happens again and again?”",
         student="“The part that repeats is clap, clap, stamp.”",
         ell="Choral: say it while doing it.", tier2="Hold the child's hands for the claps.",
         watch="Saying clap, stamp. Response: “Count the claps before each stamp: 2. Say it with me: clap, clap, stamp.”"),
     _gd(intro="In this problem we copy clap, stamp, stamp.",
         steps=["Say and do each card.", "Is it the same as before? No.", "1 clap and 2 stamps.", "Loop clap, stamp, stamp."],
-        tools=[{"k": "cube"}],
+        tools=[{"k": "patternmaker", "pattern": "ABB", "items": "colors", "repeats": 3, "blanks": 0}],
         point="Clap, stamp, stamp is a different pattern, because the part that repeats is different.", say="“What is the same? What is different?”",
         student="“The part that repeats is clap, stamp, stamp.”",
         ell="Frame: “It is different because ___.”", tier2="Use 2 colors of cubes: 1 red, 2 blue.",
@@ -152,28 +152,28 @@ for p, g in zip(L["ido"], [
 for p, g in zip(L["wedo"], [
     _gd(intro="In this problem we do head, jump, stamp.",
         steps=["Do each action together.", "Are any the same? No.", "Loop head, jump, stamp.", "Say it again and again."],
-        tools=[{"k": "cube"}],
+        tools=[{"k": "patternmaker", "pattern": "ABC", "items": "colors", "repeats": 3, "blanks": 0}],
         point="A part that repeats can have all different things: head, jump, stamp, then head again.", say="“Which part repeats? How do you know where it starts again?”",
         student="“The part that repeats is head, jump, stamp.”",
         ell="Name each action as you do it.", tier2="Use 3 colors of cubes for the 3 actions.",
         watch="Starting again after head, jump. Response: “Stamp is in the part too. Keep going: head, jump, stamp.”"),
     _gd(intro="In this problem we do clap, clap, jump, jump.",
         steps=["Do it together.", "Is the part clap, jump? No.", "Count: clap, clap, jump, jump: 4.", "Loop the 4."],
-        tools=[{"k": "cube"}],
+        tools=[{"k": "patternmaker", "pattern": "AABB", "items": "colors", "repeats": 2, "blanks": 0}],
         point="A part that repeats can be 4 long: clap, clap, jump, jump.", say="“Is the part that repeats clap, jump? How do you know?”",
         student="“The part that repeats is clap, clap, jump, jump.”",
         ell="Frame: “The part that repeats is ___.”", tier2="Build it with cubes: 2 red, 2 blue.",
         watch="Saying clap, jump. Response: “Say it slowly. How many claps? How many jumps?”"),
     _gd(intro="In this problem we hear stomp, dinosaur, dinosaur, stomp.",
         steps=["Sing it together.", "Stamp for stomp, clap for dinosaur.", "It starts and ends with a stamp.", "Then it starts again."],
-        tools=[{"k": "cube"}],
+        tools=[{"k": "patternmaker", "pattern": "ABBA", "items": "colors", "repeats": 2, "blanks": 0}],
         point="Some parts start and end the same: stamp, clap, clap, stamp. Then the whole part starts again.", say="“What pattern can you hear? Where does it start again?”",
         student="“I can hear a pattern: stamp, clap, clap, stamp.”",
         ell="Sing it 3 times; join in.", tier2="Use a drum: bang, tap, tap, bang.",
         watch="Thinking it ends after one stamp. Response: “Listen: the part is stamp, clap, clap, stamp. Then it starts again.”"),
     _gd(intro="In this problem we find the part that repeats in a fish pattern.",
         steps=["Say each picture.", "When does the fish come again?", "Loop fish, star, flower, duck.", "Say: “4 things repeat.”"],
-        tools=[{"k": "cube"}],
+        tools=[{"k": "patternmaker", "pattern": "ABCD", "items": "objects", "repeats": 2, "blanks": 0}],
         point="A part that repeats can have 4 different things: it ends just before the fish comes again.", say="“When does the fish come again? So where does the part end?”",
         student="“The part that repeats is fish, star, flower, duck.”",
         ell="Point and name each picture.", tier2="Use 4 colors of cubes.",
@@ -182,25 +182,25 @@ for p, g in zip(L["wedo"], [
 for p, g in zip(L["youdo"], [
     _gd(intro="In this problem we find the part that repeats.",
         steps=["Say it: duck, duck, fish ...", "When does it start again?", "Circle duck, duck, fish."],
-        tools=[{"k": "cube"}],
+        tools=[{"k": "patternmaker", "pattern": "AAB", "items": "colors", "repeats": 3, "blanks": 0}],
         point="The part that repeats is duck, duck, fish: it ends before the next duck, duck.", ell="Frame: “The part that repeats is ___.”", tier2="Use cubes: 2 yellow, 1 orange.",
         tell="“Say it out loud first.”",
         watch="Circling duck, fish. Response: “Say it again: duck, duck, fish. How many ducks?”"),
     _gd(intro="In this problem we say what comes next.",
         steps=["Say it: ball, car, car, ball, car, car, ball ...", "What comes after ball?", "Circle car."],
-        tools=[{"k": "cube"}],
+        tools=[{"k": "patternmaker", "pattern": "ABB", "items": "colors", "repeats": 2, "blanks": 2}],
         point="The part is ball, car, car. After the ball come 2 cars.", ell="Frame: “The car comes next.”", tier2="Forced choice: “Ball or car?”",
         tell="“Say the pattern, then say the next one.”",
         watch="Circling ball. Response: “After ball comes ... car, car. That is the part.”"),
     _gd(intro="In this problem we say what comes next.",
         steps=["Say it: apple, banana, pear ...", "Apple, banana was last.", "Next is pear.", "Circle pear."],
-        tools=[{"k": "cube"}],
+        tools=[{"k": "patternmaker", "pattern": "ABC", "items": "objects", "repeats": 2, "blanks": 3}],
         point="★★ The part apple, banana, pear repeats. After banana comes pear.", ell="Frame: “The pear comes next.”", tier2="Use 3 colors of cubes.",
         tell="“Say it all from the start.”",
         watch="Circling apple. Response: “Say it again: apple, banana, ...? Pear, every time.”"),
     _gd(intro="In this problem we find the mistake.",
         steps=["Say it: star, star, flower ...", "Check each part: star, star, flower.", "Find the one that is wrong.", "Circle it."],
-        tools=[{"k": "cube"}],
+        tools=[{"k": "patternmaker", "pattern": "AAB", "items": "colors", "repeats": 3, "blanks": 0, "mistake": 8}],
         point="★★★ The part star, star, flower repeats, so one flower in the wrong place breaks it.", ell="Frame: “This is wrong. It should be ___.”",
         tier2="Build the right pattern with cubes under it.",
         tell="“Say it part by part.”",
@@ -209,7 +209,7 @@ for p, g in zip(L["youdo"], [
 for p, g in zip(L["exit"], [
     _gd(intro="In this problem we copy clap, clap, stamp and keep it going.",
         steps=["Copy: clap, clap, stamp.", "Keep it going: clap, clap, stamp.", "Show the part that repeats."],
-        tools=[{"k": "cube"}],
+        tools=[{"k": "patternmaker", "pattern": "AAB", "items": "colors", "repeats": 2, "blanks": 3}],
         point="Copy and continue a 3-long pattern; say the part that repeats.",
         reveals="Continues clap, clap, stamp and shows the whole part that repeats. Note who only does clap, stamp.",
         ell="Frame: “The part that repeats is ___.”", tier2="Allow cards to point at.",
@@ -220,3 +220,88 @@ for p, g in zip(L["exit"], [
 from defs import _pk_w4 as w
 _E = L["warm4"]
 w.w4(L, [_E[0], _E[1], w.count("apple", 9, [8, 9, 10], when="last month"), w.position("ball", "under", "table", "on", when="last term")])
+
+
+# ---- qw7 (26 Nov additions): Visual / concrete support card on every problem; warm4_guides
+from lessons import _gd as _gd26
+
+
+def _S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _add26(L, cards):
+    for sec, lst in cards.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, sup in zip(L[sec], lst):
+            p["guide"] = str(p.get("guide", "")) + _gd26(support=sup)
+
+
+_PM = lambda pat, rep, bl, items="colors", **k: dict({"k": "patternmaker", "pattern": pat, "items": items, "repeats": rep, "blanks": bl}, **k)
+_add26(L, {
+    "prereq": [
+        _S(["Make a cube train: red, blue, red, blue, red, blue.", "Say the colors as you touch them.", "Add the next cube."], ["Point to each cube and say its color.", "Circle the cube that comes next."],
+           "“Red, blue, red, blue ... red comes next.”", [_PM("AB", 3, 1)]),
+        _S(["Lay real fruit in a line: apple, banana, apple, banana.", "Pick up the first 2. Say them."], ["Say each picture.", "Draw a ring around apple, banana."],
+           "“Apple, banana happens again and again.”", [_PM("AB", 3, 0, "objects")]),
+    ],
+    "ido": [
+        _S(["Do it: clap, clap, stamp.", "Put down a cube for each action: red, red, blue.", "Make the cube train 3 times."], ["Point to each card and say it.", "Loop the first 3 cards."],
+           "“Clap, clap, stamp. Then it starts again.”", [_PM("AAB", 3, 0)]),
+        _S(["Do it: clap, stamp, stamp.", "Put down cubes: 1 red, 2 blue.", "Copy the cube train 3 times."], ["Point to each card and say it.", "Loop clap, stamp, stamp."],
+           "“1 clap, 2 stamps. That part repeats.”", [_PM("ABB", 3, 0)]),
+    ],
+    "wedo": [
+        _S(["Do it together: head, jump, stamp.", "Put down 3 cubes in 3 colors.", "Copy the train again."], ["Point to each card and say it.", "Loop head, jump, stamp."],
+           "“Head, jump, stamp. All different. Then head again.”", [_PM("ABC", 3, 0)]),
+        _S(["Do it: clap, clap, jump, jump.", "Put down cubes: 2 red, 2 blue.", "Count the cubes in the part: 4."], ["Point to each card and say it.", "Loop the 4 cards that repeat."],
+           "“Clap, clap, jump, jump. 4 in the part that repeats.”", [_PM("AABB", 2, 0)]),
+        _S(["Stamp, clap, clap, stamp with a drum: bang, tap, tap, bang.", "Put down cubes: blue, red, red, blue."], ["Point to each card as you sing.", "Loop stamp, clap, clap, stamp."],
+           "“It starts and ends with a stamp. Then it starts again.”", [_PM("ABBA", 2, 0)]),
+        _S(["Lay 4 toys in a line: fish, star, flower, duck.", "Make the line again under it."], ["Point and say each picture.", "Loop from the fish to just before the next fish."],
+           "“Fish, star, flower, duck. Then the fish comes again.”", [_PM("ABCD", 2, 0, "objects")]),
+    ],
+    "youdo": [
+        _S(["Make a cube train: yellow, yellow, orange.", "Make it 3 times. Say it."], ["Say each picture.", "Circle the first 3: duck, duck, fish."],
+           "“Duck, duck, fish. Then duck, duck again.”", [_PM("AAB", 3, 0)]),
+        _S(["Make a cube train: red, blue, blue, red, blue, blue, red.", "Add the next cube."], ["Say each picture.", "Say what comes after the ball."],
+           "“Ball, car, car. After the ball comes a car.”", [_PM("ABB", 2, 2)]),
+        _S(["Make a cube train in 3 colors: red, yellow, green, red, yellow, green, red, yellow.", "Add the next cube."], ["Say each fruit.", "Say what comes after banana."],
+           "“Apple, banana, pear. After banana comes pear.”", [_PM("ABC", 2, 3, "objects")]),
+        _S(["Build star, star, flower 3 times with cubes.", "Lay it under the picture.", "Find the one that does not match."], ["Ring each star, star, flower.", "Circle the one that breaks the pattern."],
+           "“This should be a star. It is a flower.”", [_PM("AAB", 3, 0, mistake=8)]),
+    ],
+    "exit": [
+        _S(["Do it: clap, clap, stamp.", "Put down cubes: red, red, blue."], ["Point to each card.", "Show the 3 that repeat."],
+           "“Clap, clap, stamp. That part repeats.”", [_PM("AAB", 2, 3)]),
+    ],
+})
+
+L["warm4_guides"] = [
+    _gd26(intro="In this box we count the dots.", steps=["Touch each dot.", "Count: 1 to 6.", "Circle 6."],
+          point="Touch each dot once. The last number we say is how many.", ell="Frame: “There are 6 dots.”", tier2="Put a counter on each dot.",
+          watch="Counting a dot twice. Response: “One touch, one number.”",
+          tools=[{"k": "dotcards", "n": 6, "layout": "dice"}, {"k": "numcards", "from": 5, "to": 7}],
+          support=_S(["Put a counter on each dot.", "Move them and count: 1 to 6."], ["Point to each dot and count.", "Circle the number you said last."],
+                     "“There are 6 dots.”", [{"k": "dotcards", "n": 6, "layout": "dice"}, {"k": "counters", "n": 6, "color": "red"}])),
+    _gd26(intro="In this box we find the shape that stacks.", steps=["Look at the ball and the cube.", "Which one has flat faces?", "Circle the cube."],
+          point="A shape with flat faces stacks. A round shape rolls off.", ell="Frame: “The cube stacks.”", tier2="Try to stack a real ball and a real cube.",
+          watch="Circling the ball. Response: “Can we put one ball on top of another? It rolls.”",
+          tools=[{"k": "shapes3d", "shapes": ["sphere", "cube"]}],
+          support=_S(["Try to stack 2 real balls.", "Try to stack 2 cubes."], ["Point to the flat faces of the cube.", "Circle the cube."],
+                     "“The cube has flat faces. It stacks.”", [{"k": "shapes3d", "shapes": ["sphere", "cube"]}])),
+    _gd26(intro="In this box we count the apples.", steps=["Touch each apple.", "Count: 1 to 9.", "Circle 9."],
+          point="The last number we say is how many apples.", ell="Frame: “There are 9 apples.”", tier2="Put a counter on each apple.",
+          watch="Circling 10. Response: “Touch each apple once. What did you say last?”",
+          tools=[{"k": "objects", "items": [{"kind": "apple", "n": 9, "color": "red"}]}, {"k": "numcards", "from": 8, "to": 10}],
+          support=_S(["Put a counter on each apple.", "Put the counters in a ten frame. Count: 9."], ["Point to each apple and count.", "Circle the number you said last."],
+                     "“9 apples. 1 space is empty in the ten frame.”", [{"k": "tenframe", "count": 9}])),
+    _gd26(intro="In this box we find the ball under the table.", steps=["Look at the 2 pictures.", "Find the ball below the table top.", "Circle that picture."],
+          point="Under means below something. The ball is below the table.", ell="Gesture: hand under the other hand for “under”.", tier2="Put a real ball on and under a table.",
+          watch="Circling the ball on the table. Response: “Is it on top or below? Under is below.”",
+          tools=[{"k": "position", "obj": "ball", "hide": True}],
+          support=_S(["Put a real ball on a table, then under it.", "Say where it is each time."], ["Point to the ball in each picture.", "Say “on” or “under”."],
+                     "“The ball is under the table.”", [{"k": "position", "obj": "ball", "hide": True}])),
+]

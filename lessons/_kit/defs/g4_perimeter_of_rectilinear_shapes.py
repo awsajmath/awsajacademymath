@@ -7,7 +7,7 @@ sides together are as long as the long side across from them (find the part: sub
 labeled rectangle (CCSS 4.MD.A.3 test item), 2-step problems with their own working grid (multistep=True).
 Year build yb58."""
 from defs._yb58 import (N, attach, finish_warm, guide, gd, big, fr, frs, TF, wq, Wm, calc, mc, rect, poly, gridshape,
-                        bar_parts, red)
+                        bar_parts, red, choices)
 from defs._yb48 import angles_row
 
 G = lambda c, r: {"k": "grid", "cols": c, "rows": r}
@@ -47,7 +47,7 @@ WARM4 = [
     Wm(wq("Point A is at (2, 3). Translate it 3 squares right. Write the new point.") + big("( {B} , {B} )"), "(5, 3)",
        "A is at (2, 3). Translate it 3 squares right. What is the new point?", "Translation with coordinates", "last week"),
     Wm(wq("Circle the obtuse angle.", angles_row([40, 90, 130], R=80)), "C", "Which angle is obtuse: A, B or C?", "Classify angles", "last month"),
-    calc("3/5 + 4/5 =", "7/5 = 1 2/5", "Add fractions", "last term"),
+    Wm(wq("Circle the greater fraction.") + choices(["3/8", "5/8"]), "5/8", "Which is greater: 3/8 or 5/8?", "Compare fractions", "earlier grade"),
 ]
 
 L = dict(
@@ -122,7 +122,7 @@ L["guide"] = guide(
     dnm="mark each side as you count it, and find every unknown side before adding. Leaving out an unlabeled side is the biggest error.",
     model="A labeled L shape; the 2 short sides lined up under the long side, a bar model to find the part, then a tick on each side as it is added.",
     avoid="Mixing in area (only the last ★★★ item asks for area, and says so); adding only the labeled numbers.",
-    strands=["multiplication facts (fluency)", "translation with coordinates (last week)", "classify angles (last month)", "add fractions (last term)"],
+    strands=["multiplication facts (fluency)", "translation with coordinates (last week)", "classify angles (last month)", "compare fractions (earlier grade)"],
     checks=["Perimeter of a 6 cm by 4 cm rectangle: 20 cm.", "17 = 9 + ?: 8.", "Adds 6 lengths: 28."],
     gate="if finding a missing part (17 = 9 + ?) is not secure, students cannot find unknown sides. Model it with a bar model first.",
     vocab=[("rectilinear shape", "a shape with straight sides and only right angles"), ("perimeter", "the distance all the way around a shape"),
@@ -152,7 +152,7 @@ L["learn_guide"] = gd(intro="In this part we learn 3 words: rectilinear shape, p
                       tier2="Cut the shape from grid paper. Lay the 2 short sides along the long side to see they match.",
                       watch="Students who add the unknown side's neighbors. Response: “Which sides are across from it?”")
 
-attach(L, {
+NOTES = {
     "prereq": [
         N("In this problem we find a rectangle's perimeter.", "Opposite sides are equal: 6 + 4 + 6 + 4 = 20 cm.", ["Label all 4 sides.", "Add: 20 cm."],
           "Frame: “The perimeter is 20 cm.”", "Write the 2 missing labels first.", "Writing 10. Response: “That is half way around.”", tools=[G(6, 4)]),
@@ -161,7 +161,7 @@ attach(L, {
           "Adding: 26. Response: “Is the part bigger than the whole?”", tools=[BAR(17, 9)]),
         N("In this problem we add 6 numbers.", "Add in pairs: 5 + 2 = 7, 3 + 4 = 7, 8 + 6 = 14; 7 + 7 + 14 = 28.",
           ["Add 2 at a time.", "Tick each number.", "Write 28."], "Frame: “The total is 28.”", "Use a number line for each jump.",
-          "Missing a number. Response: “Tick each number as you add it.”"),
+          "Missing a number. Response: “Tick each number as you add it.”", tools=[{"k": "numberline", "from": 0, "to": 30, "step": 1, "labels": [0, 5, 7, 10, 14, 20, 28, 30], "jumps": [[0, 7, "5 + 2"], [7, 14, "3 + 4"], [14, 28, "8 + 6"]]}]),
     ],
     "ido": [
         N("In this problem we find a perimeter on a grid.", "Each square edge is 1 cm, so the sides are 2, 4, 3, 2, 5, 6: 22 cm.",
@@ -208,7 +208,7 @@ attach(L, {
         N("In this problem we choose the right sum.", "The perimeter needs all 6 sides: 6 + 3 + 4 + 3 + 2 + 6 = 24 cm.",
           ["Count the sides: 6.", "Find the sum with 6 numbers.", "Circle b)."], "Frame: “The sum has 6 numbers, so it is b.”",
           "Cross out sums with too few numbers.", "Circling d). Response: “× gives area squares, not the way around.”",
-          tell="“Count the numbers in each sum.”"),
+          tell="“Count the numbers in each sum.”", tools=[G(6, 6)]),
         N("In this problem we find area and perimeter.", "Area counts squares inside: 9 × 3 = 27 square cm. Perimeter goes around: 9 + 3 + 9 + 3 = 24 cm.",
           ["Area: 9 × 3 = 27.", "Perimeter: 9 + 3 + 9 + 3 = 24.", "Write the units."], "Frame: “Area is inside. Perimeter is around.”",
           "Draw the rectangle on grid paper; shade inside, trace around.", "Swapping the two. Response: “Which one counts squares?”",
@@ -220,8 +220,112 @@ attach(L, {
     ],
     "exit": [
         N("In this problem we find a perimeter.", "4 + 5 + 3 + 3 + 7 + 8 = 30 cm.", ["Count the sides.", "Add each once."],
-          "Read the question aloud.", "Read aloud; no prompting.", "Writing 27 (missed a side). Note it.", reveals="Adds every side once."),
+          "Read the question aloud.", "Read aloud; no prompting.", "Writing 27 (missed a side). Note it.", reveals="Adds every side once.", tools=[G(7, 8)]),
         N("In this problem we find a.", "a and 3 make 10, so a = 7.", ["Find the long side.", "Subtract."],
-          "Read the question aloud.", "Read aloud.", "Writing 13. Note it.", reveals="Uses “the short sides make the long side”."),
+          "Read the question aloud.", "Read aloud.", "Writing 13. Note it.", tools=[BAR(10, 3)], reveals="Uses “the short sides make the long side”."),
     ],
-})
+}
+
+
+# ---- 26 Nov (QA qw7): Visual / concrete support card on every problem; warm-up wording and tools (pre-loaded)
+def S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def GS(pts):
+    """grid paper big enough for the shape (1 square = 1 unit)."""
+    return G(max(x for x, y in pts) + 1, max(y for x, y in pts) + 1)
+
+
+SUP = {
+    "prereq": [
+        S(["Make a 6 by 4 rectangle with cm cubes or on a geoboard.", "Walk a finger round the edge. Count each cm: 20."], ["Draw it on grid paper.", "Write 6, 4, 6, 4 on the sides. Add."],
+          "“Opposite sides are equal. Go all the way around.”", [G(6, 4)]),
+        S(["Make a train of 17 cubes.", "Break off 9. Count what is left: 8."], ["Bar model: 17 on top, 9 and ? below.", "17 − 9 = 8."],
+          "“The whole is 17. One part is 9. The other part is 17 − 9.”", [BAR(17, 9)]),
+        S(["Write each number on a card.", "Pair cards that are easy to add: 5 + 2, 3 + 4, 8 + 6.", "Add the pairs: 7 + 7 + 14 = 28."], ["Number line: jump 7, then 7, then 14."],
+          "“Tick each number as you add it.”", [{"k": "numberline", "from": 0, "to": 30, "step": 1, "labels": [0, 7, 14, 28, 30], "jumps": [[0, 7, "7"], [7, 14, "7"], [14, 28, "14"]]}]),
+    ],
+    "ido": [
+        S(["Make the shape with string round pegs on a geoboard.", "Lay cm cubes along each side and count: 2, 4, 3, 2, 5, 6.", "Add: 22 cm."],
+          ["Copy the shape on grid paper.", "Number the sides 1 to 6. Write each length."], "“Each square edge is 1 cm. Count the edge, not the squares inside.”", [GS(S1)]),
+        S(["Cut the shape from grid paper (10 by 8).", "Lay a strip 5 long under the left side 8: the gap a is 3.", "Lay a strip 4 long on the bottom 10: the gap b is 6."],
+          ["Bar model: 8 split into 5 and a.", "Bar model: 10 split into 4 and b.", "Then tick all 6 sides as you add: 36 cm."], "“The 2 short sides make the long side.”",
+          [BAR(8, 5), BAR(10, 4), GS(S2)]),
+        S(["Cut the shape from grid paper (9 by 6).", "Lay a strip 5 long under the top 9: the gap a is 4.", "Lay a strip 3 long on the right side 6: the gap b is 3."],
+          ["Bar model: 9 split into 5 and a; 6 split into 3 and b.", "Tick all 6 sides as you add: 30 cm."], "“Which long side is across from a?”",
+          [BAR(9, 5), BAR(6, 3), GS(S3)]),
+    ],
+    "wedo": [
+        S(["Make the T shape with cubes on a grid.", "Put a counter on each side as you count it: 8 sides.", "Add: 22 cm."], ["Copy it on grid paper. Number the 8 sides."],
+          "“Count the sides first: 8 sides, 8 numbers.”", [GS(W1)]),
+        S(["Make a 9 cube train for the top.", "Break off 4 for the short side.", "Count what is left: a = 5."], ["Bar model: 9 split into 4 and a."],
+          "“a and 4 make 9.”", [BAR(9, 4), GS(W2)]),
+        S(["Cut the shape from grid paper (7 by 6).", "Put a counter on each of Tiny's 4 sides.", "2 sides have no counter: 4 cm and 4 cm."],
+          ["Tick Tiny's numbers on the shape.", "Find the 2 missing sides: 7 − 3 = 4 and 6 − 2 = 4.", "18 + 4 + 4 = 26 cm."], "“6 sides need 6 numbers.”",
+          [GS(W3), BAR(7, 3)]),
+        S(["Copy the shape on grid paper (5 by 7).", "Walk round it, counting each cm: 24."], ["Write all 6 sides: 5, 7, 3, 4, 2, 3.", "Add: 24 cm."],
+          "“Perimeter goes around. 27 counts the squares inside.”", [GS(W4)]),
+    ],
+    "youdo": [
+        S(["Copy the shape with cubes.", "Walk a finger round the edge, counting each square edge: 18."], ["Number the sides 1 to 6 and write each length."],
+          "“Count the short 1 cm sides too.”", [GS(Y1)]),
+        S(["Make the shape with string on a geoboard (1 peg gap = 1 m).", "Count each side: 6, 2, 3, 4, 3, 6."], ["Tick each side as you add: 24 m."],
+          "“The unit is meters.”", [GS(Y2)]),
+        S(["Make a 7 cube train for the long side.", "Break off 3.", "Count what is left: a = 4."], ["Bar model: 7 split into 3 and a."],
+          "“a and 3 make 7.”", [BAR(7, 3), GS(Y3)]),
+        S(["Cut the shape from grid paper (9 by 8).", "Lay strips on the 2 long sides to find the gaps: a = 3, b = 4."],
+          ["Bar models: 8 split into 5 and a; 9 split into 5 and b.", "Tick all 6 sides: 34 cm."], "“Find a and b first. Then add every side.”",
+          [BAR(8, 5), BAR(9, 5), GS(Y4)]),
+        S(["Make a 10 cube train for the top.", "Break off 3 and 3 for the 2 bottom parts.", "Count what is left: a = 4."],
+          ["Bar model: 10 split into 3, a and 3.", "Number the 8 sides. Add: 42 m."], "“The 3 bottom parts make the top.”",
+          [{"k": "barmodel", "mode": "partwhole", "whole": 10, "parts": [3, "?", 3], "answer": 4}, GS(Y5)]),
+        S(["Copy the shape on grid paper.", "Put a counter on each side: 6 counters.", "Find the sum with 6 numbers."], ["Number the sides. Match each number in sum b) to a side."],
+          "“The sum needs one number for every side.”", [GS(Y6)]),
+        S(["Make a 9 by 3 rectangle with cm squares.", "Count the squares inside: 27 (area).", "Walk round the edge: 24 cm (perimeter)."],
+          ["Shade the inside on grid paper: 9 × 3 = 27.", "Trace the edge in a color: 9 + 3 + 9 + 3 = 24."], "“Area is the inside. Perimeter is the way around.”",
+          [G(9, 3), {"k": "array", "rows": 3, "cols": 9, "showTotal": True}]),
+        S(["Cut shape A and rectangle B from grid paper.", "Lay string round each and compare the lengths: the same."],
+          ["Find A: 4 + 1 + 2 + 3 + 6 + 4 = 20.", "Find B: 6 + 4 + 6 + 4 = 20."], "“The cut corner moves the sides in, not away. Both are 20 cm.”",
+          [GS(Y8), G(6, 4)]),
+    ],
+    "exit": [
+        S(["Copy the shape on grid paper.", "Walk round it, ticking each side: 4, 5, 3, 3, 7, 8."], ["Add the 6 sides: 30 cm."],
+          "“Every side once.”", [GS(E1)]),
+        S(["Make a 10 cube train for the top.", "Break off 3.", "Count what is left: a = 7."], ["Bar model: 10 split into 3 and a."],
+          "“a and 3 make 10.”", [BAR(10, 3), GS(E2)]),
+    ],
+}
+for _sec, _l in SUP.items():
+    for _d, _s in zip(NOTES[_sec], _l): _d["support"] = _s
+attach(L, NOTES)
+
+L["warm4_guides"] = [
+    gd(intro="In this box we multiply 8 × 7.", steps=["Find column 8 on the chart.", "Go down to row 7.", "Write 56."],
+       point="8 × 7 is 8 groups of 7. Double 4 × 7: 28 + 28 = 56.", ell="Frame: “8 times 7 is 56.”",
+       tier2="Count on in 7s from 35 (5 × 7): 42, 49, 56.", watch="Writing 54 or 48. Response: “Check: 8 groups of 7.”",
+       tools=[{"k": "multchart", "col": 8, "hit": [7, 8]}, {"k": "array", "rows": 8, "cols": 7, "showTotal": True}],
+       support=S(["Make 8 rows of 7 counters.", "Count 4 rows: 28. 4 more rows: 28. Total 56."], ["Draw an 8 by 7 array. Split after 4 rows: 28 + 28."],
+                 "“8 sevens is double 4 sevens.”", [{"k": "array", "rows": 8, "cols": 7, "split": 4, "showTotal": True}])),
+    gd(intro="In this box we move point A 3 squares right.", steps=["A is at (2, 3).", "Right changes the first number: 2 + 3 = 5.", "Up stays 3. Write (5, 3)."],
+       point="Moving right changes only the across number. Moving up or down changes only the up number.", ell="Frame: “A moves to (5, 3).”",
+       tier2="Put a counter on (2, 3) and slide it 3 squares right.", watch="Writing (2, 6). Response: “Right is across: the first number.”",
+       tools=[{"k": "coordgrid", "xmax": 8, "ymax": 6, "points": [[2, 3, "A"], [5, 3, "A'"]], "plot": True}],
+       support=S(["Put a counter on (2, 3) on a grid.", "Slide it 3 squares right.", "Read across, then up: (5, 3)."], ["Draw an arrow 3 squares right from A. Label the new point."],
+                 "“Across first, then up.”", [{"k": "coordgrid", "xmax": 8, "ymax": 6, "points": [[2, 3, "A"], [5, 3, "A'"]], "plot": True}])),
+    gd(intro="In this box we find the obtuse angle.", steps=["Compare each angle with a right angle.", "A is smaller, B is a right angle.", "C is bigger: circle C."],
+       point="An obtuse angle is bigger than a right angle and smaller than a straight line.", ell="Frame: “C is obtuse. It is bigger than a right angle.”",
+       tier2="Hold a paper right angle (a folded corner) on each angle.", watch="Circling B. Response: “B is exactly a right angle.”",
+       tools=[{"k": "angle", "deg": 130}],
+       support=S(["Fold a paper corner: a right angle.", "Put it on each angle. C opens wider."], ["Draw a right angle next to C. C is wider."],
+                 "“Obtuse: more than a right angle.”", [{"k": "angle", "deg": 130}, {"k": "angle", "deg": 90}])),
+    gd(intro="In this box we compare 3 eighths and 5 eighths.", steps=["The parts are the same size: eighths.", "5 parts is more than 3 parts.", "Circle 5 eighths."],
+       point="Same denominator means same-size parts, so the fraction with more parts is greater.", ell="Frame: “5 eighths is greater than 3 eighths.”",
+       tier2="Shade both on fraction strips and compare.", watch="Circling 3 eighths. Response: “Count the shaded parts.”",
+       tools=[{"k": "fractionbar", "den": 8, "shaded": 5}],
+       support=S(["Lay 3 eighth strips and 5 eighth strips in 2 rows.", "The 5 eighths row is longer."], ["Draw 2 bars in 8 parts. Shade 3 and 5."],
+                 "“Same-size parts: more parts is greater.”", [{"k": "fractionbar", "den": 8, "shaded": 3}, {"k": "fractionbar", "den": 8, "shaded": 5}])),
+]
+for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g

@@ -64,15 +64,15 @@ L = dict(
         dict(stars=1, prompt="Find 4 cubed.", svg=cube_stack(4, size=200), work=big("4³ = 4 × 4 × 4 = {B}"), a="64"),
         dict(stars=2, prompt="Write &lt;, &gt; or =.", work=big("3² {B} 2³") + big("4² {B} 2⁴"), a="9 > 8 · 16 = 16"),
         dict(stars=2, wide=True, prompt="Which are cube numbers? Circle all that apply.", work=mc(["1", "9", "27", "100"]), a="a) 1 and c) 27"),
-        dict(stars=2, prompt="What is 2³? Circle 1 answer.", work=mc(["5", "6", "8", "9"]), a="c) 8"),
+        dict(stars=2, prompt="What is 1³? Circle 1 answer.", work=mc(["0", "1", "3", "13"]), a="b) 1"),
         dict(stars=3, wide=True, work=True, multistep=True, prompt="1. Find 10² and 10³. 2. Find the difference.",
              a="100 and 1,000. 1,000 − 100 = 900."),
         dict(stars=3, wide=True, work=True, multistep=True, prompt="Find the square numbers between 100 and 200. Explain how you know.",
              a="121 (11²), 144 (12²), 169 (13²), 196 (14²)"),
     ],
     exit=[
-        dict(wide=True, prompt="Complete.", work=big("8² = {B}") + big("3³ = {B}"), a="64 and 27"),
-        dict(wide=True, prompt="Circle True or False: 2³ = 6. Explain.", work=TF + fr("because {B}"), a="False. 2³ = 2 × 2 × 2 = 8."),
+        dict(wide=True, prompt="Complete.", work=big("8² = {B}") + big("6³ = {B}"), a="64 and 216"),
+        dict(wide=True, prompt="Circle True or False: 4² = 8. Explain.", work=TF + fr("because {B}"), a="False. 4² = 4 × 4 = 16."),
     ],
 )
 L["student_intro"] = "In this lesson we will find square numbers and cube numbers."
@@ -101,7 +101,7 @@ L["guide"] = guide(
     stuck="Build 2² then 2³ side by side with cubes, then return to the problem's number.",
     indep="Check every student's first ★ problem within 2 minutes. Cubes and the multiplication chart on the tables.",
     skip="Protect: square and cube small numbers with the notation. Leave the ★★★ problems until n² and n³ are secure.",
-    exits=["8² = 64 and 3³ = 27: calculates squares and cubes.", "2³ is not 6: rejects the × 3 error."],
+    exits=["8² = 64 and 6³ = 216: calculates squares and cubes.", "4² is not 8: rejects the × 2 error."],
     show="Show 3² = 6 and 2³ = 6. “What went wrong? Build them.” (9 and 8.)",
     stems="“To square a number, you multiply the number by itself.” “To cube a number, you multiply by itself and then by itself again.” “I know ___ is a square number because ___.”",
     support="Interlocking cubes, counters, squared paper, multiplication chart, array and volume tools.",
@@ -154,20 +154,102 @@ attach(L, {
           "Frame: “9 is greater than 8.”", "Cubes.", "Comparing 3 × 2 with 2 × 3. Response: “Work out each power first.”", tell="“Work out both sides first.”", tools=[MC(4)]),
         N("In this problem we circle all the cube numbers.", "★★ 1 = 1 × 1 × 1 and 27 = 3 × 3 × 3.", ["1. List 1³, 2³, 3³, 4³.", "2. Circle 1 and 27."],
           "Read: “circle ALL”.", "List cubes: 1, 8, 27, 64.", "Circling 9 (a square). Response: “Is 9 a cube?”", tell="“There can be more than 1 answer.”", tools=[VOL(3)]),
-        N("In this problem we circle 1 answer.", "★★ 2³ = 2 × 2 × 2 = 8.", ["1. 2 × 2 = 4.", "2. 4 × 2 = 8.", "3. Circle c)."], "Read each choice aloud.", "Cubes.",
-          "Circling 6. Response: “Not 2 × 3.”", tell="“Watch for the × 3 trap.”", tools=[VOL(2)]),
+        N("In this problem we circle 1 answer.", "★★ 1³ = 1 × 1 × 1 = 1: 1 cube makes a 1 by 1 by 1 cube.", ["1. 1 × 1 = 1.", "2. 1 × 1 = 1.", "3. Circle b)."], "Read each choice aloud.", "1 cube.",
+          "Circling 3. Response: “Not 1 × 3. Multiply 1 by itself 3 times.”", tell="“Watch for the × 3 trap.”", tools=[VOL(1)]),
         N("In this problem we compare a square and a cube.", "★★★ 10² = 100, 10³ = 1,000; difference 900.", ["1. 10 × 10 = 100.", "2. 100 × 10 = 1,000.", "3. 1,000 − 100 = 900."],
           "Frame: “The cube is 900 more than the square.”", "Place value chart.", "Writing 20 and 30. Response: “Times itself.”", tell="“Show each step on the grid.”",
-          reveals="Compares square and cube. Skip if overloaded.", tools=[{"k": "pvchart", "digits": 1000}]),
+          reveals="Compares square and cube. Skip if overloaded.", tools=[{"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": 1000}, {"k": "column", "op": "-", "a": "1,000", "b": 100}]),
         N("In this problem we find squares in a range.", "★★★ 10² = 100 and 15² = 225, so try 11, 12, 13, 14: 121, 144, 169, 196.", ["1. 10² = 100.", "2. Try 11², 12², 13², 14².", "3. Stop before 200.", "4. Explain."],
           "Frame: “___ is a square number because ___ × ___ = ___.”", "Calculator check or the column method.", "Including 100 or 225. Response: “Between 100 and 200.”",
           tell="“Start at 11 and go up.”", reveals="Reasons with squares. Skip if overloaded.", tools=[{"k": "column", "op": "x", "a": 13, "b": 13}]),
     ],
     "exit": [
-        N("In this problem we square and cube.", "8 × 8 = 64; 3 × 3 × 3 = 27.", ["Square 8.", "Cube 3."], "Read the problem aloud.", "Allow the chart.",
-          "Writing 16 or 9. Note it for tomorrow.", reveals="64 and 27. Calculates squares and cubes."),
-        N("In this problem we explain.", "2³ = 8, not 6.", ["Decide.", "Explain."], "Read the problem aloud.", "Allow a sentence frame.",
-          "Circling True. Note it for tomorrow.", reveals="False. Rejects the × 3 error."),
+        N("In this problem we square and cube.", "8 × 8 = 64; 6 × 6 = 36 and 36 × 6 = 216.", ["Square 8.", "Cube 6."], "Read the problem aloud.", "Allow the chart.",
+          "Writing 16 or 18. Note it for tomorrow.", reveals="64 and 216. Calculates squares and cubes.", tools=[{"k": "array", "rows": 8, "cols": 8, "showTotal": True}, VOL(6)]),
+        N("In this problem we explain.", "4² = 4 × 4 = 16, not 8 (4 × 2).", ["Decide.", "Explain."], "Read the problem aloud.", "Allow a sentence frame.",
+          "Circling True. Note it for tomorrow.", reveals="False. Rejects the × 2 error.", tools=[{"k": "array", "rows": 4, "cols": 4, "showTotal": True}]),
     ],
 })
 finish(L)
+
+
+# ---------- 26 Nov additions (qw6): support card on every problem, warm-up guides with tools ----------
+from lessons import _gd
+
+
+def _sup(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return _gd(support=d)
+
+
+def _cards(kind, cards):
+    assert len(cards) == len(L[kind]), (kind, len(cards), len(L[kind]))
+    for p, c in zip(L[kind], cards):
+        p["guide"] = p.get("guide", "") + c
+
+
+def _tools(kind, i, tools):
+    """give a problem with no Tools row its pre-loaded tools (qw6)."""
+    import json as _j, html as _h
+    p = L[kind][i]
+    if 'class="gtools"' not in p.get("guide", "").split("<h4>")[0]:
+        p["guide"] = f'<div class="gtools" data-tools="{_h.escape(_j.dumps(tools))}"></div>' + p.get("guide", "")
+
+
+AR_ = lambda n: {"k": "array", "rows": n, "cols": n, "showTotal": True}
+
+
+def SQ2(n, extra=None):
+    return _sup([f"Make a square with tiles: {n} rows of {n}.", f"Count the tiles: {n} × {n} = {n * n}."] + ([extra] if extra else []),
+                [f"Draw a {n} by {n} square on squared paper.", f"Write {n}² = {n} × {n} = {n * n}."],
+                f"“Squared means a square: {n} rows of {n}. Not {n} × 2.”", [AR_(n)])
+
+
+def CU3(n, extra=None):
+    return _sup([f"Build 1 layer of cubes: {n} by {n} = {n * n}.", f"Stack {n} layers: {n * n} × {n} = {n ** 3}."] + ([extra] if extra else []),
+                [f"Draw the cube: {n} layers of {n} × {n}.", f"{n}³ = {n} × {n} × {n} = {n ** 3}."],
+                f"“Cubed means a cube: {n} layers of {n} by {n}. Not {n} × 3.”", [VOL(n)])
+
+
+_cards("prereq", [SQ2(4), CU3(2), _sup(["Make 3 rows of 4 counters.", "Count in 4s: 4, 8, 12."], ["Array 3 by 4."], "“3 rows of 4.”", [{"k": "array", "rows": 3, "cols": 4, "showTotal": True}])])
+_cards("ido", [SQ2(4), CU3(2), CU3(3)])
+_cards("wedo", [SQ2(3, "9 tiles make a full square, so 9 is a square number."),
+                _sup(["Make a 5 by 5 square of tiles: 25.", "Build 5 layers of 25 cubes (or 5 groups of 25): 125."], ["Array 5 by 5; then 5 copies of it."],
+                     "“Square: 1 layer. Cube: 5 layers.”", [AR_(5), VOL(5)]),
+                SQ2(3, "Tiny's 6 is 3 × 2: only 2 rows of 3. A square needs 3 rows."),
+                _sup(["Try to make a square with 1, 8, 36 and 50 tiles.", "1 (1 by 1) and 36 (6 by 6) make squares.", "8 and 50 do not."],
+                     ["List the squares: 1, 4, 9, 16, 25, 36, 49, 64."], "“Can the tiles make a full square?”", [AR_(6), AR_(1)])])
+_cards("youdo", [SQ2(6), _sup(["Make 7 rows of 7 tiles: 49.", "Make 10 rows of 10 (a hundred square): 100."], ["Arrays 7 by 7 and 10 by 10."], "“Squared: rows and columns the same.”", [AR_(7), AR_(10)]),
+                 CU3(4),
+                 _sup(["Build 3² (3 by 3 tiles, 9) and 2³ (2 by 2 by 2 cubes, 8). 9 is more.", "Build 4² (16 tiles) and 2⁴ (2 × 2 × 2 × 2 = 16 cubes): the same."],
+                      ["Write each side as a product first."], "“Work out each power, then compare.”", [AR_(3), VOL(2), AR_(4)]),
+                 _sup(["Try to build a cube with 1, 9, 27 and 100 cubes.", "1 (1 by 1 by 1) and 27 (3 by 3 by 3) work."], ["List the cubes: 1, 8, 27, 64, 125."], "“Can the cubes make a full cube?”", [VOL(1), VOL(3)]),
+                 CU3(1, "1 × 1 × 1 = 1, not 1 × 3 = 3."),
+                 _sup(["Show 10² with a hundred flat: 100.", "Show 10³ with a thousand cube (10 flats): 1,000.", "1,000 − 100 = 900."], ["Base 10: flat and big cube side by side."],
+                      "“10 layers of 100 make 1,000.”", [{"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": 1000}, AR_(10)]),
+                 _sup(["10² = 100 and 15² = 225, so try 11, 12, 13, 14.", "Make each square from a 10 by 10 square plus a border: 121, 144, 169, 196."],
+                      ["Area model 13 × 13: 100 + 30 + 30 + 9 = 169."], "“Square numbers grow by bigger steps each time.”", [{"k": "column", "op": "x", "a": 13, "b": 13}, AR_(12)])])
+_cards("exit", [_sup(["Make an 8 by 8 square: 64.", "Build 6 layers of 6 by 6 cubes: 36 × 6 = 216."], ["Array 8 by 8; cube of 6."], "“Square: rows. Cube: layers.”", [AR_(8), VOL(6)]),
+                SQ2(4, "8 would be 4 × 2: only 2 rows of 4.")])
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we use a times fact.", steps=["7 × 7: 7 × 5 = 35.", "7 × 2 = 14.", "35 + 14 = 49."], point="7 sevens is 5 sevens and 2 sevens.",
+        ell="Frame: “7 times 7 is ___.”", tier2="Multiplication chart: row 7, column 7.", watch="Writing 14 or 47.", tools=[{"k": "multchart", "row": 7, "col": 7}],
+        support=dict(concrete=["Make 7 rows of 7 counters.", "Count: 49."], visual=["Array 7 by 7 split at 5."], say="“5 sevens and 2 sevens.”",
+                     tools=[{"k": "array", "rows": 7, "cols": 7, "split": 5, "showTotal": True}])),
+    _gd(intro="In this box we multiply 3 numbers.", steps=["3 × 4 = 12.", "12 × 2 = 24."], point="We multiply 2 numbers, then the answer by the third.",
+        ell="Frame: “3 times 4 times 2 is ___.”", tier2="Multiplication chart.", watch="Writing 9 (adding).", tools=[{"k": "volume", "l": 3, "w": 4, "h": 2, "unit": "cubes", "layers": True}],
+        support=dict(concrete=["Build 2 layers of 3 by 4 cubes.", "Count: 12 + 12 = 24."], visual=["2 arrays of 3 by 4."], say="“1 layer is 12. 2 layers.”",
+                     tools=[{"k": "volume", "l": 3, "w": 4, "h": 2, "unit": "cubes", "layers": True}])),
+    _gd(intro="In this box we find a prime number.", steps=["9 = 3 × 3.", "15 = 3 × 5.", "13 has only 1 and 13: prime."], point="A prime number has exactly 2 factors: 1 and itself.",
+        ell="Frame: “13 is prime because ___.”", tier2="Arrays of counters.", watch="Circling 9 or 15 (odd numbers).", tools=[{"k": "multchart", "col": 3}],
+        support=dict(concrete=["Make rectangles with 9, 13 and 15 counters.", "13 makes only 1 row of 13."], visual=["Arrays: 3 by 3, 3 by 5, 1 by 13."],
+                     say="“Only 1 rectangle: prime.”", tools=[{"k": "array", "rows": 1, "cols": 13, "showTotal": True}, {"k": "array", "rows": 3, "cols": 5, "showTotal": True}])),
+    _gd(intro="In this box we multiply a 4-digit number by 4.", steps=["1,000 × 4 = 4,000.", "250 × 4 = 1,000.", "4,000 + 1,000 = 5,000."],
+        point="We multiply each part, then add.", ell="Frame: “1,250 times 4 is ___.”", tier2="Place value counters.", watch="Writing 4,000 or 5,800.",
+        tools=[{"k": "column", "op": "x", "a": "1,250", "b": 4}],
+        support=dict(concrete=["Make 1,250 with counters 4 times.", "Exchange 20 tens for 2 hundreds, 10 hundreds for 1 thousand."], visual=["Area model: 1,000 | 200 | 50 by 4."],
+                     say="“4 groups of 1,250.”", tools=[{"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": "1,250"}, {"k": "column", "op": "x", "a": "1,250", "b": 4}])),
+]
+for w, g in zip(L["warm4"], L["warm4_guides"]): w["guide"] = g

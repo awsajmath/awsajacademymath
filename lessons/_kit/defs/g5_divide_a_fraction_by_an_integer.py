@@ -191,9 +191,9 @@ for p, g in zip(L["youdo"], [
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [
     _gd(intro="In this problem we divide 6 sevenths by 3.", point="6 sevenths ÷ 3 = 2 sevenths.", reveals="Divides the numerator, keeps the denominator.",
-        ell="Read it aloud.", tier2="Allow fraction strips.", watch="Writing 2/21 or 6/21. Note it; reteach sharing the parts."),
+        ell="Read it aloud.", tier2="Allow fraction strips.", watch="Writing 2/21 or 6/21. Note it; reteach sharing the parts.", tools=[{"k": "fractionbar", "den": 7, "shaded": 6}]),
     _gd(intro="In this problem we divide 1 ninth by 3.", point="Split every ninth into 3: 1/27.", reveals="Divides a unit fraction by splitting every part.",
-        ell="Read it aloud. Point to the box.", tier2="Allow fraction strips.", watch="Writing 1/3 or 3/9. Note it; reteach splitting every part."),
+        ell="Read it aloud. Point to the box.", tier2="Allow fraction strips.", watch="Writing 1/3 or 3/9. Note it; reteach splitting every part.", tools=[{"k": "fractionbar", "den": 27, "shaded": 1}]),
 ]): p["guide"] = g
 L["ido"].pop(1)  # 8/9 ÷ 4 is the same move as 6/7 ÷ 2; the sharing is practised in We Do 1 and You Do 1 to 3 (5-page cap)
 L["wedo"].pop(3)  # the ribbon story is the same move as Ali's pizza (You Do) and the juice problem
@@ -205,3 +205,87 @@ finish(L)
 from defs._yb24 import fwords as _fw
 for _w in L["warm4"]:
     _w["slide"], _w["a"] = _fw(_w["slide"]), _fw(_w["a"])
+
+
+# ---------- 26 Nov additions (qw6): support card on every problem, warm-up guides with tools ----------
+
+
+def _sup(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return _gd(support=d)
+
+
+def _cards(kind, cards):
+    assert len(cards) == len(L[kind]), (kind, len(cards), len(L[kind]))
+    for p, c in zip(L[kind], cards):
+        p["guide"] = p.get("guide", "") + c
+
+
+FB = lambda d, k: {"k": "fractionbar", "den": d, "shaded": k, "bars": 1}
+
+
+def SH(n, d, k):
+    """support: n/d ÷ k where k divides n (share the parts)."""
+    return _sup([f"Lay out {n} fraction strip pieces labeled 1/{d}.", f"Deal them into {k} equal piles.", f"Each pile: {n // k} pieces of 1/{d}, so {n // k}/{d}."],
+                [f"Bar of {d} parts, {n} shaded.", f"Ring the shaded parts into {k} equal groups. Count one ring."],
+                f"“We share the parts. Each part is still 1/{d}, so the denominator stays {d}.”", [FB(d, n), {"k": "equalgroups", "groups": k, "each": n // k, "total": n, "item": f"{d}ths"}])
+
+
+def SP(n, d, k):
+    """support: n/d ÷ k where k does not divide n (split every part)."""
+    return _sup([f"Fold a paper strip into {d} equal parts. Shade {n}.", f"Fold again so every part is split into {k}.", f"Count all the small parts: {d * k}. Our share is {n} of them."],
+                [f"Bar of {d}; draw dashed lines to split every part into {k}.", f"Each share is {n} small parts out of {d * k}."],
+                f"“We split every part, so all the parts stay equal. The whole has {d} × {k} = {d * k} parts.”", [FB(d, n), FB(d * k, n)])
+
+
+_cards("prereq", [
+    _sup(["Take 6 counters.", "Share them into 3 groups.", "2 in each group."], ["Bar of 6 in 3 equal parts."], "“Sharing makes equal groups.”",
+         [{"k": "equalgroups", "groups": 3, "each": 2, "total": 6}]),
+    SH(6, 7, 2),
+    _sup(["Use a fraction strip of 5 parts.", "Shade 3 parts.", "3 parts out of 5: 3/5."], ["Count the shaded parts (top) and all the parts (bottom)."],
+         "“The denominator counts all the equal parts. The numerator counts the shaded ones.”", [FB(5, 3)]),
+])
+_cards("ido", [SH(6, 7, 2), SP(1, 9, 3)])
+_cards("wedo", [SH(9, 10, 3),
+                _sup(["Lay out 8 pieces labeled 1/16.", "Deal them into 4 piles: 2 each.", "Each pile is 2 sixteenths, not 2 quarters."],
+                     ["Bar of 16, 8 shaded, ringed into 4 groups of 2."], "“The parts did not change size. They are still sixteenths.”", [FB(16, 8), FB(4, 2)]),
+                SP(1, 4, 2)])
+_cards("youdo", [SH(4, 5, 2), SH(6, 11, 3),
+                 _sup(["12 pieces of 1/13 into 4 piles: 3 each.", "10 pieces of 1/17 into 5 piles: 2 each."], ["Bar of 13 with 12 shaded in 4 rings; bar of 17 with 10 shaded in 5 rings."],
+                      "“Divide the number of parts. The size of the parts stays.”", [FB(13, 12), FB(17, 10)]),
+                 _sup(["Fold a fifth strip in half: 1/5 ÷ 2. The whole now has 10 parts: 1/10.", "Fold a ninth strip in 3: the whole has 27 parts: 1/27."],
+                      ["Bar of 5 split into 2s; bar of 9 split into 3s."], "“1 part will not share. Split every part.”", [FB(10, 1), FB(27, 1)]),
+                 SH(8, 9, 2),
+                 _sup(["Check each line with fraction strips.", "6/7 ÷ 3: 6 pieces into 3 piles: 2/7.", "8/12 ÷ 4: 8 pieces into 4 piles: 2/12, not 2/3.", "1/3 ÷ 2: split every third: 1/6."],
+                      ["Draw a bar for each line and ring the shares."], "“Look at the parts: did they change size?”", [FB(7, 6), FB(12, 8), FB(6, 1)]),
+                 SP(5, 9, 3),
+                 _sup(["Pour 8 tenths: 8 pieces labeled 1/10.", "Take away 2 for Omar: 6 left.", "Deal the 6 into 3 cups: 2/10 each."],
+                      ["Bar of 10: shade 8, cross out 2, ring the 6 into 3 groups."], "“First find what is left. Then share it.”",
+                      [FB(10, 8), {"k": "barmodel", "mode": "share", "total": "6/10", "groups": 3, "each": "?", "answer": "2/10"}])])
+_cards("exit", [SH(6, 7, 3), SP(1, 9, 3)])
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we use a division fact.", steps=["Think: 7 × ? = 56.", "7 × 8 = 56.", "So 56 ÷ 7 = 8."], point="Division undoes multiplication: 56 shared into 7 groups.",
+        ell="Frame: “56 divided by 7 is ___.”", tier2="Multiplication chart: column 7, find 56.", watch="Writing 9 or 7.", tools=[{"k": "multchart", "col": 7}],
+        support=dict(concrete=["Take 56 counters.", "Make rows of 7.", "Count the rows: 8."], visual=["Array 8 rows of 7."], say="“How many 7s make 56?”",
+                     tools=[{"k": "array", "rows": 8, "cols": 7, "showTotal": True}])),
+    _gd(intro="In this box we multiply a fraction by 3.", steps=["2 fifths × 3 is 2 fifths + 2 fifths + 2 fifths.", "6 fifths.", "5 fifths make 1 whole: 1 and 1 fifth."],
+        point="Multiplying a fraction by a whole number is repeated adding of the same parts.", ell="Frame: “3 groups of 2 fifths is ___ fifths.”",
+        tier2="3 bars of fifths, 2 shaded on each.", watch="Writing 6/15 (multiplying the denominator).", tools=[FB(5, 2), {"k": "mixedfrac", "num": 6, "den": 5}],
+        support=dict(concrete=["Make 3 groups of 2 fifth pieces.", "Count: 6 fifths.", "Fill 1 whole bar with 5 of them: 1 and 1 fifth."],
+                     visual=["Number line 0 to 2 in fifths: 3 jumps of 2 fifths."], say="“The parts are still fifths. We have 6 of them.”",
+                     tools=[{"k": "numberline", "from": 0, "to": 2, "den": 5, "jumps": [[0, 0.4, ""], [0.4, 0.8, ""], [0.8, 1.2, ""]]}, {"k": "mixedfrac", "num": 6, "den": 5}])),
+    _gd(intro="In this box we put a number into an expression.", steps=["n is 4.", "3n means 3 × 4 = 12.", "12 + 2 = 14."], point="3n means 3 groups of n.",
+        ell="Frame: “When n is 4, 3n + 2 is ___.”", tier2="Write 3 × 4 + 2 under it.", watch="Writing 34 + 2 = 36.",
+        tools=[{"k": "functionmachine", "input": 4, "rules": ["× 3", "+ 2"], "output": "?", "answer": 14}],
+        support=dict(concrete=["Make 3 bags of 4 cubes (n = 4).", "Add 2 loose cubes.", "Count: 14."], visual=["Bar model: n | n | n | 2 with 4 in each n."],
+                     say="“3n is 3 bags of n.”", tools=[{"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [4, 4, 4, 2], "answer": 14}])),
+    _gd(intro="In this box we multiply a decimal by 100.", steps=["× 100 makes every digit 100 times bigger.", "4 ones become 4 hundreds; 7 tenths become 7 tens.", "470."],
+        point="Each digit moves 2 places to the left on the place value chart because it is worth 100 times as much.", ell="Frame: “4.7 times 100 is ___.”",
+        tier2="Place value chart with arrows.", watch="Writing 4.700 or 47.", tools=[{"k": "pvchart", "cols": ["H", "T", "O", "t"], "digits": 4.7}],
+        support=dict(concrete=["Show 4.7 with counters: 4 ones, 7 tenths.", "× 10: swap each counter for one in the next column left (47).", "× 10 again: 470."],
+                     visual=["Place value chart: arrows 2 columns left for each digit."], say="“Every digit is worth 100 times as much. The ones place is empty, so we write 0 there.”",
+                     tools=[{"k": "pvchart", "cols": ["H", "T", "O", "t"], "digits": 4.7}, {"k": "pvchart", "cols": ["H", "T", "O", "t"], "digits": 470}])),
+]
+for w, g in zip(L["warm4"], L["warm4_guides"]): w["guide"] = g

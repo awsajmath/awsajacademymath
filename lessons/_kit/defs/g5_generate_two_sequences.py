@@ -12,8 +12,8 @@ from defs._yb14 import intros, curly
 
 W4, WARM = w4([
     dict(q='<p class="big">6 × 9 =</p>', a="54", slide="6 × 9 = ___", strand="Multiply", when="fluency", calc=True),
-    dict(q=f'Write the coordinates of B.<div class="vis">{grid(5, 5, cell=40, pts=[(4, 2, "B")])}</div><p class="big">( {SBOX} , {SBOX} )</p>', a="(4, 2)",
-         slide="Write the coordinates of point B.", strand="Coordinates", when="last week"),
+    dict(q=f'Round 5,349 to the nearest hundred.<p class="big">{BOX}</p>', a="5,300",
+         slide="Round 5,349 to the nearest hundred.", strand="Place value", when="last week"),
     dict(q='<p class="big">⅖ of 35 =</p>', a="14", slide="⅖ of 35 = ___", strand="Fractions", when="last month", calc=True),
     dict(q='<p class="big">4,750 + 3,080 =</p>', a="7,830", slide="4,750 + 3,080 = ___", strand="Add", when="last term", calc=True),
 ])
@@ -38,7 +38,7 @@ L = dict(
     warm4=W4, warm=WARM,
     prereq=[
         dict(q=f'Continue the pattern.<p class="big">4, 8, 12, {SBOX}</p>', a="16", slide="Continue the pattern: 4, 8, 12, ___"),
-        dict(q=f'What is the rule?<p class="big">5, 10, 15, 20</p><p class="big">Add {SBOX}</p>', a="Add 5", slide="5, 10, 15, 20. What is the rule?"),
+        dict(q=f'Write the rule.<p class="big">5, 10, 15, 20</p><p class="big">Add {SBOX}</p>', a="Add 5", slide="5, 10, 15, 20. What is the rule?"),
         dict(q=f'Complete.<p class="big">4 × {SBOX} = 12</p>', a="3", slide="4 × ___ = 12"),
     ],
     intro=dict(
@@ -56,7 +56,7 @@ L = dict(
              svg=T([("Add 3", [0, None, None, None, None]), ("Add 6", [0, None, None, None, None])]), work="",
              a="Add 3: 0, 3, 6, 9, 12 · Add 6: 0, 6, 12, 18, 24",
              notes="DO: Fill the blue row first, jump by jump: 3, 6, 9, 12. Then the red row: 6, 12, 18, 24. SAY: 'Two rules make two patterns. Pattern A is blue, pattern B is red.'"),
-        dict(prompt="Compare the terms in the same column. What do you notice?",
+        dict(prompt="Compare the terms in the same column. Complete the sentence.",
              svg=T([("Add 3", [0, 3, 6, 9, 12]), ("Add 6", [0, 6, 12, 18, 24])], link=""), work=TIMES("Add 3", "Add 6"),
              a="Each Add 6 term is 2 times the Add 3 term (3 → 6, 6 → 12, 9 → 18). Add 6 is two jumps of 3.",
              notes="Point down each column: '3 and 6. 6 and 12. 9 and 18.' ASK: 'How do we get from the blue term to the red term?' (× 2). Write × 2 on the arrow. SAY: 'These are corresponding terms: same place, same column. Each red term is 2 times the blue term, because add 6 is two jumps of 3.'"),
@@ -75,7 +75,7 @@ L = dict(
              work=f'<p class="frame">Each A term is {SBOX} times the B term.</p><p class="frame">Circle: each B term is <b>double</b> / <b>half</b> the A term.</p>',
              a="2 times. Each Add 2 term is half the Add 4 term.",
              notes="SAY: 'Careful: now the top row is bigger.' ASK: 'Is 2 bigger or smaller than 4?' Students see each Add 2 term is half. Both statements are true: 8 is 2 times 4, and 4 is half of 8."),
-        dict(prompt="Sam saves QR 2 each week. Kim saves QR 6 each week. Both start with QR 0.",
+        dict(prompt="Sam saves QR 2 each week. Kim saves QR 6 each week. Both start with QR 0. Fill in the table.",
              svg=T([("Sam: add QR 2", [0, None, None, None, None]), ("Kim: add QR 6", [0, None, None, None, None])], head="Week", first=0, hw=170),
              work=f'<p class="frame">Kim always has {SBOX} times as much as Sam.</p>',
              a="Sam: QR 0, 2, 4, 6, 8 · Kim: QR 0, 6, 12, 18, 24 · 3 times",
@@ -93,14 +93,14 @@ L = dict(
         dict(stars=2, prompt="Find each rule. Then compare the columns.",
              svg=T([(None, [0, 6, 12, 18, 24]), (None, [0, 12, 24, 36, 48])], link=""), work="",
              a="Pattern A: Add 6. Pattern B: Add 12. Each B term is 2 times the A term."),
-        dict(stars=2, prompt="Tiny says each Add 9 term is 3 more than the Add 3 term. Is Tiny correct?",
+        dict(stars=2, prompt="Tiny says each Add 9 term is 3 more than the Add 3 term. Circle Yes or No.",
              svg=T([("Add 3", [0, 3, 6, 9, 12]), ("Add 9", [0, 9, 18, 27, 36])]),
              work=f'{choices(["Yes", "No"])}<p class="frame">Each B term is {SBOX} times the A term.</p>',
              a="No. 9 is 3 times 3, 18 is 3 times 6. Each Add 9 term is 3 times the Add 3 term."),
         dict(stars=2, prompt="Each car has 4 wheels. Fill in the table.",
              svg=T([("Cars: add 1", [0, 1, 2, None, None]), ("Wheels: add 4", [0, 4, None, None, None])], link="", hw=150),
              work=f'<p class="frame">Wheels = {SBOX} × cars</p>', a="Cars: 0, 1, 2, 3, 4 · Wheels: 0, 4, 8, 12, 16 · 4 times"),
-        dict(stars=3, prompt="Pattern A: start at 0, add 7. Pattern B: start at 0, add 14. A term in pattern A is 35. What is the corresponding term in pattern B?",
+        dict(stars=3, prompt="Pattern A: start at 0, add 7. Pattern B: start at 0, add 14. A term in pattern A is 35. Find the corresponding term in pattern B.",
              svg=T([("Add 7", [0, 7, 14, "…", 35]), ("Add 14", [0, 14, 28, "…", None])], term_head=False, jumps=False), work=f'<p class="frame">B term: {SBOX} × 35 = {SBOX}</p>',
              a="70, because each B term is 2 times the A term: 2 × 35 = 70."),
         dict(stars=3, prompt="Pattern A is Add 2 from 0. Write a rule for pattern B so each B term is 4 times the A term.",
@@ -122,7 +122,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> compare DOWN the columns, not along the row. Add 6 from 0 gives terms 2 times the Add 3 terms because one jump of 6 is two jumps of 3.</div>
 <h4>Key model</h4><p>A two-row table: pattern A blue on top, pattern B red below, rule in the row label, “+ n” jump arcs, and an orange “× n” arrow down a column.</p>
 <h4>Avoid</h4><p>Starting at a number other than 0 for the main work (the × relationship only holds cleanly from 0). Ordered pairs and graphs are the next lesson.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Spaced review: multiplication facts, coordinates (last week), fractions of an amount (last month), adding 4-digit numbers (last term).</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Spaced review: multiplication facts, place value (last week), fractions of an amount (last month), adding 4-digit numbers (last term).</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Continue a pattern: 4, 8, 12, 16.</li><li>Name the rule: 5, 10, 15, 20 is add 5.</li><li>Missing factor: 4 × 3 = 12.</li></ul>
 <div class="dnm"><b>Gate:</b> if students cannot extend a counting pattern (EE M.EE.5.OA.3), stay here: count by 2s and 10s on the hundred square and say the rule aloud before making two patterns.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>rule</b> = what we do each time</li><li><b>term</b> = one number in a pattern</li><li><b>corresponding</b> = in the same place in both patterns</li></ul>
@@ -143,7 +143,7 @@ L["guide"] = {
 L["warm_guide"] = _gd(intro="In this warm-up we practice 4 skills from before.",
     steps=["Read each box aloud.", "Students do box 1 and box 2.", "Then box 3 and box 4.", "Check the answers together: “How do you know?”"],
     point="Warm-up is review, not new learning. Boxes 1 and 2 are easier. Boxes 3 and 4 are harder.",
-    ell="Point to the key word in each box: times, coordinates, of, add.",
+    ell="Point to the key word in each box: times, round, of, add.",
     tier2="Read every box aloud. Allow the times chart; for ⅖ of 35, draw 5 equal groups of 7, then take 2 of them.")
 for p, g in zip(L["prereq"], [
     _gd(point="Continue a pattern by finding the jump.", say="“What do we add each time?”", ell="Say the numbers aloud together and clap on each jump.",
@@ -233,3 +233,106 @@ intros(L, "youdo", ["In this problem we write the next terms for Add 5.", "In th
                     "In this problem we find a term far along the pattern.", "In this problem we write our own rule for pattern B."])
 intros(L, "exit", ["In this problem we write the first 4 terms of two patterns.", "In this problem we compare the two patterns."])
 L["student_intro"] = "In this lesson we will make two patterns from two rules. We will compare the terms in the same column."
+
+
+# ---------- qw7 (27 Nov): every problem's tools pre-loaded + a visual / concrete support card; warm-up guides ----------
+import json as _json, html as _html, re as _re
+
+
+def _sup(L, S):
+    """S: {part: [(tools, concrete, visual, say), ...]} one per problem. tools None keeps the problem's own pre-loaded
+    tools row. Tools row first, support card last (def-only)."""
+    for sec, lst in S.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, (tools, conc, vis, say) in zip(L[sec], lst):
+            g0 = p.get("guide", "")
+            m = _re.match(r'^<div class="gtools" data-tools="([^"]*)"></div>', str(g0))
+            if tools is None:
+                tools = _json.loads(_html.unescape(m.group(1)))
+            g = str(g0)[m.end():] if m else str(g0)
+            g = (f'<div class="gtools" data-tools="{_html.escape(_json.dumps(tools))}"></div>' + g
+                 + _gd(support=dict(concrete=conc, visual=vis, say=say, tools=tools)))
+            ng = type(g0)(g) if isinstance(g0, str) else g
+            if hasattr(g0, "kw"): ng.kw = dict(g0.kw, tools=tools, support=dict(concrete=conc, visual=vis, say=say, tools=tools))
+            p["guide"] = ng
+
+
+_W = lambda intro, steps, point, ell, tier2, watch, tools, sup: _gd(intro=intro, steps=steps, point=point, ell=ell, tier2=tier2, watch=watch,
+                                                                     tools=tools, support=dict(zip(("concrete", "visual", "say"), sup), tools=tools))
+
+
+def ST(ra, a, rb=None, b=None, hide=(), hideb=None):
+    """sequence table tool: row A (and row B); values in hide (A) / hideb (B) are tap-to-show."""
+    rows, data, ans = [ra], [], []
+    da = []
+    for v in a:
+        if v in hide: da.append("?"); ans.append(str(v))
+        else: da.append(str(v))
+    data.append(da)
+    if rb:
+        rows.append(rb); db = []
+        for v in b:
+            if hideb is None or v in hideb: db.append("?"); ans.append(str(v))
+            else: db.append(str(v))
+        data.append(db)
+    return {"k": "datatable", "corner": "Term", "cols": [str(i + 1) for i in range(len(a))], "rows": rows, "data": data, "answers": ans}
+
+
+JL = lambda to, step, **k: {"k": "numberline", "from": 0, "to": to, "step": step, "jumps": [[i, i + step, f"+ {step}"] for i in range(0, to, step)], **k}
+RTX = lambda n, ins: {"k": "ruletable", "rule": f"× {n}", "inputs": ins, "outputs": ["?"] * len(ins), "hideRule": True}
+_sup(L, {
+    "prereq": [
+        ([JL(16, 4), {"k": "hundred", "multiples": 4, "window": [1, 20]}], ["Make towers of 4 cubes.", "Add one tower at a time: 4, 8, 12, 16."], ["Number line jumps of 4.", "The next jump lands on 16."], "“Each jump is 4, so the next term is 12 add 4.”"),
+        ([JL(20, 5), {"k": "hundred", "multiples": 5, "window": [1, 20]}], ["Make towers of 5 cubes: 5, 10, 15, 20.", "Count the cubes in one new tower: 5."], ["Draw the jumps between the numbers.", "Each jump is + 5."], "“The rule is the jump, not the next number.”"),
+        ([{"k": "equalgroups", "groups": 3, "each": 4, "total": 12}, {"k": "multchart", "col": 4, "hit": [3, 4]}], ["Make groups of 4 counters until you have 12.", "Count the groups: 3."], ["Number line: jumps of 4 to 12.", "Count the jumps: 3."], "“How many 4s make 12?”"),
+    ],
+    "ido": [
+        ([JL(12, 3), ST("Add 3", [0, 3, 6, 9, 12], hide=(9, 12))], ["Start with no cubes.", "Add a tower of 3 each time: 3, 6, 9, 12."], ["Number line from 0 with jumps of 3.", "Write each landing number."], "“We use the same rule again and again from 0.”"),
+        ([ST("A: add 3", [0, 3, 6, 9, 12], "B: add 6", [0, 6, 12, 18, 24], hide=(3, 6, 9, 12)), JL(24, 3)], ["Build blue towers that grow by 3.", "Build red towers that grow by 6.", "Line them up term by term."], ["Two number lines: jumps of 3 and jumps of 6.", "Write both rows."], "“Two rules make two patterns from the same start.”"),
+        ([ST("A: add 3", [0, 3, 6, 9, 12], "B: add 6", [0, 6, 12, 18, 24], hideb=()), RTX(2, [3, 6, 9, 12])], ["Put the blue 3-tower beside the red 6-tower.", "Two blue towers make one red tower.", "Check 9 and 18 the same way."], ["Draw an arrow down each column.", "Write × 2 on each arrow."], "“One jump of 6 is two jumps of 3, so each B term is 2 times the A term.”"),
+    ],
+    "wedo": [
+        ([ST("A: add 2", [0, 2, 4, 6, 8], "B: add 4", [0, 4, 8, 12, 16], hide=(2, 4, 6, 8)), RTX(2, [2, 4, 6, 8])], ["Build towers that grow by 2 and by 4.", "Put each pair side by side: the red is 2 blue towers."], ["Fill both rows.", "Arrow down each column: × 2."], "“One jump of 4 is two jumps of 2.”"),
+        ([ST("A: add 1", [0, 1, 2, 3, 4], "B: add 5", [0, 5, 10, 15, 20], hide=(1, 2, 3, 4)), RTX(5, [1, 2, 3, 4])], ["Build towers that grow by 1 and by 5.", "Each red tower is 5 blue towers."], ["Fill both rows.", "Arrow down each column: × 5."], "“One jump of 5 is five jumps of 1.”"),
+        ([ST("A: add 4", [0, 4, 8, 12, 16], "B: add 2", [0, 2, 4, 6, 8], hideb=()), RTX(2, [2, 4, 6, 8])], ["Put a 4-tower beside a 2-tower.", "Split the 4-tower in half: it matches."], ["Fold a strip of 8 in half: 4.", "Write: A is 2 times B; B is half of A."], "“Double one way, half the other way.”"),
+        ([ST("Sam: add QR 2", [0, 2, 4, 6, 8], "Kim: add QR 6", [0, 6, 12, 18, 24], hide=(2, 4, 6, 8)), {"k": "coins", "bills": [1, 1, 1, 1, 1, 1, 1, 1], "price": "QR 8", "grade": "Grade 5"}],
+         ["Each week Sam puts down QR 2 and Kim QR 6 in play notes.", "After 4 weeks: Sam QR 8, Kim QR 24.", "Kim's pile is 3 of Sam's piles."], ["Fill the table week by week.", "Arrow down each column: × 3."], "“QR 6 is 3 lots of QR 2, so Kim always has 3 times as much.”"),
+    ],
+    "youdo": [
+        ([JL(20, 5), ST("Add 5", [0, 5, 10, 15, 20], hide=(15, 20))], ["Add a tower of 5 cubes each time.", "Count: 15, then 20."], ["Number line jumps of 5 from 10.", "Land on 15 and 20."], "“Add 5 to the last term.”"),
+        ([ST("A: add 4", [0, 4, 8, 12, 16], "B: add 12", [0, 12, 24, 36, 48], hide=(4, 8, 12, 16)), RTX(3, [4, 8, 12, 16])], ["Build towers that grow by 4 and by 12.", "Each red tower is 3 blue towers."], ["Fill both rows.", "Arrow down each column: × 3."], "“One jump of 12 is three jumps of 4.”"),
+        ([ST("A: add 5", [0, 5, 10, 15, 20], "B: add 10", [0, 10, 20, 30, 40], hideb=()), RTX(2, [5, 10, 15, 20])], ["Put a 5-tower beside a 10-tower.", "Two 5-towers make a 10-tower."], ["Arrow down a column: 15 to 30.", "Write × 2."], "“Check more than one column.”"),
+        ([ST("A", [0, 6, 12, 18, 24], "B", [0, 12, 24, 36, 48], hideb=()), JL(24, 6)], ["Count the jump between blue terms with cubes: 6.", "Count the jump between red terms: 12.", "Put a 6-tower beside a 12-tower: 2 times."], ["Draw the jump arcs on each row.", "Arrow down a column: × 2."], "“The rule is the jump. The link down the column is × 2.”"),
+        ([ST("A: add 3", [0, 3, 6, 9, 12], "B: add 9", [0, 9, 18, 27, 36], hideb=()), RTX(3, [3, 6, 9, 12])], ["Put a 6-tower beside an 18-tower.", "Is it 3 more? No: it is 3 towers of 6."], ["Test Tiny on 6 and 18: 6 + 3 = 9, not 18.", "6 × 3 = 18."], "“Test every column. 3 times works each time; 3 more does not.”"),
+        ([ST("Cars", [0, 1, 2, 3, 4], "Wheels", [0, 4, 8, 12, 16], hide=(3, 4), hideb=(8, 12, 16)), {"k": "equalgroups", "groups": 4, "each": 4, "total": 16, "item": "wheels"}], ["Draw cars; put 4 counters on each car for wheels.", "Count the wheels for 1, 2, 3, 4 cars."], ["Fill the table.", "Wheels = 4 × cars."], "“Each car adds 4 wheels.”"),
+        ([RTX(2, [7, 14, 35]), {"k": "barmodel", "mode": "equal", "groups": 2, "each": 35, "total": "?", "answer": 70}], ["Put a 7-tower beside a 14-tower: 2 times.", "Make 2 groups of 35: 70."], ["Arrow from 35 to the B term: × 2.", "Bar of 2 parts of 35."], "“We use the link down the column to jump ahead.”"),
+        ([ST("A: add 2", [0, 2, 4, 6, 8], "B: add ?", [0, 8, 16, 24, 32]), RTX(4, [2, 4, 6, 8])], ["Build the blue 2-tower. Make 4 of them: 8.", "So each B jump is 8."], ["Write 4 × each A term under it: 8, 16, 24, 32.", "The jump is 8: add 8."], "“4 times a jump of 2 is a jump of 8.”"),
+    ],
+    "exit": [
+        ([ST("A: add 4", [0, 4, 8, 12], "B: add 8", [0, 8, 16, 24], hide=(4, 8, 12)), JL(24, 4)], ["Build towers that grow by 4 and by 8."], ["Two number lines: jumps of 4 and of 8."], "“Use each row's own rule.”"),
+        ([RTX(2, [4, 8, 12])], ["Put a 4-tower beside an 8-tower: 2 times."], ["Arrow down a column: × 2."], "“One jump of 8 is two jumps of 4.”"),
+    ],
+})
+
+L["warm4_guides"] = [
+    _W("In this box we multiply 6 × 9.", ["Think 6 × 10 = 60.", "Take away one 6: 54.", "Write 54."],
+       "6 groups of 9 is 6 groups of 10 take away 6 groups of 1.", "Frame: “6 times 9 is ___.”", "Multiplication chart: column 9, down to row 6.",
+       "Writing 56 or 45. Response: “6 tens is 60. Take away 6.”", [{"k": "multchart", "col": 9, "hit": [6, 9]}, {"k": "array", "rows": 6, "cols": 9}],
+       (["Make 6 rows of 9 counters.", "Count in 9s: 9, 18 ... 54."], ["Draw an array 6 by 10.", "Cross out one column: 60 − 6."], "“6 × 9 is 6 equal groups of 9.”")),
+    _W("In this box we round 5,349 to the nearest hundred.", ["Find the hundreds before and after: 5,300 and 5,400.", "Look at the tens: 4.", "Less than 5: round to 5,300."],
+       "5,349 is before 5,350, the middle, so it is closer to 5,300.", "Frame: “5,349 is closer to ___.”", "Number line 5,300 to 5,400.",
+       "Writing 5,400 or 5,350. Response: “Hundreds only. Is it past the middle?”",
+       [{"k": "numberline", "from": 5300, "to": 5400, "step": 10, "labels": [5300, 5350, 5400], "marks": [5349]}, {"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": 5349}],
+       (["Show 5,349 with place value counters.", "Ask: 53 hundreds or 54 hundreds? 49 is less than 50."], ["Draw a line from 5,300 to 5,400 with 5,350 in the middle.", "Mark 5,349: just before the middle."], "“Before the middle, so we round down to 5,300.”")),
+    _W("In this box we find two fifths of 35.", ["Share 35 into 5 equal parts: 7.", "Take 2 parts: 2 × 7.", "Write 14."],
+       "One fifth of 35 is 7, so two fifths is 2 lots of 7.", "Frame: “One fifth is ___. Two fifths is ___.”", "Bar model of 35 in 5 parts.",
+       "Writing 7 (one fifth) or 70. Response: “How many fifths do we need?”",
+       [{"k": "barmodel", "mode": "share", "total": 35, "groups": 5, "each": "?", "answer": 7}, {"k": "fractionbar", "den": 5, "shaded": 2}],
+       (["Take 35 counters.", "Share them into 5 equal groups: 7 each.", "Take 2 groups: 14."], ["Draw a bar of 35 in 5 equal parts.", "Shade 2 parts: 7 + 7."], "“Find one fifth first, then take 2.”")),
+    _W("In this box we add 4,750 and 3,080.", ["Ones: 0 + 0 = 0. Tens: 5 + 8 = 13: write 3, regroup 1 hundred.", "Hundreds: 7 + 0 + 1 = 8.", "Thousands: 4 + 3 = 7. Write 7,830."],
+       "We add the same place values; 13 tens is 1 hundred and 3 tens.", "Frame: “4,750 plus 3,080 is ___.”", "Column method mat.",
+       "Writing 7,730 (no regrouping). Response: “13 tens: 1 hundred and 3 tens.”",
+       [{"k": "column", "op": "+", "a": "4,750", "b": "3,080"}, {"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": 4750}],
+       (["Make 4,750 and 3,080 with place value counters.", "Put the tens together: 13 tens. Exchange 10 tens for 1 hundred."], ["Draw both numbers in a place value chart.", "Add column by column."], "“10 tens make 1 hundred.”")),
+]
+for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g

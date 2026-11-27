@@ -206,3 +206,79 @@ attach(L,
             watch="Saying 7. Note it; do not correct during the exit ticket."),
     ],
 )
+
+
+# ---- qw7 (26 Nov additions): Visual / concrete support card on every problem; warm4_guides
+def _S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _add26(L, cards):
+    for sec, lst in cards.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, sup in zip(L[sec], lst):
+            p["guide"] = str(p.get("guide", "")) + _gd(support=sup)
+
+
+_DC = lambda a, b: {"k": "dotcards", "n": a + b, "layout": "frame", "parts": [a, b]}
+_J = lambda a, b: NT(a, jumps=[[a, a + b, f"{b}"]])
+
+
+def _add(first, add, thing="marbles"):
+    now = first + add
+    return _S([f"Put {first} red counters in a ten frame: first.", f"Add yellow counters, counting on to {now}.", f"Count the yellow: {add}."],
+              [f"Point to {first} on a number track.", f"Jump 1 at a time to {now}. Count the jumps: {add}."],
+              f"“First there were {first}. Now there are {now}. {add} {'was' if add == 1 else 'were'} added.”", [_DC(first, add), _J(first, add)])
+
+
+_add26(L, {
+    "prereq": [
+        _S(["Put 6 red counters in a ten frame.", "Add 3 yellow: 7, 8, 9.", "Count them all: 9."], ["Point to 6 on a number track.", "Jump 3: 7, 8, 9."],
+           "“6 and 3 more is 9.”", [_DC(6, 3), _J(6, 3)]),
+        _S(["Walk along a floor number track: 4, 5, 6.", "Take 1 more step: 7."], ["Point to 4, 5, 6 on the track.", "Say the next number: 7."],
+           "“Counting on: the next number is 1 more.”", [NT(6, hide=[7]), {"k": "fingers", "n": 7}]),
+    ],
+    "ido": [_add(1, 3), _add(4, 2)],
+    "wedo": [_add(6, 3), _add(9, 1),
+             _S(["Show 5 cubes. Cover them with a cloth.", "Add some more under the cloth.", "Lift it: 8. Count on from 5: 6, 7, 8."], ["Point to 5 on a number track.", "Jump to 8. Count the jumps: 3."],
+                "“First 5. Now 8. I added 3.”", [_DC(5, 3), _J(5, 3)]),
+             _S(["Put 3 toy people in a box boat.", "Add people, counting on to 5: 4, 5.", "Count the new ones: 2."], ["Point to 3 on a number track.", "Jump to 5. Count the jumps: 2."],
+                "“First 3. Now 5. 2 got in.”", [_DC(3, 2), _J(3, 2)])],
+    "youdo": [
+        _S(["Build the ten frame: 5 red and 2 yellow.", "Touch only the yellow ones: 1, 2."], ["Point to each yellow counter.", "Circle the number you said last: 2."],
+           "“The yellow counters show how many were added: 2.”", [_DC(5, 2), {"k": "numcards", "from": 2, "to": 7}]),
+        _S(["Put out 3 cubes. Add cubes to make 5.", "Count the new cubes: 2."], ["Point to 3 on a number track.", "Jump to 5. Count the jumps: 2."],
+           "“First 3. Now 5. 2 were added.”", [_DC(3, 2), _J(3, 2)]),
+        _S(["Put 6 red counters in a ten frame.", "Add yellow counters: 7, 8. Stop at 8.", "Color the same boxes yellow."], ["Point to the first empty box.", "Color it and say 7, then 8."],
+           "“Count on from 6 to 8: 2 were added.”", [_DC(6, 2), _J(6, 2)]),
+        _S(["Put 4 toy ducks on a blue paper pond.", "Add ducks, counting on: 5, 6, 7.", "Count the new ducks: 3."], ["Draw 1 duck at a time.", "Say 5, 6, 7. Stop at 7."],
+           "“First 4. Now 7. 3 were added.”", [_DC(4, 3), _J(4, 3)]),
+    ],
+    "exit": [_add(4, 3)],
+})
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we count the counters.", steps=["Touch each counter.", "Say one number for each.", "The last number is how many: 6."],
+        point="The last number we say tells how many: 6.", ell="Frame: “There are 6 counters.”", tier2="Count the top row: 5, then 1 more.",
+        watch="Counting the empty boxes. Response: “Count only the counters.”", tools=[TF(6)],
+        support=_S(["Put 6 counters in a real ten frame.", "Count the full row: 5. Then 6."], ["Cross off each counter as you count.", "Say the last number: 6."],
+                   "“5 and 1 more: 6.”", [TF(6), {"k": "fingers", "n": 6}])),
+    _gd(intro="In this box we find the heavier one.", steps=["Look at the balance.", "Find the side that is down.", "Circle the brick."],
+        point="The heavier one pushes its side of the balance down.", ell="Frame: “The brick is heavier.” Push a hand down for heavier.",
+        tier2="Hold a feather in one hand and a brick in the other.", watch="Circling the feather, the side that is up. Response: “Heavy goes down.”",
+        tools=[{"k": "scale", "mode": "balance", "left": ["leaf"], "right": ["cube", "cube", "cube"]}],
+        support=_S(["Put a feather and a brick on a balance.", "Watch which side goes down: the brick."], ["Point to the low side of the balance.", "Circle what is on it."],
+                   "“The heavier side goes down.”", [{"k": "scale", "mode": "balance", "left": ["leaf"], "right": ["cube", "cube", "cube"]}])),
+    _gd(intro="In this box we count the cubes.", steps=["Count 10 cubes: a full ten.", "Count on the rest: 11 to 16.", "Circle 16."],
+        point="16 is 10 and 6 more.", ell="Frame: “There are 16 cubes. 10 and 6.”", tier2="Snap a tower of 10, then count on.",
+        watch="Circling 6. Response: “Did you count the ten too? 10 and 6 is 16.”", tools=[{"k": "tenframe", "count": 10, "count2": 6}, {"k": "cube", "n": 16}],
+        support=_S(["Build a tower of 16 cubes: a ten and 6.", "Count the ten: 10. Count on: 11 to 16."], ["Fill a ten frame, then 6 in a second frame.", "Say 10, then 11 to 16."],
+                   "“10 and 6 more: 16.”", [{"k": "tenframe", "count": 10, "count2": 6}, {"k": "cube", "towers": [10, 6]}])),
+    _gd(intro="In this box we find what comes after 29.", steps=["Say: 27, 28, 29.", "Say the next number.", "Circle 30."],
+        point="After 29 comes 30: a new ten.", ell="Frame: “After 29 comes 30.”", tier2="Count along a 0 to 30 track with a finger.",
+        watch="Circling 20. Response: “Say it again: 28, 29 ...?”", tools=[{"k": "numbertrack", "from": 27, "to": 30, "hide": [30]}],
+        support=_S(["Walk along a floor number track: 27, 28, 29.", "Take 1 more step: 30."], ["Point to 27, 28, 29.", "Say the next number: 30."],
+                   "“After 29 comes 30.”", [{"k": "numbertrack", "from": 27, "to": 30, "hide": [30]}, {"k": "hundred", "end": 100, "window": [21, 30], "shade": [30]}])),
+]

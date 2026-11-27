@@ -18,8 +18,8 @@ WARM4 = [
     calc("8 × 7 =", "56", "Multiplication facts", "fluency"),
     Wm(wq("Find the perimeter. The rectangle is 9 cm long and 4 cm wide.", None, "{B} cm"), "26", "Perimeter of a 9 cm by 4 cm rectangle?",
        "Perimeter", "last week"),
-    Wm(wq("Write 0.7 as a fraction.", None, "0.7 = {B}"), "7/10", "0.7 as a fraction?", "Decimals", "last month"),
-    calc("5,002 − 1,348 =", "3,654", "Column subtraction", "last term"),
+    Wm(wq("Complete.", None, "0.7 = {B} tenths"), "7", "0.7 = ___ tenths", "Decimals", "last month"),
+    calc("502 − 148 =", "354", "Column subtraction", "last term"),
 ]
 
 L = dict(
@@ -76,12 +76,12 @@ L = dict(
              work=frs("360° − 220° = {B}°", "{B}° ÷ 2 = {B}°"), a="140; 140, 70", multistep=True),
     ],
     exit=[
-        dict(wide=True, prompt="Find angle x.", svg=around([90, 90, 180], [90, 90, "x"]), work=fr("x = {B}°"), a="180"),
-        dict(wide=True, prompt="Find angle x.", svg=around([115, 95, 150], [115, 95, "x"]), work=fr("x = {B}°"), a="150"),
+        dict(prompt="Find angle x.", svg=around([90, 90, 180], [90, 90, "x"]), work=fr("x = {B}°"), a="180"),
+        dict(prompt="Find angle x.", svg=around([115, 95, 150], [115, 95, "x"]), work=fr("x = {B}°"), a="150"),
     ],
 )
 L["student_intro"] = "In this lesson we will find missing angles around a point. All the angles make a full turn: 360°."
-finish_warm(L, WARM4, "Give a multiplication chart for box 1, a rectangle drawn on grid paper for box 2, a tenths strip for box 3 and place value counters for box 4.")
+finish_warm(L, WARM4, "Give a multiplication chart for box 1, a rectangle drawn on grid paper for box 2, a tenths strip for box 3 and base 10 for box 4.")
 
 L["guide_src"] = "Guide D · WRM Y5 · Summer · Block 1 · Step 6 · Calculate angles around a point"
 L["guide_url"] = "https://drive.google.com/file/d/1gMrGLW9jmogxEpLRJ7_gN-YNdebM7D5W/view"
@@ -181,3 +181,104 @@ attach(L, {
           "Read aloud.", "Taking only one angle from 360. Note it.", reveals="Adds the known angles first."),
     ],
 })
+
+
+# ---- 26 Nov (QA qw5): Visual / concrete support card on every problem, warm-up wording and tools (pre-loaded)
+import re as _re
+from lessons import _gd as _gd0
+
+
+def _sup(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _add_support(L, sup):
+    for sec, lst in sup.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, s in zip(L[sec], lst):
+            g = p.get("guide", "")
+            kw = dict(getattr(g, "kw", {}) or {})
+            if kw:
+                kw.setdefault("tools", s["tools"]); kw["support"] = s
+                if isinstance(kw.get("steps"), list): kw["steps"] = [_re.sub(r"^\d+\. ", "", t) for t in kw["steps"]]
+                p["guide"] = gd(**kw)
+            else:
+                p["guide"] = g + _gd0(support=s)
+
+
+BM = lambda whole, parts, ans: {"k": "barmodel", "mode": "partwhole", "whole": whole, "parts": parts, "unit": "°", "answer": ans}
+
+
+def _pt(known, ans):
+    """support card: a missing angle around a point (paper circle, then a bar model of 360)."""
+    k = " + ".join(str(x) for x in known)
+    tot = sum(known)
+    c = ["Cut out a paper circle. Draw the angles from the center dot.", "Fold or turn it: all the angles fill the circle, a full turn, 360°."]
+    c.append(f"Known angles: {k}" + (f" = {tot}°." if len(known) > 1 else "°.") + f" The rest of the circle: 360 − {tot} = {ans}°.")
+    v = ["Bar model: the whole bar is 360°.", f"Parts: {', '.join(str(x) + '°' for x in known)} and ?.", f"? = 360 − {tot} = {ans}°."]
+    return _sup(c, v, "“All the angles around a point make a full turn: 360°.”", [BM(360, list(known) + ["?"], ans), AN(ans)])
+
+
+def _ln(whole, part, ans):
+    return _sup([f"Make a {whole}° angle with 2 paper strips and a split fastener.", f"Mark the {part}° part. The other part is the gap: {ans}°."],
+                [f"Bar model: whole {whole}°, parts {part}° and ?.", f"{whole} − {part} = {ans}."], "“The 2 parts make the whole angle.”",
+                [{"k": "angle", "deg": whole, "split": part}, BM(whole, [part, "?"], ans)])
+
+
+_add_support(L, {
+    "prereq": [
+        _sup(["Stand up. Make a full turn: 4 quarter turns.", "Put 4 square corners around a dot: 4 × 90° = 360°."], ["Draw a circle split into 4 right angles."],
+             "“A full turn is 4 right angles: 360°.”", [AN(360), {"k": "turns", "turn": "full", "end": True}]),
+        _sup(["Lay a ruler: a straight line is half a turn, 180°.", "Put the 70° piece on it. The gap is 110°."], ["Bar model: whole 180°, parts 70° and ?."],
+             "“A straight line is 180°.”", [{"k": "angle", "deg": 180, "split": 70}, BM(180, [70, "?"], 110)]),
+        _sup(["Count on from 130 with base 10: 70 to 200, then 160 to 360.", "70 + 160 = 230."], ["Number line 130 to 360: jump 70, then 160."],
+             "“Count on from 130 to 360.”", [{"k": "numberline", "from": 100, "to": 360, "step": 10, "open": True, "jumps": [[130, 200, "+ 70"], [200, 360, "+ 160"]]}]),
+    ],
+    "ido": [_pt([130], 230), _pt([137, 157], 66),
+            _sup(["Fold a paper circle into 3 equal parts.", "Each part is a third of 360°: 120°."], ["Bar model: 360° in 3 equal parts.", "360 ÷ 3 = 120."],
+                 "“3 equal angles share the full turn.”", [{"k": "barmodel", "mode": "share", "total": 360, "groups": 3, "each": "?", "answer": 120}, AN(120)])],
+    "wedo": [_pt([75], 285), _pt([100, 80, 110], 70), _ln(155, 75, 80),
+             _sup(["Paper circle: mark the 130° angle.", "The rest of the circle is much bigger than a right angle: 230°.", "50° is the rest of a straight line, not of a full turn."],
+                  ["Bar model: 360°, parts 130° and ?.", "Compare with a 180° bar: Tiny's 50° comes from 180."], "“Around a point is 360°, not 180°.”",
+                  [BM(360, [130, "?"], 230), AN(230)])],
+    "youdo": [_pt([60], 300), _pt([170], 190), _pt([90, 90, 90], 90), _pt([145, 70], 145), _ln(70, 30, 40),
+              _sup(["For each set, cut paper angles of those sizes (or use the angle tool).", "Put them around a dot. Do they fill the circle exactly?"],
+                   ["Add each set: 360, 300, 360, 360.", "Circle the sets that make 360."], "“Around a point means the sum is 360°.”",
+                   [{"k": "angle", "deg": 180, "split": 90}, AN(300), {"k": "angle", "deg": 360, "split": 200}]),
+              _pt([190, 65, 48], 57),
+              _sup(["Paper circle: mark the 220° angle. The rest is 140°.", "Fold the rest in half: 2 equal angles of 70°."],
+                   ["Bar model: 360°: 220° and 140°.", "Split 140 into 2 equal parts: 70 and 70."], "“Same letter, same size: share the rest equally.”",
+                   [BM(360, [220, "?", "?"], 70), AN(70)])],
+    "exit": [_pt([90, 90], 180), _pt([115, 95], 150)],
+})
+
+L["warm4_guides"] = [
+    gd(intro="In this box we multiply 8 × 7.", steps=["Find 8 × 5 = 40.", "Add 8 × 2 = 16.", "40 + 16 = 56."],
+       point="7 is 5 and 2, so 8 × 7 is 8 fives and 8 twos: 40 + 16 = 56.", ell="Frame: “8 groups of 7 is 56.”",
+       tier2="Multiplication chart: row 8, column 7.", watch="Writing 54 or 64. Response: “8 fives and 8 twos.”",
+       tools=[{"k": "multchart", "hit": [8, 7]}, {"k": "array", "rows": 8, "cols": 7, "split": 5, "showTotal": True}],
+       support=_sup(["Make 8 rows of 7 counters.", "Split each row: 5 and 2. 40 and 16.", "56."], ["Draw an 8 by 7 array split after 5 columns."],
+                    "“8 sevens is 8 fives and 8 twos.”", [{"k": "array", "rows": 8, "cols": 7, "split": 5, "showTotal": True}])),
+    gd(intro="In this box we find the perimeter of a rectangle.", steps=["The sides are 9, 4, 9, 4.", "9 + 4 + 9 + 4 = 26.", "Write 26 cm."],
+       point="Perimeter is the distance all the way around: 2 long sides and 2 short sides.", ell="Frame: “The perimeter is 26 cm.”",
+       tier2="Draw the rectangle on grid paper and label all 4 sides.", watch="Writing 13 (2 sides) or 36 (area). Response: “All 4 sides.”",
+       tools=[{"k": "grid", "cols": 11, "rows": 6}],
+       support=_sup(["Make the rectangle with cubes: 9 along, 4 up.", "Walk a finger around and count: 26."], ["Draw it. Write 9, 4, 9, 4 on the sides. Add."],
+                    "“Perimeter: all the way around.”", [{"k": "grid", "cols": 11, "rows": 6}])),
+    gd(intro="In this box we count tenths in 0.7.", steps=["0.7 is 7 tenths.", "Write 7."],
+       point="The first digit after the decimal point is the tenths: 0.7 is 7 tenths.", ell="Frame: “0.7 is 7 tenths.”",
+       tier2="Shade 7 parts of a tenths strip.", watch="Writing 70. Response: “Tenths, not hundredths.”",
+       tools=[{"k": "decimalgrid", "grid": 10, "shaded": 7}],
+       support=_sup(["Take a strip cut into 10 equal parts.", "Shade 7 parts: 7 tenths."], ["Place value chart O . t with 0 and 7."],
+                    "“Each part is 1 tenth.”", [{"k": "decimalgrid", "grid": 10, "shaded": 7}, {"k": "pvchart", "cols": ["O", "t"], "digits": "0.7"}])),
+    gd(intro="In this box we subtract 502 − 148.", steps=["Exchange: 502 is 4 hundreds, 9 tens, 12 ones.", "Ones 12 − 8 = 4. Tens 9 − 4 = 5. Hundreds 4 − 1 = 3.", "Write 354."],
+       point="502 has 0 tens, so we exchange 1 hundred for 10 tens, then 1 ten for 10 ones.", ell="Frame: “I exchange 1 hundred for 10 tens.”",
+       tier2="Count on from 148: 2 to 150, 350 to 500, 2 to 502: 354.", watch="Writing 446 (8 − 2). Response: “Top number first: 2 − 8, exchange.”",
+       tools=[{"k": "column", "op": "-", "a": 502, "b": 148}, {"k": "pvchart", "cols": ["H", "T", "O"], "digits": "502"}],
+       support=_sup(["Build 502 with base 10.", "Swap 1 hundred for 10 tens, 1 ten for 10 ones.", "Take away 148: 354 left."],
+                    ["Number line: 148 jump 2 to 150, 350 to 500, 2 to 502.", "2 + 350 + 2 = 354."], "“Find the difference: count up from 148.”",
+                    [{"k": "pvchart", "cols": ["H", "T", "O"], "digits": "502"}, {"k": "numberline", "from": 100, "to": 520, "step": 20, "open": True, "jumps": [[148, 150, "+ 2"], [150, 500, "+ 350"], [500, 502, "+ 2"]]}])),
+]
+for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g

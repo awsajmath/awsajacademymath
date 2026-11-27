@@ -195,3 +195,101 @@ for p, g in zip(L["exit"], [
 ]): p["guide"] = g
 # QA (g6): compose before decompose; the last We Do can move off the sheet, so keep the larger-triangle join on it
 L["wedo"][2], L["wedo"][3] = L["wedo"][3], L["wedo"][2]
+
+# ---- 26 Nov (qw7 b08): Visual / concrete support card on every problem, warm-up teacher wording and tools
+
+
+def S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def add_support(L, cards):
+    for sec, lst in cards.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, s in zip(L[sec], lst):
+            p["guide"] = str(p["guide"]) + _gd(support=s)
+
+
+PB = lambda pieces, outline=None: dict({"k": "patternblocks", "set": "blocks", "pieces": pieces}, **({"outline": outline} if outline else {}))
+TG = lambda outline=None: dict({"k": "tangram", "set": "tangram"}, **({"outline": outline} if outline else {}))
+GR = lambda c, r: {"k": "grid", "cols": c, "rows": r}
+
+
+def CNT(n, piece, big, tools):
+    return S([f"Lay {n} paper {piece}s on the picture, one on each piece.", "Lift them off one at a time and count.", f"Count: {n}."],
+             [f"Trace the {big}.", f"Color each {piece} a different color. Count the colors: {n}."],
+             f"“The dashed lines show where the pieces join. {n} {piece}s make the {big}.”", tools)
+
+
+add_support(L, {
+    "prereq": [
+        S(["Hold a square, a triangle and a rectangle block.", "Run a finger round each. Count the sides.", "Pick the one with 3 sides."], ["Draw a triangle.", "Number its 3 sides."],
+          "“3 straight sides: a triangle.”", [{"k": "shapes2d", "shapes": ["square", "triangle", "rectangle"], "show": ["sides"]}]),
+        S(["Lay a straw along each side of a rectangle card.", "Count the straws: 4."], ["Draw a rectangle.", "Number each side: 1, 2, 3, 4."],
+          "“A rectangle has 4 sides: 2 long and 2 short.”", [{"k": "shapes2d", "shape": "rectangle", "show": ["sides"]}]),
+        S(["Put a triangle, a square and a triangle block in a row.", "Put the 2 matching blocks together."], ["Draw the 3 shapes.", "Draw a line to join the 2 that are the same."],
+          "“Both have 3 sides: they are the same shape, triangles.”", [{"k": "shapes2d", "shapes": ["triangle", "square", "triangle"], "show": ["sides"]}]),
+    ],
+    "ido": [
+        S(["Give 2 paper triangles cut from 1 square.", "Turn one. Join the long sides, no gap.", "Count the new sides: 4, all the same."], ["Draw a square.", "Draw a line corner to corner: 2 triangles."],
+          "“The long sides join inside. The outside has 4 equal sides: a square.”", [TG("square"), SH("right triangle", "square")]),
+        CNT(6, "triangle", "hexagon", [PB(["triangle"] * 6, "hexagon")]),
+    ],
+    "wedo": [
+        S(["Give 2 paper squares.", "Join them side to side.", "Count the sides: 2 long, 2 short."], ["Draw 2 squares side by side.", "Trace round the outside: a rectangle."],
+          "“2 squares make a rectangle: the new shape is longer than it is tall.”", [PB(["square", "square"], "rectangle"), SH("square", "rectangle")]),
+        CNT(3, "square", "rectangle", [PB(["square"] * 3, "rectangle"), GR(3, 1)]),
+        S(["Give 2 paper triangles.", "Join the 2 short straight sides.", "Count the outside sides: 3."], ["Draw the 2 triangles joined.", "Trace round the outside. Count the sides: 3."],
+          "“The joined sides go inside. The outside has 3 sides: a larger triangle.”", [TG("triangle"), SH("right triangle", "triangle")]),
+        S(["Fold a paper square corner to corner.", "Cut along the fold.", "Count the pieces: 2 triangles."], ["Draw a square.", "Draw 1 line from corner to corner."],
+          "“A line from corner to corner cuts the square into 2 triangles.”", [TG("square"), SH("square", "right triangle")]),
+    ],
+    "youdo": [
+        S(["Give 2 paper rectangles, 2 squares long and 1 square tall.", "Put one on top of the other. Join the long sides."], ["Draw 2 long rectangles, one on top of the other.", "Trace round the outside: 4 equal sides."],
+          "“The 2 rectangles together are as tall as they are long: a square.”", [PB(["square"] * 4, "square"), SH("rectangle", "square")]),
+        CNT(2, "triangle", "square", [TG("square"), SH("square", "right triangle")]),
+        CNT(4, "square", "big square", [PB(["square"] * 4, "square"), GR(2, 2)]),
+        CNT(4, "triangle", "big triangle", [PB(["triangle"] * 4, "triangle"), SH("triangle")]),
+        S(["Fold a paper square in half, side to side.", "Cut along the fold.", "Count the pieces: 2 rectangles."], ["Draw a square.", "Draw 1 line across the middle."],
+          "“A line across the middle makes 2 rectangles, each long and thin.”", [SH("square", "rectangle"), GR(2, 2)]),
+        CNT(4, "square", "shape", [PB(["square"] * 4), GR(3, 2)]),
+        S(["Give 2 paper squares.", "Join them. Count the sides: 4."], ["Draw 2 squares side by side.", "Trace round the outside. Count the sides: 4."],
+          "“A triangle has 3 sides. This shape has 4: a rectangle. Tiny is wrong.”", [PB(["square", "square"], "rectangle"), SH("triangle", "rectangle")]),
+        CNT(4, "triangle", "rectangle", [GR(2, 1), SH("rectangle", "right triangle")]),
+    ],
+    "exit": [
+        S(["Give 2 paper triangles cut from a rectangle.", "Join the long sides."], ["Draw a rectangle.", "Draw 1 line from corner to corner."],
+          "“2 triangles joined on the long side make a rectangle.”", [SH("right triangle", "rectangle")]),
+        CNT(4, "square", "rectangle", [PB(["square"] * 4, "rectangle"), GR(4, 1)]),
+    ],
+})
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we take away 1 from 5.", steps=["Show 5 fingers.", "Put 1 finger down.", "Count: 4. Write 4."],
+        point="Taking away 1 leaves 1 less: 4.", ell="Frame: “5 take away 1 is 4.”",
+        tier2="Use 5 cubes. Take 1 off the table.", watch="Writing 6. Response: “Take away makes fewer.”",
+        tools=[{"k": "column", "op": "-", "a": 5, "b": 1}, {"k": "tenframe", "count": 5}],
+        support=S(["Put 5 cubes in a row.", "Take 1 off. Count what is left: 4."], ["Draw 5 dots.", "Cross out 1. Count the rest: 4."], "“5 take away 1 leaves 4.”",
+                  [{"k": "tenframe", "count": 5}, {"k": "fingers", "n": 4, "hide": True}])),
+    _gd(intro="In this box we find the smaller number: 19 or 14.", steps=["Both have 1 ten.", "Compare the ones: 9 and 4.", "4 is less, so circle 14."],
+        point="19 and 14 both have 1 ten, so the ones tell which is smaller.", ell="Frame: “14 is smaller than 19.”",
+        tier2="Find 14 and 19 on a number track.", watch="Circling 19. Response: “Which comes first when we count?”",
+        tools=[{"k": "compare", "a": 19, "b": 14}],
+        support=S(["Build 19 and 14 with a ten rod and cubes.", "Line up the rods. Compare the cubes: 9 and 4."], ["Draw a track 10 to 20.", "Ring 14 and 19. 14 comes first."],
+                  "“Same tens. 4 ones is fewer than 9 ones, so 14 is smaller.”", [{"k": "compare", "a": 19, "b": 14}, {"k": "numbertrack", "from": 10, "to": 20}])),
+    _gd(intro="In this box we compare 2 lines.", steps=["Look at the start of each line.", "Look at the ends.", "Circle the line that stops first: the top one."],
+        point="When the starts line up, the shorter line stops first.", ell="Frame: “The top line is shorter.”",
+        tier2="Lay a cube train along each line.", watch="Circling the longer line. Response: “Shorter means it stops first.”",
+        tools=[{"k": "unitmeasure", "items": [{"name": "top", "len": 5, "color": "red"}, {"name": "bottom", "len": 9, "color": "blue"}]}],
+        support=S(["Make 2 cube trains to match the lines.", "Line up the ends. Compare."], ["Draw 2 lines from the same start.", "Ring the one that stops first."],
+                  "“Line up the starts. The one that stops first is shorter.”",
+                  [{"k": "unitmeasure", "items": [{"name": "top", "len": 5, "color": "red"}, {"name": "bottom", "len": 9, "color": "blue"}], "units": True}])),
+    _gd(intro="In this box we count a full ten frame and 9 more.", steps=["A full frame is 10.", "Count on the 9: 11 to 19.", "Write 19."],
+        point="A full ten frame is 10, so we count on from 10.", ell="Frame: “10 and 9 is 19.”",
+        tier2="Put counters on 2 real ten frames.", watch="Writing 91. Response: “1 ten first, then 9: 19.”",
+        tools=[{"k": "tenframe", "count": 19, "frames": 2}],
+        support=S(["Fill 1 ten frame and put 9 on the next.", "Say 10, then count on: 11 to 19."], ["Draw a full frame and 9 dots.", "Write 10 under the full frame. Count on."],
+                  "“1 ten and 9 ones is 19.”", [{"k": "tenframe", "count": 19, "frames": 2}, {"k": "bundles", "tens": 1, "ones": 9}])),
+]

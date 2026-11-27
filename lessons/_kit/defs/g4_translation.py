@@ -25,8 +25,8 @@ def g(*shapes, dots=(), arrows=(), write=True, cols=11, rows=7, cell=40):
 WARM4 = [
     calc("7 × 8 =", "56", "Multiplication facts", "fluency"),
     calc("6 × 4 cm =", "24 cm", "Perimeter of regular polygons", "last week"),
-    Wm(big("Write 0.35 as a percent.") + big("{B} %"), "35%", "0.35 = ___ %", "Percentages", "last month"),
-    calc("3,456 + 2,378 =", "5,834", "Column addition", "last term"),
+    Wm(big("Write 0.35 as a fraction.") + big("{B}"), "35/100", "0.35 = ___", "Decimals", "last month"),
+    calc("456 + 378 =", "834", "Column addition", "last term"),
 ]
 
 L = dict(
@@ -108,7 +108,7 @@ L["guide"] = guide(
     dnm="move EVERY vertex the same amount, across first, then up or down. The shape does not turn, flip or change size.",
     model="A square grid with red arrows from one vertex: across, then up or down. Tracing paper to slide the shape.",
     avoid="Coordinates for the move (next step); rotating or reflecting the shape.",
-    strands=["multiplication facts (fluency)", "perimeter of regular polygons (last week)", "percentages (last month)", "column addition (last term)"],
+    strands=["multiplication facts (fluency)", "perimeter of regular polygons (last week)", "decimals (last month)", "column addition (last term)"],
     checks=["Counts squares between 2 points.", "Names a direction.", "Moves a point down."],
     gate="if moving one point is not secure, translate single points before whole shapes.",
     vocab=[("translate", "slide: no turn, no flip"), ("vertex", "a corner point"), ("left, right, up, down", "the 4 ways")],
@@ -141,7 +141,7 @@ attach(L, {
         N("In this problem we count squares.", "From A to B is 5 jumps along the grid line.", ["Put a finger on A.", "Count each jump to B: 5."],
           "Frame: “B is 5 squares right of A.”", "Count the jumps, not the dots.", "Writing 6. Response: “Start counting after A.”", tools=[GM("5 right", (1, 2), 8, 4)]),
         N("In this problem we name a direction.", "The arrow points to the left.", ["Look at the arrow head.", "Circle left."], "Frame: “It points left.”",
-          "Hold up your left hand (L shape).", "Circling right. Response: “Which hand makes the L?”", tools=[{"k": "turns"}]),
+          "Hold up your left hand (L shape).", "Circling right. Response: “Which hand makes the L?”", tools=[{"k": "turns", "start": "left", "hide": True}]),
         N("In this problem we move a point.", "Down 3 squares: 3 jumps down the grid line.", ["Put a finger on A.", "Count 3 jumps down.", "Mark the point."],
           "Frame: “I moved A 3 squares down.”", "Move a counter on the grid.", "Moving up. Response: “Down is toward you.”", tools=[GM("3 down", (3, 4), 6, 4)]),
     ],
@@ -185,7 +185,7 @@ attach(L, {
           tell="“Say the way, then the number.”", tools=[GM("2 left, 3 down", (6, 6), 11, 7)]),
         N("In this problem we circle all the translations.", "B and D are the same shape, same size, same way up. C is flipped.",
           ["1. Trace A.", "2. Slide it onto each shape.", "3. Circle the ones that fit without a flip."], "Frame: “B is a translation of A.”", "Use tracing paper.",
-          "Circling C. Response: “Did you have to flip the paper?”", tell="“Circle all. A translation never flips.”", tools=[{"k": "shapes2d"}]),
+          "Circling C. Response: “Did you have to flip the paper?”", tell="“Circle all. A translation never flips.”", tools=[{"k": "grid", "cols": 16, "rows": 6}]),
         N("In this problem there are 2 moves.", "4 right then 2 left is 2 right. 1 up then 3 down is 2 down.", ["1. Draw the first move on the grid.", "2. Draw the second move.", "3. Compare A with the end."],
           "Frame: “The whole move is 2 squares right and 2 squares down.”", "Move a counter on the vertex, one move at a time.", "Adding all the numbers (10). Response: “Left undoes right.”",
           tell="“Do one move at a time.”", reveals="Combines 2 translations. Skip if overloaded.", tools=[GM("4 right, 1 up, 2 left, 3 down", (2, 4), 11, 7)]),
@@ -195,8 +195,117 @@ attach(L, {
     ],
     "exit": [
         N("In this problem we translate a shape.", "Every vertex 5 right and 3 down.", ["Move every vertex."], "Read the question aloud.",
-          "Read aloud; no prompting.", "Shape changes size. Note it.", reveals="Slides the whole shape correctly."),
+          "Read aloud; no prompting.", "Shape changes size. Note it.", reveals="Slides the whole shape correctly.", tools=[GM("5 right, 3 down", (1, 6), 11, 7)]),
         N("In this problem we describe a translation.", "3 right and 4 down.", ["Use the same vertex."], "Read the question aloud.",
-          "Read aloud.", "Swapping up and down. Note it.", reveals="Describes a translation in words."),
+          "Read aloud.", "Swapping up and down. Note it.", reveals="Describes a translation in words.", tools=[GM("3 right, 4 down", (1, 6), 11, 7)]),
     ],
 })
+
+
+# ---- 27 Nov (QA qw7): Visual / concrete support card on every problem, warm-up wording and tools (pre-loaded)
+from lessons import _gd as _gd0
+
+
+def _sup(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _add_support(L, sup):
+    for sec, lst in sup.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, s in zip(L[sec], lst):
+            g = p.get("guide", "")
+            kw = dict(getattr(g, "kw", {}) or {})
+            if kw:
+                kw.setdefault("tools", s["tools"]); kw["support"] = s
+                p["guide"] = gd(**kw)
+            else:
+                p["guide"] = g + _gd0(support=s)
+
+
+def TS(shape, move):
+    """slide a cut-out shape: the concrete steps for one translation."""
+    return [f"Cut out the {shape} (or trace it) and put it on the grid on A.", f"Slide it {move}. Count each square out loud.",
+            "Do not turn or flip it. Draw round it."]
+
+
+def TV(move):
+    return ["Pick one vertex. Draw arrows from it: " + move + ".", "Do the same arrows from every vertex. Join the new dots."]
+
+
+_add_support(L, {
+    "prereq": [
+        _sup(["Put a counter on A.", "Hop it along the line to B. Count each hop: 5."], ["Draw small arcs over each square from A to B. Count the arcs."],
+             "“We count the jumps, not the dots.”", [GM("5 right", (1, 2), 8, 4)]),
+        _sup(["Stand up. Point left with your left hand (L shape).", "Point the same way as the arrow."], ["Draw the 4 arrows: left, right, up, down. Label each one."],
+             "“The arrow head shows the way.”", [{"k": "turns", "start": "left", "hide": True}]),
+        _sup(["Put a counter on A.", "Hop it 3 squares down. Count: 1, 2, 3."], ["Draw 3 short arrows down from A. Mark the end."],
+             "“Down is toward you on the page.”", [GM("3 down", (3, 4), 6, 4)]),
+    ],
+    "ido": [
+        _sup(["Put a counter on A.", "Hop 4 squares right, then 2 squares up.", "Mark where it lands."], ["Draw an arrow 4 right, then an arrow 2 up."],
+             "“Across first, then up or down.”", [GM("4 right, 2 up", (2, 2), 11, 7)]),
+        _sup(TS("square", "3 squares right"), TV("3 right"), "“Every vertex moves 3 right. The square stays the same.”", [GM("3 right", (1, 6), 11, 7)]),
+        _sup(["Put a counter on the top-left vertex of A.", "Slide it to the top-left vertex of B: count right, then down."], ["Draw the arrows from that vertex: 4 right, 2 down."],
+             "“Use the same vertex on A and on B.”", [GM("4 right, 2 down", (1, 6), 11, 7)]),
+    ],
+    "wedo": [
+        _sup(TS("triangle", "5 squares left"), TV("5 left"), "“Each vertex moves 5 left.”", [GM("5 left", (8, 6), 11, 7)]),
+        _sup(TS("rectangle", "2 squares right, then 3 squares down"), TV("2 right, then 3 down"), "“2 right and 3 down for every vertex.”", [GM("2 right, 3 down", (1, 6), 11, 7)]),
+        _sup(["Put a counter on one vertex of A.", "Slide it to the same vertex of B: 3 left, then 1 up."], ["Draw the arrows: 3 left, 1 up."],
+             "“B is to the left and up from A.”", [GM("3 left, 1 up", (7, 4), 11, 7)]),
+        _sup(["Cut out A. Slide it 3 squares right.", "Does it cover B? No: B is longer."], ["Draw arrows from each vertex of A to B. Count them: they are not all 3."],
+             "“A translation keeps the same size.”", [GM("3 right", (1, 6), 11, 7), {"k": "grid", "cols": 11, "rows": 7}]),
+    ],
+    "youdo": [
+        _sup(["Put a counter on A.", "Hop 3 right, then 1 down. Mark it."], ["Draw an arrow 3 right, then an arrow 1 down."], "“Across first, then down.”", [GM("3 right, 1 down", (2, 5), 11, 7)]),
+        _sup(TS("square", "4 squares left"), TV("4 left"), "“Every vertex moves 4 left.”", [GM("4 left", (6, 5), 11, 7)]),
+        _sup(["Put a counter on one vertex of A.", "Slide it to the same vertex of B. Count: 5."], ["Draw an arrow from a vertex of A to the same vertex of B."],
+             "“Count from the same vertex.”", [GM("5 right", (1, 6), 11, 7)]),
+        _sup(TS("triangle", "3 squares right, then 2 squares up"), TV("3 right, then 2 up"), "“Same move for every vertex.”", [GM("3 right, 2 up", (1, 4), 11, 7)]),
+        _sup(["Put a counter on one vertex of A.", "Slide it to the same vertex of B: 2 left, then 3 down."], ["Draw the arrows: 2 left, 3 down."],
+             "“Say the way, then the number.”", [GM("2 left, 3 down", (6, 6), 11, 7)]),
+        _sup(["Trace A on paper.", "Slide the paper onto B, C and D. No flipping.", "It fits B and D."], ["Color the short part of each shape. Is it in the same place as on A?"],
+             "“A translation slides. It never flips.”", [{"k": "grid", "cols": 16, "rows": 6}]),
+        _sup(["Put a counter on a vertex of A.", "Move 4 right, 1 up. Then 2 left, 3 down.", "Compare the end with the start: 2 right, 2 down."],
+             ["Draw both moves as arrows.", "Draw one arrow from the start to the end."], "“Left undoes right. Down undoes up.”", [GM("4 right, 1 up, 2 left, 3 down", (2, 4), 11, 7)]),
+        _sup(["Put a counter on a vertex of B.", "Slide it back to the same vertex of A: 3 left, 2 up."], ["Draw the arrows from B to A. They point the opposite way."],
+             "“Back is the same squares, the opposite way.”", [GM("3 left, 2 up", (4, 3), 11, 7)]),
+    ],
+    "exit": [
+        _sup(TS("shape", "5 squares right, then 3 squares down"), TV("5 right, then 3 down"), "“Move every vertex the same.”", [GM("5 right, 3 down", (1, 6), 11, 7)]),
+        _sup(["Put a counter on one vertex of A.", "Slide it to the same vertex of B: 3 right, then 4 down."], ["Draw the arrows: 3 right, 4 down."],
+             "“Use the same vertex.”", [GM("3 right, 4 down", (1, 6), 11, 7)]),
+    ],
+})
+
+L["warm4_guides"] = [
+    gd(intro="In this box we multiply 7 × 8.", steps=["Think 7 groups of 8.", "5 eights are 40. 2 eights are 16.", "40 + 16 = 56."],
+       point="7 × 8 is 7 groups of 8: 40 + 16 = 56.", ell="Frame: “7 groups of 8 is 56.”",
+       tier2="Read down the 8 column of the multiplication chart to row 7.", watch="Writing 54. Response: “5 eights and 2 eights.”",
+       tools=[{"k": "multchart", "col": 8, "hit": [7, 8]}],
+       support=_sup(["Make 7 rows of 8 counters.", "Count 5 rows: 40. Then 2 rows: 16. 56."], ["Draw a 7 by 8 array. Split it after 5 rows."],
+                    "“5 eights and 2 eights.”", [{"k": "array", "rows": 7, "cols": 8, "split": 5, "showTotal": True}])),
+    gd(intro="In this box we find the perimeter of a hexagon with sides of 4 cm.", steps=["A regular hexagon has 6 equal sides.", "6 × 4 cm = 24 cm.", "Write 24 cm."],
+       point="Perimeter is the distance all the way around. 6 equal sides of 4 cm: 6 × 4 = 24 cm.", ell="Frame: “The perimeter is 24 cm.”",
+       tier2="Count round a hexagon card in 4s.", watch="Writing 10 (6 + 4). Response: “6 sides, each 4 cm.”",
+       tools=[{"k": "shapes2d", "shape": "hexagon", "show": ["sides"]}],
+       support=_sup(["Make a hexagon with 6 straws of 4 cm.", "Lay the straws end to end on a ruler: 24 cm."], ["Draw a hexagon. Write 4 cm on each side. Count in 4s: 24."],
+                    "“Perimeter is all the way around.”", [{"k": "shapes2d", "shape": "hexagon", "show": ["sides"]}, {"k": "ruler", "unit": "cm", "length": 30, "start": 0, "end": 24}])),
+    gd(intro="In this box we write 0.35 as a fraction.", steps=["0.35 is 3 tenths and 5 hundredths.", "That is 35 hundredths.", "Write 35/100."],
+       point="The last digit is in the hundredths place, so 0.35 is 35 hundredths: 35/100.", ell="Frame: “0.35 is 35 hundredths.”",
+       tier2="Shade 35 squares on a hundred grid.", watch="Writing 35/10. Response: “Which place is the 5 in?”",
+       tools=[{"k": "decimalgrid", "shaded": 35}],
+       support=_sup(["Shade 35 small squares on a hundred grid: 3 columns and 5.", "Count the squares out of 100."], ["O t h chart: 0, 3, 5."],
+                    "“35 squares out of 100 is 35 hundredths.”", [{"k": "decimalgrid", "shaded": 35}, {"k": "pvchart", "cols": ["O", "t", "h"], "digits": "0.35"}])),
+    gd(intro="In this box we add 456 + 378.", steps=["Ones: 6 + 8 = 14. Write 4, regroup 1 ten.", "Tens: 5 + 7 + 1 = 13. Write 3, regroup 1 hundred.", "Hundreds: 4 + 3 + 1 = 8. Write 834."],
+       point="10 ones make 1 ten and 10 tens make 1 hundred, so we regroup twice.", ell="Frame: “10 ones make 1 ten.”",
+       tier2="Base 10 on a place value chart.", watch="Writing 7,214. Response: “Can a column hold 14?”",
+       tools=[{"k": "column", "op": "+", "a": 456, "b": 378}],
+       support=_sup(["Build 456 and 378 with base 10.", "Join the ones: 14, swap 10 for a ten. Join the tens: 13, swap 10 for a hundred.", "Count: 834."],
+                    ["Column method on grid paper with the regrouped 1s written small."], "“A column of 10 or more: regroup.”",
+                    [{"k": "column", "op": "+", "a": 456, "b": 378}])),
+]
+for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g

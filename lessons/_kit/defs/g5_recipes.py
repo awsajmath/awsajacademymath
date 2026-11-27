@@ -16,7 +16,7 @@ WARM4 = [
     calc("9 × 6 =", "54", "Multiplication facts", "fluency"),
     Wm(wq("Red : blue = 2 : 3. There are 10 red counters.") + fr("{B} blue counters"), "15",
        "Red : blue = 2 : 3. There are 10 red. How many blue?", "Ratio", "last week"),
-    Wm(wq("Complete.") + fr("2.5 kg = {B} g"), "2,500", "2.5 kg = ___ g", "Convert units", "last month"),
+    Wm(wq("Complete.") + fr("2 kg 500 g = {B} g"), "2,500", "2 kg 500 g = ___ g", "Convert units", "last month"),
     calc("1/2 of 30 =", "15", "Fractions of amounts", "last term"),
 ]
 
@@ -204,3 +204,102 @@ attach(L, {
           "Read the question aloud.", "Read aloud.", "Writing 4. Note it.", reveals="Uses a unit to find the greatest number."),
     ],
 })
+
+
+# ---------- 26 Nov additions (qw6): support card on every problem, warm-up guides with tools ----------
+from lessons import _gd
+
+
+def _sup(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return _gd(support=d)
+
+
+def _cards(kind, cards):
+    assert len(cards) == len(L[kind]), (kind, len(cards), len(L[kind]))
+    for p, c in zip(L[kind], cards):
+        p["guide"] = p.get("guide", "") + c
+
+
+def _tools(kind, i, tools):
+    """give a problem with no Tools row its pre-loaded tools (qw6)."""
+    import json as _j, html as _h
+    p = L[kind][i]
+    if 'class="gtools"' not in p.get("guide", "").split("<h4>")[0]:
+        p["guide"] = f'<div class="gtools" data-tools="{_h.escape(_j.dumps(tools))}"></div>' + p.get("guide", "")
+
+
+RTB = lambda rule, ins: {"k": "ruletable", "rule": rule, "inputs": ins, "outputs": ["?"] * len(ins)}
+_tools("prereq", 2, [{"k": "barmodel", "mode": "equal", "groups": 2, "each": 150, "total": "?", "answer": 300}])
+_tools("wedo", 1, [RTB("÷ 2", [12, 300])])
+_tools("wedo", 2, [RTB("× 2", [200, 2, 300])])
+_tools("wedo", 3, [RTB("× 3", [3, 6])])
+_tools("youdo", 4, [RTB("× 2", [3, 2, 150])])
+_tools("youdo", 7, [RTB("÷ 2", [8, 140, 4, 200])])
+_tools("exit", 0, [RTB("÷ 2", [10, 200, 360])])
+_tools("exit", 1, [{"k": "barmodel", "mode": "group", "total": 240, "each": 60, "groups": "?", "answer": 4}, RTB("× 4", [6, 60])])
+
+
+def SC_(frm, to, items, op, k, extra=None):
+    """support: scale a recipe. items = [(name, amount, unit)]"""
+    f = (lambda v: v * k) if op == "×" else (lambda v: v // k)
+    conc = [f"Lay out cards for the recipe for {frm}: " + ", ".join(f"{a:,} {u} {n}".replace("  ", " ") for n, a, u in items) + ".",
+            (f"{to} is {k} times {frm}: make {k} copies of every card." if op == "×" else f"{to} is {frm} shared into {k}: share every card into {k} equal parts."),
+            "Every ingredient: " + ", ".join(f"{f(a):,} {u} {n}".replace("  ", " ") for n, a, u in items) + "."]
+    if extra: conc.append(extra)
+    return _sup(conc, [f"Ratio table: {frm} in the top row, {to} below, {op} {k} on every column."],
+                f"“The recipe stays the same taste only if every ingredient is {op} {k}.”", [RTB(f"{op} {k}", [a for _, a, _ in items])])
+
+
+_cards("prereq", [
+    _sup(["Make 4 lemons and 1 apple with counters.", "Make 3 copies: 12 lemons, 3 apples."], ["Ratio table with × 3 on both columns."], "“× 3 on both sides.”", [RTB("× 3", [4, 1])]),
+    _sup(["Take 6 egg counters.", "Share them into 3 cakes: 2 each."], ["Bar of 6 in 3 parts."], "“Share the eggs equally.”", [{"k": "equalgroups", "groups": 3, "each": 2, "total": 6}]),
+    _sup(["Put 150 g on a scale (1 hundred, 5 tens with counters).", "Put another 150 g: 300 g."], ["Bar: 150 | 150 = 300."], "“Double means 2 times.”",
+         [{"k": "barmodel", "mode": "equal", "groups": 2, "each": 150, "total": "?", "answer": 300}]),
+])
+_cards("ido", [SC_("4 people", "8 people", [("onions", 2, ""), ("water", 600, "mL")], "×", 2),
+               _sup(["Take 4 carrot counters for 2 people.", "Share for 1 person: 2.", "Make 6 groups of 2: 12."], ["Ratio table: 2 → 1 (÷ 2) → 6 (× 6)."],
+                    "“Find 1 person first. Then multiply.”", [RTB("÷ 2", [2, 4]), RTB("× 6", [1, 2])]),
+               _sup(["Share 200 g flour (2 hundreds) for 4 people: 50 g each.", "10 people: 10 × 50 g = 500 g.", "Or: 8 people 400 g + 2 people 100 g = 500 g."],
+                    ["Bar of 200 in 4 parts of 50; then 10 parts of 50."], "“10 is 8 and 2. Add the 2 rows.”",
+                    [{"k": "barmodel", "mode": "equal", "groups": 10, "each": 50, "total": "?", "answer": 500}])])
+_cards("wedo", [SC_("2 people", "6 people", [("rice", 150, "g"), ("water", 300, "mL")], "×", 3),
+                SC_("12 people", "6 people", [("flour", 300, "g")], "÷", 2),
+                SC_("4 people", "8 people", [("flour", 200, "g"), ("eggs", 2, ""), ("milk", 300, "mL")], "×", 2, "Ali doubled the eggs but not the milk."),
+                SC_("3 people", "9 people", [("tomatoes", 6, "")], "×", 3)])
+_cards("youdo", [SC_("2 people", "4 people", [("chickpeas", 100, "g")], "×", 2),
+                 SC_("4 people", "8 people", [("flour", 200, "g"), ("eggs", 2, "")], "×", 2),
+                 SC_("4 people", "2 people", [("flour", 200, "g"), ("egg", 2, ""), ("milk", 300, "mL")], "÷", 2),
+                 SC_("4 cups", "12 cups", [("tea", 8, "g"), ("milk", 400, "mL")], "×", 3),
+                 SC_("3 people", "6 people", [("eggs", 2, ""), ("flour", 150, "g")], "×", 2),
+                 _sup(["Share 120 g butter for 4 people: 30 g each (or halve: 2 people 60 g).", "6 people = 4 people + 2 people: 120 + 60 = 180 g."],
+                      ["Bar of 120 in 4 parts of 30; add 2 more parts."], "“6 is 4 and 2. Add the rows.”",
+                      [{"k": "barmodel", "mode": "equal", "groups": 6, "each": 30, "total": "?", "answer": 180}]),
+                 _sup(["Put 200 g sugar as 4 bags of 50 g.", "Each 50 g bag makes 4 cakes.", "4 bags × 4 cakes = 16 cakes."], ["Bar of 200 in 4 parts of 50; 4 cakes under each."],
+                      "“How many recipes fit? Then how many cakes.”", [{"k": "barmodel", "mode": "group", "total": 200, "each": 50, "groups": "?", "answer": 4}]),
+                 SC_("8 waffles", "4 waffles", [("flour", 140, "g"), ("eggs", 4, ""), ("milk", 200, "mL")], "÷", 2, "Mo has only 70 mL milk, not 100 mL: false.")])
+_cards("exit", [SC_("10 flapjacks", "5 flapjacks", [("butter", 200, "g"), ("oats", 360, "g")], "÷", 2),
+                _sup(["Put 240 g as 4 bags of 60 g.", "Each bag makes 6 biscuits.", "4 × 6 = 24 biscuits."], ["Bar of 240 in parts of 60."], "“How many recipes fit?”",
+                     [{"k": "barmodel", "mode": "group", "total": 240, "each": 60, "groups": "?", "answer": 4}])])
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we use a times fact.", steps=["9 × 6: 10 × 6 = 60.", "Take away 1 six: 54."], point="9 sixes is 10 sixes take away 1 six.",
+        ell="Frame: “9 times 6 is ___.”", tier2="Multiplication chart: row 9, column 6.", watch="Writing 56.", tools=[{"k": "multchart", "row": 9, "col": 6}],
+        support=dict(concrete=["Make 9 rows of 6 counters.", "Count in 6s: 54."], visual=["Array 9 by 6."], say="“10 sixes is 60. 1 six less is 54.”",
+                     tools=[{"k": "array", "rows": 9, "cols": 6, "showTotal": True}])),
+    _gd(intro="In this box we use a ratio.", steps=["2 red to 10 red is × 5.", "3 blue × 5 = 15 blue."], point="For every 2 red there are 3 blue, so 5 groups of 2 red have 5 groups of 3 blue.",
+        ell="Frame: “For every 2 red there are 3 blue.”", tier2="Counters in groups of 2 red and 3 blue.", watch="Writing 11 (adding 1).",
+        tools=[RTB("× 5", [2, 3])],
+        support=dict(concrete=["Make groups of 2 red and 3 blue cubes until there are 10 red: 5 groups.", "Count the blue: 15."], visual=["Bar: red 2 parts, blue 3 parts, 5 in each."],
+                     say="“Same number of groups for both colors.”", tools=[{"k": "counters", "n": 25, "rows": 5}])),
+    _gd(intro="In this box we change kilograms to grams.", steps=["1 kg = 1,000 g.", "2 kg = 2,000 g.", "2,000 + 500 = 2,500 g."], point="Each kilogram is 1,000 grams.",
+        ell="Frame: “2 kg 500 g is ___ g.”", tier2="Conversion table.", watch="Writing 2,005 or 250.", tools=[{"k": "convert", "pair": "kg-g", "rows": [1, 2, 3]}],
+        support=dict(concrete=["Put 2 bags of 1 kg and a 500 g bag on a scale.", "1,000 + 1,000 + 500 = 2,500 g."], visual=["Number line 0 to 3,000 g in 500s."],
+                     say="“Each kilogram is 1,000 grams.”", tools=[{"k": "numberline", "from": 0, "to": 3000, "step": 500, "labels": "all", "marks": [2500]}])),
+    _gd(intro="In this box we find half of an amount.", steps=["Half: share into 2.", "30 ÷ 2 = 15."], point="1/2 means 1 of 2 equal parts.",
+        ell="Frame: “Half of 30 is ___.”", tier2="30 counters in 2 groups.", watch="Writing 60 or 28.", tools=[{"k": "barmodel", "mode": "share", "total": 30, "groups": 2, "each": "?", "answer": 15}],
+        support=dict(concrete=["Share 30 counters into 2 groups: 15."], visual=["Bar of 30 in 2 parts."], say="“2 equal parts.”",
+                     tools=[{"k": "barmodel", "mode": "share", "total": 30, "groups": 2, "each": "?", "answer": 15}])),
+]
+for w, g in zip(L["warm4"], L["warm4_guides"]): w["guide"] = g

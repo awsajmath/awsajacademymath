@@ -98,7 +98,7 @@ L["guide"] = guide(
     indep="Check every child's first ★ problem within 2 minutes. Counters and a 5s number line on every table. Read each problem aloud.",
     skip="Protect: grouping in 5s with counters and the matching fact. Leave the 2-step sticker problem (★★★) until the facts are secure.",
     exits=["20 ÷ 5 = 4 (groups of 5).", "40 ÷ 5 = 8 (shared into 5)."],
-    show="Show 35 ÷ 5 = 6. “Tiny says this. Count in 5s: is it right?” (7 jumps: 7.)",
+    show="Show 55 ÷ 5 = 10. “Tiny says this. Count in 5s: is it right?” (11 jumps: 11.)",
     stems="“___ × 5 = ___, so ___ ÷ 5 = ___.” “There are ___ groups of 5.” “Each group has ___.”",
     support="Counters, paper plates, 5 dh coins, a 5s number line, a multiplication chart.",
 )
@@ -141,7 +141,7 @@ attach(L, {
         N("In this problem we count groups.", "10 makes 2 groups of 5.", ["Count the groups: 2."], "Frame: “10 ÷ 5 = 2.”", "Counters.",
           "Writing 10. Response: “Count groups.”", tell="“Count the groups, not the counters.”", tools=[EG(2, 5)]),
         N("In this problem we count hands.", "Each hand is 5 fingers. 6 hands make 30, so 30 ÷ 5 = 6.", ["Count in 5s: 30.", "Count the hands: 6."],
-          "Frame: “6 × 5 = 30, so 30 ÷ 5 = 6.”", "Count real hands.", "Writing 30. Response: “How many hands?”", tell="“1 hand is 1 group of 5.”"),
+          "Frame: “6 × 5 = 30, so 30 ÷ 5 = 6.”", "Count real hands.", "Writing 30. Response: “How many hands?”", tell="“1 hand is 1 group of 5.”", tools=[EG(6, 5), NL(6)]),
         N("In this problem we divide.", "9 × 5 = 45, so 45 ÷ 5 = 9.", ["Count in 5s to 45.", "9 jumps."], "Frame: “9 × 5 = 45.”", "5s number line.",
           "Writing 8. Response: “Count the jumps again.”", tell="“Use a 5 times-table fact.”", tools=[NL(9)]),
         N("In this problem we share money.", "50 shared into 5 equal groups: 10 each.", ["Share into 5 groups.", "10 × 5 = 50.", "10 dirhams each."],
@@ -150,7 +150,7 @@ attach(L, {
         N("In this problem we use a fact family.", "6 × 5 = 30, so 30 ÷ 5 = 6.", ["6 × 5 = 30.", "30 ÷ 5 = 6."], "Frame: “6 × 5 = 30, so 30 ÷ 5 = 6.”",
           "Multiplication chart: the 5 column.", "Writing 5 for 30 ÷ 5. Response: “Use the fact above.”", tell="“The numbers are the same.”", tools=[MC5]),
         N("In this problem we choose a helpful fact.", "7 × 5 = 35 uses the same 3 numbers, so 35 ÷ 5 = 7.", ["Find the fact with 5 and 35.", "Circle a)."],
-          "Frame: “7 × 5 = 35 helps.”", "Read each fact aloud.", "Circling c). Response: “Division links to ×.”", tell="“Look for × 5.”"),
+          "Frame: “7 × 5 = 35 helps.”", "Read each fact aloud.", "Circling c). Response: “Division links to ×.”", tell="“Look for × 5.”", tools=[MC5, NL(7)]),
         N("In this problem there are 2 steps.", "25 ÷ 5 = 5 each. Each gives 2 away: 5 − 2 = 3.", ["Share: 25 ÷ 5 = 5.", "Take away 2: 3."],
           "Frame: “Each has 5. Then 5 − 2 = 3.”", "Act it out with 5 plates.", "Writing 23 (25 − 2). Response: “Share first.”",
           tell="“Step 1: share. Step 2: give away.”", reveals="2-step problem. Skip if overloaded.", tools=[EG(5, 5)]),
@@ -160,8 +160,96 @@ attach(L, {
     ],
     "exit": [
         N("In this problem we make groups of 5.", "20 in 5s: 4 groups.", ["Count in 5s to 20.", "4."], "Read the question aloud.", "Read aloud; no prompting.",
-          "Writing 5. Note it.", reveals="Grouping into 5s."),
+          "Writing 5. Note it.", reveals="Grouping into 5s.", tools=[EG(4, 5), NL(4)]),
         N("In this problem we share into 5 groups.", "40 shared by 5: 8 each.", ["8 × 5 = 40.", "8."], "Read the question aloud.", "Read aloud.",
-          "Writing 5. Note it.", reveals="Sharing into 5 groups."),
+          "Writing 5. Note it.", reveals="Sharing into 5 groups.", tools=[{"k": "barmodel", "mode": "share", "total": 40, "groups": 5, "each": "?"}]),
     ],
 })
+
+# 26 Nov (Tim): a visual / concrete support card on every problem and teacher wording + tools for each warm-up box.
+from lessons import _gd  # noqa: E402
+
+
+def S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return _gd(support=d)
+
+
+def GRP(t):
+    """groups OF 5: make groups of 5 counters, count the groups."""
+    n = t // 5
+    return S([f"Count out {t} counters.", "Put them on plates, 5 on each plate.", f"Count the plates: {n}."],
+             [f"Draw a number line 0 to {t}.", f"Draw jumps of 5 to {t}.", f"Count the jumps: {n}."],
+             f"“{t} makes {n} groups of 5. {n} × 5 = {t}, so {t} ÷ 5 = {n}.”", [EG(n, 5), NL(n)])
+
+
+def SHR(t, unit="counters"):
+    """sharing INTO 5 groups: deal one at a time, count one group."""
+    n = t // 5
+    return S([f"Take {t} {unit} and 5 plates.", "Deal 1 to each plate, again and again.", f"Count 1 plate: {n}."],
+             ["Draw a bar in 5 equal parts.", f"Write {t} over the whole bar.", f"Each part is {n}: {n} × 5 = {t}."],
+             f"“{t} shared into 5 equal groups is {n} in each group.”", [{"k": "barmodel", "mode": "share", "total": t, "groups": 5, "each": "?"}, EG(5, n)])
+
+
+SUP = {
+    "prereq": [
+        S(["Hold up hands: 5 fingers each.", "Count the hands in 5s: 5, 10, 15, 20, 25."], ["Point to 5, 10, 15 on a 5s number line.", "Jump 5 more: 20."],
+          "“Each jump is 5 more.”", [NL(5), {"k": "hundred", "multiples": 5}]),
+        S(["Make 4 towers of 5 cubes.", "Count in 5s: 5, 10, 15, 20."], ["Draw 4 rows of 5 dots.", "Count each row in 5s."], "“4 groups of 5 is 20.”", [ARR(4, 5), EG(4, 5)]),
+        S(["Put 15 counters on 3 plates, 5 each.", "Touch each plate: 1, 2, 3."], ["Circle each group of 5 in the picture.", "Count the circles."], "“Each plate is 1 group of 5.”", [EG(3, 5)]),
+    ],
+    "ido": [GRP(15), SHR(10), GRP(30)],
+    "wedo": [
+        S(["Take 25 dirhams in 5 dh coins.", "Count in 5s as you touch each coin: 5, 10, 15, 20, 25.", "Count the coins: 5."],
+          ["Draw 5 circles. Write 5 dh in each.", "Count in 5s to 25."], "“Each coin is 5 dh. 5 coins make 25 dirhams.”", [{"k": "coins", "coins": [5, 5, 5, 5, 5]}, NL(5)]),
+        S(["Build 4 rows of 5 cubes.", "Count all: 20.", "Count the rows: 4."], ["Draw a 4 by 5 array.", "Ring each row of 5."], "“4 rows of 5 is 20, so 20 split into rows of 5 is 4 rows.”", [ARR(4, 5)]),
+        S(["Make groups of 5 counters until you have 35.", "Count the groups: 7, not 6."], ["Draw jumps of 5 on a number line to 35.", "Count the jumps: 7."],
+          "“6 jumps of 5 only reach 30. We need 1 more jump.”", [NL(7), EG(7, 5)]),
+    ],
+    "youdo": [
+        GRP(10),
+        S(["Ask 6 children to hold up 1 hand each.", "Count the fingers in 5s to 30.", "Count the hands: 6."], ["Draw 6 hands as 6 circles with 5 inside.", "Count in 5s."],
+          "“Each hand is 1 group of 5. 6 hands are 30 fingers.”", [EG(6, 5), NL(6)]),
+        GRP(45),
+        SHR(50, "dirhams in 10 dh coins"),
+        S(["Make 6 towers of 5 cubes: 30.", "Now count how many towers make 30: 6."], ["Draw 6 rows of 5 dots.", "Write 6 × 5 = 30 and 30 ÷ 5 = 6 under it."],
+          "“The same 3 numbers make both facts.”", [ARR(6, 5), MC5]),
+        S(["Make 7 groups of 5 counters.", "Count all: 35.", "Read each fact: which one has 5 and 35?"], ["Draw 7 jumps of 5 to 35.", "Ring the fact 7 × 5 = 35."],
+          "“7 groups of 5 make 35, so 35 split into 5s is 7.”", [MC5, NL(7)]),
+        S(["Share 25 stickers (or cubes) onto 5 plates: 5 each.", "Take 2 off 1 plate.", "Count what is left: 3."],
+          ["Draw a bar of 25 in 5 parts: 5 in each.", "Cross out 2 from one part: 3 left."], "“First share, then take away from 1 child.”",
+          [{"k": "barmodel", "mode": "share", "total": 25, "groups": 5, "each": "?"}, EG(5, 5)]),
+        S(["Make each fact with counters in groups of 5.", "20: 4 groups (true). 50: 10 groups (true).", "15: 3 groups, not 5. 40: 8 groups, not 9."],
+          ["Count the jumps of 5 on a number line for each fact.", "Tick the true ones."], "“Count the groups of 5. Does it match?”", [NL(10), MC5]),
+    ],
+    "exit": [GRP(20), SHR(40, "pencils")],
+}
+for sec, cards in SUP.items():
+    assert len(cards) == len(L[sec]), sec
+    for p, c in zip(L[sec], cards): p["guide"] = p.get("guide", "") + c
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we take 3 from 10.", steps=["Start at 10.", "Count back 3: 9, 8, 7.", "Write 7."], point="Taking away 3 from 10 leaves 7, because 7 and 3 make 10.",
+        ell="Frame: “10 − 3 = 7.”", tier2="Show 10 fingers; fold down 3.", watch="Writing 8 (counting 10 as a jump). Response: “Say the numbers you jump to.”",
+        tools=[{"k": "tenframe", "count": 10}],
+        support=dict(concrete=["Fill a ten frame with 10 counters.", "Take away 3.", "Count what is left: 7."], visual=["Draw 10 dots. Cross out 3.", "Count the rest."],
+                     say="“7 and 3 make 10, so 10 take away 3 is 7.”", tools=[{"k": "tenframe", "count": 10}, {"k": "numberline", "from": 0, "to": 10, "jumps": [[10, 7, "−3"]]}])),
+    _gd(intro="In this box we halve 12.", steps=["Share 12 onto 2 plates.", "1 each, again and again.", "6 on each plate."], point="12 shared into 2 equal groups is 6, because 6 + 6 = 12.",
+        ell="Frame: “12 ÷ 2 = 6.”", tier2="Give 12 cubes and 2 plates.", watch="Writing 10 (taking 2 away). Response: “Share into 2 equal groups.”",
+        tools=[{"k": "equalgroups", "groups": 2, "each": 6, "total": 12}],
+        support=dict(concrete=["Take 12 cubes and 2 plates.", "Deal 1 to each plate until none are left.", "Count 1 plate: 6."],
+                     visual=["Draw 2 circles.", "Draw dots in turn until 12 are drawn.", "Count 1 circle."], say="“Double 6 is 12, so half of 12 is 6.”",
+                     tools=[{"k": "equalgroups", "groups": 2, "each": 6, "total": 12}, {"k": "tenframe", "count": 6, "count2": 6}])),
+    _gd(intro="In this box we count 10 dh coins.", steps=["Touch each coin.", "Count in 10s: 10, 20, 30.", "Write 30."], point="Each coin is worth 10, so we count in 10s, not in 1s.",
+        ell="Frame: “I have 30 dirhams.”", tier2="Give real or paper 10 dh coins.", watch="Writing 3 (the number of coins). Response: “How much is each coin worth?”",
+        tools=[{"k": "coins", "coins": [10, 10, 10]}],
+        support=dict(concrete=["Take 3 paper 10 dh coins.", "Touch and count in 10s: 10, 20, 30."], visual=["Draw a number line 0 to 30.", "Jump 10 for each coin."],
+                     say="“1 coin is 10 dirhams. 3 coins are 30 dirhams.”", tools=[{"k": "coins", "coins": [10, 10, 10]}, {"k": "numberline", "from": 0, "to": 30, "step": 10}])),
+    _gd(intro="In this box we count in 10s.", steps=["Read 40, 50, 60.", "10 more is 70."], point="Counting in 10s adds 1 ten each time: 6 tens, then 7 tens.",
+        ell="Count aloud with a clap on each number.", tier2="Lay down ten rods: 4, 5, 6, 7 rods.", watch="Writing 61. Response: “We count in 10s.”",
+        tools=[{"k": "bundles", "tens": 7, "ones": 0}],
+        support=dict(concrete=["Lay down 6 ten rods: 60.", "Add 1 more rod.", "Count the rods in 10s: 70."], visual=["On a 100 square, point down the 10s column.", "60, then 70."],
+                     say="“1 more ten makes 7 tens: 70.”", tools=[{"k": "bundles", "tens": 7, "ones": 0}, {"k": "hundred", "multiples": 10}])),
+]
+for w, g in zip(L["warm4"], L["warm4_guides"]): w["guide"] = g

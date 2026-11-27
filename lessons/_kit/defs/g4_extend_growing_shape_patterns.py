@@ -30,9 +30,9 @@ L = dict(
              high=dict(q=f'Make 85¢ with the fewest coins. How many coins?<p class="big">{SBOX}</p>', a="4 (3 quarters and 1 dime)", slide="Make 85¢ with the fewest coins. How many coins? ___")),
     ],
     prereq=[
-        dict(q=f'How many squares? {fig(SHAPES["L"](2), s=24)}<p class="big">{SBOX}</p>', a="5", slide="How many squares?"),
-        dict(q=f'What comes next? {strack(["5", "7", "9", None], cw=54, ch=50, fs=24, gap=10)}', a="11", slide="5, 7, 9, ___"),
-        dict(q=f'Circle, triangle, circle, triangle, …{choices(["circle", "triangle"])}', a="circle", slide="Circle, triangle, circle, triangle, ___?"),
+        dict(q=f'Count the squares. {fig(SHAPES["L"](2), s=24)}<p class="big">{SBOX}</p>', a="5", slide="How many squares?"),
+        dict(q=f'Write the next number. {strack(["5", "7", "9", None], cw=54, ch=50, fs=24, gap=10)}', a="11", slide="5, 7, 9, ___"),
+        dict(q=f'Circle the next shape: circle, triangle, circle, triangle, …{choices(["circle", "triangle"])}', a="circle", slide="Circle, triangle, circle, triangle, ___?"),
     ],
     intro=dict(
         vocab=[("step", "one picture in the pattern"), ("growing pattern", "each step gets bigger by the same rule"),
@@ -45,17 +45,17 @@ L = dict(
         dict(wide=True, prompt="Draw step 4. How many squares?", svg=P(SR("L", 3, show_new=True), step_table([3, 5, 7, None])),
              a="Step 4 has 9 squares (adds 2: one on top, one on the right)",
              notes="SAY: 'Count each step: 3, 5, 7.' Point to the orange squares: 'Each step adds 2: one going up, one going right.' Draw step 4: a column of 5 and a row of 5 sharing the corner square. Count: 9. SAY: 'Each step adds 2 squares. Step 4 has 9 squares.'"),
-        dict(prompt="Where are the new squares? Find step 4 and step 5.", svg=P(SR("rect2", 3, show_new=True, draw_next=False), step_table([2, 4, 6, None, None], cw=60)),
+        dict(prompt="Where are the new squares? Find step 4 and step 5.", svg=P(SR("rect2", 3, s=28, show_new=True, draw_next=False), step_table([2, 4, 6, None, None], cw=60)),
              a="Each step adds a column of 2. Step 4: 8, step 5: 10",
              notes="THINK ALOUD: 'The orange squares are a new column of 2.' Count on in 2s: 8, 10. ASK: 'What do you notice?' (Step × 2: step 5 has 10.)"),
-        dict(prompt="Find step 4.", svg=P(SR("plus", 3, s=16, show_new=True, draw_next=False), step_table([5, 9, 13, None], cw=60)),
+        dict(prompt="Find step 4.", svg=P(SR("plus", 3, s=20, show_new=True, draw_next=False), step_table([5, 9, 13, None], cw=60)),
              a="Adds 4 each step (one on each arm). Step 4: 17",
              notes="SAY: 'One new square on each of the 4 arms.' 13 + 4 = 17. ASK: 'Can you see the 4 arms in the number?'"),
     ],
     wedo=[
         dict(prompt="Draw step 4. Complete the table.", svg=P(SR("line", 3, a=1, b=1, s=30), step_table([2, 3, 4, None], cw=60)), a="Step 4 has 5 squares (adds 1)",
              notes="Partner A draws step 4; partner B counts and writes. Both say: 'Each step adds 1 square. Step 4 has 5 squares.'"),
-        dict(prompt="How many are added each step?", svg=P(SR("stair", 3, s=20, show_new=True, draw_next=False), step_table([1, 3, 6, None], cw=60)),
+        dict(prompt="How many are added each step?", svg=P(SR("stair", 3, s=28, show_new=True, draw_next=False), step_table([1, 3, 6, None], cw=60)),
              a="+ 2, then + 3, then + 4: step 4 has 10",
              notes="ASK: 'Is the same number added every time?' (No: 2, then 3.) SAY: 'This pattern grows by one more each step. Step 4 adds 4: 10.'"),
         dict(prompt="Use the plus pattern. Complete the table.", svg=step_table([5, 9, 13, None, None], cw=64), a="17, 21",
@@ -68,12 +68,12 @@ L = dict(
         dict(stars=1, prompt="Draw step 4. How many squares?", svg=SR("line", 3, a=2, b=-1, s=30, gap=24), work=S("Step 4 has □ squares."), a="7 (adds 2)"),
         dict(stars=1, prompt="Draw step 4. How many squares?", svg=SR("rect2", 3, s=24), work=S("Step 4 has □ squares."), a="8 (adds 2)"),
         dict(stars=1, prompt="Complete the table.", svg=P(SR("line", 3, a=4, b=0, s=16, draw_next=False), step_table([4, 8, 12, None], cw=60)), a="Step 4: 16"),
-        dict(stars=2, prompt="Complete the table.", svg=P(SR("rect3", 3, s=18, draw_next=False), step_table([3, 6, None, None, None], cw=56)), a="9, 12, 15 (adds 3)"),
+        dict(stars=2, prompt="Complete the table.", svg=P(SR("rect3", 3, s=26, draw_next=False), step_table([3, 6, None, None, None], cw=56)), a="9, 12, 15 (adds 3)"),
         dict(stars=2, prompt="Complete the table.", svg=P(SR("line", 3, a=2, b=-1, s=26, draw_next=False), step_table([1, 3, 5, None, None], cw=56)), a="7, 9 (adds 2)"),
-        dict(stars=2, prompt="How many squares in step 4?", svg=P(SR("T", 3, s=16, show_new=True, draw_next=False), step_table([4, 7, 10, None], cw=60)), a="13 (adds 3)"),
+        dict(stars=2, prompt="How many squares in step 4?", svg=P(SR("T", 3, s=20, show_new=True, draw_next=False), step_table([4, 7, 10, None], cw=60)), a="13 (adds 3)"),
         dict(stars=3, prompt="Use the L pattern (3, 5, 7, …). Which step has 15 squares?", svg=SR("L", 2, s=20, draw_next=False),
              work=S("Step □ has 15 squares."), a="Step 7 (3, 5, 7, 9, 11, 13, 15)"),
-        dict(stars=3, prompt="The staircase grows 1, 3, 6, 10, … How many squares in step 5?", svg=SR("stair", 4, s=16, show_new=True, draw_next=False),
+        dict(stars=3, prompt="The staircase grows 1, 3, 6, 10, … How many squares in step 5?", svg=SR("stair", 4, s=24, show_new=True, draw_next=False),
              work=S("Step 5 has □ squares."), a="15 (adds 2, 3, 4, then 5)"),
     ],
     exit=[
@@ -228,12 +228,12 @@ swap(L, "youdo", 4, dict(stars=2, prompt="Step 1 has 4 squares. Each step adds 3
 upgrade28(L,
     warm4=[
         Wm(calc("9 × 6 ="), "54", "9 × 6 = ___", "Times facts", "fluency", calc=True),
-        Wm(calc("34 × 20 ="), "680", "34 × 20 = ___", "Multiply", "last week", calc=True),
+        Wm(f'Write the time 25 minutes after 6:30.{fr("{B}")}', "6:55", "What time is 25 minutes after 6:30?", "Time", "last week"),
         Wm(f'Circle the smaller fraction.{mc(["2/3", "2/9"])}', "2/9", "Which is smaller: 2/3 or 2/9?", "Fractions", "last month"),
         Wm(f'Write in digits: forty thousand, seventy-five.{fr("{B}")}', "40,075", "Write in digits: forty thousand, seventy-five.", "Place value", "last term"),
     ],
     student_intro="In this lesson we will find what is added each step. We use it to draw and count the next steps.",
-    warm_tier2="Multiplication chart for boxes 1 and 2; fraction strips for box 3; place value chart for box 4.",
+    warm_tier2="Multiplication chart for box 1; a clock for box 2; fraction strips for box 3; place value chart for box 4.",
     intros=dict(
         prereq=["In this problem we count the squares.", "In this problem we find the next number.", "In this problem we find the next shape."],
         ido=["In this problem we draw step 4 of the L pattern.", "In this problem we find where the new squares go.", "In this problem we find step 4 of the plus pattern."],
@@ -253,3 +253,62 @@ upgrade28(L,
         exit=[[RT("× 3 - 1"), GR], [RT("× 2 + 1", (1, 2, 3, 4, 5))]]))
 from defs._yb28 import fillpics
 fillpics(L)
+
+
+# ---------- QA qw5 b03 (27 Nov): Visual / concrete support card on every problem, warm-up notes + tools (Tim, 25 Nov 1-3)
+def SP(concrete, visual, say, tools):
+    return dict(concrete=concrete, visual=visual, say=say, tools=tools)
+
+
+def TILES(rule, steps, n):
+    return ["Build steps " + ", ".join(str(i) for i in range(1, steps + 1)) + " with square tiles.", "Add the new tiles in another color.", rule, f"Count: {n}."]
+
+
+SUPP = {
+    "prereq": [SP(["Build the L with 5 tiles.", "Move each tile to a line as you count."], ["Number each square in the picture 1 to 5."], "“Touch each square once.”", [GR]),
+               SP(["Hop a counter on a number track: 5, 7, 9.", "Hop 2 more: 11."], ["Draw jumps of + 2 on a number line."], "“It adds 2 each time.”", [{"k": "numberline", "from": 0, "to": 12, "jumps": [[5, 7, "+ 2"], [7, 9, "+ 2"], [9, 11, "+ 2"]]}]),
+               SP(["Lay real shapes: circle, triangle, circle, triangle.", "Say the pattern and put the next one."], ["Ring each circle, triangle pair."], "“The unit circle, triangle repeats.”", [{"k": "patternmaker", "pattern": "AB", "repeats": 2, "blanks": 1}])],
+    "ido": [SP(TILES("Add 1 tile on top and 1 on the right.", 4, 9), ["Color the new squares orange in each step.", "Table: 3, 5, 7, 9."], "“The same L, 1 more up and 1 more right.”", [RT("× 2 + 1"), GR]),
+            SP(TILES("Add a new column of 2.", 5, 10), ["Ring each column of 2.", "Count in 2s: 2, 4, 6, 8, 10."], "“Each step adds a column of 2.”", [RT("× 2", (1, 2, 3, 4, 5)), GR]),
+            SP(TILES("Add 1 tile to the end of each of the 4 arms.", 4, 17), ["Color the 4 new squares orange.", "13 + 4 = 17."], "“4 arms, 1 new square on each.”", [RT("× 4 + 1"), GR])],
+    "wedo": [SP(TILES("Add 1 tile to the row.", 4, 5), ["Draw step 4: a row of 5."], "“Each step adds 1.”", [RT("+ 1"), GR]),
+             SP(TILES("Add a new column, 1 taller each time.", 4, 10), ["Write the jumps under the table: + 2, + 3, + 4."], "“The amount added grows by 1.”", [{"k": "numberline", "from": 0, "to": 10, "jumps": [[1, 3, "+ 2"], [3, 6, "+ 3"], [6, 10, "+ 4"]]}, GR]),
+             SP(["Build the plus with tiles: 5, 9, 13.", "Add 4 tiles, then 4 more."], ["Hop in 4s on a number line: 13, 17, 21."], "“Add 4 each step.”", [{"k": "numberline", "from": 5, "to": 21, "step": 1, "jumps": [[13, 17, "+ 4"], [17, 21, "+ 4"]]}]),
+             SP(["Build steps 1 to 3 with 2 rows of cubes.", "Step 10: 2 rows of 10 cubes."], ["Draw step 10 as 2 rows of 10.", "Count in 2s or 10s: 20."], "“Step 10 has 2 rows of 10: 20.”", [RT("× 2", (1, 2, 3, 10)), {"k": "array", "rows": 2, "cols": 10, "showTotal": True}])],
+    "youdo": [SP(TILES("Add 2 tiles to the row.", 4, 7), ["Draw a row of 7 squares."], "“Each step adds 2.”", [RT("× 2 - 1"), GR]),
+              SP(["Build steps 1 to 5 with 2 rows of cubes.", "Count each: 2, 4, 6, 8, 10."], ["Write the table to step 5.", "Check each sentence with the table."], "“Adding 2 to an even number gives an even number.”", [RT("× 2", (1, 2, 3, 4, 5)), GR]),
+              SP(TILES("Add 4 tiles to the row.", 4, 16), ["Hop in 4s: 4, 8, 12, 16."], "“Each step adds 4.”", [RT("× 4"), GR]),
+              SP(["Build 3 rows of cubes: 3, 6.", "Add a column of 3 each time: 9, 12, 15."], ["Count in 3s on a number line."], "“Each step adds a column of 3.”", [RT("× 3", (1, 2, 3, 4, 5)), GR]),
+              SP(["Start with 4 counters.", "Add 3 counters 3 times: 7, 10, 13."], ["Number line: start at 4, 3 jumps of 3."], "“Step 1 to step 4 is 3 jumps.”", [{"k": "numberline", "from": 0, "to": 16, "jumps": [[4, 7, "+ 3"], [7, 10, "+ 3"], [10, 13, "+ 3"]]}]),
+              SP(TILES("Add 1 tile to each end of the top and 1 at the bottom.", 4, 13), ["Color the 3 new squares orange.", "10 + 3 = 13."], "“3 new squares each step.”", [RT("× 3 + 1"), GR]),
+              SP(["Build the L steps with tiles, 2 more each time.", "Keep going until 15 tiles: step 7."], ["Make a table: 3, 5, 7, 9, 11, 13, 15.", "Read the step under 15."], "“Count the steps until 15.”", [RT("× 2 + 1", (1, 2, 3, 4, 5, 6, 7))]),
+              SP(["Build the staircase: 1, 3, 6, 10.", "Add a new column of 5: 15."], ["Write the jumps: + 2, + 3, + 4, + 5."], "“Each new column is 1 taller.”", [{"k": "numberline", "from": 0, "to": 15, "jumps": [[1, 3, "+ 2"], [3, 6, "+ 3"], [6, 10, "+ 4"], [10, 15, "+ 5"]]}, GR])],
+    "exit": [SP(TILES("Add 3 tiles to the row.", 4, 11), ["Draw a row of 11."], "“Each step adds 3.”", [RT("× 3 - 1"), GR]),
+             SP(["Start with 3 counters.", "Add 2 counters 4 times: 5, 7, 9, 11."], ["Fill the table step by step."], "“Add 2 for each step.”", [RT("× 2 + 1", (1, 2, 3, 4, 5))])],
+}
+for sec, cards in SUPP.items():
+    assert len(cards) == len(L[sec])
+    for p, c in zip(L[sec], cards):
+        p["guide"] = p["guide"] + _gd(support=c)
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we multiply 9 by 6.", steps=["Think 10 × 6 = 60.", "Take away 1 six: 54."], point="9 × 6 is 1 six less than 10 × 6.",
+        ell="Frame: “9 groups of 6 is ___.”", tier2="Multiplication chart, column 6.", watch="Writing 56. Response: “60 take away 6.”",
+        tools=[{"k": "multchart", "col": 6, "hit": [9, 6]}, {"k": "array", "rows": 9, "cols": 6, "showTotal": True}],
+        support=SP(["Make 9 rows of 6 counters.", "Add 1 row: 60. Take it away: 54."], ["Draw a 10 by 6 array. Cross out 1 row."], "“9 sixes is 10 sixes take away 6.”", [{"k": "array", "rows": 9, "cols": 6}])),
+    _gd(intro="In this box we find the time 25 minutes after 6:30.", steps=["Start at 6:30.", "Count on 25 minutes in 5s.", "6:55."], point="Minutes count on round the clock: 30 + 25 = 55 minutes past 6.",
+        ell="Frame: “25 minutes after 6:30 is ___.”", tier2="Clock tool.", watch="Writing 6:25 or 7:05. Response: “Count on from 30.”",
+        tools=[{"k": "clock", "time": "6:30", "to": "6:55"}],
+        support=SP(["Set a clock to 6:30.", "Move the minute hand 5 jumps of 5 minutes."], ["Time line from 6:30: + 25 minutes."], "“Each number on the clock is 5 minutes.”", [{"k": "clock", "time": "6:30", "to": "6:55"}])),
+    _gd(intro="In this box we compare 2/3 and 2/9.", steps=["Both have 2 parts.", "Ninths are smaller parts than thirds.", "Circle 2/9."], point="With the same numerator, more equal parts means smaller parts.",
+        ell="Frame: “___ is smaller because ___.”", tier2="Fraction strips: thirds and ninths.", watch="Circling 2/3 (3 is smaller). Response: “Which parts are smaller?”",
+        tools=[{"k": "fractionlines", "dens": [3, 9], "marks": ["2/3", "2/9"]}],
+        support=SP(["Lay 2 third strips and 2 ninth strips.", "The ninths are shorter."], ["Draw 2 bars the same length: thirds and ninths. Shade 2 of each."], "“More parts, smaller parts.”", [{"k": "fractionbar", "den": 3, "shaded": 2}, {"k": "fractionbar", "den": 9, "shaded": 2}])),
+    _gd(intro="In this box we write forty thousand, seventy-five in digits.", steps=["4 ten thousands.", "0 thousands, 0 hundreds.", "7 tens, 5 ones: 40,075."], point="Each place needs a digit: zeros hold the empty places.",
+        ell="Frame: “4 ten thousands, 7 tens, 5 ones.”", tier2="Place value chart.", watch="Writing 4,075 or 400,075. Response: “Put a digit in every place.”",
+        tools=[{"k": "pvchart", "digits": "40,075", "cols": ["TTh", "Th", "H", "T", "O"]}],
+        support=SP(["Put 4 counters in TTh, 7 in T, 5 in O.", "Write 0 under the empty columns."], ["Draw the chart. Write each digit in its column."], "“Zero says: nothing in this place.”", [{"k": "pvchart", "digits": "40,075", "cols": ["TTh", "Th", "H", "T", "O"]}])),
+]
+for w, g in zip(L["warm4"], L["warm4_guides"]):
+    w["guide"] = g
+

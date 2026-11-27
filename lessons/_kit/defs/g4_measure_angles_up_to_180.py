@@ -15,9 +15,9 @@ DEG = big("{B}°")
 
 WARM4 = [
     calc("9 × 6 =", "54", "Multiplication", "fluency"),
-    Wm(wq("Is the angle acute or obtuse?", angle(120, L=120), None) + choices(["acute", "obtuse"]), "obtuse", "Is the angle acute or obtuse?", "Angles", "last week"),
+    Wm(wq("What time is 30 minutes after 4:45?", None, "{B}"), "5:15", "What time is 30 minutes after 4:45?", "Time", "last week"),
     Wm(f'Circle the greater number.{choices(["0.45", "0.5"])}', "0.5", "Which is greater: 0.45 or 0.5?", "Decimals", "last month"),
-    calc("4,000 − 1,250 =", "2,750", "Subtraction", "last term"),
+    calc("400 − 125 =", "275", "Subtraction", "last term"),
 ]
 
 L = dict(
@@ -77,7 +77,7 @@ L = dict(
     ],
 )
 L["student_intro"] = "In this lesson we will measure angles with a protractor. We read the scale that starts at 0 on one arm."
-finish_warm(L, WARM4, "Multiplication chart for box 1; a paper right angle for box 2; a hundredths grid for box 3; base 10 or the column method for box 4.")
+finish_warm(L, WARM4, "Multiplication chart for box 1; a clock for box 2; a hundredths grid for box 3; base 10 or the column method for box 4.")
 
 L["guide_src"] = "Guide D · WRM Y5 · Summer · Block 1 · Step 4 · Measure angles up to 180°"
 L["guide_url"] = "https://drive.google.com/file/d/1baPwAamcUeacsaVuiSAkhvHoVz0tK2ga/view"
@@ -86,7 +86,7 @@ L["guide"] = guide(
     dnm="decide acute or obtuse BEFORE reading, so 30° and 150° are never mixed up. Count from the 0 that sits on the arm.",
     model="A protractor on an angle: the center on the vertex, one arm on 0, the other arm crossing the scale.",
     avoid="Reflex angles (later). Drawing angles (next step).",
-    strands=["multiplication (fluency)", "angles (last week)", "decimals (last month)", "subtraction (last term)"],
+    strands=["multiplication (fluency)", "time (last week)", "decimals (last month)", "subtraction (last term)"],
     checks=["Picks the acute angle.", "A right angle is 90°.", "Counts on in 10s past 100."],
     gate="if acute and obtuse are not secure, stop: sort angles against a paper right angle first.",
     vocab=[("degree", "the unit for angles (°)"), ("acute", "smaller than 90°"), ("obtuse", "bigger than 90° and smaller than 180°")],
@@ -121,7 +121,7 @@ attach(L, {
           "Frame: “A right angle is 90°.”", "Point to a book corner.", "Writing 100. Response: “A square corner is 90°.”", tools=[AN(90)]),
         N("In this problem we count in 10s past 100.", "Protractor scales go up in 10s to 180.", ["Say 110, 120, 130.", "Next: 140."],
           "Count aloud together.", "Number line in 10s.", "Writing 104. Response: “Add 10 each time.”",
-          stuck="Gate: if 10s past 100 are not secure, count the protractor numbers together.", tools=[{"k": "numberline", "min": 0, "max": 180, "step": 10}]),
+          stuck="Gate: if 10s past 100 are not secure, count the protractor numbers together.", tools=[{"k": "numberline", "from": 100, "to": 150, "step": 10, "labels": "all", "marks": [110, 120, 130]}]),
     ],
     "ido": [
         N("In this problem we read 70°.", "The arm sits on the right 0, so we count that scale. Acute means less than 90, so 70 fits, not 110.",
@@ -173,3 +173,86 @@ attach(L, {
     ],
 })
 finish(L)
+
+
+# ---- 27 Nov (QA qw7): Visual / concrete support card on every problem, warm-up wording and tools (pre-loaded)
+from lessons import _gd as _gd0
+
+
+def _sup(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _add_support(L, sup):
+    """append the support card to each problem's note; a note with no Tools row gets the card's tools as its Tools row."""
+    for sec, lst in sup.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, s in zip(L[sec], lst):
+            g = str(p.get("guide") or "")
+            if 'class="gtools"' not in g.split("<details")[0]: g = _gd0(tools=s["tools"]) + g
+            p["guide"] = g + _gd0(support=s)
+
+
+def _meas(d, side="right"):
+    """support card: read a d° angle with a protractor; the arm sits on the 0 on that side."""
+    kind = "acute" if d < 90 else ("obtuse" if d > 90 else "right")
+    tens, ones = d // 10 * 10, d % 10
+    cnt = f"Count from that 0 in 10s to {tens}" + (f", then {ones} small marks: {d}." if ones else f": {d}.")
+    return _sup([f"Make the angle with 2 geostrips (or 2 pencils). Hold a paper right angle in it: {kind}.",
+                 f"Put a real protractor on it: the center on the vertex, the 0 on the {side} along one arm.", cnt],
+                [f"Sketch the angle and a right angle corner beside it: it is {kind}, so the reading must be {'less' if d < 90 else 'more'} than 90.",
+                 f"Color the {side} 0 and its scale. Read where the other arm crosses: {d}°."],
+                f"“It is {kind}, so it is {d}°, not {180 - d}°. We count from the 0 on the arm.”", [PR(d), AN(d)])
+
+
+_add_support(L, {
+    "prereq": [
+        _sup(["Make a paper right angle (fold a paper twice).", "Hold it in each angle. B is smaller: acute."], ["Draw a square corner on each angle. Which one is inside the corner? B."],
+             "“Acute is smaller than a right angle.”", [AN(40), AN(130)]),
+        _sup(["Fold a paper twice: a square corner.", "Fit it on a protractor: it reaches 90."], ["Draw a square corner with its small square mark: 90°."],
+             "“A square corner is a right angle: 90°.”", [AN(90), PR(90)]),
+        _sup(["Point to the numbers on a real protractor: 110, 120, 130.", "The next big number is 140."], ["Number line 100 to 150 in 10s. Jump 10 from 130: 140."],
+             "“Add 10 each time.”", [{"k": "numberline", "from": 100, "to": 150, "step": 10, "labels": "all", "marks": [110, 120, 130], "jumps": [[130, 140, "+10"]]}]),
+    ],
+    "ido": [_meas(70), _meas(125, "left"), _meas(150)],
+    "wedo": [_meas(45), _meas(110, "left"),
+             _sup(["Make the angle with 2 geostrips.", "Hold a paper right angle in it: the angle is wider.", "So more than 90: only 140° fits."],
+                  ["Sketch a right angle on the angle. Shade the extra part past 90."], "“Compare with a right angle first.”", [AN(140), PR(140)]),
+             _meas(135)],
+    "youdo": [_meas(60), _meas(30, "left"),
+              _sup(["Make the angle with 2 geostrips.", "Hold a paper right angle in it: the angle is wider: obtuse."], ["Draw a square corner on the angle. The arm goes past it."],
+                   "“Wider than a square corner is obtuse.”", [AN(100)]),
+              _meas(135, "left"), _meas(85), _meas(35, "left"),
+              _sup(["Estimate: hold a paper right angle in it. A bit smaller: about 70° to 80°.", "Measure with a real protractor: center on the vertex, 0 on one arm: 75°."],
+                   ["Sketch half a right angle (45°) and a right angle (90°). The angle is between, near 90: about 75°."], "“Estimate first, then measure.”", [PR(75), AN(75)]),
+              _sup(["Hold a paper right angle in each angle.", "A and C are wider: more than 90°.", "D fits the corner exactly: 90°, not bigger."],
+                   ["Draw a square corner on each. Tick the ones wider than the corner."], "“Bigger than 90° means wider than a square corner.”", [AN(110), AN(160), AN(90)])],
+    "exit": [_meas(55, "left"), _meas(120)],
+})
+
+L["warm4_guides"] = [
+    gd(intro="In this box we multiply 9 × 6.", steps=["Think 10 × 6 = 60.", "Take away 1 six: 54.", "Write 54."],
+       point="9 sixes is 1 six less than 10 sixes: 60 − 6 = 54.", ell="Frame: “9 × 6 = 54.”", tier2="Count in 6s on a multiplication chart.",
+       watch="Writing 56 or 45. Response: “Count 9 groups of 6.”", tools=[{"k": "multchart", "hit": [9, 6]}, {"k": "array", "rows": 9, "cols": 6, "showTotal": True}],
+       support=_sup(["Make 9 rows of 6 counters.", "5 rows: 30. 4 rows: 24. 30 + 24 = 54."], ["Draw a 9 by 6 array split after 5 rows."],
+                    "“5 sixes and 4 sixes make 9 sixes.”", [{"k": "array", "rows": 9, "cols": 6, "split": 5, "showTotal": True}])),
+    gd(intro="In this box we find the time 30 minutes after 4:45.", steps=["4:45 + 15 minutes = 5:00.", "15 more minutes: 5:15.", "Write 5:15."],
+       point="Count on to the next hour first: 15 minutes to 5:00, then 15 more.", ell="Frame: “30 minutes after 4:45 is 5:15.”",
+       tier2="Move the minute hand on a clock in 5s: 6 jumps.", watch="Writing 4:75. Response: “60 minutes make 1 hour.”",
+       tools=[{"k": "clock", "time": "4:45", "to": "5:15"}],
+       support=_sup(["Set a clock to 4:45.", "Move the minute hand 30 minutes: half way round.", "Read 5:15."], ["Time line: 4:45 to 5:00 is 15 minutes, 5:00 to 5:15 is 15 minutes."],
+                    "“Go to the next hour first.”", [{"k": "clock", "time": "4:45", "to": "5:15"}])),
+    gd(intro="In this box we compare 0.45 and 0.5.", steps=["0.5 is 5 tenths: 50 hundredths.", "0.45 is 45 hundredths.", "50 is more: circle 0.5."],
+       point="Compare the tenths first: 5 tenths is more than 4 tenths.", ell="Frame: “0.5 is greater than 0.45.”", tier2="Shade both on hundredths grids.",
+       watch="Circling 0.45 (more digits). Response: “Compare the tenths.”", tools=[{"k": "decimalgrid", "grid": 100, "shaded": 45, "shaded2": 5}, {"k": "pvchart", "cols": ["O", "t", "h"], "digits": "0.45"}],
+       support=_sup(["Shade 45 squares on one hundred grid and 50 squares on another.", "50 squares cover more: 0.5 is greater."], ["Number line 0.4 to 0.6 in hundredths: mark 0.45 and 0.5."],
+                    "“5 tenths is more than 4 tenths.”", [{"k": "decimalgrid", "grid": 100, "shaded": 50}, {"k": "numberline", "from": 0.4, "to": 0.6, "step": 0.05, "decimals": 2, "marks": [0.45, 0.5]}])),
+    gd(intro="In this box we subtract 400 − 125.", steps=["No ones and no tens: exchange 1 hundred for 10 tens, then 1 ten for 10 ones.", "10 − 5 = 5. Tens: 9 − 2 = 7.", "Hundreds: 3 − 1 = 2. Write 275."],
+       point="When places have 0, we exchange from the hundreds first.", ell="Frame: “400 − 125 = 275.”", tier2="Base 10 on a place value chart.",
+       watch="Writing 325. Response: “Exchange first.”", tools=[{"k": "column", "op": "-", "a": 400, "b": 125}],
+       support=_sup(["Build 400 with 4 hundred flats.", "Swap 1 flat for 10 tens, then 1 ten for 10 ones.", "Take 125 away. Read 275."],
+                    ["Number line: from 125 jump 75 to 200, then 200 to 400. 75 + 200 = 275."], "“We exchange when there are not enough.”",
+                    [{"k": "pvchart", "cols": ["H", "T", "O"], "digits": "400"}, {"k": "numberline", "from": 120, "to": 410, "step": 10, "labels": "ends", "open": True, "jumps": [[125, 200, "75"], [200, 400, "200"]]}])),
+]

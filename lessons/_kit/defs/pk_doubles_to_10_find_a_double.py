@@ -223,3 +223,88 @@ for p, g in zip(L["exit"], [
 from defs import _pk_w4 as w
 _E = L["warm4"]
 w.w4(L, [w.nextnum([4, 5, 6]), w.full("cup", "full", when="last term"), _E[0], _E[1]])
+
+
+# ---- qw7 (26 Nov additions): intro + pre-loaded tools + Visual / concrete support card on every problem; warm4_guides
+from lessons import _gd as _gd26
+
+
+def _S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _add26(L, cards):
+    """cards: {section: [(intro, tools, support), ...]}; adds an intro and tools at the top (if the note has none) and the card."""
+    for sec, lst in cards.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, (intro, tools, sup) in zip(L[sec], lst):
+            g = str(p.get("guide", ""))
+            head = _gd26(intro=intro if "<h4>Introduce</h4>" not in g else None,
+                         tools=tools if "gtools" not in g.split("gsupport")[0] else None)
+            p["guide"] = head + g + _gd26(support=sup)
+
+_PW = lambda a, b: {"k": "partwhole", "whole": a + b, "parts": [a, b]}
+_DC = lambda a, b: {"k": "dotcards", "n": a + b, "layout": "domino", "parts": [a, b]}
+_add26(L, {
+    "prereq": [
+        (None, None, _S(["Show the same fingers on your hand.", "Touch each one and count: 4."], ["Draw 4 lines.", "Tick each one as you count. Circle 4."],
+                        "“The last number tells how many: 4.”", [{"k": "fingers", "n": 4}, {"k": "tenframe", "count": 4}])),
+        (None, None, _S(["Put 2 counters and 2 more.", "Count all: 1, 2, 3, 4."], ["Draw 2 dots and 2 dots.", "Count all: 4."],
+                        "“2 and 2 is double 2: 4.”", [_PW(2, 2), _DC(2, 2)])),
+    ],
+    "ido": [
+        (None, None, _S(["Show 5 fingers on each hand.", "Hold them up together: the same.", "Count all: 10."], ["Fill the top row of a ten frame: 5. Fill the bottom row: 5.", "Full: 10."],
+                        "“5 and 5 the same: double 5 is 10.”", [{"k": "tenframe", "count": 10}, {"k": "fingers", "n": 10}])),
+        (None, None, _S(["Put 4 counters in the top row, 4 under them.", "Count all: 8."], ["Draw 4 dots and 4 dots.", "Count all: 8."],
+                        "“4 and 4 the same: double 4 is 8.”", [_PW(4, 4), _DC(4, 4)])),
+    ],
+    "wedo": [
+        (None, None, _S(["Put 3 cubes and 3 cubes side by side.", "Same? Yes. Count all: 6."], ["Draw 3 dots and 3 dots.", "Count all: 6."],
+                        "“3 and 3 the same: double 3 is 6.”", [_PW(3, 3), _DC(3, 3)])),
+        (None, None, _S(["Put counters on each wing: 2 and 2.", "Same? Yes. Count all: 4."], ["Count the spots on each side.", "Same: double 2 is 4."],
+                        "“Same on both sides: double 2 is 4.”", [_PW(2, 2), _DC(2, 2)])),
+        (None, None, _S(["Put counters on each side: 3 and 3, then 3 and 4.", "Line them up. Is one left over?"], ["Draw lines to match the spots.", "1 left over: not the same."],
+                        "“3 and 3 is a double. 3 and 4 has 1 left over: not a double.”", [_DC(3, 3), _DC(3, 4)])),
+        (None, None, _S(["Hold up a 4 card.", "Find a friend with the same 4.", "Put 4 and 4 counters together: 8."], ["Draw 4 dots and 4 dots.", "Count all: 8."],
+                        "“4 and 4 makes double 4: 8.”", [{"k": "tenframe", "count": 8}, {"k": "numcards", "from": 1, "to": 5}])),
+    ],
+    "youdo": [
+        (None, None, _S(["Put counters on each wing of 2 paper ladybugs: 3 and 3, 3 and 4.", "Which one has the same on both wings?"], ["Count each wing.", "Circle the ladybug with 3 and 3."],
+                        "“Same on both wings: a double.”", [_DC(3, 3), _DC(3, 4)])),
+        (None, None, _S(["Put 3 apples (or counters) and 3 more.", "Count all: 6."], ["Draw 3 dots and 3 dots.", "Count all: 6. Circle 6."],
+                        "“Double 3 is 6.”", [_PW(3, 3), {"k": "tenframe", "count": 6}])),
+        (None, None, _S(["Put counters on each domino side: 1 and 1, 2 and 3, 5 and 5, 4 and 2.", "Which have the same on both sides?"], ["Count each side.", "Circle 1 and 1 and 5 and 5."],
+                        "“Same on both sides is a double.”", [_DC(1, 1), _DC(5, 5), _DC(2, 3)])),
+        (None, None, _S(["Lay out the cards 2, 5, 3, 5.", "Find 2 cards that are the same: 5 and 5."], ["Point to each card.", "Circle the two 5s."],
+                        "“5 and 5 the same: double 5 is 10.”", [{"k": "numcards", "from": 1, "to": 5}, _PW(5, 5)])),
+    ],
+    "exit": [
+        (None, None, _S(["Show 4 fingers on each hand: 8.", "Put counters on each card: 2 and 2, 1 and 2."], ["Count each side of each card.", "Point to the card with 2 and 2."],
+                        "“4 and 4 is double 4: 8. 2 and 2 is a double.”", [{"k": "fingers", "n": 8}, _DC(2, 2), _DC(1, 2)])),
+    ],
+})
+
+L["warm4_guides"] = [
+    _gd26(intro="In this box we find the next number.", steps=["Say the numbers: 4, 5, 6.", "Say the next number.", "It is 7."],
+          point="The next number is 1 more: after 6 comes 7.", ell="Frame: “After 6 comes 7.”", tier2="Step along a floor number track.",
+          watch="Saying 5. Response: “Count on from 6.”", tools=[{"k": "numbertrack", "from": 3, "to": 8, "marker": 6, "hide": [7]}],
+          support=_S(["Walk on a floor number track: 4, 5, 6.", "Step 1 more and say it: 7."], ["Point to 4, 5, 6 on the track.", "Step 1 box along: 7."],
+                     "“1 more than 6 is 7.”", [{"k": "numbertrack", "from": 3, "to": 8, "marker": 6, "hide": [7]}, {"k": "tenframe", "count": 6, "frames": 1}])),
+    _gd26(intro="In this box we find the full cup.", steps=["Look at both cups.", "Find the one with water to the top.", "Circle it."],
+          point="Full means it holds as much as it can: water to the top.", ell="Frame: “This cup is full.”", tier2="Pour water into a real cup until it is full.",
+          watch="Circling the empty cup. Response: “Is there any water in it?”", tools=[{"k": "jug", "scale": False, "jugs": [1, 0]}],
+          support=_S(["Pour water into a clear cup to the top.", "Put an empty cup next to it. Say full, empty."], ["Point to each cup.", "Circle the one with water to the top."],
+                     "“Full means to the top.”", [{"k": "jug", "scale": False, "jugs": [1, 0]}])),
+    _gd26(intro="In this box we find the longer ribbon.", steps=["Look at the ends: lined up on the left.", "Find the ribbon that goes further.", "Circle the pink one."],
+          point="Line up the ends. The one that goes further is longer.", ell="Frame: “The pink ribbon is longer.” Stretch your arms for longer.", tier2="Lay 2 real ribbons side by side.",
+          watch="Circling the shorter ribbon. Response: “Which one goes further?”", tools=[{"k": "unitmeasure", "mode": "length", "items": [{"name": "pink", "len": 6, "color": "pink"}, {"name": "blue", "len": 3, "color": "blue"}]}],
+          support=_S(["Lay 2 ribbons with the ends lined up.", "Run a finger along each one: which goes further?"], ["Point to the start of both ribbons.", "Point to the end that is further."],
+                     "“Ends lined up: the one that goes further is longer.”", [{"k": "unitmeasure", "mode": "length", "items": [{"name": "pink", "len": 6, "color": "pink"}, {"name": "blue", "len": 3, "color": "blue"}]}])),
+    _gd26(intro="In this box we count 6 and 4.", steps=["Count the 6 strawberries.", "Count on the 4: 7, 8, 9, 10.", "Circle 10."],
+          point="6 and 4 together make 10: we count on from 6.", ell="Frame: “6 and 4 make 10.”", tier2="Put counters on a ten frame: 6 and 4.",
+          watch="Circling 6 or 4. Response: “Count them all together.”", tools=[{"k": "tenframe", "count": 10}],
+          support=_S(["Put 6 red counters on a ten frame.", "Put 4 yellow counters in the gaps. Count all: 10."], ["Draw 6 dots and 4 dots.", "Count all: 10."],
+                     "“6 and 4 fill the ten frame: 10.”", [{"k": "tenframe", "count": 10}, {"k": "partwhole", "whole": 10, "parts": [6, 4]}])),
+]

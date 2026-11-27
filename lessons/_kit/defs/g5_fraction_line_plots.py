@@ -71,14 +71,14 @@ L = dict(
         dict(q=f'<p class="big">7 × 8 = {SBOX}</p>', a="56", slide="7 × 8 = ___", strand="Multiply", when="fluency", calc=True),
         dict(q=f'Count the cubes.<div class="vis">{cubes([(0, 0, 0, 4, 2, 2, "A")], s=30)}</div><p class="frame">{BOX} cubes</p>',
              a="16 cubes", slide="Count the cubes.", strand="Volume", when="last week", calc=False),
-        dict(q=f'<p class="big">3 ÷ 1/4 = {SBOX}</p>', a="12", slide="3 ÷ 1/4 = ___", strand="Fractions", when="last month", calc=True),
-        dict(q=f'<p class="big">1,248 ÷ 4 = {SBOX}</p>', a="312", slide="1,248 ÷ 4 = ___", strand="Divide", when="last term", calc=True),
+        dict(q=f'<p class="big">⅔ of 12 = {SBOX}</p>', a="8", slide="⅔ of 12 = ___", strand="Fractions", when="last month", calc=True),
+        dict(q=f'Round 6,750 to the nearest thousand.<p class="big">{BOX}</p>', a="7,000", slide="Round 6,750 to the nearest thousand.", strand="Place value", when="last term", calc=False),
     ],
     prereq=[
         dict(q=f'Write the fraction at the X.<div class="vis">{fplot(0, 1, 4, [TQ], rows=1, label_all=False, what="Length", unit="inches")}</div>'
                f'<p class="frame">{BOX} inch</p>', a="¾ inch", slide="Write the fraction at the X. The line goes from 0 to 1 in quarters."),
         dict(q=f'Add.<div class="vis">{vstack(eq_row(["¼ + ¼ + ¼"], fs=34), eq_row(["=", None], bw=86, bh=56, fs=34), gap=6)}</div>', a="¾", slide="¼ + ¼ + ¼ = ___"),
-        dict(q=f'Complete.<div class="vis">{vstack(eq_row(["½ ="], fs=34), eq_row([None, "eighths"], bw=86, bh=56, fs=30), gap=6)}</div>', a="4 (4/8)", slide="½ = ___ eighths"),
+        dict(q=f'Complete.<div class="vis">{vstack(eq_row(["½ ="], fs=34), eq_row([None, "eighths"], bw=86, bh=56, fs=30), gap=6)}</div>', a="4 (4 eighths)", slide="½ = ___ eighths"),
     ],
     intro=dict(
         vocab=[("line plot", "a number line with an X for each piece of data"), ("data", "the numbers we collect"),
@@ -139,8 +139,8 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> an X means one thing (one crayon, one cup), not one inch. The fraction under the X is its measure. To find a total, multiply: 3 X's at ½ is 3 × ½.</div>
 <h4>Key model</h4><p>A number line split in halves, quarters or eighths, the label under it with the unit, and one blue X for each piece of data. A red ring marks the column to count.</p>
 <h4>Avoid</h4><p>Reading the number of X's as the measure. Putting X's between the ticks.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>4 boxes, easy to hard. 4 minutes. Rotate: multiply, volume, fractions, divide.</p>""",
-    "Check": """<h4>Prerequisite check</h4><ul><li>Find ¾ on a number line in quarters.</li><li>Add unit fractions: ¼ + ¼ + ¼ = ¾.</li><li>Equivalent fractions: ½ = 4/8.</li></ul>
+    "Warm-up": """<h4>Warm-up</h4><p>4 boxes, easy to hard. 4 minutes. Rotate: multiply, volume, fractions, place value.</p>""",
+    "Check": """<h4>Prerequisite check</h4><ul><li>Find ¾ on a number line in quarters.</li><li>Add unit fractions: ¼ + ¼ + ¼ = ¾.</li><li>Equivalent fractions: ½ = 4 eighths.</li></ul>
 <div class="dnm"><b>Gate:</b> if students cannot place fractions on a number line, count the quarters on a fraction bar first: “1 quarter, 2 quarters, 3 quarters”.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>line plot</b> = a number line with an X for each piece of data</li><li><b>data</b> = the numbers we collect</li><li><b>total</b> = all the amounts added together</li></ul>
 <h4>Teacher words</h4><ul><li>“What does one X show?”</li><li>“How many X's are above ½?”</li><li>“What is the total of those cups?”</li></ul>
@@ -156,8 +156,8 @@ L["guide"] = {
     "Sheet": sheet_guide("“There are ___ X's above ___.” “The total is ___ × ___ = ___.” “The difference is ___ − ___ = ___.”",
                          "Fraction bars (halves, quarters, eighths), a sticky note to cover the other columns, colored pencils."),
 }
-L["warm_guide"] = warm_guide(["multiply", "volume", "fractions", "divide"],
-                             "Allow a times table square for boxes 1 and 4. Box 2: “1 layer, then the layers”. Box 3: “How many quarters in 3? 4 in each whole.”")
+L["warm_guide"] = warm_guide(["multiply", "volume", "fractions", "place value"],
+                             "Allow a multiplication chart for box 1. Box 2: “1 layer, then the layers”. Box 3: “Find one third, then take 2.” Box 4: a number line 6,000 to 7,000.")
 L["learn_guide"] = _gd(
     intro="In this lesson we will make line plots with fractions and use them to answer questions.",
     point="Each X is one piece of data; the fraction under it is its measure.",
@@ -175,7 +175,7 @@ finish(L, {
              stuck="Gate: if students cannot place quarters, practice with a fraction bar first."),
         dict(intro="We add 3 quarters.", point="3 quarters is 3 parts of size ¼; the size of the parts does not change.",
              steps=["Count the quarters: 1, 2, 3.", "Write ¾."], ell="Frame: “1 quarter, 2 quarters, 3 quarters.”",
-             tier2="Shade 3 parts of a quarters fraction bar.", watch="Writing 3/12 (adding the denominators). Response: “The parts stay quarters.”",
+             tier2="Shade 3 parts of a quarters fraction bar.", watch="Writing 3 twelfths (adding the denominators). Response: “The parts stay quarters.”",
              tools=[FB(4, 3)]),
         dict(intro="We find ½ in eighths.", point="Cut each half into 4 equal parts: 1 half is 4 eighths.", steps=["Show a bar in 8 equal parts.", "Shade half of it: 4 parts.", "Write 4."],
              ell="Frame: “½ is ___ eighths.”", tier2="Put a halves bar on an eighths bar.",
@@ -194,7 +194,7 @@ finish(L, {
              ell="Point and say each card. Frame: “I draw an X above ___.”", tier2="Give X stickers. Students cross off each card.",
              watch="Drawing X's between ticks. Response: “Put the X right above its tick.”", tools=[NL(0, 1, 4, D_i2)]),
         dict(intro="We find the total water in the ½-liter cups.", point="3 cups of ½ liter: 3 × ½ = 1½.",
-             steps=["Count the X's above ½: 3.", "Each one is ½ liter.", "3 × ½ = 3/2 = 1½ liters."],
+             steps=["Count the X's above ½: 3.", "Each one is ½ liter.", "3 × ½ = 3 halves = 1½ liters."],
              say="“3 cups. Each has ½ liter.”", student="“The total is 3 × ½ = 1½ liters.”",
              ell="Gesture pouring 3 cups into one jug. Frame: “The total is ___ × ___ = ___.”",
              tier2="Shade 3 halves on fraction bars: 1 whole and ½.", watch="Writing 3 liters. Response: “Is each cup 1 liter? No, ½ liter.”",
@@ -204,7 +204,7 @@ finish(L, {
         dict(intro="We read a line plot in eighths.", point="Find ⅝: 5 small steps from 0.",
              steps=["Count 5 eighths from 0.", "Count the X's above ⅝: 3."],
              ell="Partners: A points to ⅝, B says “There are ___ X's above ⅝.”", tier2="Count the eighths aloud with a finger.",
-             watch="Counting the X's above 4/8. Response: “Count the steps again: 1, 2, 3, 4, 5 eighths.”", tools=[NL(0, 1, 8, ["5/8"])]),
+             watch="Counting the X's above 4 eighths. Response: “Count the steps again: 1, 2, 3, 4, 5 eighths.”", tools=[NL(0, 1, 8, ["5/8"])]),
         dict(intro="We make a line plot of bean plant heights.", point="The data are halves and wholes, so each step on the line is ½.",
              steps=["Read a card.", "Find it on the line.", "Draw an X. Cross off the card.", "Check: 7 cards, 7 X's."],
              ell="Frame: “I draw an X above ___.”", tier2="X stickers and a ruler to slide along the line.",
@@ -215,7 +215,7 @@ finish(L, {
              tier2="Count the quarter steps between the 2 X's on the line.", watch="Subtracting the number of X's. Response: “Use the numbers under the X's.”",
              tools=[NL(0, 2, 4, [H, "1 1/2"])]),
         dict(intro="We find the total juice in the ¼-liter bottles.", point="4 bottles of ¼ liter: 4 × ¼ = 1.",
-             steps=["Count the X's above ¼: 4.", "4 × ¼ = 4/4.", "4/4 = 1 liter."],
+             steps=["Count the X's above ¼: 4.", "4 × ¼ = 4 quarters.", "4 quarters = 1 liter."],
              ell="Frame: “The total is 4 × ¼ = ___ liter.”", tier2="Shade 4 quarters on a bar: 1 whole.",
              watch="Writing 4 liters. Response: “Each bottle is ¼ liter.”", tools=[FB(4, 4, "4 quarters")]),
     ],
@@ -239,7 +239,7 @@ finish(L, {
              tier2="Count quarter steps from ¾ to 1¾: 4 quarters.", watch="Writing 2½ (adding 1¾ + ¾). Response: “Difference means subtract. Count the quarter steps from ¾ to 1¾.”",
              tools=[NL(0, 2, 4, [TQ, "1 3/4"])]),
         dict(intro="Find the total flour in the ½-kg bags.", point="★★ Each X is one bag of ½ kg, so 4 bags are 4 × ½ = 4 halves = 2 kg.",
-             steps=["1. Count the X's above ½: 4.", "2. Multiply: 4 × ½.", "3. 4/2 = 2 kg."],
+             steps=["1. Count the X's above ½: 4.", "2. Multiply: 4 × ½.", "3. 4 halves = 2 kg."],
              tell="“Each X is one bag of ½ kg.”", ell="Frame: “The total is ___ × ½ = ___ kg.”",
              tier2="Shade 4 halves on fraction bars.", watch="Writing 4 kg. Response: “Each bag is ½ kg, not 1 kg.”", tools=[FB(2, 4, "4 halves")]),
         dict(intro="Find how many more ribbons are ⅜ inch than ⅛ inch.", point="★★ How many more means compare: 4 X's above ⅜, 2 X's above ⅛.",
@@ -269,3 +269,93 @@ finish(L, {
              tools=[NL(0, 2, 4, [Q, "1 3/4"])]),
     ],
 })
+
+
+# ---------- qw7 (27 Nov): every problem's tools pre-loaded + a visual / concrete support card; warm-up guides ----------
+import json as _json, html as _html, re as _re
+
+
+def _sup(L, S):
+    """S: {part: [(tools, concrete, visual, say), ...]} one per problem. tools None keeps the problem's own pre-loaded
+    tools row. Tools row first, support card last (def-only)."""
+    for sec, lst in S.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, (tools, conc, vis, say) in zip(L[sec], lst):
+            g0 = p.get("guide", "")
+            m = _re.match(r'^<div class="gtools" data-tools="([^"]*)"></div>', str(g0))
+            if tools is None:
+                tools = _json.loads(_html.unescape(m.group(1)))
+            g = str(g0)[m.end():] if m else str(g0)
+            g = (f'<div class="gtools" data-tools="{_html.escape(_json.dumps(tools))}"></div>' + g
+                 + _gd(support=dict(concrete=conc, visual=vis, say=say, tools=tools)))
+            ng = type(g0)(g) if isinstance(g0, str) else g
+            if hasattr(g0, "kw"): ng.kw = dict(g0.kw, tools=tools, support=dict(concrete=conc, visual=vis, say=say, tools=tools))
+            p["guide"] = ng
+
+
+_W = lambda intro, steps, point, ell, tier2, watch, tools, sup: _gd(intro=intro, steps=steps, point=point, ell=ell, tier2=tier2, watch=watch,
+                                                                     tools=tools, support=dict(zip(("concrete", "visual", "say"), sup), tools=tools))
+
+
+def EX(sec, i):
+    """the problem's own pre-loaded tools (already in its note)."""
+    m = _re.match(r'^<div class="gtools" data-tools="([^"]*)"></div>', str(L[sec][i].get("guide", "")))
+    return _json.loads(_html.unescape(m.group(1))) if m else []
+
+
+LP = lambda lo, hi, den, data, title: {"k": "lineplot", "from": lo, "to": hi, "den": den, "data": list(data), "title": title}
+_sup(L, {
+    "prereq": [
+        (EX("prereq", 0), ["Fold a paper strip into 4 equal parts. Lay it under the line.", "Count the parts from 0 to the X: 3.", "3 of 4 parts: three quarters."], ["Draw the line 0 to 1 with 4 equal jumps.", "Count the jumps to the X: 3."], "“The line is cut into quarters. The X is 3 quarters from 0.”"),
+        (EX("prereq", 1), ["Take 3 quarter pieces of a fraction circle.", "Put them together: 3 quarters."], ["Shade 3 parts of a bar in 4 parts."], "“We count the quarters. The size stays a quarter.”"),
+        (EX("prereq", 2), ["Lay a ½ strip on an eighths strip.", "Count the eighths under it: 4."], ["Draw a bar in 8 parts. Shade half: 4 parts."], "“Each half is cut into 4 eighths.”"),
+    ],
+    "ido": [
+        ([LP(1, 3, 4, D_i1, "Crayon length (inches)")] + EX("ido", 0), ["Line up 9 paper crayons by length on a floor number line.", "Point to 2 inches.", "Count the crayons there: 3."], ["Ring the column above 2.", "Count the X's: 3."], "“One X is one crayon. The number under it is its length.”"),
+        ([LP(0, 1, 4, [], "Leaf length (inches)")] + EX("ido", 1), ["Give each leaf card to a student.", "Each student puts a sticky note X above the card's fraction.", "Cross off each card."], ["Draw one X for each card.", "Stack the X's in a column."], "“One leaf, one X, above its length.”"),
+        ([LP(0, 1, 4, D_i3, "Water in cups (liters)")] + EX("ido", 2), ["Pour ½ liter into 3 cups.", "Pour them into 1 jug: 1½ liters."], ["Draw 3 half bars.", "2 halves make 1 whole, plus ½: 1½."], "“3 cups of ½ liter is 3 halves: 1 and a half liters.”"),
+    ],
+    "wedo": [
+        ([LP(0, 1, 8, D_w1, "Ribbon length (inches)")] + EX("wedo", 0), ["Lay an eighths strip under the line.", "Count 5 eighths from 0.", "Count the X's above it: 3."], ["Mark 0, 1 eighth ... 5 eighths.", "Ring the column at 5 eighths."], "“5 eighths is 5 small steps from 0.”"),
+        ([LP(0, 2, 2, [], "Bean plant height (inches)")] + EX("wedo", 1), ["Hand out the 7 cards.", "Each student puts a sticky note X above the card's height."], ["Draw an X for each card.", "Check: 7 cards, 7 X's."], "“Count the cards and the X's: they must match.”"),
+        ([LP(0, 2, 4, D_w3, "Sand in bags (kg)")] + EX("wedo", 2), ["Put a finger on the X furthest left (½) and furthest right (1½).", "Count the quarter steps between: 4 quarters = 1."], ["Draw a jump from ½ to 1½ on the line.", "Label it 1 kg."], "“The difference is the jump from the lightest to the heaviest.”"),
+        ([LP(0, 1, 4, D_w4, "Juice in bottles (liters)")] + EX("wedo", 3), ["Fill 4 bottles with ¼ liter each.", "Pour them into a 1 liter jug: full."], ["Shade 4 quarters of a bar: 1 whole."], "“4 quarters make 1 whole liter.”"),
+    ],
+    "youdo": [
+        ([LP(0, 2, 2, D_y1, "Paper strip length (inches)")] + EX("youdo", 0), ["Cover the other columns with a sticky note.", "Count the X's above 1: 3."], ["Ring the column above 1.", "Count the X's."], "“Each X is one strip.”"),
+        ([LP(0, 1, 4, D_y2, "Water for a plant (liters)")] + EX("youdo", 1), ["Put a counter on each X.", "Count the counters: 7."], ["Cross off each X as you count it."], "“One X for each day: count all the X's.”"),
+        ([LP(0, 2, 2, [], "Pencil length (inches)")] + EX("youdo", 2), ["Lay 6 paper pencils on a floor number line by length.", "Put an X above each one."], ["Draw an X for each card.", "Check: 6 cards, 6 X's."], "“One pencil, one X.”"),
+        ([LP(0, 2, 4, D_y4, "Shell length (inches)")] + EX("youdo", 3), ["Put the shortest shell card (¾) and the longest (1¾) on a ruler.", "Count the quarter steps between: 4 = 1 inch."], ["Draw a jump from ¾ to 1¾.", "Label it 1 inch."], "“Longest minus shortest is the jump between them.”"),
+        ([LP(0, 1, 4, D_y5, "Flour in bags (kg)")] + EX("youdo", 4), ["Put 4 half-kg bags together.", "2 halves make 1 kg: 2 kg in all."], ["Shade 4 halves: 2 wholes."], "“4 bags of ½ kg is 4 halves: 2 kg.”"),
+        ([LP(0, 1, 8, D_y6, "Ribbon length (inches)")] + EX("youdo", 5), ["Make a tower of cubes for the X's above ⅜ (4) and above ⅛ (2).", "Compare the towers: 2 more."], ["Draw the 2 columns side by side.", "Ring the extra X's: 2."], "“How many more compares the number of X's.”"),
+        ([LP(0, 1, 4, D_y7, "Water in cups (liters)")] + EX("youdo", 6), ["Give each cup its fraction strip: ¼, ¼, ½, ½, ½, 1.", "Join the strips into wholes.", "Count the wholes: 3."], ["Total each column: ½, 1½, 1.", "Add the columns: 3."], "“Add the amount of every X, column by column.”"),
+        ([LP(0, 1, 4, D_y8, "Water in beakers (liters)")] + EX("youdo", 7), ["Pour all 8 beakers into one jug: 4 liters.", "Pour it back equally into 8 beakers.", "Each beaker gets ½ liter."], ["Total each column: ½, 2, 1½ = 4.", "Bar of 4 cut into 8 equal parts: ½ each."], "“First find the total, then share it equally.”"),
+    ],
+    "exit": [
+        ([LP(0, 2, 4, D_e1, "Bead string length (inches)")] + EX("exit", 0), ["Cover the other columns.", "Count the X's above ¾."], ["Ring the column above ¾."], "“Each X is one bead string.”"),
+        ([LP(0, 2, 4, D_e2, "Shoe lace length (feet)")] + EX("exit", 1), ["Put a finger on the left-most X (¼) and the right-most X (1¾).", "Count the quarter steps between: 6 quarters = 1½."], ["Draw a jump from ¼ to 1¾.", "Label it 1½ feet."], "“Longest minus shortest.”"),
+    ],
+})
+
+L["warm4_guides"] = [
+    _W("In this box we multiply 7 × 8.", ["Think 7 × 4 = 28.", "Double it: 56.", "Write 56."],
+       "7 groups of 8 is double 7 groups of 4.", "Frame: “7 times 8 is ___.”", "Multiplication chart: column 8, down to row 7.",
+       "Writing 54 or 58. Response: “7 fours is 28. Double it.”", [{"k": "multchart", "col": 8, "hit": [7, 8]}, {"k": "array", "rows": 7, "cols": 8}],
+       (["Make 7 rows of 8 counters.", "Count in 8s: 8, 16 ... 56."], ["Draw an array 7 rows of 8.", "Split it into two 7 × 4 arrays: 28 + 28."], "“7 × 8 is 7 equal groups of 8.”")),
+    _W("In this box we count the cubes.", ["Count the cubes in 1 layer: 4 × 2 = 8.", "Count the layers: 2.", "8 + 8 = 16 cubes."],
+       "Counting one layer and then the layers counts every cube once, even the hidden ones.", "Frame: “1 layer has ___ cubes. ___ layers: ___ cubes.”", "Build it with real cubes.",
+       "Counting only the faces you see (fewer than 16). Response: “Some cubes are hidden. Count 1 layer, then the layers.”",
+       [{"k": "volume", "l": 4, "w": 2, "h": 2, "layers": True, "unit": "cubes"}],
+       (["Build a layer of 4 by 2 cubes: 8.", "Put a second layer on top: 16."], ["Draw the top layer as a 4 by 2 grid: 8.", "2 layers: 8 + 8."], "“Count 1 layer, then add the layers.”")),
+    _W("In this box we find two thirds of 12.", ["Share 12 into 3 equal parts: 4.", "Take 2 parts: 2 × 4.", "Write 8."],
+       "One third of 12 is 4, so two thirds is 2 lots of 4.", "Frame: “One third is ___. Two thirds is ___.”", "Bar model of 12 in 3 parts.",
+       "Writing 4 (one third) or 24. Response: “How many thirds do we need?”",
+       [{"k": "barmodel", "mode": "share", "total": 12, "groups": 3, "each": "?", "answer": 4}, {"k": "fractionbar", "den": 3, "shaded": 2}],
+       (["Take 12 counters.", "Share them into 3 equal groups: 4 each.", "Take 2 groups: 8."], ["Draw a bar of 12 in 3 equal parts.", "Shade 2 parts: 4 + 4."], "“Find one third first, then take 2.”")),
+    _W("In this box we round 6,750 to the nearest thousand.", ["Find the thousands before and after: 6,000 and 7,000.", "Look at the hundreds: 7.", "Closer to 7,000."],
+       "6,750 is past 6,500, the middle, so it is closer to 7,000.", "Frame: “6,750 is closer to ___.”", "Number line 6,000 to 7,000.",
+       "Writing 6,000 or 6,800. Response: “Thousands only. Is it past 6,500?”",
+       [{"k": "numberline", "from": 6000, "to": 7000, "step": 100, "labels": [6000, 6500, 7000], "marks": [6750]}, {"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": 6750}],
+       (["Show 6,750 with place value counters.", "Ask: 6 thousands or 7 thousands? 7 hundreds is more than 5."], ["Draw a line from 6,000 to 7,000 with 6,500 in the middle.", "Mark 6,750: past the middle."], "“Past the middle, so we round up to 7,000.”")),
+]
+for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g
