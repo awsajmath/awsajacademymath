@@ -245,3 +245,82 @@ L["warm4_guides"] = [
 
 # R7 (page cap: answer-sized boxes made the sheet longer; the last I Do is taught on the slides only)
 L["ido"][-1]["sheet"] = False
+
+# ---------- best tools (27 Nov, handoff/team/BESTTOOLS.md, PK/K wave): the lesson's own model first (pre-loaded with ----------
+# this problem's numbers), then the concrete or picture bridge, then another view. Planned keys show as "coming soon".
+from lessons import set_best, set_support_tools  # noqa: E402
+set_best(L, {
+    "warm": [
+        [{"k": "cube", "n": 5}, {"k": "tenframe", "count": 5}, {"k": "numberline", "from": 2, "to": 6, "labels": "all", "marks": [5], "jumps": [[5, 4, "-1"]]}],
+        [{"k": "cube", "towers": [12, 8, 12]}, {"k": "numberline", "from": 0, "to": 20, "labels": "all", "marks": [12, 8, 12]}, {"k": "compare", "a": 12, "b": 8}],
+        [{"k": "tenframe", "count": 8}, {"k": "dotcards", "n": 8, "layout": "frame"}, {"k": "rekenrek", "beads": 20, "show": 8}],
+        [{"k": "dotcards", "n": 6, "layout": "domino", "parts": [3, 3]}, {"k": "flashdots", "n": 6, "style": "tenframe", "seconds": 2, "parts": [3, 3]}, {"k": "tenframe", "count": 6}],
+    ],
+    "prereq": [
+        [{"k": "fractionbar", "den": 4, "shaded": 1}, {"k": "numbertrack", "from": 0, "to": 10}],
+        [{"k": "equalgroups", "groups": 2, "each": 4, "total": 8}, {"k": "counters", "n": 8, "rows": 4}],
+        [{"k": "counters", "n": 12}, {"k": "countmat", "n": 12, "kind": "counter", "layout": "line"}, {"k": "tenframe", "count": 12, "frames": 2}],
+    ],
+    "ido": [
+        [{"k": "fractionofset", "total": 12, "num": 1, "den": 4, "answer": 3}, {"k": "equalgroups", "groups": 4, "each": 3, "total": 12, "item": "counters"}, {"k": "barmodel", "mode": "share", "total": 12, "groups": 4, "each": "?", "answer": 3}],
+        [{"k": "fractionofset", "total": 8, "num": 1, "den": 4, "answer": 2}, {"k": "barmodel", "mode": "partwhole", "whole": 8, "parts": [2, 2, 2, 2]}, {"k": "equalgroups", "groups": 4, "each": 2, "total": "?", "answer": 8}],
+    ],
+    "wedo": [
+        [{"k": "fractionofset", "total": 16, "num": 1, "den": 4, "answer": 4}, {"k": "equalgroups", "groups": 4, "each": 4, "total": 16, "item": "counters"}, {"k": "barmodel", "mode": "share", "total": 16, "groups": 4, "each": "?", "answer": 4}],
+        [{"k": "fractionofset", "total": 8, "num": 1, "den": 4, "answer": 2}, {"k": "equalgroups", "groups": 4, "each": 2, "total": 8, "item": "counters"}, {"k": "barmodel", "mode": "share", "total": 8, "groups": 4, "each": "?", "answer": 2}],
+        [{"k": "fractionofset", "total": 8, "num": 1, "den": 4, "answer": 2}, {"k": "equalgroups", "groups": 4, "each": 2, "total": 8, "item": "counters"}, {"k": "barmodel", "mode": "share", "total": 8, "groups": 4, "each": "?", "answer": 2}],
+        [{"k": "fractionofset", "total": 20, "num": 1, "den": 4, "answer": 5}, {"k": "barmodel", "mode": "partwhole", "whole": 20, "parts": [5, 5, 5, 5]}, {"k": "equalgroups", "groups": 4, "each": 5, "total": "?", "answer": 20}],
+    ],
+    "youdo": [
+        [{"k": "fractionofset", "total": 4, "num": 1, "den": 4, "answer": 1}, {"k": "equalgroups", "groups": 4, "each": 1, "total": 4, "item": "counters"}, {"k": "barmodel", "mode": "share", "total": 4, "groups": 4, "each": "?", "answer": 1}],
+        [{"k": "fractionofset", "total": 8, "num": 1, "den": 4, "answer": 2}, {"k": "equalgroups", "groups": 4, "each": 2, "total": 8, "item": "counters"}, {"k": "barmodel", "mode": "share", "total": 8, "groups": 4, "each": "?", "answer": 2}],
+        [{"k": "counters", "n": 8}, {"k": "countmat", "n": 8, "kind": "counter", "layout": "line"}, {"k": "tenframe", "count": 8}],
+        [{"k": "fractionofset", "total": 12, "num": 1, "den": 4, "answer": 3}, {"k": "equalgroups", "groups": 4, "each": 3, "total": 12, "item": "counters"}, {"k": "barmodel", "mode": "share", "total": 12, "groups": 4, "each": "?", "answer": 3}],
+        [{"k": "fractionofset", "total": 16, "num": 1, "den": 4, "answer": 4}, {"k": "barmodel", "mode": "partwhole", "whole": 16, "parts": [4, 4, 4, 4]}, {"k": "equalgroups", "groups": 4, "each": 4, "total": "?", "answer": 16}],
+        [{"k": "fractionofset", "total": 8, "num": 1, "den": 4, "answer": 2}, {"k": "equalgroups", "groups": 4, "each": 2, "total": 8, "item": "apples"}, {"k": "barmodel", "mode": "share", "total": 8, "groups": 4, "each": "?", "answer": 2}],
+        [{"k": "fractionofset", "total": 8, "num": 1, "den": 4, "answer": 2}, {"k": "equalgroups", "groups": 4, "each": 2, "total": 8, "item": "counters"}, {"k": "barmodel", "mode": "share", "total": 8, "groups": 4, "each": "?", "answer": 2}],
+        [{"k": "fractionofset", "total": 12, "num": 1, "den": 4, "answer": 3}, {"k": "barmodel", "mode": "partwhole", "whole": 12, "parts": [3, 3, 3, 3]}, {"k": "equalgroups", "groups": 4, "each": 3, "total": "?", "answer": 12}],
+    ],
+    "exit": [
+        [{"k": "fractionofset", "total": 16, "num": 1, "den": 4, "answer": 4}, {"k": "equalgroups", "groups": 4, "each": 4, "total": 16, "item": "counters"}, {"k": "barmodel", "mode": "share", "total": 16, "groups": 4, "each": "?", "answer": 4}],
+        [{"k": "fractionofset", "total": 20, "num": 1, "den": 4, "answer": 5}, {"k": "equalgroups", "groups": 4, "each": 5, "total": 20, "item": "counters"}, {"k": "barmodel", "mode": "share", "total": 20, "groups": 4, "each": "?", "answer": 5}],
+    ],
+})
+# support card: (concrete_tool = the virtual twin of the hands-on materials, visual_tool = the picture way)
+set_support_tools(L, {
+    "warm": [
+        ({"k": "cube", "n": 5}, {"k": "tenframe", "count": 5}),
+        ({"k": "cube", "towers": [12, 8]}, {"k": "numbertrack", "from": 1, "to": 12, "marker": 8}),
+        ({"k": "tenframe", "count": 6}, {"k": "tenframe", "count": 8}),
+        ({"k": "fingers", "n": 3}, {"k": "dotcards", "n": 3, "layout": "line", "parts": [3, 3]}),
+    ],
+    "prereq": [
+        ({"k": "fractionbar", "den": 4, "shaded": 1}, {"k": "numbertrack", "from": 0, "to": 10}),
+        ({"k": "equalgroups", "groups": 2, "each": 4, "total": 8}, {"k": "counters", "n": 8, "rows": 4}),
+        ({"k": "countmat", "n": 12, "kind": "counter", "layout": "line"}, {"k": "tenframe", "count": 12, "frames": 2}),
+    ],
+    "ido": [
+        ({"k": "equalgroups", "groups": 4, "each": 3, "total": 12, "item": "counters"}, {"k": "equalgroups", "groups": 4, "each": 1, "total": "?", "answer": 4}),
+        ({"k": "equalgroups", "groups": 4, "each": 2, "total": "?", "answer": 8}, {"k": "fractionofset", "total": 8, "num": 1, "den": 4, "answer": 2}),
+    ],
+    "wedo": [
+        ({"k": "equalgroups", "groups": 4, "each": 4, "total": 16, "item": "counters"}, {"k": "equalgroups", "groups": 4, "each": 1, "total": "?", "answer": 4}),
+        ({"k": "equalgroups", "groups": 4, "each": 2, "total": 8, "item": "counters"}, {"k": "equalgroups", "groups": 4, "each": 1, "total": "?", "answer": 4}),
+        ({"k": "equalgroups", "groups": 4, "each": 2, "total": 8, "item": "counters"}, {"k": "fractionofset", "total": 8, "num": 1, "den": 4, "answer": 2}),
+        ({"k": "equalgroups", "groups": 4, "each": 5, "total": "?", "answer": 20}, {"k": "fractionofset", "total": 20, "num": 1, "den": 4, "answer": 5}),
+    ],
+    "youdo": [
+        ({"k": "equalgroups", "groups": 4, "each": 1, "total": 4, "item": "counters"}, {"k": "equalgroups", "groups": 4, "each": 1, "total": "?", "answer": 4}),
+        ({"k": "equalgroups", "groups": 4, "each": 2, "total": 8, "item": "counters"}, {"k": "equalgroups", "groups": 4, "each": 1, "total": "?", "answer": 4}),
+        ({"k": "countmat", "n": 1, "kind": "counter", "layout": "line"}, {"k": "dotcards", "n": 4, "layout": "line"}),
+        ({"k": "equalgroups", "groups": 4, "each": 3, "total": 12, "item": "counters"}, {"k": "equalgroups", "groups": 4, "each": 1, "total": "?", "answer": 4}),
+        ({"k": "equalgroups", "groups": 4, "each": 4, "total": "?", "answer": 16}, {"k": "fractionofset", "total": 16, "num": 1, "den": 4, "answer": 4}),
+        ({"k": "equalgroups", "groups": 4, "each": 2, "total": 8, "item": "apples"}, {"k": "fractionofset", "total": 8, "num": 1, "den": 4, "answer": 2}),
+        ({"k": "equalgroups", "groups": 4, "each": 2, "total": 8, "item": "counters"}, {"k": "fractionofset", "total": 8, "num": 1, "den": 4, "answer": 2}),
+        ({"k": "equalgroups", "groups": 4, "each": 3, "total": "?", "answer": 12}, {"k": "fractionofset", "total": 12, "num": 1, "den": 4, "answer": 3}),
+    ],
+    "exit": [
+        ({"k": "equalgroups", "groups": 4, "each": 4, "total": 16, "item": "counters"}, {"k": "equalgroups", "groups": 4, "each": 1, "total": "?", "answer": 4}),
+        ({"k": "equalgroups", "groups": 4, "each": 5, "total": 20, "item": "counters"}, {"k": "fractionofset", "total": 20, "num": 1, "den": 4, "answer": 5}),
+    ],
+})
