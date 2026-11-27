@@ -18,7 +18,7 @@ def dials(*vals, maxv=1000, major=100, minor=50):
 
 WARM4 = [
     calc("4 × 5 =", "20", "Multiply", "fluency"),
-    dict(q='<p class="big">500 − 230</p>', a="270", slide="500 − 230 = ___ (column method)", strand="Subtract 3-digit numbers", when="last term", calc=True),
+    dict(q='<p class="big">75 − 32 =</p>', a="43", slide="75 − 32 = ___", strand="Subtract", when="last term", calc=True),
     Wm(wq("Count in 3s.", trk([3, 6, 9, None], cell=64, h=60, fs=30)), "12", "3, 6, 9, ___", "Times tables", "last month"),
     Wm(wq("Complete.", None, "1 yard = {B} feet"), "3", "1 yard = ___ feet", "Length", "last week"),
 ]
@@ -66,7 +66,7 @@ L = dict(
         dict(stars=1, prompt="Read the scale.", svg=dial2(600, r=120), work=fr("The mass is {B} g."), a="600 g"),
         dict(stars=2, prompt="Write &lt;, &gt; or =.", svg=weights(["300 g", "3 kg"]), work=SYM("300 g", "3 kg"), a="300 g < 3 kg"),
         dict(stars=2, prompt="Circle the heavier parcel.", svg=dials(300, 700), work=choices(["A", "B"]), a="B (700 g)"),
-        dict(stars=2, prompt="Write &lt;, &gt; or =.", svg=None, work=SYM("2 kg 400 g", "2 kg 900 g"), a="2 kg 400 g < 2 kg 900 g"),
+        dict(stars=2, wide=True, prompt="Write &lt;, &gt; or =.", svg=None, work=SYM("2 kg 400 g", "2 kg 900 g"), a="2 kg 400 g < 2 kg 900 g"),
         dict(stars=3, prompt="Order the masses. Start with the lightest.", svg=None, work=choices(["1 kg", "400 g", "3 kg"]) + fr("{B} {B} {B}"),
              a="400 g, 1 kg, 3 kg"),
         dict(stars=3, prompt="Tiny says: “750 g is heavier than 50 kg because 750 is bigger.” Explain why Tiny is wrong.", svg=None,
@@ -78,7 +78,7 @@ L = dict(
     ],
 )
 L["student_intro"] = "In this lesson we will compare masses. We look at the unit first, then the numbers."
-finish_warm(L, WARM4, "Give a multiplication chart for box 1, grid paper for box 2, a hundred square for box 3 and a yardstick for box 4.")
+finish_warm(L, WARM4, "Give a multiplication chart for box 1, base 10 for box 2, a hundred square for box 3 and a yardstick for box 4.")
 
 L["guide_src"] = "Guide D · WRM Y3 · Spring · Block 4 · Step 5 · Compare mass"
 L["guide_url"] = "https://drive.google.com/file/d/19Jr2HxrBpd5Hqpp8_KATJWd4rU6oGZOv/view"
@@ -87,7 +87,7 @@ L["guide"] = guide(
     dnm="a bigger number is not always a bigger mass: 750 g is lighter than 50 kg. For kg and g, compare the kilograms first; if they match, compare the grams.",
     model="A balance scale and labeled weights (5 g and 5 kg); then masses lined up kg under kg, g under g.",
     avoid="Converting kg to g to compare (later); comparing digits without the units; judging a dial by how far the pointer turns.",
-    strands=["multiply (fluency)", "subtract 3-digit numbers (last term)", "times tables (last month)", "length (last week)"],
+    strands=["multiply (fluency)", "subtract (last term)", "times tables (last month)", "length (last week)"],
     checks=["Heavier on a balance.", "1 kg is heavier than 100 g.", "300 > 100."],
     gate="if “kg is heavier than g” is not secure, stay with real items on a balance and a 1 kg bag against a 1 g paper clip.",
     vocab=[("mass", "how heavy something is"), ("gram", "a small unit of mass (g)"), ("kilogram", "a big unit of mass (kg): 1 kg = 1,000 g")],
@@ -177,3 +177,81 @@ attach(L, {
           "Read aloud.", "Writing =. Note it.", reveals="Compares kilograms first."),
     ],
 })
+
+
+# ---------- 26 Nov: Visual / concrete support card on every problem; warm-up wording and tools ----------
+from lessons import _gd as _gdl
+def _sup(p, concrete, visual, say, tools, ideas=None):
+    s = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: s["ideas"] = ideas
+    p["guide"] = str(p.get("guide", "")) + _gdl(support=s)
+KG = ["Hold a 1 g paper clip in one hand and a 1 kg bag of sugar in the other.", "Feel which is heavier: the kilogram."]
+CHART = lambda a, b: ["Draw a kg | g chart.", f"Write {a} on the top row and {b} under it.", "Compare the kg column first, then the g column."]
+for p, s in zip(L["prereq"] + L["ido"] + L["wedo"] + L["youdo"] + L["exit"], [
+    (["Put a big ball and a small apple on a real balance.", "Watch which side goes down: that one is heavier."],
+     ["Draw the balance.", "Draw an arrow down on the lower side.", "Label it heavier."], "“The heavier side goes down. The melon is heavier.”", [SC(["ball", "ball"], ["apple"])]),
+    (KG, ["Draw 1 kg as a big bag and 100 g as a small block.", "1 kg is 1,000 g: 10 blocks of 100 g fill the bag."], "“1 kg is 1,000 g. 100 g is less.”", [CMP(1000, 100)]),
+    (["Build 300 with 3 flats and 100 with 1 flat.", "Compare the flats: 3 is more than 1."],
+     ["Number line 0 to 400.", "Mark 100 and 300. 300 is further along."], "“300 is greater than 100.”", [CMP(300, 100), {"k": "numberline", "from": 0, "to": 400, "step": 100, "labels": "all", "marks": [100, 300]}]),
+    (["Put a book and a can on a real balance.", "The lower side is heavier: the book."],
+     ["Draw the balance.", "Arrow down on the book side. Write heavier."], "“The book went down, so the book is heavier.”", [SC(["teddy", "teddy"], ["cup"])]),
+    (["Build a tower of 3 cubes and a tower of 6 cubes.", "Each cube is 1 kg. The 6 tower is taller, so 6 kg is heavier."],
+     ["Number line 0 to 10. Mark 3 and 6.", "3 comes first: 3 kg < 6 kg."], "“Same unit, so compare the numbers.”", [CMP(3, 6), {"k": "numberline", "from": 0, "to": 10, "step": 1, "labels": "all", "marks": [3, 6]}]),
+    (KG + ["100 kilograms is 100 heavy bags; 100 grams is 100 paper clips."],
+     ["Draw 1 small block for g and 1 big block for kg.", "Same number 100, but each kg block is much bigger."], "“The unit tells how big each 1 is.”", [CMP(100, 100000)]),
+    (["Put a 400 g bag on a kitchen scale.", "Watch the pointer stop at the 4th long mark."],
+     ["Draw the dial.", "Count the long marks in 100s: 100, 200, 300, 400."], "“Each long mark is 100 g.”", [DL(400)]),
+    (KG + ["Say: 50 kg is 50 bags of sugar. 750 g is less than 1 bag."],
+     ["Draw a kg | g chart.", "750 g goes in the g column. 50 kg goes in the kg column.", "Any kg is heavier: 750 g < 50 kg."], "“Unit first: kilograms are heavier than grams.”", [CMP(750, 50000)]),
+    (["Two bags: 12 kg and 750 g, 12 kg and 600 g.", "Put 12 one-kilogram blocks with each: the same.", "Then compare 750 g and 600 g."],
+     CHART("12 kg 750 g", "12 kg 600 g"), "“The kilograms are the same, so I compare the grams.”", [CMP(750, 600), {"k": "numberline", "from": 500, "to": 800, "step": 50, "labels": "all", "marks": [600, 750]}]),
+    (["Put a 1 kg bag on one side of a balance and 900 g of rice on the other.", "The 1 kg side goes down."],
+     ["Number line 0 to 1,000 g.", "Mark 900. 1 kg is at 1,000, further along."], "“1 kg is 1,000 g. 900 g is lighter.”", [CMP(900, 1000), {"k": "numberline", "from": 0, "to": 1000, "step": 100, "labels": "all", "marks": [900, 1000]}]),
+    (["Put an apple and a melon on a balance.", "The higher side is lighter: the apple."],
+     ["Draw the balance.", "Arrow up on the apple side. Write lighter."], "“The lighter side goes up.”", [SC(["apple"], ["ball", "ball"])]),
+    (["Build cube towers of 5 and 2.", "The 5 tower is taller: 5 kg is heavier."],
+     ["Number line 0 to 10. Mark 2 and 5.", "5 is further along: 5 kg > 2 kg."], "“Same unit, compare the numbers.”", [CMP(5, 2)]),
+    (["Put a 600 g bag on a kitchen scale.", "Count the long marks to the pointer: 6."],
+     ["Draw the dial.", "Count in 100s to the pointer: 600."], "“Each long mark is 100 g: 600 g.”", [DL(600)]),
+    (KG, ["Draw a kg | g chart.", "300 g goes in the g column, 3 kg in the kg column.", "3 kg is 3,000 g: heavier."], "“Unit first: 300 g < 3 kg.”", [CMP(300, 3000)]),
+    (["Put two parcels on kitchen scales: 300 g and 700 g.", "Hold one in each hand. B feels heavier."],
+     ["Draw 2 dials.", "Count the long marks: A is 300 g, B is 700 g.", "700 > 300: circle B."], "“B shows more grams, so B is heavier.”", [DL(300), DL(700)]),
+    (["Two bags: 2 kg and 400 g, 2 kg and 900 g.", "The kilograms match: 2 and 2.", "900 g is more than 400 g."],
+     CHART("2 kg 400 g", "2 kg 900 g"), "“The kilograms are the same, so I compare the grams.”", [CMP(400, 900)]),
+    (["Write 1 kg, 400 g, 3 kg on cards.", "Hold the 400 g card: grams, so lightest.", "Then 1 kg, then 3 kg."],
+     ["Draw a line from light to heavy.", "Put 400 g first, then 1 kg, then 3 kg."], "“Grams first, then the kilograms in order.”", [CMP(400, 1000), CMP(1000, 3000)]),
+    (KG + ["50 kg is 50 bags; 750 g is less than 1 bag."],
+     ["Draw a kg | g chart.", "Write 750 in the g column, 50 in the kg column.", "kg is heavier, so 50 kg is heavier."], "“The unit matters more than the number.”", [CMP(750, 50000)]),
+    (["Put 1 kg and 900 g on a balance.", "The 1 kg side goes down."],
+     ["Number line 0 to 1,000. Mark 900 and 1,000.", "900 comes first: 900 g < 1 kg."], "“1 kg is 1,000 g.”", [CMP(900, 1000)]),
+    (["Two bags: 1 kg 300 g and 3 kg 300 g.", "Count the kilogram blocks: 1 and 3."],
+     CHART("1 kg 300 g", "3 kg 300 g"), "“Compare the kilograms first: 1 kg < 3 kg.”", [CMP(1, 3)]),
+]):
+    _sup(p, *s)
+
+L["warm4_guides"] = [
+    _gdl(intro="In this box we find 4 × 5.", steps=["4 groups of 5.", "Count in 5s: 5, 10, 15, 20.", "Write 20."],
+         point="4 × 5 means 4 groups of 5; counting in 5s 4 times gives 20.", ell="Frame: “4 groups of 5 is ___.”",
+         tier2="Show 4 hands of 5 fingers.", watch="Writing 9 (adds). Response: “4 groups of 5. Count in 5s.”",
+         tools=[{"k": "array", "rows": 4, "cols": 5, "showTotal": True}],
+         support=dict(concrete=["Make 4 rows of 5 counters.", "Count in 5s: 20."], visual=["Draw a 4 by 5 array.", "Count in 5s down the rows."],
+                      say="“4 fives is 20.”", tools=[{"k": "array", "rows": 4, "cols": 5}])),
+    _gdl(intro="In this box we find 75 − 32.", steps=["Subtract the tens: 70 − 30 = 40.", "Subtract the ones: 5 − 2 = 3.", "Write 43."],
+         point="Take tens from tens and ones from ones: 4 tens and 3 ones is 43.", ell="Frame: “75 − 32 = ___.”",
+         tier2="Build 75 with base 10 and take away 3 rods and 2 cubes.", watch="Writing 47 (5 − 2 the wrong way). Response: “Tens from tens, ones from ones.”",
+         tools=[{"k": "bundles", "tens": 7, "ones": 5}, {"k": "numberline", "from": 40, "to": 80, "step": 10, "labels": "all", "open": True, "jumps": [[75, 45, "−30"], [45, 43, "−2"]]}],
+         support=dict(concrete=["Build 75: 7 rods, 5 cubes.", "Take away 3 rods and 2 cubes.", "4 rods, 3 cubes: 43."], visual=["Open number line.", "Jump back 30 from 75 to 45, then 2 to 43."],
+                      say="“75 take away 32 is 43.”", tools=[{"k": "bundles", "tens": 7, "ones": 5}])),
+    _gdl(intro="In this box we count in 3s.", steps=["Say 3, 6, 9.", "Add 3 more.", "Write 12."],
+         point="Counting in 3s adds 3 each time: 9 + 3 = 12.", ell="Frame: “After 9 comes ___.”",
+         tier2="Jump in 3s on a number line.", watch="Writing 10 (counts in 1s). Response: “Add 3 each time.”",
+         tools=[{"k": "numberline", "from": 0, "to": 15, "step": 1, "labels": "all", "jumps": [[0, 3, "+3"], [3, 6, "+3"], [6, 9, "+3"], [9, 12, "+3"]]}],
+         support=dict(concrete=["Make towers of 3 cubes.", "Add one tower at a time: 3, 6, 9, 12."], visual=["Number line 0 to 15.", "Jump in 3s to 12."],
+                      say="“9 and 3 more is 12.”", tools=[{"k": "hundred", "multiples": 3, "window": [1, 20]}])),
+    _gdl(intro="In this box we write how many feet are in 1 yard.", steps=["Hold a yardstick.", "Lay 3 one-foot rulers along it.", "Write 3."],
+         point="3 rulers of 1 foot fit along 1 yardstick, so 1 yard = 3 feet.", ell="Frame: “1 yard is ___ feet.”",
+         tier2="Lay 3 foot rulers next to a yardstick.", watch="Writing 12 (inches in a foot). Response: “Feet, not inches. Count the rulers.”",
+         tools=[{"k": "convert", "pair": "yd-ft", "rows": [1, 2, 3]}],
+         support=dict(concrete=["Lay 3 one-foot rulers along a yardstick.", "Count the rulers: 3."], visual=["Draw a long bar for 1 yard.", "Split it into 3 equal feet."],
+                      say="“1 yard is 3 feet.”", tools=[{"k": "convert", "pair": "yd-ft", "rows": [1, 2, 3]}])),
+]

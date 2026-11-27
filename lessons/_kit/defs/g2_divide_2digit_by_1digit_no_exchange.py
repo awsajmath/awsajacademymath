@@ -13,8 +13,8 @@ SH = lambda t, g: {"k": "barmodel", "mode": "share", "total": t, "groups": g, "e
 MC = lambda col: {"k": "multchart", "col": col, "upTo": 10}
 
 WARM4 = [
-    calc("4 × 3 =", "12", "Multiplication facts", "fluency"),
-    calc("23 × 3 =", "69", "Multiply 2-digit by 1-digit", "last week"),
+    calc("5 × 3 =", "15", "Multiplication facts", "fluency"),
+    calc("10 × 4 =", "40", "Multiply by 10", "last week"),
     Wm(wq("Write the missing number.") + big("40 + {B} = 100"), "60", "40 + ___ = 100", "Number bonds to 100", "last month"),
     Wm(wq("Write the number. 3 hundreds, 4 tens and 6 ones.") + big("{B}"), "346", "3 hundreds, 4 tens and 6 ones. Write the number.",
        "Place value", "last term"),
@@ -53,7 +53,7 @@ L = dict(
         dict(prompt="Share 48 into 4 equal rows. Draw the counters.", svg=share(4, 1, 2, blank=True), work=fr("48 ÷ 4 = {B}"),
              a="12 (1 ten and 2 ones in each row)"),
         dict(prompt="Find 66 ÷ 2. Divide each part.", svg=pwd(66, [60, 6], 2), a="30 + 3 = 33"),
-        dict(prompt="Tiny says: “44 ÷ 4 = 22.” Circle True or False. Explain.", work=TF + fr("44 ÷ 4 = {B}"),
+        dict(prompt="Tiny says: “44 ÷ 4 = 22.” Circle True or False. Explain.", work=TF + fr("44 ÷ 4 = {B}") + '<div class="wline"></div>',
              a="False. 4 tens ÷ 4 = 1 ten, 4 ones ÷ 4 = 1 one. 44 ÷ 4 = 11."),
         dict(prompt="Which fact helps you find 60 ÷ 3? Circle it.", work=mc(["6 + 3 = 9", "6 ÷ 3 = 2", "60 − 3 = 57"]),
              a="b) 6 ÷ 3 = 2, so 6 tens ÷ 3 = 2 tens = 20"),
@@ -86,7 +86,7 @@ L["guide"] = guide(
     dnm="tens first: 63 ÷ 3 is 60 ÷ 3 = 20 and 3 ÷ 3 = 1, so 21. Every group must be worth the same, not just have the same number of counters.",
     model="A Tens | Ones chart with one row per group (share the tens counters, then the ones), then a part-whole model with ÷ on each part.",
     avoid="Short division (the bus stop layout); numbers that need an exchange; remainders.",
-    strands=["multiplication facts (fluency)", "multiply 2-digit by 1-digit (last week)", "number bonds to 100 (last month)",
+    strands=["multiplication facts (fluency)", "multiply by 10 (last week)", "number bonds to 100 (last month)",
              "place value (last term)"],
     checks=["63 = 60 + 3.", "6 ÷ 3 = 2.", "60 ÷ 3 = 20."],
     gate="if 60 ÷ 3 is shaky, stop. Build 6 tens with base 10 and share them into 3 rows: 2 tens = 20 in each row.",
@@ -185,3 +185,80 @@ attach(L, {
           "Read the choices aloud.", "Read aloud.", "Circling the ones. Note it.", reveals="Knows the order: tens first."),
     ],
 })
+
+# ---------- qw3 (27 Nov): visual / concrete support card on every problem, warm-up guides, tools preloaded ----------
+from lessons import _gd as _g0  # noqa: E402
+
+
+def _S(c, v, s, *t, i=None):
+    d = dict(concrete=c, visual=v, say=s, tools=list(t))
+    if i: d["ideas"] = i
+    return d
+
+
+def _sup(L, sups):
+    for sec, lst in sups.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, s in zip(L[sec], lst):
+            kw = getattr(p.get("guide"), "kw", None)
+            if kw is not None:
+                kw = dict(kw); kw.setdefault("tools", s["tools"])
+                p["guide"] = _g0(**{**kw, "support": s})
+            else:
+                p["guide"] = p.get("guide", "") + _g0(support=s)
+
+
+def _dv(n, d):
+    """support card: n ÷ d with no exchange, tens first, then ones"""
+    t, o = n // 10, n % 10
+    return _S([f"Build {n} with base 10: {t} rods and {o} cubes.", f"Share the rods into {d} groups: {t // d} in each.",
+               f"Share the cubes: {o // d} in each.", f"Count 1 group: {t // d} tens and {o // d} ones = {n // d}."],
+              [f"Draw {d} rows on a Tens | Ones chart.", f"Draw the tens 1 at a time in each row, then the ones.", "Every row is worth the same: read 1 row."],
+              f"“Each group gets the same. {t} tens ÷ {d} = {t // d} tens. {o} ones ÷ {d} = {o // d} ones.”",
+              {"k": "equalgroups", "groups": d, "each": n // d, "total": n}, PW(n, [t * 10, o]))
+
+
+_sup(L, {
+    "prereq": [_S(["Build 63 with 6 rods and 3 cubes.", "Put the rods in one pile, the cubes in another.", "Count the rods in 10s: 60. The cubes: 3."],
+                  ["Draw 6 sticks and 3 dots.", "Write 60 under the sticks and 3 under the dots."], "“63 is 6 tens and 3 ones: 60 + 3.”", PVC(63), PW(63, [60, 3])),
+               _S(["Share 6 counters into 3 cups, 1 at a time.", "Count 1 cup: 2."], ["Draw 3 circles. Draw 6 dots, 1 in each circle in turn."],
+                  "“6 shared into 3 equal groups is 2 in each.”", {"k": "equalgroups", "groups": 3, "each": 2, "total": 6}),
+               _S(["Share 6 rods into 3 groups: 2 rods each.", "2 rods is 20."], ["Draw 6 sticks in 3 groups of 2 sticks.", "Count 1 group in 10s: 10, 20."],
+                  "“6 tens ÷ 3 = 2 tens. 2 tens is 20.”", {"k": "equalgroups", "groups": 3, "each": 20, "total": 60})],
+    "ido": [_dv(39, 3), _dv(84, 4), _dv(36, 3)],
+    "wedo": [_dv(48, 4), _dv(66, 2),
+             _S(["Build 44: 4 rods, 4 cubes.", "Share into 4 groups: 1 rod and 1 cube each.", "1 group is 11, not 22."],
+                ["Draw 4 rows. Put 1 ten and 1 one in each.", "Read 1 row: 11."], "“Count the value of the counters in a row, not how many.”",
+                {"k": "equalgroups", "groups": 4, "each": 11, "total": 44}, PVC(44)),
+             _S(["Share 6 rods into 3 groups: 2 rods each.", "Now say it: 6 tens ÷ 3 = 2 tens."], ["Draw 6 sticks split into 3 groups.", "Match it to 6 ÷ 3 = 2."],
+                "“6 ÷ 3 = 2 helps, because 60 is 6 tens.”", {"k": "multchart", "col": 3, "upTo": 10})],
+    "youdo": [_dv(68, 2), _dv(69, 3), _dv(86, 2), _dv(96, 3),
+              _S(["Build each number with rods and cubes.", "Share it. Does each group get 1 rod and 1 cube?"], ["Draw each one on a Tens | Ones chart.", "Circle the ones that make 11."],
+                 "“11 is 1 ten and 1 one in each group.”", {"k": "equalgroups", "groups": 2, "each": 11, "total": 22}, {"k": "equalgroups", "groups": 5, "each": 11, "total": 55},
+                 {"k": "equalgroups", "groups": 8, "each": 11, "total": 88}),
+              _dv(48, 4), _dv(63, 3), _S(["Build 88 and share into 4 groups: 22.", "Build 66 and share into 3 groups: 22."], ["Draw both part-whole models.", "Compare the answers."],
+                                        "“Work out both sides. Then compare.”", PW(88, [80, 8]), PW(66, [60, 6]))],
+    "exit": [_dv(64, 2), _S(["Build 64 with rods and cubes.", "Share the rods first, then the cubes."], ["Draw the chart. Fill the Tens column first."],
+                            "“We share the tens first: they are the biggest parts.”", PVC(64))],
+})
+
+L["warm4_guides"] = [
+    gd(intro="We multiply by 5.", steps=["5 × 3 is 5 groups of 3, or 3 groups of 5.", "Count in 5s: 5, 10, 15.", "Write 15."],
+       point="Multiplying counts equal groups, so counting in 5s 3 times gives the total.", ell="Frame: “3 groups of 5 is ___.”", tier2="Count 5s on a hand: 5, 10, 15.",
+       watch="Writing 8 (added). Response: “× means groups.”", tools=[{"k": "array", "rows": 3, "cols": 5, "showTotal": True}],
+       support=_S(["Make 3 groups of 5 cubes.", "Count in 5s."], ["Draw 3 rows of 5 dots.", "Count in 5s: 5, 10, 15."], "“3 groups of 5 is 15.”", {"k": "equalgroups", "groups": 3, "each": 5, "total": 15})),
+    gd(intro="We multiply by 10.", steps=["10 × 4 is 4 groups of 10.", "Count in 10s: 10, 20, 30, 40.", "Write 40."],
+       point="4 groups of 10 is 4 tens, which is 40.", ell="Frame: “4 tens is ___.”", tier2="Count 4 rods in 10s.",
+       watch="Writing 14. Response: “Count in 10s.”", tools=[{"k": "equalgroups", "groups": 4, "each": 10, "total": 40}],
+       support=_S(["Put out 4 rods.", "Count in 10s."], ["Draw 4 sticks.", "Count 10, 20, 30, 40."], "“4 tens is 40.”", {"k": "bundles", "tens": 4, "ones": 0})),
+    gd(intro="We find the number to make 100.", steps=["Start at 40.", "Count on in 10s to 100: 50, 60, 70, 80, 90, 100.", "6 tens: 60."],
+       point="40 and 60 make 100 because 4 tens and 6 tens make 10 tens.", ell="Frame: “40 and ___ make 100.”", tier2="Use a 100 square: count the rows from 40.",
+       watch="Writing 6. Response: “6 tens is 60.”", tools=[{"k": "numberline", "from": 0, "to": 100, "step": 10, "labels": "all", "jumps": [[40, 100, "?"]]}],
+       support=_S(["Put 4 rods on a 100 flat.", "Add rods until it is covered: 6 more."], ["Draw a bar of 100: 40 and ? parts.", "Count the tens in the ? part."],
+                  "“4 tens and 6 tens make 10 tens: 100.”", {"k": "barmodel", "mode": "partwhole", "whole": 100, "parts": [40, "?"], "answer": 60})),
+    gd(intro="We write a number from hundreds, tens and ones.", steps=["3 hundreds: write 3 in the hundreds.", "4 tens: write 4.", "6 ones: write 6. 346."],
+       point="Each digit shows how many of that place, so 3 hundreds, 4 tens, 6 ones is 346.", ell="Frame: “___ hundreds, ___ tens, ___ ones is ___.”",
+       tier2="Build it with base 10 on a chart.", watch="Writing 30046. Response: “One digit in each column.”", tools=[{"k": "pvchart", "digits": 346}],
+       support=_S(["Build 3 flats, 4 rods and 6 cubes on a chart.", "Write the digit under each column."], ["Draw squares, sticks and dots in H, T, O.", "Read the number."],
+                  "“3 hundreds, 4 tens and 6 ones is 346.”", {"k": "pvchart", "digits": 346})),
+]

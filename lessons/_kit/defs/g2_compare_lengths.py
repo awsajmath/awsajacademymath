@@ -27,7 +27,7 @@ L = dict(
         W(big("90 − 45 ="), "45", "90 − 45 = ___", "Subtract", "fluency", calc=True),
         W(f'Complete.{fr(f"6 cm = {BOX} mm")}', "60", "6 cm = ___ mm", "Length", "last week"),
         W(f'Write &lt;, &gt; or =.{big("405 ○ 450")}', "405 &lt; 450", "405 ___ 450", "Compare numbers", "last term"),
-        W(big("347 − 125 ="), "222", "347 − 125 = ___", "Subtract in columns", "last month", calc=True),
+        W(big("47 − 25 ="), "22", "47 − 25 = ___", "Subtract", "last month", calc=True),
     ],
     prereq=[
         dict(q=f'How many cm are in 1 m?{fr(f"{BOX} cm")}', a="100", slide="1 m = ___ cm"),
@@ -48,7 +48,7 @@ L = dict(
         dict(prompt="Write &lt;, &gt; or =.", wide=True, work=big(f"100 mm {BOX} 1 m") + fr(f"100 mm = {BOX} cm"), a="10 cm · 100 mm < 1 m",
              notes="100 mm = 10 cm. 1 m = 100 cm. 10 &lt; 100. SAY: “A bigger number is not always longer.”"),
         dict(prompt="Order the heights. Start with the shortest.", wide=True,
-             work=big("Ali 1 m 12 cm · Sara 98 cm · Omar 109 cm") + fr(f"{BOX}, {BOX}, {BOX}"), a="Sara 98 cm, Omar 109 cm, Ali 112 cm",
+             work=big("Ali 1 m 12 cm · Sara 98 cm") + big("Omar 109 cm") + fr(f"{BOX}, {BOX}, {BOX}"), a="Sara 98 cm, Omar 109 cm, Ali 112 cm",
              notes="Change all to cm: 112, 98, 109. Order: 98, 109, 112. Sara, Omar, Ali."),
     ],
     wedo=[
@@ -74,7 +74,7 @@ L = dict(
              work=fr(f"Length {BOX} cm") + fr(f"Width {BOX} cm") + fr(f"Difference {BOX} cm"), a="Answers vary: length − width"),
         dict(stars=3, prompt="Huda says 9 cm is longer than 85 mm because 9 is less than 85. Explain who is right.",
              work=choices(["9 cm is longer", "85 mm is longer"]) + '<div class="wline"></div>', a="9 cm is longer: 9 cm = 90 mm and 90 > 85"),
-        dict(stars=3, work=True, multistep=True,
+        dict(stars=3, work=fr(f"{BOX} cm"), multistep=True,
              prompt="A red ribbon is 2 m long. A blue ribbon is 145 cm long. How many cm longer is the red ribbon?",
              a="2 m = 200 cm · 200 − 145 = 55 cm"),
     ],
@@ -93,8 +93,8 @@ L["guide"] = guide(
     dnm="a bigger number is not always longer: 390 mm (39 cm) is shorter than 1 m. Use 10 mm = 1 cm and 100 cm = 1 m. Measure from 0 every time.",
     model="Lettered bars lined up at one start line; a conversion line (all in cm) before comparing or ordering.",
     avoid="Adding lengths and decimals. Comparing without converting.",
-    strands=["subtract", "cm and mm", "compare numbers", "column subtraction"],
-    checks=["1 m = 100 cm.", "39 mm = 3 cm 9 mm.", "Circle the longer of two bars."],
+    strands=["subtract", "cm and mm", "compare numbers", "subtract tens and ones"],
+    checks=["1 m = 100 cm.", "1 cm = 10 mm.", "Circle the longer of two bars."],
     gate="if 10 mm = 1 cm and 100 cm = 1 m are not secure, rehearse both facts (TA pre-teach) before any comparing.",
     vocab=[("longer", "more length"), ("shorter", "less length"), ("same unit", "both in cm, or both in m")],
     words=["“Are the units the same?”", "“Change them to cm first.”", "“Which number is bigger now? So which is longer?”",
@@ -111,7 +111,7 @@ L["guide"] = guide(
     show="“Which is longer: 450 mm or 40 cm?” (450 mm = 45 cm, so 450 mm.)",
     stems="“Change them to the same unit.” · “___ is longer than ___.” · “___ &gt; ___.”",
     support="Rulers (cm and mm), meter sticks, a fact card: 10 mm = 1 cm, 100 cm = 1 m.")
-L["warm_guide"] = warm_guide(["subtract", "cm and mm", "compare numbers", "column subtraction"],
+L["warm_guide"] = warm_guide(["subtract", "cm and mm", "compare numbers", "subtract tens and ones"],
                              "Read the boxes aloud. Have a ruler and base 10 on the table.")
 L["learn_guide"] = gd(intro="In this lesson we will compare lengths.",
     point="We can only compare numbers when the units match: 2 m is 200 cm, so it is longer than 120 cm even though 2 is a smaller number.",
@@ -185,3 +185,97 @@ finish(L, {
           "Frame: “The longest is ___.”", "Ruler allowed.", "Starting with 60 mm. Note it.", tools=[CV("cm-mm", [7, 8])], reveals="Orders mixed units."),
     ],
 })
+
+# ---------- qw3 (27 Nov): visual / concrete support card on every problem, warm-up guides, tools preloaded ----------
+from lessons import _gd as _g0  # noqa: E402
+
+
+def _S(c, v, s, *t, i=None):
+    d = dict(concrete=c, visual=v, say=s, tools=list(t))
+    if i: d["ideas"] = i
+    return d
+
+
+def _sup(L, sups):
+    for sec, lst in sups.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, s in zip(L[sec], lst):
+            kw = getattr(p.get("guide"), "kw", None)
+            if kw is not None:
+                kw = dict(kw); kw.setdefault("tools", s["tools"])
+                p["guide"] = _g0(**{**kw, "support": s})
+            else:
+                p["guide"] = p.get("guide", "") + _g0(support=s)
+
+
+def _cmp(a, b, cm_a, cm_b, unit="cm"):
+    """support card: compare 2 lengths a and b, both changed to the same unit (cm_a, cm_b)"""
+    return _S([f"Cut 2 paper strips: {a} and {b}." if max(cm_a, cm_b) <= 300 and unit == "cm" else f"Show {a} and {b} on a ruler or meter stick.",
+               "Line up the ends at one start line.", "Which strip goes further? That one is longer."],
+              [f"Draw both as bars from one start line, in {unit}: {cm_a} {unit} and {cm_b} {unit}.", "Compare the numbers in the same unit."],
+              f"“Same unit first: {cm_a} {unit} and {cm_b} {unit}. Now the numbers tell us which is longer.”",
+              {"k": "barmodel", "mode": "compare", "bars": [{"label": a, "value": cm_a}, {"label": b, "value": cm_b}], "diff": "?", "answer": abs(cm_a - cm_b), "unit": unit})
+
+
+def _order(names, vals, unit="cm", first="shortest"):
+    return _S(["Cut a paper strip for each length (or mark it on a meter stick).", "Line them up at one start line.", f"Put them in order, {first} first."],
+              [f"Write each length in {unit}: " + ", ".join(f"{n} = {v} {unit}" for n, v in zip(names, vals)) + ".", "Draw a bar for each. Order the bars."],
+              "“All in the same unit. Now we can order the numbers.”",
+              {"k": "numberline", "from": (min(vals) // 10) * 10, "to": (max(vals) // 10 + 1) * 10, "step": 10 if max(vals) - min(vals) > 20 else 1,
+               "labels": "ends", "marks": sorted(vals)})
+
+
+CVS = lambda pair, rows: {"k": "convert", "pair": pair, "rows": rows}
+_sup(L, {
+    "prereq": [_S(["Lay 1 cm cubes along a meter stick in tens.", "Count the tens: 10, 20 ... 100."], ["Draw a meter stick split into 10 parts of 10 cm.", "Count in 10s to 100."],
+                  "“1 m is 100 cm, because 100 cm fit along it.”", CVS("m-cm", [1]), {"k": "ruler", "unit": "cm", "length": 30}),
+               _S(["Look at 0 to 1 cm on a ruler with a magnifier.", "Touch each small mark and count: 10."], ["Draw 1 cm big with 10 small marks.", "Count the marks."],
+                  "“1 cm has 10 mm, because 10 small steps fill it.”", {"k": "ruler", "unit": "cm", "length": 10, "mm": True, "start": 0, "end": 1}),
+               _S(["Cut 2 strips: 6 cubes and 9 cubes long.", "Line them up at one end."], ["Draw 2 bars from one start line.", "Ring the bar that goes further."],
+                  "“Same start. The one that goes further is longer.”", {"k": "unitmeasure", "items": [{"name": "A", "len": 6, "color": "red"}, {"name": "B", "len": 9, "color": "blue"}], "unit": "cubes"})],
+    "ido": [_cmp("120 cm", "2 m", 120, 200), _cmp("100 mm", "1 m", 10, 100), _order(["Ali", "Sara", "Omar"], [112, 98, 109])],
+    "wedo": [_cmp("250 mm", "20 cm", 25, 20), _cmp("3 m", "300 cm", 300, 300),
+             _S(["Hold a meter stick (100 cm).", "Cut a strip for each length. Hold it next to the stick.", "Is it past the end? Then it is longer than 1 m."],
+                ["Draw a line at 100 cm on a number line.", "Mark 85, 110, 150, 99. Which are past 100?"], "“1 m is 100 cm. Longer than 1 m means more than 100 cm.”",
+                {"k": "numberline", "from": 80, "to": 160, "step": 10, "labels": "all", "marks": [85, 99, 100, 110, 150]}),
+             _S(["Put the ruler at 0 on one end of the book. Read the other end.", "Measure the long side, then the short side.", "Lay 2 strips: cut the short one from the long one. What is left?"],
+                ["Draw 2 bars: length and width.", "The difference is the extra part of the long bar."], "“Difference: how much longer one length is.”",
+                {"k": "ruler", "unit": "cm", "length": 30, "start": 0, "end": 28, "object": "ribbon"},
+                {"k": "barmodel", "mode": "compare", "bars": [{"label": "length", "value": 28}, {"label": "width", "value": 21}], "diff": "?", "answer": 7, "unit": "cm"})],
+    "youdo": [_cmp("5 m", "50 cm", 500, 50), _cmp("40 mm", "4 cm", 40, 40, "mm"), _cmp("2 m", "150 cm", 200, 150),
+              _order(["1 m 5 cm", "130 cm", "1 m"], [105, 130, 100]), _cmp("390 mm", "1 m", 39, 100),
+              _S(["Put a meter stick at the end of the desk, at 0.", "Read the long side. Then the short side.", "Cut the short length from a long strip. Measure what is left."],
+                 ["Draw a bar for the length and a bar for the width.", "Ring the extra part: that is the difference."], "“Longer minus shorter gives the difference.”",
+                 {"k": "ruler", "unit": "cm", "length": 30}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "length", "value": "?"}, {"label": "width", "value": "?"}], "diff": "?"}),
+              _cmp("9 cm", "85 mm", 90, 85, "mm"),
+              _S(["Cut a red strip 200 cm (2 m) and a blue strip 145 cm.", "Line them up. Measure the extra red part."],
+                 ["Draw 2 bars: red 200 cm, blue 145 cm.", "The gap is 200 − 145. Count on: 145 to 150 is 5, 150 to 200 is 50."], "“2 m is 200 cm. Then find the difference.”",
+                 {"k": "barmodel", "mode": "compare", "bars": [{"label": "red", "value": 200}, {"label": "blue", "value": 145}], "diff": "?", "answer": 55, "unit": "cm"},
+                 {"k": "numberline", "from": 140, "to": 200, "step": 5, "labels": [140, 145, 150, 200], "jumps": [[145, 150, "+5"], [150, 200, "+50"]]})],
+    "exit": [_cmp("170 cm", "2 m", 170, 200), _order(["60 mm", "8 cm", "7 cm"], [60, 80, 70], "mm", "longest")],
+})
+
+L["warm4_guides"] = [
+    gd(intro="We subtract 45 from 90.", steps=["Count back 40 from 90: 50.", "Count back 5 more: 45.", "Write 45."],
+       point="Subtracting the tens, then the ones, keeps each step small; the answer is what is left.", ell="Frame: “90 take away 45 is ___.”",
+       tier2="Use a hundred square: up 4 rows, back 5.", watch="Writing 55 (added back). Response: “Take away means count back.”",
+       tools=[{"k": "numberline", "from": 40, "to": 90, "step": 5, "labels": "all", "jumps": [[90, 50, "−40"], [50, 45, "−5"]]}],
+       support=_S(["Make 90 with 9 rods.", "Take away 4 rods. Swap 1 rod for 10 cubes. Take away 5 cubes."], ["Draw 9 sticks. Cross out 4 sticks and 5 dots."],
+                  "“90 take away 45 leaves 45.”", {"k": "bundles", "tens": 9, "ones": 0})),
+    gd(intro="We change cm to mm.", steps=["1 cm is 10 mm.", "6 cm is 6 tens of mm.", "Write 60."],
+       point="Each cm holds 10 mm, so 6 cm is 6 groups of 10 mm.", ell="Frame: “6 cm is ___ mm.”", tier2="Count the mm on a ruler in 10s.",
+       watch="Writing 6 or 600. Response: “Count the small marks to 6 cm.”", tools=[{"k": "convert", "pair": "cm-mm", "rows": [1, 6]}],
+       support=_S(["Put a ruler on the table. Find 6 cm.", "Count the mm in 10s: 10, 20 ... 60."], ["Draw 6 boxes of 10 mm.", "Count in 10s."],
+                  "“6 groups of 10 mm is 60 mm.”", {"k": "ruler", "unit": "cm", "length": 10, "mm": True, "start": 0, "end": 6})),
+    gd(intro="We compare 405 and 450.", steps=["Hundreds: 4 and 4.", "Tens: 0 and 5.", "0 tens is less: 405 < 450."],
+       point="We compare the biggest place first because a ten is worth more than any ones.", ell="Frame: “___ is less than ___.”", tier2="Build both with base 10.",
+       watch="Saying 405 is more (5 ones). Response: “Hundreds first, then tens.”", tools=[{"k": "compare", "a": 405, "b": 450}],
+       support=_S(["Build 405 and 450 with base 10.", "Match the flats. Compare the rods: 0 and 5."], ["Draw both on place value charts.", "Ring the tens."],
+                  "“Same hundreds. 0 tens is less than 5 tens.”", {"k": "pvchart", "digits": 405}, {"k": "pvchart", "digits": 450})),
+    gd(intro="We subtract 25 from 47.", steps=["Ones: 7 − 5 = 2.", "Tens: 4 − 2 = 2.", "Write 22."],
+       point="We take ones from ones and tens from tens because they are different sizes.", ell="Frame: “___ ones take away ___ ones is ___.”",
+       tier2="Build 47 with rods and cubes.", watch="Writing 72 (subtracts the wrong way). Response: “Take the bottom number away from the top.”",
+       tools=[{"k": "column", "op": "-", "a": 47, "b": 25}],
+       support=_S(["Build 47: 4 rods, 7 cubes.", "Take away 2 rods and 5 cubes. Count what is left."], ["Draw 4 sticks and 7 dots.", "Cross out 2 sticks and 5 dots."],
+                  "“Ones from ones, tens from tens.”", {"k": "bundles", "tens": 4, "ones": 7})),
+]
