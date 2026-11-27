@@ -207,3 +207,86 @@ for p, g in zip(L["exit"], [
 from defs import _pk_w4 as w
 _E = L["warm4"]
 w.w4(L, [w.dots(5), w.heavy("brick", "feather", "left", when="last term"), _E[0], _E[1]])
+
+# ---- qw7 b18 (26 Nov additions): Visual / concrete support card on every problem; warm4_guides with tools
+from lessons import _gd as _gd26
+
+
+def _S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _add26(L, cards):
+    for sec, lst in cards.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, sup in zip(L[sec], lst):
+            p["guide"] = str(p.get("guide", "")) + _gd26(support=sup)
+
+
+TF = lambda n: {"k": "tenframe", "count": n}
+FG = lambda n: {"k": "fingers", "n": n}
+RK = lambda n: {"k": "rekenrek", "beads": 20, "show": n}
+NC10 = {"k": "numcards", "from": 1, "to": 10}
+_add26(L, {
+    "prereq": [
+        _S(["Put a counter on each star.", "Move them to a ten frame: 5 on top, 5 below.", "The frame is full: 10."], ["Point to the top row: 5.", "Count on the bottom row: 6 to 10."],
+           "“5 and 5 more is 10. A full ten frame is 10.”", [TF(10), {"k": "objects", "kind": "star", "n": 10, "color": "yellow"}]),
+        _S(["Show 5 fingers on one hand and 3 on the other.", "Say 5, count on: 6, 7, 8."], ["Point to the full hand: 5.", "Count on the other hand: 6, 7, 8."],
+           "“A full hand is 5. 5 and 3 more is 8.”", [FG(8), TF(8)]),
+    ],
+    "ido": [
+        _S(["Put 5 counters in the top row and 4 below.", "Show 5 fingers and 4 fingers.", "Count all: 9."], ["Point to the 5 dots, then the 4 dots.", "Count on: 6, 7, 8, 9."],
+           "“5 and 4 more is 9.”", [TF(9), FG(9)]),
+        _S(["Fill the top row of a ten frame: 5.", "Fill the bottom row: 6 to 10.", "No gaps: full."], ["Point to each box.", "Every box has a counter: 10."],
+           "“A full ten frame is 10.”", [TF(10), FG(10)]),
+    ],
+    "wedo": [
+        _S(["Push 5 red beads across.", "Push 4 blue beads: 6, 7, 8, 9.", "1 bead is left back."], ["Point to the 5 red beads.", "Count on the next 4: 9."],
+           "“5 red and 4 more is 9.”", [RK(9), FG(9)]),
+        _S(["Push 5 red beads across.", "Push 5 more: 6 to 10.", "No beads left back on that row."], ["Point to 5 red and 5 more.", "Count on: 10."],
+           "“5 and 5 is 10.”", [RK(10), TF(10)]),
+        _S(["Build the cubes: a row of 5 and a row of 4.", "Say 5, count on: 6, 7, 8, 9.", "Find the 9 card."], ["Point to the row of 5.", "Count on the next row: 9. Circle 9."],
+           "“5 and 4 more is 9 cubes.”", [TF(9), {"k": "numcards", "from": 8, "to": 10}]),
+        _S(["Lay number cards 1 to 10 in order.", "Turn one face down.", "Count along. Which number is hidden?"], ["Point to each card and say it.", "After 8 and before 10 comes 9."],
+           "“After 8 comes 9, then 10.”", [{"k": "numbertrack", "from": 1, "to": 10, "hide": [9]}, {"k": "numcards", "from": 1, "to": 10, "hide": [9]}]),
+    ],
+    "youdo": [
+        _S(["Put 5 counters in the top row.", "Put 4 below. Count: 9.", "1 box is empty."], ["Draw 5 in the top row.", "Draw 4 below. 1 box stays empty."],
+           "“9 is 1 gap from full.”", [TF(9)]),
+        _S(["Fill a ten frame: 10.", "Show 9 fingers.", "Match each to its card."], ["Count the frame: 10. Join it to 10.", "Count the fingers: 9. Join them to 9."],
+           "“Full frame is 10. 9 fingers is 1 less.”", [TF(10), FG(9), NC10]),
+        _S(["Push 10 beads across on one row.", "Push 9 on another row.", "Find the row with 1 bead left back."], ["Point to the 5 red beads on each string.", "Count on. Find 9."],
+           "“9 beads: 1 bead is left back.”", [RK(9), RK(10)]),
+        _S(["Put 10 counters in 2 rows of 5.", "Draw 1 thing for each counter."], ["Draw 5 in a row.", "Draw 5 more under them. Count: 10."],
+           "“2 rows of 5 make 10.”", [TF(10), {"k": "counters", "n": 10, "color": "red", "rows": 5}]),
+    ],
+    "exit": [
+        _S(["Fill a ten frame: 10.", "Take 1 counter off.", "Count: 9."], ["Point to each box: full is 10.", "1 box empty: 9."],
+           "“Full is 10. Take 1 off: 9.”", [TF(10), TF(9)]),
+    ],
+})
+
+L["warm4_guides"] = [
+    _gd26(intro="In this box we count dots.", steps=["Touch each dot once.", "Say one number for each dot.", "Say the last number: 5."],
+          point="The last number we say tells how many: 5.", ell="Frame: “There are 5 dots.”", tier2="Put a counter on each dot as you count.",
+          watch="Counting a dot twice. Response: “Touch each dot once.”", tools=[{"k": "dotcards", "n": 5}],
+          support=_S(["Put a counter on each dot.", "Move each counter as you count: 1 to 5."], ["Point to each dot.", "Tick each dot as you count."],
+                     "“The last number is how many: 5.”", [{"k": "dotcards", "n": 5}, FG(5)])),
+    _gd26(intro="In this box we find the heavier one.", steps=["Look at the balance.", "Find the side that is down.", "Circle the brick."],
+          point="The heavier thing pushes its side down.", ell="Frame: “The brick is heavier.”", tier2="Hold a brick and a feather, one in each hand.",
+          watch="Circling the feather. Response: “Which side is down? Down is heavier.”", tools=[{"k": "scale", "mode": "balance", "left": ["cube", "cube", "cube"], "right": ["leaf"]}],
+          support=_S(["Put 3 cubes on one pan and a leaf on the other.", "Watch the cube side go down."], ["Point to the low side: heavier.", "Circle what is on it."],
+                     "“Down is heavier.”", [{"k": "scale", "mode": "balance", "left": ["cube", "cube", "cube"], "right": ["leaf"]}])),
+    _gd26(intro="In this box we find what happens first.", steps=["Look at the chick and the egg.", "Ask: which comes first?", "Circle the egg."],
+          point="The chick grows inside the egg, so the egg comes first.", ell="Frame: “First the egg. Then the chick.”", tier2="Act it out: curl up (egg), then hatch (chick).",
+          watch="Circling the chick. Response: “Where does the chick come from?”", tools=[{"k": "numcards", "from": 1, "to": 2}],
+          support=_S(["Put a toy egg and a toy chick on the table.", "Put card 1 by the egg and card 2 by the chick."], ["Point: first the egg.", "Then the chick."],
+                     "“First the egg, then the chick.”", [{"k": "numcards", "from": 1, "to": 2}])),
+    _gd26(intro="In this box we find 1 more than 6.", steps=["Count the 6 apples.", "Count on 1 more: 7.", "Circle 7."],
+          point="1 more is the next number: after 6 comes 7.", ell="Frame: “6 and 1 more is 7.”", tier2="Put 6 counters, then 1 more. Count on.",
+          watch="Circling 6. Response: “There is 1 more apple. Count on.”", tools=[{"k": "tenframe", "count": 7}, {"k": "numbertrack", "from": 1, "to": 10, "marker": 6}],
+          support=_S(["Put 6 counters on a ten frame.", "Put 1 more. Count on from 6: 7."], ["Point to 6 on the track.", "Step 1 box along: 7."],
+                     "“6 and 1 more is 7.”", [{"k": "tenframe", "count": 7}, {"k": "numbertrack", "from": 1, "to": 10, "marker": 6}])),
+]

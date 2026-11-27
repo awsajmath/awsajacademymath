@@ -18,9 +18,9 @@
 
 ## PK_Sharing
 - [teacher-notes] We Do 1 point said "The same buttons for more teddies" (the problem shares dates) -> "The same 6 dates for more teddies"
-- [support] support cards on 15 problems + 4 warm4_guides; tools preloaded (equalgroups with each problem's groups / each / remainder + counters with its total; warm: tenframe 6, shapes2d square and 2 right triangles for the cut, tenframe 4 + 2, unitmeasure towers 5 / 2 / 6)
-- answers rechecked (6, 2 triangles, 6 frogs, purple tower; fair yes, 8 shells; 6 / 2 = 3, 10 / 2 = 5, 6 / 3 = 2, 6 / 4 = 1 r 2, 7 / 2 = 3 r 1, 9 / 3 = 3; You Do 2, 1, 2, 2 r 1; exit 4): no errors; steps already lists
-- practice level checked: warm-up count 6, cut shape, 4 and 2 more, shorter tower (PK): no change
+- [support] support cards on 15 problems + 4 warm4_guides; tools preloaded (equalgroups with each problem's groups / each / remainder + counters with its total; warm: tenframe 6, shapes2d square and 2 right triangles for the cut, tenframe 4 + 1, unitmeasure towers 5 / 2 / 6)
+- answers rechecked (6, 2 triangles, 5 apples, purple tower; fair yes, 8 shells; 6 / 2 = 3, 10 / 2 = 5, 6 / 3 = 2, 6 / 4 = 1 r 2, 7 / 2 = 3 r 1, 9 / 3 = 3; You Do 2, 1, 2, 2 r 1; exit 4): no errors; steps already lists
+- [practice-level] warm-up box 3: 4 frogs and 2 more = 6 (combining past 5) -> 4 apples and 1 more = 5 (set built in the def from the shared warm bank; Rotate line, warm_domains and warm tier2 rebuilt; warm4_guides box 3 updated)
 - audit 0 missing, check_layout 0 FAIL
 
 ## PK_Sort_objects_to_a_type
@@ -28,4 +28,28 @@
 - [support] support cards on 15 problems + 4 warm4_guides; support tools reuse each problem's pre-loaded set (warm: colored cubes for the crayons, fingers 2, apple + ball, find the match)
 - answers rechecked (green crayon, 2, ball, frog; different, green / red; leaves / not leaves, brown / not brown, 3 red buttons, animals / cars; You Do 3 acorns, 3 star buttons, leaf / stone hoops, any fruit; exit cars / not cars): no errors; steps already lists
 - practice level checked: warm-up color, count 2, odd one out, match (PK): no change
+- audit 0 missing, check_layout 0 FAIL
+
+## PK_Subitise_0_to_5
+- [support] support cards on 14 problems + 4 warm4_guides; tools preloaded (dotcards with each problem's amount and flash 2 s, scatter 4 for "same amount, new pattern", empty card for 0, fingers to show the number, numcards with the problem's choices; warm: numbertrack 1 to 5 with 5 hidden, clock 8:00 for night, tenframe 4, patternmaker AB)
+- answers rechecked (5, night, 4 ducks, apple; 2, 3; 3 candles, 0, 5, 4 and 4, memory pairs 3/3 and 0/0; You Do 2, 3, 4-4 and 1-1, 4 dots; exit 5 and 0): no errors; problem tools already pre-loaded; steps already lists
+- practice level checked: warm-up next number to 5, night, count 4, AB pattern (PK): no change
+- audit 0 missing, check_layout 0 FAIL
+
+## PK_Subitise_1_2_and_3
+- [support] support cards on 15 problems + 4 warm4_guides; tools preloaded (dotcards with each problem's amount, flash 2 s, line / scatter layouts for "looks different, still 3", fingers and numcards 1 to 3; warm: colored cubes for the hats, jug 3 cups 0.9 / 0 / 0.5, big and small teddy, 2 fish)
+- answers rechecked (red hat, empty middle cup, big dog left, 2 fish; 3 stars, 2; 2, 3, 3 and 3, 2 then 1, match 2/3/1, partners; You Do plates 1 and 3 (2 dots), 3, plates 1 and 3 (3 dots), draw 3; exit 3): no errors; problem tools already pre-loaded; steps already lists
+- practice level checked: warm-up color, empty, big, match (PK): no change
+- audit 0 missing, check_layout 0 FAIL
+
+## PK_Subitise_4_and_5
+- [support] support cards on 15 problems + 4 warm4_guides; tools preloaded (dotcards with each problem's amount, flash 2 s, parts 2 and 2 / 3 and 1 / 3 and 2 for "how did you see it", scatter for new arrangements, fingers, numcards 4 to 5 and 1 to 5; exit support loads both 4 and 5; warm: numbertrack 1 to 5 with 4 hidden, shapes2d circle / triangle / circle, position ball, patternmaker AB)
+- answers rechecked (4, circles 1st and 3rd, ball under (2nd), banana; 3, 4 cars; 4, 5, 4, 5, match 5W-5 / zigzag-4, beanbag 4; You Do plate 1, cross-5 / line-3, ring and 2-and-3 plates, draw 5; exit 4 then 5): no errors; steps already lists
+- practice level checked: warm-up next number, circles, under, AB pattern (PK): no change
+- audit 0 missing, check_layout 0 FAIL
+
+## PK_Take_away
+- [support] support cards on 15 problems + 4 warm4_guides; tools preloaded (tenframe + counters with each problem's first amount, to push off the ones taken away; fingers 5 and 4 for 1 less; warm: tenframe 7, jug glasses 0.2 / 1.0, tenframe 10 + 3, numbertrack 25 to 31 with 30 hidden)
+- answers rechecked (7, full glass, 13, 30; 7 buns, 4 fingers; 10 - 2 = 8, 8 - 3 = 5, 5 - 2 = 3, 3 - 1 = 2, 9 - 4 = 5, 6 - 2 = 4; You Do 3, 2, 7, 6; exit 4): pictures match, no errors; problem tools already pre-loaded; steps already lists
+- practice level checked: warm-up count 7, full, 13 as 10 and 3, after 29 (teen numbers and counting to 30 are taught earlier in PK4): no change
 - audit 0 missing, check_layout 0 FAIL

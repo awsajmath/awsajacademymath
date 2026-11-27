@@ -185,3 +185,79 @@ for p, g in zip(L["exit"], [
 from defs import _pk_w4 as w
 _E = L["warm4"]
 w.w4(L, [w.nextnum([1, 2, 3, 4]), w.night(when="last week"), _E[1], _E[0]])
+
+
+# ---- qw7 (26 Nov additions): Visual / concrete support card on every problem; warm4_guides
+def _S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _add26(L, cards):
+    for sec, lst in cards.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, sup in zip(L[sec], lst):
+            p["guide"] = str(p.get("guide", "")) + _gd(support=sup)
+
+
+_F = lambda n: {"k": "dotcards", "n": n, "flash": 2}
+_add26(L, {
+    "prereq": [
+        _S(["Roll a real dice to 2. Cover it, show it for 2 seconds.", "Children show 2 fingers."], ["Flash the 2 dot card.", "Say: “2 dots, one in each corner.”"],
+           "“2 makes a shape we know. We just see it.”", [_F(2), {"k": "fingers", "n": 2}]),
+        _S(["Lay out number cards 1, 3, 5.", "Hold up 3 fingers. Find the card that says 3."], ["Point to each numeral and say its name.", "Circle 3."],
+           "“This numeral is 3. It means 3 things.”", [{"k": "numcards", "from": 1, "to": 5}, {"k": "fingers", "n": 3}]),
+    ],
+    "ido": [
+        _S(["Put 3 real candles in play dough.", "Cover them, show them for 2 seconds.", "Show 3 fingers."], ["Flash the 3 dot card: a line or a triangle.", "Say 3 without counting."],
+           "“I did not count. 3 makes a shape I know.”", [_F(3), {"k": "fingers", "n": 3}]),
+        _S(["Show a cake (or plate) with no candles.", "Make a closed hand: zero."], ["Show the empty dot card.", "Say: “Zero. None.”"],
+           "“No candles at all is zero.”", [{"k": "dotcards", "n": 0}, {"k": "fingers", "n": 0}]),
+    ],
+    "wedo": [
+        _S(["Put 5 candles in dough: 4 and 1.", "Flash them for 2 seconds.", "Show 5 fingers: a full hand."], ["Flash the dice 5 card.", "See 4 corners and 1 in the middle: 5."],
+           "“I see 4 and 1. That is 5.”", [_F(5), {"k": "fingers", "n": 5}]),
+        _S(["Put 4 counters on a plate in a square.", "Move them into a line: still 4?"], ["Flash the dice 4 card.", "Flash 4 dots in a new pattern."],
+           "“The dots moved. None came or went. Still 4.”", [_F(4), {"k": "dotcards", "n": 4, "layout": "scatter"}]),
+        _S(["Lay 6 cards face up first: 3 dots, plate of 3, blank, empty plate.", "Find 2 that show the same amount."], ["Point to 2 cards.", "Say how many on each: same?"],
+           "“Same amount, so they match. Blank and empty are both 0.”", [{"k": "dotcards", "n": 3, "layout": "line"}, {"k": "dotcards", "n": 3}]),
+    ],
+    "youdo": [
+        _S(["Put 2 real candles in dough.", "Look for 2 seconds. Show 2 fingers."], ["Look at the candles.", "Circle the card that matches your fingers."],
+           "“2 candles: I just see 2.”", [_F(2), {"k": "numcards", "from": 1, "to": 3}]),
+        _S(["Put 3 counters on a paper plate in a triangle.", "Look for 2 seconds. Show 3 fingers."], ["Look at the plate.", "Circle the card that matches."],
+           "“3 dots make a triangle. I see 3.”", [_F(3), {"k": "numcards", "from": 2, "to": 4}]),
+        _S(["Put 4 counters on one plate, 1 on another.", "Put the 1 and 4 cards beside them."], ["Look at a plate. Say how many.", "Draw a line to that number."],
+           "“4 dots make a square, like the dice: 4. 1 dot is 1.”", [_F(4), _F(1)]),
+        _S(["Put 4 counters on a paper plate: 2 and 2.", "Draw a dot where each counter is."], ["Draw 2 dots, then 2 more under them.", "Look: can you see 4?"],
+           "“2 and 2 make a square: I can see 4.”", [{"k": "dotcards", "n": 4}, {"k": "counters", "n": 4, "color": "red", "rows": 2}]),
+    ],
+    "exit": [
+        _S(["Put 5 counters on a plate like the dice 5.", "Show an empty plate."], ["Flash the 5 card, then the empty card.", "Show 5 fingers, then a closed hand."],
+           "“I can subitise 5. The empty plate is 0.”", [_F(5), {"k": "dotcards", "n": 0}]),
+    ],
+})
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we find the next number.", steps=["Say the numbers: 1, 2, 3, 4.", "What comes next?", "Say or write: 5."],
+        point="When we count, each number is 1 more. After 4 comes 5.", ell="Frame: “After 4 comes 5.”", tier2="Count along a number track with a finger.",
+        watch="Saying 3. Response: “Count with me from 1: 1, 2, 3, 4 ...”", tools=[{"k": "numbertrack", "from": 1, "to": 5, "hide": [5], "marker": 4}],
+        support=_S(["Build towers of 1, 2, 3, 4 cubes.", "Build the next tower: 1 more cube. It has 5."], ["Point to each number as you say it.", "The next one is 1 more: 5."],
+                   "“1 more than 4 is 5.”", [{"k": "numbertrack", "from": 1, "to": 5, "hide": [5], "marker": 4}])),
+    _gd(intro="In this box we find the night picture.", steps=["Look at the 2 pictures.", "Find the moon and stars.", "Circle the night picture."],
+        point="At night the sky is dark and we see the moon and stars.", ell="Frame: “It is night. It is dark.”", tier2="Talk about bedtime: what do you see in the sky?",
+        watch="Circling the sun. Response: “Is it dark? Do we see the moon?”", tools=[{"k": "clock", "time": "8:00"}],
+        support=_S(["Turn off the lights and close the blinds: dark like night.", "Hold up a sun card and a moon card."], ["Point to the sun picture: day.", "Point to the moon picture: night."],
+                   "“Dark sky, moon and stars: night.”", [{"k": "clock", "time": "8:00"}])),
+    _gd(intro="In this box we count the ducks.", steps=["Touch each duck.", "Count: 1, 2, 3, 4.", "Say: “4.”"],
+        point="Each duck gets one number. The last number is how many: 4.", ell="Count together: “1, 2, 3, 4.”", tier2="Put a counter on each duck.",
+        watch="Touching a duck twice. Response: “One touch, one number.”", tools=[{"k": "tenframe", "count": 4}],
+        support=_S(["Put a counter on each duck.", "Move them off as you count: 1, 2, 3, 4."], ["Point to each duck from left to right.", "Say the last number: 4."],
+                   "“The last number tells how many: 4.”", [{"k": "tenframe", "count": 4}, {"k": "counters", "n": 4, "color": "yellow"}])),
+    _gd(intro="In this box we find what comes next.", steps=["Read: apple, pear, apple, pear.", "Say what comes next.", "Circle the apple."],
+        point="A pattern repeats: apple, pear, again and again. After pear comes apple.", ell="Frame: “Next is apple.”", tier2="Lay out real fruit.",
+        watch="Circling the pear. Response: “Read it with me: apple, pear, apple, pear ... ?”", tools=[{"k": "patternmaker", "pattern": "AB", "items": "objects", "repeats": 2, "blanks": 1}],
+        support=_S(["Lay out real apples and pears: apple, pear, apple, pear.", "Say it. Add the next fruit."], ["Point and say each fruit.", "Circle the next one: apple."],
+                   "“After pear comes apple.”", [{"k": "patternmaker", "pattern": "AB", "items": "objects", "repeats": 2, "blanks": 1}])),
+]

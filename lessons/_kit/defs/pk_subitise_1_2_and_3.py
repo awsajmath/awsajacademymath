@@ -187,3 +187,86 @@ attach(L, {
 from defs import _pk_w4 as w
 _E = L["warm4"]
 w.w4(L, [w.color("hat", "red", ["yellow", "blue"], 1), _E[1], w.big("dog", when="last week"), _E[0]])
+
+
+# ---- qw7 (26 Nov additions): Visual / concrete support card on every problem; warm4_guides
+from lessons import _gd as _gd26
+
+
+def _S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _add26(L, cards):
+    for sec, lst in cards.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, sup in zip(L[sec], lst):
+            p["guide"] = str(p.get("guide", "")) + _gd26(support=sup)
+
+
+_F = lambda n, lay=None: dict({"k": "dotcards", "n": n, "flash": 2}, **({"layout": lay} if lay else {}))
+_FG = lambda n: {"k": "fingers", "n": n}
+_add26(L, {
+    "prereq": [
+        _S(["Put 3 real stars (or counters) in a line.", "Touch and count: 1, 2, 3.", "Lift 1 finger for each star."], ["Put a counter on each star.", "Show the same fingers: 3."],
+           "“1 finger for each star: 3.”", [{"k": "counters", "n": 3, "color": "yellow"}, _FG(3)]),
+        _S(["Hold up 2 fingers.", "Find the card that says 2."], ["Point to each card and say its name.", "Circle 2."],
+           "“This numeral is 2. It means 2 things.”", [{"k": "numcards", "from": 1, "to": 3}, _FG(2)]),
+    ],
+    "ido": [
+        _S(["Put 2 counters on a paper plate.", "Cover it, show it for 2 seconds.", "Show 2 fingers."], ["Flash the 2 dot card.", "See 2 without counting."],
+           "“I did not count. I can see 2.”", [_F(2), _FG(2)]),
+        _S(["Put 3 counters on a plate in a triangle.", "Flash it for 2 seconds.", "Show 3 fingers."], ["Flash the 3 dot card: a triangle.", "Say 3 straight away."],
+           "“3 makes a triangle. I see 3.”", [_F(3), _FG(3)]),
+    ],
+    "wedo": [
+        _S(["Put 3 counters in a line, then move them onto a slant.", "Ask: “Did any go away? Still 3?”"], ["Flash 3 in a line, then 3 on a slant.", "Show 3 fingers each time."],
+           "“3 can look different. It is still 3.”", [_F(3, "line"), _F(3, "scatter")]),
+        _S(["Flash a plate of 2 counters, then a plate of 1.", "Show fingers after each one."], ["Flash the 2 card, then the 1 card.", "Show 2 fingers, then 1."],
+           "“There are 2 dots. There is 1 dot.”", [_F(2), _F(1)]),
+        _S(["Put plates of 2, 3 and 1 counters on the table.", "Put the 1, 2, 3 cards beside the plate that matches."], ["Look at a plate. Say how many.", "Point to the same numeral."],
+           "“I see 3 dots, so it matches 3.”", [{"k": "numcards", "from": 1, "to": 3}, _F(3), _F(2), _F(1)]),
+        _S(["Give each child a plate with 2 or 3 counters.", "Walk and find a plate with the same number."], ["Look at 2 plates side by side.", "Say how many on each: same?"],
+           "“They look different. It is still 3.”", [_F(3, "line"), _F(3)]),
+    ],
+    "youdo": [
+        _S(["Put plates of 2, 3, 2 and 1 counters in a row.", "Look at each one: is it 2?"], ["Point to each plate.", "Circle the ones you see as 2."],
+           "“2 dots side by side or up and down: still 2.”", [_F(2), _F(2, "line")]),
+        _S(["Put 3 counters on a slant on a plate.", "Look for 2 seconds. Show fingers."], ["Look at the plate.", "Circle the card that matches your fingers."],
+           "“3 on a slant is still 3.”", [_F(3, "line"), {"k": "numcards", "from": 1, "to": 3}]),
+        _S(["Put plates of 3 (line), 2, 3 (corner) and 2 counters in a row.", "Look at each one: is it 3?"], ["Point to each plate.", "Circle the ones you see as 3."],
+           "“3 can be a line or a corner shape. It is still 3.”", [_F(3, "line"), _F(3)]),
+        _S(["Copy the plate: put 3 counters on an empty plate.", "Draw a dot where each counter is."], ["Look at the first plate: 3.", "Draw 3 dots on the empty plate."],
+           "“Same number: 3 here, 3 there.”", [_F(3), {"k": "counters", "n": 3, "color": "red"}]),
+    ],
+    "exit": [
+        _S(["Put 3 counters up and down on a plate.", "Flash it. Show fingers."], ["Flash the 3 line card.", "Show 3 fingers."],
+           "“3 in a line: I see 3.”", [_F(3, "line"), _FG(3)]),
+    ],
+})
+
+_CUPS = {"k": "jug", "scale": False, "jugs": [0.9, 0, 0.5]}
+L["warm4_guides"] = [
+    _gd26(intro="In this box we find the red hat.", steps=["Look at the 3 hats.", "Find the red one.", "Circle it."],
+          point="Color is one way things are different: only 1 hat is red.", ell="Frame: “This hat is red.”", tier2="Hold a red crayon to match.",
+          watch="Circling the yellow hat. Response: “Is it red like an apple?”", tools=[{"k": "objects", "items": [{"kind": "cube", "n": 1, "color": "yellow"}, {"kind": "cube", "n": 1, "color": "red"}, {"kind": "cube", "n": 1, "color": "blue"}]}],
+          support=_S(["Put a yellow, a red and a blue cube on the table.", "Hold a red crayon next to each one."], ["Point to each hat. Say its color.", "Circle the red one."],
+                     "“Same color as an apple: red.”", [{"k": "objects", "items": [{"kind": "cube", "n": 1, "color": "yellow"}, {"kind": "cube", "n": 1, "color": "red"}, {"kind": "cube", "n": 1, "color": "blue"}]}])),
+    _gd26(intro="In this box we find the empty cup.", steps=["Look at the 3 cups.", "Find the one with no water.", "Circle it."],
+          point="Empty means nothing inside.", ell="Frame: “This cup is empty.”", tier2="Show a real empty cup and a full cup.",
+          watch="Circling the half-full cup. Response: “Is there any water in it?”", tools=[_CUPS],
+          support=_S(["Pour water into 2 real cups. Leave 1 with none.", "Tip each cup: does water come out?"], ["Point to each cup.", "Circle the one with no water."],
+                     "“No water at all: empty.”", [_CUPS])),
+    _gd26(intro="In this box we find the big dog.", steps=["Look at the 2 dogs.", "Which one takes up more space?", "Circle the big dog."],
+          point="Big means it takes up more space.", ell="Frame: “This dog is big.” Open arms wide for big.", tier2="Hold a big and a small real teddy.",
+          watch="Circling the small dog. Response: “Show me big with your arms.”", tools=[{"k": "objects", "items": [{"kind": "teddy", "n": 1}, {"kind": "teddy", "n": 1, "size": "small"}]}],
+          support=_S(["Put a big teddy and a small teddy side by side.", "Which one takes up more space?"], ["Point to each dog.", "Circle the bigger one."],
+                     "“Big takes up more space.”", [{"k": "objects", "items": [{"kind": "teddy", "n": 1}, {"kind": "teddy", "n": 1, "size": "small"}]}])),
+    _gd26(intro="In this box we find the 2 that match.", steps=["Look at the 3 pictures.", "Find 2 that are the same.", "Circle the 2 fish."],
+          point="A match is the same: same animal, same look.", ell="Frame: “These 2 are the same.”", tier2="Lay picture cards on top of each other.",
+          watch="Circling the duck. Response: “Is the duck the same as a fish?”", tools=[{"k": "objects", "items": [{"kind": "fish", "n": 2, "color": "orange"}]}],
+          support=_S(["Put 2 toy fish and 1 toy duck on the table.", "Hold one up to each other one: same?"], ["Point to the first fish.", "Find the one that looks the same."],
+                     "“Same animal, same look: a match.”", [{"k": "objects", "items": [{"kind": "fish", "n": 2, "color": "orange"}]}])),
+]

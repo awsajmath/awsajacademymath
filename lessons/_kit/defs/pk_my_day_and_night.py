@@ -105,11 +105,11 @@ L["warm_guide"] = _gd(point="Warm-up is review, not new learning.",
                       tier2="Read every question aloud. Let children point first. Help: touch each dot; trace each shape and count the sides.")
 for p, g in zip(L["prereq"], [
     _gd(intro="We find the night sky.", steps=["Look at each sky.", "Find the dark sky and the moon.", "Circle it."],
-        tools=[{"k": "clock"}],
+        tools=[{"k": "clock", "time": "8:00", "label": "Clock: bedtime 8:00 (night)"}],
         point="At night the sun is gone, so it is dark and we see the moon.", say="“Is it light or dark? How do you know?”", ell="Frame: “It is night. It is dark.”",
         tier2="Turn the lights off and on: dark, light.", watch="Circling the sun. Response: “Is it dark? Where is the moon?”"),
     _gd(intro="We find the child who is awake.", steps=["Look at each child.", "Find the child with open eyes, sitting up.", "Circle that child."],
-        tools=[{"k": "clock"}],
+        tools=[{"k": "clock", "time": "6:00", "label": "Clock: wake up 6:00 (morning)"}],
         point="Awake means not sleeping: the eyes are open.", say="“Who is awake?”", ell="Act it out: close eyes (asleep), open eyes (awake).",
         tier2="Point to the eyes in each picture.", watch="Circling the sleeping child. Response: “Are the eyes open?”",
         stuck="Gate: if a child cannot tell day from night, use real photos of the school in the day and at night."),
@@ -121,13 +121,13 @@ L["learn_guide"] = _gd(point="Some things happen in the day, some at night.",
 for p, g in zip(L["ido"], [
     _gd(intro="It is morning. I wake up.",
         steps=["Point to the sun: day.", "Point to the child: waking up.", "Say: “In the morning, I wake up.”"],
-        tools=[{"k": "clock"}],
+        tools=[{"k": "clock", "time": "6:00", "label": "Clock: wake up 6:00 (morning)"}],
         point="Morning is the start of the day: the sun comes up and we wake up.", say="“What do you do in the morning?”", student="“In the morning, I wake up.”",
         ell="Act it out: stretch and yawn.", tier2="Show a photo of a child's real morning.",
         watch="Saying “night”. Response: “The sun is up. It is morning.”"),
     _gd(intro="It is night. I go to sleep.",
         steps=["Point to the moon: night.", "Point to the bed: sleeping.", "Say: “At night, I go to sleep.”"],
-        tools=[{"k": "clock"}],
+        tools=[{"k": "clock", "time": "8:00", "label": "Clock: bedtime 8:00 (night)"}],
         point="We sleep at night because it is dark. The moon in the picture shows it is night.", say="“What do you do at night?”", student="“At night, I go to sleep.”",
         ell="Act it out: hands by the head.", tier2="Hold the moon card next to the bed card.",
         watch="Saying “day”. Response: “Is it dark? The moon is up.”"),
@@ -135,19 +135,19 @@ for p, g in zip(L["ido"], [
 for p, g in zip(L["wedo"], [
     _gd(intro="We sort the cards into day and night.",
         steps=["Name the card.", "Ask: “Day or night?”", "Put it under the sun or the moon.", "Say the stem."],
-        tools=[{"k": "clock"}],
+        tools=[{"k": "clock", "time": "7:00", "label": "Clock: school 7:00 (day)"}, {"k": "clock", "time": "8:00", "label": "Clock: bedtime 8:00 (night)"}],
         point="Sort by when we do it: when it is light (day) or when it is dark (night).", say="“Do we do this in the day or at night? How do you know?”", student="“At night, I put on my pajamas.”",
         ell="Forced choice: “day or night?”", tier2="Start with 2 cards: school and bed.",
         watch="Sorting by color. Response: “When do we do it?”"),
     _gd(intro="We put 2 cards in order.",
         steps=["Name both cards.", "Ask: “Which is first?”", "Put it on the left.", "Say: “First ___, then ___.”"],
-        tools=[{"k": "timer"}],
+        tools=[{"k": "timer"}, {"k": "clock", "time": "6:00", "label": "Clock: wake up 6:00, then school 7:00", "to": "7:00"}],
         point="First comes before then. We must wake up before we can go to school.", say="“What do we do first?”", student="“First I wake up, then I go to school.”",
         ell="Hold up 1 finger for first, 2 for then.", tier2="Act out the 2 steps.",
         watch="Putting school first. Response: “Can you go to school before you wake up?”"),
     _gd(intro="We count the sleeps.",
         steps=["Count the cubes: 3.", "Each morning, take away 1 cube.", "Count again."],
-        tools=[{"k": "counters", "n": 3, "color": "red"}],
+        tools=[{"k": "counters", "n": 3, "color": "red"}, {"k": "numbertrack", "from": 3, "to": 0, "marker": 3}],
         point="Each sleep is one night. Count the sleeps left to know when the party comes.", say="“How many sleeps until the party?”", student="“There are 3 sleeps.”",
         ell="Frame: “There are ___ sleeps.”", tier2="Use real cubes on a calendar.",
         watch="Counting the days already gone. Response: “Count the cubes that are left.”"),
@@ -155,22 +155,22 @@ for p, g in zip(L["wedo"], [
 for p, g in zip(L["youdo"], [
     _gd(intro="In this problem we find what we do at night.",
         steps=["Name each picture.", "Ask: “Day or night?”", "Circle the night picture."],
-        tools=[{"k": "clock"}],
+        tools=[{"k": "clock", "time": "8:00", "label": "Clock: bedtime 8:00 (night)"}],
         point="We put on pajamas at night, because then we go to bed.", ell="Frame: “At night, I put on my pajamas.”", tier2="Name each picture for the child.",
         tell="“Think: when do we do it?”", watch="Circling the school. Response: “Do we go to school at night?”"),
     _gd(intro="In this problem we find what we do in the day.",
         steps=["Name each picture.", "Ask: “Day or night?”", "Circle the day picture."],
-        tools=[{"k": "clock"}],
+        tools=[{"k": "clock", "time": "6:30", "label": "Clock: breakfast 6:30 (morning)"}],
         point="Breakfast is the first meal in the morning, so it is in the day.", ell="Frame: “In the day, I eat breakfast.”", tier2="Act out eating and sleeping.",
         tell="“Breakfast is in the morning.”", watch="Circling the bed. Response: “When do we sleep?”"),
     _gd(intro="In this problem we match pictures to day or night.",
         steps=["Name the first picture.", "Draw a line to the sun or the moon.", "Do the next picture."],
-        tools=[{"k": "clock"}],
+        tools=[{"k": "clock", "time": "8:00", "label": "Clock: bedtime 8:00 (night)"}, {"k": "clock", "time": "7:00", "label": "Clock: school 7:00 (day)"}],
         point="★★ Think: do we do it when it is light or dark? Then join it to the sun or the moon.", ell="Frame: “We ___ at night.”", tier2="Do the first line together.",
         tell="“Is it light or dark when we do it? Join it to the sun or the moon.”", watch="Lines to the same sky. Response: “Is school at night too?”"),
     _gd(intro="In this problem we draw what we do at night.",
         steps=["Think of one thing you do at night.", "Draw it.", "Tell a partner."],
-        tools=[{"k": "clock"}],
+        tools=[{"k": "clock", "time": "8:00", "label": "Clock: bedtime 8:00 (night)"}],
         point="★★★ Draw something we do when it is dark.", ell="Frame: “At night, I ___.”", tier2="Give a choice: sleep or story.",
         tell="“Draw one thing.”", watch="Drawing a day activity. Response: “Is it dark when you do that?”",
         reveals="Links an activity to night time."),
@@ -178,7 +178,7 @@ for p, g in zip(L["youdo"], [
 for p, g in zip(L["exit"], [
     _gd(intro="Find the pictures we see at night.",
         steps=["Name each picture.", "Circle the night pictures.", "Say: “First I wake up, then I go to school.”"],
-        tools=[{"k": "clock"}],
+        tools=[{"k": "clock", "time": "8:00", "label": "Clock: bedtime 8:00 (night)"}, {"k": "clock", "time": "6:00", "label": "Clock: wake up 6:00, then school 7:00", "to": "7:00"}],
         point="Sort day and night; order with first and then.", reveals="Circles pajamas and bed; uses first and then in order.",
         ell="Frame: “At night, I ___.”", tier2="Let the child hold the picture cards.",
         watch="Circling only one night picture. Note it; do not correct during the exit ticket."),
@@ -188,3 +188,88 @@ for p, g in zip(L["exit"], [
 from defs import _pk_w4 as w
 _E = L["warm4"]
 w.w4(L, [_E[0], _E[1], w.position("cat", "in", "box", "front", when="last month"), w.full("bottle", "full", when="last term")])
+
+
+# ---- qw7 (26 Nov additions): Visual / concrete support card on every problem; warm4_guides
+from lessons import _gd as _gd26
+
+
+def _S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _add26(L, cards):
+    for sec, lst in cards.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, sup in zip(L[sec], lst):
+            p["guide"] = str(p.get("guide", "")) + _gd26(support=sup)
+
+
+_C = lambda t, l, **k: dict({"k": "clock", "time": t, "label": f"Clock: {l}"}, **k)
+WAKE, SCH, BED, BRK = _C("6:00", "wake up 6:00 (morning)"), _C("7:00", "school 7:00 (day)"), _C("8:00", "bedtime 8:00 (night)"), _C("6:30", "breakfast 6:30 (morning)")
+FT = _C("6:00", "wake up 6:00, then school 7:00", to="7:00")
+_add26(L, {
+    "prereq": [
+        _S(["Turn the lights off and close the blinds.", "Show a moon picture: “It is dark. It is night.”"], ["Point to each sky.", "Sun: day. Moon and stars: night."],
+           "“The sky is dark. I can see the moon. It is night.”", [BED]),
+        _S(["Act it out: lie down, eyes closed: asleep.", "Sit up, eyes open: awake."], ["Point to each child.", "Eyes open, sitting up: awake."],
+           "“Eyes open. This child is awake.”", [WAKE]),
+    ],
+    "ido": [
+        _S(["Act it out: lie down, then stretch and sit up.", "Open the blinds: the sun is up."], ["Point to the sun in the window.", "Point to the child waking up."],
+           "“In the morning, I wake up.”", [WAKE]),
+        _S(["Act it out: yawn, lie down, close your eyes.", "Turn the lights off."], ["Point to the moon in the window.", "Point to the child in bed."],
+           "“At night, I go to sleep.”", [BED]),
+    ],
+    "wedo": [
+        _S(["Lay a sun card and a moon card on the floor.", "Hold up each picture card.", "Put it by the sun or the moon."], ["Point to each picture.", "Say “day” or “night”."],
+           "“We go to school in the day. We go to bed at night.”", [SCH, BED]),
+        _S(["Act it out: wake up first.", "Then put on a backpack: go to school."], ["Point to the first card, then the next card.", "Say “first” and “then”."],
+           "“First I wake up, then I go to school.”", [FT]),
+        _S(["Put 3 cubes in a line.", "Each morning take 1 away: 2, 1, 0.", "No cubes left: party day!"], ["Count the cubes: 3.", "Point along a number track: 3, 2, 1, 0."],
+           "“3 sleeps. Each morning 1 less.”", [{"k": "counters", "n": 3, "color": "red"}, {"k": "numbertrack", "from": 3, "to": 0, "marker": 3}]),
+    ],
+    "youdo": [
+        _S(["Hold real pajamas and a school bag.", "Ask: “When do we wear pajamas?”"], ["Point to each picture.", "Say “day” or “night”. Circle the night one."],
+           "“We wear pajamas at night.”", [BED]),
+        _S(["Hold a cereal bowl and a pillow.", "Ask: “When do we eat breakfast?”"], ["Point to each picture.", "Say “day” or “night”. Circle the day one."],
+           "“We eat breakfast in the morning. It is day.”", [BRK]),
+        _S(["Lay a sun card and a moon card.", "Put the bed card by the moon, the school card by the sun."], ["Point to the bed: night. Draw a line to the moon.", "Point to the school: day. Draw a line to the sun."],
+           "“Bed is at night. School is in the day.”", [BED, SCH]),
+        _S(["Act out one thing you do at night.", "Tell a partner: “At night, I ___.”"], ["Look at the moon on top.", "Draw yourself doing it."],
+           "“At night, I go to sleep.”", [BED]),
+    ],
+    "exit": [
+        _S(["Hold up each picture card.", "Put it by the sun or the moon card."], ["Point to each picture.", "Circle the ones for night."],
+           "“Pajamas and bed are at night.”", [BED, FT]),
+    ],
+})
+
+L["warm4_guides"] = [
+    _gd26(intro="In this box we count the dots.", steps=["Touch each dot.", "Count: 1, 2, 3, 4.", "Say: “4.”"],
+          point="Touch each dot once. The last number we say is how many.", ell="Frame: “There are 4 dots.”", tier2="Put a counter on each dot.",
+          watch="Counting a dot twice. Response: “One touch, one number.”",
+          tools=[{"k": "dotcards", "n": 4, "layout": "dice"}],
+          support=_S(["Put a counter on each dot.", "Move them and count: 1 to 4."], ["Point to each dot and count.", "Show 4 fingers."],
+                     "“There are 4 dots.”", [{"k": "dotcards", "n": 4, "layout": "dice"}, {"k": "fingers", "n": 4}])),
+    _gd26(intro="In this box we find the square.", steps=["Look at the 3 shapes.", "Count the sides.", "Circle the square."],
+          point="A square has 4 straight sides, all the same.", ell="Frame: “This is a square.”", tier2="Trace a real square tile.",
+          watch="Circling the triangle. Response: “Count its sides: 3. A square has 4.”",
+          tools=[{"k": "shapes2d", "shapes": ["circle", "triangle", "square"], "show": ["sides"]}],
+          support=_S(["Hold a square tile.", "Lay it on each shape. Which one fits?"], ["Count the sides of each shape.", "Circle the one with 4."],
+                     "“4 sides, all the same. A square.”", [{"k": "shapes2d", "shapes": ["circle", "triangle", "square"], "show": ["sides"]}])),
+    _gd26(intro="In this box we find the cat in the box.", steps=["Look at the 2 pictures.", "Find the cat inside the box.", "Circle that picture."],
+          point="In means inside. The box is all around the cat.", ell="Gesture: put one hand inside a cupped hand for “in”.", tier2="Put a toy in a real box and in front of it.",
+          watch="Circling the cat in front of the box. Response: “Is it inside the box?”",
+          tools=[{"k": "position", "obj": "teddy", "label": "Position: in front of, in"}],
+          support=_S(["Put a toy cat in a box, then in front of it.", "Say where it is each time."], ["Point to the cat in each picture.", "Say “in” or “in front of”."],
+                     "“The cat is in the box.”", [{"k": "position", "obj": "teddy", "label": "Position: in front of, in"}])),
+    _gd26(intro="In this box we find the full bottle.", steps=["Look at the 2 bottles.", "Find the one with water up to the top.", "Circle it."],
+          point="Full means filled to the top. No more water fits.", ell="Frame: “This bottle is full.”", tier2="Fill a real bottle with water.",
+          watch="Circling the empty bottle. Response: “Is there any water in it?”",
+          tools=[{"k": "jug", "scale": False, "jugs": [1, 0]}],
+          support=_S(["Pour water into a real bottle up to the top.", "Can more fit? No. It is full."], ["Point to the water in each bottle.", "Circle the one with water at the top."],
+                     "“The water is at the top. It is full.”", [{"k": "jug", "scale": False, "jugs": [1, 0]}])),
+]

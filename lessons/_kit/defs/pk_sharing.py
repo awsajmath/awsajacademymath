@@ -168,7 +168,21 @@ attach(L,
             ell="Frame: “There are ___ in each.”", tier2="Allow real counters.",
             watch="Unequal plates. Note it; do not correct during the exit ticket."),
     ])
-set_warm(L, "sharing")
+# qw7 practice level: box 3 was 4 frogs and 2 more (combining past 5); PK warm-ups combine to 5 -> 4 apples and 1 more.
+# Same steps as _pk_b8.set_warm(L, "sharing") with the "apples" box in place of "frogs" (def-only; the shared SETS stays as it is).
+from defs import _pk_b8 as _b8
+_W8 = _b8._warms()
+_items = [_W8[k] for k in ("tf6", "cut2", "apples", "shorter_t")]
+L["warm4"] = [w for w, _ in _items]
+L["warm"] = [dict(low=L["warm4"][0], high=L["warm4"][2]), dict(low=L["warm4"][1], high=L["warm4"][3])]
+L["warm_domains"] = list(dict.fromkeys(w["strand"] for w in L["warm4"]))
+_rot = ", ".join(f'{w["slide"].rstrip(".?")} ({w["when"]})' for w in L["warm4"])
+L["guide"]["Warm-up"] = (f'<h4>Warm-up</h4><p>4 boxes, 4 minutes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. '
+                         f'Read every box aloud; children point first, then circle or say. Rotate: {_rot}.</p>')
+L["warm_guide"] = _gd(intro="In this warm-up we practice 4 skills from before.",
+                      steps=["Read box 1 and box 2 aloud.", "Children point, then circle.", "Then box 3 and box 4.", "Check the answers together."],
+                      point="Warm-up is review, not new learning. Boxes 1 and 2 are easier. Boxes 3 and 4 are harder.",
+                      tier2="Read every box aloud. Help: " + " ".join(h for _, h in _items))
 
 
 # ---- qw7 (26 Nov additions): Visual / concrete support card on every problem; warm4_guides
@@ -223,11 +237,11 @@ L["warm4_guides"] = [
         watch="Circling the 2 rectangles. Response: “Where is the cut? Corner to corner.”", tools=[{"k": "shapes2d", "shapes": ["square", "triangle", "triangle"], "show": ["sides"]}],
         support=_S(["Fold a paper square corner to corner. Cut on the fold.", "Count the sides of each piece: 3."], ["Trace the cut line on the square.", "Point to each side of the new shapes."],
                    "“Corner to corner makes 2 triangles.”", [{"k": "shapes2d", "shapes": ["square", "right triangle", "right triangle"], "show": ["sides"]}])),
-    _gd(intro="In this box 4 frogs are here and 2 more come.", steps=["Count the 4 frogs.", "Count on as 2 more come: 5, 6.", "Say: “6 frogs.”"],
-        point="When more come, we count them all: 4 and 2 more is 6.", ell="Frame: “4 and 2 more is 6.”", tier2="Count on with counters.",
-        watch="Saying 2. Response: “Count all the frogs now.”", tools=[{"k": "tenframe", "count": 4, "count2": 2}, {"k": "counters", "n": 6, "color": "red"}],
-        support=_S(["Put 4 counters down. Add 2 more.", "Count them all: 1 to 6."], ["Point to the 4 frogs, then the 2 more.", "Count on: 5, 6."],
-                   "“2 more came, so now there are 6.”", [{"k": "tenframe", "count": 4, "count2": 2}])),
+    _gd(intro="In this box there are 4 apples and 1 more comes.", steps=["Count the 4 apples.", "Count on as 1 more comes: 5.", "Say: “5 apples.”"],
+        point="1 more is the next number: 4 and 1 more is 5.", ell="Frame: “4 and 1 more is 5.”", tier2="Count on with real fruit.",
+        watch="Saying 1. Response: “Count all the apples now.”", tools=[{"k": "tenframe", "count": 4, "count2": 1}, {"k": "objects", "items": [{"kind": "apple", "n": 4}, {"kind": "apple", "n": 1, "color": "green"}]}],
+        support=_S(["Put 4 real apples down. Add 1 more.", "Count them all: 1 to 5."], ["Point to the 4 apples, then the 1 more.", "Count on: 5."],
+                   "“1 more came, so now there are 5.”", [{"k": "tenframe", "count": 4, "count2": 1}])),
     _gd(intro="In this box we find the shorter tower.", steps=["Look at the 3 towers.", "Check the bottoms line up.", "Circle the one that stops first: purple."],
         point="Line up the bottoms. The shorter tower does not go up as far.", ell="Frame: “The purple tower is shorter.”", tier2="Build the towers with real cubes: 5, 2, 6.",
         watch="Circling the tallest. Response: “Shorter means not as tall.”",

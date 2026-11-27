@@ -191,3 +191,83 @@ attach(L, {
 from defs import _pk_w4 as w
 _E = L["warm4"]
 w.w4(L, [w.nextnum([1, 2, 3]), _E[0], w.position("ball", "under", "table", "on", when="last week"), _E[1]])
+
+
+# ---- qw7 (26 Nov additions): Visual / concrete support card on every problem; warm4_guides
+def _S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _add26(L, cards):
+    for sec, lst in cards.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, sup in zip(L[sec], lst):
+            p["guide"] = str(p.get("guide", "")) + _gd(support=sup)
+
+
+_F = lambda n, lay=None, parts=None: dict({"k": "dotcards", "n": n, "flash": 2}, **({"layout": lay} if lay else {}), **({"parts": parts} if parts else {}))
+_FG = lambda n: {"k": "fingers", "n": n}
+_add26(L, {
+    "prereq": [
+        _S(["Put 3 counters on a paper plate in a triangle.", "Flash it. Show 3 fingers."], ["Flash the 3 dot card.", "See the triangle: 3."],
+           "“3 makes a triangle. I see 3.”", [_F(3), _FG(3)]),
+        _S(["Line up 4 toy cars.", "Touch each one and move it: 1, 2, 3, 4."], ["Put a counter on each car.", "Count the counters: 4."],
+           "“One touch, one number. The last number is 4.”", [{"k": "counters", "n": 4, "color": "red"}, {"k": "tenframe", "count": 4}]),
+    ],
+    "ido": [
+        _S(["Put 4 counters on a plate: 2 at the top, 2 at the bottom.", "Flash it. Show 4 fingers."], ["Flash the dice 4 card.", "See 2 and 2: 4."],
+           "“2 and 2 is 4. I did not count.”", [_F(4, parts=[2, 2]), _FG(4)]),
+        _S(["Put 5 counters in a line: 3 red, 2 yellow.", "Flash it. Show a whole hand."], ["Flash 5 in a line in 2 colors.", "See 3 and 2: 5."],
+           "“I saw 3 and 2 more. That is 5.”", [_F(5, "line", [3, 2]), _FG(5)]),
+    ],
+    "wedo": [
+        _S(["Put 4 counters: 3 in a row, 1 below.", "Flash it. Show fingers."], ["Flash 4 in 2 colors: 3 and 1.", "Say what you saw."],
+           "“3 and 1 is 4.”", [_F(4, parts=[3, 1]), _FG(4)]),
+        _S(["Put 5 counters: 3 at the bottom, 2 on top.", "Flash it. Show a whole hand."], ["Flash 5 in 2 colors: 3 and 2.", "Say what you saw."],
+           "“Different ways of seeing, same number: 5.”", [_F(5, parts=[3, 2]), _FG(5)]),
+        _S(["Make a plate of 4 and a plate of 5 with counters.", "Put the 4 and 5 cards beside the plate that matches."], ["Look at a plate. Say how many.", "Draw a line to that numeral."],
+           "“I saw 3 and 2, so it is 5.”", [_F(4, "scatter"), _F(5, "scatter"), {"k": "numcards", "from": 4, "to": 5}]),
+        _S(["Lay numeral cards 1 to 5 on the floor.", "Flash a plate of 4 counters. Stand on the number."], ["Flash the 4 card.", "Point to 4 on the number cards."],
+           "“I see 4, so I go to 4.”", [_F(4, "scatter"), {"k": "numcards", "from": 1, "to": 5}]),
+    ],
+    "youdo": [
+        _S(["Make 3 plates: 4, 5 like a dice, 5 in a line.", "Look at each: is it 4?"], ["Look at each plate.", "Color the one you see as 4."],
+           "“4 in a diamond is still 4.”", [_F(4), _F(5)]),
+        _S(["Make a plate of 5 (a cross) and a plate of 3 (a line).", "Show the same on your fingers."], ["Look at a plate. Show fingers.", "Draw a line to the hand that matches."],
+           "“The cross is 5, a whole hand. The line is 3.”", [_F(5), _F(3, "line"), _FG(5)]),
+        _S(["Make plates: 5 in a ring, 4 in pairs, 5 as 2 and 3.", "Look at each: is it 5?"], ["Look at each plate.", "Circle the 2 you see as 5."],
+           "“A ring of 5 and 2 and 3: both are 5.”", [_F(5, "scatter"), _F(5, parts=[2, 3]), _F(4)]),
+        _S(["Put 5 counters on a paper plate in a pattern you know.", "Draw a dot where each counter is."], ["Draw dots like the dice 5: 4 corners and 1 in the middle.", "Ask a partner: how many?"],
+           "“4 and 1 make 5. My partner can see 5.”", [_F(5), {"k": "counters", "n": 5, "color": "red"}]),
+    ],
+    "exit": [
+        _S(["Flash a plate of 4 on a slant, then a plate of 5 scattered.", "Show fingers each time."], ["Flash the 4 card, then the 5 card.", "Show 4 fingers, then 5."],
+           "“I can see 4. I can see 5.”", [_F(4, "scatter"), _F(5, "scatter"), _FG(5)]),
+    ],
+})
+
+_POS = {"k": "position", "obj": "ball", "hide": True}
+L["warm4_guides"] = [
+    _gd(intro="In this box we find the next number.", steps=["Say the numbers: 1, 2, 3.", "What comes next?", "Say or write: 4."],
+        point="When we count, each number is 1 more. After 3 comes 4.", ell="Frame: “After 3 comes 4.”", tier2="Count along a number track with a finger.",
+        watch="Saying 2. Response: “Count with me: 1, 2, 3 ...”", tools=[{"k": "numbertrack", "from": 1, "to": 5, "hide": [4], "marker": 3}],
+        support=_S(["Build towers of 1, 2, 3 cubes.", "Build the next tower: 1 more cube. It has 4."], ["Point to each number as you say it.", "The next one is 1 more: 4."],
+                   "“1 more than 3 is 4.”", [{"k": "numbertrack", "from": 1, "to": 5, "hide": [4], "marker": 3}])),
+    _gd(intro="In this box we color the circles.", steps=["Look at the 3 shapes.", "Find the round ones.", "Color the 2 circles."],
+        point="A circle is round all the way with no corners. The triangle has 3 corners.", ell="Frame: “This is a circle.”", tier2="Trace a real circle and a triangle tile.",
+        watch="Coloring the triangle. Response: “Count its corners. Is it round?”", tools=[{"k": "shapes2d", "shapes": ["circle", "triangle", "circle"]}],
+        support=_S(["Put a hoop and a triangle block on the table.", "Trace each with a finger: round, or corners?"], ["Trace each shape in the picture.", "Color the ones with no corners."],
+                   "“Round all the way: a circle.”", [{"k": "shapes2d", "shapes": ["circle", "triangle", "circle"], "show": ["vertices"]}])),
+    _gd(intro="In this box we find the ball under the table.", steps=["Look at the 2 pictures.", "Find the ball below the table top.", "Circle it."],
+        point="Under means below something: the table is over the ball.", ell="Frame: “The ball is under the table.” Point down.", tier2="Put a real ball on and under a table.",
+        watch="Circling the ball on the table. Response: “Is the table on top of the ball?”", tools=[_POS],
+        support=_S(["Put a real ball on a table, then under it.", "Say: on, under."], ["Point to each picture.", "Say on or under. Circle under."],
+                   "“The table is over it, so the ball is under.”", [_POS])),
+    _gd(intro="In this box we find what comes next.", steps=["Read: apple, banana, apple, banana, apple.", "Say what comes next.", "Circle the banana."],
+        point="A pattern repeats: apple, banana, again and again. After apple comes banana.", ell="Frame: “Next is banana.”", tier2="Lay out real fruit.",
+        watch="Circling the apple. Response: “Read it with me: apple, banana, apple, banana, apple ... ?”", tools=[{"k": "patternmaker", "pattern": "AB", "items": "objects", "repeats": 2, "blanks": 2}],
+        support=_S(["Lay out real apples and bananas in the pattern.", "Say it. Add the next fruit."], ["Point and say each fruit.", "Circle the next one: banana."],
+                   "“After apple comes banana.”", [{"k": "patternmaker", "pattern": "AB", "items": "objects", "repeats": 2, "blanks": 2}])),
+]

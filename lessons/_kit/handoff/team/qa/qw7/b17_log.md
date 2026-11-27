@@ -52,3 +52,38 @@
 - answers rechecked (5, 4 cookies left, 12, blue circle; triangle right, 2 triangles; house slide / turn, boat flip; triangle turned into the square, triangle fits, triangle slot, own picture; You Do triangle, square slot, square + triangle, blue-green piece flipped; exit triangle): no errors; steps already lists
 - practice level checked: warm-up count 5, 6 take away 2, count 12 (full frame + 2; numbers beyond 10 is an earlier PK4 step, Build numbers beyond 10), AB pattern: no change
 - audit 0 missing, check_layout 0 FAIL
+
+## PK_Match_objects
+- [tools] all 11 I Do / We Do / You Do / exit problems had a bare {"k": "objects"} -> picture counters pre-loaded with the problem's set: exact where the kinds exist (3 red cars + 1 blue car; 2 red apples + green apple + ball; 3 yellow stars + 1 blue star; ball / teddy / apple pairs), else a matching set of stand-in kinds labelled "find the match" (cow, frog, button, pencil, duck are not picture-counter kinds); lesson tool list adds objects
+- [support] support cards on 13 problems + 4 warm4_guides; tools preloaded (warm: blue / red / yellow balls, shapes2d triangle / square / circle, dot card 2 + fingers 2, small / big teddy)
+- answers rechecked (red ball middle, circle right, 2 dots, big teddy right; cow, same; cow, frog; button 1st, pencil 3rd, feely bag, blue car 3rd; You Do duck middle, ball-cat-apple lines, red apple middle, blue star last; exit pencil middle): no errors; steps already lists
+- practice level checked: warm-up color, shape, count 2, big (PK): no change
+- audit 0 missing, check_layout 0 FAIL
+
+## PK_Match_pictures_and_objects
+- [tools] the 10 I Do / We Do / You Do / exit problems with a bare {"k": "objects"} -> picture counters pre-loaded with the problem's set (exact kinds where they exist: apple / car / fish pairs, car / ball / ball set; stand-in kinds labelled "find the match" for pear, sheep, button, pencil, mug, duck, cat); We Do 3 Snap: timer + 2 leaf picture counters; lesson tool list adds objects
+- [support] support cards on 13 problems + 4 warm4_guides; tools preloaded (warm: red / blue / yellow set, fingers 2, big / small ball, ball match set)
+- answers rechecked (yellow duck right, 2 fingers, small ball right, ball middle; spoon middle, pear; pear card 2nd, sheep card 3rd; button card last, teddy shadow middle, leaf snap, pencil box middle; You Do mug card middle, shadow lines, object-card lines, ball cards 2nd and 4th; exit ball card last): no errors; steps already lists
+- practice level checked: warm-up color, count 2, small, matching (PK): no change
+- audit 0 missing, check_layout 0 FAIL
+
+## PK_My_day_and_night
+- [tools] 11 problems had a bare {"k": "clock"} (no time) -> clock pre-loaded with the routine's time and a label (wake up 6:00, breakfast 6:30, school 7:00, bedtime 8:00; first / then: 6:00 to 7:00); We Do 2 (first, then): timer + clock 6:00 to 7:00; We Do 3 (3 sleeps): counters 3 + numbertrack 3 back to 0
+- [support] support cards on 13 problems + 4 warm4_guides; tools preloaded (warm: dot card 4 + fingers 4, shapes2d circle / triangle / square, position scene, jugs full / empty)
+- answers rechecked (4, square right, cat in box = 2nd picture, full bottle left; night sky right, awake child right; wake up, sleep; sort day / night, first / then, 3 sleeps; You Do pajamas right, breakfast right, bed-night / school-day, draw; exit pajamas + bed): no errors; steps already lists
+- practice level checked: warm-up count 4, square, in, full (PK): no change
+- audit 0 missing, check_layout 0 FAIL
+
+## PK_Order_and_sequence_time
+- [tools] You Do 3 (order the towers): bare {"k": "cube"} -> cube towers [5, 1, 3] + unitmeasure height towers 5 / 1 / 3 (+ the number track 1 to 3 kept)
+- [support] support cards on 13 problems + 4 warm4_guides; tools preloaded (problem tools already pre-loaded: number track 1 to 2 / 1 to 3 / 1 to 7 with the day marked (Sunday = 1), timer; warm: dot card 4 + fingers 4, shapes2d square / triangle / circle, unitmeasure towers 2 and 4, counters 6 + numcards 5 to 7 / tenframe 6)
+- answers rechecked (4, triangle middle, orange tower, 6 ducks; seed, finished timer left; sandwich order, Thursday (Sunday-first week strip); Saturday, seed-sprout-flower, egg-crack-chick, Tuesday; You Do bread right, flower, 3 1 2, chick; exit sandwich order + Wednesday): no errors; steps already lists
+- practice level checked: warm-up count 4 and 6, triangle, taller (PK): no change
+- audit 0 missing, check_layout 0 FAIL
+
+## Needs shared fix
+- player/tools2.js objects (Picture counters): many PK picture kinds are missing (cow, frog, sheep, duck, cat, pear, button, pencil, shell, acorn, mug); match lessons use labelled stand-in kinds. Proposed: add those kinds to ICON / the objects palette.
+- player/tools2.js position: only "on / under / next to / in front of / behind / above / far from the table"; no "in" (a box). PK_My_day_and_night warm box "cat in the box" uses the scene with a label. Proposed: add an "in" place (a box) to the scene.
+- player/tools2.js patternmaker: items are shapes / colors / objects only, so action and sound patterns (clap, stamp, jump) load as colored cubes. Proposed (optional): an "actions" item set.
+
+COUNTS reviewed=12 found=21 fixed=21 by type: math=0, picture-mismatch=0, count-mismatch=0, unanswerable=0, wording-sped-ell=0, teacher-notes=0, omission=0, fraction-slash=0, money=0, layout-overflow=0, layout-fill=0, layout-pages=0, work-area=0, ccss-test-type=0, spelling-style=0, repeat=0, other=0, support=12, practice-level=0, tools=9

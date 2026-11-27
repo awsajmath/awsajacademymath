@@ -199,3 +199,62 @@ attach(L,
             watch="Circling 3. Note it; do not correct during the exit ticket."),
     ],
 )
+
+
+# ---- qw7 (26 Nov additions): Visual / concrete support card on every problem; warm4_guides
+def _S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _add26(L, cards):
+    for sec, lst in cards.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, sup in zip(L[sec], lst):
+            p["guide"] = str(p.get("guide", "")) + _gd(support=sup)
+
+
+def _TA(first, gone, item, left):
+    """a take-away card: real objects pushed aside, then an X on each one taken away in the picture."""
+    return _S([f"Put {first} real {item} (or counters) on a ten frame.", f"Take {gone} away: push them to the side.", f"Count the ones that stay: {left}."],
+              [f"Draw {first} circles.", f"Draw an X on {gone}.", f"Count the circles with no X: {left}."],
+              f"“First there were {first}. Then {gone} {'was' if gone == 1 else 'were'} taken away. Now there {'is' if left == 1 else 'are'} {left} left.”",
+              [TF(first), CT(first)])
+
+
+_add26(L, {
+    "prereq": [
+        _S(["Put a counter on each bun.", "Move the counters onto a ten frame: 1 to 7."], ["Point to each bun once.", "Say the last number: 7. Circle 7."],
+           "“One touch, one number. The last number is 7.”", [CT(7), TF(7)]),
+        _S(["Show 5 fingers.", "Fold 1 finger down.", "Count the fingers still up: 4."], ["Compare the 2 hands to the big hand.", "Circle the one with 1 fewer finger."],
+           "“1 finger went down, so there is 1 less: 4.”", [{"k": "fingers", "n": 5}, {"k": "fingers", "n": 4}]),
+    ],
+    "ido": [_TA(10, 2, "buns", 8), _TA(8, 3, "buns", 5)],
+    "wedo": [_TA(5, 2, "buns", 3), _TA(3, 1, "buns", 2), _TA(9, 4, "counters", 5), _TA(6, 2, "shells", 4)],
+    "youdo": [_TA(4, 1, "apples", 3), _TA(5, 3, "ducks", 2), _TA(9, 2, "buns", 7), _TA(10, 4, "fish", 6)],
+    "exit": [_TA(7, 3, "buns", 4)],
+})
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we count the counters.", steps=["Touch each counter once.", "Top row 5, then 6, 7.", "Say: “7.”"],
+        point="A full row is 5. Count on from 5 for the rest: 6, 7.", ell="Count together: “5, 6, 7.”", tier2="Touch and count from 1.",
+        watch="Counting the empty boxes. Response: “Count only the boxes with a counter.”", tools=[TF(7)],
+        support=_S(["Put 7 real counters on a ten frame.", "Move each one off as you count: 1 to 7."], ["Point to the full row: 5.", "Count on: 6, 7."],
+                   "“5 and 2 more is 7.”", [TF(7), CT(7)])),
+    _gd(intro="In this box we find the full glass.", steps=["Look at the 2 glasses.", "Find the one filled to the top.", "Circle it."],
+        point="Full means it holds as much as it can, to the top.", ell="Frame: “This glass is full.”", tier2="Fill a real glass with water.",
+        watch="Circling the glass with a little water. Response: “Is the water at the top?”", tools=[{"k": "jug", "scale": False, "jugs": [0.2, 1.0]}],
+        support=_S(["Fill one real glass to the top. Put a little water in another.", "Can you add more to the full one?"], ["Point to the top of each glass.", "Circle the one with water at the top."],
+                   "“Water to the top: full.”", [{"k": "jug", "scale": False, "jugs": [0.2, 1.0]}])),
+    _gd(intro="In this box we count 10 and 3 more.", steps=["The full frame is 10.", "Count on the blue counters: 11, 12, 13.", "Circle 13."],
+        point="A full ten frame is 10. 3 more make 13: 10 and 3.", ell="Frame: “10 and 3 is 13.”", tier2="Count along a number track from 10.",
+        watch="Circling 3. Response: “Count the full frame too: 10, then 11, 12, 13.”", tools=[{"k": "tenframe", "count": 10, "count2": 3}],
+        support=_S(["Fill a ten frame with 10 counters. Put 3 on a second frame.", "Say 10, then count on: 11, 12, 13."], ["Point to the full frame: 10.", "Touch each blue counter: 11, 12, 13."],
+                   "“10 and 3 more is 13.”", [{"k": "tenframe", "count": 10, "count2": 3}])),
+    _gd(intro="In this box we find what comes after 29.", steps=["Say: 27, 28, 29.", "What comes next?", "Circle 30."],
+        point="After 29 we start a new ten: 30.", ell="Frame: “After 29 comes 30.”", tier2="Count along a number track with a finger.",
+        watch="Circling 20. Response: “Say it with me: 27, 28, 29 ... 30.”", tools=[{"k": "numbertrack", "from": 25, "to": 31, "hide": [30], "marker": 29}],
+        support=_S(["Stand on a floor number track at 27.", "Step and count: 28, 29, 30."], ["Point to 27, 28, 29 on the track.", "Say the next number: 30."],
+                   "“1 more than 29 is 30.”", [{"k": "numbertrack", "from": 25, "to": 31, "hide": [30], "marker": 29}])),
+]
