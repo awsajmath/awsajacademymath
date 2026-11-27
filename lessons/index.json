@@ -4851,6 +4851,17 @@
    "ccss": "5.NBT.B.5"
   },
   {
+   "id": "G4_Multiply_and_divide_decimals_missing_values",
+   "grade": "G4",
+   "title": "Multiply and divide decimals - missing values",
+   "path": "lessons/g4-multiply-and-divide-decimals-missing-values/",
+   "sheet": "lessons/g4-multiply-and-divide-decimals-missing-values/sheet.pdf",
+   "extra": "lessons/g4-multiply-and-divide-decimals-missing-values/extra.pdf",
+   "slides": 15,
+   "wrm": "WRM Year 5 · Summer Block 3 · Step 12",
+   "ccss": "5.NBT.A.2"
+  },
+  {
    "id": "G4_Multiply_divide_multiples_of_10_basic_facts",
    "grade": "G4",
    "title": "Multiply and divide multiples of 10 using basic facts (e.g., 90 x 50, 300 ÷ 30)",
@@ -4862,13 +4873,24 @@
    "ccss": "4.NBT.A.1, 4.NBT.B.5, 4.NBT.B.6"
   },
   {
+   "id": "G4_Multiply_up_to_4digit_by_1digit",
+   "grade": "G4",
+   "title": "Multiply up to a 4-digit number by a 1-digit number",
+   "path": "lessons/g4-multiply-up-to-a-4-digit-number-by-a-1-digit-number/",
+   "sheet": "lessons/g4-multiply-up-to-a-4-digit-number-by-a-1-digit-number/sheet.pdf",
+   "extra": "lessons/g4-multiply-up-to-a-4-digit-number-by-a-1-digit-number/extra.pdf",
+   "slides": 20,
+   "wrm": "WRM Year 5 · Spring Block 1 · Step 1",
+   "ccss": "4.NBT.B.5"
+  },
+  {
    "id": "G4_Number_line_to_1000000",
    "grade": "G4",
    "title": "Number line to 1,000,000",
    "path": "lessons/g4-number-line-to-1000000/",
    "sheet": "lessons/g4-number-line-to-1000000/sheet.pdf",
    "extra": "lessons/g4-number-line-to-1000000/extra.pdf",
-   "slides": 21,
+   "slides": 23,
    "wrm": "WRM Year 5 · Autumn Block 1 · Step 9",
    "ccss": "4.NBT.A.2"
   },
@@ -4882,6 +4904,39 @@
    "slides": 18,
    "wrm": "WRM Year 5 · Autumn Block 1 · Step 4",
    "ccss": "4.NBT.A.2"
+  },
+  {
+   "id": "G4_Numbers_to_10000",
+   "grade": "G4",
+   "title": "Numbers to 10,000",
+   "path": "lessons/g4-numbers-to-10000/",
+   "sheet": "lessons/g4-numbers-to-10000/sheet.pdf",
+   "extra": "lessons/g4-numbers-to-10000/extra.pdf",
+   "slides": 21,
+   "wrm": "WRM Year 5 · Autumn Block 1 · Step 2",
+   "ccss": "4.NBT.A.2"
+  },
+  {
+   "id": "G4_Order_and_compare_any_decimals_with_up_to_3_decimal_places",
+   "grade": "G4",
+   "title": "Order and compare any decimals with up to 3 decimal places",
+   "path": "lessons/g4-order-and-compare-any-decimals-with-up-to-3-decimal-places/",
+   "sheet": "lessons/g4-order-and-compare-any-decimals-with-up-to-3-decimal-places/sheet.pdf",
+   "extra": "lessons/g4-order-and-compare-any-decimals-with-up-to-3-decimal-places/extra.pdf",
+   "slides": 17,
+   "wrm": "WRM Year 5 · Spring Block 3 · Step 9",
+   "ccss": "4.NF.C.7, 5.NBT.A.3"
+  },
+  {
+   "id": "G4_Order_and_compare_decimals_same_number_of_decimal_places",
+   "grade": "G4",
+   "title": "Order and compare decimals (same number of decimal places)",
+   "path": "lessons/g4-order-and-compare-decimals-same-number-of-decimal-places/",
+   "sheet": "lessons/g4-order-and-compare-decimals-same-number-of-decimal-places/sheet.pdf",
+   "extra": "lessons/g4-order-and-compare-decimals-same-number-of-decimal-places/extra.pdf",
+   "slides": 20,
+   "wrm": "WRM Year 5 · Spring Block 3 · Step 8",
+   "ccss": "4.NF.C.7, 5.NBT.A.3"
   },
   {
    "id": "G4_Order_fractions_less_than_1",
@@ -4900,7 +4955,7 @@
    "path": "lessons/g4-partition-numbers-to-1000000/",
    "sheet": "lessons/g4-partition-numbers-to-1000000/sheet.pdf",
    "extra": "lessons/g4-partition-numbers-to-1000000/extra.pdf",
-   "slides": 20,
+   "slides": 21,
    "wrm": "WRM Year 5 · Autumn Block 1 · Step 8",
    "ccss": "4.NBT.A.2"
   },
@@ -4916,6 +4971,28 @@
    "ccss": "4.NF.C.6, 6.RP.A.3"
   },
   {
+   "id": "G4_Percentages_as_fractions",
+   "grade": "G4",
+   "title": "Percentages as fractions",
+   "path": "lessons/g4-percentages-as-fractions/",
+   "sheet": "lessons/g4-percentages-as-fractions/sheet.pdf",
+   "extra": "lessons/g4-percentages-as-fractions/extra.pdf",
+   "slides": 22,
+   "wrm": "WRM Year 5 · Spring Block 3 · Step 13",
+   "ccss": "4.NF.C.6, 6.RP.A.3"
+  },
+  {
+   "id": "G4_Powers_of_10",
+   "grade": "G4",
+   "title": "Powers of 10",
+   "path": "lessons/g4-powers-of-10/",
+   "sheet": "lessons/g4-powers-of-10/sheet.pdf",
+   "extra": null,
+   "slides": 15,
+   "wrm": "WRM Year 5 · Autumn Block 1 · Step 6",
+   "ccss": "4.NBT.A.1, 5.NBT.A.2"
+  },
+  {
    "id": "G4_Prime_numbers",
    "grade": "G4",
    "title": "Prime numbers",
@@ -4924,6 +5001,28 @@
    "slides": 17,
    "wrm": "WRM Year 5 · Autumn Block 3 · Step 5",
    "ccss": "4.OA.B.4"
+  },
+  {
+   "id": "G4_Read_and_interpret_line_graphs",
+   "grade": "G4",
+   "title": "Read and interpret line graphs",
+   "path": "lessons/g4-read-and-interpret-line-graphs/",
+   "sheet": "lessons/g4-read-and-interpret-line-graphs/sheet.pdf",
+   "extra": "lessons/g4-read-and-interpret-line-graphs/extra.pdf",
+   "slides": 22,
+   "wrm": "WRM Year 5 · Spring Block 5 · Step 2",
+   "ccss": "5.G.A.2"
+  },
+  {
+   "id": "G4_Read_and_interpret_tables",
+   "grade": "G4",
+   "title": "Read and interpret tables",
+   "path": "lessons/g4-read-and-interpret-tables/",
+   "sheet": "lessons/g4-read-and-interpret-tables/sheet.pdf",
+   "extra": "lessons/g4-read-and-interpret-tables/extra.pdf",
+   "slides": 22,
+   "wrm": "WRM Year 5 · Spring Block 5 · Step 3",
+   "ccss": "4.OA.A.3"
   },
   {
    "id": "G4_Read_and_interpret_timetables",
@@ -4935,6 +5034,17 @@
    "slides": 22,
    "wrm": "WRM Year 5 · Spring Block 5 · Step 5",
    "ccss": "4.MD.A.2"
+  },
+  {
+   "id": "G4_Read_and_plot_coordinates",
+   "grade": "G4",
+   "title": "Read and plot coordinates",
+   "path": "lessons/g4-read-and-plot-coordinates/",
+   "sheet": "lessons/g4-read-and-plot-coordinates/sheet.pdf",
+   "extra": "lessons/g4-read-and-plot-coordinates/extra.pdf",
+   "slides": 17,
+   "wrm": "WRM Year 5 · Summer Block 2 · Step 1",
+   "ccss": "4.G.A.1, 5.G.A.1"
   },
   {
    "id": "G4_Recognise_equivalent_fractions",
