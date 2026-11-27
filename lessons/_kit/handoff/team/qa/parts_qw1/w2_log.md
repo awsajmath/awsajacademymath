@@ -38,3 +38,17 @@
 - [support] support cards on 13 problems + 4 warm4_guides; tools preloaded (exit problems had no tools: support tools give track 16 to 20 and ten frames 10 + 5)
 - [practice-level] Warm-up 4 is 4 + 2 (PK level); none changed
 - note: lesson has 1 I Do, 2 We Do, 5 You Do (earlier build trimmed for the K cap). 4 pages + Extra 2, audit 0, 0 FAIL.
+
+## K_Estimate_on_a_number_line_to_50
+- [layout-fill] Check A, B, C number lines had tiny labels (fs 20-22, unreadable at print size) -> fs 36-40; Check C labels 0, 5, 7, 10 instead of all 11
+- [practice-level] Warm-up 4 "1 more than 59" (past this lesson's 50 and crossing a ten) -> "1 more than 19" (20); warm tier2 updated
+- [support] support cards on 22 problems + 4 warm4_guides; tools preloaded (lines with the problem's ends, halfway and marks)
+- 4 pages + Extra 2, audit 0, 0 FAIL.
+
+## K_Find_a_quarter_of_an_object_or_a_shape
+- [other] Warm-up box 3 "Is it split in half?" (fractions, what today's lesson builds on; the check's job) -> "Circle the bigger number: 12 or 15" (compare); rotate line, warm_domains, warm tier2 updated
+- [wording-sped-ell] We Do 4 and You Do 8 asked one question but showed 2 choice sets (Yes/No or True/False, then equal / not equal) -> prompt adds "Then circle equal or not equal."
+- [tools] shapes2d only -> support tools add a fraction bar in quarters (1 shaded / 4 shaded for Tiny)
+- [support] support cards on 20 problems + 4 warm4_guides; tools preloaded
+- [practice-level] Warm-up 1 is 4 + 4 (PK level); none changed
+- 4 pages + Extra 2, audit 0, 0 FAIL.
