@@ -81,7 +81,7 @@ L = dict(
              svg=_w(stack(domino(2, 3, s=110), domino(4, 4, s=110), domino(1, 5, s=110), gap=30)),
              a="the middle domino (4 and 4)"),
         dict(stars=2, prompt="Color the same tower. Circle how many altogether.",
-             svg=_w(stack(side(tower(3, s=60, col=RED), tower(0, s=60, empty=3), gap=50), numcards([5, 6, 7], **NC), gap=30)),
+             svg=_w(stack(side(tower(3, s=68, col=RED), tower(0, s=68, empty=3), gap=50), numcards([5, 6, 7], **NC), gap=30)),   # s=68: the cubes to color stay at the PK number space in a half cell (sheet keeps its 2-page cap)
              a="3 cubes colored; circle 6 (double 3 is 6)"),
         dict(stars=3, prompt="Circle the number doubled to make 10.",
              svg=_w(side(numcard(10, w=170, h=170, fs=110), stack(*[numcard(n, w=120, h=140, fs=96) for n in (4, 5, 6)], gap=30), gap=70)),

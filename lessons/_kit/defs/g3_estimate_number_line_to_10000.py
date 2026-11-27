@@ -201,8 +201,8 @@ L["warm4"] = [
          slide="Write the time.", strand="Time", when="last term", calc=False),
     dict(q=f'Write the fraction that is <b>not</b> shaded.<div class="vis">{bar10(6, w=260, h=50)}</div><p class="frame">{BOX}</p>', a="4/10",
          slide="Write the fraction that is not shaded. (6 of 10 equal parts are shaded)", strand="Fractions", when="last month", calc=False),
-    dict(q=f'Find the total.<div class="vis">{coins_svg([100, 100, 25, 10], grade="Grade 3")}</div><p class="frame">QR {BOX}</p>', a="QR 2.35",
-         slide="Find the total: QR 1, QR 1, 0.25 and 0.10. QR ___", strand="Money", when="last week", calc=False),
+    dict(q=f'Find the total.<div class="vis">{coins_svg([100, 100, 25, 10], grade="Grade 3")}</div><p class="frame">QR {BOX} and {BOX} dh</p>', a="QR 2 and 35 dh",
+         slide="Find the total: QR 1, QR 1, 25 dh and 10 dh. QR ___ and ___ dh", strand="Money", when="last week", calc=False),
 ]
 L["student_intro"] = "In this lesson we will find the midpoint of a number line. We will use it to estimate numbers to 10,000."
 L["guide"]["Warm-up"] = "<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: multiply, time, fractions, money.</p>"
