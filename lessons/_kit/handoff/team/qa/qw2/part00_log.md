@@ -71,3 +71,16 @@
 - [tools] tools loaded the ANSWER (pvchart 82 for 45 + 37, 62, 41, 63, 73 ...) and exits had none -> bundles for both addends + column with the problem's numbers
 - [support] support cards on 19 problems + 4 warm4_guides; tools preloaded
 - answers recomputed: correct. slashcheck 0.
+
+## G1_Block_diagrams
+- [wording-sped-ell] "Which is the tallest tower? Circle.", "Which flavor did 0 children choose? Circle.", "Which color is the most popular? Circle.", "Which pet is the least popular? Circle.", "Is Tiny right? Explain why." -> "Circle the tallest tower." etc., "Circle Yes or No. Explain why." (sheet + slides)
+- [layout-fill] check B towers tiny (cw 56) -> 80; youdo ★★★ Tiny chart tiny in a half cell -> full row
+- [support] support cards on 19 problems + 4 warm4_guides; tools preloaded (bar graphs with the data, cube counters, compare bars)
+- tools were already problem-specific. Practice level OK (8 + 7, 12 − 5, double 4). Answers recomputed: correct. slashcheck 0.
+
+## G1_Bonds_to_10
+- [wording-sped-ell] 2 warm-up and 3 check questions ("What fraction is shaded?", "What number is the arrow on?", "How many more make 5?", "How many counters?", "What number is shown?"), ido "How many red? How many yellow? How many altogether?" (3 questions in 1 box), "How many counters does Kim have?", "How many more make 10?", "How many did Ali eat?" -> Write / Find / Count (sheet + slides)
+- [layout-fill] check A/B/C frames tiny in their cells -> five frame cell 40 -> 56, ten frame 36 -> 46, two frames 30 -> 34
+- [tools] exits had no tools; circle-all loaded 5 + 4 only -> all 5 cards; exit bonds and columns pre-loaded
+- [support] support cards on 19 problems + 4 warm4_guides; tools preloaded
+- practice level OK (6 + 3; 14 − 8 is in today's column ★★★). CCSS column format present. Answers recomputed: correct. slashcheck 0.

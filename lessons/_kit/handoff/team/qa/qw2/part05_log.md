@@ -70,3 +70,16 @@
 - [layout-fill] I Do 3 (write the digits for 4 rods) prints a small chart in its half cell -> not fixed: wide=True pushed the sheet to 6 pages; reverted (renderer sizing)
 - [support] support cards on 20 problems + 4 warm4_guides; tools preloaded (pvchart T/O with each number, bundles tens/ones, 100 square tens, column 15 − 4, ten frames)
 - answers recomputed: correct (26, 4/3, 70; 53, 25 drawn, 40; 32, 47 drawn, No 75; 62, 26, 9, 36 drawn, 94, b) 81, T T F, Yes 63; 47, 60). Practice level: 8 + 5, 3 tens 4 ones, 15 − 4, count in tens (K). No CCSS gaps listed. slashcheck TOTAL 0. Audit 0, check_layout 0 FAIL (5 + 2 Extra).
+
+## G1_Use_arrays
+- [support] support cards on 20 problems + 4 warm4_guides; tools preloaded (array rows/cols with showTotal, counters in rows, equal groups, bar model 12 = 2 + ?, coins 10 dh ×3, compare 68/86, bundles 7 tens)
+- [other] We Do 4 (draw 7 × 3) stays on slides only (sheet 5/5 + Extra 2/2 full) -> not fixed: caps reached
+- [layout-fill] warm4 box 2 coins_row(3, 10, r=26) prints small coins whose "10 dh" labels touch the rims -> not fixed (shared helper defs/_yb26.coins_row; same in G1_The_5_times_table box 2)
+- answers recomputed: correct (15, 6, row; 15/15, 15/15; 12/12, 3×4 & 4×3 = 12, 5 × 3, 21; 10/10, 8/8, 2 rows of 3 = 6, 2×9 & 9×2 = 18, a), 3 × 2, 10, Yes 20/20; 18/18, T T F). Practice level: 7 + 3, 3 coins of 10 dh, 68 vs 86, 30 + 40 (K). No CCSS gaps listed. slashcheck TOTAL 0. Audit 0, check_layout 0 FAIL (5 + 2 Extra).
+
+## G1_Use_lines_of_symmetry_to_complete_shapes
+- [practice-level] warm4 box 3: 56 − 20 (2-digit minus tens) -> 50 − 20 = 30 (subtract tens)
+- [math] We Do 1 answer "vertices at 4 and 5 squares; an upside-down L" (counted from the grid edge, wrong shape name) -> "vertices 1 and 2 squares right of the line; a T shape"
+- [tools] every grid tool was generic {"k": "grid"} -> 6 by 6 grid like the pictures; "circle the shapes with a line of symmetry" opened plain pattern blocks -> shapes2d with that problem's 5 shapes and symmetry shown
+- [support] support cards on 20 problems + 4 warm4_guides; tools preloaded (6 × 6 grid, geoboard, shapes2d lists with symmetry, hexagon sides, bundles 5 tens, number lines)
+- answers recomputed: correct (Yes, Yes, 3; rectangle 2 each side, triangle vertex 2 right; T shape, No (a copy), B C E, middle lines; rectangle 4 × 2, triangle 1 right, trapezoid 1 and 2, lines, A C E, I shape, arrow, True; house 2 right, lines). Practice level: 7 + 6, hexagon sides, 50 − 20, count in 2s (K). No CCSS gaps listed (test types already in: circle shapes with a line of symmetry, draw the line). slashcheck TOTAL 0. Audit 0, check_layout 0 FAIL (5 + 2 Extra).

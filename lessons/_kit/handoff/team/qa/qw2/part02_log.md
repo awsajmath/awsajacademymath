@@ -77,3 +77,11 @@
 - [omission] We Do 4 (Tiny), You Do 3 (56 dh count on) and You Do 6 (QR 50) are "slides only (Extra Practice PDF full)" although Extra page 2 is two thirds empty -> not fixed: renderer packing (see Needs shared fix)
 - [support] support cards on 22 problems + 4 warm4_guides; tools preloaded
 - answers recomputed (7, 72, 70, QR 4, 55, 65, 60, QR 2, 44, 28, 36, QR 10, 64, 54 -> 46, 60, 35): correct. No CCSS gaps listed. slashcheck 0. audit 0, check_layout 0 FAIL (5 pages + 2 Extra).
+
+## G1_Flexibly_partition_numbers_to_100
+- [repeat] warm4 box 4 "Count in 10s: 30, 40, 50, ___" (tens = what the lesson builds on) -> time "half past ___" (9); strands and warm tier2 updated
+- [other] ccss was empty (footer showed nothing) -> "1.NBT.B.2, 2.NBT.A.1"
+- [layout-fill] We Do 1 (3 tens 12 ones), You Do 1 (1 ten 17 ones) and check A, C base-10 pictures tiny in their cells -> bigger (s 28 -> 44 / 36)
+- [tools] exit problems had no tools -> bundles / part-whole with their numbers
+- [support] support cards on 20 problems + 4 warm4_guides; tools preloaded
+- answers recomputed (5, 15, 16, 12, 14, 16, 17, 18, 5 and 15, 13 and 23, 35, 60, 33, 3 and 13): correct. No CCSS gaps listed. slashcheck 0. audit 0, check_layout 0 FAIL (5 pages + 2 Extra).

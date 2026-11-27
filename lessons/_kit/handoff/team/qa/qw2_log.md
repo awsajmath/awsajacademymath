@@ -74,6 +74,19 @@
 - [support] support cards on 19 problems + 4 warm4_guides; tools preloaded
 - answers recomputed: correct. slashcheck 0.
 
+## G1_Block_diagrams
+- [wording-sped-ell] "Which is the tallest tower? Circle.", "Which flavor did 0 children choose? Circle.", "Which color is the most popular? Circle.", "Which pet is the least popular? Circle.", "Is Tiny right? Explain why." -> "Circle the tallest tower." etc., "Circle Yes or No. Explain why." (sheet + slides)
+- [layout-fill] check B towers tiny (cw 56) -> 80; youdo ★★★ Tiny chart tiny in a half cell -> full row
+- [support] support cards on 19 problems + 4 warm4_guides; tools preloaded (bar graphs with the data, cube counters, compare bars)
+- tools were already problem-specific. Practice level OK (8 + 7, 12 − 5, double 4). Answers recomputed: correct. slashcheck 0.
+
+## G1_Bonds_to_10
+- [wording-sped-ell] 2 warm-up and 3 check questions ("What fraction is shaded?", "What number is the arrow on?", "How many more make 5?", "How many counters?", "What number is shown?"), ido "How many red? How many yellow? How many altogether?" (3 questions in 1 box), "How many counters does Kim have?", "How many more make 10?", "How many did Ali eat?" -> Write / Find / Count (sheet + slides)
+- [layout-fill] check A/B/C frames tiny in their cells -> five frame cell 40 -> 56, ten frame 36 -> 46, two frames 30 -> 34
+- [tools] exits had no tools; circle-all loaded 5 + 4 only -> all 5 cards; exit bonds and columns pre-loaded
+- [support] support cards on 19 problems + 4 warm4_guides; tools preloaded
+- practice level OK (6 + 3; 14 − 8 is in today's column ★★★). CCSS column format present. Answers recomputed: correct. slashcheck 0.
+
 # qw2 part 01 log (G1, 27 Nov)
 
 ## G1_Compare_volume_and_capacity
@@ -247,6 +260,14 @@ COUNTS reviewed=14 found=45 fixed=45 by type: math=0, picture-mismatch=1, count-
 - [omission] We Do 4 (Tiny), You Do 3 (56 dh count on) and You Do 6 (QR 50) are "slides only (Extra Practice PDF full)" although Extra page 2 is two thirds empty -> not fixed: renderer packing (see Needs shared fix)
 - [support] support cards on 22 problems + 4 warm4_guides; tools preloaded
 - answers recomputed (7, 72, 70, QR 4, 55, 65, 60, QR 2, 44, 28, 36, QR 10, 64, 54 -> 46, 60, 35): correct. No CCSS gaps listed. slashcheck 0. audit 0, check_layout 0 FAIL (5 pages + 2 Extra).
+
+## G1_Flexibly_partition_numbers_to_100
+- [repeat] warm4 box 4 "Count in 10s: 30, 40, 50, ___" (tens = what the lesson builds on) -> time "half past ___" (9); strands and warm tier2 updated
+- [other] ccss was empty (footer showed nothing) -> "1.NBT.B.2, 2.NBT.A.1"
+- [layout-fill] We Do 1 (3 tens 12 ones), You Do 1 (1 ten 17 ones) and check A, C base-10 pictures tiny in their cells -> bigger (s 28 -> 44 / 36)
+- [tools] exit problems had no tools -> bundles / part-whole with their numbers
+- [support] support cards on 20 problems + 4 warm4_guides; tools preloaded
+- answers recomputed (5, 15, 16, 12, 14, 16, 17, 18, 5 and 15, 13 and 23, 35, 60, 33, 3 and 13): correct. No CCSS gaps listed. slashcheck 0. audit 0, check_layout 0 FAIL (5 pages + 2 Extra).
 
 # qw2 part03 log (G1, 27 Nov)
 
@@ -571,4 +592,17 @@ COUNTS reviewed=14 found=50 fixed=49 by type: math=0, picture-mismatch=1, count-
 - [layout-fill] I Do 3 (write the digits for 4 rods) prints a small chart in its half cell -> not fixed: wide=True pushed the sheet to 6 pages; reverted (renderer sizing)
 - [support] support cards on 20 problems + 4 warm4_guides; tools preloaded (pvchart T/O with each number, bundles tens/ones, 100 square tens, column 15 − 4, ten frames)
 - answers recomputed: correct (26, 4/3, 70; 53, 25 drawn, 40; 32, 47 drawn, No 75; 62, 26, 9, 36 drawn, 94, b) 81, T T F, Yes 63; 47, 60). Practice level: 8 + 5, 3 tens 4 ones, 15 − 4, count in tens (K). No CCSS gaps listed. slashcheck TOTAL 0. Audit 0, check_layout 0 FAIL (5 + 2 Extra).
+
+## G1_Use_arrays
+- [support] support cards on 20 problems + 4 warm4_guides; tools preloaded (array rows/cols with showTotal, counters in rows, equal groups, bar model 12 = 2 + ?, coins 10 dh ×3, compare 68/86, bundles 7 tens)
+- [other] We Do 4 (draw 7 × 3) stays on slides only (sheet 5/5 + Extra 2/2 full) -> not fixed: caps reached
+- [layout-fill] warm4 box 2 coins_row(3, 10, r=26) prints small coins whose "10 dh" labels touch the rims -> not fixed (shared helper defs/_yb26.coins_row; same in G1_The_5_times_table box 2)
+- answers recomputed: correct (15, 6, row; 15/15, 15/15; 12/12, 3×4 & 4×3 = 12, 5 × 3, 21; 10/10, 8/8, 2 rows of 3 = 6, 2×9 & 9×2 = 18, a), 3 × 2, 10, Yes 20/20; 18/18, T T F). Practice level: 7 + 3, 3 coins of 10 dh, 68 vs 86, 30 + 40 (K). No CCSS gaps listed. slashcheck TOTAL 0. Audit 0, check_layout 0 FAIL (5 + 2 Extra).
+
+## G1_Use_lines_of_symmetry_to_complete_shapes
+- [practice-level] warm4 box 3: 56 − 20 (2-digit minus tens) -> 50 − 20 = 30 (subtract tens)
+- [math] We Do 1 answer "vertices at 4 and 5 squares; an upside-down L" (counted from the grid edge, wrong shape name) -> "vertices 1 and 2 squares right of the line; a T shape"
+- [tools] every grid tool was generic {"k": "grid"} -> 6 by 6 grid like the pictures; "circle the shapes with a line of symmetry" opened plain pattern blocks -> shapes2d with that problem's 5 shapes and symmetry shown
+- [support] support cards on 20 problems + 4 warm4_guides; tools preloaded (6 × 6 grid, geoboard, shapes2d lists with symmetry, hexagon sides, bundles 5 tens, number lines)
+- answers recomputed: correct (Yes, Yes, 3; rectangle 2 each side, triangle vertex 2 right; T shape, No (a copy), B C E, middle lines; rectangle 4 × 2, triangle 1 right, trapezoid 1 and 2, lines, A C E, I shape, arrow, True; house 2 right, lines). Practice level: 7 + 6, hexagon sides, 50 − 20, count in 2s (K). No CCSS gaps listed (test types already in: circle shapes with a line of symmetry, draw the line). slashcheck TOTAL 0. Audit 0, check_layout 0 FAIL (5 + 2 Extra).
 
