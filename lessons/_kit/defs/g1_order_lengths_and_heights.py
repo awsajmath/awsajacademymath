@@ -5,7 +5,8 @@ Guide D teaching guide. Pictures (defs/_yb32.py, defs/_yb16.py): lettered lines 
 cube towers on one base line, objects on a cm ruler.
 CCSS tests (MD Q1 to Q3, 1.MD.A.1): order 3 lines (dotted) and 3 bars by letter, shortest to longest, and longest to
 shortest. Other test formats: true or false, circle all that apply, explain, a 2-step problem with a grid."""
-from lessons import BOX, choices
+from lessons import BOX, choices, yes_no
+from defs._yb36 import pie
 from defs._yb04 import finish, N, guide, warm_guide, gd, W, fr, big, vis
 from defs._yb15 import poly
 from defs._yb16 import on_ruler
@@ -27,10 +28,9 @@ L = dict(
     student_intro="In this lesson we will order lengths and heights. We find the shortest and the longest.",
     warm4=[
         W(big("6 + 7 ="), "13", "6 + 7 = ___", "Add facts", "fluency", calc=True),
-        W(f'Circle the longer line.{vis(lines_abc([7, 4], letters="AB", unit=30))}{choices(["A", "B"])}', "A", "Which line is longer, A or B?",
-          "Compare lengths", "last week"),
+        W(f'Count in 2s. Write the next number.{fr("2, 4, 6, 8, " + BOX)}', "10", "Count in 2s: 2, 4, 6, 8, ___", "Count in 2s", "last term"),
         W(f'Count the sides.{vis(poly(6, r=50))}{fr(BOX + " sides")}', "6 sides", "Count the sides of the shape.", "Shape", "last term"),
-        W(big("45 + 20 ="), "65", "45 + 20 = ___", "Add 10s", "last month", calc=True),
+        W(f'Is 1 half shaded? Circle.{vis(pie(2, 1, r=52))}{yes_no()}', "yes", "Is 1 half shaded?", "Fractions", "last month"),
     ],
     prereq=[
         dict(q=f'How long is the line?{vis(on_ruler(6, n=8, ppc=40))}{fr(BOX + " cm")}', a="6 cm", slide="How long is the line?"),
@@ -39,14 +39,14 @@ L = dict(
     ],
     intro=dict(
         vocab=[("longest", "the most length"), ("shortest", "the least length"), ("tallest", "the most height")],
-        svg=lines_abc([8, 5, 7], bars=True, unit=44, lab=["8 cm", "5 cm", "7 cm"]),
+        svg=lines_abc([10, 6, 8], bars=True, unit=44, lab=["10 cm", "6 cm", "8 cm"]),
         rule="Line them up at the start. Measure each one in the same unit. Then order them.",
         stem="The ___ is the longest. The ___ is the shortest.",
     ),
     ido=[
-        dict(prompt="Order the crayons. Start with the shortest.", wide=True,
+        dict(prompt="Order the bars. Start with the shortest.", wide=True,
              svg=lines_abc([8, 5, 7], bars=True, unit=44, lab=["8 cm", "5 cm", "7 cm"]), work=LET(), a="B, C, A",
-             notes="Point to the start line: all start at 0. Read each length: 8, 5, 7 cm. ASK: “Which is the shortest?” (B, 5 cm). Then C, then A."),
+             notes="The bars are 3 crayon lengths. Point to the start line: all start at 0. Read each length: 8, 5, 7 cm. ASK: “Which is the shortest?” (B, 5 cm). Then C, then A."),
         dict(prompt="Order the lines from shortest to longest. Write the letters.", wide=True,
              svg=lines_abc([9, 4, 6], dotted=True, unit=44), work=LET(), a="B, C, A",
              notes="Run a finger along each line from the start. B ends first: shortest. A goes furthest: longest. B, C, A."),
@@ -57,7 +57,7 @@ L = dict(
         dict(prompt="Order the bars from shortest to longest. Write the letters.", wide=True,
              svg=lines_abc([7, 10, 3], bars=True, unit=44), work=LET(), a="C, A, B",
              notes="Partners point to the ends. C is shortest, B is longest. C, A, B."),
-        dict(prompt="Tiny says, “My crayon is longest. It goes to 9.” Is Tiny right?", wide=True,
+        dict(prompt="Tiny says, “My crayon is longest. It goes to 9.” Is Tiny right? Circle.", wide=True,
              svg=svg.stack(on_ruler(6, n=10, start=3, ppc=58, kind="crayon"), on_ruler(7, n=10, ppc=58, kind="pencil"), gap=8),
              work=choices(["Yes", "No"]), a="No. The crayon starts at 3: 9 − 3 = 6 cm. The pencil is 7 cm.",
              notes="ASK: “Where does the crayon start?” (3). Count the cm: 6. The pencil starts at 0 and is 7 cm. SAY: “Line up at 0.”"),
@@ -96,7 +96,7 @@ L["guide"] = guide(
     dnm="measure every object first, from 0. The object that reaches the last number on the ruler is not always the longest (Tiny). Order in the same unit only.",
     model="Lettered lines and bars lined up at one start line; cube towers on one base line; objects on a cm ruler.",
     avoid="Ordering by look when the starts are not lined up. Mixing m and cm without thinking about the unit.",
-    strands=["add facts", "compare lengths", "shape", "add 10s"],
+    strands=["add facts (fluency)", "count in 2s (last term)", "shape (last term)", "fractions (last month)"],
     checks=["Read a line on a ruler: 6 cm.", "Compare two towers.", "Find the greatest of 3 numbers."],
     gate="if a student reads the end number instead of measuring from 0, ordering will be wrong. Secure “line up at 0, read the length” first.",
     vocab=[("longest", "the most length"), ("shortest", "the least length"), ("tallest", "the most height")],
@@ -114,8 +114,8 @@ L["guide"] = guide(
     show="Show 3 pencils, one starting at 2 on a ruler. “Which is longest?” Measure each from its start.",
     stems="“The ___ is the longest.” · “The ___ is the shortest.” · “___ is longer than ___.”",
     support="Rulers, cubes, paper strips cut to length, a start line taped on the table.")
-L["warm_guide"] = warm_guide(["add facts", "compare lengths", "shape", "add 10s"],
-                             "Read the boxes aloud. Have cubes, a ten frame and paper shapes on the table.")
+L["warm_guide"] = warm_guide(["add facts", "count in 2s", "shape", "fractions"],
+                             "Read the boxes aloud. Have cubes, a ten frame, paper shapes and a paper circle to fold on the table.")
 L["learn_guide"] = gd(intro="In this lesson we will order lengths and heights.",
     point="When the lengths start at the same line, the one that goes furthest is the longest. Measuring in cm tells us how much longer.",
     ell="Pre-teach longest, shortest, tallest with 3 real pencils and 3 children. Frame: “The ___ is the longest.”",
@@ -134,7 +134,7 @@ finish(L, {
           "Frame: “___ is the greatest.”", "Count cubes for each number.", "Circling 7 (last). Response: “Which is the most?”", tools=[{"k": "numberline", "from": 0, "to": 10, "step": 1}]),
     ],
     "ido": [
-        N("In this problem we order 3 crayons, shortest first.", "Each crayon is measured from 0 in cm: 8, 5, 7. The smallest number is the shortest.",
+        N("In this problem we order 3 bars, shortest first.", "Each bar is measured from 0 in cm: 8, 5, 7. The smallest number is the shortest.",
           ["Read the lengths: 8, 5, 7.", "Shortest: B (5 cm).", "Then C (7 cm), then A (8 cm)."], "Frame: “The ___ is the shortest.”",
           "Real crayons on a ruler.", "Writing A, B, C. Response: “Look at the lengths.”", tools=[RU(5)], say="“Measure them all, then order.”", student="“B is the shortest.”"),
         N("In this problem we order 3 lines, shortest to longest.", "The lines start at the same line, so the one that ends first is the shortest.",
@@ -185,3 +185,110 @@ finish(L, {
           "Cubes allowed.", "Writing 9 first. Note it.", tools=[{"k": "numberline", "from": 0, "to": 10, "step": 1}], reveals="Orders heights in cm."),
     ],
 })
+
+# ---------------------------------------------------------------- 26 Nov: support cards, warm-up guides
+from lessons import _gd as _gd_s
+
+_COL = ["red", "blue", "green", "orange"]
+
+
+def S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def UM(vals, mode="length", names="ABC", unit="cubes"):
+    """measure-with-units tool loaded with this problem's lengths (A, B, C)."""
+    return {"k": "unitmeasure", "mode": mode, "unit": unit, "units": True,
+            "items": [{"name": n, "len": v, "color": c} for n, v, c in zip(names, vals, _COL)]}
+
+
+def S_order(vals, first="shortest", kind="strips", mode="length"):
+    """support card: order 3 lettered lengths with strips / towers and a sketch."""
+    order = sorted(zip(vals, "ABC"), reverse=(first in ("longest", "tallest")))
+    letters = ", ".join(l for _, l in order)
+    thing = "cube towers" if mode == "height" else "paper strips"
+    return S([f"Make {thing}: " + ", ".join(f"{l} = {v} cubes" for l, v in zip("ABC", vals)) + ".",
+              "Line them up on one start line." if mode == "length" else "Stand them on the table side by side.",
+              f"Take out the {first} one first.", "Then the next. Write the letters: " + letters + "."],
+             ["Draw a start line.", f"Draw 3 bars from it: {', '.join(str(v) for v in vals)} squares long.", f"Number them 1, 2, 3, {first} first."],
+             "“Line up the starts. Then the end tells us which is longer.”", [UM(vals, mode), {"k": "numberline", "from": 0, "to": max(vals) + 1, "marks": list(vals)}])
+
+
+def S_nums(vals, unit="cm"):
+    """support card: order 3 lengths given as numbers in one unit."""
+    srt = sorted(vals)
+    hi = (max(vals) // 10 + 1) * 10
+    return S([f"Cut paper strips {', '.join(str(v) for v in vals)} {unit} long with a ruler.", "Line them up at one end.", "Order them shortest to longest."],
+             [f"Draw a number line 0 to {hi}.", "Mark " + ", ".join(str(v) for v in vals) + ".", f"Read the marks from 0: {', '.join(str(v) for v in srt)}."],
+             "“Same unit, so the smaller number is the shorter length.”",
+             [{"k": "numberline", "from": 0, "to": hi, "step": 1 if hi <= 20 else 5, "marks": list(vals)}, RU(min(srt[0], 15))])
+
+
+SUPPORT = {
+    "prereq": [
+        S(["Lay a 6 cm paper strip on a real ruler.", "Put the end on 0.", "Count the 1 cm spaces: 6."], ["Draw a ruler 0 to 8.", "Draw jumps of 1 from 0 to 6.", "Count the jumps: 6."],
+          "“We count the spaces from 0, not the marks.”", [RU(6), {"k": "numberline", "from": 0, "to": 8, "jumps": [[0, 6, "6 cm"]]}]),
+        S(["Build towers of 5 and 3 cubes.", "Stand them on the table.", "Point to the higher top: 5 cubes."], ["Draw a base line.", "Draw 5 squares up and 3 squares up.", "Circle the taller one."],
+          "“Both start on the table, so the higher top is taller.”", [UM([5, 3], "height", "AB")]),
+        S(["Build cube towers of 8, 5 and 7.", "Stand them side by side.", "The tallest tower is the greatest number: 8."], ["Draw a number line 0 to 10.", "Mark 5, 7 and 8.", "8 is furthest along: greatest."],
+          "“The greatest number is the most.”", [{"k": "numberline", "from": 0, "to": 10, "marks": [8, 5, 7]}, UM([8, 5, 7], "height")]),
+    ],
+    "ido": [S_order([8, 5, 7]), S_order([9, 4, 6]), S_order([6, 8, 5], "tallest", mode="height")],
+    "wedo": [
+        S_order([7, 10, 3]),
+        S(["Lay a crayon on a ruler from 3 to 9.", "Slide it to 0.", "Read 6 cm. Lay the 7 cm pencil next to it."], ["Draw a number line 0 to 10.", "Draw a jump from 3 to 9: count 6.", "Draw a jump from 0 to 7: 7."],
+          "“Where it starts matters. 3 to 9 is only 6 cm.”", [RU(6, 3), RU(7), {"k": "numberline", "from": 0, "to": 10, "jumps": [[3, 9, "6"], [0, 7, "7"]]}]),
+        S_nums([12, 9, 15]),
+        S(["Hold up a 12 cm strip.", "Hold up a meter stick: 1 m.", "Put 2 meter sticks end to end: 2 m is much longer."], ["Draw a short bar for 12 cm.", "Draw a very long bar for 2 m.", "Circle the long one."],
+          "“1 m is 100 cm. 2 m is longer than 12 cm.”", [{"k": "ruler", "unit": "cm", "length": 30, "start": 0, "end": 12}, {"k": "convert", "pair": "m-cm", "rows": [1, 2]}]),
+    ],
+    "youdo": [
+        S_order([5, 9, 7]), S_order([4, 7, 5], "tallest", mode="height"), S_order([6, 3, 9], "longest"), S_nums([25, 18, 31]),
+        S(["Hold a 15 cm strip next to a meter stick.", "The meter stick is much longer.", "So 15 cm is not longer: False."], ["Draw a bar 15 squares long.", "Draw a bar 100 squares long (a long line).", "Compare."],
+          "“1 m is 100 cm. 15 cm is less than 100 cm.”", [{"k": "convert", "pair": "m-cm", "rows": [1]}, {"k": "ruler", "unit": "cm", "length": 30, "start": 0, "end": 15}]),
+        S(["Cut a 10 cm strip.", "Hold it next to 8 cm, 12 cm, 9 cm strips and a meter stick.", "Keep the ones that are longer: 12 cm and 1 m."],
+          ["Draw a number line 0 to 20.", "Mark 10. Mark 8, 9, 12.", "Numbers after 10 are longer. 1 m = 100 cm is longer too."],
+          "“Longer than 10 cm means past 10 on the ruler.”", [RU(10), {"k": "numberline", "from": 0, "to": 20, "marks": [8, 9, 10, 12]}]),
+        S(["Build A with 22 cubes.", "Split A into 2 equal towers: 11 each. B is 11.", "Build C with 14 cubes.", "Order: A, C, B."],
+          ["Draw a bar for A: 22.", "Draw B half as long: 11.", "Draw C: 14. Order the bars, tallest first."], "“Half as tall means 2 equal parts of A. B is 11 m.”",
+          [{"k": "barmodel", "mode": "compare", "bars": [{"label": "A", "value": 22}, {"label": "B", "value": 11}, {"label": "C", "value": 14}]},
+           {"k": "numberline", "from": 0, "to": 25, "marks": [22, 11, 14]}]),
+        S(["Show 9 cm on a ruler.", "Show 1 m on a meter stick.", "Lay them side by side: 1 m is longer."], ["Draw a short bar: 9 cm.", "Draw a long bar: 1 m = 100 cm.", "Write: 9 cm is less than 100 cm."],
+          "“Compare the lengths, not only the numbers. The units are different.”", [{"k": "convert", "pair": "m-cm", "rows": [1]}, RU(9)]),
+    ],
+    "exit": [S_order([6, 9, 4], "longest"), S_nums([6, 9, 4])],
+}
+for _sec, _lst in SUPPORT.items():
+    assert len(_lst) == len(L[_sec]), (_sec, len(_lst), len(L[_sec]))
+    for _p, _s in zip(L[_sec], _lst):
+        _p["guide"] = _p["guide"] + _gd_s(support=_s)
+
+L["warm4_guides"] = [
+    _gd_s(intro="In this box we add 6 and 7.", steps=["Start at 7.", "Make 10: 7 and 3.", "3 more from the 6: 13.", "Write 13."],
+          point="6 is 3 and 3. 7 + 3 makes 10, then 3 more is 13. Making 10 is quicker than counting all.",
+          ell="Frame: “6 and 7 is ___.”", tier2="Use 2 ten frames: 7 counters, then add 6, filling the first frame.", watch="Writing 12. Response: “Count the ones on the second frame.”",
+          tools=[{"k": "tenframe", "count": 10, "frames": 2, "count2": 3}, {"k": "numberline", "from": 0, "to": 20, "jumps": [[7, 10, "+3"], [10, 13, "+3"]]}],
+          support=S(["Put 7 counters on a ten frame.", "Add 6 counters: 3 fill the frame, 3 go on the next.", "Count: 10 and 3, 13."],
+                    ["Draw a number line 5 to 15.", "Jump 3 from 7 to 10.", "Jump 3 from 10 to 13."], "“Make 10 first, then add the rest.”",
+                    [{"k": "tenframe", "count": 10, "frames": 2, "count2": 3}, {"k": "partwhole", "whole": 6, "parts": [3, 3]}])),
+    _gd_s(intro="In this box we count in 2s.", steps=["Say 2, 4, 6, 8.", "2 more is 10.", "Write 10."],
+          point="Counting in 2s adds 2 each time: 8 and 2 more is 10.", ell="Frame: “After 8 comes ___ when we count in 2s.”",
+          tier2="Count pairs of socks or cubes in 2s.", watch="Writing 9. Response: “We jump 2 each time.”",
+          tools=[{"k": "hundred", "multiples": 2, "window": [1, 20]}, {"k": "numberline", "from": 0, "to": 12, "jumps": [[0, 2, "+2"], [2, 4, "+2"], [4, 6, "+2"], [6, 8, "+2"], [8, 10, "+2"]]}],
+          support=S(["Make 5 pairs of cubes.", "Count each pair: 2, 4, 6, 8, 10."], ["Draw a number line 0 to 12.", "Draw jumps of 2.", "Write where you land."],
+                    "“Each jump is 2. 8 and 2 more is 10.”", [{"k": "counters", "n": 10, "rows": 2}, {"k": "numberline", "from": 0, "to": 12, "jumps": [[8, 10, "+2"]]}])),
+    _gd_s(intro="In this box we count the sides of a hexagon.", steps=["Put a finger on one side.", "Count each side once.", "Write 6 sides."],
+          point="A side is a straight line on the shape. A hexagon has 6 sides.", ell="Frame: “It has ___ sides.”",
+          tier2="Mark the first side with a dot so you know where you started.", watch="Counting a side twice. Response: “Start at the dot.”",
+          tools=[{"k": "shapes2d", "shape": "hexagon", "show": ["sides"]}],
+          support=S(["Hold a pattern block hexagon.", "Run a finger along each side.", "Count: 6."], ["Draw the hexagon.", "Number each side 1 to 6."],
+                    "“Each straight line is 1 side. This shape has 6.”", [{"k": "shapes2d", "shape": "hexagon", "show": ["sides"]}, {"k": "patternblocks", "pieces": ["hexagon"]}])),
+    _gd_s(intro="In this box we check if 1 half is shaded.", steps=["Count the equal parts: 2.", "Count the shaded parts: 1.", "Circle yes."],
+          point="A half is 1 of 2 equal parts. The parts are equal and 1 is shaded, so 1 half is shaded.", ell="Frame: “1 of 2 equal parts is 1 half.”",
+          tier2="Fold a paper circle in half and color 1 part.", watch="Circling no. Response: “Are the 2 parts equal?”",
+          tools=[{"k": "fractionbar", "den": 2, "shaded": 1}],
+          support=S(["Fold a paper circle in half.", "Check the 2 parts match.", "Color 1 part: 1 half."], ["Draw a circle and a line through the middle.", "Shade 1 part."],
+                    "“2 equal parts. 1 is shaded: 1 half.”", [{"k": "fractionbar", "den": 2, "shaded": 1}])),
+]

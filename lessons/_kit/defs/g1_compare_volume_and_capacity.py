@@ -17,7 +17,7 @@ def tri(s=130):
 
 WARM4 = [
     calc("9 + 6 =", "15", "Add within 20", "fluency"),
-    dict(q='<p class="big">23 + 45</p>', a="68", slide="23 + 45 = ___ (column method)", strand="Add 2-digit numbers", when="last term", calc=True),
+    calc("30 + 20 =", "50", "Add tens", "last term"),
     Wm(wq("How many vertices?", tri(), "{B} vertices"), "3 vertices", "How many vertices does a triangle have?", "2D shapes", "last month"),
     Wm(wq("Circle the shape with 4 equal parts.", labeled([rect_parts([1, 1, 1, 1], w=150, h=70), rect_parts([1, 2, 1], w=150, h=70)], gap=30))
        + choices(["A", "B"]), "A", "Which shape has 4 equal parts?", "Fractions", "last week"),
@@ -75,7 +75,7 @@ L = dict(
     ],
     exit=[
         dict(wide=True, prompt="Write &lt;, &gt; or =.", svg=glasses([0.3, 0.8], kinds=["tank", "tank"], s=0.8), work=SYM, a="A < B"),
-        dict(wide=True, prompt="Tiny says the tall bottle holds more than the pot. How can Tiny check? Circle it.", svg=glasses([1, 1], kinds=["bottle", "pot"]),
+        dict(wide=True, prompt="Tiny says the tall glass holds more than the wide glass. How can Tiny check? Circle it.", svg=glasses([1, 1], kinds=["tall", "wide"]),
              work=P("pour one into the other", "look at which is taller"), a="pour one into the other"),
     ],
 )
@@ -89,7 +89,7 @@ L["guide"] = guide(
     dnm="a taller container does not always hold more: compare in the same glasses or pour one into the other. Volume changes as we pour; capacity does not.",
     model="Real containers and water (or rice): fill, empty, pour into identical glasses to compare.",
     avoid="Milliliters and liters (later); judging by height alone.",
-    strands=["add within 20 (fluency)", "add 2-digit numbers (last term)", "2D shapes (last month)", "fractions (last week)"],
+    strands=["add within 20 (fluency)", "add tens (last term)", "2D shapes (last month)", "fractions (last week)"],
     checks=["Full or empty.", "Which glass has more?", "7 > 4."],
     gate="if full and empty are not secure, run the pre-teach: fill and empty real containers, then ask which holds more.",
     vocab=[("volume", "how much liquid is in it now"), ("capacity", "the most it can hold"), ("full", "no more can go in")],
@@ -176,3 +176,104 @@ attach(L, {
           "Read aloud.", "Circling taller. Note it.", reveals="Does not judge by height."),
     ],
 })
+
+# ---- 26 Nov: visual / concrete support card on every problem, warm-up guides, tools pre-loaded (def-only) ----
+from lessons import _gd  # noqa: E402
+
+
+def S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def add_support(L, sups, extra_tools=None):
+    for sec, lst in sups.items():
+        assert len(lst) == len(L[sec]), (sec, len(lst), len(L[sec]))
+        for i, (p, s) in enumerate(zip(L[sec], lst)):
+            kw = dict(p["guide"].kw)
+            kw["support"] = s
+            if not kw.get("tools"): kw["tools"] = s["tools"]
+            p["guide"] = gd(**kw)
+
+
+POUR = "Pour each into 2 same clear cups. The higher water is more."
+add_support(L, {
+    "prereq": [
+        S(["Fill one cup to the top.", "Leave one cup empty.", "Try to pour more into each."], ["Draw 2 cups.", "Color one to the top."],
+          "“Full: no more can go in. A is full.”", [JG(1, 0)]),
+        S(["Put a little water in one cup, lots in the other.", "Hold the cups side by side.", "Point to the higher water."], ["Draw 2 same cups.", "Draw a line at each water level."],
+          "“Same cups. The higher water is more water.”", [JG(0.3, 0.8)]),
+        S(["Build a tower of 7 cubes and a tower of 4.", "Stand them side by side.", "The open side of &gt; faces 7."], ["Draw 7 dots and 4 dots in rows.", "Match them 1 to 1. 7 has 3 more."],
+          "“7 is greater than 4. 7 &gt; 4.”", [CMP(7, 4), {"k": "counters", "n": 7, "rows": 7}]),
+    ],
+    "ido": [
+        S(["Fill a clear cup to the top: full.", "Pour out half: half full.", "Pour it all out: empty."], ["Draw a cup.", "Draw a line halfway up.", "Color below the line."],
+          "“The water is halfway up. The glass is half full.”", [JG(0.5)]),
+        S(["Fill 2 same cups: one high, one low.", "Line up the cups.", "Touch the higher water: A."], ["Draw 2 same cups.", "Color A high and B low."],
+          "“Same cups, so the higher water is more. The volume in A is more.”", [JG(0.8, 0.3)]),
+        S(["Fill a cup with water.", "Pour cups into a bucket.", "Count: many cups fill the bucket."], ["Draw a cup and a bucket.", "Draw cup after cup going into the bucket."],
+          "“Capacity is the most it can hold. The bucket holds more.”", [JG(0.2, 0.9)]),
+    ],
+    "wedo": [
+        S(["Fill 3 cups: nearly full, a little, none.", "Tip each cup to look.", "Find the one with a little."], ["Draw 3 cups.", "Color a thin line at the bottom of B."],
+          "“Nearly empty: only a little water. B is nearly empty.”", [JG(0.9, 0.1, 0)]),
+        S(["Fill 2 same tanks or cups: A low, B high.", "Make cube towers the same heights.", "The open side of &lt; faces B."], ["Draw 2 bars: A short, B tall.", "Write A &lt; B under them."],
+          "“A has less. A &lt; B.”", [JG(0.3, 0.7)]),
+        S(["Fill a tall bottle and a wide pot.", "Pour the bottle into an empty pot the same as B.", "Look: is it higher or lower?"], ["Draw the bottle water poured into a pot.", "Draw both pots side by side."],
+          "“Different shapes trick our eyes. Pour to check.”", [JG(0.6, 0.5)]),
+        S(["Fill 3 same cups to different heights.", "Move the lowest one first.", "Then the middle, then the highest."], ["Draw 3 cups in a row.", "Number them 1, 2, 3 from least to most."],
+          "“Least first: B, then A, then C.”", [JG(0.6, 0.2, 0.9)]),
+    ],
+    "youdo": [
+        S(["Show 3 cups: half, empty, full.", "Tip each one.", "Nothing comes out of B."], ["Draw 3 cups.", "Put a cross in the cup with no water."],
+          "“Empty means nothing in it. B is empty.”", [JG(0.5, 0, 1)]),
+        S([POUR, "Point to the higher juice: B."], ["Draw 2 same cups.", "Draw a line at each juice level."],
+          "“Same cups. B is higher, so B has more juice.”", [JG(0.4, 0.7)]),
+        S(["Fill a mug.", "Think how many mugs fill a bath.", "Pour mugs into a big tub to show."], ["Draw a mug and a bath.", "Draw many mugs next to the bath."],
+          "“A bath holds much more. The bath has the greater capacity.”", [JG(0.2, 0.9)]),
+        S(["Fill 2 same cups to the same line.", "Hold a ruler across the tops of the water.", "The line is flat: equal."], ["Draw 2 same cups.", "Draw one straight line across both water levels."],
+          "“Same cups, same height. A = B.”", [JG(0.5, 0.5)]),
+        S([POUR, "Point to the lower water: A."], ["Draw 2 same cups.", "Color A low and B higher."],
+          "“A is lower, so A has less.”", [JG(0.2, 0.6)]),
+        S(["Fill 4 same cups like the picture.", "Put a straw across at A's water line.", "Find each cup with water above the straw."], ["Draw a line across all 4 glasses at A's water.", "Circle each glass above the line."],
+          "“Above A's line means more than A. B and D.”", [JG(0.5, 0.9, 0.2, 0.7)]),
+        S(["Fill a spoon, pour it into a cup.", "Fill the cup, pour it into a bucket.", "Order: spoon, cup, bucket."], ["Draw spoon, cup, bucket in a row.", "Draw small, medium and big water amounts."],
+          "“The spoon holds the least. The bucket holds the most.”", [JG(0.1, 0.4, 0.9)]),
+        S(["Fill 3 same cups like A, B, C.", "Compare A and B, then A and C.", "Say true or false each time."], ["Draw a line at A's water across all 3.", "B is above. C is on the line."],
+          "“A &lt; B is true. A = C is true: same height.”", [JG(0.4, 0.8, 0.4)]),
+    ],
+    "exit": [
+        S(["Fill 2 same tanks: A low, B high.", "Point to the lower water.", "The open side faces B."], ["Draw A short and B tall.", "Write A &lt; B."],
+          "“A has less. A &lt; B.”", [JG(0.3, 0.8)]),
+        S(["Fill a tall glass and a wide glass to the top.", "Pour the tall glass into an empty wide glass.", "Look: does it fill it?"], ["Draw the tall glass poured into the wide glass."],
+          "“Taller is not always more. Pour to check.”", [JG(1, 1)]),
+    ],
+})
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we add 9 and 6.", steps=["Start at 9.", "Make 10: 9 + 1.", "Add the 5 left: 15."],
+        point="9 needs 1 to make 10, so we split 6 into 1 and 5: 10 + 5 = 15.", ell="Frame: “9 + 6 = 15.”",
+        tier2="Give 2 ten frames and counters.", watch="Writing 14 (counting 9 again). Response: “Start at 9, count on 6.”",
+        tools=[{"k": "tenframe", "count": 9, "count2": 6}, {"k": "numberline", "from": 0, "to": 20, "marks": [9], "jumps": [[9, 10, "+1"], [10, 15, "+5"]]}],
+        support=S(["Put 9 counters in a ten frame.", "Add 6 counters: 1 fills the frame.", "5 go in the next frame: 10 and 5."], ["Draw 2 ten frames.", "Draw 9 dots, then 6 more."],
+                  "“9 and 1 make 10. 10 and 5 make 15.”", [{"k": "tenframe", "count": 9, "count2": 6}])),
+    _gd(intro="In this box we add tens: 30 + 20.", steps=["Show 3 tens.", "Add 2 tens.", "Count the tens: 5 tens = 50."],
+        point="3 tens and 2 tens make 5 tens, like 3 + 2 = 5, so 30 + 20 = 50.", ell="Frame: “3 tens and 2 tens make 5 tens.”",
+        tier2="Give 5 ten rods.", watch="Writing 32 or 5. Response: “How many tens? 5 tens is 50.”",
+        tools=[{"k": "bundles", "tens": 3, "ones": 0}, {"k": "numberline", "from": 0, "to": 60, "step": 10, "marks": [30], "jumps": [[30, 40, "+10"], [40, 50, "+10"]]}],
+        support=S(["Put out 3 ten rods.", "Add 2 more ten rods.", "Count in tens: 10, 20, 30, 40, 50."], ["Draw 3 long sticks and 2 long sticks.", "Count the sticks in tens."],
+                  "“3 tens and 2 tens make 5 tens: 50.”", [{"k": "bundles", "tens": 5, "ones": 0}])),
+    _gd(intro="In this box we count the vertices of a triangle.", steps=["Put a finger on a corner.", "Count each corner once.", "Write 3."],
+        point="A vertex is a corner where 2 sides meet; a triangle has 3 sides, so 3 vertices.", ell="Frame: “A triangle has 3 vertices.”",
+        tier2="Give a paper triangle to touch.", watch="Counting a corner twice. Response: “Mark each corner as you count.”",
+        tools=[{"k": "shapes2d", "shape": "triangle", "show": ["vertices"]}],
+        support=S(["Make a triangle with 3 straws.", "Put a counter on each corner.", "Count the counters: 3."], ["Draw the triangle.", "Dot each corner and number it 1, 2, 3."],
+                  "“Each corner is a vertex. 1, 2, 3 vertices.”", [{"k": "shapes2d", "shape": "triangle", "show": ["vertices"]}])),
+    _gd(intro="In this box we find 4 equal parts.", steps=["Look at each shape.", "Are the parts the same size?", "Circle A."],
+        point="Equal parts are the same size; B has 3 parts and they are not equal, so A shows 4 equal parts.", ell="Frame: “A has 4 equal parts.”",
+        tier2="Fold a paper strip in half, then in half again.", watch="Circling B because it has lines. Response: “Count the parts. Are they the same size?”",
+        tools=[{"k": "fractionbar", "den": 4, "shaded": 0}],
+        support=S(["Fold a paper strip in half, then in half again.", "Open it: 4 parts.", "Lay the parts on top of each other: the same size."], ["Draw a long rectangle.", "Split it into 4 same-size parts."],
+                  "“4 parts, all the same size: 4 equal parts.”", [{"k": "fractionbar", "den": 4, "shaded": 0}])),
+]

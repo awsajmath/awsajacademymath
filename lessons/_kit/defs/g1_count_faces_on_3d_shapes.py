@@ -99,7 +99,7 @@ L = dict(
              work=frame(f'Dan can cover {BOX} cubes.'), a="3 cubes (6 + 6 + 6 = 18)"),
     ],
     exit=[
-        dict(wide=True, prompt="How many faces on each?", svg=solids(["cuboid", "cylinder"], 130, ["blue", "orange"], label_text=["cuboid", "cylinder"], gap=80),
+        dict(wide=True, prompt="How many faces on each?", svg=solids(["cuboid", "cylinder"], 190, ["blue", "orange"], label_text=["cuboid", "cylinder"], gap=90),
              work=frame(f'A {BOX} faces &nbsp; B {BOX} faces'), a="cuboid 6 faces · cylinder 2 faces (and 1 curved surface)"),
         dict(wide=True, prompt="True or false? A square-based pyramid has 4 faces.", svg=solid("pyramid", 140, "green"),
              work=choices(["True", "False"]), a="False. It has 5 faces: 1 square and 4 triangles."),
@@ -114,7 +114,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> a face is flat; count each one once (touch, mark or turn the solid). A curved surface is not a face. A picture hides the faces at the back.</div>
 <h4>Key model</h4><p>Hold the real solid; touch and count each face; a net shows all the faces flat.</p>
 <h4>Avoid</h4><p>Counting hidden faces from a picture with no solid or net to check. Edges and vertices of 3D shapes come in later steps.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Review only: add facts, 10 more, add in a story, compare numbers.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Review only: add facts, tens and ones, add in a story, compare numbers.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Name a 3D shape: cube.</li><li>Name a 2D shape: hexagon.</li><li>Count sides: a pentagon has 5.</li></ul>
 <div class="dnm"><b>Gate:</b> if naming 3D or 2D shapes is not secure, run the whole TA pre-teach first: “Hold up a cube. What 3D shape is this?” then name the 2D faces on each solid.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>face</b> = a flat surface on a 3D shape</li><li><b>flat</b> = not curved</li><li><b>curved surface</b> = a round surface, not a face</li></ul>
@@ -207,10 +207,103 @@ for p, g in zip(L["exit"], [
 # ---------- Spaced warm-up: 4 boxes, 1-2 easier, 3-4 harder (Tim, 24 Nov). Never today's skill.
 L["warm4"] = [
     dict(q='<p class="big">8 + 2 =</p>', a="10", slide="8 + 2 = ___", strand="Add", when="fluency", calc=True),
-    dict(q=f'Find 10 more.<div class="vis">{svg.base10(4, 6)}</div><p class="frame">10 more than 46 is {BOX}</p>', a="56",
-         slide="Find 10 more. 10 more than 46 is ___.", strand="Place value", when="last month", calc=False),
-    dict(q=f'Ali has 34 stickers. Ali gets 5 more. How many now?<p class="frame">{BOX} stickers</p>', a="39 stickers",
-         slide="Ali has 34 stickers. Ali gets 5 more. How many now?", strand="Add", when="last week", calc=False),
+    dict(q=f'Count the tens and ones.<div class="vis">{svg.base10(4, 6)}</div><p class="frame">The number is {BOX}</p>', a="46",
+         slide="Count the tens and ones. The number is ___.", strand="Place value", when="last month", calc=False),
+    dict(q=f'Ali has 14 stickers. Ali gets 5 more. How many now?<p class="frame">{BOX} stickers</p>', a="19 stickers",
+         slide="Ali has 14 stickers. Ali gets 5 more. How many now?", strand="Add", when="last week", calc=False),
     dict(q=f'Write &lt;, &gt; or =.<p class="big">67 {BOX} 76</p>', a="67 < 76", slide="Write <, > or =: 67 ___ 76", strand="Compare", when="last term", calc=False),
 ]
 L["student_intro"] = "In this lesson we will count the faces on 3D shapes."
+
+# ---- 26 Nov: visual / concrete support card on every problem, warm-up guides, tools pre-loaded (def-only) ----
+def S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def add_support(L, sups):
+    """the notes here are plain html strings: put the problem's tools on top and the support card at the end."""
+    for sec, lst in sups.items():
+        assert len(lst) == len(L[sec]), (sec, len(lst), len(L[sec]))
+        for p, s in zip(L[sec], lst):
+            p["guide"] = _gd(tools=s["tools"]) + p["guide"] + _gd(support=s)
+
+
+def S3(*names, show=("faces",)):
+    return {"k": "shapes3d", "shapes": list(names), "show": list(show)}
+
+
+DOT = ["Hold the real {0}.", "Put a sticky dot on each face.", "Turn it and keep going.", "Count the dots: {1}."]
+dots = lambda name, n: [x.format(name, n) for x in DOT]
+add_support(L, {
+    "prereq": [
+        S(["Hold a cube and a box.", "Put one face of each on paper and draw round it.", "Cube: every face is the same square."], ["Draw the faces of each shape.", "Circle the shape with all squares."],
+          "“All the faces of a cube are the same square.”", [S3("cube", "cuboid", show=("faces2d",))]),
+        S(["Make a triangle and a hexagon with straws.", "Count the straws: 3 and 6.", "6 sides is a hexagon."], ["Draw each shape.", "Number the sides."],
+          "“A hexagon has 6 sides.”", [{"k": "shapes2d", "shapes": ["triangle", "hexagon"], "show": ["sides"]}]),
+        S(["Make a pentagon with 5 straws.", "Put a counter on each straw.", "Count the counters: 5."], ["Draw the pentagon.", "Number the sides 1 to 5."],
+          "“1, 2, 3, 4, 5 sides. A pentagon has 5 sides.”", [{"k": "shapes2d", "shape": "pentagon", "show": ["sides"]}]),
+    ],
+    "ido": [
+        S(dots("box", 6), ["Open a box out flat.", "Number each face of the net 1 to 6."],
+          "“The net shows every face flat. 6 faces.”", [S3("cuboid", show=("faces", "net"))]),
+        S(["Hold a square-based pyramid.", "Stand it on a paper and draw round the base: a square.", "Draw round each side face: 4 triangles.", "Count: 1 + 4 = 5."], ["Draw the net: 1 square, 4 triangles.", "Number the faces 1 to 5."],
+          "“1 square at the bottom and 4 triangles: 5 faces.”", [S3("square pyramid", show=("faces", "net"))]),
+    ],
+    "wedo": [
+        S(dots("cube", 6), ["Draw the cube net (a cross of 6 squares).", "Color the 3 faces we can see.", "Count the faces we can not see: 3 more."],
+          "“The picture hides 3 faces. 3 + 3 = 6.”", [S3("cube", show=("faces", "net"))]),
+        S(["Press each face of a prism into play dough.", "Look at the prints: 2 triangles, 3 rectangles.", "Count all the prints: 5."], ["Draw the faces as 2D shapes.", "Tally the triangles and rectangles."],
+          "“The faces are 2 triangles and 3 rectangles.”", [S3("triangular prism", show=("faces", "faces2d"))]),
+        S(["Hold a tin.", "Put a flat hand on the top and bottom: flat.", "Roll the tin: the side is curved."], ["Draw 2 circles for the flat faces.", "Draw the side as a curved strip."],
+          "“2 flat faces. The side is curved, so it is not a face.”", [S3("cylinder", show=("faces", "faces2d"))]),
+        S(["Hold a ball, a cone and a tin.", "Stand each on paper and draw round the flat faces.", "Ball: 0. Cone: 1 circle. Tin: 2 circles."], ["Draw a table: shape and circle faces.", "Write 0, 1, 2."],
+          "“The cone has 1 circle face and 1 curved surface.”", [S3("sphere", "cone", "cylinder", show=("faces", "faces2d"))]),
+    ],
+    "youdo": [
+        S(dots("cube", 6), ["Draw the cube net.", "Number the 6 squares."], "“3 faces at the front, 3 at the back: 6.”", [S3("cube")]),
+        S(dots("tall box", 6), ["Draw the net of the tall box.", "Count the rectangles and squares: 6."], "“Standing up or lying down, a cuboid has 6 faces.”", [S3("cuboid")]),
+        S(dots("triangle-based pyramid", 4), ["Draw the net: 1 triangle in the middle, 3 around it.", "Number the faces 1 to 4."],
+          "“The base is a triangle too. 4 faces.”", [S3("triangular pyramid", show=("faces", "net"))]),
+        S(["Put a sticky dot on each face of a box.", "Count: 6.", "Put a cube next to it: 6 too."], ["Draw the box net and the cube net.", "Count the faces of each."],
+          "“A cuboid has 6 faces too. Tiny is wrong.”", [S3("cube", "cuboid")]),
+        S(["Put the 4 real solids in a row.", "Dot and count the faces of each.", "Write the number under each."], ["Draw a table: A, B, C, D.", "Write 6, 5, 6, 5."],
+          "“Count every face, also the hidden ones.”", [S3("cuboid", "square pyramid", "cube", "triangular prism")]),
+        S(["Hold a tin, a ball and a cone.", "Draw round each flat face on paper.", "Match each to its card."], ["Draw the circle faces of each shape.", "Write A, B or C next to each card."],
+          "“Tin: 2 circle faces. Cone: 1. Ball: none.”", [S3("cylinder", "sphere", "cone", show=("faces", "faces2d"))]),
+        S(["Get 5 tins.", "Put a counter on each circle face: 2 on each tin.", "Count the counters in 2s: 10."], ["Draw 5 tins.", "Draw 2 circles on each and count in 2s."],
+          "“Each tin has 2 circle faces. 5 twos make 10.”", [{"k": "equalgroups", "groups": 5, "each": 2, "total": 10, "item": "circle faces"}, S3("cylinder", "cone", "sphere")]),
+        S(["Count out 18 counters.", "Put 6 counters on each cube, 1 on each face.", "Count the cubes: 3."], ["Draw groups of 6 dots.", "Count on in 6s: 6, 12, 18."],
+          "“1 cube uses 6 stickers. 3 cubes use 18.”", [{"k": "equalgroups", "groups": 3, "each": 6, "total": 18, "item": "stickers"}, {"k": "counters", "n": 18, "rows": 6}]),
+    ],
+    "exit": [
+        S(["Hold a box and a tin.", "Dot each flat face.", "Box: 6. Tin: 2 (the side is curved)."], ["Draw the box net and the 2 tin circles."],
+          "“The curved side is not a face.”", [S3("cuboid", "cylinder")]),
+        S(dots("square-based pyramid", 5), ["Draw the net: 1 square and 4 triangles.", "Count: 5, not 4."],
+          "“Do not forget the square face on the bottom. False: it has 5.”", [S3("square pyramid", show=("faces", "net"))]),
+    ],
+})
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we add 8 and 2.", steps=["Show 8 in a ten frame.", "Add 2 more.", "The frame is full: 10."],
+        point="8 and 2 is a bond to 10: the 2 fill the 2 empty squares.", ell="Frame: “8 + 2 = 10.”", tier2="Give a ten frame and 10 counters.",
+        watch="Writing 9 (counting 8 again). Response: “Start at 8. Count on 2.”", tools=[{"k": "tenframe", "count": 8}],
+        support=S(["Put 8 counters in a ten frame.", "Add 2 counters.", "No empty squares: 10."], ["Draw a ten frame with 8 dots.", "Draw 2 more dots in the gaps."],
+                  "“8 and 2 make 10. The frame is full.”", [{"k": "tenframe", "count": 8}])),
+    _gd(intro="In this box we count tens and ones.", steps=["Count the rods in tens: 10, 20, 30, 40.", "Count on the cubes: 41 to 46.", "Write 46."],
+        point="Each rod is 10 ones bundled, so 4 rods are 40 and 6 cubes make 46.", ell="Frame: “4 tens and 6 ones is 46.”", tier2="Give real rods and cubes.",
+        watch="Writing 64. Response: “Tens digit first.”", tools=[{"k": "bundles", "tens": 4, "ones": 6}],
+        support=S(["Make 4 bundles of 10 straws and 6 single straws.", "Count the bundles in tens, then the ones."], ["Draw 4 long sticks and 6 dots.", "Write 46."],
+                  "“10, 20, 30, 40, 41, 42 ... 46.”", [{"k": "pvchart", "cols": ["T", "O"], "digits": 46}])),
+    _gd(intro="In this box we add 5 more stickers.", steps=["Start at 14.", "Count on 5: 15, 16, 17, 18, 19.", "Write 19."],
+        point="We count on from 14 because the 14 stickers are already there.", ell="Frame: “14 and 5 more is 19.”", tier2="Count on with a number track.",
+        watch="Counting all from 1. Response: “Start at 14.”", tools=[{"k": "numberline", "from": 10, "to": 20, "marks": [14], "jumps": [[14, 19, "+5"]]}],
+        support=S(["Show 14 with 1 ten frame full and 4 counters.", "Add 5 counters.", "Count: 10 and 9 is 19."], ["Draw a number line from 10 to 20.", "Jump 5 from 14."],
+                  "“14, then 15, 16, 17, 18, 19.”", [{"k": "tenframe", "count": 10, "count2": 4}])),
+    _gd(intro="In this box we compare 67 and 76.", steps=["Look at the tens first.", "67 has 6 tens. 76 has 7 tens.", "Write &lt;."],
+        point="The tens are worth more than the ones, so 6 tens is less than 7 tens: 67 &lt; 76.", ell="Frame: “67 is less than 76.”", tier2="Build both with rods and cubes.",
+        watch="Writing &gt; because 7 ones is more. Response: “Compare the tens first.”", tools=[{"k": "compare", "a": 67, "b": 76}],
+        support=S(["Build 67 and 76 with rods and cubes.", "Line up the rods.", "76 has 1 more rod."], ["Draw both as tens and ones.", "Circle the number with more tens."],
+                  "“7 tens is more than 6 tens. 67 &lt; 76.”", [{"k": "bundles", "tens": 6, "ones": 7}, {"k": "compare", "a": 67, "b": 76}])),
+]

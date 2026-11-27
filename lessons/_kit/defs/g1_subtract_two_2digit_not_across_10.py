@@ -61,7 +61,7 @@ L = dict(
     youdo=[
         dict(stars=1, prompt="Write the subtraction shown.", svg=to_chart([(3, 8)], cross=[(1, 5)], s=14, cs=22), work=eq("{B} − {B} = {B}"), a="38 − 15 = 23"),
         dict(stars=1, prompt="Here is 45. Cross out 4 ones. Then 3 tens.", svg=to_chart([(4, 5)], s=14, cs=22, write=True), work=eq("45 − {B} = {B}"), a="45 − 34 = 11"),
-        dict(stars=1, prompt="", work=calc("48 − 11"), calc=True, a="37"),
+        dict(stars=1, prompt="Subtract.", work=calc("48 − 11"), calc=True, a="37"),
         dict(stars=2, prompt="Find the whole.", svg=svg.part_whole(None, [43, 25], r=34, gap=36),
              work=eq("43 + 25 = {B}"), a="68"),
         dict(stars=2, prompt="Work out the missing part.", svg=bar(87, [53, None], [53, 34]), work=eq("87 − 53 = {B}"), a="87 − 53 = 34"),
@@ -269,3 +269,79 @@ upall(L, {
         dict(intro="In this problem we find a missing part and check.", steps=["54 − 24 = 30.", "Check: 24 + 30 = 54."]),
     ],
 })
+
+
+# ---------- 26 Nov additions (qw2 part05): support cards, warm4_guides, tools pre-loaded ----------
+from lessons import _gd as _gd26
+
+
+def _s(c, v, say, tools, ideas=None):
+    d = dict(concrete=c, visual=v, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _add(sec, sups):
+    assert len(sups) == len(L[sec]), (sec, len(sups), len(L[sec]))
+    for p, s in zip(L[sec], sups): p["guide"] = p.get("guide", "") + _gd26(support=s)
+
+
+def _sub(a, b, extra=None, say=None):
+    """support for a - b with no exchange: base 10 (build only a), then a tens-and-ones sketch."""
+    t, o, bt, bo = a // 10, a % 10, b // 10, b % 10
+    return _s([f"Build only {a}: {t} rods and {o} cubes.", f"Take away {bo} cubes: {o - bo} ones left.", f"Take away {bt} rods: {t - bt} tens left.", f"Read what is left: {a - b}."],
+              [f"Sketch {a}: {t} sticks and {o} dots.", f"Cross out {bo} dots, then {bt} sticks.", f"Count what is not crossed out: {a - b}."],
+              say or f"“{o} ones − {bo} ones = {o - bo} ones. {t} tens − {bt} tens = {t - bt} tens. We only take away from the whole.”",
+              [{"k": "bundles", "tens": t, "ones": o}, PV(a), {"k": "column", "op": "-", "a": a, "b": b}] + (extra or []), )
+
+
+_add("prereq", [
+    _s(["Put out 8 cubes.", "Take away 7.", "Count what is left: 1."], ["Draw 8 dots.", "Cross out 7.", "1 dot is left."], "“8 take away 7 is 1. Take away makes fewer.”", [{"k": "counters", "n": 8}, {"k": "numberline", "from": 0, "to": 10, "jumps": [[8, 1, "−7"]]}]),
+    _s(["Build 48: 4 rods, 8 cubes.", "Take away 7 cubes.", "4 rods and 1 cube: 41."], ["Sketch 4 sticks and 8 dots.", "Cross out 7 dots."], "“7 is ones, so only the ones change. The 4 tens stay.”", [{"k": "bundles", "tens": 4, "ones": 8}, PV(48)]),
+    _s(["Build 58: 5 rods, 8 cubes.", "Take away 2 rods.", "3 rods and 8 cubes: 38."], ["Draw a number line 30 to 60.", "Jump back 10, then 10 again."], "“20 is 2 tens, so only the tens change.”", [{"k": "bundles", "tens": 5, "ones": 8}, {"k": "numberline", "from": 30, "to": 60, "step": 10, "jumps": [[58, 48, "−10"], [48, 38, "−10"]]}]),
+])
+_add("ido", [_sub(57, 25), _sub(45, 13, say="“Build only 45, the whole. 13 is the part we take away from it, so we do not build it.”")])
+_add("wedo", [_sub(76, 43), _sub(68, 47, [{"k": "partwhole", "whole": 68, "parts": [47, "?"]}], "“The whole is 68. Take away the part 47. What is left is the other part.”"),
+              _sub(97, 62, [BAR(97, 62)], "“97 is the whole bar. Take 62 away: the rest of the bar is the missing part.”"),
+              _sub(47, 16, None, "“Tommy gives 16 away, so Tommy has fewer. Take 16 from 47.”")])
+_add("youdo", [
+    _sub(38, 15, None, "“All the base 10 is the whole: 38. The crossed out part is 15. What is left is 23.”"),
+    _sub(45, 34, None, "“We took away 3 tens and 4 ones: that is 34. 11 is left.”"),
+    _sub(48, 11),
+    _s(["Build 43: 4 rods, 3 cubes.", "Build 25: 2 rods, 5 cubes.", "Push them together: 6 rods, 8 cubes.", "Read the whole: 68."], ["Draw a part-whole model.", "Sketch 43 and 25 as sticks and dots.", "Count the sticks, then the dots: 68."],
+       "“The whole is missing, so we put the parts together.”", [{"k": "partwhole", "whole": "?", "parts": [43, 25]}, {"k": "bundles", "tens": 6, "ones": 8}, {"k": "column", "op": "+", "a": 43, "b": 25}]),
+    _sub(87, 53, [BAR(87, 53)], "“87 is the whole. 53 is a part. Take 53 away to find the other part.”"),
+    _s(["Build Jo's 25 with base 10.", "Take away 11: Tom has 14.", "Build Tom's 14 next to Jo's 25.", "Push them together: 39."], ["Draw 2 bars: Jo 25, Tom shorter by 11.", "Write 14 on Tom's bar.", "Add the 2 bars: 25 + 14 = 39."],
+       "“Fewer than: Tom's bar is shorter. Altogether: we put both bars together.”", [{"k": "barmodel", "mode": "compare", "bars": [{"label": "Jo", "value": 25}, {"label": "Tom", "value": 14}], "diff": 11}, {"k": "bundles", "tens": 2, "ones": 5}]),
+    _s(["Build 4 tens and some cubes, for example 45.", "Take away 2 tens and 2 cubes: 23 is left.", "Try other ones: 46 − 23 = 23."], ["Draw the ones as dots: top ones and bottom ones.", "The top ones are always 3 more."],
+       "“The tens are done: 4 − 2 = 2. The ones must leave 3.”", [PV(45), {"k": "bundles", "tens": 4, "ones": 5}, {"k": "column", "op": "-", "a": 45, "b": 22}]),
+    _sub(59, 33, [{"k": "barmodel", "mode": "compare", "bars": [{"label": "59", "value": 59}, {"label": "33", "value": 33}], "diff": "?"}], "“The difference is how far apart. Take 33 from 59: 26 is the gap.”"),
+])
+_add("exit", [_sub(47, 12), _sub(54, 24, [{"k": "partwhole", "whole": 54, "parts": [24, "?"]}], "“4 ones − 4 ones = 0 ones. 5 tens − 2 tens = 3 tens. 30. Then 24 + 30 = 54 checks it.”")])
+
+# exits had no tools
+for p, t in zip(L["exit"], [[PV(47), {"k": "bundles", "tens": 4, "ones": 7}], [{"k": "partwhole", "whole": 54, "parts": [24, "?"]}, PV(54)]]):
+    p["guide"] = _gd26(tools=t) + p["guide"]
+
+L["warm4_guides"] = [
+    _gd26(intro="In this box we add 9 and 6.", steps=["9 needs 1 to make 10.", "6 is 1 and 5.", "10 + 5 = 15."], point="Make 10 first: 9 + 1 = 10, then 5 more is 15.",
+          ell="Frame: “9 and 6 make ___.”", tier2="2 ten frames with counters.", watch="Writing 14. Response: “Fill the ten first. How many are left?”",
+          tools=[{"k": "tenframe", "count": 10, "frames": 2, "count2": 5}],
+          support=_s(["Put 9 counters on a ten frame.", "Add 6: 1 fills the frame, 5 go on the next.", "10 and 5: 15."], ["Draw a number line 8 to 16.", "Jump +1 to 10, then +5."], "“9 and 1 make 10. 10 and 5 make 15.”",
+                     [{"k": "tenframe", "count": 9}, {"k": "numberline", "from": 8, "to": 16, "jumps": [[9, 10, "+1"], [10, 15, "+5"]]}])),
+    _gd26(intro="In this box we find the number after 69.", steps=["Find 69 on the 100 square.", "Move 1 on.", "Circle 70."], point="1 more than 69: 9 ones and 1 more make a new ten, so 70.",
+          ell="Frame: “After 69 comes ___.”", tier2="Count aloud from 66.", watch="Circling 68 (before). Response: “After means 1 more.”",
+          tools=[{"k": "hundred", "shade": [69], "window": [61, 80]}],
+          support=_s(["Build 69: 6 rods, 9 cubes.", "Add 1 cube: 10 cubes.", "Swap the 10 cubes for a rod: 7 rods, 70."], ["Draw a number track 67 to 71.", "Point to 69, step 1 on."], "“9 ones and 1 more make a ten. So after 69 is 70.”",
+                     [{"k": "bundles", "tens": 6, "ones": 9}, {"k": "numbertrack", "from": 66, "to": 72, "marker": 69}])),
+    _gd26(intro="In this box we count money.", steps=["Count the 10 dh coins: 10, 20.", "Add the 5 dh coin: 25.", "Write 25."], point="Count the biggest coins first, then count on.",
+          ell="Frame: “There are ___ dirhams.”", tier2="Real or play coins to touch.", watch="Writing 3 (counted coins). Response: “Count the value on each coin.”",
+          tools=[{"k": "coins", "coins": [10, 10, 5], "price": "25 dh"}],
+          support=_s(["Put out 10 dh, 10 dh and 5 dh coins.", "Touch each coin and count on: 10, 20, 25."], ["Draw a number line 0 to 25.", "Jump 10, 10, then 5."], "“We count what each coin is worth, not how many coins.”",
+                     [{"k": "coins", "coins": [10, 10, 5]}, {"k": "numberline", "from": 0, "to": 30, "step": 5, "jumps": [[0, 10, "+10"], [10, 20, "+10"], [20, 25, "+5"]]}])),
+    _gd26(intro="In this box we take 20 from 68.", steps=["20 is 2 tens.", "6 tens − 2 tens = 4 tens.", "The ones stay: 48."], point="Only the tens change when we take away tens.",
+          ell="Frame: “6 tens − 2 tens = ___ tens.”", tier2="Base 10: take 2 rods.", watch="Writing 66. Response: “20 is 2 tens. Take rods.”",
+          tools=[PV(68), {"k": "bundles", "tens": 6, "ones": 8}],
+          support=_s(["Build 68: 6 rods, 8 cubes.", "Take away 2 rods.", "4 rods and 8 cubes: 48."], ["Find 68 on a 100 square.", "Move up 2 rows: 58, 48."], "“20 is 2 tens. The 8 ones do not change.”",
+                     [{"k": "bundles", "tens": 6, "ones": 8}, {"k": "hundred", "shade": [68, 58, 48]}])),
+]

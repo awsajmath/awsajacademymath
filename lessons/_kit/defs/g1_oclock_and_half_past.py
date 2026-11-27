@@ -22,7 +22,7 @@ WARM4 = [
     Wm(wq(f"Is {Q} shaded? Circle.", pie(4, 1, r=52)) + yes_no(), "yes", "Is 1 quarter shaded?", "Fractions", "last month"),
     Wm(wq("Circle the turn.", turn("up", 0.25, cw=False, s=140)) + f'<p class="frame">{pick("clockwise", "counterclockwise")}</p>',
        "counterclockwise", "Is it a turn clockwise or counterclockwise?", "Position", "last week"),
-    calc("45 + 20 =", "65", "Addition", "last term"),
+    calc("50 + 30 =", "80", "Adding tens", "last term"),
 ]
 
 L = dict(
@@ -35,7 +35,7 @@ L = dict(
     wrm="WRM Year 2 · Summer Block 2 · Step 1",
     prereq=[
         dict(q=wq("Write the hour.", clk(8, 0, r=50), "{B}"), a="8 (8 o’clock)", slide="What time is it? ___ o’clock"),
-        dict(q='The hour hand is long or short? Circle.' + f'<p class="frame">{pick("long", "short")}</p>', a="short",
+        dict(q='Circle the word. The hour hand is' + f'<p class="frame">{pick("long", "short")}</p>', a="short",
              slide="Is the hour hand long or short?"),
         dict(q=wq("Write the number at the bottom.", clk(None, hands=False, r=50), "{B}"), a="6", slide="Which number is at the bottom of the clock?"),
     ],
@@ -58,29 +58,29 @@ L = dict(
              notes="This is a test question. Half past 10 is 10:30: 10 hours and 30 minutes."),
         dict(prompt="Draw the hands. Show 11 o’clock.", svg=blank(), a="minute hand to 12; hour hand to 11",
              notes="Long hand to 12. Short hand to 11."),
-        dict(prompt="Tiny draws half past 4. Circle True or False.", svg=clk(4, 30, hdeg=120), work=TF, a="False. The hour hand must be halfway between 4 and 5.",
-             notes="The long hand is right. The short hand is ON 4. At half past it moves halfway to 5."),
+        dict(prompt="Tiny draws half past 11. Circle True or False.", svg=clk(11, 30, hdeg=330), work=TF, a="False. The hour hand must be halfway between 11 and 12.",
+             notes="The long hand is right. The short hand is ON 11. At half past it moves halfway to 12."),
     ],
     youdo=[
-        dict(stars=1, prompt="What time is it?", svg=clk(7, 30), work=HP, a="7"),
+        dict(stars=1, prompt="What time is it?", svg=clk(1, 30), work=HP, a="1"),
         dict(stars=1, prompt="What time is it?", svg=clk(4, 0), work=OC, a="4"),
         dict(stars=1, prompt="Write the time.", svg=clk(2, 0), work=DIG, a="2:00"),
         dict(stars=2, prompt="Draw the hands. Show 9:30.", svg=clock_digi(9, 30), a="minute hand to 6; hour hand halfway between 9 and 10"),
-        dict(stars=2, wide=True, prompt="Circle all the clocks that show half past.", svg=clocks([(3, 30), (6, 0), (9, 30), (12, 0)], r=60),
+        dict(stars=2, wide=True, prompt="Circle all the clocks that show half past.", svg=clocks([(3, 30), (6, 0), (10, 30), (12, 0)], r=60),
              work=choices(["A", "B", "C", "D"]), a="A and C"),
         dict(stars=2, prompt="Circle the time.", svg=clk(5, 30), work=mc(["5 o’clock", "half past 5", "half past 6"]), a="b) half past 5"),
         dict(stars=3, wide=True, prompt="Order the times. Start with the earliest.", work=f'<p class="frame">{pick("half past 3", "2 o’clock", "3 o’clock")}</p>'
              + fr("{B} , {B} , {B}"), a="2 o’clock, 3 o’clock, half past 3"),
-        dict(stars=3, wide=True, prompt="Mo says: “It is half past 5.” Mo is wrong. Explain why.", svg=clk(4, 30),
-             work=fr("It is half past {B} because the hour hand has passed {B}."), a="half past 4; it has passed 4 (it is between 4 and 5)"),
+        dict(stars=3, wide=True, prompt="Mo says: “It is half past 1.” Mo is wrong. Explain why.", svg=clk(12, 30),
+             work=fr("It is half past {B} because the hour hand has passed {B}."), a="half past 12; it has passed 12 (it is between 12 and 1)"),
     ],
     exit=[
         dict(wide=True, prompt="Write the time.", svg=clk(8, 30), work=HP + DIG, a="half past 8; 8:30"),
-        dict(wide=True, prompt="It is half past 11. Where is the hour hand? Circle.", work=mc(["on 11", "between 11 and 12", "on 12"]), a="b) between 11 and 12"),
+        dict(wide=True, prompt="Draw the hands. Show 6:30.", svg=clock_digi(6, 30), a="minute hand to 6; hour hand halfway between 6 and 7"),
     ],
 )
 L["student_intro"] = "In this lesson we will read and draw o’clock and half past. We look at the minute hand first."
-finish_warm(L, WARM4, "Make 10 first with cubes; fold a paper circle into 4; turn your arm the other way; add 2 tens on a hundred square.")
+finish_warm(L, WARM4, "Make 10 first with cubes; fold a paper circle into 4; turn your arm the other way; count on 3 tens on a hundred square.")
 
 L["guide_src"] = "Guide D · WRM Y2 · Summer · Block 2 · Step 1 · O'clock and half past"
 L["guide_url"] = "https://drive.google.com/file/d/1HwOXyEQR7WSLAlHkyH5j3cCwRt1KS5Y0/view"
@@ -89,7 +89,7 @@ L["guide"] = guide(
     dnm="at half past the hour hand is HALFWAY between two numbers: say the number it has passed. Look at the minute hand first.",
     model="A geared clock (turn the hands together); pupil clocks; a digital card next to the clock for the test format (2:30).",
     avoid="Quarter past and to, 5-minute times (later steps).",
-    strands=["addition (fluency)", "fractions (last month)", "position (last week)", "addition (last term)"],
+    strands=["addition (fluency)", "fractions (last month)", "position (last week)", "adding tens (last term)"],
     checks=["8 o’clock.", "The hour hand is the short hand.", "6 is at the bottom of the clock."],
     gate="if reading o’clock is not secure, stay here. Run the TA pre-teach: the minute hand always on 12, the hour hand names the hour.",
     vocab=[("o’clock", "the minute hand points to 12"), ("half past", "the minute hand points to 6"), ("hour hand", "the short hand: it tells the hour")],
@@ -107,8 +107,8 @@ L["guide"] = guide(
     stuck="Use a geared clock. Start at 4 o’clock and turn the long hand to 6 slowly. Watch the short hand.",
     indep="Check every student's first ★ problem within 2 minutes. Pupil clocks on the tables. Read each question aloud.",
     skip="Protect: read and draw o’clock and half past, write 2:30. Leave ordering and Mo (★★★) until reading is secure.",
-    exits=["8:30: reads half past and writes it digitally.", "Between 11 and 12: places the hour hand halfway for half past."],
-    show="Show half past 4 drawn with the hour hand on 4 (Tiny). “Who agrees? How do you know?” (The hour hand must be halfway.)",
+    exits=["8:30: reads half past and writes it digitally.", "6:30: draws the long hand to 6 and the short hand between 6 and 7."],
+    show="Show half past 11 drawn with the hour hand on 11 (Tiny). “Who agrees? How do you know?” (The hour hand must be halfway.)",
     stems="“When the minute hand points at 12, the time is ___ o’clock.” “When the minute hand points at 6, the time is half past ___.”",
     support="A geared demo clock, pupil clocks, digital time cards.",
 )
@@ -149,14 +149,14 @@ attach(L, {
         N("In this problem we draw 11 o’clock.", "O’clock: minute hand to 12; hour hand to 11.", ["Long hand to 12.", "Short hand to 11."],
           "Frame: “Long hand to 12. Short hand to 11.”", "Set a pupil clock, then draw.", "Long hand to 11. Response: “The long hand goes to 12 for o’clock.”",
           tools=[CLK(11)]),
-        N("In this problem Tiny draws half past 4.", "At half past the hour hand moves halfway to the next number. Tiny left it on 4, so it is false.",
-          ["Minute hand: 6. Right.", "Hour hand: on 4. Wrong.", "Circle False."], "Frame: “It is false. The hour hand must be between 4 and 5.”",
-          "Turn a geared clock to half past 4 and compare.", "Circling True. Response: “At half past, is the short hand on a number?”", tools=[CLK(4, 30)]),
+        N("In this problem Tiny draws half past 11.", "At half past the hour hand moves halfway to the next number. Tiny left it on 11, so it is false.",
+          ["Minute hand: 6. Right.", "Hour hand: on 11. Wrong.", "Circle False."], "Frame: “It is false. The hour hand must be between 11 and 12.”",
+          "Turn a geared clock to half past 11 and compare.", "Circling True. Response: “At half past, is the short hand on a number?”", tools=[CLK(11, 30)]),
     ],
     "youdo": [
-        N("In this problem we read half past 7.", "Minute hand on 6; hour hand passed 7.", ["Minute hand: 6.", "Hour hand: passed 7.", "Write 7."],
-          "Frame: “It is half past 7.”", "A pupil clock beside the sheet.", "Writing 8. Response: “Has it reached 8?”",
-          tell="“Look at the minute hand first.”", tools=[CLK(7, 30)]),
+        N("In this problem we read half past 1.", "Minute hand on 6; hour hand passed 1.", ["Minute hand: 6.", "Hour hand: passed 1.", "Write 1."],
+          "Frame: “It is half past 1.”", "A pupil clock beside the sheet.", "Writing 2. Response: “Has it reached 2?”",
+          tell="“Look at the minute hand first.”", tools=[CLK(1, 30)]),
         N("In this problem we read 4 o’clock.", "Minute hand on 12; hour hand on 4.", ["Minute hand: 12.", "Hour hand: 4.", "Write 4."],
           "Frame: “It is 4 o’clock.”", "A pupil clock beside the sheet.", "Writing 12. Response: “Read the short hand.”",
           tell="“12 means o’clock.”", tools=[CLK(4)]),
@@ -168,7 +168,7 @@ attach(L, {
           "Set a pupil clock first.", "Short hand on 9. Response: “Halfway between 9 and 10.”", tell="“30 minutes means the long hand points to 6.”", tools=[CLD(9, 30)]),
         N("In this problem we circle all the half past clocks.", "★★ Half past has the minute hand on 6: A and C.", ["Look at each minute hand.", "On 6: A and C.", "Circle A and C."],
           "Read the question: “all” means more than one.", "Point to each long hand in turn.", "Circling only one. Response: “Check every clock.”",
-          tell="“There can be more than one answer.”", tools=[CLK(3, 30), CLK(9, 30)]),
+          tell="“There can be more than one answer.”", tools=[CLK(3, 30), CLK(10, 30)]),
         N("In this problem we choose the right time.", "★★ Minute hand on 6, hour hand passed 5: half past 5.", ["Minute hand: 6, half past.", "Hour hand: passed 5.", "Circle b."],
           "Read the 3 choices aloud.", "A pupil clock set to half past 5.", "Circling c. Response: “Has it reached 6?”",
           tell="“Check both hands.”", tools=[CLK(5, 30)]),
@@ -176,16 +176,102 @@ attach(L, {
           ["Find the earliest hour: 2.", "Then 3 o’clock.", "Half past 3 is after 3 o’clock.", "Write them in order."],
           "Frame: “___ is earlier than ___.”", "Set each time on a geared clock in turn.", "Putting half past 3 before 3 o’clock. Response: “Half past comes after o’clock.”",
           tell="“Half past 3 is after 3 o’clock.”", reveals="Orders o’clock and half past. Skip if overloaded.", tools=[CLK(2), CLK(3, 30)]),
-        N("In this problem Mo says half past 5. We explain why Mo is wrong.", "★★★ The hour hand is between 4 and 5 and has passed 4, so it is half past 4.",
-          ["Minute hand: 6.", "Hour hand: between 4 and 5.", "It has passed 4.", "Write 4 and 4."], "Frame: “It is half past 4 because the hour hand has passed 4.”",
-          "Turn a geared clock from 4 o’clock.", "Writing 5. Response: “Has the hour hand reached 5?”", tell="“Use because in your answer.”",
-          reveals="Explains with the hour hand. Skip if overloaded.", tools=[CLK(4, 30)]),
+        N("In this problem Mo says half past 1. We explain why Mo is wrong.", "★★★ The hour hand is between 12 and 1 and has passed 12, so it is half past 12.",
+          ["Minute hand: 6.", "Hour hand: between 12 and 1.", "It has passed 12.", "Write 12 and 12."], "Frame: “It is half past 12 because the hour hand has passed 12.”",
+          "Turn a geared clock from 12 o’clock.", "Writing 1. Response: “Has the hour hand reached 1?”", tell="“Use because in your answer.”",
+          reveals="Explains with the hour hand. Skip if overloaded.", tools=[CLK(12, 30)]),
     ],
     "exit": [
         N("In this problem we write half past 8 and 8:30.", "Minute hand on 6; hour hand passed 8: half past 8, 8:30.", ["Read both hands.", "Write half past 8.", "Write 8 : 30."],
           "Read the question aloud.", "Read aloud; no prompting.", "Writing 9 or 30:8. Note it.", reveals="Reads half past and writes it digitally."),
-        N("In this problem we place the hour hand for half past 11.", "At half past the hour hand is halfway: between 11 and 12.", ["Think: half past.", "Circle b."],
-          "Read the choices aloud.", "Read aloud.", "Circling on 11. Note it.", reveals="Places the hour hand halfway for half past."),
+        N("In this problem we draw 6:30. This is a test question.", "6:30 is half past 6: minute hand to 6, hour hand halfway between 6 and 7.", ["Read 6:30: half past 6.", "Long hand to 6.", "Short hand between 6 and 7."],
+          "Read the question aloud.", "Read aloud.", "Short hand on 6. Note it.", reveals="Draws half past with the hour hand halfway.", tools=[CLD(6, 30)]),
     ],
 })
 finish36(L)
+
+# ---------------------------------------------------------------- 26 Nov: support cards, warm-up guides
+from lessons import _gd as _gd_s
+
+
+def S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def S_half(h, write=False):
+    """support card for reading or drawing half past h."""
+    n = h % 12 + 1
+    return S([f"Set a geared clock to {h} o’clock.", "Turn the long hand slowly to 6.", f"Watch the short hand move halfway to {n}.",
+              f"Say “half past {h}”" + (f", then write {h}:30." if write else ".")],
+             ["Draw a circle. Draw a line from 12 down to 6: 2 halves.", f"Shade the half from 12 to 6.",
+              f"Draw the short hand between {h} and {n}."],
+             f"“The long hand has gone half way round. The short hand has gone half way from {h} to {n}.”",
+             [CLK(h, 30), CLD(h, 30)] if write else [CLK(h, 30), {"k": "fractioncircles"}])
+
+
+def S_oclock(h, write=False):
+    return S([f"Set a pupil clock: long hand on 12.", f"Turn the short hand to {h}.", f"Say “{h} o’clock”" + (f", then write {h}:00." if write else ".")],
+             ["Draw a clock face.", "Draw a long arrow up to 12.", f"Draw a short arrow to {h}."],
+             f"“Long hand on 12 means exactly the hour. The short hand says {h}.”", [CLK(h), CLD(h, 0)] if write else [CLK(h)])
+
+
+SUPPORT = {
+    "prereq": [
+        S_oclock(8),
+        S(["Lay a short pencil and a long pencil on a paper clock.", "Hold up the short one: “hour hand”.", "Hold up the long one: “minute hand”."],
+          ["Draw a clock with a short thick hand and a long thin hand.", "Write H by the short hand."], "“The short hand tells the hour.”", [CLK(3)]),
+        S(["Hold a paper plate clock.", "Put a finger on 12 at the top.", "Count round to the bottom: 6."], ["Draw a clock face.", "Draw a line from 12 straight down.", "Circle the number at the end: 6."],
+          "“6 is half way round from 12.”", [CLK(12, 30)]),
+    ],
+    "ido": [S_half(2, True), S_half(4, True)],
+    "wedo": [S_half(7), S_half(10, True), S_oclock(11), S_half(11)],
+    "youdo": [S_half(1), S_oclock(4), S_oclock(2, True), S_half(9, True),
+              S(["Set 2 pupil clocks: 3:30 and 6 o’clock.", "Point to each long hand.", "Long hand on 6: half past. Keep that clock."],
+                ["Draw a dot on the 6 of each clock picture.", "Tick the clocks whose long hand touches the dot."], "“Half past always has the long hand on 6.”",
+                [CLK(3, 30), CLK(10, 30), CLK(6)]),
+              S_half(5),
+              S(["Set a geared clock to 2 o’clock.", "Turn on to 3 o’clock.", "Turn on to half past 3.", "Say the times in that order."],
+                ["Draw a time line: 2, 3, 4.", "Mark 2 o’clock, 3 o’clock and half past 3 (halfway from 3 to 4).", "Read them left to right."],
+                "“Time goes on: 2 o’clock, then 3 o’clock, then half past 3.”", [CLK(2), CLK(3), CLK(3, 30)]),
+              S_half(12)],
+    "exit": [S_half(8, True), S_half(6, True)],
+}
+for _sec, _lst in SUPPORT.items():
+    assert len(_lst) == len(L[_sec]), (_sec, len(_lst), len(L[_sec]))
+    for _p, _s in zip(L[_sec], _lst):
+        _p["guide"] = _p["guide"] + _gd_s(support=_s)
+
+L["warm4_guides"] = [
+    _gd_s(intro="In this box we add 8 and 5.", steps=["Start at 8.", "Make 10: 8 and 2.", "3 more: 13.", "Write 13."],
+          point="8 needs 2 to make 10. 5 is 2 and 3, so 8 + 5 is 10 and 3: 13.", ell="Frame: “8 and 5 is ___.”",
+          tier2="Fill a ten frame with 8, add 5 counters, and fill the frame first.", watch="Writing 12. Response: “Count the counters on the second frame.”",
+          tools=[{"k": "tenframe", "count": 10, "frames": 2, "count2": 3}, {"k": "numberline", "from": 0, "to": 20, "jumps": [[8, 10, "+2"], [10, 13, "+3"]]}],
+          support=S(["Put 8 red counters on a ten frame.", "Add 5 yellow counters: fill the frame first.", "1 full ten and 3 more: 13."],
+                    ["Draw a number line 5 to 15.", "Jump 2 from 8 to 10.", "Jump 3 from 10 to 13."], "“Make 10 first. 10 and 3 is 13.”",
+                    [{"k": "tenframe", "count": 10, "frames": 2, "count2": 3}, {"k": "partwhole", "whole": 5, "parts": [2, 3]}])),
+    _gd_s(intro="In this box we check if 1 quarter is shaded.", steps=["Count the equal parts: 4.", "Count the shaded parts: 1.", "Circle yes."],
+          point="A quarter is 1 of 4 equal parts. 1 part of 4 is shaded, so 1 quarter is shaded.", ell="Frame: “1 of 4 equal parts is 1 quarter.”",
+          tier2="Fold a paper circle into 4 and shade 1 part.", watch="Circling no. Response: “How many equal parts? How many shaded?”",
+          tools=[{"k": "fractionbar", "den": 4, "shaded": 1}],
+          support=S(["Fold a paper circle in half, then in half again.", "Open it: 4 equal parts.", "Color 1 part: 1 quarter."],
+                    ["Draw a circle with 4 equal parts.", "Shade 1 part.", "Write: 1 of 4."], "“4 equal parts. 1 is shaded: 1 quarter.”",
+                    [{"k": "fractionbar", "den": 4, "shaded": 1}])),
+    _gd_s(intro="In this box we name the way of a turn.", steps=["Find the start arrow.", "Follow the turn arrow.", "Is it the way clock hands go?", "Circle counterclockwise."],
+          point="Clockwise is the way clock hands move. This turn goes the other way, so it is counterclockwise.", ell="Frame: “It turns counterclockwise.”",
+          tier2="Stand up and turn the same way as the arrow.", watch="Circling clockwise. Response: “Which way do the clock hands go?”",
+          tools=[{"k": "turns", "start": "up", "turn": "quarter", "dir": "counterclockwise", "end": True}],
+          support=S(["Hold a pencil pointing up.", "Turn it a quarter turn to the left.", "Check with a clock: the hands go the other way."],
+                    ["Draw a clock face.", "Draw the clockwise arrow round the top.", "Compare it with the turn in the box."], "“Clock hands go clockwise. This turn goes the other way.”",
+                    [{"k": "turns", "start": "up", "turn": "quarter", "dir": "counterclockwise", "end": True}, {"k": "clock", "time": "12:15"}])),
+    _gd_s(intro="In this box we add 50 and 30.", steps=["50 is 5 tens.", "30 is 3 tens.", "5 tens and 3 tens is 8 tens.", "Write 80."],
+          point="We add tens like ones: 5 + 3 = 8, so 5 tens + 3 tens = 8 tens, 80.", ell="Frame: “5 tens and 3 tens is ___ tens.”",
+          tier2="Count on in tens on a hundred square from 50: 60, 70, 80.", watch="Writing 8. Response: “8 what? 8 tens is 80.”",
+          tools=[{"k": "bundles", "tens": 8, "ones": 0}, {"k": "hundred", "shade": [50, 60, 70, 80]}],
+          support=S(["Take 5 bundles of 10 straws.", "Add 3 more bundles.", "Count in tens: 10, 20 ... 80."],
+                    ["Draw 5 sticks and 3 sticks.", "Count all the sticks in tens.", "Write 80."], "“5 + 3 = 8, so 5 tens + 3 tens = 8 tens.”",
+                    [{"k": "bundles", "tens": 8, "ones": 0}, {"k": "numberline", "from": 0, "to": 100, "step": 10, "jumps": [[50, 60, ""], [60, 70, ""], [70, 80, ""]]}])),
+]
+# the exit keeps one problem on the page: keep the test format "draw the hands for 6:30" there (8:30 goes to Extra Practice)
+L["exit"] = L["exit"][::-1]
