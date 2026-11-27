@@ -253,7 +253,7 @@ for p, g in zip(L["exit"], [
 from defs._yb18 import upgrade as _up, calc as _calc, Wm as _Wm, wq as _wq, big as _big, rect_parts as _rp
 WARM4 = [
     _calc("9 + 6 =", "15", "Addition", "fluency"),
-    _Wm(_wq("What fraction is shaded?", _rp([1, 1, 1, 1], shaded=(0, 1, 2), w=220, h=80), "{B}"), "3/4", "What fraction is shaded?", "Fractions", "last term"),
+    _Wm(_wq("What fraction is shaded?", _rp([1, 1, 1, 1], shaded=(0, 1, 2), w=220, h=80), "{B}"), "3 quarters", "What fraction is shaded?", "Fractions", "last term"),
     _Wm(_big("3 hundreds, 4 tens and 2 ones = {B}"), "342", "3 hundreds, 4 tens and 2 ones = ___", "Place value", "last month"),
     _calc("63 − 27 =", "36", "Subtraction", "last week"),
 ]
@@ -287,3 +287,68 @@ _up(L, {
    "Count on from 9 with fingers; use rods and cubes to take away 27; build 342 with base 10; fold a strip into 4.",
    learn=dict(intro="In this part we learn 3 words: complement, next ten, count on.",
               point="Two numbers are complements to 100 when they make 100 together. The ones make 10, a new ten, so the tens make 9."))
+
+
+# ---- 27 Nov (player QA gaps): Visual / concrete support card on every problem; wording and tools for each warm-up box
+from defs._g2gap import S, close_gaps, PV, BUN, NLJ, TF, PWT, FBAR, COL, HUND  # noqa: E402
+
+
+def _c(a):
+    """open number line from a to 100: to the next ten, then to 100."""
+    t = (a // 10 + 1) * 10
+    return NLJ(a, 100, 10, [[a, t, f"+{t - a}"], [t, 100, f"+{100 - t}"]], labels=[a, t, 100], open_=True)
+
+
+def _cs(a, b):
+    """support card: complement of a is b."""
+    t = (a // 10 + 1) * 10
+    return S([f"Shade {a} squares on a hundred square (or build {a} with base 10).", f"Count on to the next ten: {t - a}. Then the tens to 100: {100 - t}.", f"{t - a} + {100 - t} = {b}."],
+             [f"Draw an open line: {a}, {t}, 100.", f"Jump +{t - a}, then +{100 - t}. Add the jumps."],
+             "“The ones make 10. The tens make 9.”", [HUND(list(range(1, a + 1))), _c(a)])
+
+
+close_gaps(L, {
+    "prereq": [
+        S(["Put 4 counters in a ten frame.", "Fill the empty squares: 6."], ["Draw a ten frame with 4 dots. Count the empty boxes."], "“4 and 6 make 10.”", [TF(4)]),
+        S(["Put out 4 rods. Add rods until there are 10 rods.", "Count what you added: 6 rods, 60."], ["Shade 4 rows of a hundred square. Count the rows left."], "“4 and 6 make 10, so 40 and 60 make 100.”", [HUND(list(range(1, 41))), BUN(40)]),
+        S(["Put out 7 rods and 2 rods. Count in 10s: 90."], ["Draw a line in 10s. Jump 2 tens from 70."], "“7 tens and 2 tens is 9 tens.”", [NLJ(0, 100, 10, [[70, 90, "+20"]])]),
+    ],
+    "ido": [
+        _cs(23, 77), _cs(52, 48),
+        S(["Build 33 and 77 with base 10.", "10 cubes make a rod: 11 rods, 110. Too many."], ["Draw the part-whole: 33 and ? make 100.", "Jump +7 to 40, +60 to 100: 67."],
+          "“The ones make 10, so the tens make 9, not 10.”", [_c(33), PV(110)]),
+    ],
+    "wedo": [
+        _cs(34, 66),
+        S(["Build each pair with base 10.", "Count the rods after swapping 10 cubes: 10 rods is 100."], ["Add the ones first: 10? Then the tens must make 9."], "“Ones make 10, tens make 9.”", [HUND(list(range(1, 46))), PV(110)]),
+        _cs(19, 81),
+        S(["Count Noor's play coins: 25, 50, 60, 61, 62.", "Add coins to make 100: 8 dh and 30 dh."], ["Draw an open line: 62, 70, 100.", "Jump +8, then +30."], "“Count on to 100.”",
+          [{"k": "coins", "coins": [25, 25, 10, 1, 1]}, _c(62)]),
+    ],
+    "youdo": [
+        _cs(41, 59), _cs(28, 72),
+        S(["Shade 65 on a hundred square. Count on: 5, then 30: 35.", "Shade 17. Count on: 3, then 80: 83."], ["Draw 2 open lines to 100."], "“To the next ten, then to 100.”", [_c(65), _c(17)]),
+        _cs(58, 42),
+        S(["Shade 73 squares on a hundred square: the seats taken.", "Count the empty squares: 27."], ["Draw an open line: 73, 80, 100."], "“Taken and empty make 100.”", [HUND(list(range(1, 74))), _c(73)]),
+        S(["Build 42 and 68: 11 rods. Too many.", "Count on from 42 to 100: 58."], ["Jump +8 to 50, +50 to 100."], "“The tens make 9 when the ones make 10.”", [_c(42), PV(110)]),
+        S(["Build each pair with base 10.", "Count the total: 100 or not?"], ["Add the ones, then the tens, for each pair."], "“Is it exactly 100?”", [HUND(list(range(1, 87))), PV(102)]),
+        S(["Write each card on paper. Try pairs: ones must make 10.", "37 and 63. 45 and 55."], ["Match the ones that make 10. Check the tens make 9."], "“Ones make 10, tens make 9.”", [_c(37), _c(45)]),
+    ],
+    "exit": [
+        _cs(46, 54),
+        S(["Build 18 and 92: 11 rods. Too many.", "Count on from 18 to 100: 82."], ["Jump +2 to 20, +80 to 100."], "“Is it exactly 100?”", [_c(18), PV(110)]),
+    ],
+}, [
+    dict(intro="In this box we add 9 + 6.", steps=["Take 1 from 6 to make 10 with 9.", "10 + 5 = 15."], point="Make 10 first: 9 + 1 = 10, then 5 more.",
+         ell="Frame: “9 + 6 = ___.”", tier2="Use 2 ten frames.", watch="Writing 14. Response: “Count on from 9.”", tools=[TF(9, 6)],
+         support=S(["Put 9 and 6 counters in 2 ten frames.", "Move 1 over: 10 and 5."], ["Draw 2 ten frames. Move 1 dot."], "“9 and 1 make 10.”", [TF(9, 6)])),
+    dict(intro="In this box we name the shaded fraction.", steps=["Count all the equal parts: 4.", "Count the shaded parts: 3.", "3 quarters."], point="The bottom number is all the equal parts. The top number is the shaded parts.",
+         ell="Frame: “___ out of 4 equal parts are shaded.”", tier2="Fold a paper strip in 4. Color 3.", watch="Writing 1 quarter. Response: “Count the shaded parts.”", tools=[FBAR(4, 3)],
+         support=S(["Fold a paper strip into 4 parts. Color 3."], ["Draw a bar of 4. Shade 3."], "“3 of 4 equal parts: 3 quarters.”", [FBAR(4, 3)])),
+    dict(intro="In this box we write a number from its parts.", steps=["3 hundreds: 3.", "4 tens: 4.", "2 ones: 2. 342."], point="Each digit shows how many of that place.",
+         ell="Frame: “3 hundreds, 4 tens and 2 ones is ___.”", tier2="Build it with base 10.", watch="Writing 30042. Response: “One digit in each place.”", tools=[PV(342)],
+         support=S(["Build 3 flats, 4 rods, 2 cubes."], ["Write 3, 4, 2 in the H T O chart."], "“Hundreds, tens, ones.”", [PV(342)])),
+    dict(intro="In this box we find 63 − 27.", steps=["Ones: 3 − 7 cannot. Exchange 1 ten for 10 ones.", "13 − 7 = 6.", "Tens: 5 − 2 = 3. 36."], point="Exchange 1 ten for 10 ones when there are not enough ones.",
+         ell="Frame: “63 − 27 = ___.”", tier2="Build 63 with base 10.", watch="Writing 44 (takes 3 from 7). Response: “Top number first. Exchange.”", tools=[COL("-", 63, 27)],
+         support=S(["Build 63. Swap 1 rod for 10 cubes: 13 cubes.", "Take away 7 cubes and 2 rods: 36."], ["Draw sticks and dots. Break 1 stick into 10 dots."], "“1 ten is 10 ones.”", [BUN(63), COL("-", 63, 27)])),
+])

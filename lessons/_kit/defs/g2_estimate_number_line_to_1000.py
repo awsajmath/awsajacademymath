@@ -253,3 +253,62 @@ L["warm4"] = [
     dict(q=f'Write the number.<p class="big">IX = {BOX}</p>', a="9", slide="IX = ___", strand="Roman numerals", when="last week", calc=False),
 ]
 L["student_intro"] = "In this lesson we will find halfway on a number line. We will estimate where numbers go, up to 1,000."
+
+
+# ---- 27 Nov (player QA gaps): Visual / concrete support card on every problem; wording and tools for each warm-up box
+from defs._g2gap import S, close_gaps, NLJ, ARR, PV, BAR_PW  # noqa: E402
+
+
+def _l(a, b, step, marks=None, labels="all"):
+    t = {"k": "numberline", "from": a, "to": b, "step": step, "labels": labels}
+    if marks: t["marks"] = marks
+    return t
+
+
+FLOOR = "Make a floor line with tape. Put the end numbers at each end."
+HALF = "Fold a paper strip in half to find halfway."
+
+close_gaps(L, {
+    "prereq": [
+        S(["Share 10 cubes onto 2 plates: 5 each."], ["Draw 10 dots. Draw a line down the middle."], "“Half: 2 equal parts.”", [_l(0, 10, 1, [5])]),
+        S(["Share 10 rods onto 2 plates: 5 rods each, 50."], ["Draw a line 0 to 100. Fold it: the middle is 50."], "“Half of 10 tens is 5 tens.”", [_l(0, 100, 10, [50], "ends")]),
+        S(["Share 10 flats onto 2 plates: 5 flats each, 500."], ["Draw a line 0 to 1,000. The middle is 500."], "“Half of 10 hundreds is 5 hundreds.”", [_l(0, 1000, 100, [500], "ends")]),
+    ],
+    "ido": [
+        S([FLOOR + " Mark each 100.", "Stand half way between 400 and 500: 450. Then 800 and 900: 850."], ["Draw the line. Ring the 2 hundreds the arrow is between."], "“Halfway between 400 and 500 is 450.”", [_l(0, 1000, 100, [450, 850])]),
+        S([HALF + " The fold is 25.", "30 is a little past the fold."], ["Draw a line 0 to 50. Mark 25 in the middle.", "Put 30 just right of 25."], "“More than halfway: closer to 50.”", [_l(0, 50, 5, [25, 30], [0, 25, 50])]),
+    ],
+    "wedo": [
+        S([FLOOR + " 100 to 200, a mark every 10.", "Walk the marks in 10s to each arrow."], ["Count the marks from 100 in 10s."], "“Each mark is 10.”", [_l(100, 200, 10, [120, 185], [100, 150, 200])]),
+        S([FLOOR + " 200 to 300. " + HALF, "Stand where each number goes: before or after 250?"], ["Draw the line with 225, 250, 275.", "Put each number near the closest mark."], "“Is it before or after halfway?”", [_l(200, 300, 25, [220, 251, 289])]),
+        S([FLOOR + " 0 to 1,000. Mark each 100.", "Each arrow is half way between 2 hundreds."], ["Draw the line. Mark the 100s. Find each middle."], "“Halfway between 300 and 400 is 350.”", [_l(0, 1000, 100, [50, 350, 750], [0, 500, 1000])]),
+        S([FLOOR + " 0 to 1,000. Fold to find 500.", "Stand on 300: left of 500. Stand on 800: right."], ["Draw the line. Mark 500 in the middle."], "“Less than 500: left. More: right.”", [_l(0, 1000, 500, [300, 500, 800])]),
+    ],
+    "youdo": [
+        S(["Fold a strip marked 600 and 800 in half.", "The fold is 700."], ["Draw a line 600 to 800. Mark the middle."], "“600, 700, 800: 700 is in the middle.”", [_l(600, 800, 100, [700], "ends")]),
+        S([FLOOR + " 300 to 400, a mark every 10.", "Stand on the arrow: count the marks to 300 and to 400."], ["Count the marks from each end."], "“Fewer marks to 300: closer to 300.”", [_l(300, 400, 10, [320], [300, 350, 400])]),
+        S([FLOOR + " 0 to 1,000. Fold to find 500.", "Stand on 99, then on 501."], ["Draw the line. Mark 500."], "“501 is 1 more than 500: right.”", [_l(0, 1000, 500, [99, 500, 501])]),
+        S([FLOOR + " 300 to 400, a mark every 10.", "Each arrow is half way between 2 marks."], ["Count the marks in 10s to each arrow."], "“Halfway between 310 and 320 is 315.”", [_l(300, 400, 10, [315, 355, 385], [300, 350, 400])]),
+        S(["Fold a 0 to 1,000 strip in half, then in half again: 4 parts.", "Each fold is 250 more."], ["Draw the line. Mark 250, 500, 750.", "Put 200, 400, 900 near the closest mark."], "“Each mark is worth 250.”", [_l(0, 1000, 250, [200, 400, 900])]),
+        S([FLOOR + " 500 to 600. Fold to find 550."], ["Draw the line. Mark 550.", "506 near 500, 545 near 550, 599 near 600."], "“Which mark is it closest to?”", [_l(500, 600, 50, [506, 545, 599])]),
+        S([FLOOR + " 100 to 200.", "109 is just 9 steps from 100."], ["Count 10s from 100: 110 is the first mark."], "“109 is just after 100.”", [_l(100, 200, 10, [109], [100, 150, 200])]),
+        S(["Make 2 strips: 0 to 1,000 and 0 to 500.", "Put 400 on each one."], ["400 is a bit less than halfway on the long line.", "On 0 to 500 it is near the end."], "“The same number sits in a different place.”", [_l(0, 1000, 500, [400]), _l(0, 500, 250, [400])]),
+    ],
+    "exit": [
+        S([FLOOR + " 900 to 1,000. Fold to find 950.", "934 is before the fold."], ["Draw the line. Mark 950. Put 934 before it."], "“Less than halfway: closer to 900.”", [_l(900, 1000, 10, [934, 950], [900, 950, 1000])]),
+        S(["Fold a 0 to 1,000 strip in half: 500. Fold again: 250."], ["Draw the line. Mark 500, then the middle of 0 and 500."], "“250 is halfway to 500.”", [_l(0, 1000, 250, [250, 500])]),
+    ],
+}, [
+    dict(intro="In this box we find 15 − 6.", steps=["Take 5 to get to 10.", "Take 1 more: 9."], point="Take away to 10 first: 15 − 5 = 10, then 10 − 1 = 9.",
+         ell="Frame: “15 − 6 = ___.”", tier2="Use 2 ten frames.", watch="Writing 11. Response: “Count back 6 on a number line.”", tools=[{"k": "tenframe", "count": 10, "count2": 5}, NLJ(0, 15, 1, [[15, 10, "−5"], [10, 9, "−1"]])],
+         support=S(["Put 15 counters in 2 ten frames. Take away 5, then 1 more."], ["Draw a line. Jump back 5, then 1."], "“Back to 10, then 1 more.”", [NLJ(0, 15, 1, [[15, 10, "−5"], [10, 9, "−1"]])])),
+    dict(intro="In this box we find the group with more money.", steps=["25 + 25 = 50.", "10 + 10 + 10 + 10 = 40.", "50 is more."], point="More coins is not always more money. Count the value.",
+         ell="Frame: “___ dirhams is more than ___ dirhams.”", tier2="Use play coins.", watch="Circling the 4 coins. Response: “Count the value, not the coins.”", tools=[{"k": "coins", "coins": [25, 25]}, {"k": "coins", "coins": [10, 10, 10, 10]}],
+         support=S(["Count each group with play coins: 50 and 40."], ["Write the total under each group."], "“Count the value.”", [{"k": "coins", "coins": [25, 25]}])),
+    dict(intro="In this box we count an array.", steps=["3 rows of 4.", "Count in 4s: 4, 8, 12."], point="3 rows of 4 is 3 × 4 = 12.",
+         ell="Frame: “3 rows of 4 is ___.”", tier2="Make the array with counters.", watch="Writing 7. Response: “Count every dot. Count in 4s.”", tools=[ARR(3, 4)],
+         support=S(["Make 3 rows of 4 counters. Count in 4s."], ["Draw the array. Count each row."], "“3 fours is 12.”", [ARR(3, 4)])),
+    dict(intro="In this box we read a Roman numeral.", steps=["X is 10. I is 1.", "I before X means 1 less than 10.", "IX = 9."], point="A small numeral before a bigger one takes away.",
+         ell="Frame: “IX is ___.”", tier2="Use 10 fingers. Fold 1 down.", watch="Writing 11. Response: “I is before X: 1 less.”", tools=[NLJ(0, 10, 1, [[10, 9, "−1"]])],
+         support=S(["Hold up 10 fingers (X). Fold 1 down: 9."], ["Draw a line to 10. Jump back 1."], "“1 before 10: 9.”", [NLJ(0, 10, 1, [[10, 9, "−1"]])])),
+])

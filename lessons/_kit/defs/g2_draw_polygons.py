@@ -177,3 +177,63 @@ attach(L, {
           "Read aloud.", "Writing pentagon. Note it.", reveals="Names a hexagon."),
     ],
 })
+
+
+# ---- 27 Nov (player QA gaps): Visual / concrete support card on every problem; wording and tools for each warm-up box
+from defs._g2gap import S, close_gaps, SHAPE, GRID, BUN, COL, CLK, MULT, NLJ  # noqa: E402
+
+GEO = "Make it on a geoboard with a rubber band."
+
+
+def _sh(*names):
+    return {"k": "shapes2d", "shapes": list(names), "show": ["sides", "vertices"]}
+
+
+DOTS = {"k": "dots"}
+
+close_gaps(L, {
+    "prereq": [
+        S(["Make a triangle with 3 straws.", "Touch each straw: 3."], ["Number each side 1, 2, 3."], "“Tri means 3.”", [_sh("triangle")]),
+        S(["Trace each shape with a finger.", "Curved part? Not a polygon. All straight and closed? Polygon."], ["Color the straight sides. Ring any curve."], "“A polygon: closed, straight sides only.”", [_sh("hexagon", "circle")]),
+        S(["Make a square with 4 straws.", "Put a dot of clay on each corner: 4."], ["Dot each corner. Count the dots."], "“A vertex is a corner.”", [_sh("square")]),
+    ],
+    "ido": [
+        S([GEO, "3 sides are there. Stretch the band to close the shape."], ["Count the dots on each side: all the same.", "Join the last 2 vertices with a ruler."], "“A square has 4 equal sides.”", [DOTS, _sh("square")]),
+        S([GEO, "Go down the same number of dots from each end."], ["Draw 2 short sides the same length. Join them."], "“2 long sides, 2 short sides.”", [DOTS, _sh("rectangle")]),
+        S(["Put 3 counters on the crosses. Join them with 3 straws."], ["Use a ruler to join the crosses. Count the sides."], "“3 straight sides: a triangle.”", [_sh("triangle")]),
+    ],
+    "wedo": [
+        S([GEO, "Copy the long side. Copy the short side."], ["Count the squares on the top side: 4. Draw the bottom side 4 too."], "“Opposite sides are the same length.”", [DOTS, _sh("rectangle")]),
+        S(["Make a square with 4 strips each 3 squares long."], ["Count 3 squares along each side on the grid."], "“4 sides, all 3 squares long.”", [GRID(8, 6), _sh("square")]),
+        S(["Make the shape with straws. Count the straws: 5."], ["Number each side. 5 sides."], "“5 sides: a pentagon.”", [_sh("pentagon")]),
+        S(["Join the crosses with straws.", "Compare the straws: 2 long, 2 short."], ["Count the squares along each side: 4 and 2."], "“A square needs 4 equal sides.”", [GRID(8, 6), _sh("rectangle", "square")]),
+    ],
+    "youdo": [
+        S([GEO, "Stretch the band from the top to close the shape."], ["Join the top dot to the bottom left dot with a ruler."], "“3 sides, closed.”", [DOTS, _sh("triangle")]),
+        S(["Make the shape with straws.", "Compare the sides: 2 long, 2 short."], ["Count the squares along each side."], "“2 long and 2 short sides: a rectangle.”", [_sh("rectangle", "square")]),
+        S(["Put 3 counters on dots, not in a line. Join them."], ["Pick 3 dots. Join them with a ruler."], "“Any 3 corners make a triangle.”", [DOTS, _sh("triangle")]),
+        S(["Make a square with 4 strips each 2 squares long."], ["Count 2 squares along each side."], "“All 4 sides the same.”", [GRID(8, 6), _sh("square")]),
+        S([GEO, "Count the corners as you go: 6."], ["Put 6 dots. Join them in order. Close the shape."], "“6 sides, 6 vertices.”", [DOTS, _sh("hexagon")]),
+        S(["Trace each shape with a finger: curves or all straight?"], ["Ring each curve. Color each straight side."], "“Polygons: only straight sides.”", [_sh("triangle", "pentagon", "circle")]),
+        S([GEO, "Make 2 long sides and 2 short sides."], ["Draw 4 squares across, 2 squares down."], "“Long and short sides: not a square.”", [GRID(8, 6), _sh("rectangle")]),
+        S(["Trace the shape with a finger. Feel the curve."], ["Color the curved side."], "“A curved side: not a polygon.”", [_sh("semicircle")]),
+    ],
+    "exit": [
+        S([GEO, "Make 2 long sides and 2 short sides."], ["Draw 4 squares across, 2 down."], "“Long and short sides.”", [GRID(8, 6), _sh("rectangle")]),
+        S(["Make the shape with straws. Count them: 6."], ["Number each side."], "“6 sides: a hexagon.”", [_sh("hexagon")]),
+    ],
+}, [
+    dict(intro="In this box we add 40 + 30.", steps=["4 tens and 3 tens is 7 tens.", "Write 70."], point="Add tens like ones: 4 + 3 = 7, so 40 + 30 = 70.",
+         ell="Frame: “4 tens and 3 tens is ___ tens.”", tier2="Use rods.", watch="Writing 7. Response: “7 tens. Write 70.”", tools=[BUN(70)],
+         support=S(["Put out 4 rods and 3 rods. Count in 10s: 70."], ["Draw 4 sticks and 3 sticks."], "“7 tens is 70.”", [BUN(70)])),
+    dict(intro="In this box we read the time.", steps=["The short hand is between 2 and 3: 2.", "The long hand is on 9: count in 5s, 45.", "Write 2:45."],
+         point="The short hand is the hour. The long hand shows the minutes in 5s.", ell="Frame: “It is ___.”", tier2="Count in 5s round a clock.",
+         watch="Writing 3:45. Response: “The short hand has not reached 3.”", tools=[CLK("2:45")],
+         support=S(["Set a clock to 2:00. Move the long hand to 9, counting in 5s."], ["Draw the clock. Write 5, 10, 15 ... by the numbers."], "“Long hand on 9: 45 minutes.”", [CLK("2:45")])),
+    dict(intro="In this box we find 63 − 28.", steps=["Ones: 3 − 8 cannot. Exchange 1 ten.", "13 − 8 = 5.", "Tens: 5 − 2 = 3. 35."], point="Exchange 1 ten for 10 ones when there are not enough ones.",
+         ell="Frame: “63 − 28 = ___.”", tier2="Build 63 with base 10.", watch="Writing 45 (takes 3 from 8). Response: “Top number first. Exchange.”", tools=[COL("-", 63, 28)],
+         support=S(["Build 63. Swap 1 rod for 10 cubes: 13.", "Take 8 cubes and 2 rods: 35."], ["Draw sticks and dots. Break 1 stick."], "“1 ten is 10 ones.”", [BUN(63), COL("-", 63, 28)])),
+    dict(intro="In this box we count in 5s.", steps=["5, 10, 15.", "5 more: 20."], point="Each number is 5 more.", ell="Frame: “5 more than 15 is ___.”",
+         tier2="Count fingers in 5s.", watch="Writing 16. Response: “Count in 5s, not 1s.”", tools=[MULT(5), NLJ(0, 20, 5, [[15, 20, "+5"]])],
+         support=S(["Hold up 4 hands, one at a time: 5, 10, 15, 20."], ["Draw a line in 5s. Jump 5 from 15."], "“Add 5 each time.”", [MULT(5)])),
+])

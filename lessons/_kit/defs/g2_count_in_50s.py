@@ -412,3 +412,71 @@ for p, g in zip(L["exit"], [
 
 L["warm4"] = WARM4
 L["student_intro"] = "In this lesson we will count forwards and backwards in 50s. 2 fifties make 100."
+
+
+# ---- 27 Nov (player QA gaps): Visual / concrete support card on every problem; wording and tools for each warm-up box
+from defs._g2gap import S, close_gaps, PV, BUN, NLJ, TF, CLK, MULT  # noqa: E402
+
+
+def _l(a, b, marks=None, jumps=None):
+    t = {"k": "numberline", "from": a, "to": b, "step": 50, "labels": "all"}
+    if marks: t["marks"] = marks
+    if jumps: t["jumps"] = jumps
+    return t
+
+
+def _up(a, n):
+    return [[a + 50 * i, a + 50 * (i + 1), "+50"] for i in range(n)]
+
+
+def _c50(n):
+    return {"k": "coins", "coins": [50] * n}
+
+
+COINS = "Use 50 dh coins (or bags of 50 straws)."
+
+close_gaps(L, {
+    "prereq": [
+        S(["Make towers of 5 cubes: 4 towers.", "Add 1 more tower: 25."], ["Draw a line in 5s. Jump 5 from 20."], "“5 more than 20 is 25.”", [MULT(5), NLJ(0, 30, 5, [[20, 25, "+5"]])]),
+        S(["Use 2 coins of 50 dh.", "Count: 50, 100."], ["Draw a 100 bar split into 2 halves."], "“2 fifties make 100.”", [_c50(2)]),
+        S(["Put out 4 flats. Add 1 more flat.", "Count: 100, 200, 300, 400, 500."], ["Draw a line in 100s. Jump 100 from 400."], "“100 more than 400 is 500.”", [PV(500)]),
+    ],
+    "ido": [
+        S([COINS + " Put out 7.", "Count: 50, 100, 150 ... 350."], ["Draw 7 boxes. Write 50, 100 ... under them."], "“2 fifties make 100.”", [_c50(7), _l(0, 350, jumps=_up(0, 7))]),
+        S(["Make towers of 5 cubes, then bags of 50.", "Say 5, 10, 15. Then 50, 100, 150."], ["Write the 5s. Write the 50s under them.", "Each 50s number is the 5s number times 10."],
+          "“15 fives is 150... we just add a 0? No: 10 times as big.”", [MULT(5), _l(0, 300)]),
+    ],
+    "wedo": [
+        S([COINS + " Lay one coin for each box.", "Say the total at each coin."], ["Draw the track. Write +50 between the boxes."], "“Add 50 each time.”", [_c50(7), _l(0, 350, jumps=_up(0, 7))]),
+        S(["Count the play coins: 50, 100 ... 300."], ["Draw the coins. Write the running total under each."], "“Each coin is 50.”", [_c50(6)]),
+        S(["Start with 900 (9 flats). Take away half a flat each step.", "Say 850, 800, 750 ... 600."], ["Draw the track. Write −50 between the boxes."], "“Count back 50 each time.”", [_l(600, 900, jumps=[[900 - 50 * i, 850 - 50 * i, "−50"] for i in range(6)])]),
+        S(["Make a floor line 200 to 700 in 50s.", "Walk from 200 to each arrow, counting in 50s."], ["Write every missing 50 on the line."], "“Count the marks in 50s.”", [_l(200, 700, marks=[400, 550])]),
+    ],
+    "youdo": [
+        S(["Use 4 packs (or 4 coins of 50).", "Count: 50, 100, 150, 200."], ["Draw 4 packs. Write the running total."], "“4 fifties is 200.”", [_c50(4), _l(0, 200, jumps=_up(0, 4))]),
+        S(["Start at 200 with coins. Add one coin of 50 at a time.", "Say each total."], ["Draw the track. Write +50 between boxes."], "“Add 50.”", [_l(200, 550, jumps=_up(200, 7))]),
+        S(["Use coins: 150 and one more 50: 200.", "350 and one more 50: 400.", "600 and take one 50 away: 550."], ["Draw each on a line in 50s. One jump."], "“More: forward. Less: back.”", [_l(100, 650, jumps=[[150, 200, "+50"], [350, 400, "+50"], [600, 550, "−50"]])]),
+        S(["Start at 650. Take away 50 each step."], ["Draw the track. Write −50 between boxes."], "“Count back 50 each time.”", [_l(300, 650, jumps=[[650 - 50 * i, 600 - 50 * i, "−50"] for i in range(7)])]),
+        S(["Say the 50s together: 50, 100, 150 ...", "Stop at each card number. Did we say it?"], ["Look at the end: 50s end in 50 or 00."], "“50s end in 50 or 00.”", [_l(0, 1000)]),
+        S(["Make a floor line 500 to 1,000 in 50s.", "Walk from 500 to each arrow."], ["Write every missing 50 on the line."], "“Count the marks in 50s.”", [_l(500, 1000, marks=[700, 850])]),
+        S(["Count the play coins in 50s: 50, 100 ... 550."], ["Draw the coins. Write the running total."], "“Each coin is 50.”", [_c50(11)]),
+        S(["Use 19 coins of 50: 950. Add 1 more.", "20 fifties is 1,000."], ["Draw the line 850 to 1,000. Jump 50 from 950."], "“950 and 50 more is 1,000.”", [_l(800, 1000, jumps=_up(850, 3))]),
+    ],
+    "exit": [
+        S([COINS + " Lay one coin for each box."], ["Write +50 between the boxes."], "“Add 50 each time.”", [_l(0, 450, jumps=_up(0, 9))]),
+        S(["Use coins: 200, take one 50 away: 150.", "950 and one more 50: 1,000."], ["Draw each on a line. One jump."], "“Less: back. More: forward.”", [_l(0, 1000, jumps=[[200, 150, "−50"], [950, 1000, "+50"]])]),
+    ],
+}, [
+    dict(intro="In this box we add 6 + 9.", steps=["Take 1 from 6 to make 10 with 9.", "10 + 5 = 15."], point="Make 10 first: 9 + 1 = 10, then 5 more.",
+         ell="Frame: “6 + 9 = ___.”", tier2="Use 2 ten frames.", watch="Writing 14. Response: “Count on from 9.”", tools=[TF(9, 6)],
+         support=S(["Put 9 and 6 counters in 2 ten frames.", "Move 1 over: 10 and 5."], ["Draw 2 ten frames. Move 1 dot."], "“9 and 1 make 10.”", [TF(9, 6)])),
+    dict(intro="In this box we read the clock.", steps=["The long hand is on 6: half past.", "The short hand is past 4.", "Circle half past 4."], point="Long hand on 6: half past the hour the short hand has passed.",
+         ell="Frame: “It is half past ___.”", tier2="Move the hands on a clock.", watch="Circling 4 o'clock. Response: “Where is the long hand?”", tools=[CLK("4:30")],
+         support=S(["Set a clock to 4:00. Move the long hand half way round to 6."], ["Draw the clock. Shade the half."], "“Long hand on 6: half past.”", [CLK("4:30")])),
+    dict(intro="In this box we write a number with 0 tens.", steps=["3 hundreds: 3.", "0 tens: 0.", "7 ones: 7. 307."], point="0 holds the tens place.",
+         ell="Frame: “3 hundreds, 0 tens, 7 ones is ___.”", tier2="Build it with base 10.", watch="Writing 37. Response: “No tens: write 0.”", tools=[PV(307)],
+         support=S(["Build 3 flats and 7 cubes. No rods."], ["Write 3, 0, 7 in the H T O chart."], "“0 tens: write a 0.”", [PV(307)])),
+    dict(intro="In this box we find 10 more than 295.", steps=["9 tens and 1 ten is 10 tens.", "10 tens is 1 hundred.", "Write 305."], point="10 tens make 1 hundred.",
+         ell="Frame: “10 more than 295 is ___.”", tier2="Build 295 and add 1 rod.", watch="Writing 2105 or 205. Response: “10 tens: swap for 1 hundred.”", tools=[PV(295), NLJ(290, 310, 1, [[295, 305, "+10"]], labels=[290, 295, 300, 305, 310])],
+         support=S(["Build 295. Add 1 rod: 10 rods.", "Swap 10 rods for 1 flat: 305."], ["Draw a line. Jump 10 from 295."], "“10 tens make 1 hundred.”", [PV(295)])),
+])

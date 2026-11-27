@@ -276,3 +276,8 @@ L["warm4_guides"] = [
          support=dict(concrete=["Make 52: 5 rods, 2 cubes.", "Swap 1 rod for 10 cubes.", "Take away 1 rod and 7 cubes: 35."], visual=["Draw a number line from 52.", "Jump back 10, 2, then 5."],
                       say="“Take 17 away in small jumps.”", tools=[_B10(52)])),
 ]
+
+
+# ---- 27 Nov (player QA gaps): each warm-up box shows its own wording, tools and support card (L['warm4_guides'])
+from defs._g2gap import close_gaps  # noqa: E402
+close_gaps(L)

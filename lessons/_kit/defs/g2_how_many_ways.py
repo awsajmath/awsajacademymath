@@ -300,3 +300,60 @@ L["ido"][-1]["sheet"] = False
 
 # R7 (page cap: I Do 2 is taught on the slides only too)
 L["ido"][1]["sheet"] = False
+
+
+# ---- 27 Nov (player QA gaps): Visual / concrete support card on every problem; wording and tools for each warm-up box
+from defs._g2gap import S, close_gaps, ARR, EQG, MULT, COL, BUN, SHAPE, CLK, NLJ  # noqa: E402
+
+
+def _w(a, b, an, bn, say=None):
+    return S([f"Use {a} {an} cards in a column and {b} {bn} cards in a row.", f"Match each {an[:-1] if an.endswith('s') else an} with every {bn[:-1] if bn.endswith('s') else bn}: put a counter for each pair."],
+             [f"Draw a table: {a} rows, {b} columns.", "Put a dot in each box. Count the rows: " + " + ".join([str(b)] * a) + "."],
+             say or f"“For every {an[:-1] if an.endswith('s') else an}, there are {b} {bn}. {a} × {b} = {a * b}.”", [ARR(a, b), EQG(a, b)])
+
+
+def _miss(a, total, an, bn):
+    b = total // a
+    return S([f"Put out {total} counters. Make {a} equal rows.", f"Count one row: {b}."], [f"Draw {a} rows. Share the {total} dots out."],
+             f"“{a} × what = {total}? Count up in {a}s.”", [MULT(a, b), ARR(a, b)])
+
+
+close_gaps(L, {
+    "prereq": [
+        S(["Put 2 cubes on each of 3 plates.", "Count all: 6."], ["Draw 3 circles with 2 dots each."], "“3 groups of 2 is 6.”", [EQG(3, 2)]),
+        S(["Make 3 rows of 2 counters."], ["Draw a 3 by 2 array. Count in 2s."], "“3 twos is 6.”", [ARR(3, 2)]),
+        S(["Make towers of 4 cubes: 3 towers, then 1 more.", "Count in 4s: 16."], ["Draw a line. Jump 4 each time."], "“4 more than 12 is 16.”", [NLJ(0, 20, 4, [[12, 16, "+4"]]), MULT(4)]),
+    ],
+    "ido": [
+        _w(3, 2, "hats", "scarves"), _w(4, 3, "hats", "scarves"),
+        _miss(8, 24, "flavors", "sauces"),
+    ],
+    "wedo": [
+        _w(4, 2, "fruits", "drinks"), _w(3, 2, "shirts", "shorts"),
+        _w(4, 3, "shirts", "shorts", "“We add the pairs, not the clothes: 4 × 3 = 12.”"),
+        _miss(2, 10, "breads", "fillings"),
+    ],
+    "youdo": [
+        _w(2, 2, "hats", "scarves"), _w(3, 2, "fruits", "drinks"), _w(2, 3, "hats", "scarves"), _w(4, 2, "shirts", "shorts"),
+        _w(5, 3, "sandwiches", "juices"), _miss(3, 12, "hats", "scarves"),
+        _w(4, 5, "shirts", "shorts", "“Every shirt goes with 5 shorts: 4 × 5 = 20.”"),
+        S(["Make all the drink and fruit pairs first: 2 × 3 = 6.", "Each pair goes with 2 snacks: 6 × 2 = 12."], ["Draw a table of drinks and fruits. Split each box in 2 for the snacks."], "“Multiply one step at a time.”", [ARR(2, 3), ARR(6, 2)]),
+    ],
+    "exit": [
+        _w(3, 2, "hats", "scarves"),
+        _w(5, 3, "fruits", "drinks", "“Every fruit goes with 3 drinks: 5 × 3 = 15.”"),
+    ],
+}, [
+    dict(intro="In this box we add 34 + 25.", steps=["Ones: 4 + 5 = 9.", "Tens: 3 + 2 = 5.", "Write 59."], point="Ones with ones, tens with tens.",
+         ell="Frame: “34 + 25 = ___.”", tier2="Build both with base 10.", watch="Writing 5 + 9 = 14. Response: “5 tens is 50.”", tools=[COL("+", 34, 25)],
+         support=S(["Build 34 and 25. Push the rods together, then the cubes."], ["Draw sticks and dots. Count each."], "“5 tens and 9 ones is 59.”", [BUN(59)])),
+    dict(intro="In this box we count the sides.", steps=["Put a dot on one side.", "Count each side once: 5."], point="5 sides: a pentagon.",
+         ell="Frame: “It has ___ sides.”", tier2="Touch each side.", watch="Counting a side twice. Response: “Start at the dot.”", tools=[SHAPE("pentagon")],
+         support=S(["Make it with 5 straws."], ["Number each side."], "“5 sides: a pentagon.”", [SHAPE("pentagon")])),
+    dict(intro="In this box we count the money.", steps=["10, 20.", "25.", "26."], point="Count the biggest coins first.",
+         ell="Frame: “There are ___ dirhams.”", tier2="Use play coins.", watch="Writing 4. Response: “What is each coin worth?”", tools=[{"k": "coins", "coins": [10, 10, 5, 1]}],
+         support=S(["Use play coins. Count on: 10, 20, 25, 26."], ["Write the total under each coin."], "“Count the value.”", [{"k": "coins", "coins": [10, 10, 5, 1]}])),
+    dict(intro="In this box we read half past.", steps=["The long hand is on 6: half past.", "The short hand is past 7.", "Write 7:30."], point="Long hand on 6: 30 minutes.",
+         ell="Frame: “It is half past ___.”", tier2="Move the hands on a clock.", watch="Writing 8:30. Response: “The short hand has not reached 8.”", tools=[CLK("7:30")],
+         support=S(["Set a clock to 7:00. Move the long hand to 6."], ["Draw the clock. Shade the half."], "“Half way round: 30 minutes.”", [CLK("7:30")])),
+])

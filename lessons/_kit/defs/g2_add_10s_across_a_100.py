@@ -257,3 +257,77 @@ for p, g in zip(L["exit"], [
         tier2="Allow base 10.", watch="Circling only the tens. Response: “Compare 568 and 638. Is the 5 still there?”",
         reveals="Knows the hundreds digit changes too."),
 ]): p["guide"] = g
+
+
+# ---- 27 Nov (player QA gaps): Visual / concrete support card on every problem; wording and tools for each warm-up box
+from defs._g2gap import S, close_gaps, PV, BUN, NLJ, TRK, PWT, TF, CLK, FBAR, HUND  # noqa: E402
+
+close_gaps(L, {
+    "prereq": [
+        S(["Lay out 10 rods: that is 100.", "Take away 7 rods. Count what is left: 3 rods, 30."], ["Draw a bar of 10 tens.", "Cross out 7 tens. 3 tens are left."],
+          "“7 and 3 make 10, so 70 and 30 make 100.”", [NLJ(0, 100, 10, [[70, 100, "+30"]]), BUN(100)]),
+        S(["Put out 28 rods. Add 1 rod at a time: 29, 30 tens.", "Swap 10 rods for 1 flat at 300."], ["Draw a 10s track 280 to 310.", "Write each new number in the next box."],
+          "“10 more each time. After 290 comes 300.”", [TRK(270, 320, [300, 310])]),
+        S(["Hold 5 rods. Move 2 rods to one side.", "Count the other side: 3 rods, 30."], ["Draw a part-whole: 50 at the top, 20 in one part.", "Draw rods: 5 rods, cross out 2."],
+          "“The parts make the whole. 20 and 30 make 50.”", [PWT(50, [20, "?"]), BUN(50)]),
+    ],
+    "ido": [
+        S(["Build 270: 2 flats, 7 rods.", "Add 6 rods, one at a time. At 10 rods, swap them for a flat.", "Now 3 flats, 3 rods: 330."], ["Draw a 10s track from 270.", "Hop 6 times: 280 ... 330. Ring 300."],
+          "“We passed 300. The hundreds changed too.”", [PV(270), TRK(270, 330)]),
+        S(["Build 583 with base 10.", "Add 2 rods: 10 rods, swap for a flat: 603.", "Add 3 more rods: 633."], ["Draw an empty line: 583, 600, 633.", "Jump +20 just past 600, then +30."],
+          "“Get past the hundred first. Then add the rest.”", [PV(583), NLJ(580, 640, 10, [[583, 603, "+20"], [603, 633, "+30"]], labels=[583, 603, 633])]),
+    ],
+    "wedo": [
+        S(["Build 380: 3 flats, 8 rods. Add 5 rods.", "13 rods: swap 10 rods for 1 flat.", "4 flats, 3 rods: 430."], ["Draw the H T O chart.", "Ring 10 tens and draw an arrow to the hundreds."],
+          "“10 tens make 1 hundred.”", [PV(380), NLJ(380, 430, 10, [[380, 400, "+20"], [400, 430, "+30"]])]),
+        S(["Put out 25 rods. Add rods until you have 30 rods (3 hundreds).", "Count the rods you added: 5."], ["Draw a 10s track 250 to 300.", "Count the hops: 5 tens."],
+          "“5 tens and 5 tens make 10 tens.”", [NLJ(250, 300, 10, [[250, 260, ""], [260, 270, ""], [270, 280, ""], [280, 290, ""], [290, 300, ""]])]),
+        S(["Build 465. Add rods until you reach 525.", "Count the rods you added: 6 rods, 60."], ["Draw a line: 465, 505, 525.", "Jump +40, then +20. Add the jumps."],
+          "“The jumps together are the missing number.”", [NLJ(460, 530, 10, [[465, 505, "+40"], [505, 525, "+20"]], labels=[465, 505, 525])]),
+        S(["Build 271. Add 5 rods: 12 rods.", "Swap 10 rods for a flat: 321. The flats changed."], ["Draw 271 + 50 on a line: past 300.", "Ring the hundreds digit: 2 became 3."],
+          "“Did the hundreds change? Then Amir is not always right.”", [PV(271), NLJ(270, 330, 10, [[271, 301, "+30"], [301, 321, "+20"]], labels=[271, 301, 321])]),
+    ],
+    "youdo": [
+        S(["Build 261. Add 5 rods: 11 rods.", "Swap 10 rods for 1 flat: 311."], ["Draw the H T O chart with 261.", "Draw 5 more tens. Ring 10 tens."],
+          "“11 tens is 1 hundred and 1 ten.”", [PV(261), NLJ(260, 320, 10, [[261, 301, "+40"], [301, 311, "+10"]], labels=[261, 301, 311])]),
+        S(["Build 490: 4 flats, 9 rods. Add 1 rod.", "10 rods: swap for a flat: 500."], ["Draw the track 470, 480, 490.", "Hop 1 ten to the next box."],
+          "“10 more than 490. 49 tens and 1 ten is 50 tens.”", [TRK(470, 510, [500])]),
+        S(["Build 560. Add 4 rods: swap 10 for a flat: 600.", "Add 5 more rods: 650."], ["Draw the line 560 to 600 to 650.", "Write +40 and +50 over the jumps."],
+          "“90 is 40 and 50.”", [PV(560), NLJ(560, 660, 10, [[560, 600, "+40"], [600, 650, "+50"]])]),
+        S(["Build 384. Add 2 rods: 404.", "Add 4 more rods: 444."], ["Draw the line 384, 404, 444.", "Jump +20, then +40."],
+          "“Keep the 4 ones. 60 is 20 and 40.”", [PV(384), NLJ(380, 450, 10, [[384, 404, "+20"], [404, 444, "+40"]], labels=[384, 404, 444])]),
+        S(["Build 452 on the chart. Add 7 tens: 12 tens.", "Swap 10 tens for 1 hundred: 522."], ["Draw counters in the T column: 5 + 7.", "Ring 10. Draw an arrow to H."],
+          "“12 tens: the hundreds go up by 1.”", [PV(452), NLJ(450, 530, 10, [[452, 502, "+50"], [502, 522, "+20"]], labels=[452, 502, 522])]),
+        S(["Build 610: 6 flats, 1 rod.", "Add rods until 7 flats. Count them: 9 rods, 90."], ["Draw a line 610 to 700.", "Count the tens: 9."],
+          "“1 ten and 9 tens make 10 tens.”", [PV(610), NLJ(610, 700, 10, [[610, 700, "+90"]])]),
+        S(["Build 772. Add rods one at a time.", "Stop at 812. Count the rods: 4."], ["Draw a line 772 to 812.", "Jump in tens: 782, 792, 802, 812."],
+          "“Try it. Which digit lands on 812?”", [PV(772), NLJ(770, 820, 10, [[772, 802, "+30"], [802, 812, "+10"]], labels=[772, 802, 812])]),
+        S(["Build 175. Add 4 rods: 215.", "Add 5 more rods: 265."], ["Draw a line 175, 215, 265.", "Jump +40, then +50."],
+          "“Pours in means add. One step at a time.”", [PV(175), NLJ(170, 270, 10, [[175, 215, "+40"], [215, 265, "+50"]], labels=[175, 215, 265])]),
+    ],
+    "exit": [
+        S(["Build 376. Add 3 rods: 406.", "Add 2 more rods: 426."], ["Draw a line 376, 406, 426.", "Jump +30, then +20."],
+          "“Get past 400 first.”", [PV(376), NLJ(370, 430, 10, [[376, 406, "+30"], [406, 426, "+20"]], labels=[376, 406, 426])]),
+        S(["Build 568. Add 7 rods: 13 rods.", "Swap 10 rods for a flat: 638."], ["Write 568 and 638 one under the other.", "Ring the digits that changed."],
+          "“Which digits are new?”", [PV(568)]),
+    ],
+}, [
+    dict(intro="In this box we add 7 + 9.", steps=["Start at 9.", "Take 1 from 7 to make 10.", "10 + 6 = 16."],
+         point="Make 10 first: 9 + 1 = 10, then 6 more is 16.", ell="Frame: “7 + 9 = ___.”", tier2="Use 2 ten frames.",
+         watch="Writing 15. Response: “Count on from 9 on fingers.”", tools=[TF(9, 7)],
+         support=S(["Put 9 counters in one ten frame, 7 in another.", "Move 1 counter to fill the frame: 10 and 6."], ["Draw 2 ten frames. Move 1 dot over."],
+                   "“9 and 1 make 10. 10 and 6 is 16.”", [TF(9, 7)])),
+    dict(intro="In this box we name the shaded part.", steps=["Count the equal parts: 2.", "1 part is shaded.", "Circle 1 half."],
+         point="2 equal parts are halves.", ell="Frame: “1 of 2 equal parts is 1 half.”", tier2="Fold a paper strip in 2.",
+         watch="Circling 1 quarter. Response: “How many equal parts? 2 parts are halves.”", tools=[FBAR(2, 1)],
+         support=S(["Fold a paper strip in half. Color 1 part."], ["Draw a bar. Split it in 2. Shade 1."], "“2 equal parts: halves.”", [FBAR(2, 1)])),
+    dict(intro="In this box we read an o'clock time.", steps=["The long hand is on 12: o'clock.", "The short hand is on 9.", "Write 9 o'clock."],
+         point="The short hand tells the hour. The long hand on 12 means o'clock.", ell="Frame: “It is ___ o'clock.”", tier2="Move the hands on a clock.",
+         watch="Writing 12 o'clock. Response: “Which hand is short? Read that one.”", tools=[CLK("9:00")],
+         support=S(["Set a clock: long hand on 12, short hand on 9."], ["Draw a clock. Color the short hand."], "“Short hand: the hour.”", [CLK("9:00")])),
+    dict(intro="In this box we count in 3s.", steps=["12, 15, 18.", "3 more than 18.", "Write 21."],
+         point="Each number is 3 more.", ell="Frame: “3 more than 18 is ___.”", tier2="Count on 3 on fingers from 18.",
+         watch="Writing 19 (counts 1). Response: “Count in 3s: 3 jumps.”", tools=[NLJ(12, 21, 1, [[12, 15, "+3"], [15, 18, "+3"], [18, 21, "+3"]])],
+         support=S(["Make towers of 3 cubes: 4, 5, 6, 7 towers.", "Count: 12, 15, 18, 21."], ["Draw a number line. Jump 3 each time."],
+                   "“Add 3 each time.”", [HUND([3, 6, 9, 12, 15, 18, 21])])),
+])

@@ -175,3 +175,63 @@ attach(L, {
           "Read aloud.", "Writing 1,200 mL or 1.2 L. Note it.", reveals="Reads above 1 L in L and mL."),
     ],
 })
+
+
+# ---- 27 Nov (player QA gaps): Visual / concrete support card on every problem; tools on every problem; warm-up wording
+from defs._g2gap import S, close_gaps, CONV, NLJ, BUN, COL, CLK  # noqa: E402
+
+
+def _jug(v, mx, step):
+    return {"k": "jug", "value": v, "max": mx, "step": step, "minor": 2, "unit": "ml"}
+
+
+def _read(v, mx, step, say=None):
+    n = mx // step
+    over = v > 1000
+    first = f"Pour water into a real measuring jug up to {v} mL." if not over else "Fill a 1 L bottle. Pour more into a jug up to the mark."
+    words = f"{v // 1000} L {v % 1000} mL" if over else f"{v} mL"
+    return S([first, f"Count up the marks in {step}s to the water line."],
+             [f"Draw the jug. Write {step}, {2 * step} ... by each mark.", f"Stop at the water: {words}."],
+             say or f"“Each mark is {step} mL. Count up to the water.”", [_jug(v, mx, step)])
+
+
+close_gaps(L, {
+    "prereq": [
+        S(["Pour a 1 L bottle into small 100 mL cups: 10 cups.", "10 × 100 mL = 1,000 mL."], ["Draw 1 L as 10 cups of 100 mL."], "“1 liter is 1,000 milliliters.”", [CONV("l-ml", [1, 2]), _jug(1000, 1000, 100)]),
+        S(["Share 10 flats into 5 equal groups: 2 flats each."], ["Draw a 1,000 bar. Split it into 5 parts."], "“10 hundreds shared by 5 is 2 hundreds.”", [NLJ(0, 1000, 200, [[i * 200, i * 200 + 200, ""] for i in range(5)])]),
+        S(["Pour 250 mL 4 times into a 1 L jug.", "It is full: 1,000 mL."], ["Draw a line in 250s. Jump 4 times."], "“4 lots of 250 make 1,000.”", [NLJ(0, 1000, 250, [[750, 1000, "+250"]]), _jug(1000, 1000, 250)]),
+    ],
+    "ido": [
+        _read(800, 1000, 200, "“5 marks make 1,000, so each mark is 200 mL.”"),
+        _read(750, 1000, 250),
+        _read(1400, 2000, 200, "“Past 1,000 mL: 1 L and the rest.”"),
+    ],
+    "wedo": [
+        _read(400, 1000, 100), _read(1600, 2000, 200, "“1,000 mL is 1 L. 600 mL more.”"),
+        S(["Pour water into a jug up to 600 mL: count the marks in 200s.", "Stop at the 3rd mark."], ["Draw the jug. Write 200, 400, 600. Shade to 600."], "“Count up the marks to 600.”", [_jug(600, 1000, 200)]),
+        S(["Pour 3 L bottles into a big bowl. Then pour a 300 mL cup.", "3 L is much more."], ["Draw 3 L as 3 bottles of 1,000 mL."], "“3 L is 3,000 mL.”", [CONV("l-ml", [1, 2, 3])]),
+    ],
+    "youdo": [
+        _read(300, 1000, 100), _read(600, 1000, 200),
+        S(["Pour 1 L into a jug with 4 equal parts. Each part is the same."], ["Draw the jug. Split 1,000 into 4 equal parts."], "“1,000 shared into 4 is 250.”", [_jug(0, 1000, 250), NLJ(0, 1000, 250, [[i * 250, i * 250 + 250, "+250"] for i in range(4)])]),
+        _read(500, 1000, 250, "“2 marks of 250 is 500.”"),
+        _read(1800, 2000, 200, "“1 L and 800 mL.”"),
+        S(["Pour water into a jug: count the marks in 250s to 750."], ["Draw the jug. Write 250, 500, 750. Shade to 750."], "“3 marks of 250 is 750.”", [_jug(750, 1000, 250)]),
+        S(["Pour water to half way between 200 and 400.", "Half way between is 300."], ["Draw a line 200 to 400. Mark the middle."], "“Half way between 200 and 400 is 300.”", [_jug(300, 1000, 200), NLJ(200, 400, 100, [[200, 300, "+100"]])]),
+        S(["Fill jug A to 700 mL and jug B to 1 L 200 mL.", "Pour each into the same tall jug. Which is higher?"], ["Write both in mL: 700 and 1,200."], "“Change to the same unit, then compare.”", [_jug(700, 1000, 100), _jug(1200, 2000, 200)]),
+    ],
+    "exit": [_read(750, 1000, 250, "“4 marks make 1,000, so each is 250 mL.”"), _read(1200, 2000, 200, "“1 L and 200 mL.”")],
+}, [
+    dict(intro="In this box we find 3 × 10.", steps=["3 groups of 10.", "Count in 10s: 10, 20, 30."], point="3 tens is 30.",
+         ell="Frame: “3 × 10 = ___.”", tier2="Use 3 rods.", watch="Writing 13. Response: “3 groups of 10. Count in 10s.”", tools=[BUN(30)],
+         support=S(["Put out 3 rods. Count in 10s."], ["Draw 3 sticks of 10."], "“3 tens is 30.”", [BUN(30)])),
+    dict(intro="In this box we read the time.", steps=["The short hand is nearly at 10: still 9.", "The long hand is on 10: 50 minutes.", "Write 9:50."], point="The short hand has not reached 10 yet, so the hour is 9.",
+         ell="Frame: “It is ___ at night.”", tier2="Count in 5s round a clock.", watch="Writing 10:50. Response: “Has the short hand reached 10?”", tools=[CLK("9:50")],
+         support=S(["Set a clock to 9:00. Move the long hand to 10, counting in 5s: 50."], ["Draw the clock. Write the 5s by the numbers."], "“Long hand on 10: 50 minutes.”", [CLK("9:50")])),
+    dict(intro="In this box we add 64 + 29.", steps=["Ones: 4 + 9 = 13. Exchange.", "Tens: 6 + 2 + 1 = 9.", "Write 93."], point="13 ones is 1 ten and 3 ones.",
+         ell="Frame: “64 + 29 = ___.”", tier2="Build with base 10.", watch="Writing 83. Response: “Add the exchanged ten.”", tools=[COL("+", 64, 29)],
+         support=S(["Build 64 and 29. Swap 10 cubes for a rod: 93."], ["Draw sticks and dots. Ring 10 dots."], "“10 ones make 1 ten.”", [BUN(93), COL("+", 64, 29)])),
+    dict(intro="In this box we change 1 kg to grams.", steps=["1 kg is 1,000 g.", "Write 1,000."], point="Kilo means 1,000: 1 kg = 1,000 g.",
+         ell="Frame: “1 kg = ___ g.”", tier2="Hold a 1 kg bag.", watch="Writing 100. Response: “1 kg is 10 lots of 100 g.”", tools=[CONV("kg-g", [1])],
+         support=S(["Put ten 100 g weights on a scale: 1 kg."], ["Draw 10 blocks of 100 g. Count in 100s."], "“10 hundreds make 1,000.”", [CONV("kg-g", [1])])),
+])

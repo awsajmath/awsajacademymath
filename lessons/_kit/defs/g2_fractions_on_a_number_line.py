@@ -202,3 +202,55 @@ finish(L, {
 
 from defs._yb20 import no_slash  # noqa: E402
 no_slash(L)
+
+
+# ---- 27 Nov (player QA gaps): Visual / concrete support card on every problem; tools on every problem; warm-up wording
+from defs._g2gap import S, close_gaps, NLF, FBAR, EQG, ARR, COL, BUN, CLK, PWT  # noqa: E402
+
+STRIP = "Fold a paper strip into equal parts. Lay it on a line from 0 to 1."
+
+
+def _gaps(d, say=None):
+    return S([STRIP.replace("equal parts", f"{d} equal parts"), "Put a finger in each gap and count: " + ", ".join(str(i) for i in range(1, d + 1)) + "."],
+             ["Draw the line. Number each gap, not each mark.", f"{d} gaps: each one is 1 of {d}."],
+             say or "“Count the gaps, not the marks.”", [NLF(1, d), FBAR(d, 1)])
+
+
+def _lines(d):
+    return S([f"Fold a strip into {d} equal parts. Open it.", f"Count the folds inside: {d - 1}."], [f"Draw a line 0 to 1. Draw {d} gaps. Count the lines inside."],
+             f"“{d} parts need {d - 1} lines inside.”", [NLF(1, d), FBAR(d, 0)])
+
+
+close_gaps(L, {
+    "prereq": [
+        S(["Lay the bar on the table. Put a cube on each part.", "Count the cubes: 5."], ["Number each part 1 to 5."], "“Count each part once.”", [FBAR(5, 0)]),
+        S(["Make 7 rods. Share them: 3 rods each, 1 rod left.", "Swap the last rod for 10 cubes: 5 each. 35."], ["Draw a bar of 70. Split it in 2."], "“Half of 60 is 30. Half of 10 is 5. 35.”", [EQG(2, 35), PWT(70, [35, 35])]),
+        S(["Fold a strip into 8. Color 3 parts.", "Count the parts not colored: 5."], ["Draw a bar of 8. Shade 3. Count the rest."], "“3 eighths and 5 eighths make 1 whole.”", [FBAR(8, 3), NLF(1, 8, marks=[0.375])]),
+    ],
+    "ido": [_gaps(4), _gaps(5), _lines(4)],
+    "wedo": [
+        _gaps(3, "“Each gap is 1 third.”"), _gaps(8),
+        S([STRIP.replace("equal parts", "6 equal parts"), "Count 1 gap from 0. Which letter is there?"], ["Draw the line. Number the gaps from 0."], "“1 sixth is 1 gap from 0.”", [NLF(1, 6, marks=[0.1667])]),
+        S(["Fold a strip into 4 equal parts. Lay it on the line.", "The parts do not match the line's parts."], ["Look at each gap. Are they all the same size?"], "“Quarters must be equal parts.”", [NLF(1, 4), FBAR(4, 0)]),
+    ],
+    "youdo": [
+        _gaps(6), _gaps(2, "“2 gaps: each one is 1 half.”"), _gaps(10), _lines(6), _lines(4),
+        S([STRIP.replace("equal parts", "5 equal parts"), "Count 1 gap from 0. Which letter is there?"], ["Draw the line. Number the gaps from 0."], "“1 fifth is 1 gap from 0.”", [NLF(1, 5, marks=[0.2])]),
+        S(["Fold a strip into 6. Lay it on the line.", "Count 5 gaps from 0: that is A."], ["Draw 5 lines inside. Count 5 gaps from 0."], "“5 sixths is 5 gaps from 0.”", [NLF(1, 6, marks=[0.8333]), FBAR(6, 5)]),
+        S(["Put a finger in each gap and count: 5.", "Count the marks: 6. The gaps are the parts."], ["Number the gaps. Ring the marks."], "“Count the gaps, not the marks.”", [NLF(1, 5), FBAR(5, 1)]),
+    ],
+    "exit": [_gaps(4, "“4 gaps: each one is 1 quarter.”"), _lines(5)],
+}, [
+    dict(intro="In this box we find 2 × 8.", steps=["2 groups of 8.", "Double 8: 16."], point="2 × 8 is double 8.",
+         ell="Frame: “2 groups of 8 is ___.”", tier2="Use 2 towers of 8.", watch="Writing 10 (adds). Response: “2 groups of 8.”", tools=[EQG(2, 8)],
+         support=S(["Make 2 towers of 8 cubes. Count all: 16."], ["Draw 2 rows of 8 dots."], "“Double 8 is 16.”", [ARR(2, 8)])),
+    dict(intro="In this box we add 64 + 29.", steps=["Ones: 4 + 9 = 13. Exchange.", "Tens: 6 + 2 + 1 = 9.", "Write 93."], point="13 ones is 1 ten and 3 ones.",
+         ell="Frame: “64 + 29 = ___.”", tier2="Build with base 10.", watch="Writing 83. Response: “Add the exchanged ten.”", tools=[COL("+", 64, 29)],
+         support=S(["Build 64 and 29. Swap 10 cubes for a rod: 93."], ["Draw sticks and dots. Ring 10 dots."], "“10 ones make 1 ten.”", [BUN(93), COL("+", 64, 29)])),
+    dict(intro="In this box we read the time.", steps=["The short hand is between 7 and 8: 7.", "The long hand is on 9: 45 minutes.", "Write 7:45."], point="Count the minutes in 5s to the long hand.",
+         ell="Frame: “It is ___.”", tier2="Count in 5s round a clock.", watch="Writing 8:45. Response: “The short hand has not reached 8.”", tools=[CLK("7:45")],
+         support=S(["Set a clock to 7:00. Move the long hand to 9, counting in 5s."], ["Draw the clock. Write 5, 10, 15 ... by the numbers."], "“Long hand on 9: 45 minutes.”", [CLK("7:45")])),
+    dict(intro="In this box we count the money.", steps=["25, 50.", "60.", "65."], point="Count the biggest coins first, then count on.",
+         ell="Frame: “There are ___ dirhams.”", tier2="Use play coins.", watch="Writing 4. Response: “What is each coin worth?”", tools=[{"k": "coins", "coins": [25, 25, 10, 5]}],
+         support=S(["Use play coins. Count on: 25, 50, 60, 65."], ["Write the total under each coin."], "“Count the value.”", [{"k": "coins", "coins": [25, 25, 10, 5]}])),
+])

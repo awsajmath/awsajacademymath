@@ -214,3 +214,75 @@ exit_swap(L, dict(wide=True, prompt="About how long is a guitar? Circle 1.", wor
         watch="Circling 3 inches. Note it for tomorrow.")))
 # This sheet's exit ticket holds 1 problem: the test-format problem goes first (the other exit problem prints on Extra Practice).
 L["exit"][0], L["exit"][1] = L["exit"][1], L["exit"][0]
+
+
+# ---- 27 Nov (player QA gaps): Visual / concrete support card on every problem; wording and tools for each warm-up box
+from defs._g2gap import S, close_gaps, CLK, EQG, ARR, CNT, NLJ, BUN, CONV  # noqa: E402
+
+
+def _r(start, end, obj="pencil"):
+    return {"k": "ruler", "unit": "in", "length": 6, "start": start, "end": end, "object": obj}
+
+
+FT = {"k": "ruler", "unit": "in", "length": 12, "start": 0, "end": 12, "object": "stick"}
+
+
+def _m(end, obj):
+    return S([f"Lay a real {obj} on an inch ruler. Line its end up with 0.", f"Read the number at the other end: {end}."],
+             [f"Draw the {obj} on a line from 0. Count the inch spaces: 1, 2 ... {end}."], "“Start at 0. Count the spaces.”", [_r(0, end, obj)])
+
+
+def _off(a, b, obj):
+    return S([f"Lay the {obj} on the ruler from {a} to {b}.", f"Count the spaces with a finger: {b - a}. Then slide it to 0 to check."],
+             [f"Draw a line. Jump from {a} to {b}. Count the jumps."], "“Count the spaces, not the last number.”", [_r(a, b, obj), NLJ(0, 6, 1, [[a, b, f"{b - a} in"]])])
+
+
+def _est(ans, obj, say):
+    return S([f"Hold up a 1 inch cube, a 1 foot ruler and a meter stick.", f"Picture them along a {obj}. Which fits {ans.split()[0]} times?"],
+             [f"Draw the {obj}. Mark ruler lengths along it."], say, [FT, CONV("ft-in", [1, 2, 3])])
+
+
+close_gaps(L, {
+    "prereq": [
+        S(["Lay the pencil and the crayon side by side. Line up one end."], ["Draw both. Line up the left ends."], "“Line up the ends. Which goes further?”", [_r(0, 5, "pencil"), _r(0, 3, "crayon")]),
+        S(["Put a finger on the 0 mark of a ruler."], ["Draw a ruler. Ring the 0."], "“We start at 0.”", [_r(0, 1, "stick")]),
+        S(["Show a 1 cm cube and a meter stick side by side."], ["Draw a tiny box for 1 cm and a long bar for 1 m."], "“1 m is 100 cm. It is longer.”", [CONV("m-cm", [1])]),
+    ],
+    "ido": [
+        _m(5, "pencil"),
+        _est("feet", "door", "“Big things: feet. Small things: inches.”"),
+        S(["Lay 12 inch cubes along a ruler. Count: 12."], ["Draw the ruler. Number the inches 1 to 12."], "“1 foot is 12 inches.”", [FT, CONV("ft-in", [1])]),
+    ],
+    "wedo": [
+        _m(3, "crayon"), _m(2, "stick"),
+        _est("7 feet", "door", "“A door is about 7 rulers tall.”"),
+        _off(1, 5, "ribbon"),
+    ],
+    "youdo": [
+        _m(2, "stick"), _m(6, "ribbon"),
+        _est("inches", "pencil", "“Small things: inches.”"),
+        _off(2, 5, "stick"),
+        _est("4 feet", "teacher's desk", "“About 4 rulers long: 4 feet.”"),
+        _est("6 inches", "pencil", "“Half a ruler: 6 inches.”"),
+        _est("3 feet", "guitar", "“About 3 rulers long: 3 feet.”"),
+        _off(1, 6, "pencil"),
+        S(["Lay 2 rulers end to end. Count the inches: 12, 24."], ["Draw 2 bars of 12 inches. Add."], "“Each foot is 12 inches.”", [NLJ(0, 24, 12, [[0, 12, "1 ft"], [12, 24, "1 ft"]]), CONV("ft-in", [1, 2])]),
+    ],
+    "exit": [
+        _est("3 feet", "guitar", "“About 3 rulers long: 3 feet.”"),
+        _m(4, "crayon"),
+    ],
+}, [
+    dict(intro="In this box we read the clock.", steps=["The long hand is on 12: o'clock.", "The short hand is on 3.", "Circle 3 o'clock."], point="Long hand on 12: o'clock.",
+         ell="Frame: “It is ___ o'clock.”", tier2="Move the hands on a clock.", watch="Circling half past 3. Response: “Where is the long hand?”", tools=[CLK("3:00")],
+         support=S(["Set a clock to 3 o'clock, then to half past 3. Compare."], ["Draw both clocks. Ring the long hand."], "“Long hand on 12: o'clock.”", [CLK("3:00")])),
+    dict(intro="In this box we find the even number.", steps=["Make each number in pairs.", "7: 1 is left over. 12: no odd one out.", "Circle 12."], point="Even numbers make pairs with none left.",
+         ell="Frame: “12 is even.”", tier2="Pair up cubes.", watch="Circling 7. Response: “Pair them. Is one left over?”", tools=[CNT(12, 2), CNT(7, 2)],
+         support=S(["Make 7 and 12 with cubes in pairs."], ["Draw dots in pairs. Ring any odd one out."], "“Even: all in pairs.”", [CNT(12, 2)])),
+    dict(intro="In this box we find 3 groups of 4.", steps=["3 groups. 4 in each.", "Count in 4s: 4, 8, 12."], point="3 groups of 4 is 3 × 4 = 12.",
+         ell="Frame: “3 groups of 4 is ___.”", tier2="Make 3 groups of 4 cubes.", watch="Writing 7 (adds). Response: “Count every cube.”", tools=[EQG(3, 4)],
+         support=S(["Put 4 cubes on each of 3 plates. Count in 4s."], ["Draw 3 circles of 4 dots."], "“3 fours is 12.”", [EQG(3, 4), ARR(3, 4)])),
+    dict(intro="In this box we find what makes 100 with 70.", steps=["7 tens and how many tens make 10 tens?", "3 tens: 30."], point="7 + 3 = 10, so 70 + 30 = 100.",
+         ell="Frame: “70 and ___ make 100.”", tier2="Use 10 rods.", watch="Writing 3. Response: “3 tens. Write 30.”", tools=[NLJ(0, 100, 10, [[70, 100, "+30"]])],
+         support=S(["Put out 7 rods. Add rods to make 10: 3 more."], ["Draw a line in 10s. Jump from 70 to 100."], "“7 and 3 make 10.”", [BUN(70)])),
+])
