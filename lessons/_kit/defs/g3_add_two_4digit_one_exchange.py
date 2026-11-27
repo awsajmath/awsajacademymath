@@ -68,8 +68,8 @@ L = dict(
 
 L["warm4"] = [
     calc("8 × 7 =", "56", "Multiplication facts", "fluency"),
-    Wm(wq("Count the money.", coins_svg([100, 50, 25, 5], grade="Grade 3"), "QR {B}"), "QR 1.80",
-       "Count the money: QR 1, 0.50, 0.25, 0.05. QR ___", "Money", "last term"),
+    Wm(wq("Count the money.", coins_svg([100, 50, 25, 5], grade="Grade 3"), "QR {B} and {B} dh"), "QR 1 and 80 dh",
+       "Count the money: QR 1, 50 dh, 25 dh, 5 dh. QR ___ and ___ dh", "Money", "last term"),
     Wm("Circle the greater fraction." + choices(["3/5", "3/8"]), "3/5", "Which is greater, 3/5 or 3/8?", "Fractions", "last week"),
     Wm(wq("What is the value of the 6 in 4,682?", None, "{B}"), "600", "What is the value of the 6 in 4,682?", "Place value", "last month"),
 ]

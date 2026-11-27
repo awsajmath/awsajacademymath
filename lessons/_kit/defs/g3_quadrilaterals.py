@@ -15,7 +15,7 @@ YN = pick("Yes", "No")
 
 WARM4 = [
     calc("9 × 4 =", "36", "Multiplication facts", "fluency"),
-    calc("QR 10 − QR 6.50 =", "QR 3.50", "Money", "last week"),
+    calc("1,000 dh − 650 dh =", "350 dh", "Money", "last week"),
     calc("4 × 5 cm =", "20 cm", "Perimeter of a square", "last month"),
     Wm(big("Round 4,385 to the nearest 100.") + big("{B}"), "4,400", "Round 4,385 to the nearest 100.", "Rounding", "last term"),
 ]

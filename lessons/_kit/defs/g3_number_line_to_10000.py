@@ -172,7 +172,7 @@ L["warm4"] = [
     dict(q=f'Circle the <b>greater</b> fraction.<div class="vis">{fbars([R(8, 3, nb=1, lab=(3, 8)), R(8, 5, nb=1, fill=C2, lab=(5, 8))], unit=150, h=36)}</div>',
          a="5/8", slide="Circle the greater fraction: 3/8 or 5/8.", strand="Fractions", when="last month"),
     dict(q='<p class="big">1 4/6 − 3/6 =</p>', a="1 1/6", slide="1 4/6 − 3/6 = ___", strand="Fractions", when="last week", calc=True),
-    dict(q=f'Find the total.<div class="vis">{coins_svg([100, 50, 25], grade="Grade 3")}</div><p class="frame">QR {BOX}</p>', a="QR 1.75",
-         slide="Find the total: QR 1, 0.50 and 0.25.", strand="Money", when="last term"),
+    dict(q=f'Find the total.<div class="vis">{coins_svg([100, 50, 25], grade="Grade 3")}</div><p class="frame">QR {BOX} and {BOX} dh</p>', a="QR 1 and 75 dh",
+         slide="Find the total: QR 1, 50 dh and 25 dh. QR ___ and ___ dh", strand="Money", when="last term"),
 ]
 L["student_intro"] = "In this lesson we will find what each interval is worth. Then we read numbers on a number line to 10,000."

@@ -1,6 +1,6 @@
 """Grade 5 · End-of-year investigation projects. End-of-year review (G5 W38), custom lesson (no WRM step), CCSS 5.OA.A.1.
 3 small investigations that use the year's math in a real plan: a class party on a budget (money in QR, ×, ÷, −),
-a class survey (a table, fractions and percentages of a total, choosing a graph), and a school garden (area,
+a class survey (a table, fractions of a total, choosing a graph), and a school garden (area,
 perimeter, cost, a growing pattern, and choosing the best rectangle). One routine: ask a question, collect the data,
 organize it, find the answer, explain. Pictures are our own: a survey table and labeled rectangles. Test formats
 practised: multiple choice, True / False with "Explain", multi-step problems with their own working grid.
@@ -15,7 +15,7 @@ BED = rect_lab(6, 4, "m")
 
 WARM4 = [
     calc("25 × 4 =", "100", "Multiplication facts", "fluency"),
-    calc("50% of 60 =", "30", "Pie charts with percentages", "last week"),
+    calc("1/2 of 60 =", "30", "Pie charts with fractions", "last week"),
     Wm(wq("Find the volume. Each cube is 1 cm³.", cuboid(3, 2, 2, s=30)) + fr("{B} cm³"), "12 cm³", "Find the volume of a 3 by 2 by 2 cuboid.", "Volume", "last month"),
     calc("4.2 × 3 =", "12.6", "Multiply decimals", "last term"),
 ]
@@ -48,8 +48,8 @@ L = dict(
              a="for example 2 × 3 × 4 and 1 × 4 × 6", notes="Volume = length × width × height. Many boxes work: 2 × 3 × 4, 1 × 4 × 6, 2 × 2 × 6."),
     ],
     wedo=[
-        dict(wide=True, prompt="24 students chose a sport. What percent chose football?", svg=SURVEY, work=fr("{B}%"), a="50% (12 out of 24 is a half)"),
-        dict(wide=True, prompt="What percent chose basketball?", svg=SURVEY, work=fr("{B}%"), a="25% (6 out of 24 is a quarter)"),
+        dict(wide=True, prompt="24 students chose a sport. What fraction chose football?", svg=SURVEY, work=fr("{B}"), a="1/2 (12 out of 24 is a half)"),
+        dict(wide=True, prompt="What fraction chose basketball?", svg=SURVEY, work=fr("{B}"), a="1/4 (6 out of 24 is a quarter)"),
         dict(prompt="Tiny says: “Most students chose swimming.” Circle True or False. Explain.", work=TF, a="False. Football has the most: 12 students."),
         dict(prompt="Which graph best shows parts of a whole? Circle.", work=mc(["pie chart", "line graph", "table"]), a="a) pie chart"),
     ],
@@ -68,7 +68,7 @@ L = dict(
     ],
     exit=[
         dict(wide=True, prompt="A box is 3 cm long, 2 cm wide and 5 cm tall. Find the volume.", work=fr("{B} cm³"), a="30 cm³"),
-        dict(wide=True, prompt="20 students chose a color. 5 chose red. What percent chose red?", work=fr("{B}%"), a="25%"),
+        dict(wide=True, prompt="20 students chose a color. 5 chose red. What fraction chose red?", work=fr("{B}"), a="1/4"),
     ],
 )
 L["student_intro"] = "In this lesson we will investigate real projects. We plan a party, a survey and a garden."
@@ -80,28 +80,28 @@ L["guide"] = guide(
     dnm="Every answer goes back to the question (enough money? how many packets?). Write the units: QR, m, m², cm³. Explain the choice.",
     model="A project card for each investigation: the question, a table of data, the steps on squared paper, and a sentence answer.",
     avoid="Calculating without a plan. Leaving out the units. One right answer where many work (box designs).",
-    strands=["multiplication facts (fluency)", "pie charts with percentages (last week)", "volume (last month)", "multiply decimals (last term)"],
+    strands=["multiplication facts (fluency)", "pie charts with fractions (last week)", "volume (last month)", "multiply decimals (last term)"],
     checks=["4 × QR 2.50 = QR 10.", "Area of 5 m by 3 m = 15 m².", "6 out of 24 = 1/4."],
     gate="if students cannot multiply money (4 × QR 2.50), stop: use play money notes and coins, then write it as 4 × 2 and 4 × 0.50.",
     vocab=[("investigate", "ask a question and find out the answer"), ("data", "the facts and numbers we collect"), ("budget", "the money we can spend")],
     words=["“What is our question?”", "“What data do we need?”", "“Is there enough money? How do you know?”", "“Is there another answer that works?”"],
     routine="Read the project card. Say the question. Write the data in a table. Plan the steps on the grid. Answer in a sentence with units.",
     route=["Party: cost of juice (×).", "Party: budget left, then pizzas (−, ÷).", "Gift box: many boxes with volume 24.",
-           "Survey: a table, then percents of a total.", "Survey: choose the best graph.", "Garden: area, perimeter, cost, then best shape."],
+           "Survey: a table, then fractions of a total.", "Survey: choose the best graph.", "Garden: area, perimeter, cost, then best shape."],
     ido_watch=["<b>Writes 26.50 (24 + 2.50):</b> “Each student gets 1. How many lots of 2.50?”", "<b>Divides 200 by 35:</b> “Did we spend some money already?”"],
     talk="Partner A reads the project card and says the question. Partner B plans the steps. Both solve and agree on the sentence answer.",
-    wedo_watch=["<b>Writes 12%:</b> “12 out of 24, not out of 100. What fraction is that?”", "<b>Agrees with Tiny:</b> “Which number in the table is the greatest?”"],
+    wedo_watch=["<b>Writes 1/12:</b> “12 is the part. 24 is the whole. What fraction is that?”", "<b>Agrees with Tiny:</b> “Which number in the table is the greatest?”"],
     stuck="Give play money, squared paper and the data table. Do the first step together, then let the student do the next.",
     indep="Check every student's first ★ problem within 2 minutes. Read each project card aloud. Multi-step problems have a grid to plan on.",
     skip="Protect: area, perimeter, cost and the budget check. Leave the plant pattern (★★★ 7) and the best bed (★★★ 8) for students who finish.",
-    exits=["3 × 2 × 5 = 30 cm³.", "5 out of 20 = 25%."],
+    exits=["3 × 2 × 5 = 30 cm³.", "5 out of 20 = 1/4."],
     show="Show 2 garden plans: 3 m × 8 m and 4 m × 6 m. “Both are 24 m². Which needs less fence? Explain.” 4 × 6: 20 m, not 22 m.",
     stems="“Our question is ___.” “I found that ___ because ___.” “There is enough money because ___.”",
     support="Play QR notes and coins, squared paper, cubes, a data table, a multiplication chart.",
 )
 finish_warm(L, WARM4, "Give a multiplication chart for box 1, a bar of 2 parts for box 2, cubes for box 3 and a place value header for box 4.")
 L["learn_guide"] = gd(intro="In this part we learn 3 words: investigate, data and budget.",
-                      point="The table is our data: 24 students in all, 12 chose football. 12 is half of 24, so 50% chose football. Data helps us answer the question.",
+                      point="The table is our data: 24 students in all, 12 chose football. 12 is half of 24, so 1/2 chose football. Data helps us answer the question.",
                       ell="Point to the table: “data”. Hold up QR 200 in play money: “budget”. Echo: “I found that ___.”",
                       student="“I found that half the class chose football.” Choral, partner, alone.",
                       tier2="Give the table with each row in a different color. Ask 1 question per row.",
@@ -130,10 +130,10 @@ attach(L, {
           "Build 24 cubes into different cuboids.", "3 numbers that add to 24. Response: “Volume: multiply the lengths.”", tools=[{"k": "volume", "l": 2, "w": 3, "h": 4}]),
     ],
     "wedo": [
-        N("In this problem we find a percent.", "12 out of 24 is a half. A half is 50%.", ["Total: 24.", "12 is half of 24.", "Half = 50%."], "Frame: “12 out of 24 is 50%.”",
-          "Bar of 24 split in 2.", "Writing 12%. Response: “12 out of 24, not out of 100.”", tools=[DT]),
-        N("In this problem we find a percent.", "6 out of 24 is a quarter. A quarter is 25%.", ["24 ÷ 6 = 4.", "6 is a quarter.", "25%."], "Frame: “6 out of 24 is 25%.”",
-          "Bar of 24 split in 4.", "Writing 6%. Response: “What fraction is 6 out of 24?”", tools=[DT]),
+        N("In this problem we find a fraction of a total.", "12 out of 24 is a half: 1/2.", ["Total: 24.", "12 is half of 24.", "Write 1/2."], "Frame: “12 out of 24 is 1/2.”",
+          "Bar of 24 split in 2.", "Writing 12. Response: “12 students. What fraction of 24 is that?”", tools=[DT]),
+        N("In this problem we find a fraction of a total.", "6 out of 24 is a quarter: 1/4.", ["24 ÷ 6 = 4.", "6 is a quarter.", "Write 1/4."], "Frame: “6 out of 24 is 1/4.”",
+          "Bar of 24 split in 4.", "Writing 1/6. Response: “How many 6s make 24?”", tools=[DT]),
         N("In this problem we check Tiny.", "Football has 12, swimming has 4. The most is football.", ["Find the greatest number: 12.", "That is football.", "Circle False."],
           "Frame: “Most students chose football.”", "Bar chart of the table.", "Circling True. Response: “Which number is the greatest?”",
           tools=[{"k": "barchart", "cats": ["Football", "Basketball", "Swimming", "Tennis"], "vals": [12, 6, 4, 2]}]),
@@ -165,7 +165,7 @@ attach(L, {
     "exit": [
         N("In this problem we find a volume.", "3 × 2 × 5 = 30 cm³.", ["Multiply the 3 lengths."], "Read the question aloud.", "Read aloud; no prompting.",
           "Writing 10 (3 + 2 + 5). Note it.", reveals="Volume of a cuboid."),
-        N("In this problem we find a percent.", "5 out of 20 is a quarter: 25%.", ["20 ÷ 5 = 4: a quarter."], "Read the question aloud.", "Read aloud.",
-          "Writing 5%. Note it.", reveals="Percent of a total."),
+        N("In this problem we find a fraction of a total.", "5 out of 20 is a quarter: 1/4.", ["20 ÷ 5 = 4: a quarter."], "Read the question aloud.", "Read aloud.",
+          "Writing 1/5. Note it.", reveals="Fraction of a total."),
     ],
 })

@@ -10,8 +10,8 @@ GRID = {"k": "grid"}
 
 WARM4 = [
     calc("6 × 8 =", "48", "Multiplication facts", "fluency"),
-    calc("25% of 40 =", "10", "Pie charts with percentages", "last week"),
-    Wm(wq("Circle the greater.") + choices(["0.45", "45%", "equal"]), "equal (0.45 = 45%)", "Which is greater: 0.45 or 45%?", "Percentages", "last month"),
+    calc("1/4 of 40 =", "10", "Pie charts with fractions", "last week"),
+    Wm(wq("Circle the greater.") + choices(["0.45", "0.405", "equal"]), "0.45 (0.450 > 0.405)", "Which is greater: 0.45 or 0.405?", "Decimals", "last month"),
     calc("1/4 + 2/4 =", "3/4", "Add fractions", "last term"),
 ]
 
@@ -70,7 +70,7 @@ L["guide"] = guide(
     dnm="Parentheses first, then × and ÷, then + and −. Line up place values in columns (write 7.5 as 7.50). Estimate before and check after.",
     model="Column methods on squared paper, one digit in each square; parentheses circled in color before starting.",
     avoid="Working left to right without the order of operations. Lining up digits from the left. Skipping the estimate.",
-    strands=["multiplication facts (fluency)", "pie charts with percentages (last week)", "percentages (last month)", "add fractions (last term)"],
+    strands=["multiplication facts (fluency)", "pie charts with fractions (last week)", "compare decimals (last month)", "add fractions (last term)"],
     checks=["7 × 6 = 42.", "400 − 125 = 275.", "In 3 + 4 × 2, multiply first."],
     gate="if students add before they multiply in 3 + 4 × 2, stop: circle the × part in color and do it first, then the rest.",
     vocab=[("parentheses", "( ): do the part inside first"), ("operation", "+, −, × or ÷"), ("estimate", "a close answer to check with")],
@@ -89,7 +89,7 @@ L["guide"] = guide(
     stems="“First I do ___ because ___.” “My estimate is ___.” “My answer is close to my estimate, so ___.”",
     support="Squared paper, a place value header, a multiplication chart, colored pencils for parentheses.",
 )
-finish_warm(L, WARM4, "Give a multiplication chart for box 1, a bar of 4 parts for box 2, a hundred square for box 3 and fraction strips for box 4.")
+finish_warm(L, WARM4, "Give a multiplication chart for box 1, a bar of 4 parts for box 2, a place value chart for box 3 and fraction strips for box 4.")
 L["learn_guide"] = gd(intro="In this part we learn 3 words: parentheses, operation and estimate.",
                       point="The order matters: 3 + 4 × 2 is 3 + 8 = 11, but (3 + 4) × 2 is 7 × 2 = 14. Parentheses tell us what to do first. An estimate tells us if the answer makes sense.",
                       ell="Point to ( ) and say “parentheses”. Students trace them in the air. Echo: “Parentheses first.”",

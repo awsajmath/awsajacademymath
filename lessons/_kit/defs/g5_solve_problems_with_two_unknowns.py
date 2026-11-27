@@ -28,7 +28,7 @@ def sm(one, many, total, n, k=3):
 WARM4 = [
     calc("48 ÷ 6 =", "8", "Division facts", "fluency"),
     Wm(wq("Solve 2x + 3 = 11.") + fr("x = {B}"), "4", "Solve 2x + 3 = 11.", "2-step equations", "last week"),
-    Wm(wq("Find 10% of 350.") + fr("{B}"), "35", "Find 10% of 350.", "Percentages", "last month"),
+    Wm(wq("Find 1/10 of 350.") + fr("{B}"), "35", "Find 1/10 of 350.", "Fractions", "last month"),
     Wm(wq("Round 4.68 to 1 decimal place.") + fr("{B}"), "4.7", "Round 4.68 to 1 decimal place.", "Decimals", "last term"),
 ]
 
@@ -101,7 +101,7 @@ L = dict(
     ],
 )
 L["student_intro"] = "In this lesson we will find 2 unknowns. We draw a bar for each one, make the bars equal, then divide."
-finish_warm(L, WARM4, "Give a multiplication chart for box 1, cups and counters for box 2, a 100 bar in 10 parts for box 3 and a number line from 4.6 to 4.7 for box 4.")
+finish_warm(L, WARM4, "Give a multiplication chart for box 1, cups and counters for box 2, a bar of 10 parts for box 3 and a number line from 4.6 to 4.7 for box 4.")
 
 L["guide_src"] = "Guide D · WRM Y6 · Spring · Block 2 · Step 10 · Solve problems with two unknowns"
 L["guide_url"] = "https://drive.google.com/file/d/19GEkVuYkKam_1SVcMyIH_A0QyAzZWkpW/view"
@@ -110,7 +110,7 @@ L["guide"] = guide(
     dnm="do not halve the sum while the bars are unequal: take the difference away first. In “a is 5 more than b”, the a bar is the longer one.",
     model="2 bars lined up on the left, the extra part (the difference) in orange, a brace with the sum. Paper strips to cut and fold.",
     avoid="Formal simultaneous equations and elimination on paper; skipping the bar on the harder problems.",
-    strands=["division facts (fluency)", "2-step equations (last week)", "percentages (last month)", "decimals (last term)"],
+    strands=["division facts (fluency)", "2-step equations (last week)", "fractions of amounts (last month)", "decimals (last term)"],
     checks=["12 in 2 equal parts is 6.", "a is 5 more, so the a bar is longer.", "3d + 2 = 32, so d = 10."],
     gate="if students cannot see that the 2 bars share 1 total, stay here. Build each bar with cubes and line them up before any calculation.",
     vocab=[("sum", "the total when we add"), ("difference", "how much more one number is than the other"), ("unknown", "a number we must find")],

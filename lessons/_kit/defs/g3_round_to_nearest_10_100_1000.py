@@ -200,8 +200,8 @@ L["warm4"] = [
          slide="Write the time.", strand="Time", when="last term", calc=False),
     dict(q=f'Count the sides in all.<div class="vis">{polygon(5, r=44)}{polygon(8, r=44)}</div><p class="frame">{BOX} sides</p>', a="13 sides (5 + 8)",
          slide="A pentagon and an octagon. How many sides in all? ___ sides", strand="Geometry", when="last month", calc=False),
-    dict(q=f'Find the total.<div class="vis">{coins_svg([100, 50, 25, 5], grade="Grade 3")}</div><p class="frame">QR {BOX}</p>', a="QR 1.80",
-         slide="Find the total: QR 1, 0.50, 0.25 and 0.05. QR ___", strand="Money", when="last week", calc=False),
+    dict(q=f'Find the total.<div class="vis">{coins_svg([100, 50, 25, 5], grade="Grade 3")}</div><p class="frame">QR {BOX} and {BOX} dh</p>', a="QR 1 and 80 dh",
+         slide="Find the total: QR 1, 50 dh, 25 dh and 5 dh. QR ___ and ___ dh", strand="Money", when="last week", calc=False),
 ]
 L["student_intro"] = "In this lesson we will round 4-digit numbers to the nearest 10, 100 or 1,000. We check a different digit each time."
 L["guide"]["Warm-up"] = "<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: multiply, time, shapes, money.</p>"

@@ -13,7 +13,7 @@ NET = lambda k, c=70: net(k, cell=c)
 
 WARM4 = [
     calc("48 ÷ 6 =", "8", "Division facts", "fluency"),
-    Wm(wq("Find 25% of 80.") + fr("25% of 80 = {B}"), "20", "Find 25% of 80.", "Percentages", "last week"),
+    Wm(wq("Find 1/4 of 80.") + fr("1/4 of 80 = {B}"), "20", "Find 1/4 of 80.", "Fractions", "last week"),
     Wm(wq("a = 4. Find the value of 3a + 2.") + fr("3a + 2 = {B}"), "14", "a = 4. Find the value of 3a + 2.", "Algebra", "last month"),
     Wm(wq("Find the mean of 4, 6 and 8.") + fr("The mean is {B}."), "6", "Find the mean of 4, 6 and 8.", "Statistics", "last term"),
 ]
@@ -90,7 +90,7 @@ L["guide"] = guide(
     dnm="The right number of faces is not enough: the faces must be arranged so they fold with no overlap and no gap. Count first, then fold in your head.",
     model="Real cut-out nets folded in front of the class, then nets drawn on a square grid beside the 3D shape they make.",
     avoid="Naming a shape from 1 face only. Saying any 6 squares make a cube.",
-    strands=["division facts (fluency)", "percentages (last week)", "algebra (last month)", "statistics (last term)"],
+    strands=["division facts (fluency)", "fractions of amounts (last week)", "algebra (last month)", "statistics (last term)"],
     checks=["A cube has 6 faces.", "Point to the triangular prism.", "The faces of a cube are squares."],
     gate="if students cannot name the faces of a cube, prism and pyramid, stop: hold up real solids and trace each face with a finger, naming its shape.",
     vocab=[("net", "a flat shape that folds to make a 3D shape"), ("face", "a flat surface of a 3D shape"), ("prism", "a 3D shape with the same face at each end")],
@@ -110,7 +110,7 @@ L["guide"] = guide(
     stems="“The net of a ___ has ___ and ___.” “I know this net makes a ___ because ___.”",
     support="Real 3D shapes, cut-out nets to fold, squared paper, scissors.",
 )
-finish_warm(L, WARM4, "Give a multiplication chart for box 1, a hundred square (100%) for box 2, letter cubes for box 3 and counters for box 4.")
+finish_warm(L, WARM4, "Give a multiplication chart for box 1, a bar of 4 parts for box 2, letter cubes for box 3 and counters for box 4.")
 L["learn_guide"] = gd(intro="In this part we learn 3 words: net, face and prism.",
                       point="A cube has 6 square faces, so its net has 6 squares. When the net folds, each square becomes 1 face of the cube.",
                       ell="Fold a real net while saying “face” for each square. Students echo: “The net of a cube has 6 squares.”",
