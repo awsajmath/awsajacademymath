@@ -61,3 +61,6 @@ A teacher on a Promethean board moves smoothly through a lesson. The current pro
 1. ~~Approve this plan and its order.~~ Approved (27 Nov, "do everything as recommended").
 2. ~~Start date for the Fable audit~~ After the weekly usage reset, about 3 Dec, once stage 0 is live (recommended, accepted).
 3. Skim the top 10 planned-tool specs (stage 1b) before Fable sees them.
+
+## Change of plan (Tim, 27 Nov): "I am not going to use fable for now we will implement this redesign of tools- UI/UX here in opus 5.5."
+Opus 5.5 does the whole redesign: the chosen layout is **A+ (Calm stage with tabs)** — mockups/a2.html — and the chosen tool style is **Touch + Context (W + Y)** with step-by-step help, recolouring and drawing on tools — tool-looks/ and TOOL_DESIGN.md / TOOL_AUDIT.md. Order: (1) Tim confirms the WY tool mockup; (2) build the A+ container, menu/toolbar, tabbed deck, placements, focus, contents and dark mode into lessons/player behind a setting, with the journeys/tests as regression; (3) build the shared tool template + help system and rebuild tools in waves (most-used first), then the planned tools; (4) Tim trials on the Promethean; (5) publish through the gate. The prep pack (README, JOURNEYS, RUBRIC, QUESTIONS) is reused for our own multi-pass teacher audits; Fable stays optional for a later review.
