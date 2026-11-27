@@ -5,7 +5,7 @@ and its Guide D teaching guide (Curriculum Hub). Pictures are redrawn: a row of 
 part-whole models. Flexible partition: the parts need not be one column each (0.73 = 0.6 + 0.13)."""
 from lessons import choices
 from defs._yb13 import dpv, pw, strip, eqs, bubble, hstack, finish, sheet_guide, warm_guide, _gd
-from defs._g4_fractions_b import col
+from defs._g4_fractions_b import col, xeq as _xeq
 
 PV = lambda d: {"k": "pvchart", "cols": ["O", "t", "h"], "digits": d}
 PW = lambda w, p: {"k": "partwhole", "whole": w, "parts": p}
@@ -25,7 +25,7 @@ L = dict(
         dict(q=f'Write the number.<div class="vis">{dpv([2, 0, 6], cw=120, r=14, short=True)}</div><div class="vis">{eqs("{B}", fs=40)}</div>', a="2.06",
              slide="2 ones, 0 tenths, 6 hundredths = ___", strand="Decimals", when="last week"),
         dict(q='<p class="big">456 + 238 =</p>', a="694", slide="456 + 238 = ___", strand="Add and subtract", when="last term", calc=True),
-        dict(q=f'Find 1/4 of 20.<div class="vis">{eqs("1/4 of 20 = {B}", fs=40)}</div>', a="5", slide="Find 1/4 of 20.", strand="Fractions", when="last month"),
+        dict(q=f'Find 1/4 of 20.<div class="vis">{_xeq([(1, 4), "of 20 =", "box"], fs=40)}</div>', a="5", slide="Find 1/4 of 20.", strand="Fractions", when="last month"),
     ],
     prereq=[
         dict(q=f'Complete.<div class="vis">{pw("68", ["60", None], r=40, gap=30, fs=30)}</div>', a="8", slide="68 = 60 + ___"),
@@ -173,5 +173,62 @@ finish(L, {
              watch="The same way twice. Response: “Move 1 tenth.”", reveals="Partitions flexibly.", tools=[PV("0.62")]),
         dict(intro="Find the missing number.", point="0.91 = 0.7 + 0.21.", ell="Frame: “0.7 and ___ make 0.91.”", tier2="Allow a hundred grid.",
              watch="Writing 0.2. Response: “Check: 0.7 + 0.2 = 0.9.”", reveals="Exchanges a tenth for hundredths.", tools=[DG(70, 21)]),
+    ],
+})
+
+# ---------- 27 Nov gap fix: warm-up box notes, a support card on every problem (defs/_g3gap.py)
+from defs._g3gap import done, S, W, wmul, wadd, PVD, DG, PW, ARR, EG  # noqa: E402
+
+
+def split(whole, part, other, extra=None):
+    """support card: whole = part + other (hundredths), exchanging a tenth when needed."""
+    hw, hp = round(float(whole) * 100), round(float(part) * 100)
+    t, h = divmod(hw, 10)
+    st = [f"Build {whole} with counters: {t} tenths and {h} hundredths."]
+    st.append(f"Take {part} as the first part. Count what is left: {other}.")
+    return S(st, [f"Shade {hw} squares of a hundred square.", f"Ring {hp} squares for the first part. Count the rest: {hw - hp} hundredths = {other}."],
+             "“The parts change. The whole stays the same.”", [PVD(whole), DG(hp, hw - hp), PW(whole, [part, "?"])], extra)
+
+
+done(L, warm=[
+    wmul(8, 4),
+    W("In this box we write 2 ones, 0 tenths, 6 hundredths.", ["Write each digit in its column: 2, 0, 6.", "0 tenths: write 0 to hold the place.", "2.06."],
+      "A 0 holds an empty place.", "Frame: “The number is ___.”", "Put counters in an O t h chart: 2, 0, 6.",
+      "Writing 2.6. Response: “There are 0 tenths. Write a 0 to hold the place.”", [PVD("2.06")],
+      S(["Put 2 one counters and 6 hundredth counters in a chart.", "The tenths column is empty: write 0."], ["Draw the O t h chart. Write 2, 0, 6.", "Read: 2.06."], "“0 tenths still needs a 0.”", [PVD("2.06")])),
+    wadd(456, 238),
+    W("In this box we find 1 quarter of 20.", ["Share 20 into 4 equal groups.", "Each group has 5.", "1 quarter of 20 is 5."],
+      "1 quarter means 1 of 4 equal parts.", "Frame: “1 quarter of 20 is ___.”", "Share 20 counters into 4 cups.",
+      "Writing 16 or 80. Response: “Share 20 into 4 equal groups. How many in 1 group?”", [EG(4, 5, 20)],
+      S(["Share 20 counters into 4 cups, one at a time.", "Count one cup: 5."], ["Draw a bar of 20 in 4 equal parts.", "Each part is 5."], "“1 quarter is 1 of 4 equal parts.”", [EG(4, 5, 20), ARR(4, 5, showTotal=True)])),
+], sup={
+    "prereq": [
+        S(["Build 68 with 6 tens and 8 ones.", "Take away the 6 tens (60). 8 ones are left."], ["Draw a part-whole model: 68 = 60 + ?.", "The ones are 8."], "“68 is 60 and 8.”", [PW(68, [60, "?"])]),
+        S(["Build 0.73 with 7 tenth counters and 3 hundredth counters.", "Count the tenth counters: 7."], ["Write 0.73 in the O t h chart.", "The 7 is in the tenths."], "“0.73 has 7 tenths.”", [PVD("0.73")]),
+        S(["Shade 0.73 on a hundred square: 7 columns and 3 squares.", "Count every small square: 73 hundredths."], ["7 columns of 10 is 70. 3 more: 73.", "Write 73 hundredths."], "“7 tenths is 70 hundredths. 3 more is 73.”", [DG(73)]),
+    ],
+    "ido": [split("0.73", "0.7", "0.03"), split("0.73", "0.6", "0.13", "1 tenth and 3 hundredths is 13 hundredths."), split("0.73", "0.5", "0.23", "2 tenths and 3 hundredths is 23 hundredths.")],
+    "wedo": [
+        split("0.35", "0.3", "0.05", "Then try 0.2 + ?: 1 tenth and 5 hundredths are left, 0.15."),
+        split("0.52", "0.5", "0.02", "Then try 0.51 + 0.01."),
+        S(["Build 3.06: 3 ones, 0 tenths, 6 hundredths.", "3 and 0.06 are already there. The tenths part is 0."], ["Write 3.06 in the chart.", "The tenths column is empty: 0."], "“No tenths: the missing part is 0.”", [PVD("3.06")]),
+        split("0.68", "0.6", "0.08", "For 0.68 = 0.15 + ?, ring 15 squares: 53 are left."),
+    ],
+    "youdo": [
+        split("0.85", "0.7", "0.15"), split("0.85", "0.4", "0.45"),
+        split("0.74", "0.7", "0.04", "Then try 0.6 + 0.14."),
+        split("0.47", "0.4", "0.07", "For 0.3 + ?, 1 tenth and 7 hundredths are left: 0.17."),
+        S(["Build 0.25. Take 0.1: 15 hundredths are left.", "Build 0.73. Take 0.5: 23 hundredths are left."], ["Shade 25 squares. Ring 10. Count the rest.", "Shade 73 squares. Ring 50. Count the rest."],
+          "“Take away the part you know.”", [DG(10, 15), DG(50, 23)]),
+        S(["Build 0.86. Take away 0.16: 7 tenths are left.", "Build 0.95. Take away 0.7: 25 hundredths are left."], ["Shade 86 squares. Ring 16. Count the rest.", "Shade 95 squares. Ring 70. Count the rest."],
+          "“Take away the part you know.”", [DG(16, 70), DG(70, 25)]),
+        S(["Build 1.53: 1.1 is 1 one and 1 tenth. 0.03 is 3 hundredths. 4 tenths are left: 0.4.", "Build 2.78: take 1 and 0.08. 1 one and 7 tenths are left: 1.7."], ["Write each number in the O t h chart.", "Cross out the parts you know. Read what is left."],
+          "“Take away the parts you know.”", [PVD("1.53"), PVD("2.78")]),
+        S(["Build Tiny's parts: 0.4, 0.01, 0.07. Count: 0.48.", "0.57 needs 5 tenths: 0.4 + 0.1 + 0.07."], ["Shade 0.57 on a hundred square: 5 columns and 7.", "Ring 4 columns, 1 column, 7 squares."],
+          "“0.01 is 1 hundredth. 0.1 is 1 tenth.”", [DG(40, 17), PVD("0.57")]),
+    ],
+    "exit": [
+        split("0.62", "0.6", "0.02", "Then try 0.5 + 0.12."),
+        split("0.91", "0.7", "0.21"),
     ],
 })

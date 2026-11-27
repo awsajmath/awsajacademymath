@@ -204,3 +204,68 @@ attach(L, {
     ],
 })
 keep_amounts(L)
+
+# ---------- 27 Nov gap fix: warm-up box notes, a support card and tools on every problem (defs/_g3gap.py)
+from defs._g3gap import done, S, W, wmul, wsub, wdiv, SH, ANG, GRID  # noqa: E402
+
+TS = lambda *n: SH(*n, show=("sides", "angles"))
+MEAS = "Measure each side with a ruler or a strip of paper. Mark equal sides with the same tick."
+
+
+def kind(name, shape, why):
+    """support card: name a triangle by its sides (or angles)."""
+    return S([f"Make the triangle with straws.", MEAS, f"{why} It is {name}."],
+             ["Trace the triangle. Mark equal sides with ticks, and a right angle with a small square.", "Read the marks: 3 ticks the same, 2 the same, or none."],
+             "“Equilateral: 3 equal sides. Isosceles: 2 equal sides. Scalene: no equal sides.”", [TS(shape)])
+
+
+def sides(a, b, d):
+    s = sorted([a, b, d])
+    n = "equilateral" if a == b == d else "isosceles" if len(set([a, b, d])) == 2 else "scalene"
+    return S([f"Cut 3 straws: {a} cm, {b} cm and {d} cm. Make the triangle.", "Lay the straws side by side. Which are the same length?", f"It is {n}."],
+             [f"Draw 3 lines: {a} cm, {b} cm, {d} cm.", "Put a tick on equal lengths."], "“Count the equal sides.”", [TS({"equilateral": "equilateral triangle", "isosceles": "isosceles triangle", "scalene": "scalene triangle"}[n])])
+
+
+TRI = S(["Make each shape with straws or string.", "A triangle has 3 straight sides and is closed. Curved sides or a gap: not a triangle."], ["Trace each shape. Tick each straight side.", "Check: 3 straight sides, no gaps."],
+        "“3 straight sides, closed.”", [SH("triangle", "square")])
+
+done(L, warm=[
+    wmul(8, 4),
+    wsub(500, 275, "dh"),
+    W("In this box we find the perimeter of a square with sides of 5 cm.", ["A square has 4 equal sides.", "5 + 5 + 5 + 5.", "20 cm."],
+      "Perimeter is all the way round. A square has 4 equal sides.", "Frame: “The perimeter is ___ cm.”", "Make a square with 4 straws of 5 cm.",
+      "Writing 5 or 25. Response: “How many sides? Add them all.”", [GRID(5, 5)],
+      S(["Make a square with 4 straws of 5 cm.", "Lay them end to end: 20 cm."], ["Draw the square. Write 5 on every side.", "Count in 5s: 20."], "“4 equal sides.”", [GRID(5, 5)])),
+    wdiv(24, 3),
+], sup={
+    "prereq": [
+        S(["Make a triangle with 3 straws.", "Count the straws: 3."], ["Trace it. Tick each side: 3.", "Tri means 3."], "“A triangle has 3 sides.”", [SH("triangle")]),
+        S(["Fold a paper corner: a right angle.", "Put it in the angle. It fits: yes."], ["Draw a small square in the corner.", "A square corner is a right angle."], "“A right angle is a square corner.”", [ANG(90)]),
+        S(["Make a square with 4 straws.", "Count the corners: 4 vertices."], ["Draw a square. Put a dot on each corner.", "4 dots."], "“A vertex is a corner.”", [SH("square", show=("vertices",))]),
+    ],
+    "ido": [
+        TRI,
+        kind("isosceles", "isosceles triangle", "2 sides are the same length."),
+        kind("scalene", "scalene triangle", "7 cm, 5 cm and 4 cm: no sides are the same."),
+    ],
+    "wedo": [
+        S(["Make the triangle with straws. Turn it upside down.", "It still has 3 equal sides: an equilateral triangle."], ["Trace it. Turn the paper.", "The sides do not change when it turns."], "“Turning a shape does not change it.”", [TS("equilateral triangle")]),
+        S(["Make the triangle with straws.", "Test the corners: 1 right angle. Measure the sides: 2 are equal."], ["Trace it. Draw a small square in the right angle. Tick the 2 equal sides.", "Right-angled and isosceles."], "“Name it by its angle and by its sides.”", [TS("right triangle")]),
+        S(["Make each triangle with straws.", MEAS, "Sort them into equilateral, isosceles and scalene."], ["Trace each triangle. Tick equal sides.", "Write each letter in its group."], "“Count the equal sides.”", [TS("scalene triangle", "equilateral triangle", "isosceles triangle", "right triangle")]),
+        S(["Put a paper corner on the grid. Draw along its 2 edges.", "Join the ends with a straight line."], ["Use the grid lines for the square corner.", "Draw a small square in the right angle."], "“Use the grid lines to make a square corner.”", [GRID(10, 6)]),
+    ],
+    "youdo": [
+        S(["Make each shape with straws or string.", "Keep the ones with 3 straight sides that are closed."], ["Trace each shape. Tick each straight side.", "Circle the ones with 3 straight sides."], "“3 straight sides, closed.”", [SH("scalene triangle", "equilateral triangle", "square", "right triangle")]),
+        kind("equilateral", "equilateral triangle", "All 3 sides are the same length."),
+        sides(6, 6, 4),
+        S(["Make the shape with 2 straws and a bent pipe cleaner.", "One side bends: it is curved, not straight."], ["Trace it. Tick the straight sides: only 2.", "A triangle needs 3 straight sides."], "“Triangle sides are straight.”", [SH("triangle")]),
+        S(["Make each triangle with straws.", MEAS, "Keep the ones with exactly 2 equal sides."], ["Trace each triangle. Tick equal sides.", "3 equal sides is equilateral, not isosceles."], "“Isosceles: exactly 2 equal sides.”", [TS("isosceles triangle", "scalene triangle", "right triangle", "equilateral triangle")]),
+        S(["Make the shape with 3 straws, leaving a gap.", "It is not closed: not a triangle."], ["Trace it. Find the gap.", "Join the gap to make it a triangle."], "“A triangle is closed.”", [SH("triangle")]),
+        S(["Put a paper corner on the grid. Draw along its edges.", "Join the ends. Do it again with a different size."], ["Use the grid lines for each square corner.", "Make the 2 triangles different sizes."], "“Each one needs one square corner.”", [GRID(12, 6)]),
+        S(["Use 2 straws of the same length and 1 different straw.", "Make the triangle and trace it."], ["Draw the triangle on the grid.", "Mark the 2 equal sides with ticks."], "“2 equal sides: mark them.”", [GRID(10, 6)]),
+    ],
+    "exit": [
+        sides(7, 4, 5),
+        S(["Make a shape with 2 straws and a bent pipe cleaner.", "One side is curved: not a triangle."], ["Draw it. Tick the straight sides: only 2.", "A triangle needs 3 straight sides."], "“Triangle sides are straight.”", [SH("triangle")]),
+    ],
+})

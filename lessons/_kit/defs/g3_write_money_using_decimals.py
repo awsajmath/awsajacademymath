@@ -192,3 +192,67 @@ attach(L, {
           "Writing QR 9.4. Note it.", reveals="Puts 4 dh in the hundredths."),
     ],
 })
+
+# ---------- 27 Nov gap fix: warm-up box notes, a support card and tools on every problem (defs/_g3gap.py)
+from defs._g3gap import done, S, W, wmul, PV, DG, NL, CLK, MON  # noqa: E402
+
+C4 = ["T", "O", "t", "h"]
+PVM = lambda x: PV(str(x), C4)
+
+
+def wm(r, d, extra=None):
+    """support card: write QR r and d dh as a decimal."""
+    x = f"{r}.{d:02d}"
+    return S([f"Make QR {r} and {d} dh with play money.", "Put the riyals in the ones (and tens). Put the dirhams after the point: 100 dh make QR 1, so 1 dh is 1 hundredth.", f"QR {x}."],
+             [f"Draw a T O t h chart. Write {r} before the point and {d:02d} after it.", "Dirhams always take 2 places after the point."], "“Riyals, point, then 2 places of dirhams.”", [PVM(x), DG(d)], extra)
+
+
+def cnt(bills, coins):
+    r, d = sum(bills), sum(coins)
+    return S(["Lay the notes in one row and the coins in another.", f"Count the notes: QR {r}. Count the coins: {d} dh.", f"Write QR {r}.{d:02d}."],
+             [f"Draw a T O t h chart. Write {r} before the point and {d:02d} after it.", "2 places after the point for the dirhams."], "“Riyals, point, dirhams.”", [MON(bills, coins), PVM(f"{r}.{d:02d}")])
+
+
+done(L, warm=[
+    wmul(6, 9),
+    W("In this box we write 7 tenths as a decimal.", ["Tenths are the first place after the point.", "0 ones, 7 tenths.", "0.7."],
+      "7 tenths is 0.7.", "Frame: “7 tenths is 0.___.”", "Shade 7 of 10 parts on a tenths strip.",
+      "Writing 7.0 or 0.07. Response: “1 place after the point is tenths.”", [DG(7, grid=10)],
+      S(["Fold a strip into 10 parts. Shade 7.", "7 tenths."], ["Draw an O t chart: 0, 7.", "Read: 0.7."], "“7 tenths is 0.7.”", [DG(7, grid=10)])),
+    W("In this box we find the minutes in 1 hour.", ["The minute hand goes all the way round once.", "Count in 5s: 5, 10 … 60.", "60 minutes."],
+      "1 hour is 60 minutes.", "Frame: “1 hour is ___ minutes.”", "Count in 5s round a real clock.",
+      "Writing 100 or 12. Response: “Count the minutes round the clock in 5s.”", [CLK("3:00", "4:00")],
+      S(["Turn the minute hand of a real clock once round.", "Count in 5s: 60."], ["Draw a clock face. Write 5, 10 … by each number.", "The last one is 60."], "“1 hour is 60 minutes.”", [CLK("3:00", "4:00")])),
+    W("In this box we round 345 to the nearest 10.", ["345 is between 340 and 350.", "The ones digit is 5: halfway rounds up.", "350."],
+      "Find the 2 tens on each side. 5 or more rounds up.", "Frame: “345 rounds to ___.”", "Use a number line from 340 to 350.",
+      "Writing 340. Response: “345 is exactly halfway. Halfway rounds up.”", [NL(340, 350, 1, labels="ends", marks=[345])],
+      S(["Make a floor line from 340 to 350. Stand on 345: the middle.", "Halfway rounds up: 350."], ["Draw the line. Mark the halfway 345.", "Halfway goes to the next ten."], "“Halfway rounds up.”", [NL(340, 350, 1, labels="ends", marks=[345])])),
+], sup={
+    "prereq": [
+        S(["Put 4 coins of 25 dh next to a QR 1 note.", "They are worth the same: 100 dh."], ["Draw the note. Write = 100 dh.", "25 + 25 + 25 + 25 = 100."], "“100 dirhams make 1 riyal.”", [MON([1], []), MON([], [25, 25, 25, 25])]),
+        S(["Shade 45 small squares on a hundred square.", "45 hundredths: 0.45."], ["Write 0, 4, 5 in an O t h chart.", "Read: 0.45."], "“45 hundredths is 0.45.”", [DG(45)]),
+        S(["Put 3 tenth counters and 2 hundredth counters in a chart.", "Read: 0.32."], ["Draw the O t h chart: 0, 3, 2.", "Read: 0.32."], "“3 tenths and 2 hundredths is 0.32.”", [PVM("0.32")]),
+    ],
+    "ido": [
+        cnt([1, 1, 1], [25, 10, 10]),
+        S(["The hundred square is QR 1. Shade 45 small squares: 45 dh.", "45 of 100: 45 hundredths of QR 1."], ["Write 0, 4, 5 in the chart.", "QR 0.45."], "“1 dirham is 1 hundredth of a riyal.”", [DG(45)]),
+        wm(2, 5, "5 dh is 0 tenths and 5 hundredths: QR 2.05, not QR 2.5."),
+    ],
+    "wedo": [
+        cnt([10, 5], [50, 25, 10, 5]),
+        S(["Make QR 8 and 60 dh: QR 8.60. Make QR 8 and 6 dh: QR 8.06.", "60 dh and 6 dh are different."], ["Write both in the T O t h chart.", "6 dh is 0 tenths and 6 hundredths."], "“Dirhams take 2 places.”", [PVM("8.60"), PVM("8.06")]),
+        S(["Make a floor line from QR 0 to QR 1 in steps of 10 dh.", "Count the steps to the arrow: 7 steps of 10 dh = 70 dh."], ["Draw the line. Write 10 dh, 20 dh … under each mark.", "70 dh = QR 0.70."], "“Each step is 10 dh.”", [NL(0, 1, 0.1, labels="all", decimals=2, marks=[0.7])]),
+        wm(1, 1, "1 dh is 1 hundredth: QR 1.01, not QR 1.1 (that is 10 dh)."),
+    ],
+    "youdo": [
+        cnt([5, 1], [50, 10, 1, 1]),
+        S(["Make QR 4 and 38 dh, then QR 12 and 9 dh.", "Write each with 2 places after the point: 4.38 and 12.09."], ["Write both in the T O t h chart.", "9 dh is 0 tenths and 9 hundredths."], "“Dirhams take 2 places.”", [PVM("4.38"), PVM("12.09")]),
+        S(["The hundred square is QR 1. Count the shaded small squares: 76.", "76 dh = QR 0.76."], ["Write 0, 7, 6 in the chart.", "Read: QR 0.76."], "“1 dirham is 1 hundredth.”", [DG(76)]),
+        wm(7, 40),
+        S(["Make 25 dh with coins.", "Write it 2 ways: 25 dh and QR 0.25. Check each card."], ["Shade 25 squares on a hundred square.", "Circle the cards that match."], "“25 dh is 25 hundredths of QR 1.”", [DG(25), MON([], [25])]),
+        S(["Make QR 6 with notes: QR 5 and QR 1.", "Make 46 dh with coins: 25, 10, 10, 1."], ["Draw the notes and coins.", "Write QR 6.46 under them."], "“Notes for riyals, coins for dirhams.”", [MON([5, 1], [25, 10, 10, 1])]),
+        S(["Lay a QR 5 note and 3 coins of 25 dh: QR 5.75.", "Add a 50 dh coin: 75 + 50 = 125 dh = QR 1 and 25 dh. QR 6.25."], ["Draw the money. Count on: 5.25, 5.50, 5.75, 6.25.", "Write QR 6.25."], "“100 dh make 1 more riyal.”", [MON([5], [25, 25, 25, 50]), PVM("6.25")]),
+        S(["Take 3 coins of 50 dh.", "Count: 50, 100, 150 dh = QR 1.50."], ["Draw 3 circles of 50 dh.", "Write the total: QR 1.50."], "“3 coins of 50 dh make 150 dh.”", [MON([], [50, 50, 50])]),
+    ],
+    "exit": [wm(6, 30), wm(9, 4, "4 dh is 0 tenths and 4 hundredths: QR 9.04.")],
+})

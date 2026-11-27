@@ -204,3 +204,45 @@ for p, g in zip(L["exit"], [
         watch="Writing 100 or 1. Note who for tomorrow.", reveals="Knows 1 thousand is 10 hundreds."),
 ]): p["guide"] = g
 finish(L)
+
+# ---------- 27 Nov gap fix: warm-up box notes, a support card on every problem (defs/_g3gap.py)
+from defs._g3gap import done, S, W, wmul, wadd, subcol, PV, COL, FB, MON, BAR  # noqa: E402
+
+done(L, warm=[
+    wmul(9, 6),
+    W("In this box we count QR 1, QR 1, 50 dh and 10 dh.", ["Count the notes: QR 2.", "Count the coins: 50, 60 dh.", "QR 2 and 60 dh."],
+      "Count the notes, then the coins.", "Frame: “QR ___ and ___ dh.”", "Give play money: 2 QR 1 notes, 50 dh and 10 dh.",
+      "Writing 62. Response: “Read the number on each note and coin.”", [MON([1, 1], [50, 10])],
+      S(["Lay the notes, then the coins.", "Notes: QR 2. Coins: 50, 60 dh."], ["Draw the notes and coins.", "Write QR 2 and 60 dh."], "“Notes first, then coins.”", [MON([1, 1], [50, 10])])),
+    W("In this box we find the fraction equal to 1.", ["1 whole is all the parts.", "6 sixths is all 6 parts.", "6/6 = 1."],
+      "When the numerator and denominator are the same, the fraction is 1 whole.", "Frame: “6 sixths is 1 whole.”", "Fold a strip into 6. Shade all 6.",
+      "Circling 1/6. Response: “1 sixth is 1 part. How many parts fill the whole?”", [FB(6, 6)],
+      S(["Fold a strip into 6 parts. Shade all 6.", "The whole strip is shaded: 1."], ["Draw 3 bars: 5, 6 and 1 sixths shaded.", "Only 6/6 fills the bar."], "“All the parts make 1 whole.”", [FB(6, 6)])),
+    wadd(3648, 1275),
+], sup={
+    "prereq": [
+        subcol(457, 128),
+        S(["Count 10 cubes. Snap them into a ten rod.", "10 ones make 1 ten."], ["Draw 10 dots. Ring them: 1 ten.", "Write 10 ones = 1 ten."], "“10 ones make 1 ten.”", [PV(10, ["T", "O"])]),
+        S(["Count 10 hundred flats.", "Stack them: the same as 1 thousand cube."], ["Draw 10 hundreds in the chart.", "Ring them: 1 thousand."], "“10 hundreds make 1 thousand.”", [PV(1000, ["Th", "H", "T", "O"])]),
+    ],
+    "ido": [subcol(4154, 1522), subcol(8229, 6145), subcol(6472, 1238)],
+    "wedo": [
+        subcol(7346, 2125),
+        subcol(5283, 1264),
+        S(["Build 1,364. Take away 630: 6 tens from 6 tens, 3 hundreds from 3 hundreds? Not enough: exchange 1 thousand.", "13 hundreds − 6 hundreds = 7 hundreds. 0 thousands left: 734."],
+          ["Write the column subtraction. Line up 630 under 364, not under 1,364.", "Sam forgot the exchange: the thousand is gone."], "“Line up the ones. Exchange when you need to.”", [COL("-", 1364, 630), PV(1364)]),
+        subcol(3450, 1280, "riyals"),
+    ],
+    "youdo": [
+        subcol(5476, 2158), subcol(7629, 3472), subcol(6835, 2416), subcol(4527, 362),
+        subcol(3467, 2148),
+        subcol(8436, 5218),
+        S(["Build 4,352 eggs with counters. Take away 1,226 for Monday: 3,126.", "Take away 1,315 for Tuesday. Exchange where needed.", "Count what is left: 1,811 eggs."],
+          ["Draw a bar of 4,352: Monday, Tuesday and what is left.", "Subtract Monday first, then Tuesday."], "“Take away Monday. Then take away Tuesday.”", [BAR([1226, 1315, "?"], whole=4352), COL("-", 4352, 1226), COL("-", 3126, 1315)]),
+        S(["Build 2,318 and 3,544. Push them together: 5,862.", "The hundreds of the top number must be 8."], ["Write the column subtraction. Work from the ones.", "Hundreds: ? − 3 = 5, so ? = 8."], "“Use addition to check subtraction.”", [COL("-", 5862, 2318), COL("+", 3544, 2318)]),
+    ],
+    "exit": [
+        subcol(5361, 255),
+        S(["Count 10 hundred flats.", "Stack them: the same as 1 thousand cube."], ["Draw 1 thousand on the chart.", "Exchange it: 10 hundreds."], "“1 thousand is 10 hundreds.”", [PV(1000, ["Th", "H", "T", "O"])]),
+    ],
+})
