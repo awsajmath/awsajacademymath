@@ -24,11 +24,11 @@ L = dict(
         dict(q=f'Find the rule. Write the missing output.{iotable([1, 2, 3], [4, 5, None], cw=70, ch=62, hw=80, fs=26)}', a="add 3: 6",
              slide="In 1, 2, 3. Out 4, 5, ___. Find the rule.", strand="Patterns", when="last week"),
         dict(q=f'<p class="big">6 × 7 = {SBOX}</p>', a="42", slide="6 × 7 = ___", strand="Multiplication", when="last month", calc=True),
-        dict(q=f'Write the fraction that is shaded.{rparts([0.5], w=200, h=64, shade={0})}<p class="big">{SBOX}</p>', a="1/2",
+        dict(q=f'Write the fraction that is shaded.{rparts([0.5], w=200, h=64, shade={0})}<p class="big"><span class="sfrac fbox"><span class="fn">{SBOX}</span><span class="fd">{SBOX}</span></span></p>', a='<span class="sfrac"><span class="fn">1</span><span class="fd">2</span></span>',
              slide="Write the fraction that is shaded.", strand="Fractions", when="earlier grade"),
         dict(q=f'<p class="big">58 + 36 = {SBOX}</p>', a="94", slide="58 + 36 = ___", strand="Add and subtract", when="fluency", calc=True),
     ],
-    warm_domains=["Patterns", "Fractions"],
+    warm_domains=["Patterns", "Multiplication", "Fractions", "Add and subtract"],
     prereq=[
         dict(q=f'<p class="big">6 × 4 = {SBOX}</p>', a="24", slide="6 × 4 = ___"),
         dict(q=f'<p class="big">35 − 12 = {SBOX}</p>', a="23", slide="35 − 12 = ___"),
@@ -99,9 +99,9 @@ L = dict(
              work=choices(["makes sense", "does not make sense"]) + STEP(f'8 × 5 = {BOX}', f'{BOX} − 9 = {BOX}'), a="Makes sense. 8 × 5 = 40. 40 − 9 = 31."),
     ],
     exit=[
-        dict(prompt="4 plates have 6 dates each. 5 dates are eaten. Find how many dates are left.", svg=bar([(19, "n"), (5, "5", G)], whole="4 × 6", w=230, h=60),
-             work="", a="4 × 6 = 24. 24 − 5 = 19 dates."),
-        dict(prompt="Huda has QR 30. She buys 2 pens. Each pen costs QR 7. Find how much money is left.", svg=bar([(7, "7"), (7, "7"), (16, "n", G)], whole="QR 30", w=230, h=60),
+        dict(prompt="3 plates have 7 dates each. 4 dates are eaten. Find how many dates are left.",
+             work="", a="3 × 7 = 21. 21 − 4 = 17 dates."),
+        dict(prompt="Huda has QR 30. She buys 2 pens. Each pen costs QR 7. Find how much money is left.",
              work="", a="2 × 7 = 14. 30 − 14 = 16. QR 16."),
     ],
 )
@@ -115,7 +115,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> say what step 1 finds (“all the dates”) before calculating. Check every answer makes sense: left over must be less than the start.</div>
 <h4>Key model</h4><p>The bar model: equal parts for × and ÷, a whole and parts for + and −. A letter (n) stands for the unknown.</p>
 <h4>Avoid</h4><p>Key-word tricks (“left means subtract”). Draw the bar and ask what each part is.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>4 boxes, 4 minutes: 1 and 2 first, then 3 and 4. A rule table (last week), 6 × 7 (last month), coins in dirhams (earlier), add (fluency).</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>4 boxes, 4 minutes: 1 and 2 first, then 3 and 4. A rule table (last week), 6 × 7 (last month), a shaded fraction (earlier), add (fluency).</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>6 × 4 = 24.</li><li>35 − 12 = 23.</li><li>Missing part of a bar: 20 − 12 = 8.</li></ul>
 <div class="dnm"><b>Gate:</b> if the bar model part is not secure, do one-step bar problems within 20 first (EE.3.OA.7).</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>two-step problem</b> = we do 2 calculations to find the answer</li><li><b>bar model</b> = bars that show the parts and the whole</li><li><b>unknown</b> = the number we find, shown by a letter: n</li></ul>
@@ -128,87 +128,88 @@ L["guide"] = {
 <h4>If stuck</h4><p>Teach step 1 as its own one-step problem, then step 2. Use counters.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Counters, a multiplication chart and a number line on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: × then − problems with the bar given. Leave the ★★★ problems (choose the bar, judge the answer) until the 2 steps are secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 5 minutes)</h4><ul><li>4 × 6 = 24, 24 − 5 = 19. Shows: both steps.</li><li>2 × 7 = 14, 30 − 14 = QR 16. Shows: both steps with money.</li></ul>
+    "Exit": """<h4>Exit ticket (about 5 minutes)</h4><ul><li>3 × 7 = 21, 21 − 4 = 17. Shows: both steps.</li><li>2 × 7 = 14, 30 − 14 = QR 16. Shows: both steps with money.</li></ul>
 <h4>Show call</h4><p>“3 boxes of 10 pens, 4 pens lost. Amal says 34.” Does it make sense? (No: fewer than 30. 26.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“First I ___. Then I ___. The answer is ___.” “It makes sense because ___.”</p><h4>Support</h4><p>Counters, a multiplication chart, a number line 0 to 50, QR 1 notes.</p>""",
 }
 L["warm_guide"] = _gd(intro="In this warm-up we practice 4 problems from earlier lessons.",
                       point="Warm-up is review, not new learning. Boxes 1 and 2 first, then 3 and 4.",
-                      tier2="Read each box aloud. Dirham coins for box 3.")
+                      tier2="Read each box aloud. A fraction strip for box 3.")
 L["learn_guide"] = _gd(intro="In this lesson we will solve word problems in two steps, with a bar model, and check the answer makes sense.",
                        point="The question needs a number the story does not give. Step 1 finds it; Step 2 uses it. The bar shows both steps.",
                        ell="Pre-teach 3 words: two-step problem (show 2 fingers), bar model, unknown (cover a number: n).",
                        student="“First I ___. Then I ___. The answer is ___.” Rehearse: choral, partner, alone.",
                        tier2="EE.3.OA.7 (one-step problems within 20): act out step 1 with counters, stop, write it, then act out step 2.")
 BM = lambda **k: {"k": "barmodel", **k}
+_K = lambda **k: k  # note fields; the guide html is built at the end with the support card
 for p, g in zip(L["prereq"], [
-    _gd(intro="We multiply 6 by 4.", steps=["6 × 4 is 6 groups of 4.", "Count in 4s: 4, 8, 12, 16, 20, 24."], tools=[{"k": "multchart", "col": 6, "row": 4, "hit": [4, 6]}],
+    _K(intro="We multiply 6 by 4.", steps=["6 × 4 is 6 groups of 4.", "Count in 4s: 4, 8, 12, 16, 20, 24."], tools=[{"k": "multchart", "col": 6, "row": 4, "hit": [4, 6]}],
         point="6 groups of 4.", ell="Frame: “6 times 4 is 24.”", tier2="Count in 4s on fingers.", watch="Writing 10 (added). Response: “× means groups of.”"),
-    _gd(intro="We subtract 12 from 35.", steps=["Take away 1 ten: 25.", "Take away 2 ones: 23."], tools=[{"k": "numberline", "from": 20, "to": 36, "jumps": [[35, 25, "−10"], [25, 23, "−2"]]}],
+    _K(intro="We subtract 12 from 35.", steps=["Take away 1 ten: 25.", "Take away 2 ones: 23."], tools=[{"k": "numberline", "from": 20, "to": 36, "jumps": [[35, 25, "−10"], [25, 23, "−2"]]}],
         point="35 − 12: take 1 ten, then 2 ones.", ell="Frame: “35 minus 12 is 23.”", tier2="Base 10: 3 tens 5 ones, take 1 ten 2 ones.", watch="Writing 47 (added). Response: “The sign is minus.”"),
-    _gd(intro="We find the missing part of the bar.", steps=["The whole is 20.", "One part is 12.", "20 − 12 = 8."], tools=[BM(mode="partwhole", whole=20, parts=[12, "?"], answer=8)],
+    _K(intro="We find the missing part of the bar.", steps=["The whole is 20.", "One part is 12.", "20 − 12 = 8."], tools=[BM(mode="partwhole", whole=20, parts=[12, "?"], answer=8)],
         point="The whole is 20 and one part is 12, so the other part is 20 − 12.", ell="Frame: “The missing part is ___.”", tier2="Count on from 12 to 20.",
         watch="Writing 32 (adds). Response: “The whole is 20. The part must be smaller.”", stuck="Gate: if this is not secure, do one-step bar problems within 20 first."),
 ]): p["guide"] = g
 for p, g in zip(L["ido"], [
-    _gd(intro="Sara has 3 bags of 5 dates. She eats 4. How many are left?", steps=["Ask: “What do we need first?” All the dates.", "Step 1: 3 × 5 = 15.", "Step 2: 15 − 4 = 11.", "Check: 11 is less than 15. It makes sense."],
+    _K(intro="Sara has 3 bags of 5 dates. She eats 4. How many are left?", steps=["Ask: “What do we need first?” All the dates.", "Step 1: 3 × 5 = 15.", "Step 2: 15 − 4 = 11.", "Check: 11 is less than 15. It makes sense."],
         tools=[BM(mode="equal", groups=3, each=5, total="?", answer=15, unit="dates"), BM(mode="partwhole", whole=15, parts=["?", 4], answer=11)],
         point="We need all the dates before we can take 4 away: 3 groups of 5 first.", say="“First I multiplied. Then I subtracted.”", student="“First I found all the dates. Then I took away 4. The answer is 11.”",
         ell="Act it out: 3 bags, 5 dates each, eat 4.", tier2="Counters in 3 cups of 5; take 4 away.", watch="Stopping at 15. Response: “Read the question again: left after eating.”"),
-    _gd(intro="24 pencils go into 4 cups. Then 3 more go in one cup.", steps=["Step 1: share 24 into 4 cups: 24 ÷ 4 = 6.", "Step 2: 3 more: 6 + 3 = 9.", "Check: 9 is more than 6. It makes sense."],
+    _K(intro="24 pencils go into 4 cups. Then 3 more go in one cup.", steps=["Step 1: share 24 into 4 cups: 24 ÷ 4 = 6.", "Step 2: 3 more: 6 + 3 = 9.", "Check: 9 is more than 6. It makes sense."],
         tools=[BM(mode="share", total=24, groups=4, each="?", answer=6), {"k": "equalgroups", "groups": 4, "each": 6, "total": 24, "item": "pencils"}],
         point="Sharing 24 into 4 equal cups gives each cup 6; then that cup gets 3 more.", say="“First I divided. Then I added.”", student="“The answer is 9 pencils.”",
         ell="Frame: “First I ___. Then I ___.”", tier2="Share 24 counters into 4 cups.", watch="Adding 3 to every cup (answer 36). Response: “3 more go in ONE cup.”"),
-    _gd(intro="Omar has QR 50. He buys 2 books at QR 15 each.", steps=["n is the money left.", "Step 1: 2 × 15 = 30.", "Step 2: n = 50 − 30 = 20.", "Check: 20 + 30 = 50."],
+    _K(intro="Omar has QR 50. He buys 2 books at QR 15 each.", steps=["n is the money left.", "Step 1: 2 × 15 = 30.", "Step 2: n = 50 − 30 = 20.", "Check: 20 + 30 = 50."],
         tools=[BM(mode="partwhole", whole=50, parts=[15, 15, "?"], answer=20, unit="QR"), {"k": "coins", "currency": "QR", "bills": [10, 10, 10, 10, 10]}],
         point="n stands for the money left: the whole (QR 50) minus the books (2 × 15).", say="“n stands for the money left.”", student="“n = 20. Omar has QR 20 left.”",
         ell="Point to n on the bar: “n is the unknown.”", tier2="Use QR 10 notes: take away 3 notes.", watch="Writing 50 − 15 = 35 (one book). Response: “How many books?”"),
 ]): p["guide"] = g
 for p, g in zip(L["wedo"], [
-    _gd(intro="4 rows of 6 chairs. 5 are empty.", steps=["Step 1: all the chairs: 4 × 6 = 24.", "Step 2: 24 − 5 = 19.", "Check: 19 + 5 = 24."],
+    _K(intro="4 rows of 6 chairs. 5 are empty.", steps=["Step 1: all the chairs: 4 × 6 = 24.", "Step 2: 24 − 5 = 19.", "Check: 19 + 5 = 24."],
         tools=[{"k": "array", "rows": 4, "cols": 6, "showTotal": True}, BM(mode="partwhole", whole=24, parts=["?", 5], answer=19)],
         point="All the chairs (4 rows of 6) first; the empty ones are a part we take away.", student="“19 chairs have a student.”", ell="Partners say step 1 and step 2.", tier2="Build 4 rows of 6 counters; flip 5.",
         watch="Writing 4 + 6 − 5 = 5. Response: “4 rows OF 6: multiply.”"),
-    _gd(intro="18 students and 3 more go in cars of 3.", steps=["Step 1: 18 + 3 = 21 students.", "Step 2: 21 ÷ 3 = 7 cars.", "Check: 7 × 3 = 21."],
+    _K(intro="18 students and 3 more go in cars of 3.", steps=["Step 1: 18 + 3 = 21 students.", "Step 2: 21 ÷ 3 = 7 cars.", "Check: 7 × 3 = 21."],
         tools=[BM(mode="group", total=21, each=3, groups="?", answer=7), {"k": "multchart", "col": 3}],
         point="All the students first (18 + 3); then count the groups of 3.", student="“They need 7 cars.”", ell="Frame: “First I ___. Then I ___.”", tier2="Group 21 counters in 3s.",
         watch="Writing 6 cars (18 ÷ 3, forgets the 3 more). Response: “Did the 3 new students get a seat?”"),
-    _gd(intro="Mona reads 12 and 15 pages of a 40-page book.", steps=["Step 1: pages read: 12 + 15 = 27.", "Step 2: 40 − 27 = 13.", "Check: 27 + 13 = 40."],
+    _K(intro="Mona reads 12 and 15 pages of a 40-page book.", steps=["Step 1: pages read: 12 + 15 = 27.", "Step 2: 40 − 27 = 13.", "Check: 27 + 13 = 40."],
         tools=[BM(mode="partwhole", whole=40, parts=[12, 15, "?"], answer=13)], point="Pages read (12 + 15) is one part; the pages left are the other part of 40.", student="“13 pages are left.”",
         ell="Point to each part of the bar as you read.", tier2="Number line: jump 12, then 15, count on to 40.", watch="Writing 67 (adds all). Response: “40 is the whole book.”"),
-    _gd(intro="Ali says 39 crayons are left. Does it make sense?", steps=["Step 1: 4 × 8 = 32 crayons at the start.", "39 is more than 32.", "Left must be less: it does not make sense.", "The answer is 32 − 7 = 25."],
+    _K(intro="Ali says 39 crayons are left. Does it make sense?", steps=["Step 1: 4 × 8 = 32 crayons at the start.", "39 is more than 32.", "Left must be less: it does not make sense.", "The answer is 32 − 7 = 25."],
         tools=[BM(mode="equal", groups=4, each=8, total="?", answer=32), BM(mode="partwhole", whole=32, parts=["?", 7], answer=25)],
         point="There were only 4 × 8 = 32 crayons; left must be less than 32, so 39 cannot be right.", student="“It does not make sense. 39 is more than 32.”",
         ell="Thumbs up or down, then the frame.", tier2="Forced choice: “more or less than the start?”", watch="Accepting 39. Response: “Can we have more after some break?”"),
 ]): p["guide"] = g
 for p, g in zip(L["youdo"], [
-    _gd(intro="5 bags of 4 oranges. 6 are eaten.", steps=["Step 1: 5 × 4 = 20.", "Step 2: 20 − 6 = 14."], tools=[BM(mode="equal", groups=5, each=4, total="?", answer=20), BM(mode="partwhole", whole=20, parts=["?", 6], answer=14)],
+    _K(intro="5 bags of 4 oranges. 6 are eaten.", steps=["Step 1: 5 × 4 = 20.", "Step 2: 20 − 6 = 14."], tools=[BM(mode="equal", groups=5, each=4, total="?", answer=20), BM(mode="partwhole", whole=20, parts=["?", 6], answer=14)],
         point="All the oranges (5 groups of 4) first; then take the eaten ones away.", tell="“Find all the oranges first.”", ell="Frame: “First I ___. Then I ___.”", tier2="Counters in 5 cups of 4.", watch="Writing 3 (5 + 4 − 6). Response: “5 bags OF 4.”"),
-    _gd(intro="3 boxes of 10 pens. Ahmed gives away 8.", steps=["Step 1: 3 × 10 = 30.", "Step 2: 30 − 8 = 22."], tools=[BM(mode="partwhole", whole=30, parts=["?", 8], answer=22)],
+    _K(intro="3 boxes of 10 pens. Ahmed gives away 8.", steps=["Step 1: 3 × 10 = 30.", "Step 2: 30 − 8 = 22."], tools=[BM(mode="partwhole", whole=30, parts=["?", 8], answer=22)],
         point="All the pens (3 boxes of 10) first; then take the 8 given away.", tell="“Step 1 is all the pens.”", ell="Frame: “He has ___ pens now.”", tier2="Use 3 ten rods.", watch="Writing 38 (adds 8). Response: “Gives away: fewer.”"),
-    _gd(intro="16 boys and 12 girls make teams of 4.", steps=["Step 1: 16 + 12 = 28.", "Step 2: 28 ÷ 4 = 7."], tools=[BM(mode="group", total=28, each=4, groups="?", answer=7), {"k": "multchart", "col": 4}],
+    _K(intro="16 boys and 12 girls make teams of 4.", steps=["Step 1: 16 + 12 = 28.", "Step 2: 28 ÷ 4 = 7."], tools=[BM(mode="group", total=28, each=4, groups="?", answer=7), {"k": "multchart", "col": 4}],
         point="All the children (16 + 12) first; then count the teams of 4.", tell="“All the children first.”", ell="Frame: “There are ___ teams.”", tier2="Group 28 counters in 4s.", watch="Writing 4 and 3 teams separately. Response: “Put them together first.”"),
-    _gd(intro="Noor has QR 40. 3 toys cost QR 8 each.", steps=["Step 1: 3 × 8 = 24.", "Step 2: 40 − 24 = 16.", "n = QR 16."], tools=[BM(mode="partwhole", whole=40, parts=[8, 8, 8, "?"], answer=16, unit="QR")],
+    _K(intro="Noor has QR 40. 3 toys cost QR 8 each.", steps=["Step 1: 3 × 8 = 24.", "Step 2: 40 − 24 = 16.", "n = QR 16."], tools=[BM(mode="partwhole", whole=40, parts=[8, 8, 8, "?"], answer=16, unit="QR")],
         point="★★ The 3 toys are one part of QR 40; n is the other part.", tell="“n is the money left.”", ell="Frame: “n = QR ___.”", tier2="QR 1 notes or a number line.", watch="Writing 40 − 8 = 32 (one toy). Response: “How many toys?”"),
-    _gd(intro="A bus has 45 seats. 18 adults and 19 children get on.", steps=["Step 1: 18 + 19 = 37.", "Step 2: 45 − 37 = 8."], tools=[BM(mode="partwhole", whole=45, parts=[18, 19, "?"], answer=8)],
+    _K(intro="A bus has 45 seats. 18 adults and 19 children get on.", steps=["Step 1: 18 + 19 = 37.", "Step 2: 45 − 37 = 8."], tools=[BM(mode="partwhole", whole=45, parts=[18, 19, "?"], answer=8)],
         point="★★ The people (18 + 19) are one part of 45 seats; empty seats are the other.", tell="“Add the people first.”", ell="Frame: “___ seats are empty.”", tier2="Number line: count on from 37 to 45.", watch="Writing 82 (adds all). Response: “45 is the whole bus.”"),
-    _gd(intro="27 books on 3 shelves, then 2 more on each.", steps=["Step 1: 27 ÷ 3 = 9.", "Step 2: 9 + 2 = 11."], tools=[BM(mode="share", total=27, groups=3, each="?", answer=9)],
+    _K(intro="27 books on 3 shelves, then 2 more on each.", steps=["Step 1: 27 ÷ 3 = 9.", "Step 2: 9 + 2 = 11."], tools=[BM(mode="share", total=27, groups=3, each="?", answer=9)],
         point="★★ Share 27 into 3 equal shelves first; then each shelf gets 2 more.", tell="“Each shelf gets 2 more.”", ell="Frame: “Each shelf has ___ books.”", tier2="Share 27 counters into 3 groups.", watch="Writing 29 (27 + 2). Response: “Share first.”"),
-    _gd(intro="Which bar model matches Fatima's stickers?", steps=["3 packs of 6: three 6s.", "5 more: one 5.", "Bar A matches.", "3 × 6 = 18. 18 + 5 = 23."],
+    _K(intro="Which bar model matches Fatima's stickers?", steps=["3 packs of 6: three 6s.", "5 more: one 5.", "Bar A matches.", "3 × 6 = 18. 18 + 5 = 23."],
         tools=[BM(mode="partwhole", whole="?", parts=[6, 6, 6, 5], answer=23)], point="★★★ The story has 3 equal groups of 6 and 5 more: the bar must show all of them.", student="“A. The answer is 23.”",
         tell="“Count the 6s in each bar.”", ell="Forced choice: “A or B?”", tier2="Build each bar with cubes.", watch="Choosing B (one 6). Response: “How many packs?”",
         reveals="Reads the structure, not just the numbers."),
-    _gd(intro="Yusuf says 31 balls are left. Does it make sense?", steps=["Step 1: 8 × 5 = 40.", "Step 2: 40 − 9 = 31.", "31 is less than 40: it makes sense."],
+    _K(intro="Yusuf says 31 balls are left. Does it make sense?", steps=["Step 1: 8 × 5 = 40.", "Step 2: 40 − 9 = 31.", "31 is less than 40: it makes sense."],
         tools=[BM(mode="equal", groups=8, each=5, total="?", answer=40), BM(mode="partwhole", whole=40, parts=["?", 9], answer=31)],
         point="★★★ Work it out: 40 balls, 9 lost, 31 left. Left is less than the start.", student="“It makes sense. 40 − 9 = 31.”", tell="“Work it out, then compare.”",
         ell="Frame: “It makes sense because ___.”", tier2="Use the multiplication chart for 8 × 5.", watch="Saying no without checking. Response: “Show the 2 steps.”",
         reveals="Assesses reasonableness."),
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [
-    _gd(intro="4 plates of 6 dates. 5 are eaten.", steps=["Step 1: 4 × 6 = 24.", "Step 2: 24 − 5 = 19."], tools=[BM(mode="partwhole", whole=24, parts=["?", 5], answer=19)],
-        point="All the dates (4 groups of 6) first; then take the eaten ones away.", ell="Read the problem aloud once.", tier2="Counters allowed.", watch="Stopping at 24. Note who does one step.", reveals="Does both steps."),
-    _gd(intro="Huda has QR 30. 2 pens cost QR 7 each.", steps=["Step 1: 2 × 7 = 14.", "Step 2: 30 − 14 = 16."], tools=[BM(mode="partwhole", whole=30, parts=[7, 7, "?"], answer=16, unit="QR")],
+    _K(intro="3 plates of 7 dates. 4 are eaten.", steps=["Step 1: 3 × 7 = 21.", "Step 2: 21 − 4 = 17."], tools=[BM(mode="equal", groups=3, each=7, total="?", answer=21), BM(mode="partwhole", whole=21, parts=["?", 4], answer=17)],
+        point="All the dates (3 groups of 7) first; then take the eaten ones away.", ell="Read the problem aloud once.", tier2="Counters allowed.", watch="Stopping at 21. Note who does one step.", reveals="Does both steps."),
+    _K(intro="Huda has QR 30. 2 pens cost QR 7 each.", steps=["Step 1: 2 × 7 = 14.", "Step 2: 30 − 14 = 16."], tools=[BM(mode="partwhole", whole=30, parts=[7, 7, "?"], answer=16, unit="QR")],
         point="The 2 pens are one part of QR 30; the money left is the other part.", ell="Read the problem aloud once.", tier2="Counters allowed.", watch="Writing 23 (one pen). Note it for tomorrow.", reveals="Does both steps with money."),
 ]): p["guide"] = g
 
@@ -221,3 +222,73 @@ del L["ido"][1]
 L["wedo"][2] = _omar
 for _i in (7, 4, 1):
     del L["youdo"][_i]
+
+
+# Visual / concrete support card for every problem left on the lists (26 Nov), after the page-cap moves above.
+S = lambda concrete, visual, say, ideas, tools: dict(concrete=concrete, visual=visual, say=say, ideas=ideas, tools=tools)
+EX = "Exit ticket: support only after the student tries alone."
+ACT = "Act out step 1 with counters. Stop and write it. Then act out step 2."
+_SUP = {
+    "prereq": [
+        S(["Make 6 groups of 4 counters.", "Count in 4s: 24."], ["Draw 6 rows of 4 dots."], "“6 × 4 is 6 groups of 4.”", "Count in 4s on fingers.", [{"k": "equalgroups", "groups": 6, "each": 4, "total": 24}]),
+        S(["Make 35 with 3 tens and 5 ones.", "Take away 1 ten and 2 ones.", "Count: 23."], ["Draw a number line.", "Jump back 10, then 2."], "“Take the tens, then the ones.”", "Try 35 − 10 first.",
+          [{"k": "numberline", "from": 20, "to": 36, "jumps": [[35, 25, "−10"], [25, 23, "−2"]]}]),
+        S(["Make a tower of 20 cubes: 12 red, the rest blue.", "Count the blue: 8."], ["Draw the bar.", "Count on from 12 to 20."], "“Whole take away the part you know.”", "Count on with fingers from 12.",
+          [BM(mode="partwhole", whole=20, parts=[12, "?"], answer=8)]),
+    ],
+    "ido": [
+        S(["Put 5 date counters in each of 3 cups: 15.", "Take 4 away.", "Count: 11."], ["Draw 3 groups of 5 dots.", "Cross out 4.", "Count what is left."], "“First all the dates. Then take away 4.”", ACT,
+          [{"k": "equalgroups", "groups": 3, "each": 5, "total": 15, "item": "dates"}, BM(mode="partwhole", whole=15, parts=["?", 4], answer=11)]),
+    ],
+    "wedo": [
+        S(["Make 4 rows of 6 chairs with counters: 24.", "Flip 5 counters: empty.", "Count the rest: 19."], ["Draw 4 rows of 6 dots.", "Cross out 5."], "“All the chairs first. Then take the empty ones.”", ACT,
+          [{"k": "array", "rows": 4, "cols": 6, "showTotal": True}, BM(mode="partwhole", whole=24, parts=["?", 5], answer=19)]),
+        S(["Make 18 counters, add 3: 21.", "Put them in cars of 3.", "Count the cars: 7."], ["Draw 21 dots.", "Ring groups of 3.", "Count the rings."], "“All the students first. Then groups of 3.”", ACT,
+          [BM(mode="group", total=21, each=3, groups="?", answer=7)]),
+        S(["Put out 5 QR 10 notes (QR 50).", "Pay QR 15 two times.", "Count what is left: QR 20."], ["Draw a bar of 50.", "Draw 2 parts of 15.", "The rest is n."], "“n is the money left.”", "Use real play notes.",
+          [BM(mode="partwhole", whole=50, parts=[15, 15, "?"], answer=20, unit="QR")]),
+        S(["Make 4 boxes of 8 crayons: 32.", "Take 7 away: 25.", "39 is more than 32."], ["Draw 4 groups of 8.", "Cross out 7."], "“Left must be less than the start.”", "Ask: “Can we have more after some break?”",
+          [BM(mode="equal", groups=4, each=8, total="?", answer=32), BM(mode="partwhole", whole=32, parts=["?", 7], answer=25)]),
+    ],
+    "youdo": [
+        S(["Put 4 oranges in each of 5 bags: 20.", "Take 6 away: 14."], ["Draw 5 groups of 4.", "Cross out 6."], "“All the oranges first.”", ACT, [{"k": "equalgroups", "groups": 5, "each": 4, "total": 20}]),
+        S(["Make 16 and 12 counters. Put them together: 28.", "Make teams of 4: 7."], ["Draw 28 dots.", "Ring groups of 4."], "“All the children first.”", ACT, [BM(mode="group", total=28, each=4, groups="?", answer=7)]),
+        S(["Put out QR 40 in QR 1 notes.", "Pay QR 8 three times: QR 24.", "Count what is left: QR 16."], ["Draw a bar of 40.", "Draw 3 parts of 8. The rest is n."], "“The toys are one part. n is the other.”", "Use real play notes.",
+          [BM(mode="partwhole", whole=40, parts=[8, 8, 8, "?"], answer=16, unit="QR")]),
+        S(["Share 27 books into 3 piles: 9.", "Put 2 more on each pile: 11."], ["Draw 3 bars of 9.", "Add 2 to each bar."], "“Share first. Then add 2 to each shelf.”", ACT, [BM(mode="share", total=27, groups=3, each="?", answer=9)]),
+        S(["Make 3 cube towers of 6 and 1 tower of 5.", "Match them to bar A and bar B.", "Count all: 23."], ["Count the 6s in each bar."], "“3 packs: 3 sixes. Bar A shows them.”", "Build each bar with cubes.",
+          [BM(mode="partwhole", whole="?", parts=[6, 6, 6, 5], answer=23)]),
+    ],
+    "exit": [
+        S(["Put 7 dates on each of 3 plates: 21.", "Take 4 away: 17."], ["Draw 3 groups of 7.", "Cross out 4."], "“All the dates first.”", EX, [BM(mode="equal", groups=3, each=7, total="?", answer=21)]),
+        S(["Put out QR 30.", "Pay QR 7 two times.", "Count what is left: QR 16."], ["Draw a bar of 30.", "Draw 2 parts of 7. The rest is n."], "“The pens are one part.”", EX, [BM(mode="partwhole", whole=30, parts=[7, 7, "?"], answer=16, unit="QR")]),
+    ],
+}
+for _sec, _ss in _SUP.items():
+    assert len(_ss) == len(L[_sec]), (_sec, len(L[_sec]))
+    for _p, _s in zip(L[_sec], _ss):
+        _p["guide"] = _gd(**dict(_p["guide"], support=_s))
+
+# Warm-up teacher wording, tools and support for each of the 4 boxes (26 Nov).
+L["warm4_guides"] = [
+    _gd(intro="In this box we find a rule.", steps=["Look at In 1, Out 4.", "1 + 3 = 4. Check: 2 + 3 = 5.", "3 + 3 = 6."], point="The same rule works for every row: add 3.",
+        ell="Frame: “The rule is add ___.”", tier2="Give a number line.", watch="Writing 3 (copies the input). Response: “What did we do to 1 to get 4?”",
+        tools=[{"k": "ruletable", "rule": "+ 3", "inputs": [1, 2, 3], "outputs": [4, 5, "?"]}],
+        support=S(["Make towers of 1, 2, 3 cubes.", "Add 3 cubes to each: 4, 5, 6."], ["Draw a jump of + 3 from each In number."], "“Do the same to every number.”", "Check the rule on 2 rows first.",
+                  [{"k": "ruletable", "rule": "+ 3", "inputs": [1, 2, 3], "outputs": [4, 5, "?"]}])),
+    _gd(intro="In this box we multiply.", steps=["Read 6 × 7.", "Think 5 × 7 = 35.", "Add 1 more 7: 42."], point="6 × 7 is 5 sevens and 1 more seven.",
+        ell="Frame: “6 × 7 = ___.”", tier2="Give a multiplication chart.", watch="Writing 13 (6 + 7). Response: “6 groups of 7.”",
+        tools=[{"k": "multchart", "col": 7, "hit": [6, 7]}, {"k": "array", "rows": 6, "cols": 7, "split": 5, "showTotal": True}],
+        support=S(["Make 6 rows of 7 counters.", "Count 5 rows: 35. Add 1 row: 42."], ["Draw 6 rows of 7 dots."], "“5 × 7 = 35. 1 more 7 is 42.”", "Count in 7s on the chart.",
+                  [{"k": "array", "rows": 6, "cols": 7, "split": 5, "showTotal": True}])),
+    _gd(intro="In this box we name a fraction.", steps=["Count the equal parts: 2.", "Count the shaded parts: 1.", "Write 1 over 2."], point="The bottom number is how many equal parts; the top is how many are shaded.",
+        ell="Frame: “1 out of 2 equal parts is shaded.”", tier2="Give a fraction strip folded in half.", watch="Writing 2 on top. Response: “Top: shaded parts. Bottom: all the parts.”",
+        tools=[{"k": "fractionbar", "den": 2, "shaded": 1}],
+        support=S(["Fold a paper strip in half.", "Color 1 part."], ["Draw a bar in 2 equal parts.", "Shade 1."], "“1 of 2 equal parts: one half.”", "Fold and unfold a paper strip.", [{"k": "fractionbar", "den": 2, "shaded": 1}])),
+    _gd(intro="In this box we add.", steps=["Add the tens: 50 + 30 = 80.", "Add the ones: 8 + 6 = 14.", "80 + 14 = 94."], point="14 ones is 1 ten and 4 ones.",
+        ell="Frame: “58 + 36 = ___.”", tier2="Give base 10 blocks.", watch="Writing 84 (forgets the ten). Response: “8 + 6 = 14: 1 more ten.”",
+        tools=[{"k": "column", "op": "+", "a": 58, "b": 36}],
+        support=S(["Make 58 and 36 with base 10.", "Exchange 10 ones for 1 ten.", "Count: 94."], ["Draw a number line.", "Jump 30 from 58, then 6."], "“10 ones make 1 ten.”", "Try 58 + 40 − 4.",
+                  [{"k": "column", "op": "+", "a": 58, "b": 36}])),
+]
+for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g

@@ -85,3 +85,14 @@
 - [support-card] all 20 problems (check 3, I Do 3, We Do 4, You Do 8, exit 2): support card appended (fold paper into equal parts, square tiles counted per part)
 - [support-card] warm4: added warm4_guides (multchart 4 × 9, 503 − 10 number line, notes and coins, clock 6:40) and attached to the boxes
 - after: audit 0 missing, check_layout 0 FAIL (7 WARN), slashcheck 0
+
+## G3_Related_facts_multiplication_and_division
+- [practice-level] warm4 box 4 "2,345 + 1,432" (4-digit, G4) -> 345 + 428 = 773; warm tier2 updated
+- [omission] exits were wide -> not wide, side by side on page 5; plain scaled facts (We Do 2, You Do ★ 1, exits) set calc=False: no grid paper for a mental fact (We Do 2 is now beside We Do 1 on the sheet)
+- [wording-sped-ell] We Do 2 "Complete." gave no known fact for "use a fact you know" -> "I know 36 ÷ 4 = 9. Complete."
+- [teacher-notes] exit notes: point only, no steps or tools -> steps (say the fact, say the unit), place value / counters tools
+- [tools-preload] You Do ★★★ Teddy and Annie and ★★★ 4 facts from 9 × 3 had no tools -> multchart hit [9, 7] + place value 6,300; multchart [9, 3] + array 3 by 9
+- [support-card] all 19 problems (check 3, I Do 2, We Do 4, You Do 8, exit 2): support card appended (same array with 1, 10, 100 counters; share tens into rows)
+- [support-card] warm4: added warm4_guides (array 7 × 6, number line 32 / 49, area grid 4 by 6, column 345 + 428) and attached to the boxes
+- [layout-fill] I Do 1: the 3 arrays (ones, tens, hundreds) print small beside the 3 answer lines -> not fixed: a one-line work row ran past the page edge (check_layout FAIL); reverted, still readable
+- after: audit 0 missing, check_layout 0 FAIL (4 WARN), slashcheck 0

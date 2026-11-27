@@ -87,3 +87,22 @@
 - [support-card] warm4: added L["warm4_guides"] (column 58 + 37, share 16, equal groups 6 × 3, money change 75 dh from QR 2) and attached to the boxes
 - [layout-fill] check B 3-digit chart prints small in its third-width cell -> not fixed: readable (4, 1, 3 counters), the check row is fixed at 3 cells
 - after: audit 0 missing, check_layout 0 FAIL (14 WARN), slashcheck 0
+
+## G3_Two_step_word_problems_with_the_four_operations
+- [omission] exit: the 2-problem exit ticket (each with a bar model and a grid) measured 539 px of 475 allowed, so exit 2 (Huda, money) went to Extra Practice -> exits keep the grid but drop the bar pictures (447 px); both exits on page 5 now
+- [repeat] exit 1 "4 plates of 6 dates, 5 eaten" (24 − 5 = 19) was the same numbers and answer as We Do 1 (4 rows of 6 chairs, 5 empty: 19) -> "3 plates of 7 dates, 4 eaten" (21 − 4 = 17); note, tools and guide exit line updated
+- [fraction-slash] warm4 box 3 answer "1/2" (slash in the def; the sheet drew a 2-box fraction from it) -> stacked span answer, and the work is an explicit stacked box fraction
+- [other] guide Warm-up text said "coins in dirhams (earlier)" and warm tier2 "Dirham coins for box 3", but box 3 is a shaded fraction; warm_domains listed only 2 strands -> text "a shaded fraction (earlier)", tier2 "A fraction strip for box 3", 4 warm_domains
+- [support-card] all problems left on the lists after the def's own page-cap moves (check 3, I Do 1, We Do 4, You Do 5, exit 2): notes kept as fields and rebuilt with _gd(..., support=...)
+- [support-card] warm4: added L["warm4_guides"] (rule table + 3, array 6 × 7 split at 5, fraction bar halves, column 58 + 36) and attached to the boxes
+- [omission] We Do 4 (Ali's 39 crayons: does it make sense?) is on the slides but on neither PDF: the renderer's drop_extra removes the last We Do to keep Extra Practice at 2 pages -> not fixed: the def already trimmed You Do to one problem per type; the "makes sense" test format is still on the sheet in You Do ★★★ (Fatima: choose the bar)
+- after: audit 0 missing, check_layout 0 FAIL (4 WARN), slashcheck 0
+
+## Needs shared fix
+- render_sheet_weasy.exit_plan (+ render_sheet2 exit cells): in 5 of 10 lessons (Correspondence, Number line to 1,000, Perimeter, Two-step, and earlier Draw line graphs when its graph was enlarged) a normal 2-problem exit ticket measured over half a page (e.g. 786 px of 475 for two small number-line problems; one frame line alone is about 225 px), so exit 2 silently moved to Extra Practice. Fixed per lesson by stripping pictures / frames, which weakens the exits. Proposed: measure the exit with cells at their natural height (no fill / grid growth) or raise the cap to about 0.6 page, and flag "exit moved to Extra" in audit.py.
+- lessons.coin_label / lessons.money / coins_svg(grade="Grade 3") still print riyal decimals ("0.50", "QR 1.75") for G3 on this branch; every G3 money warm-up here was rewritten by hand (coins drawn with no grade label, "QR 1 and 75 dh"). The coins tool (player) also says "from G3 QR 1.35". Needs the dc1 change.
+- Helper fr / big in defs/_yb04.py do not expand "{B}" (other helpers do): writing big("1,000 ÷ 10 = {B}") prints a literal {B}. Worth making them expand {B}/{S} like _yb18-style helpers.
+- No "linegraph" tool is built (README fixed tool list has it); Draw line graphs uses sized grid paper instead.
+- Slides: an answer row "{B}, {B}, {B}" (Compare and order angles I Do 3 / We Do 3) shows the first blank as a line "___" and the rest as boxes on the slide.
+
+COUNTS reviewed=10 found=65 fixed=61 by type: support-card=20, repeat=9, layout-fill=7 (2 not fixed), money=5, practice-level=6, omission=6 (1 not fixed), tools-preload=6, other=2, unanswerable=1, layout-overflow=1, fraction-slash=1, work-area=1 (not fixed), math=0

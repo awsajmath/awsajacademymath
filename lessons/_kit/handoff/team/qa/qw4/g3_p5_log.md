@@ -77,3 +77,12 @@
 - [support-card] warm4: added L["warm4_guides"] (multchart 8 × 6, right-angle maker, clock hour, grid 6 by 3) and attached to the boxes
 - [practice-level] warm4 checked (8 × 6, right angles, 1 hour = 60 minutes, perimeter): earlier G3 -> no change
 - after: audit 0 missing, check_layout 0 FAIL (4 WARN), slashcheck 0
+
+## G3_Properties_of_multiplication
+- [repeat] the old exit 2 "6 × 7 = 42. Complete 7 × 6" (moved to You Do ★★ by exit_swap) repeated I Do 3 (7 × 6 = 42) -> "5 × 7 = 35. Complete 7 × 5"; note, steps and tools updated
+- [other] warm4 had 2 add / subtract boxes (70 + 50 and 352 − 27) -> box 1 "Round 74 to the nearest 10" (70, place value); guide Warm-up line and warm tier2 updated
+- [teacher-notes] You Do steps carried manual "1. 2. 3." -> removed; exit 1 had no steps -> added; check C, We Do 2, We Do 4, You Do ★ 65 × 1, You Do identity and the moved exit had no tools -> part-whole 7, arrays, equal groups 1 × 65
+- [support-card] all 22 problems (check 3, I Do 3, We Do 4, You Do 10, exit 2): support cards (turn the array / 1 group / split with a ruler / bracket split, arrays pre-loaded with the split)
+- [support-card] warm4: added L["warm4_guides"] (number line 70 to 80, share bar 24 ÷ 3, fraction bar 1 of 4, column 352 − 27) and attached to the boxes
+- [layout-fill] exit 1 array (7 rows of 4) prints small beside the long split line -> not fixed: the frame line needs the full width; the dots are countable
+- after: audit 0 missing, check_layout 0 FAIL (9 space WARN), slashcheck 0
