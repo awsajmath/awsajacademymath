@@ -147,7 +147,7 @@ Made by `build_unit_map.py` from the site (index.html Units tab + pacing), `sche
 | G5.MD.2 | Area, Perimeter and Volume | measurement/area_perimeter_volume | W21-W23 | 8 (3) | 5.MD.C.4, 5.MD.C.5 | G4.MD.4, G5.NBT.1, G5.NBT.2 | · | 4 |
 | G5.MD.90 | Awsaj supplement lessons (domain tests) _(tested with G5.MD.2)_ | measurement/conversion | W21-W21 | 1 (1) | 5.MD.A.1 | | | 0 |
 | G5.MD.4 | Awsaj supplement lessons _(tested with G5.MD.2)_ | measurement/area_perimeter_volume (+data) | W24-W25 | 2 (2) | 5.MD.B.2, 5.MD.C.5, 5.MD.C.5.C | | | 1 |
-| G5.MD.3 | Statistics | data | W25-W28 | 5 (2) | 5.G.A.2 | G4.MD.2, G4.NBT.2 | · | 0 |
+| G5.MD.3 | Statistics | data | W25-W28 | 3 (2) | 5.G.A.2 | G4.MD.2, G4.NBT.2 | · | 0 |
 | G5.G.1 | Shape | geometry/shape | W26-W28 | 11 (6) |  | G4.G.1 | · | 0 |
 | G5.G.2 | Position and Direction | geometry/position | W29-W30 | 5 (1) | 5.G.A.1, 5.G.A.2 | G4.G.2 | · | 2 |
 | G5.G.3 | Awsaj supplement lessons _(tested with G5.G.2)_ | geometry/shape | W29-W29 | 1 (1) | 5.G.B.3, 5.G.B.4 | | | 3 |

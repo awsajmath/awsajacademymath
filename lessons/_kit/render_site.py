@@ -80,7 +80,7 @@ def render(L):
     intros += [R.student_line(L[k][i]) for k, i in xk]
     per = [R.stack_fracs(x) for x in per]; intros = [R.stack_fracs(x) for x in intros]
     lesson = {'id': L['id'], 'grade': gid, 'gradeName': L['grade'], 'title': L['title'], 'wrm': L.get('wrm', ''),
-              'ccss': L.get('ccss', ''), 'tools': L.get('tools', ['hundred']), 'notes': [s['notes'] for s in S],
+              'ccss': L.get('ccss', ''), 'enrichment': bool(L.get('enrichment')), 'tools': L.get('tools', ['hundred']), 'notes': [s['notes'] for s in S],
               'guide': {k: R.stack_fracs(v) if isinstance(v, str) else v for k, v in L.get('guide', {}).items()}, 'guideSlides': per, 'guideIntros': intros, 'guideSrc': L.get('guide_src', ''),
               'guideUrl': L.get('guide_url', ''), 'sheet': 'sheet.pdf', 'extra': 'extra.pdf' if has_extra else None,
               # teacher wording layout (Tim, Q9) and Arabic key words (Q10) for the guide panel:
@@ -153,9 +153,11 @@ def render(L):
     t = t.replace('<script src="../player/vendor/pdf.min.js">',
                   f'<script>Object.assign(window.LESSON, {json.dumps(extra, ensure_ascii=False)});</script>\n<script src="../player/vendor/pdf.min.js">', 1)
     open(ip, 'w', encoding='utf-8').write(t)
-    return {'id': L['id'], 'grade': gid, 'title': L['title'], 'path': 'lessons/' + slug(L) + '/',
-            'sheet': 'lessons/' + slug(L) + ('/sheet.html' if rep.get('draft') else '/sheet.pdf'),
-            'extra': 'lessons/' + slug(L) + '/extra.pdf' if has_extra else None, 'slides': len(S), 'wrm': L.get('wrm', ''), 'ccss': L.get('ccss', '')}
+    e = {'id': L['id'], 'grade': gid, 'title': L['title'], 'path': 'lessons/' + slug(L) + '/',
+         'sheet': 'lessons/' + slug(L) + ('/sheet.html' if rep.get('draft') else '/sheet.pdf'),
+         'extra': 'lessons/' + slug(L) + '/extra.pdf' if has_extra else None, 'slides': len(S), 'wrm': L.get('wrm', ''), 'ccss': L.get('ccss', '')}
+    if L.get('enrichment'): e['enrichment'] = True   # beyond CCSS: the site lists it under Enrichment (patch_site_lessons.py)
+    return e
 
 
 def update_index(entries):
