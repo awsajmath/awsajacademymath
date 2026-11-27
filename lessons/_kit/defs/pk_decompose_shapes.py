@@ -300,3 +300,53 @@ L["warm4_guides"] = [
           support=_S(["Hold up a sun card and a moon card.", "Act: wake up (sun), sleep (moon)."], ["Point to the sun: day.", "Point to the moon: night. Circle it."],
                      "“Night is dark. We see the moon.”", [{"k": "clock", "time": "8:00"}])),
 ]
+
+
+# ---------- best tools (handoff/team/BESTTOOLS.md, Tim 27 Nov): each problem's 2-3 best tools, ranked, pre-loaded with its
+# values (rank 1 = the lesson's own model, then the bridge, then another view), and the support card's concrete / visual tools
+from lessons import set_best, set_support_tools  # noqa: E402
+from defs import _bpka as b  # noqa: E402
+_SS = lambda *s: b.S2(*s, show=["sides"])
+_CUT = lambda shape, folds: b.PF(shape, folds=folds, cut=True)
+set_best(L, {
+    "warm": [
+        [b.DI(3), b.DC(3, "dice"), b.FD(3, "dice")],
+        [b.NT(15, 19, hide=[17]), b.NC(15, 19, hide=[17]), b.TF(10, 7, frames=2)],
+        [b.TF(7), b.PW(10, [7, "?"], answer=3), b.FG(7)],
+        [b.SEQ("day and night", 2, ask="night"), {"k": "clock", "time": "8:00"}],
+    ],
+    "prereq": [
+        [_SS("square", {"name": "triangle", "rotate": 180}, "circle"), b.PB(["triangle", "square"]), b.GB([[[0, 3], [4, 3], [2, 0]]], show=["sides"])],
+        [_CUT("square", ["diagonal"]), b.S2("right triangle", "right triangle"), b.TG("square")],
+    ],
+    "ido": [
+        [_CUT("rectangle", ["diagonal"]), _SS("rectangle", "right triangle", "right triangle"), b.PART("rectangle", 2)],
+        [_SS("right triangle", "right triangle", "triangle"), _CUT("rectangle", ["diagonal"]), b.TG("triangle")],
+    ],
+    "wedo": [
+        [_SS("right triangle", "right triangle", "parallelogram"), b.TG(), b.GB([[[0, 0], [3, 0], [4, 2], [1, 2]]], show=["sides"])],
+        [b.PF("square", folds=["diagonal"]), _SS("square", "right triangle", "right triangle"), b.PART("square", 2)],
+        [_CUT("square", ["half"]), _SS("square", "rectangle", "rectangle"), b.PART("square", 2)],
+        [_CUT("square", ["half", "half"]), b.PART("square", 4), {"k": "grid", "cols": 2, "rows": 2}],
+    ],
+    "youdo": [
+        [_CUT("rectangle", ["diagonal"]), _SS("rectangle", "right triangle", "right triangle")],
+        [_CUT("square", ["half"]), _SS("square", "rectangle", "rectangle")],
+        [_SS("right triangle", "right triangle", "triangle"), b.TG("triangle")],
+        [b.PF("square", folds=["diagonal"]), _SS("square", "right triangle", "right triangle"), b.GB([[[0, 0], [4, 0], [4, 4], [0, 4]]], show=["sides"])],
+    ],
+    "exit": [
+        [_CUT("rectangle", ["diagonal"]), _SS("rectangle", "right triangle", "right triangle"), b.TG("triangle")],
+    ],
+})
+set_support_tools(L, {
+    "warm": [(b.CN(3, color="red"), b.DC(3)), (b.NC(15, 19, hide=[17]), b.NT(15, 19, hide=[17])), (b.TF(7), b.PW(10, [7, "?"], answer=3)),
+             (b.SEQ("day and night", 2, ask="night"), {"k": "clock", "time": "8:00"})],
+    "prereq": [(b.PB(["triangle", "square"]), _SS("square", {"name": "triangle", "rotate": 180}, "circle")), (_CUT("square", ["diagonal"]), b.S2("right triangle", "right triangle"))],
+    "ido": [(_CUT("rectangle", ["diagonal"]), _SS("rectangle", "right triangle", "right triangle")), (_CUT("rectangle", ["diagonal"]), _SS("right triangle", "right triangle", "triangle"))],
+    "wedo": [(_CUT("rectangle", ["diagonal"]), _SS("right triangle", "right triangle", "parallelogram")), (b.PF("square", folds=["diagonal"]), _SS("square", "right triangle", "right triangle")),
+             (_CUT("square", ["half"]), _SS("square", "rectangle", "rectangle")), (_CUT("square", ["half", "half"]), {"k": "grid", "cols": 2, "rows": 2})],
+    "youdo": [(_CUT("rectangle", ["diagonal"]), _SS("rectangle", "right triangle", "right triangle")), (_CUT("square", ["half"]), _SS("square", "rectangle", "rectangle")),
+              (_CUT("rectangle", ["diagonal"]), _SS("right triangle", "right triangle", "triangle")), (b.PF("square", folds=["diagonal"]), _SS("square", "right triangle", "right triangle"))],
+    "exit": [(_CUT("rectangle", ["diagonal"]), _SS("rectangle", "right triangle", "right triangle"))],
+})

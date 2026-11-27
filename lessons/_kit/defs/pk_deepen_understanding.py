@@ -347,3 +347,52 @@ L["warm4_guides"] = [
           support=_S(["Put a ball on a table. Say “on”.", "Put it under the table. Say “under”."], ["Point to the table in each picture.", "Is the ball below it?"],
                      "“Under means below.”", [{"k": "position", "obj": "ball", "hide": True}])),
 ]
+
+
+# ---------- best tools (handoff/team/BESTTOOLS.md, Tim 27 Nov): each problem's 2-3 best tools, ranked, pre-loaded with its
+# values (rank 1 = the lesson's own model, then the bridge, then another view), and the support card's concrete / visual tools
+from lessons import set_best, set_support_tools  # noqa: E402
+from defs import _bpka as b  # noqa: E402
+_UH = lambda *it: b.UM(*it, mode="height", unit="cubes", units=True)
+set_best(L, {
+    "warm": [
+        [b.NT(6, 11, marker=9, hide=[10]), b.TF(9), b.FG(9)],
+        [b.S2("circle", "square", "triangle", show=["vertices"], hide=True), b.PB(["triangle"]), b.GB([[[0, 0], [4, 0], [2, 3]]], show=["sides"])],
+        [b.SEQ("day and night", 2, ask="night"), {"k": "clock", "time": "8:00"}],
+        [b.POS("ball"), b.PS("table", [["ball", "under", "table"]], ask="under")],
+    ],
+    "prereq": [
+        [b.ML(3, 5, "marble", "marble"), b.CMP(3, 5), b.FV(5)],
+        [b.TF(4), b.CM(4, "counter", "line"), b.FG(4)],
+    ],
+    "ido": [
+        [b.CM(4, "marble", "line"), b.FV(4), b.FV(5)],
+        [b.TF(8), b.CMP(4, 8), b.CT(4, 8)],
+    ],
+    "wedo": [
+        [b.MAT(6, [2, 4], kind="leg", start="parts"), b.TF(2, 4), b.PW(6, [2, 4])],
+        [b.MAT(5, [3, 2], kind="duck", start="parts"), b.TF(3, 2), b.DC(5, "frame", parts=[3, 2])],
+        [_UH(("Ali", 3, "red"), ("Mona", 6, "blue"), ("Sara", 4, "green")), b.NT(1, 6, marker=6), b.CT(3, 6, 4)],
+        [b.PW(2, [0, 2]), b.TF(0, 2), b.MAT(2, [0, 2], kind="leg", start="parts")],
+    ],
+    "youdo": [
+        [b.CM(5, "marble", "scatter"), b.TF(5), b.NC(4, 6)],
+        [_UH(("boat 1", 3, "red"), ("boat 2", 7, "blue"), ("boat 3", 5, "green")), b.NT(1, 7, marker=7), b.CT(3, 7, 5)],
+        [b.TF(2, 2), b.MAT(4, [2, 2], kind="leg", start="parts"), b.PW(4, [2, 2])],
+        [b.MAT(7, [4, 3], kind="fish", start="parts"), b.TF(4, 3), b.DC(7, "frame", parts=[4, 3])],
+    ],
+    "exit": [
+        [b.CM(6, "marble", "scatter"), b.TF(6), b.OB("ball", 6)],
+    ],
+})
+set_support_tools(L, {
+    "warm": [(b.NT(6, 11, marker=9, hide=[10]), b.TF(9)), (b.PB(["triangle", "square"]), b.S2("circle", "square", "triangle", show=["vertices"])),
+             (b.SEQ("day and night", 2, ask="night"), {"k": "clock", "time": "8:00"}), (b.PS("table", [["ball", "on", "table"], ["ball", "under", "table"]], ask="under"), b.POS("ball"))],
+    "prereq": [(b.ML(3, 5, "counter", "counter"), b.ML(3, 5, "marble", "marble")), (b.FV(4), b.FG(4))],
+    "ido": [(b.CM(4, "marble", "line"), b.FV(5)), (b.TF(8), b.CMP(4, 8))],
+    "wedo": [(b.MAT(6, [2, 4], kind="leg", start="parts"), b.PW(6, [2, 4])), (b.MAT(5, [3, 2], kind="duck", start="parts"), b.DC(5, "frame", parts=[3, 2])),
+             (b.CT(3, 6, 4), _UH(("Ali", 3, "red"), ("Mona", 6, "blue"), ("Sara", 4, "green"))), (b.FV(2), b.PW(2, [0, 2]))],
+    "youdo": [(b.CM(5, "marble", "scatter"), b.NC(4, 6)), (b.CT(3, 7, 5), _UH(("boat 1", 3, "red"), ("boat 2", 7, "blue"), ("boat 3", 5, "green"))),
+              (b.TF(2, 2), b.PW(4, [2, 2])), (b.MAT(7, [4, 3], kind="fish", start="parts"), b.DC(7, "frame", parts=[4, 3]))],
+    "exit": [(b.CM(6, "marble", "scatter"), b.TF(6))],
+})

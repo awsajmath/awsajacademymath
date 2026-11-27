@@ -275,3 +275,38 @@ L["warm4_guides"] = [
           support=_S(["Make 2 counters and 5 counters in 2 lines.", "Match them one to one.", "5 has 3 left over: 5 is more."], ["Draw a line from each cookie on the left to one on the right.", "The right set has some left: more."],
                      "“5 is more than 2.”", [{"k": "compare", "a": 2, "b": 5}, {"k": "counters", "n": 5}])),
 ]
+
+
+# ---------- best tools (handoff/team/BESTTOOLS.md, Tim 27 Nov): each problem's 2-3 best tools, ranked, pre-loaded with its
+# values (rank 1 = the lesson's own model, then the bridge, then another view), and the support card's concrete / visual tools
+from lessons import set_best, set_support_tools  # noqa: E402
+from defs import _bpka as b  # noqa: E402
+set_best(L, {
+    "warm": [
+        [b.FG(2), b.DC(2, "dice"), b.FD(2, "fingers")],
+        [b.OBI(("ball", 1), ("car", 1), ("apple", 1)), b.SORT(["ball", "car", "apple"], ["the same as car", "not the same"], answers=["not the same", "the same as car", "not the same"])],
+        [b.JUG(0.15, 0.95, 0.5), b.POUR(["cup", "cup", "cup"], [0.15, 0.95, 0.5], ask="full")],
+        [b.ML(2, 5, "cookie", "cookie"), b.CMP(2, 5), b.CT(2, 5)],
+    ],
+    "prereq": [
+        [{"k": "objects", "kind": "apple", "n": 1, "color": "red", "label": "Picture counters: the apple (hold a real banana)"}, b.SORT(["apple", "banana"], ["banana", "not a banana"], answers=["not a banana", "banana"])],
+        [b.PAT("AB", items="colors", repeats=1, blanks=0), b.OBI(("cube", 1, "red"), ("cube", 1, "blue")), b.CT(2)],
+    ],
+    "ido": [b.PATB("AB", 3, 0, items="objects"), b.PATB("AB", 3, 1, items="objects", colors=("red", "yellow"))],
+    "wedo": [b.PATB("AB", 3, 1, items="objects", colors=("brown", "yellow")), [b.PAT("AB", items="colors", repeats=3, blanks=0), b.OBI(("cube", 3, "red"), ("cube", 3, "yellow")), b.CT(6)],
+             b.PATB("AB", 3, 1, items="objects"), b.PATB("AB", 3, 2, items="objects")],
+    "youdo": [b.PATB("AB", 3, 1), b.PATB("AB", 2, 2, items="objects"), [b.PAT("AB", items="colors", repeats=2, blanks=0), b.OBI(("cube", 2, "red"), ("cube", 2, "yellow")), b.CT(4)],
+              b.PATB("AB", 3, 2, items="shapes")],
+    "exit": [[b.PAT("AB", items="colors", repeats=2, blanks=1), b.OBI(("cube", 3, "blue"), ("cube", 2, "yellow")), b.CT(5)]],
+})
+set_support_tools(L, {
+    "warm": [(b.FG(2), b.DC(2)), (b.OBI(("ball", 1), ("car", 1), ("apple", 1)), b.OBI(("ball", 1), ("car", 1), ("apple", 1))), (b.POUR(["cup"], [0.5], ask="full"), b.JUG(0.15, 0.95, 0.5)),
+             (b.ML(2, 5, "counter", "counter"), b.ML(2, 5, "cookie", "cookie"))],
+    "prereq": [({"k": "objects", "kind": "apple", "n": 1, "color": "red", "label": "Picture counters: the apple (hold a real banana)"}, b.SORT(["apple", "banana"], ["banana", "not a banana"], answers=["not a banana", "banana"])),
+               (b.OBI(("cube", 1, "red"), ("cube", 1, "blue")), b.PAT("AB", items="colors", repeats=1, blanks=0))],
+    "ido": [b.PATS("AB", 3, 0, items="objects"), b.PATS("AB", 3, 1, items="objects", colors=("red", "yellow"))],
+    "wedo": [b.PATS("AB", 3, 1, items="objects", colors=("brown", "yellow")), (b.OBI(("cube", 3, "red"), ("cube", 3, "yellow")), b.PAT("AB", items="colors", repeats=3, blanks=0)),
+             b.PATS("AB", 3, 1, items="objects"), b.PATS("AB", 3, 2, items="objects")],
+    "youdo": [b.PATS("AB", 3, 1), b.PATS("AB", 2, 2, items="objects"), (b.OBI(("cube", 2, "red"), ("cube", 2, "yellow")), b.PAT("AB", items="colors", repeats=2, blanks=0)), b.PATS("AB", 3, 2, items="shapes")],
+    "exit": [(b.OBI(("cube", 3, "blue"), ("cube", 2, "yellow")), b.PAT("AB", items="colors", repeats=2, blanks=1))],
+})
