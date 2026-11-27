@@ -4248,6 +4248,17 @@
    "ccss": "4.NF.A.2"
   },
   {
+   "id": "G4_Convert_between_metric_and_imperial_units",
+   "grade": "G4",
+   "title": "Convert between metric and imperial units",
+   "path": "lessons/g4-convert-between-metric-and-imperial-units/",
+   "sheet": "lessons/g4-convert-between-metric-and-imperial-units/sheet.pdf",
+   "extra": "lessons/g4-convert-between-metric-and-imperial-units/extra.pdf",
+   "slides": 17,
+   "wrm": "WRM Year 5 · Summer Block 5 · Step 4",
+   "ccss": "4.MD.A.1, 4.MD.A.2"
+  },
+  {
    "id": "G4_Convert_improper_fractions_to_mixed_numbers",
    "grade": "G4",
    "title": "Convert improper fractions to mixed numbers",
@@ -4268,6 +4279,17 @@
    "ccss": "4.NF.B.3"
   },
   {
+   "id": "G4_Convert_units_of_length",
+   "grade": "G4",
+   "title": "Convert units of length",
+   "path": "lessons/g4-convert-units-of-length/",
+   "sheet": "lessons/g4-convert-units-of-length/sheet.pdf",
+   "extra": null,
+   "slides": 16,
+   "wrm": "WRM Year 5 · Summer Block 5 · Step 3",
+   "ccss": "4.MD.A.1, 5.MD.A.1"
+  },
+  {
    "id": "G4_Convert_units_of_time",
    "grade": "G4",
    "title": "Convert units of time",
@@ -4277,6 +4299,39 @@
    "slides": 17,
    "wrm": "WRM Year 5 · Summer Block 5 · Step 5",
    "ccss": "4.MD.A.1"
+  },
+  {
+   "id": "G4_Count_through_zero_in_1s",
+   "grade": "G4",
+   "title": "Count through zero in 1s",
+   "path": "lessons/g4-count-through-zero-in-1s/",
+   "sheet": "lessons/g4-count-through-zero-in-1s/sheet.pdf",
+   "extra": null,
+   "slides": 15,
+   "wrm": "WRM Year 5 · Summer Block 4 · Step 2",
+   "ccss": ""
+  },
+  {
+   "id": "G4_Count_through_zero_in_multiples",
+   "grade": "G4",
+   "title": "Count through zero in multiples",
+   "path": "lessons/g4-count-through-zero-in-multiples/",
+   "sheet": "lessons/g4-count-through-zero-in-multiples/sheet.pdf",
+   "extra": "lessons/g4-count-through-zero-in-multiples/extra.pdf",
+   "slides": 17,
+   "wrm": "WRM Year 5 · Summer Block 4 · Step 3",
+   "ccss": "6.NS.C.6"
+  },
+  {
+   "id": "G4_Cube_numbers",
+   "grade": "G4",
+   "title": "Cube numbers",
+   "path": "lessons/g4-cube-numbers/",
+   "sheet": "lessons/g4-cube-numbers/sheet.pdf",
+   "extra": "lessons/g4-cube-numbers/extra.pdf",
+   "slides": 17,
+   "wrm": "WRM Year 5 · Autumn Block 3 · Step 7",
+   "ccss": "6.EE.A.1"
   },
   {
    "id": "G4_Cubic_centimetres",
@@ -4298,6 +4353,17 @@
    "extra": null,
    "slides": 16,
    "wrm": "Custom CCSS lesson · #32",
+   "ccss": "4.MD.A.1"
+  },
+  {
+   "id": "G4_Customary_length_and_weight",
+   "grade": "G4",
+   "title": "Customary length and weight - inches, feet, yards, ounces and pounds",
+   "path": "lessons/g4-customary-length-and-weight-inches-feet-yards-ounces-and-pounds/",
+   "sheet": "lessons/g4-customary-length-and-weight-inches-feet-yards-ounces-and-pounds/sheet.pdf",
+   "extra": "lessons/g4-customary-length-and-weight-inches-feet-yards-ounces-and-pounds/extra.pdf",
+   "slides": 17,
+   "wrm": "Custom CCSS lesson · #47",
    "ccss": "4.MD.A.1"
   },
   {
@@ -4333,6 +4399,17 @@
    "ccss": "4.NBT.B.6"
   },
   {
+   "id": "G4_Divide_by_10_100_and_1000",
+   "grade": "G4",
+   "title": "Divide by 10, 100 and 1,000",
+   "path": "lessons/g4-divide-by-10-100-and-1000/",
+   "sheet": "lessons/g4-divide-by-10-100-and-1000/sheet.pdf",
+   "extra": "lessons/g4-divide-by-10-100-and-1000/extra.pdf",
+   "slides": 23,
+   "wrm": "WRM Year 5 · Autumn Block 3 · Step 9",
+   "ccss": "4.NBT.A.1"
+  },
+  {
    "id": "G4_Divide_with_remainders",
    "grade": "G4",
    "title": "Divide with remainders",
@@ -4365,6 +4442,39 @@
    "ccss": "4.NBT.B.4, 5.NBT.B.7"
   },
   {
+   "id": "G4_Equivalent_fractions_and_decimals_hundredths",
+   "grade": "G4",
+   "title": "Equivalent fractions and decimals (hundredths)",
+   "path": "lessons/g4-equivalent-fractions-and-decimals-hundredths/",
+   "sheet": "lessons/g4-equivalent-fractions-and-decimals-hundredths/sheet.pdf",
+   "extra": "lessons/g4-equivalent-fractions-and-decimals-hundredths/extra.pdf",
+   "slides": 18,
+   "wrm": "WRM Year 5 · Spring Block 3 · Step 3",
+   "ccss": "4.NF.C.6"
+  },
+  {
+   "id": "G4_Equivalent_fractions_and_decimals_tenths",
+   "grade": "G4",
+   "title": "Equivalent fractions and decimals (tenths)",
+   "path": "lessons/g4-equivalent-fractions-and-decimals-tenths/",
+   "sheet": "lessons/g4-equivalent-fractions-and-decimals-tenths/sheet.pdf",
+   "extra": null,
+   "slides": 13,
+   "wrm": "WRM Year 5 · Spring Block 3 · Step 2",
+   "ccss": "4.NF.C.6"
+  },
+  {
+   "id": "G4_Equivalent_fractions_decimals_and_percentages",
+   "grade": "G4",
+   "title": "Equivalent fractions, decimals and percentages",
+   "path": "lessons/g4-equivalent-fractions-decimals-and-percentages/",
+   "sheet": "lessons/g4-equivalent-fractions-decimals-and-percentages/sheet.pdf",
+   "extra": "lessons/g4-equivalent-fractions-decimals-and-percentages/extra.pdf",
+   "slides": 15,
+   "wrm": "WRM Year 5 · Spring Block 3 · Step 15",
+   "ccss": "4.NF.C.5, 4.NF.C.6, 6.RP.A.3"
+  },
+  {
    "id": "G4_Estimate_area",
    "grade": "G4",
    "title": "Estimate area",
@@ -4374,6 +4484,17 @@
    "slides": 19,
    "wrm": "WRM Year 5 · Spring Block 4 · Step 6",
    "ccss": "3.MD.C.5, 3.MD.C.6, 4.MD.A.3"
+  },
+  {
+   "id": "G4_Estimate_capacity",
+   "grade": "G4",
+   "title": "Estimate capacity",
+   "path": "lessons/g4-estimate-capacity/",
+   "sheet": "lessons/g4-estimate-capacity/sheet.pdf",
+   "extra": "lessons/g4-estimate-capacity/extra.pdf",
+   "slides": 17,
+   "wrm": "WRM Year 5 · Summer Block 6 · Step 4",
+   "ccss": "3.MD.A.2"
   },
   {
    "id": "G4_Extend_growing_shape_patterns",
@@ -4438,6 +4559,17 @@
    "ccss": "4.OA.A.3"
   },
   {
+   "id": "G4_Find_the_whole",
+   "grade": "G4",
+   "title": "Find the whole",
+   "path": "lessons/g4-find-the-whole/",
+   "sheet": "lessons/g4-find-the-whole/sheet.pdf",
+   "extra": "lessons/g4-find-the-whole/extra.pdf",
+   "slides": 20,
+   "wrm": "WRM Year 5 · Spring Block 2 · Step 6",
+   "ccss": "4.NF.B.4"
+  },
+  {
    "id": "G4_Follow_a_given_rule_to_extend_a_number_pattern",
    "grade": "G4",
    "title": "Follow a given rule to extend a number pattern",
@@ -4446,6 +4578,17 @@
    "slides": 17,
    "wrm": "Custom CCSS lesson · #21",
    "ccss": "4.OA.C.5"
+  },
+  {
+   "id": "G4_Fraction_of_an_amount",
+   "grade": "G4",
+   "title": "Fraction of an amount",
+   "path": "lessons/g4-fraction-of-an-amount/",
+   "sheet": "lessons/g4-fraction-of-an-amount/sheet.pdf",
+   "extra": "lessons/g4-fraction-of-an-amount/extra.pdf",
+   "slides": 18,
+   "wrm": "WRM Year 5 · Spring Block 2 · Step 5",
+   "ccss": "4.NF.B.4"
   },
   {
    "id": "G4_Multi_step_addition_and_subtraction_problems",
