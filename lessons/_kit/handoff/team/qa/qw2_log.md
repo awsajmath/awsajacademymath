@@ -33,6 +33,30 @@
 - [support] support cards on 15 problems + 4 warm4_guides; tools preloaded
 - answers recomputed: correct. CCSS column subtraction of tens present (wedo + youdo). slashcheck 0.
 
+## G1_Add_and_subtract_1s
+- [picture-mismatch] wedo "Start at 19. Count back 13" and youdo "Start at 5. Count on 7": the hops were drawn to the end number (gave the answer away) -> plain 0 to 20 line, students draw the hops
+- [layout-overflow] those 0 to 20 lines: labels 10 to 20 ran together ("1011121314") -> font 24 -> 19, labels now separate
+- [wording-sped-ell] check A "What number is shown?" -> "Write the number."; youdo "Which is the same as 64 + 3? Circle." -> "Circle the answer to 64 + 3."
+- [tools] tools loaded the ANSWER (bundles 69 for 65 + 4, 45 for 42 + 3, 55 for 57 − 2, 67 for 64 + 3, 24 for 23 + 1) and exits had none -> each problem's start numbers, hops, columns
+- [support] support cards on 20 problems + 4 warm4_guides; tools preloaded
+- practice level OK (6 + 3, 9 − 4). CCSS count on/back, column, MC, T/F present. Answers recomputed: correct. slashcheck 0.
+
+## G1_Add_by_making_10
+- [wording-sped-ell] 5 prompts began with a bare sum ("8 + 5. Fill the ten frame first.") -> "Find 8 + 5. ..."; "Fill in the blank." x3 -> "Complete the sentence."; story "How many cars are there now?" -> "Find how many ..."; "Which is easier to add ...? Explain." -> "Find 9 + 6 and 10 + 5. Explain which is easier."
+- [layout-fill] ido[1] number line 9 to 13 tiny (w 300) -> w 520
+- [tools] exits had no tools; wedo T/F, circle-all, story had one frame only -> all their numbers pre-loaded
+- [support] support cards on 18 problems + 4 warm4_guides; tools preloaded
+- practice level OK (5 + 5, 7 + _ = 10, 9 − 4). CCSS "is the same as 10 + ___", column, MC, T/F present. Answers recomputed: correct. slashcheck 0.
+- [layout-fill] page 5 has an empty top half above the exit ticket (renderer page break, WARN only) -> not fixed: renderer placement
+
+## G1_Add_equal_groups
+- [practice-level] warm4 box 3: "10 more than 45" (G1 place value skill) -> "1 more than 45" (= 46); Rotate line updated
+- [wording-sped-ell] check A/B, wedo "How many fingers?", "How many dirhams?", "True or false?", youdo Kim "How many ... could Kim have?", "Is 2 + 2 + 2 + 3 equal groups?" -> Count / Circle the answer / Find / Circle True or False / Circle Yes or No (sheet + slides)
+- [layout-fill] check C count-in-2s track tiny (48 x 40) -> 70 x 58; wedo towers of 5 tiny (s 20) -> s 32
+- [tools] exits had no tools -> equal groups 3 x 6, 3 x 5; circle-all now loads each grouping
+- [support] support cards on 19 problems + 4 warm4_guides; tools preloaded
+- answers recomputed: correct. No CCSS gaps listed. slashcheck 0.
+
 # qw2 part 01 log (G1, 27 Nov)
 
 ## G1_Compare_volume_and_capacity
@@ -82,6 +106,39 @@
 - [support] support cards on 19 problems + 4 warm4_guides; exit notes got tools; tools preloaded (coins bills per set, jump number lines per note, compare bar models, part-whole 35 + 50, column 45 + 38, bundles, tenframe 13, fractionbar 4 shaded 3)
 - answers recomputed (40, QR 5, 20, QR 20, QR 36, QR 30, QR 77, QR 71, True, QR 50, QR 15, QR 50, QR 27, QR 85, QR 83, Sara, QR 85, QR 31, A): correct. slashcheck 0. audit 0, check_layout 0 FAIL (5+2).
 
+## G1_Count_money_pounds_and_pence
+- [repeat] exit 1: same set as I Do 2 (QR 5, QR 1, 50, 25, 5 dh = QR 6 and 80 dh) -> QR 5, QR 1, QR 1, 25, 10, 1 dh = QR 7 and 36 dh; note and exits line updated
+- [support] support cards on 19 problems + 4 warm4_guides; exit notes got tools; tools preloaded (coins/bills per set, part-whole QR part and dh part, missing-note bar models 15/11/16, compare bar of riyals, tenframes 16 and 3, 5s hundred window)
+- practice level: warm4 16 − 8, 25 dh, 5s from 35, 3 + 7: K/G1 review, no change.
+- answers recomputed (41 dh, QR 16, QR 5, QR 6 and 21 dh, QR 6 and 80 dh, QR 11 and 75 dh, QR 15 and 36 dh, QR 5, False, QR 6 and 15 dh, QR 20 and 51 dh, QR 5 and 50 dh, QR 7 and 40 dh, QR 2 and 66 dh, QR 1, Huda, QR 6 and 50 dh, QR 7 and 36 dh, QR 5): correct. slashcheck 0. audit 0, check_layout 0 FAIL (5+2).
+
+## G1_Count_objects_to_100_by_making_10s
+- [repeat] exit 1: straws 3 bundles and 6 (= I Do 1, 36) -> 5 bundles and 4 = 54; exit 2: 42 cubes (= We Do 3's 42) -> 46 cubes; notes and exits line updated
+- [layout-fill] We Do 1 stars s=30 -> 40 (width-bound, only a little bigger)
+- [support] support cards on 20 problems + 4 warm4_guides; exit notes got tools; tools preloaded (bundles tens/ones + pvchart T O with each number, number line in 10s to 50, tenframes 10+4 / 6 / 10+3, hundred square 10s column)
+- practice level: warm4 10 + 4, 20 30 _, 6 + _ = 10, 13: K level, no change.
+- answers recomputed (50, 14, 30, 36, 23, 45, 48, No 42, 27, 51, 35, 32, b) 67, True False, 64, No 100, 54, 46): correct. slashcheck 0. audit 0, check_layout 0 FAIL (5+2).
+
+## G1_Count_sides_on_2D_shapes
+- [practice-level] warm4 box 4: 42 + 35 (2-digit + 2-digit) -> 40 + 30 = 70 (add tens); warm guide bundles tool 4 tens 2 -> 4 tens
+- [support] support cards on 20 problems + 4 warm4_guides (notes are plain _gd strings with tools already set: card appended in the def); tools preloaded (shapes2d per shape with sides, counters = number of sides, grid for the plus shape, part-whole 15 = 5 + 5 + 5, tenframe 14, compare 35/53, bundles 7 tens)
+- answers recomputed (circle, A, 9, 4 5 3 6, 6, 6, 12, No 6, No 5 pentagon, 5 and 3, square 4, hexagon 6, No 4, B C F, A C D (the star has 12 sides), D B A C, sticks e.g. 5+5+5, pentagon 5, No 6 hexagon): correct. slashcheck 0. audit 0, check_layout 0 FAIL (5+2).
+
+## G1_Count_vertices_on_2D_shapes
+- [practice-level] warm4 box 4: 68 − 25 (2-digit subtract, G2) -> 70 − 30 = 40 (subtract tens)
+- [support] support cards on 20 problems + 4 warm4_guides (plain _gd strings with tools already set: card appended); tools preloaded (shapes2d with vertices, counters = vertices, part-whole 10 = 5 + 5 for the star, jumps +4 +3 +4 +3 for the term pattern, tenframe 8+7, 120 chart 111 to 120, part-whole 47 = 40 + 7, bundles 7 tens)
+- answers recomputed (4, hexagon, Yes, 4 5 3 8, 5, 6, same, No 10, A C F, 5 and 3, square 4, hexagon 6, 8, B C E, A C D, 4 or 5, 4 7 11 -> 14, 5 and 6, 7): correct. slashcheck 0. audit 0, check_layout 0 FAIL (5+2).
+
+## G1_Count_vertices_on_3D_shapes
+- [practice-level] warm4 box 4: 34 + 25 (2-digit + 2-digit) -> 30 + 20 = 50 (add tens); warm_domains and guide Warm-up text updated
+- [support] support cards on 20 problems + 4 warm4_guides (plain _gd strings with tools already set: card appended, in the final We Do order); tools preloaded (shapes3d per solid with vertices, counters = vertices, part-whole 12 = 6 + 6, number lines marking 0 5 6 8 / 4 6 8 10 / 1 4 6 8, compare 8/0, 0/1, 0/8, tenframe 7, bundles 52 and 5 tens)
+- answers recomputed (6, B, 3, 8, 3 + 3 = 6, 0 0, No 8, 1, B (0 8 5 6), Yes 8, 4, 8 and 0, B sphere, D C A B, more, fewer, No 12, A and C, 5, fewer): correct. slashcheck 0. audit 0, check_layout 0 FAIL (5+2, PASS).
+
+## G1_Describe_movement
+- [support] support cards on 19 problems + 4 warm4_guides; exit notes got tools; tools preloaded (gridmap with each problem's start, goal and facing, position, turns down, numbertrack 1 to 6, tenframe 9+6, fractionbars 2 and 4 shaded 3, pvchart 43)
+- practice level: warm4 9 + 6 and non-operation boxes (equal parts, 43, 3 quarters): no change. No CCSS gaps listed.
+- answers recomputed (left, 6, down, 3 right, dot 2 up, 3 up, dot 3 left, False, 3 right 2 up, right, 3, dot 2 left, dot 3 right, dot 2 right, 3 up 2 right, both, dot 1 up 3 right, dot 2 left 1 up, down): correct. slashcheck 0. audit 0, check_layout 0 FAIL (5+2).
+
 # qw2 part 02 log (G1, 27 Nov)
 
 ## G1_Describe_turns
@@ -116,6 +173,28 @@
 - [tools] ido[1] tool was "objects: fish 4" for cats/dogs/birds; most tools were bare counters -> pictogram tool (cats, vals, key 1, icon) and tally tool with each problem's data, on every problem
 - [support] support cards on 21 problems + 4 warm4_guides; tools preloaded
 - answers and picture counts recomputed (animals 4/6/3, shapes 5/3, 4 + 3 + 5 = 12): all correct. No CCSS gaps listed. slashcheck 0. audit 0, check_layout 0 FAIL (5 pages + 2 Extra).
+
+## G1_Draw_pictograms_2_5_and_10
+- [repeat] warm4 box 3 "Half of 10" and box 4 "Count in 2s: 4, 6, ___" practise what the lesson builds on (half symbols, skip counting = check C and the method) -> time "1 hour after 2 o’clock" (3 o’clock) and place value "4 tens and 3 ones" (43); strands and warm tier2 updated
+- [repeat] exit[1] "1 circle = 2. How many circles show 6?" = I Do 2 apple row (6, key 2) -> 12 (6 circles); note, tools and guide exits updated
+- [wording-sped-ell] check A slide "10, 20, 30, ___" did not match the sheet "20, 30, ___" -> slide matches
+- [tools] tools were a 0 to 50 number track in 1s labelled "Count in 5s" -> number line in the key's steps with the jumps to that number, plus the pictogram tool (cats, values, key 2/5/10) for every table problem
+- [support] support cards on 22 problems + 4 warm4_guides; tools preloaded
+- answers recomputed (half symbols 3 = 1 and a half, 7 = 3 and a half, 25 = 2 and a half, 35 = 3 and a half): correct. No CCSS gaps listed. slashcheck 0. audit 0, check_layout 0 FAIL (5 pages + 1 Extra).
+
+## G1_Estimate_numbers_on_a_number_line
+- [repeat] warm4 box 3 "60 to 70 number line, read the arrow" (number lines = today's skill) -> time "half past 7 or half past 6" (clock); guide Warm-up rotate line updated
+- [omission] We Do 4 (Mo, true or false) is "slides only (Extra Practice PDF full)" -> not fixed: renderer moves it; 22 full-width number-line cells do not fit 5 + 2 pages
+- [tools] no problem had tools -> numberline on every problem with its own range, marks and "?" at the arrow (plus a zoomed 10s interval with the halfway mark)
+- [support] support cards on 21 problems + 4 warm4_guides; tools preloaded
+- answers checked (estimates accept a range): correct. No CCSS gaps listed. slashcheck 0. audit 0, check_layout 0 FAIL (5 pages + 2 Extra).
+
+## G1_Fact_families_addition_and_subtraction_bonds_within_20
+- [practice-level] warm4 box 4: "23 + 14 =" (2-digit addition, G1 level; also today's add/subtract domain) -> money "How much money? 10 dh, 10 dh, 5 dh" (25 dh); warm_domains and guide rotate line updated
+- [omission] We Do 3, We Do 4 and You Do 6 are "slides only (Extra Practice PDF full)" -> tried narrower bar models (wide off) -> not fixed: the renderer's cell heights for 2-line fact frames do not fit 5 + 2 pages; needs a layout look
+- [support] support cards on 22 problems + 4 warm4_guides; existing tools already pre-loaded with each problem's numbers (kept)
+- [ccss-test-type] "___ + 7 = 13 and 13 − 7 = ___" think-addition (OA Q6, listed for unbuilt Related facts): already practised by exit 2 "13 + ___ = 15, 15 − ___ = 13"; no change
+- answers recomputed: all correct. slashcheck 0. audit 0, check_layout 0 FAIL (5 pages + 2 Extra).
 
 # qw2 part03 log (G1, 27 Nov)
 
@@ -190,6 +269,50 @@
 - [spelling-style] "go round (again)", "round and round" in notes and guide -> "around"
 - [tools] bar model tools were bare {"k": "barmodel"} (no values) -> share mode with total, groups and answer (12 ÷ 4, 20 ÷ 5); exit tools added (3 groups of 6; 30 flowers into 5 vases)
 - [support] support cards on 19 problems + 4 warm4_guides; tools preloaded (equal groups, share bar models, ten rods)
+- audit 0 missing, check_layout 0 FAIL, slashcheck 0
+
+## G1_Make_tally_charts
+- [practice-level] warm-up box 4: 26 + 10 -> 30 + 20 (add tens, K level)
+- [other] warm-up box 1 "Count in 5s" was the lesson's own method (gates are counted in 5s; Check A also counts in 5s) -> "Count in 2s: 2, 4, 6, ___, ___"; Rotate strands and tier2 line updated
+- [repeat] exit 1 "Draw tally marks for 12" repeated I Do 2 -> 14; exit 2 (count 6 marks) repeated You Do ★★★ Sam's 6 marks -> 11 marks; notes, tools and guide exit lines updated
+- [support] support cards on 21 problems + 4 warm4_guides; tools preloaded (tally with each number or chart rows, counters, picture counters per shape, compare bars)
+- [other] We Do 4 and You Do 6 stay slides-only (sheet 5/5 and Extra 2/2 full) -> not fixed: caps
+- audit 0 missing, check_layout 0 FAIL, slashcheck 0
+
+## G1_Make_the_same_amount
+- [wording-sped-ell] We Do 4 "True or false? Explain." -> "Circle True or False. Explain why."
+- [tools] exit 1 and exit 2 had no tools -> coins 50, 10, 10 and 25, 25, 10, 10; sets A (25, 25) and C (10 x 4, 5)
+- [support] support cards on 19 problems + 4 warm4_guides; tools preloaded (coins / notes with each problem's own set, equal-parts bar models for swaps, part-whole and number line for the missing coin)
+- [layout-fill] Extra Practice QR 50 / QR 10 notes and exit 2 coin sets print small in their cells -> not fixed: helper C() sizes (g1_count_money_pence), not a FAIL
+- [other] lesson title reads "Make the same amount (riyals and dirhams)" (slug keeps the old US title) -> left as is
+- audit 0 missing, check_layout 0 FAIL, slashcheck 0
+
+## G1_Measure_in_centimetres
+- [tools] ruler tools for objects that do not start at 0 were loaded with the LENGTH as the end mark (straw 2 to 9 instead of 2 to 11; Kim's crayon 1 to 5 instead of 1 to 6; stick 3 to 7 instead of 3 to 10; exit line 2 to 6 instead of 2 to 8) -> end marks fixed; exit 2 also gets the number line with the 2 to 8 jump
+- [practice-level] warm-up box 4: 42 − 7 -> 15 − 7 (within 20); warm tier2 help updated
+- [wording-sped-ell] Check B "Is the arrow the length or the height?" -> "... Circle."
+- [teacher-notes] notes were built with lessons._gd directly (fields lost) -> def-local _gd wrapper keeps the fields so the support card can be added (def-only)
+- [support] support cards on 20 problems + 4 warm4_guides; tools preloaded (ruler with each object's start and end, cm cubes, number line jumps for not-at-0 items)
+- audit 0 missing, check_layout 0 FAIL, slashcheck 0
+
+## G1_Measure_in_litres
+- [practice-level] warm-up box 4: 68 − 35 (column) -> 16 − 5 (within 20); strand, Rotate and tier2 updated
+- [repeat] exit 1 (bucket at 8 L, lines in 2s) repeated I Do 2 -> 4 L (lines in 2s); notes, tools and guide exit line updated
+- [layout-fill] exit 1 bucket printed tiny in a full-width exit row -> both exit problems half width; bucket now fills its cell
+- [picture-mismatch] You Do ★★ "Each bucket holds 10 L" but the picture shows bottles -> "Each bottle holds 10 L"; steps updated
+- [wording-sped-ell] You Do ★★★ "Circle True or False. Explain." -> "Explain why."
+- [tools] We Do 3, You Do 3, You Do 6, You Do 8 and exit 2 had no tools -> jug (big/small containers, 1 L), equal-groups bar of 3 x 10 L, jug 6 L in 2s
+- [support] support cards on 20 problems + 4 warm4_guides; tools preloaded (jug with each value, max and line step; number lines in the scale's step; bar models for totals)
+- [layout-fill] You Do ★★★ Kim's bucket prints small in its Extra cell -> not fixed (not a FAIL)
+- audit 0 missing, check_layout 0 FAIL, slashcheck 0
+
+## G1_Measure_in_millilitres
+- [practice-level] warm-up box 4: 54 + 32 (column) -> 40 + 30 (add tens, K level)
+- [other] warm-up box 2 "Circle the glass with more water" (volume: the lesson's own measure, and the Check does full/not full) -> place value "5 tens and 2 ones = [ ]" (52); Rotate strands and tier2 line updated
+- [repeat] exit 1 (70 mL) repeated We Do 3 (draw 70 mL) -> 20 mL; exit 2 (45 mL) repeated I Do 2 -> 85 mL (lines worth 5); notes, tools and guide exit lines updated
+- [tools] Check B / C and We Do 4 number lines had no step, marks or jumps -> 10s with the 30 to 40 jump, 40 to 45 jump, 5s jumps to 15; exit tools added (jug 20 mL; 85 mL in 5s)
+- [support] support cards on 20 problems + 4 warm4_guides; tools preloaded (jug with each volume and line step, number lines around each reading)
+- [other] Check prints B (full row) above A and C -> renderer box order (Needs shared fix)
 - audit 0 missing, check_layout 0 FAIL, slashcheck 0
 
 # qw2 part 04 log (G1, 27 Nov)
@@ -269,6 +392,44 @@
 - [support] support cards on 22 problems + 4 warm4_guides; tools preloaded (fraction bars / circles den 4 with the shaded quarters, part-whole 3 and 1, cube with faces and net)
 - answers recomputed: correct. Practice level: 14 − 6 (K level). CCSS G Q6 word multiple choice present (You Do and exit, "one whole" included). slashcheck 0. Audit 0, check_layout 0 FAIL (5 + 2 Extra).
 
+## G1_Related_facts
+- [repeat] Learn picture 3 + 5 / 30 + 50 was exactly I Do 1 -> Learn shows 2 + 5 / 20 + 50 (rule text updated)
+- [wording-sped-ell] Check B "How many?", warm box 2 "How much money?", We Do 4 "Is Mo right?" -> "Count the tens.", "Count the money.", "... Is Mo right? Circle."
+- [support] support cards on 20 problems + 4 warm4_guides; tools preloaded (bundles for both parts, part-whole in ones and tens, ten frames and number lines for ___ + 7 = 13 / 13 − 7 = ___, bar model and number line for the 2-step dates story, coins 4 x 5 dh, compare 39 and 93)
+- answers recomputed: correct. Practice level: warm 9 + 1, 4 x 5 dh, 39 vs 93, 16 + 4 (K level); fluency items are today's skill. CCSS OA Q6 (___ + 7 = 13 and 13 − 7 = ___) present (We Do 3, You Do ★★, exit 2). slashcheck 0. Audit 0, check_layout 0 FAIL (5 + 2 Extra; We Do 3, We Do 4 and You Do 3 are slides only: see Needs shared fix).
+
+## G1_Shape_patterns_with_turns
+- [other] warm-up boxes 2 (name a quarter turn) and 3 (continue triangle, square ...) practised the lesson's own strand (position / patterns; the check's job) -> time (half past 9, last week) and fractions (is 1 quarter shaded?, last term); strand list and warm tier2 updated
+- [practice-level] warm-up box 4: 52 − 20 -> 50 − 20 (K level: subtract tens)
+- [repeat] exit 1 triangle quarter turns clockwise repeated You Do ★★ 2 (the same triangle pattern and rule) -> half circle, quarter turns counterclockwise; notes, tools and guide exit line updated
+- [wording-sped-ell] I Do 2 "Who is right?", You Do ★★ and exit "A ... turn is the same as:" (no command) -> "Circle who is right.", "Circle the turn that is the same as ..."
+- [teacher-notes] every turns tool was {"k": "turns"} with no setup (15 notes) -> each loaded with its start, turn, direction and end; the exit notes had no tools -> added
+- [support] support cards on 21 problems + 4 warm4_guides; tools preloaded
+- answers recomputed: correct (incl. the half circle exit: dome up, curve left, curve down, next curve right). slashcheck 0. Audit 0, check_layout 0 FAIL (5 + 2 Extra).
+
+## G1_Sort_2D_shapes
+- [ccss-test-type] G test Q2 "Circle all the rectangles" (turned square, parallelogram distractor) missing -> You Do ★★★ 7 (was "Draw 3 different pentagons") is now "Circle all the rectangles." (turned square, rectangle, parallelogram, triangle, thin rectangle, hexagon; A, B, E) with notes
+- [ccss-test-type] G test Q3 "Circle the word that names this shape" (triangle / trapezoid / square) missing in the exit -> exit 2 (was true / false 5 sides) is now that item, and the exits are ordered so it stays on the exit page (Kay's sort, a near repeat of You Do ★★ 4, goes to Extra Practice)
+- [teacher-notes] no problem had tools (lesson tools counters, grid, timer) -> every note now has a 2D shapes tool with that problem's shapes (sides / vertices / angles shown); lesson tools shapes2d, patternblocks, grid
+- [practice-level] warm-up box 3: 25 + 10 (G1 level, and a second addition box) -> 15 − 5 (K level); warm_domains and the guide's Warm-up line updated
+- [wording-sped-ell] Check A "What is this shape called?", B "How many sides?", C "How many vertices?", I Do 2 and You Do ★ 3 "How have the shapes been sorted?", "Is Kay right?" -> "Circle the name of the shape.", "Count the sides.", "Count the vertices.", "Write the sorting rule.", "... Is Kay right? Circle."
+- [wording-sped-ell] the lesson says "vertices" in G1 (Fixed math words: say "corner" in PK4 to G1) -> not fixed: WRM Y2 and the CCSS test use vertex; for Tim to decide
+- [support] support cards on 21 problems + 4 warm4_guides; tools preloaded
+- answers recomputed: correct. slashcheck 0. Audit 0, check_layout 0 FAIL (5 + 2 Extra; We Do 4 slides only).
+
+## G1_Subtract_1digit_from_2digit_across_10
+- [practice-level] warm-up box 4: 26 + 7 (G1 level: 2-digit add across 10) -> 8 + 7 (K level)
+- [wording-sped-ell] warm box 3 "How much money?", I Do 2 (no command), You Do ★★★ "Is Tiny correct?", exit 2 "Which did you choose? Why?" -> "Count the money.", "... Write the answer.", "... Is Tiny correct? Circle.", "Work out 46 − 9. Circle the method you used. Explain why."
+- [support] support cards on 14 problems + 4 warm4_guides; tools preloaded (number lines with the 2 jumps through the ten, part-whole of the number taken away, bundles, T | O chart, coins 25 and 5 dh)
+- answers recomputed: correct (37, 16, 36, 30, 27, 20, 15, 3, 27, 24, 55, 24, 65, 27, 28, 37). slashcheck 0. Audit 0, check_layout 0 FAIL (5 pages + 1 Extra; page 5 has an empty band above the exit: renderer places the exit at the page foot).
+
+## Needs shared fix
+- L["warm4_guides"] is set in all 14 lessons, but nothing reads it yet (grep: no use in render_html.py, render_site.py, player/*). The warm-up slides still show the shared warm_guide. Proposed: render_html.py / player guide panel use L["warm4_guides"][i] for warm-up box i when present (with its tools and support card).
+- render_sheet2 Extra Practice packing: "slides only (Extra Practice PDF full)" drops problems from print although the last Extra page has room (G1_Related_facts: Extra page 2 holds 1 problem, yet We Do 3, We Do 4 and You Do 3 are slides only; also G1_Partition_numbers_to_100 We Do 4, G1_Recognise_a_quarter We Do 4, G1_Sort_2D_shapes We Do 4). Proposed: fill the last Extra page before marking items slides only.
+- audit.py does not check the 26 Nov additions (support card on every problem, warm4_guides length 4, tools present). Proposed: add those checks so gaps show up.
+
+COUNTS reviewed=14 found=50 fixed=49 by type: math=0, picture-mismatch=1, count-mismatch=0, unanswerable=0, wording-sped-ell=14, teacher-notes=3, omission=0, fraction-slash=0, money=0, layout-overflow=0, layout-fill=0, layout-pages=0, work-area=0, ccss-test-type=3, spelling-style=0, repeat=14, other=6, practice-level=9, support=14 (all 14 lessons: 290 problem cards + 56 warm4_guides), tools=3 (generic or missing tools; every tools list is now preloaded)
+
 # qw2 part 05 log (G1, 27 Nov)
 
 ## G1_Subtract_across_10
@@ -306,4 +467,24 @@
 - [tools] prereq C number line 0 to 20 with no step or jumps -> step 5, jumps back 20, 15, 10, 5; exits had no tools -> clock 7:50 / 4:45 + count-back number line
 - [support] support cards on 21 problems + 4 warm4_guides; tools preloaded (clock times, number line 0 to 60 counting back in 5s from 60 to the minute hand, ten frame 10, part-whole 10)
 - answers recomputed: correct (20 past 2, 9, 5; 20 to 7, 10 to 5, quarter to 3; 25 to 9, 5 to 11, quarter to 2, False 20 to 6; 10 to 4, quarter to 12, 7 o'clock, 20 to 10, 25 to 3, 10 to 6, B and C, 25; 10 to 8, quarter to 5). Practice level: 10 − 4 (K). No CCSS gaps listed. slashcheck TOTAL 0. Audit 0, check_layout 0 FAIL (5 + 2 Extra).
+
+## G1_Temperature
+- [repeat] exit 1 read the arrow at 14 °C on the 0 to 20 thermometer (marks of 2) = I Do 1 -> arrow at 12 °C; note, watch line, guide exits line updated
+- [tools] I Do 3, We Do 3, You Do 5, 6, 8 and both exits had no tools -> number lines with the thermometer's marks and the reading marked / jumps +5, −3 (the fixed-list "thermometer" key has no player tool, so a number line with the same scale stands in)
+- [layout-fill] horizontal thermometers in half-width cells print short (11 to 13 space WARNs) -> not fixed: a shorter tube (w=260) only crowded the labels; reverted. Needs renderer/helper sizing (see Needs shared fix)
+- [support] support cards on 20 problems + 4 warm4_guides; tools preloaded (thermometer number lines, compare 24/18, bar model Doha 32 / London 14, ten frames, equal groups 14 into 2, coins 10 5 5)
+- answers recomputed: correct (40, 6, 25; 2/14, 35, 30; 70, False 38, B, 17; 9, 40, 60, 2/16, 45, 9, 18, True; 2/12, 14). Practice level: 8 + 6, half of 14, 10 + 5 + 5 dh, count in 2s (K). No CCSS gaps listed. slashcheck TOTAL 0. Audit 0, check_layout 0 FAIL (5 + 2 Extra).
+
+## G1_The_5_and_10_times_tables
+- [repeat] You Do 8 true/false "6 × 5 = 3 × 10" repeated I Do 1 (6 × 5 and 3 × 10) -> "10 × 5 = 5 × 10" (True); steps updated
+- [support] support cards on 21 problems + 4 warm4_guides; tools preloaded (arrays 6×5 / 3×10 etc., equal groups, number lines in 5s and 10s with jumps, 100 square multiples, coins 10 dh ×4 and 5 5 5 10 10, compare 30/60 and 46/64)
+- answers recomputed: correct (40, 15, 40; 30/30, tracks; 35 5s only / 80 both / 65 5s only, 20/20, <, 6; 40/40 dh, 25/50, 20 40 60, 25 30 45 50, 1/10, b) 40, 35 dh, T T F; 35/70, 8). Practice level: 6 + 4, 3 coins of 5 dh, 46 vs 64, 4 × 5 (K: small equal groups of 5). No CCSS gaps listed. slashcheck TOTAL 0. Audit 0, check_layout 0 FAIL (5 + 2 Extra).
+
+## G1_The_5_times_table
+- [repeat] exit 1 "8 × 5 = ___" repeated We Do 4 (40 = 5 × 8) and "___ × 5 = 25" repeated exit 2 (5 coins, 5 × 5) -> "10 × 5 = 50", "3 × 5 = 15"; note, tools, guide exit line updated
+- [wording-sped-ell] You Do 7 "He pays with 50 dh" (guessed pronoun for Jack) -> "Jack pays with 50 dh"; watch line too
+- [layout-overflow] You Do 6 "6 × 5 ? 4 × 5 + 2 × 5" wrapped inside "2 × 5" in a half cell -> wide=True (one line)
+- [support] support cards on 21 problems + 4 warm4_guides; tools preloaded (equal groups of 5 with totals, 5s number lines with the jumps, fingers 5, coins 5 dh ×4/5/6, arrays, compare 35/40, bar model 50 = 20 + ?)
+- [other] the planner keeps We Do 4 (missing numbers 9 × 5, 5 × 8) on slides only (sheet 5/5 + Extra 2/2 full) -> not fixed: caps reached
+- answers recomputed: correct (20, 10, 15; 15, 35; 30, 20, <, 45/8; 10, 20, 20 25, 55/7/0/2, c), =, 30 dh, No 35; 50/3, 25). Practice level: 8 + 2, 2 coins of 10 dh, 75 vs 57, 2 × 3 array (K). No CCSS gaps listed. slashcheck TOTAL 0. Audit 0, check_layout 0 FAIL (5 + 2 Extra).
 

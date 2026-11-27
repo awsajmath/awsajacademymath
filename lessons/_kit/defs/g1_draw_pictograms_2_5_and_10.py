@@ -18,8 +18,8 @@ WARM4 = [
     calc("6 + 7 =", "13", "Addition", "fluency"),
     Wm(wq("Circle the lighter one.", balance("bucket", "cup", "left", s=70, W=300)) + choices(["bucket", "cup"]), "cup",
        "Which is lighter?", "Mass", "last week"),
-    Wm(big("Half of 10 = {B}"), "5", "Half of 10 = ___", "Halves", "last month"),
-    Wm(wq("Count in 2s.") + fr("4, 6, {S}"), "8", "Count in 2s: 4, 6, ___", "Count in 2s", "last term"),
+    Wm(wq("Write the time.") + fr("1 hour after 2 o’clock is {S} o’clock."), "3 o’clock", "1 hour after 2 o’clock is ___ o’clock.", "Time", "last month"),
+    Wm(wq("Write the number.") + fr("4 tens and 3 ones = {S}"), "43", "4 tens and 3 ones = ___", "Place value", "last term"),
 ]
 
 L = dict(
@@ -31,7 +31,7 @@ L = dict(
     ccss="1.MD.C.4, 2.MD.D.10",
     wrm="WRM Year 2 · Summer Block 3 · Step 6",
     prereq=[
-        dict(q=wq("Count in 10s.") + fr("20, 30, {S}"), a="40", slide="Count in 10s: 10, 20, 30, ___"),
+        dict(q=wq("Count in 10s.") + fr("20, 30, {S}"), a="40", slide="Count in 10s: 20, 30, ___"),
         dict(q=wq("Count in 5s.") + fr("15, 20, {S}"), a="25", slide="Count in 5s: 15, 20, ___"),
         dict(q=big("Half of 4 = {B}"), a="2", slide="Half of 4 = ___"),
     ],
@@ -82,11 +82,11 @@ L = dict(
     exit=[
         dict(prompt="Complete the pictogram. 1 circle = 5 votes.",
              svg=blank(["tennis", "football"], ("Sport", "Pictogram"), "5 votes", [10, 25], "Votes"), a="tennis 2, football 5 circles"),
-        dict(prompt="1 circle = 2. How many circles show 6?", work=big("{B} circles"), a="3 circles"),
+        dict(prompt="1 circle = 2. How many circles show 12?", work=big("{B} circles"), a="6 circles"),
     ],
 )
 L["student_intro"] = "In this lesson we will draw pictograms where 1 symbol is 2, 5 or 10. We read the key and skip count."
-finish_warm(L, WARM4, "Make 10 first; act out box 2; fold 10 cubes into 2 equal towers; count in 2s on a number track.")
+finish_warm(L, WARM4, "Make 10 first; act out box 2; use a geared clock for box 3; build box 4 with ten rods and cubes.")
 
 L["guide_src"] = "Guide D · WRM Y2 · Summer · Block 3 · Step 6 · Draw pictograms (2, 5 and 10)"
 L["guide_url"] = "https://drive.google.com/file/d/1gStluqwt3SKQJAbjWjq2BqiZJjOHwfOZ/view"
@@ -95,7 +95,7 @@ L["guide"] = guide(
     dnm="read the key first; skip count by the key, never 1 circle for each one. Half a symbol is half of the key (key 10: 5 is half a circle).",
     model="The key plus a skip-count number track (2s, 5s, 10s); write the count above each symbol as you draw it.",
     avoid="The × sign; quarter symbols; keys other than 2, 5 and 10.",
-    strands=["addition (fluency)", "mass (last week)", "halves (last month)", "count in 2s (last term)"],
+    strands=["addition (fluency)", "mass (last week)", "time (last month)", "place value (last term)"],
     checks=["Count in 10s to 40.", "Count in 5s to 25.", "Half of 4."],
     gate="if counting in 2s, 5s and 10s or half of an even number is not secure, practise on the number track first; the key depends on it.",
     vocab=[("key", "tells what 1 symbol is worth"), ("represents", "stands for"), ("half symbol", "half of the key")],
@@ -112,7 +112,7 @@ L["guide"] = guide(
     stuck="Give a number track in the key's steps; put a counter on each jump, then draw a circle for each counter.",
     indep="Check every student's first ★ problem within 2 minutes. Number tracks in 2s, 5s and 10s on the tables. Read each key aloud.",
     skip="Protect: read the key, skip count, whole symbols. Leave half symbols and choosing a key until whole symbols are secure.",
-    exits=["Tennis 2, football 5 circles: skip counts in 5s.", "3 circles: 2, 4, 6."],
+    exits=["Tennis 2, football 5 circles: skip counts in 5s.", "6 circles: 2, 4, 6, 8, 10, 12."],
     show="Show 40 drawn as 40 circles and as 4 circles with key 10. “Which is easier to read? Why?”",
     stems="“The key shows 1 circle = ___.” “To show ___, I draw ___ circles.” “Half a circle shows half of the key.”",
     support="Number tracks in 2s, 5s and 10s, counters, paper circles to fold in half.",
@@ -179,8 +179,101 @@ attach(L, {
     "exit": [
         N("In this problem the key is 5.", "10 is 2 circles, 25 is 5 circles.", ["Count in 5s.", "Draw the circles."], "Read the key aloud.",
           "Read aloud; no prompting.", "Drawing 10 circles. Note it.", reveals="Draws with key 5.", tools=[SC(5, 25)]),
-        N("In this problem the key is 2.", "2, 4, 6: 3 circles.", ["Write 3."], "Read the question aloud.", "Read aloud.",
-          "Writing 6. Note it.", reveals="Skip counts by the key.", tools=[SC(2, 10)]),
+        N("In this problem the key is 2.", "2, 4, 6, 8, 10, 12: 6 circles.", ["Count in 2s to 12.", "Write 6."], "Read the question aloud.", "Read aloud.",
+          "Writing 12. Note it.", reveals="Skip counts by the key.", tools=[SC(2, 12)]),
     ],
 })
 finish(L)
+
+# 26 Nov (Tim): tools pre-loaded with each problem's key and numbers, a visual / concrete support card on every problem,
+# and teacher wording + tools for each warm-up box.
+import re as _re  # noqa: E402
+from lessons import _gd  # noqa: E402
+
+
+def SKIP(step, n):
+    """number line counting in the key's steps up to n, the jumps drawn one by one."""
+    top = max(step * 5, -(-n // step) * step)
+    return {"k": "numberline", "from": 0, "to": top, "step": step, "labels": "all", "jumps": [[i, min(i + step, n), f"+{min(step, n - i)}"] for i in range(0, n, step)]}
+
+
+def PG(cats, vals, key, unit="votes"):
+    return {"k": "pictogram", "mode": "picture", "cats": cats, "vals": vals, "key": key, "unit": unit, "icon": "circle"}
+
+
+def S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return _gd(support=d)
+
+
+def KEY(n, key, extra=None):
+    """support card: how many circles show n when 1 circle = key."""
+    whole, half = divmod(n, key)
+    ans = f"{whole} circles" + (" and half a circle" if half else "")
+    return S([f"Make towers of {key} cubes. 1 tower = 1 circle.", f"Build towers until you have {n} cubes.", f"Count the towers: {ans}."]
+             + (["The last tower is half full: half a circle."] if half else []),
+             [f"Draw a number line in {key}s to {n}.", "Draw a circle above each jump.", "Count the circles."],
+             f"“1 circle is {key}. We count in {key}s, one circle each time.”", [SKIP(key, n)] + (extra or []))
+
+
+def ROWS(cats, vals, key, unit="votes"):
+    """support card: complete a pictogram whose key is 2, 5 or 10."""
+    return S([f"Make towers of {key} cubes for each row: " + ", ".join(f"{c} {v}" for c, v in zip(cats, vals)) + ".", "Swap each tower for a circle.",
+              f"A tower with only {key // 2} is half a circle."],
+             [f"Skip count in {key}s along a number line for each row.", "Draw a circle at each jump.", "Write the count above each circle."],
+             f"“Each circle is a group of {key}. Half a circle is {key // 2}.”", [PG(cats, vals, key, unit), SKIP(key, max(vals))])
+
+
+TOOLS = {
+    "prereq": [[SKIP(10, 40)], [SKIP(5, 25)], [{"k": "equalgroups", "groups": 2, "each": 2, "total": 4}]],
+    "ido": [[PG(["tennis", "rugby", "football"], [5, 15, 20], 5), SKIP(5, 20)], [PG(["apple", "banana", "pear"], [6, 3, 4], 2, "children"), SKIP(2, 6)]],
+    "wedo": [[SKIP(2, 10)], [SKIP(10, 30)], [PG(["red", "blue", "green"], [20, 40, 5], 10), SKIP(10, 40)], [SKIP(5, 40), {"k": "counters", "n": 40, "rows": 10}]],
+    "youdo": [[SKIP(5, 15)], [SKIP(2, 8)], [PG(["red"], [20], 10), SKIP(10, 20)], [PG(["dog", "cat", "fish"], [4, 7, 2], 2, "pets"), SKIP(2, 7)],
+              [PG(["books"], [25], 10, "books"), SKIP(10, 25)], [SKIP(10, 40), {"k": "counters", "n": 40, "rows": 10}],
+              [{"k": "tally", "cats": ["sun", "cloud", "rain"], "counts": [15, 10, 5]}, PG(["sun", "cloud", "rain"], [15, 10, 5], 5, "days")], [SKIP(10, 35)]],
+    "exit": [[PG(["tennis", "football"], [10, 25], 5), SKIP(5, 25)], [SKIP(2, 12)]],
+}
+SUP = {
+    "prereq": [
+        S(["Lay down ten rods: 10, 20, 30.", "Add 1 more rod: 40."], ["Point along a number line in 10s.", "After 30 comes 40."], "“1 more ten each time.”", [SKIP(10, 40)]),
+        S(["Hold up hands: 5 fingers each.", "Count the hands in 5s: 5, 10, 15, 20, 25."], ["Point along a number line in 5s.", "After 20 comes 25."], "“5 more each time.”", [SKIP(5, 25)]),
+        S(["Share 4 cubes onto 2 plates.", "Count 1 plate: 2."], ["Draw 4 dots. Ring 2 equal groups."], "“Half is 1 of 2 equal groups.”", [{"k": "equalgroups", "groups": 2, "each": 2, "total": 4}]),
+    ],
+    "ido": [ROWS(["tennis", "rugby", "football"], [5, 15, 20], 5), ROWS(["apple", "banana", "pear"], [6, 3, 4], 2, "children")],
+    "wedo": [KEY(10, 2), KEY(30, 10), ROWS(["red", "blue", "green"], [20, 40, 5], 10),
+             S(["Show 40 counters in a long line.", "Now put them in groups of 5: 8 groups.", "8 circles are quicker than 40."], ["Draw 8 circles. Write 5 in each.", "Count in 5s to 40."],
+               "“A key of 5 makes fewer circles to draw.”", [SKIP(5, 40), {"k": "counters", "n": 40, "rows": 10}])],
+    "youdo": [KEY(15, 5), KEY(8, 2), KEY(20, 10), ROWS(["dog", "cat", "fish"], [4, 7, 2], 2, "pets"), KEY(25, 10),
+              S(["Show 40 counters in a line.", "Put them in 4 groups of 10.", "4 circles show the same 40."], ["Draw 4 circles. Write 10 in each.", "Count in 10s to 40."],
+                "“1 circle = 10 votes means only 4 circles.”", [SKIP(10, 40), {"k": "counters", "n": 40, "rows": 10}]),
+              S(["Make 1 tower of 5 cubes for each tally gate.", "Sun: 3 towers. Cloud: 2. Rain: 1.", "Swap each tower for a circle."], ["Ring each gate of 5 in the tally.", "Draw 1 circle for each ring."],
+                "“1 gate is 5 days. 1 circle is 5 days.”", [{"k": "tally", "cats": ["sun", "cloud", "rain"], "counts": [15, 10, 5]}, PG(["sun", "cloud", "rain"], [15, 10, 5], 5, "days")]),
+              KEY(35, 10)],
+    "exit": [ROWS(["tennis", "football"], [10, 25], 5), KEY(12, 2)],
+}
+for sec in SUP:
+    assert len(SUP[sec]) == len(L[sec]) == len(TOOLS[sec]), sec
+    for p, t, c in zip(L[sec], TOOLS[sec], SUP[sec]):
+        p["guide"] = _gd(tools=t) + _re.sub(r'^<div class="gtools" data-tools="[^"]*"></div>', "", p["guide"]) + c
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we add 6 and 7.", steps=["Start at 7.", "Make 10: 7 + 3.", "3 more: 13."], point="6 + 7 is 10 + 3: we move 3 to make a ten.",
+        ell="Frame: “6 + 7 = 13.”", tier2="Give 2 ten frames and counters.", watch="Answering 12. Response: “Start at 7, count on 6.”", tools=[{"k": "tenframe", "count": 7, "count2": 6}],
+        support=dict(concrete=["Put 7 counters in a ten frame.", "Add 6: 3 fill the frame, 3 go in the next.", "1 ten and 3: 13."], visual=["Draw a number line 7 to 13.", "Jump 3 to 10, then 3 to 13."],
+                     say="“Fill the ten first, then count the rest.”", tools=[{"k": "tenframe", "count": 7, "count2": 6}, {"k": "numberline", "from": 6, "to": 14, "jumps": [[7, 10, "+3"], [10, 13, "+3"]]}])),
+    _gd(intro="In this box we find the lighter one.", steps=["Look at the scale.", "The cup side is up.", "Circle cup."], point="The lighter side goes up; the heavier side goes down.",
+        ell="Frame: “The cup is lighter.”", tier2="Hold a heavy and a light object, one in each hand.", watch="Circling the side that is down. Response: “Light goes up.”",
+        tools=[{"k": "scale", "mode": "balance", "left": ["teddy"], "right": ["cup"]}],
+        support=dict(concrete=["Put a heavy and a light object on a balance.", "The light side goes up."], visual=["Draw the scale. Draw an arrow up on the light side."],
+                     say="“The lighter one can not pull its side down.”", tools=[{"k": "scale", "mode": "balance", "left": ["teddy"], "right": ["cup"]}])),
+    _gd(intro="In this box we find the time 1 hour later.", steps=["Show 2 o'clock.", "The short hand moves to the next number.", "3 o'clock."], point="In 1 hour the long hand goes all the way round and the short hand moves to the next number.",
+        ell="Frame: “1 hour after 2 o'clock is 3 o'clock.”", tier2="Use a geared clock.", watch="Writing 1 o'clock. Response: “After means later.”", tools=[{"k": "clock", "time": "2:00", "to": "3:00"}],
+        support=dict(concrete=["Set a geared clock to 2 o'clock.", "Turn the long hand round once.", "Read the short hand: 3."], visual=["Draw a time line: 2 o'clock, then 3 o'clock, 1 jump."],
+                     say="“1 hour later: the next hour.”", tools=[{"k": "clock", "time": "2:00", "to": "3:00"}])),
+    _gd(intro="In this box we write a number from tens and ones.", steps=["4 tens is 40.", "3 ones is 3.", "Write 43."], point="The tens digit says how many tens, the ones digit how many ones.",
+        ell="Frame: “4 tens and 3 ones is 43.”", tier2="Give 4 rods and 3 cubes.", watch="Writing 34. Response: “Tens first.”", tools=[{"k": "pvchart", "cols": ["T", "O"], "digits": 43}],
+        support=dict(concrete=["Take 4 ten rods and 3 cubes.", "Count the rods: 10, 20, 30, 40.", "Count on the cubes: 41, 42, 43."], visual=["Draw 4 long lines and 3 dots.", "Count 10, 20, 30, 40, 41, 42, 43."],
+                     say="“Tens first, then ones.”", tools=[{"k": "bundles", "tens": 4, "ones": 3}, {"k": "pvchart", "cols": ["T", "O"], "digits": 43}])),
+]
+for w, g in zip(L["warm4"], L["warm4_guides"]): w["guide"] = g

@@ -36,10 +36,10 @@ L = dict(
     warm_domains=["Add", "Place value", "Place value", "Money"],
     warm=[],
     prereq=[
-        dict(q=f'How many in each group?<div class="vis">{grp([3, 3, 3, 3], r=12, per_row=2)}</div>' + eq("{S} in each"),
-             a="3 in each group", slide="4 equal groups. How many in each group?"),
-        dict(q=f'5 + 5 + 5 = ?{picks(10, 15, 555)}', a="15", slide="5 + 5 + 5 = ___: circle 10, 15 or 555."),
-        dict(q='Count in 2s.<div class="vis">' + svg.track(["2", "4", "6", "", ""], w=48, h=40) + '</div>', a="8, 10", slide="Count in 2s: 2, 4, 6, ___, ___"),
+        dict(q=f'Count how many in each group.<div class="vis">{grp([3, 3, 3, 3], r=12, per_row=2)}</div>' + eq("{S} in each"),
+             a="3 in each group", slide="4 equal groups. Count how many in each group."),
+        dict(q=f'Circle the answer.<p class="big">5 + 5 + 5</p>{picks(10, 15, 555)}', a="15", slide="5 + 5 + 5 = ___: circle 10, 15 or 555."),
+        dict(q='Count in 2s.<div class="vis">' + svg.track(["2", "4", "6", "", ""], w=70, h=58) + '</div>', a="8, 10", slide="Count in 2s: 2, 4, 6, ___, ___"),
     ],
     intro=dict(
         vocab=[("equal groups", "the same number in each group"), ("repeated addition", "add the same number again"), ("total", "how many in all")],
@@ -55,14 +55,14 @@ L = dict(
              notes="THINK ALOUD: 'How many 3s? Count them: 5. So 5 groups. 3 in each.' Draw 5 circles, then 3 dots in each. Count in 3s to check: 15."),
     ],
     wedo=[
-        dict(prompt="Each tower has 5 cubes. Complete the addition.", svg=towers(4, 5), work=plus(4, "{B}"), a="5 + 5 + 5 + 5 = 20",
+        dict(prompt="Each tower has 5 cubes. Complete the addition.", svg=towers(4, 5, s=32, gap=34), work=plus(4, "{B}"), a="5 + 5 + 5 + 5 = 20",
              notes="ASK: 'How many towers? How many cubes in each?' Partners write a 5 for each tower. Count in 5s: 5, 10, 15, 20."),
-        dict(prompt="How many fingers? Write the addition.", svg=hands(3), work=plus(3, "{B}"), a="5 + 5 + 5 = 15",
+        dict(prompt="Count the fingers. Write the addition.", svg=hands(3), work=plus(3, "{B}"), a="5 + 5 + 5 = 15",
              notes="ASK: 'How many fingers on one hand? 5.' Hold up your own hands. Write 5 + 5 + 5. Count in 5s: 15."),
-        dict(prompt="Max has 5 coins. Each coin is 10 dh. How many dirhams?", svg=coins_svg([10, 10, 10, 10, 10], grade="Grade 1"),
+        dict(prompt="Max has 5 coins. Each coin is 10 dh. Find how many dirhams.", svg=coins_svg([10, 10, 10, 10, 10], grade="Grade 1"),
              work=eq("10 + 10 + 10 + 10 + 10 = {B}"), a="10 + 10 + 10 + 10 + 10 = 50 · 50 dirhams",
              notes="ASK: 'Are the coins the same? Yes: equal groups of 10.' Count in 10s: 10, 20, 30, 40, 50. SAY: 'Max has 50 dirhams.'"),
-        dict(prompt="Tiny says: “5 + 5 = 2 + 2 + 2 + 2 + 2.” True or false?", svg=svg.stack(grp([5, 5], r=10, color=RED), grp([2, 2, 2, 2, 2], r=10), gap=14),
+        dict(prompt="Tiny says: “5 + 5 = 2 + 2 + 2 + 2 + 2.” Circle True or False.", svg=svg.stack(grp([5, 5], r=10, color=RED), grp([2, 2, 2, 2, 2], r=10), gap=14),
              work=TF + eq("Both make {B}."), a="True. Both make 10.",
              notes="ASK: 'Top: 2 groups of 5. Bottom: 5 groups of 2. Count each.' Both 10. SAY: 'Different groups, the same total. Tiny is right.'"),
     ],
@@ -74,11 +74,11 @@ L = dict(
         dict(stars=2, prompt="Circle the addition that matches the picture.", svg=grp([4, 4, 4], r=12),
              work=picks("4 + 4 + 4", "3 + 3 + 3", "3 + 4", "4 + 4"), a="4 + 4 + 4"),
         dict(stars=2, prompt="3 + 3 + 3 + 3 = 12. Complete the sentence.", work=eq("{B} equal groups of {B}"), a="4 equal groups of 3"),
-        dict(stars=2, work=True, prompt="Kim has 20 dirhams in coins. 1. How many 10 dh coins could Kim have? 2. How many 5 dh coins could Kim have?",
+        dict(stars=2, work=True, prompt="Kim has 20 dirhams in coins. 1. Find how many 10 dh coins make 20 dh. 2. Find how many 5 dh coins make 20 dh.",
              a="1. 2 coins (10 + 10 = 20) · 2. 4 coins (5 + 5 + 5 + 5 = 20)"),
         dict(stars=3, prompt="Circle all the additions that make 12.", work=picks("6 + 6", "4 + 4 + 4", "5 + 5", "3 + 3 + 3 + 3"),
              a="6 + 6, 4 + 4 + 4 and 3 + 3 + 3 + 3"),
-        dict(stars=3, prompt="Is 2 + 2 + 2 + 3 equal groups? Explain why.", work=yes_no() + eq("One group has {B}, not 2."), a="No. One group has 3, not 2."),
+        dict(stars=3, prompt="Are 2, 2, 2 and 3 equal groups? Circle Yes or No. Explain why.", work=yes_no() + eq("One group has {B}, not 2."), a="No. One group has 3, not 2."),
     ],
     exit=[
         dict(wide=True, prompt="3 equal groups. 6 in each group. Write the addition.", work=plus(3, "{B}"), a="6 + 6 + 6 = 18"),
@@ -93,7 +93,7 @@ L["student_intro"] = "In this lesson we will add equal groups. We add the same n
 L["warm4"] = [
     W(calc("6 + 6"), "12", "6 + 6 = ___", "Add", "fluency", calc=True),
     W('Complete.' + eq("60 + {B} = 100"), "40", "60 + ___ = 100", "Place value", "last week"),
-    W('Find 10 more.' + eq("10 more than 45 is {B}"), "55", "10 more than 45 is ___", "Place value", "last month"),
+    W('Find 1 more.' + eq("1 more than 45 is {B}"), "46", "1 more than 45 is ___", "Place value", "last month"),
     W(f'How much money?{coins_svg([10, 5, 1], grade="Grade 1")}' + eq("{B} dirhams"), "16 dirhams", "10 dh + 5 dh + 1 dh = ___ dirhams", "Money", "last term"),
 ]
 
@@ -104,7 +104,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> write one number for each group, and every number is the same. Count the groups to know how many numbers to write.</div>
 <h4>Key model</h4><p>Counters on plates, cube towers, hands, coins of one value.</p>
 <h4>Avoid</h4><p>The × symbol and multiplication sentences (next step). Say “groups of”, never “lots of”.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: doubles (fluency), bonds to 100, 10 more, money.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: doubles (fluency), add tens to 100, 1 more, money.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>In each group: 3.</li><li>5 + 5 + 5 = 15.</li><li>Count in 2s: 8, 10.</li></ul>
 <div class="dnm"><b>Gate:</b> if students cannot say how many groups and how many in each (yesterday), stay there with real plates.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>equal groups</b> = the same in each</li><li><b>repeated addition</b> = add the same number again</li><li><b>total</b> = how many in all</li></ul>
@@ -207,3 +207,87 @@ guides(L, "exit", [
     _gd(intro="In this problem we write the addition for 3 groups of 5.", steps=["3 plates, 5 on each.", "5 + 5 + 5.", "15."],
         point="Picture to addition.", reveals="5 + 5 + 5 = 15.", ell="Read aloud.", tier2="Read aloud.", watch="Writing 3 + 3 + 3 + 3 + 3. Note it."),
 ])
+
+
+# ---------- 26 Nov (Tim, HANDOFF 1, 2, 3): support card on every problem, exit tools, warm-up guides ----------
+import re as _re  # noqa: E402
+
+
+def _settools(p, tools):
+    import json as _j, html as _h
+    new = f'<div class="gtools" data-tools="{_h.escape(_j.dumps(tools))}"></div>'
+    g = p.get("guide", "")
+    p["guide"] = _re.sub(r'^<div class="gtools" data-tools="[^"]*"></div>', lambda m: new, g, 1) if g.startswith('<div class="gtools"') else new + g
+
+
+def _sup(p, concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    p["guide"] = p.get("guide", "") + _gd(support=d)
+
+
+def _eg(g, e, thing="counters"):
+    t = g * e
+    return dict(concrete=[f"Put out {g} plates.", f"Put {e} {thing} on each plate.", f"Count in {e}s, one plate at a time: {', '.join(str(e * i) for i in range(1, g + 1))}."],
+                visual=[f"Draw {g} circles with {e} dots in each.", f"Write {e} under each circle: {' + '.join([str(e)] * g)}.", f"Jump {g} jumps of {e} on a number line to {t}."],
+                say=f"“{g} equal groups with {e} in each. One {e} for each group.”",
+                tools=[EG(g, e), {"k": "numberline", "from": 0, "to": t, "step": 1 if t <= 20 else (2 if t <= 30 else 5), "jumps": [[e * i, e * (i + 1), f"+{e}"] for i in range(g)]}])
+
+
+_sup(L["prereq"][0], **_eg(4, 3))
+_sup(L["prereq"][1], **_eg(3, 5) | dict(say="“5 + 5 + 5: count in 5s. 5, 10, 15.”"))
+_sup(L["prereq"][2], concrete=["Make pairs of cubes.", "Count the pairs in 2s: 2, 4, 6, 8, 10."], visual=["Draw a number track 0 to 10.", "Hop 2 each time: 8, then 10."],
+     say="“Each step is 2 more.”", tools=[{"k": "numbertrack", "from": 0, "to": 10, "hide": [8, 10]}, EG(5, 2)])
+_sup(L["ido"][0], **_eg(3, 6, "cakes"))
+_sup(L["ido"][1], **_eg(5, 3))
+_sup(L["wedo"][0], **_eg(4, 5, "cubes") | dict(concrete=["Build 4 towers of 5 cubes.", "Touch each tower and say 5.", "Count in 5s: 5, 10, 15, 20."]))
+_sup(L["wedo"][1], concrete=["3 students hold up 1 hand each.", "Count the fingers in 5s: 5, 10, 15."], visual=["Draw 3 hands, or 3 circles with 5 dots.", "Write 5 under each: 5 + 5 + 5."],
+     say="“A hand is a group of 5.”", tools=[EG(3, 5), {"k": "fingers", "n": 5}])
+_sup(L["wedo"][2], concrete=["Lay out 5 coin cards of 10 dh.", "Put a ten rod on each coin.", "Count the rods in 10s: 50."],
+     visual=["Draw 5 circles, write 10 in each.", "Jump 5 jumps of 10 on a number line: 50."], say="“Each coin is worth 10. 5 groups of 10 is 50 dirhams.”",
+     tools=[{"k": "coins", "coins": [10, 10, 10, 10, 10], "price": "50 dh"}, {"k": "numberline", "from": 0, "to": 50, "step": 10, "labels": "all", "jumps": [[10 * i, 10 * i + 10, "+10"] for i in range(5)]}])
+_sup(L["wedo"][3], concrete=["Make 2 towers of 5 cubes.", "Break them into towers of 2: 5 towers.", "Count both ways: 10."],
+     visual=["Draw 2 circles of 5 and 5 circles of 2.", "Count each picture: 10 and 10."], say="“Same cubes, new groups. Both make 10.”", tools=[EG(2, 5), EG(5, 2)])
+_sup(L["youdo"][0], **_eg(4, 2))
+_sup(L["youdo"][1], **_eg(2, 6))
+_sup(L["youdo"][2], concrete=["Lay down 3 ten rods.", "Count in 10s: 10, 20, 30."], visual=["Draw 3 sticks.", "Jump 3 jumps of 10 on a number line: 30."],
+     say="“3 groups of 10 is 30.”", tools=[{"k": "bundles", "tens": 3, "ones": 0}, {"k": "numberline", "from": 0, "to": 30, "step": 10, "labels": "all", "jumps": [[0, 10, "+10"], [10, 20, "+10"], [20, 30, "+10"]]}])
+_sup(L["youdo"][3], **_eg(3, 4))
+_sup(L["youdo"][4], **_eg(4, 3))
+_sup(L["youdo"][5], concrete=["Use coin cards. Put down 10 dh coins until you have 20: 2 coins.", "Now 5 dh coins until 20: 4 coins."],
+     visual=["Draw a bar of 20.", "Split it into 10 and 10, then into 5, 5, 5, 5."], say="“Smaller coins: more coins to make 20.”",
+     tools=[{"k": "coins", "coins": [10, 10], "price": "20 dh"}, {"k": "coins", "coins": [5, 5, 5, 5], "price": "20 dh"}, {"k": "barmodel", "mode": "equal", "groups": 4, "each": 5, "total": 20}])
+_settools(L["youdo"][6], [{"k": "counters", "n": 12, "rows": 6}, EG(2, 6), EG(3, 4), EG(4, 3)])
+_sup(L["youdo"][6], concrete=["Take 12 counters.", "Make 2 groups of 6, then 3 groups of 4, then 4 groups of 3.", "Count 5 + 5: only 10."],
+     visual=["Draw each addition as groups of dots.", "Count the dots in each: 12 or not?"], say="“12 can be made with different equal groups.”",
+     tools=[EG(2, 6), EG(3, 4), EG(4, 3), EG(2, 5)])
+_sup(L["youdo"][7], concrete=["Make towers of 2, 2, 2 and 3 cubes.", "Stand them side by side. Is one taller?"], visual=["Draw 4 circles with 2, 2, 2 and 3 dots.", "Circle the group that is different."],
+     say="“Equal groups have the same number each time. One group has 3.”", tools=[EG(3, 2), {"k": "counters", "n": 9}])
+_settools(L["exit"][0], [EG(3, 6)])
+_sup(L["exit"][0], **_eg(3, 6))
+_settools(L["exit"][1], [EG(3, 5)])
+_sup(L["exit"][1], **_eg(3, 5))
+
+from lessons import _gd as _gd1  # noqa: E402
+L["warm4_guides"] = [
+    _gd1(intro="In this box we add the double 6 + 6.", steps=["Show 6 on each hand (5 and 1).", "Make 10 and 2 more.", "Write 12."], point="Double 6: 6 + 4 fills 10, 2 more is 12.",
+         ell="Frame: “6 + 6 = ___.”", tier2="Use two ten frames.", watch="Writing 66 or 11. Response: “6 and 6 more. Fill the frame first.”",
+         tools=[{"k": "tenframe", "count": 6, "count2": 6}],
+         support=dict(concrete=["Put 6 counters on a ten frame and 6 on another.", "Move 4 to fill the first frame.", "10 and 2 is 12."], visual=["Draw 2 ten frames with 6 dots each.", "Ring 10 dots. Count 2 more."],
+                      say="“Double 6 is 12.”", tools=[{"k": "tenframe", "count": 6, "count2": 6}, {"k": "numberline", "from": 0, "to": 12, "jumps": [[6, 10, "+4"], [10, 12, "+2"]]}])),
+    _gd1(intro="In this box we add tens to make 100.", steps=["60 is 6 tens.", "6 tens and 4 tens is 10 tens.", "Write 40."], point="6 + 4 = 10, so 60 + 40 = 100.",
+         ell="Frame: “60 + ___ = 100.”", tier2="Use 10 rods.", watch="Writing 4. Response: “4 tens is 40.”",
+         tools=[{"k": "bundles", "tens": 6, "ones": 0}, {"k": "numberline", "from": 0, "to": 100, "step": 10, "labels": "all", "jumps": [[60, 100, "+40"]]}],
+         support=dict(concrete=["Lay down 6 rods.", "Add rods until there are 10 rods: 4 more.", "4 rods is 40."], visual=["Draw a number line 0 to 100 in 10s.", "Jump from 60 to 100: 4 jumps of 10."],
+                      say="“6 tens and 4 tens is 10 tens: 100.”", tools=[{"k": "bundles", "tens": 6, "ones": 0}, {"k": "numberline", "from": 0, "to": 100, "step": 10, "labels": "all", "jumps": [[60, 100, "+40"]]}])),
+    _gd1(intro="In this box we find 1 more than 45.", steps=["Find 45.", "Step on 1.", "Write 46."], point="1 more is the next number.",
+         ell="Frame: “1 more than 45 is ___.”", tier2="Use a number track.", watch="Writing 55. Response: “1 more, not 10 more.”",
+         tools=[{"k": "numbertrack", "from": 40, "to": 50, "marker": 45, "hide": [46]}],
+         support=dict(concrete=["Build 45 with 4 rods and 5 cubes.", "Add 1 cube: 46."], visual=["Find 45 on the hundred square.", "Move right 1: 46."],
+                      say="“1 more is the next number.”", tools=[{"k": "bundles", "tens": 4, "ones": 5}, {"k": "hundred", "window": [41, 50], "hide": [46]}])),
+    _gd1(intro="In this box we count the money.", steps=["Start with 10 dh.", "Count on 5: 15.", "Count on 1: 16."], point="Start with the coin worth the most.",
+         ell="Frame: “There are ___ dirhams.”", tier2="Use coin cards.", watch="Writing 3 (coins). Response: “Read the number on each coin.”",
+         tools=[{"k": "coins", "coins": [10, 5, 1], "price": "16 dh"}],
+         support=dict(concrete=["Use coin cards 10 dh, 5 dh, 1 dh.", "Swap each for cubes: 1 rod, 5 cubes, 1 cube.", "Count: 16."], visual=["Draw a number line 0 to 20.", "Jump 10, then 5, then 1."],
+                      say="“Count on from 10: 15, 16.”", tools=[{"k": "coins", "coins": [10, 5, 1], "price": "16 dh"}, {"k": "numberline", "from": 0, "to": 20, "jumps": [[0, 10, "+10"], [10, 15, "+5"], [15, 16, "+1"]]}])),
+]

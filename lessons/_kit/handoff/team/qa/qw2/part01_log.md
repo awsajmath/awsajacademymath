@@ -46,3 +46,36 @@
 - [teacher-notes] You Do 6 note: "carry 1" -> "exchange 10 ones for 1 ten"
 - [support] support cards on 19 problems + 4 warm4_guides; exit notes got tools; tools preloaded (coins bills per set, jump number lines per note, compare bar models, part-whole 35 + 50, column 45 + 38, bundles, tenframe 13, fractionbar 4 shaded 3)
 - answers recomputed (40, QR 5, 20, QR 20, QR 36, QR 30, QR 77, QR 71, True, QR 50, QR 15, QR 50, QR 27, QR 85, QR 83, Sara, QR 85, QR 31, A): correct. slashcheck 0. audit 0, check_layout 0 FAIL (5+2).
+
+## G1_Count_money_pounds_and_pence
+- [repeat] exit 1: same set as I Do 2 (QR 5, QR 1, 50, 25, 5 dh = QR 6 and 80 dh) -> QR 5, QR 1, QR 1, 25, 10, 1 dh = QR 7 and 36 dh; note and exits line updated
+- [support] support cards on 19 problems + 4 warm4_guides; exit notes got tools; tools preloaded (coins/bills per set, part-whole QR part and dh part, missing-note bar models 15/11/16, compare bar of riyals, tenframes 16 and 3, 5s hundred window)
+- practice level: warm4 16 − 8, 25 dh, 5s from 35, 3 + 7: K/G1 review, no change.
+- answers recomputed (41 dh, QR 16, QR 5, QR 6 and 21 dh, QR 6 and 80 dh, QR 11 and 75 dh, QR 15 and 36 dh, QR 5, False, QR 6 and 15 dh, QR 20 and 51 dh, QR 5 and 50 dh, QR 7 and 40 dh, QR 2 and 66 dh, QR 1, Huda, QR 6 and 50 dh, QR 7 and 36 dh, QR 5): correct. slashcheck 0. audit 0, check_layout 0 FAIL (5+2).
+
+## G1_Count_objects_to_100_by_making_10s
+- [repeat] exit 1: straws 3 bundles and 6 (= I Do 1, 36) -> 5 bundles and 4 = 54; exit 2: 42 cubes (= We Do 3's 42) -> 46 cubes; notes and exits line updated
+- [layout-fill] We Do 1 stars s=30 -> 40 (width-bound, only a little bigger)
+- [support] support cards on 20 problems + 4 warm4_guides; exit notes got tools; tools preloaded (bundles tens/ones + pvchart T O with each number, number line in 10s to 50, tenframes 10+4 / 6 / 10+3, hundred square 10s column)
+- practice level: warm4 10 + 4, 20 30 _, 6 + _ = 10, 13: K level, no change.
+- answers recomputed (50, 14, 30, 36, 23, 45, 48, No 42, 27, 51, 35, 32, b) 67, True False, 64, No 100, 54, 46): correct. slashcheck 0. audit 0, check_layout 0 FAIL (5+2).
+
+## G1_Count_sides_on_2D_shapes
+- [practice-level] warm4 box 4: 42 + 35 (2-digit + 2-digit) -> 40 + 30 = 70 (add tens); warm guide bundles tool 4 tens 2 -> 4 tens
+- [support] support cards on 20 problems + 4 warm4_guides (notes are plain _gd strings with tools already set: card appended in the def); tools preloaded (shapes2d per shape with sides, counters = number of sides, grid for the plus shape, part-whole 15 = 5 + 5 + 5, tenframe 14, compare 35/53, bundles 7 tens)
+- answers recomputed (circle, A, 9, 4 5 3 6, 6, 6, 12, No 6, No 5 pentagon, 5 and 3, square 4, hexagon 6, No 4, B C F, A C D (the star has 12 sides), D B A C, sticks e.g. 5+5+5, pentagon 5, No 6 hexagon): correct. slashcheck 0. audit 0, check_layout 0 FAIL (5+2).
+
+## G1_Count_vertices_on_2D_shapes
+- [practice-level] warm4 box 4: 68 − 25 (2-digit subtract, G2) -> 70 − 30 = 40 (subtract tens)
+- [support] support cards on 20 problems + 4 warm4_guides (plain _gd strings with tools already set: card appended); tools preloaded (shapes2d with vertices, counters = vertices, part-whole 10 = 5 + 5 for the star, jumps +4 +3 +4 +3 for the term pattern, tenframe 8+7, 120 chart 111 to 120, part-whole 47 = 40 + 7, bundles 7 tens)
+- answers recomputed (4, hexagon, Yes, 4 5 3 8, 5, 6, same, No 10, A C F, 5 and 3, square 4, hexagon 6, 8, B C E, A C D, 4 or 5, 4 7 11 -> 14, 5 and 6, 7): correct. slashcheck 0. audit 0, check_layout 0 FAIL (5+2).
+
+## G1_Count_vertices_on_3D_shapes
+- [practice-level] warm4 box 4: 34 + 25 (2-digit + 2-digit) -> 30 + 20 = 50 (add tens); warm_domains and guide Warm-up text updated
+- [support] support cards on 20 problems + 4 warm4_guides (plain _gd strings with tools already set: card appended, in the final We Do order); tools preloaded (shapes3d per solid with vertices, counters = vertices, part-whole 12 = 6 + 6, number lines marking 0 5 6 8 / 4 6 8 10 / 1 4 6 8, compare 8/0, 0/1, 0/8, tenframe 7, bundles 52 and 5 tens)
+- answers recomputed (6, B, 3, 8, 3 + 3 = 6, 0 0, No 8, 1, B (0 8 5 6), Yes 8, 4, 8 and 0, B sphere, D C A B, more, fewer, No 12, A and C, 5, fewer): correct. slashcheck 0. audit 0, check_layout 0 FAIL (5+2, PASS).
+
+## G1_Describe_movement
+- [support] support cards on 19 problems + 4 warm4_guides; exit notes got tools; tools preloaded (gridmap with each problem's start, goal and facing, position, turns down, numbertrack 1 to 6, tenframe 9+6, fractionbars 2 and 4 shaded 3, pvchart 43)
+- practice level: warm4 9 + 6 and non-operation boxes (equal parts, 43, 3 quarters): no change. No CCSS gaps listed.
+- answers recomputed (left, 6, down, 3 right, dot 2 up, 3 up, dot 3 left, False, 3 right 2 up, right, 3, dot 2 left, dot 3 right, dot 2 right, 3 up 2 right, both, dot 1 up 3 right, dot 2 left 1 up, down): correct. slashcheck 0. audit 0, check_layout 0 FAIL (5+2).

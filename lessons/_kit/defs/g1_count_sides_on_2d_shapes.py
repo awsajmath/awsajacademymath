@@ -269,7 +269,7 @@ L["guide"] = {
 }
 L["warm_guide"] = _gd(intro="In this warm-up we practice 4 skills from before.",
     steps=["Read each box aloud.", "Students do box 1 and box 2.", "Then box 3 and box 4.", "Check the answers together."],
-    tools=[{"k": "numbertrack", "from": 5, "to": 30, "hide": [30], "marker": 15}, {"k": "bundles", "tens": 4, "ones": 2}],
+    tools=[{"k": "numbertrack", "from": 5, "to": 30, "hide": [30], "marker": 15}, {"k": "bundles", "tens": 4, "ones": 0}],
     point="Warm-up is review, not new learning. Boxes 1 and 2 are easier. Boxes 3 and 4 are harder.",
     ell="Read each box aloud. Frames: “14 − 6 = ___.” “___ is greater than ___.”",
     tier2="Read every box aloud. Allow cubes and a number track. Help: count back from 14 on the track; count in 5s on fingers; build 35 and 53 with rods and cubes and compare the tens first.",
@@ -449,6 +449,96 @@ L["warm4"] = [
          slide="Count in 5s: 15, 20, 25, ___", strand="Count", when="last month", calc=False),
     dict(q=f'Circle the <b>greater</b> number.<div class="vis">{svg.side_by_side(svg.base10(3, 5, s=17), svg.base10(5, 3, s=17), gap=50)}</div>{choices([35, 53])}',
          a="53", slide="Circle the greater number: 35 or 53.", strand="Compare", when="last term", calc=False),
-    dict(q='<p class="big">42 + 35 =</p>', a="77", slide="42 + 35 = ___", strand="Add", when="last week", calc=True),
+    dict(q='<p class="big">40 + 30 =</p>', a="70", slide="40 + 30 = ___", strand="Add tens", when="last week", calc=True),
 ]
 L["student_intro"] = "In this lesson we will count the sides of 2D shapes. We will use the number of sides to name the shape."
+
+# ---- 26 Nov: visual / concrete support card on every problem, warm-up guides, tools pre-loaded (def-only) ----
+def S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def add_support(L, sups):
+    """notes here are html strings (they already carry their tools): add the support card at the end."""
+    for sec, lst in sups.items():
+        assert len(lst) == len(L[sec]), (sec, len(lst), len(L[sec]))
+        for p, s in zip(L[sec], lst):
+            p["guide"] = p["guide"] + _gd(support=s)
+
+
+def SD(n, name, tool, what="shape"):
+    """support card: count n sides of this shape with straws and marks."""
+    return S([f"Make the {what} with straws, one straw for each side.", "Put a counter on each straw as you count.", f"Count the counters: {n}."],
+             ["Draw the shape. Put a dot at the start corner.", "Mark and number each side.", f"Stop at the dot: {n}."],
+             f"“Each straight side is 1. {n} sides{', so it is a ' + name if name else ''}.”", [tool, {"k": "counters", "n": n, "rows": n}])
+
+
+IRR = lambda nm: _SH({"name": nm, "regular": False})
+add_support(L, {
+    "prereq": [
+        S(["Hold a circle, a square and a triangle tile.", "Run a finger round the edge.", "The circle has no straight sides."], ["Draw the 3 shapes.", "Match each to its name card."],
+          "“A flat round shape is a circle.”", [{"k": "shapes2d", "shapes": ["circle", "square", "triangle"], "hideNames": True}]),
+        S(["Run a finger along a ruler: straight.", "Run a finger round a plate: curved.", "Do the same on lines A and B."], ["Draw a straight line and a curved line.", "Label them."],
+          "“A curved line bends. A side is always straight.”", [_SH("circle", "square")]),
+        S(["Line up 9 craft sticks.", "Move each stick as you count it.", "The last number is 9."], ["Draw 9 sticks.", "Cross each one out as you count."], "“One number for each stick: 9.”",
+          [{"k": "counters", "n": 9, "rows": 9}]),
+    ],
+    "ido": [
+        S(["Make a square, a pentagon, a triangle and a hexagon with straws.", "Count the straws in each.", "6 straws make a hexagon."], ["Draw each shape.", "Number the sides."],
+          "“Square 4, pentagon 5, triangle 3, hexagon 6.”", [_SH("square", "pentagon", "triangle", "hexagon"), {"k": "counters", "n": 6, "rows": 6}]),
+        SD(6, None, IRR("hexagon"), "tricky shape"),
+    ],
+    "wedo": [
+        SD(6, None, IRR("hexagon"), "bow shape"),
+        S(["Make the plus shape from 5 squares of paper.", "Put a counter on each outside edge.", "Count the counters: 12."], ["Draw the shape on grid paper.", "Number each side round the edge."],
+          "“Every side has a mark. 12 sides.”", [{"k": "counters", "n": 12, "rows": 6}, {"k": "grid", "cols": 6, "rows": 6}]),
+        S(["Make Tiny's shape with 6 straws.", "Put a counter on each straw Tiny marked: 5.", "1 straw has no counter."], ["Draw the shape.", "Color the side Tiny missed."],
+          "“6 sides, not 5. It is not a pentagon.”", [IRR("hexagon"), {"k": "counters", "n": 6, "rows": 6}]),
+        S(["Make a square with 4 straws.", "Make Kim's shape with 5 straws.", "Compare: 4 and 5."], ["Draw both shapes.", "Number the sides of each."],
+          "“5 sides makes a pentagon, even when it looks like a square.”", [IRR("pentagon"), _SH("square")]),
+    ],
+    "youdo": [
+        S(["Make a pentagon with 5 straws and a triangle with 3.", "Count the straws in each."], ["Draw both shapes.", "Number the sides."], "“A pentagon has 5 sides. A triangle has 3.”",
+          [_SH({"name": "pentagon", "rotate": 36}, {"name": "triangle", "rotate": 90})]),
+        SD(4, "square", _SH({"name": "square", "rotate": 45})),
+        SD(6, "hexagon", _SH("hexagon")),
+        S(["Make the arrow shape with 4 straws.", "Make a triangle with 3 straws.", "Compare the straws: 4 and 3."], ["Draw both.", "Number the sides."], "“4 sides is not a triangle.”",
+          [_SH("kite", "triangle"), {"k": "counters", "n": 4, "rows": 4}]),
+        S(["Give each shape a counter on every side.", "Put shapes with 4 counters in a hoop."], ["Write the number of sides inside each shape.", "Circle each 4."],
+          "“B, C and F have 4 sides.”", [_SH("triangle", "rectangle", "kite", "square")]),
+        S(["Give each shape a counter on every side.", "Put shapes with 6 counters in a hoop."], ["Write the number of sides inside each shape.", "Circle each 6."],
+          "“A, C and D have 6 sides. All are hexagons.”", [_SH("hexagon", {"name": "hexagon", "regular": False}, "pentagon", "octagon")]),
+        S(["Make each shape with straws.", "Make a cube tower for each: 1 cube for 1 side.", "Line up the towers: shortest first."], ["Write the number in each shape.", "Order the numbers: 3, 5, 6, 8."],
+          "“D has the fewest sides. C has the most.”", [{"k": "numbertrack", "from": 1, "to": 10}, {"k": "counters", "n": 22, "rows": 8}]),
+        S(["Use 15 craft sticks.", "Make a shape, then another, then a third.", "Check: no sticks left."], ["Draw the 3 shapes.", "Write the sides of each: they add to 15."],
+          "“1 stick is 1 side. 5 + 5 + 5 = 15.”", [{"k": "counters", "n": 15, "rows": 5}, {"k": "partwhole", "whole": 15, "parts": [5, 5, 5]}]),
+    ],
+    "exit": [
+        SD(5, "pentagon", IRR("pentagon")),
+        S(["Make a square with 4 straws.", "Make Kim's shape with 6 straws.", "Compare: 4 and 6."], ["Draw Kim's shape.", "Number the sides: 6."], "“6 sides: a hexagon, not a square.”",
+          [IRR("hexagon"), _SH("square")]),
+    ],
+})
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we take 6 from 14.", steps=["Start at 14.", "Take away 4 to get to 10.", "Take away 2 more: 8."],
+        point="We split 6 into 4 and 2 so we stop at 10 on the way: 14 − 4 = 10, 10 − 2 = 8.", ell="Frame: “14 − 6 = 8.”", tier2="Give 2 ten frames.",
+        watch="Writing 12. Response: “Take away 6, not 2.”", tools=[{"k": "tenframe", "count": 10, "count2": 4}, {"k": "numberline", "from": 0, "to": 15, "jumps": [[14, 10, "−4"], [10, 8, "−2"]]}],
+        support=S(["Show 14 in 2 ten frames: 10 and 4.", "Take away the 4, then 2 more.", "Count what is left: 8."], ["Draw 14 dots.", "Cross out 6."], "“14 take away 4 is 10. 10 take away 2 is 8.”",
+                  [{"k": "tenframe", "count": 10, "count2": 4}])),
+    _gd(intro="In this box we count in 5s.", steps=["Read 15, 20, 25.", "Add 5: 30."],
+        point="Counting in 5s adds 5 each time; 25 and 5 more is 30.", ell="Hold up a hand for each 5.", tier2="Use a number track.",
+        watch="Writing 26. Response: “Add 5, not 1.”", tools=[{"k": "numberline", "from": 0, "to": 30, "step": 5, "jumps": [[15, 20, "+5"], [20, 25, "+5"], [25, 30, "+5"]]}],
+        support=S(["Put out 6 hands of 5 cubes.", "Count in 5s to 30."], ["Draw jumps of 5 from 15 to 30."], "“25 and 5 more is 30.”", [{"k": "hundred", "multiples": 5, "window": [1, 30]}])),
+    _gd(intro="In this box we compare 35 and 53.", steps=["Count the tens: 3 and 5.", "5 tens is more.", "Circle 53."],
+        point="Tens are worth more than ones, so the number with more tens is greater.", ell="Frame: “53 is greater than 35.”", tier2="Build both with rods and cubes.",
+        watch="Circling 35. Response: “Look at the tens first.”", tools=[{"k": "compare", "a": 35, "b": 53}],
+        support=S(["Build 35 and 53 with rods and cubes.", "Line up the rods: 3 and 5.", "53 has more tens."], ["Draw both as sticks and dots."], "“5 tens is more than 3 tens.”",
+                  [{"k": "bundles", "tens": 5, "ones": 3}, {"k": "compare", "a": 35, "b": 53}])),
+    _gd(intro="In this box we add tens: 40 + 30.", steps=["Show 4 tens.", "Add 3 tens.", "7 tens is 70."],
+        point="4 tens and 3 tens make 7 tens, like 4 + 3 = 7, so 40 + 30 = 70.", ell="Frame: “4 tens and 3 tens make 7 tens.”", tier2="Give 7 ten rods.",
+        watch="Writing 7 or 43. Response: “How many tens? 7 tens is 70.”", tools=[{"k": "bundles", "tens": 4, "ones": 0}],
+        support=S(["Put out 4 ten rods, then 3 more.", "Count in tens: 70."], ["Draw 4 sticks and 3 sticks."], "“7 tens is 70.”", [{"k": "bundles", "tens": 7, "ones": 0}])),
+]
