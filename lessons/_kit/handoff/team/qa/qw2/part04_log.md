@@ -60,3 +60,17 @@
 - [wording-sped-ell] Check A "How many counters?", Check C "Do the plates have the same number?", I Do 1 "Are the groups equal or unequal?", We Do 1 "Are they equal?", We Do 4 and You Do ★★★ "True or false?", exit "Equal or unequal?" (questions, no command) -> "Count the counters.", "Count each plate. The same number? Circle.", "Circle equal or unequal.", "Circle true or false."
 - [support] support cards on 21 problems + 4 warm4_guides; tools preloaded (equal groups with groups / each / total, counters in rows, number track for 3s, compare 46 and 64, pentagon)
 - answers recomputed: correct. slashcheck 0. Audit 0, check_layout 0 FAIL (5 + 2 Extra).
+
+## G1_Recognise_tens_and_ones
+- [practice-level] warm-up box 4: 36 + 10 (G1 level) -> count in 5s (10, 15, ___); this also removes the second addition box (boxes 1 and 4 were both add); strand list and the guide's Warm-up line updated (first try "5, 10, 15, ___" was off center: check_layout FAIL, shortened)
+- [wording-sped-ell] Check A "How many?", warm box 3 "Count on. What comes after 49?", every "What number is shown?" (I Do, We Do, You Do, exit) and "How many straws?" (questions, no command), You Do ★★★ "Is Tiny right?" -> "Count the counters.", "Circle the number after 49.", "Write the number.", "Count the straws.", "... Is Tiny right? Circle."
+- [support] support cards on 21 problems + 4 warm4_guides; tools preloaded (bundles with each number's tens and ones, T | O chart digits, hundred square, bar model and number line for Jo's 68 candles)
+- answers recomputed: correct. slashcheck 0. Audit 0, check_layout 0 FAIL (5 + 2 Extra).
+
+## G1_Recognise_three_quarters
+- [other] warm-up box 4 "Find half. Half of 10" practised the lesson's own strand (fractions) -> count in 2s (2, 4, 6, 8, ___)
+- [wording-sped-ell] warm box 3 "How many faces?" (the picture shows only 3 faces) -> "Write the number of faces on a cube." (note: the hidden faces are at the back); Check C and You Do ★ "How many quarters are shaded?" -> "Count the shaded quarters."
+- [repeat] exit 1 "Color three quarters of the bar" repeated We Do 2 (color three quarters of the bar) -> color three quarters of a circle
+- [teacher-notes] We Do 4 tool {"k": "cube"} (generic) -> picture counters: 3 red cubes and 1 blue cube; exit notes had no tools -> fraction circles with the shaded parts
+- [support] support cards on 22 problems + 4 warm4_guides; tools preloaded (fraction bars / circles den 4 with the shaded quarters, part-whole 3 and 1, cube with faces and net)
+- answers recomputed: correct. Practice level: 14 − 6 (K level). CCSS G Q6 word multiple choice present (You Do and exit, "one whole" included). slashcheck 0. Audit 0, check_layout 0 FAIL (5 + 2 Extra).

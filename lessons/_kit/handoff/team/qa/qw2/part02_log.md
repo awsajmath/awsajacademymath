@@ -25,3 +25,10 @@
 - [tools] no problem had tools -> shapes2d (the problem's shape, sides/vertices shown), grid or dot paper on every problem
 - [support] support cards on 21 problems + 4 warm4_guides; tools preloaded
 - answers checked: all correct. No CCSS gaps listed. slashcheck 0. audit 0, check_layout 0 FAIL (5 pages + 2 Extra).
+
+## G1_Draw_pictograms_1_1
+- [practice-level] warm4 box 4: "4 + 3 + 6 + 3 =" (4 addends, above K/Y1) -> "20 + 30 =" (50, add 10s)
+- [repeat] warm4 box 3: "Count the tally marks" (13; data = today's domain, same format as check A) -> "Half of 12 =" (6, halves); strands, warm tier2 updated
+- [tools] ido[1] tool was "objects: fish 4" for cats/dogs/birds; most tools were bare counters -> pictogram tool (cats, vals, key 1, icon) and tally tool with each problem's data, on every problem
+- [support] support cards on 21 problems + 4 warm4_guides; tools preloaded
+- answers and picture counts recomputed (animals 4/6/3, shapes 5/3, 4 + 3 + 5 = 12): all correct. No CCSS gaps listed. slashcheck 0. audit 0, check_layout 0 FAIL (5 pages + 2 Extra).

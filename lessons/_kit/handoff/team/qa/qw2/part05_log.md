@@ -28,3 +28,10 @@
 - [layout-fill] Extra Practice clocks for You Do 6 and 8 (circle all / same or different) print small under 3 stacked choices -> not fixed: making them half-width pushed You Do 6 to slides only; reverted (renderer sizing)
 - [support] support cards on 20 problems + 4 warm4_guides; tools preloaded (clock times, number line 0 to 60 in 5s with the jumps, turns half, bundles)
 - answers recomputed: correct; clocks match the times (hour hands past the hour; Tiny's wrong clock shows the minute hand on 10). No CCSS gaps listed. slashcheck TOTAL 0. Audit 0, check_layout 0 FAIL (5 + 2 Extra).
+
+## G1_Tell_time_to_the_hour
+- [repeat] warm4 box 2 read half past 4 and box 4 drew half past 4 (same time twice) -> box 2 now half past 7
+- [wording-sped-ell] warm4 box 4 "Show 4:30." (digital notation; slide says half past 4) -> "Show half past 4."
+- [tools] prereq C number line 0 to 20 with no step or jumps -> step 5, jumps back 20, 15, 10, 5; exits had no tools -> clock 7:50 / 4:45 + count-back number line
+- [support] support cards on 21 problems + 4 warm4_guides; tools preloaded (clock times, number line 0 to 60 counting back in 5s from 60 to the minute hand, ten frame 10, part-whole 10)
+- answers recomputed: correct (20 past 2, 9, 5; 20 to 7, 10 to 5, quarter to 3; 25 to 9, 5 to 11, quarter to 2, False 20 to 6; 10 to 4, quarter to 12, 7 o'clock, 20 to 10, 25 to 3, 10 to 6, B and C, 25; 10 to 8, quarter to 5). Practice level: 10 − 4 (K). No CCSS gaps listed. slashcheck TOTAL 0. Audit 0, check_layout 0 FAIL (5 + 2 Extra).

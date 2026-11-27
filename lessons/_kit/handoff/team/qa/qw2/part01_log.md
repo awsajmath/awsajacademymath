@@ -32,3 +32,17 @@
 - [teacher-notes] You Do 6 note: "carry 1" (banned word) -> "exchange 10 ones for 1 ten"; You Do steps had typed "1. 2. 3." inside numbered lists (shown twice) -> numbers dropped
 - [support] support cards on 19 problems + 4 warm4_guides; exit notes got tools; tools preloaded (coins/bills per set, barmodel 50+50, 25s number line, column 36 + 27, bundles, fractionbar 2, tenframe 9+6)
 - answers recomputed (2 coins, 100 dh, 100, QR 7, QR 16, QR 21, QR 16, b) QR 7, False QR 11, QR 6, QR 12, A and C, QR 16 and 15 dh, QR 61 and 25 dh, QR 63, Sara, QR 16, QR 13, QR 21 and 25 dh): correct. slashcheck 0. audit 0, check_layout 0 FAIL (5+1).
+
+## G1_Count_money_pence
+- [practice-level] warm4 box 4: 24 + 10 (G1 skill) -> 20 + 10 = 30 (add tens); strand + tier2 note updated
+- [repeat] exit 1: same coins as I Do 2 (10, 10, 10, 5, 1 = 36 dh) -> 10, 5, 25, 1, 10 = 51 dh; note and exits line updated; show call (also the I Do 2 set) -> 10, 10, 5, 1, 1 dh = 27 dh
+- [teacher-notes] You Do 6 note: "carry 1" -> "exchange 10 ones for 1 ten"
+- [support] support cards on 19 problems + 4 warm4_guides; exit notes got tools; tools preloaded (coins per set, number line with one jump per coin, compare bar models A/B and Sara/Omar, column 25 + 36, bundles, tenframe 8+7, fractionbar 4 shaded 3)
+- answers recomputed (20, 10 dh, 8, 40, 36, 30, 86, 66, False, 50, 20, 25 dh, 46, 96, 61, Omar, 60, 51, 25 dh): correct. slashcheck 0. audit 0, check_layout 0 FAIL (5+2).
+
+## G1_Count_money_pounds
+- [practice-level] warm4 box 4: 47 + 10 (G1 skill) -> 40 + 10 = 50 (add tens); strand + tier2 note updated
+- [repeat] exit 1: same notes as I Do 2 (QR 36) -> QR 10, 5, 10, 1, 5 = QR 31; exit 2 set A = You Do 7 Sara (QR 5, 5, 5, 1) -> A QR 5, 5, 1, 1 = QR 12 vs B QR 11; notes, exits and show call (was the I Do 2 set) updated (show: QR 10, 5, 1, 1 = QR 17)
+- [teacher-notes] You Do 6 note: "carry 1" -> "exchange 10 ones for 1 ten"
+- [support] support cards on 19 problems + 4 warm4_guides; exit notes got tools; tools preloaded (coins bills per set, jump number lines per note, compare bar models, part-whole 35 + 50, column 45 + 38, bundles, tenframe 13, fractionbar 4 shaded 3)
+- answers recomputed (40, QR 5, 20, QR 20, QR 36, QR 30, QR 77, QR 71, True, QR 50, QR 15, QR 50, QR 27, QR 85, QR 83, Sara, QR 85, QR 31, A): correct. slashcheck 0. audit 0, check_layout 0 FAIL (5+2).

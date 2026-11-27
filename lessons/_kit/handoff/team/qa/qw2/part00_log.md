@@ -22,3 +22,11 @@
 - [tools] generic tools (number line 10 to 30, hundred square 1 to 100, line 78 to 85 with no jumps) -> each problem's own jumps / numbers
 - [support] support cards on 17 problems + 4 warm4_guides; tools preloaded
 - practice level OK (6 + 4, 15 dh, 52, 40 + 30). CCSS column + "10 + ___" formats already present. Answers recomputed: correct. slashcheck 0.
+
+## G1_Add_and_subtract_10s
+- [practice-level] warm4 box 4: 38 + 5 (2-digit across 10, G1) -> 15 − 6 (= 9, subtract within 20); Rotate line updated
+- [unanswerable] youdo Kim: "Kim has [ ]" box first (answer 40, reads as the result) -> "40 + 30 = [ ]", "Kim has [ ] marbles." (70 · 70)
+- [wording-sped-ell] check B "What number?", wedo "Work out both. Why are the answers the same?", "What is 50 more than 23?", "How many now?", exit "True or false?" -> Write / Find / Explain / Circle True or False
+- [tools] exit problems had no tools; Kim, Alex, shapes had generic bundles -> pre-loaded (bundles, number-line jumps, bar model)
+- [support] support cards on 15 problems + 4 warm4_guides; tools preloaded
+- answers recomputed: correct. CCSS column subtraction of tens present (wedo + youdo). slashcheck 0.
