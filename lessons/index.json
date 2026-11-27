@@ -938,6 +938,17 @@
    "ccss": "1.G.A.1"
   },
   {
+   "id": "G1_Recognise_a_half",
+   "grade": "G1",
+   "title": "Recognise a half",
+   "path": "lessons/g1-recognise-a-half/",
+   "sheet": "lessons/g1-recognise-a-half/sheet.pdf",
+   "extra": "lessons/g1-recognise-a-half/extra.pdf",
+   "slides": 22,
+   "wrm": "WRM Year 2 · Summer Block 1 · Step 3",
+   "ccss": "1.G.A.3"
+  },
+  {
    "id": "G1_Recognise_a_third",
    "grade": "G1",
    "title": "Recognise a third",
@@ -947,6 +958,17 @@
    "slides": 19,
    "wrm": "WRM Year 2 · Summer Block 1 · Step 7",
    "ccss": ""
+  },
+  {
+   "id": "G1_Recognise_equal_groups",
+   "grade": "G1",
+   "title": "Recognise equal groups",
+   "path": "lessons/g1-recognise-equal-groups/",
+   "sheet": "lessons/g1-recognise-equal-groups/sheet.pdf",
+   "extra": "lessons/g1-recognise-equal-groups/extra.pdf",
+   "slides": 21,
+   "wrm": "WRM Year 2 · Spring Block 2 · Step 1",
+   "ccss": "3.OA.A.1"
   },
   {
    "id": "G1_Recognise_three_quarters",
@@ -1277,6 +1299,17 @@
    "ccss": "2.NBT.B.7, 2.NBT.B.8"
   },
   {
+   "id": "G2_Add_and_subtract_10s",
+   "grade": "G2",
+   "title": "Add and subtract 10s",
+   "path": "lessons/g2-add-and-subtract-10s/",
+   "sheet": "lessons/g2-add-and-subtract-10s/sheet.pdf",
+   "extra": "lessons/g2-add-and-subtract-10s/extra.pdf",
+   "slides": 22,
+   "wrm": "WRM Year 3 · Autumn Block 2 · Step 3",
+   "ccss": "2.NBT.B.5, 2.NBT.B.8"
+  },
+  {
    "id": "G2_Add_and_subtract_1s",
    "grade": "G2",
    "title": "Add and subtract 1s",
@@ -1318,6 +1351,17 @@
    "slides": 16,
    "wrm": "Custom CCSS lesson · #28",
    "ccss": "2.MD.B.6, 2.NBT.B.5"
+  },
+  {
+   "id": "G2_Add_fractions",
+   "grade": "G2",
+   "title": "Add fractions",
+   "path": "lessons/g2-add-fractions/",
+   "sheet": "lessons/g2-add-fractions/sheet.pdf",
+   "extra": "lessons/g2-add-fractions/extra.pdf",
+   "slides": 22,
+   "wrm": "WRM Year 3 · Summer Block 1 · Step 1",
+   "ccss": "3.NF.A.1, 4.NF.B.3.A"
   },
   {
    "id": "G2_Add_money",
