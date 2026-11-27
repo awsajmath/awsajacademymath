@@ -482,3 +482,18 @@ Size: about 1,600 student items (160 K-G5 tests x ~10) plus 18 PK cards; the lad
 ## Tim's answers (27 Nov): "you can do everything as recommended"
 All seven decisions take the recommended choice (A): 1 test lengths as proposed; 2 pre-test on day 1 of the unit in place of the warm-up; 3 read aloud always allowed, K-G2 always read aloud; 4 scores in the My Teaching tracker; 5 keys as plain links on the site; 6 PK observation cards, no written test; 7 pilot = the place value strand.
 Next: build plan steps 1-2 for the place value strand only (blueprints + 14 tests + 1 ladder) as the pilot for Tim's in-depth review; other strands wait for that review.
+
+## Pilot built (27 Nov, branch ut-pilot): place value strand
+- Build: `cd lessons/_kit && python3 render_test.py` (content gate, then PDFs + HTML copies, then the layout check;
+  `--check-only` for the gate alone). Content: `lessons/_kit/tests/defs/*.py`, helpers `tests/items.py`, ladder
+  `tests/ladders.py`; layout rules `check_test_layout.py` (reuses `check_layout.check_sheet`).
+- Output: `lessons/tests/<grade>-<unit slug>/pre.pdf, post.pdf, pre-key.pdf, post-key.pdf` (+ .html each),
+  `lessons/tests/diagnostic/place-value.pdf, place-value-key.pdf`, `lessons/tests/index.json`, review page
+  `lessons/tests/pilot.html` (not linked from the site).
+- 7 units = K.NBT.1, K.NBT.2, G1.NBT.1, G2.NBT.1, G3.NBT.1, G4.NBT.1, G5.NBT.1. G4.NBT.5 Negative Numbers has no K-5
+  CCSS (6.NS): blueprint only, no test, no ladder rung (ladder = 8 rungs, K.CC.2 first).
+- Requirement 2 applied strictly: G3 tests are rounding only (3.NBT.A.1; 4-digit place value and rounding to 1,000
+  are Grade 4); K tests leave out 2-digit compare and tens and ones above 20 (Grade 1). G5 uses Grade 4 codes as review.
+- The design's own sample items (253, 587, 676,052, 3 hundreds) repeat exam numbers; the gate refuses them and the
+  pilot uses new numbers.
+- Pages: K-G2 are 2 pages where they fit; several K-G2 tests need 3 at the big K-G2 type (WARN, Tim to decide).
