@@ -23,3 +23,28 @@
 - [repeat] exit 2 (pen 330 vs pencil, "longer") was the same item as I Do 1 -> crayon vs pencil, answer "shorter"; note, tool and Guide exit line updated
 - [other] tools: unitmeasure opened with default ribbons, compare (number mat) used for heights, bare "cube" -> unitmeasure length / height with each problem's items and lengths (cube trains with units); scale balance for the elephant / butterfly items; Check C had no tool -> bottle vs pencil heights
 - [support] support cards on 19 problems + 4 warm4_guides; tools preloaded
+
+## K_Count_from_20_to_50
+- [wording-sped-ell] Guide Learn: "before = the number just behind", "forwards · backwards = count up · count down" (avoid words) -> "the number just under", "count on · count back"
+- [wording-sped-ell] You Do 6 "After 29: ___ ___" (2 boxes after one word, unclear) -> "After 39: ___" (40); steps, answer and tool updated
+- [wording-sped-ell] exit 2 was 2 questions in one prompt ("What comes before 44? What comes after 32?") -> "Write the number before 44 and the number after 32."
+- [teacher-notes] exit 1 and exit 2 had no tools -> number track 38 to 42 (40, 41 hidden); 21 to 50 grid with 43, 44, 32, 33 shaded
+- [layout-pages] We Do 4, You Do 6, You Do 8 are slides only (Extra Practice full at 2 pages) -> not fixed: renderer choice within caps, check_layout 0 FAIL
+- [support] support cards on 19 problems + 4 warm4_guides; tools preloaded
+- [practice-level] none needed (warm-ups: count 9, taller tower, fewer 6 vs 4, number line 10 to 20)
+
+## K_Count_on_from_any_number
+- [repeat] exit 1 (track 5, ___ to 10) was the same item as I Do 2 -> track from 2 (3, 4, 5, 6); note, tool and Guide exit line updated
+- [omission] warm-up box 4 "Count the pears" repeated the counting strand of box 1 (and Check A) -> "Circle the word for 5." (number words, last week, word cards); shape / compare marked "earlier grade" (K W02 has no last term); Rotate line updated
+- [other] tools: number tracks 0 to 10 with no start -> marker on each problem's start (3, 6, 2, 7, 4, Check C 7); We Do 2 track hides the missing numbers; fingers for count-on-3; exit 1 and exit 2 had no tools -> added
+- [support] support cards on 20 problems + 4 warm4_guides; tools preloaded
+- [practice-level] none needed (warm-ups within 10)
+
+## K_Estimate_on_a_number_line_to_20
+- [repeat] You Do 1 and exit 1 ("Write the number halfway" on 10 to 20) were the same item as I Do 1; exit 2 (draw an arrow for 17) was the same item as I Do 3 -> You Do 1 = "Is 19 closer to 10 or to 20?" (20); exit 1 = "Which arrow shows 14?" (A, arrows at 14 and 17.5); exit 2 = draw an arrow for 18; notes, tools, Guide exit line updated
+- [unanswerable] You Do 3 "Is 12 closer to 10 or to 20?" used a line with marks only at 10 and 20, so the 12 label did not show -> line in 1s with 12 labeled
+- [omission] warm-up box 4 "Count the counters" (10 and 4) repeated the counting strand of box 2 -> "5 + 3 = ___" (addition within 10, last term); Rotate line and warm tier2 updated
+- [layout-overflow] Check A: the answer box at 7 covered the "6" and "8" labels -> labels 0, 5, 10
+- [layout-fill] I Do 2 (two stacked number lines) draws small in its wide cell -> not fixed: stack2 / nline sizing (slide shows it large)
+- [support] support cards on 20 problems + 4 warm4_guides; tools preloaded (numberline marks, rekenrek beads, tracks with markers)
+- [practice-level] warm-up addition kept within 10 (5 + 3)
