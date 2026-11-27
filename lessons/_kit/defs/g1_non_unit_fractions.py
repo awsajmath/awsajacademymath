@@ -279,3 +279,6 @@ L["warm4_guides"] = [
 
 from defs._yb24 import finish as _finish  # teacher wording: fractions in words, never a slash
 _finish(L)
+
+# warm-up notes: render_site reads each warm4 box guide
+for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g

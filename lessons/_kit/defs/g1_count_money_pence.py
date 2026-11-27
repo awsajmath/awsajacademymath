@@ -289,3 +289,6 @@ L["warm4_guides"] = [
         watch="Writing 21. Response: “We add a whole ten.”", tools=[{"k": "bundles", "tens": 2, "ones": 0}],
         support=S(["Put out 2 ten rods.", "Add 1 ten rod.", "Count in tens: 30."], ["Draw 2 sticks and 1 stick."], "“2 tens and 1 ten: 30.”", [{"k": "bundles", "tens": 3, "ones": 0}])),
 ]
+
+# warm-up notes: render_site reads each warm4 box guide
+for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g

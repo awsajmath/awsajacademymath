@@ -262,3 +262,6 @@ L["warm4_guides"] = [
        support=SUP(["Put 17 counters on 2 ten frames: 10 and 7.", "Take 5 off the second frame.", "10 and 2: 12."], ["Jump back 5 on a number line from 17: 12."],
                    "“The full ten stays. 7 take away 5 is 2. 12.”", [{"k": "numberline", "from": 10, "to": 20, "marks": [17, 12], "jumps": [[17, 12, "−5"]]}])),
 ]
+
+# warm-up notes: render_site reads each warm4 box guide
+for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g

@@ -292,3 +292,6 @@ L["warm4_guides"] = [
           support=S(["Fold a paper circle in half.", "Check the 2 parts match.", "Color 1 part: 1 half."], ["Draw a circle and a line through the middle.", "Shade 1 part."],
                     "“2 equal parts. 1 is shaded: 1 half.”", [{"k": "fractionbar", "den": 2, "shaded": 1}])),
 ]
+
+# warm-up notes: render_site reads each warm4 box guide
+for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g

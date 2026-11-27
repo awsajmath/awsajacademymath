@@ -298,3 +298,6 @@ L["warm4_guides"] = [
         support=S(["Stand facing the board.", "Turn until you face the back wall: half a turn."], ["Draw the arrow up and down.", "Shade half a circle."], "“Up to down is a half turn.”",
                   [{"k": "turns", "start": "up", "turn": "half", "end": True}, CL("12:00", "6:00")])),
 ]
+
+# warm-up notes: render_site reads each warm4 box guide
+for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g

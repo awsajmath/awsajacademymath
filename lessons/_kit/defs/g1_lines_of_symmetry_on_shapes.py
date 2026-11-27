@@ -344,3 +344,6 @@ L["warm4_guides"] = [
        support=SUP(["Build 43 with 4 rods and 3 cubes.", "Add 1 rod: 53. Add 1 more rod: 63."], ["On a 100 square, move down 1 row each time: 43, 53, 63."], "“1 more ten each time. The ones stay 3.”",
                    [{"k": "bundles", "tens": 4, "ones": 3}])),
 ]
+
+# warm-up notes: render_site reads each warm4 box guide
+for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g
