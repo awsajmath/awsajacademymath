@@ -266,3 +266,86 @@ exit_swap(L, dict(wide=True, prompt="Circle True or False.", work=eq("20 − 7 =
         reveals="True. Students who circle False because there is “no answer after =” still read = as “makes”.",
         ell="Read the equation aloud: “20 take away 7 is the same as 8 add 5.”", tier2="Read aloud; allow cubes.",
         watch="Working only one side. Note it for tomorrow.")))
+
+
+# ---- 27 Nov (content gaps): Visual / concrete support and tools on every problem, warm-up box notes
+from defs._gapg1 import S, add_support, warm_guides, W, TF, NL, BUN, PV, COL, HUND, CNT, BARCMP, BARPW, SH2  # noqa: E402
+_C = lambda a, b: {"k": "compare", "a": a, "b": b}
+_B = lambda la, a, lb, b: {"k": "barmodel", "mode": "compare", "bars": [{"label": la, "value": a}, {"label": lb, "value": b}]}
+
+
+def _side(l, r, lv, rv, sign, say):
+    """compare 2 calculations with cube towers: work out each side, then compare."""
+    return S([f"Build a cube tower for {l}: {lv} cubes.", f"Build a tower for {r}: {rv} cubes.", f"Stand them side by side: {lv} {sign} {rv}."],
+             [f"Draw 2 bars: {l} and {r}.", "The longer bar is greater."], say, [_B(l, lv, r, rv), _C(lv, rv)])
+
+
+add_support(L, {
+    "prereq": [
+        S(["Build 26 and 28 with rods and cubes.", "Same tens. 28 has 2 more cubes."], ["Find 26 and 28 on a number line.", "28 comes later: it is greater."],
+          "“Same tens? Compare the ones.”", [_C(26, 28), NL(20, 30, marks=[26, 28])]),
+        S(["Build 14 and 25 with rods and cubes.", "Ones: 4 + 5 = 9. Tens: 1 + 2 = 3.", "39."], ["Draw sticks and dots for both.", "Count the sticks, then the dots."],
+          "“Ones with ones. Tens with tens.”", [BUN(14), BUN(25), COL("+", 14, 25)]),
+        S(["Build 4 rods and 5 cubes.", "Count: 45. Same as 45."], ["Draw 4 sticks and 5 dots.", "Write 40 + 5 = 45."],
+          "“40 + 5 is 45. Equal.”", [BUN(45), _C(45, 45)]),
+    ],
+    "ido": [
+        _side("3 + 6", "7 + 1", 9, 8, ">", "“Work out each side. 9 is greater than 8.”"),
+        S(["Make 2 towers of 14 cubes.", "Add 7 to one and 9 to the other.", "The +9 tower is taller."], ["Draw 2 bars of 14.", "Add a short part (7) and a longer part (9)."],
+          "“Same start. Adding more makes more.”", [_B("14 + 7", 21, "14 + 9", 23), TF(10, 4)]),
+    ],
+    "wedo": [
+        _side("5 + 4", "6 + 3", 9, 9, "=", "“Both sides are 9. Use =.”"),
+        S(["Put 2 rows of 9 counters.", "Take 3 off the top row. Take 4 off the bottom row.", "Top: 6. Bottom: 5. 6 > 5."], ["Draw 2 rows of 9 dots.", "Cross out 3 on top and 4 below."],
+          "“Same start. Taking away more leaves less.”", [CNT(18, rows=9), _C(6, 5)]),
+        S(["Build 45 twice with rods and cubes.", "Take 11 from one. Take 24 from the other.", "34 left and 21 left."], ["Draw 2 bars of 45.", "Cut off 11 and 24. Which is left longer?"],
+          "“Take away less, and more is left.”", [_B("45 − 11", 34, "45 − 24", 21), BUN(45)]),
+        S(["Put 14 counters.", "Take 5 away: 9. Add 5 to 14: 19.", "9 is not 19."], ["Draw a number line.", "Jump back 5 from 14, then on 5 from 14."],
+          "“Subtract makes less. Add makes more.”", [_C(9, 19), NL(0, 20, [14, 9, "−5"], [14, 19, "+5"])]),
+    ],
+    "youdo": [
+        _side("4 + 3", "4 + 5", 7, 9, "<", "“Same 4. 3 is less than 5.”"),
+        S(["Build 7 + 22 and 4 + 22 as cube towers.", "Both have 22. 7 is more than 4."], ["Draw 2 bars with a 22 part.", "Add 7 to one, 4 to the other."],
+          "“Same 22. Compare the other parts.”", [_B("7 + 22", 29, "4 + 22", 26), _C(29, 26)]),
+        S(["Build 30 + 4 and 29 + 5 with rods and cubes.", "Count each: 34 and 34."], ["Draw sticks and dots for each side.", "Both are 34: equal."],
+          "“Work out each side. Same total: =.”", [BUN(34), _C(34, 34)]),
+        S(["Make 12 + 6 with cubes: 18.", "Make a tower of 17.", "18 and 17 do not match."], ["Draw a bar of 17 and a bar of 12 + 6.", "The bars are not the same."],
+          "“= means the same. 17 is not 18.”", [BARPW(18, [12, 6]), _C(17, 18)]),
+        S(["Put a row of 10 and a row of 9 counters.", "Take 5 off the top and 4 off the bottom.", "5 and 5: equal."], ["Draw 2 rows of dots.", "Cross out 5 and 4. Count what is left."],
+          "“Both leave 5. Use =.”", [CNT(19, rows=10), _C(5, 5)]),
+        S(["Make 2 towers of 20.", "Take 5 from one and 6 from the other.", "15 and 14: 15 is more."], ["Draw a number line.", "Jump back 5 and back 6 from 20."],
+          "“Take away less, and more is left.”", [_C(15, 14), NL(10, 20, [20, 15, "−5"], [20, 14, "−6"])]),
+        S(["Make 10 + 5 with counters: 15.", "Make 16 with counters.", "15 is not 16."], ["Draw a full ten frame and 5.", "Count: 15, not 16."],
+          "“= means the same. 15 is not 16.”", [TF(10, 5), _C(16, 15)]),
+        S(["Make 20, take 7: 13 left.", "Make 8 and add 5: 13.", "Both are 13."], ["Draw a number line.", "Back 7 from 20. On 5 from 8. Both land on 13."],
+          "“Work out both sides. Both are 13: True.”", [NL(0, 20, [20, 13, "−7"], [8, 13, "+5"]), _C(13, 13)]),
+        S(["Build 38 with rods and cubes.", "Add 12: 50. Take 12: 26.", "50 > 26."], ["Draw 38 on a number line.", "Jump on 12 and back 12."],
+          "“Add makes more. Subtract makes less.”", [COL("+", 38, 12), COL("-", 38, 12), _C(50, 26)]),
+        S(["Make 2 towers of 65 (use rods).", "Add 17 to Sam's and 16 to Mo's.", "Sam's is 1 more."], ["Draw 2 bars of 65.", "Add 17 and 16. Which bar is longer?"],
+          "“Same start. 17 is more than 16.”", [_B("Sam", 82, "Mo", 81), BUN(65)]),
+    ],
+    "exit": [
+        S(["Make 2 towers of 13 cubes.", "Add 5 to one and 9 to the other.", "The +9 tower is taller."], ["Draw 2 bars of 13.", "Add a part of 5 and a part of 9."],
+          "“Same 13. 5 is less than 9.”", [_B("13 + 5", 18, "13 + 9", 22), _C(18, 22)]),
+        S(["Make 20, take 7: 13 left.", "Make 8 and add 5: 13.", "Both are 13."], ["Draw a number line.", "Back 7 from 20. On 5 from 8."],
+          "“Both sides are 13: True.”", [NL(0, 20, [20, 13, "−7"], [8, 13, "+5"]), _C(13, 13)]),
+    ],
+})
+
+warm_guides(L, [
+    W("In this box we add 8 and 7.", ["Show 8 on a ten frame.", "Move 2 from the 7 to fill it.", "10 and 5 is 15."], "Make 10 first: 7 is 2 and 5.",
+      "Frame: “8 + 7 = ___.”", "Use two ten frames.", "Writing 14 or 16. Response: “Fill the frame. How many are left?”", [TF(8, 7)],
+      S(["Put 8 and 7 counters on two ten frames.", "Move 2 to fill the first frame.", "10 and 5 is 15."], ["Draw a number line 0 to 20.", "Jump 2 to 10, then 5 more."],
+        "“Make 10. 10 and 5 is 15.”", [TF(8, 7), NL(0, 20, [8, 10, "+2"], [10, 15, "+5"])])),
+    W("In this box we count tens and ones.", ["Count the tens: 3.", "Count the ones: 6.", "3 tens and 6 ones is 36."], "Tens first, then ones.",
+      "Frame: “___ tens and ___ ones.”", "Build it with rods and cubes.", "Writing 63. Response: “Which digit tells the tens?”", [BUN(36), PV(36)],
+      S(["Build 3 rods and 6 cubes.", "Count in 10s, then on: 36."], ["Write 3 under T and 6 under O.", "Read it: 36."], "“3 tens and 6 ones is 36.”", [BUN(36), PV(36)])),
+    W("In this box we find 10 more than 47.", ["47 is 4 tens and 7 ones.", "Add 1 ten: 5 tens.", "Write 57."], "10 more: the tens digit goes up 1.",
+      "Frame: “10 more than 47 is ___.”", "Build 47 and add 1 rod.", "Writing 48 (1 more). Response: “10 more is 1 more ten.”", [BUN(47), HUND([47, 57])],
+      S(["Build 47 with rods and cubes.", "Add 1 rod. Count: 57."], ["Find 47 on a hundred square.", "Go down 1 row: 57."], "“10 more: 1 more ten.”", [BUN(57), HUND([47, 57])])),
+    W("In this box we find the shape with 4 sides.", ["Count the sides of each shape.", "The square has 4.", "Circle it."], "A square has 4 sides.",
+      "Frame: “It has ___ sides.”", "Trace each side with a finger.", "Circling the triangle. Response: “Count the sides: 1, 2, 3.”",
+      [SH2(["triangle", "square", "circle"], show=["sides"])],
+      S(["Give card shapes.", "Put a straw on each side. Count the straws."], ["Mark each side on the picture.", "Count the marks."], "“4 sides: the square.”",
+        [SH2(["triangle", "square", "circle"], show=["sides"])])),
+])

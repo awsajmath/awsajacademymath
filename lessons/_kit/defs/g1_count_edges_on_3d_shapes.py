@@ -222,3 +222,76 @@ for p, g in zip(L["exit"], [
         ell="Teach true and false: right and wrong. Read the labels aloud.", tier2="Allow a real prism.",
         watch="Choosing true (cube and cuboid have 12). Response: “Is 9 even? Count in 2s.”", reveals="Reasons with an example."),
 ]): p["guide"] = g
+
+
+# ---- 27 Nov (content gaps): Visual / concrete support and tools on every problem, warm-up box notes
+from defs._gapg1 import S, add_support, warm_guides, W, TF, NL, BUN, PV, HUND, SH2, SH3  # noqa: E402
+_E = lambda *s: SH3(list(s), show=["edges"])
+
+add_support(L, {
+    "prereq": [
+        S(["Hold a box (a cuboid).", "Put a sticky note on each flat face.", "Count the notes: 6."], ["Draw the box. Number each face you can see.", "Turn it: 3 more at the back."],
+          "“A face is a flat surface. A cuboid has 6.”", [SH3("cuboid", show=["faces"])]),
+        S(["Hold a cone and a cylinder.", "Roll them. Feel the point.", "The one with a point is the cone."], ["Draw a circle at the bottom and a point at the top.", "That is a cone."],
+          "“A cone has 1 point and 1 circle face.”", [SH3(["cylinder", "cone"])]),
+        S(["Hold a cube and a cylinder.", "Try to roll each one.", "The cylinder rolls: it has a curved surface."], ["Draw both shapes.", "Color the part that is curved."],
+          "“Curved surfaces can roll.”", [SH3(["cube", "cylinder"], show=["faces"])]),
+    ],
+    "ido": [
+        S(["Hold a box.", "Run a finger along each edge on the top: 4.", "The bottom: 4. The sides: 4. 12 edges."], ["Draw the cuboid.", "Color the top edges, then the bottom, then the sides."],
+          "“An edge is where 2 faces meet. Top, bottom, sides.”", [_E("cuboid")]),
+        S(["Put a small sticker on each edge of a pyramid.", "Bottom: 4. Going up: 4.", "Count the stickers: 8."], ["Draw the pyramid.", "Tick each edge as you count it."],
+          "“Count the bottom, then the edges going up.”", [_E("square pyramid")]),
+    ],
+    "wedo": [
+        S(["Hold a cube.", "Point to a corner (vertex), a flat face, a line (edge).", "Find the picture with the lines marked."], ["Look at the red marks.", "Lines are edges. Dots are vertices."],
+          "“Edges are the lines where faces meet.”", [SH3("cube", show=["edges", "vertices"])]),
+        S(["Hold a cube. Count the edges you can see: 9.", "Turn it round: 3 more at the back.", "12 edges."], ["Draw the cube with dashed back edges.", "Count the solid and the dashed lines."],
+          "“Turn it. Count the hidden edges too.”", [_E("cube")]),
+        S(["Put a sticker on each edge of a triangle-based pyramid.", "Bottom: 3. Going up: 3.", "6 edges."], ["Draw the pyramid.", "Tick each edge as you count it."],
+          "“Bottom first, then up to the top.”", [_E("triangular pyramid")]),
+        S(["Hold a can (a cylinder).", "Run a finger round the top rim, then the bottom rim.", "2 curved edges."], ["Draw the cylinder.", "Color the top circle and the bottom circle."],
+          "“An edge can be curved.”", [_E("cylinder")]),
+    ],
+    "youdo": [
+        S(["Hold a cube. Count the top edges: 4.", "The bottom: 4. The sides: 4.", "12 edges."], ["Draw the cube.", "Color top, bottom, then sides."], "“Top, bottom, sides: 12.”", [_E("cube")]),
+        S(["Hold a tall box (cuboid).", "Count the top: 4, the bottom: 4, the sides: 4.", "12 edges."], ["Draw the box.", "Color top, bottom, then sides."], "“Top, bottom, sides: 12.”",
+          [_E("cuboid")]),
+        S(["Hold a ball (sphere).", "Feel all round it. Is there a line where faces meet?", "No: 0 edges."], ["Draw a circle.", "There are no lines to color."],
+          "“A sphere has 0 edges.”", [_E("sphere")]),
+        S(["Hold a cube and a box.", "Count the edges of each: 12 and 12."], ["Draw both.", "Color top, bottom, sides on each."], "“Both have 12 edges.”", [_E("cube", "cuboid")]),
+        S(["Hold each shape: pyramid, cone, cylinder, box.", "Run a finger on each edge and count."], ["Draw each shape.", "Color each edge as you count."],
+          "“Edges can be straight or curved.”", [_E("square pyramid", "cone", "cylinder", "cuboid")]),
+        S(["Hold a cube and a triangle-based pyramid.", "Count the edges: 12 and 6.", "The cube has more."], ["Draw both.", "Write the number of edges under each."],
+          "“12 is more than 6.”", [_E("cube", "triangular pyramid")]),
+        S(["Hold a square-based pyramid.", "Count the faces: 5.", "Count the edges: 4 at the bottom and 4 going up: 8."], ["Draw the pyramid.", "Tick each edge: 8, not 10."],
+          "“Faces and edges are not the same. Count the edges.”", [SH3("square pyramid", show=["faces", "edges"])]),
+        S(["Hold a cube, ball, pyramid and cone.", "Count the edges of each.", "Line them up: 0, 1, 8, 12."], ["Write the edges under each picture.", "Order the numbers, smallest first."],
+          "“Smallest first: B, D, C, A.”", [_E("cube", "sphere", "square pyramid", "cone"), NL(0, 12, marks=[0, 1, 8, 12])]),
+    ],
+    "exit": [
+        S(["Hold a triangular prism (a tent shape).", "Count the front triangle: 3. The back: 3. The long edges: 3.", "9 edges."], ["Draw the prism.", "Color front, back, then the long edges."],
+          "“Front, back, long edges: 9.”", [_E("triangular prism")]),
+        S(["Hold a cube and a triangular prism.", "Count the edges: 12 and 9.", "9 is odd: so it is False."], ["Write 12 and 9.", "Make pairs with counters. 9 has 1 left over."],
+          "“One shape with odd edges makes it False.”", [_E("cube", "triangular prism")]),
+    ],
+})
+
+warm_guides(L, [
+    W("In this box we add 8 and 5.", ["Show 8 on a ten frame.", "Move 2 from the 5 to fill it.", "10 and 3 is 13."], "Make 10 first: 5 is 2 and 3.",
+      "Frame: “8 + 5 = ___.”", "Use two ten frames.", "Writing 12 or 14. Response: “Fill the frame. How many are left?”", [TF(8, 5)],
+      S(["Put 8 and 5 counters on two ten frames.", "Move 2 to fill the first frame.", "10 and 3 is 13."], ["Draw a number line 0 to 20.", "Jump 2 to 10, then 3 more."],
+        "“Make 10. 10 and 3 is 13.”", [TF(8, 5), NL(0, 20, [8, 10, "+2"], [10, 13, "+3"])])),
+    W("In this box we count the vertices of a hexagon.", ["A vertex is a corner.", "Put a finger on each corner and count.", "Write 6."], "A hexagon has 6 vertices.",
+      "Frame: “A hexagon has ___ vertices.”", "Give a card hexagon. Touch each corner.", "Counting a corner twice. Response: “Start at the dot. Stop when you get back.”",
+      [SH2("hexagon", show=["vertices"])],
+      S(["Put a counter on each corner of a card hexagon.", "Count the counters: 6."], ["Dot each corner on the picture.", "Count the dots."], "“A vertex is a corner. 6 corners.”",
+        [SH2("hexagon", show=["vertices"])])),
+    W("In this box we find 6 tens and 3 ones.", ["6 tens is 60.", "3 ones is 3.", "Write 63."], "Tens digit first, then the ones digit.",
+      "Frame: “6 tens and 3 ones is ___.”", "Build it with rods and cubes.", "Writing 36. Response: “Which digit tells the tens?”", [BUN(63), PV(63)],
+      S(["Build 6 rods and 3 cubes.", "Count in 10s, then on: 63."], ["Write 6 under T and 3 under O.", "Read it: 63."], "“6 tens and 3 ones is 63.”", [BUN(63), PV(63)])),
+    W("In this box we count in 10s from 35.", ["Say 35, 45.", "Add 1 ten each time.", "Next is 55."], "Counting in 10s: the tens digit goes up 1, the ones stay 5.",
+      "Frame: “After 45 comes ___.”", "Use a hundred square: go down a row.", "Writing 46. Response: “10 more, not 1 more.”", [HUND([35, 45, 55]), BUN(35)],
+      S(["Build 35 with rods and cubes.", "Add 1 rod: 45. Add 1 more: 55."], ["Find 35 on a hundred square.", "Go down 1 row each time: 45, 55."], "“10 more each time.”",
+        [HUND([35, 45, 55]), BUN(55)])),
+])

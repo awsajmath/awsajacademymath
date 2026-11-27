@@ -173,3 +173,80 @@ attach(L, {
           "Read aloud.", "Longest first. Note it.", reveals="Orders 3 lengths."),
     ],
 })
+
+
+# ---- 27 Nov (content gaps): Visual / concrete support and tools on every problem, warm-up box notes
+from defs._gapg1 import S, add_support, warm_guides, W, TF, NL, BUN, PV, COL, HUND, RULER, UM  # noqa: E402
+_R = lambda c, o="pencil": RULER(0, c, 15, obj=o)
+_C = lambda a, b: {"k": "compare", "a": a, "b": b, "towers": False}
+
+add_support(L, {
+    "prereq": [
+        S(["Lay a crayon on a ruler.", "Line its end up with 0.", "Read the number at the other end: 5."], ["Draw a ruler line 0 to 7.", "Draw the crayon from 0 to 5."],
+          "“Start at 0. Read where it ends.”", [_R(5, "crayon")]),
+        S(["Make towers of 9 cubes and 6 cubes.", "Stand them side by side.", "The 9 tower is taller: 9 > 6."], ["Draw 2 cube towers.", "The taller one is the greater number."],
+          "“9 is greater than 6.”", [_C(9, 6), NL(0, 10, marks=[6, 9])]),
+        S(["Stand a bottle and a plant on one table.", "Look at the tops.", "The plant's top is higher."], ["Draw a base line.", "Draw both from the line up. Which top is higher?"],
+          "“Stand them on the same line. The higher top is taller.”", [UM([("bottle", 3, "blue"), ("plant", 5, "green")], mode="height")]),
+    ],
+    "ido": [
+        S(["Lay a ribbon and a pencil on rulers, both from 0.", "Ribbon ends at 7. Pencil ends at 10.", "7 is less: 7 cm < 10 cm."], ["Draw 2 bars from one start line.", "The shorter bar is 7 cm."],
+          "“Both from 0. Then compare the numbers.”", [_R(7, "ribbon"), _R(10), _C(7, 10)]),
+        S(["Build 41 and 19 with rods and cubes.", "41 has 4 tens. 19 has 1 ten.", "41 is more: the plant is taller."], ["Draw 2 towers on one base line.", "Label them 41 cm and 19 cm."],
+          "“Compare the tens first.”", [BUN(41), BUN(19), _C(41, 19)]),
+        S(["Show 3 cm on a ruler: as wide as a finger.", "Show 3 m: 3 meter sticks on the floor.", "3 m is much longer."], ["Draw 3 tiny bars for 3 cm.", "Draw 3 long bars for 3 m."],
+          "“Same number, different unit. A meter is much longer.”", [{"k": "convert", "pair": "m-cm", "rows": [1, 2, 3]}, _C(300, 3)]),
+    ],
+    "wedo": [
+        S(["Lay a crayon and a straw on rulers, both from 0.", "8 and 5: 8 is more.", "8 cm > 5 cm."], ["Draw 2 bars from one start line.", "The longer bar is 8 cm."],
+          "“The crayon is longer than the straw.”", [_R(8, "crayon"), _R(5, "stick"), _C(8, 5)]),
+        S(["Make cube trains of 12 and 9.", "Line up the ends.", "A sticks out: A is longer."], ["Draw 2 strips from one start line.", "Which one goes further?"],
+          "“Line up the ends. Then look.”", [UM([("A", 12, "red"), ("B", 9, "blue")]), _C(12, 9)]),
+        S(["Make cube trains of 9, 4 and 12.", "Line up the ends.", "Put them in order: 4, 9, 12."], ["Draw the 3 strips from one start line.", "Number them: shortest 1st."],
+          "“Shortest first: B, A, C.”", [UM([("A", 9, "red"), ("B", 4, "blue"), ("C", 12, "green")]), NL(0, 15, marks=[4, 9, 12])]),
+        S(["Hold up a pencil: about 15 cm.", "Show 2 meter sticks end to end: 2 m.", "2 m is much longer."], ["Draw a short bar for 15 cm.", "Draw a very long bar for 2 m."],
+          "“Check the units. 2 m is 200 cm.”", [{"k": "convert", "pair": "m-cm", "rows": [1, 2]}, _C(200, 15)]),
+    ],
+    "youdo": [
+        S(["Make cube trains of 6 and 11.", "Line up the ends.", "A stops first: A is shorter."], ["Draw 2 strips from one start line.", "Which one stops first?"],
+          "“Line up the ends. Then look.”", [UM([("A", 6, "yellow"), ("B", 11, "green")]), _C(6, 11)]),
+        S(["Build 14 and 17 with rods and cubes.", "Same tens. Compare the ones: 4 < 7."], ["Find 14 and 17 on a number line.", "14 comes first: it is less."],
+          "“Same tens? Compare the ones.”", [_C(14, 17), NL(10, 20, marks=[14, 17])]),
+        S(["Lay a pencil and a ribbon on rulers, both from 0.", "9 and 6: 9 is more.", "9 cm > 6 cm."], ["Draw 2 bars from one start line.", "The longer bar is 9 cm."],
+          "“Both from 0. Then compare.”", [_R(9), _R(6, "ribbon"), _C(9, 6)]),
+        S(["Make 2 towers of 6 rods each.", "Stand them side by side: the same."], ["Draw 2 towers on one base line.", "Both 60 cm: the tops match."],
+          "“Same length: use =.”", [BUN(60), _C(60, 60)]),
+        S(["Build 52 and 25 with rods and cubes.", "52 has 5 tens. 25 has 2 tens.", "52 is more."], ["Draw sticks and dots for both.", "More sticks: greater."],
+          "“Compare the tens first. 52 m > 25 m.”", [BUN(52), BUN(25), _C(52, 25)]),
+        S(["Make cube trains of 8, 12, 10 and 21.", "Lay a 10 train next to each.", "Which go past 10? 12 and 21."], ["Draw a number line 0 to 25.", "Mark 10. Circle the numbers past 10."],
+          "“Longer than 10 means more than 10.”", [NL(0, 25, marks=[8, 10, 12, 21]), _C(12, 10)]),
+        S(["Build towers of 5, 7 and 2 cubes (1 cube is 10 m).", "Stand them on one line.", "Tallest first: 7, 5, 2."], ["Draw the 3 on one base line.", "Number them: tallest 1st."],
+          "“Tallest first: B, A, C.”", [UM([("tree", 5, "green"), ("building", 7, "blue"), ("door", 2, "brown")], mode="height"), NL(0, 80, step=10, marks=[20, 50, 70])]),
+        S(["Show 10 cm on a ruler: a short strip.", "Show 8 meter sticks on the floor: 8 m.", "8 m is much longer."], ["Draw a short bar for 10 cm.", "Draw a very long bar for 8 m."],
+          "“Check the units. 1 m is 100 cm.”", [{"k": "convert", "pair": "m-cm", "rows": [1, 8]}, _C(800, 10)]),
+    ],
+    "exit": [
+        S(["Lay a straw and a crayon on rulers, both from 0.", "11 and 7: 11 is more.", "11 cm > 7 cm."], ["Draw 2 bars from one start line.", "The longer bar is 11 cm."],
+          "“Both from 0. Then compare.”", [_R(11, "stick"), _R(7, "crayon"), _C(11, 7)]),
+        S(["Make cube trains of 10, 13 and 6.", "Line up the ends.", "Shortest first: 6, 10, 13."], ["Draw the 3 strips from one start line.", "Number them: shortest 1st."],
+          "“Shortest first: C, A, B.”", [UM([("A", 10, "red"), ("B", 13, "blue"), ("C", 6, "green")]), NL(0, 15, marks=[6, 10, 13])]),
+    ],
+})
+
+warm_guides(L, [
+    W("In this box we add 6 and 7.", ["Show 7 on a ten frame.", "Move 3 from the 6 to fill it.", "10 and 3 is 13."], "Make 10 first: 6 is 3 and 3.",
+      "Frame: “6 + 7 = ___.”", "Use two ten frames.", "Writing 12 or 14. Response: “Fill the frame. How many are left?”", [TF(7, 6)],
+      S(["Put 7 and 6 counters on two ten frames.", "Move 3 to fill the first frame.", "10 and 3 is 13."], ["Draw a number line 0 to 20.", "Jump 3 to 10, then 3 more."],
+        "“Make 10. 10 and 3 is 13.”", [TF(7, 6), NL(0, 20, [7, 10, "+3"], [10, 13, "+3"])])),
+    W("In this box we measure a pencil.", ["Check the pencil starts at 0.", "Look at where it ends.", "Read 6. Write 6 cm."], "Start at 0. Read the end.",
+      "Frame: “The pencil is ___ cm long.”", "Use a real ruler and pencil.", "Writing 7 (counting marks, not spaces). Response: “Count the spaces from 0.”", [RULER(0, 6, 8)],
+      S(["Lay a pencil on a ruler at 0.", "Read the number at the tip: 6."], ["Draw a ruler 0 to 8.", "Draw the pencil from 0 to 6."], "“Start at 0. It ends at 6.”", [RULER(0, 6, 8)])),
+    W("In this box we compare 41 and 19.", ["Look at the tens first.", "41 has 4 tens. 19 has 1 ten.", "Write >."], "Compare the tens first.",
+      "Frame: “41 is greater than 19.”", "Build both with rods and cubes.", "Writing < (9 is big). Response: “Which has more tens?”", [_C(41, 19), BUN(41), BUN(19)],
+      S(["Build 41 and 19 with rods and cubes.", "41 has 3 more rods."], ["Find 41 and 19 on a hundred square.", "41 comes later: it is greater."], "“More tens means greater.”",
+        [BUN(41), BUN(19), HUND([19, 41])])),
+    W("In this box we subtract 23 from 65.", ["Ones: 5 − 3 = 2.", "Tens: 6 − 2 = 4.", "Write 42."], "Subtract the ones, then the tens.",
+      "Frame: “65 − 23 = ___.”", "Build 65 with base ten.", "Writing 48 (adding). Response: “Take away. The answer is less than 65.”", [COL("-", 65, 23), BUN(65)],
+      S(["Build 65 with rods and cubes.", "Take away 3 cubes, then 2 rods.", "Count: 42."], ["Draw 6 sticks and 5 dots.", "Cross out 3 dots and 2 sticks. 42 left."],
+        "“Ones first, then tens.”", [BUN(65), COL("-", 65, 23)])),
+])
