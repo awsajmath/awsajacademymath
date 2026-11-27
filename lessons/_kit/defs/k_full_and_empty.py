@@ -70,7 +70,7 @@ L = dict(
     exit=[
         dict(wide=True, prompt="Which can hold the most water? Circle.", svg=glasses_ab([0, 0], ["cup", "bucket"], s=1.0), work=choices(["A", "B"]),
              a="B (the bucket)"),
-        dict(wide=True, prompt="Draw the water. Make the glass nearly full.", svg=eglass("glass", 1.2), a="water close to the top"),
+        dict(wide=True, prompt="Circle the glass that is nearly full.", svg=glasses_ab([1, 0.85, 0.15]), work=choices(["A", "B", "C"]), a="B"),
     ],
 )
 L["student_intro"] = "In this lesson we will find which container holds more. We will say full, nearly full, nearly empty or empty."
@@ -100,7 +100,7 @@ L["guide"] = guide(
     stuck="Forced choice first: “Empty or full?” Then add the nearly words.",
     indep="Check every student's first ★ problem within 2 minutes. A jug, water and 4 clear glasses at the front. Read each word aloud.",
     skip="Protect: which holds more and empty or full. Leave Tiny and the drawing until the 4 words are secure.",
-    exits=["B: compares capacity (the bucket is bigger).", "Nearly full: draws the water close to the top."],
+    exits=["B: compares capacity (the bucket is bigger).", "B: tells nearly full from full and nearly empty."],
     show="Pour water to a middle level. “Nearly empty or nearly full? How do you know?” Check they look at the level.",
     stems="“The glass is empty / nearly empty / nearly full / full.” “The ___ has a greater capacity.” “There is more inside, so the volume is greater.”",
     support="A jug of water, clear glasses and cups, a bucket, a spoon, word cards: empty, nearly empty, nearly full, full.",
@@ -169,8 +169,85 @@ attach(L, {
     "exit": [
         N("In this problem we compare a cup and a bucket.", "The bucket holds the most.", ["Circle B."], "Read the question aloud.",
           "Read aloud; no prompting.", "Circling A. Note it.", reveals="Compares capacity.", tools=[JUG(0, 0)]),
-        N("In this problem we draw nearly full.", "Water close to the top.", ["Draw the water."], "Read the words aloud.", "Read aloud.",
-          "Drawing full or empty. Note it.", reveals="Shows nearly full.", tools=[JUG(0.85)]),
+        N("In this problem we find nearly full.", "Close to the top, not to the top: B.", ["Look at each glass.", "Find water close to the top.", "Circle B."],
+          "Read the words aloud.", "Read aloud.", "Circling A (full). Note it.", reveals="Tells nearly full from full.", tools=[JUG(1, 0.85, 0.15)]),
     ],
 })
 finish(L)
+
+# ---------- 26 Nov additions (QA qw1 w4): per-problem tools + Visual / concrete support card ----------
+from lessons import _gd
+
+
+def _cap(big_, small, lab):
+    """Support: which container can hold more (capacity)."""
+    return dict(concrete=[f"Show a real {small} and a real {big_} (or pictures of them).", f"Fill the {small} with water or rice. Pour it into the {big_}.",
+                          f"The {big_} is not full yet: it can hold more."],
+                visual=[f"Draw the {small} inside the {big_}.", f"The {small} fits inside many times: the {big_} holds more ({lab})."],
+                say=f"“The {big_} can hold more. It has a greater capacity.”", tools=[JUG(0, 0)])
+
+
+def _lvl(level, word):
+    pos = {"empty": "No water at all.", "nearly empty": "A little water at the bottom.", "nearly full": "Water close to the top, with a small gap.",
+           "full": "Water right to the top."}[word]
+    return dict(concrete=["Use a clear cup and a jug of water.", f"Pour to make it {word}: {pos.lower()}", "Point to the top of the cup, then the water."],
+                visual=["Draw a line at the top of the glass.", f"Look at the water. {pos}"],
+                say=f"“{pos} The glass is {word}.”", tools=[JUG(level)])
+
+
+_SUP = {
+    "prereq": [dict(concrete=["Put a real cup, glass and bucket in a row.", "Stand the cup next to the bucket.", "The bucket is the biggest."],
+                    visual=["Draw a box around each container.", "The biggest box is the bucket: C."], say="“The bucket is the biggest container.”", tools=[JUG(0, 0, 0)]),
+               dict(concrete=["Fill one clear cup to the top. Leave one with no water.", "Point to the cup with water to the top."], visual=["Color the water.", "A is colored to the top: full."],
+                    say="“Water right to the top: full.”", tools=[JUG(1, 0)]),
+               dict(concrete=["Fill one cup. Leave one with no water.", "Point to the cup with nothing inside."], visual=["Color the water.", "B has no color: empty."],
+                    say="“Nothing inside: empty.”", tools=[JUG(1, 0)])],
+    "ido": [_cap("bath", "bottle", "A"), _lvl(1, "full"), _lvl(0.82, "nearly full")],
+    "wedo": [_cap("jug", "cup", "B"), _lvl(0.15, "nearly empty"),
+             dict(concrete=["Fill a short glass and a tall glass, each almost to the top.", "Look at each glass on its own: a small gap at the top."],
+                  visual=["Draw a line at the top of each glass.", "Each water stops just under its line."], say="“Both are close to their own top. Both are nearly full.”",
+                  tools=[JUG(0.85, 0.85)]),
+             dict(concrete=["Pour water almost to the top of a clear cup.", "Stop with a small gap."], visual=["Draw a line just under the top.", "Color the water up to that line."],
+                  say="“Nearly full: close to the top, not to the top.”", tools=[JUG(0.85)])],
+    "youdo": [_cap("bucket", "spoon", "A"), _lvl(0, "empty"), _lvl(1, "full"), _lvl(0.85, "nearly full"),
+              dict(concrete=["Fill 3 cups: nearly full, nearly empty, full.", "Find the one with a little water at the bottom: B."], visual=["Color the water in each glass.", "B has only a little color."],
+                   say="“A little water at the bottom: nearly empty.”", tools=[JUG(0.85, 0.12, 1)]),
+              dict(concrete=["Show a big empty jug and a glass with water.", "Pour the glass into a cup: there is water.", "Pour the jug: nothing comes out."],
+                   visual=["Color the water in each.", "The jug has no color."], say="“Bigger is not more water. The jug is empty. The glass has more water.”", tools=[JUG(0, 0.6)]),
+              dict(concrete=["Pour a little water into a clear cup.", "Stop when it just covers the bottom."], visual=["Draw a line near the bottom.", "Color the water up to that line."],
+                   say="“Nearly empty: a little water at the bottom.”", tools=[JUG(0.15)]),
+              dict(concrete=["Fill 4 cups: full, half, full, empty.", "Find every cup with water right to the top: A and C."], visual=["Put a tick on each glass colored to the top.", "Circle A and C."],
+                   say="“Full is right to the top. A and C are full.”", tools=[JUG(1, 0.5, 1)])],
+    "exit": [_cap("bucket", "cup", "B"),
+             dict(concrete=["Fill 3 clear cups: full, nearly full, nearly empty.", "Find the one with a small gap at the top: B."], visual=["Draw a line at the top of each glass.", "Ring the water that stops just under its line."],
+                  say="“Nearly full: close to the top, not to the top.”", tools=[JUG(1, 0.85, 0.15)])],
+}
+for _k, _lst in _SUP.items():
+    assert len(_lst) == len(L[_k]), (_k, len(_lst), len(L[_k]))
+    for _p, _s in zip(L[_k], _lst):
+        _g = _p["guide"]
+        if not _g.startswith('<div class="gtools"'): _g = _gd(tools=_s["tools"]) + _g
+        _p["guide"] = _g + _gd(support=_s)
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we add 4 and 1.", steps=["Count the dots: 4.", "1 more: 5.", "Write 5."],
+        point="4 and 1 more make 5: the next number.", ell="Frame: “4 and 1 make 5.”", tier2="Use 4 counters and 1 more.",
+        watch="Writing 4. Say: “Count both sides.”", tools=[{"k": "dotcards", "n": 5, "layout": "domino", "parts": [4, 1]}],
+        support=dict(concrete=["Hold up 4 fingers.", "Put up 1 more.", "Count: 5."], visual=["Draw 4 dots and 1 dot.", "Count all: 5."],
+                     say="“4 and 1 more is 5.”", tools=[{"k": "fingers", "n": 5}, {"k": "partwhole", "whole": 5, "parts": [4, 1]}])),
+    _gd(intro="In this box we count the cubes that balance the pear.", steps=["Touch each cube once.", "Count: 1 to 4.", "Write 4."],
+        point="The scale is level, so the pear has the mass of 4 cubes.", ell="Frame: “The pear is 4 cubes.”", tier2="Use a real balance and cubes.",
+        watch="Counting a cube twice. Say: “Touch each one once.”", tools=[{"k": "scale", "mode": "balance", "left": ["apple"], "right": ["cube"] * 4}],
+        support=dict(concrete=["Put a fruit on a balance.", "Add cubes until it is level.", "Count the cubes."], visual=["Cross out each cube as you count.", "Write 4."],
+                     say="“Level means the same mass: 4 cubes.”", tools=[{"k": "scale", "mode": "balance", "left": ["apple"], "right": ["cube"] * 4}])),
+    _gd(intro="In this box we write 10 and 8.", steps=["The full frame is 10.", "Count on 8: 11 to 18.", "Write 18."],
+        point="10 and 8 make 18: 1 ten and 8 ones.", ell="Frame: “10 and 8 make 18.”", tier2="Fill a ten frame and put 8 more counters on a second frame.",
+        watch="Writing 81. Say: “The ten comes first: 1, then 8.”", tools=[{"k": "tenframe", "count": 10, "count2": 8, "frames": 2}],
+        support=dict(concrete=["Fill a ten frame: 10.", "Put 8 counters on a second frame.", "Count on: 11 to 18."], visual=["Draw 1 stick and 8 dots.", "Write 18."],
+                     say="“1 ten and 8 ones is 18.”", tools=[{"k": "bundles", "tens": 1, "ones": 8}])),
+    _gd(intro="In this box we find the heavier one.", steps=["Look at the scale.", "The low side is heavier.", "Circle bucket."],
+        point="The heavier thing pulls its side down.", ell="Frame: “The bucket is heavier.”", tier2="Hold a bucket and a spoon, one in each hand.",
+        watch="Circling the spoon (the side that is up). Say: “Heavy goes down.”", tools=[{"k": "scale", "mode": "balance", "left": ["cup"], "right": ["leaf"]}],
+        support=dict(concrete=["Hold a bucket in one hand and a spoon in the other.", "Which hand goes down? The bucket."], visual=["Draw an arrow down on the low side.", "The low side is heavier."],
+                     say="“Heavier goes down. The bucket is heavier.”", tools=[{"k": "scale", "mode": "balance", "left": ["cup"], "right": ["leaf"]}])),
+]
