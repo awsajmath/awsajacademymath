@@ -1549,6 +1549,10 @@
     if (!document.querySelector('link[href*="dock.css"]')) { const l = document.createElement('link'); l.rel = 'stylesheet'; l.href = PLAYER_DIR + 'dock.css'; document.head.appendChild(l); }
     const sc = document.createElement('script'); sc.src = PLAYER_DIR + 'dock.js'; document.body.appendChild(sc);
   }
+  // 🪄 magic colour and ✨ magic answer pen tools (magic.js, magic.css)
+  Object.assign(window.AwsajPlayer, { setTool, tool: () => tool });
+  if (PLAYER_DIR && !window.AwsajMagic) { const l = document.createElement('link'); l.rel = 'stylesheet'; l.href = PLAYER_DIR + 'magic.css'; document.head.appendChild(l);
+    const sc = document.createElement('script'); sc.src = PLAYER_DIR + 'magic.js'; document.body.appendChild(sc); }
   // nav.js (Contents and Print, lessons/README.md): go to a slide (and pick a problem on it), or to a problem on the sheet
   window.AwsajPlayer.nav = { mode: () => mode, cur: () => cur, sheetQ: () => sheetQ, toast, fit,
     go: (i, n) => { if (mode === 'sheet') setMode('slides'); show(i); if (n != null && n >= 0) setPick(n); },

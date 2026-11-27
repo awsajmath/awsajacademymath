@@ -1,0 +1,22 @@
+/* Magic pen tools (magic.js): 🪄 magic colour, ✨ magic answer */
+#bar button.mgb{position:relative;font-size:20px}
+#bar #mgColor .mgdot{position:absolute;right:3px;bottom:3px;width:12px;height:12px;border-radius:50%;background:var(--c,#E53935);border:2px solid #fff}
+#bar button.mgb.on{background:#6A1B9A;border-color:#ce93d8}
+/* the colours, above the 🪄 button while magic colour is on (56 px: easy to hit on a touch board) */
+#mgPal{position:fixed;bottom:72px;left:0;z-index:51;display:none;gap:6px;padding:8px;background:rgba(29,29,29,.95);border:2px solid #555;border-radius:14px;box-shadow:0 8px 30px rgba(0,0,0,.45);touch-action:none}
+body.mg-color #mgPal{display:flex}
+#mgPal button,#penpal button.mgsw{width:56px;height:56px;border-radius:12px;border:2px solid #555;background:#333;padding:0;display:flex;align-items:center;justify-content:center;cursor:pointer}
+#mgPal button i,#penpal button.mgsw i{display:block;width:34px;height:34px;border-radius:50%;background:var(--c);border:3px solid #fff}
+#mgPal button.on,#penpal button.mgsw.on{background:#555;border-color:#ffd23f;box-shadow:0 0 0 3px #ffd23f inset}
+/* the big touch palette (always there on a touch board): 🪄 and ✨ under the pens; it opens while a magic tool is on and
+   then holds the magic colours (in place of the pen colours and the bar's colour row) */
+#penpal button[data-mg].on{background:#6A1B9A;border-color:#ce93d8}
+#penpal button.mgsw{width:60px;height:60px}
+body:not(.mg-color) #penpal button.mgsw{display:none!important}
+body.mg-color #penpal button.pc{display:none!important}
+body.mg-on #penpal.show.folded{grid-template-columns:60px 60px}
+body.mg-on #penpal.show.folded button:not([data-p="pen"]){display:flex}
+body.mg-on #penpal.show ~ #mgPal{display:none}
+/* a magic wand cursor over the slide and the sheet */
+body.mg-on #stage,body.mg-on #sheet,body.mg-on #ydpop{cursor:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='32' height='32'%3E%3Cpath d='M4 28 L20 12' stroke='%23333' stroke-width='5' stroke-linecap='round'/%3E%3Cpath d='M4 28 L20 12' stroke='%23fff' stroke-width='2' stroke-linecap='round'/%3E%3Cpath d='M24 2 L26 7 L31 8 L27 11 L28 16 L24 13 L20 16 L21 11 L17 8 L22 7 Z' fill='%23FFD23F' stroke='%23333' stroke-width='1.2'/%3E%3C/svg%3E") 24 8,pointer}
+@media print{#mgPal{display:none!important}}
