@@ -5,6 +5,7 @@ Not a lesson (name starts with _). Big, simple, uncluttered pictures for 4-year-
 paper, the same scene as a model on a tray, road maps with landmarks in order, story maps, number rods, foil boats
 with marbles, ten frames to color. All drawings are our own."""
 import svg
+import pictures
 from defs._w07_k import _place, _size, _w
 from defs._pk_a import (pkpic, one, frame, side, stack, caption, numcard, numcards, line_of, track, drawbox,
                         INK, BLU, RED, YEL, GRN, PUR, ORG, K, _F)
@@ -157,6 +158,9 @@ LAND = {"house": _house, "school": _school, "shop": _shop, "tree": _tree, "palm"
 
 
 def draw(kind, cx, cy, s, col=None):
+    _p = pictures.draw(kind, cx, cy, s, col)        # a clearer picture from assets/pictures, if there is one
+    if _p:
+        return _p
     if kind == "gap":                        # a dashed box: draw something here
         return f'<rect x="{cx-s/2}" y="{cy-s/2}" width="{s}" height="{s}" rx="10" fill="#f4f9ff" stroke="{BLU}" stroke-width="3" stroke-dasharray="8 6"/>'
     if kind == "egg":
