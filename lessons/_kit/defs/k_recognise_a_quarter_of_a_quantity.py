@@ -255,3 +255,59 @@ L["warm4_guides"] = [
        "Frame: “2, 4, 6, 8.”", "Put counters in pairs and count the pairs.", "Writing 7. Response: “We count in 2s. Skip 1 number.”", [{"k": "numbertrack", "from": 0, "to": 10, "hide": [8]}],
        S(["Put counters in pairs: 4 pairs.", "Count the pairs in 2s: 2, 4, 6, 8."], ["Draw 4 pairs of dots.", "Write 2, 4, 6, 8 under them."], "“Each pair adds 2.”", [{"k": "equalgroups", "groups": 4, "each": 2, "total": 8}])),
 ]
+
+# ---------- best tools (27 Nov; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------
+# Quarters of a group are 4 EQUAL groups. "A quarter of 12 is ?": dealing 12 onto 4 plates and ringing 1 plate (planned
+# fractionofset) first, the 4 plates as equal groups (built) second, the bar in 4 equal parts third. "Are these
+# quarters?": the 4 plates first, then the fair-share mode (planned sharemat) or the halves picture as the non-example.
+from lessons import set_best, set_support_tools  # noqa: E402
+EG = lambda g, e, item="counters": {"k": "equalgroups", "groups": g, "each": e, "total": g * e, "item": item}
+FQ = lambda t, item=None: dict({"k": "fractionofset", "total": t, "num": 1, "den": 4, "answer": t // 4}, **({"item": item} if item else {}))
+BAR = lambda t: {"k": "barmodel", "mode": "partwhole", "whole": t, "parts": [t // 4] * 4}
+SH = lambda t: {"k": "sharemat", "mode": "share", "total": t, "groups": 4, "item": "counter", "answer": t // 4}
+FAIR = lambda *s: {"k": "sharemat", "mode": "fair", "start": list(s), "total": sum(s), "groups": len(s), "item": "counter"}
+set_best(L, {
+    "warm": [
+        [{"k": "countmat", "n": 6, "kind": "cube", "layout": "line"}, {"k": "cube", "n": 6}, {"k": "tenframe", "count": 6}],
+        [{"k": "shapes2d", "shapes": ["triangle", "circle", "rectangle"], "show": ["vertices"], "hideNames": True}, {"k": "patternblocks", "pieces": ["triangle", "square"]}],
+        [{"k": "compare", "a": 19, "b": 14}, {"k": "bundles", "tens": 1, "ones": 4}, {"k": "numbertrack", "from": 10, "to": 20, "marker": 14}],
+        [{"k": "numbertrack", "from": 0, "to": 10, "hide": [8]}, EG(4, 2), {"k": "numberline", "from": 0, "to": 10, "jumps": [[0, 2, "+2"], [2, 4, "+2"], [4, 6, "+2"], [6, 8, "+2"]]}],
+    ],
+    "prereq": [
+        [EG(2, 3), {"k": "matchline", "a": 3, "b": 3, "kind_a": "counter", "kind_b": "counter", "spread": "even"}, {"k": "cube", "towers": [3, 3]}],
+        [{"k": "sharemat", "mode": "share", "total": 8, "groups": 2, "item": "counter", "answer": 4}, EG(2, 4), {"k": "tenframe", "count": 4, "count2": 4}],
+        [EG(4, 1), {"k": "objects", "kind": "star", "n": 4}, {"k": "numcards", "from": 1, "to": 4}],
+    ],
+    "ido": [[FQ(12, "apple"), EG(4, 3, "apples"), BAR(12)]],
+    "wedo": [
+        [EG(4, 2), SH(8), {"k": "cube", "towers": [2, 2, 2, 2]}],
+        [EG(4, 2), EG(2, 4), FAIR(3, 2, 3)],
+        [FQ(16), BAR(16), EG(4, 4)],
+        [FQ(20), BAR(20), EG(4, 5)],
+    ],
+    "youdo": [
+        [FQ(4, "orange"), EG(4, 1, "oranges"), {"k": "objects", "kind": "apple", "n": 4}],
+        [EG(4, 3), SH(12), {"k": "cube", "towers": [3, 3, 3, 3]}],
+        [FQ(8, "cookie"), EG(4, 2, "cookies"), BAR(8)],
+        [EG(2, 2), EG(4, 1), {"k": "fingers", "n": 4}],
+        [EG(4, 3), SH(12), {"k": "cube", "towers": [3, 3, 3, 3]}],
+        [FQ(12), BAR(12), EG(4, 3)],
+        [FAIR(3, 3, 2, 4), {"k": "cube", "towers": [3, 3, 2, 4]}, EG(4, 3)],
+        [FQ(8), EG(4, 2), EG(2, 4)],
+    ],
+    "exit": [[FQ(20), EG(4, 5), BAR(20)], [FAIR(2, 2, 3, 1), {"k": "cube", "towers": [2, 2, 3, 1]}, EG(4, 2)]],
+})
+set_support_tools(L, {
+    "warm": [
+        ({"k": "cube", "n": 6}, {"k": "countmat", "n": 6, "kind": "cube", "layout": "line"}),
+        ({"k": "patternblocks", "pieces": ["triangle", "square"]}, {"k": "shapes2d", "shape": "circle"}),
+        ({"k": "bundles", "tens": 1, "ones": 4}, {"k": "numbertrack", "from": 10, "to": 20, "marker": 14}),
+        ({"k": "counters", "n": 8, "rows": 2}, EG(4, 2)),
+    ],
+    "prereq": [({"k": "cube", "towers": [3, 3]}, EG(2, 3)), ({"k": "sharemat", "mode": "share", "total": 8, "groups": 2, "item": "counter"}, EG(2, 4)), ({"k": "objects", "kind": "star", "n": 4}, EG(4, 1))],
+    "ido": [(SH(12), EG(4, 3, "apples"))],
+    "wedo": [(SH(8), EG(4, 2)), (FAIR(2, 2, 2, 2), [EG(4, 2), EG(2, 4)]), ({"k": "paperfold", "shape": "strip", "parts": 4}, BAR(16)), ({"k": "paperfold", "shape": "strip", "parts": 4}, BAR(20))],
+    "youdo": [(SH(4), EG(4, 1, "oranges")), (SH(12), EG(4, 3)), (SH(8), EG(4, 2, "cookies")), ({"k": "fingers", "n": 4}, EG(2, 2)), (SH(12), EG(4, 3)),
+              ({"k": "paperfold", "shape": "strip", "parts": 4}, BAR(12)), (FAIR(3, 3, 2, 4), {"k": "cube", "towers": [3, 3, 2, 4]}), (SH(8), EG(4, 2))],
+    "exit": [(SH(20), EG(4, 5)), (FAIR(2, 2, 3, 1), {"k": "cube", "towers": [2, 2, 3, 1]})],
+})

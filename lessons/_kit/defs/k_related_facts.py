@@ -323,3 +323,58 @@ L["warm4_guides"] = [
         support=dict(concrete=["Put out 4 ten rods: 40.", "Add 1 more rod: 50."], visual=["Point down the 10s column of a hundred square: 30, 40, 50, 60."],
                      say="“30, 40, 50, 60.”", tools=[{"k": "bundles", "tens": 5, "ones": 0}])),
 ]
+
+# ---------- best tools (27 Nov; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------
+# The 4 related facts come from 1 part-whole: the fact family (part-whole model with its 4 facts, each tap-to-show)
+# first; the two parts in two colours on ten frames (cover one colour to take it away) second; the bar model (when the
+# page uses one) or the counters on a part-whole mat (planned partmat) third. "4 + 3 = 7, so 14 + 3": a full ten frame
+# and the jump on a number line from 14.
+from lessons import set_best, set_support_tools  # noqa: E402
+FF = lambda w, a, b: {"k": "factfamily", "whole": w, "parts": [a, b]}
+TF = lambda a, b: dict({"k": "tenframe", "count": a, "count2": b}, **({"frames": 2} if a + b > 10 else {}))
+BM = lambda w, a, b, **k: dict({"k": "barmodel", "mode": "partwhole", "whole": w, "parts": [a, b]}, **k)
+PM = lambda w, a, b, **k: dict({"k": "partmat", "whole": w, "parts": [a, b], "start": "whole"}, **k)
+TEN = lambda a, b: [{"k": "tenframe", "count": 10, "count2": a, "frames": 2}, {"k": "numberline", "from": 10, "to": 20, "labels": "all", "jumps": [[10 + a, 10 + a + b, f"+{b}"]], "marks": [{"at": 10 + a + b, "show": "?", "answer": 10 + a + b}]}, {"k": "rekenrek", "beads": 20, "show": 10 + a}]
+set_best(L, {
+    "warm": [
+        [{"k": "tenframe", "count": 9}, {"k": "flashdots", "n": 9, "style": "tenframe", "seconds": 2}, {"k": "fingers", "n": 9}],
+        [{"k": "shapes2d", "shapes": ["triangle", "square", "circle"], "show": ["vertices"], "hideNames": True}, {"k": "patternblocks", "pieces": ["triangle", "square"]}],
+        [{"k": "compare", "a": 17, "b": 12}, {"k": "tenframe", "count": 12, "frames": 2}, {"k": "numbertrack", "from": 10, "to": 18, "marker": 12}],
+        [{"k": "hundred", "window": [21, 70], "shade": [30, 40, 60], "hide": [50]}, {"k": "rod", "n": 5}, {"k": "numberline", "from": 0, "to": 70, "step": 10, "marks": [30, 40, {"at": 50, "show": "?", "answer": 50}, 60]}],
+    ],
+    "prereq": [
+        [TF(4, 5), FF(9, 4, 5), {"k": "cube", "towers": [4, 5]}],
+        [{"k": "partwhole", "whole": "?", "parts": [3, 4], "answer": 7}, TF(3, 4), PM(7, 3, 4, start="parts")],
+        TEN(5, 3),
+    ],
+    "ido": [[FF(14, 10, 4), TF(10, 4), PM(14, 10, 4)]],
+    "wedo": [
+        [BM(17, 11, 6), FF(17, 11, 6), TF(11, 6)],
+        [FF(18, 15, 3), TF(15, 3), {"k": "equationbalance", "left": "18 + 3", "right": "15", "show": "numbers"}],
+        [BM("?", 4, 8, answer=12), TF(4, 8), FF(12, 4, 8)],
+        [FF(18, 10, 8), TF(10, 8), PM(18, 10, 8)],
+    ],
+    "youdo": [
+        TEN(4, 3),
+        [FF(10, 6, 4), TF(6, 4), PM(10, 6, 4, hide="part")],
+        [FF(17, 10, 7), TF(10, 7), PM(17, 10, 7, hide="part")],
+        [FF(17, 10, 7), TF(10, 7), BM(17, 10, 7)],
+        [FF(13, 9, 4), TF(9, 4), PM(13, 9, 4)],
+    ],
+    "exit": [[FF(8, 6, 2), TF(6, 2), PM(8, 6, 2)]],
+})
+PW = lambda w, a, b: {"k": "partwhole", "whole": w, "parts": [a, b]}
+set_support_tools(L, {
+    "warm": [
+        ({"k": "tenframe", "count": 9}, {"k": "dotcards", "n": 9, "layout": "frame"}),
+        ({"k": "patternblocks", "pieces": ["triangle", "square"]}, {"k": "shapes2d", "shapes": ["triangle", "square", "circle"], "show": ["vertices"]}),
+        ({"k": "tenframe", "count": 17, "frames": 2}, {"k": "numbertrack", "from": 10, "to": 18, "marker": 12}),
+        ({"k": "rod", "n": 5}, {"k": "hundred", "window": [21, 70], "shade": [30, 40, 50, 60]}),
+    ],
+    "prereq": [(TF(4, 5), FF(9, 4, 5)), (PM(7, 3, 4, start="parts"), FF(7, 3, 4)), ({"k": "tenframe", "count": 10, "count2": 8, "frames": 2}, TEN(5, 3)[1])],
+    "ido": [(PM(14, 10, 4), FF(14, 10, 4))],
+    "wedo": [(PM(17, 11, 6), BM(17, 11, 6)), (PM(18, 15, 3), FF(18, 15, 3)), ({"k": "cube", "towers": [4, 8]}, BM(12, 4, 8)), (PM(18, 10, 8), FF(18, 10, 8))],
+    "youdo": [({"k": "tenframe", "count": 10, "count2": 4, "frames": 2}, TEN(4, 3)[1]), (PM(10, 6, 4), FF(10, 6, 4)), (PM(17, 10, 7), FF(17, 10, 7)),
+              (PM(19, 4, 15), BM(19, 4, 15)), ({"k": "counters", "n": 13, "rows": 9}, FF(13, 9, 4))],
+    "exit": [(PM(8, 6, 2), FF(8, 6, 2))],
+})
