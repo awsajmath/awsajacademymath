@@ -58,3 +58,12 @@
 - [practice-level] warm4 checked (305 − 128, equivalent fraction, kg to g, right angles): G3 review level -> no change
 - math: all answers recomputed (102; 42; 1; 972; 753; 450; 639; 864; 760; 1,000 and 988; 936; 488; 530; 815; 903; 1,225 Both; 468 km; 784; 856; 600 and 594) -> correct
 - after: audit 0 missing, check_layout 0 FAIL (space / box-shape WARN only), slashcheck 0
+
+## G3_Number_line_to_10000
+- [omission] exit: the 2 exit number lines were taller than half a page, so exit 2 (halfway between 2,000 and 3,000) went to Extra Practice -> exits not wide, exit 1 line W=300 with no extra frame (answer "3,000 (each interval is 1,000)"), exit 2 asked without a picture (answer box); both exits on page 5
+- [practice-level] warm4 box 3 "1 4/6 − 3/6" (subtracting mixed numbers is G4, and a slash fraction on the sheet) -> "Round 460 to the nearest 100" (500); Warm-up guide Rotate line updated
+- [money] warm4 box 4 coins labelled "0.50" / "0.25", answer "QR 1.75", slide "QR 1, 0.50 and 0.25" -> coins "50 dh" / "25 dh", frame "QR ___ and ___ dh", answer "QR 1 and 75 dh"
+- [support-card] all 20 problems (check 3, I Do 3, We Do 4, You Do 8, exit 2): support cards appended to each note (floor number line with the problem's ends, interval share bar difference ÷ intervals, number line tool with the arrows marked)
+- [support-card] warm4: added L["warm4_guides"] (7 × 6, 3 vs 5 eighths, round 460, QR 1 and 75 dh) with tools and support; attached to the boxes
+- math: all answers recomputed (500; 200; 5; 1,000s; 6,500; 200s; 8,100 and 8,600; 100s; 3,000 and 7,000 marks; 3,500; 2,000 and 8,000; 1,600; 6,000 to 9,000; 1,500 and 3,500; 7,140; 2,400 to 2,800; 500s; 2,300 and 2,500 open; 3,000; 2,500) -> correct
+- after: audit 0 missing, check_layout 0 FAIL (box-fit/space WARN), slashcheck 0

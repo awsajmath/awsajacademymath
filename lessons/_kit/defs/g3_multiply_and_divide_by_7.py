@@ -12,8 +12,8 @@ SP = "&nbsp;&nbsp;&nbsp;"
 
 WARM4 = [
     calc("6 × 5 =", "30", "5 times-table", "fluency"),
-    calc("6 × 2 =", "12", "2 times-table", "fluency"),
-    calc("4 × 9 =", "36", "9 times-table", "last week"),
+    Wm(wq("Write the time 15 minutes after 6:30.", None, "{B}"), "6:45", "15 minutes after 6:30 is ___", "Time", "last week"),
+    Wm(wq("Find half of 18.", None, "Half of 18 = {B}"), "9", "Half of 18 = ___", "Fractions", "last term"),
     calc("72 − 30 =", "42", "Subtract", "last month"),
 ]
 
@@ -54,7 +54,7 @@ L = dict(
         dict(stars=1, prompt="Find the answers.", work=frs("2 × 7 = {B}", "10 × 7 = {B}"), a="14; 70"),
         dict(stars=1, wide=True, prompt="Count in 7s. Write the missing numbers.", svg=mtrack([7, 14, None, 28, None, 42], cell=88), a="21; 35"),
         dict(stars=2, prompt="Split 7 into 5 + 2.", work=frs("5 × 8 = {B}" + SP + "2 × 8 = {B}", "7 × 8 = {B}"), a="40; 16; 56"),
-        dict(stars=2, prompt="Divide by 7.", work=frs("14 ÷ 7 = {B}", "49 ÷ 7 = {B}"), a="2; 7"),
+        dict(stars=2, prompt="Divide by 7.", work=frs("14 ÷ 7 = {B}", "63 ÷ 7 = {B}"), a="2; 9"),
         dict(stars=2, prompt="Which is the same as 7 × 9? Circle.", work=mc(["5 × 9 + 2", "5 × 9 + 2 × 9", "7 + 9", "5 + 2 × 9"]), a="b) 5 × 9 + 2 × 9"),
         dict(stars=3, prompt="A team has 7 players. There are 6 teams. 10 players go home. How many players are left?",
              work=frs("6 × 7 = {B}", "{B} − 10 = {B} players"), a="42; 42 − 10 = 32 players", multistep=True),
@@ -62,8 +62,8 @@ L = dict(
              a="28 days; Ali is older (30 days is more than 28 days).", multistep=True),
     ],
     exit=[
-        dict(wide=True, prompt="Split 7 into 5 + 2.", work=fr(SP.join(["5 × 4 = {B}", "2 × 4 = {B}", "7 × 4 = {B}"])), a="20; 8; 28"),
-        dict(wide=True, prompt="Divide by 7.", work=fr("21 ÷ 7 = {B}" + SP + "56 ÷ 7 = {B}"), a="3; 8"),
+        dict(prompt="Split 7 into 5 + 2.", work=fr(SP.join(["5 × 7 = {B}", "2 × 7 = {B}", "7 × 7 = {B}"])), a="35; 14; 49"),
+        dict(prompt="Divide by 7.", work=fr("21 ÷ 7 = {B}" + SP + "56 ÷ 7 = {B}"), a="3; 8"),
     ],
 )
 L["student_intro"] = "In this lesson we will multiply and divide by 7. We split 7 into 5 and 2."
@@ -75,7 +75,7 @@ L["guide"] = guide(
     dnm="add the two products (30 + 12), never 5 + 2. Divide by 7 from a known 7 fact.",
     model="An array split into 5 columns and 2 columns; a bar model in 7s; a number line in 7s.",
     avoid="Expecting instant 7s recall; column methods.",
-    strands=["5 times-table (fluency)", "2 times-table (fluency)", "9 times-table (last week)", "subtract (last month)"],
+    strands=["5 times-table (fluency)", "time (last week)", "fractions (last term)", "subtract (last month)"],
     checks=["4 × 5 = 20.", "4 × 2 = 8.", "5 + 5 + 5 = 3 × 5."],
     gate="if the 5 and 2 times-tables are not fluent, build towers of 5 and count in 5s first; the strategy needs them.",
     vocab=[("groups of", "equal groups"), ("repeated addition", "adding the same number again"), ("commutative", "the order can change")],
@@ -89,12 +89,12 @@ L["guide"] = guide(
     stuck="Give counters to build the array; put a ruler after 5 columns. Use a multiplication chart for 5s and 2s.",
     indep="Check every student's first ★ problem within 2 minutes. Counters and multiplication charts on the tables.",
     skip="Protect: the 5 + 2 split (★★) and dividing by 7. Leave the word problems until secure.",
-    exits=["20, 8, 28. Shows: the 5 + 2 split.", "3 and 8. Shows: divides by 7."],
+    exits=["35, 14, 49. Shows: the 5 + 2 split.", "3 and 8. Shows: divides by 7."],
     show="Show 7 × 4 = 5 × 4 + 2 = 22. “What mistake is here?”",
     stems="“There are ___ groups of 7.” “7 × ___ = (5 × ___) + (2 × ___).” “___ ÷ 7 = ___ because ___ × 7 = ___.”",
     support="Counters, a ruler to split arrays, a multiplication chart, a calendar for weeks.",
 )
-finish_warm(L, WARM4, "Multiplication chart for boxes 1 to 3; base 10 for box 4.")
+finish_warm(L, WARM4, "Multiplication chart for box 1; a clock for box 2; 18 counters for box 3; base 10 for box 4.")
 L["learn_guide"] = gd(intro="In this part we learn 3 words: groups of, repeated addition and commutative.",
                       point="Each row has 7 = 5 red and 2 blue. So 6 rows of 7 is 6 rows of 5 and 6 rows of 2: 30 + 12 = 42.",
                       ell="Point to the red part: “5s”; the blue part: “2s”. Students echo the stem.",
@@ -102,7 +102,7 @@ L["learn_guide"] = gd(intro="In this part we learn 3 words: groups of, repeated 
                       tier2="Build 6 rows of 7 counters, 5 red and 2 blue in each row. Count the red, count the blue.",
                       watch="Students who add 5 + 2. Response: “Find each part's total first.”")
 
-attach(L, {
+_NOTES = {
     "prereq": [
         N("In this problem we recall a 5s fact.", "4 × 5 = 20.", ["Count in 5s."], "Frame: “4 × 5 = 20.”", "Chart.", "Writing 9. Response: “4 groups of 5.”",
           stuck="Gate: if the 5s and 2s are not fluent, build towers of 5 first.", tools=[MC_T(5)]),
@@ -135,7 +135,7 @@ attach(L, {
           tools=[NL_T(0, 42, 7)]),
         N("In this problem we split 7.", "40 + 16 = 56.", ["5 × 8.", "2 × 8.", "Add."], "Frame: “7 × 8 = 40 + 16.”", "Counters.", "Writing 15. Response: “Add products.”",
           tell="“5s then 2s.”", tools=[ARR_T(8, 7)]),
-        N("In this problem we divide by 7.", "2; 7.", ["Think × 7."], "Frame: “___ ÷ 7 = ___.”", "Chart.", "Writing 6 for 49. Response: “7 × 7.”",
+        N("In this problem we divide by 7.", "2; 7.", ["Think × 7."], "Frame: “___ ÷ 7 = ___.”", "Chart.", "Writing 8 for 63. Response: “Which × 7 fact makes 63? 9 × 7.”",
           tell="“Use a × fact.”", tools=[MC_T(7)]),
         N("In this problem we choose.", "7 × 9 = 5 × 9 + 2 × 9.", ["Split 7.", "Circle b)."], "Frame: “7 × 9 = 5 × 9 + 2 × 9.”", "Array.",
           "Circling a). Response: “2 what?”", tell="“Both parts × 9.”", tools=[ARR_T(9, 7)]),
@@ -146,7 +146,90 @@ attach(L, {
           reveals="Uses 1 week = 7 days. Skip if overloaded.", tools=[EQG_T(4, 7)]),
     ],
     "exit": [
-        N("In this problem we split 7.", "20; 8; 28.", ["5s, 2s, add."], "Read aloud.", "Read aloud; no prompting.", "Writing 7 × 4 = 22. Note it.", reveals="The 5 + 2 split."),
+        N("In this problem we split 7.", "5 × 7 = 35 and 2 × 7 = 14, so 7 × 7 = 49.", ["5s, 2s, add."], "Read aloud.", "Read aloud; no prompting.", "Writing 7 × 7 = 37 (35 + 2). Note it.", reveals="The 5 + 2 split."),
         N("In this problem we divide by 7.", "3; 8.", ["× facts."], "Read aloud.", "Read aloud.", "Writing 7. Note it.", reveals="Divides by 7."),
     ],
-})
+}
+
+# 26 Nov: tools pre-loaded with the problem's values, a visual / concrete support card on every problem.
+S = lambda concrete, visual, say, ideas, tools: dict(concrete=concrete, visual=visual, say=say, ideas=ideas, tools=tools)
+SPL = lambda r: {"k": "array", "rows": r, "cols": 7, "split": 5, "showTotal": True}
+_NOTES["ido"][1]["tools"] = [SPL(6)]
+_NOTES["wedo"][1]["tools"] = [SPL(3)]
+_NOTES["wedo"][3]["tools"] = [SPL(4)]
+_NOTES["youdo"][3]["tools"] = [SPL(8)]
+_NOTES["youdo"][5]["tools"] = [SPL(9)]
+_NOTES["youdo"][1]["tools"] = [{"k": "multchart", "col": 7, "hit": [2, 7]}, EQG_T(10, 7)]
+_NOTES["youdo"][4]["tools"] = [BAR_T(14, 7, 2), BAR_T(63, 7, 9)]
+_NOTES["youdo"][6]["tools"] = [EQG_T(6, 7), {"k": "numberline", "from": 30, "to": 45, "step": 1, "labels": [30, 32, 35, 40, 42, 45], "marks": [42], "jumps": [[42, 32, "−10"]]}]
+_NOTES["youdo"][7]["tools"] = [EQG_T(4, 7), {"k": "calendar", "month": "February", "start": "Sunday", "days": 28}]
+_NOTES["exit"][0]["tools"] = [SPL(7)]
+_NOTES["exit"][1]["tools"] = [BAR_T(21, 7, 3), BAR_T(56, 7, 8)]
+SP7 = lambda r, a, b: S([f"Make {r} rows of 7 counters: 5 red and 2 blue in each row.", f"Count the red: {r} × 5 = {a}. Count the blue: {r} × 2 = {b}.", f"Add: {a} + {b} = {a + b}."],
+                        [f"Draw {r} rows of 7 dots.", "Draw a line after 5 dots in each row.", "Find each part, then add."],
+                        f"“7 is 5 and 2. So {r} sevens is {r} fives and {r} twos.”", "Count the red in 5s, then the blue in 2s.", [SPL(r)])
+_SUP = {
+    "prereq": [
+        S(["Make 4 towers of 5 cubes.", "Count in 5s: 5, 10, 15, 20."], ["Draw 4 hands of 5 fingers.", "Count in 5s."], "“4 groups of 5 is 20.”", "Use the 5s column on the chart.", [EQG_T(4, 5)]),
+        S(["Make 4 pairs of counters.", "Count in 2s: 2, 4, 6, 8."], ["Draw 4 pairs of dots."], "“4 groups of 2 is 8.”", "Double 4.", [EQG_T(4, 2)]),
+        S(["Make 3 towers of 5 cubes.", "Count the towers: 3."], ["Draw 3 groups of 5 dots.", "Count the groups."], "“3 fives is 3 × 5.”", "Ring each 5 in the addition.", [EQG_T(3, 5)]),
+    ],
+    "ido": [
+        S(["Make 4 rows of 7 counters.", "Count in 7s or add: 7 + 7 + 7 + 7 = 28."], ["Draw 4 circles with 7 dots each.", "Write 7 in each circle and add."],
+          "“4 groups of 7. Repeated addition is the same as × 7.”", "Turn the array round: 7 × 4 is the same.", [ARR_T(4, 7), EQG_T(4, 7)]),
+        SP7(6, 30, 12),
+    ],
+    "wedo": [
+        S(["Use a calendar. Shade 3 weeks.", "Count the days: 7, 14, 21."], ["Draw 3 bars of 7 days.", "Count on in 7s."], "“1 week is 7 days. 3 weeks is 3 groups of 7.”",
+          "Count the days in 1 week first.", [EQG_T(3, 7), {"k": "calendar", "month": "February", "start": "Sunday", "days": 28, "from": 1, "to": 21}]),
+        SP7(3, 15, 6),
+        S(["Make 5 rows of 7 counters: 35.", "Add 1 more row of 7: 42.", "Count the rows: 6."], ["Draw the array. Ring 5 rows: 35.", "The extra row makes 42. 6 rows."],
+          "“42 is 1 row more than 35, so 42 ÷ 7 is 1 more than 5.”", "Count the rows with a finger.", [ARR_T(6, 7), BAR_T(42, 7, 6)]),
+        SP7(4, 20, 8),
+    ],
+    "youdo": [
+        S(["Make 5 rows of 7 counters.", "Count: 35.", "Turn the tray: 7 rows of 5. Still 35."], ["Draw the array.", "Count the rows in 7s."], "“5 × 7 and 7 × 5 are the same total.”",
+          "Count in 5s 7 times to check.", [ARR_T(5, 7)]),
+        S(["Make 2 groups of 7: 14.", "Make 10 groups of 7: 70."], ["Draw 2 rows of 7 dots.", "10 × 7: 7 tens."], "“10 × 7 is 7 tens: 70.”", "Use the 7s column on the chart.", [MC_T(7)]),
+        S(["Count out cups of 7 counters.", "Add 1 cup each time and say the total."], ["Draw a number line in 7s.", "Write the missing numbers."], "“Each step adds 7.”",
+          "Say the 7s with a partner.", [NL_T(0, 42, 7)]),
+        SP7(8, 40, 16),
+        S(["Share 14 counters into 7 rows: 2 in each.", "Share 63 counters into 7 rows: 9 in each."], ["Draw a bar of 63 with 7 equal parts.", "Use 9 × 7 = 63."],
+          "“Divide by 7: how many groups of 7 make it?”", "Use the 7s on the chart: find 63.", [BAR_T(14, 7, 2), BAR_T(63, 7, 9)]),
+        SP7(9, 45, 18),
+        S(["Make 6 cups of 7 counters: 42.", "Take 10 away: 32."], ["Draw 6 groups of 7.", "Cross out 10. Count what is left."], "“First multiply, then subtract the players who go home.”",
+          "Do step 1, check, then step 2.", [EQG_T(6, 7)]),
+        S(["Shade 4 weeks on a calendar: 28 days.", "Count on to 30: 30 is more."], ["Draw 4 bars of 7: 28.", "Compare 28 and 30."], "“Change weeks to days, then compare.”",
+          "1 week is 7 days: count in 7s 4 times.", [EQG_T(4, 7)]),
+    ],
+    "exit": [
+        S(["Make 7 rows of 7 counters: 5 red and 2 blue in each row."], ["Draw a line after 5 columns."], "“Add the 2 products.”", "Exit ticket: support only after the student tries alone.", [SPL(7)]),
+        S(["Share 21 counters into 7 rows; share 56 counters into 7 rows."], ["Use the 7s on the chart."], "“Think: what × 7 makes it?”", "Exit ticket: support only after the student tries alone.", [MC_T(7)]),
+    ],
+}
+for _sec, _ss in _SUP.items():
+    assert len(_ss) == len(_NOTES[_sec]), _sec
+    for _n, _s in zip(_NOTES[_sec], _ss):
+        _n["support"] = _s
+attach(L, _NOTES)
+
+L["warm4_guides"] = [
+    gd(intro="In this box we multiply 6 by 5.", steps=["Read 6 × 5.", "Count in 5s 6 times.", "Write 30."], point="6 × 5 is 6 groups of 5.",
+       ell="Frame: “6 × 5 = ___.”", tier2="Give a multiplication chart, 5s column.", watch="Writing 11. Response: “6 groups of 5.”", tools=[MC_T(5), EQG_T(6, 5)],
+       support=S(["Make 6 towers of 5 cubes.", "Count in 5s."], ["Draw 6 hands of 5 fingers."], "“6 fives is 30.”", "Half of 6 × 10 = 60.", [EQG_T(6, 5)])),
+    gd(intro="In this box we find a time 15 minutes later.", steps=["Show 6:30 on the clock.", "Move the minute hand 15 minutes.", "Write 6:45."],
+       point="Count on in minutes: 30 + 15 = 45.", ell="Frame: “15 minutes after 6:30 is ___.”", tier2="Give a clock.", watch="Writing 7:15. Response: “Add 15 minutes, not 45.”",
+       tools=[{"k": "clock", "time": "6:30", "to": "6:45"}],
+       support=S(["Set a clock to 6:30. Move the minute hand 3 jumps of 5."], ["Draw a time line 6:30 to 6:45."], "“15 minutes later: 30 + 15 = 45.”", "Count in 5s from 30.", [{"k": "clock", "time": "6:30", "to": "6:45"}])),
+    gd(intro="In this box we find half of 18.", steps=["Half means 2 equal groups.", "Share 18 into 2 groups.", "Write 9."], point="Half of 18 is one of 2 equal parts: 9 + 9 = 18.",
+       ell="Frame: “Half of 18 is ___.”", tier2="Give 18 counters.", watch="Writing 36 (double). Response: “Half is smaller.”",
+       tools=[{"k": "barmodel", "mode": "share", "total": 18, "groups": 2, "each": "?", "answer": 9}],
+       support=S(["Share 18 counters into 2 groups, 1 at a time.", "Count 1 group: 9."], ["Draw a bar of 18 split into 2 equal parts."], "“Half means 2 equal parts.”", "Halve 10 and 8: 5 + 4.",
+                 [{"k": "counters", "n": 18, "rows": 9}])),
+    gd(intro="In this box we subtract 30 from 72.", steps=["72 is 7 tens and 2 ones.", "Take away 3 tens: 4 tens.", "Write 42."], point="Subtracting tens changes only the tens digit.",
+       ell="Frame: “72 − 30 = ___.”", tier2="Give base 10 blocks.", watch="Writing 69 (taking 3 ones). Response: “30 is 3 tens.”",
+       tools=[NL_T(40, 75, 5, marks=[72], jumps=[[72, 62, "−10"], [62, 52, "−10"], [52, 42, "−10"]])],
+       support=S(["Make 72 with 7 ten rods and 2 ones.", "Take away 3 ten rods. Count: 42."], ["Jump back 10 three times from 72 on a number line."], "“30 is 3 tens.”", "Count back in 10s: 62, 52, 42.",
+                 [{"k": "bundles", "tens": 7, "ones": 2}])),
+]
+for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g

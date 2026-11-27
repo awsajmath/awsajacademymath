@@ -65,3 +65,14 @@
 - [support-card] all 18 problems (check 3, I Do 2, We Do 3, You Do 8, exit 2): added support cards (1,000 m cards, road bar split into km and m, unit boxes cm / m / km)
 - [support-card] warm4: added L["warm4_guides"] (array 6 × 9, place value 460, pentagon, column 345 + 128) and attached to the boxes
 - after: audit 0 missing, check_layout 0 FAIL (7 WARN), slashcheck 0
+
+## G3_Multiply_by_100
+- [repeat] exit 1 "32 × 100" was the same as You Do ★ (32 × 100 on the chart) -> 27 × 100 = 2,700
+- [repeat] exit 2 "45 × 100 ○ 45 × 10" was the same as We Do 4 -> "60 × 100 ○ 600 × 10" (= , both 6,000); notes, guide Exit list updated
+- [money] warm4 box 3 "QR 10.50" with a "0.50" coin (decimals, G3 has none) -> coin drawn "50 dh", answer frame "QR ___ and ___ dh" (QR 10 and 50 dh); slide and warm tier2 updated
+- [omission] exit 2 was on Extra Practice (exit 1 had a full grid band) -> ÷/× 100 facts are mental: exit 1, We Do 1, You Do ★ and ★★ set calc=False (no grid paper); both exits on page 5
+- [teacher-notes] exit notes: bare-answer point, no steps or tools -> full point, steps, place value tools
+- [tools-preload] You Do ★★★ Kim and Eva / Ron had no tools -> place value chart 3,600 + number line 3,400 to 3,800 marking 3,450 and 3,750; place value 1,700 / 1,580 + compare bar model (difference 120)
+- [support-card] all 20 problems (check 3, I Do 3, We Do 4, You Do 8, exit 2): added support cards (slide counters 2 columns left with this number, flats, QR 100 notes)
+- [support-card] warm4: added warm4_guides (array 9 × 6, place value 34 × 10, notes QR 5 + QR 5 + 50 dh, clock 2:50) and attached to the boxes
+- after: audit 0 missing, check_layout 0 FAIL (5 WARN), slashcheck 0

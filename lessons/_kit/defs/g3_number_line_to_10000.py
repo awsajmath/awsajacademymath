@@ -74,10 +74,9 @@ L = dict(
              work="", a="e.g. 2,300 and 2,500, or 2,200 and 2,600 (equal steps each side of 2,400)"),
     ],
     exit=[
-        dict(wide=True, prompt="What number is the arrow pointing to?", svg=nline(0, 5000, 5, labels=[0, 5000], arrows=[(3000, None)], W=380, fs=22),
-             work=EACH, a="1,000 each · the arrow is at 3,000"),
-        dict(wide=True, prompt="What is halfway between 2,000 and 3,000?", svg=nline(2000, 3000, 2, labels=[2000, 3000], arrows=[(2500, None)], W=380, fs=22),
-             work="", a="2,500 (1,000 ÷ 2 = 500)"),
+        dict(prompt="What number is the arrow pointing to?", svg=nline(0, 5000, 5, labels=[0, 5000], arrows=[(3000, None)], W=300, fs=20),
+             work="", a="3,000 (each interval is 1,000)"),
+        dict(prompt="What is halfway between 2,000 and 3,000?", work=f'<p class="frame">{BOX}</p>', a="2,500 (1,000 ÷ 2 = 500)"),
     ],
 )
 
@@ -89,7 +88,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> count the intervals (gaps), not the divisions (marks). 6 marks make only 5 gaps.</div>
 <h4>Key model</h4><p>A number line with both ends labeled and the midpoint marked; count the intervals with jumps.</p>
 <h4>Avoid</h4><p>Reading only the start number, assuming steps of 1 or 1,000, or placing a number before finding one interval's value.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: multiply, fractions, fractions, money.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: multiply, fractions, rounding, money.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Number lines to 1,000: halfway between 0 and 1,000 is 500.</li><li>Divide: 1,000 ÷ 5 = 200.</li><li>Intervals, not marks: 0 to 1,000 with 5 gaps.</li></ul>
 <div class="dnm"><b>Gate:</b> if a student cannot divide mentally (1,000 ÷ 10, 10,000 ÷ 10, then 1,000 ÷ 5 and 1,000 ÷ 2), stay here: every interval value is one of those divisions. Run the flashback and the WR TA Pre-teach.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>interval</b> = the gap between two marks</li><li><b>difference</b> = end − start</li><li><b>midpoint</b> = halfway</li></ul>
@@ -171,8 +170,92 @@ L["warm4"] = [
     dict(q='<p class="big">7 × 6 =</p>', a="42", slide="7 × 6 = ___", strand="Multiply", when="fluency", calc=True),
     dict(q=f'Circle the <b>greater</b> fraction.<div class="vis">{fbars([R(8, 3, nb=1, lab=(3, 8)), R(8, 5, nb=1, fill=C2, lab=(5, 8))], unit=150, h=36)}</div>',
          a="5/8", slide="Circle the greater fraction: 3/8 or 5/8.", strand="Fractions", when="last month"),
-    dict(q='<p class="big">1 4/6 − 3/6 =</p>', a="1 1/6", slide="1 4/6 − 3/6 = ___", strand="Fractions", when="last week", calc=True),
-    dict(q=f'Find the total.<div class="vis">{coins_svg([100, 50, 25], grade="Grade 3")}</div><p class="frame">QR {BOX}</p>', a="QR 1.75",
-         slide="Find the total: QR 1, 0.50 and 0.25.", strand="Money", when="last term"),
+    dict(q=f'Round 460 to the nearest 100.<p class="frame">{BOX}</p>', a="500", slide="Round 460 to the nearest 100.", strand="Rounding", when="last week"),
+    dict(q=f'Find the total.<div class="vis">{coins_svg([100, 50, 25])}</div><p class="frame">QR {BOX} and {BOX} dh</p>', a="QR 1 and 75 dh",
+         slide="Find the total: QR 1, 50 dh and 25 dh.", strand="Money", when="last term"),
 ]
 L["student_intro"] = "In this lesson we will find what each interval is worth. Then we read numbers on a number line to 10,000."
+
+# Visual / concrete support card for every problem (27 Nov), appended to each problem's note.
+SP = lambda c, v, say, ideas, tools: dict(concrete=c, visual=v, say=say, ideas=ideas, tools=tools)
+NLS = lambda a, b, st, marks=(), labels="ends": {"k": "numberline", "from": a, "to": b, "step": st, "labels": labels, **({"marks": list(marks)} if marks else {})}
+SH = lambda t, g: {"k": "barmodel", "mode": "share", "total": t, "groups": g, "each": "?", "answer": t // g}
+
+
+def IV(a, b, n, say, ideas, marks=(), extra=()):
+    """support card: a line from a to b with n intervals."""
+    d, st = b - a, (b - a) // n
+    return SP([f"Make a floor number line with tape: {a:,} at one end, {b:,} at the other.", f"Put {n} equal steps between them. Walk them and count the gaps: {n}.",
+               f"{d:,} ÷ {n} = {st:,}. Say the number at each step."],
+              [f"Draw jump arcs over the {n} gaps.", f"Write {st:,} on each jump.", "Count on from the start."], say, ideas,
+              [NLS(a, b, st, marks), SH(d, n), *extra])
+
+
+_SUP = {
+    "prereq": [
+        SP(["Fold a paper strip labeled 0 and 1,000 in half.", "The fold is halfway: 500."], ["Draw a line from 0 to 1,000.", "Mark the middle: 500."],
+           "“Halfway is in the middle. 500 + 500 = 1,000.”", "Find halfway between 0 and 10 first: 5.", [NLS(0, 1000, 500, labels="all")]),
+        SP(["Take 10 hundred flats (1,000).", "Share them into 5 groups.", "Each group has 2 flats: 200."], ["Draw a bar of 1,000 in 5 equal parts.", "Write 200 in each part."],
+           "“1,000 shared into 5 equal parts is 200 each.”", "Do 10 ÷ 5 = 2 first.", [SH(1000, 5)]),
+        SP(["Walk a floor line from 0 to 1,000 with 5 big steps.", "Count the steps, not the marks: 5."], ["Draw an arc over each gap.", "Count the arcs: 5."],
+           "“An interval is a gap. Count the gaps, not the marks.”", "Put a finger in each gap.", [NLS(0, 1000, 200)]),
+    ],
+    "ido": [
+        IV(0, 10000, 10, "“The difference is 10,000. 10 intervals. Each is 1,000.”", "Use 10 thousand cubes, one per jump."),
+        SP(["Make a floor line from 6,000 to 7,000.", "Stand halfway.", "Half of 1,000 is 500: 6,500."], ["Draw only the part from 6,000 to 7,000.", "Mark the middle: 6,500."],
+           "“The arrow is halfway between 6,000 and 7,000.”", "Fold a strip labeled 6,000 and 7,000.", [NLS(6000, 7000, 500, [6500], "all")]),
+        IV(3000, 4000, 5, "“1,000 ÷ 5 = 200. Count on in 200s.”", "Share 10 hundred flats into 5 groups."),
+    ],
+    "wedo": [
+        IV(8000, 9000, 5, "“Each interval is 200. 8,100 is halfway to 8,200.”", "Count on in 200s, then find half of 200.", [8100, 8600]),
+        IV(5000, 5500, 5, "“6 marks make 5 gaps. 500 ÷ 5 = 100.”", "Number each gap 1 to 5."),
+        IV(0, 10000, 10, "“Each jump is 1,000. Count 3 jumps, then 7 jumps.”", "Walk the jumps on a floor line.", [3000, 7000]),
+        SP(["Fold a strip labeled 3,000 and 4,000 in half.", "The fold is 3,500."], ["Draw a line from 3,000 to 4,000.", "Mark the middle."],
+           "“Half of 1,000 is 500. 3,000 + 500 = 3,500.”", "Find halfway between 3 and 4 tens first: 35.", [NLS(3000, 4000, 500, [3500], "all")]),
+    ],
+    "youdo": [
+        IV(0, 10000, 10, "“Each jump is 1,000. Use 5,000 to help.”", "Count the jumps aloud.", [2000, 8000]),
+        IV(1000, 2000, 10, "“Start at 1,000. Each jump is 100.”", "Write 100 over each jump first.", [1600]),
+        IV(5000, 10000, 5, "“5,000 ÷ 5 = 1,000. Count on from 5,000.”", "Use thousand cubes, one per jump."),
+        IV(0, 5000, 10, "“10 gaps make 5,000. Each gap is 500.”", "Count in 500s: 500, 1,000, 1,500.", [1500, 3500]),
+        IV(7100, 7200, 10, "“The ends are 100 apart. Each gap is 10.”", "Think 0 to 100 first.", [7140]),
+        IV(2000, 3000, 5, "“2,000 to 2,200 is one jump: 200.”", "Draw +200 on each jump."),
+        IV(0, 10000, 20, "“20 gaps, not 10. 10,000 ÷ 20 = 500.”", "Count the gaps in 5s with a partner."),
+        SP(["Make a floor line with 2,400 in the middle.", "Take 1 step back and 1 step forward. The steps must be the same.", "Say the numbers for a step of 100: 2,300 and 2,500."],
+           ["Draw 2 equal jumps from 2,400.", "Write the jump on each: +100 and −100."], "“The 2 gaps must be the same size.”", "Give the jump: 100.", [NLS(2200, 2600, 100, [2400], "all")]),
+    ],
+    "exit": [
+        IV(0, 5000, 5, "“5,000 ÷ 5 = 1,000. Count 3 jumps.”", "Exit ticket: support only after the student tries alone.", [3000]),
+        SP(["Fold a strip labeled 2,000 and 3,000 in half."], ["Mark the middle of the line."], "“Half of 1,000 is 500.”", "Exit ticket: support only after the student tries alone.",
+           [NLS(2000, 3000, 500, [2500], "all")]),
+    ],
+}
+for _sec, _ss in _SUP.items():
+    assert len(_ss) == len(L[_sec]), _sec
+    for _p, _s in zip(L[_sec], _ss):
+        _p["guide"] += _gd(support=_s)
+
+# Warm-up teacher wording, tools and support for each of the 4 boxes (27 Nov).
+L["warm4_guides"] = [
+    _gd(intro="In this box we multiply 7 by 6.", steps=["Read 7 × 6.", "Use 5 × 6 = 30.", "Add 2 more 6s: 42."],
+        point="7 × 6 is 7 groups of 6.", ell="Frame: “7 × 6 = ___.”", tier2="Give a multiplication chart, 7s column.",
+        watch="Writing 13 (7 + 6). Response: “7 groups of 6.”", tools=[{"k": "multchart", "col": 7, "hit": [6, 7]}, {"k": "array", "rows": 7, "cols": 6, "split": 5, "showTotal": True}],
+        support=SP(["Make 7 rows of 6 counters.", "Count 5 rows: 30. Add 2 rows: 42."], ["Draw 7 rows of 6 dots.", "Ring 5 rows."], "“5 sixes and 2 more sixes.”",
+                   "Count in 6s on fingers.", [{"k": "equalgroups", "groups": 7, "each": 6}])),
+    _gd(intro="In this box we compare 2 fractions.", steps=["Both are eighths.", "Count the shaded parts: 3 and 5.", "5 eighths is more: circle it."],
+        point="Same size parts: more parts is the greater fraction.", ell="Frame: “5 eighths is greater than 3 eighths.”", tier2="Give eighths fraction strips.",
+        watch="Circling 3 eighths. Response: “Which bar has more shaded?”", tools=[{"k": "fractionbar", "den": 8, "shaded": 5}, {"k": "fractionbar", "den": 8, "shaded": 3}],
+        support=SP(["Take 2 eighths strips.", "Shade 3 on one and 5 on the other.", "Lay them side by side."], ["Look at the 2 bars in the box.", "Which shaded part is longer?"],
+                   "“The parts are the same size, so 5 parts is more than 3 parts.”", "Count the shaded parts aloud.", [{"k": "fractionbar", "den": 8, "shaded": 5}])),
+    _gd(intro="In this box we round to the nearest 100.", steps=["460 is between 400 and 500.", "Look at the tens: 6.", "6 tens is past halfway: 500."],
+        point="We find the closer hundred; 450 is halfway.", ell="Frame: “460 is closer to ___.”", tier2="Give a number line from 400 to 500.",
+        watch="Writing 400 or 460. Response: “Is 460 before or after 450?”", tools=[NLS(400, 500, 10, [450, 460])],
+        support=SP(["Walk a floor number line from 400 to 500.", "Stand on 460. Which end is closer?"], ["Draw a line from 400 to 500.", "Mark 450 and 460."],
+                   "“460 is past 450, so it rounds to 500.”", "Round 60 to the nearest 100 first.", [NLS(400, 500, 10, [460], "all")])),
+    _gd(intro="In this box we count money.", steps=["Count the note: QR 1.", "Count the coins: 50 dh and 25 dh is 75 dh.", "Write QR 1 and 75 dh."],
+        point="Count the notes first, then the coins. 100 dh make QR 1.", ell="Frame: “QR ___ and ___ dh.”", tier2="Give play notes and coins.",
+        watch="Writing QR 76 or QR 3. Response: “Count the QR first, then the dh.”", tools=[{"k": "coins", "bills": [1], "coins": [50, 25], "grade": "Grade 2"}],
+        support=SP(["Put out a QR 1 note, a 50 dh coin and a 25 dh coin.", "Count the coins: 50, 75.", "QR 1 and 75 dh."], ["Draw the note and the coins.", "Write QR under the note and dh under the coins."],
+                   "“Notes are riyals. Coins are dirhams.”", "Count only the coins first.", [{"k": "coins", "bills": [1], "coins": [50, 25], "grade": "Grade 2"}])),
+]
+for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g

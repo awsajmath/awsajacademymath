@@ -55,3 +55,13 @@
 - [support-card] warm4: added L["warm4_guides"] (column 62 + 29, column 485 − 142, compare 4,068 / 4,608, clock 4:25) and attached to the boxes
 - [layout-fill] Extra Practice ★★★ tower bar model prints small beside its work grid -> not fixed: readable; a bigger picture would push the problem off the 2-page Extra cap
 - after: audit 0 missing, check_layout 0 FAIL (4 WARN), slashcheck 0
+
+## G3_Number_line_to_1000
+- [practice-level] warm4 box 2 "3/9 + 4/9" (adding fractions is G4, and it was a slash fraction in the def) -> "84 − 37 =" (47, subtract); warm tier2 updated (base 10 blocks, no fraction strips)
+- [money] warm4 box 3: coin "0.50", answer "QR 5.50" (decimal in G3) -> coin "50 dh", work "QR 5 and ___ dh", answer "QR 5 and 50 dh"; slide text matches
+- [omission] exit: the 2-problem exit ticket measured over half a page (786 px of 950), so exit 2 (midpoint of 800 and 900) went to Extra Practice -> exit 1 not wide, no extra frame (number at the arrow only); exit 2 has no picture, one line "The midpoint is ___"; both exits on page 5 now
+- [repeat] exit 1 arrow at 200 repeated You Do ★ (arrows at 200 and 400) -> arrow at 800; notes, tools and guide exit line updated
+- [layout-fill] check B "1,000 ÷ 10 = ___" was a small drawn equation in a narrow cell; check C number line printed tiny -> check B as big text with a write-in box; check C line drawn narrower with bigger labels (fs 30)
+- [support-card] all 20 problems (check 3, I Do 3, We Do 4, You Do 8, exit 2): added support cards (floor number line, hundred flats, folded strips for midpoints)
+- [support-card] warm4: added L["warm4_guides"] (multchart 7 × 4, column 84 − 37, money QR 5 + 50 dh, clock 3:40) and attached to the boxes
+- after: audit 0 missing, check_layout 0 FAIL (5 WARN), slashcheck 0

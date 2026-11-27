@@ -49,3 +49,13 @@
 - [support-card] all 20 problems (check 3, I Do 3, We Do 4, You Do 8, exit 2): support cards with this problem's arrays (array / counters / equal groups tools)
 - [support-card] warm4: added L["warm4_guides"] (column 90 − 36, fraction bar 2 of 5, clock 9:15, place value chart 3,046) and attached to the boxes
 - after: audit 0 missing, check_layout 0 FAIL (6 WARN), slashcheck 0
+
+## G3_Measure_and_estimate_mass_and_liquid_volume
+- [work-area] exit 1 "Read the mass" had work="" (no answer box) -> "___ g" box
+- [repeat] exit 1 300 g on the 500 g dial was the You Do ★ type/dial (200 g) and exit 2 glass of milk 200 mL repeated I Do 3 (cup 250 mL) -> exit 1 450 g (between labels), exit 2 "estimate the mass of a melon: 2 g or 2 kg"; notes, tools and guide exit lines updated
+- [layout-fill] You Do ★ / ★★ dials and the jug (r 72-80, wide cells) printed about 2 cm across with labels running together ("300200"); I Do 1 dial labeled every 100 had 500 / 400 / 600 overlapping -> all dials r 110, labels every 100 (500 g dials) or 200 (1,000 g dials), You Do read-the-scale cells not wide, jugs at full size; We Do 4 rice picture (2 big icons, half a page, the numbers are in the text) removed so the You Do scales get the room; Extra Practice now 1 page
+- [teacher-notes] jug tools used unit "ml" -> "mL" (the lesson's unit)
+- [support-card] all 20 problems (check 3, I Do 3, We Do 4, You Do 8, exit 2): support cards appended (scale / jug / bar model tools with this problem's values)
+- [support-card] warm4: added L["warm4_guides"] (column 36 + 45, array 4 × 5, grid 6 by 2, multchart 7 × 9) and attached to the boxes
+- [practice-level] warm4 checked (36 + 45, area, perimeter, 7 × 9): G2 / earlier G3 -> no change
+- after: audit 0 missing, check_layout 0 FAIL (5 space WARN), slashcheck 0

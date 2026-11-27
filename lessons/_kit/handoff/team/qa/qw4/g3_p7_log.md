@@ -43,3 +43,22 @@
 - [support-card] all 20 problems (check 3, I Do 3, We Do 4, You Do 8, exit 2): added support cards (floor grid / geoboard, paper square, plot-join-count)
 - [support-card] warm4: added L["warm4_guides"] (multchart 8 × 4, clock 11:40 to 12:10, QR 1 notes, number line 200 to 300) and attached to the boxes
 - after: audit 0 missing, check_layout 0 FAIL (3 WARN), slashcheck 0
+
+## G3_Find_1_10_100_1000_more_or_less
+- [practice-level] warm4 box 3 "2 3/5 − 1/5" (subtracting mixed numbers, a G4 skill) -> "73 − 28" (45, subtract); warm guide Rotate and tier2 updated
+- [support-card] all 19 problems (check 3, I Do 2, We Do 4, You Do 8, exit 2): added support cards (counters on a Th H T O chart, exchange, number line), each with place value charts of the start and end numbers
+- [support-card] warm4: added L["warm4_guides"] (multchart / array 9 × 4, share bar 28 ÷ 4, number line 73 − 28, clock 3:25) and attached to the boxes
+- [tools-preload] existing tools already loaded each number -> no change
+- [layout-fill] I Do 1 (chart + 8-row more/less table) prints small in its wide cell -> not fixed: the cell height is set by the page packing; slide shows it large
+- [other] lesson uses 4-digit numbers (WRM Y4, ccss 4.NBT.A.1) -> not fixed: lesson scope, lead to decide
+- [repeat] checked: no repeated problem between I Do / We Do / You Do / exit
+- after: audit 0 missing, check_layout 0 FAIL (8 WARN), slashcheck 0
+
+## G3_Measure_to_the_half_and_quarter_inch
+- [money] warm4 box 2: the 50 dh coin was drawn "0.50" and the answer was "QR 6.50" (slide "QR 0.50 coin") -> coin drawn "50 dh", answer frame "QR ___ and ___ dh" (QR 6 and 50 dh), slide "a 50 dh coin"
+- [omission] exit 1 and exit 2 had no answer box (work="") -> "___ inches" frame on both
+- [repeat] exit 1 pencil 3 1/2 in was I Do 1 (pencil 3 1/2 in) -> pencil 5 1/2 in; exit 2 crayon 2 3/4 in was the We Do 4 arrow (2 3/4) -> crayon 1 3/4 in; notes and guide exit lines updated
+- [support-card] all 20 problems (check 3, I Do 3, We Do 4, You Do 8, exit 2): added support cards (real ruler at 0, folded 1 inch paper strip, count spaces), tools ruler + quarter number line at the length
+- [support-card] warm4: added L["warm4_guides"] (share bar 63 ÷ 7, money QR 5 + QR 1 + 50 dh, clock 7:30 to 9:30, area tiles 3 by 8) and attached to the boxes
+- [tools-preload] existing tools already loaded each length -> no change
+- after: audit 0 missing, check_layout 0 FAIL (4 WARN), slashcheck 0

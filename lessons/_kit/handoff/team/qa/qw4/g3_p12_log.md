@@ -57,3 +57,23 @@
 - [practice-level] warm4 checked (6 × 4, round 47, 1 fourth of 20, 342 + 157): G3 or lower
 - answers recomputed (graphs: temp 20, 25, 25, 30, 35, 30; plant 0 to 14 in 2s with no day 5 dot; tree 9, 11, 13, 7, 9, 11): all correct; day 5 has no point on the graph (checked at 110 dpi)
 - after: audit 0 missing, check_layout 0 FAIL (3 WARN), slashcheck 0
+
+## G3_Multiply_and_divide_by_7
+- [omission] exit: both exits were wide, so exit 2 (21 ÷ 7, 56 ÷ 7) went to Extra Practice -> exits not wide; both exits on page 5
+- [repeat] exit 1 "7 × 4 = 5 × 4 + 2 × 4" repeated We Do 4 (Tiny, 7 × 4) and the guide show call -> exit 1 is 7 × 7 (35 + 14 = 49); note, guide Exit line updated
+- [repeat] You Do ★★ "49 ÷ 7" would repeat the new exit (7 × 7 = 49) -> "63 ÷ 7" = 9; note updated
+- [other] warm4 had 3 multiplication boxes (6 × 5, 6 × 2, 4 × 9) -> box 2 time "15 minutes after 6:30" (6:45), box 3 "half of 18" (9); warm tier2 and guide Rotate line updated
+- [tools-preload] split problems now load an array with the split after 5 columns and its rows (6, 3, 4, 8, 9, 7); divide problems a share bar with the values; ★★★ players a number line 42 − 10; Sara / Ali a calendar of 4 weeks; exits had no tools -> added
+- [support-card] all 19 problems (check 3, I Do 2, We Do 4, You Do 8, exit 2): added support cards (red / blue counter arrays 5 + 2, calendars, sharing)
+- [support-card] warm4: added L["warm4_guides"] (4 boxes) and attached
+- answers recomputed (20, 8, 3, 28, 30 / 12 / 42, 21, 15 / 6 / 21, 6, False 28, 35 / 35, 14 / 70, 21 / 35, 40 / 16 / 56, 2 / 9, b), 42 / 32, 28 / Ali, 35 / 14 / 49, 3 / 8): all correct
+- after: audit 0 missing, check_layout 0 FAIL (3 WARN, sheet at squeeze level 2), slashcheck 0
+
+## G3_Partition_numbers_to_1000
+- [practice-level] warm4 box 2: 7/8 − 3/8 (subtracting fractions is G4) -> "Find half of 16." = 8
+- [money] warm4 box 3: "QR 1.25" with a coin drawn "0.25" (G3 has no decimals) -> coin drawn "25 dh", frame "QR ___ and ___ dh", answer "QR 1 and 25 dh", slide text without decimals
+- [tools-preload] all tools already pre-loaded (pvchart digits, part-whole with the parts) -> no change
+- [support-card] all 20 problems (check 3, I Do 3, We Do 4, You Do 8, exit 2): added support cards (base 10 build, place value chart with value arrows, arrow cards) with pre-loaded pvchart + part-whole
+- [support-card] warm4: added L["warm4_guides"] (column 63 − 28, share bar 16, coins QR 1 + 25 dh, compare 45 / 100) and attached
+- answers recomputed (7, 3, 30, 259 / 182 / 609 parts, 425, 30 and 5, 631, 283, 364, 491, 216, 300 / 40 / 800, 507, No 400 + 30 + 5, 638 (683, 836, 863), 940 / 705 / 263, 486, 50 / 5): all correct; base 10 and counter pictures match the numbers
+- after: audit 0 missing, check_layout 0 FAIL (27 WARN: box-shape / space only), slashcheck 0
