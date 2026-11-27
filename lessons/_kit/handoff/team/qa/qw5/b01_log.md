@@ -97,3 +97,11 @@
 - [repeat] exit 1 "Convert 5 minutes to seconds" was We Do 2 -> 7 minutes = 420 seconds; exit Points say why (smaller unit, more of them; 7s that fit, days left stay days); exit tools added
 - answers recomputed (24, 12, 52, 365; 21; 7 w 3 d; 36, 48; 300; 3; F T T; 48, 28, 180, 4; 4 w 2 d; 6 hours; No; Eva 306 &gt; 298; 420; 6 w 3 d): correct. CCSS MD Q2 "best estimate" type present.
 - [support] support cards on 21 problems + 4 warm4_guides (set as each box's guide); tools preloaded (convert pairs with the rows, number lines in 7s / 60s, clocks with start and end, calendar)
+
+## Needs shared fix
+- render_sheet_weasy.py build_pdf / drop_extra: when Extra Practice would pass 2 pages, an extra We Do is left out of both PDFs silently (G4_Compare_and_order_fractions_greater_than_1 We Do 4 "Sara" is now on the slides only). check_layout.py does not report it: suggest a WARN "problem left out of the sheet and Extra Practice" (or keep extra We Do and shrink).
+- Check packing: when one check problem needs the full width it is placed first, so the letters read B, A, C or C, A, B on page 1 (seen in 3 lessons; fixed here by reordering the check in the def). Suggest the renderer re-letters checks in page order, or keeps source order.
+- lessons.py / render_site.py: nothing reads L["warm4_guides"]; the player shows a warm-up box's own note only from warm4[i]["guide"]. Defs here set both. Suggest render_site.py falls back to L["warm4_guides"][i].
+- G4_Compare_and_order_fractions_greater_than_1 warm box 3 (a Time box) shows a thin stray line above the words on the sheet (renderer adds it for the Time strand?); harmless, not fixed.
+
+COUNTS reviewed=12 found=50 fixed=49 by type: math=0, picture-mismatch=2, count-mismatch=0, unanswerable=1, wording-sped-ell=2, teacher-notes=7, omission=5, fraction-slash=0, money=0, layout-overflow=0, layout-fill=2, layout-pages=1 (not fixed), work-area=0, ccss-test-type=0, spelling-style=0, repeat=14, other=3, practice-level=12, tools=1 (+2 lessons with no tools at all, counted under omission), support=12 lessons (238 problems with support cards + 48 warm4_guides)
