@@ -277,3 +277,5 @@ L["warm4_guides"] = [
           tools=[{"k": "hundred", "multiples": 10}],
           support=_s(["Line up 4 rods, then add rods one at a time: 50, 60, 70."], ["Count down the 10s column of a 100 square."], "“Each rod is 10 more.”", [BUN(7, 0), {"k": "hundred", "multiples": 10}])),
 ]
+
+for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g

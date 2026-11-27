@@ -234,3 +234,5 @@ L["warm4_guides"] = [
         tools=[{"k": "bundles", "tens": 7, "ones": 0}], support=_s(["Put out 3 ten rods and 4 ten rods.", "Count in tens: 10, 20 … 70."], ["Draw a number line in tens. Start at 30, jump +10 four times."], "“3 tens and 4 tens make 7 tens: 70.”",
                                                                                      [{"k": "bundles", "tens": 7, "ones": 0}, {"k": "numberline", "from": 0, "to": 80, "step": 10, "jumps": [[30, 40, "+10"], [40, 50, "+10"], [50, 60, "+10"], [60, 70, "+10"]]}])),
 ]
+
+for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g

@@ -393,3 +393,4 @@ L["warm4_guides"] = [
                      visual=["Draw a number line 0 to 20.", "Jump from 8 to 10, then 5 more to 15."],
                      say="“Make 10 first. 10 and 5 is 15.”", tools=[{"k": "tenframe", "count": 8, "count2": 7}, {"k": "numberline", "from": 0, "to": 20, "jumps": [[8, 10, "+2"], [10, 15, "+5"]]}])),
 ]
+for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g

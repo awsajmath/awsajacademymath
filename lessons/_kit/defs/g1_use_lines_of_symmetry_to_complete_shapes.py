@@ -273,3 +273,5 @@ L["warm4_guides"] = [
           tools=[{"k": "numberline", "from": 0, "to": 10, "step": 2, "jumps": [[2, 4, "+2"], [4, 6, "+2"], [6, 8, "+2"]]}],
           support=_s(["Put counters in pairs.", "Count the pairs in 2s: 2, 4, 6, 8."], ["Draw a number line 0 to 10. Jump 2 each time."], "“Each pair is 2 more.”", [{"k": "counters", "n": 8, "rows": 2}])),
 ]
+
+for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g

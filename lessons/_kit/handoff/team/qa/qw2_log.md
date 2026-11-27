@@ -95,6 +95,17 @@
 - [support] support cards on 20 problems + 4 warm4_guides; tools preloaded
 - answers recomputed: correct. T/F test format present. slashcheck 0.
 
+## G1_Choose_notes_and_coins
+- [layout-fill] check_layout FAIL x2 (I Do 3 "2 ways to make 40 dh", Extra You Do 5 "2 ways to make 20 dh": coins used under half the free height) -> coins in one row so they fill the width; check B and youdo "50 dh" coins enlarged
+- [wording-sped-ell] check A "What is this coin worth?", check B and warm box 2 "How much money?", "Which 2 coins?", "Which note does she still need?" -> Circle the value / Count the money / Write the 2 coins / Find the note Sara still needs
+- [wording-sped-ell] Sara item used a guessed pronoun ("She needs ...") -> "Sara needs ..." (prompt and answer frame)
+- [tools] exits had no tools; circle-all sets loaded set A only -> all 3 sets loaded
+- [support] support cards on 20 problems + 4 warm4_guides; tools preloaded (coins / notes with the target, number-line jumps of each value)
+- practice level OK (6 + 7, half of 8). Money Qatari only. Answers recomputed: correct. slashcheck 0.
+
+## Lead note (27 Nov): warm4 guides attached
+- [other] all 13 lessons above: added `for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g` after warm4_guides; checked in python (4 of 4 equal) and re-rendered
+
 # qw2 part 01 log (G1, 27 Nov)
 
 ## G1_Compare_volume_and_capacity

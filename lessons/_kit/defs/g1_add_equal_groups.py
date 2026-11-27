@@ -291,3 +291,4 @@ L["warm4_guides"] = [
          support=dict(concrete=["Use coin cards 10 dh, 5 dh, 1 dh.", "Swap each for cubes: 1 rod, 5 cubes, 1 cube.", "Count: 16."], visual=["Draw a number line 0 to 20.", "Jump 10, then 5, then 1."],
                       say="“Count on from 10: 15, 16.”", tools=[{"k": "coins", "coins": [10, 5, 1], "price": "16 dh"}, {"k": "numberline", "from": 0, "to": 20, "jumps": [[0, 10, "+10"], [10, 15, "+5"], [15, 16, "+1"]]}])),
 ]
+for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g

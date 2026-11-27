@@ -26,7 +26,7 @@ def sets(*groups, per=3):
 
 WARM4 = [
     calc("6 + 7 =", "13", "Add within 20", "fluency"),
-    Wm(wq("How much money?", C(10, 10, 5)) + big("{B} dh"), "25 dh", "How much money? 10 dh, 10 dh, 5 dh", "Count money", "last week"),
+    Wm(wq("Count the money.", C(10, 10, 5)) + big("{B} dh"), "25 dh", "Count the money: 10 dh, 10 dh, 5 dh", "Count money", "last week"),
     Wm(wq("Count the tally marks.", tally(8)) + big("{B}"), "8", "Count the tally marks.", "Tally charts", "last month"),
     Wm(wq("Find half of 8.") + big("{B}"), "4", "Find half of 8.", "Find a half", "last term"),
 ]
@@ -40,8 +40,8 @@ L = dict(
     ccss="2.MD.C.8",
     wrm="WRM Year 2 · Spring Block 1 · Step 4",
     prereq=[
-        dict(q=wq("What is this coin worth?", C(25, k=2.0)) + choices(["25 dh", "5 dh"]), a="25 dh", slide="What is this coin worth: 25 dh or 5 dh?"),
-        dict(q=wq("How much money?", C(10, 10, 5, 1)) + big("{B} dh"), a="26 dh", slide="How much money? 10 dh, 10 dh, 5 dh, 1 dh"),
+        dict(q=wq("Circle the value of this coin.", C(25, k=2.0)) + choices(["25 dh", "5 dh"]), a="25 dh", slide="Circle the value of this coin: 25 dh or 5 dh."),
+        dict(q=wq("Count the money.", C(10, 10, 5, 1, per=2, k=2.2)) + big("{B} dh"), a="26 dh", slide="Count the money: 10 dh, 10 dh, 5 dh, 1 dh"),
         dict(q=wq("Count in 5s.", trk([5, 10, 15, None], cell=64, h=60, fs=30)), a="20", slide="Count in 5s: 5, 10, 15, ___"),
     ],
     intro=dict(
@@ -55,7 +55,7 @@ L = dict(
              a="QR 10 and QR 5", notes="Read each value: QR 10, QR 5, QR 5, QR 1. Biggest first: QR 10. 10 and 5 more make 15. Circle QR 10 and one QR 5."),
         dict(prompt="Circle coins that make 35 dh.", svg=C(25, 10, 10, 5, 1, per=3), work=fr("{B} dh + {B} dh = 35 dh"),
              a="25 dh and 10 dh", notes="Biggest first: 25. Count on: 25, 35. Stop. SAY: “I choose 25 dh and 10 dh because their values make 35 dh.”"),
-        dict(prompt="Find 2 ways to make 40 dh.", svg=C(25, 10, 10, 10, 10, 5, per=2), work=WAYS,
+        dict(prompt="Find 2 ways to make 40 dh.", svg=C(25, 10, 10, 10, 10, 5, per=6, k=2.4), work=WAYS,
              a="25 + 10 + 5; 10 + 10 + 10 + 10", notes="Way 1: 25, 35, 40. Way 2: 10, 20, 30, 40. Both are right: there is more than one way."),
     ],
     wedo=[
@@ -68,15 +68,15 @@ L = dict(
     youdo=[
         dict(stars=1, prompt="Circle coins that make 15 dh.", svg=C(10, 5, 5, 1, 25, per=3), a="10 + 5"),
         dict(stars=1, prompt="Circle notes that make QR 6.", svg=C(500, 100, 100, 1000, per=2), work=big("QR {B} + QR {B} = QR 6"), a="QR 5 and QR 1"),
-        dict(stars=1, prompt="Circle coins that make 50 dh.", svg=C(25, 25, 10, 5), a="25 + 25"),
+        dict(stars=1, prompt="Circle coins that make 50 dh.", svg=C(25, 25, 10, 5, per=4, k=2.2), a="25 + 25"),
         dict(stars=2, wide=True, prompt="Circle all the sets that make 75 dh.", svg=sets((50, 25), (25, 25, 25), (50, 10, 10)), a="A and B (C makes 70 dh)"),
-        dict(stars=2, prompt="Find 2 ways to make 20 dh.", svg=C(10, 10, 5, 5, 5, 5, per=3), work=WAYS,
+        dict(stars=2, prompt="Find 2 ways to make 20 dh.", svg=C(10, 10, 5, 5, 5, 5, per=6, k=2.4), work=WAYS,
              a="10 + 10; 10 + 5 + 5; 5 + 5 + 5 + 5 (any 2)"),
         dict(stars=2, prompt="Tiny says: “These 3 coins make 3 dh.” Circle True or False.", svg=C(25, 5, 1), work=TF + fr("The coins make {B} dh."),
              a="False. 25 + 5 + 1 = 31 dh."),
-        dict(stars=3, prompt="A pen costs 60 dh. Pay with 2 coins. Which 2 coins?", work=fr("{B} dh and {B} dh"), a="50 dh and 10 dh"),
-        dict(stars=3, prompt="Sara has QR 10 and QR 5. She needs QR 20. Which note does she still need?", svg=C(1000, 500, per=2),
-             work=fr("She needs QR {B} more."), a="10 + 5 = 15; 20 − 15 = 5: a QR 5 note", multistep=True),
+        dict(stars=3, prompt="A pen costs 60 dh. Pay with 2 coins. Write the 2 coins.", work=fr("{B} dh and {B} dh"), a="50 dh and 10 dh"),
+        dict(stars=3, prompt="Sara has QR 10 and QR 5. Sara needs QR 20. Find the note Sara still needs.", svg=C(1000, 500, per=2),
+             work=fr("Sara needs QR {B} more."), a="10 + 5 = 15; 20 − 15 = 5: a QR 5 note", multistep=True),
     ],
     exit=[
         dict(wide=True, prompt="Circle coins that make 35 dh.", svg=C(25, 10, 5, 5, 1, per=5), a="25 + 10, or 25 + 5 + 5"),
@@ -181,3 +181,91 @@ attach(L, {
           "Read aloud.", "One way only. Note it.", reveals="Sees more than one way."),
     ],
 })
+
+
+# ---------- 26 Nov (Tim, HANDOFF 1, 2, 3): support card on every problem, exit tools, warm-up guides ----------
+import re as _re  # noqa: E402
+from lessons import _gd  # noqa: E402
+
+
+def _settools(p, tools):
+    import json as _j, html as _h
+    new = f'<div class="gtools" data-tools="{_h.escape(_j.dumps(tools))}"></div>'
+    g = p.get("guide", "")
+    p["guide"] = _re.sub(r'^<div class="gtools" data-tools="[^"]*"></div>', lambda m: new, g, 1) if g.startswith('<div class="gtools"') else new + g
+
+
+def _sup(p, concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    p["guide"] = p.get("guide", "") + _gd(support=d)
+
+
+def _ch(amt, pick, have, unit="dh", notes=False):
+    """support: choose `pick` from `have` to make amt."""
+    run, s = [], 0
+    for v in pick: s += v; run.append(str(s))
+    u = (lambda v: f"QR {v}") if notes else (lambda v: f"{v} {unit}")
+    return dict(concrete=[f"Put real {'notes' if notes else 'coins'} in a tray, biggest value on the left.", f"Take the biggest that fits: {u(pick[0])}.",
+                          f"Add the next and count on: {', '.join(run)}. Stop at {amt}."],
+                visual=[f"Draw a number line 0 to {amt}.", f"Jump the value of each {'note' if notes else 'coin'}: {' + '.join(map(str, pick))}."],
+                say=f"“I choose {' and '.join(u(v) for v in pick)} because their values make {u(amt) if notes else str(amt) + ' ' + unit}.”",
+                tools=M(notes=have, price=f"QR {amt}") + [{"k": "numberline", "from": 0, "to": amt, "step": 1 if amt <= 20 else 5, "jumps": [[s - v, s, f"+{v}"] for v, s in zip(pick, [sum(pick[:i + 1]) for i in range(len(pick))])]}]
+                if notes else M(have, price=f"{amt} dh") + [{"k": "numberline", "from": 0, "to": amt, "step": 1 if amt <= 20 else 5,
+                                                                 "jumps": [[s - v, s, f"+{v}"] for v, s in zip(pick, [sum(pick[:i + 1]) for i in range(len(pick))])]}])
+
+
+_sup(L["prereq"][0], concrete=["Hold up a real 25 dh coin.", "Point to the number on it: 25."], visual=["Draw the coin. Write 25 dh in it.", "Draw 25 cubes beside it: same value."],
+     say="“The number on the coin is its value.”", tools=M([25]))
+_sup(L["prereq"][1], **_ch(26, [10, 10, 5, 1], [10, 10, 5, 1]))
+_sup(L["prereq"][2], concrete=["Hold up 1 hand at a time: 5, 10, 15, 20.", "Or 4 towers of 5 cubes."], visual=["Draw a number track 0 to 25.", "Jump 5 each time: 20."],
+     say="“Count in 5s: each jump is 5.”", tools=[{"k": "numbertrack", "from": 0, "to": 25, "hide": [20]}, {"k": "equalgroups", "groups": 4, "each": 5, "total": 20}])
+_sup(L["ido"][0], **_ch(15, [10, 5], [10, 5, 5, 1], notes=True))
+_sup(L["ido"][1], **_ch(35, [25, 10], [25, 10, 10, 5, 1]))
+_sup(L["ido"][2], **_ch(40, [25, 10, 5], [25, 10, 10, 10, 10, 5]) | dict(ideas="Way 2: 10, 20, 30, 40 with four 10 dh coins."))
+_sup(L["wedo"][0], **_ch(30, [25, 5], [25, 10, 10, 10, 5, 1]) | dict(ideas="Another way: 10, 20, 30."))
+_sup(L["wedo"][1], **_ch(20, [10, 10], [10, 10, 5, 1], notes=True))
+_sup(L["wedo"][2], **_ch(16, [10, 5, 1], [1, 5, 10]) | dict(say="“3 coins, but the values make 16 dh, not 3.”"))
+_settools(L["wedo"][3], M([50, 10], price="60 dh") + M([25, 25, 10], price="60 dh") + M([10, 10, 10, 10, 10], price="60 dh"))
+_sup(L["wedo"][3], concrete=["Make set A, B and C with real coins.", "Count each set on from the biggest.", "A: 50, 60. B: 25, 50, 60. C: 10 ... 50."],
+     visual=["Write the total under each set.", "Circle the sets that show 60."], say="“Check every set. More than one can be right.”",
+     tools=M([50, 10], price="60 dh") + M([25, 25, 10], price="60 dh") + M([10, 10, 10, 10, 10], price="60 dh"))
+_sup(L["youdo"][0], **_ch(15, [10, 5], [10, 5, 5, 1, 25]))
+_sup(L["youdo"][1], **_ch(6, [5, 1], [5, 1, 1, 10], notes=True))
+_sup(L["youdo"][2], **_ch(50, [25, 25], [25, 25, 10, 5]))
+_settools(L["youdo"][3], M([50, 25], price="75 dh") + M([25, 25, 25], price="75 dh") + M([50, 10, 10], price="75 dh"))
+_sup(L["youdo"][3], concrete=["Make each set with real coins.", "Count on from the biggest: A 75, B 75, C 70."], visual=["Write the total under each set.", "Circle every set that shows 75."],
+     say="“C makes 70, not 75.”", tools=M([50, 25], price="75 dh") + M([25, 25, 25], price="75 dh") + M([50, 10, 10], price="75 dh"))
+_sup(L["youdo"][4], **_ch(20, [10, 10], [10, 10, 5, 5, 5, 5]) | dict(ideas="Another way: 10 + 5 + 5, or 5 + 5 + 5 + 5."))
+_sup(L["youdo"][5], **_ch(31, [25, 5, 1], [25, 5, 1]) | dict(say="“3 coins, but the values make 31 dh, not 3.”"))
+_sup(L["youdo"][6], **_ch(60, [50, 10], [50, 25, 10, 5]))
+_sup(L["youdo"][7], concrete=["Give Sara's notes: QR 10 and QR 5. Count: 15.", "Add notes until 20: one QR 5."], visual=["Draw a bar of 20: 15 and ?.", "20 − 15 = 5."],
+     say="“Sara has 15. 5 more makes 20.”", tools=M(notes=[10, 5], price="QR 20") + [{"k": "barmodel", "mode": "partwhole", "whole": 20, "parts": [15, "?"], "unit": "QR"}])
+_settools(L["exit"][0], M([25, 10, 5, 5, 1], price="35 dh"))
+_sup(L["exit"][0], **_ch(35, [25, 10], [25, 10, 5, 5, 1]))
+_settools(L["exit"][1], M(notes=[10, 5, 5, 1, 1], price="QR 10"))
+_sup(L["exit"][1], **_ch(10, [5, 5], [10, 5, 5, 1, 1], notes=True) | dict(ideas="Another way: the QR 10 note on its own."))
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we add 6 and 7.", steps=["Show 6 on a ten frame.", "Move 4 from the 7 to make 10.", "10 and 3 is 13."], point="Make 10 first: 7 is 4 and 3.",
+        ell="Frame: “6 + 7 = ___.”", tier2="Use two ten frames.", watch="Writing 12 or 14. Response: “Fill the frame first.”",
+        tools=[{"k": "tenframe", "count": 6, "count2": 7}],
+        support=dict(concrete=["Put 6 and 7 counters on two ten frames.", "Move 4 to fill the first frame.", "10 and 3 is 13."], visual=["Draw a number line 0 to 20.", "Jump 4 to 10, then 3 more."],
+                     say="“Make 10. 10 and 3 is 13.”", tools=[{"k": "tenframe", "count": 6, "count2": 7}, {"k": "numberline", "from": 0, "to": 20, "jumps": [[6, 10, "+4"], [10, 13, "+3"]]}])),
+    _gd(intro="In this box we count the money.", steps=["Start with 10 dh.", "Count on: 20, 25.", "Write 25."], point="Count on from the biggest value.",
+        ell="Frame: “There are ___ dh.”", tier2="Use real coins.", watch="Writing 3 (coins). Response: “Read each value.”",
+        tools=M([10, 10, 5], price="25 dh"),
+        support=dict(concrete=["Use coin cards 10, 10, 5.", "Put a rod on each 10 and 5 cubes on the 5.", "Count: 25."], visual=["Jump 10, 10, 5 on a number line."],
+                     say="“10, 20, 25.”", tools=M([10, 10, 5], price="25 dh") + [{"k": "numberline", "from": 0, "to": 25, "step": 5, "jumps": [[0, 10, "+10"], [10, 20, "+10"], [20, 25, "+5"]]}])),
+    _gd(intro="In this box we count tally marks.", steps=["The gate is 5.", "Count on: 6, 7, 8.", "Write 8."], point="A gate is 5. Count on from 5.",
+        ell="Frame: “There are ___ marks.”", tier2="Touch each mark.", watch="Counting the gate as 4. Response: “The line across is the 5th.”",
+        tools=[{"k": "tally", "n": 8}],
+        support=dict(concrete=["Lay 8 straws: a bundle of 5 and 3 more.", "Count 5, then 6, 7, 8."], visual=["Ring the gate. Write 5.", "Count on the rest."],
+                     say="“5, then 6, 7, 8.”", tools=[{"k": "tally", "n": 8}, {"k": "counters", "n": 8, "rows": 5}])),
+    _gd(intro="In this box we find half of 8.", steps=["Share 8 counters into 2 equal groups.", "Count one group: 4.", "Write 4."], point="Half is 1 of 2 equal groups.",
+        ell="Frame: “Half of 8 is ___.”", tier2="Share real counters.", watch="Writing 16 (double). Response: “Half means 2 equal groups.”",
+        tools=[{"k": "equalgroups", "groups": 2, "each": 4, "total": 8}],
+        support=dict(concrete=["Share 8 counters onto 2 plates, one at a time.", "Count one plate: 4."], visual=["Draw 8 dots. Draw a line down the middle.", "Count one side: 4."],
+                     say="“8 shared into 2 equal groups is 4 each.”", tools=[{"k": "equalgroups", "groups": 2, "each": 4, "total": 8}, {"k": "counters", "n": 8, "rows": 4}])),
+]
+for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g

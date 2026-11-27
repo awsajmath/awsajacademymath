@@ -236,3 +236,5 @@ L["warm4_guides"] = [
           ell="Frame: “The long hand is on 6.”", tier2="Set a pupil clock first.", watch="Short hand on 4. Response: “Half the hour has gone: half way to 5.”",
           tools=[CL("4:30")], support=_s(["Set a clock to 4 o’clock.", "Turn the long hand to 6.", "Copy where the short hand is: between 4 and 5."], ["Shade half a clock face, 12 to 6."], "“Half past 4: half way from 4 to 5.”", [CL("4:30")])),
 ]
+
+for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g

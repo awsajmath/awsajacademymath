@@ -241,3 +241,5 @@ L["warm4_guides"] = [
           tools=[{"k": "coins", "coins": [10, 10, 10, 5]}],
           support=_s(["Put out 3 coins of 10 dh and 1 coin of 5 dh.", "Touch each: 10, 20, 30, 35."], ["Jump 10, 10, 10, then 5 on a number line."], "“We count what each coin is worth.”", [{"k": "coins", "coins": [10, 10, 10, 5]}])),
 ]
+
+for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g

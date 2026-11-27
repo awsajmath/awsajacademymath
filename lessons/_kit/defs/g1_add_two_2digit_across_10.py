@@ -396,3 +396,4 @@ L["warm4_guides"] = [
         support=dict(concrete=["Put 7 and 6 counters on two ten frames.", "Move 3 to fill the first frame.", "10 and 3 is 13."], visual=["Draw a number line 0 to 20.", "Jump 3 to 10, then 3 more."],
                      say="“Make 10. 10 and 3 is 13.”", tools=[TF(7, 6), {"k": "numberline", "from": 0, "to": 20, "jumps": [[7, 10, "+3"], [10, 13, "+3"]]}])),
 ]
+for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g
