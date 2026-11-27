@@ -272,3 +272,84 @@ L["warm4_guides"] = [
                      "“0.6 is 60 hundredths. 60 is more than 45.”", [{"k": "numberline", "from": 0.4, "to": 0.7, "step": 0.05, "decimals": 2, "labels": "all", "marks": [0.45, 0.6]}])),
 ]
 for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g
+
+
+# ---- best tools (BESTTOOLS.md, Tim 27 Nov): 2-3 ranked tools per problem, pre-loaded; support card concrete/visual tools ----
+from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
+_sb(L, {
+    "warm": [
+        [{"k": "multchart", "col": 7, "hit": [7, 7]}, {"k": "array", "rows": 7, "cols": 7, "split": 5, "showTotal": True}, {"k": "countingstick", "step": 7}],
+        [{"k": "grid", "cols": 10, "rows": 4}, {"k": "array", "rows": 4, "cols": 10, "showTotal": True}, {"k": "areatiles", "cols": 10, "rows": 4}],
+        [{"k": "column", "op": "-", "a": 605, "b": 238}, {"k": "base10", "a": 605, "b": 238, "op": "-"}, {"k": "pvchart", "cols": ["H", "T", "O"], "digits": "605"}],
+        [{"k": "decimalgrid", "shaded": 60}, {"k": "pvchart", "digits": "0.45"}, {"k": "numberline", "from": 0.4, "to": 0.7, "step": 0.05, "decimals": 2, "labels": "all", "marks": [0.45, 0.6]}],
+    ],
+    "prereq": [
+        [{"k": "multchart", "col": 4, "row": 5}, {"k": "barmodel", "mode": "equal", "groups": 5, "each": 4, "total": "?", "answer": 20}, {"k": "array", "rows": 4, "cols": 5, "showTotal": True}],
+        [{"k": "clock", "time": "1:00", "to": "2:00"}, {"k": "timeline", "start": "1:00", "end": "2:00", "ticks": 5}],
+        [{"k": "jug", "scale": False, "jugs": [0.9, 0.15]}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "A", "value": 0.9}, {"label": "B", "value": 0.15}]}],
+    ],
+    "ido": [
+        [{"k": "convert", "pair": "gal-qt", "rows": [1]}, {"k": "doublenumberline", "top": {"from": 0, "to": 1, "step": 1, "label": "gal"}, "bottom": {"from": 0, "to": 4, "step": 4, "label": "qt"}}, {"k": "ratiotable", "rows": ["gal", "qt"], "pairs": [[1, 4]]}],
+        [{"k": "convert", "pair": "gal-qt", "rows": [1, 2, 3, 4]}, {"k": "doublenumberline", "top": {"from": 0, "to": 4, "step": 1, "label": "gal"}, "bottom": {"from": 0, "to": 16, "step": 4, "label": "qt"}}, {"k": "ratiotable", "rows": ["gal", "qt"], "pairs": [[1, 4], [2, 8], [3, 12], [4, 16]]}],
+        [{"k": "convert", "pair": "qt-pt", "rows": [1, 2, 3]}, {"k": "doublenumberline", "top": {"from": 0, "to": 3, "step": 1, "label": "qt"}, "bottom": {"from": 0, "to": 6, "step": 2, "label": "pt"}}, {"k": "ratiotable", "rows": ["qt", "pt"], "pairs": [[1, 2], [2, 4], [3, 6]]}],
+    ],
+    "wedo": [
+        [{"k": "convert", "pair": "pt-c", "rows": [1]}, {"k": "doublenumberline", "top": {"from": 0, "to": 1, "step": 1, "label": "pt"}, "bottom": {"from": 0, "to": 2, "step": 2, "label": "c"}}, {"k": "jug", "value": 2, "max": 8, "step": 1, "unit": "cups"}],
+        [{"k": "convert", "pair": "pt-c", "rows": [1, 2, 3, 5]}, {"k": "doublenumberline", "top": {"from": 0, "to": 5, "step": 1, "label": "pt"}, "bottom": {"from": 0, "to": 10, "step": 2, "label": "c"}}, {"k": "ratiotable", "rows": ["pt", "c"], "pairs": [[1, 2], [2, 4], [3, 6], [5, 10]]}],
+        [{"k": "convert", "pair": "gal-qt", "rows": [1, 2]}, {"k": "doublenumberline", "top": {"from": 0, "to": 2, "step": 1, "label": "gal"}, "bottom": {"from": 0, "to": 8, "step": 4, "label": "qt"}}, {"k": "ratiotable", "rows": ["gal", "qt"], "pairs": [[1, 4], [2, 8]]}],
+        [{"k": "convert", "pair": "qt-pt", "rows": [1, 3]}, {"k": "doublenumberline", "top": {"from": 0, "to": 3, "step": 1, "label": "qt"}, "bottom": {"from": 0, "to": 6, "step": 2, "label": "pt"}}, {"k": "ratiotable", "rows": ["qt", "pt"], "pairs": [[1, 2], [3, 6]]}],
+    ],
+    "youdo": [
+        [{"k": "convert", "pair": "qt-pt", "rows": [1]}, {"k": "doublenumberline", "top": {"from": 0, "to": 1, "step": 1, "label": "qt"}, "bottom": {"from": 0, "to": 2, "step": 2, "label": "pt"}}, {"k": "ratiotable", "rows": ["qt", "pt"], "pairs": [[1, 2]]}],
+        [{"k": "convert", "pair": "pt-c", "rows": [1, 4]}, {"k": "doublenumberline", "top": {"from": 0, "to": 4, "step": 1, "label": "pt"}, "bottom": {"from": 0, "to": 8, "step": 2, "label": "c"}}, {"k": "ratiotable", "rows": ["pt", "c"], "pairs": [[1, 2], [4, 8]]}],
+        [{"k": "convert", "pair": "qt-pt", "rows": [1, 2, 4]}, {"k": "doublenumberline", "top": {"from": 0, "to": 4, "step": 1, "label": "qt"}, "bottom": {"from": 0, "to": 8, "step": 2, "label": "pt"}}, {"k": "ratiotable", "rows": ["qt", "pt"], "pairs": [[1, 2], [2, 4], [4, 8]]}],
+        [{"k": "convert", "pair": "gal-qt", "rows": [1, 5]}, {"k": "doublenumberline", "top": {"from": 0, "to": 5, "step": 1, "label": "gal"}, "bottom": {"from": 0, "to": 20, "step": 4, "label": "qt"}}, {"k": "ratiotable", "rows": ["gal", "qt"], "pairs": [[1, 4], [5, 20]]}],
+        [{"k": "convert", "from": "quart", "to": "cups", "factor": 4, "rows": [1]}, {"k": "doublenumberline", "top": {"from": 0, "to": 1, "step": 1, "label": "quart"}, "bottom": {"from": 0, "to": 4, "step": 4, "label": "cups"}}, {"k": "jug", "value": 4, "max": 8, "step": 1, "unit": "cups"}],
+        [{"k": "convert", "pair": "qt-pt", "rows": [1, 3]}, {"k": "doublenumberline", "top": {"from": 0, "to": 3, "step": 1, "label": "qt"}, "bottom": {"from": 0, "to": 6, "step": 2, "label": "pt"}}, {"k": "ratiotable", "rows": ["qt", "pt"], "pairs": [[1, 2], [3, 6]]}],
+        [{"k": "convert", "from": "gallon", "to": "pints", "factor": 8, "rows": [1]}, {"k": "doublenumberline", "top": {"from": 0, "to": 1, "step": 1, "label": "gallon"}, "bottom": {"from": 0, "to": 8, "step": 8, "label": "pints"}}, {"k": "ratiotable", "rows": ["gallon", "pints"], "pairs": [[1, 8]]}],
+        [{"k": "convert", "pair": "qt-pt", "rows": [1, 3]}, {"k": "doublenumberline", "top": {"from": 0, "to": 3, "step": 1, "label": "qt"}, "bottom": {"from": 0, "to": 6, "step": 2, "label": "pt"}}, {"k": "ratiotable", "rows": ["qt", "pt"], "pairs": [[1, 2], [3, 6]]}],
+    ],
+    "exit": [
+        [{"k": "convert", "pair": "qt-pt", "rows": [1, 6]}, {"k": "doublenumberline", "top": {"from": 0, "to": 6, "step": 1, "label": "qt"}, "bottom": {"from": 0, "to": 12, "step": 2, "label": "pt"}}, {"k": "ratiotable", "rows": ["qt", "pt"], "pairs": [[1, 2], [6, 12]]}],
+        [{"k": "convert", "pair": "gal-qt", "rows": [1, 2, 3]}, {"k": "doublenumberline", "top": {"from": 0, "to": 3, "step": 1, "label": "gal"}, "bottom": {"from": 0, "to": 12, "step": 4, "label": "qt"}}, {"k": "ratiotable", "rows": ["gal", "qt"], "pairs": [[1, 4], [2, 8], [3, 12]]}],
+    ],
+})
+_sst(L, {
+    "warm": [
+        ({"k": "array", "rows": 7, "cols": 7, "split": 5, "showTotal": True}, {"k": "array", "rows": 7, "cols": 7, "split": 5, "showTotal": True}),
+        ({"k": "grid", "cols": 10, "rows": 4}, {"k": "areatiles", "cols": 10, "rows": 4}),
+        ([{"k": "base10", "a": 605, "b": 238, "op": "-"}, {"k": "pvchart", "cols": ["H", "T", "O"], "digits": "605"}], {"k": "numberline", "from": 360, "to": 610, "open": True, "jumps": [[605, 405, "−200"], [405, 375, "−30"], [375, 367, "−8"]]}),
+        ({"k": "numberline", "from": 0.4, "to": 0.7, "step": 0.05, "decimals": 2, "labels": "all", "marks": [0.45, 0.6]}, {"k": "numberline", "from": 0.4, "to": 0.7, "step": 0.05, "decimals": 2, "labels": "all", "marks": [0.45, 0.6]}),
+    ],
+    "prereq": [
+        ({"k": "array", "rows": 4, "cols": 5, "showTotal": True}, {"k": "array", "rows": 4, "cols": 5, "showTotal": True}),
+        ({"k": "clock", "time": "1:00", "to": "2:00"}, {"k": "clock", "time": "1:00", "to": "2:00"}),
+        ({"k": "jug", "scale": False, "jugs": [0.9, 0.15]}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "A", "value": 0.9}, {"label": "B", "value": 0.15}]}),
+    ],
+    "ido": [
+        ({"k": "convert", "pair": "gal-qt", "rows": [1]}, {"k": "barmodel", "mode": "equal", "groups": 1, "each": 4, "total": "?", "unit": "quarts", "answer": 4}),
+        ({"k": "convert", "pair": "gal-qt", "rows": [1, 2, 3, 4]}, {"k": "convert", "pair": "gal-qt", "rows": [1, 2, 3, 4]}),
+        ({"k": "convert", "pair": "qt-pt", "rows": [1, 2, 3]}, {"k": "barmodel", "mode": "equal", "groups": 3, "each": 2, "total": "?", "unit": "pints", "answer": 6}),
+    ],
+    "wedo": [
+        ({"k": "jug", "value": 2, "max": 8, "step": 1, "unit": "cups"}, {"k": "convert", "pair": "pt-c", "rows": [1]}),
+        ({"k": "convert", "pair": "pt-c", "rows": [1, 2, 3, 5]}, {"k": "convert", "pair": "pt-c", "rows": [1, 2, 3, 5]}),
+        ({"k": "convert", "pair": "gal-qt", "rows": [1, 2]}, {"k": "barmodel", "mode": "equal", "groups": 2, "each": 4, "total": "?", "unit": "quarts", "answer": 8}),
+        ({"k": "convert", "pair": "qt-pt", "rows": [1, 3]}, {"k": "barmodel", "mode": "equal", "groups": 3, "each": 2, "total": "?", "unit": "pints", "answer": 6}),
+    ],
+    "youdo": [
+        ({"k": "convert", "pair": "qt-pt", "rows": [1]}, [{"k": "doublenumberline", "top": {"from": 0, "to": 1, "step": 1, "label": "qt"}, "bottom": {"from": 0, "to": 2, "step": 2, "label": "pt"}}, {"k": "convert", "pair": "qt-pt", "rows": [1]}]),
+        ({"k": "convert", "pair": "pt-c", "rows": [1, 4]}, {"k": "barmodel", "mode": "equal", "groups": 4, "each": 2, "total": "?", "unit": "cups", "answer": 8}),
+        ({"k": "convert", "pair": "qt-pt", "rows": [1, 2, 4]}, {"k": "convert", "pair": "qt-pt", "rows": [1, 2, 4]}),
+        ({"k": "convert", "pair": "gal-qt", "rows": [1, 5]}, {"k": "barmodel", "mode": "equal", "groups": 5, "each": 4, "total": "?", "unit": "quarts", "answer": 20}),
+        ({"k": "jug", "value": 4, "max": 8, "step": 1, "unit": "cups"}, {"k": "convert", "from": "quart", "to": "cups", "factor": 4, "rows": [1]}),
+        ({"k": "convert", "pair": "qt-pt", "rows": [1, 3]}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "3 quarts", "value": 6}, {"label": "10 pints", "value": 10}], "diff": "?", "unit": "pints"}),
+        ({"k": "convert", "from": "gallon", "to": "pints", "factor": 8, "rows": [1]}, {"k": "barmodel", "mode": "equal", "groups": 4, "each": 2, "total": "?", "unit": "pints", "answer": 8}),
+        ({"k": "convert", "pair": "qt-pt", "rows": [1, 3]}, {"k": "barmodel", "mode": "partwhole", "whole": 6, "parts": [2, "?"], "unit": "pints", "answer": 4}),
+    ],
+    "exit": [
+        ({"k": "convert", "pair": "qt-pt", "rows": [1, 6]}, {"k": "barmodel", "mode": "equal", "groups": 6, "each": 2, "total": "?", "unit": "pints", "answer": 12}),
+        ({"k": "convert", "pair": "gal-qt", "rows": [1, 2, 3]}, {"k": "convert", "pair": "gal-qt", "rows": [1, 2, 3]}),
+    ],
+})
+# ---- end best tools ----

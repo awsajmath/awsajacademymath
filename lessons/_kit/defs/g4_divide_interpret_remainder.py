@@ -394,3 +394,84 @@ L["warm4_guides"] = [
                      "“Move 3 across: the total stays the same.”", [{"k": "numberline", "from": 40, "to": 90, "open": True, "jumps": [[47, 50, "+3"], [50, 85, "+35"]]}])),
 ]
 for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g
+
+
+# ---- best tools (BESTTOOLS.md, Tim 27 Nov): 2-3 ranked tools per problem, pre-loaded; support card concrete/visual tools ----
+from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
+_sb(L, {
+    "warm": [
+        [{"k": "multchart", "col": 7, "hit": [8, 7]}, {"k": "array", "rows": 7, "cols": 8, "showTotal": True}, {"k": "equalgroups", "groups": 7, "each": 8, "total": 56}],
+        [{"k": "multchart", "col": 7, "hit": [6, 7]}, {"k": "array", "rows": 6, "cols": 7, "showTotal": True}, {"k": "countingstick", "step": 7, "from": 0}],
+        [{"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": "3405"}, {"k": "arrowcards", "n": 3405, "split": True}, {"k": "numberline", "from": 3000, "to": 4000, "step": 100, "labels": "ends", "marks": [3405]}],
+        [{"k": "barmodel", "mode": "partwhole", "whole": 85, "parts": [50, "?"], "answer": 35}, {"k": "barbuilder", "story": "47 + 38 = 50 + □", "target": {"mode": "partwhole", "whole": 85, "parts": [50, "?"], "answer": 35}}, {"k": "column", "op": "+", "a": "47", "b": "38"}],
+    ],
+    "prereq": [
+        [{"k": "equalgroups", "groups": 3, "each": 4, "total": 14, "remainder": 2, "item": "dots"}, {"k": "pvchart", "digits": "14"}, {"k": "areamodel", "mode": "divide", "area": 14, "b": 4, "a": "?", "answer": 3}],
+        [{"k": "equalgroups", "groups": 4, "each": 6, "total": 29, "remainder": 5, "item": "counters"}, {"k": "pvchart", "digits": "29"}, {"k": "areamodel", "mode": "divide", "area": 29, "b": 6, "a": "?", "answer": 4}],
+        [{"k": "fractionbar", "den": 4, "shaded": 1}, {"k": "numberline", "from": 0, "to": 1, "den": 4, "labels": "ends", "marks": [{"at": "1/4"}]}, {"k": "fractionstrips", "dens": [1, 4], "shade": {"4": 1}}],
+    ],
+    "ido": [
+        [{"k": "equalgroups", "groups": 6, "each": 4, "total": 26, "remainder": 2, "item": "children"}, {"k": "barmodel", "mode": "group", "total": 26, "each": 4, "groups": "?", "unit": "children", "answer": "6 r 2"}, {"k": "sharemat", "total": 26, "groups": 6, "mode": "share", "answer": 4}],
+        [{"k": "equalgroups", "groups": 5, "each": 6, "total": 32, "remainder": 2, "item": "muffins"}, {"k": "barmodel", "mode": "equal", "groups": 5, "each": 6, "total": 32}, {"k": "sharemat", "total": 32, "groups": 5, "mode": "share", "answer": 6}],
+        [{"k": "equalgroups", "groups": 7, "each": 4, "total": 30, "remainder": 2, "item": "stickers"}, {"k": "barmodel", "mode": "equal", "groups": 7, "each": 4, "total": 30}, {"k": "sharemat", "total": 30, "groups": 7, "mode": "share", "answer": 4}],
+    ],
+    "wedo": [
+        [{"k": "mixedfrac", "whole": 2, "num": 1, "den": 2, "shape": "circle"}, {"k": "equalgroups", "groups": 2, "each": 2, "total": 5, "remainder": 1, "item": "pizzas"}, {"k": "barmodel", "mode": "equal", "groups": 2, "each": 2, "total": 5}],
+        [{"k": "barmodel", "mode": "group", "total": 130, "each": 40, "groups": "?", "unit": "people", "answer": "3 r 10"}, {"k": "pvchart", "digits": "130"}, {"k": "areamodel", "mode": "divide", "area": 130, "b": 40, "a": "?", "answer": 3}],
+        [{"k": "barmodel", "mode": "equal", "groups": 3, "each": 15, "total": "?", "unit": "cards", "answer": 45}, {"k": "equalgroups", "groups": 7, "each": 6, "total": 45, "remainder": 3, "item": "cards"}, {"k": "sharemat", "total": 45, "groups": 7, "mode": "share", "answer": 6}],
+        [{"k": "barmodel", "mode": "equal", "groups": 4, "each": 23, "total": "?", "unit": "children", "answer": 92}, {"k": "pvchart", "digits": "92"}, {"k": "areamodel", "mode": "divide", "area": 92, "b": 6, "a": "?", "answer": 15}],
+    ],
+    "youdo": [
+        [{"k": "equalgroups", "groups": 3, "each": 6, "total": 22, "remainder": 4, "item": "eggs"}, {"k": "barmodel", "mode": "equal", "groups": 3, "each": 6, "total": 22}, {"k": "sharemat", "total": 22, "groups": 3, "mode": "share", "answer": 6}],
+        [{"k": "equalgroups", "groups": 5, "each": 3, "total": 17, "remainder": 2, "item": "children"}, {"k": "barmodel", "mode": "equal", "groups": 5, "each": 3, "total": 17}, {"k": "sharemat", "total": 17, "groups": 5, "mode": "share", "answer": 3}],
+        [{"k": "equalgroups", "groups": 6, "each": 4, "total": 25, "remainder": 1, "item": "pencils"}, {"k": "barmodel", "mode": "equal", "groups": 6, "each": 4, "total": 25}, {"k": "sharemat", "total": 25, "groups": 6, "mode": "share", "answer": 4}],
+        [{"k": "mixedfrac", "whole": 3, "num": 1, "den": 2, "shape": "circle"}, {"k": "equalgroups", "groups": 3, "each": 2, "total": 7, "remainder": 1, "item": "cakes"}, {"k": "barmodel", "mode": "equal", "groups": 3, "each": 2, "total": 7}],
+        [{"k": "barmodel", "mode": "group", "total": 60, "each": 8, "groups": "?", "unit": "people", "answer": "7 r 4"}, {"k": "barbuilder", "story": "A boat takes 8. 60 people ride. How many trips are needed?", "target": {"mode": "group", "total": 60, "each": 8, "groups": "?", "unit": "people", "answer": "7 r 4"}}, {"k": "multchart", "col": 8}],
+        [{"k": "barmodel", "mode": "equal", "groups": 5, "each": 10, "total": "?", "unit": "beads", "answer": 50}, {"k": "equalgroups", "groups": 6, "each": 8, "total": 50, "remainder": 2, "item": "beads"}, {"k": "sharemat", "total": 50, "groups": 6, "mode": "share", "answer": 8}],
+        [{"k": "equalgroups", "groups": 7, "each": 5, "total": 38, "remainder": 3, "item": "people"}, {"k": "barmodel", "mode": "equal", "groups": 7, "each": 5, "total": 38}, {"k": "sharemat", "total": 38, "groups": 7, "mode": "share", "answer": 5}],
+        [{"k": "barmodel", "mode": "equal", "groups": 3, "each": 25, "total": "?", "unit": "children", "answer": 75}, {"k": "barbuilder", "story": "3 classes of 25. A bus holds 30. Buses needed? Empty seats?", "target": {"mode": "equal", "groups": 3, "each": 25, "total": "?", "unit": "children", "answer": 75}}],
+    ],
+    "exit": [
+        [{"k": "equalgroups", "groups": 8, "each": 6, "total": 51, "remainder": 3, "item": "people"}, {"k": "pvchart", "digits": "51"}, {"k": "areamodel", "mode": "divide", "area": 51, "b": 6, "a": "?", "answer": 8}],
+        [{"k": "barmodel", "mode": "equal", "groups": 4, "each": 12, "total": "?", "unit": "cookies", "answer": 48}, {"k": "equalgroups", "groups": 9, "each": 5, "total": 48, "remainder": 3, "item": "cookies"}, {"k": "sharemat", "total": 48, "groups": 9, "mode": "share", "answer": 5}],
+    ],
+})
+_sst(L, {
+    "warm": [
+        ([{"k": "sharemat", "total": 56, "groups": 7, "mode": "share", "answer": 8}, {"k": "equalgroups", "groups": 7, "each": 8, "total": 56}], {"k": "array", "rows": 7, "cols": 8, "showTotal": True}),
+        ({"k": "array", "rows": 6, "cols": 7, "showTotal": True}, {"k": "numberline", "from": 0, "to": 42, "step": 7, "labels": "all", "jumps": [[0, 7, "+7"], [7, 14, "+7"], [14, 21, "+7"], [21, 28, "+7"], [28, 35, "+7"], [35, 42, "+7"]]}),
+        ({"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": "3405"}, {"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": "3405"}),
+        ([{"k": "base10", "a": 47, "b": 38, "op": "+"}, {"k": "pvchart", "digits": "47"}], {"k": "numberline", "from": 40, "to": 90, "open": True, "jumps": [[47, 50, "+3"], [50, 85, "+35"]]}),
+    ],
+    "prereq": [
+        ({"k": "pvchart", "digits": "14"}, {"k": "equalgroups", "groups": 3, "each": 4, "total": 14, "remainder": 2, "item": "dots"}),
+        ([{"k": "sharemat", "total": 29, "groups": 6, "mode": "share", "answer": 4}, {"k": "equalgroups", "groups": 4, "each": 6, "total": 29, "remainder": 5, "item": "counters"}], {"k": "equalgroups", "groups": 4, "each": 6, "total": 29, "remainder": 5, "item": "problem"}),
+        ([{"k": "paperfold", "shape": "strip", "parts": 4, "shade": 1}, {"k": "fractionbar", "den": 4, "shaded": 1}], {"k": "fractionbar", "den": 4, "shaded": 1}),
+    ],
+    "ido": [
+        ({"k": "equalgroups", "groups": 6, "each": 4, "total": 26, "remainder": 2, "item": "children"}, {"k": "barmodel", "mode": "group", "total": 26, "each": 4, "groups": "?", "unit": "children", "answer": "6 r 2"}),
+        ({"k": "equalgroups", "groups": 5, "each": 6, "total": 32, "remainder": 2, "item": "muffins"}, {"k": "barmodel", "mode": "equal", "groups": 5, "each": 6, "total": 32}),
+        ({"k": "equalgroups", "groups": 7, "each": 4, "total": 30, "remainder": 2, "item": "stickers"}, {"k": "barmodel", "mode": "equal", "groups": 7, "each": 4, "total": 30}),
+    ],
+    "wedo": [
+        ({"k": "mixedfrac", "whole": 2, "num": 1, "den": 2, "shape": "circle"}, {"k": "numberline", "from": 0, "to": 3, "den": 2, "labels": "ends", "marks": [{"at": "5/2"}]}),
+        ({"k": "pvchart", "digits": "130"}, {"k": "barmodel", "mode": "group", "total": 130, "each": 40, "groups": "?", "unit": "people", "answer": "3 r 10"}),
+        ({"k": "equalgroups", "groups": 7, "each": 6, "total": 45, "remainder": 3, "item": "cards"}, {"k": "barmodel", "mode": "equal", "groups": 3, "each": 15, "total": "?", "unit": "cards", "answer": 45}),
+        ({"k": "pvchart", "digits": "92"}, {"k": "barmodel", "mode": "equal", "groups": 4, "each": 23, "total": "?", "unit": "children", "answer": 92}),
+    ],
+    "youdo": [
+        ({"k": "equalgroups", "groups": 3, "each": 6, "total": 22, "remainder": 4, "item": "eggs"}, {"k": "barmodel", "mode": "equal", "groups": 3, "each": 6, "total": 22}),
+        ({"k": "equalgroups", "groups": 5, "each": 3, "total": 17, "remainder": 2, "item": "children"}, {"k": "barmodel", "mode": "equal", "groups": 5, "each": 3, "total": 17}),
+        ({"k": "equalgroups", "groups": 6, "each": 4, "total": 25, "remainder": 1, "item": "pencils"}, {"k": "barmodel", "mode": "equal", "groups": 6, "each": 4, "total": 25}),
+        ({"k": "mixedfrac", "whole": 3, "num": 1, "den": 2, "shape": "circle"}, {"k": "equalgroups", "groups": 3, "each": 2, "total": 7, "remainder": 1, "item": "cakes"}),
+        ({"k": "barmodel", "mode": "group", "total": 60, "each": 8, "groups": "?", "unit": "people", "answer": "7 r 4"}, {"k": "barmodel", "mode": "group", "total": 60, "each": 8, "groups": "?", "unit": "people", "answer": "7 r 4"}),
+        ({"k": "barmodel", "mode": "equal", "groups": 5, "each": 10, "total": "?", "unit": "beads", "answer": 50}, {"k": "barmodel", "mode": "equal", "groups": 5, "each": 10, "total": "?", "unit": "beads", "answer": 50}),
+        ({"k": "equalgroups", "groups": 7, "each": 5, "total": 38, "remainder": 3, "item": "people"}, {"k": "barmodel", "mode": "equal", "groups": 7, "each": 5, "total": 38}),
+        ({"k": "barmodel", "mode": "equal", "groups": 3, "each": 25, "total": "?", "unit": "children", "answer": 75}, {"k": "barmodel", "mode": "equal", "groups": 3, "each": 25, "total": "?", "unit": "children", "answer": 75}),
+    ],
+    "exit": [
+        ({"k": "pvchart", "digits": "51"}, {"k": "equalgroups", "groups": 8, "each": 6, "total": 51, "remainder": 3, "item": "people"}),
+        ([{"k": "sharemat", "total": 48, "groups": 9, "mode": "share", "answer": 5}, {"k": "equalgroups", "groups": 9, "each": 5, "total": 48, "remainder": 3, "item": "cookies"}], {"k": "barmodel", "mode": "equal", "groups": 4, "each": 12, "total": "?", "unit": "cookies", "answer": 48}),
+    ],
+})
+# ---- end best tools ----

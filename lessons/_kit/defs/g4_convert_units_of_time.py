@@ -266,3 +266,84 @@ L["warm4_guides"] = [
                     [{"k": "column", "op": "-", "a": 702, "b": 358}])),
 ]
 for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g
+
+
+# ---- best tools (BESTTOOLS.md, Tim 27 Nov): 2-3 ranked tools per problem, pre-loaded; support card concrete/visual tools ----
+from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
+_sb(L, {
+    "warm": [
+        [{"k": "multchart", "col": 8, "hit": [7, 8]}, {"k": "array", "rows": 7, "cols": 8, "split": 4, "showTotal": True}, {"k": "countingstick", "step": 8}],
+        [{"k": "numberline", "from": 640, "to": 650, "step": 1, "labels": [640, 645, 650], "marks": [647]}, {"k": "pvchart", "digits": 647}],
+        [{"k": "grid", "cols": 7, "rows": 2}, {"k": "array", "rows": 2, "cols": 7, "showTotal": True}, {"k": "areatiles", "cols": 7, "rows": 2}],
+        [{"k": "column", "op": "-", "a": 702, "b": 358}, {"k": "base10", "a": 702, "b": 358, "op": "-"}, {"k": "pvchart", "digits": "702"}],
+    ],
+    "prereq": [
+        [{"k": "convert", "pair": "min-s", "rows": [1]}, {"k": "doublenumberline", "top": {"from": 0, "to": 1, "step": 1, "label": "min"}, "bottom": {"from": 0, "to": 60, "step": 60, "label": "s"}}, {"k": "clock", "time": "8:00"}],
+        [{"k": "convert", "pair": "h-min", "rows": [1]}, {"k": "doublenumberline", "top": {"from": 0, "to": 1, "step": 1, "label": "h"}, "bottom": {"from": 0, "to": 60, "step": 60, "label": "min"}}, {"k": "clock", "time": "8:00", "to": "9:00"}],
+        [{"k": "convert", "pair": "wk-d", "rows": [1]}, {"k": "doublenumberline", "top": {"from": 0, "to": 1, "step": 1, "label": "week"}, "bottom": {"from": 0, "to": 7, "step": 7, "label": "days"}}, {"k": "ratiotable", "rows": ["week", "days"], "pairs": [[1, 7]]}],
+    ],
+    "ido": [
+        [{"k": "convert", "pair": "d-h", "rows": [1]}, {"k": "doublenumberline", "top": {"from": 0, "to": 1, "step": 1, "label": "day"}, "bottom": {"from": 0, "to": 24, "step": 24, "label": "h"}}, {"k": "ratiotable", "rows": ["day", "h"], "pairs": [[1, 24]]}],
+        [{"k": "convert", "pair": "wk-d", "rows": [1, 2, 3]}, {"k": "doublenumberline", "top": {"from": 0, "to": 3, "step": 1, "label": "week"}, "bottom": {"from": 0, "to": 21, "step": 7, "label": "days"}}, {"k": "ratiotable", "rows": ["week", "days"], "pairs": [[1, 7], [2, 14], [3, 21]]}],
+        [{"k": "numberline", "from": 0, "to": 49, "step": 7, "labels": "all", "jumps": [[0, 7, "7"], [7, 14, "7"], [14, 21, "7"], [21, 28, "7"], [28, 35, "7"], [35, 42, "7"], [42, 49, "7"]]}, {"k": "hundred", "end": 100, "shade": [0, 7, 14, 21, 28, 35, 42, 49], "window": [1, 50]}, {"k": "ruletable", "rule": "+ 7", "inputs": [0, 7, 14, 21, 28, 35, 42], "outputs": [7, 14, 21, 28, 35, 42, 49]}],
+    ],
+    "wedo": [
+        [{"k": "convert", "from": "years", "to": "months", "factor": 12, "rows": [1, 2, 3, 4]}, {"k": "doublenumberline", "top": {"from": 0, "to": 4, "step": 1, "label": "years"}, "bottom": {"from": 0, "to": 48, "step": 12, "label": "months"}}, {"k": "ratiotable", "rows": ["years", "months"], "pairs": [[1, 12], [2, 24], [3, 36], [4, 48]]}],
+        [{"k": "convert", "pair": "min-s", "rows": [1, 5]}, {"k": "doublenumberline", "top": {"from": 0, "to": 5, "step": 1, "label": "min"}, "bottom": {"from": 0, "to": 300, "step": 60, "label": "s"}}, {"k": "ratiotable", "rows": ["min", "s"], "pairs": [[1, 60], [5, 300]]}],
+        [{"k": "convert", "pair": "h-min", "rows": [1, 2, 3]}, {"k": "doublenumberline", "top": {"from": 0, "to": 3, "step": 1, "label": "h"}, "bottom": {"from": 0, "to": 180, "step": 60, "label": "min"}}, {"k": "ratiotable", "rows": ["h", "min"], "pairs": [[1, 60], [2, 120], [3, 180]]}],
+        [{"k": "convert", "pair": "d-h", "rows": [1, 2]}, {"k": "doublenumberline", "top": {"from": 0, "to": 2, "step": 1, "label": "day"}, "bottom": {"from": 0, "to": 48, "step": 24, "label": "h"}}, {"k": "clock", "time": "8:00", "to": "9:00"}],
+    ],
+    "youdo": [
+        [{"k": "convert", "pair": "d-h", "rows": [2]}, {"k": "doublenumberline", "top": {"from": 0, "to": 2, "step": 1, "label": "day"}, "bottom": {"from": 0, "to": 48, "step": 24, "label": "h"}}, {"k": "ratiotable", "rows": ["day", "h"], "pairs": [[2, 48]]}],
+        [{"k": "convert", "pair": "wk-d", "rows": [4]}, {"k": "doublenumberline", "top": {"from": 0, "to": 4, "step": 1, "label": "week"}, "bottom": {"from": 0, "to": 28, "step": 7, "label": "days"}}, {"k": "ratiotable", "rows": ["week", "days"], "pairs": [[4, 28]]}],
+        [{"k": "convert", "pair": "h-min", "rows": [3]}, {"k": "doublenumberline", "top": {"from": 0, "to": 3, "step": 1, "label": "h"}, "bottom": {"from": 0, "to": 180, "step": 60, "label": "min"}}, {"k": "ratiotable", "rows": ["h", "min"], "pairs": [[3, 180]]}],
+        [{"k": "convert", "pair": "min-s", "rows": [4]}, {"k": "doublenumberline", "top": {"from": 0, "to": 4, "step": 1, "label": "min"}, "bottom": {"from": 0, "to": 240, "step": 60, "label": "s"}}, {"k": "ratiotable", "rows": ["min", "s"], "pairs": [[4, 240]]}],
+        [{"k": "numberline", "from": 0, "to": 28, "step": 7, "labels": "all", "jumps": [[0, 7, "7"], [7, 14, "7"], [14, 21, "7"], [21, 28, "7"]]}, {"k": "hundred", "end": 100, "shade": [0, 7, 14, 21, 28], "window": [1, 30]}, {"k": "ruletable", "rule": "+ 7", "inputs": [0, 7, 14, 21], "outputs": [7, 14, 21, 28]}],
+        [{"k": "clock", "time": "7:00", "to": "13:00"}, {"k": "timeline", "start": "7:00", "end": "13:00", "ticks": 5}],
+        [{"k": "numberline", "from": 0, "to": 49, "step": 7, "labels": "all", "jumps": [[0, 7, "7"], [7, 14, "7"], [14, 21, "7"], [21, 28, "7"], [28, 35, "7"], [35, 42, "7"], [42, 49, "7"]]}, {"k": "hundred", "end": 100, "shade": [0, 7, 14, 21, 28, 35, 42, 49], "window": [1, 50]}, {"k": "ruletable", "rule": "+ 7", "inputs": [0, 7, 14, 21, 28, 35, 42], "outputs": [7, 14, 21, 28, 35, 42, 49]}],
+        [{"k": "convert", "pair": "min-s", "rows": [5]}, {"k": "doublenumberline", "top": {"from": 0, "to": 5, "step": 1, "label": "min"}, "bottom": {"from": 0, "to": 300, "step": 60, "label": "s"}}, {"k": "ratiotable", "rows": ["min", "s"], "pairs": [[5, 300]]}],
+    ],
+    "exit": [
+        [{"k": "convert", "pair": "min-s", "rows": [1, 7]}, {"k": "doublenumberline", "top": {"from": 0, "to": 7, "step": 1, "label": "min"}, "bottom": {"from": 0, "to": 420, "step": 60, "label": "s"}}, {"k": "ratiotable", "rows": ["min", "s"], "pairs": [[1, 60], [7, 420]]}],
+        [{"k": "numberline", "from": 0, "to": 42, "step": 7, "labels": "all", "jumps": [[0, 7, "7"], [7, 14, "7"], [14, 21, "7"], [21, 28, "7"], [28, 35, "7"], [35, 42, "7"]]}, {"k": "hundred", "end": 100, "shade": [0, 7, 14, 21, 28, 35, 42], "window": [1, 50]}, {"k": "ruletable", "rule": "+ 7", "inputs": [0, 7, 14, 21, 28, 35], "outputs": [7, 14, 21, 28, 35, 42]}],
+    ],
+})
+_sst(L, {
+    "warm": [
+        ({"k": "array", "rows": 7, "cols": 8, "split": 4, "showTotal": True}, {"k": "array", "rows": 7, "cols": 8, "split": 4, "showTotal": True}),
+        ({"k": "numberline", "from": 640, "to": 650, "step": 1, "labels": [640, 645, 650], "marks": [647]}, {"k": "numberline", "from": 640, "to": 650, "step": 1, "labels": [640, 645, 650], "marks": [647]}),
+        ({"k": "grid", "cols": 7, "rows": 2}, {"k": "grid", "cols": 7, "rows": 2}),
+        ([{"k": "base10", "a": 702, "b": 358, "op": "-"}, {"k": "pvchart", "digits": "702"}], {"k": "column", "op": "-", "a": 702, "b": 358}),
+    ],
+    "prereq": [
+        ({"k": "clock", "time": "8:00"}, {"k": "clock", "time": "8:00"}),
+        ({"k": "clock", "time": "8:00", "to": "9:00"}, [{"k": "timeline", "start": "8:00", "end": "9:00", "ticks": 5}, {"k": "clock", "time": "8:00", "to": "9:00"}]),
+        ({"k": "calendar", "month": "November"}, {"k": "convert", "pair": "wk-d", "rows": [1]}),
+    ],
+    "ido": [
+        ({"k": "convert", "pair": "d-h", "rows": [1]}, {"k": "calendar", "mode": "year"}),
+        ({"k": "convert", "pair": "wk-d", "rows": [1, 2, 3]}, [{"k": "doublenumberline", "top": {"from": 0, "to": 3, "step": 1, "label": "week"}, "bottom": {"from": 0, "to": 21, "step": 7, "label": "days"}}, {"k": "numberline", "from": 0, "to": 21, "step": 7, "labels": "all", "jumps": [[0, 7, "7"], [7, 14, "7"], [14, 21, "7"]]}]),
+        ({"k": "numberline", "from": 0, "to": 52, "step": 7, "labels": "all", "jumps": [[0, 7, "7"], [7, 14, "7"], [14, 21, "7"], [21, 28, "7"], [28, 35, "7"], [35, 42, "7"], [42, 49, "7"]]}, {"k": "numberline", "from": 0, "to": 52, "step": 7, "labels": "all", "jumps": [[0, 7, "7"], [7, 14, "7"], [14, 21, "7"], [21, 28, "7"], [28, 35, "7"], [35, 42, "7"], [42, 49, "7"]]}),
+    ],
+    "wedo": [
+        ({"k": "convert", "from": "years", "to": "months", "factor": 12, "rows": [1, 2, 3, 4]}, [{"k": "doublenumberline", "top": {"from": 0, "to": 4, "step": 1, "label": "years"}, "bottom": {"from": 0, "to": 48, "step": 12, "label": "months"}}, {"k": "convert", "from": "years", "to": "months", "factor": 12, "rows": [1, 2, 3, 4]}]),
+        ({"k": "convert", "pair": "min-s", "rows": [1, 2, 3, 4, 5]}, [{"k": "doublenumberline", "top": {"from": 0, "to": 5, "step": 1, "label": "min"}, "bottom": {"from": 0, "to": 300, "step": 60, "label": "s"}}, {"k": "convert", "pair": "min-s", "rows": [1, 5]}]),
+        ({"k": "numberline", "from": 0, "to": 180, "step": 60, "labels": "all", "jumps": [[0, 60, "60"], [60, 120, "60"], [120, 180, "60"]]}, {"k": "numberline", "from": 0, "to": 180, "step": 60, "labels": "all", "jumps": [[0, 60, "60"], [60, 120, "60"], [120, 180, "60"]]}),
+        ({"k": "clock", "time": "8:00", "to": "9:00"}, {"k": "convert", "pair": "d-h", "rows": [1, 2]}),
+    ],
+    "youdo": [
+        ({"k": "convert", "pair": "d-h", "rows": [1, 2]}, [{"k": "doublenumberline", "top": {"from": 0, "to": 2, "step": 1, "label": "day"}, "bottom": {"from": 0, "to": 48, "step": 24, "label": "h"}}, {"k": "convert", "pair": "d-h", "rows": [2]}]),
+        ({"k": "convert", "pair": "wk-d", "rows": [1, 2, 3, 4]}, [{"k": "doublenumberline", "top": {"from": 0, "to": 4, "step": 1, "label": "week"}, "bottom": {"from": 0, "to": 28, "step": 7, "label": "days"}}, {"k": "convert", "pair": "wk-d", "rows": [4]}]),
+        ({"k": "convert", "pair": "h-min", "rows": [1, 2, 3]}, [{"k": "doublenumberline", "top": {"from": 0, "to": 3, "step": 1, "label": "h"}, "bottom": {"from": 0, "to": 180, "step": 60, "label": "min"}}, {"k": "convert", "pair": "h-min", "rows": [3]}]),
+        ({"k": "numberline", "from": 0, "to": 240, "step": 60, "labels": "all", "jumps": [[0, 60, "60"], [60, 120, "60"], [120, 180, "60"], [180, 240, "60"]]}, {"k": "numberline", "from": 0, "to": 240, "step": 60, "labels": "all", "jumps": [[0, 60, "60"], [60, 120, "60"], [120, 180, "60"], [180, 240, "60"]]}),
+        ({"k": "numberline", "from": 0, "to": 30, "step": 7, "labels": "all", "jumps": [[0, 7, "7"], [7, 14, "7"], [14, 21, "7"], [21, 28, "7"]]}, {"k": "numberline", "from": 0, "to": 30, "step": 7, "labels": "all", "jumps": [[0, 7, "7"], [7, 14, "7"], [14, 21, "7"], [21, 28, "7"]]}),
+        ({"k": "clock", "time": "7:00", "to": "13:00"}, [{"k": "timeline", "start": "7:00", "end": "13:00", "ticks": 5}, {"k": "clock", "time": "7:00", "to": "13:00"}]),
+        ({"k": "numberline", "from": 0, "to": 52, "step": 7, "labels": "all", "jumps": [[0, 7, "7"], [7, 14, "7"], [14, 21, "7"], [21, 28, "7"], [28, 35, "7"], [35, 42, "7"], [42, 49, "7"]]}, {"k": "numberline", "from": 0, "to": 52, "step": 7, "labels": "all", "jumps": [[0, 7, "7"], [7, 14, "7"], [14, 21, "7"], [21, 28, "7"], [28, 35, "7"], [35, 42, "7"], [42, 49, "7"]]}),
+        ({"k": "convert", "pair": "min-s", "rows": [5]}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "Mo", "value": 306}, {"label": "Eva", "value": 298}], "diff": "?"}),
+    ],
+    "exit": [
+        ({"k": "convert", "pair": "min-s", "rows": [1, 2, 3, 4, 5, 6, 7]}, [{"k": "doublenumberline", "top": {"from": 0, "to": 7, "step": 1, "label": "min"}, "bottom": {"from": 0, "to": 420, "step": 60, "label": "s"}}, {"k": "convert", "pair": "min-s", "rows": [1, 7]}]),
+        ({"k": "numberline", "from": 0, "to": 45, "step": 7, "labels": "all", "jumps": [[0, 7, "7"], [7, 14, "7"], [14, 21, "7"], [21, 28, "7"], [28, 35, "7"], [35, 42, "7"]]}, {"k": "numberline", "from": 0, "to": 45, "step": 7, "labels": "all", "jumps": [[0, 7, "7"], [7, 14, "7"], [14, 21, "7"], [21, 28, "7"], [28, 35, "7"], [35, 42, "7"]]}),
+    ],
+})
+# ---- end best tools ----
