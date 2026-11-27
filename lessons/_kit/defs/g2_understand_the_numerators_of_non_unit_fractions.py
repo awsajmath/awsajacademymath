@@ -35,9 +35,9 @@ L = dict(
              slide="What time does the clock show?", strand="Time", when="last month"),
     ],
     prereq=[
-        dict(q=f'What fraction is shaded?<div class="vis">{PIE(4, 1, r=50)}</div>{FR(32)}', a="1/4", slide="What fraction is shaded?"),
+        dict(q=f'Write the fraction that is shaded.<div class="vis">{PIE(4, 1, r=50)}</div>{FR(32)}', a="1/4", slide="Write the fraction that is shaded."),
         dict(q=f'Count the equal parts.<div class="vis">{BAR(6, 0, w=300, h=50)}</div>{big(BOX)}', a="6", slide="How many equal parts are in the bar?"),
-        dict(q=f'Are the parts equal?<div class="vis">{rparts([0.15, 0.5], w=240, h=70)}</div>{choices(["Yes", "No"])}', a="No", slide="Are the parts equal?"),
+        dict(q=f'Circle Yes or No. Are the parts equal?<div class="vis">{rparts([0.15, 0.5], w=240, h=70)}</div>{choices(["Yes", "No"])}', a="No", slide="Are the parts equal?"),
     ],
     intro=dict(
         vocab=[("denominator", "the bottom number: all the equal parts"), ("numerator", "the top number: the parts we count"),
@@ -47,35 +47,35 @@ L = dict(
         stem="There are ___ equal parts. ___ parts are shaded. The fraction is ___.",
     ),
     ido=[
-        dict(prompt="What fraction is shaded?", svg=PIE(3, 2), work=FR(), a="3 equal parts. 2 are shaded. 2/3"),
-        dict(prompt="What fraction is shaded?", svg=BAR(5, 2), work=FR(), a="5 equal parts. 2 are shaded. 2/5"),
+        dict(prompt="Write the fraction that is shaded.", svg=PIE(3, 2), work=FR(), a="3 equal parts. 2 are shaded. 2/3"),
+        dict(prompt="Write the fraction that is shaded.", svg=BAR(5, 2), work=FR(), a="5 equal parts. 2 are shaded. 2/5"),
         dict(prompt="Circle the non-unit fractions.", svg=cards2([(1, 6), (4, 6), (1, 3), (5, 8)], fs=44, write=False, ch=130),
              work="", a="4/6 and 5/8"),
     ],
     wedo=[
-        dict(prompt="What fraction is shaded?", svg=GRID(2, 2, 3, s=64), work=FR(), a="4 equal parts. 3 are shaded. 3/4"),
+        dict(prompt="Write the fraction that is shaded.", svg=GRID(2, 2, 3, s=64), work=FR(), a="4 equal parts. 3 are shaded. 3/4"),
         dict(prompt="Shade 3/8 of the bar.", svg=BAR(8, 0, w=300, h=130, write=True), work="", a="Any 3 of the 8 parts shaded."),
         dict(prompt="Complete the sentence.", svg=BAR(4, 3), work=LOTS(3, 4), a="3"),
-        dict(prompt="True or false? A fraction can only have 1 part shaded.", svg=BAR(3, 2),
+        dict(prompt="Circle True or False. A fraction can only have 1 part shaded.", svg=BAR(3, 2),
              work=choices(["True", "False"]), a="False. 2/3 has 2 parts shaded."),
     ],
     youdo=[
-        dict(stars=1, prompt="Complete the sentences.", svg=BAR(8, 5, w=300, h=130),
+        dict(stars=1, prompt="Complete the sentence.", svg=BAR(8, 5, w=300, h=130),
              work=fr(f'{BOX} out of {BOX} parts are shaded.'), a="5 out of 8"),
-        dict(stars=1, prompt="What fraction is shaded?", svg=PIE(5, 2), work=FR(), a="2/5"),
-        dict(stars=1, prompt="What fraction is shaded?", svg=GRID(3, 3, 4, s=46), work=FR(), a="4/9"),
+        dict(stars=1, prompt="Write the fraction that is shaded.", svg=PIE(5, 2), work=FR(), a="2/5"),
+        dict(stars=1, prompt="Write the fraction that is shaded.", svg=GRID(3, 3, 4, s=46), work=FR(), a="4/9"),
         dict(stars=2, prompt="Shade 2/5 of each shape.", svg=row(BAR(5, 0, w=220, h=110, write=True), cparts([0, 0.2, 0.4, 0.6, 0.8], r=58, write=True), gap=40),
              work="", a="Any 2 of the 5 parts shaded in each shape."),
-        dict(stars=2, prompt="Circle all the non-unit fractions.", svg=cards2([(1, 7), (4, 7), (1, 2), (3, 10), (1, 9), (6, 9)], fs=38, write=False, ch=116),
+        dict(stars=2, wide=True, prompt="Circle all the non-unit fractions.", svg=cards2([(1, 7), (4, 7), (1, 2), (3, 10), (1, 9), (6, 9)], fs=38, write=False, ch=116),
              work="", a="4/7, 3/10 and 6/9"),
         dict(stars=2, prompt="Complete.", svg="", work=LOTS(4, 5) + LOTS(3, 8), a="4 and 3"),
-        dict(stars=3, prompt="What fraction is shaded? Circle the right answer.", svg=BAR(8, 3, w=300, h=130),
+        dict(stars=3, prompt="Circle the fraction that is shaded.", svg=BAR(8, 3, w=300, h=130),
              work=choices(["3/5", "3/8", "5/8"]), a="3/8"),
-        dict(stars=3, prompt="Rosie says 3/5 is shaded. Explain her mistake.", svg=BAR(8, 3, w=300, h=130),
-             work=choices(["She counted the parts not shaded.", "She counted all the parts."]), a="She counted the parts not shaded. The denominator is all 8 parts."),
+        dict(stars=3, prompt="Rosie says 3/5 is shaded. Explain Rosie's mistake.", svg=BAR(8, 3, w=300, h=130),
+             work=choices(["Rosie counted the parts not shaded.", "Rosie counted all the parts."]), a="Rosie counted the parts not shaded. The denominator is all 8 parts."),
     ],
     exit=[
-        dict(prompt="A shape has 7 equal parts. 5 parts are shaded. What fraction is shaded?", svg=BAR(7, 5, w=300, h=120), work=FR(), a="5/7"),
+        dict(prompt="A shape has 7 equal parts. 5 parts are shaded. Write the fraction that is shaded.", svg=BAR(7, 5, w=300, h=120), work=FR(), a="5/7"),
         dict(prompt="Complete.", svg=BAR(6, 5, w=280, h=110), work=LOTS(5, 6), a="5"),
     ],
 )
@@ -202,3 +202,66 @@ finish(L, {
 
 from defs._yb20 import no_slash  # noqa: E402
 no_slash(L)
+
+
+# ---------- 26 Nov: Visual / concrete support card on every problem; warm-up wording and tools ----------
+# (written after no_slash: fractions are in words here; tool fields may hold "3/8")
+W = {2: "halves", 3: "thirds", 4: "quarters", 5: "fifths", 6: "sixths", 7: "sevenths", 8: "eighths", 9: "ninths"}
+def _sup(p, concrete, visual, say, tools, ideas=None):
+    s = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: s["ideas"] = ideas
+    g = str(p.get("guide", ""))
+    if "data-tools" not in g.split("<details")[0]: g = _gd(tools=tools) + g
+    p["guide"] = g + _gd(support=s)
+FOLD = lambda d, k: [f"Fold a paper strip into {d} equal parts.", f"Color {k} parts.", f"Count all the parts ({d}), then the colored parts ({k})."]
+DRAW = lambda d, k: [f"Draw a bar split into {d} equal parts.", f"Shade {k}. Write {d} under the line and {k} on top.", f"Say: “{k} {W[d]}”."]
+for p, s in zip(L["prereq"] + L["ido"] + L["wedo"] + L["youdo"] + L["exit"], [
+    (["Cut a paper circle into 4 equal parts.", "Color 1 part: 1 of 4 parts."], ["Draw the circle in 4 parts.", "Write 4 on the bottom, 1 on top."], "“1 of 4 equal parts is 1 quarter.”", [FB(4, 1), {"k": "fractioncircles", "den": 4, "shaded": 1}]),
+    (["Take a strip folded into 6.", "Touch and count each part: 6."], ["Draw the bar.", "Put a dot in each part, then count the dots."], "“Count the spaces, not the lines.”", [FB(6, 0)]),
+    (["Cut 3 parts of a strip in different sizes.", "Lay one part on the other: not the same size."], ["Draw the bar.", "Mark the big part and the small part."], "“Fraction parts must be equal.”", [{"k": "partition", "label": "Equal or not equal parts"}, FB(3, 0)]),
+    (["Cut a paper circle into 3 equal parts.", "Color 2 parts.", "Count all (3), then colored (2)."], DRAW(3, 2), "“3 equal parts. 2 parts are shaded: 2 thirds.”", [FB(3, 2), {"k": "fractioncircles", "den": 3, "shaded": 2}]),
+    (FOLD(5, 2), DRAW(5, 2), "“2 fifths is 2 lots of 1 fifth.”", [FB(5, 2)]),
+    (["Make each fraction with fraction strips.", "1 piece: unit fraction. More than 1 piece: non-unit."], ["Draw a bar for each card.", "Shade the top number of parts.", "More than 1 shaded part: circle it."], "“Look at the top number: is it 1?”", [FB(6, 4), FB(8, 5), FB(3, 1)]),
+    (["Fold a square paper into 4 equal parts.", "Color 3 parts.", "Count all (4), then colored (3)."], DRAW(4, 3), "“3 of 4 equal parts: 3 quarters.”", [FB(4, 3)]),
+    (["Fold a strip into 8 equal parts.", "Color 3 parts, saying 1, 2, 3."], ["Shade 3 parts of the 8.", "Count the shaded parts to check."], "“The bottom number says 8 parts. The top number says shade 3.”", [FB(8, 3)]),
+    (["Take 3 quarter pieces from a fraction set.", "Put them on a whole: 3 quarters."], ["Draw the bar in 4 parts. Shade 3.", "Write 1 quarter in each shaded part."], "“3 quarters is 3 lots of 1 quarter.”", [FB(4, 3), {"k": "fractionstrips", "label": "Quarters"}]),
+    (FOLD(3, 2), ["Draw the bar in 3 parts.", "Shade 2. Count the shaded parts: 2."], "“2 parts are shaded, so a fraction can have more than 1 part.”", [FB(3, 2)]),
+    (FOLD(8, 5), DRAW(8, 5), "“5 out of 8 parts are shaded.”", [FB(8, 5)]),
+    (["Cut a paper circle into 5 equal parts.", "Color 2 parts.", "Count all (5), then colored (2)."], DRAW(5, 2), "“2 of 5 equal parts: 2 fifths.”", [FB(5, 2), {"k": "fractioncircles", "den": 5, "shaded": 2}]),
+    (["Make a 3 by 3 square with 9 tiles.", "Color 4 tiles.", "Count all (9), then colored (4)."], ["Draw the grid. Count row by row: 3, 6, 9.", "Shade 4. Write 4 over 9."], "“9 equal squares. 4 are shaded: 4 ninths.”", [FB(9, 4), {"k": "array", "rows": 3, "cols": 3}]),
+    (["Fold a strip into 5 parts. Color 2.", "Cut a paper circle into 5 parts. Color 2."], ["Shade 2 parts in each shape.", "Count the shaded parts: 2 and 2."], "“2 fifths: shade 2 of the 5 parts.”", [FB(5, 2), {"k": "fractioncircles", "den": 5, "shaded": 2}]),
+    (["Make each fraction with fraction strips.", "1 piece: unit. More than 1 piece: non-unit."], ["Cover the bottom numbers with a strip of paper.", "Circle each top number more than 1."], "“Non-unit: the top number is more than 1.”", [FB(7, 4), FB(10, 3), FB(9, 6)]),
+    (["Take 4 fifth pieces, then 3 eighth pieces.", "Count the pieces: 4 lots, 3 lots."], ["Draw a bar in 5 parts. Shade 4.", "Draw a bar in 8 parts. Shade 3."], "“The top number tells how many lots.”", [FB(5, 4), FB(8, 3)]),
+    (FOLD(8, 3), ["Draw the bar in 8 parts. Shade 3.", "Bottom: all 8. Top: shaded 3."], "“3 eighths: all 8 parts on the bottom.”", [FB(8, 3)]),
+    (FOLD(8, 3) + ["The white parts are 5: Rosie used them."], ["Draw the bar. Count all 8 parts.", "Rosie wrote 5 (the white parts) on the bottom."], "“The bottom number is all the parts: 8.”", [FB(8, 3)]),
+    (FOLD(7, 5), DRAW(7, 5), "“7 equal parts, 5 shaded: 5 sevenths.”", [FB(7, 5)]),
+    (["Take 5 sixth pieces from a fraction set.", "Count them: 5 lots of 1 sixth."], ["Draw the bar in 6 parts. Shade 5.", "Write 1 sixth in each shaded part."], "“5 sixths is 5 lots of 1 sixth.”", [FB(6, 5)]),
+]):
+    _sup(p, *s)
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we find 5 × 4.", steps=["5 groups of 4.", "Count in 4s or 5s: 20.", "Write 20."],
+        point="5 × 4 is 5 groups of 4, the same as 4 groups of 5: 5, 10, 15, 20.", ell="Frame: “5 groups of 4 is ___.”",
+        tier2="Use 4 hands of 5 fingers.", watch="Writing 9 (adds). Response: “5 groups of 4. Count them.”",
+        tools=[{"k": "array", "rows": 4, "cols": 5, "showTotal": True}],
+        support=dict(concrete=["Make 5 cups of 4 counters.", "Count all: 20."], visual=["Draw a 4 by 5 array.", "Count in 5s: 20."],
+                     say="“5 fours is 20.”", tools=[{"k": "equalgroups", "groups": 5, "each": 4, "total": 20}])),
+    _gd(intro="In this box we find 46 + 27.", steps=["Add the tens: 40 + 20 = 60.", "Add the ones: 6 + 7 = 13.", "60 + 13 = 73."],
+        point="13 ones is 1 ten and 3 ones, so the tens grow to 7: 73.", ell="Frame: “46 + 27 = ___.”",
+        tier2="Build both with base 10; swap 10 cubes for a rod.", watch="Writing 613. Response: “13 ones is 1 ten and 3 ones.”",
+        tools=[{"k": "column", "op": "+", "a": 46, "b": 27}, {"k": "numberline", "from": 40, "to": 80, "step": 10, "labels": "all", "open": True, "jumps": [[46, 66, "+20"], [66, 73, "+7"]]}],
+        support=dict(concrete=["Build 46 and 27 with rods and cubes.", "Swap 10 cubes for a rod.", "Count 7 rods and 3 cubes: 73."], visual=["Open number line from 46.", "Jump +20 to 66, then +7 to 73."],
+                     say="“10 ones make a new ten.”", tools=[{"k": "bundles", "tens": 7, "ones": 3}])),
+    _gd(intro="In this box we count the money.", steps=["Start with the biggest coin: 25.", "Count on 10, 10: 35, 45.", "Count on 5: 50 dirhams."],
+        point="Start with the biggest coin and count on, so we count less.", ell="Frame: “There are ___ dirhams.”",
+        tier2="Touch each coin as you count on.", watch="Writing 4 (counts coins). Response: “Count the dirhams, not the coins.”",
+        tools=[{"k": "coins", "coins": [25, 10, 10, 5], "grade": "Grade 2"}],
+        support=dict(concrete=["Lay out play coins: 25, 10, 10, 5 dh.", "Count on: 25, 35, 45, 50."], visual=["Number line 0 to 50.", "Jump 25, 10, 10, 5."],
+                     say="“50 dirhams.”", tools=[{"k": "coins", "coins": [25, 10, 10, 5], "grade": "Grade 2"}])),
+    _gd(intro="In this box we read the time.", steps=["The short hand is just past 3.", "The long hand is on 5: count in 5s to 25.", "Write 3:25."],
+        point="The long hand on 5 means 5 jumps of 5 minutes: 25 minutes past 3.", ell="Frame: “It is ___ : ___.”",
+        tier2="Count in 5s around the clock.", watch="Writing 5:03 (swaps the hands). Response: “The short hand tells the hour.”",
+        tools=[{"k": "clock", "time": "3:25"}],
+        support=dict(concrete=["Set a clock to 3:25.", "Move the long hand from 12, counting in 5s to 5: 25."], visual=["Draw a clock.", "Write 5, 10, 15, 20, 25 to the 5."],
+                     say="“25 minutes past 3: 3:25.”", tools=[{"k": "clock", "time": "3:25"}])),
+]

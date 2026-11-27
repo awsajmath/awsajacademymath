@@ -101,3 +101,18 @@
 - [other] warm-up box 2 was a picture graph "how many more" (data, today's strand) -> "A hexagon has ___ sides." (shape); rotate line and tier 2 hint updated
 - [support] support cards on 21 problems + 4 warm4_guides; tools preloaded (datatable with each table and the row / column highlighted, hidden totals, part-whole whole − part, compare bar models, coins 10 x 10 dh, bundles 65, hexagon)
 - result: audit 0 missing, check_layout 0 FAIL (5 + 2 pages; You Do 6 slides only, as before); import OK
+
+## G2_Use_arrays
+- [layout-fill] You Do 6 (circle the cards that match the array): array and cards printed tiny -> wide cell, bigger array beside 2 rows of bigger cards
+- [support] support cards on 21 problems (check notes are plain _gd strings: card appended) + 4 warm4_guides; tools preloaded (array r x c with total, multchart column and hit, counters 14 / 12 / 18 in rows, equal groups 4 x 2, pvchart 253, coins, clock 11:00)
+- [practice-level] warm-up checked (14 − 6, 253, 28 dh, 11 o’clock): no change
+- result: audit 0 missing, check_layout 0 FAIL (5 + 2 pages); import OK
+
+## Needs shared fix
+- render_sheet2.py (Extra Practice packing): "slides only (Extra Practice PDF full)" is reported while extra.pdf has only 1 page (G2_Inverse_operations: You Do 4 and You Do 7 dropped to slides only). Proposed: allow a second Extra Practice page before dropping problems (cap is 2 pages).
+- render_sheet2.py (cell fill): a picture above a big sentence frame in a half-width cell stays small; clocks in G2_Tell_the_time_to_the_minute (r 120) print about 30 mm wide, so the minute marks are hard to read; check C jug in G2_Compare_capacity_and_volume likewise. Proposed: grow the picture (data-hs) to the free height of the cell before the frame, or let "time to the minute" clocks take a full row.
+- render_sheet2.py (page 1 order): when one check needs a full row it is printed first, so the letters read C, A, B or B, A, C (seen in G2_Draw_bar_charts, G2_Multiples_of_10, G2_Represent_numbers_to_100; fixed in those defs by reordering). Proposed: re-letter checks in print order, or keep the def order and place the full-row check last.
+- render_sheet2.py: page 2 of G2_Find_1_10_or_100_more_or_less holds only the Learn box (the Learn picture does not print on the sheet, then I Do starts a new page).
+- player tools: partwhole / barmodel parts given as fraction strings ("5/8", "2/7") in G2 fraction lessons may print with a slash inside the tool; the tool should draw a/b strings stacked.
+
+COUNTS reviewed=15 found=42 fixed=38 by type: math=1, picture-mismatch=3, count-mismatch=0, unanswerable=1, wording-sped-ell=0, teacher-notes=0, omission=0, fraction-slash=0, money=1, layout-overflow=1, layout-fill=6 (3 not fixed), layout-pages=1 (not fixed), work-area=0, ccss-test-type=0, spelling-style=0, repeat=10, other=4, practice-level=7 (lessons changed; 6 checked with no change), tools=7, support=15 (15 lessons: support cards on every problem + 4 warm4_guides each)

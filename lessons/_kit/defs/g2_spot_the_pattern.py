@@ -54,7 +54,7 @@ def machine(inp, rules, out, fs=48, mid=False):
 
 WARM4 = [
     calc("40 + 30 =", "70", "Add 10s", "fluency"),
-    calc("352 + 4 =", "356", "Add and subtract 1s", "last week"),
+    calc("52 + 4 =", "56", "Add and subtract 1s", "last week"),
     Wm(wq("Complete the part-whole model.", svg.part_whole(90, [30, None], r=46)), "60", "The whole is 90. One part is 30. Find the other part.",
        "Number bonds", "last month"),
     Wm(wq("Count the money.", coins_svg([25, 25, 10], grade="Grade 2"), "{B} dirhams"), "60 dirhams",
@@ -120,7 +120,7 @@ L = dict(
     ],
 )
 L["student_intro"] = "In this lesson we will spot the pattern. We add or subtract 1s, 10s or 100s and see which digit changes."
-finish_warm(L, WARM4, "Give 10 counters (rods) for box 1, a place value chart for box 2, cubes for the part-whole model in box 3 and real or picture coins for box 4.")
+finish_warm(L, WARM4, "Give 10 counters (rods) for box 1, cubes for box 2, cubes for the part-whole model in box 3 and real or picture coins for box 4.")
 
 L["guide_src"] = "Guide D · WRM Y3 · Autumn · Block 2 · Step 5 · Spot the pattern"
 L["guide_url"] = "https://drive.google.com/file/d/1fcWfRrrmi6uRQu15pYnSMXOdo_xGmIcd/view"
@@ -183,7 +183,7 @@ attach(L, {
     "wedo": [
         N("In this problem we name the digit that changed.", "315 to 335: the 1 became 3. That is the tens digit. 20 is 2 tens.",
           ["Compare the 2 numbers.", "Find the digit that is new.", "Circle tens."], "Frame: “The ___ digit changed.”",
-          "Write the numbers one under the other.", "Circling ones. Response: “Which digit is different?”"),
+          "Write the numbers one under the other.", "Circling ones. Response: “Which digit is different?”", tools=[PVC(315), PVC(335)]),
         N("In this problem we use the machine.", "+ 50 is + 5 tens: 1 ten + 5 tens = 6 tens. 367.", ["50 is 5 tens.", "1 + 5 = 6.", "367."],
           "Frame: “317 goes in. 367 comes out.”", "Place value chart.", "Writing 322. Response: “5 tens, not 5 ones.”", tools=[RULE("+ 50", [317])]),
         N("In this problem we find the input.", "The machine added 50. To go back we subtract 50: 895 − 50 = 845. Check: 845 + 50 = 895.",
@@ -206,10 +206,10 @@ attach(L, {
           tell="“Line up ones under ones.”", tools=[COL("+", 405, 30)]),
         N("In this problem we use more than and less than.", "500 more: hundreds 2 + 5 = 7, 738. 729 to 727: 2 less. 20 more than 409 is 429.",
           ["Find the column.", "Change only that digit.", "Check the others are the same."], "Point to “more than” and “less than”.",
-          "Place value chart.", "For “429 is 20 more than”, writing 449. Response: “Go back: subtract 20.”", tell="“Read the whole sentence before you write.”"),
+          "Place value chart.", "For “429 is 20 more than”, writing 449. Response: “Go back: subtract 20.”", tell="“Read the whole sentence before you write.”", tools=[PVC(238), PVC(729), PVC(429)]),
         N("In this problem we circle all the right sums.", "352 + 30 = 382 and 614 + 50 = 664: only the tens change. + 3 changes the ones, + 300 the hundreds.",
           ["Look at each amount.", "Is it tens?", "Circle every tens one."], "Frame: “___ is tens, so the tens digit changes.”",
-          "Write the amount in a place value chart.", "Circling only 1. Response: “Check every one.”", tell="“There can be more than 1 answer.”"),
+          "Write the amount in a place value chart.", "Circling only 1. Response: “Check every one.”", tell="“There can be more than 1 answer.”", tools=[PVC(352), PVC(614)]),
         N("In this problem we check Tiny.", "30 is 3 tens, so the tens digit changes: 4 + 3 = 7 tens. 578. Tiny added 3 hundreds.",
           ["30 is 3 tens.", "548 + 30 = 578.", "Circle False."], "Frame: “Tiny is wrong because 30 is ___ tens.”", "Build 548 and add 3 ten counters.",
           "Circling True. Response: “Is 30 tens or hundreds?”", tell="“Which column is 30?”", tools=[PVC(548)]),
@@ -223,8 +223,93 @@ attach(L, {
     ],
     "exit": [
         N("In this problem we name the digit that changed.", "30 is 3 tens. 452 to 482: the tens digit changed.", ["Compare the numbers.", "Circle tens."],
-          "Read the question aloud.", "Read aloud; no prompting.", "Circling ones. Note it.", reveals="Matches the amount to the column."),
+          "Read the question aloud.", "Read aloud; no prompting.", "Circling ones. Note it.", reveals="Matches the amount to the column.", tools=[PVC(452), PVC(482)]),
         N("In this problem we find the input.", "The machine adds 50. Go back: 495 − 50 = 445.", ["Subtract 50.", "445."], "Read the question aloud.",
-          "Read aloud.", "Writing 545. Note it.", reveals="Uses the inverse."),
+          "Read aloud.", "Writing 545. Note it.", reveals="Uses the inverse.", tools=[RULE("+ 50", [445])]),
     ],
 })
+
+# ---------------------------------------------------------------- 26 Nov: support card on every problem + warm-up guides
+from lessons import _gd as _gd0
+
+
+def _S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _add_support(L, sup):
+    for sec, lst in sup.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, s in zip(L[sec], lst):
+            p["guide"] = p["guide"] + _gd0(support=s)
+
+
+def _three(n, d, op):
+    """n +/- d, 10d, 100d on a place value chart."""
+    v = [eval(f"{n} {op} {d * k}") for k in (1, 10, 100)]
+    act = "Add" if op == "+" else "Take away"
+    return _S([f"Build {n} on a place value chart with counters.", f"{act} {d} ones: read {v[0]}. Put it back.", f"{act} {d} tens: read {v[1]}. Put it back.", f"{act} {d} hundreds: read {v[2]}."],
+              [f"Write {n} three times in an H, T, O chart.", f"Change the ones, then the tens, then the hundreds digit by {d}."],
+              f"“{d * 10} is {d} tens, so only the tens digit changes.”", [PVC(n), PVC(v[1])])
+
+
+def _mach(i, r, o, back=False):
+    if back:
+        return _S([f"Build {o} on a place value chart.", f"The machine added {r}: take {r // 10} tens away.", f"Read: {i}."],
+                  [f"Draw the machine. Draw an arrow going back from OUT to IN with − {r}.", f"{o} − {r} = {i}."], f"“To go back, I subtract {r}.”", [PVC(o), RULE(f"+ {r}", [i])])
+    return _S([f"Build {i} on a place value chart.", f"+ {r} is {r // 10} tens: put {r // 10} ten counters in.", f"Read: {o}."], [f"Draw IN {i} → + {r} → OUT.", f"Change only the tens digit: {o}."],
+              f"“{r} is {r // 10} tens.”", [PVC(i), RULE(f"+ {r}", [i])])
+
+
+def _col(a, b, op):
+    r = a + b if op == "+" else a - b
+    return _S([f"Build {a} with base 10.", f"{'Add' if op == '+' else 'Take away'} {b // 10} rods.", f"Read: {r}."], [f"Write {a} and {b} in H, T, O columns, ones under ones.", "Work the ones, then tens, then hundreds."],
+              f"“{b} is {b // 10} tens: the 2 goes under the tens.”" if b == 20 else f"“{b} is {b // 10} tens.”", [COL("-" if op == "-" else "+", a, b), PVC(a)])
+
+
+_add_support(L, {
+    "prereq": [
+        _S(["Lay out 2 ten rods, then 4 more.", "Count in 10s: 60."], ["Number line 0 to 100 in 10s: start at 20, jump 40."], "“2 tens and 4 tens are 6 tens.”", [PVC(60)]),
+        _S(["Lay out 8 hundreds flats.", "Take away 3: 5 flats, 500."], ["Number line 0 to 1,000 in 100s: start at 800, jump back 300."], "“8 hundreds take away 3 hundreds is 5 hundreds.”", [PVC(800)]),
+        _S(["Make 50 with 5 rods.", "Add 2 rods: 70."], ["Number line in 10s: 50, 60, 70."], "“20 more is 2 more tens.”",
+           [{"k": "numberline", "from": 0, "to": 100, "step": 10, "labels": "all", "jumps": [[50, 60, "+10"], [60, 70, "+10"]]}]),
+    ],
+    "ido": [_three(444, 2, "+"), _three(666, 2, "-"), _mach(231, 50, 281)],
+    "wedo": [
+        _S(["Build 315 on a chart.", "Add 2 ten counters: 335.", "Point to the column that changed: tens."], ["Write 315 above 335. Circle the digit that is different."], "“Which digit is new?”", [PVC(315), PVC(335)]),
+        _mach(317, 50, 367), _mach(845, 50, 895, back=True), _col(748, 20, "-"),
+    ],
+    "youdo": [
+        _three(222, 6, "+"), _three(777, 4, "-"), _col(405, 30, "+"),
+        _S(["Build 238; add 5 hundreds: 738.", "Build 729 and 727: the ones differ by 2.", "Build 429; take 2 tens away: 409."], ["Write each pair in an H, T, O chart.", "Circle the digit that changes."],
+           "“Find the column. Change only that digit.”", [PVC(238), PVC(729), PVC(429)]),
+        _S(["Build 352 on a chart.", "Try + 30, + 3, + 300: which puts counters in the tens?", "Build 614 and add 5 tens."], ["Write each amount in H, T, O. Circle the ones with a digit only in the tens."],
+           "“30 and 50 are tens.”", [PVC(352), PVC(614)]),
+        _S(["Build 548.", "Add 3 ten counters: 578, not 848."], ["Write 548 + 30 in columns: the 3 goes under the tens."], "“30 is 3 tens, not 3 hundreds.”", [PVC(548), COL("+", 548, 30)]),
+        _S(["Build 482.", "Add 3 hundreds: 782. Take 2 tens: 762. Add 7 ones: 769."], ["Draw a chain: 482 → 782 → 762 → 769."], "“Start each step from your last answer.”",
+           [PVC(482), RULE("+ 300 - 20 + 7", [482])]),
+        _S(["Build 476.", "Add 2 hundreds: 676.", "Add 2 tens: 696.", "Add 2 ones: 698."], ["Write the number after each box of the machine."], "“Each rule has its own column.”",
+           [PVC(476), RULE("+ 200 + 20 + 2", [476])]),
+    ],
+    "exit": [
+        _S(["Build 452. Add 3 ten counters: 482.", "The tens column changed."], ["Write 452 above 482. Circle the new digit."], "“30 is 3 tens.”", [PVC(452), PVC(482)]),
+        _mach(445, 50, 495, back=True),
+    ],
+})
+
+L["warm4_guides"] = [
+    _gd0(intro="Box 1: we add tens.", steps=["4 tens and 3 tens.", "7 tens = 70."], point="Tens add like ones: 4 tens + 3 tens = 7 tens.", ell="Frame: “40 + 30 = ___.”",
+         tier2="Use ten rods.", watch="Writing 7. Response: “7 tens is?”", tools=[{"k": "bundles", "tens": 7, "ones": 0}],
+         support=_S(["Lay out 4 rods, then 3 more.", "Count in 10s: 70."], ["Number line in 10s: 40, 50, 60, 70."], "“4 tens and 3 tens make 7 tens.”", [{"k": "bundles", "tens": 7, "ones": 0}])),
+    _gd0(intro="Box 2: we add 4 ones.", steps=["52 and 4 more ones.", "2 + 4 = 6.", "56."], point="We add only ones, so only the ones digit changes.", ell="Frame: “52 + 4 = ___.”",
+         tier2="Count on with fingers.", watch="Writing 92. Response: “4 is ones, not tens.”", tools=[{"k": "numberline", "from": 50, "to": 60, "step": 1, "labels": "all", "jumps": [[52, 56, "+4"]]}],
+         support=_S(["Make 52 with 5 rods and 2 cubes.", "Add 4 cubes: 5 rods, 6 cubes. 56."], ["Number line 50 to 60: jump 4 from 52."], "“Add the ones.”", [{"k": "bundles", "tens": 5, "ones": 6}])),
+    _gd0(intro="Box 3: we find a missing part.", steps=["The whole is 90.", "One part is 30.", "90 − 30 = 60."], point="The 2 parts make the whole, so the missing part is the whole take away the part.", ell="Frame: “30 and ___ make 90.”",
+         tier2="Use ten rods.", watch="Writing 120 (adds). Response: “The whole is 90. Is the part bigger?”", tools=[{"k": "partwhole", "whole": 90, "parts": [30, "?"]}],
+         support=_S(["Lay out 9 rods: 90.", "Move 3 rods to one side.", "Count the rest: 6 rods, 60."], ["Draw a bar of 90 split into 30 and ?."], "“Whole take away part.”", [{"k": "partwhole", "whole": 90, "parts": [30, "?"]}])),
+    _gd0(intro="Box 4: we count dirhams.", steps=["25, 50.", "60."], point="Two 25s make 50, then 10 more is 60.", ell="Frame: “There are ___ dirhams.”",
+         tier2="Use play coins.", watch="Writing 3. Response: “What is each coin worth?”", tools=[{"k": "coins", "coins": [25, 25, 10]}],
+         support=_S(["Lay out play coins 25, 25, 10.", "Count on: 25, 50, 60."], ["Write the count under each coin."], "“Count on from the biggest coin.”", [{"k": "coins", "coins": [25, 25, 10]}])),
+]
