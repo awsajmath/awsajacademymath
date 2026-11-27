@@ -71,7 +71,7 @@ L = dict(
              work=SL, a="8, 12, 15"),
         dict(stars=1, prompt="Write the numbers in order. Start with the smallest.", svg=cards([20, 13, 9]),
              work=SL, a="9, 13, 20"),
-        dict(stars=2, prompt="Count the tiles in each row. Write the numbers, greatest first.", svg=tiles([9, 17, 14]),
+        dict(stars=2, wide=True, prompt="Count the tiles in each row. Write the numbers, greatest first.", svg=tiles([9, 17, 14], s=34),
              work=SL, a="17, 14, 9"),
         dict(stars=2, prompt="Write the numbers in order. Start with the greatest.", svg=cards([16, 7, 13]),
              work=SL, a="16, 13, 7"),
@@ -116,8 +116,8 @@ L["guide"] = {
 }
 L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read every question aloud. Let students point to the answer before writing. Help: say the word slowly and show it with counters before writing the number; touch and count each picture once; trace each shape with a finger; lay real ribbons or strips side by side.")
 for p, g in zip(L["prereq"], [
-    _gd(point="Compare two numbers with &lt; or &gt;.", say="“Is 14 greater or less than 16?”", ell="Frame: “14 is less than 16.”", tier2="Find both on the 0 to 20 line.",
-        watch="Writing &gt;. Response: “Say the words first. The open side faces the greater number.”"),
+    _gd(point="Compare two numbers: the greater number comes later when we count, further along the line.", say="“Is 14 greater or less than 16?”", ell="Frame: “16 is greater than 14.”", tier2="Find both on the 0 to 20 line.",
+        watch="Circling 14. Response: “Which one is further along the line?”"),
     _gd(point="Read a teen number on ten frames.", say="“One full ten and how many more?”", ell="Frame: “1 ten and 9 ones is 19.”", tier2="Count on from 10 along the second frame.",
         watch="Writing 9 (forgets the ten). Response: “The full frame is 10. Count on: 11, 12 ...”"),
     _gd(point="Fewest means the least.", say="“Which tower has the fewest cubes?”", ell="Teach “fewest” with a small pinch gesture.", tier2="Build the three towers with real cubes.",
@@ -144,28 +144,28 @@ for p, g in zip(L["wedo"], [
 ]): p["guide"] = g
 for p, g in zip(L["youdo"], [
     _gd(point="Find the greatest: it is furthest along the number line.", ell="Frame: “15 is the greatest.”", tier2="Build 12, 7 and 15 with cubes; stand the towers side by side.",
-        steps="1. Read the 3 numbers. 2. 7 has no ten: not the greatest. 3. 12 and 15: compare the ones. 4. Circle 15.", tell="“Smallest is the least. Greatest is the most.”",
+        steps=["Read the 3 numbers.", "7 has no ten: not the greatest.", "12 and 15: compare the ones.", "Circle 15."], tell="“Smallest is the least. Greatest is the most.”",
         watch="Circling 7 (7 is more than 2 in 12). Response: “Does 7 have a ten?”"),
     _gd(point="Order smallest first.", ell="Say “smallest first” before writing.", tier2="Find each number on the 0 to 20 line.",
-        steps="1. Find the smallest: 8. 2. Then the next. 3. The greatest is last.", tell="“Smallest first means start with the least.”",
+        steps=["Find the smallest: 8.", "Then the next.", "The greatest is last."], tell="“Smallest first means start with the least.”",
         watch="Writing 12, 8, 15 (copying the cards). Response: “Which is the smallest? Start there.”"),
     _gd(point="Order smallest first with a 20.", ell="Read “twenty” and “nine” aloud.", tier2="Ring each number on the line.",
-        steps="1. 9 has no ten: smallest. 2. 13 has 1 ten. 3. 20 has 2 tens: greatest.", tell="“Check the tens first.”",
+        steps=["9 has no ten: smallest.", "13 has 1 ten.", "20 has 2 tens: greatest."], tell="“Check the tens first.”",
         watch="Putting 20 first (2 is less than 3). Response: “How many tens in 20?”"),
     _gd(point="★★ Count rows of tiles, then order greatest first.", ell="Frame: “Row B has 17 tiles.”", tier2="Count in fives: the tiles are in groups of 5.",
-        steps="1. Count row A, B, C. 2. Write each number. 3. Greatest first.", tell="“Count each row once. Touch each tile.”",
+        steps=["Count row A, B, C.", "Write each number.", "Greatest first."], tell="“Count each row once. Touch each tile.”",
         watch="Miscounting row B. Response: “Count the groups of 5: 5, 10, 15, then 16, 17.”"),
     _gd(point="★★ Order greatest first.", ell="Say “greatest first” before writing.", tier2="Ring 16, 7 and 13 on the line.",
-        steps="1. Greatest: 16. 2. Then 13. 3. Smallest last: 7.", tell="“Start with the greatest.”",
+        steps=["Greatest: 16.", "Then 13.", "Smallest last: 7."], tell="“Start with the greatest.”",
         watch="Writing 7, 13, 16. Response: “Are we starting with the greatest or the smallest?”"),
     _gd(point="★★ Order numbers and number words.", ell="Read each card; write the number under each word.", tier2="Match word cards to number cards.",
-        steps="1. eleven is 11. 2. eighteen is 18. 3. Smallest first: 11, 18, 19.", tell="“Change words to numbers first.”",
+        steps=["eleven is 11.", "eighteen is 18.", "Smallest first: 11, 18, 19."], tell="“Change words to numbers first.”",
         watch="Mixing up eighteen and eighty. Response: “eigh-TEEN is 18.”"),
     _gd(point="★★★ A number between 9 and 17.", ell="Frame: “I drew 12 counters.”", tier2="Give real counters and an empty ten-frame pair.",
-        steps="1. The middle number is more than 9. 2. It is fewer than 17. 3. Draw that many counters.", tell="“Many answers can be right.”",
+        steps=["The middle number is more than 9.", "It is fewer than 17.", "Draw that many counters."], tell="“Many answers can be right.”",
         watch="Drawing 9 or 17. Response: “It must be more than 9 and fewer than 17.”", reveals="Reasons about a number between two numbers. Skip if overloaded."),
     _gd(point="★★★ Spot the ones-only mistake.", ell="Frame: “9 has no ten, so it is the smallest.”", tier2="Build 9, 15 and 12 on frames.",
-        steps="1. Check the tens. 2. 9 has no ten. 3. Greatest first: 15, 12, 9.", tell="“Look at the tens first.”",
+        steps=["Check the tens.", "9 has no ten.", "Greatest first: 15, 12, 9."], tell="“Look at the tens first.”",
         watch="Agreeing with Tiny. Response: “Which is furthest along the line?”", reveals="Orders by tens, then ones. Skip if overloaded."),
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [
@@ -190,7 +190,7 @@ upgrade(L, {
     "prereq": [
         dict(intro="In this problem we find the greater number.", steps=["Find 14 and 16 on the line.", "16 is further along.", "Circle 16."], tools=[{"k": "compare", "a": 14, "b": 16}]),
         dict(intro="In this problem we read a number on 2 ten frames.", steps=["The full frame is 10.", "Count on: 11 ... 19.", "Write 19."], tools=[TF(19)]),
-        dict(intro="In this problem we find the tower with the fewest cubes.", steps=["Count each tower: 5, 2, 7.", "2 is the fewest.", "Circle that tower."], tools=[{"k": "counters", "n": 14}]),
+        dict(intro="In this problem we find the tower with the fewest cubes.", steps=["Count each tower: 5, 2, 7.", "2 is the fewest.", "Circle that tower."], tools=[{"k": "unitmeasure", "mode": "height", "items": [{"name": "A", "len": 5}, {"name": "B", "len": 2}, {"name": "C", "len": 7}], "unit": "cubes", "units": True}]),
     ],
     "ido": [
         dict(intro="In this problem Mo, Max and Kim made numbers. We order them.", steps=["Do all the numbers have a ten? 8 does not.", "8 is the smallest.", "19 and 11: compare the ones. 11 is next.", "Write 8, 11, 19."],
@@ -222,3 +222,73 @@ upgrade(L, {
    "Say the dice number, then check by counting; trace the triangle with a finger; add 1 real bird or counter and count again; count on from 10 along the line.",
    learn=dict(intro="In this part we learn 3 words: greatest, smallest, order.",
               point="On the number line numbers get greater to the right. Order means put them in a line by size, so the place on the line gives the order."))
+
+
+# ---- 26 Nov additions: visual / concrete support card on every problem, warm-up teacher wording and tools
+from lessons import _gd as _gd0
+
+
+def _ord(nums, first="smallest"):
+    """support: order 3 numbers with ten frames and the 0 to 20 line."""
+    up = sorted(nums)
+    o = up if first == "smallest" else up[::-1]
+    ten = [n for n in nums if n < 10]
+    con = ["Build each number with ten frames: a full frame is 1 ten.", "Stand the builds in a row: no ten, then fewer ones, then more ones." if ten else
+           "All have 1 ten: compare the loose counters.", f"Put them in order, {first} first: " + ", ".join(map(str, o)) + "."]
+    vis = ["Draw a 0 to 20 line.", "Ring " + ", ".join(map(str, nums)) + ".", ("Read left to right: smallest first." if first == "smallest" else "Read right to left: greatest first.")]
+    say = f"“{up[-1]} is the greatest. {up[0]} is the smallest. In order: " + ", ".join(map(str, o)) + ".”"
+    return dict(concrete=con, visual=vis, say=say, ideas="Children hold the number cards and line up, smallest at the door.",
+                tools=[NL(*nums), {"k": "numcards", "from": min(nums), "to": max(nums)}])
+
+
+_SUP = {
+    "prereq": [dict(concrete=["Make 14 and 16 with a full ten frame and loose counters.", "Both have 1 ten. Compare the ones: 4 and 6.", "16 has more: it is greater."],
+                    visual=["Ring 14 and 16 on a 0 to 20 line.", "16 is further along: circle 16."], say="“16 is greater than 14.”", tools=[{"k": "compare", "a": 14, "b": 16}, NL(14, 16)]),
+               dict(concrete=["Fill a ten frame: 10.", "Put 9 on a second frame.", "Count on from 10: 11 ... 19."], visual=["Write 10 on the full frame.", "Count on the dots: 19."],
+                    say="“1 ten and 9 ones is 19.”", tools=[TF(19), {"k": "bundles", "tens": 1, "ones": 9}]),
+               dict(concrete=["Build towers of 5, 2 and 7 cubes.", "Stand them side by side.", "The shortest tower has the fewest: 2."],
+                    visual=["Write the number under each tower: 5, 2, 7.", "Ring the smallest number: 2."], say="“2 is the fewest. It is the shortest tower.”",
+                    tools=[{"k": "unitmeasure", "mode": "height", "items": [{"name": "A", "len": 5}, {"name": "B", "len": 2}, {"name": "C", "len": 7}], "unit": "cubes", "units": True}])],
+    "ido": [_ord([19, 8, 11]), dict(_ord([13, 18, 15], "greatest"), say="“Greatest first: 18, 15, 13. Smallest first: 13, 15, 18. 15 stays in the middle.”")],
+    "wedo": [dict(_ord([19, 0, 15]), concrete=["Match each word card to a number card: zero 0, fifteen 15, nineteen 19.", "Zero is none: it is the smallest.", "Order: 0, 15, 19."]),
+             _ord([8, 17, 14]),
+             dict(concrete=["Lay number cards 13 to 17.", "Take away 13 and 17.", "Any card left can go in the gap: 14, 15 or 16."],
+                  visual=["Ring 13 and 17 on a line.", "The numbers between them fit."], say="“Less than 17 and greater than 13: 14, 15 or 16.”",
+                  tools=[NL(13, 17), {"k": "numcards", "from": 13, "to": 17}]),
+             dict(_ord([3, 15, 10]), say="“3, 10, 15. Then 15, 10, 3. 10 stays in the middle: True.”")],
+    "youdo": [dict(_ord([12, 7, 15], "greatest"), say="“15 is the greatest. It is furthest along the line.”"), _ord([12, 8, 15]), _ord([20, 13, 9]),
+              dict(_ord([9, 17, 14], "greatest"), concrete=["Make each row with cubes: 9, 17 and 14.", "Count in 5s: 5, 10, 15, then on.", "Order the rows: 17, 14, 9."]),
+              _ord([16, 7, 13], "greatest"),
+              dict(_ord([11, 19, 18]), concrete=["Match eleven to 11 and eighteen to 18 with cards.", "All 3 have 1 ten: compare the ones.", "Order: 11, 18, 19."]),
+              dict(concrete=["Put 9 counters on 2 frames and 17 on 2 frames.", "Fill the middle frames with more than 9 and fewer than 17.", "Count: any number 10 to 16."],
+                   visual=["Draw the middle frames.", "Draw dots: more than 9, fewer than 17."], say="“The middle number is between 9 and 17. 12 works. 14 works.”",
+                   tools=[TF(9), TF(17), NL(9, 17)]),
+              dict(_ord([9, 15, 12], "greatest"), say="“9 has no ten, so it is the smallest. Greatest first: 15, 12, 9. Tiny is not right.”")],
+    "exit": [_ord([16, 18, 17]), _ord([9, 20, 19], "greatest")],
+}
+for _sec, _lst in _SUP.items():
+    assert len(_lst) == len(L[_sec]), (_sec, len(_lst), len(L[_sec]))
+    for _p, _s in zip(L[_sec], _lst):
+        _p["guide"] = _p["guide"] + _gd0(support=_s)
+
+L["warm4_guides"] = [
+    _gd0(intro="In this box we count the dots on a dice.", steps=["Look at the 2 rows of 3.", "Say 3, then 6.", "Write 6."], point="The dice pattern shows 6 as 3 and 3.",
+         ell="Frame: “There are 6 dots.”", tier2="Touch each dot as you count.", watch="Counting a dot twice. Response: “Touch each one once.”",
+         tools=[{"k": "dice", "n": 1, "value": 6}],
+         support=dict(concrete=["Put a counter on each dot.", "Move them to a ten frame: 6."], visual=["Cross each dot as you count."], say="“3 and 3 make 6.”",
+                      tools=[{"k": "dotcards", "n": 6, "layout": "dice"}])),
+    _gd0(intro="In this box we find the triangle.", steps=["Look at each shape.", "Count the sides of the middle shape: 3.", "Circle the triangle."],
+         point="A triangle has 3 straight sides and 3 corners.", ell="Frame: “This is a triangle.”", tier2="Trace real shapes.",
+         watch="Circling the square. Response: “Count its sides.”", tools=[{"k": "shapes2d", "shapes": ["circle", "triangle", "square"], "hideNames": True}],
+         support=dict(concrete=["Give a circle, triangle and square block.", "Count the sides.", "3 sides: the triangle."], visual=["Dot each side: 3 dots."],
+                      say="“A triangle has 3 sides.”", tools=[{"k": "shapes2d", "shapes": ["circle", "triangle", "square"], "show": ["sides"]}])),
+    _gd0(intro="In this box 1 more bird comes.", steps=["Count the birds: 5.", "1 more comes.", "Say the next number: 6."], point="1 more is the next number: 5, then 6.",
+         ell="Frame: “1 more than 5 is 6.”", tier2="5 counters, add 1.", watch="Writing 5. Response: “Count the new bird too.”", tools=[{"k": "tenframe", "count": 5}],
+         support=dict(concrete=["Put 5 counters on a ten frame.", "Add 1 counter.", "Count on: 5 ... 6."], visual=["Draw 5 dots. Draw 1 more.", "Write 6."],
+                      say="“5 and 1 more is 6.”", tools=[{"k": "tenframe", "count": 5}, {"k": "numbertrack", "from": 0, "to": 10, "marker": 5}])),
+    _gd0(intro="In this box we read the number line.", steps=["Read the numbers under the line.", "Find the arrow.", "Write 18."], point="The arrow points to a number on the line: 18.",
+         ell="Frame: “The arrow is on 18.”", tier2="Put a finger on 10 and count on to the arrow.", watch="Writing 17 or 19. Response: “Look straight down from the arrow.”",
+         tools=[{"k": "numberline", "from": 10, "to": 20, "labels": "all", "marks": [{"at": 18, "show": "?"}]}],
+         support=dict(concrete=["Lay number cards 10 to 20 on the floor.", "Stand on the card the arrow shows."], visual=["Draw a line down from the arrow to the number.", "Write 18."],
+                      say="“The arrow is on 18.”", tools=[{"k": "numberline", "from": 10, "to": 20, "labels": "all", "marks": [18]}])),
+]

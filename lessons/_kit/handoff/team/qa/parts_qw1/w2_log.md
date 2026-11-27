@@ -68,3 +68,20 @@
 
 ## Steps format (coordinator, 27 Nov)
 - [teacher-notes] steps written as one "1. ... 2. ..." string or list items starting "1. " (double numbered / split in the player) -> plain lists with no leading numbers in K_Add_or_subtract_1_or_2 (8 You Do), K_Count_in_10s (9), K_Count_within_20 (7), K_Estimate_on_a_number_line_to_50 (8), K_Find_a_quarter (helper prefixed numbers on 8 You Do). Re-rendered.
+
+## K_Order_numbers_to_20
+- [layout-fill] You Do 4 tile rows (9, 17, 14) were tiny in a half cell, too small to count -> wide cell, bigger tiles (still 4 pages)
+- [teacher-notes] Check A note said "Compare two numbers with < or >" / watch "Writing >" but the task is "Circle the greater number" -> point and watch rewritten for circling (further along the line)
+- [teacher-notes] 4 You Do steps written as one "1. ... 2. ..." string -> plain lists
+- [tools] Check C counters n=14 -> towers 5, 2, 7 (unitmeasure height)
+- [support] support cards on 22 problems + 4 warm4_guides; tools preloaded
+- [practice-level] Warm-up 3 is 5 + 1 more (PK level); none changed
+- 4 pages + Extra 2, audit 0, 0 FAIL.
+
+## K_Recognise_a_quarter_of_an_object_or_a_shape
+- [wording-sped-ell] I Do 2 (Tiny's cake) asked "Is Tiny right?" but showed Yes/No and equal / not equal -> prompt adds "Then circle equal or not equal."
+- [teacher-notes] You Do steps were list items starting "1. ", "2. " (double numbered in the player) -> plain lists
+- [tools] shapes2d only -> support tools add a fraction bar in quarters (with the shaded count) and pattern-block triangles for You Do 7
+- [support] support cards on 20 problems + 4 warm4_guides; tools preloaded
+- [practice-level] no operations in warm-ups; none changed
+- note: the sheet re-flowed after the prompt change (Extra now 1 page). 4 pages + Extra 1, audit 0, 0 FAIL.
