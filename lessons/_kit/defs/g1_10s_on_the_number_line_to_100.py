@@ -36,8 +36,8 @@ L = dict(
     prereq=[
         dict(q=f'Count in 10s.<div class="vis">{trk([10, 20, 30, None], cell=60, h=50, fs=24)}</div>', a="40", slide="Count in 10s: 10, 20, 30, ___"),
         dict(q=f'10 more.<div class="vis">{trk([60, None], cell=80, h=56, fs=28)}</div>', a="70", slide="10 more than 60 is ___"),
-        dict(q=f'How many intervals?<div class="vis">{nl(0, 50, 5, labels="ends", W=220, fs=30)}</div><p class="big">{BOX}</p>', a="5",
-             slide="0 to 50. How many intervals (gaps)?"),
+        dict(q=f'Count the intervals.<div class="vis">{nl(0, 50, 5, labels="ends", W=220, fs=30)}</div><p class="big">{BOX}</p>', a="5",
+             slide="Count the intervals (gaps) from 0 to 50."),
     ],
     intro=dict(
         vocab=[("interval", "the gap between two marks"), ("start and end", "the first and last numbers"), ("multiple of 10", "10, 20, 30 ...")],
@@ -115,11 +115,11 @@ L["warm_guide"] = _gd(intro="In this warm-up we practice 4 skills from before.",
     tier2="Read every box aloud. Allow cubes, a ten frame and a number track.")
 for p, g in zip(L["prereq"], [
     _gd(intro="In this problem we count in 10s.", steps=["Read 10, 20, 30.", "Say the next 10.", "Write 40."],
-        tools=[{"k": "bundles", "tens": 4, "ones": 0}, {"k": "hundred", "end": 100, "multiples": 10}],
+        tools=[{"k": "bundles", "tens": 3, "ones": 0}, {"k": "hundred", "end": 100, "multiples": 10, "hide": [40]}],
         point="Count in 10s: each step is 1 more ten.", say="“10, 20, 30 ...”", ell="Choral count in 10s with fingers.", tier2="Lay base 10 rods: 1 rod for each 10.",
         watch="Writing 31. Response: “Each step is 10, not 1.”", stuck="Gate: if counting in 10s is shaky, run the TA pre-teach first."),
     _gd(intro="In this problem we find 10 more than 60.", steps=["Show 6 tens.", "Add 1 more ten.", "Say: “10 more than 60 is 70.”"],
-        tools=[{"k": "bundles", "tens": 7, "ones": 0}],
+        tools=[{"k": "bundles", "tens": 6, "ones": 0}, {"k": "numbertrack", "from": 60, "to": 70, "marker": 60, "hide": [70]}],
         point="10 more is 1 more ten.", say="“6 tens and 1 more ten?”", ell="Frame: “10 more than 60 is ___.”", tier2="Add a rod to 6 rods.",
         watch="Writing 61. Response: “10 more, not 1 more.”"),
     _gd(intro="In this problem we count the intervals from 0 to 50.", steps=["Find the gaps between the marks.", "Touch and count each gap.", "Write 5."],
@@ -231,9 +231,113 @@ L["warm4"] = [
     dict(q='<p class="big">7 + 3 =</p>', a="10", slide="7 + 3 = ___", strand="Add", when="fluency", calc=True),
     dict(q=f'Count the tens and ones.<div class="vis">{svg.base10(5, 2)}</div><p class="frame">{BOX} tens</p><p class="frame">{BOX} ones</p>', a="5 tens 2 ones (52)",
          slide="Count the tens and ones. ___ tens ___ ones", strand="Place value", when="last week", calc=False),
-    dict(q=f'Which shape has <b>6</b> sides?{choices(["triangle", "hexagon"])}', a="hexagon", slide="Which shape has 6 sides: triangle or hexagon?",
+    dict(q=f'Circle the shape with <b>6</b> sides.{choices(["triangle", "hexagon"])}', a="hexagon", slide="Circle the shape with 6 sides: triangle or hexagon.",
          strand="Shape", when="last term", calc=False),
     dict(q='<p class="big">15 − 7 =</p>', a="8", slide="15 − 7 = ___", strand="Subtract", when="last month", calc=True),
 ]
 L["warm"] = [dict(low=dict(q=w["q"], a=w["a"], slide=w["slide"]), high=dict(q=w["q"], a=w["a"], slide=w["slide"])) for w in L["warm4"]]
 L["student_intro"] = "In this lesson we will label the 10s on a number line. We will read where an arrow points."
+
+
+# ---------- 26 Nov (Tim, HANDOFF 1, 2, 3): visual / concrete support card on every problem, warm-up guides ----------
+def _sup(p, concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    p["guide"] = p.get("guide", "") + _gd(support=d)
+
+
+def _j10(lo, hi):
+    """jumps of 10 from lo to hi, for the number-line tool."""
+    return [[a, a + 10, "+10"] for a in range(lo, hi, 10)]
+
+
+def _read10(lo, hi, n, say=None):
+    k = (n - lo) // 10
+    return dict(concrete=[f"Lay base 10 rods along the line: 1 rod in each interval from {lo}.", f"Touch each rod and count in 10s from {lo}.", f"Stop at the arrow: {k} rod{'s' if k != 1 else ''} after {lo} is {n}."],
+                visual=[f"Write {lo} and {hi} at the ends.", "Draw a jump of 10 over each interval.", f"Write the 10s under the marks. Read the arrow: {n}."],
+                say=say or f"“Each interval is worth 10. {k} jump{'s' if k != 1 else ''} of 10 from {lo} is {n}.”",
+                tools=[dict(tl(lo, hi, marks=[{"at": n, "show": "?"}], answer=n), jumps=_j10(lo, n)), {"k": "hundred", "multiples": 10, "hide": [n]}])
+
+
+def _fill10(lo, hi, labels, missing):
+    return dict(concrete=[f"Lay base 10 rods along the line: 1 rod in each interval from {lo} to {hi}.", "Touch each rod and count on in 10s.", "Write each 10 in its box."],
+                visual=["Draw a jump of 10 over each interval.", f"Write the 10s: {', '.join(map(str, missing))}.", "Check each one fits the next label."],
+                say="“Each jump is 10. Each mark is 10 more than the one before.”",
+                tools=[dict(tl(lo, hi, labels=labels, marks=[{"at": m, "show": "?"} for m in missing]), jumps=_j10(lo, hi)), {"k": "hundred", "multiples": 10, "hide": list(missing)}])
+
+
+def _draw10(ns):
+    return dict(concrete=["Lay 10 base 10 rods along a 0 to 100 line.", *[f"Count {n // 10} rods from 0 for {n}. Put a counter on that mark." for n in ns]],
+                visual=["Write the 10s lightly under the marks.", f"Draw each arrow on its mark: {', '.join(map(str, ns))}."],
+                say=f"“{ns[0]} is {ns[0] // 10} tens, so it is {ns[0] // 10} jumps of 10 from 0. Arrows go on marks, not in gaps.”",
+                tools=[tl(0, 100, marks=list(ns)), {"k": "bundles", "tens": ns[0] // 10, "ones": 0}, {"k": "hundred", "multiples": 10, "shade": list(ns)}])
+
+
+_sup(L["prereq"][0], concrete=["Lay down base 10 rods one at a time: 10, 20, 30.", "Add 1 more rod.", "Count all the rods in 10s: 40."],
+     visual=["Find 10, 20, 30 on the hundred square: they go down one column.", "Read the next one down: 40."],
+     say="“Each rod is 10. 1 more rod is 10 more.”", tools=[{"k": "bundles", "tens": 3, "ones": 0}, {"k": "hundred", "multiples": 10, "hide": [40]}])
+_sup(L["prereq"][1], concrete=["Lay 6 rods: count 10, 20 ... 60.", "Add 1 more rod.", "Count again in 10s: 70."],
+     visual=["Find 60 on the hundred square.", "Move down 1 row: 70."],
+     say="“10 more is 1 more ten. 6 tens and 1 more ten is 7 tens.”", tools=[{"k": "bundles", "tens": 6, "ones": 0}, {"k": "hundred", "window": [51, 80], "shade": [60], "hide": [70]}])
+_sup(L["prereq"][2], concrete=["Lay base 10 rods end to end from 0 to 50.", "Count the rods: 1, 2, 3, 4, 5.", "Each rod fills 1 interval."],
+     visual=["Color each gap on the line.", "Count the colored gaps: 5."],
+     say="“Count the gaps, not the marks. 6 marks make 5 gaps.”", tools=[dict(tl(0, 50), jumps=_j10(0, 50)), {"k": "bundles", "tens": 5, "ones": 0}])
+_sup(L["ido"][0], concrete=["Lay 10 base 10 rods along the line from 0 to 100.", "Count the rods: 10 intervals.", "Count the rods in 10s: 10, 20 ... 100. Each rod is 10."],
+     visual=["Write 0 and 100 at the ends.", "Draw a jump over each gap and count: 10 jumps.", "10 jumps reach 100, so each jump is 10."],
+     say="“10 tens make 100, so each interval is worth 10.”", tools=[dict(tl(0, 100), jumps=_j10(0, 100)), {"k": "bundles", "tens": 10, "ones": 0}])
+_sup(L["ido"][1], **_fill10(0, 100, [0, 10, 20, 50, 100], [30, 40, 60, 70, 80, 90]))
+_sup(L["ido"][2], **_read10(0, 100, 60))
+_sup(L["wedo"][0], **_fill10(20, 100, [20, 30, 60, 100], [40, 50, 70, 80, 90]))
+_sup(L["wedo"][1], concrete=["Lay rods along a 0 to 100 line.", "Count 3 rods from 0: 30.", "Count on from 50: 60, 70, 80."],
+     visual=["Write the 10s under the marks.", "Read each arrow: 30 and 80."],
+     say="“Use the nearest label, then count on in 10s.”", tools=[dict(tl(0, 100, labels=[0, 50, 100], marks=[{"at": 30, "show": "?"}, {"at": 80, "show": "?"}]), jumps=_j10(50, 80)), {"k": "hundred", "multiples": 10, "hide": [30, 80]}])
+_sup(L["wedo"][2], **_read10(40, 100, 70, say="“The start is 40, not 0. Count on in 10s from 40: 50, 60, 70.”"))
+_sup(L["wedo"][3], **_draw10([40, 70]))
+_sup(L["youdo"][0], **_fill10(0, 100, [0, 20, 40, 100], [10, 30, 50, 60, 70, 80, 90]))
+_sup(L["youdo"][1], **_read10(0, 100, 40))
+_sup(L["youdo"][2], concrete=["Lay 10 rods along a 0 to 100 line.", "Start at 100. Take away 1 rod.", "Count back 1 ten: 90."],
+     visual=["Write 100 at the end.", "Draw 1 jump back of 10 to the arrow: 90."],
+     say="“The arrow is 1 interval before 100. 1 ten less than 100 is 90.”",
+     tools=[dict(tl(0, 100, marks=[{"at": 90, "show": "?"}], answer=90), jumps=[[100, 90, "−10"]]), {"k": "hundred", "multiples": 10, "hide": [90]}])
+_sup(L["youdo"][3], **_fill10(30, 90, [30, 90], [40, 50, 60, 70, 80]))
+_sup(L["youdo"][4], **_read10(10, 70, 50, say="“The start is 10. Count on in 10s: 20, 30, 40, 50.”"))
+_sup(L["youdo"][5], **_draw10([20, 50, 90]))
+_sup(L["youdo"][6], concrete=["Lay rods along the line from 30: 1 rod in each interval.", "Count in 10s as you touch: 40, 50, 60, 70, 80.", "There is no more line: the end is 80."],
+     visual=["Write the 10s under the marks: 60, 70, 80.", "Read the last mark: 80, not 100."],
+     say="“Each interval is still 10. Count to the last mark.”",
+     tools=[dict(tl(30, 80, labels=[30, 40, 50], marks=[{"at": 80, "show": "?"}], answer=80), jumps=_j10(30, 80)), {"k": "hundred", "multiples": 10, "window": [21, 90], "hide": [80]}])
+_sup(L["youdo"][7], **_read10(0, 60, 30, say="“The end is 60, not 100. The middle of 0 to 60 is 30.”"))
+_sup(L["exit"][0], **_read10(0, 100, 70))
+_sup(L["exit"][1], **_read10(20, 100, 60, say="“The start is 20. Count on in 10s: 30, 40, 50, 60.”"))
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we add 7 and 3.", steps=["Show 7 on a ten frame.", "Add 3 more.", "The frame is full: 10."],
+        point="7 and 3 is a bond to 10: the ten frame fills up.", ell="Frame: “7 + 3 = ___.”", tier2="Use a ten frame and counters.",
+        watch="Answer 9 or 11. Response: “Is the frame full? A full frame is 10.”",
+        tools=[{"k": "tenframe", "count": 7}],
+        support=dict(concrete=["Put 7 red counters on a ten frame.", "Add 3 yellow counters.", "Count the empty squares: 0. It is 10."],
+                     visual=["Draw a number line 0 to 10.", "Start at 7. Jump 3 ones: 8, 9, 10."],
+                     say="“7 and 3 make 10.”", tools=[{"k": "tenframe", "count": 7}, {"k": "numberline", "from": 0, "to": 10, "jumps": [[7, 8, "+1"], [8, 9, "+1"], [9, 10, "+1"]]}])),
+    _gd(intro="In this box we count tens and ones.", steps=["Count the rods in 10s: 10, 20, 30, 40, 50.", "Count the cubes: 1, 2.", "Write 5 tens 2 ones."],
+        point="A rod is 1 ten. A cube is 1 one. 5 tens and 2 ones is 52.", ell="Frame: “___ tens ___ ones.”", tier2="Lay real rods and cubes on the picture.",
+        watch="Writing 7 (counted all the pieces). Response: “Is a rod 1 or 10?”",
+        tools=[{"k": "bundles", "tens": 5, "ones": 2}],
+        support=dict(concrete=["Lay 5 rods and 2 cubes.", "Touch each rod: 10, 20, 30, 40, 50.", "Touch each cube: 51, 52."],
+                     visual=["Draw 5 sticks and 2 dots.", "Write 5 under the sticks and 2 under the dots."],
+                     say="“Tens first, then ones.”", tools=[{"k": "bundles", "tens": 5, "ones": 2}, {"k": "pvchart", "cols": ["T", "O"], "digits": 52}])),
+    _gd(intro="In this box we find the shape with 6 sides.", steps=["Point to each shape.", "Count the sides.", "Circle the hexagon."],
+        point="A hexagon has 6 straight sides. A triangle has 3.", ell="Frame: “It has ___ sides.”", tier2="Trace each side with a finger and count.",
+        watch="Circling triangle. Response: “Count the sides: 1, 2, 3.”",
+        tools=[{"k": "shapes2d", "shapes": ["triangle", "hexagon"], "show": ["sides"]}],
+        support=dict(concrete=["Give a triangle and a hexagon pattern block.", "Run a finger along each side and count.", "Hold up the one with 6."],
+                     visual=["Draw a tally for each side.", "Triangle 3, hexagon 6."],
+                     say="“Hexa means 6. A hexagon has 6 sides.”", tools=[{"k": "shapes2d", "shapes": ["triangle", "hexagon"], "show": ["sides"]}, {"k": "patternblocks", "pieces": ["triangle", "hexagon"]}])),
+    _gd(intro="In this box we subtract 7 from 15.", steps=["Start at 15.", "Take away 5 to get to 10.", "Take away 2 more: 8."],
+        point="Make 10 first: 7 is 5 and 2, so 15 − 7 = 10 − 2.", ell="Frame: “15 − 7 = ___.”", tier2="Use two ten frames and counters.",
+        watch="Answer 9 or 7. Response: “Take 5 to get to 10. How many more to take?”",
+        tools=[{"k": "tenframe", "count": 10, "count2": 5}],
+        support=dict(concrete=["Put 15 counters on two ten frames: 10 and 5.", "Take away the 5.", "Take away 2 more from the full frame: 8 left."],
+                     visual=["Draw a number line 0 to 20.", "Jump back 5 from 15 to 10, then 2 to 8."],
+                     say="“Back to 10 first, then 2 more.”", tools=[{"k": "tenframe", "count": 10, "count2": 5}, {"k": "numberline", "from": 0, "to": 20, "jumps": [[15, 10, "−5"], [10, 8, "−2"]]}])),
+]
+for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g
