@@ -106,6 +106,31 @@
 ## Lead note (27 Nov): warm4 guides attached
 - [other] all 13 lessons above: added `for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g` after warm4_guides; checked in python (4 of 4 equal) and re-rendered
 
+## G1_Compare_amounts_of_money
+- [repeat] exit[0] was an exact copy of ido[2] (QR 5 and 67 dh vs QR 2 and 67 dh) and wedo[1] (QR 10 and 9 dh vs QR 10 and 20 dh) -> QR 4 and 15 dh < QR 7 and 15 dh; QR 8 and 30 dh > QR 8 and 3 dh (note + guide exit line updated)
+- [other] answers with "&lt;" / "&gt;" showed as literal "&lt;" on the slides (6 answers) -> plain < and > in a=
+- [wording-sped-ell] "How much money?" (warm, check), check slides "Which is greater ...?", "Which is a riyal note ...?", "Is Tiny right? Explain why." -> Count the money / Circle ... / Circle Yes or No. Explain why.
+- [tools] 12 problems had no tools (check B/C, ido riyal/dirham, wedo, youdo, exits) -> money trays, compare mat with the two values, number lines
+- [support] support cards on 21 problems + 4 warm4_guides (attached to warm4 boxes); tools preloaded
+- practice level OK (8 + 7, 50 − 20). Money Qatari only. Answers recomputed: correct. slashcheck 0.
+
+## G1_Compare_mass
+- [unanswerable] youdo ★★ "Circle the words." (level scale, choices heavier / lighter / the same mass) did not say about what -> "Look at the scale. Circle the words that match the cup."
+- [wording-sped-ell] warm box 2 "How much money?", check slides "Which is bigger ...?", "Harder to lift: ...?", "Is Tiny right? Explain why." -> Count / Circle / Circle Yes or No
+- [tools] 11 problems had no tools (check, cube-count comparisons, read-the-scale items, exits); ido melon/apple loaded apple vs 1 cube -> balance scale with labelled stand-ins (the tool has no melon/book/pencil kinds) and compare bars with the cube counts
+- [support] support cards on 20 problems + 4 warm4_guides (attached to warm4 boxes); tools preloaded
+- [layout-fill] several balance pictures render small (sheet compression level 2, WARN only) -> not fixed: page cap holds the level
+- practice level OK (9 + 6, 25 dh, count in 5s, 45 < 54). Answers recomputed: correct. slashcheck 0.
+
+## G1_Compare_numbers
+- [other] 26 places showed a literal "&lt;" / "&gt;" on slides, the teacher guide and lesson wording (answers, vocab "greater than (&gt;)", the Say-it stem) -> plain < and > in a=, vocab and stem; slashcheck 28 -> 0
+- [wording-sped-ell] check A/B questions, 2 x "True or false?", "What number could I be?", "Which is greater: 9 tens or 9 ones?", warm "Is 38 closer to 30 or 40?", "How much money?", "Circle the words." -> Write / Circle True or False / Write the numbers I could be / Circle ... / Count the money / Circle the words that make each one true
+- [spelling-style] Warm-up Rotate line listed "estimate" (no such box) -> "number line"
+- [layout-fill] number lines with tiny labels (check B, warm box 3, wedo 41/38, youdo 27/23) -> bigger font, shorter line
+- [tools] no problem had a Tools row -> compare mat with the two numbers, bundles, T/O chart, number lines with both marks
+- [support] support cards on 19 problems + 4 warm4_guides (attached to warm4 boxes); tools preloaded
+- practice level OK (9 + 4). No CCSS gaps listed. Answers recomputed: correct.
+
 # qw2 part 01 log (G1, 27 Nov)
 
 ## G1_Compare_volume_and_capacity
@@ -663,4 +688,15 @@ COUNTS reviewed=14 found=50 fixed=49 by type: math=0, picture-mismatch=1, count-
 - [tools] check A and B, We Do 4 (Tiny "twenty-ten"), You Do 6 and 7 and both exits had no tools -> ten frame 9, bundles 17, 100 square 29/30, bundles + pvchart 42 / 53 / 91, rods for forty and twenty
 - [support] support cards on 20 problems + 4 warm4_guides; tools preloaded (bundles tens/ones, part-whole with the tens value, 100 square with the number shaded, pvchart T/O, ten frames, number line −5 −2)
 - answers recomputed: correct (nine, seventeen, 3/5; seventy-six, eighty-three, 58; 45 forty-five, thirty-nine, 48, False thirty; seventy, twenty-one, 64, 36, eighty-seven, b) 42, forty and twenty, False fifty-seven; 53 fifty-three, 91); cube pictures checked (48, 36, 53 in rows of 10). Practice level: 9 + 4, 15 − 7, 4 tens 7 ones, count in 10s (K). No CCSS gaps listed. slashcheck TOTAL 0. Audit 0, check_layout 0 FAIL (5 + 1 Extra).
+
+## All 14 lessons above (lead note)
+- [support] each def now also sets L["warm4"][i]["guide"] = L["warm4_guides"][i] (render_site shows the warm-up note from warm4); checked in lessons.LESSONS (all 14 equal) and re-rendered all 14: audit 0 missing, check_layout 0 FAIL.
+
+## Needs shared fix
+- defs/_yb65.py hthermo(): a horizontal thermometer is very wide and short, so in a half-width cell it prints small (G1_Temperature: 11 to 13 "space" WARNs; labels crowd if w is reduced). Proposed: an upright (vertical) option, or let the renderer give thermometer cells a full row.
+- defs/_yb26.py coins_row(..., r=26): coin labels "10 dh" touch or cross the coin rim at warm-up size (G1_Use_arrays and G1_The_5_times_table warm box 2). Proposed: scale the label font to r (e.g. fs = r * 0.55) or a minimum r of 30.
+- render_sheet2.py: when You Do / Extra Practice are full, items go to "slides only" (G1_Subtract_two_2digit_not_across_10 We Do 4 + You Do 6, G1_The_5_times_table We Do 4, G1_Two_step_problems We Do 4 + You Do 6, G1_Use_arrays We Do 4). Not an error, but these items never print.
+- render_sheet2.py: long sums wrap mid-expression in half cells ("3 + 3 + 3 + 3 / + 3 =" in G1_Use_arrays I Do 2; "QR 15 + / QR 12 =" style). Proposed: wrap only before "=".
+
+COUNTS reviewed=14 found=55 fixed=47 by type: repeat=9, practice-level=6, tools=10, support=14, wording-sped-ell=4, math=1, layout-overflow=2, layout-pages=1, layout-fill=5 (1 fixed), other=4 (0 fixed: slides-only items), fraction-slash=0, money=0, ccss-test-type=0
 

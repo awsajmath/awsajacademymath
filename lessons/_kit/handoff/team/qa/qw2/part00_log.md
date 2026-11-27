@@ -103,3 +103,28 @@
 
 ## Lead note (27 Nov): warm4 guides attached
 - [other] all 13 lessons above: added `for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g` after warm4_guides; checked in python (4 of 4 equal) and re-rendered
+
+## G1_Compare_amounts_of_money
+- [repeat] exit[0] was an exact copy of ido[2] (QR 5 and 67 dh vs QR 2 and 67 dh) and wedo[1] (QR 10 and 9 dh vs QR 10 and 20 dh) -> QR 4 and 15 dh < QR 7 and 15 dh; QR 8 and 30 dh > QR 8 and 3 dh (note + guide exit line updated)
+- [other] answers with "&lt;" / "&gt;" showed as literal "&lt;" on the slides (6 answers) -> plain < and > in a=
+- [wording-sped-ell] "How much money?" (warm, check), check slides "Which is greater ...?", "Which is a riyal note ...?", "Is Tiny right? Explain why." -> Count the money / Circle ... / Circle Yes or No. Explain why.
+- [tools] 12 problems had no tools (check B/C, ido riyal/dirham, wedo, youdo, exits) -> money trays, compare mat with the two values, number lines
+- [support] support cards on 21 problems + 4 warm4_guides (attached to warm4 boxes); tools preloaded
+- practice level OK (8 + 7, 50 − 20). Money Qatari only. Answers recomputed: correct. slashcheck 0.
+
+## G1_Compare_mass
+- [unanswerable] youdo ★★ "Circle the words." (level scale, choices heavier / lighter / the same mass) did not say about what -> "Look at the scale. Circle the words that match the cup."
+- [wording-sped-ell] warm box 2 "How much money?", check slides "Which is bigger ...?", "Harder to lift: ...?", "Is Tiny right? Explain why." -> Count / Circle / Circle Yes or No
+- [tools] 11 problems had no tools (check, cube-count comparisons, read-the-scale items, exits); ido melon/apple loaded apple vs 1 cube -> balance scale with labelled stand-ins (the tool has no melon/book/pencil kinds) and compare bars with the cube counts
+- [support] support cards on 20 problems + 4 warm4_guides (attached to warm4 boxes); tools preloaded
+- [layout-fill] several balance pictures render small (sheet compression level 2, WARN only) -> not fixed: page cap holds the level
+- practice level OK (9 + 6, 25 dh, count in 5s, 45 < 54). Answers recomputed: correct. slashcheck 0.
+
+## G1_Compare_numbers
+- [other] 26 places showed a literal "&lt;" / "&gt;" on slides, the teacher guide and lesson wording (answers, vocab "greater than (&gt;)", the Say-it stem) -> plain < and > in a=, vocab and stem; slashcheck 28 -> 0
+- [wording-sped-ell] check A/B questions, 2 x "True or false?", "What number could I be?", "Which is greater: 9 tens or 9 ones?", warm "Is 38 closer to 30 or 40?", "How much money?", "Circle the words." -> Write / Circle True or False / Write the numbers I could be / Circle ... / Count the money / Circle the words that make each one true
+- [spelling-style] Warm-up Rotate line listed "estimate" (no such box) -> "number line"
+- [layout-fill] number lines with tiny labels (check B, warm box 3, wedo 41/38, youdo 27/23) -> bigger font, shorter line
+- [tools] no problem had a Tools row -> compare mat with the two numbers, bundles, T/O chart, number lines with both marks
+- [support] support cards on 19 problems + 4 warm4_guides (attached to warm4 boxes); tools preloaded
+- practice level OK (9 + 4). No CCSS gaps listed. Answers recomputed: correct.
