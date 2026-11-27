@@ -3,6 +3,38 @@
 def _svg(w, h, body):
     return f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" width="{w}" height="{h}">{body}</svg>'
 
+RING = "#1f6fd6"   # Tim (25 Nov, request 8): a whole (e.g. 10/10) shows a blue ring around all its parts
+
+
+def ring_rect(x, y, w, h, pad=6, r=10):
+    """the blue 'one whole' ring: a rounded outline pad px outside the box (x, y, w, h)."""
+    return (f'<rect x="{x - pad:.1f}" y="{y - pad:.1f}" width="{w + 2 * pad:.1f}" height="{h + 2 * pad:.1f}" rx="{r}" '
+            f'fill="none" stroke="{RING}" stroke-width="4" data-whole="1"/>')
+
+
+def ring_circle(cx, cy, r, pad=6):
+    return f'<circle cx="{cx:.1f}" cy="{cy:.1f}" r="{r + pad:.1f}" fill="none" stroke="{RING}" stroke-width="4" data-whole="1"/>'
+
+
+def whole_ring(svg_str, x, y, w, h, pad=6, shape="rect"):
+    """Add the blue whole ring around the parts at (x, y, w, h) (shape "circle": the circle inside that box) of a
+    finished <svg>, growing its viewBox so the ring is never cut off."""
+    import re as _re
+    m = _re.search(r'viewBox="([-0-9.]+) ([-0-9.]+) ([0-9.]+) ([0-9.]+)"', svg_str)
+    if not m: return svg_str
+    vx, vy, vw, vh = map(float, m.groups())
+    e = pad + 3
+    nx, ny = min(vx, x - e), min(vy, y - e)
+    nx2, ny2 = max(vx + vw, x + w + e), max(vy + vh, y + h + e)
+    nw, nh = nx2 - nx, ny2 - ny
+    out = svg_str.replace(m.group(0), f'viewBox="{nx:g} {ny:g} {nw:g} {nh:g}"', 1)
+    out = _re.sub(r'(<svg\b[^>]*?)\bwidth="[0-9.]+"', lambda k: k.group(1) + f'width="{nw * (float(_re.search(r"width=.([0-9.]+)", svg_str).group(1)) / vw):g}"', out, count=1)
+    out = _re.sub(r'(<svg\b[^>]*?)\bheight="[0-9.]+"', lambda k: k.group(1) + f'height="{nh * (float(_re.search(r"height=.([0-9.]+)", svg_str).group(1)) / vh):g}"', out, count=1)
+    ring = ring_circle(x + w / 2, y + h / 2, min(w, h) / 2, pad) if shape == "circle" else ring_rect(x, y, w, h, pad)
+    i = out.rindex('</svg>')
+    return out[:i] + ring + out[i:]
+
+
 def dots(n, per_row=5, r=11, gap=30):
     rows = (n + per_row - 1) // per_row
     body = ""

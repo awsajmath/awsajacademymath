@@ -237,3 +237,5 @@ L["warm4_guides"] = [
         tools=[{"k": "barmodel", "mode": "share", "total": 20, "groups": 4, "each": "?", "answer": 5}],
         support=sup(["Share 20 counters into 4 cups, one at a time.", "Count 1 cup: 5."], ["Bar model of 20 split into 4 equal parts."], "“4 equal parts; 1 part is a quarter.”", [{"k": "barmodel", "mode": "share", "total": 20, "groups": 4, "each": "?", "answer": 5}, {"k": "fractionbar", "den": 4, "shaded": 1}])),
 ]
+# R7 (page room): You Do 6 and 8 go to Extra Practice so You Do 1 keeps room for its picture
+for _i in (5, 7): L["youdo"][_i]["extra"] = True

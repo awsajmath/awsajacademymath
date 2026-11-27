@@ -484,6 +484,10 @@ def move_order(youdo, grade=None):
     """The You Do problems that may go to the Extra Practice sheet, in the order they move: from the end, but the
     first ★, the first ★★ and the first ★★★ always stay on the main sheet (PK4: only the first ★ and ★★ stay).
     Kindergarten (Tim, 24 Nov, Q5): every ★★★ problem moves first (from the end), then the rest as above."""
+    forced = [i for i in range(len(youdo)) if youdo[i].get('extra') is True]   # extra=True: always on the Extra Practice sheet
+    if forced:
+        rest = move_order([dict(p, extra=None) for p in youdo], grade)
+        return forced + [i for i in rest if i not in forced]
     stars = [p.get('stars', 1) for p in youdo]
     if grade == 'Kindergarten':
         three = [i for i in reversed(range(len(youdo))) if stars[i] >= 3]
@@ -598,6 +602,8 @@ def build_pdf(L, pdf_path, extra_path=None):
         plans = [(0, r) for r in range(n3 + 1)] + [(m, r) for m in range(1, nwm + 1) for r in range(n3, len(order) + 1)]
     else:
         plans = [(m, r) for m in range(nwm + 1) for r in range(len(order) + 1)]
+    nf = sum(1 for p in L['youdo'] if p.get('extra') is True)
+    plans = [(m, r) for m, r in plans if r >= nf]
     # multi-step work areas side by side first; if the sheet cannot keep its cap that way, the compact variant
     # (problem on top, grid below) is tried with the same moves (teacher: page caps always win)
     plans = [(False, wd, r) for wd, r in plans] + [(True, wd, r) for wd, r in plans]

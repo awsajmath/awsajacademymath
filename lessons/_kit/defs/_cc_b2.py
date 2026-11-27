@@ -371,7 +371,8 @@ def frac_rect(parts, shaded, w=200, h=70):
     b = ""
     for i in range(parts):
         b += f'<rect x="{4+i*w/parts:.1f}" y="4" width="{w/parts:.1f}" height="{h}" fill="{"#9fc6ef" if i < shaded else "white"}" stroke="{INK}" stroke-width="2.2"/>'
-    return svg._svg(w + 8, h + 8, b)
+    out = svg._svg(w + 8, h + 8, b)
+    return svg.whole_ring(out, 4, 4, w, h) if parts and shaded >= parts else out
 
 
 def measure_set(items, unit="in", n=None, ppu=None, h=26, gap=14):

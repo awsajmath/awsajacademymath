@@ -225,6 +225,10 @@ def check_sheet(L, RW, R2, doc, rep, html, extra=False):
             h, w = S.h(b), S.w(b)
             if h < 1 or w < 1: continue
             lab = S.label(anc, el)
+            if 'dstrip' in _cls(el):         # request 10: a digit strip, one square per digit (9 mm G3-5, 11 mm K-2 at least)
+                sq = R2.CH_MM.get(G, 9)
+                if h < sq - .3: add('FAIL', pi, lab, 'box-size', f'digit strip squares {h:.1f} mm, want at least {sq} mm')
+                continue
             key = (pi, lab)
             box_seen.setdefault(key, []).append((h, w))
     for (pi, lab), hw in box_seen.items():
@@ -508,8 +512,11 @@ def check_sheet(L, RW, R2, doc, rep, html, extra=False):
                 lx0, lx1 = S.x(x), S.x(x) + S.w(x)
                 ly1 = (x.border_box_y() + x.border_height()) / S.mm
                 d = max(x0 - lx0, lx1 - x1, ly1 - y1)
-                if d > .5 and (worst is None or d > worst): worst = d
-            if worst: add('FAIL', pi, S.label(anc, el), 'overflow', f'part of the problem crosses its cell edge by {worst:.1f} mm')
+                if d > .5 and (worst is None or d > worst): worst, wx = d, x
+            if worst:
+                e_ = getattr(wx, 'element', None)
+                what = '' if e_ is None else f' ({e_.tag.split("}")[-1]}.{".".join(sorted(_cls(e_)))} "{"".join(e_.itertext())[:30].strip()}")'
+                add('FAIL', pi, S.label(anc, el), 'overflow', f'part of the problem crosses its cell edge by {worst:.1f} mm{what if os.environ.get("CL_DEBUG") else ""}')
             for pa, a2 in P['boxes']:
                 if el not in a2 or 'ans' not in _cls(pa.element) or S.first(pa.element)[1] is not pa: continue
                 lv = [x for x in S.leaves(pa) if type(x).__name__ == 'TextBox'

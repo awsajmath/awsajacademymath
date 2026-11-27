@@ -73,7 +73,8 @@ def halves(shaded=1, parts=2, w=200, h=90, fill="#9ecbe8"):
     b = ""
     for i in range(parts):
         b += f'<rect x="{4+i*pw:.1f}" y="4" width="{pw:.1f}" height="{h}" fill="{fill if i < shaded else "white"}" stroke="{INK}" stroke-width="3"/>'
-    return svg._svg(w + 8, h + 8, b)
+    out = svg._svg(w + 8, h + 8, b)
+    return svg.whole_ring(out, 4, 4, w, h) if shaded >= parts else out
 
 
 def nl_tool(a, b, jumps, step=10, labels=None):
