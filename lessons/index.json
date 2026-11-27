@@ -1652,7 +1652,8 @@
    "extra": "lessons/g2-calculate-perimeter/extra.pdf",
    "slides": 20,
    "wrm": "WRM Year 3 · Spring Block 2 · Step 12",
-   "ccss": "2.MD.B.5, 3.MD.D.8"
+   "ccss": "2.MD.B.5, 3.MD.D.8",
+   "enrichment": true
   },
   {
    "id": "G2_Collect_and_represent_data",
@@ -1674,7 +1675,8 @@
    "extra": "lessons/g2-compare-and-order-non-unit-fractions/extra.pdf",
    "slides": 19,
    "wrm": "WRM Year 3 · Spring Block 3 · Step 5",
-   "ccss": "3.NF.A.1, 3.NF.A.3.D"
+   "ccss": "3.NF.A.1, 3.NF.A.3.D",
+   "enrichment": true
   },
   {
    "id": "G2_Compare_and_order_unit_fractions",
@@ -1685,7 +1687,8 @@
    "extra": "lessons/g2-compare-and-order-unit-fractions/extra.pdf",
    "slides": 19,
    "wrm": "WRM Year 3 · Spring Block 3 · Step 2",
-   "ccss": "3.NF.A.1, 3.NF.A.3.D"
+   "ccss": "3.NF.A.1, 3.NF.A.3.D",
+   "enrichment": true
   },
   {
    "id": "G2_Compare_angles",
@@ -1696,7 +1699,8 @@
    "extra": "lessons/g2-compare-angles/extra.pdf",
    "slides": 21,
    "wrm": "WRM Year 3 · Summer Block 4 · Step 3",
-   "ccss": "2.G.A.1"
+   "ccss": "2.G.A.1",
+   "enrichment": true
   },
   {
    "id": "G2_Compare_capacity_and_volume",
@@ -1707,7 +1711,8 @@
    "extra": "lessons/g2-compare-capacity-and-volume/extra.pdf",
    "slides": 18,
    "wrm": "WRM Year 3 · Spring Block 4 · Step 10",
-   "ccss": "K.MD.A.2, 2.NBT.A.4"
+   "ccss": "K.MD.A.2, 2.NBT.A.4",
+   "enrichment": true
   },
   {
    "id": "G2_Compare_lengths",
@@ -1729,7 +1734,8 @@
    "extra": "lessons/g2-compare-mass/extra.pdf",
    "slides": 18,
    "wrm": "WRM Year 3 · Spring Block 4 · Step 5",
-   "ccss": "K.MD.A.2, 2.NBT.A.4"
+   "ccss": "K.MD.A.2, 2.NBT.A.4",
+   "enrichment": true
   },
   {
    "id": "G2_Compare_numbers_to_1000",
@@ -1795,7 +1801,8 @@
    "extra": "lessons/g2-count-in-fractions-on-a-number-line/extra.pdf",
    "slides": 23,
    "wrm": "WRM Year 3 · Spring Block 3 · Step 8",
-   "ccss": "3.NF.A.2"
+   "ccss": "3.NF.A.2",
+   "enrichment": true
   },
   {
    "id": "G2_Days_and_hours",
@@ -1817,7 +1824,8 @@
    "extra": "lessons/g2-divide-a-2-digit-number-by-a-1-digit-number-flexible-partitioning/extra.pdf",
    "slides": 21,
    "wrm": "WRM Year 3 · Spring Block 1 · Step 8",
-   "ccss": "3.OA.A.2, 4.NBT.B.6"
+   "ccss": "3.OA.A.2, 4.NBT.B.6",
+   "enrichment": true
   },
   {
    "id": "G2_Divide_2digit_by_1digit_no_exchange",
@@ -1828,7 +1836,8 @@
    "extra": "lessons/g2-divide-a-2-digit-number-by-a-1-digit-number-no-exchange/extra.pdf",
    "slides": 21,
    "wrm": "WRM Year 3 · Spring Block 1 · Step 7",
-   "ccss": "3.OA.A.2, 4.NBT.B.6"
+   "ccss": "3.OA.A.2, 4.NBT.B.6",
+   "enrichment": true
   },
   {
    "id": "G2_Divide_2digit_by_1digit_with_remainders",
@@ -1839,7 +1848,8 @@
    "extra": "lessons/g2-divide-a-2-digit-number-by-a-1-digit-number-with-remainders/extra.pdf",
    "slides": 19,
    "wrm": "WRM Year 3 · Spring Block 1 · Step 9",
-   "ccss": "3.OA.A.2, 4.NBT.B.6"
+   "ccss": "3.OA.A.2, 4.NBT.B.6",
+   "enrichment": true
   },
   {
    "id": "G2_Divide_by_3",
@@ -1850,7 +1860,8 @@
    "extra": "lessons/g2-divide-by-3/extra.pdf",
    "slides": 22,
    "wrm": "WRM Year 3 · Autumn Block 3 · Step 7",
-   "ccss": "3.OA.A.2, 3.OA.C.7"
+   "ccss": "3.OA.A.2, 3.OA.C.7",
+   "enrichment": true
   },
   {
    "id": "G2_Divide_by_4",
@@ -1861,7 +1872,8 @@
    "extra": "lessons/g2-divide-by-4/extra.pdf",
    "slides": 24,
    "wrm": "WRM Year 3 · Autumn Block 3 · Step 10",
-   "ccss": "3.OA.A.2, 3.OA.C.7"
+   "ccss": "3.OA.A.2, 3.OA.C.7",
+   "enrichment": true
   },
   {
    "id": "G2_Divide_by_8",
@@ -1872,7 +1884,8 @@
    "extra": "lessons/g2-divide-by-8/extra.pdf",
    "slides": 23,
    "wrm": "WRM Year 3 · Autumn Block 3 · Step 13",
-   "ccss": "3.OA.A.2, 3.OA.C.7"
+   "ccss": "3.OA.A.2, 3.OA.C.7",
+   "enrichment": true
   },
   {
    "id": "G2_Doubling_and_halving",
@@ -1926,7 +1939,8 @@
    "extra": "lessons/g2-equivalent-capacities-and-volumes-litres-and-millilitres/extra.pdf",
    "slides": 23,
    "wrm": "WRM Year 3 · Spring Block 4 · Step 9",
-   "ccss": "2.NBT.B.7, 3.MD.A.2"
+   "ccss": "2.NBT.B.7, 3.MD.A.2",
+   "enrichment": true
   },
   {
    "id": "G2_Equivalent_fractions_as_bar_models",
@@ -1937,7 +1951,8 @@
    "extra": "lessons/g2-equivalent-fractions-as-bar-models/extra.pdf",
    "slides": 21,
    "wrm": "WRM Year 3 · Spring Block 3 · Step 10",
-   "ccss": "3.NF.A.3.B"
+   "ccss": "3.NF.A.3.B",
+   "enrichment": true
   },
   {
    "id": "G2_Equivalent_fractions_on_a_number_line",
@@ -1948,7 +1963,8 @@
    "extra": "lessons/g2-equivalent-fractions-on-a-number-line/extra.pdf",
    "slides": 20,
    "wrm": "WRM Year 3 · Spring Block 3 · Step 9",
-   "ccss": "3.NF.A.2, 3.NF.A.3.A"
+   "ccss": "3.NF.A.2, 3.NF.A.3.A",
+   "enrichment": true
   },
   {
    "id": "G2_Equivalent_lengths_cm_and_mm",
@@ -1959,7 +1975,8 @@
    "extra": "lessons/g2-equivalent-lengths-centimetres-and-millimetres/extra.pdf",
    "slides": 18,
    "wrm": "WRM Year 3 · Spring Block 2 · Step 6",
-   "ccss": "2.MD.A.1, 4.MD.A.1"
+   "ccss": "2.MD.A.1, 4.MD.A.1",
+   "enrichment": true
   },
   {
    "id": "G2_Equivalent_lengths_m_and_cm",
@@ -1970,7 +1987,8 @@
    "extra": "lessons/g2-equivalent-lengths-metres-and-centimetres/extra.pdf",
    "slides": 17,
    "wrm": "WRM Year 3 · Spring Block 2 · Step 5",
-   "ccss": "2.MD.A.1, 4.MD.A.1"
+   "ccss": "2.MD.A.1, 4.MD.A.1",
+   "enrichment": true
   },
   {
    "id": "G2_Equivalent_masses_kilograms_and_grams",
