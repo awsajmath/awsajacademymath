@@ -2867,6 +2867,17 @@
    "ccss": "2.G.A.3, 3.NF.A.1"
   },
   {
+   "id": "G2_Understand_the_whole",
+   "grade": "G2",
+   "title": "Understand the whole",
+   "path": "lessons/g2-understand-the-whole/",
+   "sheet": "lessons/g2-understand-the-whole/sheet.pdf",
+   "extra": "lessons/g2-understand-the-whole/extra.pdf",
+   "slides": 23,
+   "wrm": "WRM Year 3 · Spring Block 3 · Step 4",
+   "ccss": "2.G.A.3, 3.NF.A.1"
+  },
+  {
    "id": "G2_Unit_fractions_of_a_set_of_objects",
    "grade": "G2",
    "title": "Unit fractions of a set of objects",
@@ -3606,6 +3617,17 @@
    "ccss": "3.NF.A.2"
   },
   {
+   "id": "G3_Halves_and_quarters_as_decimals",
+   "grade": "G3",
+   "title": "Halves and quarters as decimals",
+   "path": "lessons/g3-halves-and-quarters-as-decimals/",
+   "sheet": "lessons/g3-halves-and-quarters-as-decimals/sheet.pdf",
+   "extra": "lessons/g3-halves-and-quarters-as-decimals/extra.pdf",
+   "slides": 19,
+   "wrm": "WRM Year 4 · Summer Block 1 · Step 8",
+   "ccss": "3.NF.A.1, 4.NF.C.6"
+  },
+  {
    "id": "G3_Hours_minutes_and_seconds",
    "grade": "G3",
    "title": "Hours, minutes and seconds",
@@ -4282,6 +4304,17 @@
    "slides": 17,
    "wrm": "WRM Year 4 · Spring Block 3 · Step 13",
    "ccss": "3.NF.A.1, 4.NF.B.3"
+  },
+  {
+   "id": "G3_Tenths_as_decimals",
+   "grade": "G3",
+   "title": "Tenths as decimals",
+   "path": "lessons/g3-tenths-as-decimals/",
+   "sheet": "lessons/g3-tenths-as-decimals/sheet.pdf",
+   "extra": "lessons/g3-tenths-as-decimals/extra.pdf",
+   "slides": 22,
+   "wrm": "WRM Year 4 · Spring Block 4 · Step 2",
+   "ccss": "3.NF.A.1, 4.NF.C.6"
   },
   {
    "id": "G3_Tenths_as_fractions",
