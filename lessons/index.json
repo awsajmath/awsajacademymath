@@ -8071,6 +8071,17 @@
    "ccss": "1.G.A.3"
   },
   {
+   "id": "K_Recognise_and_name_2D_shapes",
+   "grade": "K",
+   "title": "Recognize and name 2D shapes",
+   "path": "lessons/k-recognise-and-name-2d-shapes/",
+   "sheet": "lessons/k-recognise-and-name-2d-shapes/sheet.pdf",
+   "extra": "lessons/k-recognise-and-name-2d-shapes/extra.pdf",
+   "slides": 24,
+   "wrm": "WRM Year 1 · Autumn Block 3 · Step 3",
+   "ccss": "K.G.A.2, K.G.A.3"
+  },
+  {
    "id": "K_Recognise_coins",
    "grade": "K",
    "title": "Recognize coins (dirhams)",
@@ -8148,6 +8159,17 @@
    "ccss": "K.MD.B.3, K.CC.B.5"
   },
   {
+   "id": "K_Sort_objects",
+   "grade": "K",
+   "title": "Sort objects",
+   "path": "lessons/k-sort-objects/",
+   "sheet": "lessons/k-sort-objects/sheet.pdf",
+   "extra": "lessons/k-sort-objects/extra.pdf",
+   "slides": 18,
+   "wrm": "WRM Year 1 · Autumn Block 1 · Step 1",
+   "ccss": ""
+  },
+  {
    "id": "K_Subtract_ones_using_number_bonds",
    "grade": "K",
    "title": "Subtract ones using number bonds",
@@ -8181,6 +8203,17 @@
    "ccss": "K.OA.A.1"
   },
   {
+   "id": "K_Subtraction_finding_the_difference",
+   "grade": "K",
+   "title": "Subtraction - finding the difference",
+   "path": "lessons/k-subtraction-finding-the-difference/",
+   "sheet": "lessons/k-subtraction-finding-the-difference/sheet.pdf",
+   "extra": "lessons/k-subtraction-finding-the-difference/extra.pdf",
+   "slides": 22,
+   "wrm": "WRM Year 1 · Spring Block 2 · Step 8",
+   "ccss": "K.OA.A.1, 1.OA.C.5"
+  },
+  {
    "id": "K_Subtraction_take_away_How_many_left",
    "grade": "K",
    "title": "Subtraction - take away (How many left )",
@@ -8209,7 +8242,7 @@
    "path": "lessons/k-subtraction-on-a-number-line/",
    "sheet": "lessons/k-subtraction-on-a-number-line/sheet.pdf",
    "extra": "lessons/k-subtraction-on-a-number-line/extra.pdf",
-   "slides": 21,
+   "slides": 25,
    "wrm": "WRM Year 1 · Autumn Block 2 · Step 16",
    "ccss": "K.OA.A.1"
   },
