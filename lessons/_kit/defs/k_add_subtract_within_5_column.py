@@ -318,3 +318,84 @@ L["warm4_guides"] = [
                   ["Draw the track 47, 48, 49, ___.", "Hop on 1 box: 50."], "“1 more than 49 fills a new ten: 50.”",
                   [{"k": "numbertrack", "from": 45, "to": 52, "hide": [50]}, {"k": "bundles", "tens": 4, "ones": 9}])),
 ]
+
+# ---------- best tools (27 Nov, handoff/team/BESTTOOLS.md, PK/K wave): the lesson's own model first (pre-loaded with ----------
+# this problem's numbers), then the concrete or picture bridge, then another view. Planned keys show as "coming soon".
+from lessons import set_best, set_support_tools  # noqa: E402
+set_best(L, {
+    "warm": [
+        [{"k": "shapes2d", "shapes": ["circle", "square", "triangle", "rectangle"], "hideNames": True}, {"k": "geoboard", "size": 5, "shapes": [[[0, 0], [4, 0], [2, 3]]], "show": ["sides", "vertices"]}, {"k": "patternblocks", "pieces": ["triangle"]}],
+        [{"k": "cube", "towers": [4, 7, 4]}, {"k": "numberline", "from": 0, "to": 10, "labels": "all", "marks": [4, 7, 4]}, {"k": "compare", "a": 4, "b": 7}],
+        [{"k": "dotcards", "n": 8, "layout": "frame"}, {"k": "flashdots", "n": 8, "style": "tenframe", "seconds": 2}, {"k": "tenframe", "count": 8}],
+        [{"k": "hundred", "window": [41, 60], "hide": [50]}, {"k": "numberline", "from": 41, "to": 60, "labels": "all"}],
+    ],
+    "prereq": [
+        [{"k": "dotcards", "n": 3, "layout": "line", "parts": [2, 1]}, {"k": "storymat", "scene": "plate", "item": "apple", "start": 2, "change": 1, "action": "join"}, {"k": "tenframe", "count": 2, "count2": 1}],
+        [{"k": "tenframe", "count": 4}, {"k": "numberline", "from": 1, "to": 5, "labels": "all", "marks": [4], "jumps": [[4, 3, "-1"]]}, {"k": "storymat", "scene": "beach", "item": "ball", "start": 4, "change": 1, "action": "leave"}],
+        [{"k": "dotcards", "n": 4, "layout": "line"}, {"k": "tenframe", "count": 4}, {"k": "storymat", "scene": "plate", "item": "counter", "start": 4, "change": 1, "action": "leave"}],
+    ],
+    "ido": [
+        [{"k": "dotcards", "n": 3, "layout": "line", "parts": [2, 1]}, {"k": "cube", "towers": [2, 1]}, {"k": "storymat", "scene": "plate", "item": "counter", "start": 2, "change": 1, "action": "join"}],
+        [{"k": "tenframe", "count": 4}, {"k": "storymat", "scene": "plate", "item": "counter", "start": 4, "change": 1, "action": "leave"}, {"k": "numberline", "from": 0, "to": 5, "labels": "all", "marks": [4], "jumps": [[4, 3, "-1"]]}],
+        [{"k": "dotcards", "n": 4, "layout": "line", "parts": [1, 3]}, {"k": "cube", "towers": [1, 3]}, {"k": "storymat", "scene": "plate", "item": "counter", "start": 1, "change": 3, "action": "join"}],
+    ],
+    "wedo": [
+        [{"k": "dotcards", "n": 5, "layout": "line", "parts": [3, 2]}, {"k": "cube", "towers": [3, 2]}, {"k": "storymat", "scene": "plate", "item": "counter", "start": 3, "change": 2, "action": "join"}],
+        [{"k": "tenframe", "count": 5}, {"k": "storymat", "scene": "plate", "item": "counter", "start": 5, "change": 2, "action": "leave"}, {"k": "numberline", "from": 0, "to": 5, "labels": "all", "marks": [5], "jumps": [[5, 3, "-2"]]}],
+        [{"k": "dotcards", "n": 4, "layout": "line", "parts": [2, 2]}, {"k": "cube", "towers": [2, 2]}, {"k": "storymat", "scene": "plate", "item": "counter", "start": 2, "change": 2, "action": "join"}],
+        [{"k": "tenframe", "count": 4}, {"k": "storymat", "scene": "plate", "item": "counter", "start": 4, "change": 3, "action": "leave"}, {"k": "numberline", "from": 0, "to": 5, "labels": "all", "marks": [4], "jumps": [[4, 1, "-3"]]}],
+    ],
+    "youdo": [
+        [{"k": "dotcards", "n": 2, "layout": "line", "parts": [1, 1]}, {"k": "cube", "towers": [1, 1]}, {"k": "storymat", "scene": "plate", "item": "counter", "start": 1, "change": 1, "action": "join"}],
+        [{"k": "dotcards", "n": 4, "layout": "line", "parts": [3, 1]}, {"k": "cube", "towers": [3, 1]}, {"k": "storymat", "scene": "plate", "item": "counter", "start": 3, "change": 1, "action": "join"}],
+        [{"k": "tenframe", "count": 4}, {"k": "storymat", "scene": "plate", "item": "counter", "start": 4, "change": 2, "action": "leave"}, {"k": "numberline", "from": 0, "to": 5, "labels": "all", "marks": [4], "jumps": [[4, 2, "-2"]]}],
+        [{"k": "dotcards", "n": 5, "layout": "line", "parts": [2, 3]}, {"k": "cube", "towers": [2, 3]}, {"k": "storymat", "scene": "plate", "item": "counter", "start": 2, "change": 3, "action": "join"}],
+        [{"k": "tenframe", "count": 5}, {"k": "storymat", "scene": "plate", "item": "counter", "start": 5, "change": 1, "action": "leave"}, {"k": "numberline", "from": 0, "to": 5, "labels": "all", "marks": [5], "jumps": [[5, 4, "-1"]]}],
+        [{"k": "tenframe", "count": 4}, {"k": "cube", "towers": [0, 4]}, {"k": "fingers", "n": 4}],
+        [{"k": "tenframe", "count": 2}, {"k": "partwhole", "whole": 5, "parts": [2, "?"], "answer": 3}, {"k": "cube", "towers": [2, 3]}],
+        [{"k": "tenframe", "count": 4}, {"k": "storymat", "scene": "plate", "item": "counter", "start": 4, "change": 1, "action": "leave"}, {"k": "numberline", "from": 0, "to": 5, "labels": "all", "marks": [4], "jumps": [[4, 3, "-1"]]}],
+    ],
+    "exit": [
+        [{"k": "dotcards", "n": 4, "layout": "line", "parts": [3, 1]}, {"k": "cube", "towers": [3, 1]}, {"k": "storymat", "scene": "plate", "item": "counter", "start": 3, "change": 1, "action": "join"}],
+        [{"k": "tenframe", "count": 5}, {"k": "storymat", "scene": "plate", "item": "counter", "start": 5, "change": 3, "action": "leave"}, {"k": "numberline", "from": 0, "to": 5, "labels": "all", "marks": [5], "jumps": [[5, 2, "-3"]]}],
+    ],
+})
+# support card: (concrete_tool = the virtual twin of the hands-on materials, visual_tool = the picture way)
+set_support_tools(L, {
+    "warm": [
+        ({"k": "shapes2d", "shapes": ["circle", "square", "triangle", "rectangle"], "hideNames": True}, {"k": "geoboard", "size": 5, "shapes": [[[0, 0], [4, 0], [2, 3]]], "show": ["sides", "vertices"]}),
+        ({"k": "cube", "n": 4}, {"k": "numbertrack", "from": 0, "to": 10, "marker": 4}),
+        ({"k": "countmat", "n": 8, "kind": "counter", "layout": "line"}, {"k": "tenframe", "count": 8}),
+        ({"k": "bundles", "tens": 4, "ones": 9}, {"k": "numbertrack", "from": 47, "to": 49}),
+    ],
+    "prereq": [
+        ({"k": "cube", "n": 2}, {"k": "dotcards", "n": 2, "layout": "line"}),
+        ({"k": "cube", "n": 4}, {"k": "dotcards", "n": 4, "layout": "line"}),
+        ({"k": "fingers", "n": 3}, {"k": "dotcards", "n": 4, "layout": "line"}),
+    ],
+    "ido": [
+        ({"k": "cube", "n": 2}, {"k": "dotcards", "n": 2, "layout": "line"}),
+        ({"k": "cube", "n": 4}, {"k": "dotcards", "n": 4, "layout": "line"}),
+        ({"k": "cube", "n": 1}, {"k": "dotcards", "n": 4, "layout": "line", "parts": [1, 3]}),
+    ],
+    "wedo": [
+        ({"k": "cube", "n": 3}, {"k": "dotcards", "n": 3, "layout": "line"}),
+        ({"k": "cube", "n": 5}, {"k": "dotcards", "n": 5, "layout": "line"}),
+        ({"k": "fingers", "n": 2}, {"k": "dotcards", "n": 2, "layout": "line"}),
+        ({"k": "cube", "n": 4}, {"k": "dotcards", "n": 4, "layout": "line"}),
+    ],
+    "youdo": [
+        ({"k": "cube", "n": 1}, {"k": "dotcards", "n": 1, "layout": "line"}),
+        ({"k": "cube", "n": 3}, {"k": "dotcards", "n": 3, "layout": "line"}),
+        ({"k": "cube", "n": 4}, {"k": "dotcards", "n": 4, "layout": "line"}),
+        ({"k": "tenframe", "count": 2}, {"k": "dotcards", "n": 2, "layout": "line", "parts": [2, 3]}),
+        ({"k": "fingers", "n": 5}, {"k": "dotcards", "n": 5, "layout": "line"}),
+        ({"k": "cube", "n": 4}, {"k": "dotcards", "n": 0, "layout": "line"}),
+        ({"k": "tenframe", "count": 2}, {"k": "dotcards", "n": 2, "layout": "line"}),
+        ({"k": "cube", "n": 4}, {"k": "dotcards", "n": 4, "layout": "line"}),
+    ],
+    "exit": [
+        ({"k": "cube", "n": 3}, {"k": "dotcards", "n": 3, "layout": "line"}),
+        ({"k": "cube", "n": 5}, {"k": "dotcards", "n": 5, "layout": "line"}),
+    ],
+})
