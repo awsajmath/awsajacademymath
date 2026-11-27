@@ -66,3 +66,16 @@
 - [support] support cards on 19 problems + 4 warm4_guides; tools preloaded (bundles with the problem's tens and ones, number line 0 to 50 / 100 in tens with the jumps, hundred square with the multiples or the number shaded; warm: tenframe 8, shapes2d, compare 36 and 63 + bundles, number line in tens with 30 as "?")
 - practice level checked: warm-up within K (count 8, triangle, 36 or 63, count in 10s): no change
 - audit 0 missing, check_layout 0 FAIL (same as before: r7 lesson, no layout change)
+
+## K_The_number_line_to_50
+- r7 baseline check_layout: 0 FAIL (3 WARN)
+- [support] support cards on 17 problems + 4 warm4_guides; tools preloaded (number lines with the problem's start, end and step and the missing numbers as tap-to-show "?" marks, hundred square window with the missing numbers shaded, bundles for the 10s lines, floor-line jumps for less than / greater than; warm: cars 8, shapes2d, 10s line with 40 as "?", unitmeasure towers 3 and 6)
+- practice level checked: warm-up within K (count 8, triangle, 10, 20, 30, 40, taller tower): no change
+- no content errors found (answers, pictures and tools checked; existing tools already pre-loaded)
+- audit 0 missing, check_layout 0 FAIL (same as before: r7 lesson, no layout change)
+
+## Needs shared fix
+- none (every guide here is a plain _gd string, so the support cards are appended in each def; no helper change needed)
+- note for the lead: K_Subtraction_on_a_number_line had 5 check_layout FAILs (page 1 overflow) before any edit in this round; fixed in the def by a flatter warm-up picture
+
+COUNTS reviewed=11 found=34 fixed=34 by type: math=0, picture-mismatch=0, count-mismatch=0, unanswerable=0, wording-sped-ell=0, teacher-notes=0, omission=0, fraction-slash=0, money=0, layout-overflow=1, layout-fill=0, layout-pages=0, work-area=0, ccss-test-type=0, spelling-style=0, repeat=0, other=1, support=11, practice-level=0, tools=21
