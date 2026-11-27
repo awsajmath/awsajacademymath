@@ -1063,7 +1063,8 @@
    "title": "Subtract from a 10",
    "path": "lessons/g1-subtract-from-a-10/",
    "sheet": "lessons/g1-subtract-from-a-10/sheet.pdf",
-   "slides": 17,
+   "extra": "lessons/g1-subtract-from-a-10/extra.pdf",
+   "slides": 16,
    "wrm": "WRM Year 2 · Autumn Block 2 · Step 11",
    "ccss": "1.OA.C.6, 2.NBT.B.5"
   },
@@ -1708,7 +1709,8 @@
    "title": "Estimate on a number line to 1,000",
    "path": "lessons/g2-estimate-on-a-number-line-to-1000/",
    "sheet": "lessons/g2-estimate-on-a-number-line-to-1000/sheet.pdf",
-   "slides": 17,
+   "extra": "lessons/g2-estimate-on-a-number-line-to-1000/extra.pdf",
+   "slides": 23,
    "wrm": "WRM Year 3 · Autumn Block 1 · Step 11",
    "ccss": "2.MD.B.6, 2.NBT.A.1"
   },
