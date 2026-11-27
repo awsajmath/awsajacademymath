@@ -103,3 +103,18 @@
 - [repeat] exit 2 (Tiny missed the 0 bonds to 4) is close to We Do 3 (Tiny missed the 0 bonds to 3) -> not fixed: Guide D exit item
 - [support] support cards on 15 problems + 4 warm4_guides; tools preloaded
 - [practice-level] none needed (all within 10)
+
+## K_Understand_10
+- [repeat] exit 1 (full red ten frame: yes) was the I Do 1 item; exit 2 (ten rod: 10 ones in 1 ten) was the You Do 6 item -> exit 1 = 2 red and 8 yellow fill the frame (yes); exit 2 = draw counters to fill a frame with 1 (1 and 9 make 10); notes, tools, Guide exit line updated
+- [omission] warm-up box 4 "Double 4" (doubles is Spring Block 2, after this step) -> "Circle the rectangle." (shape, last term); subtract marked "last term"; Rotate line and warm tier2 updated
+- [other] tools: dice tools passed n=5 (n = number of dice) -> n 1, value 5; 3-dice item -> ten frame 10 and scattered dot card 10; exit tools added
+- [layout-fill] You Do 7 (3 sets side by side in a half cell) draws small -> gap narrowed, still small; not fixed further (the set of 3 needs a full row)
+- [support] support cards on 20 problems + 4 warm4_guides; tools preloaded
+- [practice-level] none needed (4 + 1, 6 - 2)
+
+## K_Use_a_number_line_to_20
+- [omission] warm-up box 4 "Count them all" (7 apples) repeated the counting strand of box 1 -> "4 + 3 = ___" (addition within 10, last term); Rotate line and warm tier2 updated
+- [teacher-notes] Check B, Check C, exit 1 and exit 2 had no tools -> number tracks with marker 15 (16 / 14 hidden), counters 9, number line 10 to 20 marked at 14
+- [layout-fill] exit 2 (arrow at 14, 1 more and 1 less) draws the line small beside 2 sentences -> not fixed: fits, 0 FAIL
+- [support] support cards on 20 problems + 4 warm4_guides; tools preloaded (number lines with marks and jumps, rekenrek beads, tracks)
+- [practice-level] none needed (4 + 3)
