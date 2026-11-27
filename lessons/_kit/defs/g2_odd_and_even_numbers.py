@@ -419,3 +419,76 @@ _add_intros(L, {
     "exit": ["In this problem we circle pairs in 15.", "In this problem we write 18 as a double."],
 }, learn="In this part we learn 3 words: pair, even and odd.")
 _upgrade_notes(L)
+
+
+# ---- 27 Nov (G2 gaps, half B): Visual / concrete support card on every problem; tools on every problem;
+# teacher wording and pre-loaded tools for each of the 4 warm-up boxes (defs/_g2b.py)
+from defs._g2b import S, sup, W, warm, NL, EQ, ARR, BUN, TF, HUND, CNT, CUBES, PW, COL, SH2
+
+
+def _pairs(n):
+    p, r = divmod(n, 2)
+    odd = r == 1
+    return S([f"Count out {n} cubes.", f"Snap them into pairs: {p} pairs" + (", 1 left over." if odd else ", none left over."),
+              "1 left over: odd. None left: even."],
+             [f"Draw {n} dots in 2 rows.", "Every dot has a partner: even." if not odd else "1 dot has no partner: odd."],
+             f"“{n} is {'odd' if odd else 'even'}.”", [CNT(n, 2), CUBES([p + r, p])])
+
+
+def _dbl(n):
+    h = n // 2
+    return S([f"Share {n} cubes into 2 equal towers: {h} and {h}.", "The towers match: even."], [f"Draw 2 equal bars of {h}. Together they make {n}."],
+             f"“{n} is {h} + {h}: a doubles fact.”", [CUBES([h, h]), PW(n, [h, h])])
+
+
+sup(L, {
+    "prereq": [
+        S(["Hop a counter on a number line in 2s: 2, 4, 6, 8."], ["Draw jumps of 2. Write each number."], "“2 more each time.”",
+          [NL(0, 10, jumps=[[0, 2, "+2"], [2, 4, "+2"], [4, 6, "+2"], [6, 8, "+2"]]), CNT(8, 2)]),
+        S(["Show 5 fingers and 5 more.", "Count all: 10."], ["Draw 2 ten frame rows of 5. Count: 10."], "“5 and 5 is 10.”", [TF(5, 5)]),
+        S(["Build 2 towers of 3 cubes.", "Stand them side by side: the same height."], ["Draw 2 groups of 3 dots. Match them in pairs."],
+          "“Equal groups match one to one.”", [CUBES([3, 3]), CNT(6, 2)]),
+    ],
+    "ido": [_pairs(9),
+            S(["Put 12 cubes in pairs: 6 pairs, none left. Even.", "Make 2 towers of 6: 6 + 6 = 12.", "Try 11: 1 cube has no partner."],
+              ["Draw 12 dots in 2 rows of 6. Flat end: even."], "“Every cube has a partner: even.”", [CUBES([6, 6]), CNT(12, 2)])],
+    "wedo": [_pairs(11),
+             S(["Hop on a number line in 2s from 0 to 20.", "Say the numbers you land on: the even numbers."], ["Shade every 2nd square on a 1 to 20 square.", "Look at the last digits: 0, 2, 4, 6, 8."],
+               "“Even numbers end in 0, 2, 4, 6 or 8.”", [HUND(window=[1, 20], multiples=2), NL(0, 20, 2)]),
+             _dbl(14), _dbl(16)],
+    "youdo": [_pairs(7), _dbl(8),
+              S(["Build 4, 9 and 6 with cubes in pairs.", "4: no spare. 9: 1 spare. 6: no spare."], ["Draw each number as dots in 2 rows."],
+                "“1 left over: odd. None: even.”", [CNT(9, 2), CUBES([2, 2])]),
+              S(["Share each number into 2 equal towers: 4 is 2 and 2, 6 is 3 and 3, 20 is 10 and 10."], ["Draw 2 equal bars for each number."],
+                "“Even numbers split into 2 equal parts.”", [CUBES([3, 3]), PW(20, [10, 10])]),
+              S(["Write each number on a card. Build the ones with cubes in pairs.", "No spare: even. Circle it."], ["Shade the even numbers on a 1 to 20 square: every 2nd one."],
+                "“Even: every cube has a partner.”", [HUND([3, 8, 12, 14, 15, 17, 19, 20], window=[1, 20]), CNT(15, 2)]),
+              S(["Line up 10 children (or cubes) in 2 equal lines.", "Count one line: 5."], ["Draw 10 dots in 2 rows of 5."], "“10 is 5 + 5.”", [CUBES([5, 5]), EQ(2, 5)]),
+              S(["Try to make 2 equal towers from 13 cubes: 6 and 7.", "They are not equal. 6 pairs and 1 left over: odd."], ["Draw 13 dots in 2 rows. 1 dot has no partner."],
+                "“13 has 1 left over, so it is odd.”", [CUBES([7, 6]), CNT(13, 2)]),
+              S(["Lay number cards 11 to 15 in a row.", "Turn over the odd ones and 12. 14 is left."], ["Draw 11 to 15 on a number line. Cross out 11, 12, 13, 15."],
+                "“Even, between 11 and 15, not 12: 14.”", [NL(10, 16, marks=[14]), CUBES([7, 7])])],
+    "exit": [_pairs(15), _dbl(18)],
+})
+
+warm(L, [
+    W("In this box we find 3 × 5.", ["3 groups of 5.", "Count in 5s: 5, 10, 15.", "Write 15."],
+      "3 × 5 is 3 equal groups of 5.", "Frame: “3 groups of 5 is ___.”", "Hold up 3 hands. Count the fingers in 5s.",
+      "Writing 8 (3 + 5). Response: “× means groups. Count in 5s.”", [EQ(3, 5), ARR(3, 5)],
+      S(["Make 3 groups of 5 counters.", "Count in 5s: 5, 10, 15."], ["Draw 3 rows of 5 dots."], "“3 fives is 15.”", [ARR(3, 5)])),
+    W("In this box we find the bond to 100.", ["60 is 6 tens.", "10 tens make 100.", "6 tens and 4 tens: 40."],
+      "Bonds to 10 help: 6 + 4 = 10, so 60 + 40 = 100.", "Frame: “60 and ___ make 100.”", "Use 10 rods. Hide 6.",
+      "Writing 50 or 4. Response: “6 and 4 make 10, so 60 and 40 make 100.”", [PW(100, [60, "?"], answer=40)],
+      S(["Lay 10 rods. Cover 6 of them.", "Count the rods you can see: 40."], ["Draw a bar of 100. Mark 60. The rest is 40."],
+        "“6 tens and 4 tens make 10 tens.”", [PW(100, [60, "?"], answer=40), BUN(100)])),
+    W("In this box we count the vertices of a quadrilateral.", ["A vertex is a corner.", "Touch each corner once.", "Count: 4."],
+      "A quadrilateral has 4 sides and 4 vertices.", "Frame: “A quadrilateral has ___ vertices.”", "Give a square card. Put a counter on each corner.",
+      "Counting the sides and corners together (8). Response: “Only the corners.”", [SH2(["square", "rectangle"], ["vertices"])],
+      S(["Put a counter on each corner of a rectangle card.", "Count the counters: 4."], ["Draw a 4-sided shape. Dot each corner. Count: 4."],
+        "“Corners are vertices.”", [SH2(["square", "rectangle"], ["vertices"])])),
+    W("In this box we add 47 and 38.", ["Ones: 7 + 8 = 15.", "Exchange 10 ones for 1 ten. Write 5.", "Tens: 4 + 3 + 1 = 8. Write 85."],
+      "15 ones is 1 ten and 5 ones, so the tens get 1 more.", "Frame: “15 ones is 1 ten and 5 ones.”", "Build both numbers with base 10.",
+      "Writing 715 or 75. Response: “15 ones: exchange 10 for 1 ten.”", [COL("+", 47, 38)],
+      S(["Build 47 and 38 with rods and cubes.", "Put the ones together: 15. Swap 10 for 1 rod.", "Count: 8 tens and 5 ones."],
+        ["Draw sticks and dots. Circle 10 dots: 1 new ten. 85."], "“10 ones make 1 ten.”", [BUN(85), COL("+", 47, 38)])),
+])

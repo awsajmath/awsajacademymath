@@ -21,7 +21,7 @@ L = dict(
     student_intro="In this lesson we will show lengths on a line plot. We will read the line plot.",
     warm4=[
         dict(q=f'Count the money.<div class="vis">{coins_svg([25, 10, 5], grade="Grade 2")}</div><p class="frame">{BOX} dirhams</p>', a="40 dirhams", slide="Count the money: 25 dh, 10 dh, 5 dh. ___ dirhams", strand="Money", when="last term"),
-        dict(q=f'Complete.<p class="big">10 more than 356</p><p class="frame">is {BOX}</p>', a="366", slide="10 more than 356 is ___", strand="Place value", when="last term"),
+        dict(q=f'Complete.<p class="big">10 more than 56</p><p class="frame">is {BOX}</p>', a="66", slide="10 more than 56 is ___", strand="Place value", when="last term"),
         dict(q=f'<p class="big">2 × 9 = {SBOX}</p>', a="18", slide="2 × 9 = ___", strand="Multiply", when="last month", calc=True),
         dict(q=f'<p class="big">63 + 29 = {SBOX}</p>', a="92", slide="63 + 29 = ___", strand="Add and subtract", when="last term", calc=True),
     ],
@@ -209,3 +209,70 @@ finish(L, {
              watch="Writing 7. Response: “Count the Xs.”", reveals="Reads a line plot.", tools=[D(5, 9, [7])]),
     ],
 })
+
+
+# ---- 27 Nov (G2 gaps, half B): Visual / concrete support card on every problem; tools on every problem;
+# teacher wording and pre-loaded tools for each of the 4 warm-up boxes (defs/_g2b.py)
+from defs._g2b import S, sup, W, warm, NL, EQ, ARR, BUN, TABLE, LPLOT, MONEY, COL, HUND, RUL
+
+
+def _count(a, b, data, v, what):
+    n = data.count(v)
+    return S([f"Make the line plot on the floor: a paper strip from {a} to {b}.", f"Put a cube on the strip for each X.", f"Count the cubes above {v}: {n} {what}."],
+             [f"Find {v} on the line. Touch each X above it.", f"Count: {n}."], f"“Each X is one {what[:-1] if what.endswith('s') else what}.”", [LPLOT(a, b, data)])
+
+
+def _draw(a, b, data, what):
+    counts = ", ".join(f"{v}: {data.count(v)}" for v in sorted(set(data)))
+    return S([f"Write each length on a sticky note: {', '.join(map(str, data))}.", f"Put each note above its number on a floor line from {a} to {b}.",
+              f"Stack notes on the same number. {counts}."],
+             [f"Cross off each length in the list as you draw its X.", "Stack the Xs, one above the other."], "“One X for each object. Cross off as you go.”",
+             [LPLOT(a, b, data), NL(a, b, 1, marks=sorted(set(data)))])
+
+
+def _most(a, b, data, unit="inches"):
+    m = max(set(data), key=data.count)
+    return S([f"Put a cube for each X on a floor line from {a} to {b}.", f"Find the tallest stack: {m}."], ["Count the Xs above each number.", f"The tallest column is {m}."],
+             "“The most Xs is the tallest stack.”", [LPLOT(a, b, data)])
+
+
+sup(L, {
+    "prereq": [
+        S(["Find the pencil row in the table.", "Read across: 6 inches."], ["Point to pencil. Slide your finger right: 6."], "“Find the row. Read across.”",
+          [TABLE(["Length (in)"], ["pencil", "crayon"], [[6], [3]], corner="Object"), RUL(6, unit="in", length=8, obj="pencil")]),
+        S(["Put a counter on 2. Hop along the marks: 3, 4, 5."], ["Draw 2 to 7. Write the number at each mark."], "“Count on from the first number.”", [NL(2, 7, 1, marks=[5])]),
+        S(["Write the 5 numbers on cards: 4, 6, 4, 5, 4.", "Pick out the 4s: 3 cards."], ["Tick each 4 in the list. Count the ticks: 3."], "“Touch each 4 and count.”",
+          [LPLOT(3, 7, [4, 6, 4, 5, 4])]),
+    ],
+    "ido": [_count(3, 8, [4, 5, 5, 6, 6, 6, 7], 6, "pencils"), _draw(2, 6, [3, 4, 4, 5, 4], "crayons"), _most(5, 10, [6, 7, 7, 8, 8, 8, 8, 9])],
+    "wedo": [_draw(4, 8, [5, 6, 6, 7, 6], "straws"), _count(2, 7, [3, 4, 4, 4, 5, 5, 6], 5, "ribbons"),
+             S(["Put a cube for each X on a floor line from 1 to 5.", "Count all the cubes: 7."], ["Touch every X once and count: 7."], "“Each X is 1 leaf. Count them all.”",
+               [LPLOT(1, 5, [1, 2, 2, 3, 3, 3, 4])]),
+             _draw(5, 9, [6, 8, 6], "pencils")],
+    "youdo": [_count(3, 7, [4, 4, 5, 5, 5, 6], 5, "crayons"), _draw(1, 5, [2, 3, 3, 4], "erasers"), _count(4, 8, [5, 6, 6, 7], 6, "sticks"),
+              _draw(5, 9, [6, 8, 7, 8, 8, 6], "markers"), _most(2, 6, [3, 3, 4, 4, 4, 4, 5]), _draw(4, 8, [5, 7, 5, 6], "pencils"),
+              S(["Put a cube for each X on a floor line.", "Count the cubes on 7: 3. On 5: 1.", "Line up the 2 stacks: 2 more on 7."],
+                ["Count the Xs above 7 and above 5.", "3 − 1 = 2."], "“How many more: find the difference.”", [LPLOT(4, 8, [5, 6, 7, 7, 7, 8])]),
+              S(["Put a cube for each X on a floor line from 3 to 8.", "Cover 5 and the numbers before it.", "Count the cubes you can see: 4."],
+                ["Draw a box round the Xs after 5. Count them: 6, 7, 7, 8."], "“Longer than 5: only the numbers after 5.”", [LPLOT(3, 8, [4, 5, 5, 6, 7, 7, 8])])],
+    "exit": [_draw(2, 6, [3, 5, 4, 5, 5], "brushes"), _count(5, 9, [6, 7, 7, 8], 7, "spoons")],
+})
+
+warm(L, [
+    W("In this box we count the money.", ["Start with 25.", "Count on: 35, 40.", "Write 40 dirhams."], "Count the biggest coins first, then count on.",
+      "Frame: “There are ___ dirhams.”", "Real coins. Touch each one as you count.", "Writing 3 (coins). Response: “Read the value on each coin.”",
+      [MONEY(coins=[25, 10, 5])],
+      S(["Lay out 25, 10 and 5 dh.", "Count on: 25, 35, 40."], ["Draw the coins. Jump on a number line: 25, 35, 40."], "“Big coins first. Count on.”",
+        [MONEY(coins=[25, 10, 5]), NL(0, 40, 5, marks=[25, 35, 40])])),
+    W("In this box we find 10 more than 56.", ["56 is 5 tens and 6 ones.", "Add 1 ten: 6 tens.", "The ones stay 6: 66."], "10 more changes only the tens digit.",
+      "Frame: “10 more than 56 is ___.”", "Build 56 with base 10. Add 1 rod.", "Writing 57 (1 more). Response: “10 more is 1 more ten.”", [BUN(56), HUND([56, 66])],
+      S(["Build 56. Add 1 rod. Count: 66."], ["Find 56 on a 100 square. Jump down 1 row: 66."], "“1 more ten. The ones stay.”", [BUN(66), HUND([56, 66])])),
+    W("In this box we find 2 × 9.", ["2 groups of 9.", "9 + 9.", "Write 18."], "2 × 9 is double 9.", "Frame: “Double 9 is ___.”", "Show 9 cubes twice.",
+      "Writing 11 (2 + 9). Response: “2 groups of 9: double 9.”", [EQ(2, 9), ARR(2, 9)],
+      S(["Make 2 towers of 9 cubes. Count all: 18."], ["Draw 2 rows of 9 dots."], "“9 and 9 is 18.”", [EQ(2, 9), ARR(2, 9)])),
+    W("In this box we add 63 and 29.", ["Ones: 3 + 9 = 12.", "Exchange 10 ones for 1 ten. Write 2.", "Tens: 6 + 2 + 1 = 9. Write 92."],
+      "12 ones is 1 ten and 2 ones, so the tens get 1 more.", "Frame: “12 ones is 1 ten and 2 ones.”", "Build both numbers with base 10.",
+      "Writing 812 or 82. Response: “12 ones: exchange 10 for 1 ten.”", [COL("+", 63, 29)],
+      S(["Build 63 and 29. Put the ones together: 12. Swap 10 for 1 rod.", "Count: 9 tens and 2 ones."], ["Draw sticks and dots. Circle 10 dots: 1 new ten. 92."],
+        "“10 ones make 1 ten.”", [BUN(92), COL("+", 63, 29)])),
+])

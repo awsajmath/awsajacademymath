@@ -15,8 +15,8 @@ GR = {"k": "grid", "cols": 10, "rows": 6}
 
 WARM4 = [
     calc("6 × 10 =", "60", "Multiply", "fluency"),
-    Wm(wq("Find the minutes from 2:45 to 3:10.", None, None) + fr("{B} minutes"), "25", "From 2:45 to 3:10 is ___ minutes.", "Time", "last week"),
-    dict(q='<p class="big">120 + 17</p>', a="137", slide="120 + 17 = ___", strand="Add", when="last term", calc=True),
+    Wm(wq("Count in 5s. Write the next number.", None, None) + fr("45, 50, {B}"), "55", "Count in 5s: 45, 50, ___", "Counting", "last week"),
+    dict(q='<p class="big">60 + 17</p>', a="77", slide="60 + 17 = ___", strand="Add", when="last term", calc=True),
     Wm(wq("Complete.", None, None) + fr("1 day = {B} hours"), "24", "1 day = ___ hours", "Time", "last week"),
 ]
 
@@ -182,3 +182,85 @@ attach(L, {
     ],
 })
 finish(L)
+
+
+# ---- 27 Nov (G2 gaps, half B): Visual / concrete support card on every problem; tools on every problem;
+# teacher wording and pre-loaded tools for each of the 4 warm-up boxes (defs/_g2b.py)
+from defs._g2b import S, sup, W as Wn, warm, NL, CV, PW, EQ, ARR, BUN, CLK, HUND, TABLE, CMP
+
+
+def _to_s(m, s):
+    tot = 60 * m + s
+    sixties = " + ".join(["60"] * m)
+    return S([f"Make {m} strip{'s' if m > 1 else ''} of 60 cubes (1 minute each)" + (f" and a strip of {s} cubes." if s else "."),
+              f"Count: {sixties}" + (f" + {s}" if s else "") + f" = {tot}."],
+             [f"Draw {m} bar{'s' if m > 1 else ''} of 60" + (f" and a short bar of {s}." if s else "."), f"The whole bar is {tot} seconds."],
+             "“Each minute is 60 seconds.”", [PW("?", [60] * m + ([s] if s else []), "seconds", answer=tot), CV("min-s", list(range(1, m + 1)))])
+
+
+def _watch(m, s):
+    return S(["Show a stopwatch. Point to the number before the dots: minutes.", f"Point to the number after the dots: seconds. {m} minute{'s' if m > 1 else ''} and {s} seconds."],
+             [f"Write {m:02d}:{s:02d}. Label the left part min and the right part s."], "“Minutes before the dots. Seconds after the dots.”",
+             [CV("min-s", list(range(1, m + 1))), NL(0, 60 * m + 60, 10, labels=[0, 60, 120, 180, 240][:m + 2], marks=[60 * m + s])])
+
+
+sup(L, {
+    "prereq": [
+        S(["Make rods of 10 cubes. Add one rod at a time.", "Count in 10s: 10, 20 ... 60."], ["Draw a number line in 10s. Jump on to 60."],
+          "“6 tens make 60.”", [NL(0, 60, 10, marks=[50, 60]), BUN(60)]),
+        S(["Build 60 with 6 rods. Build 60 more.", "Count all the rods: 12 tens = 120."], ["Draw 2 bars of 60 end to end: 120."],
+          "“6 tens and 6 tens is 12 tens.”", [PW("?", [60, 60], answer=120), BUN(120)]),
+        S(["Clap once: about 1 second.", "Sit still while a timer runs 1 minute. It is much longer."], ["Draw a tiny bar for 1 second and a long bar of 60 for 1 minute."],
+          "“1 minute is 60 seconds. 1 second is shorter.”", [CV("min-s", [1])]),
+    ],
+    "ido": [_watch(1, 40), _to_s(2, 17),
+            S(["Count out 75 cubes. Take out a strip of 60: 1 minute.", "15 cubes are left: 15 seconds."], ["Draw a bar of 75. Cut off 60. 15 is left."],
+              "“Take out 60 seconds. That is 1 minute.”", [PW(75, [60, 15], "seconds"), CV("min-s", [1])])],
+    "wedo": [
+        _to_s(1, 30),
+        S(["Change 1 minute and 23 seconds: 60 + 23 = 83 seconds.", "Make towers of 83 and 81 cubes (or bars). 83 is taller."], ["Draw 2 bars: 83 and 81. 83 is longer: >."],
+          "“Change to seconds. Then compare.”", [CMP("1 min 23 s", 83, "81 s", 81, "seconds"), CV("min-s", [1])]),
+        S(["Make strips of 60: 60, 120, 180 for 3 minutes.", "327 needs 5 strips of 60 (300) and 27 more."], ["Draw jumps of 60 on a number line: 60, 120, 180, 240, 300.", "Then 27 more to 327."],
+          "“3 minutes is only 180 seconds.”", [CV("min-s", [1, 2, 3, 4, 5]), NL(0, 360, 60, marks=[180, 300, 327])]),
+        S(["Act it out: run 3 short races with a timer.", "The fewest seconds finishes first."], ["All are 1 minute. Draw bars for the seconds: 3, 30, 40.", "The shortest bar is the fastest."],
+          "“Fastest means the shortest time.”", [TABLE(["minutes", "seconds"], ["Ali", "Sara", "Omar"], [[1, 40], [1, 3], [1, 30]], corner="Name")]),
+    ],
+    "youdo": [
+        S(["Count to 60 while a timer runs 1 minute.", "1 minute is 60 seconds."], ["Draw 1 bar labelled 60 seconds = 1 minute."], "“60 seconds make 1 minute.”",
+          [CV("min-s", [1, 2]), NL(0, 60, 10, marks=[60])]),
+        _watch(3, 25), _to_s(2, 0), _to_s(4, 42),
+        S(["Count out 100 cubes. Take out a strip of 60.", "40 are left: 1 minute and 40 seconds."], ["Draw a bar of 100. Cut off 60. 40 is left."],
+          "“Take out 60 seconds: that is 1 minute.”", [PW(100, [60, 40], "seconds"), CV("min-s", [1])]),
+        S(["Change 1 minute and 34 seconds: 60 + 34 = 94 seconds.", "Bars of 89 and 94: 94 is longer."], ["Draw 2 bars: 89 and 94. 89 is shorter: <."],
+          "“Change to seconds. Then compare.”", [CMP("89 s", 89, "1 min 34 s", 94, "seconds"), CV("min-s", [1])]),
+        S(["Change 2 minutes and 10 seconds: 60 + 60 + 10 = 130.", "Compare 137 and 130: 137 is longer by 7."], ["Draw bars of 137 and 130. The gap is 7."],
+          "“Change to seconds. Then compare.”", [CMP("2 min 10 s", 130, "137 s", 137, "seconds", answer=7), CV("min-s", [1, 2])]),
+        S(["Run a short race with 2 children and a timer.", "The winner stops the clock first: fewer seconds."], ["Draw 2 time bars. The shorter bar is the winner."],
+          "“The winner takes the least time.”", [CMP("winner", 50, "second", 70, "seconds")]),
+    ],
+    "exit": [_to_s(2, 17),
+             S(["Make strips of 60 cubes: 5 strips is 300.", "27 more: 327 = 5 minutes and 27 seconds."], ["Jump in 60s on a number line to 300, then 27 more."],
+               "“How many 60s fit in 327?”", [CV("min-s", [1, 2, 3, 4, 5]), NL(0, 360, 60, marks=[300, 327])])],
+})
+
+warm(L, [
+    Wn("In this box we find 6 × 10.", ["6 groups of 10.", "Count in 10s: 10, 20 ... 60.", "Write 60."],
+       "6 × 10 is 6 tens: 60.", "Frame: “6 tens is ___.”", "Give 6 rods of 10 cubes.",
+       "Writing 16 (6 + 10). Response: “6 groups of 10. Count in 10s.”", [BUN(60), EQ(6, 10)],
+       S(["Lay out 6 rods of 10.", "Count in 10s: 10, 20 ... 60."], ["Draw 6 sticks. Write 10, 20 ... 60."], "“6 tens is 60.”", [BUN(60)])),
+    Wn("In this box we count in 5s.", ["Say the numbers: 45, 50.", "Each time add 5.", "Next is 55."],
+       "Counting in 5s on the clock: each number is 5 more.", "Frame: “After 50 comes ___.”", "Point to the 5-minute marks on a clock.",
+       "Writing 51 (counting in 1s). Response: “We count in 5s. 50 and 5 more.”", [NL(30, 60, 5, marks=[55]), CLK("3:55", digital=False, hands=True)],
+       S(["Move the long hand of a toy clock round: 45, 50, 55 minutes."], ["Draw a number line in 5s. Jump from 50 to 55."],
+         "“5 more each time.”", [NL(30, 60, 5, marks=[45, 50, 55]), CLK("3:55", digital=False, hands=True)])),
+    Wn("In this box we add 60 and 17.", ["60 is 6 tens.", "17 is 1 ten and 7 ones.", "7 tens and 7 ones: 77."],
+       "Add the tens, then the ones.", "Frame: “6 tens and 1 ten is 7 tens.”", "Build 60 and 17 with base 10.",
+       "Writing 67. Response: “17 has 1 ten. Count all the tens.”", [BUN(77), HUND([60, 70, 77])],
+       S(["Build 60 with 6 rods. Add 1 rod and 7 cubes.", "Count: 7 tens and 7 ones."], ["Draw 6 sticks, then 1 stick and 7 dots.", "77."],
+         "“Tens with tens. Ones with ones.”", [BUN(77)])),
+    Wn("In this box we say how many hours are in 1 day.", ["A day is day time and night time.", "12 hours and 12 hours.", "Write 24."],
+       "1 day is 24 hours: the hour hand goes round the clock 2 times.", "Frame: “1 day = 24 hours.”", "Turn a clock hand round twice: 12, then 12 more.",
+       "Writing 12. Response: “12 for the day and 12 for the night.”", [CV("d-h", [1, 2])],
+       S(["Turn the hour hand round a clock 2 times.", "Count the hours: 12 and 12 more, 24."], ["Draw a time line: 12 day hours, 12 night hours."],
+         "“The hour hand goes round 2 times in a day.”", [CV("d-h", [1, 2]), PW(24, [12, 12], "hours")])),
+])

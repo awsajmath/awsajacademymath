@@ -20,9 +20,9 @@ L = dict(
     wrm="WRM Year 3 · Summer Block 1 · Step 6",
     student_intro="In this lesson we will solve fraction stories with a bar. We find one part. Then we find what the question asks.",
     warm4=[
-        C("3 × 6 =", "18", "Multiply", "fluency"),
+        C("5 × 6 =", "30", "Multiply", "fluency"),
         Wb(f'How many sides?{vis(poly(5, r=60))}{big(f"{BOX} sides")}', "5 sides", "How many sides does this shape have?", "Shapes", "last term"),
-        C("456 − 123 =", "333", "Subtract", "last month"),
+        C("56 − 23 =", "33", "Subtract", "last month"),
         Wb(f'Write the time.{vis(clock(4, 15, r=70))}{big(f"{BOX} : {BOX}")}', "4:15", "What time does the clock show?", "Time", "last month"),
     ],
     prereq=[
@@ -201,7 +201,7 @@ for p, g in zip(L["exit"], [
          tier2="No prompting.", watch="Answering 24 or 8. Note who treats 8 as one part or the whole.", reveals="Works back to the whole.", tools=[BAR_T(12, 3, 4)]),
 ]): p["g"] = g
 
-done(L, ["multiply facts", "2D shapes", "subtract 3-digit numbers", "time"],
+done(L, ["multiply facts", "2D shapes", "subtract 2-digit numbers", "time"],
      "Read the boxes aloud. Have a multiplication chart, shape cards, base 10 blocks and a real clock.",
      dict(intro="In this lesson we will solve fraction stories with a bar. We find one part. Then we find what the question asks.",
           point="All the parts together make the whole. If we know one part, we know them all, so the bar lets us find the part, the rest or the whole.",
@@ -209,3 +209,86 @@ done(L, ["multiply facts", "2D shapes", "subtract 3-digit numbers", "time"],
           student="“The whole is ___. One part is ___. The rest is ___ parts, so ___ × ___ = ___.” Choral, partner, alone.",
           tier2="Paper bar strips and counters. Draw the bar for every problem; label the ? first.",
           watch="Students who answer the part they found, not the part asked. Response: “Re-read. Point to the ?.”"))
+
+
+# ---- 27 Nov (G2 gaps, half B): Visual / concrete support card on every problem; tools on every problem;
+# teacher wording and pre-loaded tools for each of the 4 warm-up boxes (defs/_g2b.py)
+from defs._g2b import S, sup, W as Wn, warm, NL, EQ, ARR, BUN, PW, SHARE, FB, CNT, CLK, COL, SH2
+
+_N = {2: "halves", 3: "thirds", 4: "quarters", 5: "fifths", 8: "eighths"}
+
+
+def _rest(tot, d, n, what):
+    e = tot // d
+    left = d - n
+    return S([f"Count out {tot} counters for the {what}.", f"Share them into {d} equal groups: {e} in each.", f"{n} groups are used. {left} group{'s' if left > 1 else ''} left: {left * e}."],
+             [f"Draw a bar of {tot} in {d} equal parts of {e}.", f"Shade {n} parts. The rest is {left} part{'s' if left > 1 else ''}: {left * e}."],
+             "“Find 1 part first. Then count the parts that are left.”", [SHARE(tot, d, e), PW(tot, [n * e, "?"], answer=left * e), FB(d, n)])
+
+
+def _whole(left, d, spent, unit="dirhams"):
+    parts = d - spent
+    e = left // parts
+    return S([f"Make {left} {unit} with play coins. It is {parts} equal parts.", f"Share it into {parts} groups: {e} in each.", f"The whole is {d} parts: {d} × {e} = {d * e}."],
+             [f"Draw a bar in {d} equal parts. Label {parts} parts {left} together.", f"Each part is {e}. Write {e} in every part. Add."],
+             "“Find 1 part. Then find all the parts.”", [PW("?", [e * spent, left], answer=d * e), SHARE(d * e, d, e)])
+
+
+sup(L, {
+    "prereq": [
+        S(["Share 15 counters into 5 equal groups: 3 each.", "Take 3 groups: 9."], ["Draw a bar of 15 in 5 parts of 3. Shade 3 parts: 9."],
+          "“Divide by 5. Then take 3 parts.”", [SHARE(15, 5, 3), FB(5, 3)]),
+        S(["Fold a paper strip into 5 parts. Shade 3.", "Count the parts not shaded: 2 fifths."], ["Draw a bar in 5 parts. Shade 3. 2 parts are white."],
+          "“3 fifths and 2 fifths make the whole.”", [FB(5, 3)]),
+        S(["Share 10 rods (100) into 2 equal groups: 5 rods each.", "5 rods is 50."], ["Draw a bar of 100 in 2 equal parts of 50."], "“Half of 100 is 50.”",
+          [SHARE(100, 2, 50), BUN(100)]),
+    ],
+    "ido": [_rest(15, 5, 3, "balloons"),
+            S(["Lay out a 10 m rope (or 10 cubes) for the race.", "Split it into 5 equal parts: 2 each. 4 parts are run.", "1 part is left: 2 km."],
+              ["Draw a bar of 10 in 5 parts of 2. Shade 4 parts.", "1 part is left: 2."], "“Find 1 part. 1 part is left.”", [SHARE(10, 5, 2), PW(10, [8, "?"], answer=2)]),
+            _whole(40, 3, 1)],
+    "wedo": [_rest(32, 8, 7, "children"),
+             S(["Share 20 counters into 5 groups: 4 each.", "4 fifths is 4 groups: 16. 20 take away 1 fifth (4) is also 16."], ["Draw a bar of 20 in 5 parts. Shade 4. The white part is 4."],
+               "“4 fifths is the whole take away 1 fifth.”", [SHARE(20, 5, 4), FB(5, 4)]),
+             S(["Make a tower of cubes: 2 white (milk), 6 blue (water), 3 red (juice).", "Count all the cubes: 11. 3 are red."], ["Draw a bar of 11 parts. Shade 3 for juice."],
+               "“The whole is all 11 votes. 3 out of 11 chose juice.”", [FB(11, 3), CNT(11)]),
+             S(["Make 170 dh: 1 note of 100 and 7 coins of 10.", "Share the 100: 50 each. Share the 70: 35 each.", "50 + 35 = 85 each."],
+               ["Draw a bar of 170 split into 100 and 70.", "Halve each part: 50 and 35."], "“Split 170 into 100 and 70. Halve each part.”",
+               [SHARE(170, 2, 85), PW(170, [100, 70])])],
+    "youdo": [_rest(12, 4, 1, "dates"),
+              S(["Lay out 20 cubes for the 20 km walk. Split into 4 equal parts: 5 each.", "3 parts are walked. 1 part is left: 5 km."],
+                ["Draw a bar of 20 in 4 parts of 5. Shade 3. 1 part is left."], "“1 part is left: 5.”", [SHARE(20, 4, 5), PW(20, [15, "?"], answer=5)]),
+              S(["Share 10 counters into 5 groups: 2 each.", "3 groups is 6. 1 group is 2. 6 + 2 = 8."], ["Draw a bar of 10 in 5 parts. Shade 3, then 1 more: 4 parts, 8."],
+                "“3 fifths and 1 fifth make 4 fifths.”", [SHARE(10, 5, 2), FB(5, 4)]),
+              _rest(18, 3, 2, "cakes"),
+              S(["Share 8 counters into 4 groups. Take 3 and 1: all 4 groups, 8. True.", "Share 9 into 3 groups. Take 1 and 2: all 3 groups, 9, not 6. False."],
+                ["Draw each bar. Shade the parts. All parts shaded is the whole."], "“All the parts together make the whole amount.”", [FB(4, 3), FB(3, 2), SHARE(9, 3, 3)]),
+              _whole(30, 4, 1),
+              S(["Count 24 counters. Share into 4 groups: 6 each. Eat 1 group: 18 left.", "Share the 18 into 3 groups: 6 each. Give 1 group: 12 left."],
+                ["Draw a bar of 24 in 4 parts. Cross out 1.", "Draw a bar of 18 in 3 parts. Cross out 1. 12 is left."], "“Do one step at a time.”",
+                [SHARE(24, 4, 6), SHARE(18, 3, 6)]),
+              S(["Share 20 counters into 5 groups: 4 each.", "Take 2 groups (8) and 3 groups (12). All 5 groups: 20."], ["Draw a bar of 20 in 5 parts. Shade 2 red, 3 blue. No part is white."],
+                "“2 fifths and 3 fifths make 5 fifths: the whole.”", [FB(5, 2), SHARE(20, 5, 4)])],
+    "exit": [_rest(15, 5, 2, "cakes"), _whole(8, 3, 1)],
+})
+
+warm(L, [
+    Wn("In this box we find 5 × 6.", ["6 groups of 5.", "Count in 5s: 5, 10 ... 30.", "Write 30."],
+       "5 × 6 is 6 equal groups of 5.", "Frame: “6 groups of 5 is ___.”", "Count in 5s on fingers.",
+       "Writing 11 (5 + 6). Response: “× means groups. Count in 5s.”", [EQ(6, 5), ARR(6, 5)],
+       S(["Make 6 groups of 5 counters.", "Count in 5s: 5, 10 ... 30."], ["Draw 6 rows of 5 dots."], "“6 fives is 30.”", [ARR(6, 5)])),
+    Wn("In this box we count the sides.", ["Put a dot on one side.", "Count each side once.", "Stop at the dot: 5."],
+       "This shape has 5 straight sides: a pentagon.", "Frame: “It has ___ sides.”", "Trace each side with a finger.",
+       "Counting a side twice. Response: “Mark where you start.”", [SH2(["pentagon"])],
+       S(["Make the shape with 5 straws.", "Count the straws: 5."], ["Draw the shape. Tick each side."], "“5 sides.”", [SH2(["pentagon"])])),
+    Wn("In this box we subtract 23 from 56.", ["Ones: 6 − 3 = 3.", "Tens: 5 − 2 = 3.", "Write 33."],
+       "Subtract the ones, then the tens.", "Frame: “5 tens take away 2 tens is 3 tens.”", "Build 56 with base 10.",
+       "Writing 79 (added). Response: “The sign is minus. Take away.”", [COL("-", 56, 23)],
+       S(["Build 56. Take away 2 rods and 3 cubes.", "Count what is left: 33."], ["Draw 5 sticks and 6 dots. Cross out 2 sticks and 3 dots."],
+         "“Take away the ones, then the tens.”", [BUN(56), COL("-", 56, 23)])),
+    Wn("In this box we read the time.", ["The long hand points to 3: 15 minutes.", "The short hand is just past 4.", "Write 4:15."],
+       "Quarter past 4 is 4:15: 15 minutes past 4.", "Frame: “It is 4:15.”", "Use a real clock. Count in 5s to 3.",
+       "Writing 3:20 (reading the hands the wrong way). Response: “The short hand is the hour.”", [CLK("4:15", digital=True, hands=True)],
+       S(["Set a toy clock to 4 o’clock. Move the long hand to 3.", "Count in 5s: 5, 10, 15. 4:15."], ["Draw a clock. Shade the quarter from 12 to 3."],
+         "“15 minutes past 4 is 4:15.”", [CLK("4:15", digital=True, hands=True)])),
+])

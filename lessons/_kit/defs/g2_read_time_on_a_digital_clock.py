@@ -21,7 +21,7 @@ WARM4 = [
     calc("6 × 5 =", "30", "Multiply", "fluency"),
     Wm(wq("What time is it?", clock(4, 20, r=100), "{B} minutes past 4"), "20", "What time does the clock show?", "Time", "last week"),
     Wm(wq("Complete.", None, "45 + {B} = 60"), "15", "45 + ___ = 60", "Number bonds", "last month"),
-    dict(q='<p class="big">300 + 450</p>', a="750", slide="300 + 450 = ___", strand="Add 3-digit numbers", when="last term", calc=True),
+    dict(q='<p class="big">30 + 45</p>', a="75", slide="30 + 45 = ___", strand="Add tens", when="last term", calc=True),
 ]
 
 L = dict(
@@ -174,3 +174,74 @@ attach(L, {
           "Read aloud.", "Minute hand on 4. Note it.", reveals="Draws a digital time."),
     ],
 })
+
+
+# ---- 27 Nov (G2 gaps, half B): Visual / concrete support card on every problem; tools on every problem;
+# teacher wording and pre-loaded tools for each of the 4 warm-up boxes (defs/_g2b.py)
+from defs._g2b import S, sup, W as Wn, warm, NL, EQ, ARR, BUN, PW, CLK, HUND
+
+
+def _dig(t):
+    h, m = t.split(":")
+    mm = int(m)
+    return S([f"Set a toy clock to {t}: short hand just past {h}, long hand on the {mm // 5 if mm % 5 == 0 else 'mark for ' + str(mm)}.",
+              f"Count the minutes in 5s from 12: {mm} minutes past {h}.", f"Write the hour, then 2 digits for the minutes: {t}."],
+             [f"Draw a digital box: {h} : {m}.", "Hours on the left. Minutes on the right."], f"“{mm} minutes past {h} is {t}.”",
+             [CLK(t, digital=True, hands=True), NL(0, 60, 5, marks=[mm])])
+
+
+def _draw(t):
+    h, m = t.split(":")
+    mm = int(m)
+    return S([f"Read {t}: {mm} minutes past {h}.", f"Count in 5s round a toy clock to {mm}: the long hand points to {mm // 5}.",
+              f"Put the short hand just past {h}, a bit more than half way to the next number." if mm > 30 else f"Put the short hand just past {h}."],
+             [f"Draw the long hand to {mm // 5}. Draw a short hand between {h} and {int(h) % 12 + 1}."], "“Long hand: minutes. Short hand: hours.”",
+             [CLK(t, digital=True, hands=True)])
+
+
+sup(L, {
+    "prereq": [
+        S(["Set a toy clock: long hand on 3, short hand just past 9.", "A quarter of the way round: quarter past 9."], ["Draw a clock. Shade the quarter from 12 to 3."],
+          "“Long hand on 3: quarter past.”", [CLK("9:15", digital=False, hands=True)]),
+        S(["Turn the long hand once round a clock.", "Count the minutes in 5s: 5, 10 ... 60."], ["Draw a clock. Write 5, 10 ... 60 round it."],
+          "“Once round is 60 minutes: 1 hour.”", [CLK("12:00", digital=False, hands=True), NL(0, 60, 5, marks=[60])]),
+        S(["Put 60 cubes in 6 rods. Take away 5 cubes.", "55 are left."], ["Jump back 5 from 60 on a number line: 55."], "“60 take away 5 is 55.”",
+          [NL(50, 60, marks=[55], jumps=[[60, 55, "−5"]])]),
+    ],
+    "ido": [_dig("3:20"), _dig("8:07"), _dig("5:55")],
+    "wedo": [_dig("11:30"), _dig("6:45"), _draw("10:40"),
+             S(["Set a toy clock to 20 past 4.", "The hour goes first: 4. Then the minutes: 20. 4:20."], ["Draw a digital box: 4 : 20.", "Label: hour, minutes."],
+               "“Hour first, then minutes.”", [CLK("4:20", digital=True, hands=True)])],
+    "youdo": [_dig("7:10"), _dig("2:30"),
+              S(["Read the digital clock: 9:15.", "9 is the hour. 15 is the minutes past: 15 minutes past 9."], ["Draw a clock with the long hand on 3."],
+                "“The number after the dots is minutes past.”", [CLK("9:15", digital=True, hands=True)]),
+              _dig("1:05"), _dig("10:50"), _draw("4:25"),
+              S(["Set a toy clock to 6:35. Hold it by each picture.", "A and B match. C shows 7:35. D shows 7:25."], ["Write the time under each clock. Circle the 6:35s."],
+                "“Check the hour and the minutes.”", [CLK("6:35", digital=True, hands=True), CLK("7:35", digital=True, hands=True)]),
+              S(["Set a toy clock to 5 minutes to 6.", "It is not yet 6: still in the 5 o’clock hour.", "60 − 5 = 55: 5:55."],
+                ["Jump back 5 from 60 on a number line: 55.", "Write 5:55."], "“5 minutes to 6 is 55 minutes past 5.”",
+                [CLK("5:55", digital=True, hands=True), NL(50, 60, marks=[55], jumps=[[60, 55, "−5"]])])],
+    "exit": [_dig("9:45"), _draw("10:40")],
+})
+
+warm(L, [
+    Wn("In this box we find 6 × 5.", ["6 groups of 5.", "Count in 5s: 5, 10 ... 30.", "Write 30."],
+       "6 × 5 is 6 equal groups of 5.", "Frame: “6 groups of 5 is ___.”", "Count in 5s on fingers.",
+       "Writing 11 (6 + 5). Response: “× means groups. Count in 5s.”", [EQ(6, 5), ARR(6, 5)],
+       S(["Make 6 groups of 5 counters.", "Count in 5s: 5, 10 ... 30."], ["Draw 6 rows of 5 dots."], "“6 fives is 30.”", [ARR(6, 5)])),
+    Wn("In this box we read minutes past 4.", ["The long hand points to 4.", "Count in 5s from 12: 5, 10, 15, 20.", "20 minutes past 4."],
+       "Each number on the clock is 5 more minutes.", "Frame: “It is ___ minutes past 4.”", "Point to each number as you count in 5s.",
+       "Writing 4 (the number it points to). Response: “Count the minutes in 5s.”", [CLK("4:20", digital=False, hands=True)],
+       S(["Move the long hand of a toy clock from 12 to 4.", "Count in 5s as it moves: 20."], ["Draw a clock. Write 5, 10, 15, 20 by the numbers 1 to 4."],
+         "“Count in 5s round the clock.”", [CLK("4:20", digital=False, hands=True), NL(0, 60, 5, marks=[20])])),
+    Wn("In this box we find the bond to 60.", ["Start at 45.", "Count on in 5s to 60: 50, 55, 60.", "That is 15."],
+       "Count on from 45 to 60 to find the missing part.", "Frame: “45 and ___ make 60.”", "Use a number line from 40 to 60.",
+       "Writing 25. Response: “Count on to 60, not 70.”", [NL(40, 60, 5, jumps=[[45, 60, "+15"]]), PW(60, [45, "?"], answer=15)],
+       S(["Put a counter on 45. Hop in 5s to 60: 3 hops.", "3 fives is 15."], ["Draw a bar of 60. Mark 45. The rest is 15."], "“Count on to 60.”",
+         [NL(40, 60, 5, jumps=[[45, 50, "+5"], [50, 55, "+5"], [55, 60, "+5"]]), PW(60, [45, "?"], answer=15)])),
+    Wn("In this box we add 30 and 45.", ["30 is 3 tens.", "45 is 4 tens and 5 ones.", "7 tens and 5 ones: 75."],
+       "Add the tens, then the ones.", "Frame: “3 tens and 4 tens is 7 tens.”", "Build both numbers with base 10.",
+       "Writing 48 (30 as 3). Response: “30 is 3 tens.”", [BUN(75), HUND([45, 55, 65, 75])],
+       S(["Build 45. Add 3 rods. Count in 10s: 55, 65, 75."], ["Find 45 on a 100 square. Jump down 3 rows: 75."], "“Only the tens change.”",
+         [BUN(75), HUND([45, 55, 65, 75])])),
+])

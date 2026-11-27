@@ -199,3 +199,68 @@ attach(L, {
     ],
 })
 finish(L)
+
+
+# ---- 27 Nov (G2 gaps, half B): Visual / concrete support card on every problem; tools on every problem;
+# teacher wording and pre-loaded tools for each of the 4 warm-up boxes (defs/_g2b.py)
+from defs._g2b import S, sup, W as Wn, warm, NL, EQ, ARR, BUN, CMP, SHARE, CUBES, FB, MONEY, COL, TF
+
+_T = {2: "twice", 3: "3 times", 4: "4 times", 5: "5 times", 6: "6 times"}
+
+
+def _sc(a, k, an, bn, unit=None):
+    b = a * k
+    return S([f"Make a tower of {a} cubes for {an}.", f"Make {k} towers of {a} for {bn}. Push them together: {b}."],
+             [f"Draw a bar of {a} for {an}.", f"Draw {k} bars of {a} end to end for {bn}: {k} × {a} = {b}."], f"“{_T[k]} as many means {k} lots of {a}.”",
+             [CMP(an, a, bn, b, unit, answer=b), CUBES([a] * k)])
+
+
+def _howmany(a, b, an, bn):
+    k = b // a
+    return S([f"Make a tower of {a} cubes ({an}) and a tower of {b} ({bn}).", f"How many towers of {a} fit in {b}? {k}."],
+             [f"Draw a bar of {b}. Mark it in parts of {a}.", f"Count the parts: {k}."], f"“{b} is {k} times {a}.”",
+             [CMP(an, a, bn, b, answer=k), CUBES([a] * k)])
+
+
+sup(L, {
+    "prereq": [
+        S(["Make 2 groups of 5 counters. Count: 10."], ["Draw 2 rows of 5 dots."], "“2 groups of 5 is 10.”", [EQ(2, 5)]),
+        S(["Make 3 rods of 10. Count in 10s: 30."], ["Draw 3 sticks. Write 10, 20, 30."], "“3 groups of 10 is 30.”", [EQ(3, 10), BUN(30)]),
+        S(["Fold a strip into 3 equal parts.", "Count the parts: 3."], ["Draw a bar. Split it into 3 equal parts."], "“3 equal parts.”", [FB(3, 0)]),
+    ],
+    "ido": [_sc(3, 2, "Teddy", "Alex"), _sc(10, 3, "Annie", "Ron"), _howmany(3, 9, "yellow", "red")],
+    "wedo": [_howmany(4, 16, "spotty", "plain"), _sc(3, 4, "purple", "pink"),
+             S(["Make 1 cube for girls. Make 3 cubes for boys.", "Boys is 3 of the girls’ cube: 3 times as many."], ["Look at each bar model: is the boys bar 3 equal girls bars?"],
+               "“3 times as many: 3 equal bars.”", [CMP("girls", 1, "boys", 3, answer=3), CUBES([1, 1, 1])]),
+             S(["Make a tower of 6. Make 2 towers of 6 for twice: 12.", "Tiny made 6 + 2 = 8. That is 2 more, not twice."], ["Draw a bar of 6. Draw 2 bars of 6: 12."],
+               "“Twice means 2 lots of 6, not 2 more.”", [CMP("6", 6, "twice", 12, answer=12), CUBES([6, 6])])],
+    "youdo": [_howmany(2, 6, "cats", "dogs"), _sc(5, 2, "red", "blue", "m"), _sc(4, 3, "Sam", "Lee"), _sc(8, 5, "red", "blue", "m"), _sc(4, 5, "Ron", "Esther"),
+              S(["Make a tower of 4. Make 3 towers of 4: 12."], ["Draw 3 bars of 4 end to end: 12."], "“3 times 4 is 3 lots of 4: 12.”",
+                [CMP("4", 4, "3 times", 12, answer=12), CUBES([4, 4, 4])]),
+              S(["Make a tower of 10 for Annie. Make 3 towers of 10 for Ron: 30.", "Line them up: Ron has 2 more towers, 20 more."], ["Draw 1 bar of 10 and 3 bars of 10. The extra part is 20."],
+                "“First find Ron’s. Then find the difference.”", [CMP("Annie", 10, "Ron", 30, answer=20), CUBES([10, 10, 10])]),
+              S(["Ron is 1 tower. Amir is 2 towers the same size. That is 3 towers.", "Share 24 cubes into 3 towers: 8 each. Amir has 2 towers: 16."],
+                ["Draw 1 bar for Ron and 2 bars for Amir. Write 24 over all 3.", "Each bar is 8."], "“3 equal parts make 24.”", [SHARE(24, 3, 8), CUBES([8, 8, 8])])],
+    "exit": [_sc(5, 6, "Ron", "Esther"),
+             S(["Make a tower of 4. Make 3 towers of 4: 12.", "7 is 4 + 3: that is 3 more, not 3 times."], ["Draw 3 bars of 4 end to end: 12."],
+               "“3 times means 3 lots.”", [CMP("4", 4, "3 times", 12, answer=12), CUBES([4, 4, 4])])],
+})
+
+warm(L, [
+    Wn("In this box we find 5 × 3.", ["3 groups of 5.", "Count in 5s: 5, 10, 15.", "Write 15."], "5 × 3 is 3 equal groups of 5.", "Frame: “3 groups of 5 is ___.”",
+       "Hold up 3 hands. Count the fingers in 5s.", "Writing 8 (5 + 3). Response: “× means groups.”", [EQ(3, 5), ARR(3, 5)],
+       S(["Make 3 groups of 5 counters. Count in 5s."], ["Draw 3 rows of 5 dots."], "“3 fives is 15.”", [ARR(3, 5)])),
+    Wn("In this box we double 15.", ["Double means 2 lots of 15.", "Double 10 is 20. Double 5 is 10.", "20 + 10 = 30."], "Double the tens, double the ones, then add.",
+       "Frame: “Double 15 is ___.”", "Build 15 twice with base 10.", "Writing 17 (15 + 2). Response: “Double is 15 + 15.”", [BUN(30), CUBES([15, 15])],
+       S(["Build 15 with base 10. Build another 15.", "Count: 2 tens and 10 ones = 30."], ["Draw 15 twice: sticks and dots. Count all: 30."], "“15 and 15 is 30.”", [BUN(30)])),
+    Wn("In this box we count the money.", ["Start with the biggest coin.", "Count on, coin by coin.", "Write 60 dirhams."],
+       "Count the biggest coins first, then count on.", "Frame: “There are ___ dirhams.”", "Real coins. Touch each one as you count.",
+       "Writing the number of coins. Response: “Read the value on each coin.”", [MONEY(coins=[25, 25, 10])],
+       S(["Lay out the coins from biggest to smallest.", "Count on: 25, 50, 60."], ["Draw the coins. Jump on a number line."], "“Big coins first. Count on.”",
+         [MONEY(coins=[25, 25, 10]), NL(0, 60, 5, marks=[25, 50, 60])])),
+    Wn("In this box we subtract 28 from 63.", ["Ones: 3 take 8? Not enough.", "Exchange 1 ten: 13 − 8 = 5.", "Tens: 5 − 2 = 3. Write 35."],
+       "When there are not enough ones, exchange 1 ten for 10 ones.", "Frame: “I exchange 1 ten for 10 ones.”", "Build 63 with base 10.",
+       "Writing 45 (8 − 3). Response: “We take 8 from 3: not enough. Exchange.”", [COL("-", 63, 28)],
+       S(["Build 63. Swap 1 rod for 10 cubes.", "Take away 2 rods and 8 cubes. 35 is left."], ["Draw 6 sticks and 3 dots. Cross out 1 stick, draw 10 dots."],
+         "“Not enough ones: exchange a ten.”", [BUN(63), COL("-", 63, 28)])),
+])
