@@ -1431,6 +1431,17 @@
    "ccss": "2.MD.C.8"
   },
   {
+   "id": "G2_Add_two_numbers_across_a_10",
+   "grade": "G2",
+   "title": "Add two numbers (across a 10)",
+   "path": "lessons/g2-add-two-numbers-across-a-10/",
+   "sheet": "lessons/g2-add-two-numbers-across-a-10/sheet.pdf",
+   "extra": "lessons/g2-add-two-numbers-across-a-10/extra.pdf",
+   "slides": 21,
+   "wrm": "WRM Year 3 · Autumn Block 2 · Step 13",
+   "ccss": "2.NBT.B.7"
+  },
+  {
    "id": "G2_Add_two_numbers_across_a_100",
    "grade": "G2",
    "title": "Add two numbers (across a 100)",
@@ -1438,6 +1449,17 @@
    "sheet": "lessons/g2-add-two-numbers-across-a-100/sheet.pdf",
    "slides": 17,
    "wrm": "WRM Year 3 · Autumn Block 2 · Step 14",
+   "ccss": "2.NBT.B.7"
+  },
+  {
+   "id": "G2_Add_two_numbers_no_exchange",
+   "grade": "G2",
+   "title": "Add two numbers (no exchange)",
+   "path": "lessons/g2-add-two-numbers-no-exchange/",
+   "sheet": "lessons/g2-add-two-numbers-no-exchange/sheet.pdf",
+   "extra": "lessons/g2-add-two-numbers-no-exchange/extra.pdf",
+   "slides": 22,
+   "wrm": "WRM Year 3 · Autumn Block 2 · Step 11",
    "ccss": "2.NBT.B.7"
   },
   {
@@ -1494,6 +1516,17 @@
    "slides": 19,
    "wrm": "WRM Year 3 · Spring Block 3 · Step 2",
    "ccss": "3.NF.A.1, 3.NF.A.3.D"
+  },
+  {
+   "id": "G2_Compare_angles",
+   "grade": "G2",
+   "title": "Compare angles",
+   "path": "lessons/g2-compare-angles/",
+   "sheet": "lessons/g2-compare-angles/sheet.pdf",
+   "extra": "lessons/g2-compare-angles/extra.pdf",
+   "slides": 21,
+   "wrm": "WRM Year 3 · Summer Block 4 · Step 3",
+   "ccss": "2.G.A.1"
   },
   {
    "id": "G2_Compare_capacity_and_volume",
@@ -1693,6 +1726,17 @@
    "ccss": "2.MD.D.10"
   },
   {
+   "id": "G2_Draw_polygons",
+   "grade": "G2",
+   "title": "Draw polygons",
+   "path": "lessons/g2-draw-polygons/",
+   "sheet": "lessons/g2-draw-polygons/sheet.pdf",
+   "extra": "lessons/g2-draw-polygons/extra.pdf",
+   "slides": 17,
+   "wrm": "WRM Year 3 · Summer Block 4 · Step 8",
+   "ccss": "2.G.A.1"
+  },
+  {
    "id": "G2_Equivalent_capacities_and_volumes_litres_and_millilitres",
    "grade": "G2",
    "title": "Equivalent capacities and volumes (litres and millilitres)",
@@ -1748,6 +1792,17 @@
    "ccss": "2.MD.A.1, 4.MD.A.1"
   },
   {
+   "id": "G2_Equivalent_masses_kilograms_and_grams",
+   "grade": "G2",
+   "title": "Equivalent masses (kilograms and grams)",
+   "path": "lessons/g2-equivalent-masses-kilograms-and-grams/",
+   "sheet": "lessons/g2-equivalent-masses-kilograms-and-grams/sheet.pdf",
+   "extra": "lessons/g2-equivalent-masses-kilograms-and-grams/extra.pdf",
+   "slides": 24,
+   "wrm": "WRM Year 3 · Spring Block 4 · Step 4",
+   "ccss": "2.NBT.B.7, 3.MD.A.2"
+  },
+  {
    "id": "G2_Estimate_answers",
    "grade": "G2",
    "title": "Estimate answers",
@@ -1779,6 +1834,17 @@
    "slides": 22,
    "wrm": "WRM Year 3 · Autumn Block 1 · Step 9",
    "ccss": "2.NBT.B.8"
+  },
+  {
+   "id": "G2_Find_change",
+   "grade": "G2",
+   "title": "Find change (riyals and dirhams)",
+   "path": "lessons/g2-find-change-us-dollars-cents/",
+   "sheet": "lessons/g2-find-change-us-dollars-cents/sheet.pdf",
+   "extra": "lessons/g2-find-change-us-dollars-cents/extra.pdf",
+   "slides": 17,
+   "wrm": "WRM Year 3 · Summer Block 2 · Step 5",
+   "ccss": "1.OA.A.1, 2.MD.C.8"
   },
   {
    "id": "G2_Flexible_partitioning_of_numbers_to_1000",
@@ -1957,6 +2023,17 @@
    "ccss": "2.MD.A.3"
   },
   {
+   "id": "G2_Measure_capacity_and_volume_in_litres_and_millilitres",
+   "grade": "G2",
+   "title": "Measure capacity and volume in litres and millilitres",
+   "path": "lessons/g2-measure-capacity-and-volume-in-litres-and-millilitres/",
+   "sheet": "lessons/g2-measure-capacity-and-volume-in-litres-and-millilitres/sheet.pdf",
+   "extra": "lessons/g2-measure-capacity-and-volume-in-litres-and-millilitres/extra.pdf",
+   "slides": 21,
+   "wrm": "WRM Year 3 · Spring Block 4 · Step 8",
+   "ccss": "2.MD.B.6, 3.MD.A.2"
+  },
+  {
    "id": "G2_Measure_capacity_and_volume_in_millilitres",
    "grade": "G2",
    "title": "Measure capacity and volume in millilitres",
@@ -1999,6 +2076,17 @@
    "slides": 18,
    "wrm": "Custom CCSS lesson · #16",
    "ccss": "2.MD.D.9"
+  },
+  {
+   "id": "G2_Measure_mass_in_grams",
+   "grade": "G2",
+   "title": "Measure mass in grams",
+   "path": "lessons/g2-measure-mass-in-grams/",
+   "sheet": "lessons/g2-measure-mass-in-grams/sheet.pdf",
+   "extra": "lessons/g2-measure-mass-in-grams/extra.pdf",
+   "slides": 19,
+   "wrm": "WRM Year 3 · Spring Block 4 · Step 2",
+   "ccss": "3.MD.A.2"
   },
   {
    "id": "G2_Measure_mass_in_kilograms_and_grams",
