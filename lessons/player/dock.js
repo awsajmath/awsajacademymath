@@ -66,7 +66,10 @@
       // in the column the dock sets the size: the popup's screen-height limits (player.js keepIn) do not apply
       const bd = p.querySelector('.pb2'); p.style.maxHeight = 'none'; p.style.maxWidth = 'none'; if (bd) bd.style.maxHeight = 'none';
       const ph = p.querySelector('.ph'), hh = ph ? ph.offsetHeight : 0, mb = ph ? parseFloat(ph.style.marginBottom) || 0 : 0;
-      return { p, hh, w: p.offsetWidth || 300, h: Math.max(20, (p.offsetHeight || 200) - mb - hh) }; });
+      // the tool's own width, without the title bar (it is drawn at full size over the column's width, and wraps)
+      let w = p.offsetWidth || 300;
+      if (ph) { const d = ph.style.display; ph.style.display = 'none'; w = Math.max(160, p.offsetWidth || w); ph.style.display = d; }
+      return { p, hh, w, h: Math.max(20, (p.offsetHeight || 200) - mb - hh) }; });
     const n = list.length, room = availH - GAP * (n - 1) - size.reduce((a, s) => a + s.hh, 0);
     // share the height: panels that need less than an even share (a folded panel, a small timer) keep only what they need
     let free = size.slice(), left = room, share;
@@ -85,7 +88,7 @@
     const gap = n > 1 ? Math.max(GAP, (availH - used) / (n - 1)) : 0;   // 2 panels: top and bottom; 3+: even gaps
     const colLeft = st.side === 'l' ? GAP : vw - guideW() - GAP - W;
     let y = y0;
-    const items = size.map(s => { const it = { p: s.p, s: s.s, x: Math.round(colLeft + (W - s.w * s.s) / 2), y: Math.round(y) }; y += s.h * s.s + s.hh + gap; return it; });
+    const items = size.map(s => { const it = { p: s.p, s: s.s, w: s.w, x: Math.round(colLeft + (W - s.w * s.s) / 2), y: Math.round(y) }; y += s.h * s.s + s.hh + gap; return it; });
     return { W, items };
   }
   // the width the slide must leave free on the dock's side (column + its two gaps); 0 when nothing is docked
@@ -127,7 +130,7 @@
         const p = it.p; p.dataset.docked = '1';
         p.style.transformOrigin = '0 0'; p.style.transform = it.s === 1 ? '' : `scale(${it.s.toFixed(4)})`;
         p.style.left = it.x + 'px'; p.style.top = it.y + 'px';
-        fullBar(p, it.s);
+        fullBar(p, it.s, it.w);
       });
       const R = P.W ? P.W + 2 * GAP : 0, g = guideW();
       body.classList.toggle('dock-on', R > 0);
@@ -157,10 +160,12 @@
   }
   // a docked panel is scaled down as a whole: its title bar is scaled back up (and given room), so the window's
   // buttons stay at full size whatever the size of the tool
-  function fullBar(p, sc) {
+  function fullBar(p, sc, w0) {
     const ph = p.querySelector('.ph'); if (!ph) return;
-    if (!(sc < 0.999)) { ph.style.transform = ''; ph.style.transformOrigin = ''; ph.style.width = ''; ph.style.marginBottom = ''; return; }
-    const w = (p.clientWidth || p.offsetWidth) * sc;
+    if (!w0) { ph.style.transform = ''; ph.style.transformOrigin = ''; ph.style.width = ''; ph.style.marginBottom = ''; return; }
+    const inner = Math.max(40, w0 - 4);                      // the panel's width inside its 2 px border
+    if (!(sc < 0.999)) { ph.style.transform = ''; ph.style.transformOrigin = ''; ph.style.marginBottom = ''; ph.style.boxSizing = 'border-box'; ph.style.width = Math.round(inner) + 'px'; return; }
+    const w = inner * sc;
     ph.style.transformOrigin = '0 0'; ph.style.transform = `scale(${(1 / sc).toFixed(4)})`; ph.style.width = Math.round(w) + 'px';
     ph.style.boxSizing = 'border-box'; ph.style.marginBottom = (ph.offsetHeight * (1 / sc - 1)).toFixed(1) + 'px';
   }
@@ -168,7 +173,7 @@
     panels().forEach(p => {
       const h = home[p.id];
       if (h) { p.style.left = h.left; p.style.top = h.top; }
-      p.style.transform = ''; p.style.transformOrigin = ''; delete p.dataset.docked; fullBar(p, 1);
+      p.style.transform = ''; p.style.transformOrigin = ''; delete p.dataset.docked; fullBar(p, 1, 0);
     });
     Object.keys(home).forEach(k => delete home[k]);
   }
