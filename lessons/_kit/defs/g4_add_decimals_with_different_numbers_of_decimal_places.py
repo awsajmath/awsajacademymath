@@ -9,7 +9,7 @@ from defs._yb68_dec import (N, attach, finish_warm, guide, gd, big, fr, frs, pic
                             wrong_cols, PVC, PVC3, PVT)
 
 WARM4 = [
-    calc("7 × 12 =", "84", "Multiplication facts", "fluency"),
+    calc("7 × 8 =", "56", "Multiplication facts", "fluency"),
     calc("1.2 − 0.5 =", "0.7", "Subtract decimals across 1", "last week"),
     Wm(wq("Round 12.5 to the nearest whole number.") + fr("{B}"), "13", "Round 12.5 to the nearest whole number.", "Rounding decimals", "last month"),
     Wm(wq("A square has sides of 9 cm. Find the perimeter.") + fr("{B} cm"), "36 cm", "A square has sides of 9 cm. Find the perimeter.",
@@ -60,11 +60,11 @@ L = dict(
         dict(stars=2, prompt="A bus drives 72.5 km. Then it drives 103.64 km. Find the total distance.", work=fr("{B} km"), a="176.14 km", multistep=True),
         dict(stars=3, prompt="Here are 4 number cards: 3.8, 4.19, 0.72, 11.46. Add 2 cards to make the greatest total.",
              work=frs("{B} + {B}", "= {B}"), a="11.46 + 4.19 = 15.65", multistep=True),
-        dict(stars=3, prompt="Find the missing digits.", work=fr("{S}4.3 + 1{S}.37 = 39.67"), a="24.3 + 15.37 = 39.67 (2 and 5)", multistep=True),
+        dict(stars=3, wide=True, prompt="Find the missing digits.", work=frs("{S}4.3 + 1{S}.37", "= 39.67"), a="24.3 + 15.37 = 39.67 (2 and 5)", multistep=True),
     ],
     exit=[
-        dict(wide=True, prompt="Add. Use the column method.", svg=col("2.36", "1.9"), work=fr("2.36 + 1.9 = {B}"), a="4.26"),
-        dict(wide=True, prompt="Add. Use the column method.", svg=col("0.59", "11.9", span=(1, -2)), work=fr("0.59 + 11.9 = {B}"), a="12.49"),
+        dict(prompt="Add. Use the column method.", svg=col("2.36", "1.9"), work=fr("2.36 + 1.9 = {B}"), a="4.26"),
+        dict(prompt="Add. Use the column method.", svg=col("0.59", "11.9", span=(1, -2)), work=fr("0.59 + 11.9 = {B}"), a="12.49"),
     ],
 )
 L["student_intro"] = "In this lesson we will add decimals with different numbers of decimal places. We line up the points and write a placeholder 0."
@@ -154,19 +154,19 @@ attach(L, {
           ["Write 1.730.", "Thousandths first.", "Exchange twice."], "Frame: “1.73 is the same as 1.730.”",
           "Place value chart with thousandths.", "Writing 7.64 or 2.3211. Response: “Points in 1 column.”",
           tell="“The bigger number is not the one with more digits.”", tools=[PVC3(0.591)]),
-        N("In this problem we add 3 numbers.", "3.200 + 1.840 + 0.931: 1, 7, 15 tenths exchange, 5. 5.971.",
+        N("In this problem we add 3 numbers.", "3.200 + 1.840 + 0.931: 1 thousandth, 7 hundredths, 19 tenths: write 9, exchange; 3 + 1 + 0 + 1 = 5 ones. 5.971.",
           ["Write 0s: 3.200 and 1.840.", "Add each place.", "Exchange at 10."], "Frame: “I write placeholders so all 3 line up.”",
           "Add 2 numbers first, then the third.", "Lining up on the right. Response: “Points under points.”",
           tell="“All 3 points in 1 column.”", tools=[PVC3(3.2)]),
         N("In this problem we add 2 distances.", "72.5 + 103.64: 72.50 + 103.64 = 176.14 km.", ["Write 72.50.", "Points in 1 column.", "Add: 176.14 km."],
           "Frame: “The bus drives ___ km.”", "1 digit in each grid square; tens and hundreds too.", "Writing 110.89 (lined up on the right). Response: “Line up the points.”",
-          tell="“Write the unit: km.”", tools=[{"k": "grid"}]),
+          tell="“Write the unit: km.”", tools=[{"k": "column", "op": "+", "a": "103.64", "b": "72.5"}]),
         N("In this problem we make the greatest total.", "The 2 greatest numbers give the greatest total: 11.46 and 4.19. 11.46 + 4.19 = 15.65.",
-          ["1. Order the cards: 11.46 is greatest, then 4.19.", "2. Add them in columns.", "3. 15.65."], "Frame: “The 2 greatest numbers are ___ and ___.”",
+          ["Order the cards: 11.46 is greatest, then 4.19.", "Add them in columns.", "15.65."], "Frame: “The 2 greatest numbers are ___ and ___.”",
           "Put the 4 cards on a number line from 0 to 12.", "Choosing 0.72 because it has more digits. Response: “Look at the ones first.”",
           tell="“Step 1: find the 2 greatest. Step 2: add.”"),
         N("In this problem we find missing digits.", "Hundredths: 7. Tenths: 3 + 3 = 6. Ones: 4 + ? = 9, so 5. Tens: ? + 1 = 3, so 2. 24.3 + 15.37 = 39.67.",
-          ["1. Line up the points.", "2. Work one place at a time.", "3. Check: 24.30 + 15.37 = 39.67."], "Frame: “___ + ___ = 9, so the digit is ___.”",
+          ["Line up the points.", "Work one place at a time.", "Check: 24.30 + 15.37 = 39.67."], "Frame: “___ + ___ = 9, so the digit is ___.”",
           "Write both numbers in a place value chart with empty boxes.", "Writing 3 for the ones (adds, does not find the missing part). Response: “4 + what = 9?”",
           tell="“Work 1 place at a time. Check by adding.”"),
     ],
@@ -177,3 +177,108 @@ attach(L, {
           "Read the question aloud.", "Read aloud.", "Writing 1.78 or 11.149. Note it.", reveals="Placeholder and exchange across tenths."),
     ],
 })
+
+
+# ---- 26 Nov (QA qw5): Visual / concrete support card on every problem, warm-up wording and tools (pre-loaded)
+from lessons import _gd as _gd0
+
+
+def _sup(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _add_support(L, sup):
+    for sec, lst in sup.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, s in zip(L[sec], lst):
+            g = p.get("guide", "")
+            kw = dict(getattr(g, "kw", {}) or {})
+            if kw:
+                kw.setdefault("tools", s["tools"]); kw["support"] = s
+                p["guide"] = gd(**kw)
+            else:
+                p["guide"] = g + _gd0(support=s)
+
+
+CA = lambda a, b: {"k": "column", "op": "+", "a": a, "b": b}
+
+
+def _s(a, b, ans, pvt=False):
+    """support card for a column addition a + b with a placeholder 0 (counters on a chart, then a chart drawing)."""
+    pv = PVT if pvt else PVC
+    return _sup([f"Build {a} and {b} with counters on a place value chart, one under the other.",
+                 "Points in 1 column. An empty place has 0 counters: write a 0 there.",
+                 "Put the counters together, smallest place first. 10 in a place? Swap for 1 in the next place.", f"Read {ans}."],
+                [f"Draw a chart with columns and the point line. Write {a} and {b} in it.", "Write the placeholder 0 in the empty place.",
+                 "Add each column. Bring the point down."],
+                "“Tenths with tenths, hundredths with hundredths. The 0 holds the empty place.”", [CA(a, b), pv(a), pv(b)])
+
+
+_add_support(L, {
+    "prereq": [
+        _sup(["Shade 2.5 on a hundred square pair: 2 whole squares and 5 columns.", "Shade 2.50: 2 wholes and 50 small squares.", "The same amount is shaded."],
+             ["Draw 2.5 and 2.50 in a chart. The 0 hundredths adds nothing."], "“0 hundredths is nothing more. Same value.”",
+             [PVC("2.5"), PVC("2.50"), {"k": "decimalgrid", "shaded": 50}]),
+        _s("3.51", "1.36", "4.87"),
+        _sup(["Put 10 tenth strips on a 1 whole square.", "They cover it: 10 tenths = 1 one."], ["Shade a hundred square column by column: 10 columns fill it."],
+             "“10 tenths make 1 whole one.”", [{"k": "decimalgrid", "grid": 10, "shaded": 10}]),
+    ],
+    "ido": [_s("1.4", "2.53", "3.93"), _s("1.6", "5.32", "6.92"), _s("8.95", "4.1", "13.05", True)],
+    "wedo": [
+        _s("3.02", "1.6", "4.62"),
+        _sup(["Build 13.8 and 1.95 on a T O t h chart, points in 1 column.", "Put the counters together and exchange: 15.75.",
+              "Tiny's way puts 8 tenths with 5 hundredths: different places."],
+             ["Draw Tiny's columns. Circle the 2 points: not in 1 column.", "Draw it again with points under points."],
+             "“We add tenths to tenths. Line up the points, not the last digits.”", [CA("13.8", "1.95"), PVT("13.8"), PVT("1.95")]),
+        _s("14.82", "3.7", "18.52", True),
+        _s("2.5", "3.16", "5.66"),
+    ],
+    "youdo": [
+        _s("2.4", "3.45", "5.85"), _s("4.7", "2.15", "6.85"), _s("13.8", "6.15", "19.95", True),
+        _sup(["Build 0.591 and 1.73 on a chart to thousandths.", "1.73 has no thousandths: write 0. 1.730.", "Add, exchange 12 hundredths and 13 tenths.", "Read 2.321."],
+             ["Chart O . t h th. Write 0.591 over 1.730.", "Add from the thousandths."], "“1.73 is the same as 1.730.”", [CA("1.73", "0.591"), PVC3("0.591"), PVC3("1.73")]),
+        _sup(["Build 3.2 + 1.84 first: 5.04.", "Then add 0.931: 5.971.", "Write the 0s: 3.200 and 1.840."],
+             ["Chart O . t h th with all 3 numbers, points in 1 column.", "Add each column; 19 tenths: exchange."], "“All 3 points in 1 column.”",
+             [CA("3.2", "1.84"), CA("5.04", "0.931"), PVC3("3.2")]),
+        _sup(["Build 72.5 and 103.64 on a H T O t h chart.", "Write 72.50. Add each place. Exchange 10 ones.", "Read 176.14 km."],
+             ["Bar model: 72.5 km and 103.64 km make the total.", "Column addition on squared paper."], "“Total distance: we add the 2 parts.”",
+             [CA("103.64", "72.5"), {"k": "barmodel", "mode": "partwhole", "parts": [72.5, 103.64], "whole": "?", "unit": "km", "answer": 176.14}]),
+        _sup(["Put the 4 cards on a number line 0 to 12.", "The 2 cards furthest right are the greatest: 11.46 and 4.19.", "Add them: 15.65."],
+             ["Number line 0 to 12: mark 0.72, 3.8, 4.19, 11.46.", "Column add 11.46 + 4.19."], "“Compare the ones first. More digits is not bigger.”",
+             [{"k": "numberline", "from": 0, "to": 12, "step": 1, "labels": "all", "marks": [0.72, 3.8, 4.19, 11.46]}, CA("11.46", "4.19")]),
+        _sup(["Build 39.67 with counters on a T O t h chart.", "Build 15.37 below it (try 5 in the ones).", "Find what is left: 24.3."],
+             ["Chart with the 2 numbers and empty boxes.", "One place at a time: 4 + ? = 9; ? + 1 = 3."], "“Find the missing part in each place.”",
+             [{"k": "column", "op": "-", "a": "39.67", "b": "15.37"}, PVT("39.67")]),
+    ],
+    "exit": [_s("2.36", "1.9", "4.26"), _s("11.9", "0.59", "12.49", True)],
+})
+
+L["warm4_guides"] = [
+    gd(intro="In this box we multiply 7 × 8.", steps=["Find 7 × 4 = 28.", "Double it: 56.", "Write 56."],
+       point="8 is 2 fours, so 7 × 8 is double 7 × 4: 28 + 28 = 56.", ell="Frame: “7 groups of 8 is 56.”",
+       tier2="Multiplication chart: row 7, column 8.", watch="Writing 54 or 63. Response: “Double 28.”",
+       tools=[{"k": "multchart", "hit": [7, 8]}, {"k": "array", "rows": 7, "cols": 8, "split": 4, "showTotal": True}],
+       support=_sup(["Make 7 rows of 8 counters.", "Split each row into 4 and 4: 28 and 28.", "28 + 28 = 56."], ["Draw a 7 by 8 array split down the middle."],
+                    "“7 eights is double 7 fours.”", [{"k": "array", "rows": 7, "cols": 8, "split": 4, "showTotal": True}])),
+    gd(intro="In this box we subtract 1.2 − 0.5.", steps=["Take 0.2 to get to 1.", "Take 0.3 more: 0.7.", "Write 0.7."],
+       point="We subtract down to 1, then the rest: 0.5 is 0.2 and 0.3.", ell="Frame: “1.2 − 0.2 = 1, 1 − 0.3 = 0.7.”",
+       tier2="Ten frames of tenth counters.", watch="Writing 0.3 or 1.7. Response: “Take away 0.5 in all.”",
+       tools=[{"k": "numberline", "from": 0, "to": 2, "step": 0.1, "decimals": 1, "labels": [0, 0.5, 1, 1.5, 2], "jumps": [[1.2, 1], [1, 0.7]]}],
+       support=_sup(["Make 1.2: a full frame and 2 tenths.", "Take 2 tenths, then 3 from the frame.", "7 tenths left: 0.7."], ["Number line: 1.2 back to 1, back to 0.7."],
+                    "“Down to 1, then the rest.”", [{"k": "tenframe", "count": 10, "frames": 2, "count2": 2}])),
+    gd(intro="In this box we round 12.5 to the nearest whole number.", steps=["12.5 is between 12 and 13.", "It is exactly halfway.", "Halfway rounds up: 13."],
+       point="12.5 is exactly halfway between 12 and 13. Our rule: halfway rounds up, so 13.", ell="Frame: “12.5 rounds to 13.”",
+       tier2="Number line 12 to 13 in tenths.", watch="Writing 12. Response: “At halfway we round up.”",
+       tools=[{"k": "numberline", "from": 12, "to": 13, "step": 0.1, "decimals": 1, "labels": "all", "marks": [12.5]}],
+       support=_sup(["Make 12.5: 12 ones and 5 tenths.", "5 more tenths make 13. 5 back make 12. Halfway: round up."], ["Number line 12 to 13. Mark 12.5 in the middle."],
+                    "“Halfway rounds up.”", [{"k": "numberline", "from": 12, "to": 13, "step": 0.1, "decimals": 1, "labels": "all", "marks": [12.5]}])),
+    gd(intro="In this box we find the perimeter of a square.", steps=["A square has 4 equal sides.", "9 + 9 + 9 + 9 = 36.", "Write 36 cm."],
+       point="Perimeter is the distance around. A square has 4 sides of 9 cm: 4 × 9 = 36 cm.", ell="Frame: “The perimeter is 36 cm.”",
+       tier2="Draw the square on squared paper and label each side 9 cm.", watch="Writing 81 (area). Response: “Around the edge, not inside.”",
+       tools=[{"k": "grid", "cols": 12, "rows": 12}, {"k": "shapes2d", "shape": "square", "show": ["sides"]}],
+       support=_sup(["Make a square with 4 strips of 9 cubes.", "Count all the cubes around: 36."], ["Draw the square. Write 9 cm on each side. Add 9 + 9 + 9 + 9."],
+                    "“Perimeter: walk all the way around.”", [{"k": "grid", "cols": 12, "rows": 12}])),
+]
+for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g

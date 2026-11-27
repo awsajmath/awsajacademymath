@@ -17,10 +17,10 @@ S_i1 = solid((0, 0, 0, 3, 1, 1), (0, 1, 0, 1, 2, 1), (0, 0, 1, 1, 1, 2))        
 S_i2 = lettered([solid((0, 0, 0, 4, 1, 1), s=30), solid((0, 0, 0, 2, 1, 2), s=30), solid((0, 0, 0, 3, 1, 1), (0, 0, 1, 1, 1, 2), s=30)])   # 4 each
 S_i3 = solid((0, 0, 0, 2, 2, 2))                                                                # 8, 1 hidden
 S_w1 = solid((0, 0, 0, 3, 1, 1), (0, 0, 1, 1, 1, 3), col="C")                                   # 5
-S_w2 = solid((0, 0, 0, 2, 2, 2), col="B")                                                       # Tiny 7, really 8
-S_w3 = lettered([solid((0, 0, 0, 3, 2, 1), s=30), solid((0, 0, 0, 1, 1, 5), s=30)])             # 6 and 5
+S_w2 = solid((0, 0, 0, 3, 2, 1), (0, 0, 1, 2, 2, 2), col="B")                                   # Tiny 8, really 10 (2 hidden)
+S_w3 = lettered([solid((0, 0, 0, 3, 2, 1), s=46), solid((0, 0, 0, 1, 1, 5), s=46)], gap=80)             # 6 and 5
 S_y1 = solid((0, 0, 0, 1, 1, 5), col="B")                                                       # 5
-S_y2 = solid((0, 0, 0, 3, 1, 1), (0, 1, 0, 1, 3, 1), (0, 0, 1, 1, 1, 2), col="C")               # 3 + 2 + 1 = 6
+S_y2 = solid((0, 0, 0, 3, 1, 1), (2, 1, 0, 3, 3, 1), (0, 0, 1, 1, 1, 2), col="C")               # 3 + 2 (back, right) + 1 = 6, all seen
 S_y3 = lettered([solid((0, 0, 0, 2, 1, 2), s=26), solid((0, 0, 0, 4, 1, 1), s=26), solid((0, 0, 0, 3, 1, 1), (2, 0, 1, 3, 1, 3), s=26),
                  solid((0, 0, 0, 2, 2, 1), s=26)], gap=26)                                       # 4, 4, 5, 4
 S_y4 = cuboid(3, 2, 2)                                                                          # 12
@@ -65,8 +65,8 @@ L = dict(
     ],
     wedo=[
         dict(prompt="Each cube is 1 cm³. Find the volume.", svg=S_w1, work=fr("{B} cm³"), a="5 cm³"),
-        dict(prompt="Tiny sees 7 cubes. Tiny says the volume is 7 cm³. Is Tiny right? Explain.", svg=S_w2, work=yes_no() + lines(1),
-             a="No. 1 cube is hidden at the back, under the top layer. 2 layers of 4 = 8 cm³."),
+        dict(prompt="Tiny sees 8 cubes. Tiny says the volume is 8 cm³. Is Tiny right? Explain.", svg=S_w2, work=yes_no() + lines(1),
+             a="No. 2 cubes are hidden at the back, under the top layer. Bottom 6 + top 4 = 10 cm³."),
         dict(wide=True, prompt="Circle the shape with the greater volume.", svg=S_w3, work=fr("A {B} cm³&nbsp; B {B} cm³"), a="A 6 cm³, B 5 cm³. A has the greater volume."),
     ],
     youdo=[
@@ -114,7 +114,7 @@ L["guide"] = guide(
     indep="Check every student's first ★ problem within 2 minutes. Cubes on every table. Read each question aloud. The ★★★ problems have dot paper and grid paper.",
     skip="Protect: count cubes, use cm³, count hidden cubes. Leave the drawing and the ★★★ problems until counting is secure.",
     exits=["10 cm³: counts cubes in 2 layers and uses cm³.", "Draws a solid of 11 cubes on dot paper: links volume to building."],
-    show="Show the Tiny shape. “Tiny says 7 cm³. Do you agree? How can we check?” (Build it: 8 cubes.)",
+    show="Show the Tiny shape. “Tiny says 8 cm³. Do you agree? How can we check?” (Build it: 10 cubes.)",
     stems="“The volume is ___ cubes.” “Each cube is 1 cm³, so the volume is ___ cm³.” “There is a hidden cube under ___.”",
     support="Centimeter cubes, isometric dot paper, a 2 by 2 by 2 cube to take apart.",
 )
@@ -131,7 +131,7 @@ attach(L, {
         N("In this problem we count cubes.", "1 number for each cube: 4 cubes.", ["Touch each cube once.", "Say 1, 2, 3, 4.", "Write 4."],
           "Frame: “There are 4 cubes.”", "Build it with real cubes.", "Counting faces. Response: “Touch each cube once.”", tools=[V(4, 1, 1)]),
         N("In this problem we multiply.", "3 groups of 4 is 12.", ["Count in 4s: 4, 8, 12."], "Frame: “3 times 4 is 12.”", "Use a multiplication chart.",
-          "Writing 7. Response: “Times, not plus.”", tools=[{"k": "multchart"}]),
+          "Writing 7. Response: “Times, not plus.”", tools=[{"k": "multchart", "hit": [3, 4]}, {"k": "array", "rows": 3, "cols": 4, "showTotal": True}]),
         N("In this problem we find area by counting squares.", "Area is flat: 6 squares, 6 cm². Volume will be cubes.", ["Count the squares: 6.", "Write 6 cm²."],
           "Frame: “The area is 6 cm².”", "Touch each square.", "Writing cm³. Response: “Flat squares are cm².”",
           stuck="Gate: if counting is not secure, build each shape with cubes.", tools=[{"k": "grid", "cols": 3, "rows": 2}]),
@@ -152,9 +152,9 @@ attach(L, {
     "wedo": [
         N("In this problem we find the volume together.", "Count each cube once: 5 cubes, each 1 cm³, so 5 cm³.", ["Count the bottom row.", "Count the tower.", "Add. Write cm³."],
           "Frame: “The volume is 5 cm³.”", "Build it with cubes.", "Counting the corner cube twice. Response: “Touch each cube once.”", tools=[CU]),
-        N("In this problem we check what Tiny says.", "2 layers of 4 is 8. The cube at the back of the bottom layer is hidden, so Tiny's 7 is too small.",
-          ["Count the top layer: 4.", "Count the bottom layer: 4.", "4 + 4 = 8.", "Tiny is not right."], "Frame: “Tiny is not right because ___.”",
-          "Build it and lift the top layer.", "Agreeing with Tiny. Response: “Count layer by layer.”", tools=[V(2, 2, 2, "cm³")]),
+        N("In this problem we check what Tiny says.", "The bottom layer is 3 by 2 = 6 and the top layer is 2 by 2 = 4: 10. 2 bottom cubes at the back are under the top layer, so Tiny's 8 is too small.",
+          ["Count the top layer: 4.", "Count the bottom layer: 3 in front, 3 at the back: 6.", "6 + 4 = 10.", "Tiny is not right."], "Frame: “Tiny is not right because ___.”",
+          "Build it and lift the top layer.", "Agreeing with Tiny. Response: “Count layer by layer.”", tools=[V(3, 2, 1, "cm³"), V(2, 2, 1, "cm³")]),
         N("In this problem we compare 2 volumes.", "A is 6 cubes, B is 5 cubes, so A has the greater volume even though B is taller.",
           ["Count A: 6.", "Count B: 5.", "6 is greater than 5.", "Circle A."], "Frame: “A has the greater volume.”",
           "Build both and put the cubes in 2 rows.", "Circling the tall shape. Response: “Count the cubes, not the height.”", tools=[V(3, 2, 1), V(1, 1, 5)]),
@@ -162,8 +162,8 @@ attach(L, {
     "youdo": [
         N("In this problem we count cubes.", "★ A tower of 5 cubes: 5 cm³.", ["Touch each cube.", "Count.", "Write cm³."], "Frame: “The volume is 5 cm³.”",
           "Build it.", "Writing cm². Response: “Cubes are cm³.”", tell="“Touch each cube once.”", tools=[V(1, 1, 5, "cm³")]),
-        N("In this problem we find the volume.", "★ 3 in front, 2 going back, 1 on top: 6 cm³.", ["Count the front row.", "Count the cubes going back.", "Count the top cube.", "Add."],
-          "Frame: “The volume is 6 cm³.”", "Build it with cubes.", "Counting the corner twice. Response: “Each cube once.”", tell="“Count each part, then add.”", tools=[CU]),
+        N("In this problem we find the volume.", "★ 3 in front, 2 going back on the right, 1 on top: 6 cm³.", ["Count the front row: 3.", "Count the cubes going back on the right: 2.", "Count the top cube: 1.", "Add: 6."],
+          "Frame: “The volume is 6 cm³.”", "Build it with cubes.", "Counting the corner twice. Response: “Each cube once.”", tell="“Count each part, then add.”", tools=[CU, V(3, 1, 1, "cm³")]),
         N("In this problem we circle all shapes with 4 cubes.", "★ Count each shape: A 4, B 4, C 5, D 4.", ["Count A.", "Count B, C and D.", "Circle every shape with 4."],
           "Frame: “Shape ___ has a volume of 4 cm³.”", "Build each shape.", "Circling only one. Response: “Circle all that have 4.”",
           tell="“There can be more than 1 answer.”", tools=[V(2, 1, 2), V(4, 1, 1)]),
@@ -185,10 +185,70 @@ attach(L, {
     ],
     "exit": [
         N("In this problem we find the volume.", "10 cm³.", ["Count layer by layer."], "Read the question aloud.", "Read aloud.",
-          "Writing cm² or 9. Note it; reteach hidden cubes.", reveals="Counts cubes and uses cm³."),
+          "Writing cm² or 9. Note it; reteach hidden cubes.", reveals="Counts cubes and uses cm³.", tools=[V(4, 1, 2, "cm³"), V(2, 1, 1, "cm³")]),
         N("In this problem we draw a solid of 11 cubes.", "Any solid of 11 cubes.", ["Build it.", "Draw it."], "Read the question aloud.", "Read aloud.",
-          "Drawing 11 faces. Note it for tomorrow.", reveals="Draws a solid with a given volume (CCSS test format)."),
+          "Drawing 11 faces. Note it for tomorrow.", reveals="Draws a solid with a given volume (CCSS test format).", tools=[{"k": "dots"}, V(4, 2, 1)]),
     ],
 })
+from lessons import _gd
+
+
+def sup(c, v, say, tools):
+    return dict(concrete=c, visual=v, say=say, tools=tools)
+
+
+CB = "Give centimeter cubes."
+SUP = {
+    "prereq": [
+        sup([CB, "Make a row of 4.", "Touch and move each cube as you count."], ["Draw 4 squares in a row; number them 1 to 4."], "“Each cube gets one number.”", [V(4, 1, 1)]),
+        sup(["Make 3 rows of 4 cubes.", "Count in 4s: 4, 8, 12."], ["Draw a 3 by 4 array."], "“3 rows of 4 is 12.”", [{"k": "array", "rows": 3, "cols": 4, "showTotal": True}]),
+        sup(["Cover the rectangle with 1 cm square tiles: 6 tiles."], ["Draw it on cm grid paper: 2 rows of 3."], "“Area counts flat squares: cm².”", [{"k": "grid", "cols": 3, "rows": 2}, {"k": "array", "rows": 2, "cols": 3, "showTotal": True}]),
+    ],
+    "ido": [
+        sup([CB, "Build the shape: 3 in a row, 1 behind, 1 on top.", "Take it apart and count into a cup: 5."], ["Number each cube on the picture 1 to 5."], "“Volume is how many cubes make the shape.”", [CU, V(3, 1, 1, "cubes")]),
+        sup([CB, "Build A with 4 cubes.", "Move the same 4 cubes to make B, then C."], ["Write the count under each shape: 4, 4, 4."], "“Same cubes, new shape: same volume.”", [V(4, 1, 1), V(2, 1, 2)]),
+        sup([CB, "Build 2 by 2 by 2.", "Lift the top layer: 4 under, 4 on top."], ["Draw the top layer and the bottom layer side by side as 2 squares of 4."], "“A cube we cannot see is still there.”", [V(2, 2, 2, "cm³")]),
+    ],
+    "wedo": [
+        sup([CB, "Build 3 in a row and a tower of 3 on the left end.", "Count each cube once: 5."], ["Color the corner cube once; number the cubes."], "“The corner cube is counted once.”", [V(3, 1, 1, "cm³"), V(1, 1, 3, "cm³")]),
+        sup([CB, "Build a 3 by 2 bottom layer and a 2 by 2 top layer.", "Lift the top: 2 cubes were hidden."], ["Draw the 2 layers from above: 6 squares and 4 squares."], "“Count layer by layer, not only what you see.”", [V(3, 2, 1, "cm³"), V(2, 2, 1, "cm³")]),
+        sup([CB, "Build A (3 by 2) and B (a tower of 5).", "Lay B flat beside A and count both."], ["Write 6 and 5 under the pictures."], "“Taller is not always more volume. Count the cubes.”", [V(3, 2, 1), V(1, 1, 5)]),
+    ],
+    "youdo": [
+        sup([CB, "Build a tower of 5."], ["Number the cubes 1 to 5."], "“5 cubes is 5 cm³.”", [V(1, 1, 5, "cm³")]),
+        sup([CB, "Build 3 in a row, 2 going back on the right, 1 on top of the left."], ["Number the cubes on the picture."], "“3 + 2 + 1 = 6.”", [CU, V(3, 1, 1, "cm³")]),
+        sup([CB, "Build each shape A to D and count."], ["Write the count under each shape."], "“4 cubes in any shape is 4 cm³.”", [V(2, 1, 2), V(4, 1, 1), V(2, 2, 1)]),
+        sup([CB, "Build 1 layer of 3 by 2: 6.", "Add a second layer: 12."], ["Draw 1 layer from above (6 squares); write × 2 layers."], "“6 in a layer, 2 layers.”", [V(3, 2, 2, "cm³")]),
+        sup([CB, "Build 2 by 2 on the bottom, 2 on top at the left.", "Lift the top: see the hidden cube."], ["Draw bottom (4 squares) and top (2 squares)."], "“4 on the bottom, 2 on top: 6.”", [V(2, 2, 1, "cm³"), V(1, 2, 1, "cm³")]),
+        sup(["Hold 1 cube and 1 paper square.", "The cube fills space (cm³); the square is flat (cm²).", "Build 6 cubes in 2 shapes: same count."], ["Draw a square and a cube side by side and label cm² and cm³."], "“Squares are flat; cubes fill space.”", [CU, V(3, 2, 1), V(6, 1, 1)]),
+        sup([CB, "Build a solid with 8 cubes, e.g. 2 by 2 by 2.", "Draw one cube on the dot paper, then add the others."], ["Dot paper: draw the front row first."], "“Build it first, then draw it.”", [V(2, 2, 2), {"k": "dots"}]),
+        sup([CB, "Build a tower of 6 and a tower of 9.", "Join them and count: 15."], ["Bar model: 6 and 9 make the whole."], "“Join means add the cubes.”", [V(1, 1, 6), V(1, 1, 9), {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [6, 9], "answer": 15}]),
+    ],
+    "exit": [
+        sup([CB, "Build 4 by 1 by 2 (8) and put 2 on top of the left end.", "Count: 10."], ["Draw the layers: 4, 4 and 2."], "“Count layer by layer.”", [V(4, 1, 2, "cm³"), V(2, 1, 1, "cm³")]),
+        sup([CB, "Build any solid with 11 cubes (e.g. 4 by 2 and 3 on top).", "Then draw it on the dot paper."], ["Dot paper: draw the bottom layer, then the top cubes."], "“11 cubes make a volume of 11 cubes.”", [{"k": "dots"}, V(4, 2, 1)]),
+    ],
+}
+for sec, lst in SUP.items():
+    assert len(lst) == len(L[sec]), (sec, len(lst))
+    for p, sp in zip(L[sec], lst):
+        p["guide"] = gd(**{**p["guide"].kw, "support": sp})
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we multiply 9 × 6.", steps=["Think 10 × 6 = 60.", "Take away 1 six: 60 − 6 = 54."], point="9 sixes is 1 six less than 10 sixes.",
+        ell="Frame: “9 × 6 = 54.”", tier2="Multiplication chart: row 9, column 6.", watch="Writing 56. Response: “10 sixes take away 1 six.”", tools=[{"k": "multchart", "hit": [9, 6]}],
+        support=sup(["Make 9 rows of 6 counters.", "Add 1 more row to make 60, then take it away."], ["Draw a 9 by 6 array."], "“10 sixes is 60; 9 sixes is 6 less.”", [{"k": "array", "rows": 9, "cols": 6, "showTotal": True}])),
+    _gd(intro="In this box we count squares to find the area.", steps=["Count the bottom part: 4 and 4.", "Count the top part: 2.", "8 + 2 = 10 cm²."], point="Area is how many squares cover the shape; each square is 1 cm².",
+        ell="Frame: “The area is 10 cm².”", tier2="Touch and cross each square.", watch="Counting edges. Response: “Count the squares inside.”", tools=[{"k": "grid", "cols": 5, "rows": 3}],
+        support=sup(["Cover the shape with square tiles; count them."], ["Split it into a 4 by 2 rectangle and a 2 by 1 piece."], "“8 squares and 2 squares make 10.”", [{"k": "array", "rows": 2, "cols": 4, "showTotal": True}, {"k": "grid", "cols": 5, "rows": 3}])),
+    _gd(intro="In this box we add 345 + 278.", steps=["Ones: 5 + 8 = 13: write 3, exchange 1 ten.", "Tens: 4 + 7 + 1 = 12: write 2, exchange 1 hundred.", "Hundreds: 3 + 2 + 1 = 6. Answer 623."],
+        point="10 ones make a ten and 10 tens make a hundred, so we exchange into the next column.", ell="Frame: “345 plus 278 is 623.”", tier2="Base 10 blocks.",
+        watch="Writing 513 (lost exchanges). Response: “Where did the 10 go?”", tools=[{"k": "column", "op": "+", "a": 345, "b": 278}],
+        support=sup(["Show 345 and 278 with base 10 blocks.", "Join; exchange 10 ones for a ten and 10 tens for a hundred."], ["Bar model: parts 345 and 278."], "“10 of one make 1 of the next.”", [{"k": "pvchart", "digits": 623}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [345, 278], "answer": 623}])),
+    _gd(intro="In this box we add fifths.", steps=["2 fifths and 1 fifth.", "Add the fifths: 3 fifths.", "The fifths stay fifths: write 3."], point="We count fifths like objects: 2 fifths + 1 fifth = 3 fifths; the denominator names the part, so it stays 5.",
+        ell="Frame: “2 fifths plus 1 fifth is 3 fifths.”", tier2="Fraction bar in fifths.", watch="Writing 3 over 10. Response: “Are they still fifths?”", tools=[{"k": "fractionbar", "den": 5, "shaded": 3}],
+        support=sup(["Fraction strips: lay 2 fifth pieces and 1 more fifth piece.", "Count the pieces: 3 fifths."], ["Draw a bar in 5 parts; shade 2, then 1 more."], "“We add the parts, not the size of the parts.”", [{"k": "fractionbar", "den": 5, "shaded": 3}])),
+]
+
 big_boxes(L)
 finish(L)

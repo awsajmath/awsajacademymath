@@ -17,9 +17,9 @@ TRAP = [(0, 0), (110, 0), (170, 100), (0, 100)]          # interior angles 90°,
 
 WARM4 = [
     calc("4 × 25 =", "100", "Multiplication", "fluency"),
-    Wm(big("A full turn = {B}°"), "360°", "A full turn = ___ degrees", "Angles", "last week"),
+    Wm(wq("Round to the nearest hundred.", None, "682 → {B}"), "700", "Round 682 to the nearest hundred.", "Rounding", "last term"),
     Wm(wq("Write as a decimal.", None, "3/10 = {B}"), "0.3", "Write 3 tenths as a decimal.", "Decimals", "last month"),
-    calc("1,456 − 389 =", "1,067", "Subtraction", "last term"),
+    calc("756 − 389 =", "367", "Subtraction", "earlier grade"),
 ]
 
 L = dict(
@@ -86,7 +86,7 @@ L = dict(
     ],
 )
 L["student_intro"] = "In this lesson we will name angles as acute, right, obtuse or reflex."
-finish_warm(L, WARM4, "Use 4 groups of 25 dh coins; turn your body all the way round; shade 3 of 10 strips; use column subtraction with exchanges.")
+finish_warm(L, WARM4, "Use 4 groups of 25 counters; place 682 on a number line from 600 to 700; shade 3 of 10 strips; use column subtraction with exchanges.")
 
 L["guide_src"] = "Guide D · WRM Y5 · Summer · Block 1 · Step 2 · Classify angles"
 L["guide_url"] = "https://drive.google.com/file/d/1GFMeY8sgqwRZk8WowRRU_t5H1PFYDkWn/view"
@@ -95,7 +95,7 @@ L["guide"] = guide(
     dnm="compare, do not guess: hold a right angle (paper corner) against the angle first, then think of a straight line. The length of the lines never changes the angle.",
     model="A paper corner (right angle) and a straight edge (180°) held against each angle; the angle maker tool shows the turn.",
     avoid="Measuring with a protractor (next steps). Judging by the length of the lines (Tiny). Calling 180° obtuse. Reading a reflex angle as acute.",
-    strands=["multiplication (fluency)", "angles (last week)", "decimals (last month)", "subtraction (last term)"],
+    strands=["multiplication (fluency)", "rounding (last term)", "decimals (last month)", "subtraction (earlier grade)"],
     checks=["A right angle = 90°.", "A straight line = 180°.", "The angle is less than a right angle."],
     gate="if “right angle = 90°, straight line = 180°” is not secure, stop and run the TA pre-teach: fold paper corners, put 2 together to make a straight line.",
     vocab=[("acute angle", "less than 90°"), ("obtuse angle", "greater than 90° and less than 180°"), ("reflex angle", "greater than 180°")],
@@ -167,7 +167,7 @@ attach(L, {
           ["12 and 89: less than 90: acute.", "91: between 90 and 180: obtuse.", "199: greater than 180: reflex."],
           "Frame: “___ is less than 90, so it is acute.”", "Write 90 and 180 on a number line; place each number.",
           "Putting 89 or 91 in the wrong place. Response: “Is it greater or less than 90?”",
-          tools=[{"k": "numberline", "from": 0, "to": 360, "step": 30, "labels": "all"}]),
+          tools=[{"k": "numberline", "from": 0, "to": 360, "step": 30, "labels": [0, 90, 180, 360], "marks": [12, 89, 91, 199]}]),
     ],
     "youdo": [
         N("In this problem we find all the acute angles.", "Acute angles are smaller than a right angle: A and C.",
@@ -204,7 +204,105 @@ attach(L, {
           tell="“Start at 90°. Think: bigger or smaller?”", reveals="Reasons at the 90° boundary. Skip if overloaded.", tools=[PR(93)]),
     ],
     "exit": [
-        N("In this problem we find obtuse angles in shapes.", "B, D, F, H.", ["Check each corner.", "Circle shapes with an obtuse corner."],
+        N("In this problem we find obtuse angles in shapes.", "A shape has an obtuse angle when one corner is wider than a right angle but not a straight line: the hexagon, parallelogram, obtuse triangle and pentagon (B, D, F, H).", ["Put a paper corner in each corner of a shape.", "Wider than the paper corner: obtuse.", "Circle shapes with an obtuse corner."],
           "Read the question aloud.", "Read aloud.", "Circling the rectangle. Note it; do not correct now.", reveals="Finds obtuse angles inside shapes."),
     ],
 })
+
+
+# ---------------------------------------------------------------- 26 Nov: support cards + warm-up guides (QA qw5)
+from lessons import _gd as _gd0
+
+
+def _S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _add_support(L, S):
+    for sec, lst in S.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, s in zip(L[sec], lst):
+            p["guide"] = (p.get("guide") or "") + _gd0(support=s)
+
+
+def _warm_guides(L, G):
+    L["warm4_guides"] = G
+    for w, g in zip(L["warm4"], G): w["guide"] = g
+
+
+CORNER = "Make a paper corner: fold a sheet of paper twice. It is a right angle (90°)."
+_add_support(L, {
+    "prereq": [
+        _S(["Stand up. Face the board.", "Make a quarter turn. That is 1 right angle.", "Make 4 quarter turns: a full turn, 360°."],
+           ["Draw a circle cut into 4 equal parts.", "1 part is a quarter turn: 360 ÷ 4 = 90."], "“4 right angles make a full turn. So 1 right angle is 90°.”", [AN(90)]),
+        _S([CORNER, "Put 2 paper corners side by side.", "Their edges make a straight line: 90 + 90 = 180."],
+           ["Draw a straight line. Mark the middle.", "Draw 2 right angle squares on it."], "“2 right angles make a straight line: 180°.”", [AN(180)]),
+        _S([CORNER, "Put its corner on the vertex. One edge on one line.", "The other line is inside the corner: less than 90°."],
+           ["Trace the angle.", "Draw a right angle on top in another color.", "The angle is inside it."], "“It fits inside the right angle, so it is less than 90°.”", [PR(50)]),
+    ],
+    "ido": [
+        _S([CORNER, "Put it on the angle.", "The angle fits inside: acute."], ["Draw a right angle on top of the angle.", "The angle is smaller: acute."],
+           "“Smaller than a right angle is acute.”", [PR(40)]),
+        _S([CORNER, "The angle is wider than the corner.", "Lay a ruler: it is not a straight line yet. Obtuse."],
+           ["Draw a right angle and a straight line on the angle.", "It sits between them: obtuse."], "“Bigger than 90°, less than 180°: obtuse.”", [PR(130)]),
+        _S(["Hold 2 rulers as the 2 lines.", "Turn one ruler the long way round, past a straight line.", "That big turn is reflex."],
+           ["Trace the red mark with a finger.", "Shade the inside of the mark: more than half a circle."], "“The mark goes past a straight line, so it is greater than 180°.”", [AN(250)]),
+    ],
+    "wedo": [
+        _S(["Trace angle x on tracing paper.", "Put it on angle y. The openings match.", "Long or short lines, the turn is the same."],
+           ["Draw both angles with the same opening.", "Make the lines longer on one. The arc is the same."], "“The angle is the turn, not the length of the lines.”", [PR(130)]),
+        _S([CORNER, "Hold it on A, B, C and D in turn.", "Sort: inside the corner, the same, wider, past a straight line."],
+           ["Draw a table: acute, right, obtuse, reflex.", "Write each letter in its column."], "“Compare with 90°, then with 180°.”", [AN(160), AN(90), AN(300)]),
+        _S(["Make 4 cards: 12°, 91°, 199°, 89°.", "Put them on a floor line with 0, 90, 180 and 360 marked.", "Read which part each card is in."],
+           ["Draw a number line 0 to 360.", "Mark 90 and 180 in red.", "Place each number."], "“Less than 90 is acute. 90 to 180 is obtuse. More than 180 is reflex.”",
+           [{"k": "numberline", "from": 0, "to": 360, "step": 30, "labels": [0, 90, 180, 360], "marks": [12, 89, 91, 199]}]),
+    ],
+    "youdo": [
+        _S([CORNER, "Hold it on each angle.", "Circle every angle that fits inside."], ["Draw a small square (right angle) next to each angle.", "Smaller than the square: acute."],
+           "“Check every angle. There can be more than 1.”", [PR(70), PR(20)]),
+        _S([CORNER, "Find the angle wider than the corner.", "Check it is less than a straight line with a ruler."], ["Shade the opening of each angle.", "Which one is between a right angle and a straight line?"],
+           "“Obtuse is between a right angle and a straight line.”", [PR(145)]),
+        _S(["Make a 0 to 360 floor line with 90 and 180 marked.", "Stand on 45, 120, 300.", "Say the part you stand in."], ["Draw a number line 0 to 360.", "Mark 90 and 180.", "Mark 45, 120, 300."],
+           "“Compare with 90, then with 180.”", [{"k": "numberline", "from": 0, "to": 360, "step": 30, "labels": [0, 90, 180, 360], "marks": [45, 120, 300]}]),
+        _S(["Use 2 straws as the lines.", "Make a right angle with a paper corner.", "Close the straws: acute. Open them: obtuse."],
+           ["Draw the right angle on grid lines first.", "Draw the acute angle inside it, the obtuse one outside it."], "“Start with the right angle. Smaller is acute, bigger is obtuse.”", [AN(45), AN(90), AN(135)]),
+        _S([CORNER, "Put it in each corner of the shape, inside.", "Say: the same, smaller or bigger."], ["Mark each corner: square for right, small arc for acute, big arc for obtuse."],
+           "“Each corner is an angle. Compare it with a right angle.”", [SH("trapezoid"), PR(121), PR(59)]),
+        _S(["Make 4 cards: 85°, 90°, 105°, 190°.", "Place them on a 0 to 360 floor line.", "Pick the card between 90 and 180."], ["Draw 0 to 360 with 90 and 180 marked.", "Mark the 4 numbers."],
+           "“Obtuse is greater than 90 and less than 180.”", [{"k": "numberline", "from": 0, "to": 360, "step": 30, "labels": [0, 90, 180, 360], "marks": [85, 90, 105, 190]}]),
+        _S(["Make a triangle with 3 straws.", "Check 2 corners with a paper corner: smaller, acute.", "Make a hexagon with pattern blocks: the corners are wider."],
+           ["Draw the triangle on the grid.", "Mark the 2 acute corners.", "Draw a hexagon and mark 2 obtuse corners."], "“Draw first, then check each corner.”", [GR(), SH("hexagon", "right triangle")]),
+        _S(["Show 90° with the angle maker or 2 straws.", "Open it 3° more.", "It is now wider than a right angle."], ["Draw a number line 80 to 100.", "Jump 3 from 90 to 93."],
+           "“Smaller makes 90, so her angle is bigger than 90: obtuse.”", [PR(93), {"k": "numberline", "from": 80, "to": 100, "step": 1, "labels": [80, 90, 100], "jumps": [[90, 93, "+3"]]}]),
+    ],
+    "exit": [
+        _S(["Give the 8 shapes as cut-outs.", "Put a paper corner in each corner.", "Sort: has a wider corner, or not."], ["Mark the wider corners with a big arc.", "Circle the shapes with an arc."],
+           "“An obtuse angle is wider than a right angle.”", [SH("square", "hexagon", "right triangle", "parallelogram", "equilateral triangle", "pentagon")]),
+    ],
+})
+
+_warm_guides(L, [
+    _gd0(intro="We work out 4 groups of 25.", steps=["Count in 25s: 25, 50, 75, 100.", "Write 100."], point="4 × 25 is 4 equal groups of 25; 4 quarters of 100 make 100.",
+         ell="Frame: “4 groups of 25 is ___.”", tier2="Use 4 bars of 25.", watch="Writing 80 (4 × 20). Response: “Count in 25s.”",
+         tools=[{"k": "barmodel", "mode": "equal", "groups": 4, "each": 25, "total": "?", "answer": 100}],
+         support=_S(["Put 25 counters in each of 4 cups.", "Count in 25s."], ["Draw 4 equal bars, write 25 in each.", "Add: 50, 75, 100."], "“4 groups of 25 make 100.”",
+                    [{"k": "barmodel", "mode": "equal", "groups": 4, "each": 25, "total": "?", "answer": 100}])),
+    _gd0(intro="We round 682 to the nearest hundred.", steps=["682 is between 600 and 700.", "The halfway number is 650.", "682 is past 650: 700."],
+         point="We round to the closer hundred: 682 is nearer 700 than 600.", ell="Frame: “682 is closer to ___.”", tier2="Use a number line 600 to 700.",
+         watch="Writing 600. Response: “Which hundred is closer?”", tools=[{"k": "numberline", "from": 600, "to": 700, "step": 10, "labels": [600, 650, 700], "marks": [682]}],
+         support=_S(["Make a floor line 600 to 700.", "Stand on 682.", "Walk to the closer hundred."], ["Draw 600 to 700, mark 650.", "Mark 682. Which end is closer?"],
+                    "“682 is past halfway, so it rounds up to 700.”", [{"k": "numberline", "from": 600, "to": 700, "step": 10, "labels": [600, 650, 700], "marks": [682]}])),
+    _gd0(intro="We write 3 tenths as a decimal.", steps=["The ones are 0.", "3 goes in the tenths place.", "Write 0.3."],
+         point="3 tenths is 3 of 10 equal parts of 1 whole, so it is less than 1: 0.3.", ell="Frame: “3 tenths is 0.___.”", tier2="Shade 3 of 10 strips.",
+         watch="Writing 3.10. Response: “How many ones? How many tenths?”", tools=[{"k": "decimalgrid", "grid": 10, "shaded": 3}],
+         support=_S(["Take 10 strips for 1 whole.", "Take 3: 3 tenths."], ["Draw a bar cut into 10 parts.", "Shade 3. Write 0.3."], "“3 tenths: 0 ones and 3 tenths.”",
+                    [{"k": "decimalgrid", "grid": 10, "shaded": 3}, {"k": "pvchart", "cols": ["O", "t"], "digits": "0.3"}])),
+    _gd0(intro="We subtract 389 from 756.", steps=["Ones: 6 − 9, exchange 1 ten: 16 − 9 = 7.", "Tens: 4 − 8, exchange 1 hundred: 14 − 8 = 6.", "Hundreds: 6 − 3 = 3."],
+         point="When a digit is too small, exchange 1 from the next place; the number keeps its value.", ell="Frame: “I exchange 1 ___ for 10 ___.”", tier2="Use base-10 blocks.",
+         watch="Taking 6 from 9. Response: “Top minus bottom. Exchange first.”", tools=[{"k": "column", "op": "-", "a": 756, "b": 389}],
+         support=_S(["Build 756 with base-10 blocks.", "Exchange 1 ten for 10 ones, take 9 ones.", "Exchange 1 hundred for 10 tens, take 8 tens, then 3 hundreds."],
+                    ["Draw 756 as hundreds, tens and ones.", "Cross out 389, exchanging as you go.", "Count what is left: 367."], "“We exchange, then take away. 756 − 389 = 367.”",
+                    [{"k": "column", "op": "-", "a": 756, "b": 389}, {"k": "pvchart", "cols": ["H", "T", "O"], "digits": 756}])),
+])

@@ -47,7 +47,7 @@ L = dict(
     ],
     prereq=[
         dict(q=eqs("7,114 − 2,009 = []", fs=34, bw=90, bh=50), a="5,105", slide="7,114 − 2,009 = ___"),
-        dict(q=f'Find the difference between 45 and 30.{big(BOX)}', a="15", slide="Dora has 45. Teddy has 30. How many more does Dora have?"),
+        dict(q=f'Find the difference between 45 and 30.{big(BOX)}', a="15", slide="Dora has 45. Teddy has 30. Find how many more Dora has."),
         dict(q=f'Find the whole.{eqs("150 + 130 = []", fs=34, bw=70, bh=50, split=False)}', a="280", slide="The parts are 150 and 130. Find the whole."),
     ],
     intro=dict(
@@ -87,7 +87,7 @@ L = dict(
              work=fr(f"Children = {BOX}") + fr(f"More adults = {BOX}"), a="Children 6,550. 2,500 more adults.",
              notes="ASK: 'Do we know the children?' (No: hidden step.) 15,600 − 9,050 = 6,550. 'How many more adults?' 9,050 − 6,550 = 2,500."),
         dict(multistep=False, prompt="There are 1,200 students. There are 40 more girls than boys. Tiny says 600 boys and 640 girls. True or false?",
-             svg=bars([("Boys", [(580, "?", BL)]), ("Girls", [(580, "?", GR), (40, "40", YE)])], 0.4, h=54, fs=28, lw=90, total=True, total_lab="1,200"),
+             svg=bars([("Boys", [(580, "?", BL)]), ("Girls", [(580, "?", GR), (100, "40", YE)])], 0.4, h=54, fs=28, lw=90, total=True, total_lab="1,200"),
              work=choices(["True", "False"]) + fr(f"Boys = {BOX}") + fr(f"Girls = {BOX}"), a="False. 600 + 640 = 1,240. 1,200 − 40 = 1,160. 580 boys, 620 girls.",
              notes="ASK: 'Add 600 + 640. Is it 1,200?' (No, 1,240.) Take off the extra 40: 1,160. Two equal bars: 580 each. Boys 580, girls 580 + 40 = 620."),
     ],
@@ -252,3 +252,94 @@ finish(L, {
           tools=[PW(3500, [900, "?"])], reveals="Hidden part, then the difference."),
     ],
 })
+
+
+# ---- 26 Nov: visual / concrete support card on every problem, warm-up wording + tools (def-only)
+from lessons import _gd as _gd0
+
+
+def SP(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def add_support(L, d):
+    for sec, lst in d.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, s in zip(L[sec], lst):
+            g = p.get("guide", "")
+            if "gsupport" not in g:
+                p["guide"] = g + _gd0(support=s)
+
+
+STRIPS = "Cut paper strips for the bars. Write the numbers on them."
+add_support(L, {
+    "prereq": [
+        SP(["Build 7,114 with place value counters.", "Take away 2,009: exchange 1 ten for 10 ones first.", "Count what is left: 5,105."], ["Draw a number line from 2,009 to 7,114.", "Jump +5,000 to 7,009, then +105 to 7,114: 5,105."],
+           "“We exchange 1 ten for 10 ones. The amount does not change.”", [COL("-", 7114, 2009), {"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": 7114}]),
+        SP(["Make a tower of 45 cubes and a tower of 30.", "Stand them side by side.", "Count the extra cubes on top: 15."], ["Draw 2 bars: 45 and 30.", "Shade the gap.", "45 − 30 = 15."],
+           "“The difference is the gap between the bars.”", [CM(45, 30, "Dora", "Teddy")]),
+        SP(["Use a 150 strip and a 130 strip end to end.", "Measure the long strip: 280."], ["Draw 2 parts in one bar.", "Draw a bracket over both: the whole.", "150 + 130 = 280."],
+           "“Part plus part makes the whole.”", [PW("?", [150, 130])]),
+    ],
+    "ido": [
+        SP(["Cut a 38 strip for Monday.", "Cut a 38 strip and a 6 strip for Tuesday.", "Lay all the strips in one line: 82."], ["Draw the 2 bars.", "Write 44 next to Tuesday.", "Add both bars: 38 + 44 = 82."],
+           "“We cannot add the days until we know Tuesday.”", [CM(38, 44, "Monday", "Tuesday"), PW("?", [38, 44])]),
+        SP(["Cut a 652 strip for Monday.", "Fold off 304 for Tuesday: the rest is 348.", "Put both days together: 1,000."], ["Draw Monday's bar.", "Draw Tuesday's bar shorter by 304.", "652 − 304 = 348; 652 + 348 = 1,000."],
+           "“Fewer means Tuesday's bar is shorter.”", [CM(652, 348, "Monday", "Tuesday"), COL("-", 652, 304)]),
+        SP([STRIPS, "Make the children strip shorter than the adults strip by 2,009.", "Find the children: 5,105. Add both: 12,219."], ["Draw the adults bar: 7,114.", "Draw the children bar with a gap of 2,009.", "Compare 12,219 with Tiny's 9,123."],
+           "“2,009 is the gap, not the children.”", [CM(7114, 5105, "Adults", "Children"), COL("+", 7114, 5105)]),
+    ],
+    "wedo": [
+        SP(["Use a 2,900 strip.", "Mark off 800. The rest is 2,100.", "Lay the 800 strip on the 2,100 strip: the gap is 1,300."], ["Draw one bar of 2,900 with parts 800 and ?.", "Then draw 2 bars to compare: 2,100 and 800."],
+           "“First the hidden number. Then the gap.”", [PW(2900, [800, "?"]), CM(2100, 800, "A", "B")]),
+        SP(["Count out QR 1,000 in play notes.", "Pay QR 349 and QR 199.", "Count what is left: QR 452. Is it QR 479? No."], ["Draw a bar of 1,000: 349, 199, ?.", "Find the ? part: 452.", "Compare 452 and 479."],
+           "“Find what is left. Then check if it is enough.”", [PW(1000, [349, 199, "?"]), {"k": "coins", "bills": [500, 200, 100, 100, 50, 50], "price": "QR 479"}]),
+        SP([STRIPS, "Cut 15,600 into 9,050 and the rest: 6,550.", "Lay the 2 strips side by side: the gap is 2,500."], ["Draw the whole bar with 2 parts.", "Then the comparison bars.", "9,050 − 6,550 = 2,500."],
+           "“We need the children before we can compare.”", [PW(15600, [9050, "?"]), CM(9050, 6550, "Adults", "Children")]),
+        SP(["Make 2 equal strips and one small strip of 40.", "Take away the 40 from 1,200: 1,160.", "Share 1,160 into 2 equal strips: 580 each."], ["Draw boys and girls bars; girls 40 longer.", "Cover the 40: 2 equal bars make 1,160.", "Boys 580, girls 620."],
+           "“Take away the extra first. Then the bars are equal.”", [CM(580, 620, "Boys", "Girls"), PW(1200, [580, 580, 40])]),
+    ],
+    "youdo": [
+        SP(["Use 123 counters (or a 123 strip).", "Take away 38, then 44.", "Count what is left: 41."], ["Draw a bar of 123: 38, 44, ?.", "38 + 44 = 82; 123 − 82 = 41."], "“Find all the pages read, then the pages left.”", [PW(123, [38, 44, "?"])]),
+        SP(["Cut a 250 strip for Ali.", "Cut a 250 strip and a 75 strip for Ben.", "Lay all the strips in one line: 575."], ["Draw the 2 bars.", "Ben = 325.", "250 + 325 = 575."], "“Find Ben first.”", [CM(250, 325, "Ali", "Ben"), PW("?", [250, 325])]),
+        SP(["Use a 900 strip.", "Mark off 350: the rest is 550.", "Lay the 350 on the 550: the gap is 200."], ["Draw the bar: 350 and ? make 900.", "Then 2 bars: 550 and 350."], "“First the part, then the gap.”", [PW(900, [350, "?"]), CM(550, 350, "A", "B")]),
+        SP(["Count out QR 1,800 in play notes for each family.", "Pay each family's 3 bills.", "Count what is left: 795 and 735."], ["Draw 2 bars of 1,800, one for each family.", "Write the 3 spent parts and the ? part.", "Compare the ? parts: 60."],
+           "“Same start, different spending. Compare what is left.”", [PW(1800, [465, 420, 120, "?"]), PW(1800, [550, 380, 135, "?"])]),
+        SP([STRIPS, "Cut 1,450 into 638 girls and the rest: 812 boys.", "Lay them side by side: the gap is 174."], ["Draw the whole bar: 638 and ?.", "Then 2 bars: 812 and 638.", "812 − 638 = 174."],
+           "“Find the boys, then compare.”", [PW(1450, [638, "?"]), CM(812, 638, "Boys", "Girls")]),
+        SP(["Use a 4,600 strip.", "Mark off 1,900: the rest is 2,700.", "Lay the 1,900 on the 2,700: the gap is 800."], ["Draw the bar: 1,900 and ? make 4,600.", "Then 2 bars: 2,700 and 1,900."], "“The other number first. Then the difference.”",
+           [PW(4600, [1900, "?"]), CM(2700, 1900, "A", "B")]),
+        SP(["Use 4 equal strips: 1 for Whitney, 2 for Jack, 1 for Amir.", "Add the missing 100 to Amir: 900 + 100 = 1,000.", "Share 1,000 into 4 strips: 250 each."], ["Draw the 3 bars.", "Fill in Amir's gap of 100.", "Count the equal bars: 4. 1,000 ÷ 4 = 250."],
+           "“When every bar is equal, we can share.”", [{"k": "barmodel", "mode": "equal", "groups": 4, "each": 250, "total": 1000}]),
+        SP(["Make 2 strips: one longer by 1,200.", "Cut the 1,200 off: 5,284 left in 2 equal strips.", "Each is 2,642; the long one is 3,842."], ["Draw 2 bars, one with an extra 1,200.", "6,484 − 1,200 = 5,284. 5,284 ÷ 2 = 2,642.", "2,642 + 1,200 = 3,842."],
+           "“Take off the difference first. Then the 2 bars are equal.”", [CM(2642, 3842, "A", "B"), PW(6484, [2642, 2642, 1200])]),
+    ],
+    "exit": [
+        SP(["Make a 45 cube tower and a 53 tower (45 + 8).", "Put them together: 98."], ["Draw Monday's bar and Tuesday's bar 8 longer.", "45 + 53 = 98."], "“Find Tuesday first.”", [CM(45, 53, "Monday", "Tuesday")]),
+        SP(["Use a 3,500 strip.", "Mark off 900: the rest is 2,600.", "Lay the 900 on the 2,600: the gap is 1,700."], ["Draw the bar: 900 and ? make 3,500.", "Then compare 2,600 and 900."], "“Hidden number first. Then the difference.”",
+           [PW(3500, [900, "?"]), CM(2600, 900, "A", "B")]),
+    ],
+})
+
+L["warm4_guides"] = [
+    _gd0(intro="In this box we multiply 9 × 6.", steps=["Find the 9 column on the multiplication chart.", "Read down to 6: 54.", "Write 54."],
+         point="9 × 6 is 9 groups of 6. 10 groups is 60; take 1 group away: 54.", ell="Frame: “9 times 6 is ___.”", tier2="Use an array of 9 rows of 6.",
+         watch="Writing 56 or 45. Response: “10 × 6 = 60. Take away 6.”", tools=[{"k": "multchart", "col": 9, "hit": [6, 9]}],
+         support=SP(["Make 9 rows of 6 counters.", "Count in 6s to 54."], ["Draw a 10 by 6 array.", "Cross out 1 row: 60 − 6 = 54."], "“9 sixes is 1 six less than 60.”", [{"k": "array", "rows": 9, "cols": 6, "showTotal": True}])),
+    _gd0(intro="In this box we find 2/3 in sixths.", steps=["Show 2/3 on a fraction strip.", "Split each third into 2: sixths.", "Count the shaded sixths: 4."],
+         point="Splitting each third into 2 equal parts makes sixths; the shaded amount stays the same, so 2/3 = 4/6.", ell="Frame: “2/3 is the same as ___ sixths.”", tier2="Lay a sixths strip under a thirds strip.",
+         watch="Writing 3 or 5. Response: “Each third is 2 sixths. 2 thirds is…”", tools=[{"k": "fractionlines", "dens": [3, 6], "marks": ["2/3"]}, {"k": "fractionbar", "den": 6, "shaded": 4}],
+         support=SP(["Lay a thirds fraction strip on a sixths strip.", "Cover 2 thirds.", "Count the sixths under it: 4."], ["Draw a bar in 3 parts, shade 2.", "Draw a line through each part: 6 parts, 4 shaded."],
+                    "“Same amount, more, smaller parts.”", [{"k": "fractionbar", "den": 6, "shaded": 4}])),
+    _gd0(intro="In this box we continue 25, 50, 75.", steps=["Find the jump: + 25.", "75 + 25 = 100.", "Write 100."],
+         point="Each number is 25 more, like counting in quarters of 100.", ell="Frame: “The pattern adds ___.”", tier2="Count along a 0 to 100 number line in 25s.",
+         watch="Writing 80 or 85. Response: “What is the jump each time?”", tools=[{"k": "numberline", "from": 0, "to": 100, "step": 25, "labels": "all", "jumps": [[0, 25, "+25"], [25, 50, "+25"], [50, 75, "+25"], [75, 100, "+25"]]}],
+         support=SP(["Make towers of 25 cubes, one at a time.", "Count: 25, 50, 75, 100."], ["Draw a number line 0 to 100.", "Jump +25 four times."], "“Each jump is the same: 25.”",
+                    [{"k": "numberline", "from": 0, "to": 100, "step": 25, "labels": "all", "marks": [100]}])),
+    _gd0(intro="In this box we find the perimeter of a 6 cm by 4 cm rectangle.", steps=["Write all 4 sides: 6, 4, 6, 4.", "Add: 6 + 4 + 6 + 4 = 20.", "Write 20 cm."],
+         point="Perimeter is the distance all the way around, so we add all 4 sides, not only the 2 we see labeled.", ell="Frame: “The perimeter is ___ cm.”", tier2="Walk a finger round the rectangle saying each side.",
+         watch="Writing 10 (2 sides) or 24 (area). Response: “How many sides does it have?”", tools=[{"k": "grid", "cols": 8, "rows": 6}],
+         support=SP(["Make the rectangle with 6 cm and 4 cm straws.", "Lay the straws in a line and measure: 20 cm."], ["Draw it on 1 cm grid paper.", "Count the edge lengths round: 20."], "“Go all the way around.”", [{"k": "grid", "cols": 8, "rows": 6}])),
+]
