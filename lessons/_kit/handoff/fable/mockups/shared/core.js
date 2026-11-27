@@ -1,5 +1,5 @@
-/* Player redesign mockups: the shared engine behind options A, B and C.
-   It is a mockup, not the player: real lesson content (shared/content.js), with simple tool internals.
+/* Player redesign mockups: the shared engine behind options A, A+, B and C.
+   It is a mockup, not the player: real lesson content (shared/data/*.js), with simple tool internals.
    What it does the same way in every option (so the options differ only in layout and gestures):
    - three surfaces: the slide, the student sheet (HTML pages) and the PDF (page images), each in a shadow root;
    - one "camera" per surface: it fits the CURRENT PROBLEM into the free part of the viewport (insets the option
@@ -7,7 +7,9 @@
    - view switches morph the problem from where it is on screen to where it lands (FLIP), 240 ms;
    - tools open pre-loaded from the problem, remember the teacher's last setting, dock or float, move only by the
      title bar, resize only from the corner grip, and are always kept on screen (the close button too);
-   - pen, highlighter, eraser, magic colour and magic answer on slides and the sheet; ink sticks to the content. */
+   - pen, highlighter, eraser, magic colour and magic answer on slides and the sheet; ink sticks to the content;
+   - optional (opts.freeCam, used by A+): on the sheet and the PDF the page can be moved freely (drag, wheel, pinch,
+     zoom buttons, page up/down) and a tap on a problem focuses it again; a drag releases focus where it is. */
 (function () {
   'use strict';
   const D = window.MOCK_DATA;
@@ -25,7 +27,7 @@
   const listeners = {};
   const M = window.Mock = {
     D, LS, $, $$, h, esc, DUR, EASE,
-    st: { lesson: 0, prob: 0, view: 'slides', ink: 'pointer', pen: { color: '#1B4F9C', size: 6 }, mg: '#F4B400', fitPage: false },
+    st: { lesson: 0, prob: 0, view: 'slides', ink: 'pointer', pen: { color: '#1B4F9C', size: 6 }, mg: '#F4B400', fitPage: false, free: false },
     opts: {}, wins: [], surf: {},
     settings: Object.assign({ stylusOnly: false, zoomToProblem: true }, LS.get('settings', {})),
     on(ev, fn) { (listeners[ev] = listeners[ev] || []).push(fn); },
@@ -72,7 +74,7 @@
       inner = L.pdfPages.map((p, i) => `<img alt="sheet.pdf page ${i + 1}" src="${p}" draggable="false">`).join('');
     }
     root.innerHTML = `<style>${css}</style><div class="content">${inner}<div class="spot off"></div><svg class="ink"></svg></div>`;
-    const S = { view, host, root, content: root.querySelector('.content'), ink: root.querySelector('svg.ink'), spot: root.querySelector('.spot'), w, h: hgt, rects: {}, T: null };
+    const S = { view, host, root, content: root.querySelector('.content'), ink: root.querySelector('svg.ink'), spot: root.querySelector('.spot'), w, h: hgt, rects: {}, cellRects: {}, cells: [], T: null };
     host.style.opacity = '0';
     host.style.visibility = 'hidden';
     return S;
@@ -92,11 +94,13 @@
           r = r ? union(r, rr) : rr;
         });
         if (r) S.rects[i] = pad(r, 10);
+        S.cellRects[i] = (p.cells || []).map(cc => { const el = cc.q && S.root.querySelector(`[data-q="${cc.q}"]`); if (!el) return null; const b = el.getBoundingClientRect(); return pad({ x: (b.left - c.left) / k, y: (b.top - c.top) / k, w: b.width / k, h: b.height / k }, 10); });
       });
-      M.sheetRects = S.rects;
+      M.sheetRects = S.rects; M.sheetCells = S.cellRects;
     } else {
       S.w = PAGE_W; S.h = M.L().pdfPages.length * (PAGE_H + PAGE_GAP);
       S.rects = M.sheetRects || {};
+      S.cellRects = M.sheetCells || {};
     }
     S.ink.setAttribute('width', S.w); S.ink.setAttribute('height', S.h);
   }
@@ -107,8 +111,10 @@
 
   /* the problem's rect on a surface (slides: the whole slide) */
   function targetRect(S) {
-    if (S.view === 'slides') return { x: 0, y: 0, w: SLIDE_W, h: SLIDE_H };
-    const r = S.rects[M.st.prob] || { x: 0, y: 0, w: PAGE_W, h: PAGE_H };
+    const c = M.st.cell;
+    if (S.view === 'slides') return c != null && S.cells[c] ? S.cells[c] : { x: 0, y: 0, w: SLIDE_W, h: SLIDE_H };
+    const cr = c != null && S.cellRects[M.st.prob] && S.cellRects[M.st.prob][c];
+    const r = cr || S.rects[M.st.prob] || { x: 0, y: 0, w: PAGE_W, h: PAGE_H };
     if (M.st.fitPage || !M.settings.zoomToProblem) {
       const pg = Math.floor((r.y + r.h / 2) / (PAGE_H + PAGE_GAP));
       return { x: 0, y: pg * (PAGE_H + PAGE_GAP), w: PAGE_W, h: PAGE_H };
@@ -155,20 +161,147 @@
     S.host.style.transition = anim && DUR ? `transform ${DUR}ms ${EASE},opacity ${DUR}ms ${EASE}` : 'none';
     S.host.style.transform = tstr(T) + (extra || '');
     S.T = T;
+    M.camAnim = !!(anim && DUR);
   }
   function spot(S) {
-    if (S.view === 'slides') return;
-    const r = S.rects[M.st.prob];
-    if (!r || M.st.fitPage === 'none') { S.spot.classList.add('off'); return; }
+    const c = M.st.cell;
+    if (S.view === 'slides') { // a focused box on a slide: frame it, dim the rest
+      const r = c != null && S.cells[c];
+      if (!r) { S.spot.classList.add('off'); return; }
+      S.spot.classList.remove('off');
+      Object.assign(S.spot.style, { left: r.x - 8 + 'px', top: r.y - 8 + 'px', width: r.w + 16 + 'px', height: r.h + 16 + 'px' });
+      return;
+    }
+    const r = (c != null && S.cellRects[M.st.prob] && S.cellRects[M.st.prob][c]) || S.rects[M.st.prob];
+    if (!r || M.st.fitPage === 'none' || M.st.free) { S.spot.classList.add('off'); return; }
     S.spot.classList.remove('off');
     Object.assign(S.spot.style, { left: r.x - 8 + 'px', top: r.y - 8 + 'px', width: r.w + 16 + 'px', height: r.h + 16 + 'px' });
   }
   M.refit = function (anim = true) {
     const S = M.surf[M.st.view]; if (!S) return;
-    place(S, fitT(S, targetRect(S)), anim);
+    // free camera: the page stays where the teacher put it (only a focus moves it)
+    if (!(M.st.free && S.view !== 'slides' && S.T)) place(S, fitT(S, targetRect(S)), anim);
     spot(S);
     M.emit('fit', S.T);
   };
+
+  /* ---------------------------------------------------------------- free camera (sheet + PDF, opts.freeCam) */
+  // the transform the surface shows right now (also in the middle of an animation: a new gesture takes over from here)
+  function liveT(S) {
+    const m = getComputedStyle(S.host).transform;
+    const v = m && m !== 'none' ? m.match(/matrix\(([^)]+)\)/) : null;
+    if (!v) return S.T;
+    const [a, , , , e, f] = v[1].split(',').map(Number);
+    return { s: a, x: e, y: f };
+  }
+  const freeView = () => M.opts.freeCam && M.st.view !== 'slides';
+  function setFree(on) { if (M.st.free !== on) { M.st.free = on; M.emit('cam', on); } }
+  // release focus exactly where the page is now: no jump, no snap-back
+  M.release = function () {
+    const S = M.surf[M.st.view]; if (!S || S.view === 'slides') return;
+    place(S, liveT(S), false); setFree(true); spot(S); M.emit('fit', S.T);
+  };
+  M.focus = function () { setFree(false); M.refit(true); };
+  // focus one box of a slide / sheet problem (null = the whole slide or the whole problem)
+  M.focusCell = function (c) {
+    const n = (M.P().cells || []).length;
+    M.st.cell = c != null && c >= 0 && c < n ? c : null;
+    setFree(false); M.refit(true); M.emit('cam', false); M.emit('cell', M.st.cell);
+  };
+  M.wholeSlide = () => M.focusCell(null);
+  function clampT(S, T) {
+    // keep at least a strip of the page inside the stage
+    const vp = M.vp.getBoundingClientRect(), keep = 120;
+    T.s = Math.max(0.12, Math.min(4, T.s));
+    T.x = Math.min(vp.width - keep, Math.max(keep - S.w * T.s, T.x));
+    T.y = Math.min(vp.height - keep, Math.max(keep - S.h * T.s, T.y));
+    return T;
+  }
+  function freeTo(T, anim) { const S = M.surf[M.st.view]; place(S, clampT(S, T), anim); spot(S); M.emit('fit', S.T); }
+  M.zoomBy = function (f, cx, cy) {
+    if (!freeView()) return;
+    const S = M.surf[M.st.view], T = liveT(S);
+    M.release();
+    const F = freeRect(1);
+    cx = cx == null ? F.x + F.w / 2 : cx; cy = cy == null ? F.y + F.h / 2 : cy;
+    const s = Math.max(0.12, Math.min(4, T.s * f)), px = (cx - T.x) / T.s, py = (cy - T.y) / T.s;
+    freeTo({ s, x: cx - px * s, y: cy - py * s }, true);
+  };
+  function pageAtCentre(S) {
+    const T = liveT(S), F = freeRect(1), y = (F.y + F.h / 2 - T.y) / T.s;
+    const n = Math.max(1, Math.round(S.h / (PAGE_H + PAGE_GAP)));
+    return { pg: Math.max(0, Math.min(n - 1, Math.floor(y / (PAGE_H + PAGE_GAP)))), n };
+  }
+  M.wholePage = function () {
+    if (!freeView()) return;
+    const S = M.surf[M.st.view], { pg } = pageAtCentre(S);
+    M.release();
+    freeTo(fitT(S, { x: 0, y: pg * (PAGE_H + PAGE_GAP), w: PAGE_W, h: PAGE_H }), true);
+  };
+  M.pageBy = function (d) {
+    if (!freeView()) return;
+    const S = M.surf[M.st.view], { pg, n } = pageAtCentre(S), to = Math.max(0, Math.min(n - 1, pg + d));
+    M.release();
+    freeTo(fitT(S, { x: 0, y: to * (PAGE_H + PAGE_GAP), w: PAGE_W, h: PAGE_H }), true);
+  };
+  M.pageInfo = function () { const S = M.surf[M.st.view]; return S && S.view !== 'slides' ? pageAtCentre(S) : { pg: 0, n: 1 }; };
+  function bindCam() {
+    const vp = M.vp, pts = new Map();
+    let g = null;
+    const loc = e => { const r = vp.getBoundingClientRect(); return { x: e.clientX - r.left, y: e.clientY - r.top }; };
+    const mid = () => { const a = [...pts.values()]; return { x: a.reduce((s, p) => s + p.x, 0) / a.length, y: a.reduce((s, p) => s + p.y, 0) / a.length }; };
+    const spread = () => { const a = [...pts.values()]; return a.length < 2 ? 1 : Math.hypot(a[0].x - a[1].x, a[0].y - a[1].y) || 1; };
+    const rebase = () => { const S = M.surf[M.st.view]; g = { S, T0: S.T, c0: mid(), d0: spread(), moved: g ? g.moved : false }; };
+    vp.addEventListener('pointerdown', e => {
+      if (M.opts.freeCam && M.st.view === 'slides' && M.st.cell != null && !['pen', 'hl', 'erase'].includes(M.st.ink)) {
+        pts.set(e.pointerId, loc(e)); g = { slide: true, c0: loc(e) }; return;
+      }
+      if (!freeView()) return;
+      const inking = ['pen', 'hl', 'erase'].includes(M.st.ink);
+      pts.set(e.pointerId, loc(e));
+      if (inking && pts.size < 2) return; // one finger or the pen writes; two fingers move the page
+      if (inking) Object.values(M.surf).forEach(S => S.cancel && S.cancel());
+      if (pts.size > 1 || (g && g.moved)) { M.release(); g = { moved: true }; }
+      rebase();
+    });
+    addEventListener('pointermove', e => {
+      if (!g || !pts.has(e.pointerId)) return;
+      pts.set(e.pointerId, loc(e));
+      const c = mid();
+      if (g.slide) {
+        if (pts.size > 1 || Math.hypot(c.x - g.c0.x, c.y - g.c0.y) >= 8) { g.slide = false; g.moved = true; g.done = true; M._noClick = Date.now(); M.wholeSlide(); }
+        return;
+      }
+      if (g.done || !freeView()) return;
+      if (!g.moved) {
+        if (Math.hypot(c.x - g.c0.x, c.y - g.c0.y) < 8) return;
+        // past the threshold: let go of focus here and move from this point on (no jump)
+        M.release(); g.moved = true; g.T0 = g.S.T; g.c0 = c; g.d0 = spread();
+        document.body.classList.add('panning');
+      }
+      const T0 = g.T0, s = pts.size > 1 ? Math.max(0.12, Math.min(4, T0.s * spread() / g.d0)) : T0.s;
+      const px = (g.c0.x - T0.x) / T0.s, py = (g.c0.y - T0.y) / T0.s;
+      freeTo({ s, x: c.x - px * s, y: c.y - py * s }, false);
+    });
+    const up = e => {
+      if (!pts.has(e.pointerId)) return;
+      pts.delete(e.pointerId);
+      if (!g) return;
+      if (g.moved) M._noClick = Date.now();
+      if (pts.size) rebase(); else { g = null; document.body.classList.remove('panning'); }
+    };
+    addEventListener('pointerup', up); addEventListener('pointercancel', up);
+    vp.addEventListener('wheel', e => {
+      if (M.opts.freeCam && M.st.view === 'slides') { if (M.st.cell != null && (!e.ctrlKey || e.deltaY > 0)) { e.preventDefault(); M.wholeSlide(); } return; }
+      if (!freeView()) return;
+      e.preventDefault();
+      const S = M.surf[M.st.view];
+      if (!M.st.free || M.camAnim) M.release();
+      const T = S.T;
+      if (e.ctrlKey) { const p = loc(e), s = Math.max(0.12, Math.min(4, T.s * Math.exp(-e.deltaY * 0.004))); freeTo({ s, x: p.x - (p.x - T.x) / T.s * s, y: p.y - (p.y - T.y) / T.s * s }, false); }
+      else freeTo({ s: T.s, x: T.x - (e.shiftKey ? e.deltaY : e.deltaX), y: T.y - (e.shiftKey ? 0 : e.deltaY) }, false);
+    }, { passive: false });
+  }
   /* the problem on screen (viewport coords) */
   M.problemScreenRect = function () {
     const S = M.surf[M.st.view], r = targetRect(S), T = S.T;
@@ -190,7 +323,7 @@
   };
   M.setLesson = function (i, prob = 0) {
     if (i === M.st.lesson && M.surf.slides) return M.go(prob);
-    M.st.lesson = i; M.st.prob = prob;
+    M.st.lesson = i; M.st.prob = prob; M.st.cell = null; M.st.free = false;
     M.wins.slice().forEach(w => M.closeTool(w.k, true));
     M.build();
     M.emit('problem', M.P()); M.emit('lesson', M.L());
@@ -204,13 +337,28 @@
     sec.setAttribute('data-sec', p.part);
     sec.innerHTML = p.slide;
     applyMagic(S);
+    measureCells(S);
   }
+  // the boxes of a slide with several problems, in slide coordinates (only when the problem lists cells)
+  const CELL_SEL = '.wcell, .acell, .ccell, .ylist > li, .ecell';
+  function measureCells(S) {
+    const p = M.P(), c = S.content.getBoundingClientRect(), k = c.width / SLIDE_W || 1;
+    S.cells = (p.cells || []).length ? $$(CELL_SEL, S.content).slice(0, p.cells.length).map(el => { const b = el.getBoundingClientRect(); return pad({ x: (b.left - c.left) / k, y: (b.top - c.top) / k, w: b.width / k, h: b.height / k }, 14); }) : [];
+  }
+  M.cellAtSlide = function (e) {
+    const S = M.surf.slides, [x, y] = pt(S, e);
+    const i = S.cells.findIndex(r => x >= r.x && x <= r.x + r.w && y >= r.y && y <= r.y + r.h);
+    return i < 0 ? null : i;
+  };
   M.go = function (i, opt = {}) {
     const L = M.L();
     i = Math.max(0, Math.min(L.problems.length - 1, i));
-    if (i === M.st.prob && !opt.force) return;
+    const cell = opt.cell != null && (L.problems[i].cells || [])[opt.cell] ? opt.cell : null;
+    if (i === M.st.prob && !opt.force) { if (cell !== M.st.cell || M.st.free) M.focusCell(cell); return; }
+    M.st.cell = cell;
     const dir = i > M.st.prob ? 1 : -1;
     M.st.prob = i;
+    setFree(false); // a new problem is always in focus
     const S = M.surf[M.st.view];
     if (M.st.view === 'slides') {
       const style = M.opts.probTransition || 'slide';
@@ -236,14 +384,23 @@
     M.emit('problem', M.P());
     syncHash();
   };
-  M.next = () => M.go(M.st.prob + 1);
-  M.prev = () => M.go(M.st.prob - 1);
+  // with opts.cellStep, ◀ ▶ also step through the boxes of a slide with several problems
+  M.next = function () {
+    const n = (M.P().cells || []).length;
+    if (M.opts.cellStep && n && (M.st.cell == null || M.st.cell < n - 1)) return M.focusCell(M.st.cell == null ? 0 : M.st.cell + 1);
+    M.go(M.st.prob + 1);
+  };
+  M.prev = function () {
+    if (M.opts.cellStep && M.st.cell != null) return M.focusCell(M.st.cell > 0 ? M.st.cell - 1 : null);
+    M.go(M.st.prob - 1);
+  };
   function bestFor(k) { const p = M.P(); return p.best.concat(p.support).find(t => t.k === k); }
 
   /* ---------------------------------------------------------------- view switch with FLIP morph */
   M.setView = function (v) {
     if (v === M.st.view || !M.surf[v]) return;
     const A = M.surf[M.st.view], B = M.surf[v];
+    setFree(false); // the same problem stays in focus on the new view
     const from = M.problemScreenRect();
     M.st.view = v;
     const rB = targetRect(B), T1 = fitT(B, rB);
@@ -356,8 +513,10 @@
       cur = null;
     };
     S.ink.addEventListener('pointerup', end); S.ink.addEventListener('pointercancel', end);
+    S.cancel = () => { if (cur && cur.el) cur.el.remove(); cur = null; }; // a second finger: move the page instead
     // taps on the content: magic colour, magic answer, pick a problem on the sheet
     S.content.addEventListener('click', e => {
+      if (M._noClick && Date.now() - M._noClick < 350) return; // the end of a drag that moved the page
       const mode = M.st.ink;
       if (mode === 'magic') {
         // the smallest shape under the finger wins (a tap on a label inside a part still colours that part)
@@ -388,11 +547,22 @@
         if (i >= 0) Ly.answers.splice(i, 1); else Ly.answers.push(key);
         applyMagic(S); return;
       }
+      if (mode === 'pointer' && S.view === 'slides' && M.opts.freeCam) {
+        const c = M.cellAtSlide(e);
+        if (c != null && c !== M.st.cell) M.focusCell(c);
+      }
       if (mode === 'pointer' && S.view !== 'slides') {
-        const q = probAt(S, e);
+        const q = probAt(S, e), c = q != null ? cellAt(S, e, q) : null;
+        if (q != null && M.opts.freeCam && (q !== M.st.prob || c !== M.st.cell || M.st.free)) { M.go(q, { cell: c }); return; }
         if (q != null && q !== M.st.prob) M.go(q);
+        else if (q != null && M.st.free) M.focus(); // tap the problem again: focus it
       }
     });
+  }
+  function cellAt(S, e, q) {
+    const [x, y] = pt(S, e), cr = S.cellRects[q] || [];
+    const i = cr.findIndex(r => r && x >= r.x && x <= r.x + r.w && y >= r.y && y <= r.y + r.h);
+    return i < 0 ? null : i;
   }
   function probAt(S, e) {
     const [x, y] = pt(S, e);
@@ -831,10 +1001,10 @@
   /* ---------------------------------------------------------------- switcher between the mockups */
   function switcher() {
     if (/embed=1/.test(location.search)) { document.body.classList.add('embed'); return; }
-    const cur = (location.pathname.match(/([abc])\.html$/) || [])[1];
-    const s = h('nav', '', `<a href="index.html" title="Compare the options">Mockups</a>${['a', 'b', 'c'].map(x => `<a href="${x}.html${location.hash}" class="${x === cur ? 'on' : ''}">${x.toUpperCase()}</a>`).join('')}`);
+    const cur = (location.pathname.match(/(a2|[abc])\.html$/) || [])[1];
+    const s = h('nav', '', `<a href="index.html" title="Compare the options">Mockups</a>${[['a', 'A'], ['a2', 'A+'], ['b', 'B'], ['c', 'C']].map(([x, n]) => `<a href="${x}.html${location.hash}" class="${x === cur ? 'on' : ''}">${n}</a>`).join('')}`);
     s.id = 'mockSwitch';
-    s.addEventListener('click', e => { const a = e.target.closest('a'); if (a && /[abc]\.html/.test(a.getAttribute('href'))) a.href = a.getAttribute('href').split('#')[0] + location.hash; });
+    s.addEventListener('click', e => { const a = e.target.closest('a'); if (a && /(a2|[abc])\.html/.test(a.getAttribute('href'))) a.href = a.getAttribute('href').split('#')[0] + location.hash; });
     document.body.appendChild(s);
   }
 
@@ -864,6 +1034,7 @@
       else if (e.key === 'p') M.setInk(M.st.ink === 'pen' ? 'pointer' : 'pen');
       else if (e.key === 'Escape') { M.closeModal(); M.setInk('pointer'); M.emit('escape'); }
     });
+    if (opts.freeCam) bindCam();
     switcher();
   };
 })();
