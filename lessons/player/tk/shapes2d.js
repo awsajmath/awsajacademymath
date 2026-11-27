@@ -27,7 +27,11 @@
 .wyt .sh-handle { fill: var(--accent); stroke: var(--win); stroke-width: 3; cursor: grab; }
 .wyt .sh-hline { stroke: var(--accent); stroke-width: 3; stroke-dasharray: 5 5; pointer-events: none; }
 .wyt .sh-harr { fill: none; stroke: var(--accent-ink); stroke-width: 2.6; stroke-linecap: round; pointer-events: none; }
-.wyt .sh-bg { fill: transparent; }`;
+.wyt .sh-bg { fill: transparent; }
+/* a long choice list (the shape names) in 3 columns, so it fits a 768 px screen */
+.wy-kp.choice:has(.kp-keys > button:nth-child(9)) { width: 640px; }
+.wy-kp.choice .kp-keys:has(> button:nth-child(9)) { grid-template-columns: repeat(3, 1fr); }
+.wy-kp.choice .kp-keys:has(> button:nth-child(9)) > button { font-size: 16px; line-height: 1.1; padding: 0 10px; }`;
     document.head.appendChild(st);
   }
   const D2R = Math.PI / 180, W = 900;
