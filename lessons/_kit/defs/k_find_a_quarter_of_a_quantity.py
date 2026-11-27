@@ -242,3 +242,6 @@ L["warm4_guides"] = [
        "Frame: “Double 3 is 6.”", "Show 3 fingers on each hand.", "Writing 3. Response: “Double means 2 groups of 3.”", [{"k": "dotcards", "n": 6, "layout": "domino", "parts": [3, 3]}],
        S(["Show 3 fingers on each hand.", "Count all: 6."], ["Draw 3 dots and 3 dots.", "Count all: 6."], "“Double 3 is 6.”", [{"k": "fingers", "n": 6}])),
 ]
+
+# R7 (page cap: answer-sized boxes made the sheet longer; the last I Do is taught on the slides only)
+L["ido"][-1]["sheet"] = False

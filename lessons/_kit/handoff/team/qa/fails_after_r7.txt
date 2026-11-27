@@ -1,0 +1,165 @@
+# Lessons still failing check_layout after round 7 (branch r7, 27 Nov)
+# Checked: the 199 in r7_fail_ids.txt plus every new-design lesson with answer-sized boxes (777 in all).
+# 728 pass (0 FAIL) and were re-rendered and committed; these 49 were NOT re-rendered (their folders are unchanged).
+# Of the 199, 135 failed at the start of the round; 35 of them still fail. 10 others failed on drafts-w09 too but were
+# not in the list (e.g. K page 1 too full). 4 newly fail with the answer-sized boxes (marked NEW):
+#   G2_Multiples_of_10, G3_Properties_of_multiplication, G3_Related_facts_multiplication_and_division, G4_Short_division
+# Needs Tim: PK_3_D_shapes_in_the_environment and PK_Play_with_and_build_doubles (cap 2 holds only if the ★★ You Do
+# leaves the sheet); K_Addition_problems (Extra Practice needs 3 pages); the other page-cap lessons can use
+# sheet=False (I Do) / extra=True (We Do, You Do) in their defs, or accept one more page.
+# id | reasons (first FAIL lines)
+
+G1_Choose_notes_and_coins | picture does not grow into its cell (picture-fill limit; content: pair or widen the cell)
+    x1 space Extra You Do 5 picture uses 46% of the free height in its cell (29 of 63 mm): scale it up
+    p3 space I Do 3 picture uses 48% of the free height in its cell (31 of 66 mm): scale it up
+G1_Count_in_fractions_up_to_a_whole | other ; picture does not grow into its cell (picture-fill limit; content: pair or widen the cell)
+    p5 exit Exit ticket exit ticket starts 142 mm from the top, not in the bottom half (from 148.5 mm)
+    p5 space Exit 1 picture uses 37% of the free height in its cell (23 of 63 mm): scale it up
+G1_Doubling_and_halving | picture does not grow into its cell (picture-fill limit; content: pair or widen the cell)
+    x1 space Extra We Do 4 picture uses 45% of the free height in its cell (25 of 56 mm): scale it up
+G1_Find_three_quarters | calculation cell: page 1 is packed so the warm-up / check calc cell has too little grid (content: lighter page 1)
+    p1 calc Warm-up 3 option A cell: 38% of the cell is not grid paper (over 35%)
+    p1 calc Warm-up 3 option A grid only 21 mm tall (under 2.5 squares)
+    p1 calc Warm-up 4 option A cell: 38% of the cell is not grid paper (over 35%)
+    p1 calc Warm-up 4 option A grid only 21 mm tall (under 2.5 squares)
+G1_Introduce_the_multiplication_symbol | calculation cell: page 1 is packed so the warm-up / check calc cell has too little grid (content: lighter page 1) ; page cap: content does not fit the grade cap even with every allowed move (needs Tim: accept a page more, or drop/merge problems)
+    pages - 6 pages, cap for Grade 1 is 5 (move the rest to Extra Practice)
+    pages - renderer could not keep the sheet within its page cap
+    p1 calc Warm-up 1 option A grid only 24 mm tall (under 2.5 squares)
+G1_Mixed_addition_and_subtraction | picture does not grow into its cell (picture-fill limit; content: pair or widen the cell)
+    p2 space I Do 1 picture uses 45% of the free height in its cell (26 of 57 mm): scale it up
+    p3 space We Do 1 picture uses 49% of the free height in its cell (30 of 61 mm): scale it up
+G1_Order_objects_and_numbers | picture does not grow into its cell (picture-fill limit; content: pair or widen the cell)
+    x1 space Extra You Do 3 picture uses 45% of the free height in its cell (27 of 61 mm): scale it up
+    x2 space Extra You Do 5 picture uses 44% of the free height in its cell (26 of 60 mm): scale it up
+G1_Sort_3D_shapes | picture does not grow into its cell (picture-fill limit; content: pair or widen the cell)
+    x2 space Extra You Do 8 picture uses 44% of the free height in its cell (30 of 68 mm): scale it up
+G2_Add_and_subtract_on_a_number_line | digits under half the box height in a line with choice buttons (not sized by _answers)
+    x1 num-size Extra You Do 5 digits 8.8 mm tall beside 22.7 mm boxes (ratio 0.39, want 0.5 or more)
+    x2 num-size Extra You Do 6 digits 8.8 mm tall beside 22.7 mm boxes (ratio 0.39, want 0.5 or more)
+    x2 num-size Extra You Do 8 digits 8.8 mm tall beside 22.7 mm boxes (ratio 0.39, want 0.5 or more)
+    p2 num-size I Do 1 digits 8.8 mm tall beside 22.7 mm boxes (ratio 0.39, want 0.5 or more)
+G2_Add_two_numbers_across_a_100 | answer line wider than its check cell (renderer estimate; content: shorter line) ; calculation cell: page 1 is packed so the warm-up / check calc cell has too little grid (content: lighter page 1) ; page cap: content does not fit the grade cap even with every allowed move (needs Tim: accept a page more, or drop/merge problems)
+    pages Extra Practice Extra Practice sheet is 3 pages, cap is 2
+    p1 split Check B answer line 59 mm wide, its cell has 54 mm: it runs out of the box
+    p5 calc You Do 4 option A cell: 40% of the cell is not grid paper (over 35%)
+G2_Measure_in_centimetres_and_millimetres | picture does not grow into its cell (picture-fill limit; content: pair or widen the cell)
+    x2 space Extra You Do 8 picture uses 48% of the free height in its cell (28 of 58 mm): scale it up
+G2_Reasoning_with_fractions_of_an_amount | calculation cell: page 1 is packed so the warm-up / check calc cell has too little grid (content: lighter page 1)
+    x1 calc Extra You Do 3 option A cell: 37% of the cell is not grid paper (over 35%)
+G2_Solve_problems_with_time | calculation cell: page 1 is packed so the warm-up / check calc cell has too little grid (content: lighter page 1)
+    p1 calc Warm-up 3 option A cell: 36% of the cell is not grid paper (over 35%)
+    p1 calc Warm-up 3 option A grid only 22 mm tall (under 2.5 squares)
+G2_Subtract_money | calculation cell: page 1 is packed so the warm-up / check calc cell has too little grid (content: lighter page 1)
+    p1 calc Warm-up 3 option A cell: 36% of the cell is not grid paper (over 35%)
+    p1 calc Warm-up 3 option A grid only 22 mm tall (under 2.5 squares)
+    p1 calc Warm-up 4 option A cell: 36% of the cell is not grid paper (over 35%)
+    p1 calc Warm-up 4 option A grid only 22 mm tall (under 2.5 squares)
+G2_Use_scales | picture does not grow into its cell (picture-fill limit; content: pair or widen the cell)
+    x2 space Extra You Do 8 picture uses 45% of the free height in its cell (47 of 105 mm): scale it up
+G3_Add_two_or_more_fractions | answer line or picture wider than its cell (renderer estimate; content: shorter line)
+    p1 overflow Warm-up 2 part of the problem crosses its cell edge by 1.2 mm (span.ns.u.wd "QR 2 = dirhams")
+G3_Convert_between_analogue_and_digital_times | answer line wider than its check cell (renderer estimate; content: shorter line)
+    p1 split Check C answer line 56 mm wide, its cell has 54 mm: it runs out of the box
+G3_Count_squares | picture does not grow into its cell (picture-fill limit; content: pair or widen the cell)
+    x1 space Extra You Do 5 picture uses 50% of the free height in its cell (26 of 52 mm): scale it up
+G3_Describe_translation_on_a_grid | calculation cell: page 1 is packed so the warm-up / check calc cell has too little grid (content: lighter page 1)
+    p1 calc Warm-up 1 option A cell: 39% of the cell is not grid paper (over 35%)
+    p1 calc Warm-up 1 option A grid only 19 mm tall (under 2.5 squares)
+G3_Estimate_with_money | off center (follows from an overflow in the same cell)
+    p1 center Warm-up 2 answer line off center: 38.1 mm left, 34.4 mm right
+G3_Hundredths_as_fractions | calculation cell: page 1 is packed so the warm-up / check calc cell has too little grid (content: lighter page 1) ; other ; page cap: content does not fit the grade cap even with every allowed move (needs Tim: accept a page more, or drop/merge problems)
+    pages - renderer could not keep the sheet within its page cap
+    p1 calc Warm-up 3 option A cell: 39% of the cell is not grid paper (over 35%)
+    p1 calc Warm-up 3 option A grid only 19 mm tall (under 2.5 squares)
+    p1 calc Warm-up 4 option A cell: 39% of the cell is not grid paper (over 35%)
+G3_Identify_angles | picture does not grow into its cell (picture-fill limit; content: pair or widen the cell)
+    p5 space You Do 7 picture uses 30% of the free height in its cell (24 of 79 mm): scale it up
+G3_Make_a_whole_with_tenths | answer line or picture wider than its cell (renderer estimate; content: shorter line)
+    p1 overflow Warm-up 4 part of the problem crosses its cell edge by 1.2 mm (span.ns.u.wd "× = 18")
+G3_Tenths_as_fractions | answer line or picture wider than its cell (renderer estimate; content: shorter line) ; picture does not grow into its cell (picture-fill limit; content: pair or widen the cell)
+    p1 overflow Warm-up 4 part of the problem crosses its cell edge by 1.2 mm (span.ns.u.wd "× = 20")
+    p5 space You Do 4 picture uses 43% of the free height in its cell (23 of 53 mm): scale it up
+G3_Years_months_weeks_and_days | calculation cell: page 1 is packed so the warm-up / check calc cell has too little grid (content: lighter page 1)
+    p1 calc Warm-up 1 option A cell: 35% of the cell is not grid paper (over 35%)
+    p1 calc Warm-up 1 option A grid only 22 mm tall (under 2.5 squares)
+    p1 calc Warm-up 2 option A cell: 35% of the cell is not grid paper (over 35%)
+    p1 calc Warm-up 2 option A grid only 22 mm tall (under 2.5 squares)
+G4_3D_shapes | picture does not grow into its cell (picture-fill limit; content: pair or widen the cell)
+    p4 space We Do 3 picture uses 42% of the free height in its cell (32 of 78 mm): scale it up
+G4_Convert_mixed_numbers_to_improper_fractions | other
+    p1 grid Check B multi-step problem has 0 mm of grid working space, needs 40% of its row (75 mm)
+G4_Divide_and_interpret_the_remainder | picture does not grow into its cell (picture-fill limit; content: pair or widen the cell)
+    p2 space I Do 1 picture uses 32% of the free height in its cell (17 of 52 mm): scale it up
+G4_Find_missing_numbers | answer line or picture wider than its cell (renderer estimate; content: shorter line)
+    p1 overflow Check A part of the problem crosses its cell edge by 11.6 mm (span. "120 − 80")
+G4_Measure_angles_up_to_180 | picture does not grow into its cell (picture-fill limit; content: pair or widen the cell)
+    p5 space You Do 7 picture uses 43% of the free height in its cell (34 of 80 mm): scale it up
+G4_Regular_and_irregular_polygons | picture does not grow into its cell (picture-fill limit; content: pair or widen the cell)
+    p3 space We Do 1 picture uses 46% of the free height in its cell (39 of 84 mm): scale it up
+G5_Compare_digit_values | answer line or picture wider than its cell (renderer estimate; content: shorter line)
+    x1 overflow Extra We Do 4 part of the problem crosses its cell edge by 0.9 mm (span.ns.u.wd "A is times B.")
+    x2 overflow Extra You Do 10 part of the problem crosses its cell edge by 0.9 mm (span.ns.u.wd "7 is times 0.7.")
+G5_Form_ordered_pairs | calculation cell: page 1 is packed so the warm-up / check calc cell has too little grid (content: lighter page 1)
+    p1 calc Warm-up 3 option A cell: 40% of the cell is not grid paper (over 35%)
+G5_Generate_two_sequences | calculation cell: page 1 is packed so the warm-up / check calc cell has too little grid (content: lighter page 1)
+    p1 calc Warm-up 3 option A cell: 43% of the cell is not grid paper (over 35%)
+G5_Introduction_to_the_ratio_symbol | picture does not grow into its cell (picture-fill limit; content: pair or widen the cell)
+    p2 space I Do 1 picture uses 42% of the free height in its cell (32 of 78 mm): scale it up
+G5_Miles_and_kilometres | other
+    p3 split I Do 3 an answer box sits on a different line from its words
+K_Addition_add_more | page cap: content does not fit the grade cap even with every allowed move (needs Tim: accept a page more, or drop/merge problems)
+    pages - 5 pages, cap for Kindergarten is 4 (move the rest to Extra Practice)
+    pages - renderer could not keep the sheet within its page cap
+K_Addition_add_together | page cap: content does not fit the grade cap even with every allowed move (needs Tim: accept a page more, or drop/merge problems)
+    pages - 5 pages, cap for Kindergarten is 4 (move the rest to Extra Practice)
+    pages - renderer could not keep the sheet within its page cap
+K_Addition_problems | page cap: content does not fit the grade cap even with every allowed move (needs Tim: accept a page more, or drop/merge problems)
+    pages Extra Practice Extra Practice sheet is 3 pages, cap is 2
+K_Count_in_2s | other ; page cap: content does not fit the grade cap even with every allowed move (needs Tim: accept a page more, or drop/merge problems)
+    pages - renderer could not keep the sheet within its page cap
+    p1 overflow - content runs past the page body (renderer report)
+    p1 overflow Check B problem ends 4.3 mm below the page body
+    p1 overflow Check C problem ends 4.3 mm below the page body
+K_Make_equal_groups_grouping | other ; page cap: content does not fit the grade cap even with every allowed move (needs Tim: accept a page more, or drop/merge problems)
+    pages - renderer could not keep the sheet within its page cap
+    p1 overflow - content runs past the page body (renderer report)
+    p1 overflow Check B problem ends 2.7 mm below the page body
+    p1 overflow Check C problem ends 2.7 mm below the page body
+K_Subtraction_counting_back | other ; page cap: content does not fit the grade cap even with every allowed move (needs Tim: accept a page more, or drop/merge problems)
+    pages - renderer could not keep the sheet within its page cap
+    p1 overflow - content runs past the page body (renderer report)
+    p1 overflow Check B problem ends 10.4 mm below the page body
+    p1 overflow Check C problem ends 10.4 mm below the page body
+K_Subtraction_on_a_number_line | other ; page cap: content does not fit the grade cap even with every allowed move (needs Tim: accept a page more, or drop/merge problems)
+    pages - renderer could not keep the sheet within its page cap
+    p1 overflow - content runs past the page body (renderer report)
+    p1 overflow Check B problem ends 10.0 mm below the page body
+    p1 overflow Check C problem ends 10.0 mm below the page body
+PK_3_D_shapes_in_the_environment | page cap: content does not fit the grade cap even with every allowed move (needs Tim: accept a page more, or drop/merge problems)
+    pages - 3 pages, cap for PK4 is 2 (move the rest to Extra Practice)
+    pages - renderer could not keep the sheet within its page cap
+PK_Play_with_and_build_doubles | page cap: content does not fit the grade cap even with every allowed move (needs Tim: accept a page more, or drop/merge problems)
+    pages - 3 pages, cap for PK4 is 2 (move the rest to Extra Practice)
+    pages - renderer could not keep the sheet within its page cap
+G2_Multiples_of_10 | NEW ; picture does not grow into its cell (picture-fill limit; content: pair or widen the cell)
+    p5 space Exit 1 picture uses 22% of the free height in its cell (10 of 45 mm): scale it up
+G3_Properties_of_multiplication | NEW ; calculation cell: page 1 is packed so the warm-up / check calc cell has too little grid (content: lighter page 1)
+    p1 calc Warm-up 1 option A cell: 37% of the cell is not grid paper (over 35%)
+    p1 calc Warm-up 1 option A grid only 21 mm tall (under 2.5 squares)
+    p1 calc Warm-up 2 option A cell: 37% of the cell is not grid paper (over 35%)
+    p1 calc Warm-up 2 option A grid only 21 mm tall (under 2.5 squares)
+G4_Short_division | NEW ; picture does not grow into its cell (picture-fill limit; content: pair or widen the cell)
+    p5 space You Do 7 picture uses 49% of the free height in its cell (24 of 50 mm): scale it up
+G3_Related_facts_multiplication_and_division | NEW ; other
+    p1 split Warm-up 2 an answer box sits on a different line from its words
+
+# 49 lessons; by reason:
+#    18  picture does not grow into its cell (picture-fill limit; content: pair or widen the cell)
+#    12  calculation cell: page 1 is packed so the warm-up / check calc cell has too little grid (content: lighter page 1)
+#    12  page cap: content does not fit the grade cap even with every allowed move (needs Tim: accept a page more, or drop/merge problems)
+#     9  other
+#     5  answer line or picture wider than its cell (renderer estimate; content: shorter line)
+#     2  answer line wider than its check cell (renderer estimate; content: shorter line)
+#     1  digits under half the box height in a line with choice buttons (not sized by _answers)
+#     1  off center (follows from an overflow in the same cell)

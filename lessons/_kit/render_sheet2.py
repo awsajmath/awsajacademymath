@@ -964,8 +964,10 @@ def _main(L, blk, rows, G_, youdo=None, wedo=None, exits=None, exit_small=False)
     else: WIDE_CHK = -1
     # a check line that will not fit even two thirds (landscape boxes, Tim Q4) takes the whole width in a row of its own
     FULL_CHK = -1
-    if WIDE_CHK >= 0 and (not _answers(f'<div class="cell">{_vis(_pull(L["prereq"][WIDE_CHK]["q"]))}</div>', G_, 78)[1] or sum(_w) >= 2):
-        FULL_CHK, WIDE_CHK = WIDE_CHK, -1             # (two checks too wide for a third: the first takes a row, the others share halves)
+    if WIDE_CHK >= 0:
+        _f78 = [w and not _answers(f'<div class="cell">{_vis(_pull(p["q"]))}</div>', G_, 78)[1] for w, p in zip(_w, L['prereq'])]
+        if True in _f78: FULL_CHK, WIDE_CHK = _f78.index(True), -1      # the check that needs the most room takes a row
+        elif sum(_w) >= 2: FULL_CHK, WIDE_CHK = WIDE_CHK, -1           # (two checks too wide for a third: the first takes a row, the others share halves)
     def _track(p): return G_ in FILL_GRADES and any(_is_track(m.group(0)) for m in re.finditer(r'<svg\b.*?</svg>', _vis(_pull(p['q'])), re.S))
     WIDES = {i for i, p in enumerate(L['prereq']) if (i == WIDE_CHK or _track(p)) and i != FULL_CHK}
     if FULL_CHK >= 0: WIDES = set()                     # the other two share their row in halves
