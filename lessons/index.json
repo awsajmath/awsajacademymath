@@ -5769,6 +5769,17 @@
    "ccss": "K.OA.A.3, 1.OA.B.3, 1.OA.B.4"
   },
   {
+   "id": "K_Represent_objects",
+   "grade": "K",
+   "title": "Represent objects",
+   "path": "lessons/k-represent-objects/",
+   "sheet": "lessons/k-represent-objects/sheet.pdf",
+   "extra": "lessons/k-represent-objects/extra.pdf",
+   "slides": 21,
+   "wrm": "WRM Year 1 · Autumn Block 1 · Step 4",
+   "ccss": "K.CC.A.3, K.CC.B.4"
+  },
+  {
    "id": "K_Sort_2D_shapes",
    "grade": "K",
    "title": "Sort 2D shapes",
@@ -5800,6 +5811,17 @@
    "slides": 23,
    "wrm": "WRM Year 1 · Autumn Block 3 · Step 2",
    "ccss": ""
+  },
+  {
+   "id": "K_Sort_count_find_total",
+   "grade": "K",
+   "title": "Sort into categories, count each group and find the total",
+   "path": "lessons/k-sort-into-categories-count-each-group-and-find-the-total/",
+   "sheet": "lessons/k-sort-into-categories-count-each-group-and-find-the-total/sheet.pdf",
+   "extra": "lessons/k-sort-into-categories-count-each-group-and-find-the-total/extra.pdf",
+   "slides": 25,
+   "wrm": "Custom CCSS lesson · #2",
+   "ccss": "K.MD.B.3, K.CC.B.5"
   },
   {
    "id": "K_Subtract_ones_using_number_bonds",
