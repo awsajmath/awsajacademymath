@@ -47,19 +47,169 @@ MOCK_ADD("g2", "problems", {
  "cells": [
   {
    "label": "Warm-up 1",
-   "q": "warm-0"
+   "q": "warm-0",
+   "guide": {
+    "intro": "In this box we count the sides of a pentagon.",
+    "point": "A pentagon has 5 sides.",
+    "steps": [
+     "Put a dot on one side.",
+     "Count each side once: 5."
+    ],
+    "ell": "Frame: “A pentagon has ___ sides.”",
+    "tier2": "Make it with 5 straws.",
+    "watch": "Counting a side twice. Response: “Start at the dot.”",
+    "concrete": [
+     "Make it with 5 straws."
+    ],
+    "visual": [
+     "Number each side."
+    ]
+   },
+   "best": [
+    {
+     "k": "shapes2d",
+     "cfg": "pentagon"
+    }
+   ],
+   "support": [
+    {
+     "k": "shapes2d",
+     "cfg": "pentagon"
+    },
+    {
+     "k": "money",
+     "cfg": "real coins"
+    }
+   ]
   },
   {
    "label": "Warm-up 2",
-   "q": "warm-1"
+   "q": "warm-1",
+   "guide": {
+    "intro": "In this box we count the money.",
+    "point": "Count the biggest coins first, then count on.",
+    "steps": [
+     "25.",
+     "35.",
+     "40, 41."
+    ],
+    "ell": "Frame: “There are ___ dirhams.”",
+    "tier2": "Use play coins.",
+    "watch": "Writing 4. Response: “What is each coin worth?”",
+    "concrete": [
+     "Use play coins. Count on: 25, 35, 40, 41."
+    ],
+    "visual": [
+     "Write the total under each coin."
+    ]
+   },
+   "best": [
+    {
+     "k": "money",
+     "cfg": "25, 10, 5, 1 dh"
+    }
+   ],
+   "support": [
+    {
+     "k": "money",
+     "cfg": "25, 10, 5, 1 dh"
+    },
+    {
+     "k": "barmodel",
+     "cfg": "26 = ? + 9"
+    }
+   ]
   },
   {
    "label": "Warm-up 3",
-   "q": "warm-2"
+   "q": "warm-2",
+   "guide": {
+    "intro": "In this box we read the clock.",
+    "point": "Long hand on 6: half past.",
+    "steps": [
+     "The long hand is on 6: half past.",
+     "The short hand is past 7.",
+     "Circle half past 7."
+    ],
+    "ell": "Frame: “It is half past ___.”",
+    "tier2": "Move the hands on a clock.",
+    "watch": "Circling 7 o'clock. Response: “Where is the long hand?”",
+    "concrete": [
+     "Set a clock to 7:00. Move the long hand to 6."
+    ],
+    "visual": [
+     "Draw the clock. Shade the half."
+    ]
+   },
+   "best": [
+    {
+     "k": "clock",
+     "cfg": "7:30"
+    }
+   ],
+   "support": [
+    {
+     "k": "clock",
+     "cfg": "7:30"
+    },
+    {
+     "k": "money",
+     "cfg": "real coins"
+    }
+   ]
   },
   {
    "label": "Warm-up 4",
-   "q": "warm-3"
+   "q": "warm-3",
+   "guide": {
+    "intro": "In this box we solve a story: Noor gives away stickers.",
+    "point": "Fewer stickers are left, so subtract.",
+    "steps": [
+     "Gives away means take away.",
+     "26 − 6 = 20. 20 − 3 = 17."
+    ],
+    "ell": "Frame: “Noor has ___ stickers left.”",
+    "tier2": "Act it out with cubes.",
+    "watch": "Writing 35 (adds). Response: “Gives away: fewer left.”",
+    "concrete": [
+     "Build 26. Take away 9: take 6, swap a rod, take 3 more: 17."
+    ],
+    "visual": [
+     "Draw a line. Jump back 6 to 20, then 3 to 17."
+    ]
+   },
+   "best": [
+    {
+     "k": "barmodel",
+     "cfg": ""
+    },
+    {
+     "k": "numberline",
+     "from": 15,
+     "to": 30,
+     "step": 1,
+     "jumps": [
+      [
+       26,
+       20
+      ],
+      [
+       20,
+       17
+      ]
+     ]
+    }
+   ],
+   "support": [
+    {
+     "k": "barmodel",
+     "cfg": ""
+    },
+    {
+     "k": "bundles",
+     "cfg": "2 tens"
+    }
+   ]
   }
  ],
  "slide": {
@@ -205,15 +355,143 @@ MOCK_ADD("g2", "problems", {
  "cells": [
   {
    "label": "Check A",
-   "q": "pre-0"
+   "q": "pre-0",
+   "guide": {
+    "intro": "In this problem we count 4 tens.",
+    "point": "A ten is one unit worth 10.",
+    "steps": [
+     "Touch each rod.",
+     "Count in 10s: 10, 20, 30, 40.",
+     "Write 40."
+    ],
+    "say": "“4 tens. Count in 10s.”",
+    "ell": "Frame: “4 tens is ___.”",
+    "tier2": "Count real rods in 10s.",
+    "watch": "Writing 4. Response: “4 tens, not 4 ones. Count in 10s.”",
+    "concrete": [
+     "Put out 4 rods. Count in 10s: 10, 20, 30, 40."
+    ],
+    "visual": [
+     "Draw 4 sticks. Count in 10s."
+    ]
+   },
+   "best": [
+    {
+     "k": "bundles",
+     "cfg": "4 tens"
+    }
+   ],
+   "support": [
+    {
+     "k": "bundles",
+     "cfg": "4 tens"
+    },
+    {
+     "k": "base10",
+     "h": 0,
+     "t": 4,
+     "o": 0,
+     "mode": "bundles"
+    }
+   ]
   },
   {
    "label": "Check B",
-   "q": "pre-1"
+   "q": "pre-1",
+   "guide": {
+    "intro": "In this problem we find 10 more than 90.",
+    "point": "10 more than 90 is 100: 10 tens.",
+    "steps": [
+     "Show 9 rods.",
+     "Add 1 more rod.",
+     "Count: 10 tens is 100."
+    ],
+    "say": "“After 90 comes?”",
+    "ell": "Frame: “10 more than 90 is ___.”",
+    "tier2": "Count in 10s on a number track.",
+    "watch": "Writing 91. Response: “10 more, not 1 more.”",
+    "concrete": [
+     "Put out 9 rods. Add 1 more: 10 rods.",
+     "10 rods is the same as 1 flat: 100."
+    ],
+    "visual": [
+     "Draw a line in 10s. Jump 10 from 90."
+    ]
+   },
+   "best": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 100,
+     "step": 10,
+     "jumps": [
+      [
+       90,
+       100
+      ]
+     ]
+    }
+   ],
+   "support": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 100,
+     "step": 10,
+     "jumps": [
+      [
+       90,
+       100
+      ]
+     ]
+    },
+    {
+     "k": "bundles",
+     "cfg": "10 tens"
+    }
+   ]
   },
   {
    "label": "Check C",
-   "q": "pre-2"
+   "q": "pre-2",
+   "guide": {
+    "intro": "In this problem we count hundreds.",
+    "point": "Count flats in 100s.",
+    "steps": [
+     "Touch each flat.",
+     "Say 100, 200, 300.",
+     "Write 300."
+    ],
+    "say": "“Each flat is one hundred.”",
+    "ell": "Frame: “There are ___ hundreds.”",
+    "tier2": "Touch and count each flat.",
+    "watch": "Writing 3. Response: “3 hundreds. What is the number?”",
+    "concrete": [
+     "Use base 10 flats (or bags of 100 straws). Count them: 100, 200, 300."
+    ],
+    "visual": [
+     "Draw 3 squares. Count in 100s."
+    ]
+   },
+   "best": [
+    {
+     "k": "pvchart",
+     "cfg": "300"
+    }
+   ],
+   "support": [
+    {
+     "k": "pvchart",
+     "cfg": "300"
+    },
+    {
+     "k": "base10",
+     "h": 0,
+     "t": 4,
+     "o": 0,
+     "mode": "bundles"
+    }
+   ]
   }
  ],
  "slide": {
@@ -519,107 +797,6 @@ MOCK_ADD("g2", "problems", {
      500
     ]
    ]
-  }
- ]
-});
-MOCK_ADD("g2", "problems", {
- "label": "I Do 2",
- "part": "I Do",
- "q": [
-  "ido-1"
- ],
- "slideNo": 8,
- "cells": [],
- "slide": {
-  "$join": [
-   "<div class=\"bar\" style=\"background:#1F5FA8\"><span>I Do</span><small>Hundreds</small></div><b class=\"badge pb\">2</b><div class=\"prompt\">",
-   "How many tens are in 200?</div><div class=\"pvis\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 218.0 108.0\" width=\"218.0\" height=\"108.0\">",
-   "<svg x=\"0\" y=\"0\" width=\"218.0\" height=\"108.0\" viewBox=\"0 0 218 108\"><rect x=\"4\" y=\"4\" width=\"100\" height=\"100\" fill=\"#8cc63f\" stroke=\"#222\" stroke-width=\"1.6\"/>",
-   "<line x1=\"14\" y1=\"4\" x2=\"14\" y2=\"104\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/><line x1=\"4\" y1=\"14\" x2=\"104\" y2=\"14\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/>",
-   "<line x1=\"24\" y1=\"4\" x2=\"24\" y2=\"104\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/><line x1=\"4\" y1=\"24\" x2=\"104\" y2=\"24\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/>",
-   "<line x1=\"34\" y1=\"4\" x2=\"34\" y2=\"104\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/><line x1=\"4\" y1=\"34\" x2=\"104\" y2=\"34\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/>",
-   "<line x1=\"44\" y1=\"4\" x2=\"44\" y2=\"104\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/><line x1=\"4\" y1=\"44\" x2=\"104\" y2=\"44\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/>",
-   "<line x1=\"54\" y1=\"4\" x2=\"54\" y2=\"104\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/><line x1=\"4\" y1=\"54\" x2=\"104\" y2=\"54\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/>",
-   "<line x1=\"64\" y1=\"4\" x2=\"64\" y2=\"104\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/><line x1=\"4\" y1=\"64\" x2=\"104\" y2=\"64\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/>",
-   "<line x1=\"74\" y1=\"4\" x2=\"74\" y2=\"104\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/><line x1=\"4\" y1=\"74\" x2=\"104\" y2=\"74\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/>",
-   "<line x1=\"84\" y1=\"4\" x2=\"84\" y2=\"104\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/><line x1=\"4\" y1=\"84\" x2=\"104\" y2=\"84\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/>",
-   "<line x1=\"94\" y1=\"4\" x2=\"94\" y2=\"104\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/><line x1=\"4\" y1=\"94\" x2=\"104\" y2=\"94\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/>",
-   "<rect x=\"114\" y=\"4\" width=\"100\" height=\"100\" fill=\"#8cc63f\" stroke=\"#222\" stroke-width=\"1.6\"/>",
-   "<line x1=\"124\" y1=\"4\" x2=\"124\" y2=\"104\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/><line x1=\"114\" y1=\"14\" x2=\"214\" y2=\"14\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/>",
-   "<line x1=\"134\" y1=\"4\" x2=\"134\" y2=\"104\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/><line x1=\"114\" y1=\"24\" x2=\"214\" y2=\"24\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/>",
-   "<line x1=\"144\" y1=\"4\" x2=\"144\" y2=\"104\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/><line x1=\"114\" y1=\"34\" x2=\"214\" y2=\"34\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/>",
-   "<line x1=\"154\" y1=\"4\" x2=\"154\" y2=\"104\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/><line x1=\"114\" y1=\"44\" x2=\"214\" y2=\"44\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/>",
-   "<line x1=\"164\" y1=\"4\" x2=\"164\" y2=\"104\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/><line x1=\"114\" y1=\"54\" x2=\"214\" y2=\"54\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/>",
-   "<line x1=\"174\" y1=\"4\" x2=\"174\" y2=\"104\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/><line x1=\"114\" y1=\"64\" x2=\"214\" y2=\"64\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/>",
-   "<line x1=\"184\" y1=\"4\" x2=\"184\" y2=\"104\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/><line x1=\"114\" y1=\"74\" x2=\"214\" y2=\"74\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/>",
-   "<line x1=\"194\" y1=\"4\" x2=\"194\" y2=\"104\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/><line x1=\"114\" y1=\"84\" x2=\"214\" y2=\"84\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/>",
-   "<line x1=\"204\" y1=\"4\" x2=\"204\" y2=\"104\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/><line x1=\"114\" y1=\"94\" x2=\"214\" y2=\"94\" stroke=\"#4d7a1c\" stroke-width=\"0.7\"/></svg>",
-   "</svg></div><div class=\"frame\">100 = <span class=\"sbox\" style=\"display:inline-block;width:1.5em;height:1em;border:3px solid ",
-   "#111;border-radius:4px;vertical-align:middle;margin:0 .12em;background:#fff\"></span> tens<br>",
-   "200 = <span class=\"sbox\" style=\"display:inline-block;width:1.5em;height:1em;border:3px solid #111;border-radius:4px;vertical-align:middle;margin:0 ",
-   ".12em;background:#fff\"></span> tens</div><div class=\"answer\" hidden>Answer: 100 = 10 tens, 200 = 20 tens</div>"
-  ]
- },
- "answer": "Answer: 100 = 10 tens, 200 = 20 tens",
- "intro": "In this problem we find the tens in 100 and in 200.",
- "guide": {
-  "intro": "In this problem we find the tens in 100 and in 200.",
-  "point": "A flat is 10 tens, so 2 flats are 20 tens.",
-  "steps": [
-   "Count the tens in one flat: 10.",
-   "Say: 10 tens = 1 hundred.",
-   "Count the tens in 2 flats: 20.",
-   "Write 100 = 10 tens and 200 = 20 tens."
-  ],
-  "say": "“How many tens in 100? In 200?”",
-  "students": "“There are 20 tens in 200.”",
-  "ell": "Frame: “There are ___ tens in ___.”",
-  "tier2": "Lay 10 rods on each flat. Count the rods.",
-  "watch": "Saying 2 tens in 200. Response: “2 hundreds. Each hundred is 10 tens.”",
-  "concrete": [
-   "Lay 10 rods on a flat: they cover it. 100 is 10 tens.",
-   "Do it again for a second flat: 20 tens."
-  ],
-  "visual": [
-   "Draw 2 flats. Split each into 10 rods."
-  ]
- },
- "notes": {
-  "$join": [
-   "STUDENTS: In this problem we find the tens in 100 and in 200.\nSAY: “How many tens in 100? In 200?”\n",
-   "DO: 1. Count the tens in one flat: 10. 2. Say: 10 tens = 1 hundred. 3. Count the tens in 2 flats: 20. 4. Write 100 = 10 tens and 200 = 20 tens.\n",
-   "WATCH FOR: 1. Lay 10 rods on a flat: they cover it. 100 is 10 tens. 2. Do it again for a second flat: 20 tens. 3. Draw 2 flats. Split each into 10 rods.\n",
-   "ELL / TIER 2: ELL: Frame: “There are ___ tens in ___.” | Tier 2: Lay 10 rods on each flat. Count the rods."
-  ]
- },
- "best": [
-  {
-   "k": "base10",
-   "h": 2,
-   "t": 0,
-   "o": 0,
-   "hint": "Break each hundred into 10 tens"
-  },
-  {
-   "k": "bundles",
-   "cfg": "20 tens"
-  },
-  {
-   "k": "pvchart",
-   "cfg": "200"
-  }
- ],
- "support": [
-  {
-   "k": "base10",
-   "h": 2,
-   "t": 0,
-   "o": 0,
-   "mode": "bundles"
-  },
-  {
-   "k": "pvchart",
-   "cfg": "200"
   }
  ]
 });

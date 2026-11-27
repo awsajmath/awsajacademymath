@@ -97,6 +97,9 @@ html[data-theme=dark] #hdr .btn.primary{color:#0B0F13}
 #pins,#tscroll{display:flex;align-items:flex-end;gap:4px;height:100%}
 #pins{flex:none}
 #tscroll{flex:1;min-width:0;overflow-x:auto;overflow-y:hidden;scrollbar-width:none;padding-right:6px}
+#tscroll .tab:not(.on){flex:0 1 auto;min-width:60px;overflow:hidden}
+.tab .tn{display:block;min-width:0}
+.tab:not(.on) .tn{max-width:min(84px,100%)}
 #tscroll::-webkit-scrollbar{display:none}
 #tscroll.more-r{-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 40px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 40px),transparent)}
 .tab{flex:none;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;height:60px;min-width:60px;max-width:250px;padding:0 6px;margin-bottom:-2px;border:2px solid transparent;border-bottom:0;border-radius:14px 14px 0 0;
@@ -230,8 +233,10 @@ html[data-theme=dark] #hdr .btn.primary{color:#0B0F13}
 #cam .pg{font-size:13px;color:var(--c-mute);font-weight:700;text-align:center;line-height:1.2}
 #cam hr{width:44px;border:0;border-top:1px solid var(--c-line);margin:2px 0}
 body.panning .vp{cursor:grabbing}
-#mockSwitch{top:3px;left:50%;transform:translateX(-50%);flex-direction:row;border-radius:0 0 12px 12px;z-index:99}
-#mockSwitch a:first-child{writing-mode:horizontal-tb;transform:none;padding:4px 6px}
+/* the mockup switcher (not part of the design): a small strip in the bottom-left corner, under the bar's buttons */
+#mockSwitch{top:auto;bottom:0;left:0;transform:none;flex-direction:row;align-items:center;gap:1px;height:12px;padding:0 4px;border-radius:0 8px 0 0;font-size:9px;line-height:12px;opacity:.85}
+#mockSwitch a{padding:0 4px;line-height:12px}
+#mockSwitch a:first-child{writing-mode:horizontal-tb;transform:none;padding:0 4px}
 #stageTool.band .tw.land .tw-src{display:none}
 body:not([data-ink=pen]):not([data-ink=hl]):not([data-ink=erase]) #main.free .vp{cursor:grab}
 

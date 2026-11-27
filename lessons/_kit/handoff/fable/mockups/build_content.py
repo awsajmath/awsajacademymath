@@ -147,6 +147,42 @@ def parse_guide(g):
     return out
 
 
+def tool_spec(t):
+    """A Guide D tool (data-tools) -> the mockup's tool spec, or None."""
+    k = t.get('k')
+    if k == 'shapes2d':
+        return {'k': 'shapes2d', 'cfg': t.get('shape', '')}
+    if k == 'coins':
+        return {'k': 'money', 'cfg': ', '.join(str(c) for c in t.get('coins', [])) + ' dh'}
+    if k == 'clock':
+        return {'k': 'clock', 'cfg': t.get('time', '')}
+    if k == 'bundles':
+        return {'k': 'bundles', 'cfg': '%s tens' % t.get('tens', 0)}
+    if k == 'numberline':
+        return {'k': 'numberline', 'from': t['from'], 'to': t['to'], 'step': t['step'], 'jumps': [j[:2] for j in t.get('jumps', [])]}
+    if k == 'pvchart':
+        return {'k': 'pvchart', 'cfg': str(t.get('digits', ''))}
+    if k in ('base10', 'blocks'):
+        return {'k': 'base10', 'h': t.get('hundreds', 0), 't': t.get('tens', 0), 'o': t.get('ones', 0)}
+    return {'k': k, 'cfg': ''} if k in TOOLS else None
+
+
+def gtools(block):
+    """The tool lists of one Guide D block: (best, support)."""
+    lists = [json.loads(html.unescape(x)) for x in re.findall(r'data-tools="([^"]*)"', block)]
+    conv = [[x for x in (tool_spec(t) for t in L) if x] for L in lists]
+    return (conv[0] if conv else []), (conv[-1] if len(conv) > 1 else [])
+
+
+def cell_guides(g):
+    """A slide's guide with one block per box (warm-up, Check, You Do): the guide, best and support tools of each."""
+    out = []
+    for block in re.findall(r'<div class="gq">(.*?)(?=<div class="gq">|$)', g, re.S):
+        best, sup = gtools(block)
+        out.append({'guide': parse_guide(block), 'best': best, 'support': sup})
+    return out
+
+
 def scope_css(css):
     """The sheet's CSS: drop the embedded fonts (the page loads Andika and Lexend) and the screen page style,
     and point 'body' rules at the wrapper div."""
@@ -188,6 +224,11 @@ def build_lesson(spec):
             ylist = shtml.split('class="ylist"', 1)[1].split('</ol>', 1)[0]
             badges = [strip_tags(b) for b in re.findall(r'<li><b class="badge">(.*?)</b>', ylist)]
         cells = [{'label': '%s %s' % (label, b), 'q': qkeys[i] if i < len(qkeys) else None} for i, b in enumerate(badges)] if len(badges) > 1 else []
+        # each box has its own teacher wording and tools in Guide D: the Guide follows the focused box
+        for c, cg in zip(cells, cell_guides(L['guideSlides'][si])):
+            c['guide'] = cg['guide']
+            c['best'] = cg['best'] or best
+            c['support'] = (cg['support'] + [x for x in support if x['k'] not in [y['k'] for y in cg['support']]])[:2]
         probs.append({
             'label': label, 'part': part, 'q': qkeys, 'slideNo': si + 1, 'cells': cells,
             'slide': shtml, 'answer': ans.group(1) if ans else '',

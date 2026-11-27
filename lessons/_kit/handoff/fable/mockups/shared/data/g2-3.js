@@ -11,15 +11,144 @@ MOCK_ADD("g2", "problems", {
  "cells": [
   {
    "label": "You Do 1",
-   "q": "youdo-0"
+   "q": "youdo-0",
+   "guide": {
+    "intro": "In this problem we count bags of 100 balloons.",
+    "point": "Count bags of 100 in 100s.",
+    "steps": [
+     "Touch each bag.",
+     "Count in 100s.",
+     "Write 600."
+    ],
+    "ell": "Frame: “There are ___ balloons.”",
+    "tier2": "Touch each bag and say the count.",
+    "watch": "Writing 6. Response: “6 bags of 100. Count in 100s.”",
+    "concrete": [
+     "Use base 10 flats (or bags of 100 straws). One flat for each bag: count to 600."
+    ],
+    "visual": [
+     "Draw 6 bags. Write the running total."
+    ]
+   },
+   "best": [
+    {
+     "k": "pvchart",
+     "cfg": "600"
+    }
+   ],
+   "support": [
+    {
+     "k": "pvchart",
+     "cfg": "600"
+    },
+    {
+     "k": "base10",
+     "h": 1,
+     "t": 0,
+     "o": 0,
+     "mode": "bundles"
+    }
+   ]
   },
   {
    "label": "You Do 2",
-   "q": "youdo-3"
+   "q": "youdo-3",
+   "guide": {
+    "intro": "In this problem there are 15 loose ten rods. We make groups of 100.",
+    "point": "★★ 10 tens make 1 hundred, because 10 rods of 10 is 100 cubes, the same as 1 flat. 15 tens is 10 tens and 5 more tens, so we can make 1 group of 100 with 5 tens left.",
+    "steps": [
+     "Count the rods in 10s: 10, 20 … 150. There are 15 tens.",
+     "Circle 10 rods. That is 1 group of 100.",
+     "Count the rods not circled: 5 tens.",
+     "Write 15, 1 and 5."
+    ],
+    "ell": "Frame: “10 tens make 1 hundred. There are ___ tens left.”",
+    "tier2": "Use 15 real rods. Lay 10 rods on a hundred flat to see they match. Then count what is left.",
+    "watch": "Writing 15 groups or 2 groups. Response: “How many tens make 1 hundred? Is 15 enough for 2 hundreds?”",
+    "concrete": [
+     "Put out 15 rods. Lay 10 on a flat: 1 hundred.",
+     "5 rods are left."
+    ],
+    "visual": [
+     "Draw 15 sticks. Ring 10."
+    ]
+   },
+   "best": [
+    {
+     "k": "bundles",
+     "cfg": "15 tens"
+    },
+    {
+     "k": "pvchart",
+     "cfg": "150"
+    }
+   ],
+   "support": [
+    {
+     "k": "bundles",
+     "cfg": "15 tens"
+    },
+    {
+     "k": "pvchart",
+     "cfg": "150"
+    }
+   ]
   },
   {
    "label": "You Do 3",
-   "q": "youdo-7"
+   "q": "youdo-7",
+   "guide": {
+    "intro": "In this problem Amir needs 700 counters. Amir has 400.",
+    "point": "★★★ 4 hundreds and 3 hundreds make 7 hundreds.",
+    "steps": [
+     "Amir has 4 hundreds.",
+     "Amir needs 7 hundreds.",
+     "Count on: 500, 600, 700.",
+     "That is 3 more bags."
+    ],
+    "ell": "Pre-teach “need” and “more”. Frame: “Amir needs ___ more bags.”",
+    "tier2": "Use flats: 4 out, add flats to 7.",
+    "watch": "Writing 300 bags. Response: “Each bag is 100. How many bags?”",
+    "concrete": [
+     "Use base 10 flats (or bags of 100 straws). Put out 4. Add flats until there are 7.",
+     "Count what you added: 3."
+    ],
+    "visual": [
+     "Draw a bar of 700: 400 and ?."
+    ]
+   },
+   "best": [
+    {
+     "k": "barmodel",
+     "cfg": ""
+    }
+   ],
+   "support": [
+    {
+     "k": "barmodel",
+     "cfg": ""
+    },
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 1000,
+     "step": 100,
+     "jumps": [
+      [
+       400,
+       500
+      ],
+      [
+       500,
+       600
+      ],
+      [
+       600,
+       700
+      ]
+     ]
+    }
+   ]
   }
  ],
  "slide": {
