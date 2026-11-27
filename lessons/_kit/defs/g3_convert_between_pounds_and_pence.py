@@ -172,7 +172,7 @@ attach(L, {
           "Convert each to dirhams.", "Circling only 1. Response: “Check every amount.”", tell="“Change each to dirhams. Circle all that match.”", tools=[CV((1, 12))]),
         N("In this problem Ali has a note and coins.", "Two steps: convert 250 dh to QR 2 and 50 dh, then add QR 3.", ["250 dh = QR 2 and 50 dh.", "QR 3 + QR 2 = QR 5. Keep 50 dh.", "QR 5 and 50 dh."],
           "Frame: “Step 1: 250 dh = QR ___ and ___ dh. Step 2: ___ in all.”", "Use the grid for the 2 steps.", "Writing QR 253. Response: “Change dirhams to riyals first.”",
-          tell="“Same unit first. Then add.”", reveals="Converts before adding.", tools=[C((1, 1, 1), (100, 100, 50))]),
+          tell="“Same unit first. Then add.”", reveals="Converts before adding.", tools=[C((1, 1, 1), (50, 50, 50, 50, 50))]),
         N("In this problem we order amounts.", "Change all to dirhams: 315, 350, 305. Then order.", ["QR 3 and 50 dh = 350 dh.", "QR 3 and 5 dh = 305 dh.", "305, 315, 350."],
           "Frame: “___ is the smallest.”", "Write each in dirhams on the grid.", "Putting QR 3 and 50 dh first (the 3 is small). Response: “Change to dirhams first.”",
           tell="“Make them all dirhams. Then order.”", reveals="Compares in one unit. Skip if overloaded.", tools=[CV((3,))]),
