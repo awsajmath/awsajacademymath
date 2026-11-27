@@ -263,3 +263,6 @@ _support(L, {
          tools=[{"k": "fractionbar", "den": 5, "shaded": 3}],
          support=SC(["Take 2 fifth strips and 1 fifth strip. Put them together: 3 fifths."], ["Bar in 5 parts: shade 2, then 1 more."], "“We count the parts. They stay fifths.”", [{"k": "fractionbar", "den": 5, "shaded": 3}])),
 ])
+
+# Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
+L["enrichment"] = "Beyond the Grade 5 CCSS: Proportion problems are Grade 6-7 (6.RP.A.3, 7.RP.A.2)."

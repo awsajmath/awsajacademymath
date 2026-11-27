@@ -260,3 +260,6 @@ L["warm4_guides"] = [
        (["Take 35 counters.", "Share them into 5 equal groups.", "Count one group: 7."], ["Draw a bar of 35 cut into 5 equal parts.", "Write 7 in each part."], "“One fifth is one of 5 equal parts.”")),
 ]
 for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g
+
+# Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
+L["enrichment"] = "Beyond the Grade 5 CCSS: Equations with letters are Grade 6 (6.EE.B.6-7)."

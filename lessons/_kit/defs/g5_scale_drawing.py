@@ -299,3 +299,6 @@ L["warm4_guides"] = [
                      say="“4 groups of 1,205.”", tools=[{"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": "1,205"}, {"k": "column", "op": "x", "a": "1,205", "b": 4}])),
 ]
 for w, g in zip(L["warm4"], L["warm4_guides"]): w["guide"] = g
+
+# Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
+L["enrichment"] = "Beyond the Grade 5 CCSS: Scale drawings are Grade 7 (7.G.A.1)."

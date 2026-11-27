@@ -272,3 +272,6 @@ L["warm4_guides"] = [
        (["Make both numbers with place value counters.", "Join each column; exchange 10 for 1 in the next column."], ["Draw both numbers in a place value chart.", "Add column by column, exchanging."], "“10 ones make 1 ten; 10 tens make 1 hundred.”")),
 ]
 for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g
+
+# Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
+L["enrichment"] = "Beyond the Grade 5 CCSS: Ratio is Grade 6 (6.RP.A.1)."
