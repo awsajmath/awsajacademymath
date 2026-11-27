@@ -293,6 +293,9 @@ body.popopen #pkBig{background:#FFC400;color:#111}
 .panel .ph .pt{flex:1 1 auto;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .panel .ph .pbtns{flex:none;display:flex;align-items:center;white-space:nowrap}
 .panel .ph .pbtns button{min-width:30px;height:30px;line-height:1}
+/* the window's own buttons stay big enough to tap on a touch screen (44 px), whatever the size of the tool */
+.panel .ph .pbtns button{min-width:44px;height:44px;margin-left:4px}
+.panel .ph{padding:3px 6px 3px 10px}
 .panel .ph button.x{background:#C0392B;border-radius:8px;font-size:18px;margin-left:8px;padding:0 8px}
 .panel .ph button.x:hover{background:#e04a3a}
 .panel .ph button.pfb{font-size:17px;border:1px solid #888;border-radius:6px;padding:0 4px}
@@ -358,3 +361,6 @@ body.inking #wrap{touch-action:none}
 body.gpos-bottom #guide{top:auto!important;bottom:70px!important}
 body.gpos-top #guide .gthis,body.gpos-bottom #guide .gthis{border:0;padding:0;background:none}
 #ink{width:1600px;height:900px}
+/* an open tool set up for an earlier problem: which problem it shows, and the new problem's numbers in one tap */
+.panel .pnew{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;background:#fff6d6;border-bottom:2px solid #e0b400;padding:5px 10px;font:600 15px Andika,sans-serif;color:#5a4500}
+.panel .pnew button{font:700 15px Andika,sans-serif;border:2px solid #1F5FA8;background:#1F5FA8;color:#fff;border-radius:16px;padding:4px 12px;cursor:pointer;min-height:36px}

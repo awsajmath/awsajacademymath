@@ -994,7 +994,7 @@
   // Decimal grid (Tim 27 Nov): the Tenths / Hundredths (/ Thousandths in G4-G5) switch is a toggle at the TOP, always in view;
   // with no grid in the set-up it reads the problem (0.7 or "tenths" -> tenths, 0.07 or "hundredths" -> hundredths); and it
   // remembers the teacher's last grid and shading for this lesson and problem (this browser only)
-  const DG_KEY = 'awsajDecGrid:';
+  const DG_KEY = 'awsajDecGrid:', DG_A = '#9ecbe8', DG_B = '#f6c17a';
   function dgProblem() { try { const P = window.AwsajPlayer, c = P && P.currentProblem && P.currentProblem(); return c || null; } catch (e) { return null; } }
   function dgInfer(cfg) {
     const pr = dgProblem(), gp = pr && pr.key && ((window.LESSON || {}).guideProblems || {})[pr.key];
@@ -1023,8 +1023,17 @@
     const seg = document.createElement('div'); seg.className = 'tk-seg'; seg.setAttribute('role', 'group'); seg.setAttribute('aria-label', 'Grid');
     const opts = [[10, 'Tenths'], [100, 'Hundredths']].concat(/^G[45]/.test(grade()) || N() === 1000 ? [[1000, 'Thousandths']] : []);
     opts.forEach(o => { const x = document.createElement('button'); x.type = 'button'; x.textContent = o[1]; x.dataset.g = o[0];
-      x.addEventListener('click', () => { if (N() === o[0]) return; st.grid = o[0]; st.shaded = 0; st.shaded2 = 0; setup(); save(); }); seg.appendChild(x); });
+      x.addEventListener('click', () => { if (N() === o[0]) return; regrid(o[0]); save(); }); seg.appendChild(x); });
     b.insertBefore(seg, b.firstChild);
+    // switching grids keeps the shaded amount (3 tenths -> 30 hundredths), so the two can be compared; an amount the
+    // coarser grid cannot show (0.35 as tenths) is rounded to the nearest, and the reading says so
+    let rounded = false;
+    function regrid(g) {
+      const n0 = N(), a = cells.filter(v => v === 1).length, c = cells.filter(v => v === 2).length;
+      const k = g / n0, a1 = Math.round(a * k), c1 = Math.round(c * k);
+      rounded = Math.abs(a * k - a1) > 1e-9 || Math.abs(c * k - c1) > 1e-9;
+      st.grid = g; st.shaded = a1; st.shaded2 = c1; setup();
+    }
     const syncSeg = () => seg.querySelectorAll('button').forEach(x => { const on = +x.dataset.g === N(); x.classList.toggle('on', on); x.setAttribute('aria-pressed', on); });
     function setup(keep) {
       // more than one whole shaded (0.63 + 0.70 = 1.33): one grid per whole, up to 3
@@ -1048,7 +1057,7 @@
           if (n === 10) { x = x0 + j * w; y = y0; cw = w; ch = S; }
           else if (n === 100) { x = x0 + Math.floor(j / 10) * w; y = y0 + (j % 10) * S / 10; cw = w; ch = S / 10; }
           else { x = x0 + Math.floor(j / 100) * w + (j % 10) * w / 10; y = y0 + (Math.floor(j / 10) % 10) * S / 10; cw = w / 10; ch = S / 10; }
-          g += `<rect class="tk-dc" data-c="${i}" x="${x.toFixed(2)}" y="${y.toFixed(2)}" width="${cw.toFixed(2)}" height="${ch.toFixed(2)}" fill="${cells[i] === 1 ? '#f5c518' : cells[i] === 2 ? '#7cb8f0' : '#fff'}" stroke="#555" stroke-width="${n === 1000 ? 0.4 : 1.5}"/>`;
+          g += `<rect class="tk-dc" data-c="${i}" x="${x.toFixed(2)}" y="${y.toFixed(2)}" width="${cw.toFixed(2)}" height="${ch.toFixed(2)}" fill="${cells[i] === 1 ? DG_A : cells[i] === 2 ? DG_B : '#fff'}" stroke="#555" stroke-width="${n === 1000 ? 0.4 : 1.5}"/>`;
         }
         if (n === 1000) for (let k = 0; k <= 10; k++) g += `<line x1="${x0}" y1="${y0 + k * S / 10}" x2="${x0 + S}" y2="${y0 + k * S / 10}" stroke="#555" stroke-width="1.5"/>`;
         for (let k = 0; k <= 10; k++) g += `<line x1="${x0 + k * S / 10}" y1="${y0}" x2="${x0 + k * S / 10}" y2="${y0 + S}" stroke="${INK}" stroke-width="${k % 10 ? 2.5 : 4}"/>`;
@@ -1063,15 +1072,16 @@
       const fr = k => k + '/' + n;
       const show = (key, s) => reading ? `<b>${fracH(s)}</b>` : hq(st, key, s);
       let out = `<span>${show('f', fr(t))} = ${show('d', dec(t))}</span>`;
-      if (c && a) out += `<span class="tk-small"><b style="color:#b8900a">${dec(a)}</b> + <b style="color:#2f6fbd">${dec(c)}</b> = ${show('s', dec(t))}</span>`;
+      if (c && a) out += `<span class="tk-small"><b style="color:#2f6fbd">${dec(a)}</b> + <b style="color:#b8620a">${dec(c)}</b> = ${show('s', dec(t))}</span>`;
       if (n >= 100 && t % (n / 10) === 0 && t) out += `<span class="tk-small">${fracH(t / (n / 10) + '/10 = ' + t + '/' + n)}</span>`;
+      if (rounded) out += '<span class="tk-small tk-warn">Rounded: this grid cannot show that amount exactly</span>';
       f.out.innerHTML = out;
       hb.style.display = n >= 100 ? '' : 'none'; tb.style.display = n === 1000 ? '' : 'none';
     }
     const v = f.view;
     v.addEventListener('pointerdown', e => {
       const c = e.target.closest && e.target.closest('[data-c]'); if (!c) return;
-      const i = +c.getAttribute('data-c'); mode = cells[i] === paint ? 0 : paint; cells[i] = mode; down = true; st.rev = {}; draw();
+      const i = +c.getAttribute('data-c'); mode = cells[i] === paint ? 0 : paint; cells[i] = mode; down = true; st.rev = {}; rounded = false; draw();
       try { v.releasePointerCapture(e.pointerId); } catch (x) { } e.preventDefault();
     });
     v.addEventListener('pointermove', e => {
@@ -1081,13 +1091,13 @@
     document.addEventListener('pointerup', () => { if (down) save(); down = false; });
     tapOut(f.out, st, draw);
     const add = k => { for (let i = 0; i < cells.length && k > 0; i++) if (!cells[i]) { cells[i] = paint; k--; } draw(); save(); };
-    const cb = btn(f.btns, 'Color: yellow', () => { paint = paint === 1 ? 2 : 1; cb.textContent = 'Color: ' + (paint === 1 ? 'yellow' : 'blue'); }, 'tk-main');
+    const cb = btn(f.btns, 'Color: blue', () => { paint = paint === 1 ? 2 : 1; cb.textContent = 'Color: ' + (paint === 1 ? 'blue' : 'orange'); }, 'tk-main');
     btn(f.btns, '+ 1 tenth', () => add(N() / 10));
     const hb = btn(f.btns, '+ 1 hundredth', () => { if (N() >= 100) add(N() / 100); });
     const tb = btn(f.btns, '+ 1 thousandth', () => { if (N() === 1000) add(1); });
     const rb = btn(f.btns, reading ? 'Hide reading' : 'Show reading', () => { reading = !reading; st.rev = {}; rb.textContent = reading ? 'Hide reading' : 'Show reading'; draw(); });
     btn(f.btns, 'Clear', () => { cells = cells.map(() => 0); draw(); save(); });
-    fields(f.row, [fld(st, 'shaded', 'Shaded (yellow)'), fld(st, 'shaded2', 'Then (blue)')], () => { setup(); save(); });
+    fields(f.row, [fld(st, 'shaded', 'Shaded (blue)'), fld(st, 'shaded2', 'Then (orange)')], () => { rounded = false; setup(); save(); });
     setup(mem && mem.grid === N() ? mem.cells : null);
   }
 

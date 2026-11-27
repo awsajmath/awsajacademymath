@@ -128,6 +128,27 @@
     gs.forEach((g, k) => g.classList.toggle('gpick', mode === 'slides' && k === pick && gs.length === probs().length));
     const g = gs[pick];
     if (scroll && g && g.classList.contains('gpick')) g.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+    toolOffers();
+  }
+  // an open tool that was set up for one problem, after the teacher moves on to another: it does not silently keep the old
+  // numbers; a strip under its title says which problem it shows and offers the new problem's numbers (one tap)
+  function toolOffers() {
+    const P = currentProblem(), id = P ? (P.key || P.label) : '';
+    const box = document.querySelector('#guideBody .gthis .gq.gpick .gtools') || document.querySelector('#guideBody .gthis .gtools');
+    let list = []; try { list = JSON.parse((box && box.dataset.tools) || '[]'); } catch (e) { }
+    document.querySelectorAll('body > .panel').forEach(pn => {
+      const t = pn._tool, old = pn.querySelector('.pnew');
+      if (!t || !t.cfg || !t.q) { if (old) old.remove(); return; }
+      const was = t.q.key || t.q.label, k = t.k;
+      const nc = list.find(c => c.k === k) || null;
+      if (!id || id === was || (nc && JSON.stringify(nc) === JSON.stringify(t.cfg))) { if (old) old.remove(); return; }
+      const bar = old || document.createElement('div'); bar.className = 'pnew';
+      bar.innerHTML = '';
+      const msg = document.createElement('span'); msg.textContent = `This shows ${t.q.label || 'the last problem'}.` + (nc ? '' : ` ${P.label || 'This problem'} has no set-up for this tool.`);
+      bar.appendChild(msg);
+      if (nc) { const go = document.createElement('button'); go.type = 'button'; go.textContent = `↻ Use ${P.label || 'this problem'}`; go.onclick = e => { e.stopPropagation(); TOOLS[k][1](nc); }; bar.appendChild(go); }
+      if (!old) { const ph = pn.querySelector('.ph'); ph.parentNode.insertBefore(bar, ph.nextSibling); }
+    });
   }
   function arrowStep(d) {
     if (mode === 'sheet') return SMAP.length ? stepSheetProblem(d) : $(d > 0 ? 'next' : 'prev').click();
@@ -606,11 +627,20 @@
     };
     p._fit = all => { keepIn(p); fitW(); if (all) { keepIn(p); fitH(); } keepIn(p); };
     setZ(z);
-    p.querySelector('.zm').onclick = () => { setZ(z / 1.2); p._fit(); };
-    p.querySelector('.zp').onclick = () => { setZ(z * 1.2); p._fit(); };
+    // a docked tool (side by side) is scaled to fit the column: A+ / A- or the corner handle first let it float again at the
+    // size it had in the column, then make it bigger or smaller (so a teacher can enlarge it for the back row)
+    const undockHere = () => {
+      if (p.dataset.docked !== '1' || !window.AwsajDock) return;
+      window.AwsajDock.undock(p);
+      const m = /scale\(([\d.]+)\)/.exec(p.style.transform || '');
+      if (m) { const r = p.getBoundingClientRect(); p.style.transform = ''; p.style.transformOrigin = ''; setZ(z * parseFloat(m[1])); p.style.left = Math.round(r.left) + 'px'; p.style.top = Math.round(r.top) + 'px'; }
+      const ph = p.querySelector('.ph'); if (ph) { ph.style.transform = ''; ph.style.width = ''; ph.style.marginBottom = ''; }
+    };
+    p.querySelector('.zm').onclick = () => { undockHere(); setZ(z / 1.2); p._fit(); };
+    p.querySelector('.zp').onclick = () => { undockHere(); setZ(z * 1.2); p._fit(); };
     // resize: only the corner handle
     const prz = p.querySelector('.rz'); let pr;
-    prz.addEventListener('pointerdown', e => { e.stopPropagation(); e.preventDefault(); prz.setPointerCapture(e.pointerId);
+    prz.addEventListener('pointerdown', e => { e.stopPropagation(); e.preventDefault(); undockHere(); prz.setPointerCapture(e.pointerId);
       const r = p.getBoundingClientRect(); pr = { dx: r.right - e.clientX, dy: r.bottom - e.clientY, z, ov: body.scrollHeight > body.clientHeight + 1 }; });
     // the corner follows the pointer from where the window is NOW: when the window reaches the screen edge it moves
     // left/up and keeps growing while the pointer is held at the edge, up to the whole screen area (Tim 27 Nov: the number
@@ -637,7 +667,7 @@
       if (e.button > 0 || (e.target.closest && e.target.closest('button, input, select, textarea, a, .rz'))) return;
       const onBar = e.target.closest && e.target.closest('.ph');
       if (!onBar && e.target !== p && e.target !== body) return;      // inside the tool: the tool's own clicks and drags
-      if (p.dataset.docked === '1' && window.AwsajDock) { window.AwsajDock.undock(p, e); }
+      if (p.dataset.docked === '1' && window.AwsajDock) undockHere();
       e.preventDefault(); p.setPointerCapture(e.pointerId); mv = e.pointerId;
       sx = e.clientX; sy = e.clientY; ox = p.offsetLeft; oy = p.offsetTop; p.style.zIndex = 45 + (++pz); p.classList.add('moving');
     };
