@@ -174,3 +174,68 @@ attach(L, {
           "Read aloud.", "Swapping 500 and 250. Note it.", reveals="Knows fractions of a kilogram."),
     ],
 })
+
+
+# ---- 27 Nov (player QA gaps): Visual / concrete support card on every problem; wording and tools for each warm-up box
+from defs._g2gap import S, close_gaps, BAR_PW, CONV, NLJ, PV, EQG, ARR, CLK  # noqa: E402
+
+
+def _bp(parts):
+    return BAR_PW(1000, parts, "g")
+
+
+def _dial(v):
+    return {"k": "scale", "mode": "dial", "value": v, "max": 1000, "step": 100, "minor": 2, "unit": "g"}
+
+
+def _to1(a):
+    return S([f"Put {a} g on a kitchen scale (rice or cubes).", f"Add more until it shows 1,000 g. How much did you add? {1000 - a} g."],
+             [f"Draw a bar of 1,000 g. Shade {a} g.", "Count on in 100s to 1,000."], "“1 kg is 1,000 g. The 2 parts make 1,000.”",
+             [_bp([a, "?"]), NLJ(0, 1000, 100, [[a, 1000, f"+{1000 - a}"]], labels=[0, a, 1000])])
+
+
+close_gaps(L, {
+    "prereq": [
+        S(["Put out 10 flats: 1,000. Take away 6 flats.", "4 flats are left: 400."], ["Draw a line 0 to 1,000 in 100s. Jump from 600 to 1,000."], "“6 and 4 make 10, so 600 and 400 make 1,000.”", [NLJ(0, 1000, 100, [[600, 1000, "+400"]])]),
+        S(["Share 10 flats into 2 equal groups: 5 flats each."], ["Draw a bar of 1,000. Split it into 2 equal parts."], "“Half of 10 is 5, so half of 1,000 is 500.”", [_bp([500, 500])]),
+        S(["Put out 7 flats. Add 1 at a time: 8, 9, 10 flats.", "10 hundreds is 1,000."], ["Draw a line in 100s. Jump 100 from 900."], "“10 hundreds make 1,000.”", [NLJ(0, 1000, 100, [[900, 1000, "+100"]]), PV(1000)]),
+    ],
+    "ido": [
+        S(["Hold a 1 kg bag of rice and a 100 g pack.", "Put them on a balance: 1 kg goes down."], ["Draw 1 kg as 10 blocks of 100 g. 100 g is 1 block."], "“1 kg is 1,000 g, more than 100 g.”", [{"k": "scale", "mode": "balance"}, CONV("kg-g", [1])]),
+        S(["Put ten 100 g weights on a scale, one at a time.", "Count in 100s: 1,000 g."], ["Draw 10 blocks of 100 g. Count in 100s."], "“10 hundreds make 1,000.”", [CONV("kg-g", [1]), NLJ(0, 1000, 100, [[i * 100, i * 100 + 100, ""] for i in range(10)])]),
+        S(["Put the weights on a scale: 500, 200, 200, 100.", "It shows 1,000 g."], ["Draw a 1,000 g bar. Fill it with the 4 parts."], "“Do the parts fill the bar?”", [_bp([500, 200, 200, 100])]),
+    ],
+    "wedo": [
+        _to1(650),
+        S(["Share 1 kg of rice into 2 equal bags. Weigh one: 500 g."], ["Draw a 1,000 g bar. Split it in 2."], "“Half of 1,000 g is 500 g.”", [_bp([500, 500])]),
+        S(["Share 1 kg of rice into 4 equal bags. Weigh one: 250 g."], ["Draw a 1,000 g bar. Split it in 4."], "“Half of 500 is 250.”", [_bp([250, 250, 250, 250])]),
+        S(["Hold a 1 kg bag. It is 1,000 g, not 1 g."], ["Draw 1 kg as 10 blocks of 100 g."], "“1 kg is 1,000 g.”", [CONV("kg-g", [1])]),
+    ],
+    "youdo": [
+        S(["Put ten 100 g weights on a scale.", "It shows 1 kg."], ["Draw 10 blocks of 100 g. Count in 100s."], "“10 hundreds make 1,000.”", [CONV("kg-g", [1])]),
+        S(["Put the 2 weights on a scale: 1,000 g."], ["Draw a 1,000 g bar. Fill it with 500 and 500."], "“2 halves make 1 kg.”", [_bp([500, 500])]),
+        _to1(400),
+        S(["Put the weights on a scale: 200, 200, 100 is 500 g.", "Add weights to 1,000 g: 500 g more."], ["Draw a 1,000 g bar. Fill in the parts. What is left?"], "“The parts make 1,000.”", [_bp([200, 200, 100, "?"])]),
+        S(["Add each pair on a scale. Does it show 1,000 g?"], ["Add the hundreds first. Then the rest."], "“Exactly 1,000: 1 kg.”", [_bp([500, 500]), _bp([250, 750])]),
+        S(["Share 1 kg of rice into 4 equal bags. Weigh one: 250 g."], ["Draw a 1,000 g bar. Split it in 4."], "“1 quarter of 1,000 g is 250 g.”", [_bp([250, 250, 250, 250])]),
+        S(["Set a scale to 750 g. Add rice to 1,000 g.", "How much did you add? 250 g."], ["Draw the dial. Count on from 750 to 1,000."], "“Count on to 1,000.”", [_dial(750), NLJ(700, 1000, 50, [[750, 1000, "+250"]])]),
+        S(["Put 300 g and 450 g on a scale: 750 g.", "Add rice to 1,000 g: 250 g more."], ["Draw a 1,000 g bar: 300, 450 and ?."], "“Add first. Then count on to 1,000.”", [_bp([300, 450, "?"])]),
+    ],
+    "exit": [
+        _to1(400),
+        S(["Share 1 kg of rice into 2 bags, then into 4 bags.", "Weigh one: 500 g, then 250 g."], ["Draw a 1,000 g bar. Split it in 2, then in 4."], "“Half is 500 g. A quarter is 250 g.”", [_bp([500, 500]), _bp([250, 250, 250, 250])]),
+    ],
+}, [
+    dict(intro="In this box we find 2 × 8.", steps=["2 groups of 8.", "Double 8: 16."], point="2 × 8 is double 8.",
+         ell="Frame: “2 groups of 8 is ___.”", tier2="Use 2 ten frames of 8.", watch="Writing 10 (adds). Response: “2 groups of 8.”", tools=[EQG(2, 8)],
+         support=S(["Make 2 towers of 8 cubes. Count all: 16."], ["Draw 2 rows of 8 dots."], "“Double 8 is 16.”", [ARR(2, 8)])),
+    dict(intro="In this box we read the time.", steps=["The short hand is just past 11: 11.", "The long hand is on 1: 5 minutes.", "Write 11:05."], point="The long hand on 1 is 5 minutes past.",
+         ell="Frame: “It is ___ in the morning.”", tier2="Count in 5s round a clock.", watch="Writing 1:55. Response: “Which hand is short?”", tools=[CLK("11:05")],
+         support=S(["Set a clock to 11:00. Move the long hand to 1: 5 minutes."], ["Draw the clock. Write 5 by the 1."], "“Long hand on 1: 5 past.”", [CLK("11:05")])),
+    dict(intro="In this box we add 300 + 400.", steps=["3 hundreds and 4 hundreds.", "7 hundreds: 700."], point="Add hundreds like ones: 3 + 4 = 7.",
+         ell="Frame: “3 hundreds and 4 hundreds is ___.”", tier2="Use flats.", watch="Writing 7. Response: “7 hundreds. Write 700.”", tools=[PV(700)],
+         support=S(["Put out 3 flats and 4 flats. Count in 100s."], ["Draw 3 squares and 4 squares."], "“7 hundreds is 700.”", [PV(700)])),
+    dict(intro="In this box we read a scale.", steps=["Find the numbers: 0, 100, 200 ...", "The pointer is on 600.", "Write 600 g."], point="Read the number the pointer points to.",
+         ell="Frame: “The mass is ___ g.”", tier2="Count in 100s round the dial.", watch="Writing 6. Response: “Read the whole number: 600.”", tools=[_dial(600)],
+         support=S(["Put a 600 g bag on a kitchen scale. Read the pointer."], ["Draw the dial. Count in 100s to the pointer."], "“Count in 100s to the pointer.”", [_dial(600)])),
+])

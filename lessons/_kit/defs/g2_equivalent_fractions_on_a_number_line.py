@@ -275,3 +275,56 @@ finish(L, {
              watch="Circling “look nice”. Response: note it; reteach with Tiny's lines.", reveals="Understands the model's condition."),
     ],
 })
+
+
+# ---- 27 Nov (player QA gaps): Visual / concrete support card on every problem; tools on every problem; warm-up wording
+from defs._g2gap import S, close_gaps, NLF, FBAR, BUN, COL, CLK, SHAPE, ARR  # noqa: E402
+
+STRIPS = "Cut paper strips the same length. Fold them and lay them one above the other, 0 ends lined up."
+
+
+def _fl(dens, marks):
+    return {"k": "fractionlines", "dens": list(dens), "marks": list(marks)}
+
+
+def _eq(d1, n1, d2, n2):
+    return S([STRIPS, f"Fold one into {d1} parts, the other into {d2} parts.", f"Find the fold under {n1} of {d1}: it is {n2} of {d2}."],
+             ["Draw 2 lines the same length, 0 and 1 lined up.", f"Mark {d1} parts on one and {d2} parts on the other. Draw a line straight down."],
+             "“In line means the same place, so the same amount.”", [_fl([d1, d2], [f"{n1}/{d1}"]), FBAR(d1, n1), FBAR(d2, n2)])
+
+
+close_gaps(L, {
+    "prereq": [
+        S(["Fold a strip into 4. Write 0 at the start, then count the folds: 1, 2, 3, 4 quarters."], ["Draw a line 0 to 1 with 4 equal jumps. Count the jumps."], "“2 jumps of a quarter is 2 quarters.”", [NLF(1, 4, marks=[0.5])]),
+        S(["Fold a strip into 4. Color all 4 parts: the whole strip."], ["Draw 4 quarter jumps from 0. They land on 1."], "“4 quarters make 1 whole.”", [NLF(1, 4, marks=[1.0]), FBAR(4, 4)]),
+        S(["Fold 2 strips: 1 half and 2 quarters. Lay them one above the other.", "The same length is colored."], ["Draw 2 bars. Shade the same length."], "“Equivalent means the same amount.”", [FBAR(2, 1), FBAR(4, 2)]),
+    ],
+    "ido": [
+        _eq(2, 1, 4, 2),
+        S([STRIPS, "Fold one into 3, the other into 9.", "Under 1 third: 3 ninths. Under 2 thirds: 6 ninths."], ["Draw 2 lines the same length.", "Draw lines straight down from each third."], "“Each third is 3 ninths.”", [_fl([3, 9], ["1/3", "2/3"])]),
+        _eq(5, 1, 10, 2),
+    ],
+    "wedo": [_eq(4, 1, 8, 2), _eq(2, 1, 10, 5), _eq(10, 4, 5, 2), _eq(3, 1, 6, 2)],
+    "youdo": [
+        _eq(2, 1, 6, 3), _eq(3, 1, 6, 2), _eq(4, 3, 8, 6), _eq(5, 3, 10, 6), _eq(6, 4, 3, 2), _eq(6, 5, 12, 10),
+        S(["Cut 2 strips of different lengths. Fold each in half.", "The halves are not in line. Now cut them the same length."], ["Draw 2 lines of different lengths. 1 is not lined up."], "“The lines must be the same length so 0 and 1 line up.”", [_fl([2, 4], ["1/2"])]),
+        S([STRIPS, "Fold into 3, 6 and 9.", "Find the folds under 2 thirds: 4 sixths, 6 ninths."], ["Draw 3 lines the same length. Draw a line down from 2 thirds."], "“The same place on every line.”", [_fl([3, 6, 9], ["2/3"])]),
+    ],
+    "exit": [
+        S([STRIPS, "Fold into 2, 4, 6 and 8.", "Find the folds under 1 half."], ["Draw the lines. Draw a line down from 1 half."], "“1 half is 2 quarters, 3 sixths, 4 eighths.”", [_fl([2, 4, 6, 8], ["1/2"])]),
+        S(["Cut 2 strips of different lengths. Fold each in half: not in line.", "Same length strips: in line."], ["Draw 2 lines: 0 and 1 lined up."], "“Same length lines so we can compare.”", [_fl([3, 6], ["1/3"])]),
+    ],
+}, [
+    dict(intro="In this box we find 3 × 10.", steps=["3 groups of 10.", "Count in 10s: 10, 20, 30."], point="3 tens is 30.",
+         ell="Frame: “3 groups of 10 is ___.”", tier2="Use 3 rods.", watch="Writing 13. Response: “3 groups of 10. Count in 10s.”", tools=[BUN(30)],
+         support=S(["Put out 3 rods. Count in 10s."], ["Draw 3 sticks of 10."], "“3 tens is 30.”", [BUN(30)])),
+    dict(intro="In this box we read half past.", steps=["The long hand is on 6: half past.", "The short hand is past 4.", "Write 4:30."], point="Long hand on 6: 30 minutes.",
+         ell="Frame: “It is half past ___.”", tier2="Move the hands on a clock.", watch="Writing 5:30. Response: “The short hand has not reached 5.”", tools=[CLK("4:30")],
+         support=S(["Set a clock to 4:00. Move the long hand to 6."], ["Draw the clock. Shade the half."], "“Half way round: 30 minutes.”", [CLK("4:30")])),
+    dict(intro="In this box we add 45 + 38.", steps=["Ones: 5 + 8 = 13. Exchange.", "Tens: 4 + 3 + 1 = 8.", "Write 83."], point="13 ones is 1 ten and 3 ones.",
+         ell="Frame: “45 + 38 = ___.”", tier2="Build with base 10.", watch="Writing 73. Response: “Add the exchanged ten.”", tools=[COL("+", 45, 38)],
+         support=S(["Build 45 and 38. Swap 10 cubes for a rod: 83."], ["Draw sticks and dots. Ring 10 dots."], "“10 ones make 1 ten.”", [BUN(83), COL("+", 45, 38)])),
+    dict(intro="In this box we count the sides of a hexagon.", steps=["Put a dot on one side.", "Count each side once: 6."], point="A hexagon has 6 sides.",
+         ell="Frame: “A hexagon has ___ sides.”", tier2="Make it with 6 straws.", watch="Counting a side twice. Response: “Start at the dot.”", tools=[SHAPE("hexagon")],
+         support=S(["Make a hexagon with 6 straws."], ["Number each side 1 to 6."], "“6 sides.”", [SHAPE("hexagon")])),
+])
