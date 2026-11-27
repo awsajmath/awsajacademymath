@@ -17,9 +17,8 @@ GR = lambda: fr("There are {B} groups.")
 WARM4 = [
     calc("8 + 8 =", "16", "Addition", "fluency"),
     Wm(wq("Count in 5s.", count5([5, 10, 15, None, None], cell=58, h=52, fs=26)), "20, 25", "5, 10, 15, ___, ___", "Counting", "last month"),
-    Wm(wq("Share 12 into 3 equal groups.", plates([4, 4, 4], r=9)) + big("{B} in each group"), "4", "12 shared into 3 groups. How many in each group?",
-       "Sharing", "last week"),
-    calc("53 − 20 =", "33", "Subtraction", "last term"),
+    Wm(wq("Write the number.") + big("3 tens and 6 ones = {B}"), "36", "3 tens and 6 ones = ___", "Place value", "last term"),
+    calc("40 − 20 =", "20", "Subtraction", "last week"),
 ]
 
 L = dict(
@@ -53,7 +52,7 @@ L = dict(
         dict(prompt="Circle groups of 5.", svg=loose(20, per=10, r=13), work=GR() + DIV(20, 5), a="4 groups; 20 ÷ 5 = 4"),
         dict(prompt="Find 30 ÷ 5 on the number line.", svg=nl0(0, 30, 5, W_=380, fs=24, jumps=[(i, i + 5, "") for i in range(0, 30, 5)]),
              work=fr("30 is made of {B} groups of 5.") + DIV(30, 5), a="6; 30 ÷ 5 = 6"),
-        dict(prompt="Sam says: “40 counters only make equal groups of 4 and 10.” Is Sam right? Explain.", work=yes_no() + lines(1),
+        dict(prompt="Sam says: “40 counters only make equal groups of 4 and 10.” Is Sam right? Circle Yes or No. Explain why.", work=yes_no() + lines(1),
              a="No. 40 also makes groups of 2, 5, 8 and 20."),
     ],
     youdo=[
@@ -71,12 +70,12 @@ L = dict(
              a="10 + 10 = 20; 20 ÷ 5 = 4 towers"),
     ],
     exit=[
-        dict(wide=True, prompt="10 apples. 2 apples on each plate.", svg=loose(10, per=10, r=15), work=fr("There are {B} plates.") + DIV(10, 2), a="5; 10 ÷ 2 = 5"),
-        dict(wide=True, prompt="How many groups of 3 can you make from 15?", work=big("{B} groups"), a="5 (15 ÷ 3 = 5)"),
+        dict(wide=True, prompt="12 apples. 2 apples on each plate. Circle groups of 2.", svg=loose(12, per=6, r=15), work=fr("There are {B} plates.") + DIV(12, 2), a="6; 12 ÷ 2 = 6"),
+        dict(wide=True, prompt="How many groups of 4 can you make from 20?", work=big("{B} groups"), a="5 (20 ÷ 4 = 5)"),
     ],
 )
 L["student_intro"] = "In this lesson we will put a total into equal groups of a size. We count how many groups."
-finish_warm(L, WARM4, "Make 10 first with cubes; count in 5s on a hundred square; deal counters onto 3 plates; subtract 2 tens on a hundred square.")
+finish_warm(L, WARM4, "Make 10 first with cubes; count in 5s on a hundred square; build 3 rods and 6 cubes; take away 2 ten rods.")
 
 L["guide_src"] = "Guide D · WRM Y2 · Spring · Block 2 · Step 7 · Make equal groups – grouping"
 L["guide_url"] = gurl("G1", 5, 7)
@@ -85,7 +84,7 @@ L["guide"] = guide(
     dnm="we know the SIZE of each group and count the GROUPS (sharing is the other way round). Circle a group, then the next, until none are left.",
     model="Counters in rows, circled in groups; then a number line where each jump is 1 group.",
     avoid="Confusing grouping with sharing (dealing one at a time). Remainders.",
-    strands=["addition (fluency)", "counting (last month)", "sharing (last week)", "subtraction (last term)"],
+    strands=["addition (fluency)", "counting (last month)", "place value (last term)", "subtraction (last week)"],
     checks=["3, 2 and 3 are not equal groups.", "Count in 2s: 2, 4, 6, 8.", "3 groups of 2."],
     gate="if equal groups are not secure, stay with counters and plates. Run the TA pre-teach: put 12 cubes into groups of 2 and count the groups.",
     vocab=[("group", "put things together in equal sets"), ("equal groups", "the same number in each group"), ("divide", "÷: split a total into equal groups")],
@@ -101,7 +100,7 @@ L["guide"] = guide(
     stuck="Use real counters and paper plates. Put 2 on each plate until none are left, then count the plates.",
     indep="Check every student's first ★ problem within 2 minutes. Counters on the tables. Read each question aloud. The ★★★ word problem has grid paper.",
     skip="Protect: circle groups of a size, count the groups, write the division. Leave the number lines and the 2-step problem until grouping is secure.",
-    exits=["10 ÷ 2 = 5: groups of a size, counts the groups, writes the division.", "15 in groups of 3: 5 groups, without a picture."],
+    exits=["12 ÷ 2 = 6: groups of a size, counts the groups, writes the division.", "20 in groups of 4: 5 groups, without a picture."],
     show="Show 12 counters in groups of 4 and 12 shared into 4 groups. “What is the same? What is different?” (Both 12; groups of 4 make 3 groups.)",
     stems="“There are ___ altogether.” “There are ___ in each group.” “There are ___ groups.” “___ ÷ ___ = ___.”",
     support="Counters, paper plates or hoops, cubes, a number line in 2s, 5s and 10s.",
@@ -168,10 +167,85 @@ attach(L, {
           tell="“2 steps: find the total, then make groups.”", reveals="Solves a 2-step problem. Skip if overloaded.", tools=[EG(4, 5, "cubes")]),
     ],
     "exit": [
-        N("In this problem apples go on plates, 2 on each.", "5 plates: 10 ÷ 2 = 5.", ["Circle groups of 2.", "Count the groups."], "Read the question aloud.", "Allow counters.",
+        N("In this problem apples go on plates, 2 on each.", "6 plates: 12 ÷ 2 = 6.", ["Circle groups of 2.", "Count the groups: 6."], "Read the question aloud.", "Allow counters.",
           "Writing 2. Note it.", reveals="Groups of a size; counts the groups; writes the division."),
-        N("In this problem we make groups of 3 from 15.", "5 groups.", ["Count in 3s to 15.", "Count the 3s."], "Read the question aloud.", "Allow counters.",
+        N("In this problem we make groups of 4 from 20.", "5 groups.", ["Count in 4s to 20.", "Count the 4s: 5."], "Read the question aloud.", "Allow counters.",
           "Writing 3. Note it.", reveals="Makes equal groups without a picture."),
     ],
 })
 finish36(L)
+
+# ---- 26 Nov: visual / concrete support card on every problem, warm-up teacher wording (def-only)
+def SUP(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def add_support(L, sups):
+    for sec, lst in sups.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, sp in zip(L[sec], lst):
+            kw = dict(getattr(p["guide"], "kw", {}) or {})
+            assert kw, (L["id"], sec)
+            kw["support"] = sp
+            p["guide"] = gd(**kw)
+
+NLJ = lambda to, step: {"k": "numberline", "from": 0, "to": to, "step": step, "labels": "all", "jumps": [[i, i + step, str(i // step + 1)] for i in range(0, to, step)]}
+
+
+def GRPG(total, size, item="counters", where="group"):
+    n = total // size
+    return SUP([f"Count out {total} {item}.", f"Push {size} together to make a {where}. Then {size} more.", f"Stop when none are left. Count the {where}s: {n}."],
+               [f"Draw {total} dots. Ring {size} at a time.", f"Count the rings: {n}.", f"Write {total} ÷ {size} = {n}."],
+               f"“We know {size} go in each {where}. We count how many {where}s: {total} ÷ {size} = {n}.”", [EG(n, size, item), NLJ(total, size)])
+
+
+def JUMPS(total, size):
+    n = total // size
+    return SUP([f"Lay cube sticks of {size} along a 0 to {total} number line.", f"Count the sticks: {n}."],
+               [f"Draw jumps of {size} from 0 to {total}.", "Number each jump: 1, 2, 3 ...", f"{n} jumps, so {total} ÷ {size} = {n}."],
+               f"“Each jump is 1 group of {size}. We count the jumps, not the numbers.”", [NLJ(total, size), EG(n, size)])
+
+
+add_support(L, {
+    "prereq": [
+        SUP(["Put counters on 3 plates: 3, 2, 3.", "Line them up in rows.", "One row is shorter: not equal."], ["Write the number under each plate: 3, 2, 3."],
+            "“Equal groups all have the same number. 2 is not 3.”", [{"k": "partwhole", "whole": 8, "parts": [3, 2, 3]}]),
+        SUP(["Make towers of 2 cubes.", "Count in 2s: 2, 4, 6, 8."], ["Jump in 2s on a number line: 2, 4, 6, 8."], "“Each jump is 2 more.”", [NLJ(8, 2)]),
+        GRPG(6, 2),
+    ],
+    "ido": [GRPG(10, 2, "apples", "plate"), JUMPS(30, 10)],
+    "wedo": [GRPG(15, 3), GRPG(20, 5), JUMPS(30, 5),
+             SUP(["Count out 40 counters.", "Try groups of 5: 8 groups, none left. It works.", "Try groups of 2: 20 groups. It works too."],
+                 ["Jump in 5s from 0 to 40 on a number line: you land on 40.", "So groups of 5 work too."], "“Sam is not right: 40 also makes equal groups of 2, 5, 8 and 20.”",
+                 [EG(8, 5), NLJ(40, 5)])],
+    "youdo": [GRPG(12, 2), GRPG(12, 4), GRPG(18, 3), JUMPS(20, 2), GRPG(24, 2, "pencils", "pot"), GRPG(35, 5),
+              SUP(["Lay 5 ten rods: 50.", "Count the rods: 5 groups of 10.", "50 ÷ 10 = 5: true."], ["Jump in 10s from 0 to 50.", "Count the jumps: 5."],
+                  "“5 groups of 10 make 50, so 50 ÷ 10 = 5 is true.”", [NLJ(50, 10), {"k": "bundles", "tens": 5, "ones": 0}]),
+              SUP(["Count out 10 red and 10 blue cubes: 20.", "Build towers of 5.", "Count the towers: 4."], ["Draw a bar: 10 and 10 make 20.", "Ring groups of 5 in 20 dots: 4."],
+                  "“First find all the cubes: 20. Then make groups of 5: 4 towers.”", [EG(4, 5, "cubes"), {"k": "barmodel", "mode": "group", "total": 20, "each": 5, "groups": "?", "answer": 4}])],
+    "exit": [GRPG(12, 2, "apples", "plate"), GRPG(20, 4)],
+})
+for p, t in zip(L["exit"], [[EG(6, 2, "apples")], [EG(5, 4), NLJ(20, 4)]]):
+    kw = dict(p["guide"].kw); kw["tools"] = t; p["guide"] = gd(**kw)
+L["warm4_guides"] = [
+    gd(intro="In this box we add 8 and 8.", steps=["8 + 8 is a double.", "Double 8 is 16."], point="8 needs 2 to make 10; the other 8 gives 2 and keeps 6: 10 + 6 = 16.",
+       ell="Frame: “Double 8 is 16.”", tier2="8 and 8 counters on 2 ten frames.", watch="Writing 88. Response: “Add: how many altogether?”",
+       tools=[{"k": "tenframe", "count": 8, "count2": 8}],
+       support=SUP(["Put 8 counters on each of 2 ten frames.", "Move 2 to fill the first frame: 10 and 6.", "16."], ["Draw a number line from 8.", "Jump 2 to 10, then 6 to 16."],
+                   "“Make 10 first. 10 and 6 is 16.”", [{"k": "numberline", "from": 5, "to": 20, "marks": [8, 16], "jumps": [[8, 10, "+2"], [10, 16, "+6"]]}])),
+    gd(intro="In this box we count in 5s.", steps=["Say 5, 10, 15.", "Then 20, 25."], point="Each step adds 5 more, so after 15 come 20 and 25.",
+       ell="Frame: “5, 10, 15, 20, 25.”", tier2="Hands of 5 fingers.", watch="Writing 16, 17. Response: “We count in 5s.”",
+       tools=[{"k": "hundred", "multiples": 5, "window": [1, 30]}],
+       support=SUP(["Show 5 hands of 5 fingers.", "Count: 5, 10, 15, 20, 25."], ["Jump in 5s on a number line to 25."], "“Each jump is 5 more.”", [NLJ(25, 5)])),
+    gd(intro="In this box we write a number from tens and ones.", steps=["3 tens is 30.", "6 ones is 6.", "Write 36."],
+       point="The tens digit tells how many tens and the ones digit how many ones, so 3 tens and 6 ones is 36.", ell="Frame: “3 tens and 6 ones is 36.”",
+       tier2="Build 3 rods and 6 cubes.", watch="Writing 63. Response: “Tens digit first.”", tools=[{"k": "pvchart", "cols": ["T", "O"], "digits": 36}],
+       support=SUP(["Build 3 ten rods and 6 cubes.", "Count the rods: 10, 20, 30.", "Count on the cubes: 31 to 36."], ["Draw 3 lines (tens) and 6 dots (ones).", "Count: 30, then on to 36."],
+                   "“3 tens is 30. 6 more ones make 36.”", [{"k": "bundles", "tens": 3, "ones": 6}])),
+    gd(intro="In this box we subtract 20 from 40.", steps=["40 is 4 tens.", "Take away 2 tens.", "2 tens: 20."], point="4 tens take away 2 tens is 2 tens, just like 4 − 2 = 2.",
+       ell="Frame: “40 take away 20 is 20.”", tier2="Take 2 rods from 4 rods.", watch="Writing 38. Response: “20 is 2 tens.”", tools=[{"k": "bundles", "tens": 4, "ones": 0}],
+       support=SUP(["Lay 4 ten rods.", "Take away 2 rods.", "Count in 10s: 20."], ["Jump back 2 tens on a number line: 40, 30, 20."], "“4 tens take away 2 tens is 2 tens.”",
+                   [{"k": "numberline", "from": 0, "to": 50, "step": 10, "labels": "all", "jumps": [[40, 30, "−10"], [30, 20, "−10"]]}])),
+]

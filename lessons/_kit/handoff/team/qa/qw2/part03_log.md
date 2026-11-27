@@ -54,3 +54,21 @@
 - [support] support cards on 20 problems + 4 warm4_guides; tools preloaded (equalgroups with each problem's groups and size, counters total, number lines in 2s / 5s)
 - [other] the sheet prints the check as C (full row) above A and B -> not fixed: renderer box order (Needs shared fix)
 - audit 0 missing, check_layout 0 FAIL, slashcheck 0
+
+## G1_Make_equal_groups_grouping
+- [practice-level] warm-up box 4: 53 − 20 -> 40 − 20 (subtract tens, K level)
+- [other] warm-up box 3 "Share 12 into 3 equal groups" practised division (the lesson's own cluster, last week's step) -> place value "3 tens and 6 ones = [ ]" (36); tier2 line and Rotate strands updated
+- [repeat] exit 1 (10 apples, 2 on each plate) repeated I Do 1 -> 12 apples, 2 on each plate (6; 12 ÷ 2 = 6), prompt now has a command ("Circle groups of 2."); exit 2 (15 in groups of 3) repeated We Do 1 -> 20 in groups of 4 (5); notes and guide exit lines updated
+- [wording-sped-ell] We Do 4 "Is Sam right? Explain." -> "Is Sam right? Circle Yes or No. Explain why."
+- [tools] exit tools added (equal groups 6 of 2; 5 of 4 and a number line in 4s); support tools pre-load equal groups and numbered jumps for each total and group size
+- [support] support cards on 19 problems + 4 warm4_guides
+- audit 0 missing, check_layout 0 FAIL, slashcheck 0
+
+## G1_Make_equal_groups_sharing
+- [practice-level] warm-up box 4: 47 − 5 -> 17 − 5 (within 20)
+- [repeat] You Do ★ "Share 12 counters into 3 equal groups" repeated We Do 4 (12 dates between 3 friends) -> 9 counters into 3 groups (3); exit 1 "Share 20 into 5 equal groups" repeated You Do ★★ (20 into 5 parts) -> 18 into 3 groups (6), with "Draw them."; notes, tools and guide exit line updated
+- [wording-sped-ell] We Do 3 "True or false?" -> "Circle True or False."; You Do 1 (no command) -> "... Complete the sentence."
+- [spelling-style] "go round (again)", "round and round" in notes and guide -> "around"
+- [tools] bar model tools were bare {"k": "barmodel"} (no values) -> share mode with total, groups and answer (12 ÷ 4, 20 ÷ 5); exit tools added (3 groups of 6; 30 flowers into 5 vases)
+- [support] support cards on 19 problems + 4 warm4_guides; tools preloaded (equal groups, share bar models, ten rods)
+- audit 0 missing, check_layout 0 FAIL, slashcheck 0

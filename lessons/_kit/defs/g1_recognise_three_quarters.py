@@ -24,8 +24,8 @@ def cube3d(s=110):
 WARM4 = [
     calc("14 − 6 =", "8", "Subtract within 20", "fluency"),
     Wm(wq("Find 10 more.", None, "10 more than 34 is {B}."), "44", "10 more than 34 is ___.", "Place value", "last term"),
-    Wm(wq("How many faces?", cube3d(), "{B} faces"), "6 faces", "How many faces does a cube have?", "3D shapes", "last month"),
-    Wm(wq("Find half.", rect_parts([1, 1], shaded=(0,), w=200, h=80), "Half of 10 is {B}."), "5", "Half of 10 is ___.", "Fractions", "last week"),
+    Wm(wq("Write the number of faces on a cube.", cube3d(), "{B} faces"), "6 faces", "How many faces does a cube have?", "3D shapes", "last month"),
+    Wm("Count in 2s." + fr("2, 4, 6, 8, {B}"), "10", "Count in 2s: 2, 4, 6, 8, ___", "Count in 2s", "last week"),
 ]
 
 L = dict(
@@ -41,7 +41,7 @@ L = dict(
              + choices(["A", "B"]), a="A", slide="Which shape has 4 equal parts?"),
         dict(q=wq("Circle the shape with 1 quarter shaded.", labeled([circle_parts(Q4, shaded=(0,), r=48), circle_parts([180, 180], shaded=(0,), r=48)], gap=30))
              + choices(["A", "B"]), a="A", slide="Which circle has 1 quarter shaded?"),
-        dict(q=wq("How many quarters are shaded?", bar4((0, 1), w=200, h=70), "{B}"), a="2", slide="How many quarters are shaded?"),
+        dict(q=wq("Count the shaded quarters.", bar4((0, 1), w=200, h=70), "{B}"), a="2", slide="How many quarters are shaded?"),
     ],
     intro=dict(
         vocab=[("quarter", "1 of 4 equal parts"), ("equal parts", "parts that are the same size"), ("three quarters", "3 of 4 equal parts")],
@@ -68,7 +68,7 @@ L = dict(
              a="3. Three quarters of the cubes are red."),
     ],
     youdo=[
-        dict(stars=1, prompt="How many quarters are shaded?", svg=bar4((1, 2, 3), w=320, h=100), work=fr("{B} quarters"), a="3 quarters"),
+        dict(stars=1, prompt="Count the shaded quarters.", svg=bar4((1, 2, 3), w=320, h=100), work=fr("{B} quarters"), a="3 quarters"),
         dict(stars=1, prompt="Color three quarters of the square.", svg=W(nc(square_grid(2, 2, s=170))), work="",
              a="any 3 of the 4 parts colored"),
         dict(stars=1, prompt="How much is shaded? Circle it.", svg=bar4((0, 1, 2, 3), w=320, h=100),
@@ -87,14 +87,14 @@ L = dict(
              svg=bar4((0, 1, 2), widths=(1, 3, 1, 1), w=320, h=100), work=fr("The parts are not {B}."), a="equal"),
     ],
     exit=[
-        dict(wide=True, prompt="1. Color three quarters of the bar. 2. Write the fraction.", svg=bar4(w=360, h=100, write=True), work=WRITE,
+        dict(wide=True, prompt="1. Color three quarters of the circle. 2. Write the fraction.", svg=W(circle_parts(Q4, r=80)), work=WRITE,
              a="any 3 parts colored; 3/4"),
         dict(wide=True, prompt="3 parts are shaded. How much is not shaded? Circle it.", svg=circle_parts(Q4, shaded=(0, 1, 2), r=70),
              work=mc(["one quarter", "three quarters", "one whole"]), a="a) one quarter"),
     ],
 )
 L["student_intro"] = "In this lesson we will find three quarters. Three quarters is 3 of 4 equal parts."
-finish_warm(L, WARM4, "Give cubes for box 1, base ten for box 2, a cube to hold for box 3 and paper to fold for box 4.")
+finish_warm(L, WARM4, "Give cubes for box 1, base ten for box 2, a cube to hold for box 3 and pairs of cubes for box 4.")
 
 L["guide_src"] = "Guide D · WRM Y2 · Summer · Block 1 · Step 13 · Recognise three-quarters"
 L["guide_url"] = "https://drive.google.com/file/d/1YEgaCifadLVul74dO_T8TDFiqgWyp7H-/view"
@@ -103,7 +103,7 @@ L["guide"] = guide(
     dnm="the 4 parts must be equal, and any 3 of them make three quarters. 3 quarters shaded leaves 1 quarter not shaded.",
     model="A paper strip folded into 4 equal parts: shade 1, 2, then 3 parts, counting “one quarter, two quarters, three quarters”.",
     avoid="Finding three quarters of an amount (next step); “3 out of 4” as a score.",
-    strands=["subtract within 20 (fluency)", "place value (last term)", "3D shapes (last month)", "fractions (last week)"],
+    strands=["subtract within 20 (fluency)", "place value (last term)", "3D shapes (last month)", "count in 2s (last week)"],
     checks=["4 equal parts.", "1 quarter shaded.", "2 quarters shaded."],
     gate="if “equal parts” is shaky, three quarters falls apart: check “Are the 4 parts the same size?” first.",
     vocab=[("quarter", "1 of 4 equal parts"), ("equal parts", "parts that are the same size"), ("three quarters", "3 of 4 equal parts")],
@@ -161,7 +161,8 @@ attach(L, {
         N("In this problem we check Tiny's idea.", "Only 2 of the 4 parts are shaded: two quarters.", ["Count shaded: 2.", "Circle False."],
           "Frame: “False. It is two quarters.”", "Point to each shaded part.", "Circling True. Response: “Count the shaded parts.”", tools=[FB(2)]),
         N("In this problem 3 of 4 cubes are red.", "3 of 4 equal cubes: three quarters are red.", ["Count the cubes: 4.", "Count red: 3.", "Write 3."],
-          "Frame: “Three quarters of the cubes are red.”", "Use real cubes.", "Writing 1 (blue). Response: “How many red?”", tools=[{"k": "cube"}]),
+          "Frame: “Three quarters of the cubes are red.”", "Use real cubes.", "Writing 1 (blue). Response: “How many red?”",
+          tools=[{"k": "objects", "items": [{"kind": "cube", "n": 3, "color": "red"}, {"kind": "cube", "n": 1, "color": "blue"}]}]),
     ],
     "youdo": [
         N("In this problem we count quarters.", "3 of 4 equal parts are shaded.", ["Count shaded parts.", "Write 3."], "Frame: “3 quarters are shaded.”",
@@ -189,9 +190,89 @@ attach(L, {
           tell="“Check the parts are the same size.”", reveals="Explains why. Skip if overloaded.", tools=[FB(3)]),
     ],
     "exit": [
-        N("In this problem we color and write three quarters.", "3 of 4 parts; 3 over 4.", ["Color 3.", "Write 3 over 4."], "Read both steps aloud.",
-          "Read aloud; no prompting.", "Coloring 4 or writing 4 over 3. Note it.", reveals="Shows and writes three quarters."),
+        N("In this problem we color and write three quarters of a circle.", "3 of 4 equal parts; 3 over 4.", ["Color 3.", "Write 3 over 4."], "Read both steps aloud.",
+          "Read aloud; no prompting.", "Coloring 4 or writing 4 over 3. Note it.", reveals="Shows and writes three quarters.", tools=[FC(0)]),
         N("In this problem we find what is not shaded.", "1 quarter.", ["Count the white part."], "Read the choices aloud.",
-          "Read aloud.", "Circling three quarters. Note it.", reveals="Knows 3 quarters and 1 quarter make a whole."),
+          "Read aloud.", "Circling three quarters. Note it.", reveals="Knows 3 quarters and 1 quarter make a whole.", tools=[FC(3)]),
     ],
 })
+
+
+# ---------------------------------------------------------------- 26 Nov: support cards, warm-up guides
+from lessons import _gd as _gd_s
+
+
+def S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def S34(shape, k=3, ask="shade"):
+    """support card: fold a paper shape into 4 equal parts and shade k, counting in quarters."""
+    cnt = ", ".join(["one quarter", "two quarters", "three quarters", "four quarters"][:k]) if k else "no quarters"
+    return S([f"Fold a paper {shape} in half, then in half again: 4 equal parts.", "Lay the parts on top of each other: same size.",
+              f"Color {k} part{'s' if k != 1 else ''}, counting: {cnt}."],
+             [f"Draw the {shape} with 4 equal parts.", f"Shade {k}. Write {k} under the bar and 4 under it: {k} of 4 equal parts."],
+             f"“4 equal parts make the whole. {k} of them shaded is {['no quarters', 'one quarter', 'two quarters', 'three quarters', 'one whole'][k]}.”",
+             [FB(k), FC(k)])
+
+
+def S_uneq():
+    return S(["Cut a paper strip into the 4 parts in the picture.", "Lay the parts on top of each other: they do not match.", "So they are not quarters."],
+             ["Draw a bar in 4 equal parts above the picture.", "Compare the lines: they do not line up."],
+             "“Quarters must be equal parts. These parts are not equal.”", [FB(3), FB(0)])
+
+
+SUPPORT = {
+    "prereq": [S(["Fold a paper strip into 4.", "Cut a second strip into 4 different sizes.", "Lay the parts on top of each other: only the folded strip matches."],
+                 ["Draw both bars.", "Check each part with a ruler: same length?"], "“Equal parts are the same size.”", [FB(0)]),
+               S34("circle", 1), S34("rectangle", 2)],
+    "ido": [S34("rectangle"), S34("circle"), S_uneq()],
+    "wedo": [S34("square"), S34("rectangle"),
+             S(["Fold a strip into 4. Color 2 parts like Tiny.", "Count the colored parts: 2.", "2 quarters, not 3."], ["Draw the bar.", "Write 1, 2 on the shaded parts.", "Write 2 quarters."],
+               "“Only 2 of 4 parts are shaded: two quarters.”", [FB(2)]),
+             S(["Make a row of 3 red cubes and 1 blue cube.", "Count all: 4. Count red: 3.", "3 of the 4 cubes are red."], ["Draw 4 squares.", "Color 3 red.", "Write 3 of 4."],
+               "“The 4 cubes are the whole. 3 of them is three quarters.”", [{"k": "objects", "items": [{"kind": "cube", "n": 3, "color": "red"}, {"kind": "cube", "n": 1, "color": "blue"}]}, FB(3)])],
+    "youdo": [S34("rectangle"), S34("square"), S34("rectangle", 4),
+              S(["Make each shape from paper.", "Check: 4 equal parts? 3 colored?", "Keep the ones with both."], ["Write the parts and shaded parts under each shape.", "Tick 4 equal parts and 3 shaded."],
+                "“Three quarters needs 4 EQUAL parts and 3 shaded.”", [FB(3), FC(3), FB(2)]),
+              S34("triangle"), S34("rectangle"),
+              S(["Fold a strip into 4. Color 3 parts.", "Count the white part: 1.", "Put a finger on it: one quarter."], ["Draw the bar.", "Shade 3. Write 1 on the white part."],
+                "“3 quarters and 1 quarter make 4 quarters: the whole.”", [FB(3), {"k": "partwhole", "whole": 4, "parts": [3, 1]}]),
+              S_uneq()],
+    "exit": [S34("circle"),
+             S(["Fold a paper circle into 4. Color 3.", "Count the white part: 1."], ["Draw the circle. Shade 3.", "Write 1 on the white part."],
+               "“3 quarters shaded leaves 1 quarter.”", [FC(3)])],
+}
+for _sec, _lst in SUPPORT.items():
+    assert len(_lst) == len(L[_sec]), (_sec, len(_lst), len(L[_sec]))
+    for _p, _s in zip(L[_sec], _lst):
+        _p["guide"] = _p["guide"] + _gd_s(support=_s)
+
+L["warm4_guides"] = [
+    _gd_s(intro="In this box we subtract 6 from 14.", steps=["Start at 14.", "Take 4 to get to 10.", "Take 2 more: 8.", "Write 8."],
+          point="6 is 4 and 2. 14 − 4 = 10, then 10 − 2 = 8: we stop at 10 first.", ell="Frame: “14 take away 6 is ___.”",
+          tier2="Show 14 on 2 ten frames and take away 6.", watch="Writing 7. Response: “Count back carefully: 13, 12, 11, 10, 9, 8.”",
+          tools=[{"k": "tenframe", "count": 10, "frames": 2, "count2": 4}, {"k": "numberline", "from": 0, "to": 15, "jumps": [[14, 10, "−4"], [10, 8, "−2"]]}],
+          support=S(["Put 14 counters on 2 ten frames.", "Take away the 4 on the second frame.", "Take 2 more from the full frame: 8."],
+                    ["Draw a number line 5 to 15.", "Jump back 4 to 10.", "Jump back 2 to 8."], "“Take away to 10 first, then the rest.”",
+                    [{"k": "tenframe", "count": 10, "frames": 2, "count2": 4}, {"k": "partwhole", "whole": 6, "parts": [4, 2]}])),
+    _gd_s(intro="In this box we find 10 more than 34.", steps=["34 is 3 tens and 4 ones.", "Add 1 ten: 4 tens.", "Write 44."],
+          point="10 more adds 1 ten: the tens digit goes up by 1 and the ones stay the same.", ell="Frame: “10 more than 34 is ___.”",
+          tier2="Build 34 with rods and add a rod.", watch="Writing 35. Response: “10 more, not 1 more: add a rod.”",
+          tools=[{"k": "bundles", "tens": 4, "ones": 4}, {"k": "hundred", "shade": [34, 44]}],
+          support=S(["Build 34: 3 rods and 4 cubes.", "Add 1 rod.", "Count: 10, 20, 30, 40, 41 ... 44."], ["Find 34 on a hundred square.", "Move down 1 row: 44."],
+                    "“1 more ten: 3 tens become 4 tens.”", [{"k": "bundles", "tens": 3, "ones": 4}, {"k": "hundred", "shade": [34, 44]}])),
+    _gd_s(intro="In this box we count the faces of a cube.", steps=["Hold a cube.", "Touch each face once: top, bottom, 4 sides.", "Write 6."],
+          point="A face is a flat surface. A cube has 6 faces, but the picture shows only 3: the others are at the back.", ell="Frame: “A cube has ___ faces.”",
+          tier2="Put a sticker on each face as you count.", watch="Writing 3 (only the faces you see). Response: “Turn the cube. What is at the back?”",
+          tools=[{"k": "shapes3d", "shape": "cube", "show": ["faces"]}],
+          support=S(["Hold a real cube.", "Put a sticker on each face.", "Count the stickers: 6."], ["Draw the net of a cube: 6 squares.", "Number them 1 to 6."],
+                    "“Some faces are hidden at the back. A cube has 6 faces.”", [{"k": "shapes3d", "shape": "cube", "show": ["faces", "net"]}])),
+    _gd_s(intro="In this box we count in 2s.", steps=["Say 2, 4, 6, 8.", "2 more is 10.", "Write 10."],
+          point="Counting in 2s adds 2 each time: 8 and 2 more is 10.", ell="Frame: “After 8 comes ___ in 2s.”", tier2="Count pairs of cubes.",
+          watch="Writing 9. Response: “We jump 2 each time.”", tools=[{"k": "numberline", "from": 0, "to": 12, "jumps": [[6, 8, "+2"], [8, 10, "+2"]]}],
+          support=S(["Make 5 pairs of cubes.", "Count each pair: 2, 4, 6, 8, 10."], ["Draw a number line 0 to 12.", "Draw jumps of 2."],
+                    "“Each jump is 2 more.”", [{"k": "counters", "n": 10, "rows": 2}])),
+]
