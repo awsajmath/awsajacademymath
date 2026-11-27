@@ -23,9 +23,9 @@ L = dict(
     student_intro="In this lesson we will write tenths as fractions and as decimals.",
     warm4=[
         calc("9 × 6 =", "54", "Multiply", "fluency"),
-        Wm(f'Multiply.{big("4 × " + sf(1, 5) + " = {F}")}', "4 fifths", "4 × 1 fifth = ___", "Fractions", "last week"),
-        calc("216 × 3 =", "648", "Multiply", "last month"),
-        calc("2,418 + 1,365 =", "3,783", "Add", "last term"),
+        Wm(f'Circle the greater fraction.{choices([sf(1, 3), sf(1, 5)])}', "1/3", "Circle the greater fraction: 1 third or 1 fifth", "Fractions", "earlier grade"),
+        calc("46 × 3 =", "138", "Multiply", "last month"),
+        calc("418 + 365 =", "783", "Add", "earlier grade"),
     ],
     prereq=[
         dict(q=big("10 tenths = {B} whole"), a="1", slide="10 tenths = ___ whole"),
@@ -74,7 +74,7 @@ L = dict(
     ],
     exit=[
         dict(wide=True, prompt="Write the fraction as a decimal.", work=fr(sf(3, 10) + " = {B}"), a="0.3"),
-        dict(wide=True, prompt="Write the mixed number as a decimal.", work=fr(sf(4, 10, 1) + " = {B}"), a="1.4"),
+        dict(wide=True, prompt="Write the mixed number as a decimal.", work=fr(sf(7, 10, 2) + " = {B}"), a="2.7"),
     ],
 )
 
@@ -86,7 +86,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> 10 tenths make 1 whole, so after 0.9 comes 1 (not 0.10). Beyond 1: 1 4/10 = 1.4. Tenths are not tens.</div>
 <h4>Key model</h4><p>A bar of 10 equal parts labeled 1/10 and 0.1, and a number line in tenths.</p>
 <h4>Avoid</h4><p>“Zero point ten.” Mixing up “tens” and “tenths”.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: multiply facts (fluency), fraction × whole number (last week), 3-digit × 1-digit (last month), column addition (last term).</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: multiply facts (fluency), compare unit fractions (earlier grade), 2-digit × 1-digit (last month), column addition (earlier grade).</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>10 tenths = 1 whole.</li><li>4 tenths of a bar shaded.</li><li>0.6 = 6 tenths.</li></ul>
 <div class="dnm"><b>Gate:</b> if a tenth is not seen as 1 of 10 equal parts, start with the bar and fold paper strips into 10.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>tenths</b> = 1 whole split into 10 equal parts</li><li><b>equivalent</b> = the same amount, written another way</li><li><b>decimal</b> = a number with a decimal point</li></ul>
@@ -99,7 +99,7 @@ L["guide"] = {
 <h4>If stuck</h4><p>Go back to the bar: count the shaded parts aloud.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Fraction bars and a 0 to 1 number line on every desk. The ribbon problem has grid paper.</p>
 <h4>Skip if overloaded</h4><p>Protect: fraction to decimal and back within 1. Leave the ribbon and Tiny (★★★) until within 1 is secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>3/10 = 0.3: fraction to decimal for tenths.</li><li>1 4/10 = 1.4: a mixed number beyond 1.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>3/10 = 0.3: fraction to decimal for tenths.</li><li>2 7/10 = 2.7: a mixed number beyond 1.</li></ul>
 <h4>Show call</h4><p>Show Huan's hundred square with 6 squares shaded. “He says this is 0.6. What mistake has he made?”</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: the 4 warm-up boxes and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“The fraction ___ is equivalent to the decimal ___.” “There are 10 tenths in 1 whole.”</p><h4>Support</h4><p>Fraction bars in tenths, ten frames, a 0 to 1 number line, a place value chart.</p>""",
@@ -190,9 +190,10 @@ for p, g in zip(L["youdo"], [
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [
     _gd(intro="In this problem we write a fraction as a decimal.", point="3/10 = 0.3.", reveals="Converts a tenths fraction to a decimal.",
-        ell="Read it aloud.", tier2="Allow a fraction bar.", watch="Writing 0.03. Note it; reteach tenths on the chart."),
-    _gd(intro="In this problem we write a mixed number as a decimal.", point="1 4/10 = 1.4.", reveals="Converts a mixed number beyond 1.",
-        ell="Read it aloud. Point to the box.", tier2="Allow 2 fraction bars.", watch="Writing 0.14. Note it; reteach the whole before the point."),
+        ell="Read it aloud.", tier2="Allow a fraction bar.", watch="Writing 0.03. Note it; reteach tenths on the chart.", tools=[dict(FB, shaded=3), {"k": "pvchart", "cols": ["O", "t"], "digits": "0.3"}]),
+    _gd(intro="In this problem we write a mixed number as a decimal.", point="2 7/10 = 2.7: 2 wholes, then 7 tenths after the point.", reveals="Converts a mixed number beyond 1.",
+        tools=[dict(FB, shaded=27, bars=3), {"k": "pvchart", "cols": ["O", "t"], "digits": "2.7"}],
+        ell="Read it aloud. Point to the box.", tier2="Allow 2 fraction bars.", watch="Writing 0.27 or 27.0. Note it; reteach the whole before the point."),
 ]): p["guide"] = g
 L["ido"].pop(1)  # the tenths number line is practised in You Do 4 (arrows) and You Do 8 (Tiny's count); keeps 5 pages
 L["youdo"].pop(2)  # decimal to fraction (0.4, 0.8) is We Do 2 (0.6 = 6 tenths) and You Do 5 (circle all equal to 0.7)
@@ -203,3 +204,96 @@ finish(L)
 
 # R7 (page cap: the last I Do is taught on the slides only)
 L["ido"][-1]["sheet"] = False
+
+
+# ---- 26 Nov additions (qw7): visual / concrete support card on every problem, warm-up guides, tools pre-loaded
+def _sup(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+PVt = lambda d: {"k": "pvchart", "cols": ["O", "t"], "digits": d}
+NLm = lambda a, b, m: {"k": "numberline", "from": a, "to": b, "step": 0.1, "decimals": 1, "labels": "all", "marks": m}
+
+
+def _tenths(n, word):
+    """support for n tenths (n < 10): fold a strip into 10, shade n parts, read it as a fraction and a decimal."""
+    return _sup([f"Fold a paper strip into 10 equal parts: each part is 1 tenth.", f"Color {n} parts.", f"Read it: {n} tenths, zero point {n}: 0.{n}."],
+                [f"Number line 0 to 1 in tenths. Count {n} jumps of 0.1.", f"Mark 0.{n}. Write {n} tenths above it."],
+                word, [dict(FB, shaded=n), NLm(0, 1, [n / 10])])
+
+
+SUP = {
+    "prereq": [
+        _sup(["Fold a strip into 10 equal parts.", "Count the parts: 10 tenths make the whole strip."], ["Draw a bar of 10 parts. Number them 1 to 10."],
+             "“10 tenths fill 1 whole.”", [dict(FB, shaded=10)]),
+        _tenths(4, "“4 out of 10 equal parts: 4 tenths.”"),
+        _sup(["Put 6 counters in the tenths column of a place value chart.", "Count them: 6 tenths."], ["Bar of 10 parts. Shade 6.", "Write 0.6 = 6 tenths."],
+             "“The first place after the point is tenths.”", [PVt("0.6"), dict(FB, shaded=6)]),
+    ],
+    "ido": [
+        _tenths(7, "“Each part is 1 tenth. 7 parts are 7 tenths, 0.7.”"),
+        _sup(["Use 2 strips folded in 10. Color all of the first: 1 whole.", "Color 4 parts of the second: 4 tenths.", "1 whole and 4 tenths: 1.4."],
+             ["Number line 0 to 2 in tenths. Jump to 1, then 4 more tenths: 1.4."], "“The wholes go before the point. The tenths go after it.”",
+             [dict(FB, shaded=14, bars=2), NLm(0, 2, [1.4]), PVt("1.4")]),
+    ],
+    "wedo": [
+        _sup(["Put 3 counters in a ten frame.", "10 spaces make 1 whole. 3 spaces filled: 3 tenths."], ["Draw the ten frame. Shade 3 squares.", "Write 3 tenths = 0.3."],
+             "“The whole is all 10 spaces.”", [{"k": "tenframe", "count": 3}, NLm(0, 1, [0.3])]),
+        _tenths(6, "“0.6 is 6 tenths: color 6 of the 10 parts.”"),
+    ],
+    "youdo": [
+        _tenths(5, "“5 out of 10 parts: 5 tenths, 0.5.”"),
+        _sup(["Fold a strip into 10. Color 3 parts: 3 tenths, 0.3.", "Color 9 parts on another strip: 9 tenths, 0.9."], ["Number line 0 to 1 in tenths. Mark 0.3 and 0.9."],
+             "“The numerator tells how many tenths. It goes after the point.”", [dict(FB, shaded=3), NLm(0, 1, [0.3, 0.9])]),
+        _sup(["Lay 2 whole strips, then a third strip folded in 10.", "A: count 3 tenths past 2: 2.3. B: count 8 tenths past 2: 2.8."],
+             ["Number line 2 to 3 in tenths. Count the jumps from 2 to each arrow."], "“2 wholes stay in front. Count the tenths after 2.”",
+             [{"k": "numberline", "from": 2, "to": 3, "step": 0.1, "decimals": 1, "labels": "ends", "marks": [{"at": 2.3, "show": "?"}, {"at": 2.8, "show": "?"}]}, PVt("2.3")]),
+        _sup(["Color 7 parts of a 10-part strip: 0.7.", "Color 7 squares of a hundred grid: much less. That is 0.07."], ["Decimal grid: 7 columns (0.7) next to 7 squares (0.07)."],
+             "“7 tenths and 7 hundredths are not the same.”", [{"k": "decimalgrid", "shaded": 70}, {"k": "decimalgrid", "shaded": 7}]),
+        _sup(["Fold strips into 10. Show 1 tenth: 0.1.", "1 whole strip and 2 tenths: 1.2.", "5 tenths: 0.5, half the strip. 0.05 is far less."],
+             ["Number line 0 to 2 in tenths. Mark 0.1, 0.5 and 1.2."], "“Tenths go 1 place after the point.”", [NLm(0, 2, [0.1, 0.5, 1.2]), dict(FB, shaded=5)]),
+        _sup(["Fold a paper ribbon into 10 equal pieces (1 m).", "Tear off 3 pieces. Count the pieces left: 7.", "7 pieces = 7 tenths of a meter = 0.7 m."],
+             ["Bar of 10 parts. Cross out 3.", "Count the rest: 7 tenths."], "“Find what is left. Then write it 2 ways.”",
+             [dict(FB, shaded=7), {"k": "barmodel", "mode": "partwhole", "whole": 10, "parts": [3, "?"], "unit": "tenths", "answer": 7}]),
+        _sup(["Count tenth strips into a whole: after 9 tenths, 1 more makes a whole strip: 1.", "So 0.8, 0.9, 1."], ["Number line 0 to 2 in tenths. Count on from 0.8.", "The mark after 0.9 is 1."],
+             "“10 tenths make 1 whole. After 0.9 comes 1.”", [NLm(0, 2, [0.8, 0.9, 1])]),
+    ],
+    "exit": [
+        _tenths(3, "“3 tenths is 0.3.”"),
+        _sup(["Lay 2 whole strips and a strip with 7 tenths colored.", "2 wholes and 7 tenths: 2.7."], ["Number line 0 to 3 in tenths. Jump to 2, then 7 tenths more."],
+             "“Wholes before the point, tenths after.”", [dict(FB, shaded=27, bars=3), PVt("2.7")]),
+    ],
+}
+for _sec, _lst in SUP.items():
+    assert len(_lst) == len(L[_sec]), (_sec, len(_lst), len(L[_sec]))
+    for _p, _s in zip(L[_sec], _lst):
+        _p["guide"] += _gd(support=_s)
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we multiply 9 × 6.", steps=["Find 10 × 6 = 60.", "Take away 1 group of 6.", "60 − 6 = 54."],
+        point="9 × 6 is 9 groups of 6: 10 groups of 6 is 60, and 1 group less is 54.", ell="Frame: “9 groups of 6 is 54.”",
+        tier2="Multiplication chart: column 6, down to row 9.", watch="Writing 48 or 56. Response: “9 groups of 6.”", tools=[{"k": "multchart", "col": 6, "hit": [9, 6]}],
+        support=_sup(["Make 9 rows of 6 counters.", "Count 5 rows: 30. Add 4 rows: 24. 54."], ["Draw a 9 by 6 array. Split after 5 rows: 30 + 24."], "“9 sixes: 5 sixes and 4 sixes.”",
+                     [{"k": "array", "rows": 9, "cols": 6, "split": 5, "showTotal": True}])),
+    _gd(intro="In this box we find the greater fraction: 1 third or 1 fifth.", steps=["1 third: 1 whole cut into 3 equal parts.", "1 fifth: the same whole cut into 5 parts.", "Fewer parts are bigger. Circle 1 third."],
+        point="Both have 1 part. The whole cut into 3 gives bigger parts than the whole cut into 5, so 1 third is greater.", ell="Frame: “1 third is greater than 1 fifth.”",
+        tier2="Two fraction bars, the same length, in thirds and fifths.", watch="Circling 1 fifth because 5 is greater. Response: “More parts means smaller parts.”",
+        tools=[{"k": "fractionlines", "dens": [3, 5]}],
+        support=_sup(["Fold one paper strip into 3 and one into 5.", "Hold up 1 part of each. The third is longer."], ["Draw 2 bars the same length. Shade 1 third and 1 fifth."],
+                     "“Fewer equal parts: each part is bigger.”", [{"k": "fractionbar", "den": 3, "shaded": 1}, {"k": "fractionbar", "den": 5, "shaded": 1}])),
+    _gd(intro="In this box we multiply 46 × 3.", steps=["40 × 3 = 120.", "6 × 3 = 18.", "120 + 18 = 138."],
+        point="46 is 40 and 6. We multiply each part by 3 and add: 120 + 18 = 138.", ell="Frame: “46 × 3 = 138.”",
+        tier2="Base 10: 3 groups of 4 tens and 6 ones.", watch="Writing 128 (no exchange) or 1,218. Response: “18 ones: exchange 10 ones for 1 ten.”",
+        tools=[{"k": "column", "op": "×", "a": 46, "b": 3}],
+        support=_sup(["Make 3 groups of 46 with base 10.", "Count the tens: 12 tens = 120. Count the ones: 18.", "120 + 18 = 138."], ["Area model: 40 and 6 across, 3 down: 120 and 18."],
+                     "“Multiply the tens, multiply the ones, then add.”", [{"k": "barmodel", "mode": "equal", "groups": 3, "each": 46, "total": "?", "answer": 138}])),
+    _gd(intro="In this box we add 418 + 365.", steps=["Ones: 8 + 5 = 13. Exchange 10 ones for 1 ten.", "Tens: 1 + 6 + 1 = 8.", "Hundreds: 4 + 3 = 7. Write 783."],
+        point="13 ones is 1 ten and 3 ones, so 1 ten joins the tens column: 783.", ell="Frame: “418 + 365 = 783.”",
+        tier2="Base 10 blocks on a place value chart.", watch="Writing 7,713 (no exchange). Response: “13 ones: exchange 10 ones for 1 ten.”",
+        tools=[{"k": "column", "op": "+", "a": 418, "b": 365}],
+        support=_sup(["Build 418 and 365 with base 10.", "Join the ones: 13. Swap 10 ones for 1 ten.", "Count: 783."], ["Number line: 418 + 300 = 718, + 60 = 778, + 5 = 783."],
+                     "“10 ones make 1 ten.”", [{"k": "numberline", "from": 400, "to": 800, "open": True, "jumps": [[418, 718, "+300"], [718, 778, "+60"], [778, 783, "+5"]]}])),
+]
+for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g

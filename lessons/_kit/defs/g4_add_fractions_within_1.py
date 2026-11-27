@@ -27,7 +27,7 @@ L = dict(
              strand="Factors and primes", when="last month"),
         dict(q=f'Write &lt;, &gt; or =.<div class="vis">{wcompare((5, 8), (3, 8))}</div>', a="5/8 &gt; 3/8",
              slide="Write <, > or =: 5/8 ___ 3/8", strand="Fractions", when="last week"),
-        dict(q='<p class="big">1,425 × 4 =</p>', a="5,700", slide="1,425 × 4 = ___", strand="Multiply", when="last term", calc=True),
+        dict(q='<p class="big">524 − 187 =</p>', a="337", slide="524 − 187 = ___", strand="Subtraction", when="last term", calc=True),
     ],
     prereq=[
         dict(q=f'Complete.<div class="vis">{scale(1, 3, 2, n2=None)}</div>', a="2/6", slide="1/3 = ___/6"),
@@ -81,7 +81,7 @@ L["guide"] = guide(
     dnm="one denominator is a multiple of the other, so change only that fraction (× the same number top and bottom). Never add the denominators. Totals stay within 1 today.",
     model="Fraction bars of the same length, one under the other: cut the bigger parts so all parts match, then count the parts.",
     avoid="Totals greater than 1 and mixed numbers (next lesson). Finding a bigger denominator when one is already a multiple.",
-    strands=["multiply facts", "prime numbers", "compare fractions", "multiply 4 digits by 1 digit"],
+    strands=["multiply facts", "prime numbers", "compare fractions", "subtract 3-digit numbers"],
     checks=["Equivalent fractions: 1/3 = 2/6.", "Add the same denominator: 2/6 + 1/6.", "Times table facts: 5 × 4 = 20."],
     gate="if 1/3 = 2/6 is not secure, fold a paper strip in thirds, then fold each third in half and count the sixths.",
     vocab=[("denominator", "the bottom number: the equal parts in 1 whole"), ("numerator", "the top number: how many parts"),
@@ -103,7 +103,7 @@ L["guide"] = guide(
     stems="“I change ___ to ___.” · “___ + ___ = ___. The denominator stays ___.”",
     support="Fraction strips or a fraction wall, colored pencils (blue for the first fraction, orange for the second), multiplication chart.",
 )
-L["warm_guide"] = warm_guide(["multiply facts", "prime numbers", "compare fractions", "multiply 4 digits by 1 digit"],
+L["warm_guide"] = warm_guide(["multiply facts", "prime numbers", "compare fractions", "subtract 3-digit numbers"],
                              "Give a multiplication chart for box 1 and grid paper for box 4.")
 L["learn_guide"] = learn_guide(
     intro="In this lesson we will make the denominators the same and add fractions.",
@@ -164,3 +164,112 @@ finish(L, {
         n_add((2, 3), (2, 9), you=False, reveals="× 3 top and bottom, then adds."),
     ],
 })
+
+
+# ---- 27 Nov (QA qw7): Visual / concrete support card on every problem, warm-up wording and tools (pre-loaded)
+from lessons import _gd as _gd0
+
+
+def _sup(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _add_support(L, sup):
+    for sec, lst in sup.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, s in zip(L[sec], lst):
+            g = p.get("guide", "")
+            kw = dict(getattr(g, "kw", {}) or {})
+            if kw:
+                kw.setdefault("tools", s["tools"]); kw["support"] = s
+                p["guide"] = gd(**kw)
+            else:
+                p["guide"] = g + _gd0(support=s)
+
+
+from defs._yb17 import conv
+gd = _gd0
+_NM = {2: "halves", 3: "thirds", 4: "quarters", 5: "fifths", 6: "sixths", 8: "eighths", 9: "ninths", 10: "tenths", 12: "twelfths", 20: "twentieths"}
+
+
+def _sa(a, b, say=None):
+    """support card for a + b with related denominators (own numbers)."""
+    D, x, y, f, which = conv(a, b)
+    ch = [a, b][which] if which is not None else None
+    s = x + y
+    fa, fb_ = f"{a[0]}/{a[1]}", f"{b[0]}/{b[1]}"
+    con = [f"Take fraction strips: {fa} and {fb_}."]
+    if ch:
+        con.append(f"Lay {_NM[D]} under the {_NM[ch[1]]}: each 1/{ch[1]} is {f} {_NM[D]}.")
+        con.append(f"Swap {ch[0]}/{ch[1]} for {ch[0] * f}/{D}.")
+    con.append(f"Count the {_NM[D]}: {x} + {y} = {s}. Total {s}/{D}.")
+    vis_ = ["Draw 2 bars the same length, one under the other.",
+            (f"Cut each 1/{ch[1]} part into {f}: now both bars show {_NM[D]}." if ch else f"Both bars show {_NM[D]}."),
+            f"Shade {x} parts, then {y} more: {s}/{D}."]
+    marks = [f"{x}/{D}", f"{s}/{D}"]
+    return _sup(con, vis_, say or f"“We can only add parts of the same size. {_NM[D].capitalize()} + {_NM[D]} = {_NM[D]}.”",
+                [tools_fl(sorted({a[1], b[1]}), marks=marks), tools_fb(D, s)])
+
+
+_add_support(L, {
+    "prereq": [
+        _sup(["Fold a paper strip into 3 equal parts. Shade 1 third.", "Fold each third in half: 6 parts.", "Count the shaded sixths: 2."],
+             ["Draw a bar in thirds and a bar in sixths, the same length.", "Line them up: 1 third covers 2 sixths."],
+             "“Each third is 2 sixths, so 1/3 = 2/6.”", [tools_fl([3, 6], marks=["1/3", "2/6"]), tools_fb(6, 2)]),
+        _sup(["Take 2 sixth strips and 1 more sixth strip.", "Count them: 3 sixths.", "The parts are the same size, so the denominator stays 6."],
+             ["Draw a bar of 6. Shade 2, then 1 more.", "Count the shaded parts: 3/6."],
+             "“2 sixths + 1 sixth = 3 sixths.”", [tools_fb(6, 3)]),
+        _sup(["Take 20 counters.", "Share them into 5 equal groups.", "Count 1 group: 4."],
+             ["Draw 20 dots in rows of 5.", "Count the rows: 4."],
+             "“5 groups of 4 make 20, so 20 ÷ 5 = 4.”", [{"k": "array", "rows": 4, "cols": 5, "showTotal": True}, MC(5, 4)]),
+    ],
+    "ido": [_sa((1, 3), (1, 6)), _sa((3, 4), (1, 12)), _sa((7, 20), (2, 5), "“5 × 4 = 20, so 2 fifths is 8 twentieths. Now add twentieths.”")],
+    "wedo": [_sa((1, 4), (3, 8)), _sa((2, 5), (3, 10)), _sa((1, 3), (1, 9)),
+             _sup(["Take strips: 1/2 and 1/4.", "Lay quarters under the half: 1/2 = 2/4.", "Count: 2/4 + 1/4 = 3/4.", "Lay the 2/6 strip: it is less than 1/2, so Tiny is wrong."],
+                  ["Draw 2 bars: shade 1/2 and 1/4.", "Cut the half into quarters: 3 quarters shaded.", "Shade 2/6 on a third bar: smaller than 3/4."],
+                  "“Adding makes more. 2/6 is less than 1/2, so it cannot be the total.”", [tools_fl([2, 4, 6], marks=["3/4", "2/6"]), tools_fb(4, 3)])],
+    "youdo": [_sa((1, 2), (1, 4)), _sa((1, 5), (2, 10)), _sa((2, 3), (1, 6)), _sa((3, 8), (1, 4)), _sa((1, 6), (1, 2)),
+              _sup(["Fill a 1 liter jug to 1/4 liter (2 eighths) with water.", "Pour in 5/8 liter more.", "Read the jug: 7/8 liter."],
+                   ["Draw a jug marked in eighths.", "Shade 2 eighths, then 5 eighths: 7/8."],
+                   "“1/4 liter is 2/8 liter. 2 eighths + 5 eighths = 7 eighths.”", [tools_fl([4, 8], marks=["2/8", "7/8"]), tools_fb(8, 7)]),
+              _sup(["Take a strip of 12 twelfths. Lay 1/3 over it: 4 twelfths.", "Count on from 4 to 11: 7 twelfths.", "The missing numerator is 7."],
+                   ["Draw a bar of 12. Shade 4 (1/3).", "Shade on to 11. Count the new ones: 7."],
+                   "“1/3 is 4 twelfths. 4 + 7 = 11.”", [tools_fl([3, 12], marks=["4/12", "11/12"]), tools_fb(12, 11)]),
+              _sup(["Lay tenths under 2/5: 2 fifths = 4 tenths.", "Add 1 tenth: 5 tenths.", "Fold the strip in half: 5 tenths is 1/2."],
+                   ["Draw a bar of 10. Shade 4, then 1: 5/10.", "Draw a half bar the same length: they match."],
+                   "“5/10 and 1/2 are equivalent, so Mo is right.”", [tools_fl([2, 5, 10], marks=["5/10"]), tools_fb(10, 5)])],
+    "exit": [_sa((1, 4), (1, 8)), _sa((2, 3), (2, 9))],
+})
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we multiply 7 × 8.", steps=["Find 5 × 8 = 40.", "Add 2 more eights: 16.", "40 + 16 = 56."],
+        point="7 × 8 is 7 groups of 8: 5 eights (40) and 2 eights (16) make 56.", ell="Frame: “7 groups of 8 is 56.”",
+        tier2="Read the chart down the 8 column to row 7.", watch="Writing 54. Response: “Count 7 groups of 8.”",
+        tools=[MC(8, 7), {"k": "array", "rows": 7, "cols": 8, "showTotal": True}],
+        support=_sup(["Make 7 rows of 8 counters.", "Count 5 rows: 40. Add 2 rows: 56."], ["Draw a 7 by 8 array split after 5 rows: 40 + 16."],
+                     "“5 eights and 2 eights make 7 eights.”", [{"k": "array", "rows": 7, "cols": 8, "split": 5, "showTotal": True}])),
+    _gd(intro="In this box we find the prime number.", steps=["Check each number for factors.", "9 = 3 × 3, 15 = 3 × 5, 21 = 3 × 7.", "17 has only 1 and 17. Circle 17."],
+        point="A prime number has exactly 2 factors: 1 and itself. 17 cannot be made into an array with more than 1 row.", ell="Frame: “17 is prime. Its factors are 1 and 17.”",
+        tier2="Try to make each number as a rectangle of counters.", watch="Circling 9 or 21 (odd numbers). Response: “Odd is not prime. Does 3 go into it?”",
+        tools=[{"k": "hundred", "shade": [9, 15, 17, 21]}],
+        support=_sup(["Take 17 counters.", "Try rows of 2, 3, 4: always some left over.", "Only 1 row of 17 works: prime."],
+                     ["Draw 9 as 3 rows of 3 and 15 as 3 rows of 5.", "17 makes only 1 row."],
+                     "“A prime number makes only 1 rectangle.”", [{"k": "array", "rows": 3, "cols": 5, "showTotal": True}, {"k": "counters", "n": 17}])),
+    _gd(intro="In this box we compare 5/8 and 3/8.", steps=["Both are eighths: the parts are the same size.", "5 parts is more than 3 parts.", "Write &gt;."],
+        point="The denominators are the same, so the parts are the same size. More parts is more: 5/8 &gt; 3/8.", ell="Frame: “5/8 is greater than 3/8.”",
+        tier2="Shade both on 2 bars of 8.", watch="Writing &lt;. Response: “Which bar has more shaded?”",
+        tools=[tools_fl([8], marks=["3/8", "5/8"]), tools_fb(8, 5)],
+        support=_sup(["Take 5 eighth strips and 3 eighth strips.", "Line them up: 5 eighths is longer."], ["Draw 2 bars of 8. Shade 5 and 3."],
+                     "“Same size parts. 5 is more than 3.”", [tools_fl([8], marks=["3/8", "5/8"]), tools_fb(8, 5)])),
+    _gd(intro="In this box we subtract 524 − 187.", steps=["Ones: 4 − 7, exchange 1 ten: 14 − 7 = 7.", "Tens: 1 − 8, exchange 1 hundred: 11 − 8 = 3.", "Hundreds: 4 − 1 = 3. Write 337."],
+        point="When the top digit is smaller, exchange 1 from the next place: 1 ten = 10 ones, 1 hundred = 10 tens.", ell="Frame: “524 − 187 = 337.”",
+        tier2="Base 10: build 524 and take away 187.", watch="Writing 463 (smaller from bigger). Response: “4 − 7: can we? Exchange.”",
+        tools=[{"k": "column", "op": "-", "a": 524, "b": 187}],
+        support=_sup(["Build 524 with base 10.", "Swap 1 ten for 10 ones. Take 7 ones.", "Swap 1 hundred for 10 tens. Take 8 tens, then 1 hundred: 337."],
+                     ["Number line: count on from 187 to 200 (13), to 500 (300), to 524 (24). 13 + 300 + 24 = 337."],
+                     "“We exchange when there are not enough.”", [{"k": "pvchart", "cols": ["H", "T", "O"], "digits": 524},
+                                                                 {"k": "numberline", "from": 150, "to": 550, "step": 50, "open": True, "jumps": [[187, 200, "+13"], [200, 500, "+300"], [500, 524, "+24"]]}])),
+]
+for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g

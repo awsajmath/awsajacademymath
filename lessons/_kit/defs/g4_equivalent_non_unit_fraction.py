@@ -237,15 +237,15 @@ from lessons import BOX
 from defs._yb05 import intros, fit_boxes, warm_guide
 L["warm4"] = [
     dict(q='<p class="big">3 × 8 =</p>', a="24", slide="3 × 8 = ___", strand="Multiply", when="fluency", calc=True),
-    dict(q=f'27 children. 4 children fit in a car. How many cars are needed?<p class="frame">{BOX} cars</p>', a="7 (27 ÷ 4 = 6 r 3, round up)",
-         slide="27 children. 4 children fit in a car. How many cars are needed?", strand="Divide", when="last week", calc=False),
+    dict(q=f'28 children. 4 children fit in a car. How many cars are needed?<p class="frame">{BOX} cars</p>', a="7 (28 ÷ 4 = 7)",
+         slide="28 children. 4 children fit in a car. How many cars are needed?", strand="Divide", when="earlier grade", calc=False),
     dict(q=f'Write &lt;, &gt; or =.<p class="big">4,503 ◯ 4,530</p>', a="4,503 < 4,530", slide="Write <, > or =: 4,503 ○ 4,530",
          strand="Place value", when="last term", calc=False),
     dict(q=f'Circle a common multiple of 3 and 4.{choices([8, 12, 16])}', a="12", slide="Circle a common multiple of 3 and 4: 8, 12, 16.",
          strand="Multiples", when="last month", calc=False),
 ]
 L["student_intro"] = "In this lesson we will find fractions equivalent to a non-unit fraction. We multiply or divide the top and the bottom by the same number."
-warm_guide(L, ["multiply", "divide with a remainder", "compare numbers", "common multiples"])
+warm_guide(L, ["multiply", "divide", "compare numbers", "common multiples"])
 intros(L,
     learn="In this part we learn 3 words: non-unit fraction, equivalent, numerator and denominator.",
     prereq=["In this problem we find the non-unit fractions.", "In this problem we find a fraction equal to 1/2.",
@@ -260,3 +260,115 @@ intros(L,
            "In this problem we find fractions equal to 6/9.", "In this problem we check both arrows."],
     exit=["In this problem we complete equivalent fractions.", "In this problem we check what Tiny says."])
 fit_boxes(L)
+
+
+
+# ---- 26 Nov additions (qw7): tools pre-loaded with each problem's fractions, support card on every problem, warm-up guides
+def FL(dens, marks=None):
+    """fraction lines (dens up to 12, as the tool allows); with a bigger den, a fraction bar in that den with the mark shaded."""
+    if max(dens) <= 12:
+        return {"k": "fractionlines", "dens": dens, **({"marks": marks} if marks else {})}
+    D = max(dens)
+    sh = 0
+    if marks:
+        n, d = map(int, marks[0].split("/")); sh = n * D // d
+    return {"k": "fractionbar", "den": D, "shaded": sh}
+FBr = lambda d, k: {"k": "fractionbar", "den": d, "shaded": k}
+MCc = lambda c: {"k": "multchart", "col": c}
+
+
+def _sup(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _eq(n, d, k, word):
+    """support for n/d = (n*k)/(d*k): fold each part into k, count again."""
+    N_, D_ = n * k, d * k
+    return _sup([f"Fold a paper strip into {d} equal parts. Color {n} parts.", f"Fold every part into {k}: now {D_} small parts.", f"Count the colored small parts: {N_}. Same amount: {n} out of {d} = {N_} out of {D_}."],
+                [f"Draw 2 bars the same length: {d} parts and {D_} parts.", f"Shade {n} parts on the top bar and the same length below: {N_} parts.", f"Write × {k} on the top and the bottom."],
+                word, [FL([d, D_], [f"{n}/{d}"]), FBr(D_, N_)])
+
+
+TOOLS = {
+    "prereq": [[FL([5, 8, 6, 3])], [FL([2, 4], ["1/2"])], [MCc(3), {"k": "equalgroups", "groups": 5, "each": 5, "total": 25}]],
+    "ido": [[FL([4, 8], ["2/4"]), FBr(8, 4)], [{"k": "numberline", "from": 0, "to": 1, "den": 6, "marks": [{"at": "4/6", "show": "?"}]}, FL([3, 6], ["2/3"])], [FL([5, 15], ["3/5"]), MCc(3)]],
+    "wedo": [[FL([5, 10], ["2/5"]), FBr(10, 4)], [FL([4, 12], ["3/4"]), FBr(12, 9)], [FL([7, 21], ["6/7"]), MCc(3)], [MCc(2), MCc(6)]],
+    "youdo": [[FL([3, 9], ["2/3"])], [FL([5, 10], ["4/5"])], [{"k": "numberline", "from": 0, "to": 1, "den": 15, "marks": [{"at": "6/15", "show": "?"}]}, FL([5, 15])], [MCc(7)], [MCc(3)],
+              [FL([7, 14, 21, 28], ["4/7"])], [FL([3, 9, 12, 18], ["2/3"])], [MCc(5), FL([7, 35], ["2/7"])]],
+    "exit": [[FL([4, 8], ["3/4"]), MCc(5)], [FL([3, 12, 14], ["8/12"])]],
+}
+SUP = {
+    "prereq": [
+        _sup(["Give fraction cards 3/5, 1/8, 5/6, 1/3 and strips for each.", "Put the strips with 1 part colored in one pile, more than 1 in the other."],
+             ["Draw 4 bars. Shade 3 fifths, 1 eighth, 5 sixths, 1 third.", "Circle the bars with more than 1 part shaded."], "“A unit fraction is 1 part. A non-unit fraction is more than 1 part.”", TOOLS["prereq"][0]),
+        _eq(1, 2, 2, "“Fold the half again: 2 quarters. Same amount.”"),
+        _sup(["Make 3 groups of 3 counters: 9.", "Share 25 counters into 5 groups: 5 in each."], ["Draw a 3 by 3 array.", "Draw 25 dots in 5 rows."],
+             "“Times means groups of. Divide means share equally.”", [{"k": "array", "rows": 3, "cols": 3, "showTotal": True}, {"k": "equalgroups", "groups": 5, "each": 5, "total": 25}]),
+    ],
+    "ido": [
+        _eq(2, 4, 2, "“Each quarter splits into 2 eighths. 2 quarters = 4 eighths.”"),
+        _sup(["Fold a strip into 3. Color 2 thirds.", "Fold each third into 2: sixths. Count the colored sixths: 4."], ["Number line 0 to 1 in thirds. Add a mark in the middle of each third.", "Count the jumps to 2 thirds: 4 sixths."],
+             "“Each third is 2 sixths. 2 thirds = 4 sixths.”", TOOLS["ido"][1]),
+        _eq(3, 5, 3, "“Whatever we do to the numerator, we do to the denominator: × 3.”"),
+    ],
+    "wedo": [
+        _eq(2, 5, 2, "“Each fifth splits into 2 tenths. 2 fifths = 4 tenths.”"),
+        _eq(3, 4, 3, "“Shade to the same line: 9 twelfths match 3 quarters.”"),
+        _sup(["Make 18 counters in 3s: 6 groups. Make 21 counters in 3s: 7 groups.", "18 ÷ 3 = 6, 21 ÷ 3 = 7."], ["Fraction wall: 18 out of 21 lines up with 6 out of 7.", "Write ÷ 3 on the top and the bottom."],
+             "“Dividing both by 3 makes bigger parts. The amount stays the same.”", [FL([7, 21], ["6/7"]), FBr(7, 6)]),
+        _sup(["3/7 = ?/14: fold a 7-part strip into 14. 3 parts become 6. Count the parts: 14.", "5/8 = ?/48: 8 × 6 = 48, so 5 × 6 = 30."], ["Write the arrows: × 2 for 3/7, × 6 for 5/8.", "Fill the missing number."],
+             "“Find the multiplier first. Use it on the other number.”", [FL([7, 14], ["3/7"]), MCc(6)]),
+    ],
+    "youdo": [
+        _eq(2, 3, 3, "“Each third splits into 3 ninths. 2 thirds = 6 ninths.”"),
+        _eq(4, 5, 2, "“Each fifth splits into 2 tenths. 4 fifths = 8 tenths.”"),
+        _sup(["Fold a strip into 5. Fold each fifth into 3: fifteenths.", "Color 2 fifths. Count the small parts: 6."], ["Number line 0 to 1 in fifths, each fifth split into 3.", "Count the jumps from 0 to 2 fifths: 6."],
+             "“Count the jumps from 0, not the marks.”", TOOLS["youdo"][2]),
+        _eq(4, 7, 3, "“7 × 3 = 21, so 4 × 3 = 12.”"),
+        _sup(["4/5 = 12/?: 4 × 3 = 12. Fold a 5-part strip into 15.", "7/9 = 21/?: 7 × 3 = 21, so 9 × 3 = 27."], ["Draw the × 3 arrows on both.", "Fill the missing denominators: 15 and 27."],
+             "“Look at the tops: what did we multiply by?”", [FL([5, 15], ["4/5"]), FL([9, 27], ["7/9"])]),
+        _sup(["Fold a 7-part strip with 4 colored. Fold each part in 2: 8 out of 14.", "Fold in 3 instead: 12 out of 21. In 4: 16 out of 28."], ["Fraction wall rows: sevenths, fourteenths, twenty-firsts, twenty-eighths.", "Shade 4 sevenths and the same length on each row."],
+             "“Any same number on the top and the bottom gives an equivalent fraction.”", TOOLS["youdo"][5]),
+        _sup(["Color 6 of 9 parts: it matches 2 of 3 parts.", "Check each card on the fraction wall: 12/18 matches, 8/11 and 9/12 do not."], ["Fraction wall: thirds, ninths, twelfths, eighteenths. Shade 2 thirds on each row."],
+             "“Equivalent fractions line up on the wall. Adding does not.”", TOOLS["youdo"][6]),
+        _sup(["Top: 2 × 5 = 10. Bottom: make 5 groups of 7 counters: 35, not 30."], ["Fraction wall: 2 sevenths lines up with 10 thirty-fifths.", "Write × 5 on both arrows: 10/35."],
+             "“Check both arrows. 7 × 5 = 35.”", TOOLS["youdo"][7]),
+    ],
+    "exit": [
+        _eq(3, 4, 2, "“× 2 on the top and the bottom: 6 eighths.”"),
+        _sup(["8/12: fold a strip into 12, color 8. It lines up with 2 thirds.", "10/14: fold into 14, color 10. It does not line up."], ["Two bars the same length: shade 8 twelfths and 10 fourteenths. Different lengths."],
+             "“Adding 2 does not keep the amount. Multiply or divide.”", [FL([12, 14], ["8/12", "10/14"]), FL([3, 12], ["2/3"])]),
+    ],
+}
+for _sec in TOOLS:
+    assert len(TOOLS[_sec]) == len(L[_sec]) == len(SUP[_sec]), _sec
+    for _p, _t, _s in zip(L[_sec], TOOLS[_sec], SUP[_sec]):
+        _p["guide"] = _gd(tools=_t) + _p["guide"] + _gd(support=_s)
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we multiply 3 × 8.", steps=["Count in 8s 3 times: 8, 16, 24.", "Write 24."],
+        point="3 × 8 is 3 groups of 8: 8 + 8 + 8 = 24.", ell="Frame: “3 groups of 8 is 24.”",
+        tier2="Multiplication chart: column 8, down to row 3.", watch="Writing 11 (adding). Response: “3 groups of 8.”", tools=[{"k": "multchart", "col": 8, "hit": [3, 8]}],
+        support=_sup(["Make 3 groups of 8 cubes.", "Count in 8s: 24."], ["Draw a 3 by 8 array."], "“3 eights: 8, 16, 24.”", [{"k": "array", "rows": 3, "cols": 8, "showTotal": True}])),
+    _gd(intro="In this box 28 children go in cars of 4.", steps=["How many groups of 4 in 28?", "28 ÷ 4 = 7.", "Write 7 cars."],
+        point="Dividing finds how many groups of 4 are in 28: 7 groups, so 7 cars.", ell="Frame: “28 children in groups of 4 is 7 cars.”",
+        tier2="Count in 4s to 28 on fingers.", watch="Writing 24 or 32. Response: “How many groups of 4?”",
+        tools=[{"k": "equalgroups", "groups": 7, "each": 4, "total": 28, "item": "children"}],
+        support=_sup(["Take 28 counters. Put 4 in each paper car.", "Count the cars: 7."], ["Draw cars with 4 dots each until you have 28 dots."], "“How many groups of 4 make 28?”",
+                     [{"k": "barmodel", "mode": "group", "total": 28, "each": 4, "groups": "?", "unit": "children", "answer": 7}])),
+    _gd(intro="In this box we compare 4,503 and 4,530.", steps=["Thousands: 4 and 4. Hundreds: 5 and 5.", "Tens: 0 and 3. 0 is less.", "Write <."],
+        point="Compare from the greatest place. The first different place is the tens: 0 tens is less than 3 tens.", ell="Frame: “4,503 is less than 4,530.”",
+        tier2="Write both numbers in a place value chart.", watch="Writing > (3 ones vs 0 ones). Response: “Compare the tens first.”",
+        tools=[{"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": "4503"}, {"k": "compare", "a": "4,503", "b": "4,530"}],
+        support=_sup(["Build both numbers with counters on two charts.", "Compare from the left: the tens are different."], ["Number line 4,500 to 4,540. Mark 4,503 and 4,530."],
+                     "“3 tens is more than 3 ones.”", [{"k": "numberline", "from": 4500, "to": 4540, "step": 5, "labels": [4500, 4520, 4540], "marks": [4503, 4530]}])),
+    _gd(intro="In this box we find a common multiple of 3 and 4.", steps=["Count in 3s: 3, 6, 9, 12.", "Count in 4s: 4, 8, 12.", "12 is in both. Circle 12."],
+        point="A common multiple is in both times tables: 12 = 3 × 4, so it is a multiple of 3 and of 4.", ell="Frame: “12 is a multiple of 3 and 4.”",
+        tier2="Hundred square: shade multiples of 3, ring multiples of 4.", watch="Circling 8 or 16 (only in the 4s). Response: “Is 8 in the 3 times table?”",
+        tools=[{"k": "hundred", "multiples": 3, "window": [1, 20]}, {"k": "multchart", "col": 4}],
+        support=_sup(["Make a cube tower in 3s and a tower in 4s.", "Add cubes until both towers are the same height: 12."], ["Number line 0 to 16: jumps of 3 above, jumps of 4 below. They meet at 12."],
+                     "“A common multiple is where both counts land.”", [{"k": "numberline", "from": 0, "to": 16, "step": 1, "labels": "all", "jumps": [[0, 3, "+3"], [3, 6, "+3"], [6, 9, "+3"], [9, 12, "+3"]], "marks": [4, 8, 12]}])),
+]
+for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g

@@ -169,7 +169,7 @@ for p, g in zip(L["wedo"], [
         tier2="Point to each number with a finger as you say it: wholes, denominator, numerator.",
         watch="Multiplying the numerator by the whole (2 × 4 = 8). “Multiply the wholes by the bottom number.”",
         stuck="Draw 2 bars in fifths and 4 more fifths, then count."),
-    _gd(intro='In this problem we convert 10 5/6.', steps=['10 × 6 = 60.', '60 + 5 = 65.', 'Write 65/6.'], tools=[{'k': 'mixedfrac', 'whole': 10, 'num': 5, 'den': 6}, {'k': 'multchart', 'col': 6}], point="Larger numbers: 10 × 6 + 5 = 65, so 65/6.", say="“10 wholes, each worth 6 sixths?”",
+    _gd(intro='In this problem we convert 10 5/6.', steps=['10 × 6 = 60.', '60 + 5 = 65.', 'Write 65/6.'], tools=[{'k': 'barmodel', 'mode': 'equal', 'groups': 10, 'each': 6, 'total': '?', 'unit': 'sixths', 'answer': 60}, {'k': 'multchart', 'col': 6}], point="Larger numbers: 10 × 6 + 5 = 65, so 65/6.", say="“10 wholes, each worth 6 sixths?”",
         ell="Frame: “10 wholes are worth 60 sixths. Add 5. There are 65 sixths.” Chorus.",
         tier2="Smaller step first: 2 5/6, then 10 5/6.",
         reveals="Uses × + confidently without a picture.", watch="Writing 60/6 (forgot to add the 5). “Did you add the numerator?”"),
@@ -216,7 +216,7 @@ for p, g in zip(L["youdo"], [
         tier2="Forced choice: “Is 40/8 exactly 5, or 5 and a bit?” Then show the 3/8.",
         watch="Agreeing because 5 × 8 = 40 is correct. “What about the 3/8?”",
         reveals="Whether students add the numerator. 40/8 is exactly 5. Skip if overloaded."),
-    _gd(intro='In this problem we convert both ways.', tools=[{'k': 'mixedfrac', 'whole': 1, 'num': 3, 'den': 5}, {'k': 'mixedfrac', 'whole': 4, 'num': 3, 'den': 5}, {'k': 'mixedfrac', 'num': 88, 'den': 5}], point="★★★ Forwards and backwards: 8/5, 23/5, then 17 (17 × 5 = 85, + 3 = 88).",
+    _gd(intro='In this problem we convert both ways.', tools=[{'k': 'mixedfrac', 'whole': 1, 'num': 3, 'den': 5}, {'k': 'mixedfrac', 'whole': 4, 'num': 3, 'den': 5}, {'k': 'barmodel', 'mode': 'group', 'total': 85, 'each': 5, 'groups': '?', 'unit': 'fifths', 'answer': 17}], point="★★★ Forwards and backwards: 8/5, 23/5, then 17 (17 × 5 = 85, + 3 = 88).",
         steps="1. 1 3/5: 1 × 5 + 3 = 8. 2. 4 3/5: 4 × 5 + 3 = 23. 3. For 88/5, work backwards: 88 − 3 = 85. 4. 85 ÷ 5 = 17.",
         tell="“The last one goes backwards. Undo the add, then undo the multiply.”",
         ell="Teach “backwards” with a gesture: point back. Frame: “I take away 3, then divide by 5.”",
@@ -246,3 +246,121 @@ L["warm4"] = [
          slide="300,000 + 40,000 + 5,000 + 20 = ___", strand="Place value", when="last term"),
 ]
 L["student_intro"] = "In this lesson we will change a mixed number into an improper fraction."
+
+# ---- 26 Nov additions (qw7): visual / concrete support card on every problem, warm-up guides, tools pre-loaded
+L["warm4"][2] = dict(q=f'24 students. 4 students sit at each table. How many tables are needed?<p class="frame">{BOX} tables</p>', a="6 tables",
+                     slide="24 students. 4 at each table. How many tables are needed?", strand="Divide", when="last week")
+L["guide"]["Warm-up"] = L["guide"]["Warm-up"].replace("Rotate: multiply, divide, patterns, place value.", "Rotate: multiply, patterns, divide, place value.")
+L["wedo"][2]["guide"] = L["wedo"][2]["guide"].replace("Multiply the wholes by the bottom number.", "Multiply the wholes by the denominator.")
+L["prereq"][2]["guide"] = L["prereq"][2]["guide"].replace("The top is bigger.", "The numerator is greater.")
+
+MF = lambda w, n, d, **k: {"k": "mixedfrac", "whole": w, "num": n, "den": d, **k}
+FB = lambda d, s: {"k": "fractionbar", "den": d, "shaded": s}
+
+
+def _sup(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _add_support(L, sup):
+    for sec, lst in sup.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, s in zip(L[sec], lst):
+            p["guide"] = (p.get("guide") or "") + _gd(support=s)
+
+
+def _mix(w, n, d, name):
+    """Support card for converting w n/d: exchange each whole for d parts, then add n."""
+    tot = w * d + n
+    return _sup([f"Take {w} whole fraction strips and cut each one into {d} {name} (or use {d}-part strips).",
+                 f"Lay out the {w} wholes and {n} more {name}.", f"Count all the {name}: {', '.join(str(d * i) for i in range(1, w + 1))}, then {n} more: {tot}.",
+                 f"Write {tot}/{d}."],
+                [f"Draw {w} bars, each cut into {d} equal parts. Draw 1 more bar with {n} parts shaded.",
+                 f"Write {d} under each whole bar. {w} × {d} = {w * d}.", f"Add the {n}: {w * d} + {n} = {tot}. The parts are still {name}."],
+                f"“Each whole is worth {d} {name}. {w} wholes are worth {w * d} {name}. Altogether there are {tot} {name}.”",
+                [MF(w, n, d), FB(d, tot)])
+
+
+_add_support(L, {
+    "prereq": [
+        _sup(["Give 6 sixth pieces from fraction circles.", "Put them together to make 1 whole circle.", "Count the pieces: 6."],
+             ["Draw a circle cut into 6 equal parts.", "Number the parts 1 to 6.", "6 sixths fill 1 whole."],
+             "“The denominator tells how many parts make 1 whole. 6 sixths make 1 whole.”", [FB(6, 6)]),
+        _sup(["Make 5 groups of 6 cubes. Each group is 1 whole.", "Count the cubes in 6s: 6, 12, 18, 24, 30."],
+             ["Draw 5 bars, each cut into 6 parts.", "Write 6 under each bar. Skip count: 30."],
+             "“5 wholes, 6 parts in each whole: 5 groups of 6 is 30.”", [{"k": "array", "rows": 5, "cols": 6, "showTotal": True}, {"k": "multchart", "hit": [5, 6]}]),
+        _sup(["Build 7 halves with half pieces.", "Join 2 halves to make each whole: 3 wholes and 1 half.", "7/2 and 3 1/2 are the same amount; 7/2 has no whole number."],
+             ["Draw 4 circles cut in half. Shade 7 halves.", "Label it 7/2. Under it write 3 1/2."],
+             "“An improper fraction has a numerator the same as or greater than the denominator: 7 is greater than 2.”", [{"k": "mixedfrac", "num": 7, "den": 2}]),
+    ],
+    "ido": [
+        _sup(["Cut 3 paper circles in half.", "Count the halves: 2, 4, 6.", "3 wholes = 6 halves."],
+             ["Draw 3 circles. Draw a line down each one.", "Number the halves 1 to 6.", "Write 3 = 6/2."],
+             "“Each cake is 2 halves. 3 cakes are 6 halves.”", [{"k": "mixedfrac", "num": 6, "den": 2, "shape": "circle"}, FB(2, 6)]),
+        _mix(2, 1, 3, "thirds"),
+        _mix(4, 1, 6, "sixths"),
+    ],
+    "wedo": [
+        _mix(3, 5, 8, "eighths"),
+        _mix(3, 1, 4, "quarters"),
+        _mix(2, 4, 5, "fifths"),
+        _sup(["Make 1 whole from 6 sixth pieces: 6 sixths.", "10 wholes: count in 6s to 60 (or 10 × 6 = 60).", "Add 5 more sixths: 65."],
+             ["Draw a bar of 10 equal boxes, each box 1 whole. Write 6 in each box.", "10 × 6 = 60. Draw 5 sixths after it.", "60 + 5 = 65: 65/6."],
+             "“Each whole is worth 6 sixths. 10 wholes are worth 60 sixths. Add 5: 65 sixths.”",
+             [MF(2, 5, 6), {"k": "barmodel", "mode": "equal", "groups": 10, "each": 6, "total": "?", "unit": "sixths", "answer": 60}]),
+    ],
+    "youdo": [
+        _mix(2, 3, 4, "quarters"),
+        _mix(2, 3, 8, "eighths"),
+        _mix(3, 2, 5, "fifths"),
+        _mix(3, 1, 3, "thirds"),
+        _sup(["Build 2 1/7 with seventh strips: 2 wholes (14 sevenths) and 1 more: 15.", "Add 1 more seventh: 2 2/7 = 16/7.", "Add 1 more each time: 17/7, then 18/7."],
+             ["Draw 2 bars in sevenths and 1 more seventh. Write 15.", "Shade 1 more seventh each row: 16, 17, 18."],
+             "“1 more seventh in the mixed number is 1 more seventh in the improper fraction.”", [MF(2, 3, 7), MF(2, 4, 7), FB(7, 17)]),
+        _sup(["Put out 4 whole paper pizzas cut into fifths and 3 fifth slices.", "Count the slices in 5s: 5, 10, 15, 20. Then 21, 22, 23."],
+             ["Draw 4 circles in fifths and 3 more fifths.", "Write 5 in each full circle. 4 × 5 = 20, + 3 = 23."],
+             "“Each pizza is 5 fifths. 4 pizzas are 20 fifths. Add 3: 23 fifths.”", [MF(4, 3, 5, shape="circle"), FB(5, 23)]),
+        _sup(["Build 5 wholes with eighth strips: 40 eighths.", "Now add the 3 eighths: 43 eighths.", "40/8 is only the 5 wholes."],
+             ["Draw 5 bars in eighths and 1 bar with 3 eighths shaded.", "Count: 40, then 41, 42, 43."],
+             "“Whitney counted the wholes. Did Whitney count the 3 eighths?”", [MF(5, 3, 8), FB(8, 43)]),
+        _sup(["Build 1 3/5 with fifth strips: 5 + 3 = 8 fifths. Build 4 3/5: 20 + 3 = 23 fifths.", "For 88/5: take away the 3 fifths: 85 fifths.", "Group 85 fifths in 5s: 17 wholes."],
+             ["Draw 1 bar and 3 fifths: 8/5.", "Bar model: 88 = ? groups of 5 and 3 more. 88 − 3 = 85. 85 ÷ 5 = 17."],
+             "“To go back, take away the extra parts first. Then find how many wholes.”",
+             [MF(1, 3, 5), MF(4, 3, 5), {"k": "barmodel", "mode": "group", "total": 85, "each": 5, "groups": "?", "answer": 17}]),
+    ],
+    "exit": [
+        _mix(2, 1, 4, "quarters"),
+        _mix(5, 1, 6, "sixths"),
+    ],
+})
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we multiply 9 × 8.", steps=["Find 10 × 8 = 80.", "Take away 1 group of 8.", "80 − 8 = 72."],
+        point="9 × 8 is 9 groups of 8. 10 groups of 8 is 80, and 1 group less is 72.", ell="Frame: “9 groups of 8 is 72.”",
+        tier2="Multiplication chart: column 8, down to row 9.", watch="Writing 63 or 81. Response: “9 groups of 8. Use 10 groups, then take 1 away.”",
+        tools=[{"k": "multchart", "col": 8, "hit": [9, 8]}],
+        support=_sup(["Make 9 rows of 8 counters (or 10 rows, then take 1 row away).", "Count: 80 − 8 = 72."], ["Draw a 9 by 8 array.", "Split it: 5 rows (40) and 4 rows (32). 40 + 32 = 72."],
+                     "“9 eights is 1 eight less than 10 eights.”", [{"k": "array", "rows": 9, "cols": 8, "split": 5, "showTotal": True}])),
+    _gd(intro="In this box we continue the pattern 7, 11, 15.", steps=["Find the step: 11 − 7 = 4.", "15 + 4 = 19.", "19 + 4 = 23."],
+        point="The numbers go up by the same step each time, so we add 4 again.", ell="Frame: “The pattern goes up by 4.”",
+        tier2="Count on 4 on a number line from 15.", watch="Writing 16, 17 (adding 1). Response: “What is the step from 7 to 11?”",
+        tools=[{"k": "numberline", "from": 5, "to": 25, "step": 1, "labels": "all", "marks": [7, 11, 15], "jumps": [[7, 11, "+4"], [11, 15, "+4"], [15, 19, "+4"], [19, 23, "+4"]]}],
+        support=_sup(["Build 7, 11, 15 as cube towers.", "Each tower is 4 more. Add 4 cubes: 19. Add 4 more: 23."], ["Number line 5 to 25. Jump +4 from 7 to 11 to 15.", "Keep jumping: 19, 23."],
+                     "“Find the step. Then keep adding it.”", [{"k": "numberline", "from": 5, "to": 25, "step": 1, "labels": "all", "marks": [7, 11, 15], "jumps": [[15, 19, "+4"], [19, 23, "+4"]]}])),
+    _gd(intro="In this box 24 students sit 4 at each table.", steps=["Make groups of 4.", "24 ÷ 4 = 6.", "Write 6 tables."],
+        point="Dividing finds how many groups of 4 are in 24: 6 groups, so 6 tables.", ell="Frame: “24 students in groups of 4 is 6 tables.”",
+        tier2="Count in 4s on fingers to 24.", watch="Writing 20 or 28 (adding or subtracting 4). Response: “How many groups of 4?”",
+        tools=[{"k": "equalgroups", "groups": 6, "each": 4, "total": 24, "item": "students"}],
+        support=_sup(["Take 24 counters. Put 4 on each paper table.", "Count the tables: 6."], ["Draw tables with 4 dots each until you have 24 dots.", "Count the tables: 6."],
+                     "“How many groups of 4 make 24?”", [{"k": "barmodel", "mode": "group", "total": 24, "each": 4, "groups": "?", "unit": "students", "answer": 6}])),
+    _gd(intro="In this box we write 300,000 + 40,000 + 5,000 + 20 as one number.", steps=["Write 3 hundred thousands, 4 ten thousands, 5 thousands.", "0 hundreds, 2 tens, 0 ones.", "Write 345,020."],
+        point="Each part goes in its own column. An empty column needs a 0 to hold the place.", ell="Frame: “The number is 345,020.”",
+        tier2="Write each part in a place value chart first.", watch="Writing 34,520 (no 0 for the hundreds). Response: “How many hundreds? Write 0.”",
+        tools=[{"k": "pvchart", "cols": ["HTh", "TTh", "Th", "H", "T", "O"], "digits": "345,020"}],
+        support=_sup(["Put place value counters on a chart: 3 in HTh, 4 in TTh, 5 in Th, 2 in T.", "Write a digit under each column; 0 where there are no counters."],
+                     ["Draw the chart HTh TTh Th H T O.", "Write 3, 4, 5, 0, 2, 0."], "“0 hundreds: the 0 holds the place.”",
+                     [{"k": "pvchart", "cols": ["HTh", "TTh", "Th", "H", "T", "O"], "digits": "345,020"}])),
+]
+for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g

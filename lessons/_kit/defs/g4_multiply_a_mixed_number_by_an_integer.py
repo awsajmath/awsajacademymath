@@ -55,11 +55,11 @@ L = dict(
         dict(stars=1, prompt="Multiply.", work=ffr("2 1/9 × 3 = {M}"), a="6 3/9"),
         dict(stars=1, wide=True, prompt="Use the bars. 1 1/2 × 3. Each color is 1 1/2.", svg=frac_lots(3, 2, 3, h=40, gap=10, W=300),
              work=ffr("1 1/2 × 3 = {M}"), a="4 1/2"),
-        dict(stars=2, prompt="A ribbon is 2 2/5 m long. Fatima needs 4 ribbons. How many meters of ribbon does she need?", work=True,
+        dict(stars=2, prompt="A ribbon is 2 2/5 m long. Fatima needs 4 ribbons. Find how many meters of ribbon Fatima needs.", work=True,
              a="2 × 4 = 8. 2/5 × 4 = 8/5 = 1 3/5. 8 + 1 3/5 = 9 3/5 m."),
         dict(stars=2, prompt="Multiply 1 3/4 × 3.", work=ffr("1 3/4 × 3 = {M}"), a="5 1/4 (3 + 9/4 = 3 + 2 1/4)"),
         dict(stars=2, prompt="What is 4 × 1 2/3? Circle it.", work=mc(["4 2/3", "4 8/3", "6 2/3", "5 2/3"]), a="c) 6 2/3 (4 + 8/3 = 4 + 2 2/3)"),
-        dict(stars=3, prompt="Teddy says 2 3/5 × 3 = 6 9/5. Is the answer finished? Explain.", work=yes_no() + ffr("2 3/5 × 3 = {M}") + lines(1),
+        dict(stars=3, prompt="Teddy says 2 3/5 × 3 = 6 9/5. Is the answer finished? Circle Yes or No. Explain.", work=yes_no() + ffr("2 3/5 × 3 = {M}") + lines(1),
              a="No. 9/5 is more than 1: 9/5 = 1 4/5. 6 + 1 4/5 = 7 4/5."),
         dict(stars=3, prompt="Find the missing number.", work=ffr("{B} 1/4 × 3 = 9 3/4"), a="3 (3 × 3 = 9, 1/4 × 3 = 3/4)"),
     ],
@@ -99,10 +99,10 @@ L["learn_guide"] = gd(intro="In this part we learn 3 words: mixed number, partit
                       tier2="Build 1 1/4 three times with fraction strips; group the wholes, then the quarters.")
 finish_warm(L, [
     wcalc("9 × 6 =", "54", "Multiply", "fluency"),
-    Wm(ffr("2/7 × 3 = {F}"), "6/7", "2/7 × 3 = ___", "Fraction × integer", "last week"),
-    Wm(ffr("2 1/3 = {F}"), "7/3", "Write 2 1/3 as an improper fraction.", "Mixed numbers", "last month"),
-    Wm(fr("34,567 to the nearest 1,000: {B}"), "35,000", "Round 34,567 to the nearest 1,000.", "Rounding", "last term"),
-], "A times table chart for box 1; fraction strips for boxes 2 and 3; a number line for box 4.")
+    wcalc("702 − 348 =", "354", "Subtract", "last week"),
+    Wm(fr("From 9:35 to 10:10 is {B} minutes."), "35", "How many minutes from 9:35 to 10:10?", "Time", "last month"),
+    Wm(fr("Round 34,567 to the nearest 1,000. {B}"), "35,000", "Round 34,567 to the nearest 1,000.", "Rounding", "last term"),
+], "A times table chart for box 1; base 10 for box 2; a clock for box 3; a number line for box 4.")
 
 N = note
 attach(L, {
@@ -110,16 +110,16 @@ attach(L, {
         N("In this problem we multiply a fraction by an integer.", "3 lots of 2 fifths: 6 fifths.", "Frame: “3 lots of 2 fifths is 6 fifths.”",
           "Fraction strips.", "Writing 6/15. Response: “Still fifths.”", tools=[FBAR(5, 6, 2)]),
         N("In this problem we multiply whole numbers.", "4 × 3 = 12.", "Frame: “4 times 3 is 12.”", "Times table chart.",
-          "Writing 7 (added). Response: “The sign is times.”", tools=[GRID(8, 4)]),
+          "Writing 7 (added). Response: “The sign is times.”", tools=[{"k": "array", "rows": 4, "cols": 3, "showTotal": True}]),
         N("In this problem we convert 6 fifths.", "5 fifths = 1 whole; 1 fifth left: 1 1/5.", "Frame: “6 fifths is 1 whole and 1 fifth.”",
           "Mixed numbers tool.", "Writing 1 6/5. Response: “Take out 5 fifths for the whole.”",
           stuck="Gate: if fraction × integer is not secure, reteach the last lesson first.", tools=[MIX(6, 5)]),
     ],
     "ido": [
-        N("In this problem we partition and multiply.", "2 × 3 = 6 and 1/5 × 3 = 3/5: 6 3/5.", "Frame: “I partition 2 1/5 into 2 and 1 fifth.”",
+        N("In this problem we partition and multiply.", "3 lots of 2 1/5 is 3 lots of 2 and 3 lots of 1/5, so we multiply both parts: 2 × 3 = 6 and 1/5 × 3 = 3/5. 6 3/5.", "Frame: “I partition 2 1/5 into 2 and 1 fifth.”",
           "Part-whole tree with the 2 parts.", "Multiplying only the whole (6 1/5). Response: “Multiply both parts.”",
           steps="1. Partition: 2 and 1/5. 2. 2 × 3 = 6. 3. 1/5 × 3 = 3/5. 4. Add: 6 3/5.", student="“Whole × integer, fraction × integer, then add.”", tools=[PW(2, 1, 5)]),
-        N("In this problem the fraction part becomes more than 1.", "1 × 4 = 4; 4/5 × 4 = 16/5 = 3 1/5; total 7 1/5.", "Frame: “16 fifths is more than 1, so I convert it.”",
+        N("In this problem the fraction part becomes more than 1.", "1 × 4 = 4; 4/5 × 4 = 16/5. 5 fifths make 1 whole, so 15 fifths are 3 wholes and 1 fifth is left: 3 1/5. Total 7 1/5.", "Frame: “16 fifths is more than 1, so I convert it.”",
           "Mixed numbers tool for 16 fifths.", "Writing 4 16/5. Response: “Is 16 fifths more than 1? Convert.”",
           steps="1. Partition: 1 and 4/5. 2. 1 × 4 = 4. 3. 4/5 × 4 = 16/5. 4. 16/5 = 3 1/5. 5. 4 + 3 1/5 = 7 1/5.", tools=[MIX(16, 5), PW(1, 4, 5)]),
         N("In this problem we use bars.", "3 lots of 5 quarters = 15 quarters = 3 3/4.", "Frame: “15 quarters is 3 wholes and 3 quarters.”",
@@ -161,7 +161,7 @@ attach(L, {
           steps="1. 9/5 = 1 4/5. 2. 6 + 1 4/5 = 7 4/5. 3. Explain.", tell="“A fraction part must be less than 1.”", reveals="Converts a fraction part bigger than 1.", tools=[MIX(9, 5)]),
         N("In this problem we find a missing whole number.", "? × 3 = 9, so the whole part is 3; 1/4 × 3 = 3/4 checks.", "Frame: “___ × 3 = 9.”",
           "Times table chart.", "Writing 6 (9 − 3). Response: “It is ×, not +.”", steps="1. The whole parts: ? × 3 = 9. 2. 3. 3. Check the fraction part: 3/4.",
-          tell="“Use a times table fact.”", tools=[GRID(10, 5)]),
+          tell="“Use a times table fact.”", tools=[{"k": "multchart", "hit": [3, 3]}, MIX(3, 4, whole=3)]),
     ],
     "exit": [
         N("In this problem we partition and multiply.", "3 + 3/7 = 3 3/7.", "Read it aloud.", "Allow a part-whole tree.",
@@ -170,3 +170,91 @@ attach(L, {
           "Writing 6 6/5. Note it; reteach converting before adding.", reveals="Converts a fraction part bigger than 1."),
     ],
 })
+
+
+# ---- 27 Nov (QA qw7): Visual / concrete support card on every problem, warm-up wording and tools (pre-loaded)
+from lessons import _gd as _gd0
+
+
+def _sup(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _add_support(L, sup):
+    """append the support card to each problem's note; a note with no Tools row gets the card's tools as its Tools row."""
+    for sec, lst in sup.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, s in zip(L[sec], lst):
+            g = str(p.get("guide") or "")
+            if 'class="gtools"' not in g.split("<details")[0]: g = _gd0(tools=s["tools"]) + g
+            p["guide"] = g + _gd0(support=s)
+
+
+_D1 = {2: "half", 3: "third", 4: "quarter", 5: "fifth", 6: "sixth", 7: "seventh", 8: "eighth", 9: "ninth"}
+_DW = {2: "halves", 3: "thirds", 4: "quarters", 5: "fifths", 6: "sixths", 7: "sevenths", 8: "eighths", 9: "ninths"}
+
+
+def _mx(w, n, d, k):
+    """support card for w n/d × k: k lots of fraction strips, wholes together, parts together, convert, add."""
+    parts = n * k; extra_w, left = divmod(parts, d); tot_w = w * k + extra_w
+    dw = _DW[d]
+    ans = f"{tot_w} {left}/{d}" if left else f"{tot_w}"
+    c = [f"Build {w} {n}/{d} with fraction strips: {w} whole strip{'s' if w > 1 else ''} and {n} {dw if n > 1 else _D1[d]} piece{'s' if n > 1 else ''}. Make {k} of them.",
+         f"Put the wholes together: {w} × {k} = {w * k}. Put the {dw} together: {n} × {k} = {parts} {dw}."]
+    if extra_w: c.append(f"{d} {dw} make 1 whole: {parts} {dw} = {extra_w} whole{'s' if extra_w > 1 else ''}" + (f" and {left} {dw if left > 1 else _D1[d]}." if left else "."))
+    c.append(f"Count all: {ans}.")
+    v = [f"Part-whole tree: {w} {n}/{d} splits into {w} and {n}/{d}.", f"{w} × {k} = {w * k}. {n}/{d} × {k} = {parts}/{d}" + (f" = {extra_w} {left}/{d}." if extra_w and left else (f" = {extra_w}." if extra_w else ".")),
+         f"Add: {ans}."]
+    return _sup(c, v, f"“{k} lots of {w} {n}/{d} is {k} lots of {w} and {k} lots of {n}/{d}. Multiply both parts.”",
+                [PW(w, n, d), MIX(parts, d), FBAR(d, (w * d + n) * k)])
+
+
+_add_support(L, {
+    "prereq": [
+        _sup(["Take 3 lots of 2 fifth pieces.", "Count the fifths: 6 fifths."], ["Fraction bar in fifths: shade 2, 2 and 2: 6/5."], "“3 lots of 2 fifths is 6 fifths. Still fifths.”",
+             [FBAR(5, 6, 2), {"k": "numberline", "from": 0, "to": 2, "step": 1, "den": 5, "labels": "all", "jumps": [[0, "2/5", "2/5"], ["2/5", "4/5", "2/5"], ["4/5", "6/5", "2/5"]]}]),
+        _sup(["Make 4 rows of 3 counters.", "Count in 3s: 3, 6, 9, 12."], ["Draw a 4 by 3 array."], "“4 groups of 3 is 12.”", [{"k": "array", "rows": 4, "cols": 3, "showTotal": True}]),
+        _sup(["Take 6 fifth pieces.", "Make 1 whole strip with 5 of them.", "1 fifth is left: 1 1/5."], ["Fraction bars in fifths: 1 full bar and 1 fifth."],
+             "“5 fifths make 1 whole.”", [MIX(6, 5), FBAR(5, 6)]),
+    ],
+    "ido": [_mx(2, 1, 5, 3), _mx(1, 4, 5, 4), _mx(1, 1, 4, 3)],
+    "wedo": [_mx(1, 2, 7, 3), _mx(2, 3, 4, 2),
+             _sup(["Row 1: build 1 1/3 twice: 2 wholes and 2 thirds. True.", "Row 2: build 2 1/4 three times: 6 wholes and 3 quarters, not 6 1/4. False."],
+                  ["Two part-whole trees. Multiply both parts each time."], "“Multiply both parts. Did they multiply the fraction part?”", [PW(1, 1, 3), PW(2, 1, 4), MIX(27, 4)]),
+             _mx(1, 3, 8, 3)],
+    "youdo": [_mx(1, 1, 6, 4), _mx(2, 1, 9, 3), _mx(1, 1, 2, 3), _mx(2, 2, 5, 4), _mx(1, 3, 4, 3), _mx(1, 2, 3, 4),
+              _sup(["Build 2 3/5 three times: 6 wholes and 9 fifths.", "9 fifths: make 1 whole from 5 of them. 4 fifths left.", "7 wholes and 4 fifths: 7 4/5."],
+                   ["Mixed numbers tool: 9 fifths = 1 4/5.", "6 + 1 4/5 = 7 4/5."], "“A fraction part must be less than 1. 9 fifths is more than 1, so convert it.”",
+                   [MIX(9, 5), PW(2, 3, 5)]),
+              _sup(["Build 3 lots of ? wholes and 1 quarter.", "The quarters: 3 quarters. Then the wholes must make 9: 3 lots of 3.", "The missing number is 3."],
+                   ["Part-whole: 9 3/4 = 9 and 3/4. 9 = ? × 3, so ? = 3."], "“The wholes make 9. What times 3 is 9?”",
+                   [{"k": "multchart", "hit": [3, 3]}, MIX(3, 4, whole=3)])],
+    "exit": [_mx(1, 1, 7, 3), _mx(2, 2, 5, 3)],
+})
+
+L["warm4_guides"] = [
+    gd(intro="In this box we multiply 9 × 6.", steps=["Think 10 × 6 = 60.", "Take away 1 six: 54.", "Write 54."],
+       point="9 sixes is 1 six less than 10 sixes: 60 − 6 = 54.", ell="Frame: “9 × 6 = 54.”", tier2="Count in 6s on a multiplication chart.",
+       watch="Writing 56 or 45. Response: “Count 9 groups of 6.”", tools=[{"k": "multchart", "hit": [9, 6]}],
+       support=_sup(["Make 9 rows of 6 counters.", "5 rows: 30. 4 rows: 24. 54."], ["Draw a 9 by 6 array split after 5 rows."],
+                    "“5 sixes and 4 sixes make 9 sixes.”", [{"k": "array", "rows": 9, "cols": 6, "split": 5, "showTotal": True}])),
+    gd(intro="In this box we subtract 702 − 348.", steps=["Ones: 2 − 8 cannot. No tens: exchange 1 hundred for 10 tens, then 1 ten for 10 ones.", "12 − 8 = 4. Tens: 9 − 4 = 5.", "Hundreds: 6 − 3 = 3. Write 354."],
+       point="When a place has 0, we exchange from the next place first.", ell="Frame: “702 − 348 = 354.”", tier2="Count up from 348: 52 to 400, then 302 to 702.",
+       watch="Writing 446 (bottom from top). Response: “Exchange first.”", tools=[{"k": "column", "op": "-", "a": 702, "b": 348}],
+       support=_sup(["Build 702 with base 10.", "Swap 1 hundred for 10 tens, then 1 ten for 10 ones.", "Take 348 away. Read 354."],
+                    ["Number line: from 348 jump 52 to 400, then 302 to 702. 52 + 302 = 354."], "“We exchange when there are not enough.”",
+                    [{"k": "pvchart", "cols": ["H", "T", "O"], "digits": "702"}, {"k": "numberline", "from": 340, "to": 710, "open": True, "jumps": [[348, 400, "52"], [400, 702, "302"]]}])),
+    gd(intro="In this box we find the time from 9:35 to 10:10.", steps=["9:35 to 10:00: 25 minutes.", "10:00 to 10:10: 10 minutes.", "25 + 10 = 35."],
+       point="Jump to the next hour first, then on: 25 + 10 = 35 minutes.", ell="Frame: “From 9:35 to 10:10 is 35 minutes.”", tier2="Move the minute hand on a clock in 5s.",
+       watch="Writing 75 (1,010 − 935). Response: “60 minutes in an hour. Jump to 10:00 first.”", tools=[{"k": "clock", "time": "9:35", "to": "10:10"}],
+       support=_sup(["Set a clock to 9:35.", "Move to 10:00: 5 jumps of 5 = 25.", "Move to 10:10: 2 jumps = 10. 35 minutes."], ["Time line: 9:35, jump 25 to 10:00, jump 10 to 10:10."],
+                    "“Jump to the next hour first.”", [{"k": "clock", "time": "9:35", "to": "10:10"}])),
+    gd(intro="In this box we round 34,567 to the nearest 1,000.", steps=["34,567 is between 34,000 and 35,000.", "The hundreds digit is 5: halfway or more.", "Write 35,000."],
+       point="34,567 is past the middle (34,500), so it is closer to 35,000.", ell="Frame: “34,567 is closer to 35,000.”", tier2="Mark it on a 34,000 to 35,000 number line.",
+       watch="Writing 34,000 or 30,000. Response: “Nearest 1,000: is it past 34,500?”", tools=[{"k": "numberline", "from": 34000, "to": 35000, "step": 100, "marks": [34567]}],
+       support=_sup(["Build 34,567 with counters.", "Is it nearer 34 thousands or 35 thousands? It has 5 hundreds: past half."],
+                    ["Number line 34,000 to 35,000 in 100s. Mark 34,500 and 34,567."], "“Past the middle, so round up.”",
+                    [{"k": "numberline", "from": 34000, "to": 35000, "step": 100, "marks": [34500, 34567]}])),
+]

@@ -28,10 +28,11 @@ L = dict(
     student_intro="In this lesson we will use the coordinates we know to find the missing ones.",
     warm4=[
         dict(q='<p class="big">9 × 6 =</p>', a="54", slide="9 × 6 = ___", strand="Multiply", when="fluency", calc=True),
-        dict(q=f'Write the coordinates. 4 across, 7 up.<div class="vis">{pbox("", bh=60, fs=30)}</div>', a="(4, 7)", slide="4 across, 7 up: write the coordinates.",
-             strand="Position", when="last week"),
-        dict(q=f'Find the difference.<div class="vis">{eqs("7/10 − 3/10 = {B}", fs=40)}</div>', a="4/10", slide="7/10 − 3/10 = ___", strand="Fractions", when="last month"),
-        dict(q='<p class="big">23,456 + 4,000 =</p>', a="27,456", slide="23,456 + 4,000 = ___", strand="Add and subtract", when="last term", calc=True),
+        dict(q=f'Round 4,862 to the nearest hundred.<div class="vis">{eqs("{B}", fs=40)}</div>', a="4,900", slide="Round 4,862 to the nearest hundred.",
+             strand="Rounding", when="last term"),
+        dict(q=f'Find the perimeter of a square with sides of 5&nbsp;cm.<div class="vis">{eqs("{B} cm", fs=40)}</div>', a="20 cm",
+             slide="Find the perimeter of a square with sides of 5 cm.", strand="Perimeter", when="earlier grade"),
+        dict(q='<p class="big">567 + 285 =</p>', a="852", slide="567 + 285 = ___", strand="Add and subtract", when="earlier grade", calc=True),
     ],
     prereq=[
         dict(q=f'Write the y-coordinate of (6, 8).<div class="vis">{eqs("y = {B}", fs=40)}</div>', a="8", slide="What is the y-coordinate of (6, 8)?"),
@@ -71,7 +72,7 @@ L = dict(
                                                                                                     labs=[lab(2, 4, "(2, 4)", "tl"), lab(6, 1, "(6, 1)", "br"), lab(2, 1, "M", "bl")]),
                                                                                         pbox("M"), gap=30),
              a="M (2, 1): below (2, 4) and level with (6, 1)."),
-        dict(prompt="Sara and Omar plot points where x + y = 6. Who is right?", svg=hstack(grid_plus(6, 6, cell=40, pts=[(0, 6, ""), (6, 0, "")]),
+        dict(prompt="Sara and Omar plot points where x + y = 6. Write who is right.", svg=hstack(grid_plus(6, 6, cell=40, pts=[(0, 6, ""), (6, 0, "")]),
                                                                                            vstack(bubble("Sara", "The line is horizontal."), bubble("Omar", "The line is diagonal."), wline([None, "is right."]), gap=10), gap=30),
              a="Omar: (0, 6), (1, 5), (2, 4) ... make a diagonal line."),
     ],
@@ -121,7 +122,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> sketches are not to scale: work from the numbers, not by measuring. Length = the difference of the x-coordinates; height = the difference of the y-coordinates.</div>
 <h4>Key model</h4><p>A rectangle with its 4 vertices labeled; then axes with no grid.</p>
 <h4>Avoid</h4><p>Counting squares on a sketch. Other quadrants.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>4 boxes, easy to hard. 4 minutes. Rotate: multiply facts, coordinates, fractions, add.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>4 boxes, easy to hard. 4 minutes. Rotate: multiply facts, rounding, perimeter, add.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>The y-coordinate of (6, 8) is 8.</li><li>(2, 5) and (2, 9) share x.</li><li>12 − 4 = 8.</li></ul>
 <div class="dnm"><b>Gate:</b> if reading and plotting are not secure, go back to yesterday's lesson first.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>vertex</b> = a corner of a shape</li><li><b>horizontal</b> = flat, going across</li><li><b>vertical</b> = straight up and down</li></ul>
@@ -138,7 +139,7 @@ L["guide"] = {
 <h4>Show call</h4><p>Show (5, 1) for the first one. “Is it a new vertex?”</p>""",
     "Sheet": sheet_guide("“This vertex is level with ___, so its y-coordinate is ___.” “It is above ___, so its x-coordinate is ___.”", "Grids, rulers, a sketch-to-grid card."),
 }
-L["warm_guide"] = warm_guide(["multiply facts", "coordinates", "fractions", "add"], "Give a multiplication chart for box 1 and a grid for box 2.")
+L["warm_guide"] = warm_guide(["multiply facts", "rounding", "perimeter", "add"], "Give a multiplication chart for box 1, a number line 4,800 to 4,900 for box 2 and grid paper for box 3.")
 L["learn_guide"] = _gd(
     intro="In this lesson we will use the coordinates we know to find the missing ones.",
     point="A horizontal side stays at one height, so its vertices share the y-coordinate; a vertical side stays at one place across, so they share the x-coordinate.",
@@ -147,7 +148,7 @@ L["learn_guide"] = _gd(
     tier2="Trace each side with a finger: across keeps y, up keeps x. Redraw a sketch on a real grid if needed.",
     watch="Measuring or counting on a sketch. Response: “Not to scale. Use the numbers you know.”")
 
-finish(L, {
+NOTES = {
     "prereq": [
         dict(intro="We find the y-coordinate.", point="The second number: 8.", ell="Frame: “The y-coordinate is ___.”", tier2="Color the second number red.",
              watch="Writing 6. Response: “x first, then y.”"),
@@ -213,4 +214,119 @@ finish(L, {
         dict(intro="Find the top right vertex.", point="(2 + 4, 2 + 4) = (6, 6).", ell="Frame: “4 across and 4 up from (2, 2).”", tier2="Allow counting on the grid.",
              watch="Writing (4, 4). Response: “Start at (2, 2).”", reveals="Uses side length with coordinates.", tools=[{"k": "gridmap", "coords": True, "cols": 8, "rows": 8, "items": [[2, 2, ""]], "start": [0, 0]}]),
     ],
-})
+}
+
+
+# ---- 26 Nov (QA qw7): Visual / concrete support card on every problem; tools pre-loaded with each problem's points
+def S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def CP(pts, n=10, plot=False):
+    """coordinate grid with the problem's known points (and the hidden answer points when plot=True)."""
+    t = {"k": "coordgrid", "xmax": n, "ymax": n, "points": [list(p) for p in pts]}
+    if plot: t["plot"] = True
+    return t
+
+
+NLD = lambda a, b: {"k": "numberline", "from": a, "to": b, "step": 1, "labels": "all", "jumps": [[a, b, str(b - a)]]}
+SUP = {
+    "prereq": [
+        S(["Put a counter on (6, 8): walk 6 across, climb 8 up.", "The second number is how far up: 8."], ["Write (6, 8). Color the 6 blue (x) and the 8 red (y)."],
+          "“x first, then y. y is the second number.”", [CP([(6, 8, "")])]),
+        S(["Put counters on (2, 5) and (2, 9).", "Lay a ruler through both: it is vertical.", "Both are 2 across: same x."], ["Plot both. Join them: a vertical line at x = 2."],
+          "“On a vertical line the x-coordinate stays the same.”", [CP([(2, 5, ""), (2, 9, "")])]),
+        S(["Make a train of 12 cubes. Take off 4.", "Count what is left: 8."], ["Number line 4 to 12: one jump of 8."],
+          "“The difference tells how far apart: 8.”", [NLD(4, 12)]),
+    ],
+    "ido": [
+        S(["Put counters on (2, 8), (6, 8), (2, 5) on a grid.", "Slide a ruler across from (2, 5) and down from (6, 8).", "They meet at D: (6, 5)."],
+          ["Trace the bottom side: y stays 5.", "Trace the right side: x stays 6."], "“Level with (2, 5): y = 5. Below (6, 8): x = 6.”",
+          [CP([(2, 8, ""), (6, 8, ""), (2, 5, ""), (6, 5, "D")], plot=True)]),
+        S(["Plot (4, 6) and (12, 10) on a grid.", "Lay a ruler across from (4, 6) and down from (12, 10): A (12, 6).", "Do the same for B: (4, 10)."],
+          ["Sketch the rectangle. Write the x under each vertical side and the y beside each horizontal side."], "“Each vertex takes its x from one corner and its y from the other.”",
+          [CP([(4, 6, ""), (12, 10, ""), (12, 6, "A"), (4, 10, "B")], 12, plot=True)]),
+        S(["Plot the 4 vertices on a grid.", "Count the squares along the bottom: 7. Up the side: 3."], ["Number line 3 to 10: jump 7.", "Number line 5 to 8: jump 3."],
+          "“Length: subtract the x-coordinates. Width: subtract the y-coordinates.”", [NLD(3, 10), NLD(5, 8)]),
+    ],
+    "wedo": [
+        S(["Plot (4, 10) and (12, 2).", "Ruler across from (4, 10) and up from (12, 2): A (12, 10).", "Ruler down from (4, 10) and across from (12, 2): B (4, 2)."],
+          ["Sketch the square. Label x on the vertical sides and y on the horizontal sides."], "“A is level with (4, 10) and above (12, 2).”",
+          [CP([(4, 10, ""), (12, 2, ""), (12, 10, "A"), (4, 2, "B")], 12, plot=True)]),
+        S(["Plot (2, 8). Lay a ruler straight down from it: every point on it has x = 2.", "Put each card's point on the grid. Only (2, 1) is on the ruler."],
+          ["Cross out the cards whose x is not 2."], "“B is below (2, 8), so B has x = 2.”", [CP([(2, 8, ""), (2, 1, "B")], plot=True)]),
+        S(["Plot (2, 4) and (6, 1).", "Ruler down from (2, 4), ruler across from (6, 1).", "They meet at M (2, 1)."], ["Trace the 2 sides that meet at M."],
+          "“Below (2, 4): x = 2. Level with (6, 1): y = 1.”", [CP([(2, 4, ""), (6, 1, ""), (2, 1, "M")], 6, plot=True)]),
+        S(["Make pairs of cubes that total 6: 0 and 6, 1 and 5, 2 and 4, 3 and 3.", "Plot each pair as (x, y).", "Lay a ruler on them: it slopes down."],
+          ["Table: x 0, 1, 2, 3; y 6, 5, 4, 3. Plot and join."], "“As x goes up 1, y goes down 1: a diagonal line. Omar is right.”",
+          [CP([(0, 6, ""), (1, 5, ""), (2, 4, ""), (3, 3, ""), (6, 0, "")], 6),
+           {"k": "datatable", "cols": ["x", "y"], "rows": ["", "", "", ""], "data": [[0, 6], [1, 5], [2, 4], [3, 3]]}]),
+    ],
+    "youdo": [
+        S(["Put counters on the 4 corners of the green rectangle.", "Read each: across, then up."], ["Write x under the vertical sides (2 and 9), y beside the horizontal sides (2 and 4)."],
+          "“The top side keeps y = 4. The left side keeps x = 2.”", [CP([(9, 4, ""), (2, 4, "?"), (2, 2, "?"), (9, 2, "?")], plot=True)]),
+        S(["Put counters on (2, 7) and (6, 3).", "Rulers across and down from each: (6, 7) and (2, 3)."], ["Sketch the square. Label each side with its x or y."],
+          "“Use the 2 vertices you know.”", [CP([(2, 7, ""), (6, 3, ""), (6, 7, "?"), (2, 3, "?")], 8, plot=True)]),
+        S(["Plot (5, 3) and (12, 5).", "Ruler across from (5, 3), down from (12, 5): P (12, 3).", "Ruler up from (5, 3), across from (12, 5): Q (5, 5)."],
+          ["Sketch the rectangle. Write x on the vertical sides and y on the horizontal sides."], "“Not to scale: use the numbers.”",
+          [CP([(5, 3, ""), (12, 5, ""), (12, 3, "P"), (5, 5, "Q")], 12, plot=True)]),
+        S(["Plot the 3 known points on a big grid.", "Find A: above (2, 2), level with (7, 14).", "Find B and C the same way."],
+          ["Trace each side through a missing vertex. Write its shared x or y."], "“One vertex at a time: which side goes through it?”",
+          [CP([(2, 2, ""), (7, 14, ""), (12, 5, ""), (2, 14, "A"), (12, 2, "B"), (7, 5, "C")], 14, plot=True)]),
+        S(["Make the vertical side with 12 cubes (16 − 4).", "Make the bottom side with 12 cubes too.", "12 left of 18 is 6: M (6, 4)."],
+          ["Number line 6 to 18: one jump of 12 back from 18."], "“2 equal sides: the bottom side is 12 long.”",
+          [NLD(6, 18), CP([(18, 16, ""), (18, 4, ""), (6, 4, "M")], 18, plot=True)]),
+        S(["Make 18 squares in 2 rows: 9 in each row.", "The rectangle is 9 long. Start at x = 3, add 9: x = 12."],
+          ["Area model: 2 × ? = 18, so ? = 9.", "X (12, 3), Y (12, 1)."], "“Area = length × width. 18 = 9 × 2.”",
+          [{"k": "array", "rows": 2, "cols": 9, "showTotal": True}, CP([(3, 3, ""), (3, 1, ""), (12, 3, "X"), (12, 1, "Y")], 12, plot=True)]),
+        S(["Take 20 cm of string. Make a rectangle with it on grid paper: for example 6 by 4.", "Put one corner on (1, 1). Read the other 3 corners."],
+          ["Sketch a 6 by 4 rectangle from (1, 1): (7, 1), (7, 5), (1, 5)."], "“Length + width is half the perimeter: 10.”",
+          [CP([(1, 1, ""), (7, 1, "?"), (7, 5, "?"), (1, 5, "?")], plot=True), {"k": "grid", "cols": 10, "rows": 10}]),
+        S(["Plot (2, 8). Lay a ruler across from it: every point on it has y = 8.", "Put each card's point on the grid. Only (8, 8) is on the ruler."],
+          ["Cross out the cards whose y is not 8."], "“C is level with (2, 8), so C has y = 8.”", [CP([(2, 8, ""), (8, 8, "C")], plot=True)]),
+    ],
+    "exit": [
+        S(["Put counters on (1, 2), (6, 2), (6, 5).", "Ruler up from (1, 2), across from (6, 5): (1, 5)."], ["Trace the 2 sides that meet at the 4th vertex."],
+          "“Above (1, 2): x = 1. Level with (6, 5): y = 5.”", [CP([(1, 2, ""), (6, 2, ""), (6, 5, ""), (1, 5, "?")], 8, plot=True)]),
+        S(["Put a counter on (2, 2).", "Move it 4 across and 4 up: (6, 6)."], ["Sketch the square from (2, 2): add 4 to x and 4 to y."],
+          "“A side of 4: 4 across and 4 up.”", [CP([(2, 2, ""), (6, 6, "?")], 8, plot=True)]),
+    ],
+}
+for _sec, _l in SUP.items():
+    for _d, _s in zip(NOTES[_sec], _l):
+        _d["support"] = _s
+        _t = _d.get("tools") or []
+        if not _t or all(t.get("k") in ("grid", "gridmap") for t in _t): _d["tools"] = _s["tools"]   # generic grid -> this problem's points
+finish(L, NOTES)
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we multiply 9 × 6.", steps=["Find column 9 on the chart.", "Go down to row 6.", "Write 54."],
+        point="9 × 6 is 9 groups of 6. 10 groups of 6 are 60; take away 6: 54.", ell="Frame: “9 times 6 is 54.”",
+        tier2="Use 10 × 6 = 60, then take away 6.", watch="Writing 56 or 45. Response: “Count 9 groups of 6.”",
+        tools=[{"k": "multchart", "col": 9, "hit": [6, 9]}, {"k": "array", "rows": 9, "cols": 6, "showTotal": True}],
+        support=S(["Make 10 rows of 6 counters: 60.", "Take 1 row away: 54."], ["Draw a 9 by 6 array. Split after 5 rows: 30 + 24."],
+                  "“9 sixes is 10 sixes take away 6.”", [{"k": "array", "rows": 9, "cols": 6, "split": 5, "showTotal": True}])),
+    _gd(intro="In this box we round 4,862 to the nearest hundred.", steps=["Find the hundreds before and after: 4,800 and 4,900.", "The middle is 4,850. 4,862 is past it.", "Write 4,900."],
+        point="4,862 is between 4,800 and 4,900. It is closer to 4,900, so it rounds up.", ell="Frame: “4,862 is closer to 4,900.”",
+        tier2="Mark 4,862 on the number line and look at the 2 ends.", watch="Writing 4,800 or 4,860. Response: “Nearest hundred: which hundred is closer?”",
+        tools=[{"k": "numberline", "from": 4800, "to": 4900, "step": 10, "labels": "ends", "marks": [4850, 4862]}],
+        support=S(["Build 4,862 with counters.", "Look at the tens: 6 tens. 5 tens or more: closer to 4,900."], ["Number line 4,800 to 4,900. Mark 4,850 and 4,862."],
+                  "“Closer to 4,900.”", [{"k": "numberline", "from": 4800, "to": 4900, "step": 10, "labels": "ends", "marks": [4850, 4862]},
+                                        {"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": "4,862"}])),
+    _gd(intro="In this box we find the perimeter of a square with sides of 5 cm.", steps=["A square has 4 equal sides.", "5 + 5 + 5 + 5 = 20.", "Write 20 cm."],
+        point="Perimeter is the distance all the way around. A square has 4 sides of the same length, so it is 4 × 5.", ell="Frame: “The perimeter is 20 cm.”",
+        tier2="Draw the square on grid paper and count around.", watch="Writing 25 (area) or 10. Response: “Go all the way around: 4 sides.”",
+        tools=[{"k": "grid", "cols": 7, "rows": 7}],
+        support=S(["Make a square with 4 straws of 5 cm.", "Lay them end to end: 20 cm."], ["Sketch the square. Write 5 on every side. Add."],
+                  "“4 equal sides: 4 × 5.”", [{"k": "grid", "cols": 7, "rows": 7}])),
+    _gd(intro="In this box we add 567 + 285.", steps=["Ones: 7 + 5 = 12. Exchange 10 ones for 1 ten.", "Tens: 6 + 8 + 1 = 15. Exchange 10 tens for 1 hundred.", "Hundreds: 5 + 2 + 1 = 8. Write 852."],
+        point="When a place has 10 or more, we exchange 10 of them for 1 in the next place.", ell="Frame: “567 + 285 = 852.”",
+        tier2="Build both numbers with base 10 and exchange.", watch="Writing 7,412 (no exchange). Response: “One digit in each place.”",
+        tools=[{"k": "column", "op": "+", "a": 567, "b": 285}],
+        support=S(["Build 567 and 285 with base 10.", "Ones: 12. Exchange 10 ones for 1 ten.", "Tens: 15. Exchange 10 tens for 1 hundred. Count: 852."],
+                  ["Column method: ones under ones. Write the exchanged 1s small under the line."], "“10 in a place: exchange.”",
+                  [{"k": "column", "op": "+", "a": 567, "b": 285}])),
+]
+for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g

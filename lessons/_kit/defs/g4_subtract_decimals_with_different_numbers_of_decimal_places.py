@@ -16,8 +16,8 @@ SUB = lambda a, b: COL_T("-", a, b)
 
 WARM4 = [
     calc("63 ÷ 7 =", "9", "Division facts", "fluency"),
-    calc("5.86 − 2.43 =", "3.43", "Subtract decimals", "last week"),
-    Wm(big("Round 3.67 to 1 decimal place. {B}"), "3.7", "Round 3.67 to 1 decimal place.", "Rounding decimals", "last month"),
+    Wm(wq("How many minutes are in 2 hours?", None, "{B} minutes"), "120", "How many minutes are in 2 hours? ___ minutes", "Time", "earlier grade"),
+    Wm(big("Round 367 to the nearest 10. {B}"), "370", "Round 367 to the nearest 10.", "Rounding", "last month"),
     Wm(wq("A rectangle is 6&nbsp;cm long and 4&nbsp;cm wide. Find the area.", None, "{B} square cm"), "24 square cm",
        "A rectangle is 6 cm long and 4 cm wide. Find the area.", "Area", "last term"),
 ]
@@ -60,7 +60,7 @@ L = dict(
                                dcol(["7.289", "5.72z"], ni=1, nd=3, line_after=None, cell=80, fs=50)], gap=90, h=230),
              work="", a="B: the decimal points are lined up and 5.72 = 5.720.",
              notes="In A the last digits line up, so the 5 ones sit under the tenths. In B the points line up."),
-        dict(prompt="Ali has a QR 10 note. He buys a book. His change is QR 5.55. How much does the book cost?",
+        dict(prompt="Ali has a QR 10 note. Ali buys a book. The change is QR 5.55. How much does the book cost?",
              svg=dcol(["10.00", "5.55", "?.??"], ni=2), work=fr("The book costs QR {B}."), a="QR 10.00 − QR 5.55 = QR 4.45"),
     ],
     youdo=[
@@ -83,7 +83,7 @@ L = dict(
     ],
 )
 L["student_intro"] = "In this lesson we will subtract decimals with different numbers of decimal places. We write a placeholder 0 and line up the decimal points."
-finish_warm(L, WARM4, "Give a multiplication chart for box 1, a place value chart for box 2, a number line from 3.6 to 3.7 for box 3 and squared paper for box 4.")
+finish_warm(L, WARM4, "Give a multiplication chart for box 1, a clock for box 2, a number line from 360 to 370 for box 3 and squared paper for box 4.")
 
 L["guide_src"] = "Guide D · WRM Y5 · Summer · Block 3 · Step 7 · Subtract decimals with different numbers of decimal places"
 L["guide_url"] = "https://drive.google.com/file/d/1CpGzyihmAZrEXANKHbprScpXZWf5t9zj/view"
@@ -92,7 +92,7 @@ L["guide"] = guide(
     dnm="line up the decimal points, not the last digits. A placeholder 0 does not change the value (1.3 = 1.30), it shows the empty place.",
     model="A place value chart (ones, tenths, hundredths) with counters beside the column method; the placeholder 0 in a different color.",
     avoid="Lining up from the right edge; subtracting only where both digits exist (7.6 − 2.38 = 5.38); taking the smaller digit from the bigger (4.9 − 3.84 = 1.14); “add a zero” as a trick (say “a placeholder shows 0 hundredths”).",
-    strands=["division facts (fluency)", "subtract decimals (last week)", "rounding decimals (last month)", "area (last term)"],
+    strands=["division facts (fluency)", "time (earlier grade)", "rounding (last month)", "area (last term)"],
     checks=["8.6 − 4.3 = 4.3.", "4.7 = 4.70.", "0.1 = 10 hundredths."],
     gate="if 6.5 = 6.50 is not secure, stop: show 6.5 with counters and an empty hundredths column. “There are 0 hundredths.”",
     vocab=[("placeholder", "a 0 that fills an empty place"), ("decimal point", "the dot between the ones and the tenths"),
@@ -194,3 +194,134 @@ attach(L, {
           "Writing 6.32. Note it.", reveals="The method on grid paper."),
     ],
 })
+
+
+# ---- 27 Nov (QA qw7): Visual / concrete support card on every problem, warm-up wording and tools (pre-loaded)
+from lessons import _gd as _gd0
+
+
+def _sup(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _add_support(L, sup):
+    for sec, lst in sup.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, s in zip(L[sec], lst):
+            g = p.get("guide", "")
+            kw = dict(getattr(g, "kw", {}) or {})
+            if kw:
+                kw.setdefault("tools", s["tools"]); kw["support"] = s
+                p["guide"] = gd(**kw)
+            else:
+                p["guide"] = g + _gd0(support=s)
+
+
+OTH = ["O", "t", "h"]
+PVD = lambda d, cols=OTH: PV_T(d, cols)
+DG = lambda a, b=None: dict({"k": "decimalgrid", "shaded": a}, **({"shaded2": b} if b is not None else {}))
+
+_add_support(L, {
+    "prereq": [
+        _sup(["Build 8.6 with counters: 8 ones, 6 tenths.", "Take away 3 tenths, then 4 ones.", "4 ones and 3 tenths are left: 4.3."],
+             ["Draw an O | t chart with 8.6.", "Cross out 4 ones and 3 tenths."],
+             "“Tenths from tenths, ones from ones.”", [PVD("8.6", ["O", "t"])]),
+        _sup(["Build 4.7: 4 ones, 7 tenths. The hundredths column is empty.", "Write 0 in the empty column: 4.70. Nothing was added."],
+             ["Shade 7 columns of a hundred grid: 7 tenths = 70 hundredths.", "4.7 and 4.70 shade the same."],
+             "“The 0 shows 0 hundredths. The value is the same.”", [PVD("4.7"), DG(70)]),
+        _sup(["Put 1 tenths counter on the chart.", "Swap it for 10 hundredths counters."],
+             ["Shade 1 column of a hundred grid.", "Count the small squares: 10."],
+             "“1 tenth is 10 hundredths.”", [PVD("0.1"), DG(10)]),
+    ],
+    "ido": [
+        _sup(["Build 6.73 with counters.", "1.3 has no hundredths: write 1.30.", "Take away 0 hundredths, 3 tenths, 1 one: 5.43."],
+             ["Column grid with O t h headings.", "Write 1.30 under 6.73, points in one line."],
+             "“Line up the points, so ones are under ones.”", [PVD("6.73"), SUB("6.73", "1.30")]),
+        _sup(["Build 3.18: 3 ones, 1 tenth, 8 hundredths.", "Take 6 tenths: only 1. Swap 1 one for 10 tenths: 11 tenths.", "Take 6 tenths and 1 one: 1.58."],
+             ["Column grid: write 1.60.", "Cross out 1 one, write 11 in the tenths."],
+             "“Not enough tenths, so exchange 1 one for 10 tenths.”", [PVD("3.18"), SUB("3.18", "1.60")]),
+        _sup(["Build 7.2: 7 ones, 2 tenths, 0 hundredths.", "Swap 1 tenth for 10 hundredths. Take 7 hundredths.", "Swap 1 one for 10 tenths. Take 2 tenths, then 2 ones: 4.93."],
+             ["Column grid: write 7.20.", "Show each exchange with small numbers."],
+             "“No hundredths? Exchange 1 tenth for 10 hundredths.”", [PVD("7.2"), SUB("7.20", "2.27")]),
+    ],
+    "wedo": [
+        _sup(["Build 5.36. Write 1.2 as 1.20.", "Take 0 hundredths, 2 tenths, 1 one: 4.16."],
+             ["Column grid with 5.36 and 1.20 lined up at the point."],
+             "“1.2 is the same as 1.20.”", [PVD("5.36"), SUB("5.36", "1.20")]),
+        _sup(["Build 7.60.", "Take 8 hundredths: swap 1 tenth for 10 hundredths first.", "Then take 3 tenths and 2 ones: 5.22."],
+             ["Column grid: 7.60 above 2.38.", "Circle the 0 − 8 column: it needs an exchange."],
+             "“Sami did not take away the 8 hundredths.”", [PVD("7.6"), SUB("7.60", "2.38")]),
+        _sup(["Write each digit of 7.289 and 5.72 on a card.", "Lay the cards on an O t h th mat. Put the points on one line."],
+             ["Draw a line down through both decimal points.", "In B the 5 is under the 7 ones."],
+             "“Line up the points, not the last digits.”", [PV_T("7.289", ["O", "t", "h", "th"]), SUB("7.289", "5.720")]),
+        _sup(["Give a play QR 10 note.", "Change it for QR 1 notes and coins. Take away QR 5.55.", "Count what is left: QR 4.45."],
+             ["Number line from 5.55 to 10: jump 0.45 to 6, then 4 to 10.", "0.45 + 4 = 4.45."],
+             "“Cost = the note take away the change.”", [{"k": "coins", "bills": [10], "price": "QR 5.55"},
+                                                          {"k": "numberline", "from": 5, "to": 10, "step": 1, "open": True, "jumps": [[5.55, 6, "0.45"], [6, 10, "4"]]}]),
+    ],
+    "youdo": [
+        _sup(["Build 5.36. Write 3.5 as 3.50.", "Take 5 tenths: swap 1 one for 10 tenths.", "Take 3 ones: 1.86."],
+             ["Column grid with 5.36 and 3.50."],
+             "“Not enough tenths: exchange 1 one.”", [PVD("5.36"), SUB("5.36", "3.50")]),
+        _sup(["Build 4.70 (the 0 is a placeholder).", "Take 5 hundredths: swap 1 tenth for 10 hundredths.", "Take 3 tenths, 1 one: 3.35."],
+             ["Column grid: 4.70 above 1.35."],
+             "“The top number needs the 0, so we can exchange.”", [PVD("4.7"), SUB("4.70", "1.35")]),
+        _sup(["Build 9.59. Write 1.8 as 1.80.", "Take 0 hundredths, 8 tenths, 1 one: 7.79."],
+             ["Column grid with 9.59 and 1.80."],
+             "“Write the placeholder, then subtract.”", [PVD("9.59"), SUB("9.59", "1.80")]),
+        _sup(["Build 8 as 8 ones. Write 8.00.", "Swap 1 one for 10 tenths, then 1 tenth for 10 hundredths.", "Take 3.65: 4.35 is left."],
+             ["Number line 3.65 to 8: jump 0.35 to 4, then 4 to 8.", "0.35 + 4 = 4.35."],
+             "“8 is the same as 8.00.”", [PVD("8"), SUB("8.00", "3.65")]),
+        _sup(["Work each one with counters: 5.0 − 2.5, 4.75 − 2.20, 3.9 − 1.4, 7.5 − 5.0.", "Which leave 2 ones and 5 tenths?"],
+             ["Column grid for each, points lined up.", "4.75 − 2.20 = 2.55: 5 hundredths are left too."],
+             "“Check all 4. There can be more than 1.”", [SUB("4.75", "2.20"), SUB("3.9", "1.4")]),
+        _sup(["Cut a 2.6 m paper strip (or 26 cm as a model).", "Mark 0.52 at one end and cut it off."],
+             ["Bar model: whole 2.60, part 0.52, part ?.", "Column grid: 2.60 − 0.52 = 2.08."],
+             "“Take away the part that is cut off.”", [{"k": "barmodel", "mode": "partwhole", "whole": 2.6, "parts": [0.52, "?"], "unit": "m", "answer": 2.08}, SUB("2.60", "0.52")]),
+        _sup(["Step 1: build 54.3 g with counters, take away 7.2 g: 47.1 g.", "Step 2: write 47.10, take away 14.54 g: 32.56 g."],
+             ["Bar model: 54.3 split into 7.2, 14.54 and ?.", "Column grid for each step."],
+             "“2 marbles come out: take away one, then the other.”", [{"k": "barmodel", "mode": "partwhole", "whole": 54.3, "parts": [7.2, 14.54, "?"], "unit": "g", "answer": 32.56}, SUB("47.10", "14.54")]),
+        _sup(["Build 4.90.", "Take 4 hundredths: swap 1 tenth for 10 hundredths.", "Take 8 tenths, 3 ones: 1.06."],
+             ["Column grid: 4.90 above 3.84.", "Circle 0 − 4: top minus bottom needs an exchange."],
+             "“Tiny took 0 from 4. We take the bottom from the top.”", [PVD("4.9"), SUB("4.90", "3.84")]),
+    ],
+    "exit": [
+        _sup(["Build 8.40.", "Take 5 hundredths: exchange 1 tenth.", "Take 1 tenth, 2 ones: 6.25."],
+             ["Column grid: 8.40 above 2.15."],
+             "“Placeholder, line up, exchange.”", [PVD("8.4"), SUB("8.40", "2.15")]),
+        _sup(["Build 9.50.", "Exchange 1 tenth for 10 hundredths, then 1 one for 10 tenths.", "Take 3.82: 5.68."],
+             ["Number line 3.82 to 9.5: jump 0.18 to 4, then 5.5 to 9.5.", "0.18 + 5.5 = 5.68."],
+             "“Write 9.50, then subtract from the right.”", [PVD("9.5"), SUB("9.50", "3.82")]),
+    ],
+})
+
+L["warm4_guides"] = [
+    gd(intro="In this box we divide 63 by 7.", steps=["Think: how many 7s make 63?", "Count in 7s: 7, 14, 21 ... 63.", "9 sevens: write 9."],
+       point="Division is the inverse of multiplication. 9 × 7 = 63, so 63 ÷ 7 = 9.", ell="Frame: “63 ÷ 7 = 9 because 9 × 7 = 63.”",
+       tier2="Use the multiplication chart: go down the 7 column to 63.", watch="Writing 8 or 7. Response: “Count the 7s to 63.”",
+       tools=[{"k": "multchart", "col": 7, "hit": [9, 7]}, {"k": "equalgroups", "groups": 9, "each": 7, "total": 63}],
+       support=_sup(["Take 63 counters.", "Make groups of 7.", "Count the groups: 9."], ["Draw an array of 63 with 7 in each row.", "Count the rows: 9."],
+                    "“How many groups of 7 make 63?”", [{"k": "array", "rows": 9, "cols": 7, "showTotal": True}])),
+    gd(intro="In this box we change 2 hours into minutes.", steps=["1 hour is 60 minutes.", "2 hours: 60 + 60.", "Write 120."],
+       point="1 hour is 60 minutes, so 2 hours is 2 groups of 60: 120 minutes.", ell="Frame: “2 hours is 120 minutes.”",
+       tier2="Turn the minute hand round the clock twice and count in 60s.", watch="Writing 20 or 200. Response: “How many minutes in 1 hour?”",
+       tools=[{"k": "clock", "time": "8:00", "to": "10:00"}, {"k": "convert", "pair": "h-min", "rows": [1, 2]}],
+       support=_sup(["Use a clock. Start at 8:00.", "Turn the minute hand all the way round: 60 minutes, 9:00.", "Turn it round again: 120 minutes, 10:00."],
+                    ["Draw a bar of 2 hours: 2 parts of 60 minutes.", "60 + 60 = 120."],
+                    "“1 hour is 60 minutes. 2 hours is 2 sixties.”", [{"k": "clock", "time": "8:00", "to": "10:00"}])),
+    gd(intro="In this box we round 367 to the nearest 10.", steps=["Name the tens: 360 and 370.", "Halfway is 365.", "367 is after halfway: 370."],
+       point="367 is between 360 and 370. It is past halfway, so it is closer to 370.", ell="Frame: “367 is closer to 370.”",
+       tier2="Count the jumps: 7 back to 360, 3 on to 370.", watch="Writing 360. Response: “Which ten is closer?”",
+       tools=[{"k": "numberline", "from": 360, "to": 370, "step": 1, "labels": "all", "marks": [365, 367]}],
+       support=_sup(["Build 367: 3 hundreds, 6 tens, 7 ones.", "3 more ones make 370. 7 ones back make 360.", "3 is fewer: 370."], ["Number line 360 to 370. Mark 365 and 367."],
+                    "“After halfway, so it rounds to the next ten.”", [{"k": "numberline", "from": 360, "to": 370, "step": 1, "labels": "all", "marks": [365, 367]}])),
+    gd(intro="In this box we find the area of a rectangle.", steps=["The rectangle is 6 cm by 4 cm.", "4 rows of 6 squares.", "6 × 4 = 24 square cm."],
+       point="Area is the number of unit squares that cover the shape. 4 rows of 6 squares is 24 squares.", ell="Frame: “The area is 24 square cm.”",
+       tier2="Draw it on squared paper and count the squares.", watch="Writing 20 (adding the sides). Response: “Count the squares inside.”",
+       tools=[{"k": "array", "rows": 4, "cols": 6, "showTotal": True}, {"k": "grid", "cols": 6, "rows": 4}],
+       support=_sup(["Cover a 6 by 4 rectangle with square tiles.", "Count the rows: 4 rows of 6."], ["Draw it on squared paper. Count the squares: 24."],
+                    "“Area counts the squares inside.”", [{"k": "grid", "cols": 6, "rows": 4}])),
+]
+for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g

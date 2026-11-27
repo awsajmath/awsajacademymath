@@ -26,7 +26,7 @@ L = dict(
     warm4=[
         C("7 × 7 =", "49", "Multiply", "fluency"),
         Wb(f'Round 46,382 to the nearest 1,000.{big(BOX)}', "46,000", "Round 46,382 to the nearest 1,000.", "Place value", "last term"),
-        C("2 3/5 − 1 1/5 =", "1 2/5", "Fractions", "last month"),
+        Wb(f'Which is greater? Circle.{choices(["1/3", "1/5"])}', "1/3", "Which is greater: 1/3 or 1/5?", "Fractions", "earlier grade"),
         Wb(f'Is 48 a multiple of 6? Circle.{choices(["Yes", "No"])}', "Yes (6 × 8 = 48)", "Is 48 a multiple of 6?", "Multiples", "last term"),
     ],
     prereq=[
@@ -84,7 +84,7 @@ L["guide"] = guide(
     dnm="10 thousandths = 1 hundredth, so 1/100 = 10/1000 and 9/1000 is LESS than 1/100. Stay in fraction form: decimals for thousandths come next lesson.",
     model="The thousandths grid (column = tenth, box = hundredth, thin part = thousandth), then place value counters for tenths, hundredths and thousandths.",
     avoid="Writing decimals (0.006) in this lesson. Comparing numerators with different denominators. Counting every thin part.",
-    rotate="multiply facts (fluency), rounding (last term), subtracting fractions (last month), multiples (last term)",
+    rotate="multiply facts (fluency), rounding (last term), compare unit fractions (earlier grade), multiples (last term)",
     checks=["10 hundredths = 1 tenth.", "3/10 is greater than 3/100.", "1/10 = 10/100."],
     gate="if 10 hundredths = 1 tenth is not secure, thousandths will not make sense: re-establish the hundred square first (TA pre-teach).",
     vocab=[("thousandths", "1 of 1,000 equal parts"), ("partition", "split into tenths, hundredths and thousandths"), ("equivalent", "worth the same")],
@@ -177,7 +177,7 @@ for p, g in zip(L["exit"], [
          tier2="No prompting.", watch="Circling 7/1000. Note who compares numerators only.", reveals="Compares by equivalence.", tools=[PT("0.01")]),
 ]): p["g"] = g
 
-done(L, ["multiply facts", "rounding", "subtract fractions", "multiples"],
+done(L, ["multiply facts", "rounding", "compare unit fractions", "multiples"],
      "Read the boxes aloud. Have a multiplication chart, a number line and fraction strips.",
      dict(intro="In this lesson we will split 1 whole into 1,000 equal parts. Each part is 1 thousandth.",
           point="Each place is 10 times the next: 10 thousandths make 1 hundredth, 10 hundredths make 1 tenth. That is why 143/1000 = 1/10 + 4/100 + 3/1000.",
@@ -188,3 +188,101 @@ done(L, ["multiply facts", "rounding", "subtract fractions", "multiples"],
 
 # R7 (page cap: the last I Do is taught on the slides only)
 L["ido"][-1]["sheet"] = False
+
+
+# ---- 27 Nov (QA qw7): Visual / concrete support card on every problem, warm-up wording and tools (pre-loaded)
+from lessons import _gd as _gd0
+
+
+def _sup(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _add(L, sec, items):
+    """items: one (tools or None, support) per problem. tools are added only to a note with no Tools row."""
+    assert len(items) == len(L[sec]), (L["id"], sec, len(items), len(L[sec]))
+    for p, (tools, sup) in zip(L[sec], items):
+        g = p.get("guide", "")
+        if tools and 'class="gtools"' not in g:
+            g = _gd0(tools=tools) + g
+        p["guide"] = g + _gd0(support=sup)
+
+def _pt(n, extra=""):
+    """support for an 'n thousandths' grid / chart problem."""
+    t, h, th = n // 100, n // 10 % 10, n % 10
+    return [f"Build {n} thousandths with place value counters: {t} tenth{'s' if t != 1 else ''}, {h} hundredth{'s' if h != 1 else ''}, {th} thousandth{'s' if th != 1 else ''}.",
+            "Check: 1 tenth = 100 thousandths, 1 hundredth = 10 thousandths."] + ([extra] if extra else [])
+
+
+GRIDV = lambda n: [f"Use the thousandths grid: 1 column = 100, 1 box = 10, 1 thin part = 1.", f"Count columns, then boxes, then thin parts to {n}."]
+_add(L, "prereq", [
+    (None, _sup(["Put 10 hundredths counters in a row.", "Swap them for 1 tenth counter."], ["Shade 10 small squares on a hundred grid: 1 full column = 1 tenth."],
+                "“10 hundredths make 1 tenth.”", [DG_T(10)])),
+    (None, _sup(["Fold 2 paper strips: one into 10 parts, one into 100 parts (use a hundred grid).", "Shade 3 parts of each. Compare."],
+                ["Hundred grid: 3 columns (3 tenths) next to 3 small squares (3 hundredths)."], "“Tenths are bigger parts than hundredths.”", [DG_T(30, 3)])),
+    (None, _sup(["Lay 1 tenth counter.", "Swap it for hundredths counters: 10."], ["Hundred grid: shade 1 column. Count the squares: 10."],
+                "“1 tenth is 10 hundredths.”", [DG_T(10)])),
+])
+_add(L, "ido", [
+    (None, _sup(["Cut a hundred grid square into 10 thin strips: each is 1 thousandth.", "Count 6 thin parts."], GRIDV(6),
+                "“1 whole has 1,000 equal parts. 6 parts is 6 thousandths.”", [PT("0.006")])),
+    (None, _sup(_pt(149), GRIDV(149), "“Count in hundreds, tens, then ones: 100, 140, 149.”", [PT("0.149")])),
+    (None, _sup(_pt(143), ["Place value chart t | h | th with 1, 4, 3 counters.", "Write each column as a fraction."],
+                "“143 thousandths = 1 tenth + 4 hundredths + 3 thousandths.”", [PT("0.143")])),
+])
+_add(L, "wedo", [
+    (None, _sup(_pt(22), GRIDV(22), "“2 boxes is 20, and 2 thin parts: 22 thousandths.”", [PT("0.022")])),
+    (None, _sup(_pt(206, "No hundredths counters: the 0 holds the place."), ["Chart t | h | th: 2, 0, 6."], "“206 thousandths = 2 tenths + 0 hundredths + 6 thousandths.”", [PT("0.206")])),
+    (None, _sup(["Lay 1 hundredth counter.", "Swap it for 10 thousandths counters.", "Put 9 thousandths counters beside them. 10 is more than 9."],
+                ["Thousandths grid: shade 1 box (10 thin parts) and 9 thin parts. Compare."], "“1 hundredth is 10 thousandths, so it is more than 9 thousandths.”", [PT("0.01"), PT("0.009")])),
+    (None, _sup(_pt(245, "Swap 1 hundredth for 10 thousandths: 2 tenths, 3 hundredths, 15 thousandths."), ["Chart before and after the swap. Check: 200 + 30 + 15 = 245."],
+                "“We exchange 1 hundredth for 10 thousandths. The total stays the same.”", [PT("0.245")])),
+])
+_add(L, "youdo", [
+    (None, _sup(_pt(35), GRIDV(35), "“3 boxes and 5 thin parts: 35 thousandths.”", [PT("0.035")])),
+    (None, _sup(_pt(310), GRIDV(310), "“3 columns and 1 box: 310 thousandths.”", [PT("0.31")])),
+    (None, _sup(_pt(352), ["Chart t | h | th: 3, 5, 2. Write each column as a fraction."], "“352 thousandths = 3 tenths + 5 hundredths + 2 thousandths.”", [PT("0.352")])),
+    (None, _sup(_pt(685), ["Chart t | h | th: 6, 8, 5. Write each column as a fraction."], "“One digit in each place.”", [PT("0.685")])),
+    (None, _sup(["Swap 1 hundredth counter for thousandths: 10.", "Swap 1 tenth for hundredths, then each hundredth for thousandths: 100. So 3 tenths = 300."],
+                ["Thousandths grid: 1 box = 10 thin parts; 3 columns = 300 thin parts."], "“1 hundredth = 10 thousandths. 1 tenth = 100 thousandths.”", [PT("0.01"), PT("0.3")])),
+    (None, _sup(["Build 1 hundredth as 10 thousandths counters.", "Build each choice. Which has more than 10?"], ["Thousandths grid: 1 box = 10 thin parts. Only 15 covers more."],
+                "“1 hundredth is 10 thousandths. 15 thousandths is more.”", [PT("0.015"), PT("0.01")])),
+    (None, _sup(["4 tenths: swap each tenth for 100 thousandths: 400.", "1 hundredth: 10 thousandths. 7 thousandths is less."], ["Thousandths grid: 4 columns = 400 thin parts.", "1 box (10) next to 7 thin parts."],
+                "“Make the same denominator, then compare.”", [PT("0.4"), PT("0.007")])),
+    (None, _sup(_pt(136, "Swap 1 hundredth for 10 thousandths: 1 tenth, 2 hundredths, 16 thousandths."), ["Chart before and after the swap. Check: 100 + 20 + 16 = 136."],
+                "“After the exchange there are 16 thousandths.”", [PT("0.136")])),
+])
+_add(L, "exit", [
+    (None, _sup(_pt(243), ["Chart t | h | th: 2, 4, 3. Write each column as a fraction."], "“One part for each column.”", [PT("0.243")])),
+    (None, _sup(["Swap 1 hundredth counter for 10 thousandths.", "Put 7 thousandths beside them: 10 is more."], ["Thousandths grid: 1 box next to 7 thin parts."],
+                "“1 hundredth = 10 thousandths, more than 7 thousandths.”", [PT("0.01"), PT("0.007")])),
+])
+
+L["warm4_guides"] = [
+    _gd0(intro="In this box we multiply 7 × 7.", steps=["Think 7 groups of 7.", "5 sevens are 35. 2 sevens are 14.", "35 + 14 = 49."],
+         point="7 × 7 is 7 groups of 7: 5 groups and 2 groups make 35 + 14 = 49.", ell="Frame: “7 groups of 7 is 49.”",
+         tier2="Read down the 7 column of the multiplication chart to row 7.", watch="Writing 42 or 56. Response: “5 sevens and 2 sevens.”",
+         tools=[{"k": "multchart", "col": 7, "hit": [7, 7]}],
+         support=_sup(["Make 7 rows of 7 counters.", "Count 5 rows: 35. Then 2 rows: 14. 49."], ["Draw a 7 by 7 square array. Split it after 5 rows."],
+                      "“7 sevens is a square number: 49.”", [{"k": "array", "rows": 7, "cols": 7, "split": 5, "showTotal": True}])),
+    _gd0(intro="In this box we round 46,382 to the nearest 1,000.", steps=["Name the thousands: 46,000 and 47,000.", "Halfway: 46,500.", "46,382 is before halfway: 46,000."],
+         point="46,382 is between 46,000 and 47,000 and before halfway, so it is closer to 46,000.", ell="Frame: “46,382 is closer to 46,000.”",
+         tier2="Look at the hundreds digit: 3, less than 5.", watch="Writing 47,000 or 46,400. Response: “Before or after halfway?”",
+         tools=[{"k": "numberline", "from": 46000, "to": 47000, "step": 100, "marks": [46382, 46500]}],
+         support=_sup(["Tape floor line 46,000 to 47,000. Stand on 46,382.", "Halfway, 46,500, is still ahead: step back to 46,000."], ["Number line 46,000 to 47,000. Mark 46,500 and 46,382."],
+                      "“Before halfway, so it rounds to 46,000.”", [{"k": "numberline", "from": 46000, "to": 47000, "step": 100, "marks": [46382, 46500]}])),
+    _gd0(intro="In this box we compare 1/3 and 1/5.", steps=["Both have 1 part.", "Thirds: 3 equal parts. Fifths: 5 equal parts.", "Fewer parts are bigger: circle 1/3."],
+         point="The same whole cut into more equal parts gives smaller parts, so 1/3 is greater than 1/5.", ell="Frame: “1/3 is greater than 1/5.”",
+         tier2="Fraction strips: lay 1 third over 1 fifth.", watch="Circling 1/5 because 5 is bigger. Response: “Which part is bigger?”",
+         tools=[{"k": "fractionlines", "dens": [3, 5], "marks": ["1/3", "1/5"]}],
+         support=_sup(["Fold 2 same-size paper strips: one into 3, one into 5.", "Shade 1 part of each. Compare."], ["Draw 2 bars the same length: thirds and fifths. Shade 1 part of each."],
+                      "“More parts means smaller parts.”", [{"k": "fractionbar", "den": 3, "shaded": 1}, {"k": "fractionbar", "den": 5, "shaded": 1}])),
+    _gd0(intro="In this box we check if 48 is a multiple of 6.", steps=["Count in 6s: 6, 12 ... 48.", "8 sixes are 48.", "Circle Yes."],
+         point="A multiple of 6 is in the 6 times table: 6 × 8 = 48.", ell="Frame: “48 is a multiple of 6 because 6 × 8 = 48.”",
+         tier2="Read down the 6 column of the multiplication chart.", watch="Circling No. Response: “Count in 6s. Do you land on 48?”",
+         tools=[{"k": "multchart", "col": 6, "hit": [8, 6]}],
+         support=_sup(["Make towers of 6 cubes.", "Join 8 towers: 48 cubes."], ["Number line 0 to 48 in 6s. Count the jumps: 8."],
+                      "“48 is in the 6s, so it is a multiple of 6.”", [{"k": "numberline", "from": 0, "to": 48, "step": 6, "labels": "all", "marks": [48]}])),
+]

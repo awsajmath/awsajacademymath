@@ -77,3 +77,12 @@ Rendered lesson folders: took ours on conflict, then re-rendered each lesson who
 - 5 conflicting files: defs/g3_translate_on_a_grid.py + its rendered folder (4 files).
 - Warm-up box 4 (money): both sides had removed "QR 4.35"; took qw4's "35 dh + 50 dh" (its warm4_guide matches).
 - G3_Translate_on_a_grid re-rendered: audit 0 missing, check_decimals 0 FAIL, check_layout 0 FAIL.
+
+## qw7 round 3 (finisher PK/K/G4/G5)
+- 53 conflicting files, all rendered files in 14 folders (12 G4 from qw5's lessons, g5-reasoning-tasks,
+  g5-solve-problems-with-two-unknowns). No def conflicts; 73 defs merged cleanly.
+- Only def both sides touched: g4_multiply_by_10_100_and_1000 (qw7 changed one line back to PV(n)); kept
+  drafts-w09's version (PV(n.replace(",", ""))) since qw7 made no content change there.
+- check_decimals (calendar lessons, no args): 0 FAIL. Naming parked G4 lessons explicitly (thousandths,
+  percentages) still lists FAILs, as on drafts-w09 before the merge (qw7 lowered them); they are off the calendar.
+- audit 0 missing on all 72 qw7-changed lessons; the 14 conflicted lessons re-rendered, check_layout 0 FAIL.

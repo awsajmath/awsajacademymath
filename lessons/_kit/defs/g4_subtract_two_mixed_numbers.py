@@ -24,9 +24,9 @@ L = dict(
     warm4=[
         calc("6 × 7 =", "42", strand="Multiply", when="fluency"),
         calc("9 − 4 =", "5", strand="Subtract", when="fluency"),
-        dict(q=f'Complete.<div class="vis">{E(M(2, 1, 6), "−", (4, 6), "=", ("m", None, None, 6), fs=36)}</div>', a="1 3/6",
-             slide="2 1/6 − 4/6 = ___", strand="Mixed numbers", when="last week"),
-        calc("358 × 4 =", "1,432", strand="Multiply", when="last term"),
+        dict(q='A rectangle is 7 cm by 3 cm. Find the area.<p class="big"><span class="box"></span></p>', a="21 square cm",
+             slide="A rectangle is 7 cm by 3 cm. Find the area. ___", strand="Area", when="earlier grade"),
+        calc("58 × 4 =", "232", strand="Multiply", when="last term"),
     ],
     prereq=[
         calc("4 − 1 =", "3"),
@@ -62,12 +62,12 @@ L = dict(
         psub(M(2, 1, 4), M(1, 5, 8), stars=2, bars_=False),
         psub(M(4, 1, 3), M(1, 2, 3), stars=2, bars_=False, prompt="A bag has 4 1/3 kg of dog food. The dog eats 1 2/3 kg. Find how much is left."),
         psub(M(6, 1, 4), M(2, 3, 4), stars=3, bars_=False, **WORK,
-             prompt="A ribbon is 6 1/4 m long. Sam cuts off 2 3/4 m. Then he cuts off 1 2/4 m. Find how much is left.",
+             prompt="A ribbon is 6 1/4 m long. Sam cuts off 2 3/4 m. Then Sam cuts off 1 2/4 m. Find how much is left.",
              svg=E("box", "m", fs=34), a="6 1/4 − 2 3/4 = 3 2/4; 3 2/4 − 1 2/4 = 2 m"),
         dict(stars=3, prompt="Circle all that apply. Which subtractions break a whole?",
              svg=col(svg.side_by_side(E("A", " ", M(3, 1, 5), "−", M(1, 3, 5), fs=44), E("B", " ", M(4, 7, 8), "−", M(2, 3, 8), fs=44), gap=50),
                      svg.side_by_side(E("C", " ", M(5, 1, 4), "−", M(2, 1, 2), fs=44), E("D", " ", M(6, 5, 6), "−", M(1, 1, 3), fs=44), gap=50), gap=10), wide=True,
-             work=choices(["A", "B", "C", "D"]), a="A and C (1/5 &lt; 3/5; 1/4 = 1/4 &lt; 2/4)"),
+             work=choices(["A", "B", "C", "D"]), a="A and C (1/5 &lt; 3/5; 1/2 = 2/4 and 1/4 &lt; 2/4)"),
     ],
     exit=[
         psub(M(3, 3, 5), M(1, 8, 15), bars_=False),
@@ -83,7 +83,7 @@ L["guide"] = guide(
     dnm="check before subtracting the parts: is the first fraction big enough? If not, break 1 whole of the first number (2 2/8 = 1 10/8). Never take the parts in the wrong order (Kim).",
     model="Bars of the first number cut into the common denominator; cross out the second number: whole bars with an X, then the parts from the right.",
     avoid="Always changing to improper fractions (big numbers, more mistakes). Subtracting the denominators.",
-    strands=["multiply facts (fluency)", "subtract facts (fluency)", "subtract from a mixed number (last week)", "multiply 3 digits by 1 digit (last term)"],
+    strands=["multiply facts (fluency)", "subtract facts (fluency)", "area (earlier grade)", "multiply 2 digits by 1 digit (last term)"],
     checks=["4 − 1 = 3.", "7/8 − 1/4 = 5/8.", "Break a whole: 2 1/6 = 1 7/6."],
     gate="if students cannot break a whole in 2 1/6 − 4/6 (yesterday), run the TA pre-teach on bars before two mixed numbers.",
     vocab=[("mixed number", "a whole number and a fraction"), ("partition", "split a number into parts"), ("difference", "the answer to a subtraction")],
@@ -104,8 +104,8 @@ L["guide"] = guide(
     stems="“I subtract the wholes: ___. I subtract the parts: ___.” · “There are not enough ___, so I break 1 whole.”",
     support="Fraction strips (several wholes), the Mixed numbers tool, mini whiteboards, a multiplication chart.",
 )
-L["warm_guide"] = warm_guide(["multiply facts", "subtract facts", "subtract from a mixed number", "multiply 3 digits"],
-                             "Give a multiplication chart for box 1, fraction strips for box 3 and grid paper for box 4.")
+L["warm_guide"] = warm_guide(["multiply facts", "subtract facts", "area", "multiply 2 digits by 1 digit"],
+                             "Give a multiplication chart for box 1, squared paper for box 3 and grid paper for box 4.")
 L["learn_guide"] = learn_guide(
     intro="In this lesson we will subtract two mixed numbers.",
     point="3 4/5 − 1 1/5: wholes 3 − 1 = 2, parts 4/5 − 1/5 = 3/5, so 2 3/5. We can split the subtraction because 3 4/5 is 3 + 4/5 and 1 1/5 is 1 + 1/5.",
@@ -165,3 +165,127 @@ finish(L, {
         n_sub(M(3, 1, 4), M(2, 3, 4), you=False, reveals="Breaks a whole (CCSS test format): 2/4."),
     ],
 })
+
+
+# ---- 27 Nov (QA qw7): Visual / concrete support card on every problem, warm-up wording and tools (pre-loaded)
+from lessons import _gd as _gd0
+from defs._yb33 import calc as _mcalc, parts as _parts, ft as _ft, mt as _mt
+
+_DN = {2: "halves", 3: "thirds", 4: "quarters", 5: "fifths", 6: "sixths", 7: "sevenths", 8: "eighths", 9: "ninths", 10: "tenths",
+       11: "elevenths", 12: "twelfths", 14: "fourteenths", 15: "fifteenths", 16: "sixteenths"}
+
+
+def _sup(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _ms_tools(a, b):
+    """pre-loaded tools for a − b: the mixed number in the common denominator, a fraction bar, a number line marking a and the answer."""
+    r = _mcalc(a, b); D = r["D"]
+    w1 = _parts(a)[0]
+    res = _mt(r["W"], r["n"], D)
+    top = w1 + (1 if r["x"] else 0)
+    out = []
+    if D <= 12 and top <= 6:
+        out.append({"k": "mixedfrac", "whole": w1, "num": r["x"], "den": D, "shape": "square"})
+    out.append({"k": "fractionbar", "den": D, "shaded": w1 * D + r["x"], "bars": top})
+    lo = r["W"]
+    out.append({"k": "numberline", "from": lo, "to": max(top, lo + 1), "den": D, "marks": [_ft(a) if r["x"] else str(w1), res]})
+    return out
+
+
+def sup_sub(a, b, ctx=None):
+    """the Visual / concrete support card for a − b (a mixed, b whole / fraction / mixed), worked by partitioning."""
+    r = _mcalc(a, b); D = r["D"]
+    w1, n1, d1 = _parts(a); w2, n2, d2 = _parts(b)
+    A, B = _ft(a), _ft(b)
+    res = _mt(r["W"], r["n"], D)
+    nm = _DN.get(D, f"parts of {D}")
+    one = lambda k: ("half" if D == 2 else nm[:-1]) if k == 1 else nm
+    con = [f"Build {A} with fraction strips: {w1} whole strip{'s' if w1 != 1 else ''} and {n1}/{d1}." if n1 else f"Build {w1} whole strips."]
+    if n1 and d1 != D:
+        con.append(f"Lay {nm} under the {n1}/{d1}: {n1}/{d1} = {r['x']}/{D}.")
+    if n2 and d2 != D:
+        con.append(f"Change {n2}/{d2} too: {n2}/{d2} = {r['y']}/{D}.")
+    if isinstance(b, int):
+        con.append(f"Take away {b} whole strip{'s' if b > 1 else ''}. The {n1}/{d1} stays.")
+        say = f"“We take wholes, so only the wholes change. {A} − {b} = {res}.”"
+    elif r["brk"]:
+        con.append(f"Not enough {nm} to take {r['y']} {one(r['y'])}. Swap 1 whole strip for {D} {nm}: {w1 - 1} whole{'s' if w1 - 1 != 1 else ''} and {r['x'] + D}/{D}.")
+        con.append((f"Take away {w2} whole strip{'s' if w2 > 1 else ''} and {r['y']} {one(r['y'])}." if w2 else f"Take away {r['y']} {one(r['y'])}."))
+        say = f"“There are not enough {nm}, so I break 1 whole into {D} {nm}.”"
+    else:
+        con.append((f"Take away {w2} whole strip{'s' if w2 > 1 else ''}, then {r['y']} {one(r['y'])}." if w2 else f"Take away {r['y']} {one(r['y'])}. The {w1} whole{'s' if w1 != 1 else ''} stay."))
+        say = (f"“Wholes from wholes, {nm} from {nm}.”" if w2 else f"“We take {nm}, so the wholes stay the same.”")
+    con.append(f"Count what is left: {res}.")
+    top = w1 + (1 if r["x"] else 0)
+    vis = [f"Draw {top} bar{'s' if top > 1 else ''}, each cut into {D} equal parts. Shade {A}.",
+           (f"Cross out {b} whole bar{'s' if b > 1 else ''}." if isinstance(b, int) else f"Cross out {B} from the right{' (cross into the next whole)' if r['brk'] else ''}."),
+           f"Or: a number line from {r['W']} to {max(top, r['W'] + 1)} in {nm}. Start at {A} and jump back {B} to {res}."]
+    if ctx: con.insert(0, ctx)
+    return _sup(con, vis, say, _ms_tools(a, b))
+
+
+def _add_support(L, sup):
+    for sec, lst in sup.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, s in zip(L[sec], lst):
+            p["guide"] = p.get("guide", "") + _gd0(support=s)
+
+FB = lambda den, sh, nb=None: dict({"k": "fractionbar", "den": den, "shaded": sh}, **({"bars": nb} if nb else {}))
+_add_support(L, {
+    "prereq": [
+        _sup(["Lay 4 whole strips.", "Take 1 away.", "Count: 3 wholes."], ["Number line 0 to 5. Start at 4, jump back 1."],
+             "“4 wholes take away 1 whole is 3 wholes.”", [{"k": "numberline", "from": 0, "to": 5, "marks": [4, 3], "jumps": [[4, 3, "−1"]]}]),
+        _sup(["Lay 7 eighth strips.", "Lay 1/4 above eighths: it matches 2 eighths.", "Take 2 eighths away: 5 eighths."],
+             ["Draw a bar in quarters and one in eighths.", "Shade 7/8. Cross out 2/8 (= 1/4)."],
+             "“Same-size parts first. 1/4 = 2/8.”", [tools_fl([4, 8], marks=["7/8", "1/4"]), FB(8, 7)]),
+        _sup(["Lay 2 whole strips and 1 sixth.", "Swap 1 whole strip for 6 sixths.", "Now 1 whole and 7 sixths: 1 7/6."],
+             ["Draw 2 bars in sixths. Shade 2 1/6.", "Ring 1 whole bar and the 1/6: 7 sixths."],
+             "“1 whole is 6 sixths. The amount does not change.”", [tools_mx(2, 1, 6), FB(6, 13, 3)]),
+    ],
+    "ido": [sup_sub(M(4, 2, 3), M(1, 4, 9)), sup_sub(M(5, 9, 14), M(3, 2, 7)), sup_sub(M(3, 1, 4), M(1, 5, 8))],
+    "wedo": [sup_sub(M(4, 5, 6), M(2, 1, 6)), sup_sub(M(2, 1, 2), M(1, 1, 6)),
+             sup_sub(M(4, 3, 7), M(2, 11, 14), ctx="Kim took 6/14 from 11/14. Build it to see why that is wrong."), sup_sub(M(3, 1, 3), M(1, 2, 3))],
+    "youdo": [sup_sub(M(5, 7, 8), M(2, 3, 8)), sup_sub(M(4, 4, 5), M(1, 1, 5)), sup_sub(M(3, 5, 6), M(1, 1, 6)), sup_sub(M(6, 3, 4), M(2, 1, 8)),
+              sup_sub(M(2, 1, 4), M(1, 5, 8)), sup_sub(M(4, 1, 3), M(1, 2, 3), ctx="Use bag drawings: each whole is 1 kg."),
+              _sup(["Lay 6 whole strips and 1 quarter for 6 1/4 m.", "Cut 1: not enough quarters to take 3. Swap 1 whole for 4 quarters: 5 5/4. Take 2 3/4: 3 2/4.",
+                    "Cut 2: take 1 whole and 2 quarters: 2."],
+                   ["Draw 7 bars in quarters. Shade 6 1/4.", "Cross out 2 3/4, then 1 2/4.", "Number line 2 to 7 in quarters: jump back 2 3/4, then 1 2/4."],
+                   "“One cut at a time. 2 m is left.”", [{"k": "numberline", "from": 2, "to": 7, "den": 4, "marks": ["6 1/4", "3 2/4", "2"]}, FB(4, 25, 7)]),
+              _sup(["For each one, lay strips for the 2 fraction parts in the same denominator.", "Is the first part smaller than the part we take? Then we break a whole.",
+                    "A: 1/5 and 3/5. C: 1/4 and 2/4 (1/2 = 2/4)."],
+                   ["Draw 2 short bars for each pair. Shade both fraction parts.", "Ring the pairs where the first is shorter: A and C."],
+                   "“Compare the fraction parts. Less than what we take? Break a whole.”", [tools_fl([4, 5], marks=["1/5", "3/5", "1/4", "2/4"]), tools_fl([3, 6, 8], marks=["5/6", "1/3", "7/8", "3/8"])])],
+    "exit": [sup_sub(M(3, 3, 5), M(1, 8, 15)), sup_sub(M(3, 1, 4), M(2, 3, 4))],
+})
+
+L["warm4_guides"] = [
+    _gd0(intro="In this box we multiply 6 × 7.", steps=["Think 6 groups of 7.", "5 sevens are 35.", "1 more seven: 42."],
+         point="6 × 7 is 6 groups of 7: 5 sevens are 35 and 1 more seven makes 42.", ell="Frame: “6 groups of 7 is 42.”",
+         tier2="Use the multiplication chart: read down the 7 column to row 6.", watch="Writing 48 or 36. Response: “Count 6 groups of 7.”",
+         tools=[{"k": "multchart", "col": 7, "hit": [6, 7]}, {"k": "array", "rows": 6, "cols": 7, "showTotal": True}],
+         support=_sup(["Make 6 rows of 7 counters.", "Count 5 rows: 35. Add the last row: 42."], ["Draw a 6 by 7 array. Split it after 5 rows."],
+                      "“5 sevens and 1 more seven.”", [{"k": "array", "rows": 6, "cols": 7, "split": 5, "showTotal": True}])),
+    _gd0(intro="In this box we subtract 9 − 4.", steps=["Start at 9.", "Count back 4: 8, 7, 6, 5.", "Write 5."],
+         point="Subtracting finds what is left: 4 + 5 = 9, so 9 − 4 = 5.", ell="Frame: “9 take away 4 is 5.”",
+         tier2="Use a ten frame with 9 counters.", watch="Writing 13 (added). Response: “Point to the sign: take away.”",
+         tools=[{"k": "tenframe", "count": 9}, {"k": "numberline", "from": 0, "to": 10, "marks": [9, 5], "jumps": [[9, 5, "−4"]]}],
+         support=_sup(["Put 9 counters on a ten frame.", "Take 4 away. Count: 5."], ["Number line 0 to 10. Jump back 4 from 9."],
+                      "“4 and 5 make 9, so 9 − 4 = 5.”", [{"k": "tenframe", "count": 9}])),
+    _gd0(intro="In this box we find the area of a rectangle.", steps=["The rectangle is 7 cm by 3 cm.", "3 rows of 7 squares.", "7 × 3 = 21 square cm."],
+         point="Area is the number of unit squares that cover the shape: 3 rows of 7 is 21 squares.", ell="Frame: “The area is 21 square cm.”",
+         tier2="Draw it on squared paper and count the squares.", watch="Writing 20 (the perimeter) or 10. Response: “Count the squares inside.”",
+         tools=[{"k": "array", "rows": 3, "cols": 7, "showTotal": True}, {"k": "grid", "cols": 7, "rows": 3}],
+         support=_sup(["Cover a 7 by 3 rectangle with square tiles.", "Count the rows: 3 rows of 7."], ["Draw it on squared paper. Count: 21 squares."],
+                      "“Area counts the squares inside.”", [{"k": "grid", "cols": 7, "rows": 3}])),
+    _gd0(intro="In this box we multiply 58 × 4.", steps=["Tens: 50 × 4 = 200.", "Ones: 8 × 4 = 32.", "200 + 32 = 232."],
+         point="58 is 5 tens and 8 ones. 4 groups of 5 tens is 20 tens, and 4 groups of 8 is 32: 232.", ell="Frame: “4 groups of 58 is 232.”",
+         tier2="Base 10: build 58 four times.", watch="Writing 202 (no regrouping). Response: “32 ones: regroup 3 tens.”",
+         tools=[{"k": "column", "op": "x", "a": 58, "b": 4}, {"k": "array", "rows": 4, "cols": 58, "split": 50, "showTotal": True}],
+         support=_sup(["Build 58 four times with base 10.", "Count the tens: 20 tens = 200. The ones: 32.", "200 + 32 = 232."],
+                      ["Area model: 4 by 50 and 4 by 8.", "200 + 32 = 232."],
+                      "“Multiply the tens, then the ones, then add.”", [{"k": "array", "rows": 4, "cols": 58, "split": 50, "showTotal": True}])),
+]

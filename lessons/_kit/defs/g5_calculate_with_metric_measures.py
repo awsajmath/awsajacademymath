@@ -14,7 +14,7 @@ COL = lambda op, a, b: {"k": "column", "op": op, "a": a, "b": b}
 
 WARM4 = [
     calc("9 × 7 =", "63", "Multiply facts", "fluency"),
-    Wm(big("2.5 km = {B} m"), "2,500 m", "2.5 km = ___ m", "Convert units", "last week"),
+    calc("3,265 + 1,948 =", "5,213", "Add", "last week"),
     Wm(big(f"{sf(1, 4)} of 1,000 = {{B}}"), "250", "1 fourth of 1,000 = ___", "Fraction of an amount", "last month"),
     calc("1,704 ÷ 4 =", "426", "Divide", "last term"),
 ]
@@ -81,7 +81,7 @@ L = dict(
     ],
 )
 L["student_intro"] = "In this lesson we will solve word problems with metric measures."
-finish_warm(L, WARM4, "Multiplication chart for box 1; the conversion ladder for box 2; a 1 L jug or 1,000 counters in 4 groups for box 3; grid paper for box 4.")
+finish_warm(L, WARM4, "Multiplication chart for box 1; grid paper for box 2; a 1 L jug or 1,000 counters in 4 groups for box 3; grid paper for box 4.")
 
 L["guide_src"] = "Guide D · WRM Y6 · Autumn · Block 5 · Step 3 · Calculate with metric measures"
 L["guide_url"] = ""
@@ -90,7 +90,7 @@ L["guide"] = guide(
     dnm="convert first (usually to the smaller unit). A fraction of a unit is a friendly number: 1 fourth of a liter = 250 mL. Answer in the unit the question asks for.",
     model="A bar model: equal parts for × and ÷, a part-whole bar for + and −.",
     avoid="Calculating with mixed units (2 kg − 500 g = 1.5 is not 1,500). Writing a number sentence before drawing the problem.",
-    strands=["multiply facts (fluency)", "convert units (last week)", "fraction of an amount (last month)", "divide (last term)"],
+    strands=["multiply facts (fluency)", "add (last week)", "fraction of an amount (last month)", "divide (last term)"],
     checks=["1.5 km = 1,500 m.", "2,400 g = 2.4 kg.", "1 half of a liter = 500 mL."],
     gate="if the conversions from the last lesson are not secure, start with the ladder and the facts (1 kg = 1,000 g) before word problems.",
     vocab=[("convert", "change a measure to another unit"), ("total", "all the parts added together"), ("bar model", "bars that show the parts and the whole")],
@@ -185,3 +185,103 @@ attach(L, {
 })
 big_boxes(L)
 finish(L)
+
+
+# ---- 27 Nov (QA qw7): Visual / concrete support card on every problem, warm-up wording and tools (pre-loaded)
+from lessons import _gd as _gd0
+
+
+def _sup(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _add_support(L, sup):
+    for sec, lst in sup.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, s_ in zip(L[sec], lst):
+            p["guide"] = p.get("guide", "") + _gd0(support=s_)
+
+
+SAME = "“Same unit first. Then the bar shows what to do.”"
+_add_support(L, {
+    "prereq": [
+        _sup(["Show a card “1,000 m” for 1 km and a card “500 m” for 0.5 km.", "1,000 + 500 = 1,500 m."], ["Double number line: km 0, 1, 1.5 under m 0, 1,000, 1,500."],
+             "“1 km is 1,000 m, so 1.5 km is 1,500 m.”", [CV("km-m", [1, 1.5, 2])]),
+        _sup(["Put 2 kg weights and 4 weights of 100 g on a scale.", "4 hundred grams is 4 tenths of a kg: 2.4 kg."], ["Double number line: g 0, 1,000, 2,000, 2,400 over kg 0, 1, 2, 2.4."],
+             "“1,000 g make 1 kg. 2,400 g is 2 kg and 400 g.”", [CV("kg-g", [1, 2, 2.4])]),
+        _sup(["Fill a 1 L jug to the half line.", "Read the mL scale: 500 mL."], ["Bar of 1,000 mL split into 2 equal parts: 500 each."],
+             "“Half of 1,000 mL is 500 mL.”", [{"k": "jug", "value": 500, "max": 1000, "step": 100, "unit": "mL"}]),
+    ],
+    "ido": [
+        _sup(["Lay 3 strips, each labeled 400 m, end to end.", "Count in 400s: 400, 800, 1,200 m.", "1,000 m is 1 km: 1,200 m = 1.2 km."], ["Bar model: 3 equal parts of 400 m.", "Double number line m and km: 1,200 m under 1.2 km."],
+             "“3 equal laps: multiply. Then change to km.”", [BM(mode="equal", groups=3, each=400, unit="m", total="?", answer=1200), CV("km-m", [1, 1.2])]),
+        _sup(["Put 4 parcels of 426 g (or 4 bags of rice) on a scale.", "4 × 426 = 1,704 g.", "1,000 g is 1 kg: 1.704 kg."], ["Bar model: 4 equal parts of 426 g.", "Place value chart: 1,704 g is 1 kg and 704 g."],
+             "“4 equal parcels: multiply. Then 1,000 g make 1 kg.”", [BM(mode="equal", groups=4, each=426, unit="g", total="?", answer=1704), COL("x", "426", "4")]),
+    ],
+    "wedo": [
+        _sup(["Fill a 2 L bottle (2,000 mL). Pour out 200 mL.", "Share 1,800 mL into 6 cups with a measuring jug.", "Each cup: 300 mL."], ["Bar: 2,000 mL = 200 + rest.", "Rest 1,800 split into 6 equal parts: 300."],
+             SAME, [BM(mode="partwhole", whole=2000, parts=[200, "?"], unit="mL", answer=1800), BM(mode="share", total=1800, groups=6, each="?", answer=300, unit="mL")]),
+        _sup(["Fill a 1 L jug. Pour out 250 mL, then 500 mL.", "Read the jug: 250 mL left."], ["Bar of 1,000 mL: 250, 500 and ?", "1,000 − 250 − 500 = 250."],
+             SAME, [BM(mode="partwhole", whole=1000, parts=[250, 500, "?"], unit="mL", answer=250), {"k": "jug", "value": 250, "max": 1000, "step": 250, "unit": "mL"}]),
+        _sup(["Cut 3 paper strips 76 cm long. Lay them end to end.", "Measure with a meter stick: 228 cm.", "100 cm make 1 m: 2.28 m."], ["Bar: 3 equal parts of 76 cm.", "228 cm = 2 m and 28 cm = 2.28 m."],
+             "“3 times as long: 3 equal bars.”", [BM(mode="equal", groups=3, each=76, unit="cm", total="?", answer=228), {"k": "ruler", "unit": "cm", "length": 30}]),
+        _sup(["Use a meter stick: 1.5 m + 50 cm reaches 2 m.", "Use a scale: 2 kg − 500 g = 1,500 g.", "Use jugs: 3 L + 200 mL = 3,200 mL, not 203."], ["Change each to one unit on a double number line.", "Then check each sentence."],
+             SAME, [CV("l-ml", [3, 3.2]), CV("kg-g", [1.5, 2]), CV("m-cm", [1.5, 2])]),
+    ],
+    "youdo": [
+        _sup(["Put 3 bags of 1 kg rice on a scale: 3,000 g.", "Take out 500 g. 2,500 g left."], ["Bar: 3,000 g = 500 + ?", "3,000 − 500 = 2,500."],
+             SAME, [BM(mode="partwhole", whole=3000, parts=[500, "?"], unit="g", answer=2500), CV("kg-g", [1, 3])]),
+        _sup(["Fill 3 jugs to 1.5 L (1,500 mL) each.", "1,500 + 1,500 + 1,500 = 4,500 mL."], ["Bar: 3 equal parts of 1,500 mL."],
+             SAME, [BM(mode="equal", groups=3, each=1500, unit="mL", total="?", answer=4500), CV("l-ml", [1, 1.5])]),
+        _sup(["Lay 8 strips, each 25 m, end to end.", "Count in 25s: 25, 50, ... 200 m."], ["Bar: 8 equal parts of 25 m.", "4 lengths are 100 m, 8 are 200 m."],
+             "“The same length 8 times: multiply.”", [BM(mode="equal", groups=8, each=25, unit="m", total="?", answer=200)]),
+        _sup(["Make 12 bags of 350 g: 10 bags are 3,500 g, 2 bags are 700 g.", "3,500 + 700 = 4,200 g = 4.2 kg."], ["Bar: 12 equal parts of 350 g.", "Double number line g and kg: 4,200 g = 4.2 kg."],
+             "“12 equal bags: multiply. Then 1,000 g make 1 kg.”", [BM(mode="equal", groups=12, each=350, unit="g", total="?", answer=4200), COL("x", "350", "12")]),
+        _sup(["Split a 1 L jug into 4 equal parts: 250 mL each.", "Pour 220 mL and 250 mL into one jug: 470 mL."], ["Bar: 220 and 250 make ?", "220 + 250 = 470."],
+             "“1 fourth of 1,000 mL is 250 mL.”", [{"k": "jug", "value": 250, "max": 1000, "step": 250, "unit": "mL"}, BM(mode="partwhole", whole="?", parts=[220, 250], unit="mL", answer=470)]),
+        _sup(["Put 1.2 kg (1,200 g) and 800 g on a scale.", "1,200 + 800 = 2,000 g = 2 kg."], ["Bar: 1,200 g and 800 g make ?", "2,000 g = 2 kg."],
+             SAME, [CV("kg-g", [1.2, 2]), BM(mode="partwhole", whole="?", parts=[1200, 800], unit="g", answer=2000)]),
+        _sup(["The scale shows Jack and the suitcase: 47.2 kg.", "Take away Jack: 34.5 kg.", "The suitcase is the part left: 12.7 kg."], ["Bar: whole 47.2 kg = 34.5 kg (Jack) + ? (suitcase).", "Count on from 34.5 to 47.2: 0.5, 12, 0.2 = 12.7."],
+             "“The scale shows the whole. Jack is one part.”", [BM(mode="partwhole", whole=47.2, parts=[34.5, "?"], unit="kg", answer=12.7), COL("-", "47.2", "34.5")]),
+        _sup(["Make 3 groups of 8 paper cupcakes: 24.", "Each group needs 120 g of flour: 3 × 120 = 360 g.", "360 g = 0.36 kg."], ["Ratio table: 8 cupcakes 120 g, 24 cupcakes 360 g.", "Bar: 3 equal parts of 120 g."],
+             "“24 is 3 times 8, so the flour is 3 times too.”", [BM(mode="equal", groups=3, each=120, unit="g", total="?", answer=360), CV("kg-g", [0.36, 1])]),
+    ],
+    "exit": [
+        _sup(["Put 3 parcels of 440 g on a scale: 1,320 g.", "1,000 g make 1 kg: 1.32 kg."], ["Bar: 3 equal parts of 440 g.", "1,320 g = 1 kg and 320 g."],
+             "“Multiply, then change to kg.”", [BM(mode="equal", groups=3, each=440, unit="g", total="?", answer=1320), CV("kg-g", [1, 1.32])]),
+        _sup(["Cut a 296 cm ribbon. Measure 175 cm (1.75 m) and cut it off.", "Measure the rest: 121 cm."], ["Bar: 296 cm = 175 cm + ?", "296 − 175 = 121."],
+             SAME, [BM(mode="partwhole", whole=296, parts=[175, "?"], unit="cm", answer=121), CV("m-cm", [1, 1.75])]),
+    ],
+})
+
+L["warm4_guides"] = [
+    _gd0(intro="In this box we multiply 9 × 7.", steps=["Find 10 × 7 = 70.", "Take away 1 seven: 63.", "Write 63."],
+         point="9 × 7 is 1 group of 7 less than 10 × 7.", ell="Frame: “9 times 7 is 63.”",
+         tier2="Multiplication chart: read down the 9s column to 7.", watch="Writing 56 or 72. Response: “10 sevens take away 1 seven.”",
+         tools=[{"k": "multchart", "col": 9, "row": 7}, {"k": "array", "rows": 9, "cols": 7, "showTotal": True}],
+         support=_sup(["Make 10 rows of 7 counters: 70.", "Take away 1 row: 63."], ["Draw a 9 by 7 array.", "70 − 7 = 63."],
+                      "“9 sevens is 1 seven less than 10 sevens.”", [{"k": "array", "rows": 9, "cols": 7, "showTotal": True}])),
+    _gd0(intro="In this box we add 3,265 + 1,948.", steps=["Ones: 5 + 8 = 13. Write 3, exchange 1 ten.", "Tens: 6 + 4 + 1 = 11. Write 1, exchange.", "Hundreds: 2 + 9 + 1 = 12. Write 2, exchange.", "Thousands: 3 + 1 + 1 = 5. Write 5,213."],
+         point="Add one place at a time; 10 of one place make 1 of the next.", ell="Frame: “13 ones: I exchange 10 ones for 1 ten.”",
+         tier2="Grid paper with Th H T O headers.", watch="Writing 4,1113. Response: “One digit per column. Exchange the 10.”",
+         tools=[COL("+", "3,265", "1,948")],
+         support=_sup(["Build 3,265 and 1,948 with place value counters.", "Join each column. Exchange 10 for 1 when you can.", "Read 5,213."],
+                      ["Column method on grid paper, ones first."], "“10 ones make 1 ten. 10 tens make 1 hundred.”",
+                      [{"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": "3,265"}, COL("+", "3,265", "1,948")])),
+    _gd0(intro="In this box we find 1 fourth of 1,000.", steps=["Share 1,000 into 4 equal parts.", "1,000 ÷ 4 = 250.", "Write 250."],
+         point="1 fourth is 1 of 4 equal parts: 1,000 ÷ 4 = 250.", ell="Frame: “1 fourth of 1,000 is 250.”",
+         tier2="Half of 1,000 is 500; half again is 250.", watch="Writing 4,000 or 400. Response: “Fourths are 4 equal parts: divide.”",
+         tools=[BM(mode="share", total=1000, groups=4, each="?", answer=250)],
+         support=_sup(["Fill a 1 L (1,000 mL) jug. Pour it equally into 4 cups.", "Each cup: 250 mL."], ["Bar of 1,000 in 4 equal parts.", "Halve, then halve again: 500, 250."],
+                      "“A fourth is 1 of 4 equal parts.”", [BM(mode="share", total=1000, groups=4, each="?", answer=250), {"k": "jug", "value": 250, "max": 1000, "step": 250, "unit": "mL"}])),
+    _gd0(intro="In this box we divide 1,704 by 4.", steps=["17 hundreds ÷ 4 = 4 hundreds, 1 hundred left.", "10 tens ÷ 4 = 2 tens, 2 tens left.", "24 ones ÷ 4 = 6. Write 426."],
+         point="Share each place into 4 equal groups; exchange what is left into the next place.", ell="Frame: “1,704 shared into 4 is 426.”",
+         tier2="Place value counters shared into 4 rows.", watch="Writing 416 or 4,026. Response: “Exchange what is left.”",
+         tools=[{"k": "column", "op": "÷", "a": "1,704", "b": 4, "layout": "short"}],
+         support=_sup(["Build 1,704 with counters. Exchange 1 thousand for 10 hundreds: 17 hundreds.", "Share into 4 groups, exchanging what is left.", "Each group: 426."],
+                      ["Bar model: 1,704 in 4 equal parts.", "Each part: 426."], "“Share each place equally. Exchange what is left.”",
+                      [BM(mode="share", total=1704, groups=4, each="?", answer=426)])),
+]
+for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g

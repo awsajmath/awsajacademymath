@@ -24,8 +24,8 @@ L = dict(
         calc("7 × 8 =", "56", strand="Multiply", when="fluency"),
         dict(q=f'Circle the multiples of 6.{choices(["12", "16", "24", "33"])}', a="12 and 24", slide="Circle the multiples of 6: 12, 16, 24, 33.",
              strand="Multiples", when="last month"),
-        dict(q=f'Complete.<div class="vis">{E(M(1, 1, 4), "+", M(2, 2, 4), "=", ("m", None, None, 4), fs=36)}</div>', a="3 3/4",
-             slide="1 1/4 + 2 2/4 = ___", strand="Mixed numbers", when="last week"),
+        dict(q='How many minutes from 3:40 to 4:15?<p class="big"><span class="box"></span></p>', a="35",
+             slide="How many minutes from 3:40 to 4:15? ___", strand="Time", when="earlier grade"),
         dict(q='Round 6,482 to the nearest 1,000.<p class="big">6,482 ≈ <span class="box"></span></p>', a="6,000",
              slide="Round 6,482 to the nearest 1,000.", strand="Rounding", when="last term"),
     ],
@@ -63,14 +63,14 @@ L = dict(
         psub(M(2, 3, 10), (4, 5), stars=2, bars_=False, prompt="A jug has 2 3/10 l of juice. Omar pours out 4/5 l. Find how much is left."),
         psub(M(6, 1, 3), (5, 9), stars=2, bars_=False),
         psub(M(4, 1, 6), (5, 6), stars=3, bars_=False, **WORK,
-             prompt="Noor has 4 1/6 kg of flour. She uses 5/6 kg. Then she uses 1/3 kg. Find how much is left.",
+             prompt="Noor has 4 1/6 kg of flour. Noor uses 5/6 kg. Then Noor uses 1/3 kg. Find how much is left.",
              svg=E("box", "kg", fs=34), a="4 1/6 − 5/6 = 3 2/6; 1/3 = 2/6; 3 2/6 − 2/6 = 3 kg"),
         dict(stars=3, prompt="True or false? 5 1/8 − 3/8 is more than 5. Explain why.", svg=E(M(5, 1, 8), "−", (3, 8), fs=44),
              work=choices(["True", "False"]) + explain("It is not, because"), a="False. 3/8 is more than 1/8, so we break a whole: 4 6/8, less than 5."),
     ],
     exit=[
         psub(M(3, 1, 5), (4, 5), bars_=False),
-        psub(M(3, 1, 4), (7, 8), bars_=False, prompt="Aisha has 3 1/4 bags of sugar. She uses 7/8 of a bag. Find how much is left."),
+        psub(M(3, 1, 4), (7, 8), bars_=False, prompt="Aisha has 3 1/4 bags of sugar. Aisha uses 7/8 of a bag. Find how much is left."),
     ],
 )
 markall(L)
@@ -82,7 +82,7 @@ L["guide"] = guide(
     dnm="compare the parts first (after the same denominator). Never take the small fraction from the big one the wrong way round (3 1/5 − 4/5 is not 3 3/5).",
     model="Bars cut into the common denominator: cross out the parts in the fraction bar, then keep crossing into the next whole. Improper fractions as a second method.",
     avoid="Subtracting the numerators and the denominators. Skipping the same denominator. Teaching two methods at once if one is not secure.",
-    strands=["multiply facts (fluency)", "multiples (last month)", "add mixed numbers (last week)", "rounding (last term)"],
+    strands=["multiply facts (fluency)", "multiples (last month)", "time (earlier grade)", "rounding (last term)"],
     checks=["1 = 5/5.", "4 = 12/3.", "Same denominator first: 2/3 − 1/6 = 3/6."],
     gate="if students cannot change 1 whole into fifths or twelfths, they cannot break the whole. Run the TA pre-teach (2 1/3 − 2/9 on bars) first.",
     vocab=[("partition", "split a number into parts"), ("denominator", "the equal parts in 1 whole"), ("mixed number", "a whole number and a fraction")],
@@ -104,8 +104,8 @@ L["guide"] = guide(
     stems="“There are not enough ___ to subtract, so I break 1 whole into ___ parts.” · “1 whole = ___/___.”",
     support="Fraction strips (several wholes), the Mixed numbers tool, mini whiteboards, a multiplication chart.",
 )
-L["warm_guide"] = warm_guide(["multiply facts", "multiples", "add mixed numbers", "rounding"],
-                             "Give a multiplication chart for boxes 1 and 2, fraction strips for box 3 and a number line in thousands for box 4.")
+L["warm_guide"] = warm_guide(["multiply facts", "multiples", "time", "rounding"],
+                             "Give a multiplication chart for boxes 1 and 2, a clock for box 3 and a number line in thousands for box 4.")
 L["learn_guide"] = learn_guide(
     intro="In this lesson we will break 1 whole into parts when there are not enough parts to subtract.",
     point="2 1/4 has only 1 quarter in its fraction part. To take 3/4, break 1 whole into 4 quarters: 2 1/4 = 1 5/4. Now 5/4 − 3/4 = 2/4, so 1 2/4. The value did not change: we only renamed it.",
@@ -172,3 +172,131 @@ finish(L, {
         n_sub(M(3, 1, 4), (7, 8), you=False, intro="We find how much sugar Aisha has left.", reveals="Same denominator first, then breaks the whole in a problem."),
     ],
 })
+
+
+# ---- 27 Nov (QA qw7): Visual / concrete support card on every problem, warm-up wording and tools (pre-loaded)
+from lessons import _gd as _gd0
+from defs._yb33 import calc as _mcalc, parts as _parts, ft as _ft, mt as _mt
+
+_DN = {2: "halves", 3: "thirds", 4: "quarters", 5: "fifths", 6: "sixths", 7: "sevenths", 8: "eighths", 9: "ninths", 10: "tenths",
+       11: "elevenths", 12: "twelfths", 14: "fourteenths", 15: "fifteenths", 16: "sixteenths"}
+
+
+def _sup(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _ms_tools(a, b):
+    """pre-loaded tools for a − b: the mixed number in the common denominator, a fraction bar, a number line marking a and the answer."""
+    r = _mcalc(a, b); D = r["D"]
+    w1 = _parts(a)[0]
+    res = _mt(r["W"], r["n"], D)
+    top = w1 + (1 if r["x"] else 0)
+    out = []
+    if D <= 12 and top <= 6:
+        out.append({"k": "mixedfrac", "whole": w1, "num": r["x"], "den": D, "shape": "square"})
+    out.append({"k": "fractionbar", "den": D, "shaded": w1 * D + r["x"], "bars": top})
+    lo = r["W"]
+    out.append({"k": "numberline", "from": lo, "to": max(top, lo + 1), "den": D, "marks": [_ft(a) if r["x"] else str(w1), res]})
+    return out
+
+
+def sup_sub(a, b, ctx=None):
+    """the Visual / concrete support card for a − b (a mixed, b whole / fraction / mixed), worked by partitioning."""
+    r = _mcalc(a, b); D = r["D"]
+    w1, n1, d1 = _parts(a); w2, n2, d2 = _parts(b)
+    A, B = _ft(a), _ft(b)
+    res = _mt(r["W"], r["n"], D)
+    nm = _DN.get(D, f"parts of {D}")
+    one = lambda k: ("half" if D == 2 else nm[:-1]) if k == 1 else nm
+    con = [f"Build {A} with fraction strips: {w1} whole strip{'s' if w1 != 1 else ''} and {n1}/{d1}." if n1 else f"Build {w1} whole strips."]
+    if n1 and d1 != D:
+        con.append(f"Lay {nm} under the {n1}/{d1}: {n1}/{d1} = {r['x']}/{D}.")
+    if n2 and d2 != D:
+        con.append(f"Change {n2}/{d2} too: {n2}/{d2} = {r['y']}/{D}.")
+    if isinstance(b, int):
+        con.append(f"Take away {b} whole strip{'s' if b > 1 else ''}. The {n1}/{d1} stays.")
+        say = f"“We take wholes, so only the wholes change. {A} − {b} = {res}.”"
+    elif r["brk"]:
+        con.append(f"Not enough {nm} to take {r['y']} {one(r['y'])}. Swap 1 whole strip for {D} {nm}: {w1 - 1} whole{'s' if w1 - 1 != 1 else ''} and {r['x'] + D}/{D}.")
+        con.append((f"Take away {w2} whole strip{'s' if w2 > 1 else ''} and {r['y']} {one(r['y'])}." if w2 else f"Take away {r['y']} {one(r['y'])}."))
+        say = f"“There are not enough {nm}, so I break 1 whole into {D} {nm}.”"
+    else:
+        con.append((f"Take away {w2} whole strip{'s' if w2 > 1 else ''}, then {r['y']} {one(r['y'])}." if w2 else f"Take away {r['y']} {one(r['y'])}. The {w1} whole{'s' if w1 != 1 else ''} stay."))
+        say = (f"“Wholes from wholes, {nm} from {nm}.”" if w2 else f"“We take {nm}, so the wholes stay the same.”")
+    con.append(f"Count what is left: {res}.")
+    top = w1 + (1 if r["x"] else 0)
+    vis = [f"Draw {top} bar{'s' if top > 1 else ''}, each cut into {D} equal parts. Shade {A}.",
+           (f"Cross out {b} whole bar{'s' if b > 1 else ''}." if isinstance(b, int) else f"Cross out {B} from the right{' (cross into the next whole)' if r['brk'] else ''}."),
+           f"Or: a number line from {r['W']} to {max(top, r['W'] + 1)} in {nm}. Start at {A} and jump back {B} to {res}."]
+    if ctx: con.insert(0, ctx)
+    return _sup(con, vis, say, _ms_tools(a, b))
+
+
+def _add_support(L, sup):
+    for sec, lst in sup.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, s in zip(L[sec], lst):
+            p["guide"] = p.get("guide", "") + _gd0(support=s)
+
+FB = lambda den, sh, nb=None: dict({"k": "fractionbar", "den": den, "shaded": sh}, **({"bars": nb} if nb else {}))
+_add_support(L, {
+    "prereq": [
+        _sup(["Take 1 whole strip.", "Lay fifth strips under it until they match.", "Count the fifths: 5."],
+             ["Draw 1 bar. Cut it into 5 equal parts.", "Count the parts: 5/5."],
+             "“1 whole cut into 5 equal parts is 5 fifths.”", [FB(5, 5), {"k": "numberline", "from": 0, "to": 1, "den": 5, "marks": ["5/5"]}]),
+        _sup(["Lay 4 whole strips.", "Lay 3 third strips under each one.", "Count all the thirds: 3, 6, 9, 12."],
+             ["Draw 4 bars, each cut into 3 equal parts.", "Count in 3s: 12 thirds."],
+             "“Each whole is 3 thirds. 4 wholes are 12 thirds.”", [FB(3, 12, 4), {"k": "numberline", "from": 0, "to": 4, "den": 3, "marks": ["12/3"]}]),
+        _sup(["Lay 2 third strips.", "Lay sixth strips under them: 4 sixths.", "Take 1 sixth away: 3 sixths."],
+             ["Draw a bar in thirds and a bar in sixths, the same length.", "Shade 2/3 and the 4 sixths under it. Cross out 1 sixth."],
+             "“Same-size parts first. 2/3 = 4/6.”", [tools_fl([3, 6], marks=["2/3", "4/6", "3/6"])]),
+    ],
+    "ido": [sup_sub(M(2, 1, 4), (5, 12)), sup_sub(M(2, 1, 5), (7, 10)), sup_sub(M(3, 1, 6), (5, 6))],
+    "wedo": [sup_sub(M(2, 1, 6), (2, 3)),
+             _sup(["Lay fourteenth strips under 1/7: 2 fourteenths. A takes 6 fourteenths: not enough, break a whole.",
+                   "Lay fourteenth strips under 6/7: 12 fourteenths. B takes 1 fourteenth: enough."],
+                  ["Draw 2 bars in fourteenths, one for each fraction part.", "Shade 2/14 and 12/14. Compare with what we take."],
+                  "“Same-size parts first. Then ask: is there enough to take away?”", [tools_fl([7, 14], marks=["1/7", "6/14"]), FB(14, 2)]),
+             sup_sub(M(4, 1, 3), (5, 6)),
+             sup_sub(M(3, 1, 5), (4, 5), ctx="Dora took 1 fifth from 4 fifths. Build it to see why that is wrong.")],
+    "youdo": [sup_sub(M(2, 1, 3), (2, 3)), sup_sub(M(3, 1, 4), (3, 4)), sup_sub(M(4, 2, 5), (3, 5)), sup_sub(M(5, 1, 10), (8, 10)),
+              sup_sub(M(2, 3, 10), (4, 5), ctx="Use a 1 liter jug drawing: the juice is 2 3/10 jugs."), sup_sub(M(6, 1, 3), (5, 9)),
+              _sup(["Lay 4 whole strips and 1 sixth for 4 1/6 kg.", "Step 1: not enough sixths to take 5. Swap 1 whole for 6 sixths: 3 7/6. Take 5 sixths: 3 2/6.",
+                    "Step 2: 1/3 = 2/6. Take 2 sixths: 3."],
+                   ["Draw 5 bars in sixths. Shade 4 1/6.", "Cross out 5 sixths, then 2 more sixths.", "Number line 3 to 5 in sixths: jump back 5/6, then 2/6."],
+                   "“One step at a time. 3 kg is left.”", [tools_mx(4, 1, 6), {"k": "numberline", "from": 3, "to": 5, "den": 6, "marks": ["4 1/6", "3 2/6", "3"]}]),
+              sup_sub(M(5, 1, 8), (3, 8), ctx="We take more eighths than there are, so a whole breaks: is the answer still more than 5?")],
+    "exit": [sup_sub(M(3, 1, 5), (4, 5)), sup_sub(M(3, 1, 4), (7, 8), ctx="Use bag drawings: 3 1/4 bags of sugar.")],
+})
+
+L["warm4_guides"] = [
+    _gd0(intro="In this box we multiply 7 × 8.", steps=["Think 7 groups of 8.", "5 eights are 40. 2 eights are 16.", "40 + 16 = 56."],
+         point="7 × 8 is 7 groups of 8. Split it: 5 groups of 8 and 2 groups of 8 make 40 + 16 = 56.", ell="Frame: “7 groups of 8 is 56.”",
+         tier2="Use the multiplication chart: read down the 8 column to row 7.", watch="Writing 54 or 63. Response: “5 eights and 2 eights.”",
+         tools=[{"k": "multchart", "col": 8, "hit": [7, 8]}, {"k": "array", "rows": 7, "cols": 8, "split": 5, "showTotal": True}],
+         support=_sup(["Make 7 rows of 8 counters.", "Count 5 rows: 40. Then 2 rows: 16. 40 + 16 = 56."], ["Draw a 7 by 8 array. Split it after 5 rows."],
+                      "“5 eights and 2 eights make 7 eights.”", [{"k": "array", "rows": 7, "cols": 8, "split": 5, "showTotal": True}])),
+    _gd0(intro="In this box we find the multiples of 6.", steps=["Count in 6s: 6, 12, 18, 24, 30, 36.", "12 and 24 are in the count.", "Circle 12 and 24."],
+         point="A multiple of 6 is in the 6 times table. 16 and 33 are not: they leave some over.", ell="Frame: “12 is a multiple of 6 because 2 × 6 = 12.”",
+         tier2="Shade the multiples of 6 on a hundred square.", watch="Circling 16 or 33. Response: “Count in 6s. Do you land on it?”",
+         tools=[{"k": "hundred", "multiples": 6, "window": [1, 40]}, {"k": "multchart", "col": 6}],
+         support=_sup(["Make towers of 6 cubes.", "Join towers: 12, 18, 24 ... Can you make 16? 33?"], ["Number line 0 to 36 in 6s. Mark 12, 16, 24, 33."],
+                      "“Multiples of 6 come from counting in 6s.”", [{"k": "numberline", "from": 0, "to": 36, "step": 6, "labels": "all", "marks": [12, 16, 24, 33]}])),
+    _gd0(intro="In this box we find the time from 3:40 to 4:15.", steps=["3:40 to 4:00 is 20 minutes.", "4:00 to 4:15 is 15 minutes.", "20 + 15 = 35 minutes."],
+         point="Count on to the next hour first, then on to the time: 20 + 15 = 35 minutes.", ell="Frame: “From 3:40 to 4:15 is 35 minutes.”",
+         tier2="Move the minute hand on a clock in 5s and count.", watch="Writing 75 or 25 (subtracting the numbers). Response: “An hour has 60 minutes. Count on to 4:00.”",
+         tools=[{"k": "clock", "time": "3:40", "to": "4:15"}],
+         support=_sup(["Set a clock to 3:40.", "Turn the minute hand to 4:00: 20 minutes.", "Turn on to 4:15: 15 more. 35 minutes."],
+                      ["Draw a time line: 3:40, 4:00, 4:15.", "Write 20 and 15 on the jumps."],
+                      "“Jump to the hour, then to the time.”", [{"k": "clock", "time": "3:40", "to": "4:15"}])),
+    _gd0(intro="In this box we round 6,482 to the nearest 1,000.", steps=["Name the thousands: 6,000 and 7,000.", "Halfway: 6,500.", "6,482 is before halfway: 6,000."],
+         point="6,482 is between 6,000 and 7,000. It is just before halfway, so it is closer to 6,000.", ell="Frame: “6,482 is closer to 6,000.”",
+         tier2="Look at the hundreds digit: 4, less than 5.", watch="Writing 7,000 or 6,500. Response: “Is it before or after halfway?”",
+         tools=[{"k": "numberline", "from": 6000, "to": 7000, "step": 100, "marks": [6482, 6500]}],
+         support=_sup(["Tape floor line 6,000 to 7,000. Stand on 6,482.", "Halfway, 6,500, is still ahead: step back to 6,000."], ["Number line 6,000 to 7,000. Mark 6,500 and 6,482."],
+                      "“Before halfway, so it rounds to 6,000.”", [{"k": "numberline", "from": 6000, "to": 7000, "step": 100, "marks": [6482, 6500]},
+                                                                 {"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": 6482}])),
+]

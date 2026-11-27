@@ -281,3 +281,116 @@ from defs._yb05 import DEC2
 for _k in ("wedo", "youdo"):
     for _p in L[_k]:
         _p["work"] = _p["work"].replace(DEC, DEC2)
+
+
+# ---- 26 Nov additions (qw7): tools pre-loaded with each problem's numbers, support card on every problem, warm-up guides
+def EG(total, each, item):
+    return {"k": "equalgroups", "groups": total // each, "each": each, "total": total, "remainder": total % each, "item": item}
+
+
+def DV(a, b):
+    return {"k": "column", "op": "÷", "a": a, "b": b, "layout": "short"}
+
+
+def GB(total, each, unit):
+    return {"k": "barmodel", "mode": "group", "total": total, "each": each, "groups": "?", "unit": unit, "answer": f"{total // each} r {total % each}"}
+
+
+def _sup(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _rem(total, each, item, cup, decide, say):
+    """support card: act it out with counters in cups, then draw the groups and decide about the remainder."""
+    q, r = divmod(total, each)
+    return _sup([f"Count out {total} counters for the {item}.", f"Put {each} in each {cup} until you cannot fill another: {q} {cup}s, {r} left.", decide],
+                [f"Draw {q} rings of {each} dots and {r} orange dots left.", f"Write {total} ÷ {each} = {q} r {r}.", "Read the question again. Pick a card."],
+                say, [EG(total, each, item)])
+
+
+TOOLS = {
+    "prereq": [[EG(14, 4, "dots")], [EG(29, 6, "counters"), {"k": "multchart", "col": 6}], [{"k": "fractionbar", "den": 4, "shaded": 1}]],
+    "ido": [[EG(26, 4, "children"), GB(26, 4, "children")], [EG(32, 6, "muffins")], [EG(30, 4, "stickers")]],
+    "wedo": [[{"k": "mixedfrac", "whole": 2, "num": 1, "den": 2, "shape": "circle"}, EG(5, 2, "pizzas")], [GB(130, 40, "people"), DV(130, 40)],
+             [{"k": "barmodel", "mode": "equal", "groups": 3, "each": 15, "total": "?", "unit": "cards", "answer": 45}, EG(45, 6, "cards")],
+             [{"k": "barmodel", "mode": "equal", "groups": 4, "each": 23, "total": "?", "unit": "children", "answer": 92}, DV(92, 6)]],
+    "youdo": [[EG(22, 6, "eggs")], [EG(17, 3, "children")], [EG(25, 4, "pencils")], [{"k": "mixedfrac", "whole": 3, "num": 1, "den": 2, "shape": "circle"}, EG(7, 2, "cakes")],
+              [GB(60, 8, "people"), {"k": "multchart", "col": 8}], [{"k": "barmodel", "mode": "equal", "groups": 5, "each": 10, "total": "?", "unit": "beads", "answer": 50}, EG(50, 8, "beads")],
+              [EG(38, 5, "people")], [{"k": "barmodel", "mode": "equal", "groups": 3, "each": 25, "total": "?", "unit": "children", "answer": 75}, GB(75, 30, "children")]],
+    "exit": [[EG(51, 6, "people"), DV(51, 6)], [{"k": "barmodel", "mode": "equal", "groups": 4, "each": 12, "total": "?", "unit": "cookies", "answer": 48}, EG(48, 5, "cookies")]],
+}
+SUP = {
+    "prereq": [
+        _rem(14, 4, "dots", "cup", "Count the full cups: 3. Count the counters left: 2.", "“3 groups of 4 and 2 left: 3 r 2.”"),
+        _rem(29, 6, "problem", "cup", "5 left is fewer than 6, so no more groups.", "“The remainder is always less than the group size.”"),
+        _sup(["Fold a paper circle into 4 equal parts. Cut them.", "Give 1 part to each of 4 people."], ["Draw a circle cut into 4 equal parts. Shade 1."],
+             "“1 whole shared by 4: each gets 1 quarter.”", TOOLS["prereq"][2]),
+    ],
+    "ido": [
+        _rem(26, 4, "children", "car", "2 children have no car. Get 1 more car: 7 cars.", "“Everyone must go, so we round up.”"),
+        _rem(32, 6, "muffins", "box", "The 2 muffins do not fill a box. Count only full boxes: 5.", "“Full boxes only, so we drop the remainder.”"),
+        _rem(30, 4, "stickers", "friend's pile", "Each friend has 7. Count the stickers left: 2.", "“The question asks what is left. The remainder is the answer.”"),
+    ],
+    "wedo": [
+        _sup(["Give 5 paper circles to 2 students, one at a time: 2 each, 1 left.", "Cut the last circle in half. Each gets 2 and a half."],
+             ["Draw 5 pizzas. Ring 2 for each person.", "Draw a line through the last pizza: 1 half each."], "“A pizza can be cut, so we share the remainder.”", TOOLS["wedo"][0]),
+        _sup(["Use 13 tens rods for 130 people.", "Make buses of 4 rods (40): 3 buses, 1 rod (10 people) left.", "10 people need 1 more bus: 4."],
+             ["Bar: 40, 40, 40 and 10 in orange.", "Count the parts: 4 buses."], "“Everyone must go on the trip, so we round up.”", TOOLS["wedo"][1]),
+        _sup(["Make 3 piles of 15 counters: 45 cards.", "Put 6 on each page: 7 pages, 3 left.", "3 cards do not fill a page: 7."],
+             ["Bar: 15, 15, 15 = 45.", "Then 45 in groups of 6: 7 groups, 3 left."], "“First find all the cards. Then divide. Full pages only.”", TOOLS["wedo"][2]),
+        _sup(["Use base 10: 4 groups of 23 = 9 tens, 2 ones = 92.", "Put 6 children at each table: 15 tables, 2 left.", "2 children need a table: 16."],
+             ["Bar: 23, 23, 23, 23 = 92.", "92 ÷ 6: 90 ÷ 6 = 15, and 2 more children."], "“Everyone needs a seat, so we round up. 16 is close to 15: reasonable.”", TOOLS["wedo"][3]),
+    ],
+    "youdo": [
+        _rem(22, 6, "eggs", "box", "4 eggs do not fill a box. Full boxes: 3.", "“Full boxes only: drop the remainder.”"),
+        _rem(17, 3, "children", "tent", "2 children have no tent. Get 1 more: 6 tents.", "“Everyone needs a tent: round up.”"),
+        _rem(25, 4, "pencils", "child's pile", "Each child has 6. Count the pencils left: 1.", "“Left over: the remainder is the answer.”"),
+        _sup(["Give 7 paper circles to 2 students: 3 each, 1 left.", "Cut the last one in half: 3 and a half each."], ["Draw 7 cakes. Ring 3 for each child.", "Cut the last cake in half."],
+             "“Cake can be cut: share the remainder.”", TOOLS["youdo"][3]),
+        _sup(["Put 8 counters in each boat (cup) until 60 are used: 7 boats, 4 left.", "4 people still need a ride: 1 more trip. 8."], ["Bar of 60 in 8s: 7 parts and 4 in orange."],
+             "“Everyone must ride: round up.”", TOOLS["youdo"][4]),
+        _sup(["Make 5 packs of 10 beads (5 tens rods): 50.", "Make bracelets of 8: 6 bracelets, 2 beads left.", "2 beads cannot make a bracelet."],
+             ["Bar: 10, 10, 10, 10, 10 = 50.", "50 ÷ 8 = 6 r 2."], "“A bracelet needs 8 beads. Drop the 2.”", TOOLS["youdo"][5]),
+        _rem(38, 5, "people", "van", "3 people have no van. Tiny forgot them: 8 vans.", "“Is everyone in a van? Then round up.”"),
+        _sup(["Use base 10: 3 groups of 25 = 75 children.", "Fill buses of 30: 2 full, 15 left: 3 buses.", "3 buses have 90 seats: 90 − 75 = 15 empty."],
+             ["Bar: 25, 25, 25 = 75.", "Bar of 3 buses: 30, 30, 15 used and 15 empty."], "“Round up for the buses. Then count the seats with no one.”", TOOLS["youdo"][7]),
+    ],
+    "exit": [
+        _rem(51, 6, "people", "table", "3 people have no table. Get 1 more: 9 tables.", "“Everyone needs a seat: round up.”"),
+        _sup(["Make 4 packs of 12 counters: 48.", "Put 5 on each plate: 9 plates, 3 left.", "3 do not fill a plate: 9 full plates."], ["Bar: 12, 12, 12, 12 = 48.", "48 ÷ 5 = 9 r 3."],
+             "“Full plates only: drop the remainder.”", TOOLS["exit"][1]),
+    ],
+}
+for _sec in TOOLS:
+    for _p, _t, _s in zip(L[_sec], TOOLS[_sec], SUP[_sec]):
+        _p["guide"] = _gd(tools=_t) + _p["guide"] + _gd(support=_s)
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we divide 56 ÷ 7.", steps=["Think: 7 times what is 56?", "7 × 8 = 56.", "Write 8."],
+        point="Dividing is the inverse of multiplying: 7 × 8 = 56, so 56 ÷ 7 = 8.", ell="Frame: “56 ÷ 7 = 8 because 7 × 8 = 56.”",
+        tier2="Multiplication chart: column 7, go down to 56.", watch="Writing 9 or 7. Response: “7 times what is 56?”",
+        tools=[{"k": "multchart", "col": 7, "hit": [8, 7]}, {"k": "equalgroups", "groups": 7, "each": 8, "total": 56}],
+        support=_sup(["Share 56 counters into 7 cups, one at a time.", "Count one cup: 8."], ["Draw 7 rows of 8 dots (an array). Count one row: 8."],
+                     "“56 shared into 7 equal groups: 8 in each.”", [{"k": "array", "rows": 7, "cols": 8, "showTotal": True}])),
+    _gd(intro="In this box we check if 7 is a factor of 42.", steps=["Count in 7s: 7, 14, 21, 28, 35, 42.", "42 is in the 7 times table: 7 × 6.", "Circle Yes."],
+        point="7 is a factor of 42 because 7 × 6 = 42: 42 makes equal groups of 7 with none left.", ell="Frame: “7 is a factor of 42 because 7 × 6 = 42.”",
+        tier2="Multiplication chart: column 7.", watch="Circling No. Response: “Count in 7s. Do you land on 42?”",
+        tools=[{"k": "multchart", "col": 7, "hit": [6, 7]}, {"k": "array", "rows": 6, "cols": 7, "showTotal": True}],
+        support=_sup(["Make 42 counters into rows of 7.", "6 full rows, none left: 7 is a factor."], ["Number line 0 to 42: jumps of 7 land on 42."],
+                     "“No remainder, so 7 is a factor.”", [{"k": "numberline", "from": 0, "to": 42, "step": 7, "labels": "all", "jumps": [[0, 7, "+7"], [7, 14, "+7"], [14, 21, "+7"], [21, 28, "+7"], [28, 35, "+7"], [35, 42, "+7"]]}])),
+    _gd(intro="In this box we write 3 thousands, 4 hundreds, 0 tens, 5 ones.", steps=["Write a digit for each place.", "3, 4, 0, 5.", "Write 3,405."],
+        point="Each digit goes in its place. 0 tens needs a 0 to hold the place.", ell="Frame: “The number is 3,405.”",
+        tier2="Write the digits in a place value chart.", watch="Writing 345. Response: “How many tens? Write 0.”",
+        tools=[{"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": "3405"}],
+        support=_sup(["Put 3 thousands, 4 hundreds and 5 ones counters on a chart.", "Write a digit under each column: 0 for the tens."], ["Draw the chart Th H T O. Write 3, 4, 0, 5."],
+                     "“0 tens: the 0 holds the place.”", [{"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": "3405"}])),
+    _gd(intro="In this box we find the missing number: 47 + 38 = 50 + ?", steps=["47 + 3 = 50, so take 3 from 38.", "38 − 3 = 35.", "Write 35."],
+        point="Both sides are equal. 47 + 38 = 85 and 50 + 35 = 85.", ell="Frame: “47 + 38 = 50 + 35.”",
+        tier2="Work out 47 + 38 = 85 first, then 85 − 50.", watch="Writing 85 (the total). Response: “The = means both sides are the same.”",
+        tools=[{"k": "barmodel", "mode": "partwhole", "whole": 85, "parts": [50, "?"], "answer": 35}],
+        support=_sup(["Build 47 and 38 with base 10.", "Move 3 ones from 38 to 47: now 50 and 35."], ["Number line: 47 + 3 = 50, then + 35 = 85."],
+                     "“Move 3 across: the total stays the same.”", [{"k": "numberline", "from": 40, "to": 90, "open": True, "jumps": [[47, 50, "+3"], [50, 85, "+35"]]}])),
+]
+for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g

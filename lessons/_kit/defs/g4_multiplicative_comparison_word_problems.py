@@ -270,8 +270,8 @@ L["youdo"][7].update(work=True)
 
 WARM4 = [
     Wm(big("56 ÷ 7 ="), "8", "56 ÷ 7 = ___", "Divide", "fluency", calc=True),
-    Wm(f'Circle all the factors of 18.{mc(["3", "4", "6", "8"], letters=False)}', "3 and 6", "Circle all the factors of 18: 3, 4, 6, 8.", "Factors", "last week"),
-    Wm(big("6,003 − 2,457 ="), "3,546", "6,003 − 2,457 = ___", "Subtract", "last month", calc=True),
+    Wm(f'Round 362 to the nearest 10.{big("{B}")}', "360", "Round 362 to the nearest 10.", "Rounding", "last week"),
+    Wm(big("603 − 257 ="), "346", "603 − 257 = ___", "Subtract", "last month", calc=True),
     Wm(f'What time is 15 minutes before 9:00?{big("{B}")}', "8:45", "What time is 15 minutes before 9:00?", "Time", "last term"),
 ]
 upgrade(L, {
@@ -312,8 +312,97 @@ upgrade(L, {
         dict(intro="In this problem Sam has less money.", steps=["28 = 4 × s.", "s = 28 ÷ 4 = QR 7."]),
     ],
 }, WARM4, "In this lesson we will find how many times as many. We divide: big ÷ small.",
-   "Multiplication chart for boxes 1 and 2; grid paper for box 3; clock for box 4.",
+   "Multiplication chart for box 1; a 360 to 370 number line for box 2; grid paper for box 3; clock for box 4.",
    learn=dict(intro="In this part we learn 3 words: how many times as many, how many more, unknown.",
               point="Times as many counts copies of the small amount, so we divide. More is the extra part, so we subtract."))
 big_boxes(L)
 done(L)
+
+
+# ---- 27 Nov (QA qw7): Visual / concrete support card on every problem, warm-up wording and tools (pre-loaded)
+from lessons import _gd as _gd0
+
+
+def _sup(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _add_support(L, sup):
+    """append the support card to each problem's note; a note with no Tools row gets the card's tools as its Tools row."""
+    for sec, lst in sup.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, s in zip(L[sec], lst):
+            g = str(p.get("guide") or "")
+            if 'class="gtools"' not in g.split("<details")[0]: g = _gd0(tools=s["tools"]) + g
+            p["guide"] = g + _gd0(support=s)
+
+
+GRP = lambda t, e, unit="": {"k": "barmodel", "mode": "group", "total": t, "each": e, "groups": "?", "unit": unit, "answer": t // e}
+SHR = lambda t, g, unit="": {"k": "barmodel", "mode": "share", "total": t, "groups": g, "each": "?", "unit": unit, "answer": t // g}
+
+
+def _tm(small, big_, sn="the small amount", bn="the big amount", more=False):
+    """support card: how many times as many (big ÷ small), with how many more beside it when asked."""
+    n = big_ // small
+    c = [f"Build a tower of {small} cubes for {sn}.", f"Make towers of {small} until you have {big_} cubes for {bn}.", f"Count the towers: {n}. {big_} ÷ {small} = {n}."]
+    if more: c.append(f"Line up 1 tower of {small} next to the {big_} cubes. The extra cubes: {big_} − {small} = {big_ - small} more.")
+    v = [f"Draw the small bar: {small}. Draw the long bar: {big_}.", f"Mark copies of {small} along the long bar: {', '.join(str(small * i) for i in range(1, n + 1))}. {n} copies."]
+    say = f"“How many {small}s fit in {big_}? {n}. So it is {n} times as many.”" + (f" “More is the extra part: {big_ - small}.”" if more else "")
+    return _sup(c, v, say, [GRP(big_, small), BAR((sn.split(' (')[0], small), (bn.split(' (')[0], big_))])
+
+
+def _small(times, big_, sn, bn, unit="QR"):
+    """support card: the small amount unknown (big ÷ times), shared into equal cells."""
+    s = big_ // times
+    return _sup([f"Take {big_} counters (or {unit} {big_} in play money) for {bn}.", f"Share them into {times} equal groups: {s} in each.", f"1 group is {sn}: {s}."],
+                [f"Draw a long bar of {times} equal cells: {big_} in all. Draw 1 cell for {sn}.", f"{big_} ÷ {times} = {s} in each cell."],
+                f"“{times} copies of {sn} make {big_}. Share {big_} into {times}.”", [SHR(big_, times, unit), BAR((sn, s), (bn, big_))])
+
+
+_add_support(L, {
+    "prereq": [
+        _sup(["Take 24 counters.", "Make groups of 6: 4 groups."], ["Number line 0 to 24: jumps of 6. Count the jumps: 4."], "“How many 6s make 24?”",
+             [GRP(24, 6), {"k": "numberline", "from": 0, "to": 24, "step": 6, "labels": "all", "jumps": [[0, 6, "6"], [6, 12, "6"], [12, 18, "6"], [18, 24, "6"]]}]),
+        _sup(["Take 30 counters.", "Make rows of 5: 6 rows."], ["Draw an array with rows of 5 until 30: 6 rows."], "“What times 5 is 30?”",
+             [{"k": "array", "rows": 6, "cols": 5, "showTotal": True}, {"k": "multchart", "col": 5, "hit": [6, 5]}]),
+        _tm(5, 15),
+    ],
+    "ido": [_tm(6, 18, "Red", "Blue"), _tm(4, 12, "Leo", "Ana", more=True), _small(8, 72, "the ball", "the bike")],
+    "wedo": [_tm(5, 35, "the bush", "the tree"), _tm(6, 24, "Max", "Jo", more=True),
+             _sup(["Build a tower of 12 cubes for the cat.", "Make 4 towers of 12 for the dog.", "Count: 12, 24, 36, 48 pounds."],
+                  ["Draw 1 cell of 12 and 4 cells of 12. Add: 48."], "“We know the times, so we multiply.”", [BAR(("Cat", 12), ("Dog", 48)), {"k": "barmodel", "mode": "equal", "groups": 4, "each": 12, "total": "?", "answer": 48}]),
+             _small(5, 40, "the book", "the game")],
+    "youdo": [_tm(4, 20, "A", "B"), _tm(9, 27, "Ella", "Sam"), 
+              _sup(["Build a tower of 5 cubes (Al) and a tower of 15 (Ty).", "Stand them side by side.", "Count the extra cubes on Ty's tower: 10."],
+                   ["Draw both bars. Shade the extra part of the long bar: 15 − 5 = 10."], "“More is the extra part: subtract.”",
+                   [BAR(("Al", 5), ("Ty", 15)), {"k": "barmodel", "mode": "compare", "bars": [{"label": "Ty", "value": 15}, {"label": "Al", "value": 5}], "diff": "?", "answer": 10}]),
+              _tm(8, 56, "the shirt", "the jacket"), _small(9, 90, "the helmet", "the bike"), _tm(6, 42, "Mia", "Tom"),
+              _tm(8, 32, "Ali", "Ben", more=True), _tm(6, 48, "the cat", "the dog", more=True)],
+    "exit": [_tm(9, 45, "the string", "the rope"), _small(4, 28, "Sam", "Lily")],
+})
+
+L["warm4_guides"] = [
+    _gd0(intro="In this box we divide 56 by 7.", steps=["Think: 7 × what = 56?", "7 × 8 = 56.", "Write 8."],
+         point="Division is the inverse of multiplication: 7 groups of 8 make 56.", ell="Frame: “56 ÷ 7 = 8.”", tier2="Read down the 7 column of a multiplication chart to 56.",
+         watch="Writing 7 or 9. Response: “Check: 7 × 8 = 56.”", tools=[{"k": "multchart", "col": 7, "hit": [8, 7]}],
+         support=_sup(["Take 56 counters.", "Share them into 7 rows.", "Count one row: 8."], ["Draw an array of 7 rows. Count in 7s to 56: 8 columns."],
+                      "“56 shared into 7 equal groups is 8 in each.”", [{"k": "array", "rows": 7, "cols": 8, "showTotal": True}, SHR(56, 7)])),
+    _gd0(intro="In this box we round 362 to the nearest 10.", steps=["362 is between 360 and 370.", "The ones digit is 2: before the middle, 365.", "Write 360."],
+         point="362 is closer to 360 than to 370, so it rounds to 360.", ell="Frame: “362 is closer to 360.”", tier2="Count the steps on a 360 to 370 number line.",
+         watch="Writing 370 or 400. Response: “Which ten is closer?”", tools=[{"k": "numberline", "from": 360, "to": 370, "step": 1, "labels": "all", "marks": [362]}],
+         support=_sup(["Build 362 with base 10.", "2 ones back make 360. 8 ones more make 370.", "2 is less: 360."], ["Number line 360 to 370. Mark 362 and the middle, 365."],
+                      "“Closer to 360, so 362 rounds to 360.”", [{"k": "numberline", "from": 360, "to": 370, "step": 1, "labels": "all", "marks": [362, 365]}])),
+    _gd0(intro="In this box we subtract 603 − 257.", steps=["Ones: 3 − 7 cannot. No tens: exchange 1 hundred for 10 tens, then 1 ten for 10 ones.", "13 − 7 = 6. Tens: 9 − 5 = 4.", "Hundreds: 5 − 2 = 3. Write 346."],
+         point="When a place has 0, we exchange from the next place first.", ell="Frame: “603 − 257 = 346.”", tier2="Count up from 257: 43 to 300, then 303 to 603.",
+         watch="Writing 454 (bottom from top). Response: “Exchange first.”", tools=[COL("-", 603, 257)],
+         support=_sup(["Build 603 with base 10.", "Swap 1 hundred for 10 tens, then 1 ten for 10 ones.", "Take 257 away. Read 346."],
+                      ["Number line: from 257 jump 43 to 300, then 303 to 603. 43 + 303 = 346."], "“We exchange when there are not enough.”",
+                      [{"k": "pvchart", "cols": ["H", "T", "O"], "digits": "603"}, {"k": "numberline", "from": 250, "to": 610, "open": True, "jumps": [[257, 300, "43"], [300, 603, "303"]]}])),
+    _gd0(intro="In this box we find the time 15 minutes before 9:00.", steps=["Start at 9:00.", "Go back 15 minutes: a quarter of the way round.", "Write 8:45."],
+         point="Before means earlier: count back 15 minutes from 9:00.", ell="Frame: “15 minutes before 9:00 is 8:45.”", tier2="Move the minute hand back on a clock in 5s: 3 jumps.",
+         watch="Writing 9:15 (after). Response: “Before means earlier.”", tools=[{"k": "clock", "time": "8:45", "to": "9:00"}],
+         support=_sup(["Set a clock to 9:00.", "Move the minute hand back 3 jumps of 5 minutes.", "Read 8:45."], ["Time line: 8:45 to 9:00 is 15 minutes."],
+                      "“Before means we go back.”", [{"k": "clock", "time": "8:45", "to": "9:00"}])),
+]

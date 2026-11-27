@@ -23,8 +23,8 @@ L = dict(
     warm4=[
         calc("7 × 8 =", "56", "Multiply", "fluency"),
         Wm(f'Write {sf(3, 100)} as a decimal.{big("{B}")}', "0.03", "Write 3 hundredths as a decimal.", "Decimals", "last week"),
-        Wm(f'Find {sf(2, 5)} of 30.{big("{B}")}', "12", "Find 2 fifths of 30.", "Fractions", "last month"),
-        calc("4,000 − 1,365 =", "2,635", "Subtract", "last term"),
+        Wm(f'Find {sf(1, 5)} of 30.{big("{B}")}', "6", "Find 1 fifth of 30.", "Fractions", "last month"),
+        calc("400 − 136 =", "264", "Subtract", "last term"),
     ],
     prereq=[
         dict(q=f'What number is this?{pvd([0, 4, 2], cols=("O", "t", "h"), cw=90, r=13)}{big("{B}")}', a="0.42", slide="What number is on the chart?"),
@@ -85,7 +85,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> 10 thousandths = 1 hundredth. An empty column needs a 0 (5 tenths and 7 thousandths = 0.507, not 0.57).</div>
 <h4>Key model</h4><p>A place value chart (Ones, Tenths, Hundredths, Thousandths) with counters 1, 0.1, 0.01 and 0.001.</p>
 <h4>Avoid</h4><p>Comparing or ordering decimals (next lesson). The rule “1,000 has 3 zeros, so write 3 zeros first” (0.0045 for 45 thousandths).</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: multiply facts (fluency), hundredths as decimals (last week), fraction of an amount (last month), subtract across zeros (last term).</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: multiply facts (fluency), hundredths as decimals (last week), unit fraction of an amount (last month), subtract across zeros (last term).</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>The chart shows 0.42.</li><li>1 tenth = 10 hundredths.</li><li>The 7 in 3.07 is 0.07.</li></ul>
 <div class="dnm"><b>Gate:</b> if students think 0.2 is less than 0.15, stop: build 0.2 = 0.20 on the chart first.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>thousandth</b> = 1 of 1,000 equal parts: 0.001</li><li><b>column</b> = each place on the chart</li><li><b>partition</b> = split a number into parts</li></ul>
@@ -189,3 +189,104 @@ for p, g in zip(L["exit"], [
 ]): p["guide"] = g
 big_boxes(L)
 finish(L)
+
+
+# ---- 27 Nov (QA qw7): Visual / concrete support card on every problem, warm-up wording and tools (pre-loaded)
+from lessons import _gd as _gd0
+
+
+def _sup(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _add(L, sec, items):
+    """items: one (tools or None, support) per problem. tools are added only to a note with no Tools row."""
+    assert len(items) == len(L[sec]), (L["id"], sec, len(items), len(L[sec]))
+    for p, (tools, sup) in zip(L[sec], items):
+        g = p.get("guide", "")
+        if tools and 'class="gtools"' not in g:
+            g = _gd0(tools=tools) + g
+        p["guide"] = g + _gd0(support=sup)
+
+def _bd(d, extra=None):
+    """build-it steps for a decimal d (string) on the O t h th chart."""
+    o, f = d.split(".")
+    f = (f + "000")[:3]
+    names = ["tenths", "hundredths", "thousandths"]
+    parts = [f"{o} one{'s' if o != '1' else ''}"] + [f"{c} {names[i] if c != '1' else names[i][:-1]}" for i, c in enumerate(f)]
+    out = ["Build it with counters (1, 0.1, 0.01, 0.001): " + ", ".join(parts) + ".", "An empty column gets a 0. Read the number: " + d + "."]
+    return out + ([extra] if extra else [])
+
+
+CH = lambda d: [f"Draw the O | t | h | th chart. Write one digit in each column: {d}.", "Read it with the column names."]
+_add(L, "prereq", [
+    (None, _sup(["Build it with counters (1, 0.1, 0.01): 0 ones, 4 tenths, 2 hundredths.", "Read it: 0.42."], ["O | t | h chart: 0, 4, 2. Write the point after the ones."], "“0 ones, 4 tenths, 2 hundredths: 0.42.”",
+                [{"k": "pvchart", "cols": ["O", "t", "h"], "digits": "0.42"}])),
+    (None, _sup(["Lay 1 tenth counter.", "Swap it for hundredths counters: 10."], ["Hundred grid: shade 1 column. Count the squares: 10."],
+                "“1 tenth = 10 hundredths.”", [{"k": "decimalgrid", "shaded": 10}])),
+    (None, _sup(_bd("3.07"), CH("3.07"), "“The 7 is in the hundredths, so it is worth 0.07.”", [PV("3.07")])),
+])
+_add(L, "ido", [
+    (None, _sup(_bd("1.246"), CH("1.246"), "“The thousandths column is right of the hundredths.”", [PV("1.246")])),
+    (None, _sup(_bd("3.102"), CH("3.102"), "“No hundredths, so the 0 holds the place.”", [PV("3.102")])),
+])
+_add(L, "wedo", [
+    (None, _sup(["Put 10 thousandths counters in the chart.", "Swap them for 1 hundredth counter.", "Read 0.01."], ["Draw 10 dots in the th column, ring them, draw 1 dot in the h column."],
+                "“10 thousandths make 1 hundredth.”", [PV("0.010")])),
+    (None, _sup(["Build 0.016: 1 hundredth, 6 thousandths.", "Swap the hundredth for 10 thousandths: 16 thousandths."], ["Part-whole: whole 0.016, parts 0.01 and 0.006."],
+                "“1 hundredth is 10 thousandths, so 0.016 is 16 thousandths.”", [PV("0.016"), {"k": "partwhole", "whole": "0.016", "parts": ["0.01", "0.006"]}])),
+    (None, _sup(["Build 45 thousandths: 4 hundredths and 5 thousandths.", "Read the chart: 0.045."], ["Chart: 0, 0, 4, 5. 0.0045 needs a 4th place: ten thousandths."],
+                "“Thousandths is the third place, so 45 thousandths is 0.045.”", [PV("0.045")])),
+    (None, _sup(_bd("0.508"), ["Draw 5 dots in tenths, none in hundredths, 8 in thousandths."], "“5 tenths, 0 hundredths, 8 thousandths.”", [PV("0.508")])),
+])
+_add(L, "youdo", [
+    (None, _sup(_bd("0.253"), CH("0.253"), "“One digit for each column.”", [PV("0.253")])),
+    (None, _sup(_bd("0.507"), CH("0.507"), "“No hundredths: write 0.”", [PV("0.507")])),
+    (None, _sup(_bd("1.057"), CH("1.057"), "“0 is a digit. Write it in the tenths.”", [PV("1.057")])),
+    (None, _sup(["Build 0.235.", "Way 1: split by columns: 0.2, 0.03, 0.005.", "Way 2: swap 1 hundredth for 10 thousandths: 0.2, 0.02, 0.015."],
+                ["Two part-whole models with whole 0.235."], "“The total stays 0.235.”", [PV("0.235"), {"k": "partwhole", "whole": "0.235", "parts": ["0.2", "0.02", "0.015"]}])),
+    (None, _sup(["Write each number in a chart.", "Look only at the thousandths column. Is there a 4?"], ["Shade the thousandths column of each chart."],
+                "“4 thousandths means a 4 in the third place.”", [PV("1.024"), PV("3.104"), PV("0.040")])),
+    (None, _sup(["Build each number.", "Find the 6. Count its counters with their value: 6 × 0.001, 6 × 0.01, 6 × 1."], ["Chart for each number. Circle the 6 and its column name."],
+                "“The column tells us what the 6 is worth.”", [PV("0.006"), PV("2.165"), PV("6.34")])),
+    (None, _sup(["Write 0, 4, 7, 2 on cards.", "Greatest: the biggest card in the ones, then in order: 7.420.", "Smallest: 0 in the ones, then 2, 4, 7: 0.247."],
+                ["Draw the O | t | h | th chart twice. Place the cards."], "“The biggest digit goes in the biggest place.”", [PV("7.420"), PV("0.247")])),
+    ([PV("0.4"), PV("0.004")],
+     _sup(["Build 0.4: 4 tenths. Swap each tenth for 100 thousandths: 400.", "Build 0.004: only 4 thousandths."], ["Two charts: 0.400 and 0.004. Compare the 4."],
+          "“0.4 = 0.400. A 0 at the end keeps the value.”", [PV("0.400"), PV("0.004")])),
+])
+_add(L, "exit", [
+    ([PV("0.603")], _sup(_bd("0.603"), CH("0.603"), "“No hundredths: write 0.”", [PV("0.603")])),
+    ([PV("0.348")], _sup(["Build 0.348.", "Way 1: 0.3, 0.04, 0.008.", "Way 2: swap 1 hundredth for 10 thousandths: 0.3, 0.03, 0.018."], ["Two part-whole models with whole 0.348."],
+                        "“The total stays 0.348.”", [PV("0.348"), {"k": "partwhole", "whole": "0.348", "parts": ["0.3", "0.03", "0.018"]}])),
+])
+
+L["warm4_guides"] = [
+    _gd0(intro="In this box we multiply 7 × 8.", steps=["Think 7 groups of 8.", "5 eights are 40. 2 eights are 16.", "40 + 16 = 56."],
+         point="7 × 8 is 7 groups of 8: 40 + 16 = 56.", ell="Frame: “7 groups of 8 is 56.”",
+         tier2="Read down the 8 column of the multiplication chart to row 7.", watch="Writing 54. Response: “5 eights and 2 eights.”",
+         tools=[{"k": "multchart", "col": 8, "hit": [7, 8]}],
+         support=_sup(["Make 7 rows of 8 counters.", "Count 5 rows: 40. Then 2 rows: 16. 56."], ["Draw a 7 by 8 array. Split it after 5 rows."],
+                      "“5 eights and 2 eights.”", [{"k": "array", "rows": 7, "cols": 8, "split": 5, "showTotal": True}])),
+    _gd0(intro="In this box we write 3 hundredths as a decimal.", steps=["3 hundredths: 0 tenths, 3 hundredths.", "Write 0, the point, 0, 3.", "0.03."],
+         point="Hundredths is the second place after the point. There are no tenths, so a 0 holds the tenths place: 0.03.", ell="Frame: “3 hundredths is 0.03.”",
+         tier2="Shade 3 squares on a hundred grid.", watch="Writing 0.3. Response: “0.3 is 3 tenths. Which place is hundredths?”",
+         tools=[{"k": "decimalgrid", "shaded": 3}, {"k": "pvchart", "cols": ["O", "t", "h"], "digits": "0.03"}],
+         support=_sup(["Put 3 hundredths counters on an O t h chart.", "The tenths column is empty: write 0."], ["Hundred grid: shade 3 small squares."],
+                      "“No tenths, so write 0 in the tenths.”", [{"k": "decimalgrid", "shaded": 3}])),
+    _gd0(intro="In this box we find 1 fifth of 30.", steps=["Share 30 into 5 equal groups.", "Each group has 6.", "Write 6."],
+         point="1 fifth is 1 of 5 equal parts: 30 ÷ 5 = 6.", ell="Frame: “1 fifth of 30 is 6.”",
+         tier2="Share 30 counters onto 5 plates.", watch="Writing 5 or 150. Response: “Share 30 into 5 equal parts.”",
+         tools=[{"k": "barmodel", "mode": "share", "total": 30, "groups": 5, "each": "?", "answer": 6}],
+         support=_sup(["Share 30 counters onto 5 plates.", "Count one plate: 6."], ["Bar of 30 cut into 5 equal parts. Write 6 in each."],
+                      "“A fifth is 1 of 5 equal parts.”", [{"k": "equalgroups", "groups": 5, "each": 6, "total": 30}])),
+    _gd0(intro="In this box we subtract 400 − 136.", steps=["Ones: 0 − 6: no tens to exchange, so exchange 1 hundred for 10 tens.", "Exchange 1 ten for 10 ones: 10 − 6 = 4.", "Tens: 9 − 3 = 6. Hundreds: 3 − 1 = 2. Write 264."],
+         point="400 has no tens or ones, so we exchange 1 hundred for 10 tens, then 1 ten for 10 ones. 400 keeps its value.", ell="Frame: “I exchange 1 hundred for 10 tens.”",
+         tier2="Base 10: 4 hundred flats; exchange one for 10 rods.", watch="Writing 336 (6 − 0). Response: “Top minus bottom. Is 0 big enough?”",
+         tools=[{"k": "column", "op": "-", "a": 400, "b": 136}],
+         support=_sup(["Build 400 with 4 hundred flats.", "Swap 1 flat for 10 rods, then 1 rod for 10 cubes.", "Take 136 away: 264 is left."],
+                      ["Count up on a number line: 136 to 140 to 200 to 400.", "4 + 60 + 200 = 264."], "“Exchange, then take away.”",
+                      [{"k": "numberline", "from": 130, "to": 400, "step": 10, "open": True, "jumps": [[136, 140, "4"], [140, 200, "60"], [200, 400, "200"]]}])),
+]

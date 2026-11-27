@@ -56,11 +56,11 @@ L = dict(
     student_intro="In this lesson we will add and subtract to find a missing angle.",
     warm4=[
         dict(q='<p class="big">8 × 9 =</p>', a="72", slide="8 × 9 = ___", strand="Multiply", when="fluency", calc=True),
-        dict(q=f'Find the difference.<div class="vis">{xeq([(5, 6), "−", (2, 6), "=", (None, 6)], fs=40)}</div>', a="3/6",
-             slide="Find the difference.", strand="Fractions", when="last term"),
-        dict(q='<p class="big">3,456 + 2,789 =</p>', a="6,245", slide="3,456 + 2,789 = ___", strand="Add and subtract", when="last term", calc=True),
-        dict(q=f'Complete.<div class="vis">{xeq(["0.45 =", (None, 100)], fs=40)}</div>', a="45/100", slide="Complete.",
-             strand="Decimals", when="last month"),
+        dict(q=f'Complete.<div class="vis">{xeq([(1, 2), "=", (None, 4)], fs=40)}</div>', a="2/4",
+             slide="Complete: 1/2 = ___/4", strand="Fractions", when="earlier grade"),
+        dict(q='<p class="big">456 + 278 =</p>', a="734", slide="456 + 278 = ___", strand="Add and subtract", when="last term", calc=True),
+        dict(q=f'How many minutes from 3:35 to 4:10?<p class="frame">{BOX} minutes</p>', a="35 minutes", slide="How many minutes from 3:35 to 4:10?",
+             strand="Time", when="earlier grade"),
     ],
     prereq=[
         dict(q=f'<p class="big">90 − 35 = {SBOX}</p>', a="55", slide="90 − 35 = ___"),
@@ -111,7 +111,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> find the whole first (the dashed blue arc); a right angle is 90° even when no number is written (the square corner).</div>
 <h4>Key model</h4><p>Rays from one vertex, each part shaded with its degrees, the unknown part as a red ?, the whole as a dashed arc.</p>
 <h4>Avoid</h4><p>Measuring with a protractor (the diagrams are not to scale for that); angles on a straight line and around a point (next lessons).</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>4 boxes, easy to hard. 4 minutes. Rotate: multiply, fractions, add, decimals.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>4 boxes, easy to hard. 4 minutes. Rotate: multiply, fractions, add, time.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Subtract from 90.</li><li>Add two angle sizes.</li><li>Know a right angle.</li></ul>
 <div class="dnm"><b>Gate:</b> if the right angle is not secure, check corners of paper and books: “square corner, 90°”.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>angle</b> = the turn between two rays from one point</li><li><b>degrees</b> = the unit for an angle</li><li><b>right angle</b> = a square corner: 90°</li></ul>
@@ -127,7 +127,7 @@ L["guide"] = {
 <h4>Show call</h4><p>Show a right angle split 40° and ?. “What is the whole? How do you know?”</p>""",
     "Sheet": sheet_guide("“The whole angle is ___°.” “___° + ___° = ___°.” “The missing angle is ___°.”", "Paper angle cut-outs to put together, a square corner card for 90°, colored pencils."),
 }
-L["warm_guide"] = warm_guide(["multiply", "fractions", "add", "decimals"], "Give a multiplication chart for box 1 and a hundred grid for box 4.")
+L["warm_guide"] = warm_guide(["multiply", "fractions", "add", "time"], "Give a multiplication chart for box 1 and a clock for box 4.")
 L["learn_guide"] = _gd(
     intro="In this lesson we will add and subtract to find a missing angle.",
     point="The whole angle is the parts added together; a missing part = whole − known part.",
@@ -136,7 +136,7 @@ L["learn_guide"] = _gd(
     tier2="EE access (M.EE.4.G.2): put two paper angle pieces together on the table and read the whole; take one away to see the missing part.",
     watch="Students who add when a part is missing. Response: “Is the ? the whole or a part?”")
 
-finish(L, {
+_NOTES = {
     "prereq": [
         dict(intro="We find 90 − 35.", point="55, because 35 + 55 = 90. Subtracting finds the gap from 35 up to 90.", steps=["Count on from 35 to 40: 5.", "40 to 90: 50.", "5 + 50 = 55."],
              ell="Frame: “90 − 35 = ___.”", tier2="Number line from 35 to 90.", watch="Writing 65. Response: “Check: 35 + 65 = 100, not 90.”",
@@ -198,4 +198,88 @@ finish(L, {
         dict(intro="Find the missing part of a right angle.", point="90° − 30° = 60°: the square corner is the whole (90°), so the missing part is the whole minus the part we know.", ell="Frame: “90° − ___° = ___°.”", tier2="Count on from 30 to 90 in tens.",
              watch="Writing 120°. Response: “A part is less than 90°.”", reveals="Subtracts from a right angle.", tools=[AN(90)]),
     ],
-})
+}
+
+
+# ---- 27 Nov (QA qw7): tools pre-loaded with each problem's angles; Visual / concrete support card on every problem
+AS = lambda deg, split: {"k": "angle", "deg": deg, "split": split}
+BM = lambda whole, parts: {"k": "barmodel", "mode": "partwhole", "whole": whole, "parts": parts, "unit": "°"}
+
+
+def _sup(concrete, visual, say, tools):
+    return dict(concrete=concrete, visual=visual, say=say, tools=tools)
+
+
+def _whole(parts):
+    w = sum(parts)
+    ps = " + ".join(f"{p}°" for p in parts)
+    return _sup([f"Cut paper angles: {', '.join(f'{p}°' for p in parts)}.", "Put them together at one vertex: no gap, no overlap.",
+                 f"Read the whole on the angle maker: {ps} = {w}°."],
+                [f"Bar model: parts {', '.join(str(p) for p in parts)}. The whole is ?.", f"Add the parts: {w}°."],
+                "“The parts do not overlap, so the whole is the parts added together.”",
+                [AS(w, parts[0]), BM("?", parts) | {"answer": w}])
+
+
+def _part(whole, known, ans, right=False):
+    kn = " + ".join(f"{k}°" for k in known)
+    return _sup([("A square corner card is 90°. " if right else f"Open the angle maker to {whole}°. ") + f"That is the whole.",
+                 f"Lay paper angle {kn} inside it from the vertex.", f"The gap left is the missing part: {ans}°."],
+                [f"Bar model: whole {whole}, parts {', '.join(str(k) for k in known)} and ?.", f"{whole} − {sum(known)} = {ans}. Check: {sum(known)} + {ans} = {whole}."],
+                "“The missing part is the whole minus the part we know.”",
+                [AS(whole, sum(known)), BM(whole, list(known) + ["?"]) | {"answer": ans}])
+
+
+VALS = {"ido": [_whole([30, 45]), _part(90, [60], 30, True), _part(120, [85], 35)],
+        "wedo": [_whole([50, 40]), _part(90, [25], 65, True), _part(140, [70], 70), _part(90, [35], 55, True)],
+        "youdo": [_whole([20, 60]), _part(90, [40], 50, True), _whole([35, 55]), _part(150, [90], 60), _part(110, [45], 65),
+                  _whole([30, 30, 30]), _part(90, [25, 40], 25, True), _whole([35, 40])],
+        "exit": [_whole([45, 25]), _part(90, [30], 60, True)]}
+for sec, sups in VALS.items():
+    for n, sp in zip(_NOTES[sec], sups):
+        n["tools"] = list(sp["tools"])
+        n["support"] = sp
+_NOTES["wedo"][3]["support"]["say"] = "“Tiny's 125° is bigger than the whole 90°. A part cannot be bigger than the whole.”"
+_NOTES["youdo"][7]["support"]["concrete"] = ["Stand and point an arm like a fan.", "Turn it 35°, then 40° more.", "The total turn is 35° + 40° = 75°."]
+_NOTES["prereq"][0]["support"] = _sup(["Make 90 with 9 ten rods. Take away 35: swap 1 ten rod for 10 ones first.", "55 is left."],
+                                      ["Number line: count on from 35 to 40 (5), then to 90 (50).", "5 + 50 = 55."],
+                                      "“Subtracting finds the gap from 35 to 90.”", [_NOTES["prereq"][0]["tools"][0], BM(90, [35, "?"]) | {"unit": "", "answer": 55}])
+_NOTES["prereq"][1]["tools"] = [{"k": "numberline", "from": 40, "to": 80, "step": 5, "labels": "all", "jumps": [[45, 55, "+10"], [55, 65, "+10"], [65, 75, "+10"]]}]
+_NOTES["prereq"][1]["support"] = _sup(["Build 45 with 4 ten rods and 5 ones.", "Add 3 ten rods: 7 rods and 5 ones.", "75."],
+                                      ["Number line: start at 45, 3 jumps of 10: 55, 65, 75."],
+                                      "“30 is 3 tens. Only the tens change.”", _NOTES["prereq"][1]["tools"])
+_NOTES["prereq"][2]["support"] = _sup(["Fold a paper corner: a square corner.", "Hold it on A, B and C.", "It fits B exactly: the right angle."],
+                                      ["Look for the small square mark.", "B has it: 90°."],
+                                      "“A right angle is a square corner: 90°.”", [{"k": "angle", "deg": 90}, {"k": "angle", "deg": 50}])
+finish(L, _NOTES)
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we multiply 8 × 9.", steps=["Find 8 × 10 = 80.", "Take away 1 eight: 80 − 8.", "Write 72."],
+        point="8 × 9 is 8 groups of 9. 8 tens are 80, and each group is 1 less than 10, so 80 − 8 = 72.", ell="Frame: “8 groups of 9 is 72.”",
+        tier2="Read the chart down the 9 column to row 8.", watch="Writing 63 or 81. Response: “8 tens, then take 8.”",
+        tools=[{"k": "multchart", "col": 9, "hit": [8, 9]}],
+        support=_sup(["Make 8 rows of 9 counters.", "Add 1 counter to each row: 80. Take the 8 back: 72."], ["Draw an 8 by 9 array. Count in 9s: 9, 18, 27, ... 72."],
+                     "“9 is 1 less than 10, so 8 × 9 is 8 less than 80.”", [{"k": "array", "rows": 8, "cols": 9, "showTotal": True}])),
+    _gd(intro="In this box we write 1/2 in quarters.", steps=["Show 1 whole cut into 2 equal parts.", "Cut each half into 2: quarters.", "1 half is 2 quarters. Write 2."],
+        point="1/2 and 2/4 cover the same amount of the whole, so they are equivalent fractions.", ell="Frame: “1/2 = 2/4.”",
+        tier2="Fold a paper strip in half, then in half again.", watch="Writing 1. Response: “How many quarters fit in a half?”",
+        tools=[{"k": "fractionlines", "dens": [2, 4], "marks": ["1/2"]}],
+        support=_sup(["Fold a strip in half. Shade 1 half.", "Fold it in half again: 4 parts.", "Count the shaded quarters: 2."],
+                     ["Draw a bar in halves and a bar in quarters, the same length.", "1 half lines up with 2 quarters."],
+                     "“Same amount, different name.”", [{"k": "fractionbar", "den": 4, "shaded": 2}])),
+    _gd(intro="In this box we add 456 + 278.", steps=["Ones: 6 + 8 = 14. Write 4, exchange 1 ten.", "Tens: 5 + 7 + 1 = 13. Write 3, exchange 1 hundred.", "Hundreds: 4 + 2 + 1 = 7. Write 734."],
+        point="10 ones make 1 ten and 10 tens make 1 hundred, so we exchange when a place has 10 or more.", ell="Frame: “456 + 278 = 734.”",
+        tier2="Base 10 on a place value chart.", watch="Writing 6,124. Response: “Only 1 digit in each place. Exchange.”",
+        tools=[{"k": "column", "op": "+", "a": 456, "b": 278}],
+        support=_sup(["Build 456 and 278 with base 10.", "14 ones: swap 10 for 1 ten.", "13 tens: swap 10 for 1 hundred. Count: 734."],
+                     ["Number line: 456, jump 200 to 656, jump 70 to 726, jump 8 to 734."],
+                     "“10 ones make 1 ten. 10 tens make 1 hundred.”", [{"k": "pvchart", "cols": ["H", "T", "O"], "digits": 456},
+                                                                    {"k": "numberline", "from": 450, "to": 750, "step": 50, "open": True, "jumps": [[456, 656, "+200"], [656, 726, "+70"], [726, 734, "+8"]]}])),
+    _gd(intro="In this box we find the minutes from 3:35 to 4:10.", steps=["3:35 to 4:00 is 25 minutes.", "4:00 to 4:10 is 10 minutes.", "25 + 10 = 35 minutes."],
+        point="Count on to the next hour first, then on to the end time.", ell="Frame: “From 3:35 to 4:10 is 35 minutes.”",
+        tier2="Move the minute hand on a clock in 5s.", watch="Writing 75 (4:10 − 3:35 as numbers). Response: “An hour is 60 minutes, not 100.”",
+        tools=[{"k": "clock", "time": "3:35", "to": "4:10"}],
+        support=_sup(["Set a clock to 3:35.", "Turn the minute hand to 4:00: count 25 minutes.", "Turn on to 4:10: 10 more. 35 minutes."],
+                     ["Time number line: 3:35, jump 25 to 4:00, jump 10 to 4:10."],
+                     "“Jump to the hour first.”", [{"k": "clock", "time": "3:35", "to": "4:10"}])),
+]
+for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g

@@ -158,7 +158,7 @@ attach(L, {
           "Writing the same answer in every row. Response: “Which column for this row?”", tell="“Each row looks at a different digit.”", tools=[PV_T(72315)]),
         N("In this problem we choose the number that rounds to 40,000.", "35,000 to 44,999 round to 40,000. 35,000 is halfway, so it rounds to the next multiple: b).",
           ["Check each number.", "34,999 rounds to 30,000.", "35,000 rounds to 40,000.", "Circle b)."], "Frame: “___ rounds to 40,000.”", "Number line 30,000 to 50,000.",
-          "Circling 45,000. Response: “45,000 is halfway to 50,000.”", tell="“Check the thousands digit of each.”", tools=[NL_T(30000, 50000, 5000)]),
+          "Circling 45,000. Response: “45,000 is halfway to 50,000.”", tell="“Check the thousands digit of each.”", tools=[NL_T(30000, 50000, 5000, marks=[34999, 35000, 45000, 46000])]),
         N("In this problem we explain a mistake.", "Nearest 10,000: look at the thousands digit, 4. 4 is less than 5, so 24,555 rounds to 20,000.",
           ["Look at the thousands: 4.", "4 is less than 5.", "It rounds to 20,000."], "Frame: “Tiny looked at the ___. The thousands digit is ___.”",
           "Place value chart with TTh shaded.", "Agreeing with Tiny. Response: “Which digit do we look at for 10,000?”", tell="“Find the column first.”",
@@ -175,3 +175,121 @@ attach(L, {
           "Read the question aloud.", "Read aloud.", "Writing 38,000 for both. Note it.", reveals="The right column for each place."),
     ],
 })
+
+
+# ---- 27 Nov (QA qw7): Visual / concrete support card on every problem, warm-up wording and tools (pre-loaded)
+from lessons import _gd as _gd0
+
+
+def _sup(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _add_support(L, sup):
+    for sec, lst in sup.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, s in zip(L[sec], lst):
+            g = p.get("guide", "")
+            kw = dict(getattr(g, "kw", {}) or {})
+            if kw:
+                kw.setdefault("tools", s["tools"]); kw["support"] = s
+                p["guide"] = gd(**kw)
+            else:
+                p["guide"] = g + _gd0(support=s)
+
+
+_add_support(L, {
+    "prereq": [
+        _sup(["Build 470 with base 10: 4 hundreds, 7 tens.", "Ask: is it nearer 4 hundreds or 5 hundreds?", "3 more tens make 500. 7 tens take us back to 400."],
+             ["Draw a number line 400 to 500. Mark halfway, 450.", "Mark 470. It is after halfway."],
+             "“470 is after halfway, so it is closer to 500.”", [NL_T(400, 500, 10, marks=[450, 470])]),
+        _sup(["Build 4,700 with counters: 4 thousands, 7 hundreds.", "Add 3 hundreds: 5 thousands. Take 7 hundreds: 4 thousands."],
+             ["Number line 4,000 to 5,000 in 100s.", "Mark 4,700 between the 2 thousands."],
+             "“4,700 is more than 4,000 and less than 5,000.”", [NL_T(4000, 5000, 100, marks=[4700]), PV_T(4700, ("Th", "H", "T", "O"))]),
+        _sup(["Put 4 counters in the TTh column: 40,000.", "Add 1 more counter: 5 ten thousands."],
+             ["Number line 0 to 100,000 in 10,000s.", "Jump 1 step from 40,000 to 50,000."],
+             "“1 more ten thousand. 4 ten thousands, then 5.”", [PV_T(40000), NL_T(0, 100000, 10000, labels="all", marks=[40000, 50000])]),
+    ],
+    "ido": [
+        _sup(["Make a floor line with tape: 80,000 at one end, 90,000 at the other.", "Stand on 84,000. Count the steps to each end: 4 and 6.", "Fewer steps to 80,000."],
+             ["Number line 80,000 to 90,000 in 1,000s.", "Mark halfway, 85,000, in red.", "84,000 is before halfway."],
+             "“84,000 is before halfway, so it is closer to 80,000.”", [NL_T(80000, 90000, 1000, marks=[84000, 85000])]),
+        _sup(["Build 65,124 with counters on a TTh to O chart.", "Cover the TTh column with a blue card. Point to the thousands: 5 counters.", "5 is halfway or more: the next multiple, 70,000."],
+             ["Number line 60,000 to 70,000. Mark halfway, 65,000.", "65,124 is just after halfway."],
+             "“5 thousands is halfway, so we go to the next multiple.”", [PV_T(65124), NL_T(60000, 70000, 1000, marks=[65000, 65124])]),
+    ],
+    "wedo": [
+        _sup(["Tape floor line 20,000 to 30,000. Three students stand on 22,000, 25,000 and 28,000.", "Each walks to the closer end.", "25,000 is in the middle: it walks to 30,000."],
+             ["Number line 20,000 to 30,000. Mark halfway.", "Draw an arrow from each number to the closer multiple."],
+             "“Halfway rounds to the next multiple.”", [NL_T(20000, 30000, 1000, marks=[22000, 25000, 28000])]),
+        _sup(["Build 53,555 with counters.", "Cover the TTh column. Look one place right: 3 thousands.", "3 is less than 5: stay at 50,000."],
+             ["Number line 50,000 to 60,000. Mark halfway, 55,000.", "53,555 is before halfway."],
+             "“Look at the thousands, not the 5s. 3 is less than 5.”", [PV_T(53555), NL_T(50000, 60000, 1000, marks=[53555, 55000])]),
+        _sup(["Write each number on a card.", "Place the cards on a floor line 80,000 to 100,000.", "Keep the cards between 85,000 and 94,999."],
+             ["Number line 80,000 to 100,000. Mark 85,000 and 95,000.", "Shade the part between them: those round to 90,000."],
+             "“From 85,000 up to 94,999 rounds to 90,000.”", [NL_T(80000, 100000, 1000, marks=[84999, 85000, 91500, 95000])]),
+    ],
+    "youdo": [
+        _sup(["Build 32,442: 3 ten thousands, 2 thousands.", "Count thousands to 30,000 (2) and to 40,000 (8)."],
+             ["Number line 30,000 to 40,000. Mark halfway, 35,000.", "32,442 is before halfway."],
+             "“32,442 is closer to 30,000.”", [NL_T(30000, 40000, 1000, marks=[32442, 35000])]),
+        _sup(["Build 78,675. Cover the TTh column.", "Look one place right: 8 thousands. 8 is 5 or more: 80,000."],
+             ["Number line 70,000 to 80,000. Mark halfway.", "78,675 is after halfway."],
+             "“8 thousands is past halfway. It rounds to 80,000.”", [PV_T(78675), NL_T(70000, 80000, 1000, marks=[75000, 78675])]),
+        _sup(["Build 7,906: 0 ten thousands, 7 thousands.", "The multiple before is 0. The next is 10,000.", "7 thousands is past halfway (5 thousands)."],
+             ["Number line 0 to 10,000. Mark 5,000 and 7,906."],
+             "“0 is a multiple too. 7,906 is closer to 10,000.”", [NL_T(0, 10000, 1000, marks=[5000, 7906])]),
+        _sup(["Build 72,315 with counters.", "For each row, cover one column and look at the digit to its right.", "Do the same for 15,555."],
+             ["Number line 72,310 to 72,320: 72,315 is halfway, so 72,320.", "Number line 15,000 to 16,000: 15,555 is past halfway, so 16,000."],
+             "“Each row looks at a different digit. Same number, different multiples.”",
+             [PV_T(72315), PV_T(15555), NL_T(72310, 72320, 1, marks=[72315])]),
+        _sup(["Write each number on a card.", "Place them on a floor line 30,000 to 50,000.", "Find the card between 35,000 and 44,999."],
+             ["Number line 30,000 to 50,000. Mark 35,000 and 45,000.", "Only 35,000 is in the part that rounds to 40,000."],
+             "“35,000 is halfway, so it goes to the next multiple, 40,000.”", [NL_T(30000, 50000, 1000, marks=[34999, 35000, 45000, 46000])]),
+        _sup(["Build 24,555. Cover the TTh column.", "Look at the thousands: 4. 4 is less than 5."],
+             ["Number line 20,000 to 30,000. Mark halfway, 25,000.", "24,555 is just before halfway."],
+             "“Tiny looked at the 5s. The thousands digit is 4, so 20,000.”", [PV_T(24555), NL_T(20000, 30000, 1000, marks=[24555, 25000])]),
+        _sup(["Tape floor line 80,000 to 100,000. Put a card on 85,000 and on 95,000.", "Walk from 85,000 up. Stop before 95,000: 94,999."],
+             ["Number line 80,000 to 100,000. Mark both halfway points.", "Shade from 85,000 to just before 95,000."],
+             "“85,000 is the smallest. 95,000 goes to 100,000, so 94,999 is the greatest.”", [NL_T(80000, 100000, 1000, marks=[85000, 95000])]),
+    ],
+    "exit": [
+        _sup(["Build 46,830. Cover the TTh column.", "Thousands digit: 6. 6 is 5 or more: 50,000."],
+             ["Number line 40,000 to 50,000. Mark 45,000 and 46,830."],
+             "“46,830 is after halfway. It is closer to 50,000.”", [NL_T(40000, 50000, 1000, marks=[45000, 46830]), PV_T(46830)]),
+        _sup(["Build 38,472.", "Nearest 100: cover H, look at the tens: 7, so 38,500.", "Nearest 1,000: cover Th, look at the hundreds: 4, so 38,000."],
+             ["Number line 38,400 to 38,500: 38,472 is past halfway.", "Number line 38,000 to 39,000: 38,472 is before halfway."],
+             "“A new place means a new digit to look at.”", [PV_T(38472), NL_T(38000, 39000, 100, marks=[38472, 38500])]),
+    ],
+})
+
+L["warm4_guides"] = [
+    gd(intro="In this box we multiply 6 × 8.", steps=["Find 6 rows of 8.", "5 eights are 40.", "1 more eight: 48."],
+       point="6 × 8 means 6 groups of 8. 5 groups of 8 are 40, and 1 more group of 8 makes 48.", ell="Frame: “6 groups of 8 is 48.”",
+       tier2="Use the 5 × 8 fact: 40, then add 8.", watch="Writing 42 or 54. Response: “Count 6 groups of 8.”",
+       tools=[{"k": "multchart", "col": 8, "hit": [6, 8]}, {"k": "array", "rows": 6, "cols": 8, "showTotal": True}],
+       support=_sup(["Make 6 rows of 8 counters.", "Count 5 rows: 40. Add the last row: 48."], ["Draw a 6 by 8 array.", "Split it after 5 rows: 40 + 8."],
+                    "“6 eights. 5 eights and 1 more eight.”", [{"k": "array", "rows": 6, "cols": 8, "split": 5, "showTotal": True}])),
+    gd(intro="In this box we find 1,000 more than 23,450.", steps=["Find the thousands digit: 3.", "Add 1: 4.", "Write 24,450."],
+       point="1,000 is 1 thousand, so only the thousands digit changes: 3 thousands become 4 thousands.", ell="Frame: “1,000 more than 23,450 is 24,450.”",
+       tier2="Place value counters: add 1 counter in the thousands.", watch="Writing 23,550 (added to the hundreds). Response: “Which column is 1,000?”",
+       tools=[PV_T(23450)],
+       support=_sup(["Build 23,450 with counters.", "Add 1 thousands counter.", "Read 24,450."], ["Number line 22,000 to 26,000 in 1,000s.", "Jump 1,000 from 23,450."],
+                    "“1,000 more: the thousands go up by 1.”", [PV_T(23450), NL_T(22000, 26000, 1000, marks=[23450, 24450])])),
+    gd(intro="In this box we change QR 1 into dirhams.", steps=["Remember: QR 1 is 100 dirhams.", "Write 100."],
+       point="1 riyal is worth 100 dirhams, so 4 coins of 25 dh make QR 1.", ell="Frame: “QR 1 is 100 dirhams.”",
+       tier2="Count 25 dh coins: 25, 50, 75, 100.", watch="Writing 10. Response: “Count the 25 dh coins to QR 1.”",
+       tools=[{"k": "coins", "coins": [25, 25, 25, 25], "bills": [1]}],
+       support=_sup(["Lay out 4 coins of 25 dh.", "Count 25, 50, 75, 100.", "Put a QR 1 note beside them: the same."], ["Draw a bar of QR 1 split into 4 parts of 25 dh."],
+                    "“100 dirhams make 1 riyal.”", [{"k": "coins", "coins": [25, 25, 25, 25], "bills": [1], "total": True}])),
+    gd(intro="In this box we add 456 + 378.", steps=["Ones: 6 + 8 = 14. Write 4, regroup 1 ten.", "Tens: 5 + 7 + 1 = 13. Write 3, regroup 1 hundred.", "Hundreds: 4 + 3 + 1 = 8. Write 834."],
+       point="10 ones make 1 ten and 10 tens make 1 hundred, so we regroup twice.", ell="Frame: “10 ones make 1 ten.”",
+       tier2="Base 10 on a place value chart; exchange 10 ones for a ten.", watch="Writing 7,214 (no regrouping). Response: “Can a column hold 14?”",
+       tools=[{"k": "column", "op": "+", "a": 456, "b": 378}],
+       support=_sup(["Build 456 and 378 with base 10.", "Push the ones together: 14. Swap 10 ones for 1 ten.", "Push the tens: 13. Swap 10 tens for 1 hundred.", "Count: 834."],
+                    ["Draw the column method on grid paper.", "Write the regrouped 1s small under the line."],
+                    "“When a column gets 10 or more, we regroup.”", [{"k": "column", "op": "+", "a": 456, "b": 378}, PV_T(456, ("H", "T", "O"))])),
+]
+for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g

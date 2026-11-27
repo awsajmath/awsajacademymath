@@ -14,10 +14,10 @@ FEV = fr("faces {S} &nbsp;edges {S}") + fr("vertices {S}")
 S3 = lambda *n: {"k": "shapes3d", "shapes": list(n)}
 
 WARM4 = [
-    calc("7 × 12 =", "84", "Multiplication", "fluency"),
+    calc("7 × 8 =", "56", "Multiplication", "fluency"),
     Wm(wq("Is the angle acute or obtuse?", angle(130, R=80), pick("acute", "obtuse")), "obtuse", "Is a 130° angle acute or obtuse?", "Angles", "last week"),
-    calc("7/10 + 20/100 =", "90/100", "Fractions", "last month"),
-    calc("4,560 + 2,380 =", "6,940", "Addition", "last term"),
+    Wm(wq("Circle the bigger fraction.", None, pick("1/3", "1/5")), "1/3", "Which is bigger: 1/3 or 1/5?", "Fractions", "earlier grade"),
+    calc("456 + 238 =", "694", "Addition", "last term"),
 ]
 
 L = dict(
@@ -78,7 +78,7 @@ L = dict(
     ],
 )
 L["student_intro"] = "In this lesson we will count the faces, edges and vertices of 3D shapes."
-finish_warm(L, WARM4, "Split 7 × 12 into 7 × 10 + 7 × 2; check the angle with a paper corner; add tenths with a decimal grid; add thousands, hundreds, tens.")
+finish_warm(L, WARM4, "Split 7 × 8 into 5 × 8 + 2 × 8; check the angle with a paper corner; compare 1/3 and 1/5 with fraction strips; add hundreds, tens, ones.")
 
 L["guide_src"] = "Guide D · WRM Y5 · Summer · Block 1 · Step 10 · 3-D shapes"
 L["guide_url"] = "https://drive.google.com/file/d/1wbhbrpRPnozzR9MoqxXNh2jXjOIir91n/view"
@@ -87,7 +87,7 @@ L["guide"] = guide(
     dnm="count what you cannot see (dashed edges, the back and bottom). Curved surfaces: a sphere has 0 edges and 0 vertices.",
     model="Real solids to hold, with stickers on faces as they are counted; pictures with hidden edges dashed.",
     avoid="Counting only what the picture shows. Mixing up an edge (a line) and a vertex (a point).",
-    strands=["multiplication (fluency)", "angles (last week)", "fractions (last month)", "addition (last term)"],
+    strands=["multiplication (fluency)", "angles (last week)", "fractions (earlier grade)", "addition (last term)"],
     checks=["The shape is a cube.", "A pentagon has 5 sides.", "Each face of a cube is a square."],
     gate="if the 3D shape names or 2D face names are not secure, run the TA pre-teach (name and handle the solids) first.",
     vocab=[("face", "a flat surface of a 3D shape"), ("edge", "where 2 faces meet"), ("vertex", "a corner where edges meet")],
@@ -172,3 +172,133 @@ attach(L, {
     ],
 })
 keep_amounts(L)
+
+
+# ---- 27 Nov (QA qw7): Visual / concrete support card on every problem, warm-up wording and tools (pre-loaded)
+from lessons import _gd as _gd0
+
+
+def _sup(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _add_support(L, sup):
+    for sec, lst in sup.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, s in zip(L[sec], lst):
+            g = p.get("guide", "")
+            kw = dict(getattr(g, "kw", {}) or {})
+            if kw:
+                kw.setdefault("tools", s["tools"]); kw["support"] = s
+                p["guide"] = gd(**kw)
+            else:
+                p["guide"] = g + _gd0(support=s)
+
+
+F3 = lambda *n: {"k": "shapes3d", "shapes": list(n), "show": ["faces", "edges", "vertices"]}
+_add_support(L, {
+    "prereq": [
+        _sup(["Hold a real cube (a dice or a box).", "Touch each face: all squares, all the same size.", "Say: “It is a cube.”"],
+             ["Look at the picture.", "Trace the front face: a square.", "All 6 faces are equal squares."],
+             "“A cube is solid. Every face is the same square.”", [S3("cube")]),
+        _sup(["Make a pentagon with 5 straws or sticks.", "Touch and count each side: 1, 2, 3, 4, 5."],
+             ["Draw a pentagon.", "Number each side as you count it."],
+             "“Penta means 5. A pentagon has 5 sides.”", [{"k": "shapes2d", "shapes": ["pentagon"], "show": ["sides"]}]),
+        _sup(["Press a cube onto paper and draw round one face.", "Count its sides: 4 equal sides.", "It is a square."],
+             ["Open the cube's net: 6 squares.", "Point to one face: a square."],
+             "“A face is flat. A cube's flat face is a square.”", [{"k": "shapes3d", "shape": "cube", "show": ["faces2d"]}]),
+    ],
+    "ido": [
+        _sup(["Hold a real cube. Put a sticker on each face as you count: 6.", "Run a finger along each edge: top 4, bottom 4, up 4: 12.",
+              "Press each corner: top 4, bottom 4: 8."],
+             ["Look at the dashed lines: hidden edges.", "Count in an order: top, bottom, around.", "Write 6, 12, 8."],
+             "“Count in an order, so we do not miss any. Hidden ones count too.”", [F3("cube")]),
+        _sup(["Hold a triangular prism (or a cheese box).", "Stickers: 2 triangle faces and 3 rectangle faces: 5.",
+              "Edges: 3 on each triangle and 3 long ones: 9. Vertices: 3 on each triangle: 6."],
+             ["Trace the 2 triangles in one color.", "Trace the 3 long edges in another color.", "Count: 5 faces, 9 edges, 6 vertices."],
+             "“The 3 long edges join the 2 triangles. Count them too.”", [F3("triangular prism")]),
+        _sup(["Hold each real shape: cone, cylinder, pyramid, ball.", "Feel the flat faces and the curved surfaces.", "Match each one to A, B, C, D."],
+             ["Draw the flat faces under each picture: 1 circle, 2 circles, a square and 4 triangles, none.", "Name each shape."],
+             "“The flat faces tell us the name.”", [{"k": "shapes3d", "shapes": ["cone", "cylinder", "square pyramid", "sphere"], "show": ["faces2d"], "hideNames": True}]),
+    ],
+    "wedo": [
+        _sup(["Hold a square-based pyramid.", "Stickers on faces: 1 square and 4 triangles: 5.", "Edges: 4 round the base, 4 up: 8. Vertices: 4 on the base, 1 on top: 5."],
+             ["Trace the base edges in one color, the slant edges in another.", "Dot each vertex. Count: 5."],
+             "“Do not forget the vertex at the top.”", [F3("square pyramid")]),
+        _sup(["Hold a box (cuboid). Turn it over.", "Put a sticker on each face: 6.", "Count edges 4 + 4 + 4 = 12. Vertices 4 + 4 = 8."],
+             ["Look at the dashed lines: the hidden edges.", "Count the 3 faces we see and the 3 hidden: 6."],
+             "“A cuboid counts like a cube: 6, 12, 8.”", [F3("cuboid")]),
+        _sup(["Hold a ball. Run a finger all over it.", "Is there a line where 2 faces meet? No: 0 edges.", "Is there a corner? No: 0 vertices."],
+             ["Look at the sphere picture.", "No straight lines, no corners."],
+             "“A sphere has 1 curved surface. No edges, no vertices.”", [F3("sphere")]),
+        _sup(["Hold a cone, a cylinder and a ball.", "Count the circle faces: cone 1, cylinder 2, ball 0.", "2 circles: the cylinder."],
+             ["Draw the flat faces of each shape.", "Find the one with 2 circles."],
+             "“Count the flat circle faces.”", [{"k": "shapes3d", "shapes": ["cone", "cylinder", "sphere"], "show": ["faces2d"]}]),
+    ],
+    "youdo": [
+        _sup(["Hold a cereal box.", "Touch each face: all rectangles.", "Say: “It is a cuboid.”"],
+             ["Trace one face: a rectangle.", "Rectangle faces: cuboid."],
+             "“A cuboid has rectangle faces.”", [{"k": "shapes3d", "shape": "cuboid", "show": ["faces2d"]}]),
+        _sup(["Hold a triangular-based pyramid.", "Stickers: 4 triangle faces.", "Edges: 3 on the base, 3 up: 6. Vertices: 3 on the base, 1 on top: 4."],
+             ["Dot each vertex in the picture.", "Trace each edge. Count: 4, 6, 4."],
+             "“Count the base too.”", [F3("triangular pyramid")]),
+        _sup(["Hold a cube. Put a sticker on each face.", "Count the stickers: 6."],
+             ["Draw the cube's net: 6 squares.", "Count the squares."],
+             "“Faces are flat surfaces, not corners.”", [{"k": "shapes3d", "shape": "cube", "show": ["faces", "net"]}]),
+        _sup(["Hold a cube: count the edges 4 + 4 + 4 = 12.", "Hold a prism: count the vertices 3 + 3 = 6."],
+             ["Point to the column title first.", "Fill one gap at a time."],
+             "“Read the top of the column. Then count.”", [F3("cube", "triangular prism")]),
+        _sup(["Hold a ball.", "Look for a corner: there is none."],
+             ["Draw a sphere.", "Can you dot a vertex? No."],
+             "“One shape with no vertices makes it false.”", [F3("sphere")]),
+        _sup(["Hold each shape. Dot the vertices with a sticker.", "Count: cube 8, pyramid 5, prism 6, triangular pyramid 4.", "Even numbers: 8, 6, 4."],
+             ["Write the vertex number under each picture.", "Circle the even numbers."],
+             "“Even numbers make pairs: 4, 6, 8.”", [F3("cube", "square pyramid", "triangular prism", "triangular pyramid")]),
+        _sup(["Take 2 paper triangles and 3 paper rectangles.", "Fold them into a solid.", "It is a triangular prism."],
+             ["Draw the net: 3 rectangles in a row, a triangle at each side.", "Name the shape."],
+             "“2 triangle faces at the ends: a triangular prism.”", [{"k": "shapes3d", "shape": "triangular prism", "show": ["net"], "hideNames": True}]),
+        _sup(["Hold a prism. Run a finger round each triangle: 3 + 3 = 6.", "Now run along the 3 long edges.", "6 + 3 = 9 edges."],
+             ["Color the triangle edges red, the long edges blue.", "Count all of them: 9."],
+             "“Mo missed the 3 long edges.”", [F3("triangular prism")]),
+    ],
+    "exit": [
+        _sup(["Hold a box. Stickers on faces: 6.", "Edges 12, vertices 8."], ["Count the dashed edges too."],
+             "“Hidden faces, edges and vertices count.”", [F3("cuboid")]),
+        _sup(["Hold a ball. Feel for a corner: none."], ["Picture a sphere: no vertices."],
+             "“A sphere has 0 vertices.”", [F3("sphere")]),
+    ],
+})
+
+L["warm4_guides"] = [
+    gd(intro="In this box we multiply 7 × 8.", steps=["Find 5 × 8 = 40.", "Add 2 more eights: 16.", "40 + 16 = 56."],
+       point="7 × 8 means 7 groups of 8. 5 eights are 40 and 2 more eights are 16, so 56.", ell="Frame: “7 groups of 8 is 56.”",
+       tier2="Read the chart down the 8 column to row 7.", watch="Writing 54 or 63. Response: “Count 7 groups of 8.”",
+       tools=[{"k": "multchart", "hit": [7, 8], "col": 8}, {"k": "array", "rows": 7, "cols": 8, "showTotal": True}],
+       support=_sup(["Make 7 rows of 8 counters.", "Count 5 rows: 40. Add 2 rows: 56."], ["Draw a 7 by 8 array.", "Split it after 5 rows: 40 + 16."],
+                    "“5 eights and 2 eights make 7 eights.”", [{"k": "array", "rows": 7, "cols": 8, "split": 5, "showTotal": True}])),
+    gd(intro="In this box we sort a 130° angle.", steps=["Compare it with a square corner.", "It is wider than a right angle.", "Circle obtuse."],
+       point="A right angle is 90°. 130° is more than 90° and less than 180°, so it is obtuse.", ell="Frame: “It is bigger than a right angle. It is obtuse.”",
+       tier2="Hold a paper corner on the angle.", watch="Circling acute. Response: “Is it smaller or bigger than the paper corner?”",
+       tools=[{"k": "angle", "deg": 130, "hideDeg": False}],
+       support=_sup(["Fold a paper square corner: a right angle.", "Put it on the angle: the angle opens wider.", "Wider than a right angle: obtuse."],
+                    ["Draw a right angle on top in a color.", "See the extra opening past 90°."],
+                    "“Obtuse is bigger than a right angle.”", [{"k": "angle", "deg": 130}])),
+    gd(intro="In this box we compare 1/3 and 1/5.", steps=["Show 1 whole cut into 3 equal parts.", "Show the same whole cut into 5.", "1 third is bigger. Circle 1/3."],
+       point="The same whole cut into fewer equal parts makes bigger parts, so 1/3 is bigger than 1/5.", ell="Frame: “1/3 is bigger than 1/5.”",
+       tier2="Lay a 1/3 strip under a 1/5 strip.", watch="Circling 1/5 because 5 is bigger. Response: “More parts, so each part is smaller.”",
+       tools=[{"k": "fractionlines", "dens": [3, 5], "marks": ["1/3", "1/5"]}],
+       support=_sup(["Fold one paper strip into 3 equal parts, another into 5.", "Lay 1 part of each side by side.", "The third is longer."],
+                    ["Draw 2 equal bars: one in 3 parts, one in 5.", "Shade 1 part of each. Compare."],
+                    "“Fewer parts, bigger parts.”", [{"k": "fractionbar", "den": 3, "shaded": 1}, {"k": "fractionbar", "den": 5, "shaded": 1}])),
+    gd(intro="In this box we add 456 + 238.", steps=["Ones: 6 + 8 = 14. Write 4, regroup 1 ten.", "Tens: 5 + 3 + 1 = 9.", "Hundreds: 4 + 2 = 6. Write 694."],
+       point="We add ones, tens and hundreds. 14 ones is 1 ten and 4 ones, so 1 ten goes to the tens.", ell="Frame: “456 + 238 = 694.”",
+       tier2="Base 10 on a place value chart.", watch="Writing 6,814 or 684. Response: “14 ones is 1 ten and 4 ones.”",
+       tools=[{"k": "column", "op": "+", "a": 456, "b": 238}],
+       support=_sup(["Build 456 and 238 with base 10.", "Put the ones together: 14. Swap 10 ones for 1 ten.", "Count: 6 hundreds, 9 tens, 4 ones."],
+                    ["Number line: 456, jump 200 to 656, jump 30 to 686, jump 8 to 694."],
+                    "“10 ones make 1 ten.”", [{"k": "pvchart", "cols": ["H", "T", "O"], "digits": "456"},
+                                              {"k": "numberline", "from": 450, "to": 700, "step": 50, "open": True, "jumps": [[456, 656, "+200"], [656, 686, "+30"], [686, 694, "+8"]]}])),
+]
+for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g

@@ -15,8 +15,8 @@ PV = lambda d: {"k": "pvchart", "cols": ["TTh", "Th", "H", "T", "O"], "digits": 
 WARM4 = [
     calc("9 × 7 =", "63", "Multiply", "fluency"),
     Wm(wq("Write 45/100 as a decimal.", None, "45/100 = {B}"), "0.45", "45/100 = ___", "Decimals", "last week"),
-    Wm(wq("Order from smallest to greatest.", None, "0.4 · 0.35 · 0.5") + fr("{B}, {B}, {B}"), "0.35, 0.4, 0.5", "Order 0.4, 0.35, 0.5", "Compare decimals", "last month"),
-    calc("5,204 − 1,867 =", "3,337", "Subtract 4-digit numbers", "last term"),
+    Wm(wq("How many right angles does a rectangle have?", None, "{B}"), "4", "How many right angles does a rectangle have?", "Shapes", "last month"),
+    calc("504 − 167 =", "337", "Subtract", "last term"),
 ]
 
 L = dict(
@@ -74,7 +74,7 @@ L = dict(
     ],
 )
 L["student_intro"] = "In this lesson we will convert kilograms and kilometers. Kilo means 1,000."
-finish_warm(L, WARM4, "Give a multiplication chart for box 1, a hundred grid for box 2, a place value chart for box 3 and grid paper for box 4.")
+finish_warm(L, WARM4, "Give a multiplication chart for box 1, a hundred grid for box 2, a rectangle to point at for box 3 and grid paper for box 4.")
 
 L["guide_src"] = "Guide D · WRM Y5 · Summer · Block 5 · Step 1 · Kilograms and kilometres"
 L["guide_url"] = "https://drive.google.com/file/d/1gRPWrY7SDqE2e2U5HKl9tQq3gMNb3yqx/view"
@@ -83,7 +83,7 @@ L["guide"] = guide(
     dnm="decide the direction first: big unit to small unit gives MORE of them (× 1,000); small to big gives fewer (÷ 1,000).",
     model="A double number line (kg over g) and a conversion table; a place value chart for × and ÷ 1,000.",
     avoid="“Add 3 zeros” or “move the decimal point” (say × 1,000 and use the place value chart); millimeters (next step).",
-    strands=["multiply (fluency)", "decimals (last week)", "compare decimals (last month)", "subtract 4-digit numbers (last term)"],
+    strands=["multiply (fluency)", "decimals (last week)", "shapes (last month)", "subtract (last term)"],
     checks=["6 × 1,000 = 6,000.", "4,000 ÷ 1,000 = 4.", "1 m = 100 cm."],
     gate="if × and ÷ 1,000 are not secure, practice on a place value chart first: each digit moves 3 places.",
     vocab=[("kilogram (kg)", "1,000 grams"), ("kilometer (km)", "1,000 meters"), ("convert", "change units: 1 kg = 1,000 g")],
@@ -171,3 +171,113 @@ attach(L, {
           "Writing 3,000,000. Note it.", reveals="Small to big: ÷ 1,000."),
     ],
 })
+
+
+# ---- 27 Nov (QA qw7): Visual / concrete support card on every problem, warm-up wording and tools (pre-loaded)
+from lessons import _gd as _gd0
+
+
+def _sup(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _add_support(L, sup):
+    """append the support card to each problem's note; a note with no Tools row gets the card's tools as its Tools row."""
+    for sec, lst in sup.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, s in zip(L[sec], lst):
+            g = str(p.get("guide") or "")
+            if 'class="gtools"' not in g.split("<details")[0]: g = _gd0(tools=s["tools"]) + g
+            p["guide"] = g + _gd0(support=s)
+
+
+CV = lambda pair, rows: {"k": "convert", "pair": pair, "rows": rows}
+
+
+def _big2small(n, big, small, pair):
+    """support card: n big units to small units (× 1,000)."""
+    ex = "1 kg bag of rice" if big == "kg" else "1 km walk (about 10 laps of a 100 m track)"
+    return _sup([f"Hold a {ex}: 1 {big} = 1,000 {small}.", f"Put out {n} cards, each says 1,000 {small}.", f"Count in 1,000s: {n} × 1,000 = {n * 1000:,} {small}."],
+                [f"Double number line: {big} on top 0 to {n}, {small} below in 1,000s.", f"Under {n} {big} write {n * 1000:,} {small}."],
+                f"“1 {big} is 1,000 {small}. {n} {big} is {n} thousands of {small}.”", [CV(pair, [1, 2, n] if n > 2 else [1, 2, 3]), PV(f"{n * 1000:,}")])
+
+
+def _small2big(n, big, small, pair):
+    """support card: n,000 small units to big units (÷ 1,000)."""
+    return _sup([f"Show {n * 1000:,} {small} as {n} cards of 1,000 {small}.", f"Each card is 1 {big}. Count the cards: {n}.", f"{n * 1000:,} {small} = {n} {big}."],
+                [f"Double number line: {small} in 1,000s, {big} on top.", f"Find {n * 1000:,} {small}. Read the {big} above it: {n}."],
+                f"“How many 1,000s in {n * 1000:,}? Fewer big units, so divide.”", [CV(pair, [1, 2, n] if n > 2 else [1, 2, 3]), PV(f"{n * 1000:,}")])
+
+
+_add_support(L, {
+    "prereq": [
+        _sup(["Put 6 thousands counters on a place value chart.", "Read the number: 6,000."], ["Number line 0 to 6,000 in 1,000s: 6 jumps."],
+             "“6 lots of 1,000 is 6 thousands.”", [PV("6,000"), {"k": "numberline", "from": 0, "to": 6000, "step": 1000, "jumps": [[0, 1000, ""], [1000, 2000, ""], [2000, 3000, ""], [3000, 4000, ""], [4000, 5000, ""], [5000, 6000, ""]]}]),
+        _sup(["Build 4,000 with thousands counters.", "Count the thousands counters: 4."], ["Number line 0 to 4,000 in 1,000s. Count the jumps: 4."],
+             "“4,000 is 4 thousands.”", [PV("4,000"), {"k": "numberline", "from": 0, "to": 4000, "step": 1000, "labels": "all"}]),
+        _sup(["Lay a meter stick on the table.", "Count the cm in 10s: 10, 20 ... 100."], ["Draw a bar of 1 m split into 10 parts of 10 cm."],
+             "“1 meter is 100 centimeters.”", [CV("m-cm", [1, 2, 3]), {"k": "ruler", "unit": "cm", "length": 30}]),
+    ],
+    "ido": [
+        _big2small(4, "kg", "g", "kg-g"),
+        _small2big(7, "km", "m", "km-m"),
+        _sup(["Put 2 bags of 1 kg (1,000 g each) and a 300 g bag together.", "Count: 1,000, 2,000, then 300 more: 2,300 g."],
+             ["Bar: 1,000 g · 1,000 g · 300 g. Add the parts: 2,300 g."], "“2 kg is 2,000 g. Add the 300 g.”",
+             [PV("2,300"), {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [1000, 1000, 300], "unit": "g", "answer": 2300}]),
+    ],
+    "wedo": [
+        _sup(["Use 1 kg bags: 3 bags is 3,000 g, 8 bags is 8,000 g.", "5,000 g: make 1,000 g groups. 5 groups: 5 kg."],
+             ["Table kg | g. Count in 1,000s down the g column."], "“kg to g: × 1,000. g to kg: ÷ 1,000.”", [CV("kg-g", [3, 8, 5])]),
+        _sup(["9 km: 9 cards of 1,000 m: 9,000 m.", "12,000 m: group in 1,000s: 12 groups, 12 km."],
+             ["Double number line: km 0 to 12, m in 1,000s."], "“Each km is 1,000 m.”", [CV("km-m", [9, 12]), PV("12,000")]),
+        _sup(["Put 3 kg (3 bags of 1,000 g) on one pan and 2,800 g on the other.", "3,000 g is more than 2,800 g."],
+             ["Number line in grams 2,500 to 3,000. Mark 2,800 and 3,000."], "“Same units first, then compare.”",
+             [CV("kg-g", [1, 2, 3]), {"k": "numberline", "from": 2500, "to": 3000, "step": 100, "marks": [2800, 3000]}]),
+        _sup(["Take 2,000 g: 2 bags of 1,000 g.", "How many kg? 2. 2 is fewer than 2,000, so we divide."],
+             ["Table: g 2,000 → kg 2. The number got smaller: ÷ 1,000."], "“Grams to kilograms: fewer units, so divide.”", [CV("kg-g", [1, 2, 3])]),
+    ],
+    "youdo": [
+        _big2small(6, "kg", "g", "kg-g"), _small2big(4, "km", "m", "km-m"), _big2small(15, "km", "m", "km-m"),
+        _sup(["Line 1: 2 kg is 2 bags of 1,000 g: 2,000 g, not 200 g. False.", "Line 2: 8 cards of 1,000 g: 8 kg. True.", "Line 3: 1 km and 500 m: 1,000 + 500 = 1,500 m. True."],
+             ["Table kg | g and km | m. Check each line."], "“Kilo means 1,000.”", [CV("kg-g", [2, 8]), CV("km-m", [1, 2])]),
+        _sup(["Hold a 1 kg bag of sugar.", "A rice bag is like 5 of them: 5 kg.", "5 g is 5 paper clips: too light."],
+             ["Scale 0 to 10 kg with the pointer at 5."], "“Think about lifting it.”", [{"k": "scale", "mode": "dial", "value": 5, "max": 10, "unit": "kg"}]),
+        _sup(["Build 4,750 with place value counters.", "The 4 thousands are 4 kg.", "The 7 hundreds and 5 tens are 750 g."],
+             ["Bar: 1,000 · 1,000 · 1,000 · 1,000 · 750. 4 kg and 750 g."], "“Find the whole kilograms first.”",
+             [PV("4,750"), {"k": "barmodel", "mode": "partwhole", "whole": 4750, "parts": [1000, 1000, 1000, 1000, 750], "unit": "g"}]),
+        _sup(["2 kg: 2 bags of 1,000 g = 2,000 g.", "Take 750 g away: open 1 bag, take 750, 250 left.", "1,000 + 250 = 1,250 g left."],
+             ["Bar of 2,000 g: 750 used, ? left. 2,000 − 750 = 1,250."], "“Same units first, then subtract.”",
+             [{"k": "barmodel", "mode": "partwhole", "whole": 2000, "parts": [750, "?"], "unit": "g", "answer": 1250}, CV("kg-g", [1, 2])]),
+        _sup(["Take a 1,000 g bag. Share it into 2 equal halves.", "Each half is 500 g. 0.5 kg is half: 500 g."],
+             ["Bar of 1,000 g in 2 halves: 500 g each.", "Number line 0 to 1 kg: 0.5 sits at 500 g."], "“0.5 means half. Half of 1,000 is 500.”",
+             [{"k": "barmodel", "mode": "share", "total": 1000, "groups": 2, "each": "?", "answer": 500, "unit": "g"}, {"k": "numberline", "from": 0, "to": 1, "step": 0.1, "decimals": 1, "marks": [0.5]}]),
+    ],
+    "exit": [_big2small(5, "kg", "g", "kg-g"), _small2big(3, "km", "m", "km-m")],
+})
+
+L["warm4_guides"] = [
+    gd(intro="In this box we multiply 9 × 7.", steps=["Think 10 × 7 = 70.", "Take away 1 seven: 63.", "Write 63."],
+       point="9 sevens is 1 seven less than 10 sevens: 70 − 7 = 63.", ell="Frame: “9 × 7 = 63.”", tier2="Count in 7s on a multiplication chart.",
+       watch="Writing 56 or 72. Response: “Count 9 groups of 7.”", tools=[{"k": "multchart", "hit": [9, 7]}, {"k": "array", "rows": 9, "cols": 7, "showTotal": True}],
+       support=_sup(["Make 9 rows of 7 counters.", "5 rows: 35. 4 rows: 28. 35 + 28 = 63."], ["Draw a 9 by 7 array split after 5 rows."],
+                    "“5 sevens and 4 sevens make 9 sevens.”", [{"k": "array", "rows": 9, "cols": 7, "split": 5, "showTotal": True}])),
+    gd(intro="In this box we write 45 hundredths as a decimal.", steps=["45 hundredths: 4 tenths and 5 hundredths.", "Write 0.45."],
+       point="The tenths digit is 4 and the hundredths digit is 5: 0.45.", ell="Frame: “45 hundredths is 0.45.”", tier2="Shade 45 squares on a hundred grid.",
+       watch="Writing 4.5 or 0.045. Response: “How many hundredths? 2 places after the point.”",
+       tools=[{"k": "decimalgrid", "grid": 100, "shaded": 45}, {"k": "pvchart", "cols": ["O", "t", "h"], "digits": "0.45"}],
+       support=_sup(["Shade 45 squares on a hundred grid: 4 full columns and 5 more.", "4 columns are 4 tenths. 5 squares are 5 hundredths."],
+                    ["Place value chart O . t h: 0 . 4 5."], "“4 tenths and 5 hundredths is 0.45.”", [{"k": "decimalgrid", "grid": 100, "shaded": 45}])),
+    gd(intro="In this box we count the right angles in a rectangle.", steps=["Look at each corner.", "Each corner is a square corner.", "Write 4."],
+       point="A rectangle has 4 square corners: 4 right angles.", ell="Frame: “A rectangle has 4 right angles.”", tier2="Fit the corner of a paper into each corner.",
+       watch="Writing 2. Response: “Check every corner.”", tools=[{"k": "shapes2d", "shape": "rectangle", "show": ["angles"]}],
+       support=_sup(["Take a paper rectangle.", "Put the corner of a book in each corner. It fits 4 times."], ["Draw a rectangle. Mark each square corner."],
+                    "“A square corner is a right angle.”", [{"k": "shapes2d", "shape": "rectangle", "show": ["angles"]}])),
+    gd(intro="In this box we subtract 504 − 167.", steps=["Ones: 4 − 7 cannot. No tens: exchange 1 hundred for 10 tens, then 1 ten for 10 ones.", "14 − 7 = 7. Tens: 9 − 6 = 3.", "Hundreds: 4 − 1 = 3. Write 337."],
+       point="When a place has 0, we exchange from the next place first.", ell="Frame: “504 − 167 = 337.”", tier2="Base 10 on a place value chart.",
+       watch="Writing 463 (bottom from top). Response: “Exchange first.”", tools=[{"k": "column", "op": "-", "a": 504, "b": 167}],
+       support=_sup(["Build 504 with base 10.", "Swap 1 hundred for 10 tens, then 1 ten for 10 ones.", "Take 167 away. Read 337."],
+                    ["Number line: from 167 jump 33 to 200, then 304 to 504. 33 + 304 = 337."], "“We exchange when there are not enough.”",
+                    [{"k": "pvchart", "cols": ["H", "T", "O"], "digits": "504"}, {"k": "numberline", "from": 160, "to": 510, "step": 10, "labels": "ends", "open": True, "jumps": [[167, 200, "33"], [200, 504, "304"]]}])),
+]

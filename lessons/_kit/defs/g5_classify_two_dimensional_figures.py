@@ -34,7 +34,7 @@ L = dict(
              a="12 cubes", slide="Count the cubes.", strand="Volume", when="last month", calc=False),
         dict(q=f'Find the missing angle.<div class="vis">{triangle_angles(60, 70)}</div><p class="frame">{BOX}°</p>', a="50°",
              slide="Find the missing angle.", strand="Angles", when="last week", calc=False),
-        dict(q=f'<p class="big">⅖ of 30 = {SBOX}</p>', a="12", slide="⅖ of 30 = ___", strand="Fractions", when="last term", calc=True),
+        dict(q=f'<p class="big">2/5 of 30 = {SBOX}</p>', a="12", slide="2/5 of 30 = ___", strand="Fractions", when="last term", calc=True),
     ],
     prereq=[
         dict(q=f'Count the right angles.<div class="vis">{quad("rectangle", marks=["right"])}</div><p class="frame">{BOX}</p>',
@@ -249,3 +249,119 @@ exit_swap(L, dict(wide=True, prompt="Draw 3 different quadrilaterals. Write the 
         watch="3 squares of different sizes. Note it: “different” means a different name.")), tell="“Check the properties. Is it true for every one?”", steps=["A rhombus has 4 equal sides.", "Does every square have 4 equal sides? Yes.", "So every square is a rhombus. Circle True."])
 # This sheet's exit ticket holds 1 problem: the test-format problem goes first (the other exit problem prints on Extra Practice).
 L["exit"][0], L["exit"][1] = L["exit"][1], L["exit"][0]
+
+
+# ---- 27 Nov (QA qw7) ----
+# The exit held 2 "draw 3 quadrilaterals" problems (the old dot-grid one and the test-format one): the old one is dropped.
+L["exit"] = [L["exit"][0], L["exit"][2]]
+# exit_swap gave the moved parallelogram problem (now You Do 7) square-and-rhombus steps: its note is rebuilt for itself.
+L["youdo"][6]["guide"] = _gd(
+    intro="We find every name for a parallelogram.", point="★★ quadrilateral, parallelogram: 2 pairs of parallel sides, but no right angles and the sides are not all equal.",
+    steps=["1. 4 sides: quadrilateral.", "2. 2 pairs of parallel sides: parallelogram.", "3. No right angles: not a rectangle or a square.", "4. Sides not all equal: not a rhombus."],
+    tell="“Check each name. Is it true for this shape?”", ell="Read the names aloud. Frame: “It is not a ___ because ___.”", tier2="Name cards: yes pile and no pile.",
+    watch="Circling rhombus. Response: “Are all 4 sides equal? Look at the ticks.”", tools=[S2("parallelogram")])
+
+
+def _sup(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _names(shape, yes, no_why):
+    """support for 'circle every name': test a paper shape against each property card."""
+    return _sup([f"Hold up a paper {shape}. Lay 5 name cards in a row.", "Test each card: count the sides, check corners with a paper corner, measure sides with a strip, check parallel sides with 2 rulers.",
+                 f"Keep the cards that fit: {yes}."],
+                ["Draw the family tree. Color the boxes that fit.", f"Stop where it does not fit: {no_why}."],
+                "“One shape can have many names. Check the property for each name.”", [S2(shape), S2("parallelogram", "rectangle", "rhombus", "square")])
+
+
+def _tf(a, b, ans, why):
+    return _sup([f"Get a pile of paper {a}s of different sizes.", f"Test each one for the {b} property: {why}.", f"Every one passes? True. One fails? False. Here: {ans}."],
+                [f"Find {a} and {b} on the family tree.", f"Is {a} under {b}? Under means it has all its properties."],
+                f"“Check the property, not how it looks.”", [S2(a, b, show=("sides", "angles"))])
+
+
+def _add_support(L, sup):
+    for sec, lst in sup.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, s_ in zip(L[sec], lst):
+            p["guide"] = p.get("guide", "") + _gd(support=s_)
+
+
+_add_support(L, {
+    "prereq": [
+        _sup(["Fold a sheet of paper to make a square corner.", "Test each corner of a paper rectangle: 4 fit."], ["Draw a small square in each corner that fits.", "Count the squares: 4."],
+             "“A right angle is a square corner.”", [S2("rectangle", show=("angles",)), {"k": "angle", "deg": 90}]),
+        _sup(["Lay 2 pencils along opposite sides of each paper shape.", "Slide one: if they stay the same distance apart, they are parallel.", "B has 2 pairs."],
+             ["Trace each pair of parallel sides in its own color.", "A: 1 color. B: 2 colors."], "“Parallel sides never meet.”",
+             [S2("trapezoid", "parallelogram", show=("sides",))]),
+        _sup(["Cut a strip of paper the length of 1 side.", "Check the other sides: all 4 match."], ["Put a tick on each side that matches.", "Count the ticks: 4."],
+             "“Ticks show sides of the same length.”", [S2("rhombus", show=("sides",))]),
+    ],
+    "ido": [
+        _names("square", "all 5", "none: the square fits every box"),
+        _sup(["Put 4 paper shapes on the table: parallelogram, rectangle, rhombus, square.", "Sort: right angles in one hoop, 4 equal sides in the other.", "The square goes in both hoops: it sits under both."],
+             ["Draw the tree with 2 branches from parallelogram.", "Write rectangle (right angles) and rhombus (equal sides). Join both to square."],
+             "“The square has right angles and equal sides, so it is under both.”", [S2("parallelogram", "rectangle", "rhombus", "square")]),
+    ],
+    "wedo": [
+        _names("rectangle", "quadrilateral, parallelogram, rectangle", "rhombus and square need 4 equal sides"),
+        _tf("square", "rectangle", "True", "4 right angles"), _tf("rectangle", "square", "False", "4 equal sides"),
+        _sup(["Make parallelograms with 2 pairs of straws (2 long, 2 short) joined at the ends.", "Push them: the corners change, the sides stay parallel.", "Only “2 pairs of parallel sides” is always true."],
+             ["Draw 3 different parallelograms.", "Mark the parallel sides with arrows: every one has 2 pairs."], "“A property for ALL must be true for every one.”",
+             [S2("parallelogram", "rhombus", "rectangle", show=("sides", "angles"))]),
+    ],
+    "youdo": [
+        _names("rhombus", "quadrilateral, parallelogram, rhombus", "no right angles, so not a rectangle or a square"),
+        _tf("rhombus", "parallelogram", "True", "2 pairs of parallel sides"),
+        _sup(["Hold a paper rectangle standing up.", "Test each corner with a paper corner: 4 fit.", "Turn it: still 4."], ["Draw a small square in each corner.", "Count: 4."],
+             "“Turning a shape does not change its angles.”", [S2("rectangle", show=("angles",))]),
+        _tf("parallelogram", "rectangle", "False", "4 right angles"),
+        _sup(["Cut out the 5 shapes A to E.", "Lay 2 pencils on each pair of opposite sides: parallel?", "A, C and E have 2 parallel pairs."],
+             ["Draw arrows on each pair of parallel sides.", "Circle each shape with 2 pairs of arrows."], "“Squares, rhombuses and rectangles are parallelograms too.”",
+             [S2("square", "trapezoid", "rhombus", "kite", "rectangle", show=("sides",))]),
+        _sup(["Turn a paper square on its corner.", "Measure the 4 sides with a strip: all equal.", "So it is a rhombus."], ["Put a tick on each side.", "4 ticks: 4 equal sides: rhombus."],
+             "“What makes a rhombus? 4 equal sides.”", [S2({"name": "square", "rotate": 45}, "rhombus", show=("sides",))]),
+        _names("parallelogram", "quadrilateral, parallelogram", "no right angles and the sides are not all equal"),
+        _sup(["Put a paper square on a paper rectangle at one corner.", "Test the square's corners with a paper corner: 4 right angles.", "A rectangle only needs 4 right angles."],
+             ["Find square on the tree: it is under rectangle.", "Write the rectangle property: 4 right angles."], "“A square has every property of a rectangle.”",
+             [S2("square", "rectangle", show=("angles",))]),
+        _sup(["Make the shape with 4 equal straws.", "Push it so no corner is square.", "It is a rhombus, not a square."], ["Cross out names: square (needs right angles), rectangle (needs right angles).", "Lowest name left in the tree: rhombus."],
+             "“The best name is the lowest one in the tree that still fits.”", [S2("rhombus", "square", show=("sides", "angles"))]),
+    ],
+    "exit": [
+        _sup(["Make 3 shapes with 4 straws each on a geoboard or with dots.", "Change the sides or the corners each time.", "Test and name each one."],
+             ["Draw on the dot grids: a square (2 by 2 dots), a long rectangle, a slanted parallelogram.", "Write the name under each."],
+             "“Different properties, different names.”", [{"k": "dots"}, S2("square", "rectangle", "parallelogram", "trapezoid")]),
+        _tf("square", "rhombus", "True", "4 equal sides"),
+    ],
+})
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we multiply 6 × 9.", steps=["Find 5 × 9 = 45.", "Add 1 more 9: 54.", "Write 54."],
+        point="6 × 9 is 6 groups of 9: 5 groups is 45, 1 more is 54.", ell="Frame: “6 times 9 is 54.”",
+        tier2="Multiplication chart: read down the 6s column to 9.", watch="Writing 56 or 63. Response: “5 nines and 1 more nine.”",
+        tools=[{"k": "multchart", "col": 6, "row": 9}, {"k": "array", "rows": 6, "cols": 9, "split": 5, "showTotal": True}],
+        support=_sup(["Make 6 rows of 9 counters.", "5 rows: 45. 1 more row: 54."], ["Draw a 6 by 9 array split after 5 rows.", "45 + 9 = 54."],
+                     "“6 nines: 5 nines and 1 more nine.”", [{"k": "array", "rows": 6, "cols": 9, "split": 5, "showTotal": True}])),
+    _gd(intro="In this box we count the cubes in 2 parts.", steps=["Part A: 2 by 2 by 2 = 8.", "Part B: 2 by 2 by 1 = 4.", "8 + 4 = 12 cubes."],
+        point="Count each part by layers, then add the parts.", ell="Frame: “A has 8. B has 4. 12 in all.”",
+        tier2="Build it with real cubes.", watch="Counting only the faces you see (9 or 10). Response: “Count the cubes you cannot see too.”",
+        tools=[{"k": "volume", "l": 2, "w": 2, "h": 2, "unit": "cubes"}, {"k": "volume", "l": 2, "w": 2, "h": 1, "unit": "cubes"}],
+        support=_sup(["Build part A: 2 layers of 4 cubes = 8.", "Build part B: 1 layer of 4 cubes = 4.", "Join them: 12."], ["Draw the layers from the top: 4 and 4, then 4.", "8 + 4 = 12."],
+                     "“Count by layers. Hidden cubes count too.”", [{"k": "volume", "l": 2, "w": 2, "h": 2, "layers": True, "unit": "cubes"}])),
+    _gd(intro="In this box we find the missing angle in a triangle.", steps=["Add the known angles: 60 + 70 = 130.", "180 − 130 = 50.", "Write 50°."],
+        point="The 3 angles in a triangle add to 180°.", ell="Frame: “The 3 angles make 180°.”",
+        tier2="180° bar with 60 and 70.", watch="Writing 130. Response: “That is the 2 known angles. What is left?”",
+        tools=[{"k": "barmodel", "mode": "partwhole", "whole": 180, "parts": [60, 70, "?"]}],
+        support=_sup(["Tear the 3 corners off a paper triangle.", "They make a straight line: 180°.", "180 − 60 − 70 = 50."], ["180° bar: 60, 70 and ?", "50 is left."],
+                     "“The 3 angles fill a straight line.”", [{"k": "barmodel", "mode": "partwhole", "whole": 180, "parts": [60, 70, "?"], "answer": 50}, {"k": "angle", "deg": 180, "parts": [130, 50]}])),
+    _gd(intro="In this box we find 2/5 of 30.", steps=["Find 1/5: 30 ÷ 5 = 6.", "2 fifths: 2 × 6 = 12.", "Write 12."],
+        point="Fifths are 5 equal parts. 1 part is 6, so 2 parts are 12.", ell="Frame: “1 fifth is 6. 2 fifths are 12.”",
+        tier2="Bar of 30 in 5 equal parts.", watch="Writing 6 (stopped at 1 fifth). Response: “We need 2 fifths.”",
+        tools=[{"k": "barmodel", "mode": "share", "total": 30, "groups": 5, "each": "?", "answer": 6}],
+        support=_sup(["Share 30 counters into 5 equal groups: 6 each.", "Take 2 groups: 12."], ["Bar of 30 in 5 parts. Shade 2.", "2 × 6 = 12."],
+                     "“Divide by the denominator. Multiply by the numerator.”", [{"k": "barmodel", "mode": "share", "total": 30, "groups": 5, "each": "?", "answer": 6}, {"k": "fractionbar", "den": 5, "shaded": 2}])),
+]
+for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g

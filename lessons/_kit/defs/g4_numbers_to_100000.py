@@ -13,8 +13,8 @@ C5 = ["TTh", "Th", "H", "T", "O"]
 
 WARM4 = [
     calc("8 × 6 =", "48", "Multiply", "fluency"),
-    Wm(wq("A pen costs QR 2.50. A ruler costs QR 1.25. Find the total.", None, "QR {B}"), "3.75",
-       "QR 2.50 + QR 1.25 = QR ___", "Money", "last term"),
+    Wm(wq("A bag costs QR 25. A ball costs QR 12. Find the total.", None, "QR {B}"), "37",
+       "QR 25 + QR 12 = QR ___", "Money", "earlier grade"),
     Wm(wq("Circle the best unit for the mass of an apple.", None, None) + mc(["g", "kg", "L", "m"]), "a) g",
        "Mass of an apple: g, kg, L or m?", "Mass", "last term"),
     Wm(wq("Circle the greater fraction.", None, None) + choices(["1/3", "1/5"]), "1/3",
@@ -59,7 +59,7 @@ L = dict(
     ],
     youdo=[
         dict(stars=1, prompt="What number is shown?", svg=pvc(24153, C5), work=fr(bx("24,153")), a="24,153"),
-        dict(stars=1, prompt="What is the value of the 3 in 36,847?", work=mc(["3", "300", "3,000", "30,000"]), a="d) 30,000"),
+        dict(stars=1, prompt="What is the value of the 3 in 83,145?", work=mc(["3", "300", "3,000", "30,000"]), a="c) 3,000"),
         dict(stars=1, prompt="Complete.", work=fr(f"52,306 = 50,000 + 2,000 + {bx(3)} + 6"), a="300"),
         dict(stars=2, prompt="Circle all the numbers with a 7 in the ten thousands place.", work=choices(["71,035", "17,350", "70,503", "7,350"]),
              a="71,035 and 70,503"),
@@ -70,14 +70,14 @@ L = dict(
              a="30,000. In 3,500 the 3 is worth 3,000. The 0 holds the thousands place."),
     ],
     exit=[
-        dict(wide=True, prompt="Write 65,048 in words. What is the value of the 6?", work=lines(1) + fr(f"The 6 is worth {bx(6)}."),
-             a="sixty-five thousand, forty-eight; 60,000"),
-        dict(wide=True, prompt="Complete.", svg=pwl("40,020", [None, None]), work=fr(f"40,020 = {bx(6)} + {bx(2)}"), a="40,000 + 20"),
+        dict(wide=True, prompt="Write 58,036 in words. Write the value of the 5.", work=lines(1) + fr(f"The 5 is worth {bx(6)}."),
+             a="fifty-eight thousand, thirty-six; 50,000"),
+        dict(wide=True, prompt="Complete.", svg=pwl("70,300", [None, None]), work=fr(f"70,300 = {bx(6)} + {bx(3)}"), a="70,000 + 300"),
     ],
 )
 L["prereq"][2]["q"] += choices(["hundreds", "tens"])
 L["student_intro"] = "In this lesson we will read and write numbers to 100,000. We use the ten thousands place."
-finish_warm(L, WARM4, "Give a multiplication chart for box 1, QR coin and note cards for box 2, an apple and a bag of rice to hold for box 3 and fraction strips for box 4.")
+finish_warm(L, WARM4, "Give a multiplication chart for box 1, QR note cards for box 2, an apple and a bag of rice to hold for box 3 and fraction strips for box 4.")
 
 L["guide_src"] = "Guide D · WRM Y5 · Autumn · Block 1 · Step 3 · Numbers to 100,000"
 L["guide_url"] = "https://drive.google.com/file/d/1VuVBkIYKEvditSvyvb0WxVE49wDP1DZO/view"
@@ -100,7 +100,7 @@ L["guide"] = guide(
     stuck="Cover the ones part with a card. Read the thousands part. Then show the ones part.",
     indep="Check every student's first ★ problem within 2 minutes. Charts, counters and number lines on the tables.",
     skip="Protect: read, value of a digit, partition. Leave the + 300 exchange and the Explain until reading is secure.",
-    exits=["sixty-five thousand, forty-eight; 60,000. Shows: read in two parts and value of a digit.", "40,000 + 20. Shows: partition with 0 placeholders."],
+    exits=["fifty-eight thousand, thirty-six; 50,000. Shows: read in two parts and value of a digit.", "70,000 + 300. Shows: partition with 0 placeholders."],
     show="Show 48,215, then take away 1 thousand counter. “What number now? Which digit changed?” (47,215.)",
     stems="“The value of the ___ in ___ is ___.” “There are ___ ten thousands, ___ thousands ...” “The 0 is a placeholder.”",
     support="A TTh Th H T O chart, counters, number lines, a card to cover part of a number.",
@@ -112,7 +112,7 @@ L["learn_guide"] = gd(intro="In this part we learn 3 words: ten thousands, place
                       tier2="Build 36,847 with counters. Cover the ones part, read the thousands part.",
                       watch="Students who read digit by digit. Response: “Read the part before the comma, then say thousand.”")
 
-attach(L, {
+NOTES = {
     "prereq": [
         N("In this problem we read a 4-digit number.", "2 thousands, 5 hundreds, 7 tens, 1 one: 2,571.", ["Count each place.", "Write it with a comma."],
           "Frame: “There are ___ thousands ...”", "Counters on a chart.", "Writing 2571. Response: “Comma after the thousands.”",
@@ -150,9 +150,9 @@ attach(L, {
         N("In this problem we read a number from counters.", "2 ten thousands, 4 thousands, 1 hundred, 5 tens, 3 ones: 24,153.",
           ["Count each place.", "Write it.", "Put the comma."], "Frame: “There are ___ ten thousands ...”", "Point and count.",
           "Writing 2,4153. Response: “The comma goes before the last 3 digits.”", tell="“Count every place.”", tools=[PVT(24153, C5)]),
-        N("In this problem we choose a value.", "The 3 is in the ten thousands place: 30,000.", ["Find the 3.", "Name its place.", "Circle d)."],
-          "Read the choices aloud.", "Write 36,847 in a chart.", "Circling c) 3,000. Response: “Count the places from the right.”",
-          tell="“Find the place first.”", tools=[PVT(36847, C5)]),
+        N("In this problem we choose a value.", "The 3 is in the thousands place: 3,000.", ["Find the 3.", "Name its place.", "Circle c)."],
+          "Read the choices aloud.", "Write 83,145 in a chart.", "Circling d) 30,000. Response: “Count the places from the right.”",
+          tell="“Find the place first.”", tools=[PVT(83145, C5)]),
         N("In this problem we find a missing part.", "52,306: 5 ten thousands, 2 thousands, 3 hundreds, 0 tens, 6 ones. The missing part is 300.",
           ["Read each place.", "Which part is missing?", "Write 300."], "Frame: “The 3 is worth ___.”", "Part-whole model.",
           "Writing 30. Response: “Which place is the 3 in?”", tell="“One part for each place.”", tools=[{"k": "partwhole", "whole": 52306, "parts": [50000, 2000, 300, 6]}]),
@@ -175,10 +175,108 @@ attach(L, {
           tools=[PVT(30500, C5)]),
     ],
     "exit": [
-        N("In this problem we write words and a value.", "65 thousand, 48: sixty-five thousand, forty-eight. The 6 is in the ten thousands: 60,000.",
+        N("In this problem we write words and a value.", "58 thousand, 36: fifty-eight thousand, thirty-six. The 5 is in the ten thousands: 50,000.",
           ["Read in 2 parts.", "Write the words.", "Write the value."], "Read the question aloud.", "Read aloud; no prompting.",
-          "Writing six thousand. Note it.", reveals="Read in two parts and the value of a digit."),
-        N("In this problem we partition 40,020.", "4 ten thousands and 2 tens: 40,000 + 20.", ["Read each place.", "Write the 2 parts."], "Read aloud.",
-          "Read aloud.", "Writing 4,000 + 20. Note it.", reveals="Partition with 0 placeholders."),
+          "Writing five thousand or fifty-eight thousand, three hundred six. Note it.", reveals="Read in two parts and the value of a digit.", tools=[PVT(58036, C5)]),
+        N("In this problem we partition 70,300.", "7 ten thousands and 3 hundreds: 70,000 + 300.", ["Read each place.", "Write the 2 parts."], "Read aloud.",
+          "Read aloud.", "Writing 7,000 + 300 or 70,000 + 3. Note it.", reveals="Partition with 0 placeholders.", tools=[{"k": "partwhole", "whole": 70300, "parts": [70000, 300]}]),
     ],
-})
+}
+
+
+# ---- 26 Nov (QA qw7): Visual / concrete support card on every problem; warm-up wording and tools (pre-loaded)
+def S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+C4 = ["Th", "H", "T", "O"]
+PS = lambda n, cols=C5: {"k": "pvchart", "digits": n, "cols": list(cols)}
+SUP = {
+    "prereq": [
+        S(["Build 2,571 with place value counters on a Th H T O chart.", "Count each column: 2, 5, 7, 1.", "Write 2,571."], ["Draw the chart. Write the count under each column."],
+          "“Count each column. The comma goes after the thousands.”", [PS("2,571", C4)]),
+        S(["Build 5,402 with counters.", "Point to the 5 thousands counters.", "5 thousands = 5,000."], ["Draw the chart. Shade the Th column. Write 5,000 under it."],
+          "“The 5 is in the thousands place, so it is worth 5,000.”", [PS("5,402", C4)]),
+        S(["Build 2,050 with counters.", "Which column has no counters? The hundreds.", "Write a 0 there."], ["Draw the chart: 2 | 0 | 5 | 0.", "Cover the hundreds 0: 250 is wrong."],
+          "“The 0 holds the empty hundreds place.”", [PS("2,050", C4)]),
+    ],
+    "ido": [
+        S(["Build 36,847 with counters on a TTh to O chart.", "Cover the H T O part with a card. Read 36 thousand.", "Uncover. Read 847."],
+          ["Write 36,847. Circle the 2 parts at the comma.", "Write the words under each part."], "“Read the part before the comma, say thousand, then read the rest.”", [PS("36,847")]),
+        S(["Build 36,847. Add 3 tens counters: 7 tens. Read 36,877.", "Build 36,847 again. Add 3 hundreds counters: 11 hundreds.", "Exchange 10 hundreds for 1 thousand. Read 37,147."],
+          ["Number line 36,800 to 37,200 in 100s.", "Jump 300 from 36,847: it passes 37,000."], "“10 hundreds make 1 thousand. We exchange.”",
+          [PS("36,847"), NL_T(36800, 37200, 100, labels="ends", marks=[36847, 37147])]),
+    ],
+    "wedo": [
+        S(["Build 65,048 with counters.", "Move each column into its own part: 60,000, 5,000, 0, 40, 8.", "The thousands part is 5,000."],
+          ["Draw a part-whole model. One part for each place that is not 0."], "“Each digit makes a part. The 5 is worth 5,000.”",
+          [{"k": "partwhole", "whole": 65048, "parts": [60000, 5000, 40, 8]}, PS("65,048")]),
+        S(["Write each number on a place value chart.", "Point to the Th column each time.", "Only 16,520 has a 6 there."], ["Draw 4 charts. Shade the Th column in each."],
+          "“The thousands is the 4th place from the right.”", [PS("16,520"), PS("61,520")]),
+        S(["Make a paper strip 60,000 to 65,000. Fold into 5 equal parts.", "Each fold is 1,000. Count to the arrow: 61,000, 62,000."],
+          ["Write the number under every mark: 60,000, 61,000 ... 65,000."], "“5 jumps from 60,000 to 65,000: each jump is 1,000.”",
+          [NL_T(60000, 65000, 1000, labels="all", marks=[62000])]),
+        S(["Build 40,020: 4 counters in TTh, 2 in T.", "Build 4,020: 4 counters in Th, 2 in T.", "The 4 is in a different place."],
+          ["Draw 2 charts, one above the other.", "40,020: 4 | 0 | 0 | 2 | 0. 4,020: 4 | 0 | 2 | 0."], "“The 0s hold the places. 40,020 is 10 times as many thousands.”",
+          [PS("40,020"), PS("4,020")]),
+    ],
+    "youdo": [
+        S(["Build the number with counters like the picture.", "Count each column: 2, 4, 1, 5, 3.", "Write 24,153."], ["Write the count under each column of the chart."],
+          "“Count each column. 5 digits: the comma goes after the thousands.”", [PS("24,153")]),
+        S(["Build 83,145 with counters.", "Point to the 3: Th column.", "3 thousands = 3,000."], ["Chart: shade the Th column. Write 3,000."],
+          "“The place tells the value. The 3 is in the thousands.”", [PS("83,145")]),
+        S(["Build 52,306 with counters.", "Make a part for each column: 50,000, 2,000, 300, 6.", "The missing part is 300."],
+          ["Draw a part-whole model with 4 parts."], "“The 3 is in the hundreds: it is worth 300.”", [{"k": "partwhole", "whole": 52306, "parts": [50000, 2000, 300, 6]}]),
+        S(["Write each number on a chart.", "Point to the TTh column each time.", "71,035 and 70,503 have 7 there."], ["Draw 4 charts. Shade the TTh column."],
+          "“7,350 has only 4 digits: no ten thousands.”", [PS("71,035"), PS("70,503")]),
+        S(["Build forty-one thousand: 4 TTh counters, 1 Th counter.", "Build two hundred six: 2 H, 0 T, 6 O.", "Read 41,206."],
+          ["Draw the chart. Write 4 1 | 2 0 6."], "“3 digits after the comma: 206.”", [PS("41,206")]),
+        S(["Make a paper strip 40,000 to 50,000. Mark 10 equal jumps.", "Count jumps to the arrow: 7.", "Read 47,000."],
+          ["Write the number under every mark: 40,000, 41,000 ... 50,000."], "“10 jumps from 40,000 to 50,000: each jump is 1,000.”",
+          [NL_T(40000, 50000, 1000, labels="all", marks=[47000])]),
+        S(["Build 28,950. Add 3 hundreds counters: 12 hundreds.", "Exchange 10 hundreds for 1 thousand.", "Read 29,250."],
+          ["Number line 28,900 to 29,300 in 100s.", "Jump 300 from 28,950: it passes 29,000."], "“10 hundreds make 1 thousand.”",
+          [PS("28,950"), NL_T(28900, 29300, 100, labels="ends", marks=[28950, 29250])]),
+        S(["Build 30,500: 3 TTh, 5 H.", "Build 3,500: 3 Th, 5 H.", "Compare where the 3 is."], ["Draw 2 charts, one above the other. Circle the 3 in each."],
+          "“Same digits, different places. The 0 holds the thousands.”", [PS("30,500"), PS("3,500")]),
+    ],
+    "exit": [
+        S(["Build 58,036 with counters.", "Cover H T O. Read fifty-eight thousand.", "Uncover. Read thirty-six. The 5 is in TTh: 50,000."],
+          ["Write 58,036. Circle the 2 parts at the comma."], "“Read in 2 parts. Find the place of the 5.”", [PS("58,036")]),
+        S(["Build 70,300: 7 TTh, 3 H.", "Make a part for each column with counters: 70,000 and 300."], ["Draw a part-whole model with 2 parts."],
+          "“The 0s are empty places. Only 2 parts.”", [{"k": "partwhole", "whole": 70300, "parts": [70000, 300]}, PS("70,300")]),
+    ],
+}
+for _sec, _l in SUP.items():
+    for _d, _s in zip(NOTES[_sec], _l): _d["support"] = _s
+attach(L, NOTES)
+
+L["warm4_guides"] = [
+    gd(intro="In this box we multiply 8 × 6.", steps=["Find column 8 on the chart.", "Go down to row 6.", "Write 48."],
+       point="8 × 6 is 8 groups of 6. 5 sixes are 30 and 3 more sixes are 18: 48.", ell="Frame: “8 times 6 is 48.”",
+       tier2="Double 4 × 6 = 24: 48.", watch="Writing 42 or 56. Response: “Count 8 groups of 6.”",
+       tools=[{"k": "multchart", "col": 8, "hit": [6, 8]}, {"k": "array", "rows": 8, "cols": 6, "showTotal": True}],
+       support=S(["Make 8 rows of 6 counters.", "Count 4 rows: 24. 4 more rows: 24. Total 48."], ["Draw an 8 by 6 array. Split it after 4 rows: 24 + 24."],
+                 "“8 sixes is double 4 sixes.”", [{"k": "array", "rows": 8, "cols": 6, "split": 4, "showTotal": True}])),
+    gd(intro="In this box we add 2 prices: QR 25 and QR 12.", steps=["Add the tens: 20 + 10 = 30.", "Add the ones: 5 + 2 = 7.", "Write QR 37."],
+       point="The total is what we pay for both. We add the riyals.", ell="Frame: “The total is QR 37.”",
+       tier2="Use QR notes: 2 tens and 5 ones, then 1 ten and 2 ones.", watch="Writing 13 (subtracted). Response: “Total means add.”",
+       tools=[{"k": "coins", "bills": [10, 10, 5, 10, 1, 1], "total": False}],
+       support=S(["Lay out QR 25 in notes: 10, 10, 5.", "Lay out QR 12: 10, 1, 1.", "Count all the notes: QR 37."], ["Bar model: QR 25 and QR 12, whole is ?"],
+                 "“Both prices together: add.”", [{"k": "coins", "bills": [10, 10, 5, 10, 1, 1]}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [25, 12], "unit": "QR", "answer": 37}])),
+    gd(intro="In this box we choose the unit for the mass of an apple.", steps=["Mass is how heavy.", "An apple is light: grams.", "Circle a) g."],
+       point="Grams measure light things; kilograms measure heavy things. L is for capacity and m is for length.", ell="Frame: “An apple is measured in grams.”",
+       tier2="Hold an apple and a 1 kg bag of rice.", watch="Circling kg. Response: “Is an apple as heavy as a bag of rice?”",
+       tools=[{"k": "scale", "mode": "dial", "value": 150, "max": 1000, "step": 100, "unit": "g"}],
+       support=S(["Hold an apple in one hand and a 1 kg bag in the other.", "The apple is much lighter: grams."], ["Draw a dial scale. The apple's needle is near 150 g."],
+                 "“Light things: grams. Heavy things: kilograms.”", [{"k": "scale", "mode": "dial", "value": 150, "max": 1000, "step": 100, "unit": "g"}])),
+    gd(intro="In this box we compare 1 third and 1 fifth.", steps=["Both have 1 part.", "Thirds are bigger parts than fifths.", "Circle 1 third."],
+       point="The whole is split into fewer parts for thirds, so each third is bigger. 1 third is greater than 1 fifth.", ell="Frame: “1 third is greater than 1 fifth.”",
+       tier2="Fraction strips: put 1 third over 1 fifth.", watch="Circling 1 fifth because 5 is bigger. Response: “More parts means smaller parts.”",
+       tools=[{"k": "fractionlines", "dens": [3, 5], "marks": ["1/3", "1/5"]}],
+       support=S(["Lay a 1 third strip over a 1 fifth strip.", "The third is longer."], ["Draw 2 bars the same length: one in 3 parts, one in 5 parts.", "Shade 1 part of each."],
+                 "“Fewer parts: bigger parts.”", [{"k": "fractionbar", "den": 3, "shaded": 1}, {"k": "fractionbar", "den": 5, "shaded": 1}])),
+]
+for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g

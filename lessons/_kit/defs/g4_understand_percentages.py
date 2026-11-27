@@ -15,7 +15,7 @@ WARM4 = [
     calc("9 × 6 =", "54", "Multiply facts", "fluency"),
     Wm(f'Write the decimal.{big("7 tenths = {B}")}', "0.7", "7 tenths = ___", "Decimals", "last week"),
     Wm(big(f"Find {sf(1, 4)} of 32.") + big("{B}"), "8", "Find 1 fourth of 32.", "Fraction of an amount", "last month"),
-    calc("2,465 + 1,378 =", "3,843", "Add", "last term"),
+    calc("465 + 378 =", "843", "Add", "last term"),
 ]
 
 L = dict(
@@ -189,10 +189,100 @@ attach(L, {
     ],
     "exit": [
         N("In this problem we read 24 out of 100.", "24 out of 100 = 24%.", "1. Write 24%.", "Read it aloud.", "Allow a hundred square.",
-          "Writing 76%. Note it; reteach “shaded out of 100”.", reveals="Reads “out of 100” as a percent."),
+          "Writing 76%. Note it; reteach “shaded out of 100”.", reveals="Reads “out of 100” as a percent.", tools=[DG(24)]),
         N("In this problem we read a 10-part bar.", "Each part is 10%: 3 parts = 30%.", "1. Each part is 10%. 2. Write 30%.", "Read it aloud.",
-          "Allow a hundred square.", "Writing 3%. Note it; reteach the value of each part.", reveals="Knows 3 tenths = 30 hundredths = 30%."),
+          "Allow a hundred square.", "Writing 3%. Note it; reteach the value of each part.", reveals="Knows 3 tenths = 30 hundredths = 30%.", tools=[FB(3), DG(30)]),
     ],
 })
 big_boxes(L)
 finish(L)
+
+
+# ---- 27 Nov (QA qw7): Visual / concrete support card on every problem, warm-up wording and tools (pre-loaded)
+from lessons import _gd as _gd0
+
+
+def _sup(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _add_support(L, sup):
+    for sec, lst in sup.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, s in zip(L[sec], lst):
+            g = p.get("guide", "")
+            kw = dict(getattr(g, "kw", {}) or {})
+            if kw:
+                kw.setdefault("tools", s["tools"]); kw["support"] = s
+                p["guide"] = gd(**kw)
+            else:
+                p["guide"] = g + _gd0(support=s)
+
+
+def HS(n):
+    """hundred square support for n out of 100."""
+    c, r = n // 10, n % 10
+    return _sup([f"Cover a hundred square with counters: {c} full column{'s' if c != 1 else ''} of 10" + (f" and {r} more." if r else "."), f"Count in 10s, then 1s: {n}."],
+                ["Shade the hundred square down the columns.", f"Write: {n} out of 100 = {n}%."],
+                f"“{n} parts out of 100 is {n}%.”", [DG(n)])
+
+
+def BAR(k):
+    return _sup([f"Lay 10 tenth strips under 1 whole strip. Each strip is 10%.", f"Pick up {k} strips. Count in 10s: {k * 10}%."],
+                [f"Draw a bar of 10 equal parts. Shade {k}.", f"Put a hundred square beside it: {k} columns = {k * 10} squares."],
+                f"“The whole is 100%, so each part is 10%. {k} parts is {k * 10}%.”", [FB(k), DG(k * 10)])
+
+
+_add_support(L, {
+    "prereq": [HS(23),
+               _sup(["Share 100 counters into 10 equal rows.", "Count one row: 10."], ["Hundred square: 10 columns of 10."], "“10 × 10 = 100, so 100 ÷ 10 = 10.”",
+                    [{"k": "array", "rows": 10, "cols": 10, "showTotal": True}]),
+               _sup(["Cover 3 columns of a hundred square with counters.", "Count: 30 out of 100."], ["Shade 3 columns. Write 30/100 = 3/10."],
+                    "“3 columns are 30 hundredths, or 3 tenths.”", [DG(30)])],
+    "ido": [HS(49), BAR(6)],
+    "wedo": [HS(74), BAR(6),
+             _sup(["Cover 65 squares with red counters. Put yellow counters on the rest.", "Count the yellow: 35."], ["Shade 65. Count the white squares: 35.", "65 + 35 = 100."],
+                  "“Shaded and not shaded make 100%.”", [DG(65, 35)]),
+             _sup(["Fold 3 same-size paper strips: into 10, 4 and 2 parts.", "Shade 5 tenths, 1 fourth, 1 half. Lay them on top of each other."],
+                  ["Draw a line at the middle of each bar. Which bars are shaded to the line?"], "“50% is half.”", [FB(5), {"k": "fractionbar", "den": 2, "shaded": 1}])],
+    "youdo": [HS(28), HS(90), BAR(3), HS(45),
+              _sup(["Cover the whole hundred square: 100%.", "Cover half: 50 squares.", "Cover 3 columns: 30 squares, 30%."], ["Shade a 10-part bar: 3 parts. Shade a hundred square: 3 columns."],
+                   "“3 tenths is 30 out of 100.”", [FB(3), DG(30)]),
+              _sup(["Fold a strip into 4 parts. Shade 1: lay it on a hundred square: 25 squares.", "2 tenths covers 20 squares only."],
+                   ["Shade 25 on a hundred square. Compare each bar with it."], "“25% is 25 out of 100, the same as 1 fourth.”", [DG(25), {"k": "fractionbar", "den": 4, "shaded": 1}]),
+              _sup(["100 counters are the seats. Take away 15 empty ones.", "Count the rest: 85."], ["Bar model: whole 100, parts 15 and ?."],
+                   "“100% − 15% = 85%. 85 of 100 seats are full.”", [{"k": "barmodel", "mode": "partwhole", "whole": 100, "parts": [15, "?"], "unit": "seats", "answer": 85}, DG(85)]),
+              BAR(7)],
+    "exit": [HS(24), BAR(3)],
+})
+
+L["warm4_guides"] = [
+    gd(intro="In this box we multiply 9 × 6.", steps=["Think 9 groups of 6.", "10 sixes are 60.", "Take 1 six away: 54."],
+       point="9 × 6 is 9 groups of 6: 10 groups are 60, so 9 groups are 6 less, 54.", ell="Frame: “9 groups of 6 is 54.”",
+       tier2="Read down the 6 column of the multiplication chart to row 9.", watch="Writing 56. Response: “10 sixes take away 1 six.”",
+       tools=[{"k": "multchart", "col": 6, "hit": [9, 6]}],
+       support=_sup(["Make 9 rows of 6 counters.", "Count 5 rows: 30. Then 4 rows: 24. 54."], ["Draw a 9 by 6 array. Split it after 5 rows."],
+                    "“5 sixes and 4 sixes.”", [{"k": "array", "rows": 9, "cols": 6, "split": 5, "showTotal": True}])),
+    gd(intro="In this box we write 7 tenths as a decimal.", steps=["Tenths is the first place after the point.", "Write 0, the point, 7.", "0.7."],
+       point="7 tenths means 7 of 10 equal parts. The 7 goes in the tenths place: 0.7.", ell="Frame: “7 tenths is 0.7.”",
+       tier2="Shade 7 parts of a 10-part bar.", watch="Writing 0.07 or 7. Response: “Tenths is the first place.”",
+       tools=[{"k": "fractionbar", "den": 10, "shaded": 7}, {"k": "pvchart", "cols": ["O", "t"], "digits": "0.7"}],
+       support=_sup(["Put 7 tenth counters on an O | t chart.", "Read it: 0.7."], ["Shade 7 parts of a 10-part bar."], "“7 parts out of 10 is 0.7.”",
+                    [{"k": "fractionbar", "den": 10, "shaded": 7}])),
+    gd(intro="In this box we find 1 fourth of 32.", steps=["Share 32 into 4 equal groups.", "Each group has 8.", "Write 8."],
+       point="1 fourth is 1 of 4 equal parts: 32 ÷ 4 = 8.", ell="Frame: “1 fourth of 32 is 8.”",
+       tier2="Share 32 counters onto 4 plates.", watch="Writing 4 or 128. Response: “Share 32 into 4 equal parts.”",
+       tools=[{"k": "barmodel", "mode": "share", "total": 32, "groups": 4, "each": "?", "answer": 8}],
+       support=_sup(["Share 32 counters onto 4 plates.", "Count one plate: 8."], ["Bar of 32 cut into 4 equal parts. Write 8 in each."],
+                    "“A fourth is 1 of 4 equal parts.”", [{"k": "equalgroups", "groups": 4, "each": 8, "total": 32}])),
+    gd(intro="In this box we add 465 + 378.", steps=["Ones: 5 + 8 = 13. Write 3, regroup 1 ten.", "Tens: 6 + 7 + 1 = 14. Write 4, regroup 1 hundred.", "Hundreds: 4 + 3 + 1 = 8. Write 843."],
+       point="10 ones make 1 ten and 10 tens make 1 hundred, so we regroup twice.", ell="Frame: “10 ones make 1 ten.”",
+       tier2="Base 10 on a place value chart.", watch="Writing 7,313. Response: “Can a column hold 13?”",
+       tools=[{"k": "column", "op": "+", "a": 465, "b": 378}],
+       support=_sup(["Build 465 and 378 with base 10.", "Join the ones: 13, swap 10 for a ten. Join the tens: 14, swap 10 for a hundred.", "Count: 843."],
+                    ["Column method on grid paper with the regrouped 1s written small."], "“A column of 10 or more: regroup.”",
+                    [{"k": "column", "op": "+", "a": 465, "b": 378}])),
+]
+for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g
