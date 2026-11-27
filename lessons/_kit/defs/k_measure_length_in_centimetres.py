@@ -1,0 +1,237 @@
+"""Kindergarten · Measure length in centimetres (the site's title; US spelling "centimeters" everywhere else).
+Sources: WRM Y1 Spring Block 4 (Length and height) Step 3 teaching slides, worksheet, TA pre-teach, TA worksheet,
+answers, true or false, and its Guide D teaching guide (Curriculum Hub). Pictures are redrawn: plain objects lying on
+a 0 to 15 cm ruler with dashed lines from their ends, a cube tower beside an upright ruler, Tiny's line that does
+not start at 0. Whole centimeters only (and the nearest cm in We Do): no mm, no half-cm, no meters."""
+import svg
+from lessons import SBOX, choices, _gd
+from defs._cc_b2 import measure, ruler_body, F, INK, QRED
+from defs._k_w09 import fr
+from defs._w07_k import objs, trains
+from defs.k_number_bonds_to_10 import wshapes, wpencils
+from defs._yb09 import add_intros, add_tools, labels_only
+
+N = 15
+
+
+def cm(kind, length, start=0, n=N, color=None, ppu=32):
+    """an object on a cm ruler (labels only: no write-in cells in the picture)."""
+    return labels_only(measure(kind, length, unit="cm", n=n, ppu=ppu, start=start, color=color, word=True))
+
+
+def two(a, b, n=12):
+    """line A above line B, each on its own cm ruler."""
+    return svg.stack(cm("ribbon", a, n=n, color="#2e9e4f"), cm("ribbon", b, n=n, color="#e04a3a"), gap=10)
+
+
+def tower(h, n=10, ppu=30, col="#f2a900"):
+    """a tower of h cubes (1 cm each) beside an upright cm ruler; 0 at the bottom."""
+    x0, base = 70, 20 + n * ppu
+    b = f'<rect x="{x0}" y="14" width="40" height="{n*ppu+14}" rx="3" fill="#fdf3c4" stroke="{INK}" stroke-width="1.8"/>'
+    for i in range(n + 1):
+        y = base - i * ppu
+        b += f'<line x1="{x0}" y1="{y}" x2="{x0+16}" y2="{y}" stroke="{INK}" stroke-width="1.8"/>'
+        b += f'<text x="{x0+30}" y="{y+7}" {F} font-size="18" text-anchor="middle">{i}</text>'
+    for i in range(h):
+        y = base - (i + 1) * ppu
+        b += f'<rect x="{x0-ppu-6}" y="{y}" width="{ppu}" height="{ppu}" fill="{col}" stroke="{INK}" stroke-width="1.6"/>'
+    top = base - h * ppu
+    b += f'<line x1="{x0-ppu-16}" y1="{top}" x2="{x0+12}" y2="{top}" stroke="{QRED}" stroke-width="1.6" stroke-dasharray="4 3"/>'
+    b += f'<text x="{x0+62}" y="{base+6}" {F} font-size="18" fill="#555">cm</text>'
+    return labels_only(svg._svg(x0 + 92, base + 16, b))
+
+
+def CMT(length, start=0, kind="pencil"):
+    """the ruler tool set up with this object."""
+    return {"k": "ruler", "unit": "cm", "length": length, "start": start, "object": kind, "max": N}
+
+
+L = dict(
+    id="K_Measure_length_in_centimetres", warm_h=30, check_h=46,
+    tools=["ruler", "cube", "numberline", "counters"],
+    grade="Kindergarten",
+    title="Measure length in centimetres",
+    ican="I can measure length in centimeters with a ruler.",
+    ccss="K.MD.A.1, 2.MD.A.1",
+    wrm="WRM Year 1 · Spring Block 4 · Step 3",
+    warm_domains=["Count", "Shape", "Add", "Number line"],
+    warm=[
+        dict(low=dict(q=f'How many stars?<div class="vis">{objs("star", 7, per=4, s=30)}</div><p class="big">{SBOX}</p>', a="7", slide="How many stars?"),
+             high=dict(q=f'How many stars?<div class="vis">{objs("star", 13, per=5, s=28)}</div><p class="big">{SBOX}</p>', a="13", slide="How many stars?")),
+        dict(low=dict(q=f'Circle the square.<div class="vis">{wshapes("circle", "square", "tri")}</div>', a="the square", slide="Circle the square."),
+             high=dict(q=f'Circle the triangle.<div class="vis">{wshapes("square", "circle", "tri")}</div>', a="the triangle", slide="Circle the triangle.")),
+        dict(low=dict(q=f'4 and 3 more. Circle how many altogether.{choices([7, 1])}', a="7", slide="4 and 3 more. How many altogether?"),
+             high=dict(q=f'6 and 4 more. Circle how many altogether.{choices([10, 2])}', a="10", slide="6 and 4 more. How many altogether?")),
+        dict(low=dict(q=f'17, 18, ... Circle the next number.{choices([19, 20])}', a="19", slide="17, 18, ___"),
+             high=dict(q=f'20, 19, ... Count back. Circle the next number.{choices([21, 18])}', a="18", slide="20, 19, ___")),
+    ],
+    prereq=[
+        dict(q=f'Circle the <b>longer</b> pencil.<div class="vis">{wpencils(200, 120)}</div>', a="the top pencil", slide="Circle the longer pencil."),
+        dict(q=f'How many cubes long?<div class="vis">{trains(6)}</div><p class="big">{SBOX}</p>', a="6", slide="How many cubes long is the cube train?"),
+        dict(q=f'6, 7, ... Circle the next number.{choices([8, 9])}', a="8", slide="6, 7, ___"),
+    ],
+    intro=dict(
+        vocab=[("centimeter", "cm: a small unit of length; it is always the same size"), ("ruler", "a tool to measure length in cm"),
+               ("length", "how long something is")],
+        svg=cm("pencil", 8),
+        rule="Line up the start with 0. Read the end number.",
+        stem="Start on 0 cm. End on ___ cm. It is ___ cm long.",
+    ),
+    ido=[
+        dict(wide=True, prompt="How long is the pencil?", svg=cm("pencil", 8), work=fr("The pencil is {B} cm long."), a="8 cm",
+             notes="SAY: 'The start is lined up with 0 cm.' Trace the red dashed line from the pencil tip down: 'The end is lined up with 8 cm.' "
+                   "'The pencil is 8 cm long.' Link: cubes can be different sizes, but 1 cm is always the same."),
+        dict(wide=True, prompt="Tiny says the line is 6 cm long. Is Tiny right? Circle.", svg=cm("ribbon", 4, start=2, n=10, color="#1f63c6"),
+             work=choices(["Yes", "No"]), a="No. The line does not start at 0. It starts at 2, so it is 4 cm long.",
+             notes="ASK: 'Is the start lined up with 0?' (No, with 2.) SAY: 'Tiny read the end number but did not start at 0.' "
+                   "Slide a real strip so its start touches 0: now the end is on 4. 'It is 4 cm long.'"),
+    ],
+    wedo=[
+        dict(prompt="How long is the crayon?", svg=cm("crayon", 6), work=fr("The crayon is {B} cm long."), a="6 cm",
+             notes="Partner A checks the start: 'Is it lined up with 0?' Partner B reads the end and says the stem. Swap roles for the next problem."),
+        dict(prompt="Which line is longer? Circle.", svg=two(7, 10), work=choices(["A (green)", "B (red)"]), a="B. B is 10 cm. A is 7 cm. 10 is greater than 7.",
+             notes="Measure each line: A ends on 7, B ends on 10. ASK: 'Which number is greater?' SAY: 'B is longer because 10 is greater than 7.'"),
+        dict(prompt="The end is between 2 marks. How long is it to the nearest cm?", svg=cm("ribbon", 5.3, n=8, color="#2e9e4f"),
+             work=fr("It is about {B} cm long."), a="about 5 cm (nearer to 5 than to 6)",
+             notes="ASK: 'Is the end on a mark?' (No, between 5 and 6.) 'Is it nearer to 5 or to 6?' (5.) SAY: 'It is 5 cm to the nearest cm.'"),
+        dict(prompt="Tiny's line is longer than 7 cm. It is shorter than 10 cm. Circle how long it could be.", svg=two(7, 10),
+             work=choices([6, 8, 11]), a="8 cm (8 or 9 cm are both right)",
+             notes="ASK: 'Longer than 7: bigger than 7. Shorter than 10: smaller than 10.' Test each card. SAY: '8 cm or 9 cm can both be right.'"),
+    ],
+    youdo=[
+        dict(stars=1, prompt="How long is the marker?", svg=cm("marker", 4, n=10), work=fr("{B} cm"), a="4 cm"),
+        dict(stars=1, prompt="How long is the eraser?", svg=cm("eraser", 3, n=10), work=fr("{B} cm"), a="3 cm"),
+        dict(stars=1, prompt="How long is the red ribbon?", svg=cm("ribbon", 9, n=12, color="#e04a3a"), work=fr("{B} cm"), a="9 cm"),
+        dict(stars=2, prompt="How tall is the tower?", svg=tower(7, n=9, col="#2e9e4f"), work=fr("{B} cm tall"), a="7 cm"),
+        dict(stars=2, prompt="Which ribbon is longer? Circle.", svg=two(6, 11, n=12), work=choices(["A (green)", "B (red)"]), a="B (11 cm is longer than 6 cm)"),
+        dict(stars=2, prompt="How long is the glue stick to the nearest cm?", svg=cm("glue", 7.2, n=10), work=fr("about {B} cm"), a="about 7 cm"),
+        dict(stars=3, prompt="Jo says the strip is 10 cm long. True or false? Circle.", svg=cm("ribbon", 9, start=1, n=12, color="#9a6bd1"),
+             work=choices(["True", "False"]), a="False. It does not start at 0. It is 9 cm long."),
+        dict(stars=3, prompt="Mo's tower is 9 cm. Ron's tower is 5 cm. Sam's is taller than Ron's and shorter than Mo's. Circle Sam's.",
+             svg=svg.side_by_side(tower(9, n=10, col="#e04a3a"), tower(5, n=10, col="#d63aa0"), gap=30),
+             work=choices([4, 7, 10]), a="7 cm (6, 7 or 8 cm are all right)"),
+    ],
+    exit=[
+        dict(wide=True, prompt="How long is the straw?", svg=cm("straw", 11), work=fr("The straw is {B} cm long."), a="11 cm"),
+        dict(wide=True, prompt="Which line is longer? Circle.", svg=two(5, 8, n=10), work=choices(["A (green)", "B (red)"]), a="B (8 cm is longer than 5 cm)"),
+    ],
+)
+
+# ---------- Guide D (Y1 Spr B4 Step 3), keyed to problem types ----------
+L["guide_src"] = "Guide D · WRM Y1 · Spring · Block 4 · Step 3 · Measure length in centimetres"
+L["guide_url"] = "https://drive.google.com/file/d/1HizB1wVSdqk3Tf6uLB4DYlAs1gip8R49/view"
+L["guide"] = {
+    "Title": """<h4>Lesson in one sentence</h4><p>A centimeter (cm) is a standard unit of length; measure with a ruler by lining the start up with 0 and reading the end number: “The start is lined up with 0 cm. The end is lined up with ___ cm. It is ___ cm long.”</p>
+<div class="dnm"><b>Do not miss:</b> line the start up with 0, not with the edge of the ruler and not with 1. Read the number, do not count the gaps.</div>
+<h4>Key model</h4><p>A ruler under the object, with dashed lines from both ends down to the ruler. A real 15 cm ruler on every table.</p>
+<h4>Avoid</h4><p>mm, half centimeters and meters. Counting the gaps between marks like cubes.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: count (fluency), shape (last term), add together (last week), number line to 20 (last month).</p>""",
+    "Check": """<h4>Prerequisite check</h4><ul><li>Longer and shorter: circle the longer pencil.</li><li>Measure with cubes: the train is 6 cubes long.</li><li>Count on to 15: after 7 comes 8.</li></ul>
+<div class="dnm"><b>Gate:</b> if students cannot say why big and small cubes give different counts, pause: this is why we need a standard unit, the centimeter. Run the TA pre-teach (measure in cubes, then explore 15 cm rulers).</div>""",
+    "Learn": """<h4>Teach 3 words only</h4><ul><li><b>centimeter (cm)</b> = a small unit of length; it is always the same size</li><li><b>ruler</b> = a tool to measure length in cm</li><li><b>length</b> = how long something is</li></ul>
+<h4>Teacher words</h4><ul><li>“Is the start lined up with 0?”</li><li>“What number is the end lined up with?”</li><li>“So how long is it, in centimeters?”</li><li>“Nearer to which number? That is the nearest cm.”</li></ul>
+<h4>Routine</h4><p>See it, touch 0, say the end number, write the cm. Rehearse: choral, partner, on your own.</p>""",
+    "I Do": """<h4>Teaching route</h4><ol><li>Show the ruler: find 0, the cm label and the numbers to 15.</li><li>Line the start up with 0; read the end; say the stem.</li><li>Tiny did not start at 0: fix it together.</li><li>You Do: measure a height; the ruler stands up, 0 at the bottom.</li></ol>
+<h4>Watch for</h4><ul><li><b>Starts at the ruler's edge or at 1:</b> “Line the start up with 0.”</li><li><b>Counts the marks:</b> “Just read the number at the end.”</li></ul>""",
+    "We Do": """<h4>Partner talk</h4><p>A checks the start is on 0. B reads the end and says the stem. Swap.</p>
+<h4>Watch for</h4><ul><li><b>End between marks:</b> “Nearer to 5 or 6? Nearer 5, so 5 cm.”</li><li><b>Compares by looks only:</b> “Read both numbers. Which is greater?”</li></ul>""",
+    "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Real rulers on the tables. Read each question aloud.</p>
+<h4>Skip if overloaded</h4><p>Protect: start on 0, read the end, write “___ cm”. Leave the nearest cm and the ★★★ reasoning until measuring whole cm from 0 is secure.</p>""",
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>The straw is 11 cm: lines up 0 and reads the end.</li><li>B is longer: 8 cm is greater than 5 cm.</li></ul>
+<h4>Show call</h4><p>“The rectangle is 10 cm long.” Its left edge is on 1 and its right edge on 10. “True or false? How do you know?” (False: measure from 0. It is 9 cm long.)</p>""",
+    "Sheet": """<h4>Student sheet</h4><p>Page 1: the 4 warm-up boxes and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone. More problems are on the Extra Practice sheet.</p>
+<h4>Sentence stems</h4><p>“The start is lined up with 0 cm. The end is lined up with ___ cm. It is ___ cm long.” “___ is longer because ___ is greater than ___.”</p><h4>Support</h4><p>15 cm rulers, cubes and classroom objects to measure.</p>""",
+}
+L["warm_guide"] = _gd(intro="In this warm-up we practice 4 skills from before.",
+    steps=["Read each box aloud.", "Students do box 1 and box 2.", "Then box 3 and box 4.", "Check the answers together."],
+    point="Warm-up is review, not new learning. Boxes 1 and 2 are easier. Boxes 3 and 4 are harder.",
+    tier2="Read every box aloud. Let students point first. Help: touch and count each star once; trace each shape with a finger; count on from 4 with fingers; point along a 0 to 20 number line.")
+for p, g in zip(L["prereq"], [
+    _gd(point="Compare 2 lengths: line up the ends.", say="“Which pencil is longer?”", ell="Teach “longer” with hands moving apart.",
+        tier2="Line up 2 real pencils at one end.", watch="Circling the thicker or the top pencil without looking. Response: “Look at the ends. Which goes further?”"),
+    _gd(point="Measure with cubes: count each cube once.", say="“How many cubes long?”", ell="Frame: “It is 6 cubes long.”",
+        tier2="Touch each cube as you count.", watch="Counting a cube twice. Response: “Touch each cube once.”",
+        stuck="Gate: if counting the cubes is not secure, run the TA pre-teach (measure in cubes) first."),
+    _gd(point="Count on: the numbers on a ruler go up in 1s.", say="“6, 7, what comes next?”", ell="Choral count with a finger on a ruler.",
+        tier2="Point along a real ruler from 0.", watch="Circling 9. Response: “Count again: 6, 7, 8.”"),
+]): p["guide"] = g
+L["learn_guide"] = _gd(intro="In this part we learn 3 words: centimeter, ruler and length.",
+                       point="A centimeter is always the same size, so everyone gets the same answer. Start at 0 and read the end number: that number of centimeters fits from 0 to the end.",
+                       ell="Pre-teach 3 words: centimeter (cm), ruler, length. Show “cm” on a real ruler. Students echo.",
+                       student="“The start is lined up with 0 cm. The end is lined up with ___ cm. It is ___ cm long.” Rehearse: choral, partner, on your own.",
+                       tier2="Model before procedure: slide a real object so its start touches 0 before anyone reads a number.")
+for p, g in zip(L["ido"], [
+    _gd(point="Line up 0, read the end, say the stem.", steps=["Check the start: 0.", "Follow the dashed line from the end.", "Read the number: 8.", "Say: “It is 8 cm long.”"],
+        say="“The start is lined up with 0 cm.”", student="“The pencil is 8 cm long.”", ell="Point to 0, then to 8, as you say the stem.",
+        tier2="Measure a real pencil with a real ruler.", watch="Reading 9 (the next number). Response: “Follow the dashed line down. Which number?”"),
+    _gd(point="A length must start at 0. The line starts at 2, so it is not 6 cm.", steps=["Check the start: is it on 0?", "No: it is on 2.", "Circle No.", "Slide it to 0: it is 4 cm."],
+        say="“Did Tiny line up the start with 0?”", student="“Tiny is not right. The line does not start at 0.”", ell="Forced choice: “Is the start on 0: yes or no?”",
+        tier2="Move a paper strip from 2 to 0 on a real ruler.", watch="Agreeing with Tiny. Response: “Where does the line start?”"),
+]): p["guide"] = g
+for p, g in zip(L["wedo"], [
+    _gd(point="Measure: start on 0, read the end.", steps=["Partner A: is the start on 0?", "Partner B: read the end: 6.", "Write 6 cm."],
+        say="“Is it lined up with 0?”", student="“The crayon is 6 cm long.”", ell="Partners say the stem together.",
+        tier2="Use a real crayon and ruler.", watch="Writing 5 (counting gaps from 1). Response: “Read the number at the end.”"),
+    _gd(point="Compare lengths in cm: the greater number is longer.", steps=["Measure A: 7 cm.", "Measure B: 10 cm.", "Which is greater?", "Circle B."],
+        say="“Which number is greater?”", student="“B is longer because 10 is greater than 7.”", ell="Frame: “___ is longer because ___ is greater than ___.”",
+        tier2="Lay 2 paper strips side by side.", watch="Circling A. Response: “Read both numbers. 7 or 10?”"),
+    _gd(point="Nearest cm: the end is between 2 marks; choose the nearer one.", steps=["Find the 2 marks: 5 and 6.", "Which is nearer?", "Write about 5 cm."],
+        say="“Nearer to 5 or to 6?”", student="“It is about 5 cm long.”", ell="Teach “nearer” with 2 hands.",
+        tier2="Forced choice: 5 or 6?", watch="Writing 6 (the next number). Response: “Look: is the end closer to 5 or 6?”"),
+    _gd(point="Longer than 7 and shorter than 10: 8 or 9.", steps=["Longer than 7: more than 7.", "Shorter than 10: less than 10.", "Test 6, 8, 11.", "Circle 8."],
+        say="“Is 6 longer than 7?”", student="“Tiny's line could be 8 cm.”", ell="Point to A for “longer than” and B for “shorter than”.",
+        tier2="Put a finger on 7 and on 10 on the ruler; the answer is between.", watch="Circling 11. Response: “Is 11 shorter than 10?”"),
+]): p["guide"] = g
+for p, g in zip(L["youdo"], [
+    _gd(point="Measure a marker: start on 0.", steps=["Check the start: 0.", "Read the end: 4.", "Write 4 cm."], tell="“Check 0 first. Then read the end.”",
+        ell="Say the stem to a partner.", tier2="Use a real marker and ruler.", watch="Writing 5. Response: “Follow the dashed line.”"),
+    _gd(point="Measure an eraser.", steps=["Check the start: 0.", "Read the end: 3.", "Write 3 cm."], tell="“Read the number, do not count the gaps.”",
+        ell="Frame: “It is 3 cm long.”", tier2="Put a finger on 0, then on the end.", watch="Writing 2. Response: “Read the number at the end.”"),
+    _gd(point="Measure a longer ribbon.", steps=["Check the start: 0.", "Read the end: 9.", "Write 9 cm."], tell="“Follow the dashed line to the ruler.”",
+        ell="Frame: “It is 9 cm long.”", tier2="Count on along the ruler if needed.", watch="Writing 10. Response: “Which number is under the end?”"),
+    _gd(point="★★ Measure a height: 0 at the bottom.", steps=["Find 0 at the bottom.", "Read the top: 7.", "Write 7 cm tall."], tell="“The ruler stands up. Start at 0 at the bottom.”",
+        ell="Frame: “It is 7 cm tall.”", tier2="Build the tower with real cubes.", watch="Writing 8. Response: “Read the number at the top line.”"),
+    _gd(point="★★ Compare: the greater number is longer.", steps=["A: 6 cm.", "B: 11 cm.", "Circle B."], tell="“Measure both. Then compare the numbers.”",
+        student="“B is longer because 11 is greater than 6.”", ell="Frame: “___ is longer because ___.”", tier2="Lay 2 paper strips side by side.",
+        watch="Circling A. Response: “Which number is greater?”"),
+    _gd(point="★★ Nearest cm.", steps=["Find the 2 marks: 7 and 8.", "Which is nearer?", "Write about 7 cm."], tell="“The end is between 2 marks. Choose the nearer one.”",
+        ell="Teach “nearest” with 2 hands.", tier2="Forced choice: 7 or 8?", watch="Writing 8. Response: “Is it closer to 7 or 8?”"),
+    _gd(point="★★★ A length must start at 0: the strip is 9 cm, not 10 cm.", steps=["Check the start: 1, not 0.", "Circle False.", "Slide to 0: 9 cm."],
+        tell="“Look at the start before you read the end.”", ell="Forced choice: “Is the start on 0?”", tier2="Move a strip on a real ruler.",
+        watch="Circling True. Response: “Where does the strip start?”", reveals="Checks 0 before reading. Skip if overloaded."),
+    _gd(point="★★★ Taller than 5 and shorter than 9: 6, 7 or 8.", steps=["Ron: 5 cm. Mo: 9 cm.", "Sam is between.", "Test 4, 7, 10.", "Circle 7."],
+        tell="“Taller than Ron, shorter than Mo.”", ell="Point to each tower as you read.", tier2="Build 3 cube towers.",
+        watch="Circling 10. Response: “Is 10 shorter than 9?”", reveals="Compares heights in cm. Skip if overloaded."),
+]): p["guide"] = g
+for p, g in zip(L["exit"], [
+    _gd(point="Line up 0 and read the end.", reveals="11 cm. Students who write 12 or 10 need the routine again.", ell="Read the question aloud.",
+        tier2="Read aloud; let them touch 0 first.", watch="Counting gaps. Note it; do not correct during the exit ticket."),
+    _gd(point="Measure and compare.", reveals="B: 8 cm is longer than 5 cm.", ell="Read “longer” with a gesture.",
+        tier2="Read aloud; point to both ends.", watch="Circling A. Note it for tomorrow."),
+]): p["guide"] = g
+
+# ---------- New design (Tim, 24 Nov): intro lines, tools, spaced warm-up ----------
+add_intros(L,
+    prereq=["In this problem we find the longer pencil.", "In this problem we measure with cubes.", "In this problem we count on from 7."],
+    ido=["In this problem we measure a pencil in cm.", "In this problem we check Tiny. Does the line start at 0?"],
+    wedo=["In this problem we measure a crayon.", "In this problem we compare 2 lines.", "In this problem we find the nearest cm.",
+          "In this problem we find how long Tiny's line could be."],
+    youdo=["In this problem we measure a marker.", "In this problem we measure an eraser.", "In this problem we measure a ribbon.",
+           "In this problem we measure a tower.", "In this problem we compare 2 ribbons.", "In this problem we find the nearest cm.",
+           "In this problem we check Jo. Does the strip start at 0?", "In this problem we find how tall Sam's tower could be."],
+    exit=["In this problem we measure a straw.", "In this problem we compare 2 lines."])
+add_tools(L, "prereq", [[{"k": "unitmeasure"}], [{"k": "cube"}, {"k": "unitmeasure"}], [{"k": "numberline", "from": 0, "to": 15, "marks": [{"at": 8, "show": "?"}]}]])
+add_tools(L, "ido", [[CMT(8)], [CMT(4, 2, "ribbon")]])
+add_tools(L, "wedo", [[CMT(6, 0, "crayon")], [CMT(7, 0, "ribbon"), CMT(10, 0, "ribbon")], [CMT(5.3, 0, "ribbon")], [{"k": "numberline", "from": 0, "to": 12, "marks": [7, 10]}]])
+add_tools(L, "youdo", [[CMT(4, 0, "marker")], [CMT(3, 0, "eraser")], [CMT(9, 0, "ribbon")], [CMT(7, 0, "tower")], [CMT(6, 0, "ribbon"), CMT(11, 0, "ribbon")],
+                       [CMT(7.2, 0, "glue")], [CMT(9, 1, "ribbon")], [{"k": "numberline", "from": 0, "to": 10, "marks": [5, 9]}]])
+add_tools(L, "exit", [[CMT(11, 0, "straw")], [CMT(5, 0, "ribbon"), CMT(8, 0, "ribbon")]])
+
+# Spaced warm-up: 4 large boxes in a 2x2 grid, boxes 1-2 easier, 3-4 harder (Tim, 24 Nov, Q1, Q2, Q11).
+L["warm4"] = [
+    dict(q=f'How many stars?<div class="vis">{objs("star", 7, per=4, s=30)}</div><p class="big">{SBOX}</p>', a="7", slide="How many stars?", strand="Count", when="fluency", calc=False),
+    dict(q=f'Circle the square.<div class="vis">{wshapes("circle", "square", "tri")}</div>', a="the square (in the middle)", slide="Circle the square.", strand="Shape", when="last term", calc=False),
+    dict(q=f'4 and 3 more. Circle how many altogether.{choices([7, 1])}', a="7", slide="4 and 3 more. How many altogether?", strand="Add together", when="last week", calc=False),
+    dict(q=f'20, 19, ... Count back. Circle the next number.{choices([21, 18])}', a="18", slide="Count back: 20, 19, ___", strand="Number line to 20", when="last month", calc=False),
+]
+L["student_intro"] = "In this lesson we will measure length in centimeters. We start at 0 on the ruler."

@@ -1,0 +1,178 @@
+"""Kindergarten · Recognise equal groups.
+Sources: WRM Y1 Summer Block 1 (Multiplication and division) Step 4 teaching slides, worksheet, TA pre-teach, true or
+false and its Guide D teaching guide (Curriculum Hub). Groups are equal when each group has the same number, even
+when they look different: “There are ___ equal groups of ___.” Count each group to check; make unequal groups equal
+by moving objects. No × symbol and no word "times". Test formats: Yes / No, circle 1 answer (a, b, c), True / False.
+Pictures are our own: plates of counters, rings of objects, pots of pencils drawn as plain counters. Year build yb63."""
+import svg
+from defs._yb35 import (vis, big, fr, choices, TF, w4, wshape, wcmp, wtrack, plates, rows_of, mc, fin, N, guide,
+                        learn_guide, warm_guide, CNT, EQG, wide3)
+from defs._k_w09 import trk
+from defs._yb57 import ring_rows
+from defs._yb63 import hands, labeled
+
+TRK = lambda vals: trk(vals, cell=70, h=62, fs=30)
+YN = choices(["Yes", "No"])
+EQ = lambda: fr("{B} equal groups of {B}")
+
+
+def looks(n, pers, kind="counter", s=34):
+    """plates with the same number of objects arranged differently (pers = objects per row on each plate)."""
+    return svg.side_by_side(*[plates([n], kind, s=s, per=p) for p in pers], gap=18)
+
+
+W4, WARM = w4([
+    dict(q=f'Count in 5s.{vis(TRK([5, 10, 15, None]))}', a="20", slide="Count in 5s: 5, 10, 15, ___", strand="Count in 5s", when="last week"),
+    dict(q=big("4 + 4 = {B}"), a="8", slide="4 + 4 = ___", strand="Doubles", when="fluency", calc=True),
+    wshape("circle", ("square", "circle", "tri"), "the circle (in the middle)"),
+    wcmp("smaller", [12, 21], 12),
+])
+
+L = dict(
+    id="K_Recognise_equal_groups", warm_h=30, check_h=48,
+    tools=["equalgroups", "counters", "objects"],
+    grade="Kindergarten",
+    title="Recognise equal groups",
+    ican="I can tell if groups are equal.",
+    ccss="K.OA.A.1, 3.OA.A.1",
+    wrm="WRM Year 1 · Summer Block 1 · Step 4",
+    student_intro="In this lesson we will find equal groups. Equal groups have the same number in each group.",
+    warm4=W4, warm=WARM, warm_domains=["Count in 5s", "Doubles", "Shape", "Compare"],
+    prereq=[
+        dict(q=f'Count the counters.{vis(plates([4], s=44))}{big("{B}")}', a="4", slide="How many counters on the plate?"),
+        dict(q=f'Which plate has more? Circle it.{vis(plates([5, 3], s=34, names=["A", "B"]))}{choices(["A", "B"])}', a="A", slide="Which plate has more: A or B?"),
+        dict(q=f'Is 3 the same as 3?{YN}', a="Yes", slide="Is 3 the same as 3?"),
+    ],
+    intro=dict(
+        vocab=[("equal groups", "groups with the same number in each"), ("unequal", "the groups have different numbers"),
+               ("group", "a set of things together")],
+        svg=plates([3, 3, 3], s=40),
+        rule="Count each group. Same number in every group: equal.",
+        stem="There are ___ equal groups of ___.",
+    ),
+    ido=[
+        dict(prompt="Are the groups equal? Circle Yes or No.", svg=plates([4, 4, 4, 3], s=34), work=YN, a="No. One plate has 3.",
+             notes="Count each plate: 4, 4, 4, 3. One plate has 3, so the groups are unequal."),
+        dict(prompt="The groups look different. Are they equal?", svg=looks(6, [3, 2, 6]), work=YN + EQ(), a="Yes. 3 equal groups of 6.",
+             notes="They look different, so count each plate: 6, 6, 6. Same number: equal. 3 equal groups of 6."),
+    ],
+    wedo=[
+        dict(prompt="Complete.", svg=ring_rows([2, 2, 2, 2], "ball", s=50), work=EQ(), a="4 equal groups of 2",
+             notes="4 rings. Each ring has 2."),
+        dict(prompt="Are the groups equal? Circle Yes or No.", svg=ring_rows([3, 4, 3], "apple", s=50), work=YN, a="No. The middle group has 4.",
+             notes="Count each ring: 3, 4, 3. Not all the same."),
+        dict(prompt="Tiny says: “The groups look different, so they are not equal.” Circle True or False.", svg=looks(4, [2, 4, 1], s=32), work=TF,
+             a="False. Each plate has 4.", notes="Look is not enough. Count each plate: 4, 4, 4."),
+        dict(prompt="Draw 1 more counter to make the groups equal.", svg=plates([3, 3, 2], s=40), a="Draw 1 on the plate with 2: 3 equal groups of 3.",
+             notes="Count: 3, 3, 2. The last plate needs 1 more."),
+    ],
+    youdo=[
+        dict(stars=1, prompt="Are the groups equal? Circle Yes or No.", svg=plates([5, 5, 5], s=32), work=YN, a="Yes"),
+        dict(stars=1, prompt="Complete.", svg=ring_rows([3, 3, 3], "star", s=50), work=EQ(), a="3 equal groups of 3"),
+        dict(stars=1, prompt="Are the groups equal? Circle Yes or No.", svg=ring_rows([2, 2, 3], "apple", s=54), work=YN, a="No"),
+        dict(stars=2, prompt="Complete.", svg=plates([4, 4, 4, 4, 4], s=28), work=EQ(), a="5 equal groups of 4"),
+        dict(stars=2, wide=True, prompt="Which picture shows equal groups? Circle 1 answer.",
+             svg=labeled([plates([2, 3], s=30), plates([3, 3], s=30), plates([1, 3], s=30)], ["a)", "b)", "c)"], gap=50, fs=40),
+             work=choices(["a)", "b)", "c)"]), a="b)"),
+        dict(stars=2, prompt="Draw 2 dots on each plate. Make 3 equal groups of 2.", svg=plates([0, 0, 0], s=40), a="2 dots on each plate"),
+        dict(stars=3, prompt="The groups look different. Are they equal?", svg=looks(5, [5, 2, 3]), work=YN, a="Yes. Each has 5."),
+        dict(stars=3, prompt="2 hands. Tiny says: “2 equal groups of 5.” Circle True or False.", svg=hands(2, s=0.8), work=TF, a="True. Each hand has 5 fingers."),
+    ],
+    exit=[
+        dict(wide=True, prompt="Are the groups equal? Circle Yes or No.", svg=plates([3, 3, 4], s=40), work=YN, a="No"),
+        dict(wide=True, prompt="Complete.", svg=ring_rows([5, 5], "ball", s=50), work=EQ(), a="2 equal groups of 5"),
+    ],
+)
+
+L["guide_src"] = "Guide D · WRM Y1 · Summer · Block 1 · Step 4 · Recognise equal groups"
+L["guide_url"] = "https://drive.google.com/file/d/1yhau654DbqlsE4qQo_uFPTIsZZfIWhAh/view"
+L["guide"] = guide(
+    one="Groups are equal when each group has the same number of objects, even if they look different: “There are ___ equal groups of ___.”",
+    dnm="count each group to check. Do not judge by how the groups look.",
+    model="Real objects sorted into pots or onto plates; then pictures of plates and rings.",
+    avoid="The × symbol and the word “times”. This lesson names and makes equal groups only.",
+    strands=["count in 5s (last week)", "doubles (fluency)", "shapes (last term)", "compare numbers (last month)"],
+    checks=["Counts 4 on a plate.", "5 is more than 3.", "3 is the same as 3."],
+    gate="if a child cannot count one pot and say which pot has more, stop: 8 pencils, 4 pots, count each pot, “Which pot has more?”",
+    vocab=[("equal groups", "groups with the same number in each"), ("unequal", "the groups have different numbers"), ("group", "a set of things together")],
+    words=["“Equal or unequal? How do you know?”", "“Count each group. Same number in each?”",
+           "“They look different, but are they equal?”", "“How can you make these groups equal?”"],
+    routine="Touch each group, count it, say equal or unequal, say the stem.",
+    route=["Count each plate.", "Same in each: equal. One different: unequal.", "Say the stem: ___ equal groups of ___.",
+           "Groups that look different: still count.", "Make unequal groups equal by adding or moving."],
+    ido_watch=["<b>Says equal by looking:</b> “Count each plate.”", "<b>Says unequal because they look different:</b> “Count them. Same number?”"],
+    talk="Partner A counts each group aloud; partner B says “equal” or “unequal” and why. Swap.",
+    wedo_watch=["<b>Agrees with Tiny:</b> “Count each plate: 4, 4, 4.”", "<b>Draws on the wrong plate:</b> “Which plate has fewer?”"],
+    stuck="Use 3 groups of 2 real counters first, then return to the picture.",
+    indep="Check every student's first ★ problem within 2 minutes. Counters on the tables. Read each problem aloud.",
+    skip="Protect: count each group and say equal or unequal. Leave the “look different” and Tiny problems until counting groups is secure.",
+    exits=["3, 3, 4: unequal: counts each group.", "2 equal groups of 5: describes equal groups."],
+    show="Show 3 plates of 4 in different patterns. Tiny says they are not equal. “Is Tiny right? Count them.” (No.)",
+    stems="“There are ___ equal groups of ___.” “They are equal because each group has the same number.” “They are unequal because ___ has more.”",
+    support="Counters, paper plates or pots, cubes, mini whiteboards.",
+)
+L["warm_guide"] = warm_guide(["count in 5s", "doubles", "shapes", "compare numbers"],
+                             "Hands for box 1; counters for box 2; trace each shape for box 3; a number track for box 4.")
+L["learn_guide"] = learn_guide(
+    intro="In this lesson we will find equal groups.",
+    point="Equal groups have the same number in each group; we know by counting each group, not by how they look.",
+    ell="Pre-teach equal groups, unequal, group. Gesture “same” with two flat hands level. Chorus the stem.",
+    student="“There are 3 equal groups of 3.” Rehearse: choral, partner, on your own.",
+    tier2="Real counters on paper plates first, then the picture.",
+    watch="Students who judge by looks. Response: “Count each group.”")
+
+fin(L, {
+    "prereq": [
+        N("In this problem we count a group.", "Touch each counter once: 4.", ["Touch each one.", "Say 4.", "Write 4."], "Frame: “There are 4.”",
+          "Real counters on a plate.", "Counting one twice. Response: “Touch each one once.”", tools=[CNT(4)]),
+        N("In this problem we find which has more.", "5 is more than 3, so plate A.", ["Count A: 5.", "Count B: 3.", "Circle A."], "Frame: “A has more.”",
+          "Match counters 1 to 1.", "Circling B. Response: “Which number is bigger?”", tools=[CNT(8)]),
+        N("In this problem we check same.", "3 and 3 are the same: equal.", ["Look at both numbers.", "Same: Yes."], "Gesture “same” with level hands.", "Two towers of 3 cubes.",
+          "Circling No. Response: “Are the numbers the same?”", stuck="Gate: if same and more are not secure, compare real groups first.", tools=[CNT(6)]),
+    ],
+    "ido": [
+        N("In this problem we check if groups are equal.", "Equal means the same number in each group; one plate has 3, so they are unequal.",
+          ["Count plate 1: 4.", "Plate 2: 4. Plate 3: 4.", "Plate 4: 3.", "Not the same: No."], "Point to each plate; chorus the count.", "Real plates and counters.",
+          "Saying Yes after 2 plates. Response: “Count every plate.”", say="“Count each group. Same number in each?”",
+          student="“They are unequal because one plate has 3.”", tools=[{"k": "equalgroups", "groups": 4, "each": 4, "total": 15, "item": "counters"}]),
+        N("In this problem the groups look different.", "Each plate has 6, so they are equal even though they look different.", ["Count plate 1: 6.", "Plate 2: 6.", "Plate 3: 6.", "Say: 3 equal groups of 6."],
+          "Frame: “They look different, but they are equal.”", "Move counters into the same pattern to check.", "Saying No by looks. Response: “Count them.”", tools=[EQG(3, 6)]),
+    ],
+    "wedo": [
+        N("In this problem we describe equal groups.", "4 rings, 2 in each: 4 equal groups of 2.", ["Count the rings: 4.", "Count in 1 ring: 2.", "Write 4 and 2."],
+          "Partner A counts rings; B counts in a ring.", "Cover all rings but one.", "Writing 8. Response: “How many groups?”", tools=[EQG(4, 2, "balls")]),
+        N("In this problem we check equal.", "3, 4, 3: not all the same, so No.", ["Count each ring.", "One has 4.", "Circle No."], "Frame: “They are unequal because one has 4.”",
+          "Real apples or counters.", "Circling Yes. Response: “Count the middle ring.”", tools=[CNT(10)]),
+        N("In this problem we check Tiny.", "Each plate has 4, so they are equal. Tiny is wrong.", ["Count each plate.", "4, 4, 4.", "Circle False."],
+          "Frame: “Tiny is wrong. Each plate has 4.”", "Move the counters into rows.", "Circling True. Response: “Did you count?”", tools=[EQG(3, 4)]),
+        N("In this problem we make groups equal.", "3, 3, 2: the last plate needs 1 more.", ["Count each plate.", "Find the plate with fewer.", "Draw 1 more."],
+          "Frame: “Now there are 3 equal groups of 3.”", "Real counters to add.", "Drawing on a plate with 3. Response: “Which plate has fewer?”", tools=[EQG(3, 3)]),
+    ],
+    "youdo": [
+        N("In this problem we check equal.", "5, 5, 5: equal.", ["1. Count each plate.", "2. All 5: Yes."], "Frame: “They are equal.”", "Counters.",
+          "Circling No. Response: “Count each plate.”", tell="“Count every plate.”", tools=[EQG(3, 5)]),
+        N("In this problem we describe groups.", "3 rings of 3.", ["1. Count the rings.", "2. Count in 1 ring.", "3. Write 3 and 3."], "Frame: “3 equal groups of 3.”",
+          "Cover all rings but one.", "Writing 9. Response: “How many groups?”", tell="“Count the rings first.”", tools=[EQG(3, 3, "stars")]),
+        N("In this problem we check equal.", "2, 2, 3: No.", ["1. Count each ring.", "2. One has 3.", "3. Circle No."], "Frame: “They are unequal.”", "Counters.",
+          "Circling Yes. Response: “Count the last ring.”", tell="“Count every group.”", tools=[CNT(7)]),
+        N("In this problem we describe groups.", "★★ 5 plates of 4.", ["1. Count the plates: 5.", "2. Count on 1 plate: 4.", "3. Write 5 and 4."],
+          "Frame: “5 equal groups of 4.”", "Touch each plate.", "Writing 4 and 5. Response: “Groups first.”", tell="“How many plates? How many on each?”", tools=[EQG(5, 4)]),
+        N("In this problem we circle 1 answer.", "★★ Picture b) has 3 and 3: equal.", ["1. Count each plate in a), b), c).", "2. b) is 3 and 3.", "3. Circle b)."],
+          "Read the choices aloud.", "Counters.", "Circling a). Response: “Is 2 the same as 3?”", tell="“Count both plates in each picture.”", tools=[EQG(2, 3)]),
+        N("In this problem we make equal groups.", "★★ 2 dots on each of 3 plates.", ["1. Draw 2 dots on plate 1.", "2. Then plate 2.", "3. Then plate 3."],
+          "Frame: “3 equal groups of 2.”", "Counters first.", "Drawing 3 on one plate. Response: “2 on each.”", tell="“Same number on every plate.”", tools=[EQG(3, 2)]),
+        N("In this problem the groups look different.", "★★★ Each plate has 5: equal.", ["1. Count each plate.", "2. 5, 5, 5.", "3. Circle Yes."],
+          "Frame: “They look different, but they are equal.”", "Move counters into rows.", "Circling No by looks. Response: “Count them.”", tell="“Count, do not just look.”",
+          reveals="Judges by number, not look. Skip if overloaded.", tools=[EQG(3, 5)]),
+        N("In this problem we check Tiny.", "★★★ Each hand has 5 fingers: 2 equal groups of 5. True.", ["1. Count each hand.", "2. 5 and 5.", "3. Circle True."],
+          "Frame: “Tiny is right.”", "Students hold up 2 hands.", "Circling False. Response: “Count each hand.”", tell="“Count each hand.”", reveals="Sees equal groups in hands. Skip if overloaded.",
+          tools=[{"k": "fingers", "n": 10}]),
+    ],
+    "exit": [
+        N("In this problem we check equal.", "3, 3, 4: No.", ["Count each plate.", "Circle."], "Read the problem aloud.", "No prompting.",
+          "Circling Yes. Note it for tomorrow.", reveals="No. Counts each group."),
+        N("In this problem we describe groups.", "2 equal groups of 5.", ["Count the rings.", "Count in 1 ring."], "Read the problem aloud.", "No prompting.",
+          "Writing 10. Note it for tomorrow.", reveals="2 equal groups of 5. Uses the stem."),
+    ],
+})
+wide3(L)

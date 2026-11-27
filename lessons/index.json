@@ -3612,7 +3612,7 @@
    "path": "lessons/k-make-doubles/",
    "sheet": "lessons/k-make-doubles/sheet.pdf",
    "extra": "lessons/k-make-doubles/extra.pdf",
-   "slides": 19,
+   "slides": 23,
    "wrm": "WRM Year 1 · Summer Block 1 · Step 7",
    "ccss": "K.OA.A.1, 1.OA.C.6"
   },
@@ -3628,6 +3628,17 @@
    "ccss": ""
   },
   {
+   "id": "K_Make_equal_groups_sharing",
+   "grade": "K",
+   "title": "Make equal groups - sharing",
+   "path": "lessons/k-make-equal-groups-sharing/",
+   "sheet": "lessons/k-make-equal-groups-sharing/sheet.pdf",
+   "extra": "lessons/k-make-equal-groups-sharing/extra.pdf",
+   "slides": 22,
+   "wrm": "WRM Year 1 · Summer Block 1 · Step 9",
+   "ccss": ""
+  },
+  {
    "id": "K_Measure_capacity",
    "grade": "K",
    "title": "Measure capacity",
@@ -3637,6 +3648,17 @@
    "slides": 24,
    "wrm": "WRM Year 1 · Spring Block 5 · Step 6",
    "ccss": "K.MD.A.1, K.MD.A.2 (readiness)"
+  },
+  {
+   "id": "K_Measure_length_in_centimetres",
+   "grade": "K",
+   "title": "Measure length in centimetres",
+   "path": "lessons/k-measure-length-in-centimetres/",
+   "sheet": "lessons/k-measure-length-in-centimetres/sheet.pdf",
+   "extra": "lessons/k-measure-length-in-centimetres/extra.pdf",
+   "slides": 24,
+   "wrm": "WRM Year 1 · Spring Block 4 · Step 3",
+   "ccss": "K.MD.A.1, 2.MD.A.1"
   },
   {
    "id": "K_Measure_length_using_objects",
@@ -3659,6 +3681,28 @@
    "slides": 21,
    "wrm": "WRM Year 1 · Spring Block 5 · Step 2",
    "ccss": "K.MD.A.1, K.MD.A.2 (readiness)"
+  },
+  {
+   "id": "K_Missing_number_problems",
+   "grade": "K",
+   "title": "Missing number problems",
+   "path": "lessons/k-missing-number-problems/",
+   "sheet": "lessons/k-missing-number-problems/sheet.pdf",
+   "extra": "lessons/k-missing-number-problems/extra.pdf",
+   "slides": 21,
+   "wrm": "WRM Year 1 · Spring Block 2 · Step 10",
+   "ccss": "K.OA.A.1, 1.OA.D.8"
+  },
+  {
+   "id": "K_Months_of_the_year",
+   "grade": "K",
+   "title": "Months of the year",
+   "path": "lessons/k-months-of-the-year/",
+   "sheet": "lessons/k-months-of-the-year/sheet.pdf",
+   "extra": "lessons/k-months-of-the-year/extra.pdf",
+   "slides": 21,
+   "wrm": "WRM Year 1 · Summer Block 6 · Step 3",
+   "ccss": "K.CC.A.1 (readiness)"
   },
   {
    "id": "K_Near_doubles",
@@ -3753,7 +3797,7 @@
    "path": "lessons/k-recognise-a-quarter-of-a-quantity/",
    "sheet": "lessons/k-recognise-a-quarter-of-a-quantity/sheet.pdf",
    "extra": "lessons/k-recognise-a-quarter-of-a-quantity/extra.pdf",
-   "slides": 19,
+   "slides": 22,
    "wrm": "WRM Year 1 · Summer Block 2 · Step 7",
    "ccss": ""
   },
@@ -3764,9 +3808,31 @@
    "path": "lessons/k-recognise-a-quarter-of-an-object-or-a-shape/",
    "sheet": "lessons/k-recognise-a-quarter-of-an-object-or-a-shape/sheet.pdf",
    "extra": "lessons/k-recognise-a-quarter-of-an-object-or-a-shape/extra.pdf",
-   "slides": 19,
+   "slides": 17,
    "wrm": "WRM Year 1 · Summer Block 2 · Step 5",
    "ccss": "1.G.A.3"
+  },
+  {
+   "id": "K_Recognise_and_name_3D_shapes",
+   "grade": "K",
+   "title": "Recognise and name 3D shapes",
+   "path": "lessons/k-recognise-and-name-3d-shapes/",
+   "sheet": "lessons/k-recognise-and-name-3d-shapes/sheet.pdf",
+   "extra": "lessons/k-recognise-and-name-3d-shapes/extra.pdf",
+   "slides": 19,
+   "wrm": "WRM Year 1 · Autumn Block 3 · Step 1",
+   "ccss": "K.G.A.2, K.G.A.3"
+  },
+  {
+   "id": "K_Recognise_equal_groups",
+   "grade": "K",
+   "title": "Recognise equal groups",
+   "path": "lessons/k-recognise-equal-groups/",
+   "sheet": "lessons/k-recognise-equal-groups/sheet.pdf",
+   "extra": "lessons/k-recognise-equal-groups/extra.pdf",
+   "slides": 23,
+   "wrm": "WRM Year 1 · Summer Block 1 · Step 4",
+   "ccss": "K.OA.A.1, 3.OA.A.1"
   },
   {
    "id": "K_Recognise_notes",
@@ -3780,13 +3846,24 @@
    "ccss": "2.MD.C.8 (readiness)"
   },
   {
+   "id": "K_Recognise_numbers_as_words",
+   "grade": "K",
+   "title": "Recognise numbers as words",
+   "path": "lessons/k-recognise-numbers-as-words/",
+   "sheet": "lessons/k-recognise-numbers-as-words/sheet.pdf",
+   "extra": "lessons/k-recognise-numbers-as-words/extra.pdf",
+   "slides": 22,
+   "wrm": "WRM Year 1 · Autumn Block 1 · Step 5",
+   "ccss": "K.CC.A.3, 2.NBT.A.3"
+  },
+  {
    "id": "K_Recognise_a_half_of_an_object_or_a_shape",
    "grade": "K",
    "title": "Recognize a half of an object or a shape",
    "path": "lessons/k-recognise-a-half-of-an-object-or-a-shape/",
    "sheet": "lessons/k-recognise-a-half-of-an-object-or-a-shape/sheet.pdf",
    "extra": "lessons/k-recognise-a-half-of-an-object-or-a-shape/extra.pdf",
-   "slides": 22,
+   "slides": 23,
    "wrm": "WRM Year 1 · Summer Block 2 · Step 1",
    "ccss": "1.G.A.3"
   },
@@ -3808,7 +3885,7 @@
    "path": "lessons/k-related-facts/",
    "sheet": "lessons/k-related-facts/sheet.pdf",
    "extra": "lessons/k-related-facts/extra.pdf",
-   "slides": 18,
+   "slides": 19,
    "wrm": "WRM Year 1 · Spring Block 2 · Step 9",
    "ccss": "K.OA.A.3, 1.OA.B.3, 1.OA.B.4"
   },
@@ -3822,6 +3899,39 @@
    "slides": 23,
    "wrm": "WRM Year 1 · Autumn Block 3 · Step 4",
    "ccss": "K.G.A.2, K.G.B.4"
+  },
+  {
+   "id": "K_Sort_3_D_shapes",
+   "grade": "K",
+   "title": "Sort 3-D shapes",
+   "path": "lessons/k-sort-3-d-shapes/",
+   "sheet": "lessons/k-sort-3-d-shapes/sheet.pdf",
+   "extra": "lessons/k-sort-3-d-shapes/extra.pdf",
+   "slides": 23,
+   "wrm": "WRM Year 1 · Autumn Block 3 · Step 2",
+   "ccss": "K.G.A.2, K.G.A.3, K.G.B.4"
+  },
+  {
+   "id": "K_Sort_3D_shapes",
+   "grade": "K",
+   "title": "Sort 3D shapes",
+   "path": "lessons/k-sort-3d-shapes/",
+   "sheet": "lessons/k-sort-3d-shapes/sheet.pdf",
+   "extra": "lessons/k-sort-3d-shapes/extra.pdf",
+   "slides": 23,
+   "wrm": "WRM Year 1 · Autumn Block 3 · Step 2",
+   "ccss": ""
+  },
+  {
+   "id": "K_Subtraction_find_a_part",
+   "grade": "K",
+   "title": "Subtraction - find a part",
+   "path": "lessons/k-subtraction-find-a-part/",
+   "sheet": "lessons/k-subtraction-find-a-part/sheet.pdf",
+   "extra": "lessons/k-subtraction-find-a-part/extra.pdf",
+   "slides": 23,
+   "wrm": "WRM Year 1 · Autumn Block 2 · Step 12",
+   "ccss": "K.OA.A.1"
   },
   {
    "id": "K_Subtraction_on_a_number_line",
