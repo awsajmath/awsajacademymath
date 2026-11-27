@@ -266,3 +266,64 @@ _remove(L, "wedo", [2])           # complete 2 + 6 = 8: the same as We Do 1
 _y = L["youdo"]
 L["youdo"] = [_y[1], _y[0], _y[3], _y[4], _y[7]]   # first ★ is the short one; 3 + 3, whole first x2 and "2 ways to make 8" (We Do 3) left out
 _wide_sents(L)
+
+
+# ---- 26 Nov additions: visual / concrete support card on every problem, warm-up teacher wording and tools
+def _ns(a, b, whole_first=False, find=None):
+    """support: part a, part b, whole a + b on a part-whole mat."""
+    w = a + b
+    sent = f"{w} = {a} + {b}" if whole_first else f"{a} + {b} = {w}"
+    con = [f"Put {a} red counters on one part circle and {b} yellow on the other.", "Slide them all up to the whole circle.", f"Count them all: {w}."]
+    if find == "part":
+        con = [f"Put {w} counters in the whole circle.", f"Move {b} down to one part.", f"Count what is left for the other part: {a}."]
+    vis = [f"Draw a part-whole model: {a} and {b} in the parts.", f"Write the whole: {w}.", f"Say it, then write it: {sent}."]
+    say = f"“{w} is equal to {a} plus {b}.”" if whole_first else f"“{a} plus {b} is equal to {w}.”"
+    return dict(concrete=con, visual=vis, say=say, ideas="Use + and = cards: the student lays number cards between them.",
+                tools=[{"k": "partwhole", "whole": w, "parts": [a, b]}, {"k": "tenframe", "count": w}])
+
+
+_SUP = {
+    "prereq": [_ns(3, 2, find="part") | dict(say="“The whole is 5. 2 is one part. The other part is 3.”"),
+               dict(concrete=["Put 3 red and 2 yellow counters in a row.", "Count the red, then keep counting the yellow.", "Altogether: 5."],
+                    visual=["Cross each counter as you count: 1 to 5."], say="“3 and 2 more: 5 altogether.”", tools=[{"k": "tenframe", "count": 5}]),
+               dict(concrete=["Put 4 counters next to the number card 4.", "Match each counter to a finger: 4.", "The counters and the card are the same: equal."],
+                    visual=["Draw 4 dots, then = 4.", "Both sides show 4."], say="“4 counters is equal to 4.”", tools=[{"k": "counters", "n": 4}, {"k": "fingers", "n": 4}])],
+    "ido": [_ns(2, 1), _ns(5, 4, whole_first=True)],
+    "wedo": [_ns(2, 3),
+             dict(_ns(1, 6, whole_first=True), concrete=["Put 1 red and 6 yellow counters on a mat.", "Count them all: 7. 7 is the whole.", "1 is only a part: Tiny is wrong."],
+                  say="“The whole is 7. 7 is equal to 1 plus 6. Tiny is wrong.”"),
+             dict(concrete=["Give 4 two-color counters. Shake and drop them.", "Count red and yellow: write ___ + ___ = 4.", "Drop again for a new way."],
+                  visual=["Color some circles red and the rest yellow.", "Write the sentence. Color a new way."], say="“There are 4 every time. 3 + 1 = 4. 2 + 2 = 4.”",
+                  tools=[{"k": "counters", "n": 4}, {"k": "partwhole", "whole": 4, "parts": ["?", "?"]}])],
+    "youdo": [_ns(4, 1), _ns(2, 4), _ns(6, 3, whole_first=True),
+              dict(_ns(9, 0), concrete=["Put 9 counters on one part circle.", "Leave the other part empty: 0.", "Slide them up: still 9."], say="“9 plus 0 is equal to 9. 0 is nothing.”"),
+              dict(_ns(2, 5), visual=["Count the picture: 2 red and 5 yellow.", "Count them all: 7.", "7 is not 8: circle False."], say="“2 plus 5 is equal to 7, not 8. False.”")],
+    "exit": [_ns(3, 4), _ns(7, 2, whole_first=True, find="part") | dict(say="“9 is equal to 7 plus 2.”")],
+}
+for _sec, _lst in _SUP.items():
+    assert len(_lst) == len(L[_sec]), (_sec, len(_lst), len(L[_sec]))
+    for _p, _s in zip(L[_sec], _lst):
+        _p["guide"] = _p["guide"] + _gd(support=_s)
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we count apples.", steps=["Touch each apple once.", "Say 1 number for each.", "Write 6."], point="The last number we say is how many: 6.",
+        ell="Frame: “There are 6 apples.”", tier2="Put a counter on each apple.", watch="Counting an apple twice. Response: “Touch each one once.”",
+        tools=[{"k": "objects", "kind": "apple", "n": 6}],
+        support=dict(concrete=["Put a counter on each apple.", "Move them to a ten frame: 6."], visual=["Cross each apple as you count."], say="“5 and 1 more is 6.”",
+                     tools=[{"k": "tenframe", "count": 6}])),
+    _gd(intro="In this box we find the triangle.", steps=["Look at each shape.", "Count the sides of the middle shape: 3.", "Circle the triangle."],
+        point="A triangle has 3 straight sides.", ell="Frame: “This is a triangle.”", tier2="Trace real shapes.", watch="Circling the square. Response: “Count its sides.”",
+        tools=[{"k": "shapes2d", "shapes": ["circle", "triangle", "square"], "hideNames": True}],
+        support=dict(concrete=["Give a circle, triangle and square block.", "Count the sides: 3 is the triangle."], visual=["Dot each side: 3 dots."],
+                     say="“A triangle has 3 sides.”", tools=[{"k": "shapes2d", "shapes": ["circle", "triangle", "square"], "show": ["sides"]}])),
+    _gd(intro="In this box we count in 10s.", steps=["Read 20, 30, 40.", "1 more ten.", "Write 50."], point="Counting in 10s adds a whole ten each time.",
+        ell="Frame: “After 40 comes 50.”", tier2="Put out ten rods one at a time.", watch="Writing 41. Response: “1 more ten.”",
+        tools=[{"k": "hundred", "window": [11, 60], "shade": [20, 30, 40]}],
+        support=dict(concrete=["Put out 4 ten rods: 40.", "Add 1 more rod: 50."], visual=["Point down the 10s column: 20, 30, 40, 50."],
+                     say="“20, 30, 40, 50.”", tools=[{"k": "bundles", "tens": 5, "ones": 0}])),
+    _gd(intro="In this box we count the tens.", steps=["Each rod is 10.", "Count the rods in 10s: 10, 20 ... 60.", "Write 60."], point="Each rod is 1 ten, so we count in 10s: 6 rods is 60.",
+        ell="Frame: “6 tens is 60.”", tier2="Slide a finger along each rod: “10.”", watch="Writing 6. Response: “Each rod is 10. Count in 10s.”",
+        tools=[{"k": "bundles", "tens": 6, "ones": 0}],
+        support=dict(concrete=["Put out 6 ten rods.", "Touch each rod and say 10, 20, 30, 40, 50, 60."], visual=["Write 10 on each rod.", "Count in 10s: 60."],
+                     say="“6 tens is 60.”", tools=[{"k": "bundles", "tens": 6, "ones": 0}, {"k": "hundred", "window": [1, 60], "multiples": 10}])),
+]
