@@ -124,10 +124,12 @@
   }
 
   /* ---------- taps: act on pointerup of a short, still press (a drag still scrolls the sheet) ---------- */
-  let down = null, swallow = 0;
+  let down = null, swallow = null;
   window.addEventListener('pointerdown', e => {
     if (!mode || !e.isPrimary || e.button > 0) { down = null; return; }
-    if (e.target.closest && e.target.closest('#bar, #penpal, #mgPal')) { down = null; return; }
+    // where the finger really is (a touch can be "adjusted" onto a nearby button: e.target may be that button)
+    const at = document.elementFromPoint(e.clientX, e.clientY);
+    if (!at || at.closest('#bar, #penpal, #mgPal')) { down = null; return; }
     down = { id: e.pointerId, x: e.clientX, y: e.clientY, t: performance.now() };
   }, true);
   window.addEventListener('pointerup', e => {
@@ -137,10 +139,14 @@
     const ctx = locate(e.clientX, e.clientY); if (!ctx) return;
     let done = false;
     try { done = mode === 'color' ? colorAt(ctx) : answerAt(ctx); } catch (err) { console.warn('magic', err); }
-    if (done) swallow = performance.now();
+    if (done) swallow = { t: performance.now(), x: e.clientX, y: e.clientY };
   }, true);
-  // the click after a handled tap does not also pick a problem or open the pop-up
-  window.addEventListener('click', e => { if (mode && performance.now() - swallow < 700 && !(e.target.closest && e.target.closest('#bar, #penpal, #mgPal'))) { e.stopPropagation(); e.preventDefault(); } }, true);
+  // the click after a handled tap does not also pick a problem, open the pop-up or press a button it was snapped to
+  window.addEventListener('click', e => {
+    if (!mode || !swallow || performance.now() - swallow.t > 700) return;
+    const near = Math.hypot(e.clientX - swallow.x, e.clientY - swallow.y) < 48;
+    if (near || !(e.target.closest && e.target.closest('#bar, #penpal, #mgPal'))) { e.stopPropagation(); e.preventDefault(); }
+  }, true);
 
   /* ---------- history (Undo) ---------- */
   const hist = [];                           // { scope, t, undo }
