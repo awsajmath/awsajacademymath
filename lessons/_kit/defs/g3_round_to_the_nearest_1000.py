@@ -223,3 +223,70 @@ finish(L, {
              watch="Writing 3,000 for every line. Note it.", reveals="Keeps the three places apart.", tools=[PV(2904)]),
     ],
 })
+
+# ---------- 27 Nov gap fix: warm-up box notes, a support card on every problem (defs/_g3gap.py)
+from defs._g3gap import done, S, W, wmul, PV, NL, MON, MIX, ARR, EG, c  # noqa: E402
+
+
+def NLT(n, lo):
+    return NL(lo, lo + 1000, 100, labels=[lo, lo + 500, lo + 1000], marks=[n])
+
+
+def r1000(n, extra=None):
+    """support card: round n to the nearest 1,000."""
+    lo = n // 1000 * 1000
+    h = n // 100 % 10
+    to = lo + 1000 if n % 1000 >= 500 else lo
+    where = "exactly halfway: halfway rounds up" if n % 1000 == 500 else ("past halfway" if n % 1000 > 500 else "before halfway")
+    return S([f"Make a floor line from {c(lo)} to {c(lo + 1000)}. Put a sticky note at the halfway, {c(lo + 500)}.", f"Stand on {c(n)}. It is {where}.", f"Walk to the nearer thousand: {c(to)}."],
+             [f"Draw the line in hundreds. Mark {c(lo)}, {c(lo + 500)} and {c(lo + 1000)}.", f"Look at the hundreds digit: {h}. {'5 or more rounds up.' if h >= 5 else 'Less than 5 rounds down.'}"],
+             "“Find the 2 thousands. Which is nearer?”", [NLT(n, lo), PV(n, ["Th", "H", "T", "O"])], extra)
+
+
+def three(n):
+    r10 = (n + 5) // 10 * 10; r100 = (n + 50) // 100 * 100; r1k = (n + 500) // 1000 * 1000
+    return S([f"Build {c(n)} on a place value chart.", f"Nearest 10: look at the ones. Nearest 100: look at the tens. Nearest 1,000: look at the hundreds.", f"{c(r10)}, {c(r100)}, {c(r1k)}."],
+             ["Draw 3 short number lines: in tens, in hundreds, in thousands.", f"Mark {c(n)} on each and find the nearer end."], "“Look at the digit to the right of the place you round to.”",
+             [PV(n, ["Th", "H", "T", "O"]), NL(n // 10 * 10, n // 10 * 10 + 10, 1, labels="ends", marks=[n]), NLT(n, n // 1000 * 1000)])
+
+
+done(L, warm=[
+    wmul(8, 5),
+    W("In this box we change QR 2 to dirhams.", ["100 dirhams make QR 1.", "QR 2 is 2 lots of 100 dirhams.", "200 dirhams."],
+      "QR 1 = 100 dh, so QR 2 = 200 dh.", "Frame: “QR 2 is ___ dirhams.”", "Show 2 play QR 1 notes. Swap each for 2 coins of 50 dh.",
+      "Writing 2 or 20. Response: “QR 1 is 100 dirhams. How many in QR 2?”", [MON([1, 1], [])],
+      S(["Put 2 play QR 1 notes on the table.", "Swap each note for 100 dh in coins. Count: 200."], ["Draw 2 notes. Write 100 dh under each.", "100 + 100 = 200."], "“Each riyal is 100 dirhams.”", [MON([], [50, 50, 50, 50])])),
+    W("In this box we write 7 quarters as a mixed number.", ["4 quarters make 1 whole.", "7 quarters is 4 quarters and 3 more.", "1 and 3 quarters."],
+      "Make as many wholes as you can. The rest is the fraction.", "Frame: “7 quarters is ___ whole and ___ quarters.”", "Shade 7 quarters on 2 quarter strips.",
+      "Writing 7 1/4 or 1 7/4. Response: “How many quarters fill 1 whole?”", [MIX(1, 3, 4, "mixed")],
+      S(["Shade 7 quarters on 2 strips cut into quarters.", "The first strip fills: 1 whole. 3 quarters on the next."], ["Draw 2 bars in quarters. Shade 7 parts.", "1 full bar and 3 quarters."], "“4 quarters make 1 whole.”", [MIX(1, 3, 4, "mixed")])),
+    W("In this box we multiply 2 × 3 × 4.", ["Multiply 2 numbers first: 2 × 3 = 6.", "Then 6 × 4.", "24."],
+      "Multiply 2 numbers first, then the third.", "Frame: “2 × 3 is 6. 6 × 4 is ___.”", "Make 4 groups of a 2 by 3 array.",
+      "Writing 9 (adds). Response: “Times means groups. 2 × 3 first.”", [ARR(2, 3, showTotal=True), EG(4, 6, 24)],
+      S(["Make a 2 by 3 array of cubes: 6.", "Make 4 of them. Count: 24."], ["Draw the 2 by 3 array 4 times.", "6, 12, 18, 24."], "“2 × 3 is 6. 4 sixes is 24.”", [EG(4, 6, 24)])),
+], sup={
+    "prereq": [
+        S(["Make a floor line in thousands. Stand on 3,000.", "Jump 1 thousand: 4,000."], ["Draw the line. Jump from 3,000.", "Land on 4,000."], "“1,000 more changes the thousands digit.”", [NL(0, 5000, 1000, labels="all", marks=[4000])]),
+        S(["Make a floor line from 500 to 600. Stand on 583.", "It is past 550: walk to 600."], ["Draw the line. Mark the halfway 550.", "583 is past halfway: 600."], "“583 is nearer 600.”", [NL(500, 600, 10, labels=[500, 550, 600], marks=[583])]),
+        S(["Make a floor line from 4,000 to 5,000. Stand on 4,823.", "It is after 4,000 and before 5,000."], ["Draw the line. Mark 4,823.", "The next thousand is 5,000."], "“4,823 is between 4,000 and 5,000.”", [NLT(4823, 4000)]),
+    ],
+    "ido": [r1000(2400), r1000(5750), r1000(4351)],
+    "wedo": [
+        r1000(7800), r1000(1602),
+        S(["Make a floor line from 3,000 to 5,000. Put notes on 3,500 and 4,500.", "Stand on each number. Between the notes rounds to 4,000."], ["Draw the line. Shade from 3,500 to 4,499.", "Circle the numbers in the shading."], "“From 3,500 up to 4,499 rounds to 4,000.”",
+          [NL(3000, 5000, 100, labels=[3000, 3500, 4000, 4500, 5000], marks=[3300, 3850, 4230, 4800])]),
+        r1000(6432, "6,432 is between 6,000 and 7,000, not 5,000 and 6,000."),
+    ],
+    "youdo": [
+        r1000(2700), r1000(9200), r1000(3260),
+        S(["Make a floor line for each number from one thousand to the next.", "Stand on each number. Walk to the nearer thousand.", "3,500 → 4,000 (halfway rounds up). 1,795 → 2,000. 4,591 → 5,000."],
+          ["For each number write the 2 thousands on each side.", "Look at the hundreds digit: 5 or more rounds up."], "“Look at the hundreds digit.”", [NLT(3500, 3000), NLT(1795, 1000), NLT(4591, 4000)]),
+        S(["Make a floor line from 8,000 to 10,000. Put notes on 8,500 and 9,500.", "Stand on each number. Between the notes rounds to 9,000."], ["Draw the line. Shade from 8,500 to 9,499.", "Circle the numbers in the shading."], "“From 8,500 up to 9,499 rounds to 9,000.”",
+          [NL(8000, 10000, 100, labels=[8000, 8500, 9000, 9500, 10000], marks=[8600, 8590, 8340, 9105, 9566])]),
+        three(2463),
+        S(["Make a floor line from 3,000 to 4,000.", "3,?48 must be 3,500 or more to round to 4,000. Try each digit card."], ["Draw the line. Shade from 3,500 to 4,000.", "The hundreds digit must be 5, 6, 7, 8 or 9."], "“5 or more in the hundreds rounds up.”", [NLT(3548, 3000)]),
+        S(["Make a floor line from 2,000 to 4,000. Put notes on 2,500 and 3,500.", "Stand on each card. Between 2,500 and 3,499 rounds to 3,000."], ["Draw the line. Shade from 2,500 to 3,499.", "Circle the numbers in the shading."], "“From 2,500 up to 3,499 rounds to 3,000.”",
+          [NL(2000, 4000, 100, labels=[2000, 2500, 3000, 3500, 4000], marks=[2400, 2500, 2950, 3499, 3500])]),
+    ],
+    "exit": [r1000(5300), three(2904)],
+})

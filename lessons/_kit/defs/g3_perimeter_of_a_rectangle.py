@@ -199,3 +199,59 @@ attach(L, {
 
 # R7 (page cap: the last I Do is taught on the slides only)
 L["ido"][-1]["sheet"] = False
+
+# ---------- 27 Nov gap fix: warm-up box notes, a support card and tools on every problem (defs/_g3gap.py)
+from defs._g3gap import done, S, W, wmul, GRID, ARR, COL, NL, BAR, SH, PV  # noqa: E402
+
+
+def per(l, w, unit="cm", extra=None):
+    """support card: perimeter of an l by w rectangle."""
+    p = 2 * (l + w)
+    return S([f"Make the rectangle with straws or strips: 2 of {l} {unit} and 2 of {w} {unit}.", f"Lay them end to end in a line: {l} + {w} + {l} + {w}.", f"Measure the line: {p} {unit}."],
+             [f"Draw the rectangle on grid paper. Write {l}, {w}, {l}, {w} on the sides.", f"Tick each side as you add. Or: {l} + {w} = {l + w}, double it: {p}."],
+             "“Perimeter is all the way round. Opposite sides are equal.”", [GRID(l, w) if l <= 20 else BAR([l, w, l, w], unit=unit), BAR([l, w, l, w], unit=unit)], extra)
+
+
+def width(p, l, unit="cm"):
+    w = p // 2 - l
+    return S([f"Take a {p} {unit} string. Make a rectangle with 2 long sides of {l} {unit}.", f"The 2 long sides use {2 * l} {unit}. {p - 2 * l} {unit} is left for the 2 short sides.", f"Each short side is {w} {unit}."],
+             [f"Draw a bar of {p}: {l}, {l} and the rest.", f"{p} − {2 * l} = {p - 2 * l}. Half of {p - 2 * l} is {w}."],
+             "“Take away the 2 long sides. Halve what is left.”", [BAR([l, l, "?"], whole=p, unit=unit), GRID(l, w)])
+
+
+done(L, warm=[
+    wmul(6, 7),
+    W("In this box we count the squares in 3 rows of 4.", ["Count the rows: 3.", "Each row has 4 squares.", "3 × 4 = 12 square cm."],
+      "Area: count the squares. Rows × squares in a row.", "Frame: “3 rows of 4 is ___ squares.”", "Cover a 4 by 3 rectangle with square tiles.",
+      "Writing 7 (3 + 4). Response: “Count every square. 3 rows of 4.”", [ARR(3, 4, showTotal=True), GRID(4, 3)],
+      S(["Make 3 rows of 4 square tiles.", "Count in 4s: 4, 8, 12."], ["Draw the grid. Number each square.", "The last number is 12."], "“3 rows of 4 squares is 12 squares.”", [GRID(4, 3)])),
+    W("In this box we multiply 43 × 3.", ["Partition 43 into 40 and 3.", "40 × 3 = 120. 3 × 3 = 9.", "120 + 9 = 129."],
+      "Multiply the tens and the ones, then add.", "Frame: “43 × 3 is 3 groups of 43.”", "Build 3 groups of 43 with base 10 blocks.",
+      "Writing 49 or 1,209. Response: “40 × 3 is 120. Then add 9.”", [COL("x", 43, 3)],
+      S(["Build 43 three times with base 10 blocks.", "Tens: 12 tens = 120. Ones: 9. 129."], ["Draw 3 rows: 4 tens and 3 ones in each.", "120 + 9 = 129."], "“3 groups of 43. Tens, then ones.”", [COL("x", 43, 3), PV(129, ["H", "T", "O"])])),
+    W("In this box we round 4,362 to the nearest 100.", ["4,362 is between 4,300 and 4,400.", "The tens digit is 6: 5 or more rounds up.", "4,400."],
+      "Find the 2 hundreds on each side. Which is nearer?", "Frame: “4,362 is nearer ___.”", "Use a number line from 4,300 to 4,400.",
+      "Writing 4,300 or 4,360. Response: “Nearest 100: look at the tens.”", [NL(4300, 4400, 10, labels=[4300, 4350, 4400], marks=[4362])],
+      S(["Make a floor line from 4,300 to 4,400. Stand on 4,362.", "Walk to the nearer end: 4,400."], ["Draw the line. Mark the halfway 4,350.", "4,362 is past halfway: round up."], "“4,362 is nearer 4,400.”", [NL(4300, 4400, 10, labels=[4300, 4350, 4400], marks=[4350, 4362])])),
+], sup={
+    "prereq": [
+        per(5, 3),
+        S(["Make 2 towers of 14 cubes.", "Count: 10 + 10 + 4 + 4 = 28."], ["Partition 14 into 10 and 4.", "Double each: 20 + 8 = 28."], "“Double 14 is 28.”", [COL("x", 14, 2), ARR(2, 14, showTotal=True)]),
+        S(["Make the rectangle with straws. Lay the 2 long straws side by side.", "They are the same length: 5 cm."], ["Draw the rectangle. Mark the 2 long sides with a tick.", "Same tick, same length."], "“Opposite sides of a rectangle are equal.”", [SH("rectangle"), GRID(5, 3)]),
+    ],
+    "ido": [per(5, 4), per(8, 4, extra="Double each side: 16 and 8. Then add: 24."), per(8, 4, extra="Add the length and the width: 12. Double: 24.")],
+    "wedo": [
+        per(7, 5), per(9, 2),
+        S(["Make a square with 4 straws of 6 m (use 6 cm straws).", "All 4 sides are the same: 6 + 6 + 6 + 6 = 24."], ["Draw the square. Write 6 on every side.", "4 × 6 = 24."], "“A square has 4 equal sides.”", [SH("square"), GRID(6, 6)]),
+        per(10, 3, extra="2 × (10 + 3) = 26: add the length and the width, then double."),
+    ],
+    "youdo": [
+        per(6, 2), per(9, 4), per(12, 3), per(15, 6, "m"),
+        per(7, 3, extra="7 + 3 is only 2 sides. 2 × (7 + 3) = 20 is all 4."),
+        S(["Make each rectangle with straws and measure round it.", "6 by 4: 20. 8 by 2: 20. 7 by 4: 22. 9 by 1: 20."], ["Add the length and the width for each. Double it.", "Circle the ones that make 20."],
+          "“Length + width must be 10.”", [GRID(6, 4), GRID(8, 2), GRID(9, 1)]),
+        width(26, 9),
+        S(["Make A (6 by 4) and B (8 by 2) with straws.", "Lay each rectangle's straws end to end: both lines are 20 cm."], ["Draw both on grid paper.", "6 + 4 = 10 and 8 + 2 = 10. Double: 20 and 20."], "“Different rectangles can have the same perimeter.”", [GRID(6, 4), GRID(8, 2)]),
+    ],
+    "exit": [per(7, 4), width(30, 11)],
+})

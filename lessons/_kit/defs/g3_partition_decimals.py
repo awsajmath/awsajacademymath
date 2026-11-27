@@ -28,8 +28,8 @@ L = dict(
              slide="Write 7 tenths as a decimal.", strand="Decimals", when="last week"),
         dict(q=f'Round 347 to the nearest 10.<div class="vis">{eqs("347 is about {B}", fs=40)}</div>', a="350",
              slide="Round 347 to the nearest 10.", strand="Place value", when="last term"),
-        dict(q=f'Find the total.<div class="vis">{money_svg([], [50, 25, 10], grade="Grade 3")}</div><div class="vis">{eqs("QR {B}", fs=40)}</div>',
-             a="QR 0.85", slide="Find the total: 0.50 + 0.25 + 0.10", strand="Money", when="last month"),
+        dict(q=f'Find the total.<div class="vis">{money_svg([], [50, 25, 10], grade="Grade 3")}</div><div class="vis">{eqs("{B} dh", fs=40)}</div>',
+             a="85 dh", slide="Find the total: 50 dh + 25 dh + 10 dh", strand="Money", when="last month"),
     ],
     prereq=[
         dict(q=f'Which column is worth 0.01?{choices(["Ones", "Tenths", "Hundredths"])}', a="Hundredths", slide="Which column is worth 0.01?"),
@@ -195,4 +195,59 @@ finish(L, {
         dict(intro="Write the number.", point="3.04.", ell="Read the parts aloud.", tier2="Allow a place value chart and counters.",
              watch="Writing 3.4. Response: “0 tenths: put a 0 there.”", reveals="Uses the 0 placeholder correctly.", tools=[PV("3.04")]),
     ],
+})
+
+# ---------- 27 Nov gap fix: warm-up box notes, a support card on every problem (defs/_g3gap.py)
+from defs._g3gap import done, S, W, wmul, PVD, DG, NL, MON, PW  # noqa: E402
+
+
+def num(x, extra=None):
+    """support card: write a number from ones, tenths and hundredths counters."""
+    w, _, f = x.partition(".")
+    f = (f + "00")[:2]
+    o, t, h = int(w), int(f[0]), int(f[1])
+    return S([f"Put counters in an O t h chart: {o} ones, {t} tenths, {h} hundredths.", "Write the count under each column. An empty column gets 0.", f"Write the point after the ones: {x}."],
+             ["Draw the chart with dots.", "Read: ones, point, tenths, hundredths."], "“Ones, point, tenths, hundredths.”", [PVD(x)], extra)
+
+
+def pw(whole, parts, extra=None):
+    return S([f"Build {whole} with counters in an O t h chart.", "Take each column out as its own part: " + " + ".join(parts) + "."],
+             [f"Draw a part-whole model with {whole} at the top.", "Write one part for each column."], "“Each column is one part.”", [PW(whole, parts), PVD(whole)], extra)
+
+
+done(L, warm=[
+    wmul(6, 7),
+    W("In this box we write 7 tenths as a decimal.", ["Tenths are the first place after the point.", "0 ones, 7 tenths.", "0.7."],
+      "7 tenths is 0.7.", "Frame: “7 tenths is 0.___.”", "Shade 7 of 10 parts on a tenths strip.",
+      "Writing 7.0 or 0.07. Response: “1 place after the point is tenths.”", [DG(7, grid=10)],
+      S(["Fold a strip into 10 parts. Shade 7.", "7 tenths."], ["Draw an O t chart: 0, 7.", "Read: 0.7."], "“7 tenths is 0.7.”", [DG(7, grid=10)])),
+    W("In this box we round 347 to the nearest 10.", ["347 is between 340 and 350.", "The ones digit is 7: 5 or more rounds up.", "350."],
+      "Find the 2 tens on each side. Which is nearer?", "Frame: “347 is nearer ___.”", "Use a number line from 340 to 350.",
+      "Writing 300 or 340. Response: “Nearest 10: look at the ones.”", [NL(340, 350, 1, labels="ends", marks=[347])],
+      S(["Make a floor line from 340 to 350. Stand on 347.", "Walk to the nearer end: 350."], ["Draw the line. Mark the halfway 345.", "347 is past halfway: round up."], "“347 is nearer 350.”", [NL(340, 350, 1, labels="ends", marks=[345, 347])])),
+    W("In this box we find the total of 50 dh, 25 dh and 10 dh.", ["Start with the biggest coin: 50.", "Count on: 75, 85.", "85 dh."],
+      "Count on from the biggest coin.", "Frame: “The total is ___ dh.”", "Give play coins: 50, 25 and 10 dh.",
+      "Writing 3 (counts the coins). Response: “Read the number on each coin.”", [MON([], [50, 25, 10])],
+      S(["Lay the coins biggest first.", "Count on: 50, 75, 85."], ["Draw 3 circles: 50, 25, 10.", "Write the running total under each."], "“Count on from the biggest coin.”", [MON([], [50, 25, 10])])),
+], sup={
+    "prereq": [
+        S(["Put a hundredth counter in each column of an O t h chart to test.", "The hundredths column is worth 0.01."], ["Draw the chart. Write 1, 0.1, 0.01 over the columns.", "The last column is 0.01."], "“Hundredths are the second place after the point.”", [PVD("0.01")]),
+        S(["Shade 6 small squares on a hundred square.", "6 hundredths."], ["Write 0.06 in the chart.", "The 6 is in the hundredths."], "“The 6 is 6 hundredths.”", [PVD("0.06"), DG(6)]),
+        S(["Shade 1 column of a hundred square.", "Count its small squares: 10."], ["Draw a tenth strip next to 10 small squares.", "Same size."], "“1 tenth is 10 hundredths.”", [DG(10)]),
+    ],
+    "ido": [num("2.35"), num("4.2", "0 hundredths: 4.20 = 4.2."), pw("0.65", ["0.6", "0.05"])],
+    "wedo": [
+        S(["Build 20.31 in a T O t h chart.", "The 3 is 3 tenth counters: 0.3."], ["Write 20.31 in the chart.", "The 3 is just after the point: tenths."], "“The 3 is in the tenths: 3 tenths.”", [{"k": "pvchart", "cols": ["T", "O", "t", "h"], "digits": "20.31"}]),
+        num("3.04", "0 tenths: write a 0 to hold the place."),
+        pw("0.29", ["0.2", "0.09"]),
+        pw("8.75", ["8", "0.7", "0.05"]),
+    ],
+    "youdo": [
+        num("1.42"), num("0.53"),
+        S(["Build 6.31 with counters.", "The 3 is 3 tenth counters: 0.3."], ["Write 6.31 in the chart.", "Circle the 3. Read its column: tenths."], "“3 tenths is 0.3.”", [PVD("6.31")]),
+        num("2.04", "0 tenths: write a 0 to hold the place."),
+        pw("0.37", ["0.3", "0.07"]), pw("0.81", ["0.8", "0.01"]), pw("8.75", ["8", "0.7", "0.05"]),
+        num("3.04", "Tiny forgot the 0 for the tenths. 3.4 has 4 tenths."),
+    ],
+    "exit": [pw("3.45", ["3", "0.4", "0.05"]), num("3.04", "0 tenths: write a 0 to hold the place.")],
 })
