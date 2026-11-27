@@ -50,7 +50,9 @@ _RJ = os.path.join(HERE, 'enrich_review.json')
 if os.path.isfile(_RJ):
     for _g, _ts in json.load(open(_RJ, encoding='utf-8')).items():
         _have = {norm(t) for t, _ in REVIEW.get(_g, [])}
-        REVIEW.setdefault(_g, []).extend((t, None) for t in _ts if norm(t) not in _have)
+        for _t in _ts:                                   # "title" (this grade's lesson) or ["title", "G2"] (copied in)
+            _t, _src = (_t, None) if isinstance(_t, str) else tuple(_t)
+            if norm(_t) not in _have: REVIEW.setdefault(_g, []).append((_t, _src)); _have.add(norm(_t))
 DNG = 'enrichment: beyond the grade CCSS, do not give'
 # White Rose end-of-block papers that test an enrichment lesson: (grade, block) -> new name
 RENAME = {
@@ -136,15 +138,45 @@ def make(P, home, title, src):
     return s
 
 
-def out_titles(EN, g, own_titles=None):
-    """titles that leave grade g: g's own enrichment lessons, and the enrichment lessons of a HIGHER grade copied into
-    g (e.g. G5 Negative numbers on the G3 and G4 calendars) unless g has its own lesson of that title. A lower-grade
-    enrichment lesson copied UP stays (G1 Doubling and halving on the G2 calendar is Grade 2 content)."""
-    out = {norm(t) for t, *_ in EN.get(g, [])}
+def real_grade(h, why):
+    """the grade where an enrichment lesson's content IS on the CCSS: the lowest grade above its own that its reason names
+    ("Money is Grade 2 (2.MD.C.8)" -> 2); 9 when the reason names none (not in the CCSS, e.g. Roman numerals)."""
+    own = GORD.get(h, 0)
+    gs = [0 if c[0] == 'K' else int(c[0]) for c in re.findall(r'\b(?:K|[1-8])\.[A-Z]{1,3}\.[A-D]\.\d+', why or '')]
+    gs = [x for x in gs if x > own]
+    return min(gs) if gs else 9
+
+
+# Units-tab steps with no lesson def that are above the grade (CCSS custom steps): (grade, title)
+EXTRA_OUT = {('G1', 'Select money (riyals and dirhams)'), ('G1', 'Find the total (riyals and dirhams)'),
+             ('G1', 'Find the difference (riyals and dirhams)')}
+
+
+def make_leaves(EN):
+    """leaves(g, title, src): does this step / pill / Units entry leave grade g? src = the grade of the lesson it names
+    (a calendar step: its copied-in grade or g; a support pill: its tag's grade; None: any lesson of that title)."""
+    ENR = {}
     for h, items in EN.items():
-        if GORD.get(h, 9) > GORD.get(g, 9):
-            out |= {norm(t) for t, *_ in items if norm(t) not in (own_titles or set())}
-    return out
+        for t, why, *_ in items: ENR[(h, norm(t))] = real_grade(h, why)
+    OWN = own_lesson_titles()
+    EXTRA = {(gg, norm(x)) for gg, x in EXTRA_OUT}
+    def leaves(g, t, src=None):
+        if (g, t) in EXTRA: return True
+        c = [(h, r) for (h, tt), r in ENR.items() if tt == t and (src is None or h == src)]
+        if not c: return False
+        if any(h == g for h, _ in c): return True                    # the grade's own enrichment lesson
+        if src is None and any(t in OWN.get(x, set()) for x in GORD if GORD[x] <= GORD.get(g, 9)): return False
+        return any(r > GORD.get(g, 9) for _, r in c)                   # content still above this grade
+    return leaves
+
+
+def tag_grade(tag):
+    """support pill tag -> grade id: 'Rec/PK4' PK, 'Y1/KG' K, 'Y3/Gr.2' G2."""
+    m = re.search(r'Gr\.?\s*(\d)', tag or '')
+    if m: return 'G' + m.group(1)
+    if 'KG' in (tag or ''): return 'K'
+    if 'PK' in (tag or ''): return 'PK'
+    return None
 
 
 def own_lesson_titles():
@@ -168,17 +200,15 @@ def first_weeks(P, g, tr):
 def patch_pacing(P, EN):
     ORIG = copy.deepcopy(P)
     log, was, codes = [], {}, {}
-    OWN = own_lesson_titles()
+    leaves = make_leaves(EN)
     for g in P['grades']:
-        out = out_titles(EN, g, OWN.get(g))
-        if not out: continue
         W = P['grades'][g]['weeks']
         for tr in TRACKS:
             full = []
             for t, src in REVIEW.get(g, []):
                 try: full.append(make(ORIG, g, t, src))
                 except KeyError: log.append(f'{g}: REVIEW lesson "{t}" is not on the {g} calendar (skipped)')
-            full = [s for s in full if norm(s['n']) not in out]
+            full = [s for s in full if not leaves(g, norm(s['n']), s.get('g') or g)]
             fw = first_weeks(ORIG, g, tr)
             used = {norm(s.get('n')) for w in W for s in w['t'].get(tr, {}).get('st', []) if s.get('x') == MARK}
             q = [s for s in full if norm(s['n']) not in used]
@@ -189,7 +219,7 @@ def patch_pacing(P, EN):
                 here = {norm(s.get('n')) for s in T.get('st', [])}
                 new = []
                 for s in T.get('st', []):
-                    if s.get('f') in ('exam', 'map') or norm(s.get('n')) not in out or s.get('x') == MARK:
+                    if s.get('f') in ('exam', 'map') or not leaves(g, norm(s.get('n')), s.get('g') or g) or s.get('x') == MARK:
                         new.append(s); continue
                     k = norm(s['n'])
                     lg = s.get('g') or g                    # the lesson's own grade (a copied-in step names it)
@@ -213,24 +243,22 @@ def patch_pacing(P, EN):
                         log.append(f'{g} {w["wk"]} {tr}: in  "{r["n"]}" (review{rep})')
                 T['st'] = new
                 if T.get('pl'):
-                    n0 = len(T['pl']); T['pl'] = [p for p in T['pl'] if norm(p.get('name')) not in out]
+                    n0 = len(T['pl']); T['pl'] = [p for p in T['pl'] if not leaves(g, norm(p.get('name')), tag_grade(p.get('tag')))]
                     if len(T['pl']) != n0: log.append(f'{g} {w["wk"]} {tr}: {n0 - len(T["pl"])} support pill(s) out')
         for k, u in P['grades'][g].get('units', {}).items():
             pills = u.get('pills') or []
-            keep = [p for p in pills if norm(p.get('name')) not in out]
+            keep = [p for p in pills if not leaves(g, norm(p.get('name')), tag_grade(p.get('tag')))]
             if len(keep) != len(pills): u['pills'] = keep; log.append(f'{g} unit {k}: {len(pills) - len(keep)} support pill(s) out')
     return log, was, codes
 
 
 def patch_curriculum(C, EN):
     log, codes = [], {}
-    OWN = own_lesson_titles()
+    leaves = make_leaves(EN)
     for g in C['grades']:
-        out = out_titles(EN, g, OWN.get(g))
-        if not out: continue
         for d in C['grades'][g]['domains']:
             for u in d['coreUnits']:
-                gone = [s for s in u['steps'] if norm(s['title']) in out]
+                gone = [s for s in u['steps'] if leaves(g, norm(s['title']))]
                 if gone:
                     for s in gone: codes.setdefault(norm(s['title']), s.get('ccss') or [])
                     u['steps'] = [s for s in u['steps'] if s not in gone]
@@ -240,7 +268,7 @@ def patch_curriculum(C, EN):
                 d['coreUnits'] = [u for u in d['coreUnits'] if u['steps']]
                 log.append(f'Units {g} {d["code"]}: unit(s) now empty, removed: ' + ', '.join(f'"{u["name"]}"' for u in empty))
             n0 = len(d.get('enrich') or [])
-            d['enrich'] = [s for s in d.get('enrich') or [] if norm(s['title']) not in out]
+            d['enrich'] = [s for s in d.get('enrich') or [] if not leaves(g, norm(s['title']))]
             if len(d['enrich']) != n0: log.append(f'Units {g} {d["code"]} support list: {n0 - len(d["enrich"])} step(s) out')
     return log, codes
 
