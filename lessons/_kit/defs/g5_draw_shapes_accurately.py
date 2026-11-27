@@ -24,7 +24,7 @@ WARM4 = [
     calc("9 × 6 =", "54", "Multiply", "fluency"),
     Wm(wq("A rectangle is 8 cm by 5 cm. Find its perimeter.", None, "{B} cm"), "26", "Find the perimeter of a rectangle 8 cm by 5 cm.", "Perimeter", "last month"),
     Wm(wq("Round 6,482 to the nearest 100.", None, "{B}"), "6,500", "Round 6,482 to the nearest 100.", "Rounding", "last term"),
-    Wm(wq("Find 2/5 of 30.", None, "{B}"), "12", "Find 2/5 of 30.", "Fractions", "last term"),
+    Wm(wq("Find 2/5 of 30.", None, "{B}"), "12", "Find 2 fifths of 30.", "Fractions", "last term"),
 ]
 
 L = dict(

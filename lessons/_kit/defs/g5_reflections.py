@@ -21,7 +21,7 @@ Q = lambda **k: qgrid(n=6, cell=40, fs=20, **k)
 WARM4 = [
     calc("12 × 6 =", "72", "Multiply", "fluency"),
     Wm(wq("Round 5,280 to the nearest 100.", None, "{B}"), "5,300", "Round 5,280 to the nearest 100.", "Rounding", "last month"),
-    Wm(wq("Find 3/5 of 25.", None, "{B}"), "15", "Find 3/5 of 25.", "Fractions", "last week"),
+    Wm(wq("Find 3/5 of 25.", None, "{B}"), "15", "Find 3 fifths of 25.", "Fractions", "last week"),
     calc("6,005 − 2,348 =", "3,657", "Subtract", "last term"),
 ]
 

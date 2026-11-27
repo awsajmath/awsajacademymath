@@ -15,7 +15,7 @@ GT = (100, 1000, 10000)
 WARM4 = [
     calc("8 × 12 =", "96", "Multiply", "fluency"),
     Wm(wq("Complete.", None, "3 hours = {B} minutes"), "180", "3 hours = ___ minutes", "Time", "last term"),
-    Wm(wq("Find 1/3 of 18.", None, "{B}"), "6", "1/3 of 18 = ___", "Fractions", "last term"),
+    Wm(wq("Find 1/3 of 18.", None, "{B}"), "6", "1 third of 18 = ___", "Fractions", "last term"),
     Wm(wq("How many lines of symmetry does a square have?", None, "{B}"), "4", "A square has ___ lines of symmetry.", "Shapes", "last term"),
 ]
 

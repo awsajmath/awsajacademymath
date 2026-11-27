@@ -19,7 +19,7 @@ S_e2 = solid((0, 0, 0, 2, 2, 1), (0, 1, 1, 2, 2, 2), (0, 0, 1, 1, 1, 2), col="B"
 WARM4 = [
     calc("7 × 9 =", "63", "Multiply", "fluency"),
     Wm(f'Convert to seconds.{big("3 minutes = {B} seconds")}', "180", "3 minutes = ___ seconds", "Time", "last week"),
-    Wm(big(sf(3, 4) + " of 12 = {B}"), "9", "3/4 of 12 = ___", "Fractions", "last month"),
+    Wm(big(sf(3, 4) + " of 12 = {B}"), "9", "3 quarters of 12 = ___", "Fractions", "last month"),
     calc("5,204 − 1,867 =", "3,337", "Subtraction", "last term"),
 ]
 

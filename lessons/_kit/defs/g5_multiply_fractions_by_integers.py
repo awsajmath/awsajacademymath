@@ -28,9 +28,9 @@ L = dict(
     student_intro="In this lesson we will multiply fractions by whole numbers. We multiply the numerator. The denominator stays the same.",
     warm4=[
         dict(q=calc("6 × 8 ="), a="48", slide="6 × 8 = ___", strand="Multiply", when="fluency", calc=True),
-        dict(q=f'Write in simplest form.{V((9, 12), "=", FB_, fs=40)}', a="3/4", slide="Write 9/12 in simplest form.", strand="Fractions", when="last month"),
+        dict(q=f'Write in simplest form.{V((9, 12), "=", FB_, fs=40)}', a="3 quarters", slide="Write 9 twelfths in simplest form.", strand="Fractions", when="last month"),
         dict(q=calc("3.45 + 1.2 ="), a="4.65", slide="3.45 + 1.2 = ___", strand="Decimals", when="last term", calc=True),
-        dict(q=f'Complete.{V((3, 8), "+", (4, 8), "=", FB_, fs=40)}', a="7/8", slide="3/8 + 4/8 = ___", strand="Fractions", when="last week"),
+        dict(q=f'Complete.{V((3, 8), "+", (4, 8), "=", FB_, fs=40)}', a="7 eighths", slide="3 eighths + 4 eighths = ___", strand="Fractions", when="last week"),
     ],
     prereq=[
         dict(q=f'Complete.{V((2, 7), "+", (2, 7), "+", (2, 7), "=", FB_, fs=34)}', a="6/7", slide="2/7 + 2/7 + 2/7 = ___"),
@@ -38,7 +38,7 @@ L = dict(
         dict(q=f'Complete.{V("4", "×", (1, 6), "=", FB_, fs=40)}', a="4/6", slide="4 × 1/6 = ___"),
     ],
     intro=dict(
-        vocab=[("integer", "a whole number, like 4"), ("mixed number", "a whole number and a fraction: 1 3/5"),
+        vocab=[("integer", "a whole number, like 4"), ("mixed number", "a whole number and a fraction: 1 and 3 fifths"),
                ("simplest form", "the numerator and denominator cannot be divided by the same number")],
         svg=col(BAR(5, 8, w=380, h=38), E((2, 5), "×", "4", "=", (8, 5), "=", ("m", 1, 3, 5), fs=34), gap=10),
         rule="Multiply the numerator by the integer. Keep the denominator. Then simplify or write a mixed number.",
@@ -92,7 +92,7 @@ L["guide"] = guide(
     strands=["multiply facts", "simplest form", "add decimals", "add fractions"],
     checks=["2/7 + 2/7 + 2/7 = 6/7.", "13/5 = 2 3/5.", "4 × 1/6 = 4/6."],
     gate="if repeated addition of a fraction is not secure, shade 2 fifths again and again on bars first (TA pre-teach).",
-    vocab=[("integer", "a whole number, like 4"), ("mixed number", "a whole number and a fraction: 1 3/5"),
+    vocab=[("integer", "a whole number, like 4"), ("mixed number", "a whole number and a fraction: 1 and 3 fifths"),
            ("simplest form", "the numerator and denominator cannot be divided by the same number")],
     words=["“How many lots of 2 fifths?”", "“The parts stay fifths.”", "“Is it more than 1 whole? Convert it.”", "“Can you simplify?”"],
     routine="Say it in words, multiply the numerator, keep the denominator, convert, simplify. Mixed numbers: partition first.",

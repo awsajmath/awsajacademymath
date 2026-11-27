@@ -17,7 +17,7 @@ WARM4 = [
     calc("8 × 7 =", "56", "Multiply", "fluency"),
     Wm(big("3 ft = {B} in"), "36", "3 feet = ___ inches", "Convert units", "last week"),
     calc("2,645 + 1,378 =", "4,023", "Add", "last term"),
-    Wm(big(sf(2, 3) + " × 6 = {B}"), "4", "2/3 × 6 = ___", "Fractions", "last month"),
+    Wm(big(sf(2, 3) + " × 6 = {B}"), "4", "2 thirds × 6 = ___", "Fractions", "last month"),
 ]
 
 L = dict(

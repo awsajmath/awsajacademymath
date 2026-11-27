@@ -20,7 +20,7 @@ WARM4 = [
     calc("7 × 12 =", "84", "Multiply facts", "fluency"),
     Wm(f'Circle the best unit for the mass of a bag of rice.{choices(["g", "kg", "t"])}', "kg", "Best unit for a bag of rice: g, kg or t?",
        "Metric units", "last week"),
-    calc("3/8 + 4/8 =", "7/8", "Add fractions", "last month"),
+    dict(calc("3/8 + 4/8 =", "7 eighths", "Add fractions", "last month"), slide="3 eighths + 4 eighths = ___"),
     calc("2,346 + 5,879 =", "8,225", "Add", "last term"),
 ]
 

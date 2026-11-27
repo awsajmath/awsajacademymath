@@ -47,7 +47,7 @@ L = dict(
     ],
     intro=dict(
         vocab=[("compare", "find which is greater or less"), ("multiple", "a number in a times table: 12 is a multiple of 4"),
-               ("equivalent fractions", "fractions with the same value: 2/3 = 8/12")],
+               ("equivalent fractions", "fractions with the same value: 2 thirds = 8 twelfths")],
         svg=stack(cmp_bars((2, 3), (3, 4), 12, unit=300), E((8, 12), "&lt;", (9, 12), fs=34)),
         rule="Make the denominators the same. Then compare the numerators: the greater numerator is the greater fraction.",
         stem="I can use ___ as the denominator. ___ is greater than ___.",
@@ -94,7 +94,7 @@ L["guide"] = guide(
     strands=["multiply facts", "order of operations", "coordinates", "round decimals"],
     checks=["Equivalent fractions: 2/5 = 8/20.", "First common multiple of 4 and 6: 12.", "Same denominator: 3/8 < 5/8."],
     gate="if students cannot make equivalent fractions, they cannot reach a common denominator: rebuild × top and bottom (Step 1) first.",
-    vocab=[("compare", "find which is greater or less"), ("multiple", "a number in a times table"), ("equivalent fractions", "same value: 2/3 = 8/12")],
+    vocab=[("compare", "find which is greater or less"), ("multiple", "a number in a times table"), ("equivalent fractions", "same value: 2 thirds = 8 twelfths")],
     words=["“Look at the denominators first. Are they the same?”", "“Is one denominator a multiple of the other?”",
            "“What denominator can we use? What do we multiply by?”", "“Now the denominators match. Which numerator is greater?”"],
     routine="Denominators same? If not, find the common denominator, change, compare the numerators, write the sign. Choral, partner, alone.",

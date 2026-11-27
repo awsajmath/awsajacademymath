@@ -21,7 +21,7 @@ WARM4 = [
     calc("9 × 6 =", "54", "Multiplication facts", "fluency"),
     Wm(big("3 km = {B} m"), "3,000", "3 km = ___ m", "Convert units", "last year"),
     calc("180 − 135 =", "45", "Angles on a line", "last month"),
-    calc("2/5 + 1/5 =", "3/5", "Add fractions", "last term"),
+    dict(calc("2/5 + 1/5 =", "3 fifths", "Add fractions", "last term"), slide="2 fifths + 1 fifth = ___"),
 ]
 
 L = dict(

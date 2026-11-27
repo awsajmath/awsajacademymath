@@ -29,9 +29,9 @@ L = dict(
     student_intro="In this lesson we will solve problems with 2 or more steps. We plan the steps. We do one step at a time.",
     warm4=[
         dict(q=calc("12 × 11 ="), a="132", slide="12 × 11 = ___", strand="Multiply", when="fluency", calc=True),
-        dict(q=f'Complete.{V((2, 5), "+", (1, 5), "=", FB_, fs=40)}', a="3/5", slide="2/5 + 1/5 = ___", strand="Fractions", when="last week"),
+        dict(q=f'Complete.{V((2, 5), "+", (1, 5), "=", FB_, fs=40)}', a="3 fifths", slide="2 fifths + 1 fifth = ___", strand="Fractions", when="last week"),
         dict(q=calc("1,236 × 4 ="), a="4,944", slide="1,236 × 4 = ___", strand="Multiply", when="last month", calc=True),
-        dict(q=f'Write as an improper fraction.{V(M(2, 3, 4), "=", FB_, fs=40)}', a="11/4", slide="Write 2 3/4 as an improper fraction.", strand="Fractions", when="last term"),
+        dict(q=f'Write as an improper fraction.{V(M(2, 3, 4), "=", FB_, fs=40)}', a="11 quarters", slide="Write 2 and 3 quarters as an improper fraction.", strand="Fractions", when="last term"),
     ],
     prereq=[
         dict(q=f'Complete.{V((2, 3), "+", (1, 6), "=", FB_, fs=38)}', a="5/6", slide="2/3 + 1/6 = ___"),
@@ -39,7 +39,7 @@ L = dict(
         dict(q=f'Complete.{V((5, 6), "−", (1, 3), "=", FB_, fs=38)}', a="3/6 = 1/2", slide="5/6 − 1/3 = ___"),
     ],
     intro=dict(
-        vocab=[("denominator", "the bottom number: the size of the parts"), ("mixed number", "a whole number and a fraction: 1 5/9"),
+        vocab=[("denominator", "the bottom number: the size of the parts"), ("mixed number", "a whole number and a fraction: 1 and 5 ninths"),
                ("difference", "how much more or less")],
         svg=col(E((5, 6), "+", M(1, 2, 9), "−", (1, 2), fs=34), E("=", (15, 18), "+", (22, 18), "−", (9, 18), "=", (28, 18), "=", M(1, 5, 9), fs=30), gap=6),
         rule="Read the whole problem. Plan the steps. Make the denominators the same. Do one step at a time. Check the question.",

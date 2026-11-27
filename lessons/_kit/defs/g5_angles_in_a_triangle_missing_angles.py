@@ -19,7 +19,7 @@ WARM4 = [
     Wm(wq("Find the mean of 2, 4, 6 and 8.") + big("{B}"), "5", "Find the mean of 2, 4, 6 and 8.", "The mean", "last week"),
     Wm(wq("A cuboid is 5 cm long, 2 cm wide and 3 cm tall. Find the volume.") + big("{B} cubic cm"), "30 cubic cm",
        "5 cm by 2 cm by 3 cm. Find the volume.", "Volume of a cuboid", "last month"),
-    calc("9/10 − 3/10 =", "6/10", "Subtract fractions", "last term"),
+    dict(calc("9/10 − 3/10 =", "6 tenths", "Subtract fractions", "last term"), slide="9 tenths − 3 tenths = ___"),
 ]
 
 L = dict(
