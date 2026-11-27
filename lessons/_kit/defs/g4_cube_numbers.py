@@ -174,3 +174,6 @@ attach(L, {
           "Read aloud.", "Circling True. Note it.", reveals="Guards against “cubed = × 3”."),
     ],
 })
+
+# R7 (page room): You Do 6 and 8 go to Extra Practice so You Do 1 keeps room for its picture
+for _i in (5, 7): L["youdo"][_i]["extra"] = True

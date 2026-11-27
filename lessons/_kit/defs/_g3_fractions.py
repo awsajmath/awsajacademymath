@@ -40,6 +40,8 @@ def cbar(d, parts=(), n=None, w=380, h=52, cross=0, write=False, gap=14, cols=No
                 body += (f'<path d="M{x+6:.1f},{y+6} L{x+cw-6:.1f},{y+h-6} M{x+cw-6:.1f},{y+6} L{x+6:.1f},{y+h-6}" '
                          f'stroke="#c0392b" stroke-width="3.2" stroke-linecap="round"/>')
     s = svg._svg(round(w + 2 * x0), round(16 + n * (h + gap) - gap), body)
+    if d > 1 and not write:
+        for b in range(min(n, len(fill) // d)): s = svg.whole_ring(s, x0, 8 + b * (h + gap), w, h, pad=5)
     return _wr(s) if write else s
 
 

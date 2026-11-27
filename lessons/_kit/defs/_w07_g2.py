@@ -281,12 +281,14 @@ def frac_pic(kind, parts, shaded, s=74):
         w = 2 * s / parts
         for i in range(parts):
             b += f'<rect x="{4+i*w:.1f}" y="4" width="{w:.1f}" height="{s*0.8:.0f}" fill="{"#9ecbe8" if i < shaded else "white"}" stroke="{INK}" stroke-width="2.2"/>'
-        return svg._svg(2 * s + 8, s * 0.8 + 8, b)
+        out = svg._svg(2 * s + 8, s * 0.8 + 8, b)
+        return svg.whole_ring(out, 4, 4, 2 * s, round(s * 0.8)) if shaded >= parts else out
     q = s / 2
     for i in range(4):
         x, y = 4 + (i % 2) * q, 4 + (i // 2) * q
         b += f'<rect x="{x}" y="{y}" width="{q}" height="{q}" fill="{"#9ecbe8" if i < shaded else "white"}" stroke="{INK}" stroke-width="2.2"/>'
-    return svg._svg(s + 8, s + 8, b)
+    out = svg._svg(s + 8, s + 8, b)
+    return svg.whole_ring(out, 4, 4, s, s) if shaded >= 4 else out
 
 
 def speech(name, words, w=250):
