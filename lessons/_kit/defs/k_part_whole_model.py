@@ -346,3 +346,66 @@ L["warm4_guides"] = [
         support=S(["Lay 2 strings: one long, one short, ends lined up.", "Run a finger along each.", "The one that goes further is longer."], ["Draw 2 lines with the ends lined up.", "Lay cubes along each and count: 10 and 5."],
                   "“10 cubes is longer than 5 cubes.”", [{"k": "unitmeasure", "items": [{"name": "top line", "len": 10, "color": "red"}, {"name": "bottom line", "len": 5, "color": "blue"}], "unit": "cubes"}])),
 ]
+
+# ---------- best tools (27 Nov, pilot; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------
+# The part-whole model (the lesson's model) first, then a concrete two-color picture of the same parts (ten frame or dot
+# card: the parts are seen inside the whole), then fingers, cubes or a balance. "?" is the unknown (tap to show).
+from lessons import set_best  # noqa: E402
+PWQ = lambda w, a, b, q: {"k": "partwhole", "whole": "?" if q == "w" else w, "parts": [a, "?" if q == "b" else b], "answer": w if q == "w" else b}
+TF2 = lambda a, b: {"k": "tenframe", "count": a, "count2": b}
+DC = lambda a, b: {"k": "dotcards", "n": a + b, "layout": "frame", "parts": [a, b]}
+set_best(L, {
+    "warm": [
+        [{"k": "objects", "kind": "star", "n": 6, "color": "yellow"}, {"k": "tenframe", "count": 6}, {"k": "fingers", "n": 6}],
+        [{"k": "shapes2d", "shapes": ["square", "triangle", "circle"], "show": ["sides"]}, {"k": "geoboard", "size": 5, "shapes": [[[0, 0], [4, 0], [2, 3]]], "show": ["sides"]}],
+        [{"k": "numbertrack", "from": 1, "to": 10, "marker": 7, "hide": [8]}, {"k": "rekenrek", "beads": 20, "show": 7}, {"k": "numcards", "from": 5, "to": 9, "hide": [8]}],
+        [{"k": "unitmeasure", "items": [{"name": "top line", "len": 10, "color": "red"}, {"name": "bottom line", "len": 5, "color": "blue"}], "unit": "cubes"}, {"k": "cube", "towers": [10, 5]}],
+    ],
+    "prereq": [
+        [{"k": "counters", "n": 6, "rows": 6}, {"k": "tenframe", "count": 6}, {"k": "dotcards", "n": 6, "layout": "dice"}],
+        [TF2(4, 3), DC(4, 3), PWQ(7, 4, 3, "b")],
+        [PWQ(7, 4, 3, "w"), TF2(4, 3), {"k": "cube", "towers": [4, 3]}],
+    ],
+    "ido": [
+        [{"k": "partwhole", "whole": 5, "parts": [3, 2]}, {"k": "objects", "items": [{"kind": "teddy", "n": 3}, {"kind": "fish", "n": 2}]}, DC(3, 2)],
+    ],
+    "wedo": [
+        [PWQ(6, 2, 4, "w"), TF2(2, 4), {"k": "cube", "towers": [2, 4]}],
+        [{"k": "partwhole", "whole": 5, "parts": [4, 1]}, DC(4, 1), {"k": "fingers", "n": 5}],
+        [PWQ(8, 7, 1, "w"), TF2(7, 1), {"k": "numbertrack", "from": 1, "to": 10, "marker": 7}],
+    ],
+    "youdo": [
+        [PWQ(6, 5, 1, "w"), TF2(5, 1), {"k": "fingers", "n": 6}],
+        [PWQ(3, 1, 2, "w"), DC(1, 2), {"k": "counters", "n": 3, "rows": 3}],
+        [PWQ(8, 2, 6, "w"), TF2(2, 6), {"k": "rekenrek", "beads": 20, "show": 8}],
+        [PWQ(9, 5, 4, "w"), TF2(5, 4), {"k": "numbertrack", "from": 1, "to": 10, "marker": 5}],
+        [{"k": "partwhole", "whole": 9, "parts": [7, 2]}, {"k": "equationbalance", "left": "7 + 2", "right": "5", "show": "cubes"}, {"k": "cube", "towers": [7, 2]}],
+    ],
+    "exit": [
+        [PWQ(8, 3, 5, "w"), TF2(3, 5)],
+        [PWQ(6, 2, 4, "b"), {"k": "fingers", "n": 6}, {"k": "counters", "n": 6, "rows": 6}],
+    ],
+})
+
+# the Visual / concrete support card's own tools (Tim, 27 Nov): (concrete_tool, visual_tool) per problem. Concrete =
+# counters on a paper part-whole mat (planned partmat: the virtual mat), visual = the drawn part-whole model or dots.
+from lessons import set_support_tools  # noqa: E402
+MAT = lambda w, a, b, **k: dict({"k": "partmat", "whole": w, "parts": [a, b], "start": "whole"}, **k)
+PW = lambda w, a, b: {"k": "partwhole", "whole": w, "parts": [a, b]}
+set_support_tools(L, {
+    "warm": [
+        ({"k": "counters", "n": 6, "rows": 3}, {"k": "dotcards", "n": 6, "layout": "line"}),
+        ({"k": "patternblocks", "pieces": ["square", "triangle"]}, {"k": "shapes2d", "shapes": ["square", "triangle", "circle"], "show": ["vertices"]}),
+        ({"k": "numbertrack", "from": 1, "to": 10, "marker": 5}, {"k": "numcards", "from": 5, "to": 8, "hide": [8]}),
+        ({"k": "unitmeasure", "items": [{"name": "top line", "len": 10, "color": "red"}, {"name": "bottom line", "len": 5, "color": "blue"}]},
+         {"k": "unitmeasure", "items": [{"name": "top line", "len": 10, "color": "red"}, {"name": "bottom line", "len": 5, "color": "blue"}], "unit": "cubes", "units": True}),
+    ],
+    "prereq": [({"k": "counters", "n": 6, "rows": 6}, {"k": "dotcards", "n": 6, "layout": "line"}),
+               ({"k": "counters", "n": 7, "rows": 7}, {"k": "dotcards", "n": 7, "layout": "line", "parts": [4, 3]}),
+               (MAT(7, 4, 3), PW(7, 4, 3))],
+    "ido": [(MAT(5, 3, 2, kind="teddy"), PW(5, 3, 2))],
+    "wedo": [(MAT(6, 2, 4), PW(6, 2, 4)), (MAT(5, 4, 1, side="left"), PW(5, 4, 1)), (MAT(8, 7, 1, side="bottom"), PW(8, 7, 1))],
+    "youdo": [(MAT(6, 5, 1), PW(6, 5, 1)), (MAT(3, 1, 2), PW(3, 1, 2)), (MAT(8, 2, 6, side="left"), PW(8, 2, 6)),
+              (MAT(9, 5, 4, side="bottom"), PW(9, 5, 4)), (MAT(9, 7, 2, start="parts"), PW(9, 7, 2))],
+    "exit": [(MAT(8, 3, 5), PW(8, 3, 5)), (MAT(6, 2, 4, hide="part"), {"k": "dotcards", "n": 6, "layout": "line", "parts": [2, 4]})],
+})
