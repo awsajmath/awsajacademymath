@@ -6,6 +6,7 @@ letters. Test formats added: circle all that apply, 3-option multiple choice, tr
 Year build yb53 (24 Nov)."""
 from defs._yb53 import (gd, N, attach, finish_warm, guide, big, fr, pick, wq, Wm, calc, TF, choices, keep_amounts,
                         lineset, tri, row, grid, letters, mc, lines, clk)
+from defs._yb44 import clocks
 from defs._yb48 import angle, angles_row
 
 RECT = [(0, 0), (3, 0), (3, 2), (0, 2)]
@@ -19,9 +20,9 @@ HV = fr("horizontal: {S}") + fr("vertical: {S}") + fr("neither: {S}")
 
 WARM4 = [
     calc("6 × 4 =", "24", "Multiplication", "fluency"),
-    Wm(wq("How many minutes from 2:10 to 2:45?", None, "{B} minutes"), "35", "How many minutes from 2:10 to 2:45?", "Time", "last week"),
-    calc("340 + 250 =", "590", "Addition", "last month"),
-    Wm(wq("Is this a right angle?", angle(90, R=90), pick("yes", "no")), "yes", "Is this a right angle?", "Shape", "last term"),
+    Wm(wq("Find how many minutes from 2:10 to 2:45.", clocks(clk(2, 10, r=70), clk(2, 45, r=70)), "{B} minutes"), "35", "Find how many minutes from 2:10 to 2:45.", "Time", "last week"),
+    calc("34 + 25 =", "59", "Addition", "last month"),
+    Wm(wq("Count the corners.", tri(TRAP, s=50), "{B} corners"), "4 corners", "Count the corners of the shape.", "Shape", "last term"),
 ]
 
 L = dict(
@@ -35,7 +36,7 @@ L = dict(
     prereq=[
         dict(q=wq("Is this a right angle?", angle(90, rot=0, R=80), pick("yes", "no")), a="yes", slide="Is this a right angle?"),
         dict(q=wq("Circle the acute angle.", angles_row([130, 50, 90], R=60, fs=30)), a="B", slide="Circle the acute angle: A 130°, B 50°, C 90°."),
-        dict(q=wq("Is this line straight?", lineset(["c"], box=90, letters=False)), a="no", slide="Is this line straight? (a curved line)"),
+        dict(q=wq("Is this line straight?", lineset(["c"], box=90, letters=False), pick("yes", "no")), a="no", slide="Is this line straight? (a curved line)"),
     ],
     intro=dict(
         vocab=[("horizontal", "straight across, like the horizon"), ("vertical", "straight up and down"),
@@ -70,9 +71,9 @@ L = dict(
         dict(stars=1, prompt="Draw a vertical line 3 squares long.", work=big("3 squares"), calc=True, a="a line straight up and down, 3 squares long"),
         dict(stars=2, prompt="Write horizontal, vertical or neither for each line.", svg=lineset(["d", "hs", "v"], box=110),
              work=fr("A {B}") + fr("B {B}") + fr("C {B}"), a="A neither, B horizontal, C vertical"),
-        dict(stars=2, prompt="True or false? A long slanted line is horizontal. Explain why.", svg=lineset(["s"], box=140, letters=False),
+        dict(stars=2, prompt="Circle True or False. A long slanted line is horizontal. Explain why.", svg=lineset(["s"], box=140, letters=False),
              work=TF + fr("because") + lines(1), a="False. It slopes, so it is neither. Length does not matter."),
-        dict(stars=2, prompt="Which shape has horizontal and vertical lines? Circle the letter.",
+        dict(stars=2, prompt="Circle the shape that has horizontal and vertical lines.",
              svg=row([tri(TILT, s=60), tri(RECT, s=60), tri(ISO, s=60)], gap=24), work=choices(["A", "B", "C"]), a="B"),
         dict(stars=3, prompt="Draw a shape with 2 horizontal sides and 2 vertical sides.", work=big("Draw here."), calc=True, a="a rectangle or a square, sides on grid lines"),
         dict(stars=3, prompt="Draw 2 lines of symmetry on the rectangle. Name each line.", svg=tri(RECT, s=60, write=True),
@@ -85,7 +86,7 @@ L = dict(
     ],
 )
 L["student_intro"] = "In this lesson we will find and draw horizontal and vertical lines."
-finish_warm(L, WARM4, "Count in 4s for 6 × 4; count on in 5s on a clock; add the hundreds, then the tens; check the corner with a paper square.")
+finish_warm(L, WARM4, "Count in 4s for 6 × 4; count on in 5s on a clock; add the tens, then the ones; touch and count each corner.")
 
 L["guide_src"] = "Guide D · WRM Y3 · Summer · Block 4 · Step 5 · Horizontal and vertical"
 L["guide_url"] = "https://drive.google.com/file/d/1Vjx1IT0asgHI7qNQLgLhTpKi8plj61FF/view"
@@ -194,3 +195,63 @@ attach(L, {
     ],
 })
 keep_amounts(L)
+
+
+# ---------- 26 Nov: Visual / concrete support card on every problem; warm-up wording and tools ----------
+from lessons import _gd as _gdl
+def _sup(p, concrete, visual, say, tools, ideas=None):
+    s = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: s["ideas"] = ideas
+    p["guide"] = str(p.get("guide", "")) + _gdl(support=s)
+HV90 = {"k": "angle", "deg": 90, "label": "Horizontal base, vertical arm"}
+RUL = ["Hold a ruler flat (horizontal) beside each line.", "Then hold it upright (vertical).", "Which one matches the line?"]
+STR = ["Hang a string with a weight: it hangs vertical.", "Lay a pencil flat on the table: it is horizontal."]
+for p, s in zip(L["prereq"] + L["ido"] + L["wedo"] + L["youdo"] + L["exit"], [
+    (["Fold a paper to make a square corner.", "Put it in the angle: it fits exactly."], ["Draw a small square in the corner.", "That box means a right angle."], "“A square corner is a right angle.”", [{"k": "angle", "deg": 90}]),
+    (["Put the paper square corner on each angle.", "B is smaller than the corner: acute."], ["Draw the square corner over each angle.", "The angle inside the corner is acute."], "“Acute is smaller than a right angle.”", [{"k": "angle", "deg": 50}, {"k": "angle", "deg": 130}]),
+    (["Lay a ruler on the line.", "The ruler is straight, the line bends: not straight."], ["Draw a straight line next to it with a ruler.", "Compare: the curve bends."], "“A straight line does not bend.”", [{"k": "shapes2d", "shapes": ["circle", "square"], "show": ["sides"]}]),
+    (RUL, ["Draw the horizon of the sea.", "Draw an arrow straight across under B and C."], "“Straight across, like the horizon: horizontal.”", [HV90, GRID]),
+    (STR + ["Hold the string beside A and C: they match."], ["Draw a door.", "Its sides go straight up and down, like A and C."], "“The top is right above the bottom: vertical.”", [HV90, GRID]),
+    (RUL + ["Lay the ruler along each side of the 4 shapes."], ["Color horizontal sides red and vertical sides blue.", "Count the colors on each shape."], "“Turning a shape changes its sides.”", [S2D("rectangle", "square", "right triangle", "trapezoid"), {"k": "shapes2d", "shapes": [{"name": "square", "rotate": 45}]}]),
+    (["Cut out the 3 shapes in paper.", "Fold each on the dashed line: the halves match.", "Hold the fold up: across, up and down, or sloping?"], ["Draw an arrow along each dashed line.", "Across: horizontal. Up and down: vertical. Corner to corner: neither."], "“A fold line can go any way.”", [{"k": "shapes2d", "shapes": ["rectangle", "isosceles triangle", "square"], "show": ["symmetry"]}]),
+    (["Put a finger on a grid corner.", "Slide it straight across 4 squares.", "Draw along that grid line with a ruler."], ["Count the squares under the line: 1, 2, 3, 4."], "“Straight across, 4 squares.”", [GRID]),
+    (["Make each letter with straws.", "Hold the string beside each straw.", "T, L and H have a straw that matches."], ["Trace the up and down part of each letter in blue."], "“O and S curve: no vertical line.”", [GRID]),
+    (RUL, ["Draw an arrow straight across under A and D.", "D is short but still across."], "“Short or long, straight across is horizontal.”", [HV90]),
+    (STR + ["Hold the string beside B and C: they match."], ["Draw an arrow straight up and down beside B and C."], "“Straight up and down: vertical.”", [HV90]),
+    (["Put a finger on a grid corner.", "Slide it straight down 3 squares.", "Draw along that grid line with a ruler."], ["Count the squares beside the line: 1, 2, 3."], "“Straight down, 3 squares.”", [GRID]),
+    (RUL, ["Draw arrows: A slopes, B across, C up and down."], "“Slopes means neither.”", [HV90]),
+    (["Lay a long ruler slanted on the table.", "Then lay it flat along the table edge.", "Only the flat one is horizontal."], ["Draw a short horizontal line and a long slanted line.", "The long one slopes: neither."], "“Length does not decide it. Direction does.”", [HV90]),
+    (["Cut out the 3 shapes.", "Hold a ruler flat, then upright, beside each side.", "Only B has both."], ["Color horizontal sides red and vertical sides blue.", "Only B has red and blue."], "“The turned square has no horizontal sides.”", [S2D("rectangle", "isosceles triangle"), {"k": "shapes2d", "shapes": [{"name": "square", "rotate": 45}]}]),
+    (["Make the shape with 4 straws: 2 across, 2 up and down.", "Copy it on the grid lines."], ["Draw along the grid lines: across, down, across, up."], "“2 across and 2 up and down make a rectangle or a square.”", [GRID, S2D("rectangle", "square")]),
+    (["Cut out a paper rectangle.", "Fold it top to bottom, then side to side.", "Open it: 1 fold across, 1 fold up and down."], ["Draw both folds as dashed lines.", "Name them: horizontal, vertical."], "“Each fold makes 2 halves that match.”", [{"k": "shapes2d", "shape": "rectangle", "show": ["symmetry"]}]),
+    (["Sweep a hand across the page: horizontal.", "Move it down the page: vertical."], ["Draw an arrow across and an arrow down."], "“Across: horizontal. Down: vertical.”", [HV90]),
+    (["Lay one straw across and one straw up and down.", "Copy them on the grid lines."], ["Draw along one grid line across and one grid line down."], "“One across, one up and down.”", [GRID, HV90]),
+]):
+    _sup(p, *s)
+
+L["warm4_guides"] = [
+    _gdl(intro="In this box we find 6 × 4.", steps=["6 groups of 4.", "Count in 4s: 4, 8, 12, 16, 20, 24.", "Write 24."],
+         point="6 × 4 is 6 groups of 4. Double 3 × 4 = 12 to get 24.", ell="Frame: “6 groups of 4 is ___.”",
+         tier2="Use a multiplication chart: the 4 column.", watch="Writing 10 (adds). Response: “6 groups of 4. Count in 4s.”",
+         tools=[{"k": "array", "rows": 6, "cols": 4, "showTotal": True}, {"k": "multchart", "col": 4, "hit": [6, 4]}],
+         support=dict(concrete=["Make 6 rows of 4 counters.", "Count in 4s: 24."], visual=["Draw a 6 by 4 array.", "Count in 4s down the rows."],
+                      say="“6 fours is 24.”", tools=[{"k": "array", "rows": 6, "cols": 4}])),
+    _gdl(intro="In this box we find the minutes from 2:10 to 2:45.", steps=["Start at 2:10.", "Count on in 5s to 2:45.", "7 jumps of 5: 35 minutes."],
+         point="The minute hand moves from 2 to 9: 7 jumps of 5 minutes is 35 minutes.", ell="Frame: “From 2:10 to 2:45 is ___ minutes.”",
+         tier2="Move the hand of a clock in 5s.", watch="Writing 45 (the end time). Response: “Count from 2:10, not from 2:00.”",
+         tools=[{"k": "clock", "time": "2:10", "to": "2:45"}],
+         support=dict(concrete=["Set a clock to 2:10.", "Move the minute hand in 5s to 2:45, counting jumps."], visual=["Time number line 2:10 to 2:45.", "Jump in 5s: 7 jumps, 35 minutes."],
+                      say="“2:10 to 2:45 is 35 minutes.”", tools=[{"k": "clock", "time": "2:10", "to": "2:45"}])),
+    _gdl(intro="In this box we find 34 + 25.", steps=["Add the tens: 30 + 20 = 50.", "Add the ones: 4 + 5 = 9.", "Write 59."],
+         point="Tens join tens and ones join ones: 5 tens and 9 ones is 59.", ell="Frame: “34 + 25 = ___.”",
+         tier2="Build both numbers with base 10.", watch="Writing 5 + 9 = 14. Response: “5 tens is 50.”",
+         tools=[{"k": "bundles", "tens": 5, "ones": 9}, {"k": "numberline", "from": 30, "to": 60, "step": 10, "labels": "all", "open": True, "jumps": [[34, 54, "+20"], [54, 59, "+5"]]}],
+         support=dict(concrete=["Build 34 and 25 with rods and cubes.", "Push the rods together: 5 tens. Cubes: 9."], visual=["Open number line from 34.", "Jump +20 to 54, then +5 to 59."],
+                      say="“5 tens and 9 ones is 59.”", tools=[{"k": "bundles", "tens": 5, "ones": 9}])),
+    _gdl(intro="In this box we count the corners of a shape.", steps=["Put a dot on one corner.", "Count each corner once.", "Write 4."],
+         point="A corner is where 2 sides meet. This shape has 4 sides, so it has 4 corners.", ell="Frame: “It has ___ corners.”",
+         tier2="Touch each corner as you count.", watch="Counting a corner twice. Response: “Start at the dot. Stop when you get back.”",
+         tools=[{"k": "shapes2d", "shape": "trapezoid", "show": ["vertices"]}],
+         support=dict(concrete=["Make the shape on a geoboard.", "Touch each corner peg: 4."], visual=["Number each corner 1 to 4 on the picture."],
+                      say="“4 sides meet at 4 corners.”", tools=[{"k": "shapes2d", "shape": "trapezoid", "show": ["vertices"]}])),
+]

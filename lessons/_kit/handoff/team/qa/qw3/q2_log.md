@@ -50,3 +50,46 @@
 - [wording-sped-ell] We Do 2: prompt "Count back. Fill in the tracks." but track 2 counts on in 5s (320, 325, ...) -> "Find the jump. Fill in the tracks."
 - [support] support cards on 20 problems + 4 warm4_guides; tools preloaded (number lines in 5s / 10s over each track's range, 100 squares with the problem's numbers shaded, coins with each set, part-whole for 65)
 - practice level OK (17 − 8, vertices, cm or m, half of 8); answers recomputed: correct; 5 pages + 2 Extra, audit 0, check_layout 0 FAIL
+
+## G2_Number_line_to_100
+- [wording-sped-ell] check A showed only "50, 60, [ ]" with no instruction on the sheet -> "Count in 10s." added
+- [layout-fill] warm-up 4 clock tiny (r 48) -> r 56; check C number line tiny (W 200) -> W 250
+- [support] support cards on 20 problems + 4 warm4_guides; tools preloaded (number lines with each line's range, interval jumps and the problem's numbers marked; 100 square, coins, clock 3:45, shapes)
+- practice level OK (48 + 30, shapes, coins, clock); answers recomputed: correct; 5 pages + 2 Extra, audit 0, check_layout 0 FAIL. Note: We Do 4 (estimate 28) is slides-only (Extra Practice PDF full), as before this review.
+
+## G2_Pounds_and_pence
+- [layout-overflow] You Do 8 (Tiny, 6 coins vs 3 coins): the row labels "6 coins" / "3 coins" were cut off at the left edge -> label column sized from the label text (def-local stack2)
+- [layout-fill] We Do 3 (Mo and Jo) coins tiny in a half cell -> wide row
+- [ccss-test-type] MD test Q9 asks for a written list of notes and coins with no pictures: You Do 4 -> "How much money? QR 10, QR 5, 25 dh, 10 dh, 1 dh" (same answer)
+- [support] support cards on 20 problems + 4 warm4_guides; tools preloaded (coins tool with each set's notes and coins, compare bars in dirhams, running-total number lines)
+- [layout-fill] Extra Practice 1 (which shows 2 riyals and 35 dirhams): 3 money sets still small -> not fixed (3 sets side by side in one row; readable at print size)
+- practice level OK (8 × 2, 50 + 10, 75 + 25, 100 − 30); answers recomputed: correct; 5 pages + 2 Extra, audit 0, check_layout 0 FAIL
+
+## G2_Right_angles
+- [omission] You Do 8 (Sam: quarter turn then half turn, Extra Practice): grid only, no answer box -> "[ ] right angles" frame (multistep kept)
+- [practice-level] warm-up box 3: 54 − 27 (exchange) -> 54 − 23 = 31; box 4: 36 + 47 (exchange) -> 36 + 42 = 78
+- [support] support cards on 19 problems + 4 warm4_guides; tools preloaded (angle tool with each angle's size, turns tool with the turn, 2D shapes, quarter-circle fraction bars)
+- answers recomputed: correct; 5 pages + 2 Extra, audit 0, check_layout 0 FAIL
+
+## G2_Subtract_1s_across_a_10
+- [practice-level] warm-up box 2: 476 − 4 (3-digit) -> 76 − 4 = 72
+- [support] support cards on 18 problems + 4 warm4_guides; tools preloaded (number lines from the answer to the start with the 2 jumps back through the ten, ten frames / place value chart with the number, coins for Omar)
+- answers recomputed: correct; 5 pages + 2 Extra, audit 0, check_layout 0 FAIL. Note: You Do 6 (true/false 561 − 3, 238 − 7) is slides-only (Extra Practice PDF full), as before this review.
+
+## G2_The_2_4_and_8_times_tables
+- [omission] You Do 2: "6 × 4 =" and "9 × 8 =" printed small with no answer boxes -> "6 × 4 = [ ]" / "9 × 8 = [ ]"
+- [layout-overflow] You Do 5: both missing-number facts squeezed on one line -> 2 lines
+- [practice-level] warm-up box 1: 9 × 3 -> 3 × 5 = 15; box 2: 40 ÷ 8 (today's table) -> 30 ÷ 10 = 3 (strand list in step)
+- [support] support cards on 18 problems + 4 warm4_guides; tools preloaded (arrays that double with each fact, multiplication chart column, bar model for 48 ÷ 8, 100 square of 8s)
+- answers recomputed: correct; 5 pages + 2 Extra, audit 0, check_layout 0 FAIL
+
+## G2_Understand_the_denominators_of_unit_fractions
+- [practice-level] warm-up box 2: 64 − 28 (exchange) -> 64 − 23 = 41
+- [support] support cards on 19 problems + 4 warm4_guides; tools preloaded (fraction bars / fraction circles / pattern-block outlines with each whole's denominator)
+- CCSS G Q5 (halves, thirds or fourths) in We Do 2 and You Do 1, 6; G Q6 (draw a circle in fourths) in the Exit: present; answers recomputed: correct; fractions all stacked; 5 pages + 2 Extra, audit 0, check_layout 0 FAIL
+
+## G2_Years_months_and_days
+- [practice-level] warm-up box 3: 72 − 35 (exchange, "column method") -> 72 − 31 = 41
+- [support] support cards on 20 problems + 4 warm4_guides; tools preloaded (weeks-to-days convert rows and 7-column arrays, June calendar with the Mondays / the 15th highlighted, compare bars in days, year calendar); exit notes got tools
+- [layout-fill] We Do 2 (count the Mondays) calendar prints small at the foot of page 3 -> not fixed (the same calendar prints large in Extra Practice; moving it would push the sheet past 5 pages)
+- answers recomputed: correct (June 1 is a Tuesday: Mondays 7, 14, 21, 28; June 15 Tuesday); 5 pages + 1 Extra, audit 0, check_layout 0 FAIL

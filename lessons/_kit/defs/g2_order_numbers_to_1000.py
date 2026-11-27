@@ -31,7 +31,7 @@ def chart(*nums, pad=56):
 
 WARM4 = [
     calc("7 + 8 =", "15", "Addition facts", "fluency"),
-    calc("4 × 8 =", "32", "8 times-table", "last week"),
+    calc("4 × 5 =", "20", "5 times-table", "last week"),
     Wm(wq("A hexagon has how many sides?") + big("{B} sides"), "6 sides", "How many sides does a hexagon have?", "Shape", "last month"),
     calc("45 + 30 =", "75", "Add 2-digit numbers", "last term"),
 ]
@@ -45,7 +45,7 @@ L = dict(
     ccss="",
     wrm="WRM Year 3 · Autumn Block 1 · Step 13",
     prereq=[
-        dict(q=big(f"476 {SBOX} 467") + '<p class="frame">Write &lt;, &gt; or =.</p>', a="&gt;", slide="476 ___ 467: write <, > or ="),
+        dict(q=big(f"476 {SBOX} 467") + '<p class="frame">Write &lt;, &gt; or =.</p>', a=">", slide="476 ___ 467: write <, > or ="),
         dict(q=f'Circle the greatest number.{choices([234, 432, 324])}', a="432", slide="Which is greatest: 234, 432 or 324?"),
         dict(q=big("538 has {B} hundreds."), a="5", slide="How many hundreds in 538?"),
     ],
@@ -100,7 +100,7 @@ L["guide"] = guide(
     dnm="compare the HUNDREDS first, not the first digit you see: 84 has no hundreds, so it is smaller than 348. Ascending = smallest first; descending = greatest first.",
     model="Place value counters in a Hundreds / Tens / Ones chart, numbers written in one column so the places line up.",
     avoid="“Look at the first digit only”; ordering by the biggest digit.",
-    strands=["addition facts (fluency)", "8 times-table (last week)", "shape (last month)", "add 2-digit numbers (last term)"],
+    strands=["addition facts (fluency)", "5 times-table (last week)", "shape (last month)", "add 2-digit numbers (last term)"],
     checks=["476 &gt; 467.", "432 is the greatest.", "538 has 5 hundreds."],
     gate="if children cannot compare 2 numbers by place value, stay there. Build both in a place value chart and compare the hundreds.",
     vocab=[("order", "put numbers in a line by size"), ("ascending", "smallest to greatest"), ("descending", "greatest to smallest")],
@@ -185,3 +185,85 @@ attach(L, {
           "Least first. Note it.", reveals="Orders descending down to the ones."),
     ],
 })
+
+
+# ---------------- 26 Nov: visual / concrete support card on every problem, warm-up teacher wording + tools (def-only)
+from lessons import _gd as _gd_s
+
+
+def S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _add_support(L, cards):
+    for sec, lst in cards.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, s in zip(L[sec], lst):
+            g = p.get("guide") or ""
+            ng = type(g)(g + _gd_s(support=s))
+            if hasattr(g, "kw"): ng.kw = {**g.kw, "support": s}
+            p["guide"] = ng
+
+
+def WG(intro, steps, point, ell, tier2, watch, tools, support):
+    return _gd_s(intro=intro, steps=steps, point=point, ell=ell, tier2=tier2, watch=watch, tools=tools, support=support)
+
+
+def _ord(nums, desc=False, unit=""):
+    o = sorted(nums, reverse=desc)
+    lo, hi = (min(nums) // 100) * 100, (max(nums) // 100 + 1) * 100
+    word = "greatest" if desc else "smallest"
+    return S([f"Build {', '.join(map(str, nums))} with place value counters, one row each on a H T O chart.",
+              "Compare the hundreds counters first. Then the tens. Then the ones.",
+              f"Take out the {word} row first, then the next: {', '.join(map(str, o))}{' ' + unit if unit else ''}."],
+             [f"Number line {lo} to {hi}: mark each number.", f"Read the marks {'right to left' if desc else 'left to right'}: {', '.join(map(str, o))}."],
+             "“Hundreds are worth the most, so they decide first. If they are the same, the tens decide.”",
+             [{"k": "numberline", "from": lo, "to": hi, "step": 100 if hi - lo > 300 else 10, "labels": "ends" if hi - lo <= 300 else "all", "marks": list(nums)}]
+             + [PV(n) for n in nums[:4]])
+
+
+_add_support(L, {
+    "prereq": [S(["Build 476 and 467 on a H T O chart.", "Hundreds: 4 and 4, the same. Tens: 7 and 6.", "476 has more tens, so it is greater."],
+                 ["Number line 460 to 480: 476 is to the right of 467."], "“Same hundreds, so the tens decide.”", [PV(476), PV(467), NL(460, 480, 1)]),
+               _ord([234, 432, 324], desc=True),
+               S(["Build 538 with counters.", "Count the 100 counters: 5."], ["Draw 538 in a H T O chart: 5 | 3 | 8."], "“The first digit of 538 tells the hundreds.”", [PV(538)])],
+    "ido": [_ord([241, 315, 216]), _ord([435, 348, 438, 84]), _ord([762, 726, 627], desc=True)],
+    "wedo": [_ord([509, 590, 95]), _ord([450, 405, 540], desc=True, unit="g"),
+             S(["Build 84 and 435 on a H T O chart.", "84 has 0 hundreds. 435 has 4 hundreds."], ["Number line 0 to 500: 84 is near 0, 435 is near 500."],
+               "“A big digit in the tens is worth less than any hundreds.”", [PV(84), PV(435), NL(0, 500, 100)]),
+             S(["Write each list on number cards.", "Check: does each number get bigger? Use a H T O chart."], ["Number line 100 to 300: mark 123, 132, 213. They go left to right."],
+               "“Ascending means each number is greater than the one before.”", [{"k": "numcards", "from": 1, "to": 3}, NL(100, 300, 10)])],
+    "youdo": [_ord([152, 125, 215]), _ord([670, 760, 607]), _ord([384, 438, 348], desc=True), _ord([516, 165, 561, 156]),
+              _ord([250, 205, 520], desc=True, unit="dirhams"),
+              S(["Build 450 on a chart. Build each number below it.", "More hundreds, or same hundreds and more tens: greater."],
+                ["Number line 400 to 550: mark 450. Circle the numbers to its right."], "“Greater than 450 means to the right of 450. 450 itself is not greater.”",
+                [NL(400, 550, 10), PV(450)]),
+              S(["Number cards 325 and 345.", "Try 3_5 with tens 2, 3, 4. Only 335 fits between."], ["Number line 320 to 350: mark 325 and 345. 335 is in the middle."],
+                "“The middle number must be between the other two.”", [NL(320, 350, 5)]),
+              _ord([909, 99, 990, 900])],
+    "exit": [_ord([412, 718, 429, 405]), _ord([195, 179, 279, 199], desc=True, unit="dirhams")],
+})
+
+L["warm4_guides"] = [
+    gd(intro="In this box we add 7 + 8.", steps=["Make 10: 7 + 3 = 10.", "8 is 3 and 5.", "10 + 5 = 15."],
+       point="Making 10 first is easy because we know 10 + 5.", ell="Frame: “7 plus 8 is ___.”", tier2="Use 2 ten frames.",
+       watch="Writing 14. Response: “Count on from 8: 9, 10 …”", tools=[{"k": "tenframe", "count": 7, "frames": 2, "count2": 8}],
+       support=S(["Put 7 counters on a ten frame and 8 on another.", "Move 3 to fill the first frame: 10 and 5."], ["Number line: from 7 jump 3 to 10, then 5 to 15."],
+                 "“7 and 3 make 10. 5 more is 15.”", [{"k": "numberline", "from": 0, "to": 20, "step": 1, "labels": "all", "jumps": [[7, 10, "+3"], [10, 15, "+5"]]}])),
+    gd(intro="In this box we multiply: 4 groups of 5.", steps=["Count in 5s 4 times.", "5, 10, 15, 20.", "Write 20."],
+       point="4 × 5 is 4 equal groups of 5.", ell="Frame: “4 groups of 5 is ___.”", tier2="Show 5 fingers 4 times.", watch="Writing 9. Response: “× means groups of.”",
+       tools=[{"k": "equalgroups", "groups": 4, "each": 5, "total": 20}],
+       support=S(["Make 4 towers of 5 cubes.", "Count in 5s: 20."], ["Draw 4 rows of 5 dots."], "“4 fives is 20.”", [{"k": "array", "rows": 4, "cols": 5}])),
+    gd(intro="In this box we count the sides of a hexagon.", steps=["Put a finger on 1 side.", "Count each side once: 6.", "Write 6."],
+       point="A hexagon is a shape with 6 straight sides.", ell="Frame: “A hexagon has ___ sides.”", tier2="Give a paper hexagon.",
+       watch="Counting a side twice. Response: “Mark each side as you count.”", tools=[{"k": "shapes2d", "shapes": ["hexagon"]}],
+       support=S(["Hold a hexagon pattern block. Run a finger along each side.", "Count: 6."], ["Draw a hexagon. Tick each side as you count."], "“Hex means 6.”",
+                 [{"k": "patternblocks", "pieces": ["hexagon"]}])),
+    gd(intro="In this box we add 45 + 30.", steps=["30 is 3 tens.", "Count on in tens: 55, 65, 75.", "Write 75."],
+       point="Adding tens changes only the tens digit: 4 tens + 3 tens = 7 tens.", ell="Frame: “45 and 3 tens is ___.”", tier2="Use base 10 rods.",
+       watch="Writing 48. Response: “30 is 3 tens.”", tools=[{"k": "bundles", "tens": 4, "ones": 5}],
+       support=S(["Build 45 with 4 rods and 5 cubes. Add 3 rods.", "Count: 75."], ["Number line from 45: 3 jumps of 10."], "“Only the tens change.”",
+                 [{"k": "numberline", "from": 40, "to": 80, "step": 5, "labels": "all", "jumps": [[45, 55, "+10"], [55, 65, "+10"], [65, 75, "+10"]]}])),
+]

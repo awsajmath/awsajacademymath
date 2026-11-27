@@ -34,3 +34,28 @@
 - [wording-sped-ell] You Do 7 "Then she pours out ... How much water is left?" -> "Then Sara pours out 300 mL. Find how much water is left."; Exit 1 question -> "Find how many more mL make 1 L."; warm-up 3 "93 − 48" had no "=" and "(column method)" on the slide -> "93 − 48 ="
 - [support] support cards on 20 problems + 4 warm4_guides; tools preloaded (jug values, 1,000 mL bar models, fraction bars, scale dial 1 kg 400 g, clock 1:35)
 - [practice-level] warm-up 6 + 7, 93 − 48 within 100 (G1 level); no change
+
+## G2_Horizontal_and_vertical
+- [unanswerable] Check C "Is this line straight?" had no answer choices -> yes / no choice boxes
+- [repeat] Warm-up 4 "Is this a right angle?" was the same item as Check A -> warm-up 4 "Count the corners." (trapezoid, 4 corners), Shape strand kept
+- [practice-level] warm-up 3: 340 + 250 (3-digit) -> 34 + 25 = 59; warm-up tier-2 kit line updated
+- [picture-mismatch] warm-up 2 time question had a stray empty line and no clocks -> two clocks 2:10 and 2:45; question form -> "Find how many minutes from 2:10 to 2:45."
+- [wording-sped-ell] You Do 5 "True or false? ..." -> "Circle True or False. ..."; You Do 6 "Which shape ...? Circle the letter." -> "Circle the shape that has horizontal and vertical lines."
+- [tools] I Do 2, We Do 2, We Do 4, You Do 1, 2, 4, 5 had no tools -> support tools (angle maker 90° as horizontal base + vertical arm, grid, 2D shapes with symmetry, turned square)
+- [support] support cards on 19 problems + 4 warm4_guides; tools preloaded
+
+## G2_Make_decisions
+- [picture-mismatch] every decide-then-solve problem printed the number sentence with its sign ("67 + 28 =", "64 − 26 ="), giving away the add / subtract decision -> sign is a write-in box ("67 [ ] 28 = [ ]") in I Do 1-2, We Do 1, 3, You Do 1, 2, 5
+- [practice-level] warm-up 2: 72 − 38 (today's operation, subtract within 100) -> Half of 18 = 9 (Halves strand); tier-2 kit line updated
+- [wording-sped-ell] Check A/B were bare quotes -> "Circle add or subtract. ..."; question stems -> "Find ..." in I Do 1-2, We Do 1, 3, You Do 1, 2, 4, 5, 7, 8; You Do 3 -> "Circle the number sentence for how much more Sara has."; Exit 1 3 commands in one sentence -> "Complete the bar. Then complete the number sentence."
+- [tools] barmodel compare tools used "a"/"b" (not compare fields) -> "bars" [{label, value}] + "diff" (Check B, We Do 1, You Do 3, 4); coins tool grade "G2" -> "Grade 2"
+- [layout-pages] We Do 2 wide=True (its 3 stories wrapped into a full-height half cell); exit-in-bottom-half FAIL after the rewording cleared
+- [omission] We Do 3 (37 + 28 + 16), We Do 4 (62 + 29) and You Do 6 (58 + 19) are slides only (Extra Practice 2-page cap; already so before this review) -> not fixed: tried wide We Do 2 and no work grid on We Do 3 / You Do 6 / Exit 2 (single-operation items); the cap still drops them (Needs shared fix 1)
+- [support] support cards on 19 problems + 4 warm4_guides; tools preloaded (bar models with each problem's numbers, open number lines with the quick-way jumps, dh coins)
+
+## G2_Multiplication_equal_groups
+- [wording-sped-ell] Check A-C were questions / an unfinished sentence -> "Count the counters in this group.", "Circle equal or not equal.", "Circle what equal means."; You Do 3 and Exit 2 "Equal or not equal? Circle." -> "Circle equal or not equal."; You Do 7 -> "Circle how many altogether."
+- [work-area] Exit 2 "B is not equal because [small box]": an explanation in a number box -> a writing line
+- [tools] Check C had no tool -> support tool compare 4 and 4
+- [support] support cards on 19 problems + 4 warm4_guides; tools preloaded (equal groups, arrays, number line jumps, coins 5 dh x 6)
+- [practice-level] warm-up (46, 57 + 36, 10:30, 65 dh) G1 level; no change

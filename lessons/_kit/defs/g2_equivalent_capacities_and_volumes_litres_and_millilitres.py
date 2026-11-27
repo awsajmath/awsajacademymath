@@ -20,7 +20,7 @@ LW = "1 L = 1,000 mL"
 WARM4 = [
     calc("6 + 7 =", "13", "Add", "fluency"),
     Wm(wq("Write the mass.", kgline(1, 2, 10, arrows=[4], w=360), "{B} kg {B} g"), "1 kg 400 g", "What mass does the scale show?", "Mass", "last week"),
-    dict(q='<p class="big">93 − 48</p>', a="45", slide="93 − 48 = ___ (column method)", strand="Subtract 2-digit numbers",
+    dict(q='<p class="big">93 − 48 =</p>', a="45", slide="93 − 48 = ___", strand="Subtract 2-digit numbers",
          when="last term", calc=True),
     Wm(wq("Write the time.", clock(1, 35, r=96), "{B} p.m."), "1:35", "What time does the clock show? It is the afternoon.", "Time", "last month"),
 ]
@@ -54,7 +54,7 @@ L = dict(
              notes="30 + 70 = 100, so 300 + 700 = 1,000: the same bond, ten times bigger."),
     ],
     wedo=[
-        dict(prompt="Find how many more mL make 1 L.", svg=jug(350, n=20, labels=[10, 20], lab=L_lab), work=fr("{B} mL more"), a="650 mL", **WORK),
+        dict(prompt="Find how many more mL make 1 L.", svg=jug(350, n=20, labels=[2, 4, 6, 8, 10, 12, 14, 16, 18, 20], lab=L_lab, fs=36), work=fr("{B} mL more"), a="650 mL"),
         dict(prompt="Complete.", svg=bar1000([250, 250, 250, 250], whole=LW), work=big("1/4 L = {B} mL"), a="250"),
         dict(prompt="Circle all that make 1 L.", svg=None, work=mc(["500 mL + 500 mL", "600 mL + 300 mL", "200 mL + 800 mL", "450 mL + 450 mL"]),
              a="a) and c)"),
@@ -65,16 +65,16 @@ L = dict(
         dict(stars=1, prompt="Complete.", svg=bar1000([500, 500], whole=LW), work=big("1/2 L = {B} mL"), a="500"),
         dict(stars=1, prompt="Complete.", svg=bottles(["500 mL"] * 2), work=big("2 × 500 mL = {B} mL"), a="1,000"),
         dict(stars=2, prompt="Complete.", svg=None, work=fr("600 mL + {B} mL = 1 L"), a="400"),
-        dict(stars=2, prompt="Find how many more mL make 1 L.", svg=jug(450, n=20, labels=[10, 20], lab=L_lab), work=fr("{B} mL more"), a="550 mL", **WORK),
-        dict(stars=2, prompt="Circle all that make 1 L.", svg=None, work=mc(["250 mL + 750 mL", "400 mL + 500 mL", "800 mL + 200 mL", "1,000 mL"]),
+        dict(stars=2, prompt="Find how many more mL make 1 L.", svg=jug(450, n=20, labels=[2, 4, 6, 8, 10, 12, 14, 16, 18, 20], lab=L_lab, fs=36), work=fr("{B} mL more"), a="550 mL"),
+        dict(stars=2, wide=True, prompt="Circle all that make 1 L.", svg=None, work=mc(["250 mL + 750 mL", "400 mL + 500 mL", "800 mL + 200 mL", "1,000 mL"]),
              a="a), c) and d)"),
-        dict(stars=3, prompt="A bottle has 1 L of water. Sara pours out 200 mL. Then she pours out 300 mL. How much water is left?", svg=None,
+        dict(stars=3, prompt="A bottle has 1 L of water. Sara pours out 200 mL. Then Sara pours out 300 mL. Find how much water is left.", svg=None,
              work=fr("{B} mL"), a="500 mL (200 + 300 = 500; 1,000 − 500 = 500)", **WORK),
         dict(stars=3, prompt="Is 1/4 L the same as 250 mL? Circle True or False. Explain.", svg=None, work=TF + big("1,000 ÷ 4 = {B}"), a="True; 250"),
     ],
     exit=[
-        dict(wide=True, prompt="A bottle holds 350 mL. How many more mL make 1 L?", svg=None, work=fr("{B} mL"), a="650 mL"),
-        dict(wide=True, prompt="Is 1/4 L the same as 250 mL? Circle True or False.", svg=None, work=TF + big("1,000 ÷ 4 = {B}"), a="True; 250"),
+        dict(wide=True, prompt="A bottle holds 350 mL. Find how many more mL make 1 L.", svg=None, work=fr("{B} mL"), a="650 mL"),
+        dict(wide=True, prompt="Circle all that make 1 L.", svg=None, work=mc(["300 mL + 700 mL", "550 mL + 550 mL", "100 mL + 900 mL"]), a="a) and c)"),
     ],
 )
 L["student_intro"] = "In this lesson we will make 1 liter with milliliters. We use number bonds to 1,000."
@@ -105,7 +105,7 @@ L["guide"] = guide(
     stuck="Bonds to 100 first (30 + 70), then ten times bigger. Forced choice: “250 or 500 more?”",
     indep="Check every student's first ★ problem within 2 minutes. A 1 L jug, cups and a bar mat at a station. Read each question aloud.",
     skip="Protect: 1 L = 1,000 mL and bonds to 1,000. Leave the word problem and the quarter until bonds are secure.",
-    exits=["650 mL: bond to 1,000.", "True, 250 mL: a quarter of a liter."],
+    exits=["650 mL: bond to 1,000.", "a) 300 + 700 and c) 100 + 900: bonds to 1,000; 550 + 550 is too much."],
     show="Show 500 mL, 200 mL and 100 mL bottles. “How many ways can you fill a 1 liter jug?” (500 + 200 + 200 + 100 ...)",
     stems="“There are 1,000 mL in 1 L.” “___ mL + ___ mL = 1,000 mL = 1 L.” “I need ___ more mL to make 1 L.”",
     support="A 1 L jug, 100 mL cups, water, a 1,000 bar mat, base ten flats.",
@@ -170,7 +170,67 @@ attach(L, {
     "exit": [
         N("In this problem we use a bond to 1,000.", "350 + 650 = 1,000.", ["Count on to 1,000."], "Read the question aloud.",
           "Read aloud; no prompting.", "Writing 350 or 750. Note it.", reveals="Bonds to 1,000 mL."),
-        N("In this problem we check a quarter of a liter.", "1,000 ÷ 4 = 250: True.", ["Divide.", "Circle."], "Read the question aloud.",
-          "Read aloud.", "Circling False. Note it.", reveals="Knows a quarter of a liter."),
+        N("In this problem we circle all that make 1 L.", "300 + 700 and 100 + 900 make 1,000 mL; 550 + 550 is 1,100.", ["Add each pair.", "Circle the ones that make 1,000."], "Read the question aloud.",
+          "Read aloud.", "Circling 550 + 550 (5 + 5 = 10). Note it.", reveals="Uses bonds to 1,000 mL.", tools=[NL(0, 1000, 100)]),
     ],
 })
+
+
+# ---------- 26 Nov: Visual / concrete support card on every problem; warm-up wording and tools ----------
+from lessons import _gd as _gdl
+def _sup(p, concrete, visual, say, tools, ideas=None):
+    s = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: s["ideas"] = ideas
+    p["guide"] = str(p.get("guide", "")) + _gdl(support=s)
+POUR = lambda a: [f"Pour {a} mL of water into a 1 L jug.", "Add 100 mL cups until the water reaches 1 L.", "Count the mL you added."]
+BAR = lambda a: ["Draw a bar for 1,000 mL.", f"Shade {a} mL.", f"The gap is 1,000 − {a} = {1000 - a} mL."]
+for p, s in zip(L["prereq"] + L["ido"] + L["wedo"] + L["youdo"] + L["exit"], [
+    (["Lay out 10 rods: 100.", "Take away 3 rods.", "Count the rods left: 7 tens, 70."], ["Number line 0 to 100 in tens.", "Jump back 30 from 100 to 70."], "“10 tens take away 3 tens is 7 tens.”", [NL(0, 100, 10), {"k": "bundles", "tens": 10, "ones": 0}]),
+    (["Pour ten 100 mL cups into a 1 L jug.", "Count in 100s: 100, 200 ... 1,000."], ["Draw a jug with 10 marks.", "Label each mark 100, 200 ... 1,000."], "“1 L is 1,000 mL.”", [JG(1000), CV]),
+    (["Fill a 1 L jug and pour it into 4 equal cups.", "Each cup has 250 mL."], ["Draw a bar of 1,000.", "Split it in half: 500, 500. Split again: 250 each."], "“Half of 1,000 is 500. Half of 500 is 250.”", [PW(1000, [250, 250, 250, 250])]),
+    (["Pour 5 cups of 200 mL into a 1 L jug.", "Count in 200s: 200, 400, 600, 800, 1,000."], ["Draw a bar of 1,000 with 5 equal parts.", "Write 200 in each part."], "“5 × 200 mL fills 1 L.”", [PW(1000, [200, 200, 200, 200, 200]), JG(1000)]),
+    (POUR(750), BAR(750), "“750 and 250 make 1,000.”", [JG(750), PW(1000, [750, "?"])]),
+    (["Show 3 rods and 7 rods: 100.", "Swap each rod for a flat: 3 flats and 7 flats: 1,000."], ["Number line 0 to 1,000 in hundreds.", "Jump from 300 to 1,000: 7 jumps of 100."], "“Same bond, ten times bigger.”", [PW(1000, [300, "?"]), NL(0, 1000, 100)]),
+    (POUR(350), BAR(350), "“350 and 650 make 1,000.”", [JG(350), PW(1000, [350, "?"])]),
+    (["Fill a 1 L jug. Pour it into 4 equal cups.", "Measure one cup: 250 mL."], ["Draw a bar of 1,000 in 4 equal parts.", "One part is 250."], "“A quarter of a liter is 250 mL.”", [PW(1000, [250, 250, 250, 250]), {"k": "fractionbar", "den": 4, "shaded": 1}]),
+    (["Use flats for 100 mL.", "Build each pair with flats (100) and rods (10).", "Keep the pairs that make exactly 10 flats."], ["Number line 0 to 1,000.", "Jump each pair. Circle the ones that land on 1,000."], "“1 L is 1,000 mL: the pair must make 1,000.”", [PW(1000, [500, 500]), PW(1000, [200, 800]), NL(0, 1000, 100)]),
+    (["Pour one 100 mL cup into a 1 L jug.", "It is nearly empty: 100 mL is not 1 L."], ["Draw a jug with 10 marks.", "Shade only 1 mark: 100 mL."], "“10 cups of 100 mL make 1 L.”", [JG(100), CV]),
+    (POUR(500), BAR(500), "“500 and 500 make 1,000.”", [JG(500), PW(1000, [500, "?"])]),
+    (["Fill a 1 L jug. Pour it into 2 equal cups.", "Measure one cup: 500 mL."], ["Draw a bar of 1,000 in 2 equal parts.", "One part is 500."], "“Half a liter is 500 mL.”", [PW(1000, [500, 500]), {"k": "fractionbar", "den": 2, "shaded": 1}]),
+    (["Pour 2 bottles of 500 mL into a 1 L jug.", "It is full: 1,000 mL."], ["Draw a bar of 1,000 with 2 parts of 500."], "“2 × 500 mL = 1,000 mL = 1 L.”", [PW(1000, [500, 500]), JG(1000)]),
+    (["Show 6 flats.", "Add flats to make 10 flats: 4.", "4 flats is 400."], BAR(600), "“6 + 4 = 10, so 600 + 400 = 1,000.”", [PW(1000, [600, "?"]), NL(0, 1000, 100)]),
+    (POUR(450), BAR(450), "“450 and 550 make 1,000.”", [JG(450), PW(1000, [450, "?"])]),
+    (["Use flats for 100 mL.", "Make 250 + 750, 400 + 500, 800 + 200 and 1,000.", "Keep the ones that make 10 flats."], ["Number line 0 to 1,000.", "Jump each pair. Circle the ones that land on 1,000."], "“There can be more than 1 answer.”", [PW(1000, [250, 750]), PW(1000, [800, 200]), NL(0, 1000, 100)]),
+    (["Fill a 1 L jug.", "Pour out 200 mL, then 300 mL.", "Read the jug: 500 mL left."], ["Draw a bar of 1,000: parts 200, 300 and ?.", "200 + 300 = 500. 1,000 − 500 = 500."], "“She poured out 500 mL. 500 mL is left.”", [PW(1000, [200, 300, "?"]), JG(500)]),
+    (["Fill a 1 L jug. Pour it into 4 equal cups.", "Measure one cup: 250 mL."], ["Draw a bar of 1,000 in 4 equal parts.", "1,000 ÷ 4 = 250."], "“A quarter of 1,000 mL is 250 mL, so True.”", [PW(1000, [250, 250, 250, 250]), {"k": "fractionbar", "den": 4, "shaded": 1}]),
+    (POUR(350), BAR(350), "“350 and 650 make 1,000.”", [JG(350), PW(1000, [350, "?"])]),
+    (["Use flats for 100 mL.", "Build each pair with flats (100) and rods (10).", "Keep the ones that make exactly 10 flats."], ["Number line 0 to 1,100.", "Jump each pair: 550 + 550 goes past 1,000."], "“Bonds to 1,000 make 1 L.”", [PW(1000, [300, 700]), PW(1000, [100, 900]), NL(0, 1100, 100)]),
+]):
+    _sup(p, *s)
+
+L["warm4_guides"] = [
+    _gdl(intro="In this box we find 6 + 7.", steps=["Make 10: 6 + 4 = 10.", "3 more: 13.", "Write 13."],
+         point="Split 7 into 4 and 3 to make 10 first: 10 and 3 is 13.", ell="Frame: “6 + 7 = ___.”",
+         tier2="Use 2 ten frames.", watch="Writing 12. Response: “Count on from 6: 7, 8 ... 13.”",
+         tools=[{"k": "tenframe", "count": 6, "count2": 7}],
+         support=dict(concrete=["Put 6 and 7 counters on 2 ten frames.", "Move 4 to fill the first frame: 10 and 3."], visual=["Number line 0 to 15.", "Jump 4 from 6 to 10, then 3 to 13."],
+                      say="“6 and 4 make 10. 10 and 3 is 13.”", tools=[{"k": "numberline", "from": 0, "to": 15, "step": 1, "labels": "all", "jumps": [[6, 10, "+4"], [10, 13, "+3"]]}])),
+    _gdl(intro="In this box we read a mass scale.", steps=["Find 1 kg and 2 kg.", "10 steps between: each is 100 g.", "Count 4 steps: 1 kg 400 g."],
+         point="1 kg is 1,000 g, so 10 equal steps are 100 g each; the arrow is 4 steps past 1 kg.", ell="Frame: “The mass is ___ kg ___ g.”",
+         tier2="Count the steps with a finger.", watch="Writing 1 kg 4 g. Response: “Each step is 100 g.”",
+         tools=[{"k": "scale", "mode": "dial", "value": 1400, "max": 2000, "step": 100, "minor": 1, "unit": "g"}],
+         support=dict(concrete=["Put a 1 kg bag and four 100 g weights on a scale.", "Count: 1 kg, then 100, 200, 300, 400 g."], visual=["Draw the line 1 kg to 2 kg with 10 steps.", "Label the steps 100 g, 200 g ... Find the arrow."],
+                      say="“1 kg and 4 hundred grams.”", tools=[{"k": "scale", "mode": "dial", "value": 1400, "max": 2000, "step": 100, "minor": 1, "unit": "g"}])),
+    _gdl(intro="In this box we find 93 − 48.", steps=["Subtract 40: 93 − 40 = 53.", "Subtract 8: 53 − 3 = 50, 50 − 5 = 45.", "Write 45."],
+         point="Take the tens, then the ones; crossing the ten in 2 small jumps keeps it easy.", ell="Frame: “93 − 48 = ___.”",
+         tier2="Build 93 with base 10; exchange a ten for 10 ones.", watch="Writing 55 (8 − 3). Response: “3 take away 8? Exchange a ten.”",
+         tools=[{"k": "numberline", "from": 40, "to": 100, "step": 10, "labels": "all", "open": True, "jumps": [[93, 53, "−40"], [53, 50, "−3"], [50, 45, "−5"]]}, {"k": "column", "op": "-", "a": 93, "b": 48}],
+         support=dict(concrete=["Build 93: 9 rods, 3 cubes.", "Take away 4 rods. Exchange 1 rod for 10 cubes.", "Take away 8 cubes: 4 rods and 5 cubes."], visual=["Open number line.", "Jump back 40 to 53, 3 to 50, 5 to 45."],
+                      say="“93 take away 48 is 45.”", tools=[{"k": "bundles", "tens": 9, "ones": 3}])),
+    _gdl(intro="In this box we read the time.", steps=["The short hand is past 1.", "The long hand is on 7: count in 5s to 35.", "Write 1:35."],
+         point="The minute hand on 7 means 7 jumps of 5 minutes: 35 minutes past 1.", ell="Frame: “It is ___ : ___.”",
+         tier2="Count in 5s around the clock.", watch="Writing 7:05 (swaps the hands). Response: “The short hand tells the hour.”",
+         tools=[{"k": "clock", "time": "1:35"}],
+         support=dict(concrete=["Set a clock to 1:35.", "Move the long hand from 12, counting in 5s to 7: 35."], visual=["Draw a clock.", "Write 5, 10 ... 35 to the 7."],
+                      say="“35 minutes past 1: 1:35.”", tools=[{"k": "clock", "time": "1:35"}])),
+]

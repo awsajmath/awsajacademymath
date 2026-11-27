@@ -223,3 +223,81 @@ attach(L, {
           "Writing 12 (15 − 3). Note it for tomorrow.", reveals="Divides by sharing."),
     ],
 })
+
+
+# ---------------- 26 Nov: visual / concrete support card on every problem, warm-up teacher wording + tools (def-only)
+from lessons import _gd as _gd_s
+
+
+def SC(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _add_support(L, cards):
+    for sec, lst in cards.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, s in zip(L[sec], lst):
+            g = p.get("guide") or ""
+            ng = type(g)(g + _gd_s(support=s))
+            if hasattr(g, "kw"): ng.kw = {**g.kw, "support": s}
+            p["guide"] = ng
+
+
+def WG(intro, steps, point, ell, tier2, watch, tools, support):
+    return _gd_s(intro=intro, steps=steps, point=point, ell=ell, tier2=tier2, watch=watch, tools=tools, support=support)
+
+
+def _sh(t, g, word="counters"):
+    e = t // g
+    return SC([f"Take {t} {word} (counters) and {g} paper rings.", "Deal 1 into each ring, again and again, until none are left.", f"Count 1 ring: {e}."],
+              [f"Bar model: {t} on top, {g} equal parts below.", f"Write {e} in each part: {' + '.join([str(e)] * g)} = {t}."],
+              f"“We know the number of groups ({g}). Sharing finds how many in each: {t} ÷ {g} = {e}.”", [SH(t, g), CT(t)])
+
+
+def _gr(t, e, word="counters"):
+    g = t // e
+    return SC([f"Take {t} {word} (counters).", f"Scoop {e} at a time into a ring.", f"Count the rings: {g}."],
+              [f"Number line 0 to {t}: jumps of {e}.", f"Count the jumps: {g}."],
+              f"“We know the size of each group ({e}). Grouping finds how many groups: {t} ÷ {e} = {g}.”",
+              [GR(t, e), {"k": "numberline", "from": 0, "to": t, "step": e, "labels": "all", "jumps": [[i, i + e, str(e)] for i in range(0, t, e)]}])
+
+
+_add_support(L, {
+    "prereq": [SC(["Make pairs of cubes. Add 1 pair at a time.", "Count all: 4, 6, 8, 10."], ["Number line: jumps of 2 from 4."], "“Counting in 2s adds 1 pair each time.”",
+                  [CT(10, 2), {"k": "numberline", "from": 0, "to": 10, "step": 2, "labels": "all", "jumps": [[4, 6, "2"], [6, 8, "2"], [8, 10, "2"]]}]),
+               SC(["Put 3, 3 and 2 counters in 3 rings.", "Line each ring up in a row. Is one row shorter? Yes."], ["Draw the 3 groups as rows of dots. Compare the rows."],
+                  "“Equal groups all have the same number.”", [EG(3, 3)]),
+               SC(["Make 3 towers of 5 cubes.", "Count in 5s: 15."], ["Draw 3 rings of 5 dots."], "“3 groups of 5 is 15.”", [EG(3, 5)])],
+    "ido": [_sh(15, 5), _gr(15, 5)],
+    "wedo": [_sh(12, 3), _gr(14, 2), _sh(30, 5), _gr(20, 5, "children")],
+    "youdo": [_sh(10, 2), _gr(30, 6, "cubes"), _sh(18, 2), _gr(35, 5), _gr(40, 10, "cakes"), _sh(12, 4),
+              SC(["Dana and 1 friend: 2 people. Give 2 children 16 counters.", "Deal 1 each, again and again.", "Count each pile: 8."],
+                 ["Bar model: 16 on top, 2 equal parts.", "8 + 8 = 16."], "“Dana gets stickers too, so we share into 2.”", [SH(16, 2)]),
+              SC(["Take 12 counters. Share into 2 rings, then 3, then 4, then 6.", "Write the number in each ring each time."],
+                 ["Draw arrays: 2 rows of 6, 3 rows of 4, 4 rows of 3."], "“12 can make equal groups in many ways.”",
+                 [CT(12), {"k": "array", "rows": 3, "cols": 4}, {"k": "array", "rows": 2, "cols": 6}])],
+    "exit": [_gr(20, 4, "cubes"), _sh(15, 3, "sweets")],
+})
+
+L["warm4_guides"] = [
+    gd(intro="In this box we multiply: 10 × 3.", steps=["3 groups of 10.", "Count in 10s: 10, 20, 30.", "Write 30."],
+       point="10 × 3 is 3 groups of 10, so 3 tens: 30.", ell="Frame: “3 tens is ___.”", tier2="Use 3 rods.", watch="Writing 13. Response: “3 groups of 10.”",
+       tools=[{"k": "bundles", "tens": 3, "ones": 0}],
+       support=SC(["Lay 3 rods of 10. Count in 10s."], ["Draw 3 sticks. Count in 10s."], "“3 tens is 30.”", [EG(3, 10)])),
+    gd(intro="In this box we count in 5s.", steps=["Read 15.", "Add 5: 20.", "Check: 20 + 5 = 25."],
+       point="Counting in 5s adds 5 each time.", ell="Choral count in 5s.", tier2="Count hands of 5 fingers.", watch="Writing 16. Response: “Jump 5, not 1.”",
+       tools=[{"k": "numberline", "from": 0, "to": 30, "step": 5, "labels": "all", "jumps": [[15, 20, "5"], [20, 25, "5"]]}],
+       support=SC(["Show 3 hands of 5 fingers: 15. Add 1 hand: 20."], ["Number line in 5s: jump from 15 to 20."], "“Each hand is 5 more.”", [{"k": "hundred", "multiples": 5}])),
+    gd(intro="In this box we describe equal groups.", steps=["Count the rings: 4 groups.", "Count 1 ring: 3 in each.", "Write 4 and 3."],
+       point="Equal groups have a number of groups and the same number in each.", ell="Frame: “There are ___ groups. There are ___ in each.”", tier2="Touch each ring.",
+       watch="Writing 12 for groups. Response: “Count the rings.”", tools=[EG(4, 3)],
+       support=SC(["Make 4 rings with 3 counters in each.", "Count the rings, then 1 ring."], ["Draw 4 rings of 3 dots."], "“4 groups of 3.”", [EG(4, 3)])),
+    gd(intro="In this box we add 36 + 27.", steps=["Tens: 30 + 20 = 50.", "Ones: 6 + 7 = 13.", "50 + 13 = 63."],
+       point="13 ones is 1 ten and 3 ones, so 50 + 13 = 63.", ell="Frame: “36 plus 27 is ___.”", tier2="Use base 10.",
+       watch="Writing 513. Response: “13 ones is 1 ten and 3 ones.”", tools=[{"k": "column", "op": "+", "a": 36, "b": 27, "mode": "steps"}],
+       support=SC(["Build 36 and 27 with rods and cubes.", "Swap 10 cubes for 1 rod.", "Count: 6 rods and 3 cubes is 63."],
+                  ["Number line: 36 + 20 = 56, + 4 = 60, + 3 = 63."], "“10 ones make 1 ten.”",
+                  [{"k": "numberline", "from": 30, "to": 70, "step": 5, "labels": "all", "jumps": [[36, 56, "+20"], [56, 60, "+4"], [60, 63, "+3"]]}])),
+]

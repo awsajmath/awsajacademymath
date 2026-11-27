@@ -64,7 +64,7 @@ L = dict(
         dict(stars=2, wide=True, prompt="Complete.", work=fr(f'10 less than 504 is {BOX}'), a="494"),
         dict(stars=2, prompt="Find 100 more than 718. Circle the digit that changes.", work=fr(f'100 more: {BOX}') + choices(["ones", "tens", "hundreds"]), a="818 · hundreds"),
         dict(stars=3, wide=True, prompt="Complete.", work=fr(f'10 more than {BOX} is 297'), a="287"),
-        dict(stars=3, wide=True, prompt="Circle True or False. Tiny says 1 more than 239 is 2310.", work=TF + fr(f'1 more than 239 is {BOX}'), a="False · 240"),
+        dict(stars=3, wide=True, prompt="Circle True or False. Tiny says 1 more than 459 is 4510.", work=TF + fr(f'1 more than 459 is {BOX}'), a="False · 460"),
     ],
     exit=[
         dict(wide=True, prompt="Complete.", work=fr(f'10 less than 109 is {BOX}'), a="99"),
@@ -153,9 +153,9 @@ for p, g in zip(L["youdo"], [
     _gd(intro="In this problem we know the answer: 297.", steps=["297 is 10 more than the number.", "So the number is 10 less than 297.", "Write 287."], tools=[PV(297)],
         point="★★★ Work backwards.", tell="“The answer is 297. What was the start?”", ell="Frame: “10 more than ___ is 297.”", tier2="Build 297. Take away 1 ten.",
         watch="Writing 307. Response: “Check: is 10 more than 307 equal to 297?”", reveals="Uses the inverse. Skip if overloaded."),
-    _gd(intro="In this problem Tiny says 1 more than 239 is 2310.", steps=["Add 1 one: 10 ones.", "Exchange: 4 tens, 0 ones.", "Circle False. Write 240."], tools=[PV(239)],
-        point="★★★ Spot the exchange mistake.", tell="“A place holds only one digit.”", ell="Frame: “Tiny is wrong. It is 240.”", tier2="Do it with counters.",
-        watch="Circling True. Response: “Is 2310 near 239?”", reveals="Exchanges at a boundary. Skip if overloaded."),
+    _gd(intro="In this problem Tiny says 1 more than 459 is 4510.", steps=["Add 1 one: 10 ones.", "Exchange: 6 tens, 0 ones.", "Circle False. Write 460."], tools=[PV(459)],
+        point="★★★ Spot the exchange mistake.", tell="“A place holds only one digit.”", ell="Frame: “Tiny is wrong. It is 460.”", tier2="Do it with counters.",
+        watch="Circling True. Response: “Is 4510 near 459?”", reveals="Exchanges at a boundary. Skip if overloaded."),
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [
     _gd(intro="In this problem we find 10 less than 109.", steps=["No tens: exchange 1 hundred.", "Take away 1 ten: 99."], tools=[PV(109)],
@@ -163,3 +163,93 @@ for p, g in zip(L["exit"], [
     _gd(intro="In this problem 699 is the bigger number.", steps=["1 less than 699 is 698.", "The ones digit changes.", "Circle ones."], tools=[PV(699)],
         point="Works with the missing number and names the digit.", reveals="698 · ones.", ell="Read the prompt aloud.", tier2="Allow counters.", watch="Writing 700. Note it for tomorrow."),
 ]): p["guide"] = g
+
+
+# ---------------------------------------------------------------- 26 Nov: support cards, warm-up guides (def-only)
+from lessons import _gd as _gd_s
+
+
+class _Gs(str):
+    pass
+
+
+def _S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _G(**kw):
+    g = _Gs(_gd_s(**kw)); g.kw = kw
+    return g
+
+
+def _add_support(L, cards):
+    for sec, lst in cards.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, s in zip(L[sec], lst):
+            g = p.get("guide")
+            kw = dict(getattr(g, "kw", None) or {})
+            if kw:
+                kw["support"] = s
+                p["guide"] = _G(**kw)
+            else:                                   # an older note string: add the card after it
+                assert g, (L["id"], sec, "no guide")
+                p["guide"] = str(g) + _gd_s(support=s)
+
+
+_PL = {1: ("1", "ones", "cube"), 10: ("10", "tens", "rod"), 100: ("100", "hundreds", "flat")}
+
+
+def _mv(n, k, more=True, extra=None):
+    """support card: k (1, 10 or 100) more or less than n."""
+    m = n + k if more else n - k
+    lab, col, blk = _PL[k]
+    h, t, o = n // 100, n // 10 % 10, n % 10
+    parts = ", ".join(f"{v} {w}{'s' if v != 1 else ''}" for v, w in ((h, "flat"), (t, "rod"), (o, "cube")) if v)
+    conc = [f"Build {n}: {parts}.", (f"Add 1 {blk}." if more else f"Take away 1 {blk}."), f"Read the blocks: {m}."]
+    if more and ((k == 1 and o == 9) or (k == 10 and t == 9)):
+        conc.insert(2, "10 in one column? Exchange them for 1 of the next block.")
+    if not more and ((k == 1 and o == 0) or (k == 10 and t == 0)):
+        conc.insert(1, "No blocks in that column? Exchange 1 of the next block first.")
+    lo, hi = min(n, m), max(n, m)
+    return _S(conc[:4], [f"Draw a number line {lo} to {hi} in {k}s." if k > 1 else f"Draw a number line {lo} to {hi}.",
+                         f"{'Jump forward' if more else 'Jump back'} {k}: land on {m}."],
+              f"“{lab} {'more' if more else 'less'} changes the {col}: we {'add' if more else 'take away'} 1 {blk}.”",
+              [PV(n, "number"), {"k": "numberline", "from": lo - k, "to": hi + k, "step": k, "labels": "all", "jumps": [[n, m, ("+" if more else "−") + lab]]}], extra)
+
+
+L["warm4_guides"] = [
+    _G(intro="In this box we add 6 and 8.", steps=["8 needs 2 to make 10.", "6 is 2 and 4.", "10 + 4 = 14."],
+       point="We make a 10 first because 10 and some more is easy to read.", ell="Frame: “6 + 8 = ___.”", tier2="2 ten frames.",
+       watch="Writing 13. Response: “Count on from 8: 9, 10 ... 14.”", tools=[{"k": "tenframe", "count": 8, "count2": 6}],
+       support=_S(["Put 8 counters in a ten frame and 6 in another.", "Move 2 to fill the first frame.", "10 and 4: 14."], ["Draw a line 8 to 14.", "Jump +2 to 10, then +4."],
+                  "“Make 10 first.”", [{"k": "tenframe", "count": 8, "count2": 6}])),
+    _G(intro="In this box we read the clock.", steps=["The long hand points to 12.", "The short hand points to 9.", "Circle 9 o’clock."],
+       point="When the long hand is on 12 it is an o’clock time.", ell="Frame: “It is ___ o’clock.”", tier2="A real clock.",
+       watch="Circling half past 9. Response: “Half past: the long hand points to 6.”", tools=[{"k": "clock", "time": "9:00"}],
+       support=_S(["Set a real clock to 9 o’clock.", "Move the long hand to 6: that is half past."], ["Draw 2 clocks: 9 o’clock and half past 9.", "Compare the long hands."],
+                  "“Long hand on 12: o’clock.”", [{"k": "clock", "time": "9:00", "to": "9:30"}])),
+    _G(intro="In this box we count the coins.", steps=["25 and 25 is 50.", "50 and 10 is 60.", "Write 60."],
+       point="2 coins of 25 dh make 50, then we count on 10.", ell="Frame: “There are ___ dirhams.”", tier2="Coin circles.",
+       watch="Writing 3. Response: “Count the dirhams, not the coins.”", tools=[{"k": "coins", "coins": [25, 25, 10]}],
+       support=_S(["Lay the 3 coin circles.", "Count: 25, 50, 60."], ["Draw a line 0 to 60.", "Jump +25, +25, +10."], "“Each coin shows its dirhams.”", [{"k": "coins", "coins": [25, 25, 10]}])),
+    _G(intro="In this box we subtract 50 from 83.", steps=["50 is 5 tens.", "Count back 5 tens: 73, 63, 53, 43, 33.", "Write 33."],
+       point="Taking away tens changes only the tens digit: the 3 ones stay.", ell="Frame: “83 − 50 = ___.”", tier2="8 rods and 3 cubes; take 5 rods.",
+       watch="Writing 78 (takes 5 ones). Response: “50 is 5 tens.”", tools=[{"k": "bundles", "tens": 8, "ones": 3}],
+       support=_S(["Show 83: 8 rods, 3 cubes.", "Take away 5 rods.", "3 rods, 3 cubes: 33."], ["Draw a line 30 to 83.", "Jump back 10 five times."], "“50 is 5 tens. The ones stay.”",
+                  [{"k": "bundles", "tens": 8, "ones": 3}, {"k": "numberline", "from": 30, "to": 85, "step": 10, "jumps": [[83, 33, "−50"]]}])),
+]
+
+_add_support(L, {
+    "prereq": [_mv(49, 1), _mv(70, 10, False),
+               _S(["Put 2 flats, 4 rods, 1 cube on a chart.", "Read each column: 2, 4, 1."], ["Draw H | T | O. Write 2, 4, 1.", "Find 241 in the choices."],
+                  "“Hundreds first, then tens, then ones.”", [PV(241, "number")])],
+    "ido": [_mv(132, 10, extra="Then go back to 132 and add 1 flat: 232."), _mv(354, 1, False, extra="Then go back to 354 and take 1 rod: 344."), _mv(239, 1)],
+    "wedo": [_mv(461, 10), _mv(586, 100, False), _mv(208, 10, False), _mv(400, 1, False)],
+    "youdo": [_mv(325, 1), _mv(547, 10, False), _mv(362, 100), _mv(299, 1), _mv(504, 10, False), _mv(718, 100),
+              _S(["Build 297 with blocks.", "Take away 1 rod: 287.", "Check: add the rod back, 297."], ["Draw a line 280 to 300 in 1s.", "Jump back 10 from 297: 287."],
+                 "“10 more than the start is 297, so the start is 10 less.”", [PV(297, "number"), {"k": "numberline", "from": 280, "to": 300, "step": 1, "labels": "ends", "jumps": [[297, 287, "−10"]]}]),
+              _mv(459, 1)],
+    "exit": [_mv(109, 10, False), _mv(699, 1, False)],
+})

@@ -39,3 +39,25 @@
 - [support] support cards on 21 problems + 4 warm4_guides; tools preloaded (barchart with each graph's cats / vals / step / max, empty barchart to draw, compare bar model for how many more, tally 9, pictogram, coins 25 + 5, column 52 − 18)
 - [practice-level] warm-up checked (9 + 6, 25 dh + 5 dh, 52 − 18): G1 level, no change
 - result: audit 0 missing, check_layout 0 FAIL (5 + 2 pages); import OK
+
+## G2_Find_1_10_or_100_more_or_less
+- [repeat] "1 more than 239" was I Do 3 and You Do 8 (Tiny) -> Tiny now says 1 more than 459 is 4510 (False, 460); note updated
+- [layout-fill] page 2 holds only the Learn box (I Do needs a full page; the Learn picture does not print on the sheet) -> not fixed: renderer page break (WARN only)
+- [support] support cards on 21 problems (notes are plain _gd strings: card appended) + 4 warm4_guides; tools preloaded (pvchart with each start number shown, number line jump of 1 / 10 / 100 with the problem's numbers, ten frames 8 and 6, clock 9:00, coins, bundles 83)
+- [practice-level] warm-up checked (6 + 8, 83 − 50, 60 dh): G1 level, no change
+- result: audit 0 missing, check_layout 0 FAIL (5 + 2 pages); import OK
+
+## G2_Inverse_operations
+- [tools] You Do 2 (26 + 10 = 36, write 36 − 10) loaded jumps for an old 2-part item (28 + 20) -> jumps 26 to 36 and back; exits had no tools -> bar models 45 = 32 + 13 and 50 = 22 + 28
+- [layout-pages] You Do 4 (3-number fact family) and You Do 7 (Kim's book) are on the slides only: render_sheet2 reports "Extra Practice PDF full" although extra.pdf has 1 page -> not fixed: renderer (see Needs shared fix)
+- [support] support cards on 16 problems + 4 warm4_guides; tools preloaded (bar model and part-whole with each problem's whole and parts, number line jumps, ten frames 10 + 4, hundred square to 64, pvchart 407, coins)
+- [practice-level] warm-up checked (14 − 6, 100 − ___ = 64, 407, 60 dh): within 100, no change
+- result: audit 0 missing, check_layout 0 FAIL (5 + 1 pages); import OK
+
+## G2_Multiples_of_10
+- [money] You Do 8 "Omar saves QR 10 each week ... QR 120" (G2 uses dirhams) -> "10 dh each week ... 120 dirhams"; note updated
+- [practice-level] warm-up box 2: 3 × 4 -> 2 × 6 (2 times table); warm tier 2 hint updated
+- [other] check order printed C, A, B (full-width check placed first) -> "7 tens" check moved to A; guide check list reordered
+- [layout-fill] ten-frame pictures are small at shrink level 2 (I Do 2, You Do 4, Exit 1) -> not fixed: making them bigger breaks the 5-page cap
+- [support] support cards on 21 problems + 4 warm4_guides; tools preloaded (bundles n tens, 10 column, number lines in 10s with each range, hundred square multiples, coins 6 x 10 dh / 12 x 10 dh, clock 7:30, octagon vertices)
+- result: audit 0 missing, check_layout 0 FAIL (5 + 2 pages); import OK

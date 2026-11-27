@@ -10,6 +10,17 @@ import svg
 from defs._yb55 import (N, attach, finish_warm, guide, gd, big, fr, frs, pick, TF, wq, Wm, calc, mc, nc, W, choices, tally, bar_graph,
                         pic_graph, ttable, clock)
 
+_CN = {"Red": "#e8574f", "Blue": "#5aa9e6", "Green": "#8fd18b", "Yellow": "#f7d84a"}
+_bar_graph = bar_graph
+
+
+def bar_graph(cats, vals, top, step=1, **k):
+    """color-name categories get bars of that color (a Red bar is red), other graphs keep the kit colors."""
+    if all(c in _CN for c in cats) and "cols" not in k:
+        k["cols"] = [_CN[c] for c in cats]
+    return _bar_graph(cats, vals, top, step, **k)
+
+
 GRID = lambda c=8, r=8: {"k": "grid", "cols": c, "rows": r}
 NL = lambda a, b, s=1: {"k": "numberline", "from": a, "to": b, "step": s, "labels": "all"}
 CT = lambda n: {"k": "counters", "n": n, "rows": 5}
@@ -49,7 +60,7 @@ L = dict(
     ),
     ido=[
         dict(prompt="Draw the bar for Green. 3 children chose green.", svg=bar_graph(["Red", "Blue", "Green"], [4, 6, None], 8), work="", a="a bar up to 3"),
-        dict(prompt="Draw the bars. Use the table.", svg=tab_graph(["Apple", "Pear", "Plum"], [5, 2, 4], 6), work="", a="bars to 5, 2 and 4"),
+        dict(wide=True, prompt="Draw the bars. Use the table.", svg=tab_graph(["Apple", "Pear", "Plum"], [5, 2, 4], 6), work="", a="bars to 5, 2 and 4"),
         dict(prompt="The scale goes up in 2s. Draw a bar for Car: 7.", svg=bar_graph(["Bus", "Car"], [6, None], 10, step=2), work="",
              a="a bar halfway between 6 and 8"),
     ],
@@ -97,7 +108,7 @@ L["guide"] = guide(
     model="Squared paper and a ruler: line the ruler up with the number, draw the top of the bar, then the sides.",
     avoid="“bar chart” in teacher talk (say bar graph); counting squares instead of reading the scale; scales that do not fit.",
     strands=["addition facts (fluency)", "picture graphs (last week)", "money (last month)", "subtract 2-digit numbers (last term)"],
-    checks=["Reads 9 in tally marks.", "Counts in 2s.", "Reads a bar."],
+    checks=["Counts in 2s.", "Reads 9 in tally marks.", "Reads a bar."],
     gate="if reading a bar is not secure, read the intro graph together with a ruler across from each bar top.",
     vocab=[("bar graph", "bars show the data"), ("scale", "the numbers up the side"), ("axis", "a labeled side")],
     words=["“Find the number on the scale.”", "“Line up the ruler, draw the top, then the sides.”", "“Same width, same gap.”"],
@@ -181,3 +192,117 @@ attach(L, {
           "Writing 11 (adding). Note it.", reveals="Reads and compares bars.", tools=[{"k": "barchart", "cats": ["Red", "Blue"], "vals": [7, 4], "step": 1, "max": 8}]),
     ],
 })
+
+
+# ---------------------------------------------------------------- 26 Nov: support cards, warm-up guides (def-only)
+from lessons import _gd as _gd_s
+
+
+class _Gs(str):
+    pass
+
+
+def _S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _G(**kw):
+    g = _Gs(_gd_s(**kw)); g.kw = kw
+    return g
+
+
+def _add_support(L, cards):
+    for sec, lst in cards.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, s in zip(L[sec], lst):
+            g = p.get("guide")
+            kw = dict(getattr(g, "kw", None) or {})
+            if kw:
+                kw["support"] = s
+                p["guide"] = _G(**kw)
+            else:                                   # an older note string: add the card after it
+                assert g, (L["id"], sec, "no guide")
+                p["guide"] = str(g) + _gd_s(support=s)
+
+
+BC = lambda cats, vals, mx, step=1: {"k": "barchart", "cats": cats, "vals": vals, "step": step, "max": mx}
+
+
+def _draw(cats, vals, mx, step=1):
+    """support card: draw bars from totals (cube towers first)."""
+    pairs = ", ".join(f"{c} {v}" for c, v in zip(cats, vals))
+    return _S([f"Build a cube tower for each total: {pairs}.", "Stand the towers side by side on the graph paper.", "Each bar is as tall as its tower."],
+              ["Find each number on the scale.", "Lay a ruler across from it. Draw the top.", "Draw the sides down to 0. Same width, same gap."],
+              "“The bar is a tower of cubes. Its top meets the number on the scale.”",
+              [BC(cats, vals, mx, step), BC(cats, [0] * len(cats), mx, step)])
+
+
+def _draw2(cat, v, mx):
+    """support card: a scale in 2s, an odd total is halfway."""
+    return _S([f"Build a tower of {v} cubes.", f"Hold it by a scale in 2s: it stops between {v - 1} and {v + 1}.", "The bar top goes halfway."],
+              [f"Draw a number line 0 to {mx} in 1s next to the scale.", f"Find {v}: halfway between {v - 1} and {v + 1}."],
+              f"“The scale counts in 2s. {v} is halfway between {v - 1} and {v + 1}.”", [BC([cat], [v], mx, 2), NL(0, mx)])
+
+
+def _read(cats, vals, mx, cat, extra=None):
+    v = vals[cats.index(cat)]
+    return _S([f"Build a tower of cubes as tall as the {cat} bar.", f"Count the cubes: {v}."], [f"Lay a ruler across the top of the {cat} bar.", f"Read the scale: {v}."],
+              f"“Look across from the top of the bar to the scale.”", [BC(cats, vals, mx), CT(v)], extra)
+
+
+L["warm4_guides"] = [
+    _G(intro="In this box we add 9 and 6.", steps=["9 needs 1 to make 10.", "6 is 1 and 5.", "10 + 5 = 15."],
+       point="Making a 10 first is easier: 9 + 1 = 10, then 5 more.", ell="Frame: “9 + 6 = ___.”", tier2="2 ten frames with counters.",
+       watch="Writing 14. Response: “Count on from 9: 10, 11 ... 15.”", tools=[{"k": "tenframe", "count": 9, "count2": 6}],
+       support=_S(["Put 9 counters on a ten frame.", "Move 1 of the 6 to fill it.", "10 and 5 is 15."], ["Draw a line 9 to 15.", "Jump +1 to 10, then +5."],
+                  "“Make 10 first.”", [{"k": "tenframe", "count": 9, "count2": 6}, {"k": "numberline", "from": 9, "to": 15, "step": 1, "jumps": [[9, 10, "+1"], [10, 15, "+5"]]}])),
+    _G(intro="In this box we read a picture graph.", steps=["Find the Cat row.", "Count the circles: 4.", "Each circle is 1 child: 4."],
+       point="The key says 1 circle is 1 child, so we count the circles.", ell="Frame: “___ children chose cat.”", tier2="Touch each circle.",
+       watch="Reading the Dog row. Response: “Find the label Cat first.”", tools=[{"k": "pictogram", "mode": "picture", "cats": ["Cat", "Dog"], "vals": [4, 6], "key": 1}],
+       support=_S(["Put a counter on each Cat circle.", "Count the counters: 4."], ["Ring the Cat row.", "Count the circles in it."], "“1 circle is 1 child.”",
+                  [{"k": "pictogram", "mode": "picture", "cats": ["Cat", "Dog"], "vals": [4, 6], "key": 1}, CT(4)])),
+    _G(intro="In this box we add money.", steps=["Start with 25 dh.", "Count on 5: 30.", "Write 30 dh."],
+       point="25 and 5 make 30: we count on the dirhams.", ell="Frame: “25 dh + 5 dh = ___ dh.”", tier2="Coin circles.",
+       watch="Writing 75 (adds the 5 to the tens). Response: “5 is 5 ones.”", tools=[{"k": "coins", "coins": [25, 5]}],
+       support=_S(["Lay a 25 dh coin and a 5 dh coin.", "Count on from 25: 26, 27, 28, 29, 30."], ["Draw a line 25 to 30. Jump +5."], "“We count on from the bigger amount.”",
+                  [{"k": "coins", "coins": [25, 5]}, {"k": "numberline", "from": 25, "to": 30, "step": 1, "jumps": [[25, 30, "+5"]]}])),
+    _G(intro="In this box we subtract 18 from 52.", steps=["Take 10: 52 − 10 = 42.", "Take 2: 40.", "Take 6 more: 34."],
+       point="We take 18 in parts (10, then 8) so we can cross the ten at 40.", ell="Frame: “52 − 18 = ___.”", tier2="Rods and cubes; swap a rod for 10 cubes.",
+       watch="Writing 46 (8 − 2). Response: “We take 8 from 2? Swap a ten for 10 ones.”", tools=[{"k": "column", "op": "-", "a": 52, "b": 18}],
+       support=_S(["Show 52: 5 rods, 2 cubes.", "Take away 1 rod: 42.", "Swap a rod for 10 cubes. Take away 8: 34."], ["Draw a line 34 to 52.", "Jump −10 to 42, −2 to 40, −6 to 34."],
+                  "“We swap 1 ten for 10 ones so we can take 8.”", [{"k": "bundles", "tens": 5, "ones": 2}, {"k": "numberline", "from": 30, "to": 52, "step": 1, "jumps": [[52, 42, "−10"], [42, 40, "−2"], [40, 34, "−6"]]}])),
+]
+
+_add_support(L, {
+    "prereq": [
+        _S(["Put a straw or stick for each mark.", "Bundle the first 5. Count on: 6, 7, 8, 9."], ["Ring the group of 5.", "Count on the loose marks."], "“A gate is 5. Count on from 5.”",
+           [{"k": "tally", "n": 9}, CT(9)]),
+        _S(["Make towers of 2 cubes.", "Count the cubes in 2s: 2, 4, 6, 8."], ["Draw a line 0 to 10. Hop in 2s."], "“Each hop is 2.”", [NL(0, 10, 2), CT(8)]),
+        _read(["Red", "Blue"], [5, 3], 6, "Red"),
+    ],
+    "ido": [_draw(["Green"], [3], 8), _draw(["Apple", "Pear", "Plum"], [5, 2, 4], 6), _draw2("Car", 7, 10)],
+    "wedo": [_draw(["Sun", "Rain", "Wind"], [3, 5, 1], 6),
+             _S(["Build a tower of 10 cubes in 2 colors, 2 of each.", "Count the color steps: 2, 4, 6, 8, 10."], ["Draw a number line 0 to 10 standing up.", "Write every 2nd number."],
+                "“A scale counts in equal steps from 0.”", [BC(["Red", "Blue"], [6, 4], 10, 2), NL(0, 10, 2)]),
+             _S(["Build a tower of 9 cubes.", "Hold it by a scale that stops at 5.", "The tower is taller: it does not fit."], ["Draw a scale 0 to 5.", "Try to draw 9: it goes off the top."],
+                "“The scale must reach the greatest total.”", [BC(["A"], [9], 10), NL(0, 10)]),
+             _S(["Make 2 towers of 5 cubes: one thin, one 2 cubes wide.", "Both show 5: width does not change the total."], ["Draw 2 bars to 5, one wide.", "Read both: 5 and 5."],
+                "“Only the height shows the total.”", [BC(["A", "B", "C"], [3, 5, 2], 6)])],
+    "youdo": [_draw(["Fish"], [4], 6), _draw(["Blue"], [2], 8), _read(["Cat", "Dog", "Fish"], [4, 7, 2], 8, "Dog"),
+              _draw(["Red", "Blue", "Yellow", "Green"], [3, 6, 4, 1], 8), _draw2("Run", 5, 10),
+              _S(["Build towers from the table: Bus 4, Car 6, Walk 3.", "Stand each tower by its bar.", "The Walk bar is taller than its tower."],
+                 ["Tick each bar that matches the table.", "Ring the bar that does not match."], "“Check every bar with the table.”",
+                 [BC(["Bus", "Car", "Walk"], [4, 6, 3], 7), BC(["Bus", "Car", "Walk"], [4, 6, 5], 7)]),
+              _draw(["Blue", "Yellow", "Green", "Red"], [6, 7, 5, 2], 8),
+              _S(["Build towers: 6, 7, 5 and 2 cubes.", "Join all the towers and count: 20.", "Stand Yellow (7) by Red (2): 5 cubes are extra."],
+                 ["Add on a line: 6 + 7 = 13, + 5 = 18, + 2 = 20.", "Compare bars: 7 − 2 = 5."], "“In all means add. How many more means find the difference.”",
+                 [BC(["Blue", "Yellow", "Green", "Red"], [6, 7, 5, 2], 8), {"k": "barmodel", "mode": "compare", "bars": [{"label": "Yellow", "value": 7}, {"label": "Red", "value": 2}], "diff": "?"}])],
+    "exit": [_draw(["Pear"], [5], 6),
+             _S(["Build towers of 7 and 4 cubes.", "Stand them side by side.", "Count the extra cubes on the 7 tower: 3."], ["Draw a line across from the top of the Blue bar.", "Count up to the top of Red: 3."],
+                "“How many more: find the difference.”", [BC(["Red", "Blue"], [7, 4], 8), {"k": "barmodel", "mode": "compare", "bars": [{"label": "Red", "value": 7}, {"label": "Blue", "value": 4}], "diff": "?"}])],
+})
+
+# the sheet puts the full-width check first: keep the letters in order (A = count in 2s)
+L["prereq"][0], L["prereq"][1] = L["prereq"][1], L["prereq"][0]

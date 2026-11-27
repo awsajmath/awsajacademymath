@@ -74,3 +74,48 @@
 - [support] support cards on 19 problems + 4 warm4_guides; tools preloaded (bundles, part-whole with the problem's parts)
 - [omission] You Do 6 (true or false partitions of 45) is slides-only (Extra Practice full) -> not fixed: page caps
 - answers recomputed: correct. No CCSS gaps listed.
+
+## G2_Recognise_and_describe_3D_shapes
+- [layout-fill] Check A shapes and exit rectangular prism drawn small -> bigger sizes
+- [repeat] You Do 2 "How many faces does a cube have?" repeated I Do 1 -> "Count the flat faces of the cylinder." (2); note and tools updated
+- [wording-sped-ell] Check B "Name the shape …", You Do 3 "Which shape is a cylinder? Circle." -> Circle commands
+- [tools] shapes3d "pyramid" / "prism" are not TOOLS_SPEC names -> "square pyramid" / "triangular prism"
+- [support] support cards on 19 problems + 4 warm4_guides; tools preloaded (shapes3d with faces/edges/vertices shown)
+- answers recomputed (6/12/8, 6, 5/8/5, 5/9/6, cuboid 6/12/8): correct. No CCSS gaps listed.
+
+## G2_Solve_problems_with_time
+- [money] bike hire in QR (G2 must be dirhams) -> 12 dh, 5 dh, 32 dh (prompt, answer box, notes)
+- [practice-level] warm4 box 3: 456 − 120 -> 56 − 20 (36); warm note updated
+- [repeat] exit 1 = You Do 4 (7:30 p.m. + three-quarters of an hour) -> 9:45 a.m. + 30 minutes (10:15 a.m.); note, tools and Guide D exit updated
+- [wording-sped-ell] "What time is it?" (2), "When does it end?" (2), "How long …?" (3), "How much does he pay?", exit 2 "How many minutes …?", "True or false? …" -> Write / Find / Circle commands
+- [support] support cards on 20 problems + 4 warm4_guides; tools preloaded (clock time/to, time line jumps, bar model, convert)
+- [layout-fill] page 1: warm-up calc grids under 2.5 squares (check_layout FAIL after the new box) -> warm boxes reordered (7 × 5, 56 − 20, clock, half of 30; warm4_guides in the same order), warm clock r 62, Check A and C as one-line "Complete." frames, check clock r 64; 0 FAIL
+- answers recomputed (39, 5:20, order, 12:50, 35, 40, 3:50, 2:45, 45 / 8:15, 3 minutes, False 70, 60, 32 dh, 75): correct. No CCSS gaps listed.
+
+## G2_Turns_and_angles
+- [repeat] exit 2 (half turn both ways, Explain) = We Do 3 (Tiny) -> "The minute hand turns from 12 to 9. Circle the turn." (three-quarter turn clockwise); note, tools, Guide D exits updated
+- [teacher-notes] Guide D checks said "Read 6 o'clock" (Check A is count in 5s) -> "Count in 5s: 30."
+- [wording-sped-ell] "Which way does … face now?" (5), "What time is it?", "How many quarters …?", Tiny yes-no -> Circle / Write commands
+- [support] support cards on 18 problems + 4 warm4_guides; tools preloaded (turns start/turn/dir with end shown, clock, angle)
+- [omission] You Do 6 (true or false about turns) is slides-only (Extra Practice full) -> not fixed: page caps; compasses in wide We Do / You Do cells draw small (sheet layout, no FAIL)
+- answers recomputed: correct. No CCSS gaps listed.
+
+## G2_Units_of_time
+- [other] warm4 box 3 "1 day = ___ hours" is today's skill (and box 2 was also Time) -> "Half of 20 =" (halves, last week)
+- [practice-level] warm4 box 1: 60 + 60 = 120 -> 60 + 30 (90); box 4: 6 × 4 -> 6 × 5 (30); strands and warm note updated
+- [wording-sped-ell] "Which takes longer? Circle it.", "Which is the longest time?", "True or false? …" (2) -> Circle commands
+- [support] support cards on 20 problems + 4 warm4_guides; tools preloaded (convert pairs/rows, timer, clock, number line)
+- answers recomputed: correct. No CCSS gaps listed.
+
+## Needs shared fix
+1. render_sheet_weasy.py build_pdf / drop_extra: when the sheet needs more than its 5 pages and Extra Practice is full,
+   We Do / You Do problems end up "slides only" (G2_Multiply_by_3 We Do 4, G2_Partition_numbers_to_100 You Do 6,
+   G2_Turns_and_angles You Do 6, G2_Subtract_two_numbers_across_a_100 You Do 6). Nothing in check_layout reports it;
+   proposal: a check_layout WARN per slides-only problem (or let Extra Practice take a 3rd page for them).
+2. defs/_yb67.py jugw / defs/_w07_g2.py sorter / defs/_yb54.py compass: pictures in half-width or wide-but-short cells draw
+   small (jugs in G2_Measure_capacity We Do / You Do, sort tables in G2_Subtract, compasses in G2_Turns); size is set by
+   the sheet layout, not the def. Proposal: let these take_row / grow to the cell height like the other picture helpers.
+3. lessons.py / player: L["warm4_guides"] is not read by any renderer or player file yet (grep finds no reader), so the
+   warm-up support cards set in these 14 defs are not shown anywhere until the player/render_html picks them up.
+
+COUNTS reviewed=14 found=63 fixed=58 by type: math=0, picture-mismatch=1, count-mismatch=0, unanswerable=0, wording-sped-ell=13, teacher-notes=1, omission=5, fraction-slash=0, money=1, layout-overflow=3, layout-fill=5, layout-pages=0, work-area=0, ccss-test-type=0, spelling-style=0, repeat=7, other=3, support=14, practice-level=7, tools=3

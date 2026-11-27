@@ -34,7 +34,7 @@
 - [repeat] exit 2 was I Do 3 word for word (concert 1 hour 30, ends 8:45) -> game 1 hour 20 minutes ends 5:50 p.m., start 4:30 p.m. (note, guide exits)
 - [repeat] You Do 8 (Omar) repeated We Do 4 (show 5:00 + 75 minutes = 6:15) -> show 3:00 + 90 minutes, "It ends at 4:30" (Yes); note + clock tool updated
 - [teacher-notes] We Do 1 intro said "we cross the o’clock" but 4:10 + 45 stays in the hour -> "we count on inside the hour"
-- [support] support cards on 19 problems + 4 warm4_guides; tools preloaded (clock time/to for every problem, convert h-min / d-h / kg-g, barmodel 75 = 60 + 15, minute number lines, column 56 + 37)
+- [support] support cards on 20 problems + 4 warm4_guides; tools preloaded (clock time/to for every problem, convert h-min / d-h / kg-g, barmodel 75 = 60 + 15, minute number lines, column 56 + 37)
 - [practice-level] warm-up checked: 9 × 2, 1 day = 24 h, 56 + 37 (2-digit + 2-digit), 900 g vs 2 kg: no change
 - WARN only; audit 0, check_layout 0 FAIL
 
@@ -50,12 +50,13 @@
 - [practice-level] warm-up: 4 × 8 -> 4 × 5 = 20; 32 ÷ 8 -> 30 ÷ 10 = 3; 572 − 348 -> 72 − 48 = 24 (strands and warm tier2 updated)
 - [repeat] exit 1 (24 × 2, I Do 2) and exit 2 (32 × 3, You Do 1) repeated -> 23 × 2 = 46 (40, 6) and 14 × 2 = 28; notes, guide exits updated
 - [unanswerable] You Do 3 "43 × 2 = / 12 × 4 =" had no answer boxes -> boxes added; exit 2 calc showed no grid or box -> sentence with a box
-- [support] support cards on 19 problems + 4 warm4_guides; tools preloaded (equalgroups k × a, pvchart, column ×, partwhole, barmodel equal 3 × 13, numberline count on 48 to 72)
+- [support] support cards on 17 problems + 4 warm4_guides; tools preloaded (equalgroups k × a, pvchart, column ×, partwhole, barmodel equal 3 × 13, numberline count on 48 to 72)
 - WARN only; audit 0, check_layout 0 FAIL
 
 ## G2_Order_numbers_to_1000
 - [practice-level] warm-up box 2: 4 × 8 (8 times table) -> 4 × 5 = 20; strand "5 times-table"
-- [support] support cards on 21 problems + 4 warm4_guides; tools preloaded (pvchart for each number, numberline marks around the numbers, tenframe 7 + 8, equalgroups, shapes2d hexagon, bundles 45)
+- [other] check A answer a="&gt;" showed as literal "&gt;" on the answer slide -> a=">"
+- [support] support cards on 20 problems + 4 warm4_guides; tools preloaded (pvchart for each number, numberline marks around the numbers, tenframe 7 + 8, equalgroups, shapes2d hexagon, bundles 45)
 - checked charts (241/315/216, 762/726/627, 152/125/215) match the numbers; answers correct; no change
 - WARN only; audit 0, check_layout 0 FAIL
 
@@ -63,5 +64,39 @@
 - [repeat] exit 1 (same irregular pentagon as I Do 1) and exit 2 (same curved "triangle" as I Do 2) -> exit 1 L-shaped hexagon (hexagon, 6), exit 2 right triangle (Yes, straight); notes, guide exits updated
 - [practice-level] warm-up box 1: 6 × 3 (3 times table) -> 6 × 2 = 12; warm tier2 updated
 - [layout-fill] warm-up box 2 clock draws very small in the warm cell (renderer sizing) -> not fixed: see Needs shared fix
-- [support] support cards on 21 problems + 4 warm4_guides; tools preloaded (shapes2d with the shape names, dots, grid as geoboard, clock 4:15, fractionbar 2, column 52 − 17)
+- [support] support cards on 19 problems + 4 warm4_guides; tools preloaded (shapes2d with the shape names, dots, grid as geoboard, clock 4:15, fractionbar 2, column 52 − 17)
 - WARN only; audit 0, check_layout 0 FAIL
+
+## G2_Sharing_and_grouping
+- [support] support cards on 19 problems + 4 warm4_guides; tools preloaded (barmodel share/group with total/groups/each, counters n, numberline jumps of the group size, equalgroups, arrays for 12, column 36 + 27)
+- [practice-level] warm-up checked: 10 × 3, count in 5s, 4 groups of 3, 36 + 27: G1 level, no change
+- answers, pictures (rings, cubes 30 in 6s, 20 in 4s) and notes checked: no content errors found
+- WARN only; audit 0, check_layout 0 FAIL
+
+## G2_Subtract_fractions
+- [support] support cards on 19 problems + 4 warm4_guides; tools preloaded (fractionbar den/shaded per problem, fractionlines marks, barmodel compare with the two numerators, pvchart 320, coins 25 × 3, clock / convert h-min)
+- [fraction-slash] slashcheck (sheet, extra, slides, guide, teacher wording): 0 visible slash fractions
+- [practice-level] warm-up checked: 6 × 5, 320, 75 dh, 60 minutes: no change
+- answers and bars checked: no content errors found
+- WARN only; audit 0, check_layout 0 FAIL
+
+## G2_The_8_times_table
+- [practice-level] warm-up was today's skill / above G1: 7 × 4 -> 7 × 2 = 14; 40 ÷ 8 -> 40 ÷ 10 = 4; 3 × 8 -> 3 × 5 = 15 (83 − 46 kept); strands and warm tier2 updated
+- [repeat] exit 1 (6 × 8, 72 ÷ 8 = We Do 2) and exit 2 (7 × 8 from 5 × 8 = I Do 3) -> 8 × 6 = 48 and 48 ÷ 8 = 6; "10 × 8 = 80. Use it to find 9 × 8" (72); notes and guide exits updated
+- [support] support cards on 20 problems + 4 warm4_guides; tools preloaded (array n × 8, numberline jumps of 8, multchart col 8, barmodel 40 + 32, equalgroups, column 83 − 46)
+- WARN only; audit 0, check_layout 0 FAIL
+
+## G2_Unit_fractions_of_a_set_of_objects
+- [practice-level] warm-up: 6 × 3 -> 6 × 2 = 12; 245 + 30 (3-digit) -> 45 + 30 = 75; warm tier2 updated
+- [tools] I Do 3 tool {"k": "pv10"} (no values) -> bundles 8 tens 4 ones
+- [layout-fill] check B empty plates to draw 12 counters on are small in the narrow check cell (helper sizes by width) -> not fixed (renderer/helper sizing)
+- [support] support cards on 20 problems + 4 warm4_guides; tools preloaded (barmodel share total/groups, equalgroups, fractionbar 3 / 4, bundles 84 / 36, barmodel 8 + 6)
+- [fraction-slash] warm box 2 "1/{S}" renders stacked (yb18 UNIT_BOX); slashcheck 0 visible slash fractions
+- WARN only; audit 0, check_layout 0 FAIL
+
+## Needs shared fix
+- render_site.py / player: L["warm4_guides"] (set in all 14 lessons) is not read anywhere yet, so the warm-up box notes and their support cards do not show; the renderer should attach warm4_guides[i] to warm-up box i (like p["guide"]).
+- render_sheet2.py (fill the cell): some warm-up and check pictures stay small in their cells: G2_Recognise_and_describe_2D_shapes warm box 2 clock (r=96, drawn about 12 mm), G2_Unit_fractions_of_a_set_of_objects check B empty plates (defs/_yb36.py plates sized by width). Scale pictures up to the free cell height.
+- render_site.py slides: an answer string with an HTML entity (a="&gt;") is shown literally on the answer slide; unescape answers (fixed in my def by a=">").
+
+COUNTS reviewed=14 found=40 fixed=37 by type: math=0, picture-mismatch=0, count-mismatch=0, unanswerable=2, wording-sped-ell=0, teacher-notes=2, omission=0, fraction-slash=0, money=0, layout-overflow=0, layout-fill=3 (1 fixed), layout-pages=0, work-area=0, ccss-test-type=0, spelling-style=0, repeat=7, other=2 (1 fixed), support=14, practice-level=7, tools=3

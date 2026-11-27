@@ -27,3 +27,17 @@
 - [tools] exit[0], exit[1] had no tools -> share 32 into 8; array 5 × 8
 - [support] support cards on 20 problems + 4 warm4_guides; tools preloaded (group/share bar models, arrays, hundred square multiples of 8)
 - answers all recomputed: correct. No CCSS gaps. audit 0, check_layout 0 FAIL (5/5 + 2 Extra).
+
+## G2_Estimate_answers
+- [omission] renderer left 4 problems on the slides only (Extra Practice full: We Do 3 296 + 48, We Do 4 bus, You Do 3 closer hundred, You Do 6 Yousef) -> took out the repeat types instead: We Do 307 − 93 (same as 604 + 38), You Do ★ 412 + 279 (same as 195 + 308 / 705 − 194), ★★ school trip 511 − 97 (same as 705 − 194), ★★ Yousef 5107 (same as I Do Tiny); bus exact sum is a box, no grid. Now every problem is on paper (5/5 + 2 Extra, nothing dropped); We Do watch note updated
+- [teacher-notes] check A, B, C and exit[0], exit[1] Point only named the skill ("Add hundreds.", "Estimate a subtraction.") -> says why
+- [tools] exit[0], exit[1] had no tools -> number lines 800 to 900 (806), 200 to 300 (291), 400 to 500 (492), column 492 + 39
+- [support] support cards on 15 problems + 4 warm4_guides; tools preloaded
+- practice level OK (8 + 7, 100 − 36, order 3-digit, count in 5s). Answers all recomputed: correct (605, 525, 642, 344, 63, 511, 318 ml, 213 dh, 531). No CCSS gaps. audit 0, check_layout 0 FAIL.
+
+## G2_Interpret_pictograms
+- [layout-overflow] check B "Half of 10 = [box]" answer line 56 mm in a 54 mm cell (check_layout FAIL) -> "Half of 10" / "= [box]" on 2 lines
+- [omission] renderer left We Do 4 (total), You Do 3 (fewest) and You Do 6 (Max) on the slides only (Extra Practice full; each cell holds a big pictogram) -> red and blue are one ★ problem; took out ★ fewest (same type as We Do most), ★★ Max (same check-a-claim type as We Do 3 and Jo) and exit 2 (the exit fits 1 problem on the sheet; the difference is in We Do 2 and You Do 2); guide Exit list updated. Now every problem is on paper
+- [teacher-notes] check A, B, C, We Do 4, You Do ★★/★★★ and the exit Point was only the sum ("4 tens is 40.", "★★ 12 − 10 = 2.", "2 stars and a half: 25.") -> says why (key, half the key, total = every row, difference = how many more)
+- [support] support cards on 15 problems + 4 warm4_guides; tools preloaded (picture graph with the lesson's values and key, number tracks, compare bars, clock 3:15 to 4:15, coins 25/25/10)
+- practice level OK (5 × 6, 45 + 30, 1 hour later, money). Answers all recomputed: correct. No CCSS gaps. audit 0, check_layout 0 FAIL (5/5 + 2 Extra).

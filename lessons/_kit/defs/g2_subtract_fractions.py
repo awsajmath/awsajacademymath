@@ -207,3 +207,92 @@ for p, g in zip(L["exit"], [
         tools=[{"k": "fractionbar", "den": 5, "shaded": 5}], point="1 whole is 5 fifths.", ell="Pre-teach “true” and “false”.", tier2="Allow a 5-part bar.",
         watch="Circling False because 1 − 1 = 0. Response: “1 whole is 5 fifths.”", reveals="Sees 1 whole as fifths."),
 ]): p["guide"] = g
+
+
+# ---------------- 26 Nov: visual / concrete support card on every problem, warm-up teacher wording + tools (def-only)
+from lessons import _gd as _gd_s
+
+
+def S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _add_support(L, cards):
+    for sec, lst in cards.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, s in zip(L[sec], lst):
+            g = p.get("guide") or ""
+            ng = type(g)(g + _gd_s(support=s))
+            if hasattr(g, "kw"): ng.kw = {**g.kw, "support": s}
+            p["guide"] = ng
+
+
+def WG(intro, steps, point, ell, tier2, watch, tools, support):
+    return _gd_s(intro=intro, steps=steps, point=point, ell=ell, tier2=tier2, watch=watch, tools=tools, support=support)
+
+
+NAMES = {5: "fifths", 6: "sixths", 7: "sevenths", 8: "eighths", 9: "ninths", 10: "tenths", 11: "elevenths"}
+FB = lambda d, s: {"k": "fractionbar", "den": d, "shaded": s}
+
+
+def _take(a, b, d, whole=False):
+    n = NAMES[d]
+    start = f"1 whole ({d} {n})" if whole else f"{a} {n}"
+    return S([f"Fold a paper strip into {d} equal parts (or use {d} fraction bar pieces of 1 {n[:-1]}).", f"Color {start}.", f"Take away {b} pieces. Count what is left: {a - b} {n}."],
+             [f"Draw a bar with {d} equal parts. Shade {a}.", f"Cross out {b}. Count the shaded parts left: {a - b}.", f"Write {a - b} over {d}."],
+             f"“The pieces are still {n}, so the denominator stays {d}. Only the number of pieces changes: {a} − {b} = {a - b}.”",
+             [FB(d, a), {"k": "fractionlines", "dens": [d], "marks": [f"{a}/{d}", f"{a - b}/{d}"]}])
+
+
+def _diff(a, b, d, x="A", y="B"):
+    n = NAMES[d]
+    return S([f"Make 2 strips of {d} equal parts. Color {a} on one and {b} on the other.", "Line them up at the left end.", f"Count the extra colored parts on the top strip: {a - b} {n}."],
+             [f"Draw the 2 bars, one under the other. Mark the gap.", f"Count the gap: {a - b} {n}."],
+             f"“The difference is the gap. It is the same as {a} {n} take away {b} {n}.”",
+             [{"k": "barmodel", "mode": "compare", "bars": [{"label": x, "value": a}, {"label": y, "value": b}], "diff": "?", "unit": n, "answer": a - b}, FB(d, a)])
+
+
+_add_support(L, {
+    "prereq": [S(["Fold a strip into 7 parts. Color 3, then 2 more.", "Count the colored parts: 5 sevenths."], ["Draw a 7-part bar. Shade 3 red and 2 blue."],
+                 "“The parts are sevenths, so we add the parts: 5 sevenths.”", [FB(7, 5)]),
+               S(["Make towers of 9 and 3 cubes. Stand them side by side.", "Count the extra cubes on the tall tower: 6."], ["Number line: count on from 3 to 9: 6 jumps."],
+                 "“The difference is how many more.”", [{"k": "numberline", "from": 0, "to": 10, "step": 1, "labels": "all", "jumps": [[3, 9, "6"]]}]),
+               S(["Fold a strip into 6 parts. Color 4.", "Count all the parts (6) and the colored parts (4)."], ["Draw 6 equal parts. Shade 4. Write 4 over 6."],
+                 "“The bottom number counts all the equal parts.”", [FB(6, 4)])],
+    "ido": [_take(5, 3, 7), _diff(9, 3, 10, "Amir", "Mo")],
+    "wedo": [_take(8, 5, 9), _diff(5, 2, 6, "Kim", "Tom"),
+             S(["Fold a strip into 11 parts. Color 7: the whole.", "Cover 2 parts with your hand: 1 part.", "Count the colored parts you can see: 5 elevenths."],
+               ["Bar: 7 elevenths. Split it into 2 elevenths and ?.", "Count the rest: 5."], "“Whole take away a part leaves the other part.”", [FB(11, 7)]),
+             S(["Color 5 tenths on a strip. Add 4 more tenths: 9.", "So 9 tenths − 4 tenths = 5 tenths."], ["Draw a 10-part bar. Shade 5, then 4 more in a new color."],
+               "“Adding back undoes taking away.”", [FB(10, 9)])],
+    "youdo": [_take(3, 1, 5), _take(6, 1, 8), _diff(6, 2, 7),
+              S(["Fold a strip into 5. Color 4: the whole.", "Cover 3 parts. 1 part is left."], ["Part-whole: 4 fifths at the top, 3 fifths and ? below."], "“4 − 3 = 1, so 1 fifth.”", [FB(5, 4)]),
+              _take(8, 3, 11), _take(7, 4, 8), 
+              S(["Color 3 ninths and 2 ninths: 5 ninths.", "Color 8 ninths on a new strip. Take parts away until 5 are left: 3 taken."],
+                ["Draw 2 bars of 9. Make both show 5 ninths."], "“Both sides of = must be the same amount.”", [FB(9, 8), FB(9, 5)]),
+              _take(8, 3, 8, whole=True)],
+    "exit": [_take(6, 2, 8),
+             S(["Fold a strip into 5. Color all 5: 1 whole.", "Take 1 away: 4 fifths are left."], ["Draw a 5-part bar, all shaded. Cross out 1."], "“1 whole is 5 fifths.”", [FB(5, 5)])],
+})
+
+L["warm4_guides"] = [
+    _gd_s(intro="In this box we multiply: 6 groups of 5.", steps=["Count in 5s 6 times.", "5, 10, 15, 20, 25, 30.", "Write 30."],
+          point="6 × 5 is 6 equal groups of 5.", ell="Frame: “6 groups of 5 is ___.”", tier2="Show hands of 5 fingers.", watch="Writing 11. Response: “× means groups of.”",
+          tools=[{"k": "equalgroups", "groups": 6, "each": 5, "total": 30}],
+          support=S(["Make 6 towers of 5 cubes. Count in 5s."], ["Draw 6 rows of 5 dots."], "“6 fives is 30.”", [{"k": "array", "rows": 6, "cols": 5}])),
+    _gd_s(intro="In this box we write the number.", steps=["Count the hundreds: 3.", "Count the tens: 2.", "No ones: 0. Write 320."],
+          point="0 ones still has a place, so 320 has 3 digits.", ell="Point and say “hundreds, tens, ones”.", tier2="Build it with counters.",
+          watch="Writing 32. Response: “There are 0 ones. Write 0.”", tools=[{"k": "pvchart", "cols": ["H", "T", "O"], "digits": 320}],
+          support=S(["Put 3 hundreds and 2 tens counters on a chart.", "The ones are empty: 0."], ["Draw the chart. Write 3, 2, 0."], "“0 holds the ones place.”",
+                    [{"k": "pvchart", "cols": ["H", "T", "O"], "digits": 320}])),
+    _gd_s(intro="In this box we count money.", steps=["25.", "50.", "75 dirhams."], point="Three 25 dh coins: count on in 25s.", ell="Frame: “There are ___ dirhams.”",
+          tier2="Use play coins.", watch="Writing 3. Response: “Count what each coin is worth.”", tools=[{"k": "coins", "coins": [25, 25, 25]}],
+          support=S(["Lay 3 coins of 25 dh. Count on: 25, 50, 75."], ["Number line: 3 jumps of 25 from 0."], "“We count the value of each coin.”",
+                    [{"k": "numberline", "from": 0, "to": 100, "step": 25, "labels": "all", "jumps": [[0, 25, "25"], [25, 50, "25"], [50, 75, "25"]]}])),
+    _gd_s(intro="In this box we say the minutes in 1 hour.", steps=["The minute hand goes around once.", "Count in 5s to 60.", "Write 60."],
+          point="Once around the clock is 12 jumps of 5 minutes: 60.", ell="Frame: “1 hour is ___ minutes.”", tier2="Use a clock.", watch="Writing 100. Response: “Count in 5s around.”",
+          tools=[{"k": "clock", "time": "3:00", "to": "4:00"}],
+          support=S(["Turn the minute hand once around. Count in 5s."], ["Write 5, 10 … 60 by the numbers on a clock drawing."], "“Once around is 60 minutes.”", [{"k": "convert", "pair": "h-min", "rows": [1]}])),
+]
