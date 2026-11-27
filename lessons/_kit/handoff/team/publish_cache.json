@@ -2008,10 +2008,10 @@
   "checked": "2026-11-27 02:57"
  },
  "G1_Bonds_to_10": {
-  "hash": "275503699fb2ffb8a7f640c692445d48cac220d0a4713336c2171d32fc71bd55",
+  "hash": "307ee169878569a818f1845147e5fddae0a638bc9b9abe87e884a29b6380903d",
   "pass": true,
   "reasons": [],
-  "checked": "2026-11-25 02:44"
+  "checked": "2026-11-27 02:58"
  },
  "G1_Count_edges_on_3D_shapes": {
   "hash": "b42c54c470078dc33dfb655cff7fdbbbbc56f8e25750a8a48a8c32f9b196aafc",
@@ -2808,12 +2808,12 @@
   "checked": "2026-11-25 02:42"
  },
  "G1_Calculate_with_money": {
-  "hash": "6522a053767f1b68f734c2f58aabf1de8d0947ffb641ca2c6bec647d09f3d3e1",
+  "hash": "4d0e09c9d086fd29c63225245dc78089163a43c834de3fd969cddff0fe207904",
   "pass": false,
   "reasons": [
-   "layout: 2 FAIL (p1 Warm-up 2 num-size: digits 4.6 mm tall beside 18.0 mm boxes (ratio 0.26, want 0.5 or more); p3 We Do 3 space: picture uses 34% of the free height in its cell (23 of 68 mm): scale it up)"
+   "layout: 9 FAIL (p4 You Do 4 overflow: problem runs past the side of the page; p1 Warm-up 2 center: answer line off center: 34.0 mm left, 28.9 mm right; p4 You Do 4 center: answer line off center: 1.8 mm left, -15.9 mm right ...)"
   ],
-  "checked": "2026-11-25 02:42"
+  "checked": "2026-11-27 02:58"
  },
  "G1_Compare_volume_and_capacity": {
   "hash": "30896a918884036e90572d0babf5e5a1dbf1983cee607cbe08c42fdbefeed9ee",
@@ -2916,10 +2916,10 @@
   "checked": "2026-11-25 02:44"
  },
  "G1_Compare_amounts_of_money": {
-  "hash": "8475245f844203c433c8c3ec14220afbd18201743d8d66c4b6a870b1acba2dd8",
+  "hash": "1adad1171acb389de8a129a1519bcca76cffe7c17e051f1f20f71ac82d57043d",
   "pass": true,
   "reasons": [],
-  "checked": "2026-11-25 02:45"
+  "checked": "2026-11-27 02:58"
  },
  "G1_Count_objects_to_100_by_making_10s": {
   "hash": "1c52177532be5ef42cc93f6f5ad7a9019c9b6fcc0819f74c10bf601d71757b04",
