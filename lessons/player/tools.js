@@ -1198,5 +1198,7 @@
   if (!window.AwsajTK && document.readyState === 'loading') {
     const me = document.currentScript && document.currentScript.src;
     if (me) ['tk/tk.js', 'tk/numberline.js', 'tk/bundles.js', 'tk/decimalgrid.js'].forEach(f => document.write('<script src="' + me.replace(/tools\.js(\?.*)?$/, f) + '"><\/script>'));
+    // wave 1, part A (tk/w1a.js: shared helpers and styles for these tools)
+    if (me) ['tk/w1a.js', 'tk/pvchart.js', 'tk/tenframe.js', 'tk/fractionbar.js', 'tk/partwhole.js', 'tk/barmodel.js', 'tk/column.js'].forEach(f => document.write('<script src="' + me.replace(/tools\.js(\?.*)?$/, f) + '"><\/script>'));
   }
 })();

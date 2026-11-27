@@ -1,0 +1,112 @@
+/* Tool kit wave 1 (part A) styles: pvchart, tenframe, fractionbar, partwhole, barmodel, column. Loaded by tk/w1a.js.
+   Every colour is a kit token (light / dark from tk.css) except the materials the lessons fix (place value counter colours,
+   the red / yellow counters, the fraction blue, the bar parts' soft colours). */
+.wy {
+  --w1-cell: #ffffff; --w1-edge: #1f2a37; --w1-soft: #f4f6f9; --w1-shade: #7fb3e6;
+  --w1-red: #e53935; --w1-red-edge: #8e1b18; --w1-yel: #fdd835; --w1-yel-edge: #9a7a00;
+  --w1-p0: #ffe08a; --w1-p1: #a8d5a2; --w1-p2: #f4b6a6; --w1-p3: #c9b3f0; --w1-whole: #cfe3f7;
+  --w1-band: #fff5cf; --w1-hl: #ffe1ad; --w1-work: #2f6fbd; --w1-ans: #1E7B34; --w1-ph: #8a94a3; --w1-cross: #d62839;
+}
+html[data-tk-theme="dark"] .wy {
+  --w1-cell: #10161e; --w1-edge: #c8d6e6; --w1-soft: #1c232d; --w1-shade: #4f86c6;
+  --w1-red-edge: #ffb3ad; --w1-yel-edge: #fff1a8;
+  --w1-p0: #8a7330; --w1-p1: #4f7a4a; --w1-p2: #8a5446; --w1-p3: #5f4d8a; --w1-whole: #2c4a6b;
+  --w1-band: #3a3420; --w1-hl: #5a4320; --w1-work: #7fb0f0; --w1-ans: #4cc38a; --w1-ph: #8592a3; --w1-cross: #ef6f5e;
+}
+.wyt .w1-fbar { stroke: var(--ink); stroke-width: 3; stroke-linecap: round; }
+.wyt .w1-colh { gap: 8px; }
+.wyt .wy-head .w1-colh span { font: 700 calc(24px * var(--z)) var(--ui); }
+
+/* place value chart */
+.wyt .pv-hbg { fill-opacity: .22; stroke: var(--colEdge); stroke-width: 2; }
+.wyt .pv-col { fill: var(--win2); stroke: var(--colEdge); stroke-width: 2; cursor: pointer; }
+.wyt .pv-col.hi { stroke: var(--accent); stroke-width: 5; }
+.wyt .pv-ctr { cursor: grab; }
+.wyt .pv-ring { fill: transparent; }
+.wyt .pv-ctr.sel .pv-ring { fill: var(--accent); fill-opacity: .25; stroke: var(--accent); stroke-width: 3; }
+.wyt .pv-disc { stroke: rgba(0, 0, 0, .45); stroke-width: 2; }
+.wyt .pv-in { fill: none; stroke: #fff; stroke-opacity: .55; stroke-width: 1.5; pointer-events: none; }
+.wyt .pv-lab { fill: #fff; } .wyt .pv-lab.dk { fill: #1f2a37; }
+.wyt .pv-card { fill: var(--win); stroke: var(--line); stroke-width: 3; cursor: pointer; }
+.wyt .pv-dig { cursor: pointer; }
+.wyt .pv-pt { fill: var(--ink); pointer-events: none; }
+
+/* ten frame */
+.wyt .tf-frame { fill: var(--w1-cell); stroke: var(--w1-edge); stroke-width: 5; stroke-linejoin: round; }
+.wyt .tf-box { fill: transparent; stroke: var(--w1-edge); stroke-width: 2.5; cursor: pointer; }
+.wyt .tf-box.hi { fill: var(--accent); fill-opacity: .14; }
+.wyt .tf-mid { stroke: var(--w1-edge); stroke-width: 5; pointer-events: none; }
+.wyt .tf-ctr { cursor: grab; }
+.wyt .tf-ctr .hit { fill: transparent; }
+.wyt .tf-ctr.sel .hit { fill: var(--accent); fill-opacity: .25; stroke: var(--accent); stroke-width: 3; }
+.wyt .tf-c1 { fill: var(--w1-red); stroke: var(--w1-red-edge); stroke-width: 3; }
+.wyt .tf-c2 { fill: var(--w1-yel); stroke: var(--w1-yel-edge); stroke-width: 3; }
+.wyt .tf-shine { fill: #fff; fill-opacity: .35; pointer-events: none; }
+.wyt .tf-lab { fill: var(--muted); font-weight: 700; }
+
+/* fraction bars */
+.wyt .fb-part { fill: var(--w1-cell); stroke: var(--w1-edge); stroke-width: 2.5; cursor: pointer; }
+.wyt .fb-part.on { fill: var(--w1-shade); }
+.wyt .fb-part.hi { stroke: var(--accent); stroke-width: 5; }
+.wyt .fb-edge { fill: none; stroke: var(--w1-edge); stroke-width: 4; pointer-events: none; }
+.wyt .fb-one { fill: var(--muted); font-weight: 700; }
+.wyt .fb-bar { fill: transparent; }
+
+/* part-whole (cherry) */
+.wyt .pw-link { stroke: var(--ink); stroke-width: 4; stroke-linecap: round; }
+.wyt .pw-c { stroke: var(--ink); stroke-width: 4; cursor: pointer; }
+.wyt .pw-c.w { fill: var(--w1-whole); } .wyt .pw-c.p { fill: var(--w1-p0); }
+.wyt .pw-c.q { fill: var(--q-soft); stroke: var(--q); stroke-dasharray: 12 7; }
+.wyt .pw-c.hi { stroke: var(--accent); stroke-width: 6; }
+.wyt .pw-dot { fill: var(--w1-red); stroke: var(--w1-red-edge); stroke-width: 2; cursor: grab; }
+.wyt .pw-fact { fill: var(--win2); stroke: var(--line); stroke-width: 2; cursor: pointer; }
+.wyt .pw-fact.q { fill: var(--q-soft); stroke: var(--q); stroke-dasharray: 8 6; }
+
+/* bar model */
+.wyt .bm-p { stroke: var(--w1-edge); stroke-width: 3; cursor: pointer; }
+.wyt .bm-p.w { fill: var(--w1-whole); }
+.wyt .bm-p.c0 { fill: var(--w1-p0); } .wyt .bm-p.c1 { fill: var(--w1-p1); } .wyt .bm-p.c2 { fill: var(--w1-p2); } .wyt .bm-p.c3 { fill: var(--w1-p3); }
+.wyt .bm-p.q { fill: var(--q-soft); stroke: var(--q); stroke-dasharray: 10 6; }
+.wyt .bm-p.hi { stroke: var(--accent); stroke-width: 6; }
+.wyt .bm-gap { fill: var(--win); stroke: var(--good); stroke-width: 3; stroke-dasharray: 10 6; cursor: pointer; }
+.wyt .bm-gap.q { fill: var(--q-soft); stroke: var(--q); }
+.wyt .bm-br { fill: none; stroke: var(--muted); stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; pointer-events: none; }
+.wyt .bm-dash { stroke: var(--muted); stroke-width: 2; stroke-dasharray: 6 5; pointer-events: none; }
+.wyt .bm-end { fill: var(--accent); fill-opacity: .0; stroke: none; cursor: ew-resize; }
+.wyt .bm-end:hover, .wyt .bm-end.on { fill-opacity: .25; }
+.wyt .bm-grip { stroke: var(--w1-edge); stroke-width: 3; stroke-linecap: round; pointer-events: none; opacity: .55; }
+.wyt .bm-lab { fill: var(--ink); font-weight: 700; }
+
+/* column method */
+.wyt .cm-sq { fill: none; stroke: var(--grid-line); stroke-width: 1.5; pointer-events: none; }
+.wyt .cm-h { fill: var(--accent-soft); stroke: var(--colEdge); stroke-width: 2; cursor: pointer; }
+.wyt .cm-h.on { fill: var(--w1-hl); stroke: var(--q); }
+.wyt .cm-ht { fill: var(--accent); font-weight: 700; pointer-events: none; }
+.wyt .cm-band { fill: var(--w1-band); pointer-events: none; }
+.wyt .cm-new { fill: var(--w1-hl); pointer-events: none; }
+.wyt .cm-line { stroke: var(--ink); stroke-width: 4; stroke-linecap: round; fill: none; pointer-events: none; }
+.wyt .cm-d { cursor: pointer; }
+.wyt .cm-d .hit { fill: transparent; }
+.wyt .cm-d.sel .hit { fill: var(--accent); fill-opacity: .2; stroke: var(--accent); stroke-width: 3; }
+.wyt .cm-given, .wyt .cm-sign { fill: var(--ink); } .wyt .cm-work { fill: var(--w1-work); } .wyt .cm-ans, .wyt .cm-rlbl { fill: var(--w1-ans); } .wyt .cm-ph { fill: var(--w1-ph); }
+.wyt .cm-x { stroke: var(--w1-cross); stroke-linecap: round; pointer-events: none; }
+.wyt .cm-arrow { stroke: var(--muted); fill: none; stroke-linecap: round; stroke-linejoin: round; pointer-events: none; }
+.wyt .cm-arrow.cur { stroke: var(--q); }
+.wyt .cm-slot { fill: var(--w1-cell); fill-opacity: .01; stroke: none; cursor: pointer; }
+.wyt .cm-slot.small { stroke: var(--grid-line); stroke-dasharray: 4 3; }
+.wyt .cm-slot.sel { fill: var(--q-soft); fill-opacity: 1; stroke: var(--q); stroke-width: 3; stroke-dasharray: none; }
+.wyt .cm-slot.ok { fill: var(--good); fill-opacity: .16; stroke: var(--good); }
+.wyt .cm-slot.bad { fill: var(--bad); fill-opacity: .16; stroke: var(--bad); }
+.wyt .cm-pt { fill: var(--ink); pointer-events: none; }
+.wy-note .cm-tag { display: inline-grid; place-items: center; min-width: 30px; height: 30px; margin-right: 8px; border-radius: 8px; background: var(--accent); color: var(--accent-ink); font-weight: 700; }
+.wy-note .cm-cap { color: var(--ink); font-size: calc(19px * var(--z)); }
+.wy-note .cm-n { margin-left: 10px; color: var(--muted); }
+.wy-note .cm-dmsb span { margin-right: 12px; } .wy-note .cm-dmsb span.on { color: var(--ink); font-weight: 700; text-decoration: underline; }
+.wy-note .cm-err { color: var(--bad); font-weight: 700; }
+.wyt .cm-pad { display: flex; flex-wrap: wrap; gap: 6px; padding: 4px 18px 8px; }
+.wyt .cm-pad button { min-width: 56px; min-height: 56px; border-radius: 12px; border: 2px solid var(--line); background: var(--win2); font: 700 calc(26px * var(--z)) var(--num); }
+.wyt .cm-pad button.wide { font: 700 calc(17px * var(--z)) var(--ui); padding: 0 14px; }
+.wyt .cm-xt { fill: var(--bad); }
+.wyt .wy-tb.pri { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); }
+.wyt.narrow .wy-set.small { display: none; }
+.wyt.narrow .wy-head .w1-colh span { display: inline; font-size: 20px; }
