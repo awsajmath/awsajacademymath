@@ -66,7 +66,7 @@
 - [teacher-notes] You Do steps were one "1. ... 2. ..." string -> plain lists
 - [other] tools: bare "cube" and plain counters -> part-whole tools with each problem's whole and parts (8 and 0, 6 and 0, 3 = 2 + 1 ...)
 - [repeat] exit 2 (7 apples, 0 pears) is close to We Do 3 / You Do 7 (zero as a part) -> not fixed: Guide D exit item, different numbers
-- [support] support cards on 19 problems + 4 warm4_guides; tools preloaded
+- [support] support cards on 18 problems + 4 warm4_guides; tools preloaded
 - [practice-level] none needed (warm-ups within 10)
 
 ## K_Measure_capacity
@@ -118,3 +118,12 @@
 - [layout-fill] exit 2 (arrow at 14, 1 more and 1 less) draws the line small beside 2 sentences -> not fixed: fits, 0 FAIL
 - [support] support cards on 20 problems + 4 warm4_guides; tools preloaded (number lines with marks and jumps, rekenrek beads, tracks)
 - [practice-level] none needed (4 + 3)
+
+## Needs shared fix
+- player: "cube" tool (player.js addPiece('cube')) ignores n, so {"k": "cube", "n": 7} opens one loose cube; defs here now use {"k": "objects", "kind": "cube", "n": ...}. Proposed: let "cube" accept n (a tower of n cubes) or map it to objects.
+- player / TOOLS_SPEC: "dice" has no 3-dice setup (n is 1 or 2), so 3-dice "make 10" items use a ten frame + scattered dot card instead.
+- defs/_yb71.py stack2 / nline: two stacked number lines (K_Estimate I Do 2) draw small in a wide cell; and 3 labeled sets side by side in a half cell (K_Understand_10 You Do 7) draw small. Fill-the-cell scaling for multi-picture rows.
+- render (Extra Practice): several We Do / You Do items are "slides only" because Extra Practice is full at 2 pages (Count 20 to 50, Measure capacity, Understand 10, ...); renderer choice, within caps.
+- lessons import prints "skipped defs/k_find_a_part.py: SyntaxError" (another reviewer's file, mid-edit at the time; not in w1).
+
+COUNTS reviewed=15 found=60 fixed=51 by type: math=1, picture-mismatch=1, count-mismatch=0, unanswerable=1, wording-sped-ell=4, teacher-notes=12, omission=10, fraction-slash=0, money=0, layout-overflow=1, layout-fill=3 (0 fixed), layout-pages=1 (0 fixed), work-area=0, ccss-test-type=0, spelling-style=2, repeat=16 (11 fixed), other=7; support=15 lessons (282 support cards + 60 warm4_guides), practice-level=1, tools=15 lessons (wrong / generic tools fixed, missing tools added)
