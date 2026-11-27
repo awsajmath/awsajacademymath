@@ -96,3 +96,22 @@
 - [support-card] warm4: added warm4_guides (array 7 × 6, number line 32 / 49, area grid 4 by 6, column 345 + 428) and attached to the boxes
 - [layout-fill] I Do 1: the 3 arrays (ones, tens, hundreds) print small beside the 3 answer lines -> not fixed: a one-line work row ran past the page edge (check_layout FAIL); reverted, still readable
 - after: audit 0 missing, check_layout 0 FAIL (4 WARN), slashcheck 0
+
+## G3_The_3_6_and_9_times_tables
+- [money] warm4 box 3 "QR 1.35" with 0.25 / 0.10 coins (decimals) -> coins drawn 25 dh, 10 dh; frame "QR ___ and ___ dh" (QR 1 and 35 dh)
+- [omission] warm4 box 2 "8 × 9" was today's skill (the 9s table) -> "62 − 28 = ___" (34, subtract); strands, warm tier2 updated
+- [repeat] exit 1 "6 × 6, 6 × 9" repeated You Do ★★ (double 6 × 3 = 6 × 6; 36 ÷ 6; 54 ÷ 9) -> "Use 9 × 3 = 27: 9 × 6, 9 × 9" (54, 81); You Do ★★ 54 ÷ 9 -> 63 ÷ 9 = 7
+- [repeat] exit 2 "42 ÷ 6, 27 ÷ 9" were the inverses of You Do ★ (7 × 6, 3 × 9) -> 18 ÷ 6 = 3, 72 ÷ 9 = 8; notes (point, steps, tools), guide Exit list updated
+- [picture-mismatch] I Do 2 work wrapped to "9 × 4 = 24" on its own line (a false statement) -> 3 lines: 6 × 4, 3 × 4, 9 × 4
+- [omission] We Do 3 and 4 were on Extra Practice, exits wide -> mental facts (We Do 2, You Do ★ 2, ★★ divide, exits) set calc=False, exits not wide: all 4 We Do and both exits on the sheet
+- [wording-sped-ell] You Do ★ table watch "3 lots of 30" -> "3 groups of 30"
+- [support-card] all 19 problems (check 3, I Do 2, We Do 4, You Do 8, exit 2): added support cards (3s copied once / twice, array split 6 + 3, ÷ as groups on the chart)
+- [support-card] warm4: added L["warm4_guides"] (bundles 7 × 10, column 62 − 28, coins QR 1 + 35 dh, number line 45 + 30) and attached to the boxes
+- after: audit 0 missing, check_layout 0 FAIL (5 WARN), slashcheck 0
+
+## Needs shared fix
+- lessons.money(amount_dh, 'Grade 3') in this checkout still returns "QR 3.40" / "QR 0.10" and coins_svg(..., grade="Grade 3") draws coins as "0.10", "0.25" (decimals). Lessons here draw coins with grade="Grade 2" (labels "10 dh") as a workaround; lessons.py money() / coins_svg() should give "QR 3 and 40 dh" and "10 dh" for Grade 3 (dc1 branch). The coins tool (TOOLS_SPEC "coins") also shows riyal decimals from G3; tools here pass "grade": "Grade 2".
+- defs/_yb47.py lsh(): labeled L shapes print small in half-width cells (labels fixed in svg units, picture not scaled up); a size option that scales labels with the shape would let them fill the cell.
+- Environment: weasyprint was not installed in this container (render_site crashed and deleted the lesson folder's files before failing); installed with pip install weasyprint.
+
+COUNTS reviewed=10 found=78 fixed=76 by type: math=0, picture-mismatch=4, count-mismatch=0, unanswerable=1, wording-sped-ell=4, teacher-notes=4, omission=10, fraction-slash=1, money=4, layout-overflow=0, layout-fill=3 (1 fixed), layout-pages=0, work-area=0, ccss-test-type=0, spelling-style=0, repeat=13, other=1, practice-level=8, tools-preload=5, support-card=20
