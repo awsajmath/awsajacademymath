@@ -174,6 +174,9 @@ def check_svg(s, fixes=None):
         shafts = [(_col(k, parent, 'stroke'), e) for k in kids if (e := _ends(k))]
         for el, t in heads:
             fill = _col(el, parent, 'fill')
+            hs = _col(el, parent, 'stroke')
+            if fill in ('white', '#fff', '#ffffff', 'none', '') or (hs not in ('', 'none') and hs != fill):
+                continue                                   # an outlined or white triangle (a speech-bubble tail): not a head
             sides = sorted(math.dist(t[(i + 1) % 3], t[(i + 2) % 3]) for i in range(3))
             if sides[2] < sides[0] * 1.12:
                 continue                                   # equilateral: a shape or a pointer, not a head on a line
@@ -184,6 +187,8 @@ def check_svg(s, fixes=None):
                 base = ((b1[0] + b2[0]) / 2, (b1[1] + b2[1]) / 2)
                 hv = (apex[0] - base[0], apex[1] - base[1]); hl = math.hypot(*hv)
                 if hl < 2 or hl > 60: continue
+                e1, e2 = math.dist(apex, b1), math.dist(apex, b2)
+                if abs(e1 - e2) > 0.22 * max(e1, e2): continue      # a head is the same on both sides of its tip
                 for col, ends in shafts:
                     if col != fill: continue
                     for p, d in ends:
@@ -199,6 +204,8 @@ def check_svg(s, fixes=None):
             along = (p[0] - base[0]) * u[0] + (p[1] - base[1]) * u[1]     # 0 = end at the base, hl = end at the tip
             side = abs((p[0] - base[0]) * u[1] - (p[1] - base[1]) * u[0])
             n0 = len(out)
+            if ang > 60 or side > bw + 2:
+                continue                       # a flag on its pole, a speech-bubble tail: a triangle, not a head
             if ang > TURN:
                 out.append(('turned', f'head points {ang:.0f}° away from its line at ({p[0]:.0f},{p[1]:.0f})'))
             elif side > 0.45 * bw + 1.5:
