@@ -33,7 +33,7 @@ L = dict(
         dict(q=f'Is 1/2 the same amount as 2/4? Circle.{bars([(2, 1), (4, 2)])}{choices(["Yes", "No"])}', a="Yes", slide="Is 1/2 the same amount as 2/4?"),
     ],
     intro=dict(
-        vocab=[("unit fraction", "1 on top, like 1/2, 1/3, 1/4"), ("equivalent", "the same amount, different numbers"),
+        vocab=[("unit fraction", "1 on top, like 1 half, 1 third, 1 quarter"), ("equivalent", "the same amount, different numbers"),
                ("numerator / denominator", "the top number / the bottom number")],
         svg=col(wall([(2, 1), (4, 2), (8, 4)], w=440, h=42, whole=False), eqm([(1, 2), "=", (2, 4), "=", (4, 8)], fs=38), gap=8),
         rule="Split every part into the same number of smaller parts. Multiply the numerator and the denominator by the same number.",
@@ -238,7 +238,7 @@ L["warm4"] = [
     dict(q='<p class="big">732 − 458 =</p>', a="274", slide="732 − 458 = ___", strand="Subtract", when="last term", calc=True),
     dict(q=f'A box holds 6 eggs. How many eggs are in 5 boxes?<p class="frame">{BOX} eggs</p>', a="30",
          slide="A box holds 6 eggs. How many eggs are in 5 boxes?", strand="Multiply", when="last week", calc=False),
-    dict(q=f'Circle the bigger fraction.{choices(["1/3", "1/5"])}', a="1/3", slide="Which is bigger: 1/3 or 1/5?",
+    dict(q=f'Circle the bigger fraction.{choices(["1/3", "1/5"])}', a="1 third", slide="Which is bigger: 1 third or 1 fifth?",
          strand="Fractions", when="last term", calc=False),
     dict(q=f'Is 29 a prime number?{yes_no()}', a="Yes: its only factors are 1 and 29", slide="Is 29 a prime number?",
          strand="Prime numbers", when="last month", calc=False),

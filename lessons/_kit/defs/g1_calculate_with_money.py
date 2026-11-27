@@ -50,7 +50,7 @@ L = dict(
              work=fr("QR 10 + QR 5 = QR {B}"), a="QR 15", notes="Start at 10, count on 5: QR 15."),
         dict(prompt="Find the total cost.", svg=shop([("juice", "20 dh"), ("apple", "15 dh")]),
              work=fr("20 dh + 15 dh = {B} dh"), a="35 dh", notes="20 + 10 = 30, then 5 more: 35 dh."),
-        dict(prompt="Huda has 50 dh. She buys a juice. How much money is left?", svg=vis(COINS(50)) + vis(shop([("juice", "20 dh")])),
+        dict(prompt="Huda has 50 dh. She buys a juice. How much money is left?", svg=__import__("svg").side_by_side(COINS(50), shop([("juice", "20 dh")]), gap=30),
              work=fr("50 dh − 20 dh = {B} dh"), a="30 dh", notes="Left means subtract. 50 take away 20 is 30 dh. Count back in 10s: 40, 30."),
         dict(prompt="Noor has QR 9. Circle 2 things she can buy.", svg=shop([("cap", "QR 5"), ("bag", "QR 6"), ("pencil", "QR 2"), ("book", "QR 4")]),
              a="Any 2 that make QR 9 or less: cap and pencil (QR 7), cap and book (QR 9), bag and pencil (QR 8), pencil and book (QR 6).",
@@ -181,3 +181,76 @@ attach(L, {
           "Writing 52 (adding). Note it for tomorrow.", reveals="Finds a difference in money."),
     ],
 })
+
+
+# ---- 27 Nov (content gaps): Visual / concrete support and tools on every problem, warm-up box notes
+from defs._gapg1 import S, add_support, warm_guides, W, TF, NL, BUN, PV, COINS, COL, BARPW, BARCMP, HUND  # noqa: E402
+
+add_support(L, {
+    "prereq": [
+        S(["Put out play coins: 10 dh, 5 dh, 1 dh.", "Start with the biggest: 10.", "Count on: 15, 16."], ["Draw the 3 coins. Write the value on each.", "Count on from 10: 15, 16 dirhams."],
+          "“Start with the biggest coin. Count on.”", [COINS([10, 5, 1], total=False), NL(0, 20, [10, 15, "+5"], [15, 16, "+1"])]),
+        S(["Put out a QR 5 note and a QR 2 note.", "Start at 5. Count on 2: 6, 7."], ["Draw the 2 notes.", "5 and 2 is 7."],
+          "“Count the value, not the notes.”", [COINS(bills=[5, 2]), NL(0, 10, [5, 7, "+2"])]),
+        S(["Put a 10 dh coin and a 25 dh coin.", "Make 25 with 10 dh coins: 10, 20 and 5 more.", "25 is worth more."], ["Draw 2 bars: 10 and 25.", "The 25 bar is longer."],
+          "“Look at the number on the coin, not the size.”", [COINS([10, 25]), BARCMP("25 dh", 25, "10 dh", 10, unit="dh")]),
+    ],
+    "ido": [
+        S(["Put out a QR 5 note and a QR 2 note.", "Start at 5. Count on 2: 7.", "Ali spends QR 7."], ["Draw a bar: 5 and 2.", "The whole bar is 7."],
+          "“Spend means add the prices.”", [COINS(bills=[5, 2]), BARPW("?", [5, 2], "QR")]),
+        S(["Give Sara 3 coins of 10 dh. Give Omar 22 dh.", "Line up the coins. Count on from 22 to 30: 8."], ["Draw 2 bars: 30 and 22.", "The gap is 8 dh."],
+          "“How much more? Count on from the smaller to the bigger.”", [BARCMP("Sara", 30, "Omar", 22, unit="dh"), NL(20, 30, [22, 30, "+8"])]),
+    ],
+    "wedo": [
+        S(["Put out a QR 10 note and a QR 5 note.", "Start at 10. Count on 5: 15."], ["Draw the 2 notes in a bar.", "10 and 5 is 15."],
+          "“Total cost means add.”", [COINS(bills=[10, 5]), BARPW("?", [10, 5], "QR")]),
+        S(["Make 20 dh with 2 coins of 10 dh.", "Make 15 dh with 10 dh and 5 dh.", "Count in 10s, then on 5: 35."], ["Draw 20 and 15 as sticks and dots.", "3 tens and 5 ones: 35."],
+          "“Add the tens, then the ones.”", [COINS([10, 10, 10, 5]), COL("+", 20, 15)]),
+        S(["Make 50 dh with 5 coins of 10 dh.", "Take away 2 coins for the juice.", "Count what is left: 30."], ["Draw 5 coins of 10. Cross out 2.", "3 coins left: 30 dh."],
+          "“Left means take away.”", [COINS([10, 10, 10, 10, 10]), NL(0, 50, [50, 30, "−20"], step=10)]),
+        S(["Put out QR 9 in notes.", "Pick 2 things. Pay for them.", "Do you have enough? Try again."], ["Write the 2 prices.", "Add them. Is it 9 or less?"],
+          "“Add the 2 prices. Is it QR 9 or less?”", [COINS(bills=[5, 2, 2]), NL(0, 10)]),
+    ],
+    "youdo": [
+        S(["Put out QR 3 and QR 4.", "Start at 4. Count on 3: 7."], ["Draw a bar: 3 and 4.", "The whole bar is 7."],
+          "“Start with the bigger number. Count on.”", [COINS(bills=[3, 4]), NL(0, 10, [4, 7, "+3"])]),
+        S(["Put out 25 dh, 10 dh and 5 dh coins.", "Start with 25. Count on: 35, 40."], ["Draw the coins. Write the value on each.", "25, 35, 40."],
+          "“Biggest coin first. Count on.”", [COINS([25, 10, 5]), NL(20, 40, [25, 35, "+10"], [35, 40, "+5"])]),
+        S(["Build 25 and 13 with rods and cubes.", "Ones: 5 + 3 = 8. Tens: 2 + 1 = 3.", "38 dh."], ["Draw the column. Ones under ones.", "Add the ones, then the tens."],
+          "“Ones first, then tens.”", [COL("+", 25, 13), BUN(38)]),
+        S(["Give Ali QR 15 and Lina QR 13.", "Count on from 13 to 15: 2."], ["Draw 2 bars: 15 and 13.", "The gap is QR 2."],
+          "“How much more? Find the gap.”", [BARCMP("Ali", 15, "Lina", 13, unit="QR"), NL(10, 16, [13, 15, "+2"])]),
+        S(["Put out QR 6 and QR 3.", "Start at 6. Count on 3: 9."], ["Draw a bar: 6 and 3.", "The whole bar is 9."],
+          "“Total means add. Not 63: we add.”", [COINS(bills=[5, 1, 2, 1]), BARPW("?", [6, 3], "QR")]),
+        S(["Put out 2 coins of 25 dh.", "Make each 25 with 10, 10, 5.", "Count: 50."], ["Draw 2 bars of 25.", "Together they make 50."],
+          "“25 and 25 make 50. True.”", [COINS([25, 25]), NL(0, 50, [0, 25, "+25"], [25, 50, "+25"], step=5)]),
+        S(["Put out 50 dh in coins.", "Pay 20 dh, then 15 dh.", "Count what is left: 15."], ["Draw a bar of 50.", "Mark 20 and 15. The rest is 15."],
+          "“Add what she spends. Take it from 50.”", [BARPW(50, [20, 15, "?"], "dh"), COINS([10, 10, 10, 10, 10])]),
+        S(["Put out QR 10 in notes.", "Pick 3 things. Pay for them.", "Enough? If not, try again."], ["Write the 3 prices.", "Add them. Is it 10 or less?"],
+          "“Add the 3 prices. Is it QR 10 or less?”", [COINS(bills=[5, 1, 4]), NL(0, 10)]),
+    ],
+    "exit": [
+        S(["Put out QR 4 and QR 5.", "Start at 5. Count on 4: 9."], ["Draw a bar: 4 and 5.", "The whole bar is 9."],
+          "“Total cost means add.”", [COINS(bills=[4, 5]), BARPW("?", [4, 5], "QR")]),
+        S(["Give Omar 30 dh and Sara 22 dh.", "Count on from 22 to 30: 8."], ["Draw 2 bars: 30 and 22.", "The gap is 8 dh."],
+          "“How much more? Find the gap.”", [BARCMP("Omar", 30, "Sara", 22, unit="dh"), NL(20, 30, [22, 30, "+8"])]),
+    ],
+})
+
+warm_guides(L, [
+    W("In this box we add 8 and 5.", ["Show 8 on a ten frame.", "Move 2 from the 5 to fill it.", "10 and 3 is 13."], "Make 10 first: 5 is 2 and 3.",
+      "Frame: “8 + 5 = ___.”", "Use two ten frames.", "Writing 12 or 14. Response: “Fill the frame. How many are left?”", [TF(8, 5)],
+      S(["Put 8 and 5 counters on two ten frames.", "Move 2 to fill the first frame.", "10 and 3 is 13."], ["Draw a number line 0 to 20.", "Jump 2 to 10, then 3 more."],
+        "“Make 10. 10 and 3 is 13.”", [TF(8, 5), NL(0, 20, [8, 10, "+2"], [10, 13, "+3"])])),
+    W("In this box we count in 2s.", ["Say 4, 6, 8.", "Each time add 2.", "The next number is 10."], "Counting in 2s: each number is 2 more.",
+      "Frame: “After 8 comes ___.”", "Count pairs of socks or cubes.", "Writing 9. Response: “We count in 2s, not 1s.”", [NL(0, 12, [4, 6, "+2"], [6, 8, "+2"], [8, 10, "+2"]), HUND([2, 4, 6, 8, 10])],
+      S(["Put out cubes in pairs.", "Count each pair: 2, 4, 6, 8, 10."], ["Draw a number line.", "Jump 2 each time: 4, 6, 8, 10."], "“Count in 2s: 2 more each time.”",
+        [NL(0, 12, [4, 6, "+2"], [6, 8, "+2"], [8, 10, "+2"])])),
+    W("In this box we find 4 tens and 3 ones.", ["4 tens is 40.", "3 ones is 3.", "Write 43."], "Tens digit first, then the ones digit.",
+      "Frame: “4 tens and 3 ones is ___.”", "Build it with rods and cubes.", "Writing 34 or 7. Response: “Which digit tells the tens?”", [BUN(43), PV(43)],
+      S(["Build 4 rods and 3 cubes.", "Count in 10s, then on: 43."], ["Write 4 under T and 3 under O.", "Read it: 43."], "“4 tens and 3 ones is 43.”", [BUN(43), PV(43)])),
+    W("In this box we read a number line.", ["The line counts in 10s: 0, 10, 20 ...", "Follow the arrow down to a mark.", "Read the number under it: 60."], "This number line counts in 10s.",
+      "Frame: “The arrow is on ___.”", "Put a finger on each mark and count.", "Writing 50 or 70. Response: “Put your finger on the arrow. Go straight down.”", [NL(0, 100, step=10, marks=[60])],
+      S(["Make a floor number line with tape: 0, 10, 20 ... 100.", "Walk along it in 10s. Stop at 60."], ["Draw 6 sticks of 10.", "Count in 10s: 10, 20 ... 60."], "“Count in 10s to the arrow: 60.”",
+        [NL(0, 100, step=10, marks=[60])])),
+])
