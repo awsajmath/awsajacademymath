@@ -146,3 +146,13 @@
 - [tools] 3 stacked-solid items had the generic {"k": "cube"}; check C a bare multchart -> volume explorer per level (3 × 2 × 1, 2 × 2 × 1, ...) and multchart column 3 row 12
 - [support] support cards on 20 problems + 4 warm4_guides (each with tools and a support card: build 1 layer, stack layers, build stacked solids level by level); tools preloaded (volume explorer l × w × h of each cuboid, layer arrays, conversion min-s, quarters of 12, column 5,204 − 1,867)
 - answers all recomputed (6; 12; 36; 18; 12; 24; 20; 14; No 18; 8; 12; A; 30; 13; T F T; 60; e.g. 4 × 3 × 2; 18; 7): correct. No CCSS gaps listed. audit 0, check_layout 0 FAIL.
+
+## Warm-up box guides (lead note, 27 Nov)
+- All 20 defs: after L["warm4_guides"] added `for w, g in zip(L["warm4"], L["warm4_guides"]): w["guide"] = g` (the renderer reads L["warm4"][i]["guide"]); all 20 lessons re-rendered with qa_lesson.sh: audit 0, check_layout 0 FAIL, no "slides only" problems (checked in index.html: "In this box we ..." present).
+
+## Needs shared fix
+- lessons/player/tools2.js coordgrid (and gridmap coords): first quadrant only (xmax/ymax, no xmin/ymin). Four-quadrant lessons (G5_Translations, coordinates in 4 quadrants) cannot preload points with negative coordinates; proposed: add `xmin`, `ymin` (default 0) so axes run through the origin, and document them in TOOLS_SPEC.md. Translations uses 10 by 10 grid paper + a number line for those items until then.
+- Tool key `functionmachine` (README fixed list) is not built ("Coming soon"); G5_1_step_function_machines now uses the built `ruletable` instead. Either build it or drop it from the fixed list.
+- render_sheet (wide picture cap): a wide picture whose cell is tall (G5_Rules_of_divisibility I Do 3 rules card) prints at a fixed ~34 mm height whatever its viewBox, so check_layout's "space" FAIL cannot be fixed by enlarging the picture in the def; worked around by a half-width cell. Suggest the "space" rule and the wide-picture cap agree.
+
+COUNTS reviewed=20 found=80 fixed=79 by type: math=1, picture-mismatch=0, count-mismatch=0, unanswerable=0, wording-sped-ell=17, teacher-notes=1, omission=0, fraction-slash=0, money=0, layout-overflow=1, layout-fill=3, layout-pages=0, work-area=0, ccss-test-type=0, spelling-style=0, repeat=17, other=0, support=20, practice-level=13, tools=7 (1 worked around: coordgrid has no negative axes)
