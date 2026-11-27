@@ -13,7 +13,7 @@ NOTES = lambda *v: notes_svg(list(v), w=76, h=46, gap=10)
 
 WARM4 = [
     calc("8 + 5 =", "13", "Addition", "fluency"),
-    Wm(wq("Count in 2s.", None, "2, 4, 6, 8, {B}"), "10", "Count in 2s: 2, 4, 6, 8, ___", "Counting", "last month"),
+    Wm(wq("Count in 2s.", None, "4, 6, 8, {B}"), "10", "Count in 2s: 4, 6, 8, ___", "Counting", "last month"),
     Wm(big("4 tens and 3 ones = {B}"), "43", "4 tens and 3 ones = ___", "Place value", "last term"),
     Wm(wq("What number is the arrow on?", nl100(60), "{B}"), "60", "What number is the arrow on?", "Number line", "last week"),
 ]

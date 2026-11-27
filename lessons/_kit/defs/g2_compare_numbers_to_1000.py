@@ -13,7 +13,7 @@ PICK3 = pick("is less than", "is greater than")
 WARM4 = [
     calc("45 + 30 =", "75", "Addition", "fluency"),
     Wm(big("3 × 5 = {B}"), "15", "3 × 5 = ___", "Multiplication", "last week"),
-    Wm(wq("Count in 50s.", None, "50, 100, 150, {B}"), "200", "Count in 50s: 50, 100, 150, ___", "Counting", "last month"),
+    Wm(wq("Count in 50s.", None, "100, 150, {B}"), "200", "Count in 50s: 100, 150, ___", "Counting", "last month"),
     Wm(big("10 more than 46 = {B}"), "56", "10 more than 46 = ___", "Place value", "last term"),
 ]
 

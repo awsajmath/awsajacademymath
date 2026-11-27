@@ -10,7 +10,7 @@ from defs.g1_unit_fractions import hexagon
 WARM4 = [
     calc("9 + 6 =", "15", "Addition", "fluency"),
     Wm(big("Double 7 = {B}"), "14", "Double 7 = ___", "Doubling", "last week"),
-    Wm(wq("Count in 5s.", None, "5, 10, 15, {B}"), "20", "Count in 5s: 5, 10, 15, ___", "Counting", "last month"),
+    Wm(wq("Count in 5s.", None, "10, 15, {B}"), "20", "Count in 5s: 10, 15, ___", "Counting", "last month"),
     Wm(wq("How many sides?", hexagon(48), "{B}"), "6", "How many sides does the shape have?", "Shape", "last term"),
 ]
 
