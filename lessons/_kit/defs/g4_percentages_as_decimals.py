@@ -19,8 +19,8 @@ TWO = lambda sh=0, w=600: svg.stack(pbar(sh, lab="dec", w=w, h=54), pbar(sh, lab
 WARM4 = [
     calc("6 × 8 =", "48", "Multiply facts", "fluency"),
     Wm(f'Write the percent.{big("3 tenths = {B}%")}', "30%", "3 tenths = ___%", "Percentages", "last week"),
-    calc("0.6 + 0.3 =", "0.9", "Decimals", "last month"),
-    calc("234 × 3 =", "702", "Multiply", "last term"),
+    calc("460 + 350 =", "810", "Add", "last month"),
+    calc("34 × 3 =", "102", "Multiply", "last term"),
 ]
 
 L = dict(
@@ -81,7 +81,7 @@ L = dict(
     ],
 )
 L["student_intro"] = "In this lesson we will write percents as decimals and decimals as percents."
-finish_warm(L, WARM4, "Multiplication chart for box 1; a tenths bar for box 2; place value counters for box 3; grid paper for box 4.")
+finish_warm(L, WARM4, "Multiplication chart for box 1; a tenths bar for box 2; base 10 blocks for box 3; grid paper for box 4.")
 
 L["guide_src"] = "Guide D · WRM Y5 · Spring · Block 3 · Step 14 · Percentages as decimals"
 L["guide_url"] = ""
@@ -90,7 +90,7 @@ L["guide"] = guide(
     dnm="the column of a digit gives its value. 0.6 = 6 tenths = 60%, not 6%. 5% = 0.05: the 0 holds the tenths place.",
     model="A bar of 10 tenths labeled 0.1 above a bar of the same length labeled 10%; then the hundred square.",
     avoid="“Move the decimal point 2 places” as a rule with no meaning. Comparing 0.24 and 42% before both are in the same form.",
-    strands=["multiply facts (fluency)", "percentages (last week)", "decimals (last month)", "multiply (last term)"],
+    strands=["multiply facts (fluency)", "percentages (last week)", "add (last month)", "multiply (last term)"],
     checks=["1 tenth = 0.1.", "34 hundredths shaded = 0.34.", "1 hundredth = 0.01."],
     gate="if 0.1 = 1 tenth and 0.01 = 1 hundredth are not secure, shade a 10-part bar and a hundred square and name each part as a decimal first.",
     vocab=[("percent", "parts out of 100; the sign is %"), ("decimal", "a number with a decimal point"), ("hundredths", "1 whole split into 100 equal parts")],
@@ -192,3 +192,102 @@ attach(L, {
 })
 big_boxes(L)
 finish(L)
+
+# ---- 27 Nov QA (qw5 b05): visual / concrete support cards, warm-up notes and pre-loaded tools
+from defs._yb24 import fwords as _fw  # noqa: E402
+from lessons import _gd  # noqa: E402
+
+
+def S(concrete, visual, say, tools, ideas=None, ptools=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas:
+        d["ideas"] = ideas
+    return (d, ptools)
+
+
+def _sup(L, d):
+    """append the support card to each (plain html) note; ptools adds a tools row on top of a note that had none."""
+    for sec, lst in d.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, (s, pt) in zip(L[sec], lst):
+            g = p["guide"]
+            if pt is not None:
+                g = _gd(tools=pt) + g
+            p["guide"] = _fw(g + _gd(support=s))
+
+TB = lambda n: {"k": "fractionbar", "den": 10, "shaded": n}
+_sup(L, {
+    "prereq": [
+        S(["Cut a strip into 10 equal parts.", "Color 1 part: 1 tenth."], ["Write 0.1 in a chart: 0 ones, 1 tenth."], "“1 of 10 equal parts is 0.1.”", [TB(1), PV("0.1")]),
+        S(["Cover 34 squares of a hundred square with counters: 3 full columns and 4 more.", "Say: 3 tenths and 4 hundredths."],
+          ["Write 0.34 in a chart: 3 tenths, 4 hundredths."], "“34 out of 100 is 0.34.”", [DG(34)]),
+        S(["Put 1 counter on 1 square of a hundred square."], ["Write 0.01 in a chart. 0 tenths hold the place."], "“1 of 100 equal parts is 0.01.”", [DG(1), PV("0.01")]),
+    ],
+    "ido": [
+        S(["Lay a tenths strip over a 100-square strip the same length.", "1 tenth covers 10 small squares: 10%.", "Count 3 tenths: 30 squares."],
+          ["Draw the 2 bars. Write 0.1 above and 10% below each part."], "“1 tenth is 10 out of 100: 10%.”", [TB(3), DG(30), DG(50)]),
+        S(["Cover 45 squares with counters: 4 columns and 5 more.", "Count: 45 out of 100."], ["Write 45% and 0.45 under the square."],
+          "“45 out of 100 is 45% and 0.45.”", [DG(45), PV("0.45")]),
+    ],
+    "wedo": [
+        S(["Build 0.67 with 6 tenth counters and 7 hundredth counters.", "Exchange each tenth for 10 hundredths: 67 hundredths."],
+          ["Shade 0.67 on a hundred square: 6 columns and 7 squares."], "“67 hundredths is 67 out of 100: 67%.”", [PV("0.67"), DG(67)]),
+        S(["Put 5 counters on 5 squares of a hundred square.", "Put 0.05 in a chart: 0 tenths, 5 hundredths."], ["Shade 5% and 0.5 on 2 squares. Compare."],
+          "“5 out of 100 is 5 hundredths: 0.05.”", [DG(5), DG(50), PV("0.05")]),
+        S(["Shade 6 columns of a hundred square.", "Count the small squares: 60."], ["Shade 6 squares on a second square. Compare: 6% is much less."],
+          "“0.6 is 6 tenths, which is 60 hundredths: 60%.”", [DG(60), DG(6)]),
+        S(["Shade each decimal on a hundred square.", "Shade each percent on another. Compare the areas."], ["Write each decimal as a percent first: 34%, 24%, 60%."],
+          "“Same form first, then compare.”", [DG(34), DG(87), DG(24), DG(42), DG(60)], ptools=[DG(34), DG(87), DG(24), DG(42), DG(60)]),
+    ],
+    "youdo": [
+        S(["Lay the tenths strip over the 100-square strip.", "Count 4 tenths: 40 squares."], ["Write 0.4 above and 40% below."], "“Each tenth is 10%.”", [TB(4), DG(40), DG(90)]),
+        S(["Cover 23 squares: 2 columns and 3 more."], ["Write 23% and 0.23."], "“23 out of 100 is 23% and 0.23.”", [DG(23)]),
+        S(["Put 7 counters on 7 squares.", "Put 0.07 in a chart."], ["Shade 81 squares: 8 columns and 1 square. Write 81%."], "“7 hundredths is 0.07. 81 hundredths is 81%.”",
+          [DG(7), DG(81), PV("0.07")], ptools=[PV("0.07"), DG(81)]),
+        S(["Shade each pair on 2 hundred squares.", "Which shading is bigger?"], ["Write each decimal as a percent: 20%, 1%, 56%."], "“Same form first.”",
+          [DG(20), DG(1), DG(10), DG(56), DG(51)], ptools=[DG(20), DG(1), DG(10), DG(56), DG(51)]),
+        S(["Shade each card on a hundred square.", "Line the squares up from least to most shaded."], ["Number line 0% to 40%: mark 3%, 13%, 30%, 33%."],
+          "“Change every card to a percent, then order.”", [{"k": "numberline", "from": 0, "to": 40, "step": 5, "marks": [3, 13, 30, 33]}, DG(3), DG(33)],
+          ptools=[DG(13), DG(3), DG(30), DG(33)]),
+        S(["Shade 50 squares on a hundred square (5 columns).", "Shade each decimal. Is it more than 5 columns?"], ["Number line 0 to 1: mark 0.5. Circle the numbers to its right."],
+          "“Greater than 50% means more than half.”", [DG(50), {"k": "numberline", "from": 0, "to": 1, "step": 0.1, "marks": [0.05, 0.49, 0.5, 0.55, 0.6, 0.9], "decimals": 2}]),
+        S(["Shade 32 squares in one color and 60 in another.", "Count the empty squares: 8."], ["Bar model: whole 1 (100%), parts 32% and 60% and ?."],
+          "“The parts make 100. 100 − 92 = 8, so 0.08.”", [{"k": "decimalgrid", "shaded": 32, "shaded2": 60}, {"k": "barmodel", "mode": "partwhole", "whole": 100, "parts": [32, 60, "?"], "answer": 8, "unit": "%"}],
+          ptools=[{"k": "decimalgrid", "shaded": 32, "shaded2": 60}]),
+        S(["Shade 4 squares on one hundred square.", "Shade 4 columns on another."], ["Write 0.04 and 0.4 in a chart."], "“4% is 4 squares, 0.04. 0.4 is 4 columns, 40%.”",
+          [DG(4), DG(40)], ptools=[DG(4), DG(40)]),
+    ],
+    "exit": [
+        S(["Shade 30 squares and 7 squares on 2 hundred squares."], ["Write 0.3 and 0.07 in a chart."], "“30 out of 100 is 0.3. 7 out of 100 is 0.07.”",
+          [DG(30), DG(7)], ptools=[PV("0.30"), PV("0.07")]),
+        S(["Shade 0.6 (6 columns) and 60% (60 squares). Same?"], ["Write 0.05 as 5 hundredths: 5%."], "“Same form first.”", [DG(60), DG(5)], ptools=[DG(60), DG(5)]),
+    ],
+})
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we multiply 6 × 8.", steps=["Think 6 × 4 = 24.", "Double it: 48.", "Write 48."],
+        point="6 × 8 is 6 groups of 8; 2 groups of 6 × 4 give the same total.", ell="Frame: “6 times 8 is ___.”",
+        tier2="Use the multiplication chart: row 6, column 8.", watch="Writing 42 or 56. Response: “Count in 8s 6 times.”",
+        tools=[{"k": "multchart", "hit": [6, 8]}],
+        support=dict(concrete=["Make 6 rows of 8 counters.", "Count in 8s."], visual=["Draw a 6 by 8 array split after 4 columns: 24 + 24."],
+                     say="“6 groups of 8 make 48.”", tools=[{"k": "array", "rows": 6, "cols": 8, "split": 4, "showTotal": True}])),
+    _gd(intro="In this box we write 3 tenths as a percent.", steps=["1 tenth is 10 out of 100.", "3 tenths are 30 out of 100.", "Write 30%."],
+        point="Each tenth is 10 hundredths, so 3 tenths are 30 hundredths: 30%.", ell="Frame: “3 tenths is ___%.”",
+        tier2="Shade 3 columns of a hundred square and count.", watch="Writing 3%. Response: “How many squares in 3 columns?”",
+        tools=[DG(30)], support=dict(concrete=["Shade 3 columns of a hundred square.", "Count the squares: 30."], visual=["Draw a tenths bar over a 100% bar."],
+                                     say="“3 tenths cover 30 out of 100.”", tools=[DG(30), TB(3)])),
+    _gd(intro="In this box we add 460 + 350.", steps=["Hundreds: 400 + 300 = 700.", "Tens: 60 + 50 = 110.", "700 + 110 = 810."],
+        point="We add the same places; 11 tens exchange for 1 hundred and 1 ten.", ell="Frame: “460 + 350 = ___.”",
+        tier2="Build both with base 10 blocks.", watch="Writing 710 (no exchange). Response: “11 tens: exchange 10 tens.”",
+        tools=[{"k": "column", "op": "+", "a": 460, "b": 350}],
+        support=dict(concrete=["Build 460 and 350 with base 10 blocks.", "Put the rods together: 11 tens. Exchange 10 tens for 1 hundred."],
+                     visual=["Number line: 460 + 300 = 760, + 50 = 810."], say="“10 tens make 1 hundred.”",
+                     tools=[{"k": "numberline", "from": 450, "to": 850, "step": 50, "marks": [460, 810], "jumps": [[460, 760, "+ 300"], [760, 810, "+ 50"]]}])),
+    _gd(intro="In this box we multiply 34 × 3.", steps=["Partition 34: 30 and 4.", "30 × 3 = 90. 4 × 3 = 12.", "90 + 12 = 102."],
+        point="We multiply each part of 34 by 3, then add the parts.", ell="Frame: “34 × 3 = ___.”",
+        tier2="Build 3 groups of 34 with base 10 blocks.", watch="Writing 92 (lost the exchange). Response: “12 ones: exchange 10 ones.”",
+        tools=[{"k": "column", "op": "x", "a": 34, "b": 3}],
+        support=dict(concrete=["Make 3 groups of 34 with rods and cubes.", "Rods: 9 tens. Cubes: 12 ones. Exchange 10 ones."],
+                     visual=["Area model: 30 and 4 by 3."], say="“3 groups of 30 and 3 groups of 4 make 102.”",
+                     tools=[{"k": "column", "op": "x", "a": 34, "b": 3}])),
+]

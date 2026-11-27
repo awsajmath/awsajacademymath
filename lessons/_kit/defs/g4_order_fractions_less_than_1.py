@@ -41,14 +41,14 @@ L = dict(
     warm4=[
         dict(q='<p class="big">6 × 9 =</p>', a="54", slide="6 × 9 = ___", strand="Multiply", when="fluency", calc=True),
         dict(q=f'Complete.<div class="vis">{xeq([(1, 4), "=", (None, 12)], fs=40)}</div>', a="3/12", slide="1/4 = ___/12", strand="Fractions", when="last week"),
-        dict(q='Find the change. Pay QR 5 for a pen that costs QR 2.75.<p class="big">QR <span class="box"></span></p>', a="QR 2.25",
-             slide="Pay QR 5 for a pen that costs QR 2.75. Find the change.", strand="Money", when="last month"),
-        dict(q='<p class="big">9,040 − 5,186 =</p>', a="3,854", slide="9,040 − 5,186 = ___", strand="Subtract", when="last term", calc=True),
+        dict(q='Find the change. Pay QR 20 for a pen that costs QR 13.<p class="big">QR <span class="box"></span></p>', a="QR 7",
+             slide="Pay QR 20 for a pen that costs QR 13. Find the change.", strand="Money", when="last month"),
+        dict(q='<p class="big">904 − 518 =</p>', a="386", slide="904 − 518 = ___", strand="Subtract", when="last term", calc=True),
     ],
     prereq=[
-        dict(q=f'Which is greater?{choices(["3/12", "9/12"])}', a="9/12", slide="Which is greater: 3/12 or 9/12?"),
+        dict(q=f'Circle the greater fraction.{choices(["3/12", "9/12"])}', a="9/12", slide="Circle the greater fraction: 3/12 or 9/12."),
         dict(q=f'Complete. {xeq([(1, 5), "=", (None, 20)], fs=26)}', a="4/20", slide="1/5 = ___/20"),
-        dict(q=f'Ascending order starts with the …{choices(["smallest", "greatest"])}', a="smallest", slide="Ascending order starts with the smallest or the greatest?"),
+        dict(q=f'Circle. Ascending order starts with the …{choices(["smallest", "greatest"])}', a="smallest", slide="Circle. Ascending order starts with the smallest or the greatest?"),
     ],
     intro=dict(
         vocab=[("order", "put in a line by size"), ("ascending", "smallest → greatest"), ("descending", "greatest → smallest")],
@@ -62,7 +62,7 @@ L = dict(
              svg=row(nline(9, w=480, fs=30, labels="ends"), order_row(4, fs=44), gap=50),
              work="", a="1/9, 3/9, 5/9, 8/9",
              notes="DO: Say 'Ascending: smallest first.' Mark each ninth on the line: 1, 3, 5, 8 jumps from 0. SAY: 'Same denominator, so the fractions are in the order of the numerators.' Read the line from left to right and write 1/9 < 3/9 < 5/9 < 8/9."),
-        dict(prompt="Order 5/9, 5/7, 5/12. Start with the greatest.", svg=bars3([(5, 7), (5, 9), (5, 12)]), work=frame(3, "&gt;"),
+        dict(prompt="Order 5/9, 5/7, 5/12. Start with the greatest.", svg=col(bars3([(5, 7), (5, 9), (5, 12)]), order_row(3, sym=">", asc=False, fs=40), gap=8), work="",
              a="5/7, 5/9, 5/12",
              notes="THINK ALOUD: 'Same numerator: 5 parts each. Which parts are biggest? Sevenths.' Trace the shaded lengths. 'The smaller the denominator, the greater the fraction.' Write 5/7 > 5/9 > 5/12."),
         dict(prompt="Make the denominators the same. Order 3/10, 1/5, 3/4. Start with the smallest.",
@@ -79,8 +79,9 @@ L = dict(
              a="3/5, 3/8, 3/10",
              notes="ASK: 'What is the same?' (The numerators.) 'Which has the biggest parts?' (Fifths.) Choral: 'Same numerator, the greater denominator is smaller.'"),
         dict(prompt="Use the bars. Order 7/12, 5/6, 3/4. Start with the greatest.",
-             svg=col(bars3([(7, 12), (5, 6), (3, 4)]), row(xeq([(5, 6), "=", (None, 12)], fs=36), xeq([(3, 4), "=", (None, 12)], fs=36), gap=40), gap=8),
-             work=frame(3, "&gt;"),
+             svg=col(bars3([(7, 12), (5, 6), (3, 4)]), row(xeq([(5, 6), "=", (None, 12)], fs=36), xeq([(3, 4), "=", (None, 12)], fs=36), gap=40),
+                     order_row(3, sym=">", asc=False, fs=36), gap=8),
+             work="",
              a="5/6 = 10/12, 3/4 = 9/12, so 5/6, 3/4, 7/12",
              notes="ASK: '6 × what = 12? 4 × what = 12?' Partner A converts 5/6, partner B converts 3/4. 'Now 10, 9, 7 twelfths, greatest first.' Check with the bars."),
         dict(prompt="Omar orders the fractions, greatest first. Find Omar's mistake.",
@@ -91,7 +92,7 @@ L = dict(
     youdo=[
         dict(stars=1, prompt="Circle 3/8, 7/8 and 5/8 on the line. Write them in ascending order.", svg=col(nline(8, w=520, fs=32), order_row(3, fs=44), gap=6),
              a="3/8, 5/8, 7/8"),
-        dict(stars=1, prompt="Shade the bars. Write the fractions in order, smallest first.", svg=bars3([(2, 5), (2, 3), (2, 7)], write=True), work=frame(3),
+        dict(stars=1, prompt="Shade the bars. Write the fractions in order, smallest first.", svg=col(bars3([(2, 5), (2, 3), (2, 7)], write=True), order_row(3, fs=40), gap=8), work="",
              a="2/7, 2/5, 2/3"),
         dict(stars=1, prompt="Write the fractions in ascending order.", svg=order([(4, 9), (1, 9), (7, 9), (2, 9)]),
              a="1/9, 2/9, 4/9, 7/9"),
@@ -217,3 +218,124 @@ for p, g in zip(L["exit"], [
     _gd(intro="Write the fractions in descending order.", point="Descending: 20/24, 8/24, 6/24, 5/24, so 10/12, 2/6, 1/4, 5/24.", ell="Point to the caption: greatest first.", tier2="Give 24 as the common denominator.",
         watch="Writing the order ascending. “Descending: greatest first.”", reveals="Orders unlike fractions in the right direction. Students who mix up the direction need tomorrow's pre-teach."),
 ]): p["guide"] = g
+
+# ---- 27 Nov QA (qw5 b05): visual / concrete support cards, warm-up notes and pre-loaded tools
+
+
+
+def S(concrete, visual, say, tools, ideas=None, ptools=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas:
+        d["ideas"] = ideas
+    return (d, ptools)
+
+
+def _sup(L, d):
+    """append the support card to each (plain html) note; ptools adds a tools row on top of a note that had none."""
+    for sec, lst in d.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, (s, pt) in zip(L[sec], lst):
+            g = p["guide"]
+            if pt is not None:
+                g = _gd(tools=pt) + g
+            p["guide"] = g + _gd(support=s)
+
+FL = lambda dens, marks, **k: {"k": "fractionlines", "dens": dens, "marks": marks, **k}
+FB = lambda den, sh: {"k": "fractionbar", "den": den, "shaded": sh}
+NLf = lambda den, marks: {"k": "numberline", "from": 0, "to": 1, "den": den, "marks": marks}
+_sup(L, {
+    "prereq": [
+        S(["Fold 2 strips into 12 equal parts.", "Color 3 parts on one, 9 on the other.", "Which strip has more colored?"],
+          ["Draw 2 twelfths bars. Shade 3 and 9."], "“Same size parts. 9 parts are more than 3 parts.”", [FB(12, 3), FB(12, 9)], ptools=[FB(12, 3), FB(12, 9)]),
+        S(["Take a fifths strip. Cut each fifth into 4 equal parts.", "Count the small parts in 1 fifth: 4."],
+          ["Draw a fifths bar and a twentieths bar, the same length.", "1 fifth lines up with 4 twentieths."], "“Each fifth is 4 twentieths.”",
+          [FL([5, 20], ["1/5", "4/20"])], ptools=[FL([5, 20], ["1/5"])]),
+        S(["Put 3 number cards on the table: 1, 5, 9.", "Line them up starting with the smallest."], ["Draw stairs going up: small step first."],
+          "“Ascending goes up, like stairs: smallest first.”", [{"k": "numcards", "from": 1, "to": 9, "order": "shuffle"}],
+          ptools=[NLf(9, ["1/9", "5/9", "8/9"])]),
+    ],
+    "ido": [
+        S(["Use a ninths strip.", "Put a counter on 1, 3, 5 and 8 ninths.", "Read the counters from left to right."],
+          ["Draw a 0 to 1 line in ninths. Mark the 4 fractions."], "“Same size parts, so more parts is greater.”",
+          [NLf(9, ["1/9", "3/9", "5/9", "8/9"])], ptools=[NLf(9, ["1/9", "3/9", "5/9", "8/9"])]),
+        S(["Take sevenths, ninths and twelfths strips the same length.", "Color 5 parts on each.", "Line up the left ends. Which colored part is longest?"],
+          ["Draw the 3 bars one under the other. Shade 5 parts of each."], "“Sevenths are bigger parts, so 5 sevenths is the most.”",
+          [FB(7, 5), FB(9, 5), FB(12, 5)], ptools=[FL([7, 9, 12], ["5/7", "5/9", "5/12"])]),
+        S(["Take tenths, fifths and quarters strips.", "Cut each into twentieths: 2, 4 and 5 small parts each.", "Count the twentieths in each fraction: 6, 4, 15."],
+          ["Draw a 0 to 1 line in twentieths. Mark 4, 6 and 15 twentieths."], "“Same size parts, then we can order them.”",
+          [FL([4, 5, 10, 20], ["3/10", "1/5", "3/4"])], ptools=[FL([5, 10, 4], ["3/10", "1/5", "3/4"])]),
+    ],
+    "wedo": [
+        S(["Put counters on 2, 5 and 7 eighths of an eighths strip.", "Read them left to right."], ["Mark the 3 points on the line. Left is smaller."],
+          "“Same denominator: order the numerators.”", [NLf(8, ["2/8", "5/8", "7/8"])], ptools=[NLf(8, ["2/8", "5/8", "7/8"])]),
+        S(["Take fifths, eighths and tenths strips.", "Color 3 parts on each.", "Line them up. Which is longest?"],
+          ["Draw the 3 bars. Shade 3 parts of each."], "“Same numerator: the biggest parts make the greatest fraction.”",
+          [FB(5, 3), FB(8, 3), FB(10, 3)], ptools=[FL([5, 8, 10], ["3/5", "3/8", "3/10"])]),
+        S(["Use twelfths strips.", "Cover 5 sixths with twelfths: 10. Cover 3 quarters: 9.", "Compare 10, 9 and 7 twelfths."],
+          ["Shade the bars. Line up the ends of the shading."], "“The longest shaded bar is the greatest.”",
+          [FL([12, 6, 4], ["7/12", "5/6", "3/4"])], ptools=[FL([12, 6, 4], ["7/12", "5/6", "3/4"])]),
+        S(["Take tenths, fifths and halves strips.", "Color 1 tenth, 2 fifths and 1 half.", "Line them up. Is 1 tenth the longest?"],
+          ["Draw a 0 to 1 line in tenths. Mark 1, 4 and 5 tenths."], "“Omar looked at the 10. Make them all tenths and look at the size.”",
+          [FL([10, 5, 2], ["1/10", "2/5", "1/2"])], ptools=[FL([10, 5, 2], ["1/10", "2/5", "1/2"])]),
+    ],
+    "youdo": [
+        S(["Put counters on 3, 5 and 7 eighths of an eighths strip.", "Read them left to right."], ["Circle the 3 points on the line."],
+          "“Left is smaller.”", [NLf(8, ["3/8", "5/8", "7/8"])], ptools=[NLf(8, ["3/8", "5/8", "7/8"])]),
+        S(["Take fifths, thirds and sevenths strips.", "Color 2 parts on each.", "Line them up from the shortest."],
+          ["Shade 2 parts of each bar. Compare the shaded lengths."], "“Sevenths are the smallest parts, so 2 sevenths is smallest.”",
+          [FB(5, 2), FB(3, 2), FB(7, 2)], ptools=[FL([7, 5, 3], ["2/7", "2/5", "2/3"])]),
+        S(["Write 1, 2, 4 and 7 ninths on cards.", "Slide the cards into order by the numerator."], ["Mark the 4 points on a ninths line."],
+          "“Same denominator: order the numerators.”", [NLf(9, ["1/9", "2/9", "4/9", "7/9"])], ptools=[NLf(9, ["1/9", "2/9", "4/9", "7/9"])]),
+        S(["Take fifths, sevenths, ninths and elevenths strips.", "Color 4 parts on each.", "Line them up from the longest."],
+          ["Draw the 4 bars. Shade 4 parts. Greatest first."], "“Bigger parts make a greater fraction.”",
+          [FL([5, 7, 9, 11], ["4/5", "4/7", "4/9", "4/11"])], ptools=[FL([5, 7, 9, 11], ["4/5", "4/7", "4/9", "4/11"])]),
+        S(["Use twelfths strips under thirds, sixths and quarters strips.", "Count the twelfths: 8, 10, 3 and 7."],
+          ["Mark 3, 7, 8, 10 twelfths on a 0 to 1 line."], "“All twelfths, so order 3, 7, 8, 10.”",
+          [FL([12, 3, 6, 4], ["1/4", "7/12", "2/3", "5/6"])], ptools=[FL([12, 3, 6, 4], ["1/4", "7/12", "2/3", "5/6"])]),
+        S(["Use sixteenths strips under quarters, eighths and halves.", "Count the sixteenths: 12, 10, 8 and 13."],
+          ["Mark the 4 fractions on a sixteenths line. Greatest first."], "“All sixteenths, so order 13, 12, 10, 8.”",
+          [FL([16, 4, 8, 2], ["13/16", "3/4", "5/8", "1/2"])], ptools=[FL([16, 4, 8, 2], ["13/16", "3/4", "5/8", "1/2"])]),
+        S(["Use a fifteenths strip. 3 fifths covers 9 fifteenths.", "Put counters on 10, 11, 12, 13 fifteenths.", "Check each is less than 9 tenths."],
+          ["Fraction lines for fifths, tenths and fifteenths. Mark 3 fifths and 9 tenths."], "“The answers sit between the two marks.”",
+          [FL([5, 10, 15], ["3/5", "9/10"])], ptools=[FL([5, 10, 15], ["3/5", "9/10"])]),
+        S(["Take strips cut into 5, 6, 7, 8, 9 and 10 parts.", "Color 4 parts on each.", "Which lie between 4 tenths and 4 fifths?"],
+          ["Draw the bars for 4 sixths to 4 ninths. Compare with 4 tenths and 4 fifths."], "“Same numerator: denominators between 5 and 10 fit.”",
+          [FL([5, 6, 7, 8, 9], ["4/5"]), FB(10, 4)], ptools=[FL([5, 7, 10], ["4/5", "4/7", "4/10"])]),
+    ],
+    "exit": [
+        S(["Use tenths strips under fifths and halves.", "Count tenths: 8, 5, 4, 7."], ["Mark 4, 5, 7, 8 tenths on a line."],
+          "“All tenths, then order.”", [FL([10, 5, 2], ["4/5", "1/2", "2/5", "7/10"])], ptools=[FL([10, 5, 2], ["4/5", "1/2", "2/5", "7/10"])]),
+        S(["Use twenty-fourths: 1 quarter = 6, 2 sixths = 8, 10 twelfths = 20.", "Order 20, 8, 6, 5 twenty-fourths."],
+          ["Draw the bars for quarters, sixths and twelfths, the same length."], "“Greatest first: 20 twenty-fourths.”",
+          [FL([4, 6, 12], ["1/4", "2/6", "10/12"])], ptools=[FL([4, 6, 12], ["1/4", "2/6", "10/12"])]),
+    ],
+})
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we multiply 6 × 9.", steps=["Think 6 × 10 = 60.", "Take away 1 group of 6.", "Write 54."],
+        point="6 × 9 is 6 groups of 9, which is 6 less than 6 groups of 10.", ell="Frame: “6 times 9 is ___.”",
+        tier2="Use the multiplication chart: row 6, column 9.", watch="Writing 56 or 45. Response: “Count in 9s 6 times.”",
+        tools=[{"k": "multchart", "hit": [6, 9]}],
+        support=dict(concrete=["Make 6 rows of 9 counters.", "Count in 9s."], visual=["Draw a 6 by 10 array. Cross out 1 column: 60 − 6 = 54."],
+                     say="“6 groups of 9 make 54.”", tools=[{"k": "array", "rows": 6, "cols": 9, "showTotal": True}])),
+    _gd(intro="In this box we make an equivalent fraction.", steps=["4 × 3 = 12.", "So 1 × 3 = 3.", "Write 3 twelfths."],
+        point="Each quarter splits into 3 twelfths, so 1 quarter is 3 twelfths.", ell="Frame: “1 quarter is ___ twelfths.”",
+        tier2="Lay a quarters strip over a twelfths strip.", watch="Writing 9 (adding 8). Response: “Multiply the top and the bottom by 3.”",
+        tools=[FL([4, 12], ["1/4"])],
+        support=dict(concrete=["Lay a quarters strip over a twelfths strip.", "Count the twelfths under 1 quarter."],
+                     visual=["Draw a bar in 4 parts. Split each part into 3."], say="“1 quarter is the same as 3 twelfths.”", tools=[FL([4, 12], ["1/4", "3/12"])])),
+    _gd(intro="In this box we find the change.", steps=["Count on from QR 13 to QR 20.", "13 + 7 = 20.", "Write QR 7."],
+        point="Change is the difference between what we pay and the price: 20 − 13 = 7.", ell="Frame: “The change is QR ___.”",
+        tier2="Count on with play money from QR 13.", watch="Writing QR 33 (added). Response: “Do we get more or less back?”",
+        tools=[{"k": "coins", "bills": [10, 10], "price": "QR 13"}],
+        support=dict(concrete=["Pay with two QR 10 notes.", "Count on from QR 13 with QR 1 notes to QR 20."],
+                     visual=["Number line 13 to 20. Jump 7."], say="“From 13 to 20 is 7.”",
+                     tools=[{"k": "numberline", "from": 10, "to": 20, "marks": [13, 20], "jumps": [[13, 20, "+ 7"]]}])),
+    _gd(intro="In this box we subtract 904 − 518.", steps=["Ones: 4 − 8: exchange 1 ten. The tens are 0, so exchange 1 hundred first.", "14 − 8 = 6. 9 − 1 = 8 tens. 8 − 5 = 3 hundreds.", "Write 386."],
+        point="We exchange so each column has enough; 904 stays the same value.", ell="Frame: “904 − 518 = ___.”",
+        tier2="Build 904 with base 10 blocks and exchange.", watch="Writing 414 (took the small digit from the big one). Response: “Can we take 8 from 4? Exchange.”",
+        tools=[{"k": "column", "op": "-", "a": 904, "b": 518}],
+        support=dict(concrete=["Build 904 with base 10 blocks.", "Exchange 1 hundred for 10 tens, then 1 ten for 10 ones.", "Take away 518."],
+                     visual=["Number line: 518 + 2 = 520, + 384 = 904. 2 + 384 = 386."], say="“We exchange so each column has enough.”",
+                     tools=[{"k": "column", "op": "-", "a": 904, "b": 518}])),
+]

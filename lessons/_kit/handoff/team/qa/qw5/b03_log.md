@@ -22,3 +22,42 @@
 - [tools] no problem had tools -> fraction bars / fraction lines / multiplication chart / number lines in sixths and eighths, pre-loaded, on all 20 problems
 - [support] support cards on 20 problems + 4 warm4_guides (column 732 − 458, equal groups 5 × 6, fraction lines 1/3 vs 1/5, 29 counters/array)
 - answers recomputed (274, 30, 1/3, yes; 1/4 + 1/7, 1/6, yes; 2/8, 2/6, 3/6; 2/12, 3/9, 4/20, 5/25; 4/16, 2/10, 4/8, 4/28, 6/24 + 3/27, 1/3 family, Tiny added (3/15), 2/16 5/40 10/80; 3/12, 4/12): correct.
+
+## G4_Estimate_angles
+- [picture-mismatch] I Do 2 "The line cuts the right angle in half. Estimate angle a.": picture was a lone 45° angle (no right angle, no line) -> new picture: right angle (square mark) with the halving line, angle a marked
+- [layout-fill] You Do ★★ 6 (Extra Practice 1): 4 angles in one row, tiny -> 2 rows of 2 (STACK), bigger
+- [repeat] warm4 box 2 "angles around a point 360° − 300°" (same CCSS cluster 4.MD.C as today) -> "Circle the fraction equal to 1/2: 2/6, 3/6, 4/6" (Fractions)
+- [practice-level] warm4 box 4 "1,000 − 375" (G4 4-digit) -> "800 − 375 = 425" (G3); box 3 perimeter (measurement domain, same domain) -> "Round 682 to the nearest 100" (700); guide rotate + warm tier2 line updated
+- [tools] exit 1 and 2 had no tools -> angle tool 140° / 30° (degrees hidden)
+- [support] support cards on 20 problems + 4 warm4_guides (multchart col 7, fraction lines 2/6, number line 600 to 700 with 682, column 800 − 375); angle tools preloaded with each angle and its benchmark
+- answers recomputed (63, 3/6, 700, 425; obtuse, 45, 135; 70, 45, 135; 165, 100, False, 260; 40, 120, 10, 80, 150, A and C, 170 drawing, more / 120; 140, 30): correct.
+
+## G4_Estimate_area
+- [repeat] You Do ★ 3 used the same shape (B_W3) and nearly the same choices as We Do 3 -> new shape (about 12 cm²; choices 4 / 12 / 20)
+- [repeat] You Do ★★ 4 used the same shape as I Do 3 (B_Y4) -> new shape (about 30 cm²)
+- [practice-level] warm4 box 2 "0.6 + 0.3" (decimal addition, above G3) -> "456 + 278 = 734" (G3)
+- [repeat] warm4 box 3 perimeter (same CCSS cluster 4.MD.A.3 as today) -> "Round 347 to the nearest 10" (350); rotate + warm tier2 updated
+- [wording-sped-ell] check B "2 half squares make how many whole squares?" -> "Complete." (sentence frame below)
+- [support] support cards on 19 problems + 4 warm4_guides (array 7 × 8 split, column 456 + 278, number line 340 to 350 with 347, fraction lines 2/3 = 4/6); grid tools sized to each shape's grid
+- answers recomputed from the drawings (17, 8, 2,700 m²; 20, Tiny no (12), 10; 10, 4 and a half, 12, 30, A 12 / B 20, T F T, 1,400 m²; 11, 2,300 m²): correct; whole/half counts of both triangles checked by hand.
+
+## G4_Estimate_volume
+- [practice-level] warm4 box 3 "Write 0.75 as a percentage" (percent, above G4) -> "Round 463 to the nearest 10" (460)
+- [repeat] warm4 boxes 1 and 4 both Multiply (6 × 8, 24 × 6) -> box 4 "605 − 248 = 357" (Subtraction, G3); rotate + warm tier2 updated
+- [tools] check B, check C, We Do 3, You Do 5, You Do 7, exit 1 and 2 had no tools; I Do 2 / You Do 2 had a bare multchart -> volume explorer, benchmark 10 × 10 layers, jug 1,000 ml, bar model 4 × 250, multchart with the column, 3D shapes, all pre-loaded
+- [support] support cards on 20 problems + 4 warm4_guides (multchart 6 × 8, coordinate grid (4, 2) -> (4, 5), number line 460 to 470, column 605 − 248)
+- answers recomputed (48, (4, 5), 460, 357; 6, 24, 25; 24, 56, C; 112, greater, 2,000, False; 30, 30, C, 108, 500, A (18 > 16), 3,000, gaps/about; 24, greater): correct.
+
+## G4_Extend_growing_shape_patterns
+- [practice-level] warm4 box 2 "34 × 20 = 680" (G4 multiply by a multiple of 10; also a 2nd multiplication box after "9 × 6") -> "Write the time 25 minutes after 6:30" (6:55, Time); warm tier2 updated
+- [wording-sped-ell] check A "How many squares?" -> "Count the squares."; check B "What comes next?" -> "Write the next number."; check C "Circle, triangle, …" (no verb) -> "Circle the next shape: …"
+- [layout-fill] I Do 2/3, We Do 2, You Do 4/6/8 step pictures small -> square size raised (s 16-20 -> 20-28); We Do 1/2 and You Do 3 stay small (picture + table in a half-width cell, width-limited) -> not fully fixed: making them wide would break the 5-page cap
+- [support] support cards on 20 problems + 4 warm4_guides (multchart 9 × 6, clock 6:30 to 6:55, fraction lines 2/3 vs 2/9, pvchart 40,075); existing rule-table / number line / grid tools already pre-loaded per problem
+- answers recomputed (54, 6:55, 2/9, 40,075; 5, 11, circle; 9, 8 and 10, 17; 5, 10, 17 and 21, Tiny no (20); 7, T F T, 16, 9 12 15, 13, 13, step 7, 15; 11, 11): correct.
+
+## G4_Factors
+- [practice-level] warm4 box 3 "4,136 − 2,578" (G4 4-digit) -> "736 − 258 = 478" (G3)
+- [wording-sped-ell] check C "Does 18 ÷ 4 have a remainder?" and We Do 2 "Is 6 a factor of 42?" had no command verb -> "... Circle." / "... Circle. Complete."
+- [tools] no problem had tools -> arrays with each factor pair, counters with the number, multiplication chart columns (with hit), equal groups with remainder (18 ÷ 4, 32 ÷ 5), 100 square 31 to 40 on all 20 problems
+- [support] support cards on 20 problems (counters into equal rows -> factor pairs; arrays -> rainbow) + 4 warm4_guides (multchart 9 × 6, pvchart 47 -> 470, column 736 − 258, coins 0.50 0.25 0.10 0.10)
+- answers recomputed (54, 470, 478, QR 0.95; 27, 2 × 7, yes 4 r 2; 1 3 7 21, 1 2 4 7 14 28, 9 factors of 36; 1 2 11 22, 6 × 7, 1 3 5 9 15 45, Mo no (1, 3, 9); 3 × 5, 1 2 13 26, 1 5 7 35, 1 2 5 10 25 50, 7 × 8, T F T, 31/37, 42/84; 54's 8 factors, 17 has 1 and 17): correct.

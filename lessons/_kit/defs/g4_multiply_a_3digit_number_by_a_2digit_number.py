@@ -54,7 +54,7 @@ L = dict(
     ],
     wedo=[
         dict(prompt="Find 214 × 32. Complete the column method.", svg=LM(214, 32, "???", "????", "????"), work="", a="428; 6,420; 6,848"),
-        dict(prompt="True or False? Circle.", work=big("516 × 42 = (516 × 2) + (516 × 40)") + TF, a="True: the ones row plus the tens row."),
+        dict(prompt="Circle True or False.", work=big("516 × 42 = (516 × 2) + (516 × 40)") + TF, a="True: the ones row plus the tens row."),
         dict(prompt="Brett says: “132 × 21 = 396.” Circle True or False. Find the answer.", work=TF + fr("132 × 21 = {B}"),
              a="False. Brett forgot the 0: 132 + 2,640 = 2,772."),
     ],
@@ -62,10 +62,10 @@ L = dict(
         dict(stars=1, prompt="Find 112 × 23. Complete the column method.", svg=LM(112, 23, "???", "????", "????"), work="", a="336; 2,240; 2,576"),
         dict(stars=1, prompt="Find 243 × 12. Complete the column method.", svg=LM(243, 12, "???", "????", "????"), work="", a="486; 2,430; 2,916"),
         dict(stars=1, prompt="Find the answer.", work=big("321 × 13 ="), calc=True, a="4,173"),
-        dict(stars=2, prompt="Which is the best estimate for 181 × 24? Circle.", work=mc(["400", "4,000", "40,000", "400,000"]), a="b) 4,000 (200 × 20)"),
+        dict(stars=2, prompt="Circle the best estimate for 181 × 24.", work=mc(["400", "4,000", "40,000", "400,000"]), a="b) 4,000 (200 × 20)"),
         dict(stars=2, prompt="Write &lt;, &gt; or =.", work=fr("181 × 24 {B} 112 × 63"), a="&lt; (4,344 &lt; 7,056)"),
         dict(stars=2, prompt="A field is 128 m long and 73 m wide. Find the area.", work=fr("{B} square meters"), a="9,344 square meters", multistep=True),
-        dict(stars=3, prompt="A trip costs QR 125 for each pupil. 24 pupils go. The school pays QR 1,000. The parents pay the rest. How much do the parents pay?",
+        dict(stars=3, prompt="A trip costs QR 125 for each student. 24 students go. The school pays QR 1,000. The parents pay the rest. Find how much the parents pay.",
              work=frs("125 × 24 = QR {B}", "QR {B} − QR 1,000 = QR {B}"), a="QR 3,000; QR 2,000", multistep=True),
         dict(stars=3, prompt="Explain why we write a 0 in the tens row of 345 × 23.", work=frs("345 × 2 = {B}", "345 × 20 = {B}"),
              a="690; 6,900. We multiply by 2 TENS, so the answer is tens: the 0 holds the ones place.", multistep=True),
@@ -172,3 +172,82 @@ attach(L, {
           "Writing 642. Note it.", reveals="The method on grid paper."),
     ],
 })
+
+
+# ---- 26 Nov: visual / concrete support card on every problem, warm-up wording + tools (def-only)
+from lessons import _gd as _gd0
+
+
+def SUP(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def add_support(L, d):
+    for sec, lst in d.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, s in zip(L[sec], lst):
+            g = p.get("guide", "")
+            if "gsupport" not in g:
+                p["guide"] = g + _gd0(support=s)
+
+
+_C5 = ["TTh", "Th", "H", "T", "O"]
+
+
+def LMS(a, b):
+    """support card for long multiplication a × b (b 2-digit), with the problem's own rows."""
+    t, o = b // 10, b % 10
+    p1, p2 = a * o, a * t * 10
+    return SUP([f"Build {a} with base 10 or place value counters.", f"Make {o} copies: the ones row, {p1:,}.",
+                f"Make {t} copies, then make every piece 10 times bigger: the tens row, {p2:,}.", f"Put both rows together: {a * b:,}."],
+               [f"Draw an area model: {a} on top, {t * 10} and {o} at the side.", f"{a} × {o} = {p1:,}; {a} × {t * 10} = {p2:,}.", f"Add: {p1:,} + {p2:,} = {a * b:,}."],
+               f"“{b} is {t} tens and {o} ones. The tens row is worth tens, so the ones place holds a 0.”",
+               [COL_T("×", str(a), str(b)), PV_T(p2, _C5)])
+
+
+add_support(L, {
+    "prereq": [
+        SUP(["Build 123 three times with base 10.", "Count: 3 flats, 6 rods, 9 cubes: 369."], ["Area model: 100, 20 and 3 on top, 3 at the side.", "300 + 60 + 9 = 369."], "“3 groups of 123.”", [COL_T("×", "123", "3"), PV_T(369, ["H", "T", "O"])]),
+        SUP(["Make 12 × 4 = 48 with cubes.", "Swap every cube for a rod (a ten): 48 tens = 480."], ["Draw 48 on a place value chart.", "Arrows: each digit moves 1 place left."], "“12 × 4 tens is 48 tens.”", [PV_T(480, ["H", "T", "O"]), MC_T(4)]),
+        SUP(["Build 369 and 2,460 with place value counters.", "Join the columns; exchange 10 ones for 1 ten.", "Count: 2,829."], ["Draw a number line from 2,460.", "Jump +300, +60, +9: 2,829."], "“Ones with ones, tens with tens.”", [COL_T("+", "369", "2460"), PV_T(2829, ["Th", "H", "T", "O"])]),
+    ],
+    "ido": [LMS(123, 23), LMS(326, 32)],
+    "wedo": [LMS(214, 32),
+             SUP(["Build 516 × 42 as 2 groups of 516 and 40 groups of 516 (4 tens of groups).", "The 2 parts are the 2 rows."], ["Draw an area model: 516 on top, 40 and 2 at the side.", "Label the parts 516 × 40 and 516 × 2."],
+                 "“42 is 40 and 2, so the 2 rows are × 2 and × 40.”", [COL_T("×", "516", "42")]),
+             SUP(["Build 132 once: the ones row (132).", "Build 132 twice and make it 10 times bigger: 2,640.", "Together: 2,772, not 396."], ["Draw the area model: 132 by 20 and 1.", "Estimate: 100 × 20 = 2,000. 396 is far too small."],
+                 "“Brett did 2 × 132, but the 2 is 2 tens.”", [COL_T("×", "132", "21"), PV_T(2640, _C5)])],
+    "youdo": [LMS(112, 23), LMS(243, 12), LMS(321, 13),
+              SUP(["Find 181 on a number line: near 200. 24 is near 20.", "2 × 2 = 4, so 2 hundreds × 2 tens = 4 thousands."], ["Draw a rectangle 200 by 20.", "Its area: 4,000."], "“Round each number, then multiply.”",
+                  [{"k": "numberline", "from": 100, "to": 200, "step": 10, "labels": "ends", "marks": [181]}, MC_T(2)]),
+              SUP(["Work out 181 × 24 and 112 × 63 on grid paper.", "Build both answers on place value charts.", "Compare the thousands: 4 &lt; 7."], ["Estimate: 200 × 20 = 4,000 and 100 × 60 = 6,000.", "Mark 4,344 and 7,056 on a number line."],
+                  "“Find both products, then compare.”", [COL_T("×", "181", "24"), COL_T("×", "112", "63")]),
+              SUP(["Draw the field on squared paper as a rectangle 128 by 73 (1 square = 1 m, or a smaller sketch).", "Split it: 128 by 70 and 128 by 3.", "8,960 + 384 = 9,344."], ["Area model: 128 on top, 70 and 3 at the side.", "Add the 2 parts."],
+                  "“Area is length × width: the squares that cover the field.”", [COL_T("×", "128", "73"), GRID_T(13, 8)]),
+              SUP(["Count out QR 125 for each of 24 students with play notes: QR 3,000.", "Take away the school's QR 1,000.", "QR 2,000 is left for the parents."], ["Draw a bar of 3,000.", "Split it into 1,000 (school) and ? (parents)."],
+                  "“First the total cost, then the part the parents pay.”", [COL_T("×", "125", "24"), {"k": "barmodel", "mode": "partwhole", "whole": 3000, "parts": [1000, "?"], "unit": "QR"}]),
+              SUP(["Build 345 twice: 690.", "Make every counter 10 times bigger: 6,900.", "The ones column is empty: we write 0."], ["Draw 690 on a place value chart.", "Arrows: each digit moves 1 place left."],
+                  "“× 20 is × 2, then × 10. The digits move; the 0 holds the ones place.”", [PV_T(6900, ["Th", "H", "T", "O"])])],
+    "exit": [LMS(231, 13), LMS(214, 21)],
+})
+
+L["warm4_guides"] = [
+    _gd0(intro="In this box we multiply 8 × 7.", steps=["Find the 8 column on the multiplication chart.", "Read down to 7: 56.", "Write 56."],
+         point="8 × 7 is double 4 × 7: 28 and 28 make 56.", ell="Frame: “8 times 7 is ___.”", tier2="Use an array of 8 rows of 7.",
+         watch="Writing 54 or 63. Response: “4 × 7 = 28. Double it.”", tools=[{"k": "multchart", "col": 8, "hit": [7, 8]}],
+         support=SUP(["Make 8 rows of 7 counters.", "Split into 2 halves of 4 rows: 28 and 28."], ["Draw an 8 by 7 array split in half.", "28 + 28 = 56."], "“8 sevens is double 4 sevens.”", [{"k": "array", "rows": 8, "cols": 7, "split": 4, "showTotal": True}])),
+    _gd0(intro="In this box we recall how many inches are in 1 foot.", steps=["Look at a 1-foot ruler.", "Count the inches: 12.", "Write 12."],
+         point="A foot ruler is marked in inches; 12 inches fill 1 foot.", ell="Frame: “1 foot is ___ inches.”", tier2="Count the inch marks on a ruler.",
+         watch="Writing 10 or 100. Response: “Count the inches on the ruler.”", tools=[{"k": "convert", "pair": "ft-in", "rows": [1, 2, 3]}, {"k": "ruler", "unit": "in", "length": 12}],
+         support=SUP(["Hold a 12-inch ruler.", "Count the inch marks: 12."], ["Draw a 1-foot bar split into 12 inches."], "“12 inches make 1 foot.”", [{"k": "ruler", "unit": "in", "length": 12}])),
+    _gd0(intro="In this box we recall the angles on a straight line.", steps=["A straight line is a half turn.", "A half turn is 180°.", "Write 180."],
+         point="A full turn is 360°; a straight line is half a turn, so its angles add to 180°.", ell="Frame: “Angles on a straight line add to ___°.”", tier2="Open a paper fan flat.",
+         watch="Writing 90 or 360. Response: “Is a straight line a quarter turn or a half turn?”", tools=[{"k": "angle", "deg": 180}],
+         support=SUP(["Lay 2 rulers end to end in a straight line.", "Measure the angle with a protractor: 180°."], ["Draw a straight line with a ray from the middle.", "Write 2 angles that make 180°."], "“A straight line is half a turn: 180°.”", [{"k": "protractor", "deg": 180, "split": 60, "protractor": True}])),
+    _gd0(intro="In this box we find the perimeter of a square with 5 cm sides.", steps=["A square has 4 equal sides.", "5 + 5 + 5 + 5 = 20.", "Write 20."],
+         point="Perimeter is the distance all the way around; a square has 4 sides of 5 cm, so 4 × 5 = 20 cm.", ell="Frame: “The perimeter is ___ cm.”", tier2="Walk a finger round the square.",
+         watch="Writing 25 (area) or 10. Response: “Go all the way around: 4 sides.”", tools=[GRID_T(7, 7)],
+         support=SUP(["Make the square with 4 straws of 5 cm.", "Lay the straws in a line: 20 cm."], ["Draw it on 1 cm grid paper.", "Count the edge lengths round: 20."], "“All the way around.”", [GRID_T(7, 7)])),
+]

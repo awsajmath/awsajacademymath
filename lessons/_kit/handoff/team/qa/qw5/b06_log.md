@@ -8,3 +8,40 @@
 - [support] support cards on 20 problems (check, I Do, We Do, You Do, exit; Extra Practice items covered) + 4 warm-up notes (warm4_guides, also set on each warm4 box so the sheet view shows them); tools preloaded (counters/array per factor pair, hundred square windows, column ÷ for 126/175/777, multchart)
 - [tools] no problem had a Tools row -> every problem now has tools with its own numbers
 - answers recomputed: primes to 20, 51 to 80 (53, 59, 61, 67, 71, 73, 79), 17 and 23, Teddy 37, Kim 23, table rows: correct. No CCSS gaps listed. No slash fractions.
+
+## G4_Read_and_interpret_line_graphs
+- [unanswerable] heart rate graph (lines every 10) asked for 61, 77, 82, 102, 98 and the sunflower (lines every 5) for 72, 79; temperatures 26, 11 on a 5s scale: exact answers could not be read -> data on grid lines: heart 60, 70, 75, 85, 100, 110 ... 95 with a line every 5; sunflower 0, 15, 35, 60, 70, 80, 85; Doha 20, 20, 25, 30, 35, 35, London 5, 5, 10, 10, 15, 15. All answers, statements (week 5 to 6 grows 5 cm; Doha 35 °C in June; "both lines go up every month" now False), notes and exit (100 − 95 = 5) updated
+- [picture-mismatch] check C graph showed the dashed answer lines (gave 60 away) and was unreadable at check size -> simple 4-point graph, no read lines
+- [unanswerable] youdo[2] "fewest car sales" had no graph (it printed alone in Extra Practice) -> cars graph added
+- [omission] We Do 3 (Tiny) and We Do 4 (circle all that are true) were "slides only" (not on any paper) -> wide graphs made smaller; all items now on the sheet or Extra Practice
+- [layout-fill] You Do 1 graph bigger (k 7); half-width line graphs still print small (renderer caps their height) -> see Needs shared fix
+- [wording-sped-ell] Tiny / exit 2 "Explain." -> "Circle Yes or No. Explain why."; "Which month had the fewest...? Circle one." -> "Circle the month with the fewest car sales."; "In how many months ...?" -> "Count the months when ..."
+- [practice-level] warm4 box 1: 9,000 ÷ 2 -> 72 ÷ 8 = 9; box 3: 2,936 − 1,935 -> 642 − 318 = 324
+- [support] support cards on 19 problems + 4 warm-up notes (warm4_guides + each box's guide); [tools] generic ruler rows replaced: data table of each graph's values, compare bar models with both readings, number lines around the estimate, column method
+- answers recomputed: 1,500; about 80; 10; 20; No (70); a b d; 80; 3,000; Jan; 15; 3 months; F T F; about 75; 7,000; 5: correct. No CCSS gaps listed.
+
+## G4_Read_and_interpret_tables
+- [picture-mismatch] I Do 1 pool table showed Friday = 62, the answer to I Do 2 on the same page -> Friday hidden ("?") in I Do 1 too
+- [wording-sped-ell] 12 prompts began "How many ...?" / "Who won ...?" / "Which sport ...?" (no command verb) -> "Find how many ...", "Circle the winner ...", "Circle the most popular sport."; Tiny item "Explain." -> "Write the winner."
+- [spelling-style] check C note "carry 1 ten" (banned word) -> "Exchange 10 ones for 1 ten"
+- [practice-level] warm4 box 4: 4,302 − 1,275 -> 604 − 275 = 329
+- [tools] generic {"k": "grid"} / {"k": "column"} with no numbers, partwhole with no numbers, and "money" (not a tool key) -> data tables with each table's values (highlighted cells), compare / part-whole bar models with the problem's numbers, column method with the numbers, coins with QR 20
+- [support] support cards on 20 problems + 4 warm-up notes (warm4_guides + each box's guide)
+- answers recomputed (12, 18, 72, 37, 62, 8, Swimming 46, 58, Rami, 51, 17, Thursday, 16, 25, 4A and 4C, 5, QR 5, "more", 14, Rami): correct. No CCSS gaps listed.
+
+## G4_Read_and_interpret_timetables
+- [picture-mismatch] I Do 1 bus table ringed 13:03 (the answer) -> only the 12:30 start is ringed
+- [unanswerable] You Do ★★★ "Ali takes the 09:10 train ..." had no timetable (svg=None) and printed apart from any table -> train timetable added
+- [wording-sped-ell] 14 prompts were questions with no command verb ("When does it arrive ...?", "How long is the trip?", "Which is the latest bus ...?", "What lesson ...?") -> "Write the time it arrives ...", "Find how long the trip takes.", "Find the latest bus ...", "Write the lesson ..."; Tiny item "Explain." -> "Complete the sentence." (it has a sentence frame)
+- [tools] generic numberline / grid rows -> data table of each timetable, clock with start and end times (its time line counts on); [support] support cards on 21 problems + 4 warm-up notes (warm4_guides + each box's guide)
+- practice level: warm-up 7 × 6, perimeter, angle, 15:40 -> fine. Answers recomputed (60, 35, Break, 13:03, 14:20 / 14:35, 58, 08:30, 10:36, 1 h 6 min, False 4, 07:35, 07:05, 35, 07:12, 31, F/T, 1 h 21 min, 2, 14:20, 2 h 16 min): correct. No CCSS gaps listed.
+- [layout-fill] train timetables in half-width cells print small (renderer); left
+
+## G4_Read_and_plot_coordinates
+- [fraction-slash] warm4 box 2 "3/8 + 2/8 =" drawn in an SVG (eqs) with a slash -> replaced (see practice-level)
+- [practice-level] warm4 box 2: 3/8 + 2/8 (G4 skill) -> "1 whole = ___ eighths" (8); box 3: QR 2.50 + QR 1.25 (decimal money, G4) -> QR 25 + QR 50 = QR 75; box 4: round 4,567 to the nearest 100 -> round 567 (600); boxes are plain text now so the 4 boxes share a 2 x 2 grid (the SVG versions took full rows and squeezed the 8 × 7 calc cell to a FAIL)
+- [layout-fill] You Do ★★★ rectangle: tiny grid beside a big empty work grid -> wide cell, big plot grid, no work grid (plotting, not calculating)
+- [wording-sped-ell] check A "Where is the origin?" -> "Circle the origin."; Tiny item "Is Tiny right?" -> "+ Write Yes or No."
+- [tools] gridmap rows kept as problem tools were replaced by coordgrid with each problem's points (plot: true where students plot); [support] support cards on 20 problems + 4 warm-up notes (warm4_guides + each box's guide)
+- answers recomputed ((2, 4), A/(9, 4), (7, 4)/(9, 4), (2, 4)/(2, 8), D (2, 7), No (5, 4), A (1, 7) B (6, 9) C (8, 2), Q, (x, 5), (7, 8), D (1, 5), (2, 6), (6, 3)): correct. CCSS gap (label blank axes, 5.G.A.1) belongs to G5_The_first_quadrant; none listed for this id.
+- [layout-fill] half-width grids print small (renderer); left

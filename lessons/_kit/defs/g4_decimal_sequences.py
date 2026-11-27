@@ -21,12 +21,12 @@ L = dict(
         dict(q='<p class="big">9 × 7 =</p>', a="63", slide="9 × 7 = ___", strand="Multiply", when="fluency", calc=True),
         dict(q=f'Circle the multiple of 6.{choices(["26", "32", "42", "50"])}', a="42", slide="Circle the multiple of 6: 26, 32, 42, 50",
              strand="Multiples", when="last month"),
-        dict(q=f'Write &lt;, &gt; or =.<div class="vis">{wcompare((3, 4), (5, 8))}</div>', a="3/4 &gt; 5/8 (6/8 &gt; 5/8)",
-             slide="Write <, > or =: 3/4 ___ 5/8", strand="Fractions", when="last week"),
-        dict(q='<p class="big">5,280 ÷ 6 =</p>', a="880", slide="5,280 ÷ 6 = ___", strand="Divide", when="last term", calc=True),
+        dict(q=f'Write &lt;, &gt; or =.<div class="vis">{wcompare((3, 8), (5, 8))}</div>', a="3/8 &lt; 5/8",
+             slide="Write <, > or =: 3/8 ___ 5/8", strand="Fractions", when="last week"),
+        dict(q='<p class="big">72 ÷ 8 =</p>', a="9", slide="72 ÷ 8 = ___", strand="Divide", when="last term", calc=True),
     ],
     prereq=[
-        dict(q=f'Find the next term.<div class="vis">{seq([3, 7, 11, None], "+ 4", fs=34, bw=86, gap=44)}</div>', a="15", slide="3, 7, 11, ___ (add 4)"),
+        dict(q=f'Find the next term.<div class="vis">{seq([3, 7, 11, None], "+ 4", fs=44, bw=74, bh=70, gap=30, step_fs=26)}</div>', a="15", slide="3, 7, 11, ___ (add 4)"),
         dict(q='<p class="big">8.9 + 0.4 =</p>', a="9.3", slide="8.9 + 0.4 = ___", calc=True),
         dict(q=f'Write 0.7 in hundredths.<div class="vis">{xeq(["0.7", "=", (None, 100)], fs=40)}</div>', a="70/100", slide="0.7 = ___ hundredths"),
     ],
@@ -60,7 +60,7 @@ L = dict(
         dict(stars=1, prompt="Find the next 2 terms.", svg=dline(0.1, 1.3, 0.1, labels=[0.1, 0.3, 0.5, 0.7, 1.3], jumps=[(0.3, 0.5, "+ 0.2"), (0.5, 0.7, "+ 0.2")],
                                                                    blank=[0.9, 1.1], Wd=600), a="0.9, 1.1"),
         dict(stars=1, prompt="Find the next term.", svg=seq([5.5, 5.4, 5.3, None], "− 0.1", fs=36, bw=100, gap=50), a="5.2"),
-        dict(stars=1, prompt="Find the next term.", svg=seq([2.6, 2.8, 3.0, None], "+ 0.2", fs=36, bw=100, gap=50), a="3.2"),
+        dict(stars=1, prompt="Find the next term.", svg=seq([4.5, 4.7, 4.9, None], "+ 0.2", fs=36, bw=100, gap=50), a="5.1"),
         dict(stars=2, prompt="Find the rule.", svg=seq(["3.25", "3.30", "3.35", "3.40"], "", fs=34, bw=110, gap=46), work=FR("Rule: add {B}"), a="add 0.05"),
         dict(stars=2, prompt="Find the next 2 terms.", svg=seq([7.9, 7.6, 7.3, None, None], "", fs=34, bw=92, gap=40), work=FR("Rule: subtract {B}"),
              a="subtract 0.3; 7.0, 6.7"),
@@ -87,7 +87,7 @@ L["guide"] = guide(
     dnm="at a boundary, exchange: 12 tenths = 1 one and 2 tenths, so 16.8 + 0.4 = 17.2, never 16.12. Check the rule works for every term, not just one gap.",
     model="Terms in boxes with a jump arrow labeled with the step; a number line with the step above each jump; a place value chart only for the exchange.",
     avoid="Algebra rules (the nth term). Reading digits after the point like whole numbers past 9 (4.10 after 4.9).",
-    strands=["multiply facts", "multiples", "compare fractions", "divide 4 digits by 1 digit"],
+    strands=["multiply facts", "multiples", "compare fractions", "division facts"],
     checks=["Whole number sequence: 3, 7, 11, ___ (add 4).", "Add a decimal: 8.9 + 0.4 = 9.3.", "Tenths and hundredths: 0.7 = 70 hundredths."],
     gate="if 8.9 + 0.4 is not secure, count on in tenths on a number line from 1.2 (TA pre-teach), then a decreasing line from 2.4.",
     vocab=[("sequence", "numbers in order that follow a rule"), ("term", "each number in a sequence"), ("rule", "what we do each time: add 0.2")],
@@ -107,8 +107,8 @@ L["guide"] = guide(
     stems="“The sequence is increasing / decreasing.” · “The rule is add / subtract ___.” · “The next term is ___.”",
     support="Number lines in tenths, a place value chart with counters, the Money tool for the QR problem.",
 )
-L["warm_guide"] = warm_guide(["multiply facts", "multiples", "compare fractions", "divide 4 digits by 1 digit"],
-                             "Give a multiplication chart for boxes 1 and 2 and grid paper for box 4.")
+L["warm_guide"] = warm_guide(["multiply facts", "multiples", "compare fractions", "division facts"],
+                             "Give a multiplication chart for boxes 1, 2 and 4 and fraction strips for box 3.")
 L["learn_guide"] = learn_guide(
     intro="In this lesson we will find the rule and the next terms of a decimal sequence.",
     point="Each jump is the same: + 0.2. That step is the rule. 2.9 + 0.2 = 3.1 because 9 tenths and 2 tenths make 11 tenths = 1 one and 1 tenth.",
@@ -118,7 +118,7 @@ L["learn_guide"] = learn_guide(
     watch="Students who write 2.11 after 2.9. Response: “11 tenths. 10 tenths make 1 one.”")
 
 NL = lambda lo, hi, st, j: [nl_dec(lo, hi, st, j)]
-finish(L, {
+NOTES = {
     "prereq": [
         n_gen("We find the next term.", "The step is + 4 every time: 3, 7, 11, so 11 + 4 = 15.", ["Find the step: 3 to 7 is + 4.", "Check: 7 to 11 is + 4.", "11 + 4 = 15."],
               "Frame: “The rule is add ___.”", "Count on 4 from 11 on a number line.", "Writing 12 (+ 1). Response: “What is the step every time?”",
@@ -156,7 +156,7 @@ finish(L, {
     "youdo": [
         n_seq([0.3, 0.5, 0.7], 0.2, "0.9, then 1.1", intro="We find the next 2 terms on the number line.", tell="“Jump 0.2 each time. Watch 1 whole.”"),
         n_seq([5.5, 5.4, 5.3], -0.1, "5.3 − 0.1 = 5.2", tell="“The terms get smaller. Subtract.”"),
-        n_seq([2.6, 2.8, 3.0], 0.2, "3.0 + 0.2 = 3.2", tell="“2.8 + 0.2 = 3.0. Keep going.”"),
+        n_seq([4.5, 4.7, 4.9], 0.2, "4.9 + 0.2 = 5.1", tell="“9 tenths + 2 tenths = 11 tenths = 1 one and 1 tenth.”"),
         n_seq([3.25, 3.30, 3.35, 3.40], 0.05, "the rule is add 0.05", places=2, intro="We find the rule.",
               tell="“Look at the hundredths. 3.25 to 3.30 is 5 hundredths.”"),
         n_seq([7.9, 7.6, 7.3], -0.3, "7.0, then 6.7", tell="“Subtract 0.3 twice. 7.3 − 0.3 = 7.0.”"),
@@ -175,4 +175,68 @@ finish(L, {
         n_seq([2.36, 2.39, 2.42], 0.03, "2.42 + 0.03 = 2.45", places=2, you=False, reveals="Finds a hundredths rule and continues."),
         n_seq([19.0, 18.4, 17.8], -0.6, "17.8 − 0.6 = 17.2", you=False, reveals="Finds a decreasing rule across a boundary."),
     ],
-})
+}
+
+
+def sup(c, v, say, tools):
+    return dict(concrete=c, visual=v, say=say, tools=tools)
+
+
+PV = "Place value chart with ones and tenths counters."
+NLD = lambda lo, hi, st, j=(), pl=1: nl_dec(lo, hi, st, j, pl)
+SUP = {
+    "prereq": [
+        sup(["Make towers of 3, 7 and 11 cubes.", "Each tower is 4 more: add 4 cubes."], ["Number line: draw the jumps of 4."], "“The step is the same every time.”",
+            [{"k": "numberline", "from": 0, "to": 16, "step": 1, "jumps": [[3, 7, "+ 4"], [7, 11, "+ 4"], [11, 15, "+ 4"]]}]),
+        sup([PV, "Show 8.9; add 4 tenths: 13 tenths.", "Exchange 10 tenths for 1 one: 9.3."], ["Number line in tenths: jump 0.4 from 8.9 (1 to 9.0, 3 more)."], "“10 tenths make 1 one.”",
+            [pv_dec("8.9"), NLD(8.5, 9.5, 0.1, [[8.9, 9.3, "+ 0.4"]])]),
+        sup(["Decimal grid: shade 7 columns (7 tenths).", "Count the small squares: 70."], ["Draw a bar of 10 tenths, each split into 10."], "“1 tenth is 10 hundredths.”", [{"k": "decimalgrid", "shaded": 70}]),
+    ],
+    "ido": [
+        sup([PV, "Show 2.7; add 2 tenths each time: 2.9, 3.1 (exchange), 3.3."], ["Number line in tenths with jumps of 0.2."], "“Each jump is 2 tenths.”", [pv_dec("2.7"), NLD(2.5, 3.5, 0.1, [[2.7, 2.9, "+ 0.2"], [2.9, 3.1, "+ 0.2"], [3.1, 3.3, "+ 0.2"]])]),
+        sup([PV, "Show 16.8; add 4 tenths: 12 tenths.", "Exchange 10 tenths for 1 one: 17.2."], ["Number line 16.0 to 17.6 in tenths; jump 0.4 from 16.8."], "“12 tenths is 1 one and 2 tenths.”", [pv_dec("16.8", ("T", "O", "t")), NLD(16.0, 17.6, 0.1, [[16.8, 17.2, "+ 0.4"]])]),
+        sup(["Place value chart with hundredths: show 13.70.", "Take 2 hundredths: exchange 1 tenth for 10 hundredths."], ["Number line 13.64 to 13.76 in hundredths; jump back 0.02."], "“0.70 is 70 hundredths; take 2.”", [pv_dec("13.70", ("T", "O", "t", "h")), NLD(13.64, 13.76, 0.01, [[13.70, 13.68, "− 0.02"]], 2)]),
+    ],
+    "wedo": [
+        sup([PV, "Show 1.6; add 2 tenths twice: 1.8, 2.0."], ["Number line: continue the jumps of 0.2."], "“1.8 + 0.2 is 20 tenths: 2 ones.”", [NLD(1.0, 2.2, 0.1, [[1.6, 1.8, "+ 0.2"], [1.8, 2.0, "+ 0.2"]])]),
+        sup([PV, "Show 2.4 and take 3 tenths each time: 2.1, 1.8, 1.5."], ["Number line: jumps back of 0.3."], "“The terms get smaller: subtract.”", [pv_dec("1.8"), NLD(1.2, 2.6, 0.1, [[2.4, 2.1, "− 0.3"], [2.1, 1.8, "− 0.3"], [1.8, 1.5, "− 0.3"]])]),
+        sup(["Place value chart with hundredths: show 10.20.", "Add 1 tenth and 2 hundredths each time."], ["Write 10.20 under 10.32; count on 12 hundredths."], "“10.2 is 10.20.”", [pv_dec("10.44", ("T", "O", "t", "h")), NLD(10.2, 10.6, 0.02, [[10.44, 10.56, "+ 0.12"]], 2)]),
+        sup([PV, "Show 4.9; add 1 tenth: 10 tenths.", "Exchange 10 tenths for 1 one: 5.0."], ["Number line 4.5 to 5.2: jump 0.1 from 4.9 lands on 5."], "“10 tenths make 1 one, so it is 5.0.”", [pv_dec("4.9"), NLD(4.5, 5.2, 0.1, [[4.9, 5.0, "+ 0.1"]])]),
+    ],
+    "youdo": [
+        sup([PV, "Show 0.7; add 2 tenths: 0.9; add 2 more: 1.1 (exchange)."], ["Number line: 2 more jumps of 0.2."], "“10 tenths make 1 whole.”", [NLD(0.1, 1.3, 0.1, [[0.7, 0.9, "+ 0.2"], [0.9, 1.1, "+ 0.2"]])]),
+        sup([PV, "Show 5.3; take 1 tenth."], ["Number line: jump back 0.1."], "“1 tenth less.”", [pv_dec("5.3"), NLD(5.0, 5.6, 0.1, [[5.3, 5.2, "− 0.1"]])]),
+        sup([PV, "Show 4.9; add 2 tenths: 11 tenths.", "Exchange 10 tenths for 1 one: 5.1."], ["Number line 4.4 to 5.2: jump 0.2 from 4.9."], "“11 tenths is 1 one and 1 tenth.”", [pv_dec("4.9"), NLD(4.4, 5.2, 0.1, [[4.9, 5.1, "+ 0.2"]])]),
+        sup(["Place value chart with hundredths: show 3.25.", "Add 5 hundredths: 3.30 (exchange 10 hundredths)."], ["Number line in hundredths 3.25 to 3.40, jumps of 0.05."], "“Look at the hundredths.”", [pv_dec("3.25", ("O", "t", "h")), NLD(3.2, 3.45, 0.05, [[3.25, 3.30, "+ 0.05"], [3.30, 3.35, "+ 0.05"], [3.35, 3.40, "+ 0.05"]], 2)]),
+        sup([PV, "Show 7.3; take 3 tenths: 7.0; take 3 more: exchange 1 one, 6.7."], ["Number line: 2 jumps back of 0.3."], "“7.0 − 0.3: exchange 1 one for 10 tenths.”", [NLD(6.5, 8.0, 0.1, [[7.3, 7.0, "− 0.3"], [7.0, 6.7, "− 0.3"]])]),
+        sup(["Money: QR 1 note and 50 dirham coin each week.", "Add week by week and count."], ["Table: week 1 QR 1.50, week 2 QR 3.00, week 3 ?, week 4 ?"], "“Each week adds QR 1.50.”", [{"k": "coins", "bills": [1, 1, 1, 1], "coins": [0.5, 0.5, 0.5, 0.5], "total": True}]),
+        sup([PV, "Show 1.4. Add 3 tenths twice: 2.0. So 1 jump is 3 tenths."], ["Number line: 1.4 to 2.0 split into 2 equal jumps."], "“2 equal jumps make 0.6.”", [NLD(1.2, 2.8, 0.1, [[1.4, 1.7, "+ 0.3"], [1.7, 2.0, "+ 0.3"], [2.0, 2.3, "+ 0.3"], [2.3, 2.6, "+ 0.3"]])]),
+        sup([PV, "Show 2.7; add 9 tenths: 3.6; add 9 more: 4.5."], ["Number the boxes 1st to 5th; jumps of 0.9."], "“The 5th box is the 5th term.”", [NLD(0, 5, 0.1, [[2.7, 3.6, "+ 0.9"], [3.6, 4.5, "+ 0.9"]])]),
+    ],
+    "exit": [
+        sup(["Place value chart with hundredths: show 2.42; add 3 hundredths."], ["Number line in hundredths: jumps of 0.03."], "“The step is 3 hundredths.”", [pv_dec("2.42", ("O", "t", "h")), NLD(2.3, 2.5, 0.01, [[2.42, 2.45, "+ 0.03"]], 2)]),
+        sup([PV, "Show 17.8; take 6 tenths: 17.2."], ["Number line 17.0 to 19.0: jumps back of 0.6."], "“Decreasing: subtract 0.6.”", [pv_dec("17.8", ("T", "O", "t")), NLD(17.0, 19.0, 0.1, [[19, 18.4, "− 0.6"], [18.4, 17.8, "− 0.6"], [17.8, 17.2, "− 0.6"]])]),
+    ],
+}
+for sec, lst in SUP.items():
+    assert len(lst) == len(NOTES[sec]), (sec, len(lst))
+    for d, sp in zip(NOTES[sec], lst):
+        d["support"] = sp
+finish(L, NOTES)
+
+from lessons import _gd
+L["warm4_guides"] = [
+    _gd(intro="In this box we multiply 9 × 7.", steps=["10 × 7 = 70.", "Take away 1 seven: 63."], point="9 sevens is 1 seven less than 10 sevens.",
+        ell="Frame: “9 × 7 = 63.”", tier2="Multiplication chart: row 9, column 7.", watch="Writing 56 or 64. Response: “10 sevens take away 1 seven.”", tools=[{"k": "multchart", "hit": [9, 7]}],
+        support=sup(["Make 9 rows of 7 counters.", "Add a 10th row (70), then take it away."], ["Draw a 9 by 7 array."], "“70 − 7 = 63.”", [{"k": "array", "rows": 9, "cols": 7, "showTotal": True}])),
+    _gd(intro="In this box we find a multiple of 6.", steps=["Count in 6s: 6, 12, 18, 24, 30, 36, 42.", "42 is in the count.", "Circle 42."], point="A multiple of 6 is in the 6 times table: 7 × 6 = 42.",
+        ell="Frame: “42 is a multiple of 6 because 7 × 6 = 42.”", tier2="Multiplication chart: the 6 column.", watch="Circling 26 (ends in 6). Response: “Is it in the 6 times table?”",
+        tools=[{"k": "multchart", "col": 6}, {"k": "hundred", "multiples": 6}],
+        support=sup(["Make groups of 6 cubes until you reach 42: 7 groups."], ["Shade the multiples of 6 on a hundred square."], "“Multiples of 6 are in the 6 times table.”", [{"k": "hundred", "multiples": 6}, {"k": "equalgroups", "groups": 7, "each": 6, "total": 42}])),
+    _gd(intro="In this box we compare 3 eighths and 5 eighths.", steps=["Both are eighths.", "3 parts is fewer than 5 parts.", "Write <."], point="Same size parts: the fraction with more parts is greater.",
+        ell="Frame: “3 eighths is less than 5 eighths.”", tier2="Fraction bars in eighths.", watch="Writing >. Response: “Count the shaded parts.”", tools=[{"k": "fractionbar", "den": 8, "shaded": 3}, {"k": "fractionbar", "den": 8, "shaded": 5}],
+        support=sup(["Fraction strips: lay 3 eighth pieces and 5 eighth pieces.", "Compare the lengths."], ["Draw 2 bars in 8 parts; shade 3 and 5."], "“The parts are the same size, so count them.”", [{"k": "fractionbar", "den": 8, "shaded": 3}, {"k": "fractionbar", "den": 8, "shaded": 5}])),
+    _gd(intro="In this box we divide 72 by 8.", steps=["Think 8 × ? = 72.", "8 × 9 = 72.", "72 ÷ 8 = 9."], point="Division undoes multiplication: 72 shared into 8 groups is 9 in each.",
+        ell="Frame: “72 ÷ 8 = 9.”", tier2="Multiplication chart: find 72 in the 8 column.", watch="Writing 8 or 7. Response: “Which 8s fact makes 72?”", tools=[{"k": "multchart", "col": 8, "hit": [9, 8]}],
+        support=sup(["Share 72 counters into 8 groups (or make groups of 8)."], ["Bar model: 72 split into 8 equal parts."], "“8 groups of 9 make 72.”", [{"k": "barmodel", "mode": "share", "total": 72, "groups": 8, "each": "?", "answer": 9}])),
+]

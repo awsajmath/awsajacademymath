@@ -13,7 +13,7 @@ BLANK = dict(show=("a", "b"), blanks=("p1", "p2", "t"))
 
 WARM4 = [
     calc("9 × 7 =", "63", "Multiplication facts", "fluency"),
-    calc("3,214 × 3 =", "9,642", "Multiply 4-digit by 1-digit", "last week"),
+    calc("37 × 4 =", "148", "Multiply 2-digit by 1-digit", "last week"),
     Wm(wq("Round 47,382 to the nearest 1,000.") + big("{B}"), "47,000", "Round 47,382 to the nearest 1,000.", "Rounding", "last month"),
     Wm(wq("Add.") + big("3/8 + 2/8 = {B}"), "5/8", "3/8 + 2/8 = ___", "Add fractions", "last term"),
 ]
@@ -61,21 +61,21 @@ L = dict(
         cq("", "3,516 × 24 =", "84,384 (14,064 + 70,320)", stars=2),
         dict(stars=2, prompt="Circle all the products that are greater than 100,000.", work=mc(["4,000 × 30", "2,500 × 20", "5,100 × 21", "3,000 × 25"]),
              a="a) 120,000 and c) 107,100"),
-        dict(stars=2, prompt="A school buys 24 boxes of paper. 1 box costs QR 1,250. How much does the school pay?",
+        dict(stars=2, prompt="A school buys 24 boxes of paper. 1 box costs QR 1,250. Find how much the school pays.",
              work=fr("QR {B}"), a="QR 30,000 (1,250 × 24)", multistep=True),
-        dict(stars=3, prompt="Plane A flies 2,345 km a day for 14 days. Plane B flies 1,860 km a day for 16 days. Which plane flies farther? How much farther?",
+        dict(stars=3, prompt="Plane A flies 2,345 km a day for 14 days. Plane B flies 1,860 km a day for 16 days. Find which plane flies farther, and how much farther.",
              work=frs("Plane {B}", "{B} km farther"), a="Plane A: 32,830 km; B: 29,760 km; 3,070 km farther", multistep=True),
         dict(stars=3, prompt="Kim works out 5,402 × 24. Kim's tens line is 10,804. Circle True or False. Explain.",
              work=TF + fr("5,402 × 20 = {B}"), a="False. Kim forgot the 0 placeholder: 5,402 × 20 = 108,040."),
     ],
     exit=[
         cq("", "1,234 × 21 =", "25,914 (1,234 + 24,680)", wide=True),
-        dict(wide=True, prompt="Tiny's tens line for 2,541 × 42 is 2,541 × 4. What is the mistake? Circle it.",
-             work=mc(["The 0 placeholder is missing: it is × 40.", "Tiny added.", "There is no mistake."]), a="a) it should be × 40"),
+        dict(wide=True, prompt="Tiny's tens line for 3,152 × 34 is 3,152 × 3. Circle the mistake.",
+             work=mc(["The 0 placeholder is missing: it is × 30.", "Tiny added.", "There is no mistake."]), a="a) it should be × 30"),
     ],
 )
 L["student_intro"] = "In this lesson we will multiply a 4-digit number by a 2-digit number. We multiply by the ones, then the tens."
-finish_warm(L, WARM4, "Give a multiplication chart for box 1, the column method for box 2, a number line in 1,000s for box 3 and a fraction bar for box 4.")
+finish_warm(L, WARM4, "Give a multiplication chart for box 1, base 10 for box 2, a number line in 1,000s for box 3 and a fraction bar for box 4.")
 
 L["guide_src"] = "Guide D · WRM Y5 · Spring · Block 1 · Step 5 · Multiply a 4-digit number by a 2-digit number"
 L["guide_url"] = "https://drive.google.com/file/d/1ZAjZacMlHq-LpYMUO8Xu49UHiHLzAVCp/view"
@@ -84,7 +84,7 @@ L["guide"] = guide(
     dnm="the second line is × the TENS (× 30, not × 3): write the 0 placeholder first. Estimate before, check after.",
     model="Place value columns (headed) with the 2 partial products named “× 2” and “× 30”; the area model beside it for students who need it.",
     avoid="Multiplying by the tens digit as if it were ones; misaligned columns; dropping the exchanges.",
-    strands=["multiplication facts (fluency)", "multiply 4-digit by 1-digit (last week)", "rounding (last month)", "add fractions (last term)"],
+    strands=["multiplication facts (fluency)", "multiply 2-digit by 1-digit (last week)", "rounding (last month)", "add fractions (last term)"],
     checks=["2,313 × 2 = 4,626.", "2,313 × 30 = 69,390.", "2,000 × 30 = 60,000."],
     gate="if × 30 is not secure (× 3, then × 10), stop. Practice 2,313 × 30 on the place value chart: the digits move 1 place left.",
     vocab=[("partial product", "the answer to 1 part: × the ones, or × the tens"), ("placeholder", "a 0 that holds the ones place"),
@@ -100,7 +100,7 @@ L["guide"] = guide(
     stuck="Cover all but the line you are on. Use a place value chart to show × 10.",
     indep="Check every student's first ★ problem within 2 minutes. Read each problem aloud. Word problems have a grid to work on.",
     skip="Protect: the 2 partial products, the 0 placeholder, add and check. Leave the planes problem (★★★) until the method is secure.",
-    exits=["1,234 × 21 = 25,914.", "The 0 placeholder is missing: × 40."],
+    exits=["1,234 × 21 = 25,914.", "3,152 × 34: the 0 placeholder is missing: × 30."],
     show="Show a worked 4-digit × 2-digit with the tens line shifted. “Is this correct? Where is the placeholder? Estimate to check.”",
     stems="“First I multiply by ___ ones.” “Then I multiply by ___ tens.” “The 0 is a placeholder.” “I add the 2 partial products.”",
     support="Place value chart, grid paper, the column method tool, a multiplication chart.",
@@ -119,8 +119,8 @@ attach(L, {
         N("In this problem we multiply by tens.", "× 30 is × 3, then × 10. 2,313 × 3 = 6,939, × 10 = 69,390.", ["× 3: 6,939.", "× 10: 69,390."],
           "Frame: “2,313 × 30 = 69,390.”", "Place value chart: digits move 1 place left.", "Writing 6,939. Response: “That is × 3. Now × 10.”",
           tools=[PVC(69390)]),
-        N("In this problem we estimate.", "2,313 is about 2,000. 32 is about 30. 2,000 × 30 = 60,000.", ["2 × 3 = 6.", "Add the zeros: 60,000."],
-          "Frame: “2,313 × 32 is about ___.”", "Count the zeros with a finger.", "Writing 6,000. Response: “2,000 × 30: 4 zeros.”"),
+        N("In this problem we estimate.", "2,313 is about 2,000. 32 is about 30. 2,000 × 30 = 60,000.", ["2 × 3 = 6.", "2 thousands × 3 tens = 6 ten thousands: 60,000."],
+          "Frame: “2,313 × 32 is about ___.”", "Place value chart: 6,000, then × 10.", "Writing 6,000. Response: “2,000 × 30: 4 zeros.”"),
     ],
     "ido": [
         N("In this problem we multiply 2,342 by 21.", "21 is 1 and 20. 2,342 × 1 = 2,342. 2,342 × 20 = 46,840. Add: 49,182.",
@@ -141,13 +141,13 @@ attach(L, {
           ["The 4 is worth 40.", "2,541 × 4 = 10,164, × 10 = 101,640.", "Circle False."], "Frame: “Tiny is wrong because the 4 is ___.”",
           "Place value chart for × 10.", "Circling True. Response: “What is the 4 in 42 worth?”", tools=[COL(2541, 42)]),
         N("In this problem we estimate.", "4,958 is about 5,000. 26 is about 30. 5,000 × 30 = 150,000.", ["Round each number.", "5 × 3 = 15.", "150,000."],
-          "Frame: “___ is about ___.”", "Count the zeros.", "Picking 10,000. Response: “Is 5,000 × 30 that small?”"),
+          "Frame: “___ is about ___.”", "Place value chart: 5,000 × 3 = 15,000, then × 10.", "Picking 10,000. Response: “Is 5,000 × 30 that small?”"),
         N("In this problem we multiply 4,958 by 26.", "× 6 = 29,748. 0, × 2 tens = 99,160. Add: 128,908. Estimate 150,000: close.",
           ["× 6: 29,748.", "0, then × 2 tens: 99,160.", "Add: 128,908."], "Frame: “4,958 × 26 = ___.”", "Grid paper with headings.",
           "Exchanges dropped in × 6. Response: “Say each exchange aloud.”", tools=[COL(4958, 26)]),
     ],
     "youdo": [
-        N("In this problem we finish a multiplication.", "Line 1 (× 3) is 6,396. 0, × 1 ten = 21,320. Add: 27,716.", ["Write the 0.", "× 1 ten: 21,320.", "Add: 27,716."],
+        N("In this problem we multiply 2,132 by 13.", "Line 1: × 3 = 6,396. 0, then × 1 ten = 21,320. Add: 27,716.", ["× 3: 6,396.", "Write the 0. × 1 ten: 21,320.", "Add: 27,716."],
           "Frame: “The second partial product is ___.”", "Cover line 1 while you do line 2.", "Line 2 as 2,132. Response: “× 1 ten. Write the 0 first.”",
           tell="“Write the 0 first.”", tools=[COL(2132, 13)]),
         N("In this problem we multiply 3,204 by 12.", "× 2 = 6,408. 0, × 1 ten = 32,040. Add: 38,448.", ["× 2.", "0, × 1 ten.", "Add."],
@@ -175,7 +175,87 @@ attach(L, {
     "exit": [
         N("In this problem we multiply 1,234 by 21.", "× 1 = 1,234. 0, × 2 tens = 24,680. Add: 25,914.", ["Line 1.", "0, line 2.", "Add."],
           "Read the question aloud.", "Read aloud; no prompting.", "Writing 3,702 (added 2,468). Note it.", reveals="Both partial products and the placeholder."),
-        N("In this problem we find the mistake.", "The 4 in 42 is worth 40, so the line needs the 0 placeholder.", ["Circle a)."], "Read the choices aloud.",
+        N("In this problem we find the mistake.", "The 3 in 34 is worth 30, so the line needs the 0 placeholder: 3,152 × 30 = 94,560.", ["Circle a)."], "Read the choices aloud.",
           "Read aloud.", "Circling c). Note it.", reveals="Spots a missing placeholder."),
     ],
 })
+
+
+# ---- 26 Nov: visual / concrete support card on every problem, warm-up wording + tools (def-only)
+from lessons import _gd as _gd0
+
+
+def SP(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def add_support(L, d):
+    for sec, lst in d.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, s in zip(L[sec], lst):
+            g = p.get("guide", "")
+            if "gsupport" not in g:
+                p["guide"] = g + _gd0(support=s)
+
+
+def LM(a, b):
+    """support card for long multiplication a × b (b 2-digit)."""
+    t, o = b // 10, b % 10
+    p1, p2 = a * o, a * t * 10
+    return SP([f"Build {a:,} with place value counters.", f"Make {o} copies of it: that is line 1, {p1:,}.",
+               f"Make {t} copies, then make every counter 10 times bigger: line 2, {p2:,}.", f"Put both together: {a * b:,}."],
+              [f"Draw an area model: {a:,} on top, {t * 10} and {o} at the side.", f"{a:,} × {o} = {p1:,}; {a:,} × {t * 10} = {p2:,}.",
+               f"Add: {p1:,} + {p2:,} = {a * b:,}."],
+              f"“{b} is {t * 10} and {o}. The second line is times {t * 10}, so it holds a 0 in the ones.”",
+              [COL(a, b), PVC(p2)])
+
+
+add_support(L, {
+    "prereq": [
+        SP(["Build 2,313 with place value counters.", "Make a second copy.", "Count each column: 4,626."], ["Draw 2 bars of 2,313.", "Add them: 4,626."], "“× 2 is 2 groups of 2,313.”", [COL(2313, 2), PVC(4626)]),
+        SP(["Build 2,313 three times: 6,939.", "Make every counter 10 times bigger: 69,390."], ["Draw 6,939 on a place value chart.", "Draw arrows: each digit moves 1 place left."], "“× 30 is × 3, then × 10.”", [PVC(6939), PVC(69390)]),
+        SP(["Round on number lines: 2,313 is near 2,000; 32 is near 30.", "2 × 3 = 6, so 2 thousands × 3 tens = 6 ten thousands."], ["Draw a rectangle 2,000 by 30.", "Its area: 60,000."], "“Round, multiply, then think of the place value.”",
+           [{"k": "numberline", "from": 2000, "to": 3000, "step": 100, "labels": "ends", "marks": [2313]}, PVC(60000)]),
+    ],
+    "ido": [LM(2342, 21), LM(2313, 32), LM(6324, 33)],
+    "wedo": [LM(3142, 21),
+             SP(["Build 2,541 four times: 10,164.", "The 4 in 42 is 4 tens, so make every counter 10 times bigger: 101,640."], ["Draw the area model: 2,541 by 40 and 2.", "The 40 part is 101,640, not 10,164."],
+                "“The 4 is in the tens place. It is worth 40.”", [COL(2541, 42), PVC(101640)]),
+             SP(["Find 4,958 and 26 on number lines.", "4,958 is near 5,000; 26 is near 30.", "5 × 3 = 15: 15 ten thousands = 150,000."], ["Draw a rectangle 5,000 by 30.", "Compare 150,000 with the 3 choices."], "“Round first. Then the answer is easy to find.”",
+                [{"k": "numberline", "from": 4000, "to": 5000, "step": 100, "labels": "ends", "marks": [4958]}, PVC(150000)]),
+             LM(4958, 26)],
+    "youdo": [LM(2132, 13), LM(3204, 12),
+              SP(["Build 1,423 twice: 2,846.", "Make every counter 10 times bigger: 28,460."], ["Draw 2,846 on a chart.", "Arrows: each digit 1 place left."], "“× 20 is × 2, then × 10.”", [PVC(2846), PVC(28460)]),
+              LM(3516, 24),
+              SP(["Use a place value chart to show 100,000.", "Work out each product: 4,000 × 30 is 12 ten thousands.", "Put the ones above 100,000 on one side."], ["Draw a number line 0 to 150,000.", "Mark 120,000, 50,000, 107,100, 75,000.", "Circle the marks after 100,000."],
+                 "“Greater than 100,000 means to the right of it.”", [{"k": "numberline", "from": 0, "to": 150000, "step": 10000, "labels": [0, 50000, 100000, 150000], "marks": [120000, 50000, 107100, 75000]}]),
+              SP(["Use play notes: QR 1,250 a box.", "4 boxes: QR 5,000. 20 boxes: QR 25,000.", "Add: QR 30,000."], ["Draw an area model: 1,250 by 20 and 4.", "25,000 + 5,000 = 30,000."], "“Each box costs the same, so we multiply.”", [COL(1250, 24)]),
+              SP(["Work out A: 2,345 × 14 on a grid.", "Work out B: 1,860 × 16.", "Lay the 2 answers side by side and subtract: 3,070."], ["Draw 2 bars: A 32,830 and B 29,760.", "Shade the gap: 3,070."], "“First both distances, then the gap.”",
+                 [COL(2345, 14), COL(1860, 16), {"k": "barmodel", "mode": "compare", "bars": [{"label": "Plane A", "value": 32830}, {"label": "Plane B", "value": 29760}], "diff": "?"}]),
+              SP(["Build 5,402 twice: 10,804.", "The 2 in 24 is 2 tens: make every counter 10 times bigger: 108,040."], ["Draw the area model: 5,402 by 20 and 4.", "The 20 part is 108,040."], "“The tens line needs the 0 in the ones.”", [COL(5402, 24), PVC(108040)])],
+    "exit": [LM(1234, 21),
+             SP(["Build 3,152 three times: 9,456.", "The 3 in 34 is 3 tens: make every counter 10 times bigger: 94,560."], ["Area model: 3,152 by 30 and 4.", "The 30 part is 94,560."], "“The 3 is worth 30.”", [COL(3152, 34), PVC(94560)])],
+})
+
+L["warm4_guides"] = [
+    _gd0(intro="In this box we multiply 9 × 7.", steps=["Find the 9 column on the multiplication chart.", "Read down to 7: 63.", "Write 63."],
+         point="9 × 7 is 1 group of 7 less than 10 × 7 = 70: 63.", ell="Frame: “9 times 7 is ___.”", tier2="Use an array of 9 rows of 7.",
+         watch="Writing 56 or 72. Response: “10 × 7 = 70. Take away 7.”", tools=[{"k": "multchart", "col": 9, "hit": [7, 9]}],
+         support=SP(["Make 10 rows of 7 counters (70).", "Take 1 row away: 63."], ["Draw a 10 by 7 array, cross out 1 row."], "“9 sevens is 1 seven less than 70.”", [{"k": "array", "rows": 9, "cols": 7, "showTotal": True}])),
+    _gd0(intro="In this box we multiply 37 × 4.", steps=["Split 37 into 30 and 7.", "30 × 4 = 120 and 7 × 4 = 28.", "120 + 28 = 148."],
+         point="4 groups of 37 are 4 groups of 30 and 4 groups of 7.", ell="Frame: “37 times 4 is ___.”", tier2="Build 4 groups of 37 with base 10.",
+         watch="Writing 1,228 (12 and 28 side by side). Response: “Add the 2 parts: 120 + 28.”", tools=[{"k": "column", "op": "x", "a": 37, "b": 4}],
+         support=SP(["Build 37 four times with rods and cubes.", "Rods: 12 tens = 120. Cubes: 28.", "120 + 28 = 148."], ["Area model: 30 and 7 on top, 4 at the side.", "120 + 28 = 148."], "“4 groups of 30 and 4 groups of 7.”",
+                    [{"k": "array", "rows": 4, "cols": 37, "split": 30, "showTotal": True}])),
+    _gd0(intro="In this box we round 47,382 to the nearest 1,000.", steps=["The thousands either side: 47,000 and 48,000.", "Halfway is 47,500; 47,382 is before it.", "Write 47,000."],
+         point="47,382 is 382 from 47,000 and 618 from 48,000, so 47,000 is the nearest thousand.", ell="Frame: “47,382 is nearer to ___.”", tier2="Mark it on a 47,000 to 48,000 number line.",
+         watch="Writing 48,000. Response: “Is 382 past halfway (500)?”", tools=[{"k": "numberline", "from": 47000, "to": 48000, "step": 100, "labels": [47000, 47500, 48000], "marks": [47382]}],
+         support=SP(["Lay a 47,000 to 48,000 number line on the floor.", "Stand on 47,382. Which end is nearer?"], ["Draw the line with halfway 47,500.", "Mark 47,382 before halfway."], "“Nearer to 47,000.”",
+                    [{"k": "numberline", "from": 47000, "to": 48000, "step": 100, "labels": [47000, 47500, 48000], "marks": [47382]}])),
+    _gd0(intro="In this box we add 3/8 + 2/8.", steps=["Both are eighths.", "3 eighths + 2 eighths = 5 eighths.", "Write 5/8."],
+         point="The parts are the same size (eighths), so we count the parts: the denominator stays 8.", ell="Frame: “3 eighths and 2 eighths make ___ eighths.”", tier2="Shade a fraction bar in 8 parts.",
+         watch="Writing 5/16. Response: “Are the parts still eighths?”", tools=[{"k": "fractionbar", "den": 8, "shaded": 5}],
+         support=SP(["Take a fraction strip cut into 8.", "Shade 3 parts, then 2 more.", "Count: 5 eighths."], ["Draw a bar in 8 parts.", "Color 3 red and 2 blue: 5 parts."], "“Eighths plus eighths are still eighths.”", [{"k": "fractionbar", "den": 8, "shaded": 5}])),
+]

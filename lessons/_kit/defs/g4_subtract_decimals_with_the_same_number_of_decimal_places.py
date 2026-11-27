@@ -15,9 +15,9 @@ NL = lambda a, b, s: {"k": "numberline", "from": a, "to": b, "step": s, "labels"
 
 WARM4 = [
     calc("9 × 7 =", "63", "Multiply facts", "fluency"),
-    calc("0.6 + 0.7 =", "1.3", "Decimals", "last week"),
+    Wm(big("3 kg = {B} g"), "3,000", "3 kg = ___ g", "Mass", "last week"),
     Wm(big("Round 3.47 to the nearest whole number.") + big("{B}"), "3", "Round 3.47 to the nearest whole number.", "Rounding", "last month"),
-    calc("4,325 − 1,618 =", "2,707", "Subtract", "last term"),
+    calc("425 − 168 =", "257", "Subtract", "last term"),
 ]
 
 L = dict(
@@ -30,7 +30,7 @@ L = dict(
     wrm="WRM Year 5 · Summer Block 3 · Step 5",
     prereq=[
         dict(q=big("1 one = {B} tenths"), a="10", slide="1 one = ___ tenths"),
-        dict(q=big("1 tenth = {B} hundredths"), a="10", slide="1 tenth = ___ hundredths"),
+        dict(q=big("1 tenth =") + fr("{B} hundredths"), a="10", slide="1 tenth = ___ hundredths"),
         dict(q="Subtract in columns." + vis(colsub("6.4", "3.1")), a="3.3", slide="6.4 − 3.1 in columns"),
     ],
     intro=dict(
@@ -71,7 +71,7 @@ L = dict(
     ],
 )
 L["student_intro"] = "In this lesson we will subtract decimals in columns."
-finish_warm(L, WARM4, "Multiplication chart for box 1; tenths counters for box 2; a number line from 3 to 4 for box 3; a place value chart for box 4.")
+finish_warm(L, WARM4, "Multiplication chart for box 1; a 1 kg = 1,000 g card for box 2; a number line from 3 to 4 for box 3; a place value chart for box 4.")
 
 L["guide_src"] = "Guide D · WRM Y5 · Summer · Block 3 · Step 5 · Subtract decimals with the same number of decimal places"
 L["guide_url"] = "https://drive.google.com/file/d/1BzX60Prwzu2QUo7em5GCv5as1KYGfb0X/view"
@@ -80,7 +80,7 @@ L["guide"] = guide(
     dnm="ones under ones, tenths under tenths: line up the decimal points. When a column is too small, exchange 1 from the next place for 10 (1 tenth = 10 hundredths).",
     model="A place value chart with counters beside the column method: every counter exchange is shown in the written column.",
     avoid="Different numbers of decimal places (next step). Any “add a zero” trick without a reason.",
-    strands=["multiply facts (fluency)", "decimals (last week)", "rounding (last month)", "subtract (last term)"],
+    strands=["multiply facts (fluency)", "mass (last week)", "rounding (last month)", "subtract (last term)"],
     checks=["1 one = 10 tenths.", "1 tenth = 10 hundredths.", "6.4 − 3.1 = 3.3 in columns."],
     gate="if the value of each decimal digit is not secure, build the numbers on a place value chart with counters first (TA pre-teach).",
     vocab=[("decimal point", "the dot between the ones and the tenths"), ("exchange", "swap 1 for 10 of the next place"),
@@ -179,3 +179,130 @@ attach(L, {
 })
 big_boxes(L)
 finish(L)
+
+
+# ---------- QA qw5 b07 (27 Nov): tools pre-loaded, Visual / concrete support cards, warm-up teacher wording ----------
+from lessons import _gd as _gd0
+
+
+def _qa(p, tools, concrete, visual, say, ideas=None):
+    """this problem's pre-loaded tools first in its note, then the Visual / concrete support card."""
+    import re as _re
+    g = _re.sub(r'^<div class="gtools"[^>]*></div>', '', str(p.get("guide", "")))
+    p["guide"] = _gd0(tools=tools) + g + _gd0(support=dict(concrete=concrete, visual=visual, say=say, ideas=ideas, tools=tools))
+
+
+def _c(a, b, op="-"):
+    return {"k": "column", "op": op, "a": a, "b": b}
+
+
+def _p(d, cols=("O", "t", "h")):
+    return {"k": "pvchart", "digits": d, "cols": list(cols)}
+
+
+def _sub(a, b, ans, ex):
+    """support for a column subtraction a − b with place value counters (ex: the exchange words)."""
+    return ([_c(a, b), _p(a)],
+            [f"Make {a} with place value counters.", f"Take away {b}, smallest place first.", ex, f"Count what is left: {ans}."],
+            [f"Draw {a} as counters in a place value chart.", f"Cross out {b}, smallest place first.", f"Read the counters left: {ans}."],
+            "“We take away tenths from tenths and hundredths from hundredths. That is why the points line up.”")
+
+
+_SUP = {
+    "prereq": [
+        ([_p("1", ("O", "t")), {"k": "decimalgrid", "grid": 10, "shaded": 10}],
+         ["Take 1 one counter.", "Exchange it for tenth counters.", "Count them: 10 tenths."],
+         ["Draw a bar for 1 whole.", "Split it into 10 equal parts.", "Each part is 1 tenth: 10 tenths."],
+         "“1 whole split into 10 equal parts makes 10 tenths.”"),
+        ([_p("0.1", ("O", "t", "h")), {"k": "decimalgrid", "grid": 100, "shaded": 10}],
+         ["Take 1 tenth counter.", "Exchange it for hundredth counters.", "Count them: 10 hundredths."],
+         ["Shade 1 column of a hundredths grid: 1 tenth.", "Count the small squares: 10.", "1 tenth = 10 hundredths."],
+         "“1 tenth split into 10 equal parts makes 10 hundredths.”"),
+        _sub("6.4", "3.1", "3.3", "No exchange: each place has enough."),
+    ],
+    "ido": [
+        _sub("4.68", "2.45", "2.23", "No exchange: each place has enough."),
+        _sub("3.42", "1.27", "2.15", "2 hundredths is not enough: exchange 1 tenth for 10 hundredths."),
+    ],
+    "wedo": [
+        _sub("7.5", "2.8", "4.7", "5 tenths is not enough: exchange 1 one for 10 tenths."),
+        ([_c("15.76", "6.49"), _p("15.76", ("T", "O", "t", "h"))],
+         ["Make 15.76 on a place value chart.", "Put 6.49 under it: 6 under the ones, 4 under the tenths.", "The points are in one column."],
+         ["Write both numbers on squared paper.", "Put the decimal points in the same column.", "Check: 9.27 + 6.49 = 15.76."],
+         "“Same place under same place. The decimal points line up.”"),
+        ([{"k": "coins", "bills": [5], "price": "QR 2.36", "grade": "Grade 4"}, _c("5.00", "2.36")],
+         ["Take a QR 5 note.", "Exchange QR 1 for coins: QR 0.50, 0.25, 0.25, then smaller coins.", "Pay QR 2.36. Count what is left: QR 2.64."],
+         ["Draw a number line from 2.36 to 5.00.", "Jump to 2.40, then 3.00, then 5.00.", "Add the jumps: 0.04 + 0.60 + 2.00 = 2.64."],
+         "“5.00 has no tenths or hundredths. We exchange 1 one, then 1 tenth.”"),
+        _sub("6.3", "2.5", "3.8", "3 tenths is not enough: exchange 1 one for 10 tenths."),
+    ],
+    "youdo": [
+        _sub("5.86", "3.42", "2.44", "No exchange: each place has enough."),
+        _sub("9.7", "4.3", "5.4", "No exchange: each place has enough."),
+        ([{"k": "decimalgrid", "grid": 10, "shaded": 8}, {"k": "numberline", "from": 0, "to": 1, "step": 0.1, "decimals": 1, "labels": "all", "jumps": [[0.8, 0.3, "− 0.5"]]}],
+         ["Take 8 tenth counters.", "Take away 5.", "3 tenths are left: 0.3."],
+         ["Shade 8 tenths of a bar.", "Cross out 5 tenths.", "3 tenths are left: 0.3."],
+         "“8 tenths subtract 5 tenths equals 3 tenths.”"),
+        _sub("6.32", "2.75", "3.57", "Exchange 1 tenth for 10 hundredths, then 1 one for 10 tenths."),
+        ([_c("12.04", "3.65"), _p("12.04", ("T", "O", "t", "h"))],
+         ["Make 12.04 with counters.", "4 hundredths is not enough. There are no tenths: exchange 1 one for 10 tenths.", "Exchange 1 tenth for 10 hundredths.", "Take away 3.65: 8.39 is left."],
+         ["Draw 12.04 in a place value chart.", "Show each exchange with an arrow.", "Cross out 3.65. Read 8.39."],
+         "“There are no tenths to exchange, so we go to the ones first.”"),
+        ([_c("4.6", "1.9"), {"k": "decimalgrid", "grid": 100, "shaded": 10}],
+         ["Exchange 1 tenth counter for 10 hundredths: true.", "Make 4.6, take away 1.9: 2.7 is left.", "Make 5.0, take away 2.4: 2.6 is left."],
+         ["Draw each subtraction on a number line.", "4.6 − 1.9: jump back 2, then on 0.1: 2.7.", "Circle True or False."],
+         "“Work each one out before you circle.”"),
+        ([_c("5.62", "3.25"), _c("5.62", "3.25", "+"), {"k": "barmodel", "mode": "compare", "bars": [{"label": "Dora", "value": 5.62}, {"label": "Ron", "value": 3.25}], "diff": "?", "unit": "km"}],
+         ["Lay 2 strips: Dora 5.62, Ron 3.25.", "The extra part of Dora's strip is how much further: 2.37 km.", "Put the strips end to end for the total: 8.87 km."],
+         ["Draw 2 bars, one above the other.", "Mark the difference: 5.62 − 3.25.", "Draw them end to end: 5.62 + 3.25."],
+         "“Further: find the difference. Total: add.”"),
+        _sub("6.4", "2.7", "3.7", "4 tenths is not enough: exchange 1 one for 10 tenths."),
+    ],
+    "exit": [
+        _sub("7.43", "2.18", "5.25", "3 hundredths is not enough: exchange 1 tenth for 10 hundredths."),
+        ([{"k": "coins", "coins": [1, 1, 1, 1, 0.5], "price": "QR 1.75", "grade": "Grade 4"}, _c("4.50", "1.75")],
+         ["Make QR 4.50: 4 QR 1 coins and a QR 0.50 coin.", "Pay QR 1.75: exchange coins when you need to.", "Count what is left: QR 2.75."],
+         ["Draw a number line from 1.75 to 4.50.", "Jump to 2.00, then to 4.00, then to 4.50.", "0.25 + 2.00 + 0.50 = 2.75."],
+         "“Spend means subtract. Exchange when a place is too small.”"),
+    ],
+}
+for _k, _rows in _SUP.items():
+    for _p_, (_t, _cc, _v, _s) in zip(L[_k], _rows):
+        _qa(_p_, _t, _cc, _v, _s)
+
+L["warm4_guides"] = [
+    _gd0(intro="In this box we recall a multiplication fact.", steps=["Read 9 × 7.", "Use 10 × 7 = 70, then take away 7.", "Write 63."],
+         point="9 groups of 7 is 1 group less than 10 groups of 7: 70 − 7 = 63.",
+         ell="Frame: “9 times 7 is ___.”", tier2="Multiplication chart: column 7, down to row 9.",
+         watch="Writing 56 or 72. Response: “10 sevens is 70. Take away one 7.”", tools=[{"k": "multchart", "col": 7, "row": 9}],
+         support=dict(concrete=["Make 10 rows of 7 cubes: 70.", "Take away 1 row.", "Count: 63."],
+                      visual=["Draw a 10 by 7 array.", "Cross out 1 row.", "70 − 7 = 63."],
+                      say="“9 sevens is 10 sevens take away 1 seven.”", tools=[{"k": "array", "rows": 9, "cols": 7, "showTotal": True}])),
+    _gd0(intro="In this box we convert kilograms to grams.", steps=["1 kg = 1,000 g.", "3 kg = 3 × 1,000 g.", "Write 3,000."],
+         point="A gram is much smaller than a kilogram: 1,000 grams make 1 kilogram.",
+         ell="Frame: “3 kilograms equal ___ grams.”", tier2="Card: 1 kg = 1,000 g.",
+         watch="Writing 300 or 30. Response: “1 kg is 1,000 g. How many kilograms?”", tools=[{"k": "convert", "pair": "kg-g", "rows": [1, 2, 3]}],
+         support=dict(concrete=["Hold a 1 kg bag of rice: 1,000 g.", "Add 2 more bags.", "Count in 1,000s: 3,000 g."],
+                      visual=["Draw 3 bags.", "Write 1,000 g on each.", "Add: 3,000 g."],
+                      say="“Each kilogram is 1,000 grams. 3 kilograms is 3 lots of 1,000.”", tools=[{"k": "convert", "pair": "kg-g", "rows": [1, 2, 3]}])),
+    _gd0(intro="In this box we round to the nearest whole number.", steps=["3.47 is between 3 and 4.", "Look at the tenths: 4.", "Less than 5 tenths: round to 3."],
+         point="3.47 is less than 3.5, the halfway point, so it is closer to 3.",
+         ell="Frame: “3.47 rounds to ___.”", tier2="Number line from 3 to 4.",
+         watch="Writing 4 or 3.5. Response: “Which whole number is closer?”",
+         tools=[{"k": "numberline", "from": 3, "to": 4, "step": 0.1, "decimals": 1, "labels": "all", "marks": [3.47]}],
+         support=dict(concrete=["Make 3.47 with place value counters.", "Look at the tenths: 4 counters.", "Fewer than 5 tenths: round down to 3."],
+                      visual=["Draw a number line 3 to 4.", "Mark 3.5 halfway.", "Mark 3.47: just before halfway, closer to 3."],
+                      say="“3.47 is closer to 3 than to 4.”",
+                      tools=[{"k": "numberline", "from": 3, "to": 4, "step": 0.1, "decimals": 1, "labels": "all", "marks": [3.47]}])),
+    _gd0(intro="In this box we subtract with the column method.", steps=["Ones: 5 − 8? Exchange 1 ten: 15 − 8 = 7.", "Tens: 1 − 6? Exchange 1 hundred: 11 − 6 = 5.", "Hundreds: 3 − 1 = 2. Answer 257."],
+         point="When a place is too small, we exchange 1 from the next place for 10.",
+         ell="Frame: “425 subtract 168 equals ___.”", tier2="Grid paper with place value headings.",
+         watch="Writing 343 (bigger digit take away smaller). Response: “Top subtract bottom. 5 − 8? Exchange.”",
+         tools=[{"k": "column", "op": "-", "a": "425", "b": "168"}],
+         support=dict(concrete=["Make 425 with base 10.", "Take away 8 ones: exchange 1 ten first.", "Take away 6 tens: exchange 1 hundred first.", "Take away 1 hundred: 257."],
+                      visual=["Draw a number line from 168.", "Jump 32 to 200, then 225 to 425.", "32 + 225 = 257."],
+                      say="“Exchange 1 ten for 10 ones when the ones are too small.”",
+                      tools=[{"k": "pvchart", "digits": 425, "cols": ["H", "T", "O"]}])),
+]
+for _w, _g in zip(L["warm4"], L["warm4_guides"]):   # render_site.py reads each warm-up box's note from warm4[i]["guide"]
+    _w["guide"] = _g

@@ -24,9 +24,9 @@ L = dict(
     student_intro="In this lesson we will read and write numbers with tenths and hundredths.",
     warm4=[
         calc("8 × 7 =", "56", "Multiply", "fluency"),
-        Wm(f'Multiply.{big("3 × " + sf(2, 5) + " = {F}")}', "6 fifths = 1 and 1 fifth", "3 × 2 fifths = ___", "Fractions", "last week"),
-        calc("125 × 4 =", "500", "Multiply", "last month"),
-        calc("3,406 − 1,258 =", "2,148", "Subtract", "last term"),
+        Wm(f'Write &lt;, &gt; or =.{big(sf(1, 3) + " {B} " + sf(1, 5))}', "&gt; (1 third is bigger than 1 fifth)", "Write <, > or =: 1 third ___ 1 fifth", "Fractions", "last week"),
+        calc("35 × 4 =", "140", "Multiply", "last month"),
+        calc("406 − 258 =", "148", "Subtract", "last term"),
     ],
     prereq=[
         dict(q=f'What fraction is shaded?{vis(tbar(3, w=300, h=44))}{big("{F}")}', a="3/10", slide="3 tenths of the bar are shaded. What fraction is shaded?"),
@@ -69,12 +69,12 @@ L = dict(
         dict(stars=3, prompt="Use the cards 0, 2 and 5 once each. Make numbers with 2 decimal places.",
              svg=svg.digit_cards(["0", "2", "5"], w=60, h=78), work=frs("The greatest number is {B}", "The smallest number is {B}"),
              a="5.20. 0.25."),
-        dict(stars=3, prompt="Huan says: “4.06 has 6 tenths.” Is Huan right? Explain.", work=yes_no() + lines(1),
-             a="No. The 6 is in the hundredths column: 6 hundredths. 4.06 has 0 tenths."),
+        dict(stars=3, prompt="Huan says: “5.08 has 8 tenths.” Is Huan right? Explain.", work=yes_no() + lines(1),
+             a="No. The 8 is in the hundredths column: 8 hundredths. 5.08 has 0 tenths."),
     ],
     exit=[
         dict(wide=True, prompt="Write the number: 0 ones, 5 tenths and 6 hundredths.", work=fr("The number is {B}"), a="0.56"),
-        dict(wide=True, prompt="What is the value of the 4 in 8.04?", work=fr("The value is {B}"), a="0.04 (4 hundredths)"),
+        dict(wide=True, prompt="What is the value of the 7 in 3.07?", work=fr("The value is {B}"), a="0.07 (7 hundredths)"),
     ],
 )
 
@@ -86,7 +86,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> 1 whole = 10 tenths = 100 hundredths. An empty tenths column needs a 0 placeholder (7.02, not 7.2). Read 1.35 as “one point three five”.</div>
 <h4>Key model</h4><p>A hundred square as 1 whole (a column is 1 tenth, a square is 1 hundredth) and a Ones / Tenths / Hundredths chart with counters.</p>
 <h4>Avoid</h4><p>“One point thirty-five”. Saying “tens” for “tenths”.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: multiply facts (fluency), fraction × whole number (last week), 3-digit × 1-digit (last month), column subtraction (last term).</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: multiply facts (fluency), compare unit fractions (last week), 2-digit × 1-digit (last month), column subtraction (last term).</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>3 tenths of a bar shaded: 3 out of 10.</li><li>10 tenths = 1 whole.</li><li>7 tenths = 0.7.</li></ul>
 <div class="dnm"><b>Gate:</b> if tenths as a fraction and as a decimal are not secure, start with the tenths bar and counters before hundredths.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>tenths</b> = 1 whole split into 10 equal parts</li><li><b>hundredths</b> = 1 whole split into 100 equal parts</li><li><b>decimal point</b> = the dot after the ones</li></ul>
@@ -99,12 +99,12 @@ L["guide"] = {
 <h4>If stuck</h4><p>Exchange a real 0.1 counter for 10 counters of 0.01 on the chart.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Charts, counters and hundred squares on every desk.</p>
 <h4>Skip if overloaded</h4><p>Protect: read and write numbers from the chart and the number line. Leave the digit cards and Huan (★★★) until reading is secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>0 ones, 5 tenths, 6 hundredths = 0.56: reads a chart into a number.</li><li>The 4 in 8.04 is 0.04: value by column.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>0 ones, 5 tenths, 6 hundredths = 0.56: reads a chart into a number.</li><li>The 7 in 3.07 is 0.07: value by column.</li></ul>
 <h4>Show call</h4><p>Show Tiny's “7 ones and 2 hundredths is 7.2.” “True or false? How do you know?” (False: 7.02.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: the 4 warm-up boxes and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“There are ___ ones, ___ tenths and ___ hundredths. The number is ___.” “The value of the digit ___ in ___ is ___.”</p><h4>Support</h4><p>Ones / Tenths / Hundredths chart, place value counters (1, 0.1, 0.01), hundred squares.</p>""",
 }
-L["warm_guide"] = warm_guide("Multiplication chart for box 1; fraction bars for box 2; place value counters for box 3; grid paper for box 4.")
+L["warm_guide"] = warm_guide("Multiplication chart for box 1; fraction strips for box 2; place value counters for box 3; grid paper for box 4.")
 L["learn_guide"] = _gd(intro="In this part we learn 3 words: tenths, hundredths and decimal point.",
                        point="1 whole splits into 10 tenths; 1 tenth splits into 10 hundredths. The column shows the value of a digit.",
                        ell="Say “tenths” and “tens” slowly: “ten-THS”. Point to a column of the hundred square: “1 tenth”; a square: “1 hundredth”.",
@@ -171,7 +171,7 @@ for p, g in zip(L["youdo"], [
         steps="1. Read the tenths on the line. 2. Find the tenth before the number. 3. Hundredths: go a little further (0.05 is halfway). 4. Dot and letter.",
         tell="“0.02 is very close to 0. 0.86 is close to 0.9.”", ell="Frame: “0.53 is between 0.5 and 0.6.”",
         tier2="Mark the tenth first, then nudge on. Use a hundred square beside the line.",
-        watch="Putting 0.02 at 0.2. Response: “0.2 is 2 tenths. 0.02 is only 2 hundredths.”", tools=[NL]),
+        watch="Putting 0.02 at 0.2. Response: “0.2 is 2 tenths. 0.02 is only 2 hundredths.”", tools=[{"k": "numberline", "from": 0, "to": 1, "step": 0.1, "decimals": 2, "labels": "all", "marks": [0.4, 0.53, 0.02, 0.86]}]),
     _gd(intro="In this problem we check if each equation is true.", point="★★ 0.5 = 0.50 (5 tenths = 50 hundredths). 3 tenths is 0.3, not 0.03.",
         steps="1. Read one line. 2. Put both sides on a chart. 3. Same: True. Not the same: False.", tell="“A 0 at the end does not change the value.”",
         ell="Teach True = right, False = not right.", tier2="Shade both sides on hundred squares.",
@@ -179,18 +179,77 @@ for p, g in zip(L["youdo"], [
     _gd(intro="In this problem we make the greatest and smallest numbers.", point="★★★ Greatest: biggest digit in the ones: 5.20. Smallest: 0 in the ones: 0.25.",
         steps="1. Draw a chart: O . t h. 2. Greatest: 5, then 2, then 0. 3. Smallest: 0, then 2, then 5.",
         tell="“The ones column matters most.”", ell="Frame: “The greatest number is ___ because ___.”", tier2="Move real digit cards on a chart.",
-        watch="Writing 5.02 as greatest. Response: “Compare the tenths: 2 tenths or 0 tenths?”", reveals="Uses place value to order. Skip if overloaded."),
-    _gd(intro="In this problem we check Huan and explain.", point="★★★ The 6 in 4.06 is in the hundredths: 6 hundredths, 0 tenths.",
-        steps="1. Write 4.06 in a chart. 2. Find the 6. 3. Name its column. 4. Write why Huan is not right.",
-        tell="“Look at the column, not the order of the digits.”", ell="Frame: “Huan is not right because the 6 is in the ___.”",
-        tier2="Counters on a chart.", watch="Agreeing with Huan. Response: “What is in the tenths column?”", reveals="Values digits by column."),
+        watch="Writing 5.02 as greatest. Response: “Compare the tenths: 2 tenths or 0 tenths?”", reveals="Uses place value to order. Skip if overloaded.", tools=[PV("5.20"), PV("0.25")]),
+    _gd(intro="In this problem we check Huan and explain.", point="★★★ The 8 in 5.08 is in the hundredths: 8 hundredths, 0 tenths.",
+        steps="1. Write 5.08 in a chart. 2. Find the 8. 3. Name its column. 4. Write why Huan is not right.",
+        tell="“Look at the column, not the order of the digits.”", ell="Frame: “Huan is not right because the 8 is in the ___.”",
+        tier2="Counters on a chart.", watch="Agreeing with Huan. Response: “What is in the tenths column?”", reveals="Values digits by column.", tools=[PV("5.08")]),
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [
     _gd(intro="In this problem we write a number from its parts.", point="0 ones, 5 tenths, 6 hundredths = 0.56.", reveals="Reads place value into a number.",
-        ell="Read it aloud.", tier2="Allow a chart.", watch="Writing 56 or 5.6. Note it; reteach the columns."),
-    _gd(intro="In this problem we find the value of a digit.", point="The 4 in 8.04 is 4 hundredths = 0.04.", reveals="Values a digit by its column.",
-        ell="Read it aloud. Point to the box.", tier2="Allow a chart.", watch="Writing 4 tenths. Note it; reteach the placeholder 0."),
+        ell="Read it aloud.", tier2="Allow a chart.", watch="Writing 56 or 5.6. Note it; reteach the columns.", tools=[PV("0.56")]),
+    _gd(intro="In this problem we find the value of a digit.", point="The 7 in 3.07 is 7 hundredths = 0.07: the 0 holds the tenths place.", reveals="Values a digit by its column.",
+        ell="Read it aloud. Point to the box.", tier2="Allow a chart.", watch="Writing 0.7 (7 tenths). Note it; reteach the placeholder 0.", tools=[PV("3.07")]),
 ]): p["guide"] = g
 L["youdo"].insert(3, L["youdo"].pop(4))  # the number line (CCSS test type) is the first ★★, so it stays on the sheet
+
+def sup(c, v, say, tools):
+    return dict(concrete=c, visual=v, say=say, tools=tools)
+
+
+CH = "Ones / Tenths / Hundredths chart with place value counters (1, 0.1, 0.01)."
+SUP = {
+    "prereq": [
+        sup(["Fraction strip in 10 parts; cover 3 parts."], ["Draw a bar in 10 parts and shade 3."], "“3 of 10 equal parts is 3 tenths.”", [{"k": "fractionbar", "den": 10, "shaded": 3}]),
+        sup(["Lay 10 tenth strips on top of a whole strip: they fill it."], ["Draw a whole bar split into 10; count the parts."], "“10 tenths fill 1 whole.”", [{"k": "fractionbar", "den": 10, "shaded": 10}]),
+        sup([CH, "Put 7 tenth counters in the tenths column."], ["Decimal grid: shade 7 columns."], "“7 tenths is 0.7.”", [PV("0.7"), DG(70)]),
+    ],
+    "ido": [
+        sup(["Hundred square: lay 3 strips of 10 and 5 single squares on it."], ["Ring each full column (tenth) and count the extra squares."], "“A full column is 1 tenth. A square is 1 hundredth.”", [DG(35), PV("0.35")]),
+        sup([CH, "Put 4 ones and 6 hundredths; leave tenths empty.", "Write a digit under each column: 4, 0, 6."], ["Draw the chart and write 0 in the empty column."], "“The 0 holds the tenths place.”", [PV("4.06")]),
+    ],
+    "wedo": [
+        sup([CH, "Show 0.83; move the 8 tenths to one side and the 3 hundredths to the other."], ["Decimal grid: 8 columns (0.8) and 3 squares (0.03)."], "“0.83 is 0.8 and 0.03.”", [PV("0.83"), DG(83)]),
+        sup([CH, "Show 0.83; exchange 1 tenth for 10 hundredths: 7 tenths and 13 hundredths."], ["Decimal grid: 7 columns and 13 squares."], "“1 tenth is 10 hundredths, so the value stays 0.83.”", [PV("0.83"), DG(83)]),
+        sup([CH, "Build 7 ones and 2 hundredths; build 7.2 next to it.", "Compare the tenths columns."], ["Draw both charts; write 7.02 and 7.2."], "“7.2 has 2 tenths. Tiny had 0 tenths.”", [PV("7.02"), PV("7.2")]),
+        sup(["Write each number on a chart.", "Point to the tenths column for each."], ["Draw a chart; ring the tenths digit in each number."], "“Tenths is the first place after the point.”", [PV("5.3"), PV("0.53")]),
+    ],
+    "youdo": [
+        sup([CH, "Copy the counters: 2 tenths, 3 hundredths."], ["Decimal grid: shade 2 columns and 3 squares."], "“No ones: write 0 before the point.”", [PV("0.23"), DG(23)]),
+        sup(["Hundred square: put 8 single squares on it."], ["Count the shaded squares: no full column."], "“8 hundredths is 0.08.”", [DG(8), PV("0.08")]),
+        sup([CH, "Put 3 tenths and 5 hundredths: read 0.35. Then 8 tenths and 6 hundredths."], ["Decimal grid for each sum."], "“Each digit goes in its own column.”", [PV("0.35"), PV("0.86"), DG(86)]),
+        sup(["Number line on the floor 0 to 1 in tenths; stand on 0.5 and step a little on for 0.53."], ["Zoom: draw 0.5 to 0.6 split into 10 hundredths."], "“Find the tenth first, then the hundredths.”", [{"k": "numberline", "from": 0, "to": 1, "step": 0.1, "decimals": 2, "marks": [0.4, 0.53, 0.02, 0.86]}, {"k": "numberline", "from": 0.5, "to": 0.6, "step": 0.01, "decimals": 2, "marks": [0.53]}]),
+        sup(["Tens / Ones / Tenths / Hundredths chart: write each number.", "Read the column above the 4."], ["Draw the chart and ring the 4."], "“The column gives the value.”", [{"k": "pvchart", "cols": ["T", "O", "t", "h"], "digits": "42.03"}, PV("8.04")]),
+        sup(["Decimal grids: shade 0.5 and 0.50; shade 3 tenths and 0.03."], ["Compare the shaded parts."], "“Same shaded amount means equal.”", [DG(50), DG(30)]),
+        sup(["Digit cards 0, 2, 5 on a chart O . t h.", "Biggest card in the ones for the greatest; 0 in the ones for the smallest."], ["Write each try in a chart and compare from the left."], "“The ones column matters most.”", [PV("5.20"), PV("0.25")]),
+        sup([CH, "Build 5.08: 5 ones, 0 tenths, 8 hundredths."], ["Draw the chart; write 5, 0, 8 in the columns."], "“The 8 is in the hundredths column.”", [PV("5.08")]),
+    ],
+    "exit": [
+        sup([CH, "Put 5 tenths and 6 hundredths."], ["Decimal grid: 5 columns and 6 squares."], "“0 ones, 5 tenths, 6 hundredths is 0.56.”", [PV("0.56"), DG(56)]),
+        sup([CH, "Build 3.07; read the column of the 7."], ["Draw the chart; ring the 7."], "“2 places after the point is hundredths.”", [PV("3.07")]),
+    ],
+}
+for sec, lst in SUP.items():
+    assert len(lst) == len(L[sec]), (sec, len(lst))
+    for p, sp in zip(L[sec], lst):
+        p["guide"] = p["guide"] + _gd(support=sp)
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we multiply 8 × 7.", steps=["8 × 7 is double 4 × 7.", "4 × 7 = 28.", "28 + 28 = 56."], point="8 sevens is 2 lots of 4 sevens.",
+        ell="Frame: “8 × 7 = 56.”", tier2="Multiplication chart: row 8, column 7.", watch="Writing 54. Response: “Double 28.”", tools=[{"k": "multchart", "hit": [8, 7]}],
+        support=sup(["8 rows of 7 counters; split after 4 rows."], ["Draw an 8 by 7 array split in half."], "“28 and 28 make 56.”", [{"k": "array", "rows": 8, "cols": 7, "showTotal": True}])),
+    _gd(intro="In this box we compare 1 third and 1 fifth.", steps=["Both have 1 part.", "Thirds are bigger parts than fifths.", "Write &gt;."], point="With the same numerator, fewer parts in the whole means bigger parts.",
+        ell="Frame: “1 third is greater than 1 fifth.”", tier2="Fraction strips: thirds and fifths.", watch="Writing &lt; because 3 &lt; 5. Response: “Which piece is bigger?”",
+        tools=[{"k": "fractionbar", "den": 3, "shaded": 1}, {"k": "fractionbar", "den": 5, "shaded": 1}],
+        support=sup(["Fold 2 paper strips: one into 3, one into 5.", "Compare 1 part of each."], ["Draw 2 equal bars in 3 and 5 parts; shade 1 of each."], "“The more parts, the smaller each part.”", [{"k": "fractionbar", "den": 3, "shaded": 1}, {"k": "fractionbar", "den": 5, "shaded": 1}])),
+    _gd(intro="In this box we multiply 35 × 4.", steps=["30 × 4 = 120.", "5 × 4 = 20.", "120 + 20 = 140."], point="Split 35 into tens and ones and multiply each part.",
+        ell="Frame: “35 × 4 = 140.”", tier2="Place value counters: 4 rows of 3 tens and 5 ones.", watch="Writing 125 (only 30 × 4 + 5). Response: “Multiply the ones too.”", tools=[{"k": "column", "op": "×", "a": 35, "b": 4}],
+        support=sup(["Make 35 four times with place value counters: 12 tens and 20 ones.", "Exchange: 14 tens = 140."], ["Area model: 30 + 5 by 4."], "“4 lots of 30 and 4 lots of 5.”", [{"k": "array", "rows": 4, "cols": 35, "split": 30, "showTotal": True}])),
+    _gd(intro="In this box we subtract 406 − 258.", steps=["Ones: 6 − 8: exchange; 0 tens, so exchange 1 hundred for 10 tens first.", "16 − 8 = 8; tens 9 − 5 = 4.", "Hundreds 3 − 2 = 1. Answer 148."],
+        point="When the tens column is 0, we exchange 1 hundred for 10 tens, then 1 ten for 10 ones. The number stays 406.", ell="Frame: “406 minus 258 is 148.”", tier2="Place value counters.",
+        watch="Writing 252 (smaller from bigger). Response: “Top minus bottom: exchange.”", tools=[{"k": "column", "op": "-", "a": 406, "b": 258}],
+        support=sup(["Show 406 with counters; exchange 1 hundred for 10 tens, then 1 ten for 10 ones.", "Take away 258."], ["Number line: 258 to 406, count up 2, 40, 100, 6."], "“Exchange, do not change the number.”", [{"k": "pvchart", "digits": 406}, {"k": "numberline", "from": 250, "to": 410, "step": 10, "open": True, "jumps": [[258, 260, "2"], [260, 300, "40"], [300, 400, "100"], [400, 406, "6"]]}])),
+]
+
 big_boxes(L)
 finish(L)

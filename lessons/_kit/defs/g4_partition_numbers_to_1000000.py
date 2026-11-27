@@ -8,6 +8,7 @@ in standard form, in We Do, You Do and Exit. Also practised: multiple choice, Tr
 Pictures are our own: place value charts, part-whole models with wide boxes for big numbers. Year build yb77."""
 from defs._yb77 import (N, attach, finish_warm, guide, gd, big, fr, frs, TF, wq, Wm, calc, mc, choices, pvchart, pw, wb,
                         COLS5, COLS6)
+from lessons import lines
 
 C4 = ("Th", "H", "T", "O")
 PV = lambda d, cols=COLS6: {"k": "pvchart", "cols": list(cols), "digits": str(d)}
@@ -30,7 +31,7 @@ L = dict(
     wrm="WRM Year 5 · Autumn Block 1 · Step 8",
     prereq=[
         dict(q=big(f"In 231,465 the 3 is worth {B6}."), a="30,000", slide="In 231,465, what is the 3 worth?"),
-        dict(q=wq("Join the parts.", None, "700 + 80 + 9 = {B}"), a="789", slide="700 + 80 + 9 = ___"),
+        dict(q=wq("Complete.", None, "700 + 80 + 9 = {B}"), a="789", slide="700 + 80 + 9 = ___"),
         dict(q=big(f"10 hundreds = {B5}"), a="1,000", slide="10 hundreds = ___"),
     ],
     intro=dict(
@@ -54,7 +55,7 @@ L = dict(
              a="one hundred thirty-four thousand, nine hundred twenty-three", notes="This is a test question. Read the thousands group, say “thousand”, then the last 3 digits."),
         dict(wide=True, prompt="Write the number in standard form.", work=big(f"80,000 + 2,000 + 100 + 60 + 3 = {B6}"), a="82,163",
              notes="This is a test question. Put each value in its column: 8 TTh, 2 Th, 1 H, 6 T, 3 O."),
-        dict(wide=True, prompt="Aisha writes: 45,627 = 40 + 50,000 + 600 + 2 + 7,000. Circle True or False. Explain.", svg=pvchart([45627], cols=COLS5), work=TF,
+        dict(wide=True, prompt="Aisha writes: 45,627 = 40 + 50,000 + 600 + 2 + 7,000. Circle True or False. Explain.", svg=pvchart([45627], cols=COLS5), work=TF + lines(1),
              a="False. 40,000 + 5,000 + 600 + 20 + 7", notes="Each digit's value depends on its column. The 4 is 40,000, not 40."),
     ],
     youdo=[
@@ -62,7 +63,7 @@ L = dict(
         dict(stars=1, wide=True, prompt="Write the number in standard form.", work=big(f"600,000 + 40,000 + 5,000 + 200 + 7 = {B7}"), a="645,207"),
         dict(stars=1, prompt="Complete.", work=big(f"In 45,627 the 4 is worth {B6}."), a="40,000"),
         dict(stars=2, wide=True, prompt="Complete the part-whole model.", svg=pw(674000, [500000, None, 4000], bw=170), work="", a="170,000"),
-        dict(stars=2, wide=True, prompt="Complete.", work=big(f"35,462 = 30,000 + 4,000 + {B5} + 60 + 2"), a="1,400"),
+        dict(stars=2, wide=True, prompt="Complete.", work=big("35,462 =") + big(f"30,000 + 4,000 + {B5}") + big("+ 60 + 2"), a="1,400"),
         dict(stars=2, wide=True, prompt="Write 408,056 in expanded form.", work=big("408,056 =") + frs(f"{B7} + {B5} +", f"{wb(3)} + {wb(2)}"), a="400,000 + 8,000 + 50 + 6"),
         dict(stars=3, wide=True, prompt="Which is equal to 63,205? Circle it.", work=mc(["60,000 + 3,000 + 200 + 5", "60,000 + 300 + 20 + 5", "6,000 + 3,000 + 200 + 5"]),
              a="a) 60,000 + 3,000 + 200 + 5"),
@@ -173,3 +174,106 @@ attach(L, {
           "Writing 7,509. Note it.", reveals="Holds zeros in standard form."),
     ],
 })
+
+# ---- 27 Nov QA (qw5 b05): visual / concrete support cards, warm-up notes and pre-loaded tools
+from lessons import _gd as _gd0  # noqa: E402
+
+
+def S(concrete, visual, say, tools, ideas=None, ptools=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas:
+        d["ideas"] = ideas
+    return (d, ptools)
+
+
+def _sup(L, d):
+    for sec, lst in d.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, (s, pt) in zip(L[sec], lst):
+            kw = dict(getattr(p["guide"], "kw", {}) or {})
+            kw["support"] = s
+            if pt is not None:
+                kw["tools"] = pt
+            p["guide"] = gd(**kw)
+
+PWT = lambda w, parts: {"k": "partwhole", "whole": w, "parts": parts}
+_sup(L, {
+    "prereq": [
+        S(["Write 231,465 on a mat, one digit per column.", "Put a counter on the 3. Name the column: ten thousands."], ["Write the value under each digit. The 3 is 30,000."],
+          "“3 ten thousands are 30,000.”", [PV(231465)]),
+        S(["Put 7 hundred, 8 ten and 9 one counters on a H T O chart.", "Read the chart."], ["Draw a part-whole model: 700, 80, 9 make 789."],
+          "“Each part goes in its own column.”", [PWT(789, [700, 80, 9])]),
+        S(["Put 10 hundred counters in the hundreds.", "Exchange them for 1 thousand counter."], ["Count in hundreds on a number line: 100, 200 ... 1,000."],
+          "“10 hundreds make 1 thousand.”", [PV(1000, C4), {"k": "numberline", "from": 0, "to": 1000, "step": 100, "labels": "all"}]),
+    ],
+    "ido": [
+        S(["Build 21,067 with counters.", "Move each column into its own part box.", "The hundreds are empty: no part."], ["Draw a part-whole model: 20,000, 1,000, 60, 7."],
+          "“Each part is a digit's value.”", [PV(21067, COLS5), PWT(21067, [20000, 1000, 60, 7])]),
+        S(["Build 204,539 with counters.", "Move each column of counters into a part."], ["Write the value under each digit, skip the 0."],
+          "“5 parts, one for each digit that is not 0.”", [PV(204539), PWT(204539, [200000, 4000, 500, 30, 9])]),
+        S(["Build 4,326 with counters.", "Exchange 1 thousand counter for 10 hundred counters.", "Count the hundreds: 13."], ["Draw 2 part-whole models: 4,000 + 300 + 20 + 6 and 3,000 + 1,300 + 20 + 6."],
+          "“We moved 1,000. The total is still 4,326.”", [PV(4326, C4), PWT(4326, [3000, 1300, 20, 6])]),
+    ],
+    "wedo": [
+        S(["Build 134,923 with counters.", "Say each column's value as you point."], ["Write each value under the chart. Join them with +."],
+          "“Expanded form adds every digit's value.”", [PV(134923), PWT(134923, [100000, 30000, 4000, 900, 20, 3])]),
+        S(["Cover the last 3 digits with a card. Read “134 thousand”.", "Uncover. Read “923”."], ["Draw a line at the comma. Write the words for each group."],
+          "“The comma tells us to say thousand.”", [PV(134923)]),
+        S(["Put 8, 2, 1, 6, 3 counters in the TTh, Th, H, T, O columns.", "Read the chart."], ["Write each value in a chart, one digit per column."],
+          "“One digit in each column.”", [PV(82163, COLS5), PWT(82163, [80000, 2000, 100, 60, 3])]),
+        S(["Build Aisha's parts: 40 is 4 tens, 50,000 is 5 ten thousands.", "Build 45,627. Compare the two."], ["Add Aisha's parts: 57,642. Is it 45,627?"],
+          "“The 4 is in the ten thousands, so it is 40,000.”", [PV(45627, COLS5), PV(57642, COLS5)]),
+    ],
+    "youdo": [
+        S(["Build 52,318 with counters.", "Find the thousands and the tens counters."], ["Write each value under the chart."], "“2 thousands are 2,000. 1 ten is 10.”",
+          [PV(52318, COLS5), PWT(52318, [50000, 2000, 300, 10, 8])]),
+        S(["Put 6, 4, 5, 2, 0, 7 counters in the columns.", "No tens: write 0."], ["Write the digits in a chart."], "“An empty column needs a 0.”",
+          [PV(645207), PWT(645207, [600000, 40000, 5000, 200, 7])]),
+        S(["Write 45,627 on a mat.", "Point to the 4. Name the column."], ["Write the value under each digit."], "“The 4 is in the ten thousands: 40,000.”", [PV(45627, COLS5)]),
+        S(["Build 674,000 with counters.", "Take away 500,000 and 4,000.", "Count what is left: 1 hundred thousand, 7 ten thousands."],
+          ["Bar model: whole 674,000, parts 500,000, ?, 4,000."], "“The parts must add to the whole.”",
+          [PWT(674000, [500000, "?", 4000]), {"k": "barmodel", "mode": "partwhole", "whole": 674000, "parts": [500000, "?", 4000], "answer": 170000}]),
+        S(["Build 35,462. Exchange 1 thousand for 10 hundreds.", "Count the hundreds: 14."], ["Draw 2 part-whole models: standard and with 1,400."],
+          "“We moved 1,000 into the hundreds.”", [PV(35462, COLS5), PWT(35462, [30000, 4000, 1400, 60, 2])]),
+        S(["Build 408,056 with counters.", "Move each column into a part. Skip the empty columns."], ["Write the value under each digit."],
+          "“0 ten thousands and 0 hundreds: no parts.”", [PV(408056), PWT(408056, [400000, 8000, 50, 6])]),
+        S(["Build 63,205 with counters.", "Build each choice. Which one matches?"], ["Add each choice: a) 63,205, b) 60,325, c) 9,205."],
+          "“Only a) gives the same number.”", [PV(63205, COLS5)]),
+        S(["Cover the last 3 digits: read “26 thousand”.", "Uncover: read “045”, forty-five."], ["Draw a line at the comma. Write words for each group."],
+          "“0 hundreds: we do not say hundred.”", [PV(26045, COLS5)]),
+    ],
+    "exit": [
+        S(["Build 438,390 with counters.", "Move each column into a part."], ["Write the value under each digit."], "“Each part is a digit's value.”",
+          [PV(438390), PWT(438390, [400000, 30000, 8000, 300, 90])], ptools=[PV(438390)]),
+        S(["Put 7 counters in the ten thousands, 5 in the hundreds, 9 in the ones.", "Write 0 in the empty columns."], ["Write the digits in a chart."],
+          "“Zeros hold the empty columns: 70,509.”", [PV(70509, COLS5)], ptools=[PV(70509, COLS5)]),
+    ],
+})
+
+L["warm4_guides"] = [
+    _gd0(intro="In this box we multiply 7 × 8.", steps=["Think 7 × 4 = 28.", "Double it: 56.", "Write 56."],
+         point="7 × 8 is 7 groups of 8; doubling 7 × 4 gives the same total.", ell="Frame: “7 times 8 is ___.”",
+         tier2="Use the multiplication chart: row 7, column 8.", watch="Writing 54 or 63. Response: “Count in 8s 7 times.”",
+         tools=[{"k": "multchart", "hit": [7, 8]}],
+         support=dict(concrete=["Make 7 rows of 8 counters.", "Split into 2 halves of 7 × 4 = 28."], visual=["Draw a 7 by 8 array split after 4 columns."],
+                      say="“28 and 28 make 56.”", tools=[{"k": "array", "rows": 7, "cols": 8, "split": 4, "showTotal": True}])),
+    _gd0(intro="In this box we find 1,000 more.", steps=["Find the thousands digit: 6.", "Add 1 thousand: 7.", "Write 257,301."],
+         point="1,000 more changes only the thousands, because we add 1 thousand.", ell="Frame: “1,000 more than ___ is ___.”",
+         tier2="Add 1 counter to the thousands on a chart.", watch="Changing the hundreds (256,401). Response: “Which place is 1,000?”",
+         tools=[PV(256301)],
+         support=dict(concrete=["Build 256,301 with counters.", "Add 1 thousand counter."], visual=["Number line 255,000 to 258,000. Jump 1,000."],
+                      say="“Only the thousands change.”", tools=[PV(256301), {"k": "numberline", "from": 255000, "to": 258000, "step": 1000, "marks": [256301, 257301], "jumps": [[256301, 257301, "+ 1,000"]]}])),
+    _gd0(intro="In this box we subtract 520 − 300.", steps=["Take 3 hundreds from 5 hundreds: 2 hundreds.", "Tens and ones stay: 20.", "Write 220."],
+         point="Subtracting hundreds changes only the hundreds.", ell="Frame: “520 − 300 = ___.”",
+         tier2="Build 520 with base 10 blocks. Take 3 flats.", watch="Writing 820 (added). Response: “Minus means take away.”",
+         tools=[{"k": "pvchart", "cols": ["H", "T", "O"], "digits": 520}],
+         support=dict(concrete=["Build 520 with 5 flats and 2 rods.", "Take away 3 flats."], visual=["Number line: jump back 300 from 520 to 220."],
+                      say="“5 hundreds take away 3 hundreds is 2 hundreds.”",
+                      tools=[{"k": "numberline", "from": 200, "to": 550, "step": 50, "marks": [220, 520], "jumps": [[520, 220, "− 300"]]}])),
+    _gd0(intro="In this box we find 10,000 less.", steps=["Find the ten thousands digit: 6.", "Take 1 ten thousand: 5.", "Write 54,309."],
+         point="10,000 less changes only the ten thousands, because we take 1 ten thousand.", ell="Frame: “10,000 less than ___ is ___.”",
+         tier2="Take 1 counter from the ten thousands on a chart.", watch="Writing 63,309. Response: “Which place is 10,000?”",
+         tools=[PV(64309, COLS5)],
+         support=dict(concrete=["Build 64,309 with counters.", "Take away 1 ten thousand counter."], visual=["Number line 50,000 to 70,000. Jump back 10,000."],
+                      say="“Only the ten thousands change.”", tools=[PV(64309, COLS5)])),
+]

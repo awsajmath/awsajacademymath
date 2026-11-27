@@ -33,3 +33,26 @@
 - [teacher-notes] exit Points were the answer only -> say why (line up columns, first different column decides; more digits is greater); exit tools added
 - answers recomputed: correct. CCSS NBT Q4 type present (You Do 2 and 3, exit 1).
 - [support] support cards on 20 problems + 4 warm4_guides (set as each box's guide); tools preloaded (pvchart with both numbers and fitting columns, number lines around the numbers)
+
+## G4_Compare_and_order_numbers_to_1000000
+- [repeat] warm4 boxes 1, 2 and 4 were place value / 1,000 more / read and write numbers (today's domain, "last week") -> shape "A hexagon has ___ sides." (6), perimeter of a 5 cm square (20 cm), 612 − 348 = 264; box 3 8 × 7 kept; strands, tier2, Rotate line updated
+- [repeat] exit 1 was the same two items as We Do 2 (726,189 / 725,189; 96,121 / 96,211) -> 538,204 ___ 538,402 (&lt;) and 87,650 ___ 87,560 (&gt;)
+- [picture-mismatch] I Do 1 "Shade the column that decides." but the column is already shaded -> "Compare. Write &lt;, &gt; or =."
+- [other] check letters showed B, A, C on the page (the full-width compare is packed first) -> reordered the check so the compare is A
+- [teacher-notes] Points of check C, We Do 2, You Do 6 and both exits were answers only ("&gt;; &lt;.", "96,1.. &lt; 96,2..") -> say which column decides and why; exit tools added
+- answers recomputed (incl. 9 and 0 missing digits, Mo right, TF T F T): correct. CCSS NBT Q4 type present (We Do 2, exit 1).
+- [support] support cards on 19 problems + 4 warm4_guides (set as each box's guide); tools preloaded (pvchart both numbers, number lines around them)
+
+## G4_Compare_calculations
+- [practice-level] warm4 box 3: 0.6 + 0.25 (decimal addition, G5) -> rounding "Round 4,372 to the nearest hundred." (4,400, non-operation); strands, tier2, Rotate line updated
+- [omission] We Do 3 (Tiny, "Explain.") had only True / False boxes -> "because" + a writing line
+- [other] check letters showed B, A, C on the page (full-width compare packed first) -> reordered so the compare is A
+- [teacher-notes] exit 2 Point gave the answer only -> says why (872 is in both, only the other part decides); exit tools added
+- answers recomputed (incl. 40,624; We Do 2 b; You Do 6 three answers): correct. ccss blank in the def (WRM Y5 support step) -> left. No CCSS gaps listed. Warm box 2 (negative numbers) kept: not today's skill.
+- [support] support cards on 20 problems + 4 warm4_guides (set as each box's guide); tools preloaded (bar models part-whole with the problem's numbers, compare a/b)
+
+## G4_Compare_fractions_less_than_1
+- [practice-level] warm4 box 2: 4,000 − 1,250 (4-digit) -> 800 − 250 = 550 (3-digit)
+- [wording-sped-ell] We Do 4 "Is Tiny right?" had no command verb -> "Is Tiny right? Circle Yes or No."
+- answers recomputed (8/20; 3; yes; all 14 comparisons; Esther; 3/18 &lt; 7/10): correct. All fractions on sheet and slides stacked (checked pages). Notes and tools already complete; no CCSS gaps listed.
+- [support] support cards on 20 problems + 4 warm4_guides (set as each box's guide); tools preloaded (fraction lines with the problem's denominators and marks, fraction bars, number lines, bar model for "3 times as many")

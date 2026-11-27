@@ -66,7 +66,7 @@ L = dict(
              svg=col(xeq([(2, 5), "=", (None, 15)], fs=36), cmp((2, 5), (7, 15), fs=38), gap=10),
              a="2/5 = 6/15, so 2/5 < 7/15",
              notes="ASK: '5 × what = 15?' (× 3.) 'So 2 × 3 = 6.' 2/5 = 6/15. 'Now compare 6/15 and 7/15.' Partner A finds the equivalent fraction, partner B writes the sign."),
-        dict(prompt="Tiny is comparing. Is Tiny right?",
+        dict(prompt="Tiny is comparing. Is Tiny right? Circle Yes or No.",
              svg=col(bubble("Tiny", [(4, 5), "&lt;", (4, 9)], fs=40), pair((4, 5), (4, 9)), gap=8),
              work=f'<p class="choices"><span class="ch">Yes</span><span class="ch">No</span></p>', a="No. 4/5 > 4/9 (fifths are bigger than ninths).",
              notes="Cold call: 'Tiny says 4/5 is less. Look at the bars. Which shaded part is longer?' 'Tiny looked at the 9 and thought bigger. More parts means smaller parts.'"),
@@ -205,10 +205,102 @@ for p, g in zip(L["exit"], [
 # ---------- Spaced warm-up: 4 large boxes, boxes 1-2 easier, 3-4 harder (Tim, 24 Nov).
 L["warm4"] = [
     dict(q='<p class="big">6 × 70 =</p>', a="420", slide="6 × 70 = ___", strand="Multiply", when="last month", calc=True),
-    dict(q='<p class="big">4,000 − 1,250 =</p>', a="2,750", slide="4,000 − 1,250 = ___", strand="Add and subtract", when="fluency", calc=True),
+    dict(q='<p class="big">800 − 250 =</p>', a="550", slide="800 − 250 = ___", strand="Add and subtract", when="fluency", calc=True),
     dict(q=f'Ali has 4 stickers. Sara has 3 times as many. How many stickers does Sara have?<p class="frame">{BOX}</p>', a="12",
          slide="Ali has 4 stickers. Sara has 3 times as many. How many does Sara have?", strand="Multiplicative comparison", when="last week"),
     dict(q=f'Round 7,481 to the nearest 100.<p class="frame">{BOX}</p>', a="7,500", slide="Round 7,481 to the nearest 100.",
          strand="Place value", when="last term"),
 ]
 L["student_intro"] = "In this lesson we will compare two fractions less than 1. We write &lt;, &gt; or =."
+
+
+# ---------------------------------------------------------------- 26 Nov: support cards + warm-up guides (QA qw5)
+def _S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _add_support(L, S):
+    for sec, lst in S.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, s in zip(L[sec], lst):
+            p["guide"] = (p.get("guide") or "") + _gd(support=s)
+
+
+FL = lambda dens, marks: {"k": "fractionlines", "dens": dens, "marks": marks}
+FB = lambda d, n: {"k": "fractionbar", "den": d, "shaded": n}
+
+
+def _cmp(a, b, why):
+    """a, b = (n, d) fractions less than 1; why = the reason in words."""
+    fa, fb = f"{a[0]}/{a[1]}", f"{b[0]}/{b[1]}"
+    dens = sorted({a[1], b[1]}) if max(a[1], b[1]) <= 12 else [min(a[1], b[1])]
+    return _S([f"Take 2 fraction strips of the same length (1 whole each).", f"Show {fa} on one strip and {fb} on the other.",
+               "Line up the left ends. The longer shaded part is the greater fraction."],
+              [f"Draw 2 bars of the same length, one under the other.", f"Split and shade {fa} and {fb}.", "Compare the shaded lengths."],
+              f"“{why}”", [FL(dens, [m for m, d in ((fa, a[1]), (fb, b[1])) if d <= 12]), FB(a[1], a[0]) if a[1] <= 12 else FB(b[1], b[0])])
+
+
+_add_support(L, {
+    "prereq": [
+        _S(["Take a fifths strip. Shade 2 fifths.", "Lay a twentieths strip under it.", "Count the twentieths under the shaded part: 8."], ["Draw a bar in 5 parts, shade 2.", "Split each fifth into 4: count 8 of 20."],
+           "“Each fifth is 4 twentieths, so 2 fifths is 8 twentieths.”", [FL([5, 20], ["2/5"]), {"k": "multchart", "col": 4}]),
+        _S(["Fold a strip into 8 equal parts.", "Shade 3. Point: 3 parts shaded (numerator), 8 parts in the whole (denominator)."], ["Draw a bar in 8 parts. Shade 3. Label 3 shaded, 8 in all."],
+           "“The numerator counts the parts we have.”", [FB(8, 3)]),
+        _S(["Fold a strip into 8, then fold it in half: 4 eighths in each half.", "Shade 3 eighths. Is it past the fold?"], ["Draw a 0 to 1 number line in eighths. Mark 1/2 and 3/8."],
+           "“3/8 stops before the half, so it is less than 1/2.”", [FL([2, 8], ["3/8", "1/2"])]),
+    ],
+    "ido": [
+        _cmp((2, 5), (4, 5), "Same size parts: 4 fifths is more than 2 fifths."),
+        _cmp((1, 3), (1, 7), "More parts in the whole means smaller parts, so 1 third is more than 1 seventh."),
+        _cmp((7, 10), (3, 5), "Each fifth is 2 tenths, so 3/5 = 6/10, and 7 tenths is more than 6 tenths."),
+    ],
+    "wedo": [
+        _cmp((3, 8), (7, 8), "Same size parts: 7 eighths is more than 3 eighths."),
+        _cmp((3, 10), (3, 4), "3 parts each, but quarters are bigger than tenths."),
+        _S(["Take a fifths strip and a fifteenths strip.", "Shade 2 fifths. Count the fifteenths under it: 6.", "Compare 6 fifteenths with 7 fifteenths."],
+           ["Draw a bar in 5 parts, split each into 3: 15 parts.", "Shade 2 fifths = 6 fifteenths. Shade 7 fifteenths on a second bar."], "“Each fifth is 3 fifteenths, so 2/5 = 6/15, less than 7/15.”",
+           [FL([5, 15], ["2/5", "7/15"]), {"k": "multchart", "col": 5}]),
+        _cmp((4, 5), (4, 9), "4 parts each, but fifths are bigger than ninths, so 4/5 is greater: Tiny is wrong."),
+    ],
+    "youdo": [
+        _cmp((1, 4), (3, 4), "Same size parts: 3 quarters is more than 1 quarter."),
+        _cmp((1, 4), (1, 3), "1 part each: thirds are bigger than quarters."),
+        _cmp((7, 9), (4, 9), "Same size parts: compare 7 ninths and 4 ninths, then 5 and 7 twelfths."),
+        _cmp((4, 10), (4, 7), "4 parts each: sevenths are bigger than tenths. Then 5/9 and 5/6 the same way."),
+        _cmp((2, 3), (5, 6), "Each third is 2 sixths, so 2/3 = 4/6, less than 5/6."),
+        _cmp((2, 3), (7, 12), "Each third is 4 twelfths, so 2/3 = 8/12, more than 7/12. Then 4/5 = 8/10."),
+        _S(["Share 2 equal bags of cubes (88 cubes each): one into 8 groups, one into 11 groups.", "Take 3 groups from each. Which pile is bigger?"],
+           ["Draw 2 bars the same length: 8 parts and 11 parts. Shade 3 of each."], "“Eighths are bigger than elevenths, so 3/8 is more: Esther.”", [FL([8, 11], ["3/8", "3/11"])]),
+        _S(["Fold a strip of 18 parts in half: 9 on each side. Shade 3: before the fold.", "Fold a tenths strip in half: 5 each side. Shade 7: past the fold."],
+           ["Draw a 0 to 1 number line. Mark 1/2.", "Put 3/18 left of 1/2 and 7/10 right of it."], "“One is less than a half, one is more than a half.”",
+           [FL([2, 10], ["1/2", "7/10"]), {"k": "numberline", "from": 0, "to": 1, "den": 2}]),
+    ],
+    "exit": [
+        _cmp((3, 4), (5, 8), "Each quarter is 2 eighths, so 3/4 = 6/8, more than 5/8."),
+        _cmp((3, 10), (3, 23), "3 parts each: tenths are bigger than twenty-thirds."),
+    ],
+})
+
+L["warm4_guides"] = [
+    _gd(intro="We find 6 × 70.", steps=["6 × 7 = 42.", "6 × 70 is 10 times as much.", "420."], point="70 is 7 tens, so 6 × 70 is 6 × 7 tens = 42 tens = 420.",
+        ell="Frame: “6 × 7 tens is ___ tens.”", tier2="Place value counters: 6 groups of 7 tens.", watch="Writing 42. Response: “42 ones or 42 tens?”",
+        tools=[{"k": "equalgroups", "groups": 6, "each": 70, "total": 420}],
+        support=_S(["Make 6 groups of 7 tens counters.", "Count the tens: 42 tens. Exchange 40 tens for 4 hundreds."], ["Draw 6 bars of 70. Count in 70s."], "“42 tens is 420.”",
+                   [{"k": "pvchart", "cols": ["H", "T", "O"], "digits": 420}])),
+    _gd(intro="We subtract 250 from 800.", steps=["800 − 200 = 600.", "600 − 50 = 550."], point="Take away the hundreds, then the tens.", ell="Frame: “800 take away 250 is ___.”",
+        tier2="Number line in 50s.", watch="Writing 650. Response: “Take 200, then 50.”", tools=[{"k": "numberline", "from": 500, "to": 800, "step": 50, "labels": "all", "jumps": [[800, 600, "−200"], [600, 550, "−50"]]}],
+        support=_S(["Build 800 with 8 hundred flats.", "Exchange 1 flat for 10 tens. Take away 2 flats and 5 tens."], ["Draw a number line 500 to 800. Jump back 200, then 50."], "“800 − 250 = 550.”",
+                   [{"k": "column", "op": "-", "a": 800, "b": 250}])),
+    _gd(intro="We find 3 times as many as 4.", steps=["Sara has 3 groups of 4.", "3 × 4 = 12."], point="3 times as many means 3 equal bars the size of Ali's bar.", ell="Frame: “Sara has ___ stickers.”",
+        tier2="Bar model.", watch="Writing 7 (4 + 3). Response: “3 times as many: 3 bars of 4.”", tools=[{"k": "barmodel", "mode": "compare", "bars": [{"label": "Ali", "value": 4}, {"label": "Sara", "value": 12}], "diff": "?"}],
+        support=_S(["Ali: 4 cubes in a row.", "Sara: make 3 rows of 4 cubes.", "Count: 12."], ["Draw Ali's bar of 4. Draw Sara's bar as 3 copies of it."], "“3 times as many is 3 groups of 4.”",
+                   [{"k": "barmodel", "mode": "equal", "groups": 3, "each": 4, "total": "?", "answer": 12}])),
+    _gd(intro="We round 7,481 to the nearest 100.", steps=["7,481 is between 7,400 and 7,500.", "Halfway is 7,450.", "7,481 is past halfway: 7,500."], point="We round to the closer hundred.",
+        ell="Frame: “7,481 is closer to ___.”", tier2="Number line 7,400 to 7,500.", watch="Writing 7,400. Response: “Is 81 past halfway?”",
+        tools=[{"k": "numberline", "from": 7400, "to": 7500, "step": 10, "labels": [7400, 7450, 7500], "marks": [7481]}],
+        support=_S(["Make a floor line 7,400 to 7,500.", "Stand on 7,481. Walk to the closer end."], ["Draw the line. Mark 7,450 and 7,481."], "“Past halfway rounds up to 7,500.”",
+                   [{"k": "numberline", "from": 7400, "to": 7500, "step": 10, "labels": [7400, 7450, 7500], "marks": [7481]}])),
+]
+for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g

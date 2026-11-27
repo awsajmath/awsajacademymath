@@ -23,3 +23,34 @@
 - [support] support cards on 20 problems + 4 warm4_guides (also warm4[i]["guide"])
 - [practice-level] warm-up checked: 6 × 8, quarts to pints, perimeter 5 by 3, round 4,637: no change
 - answers all recomputed (36, 9, 16, 9, 25, 16 and 25, 16, 25, 4 / 49, 16 / 25, 64, T F T, 30 no, 81 / 31, 4 × 4, 5 × 5 = 5², 36): correct. No fractions, no money.
+
+## G4_Subtract_decimals_with_the_same_number_of_decimal_places
+- [layout-overflow] check B "1 tenth = [ ] hundredths": answer line 60 mm in a 54 mm cell (check_layout FAIL) -> "1 tenth =" on its own line, then "[ ] hundredths" -> 0 FAIL
+- [practice-level] warm4 box 4: "4,325 − 1,618" (4-digit subtraction, G4) -> "425 − 168" (257, G3)
+- [repeat] warm4 box 2: "0.6 + 0.7" (adding decimals, the step this lesson builds on, and above G3) -> "3 kg = ___ g" (3,000, mass); strand list updated
+- [tools] tools had wrong fields: pvchart {"value": n} (no such field), column a/b as floats (5.00 -> "5.0"), {"k": "money"} (key is "coins") -> every problem re-loaded: column with string numbers, pvchart digits with O t h columns, decimal grid, coins with the price, compare bar model
+- [support] support cards on 20 problems + 4 warm4_guides (also warm4[i]["guide"])
+- answers all recomputed (10, 10, 3.3, 2.23, 2.15, 4.7, 9.27, QR 2.64, 3.8, 2.44, 5.4, 0.3, 3.57, 8.39, T F T, 2.37 / 8.87, 3.7, 5.25, QR 2.75): correct. Money QR. No fractions.
+
+## G4_Subtract_fractions
+- [practice-level] warm4 box 2: "1/4 + 1/8" (adding unlike fractions: G5 operation and the sibling of today's skill) -> "Round 2,486 to the nearest 10" (2,490); strand lists updated
+- [practice-level] warm4 box 4: "5,060 − 2,345" (4-digit, G4) -> "506 − 245" (261, G3)
+- [repeat] youdo[0] "5/6 − 1/2" was the same calculation as wedo[3] (Tiny 5/6 − 1/2) -> "5/6 − 2/3" (2/3 = 4/6; 1/6), note rebuilt
+- [tools] every problem's tools pre-loaded (fraction bar in the common denominator with the first fraction shaded, fraction lines with both denominators and marks, equal groups / multchart for 15 ÷ 5)
+- [support] support cards on 20 problems + 4 warm4_guides (also warm4[i]["guide"])
+- [omission] no Extra Practice sheet: everything fits on 5 pages, and the renderer only makes Extra Practice from problems that overflow -> not fixed: renderer behavior (see Needs shared fix)
+- answers all recomputed (4/10, 6/8, 3, 3/8, 6/15, 5/10, 3/6, 5/8, 3/12, 2/6 (No), 1/6, 1/8, 5/10, 13/20, False 11/21, three cards = 3/8, 1/9 km, 4/12, 2/6, 5/10): correct. All fractions on the sheet are stacked.
+
+## G4_Subtract_whole_numbers_more_than_four_digits
+- [practice-level] warm4 box 2: "38,724 + 15,368" (5-digit addition, G4) -> "472 + 365" (837, G3); strand names updated
+- [tools] youdo[4] and both exit problems had no tools -> added; every problem's tools pre-loaded (column with its numbers, pvchart with the first number, part-whole / compare bar models, open number lines counting on to 10,000)
+- [support] support cards on 20 problems + 4 warm4_guides (also warm4[i]["guide"])
+- answers all recomputed (3,921; 10; 4; 23,381; 28,260; 26,207; 1,675; 34,187 False; QR 19,058; 3,273; 35,211; 27,808; 33,841; 117,215; a and c; 4,857; 19,415 / 75,305; 19,676 False; 34,148; 6,544); Amir's and Rosie's wrong answers match the smaller-from-larger error. CCSS NBT Q6 item 4,214 − 2,539 present. Money QR.
+
+## G4_Translation_with_coordinates
+- [repeat] warm4 box 2: "Write the coordinates of the point 6 across and 2 up" (plotting coordinates: what this lesson builds on, and the check's job) -> "3 m = ___ cm" (300, length); strand list and warm tier 2 updated
+- [practice-level] warm4 box 4: "2,406 × 3" (4-digit × 1-digit, G4) -> "23 × 4" (92, 2-digit × 1-digit)
+- [tools] prereq B, youdo[4] and both exit problems had no tools -> added; every problem's tools pre-loaded (grid map with the start point, the route and the end point as goal, coordinate grid with the shape's vertices, x and y number lines for (15, 20))
+- [support] support cards on 20 problems + 4 warm4_guides (also warm4[i]["guide"])
+- [omission] no Extra Practice sheet (everything fits on 5 pages) -> not fixed: renderer only makes Extra Practice from overflow (Needs shared fix)
+- answers all recomputed ((4, 3), slide, 4, (5, 4), (10, 8), rectangle (4, 6) (7, 6) (7, 8) (4, 8), (8, 4), (6, 4), False (7, 2), (3, 7), (5, 3), (6, 5), triangle (5, 2) (7, 2) (5, 5), b) (2, 8), (25, 15), 4 right 2 up, (5, 5) (9, 5) (9, 8) (5, 8), x / (8, 8), (7, 7), (5, 1)); all images fit their grids.

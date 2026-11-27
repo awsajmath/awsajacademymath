@@ -23,3 +23,51 @@
 - [practice-level] warm-up already G3 level (9 × 6, 2/3 = 4/6, count in 25s, perimeter): no change
 - [work-area] most We Do / You Do have bar models + step boxes but no grid (multistep=False) -> not fixed: sheet is at the 5-page cap and Extra at 2 pages; the step frames give the 2 steps
 - answers recomputed (5,105; 15; 280; 44/82; 348/1,000; No 5,105/12,219; 2,100/1,300; 548/452 No; 6,550/2,500; False 580/620; 82/41; 325/575; 550/200; 795/735 A 60; 812/174; 2,700/800; 250/500/150; 2,642/3,842; 53/98; 2,600/1,700): correct. No CCSS gaps listed. 2/3 stacked on sheet and slide.
+
+## G4_Multiples_of_10_100_and_1000
+- [layout-fill] youdo[3] "Show the steps" (6,000 × 8 and 300 × 90): two chains stacked in a half cell, drawn tiny -> wide cell, chains side by side (now readable)
+- [wording-sped-ell] ido[2] prompt "5,600 ÷ 80" (no verb) -> "Find 5,600 ÷ 80 in 2 steps."; wedo[3] "Who is right?" -> "Circle who is right."; exit "13 × 300. Show the two steps." -> "Show the 2 steps for 13 × 300." (same for 4,200 ÷ 70)
+- [practice-level] warm4 box 2: 4,500 ÷ 100 (G4 place value, also close to today's skill) -> 456 + 378 = 834 (G3 3-digit addition); warm tier2 note updated
+- [money] dead old warm-up in the def used ¢ / quarters / pennies / dimes; it is replaced by warm4 at upgrade and never rendered (checked index.html: no ¢) -> left in place (not shown)
+- [support] support cards on 20 problems + 4 warm4_guides (array 7 x 8, column 456 + 378, number line 6,400 to 6,500 with 6,482, array 4 x 6); tools preloaded (pvchart with each step's number, share/equal bar models with the problem's numbers)
+- answers recomputed (240; 48; 24; 6,840; 4,200; 70; 240; 7,200; 32; Brett 50; 140; 10 / 2, 100 / 1,000; b; 48,000 and 27,000; 1,260 / 12,600 / 1,260; F T T; 30 / 300; matching 320, 40, 3,200, 800; 3,900; 60): correct. No CCSS gaps listed. No fractions.
+
+## G4_Multiply_2digit_by_2digit_area_model
+- [repeat] exit[1] Tiny's 23 × 57 = 20 × 50 + 3 × 7 (same numbers and error as We Do 3, Eva) -> Tiny's 34 × 26 with only 30 × 20 and 4 × 6; choices, answer, note, guide exits updated
+- [work-area] youdo[4] hall 32 × 26 chairs word problem had no working space -> multistep=True (grid beside it, still 5 pages)
+- [other] wedo[2] note "She missed" (guessed pronoun for Eva) -> "Eva used 2 and missed"
+- [wording-sped-ell] youdo[4] "How many chairs are there?" -> "Find how many chairs there are."; youdo[7] "How much does it pay?" -> "Find how much it pays."
+- [practice-level] warm4 box 2: 2,123 × 3 (G4 4-digit × 1-digit) -> 46 × 3 = 138 (G3 2-digit × 1-digit); strand list and warm tier2 updated
+- [tools] prereq 30 × 40 multchart was generic -> col 3, hit 3 × 4
+- [support] support cards on 20 problems + 4 warm4_guides (array 6 x 7, 46 × 3 column/array, number line 4,300 to 4,400 with 4,368, column 246 + 178); each area-model card has the problem's own tens/ones, partial products and total; tools preloaded (array a x b, grid a x b)
+- answers recomputed (390; 1,200; 6; 60; 390; 294; 1,344; 782; False 1,311; 1,472; 252; 312; 80; 1,440; 832; 1,026; 22; QR 576; 806; a): correct. CCSS 4.NBT.B.5 word problem present. No fractions.
+
+## G4_Multiply_4digit_by_2digit
+- [repeat] exit[1] Tiny's tens line for 2,541 × 42 (same numbers and error as We Do 2) -> 3,152 × 34, tens line 3,152 × 3; choices, note and guide exits updated
+- [teacher-notes] youdo[0] note "we finish a multiplication ... Line 1 is 6,396" but the sheet shows a plain 2,132 × 13 -> note/steps for the whole calculation
+- [teacher-notes] prereq C steps "Add the zeros: 60,000", stuck "Count the zeros with a finger", wedo[2] "Count the zeros" (banned trick) -> place value wording (2 thousands × 3 tens = 6 ten thousands; place value chart)
+- [wording-sped-ell] youdo[5] "How much does the school pay?" -> "Find how much the school pays."; youdo[6] two questions -> "Find which plane flies farther, and how much farther."
+- [practice-level] warm4 box 2: 3,214 × 3 (G4) -> 37 × 4 = 148 (G3); strand list and warm tier2 updated
+- [support] support cards on 20 problems + 4 warm4_guides (array 9 x 7, 37 × 4, number line 47,000 to 48,000 with 47,382, fraction bar eighths 5); each long multiplication card uses the problem's own 2 partial products and total; tools preloaded (column a × b, pvchart with the tens line, number lines for the estimates, compare bars for the planes)
+- answers recomputed (4,626; 69,390; 60,000; 49,182; 74,016; 208,692; 65,982; False 101,640; 150,000; 128,908; 27,716; 38,448; 28,460; 84,384; a and c; QR 30,000; A 3,070; False 108,040; 25,914; a): correct. CCSS 4,958 × 26 standard algorithm present (We Do 4). Fractions in warm box 4 stacked with a stacked answer box.
+
+## G4_Multiply_a_3_digit_number_by_a_2_digit_number
+- [wording-sped-ell] wedo[1] "True or False? Circle." -> "Circle True or False."; youdo[3] "Which is the best estimate ...? Circle." -> "Circle the best estimate for 181 × 24."; youdo[6] "How much do the parents pay?" -> "Find how much the parents pay."
+- [spelling-style] youdo[6] "pupil(s)" (UK) -> "student(s)"
+- [support] support cards on 18 problems + 4 warm4_guides (array 8 x 7, ruler / convert ft-in, protractor 180°, grid 7 x 7 for the 5 cm square); each long multiplication card uses the problem's own ones row, tens row and total; tools preloaded (column a × b, pvchart with the tens row, number line 100 to 200 with 181, bar model QR 3,000 = 1,000 + ?)
+- [practice-level] warm-up already G3/G4-review level (8 × 7, 1 foot, 180°, perimeter): no change
+- answers recomputed (369; 480; 2,829; 2,829; 9,000 / 10,432; 6,848; True; False 2,772; 2,576; 2,916; 4,173; 4,000; &lt; 4,344 / 7,056; 9,344; QR 3,000 / 2,000; 690 / 6,900; 3,003; 4,494): correct. CCSS 3-digit × 2-digit standard algorithm present. No fractions.
+
+## G4_Multiply_by_10_100_and_1000
+- [wording-sped-ell] wedo[2] "Is Tiny right?" -> "Circle Yes or No: is Tiny right?"; youdo[4] "True or false?" -> "Circle True or False."; youdo[6] "How long is it in cm?" -> "Find its length in cm."; youdo[7] "How tall is the tree?" -> "Find the height of the tree."
+- [tools] youdo[6] convert tool used a "value" field that is not in TOOLS_SPEC -> from m to cm, factor 100, rows [1, 1.35, 2]
+- [support] support cards on 19 problems + 4 warm4_guides (array 8 x 6, decimal grid / number line 0.45 vs 0.5, number line 4,000 to 5,000 with 4,562, coins 0.50 0.25 0.10 0.10 0.01); every × 10 / 100 / 1,000 card says which digit moves to which place for that problem; tools preloaded (pvchart before and after)
+- [practice-level] warm-up already G3/G4-review level: no change
+- answers recomputed (60; 10; 0.4; 3,400; 37; 14.5; 300; No 3,800; 100; 25; 70/700/7,000; 62; 47/470/4,700; True; 6.5 × 100 and 65 × 10; 135 cm; 14 m; 236; 800; warm QR 0.96): correct. Charts checked: answer boxes match the digits of each answer. No CCSS gaps listed. No fractions.
+
+## G4_Multiply_and_divide_decimals_missing_values
+- [other] ido "Ron divides a number by 10. He gets 4.32. Find his start number." (guessed pronoun) -> "Ron gets 4.32. Find Ron's start number."; same fix in the (popped, not shown) Mo item
+- [wording-sped-ell] check A/B/C "...? Circle." -> "Circle how many places the digits move for × 100." / "Circle which way the digits move for ÷ 10." / "Circle what undoes × 100." (sheet and slide); wedo[0] -> "Circle multiplied or divided. Then complete."; youdo[3] -> "Circle the missing number."
+- [practice-level] warm4 box 3: 2,456 + 1,375 (G4 4-digit) -> 456 + 375 = 831 (G3); warm tier2 note updated
+- [support] support cards on 15 problems + 4 warm4_guides (array 6 x 9, pvchart 4.3 -> 43, column 456 + 375, angle 45°); missing-operator cards name the digit that moves and the places; missing-start cards walk the inverse back with the problem's numbers; tools preloaded (pvchart start and end numbers)
+- answers recomputed (2; right; ÷ 100; × 100 for 6.2 -> 620; 43.2; divided 1 place right; 1,000 / 100; 59.4; 1 left × 10; 100; 10; 3.8; 0.65 / 24; T F T; 3.72; 100; 9.5): correct. Charts checked (6.2 -> 620, 27.5 -> 2.75, 8.1 -> 81). No CCSS gaps listed. No fractions.
