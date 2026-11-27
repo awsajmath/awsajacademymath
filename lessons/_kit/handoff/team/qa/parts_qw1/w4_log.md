@@ -27,3 +27,13 @@
 - [repeat] Exit 2 "Draw a circle below the square" = We Do 4 -> "Draw a square below the triangle" (answer, notes, exits text, support in step)
 - [tools] I Do 1-2, You Do 1, 5, 6 opened one shape only (e.g. square for "star above square") -> both shapes; cube towers opened 3 plain cubes -> the tower's colors in order
 - [support] support cards on 19 problems + 4 warm4_guides; tools preloaded
+
+## K_Fewer_more_same
+- [tools] TF helper wrote {"k": "tenframe", "n": ...} (the tool reads `count`) -> fixed for We Do 3, You Do 6; You Do 7 (more than 3, fewer than 6) opened 4 counters -> number track 1 to 10 marked at 3
+- [support] support cards on 20 problems + 4 warm4_guides; tools preloaded (compare a/b + 2 colored cube rows per problem)
+- all answers, counts in pictures and wording checked: clean otherwise
+
+## K_Full_and_empty
+- [support] support cards on 20 problems + 4 warm4_guides; tools preloaded (jug levels per glass, balance with 4 cubes, ten frames 10 and 8)
+- all answers, levels in the pictures and wording checked
+- [repeat] Exit 2 "Draw the water. Make the glass nearly full." = We Do 4 -> "Circle the glass that is nearly full" (full / nearly full / nearly empty; answer B; notes, exits text, support in step)
