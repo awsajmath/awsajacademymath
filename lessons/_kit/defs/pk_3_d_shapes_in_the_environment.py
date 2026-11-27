@@ -220,6 +220,10 @@ for p, g in zip(L["exit"], [
         watch="Pointing to a long box for a cube. Note it; do not correct during the exit ticket."),
 ]): p["guide"] = g
 
+# The spheres picture has no write-in cells: the white faces on the box are not boxes to write in (data-cell="0"), so the
+# problem keeps a half-width cell and You Do + exit ticket fit page 2 (PK cap 2 pages; the rest goes to Extra Practice).
+L["youdo"][0]["svg"] = L["youdo"][0]["svg"].replace("<rect ", '<rect data-cell="0" ')
+
 # ---------- 4-box warm-up, 2x2, easy to hard (Tim, 24 Nov: PK uses 4 boxes like other grades) ----------
 from defs import _pk_w4 as w
 _E = L["warm4"]
