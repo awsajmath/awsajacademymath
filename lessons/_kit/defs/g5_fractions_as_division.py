@@ -302,3 +302,4 @@ L["warm4_guides"] = [
                      visual=["Bar of 1,476 in 4 equal parts: 369 each."], say="“Share, exchange, share again.”",
                      tools=[{"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": "1,476"}, {"k": "column", "op": "÷", "a": "1,476", "b": 4, "layout": "short"}])),
 ]
+for w, g in zip(L["warm4"], L["warm4_guides"]): w["guide"] = g

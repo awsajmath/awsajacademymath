@@ -48,6 +48,12 @@ def CG(pts=(), plot=False):
 
 GRIDT = {"k": "grid", "cols": 10, "rows": 10}
 
+
+def BLANK(mm=54):
+    """a blank grid with axes but no numbers and no x / y labels: students label and number it (G test Q1)."""
+    import re as _re
+    return big(_re.sub(r'<text[^>]*>.*?</text>', '', grid(cell=30, write=True), flags=_re.S), mm)
+
 L = dict(
     id="G5_The_first_quadrant", warm_h=30, check_h=48,
     tools=["coordgrid", "grid", "numberline", "counters", "timer"],
@@ -100,8 +106,8 @@ L = dict(
              svg=RG([(1, 4, "A"), (5, 4, "B")], hline=4), work=RGW(("New",)),
              a="A (1, 4), B (5, 4). Both have y = 4. Any point (x, 4), e.g. (8, 4).",
              notes="ASK: 'What is the same? What is different?' Same y (4): both are 4 up. Different x. SAY: 'Every point with y = 4 is on this orange line.' Students choose another point: (8, 4), (0, 4) ..."),
-        dict(prompt="Plot A (7, 1), B (7, 4) and C (10, 1). Join them in order. Name the shape.",
-             svg=RG([], write=True), work=f'<p class="frame">Shape: {BOX}</p>', a="A right triangle. A (7, 1), B (7, 4), C (10, 1).",
+        dict(prompt="Label the x-axis, the y-axis and the origin. Number each axis 0 to 10. Plot A (7, 1), B (7, 4) and C (10, 1). Join them in order. Name the shape.",
+             svg=BLANK(), work=f'<p class="frame">Shape: {BOX}</p>', a="Axes labeled x and y, origin (0, 0), numbered 0 to 10. A right triangle: A (7, 1), B (7, 4), C (10, 1).",
              notes="Partner A reads each pair. Partner B plots it. DO: For each point: finger on the origin, across 7, up 1, mark a dot, label A. Then B (7, 4), C (10, 1). Join A to B to C and back to A with a ruler. ASK: 'What shape? Look at the corner at A.' (A right angle: a right triangle.)"),
         dict(prompt="3 corners of a rectangle are plotted. Find the 4th corner.",
              svg=RG([(3, 5, ""), (9, 5, ""), (3, 1, "")], lines=[([(3, 1), (3, 5), (9, 5)], False, "#888")], write=True),
@@ -144,7 +150,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> coordinates are ordered: x (across) first, then y (up). (2, 4) and (4, 2) are different points.</div>
 <h4>Key model</h4><p>A big labeled grid. Trace from the origin: orange arrow across, green arrow up. x is blue, y is red.</p>
 <h4>Avoid</h4><p>Letting students say y first; skipping the across-then-up trace. No negative coordinates or other quadrants this step.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Rotate: rules of divisibility (last week), decimals × whole numbers (last month), place value of decimals (last term), times facts (fluency).</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Rotate: rules of divisibility (last week), multiply 4 digits by 1 digit (last month), place value of decimals (last term), times facts (fluency).</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Count across from 0 on a number line (4).</li><li>Name the axis that goes up (y-axis).</li><li>Order of a pair: in (5, 7) the first number is 5.</li></ul>
 <div class="dnm"><b>Gate:</b> if students cannot say which axis comes first, stay here. Run the TA pre-teach: label the axes (“x is a cross, so it goes across”), then plot (5, 1) and (1, 5) so they see the order matters.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>axis</b> = a number line: x across, y up</li><li><b>coordinates</b> = a pair (x, y)</li><li><b>origin</b> = (0, 0), where the axes meet</li></ul>
@@ -266,7 +272,95 @@ for p, g in zip(L["exit"], [
 L["warm4"] = [
     dict(q=f'<p class="big">8 × 7 = {BOX}</p>', a="56", slide="8 × 7 = ___", strand="Times facts", when="fluency", calc=True),
     dict(q=f'Circle the numbers that divide by 3.{choices([42, 58, 75, 91])}', a="42 and 75", slide="Which numbers divide by 3: 42, 58, 75, 91?", strand="Rules of divisibility", when="last week", calc=False),
-    dict(q=f'<p class="big">2.4 × 3 = {BOX}</p>', a="7.2", slide="2.4 × 3 = ___", strand="Decimals × whole numbers", when="last month", calc=True),
+    dict(q=f'<p class="big">1,245 × 3 = {BOX}</p>', a="3,735", slide="1,245 × 3 = ___", strand="Multiply", when="last month", calc=True),
     dict(q=f'What is the 6 worth in <b>3.164</b>? Circle.{choices(["6 tenths", "6 hundredths", "6 ones"])}', a="6 hundredths (0.06)", slide="What is the value of the 6 in 3.164?", strand="Place value of decimals", when="last term", calc=False),
 ]
 L["student_intro"] = "In this lesson we will read and plot points on a grid. We go across first, then up."
+
+# CCSS G test Q1 (gaps_by_lesson.md): label and number a blank grid, then plot points incl. one on an axis (You Do; We Do 3 too)
+L["youdo"].insert(3, dict(stars=2, prompt="Label the x-axis, the y-axis and the origin. Number each axis 0 to 10. Plot A (8, 9) and E (0, 5).",
+                          svg=BLANK(), work="", a="x across, y up, origin (0, 0), each axis 0 to 10. A: across 8, up 9. E: on the y-axis, up 5.",
+                          guide=_gd(intro="In this problem we label a blank grid, then plot 2 points.", tools=[CG([(8, 9, "A"), (0, 5, "E")], True)],
+                                    point="★★ A grid only works when the axes are labeled and numbered from the origin: x across, y up, 0 where they meet.",
+                                    steps=["Write x at the end of the across axis, y at the top.", "Write 0 at the origin.", "Number each line 1 to 10.", "Plot A: across 8, up 9.", "Plot E: across 0, up 5."],
+                                    tell="“Number the lines, not the squares. Start at 0.”", ell="Point to each axis and say “x across”, “y up”, “origin”. Frame: “The origin is (0, 0).”",
+                                    tier2="Give number cards 0 to 10 to place along each axis first.", watch="Numbering the squares (1 in the first square). Response: “Numbers go on the lines. Start at 0.”",
+                                    reveals="Can set up a grid (test question).")))
+
+# ---------- 26 Nov: Visual / concrete support card on every problem + warm-up guides (QA qw6 part 4)
+def _S(c, v, s, t, i=None):
+    return dict(concrete=c, visual=v, say=s, tools=t, **({"ideas": i} if i else {}))
+FLOOR = "Make a floor grid with tape (or use a big grid mat); stand at the origin (0, 0)."
+def _RD(pts):
+    names = ", ".join(f"{n} ({x}, {y})" for x, y, n in pts)
+    return _S([FLOOR, "Walk across first (count the steps), then up.", f"Say each pair: {names}."],
+              ["Trace from the origin with 2 colors: across (orange), then up (green).", "Write across first, then up."],
+              "“Across first, then up.”", [CG([(x, y, n) for x, y, n in pts])])
+def _PL(pts, extra=""):
+    names = ", ".join(f"{n} ({x}, {y})" for x, y, n in pts)
+    return _S([FLOOR, "Read the first number: walk across. Read the second: walk up.", f"Put a counter on each point: {names}." + extra],
+              ["Finger on the origin, across, then up. Draw a dot and its letter.", "Tick each pair when it is plotted."],
+              "“The first number is across.”", [CG([(x, y, n) for x, y, n in pts], True)])
+_SUP = {
+    "prereq": [
+        _S(["Hop a counter along a number line from 0: 1, 2, 3, 4."], ["Count the jumps from 0 to the dot."], "“Start at 0.”", [{"k": "numberline", "from": 0, "to": 6, "marks": [4]}]),
+        _S(["Hold one arm across: “x”. Hold one arm up: “y”."], ["On a grid, color the x-axis blue and the y-axis red."], "“x is a cross: across. y goes up.”", [CG()]),
+        _S(["Write 5 and 7 on 2 cards in order. Point to the first one: 5."], ["Underline the first number in (5, 7)."], "“First number: across.”", [CG([(5, 7, "")])]),
+    ],
+    "ido": [_RD([(2, 4, "A")]), _RD([(0, 8, "B"), (9, 0, "C")])],
+    "wedo": [
+        _RD([(6, 8, "A"), (3, 4, "B"), (0, 3, "C")]),
+        _S([FLOOR, "Stand on A (1, 4) and walk across to B (5, 4): you never go up or down.", "Stop anywhere on the way: y is still 4."], ["Draw the line y = 4. Mark more points on it."],
+           "“Same y: same line across.”", [CG([(1, 4, "A"), (5, 4, "B"), (8, 4, "?")])]),
+        _PL([(7, 1, "A"), (7, 4, "B"), (10, 1, "C")], " Join them with string: a right triangle."),
+        _S(["Put counters on (3, 5), (9, 5) and (3, 1).", "Lay 2 rulers along the sides. Where do they meet? (9, 1)."], ["Below (9, 5): same x. Across from (3, 1): same y."],
+           "“The 4th corner shares x with one corner and y with another.”", [CG([(3, 5, ""), (9, 5, ""), (3, 1, ""), (9, 1, "?")])]),
+    ],
+    "youdo": [
+        _RD([(4, 7, "A"), (8, 2, "B")]),
+        _PL([(3, 8, "P"), (6, 2, "Q"), (5, 5, "R")]),
+        _RD([(0, 7, "D"), (5, 0, "E")]),
+        _S(["Tape 2 lines on the floor: x across, y up. Put a 0 card where they meet.", "Lay number cards 1 to 10 on the lines (on the lines, not in the squares).", "Walk to A (8, 9) and E (0, 5)."],
+           ["Write x, y and 0 on the grid.", "Number each line 1 to 10.", "Plot A and E."], "“Numbers go on the lines, starting at 0.”", [CG([(8, 9, "A"), (0, 5, "E")], True)]),
+        _S([FLOOR, "Walk to (5, 2): across 5, up 2. Walk to T: across 2, up 5.", "They are different places."], ["Plot (5, 2) and (2, 5) in 2 colors."], "“Order matters: across first.”",
+           [CG([(2, 5, "T"), (5, 2, "?")])]),
+        _PL([(3, 6, ""), (7, 3, ""), (7, 6, "")], " Lay 2 rulers along the sides: the 4th corner is (3, 3)."),
+        _S([FLOOR, "Stand on J (4, 2) and walk up to K (4, 7): you never go across.", "Stop anywhere: x is still 4."], ["Draw the line x = 4. Mark more points on it."],
+           "“Same x: same line up.”", [CG([(4, 2, "J"), (4, 7, "K"), (4, 9, "?")])]),
+        _S(["Put counters on (5, 2) and (5, 6). Count the side: 4.", "Count 4 across from each counter: (9, 2) and (9, 6)."], ["Draw the side. Draw 3 more sides of 4."], "“A square has 4 equal sides.”",
+           [CG([(5, 2, ""), (5, 6, ""), (9, 2, "?"), (9, 6, "?")])]),
+        _S(["Lay 2 rulers: one up from (12, 10), one across from (4, 6).", "Where they meet is the red corner: (12, 6)."], ["Arrow down from (12, 10): same x. Arrow across from (4, 6): same y."],
+           "“Same x as the point above, same y as the point beside.”", [CG([(4, 6, ""), (12, 10, ""), (12, 6, "?")]) | {"xmax": 14, "ymax": 12}]),
+    ],
+    "exit": [
+        _S([FLOOR, "Walk 3 steps across, then 5 up."], ["Trace across 3, up 5. Write (3, 5)."], "“Across first.”", [CG([(3, 5, "")])]),
+        _S([FLOOR, "Do not walk across. Walk 6 up the y-axis."], ["Dot on the y-axis at 6. Write (0, 6)."], "“No move across is 0.”", [CG([(0, 6, "")])]),
+    ],
+}
+for _k, _rows in _SUP.items():
+    assert len(_rows) == len(L[_k]), (_k, len(_rows), len(L[_k]))
+    for _p, _s in zip(L[_k], _rows):
+        _p["guide"] = _p["guide"] + _gd(support=_s)
+L["warm4_guides"] = [
+    _gd(intro="In this box we multiply 8 by 7.", steps=["Think 8 × 5 = 40.", "8 × 2 = 16.", "40 + 16 = 56."], point="7 eights is 5 eights and 2 eights.",
+        ell="Frame: “8 times 7 is ___.”", tier2="Multiplication chart, column 7.", watch="Writing 54 or 63. Response: “5 eights and 2 eights.”", tools=[{"k": "multchart", "col": 7, "hit": [8, 7]}],
+        support=_S(["Make 7 rows of 8 counters.", "Count 5 rows (40) and 2 rows (16): 56."], ["Draw a 7 by 8 array split after 5 rows."], "“5 eights and 2 eights.”", [{"k": "array", "rows": 7, "cols": 8}])),
+    _gd(intro="In this box we find the numbers that divide by 3.", steps=["Add the digits.", "42: 4 + 2 = 6. 75: 7 + 5 = 12. Both are in the 3s.", "58: 13 and 91: 10 are not."],
+        point="A number divides by 3 when the sum of its digits is a multiple of 3; we can check: 42 = 3 × 14, 75 = 3 × 25.", ell="Frame: “___ divides by 3 because ___.”",
+        tier2="Share counters into 3 groups.", watch="Circling 91 (it looks like a times-table number). Response: “91 ÷ 3: any left over?”",
+        tools=[{"k": "hundred", "multiples": 3, "shade": [42, 75]}],
+        support=_S(["Take 42 counters. Share into 3 groups: 14 each, none left.", "Try 58: 1 left over."], ["Hundred square: shade the 3s. Are 42, 58, 75, 91 shaded?"], "“None left over means it divides.”",
+                   [{"k": "hundred", "multiples": 3}])),
+    _gd(intro="In this box we multiply 1,245 by 3.", steps=["5 × 3 = 15: write 5, exchange 1 ten.", "4 tens × 3 = 12, + 1 = 13: write 3, exchange 1.", "2 hundreds × 3 = 6, + 1 = 7; 1 thousand × 3 = 3: 3,735."],
+        point="We multiply each place by 3 and exchange 10 of a place for 1 of the next.", ell="Frame: “1,245 times 3 is ___.”", tier2="Place value counters: 3 rows of 1,245.",
+        watch="Writing 3,625 (lost the exchanged digits). Response: “Add the exchanged ten.”", tools=[{"k": "column", "op": "x", "a": 1245, "b": 3}],
+        support=_S(["Make 1,245 with place value counters 3 times.", "Put each place together and exchange: 3,735."], ["Area model: 1,000, 200, 40, 5 across, 3 down.", "3,000 + 600 + 120 + 15 = 3,735."],
+                   "“Multiply each place, then add.”", [{"k": "pvchart", "digits": "1,245", "cols": ["Th", "H", "T", "O"]}])),
+    _gd(intro="In this box we find the value of the 6 in 3.164.", steps=["Name the places after the point: tenths, hundredths, thousandths.", "The 6 is in the hundredths.", "6 hundredths = 0.06."],
+        point="A digit's value comes from its place: the 2nd place after the point is hundredths.", ell="Frame: “The 6 is worth ___.”", tier2="Place value chart.",
+        watch="Circling 6 tenths. Response: “Count the places after the point.”", tools=[{"k": "pvchart", "digits": "3.164", "cols": ["O", "t", "h", "th"]}],
+        support=_S(["Put 3.164 on a chart with counters.", "Point to the 6: hundredths."], ["Draw the chart. Write 3.164. Label each column."], "“The column gives the value.”",
+                   [{"k": "pvchart", "digits": "3.164", "cols": ["O", "t", "h", "th"]}])),
+]
+for _w, _g in zip(L["warm4"], L["warm4_guides"]):
+    _w["guide"] = _g

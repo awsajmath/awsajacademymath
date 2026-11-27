@@ -320,10 +320,13 @@ L["warm4_guides"] = [
         ell="Frame: “20% of 40 is ___.”", tier2="Use a bar of 10 equal parts.", watch="Writing 20. Response: “What is 10% first?”",
         tools=[{"k": "barmodel", "mode": "share", "total": 40, "groups": 10, "each": 4}],
         support=_S(["Share 40 counters into 10 equal groups: 4 each.", "Take 2 groups: 8."], ["Draw a bar of 40 in 10 equal parts. Shade 2 parts: 8."],
-                   "“100% is the whole 40. 10% is 1 of 10 parts.”", [{"k": "barmodel", "mode": "share", "total": 40, "groups": 10, "each": 4}, {"k": "percentgrid"}])),
+                   "“100% is the whole 40. 10% is 1 of 10 parts.”", [{"k": "barmodel", "mode": "share", "total": 40, "groups": 10, "each": 4}, {"k": "decimalgrid", "shaded": 20}])),
     _gd(intro="We round to 1 decimal place.", steps=["3.47 is between 3.4 and 3.5.", "Look at the hundredths: 7.", "Round up: 3.5."], point="3.47 is past the halfway point 3.45, so it is nearer 3.5.",
         ell="Frame: “3.47 is nearer ___.”", tier2="Use the number line from 3.4 to 3.5.", watch="Writing 3.4. Response: “Is it past 3.45?”",
         tools=[{"k": "numberline", "from": 3.4, "to": 3.5, "step": 0.01, "decimals": 2, "labels": [3.4, 3.45, 3.5], "marks": [3.47]}],
         support=_S(["Shade 3.47 on decimal grids: 3 whole grids and 47 hundredths.", "47 hundredths is nearer 50 than 40: 3.5."], ["Draw a number line 3.4 to 3.5. Mark 3.45 and 3.47."],
                    "“Which tenth is it nearer?”", [{"k": "decimalgrid", "shaded": 47}, {"k": "numberline", "from": 3.4, "to": 3.5, "step": 0.01, "decimals": 2, "labels": [3.4, 3.45, 3.5], "marks": [3.47]}])),
 ]
+
+# the renderer shows a warm-up box note from L["warm4"][i]["guide"]
+for w, g in zip(L["warm4"], L["warm4_guides"]): w["guide"] = g

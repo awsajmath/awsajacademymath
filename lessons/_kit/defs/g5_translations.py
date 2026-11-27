@@ -33,10 +33,9 @@ QD = [(-5, 5), (-5, 1), (-1, 2), (-1, 4)]
 
 WARM4 = [
     calc("48 ÷ 6 =", "8", "Divide", "fluency"),
-    Wm(f'Write the coordinates of A.{vis(G(qgrid(-4, 4, -4, 4, cell=30, pts=[(-3, 2, "A")]), 6))}{XY}', "(−3, 2)",
-       "Point A is 3 left and 2 up. What are its coordinates?", "Coordinates", "last week"),
+    Wm(f'Convert to centimeters.{big("7 m = {B} cm")}', "700", "7 m = ___ cm", "Measurement", "last week"),
     calc("180° − 90° − 35° =", "55°", "Angles", "last month"),
-    calc("3.6 × 4 =", "14.4", "Decimals", "last term"),
+    calc("4,750 + 2,368 =", "7,118", "Addition", "last term"),
 ]
 
 L = dict(
@@ -73,7 +72,7 @@ L = dict(
              a="(6, −2)"),
     ],
     wedo=[
-        dict(prompt="Tiny says: “A to B is 2 squares right and 2 squares up.” Is Tiny right? Explain.",
+        dict(prompt="Tiny says: “A to B is 2 squares right and 2 squares up.” Circle Yes or No. Explain.",
              svg=G(qgrid(-5, 5, -5, 5, cell=30, shapes=[(SQA, SH_A, "A"), (SQB, SH_B, "B")])),
              work=f'<p class="frame">{pick("Yes", "No")}</p>',
              a="No. Tiny counted the gap. Corresponding vertices: 4 squares right and 4 squares up."),
@@ -111,7 +110,7 @@ L = dict(
              a="Work backwards: 4 right, 2 down. −1 + 4 = 3, 3 − 2 = 1. It started at (3, 1)."),
     ],
     exit=[
-        dict(wide=True, prompt="(2, 3) is translated 4 squares right and 5 squares down. Write the new coordinates.", work=XY, a="(6, −2)"),
+        dict(wide=True, prompt="(1, 4) is translated 3 squares right and 6 squares down. Write the new coordinates.", work=XY, a="(4, −2)"),
         dict(wide=True, prompt="Complete the translation from (−1, 2) to (3, −1).", work=fr("{B} squares right and {B} squares down"),
              a="4 squares right and 3 squares down"),
     ],
@@ -125,7 +124,7 @@ L["guide"] = guide(
     dnm="Count from one vertex to its corresponding vertex, never the gap between shapes. Say right or left first, then up or down. Right and left change x; up and down change y.",
     model="A four-quadrant grid and tracing paper: trace the shape, slide the paper the given squares, then mark each vertex.",
     avoid="Reflections and rotations (next steps). Measuring the gap between shapes. Dropping the direction word.",
-    strands=["divide (fluency)", "coordinates (last week)", "angles (last month)", "decimals (last term)"],
+    strands=["divide (fluency)", "measurement (last week)", "angles (last month)", "addition (last term)"],
     checks=["Read a point in 4 quadrants: (2, −3).", "Count left past 0: 2 left of 1 is −1.", "A translation is a slide."],
     gate="if plotting points with negative numbers is not secure, go back to reading and plotting in 4 quadrants. Run the TA pre-teach (translate points in the first quadrant) first.",
     vocab=[("translate", "slide a shape: no turn, no flip, same size"), ("vertex", "a corner of a shape"),
@@ -146,12 +145,12 @@ L["guide"] = guide(
     stuck="Translate 1 point first, then the whole shape. Use tracing paper: trace, slide, mark.",
     indep="Check every student's first ★ problem within 2 minutes. Read each question aloud. The ★★★ backwards problem has grid paper.",
     skip="Protect: translate a point in 2 directions and translate a shape vertex by vertex. Leave the ★★★ problems until the vertex method is secure.",
-    exits=["(2, 3) moved 4 right, 5 down: applies a translation to coordinates across 0.", "(−1, 2) to (3, −1): describes a move with both directions."],
+    exits=["(1, 4) moved 3 right, 6 down = (4, −2): applies a translation to coordinates across 0.", "(−1, 2) to (3, −1): describes a move with both directions."],
     show="Show shapes A and C. “Is C a translation of A? How do you know?” (No: it is flipped. A translation keeps the same way round.)",
     stems="“Shape A is translated ___ squares right and ___ squares up.” “(__, __) translated ___ right is (__, __).” “I moved every vertex the same way.”",
     support="Tracing paper, the coordinate grid tool, a number line from −5 to 5, an arrow card for each direction.",
 )
-finish_warm(L, WARM4, "Counters in groups for box 1; a finger on the grid for box 2; a number line for boxes 3 and 4.")
+finish_warm(L, WARM4, "Counters in groups for box 1; a meter stick for box 2; a bar of 180 for box 3; place value counters for box 4.")
 L["learn_guide"] = gd(intro="In this part we learn 3 words: translate, vertex and corresponding vertex.",
                       point="A translation slides the whole shape, so every vertex moves the same number of squares the same way. The shape stays the same size and the same way round.",
                       ell="Slide a hand across the desk: “translate.” Touch a corner: “vertex.” Touch the same corner on 2 cards: “corresponding.” Students copy and echo.",
@@ -225,11 +224,113 @@ attach(L, {
           tell="“Step 1: undo left. Step 2: undo up.”", reveals="Reverses a translation. Skip if overloaded.", tools=[GR, NL(-5, 5)]),
     ],
     "exit": [
-        N("In this problem we translate a point.", "(6, −2).", ["Change x, then y."], "Read the question aloud.", "Read aloud.",
-          "Writing (6, 2). Note it; reteach counting past 0.", reveals="Applies a translation to coordinates."),
+        N("In this problem we translate a point.", "x: 1 + 3 = 4. y: 4 − 6 = −2. (4, −2).", ["Change x, then y."], "Read the question aloud.", "Read aloud.",
+          "Writing (4, 2). Note it; reteach counting past 0.", reveals="Applies a translation to coordinates."),
         N("In this problem we describe a move.", "4 right and 3 down.", ["Count x, then y."], "Read the question aloud.", "Read aloud.",
           "Saying up. Note it for tomorrow.", reveals="Describes a move with both directions."),
     ],
 })
 big_boxes(L)
 finish(L)
+
+
+# ---------- 26 Nov: visual / concrete support card on every problem + warm-up guides (def-only) ----------
+from lessons import _gd
+
+
+def _S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _add_support(L, S):
+    for sec, lst in S.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, s in zip(L[sec], lst):
+            g = p.get("guide", "")
+            ng = type(g)(g + _gd(support=s))
+            if hasattr(g, "kw"): ng.kw = dict(g.kw, support=s)
+            p["guide"] = ng
+
+
+# coordgrid has only the first quadrant (no xmin / ymin): points with a negative coordinate use 10 by 10 grid paper instead
+C4 = lambda pts, m=5: ({"k": "coordgrid", "xmax": m, "ymax": m, "points": [list(p) for p in pts]} if all(p[0] >= 0 and p[1] >= 0 for p in pts) else GR)
+
+
+def PT(p, dx, dy, say=None):
+    """translate one point (on a 0 to 10 grid shifted by 5 for the gridmap) by dx, dy."""
+    x, y = p
+    q = (x + dx, y + dy)
+    h = f"{abs(dx)} {'right' if dx >= 0 else 'left'}" if dx else ""
+    v = f"{abs(dy)} {'up' if dy >= 0 else 'down'}" if dy else ""
+    mv = " and ".join(m for m in (h, v) if m)
+    return _S([f"Put a counter on ({x}, {y}) on a floor grid or grid board.", f"Slide it {mv}, one square at a time, counting aloud.", f"Read the new point: ({q[0]}, {q[1]})."],
+              [f"Draw the move as 2 arrows: across, then up or down.", f"Right or left changes x: {x} → {q[0]}. Up or down changes y: {y} → {q[1]}."],
+              say or f"“({x}, {y}) translated {mv} is ({q[0]}, {q[1]}).”",
+              [C4([(x, y, "A"), (q[0], q[1], "B")]), {"k": "numberline", "from": -5, "to": 6, "step": 1, "labels": "all", "jumps": [[x, q[0], f"{dx:+d}"]] if dx else [[y, q[1], f"{dy:+d}"]]}])
+
+
+def SH(pts, dx, dy, say=None):
+    """translate a shape: tracing paper and a counter on each vertex."""
+    new = [(x + dx, y + dy) for x, y in pts]
+    h = f"{abs(dx)} {'right' if dx >= 0 else 'left'}" if dx else ""
+    v = f"{abs(dy)} {'up' if dy >= 0 else 'down'}" if dy else ""
+    mv = " and ".join(m for m in (h, v) if m)
+    return _S(["Trace the shape on tracing paper and mark each vertex.", f"Slide the paper {mv}. Do not turn it.", "Put a counter on each new vertex, then join them."],
+              [f"Move 1 vertex at a time: {pts[0]} → {new[0]}.", "Draw the new shape. Check it is the same size and way round."],
+              say or f"“Every vertex moves {mv}.”", [C4([(x, y, "") for x, y in pts] + [(x, y, "") for x, y in new])])
+
+
+_add_support(L, {
+    "prereq": [
+        _S(["Walk on a floor grid from the origin: 2 steps right, 3 steps down.", "Stand on P."], ["Draw arrows: across 2, down 3. Write (2, −3)."], "“Across first, then up or down.”",
+           [C4([(2, -3, "P")])]),
+        _S(["Put a counter on 1 on a floor number line.", "Hop 2 left: 0, −1."], ["Number line −3 to 3: jump back 2."], "“Left means count back, past 0.”",
+           [{"k": "numberline", "from": -3, "to": 3, "step": 1, "labels": "all", "jumps": [[1, -1, "− 2"]]}]),
+        _S(["Slide a book across the desk: it does not turn or flip.", "Flip it, then turn it: compare."], ["Draw a shape and its slide with an arrow."], "“A translation is a slide.”",
+           [{"k": "shapes2d", "shape": "right triangle"}]),
+    ],
+    "ido": [PT((-3, -1), 5, 2), SH(TRI, 4, -3), PT((2, 3), 4, -5)],
+    "wedo": [
+        _S(["Cut out shape A on tracing paper. Put a counter on its bottom-left vertex.", "Slide it onto B. Count the squares the counter moved: 4 right, 4 up."],
+           ["Draw an arrow from A's bottom-left corner to B's bottom-left corner."], "“Count from a corner to the same corner, not the gap.”", [C4([(-4, -4, "A"), (0, 0, "B")])]),
+        SH(REC, -3, 2),
+        _S(["Lay 2 rulers as axes on squared paper. Write x across and y up.", "Put a counter where they meet: the origin (0, 0).", "Count 5 up the y-axis for A, 3 across for B."],
+           ["Draw the axes, number them 0 to 6, mark A and B."], "“A point with x = 0 sits on the y-axis.”", [C4([(0, 5, "A"), (3, 0, "B")], 6)]),
+        _S(["Trace A. Slide the tracing paper onto B, C and D.", "It fits B and D without flipping. For C you must flip it."], ["Mark the right-angle corner on each shape."], "“A slide keeps the shape the same way round.”",
+           [C4([(-4, 2, "A"), (1, 2, "B"), (-4, -2, "C"), (2, -4, "D")])]),
+    ],
+    "youdo": [PT((-2, 3), 5, 0), PT((1, 4), 0, -3), SH(T3, -6, 0), PT((-1, 2), 4, -3),
+              _S(["Put a counter on A's bottom-left vertex.", "Slide it to B's bottom-left vertex: 5 right, 4 up."], ["Draw the arrow corner to corner."], "“Use a corresponding vertex.”",
+                 [C4([(-4, -3, "A"), (1, 1, "B")])]),
+              _S(["Slide a paper shape: does it turn? No.", "Put a counter on (2, 1). Slide 3 left: (−1, 1).", "Slide it up: only the second number changes."], ["Draw each test on the grid."],
+                 "“Right and left change x. Up and down change y.”", [C4([(2, 1, "A"), (-1, 1, "B")])]),
+              SH(QD, 3, -4),
+              _S(["Put a counter on (−1, 3).", "Undo the move: slide 4 right and 2 down.", "Read the start: (3, 1)."], ["Draw the move backwards with arrows."], "“Undo: go the opposite way.”",
+                 [C4([(-1, 3, "end"), (3, 1, "start")])])],
+    "exit": [PT((1, 4), 3, -6), PT((-1, 2), 4, -3, "“From (−1, 2) to (3, −1): 4 right and 3 down.”")],
+})
+
+L["warm4_guides"] = [
+    gd(intro="In this box we divide 48 by 6.", steps=["Think: 6 times what is 48?", "6 × 8 = 48.", "Write 8."],
+       point="Division undoes multiplication: 48 shared into 6 equal groups is 8 each.", ell="Frame: “48 divided by 6 is ___.”", tier2="Multiplication chart: column 6, find 48.",
+       watch="Writing 7 or 9. Response: “Check: 6 × 8 = 48.”", tools=[{"k": "multchart", "col": 6, "hit": [8, 6]}, {"k": "array", "rows": 6, "cols": 8}],
+       support=_S(["Take 48 counters. Share into 6 rows.", "Count one row: 8."], ["Draw 48 as 6 rows of 8."], "“How many 6s make 48?”", [{"k": "array", "rows": 6, "cols": 8}])),
+    gd(intro="In this box we convert 7 meters to centimeters.", steps=["1 m = 100 cm.", "7 m = 7 × 100 cm.", "Write 700."],
+       point="Each meter is 100 centimeters, so 7 meters is 7 groups of 100.", ell="Frame: “7 meters is ___ centimeters.”", tier2="Conversion table: 1 to 7 m.",
+       watch="Writing 70 or 7,000. Response: “1 meter is 100 centimeters.”", tools=[{"k": "convert", "pair": "m-cm", "rows": [1, 2, 3, 4, 5, 6, 7]}],
+       support=_S(["Lay 7 meter sticks end to end.", "Count in 100s to 700."], ["Draw 7 bars of 100 cm."], "“7 meters is 7 hundred centimeters.”",
+                  [{"k": "convert", "pair": "m-cm", "rows": [1, 2, 3, 4, 5, 6, 7]}])),
+    gd(intro="In this box we find the missing angle in a triangle.", steps=["The angles in a triangle sum to 180°.", "180 − 90 = 90.", "90 − 35 = 55°."],
+       point="The 3 angles of a triangle make a straight line: 180°.", ell="Frame: “The missing angle is ___°.”", tier2="A bar of 180: 90, 35 and ?.",
+       watch="Writing 145 (180 − 35). Response: “Take away both angles.”", tools=[{"k": "barmodel", "mode": "partwhole", "whole": 180, "parts": [90, 35, "?"], "answer": 55}, {"k": "angle", "deg": 55}],
+       support=_S(["Tear the 3 corners off a paper right triangle: they make a straight line.", "Take away 90 and 35: 55 is left."], ["Bar of 180: 90, 35, 55."], "“180 − 90 − 35 = 55.”",
+                  [{"k": "barmodel", "mode": "partwhole", "whole": 180, "parts": [90, 35, "?"], "answer": 55}])),
+    gd(intro="In this box we add 4,750 + 2,368.", steps=["Ones: 0 + 8 = 8.", "Tens: 5 + 6 = 11. Exchange 10 tens.", "Hundreds: 7 + 3 + 1 = 11. Exchange.", "Thousands: 4 + 2 + 1 = 7. Write 7,118."],
+       point="10 in a place makes 1 of the next place.", ell="Frame: “4,750 plus 2,368 is ___.”", tier2="Place value counters on a chart.",
+       watch="Writing 6,018 (no exchanges). Response: “11 tens: exchange 10 for 1 hundred.”", tools=[{"k": "column", "op": "+", "a": "4,750", "b": "2,368"}, {"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": 4750}],
+       support=_S(["Show both numbers with place value counters.", "Join each place, ones first.", "Exchange 10 for 1 in the next place."], ["Column method on squared paper."],
+                  "“We exchange when a place has 10 or more.”", [{"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": 4750}, {"k": "column", "op": "+", "a": "4,750", "b": "2,368"}])),
+]
+for w, g in zip(L["warm4"], L["warm4_guides"]): w["guide"] = g

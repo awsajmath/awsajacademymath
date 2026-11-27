@@ -6,6 +6,7 @@ matching (corresponding) sides; × to the bigger shape, ÷ back to the smaller o
 Pictures are our own: labeled rectangles and right triangles, rectangles on squared paper.
 Test formats practised: multiple choice, "circle all that apply", True / False and Yes / No with "Explain", multi-step
 problems with their own working grid (multistep=True). Year build yb65."""
+from lessons import lines
 from defs._yb65 import (N, attach, finish_warm, guide, gd, big, fr, frs, TF, wq, Wm, calc, mc, choices, pick, poly, raw_row,
                         grid_rects, beads, rpair, SHAPE, SHAPE2)
 from defs._yb42_g5 import two_rects
@@ -33,11 +34,10 @@ def tri2(a, b, la, lb, k=26):
 
 WARM4 = [
     calc("7 × 12 =", "84", "Multiplication facts", "fluency"),
-    Wm(wq("Write the ratio red : blue.", beads(1, 3, 1), "{B} : {B}"), "3 : 1", "Write the ratio of red beads to blue beads.",
-       "Ratio symbol", "last week"),
+    Wm(wq("Round 4,650 to the nearest 100.") + big("{B}"), "4,700", "Round 4,650 to the nearest 100.", "Rounding", "last year"),
     Wm(wq("3 angles in a quadrilateral are 90°, 90° and 100°. Find the 4th angle.") + big("{B} °"), "80°",
        "A quadrilateral has angles 90°, 90° and 100°. Find the 4th angle.", "Angles", "last month"),
-    calc("1/2 + 1/4 =", "3/4", "Add fractions", "last term"),
+    calc("1/4 + 2/4 =", "3/4", "Add fractions", "last term"),
 ]
 
 L = dict(
@@ -75,10 +75,10 @@ L = dict(
         dict(wide=True, prompt="Which rectangle is similar to A? Circle it.", svg=grid_rects([(2, 1, (1, 2), "A"), (4, 2, (5, 2), "B"), (4, 3, (11, 2), "C")], 17, 6, cell=30),
              a="B"),
         dict(prompt="B is turned. Tiny says: “A and B cannot be similar.” Circle True or False. Explain.",
-             svg=grid_rects([(3, 2, (1, 1), "A"), (4, 6, (6, 1), "B")], 11, 8, cell=26), work=TF,
+             svg=grid_rects([(3, 2, (1, 1), "A"), (4, 6, (6, 1), "B")], 11, 8, cell=26), work=TF + lines(1),
              a="False. 3 × 2 = 6 and 2 × 2 = 4. Every side × 2. Turning does not change it."),
         dict(prompt="A is 4 cm by 2 cm. B is 6 cm by 4 cm. Are they similar? Circle Yes or No. Explain.", svg=R2((4, 2), (6, 4)),
-             work=fr(YN), a="No. 2 was added to each side. 4 × 2 = 8, not 6."),
+             work=fr(YN) + lines(1), a="No. 2 was added to each side. 4 × 2 = 8, not 6."),
         dict(prompt="Triangle A has sides 2 cm, 3 cm and 4 cm. Which triangle is similar to A? Circle it.",
              work=mc(["4, 6, 8 cm", "4, 5, 6 cm", "3, 4, 5 cm", "2, 6, 8 cm"]), a="a) 4, 6, 8 cm"),
     ],
@@ -105,7 +105,7 @@ L = dict(
     ],
 )
 L["student_intro"] = "In this lesson we will find similar shapes. Every side is multiplied by the same number."
-finish_warm(L, WARM4, "Give a multiplication chart for box 1, counters for box 2, a 360° circle for box 3 and fraction bars for box 4.")
+finish_warm(L, WARM4, "Give a multiplication chart for box 1, a number line from 4,600 to 4,700 for box 2, a 360° circle for box 3 and fraction bars for box 4.")
 
 L["guide_src"] = "Guide D · WRM Y6 · Spring · Block 1 · Step 7 · Similar shapes"
 L["guide_url"] = "https://drive.google.com/file/d/1ABANle-GzCaZczoV1lFS8tzTArjZy3a4/view"
@@ -114,7 +114,7 @@ L["guide"] = guide(
     dnm="check EVERY pair of corresponding sides, not just one. Similar means × the same number, never + the same number. Turned shapes can be similar.",
     model="A ratio table of corresponding sides: shape A on top, shape B below; the same × on every column.",
     avoid="Area scaling; formal a : b notation; saying a turned shape “cannot be similar”.",
-    strands=["multiplication facts (fluency)", "ratio symbol (last week)", "angles (last month)", "add fractions (last term)"],
+    strands=["multiplication facts (fluency)", "rounding (last year)", "angles (last month)", "add fractions (last term)"],
     checks=["5 cm × 2 = 10 cm.", "3 to 6: × 2.", "12 ÷ 4 = 3."],
     gate="if “multiply every side by the scale factor” is not secure, stay on enlarging. Draw a 2 by 1 rectangle and its × 2 copy on squared paper.",
     vocab=[("similar", "the same shape, a different size: every side × the same number"), ("corresponding", "matching: the sides in the same place"),
@@ -208,3 +208,70 @@ attach(L, {
           "Read the question aloud.", "Read aloud.", "Writing 14 (+ 8). Note it.", reveals="Finds the scale factor, then scales."),
     ],
 })
+
+
+# ---- 26 Nov additions: support card on every problem, warm-up guides, tools pre-loaded with each problem's numbers ----
+from lessons import _gd as _gdl
+
+
+def SC(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _support(L, cards, warm):
+    for sec, lst in cards.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, s in zip(L[sec], lst):
+            g = p.get("guide", "")
+            kw = getattr(g, "kw", None)
+            if kw is not None:
+                kw = dict(kw, support=s); kw.setdefault("tools", s["tools"])
+                g2 = type(g)(_gdl(**kw)); g2.kw = kw; p["guide"] = g2
+            else:
+                p["guide"] = ("" if "gtools" in g else _gdl(tools=s["tools"])) + g + _gdl(support=s)
+    assert len(warm) == 4
+    L["warm4_guides"] = [_gdl(**w) for w in warm]
+    for w, g in zip(L["warm4"], L["warm4_guides"]): w["guide"] = g
+
+def _sim(a, b, ans, find=None):
+    """a, b: side lists of 2 shapes (matching order)"""
+    pairs = ", ".join(f"{x} → {y}" for x, y in zip(a, b))
+    return SC([f"Build shape A on squared paper or a geoboard: sides {', '.join(map(str, a))}.", f"Build B next to it: {', '.join(map(str, b))}.", f"Match each side of A to its side in B ({pairs}): is it the same × every time?"],
+              [f"Table: A sides {', '.join(map(str, a))}; B sides {', '.join(map(str, b))}.", f"Write × or ÷ between each pair. {ans}"],
+              "“Similar means every side is multiplied by the same number. Turning or moving the shape does not change it.”",
+              [{"k": "grid", "cols": max(max(a), max(b)) * 2 + 3, "rows": max(max(a), max(b)) + 2}, RT(f"× {b[0] / a[0]:g}", list(a))])
+_support(L, {
+    "prereq": [SC(["Lay 5 cubes in a line. Make it 2 times as long: 2 rows of 5 end to end: 10."], ["Bar: 5, then 5 + 5 = 10."], "“Scale factor 2: every length doubles.”", [RT("× 2", [5])]),
+               SC(["Lay 3 cubes. How many 3-cube sticks make 6? 2."], ["Number line 0 to 6: 2 jumps of 3."], "“The scale factor is what we multiply by.”", [RT("× 2", [3])]),
+               SC(["Take 12 counters. Make groups of 4: 3 groups."], ["Array 3 by 4."], "“How many 4s in 12?”", [{"k": "array", "rows": 3, "cols": 4, "showTotal": True}])],
+    "ido": [_sim([3, 2], [6, 4], "Both × 2: similar, scale factor 2."), _sim([4, 5, 3], [8, 10, 6], "4 → 8 is × 2, so x = 5 × 2 = 10."), _sim([10, 6], [5, 3], "10 → 5 is ÷ 2, so 6 ÷ 2 = 3.")],
+    "wedo": [_sim([2, 1], [4, 2], "B: both × 2. C: 2 → 4 is × 2 but 1 → 3 is × 3: not similar."), _sim([3, 2], [6, 4], "Turn B: 3 → 6 and 2 → 4, both × 2: similar."),
+             _sim([4, 2], [6, 4], "4 → 6 is + 2 and 2 → 4 is + 2: adding is not the same ×. 4 × 2 = 8, not 6: not similar."),
+             _sim([2, 3, 4], [4, 6, 8], "Only 4, 6, 8 is every side × 2.")],
+    "youdo": [_sim([4, 1], [8, 2], "Both × 2: scale factor 2."), _sim([3, 1], [9, 3], "Both × 3: similar."), _sim([5, 2], [10, 3], "5 → 10 is × 2 but 2 → 3 is not: not similar."),
+              _sim([4, 2], [12, 6], "Scale factor 3: 4 × 3 = 12, 2 × 3 = 6."), _sim([2, 3], [4, 6], "4 by 6 (× 2), 6 by 9 (× 3), 10 by 15 (× 5) are similar; 3 by 4 is not."),
+              _sim([8, 10, 6], [4, 5, 3], "6 → 3 is ÷ 2: y = 8 ÷ 2 = 4, z = 10 ÷ 2 = 5."), _sim([3, 2], [12, 8], "× 4: 12 by 8. Perimeter 12 + 8 + 12 + 8 = 40 cm."),
+              SC(["Make squares of 2, 3 and 5 on a geoboard.", "Each one: all 4 sides the same, all angles right angles."], ["Draw 3 squares; write the × from the small one."], "“Every square is an enlargement of every other square.”",
+                 [{"k": "shapes2d", "shapes": ["square", "square", "square"]}, RT("× 3", [1, 1, 1, 1])])],
+    "exit": [_sim([8, 10], [16, 20], "Both × 2: similar."), _sim([4, 6], [12, 18], "4 → 12 is × 3, so 6 × 3 = 18.")],
+}, [
+    dict(intro="In this box we multiply 7 by 12.", point="7 × 12 is 7 tens and 7 twos: 70 + 14 = 84.", steps=["7 × 10 = 70.", "7 × 2 = 14.", "70 + 14 = 84."],
+         ell="Frame: “7 times 12 is ___.”", tier2="Multiplication chart: the 12 column.", watch="Writing 74. Response: “7 tens and 7 twos.”",
+         tools=[{"k": "array", "rows": 7, "cols": 12, "split": 10, "showTotal": True}],
+         support=SC(["Make 7 rows of 12 cubes; split each row into 10 and 2."], ["Area model 7 by 10 and 7 by 2: 70 + 14."], "“12 is 10 and 2.”", [{"k": "array", "rows": 7, "cols": 12, "split": 10, "showTotal": True}])),
+    dict(intro="In this box we round to the nearest hundred.", point="4,650 is exactly halfway between 4,600 and 4,700. Halfway rounds up: 4,700.", steps=["Ends: 4,600 and 4,700.", "Halfway: 4,650.", "Halfway rounds up."],
+         ell="Frame: “4,650 rounds to ___.”", tier2="Number line 4,600 to 4,700.", watch="Writing 4,600. Response: “Halfway rounds up.”",
+         tools=[{"k": "numberline", "from": 4600, "to": 4700, "step": 10, "labels": [4600, 4650, 4700], "marks": [4650]}],
+         support=SC(["Tape line 4,600 to 4,700 with 10 steps. Stand on 4,650: the middle.", "The rule: halfway goes up."], ["Number line with 4,650 marked in the middle."], "“Halfway rounds up.”",
+                    [{"k": "numberline", "from": 4600, "to": 4700, "step": 10, "labels": [4600, 4650, 4700], "marks": [4650]}])),
+    dict(intro="In this box we find the 4th angle of a quadrilateral.", point="Angles in a quadrilateral add to 360°: 90 + 90 + 100 = 280; 360 − 280 = 80.", steps=["Add the 3 angles: 280.", "360 − 280 = 80."],
+         ell="Frame: “The 4th angle is ___°.”", tier2="A 360° bar.", watch="Using 180. Response: “A quadrilateral is 2 triangles: 360°.”",
+         tools=[{"k": "barmodel", "mode": "partwhole", "whole": 360, "parts": [90, 90, 100, "?"]}],
+         support=SC(["Tear the 4 corners off a paper quadrilateral; they make a full turn: 360°.", "Put 90, 90 and 100 together; the gap is 80."], ["Bar of 360: 90, 90, 100 and ?."], "“The 4 angles make a full turn.”",
+                    [{"k": "barmodel", "mode": "partwhole", "whole": 360, "parts": [90, 90, 100, "?"]}, {"k": "angle", "deg": 80, "protractor": True}])),
+    dict(intro="In this box we add quarters.", point="1 quarter and 2 quarters make 3 quarters.", steps=["Both are quarters.", "1 + 2 = 3: 3 quarters."], ell="Frame: “1 quarter and 2 quarters is ___ quarters.”",
+         tier2="Fraction strips in quarters.", watch="Writing 3/8. Response: “The parts stay quarters.”", tools=[{"k": "fractionbar", "den": 4, "shaded": 3}],
+         support=SC(["Take 1 quarter strip and 2 quarter strips: 3 quarters."], ["Bar in 4 parts: shade 1, then 2 more."], "“We count the parts.”", [{"k": "fractionbar", "den": 4, "shaded": 3}])),
+])

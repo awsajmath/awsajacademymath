@@ -29,9 +29,9 @@ L = dict(
     ccss="5.NBT.A.1, 5.NBT.A.3",
     wrm="WRM Year 6 · Spring Block 3 · Step 2",
     prereq=[
-        dict(q=big("0.307: the 7 is worth {B}"), a="0.007", slide="0.307: the 7 is worth ___"),
-        dict(q=big("0.6 = {B} hundredths"), a="60", slide="0.6 = ___ hundredths"),
-        dict(q=big("4 tens = {B}"), a="40", slide="4 tens = ___"),
+        dict(q=fr("0.307: the 7 is worth {B}"), a="0.007", slide="0.307: the 7 is worth ___"),
+        dict(q=fr("0.6 = {B} hundredths"), a="60", slide="0.6 = ___ hundredths"),
+        dict(q=fr("4 tens = {B}"), a="40", slide="4 tens = ___"),
     ],
     intro=dict(
         vocab=[("decimal point", "the dot between the ones and the tenths"), ("place value", "the value a digit has because of its column"),
@@ -68,7 +68,7 @@ L = dict(
     ],
     exit=[
         dict(wide=True, prompt="Write the value of the 3 in each number.", work=frs("3.041: {B}", "70.36: {B}", "0.003: {B}"), a="3; 0.3; 0.003"),
-        dict(wide=True, prompt="Write the number: 4 tens, 3 ones, 0 tenths, 2 hundredths, 7 thousandths.", work=big("{B}"), a="43.027"),
+        dict(wide=True, prompt="Write the number: 6 tens, 1 one, 0 tenths, 5 hundredths, 9 thousandths.", work=big("{B}"), a="61.059"),
     ],
 )
 L["student_intro"] = "In this lesson we will find the value of every digit in a number with decimals."
@@ -94,7 +94,7 @@ L["guide"] = guide(
     stuck="Put digit cards on a chart mat. Say each column name aloud before the value.",
     indep="Check every student's first ★ problem within 2 minutes. Chart mats and counters on the tables.",
     skip="Protect: the value of a digit and reading a chart (★). Leave the exchange problem if needed.",
-    exits=["3, 0.3, 0.003. Shows: values a digit by its column.", "43.027. Shows: writes a number from its parts with a 0 placeholder."],
+    exits=["3, 0.3, 0.003. Shows: values a digit by its column.", "61.059. Shows: writes a number from its parts with a 0 placeholder."],
     show="Display 43.027. “What is the value of the 4? Of the 7? Which column holds a 0?”",
     stems="“The ___ is in the ___ column.” “It is worth ___.” “2.5 = 2.50 because ___.”",
     support="Place value chart mats (T O . Tth Hth Thth), place value counters, digit cards.",
@@ -162,7 +162,82 @@ attach(L, {
     "exit": [
         N("In this problem we value the 3.", "3.041: 3 ones. 70.36: 3 tenths. 0.003: 3 thousandths.", ["Name each column."], "Read the question aloud.",
           "Read aloud; no prompting.", "Writing 3 each time. Note it.", reveals="Values a digit by its column."),
-        N("In this problem we write a number.", "4 tens, 3 ones, 0 tenths, 2 hundredths, 7 thousandths: 43.027.", ["Write each digit in order."], "Read the question aloud.",
-          "Read aloud.", "Writing 43.27. Note it.", reveals="Uses 0 as a placeholder."),
+        N("In this problem we write a number.", "6 tens, 1 one, 0 tenths, 5 hundredths, 9 thousandths: 61.059.", ["Write each digit in order."], "Read the question aloud.",
+          "Read aloud.", "Writing 61.59. Note it.", reveals="Uses 0 as a placeholder.", tools=[PVD("61.059")]),
     ],
 })
+
+
+# ---------- 26 Nov: Visual / concrete support card on every problem + warm-up guides (QA qw6 part 4)
+from lessons import _gd as _gd26
+def _S(c, v, s, t, i=None):
+    return dict(concrete=c, visual=v, say=s, tools=t, **({"ideas": i} if i else {}))
+def _PV(n, task, ans, say="“The column gives the digit its value.”", cols=None):
+    return _S([f"Make {n} with place value counters on a chart mat.", "Say each column name: tens, ones, tenths, hundredths, thousandths.", f"{task}: {ans}."],
+              [f"Draw the chart. Write {n} with one digit in each column.", "Put the decimal point between the ones and the tenths.", f"{task}: {ans}."],
+              say, [PV_T(n, cols or C5)])
+_SUP = {
+    "prereq": [
+        _PV("0.307", "Find the 7: thousandths", "0.007", cols=["O", "t", "h", "th"]),
+        _S(["Shade 6 tenths (6 columns) of a hundred square.", "Count the small squares: 60 hundredths."], ["Draw a hundred square. Shade 6 columns. 6 × 10 = 60."],
+           "“1 tenth is 10 hundredths.”", [{"k": "decimalgrid", "shaded": 60}]),
+        _S(["Take 4 ten rods.", "Count in tens: 10, 20, 30, 40."], ["Draw 4 tens on a chart. Write 40."], "“4 tens is 40.”", [PV_T(40, ["T", "O"])]),
+    ],
+    "ido": [
+        _PV("23.507", "Count each column", "23.507"),
+        _PV("43.027", "Say each digit's value", "40, 3, 0.02, 0.007"),
+    ],
+    "wedo": [
+        _PV("7.08", "Put 0 tenths and 8 hundredths", "7, 0, 8", cols=["O", "t", "h"]),
+        _S(["Make 5.24, 0.512 and 50.6 with counters on 3 mats.", "Find the 5 in each: ones, tenths, tens."], ["Write each number in a chart.", "Circle the 5. Name its column."],
+           "“Same digit, different column, different value.”", [PVD("5.24"), PVD("0.512"), PVD("50.6")]),
+        _S(["Make 2.5 and 2.50 with counters: the same counters.", "Make 12 hundredths. Exchange 10 hundredths for 1 tenth: 1 tenth and 2 hundredths."],
+           ["Shade 2.5 and 2.50 on hundred squares: the same.", "Shade 12 hundredths: 1 column and 2 squares."], "“A 0 at the end adds nothing.”", [PVD("2.50"), {"k": "decimalgrid", "shaded": 12}]),
+    ],
+    "youdo": [
+        _PV("14.062", "Count each column", "14.062"),
+        _PV("50.38", "Put 5 tens, 0 ones, 3 tenths, 8 hundredths", "50.38"),
+        _PV("2.381", "Find the 8: hundredths", "0.08"),
+        _PV("36.205", "Partition by columns", "30 + 6 + 0.2 + 0.005; 8.47 = 8 + 0.4 + 0.07"),
+        _S(["Make each number on a mat.", "Look in the thousandths column for a 6.", "1.256."], ["Write the 4 numbers in one chart, one under another.", "Look down the thousandths column."],
+           "“Thousandths is the 3rd place after the point.”", [PVD("1.256"), PVD("2.165")]),
+        _S(["Make 4.3 with counters.", "Make 4.30 and 4.300: the same counters.", "4.03 has the 3 in the hundredths: different."], ["Write each number in one chart. Compare column by column."],
+           "“End zeros add no value.”", [PVD("4.3"), PVD("4.03")]),
+        _S(["Make 4.5 and 4.50 with counters: 4 ones and 5 tenths each.", "0 hundredths: no counters."], ["Shade 4.5 and 4.50 on hundred squares: the same."], "“Compare column by column.”",
+           [PVD("4.50"), {"k": "decimalgrid", "shaded": 50}]),
+        _S(["Put 2 tens, 6 tenths and 13 hundredths counters on a mat.", "Exchange 10 hundredths for 1 tenth: 7 tenths, 3 hundredths.", "20.73."], ["Draw the chart. Ring 10 hundredths and move 1 tenth."],
+           "“Only 1 digit in a column: exchange.”", [PVD("20.73")]),
+    ],
+    "exit": [
+        _S(["Make 3.041, 70.36 and 0.003 on mats.", "Find the 3 in each: ones, tenths, thousandths."], ["Write each in a chart. Circle the 3."], "“The column gives the value.”",
+           [PVD("3.041"), PVD("70.36"), PVD("0.003")]),
+        _PV("61.059", "Put a 0 in the empty tenths", "61.059"),
+    ],
+}
+for _k, _rows in _SUP.items():
+    assert len(_rows) == len(L[_k]), (_k, len(_rows), len(L[_k]))
+    for _p, _s in zip(L[_k], _rows):
+        _p["guide"] = _p["guide"] + _gd26(support=_s)
+L["warm4_guides"] = [
+    _gd26(intro="In this box we multiply 9 by 6.", steps=["10 × 6 = 60.", "Take away one 6: 54."], point="9 sixes is 10 sixes take away 1 six.",
+          ell="Frame: “9 times 6 is ___.”", tier2="Multiplication chart, column 6.", watch="Writing 56 or 45. Response: “10 sixes take away 1 six.”", tools=[{"k": "multchart", "col": 6, "hit": [9, 6]}],
+          support=_S(["Make 10 rows of 6 counters: 60.", "Take away 1 row: 54."], ["Draw a 9 by 6 array."], "“1 six less than 60.”", [{"k": "array", "rows": 9, "cols": 6}])),
+    _gd26(intro="In this box we divide 3,120 by 4.", steps=["31 hundreds ÷ 4 = 7, 3 left.", "Exchange: 32 tens ÷ 4 = 8.", "0 ones: 780."], point="We share each place and exchange what is left into the next place.",
+          ell="Frame: “3,120 divided by 4 is ___.”", tier2="Place value counters in 4 groups.", watch="Writing 78 (lost the 0). Response: “Check: 780 × 4.”", tools=[{"k": "column", "op": "÷", "a": 3120, "b": 4}],
+          support=_S(["Make 3,120 with counters.", "Share into 4 groups, exchanging what is left.", "Each group: 780."], ["Bar of 3,120 in 4 equal parts: 780 each."], "“Share each place equally.”",
+                     [{"k": "barmodel", "mode": "share", "total": 3120, "groups": 4, "each": 780}])),
+    _gd26(intro="In this box we round 6,451,309 to the nearest 10,000.", steps=["It is between 6,450,000 and 6,460,000.", "Look at the thousands digit: 1.", "1 rounds down: 6,450,000."],
+          point="6,451,309 is before the halfway point 6,455,000, so it is closer to 6,450,000.", ell="Frame: “It rounds to ___.”", tier2="Number line 6,450,000 to 6,460,000.",
+          watch="Writing 6,460,000 or 6,500,000. Response: “Nearest 10,000: look at the thousands.”",
+          tools=[{"k": "numberline", "from": 6450000, "to": 6460000, "step": 1000, "labels": "ends", "marks": [6451309, 6455000]}],
+          support=_S(["Put 6,451,309 on a place value chart.", "Cover the digits after the ten thousands. The thousands digit is 1: round down."], ["Number line 6,450,000 to 6,460,000. Mark halfway and the number."],
+                     "“Which ten thousand is it closer to?”", [{"k": "pvchart", "digits": "6,451,309"}])),
+    _gd26(intro="In this box we add QR 2.50 and QR 1.25.", steps=["Riyals: 2 + 1 = 3.", "Dirhams: 50 + 25 = 75.", "QR 3.75."], point="We add riyals to riyals and dirhams to dirhams: 50 dirhams + 25 dirhams = 75 dirhams.",
+          ell="Frame: “The total is QR ___.”", tier2="Notes and coins.", watch="Writing QR 3.30 (5 + 2 tenths, lost the hundredths). Response: “50 dirhams + 25 dirhams?”",
+          tools=[{"k": "coins", "bills": [1, 1, 1], "coins": [50, 25], "total": False}],
+          support=_S(["Lay out QR 2 and 50 dirhams, then QR 1 and 25 dirhams.", "Count the notes: QR 3. Count the coins: 75 dirhams."], ["Draw the notes and coins in 2 rows. Add each row."],
+                     "“Riyals with riyals, dirhams with dirhams.”", [{"k": "coins", "bills": [1, 1, 1], "coins": [50, 25]}])),
+]
+for _w, _g in zip(L["warm4"], L["warm4_guides"]):
+    _w["guide"] = _g
+L["prereq"] = [L["prereq"][i] for i in (1, 0, 2)]   # the wide check box prints first: make it Check A

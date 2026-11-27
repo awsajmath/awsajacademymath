@@ -4774,7 +4774,7 @@
    "path": "lessons/k-add-or-subtract-1-or-2/",
    "sheet": "lessons/k-add-or-subtract-1-or-2/sheet.pdf",
    "extra": "lessons/k-add-or-subtract-1-or-2/extra.pdf",
-   "slides": 20,
+   "slides": 23,
    "wrm": "WRM Year 1 · Autumn Block 2 · Step 17",
    "ccss": "K.OA.A.5"
   },
@@ -4864,6 +4864,17 @@
    "ccss": "K.MD.A.1, K.MD.A.2"
   },
   {
+   "id": "K_Compare_mass",
+   "grade": "K",
+   "title": "Compare mass",
+   "path": "lessons/k-compare-mass/",
+   "sheet": "lessons/k-compare-mass/sheet.pdf",
+   "extra": "lessons/k-compare-mass/extra.pdf",
+   "slides": 25,
+   "wrm": "WRM Year 1 · Spring Block 5 · Step 3",
+   "ccss": "K.MD.A.2"
+  },
+  {
    "id": "K_Compare_numbers",
    "grade": "K",
    "title": "Compare numbers",
@@ -4895,6 +4906,17 @@
    "slides": 21,
    "wrm": "WRM Year 1 · Summer Block 4 · Step 6",
    "ccss": "1.NBT.B.2, 1.NBT.B.3"
+  },
+  {
+   "id": "K_Compare_volume",
+   "grade": "K",
+   "title": "Compare volume",
+   "path": "lessons/k-compare-volume/",
+   "sheet": "lessons/k-compare-volume/sheet.pdf",
+   "extra": "lessons/k-compare-volume/extra.pdf",
+   "slides": 24,
+   "wrm": "WRM Year 1 · Spring Block 5 · Step 5",
+   "ccss": "K.MD.A.2"
   },
   {
    "id": "K_Compose_shapes",
@@ -4961,6 +4983,17 @@
    "slides": 20,
    "wrm": "WRM Year 1 · Summer Block 1 · Step 2",
    "ccss": "K.CC.A.1, 2.NBT.A.2"
+  },
+  {
+   "id": "K_Count_in_2s",
+   "grade": "K",
+   "title": "Count in 2s",
+   "path": "lessons/k-count-in-2s/",
+   "sheet": "lessons/k-count-in-2s/sheet.pdf",
+   "extra": "lessons/k-count-in-2s/extra.pdf",
+   "slides": 22,
+   "wrm": "WRM Year 1 · Summer Block 1 · Step 1",
+   "ccss": ""
   },
   {
    "id": "K_Count_in_coins",
@@ -5110,7 +5143,7 @@
    "path": "lessons/k-find-a-half-of-a-quantity/",
    "sheet": "lessons/k-find-a-half-of-a-quantity/sheet.pdf",
    "extra": "lessons/k-find-a-half-of-a-quantity/extra.pdf",
-   "slides": 22,
+   "slides": 21,
    "wrm": "WRM Year 1 · Summer Block 2 · Step 4",
    "ccss": ""
   },

@@ -93,7 +93,7 @@ L = dict(
         dict(stars=2, prompt="Write the missing exponents.",
              svg=ex_lines(["2.5 × 10", Q, "= 2,500"], ["47 ÷ 10", Q, "= 0.47"], ["0.08 × 10", Q, "= 0.8"]),
              a="3, 2, 1"),
-        dict(stars=2, prompt="Work out A, B and C. Then order them from smallest to largest.",
+        dict(stars=2, prompt="Work out A, B and C. Then order them from smallest to greatest.",
              svg=ex_lines(["A: 6.5 × 10", P("2"), "=", None], ["B: 6,500 ÷ 10", P("2"), "=", None], ["C: 0.65 × 10", P("1"), "=", None]),
              work=S("Order: □ &nbsp; □ &nbsp; □"), a="A = 650, B = 65, C = 6.5. Order: C, B, A."),
         dict(stars=3, prompt="Jo says: “5.6 × 10² = 5.600. 10² has 2 zeros, so I write 2 zeros.” Is Jo correct? Explain.",
@@ -216,7 +216,7 @@ for p, g in zip(L["youdo"], [
     _gd(point="★★ Work out, then order: C, B, A.",
         steps="1. A: 2 places left: 650. 2. B: 2 places right: 65. 3. C: 1 place left: 6.5. 4. Order the answers.",
         tell="“Work out each one first. Then compare.”",
-        ell="Teach “smallest” and “largest” with hand heights.", tier2="Write each answer on a card and order the cards.",
+        ell="Teach “smallest” and “greatest” with hand heights.", tier2="Write each answer on a card and order the cards.",
         watch="Ordering by the starting numbers. “Compare the answers.”"),
     _gd(point="★★★ Jo wrote zeros instead of moving digits: 560.",
         steps="1. 10² = 100. 2. Move the digits 2 places left. 3. 560. 4. 5.600 = 5.6: same value.",
@@ -261,7 +261,7 @@ L["youdo"][0] = dict(stars=1, prompt="Which is equal to 10³? Circle it.", work=
                                ell="Read the choices aloud. Frame: “10³ means 10 × 10 × 10. It is ___.”",
                                tier2="Use the powers of 10 table from Learn. Point to the row with exponent 3.",
                                watch="Circling 30 (10 × 3). Response: “The exponent tells how many 10s we multiply. Write them out.”"))
-L["youdo"][6] = dict(stars=3, prompt="Circle True or False for each one.",
+L["youdo"][6] = dict(stars=3, wide=True, prompt="Circle True or False for each one.",
                      work=tf_rows("5.82 × 10² = 582", "149.3 ÷ 10¹ = 1,493", "5.82 × 10³ = 5,820"),
                      a="True. False (149.3 ÷ 10¹ = 14.93). True.",
                      guide=_gd(point="★★★ Test each equation: the exponent is the number of places; × goes left, ÷ goes right.",
@@ -274,13 +274,13 @@ L["youdo"][6] = dict(stars=3, prompt="Circle True or False for each one.",
 L["student_intro"] = "In this lesson we will multiply and divide by 10¹, 10² and 10³. The exponent tells how many places the digits move."
 L["warm4"] = [
     dict(q=calc("9 × 6 ="), a="54", slide="9 × 6 = ___", strand="Multiply", when="fluency", calc=True),
-    dict(q=calc("2.47 × 10 ="), a="24.7", slide="2.47 × 10 = ___", strand="Decimals", when="last week", calc=True),
+    dict(q=f'Write &lt; or &gt;.<p class="big">2.47 {BOX} 2.5</p>', a="&lt;", slide="2.47 ___ 2.5: write < or >.", strand="Compare decimals", when="last week", calc=False),
     dict(q=calc("4,005 − 1,238 ="), a="2,767", slide="4,005 − 1,238 = ___", strand="Subtract", when="last month", calc=True),
     dict(q=f'A square has a perimeter of 28 cm. Find one side.<p class="frame">{BOX} cm</p>', a="7 cm",
          slide="A square has a perimeter of 28 cm. How long is one side?", strand="Measurement", when="last term", calc=False),
 ]
-warm_text(L, "multiply facts (fluency), × 10 with decimals (last week), subtract (last month), perimeter (last term)")
-L["warm_guide"] = warm_guide("Multiplication chart for box 1; place value chart for box 2; grid paper for box 3; draw the square for box 4.")
+warm_text(L, "multiply facts (fluency), compare decimals (last week), subtract (last month), perimeter (last term)")
+L["warm_guide"] = warm_guide("Multiplication chart for box 1; place value chart for box 2 (2.47 and 2.50); grid paper for box 3; draw the square for box 4.")
 add_intros(L,
     prereq=["In this problem we multiply 10s together.", "In this problem we multiply a decimal by 100.", "In this problem we divide a decimal by 10."],
     ido=["In this problem we find 6 × 10¹, 10² and 10³ and look for the pattern.", "In this problem we multiply 4.6 by 10².", "In this problem we divide 52 by 10³."],
@@ -308,3 +308,83 @@ L["youdo"][7]["wide"] = True
 L["ido"][0]["multistep"] = False
 L["youdo"][7]["multistep"] = False
 L["warm"] = []  # replaced by warm4 (the old rows held slash fractions)
+
+
+# ---------- 26 Nov additions (qw6): support card on every problem, warm-up guides with tools ----------
+
+
+def _sup(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return _gd(support=d)
+
+
+def _cards(kind, cards):
+    assert len(cards) == len(L[kind]), (kind, len(cards), len(L[kind]))
+    for p, c in zip(L[kind], cards):
+        p["guide"] = p.get("guide", "") + c
+
+
+_W = {1: "10", 2: "100", 3: "1,000"}
+
+
+def P10(num, op, e, ans, cols):
+    """support: num × or ÷ 10^e on a place value chart."""
+    way, big = ("left", "bigger") if op == "×" else ("right", "smaller")
+    return _sup([f"Put {num} on a place value chart with counters (or digit cards).",
+                 f"{op} 10{'¹²³'[e - 1]} = {op} {_W[e]}: every digit becomes {_W[e]} times {big}.",
+                 f"Slide each digit card {e} place{'s' if e > 1 else ''} {way}. The decimal point stays still.", f"Read the new number: {ans}."],
+                [f"Place value chart with {e} arrow{'s' if e > 1 else ''} {way} for each digit.", "Write a 0 in any empty place before the decimal point."],
+                f"“The exponent {e} tells us to multiply or divide by 10 {e} time{'s' if e > 1 else ''}.”",
+                [PV(num, cols), PV(ans.replace(",", ""), cols)])
+
+
+_cards("prereq", [
+    _sup(["Take 1 hundred flat: it is 10 tens.", "Take 10 hundred flats: 1,000.", "10 × 10 × 10 = 1,000."], ["Gattegno rows: 10, 100, 1,000."], "“Each × 10 makes it 10 times bigger.”",
+         [{"k": "pvchart", "digits": "1000", "cols": C[:4]}, {"k": "multchart", "col": 10}]),
+    P10("3.9", "×", 2, "390", C[1:5]), P10("7.3", "÷", 1, "0.73", C[2:6])])
+_cards("ido", [_sup(["Put 6 counters in the ones column.", "× 10: move them to the tens: 60. Again: 600. Again: 6,000.", "Count the moves: 1, 2, 3 = the exponent."],
+                    ["Place value chart with 6 moving left 1, 2, 3 places."], "“10³ is 3 tens multiplied, so the 6 moves 3 places.”", [PV("6", C[:4]), PV("6000", C[:4])]),
+               P10("4.6", "×", 2, "460", C[1:5]), P10("52", "÷", 3, "0.052", C[2:7])])
+_cards("wedo", [_sup(["Make 100 with 10 rods of 10: 10 × 10 = 10².", "Make 1,000 with 10 flats: 10 × 10 × 10 = 10³.", "10 is just 10¹."],
+                     ["Table: 10 = 10¹, 100 = 10², 1,000 = 10³. Count the 10s multiplied."], "“The exponent counts the 10s we multiply.”", [PV("1000", C[:4])]),
+                P10("7.25", "×", 3, "7,250", C[:6]), P10("380", "÷", 2, "3.8", C[1:5]), P10("450", "÷", 3, "0.45", C[1:6])])
+_cards("youdo", [_sup(["Make 10 × 10 × 10 with base 10: 1 cube, 1 rod (10), 1 flat (100), 1 big cube (1,000).", "10³ = 1,000, not 30."],
+                      ["Write 10 three times: 10 × 10 × 10."], "“10³ is 10 × 10 × 10.”", [PV("1000", C[:4])]),
+                 P10("3.4", "×", 2, "340", C[1:5]), P10("68", "÷", 1, "6.8", C[2:5]),
+                 _sup(["Use digit cards on a chart for each one.", "0.75 × 10³: 3 places left: 750.", "9.1 ÷ 10²: 2 places right: 0.091.", "2.06 × 10¹: 1 place left: 20.6."],
+                      ["Chart with arrows for each line."], "“× moves left, ÷ moves right. The exponent says how far.”", [PV("0.75", C[1:7]), PV("9.1", C[2:7]), PV("2.06", C[1:6])]),
+                 _sup(["Put 2.5 on a chart. Slide until it shows 2,500: 3 places, so 10³.", "47 to 0.47: 2 places right, 10².", "0.08 to 0.8: 1 place left, 10¹."],
+                      ["Draw the arrows; count them."], "“Count the places the digits move. That is the exponent.”", [PV("2.5", C[:5]), PV("47", C[2:6]), PV("0.08", C[2:6])]),
+                 _sup(["A: 6.5 × 10²: slide 2 left: 650.", "B: 6,500 ÷ 10²: slide 2 right: 65.", "C: 0.65 × 10¹: slide 1 left: 6.5.", "Order: 6.5, 65, 650."],
+                      ["Number line 0 to 700: mark 6.5, 65, 650."], "“Find each number first, then compare.”",
+                      [PV("6.5", C[1:5]), {"k": "numberline", "from": 0, "to": 700, "step": 50, "labels": [0, 100, 200, 300, 400, 500, 600, 700], "marks": [6.5, 65, 650]}]),
+                 _sup(["Check each line with digit cards on a chart.", "5.82 × 10²: 2 left: 582. True.", "149.3 ÷ 10¹: 1 right: 14.93, not 1,493. False.", "5.82 × 10³: 3 left: 5,820. True."],
+                      ["Chart with arrows for each line."], "“÷ makes it smaller. The digits move right.”", [PV("5.82", C[:6]), PV("149.3", C[1:6])]),
+                 _sup(["1,000 clips share 640 g.", "÷ 10³: slide 640 three places right: 0.640 = 0.64 g.", "Check: 0.64 × 1,000 = 640."],
+                      ["Bar of 640 g in 1,000 equal parts."], "“Each clip is a tiny share, so the answer is less than 1 g.”", [PV("640", C[1:6]), PV("0.64", C[1:6])])])
+_cards("exit", [P10("6.3", "×", 2, "630", C[1:5]), P10("45", "÷", 3, "0.045", C[2:7])])
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we use a times fact.", steps=["9 × 6: 10 × 6 = 60.", "Take away 1 six: 54."], point="9 sixes is 10 sixes take away 1 six.",
+        ell="Frame: “9 times 6 is ___.”", tier2="Multiplication chart: row 9, column 6.", watch="Writing 56 or 45.", tools=[{"k": "multchart", "row": 9, "col": 6}],
+        support=dict(concrete=["Make 9 rows of 6 counters.", "Count in 6s: 6, 12 ... 54."], visual=["Array 9 by 6."], say="“10 sixes is 60. 1 six less is 54.”",
+                     tools=[{"k": "array", "rows": 9, "cols": 6, "showTotal": True}])),
+    _gd(intro="In this box we compare decimals.", steps=["Line up the decimal points: 2.47 and 2.50.", "Ones: 2 and 2. Tenths: 4 and 5.", "4 tenths is less: 2.47 < 2.5."],
+        point="We compare the biggest place first; 2.5 has 5 tenths, 2.47 has only 4 tenths.", ell="Frame: “2.47 is less than 2.5.”",
+        tier2="Place value chart with both numbers.", watch="Writing > because 47 > 5.", tools=[{"k": "compare", "a": 2.47, "b": 2.5}],
+        support=dict(concrete=["Shade 2.47 and 2.5 on decimal grids.", "2.5 covers more: 50 hundredths after the 2 wholes."], visual=["Number line 2.4 to 2.6: mark 2.47 and 2.5."],
+                     say="“Same ones. Compare the tenths.”", tools=[{"k": "numberline", "from": 2.4, "to": 2.6, "step": 0.01, "decimals": 2, "labels": [2.4, 2.5, 2.6], "marks": [2.47, 2.5]}])),
+    _gd(intro="In this box we subtract 4-digit numbers.", steps=["Line up the columns.", "Ones: 5 − 8: exchange from the tens. The tens and hundreds are 0: exchange from the thousands first.", "Then subtract each column: 2,767."],
+        point="4,005 is 3 thousands, 9 hundreds, 9 tens and 15 ones after exchanging.", ell="Frame: “4,005 take away 1,238 is ___.”",
+        tier2="Count on from 1,238 on a number line.", watch="Writing 3,233 (taking the small digit from the big one).", tools=[{"k": "column", "op": "-", "a": "4,005", "b": "1,238"}],
+        support=dict(concrete=["Make 4,005 with place value counters.", "Exchange 1 thousand for 10 hundreds, 1 hundred for 10 tens, 1 ten for 10 ones.", "Take away 1,238: 2,767."],
+                     visual=["Number line: 1,238 + 2 = 1,240, + 60 = 1,300, + 700 = 2,000, + 2,005 = 4,005. Total jumps 2,767."], say="“Exchange, then take away.”",
+                     tools=[{"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": "4,005"}, {"k": "numberline", "from": 1000, "to": 4100, "step": 100, "labels": [1000, 2000, 3000, 4000], "marks": [1238, 4005]}])),
+    _gd(intro="In this box we find a side from the perimeter.", steps=["A square has 4 equal sides.", "28 ÷ 4 = 7.", "One side is 7 cm."], point="The perimeter is 4 equal sides, so we share 28 into 4.",
+        ell="Frame: “One side is ___ cm.”", tier2="Draw the square and write ? on each side.", watch="Writing 14 (÷ 2) or 24 (28 − 4).",
+        tools=[{"k": "barmodel", "mode": "share", "total": 28, "groups": 4, "each": "?", "answer": 7}],
+        support=dict(concrete=["Take a 28 cm string.", "Make a square with it: fold it in 4 equal parts.", "Each part is 7 cm."], visual=["Bar of 28 in 4 equal parts."],
+                     say="“4 equal sides share the 28 cm.”", tools=[{"k": "barmodel", "mode": "share", "total": 28, "groups": 4, "each": "?", "answer": 7}, {"k": "grid", "cols": 9, "rows": 9}])),
+]
+for w, g in zip(L["warm4"], L["warm4_guides"]): w["guide"] = g

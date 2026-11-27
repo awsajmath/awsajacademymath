@@ -298,3 +298,4 @@ L["warm4_guides"] = [
                      visual=["Bar graph of 4, 6, 11 with a line at 7."], say="“Make them fair: all the same height.”",
                      tools=[{"k": "barchart", "cats": ["A", "B", "C"], "vals": [4, 6, 11], "step": 1}])),
 ]
+for w, g in zip(L["warm4"], L["warm4_guides"]): w["guide"] = g

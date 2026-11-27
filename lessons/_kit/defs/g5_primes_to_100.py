@@ -31,8 +31,8 @@ L = dict(
     ],
     prereq=[
         dict(q=f'List all the factors of 8.<p class="frame">{SBOX} {SBOX} {SBOX} {SBOX}</p>', a="1, 2, 4, 8", slide="List all the factors of 8."),
-        dict(q=f'Is 3 a factor of 12?{choices(["Yes", "No"])}', a="Yes: 12 ÷ 3 = 4", slide="Is 3 a factor of 12?"),
-        dict(q=f'Is 51 divisible by 3?<p class="frame">5 + 1 = {SBOX}</p>{choices(["Yes", "No"])}', a="Yes: 5 + 1 = 6", slide="Is 51 divisible by 3?"),
+        dict(q=f'Is 3 a factor of 12? Circle.{choices(["Yes", "No"])}', a="Yes: 12 ÷ 3 = 4", slide="Is 3 a factor of 12? Circle Yes or No."),
+        dict(q=f'Is 51 divisible by 3? Circle.<p class="frame">5 + 1 = {SBOX}</p>{choices(["Yes", "No"])}', a="Yes: 5 + 1 = 6", slide="Is 51 divisible by 3?"),
     ],
     intro=dict(
         vocab=[("factor", "divides with no remainder"), ("prime", "exactly 2 factors: 1 and itself"),
@@ -56,7 +56,7 @@ L = dict(
              notes="SAY: 'Cross out 1: one factor. Ring 2, then cross out every multiple of 2. Ring 3, cross out its multiples. Then 5.' Point: 'What is left is prime.' Read the primes to 19 aloud together."),
     ],
     wedo=[
-        dict(prompt="Is 9 prime?", svg=arrays(9, [(1, 9), (3, 3)], r=8, gap=22, label=False),
+        dict(prompt="Is 9 prime? Circle Yes or No.", svg=arrays(9, [(1, 9), (3, 3)], r=8, gap=22, label=False),
              work=yes_no() + S("9 = □ × □"), a="No. 9 = 3 × 3: factors 1, 3, 9. Composite.",
              notes="ASK: 'How many rectangles can you make?' Two. 'So more than two factors.' Partners say: '9 is composite because 9 = 3 × 3.'"),
         dict(prompt="Tiny says: “All prime numbers are odd.” Do you agree?",
@@ -66,14 +66,14 @@ L = dict(
              svg=factor_tree((24, [(None, [None, None]), (6, [None, None])])),
              work=S("24 = □ × □ × □ × □"), a="24 → 4 × 6 → 2 × 2 × 2 × 3. 24 = 2 × 2 × 2 × 3.",
              notes="SAY: 'Split 24 into two factors: 4 and 6. Is 4 prime? No: split again, 2 × 2. Is 6 prime? No: 2 × 3.' 'Stop when every end is prime.' Ring the ends."),
-        dict(prompt="Is 57 prime? Use a divisibility rule.",
+        dict(prompt="Is 57 prime? Use a divisibility rule. Circle Yes or No.",
              work=S("5 + 7 = □", "57 = 3 × □") + yes_no(), a="5 + 7 = 12, so 57 ÷ 3. 57 = 3 × 19. Not prime.",
              notes="ASK: '57 is not in our times tables. Is it prime?' Test 3: digit sum 12. '57 = 3 × 19, so it is composite.' 'Always test; don't guess.'"),
     ],
     youdo=[
         dict(stars=1, prompt="Circle the prime numbers.", work=choices([1, 2, 3, 4, 5, 6, 7]), a="2, 3, 5, 7"),
         dict(stars=1, prompt="Circle the prime numbers.", work=choices([17, 22, 9, 36, 21, 35, 23]), a="17, 23"),
-        dict(stars=1, prompt="List the factors of 13. Is 13 prime?",
+        dict(stars=1, prompt="List the factors of 13. Is 13 prime? Circle.",
              svg=arrays(13, [(1, 13)], r=8, gap=22, label=False), work=S("Factors: □ □") + yes_no(), a="1, 13. Yes, 13 is prime."),
         dict(stars=2, prompt="Prove that 18 is not prime.",
              work=S("18 = □ × □") + lines(1), a="18 = 2 × 9 (or 3 × 6). 18 has more than 2 factors."),
@@ -81,14 +81,14 @@ L = dict(
              svg=grid100(50, start=31, cell=44, fs=19, write=True), work=S("Primes: □ □ □ □ □"), a="31, 37, 41, 43, 47"),
         dict(stars=2, prompt="Complete the factor tree for 45.",
              svg=factor_tree((45, [(None, [None, None]), 5])), work=S("45 = □ × □ × □"), a="45 → 9 × 5 → 3 × 3 × 5."),
-        dict(stars=3, prompt="Tiny says: “87 is prime because it is odd.” Do you agree?",
-             work=yes_no() + lines(2), a="No. 8 + 7 = 15, so 87 ÷ 3. 87 = 3 × 29."),
+        dict(stars=3, prompt="Tiny says: “87 is prime because it is odd.” Is Tiny right? Circle. Explain.",
+             work=yes_no() + S("8 + 7 = □", "87 = 3 × □"), a="No. 8 + 7 = 15, so 87 ÷ 3. 87 = 3 × 29."),
         dict(stars=3, prompt="Two prime numbers add to 30. Find 2 pairs.",
              work=S("□ + □ = 30", "□ + □ = 30"), a="7 + 23, 11 + 19, 13 + 17 (any two)."),
     ],
     exit=[
-        dict(wide=True, prompt="Is 2 prime? Explain.", work=yes_no() + lines(1), a="Yes. Its only factors are 1 and 2. It is the only even prime."),
-        dict(wide=True, prompt="Write the prime factors of 30. Use a factor tree.",
+        dict(prompt="Is 2 prime? Circle. Explain.", work=yes_no() + S("2 has □ factors: □ and □."), a="Yes. Its only factors are 1 and 2. It is the only even prime."),
+        dict(prompt="Write the prime factors of 30. Use a factor tree.",
              svg=factor_tree((30, [None, (None, [None, None])])), work=S("30 = □ × □ × □"), a="30 = 2 × 3 × 5"),
     ],
 )
@@ -235,8 +235,8 @@ L["wedo"][1].update(prompt="Is it true or false? Circle.", work=tf_line("All pri
 
 WARM4 = [
     Wm(big("8 × 6 ="), "48", "8 × 6 = ___", "Multiply", "fluency", calc=True),
-    Wm(f'Circle all the factors of 20.{mc(["3", "4", "5", "8"], letters=False)}', "4 and 5", "Circle all the factors of 20: 3, 4, 5, 8.", "Factors", "last week"),
-    Wm(f'Circle the smallest number.{mc(["0.5", "0.45", "0.405"])}', "c) 0.405", "Which is smallest: 0.5, 0.45 or 0.405?", "Decimals", "last month"),
+    Wm(f'Break starts at 9:50. It lasts 25 minutes.<p class="big">It ends at {BOX}</p>', "10:15", "Break starts at 9:50. It lasts 25 minutes. Write the end time.", "Time", "last week"),
+    Wm(f'Circle the smallest number.{mc(["0.5", "0.45", "0.54"])}', "b) 0.45", "Circle the smallest: 0.5, 0.45 or 0.54.", "Decimals", "last month"),
     Wm(big("2,675 + 4,836 ="), "7,511", "2,675 + 4,836 = ___", "Add", "last term", calc=True),
 ]
 upgrade(L, {
@@ -276,8 +276,94 @@ upgrade(L, {
         dict(intro="In this problem we find the prime factors of 30.", steps=["30 = 2 × 15.", "15 = 3 × 5.", "30 = 2 × 3 × 5."]),
     ],
 }, WARM4, "In this lesson we will find prime numbers. A prime number has exactly 2 factors: 1 and itself.",
-   "Multiplication chart for boxes 1 and 2; place value chart for box 3; grid paper for box 4.",
+   "Multiplication chart for box 1; a clock for box 2; a place value chart to hundredths for box 3; grid paper for box 4.",
    learn=dict(intro="In this part we learn 3 words: factor, prime, composite.",
               point="A prime makes only one rectangle (1 row), because its only factors are 1 and itself."))
 big_boxes(L)
 done(L)
+
+# ---- 26 Nov additions: Visual / concrete support card on every problem + warm-up notes (qw6 part 3) ----
+from lessons import _gd as _lgd
+from defs._yb31 import COL, ARR, HUN, MC
+
+
+def _S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _rects(n, pairs):
+    ps = ", ".join(f"{a} × {b}" for a, b in pairs)
+    k = "prime" if len(pairs) == 1 else "composite"
+    return _S([f"Take {n} counters. Try to make rectangles: 1 row, 2 rows, 3 rows ...", f"The rectangles that work: {ps}.",
+               f"{'Only 1 rectangle: 2 factors' if k == 'prime' else 'More than 1 rectangle: more than 2 factors'}, so {n} is {k}."],
+              [f"Draw each rectangle as dots on squared paper.", f"List the factors from the rectangles."], "“A prime makes only 1 rectangle.”",
+              [ARR(a, b) for a, b in pairs][:3])
+
+
+def _tree(n, first, ends):
+    return _S([f"Build {n} counters as a rectangle {first[0]} × {first[1]}.", "If a side is not prime, split that side again into a rectangle.", f"Stop when every number is prime: {' × '.join(map(str, ends))}."],
+              [f"Draw the tree: {n} splits into {first[0]} and {first[1]}.", "Ring every prime end in green."], "“Split until every end is prime.”",
+              [ARR(first[0], first[1]), COL("÷", n, ends[0])])
+
+
+SUP = {
+    "prereq": [_rects(8, [(1, 8), (2, 4)]),
+               _S(["Share 12 counters into groups of 3: 4 groups, none left over."], ["Draw 12 dots in rows of 3."], "“A factor shares with nothing left.”", [ARR(4, 3), COL("÷", 12, 3)]),
+               _S(["Build 51 with 5 tens and 1 one. Share into 3 groups: exchange tens for ones.", "Each group gets 17, nothing left."], ["Digit sum: 5 + 1 = 6, in the 3 times table."],
+                  "“The digit sum tells us if 3 is a factor.”", [COL("÷", 51, 3)])],
+    "ido": [_rects(7, [(1, 7)]),
+            _S(["1 counter: only 1 rectangle, 1 × 1, and only 1 factor: not prime.", "2 counters: 1 × 2 only: factors 1 and 2: prime."], ["Draw the 1 dot and the 2 dots."],
+               "“Prime: exactly 2 factors.”", [ARR(1, 1), ARR(1, 2)]),
+            _S(["On a hundred square, put a counter on every multiple of 2 (not 2), then 3 (not 3), then 5 (not 5).", "The numbers without a counter (not 1) are prime."],
+               ["Color each set of multiples in a different color."], "“What is left is prime.”", [HUN(window=[1, 30], multiples=2)])],
+    "wedo": [_rects(9, [(1, 9), (3, 3)]),
+             _S(["Build 2 counters: only 1 × 2. Factors 1 and 2: prime.", "2 is even. So not all primes are odd."], ["Draw 2 dots in a row."], "“One example that breaks the rule makes it false.”", [ARR(1, 2)]),
+             _tree(24, (4, 6), [2, 2, 2, 3]),
+             _S(["Build 57 and share into 3 groups: 19 each, nothing left.", "57 = 3 × 19: more than 2 factors."], ["Digit sum 5 + 7 = 12, in the 3 times table."], "“Test with the digit sum.”",
+                [COL("÷", 57, 3)])],
+    "youdo": [_S(["Build 1 to 7 with counters. Try 2 rows for each.", "2, 3, 5, 7 make only 1 rectangle."], ["Draw the rectangles for 4 and 6."], "“Only 1 rectangle: prime.”", [HUN(window=[1, 10])]),
+              _S(["Test each number with counters: 2 rows? 3 rows? 5 rows?", "17 and 23 only make 1 row. 9 = 3 × 3, 21 = 3 × 7, 35 = 5 × 7."], ["Find 9, 21, 22, 35, 36 inside the times table square."],
+                 "“Odd is not the same as prime.”", [ARR(3, 7), ARR(5, 7)]),
+              _rects(13, [(1, 13)]),
+              _S(["Make rectangles with 2, 3, 5, 7, 11 counters: 1 row only.", "Make 4, 6, 8, 9, 10: more than 1 rectangle."], ["Use the ringed sieve from the I Do."], "“Count the rectangles.”",
+                 [HUN(window=[1, 30]), ARR(2, 2)]),
+              _S(["On a hundred square, cover the evens, then multiples of 3, 5, 7 from 31 to 50.", "The numbers left: 31, 37, 41, 43, 47."], ["Color each set of multiples."], "“Check 49: 7 × 7.”",
+                 [HUN(window=[31, 50]), ARR(7, 7)]),
+              _tree(45, (9, 5), [3, 3, 5]),
+              _S(["Build 87 and share into 3 groups: 29 each, nothing left.", "87 = 3 × 29: not prime."], ["Digit sum 8 + 7 = 15."], "“Test, don't guess.”", [COL("÷", 87, 3)]),
+              _S(["Lay number cards of the primes to 30.", "Pair cards that make 30: 7 + 23, 11 + 19, 13 + 17."], ["Draw a bar of 30 split into 2 primes."], "“Both numbers must be prime.”",
+                 [HUN(window=[1, 30]), {"k": "partwhole", "whole": 30, "parts": [13, 17]}])],
+    "exit": [_rects(2, [(1, 2)]), _tree(30, (2, 15), [2, 3, 5])],
+}
+for _k, _lst in SUP.items():
+    assert len(_lst) == len(L[_k]), (_k, len(_lst), len(L[_k]))
+    for _p, _s in zip(L[_k], _lst):
+        _p["guide"] = _p["guide"] + _lgd(support=_s)
+L["exit"][0]["guide"] = _lgd(tools=[ARR(1, 2)]) + L["exit"][0]["guide"]
+L["exit"][1]["guide"] = _lgd(tools=[ARR(2, 15), ARR(3, 5)]) + L["exit"][1]["guide"]
+
+L["warm4_guides"] = [
+    _lgd(intro="We multiply 8 by 6.", steps=["8 × 5 = 40.", "1 more 8: 48."], point="8 × 6 is 8 × 5 and 1 more group of 8.", ell="Frame: “8 times 6 is ___.”",
+         tier2="Read down the 6 column of the chart.", watch="Writing 42. Response: “40 and 8 more.”", tools=[MC(6, 8)],
+         support=_S(["Build 6 rows of 8 cubes: 48."], ["Draw a 6 by 8 array split after 5 rows."], "“6 eights.”", [ARR(6, 8)])),
+    _gd(intro="We find an end time.", steps=["9:50 + 10 minutes = 10:00.", "15 minutes more: 10:15."], point="Count on to the next hour first, then the rest of the minutes.",
+        ell="Frame: “It ends at ___.”", tier2="Use the clock.", watch="Writing 9:75. Response: “60 minutes make 1 hour.”",
+        tools=[{"k": "clock", "time": "9:50", "to": "10:15"}],
+        support=_S(["Turn the hands of a clock from 9:50: 10 minutes to 10:00, then 15 more."], ["Draw a time line: 9:50, 10:00, 10:15."], "“Jump to the hour first.”",
+                   [{"k": "clock", "time": "9:50", "to": "10:15"}])),
+    _gd(intro="We compare decimals.", steps=["Write them as hundredths: 0.50, 0.45, 0.54.", "45 is the smallest.", "Circle 0.45."], point="0.5 is 50 hundredths, so we can compare 50, 45 and 54 hundredths.",
+        ell="Frame: “0.45 is the smallest.”", tier2="Shade each on a decimal grid.", watch="Circling 0.5 (fewest digits). Response: “Compare the tenths first.”",
+        tools=[{"k": "pvchart", "cols": ["O", "t", "h"], "digits": "0.45"}, {"k": "decimalgrid", "shaded": 45}],
+        support=_S(["Shade 0.5, 0.45 and 0.54 on 3 hundred grids.", "0.45 covers the least."], ["Put the 3 numbers on a place value chart and compare the tenths."], "“Compare the tenths, then the hundredths.”",
+                   [{"k": "decimalgrid", "shaded": 50}, {"k": "decimalgrid", "shaded": 45}, {"k": "decimalgrid", "shaded": 54}])),
+    _gd(intro="We add 4-digit numbers.", steps=["Ones 5 + 6 = 11: exchange.", "Tens 7 + 3 + 1 = 11: exchange. Hundreds 6 + 8 + 1 = 15: exchange.", "Thousands 2 + 4 + 1 = 7: 7,511."],
+        point="10 in a column makes 1 in the next column.", ell="Frame: “2,675 add 4,836 is ___.”", tier2="Use the column method.", watch="Writing 6,511. Response: “Add the exchanged thousand.”",
+        tools=[COL("+", 2675, 4836)],
+        support=_S(["Build both numbers with base-10. Join each column; swap 10 for 1."], ["Write ones under ones; write each exchange small."], "“10 make 1 in the next column.”",
+                   [COL("+", 2675, 4836)])),
+]
+
+# the renderer shows a warm-up box note from L["warm4"][i]["guide"]
+for w, g in zip(L["warm4"], L["warm4_guides"]): w["guide"] = g

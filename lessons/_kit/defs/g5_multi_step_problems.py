@@ -29,8 +29,8 @@ L = dict(
     student_intro="In this lesson we will solve problems with 2 or more steps. We plan the steps. We do one step at a time.",
     warm4=[
         dict(q=calc("12 × 11 ="), a="132", slide="12 × 11 = ___", strand="Multiply", when="fluency", calc=True),
-        dict(q=f'Complete.{V((1, 2), "×", (1, 4), "=", FB_, fs=40)}', a="1/8", slide="1/2 × 1/4 = ___", strand="Fractions", when="last week"),
-        dict(q=calc("3.6 × 4 ="), a="14.4", slide="3.6 × 4 = ___", strand="Decimals", when="last month", calc=True),
+        dict(q=f'Complete.{V((2, 5), "+", (1, 5), "=", FB_, fs=40)}', a="3/5", slide="2/5 + 1/5 = ___", strand="Fractions", when="last week"),
+        dict(q=calc("1,236 × 4 ="), a="4,944", slide="1,236 × 4 = ___", strand="Multiply", when="last month", calc=True),
         dict(q=f'Write as an improper fraction.{V(M(2, 3, 4), "=", FB_, fs=40)}', a="11/4", slide="Write 2 3/4 as an improper fraction.", strand="Fractions", when="last term"),
     ],
     prereq=[
@@ -74,6 +74,11 @@ L = dict(
              work=True, a="28/8 − 6/8 − 9/8 = 13/8 = 1 5/8 m"),
         dict(stars=3, prompt="How much water is in the jug now?", svg=story(["A jug has", M(2, 1, 4), "L of water."], ["Mo pours out", (3, 8), "L."], ["Then Mo adds", (1, 2), "L."], fs=32),
              work=True, a="18/8 − 3/8 + 4/8 = 19/8 = 2 3/8 L"),
+        dict(stars=2, prompt="Find the answer.", svg="", work=V((1, 2), "+", (1, 3), "+", (1, 6), "=", FB_), a="3/6 + 2/6 + 1/6 = 6/6 = 1"),
+        dict(stars=2, prompt="How far does Sam walk in all?", svg=story(["Sam walks", M(1, 1, 2), "km."], ["Then Sam walks", (3, 4), "km."], fs=32),
+             work=f'<p class="frame">{BOX} km</p>', a="1 2/4 + 3/4 = 1 5/4 = 2 1/4 km"),
+        dict(stars=3, prompt="How much ribbon is left?", svg=story(["Lina has 5 m of ribbon."], ["Lina uses", M(1, 1, 2), "m and", M(2, 1, 4), "m."], fs=32),
+             work=True, a="1 2/4 + 2 1/4 = 3 3/4; 5 − 3 3/4 = 1 1/4 m"),
     ],
     exit=[
         dict(prompt="Find the answer.", svg="", work=V((3, 4), "+", M(1, 1, 3), "−", (1, 2), "=", MB, fs=34), a="9/12 + 16/12 − 6/12 = 19/12 = 1 7/12"),
@@ -89,7 +94,7 @@ L["guide"] = guide(
     dnm="a multi-step problem is not finished after step 1: re-read the question. Find a common denominator before adding or subtracting.",
     model="A step plan (Step 1, Step 2, Answer) on grid paper; bar models for comparing amounts.",
     avoid="Adding the denominators. Stopping after one step. Converting everything when partitioning is quicker.",
-    strands=["multiply facts", "multiply fractions", "multiply decimals", "mixed to improper"],
+    strands=["multiply facts", "add fractions (same denominator)", "multiply 4 digits by 1 digit", "mixed to improper"],
     checks=["2/3 + 1/6 = 5/6.", "3 1/4 − 1 1/2 = 1 3/4.", "5/6 − 1/3 = 1/2."],
     gate="if adding fractions with different denominators is not secure, practice 2/3 + 1/6 with fraction strips first (TA pre-teach).",
     vocab=[("denominator", "the bottom number: the size of the parts"), ("mixed number", "a whole number and a fraction"), ("difference", "how much more or less")],
@@ -108,8 +113,8 @@ L["guide"] = guide(
     stems="“First I ___. Then I ___. The answer is ___.” · “I changed the denominators to ___.”",
     support="Fraction strips, the Compare fraction lines tool, grid paper, multiplication chart.",
 )
-L["warm_guide"] = warm_guide(["multiply facts", "multiply fractions", "multiply decimals", "mixed to improper"],
-                             "Multiplication chart for box 1; fraction strips for boxes 2 and 4; place value chart for box 3.")
+L["warm_guide"] = warm_guide(["multiply facts", "add fractions (same denominator)", "multiply 4 digits by 1 digit", "mixed to improper"],
+                             "Multiplication chart for box 1; fraction strips for boxes 2 and 4; place value counters for box 3.")
 L["learn_guide"] = learn_guide(
     intro="In this lesson we will solve problems with 2 or more steps.",
     point="Each step is a skill we know. We plan the steps, then do them one at a time. To add or subtract, the parts must be the same size, so we find a common denominator first.",
@@ -175,6 +180,16 @@ fin(L, {
         N("Find the water in the jug.", "★★★ 2 steps: 18/8 − 3/8 = 15/8; 15/8 + 4/8 = 19/8 = 2 3/8 L.", ["1. Eighths: 18/8, 3/8, 4/8.", "2. Pour out: 15/8.", "3. Add: 19/8 = 2 3/8 L."],
           "Pre-teach “pours out” (less) and “adds” (more).", "Draw the jug level at each step.", "Adding both. Response: “Pours out means less.”",
           tell="“Work on the grid. One step at a time.”", reveals="Multi-step problem. Skip if overloaded."),
+        N("Add three fractions.", "★★ Sixths: 3/6 + 2/6 + 1/6 = 6/6 = 1 whole.", ["1. Common denominator: 6.", "2. 1/2 = 3/6, 1/3 = 2/6.", "3. Add: 6/6 = 1."],
+          "Frame: “6 sixths make 1 whole.”", "Fraction strips: halves, thirds, sixths under 1 whole.", "Writing 3/11. Response: “Same size parts first.”",
+          tell="“Find one denominator for all 3.”", tools=FL([2, 3, 6])),
+        N("Find how far Sam walks.", "★★ 1 1/2 + 3/4 = 1 2/4 + 3/4 = 1 5/4 = 2 1/4 km.", ["1. Quarters: 1 1/2 = 1 2/4.", "2. Add the parts: 5/4.", "3. 1 5/4 = 2 1/4 km."],
+          "Frame: “Sam walks ___ km in all.”", "Number line in quarters from 0 to 3.", "Writing 1 4/6. Response: “Same size parts first.”",
+          tell="“In all means add.”", tools=[MIXT(9, 4), FL([2, 4])[0]]),
+        N("Find how much ribbon is left.", "★★★ 2 steps: used 1 1/2 + 2 1/4 = 3 3/4 m; left 5 − 3 3/4 = 1 1/4 m.", ["1. Quarters: 1 2/4 + 2 1/4 = 3 3/4.", "2. 5 − 3 3/4 = 1 1/4 m."],
+          "Frame: “First I add the parts used. Then I subtract from 5.”", "Bar model: 5 m whole, 2 parts used, ? left.", "Subtracting only one piece. Response: “Lina uses 2 pieces.”",
+          tell="“Work on the grid. Plan 2 steps.”", reveals="Multi-step problem. Skip if overloaded.",
+          tools=[{"k": "partwhole", "whole": 5, "parts": ["1 1/2", "2 1/4", "?"]}]),
     ],
     "exit": [
         N("Add and subtract.", "1 7/12.", ["Twelfths.", "Add, then subtract.", "Convert."], "Read the task aloud once.", "No prompting.",
@@ -183,3 +198,87 @@ fin(L, {
           "Writing 2/1 or 4/20. Note it for tomorrow.", reveals="CCSS word problem with unlike denominators."),
     ],
 })
+
+L["youdo"] = [L["youdo"][i] for i in (0, 1, 2, 3, 4, 5, 8, 9, 6, 7, 10)]   # ★★ before ★★★
+
+# ---------- 26 Nov: Visual / concrete support card on every problem + warm-up guides (QA qw6 part 4)
+from lessons import _gd as _gd26
+def _S(c, v, s, t, i=None):
+    return dict(concrete=c, visual=v, say=s, tools=t, **({"ideas": i} if i else {}))
+def _FR(dens, cd, steps, say, tools):
+    return _S([f"Take fraction strips for {dens}.", f"Lay {cd} strips under them to match each fraction.", steps],
+              [f"Draw bars cut into {cd}.", "Shade each fraction in its own color.", "Count the shaded parts."], say, tools)
+SAME = "“The parts must be the same size before we add or take away.”"
+_SUP = {
+    "prereq": [
+        _FR("thirds and sixths", "sixths", "2 thirds = 4 sixths; 4 + 1 = 5 sixths.", SAME, FL([3, 6])),
+        _S(["Build 3 1/4 with fraction circles: 3 wholes and 1 quarter.", "Exchange 1 whole for 4 quarters: 2 wholes and 5 quarters.", "Take away 1 whole and 2 quarters: 1 and 3 quarters."],
+           ["Draw 3 1/4 as circles.", "Cross out 1 whole and 2 quarters.", "Count what is left."], "“Exchange a whole when the parts are too few.”", [MIXT(13, 4)]),
+        _FR("thirds and sixths", "sixths", "5 sixths take away 2 sixths: 3 sixths = 1 half.", SAME, FL([2, 3, 6])),
+    ],
+    "ido": [
+        _FR("sixths, ninths and halves", "eighteenths", "15 + 22 − 9 = 28 eighteenths = 1 and 10 eighteenths = 1 5/9.", "“One denominator for all: 18.”", FL([2, 6, 9])),
+        _S(["Fill a green cup with 2 thirds and 3 fifths of water (fraction strips).", "Fill a purple cup with 1 quarter and 1 sixth.", "Line up the strips: the extra green part is the difference."],
+           ["Bar model: a green bar and a purple bar.", "Mark the difference with ?.", "Step 1, step 2, step 3 in boxes."], "“Plan the steps: green, purple, then the difference.”",
+           [{"k": "barmodel", "mode": "compare", "bars": [{"label": "green", "value": "1 4/15"}, {"label": "purple", "value": "5/12"}], "diff": "?"}, FL([3, 5])]),
+    ],
+    "wedo": [
+        _FR("fifths and quarters", "twentieths", "4 twentieths + 15 twentieths = 19 twentieths cup.", SAME, FL([4, 5])),
+        _S(["Lay strips for 4 1/8 and 2 1/2 under each other (2 1/2 = 2 4/8).", "Exchange 1 whole of 4 1/8 for 8 eighths: 3 9/8.", "3 9/8 − 2 4/8 = 1 5/8."],
+           ["Bar model: A and B bars, ? for the difference.", "Number line in eighths: count on from 2 1/2 to 4 1/8."], "“How much taller: find the difference.”",
+           [MIXT(33, 8), {"k": "numberline", "from": 2, "to": 5, "step": "1/8", "labels": "ends", "marks": ["2 1/2", "4 1/8"]}]),
+        _S(["Build 3 1/4 with fraction circles.", "Add 3 quarters: 4. Add 6 wholes: 10."], ["Number line from 3 1/4 to 10: jump to 4 (3 quarters), then to 10 (6).", "6 3/4."],
+           "“Count on to 10.”", [{"k": "numberline", "from": 3, "to": 10, "step": "1/4", "labels": "ends", "jumps": [["3 1/4", 4, "3/4"], [4, 10, "6"]]}]),
+        _S(["Build 4 1/2 with fraction circles in sixths: 27 sixths.", "Take away 1 1/3 (8 sixths) and 2 1/6 (13 sixths).", "6 sixths are left: 1."], ["Part-whole model: whole 4 1/2, parts 1 1/3, 2 1/6, ?."],
+           "“Take away both parts.”", [{"k": "partwhole", "whole": "4 1/2", "parts": ["1 1/3", "2 1/6", "?"]}]),
+    ],
+    "youdo": [
+        _FR("thirds, sixths and twelfths", "twelfths", "8 + 2 + 1 = 11 twelfths.", SAME, FL([3, 6, 12])),
+        _S(["Build 3 1/2 with fraction circles in quarters: 3 2/4.", "Take away 1 whole and 1 quarter.", "2 1/4 left."], ["Draw 3 2/4. Cross out 1 1/4."], "“Wholes, then parts.”", [MIXT(14, 4)]),
+        _FR("quarters and halves", "quarters", "7 quarters − 2 quarters + 1 quarter = 6 quarters = 1 1/2.", "“Left to right.”", [MIXT(6, 4)]),
+        _S(["Build each side with fraction circles.", "Both sides: 5 wholes, 1 third and 1 quarter."], ["Write the wholes and the parts of each side in a table."], "“Same wholes, same parts: equal.”", FL([3, 4])),
+        _FR("fifths and tenths", "tenths", "1 1/10 = 11 tenths; 11 − 4 = 7 tenths.", "“Use the inverse: take away.”", FL([5, 10])),
+        _S(["Lay strips for 5 1/4 and 2 1/2 (2 2/4) side by side.", "Exchange 1 whole of 5 1/4: 4 5/4.", "4 5/4 − 2 2/4 = 2 3/4."], ["Bar model: 2 bars, ? for the difference."],
+           "“Difference: take away.”", [MIXT(21, 4)]),
+        _FR("halves, thirds and sixths", "sixths", "3 + 2 + 1 = 6 sixths = 1 whole.", SAME, FL([2, 3, 6])),
+        _S(["Walk 1 1/2 laps, then 3 quarters of a lap (or use fraction circles).", "1 2/4 + 3/4 = 1 5/4 = 2 1/4."], ["Number line in quarters: start at 1 1/2, jump 3 quarters."], "“In all: add.”",
+           [{"k": "numberline", "from": 0, "to": 3, "step": "1/4", "labels": "ends", "jumps": [["1 1/2", "2 1/4", "3/4"]]}]),
+        _S(["Cut a 3 1/2 m paper strip (in eighths). Cut off 3/4 and 1 1/8.", "Count the eighths left: 13 = 1 5/8."], ["Bar model: 3 1/2 whole, 2 parts cut, ? left."], "“Ali cuts 2 pieces.”",
+           [{"k": "partwhole", "whole": "3 1/2", "parts": ["3/4", "1 1/8", "?"]}]),
+        _S(["Use a jug with eighths marked. Fill to 2 1/4 (18 eighths).", "Pour out 3 eighths: 15 eighths. Add 4 eighths: 19 eighths = 2 3/8."], ["Draw the jug level at each step."],
+           "“Pours out: less. Adds: more.”", [{"k": "jug", "value": 2250, "max": 3000, "step": 250, "unit": "ml"}, MIXT(19, 8)]),
+        _S(["Cut a 5 m paper strip in quarters. Cut off 1 1/2 and 2 1/4.", "Count what is left: 1 1/4."], ["Bar model: 5 whole, parts 1 1/2 and 2 1/4, ? left."], "“First add what is used, then take it from 5.”",
+           [{"k": "partwhole", "whole": 5, "parts": ["1 1/2", "2 1/4", "?"]}]),
+    ],
+    "exit": [
+        _FR("quarters, thirds and halves", "twelfths", "9 + 16 − 6 = 19 twelfths = 1 7/12.", "“One denominator for all: 12.”", FL([2, 3, 4])),
+        _FR("fifths and quarters", "twentieths", "15 twentieths − 4 twentieths = 11 twentieths cup.", "“How much more: take away.”", FL([4, 5])),
+    ],
+}
+for _k, _rows in _SUP.items():
+    assert len(_rows) == len(L[_k]), (_k, len(_rows), len(L[_k]))
+    for _p, _s in zip(L[_k], _rows):
+        _p["guide"] = _p["guide"] + _gd26(support=_s)
+L["warm4_guides"] = [
+    _gd26(intro="In this box we multiply 12 by 11.", steps=["12 × 10 = 120.", "12 × 1 = 12.", "120 + 12 = 132."], point="11 twelves is 10 twelves and 1 more twelve.",
+          ell="Frame: “12 times 11 is ___.”", tier2="Multiplication chart, row 12.", watch="Writing 122. Response: “10 twelves is 120. Add 12.”",
+          tools=[{"k": "array", "rows": 11, "cols": 12, "split": 10}],
+          support=_S(["Make 11 rows of 12 counters (or 11 strips of 12).", "10 rows: 120. 1 more row: 132."], ["Draw an 11 by 12 array split after 10 rows."], "“10 twelves and 1 twelve.”",
+                     [{"k": "array", "rows": 11, "cols": 12}])),
+    _gd26(intro="In this box we add 2 fifths and 1 fifth.", steps=["The parts are fifths.", "2 + 1 = 3.", "3 fifths."], point="The parts are the same size, so we count them: the denominator stays 5.",
+          ell="Frame: “2 fifths + 1 fifth = ___ fifths.”", tier2="Fraction strip of 5 parts.", watch="Writing 3 tenths. Response: “Are the parts still fifths?”",
+          tools=[{"k": "fractionbar", "den": 5, "shaded": 3}],
+          support=_S(["Take a strip of 5 parts.", "Shade 2 parts, then 1 more: 3 fifths."], ["Draw a bar of 5 parts. Shade 2 red, 1 blue."], "“Count the fifths.”", [{"k": "fractionbar", "den": 5, "shaded": 3}])),
+    _gd26(intro="In this box we multiply 1,236 by 4.", steps=["6 × 4 = 24: write 4, exchange 2 tens.", "3 tens × 4 = 12, + 2 = 14 tens: write 4, exchange 1.", "2 hundreds × 4 = 8, + 1 = 9; 1 thousand × 4 = 4: 4,944."],
+          point="We multiply each place by 4 and exchange 10 of a place for 1 of the next.", ell="Frame: “1,236 times 4 is ___.”", tier2="Place value counters: 4 rows of 1,236.",
+          watch="Forgetting an exchanged digit (4,924). Response: “Add the exchanged tens.”", tools=[{"k": "column", "op": "x", "a": 1236, "b": 4}],
+          support=_S(["Make 1,236 with place value counters 4 times.", "Put the ones together: 24. Exchange 20 ones for 2 tens.", "Do each place: 4,944."],
+                     ["Area model: 1,000, 200, 30, 6 across, 4 down.", "4,000 + 800 + 120 + 24 = 4,944."], "“Multiply each place, then add.”",
+                     [{"k": "pvchart", "digits": "1,236", "cols": ["Th", "H", "T", "O"]}, {"k": "column", "op": "x", "a": 1236, "b": 4}])),
+    _gd26(intro="In this box we write 2 3/4 as an improper fraction.", steps=["1 whole = 4 quarters.", "2 wholes = 8 quarters.", "8 + 3 = 11 quarters."],
+          point="Each whole is 4 quarters, so 2 wholes and 3 quarters is 11 quarters.", ell="Frame: “2 and 3 quarters is ___ quarters.”", tier2="Fraction circles in quarters.",
+          watch="Writing 9 quarters (2 + 4 + 3). Response: “How many quarters in 2 wholes?”", tools=[MIXT(11, 4)],
+          support=_S(["Build 2 3/4 with fraction circles cut in quarters.", "Count all the quarters: 11."], ["Draw 3 circles in quarters. Shade 2 whole and 3 parts. Count: 11."], "“Count the quarters.”", [MIXT(11, 4)])),
+]
+for _w, _g in zip(L["warm4"], L["warm4_guides"]):
+    _w["guide"] = _g
