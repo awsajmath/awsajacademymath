@@ -1999,7 +1999,8 @@
    "extra": "lessons/g2-equivalent-masses-kilograms-and-grams/extra.pdf",
    "slides": 24,
    "wrm": "WRM Year 3 · Spring Block 4 · Step 4",
-   "ccss": "2.NBT.B.7, 3.MD.A.2"
+   "ccss": "2.NBT.B.7, 3.MD.A.2",
+   "enrichment": true
   },
   {
    "id": "G2_Estimate_answers",
@@ -2065,7 +2066,8 @@
    "extra": "lessons/g2-fractions-and-scales/extra.pdf",
    "slides": 21,
    "wrm": "WRM Year 3 · Spring Block 3 · Step 6",
-   "ccss": ""
+   "ccss": "",
+   "enrichment": true
   },
   {
    "id": "G2_Fractions_on_a_number_line",
@@ -2076,7 +2078,8 @@
    "extra": "lessons/g2-fractions-on-a-number-line/extra.pdf",
    "slides": 22,
    "wrm": "WRM Year 3 · Spring Block 3 · Step 7",
-   "ccss": "3.NF.A.2"
+   "ccss": "3.NF.A.2",
+   "enrichment": true
   },
   {
    "id": "G2_Horizontal_and_vertical",
@@ -2087,7 +2090,8 @@
    "extra": "lessons/g2-horizontal-and-vertical/extra.pdf",
    "slides": 20,
    "wrm": "WRM Year 3 · Summer Block 4 · Step 5",
-   "ccss": ""
+   "ccss": "",
+   "enrichment": true
   },
   {
    "id": "G2_Hours_and_minutes_use_durations",
@@ -2098,7 +2102,8 @@
    "extra": "lessons/g2-hours-and-minutes-use-durations/extra.pdf",
    "slides": 23,
    "wrm": "WRM Year 3 · Summer Block 3 · Step 9",
-   "ccss": "2.MD.C.7, 3.MD.A.1"
+   "ccss": "2.MD.C.7, 3.MD.A.1",
+   "enrichment": true
   },
   {
    "id": "G2_Hours_and_minutes_use_start_and_end_times",
@@ -2109,7 +2114,8 @@
    "extra": "lessons/g2-hours-and-minutes-use-start-and-end-times/extra.pdf",
    "slides": 23,
    "wrm": "WRM Year 3 · Summer Block 3 · Step 8",
-   "ccss": "2.MD.C.7, 3.MD.A.1"
+   "ccss": "2.MD.C.7, 3.MD.A.1",
+   "enrichment": true
   },
   {
    "id": "G2_How_many_ways",
@@ -2120,7 +2126,8 @@
    "extra": "lessons/g2-how-many-ways/extra.pdf",
    "slides": 21,
    "wrm": "WRM Year 3 · Spring Block 1 · Step 11",
-   "ccss": "3.OA.A.3"
+   "ccss": "3.OA.A.3",
+   "enrichment": true
   },
   {
    "id": "G2_Hundreds",
@@ -2186,7 +2193,8 @@
    "extra": "lessons/g2-link-multiplication-and-division/extra.pdf",
    "slides": 18,
    "wrm": "WRM Year 3 · Spring Block 1 · Step 6",
-   "ccss": "3.OA.B.6, 3.OA.C.7"
+   "ccss": "3.OA.B.6, 3.OA.C.7",
+   "enrichment": true
   },
   {
    "id": "G2_Make_3D_shapes",
@@ -2252,7 +2260,8 @@
    "extra": "lessons/g2-measure-capacity-and-volume-in-litres-and-millilitres/extra.pdf",
    "slides": 21,
    "wrm": "WRM Year 3 · Spring Block 4 · Step 8",
-   "ccss": "2.MD.B.6, 3.MD.A.2"
+   "ccss": "2.MD.B.6, 3.MD.A.2",
+   "enrichment": true
   },
   {
    "id": "G2_Measure_capacity_and_volume_in_millilitres",
@@ -2263,7 +2272,8 @@
    "extra": "lessons/g2-measure-capacity-and-volume-in-millilitres/extra.pdf",
    "slides": 21,
    "wrm": "WRM Year 3 · Spring Block 4 · Step 7",
-   "ccss": "2.MD.B.6, 3.MD.A.2"
+   "ccss": "2.MD.B.6, 3.MD.A.2",
+   "enrichment": true
   },
   {
    "id": "G2_Measure_in_centimetres_and_millimetres",
@@ -2318,7 +2328,8 @@
    "extra": "lessons/g2-measure-mass-in-grams/extra.pdf",
    "slides": 19,
    "wrm": "WRM Year 3 · Spring Block 4 · Step 2",
-   "ccss": "3.MD.A.2"
+   "ccss": "3.MD.A.2",
+   "enrichment": true
   },
   {
    "id": "G2_Measure_mass_in_kilograms_and_grams",
@@ -2329,7 +2340,8 @@
    "extra": "lessons/g2-measure-mass-in-kilograms-and-grams/extra.pdf",
    "slides": 18,
    "wrm": "WRM Year 3 · Spring Block 4 · Step 3",
-   "ccss": "2.MD.B.6, 3.MD.A.2"
+   "ccss": "2.MD.B.6, 3.MD.A.2",
+   "enrichment": true
   },
   {
    "id": "G2_Measure_perimeter",
@@ -2340,7 +2352,8 @@
    "extra": "lessons/g2-measure-perimeter/extra.pdf",
    "slides": 17,
    "wrm": "WRM Year 3 · Spring Block 2 · Step 11",
-   "ccss": "2.MD.A.1, 3.MD.D.8"
+   "ccss": "2.MD.A.1, 3.MD.D.8",
+   "enrichment": true
   },
   {
    "id": "G2_Metres_centimetres_and_millimetres",
@@ -2415,7 +2428,8 @@
    "extra": "lessons/g2-multiply-a-2-digit-number-by-a-1-digit-number-no-exchange/extra.pdf",
    "slides": 18,
    "wrm": "WRM Year 3 · Spring Block 1 · Step 4",
-   "ccss": "3.OA.B.5, 4.NBT.B.5"
+   "ccss": "3.OA.B.5, 4.NBT.B.5",
+   "enrichment": true
   },
   {
    "id": "G2_Multiply_a_2digit_number_by_a_1digit_number_with_exchange",
