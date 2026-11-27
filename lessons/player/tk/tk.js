@@ -706,7 +706,7 @@
   function addSettings() {
     const m = document.getElementById('dockMenu'); if (!m || m.querySelector('.wyset')) return !!m;
     const box = document.createElement('div'); box.className = 'wyset';
-    box.innerHTML = `<div class="dmg">Tools:</div><label><input type="checkbox" data-wy="beta"> ✨ New tools (beta): number line, bundles and decimal grid in the new touch design</label>` +
+    box.innerHTML = `<div class="dmg">Tools:</div><label><input type="checkbox" data-wy="beta"> ✨ New tools (beta): the redesigned tools in the new touch design</label>` +
       `<label><input type="checkbox" data-wy="tips"> Tool tips: show 3 first-time tips when a new tool opens</label>` +
       `<div class="dmg">Tool colours:</div><label class="dmi"><input type="radio" name="wyTheme" value="light"> Light</label><label class="dmi"><input type="radio" name="wyTheme" value="dark"> Dark</label><label class="dmi"><input type="radio" name="wyTheme" value="auto"> Like this device</label>` +
       `<div><button type="button" data-wy="again">Show the tool tips again</button></div>`;
