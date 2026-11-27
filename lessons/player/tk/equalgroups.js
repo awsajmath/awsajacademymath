@@ -34,7 +34,7 @@
   const eachOf = s => { const c = counts(s); return c.length && c.every(x => x === c[0]) ? c[0] : null; };
   const done = s => s.mode === 'group' ? pileOf(s).length < Math.max(1, s.E) : pileOf(s).length < Math.max(1, s.G);
   function lay(s) {
-    const np = pileOf(s).length, pr = Math.max(1, Math.ceil(np / PER_ROW)), pileH = 64 + pr * ISP;
+    const np = pileOf(s).length, pr = Math.max(1, Math.ceil(np / PER_ROW)), pileH = np ? 64 + pr * ISP : 46;
     const per = s.G <= 6 ? Math.max(1, s.G) : Math.min(6, Math.ceil(s.G / Math.ceil(s.G / 6))), slot = W / Math.max(per, 3);
     const mx = Math.max(s.E, ...counts(s), 1), cols = Math.ceil(Math.sqrt(mx)), rows = Math.ceil(mx / cols);
     const isp = Math.min(ISP, (slot * 0.8) / (cols + 0.6)), R = clamp(Math.max(cols, rows) * isp * 0.62 + 26, 70, slot / 2 - 12);
