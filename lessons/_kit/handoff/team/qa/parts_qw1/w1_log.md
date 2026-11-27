@@ -78,7 +78,7 @@
 
 ## K_Number_bonds_within_10
 - [omission] warm-up box 3 "Count backwards 18, 17, 16" (numbers to 20: Spring) and box 4 "arrow on 50" on a 0 to 100 line (Summer) were not taught yet in Autumn Block 2 -> box 3 = count back 8, 7, 6, ___ (last month), box 4 = greater of 4 and 7 (compare, last month); length marked "earlier grade"; Rotate line, warm_domains and warm tier2 updated
-- [teacher-notes] You Do steps were one "1. ... 2. ..." string -> plain lists
+- [teacher-notes] You Do steps were one "1. ... 2. ..." string -> plain lists (2 items that lost their number in the split, "second box: 3", "yellow: 3", fixed in a later pass)
 - [support] support cards on 17 problems + 4 warm4_guides; tools preloaded (part-whole with each whole and parts, ten frames, dot cards)
 - [practice-level] none needed (warm-ups within 10)
 
@@ -96,3 +96,10 @@
 - [repeat] exit 2 (word for 5: four / five / nine) is close to I Do 2 and We Do 4 (four or five) -> not fixed: Guide D exit item, look-alike words are the point
 - [support] support cards on 20 problems + 4 warm4_guides; tools preloaded
 - [practice-level] none needed
+
+## K_Systematic_number_bonds_within_10
+- [omission] warm-up box 3 "19 or 14" (numbers to 20: Spring) and box 4 "What comes before 60?" (Summer) were not taught yet in Autumn Block 2 -> smaller of 8 and 5; "What comes before 7?" (1 less, last month); shape marked "earlier grade"; Rotate line and warm tier2 updated
+- [teacher-notes] You Do steps were one "1. ... 2. ..." string -> plain lists (checked each item by hand)
+- [repeat] exit 2 (Tiny missed the 0 bonds to 4) is close to We Do 3 (Tiny missed the 0 bonds to 3) -> not fixed: Guide D exit item
+- [support] support cards on 15 problems + 4 warm4_guides; tools preloaded
+- [practice-level] none needed (all within 10)

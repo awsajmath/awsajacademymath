@@ -173,14 +173,14 @@ for p, g in zip(L["wedo"], [
 ]): p["guide"] = g
 for p, g in zip(L["youdo"], [
     _gd(intro="In this problem we see 2 parts in the dots: 4 and 3.", tools=[{"k": "dotcards", "n": 7, "parts": [4, 3]}, {"k": "partwhole", "whole": 7, "parts": [4, 3]}],
-        point="See 2 parts in a dot picture.", tier2="Put a counter on each dot.", steps=["Count the dots in the first box: 4.", "Count the dots in the second box:", "Count them all: 7.", "Write 4 + 3 = 7."],
+        point="See 2 parts in a dot picture.", tier2="Put a counter on each dot.", steps=["Count the dots in the first box: 4.", "Count the dots in the second box: 3.", "Count them all: 7.", "Write 4 + 3 = 7."],
         tell="“Count each box. Then count all the dots for the whole.”", ell="Trace each box with a finger. Frame: “4 is a part. 3 is a part. The whole is 7.”",
         watch="Writing 4 + 3 = 4 or 3. Response: “The whole is all the dots. Count them all.”"),
     _gd(intro="In this problem we read a cube tower: 4 red, 2 yellow.", tools=[{"k": "partwhole", "whole": 6, "parts": [4, 2]}, {"k": "counters", "n": 6}],
         point="Read a bond from a cube tower.", watch="Counting the yellow as part of the red. Response: “Count the red only. Stop at the first yellow.”", steps=["Count the red cubes: 4.", "Count the yellow cubes: 2.", "Count the whole tower: 6.", "Write 4 + 2 = 6."],
         tell="“Stop counting red where the color changes.”", ell="Point to red, then yellow. Frame: “4 and 2 are a number bond to 6.”", tier2="Build the same tower with real cubes and snap it at the color change."),
     _gd(intro="In this problem we find a bond to 9 in a ten frame.", tools=[{"k": "tenframe", "count": 9}, {"k": "partwhole", "whole": 9, "parts": [6, 3]}],
-        point="Read a bond to 9 from a ten frame.", watch="Writing 10 as the whole. Response: “Count the counters, not the squares. Is it 10?”", steps=["Count the red: 6.", "Count the yellow:", "One square is empty, so the whole is 9.", "Write 6 + 3 = 9."],
+        point="Read a bond to 9 from a ten frame.", watch="Writing 10 as the whole. Response: “Count the counters, not the squares. Is it 10?”", steps=["Count the red: 6.", "Count the yellow: 3.", "One square is empty, so the whole is 9.", "Write 6 + 3 = 9."],
         tell="“Look for the empty square. The whole is not 10.”", ell="Point to the empty square: “empty.” Frame: “6 and 3 are a number bond to 9.”", tier2="Touch-count every counter, not the squares."),
     _gd(intro="In this problem we find 2 ways to make 6.", tools=[{"k": "counters", "n": 6}, {"k": "partwhole", "whole": 6, "parts": ["?", "?"]}],
         point="★★ Find 2 ways to make 6.", tier2="Use 6 double-sided counters: turn some over.", watch="Changing the whole. Response: “The whole stays the same. Only the parts change.”",
