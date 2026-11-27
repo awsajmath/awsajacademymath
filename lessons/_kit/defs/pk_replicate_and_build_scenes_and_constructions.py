@@ -141,12 +141,12 @@ POS = {"k": "position"}
 for p, g in zip(L["prereq"], [
     _gd(intro="In this problem we find the cat behind the tree.",
         steps=["Look at both pictures.", "Find the cat you can only see a little.", "Circle it."],
-        tools=[POS], point="Behind: the tree is in front, the cat is at the back. We see only part of the cat.", say="“Where is the cat? How do you know?”", ell="Frame: “The cat is behind the tree.”",
+        tools=[{"k": "position", "obj": "teddy"}], point="Behind: the tree is in front, the cat is at the back. We see only part of the cat.", say="“Where is the cat? How do you know?”", ell="Frame: “The cat is behind the tree.”",
         tier2="Hide a toy cat behind a real object, then in front of it.",
         watch="Circling the cat in front. Response: “Can you see all of the cat? Behind means at the back.”"),
     _gd(intro="In this problem we find 2 towers that are the same.",
         steps=["Look at the bottom block of each tower.", "Then the middle, then the top.", "Circle the 2 that match."],
-        tools=[{"k": "cube"}], point="Same means every block matches, bottom to top. One different block makes it different.", say="“Which 2 towers are the same?”", ell="Frame: “These are the same.”",
+        tools=[{"k": "objects", "items": [{"kind": "cube", "n": 1, "color": "red"}, {"kind": "cube", "n": 1, "color": "blue"}, {"kind": "cube", "n": 1, "color": "yellow"}]}], point="Same means every block matches, bottom to top. One different block makes it different.", say="“Which 2 towers are the same?”", ell="Frame: “These are the same.”",
         tier2="Build the 3 towers with real cubes and stand them side by side.",
         watch="Circling the middle tower. Response: “Look at the bottom block. Is it red?”",
         stuck="Gate: if a child cannot spot same and different, compare 2 very close towers first."),
@@ -157,65 +157,65 @@ L["learn_guide"] = _gd(intro="In this part we learn 3 words: copy, same, differe
                        tier2="Copy one thing at a time from a model on a tray next to the child.")
 for p, g in zip(L["ido"], [
     _gd(intro="In this problem we build a scene. We say where each thing goes.",
-        steps=["Put the tree on the mat.", "Put the girl opposite the tree.", "Put the house in between.", "1. Put the cat behind the tree. 2. Put the car in front of the house."],
-        tools=[POS, {"k": "objects"}], point="Each thing has a place. Saying the place helps us copy it the same way.", say="“I put the house in between the girl and the tree.”",
+        steps=["Put the tree on the mat.", "Put the girl opposite the tree.", "Put the house in between.", "Put the cat behind the tree.", "Put the car in front of the house."],
+        tools=[{"k": "position", "obj": "car"}, {"k": "objects", "items": [{"kind": "teddy", "n": 1, "color": "pink"}, {"kind": "car", "n": 1, "color": "blue"}, {"kind": "leaf", "n": 1, "color": "green"}]}], point="Each thing has a place. Saying the place helps us copy it the same way.", say="“I put the house in between the girl and the tree.”",
         student="“The car is in front of the house.”", ell="Point and say each place word: opposite, in between, behind, in front of.",
         tier2="Hand the child one toy at a time; say its place together.",
         watch="Children naming the toys only. Response: “Yes, a car. Where is the car?”"),
     _gd(intro="In this problem we copy my scene. Each thing goes in the same place.",
         steps=["Look at one thing in my scene.", "Say where it is.", "Put it in the same place in the copy.", "Check: is it the same?"],
-        tools=[POS, {"k": "objects"}], point="A copy has the same things in the same places. Check each thing against the model.", say="“My car is in front of the house. The same.”",
+        tools=[{"k": "position", "obj": "car"}, {"k": "objects", "items": [{"kind": "teddy", "n": 1, "color": "pink"}, {"kind": "car", "n": 1, "color": "blue"}, {"kind": "leaf", "n": 1, "color": "green"}]}], point="A copy has the same things in the same places. Check each thing against the model.", say="“My car is in front of the house. The same.”",
         student="“It is the same because ___.”", ell="Frame: “The ___ is ___ the ___.”", tier2="Build the copy on a tray right next to the model.",
         watch="Putting the car anywhere. Response: “Look at my scene. Where is the car? Put yours there.”"),
 ]): p["guide"] = g
 for p, g in zip(L["wedo"], [
     _gd(intro="In this problem we compare: same or different.",
         steps=["Point to each thing in the first scene.", "Find it in the second scene.", "Find the thing in a new place: the car.", "Say: “The car is different.”"],
-        tools=[POS], point="The toys are the same, but the car is in a different place. So the scenes are not the same.", say="“What is different? How do you know?”", student="“It is different because the car is next to the tree.”",
+        tools=[{"k": "position", "obj": "car"}], point="The toys are the same, but the car is in a different place. So the scenes are not the same.", say="“What is different? How do you know?”", student="“It is different because the car is next to the tree.”",
         ell="Thumbs up for same, shake head for different.", tier2="Check one thing at a time; cover the rest.",
         watch="Saying “all the same” because the toys match. Response: “Look where the car is.”"),
     _gd(intro="In this problem we copy the scene. Where does the ball go?",
         steps=["Look at the first scene.", "Find the ball: under the bench.", "Put the ball under the bench in the copy.", "Say: “The ball is under the bench.”"],
-        tools=[POS], point="Look at the model: the ball is under the bench, so in the copy it goes under too.", say="“Where does the ball go?”", student="“The ball is under the bench.”",
+        tools=[{"k": "position", "obj": "ball"}], point="Look at the model: the ball is under the bench, so in the copy it goes under too.", say="“Where does the ball go?”", student="“The ball is under the bench.”",
         ell="Gesture under with a flat hand and a fist below it.", tier2="Use a real toy bench and ball.",
         watch="Putting the ball on the bench. Response: “Look again. Is the ball on or under?”"),
     _gd(intro="In this problem we build the same tower.",
         steps=["Find the bottom block: red.", "Then blue.", "Then yellow at the top.", "Stand the towers side by side: same?"],
-        tools=[{"k": "cube"}], point="Copy from the bottom up, because each block sits on the one below.", say="“Which block is at the bottom?”", student="“Red, blue, yellow. It is the same.”",
+        tools=[{"k": "objects", "items": [{"kind": "cube", "n": 1, "color": "red"}, {"kind": "cube", "n": 1, "color": "blue"}, {"kind": "cube", "n": 1, "color": "yellow"}]}], point="Copy from the bottom up, because each block sits on the one below.", say="“Which block is at the bottom?”", student="“Red, blue, yellow. It is the same.”",
         ell="Say the colors with the class, pointing bottom to top.", tier2="Give the child just the 3 cubes needed.",
         watch="Building from the top color down. Response: “Start at the bottom. What is at the bottom?”"),
     _gd(intro="In this problem we build the same house with blocks.",
         steps=["Find the 2 square blocks.", "Put them side by side: red, then blue.", "Put the triangle roof on top."],
-        tools=[{"k": "cube"}, {"k": "shapes3d", "shape": "cube"}], point="Copy a model: the same blocks in the same places. The roof sits on top.", say="“What did I use? Where does the roof go?”",
+        tools=[{"k": "objects", "items": [{"kind": "cube", "n": 1, "color": "red"}, {"kind": "cube", "n": 1, "color": "blue"}]}, {"k": "patternblocks", "set": "blocks", "pieces": ["square", "square", "triangle"]}], point="Copy a model: the same blocks in the same places. The roof sits on top.", say="“What did I use? Where does the roof go?”",
         student="“The roof is on top.”", ell="Frame: “I used ___ to build ___.”", tier2="Give the child the 3 blocks; build one block at a time.",
         watch="Putting the roof between the blocks. Response: “Look: where is the roof? On top.”"),
 ]): p["guide"] = g
 for p, g in zip(L["youdo"], [
     _gd(intro="In this problem we find the copy that is the same.",
         steps=["Look at the top picture.", "Find the ball: in front of the house.", "Find the copy with the ball in the same place.", "Circle it."],
-        tools=[POS], point="A copy has the same things in the same places. Look where the ball is.", ell="Frame: “This one is the same.”", tier2="Put a counter on the ball in each picture.",
+        tools=[{"k": "position", "obj": "ball"}], point="A copy has the same things in the same places. Look where the ball is.", ell="Frame: “This one is the same.”", tier2="Put a counter on the ball in each picture.",
         tell="“Look where the ball is.”",
         watch="Circling the left picture. Response: “Is the ball in front of the house there?”"),
     _gd(intro="In this problem we color the tower the same.",
         steps=["Look at the bottom block: green.", "Color the bottom block green.", "Then red in the middle.", "Then blue at the top."],
-        tools=[{"k": "cube"}], point="Copy a tower from the bottom up, because we build from the bottom.", ell="Say each color as you point: green, red, blue.",
+        tools=[{"k": "objects", "items": [{"kind": "cube", "n": 1, "color": "green"}, {"kind": "cube", "n": 1, "color": "red"}, {"kind": "cube", "n": 1, "color": "blue"}]}], point="Copy a tower from the bottom up, because we build from the bottom.", ell="Say each color as you point: green, red, blue.",
         tier2="Build the tower with real cubes first, then color.", tell="“Start at the bottom.”",
         watch="Coloring top to bottom in the wrong order. Response: “Which block is at the bottom? Color that one first.”"),
     _gd(intro="In this problem we draw the ball in the same place.",
         steps=["Look at the first picture.", "Find the ball: under the table.", "Draw the ball under the table in the second picture."],
-        tools=[POS], point="In the first picture the ball is under the table. A copy puts it in the same place.", ell="Frame: “The ball is under the table.”",
+        tools=[{"k": "position", "obj": "ball"}], point="In the first picture the ball is under the table. A copy puts it in the same place.", ell="Frame: “The ball is under the table.”",
         tier2="Put a real ball under a real table first.", tell="“Look: is the ball on or under?”",
         watch="Drawing the ball on the table. Response: “Look at the first picture again. Under.”"),
     _gd(intro="In this problem we find what is different.",
         steps=["Look at the first picture.", "Look at the second picture.", "Find the thing in a new place.", "Circle it."],
-        tools=[POS], point="★★★ The bench and pot stayed. The cat moved from on the bench to under it.", ell="Frame: “It is different because the cat is under the bench.”",
+        tools=[{"k": "position", "obj": "teddy"}], point="★★★ The bench and pot stayed. The cat moved from on the bench to under it.", ell="Frame: “It is different because the cat is under the bench.”",
         tier2="Check one thing at a time: bench, pot, cat.", tell="“Check each thing: is it in the same place?”",
         watch="Circling the pot. Response: “Is the pot in the same place? Yes. Look at the cat.”", reveals="Compares positions in two scenes. Skip if overloaded."),
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [
     _gd(intro="In this problem we copy the scene with toys. We say where the cat is.",
         steps=["Look at the scene.", "Put the tree, the house and the cat in the same places.", "Say: “The cat is behind the tree.”"],
-        tools=[POS, {"k": "objects"}], point="Copy the positions and say one position word.",
+        tools=[{"k": "position", "obj": "teddy"}, {"k": "objects", "items": [{"kind": "teddy", "n": 1, "color": "pink"}, {"kind": "car", "n": 1, "color": "blue"}, {"kind": "leaf", "n": 1, "color": "green"}]}], point="Copy the positions and say one position word.",
         reveals="Copies the places, not just the toys, and says “behind”. Note who needs the model next to them.",
         ell="Frame: “The ___ is behind the ___.”", tier2="Allow the child to copy one toy at a time.",
         watch="Putting the cat in front of the tree. Note it; do not correct during the exit ticket."),
@@ -230,3 +230,95 @@ L["warm4"] = [
          strand="Pattern", when="last term", calc=False),
 ]
 L["student_intro"] = "In this lesson we will copy a scene."
+
+# ---- qw7 b18 (26 Nov additions): Visual / concrete support card on every problem; warm4_guides with tools
+from lessons import _gd as _gd26
+
+
+def _S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _add26(L, cards):
+    for sec, lst in cards.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, sup in zip(L[sec], lst):
+            p["guide"] = str(p.get("guide", "")) + _gd26(support=sup)
+
+
+MAP = lambda items, cols=5, rows=3: {"k": "gridmap", "char": "none", "cols": cols, "rows": rows, "items": items, "label": "Scene map"}
+TW = lambda *cols: {"k": "objects", "items": [{"kind": "cube", "n": 1, "color": c} for c in cols]}
+SCENE = [[0, 1, "tree"], [0, 2, "cat"], [2, 1, "house"], [2, 0, "car"], [4, 1, "girl"]]
+_add26(L, {
+    "prereq": [
+        _S(["Stand a toy cat behind a book.", "Then in front of the book.", "Which time can you see only a little of the cat?"],
+           ["Point to the cat in each picture.", "Find the cat at the back of the tree."], "“Behind means at the back. The tree hides part of the cat.”",
+           [{"k": "position", "obj": "teddy"}]),
+        _S(["Build 3 towers: red, blue, yellow; blue, red, yellow; red, blue, yellow.", "Stand them side by side.", "Touch the bottom blocks, then the middle, then the top."],
+           ["Point to the bottom block of each tower.", "Then the middle, then the top. Find 2 that match."], "“Same means every block matches.”", [TW("red", "blue", "yellow")]),
+    ],
+    "ido": [
+        _S(["Put a green mat on the table.", "Put a tree, then the girl opposite it.", "Put the house in between, the cat behind the tree, the car in front of the house."],
+           ["Point to each thing on the scene map.", "Say its place word."], "“Each thing has a place. I say the place so I can copy it.”", [MAP(SCENE)]),
+        _S(["Keep my scene on one mat.", "Build the copy on a mat next to it.", "Move one toy at a time. Check it."],
+           ["Point to one thing in my scene.", "Point to the same place in the copy."], "“Same things, same places: a copy.”", [MAP(SCENE)]),
+    ],
+    "wedo": [
+        _S(["Build 2 scenes with the same toys.", "Move the car next to the tree in one scene.", "Children find what moved."],
+           ["Point to each thing in scene 1, then in scene 2.", "The car is in a new place."], "“The toys are the same. The car is in a different place.”",
+           [MAP(SCENE), MAP([[0, 1, "tree"], [0, 2, "cat"], [2, 1, "house"], [1, 1, "car"], [4, 1, "girl"]])]),
+        _S(["Put a teddy on a toy bench and a ball under it.", "Build the copy: teddy on the bench.", "Put the ball under the bench."],
+           ["Point to the ball in the first picture: under.", "Point under the bench in the copy."], "“The ball is under the bench, so in the copy it goes under too.”",
+           [{"k": "position", "obj": "ball"}]),
+        _S(["Build a tower: red, blue, yellow.", "Build the same tower next to it, bottom first.", "Stand them side by side."],
+           ["Point to the bottom block: red.", "Then blue, then yellow at the top."], "“Copy from the bottom up: red, blue, yellow.”", [TW("red", "blue", "yellow")]),
+        _S(["Give a red block, a blue block and a triangle block.", "Put the red and blue blocks side by side.", "Put the triangle roof on top."],
+           ["Point to the 2 square blocks.", "Point to the roof on top."], "“Same blocks, same places: the roof is on top.”",
+           [{"k": "patternblocks", "set": "blocks", "pieces": ["square", "square", "triangle"]}]),
+    ],
+    "youdo": [
+        _S(["Build a tree, a house and a ball in front of the house.", "Build 2 copies: the ball by the tree, the ball by the house.", "Find the copy that matches."],
+           ["Put a finger on the ball in the top picture.", "Find the ball in the same place below."], "“Same place: the ball is in front of the house.”",
+           [MAP([[0, 1, "tree"], [2, 1, "house"], [2, 0, "ball"]], cols=3, rows=2)]),
+        _S(["Build a tower: green, red, blue.", "Build the same tower, bottom first."], ["Point to the bottom block: green.", "Color green, then red, then blue."],
+           "“Start at the bottom: green, red, blue.”", [TW("green", "red", "blue")]),
+        _S(["Put a ball under a real table.", "Point: the ball is under."], ["Point to the ball in the first picture.", "Draw the ball under the table in the second picture."],
+           "“The ball is under the table. Draw it in the same place.”", [{"k": "position", "obj": "ball"}]),
+        _S(["Put a toy cat on a bench and a pot next to it.", "Move the cat under the bench.", "Ask: what moved?"],
+           ["Check the bench: same place.", "Check the pot: same. Check the cat: moved."], "“The cat was on the bench. Now it is under the bench.”",
+           [{"k": "position", "obj": "teddy"}]),
+    ],
+    "exit": [
+        _S(["Put a toy tree, a house and a cat on a mat.", "The child copies on a mat next to it.", "Child says where the cat is."],
+           ["Point to the cat behind the tree.", "Point to the house next to the tree."], "“Same places. The cat is behind the tree.”",
+           [MAP([[0, 1, "tree"], [0, 2, "cat"], [2, 1, "house"]], cols=3, rows=3)]),
+    ],
+})
+
+L["warm4_guides"] = [
+    _gd26(intro="In this box we count dots.", steps=["Touch each dot once.", "Say one number for each dot.", "Say the last number: 5."],
+          point="The last number we say tells how many: 5.", ell="Frame: “There are 5 dots.”", tier2="Put a counter on each dot as you count.",
+          watch="Counting the middle dot twice. Response: “Touch each dot once.”", tools=[{"k": "dotcards", "n": 5}],
+          support=_S(["Put a counter on each dot.", "Move each counter as you count: 1 to 5."], ["Point to each dot.", "Tick each dot as you count."],
+                     "“The last number is how many: 5.”", [{"k": "dotcards", "n": 5}, {"k": "fingers", "n": 5}])),
+    _gd26(intro="In this box we find the taller tower.", steps=["Look at the 2 towers.", "Check the bottoms are level.", "Find the one that goes up higher.", "Circle it."],
+          point="With level bottoms, the taller tower reaches higher.", ell="Frame: “The tower of 5 is taller.”", tier2="Build towers of 2 and 5 cubes. Stand them side by side.",
+          watch="Circling the tower of 2. Response: “Which one goes up higher?”",
+          tools=[{"k": "unitmeasure", "mode": "height", "items": [{"name": "tower of 2", "len": 2, "color": "red"}, {"name": "tower of 5", "len": 5, "color": "blue"}]}],
+          support=_S(["Build towers of 2 and 5 cubes.", "Stand them side by side on the table."], ["Point to the top of each tower.", "The higher top is taller."],
+                     "“Same bottom. The one that goes up higher is taller.”",
+                     [{"k": "unitmeasure", "mode": "height", "items": [{"name": "tower of 2", "len": 2, "color": "red"}, {"name": "tower of 5", "len": 5, "color": "blue"}]}])),
+    _gd26(intro="In this box we find plates shared equally.", steps=["Count the apples on each plate.", "Find 2 plates with the same.", "Circle them: 2 and 2."],
+          point="Shared equally means each plate gets the same number.", ell="Frame: “Each plate has 2. It is fair.”", tier2="Share 4 real apples or counters onto 2 plates.",
+          watch="Circling 3 and 1. Response: “Is 3 the same as 1? Is it fair?”", tools=[{"k": "equalgroups", "groups": 2, "each": 2, "total": 4, "item": "apples"}],
+          support=_S(["Give 4 counters and 2 plates.", "Share: one for you, one for you.", "Count each plate: 2 and 2."], ["Point to each plate.", "Count: 2 and 2, the same. 3 and 1 is not."],
+                     "“Equal means the same on each plate.”", [{"k": "equalgroups", "groups": 2, "each": 2, "total": 4, "item": "apples"}])),
+    _gd26(intro="In this box we find what comes next.", steps=["Say: apple, banana, apple, banana, apple.", "Say what comes next.", "Draw a banana."],
+          point="Apple, banana repeats. After apple comes banana.", ell="Frame: “Banana comes next.”", tier2="Lay real fruit or picture cards in a row.",
+          watch="Drawing an apple. Response: “Say it with me: apple, banana, apple, ...?”",
+          tools=[{"k": "patternmaker", "pattern": "AB", "items": "objects", "repeats": 2, "blanks": 2}],
+          support=_S(["Lay apple, banana, apple, banana, apple cards.", "Say each one. Put the next card."], ["Point to each fruit and say it.", "Clap on apple, tap on banana."],
+                     "“Apple, banana repeats. Next is banana.”", [{"k": "patternmaker", "pattern": "AB", "items": "objects", "repeats": 2, "blanks": 2}])),
+]

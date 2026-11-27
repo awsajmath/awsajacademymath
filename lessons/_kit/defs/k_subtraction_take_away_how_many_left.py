@@ -292,3 +292,96 @@ L["warm4"] = [
 ]
 L["warm"] = [dict(low=w, high=w) for w in L["warm4"]]          # old 4-row form, for the PowerPoint builder
 L["student_intro"] = "In this lesson we will take away and find how many are left. We will write a subtraction."
+
+# ---- 26 Nov: Visual / concrete support card on every problem, warm-up teacher wording and tools (QA qw7)
+import html as _html, json as _json
+
+
+def S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def add_support(L, cards):
+    for sec, lst in cards.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, s in zip(L[sec], lst):
+            p["guide"] = str(p["guide"]) + _gd(support=s)
+
+
+# You Do ★ 2 (5 cubes − 4 cubes): a bare {"k": "cube"} -> 5 blue cubes loaded
+_old = _html.escape(_json.dumps({"k": "cube"}))
+assert _old in str(L["youdo"][1]["guide"])
+L["youdo"][1]["guide"] = str(L["youdo"][1]["guide"]).replace(_old, _html.escape(_json.dumps({"k": "objects", "kind": "cube", "n": 5, "color": "blue"})), 1)
+
+
+def T(whole, gone, say, thing="counters", tf=True):
+    """First / Then / Now with real things, then a crossed-out drawing."""
+    left = whole - gone
+    return S(["First: put out " + str(whole) + " " + thing + ".", "Then: move " + str(gone) + " away into a cup.", "Now: count the ones left: " + str(left) + "."],
+             ["Draw " + str(whole) + " circles.", "Cross out " + str(gone) + ". Count the ones not crossed out: " + str(left) + ".",
+              "Write " + str(whole) + " \u2212 " + str(gone) + " = " + str(left) + "."],
+             say, [TFR(whole) if tf and whole <= 10 else CTR(whole), PWT(whole, gone, left)])
+
+
+add_support(L, {
+    "prereq": [
+        T(6, 2, "“2 are gone. Count only the ones left: 4.”"),
+        S(["Put 9 counters on a ten frame.", "Touch each one: 1 to 9.", "1 space is empty: 9."], ["Draw a ten frame with 9 dots.", "Tick each dot as you count."], "“A full frame is 10. 1 empty space: 9.”", [TFR(9)]),
+        S(["Hold 5 cubes. Take 2 away. Say: take away.", "Hold up the sign card that means take away: \u2212."], ["Draw +, \u2212 and =.", "Ring the take away sign: \u2212."], "“This sign means take away: minus.”",
+          [CTR(5), PWT(5, 2, 3)]),
+    ],
+    "ido": [
+        T(5, 3, "“First 5 birds. Then 3 flew away. Now 2 are left. 5 \u2212 3 = 2.”", thing="toy birds (or counters)"),
+        T(7, 2, "“The whole, 7, goes first. 7 \u2212 2 = 5.”"),
+    ],
+    "wedo": [
+        T(10, 3, "“First 10. Then 3 taken away. Now 7. 10 \u2212 3 = 7.”"),
+        T(6, 4, "“2 are left. 2 = 6 \u2212 4: the same, written the other way.”"),
+        S(["Put a hoop on the floor: the pool. 8 children stand in it.", "3 step out.", "Count who is still in: 5."], ["Draw 8 stick people in a ring.", "Cross out 3. Count the rest: 5."],
+          "“8 in the pool, 3 get out, 5 are left: 8 \u2212 3 = 5.”", [CTR(8), PWT(8, 3, 5)]),
+        S(["Put 7 cookies (counters).", "Tiny takes 3. Ron takes 2. That is 5 taken.", "Count what is left: 2."], ["Draw 7 circles.", "Cross out 3, then 2 more. Count the rest: 2."],
+          "“3 and 2 is 5 eaten. 7 \u2212 5 = 2.”", [CTR(7), PWT(7, 5, 2), BAR(7, 5, 2)]),
+    ],
+    "youdo": [
+        T(9, 4, "“9 take away 4 leaves 5.”"),
+        S(["Make a train of 5 cubes and a train of 4 cubes.", "Take 4 cubes off the 5 train.", "Count what is left: 1."], ["Draw 5 squares.", "Cross out 4. Count the rest: 1."],
+          "“5 take away 4 leaves 1.”", [{"k": "objects", "kind": "cube", "n": 5, "color": "blue"}, PWT(5, 4, 1)]),
+        T(4, 4, "“All 4 taken away: none left. 4 \u2212 4 = 0.”"),
+        T(10, 4, "“10 cars, 4 leave, 6 are left.”", thing="toy cars"),
+        T(7, 4, "“3 are left. 3 = 7 \u2212 4.”"),
+        T(9, 2, "“9 apples, 2 fall, 7 are left.”"),
+        S(["Put out 9 balloons (counters).", "2 pop: move 2 away. 1 more pops: move 1 away.", "3 are gone. Count what is left: 6."], ["Draw 9 circles.", "Cross out 2, then 1 more. Count the rest: 6."],
+          "“2 and 1 is 3 popped. 9 \u2212 3 = 6.”", [CTR(9), PWT(9, 3, 6)]),
+        S(["Hold 3 counters. Try to take 8 away: you cannot.", "Hold 8 counters. Take 3 away: 5 are left."], ["Draw 8 circles. Cross out 3.", "Write the whole first: 8 \u2212 3 = 5."],
+          "“We start with the whole. Tiny started with 3, so Tiny is not right.”", [TFR(8), PWT(8, 3, 5)]),
+    ],
+    "exit": [
+        T(8, 2, "“8 take away 2 leaves 6.”"),
+        S(["Hold 7 sweets (counters). Eat 3: move them away.", "4 are left. Which number did we start with? 7."], ["Draw 7 circles. Cross out 3.", "Write the whole first: 7 \u2212 3 = 4."],
+          "“Ron started with 3. The whole, 7, goes first. False.”", [CTR(7), PWT(7, 3, 4)]),
+    ],
+})
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we count counters.", steps=["Touch each counter.", "Say one number for each.", "Write 8."],
+        point="The last number we say tells how many: 8.", ell="Frame: “There are 8 counters.”", tier2="Move each counter onto a ten frame.",
+        watch="Counting a counter twice. Response: “Touch each one once.”", tools=[CTR(8), TFR(8)],
+        support=S(["Put 8 counters on a ten frame, 1 at a time.", "5 on top, 3 below: 8."], ["Draw 8 dots.", "Tick each dot as you count."], "“The last number tells how many.”", [TFR(8)])),
+    _gd(intro="In this box we find the smaller number.", steps=["Find 16 and 13 on a track.", "13 comes first.", "Circle 13."],
+        point="Both have 1 ten. 13 has 3 ones, 16 has 6 ones, so 13 is smaller.", ell="Frame: “13 is smaller than 16.”", tier2="Build 13 and 16 with a ten frame and ones.",
+        watch="Circling 16. Response: “Which has fewer ones?”", tools=[{"k": "compare", "a": 16, "b": 13}, {"k": "numbertrack", "from": 10, "to": 20}],
+        support=S(["Build 13: a full ten frame and 3. Build 16: a full ten frame and 6.", "Compare the ones: 3 is fewer."], ["Draw 2 cube towers: 13 and 16.", "Ring the shorter: 13."],
+                  "“Same tens. Fewer ones makes 13 smaller.”", [{"k": "tenframe", "frames": 2, "count": 10, "count2": 3}, {"k": "compare", "a": 16, "b": 13}])),
+    _gd(intro="In this box we find the missing number on a track.", steps=["Read 38, 39.", "After 39 comes a new ten: 40.", "Check: 40, then 41. Write 40."],
+        point="After 9 ones we make a new ten: 3 tens and 9, then 4 tens.", ell="Frame: “After 39 comes 40.”", tier2="Count on along a hundred square from 38.",
+        watch="Writing 30 or 310. Response: “3 tens and 9, 1 more makes 4 tens.”", tools=[{"k": "numbertrack", "from": 38, "to": 41, "hide": [40], "marker": 39}],
+        support=S(["Show 3 tens and 9 ones.", "Add 1 one: 10 ones make a new ten. 4 tens: 40."], ["Draw the track 38, 39, ___, 41.", "Hop on 1 from 39: 40."], "“1 more than 39 is 40.”",
+                  [{"k": "bundles", "tens": 3, "ones": 9}, {"k": "hundred", "window": [31, 50], "shade": [39]}])),
+    _gd(intro="In this box we find the missing part.", steps=["The whole is 9.", "One part is 5.", "5 and 4 make 9. Write 4."],
+        point="The 2 parts together make the whole: 5 and 4 make 9.", ell="Frame: “5 and 4 make 9.”", tier2="Put 9 counters on the whole. Move 5 to a part. Count the rest.",
+        watch="Writing 14 (adding). Response: “9 is the whole. Can a part be bigger?”", tools=[{"k": "partwhole", "whole": 9, "parts": [5, "?"], "answer": 4}],
+        support=S(["Put 9 counters on the whole of a mat.", "Move 5 to one part. Count the rest: 4."], ["Draw 9 dots. Ring 5.", "Count the dots not ringed: 4."], "“5 and 4 make 9.”",
+                  [{"k": "partwhole", "whole": 9, "parts": [5, "?"], "answer": 4}, {"k": "tenframe", "count": 9}])),
+]

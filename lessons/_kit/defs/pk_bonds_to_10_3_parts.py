@@ -225,4 +225,98 @@ for p, g in zip(L["exit"], [
 # ---------- 4-box warm-up, 2x2, easy to hard (Tim, 24 Nov: PK uses 4 boxes like other grades) ----------
 from defs import _pk_w4 as w
 _E = L["warm4"]
-w.w4(L, [w.dots(4), _E[0], w.heavy("feather", "teddy", "right", when="last term"), _E[1]])
+# qw7: box 4 was "Count 5 and 5. Find how many altogether" (a bond to 10: today's area) -> an AB pattern (last month)
+w.w4(L, [w.dots(4), _E[0], w.heavy("feather", "teddy", "right", when="last term"),
+          w.pattern_next(["car", "ball", "car", "ball"], ["ball", "car", "star"], "car", when="last month")])
+
+
+# ---- qw7 (26 Nov additions): intro + pre-loaded tools + Visual / concrete support card on every problem; warm4_guides
+from lessons import _gd as _gd26
+
+
+def _S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _add26(L, cards):
+    """cards: {section: [(intro, tools, support), ...]}; adds an intro and tools at the top (if the note has none) and the card."""
+    for sec, lst in cards.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, (intro, tools, sup) in zip(L[sec], lst):
+            g = str(p.get("guide", ""))
+            head = _gd26(intro=intro if "<h4>Introduce</h4>" not in g else None,
+                         tools=tools if "gtools" not in g.split("gsupport")[0] else None)
+            p["guide"] = head + g + _gd26(support=sup)
+
+
+PW3 = lambda *ps, **k: {"k": "partwhole", "whole": 10, "parts": list(ps), **k}
+TF = lambda n: {"k": "tenframe", "count": n}
+NT = lambda m, **k: {"k": "numbertrack", "from": 1, "to": 10, "marker": m, **k}
+
+
+def _three(a, b, c):
+    return _S([f"Put 3 hoops or plates on the table: log, pond, grass.", f"Put {a}, {b} and {c} counters in them.", "Push them all together. Count: 10."],
+              [f"Fill a ten frame: {a} red, {b} yellow, {c} blue.", "It is full: 10."], f"“{a} here, {b} there and {c} there. 10 altogether.”",
+              [PW3(a, b, c), TF(10)])
+
+
+_add26(L, {
+    "prereq": [
+        (None, None, _S(["Put 6 counters on a ten frame.", "Put a finger in each empty box: 4."], ["Point to each empty box in the picture.", "Count them: 4."],
+                        "“The empty boxes show how many more make 10: 4.”", [TF(6), PW3(6, "?", answer=4)])),
+        (None, None, _S(["Put 5 ducks or counters in a row, and 5 more under it.", "Count all: 1 to 10."], ["Point to each duck in the picture.", "Count on from 5: 6, 7, 8, 9, 10."],
+                        "“5 and 5 more: 10 ducks.”", [{"k": "counters", "n": 10, "color": "yellow", "rows": 5}, {"k": "fingers", "n": 10}])),
+    ],
+    "ido": [
+        (None, None, _three(4, 5, 1)),
+        (None, None, _three(2, 5, 3)),
+    ],
+    "wedo": [
+        (None, None, _three(3, 3, 4)),
+        (None, None, _S(["Put 3 plates: log, pond, grass.", "Put 0 counters on the log, 8 in the pond, 2 on the grass.", "Count all: 10."],
+                        ["Fill a ten frame: 8 yellow, 2 blue. No red.", "It is full: 10."], "“None on the log is 0. 0, 8 and 2: still 10.”", [PW3(0, 8, 2), TF(10)])),
+        (None, None, _S(["Put 5 red and 3 yellow counters on a ten frame.", "Fill the empty boxes with blue: 2.", "Count all: 10."],
+                        ["Point to each empty box: 2.", "Color them blue."], "“The empty boxes are the blue part: 2.”", [TF(8), PW3(5, 3, "?", answer=2)])),
+        (None, None, _S(["Make carriage 1 with 4 counters and carriage 2 with 3.", "Count on to 10 with new counters: 8, 9, 10.", "The new counters go on carriage 3: 3."],
+                        ["Point to 7 on a number track.", "Step on to 10: 3 steps."], "“4 and 3 is 7. 3 more make 10.”", [NT(7), PW3(4, 3, "?", answer=3)])),
+    ],
+    "youdo": [
+        (None, None, _three(2, 3, 5)),
+        (None, None, _S(["Put 6 red, 2 yellow and 2 blue counters on a ten frame.", "Count each color."], ["Color 6 boxes red.", "Then 2 yellow, then 2 blue."],
+                        "“6, 2 and 2 fill the frame: 10.”", [TF(10), PW3(6, 2, 2)])),
+        (None, None, _S(["Put 1 red and 5 yellow counters on a ten frame.", "Fill the empty boxes with blue, counting: 4."], ["Count the red and yellow: 6.", "Count on to 10: 7, 8, 9, 10. Draw 4 blue."],
+                        "“1 and 5 is 6. 4 more make 10.”", [TF(6), PW3(1, 5, "?", answer=4)])),
+        (None, None, _S(["Take 10 duck counters.", "Put some on the log, some in the pond, some on the grass.", "Count all: 10."],
+                        ["Draw your ducks.", "Count each place, then all: 10."], "“Any 3 parts are fine if they make 10.”", [PW3("?", "?", "?"), {"k": "counters", "n": 10, "color": "yellow"}])),
+    ],
+    "exit": [
+        (None, None, _three(6, 3, 1)),
+    ],
+})
+
+L["warm4_guides"] = [
+    _gd26(intro="In this box we count the dots.", steps=["Touch each dot.", "Say one number for each dot.", "The last number is how many: 4."],
+          point="We see 4 dots like a dice: one in each corner.", ell="Frame: “There are 4 dots.”", tier2="Put a counter on each dot.",
+          watch="Counting a dot twice. Response: “Touch each dot once.”", tools=[{"k": "dice", "n": 1, "value": 4}],
+          support=_S(["Put 4 counters on the dots.", "Move each one as you count: 1 to 4."], ["Draw the 4 dots.", "Tick each one as you count."],
+                     "“The last number tells how many: 4.”", [{"k": "dotcards", "n": 4}, {"k": "fingers", "n": 4}])),
+    _gd26(intro="In this box we find the cat under the table.", steps=["Look at each picture.", "Find the cat below the table top.", "Circle picture 2."],
+          point="Under means below something: the table top is over the cat.", ell="Frame: “The cat is under the table.” Point down for “under”.",
+          tier2="Put a toy on, then under, a table.", watch="Circling the cat on the table. Response: “On is on top. Under is below.”",
+          tools=[{"k": "position", "obj": "teddy", "hide": True}],
+          support=_S(["Put a toy on a table. Say “on”.", "Put it under the table. Say “under”."], ["Point to the table top in each picture.", "Is the cat above or below it?"],
+                     "“Under means below.”", [{"k": "position", "obj": "teddy", "hide": True}])),
+    _gd26(intro="In this box we find the heavier one.", steps=["Look at the balance.", "Find the side that is down.", "Circle the teddy."],
+          point="The heavier one pushes its side of the balance down.", ell="Frame: “The teddy is heavier.”", tier2="Hold a teddy in one hand and a feather in the other.",
+          watch="Circling the side that is up. Response: “Heavy goes down.”", tools=[{"k": "scale", "mode": "balance", "left": ["leaf"], "right": ["teddy"]}],
+          support=_S(["Put a feather and a teddy on a balance.", "The teddy side goes down."], ["Point to the low side.", "Circle what is on it."],
+                     "“The heavier side goes down.”", [{"k": "scale", "mode": "balance", "left": ["leaf"], "right": ["teddy"]}])),
+    _gd26(intro="In this box we find what comes next in the pattern.", steps=["Say the pattern: car, ball, car, ball.", "Say what comes next: car.", "Circle the car."],
+          point="A pattern repeats: car, ball, car, ball, so a car comes next.", ell="Say it together with a clap: car, ball, car, ball, car.",
+          tier2="Make the pattern with toy cars and balls.", watch="Circling the ball. Response: “What came after the last ball before? A car.”",
+          tools=[{"k": "patternmaker", "pattern": "AB", "repeats": 2, "blanks": 1, "items": "objects"}],
+          support=_S(["Lay out toy car, ball, car, ball.", "Say it. Put the next one: car."], ["Point to each picture and say it.", "Draw what comes next."],
+                     "“Car, ball repeats. Next is car.”", [{"k": "patternmaker", "pattern": "AB", "repeats": 2, "blanks": 1, "items": "objects"}])),
+]

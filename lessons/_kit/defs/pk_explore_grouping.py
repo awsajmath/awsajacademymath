@@ -169,3 +169,89 @@ attach(L,
             watch="Puts 1 in each field (sharing). Note it; do not correct during the exit ticket."),
     ])
 set_warm(L, "grouping")
+
+# ---- qw7 b15 (26 Nov additions): pre-loaded tools + Visual / concrete support card on every problem; warm4_guides
+from lessons import _gd as _gd26
+
+
+def _S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _sup26(L, cards):
+    """cards: {section: [support or (tools, support), ...]}; puts tools first in a note that has none and adds the
+    support card at the end of each problem's note."""
+    for sec, lst in cards.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, c in zip(L[sec], lst):
+            tools, sup = c if isinstance(c, tuple) else (None, c)
+            g = str(p.get("guide", ""))
+            head = _gd26(tools=tools) if tools and "gtools" not in g else ""
+            p["guide"] = head + g + _gd26(support=sup)
+
+
+_sup26(L, {
+    "prereq": [
+        _S(["Put 3 cookies on each of 2 plates.", "Take one from each plate at the same time.", "Both run out together: equal."], ["Draw a line from each cookie to one on the other plate.", "No cookie left alone: circle yes."],
+           "“3 and 3: the plates are equal.”", EG(2, 3, "cookies")),
+        _S(["Put a counter on each sheep.", "Move each counter off as you count: 1 to 8."], ["Tick each sheep as you count.", "Say the last number: 8."],
+           "“The last number tells how many: 8.”", [{"k": "counters", "n": 8, "color": "red", "rows": 4}, {"k": "objects", "kind": "teddy", "n": 8}]),
+    ],
+    "ido": [
+        _S(["Put 8 toy sheep and 5 green paper fields on the table.", "Put 2 sheep in a field. Again, until no sheep are left.", "Count the fields with sheep: 4."],
+           ["Draw 4 loops.", "Draw 2 dots in each loop.", "Count the loops: 4. Count all the dots: 8."],
+           "“2 in each field. We count the fields: 4 groups of 2.”", EG(4, 2, "sheep")),
+        _S(["Put 3, 1, 2 and 2 sheep in 4 fields.", "Move 1 sheep from the field of 3 to the field of 1.", "Now each field has 2: equal."],
+           ["Write the number under each field: 3, 1, 2, 2.", "Not all the same: not equal."],
+           "“Equal groups have the same number in each group.”", EG(4, 2, "sheep")),
+    ],
+    "wedo": [
+        _S(["Put 8 toy cows on the table.", "Move 4 into a field, then 4 into the next.", "Count the fields: 2."], ["Draw 2 loops with 4 dots in each.", "Count the loops: 2."],
+           "“Groups of 4 make 2 groups. Groups of 2 made 4 groups.”", EG(2, 4, "cows")),
+        _S(["Count out 10 chick counters.", "Make groups of 3: 3 groups.", "1 chick cannot make a group: left over."], ["Draw a loop around 3 chicks, again and again.", "Ring the 1 left over."],
+           "“3 groups of 3, and 1 left over.”", EG(3, 3, "chicks", 1)),
+        _S(["Put 6 cakes on the table.", "Put 3 on a plate, then 3 on the next plate.", "Count the plates: 2."], ["Draw 2 plates with 3 dots on each.", "Count the plates: 2."],
+           "“3 on each plate. We count the plates: 2.”", EG(2, 3, "cakes")),
+        _S(["Make 6 balls into groups of 2: 3 groups.", "Put them back. Make groups of 3: 2 groups.", "3 groups is more than 2 groups."], ["Draw 6 dots. Loop them in 2s: 3 loops.", "Draw 6 dots again. Loop them in 3s: 2 loops."],
+           "“Smaller groups, so more groups.”", EG(3, 2, "balls") + [{"k": "equalgroups", "groups": 2, "each": 3, "total": 6, "item": "balls"}]),
+    ],
+    "youdo": [
+        _S(["Make 3 pairs of counters.", "Touch each pair and count: 1, 2, 3 groups."], ["Point to each loop and count: 3.", "Circle 3."],
+           "“We count the groups, not the ducks: 3.”", EG(3, 2, "ducks") + [{"k": "numcards", "from": 2, "to": 4}]),
+        _S(["Put 6 counters on the 6 balls.", "Push 2 together, then 2 more, then 2 more."], ["Draw a loop around 2 balls.", "Loop 2 more, then 2 more: 3 loops."],
+           "“Each loop has 2 balls: groups of 2.”", EG(3, 2, "balls")),
+        _S(["Put counters on the sheep: 2, 2, 2 and 3, 1, 2.", "Count each field."], ["Write the number under each field.", "Circle the fields where every number is the same: 2, 2, 2."],
+           "“2, 2, 2: the same in each group, so they are equal.”", EG(3, 2, "sheep")),
+        _S(["Put 7 counters on the apples.", "Push 3 together, then 3 more.", "1 is left over."], ["Draw a loop around 3 apples, then 3 more.", "Circle the 1 left over."],
+           "“2 groups of 3, and 1 left over.”", EG(2, 3, "apples", 1)),
+    ],
+    "exit": [
+        _S(["Put 6 toy sheep and 4 paper fields out.", "Put 2 sheep in each field until none are left.", "Count the fields you used: 3."], ["Draw 2 sheep in a field, then the next field.", "Count the fields with sheep: 3."],
+           "“2 in each field: 3 groups of 2.”", EG(3, 2, "sheep") + [{"k": "equalgroups", "groups": 2, "each": 3, "total": 7, "remainder": 1, "item": "pencils"}]),
+    ],
+})
+
+L["warm4_guides"] = [
+    _gd26(intro="In this box we count the dots.", steps=["Touch each dot.", "Say one number for each dot.", "The last number is how many: 4."],
+          point="The last number we say tells how many: 4.", ell="Frame: “There are 4 dots.”", tier2="Put a counter on each dot as you count.",
+          watch="Counting a dot twice. Response: “Touch each dot once.”", tools=[{"k": "dice", "n": 1, "value": 4}],
+          support=_S(["Put a counter on each of the 4 dots.", "Move each one off as you count."], ["Draw the 4 dots.", "Tick each dot as you count."],
+                     "“The last number tells how many: 4.”", [{"k": "dotcards", "n": 4}, {"k": "counters", "n": 4, "color": "red", "rows": 2}])),
+    _gd26(intro="In this box we find the copy that is the same.", steps=["Look at the house at the top.", "Look at each copy: the door, the window, the roof.", "Circle the copy with the window."],
+          point="The same means every shape is there, in the same place.", ell="Frame: “This one is the same. It has a window.”", tier2="Point to each shape in the top house, then find it in each copy.",
+          watch="Circling the copy with no window. Response: “Look for the window. Is it there?”", tools=[{"k": "patternblocks", "set": "blocks", "pieces": ["square", "triangle"]}],
+          support=_S(["Build the house with a square and a triangle block.", "Add a small square for the window.", "Hold it by each copy: which one matches?"], ["Point to each shape in the top house.", "Tick it in each copy.", "Circle the copy with every tick."],
+                     "“Every shape is there, so it is the same.”", [{"k": "patternblocks", "set": "blocks", "pieces": ["square", "triangle", "square"]}])),
+    _gd26(intro="In this box we find the missing number.", steps=["Say the numbers: 20, 21.", "Say the next number: 22.", "Check: 22, then 23, 24."],
+          point="Each number on the track is 1 more than the one before: after 21 comes 22.", ell="Frame: “The missing number is 22.”", tier2="Count along the track with a finger.",
+          watch="Saying 12. Response: “Twenty-one, twenty-two. Say it with me.”", tools=[{"k": "numbertrack", "from": 20, "to": 24, "hide": [22], "marker": 20}],
+          support=_S(["Lay number cards 20, 21, 23, 24 on the floor with a gap.", "Step along and say each number.", "Step into the gap: 22."], ["Point to each number and say it.", "Say the one in the gap: 22."],
+                     "“One more than 21 is 22.”", [{"k": "numbertrack", "from": 20, "to": 24, "hide": [22], "marker": 21}, {"k": "numcards", "from": 20, "to": 24, "hide": [22]}])),
+    _gd26(intro="In this box we find the double.", steps=["Count the dots on each side of each domino.", "Find the domino with the same on both sides.", "Circle 2 and 2."],
+          point="A double has the same number on both sides: 2 and 2.", ell="Frame: “2 and 2 is a double.”", tier2="Cover one side of each domino, then the other.",
+          watch="Circling 3 and 1 (4 dots too). Response: “Is it the same on both sides?”", tools=[{"k": "dotcards", "n": 4, "layout": "domino", "parts": [2, 2]}],
+          support=_S(["Put red counters on one side of each domino and blue on the other.", "Make a tower for each side.", "The towers are the same only for 2 and 2."], ["Write the number on each side: 3 and 1, 2 and 2, 4 and 1.", "Circle the one with the same numbers."],
+                     "“The same on both sides: a double.”", [{"k": "dotcards", "n": 4, "layout": "domino", "parts": [2, 2]}, {"k": "dotcards", "n": 4, "layout": "domino", "parts": [3, 1]}])),
+]

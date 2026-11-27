@@ -218,3 +218,80 @@ for p, g in zip(L["exit"], [
 from defs import _pk_w4 as w
 _E = L["warm4"]
 w.w4(L, [w.dots(6), _E[0], w.count("star", 9, [8, 9, 10], when="last month"), _E[1]])
+
+# ---- qw7 b15 (26 Nov additions): pre-loaded tools + Visual / concrete support card on every problem; warm4_guides
+from lessons import _gd as _gd26
+
+
+def _S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _sup26(L, cards):
+    """cards: {section: [support or (tools, support), ...]}; puts tools first in a note that has none and adds the
+    support card at the end of each problem's note."""
+    for sec, lst in cards.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, c in zip(L[sec], lst):
+            tools, sup = c if isinstance(c, tuple) else (None, c)
+            g = str(p.get("guide", ""))
+            head = _gd26(tools=tools) if tools and "gtools" not in g else ""
+            p["guide"] = head + g + _gd26(support=sup)
+
+
+_P = lambda n, kind="cube": [{"k": "tenframe", "count": n}, {"k": "objects", "kind": kind, "n": n}]
+_odd = lambda n, what: _S([f"Count out {n} cubes, one for each {what}.", "Make pairs: put 2 cubes side by side.", "1 cube has no partner: odd."],
+                          [f"Draw {n} dots in pairs, 2 by 2.", "Ring the dot with no partner."],
+                          f"“One is left over, so {n} is odd.”", _P(n))
+_even = lambda n, what: _S([f"Count out {n} cubes, one for each {what}.", "Make pairs: put 2 cubes side by side.", "Every cube has a partner: even."],
+                           [f"Draw {n} dots in pairs, 2 by 2.", "Join each pair with a line. None left alone."],
+                           f"“Everyone has a partner, so {n} is even.”", _P(n))
+_sup26(L, {
+    "prereq": [
+        _S(["Put a cube on each car.", "Move each cube off as you count: 1 to 8."], ["Tick each car as you count.", "Say the last number: 8."],
+           "“The last number tells how many: 8.”", [{"k": "counters", "n": 8, "color": "red", "rows": 4}, {"k": "objects", "kind": "car", "n": 8}]),
+        _S(["Make 2 rows of 3 apples and 2 rows of 3 and 2.", "Match them one to one.", "3 and 3: every apple has a match."], ["Draw a line from each apple to one in the other group.", "Circle the box where none is left alone."],
+           "“3 and 3 match, so the groups are the same.”", [{"k": "partwhole", "whole": 6, "parts": [3, 3]}, {"k": "objects", "items": [{"kind": "apple", "n": 3, "color": "red"}, {"kind": "apple", "n": 3, "color": "green"}]}]),
+    ],
+    "ido": [_odd(3, "eye"), _even(2, "eye")],
+    "wedo": [_odd(5, "tooth"), _even(4, "arm"), _even(6, "hair"), _odd(7, "spot")],
+    "youdo": [
+        _S(["Put 7 apples (or cubes) in pairs.", "Find the one with no partner."], ["Join the apples 2 by 2 with lines.", "Circle the one with no line."],
+           "“This apple has no partner, so 7 is odd.”", _P(7, "apple")),
+        _S(["Make 6 cubes into pairs, then 3 cubes into pairs.", "Which group has none left alone? The 6."], ["Join each group 2 by 2.", "Circle the group with no one left alone."],
+           "“6: everyone has a partner. 6 is even.”", [{"k": "tenframe", "count": 6}, {"k": "tenframe", "count": 3}]),
+        _S(["Put a cube on each eye of each alien: 3 and 4.", "Pair the cubes.", "4 pairs up with none left: even."], ["Join each alien's eyes 2 by 2.", "Circle the alien with no eye left alone."],
+           "“4 eyes, everyone has a partner: 4 is even.”", [{"k": "tenframe", "count": 3}, {"k": "tenframe", "count": 4}]),
+        _S(["Count out 5 cubes.", "Make pairs: 2 pairs.", "1 cube is left over: odd."], ["Draw 5 spots.", "Ring 2 spots, then 2 more.", "1 spot is left alone."],
+           "“2 pairs and 1 left over: 5 is odd.”", _P(5)),
+    ],
+    "exit": [
+        _S(["Put 4 counters in pairs: none left over, even.", "Put 5 counters in pairs: 1 left over, odd."], ["Join the counters 2 by 2.", "Ring the one with no partner."],
+           "“Pair them to check. Do not guess.”", [{"k": "tenframe", "count": 4}, {"k": "tenframe", "count": 5}]),
+    ],
+})
+
+L["warm4_guides"] = [
+    _gd26(intro="In this box we count the dots.", steps=["Touch each dot.", "Say one number for each dot.", "The last number is how many: 6."],
+          point="The last number we say tells how many. 6 dots: 2 rows of 3.", ell="Frame: “There are 6 dots.”", tier2="Put a counter on each dot as you count.",
+          watch="Counting a dot twice. Response: “Touch each dot once.”", tools=[{"k": "dice", "n": 1, "value": 6}],
+          support=_S(["Put a counter on each of the 6 dots.", "Move each one off as you count."], ["Draw the 6 dots.", "Tick each dot as you count."],
+                     "“The last number tells how many: 6.”", [{"k": "dotcards", "n": 6}, {"k": "counters", "n": 6, "color": "red", "rows": 3}])),
+    _gd26(intro="In this box we find the square.", steps=["Look at the 3 shapes.", "Count the sides of each one.", "Circle the square: 4 sides the same."],
+          point="A square has 4 straight sides, all the same length.", ell="Frame: “This is a square.”", tier2="Trace each shape with a finger.",
+          watch="Circling the triangle. Response: “Count the sides: 3 or 4?”", tools=[{"k": "shapes2d", "shapes": ["triangle", "square", "circle"], "hideNames": True}],
+          support=_S(["Hold a triangle, a square and a circle block.", "Run a finger along each side and count."], ["Draw a square.", "Number its 4 sides."],
+                     "“4 sides, all the same: a square.”", [{"k": "shapes2d", "shapes": ["triangle", "square", "circle"], "show": ["sides"]}])),
+    _gd26(intro="In this box we count the stars and circle the number.", steps=["Touch each star.", "Say one number for each star.", "The last number is 9. Circle 9."],
+          point="Touch each star once. The last number tells how many: 9.", ell="Frame: “There are 9 stars.”", tier2="Cross out each star as you count it.",
+          watch="Missing a star and circling 8. Response: “Touch each star once. Count again.”", tools=[{"k": "objects", "kind": "star", "n": 9}, {"k": "numcards", "from": 8, "to": 10}],
+          support=_S(["Put a counter on each star.", "Move the counters into a ten frame as you count: 9."], ["Tick each star as you count.", "Find the card 9."],
+                     "“9 stars: one empty box on the ten frame.”", [{"k": "tenframe", "count": 9}, {"k": "numcards", "from": 8, "to": 10}])),
+    _gd26(intro="In this box we find double 4.", steps=["Count the fingers on one hand: 4.", "Count on with the other hand: 5, 6, 7, 8.", "Circle 8."],
+          point="Double 4 means 4 and 4 more: 8.", ell="Frame: “Double 4 is 8.”", tier2="Show 4 fingers on each hand and count them all.",
+          watch="Circling 5 (4 and 1 more). Response: “Double means the same again: 4 and 4.”", tools=[{"k": "fingers", "n": 8}, {"k": "numcards", "from": 5, "to": 9}],
+          support=_S(["Make 2 towers of 4 cubes.", "Put them side by side: the same.", "Count all the cubes: 8."], ["Draw 4 dots and 4 dots.", "Count all the dots: 8."],
+                     "“4 and the same again, 4, makes 8.”", [{"k": "dotcards", "n": 8, "layout": "domino", "parts": [4, 4]}, {"k": "fingers", "n": 8}])),
+]

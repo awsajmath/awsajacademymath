@@ -1190,13 +1190,24 @@
    "ccss": ""
   },
   {
+   "id": "G1_The_10_times_table",
+   "grade": "G1",
+   "title": "The 10 times-table",
+   "path": "lessons/g1-the-10-times-table/",
+   "sheet": "lessons/g1-the-10-times-table/sheet.pdf",
+   "extra": "lessons/g1-the-10-times-table/extra.pdf",
+   "slides": 20,
+   "wrm": "WRM Year 2 · Spring Block 2 · Step 13",
+   "ccss": "2.NBT.A.2, 3.OA.C.7"
+  },
+  {
    "id": "G1_The_2_times_table",
    "grade": "G1",
    "title": "The 2 times-table",
    "path": "lessons/g1-the-2-times-table/",
    "sheet": "lessons/g1-the-2-times-table/sheet.pdf",
    "extra": "lessons/g1-the-2-times-table/extra.pdf",
-   "slides": 17,
+   "slides": 21,
    "wrm": "WRM Year 2 · Spring Block 2 · Step 9",
    "ccss": "2.OA.C.3, 3.OA.C.7"
   },

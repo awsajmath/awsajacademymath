@@ -379,8 +379,117 @@ for p, g in zip(L["exit"], [
 L["warm4"] = [
     dict(q='<p class="big">8 × 7 =</p>', a="56", slide="8 × 7 = ___", strand="Multiply", when="fluency", calc=True),
     dict(q=f'Circle the prime number.{choices([21, 23, 27])}', a="23", slide="Circle the prime number: 21, 23, 27.", strand="Prime numbers", when="last week", calc=False),
-    dict(q='<p class="big">0.3 × 4 =</p>', a="1.2", slide="0.3 × 4 = ___", strand="Decimals", when="last month", calc=True),
+    dict(q=f'<p class="big">0.3 = {BOX} hundredths</p>', a="30", slide="0.3 = ___ hundredths", strand="Decimals", when="last month", calc=False),
     dict(q=f'Find the missing angle.<div class="vis">{svg.right_angle_split(34)}</div><p class="frame">{BOX}°</p>', a="56° (90° − 34°)",
          slide="Find the missing angle. The right angle is 90°. One part is 34°.", strand="Angles", when="last term", calc=False),
 ]
 L["student_intro"] = "In this lesson we will solve word problems in steps. We will check that we answer the question."
+
+
+# ---------- 26 Nov (qw7): visual / concrete support card on every problem + warm-up guides (def-only) ----------
+from lessons import _gd as _gd_s
+
+
+def _S(concrete, visual, say, tools, ideas=None, pt=None):
+    """pt: the problem's own tools (pre-loaded), added in front of the note when the note has none."""
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    if pt: d["_pt"] = pt
+    return d
+
+
+def _add_support(L, S):
+    for sec, lst in S.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, s in zip(L[sec], lst):
+            g = p.get("guide", "")
+            pt = s.pop("_pt", None)
+            top = _gd_s(tools=pt) if pt and "gtools" not in str(g) else ""
+            ng = type(g)(top + g + _gd_s(support=s))
+            if hasattr(g, "kw"): ng.kw = dict(g.kw, support=s)
+            p["guide"] = ng
+
+
+EQ_ = lambda g, e, ans, unit="": {"k": "barmodel", "mode": "equal", "groups": g, "each": e, "total": "?", "answer": ans, **({"unit": unit} if unit else {})}
+GR_ = lambda total, e, ans, unit="": {"k": "barmodel", "mode": "group", "total": total, "each": e, "groups": "?", "answer": ans, **({"unit": unit} if unit else {})}
+PW_ = lambda whole, parts, ans, unit="": {"k": "barmodel", "mode": "partwhole", "whole": whole, "parts": parts, "answer": ans, **({"unit": unit} if unit else {})}
+_add_support(L, {
+    "prereq": [
+        _S(["Make 55 with 5 ten rods and 5 cubes, 6 times.", "Tens: 30 rods = 300. Ones: 30 cubes = 30.", "300 + 30 = 330."], ["Area model: 50 + 5 by 6.", "300 + 30 = 330."],
+           "“6 groups of 55: 6 groups of 50 and 6 groups of 5.”", [EQ_(6, 55, 330), {"k": "column", "op": "×", "a": 55, "b": 6}]),
+        _S(["Put 6 cubes in each of 4 egg boxes.", "Count all the cubes: 24.", "Equal groups: ×."], ["Draw 4 boxes of 6 dots.", "4 × 6 = 24."],
+           "“Equal groups put together: we multiply.”", [{"k": "equalgroups", "groups": 4, "each": 6, "total": 24, "item": "eggs"}]),
+        _S(["Lay a meter stick 4 times.", "Each meter is 100 cm: 100, 200, 300, 400."], ["Draw 4 bars of 100 cm.", "4 × 100 = 400."], "“1 m is 100 cm.”",
+           [EQ_(4, 100, 400, "cm"), {"k": "convert", "pair": "m-cm", "rows": [1, 4]}]),
+    ],
+    "ido": [
+        _S(["Step 1: count out 300 kg in 25 kg blocks: 12 boxes.", "Step 2: count out 600 kg in 24 kg blocks: 25 boxes.", "Step 3: put all the boxes together: 37."],
+           ["Two bar models: 300 in groups of 25; 600 in groups of 24.", "Then add: 12 + 25 = 37."], "“First the apples, then the oranges, then add.”",
+           [GR_(300, 25, 12, "kg"), GR_(600, 24, 25, "kg"), PW_("?", [12, 25], 37, "boxes")]),
+        _S(["Step 1: 6 coaches of 55 seats: 330.", "Step 2: 8 minibuses of 17 seats: 136.", "Step 3: all seats 466. Take away 431 people: 35."],
+           ["Bar model: 330 + 136 = 466 seats.", "Bar model: whole 466, parts 431 and ?: 35."], "“Find all the seats, then take away the people.”",
+           [EQ_(6, 55, 330, "seats"), EQ_(8, 17, 136, "seats"), PW_(466, [431, "?"], 35, "seats")]),
+    ],
+    "wedo": [
+        _S(["Draw one tile on grid paper: 5 squares wide, 40 squares in all: 8 long.", "4 m is 400 cm.", "How many 8 cm tiles make 400 cm? 50."],
+           ["Rectangle 5 by 8 = 40.", "Bar of 400 in groups of 8: 50."], "“First the tile length, then change meters to cm, then divide.”",
+           [{"k": "grid", "cols": 8, "rows": 5}, {"k": "convert", "pair": "m-cm", "rows": [4]}, GR_(400, 8, 50, "cm")]),
+        _S(["Put out 16 bags (cups).", "Take away 9 bags: 7 left.", "7 bags of 12 sweets: 84."], ["Bar model: 16 − 9 = 7 bags.", "7 × 12 = 84 sweets."],
+           "“They eat bags, not sweets. Find the bags left first.”", [PW_(16, [9, "?"], 7, "bags"), EQ_(7, 12, 84, "sweets")]),
+    ],
+    "youdo": [
+        _S(["Make 5 packs of 8 pencils: 40.", "Give out 26: 14 left."], ["Bar: 5 × 8 = 40.", "Bar: whole 40, parts 26 and ?: 14."], "“First all the pencils, then take some away.”",
+           [EQ_(5, 8, 40, "pencils"), PW_(40, [26, "?"], 14, "pencils")]),
+        _S(["Make 9 rows of 12 counters: 108 seats.", "Cover 85 counters: 23 are empty."], ["Array 9 by 12 = 108.", "Bar: whole 108, parts 85 and ?: 23."], "“All the seats, then take away the people.”",
+           [{"k": "array", "rows": 9, "cols": 12, "showTotal": True}, PW_(108, [85, "?"], 23, "seats")]),
+        _S(["Put QR 2 notes for each apple: 6 × 2 = 12.", "QR 1 notes for each banana: 5.", "Count it all: QR 17."], ["Bar: 12 + 5 = 17.", "Total cost QR 17."], "“Find each cost, then add.”",
+           [{"k": "coins", "bills": [10, 5, 1, 1], "price": "QR 17", "total": True}, PW_("?", [12, 5], 17, "QR")]),
+        _S(["3 bags of 123 counters (use place value counters): 369.", "People: Noor and 8 friends = 9.", "Share 369 into 9 groups: 41."], ["Bar: 3 × 123 = 369.", "Bar of 369 in 9 parts: 41."],
+           "“Look out: Noor is a person too, so 9 people.”", [EQ_(3, 123, 369, "marbles"), {"k": "barmodel", "mode": "share", "total": 369, "groups": 9, "each": "?", "answer": 41}]),
+        _S(["A clock: 15 minutes is 1 quarter of an hour.", "4 quarters make 1 hour: 4 × 13 = 52 miles.", "3 hours: 3 × 52 = 156."], ["Table: 15 min 13, 1 hour 52, 3 hours 156.", "Bar: 3 × 52 = 156."],
+           "“First find 1 hour. Then 3 hours.”", [{"k": "clock", "time": "12:00", "to": "1:00"}, {"k": "ruletable", "rule": "× 13", "inputs": [1, 4, 12], "outputs": [13, "?", "?"]}]),
+        _S(["Pens: 7 × QR 3 = 21. Pencils: 6 × QR 1 = 6.", "Total QR 27.", "Put out QR 20: it is not enough."], ["Bar model compare: 27 and 20.", "27 is more than 20."],
+           "“Find the cost. Then compare with QR 20.”", [{"k": "barmodel", "mode": "compare", "bars": [{"label": "cost", "value": 27}, {"label": "Jack has", "value": 20}], "diff": "?", "unit": "QR"}]),
+        _S(["Each week: QR 3 + QR 4 = QR 7.", "13 weeks: 13 groups of QR 7.", "7 × 13 = 91."], ["Bar: 3 + 4 = 7.", "Bar: 13 parts of 7 = 91."], "“First the total for 1 week. Then 13 weeks.”",
+           [PW_("?", [3, 4], 7, "QR"), EQ_(13, 7, 91, "QR")]),
+        _S(["Each week together: QR 7.", "Count up in 7s to 343, or share 343 into groups of 7.", "49 weeks."], ["Bar of 343 in groups of 7.", "7 × 50 = 350, so 49 weeks."],
+           "“Together they save 7 a week. How many 7s make 343?”", [PW_("?", [3, 4], 7, "QR"), GR_(343, 7, 49, "QR")]),
+        _S(["Book A page: 5 columns, 12 rows: 60. 6 pages: 360.", "Book B page: 9 columns, 16 rows: 144. 8 pages: 1,152.", "Compare: 1,152 − 360 = 792."],
+           ["Arrays 12 by 5 and 16 by 9.", "Bar compare: 1,152 and 360."], "“One page first, then the book, then how many more.”",
+           [{"k": "array", "rows": 12, "cols": 5, "showTotal": True}, {"k": "array", "rows": 16, "cols": 9, "showTotal": True},
+            {"k": "barmodel", "mode": "compare", "bars": [{"label": "Book B", "value": 1152}, {"label": "Book A", "value": 360}], "diff": "?", "answer": 792}]),
+        _S(["268 children: packs of 6 make 44 packs and 4 children left: 45 packs.", "45 × QR 4 = QR 180.", "Packs of 9: 29 packs and 7 left: 30 packs. 30 × QR 5 = QR 150."],
+           ["Two bars: 268 in groups of 6 and of 9.", "Compare QR 180 and QR 150: QR 30."], "“Every child needs water, so a remainder needs 1 more pack.”",
+           [GR_(268, 6, "44 r 4", "bottles"), GR_(268, 9, "29 r 7", "bottles"), {"k": "barmodel", "mode": "compare", "bars": [{"label": "packs of 6", "value": 180}, {"label": "packs of 9", "value": 150}], "diff": "?", "unit": "QR"}]),
+    ],
+    "exit": [
+        _S(["16 bags of 12: 192 sweets.", "They eat 9 sweets (not bags): 183."], ["Bar: 16 × 12 = 192.", "Bar: 192 − 9 = 183."], "“Read the unit: 9 sweets.”",
+           [EQ_(16, 12, 192, "sweets"), PW_(192, [9, "?"], 183, "sweets")]),
+        _S(["561 books, take away 45: 516.", "Fill boxes of 24: 21 full boxes, 12 books left."], ["Bar: 561 − 45 = 516.", "Bar of 516 in groups of 24: 21 r 12."], "“Only full boxes count: 21.”",
+           [PW_(561, [45, "?"], 516, "books"), GR_(516, 24, "21 r 12", "books")]),
+    ],
+})
+
+L["warm4_guides"] = [
+    _gd_s(intro="In this box we multiply 8 × 7.", steps=["Think 8 × 5 = 40.", "Add 2 more 8s: 16.", "40 + 16 = 56."],
+          point="7 groups of 8 is 5 groups of 8 and 2 more groups.", ell="Frame: “8 times 7 is ___.”", tier2="Multiplication chart: column 7, row 8.",
+          watch="Writing 54 or 63. Response: “5 eights is 40. Add 2 eights.”", tools=[{"k": "multchart", "col": 7, "hit": [8, 7]}, {"k": "array", "rows": 8, "cols": 7}],
+          support=_S(["Make 8 rows of 7 counters.", "Count 5 rows (35) and 3 rows (21): 56."], ["Draw an array 8 by 7."], "“8 × 7 is 8 equal rows of 7.”", [{"k": "array", "rows": 8, "cols": 7, "showTotal": True}])),
+    _gd_s(intro="In this box we find the prime number.", steps=["Find factors of each number.", "21 = 3 × 7, 27 = 3 × 9.", "23 has only 1 and 23: circle 23."],
+          point="A prime number has exactly 2 factors: 1 and itself.", ell="Frame: “___ is prime. Its factors are 1 and ___.”", tier2="Multiplication chart to find factors.",
+          watch="Circling 21 or 27 because they are odd. Response: “Is it in the 3 times table?”", tools=[{"k": "array", "rows": 3, "cols": 7}, {"k": "array", "rows": 1, "cols": 23}],
+          support=_S(["Take 23 counters. Try rows of 2, 3, 4 ... None work.", "21 counters make 3 rows of 7: not prime."], ["Draw the arrays for 21, 23 and 27.", "Only 1 row for 23."],
+                     "“Prime: only one rectangle, 1 row.”", [{"k": "array", "rows": 1, "cols": 23}, {"k": "array", "rows": 3, "cols": 9}])),
+    _gd_s(intro="In this box we write 0.3 as hundredths.", steps=["0.3 is 3 tenths.", "1 tenth is 10 hundredths.", "3 tenths = 30 hundredths."],
+          point="Each tenth splits into 10 hundredths, so 3 tenths is 30 hundredths.", ell="Frame: “0.3 is ___ hundredths.”", tier2="Decimal grid: shade 3 columns, count the squares.",
+          watch="Writing 3. Response: “Count the small squares in 3 columns.”", tools=[{"k": "decimalgrid", "shaded": 30}],
+          support=_S(["Shade 3 columns of a hundred grid.", "Count the small squares: 30."], ["Draw 3 columns of 10 squares.", "3 × 10 = 30."], "“3 tenths cover 30 hundredths.”",
+                     [{"k": "decimalgrid", "shaded": 30}, {"k": "pvchart", "cols": ["O", "t", "h"], "digits": "0.30"}])),
+    _gd_s(intro="In this box we find the missing angle in a right angle.", steps=["A right angle is 90°.", "90 − 34 = 56.", "Write 56°."],
+          point="The two parts make the whole right angle: 90°.", ell="Frame: “34° and ___° make 90°.”", tier2="Bar model: 90 split into 34 and ?.",
+          watch="Writing 146 (180 − 34). Response: “It is a right angle: 90°.”", tools=[{"k": "angle", "deg": 90, "split": 34}, PW_(90, [34, "?"], 56)],
+          support=_S(["Use the corner of a paper: 90°.", "Fold a 34° part: measure the rest, 56°."], ["Bar: whole 90, parts 34 and ?.", "90 − 34 = 56."], "“A right angle is 90°.”",
+                     [{"k": "protractor", "deg": 90, "split": 34, "protractor": True}])),
+]
+for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g
+L["guide"]["Warm-up"] = L["guide"]["Warm-up"].replace("Rotate: multiply, prime numbers, decimals, angles.", "Rotate: multiply, prime numbers, decimals (tenths and hundredths), angles.")

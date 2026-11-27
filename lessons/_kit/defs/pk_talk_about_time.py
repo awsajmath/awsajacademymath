@@ -77,7 +77,7 @@ L = dict(
              a="a drawing of something the child will do tomorrow; the child says “Tomorrow I will ___.”"),
     ],
     exit=[
-        dict(wide=True, prompt="1. Count your claps. 2. Explain what you did yesterday.",
+        dict(wide=True, prompt="Count your claps. Explain what you did yesterday.",
              svg=side(sandtimer(170, sand=0), week({}, s=80, hl=3), gap=50), work="",
              a="any counted number: “In 30 seconds I can do ___ claps.” A past and a future event: “Yesterday I ___. Tomorrow I will ___.”"),
     ],
@@ -208,3 +208,84 @@ for p, g in zip(L["exit"], [
 from defs import _pk_w4 as w
 _E = L["warm4"]
 w.w4(L, [w.nextnum([6, 7, 8]), _E[1], _E[0], w.one_more("ball", 5, [5, 6, 7], when="last month")])
+
+
+# ---- qw7 (26 Nov additions): Visual / concrete support card on every problem; warm4_guides
+def _S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _add26(L, cards):
+    for sec, lst in cards.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, sup in zip(L[sec], lst):
+            p["guide"] = str(p.get("guide", "")) + _gd(support=sup)
+
+
+_TM = {"k": "timer"}
+_WK = {"k": "numbertrack", "from": 1, "to": 7, "marker": 4, "label": "Week strip: day 4 is Wednesday"}
+_add26(L, {
+    "prereq": [
+        _S(["Close the blinds, turn off the lights: dark like night.", "Hold up a sun card and a moon card."], ["Point to the sun picture: day.", "Point to the moon picture: night."],
+           "“Dark sky and the moon: night.”", [_TM]),
+        _S(["Put a counter on each ball.", "Move them onto a ten frame: 1 to 5."], ["Touch each ball once.", "Say the last number: 5. Circle 5."],
+           "“The last number tells how many: 5.”", [{"k": "counters", "n": 5, "color": "red"}, {"k": "tenframe", "count": 5}]),
+    ],
+    "ido": [
+        _S(["Turn a real sand timer.", "Jump and put a cube in a pot for each jump.", "Stop when the sand stops. Count the cubes."], ["Make a tally mark for each jump.", "Count the marks."],
+           "“The sand shows how long. We count what we did in that time.”", [_TM, {"k": "tally", "n": 15, "hide": True}]),
+        _S(["Lay 7 day cards in a row. Put a teddy on Wednesday.", "Step the teddy back 1 day: yesterday. Forward 1 day: tomorrow."], ["Point to Wednesday on the week strip.", "Point 1 day back, then 1 day on."],
+           "“Yesterday is the day before today. Tomorrow is the day after.”", [_WK]),
+    ],
+    "wedo": [
+        _S(["Turn the sand timer.", "Clap and drop a cube in a pot for each clap.", "Count the cubes."], ["Make a tally mark for each clap.", "Count the marks."],
+           "“Same timer each time, so we can see if we did more.”", [_TM, {"k": "tally", "n": 20, "hide": True}]),
+        _S(["Put pom poms in an egg box until the sand runs out.", "Touch and count the pom poms."], ["Point to each pom pom in the egg box.", "Say the last number: 8."],
+           "“Ali collected 8 pom poms before the sand ran out.”", [{"k": "tenframe", "count": 8}, _TM]),
+        _S(["Turn a real sand timer. Watch the sand fall.", "Point: top at the start, bottom at the end."], ["Point to where the sand is in each timer.", "All at the top: just starting."],
+           "“The sand starts at the top and ends at the bottom.”", [_TM]),
+        _S(["Show bread, light toast and dark toast (or pictures).", "Talk: the longer in the toaster, the browner."], ["Put the pictures in order: white, light, dark.", "The light one is in the middle."],
+           "“A little brown: a short time.”", [_TM]),
+    ],
+    "youdo": [
+        _S(["Turn a real sand timer and wait.", "Look: all the sand at the bottom means finished."], ["Point to the sand in each timer.", "Circle the one with all the sand at the bottom."],
+           "“All the sand at the bottom: finished.”", [_TM]),
+        _S(["Put a counter on each marble.", "Move them onto a ten frame: 1 to 6."], ["Touch each marble once.", "Say the last number: 6. Circle 6."],
+           "“The last number tells how many: 6.”", [{"k": "counters", "n": 6, "color": "red"}, {"k": "tenframe", "count": 6}]),
+        _S(["Look at bread, light toast and dark toast.", "Which was in the toaster the longest?"], ["Order the pictures: white, light, dark.", "Circle the darkest."],
+           "“The darkest was in the longest time.”", [_TM]),
+        _S(["Put a teddy on today on the week strip.", "Move it 1 day on: tomorrow. Say what you will do."], ["Point to tomorrow on the week strip.", "Draw what you will do."],
+           "“Tomorrow is the day after today. Tomorrow I will ___.”", [_WK]),
+    ],
+    "exit": [
+        _S(["Turn the sand timer. Clap and drop a cube in a pot for each clap.", "Move a teddy 1 day back on the week strip: yesterday."], ["Count the cubes.", "Point 1 day back: yesterday."],
+           "“In 30 seconds I can do ___ claps. Yesterday I ___.”", [_TM, _WK]),
+    ],
+})
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we find the next number.", steps=["Say: 6, 7, 8.", "What comes next?", "Say or write: 9."],
+        point="When we count, each number is 1 more. After 8 comes 9.", ell="Frame: “After 8 comes 9.”", tier2="Count along a number track with a finger.",
+        watch="Saying 7. Response: “Count with me: 6, 7, 8 ...”", tools=[{"k": "numbertrack", "from": 5, "to": 10, "hide": [9], "marker": 8}],
+        support=_S(["Build towers of 6, 7, 8 cubes.", "Build the next tower: 1 more cube. It has 9."], ["Point to each number as you say it.", "The next one is 1 more: 9."],
+                   "“1 more than 8 is 9.”", [{"k": "numbertrack", "from": 5, "to": 10, "hide": [9], "marker": 8}])),
+    _gd(intro="In this box we find the longer pencil.", steps=["Look at the 2 pencils.", "Check the ends line up.", "Circle the one that goes further."],
+        point="Line up the ends. The longer one goes further.", ell="Frame: “The green pencil is longer.”", tier2="Lay 2 real pencils side by side.",
+        watch="Circling the orange pencil. Response: “Line up the ends. Which goes further?”",
+        tools=[{"k": "unitmeasure", "mode": "length", "items": [{"name": "green pencil", "len": 8, "color": "green"}, {"name": "orange pencil", "len": 5, "color": "orange"}]}],
+        support=_S(["Lay 2 real pencils side by side, ends together.", "Run a finger to the end of each."], ["Point to where the ends start.", "Circle the one that goes further."],
+                   "“Ends together. This one goes further, so it is longer.”",
+                   [{"k": "unitmeasure", "mode": "length", "items": [{"name": "green pencil", "len": 8, "color": "green"}, {"name": "orange pencil", "len": 5, "color": "orange"}]}])),
+    _gd(intro="In this box we find what comes next.", steps=["Read: apple, banana, apple, banana, apple.", "Say what comes next.", "Circle the banana."],
+        point="A pattern repeats: apple, banana, again and again. After apple comes banana.", ell="Frame: “Next is banana.”", tier2="Lay out real fruit.",
+        watch="Circling the apple. Response: “Read it with me: apple, banana, apple, banana, apple ... ?”", tools=[{"k": "patternmaker", "pattern": "AB", "items": "objects", "repeats": 2, "blanks": 2}],
+        support=_S(["Lay out real apples and bananas in the pattern.", "Say it. Add the next fruit."], ["Point and say each fruit.", "Circle the next one: banana."],
+                   "“After apple comes banana.”", [{"k": "patternmaker", "pattern": "AB", "items": "objects", "repeats": 2, "blanks": 2}])),
+    _gd(intro="In this box we count 5 balls and 1 more.", steps=["Count the balls: 1 to 5.", "1 more: 6.", "Circle 6."],
+        point="1 more is the next number when we count: after 5 comes 6.", ell="Frame: “5 and 1 more is 6.”", tier2="Use 6 real balls or counters.",
+        watch="Circling 5. Response: “Count the dashed ball too.”", tools=[{"k": "tenframe", "count": 5, "count2": 1}, {"k": "numbertrack", "from": 1, "to": 10, "marker": 5}],
+        support=_S(["Put 5 counters down. Add 1 more.", "Count them all: 1 to 6."], ["Point to each ball, the dashed one too.", "Circle the number you said last."],
+                   "“1 more than 5 is 6: the next number.”", [{"k": "tenframe", "count": 5, "count2": 1}, {"k": "numbertrack", "from": 1, "to": 10, "marker": 5}])),
+]

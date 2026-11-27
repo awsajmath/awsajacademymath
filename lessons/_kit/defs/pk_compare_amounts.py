@@ -182,3 +182,93 @@ for p, g in zip(L["exit"], [
 from defs import _pk_w4 as w
 _E = L["warm4"]
 w.w4(L, [w.color("ball", "red", ["blue", "yellow"], 2), w.dots(2), _E[0], _E[1]])
+
+
+# ---- qw7 (26 Nov additions): intro + pre-loaded tools + Visual / concrete support card on every problem; warm4_guides
+from lessons import _gd as _gd26
+
+
+def _S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _add26(L, cards):
+    """cards: {section: [(intro, tools, support), ...]}; adds an intro and tools at the top (if the note has none) and the card."""
+    for sec, lst in cards.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, (intro, tools, sup) in zip(L[sec], lst):
+            g = str(p.get("guide", ""))
+            head = _gd26(intro=intro if "<h4>Introduce</h4>" not in g else None,
+                         tools=tools if "gtools" not in g.split("gsupport")[0] else None)
+            p["guide"] = head + g + _gd26(support=sup)
+
+
+CMP = lambda a, b: {"k": "compare", "a": a, "b": b}
+OB = lambda *its: {"k": "objects", "items": [dict(kind=k, n=n, **({"color": c} if c else {})) for k, n, c in its]}
+
+
+_add26(L, {
+    "prereq": [
+        (None, None, _S(["Put 3 real balls in a line.", "Touch each one and count: 1, 2, 3."], ["Point to each ball in the picture.", "The last number is how many: 3."],
+                        "“One number for each ball. The last number tells how many.”", [OB(("ball", 3, None)), {"k": "fingers", "n": 3}])),
+        ("In this problem we sort socks into 2 groups.", [OB(("sock", 2, "red"), ("sock", 2, "yellow"))],
+         _S(["Put 2 red and 2 yellow socks in a pile.", "Put the red socks in one hoop, the yellow socks in the other."], ["Color a circle round each red sock.", "Color a different circle round each yellow sock."],
+            "“Things that are the same go together: red with red, yellow with yellow.”", [OB(("sock", 2, "red"), ("sock", 2, "yellow"))])),
+    ],
+    "ido": [
+        (None, None, _S(["Put 6 red socks in one pile and 2 yellow socks in another.", "Look: one pile is big, one is small."], ["Line them up: 6 red dots, 2 yellow dots under them.", "4 red dots have no partner."],
+                        "“There are more red socks. There are fewer yellow socks.”", [OB(("sock", 6, "red"), ("sock", 2, "yellow")), CMP(6, 2)])),
+        (None, None, _S(["Put 4 balls in a line.", "Put 6 beanbags (or cubes) under them, one under one.", "2 beanbags have no ball."], ["Draw 4 dots, then 6 dots under them.", "Join them. Ring the 2 with no partner."],
+                        "“The beanbags have some left over, so there are more beanbags.”", [OB(("ball", 4, None), ("cube", 6, "green")), CMP(4, 6)])),
+    ],
+    "wedo": [
+        (None, None, _S(["Put 3 big oranges (or big counters) in a line.", "Put 5 strawberries (small counters) under them, one under one.", "2 strawberries have no partner."],
+                        ["Draw 3 big circles and 5 small circles under them.", "Join them. Ring the ones with no partner."], "“Big does not mean more. The strawberries have some left over: more.”",
+                        [OB(("apple", 3, "orange"), ("apple", 5, "red")), CMP(3, 5)])),
+        (None, None, _S(["Put 4 acorns in a line and 4 leaves under them.", "Each acorn has a leaf. None left over."], ["Draw 4 dots and 4 dots under them.", "Join each pair. No dot is left."],
+                        "“No more, no fewer: the same amount.”", [OB(("leaf", 4, "green"), ("cube", 4, "brown")), CMP(4, 4)])),
+        (None, None, _S(["Line up 5 blue cubes.", "Line up 2 red cubes under them.", "3 blue cubes have no partner."], ["Draw 5 dots and 2 dots under them.", "Join them. Ring the 3 left over."],
+                        "“The blue set has some left over, so it has more.”", [OB(("cube", 5, "blue"), ("cube", 2, "red")), CMP(5, 2)])),
+        (None, None, _S(["Put 4 cups in a line.", "Put a spoon under each: 3 spoons.", "1 cup has no spoon. Add 1 spoon."], ["Draw 4 cups and 3 spoons.", "Join them. Draw 1 more spoon."],
+                        "“Now every cup has a spoon. The sets are the same.”", [OB(("cup", 4, "blue"), ("spoon", 3, None)), CMP(4, 3)])),
+    ],
+    "youdo": [
+        (None, None, _S(["Build the 2 sets with counters: 3 and 6.", "Line them up, one under one.", "3 counters have no partner."], ["Join each top apple to an apple below.", "Ring the set with some left over."],
+                        "“6 apples have some left over: more.”", [OB(("apple", 3, "red"), ("apple", 6, "red")), CMP(3, 6)])),
+        (None, None, _S(["Build the 2 sets with counters: 1 and 4.", "Line them up, one under one.", "The set of 1 runs out first."], ["Join the fish to a fish below.", "Circle the set that runs out first."],
+                        "“1 fish is fewer than 4 fish.”", [OB(("fish", 1, "blue"), ("fish", 4, "orange")), CMP(1, 4)])),
+        (None, None, _S(["Put 4 cups in a line and 2 spoons under them.", "Put each spoon by a cup.", "2 cups have no spoon."], ["Draw a line from each spoon to a cup.", "Circle the mugs."],
+                        "“2 mugs have no spoon, so there are more mugs.”", [OB(("cup", 4, "red"), ("spoon", 2, None)), CMP(4, 2)])),
+        (None, None, _S(["Put 3 balls in a line.", "Put 1 counter under each ball.", "Draw 1 ball for each counter."], ["Touch a ball, draw a ball.", "Join them: none left over."],
+                        "“One for each: the same amount.”", [OB(("ball", 3, None)), CMP(3, "?")])),
+    ],
+    "exit": [
+        (None, None, _S(["Build 5 and 2 with counters.", "Line them up, one under one.", "Point to the set with more, then fewer."], ["Join each blue duck to a yellow duck.", "3 yellow ducks have no partner."],
+                        "“5 ducks: more. 2 ducks: fewer.”", [OB(("cube", 5, "yellow"), ("cube", 2, "blue")), CMP(5, 2)])),
+    ],
+})
+
+L["warm4_guides"] = [
+    _gd26(intro="In this box we find the red ball.", steps=["Look at the 3 balls.", "Say each color.", "Circle the red ball."],
+          point="We look at the color to find the red one.", ell="Point and say each color: blue, yellow, red.", tier2="Hold up red, blue and yellow cubes.",
+          watch="Circling the yellow ball. Response: “Is it red?”", tools=[OB(("ball", 1, "blue"), ("ball", 1, "yellow"), ("ball", 1, "red"))],
+          support=_S(["Put a red, a blue and a yellow ball on the table.", "Pick up the red one."], ["Point to each ball and say its color.", "Circle the red one."],
+                     "“This ball is red.”", [OB(("ball", 1, "blue"), ("ball", 1, "yellow"), ("ball", 1, "red"))])),
+    _gd26(intro="In this box we count the dots.", steps=["Touch each dot.", "Count: 1, 2.", "There are 2."],
+          point="One number for each dot. The last number tells how many: 2.", ell="Frame: “There are 2 dots.”", tier2="Put a counter on each dot.",
+          watch="Saying 3. Response: “Touch each dot once.”", tools=[{"k": "dice", "n": 1, "value": 2}],
+          support=_S(["Put 2 counters on the dots.", "Count them: 1, 2."], ["Draw 2 dots.", "Tick each one as you count."], "“The last number tells how many: 2.”",
+                     [{"k": "dotcards", "n": 2}, {"k": "fingers", "n": 2}])),
+    _gd26(intro="In this box we find the odd one out.", steps=["Look at the 4 pictures.", "3 are cats. 1 is not.", "Circle the fish."],
+          point="The odd one out is not the same as the others: 3 cats and 1 fish.", ell="Frame: “The fish is the odd one out.”", tier2="Put 3 toy cats and 1 toy fish on the table.",
+          watch="Circling a cat. Response: “Is it the same as the others?”", tools=[OB(("teddy", 3, "brown"), ("fish", 1, "blue"))],
+          support=_S(["Put 3 teddies and 1 fish on the table.", "Move the ones that are the same together.", "The one left is the odd one out."], ["Ring the 3 cats.", "Circle the one not in the ring."],
+                     "“3 are the same. The fish is different.”", [OB(("teddy", 3, "brown"), ("fish", 1, "blue"))])),
+    _gd26(intro="In this box we find all the leaves.", steps=["Look at each picture.", "Find each leaf.", "Circle both leaves."],
+          point="We sort: leaves go together. There are 2 leaves.", ell="Frame: “This is a leaf.”", tier2="Hold a real leaf to compare.",
+          watch="Circling the stone or acorn. Response: “Is it a leaf?”", tools=[OB(("leaf", 2, "green"), ("ball", 1, "brown"))],
+          support=_S(["Put 2 leaves, a stone and an acorn on the table.", "Put the leaves in a hoop."], ["Point to each picture: leaf or not?", "Circle the 2 leaves."],
+                     "“Leaves go together. There are 2 leaves.”", [OB(("leaf", 2, "green"), ("ball", 1, "brown"))])),
+]

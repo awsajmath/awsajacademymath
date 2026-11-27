@@ -208,3 +208,87 @@ for p, g in zip(L["exit"], [
 from defs import _pk_w4 as w
 _E = L["warm4"]
 w.w4(L, [w.dots(5), _E[0], _E[1], w.full("cup", "full", when="last term")])
+
+
+# ---- qw7 (26 Nov additions): intro + pre-loaded tools + Visual / concrete support card on every problem; warm4_guides
+from lessons import _gd as _gd26
+
+
+def _S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _add26(L, cards):
+    """cards: {section: [(tools, support), ...]}; adds tools at the top (if the note has none) and the support card."""
+    for sec, lst in cards.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, (tools, sup) in zip(L[sec], lst):
+            g = str(p.get("guide", ""))
+            head = _gd26(tools=tools) if tools and "gtools" not in g else ""
+            p["guide"] = head + g + _gd26(support=sup)
+
+
+PW = lambda whole, *parts, **k: {"k": "partwhole", "whole": whole, "parts": list(parts), **k}
+DC = lambda *parts: {"k": "dotcards", "n": sum(parts), "layout": "line", "parts": list(parts)}
+HOOP = lambda a, b, w: _S([f"Put {w} counters on the table.", f"Move {a} into one hoop and {b} into the other.", f"Count all: {w}."],
+                          [f"Draw {a} dots and {b} dots.", "Draw a loop round each group."], f"“The whole is {w}. {a} is a part and {b} is a part.”", [PW(w, a, b), DC(a, b)])
+_add26(L, {
+    "prereq": [
+        (None, _S(["Flash a plate with 3 dots.", "Children show 3 fingers. Then check: touch and count."], ["Draw the 3 dots.", "Join them: a triangle shape is 3."],
+                  "“3 dots make a triangle shape. I can see 3.”", [{"k": "dotcards", "n": 3, "flash": 1.5}, {"k": "fingers", "n": 3}])),
+        (None, _S(["Put a counter on each apple.", "Count: 1 to 5."], ["Draw 5 dots.", "Tick each dot as you count."], "“The last number is how many: 5.”",
+                  [{"k": "counters", "n": 5, "color": "red"}, {"k": "tenframe", "count": 5, "frames": 1}])),
+    ],
+    "ido": [
+        (None, HOOP(2, 3, 5)),
+        (None, HOOP(1, 3, 4)),
+    ],
+    "wedo": [
+        (None, _S(["Throw 5 bean bags at a bucket.", "Make a pile of the ones in (3) and the ones out (2).", "Count all: 5."], ["Draw the bucket with 3 dots in it and 2 dots outside.", "Loop each part."],
+                  "“3 in and 2 out. The whole is still 5.”", [PW(5, 3, 2), DC(3, 2)])),
+        (None, _S(["Shake 5 two-color counters in a cup and drop them.", "Put the red in one line (4) and the yellow in another (1)."], ["Color 4 dots red and 1 dot yellow.", "Count all: 5."],
+                  "“4 is a part and 1 is a part. The whole is 5.”", [{"k": "counters", "n": 5, "color": "red"}, PW(5, 4, 1), DC(4, 1)])),
+        (None, _S(["Put 5 counters out.", "Make 3 groups: 2, 2 and 1.", "Count all: 5."], ["Draw 5 dots.", "Loop 2, loop 2, loop 1."],
+                  "“2, 2 and 1 are the parts. The whole is 5.”", [PW(5, 2, 2, 1)])),
+        (None, _S(["Put 4 dates on one plate and none on the other.", "Count each plate: 4 and 0."], ["Draw 2 plates: 4 dots and no dots.", "Write 4 and 0."],
+                  "“4 is a part and 0 is a part. The whole is 4.”", [PW(4, 4, 0), {"k": "tenframe", "count": 4, "frames": 1}])),
+    ],
+    "youdo": [
+        (None, _S(["Put 1 counter and 2 counters in 2 hoops.", "Count all: 1, 2, 3."], ["Draw 1 dot and 2 dots.", "Count all the dots: 3."],
+                  "“1 and 2 make the whole: 3.”", [PW(3, 1, 2), DC(1, 2)])),
+        (None, HOOP(2, 2, 4)),
+        (None, _S(["Put 1 red and 4 yellow counters in a line.", "Count the red: 1. Count the yellow: 4. Count all: 5."], ["Color 1 circle red.", "Color 4 circles yellow."],
+                  "“1 is a part and 4 is a part. The whole is 5.”", [PW(5, 1, 4), DC(1, 4)])),
+        (None, _S(["Put 1 counter on a five frame.", "Add counters until it is full: 4 more.", "Count the new ones: 4."], ["Draw 1 date.", "Draw dates and count on: 2, 3, 4, 5. Stop at 5."],
+                  "“1 is a part. The other part is 4. The whole is 5.”", [PW(5, 1, "?", answers=[4]), {"k": "tenframe", "count": 1, "frames": 1}])),
+    ],
+    "exit": [
+        (None, _S(["Give the child 5 counters and 2 hoops.", "Move some into each hoop. Count each part.", "Move them again: still 5."], ["Draw 5 dots.", "Loop 2 parts."],
+                  "“The whole is 5. ___ is a part and ___ is a part.”", [PW(5, 3, 2), {"k": "counters", "n": 5, "color": "red"}])),
+    ],
+})
+
+L["warm4_guides"] = [
+    _gd26(intro="In this box we count the dots.", steps=["Touch each dot.", "Count: 1 to 5.", "Say 5."],
+          point="5 dots on a dice: 4 corners and 1 in the middle. The last number is how many.", ell="Frame: “There are 5 dots.”", tier2="Put a counter on each dot.",
+          watch="Counting a dot twice. Response: “Touch each dot once.”", tools=[{"k": "dice", "n": 1, "value": 5}],
+          support=_S(["Put a counter on each dot.", "Count: 1 to 5."], ["Draw 5 dots like a dice.", "Tick each dot as you count."],
+                     "“4 corners and 1 in the middle: 5.”", [{"k": "dotcards", "n": 5}, {"k": "fingers", "n": 5}])),
+    _gd26(intro="In this box we find 0.", steps=["Look at the 3 number cards.", "Find 0: none.", "Circle it."],
+          point="0 means none: nothing is there.", ell="Frame: “This is 0. Zero means none.”", tier2="Show an empty plate: 0.",
+          watch="Circling 1. Response: “1 is one thing. 0 is nothing.”", tools=[{"k": "numcards", "from": 0, "to": 3}],
+          support=_S(["Put 3 counters on a plate. Take them all away.", "Now there are 0."], ["Draw an empty plate.", "Write 0 under it."],
+                     "“None left: 0.”", [{"k": "numcards", "from": 0, "to": 3}, {"k": "tenframe", "count": 0, "frames": 1}])),
+    _gd26(intro="In this box we find the rectangle.", steps=["Look at the 3 shapes.", "Find 4 sides: 2 long and 2 short.", "Circle the rectangle."],
+          point="A rectangle has 4 straight sides: 2 long and 2 short. A square has 4 sides the same.", ell="Frame: “This is a rectangle.”", tier2="Trace each shape with a finger.",
+          watch="Circling the square. Response: “Are all the sides the same? A rectangle has 2 long sides.”", tools=[{"k": "shapes2d", "shapes": ["square", "rectangle", "circle"], "hideNames": True}],
+          support=_S(["Hold a square, a rectangle and a circle tile.", "Run a finger along the sides: long, short, long, short."], ["Draw a rectangle.", "Color the 2 long sides."],
+                     "“2 long sides and 2 short sides: a rectangle.”", [{"k": "shapes2d", "shapes": ["square", "rectangle", "circle"], "show": ["sides"]}])),
+    _gd26(intro="In this box we find the full cup.", steps=["Look at the 2 cups.", "Find the cup with water to the top.", "Circle it."],
+          point="Full means it cannot hold any more: the water is at the top.", ell="Frame: “This cup is full.”", tier2="Show a real full cup and an empty cup.",
+          watch="Circling the empty cup. Response: “Is the water at the top?”", tools=[{"k": "jug", "scale": False, "jugs": [1, 0]}],
+          support=_S(["Fill a real cup to the top.", "Pour it out: now it is empty."], ["Draw 2 cups.", "Color water to the top of one: full."],
+                     "“Full: the water is at the top.”", [{"k": "jug", "scale": False, "jugs": [1, 0]}])),
+]

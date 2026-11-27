@@ -6,11 +6,18 @@ towers as tall as animals, measure with crates or paperclips) and its Guide D te
 from lessons import _gd
 from defs._pk_b5 import (V, finish, shapes, heights, choose, side, stack, line_of, numcards, frame, BRN, RED, BLU, GRN, YEL, PNK, PUR, ORG, LBLU, _w)
 
-TOWERS = lambda *ns: {"k": "barmodel", "mode": "compare", "bars": [{"label": l, "value": v} for l, v in ns], "unit": "cubes"}
+_TC = ["red", "blue", "green", "orange", "purple", "yellow", "pink"]
+
+
+def TOWERS(*ns):
+    """cube towers (Measure with units, height), one per thing, as many cubes tall as given (a "?" height is left for the child)."""
+    its = [(l, v) for l, v in ns if v != "?"]
+    return {"k": "unitmeasure", "mode": "height", "unit": "cubes", "units": True,
+            "items": [{"name": l + " tower" if l in _TC else l, "len": v, "color": l if l in _TC else _TC[i % len(_TC)]} for i, (l, v) in enumerate(its)]}
 
 L = dict(
     id="PK_Compare_height", warm_h=30, check_h=46,
-    tools=["cube", "barmodel", "counters"],
+    tools=["cube", "unitmeasure", "counters"],
     grade="PK4",
     title="Compare height",
     ican="I can say which is taller and which is shorter.",
@@ -21,8 +28,8 @@ L = dict(
     warm4=[
         dict(q=f'<p>Circle the shape with <b>4 sides</b>.</p>{V(shapes(["circle", "square", "triangle"], s=62, gap=14))}',
              a="the square (middle)", slide="Circle the shape with 4 sides.", strand="Shapes", when="last term"),
-        dict(q=f'<p>Count all the fruit. Circle the number.</p>{V(stack(side(line_of("apple", 4, s=34, gap=6), line_of("pear", 3, s=34, gap=6), gap=28), numcards([6, 7, 8], w=56, h=66, fs=44, gap=20, write=False), gap=18))}',
-             a="7", slide="Count 4 apples and 3 pears. Circle the number.", strand="Add 2 groups", when="last week"),
+        dict(q=f'<p>Count all the fruit. Circle the number.</p>{V(stack(side(line_of("apple", 3, s=34, gap=6), line_of("pear", 2, s=34, gap=6), gap=28), numcards([4, 5, 6], w=56, h=66, fs=44, gap=20, write=False), gap=18))}',
+             a="5", slide="Count 3 apples and 2 pears. Circle the number.", strand="Add 2 groups", when="last week"),
     ],
     prereq=[
         dict(q=f'<p>Circle the <b>tall</b> tower.</p>{V(heights([("tower", 1, RED), ("tower", 3, BLU)], gap=60))}',
@@ -117,7 +124,7 @@ L["warm_guide"] = _gd(intro="We look back at shapes and adding 2 groups.", point
 for p, g in zip(L["prereq"], [
     _gd(intro="Which tower is tall?",
         steps=["Look from the bottom to the top.", "Find the tower that reaches up high.", "Circle it."],
-        tools=[TOWERS(("red", 2), ("blue", 6))],
+        tools=[TOWERS(("red", 1), ("blue", 3))],
         point="Tall reaches up high. Stand the towers on the same floor and look at the tops.", say="“Which tower is tall? How do you know?”", ell="Stretch up: “tall”.", tier2="Two real towers.",
         watch="Circling the short tower. Response: “Look at the tops. Which one reaches up high?”"),
     _gd(intro="Which flower is short?",
@@ -208,3 +215,91 @@ for p, g in zip(L["exit"], [
 from defs import _pk_w4 as w
 _E = L["warm4"]
 w.w4(L, [w.nextnum([5, 6, 7]), _E[0], w.heavy("feather", "brick", "right", when="last term"), _E[1]])
+
+
+# ---- qw7 (26 Nov additions): intro + pre-loaded tools + Visual / concrete support card on every problem; warm4_guides
+from lessons import _gd as _gd26
+
+
+def _S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _add26(L, cards):
+    """cards: {section: [(tools, support), ...]}; adds tools at the top (if the note has none) and the support card."""
+    for sec, lst in cards.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, (tools, sup) in zip(L[sec], lst):
+            g = str(p.get("guide", ""))
+            head = _gd26(tools=tools) if tools and "gtools" not in g else ""
+            p["guide"] = head + g + _gd26(support=sup)
+
+
+BOOK = "Lay a book flat across the tops."
+_add26(L, {
+    "prereq": [
+        (None, _S(["Build a tower of 1 cube and a tower of 3 cubes.", "Stand them on the table. Look at the tops."], ["Draw a line along the table.", "Point to the top that is higher: blue."],
+                  "“Tall reaches up high. The blue tower is tall.”", [TOWERS(("red", 1), ("blue", 3))])),
+        (None, _S(["Stand 2 real or paper flowers on the table.", "Hold a hand at each top. Find the lower hand."], ["Draw 2 lines from the ground to the tops.", "Circle the short line."],
+                  "“Short does not reach up high. The pink flower is short.”", [TOWERS(("yellow", 8), ("pink", 3))])),
+    ],
+    "ido": [
+        (None, _S(["Build a tower for the giraffe (10 cubes) and the cat (3 cubes).", "Stand them on the same table.", "Run a finger up each one."],
+                  ["Draw a line under both: the ground.", "Draw a dot at each top. The higher dot is taller."], "“Same ground. The giraffe reaches higher: it is taller.”",
+                  [TOWERS(("giraffe", 10), ("cat", 3))])),
+        (None, _S(["Build towers of 3, 7 and 5 cubes.", "Stand them on the same line.", BOOK, "The highest book: the green tower."],
+                  ["Draw a line across the highest top.", "Point to the tower that touches it."], "“The green tower reaches up highest. It is the tallest.”",
+                  [TOWERS(("purple", 3), ("green", 7), ("orange", 5))])),
+    ],
+    "wedo": [
+        (None, _S(["2 children stand back to back on the same floor.", "Lay a book flat on the taller head."], ["Draw 2 towers: 10 cubes and 5 cubes.", "Point to the taller tower."],
+                  "“Ms Noor's head is higher. Ms Noor is taller. Omar is shorter.”", [TOWERS(("Ms Noor", 10), ("Omar", 5))])),
+        (None, _S(["Build a tree tower (9 cubes) and a building tower (6 cubes).", "Look at the tops. Find the lower top."], ["Draw a line at each top.", "Circle the lower line: the building."],
+                  "“The building does not reach as high. It is shorter.”", [TOWERS(("palm tree", 9), ("building", 6))])),
+        (None, _S(["Build towers of 7, 5 and 9 cubes for the 3 children.", "Order them: 5, 7, 9.", "Shortest first, tallest last."],
+                  ["Draw the 3 towers in order.", "Label the shortest and the tallest."], "“Pink is the shortest. Green is the tallest.”",
+                  [TOWERS(("blue", 7), ("pink", 5), ("green", 9))])),
+        (None, _S(["Stand a real bottle next to a cube tower.", "Add cubes until the tops are level.", "Count the cubes: 4."], ["Draw the bottle and 4 cubes beside it.", "Count the cubes from the bottom."],
+                  "“The tower and the bottle are level. The bottle is 4 cubes tall.”", [TOWERS(("bottle", 4), ("tower", 4)), {"k": "counters", "n": 4, "color": "red"}])),
+    ],
+    "youdo": [
+        (None, _S(["Build a tower for the child (5 cubes) and the tree (9 cubes).", "Look at the tops."], ["Draw a dot at each top.", "Circle the higher dot: the tree."],
+                  "“The tree reaches up higher. The tree is taller.”", [TOWERS(("child", 5), ("tree", 9))])),
+        (None, _S(["Build towers of 6 and 3 cubes.", BOOK, "The lower book: the blue tower."], ["Draw a line at each top.", "Circle the lower line."],
+                  "“3 cubes does not reach as high as 6. Blue is shorter.”", [TOWERS(("red", 6), ("blue", 3))])),
+        (None, _S(["Build towers of 5, 9 and 7 cubes for the flowers.", BOOK, "The highest book: the yellow flower."], ["Draw a line across the highest top.", "Circle the flower that touches it."],
+                  "“The yellow flower reaches up highest. It is the tallest.”", [TOWERS(("pink", 5), ("yellow", 9), ("purple", 7))])),
+        (None, _S(["Build the orange tower: 6 cubes.", "Build your tower next to it. Stop before 6: for example 3 cubes."], ["Draw your tower from the ground.", "Stop below the orange top."],
+                  "“Start on the ground. Stop lower. Your tower is shorter.”", [TOWERS(("orange", 6), ("my tower", 3))])),
+    ],
+    "exit": [
+        (None, _S(["2 children stand back to back.", BOOK.replace("tops", "taller head")], ["Draw 2 towers: 6 cubes and 9 cubes.", "Point to the taller tower: the girl."],
+                  "“The girl's head is higher. The girl is taller. The boy is shorter.”", [TOWERS(("boy", 6), ("girl", 9))])),
+    ],
+})
+
+L["warm4_guides"] = [
+    _gd26(intro="In this box we find the next number.", steps=["Say the numbers: 5, 6, 7.", "Say the next one: 8.", "Write or point to 8."],
+          point="Counting on: the next number is 1 more. After 7 comes 8.", ell="Frame: “After 7 comes 8.”", tier2="Step along a floor number track: 5, 6, 7, 8.",
+          watch="Saying 6 or 9. Response: “Say it with me: 5, 6, 7 ... 8.”", tools=[{"k": "numbertrack", "from": 1, "to": 10, "marker": 7, "hide": [8]}],
+          support=_S(["Stand on 5 on a floor track.", "Step on: 6, 7, 8."], ["Point to 5, 6, 7 on the track.", "Step 1 box along: 8."],
+                     "“After 7 comes 8: 1 more.”", [{"k": "numbertrack", "from": 1, "to": 10, "marker": 7, "hide": [8]}, {"k": "fingers", "n": 7}])),
+    _gd26(intro="In this box we find the shape with 4 sides.", steps=["Look at the 3 shapes.", "Count the sides of each.", "Circle the square."],
+          point="A square has 4 straight sides and 4 corners.", ell="Frame: “The square has 4 sides.”", tier2="Trace each shape with a finger.",
+          watch="Circling the triangle. Response: “Count the sides: 3 or 4?”", tools=[{"k": "shapes2d", "shapes": ["circle", "square", "triangle"], "show": ["sides"]}],
+          support=_S(["Hold a circle, a square and a triangle tile.", "Run a finger along each side and count."], ["Draw a square.", "Number its 4 sides."],
+                     "“4 straight sides: a square.”", [{"k": "shapes2d", "shapes": ["circle", "square", "triangle"], "show": ["sides"]}])),
+    _gd26(intro="In this box we find the heavier one.", steps=["Look at the balance.", "Find the side that is down.", "Circle the brick."],
+          point="The heavier one pushes its side of the balance down.", ell="Frame: “The brick is heavier.” Push a hand down for “heavier”.",
+          tier2="Hold a feather in one hand and a brick in the other.", watch="Circling the side that is up. Response: “Heavy goes down.”",
+          tools=[{"k": "scale", "mode": "balance", "left": ["leaf"], "right": ["cube", "cube", "cube"]}],
+          support=_S(["Put a feather and a brick on a balance.", "Watch which side goes down: the brick."], ["Point to the low side of the balance.", "Circle what is on it."],
+                     "“The heavier side goes down.”", [{"k": "scale", "mode": "balance", "left": ["leaf"], "right": ["cube", "cube", "cube"]}])),
+    _gd26(intro="In this box we count all the fruit.", steps=["Count the apples: 1, 2, 3.", "Count on the pears: 4, 5.", "Circle 5."],
+          point="Count all the fruit: one number for each one. The last number is how many: 5.", ell="Frame: “There are 5 fruits.”", tier2="Put a counter on each fruit.",
+          watch="Counting only the apples. Response: “Count the pears too.”", tools=[{"k": "dotcards", "n": 5, "layout": "line", "parts": [3, 2]}],
+          support=_S(["Put 3 red counters and 2 yellow counters in a line.", "Count them all: 1, 2, 3, 4, 5."], ["Draw 3 dots and 2 dots.", "Count all the dots: 5."],
+                     "“3 apples and 2 pears: 5 fruits.”", [{"k": "dotcards", "n": 5, "parts": [3, 2]}, {"k": "counters", "n": 5, "color": "red"}])),
+]

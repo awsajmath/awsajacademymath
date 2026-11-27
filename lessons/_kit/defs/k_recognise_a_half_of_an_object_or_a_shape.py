@@ -348,7 +348,7 @@ for p, g in zip(L["prereq"], [
         tier2="Cut 2 paper pieces and lay one on top of the other.", watch="Saying yes because there are 2 parts. Response: “Is one part bigger?”",
         stuck="Gate: if same size is shaky, run the TA pre-teach (apple and doughnut) first."),
     _gd(intro="In this problem we find the whole cookie.",
-        steps=["Look at both cookies.", "Which one is all of it?", "Circle the whole cookie."], tools=[{"k": "counters"}],
+        steps=["Look at both cookies.", "Which one is all of it?", "Circle the whole cookie."], tools=[tool("circle"), {"k": "fractionbar", "den": 2, "shaded": 2}],
         point="The whole is all of it. A part is only some of it.", say="“Show me the whole. Show me a part.”", ell="Gesture: arms in a big circle for “whole”.",
         tier2="Use a real cookie or paper circle; break off a part.", watch="Circling the part. Response: “Is it all of the cookie?”"),
 ]): p["guide"] = g
@@ -421,7 +421,7 @@ for p, g in zip(L["youdo"], [
         tell="“Fold in your head. Do the parts match?”", watch="Circling A. Response: “Is the small top part the same size as the rest?”"),
     _gd(intro="In this problem we check if half of the shape is shaded.",
         steps=["1. Count the shaded parts: 2.", "2. Count the white parts: 2.", "3. Move the shaded parts together in your head.", "4. Same size: circle yes."],
-        tools=[{"k": "grid"}],
+        tools=[{"k": "fractionbar", "den": 4, "shaded": 2}, tool("rectangle")],
         point="★★★ The shaded parts do not touch, but together they are the same size as the white part.", ell="Frame: “Yes. The shaded part is the same size as the white part.”",
         tier2="Cut the 4 strips out of paper and move them.", tell="“The shaded parts can be apart.”",
         watch="Saying no because the shaded parts are apart. Response: “Move them together. Are they the same as the white part?”",
@@ -442,3 +442,94 @@ for p, g in zip(L["exit"], [
         point="A corner to corner cut makes a half.", reveals="Yes, equal. Accepts a slant cut and gives the reason “equal”.", ell="Read the task aloud once.",
         tier2="Read aloud; no other help.", watch="Circling no because of the slant line. Note it for tomorrow."),
 ]): p["guide"] = g
+
+
+# ---- 26 Nov (qw7): Visual / concrete support card on every problem, warm-up teacher wording and tools
+def S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def add_support(L, cards):
+    for sec, lst in cards.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, s in zip(L[sec], lst):
+            p["guide"] = str(p["guide"]) + _gd(support=s)
+
+
+HALF = {"k": "fractionbar", "den": 2, "shaded": 1, "labelParts": False}
+NOTH = {"k": "fractionbar", "den": 2}
+
+
+def CHK(what, n_ok, say, tools):
+    """cut paper copies, lay one part on the other to check."""
+    return S([f"Cut out paper copies of the {what}.", "Cut each one on its line.", f"Lay one part on the other. {n_ok}"],
+             [f"Draw the {what}.", "Color one part red and one part blue.", "Ring the ones where the parts are the same size."], say, tools)
+
+
+add_support(L, {
+    "prereq": [
+        S(["Fold a paper rectangle once. Open it.", "Touch each part: 1, 2."], ["Draw the rectangle and its line.", "Write 1 and 2 in the parts."], "“1 line makes 2 parts.”", [tool("rectangle"), HALF]),
+        S(["Cut a paper square like the picture.", "Lay the small part on the big part.", "They do not match: not the same size."], ["Draw the square.", "Ring the bigger part."],
+          "“One part is bigger, so they are not the same size.”", [tool("square"), NOTH]),
+        S(["Hold a whole paper circle and a broken piece.", "Put the piece on the circle: it covers only some of it."], ["Draw a whole circle.", "Draw a piece. Ring the whole."],
+          "“The whole is all of it. A part is only some of it.”", [tool("circle"), {"k": "fractionbar", "den": 2, "shaded": 2}]),
+    ],
+    "ido": [
+        S(["Cut a real orange or a paper circle in the middle.", "Lay one part on the other: they match."], ["Draw the orange and its line.", "Color one half."],
+          "“2 equal parts. Each part is a half.”", [tool("circle"), HALF]),
+        S(["Cut a paper circle off the middle, like Tiny's cake.", "Lay one part on the other: they do not match."], ["Draw the cake.", "Ring the bigger part."],
+          "“2 parts that are not equal are not halves. Tiny is wrong.”", [tool("circle"), NOTH]),
+    ],
+    "wedo": [
+        CHK("2 oranges", "Only B matches.", "“B has 2 equal parts, so B is cut in half.”", [tool("circle"), HALF]),
+        S(["Fold one paper circle across. Fold another on a slant.", "Open each: the 2 parts match both times."], ["Draw 2 circles.", "Draw a line across one and a slant line in the other."],
+          "“Any line through the middle makes 2 equal parts. Both are right.”", [tool("circle"), HALF]),
+        CHK("3 shapes", "A and C match. B does not.", "“Fold on the line. If the parts match, they are halves.”", [tool("square"), tool("triangle"), HALF]),
+        S(["Cut a paper square like the picture.", "Lay the shaded part on the white part.", "It is smaller: not a half."], ["Draw the square.", "Ring the bigger part."],
+          "“The shaded part is smaller than the white part, so it is not half.”", [tool("square"), NOTH]),
+    ],
+    "youdo": [
+        CHK("2 cakes", "Only A matches.", "“A has 2 equal parts.”", [tool("circle"), HALF]),
+        CHK("2 chocolate bars", "Only B matches.", "“The line in the middle makes 2 equal parts: B.”", [tool("rectangle"), HALF]),
+        S(["Fold a paper square corner to corner.", "Cut on the fold.", "Lay one triangle on the other: they match."], ["Draw the square.", "Draw a line corner to corner. Color one half."],
+          "“A slant line can make 2 equal parts too.”", [tool("square"), HALF]),
+        CHK("3 circles", "B and C match. A does not.", "“Across or on a slant, equal parts are halves.”", [tool("circle"), HALF]),
+        CHK("3 squares", "A and C match. B does not.", "“A small corner is not a half. A and C are.”", [tool("square"), HALF]),
+        CHK("2 triangles", "Only B matches.", "“The line from the top to the middle of the bottom makes 2 equal parts.”", [tool("triangle"), HALF]),
+        S(["Cut a paper rectangle into the 4 strips.", "Put the 2 shaded strips together.", "Lay them on the 2 white strips: they match."], ["Draw the 4 strips.", "Draw the 2 shaded strips side by side, then the 2 white ones."],
+          "“The shaded strips together are the same size as the white strips: half.”", [{"k": "fractionbar", "den": 4, "shaded": 2}, HALF]),
+        S(["Cut a paper strip into 2 parts that are not equal.", "Lay one on the other: they do not match."], ["Draw the rectangle.", "Ring the bigger part."],
+          "“2 parts are halves only if they are equal. Tiny is wrong.”", [tool("rectangle"), NOTH]),
+    ],
+    "exit": [
+        CHK("2 circles", "Only B matches.", "“B has 2 equal parts.”", [tool("circle"), HALF]),
+        S(["Fold a paper square corner to corner.", "Lay one triangle on the other: they match."], ["Draw the square.", "Color one triangle."],
+          "“Corner to corner makes 2 equal parts: half is shaded.”", [tool("square"), HALF]),
+    ],
+})
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we add 5 and 3.", steps=["Show 5 fingers.", "Put up 3 more.", "Count all: 8."],
+        point="Adding puts 2 parts together: 5 and 3 make 8.", ell="Frame: “5 plus 3 is equal to 8.”", tier2="Count on from 5 with cubes.",
+        watch="Writing 2 (takes away). Response: “Plus means put together.”", tools=[{"k": "fingers", "n": 8}, {"k": "partwhole", "whole": 8, "parts": [5, 3]}],
+        support=S(["Put 5 red and 3 yellow counters on a ten frame.", "Count all: 8."], ["Draw 5 dots and 3 dots.", "Count all: 8."],
+                  "“5 and 3 more is 8.”", [{"k": "tenframe", "count": 8}, {"k": "partwhole", "whole": 8, "parts": [5, 3]}])),
+    _gd(intro="In this box we count counters.", steps=["Touch each counter once.", "Say one number for each.", "Write the last number: 9."],
+        point="The last number we say tells how many: 9. 1 more makes a full ten frame.", ell="Frame: “There are 9 counters.”", tier2="Put real counters on a ten frame.",
+        watch="Counting a counter twice. Response: “Touch each one once.”", tools=[{"k": "tenframe", "count": 9}],
+        support=S(["Put 9 counters on a ten frame.", "Move each one as you count: 1 to 9."], ["Draw a ten frame with 9 dots.", "1 square is empty: 9."],
+                  "“The last number tells how many: 9.”", [{"k": "tenframe", "count": 9}])),
+    _gd(intro="In this box we find the triangle.", steps=["Look at the 3 shapes.", "Find 3 straight sides.", "Circle the triangle."],
+        point="A triangle has 3 straight sides and 3 corners.", ell="Frame: “This is a triangle. It has 3 sides.”",
+        tier2="Trace each shape with a finger. Count the sides.", watch="Circling the square. Response: “Count the sides: 3 or 4?”",
+        tools=[{"k": "shapes2d", "shapes": ["circle", "square", "triangle"], "hideNames": True}],
+        support=S(["Hold a circle, a square and a triangle block.", "Run a finger round each. Count the sides."], ["Draw a triangle.", "Number its 3 sides."],
+                  "“3 sides, 3 corners: a triangle.”", [{"k": "shapes2d", "shapes": ["circle", "square", "triangle"], "show": ["sides"]}])),
+    _gd(intro="In this box we count in 10s.", steps=["Say 10, 20, 30.", "Say the next ten.", "Write 40."],
+        point="Counting in 10s adds 1 ten each time: 3 tens, then 4 tens.", ell="Frame: “10, 20, 30, 40.”", tier2="Count bundles of 10 straws.",
+        watch="Writing 31. Response: “We count in 10s, not 1s.”", tools=[{"k": "hundred", "multiples": 10, "window": [1, 50]}],
+        support=S(["Lay out bundles of 10 straws one at a time: 10, 20, 30.", "Add 1 more bundle: 40."], ["Point down the last column of the hundred square: 10, 20, 30.", "The next one: 40."],
+                  "“1 more ten each time: 40.”", [{"k": "bundles", "tens": 4, "ones": 0}, {"k": "hundred", "multiples": 10, "window": [1, 50]}])),
+]

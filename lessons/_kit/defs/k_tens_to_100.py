@@ -203,3 +203,98 @@ L["youdo"] = L["youdo"][:3] + [L["youdo"][5], L["youdo"][3], L["youdo"][4]] + L[
 
 # R7 (page cap: the last I Do is taught on the slides only)
 L["ido"][-1]["sheet"] = False
+
+# ---- 26 Nov: Visual / concrete support card on every problem, warm-up teacher wording and tools (QA qw7)
+def S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def add_support(L, cards):
+    for sec, lst in cards.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, s in zip(L[sec], lst):
+            p["guide"] = str(p["guide"]) + _gd(support=s)
+
+
+BU = lambda t, o=0: {"k": "bundles", "tens": t, "ones": o}
+H10 = lambda *shade: {"k": "hundred", "end": 100, "multiples": 10, **({"shade": list(shade)} if shade else {})}
+NL10 = lambda to, **k: {"k": "numberline", "from": 0, "to": to, "step": 10, "labels": "all", **k}
+
+
+def TENS(t, say, thing="bundles of 10 straws"):
+    """t tens: count the groups in tens."""
+    n = 10 * t
+    return S(["Put out " + str(t) + " " + thing + ".", "Touch each one and count in tens: " + ", ".join(str(10 * i) for i in range(1, t + 1)) + "."],
+             ["Draw " + str(t) + " long sticks, 1 for each ten.", "Write 10, 20 ... under them. The last one is " + str(n) + "."],
+             say, [BU(t), NL10(max(n, 50), jumps=[[10 * i, 10 * i + 10, ""] for i in range(t)])])
+
+
+import html as _html, json as _json
+# You Do ★ 3 (4 full ten frames) had 1 ten frame of 10 -> 4 tens as bundles; We Do 3 (table 60, 80, 90) only 6 tens -> 6, 8 and 9 tens
+for _p, _old, _new in ((L["youdo"][2], [{"k": "tenframe", "count": 10}], [BU(4), {"k": "tenframe", "count": 10}]),
+                       (L["wedo"][2], [{"k": "bundles", "tens": 6, "ones": 0}], [BU(6), BU(8), BU(9)])):
+    _o = _html.escape(_json.dumps(_old))
+    assert _o in str(_p["guide"])
+    _p["guide"] = str(_p["guide"]).replace(_o, _html.escape(_json.dumps(_new)), 1)
+
+add_support(L, {
+    "prereq": [
+        S(["Lay out 4 bundles of 10 straws: 10, 20, 30, 40.", "Add 1 more bundle: 50."], ["Draw jumps of 10 on a line: 10, 20, 30, 40.", "1 more jump of 10: 50."], "“1 more ten after 40 is 50, not 41.”",
+          [BU(5), NL10(50, jumps=[[10 * i, 10 * i + 10, ""] for i in range(5)])]),
+        S(["Fill a ten frame with 10 counters, 1 at a time.", "No space is empty: 10."], ["Draw a ten frame. Draw a dot in each box.", "Count: 10."], "“A full ten frame is 10.”", [{"k": "tenframe", "count": 10}]),
+        S(["Lay 10 loose cubes next to a ten rod.", "They are the same length: 10 ones is 1 ten."], ["Draw 10 small squares in a row.", "Draw a ring round them: 1 ten."], "“10 ones make 1 ten.”", [BU(1), BU(0, 10)]),
+    ],
+    "ido": [
+        TENS(4, "“Each bundle is 10. 4 tens is equal to 40.”"),
+        S(["Make 7 bundles of 10 and 3 loose straws.", "Count the bundles in tens to 70. Count on the loose: 71, 72, 73."], ["Draw 7 sticks and 3 dots.", "Ring the 3 dots: extra ones."],
+          "“73 has 3 extra ones, so it is not a multiple of 10.”", [BU(7, 3), H10(73)]),
+    ],
+    "wedo": [
+        S(["Fill 5 ten frames and put 5 counters on a sixth.", "Count the full frames in tens: 50. Count on: 51 to 55."], ["Draw 5 sticks and 5 dots.", "Count 10, 20, 30, 40, 50, then 51 to 55."],
+          "“5 full frames is 50. 5 more is 55.”", [BU(5, 5), {"k": "hundred", "end": 100, "shade": [10, 20, 30, 40, 50, 55]}]),
+        TENS(10, "“10 tens is equal to 100.”", thing="ten rods"),
+        S(["Build 6 rods, then 8 rods, then 90 with rods.", "Count each in tens."], ["Draw the rods for each row.", "Write 10, 20 ... under them."], "“6 tens is 60. 8 tens is 80. 90 is 9 tens.”",
+          [BU(6), BU(8), BU(9)]),
+    ],
+    "youdo": [
+        TENS(3, "“Each tray is 10 apples. 10, 20, 30.”", thing="trays of 10 counters"),
+        TENS(5, "“5 tens is equal to 50.”", thing="ten rods"),
+        TENS(4, "“Each full frame is 1 ten. 4 tens is 40.”", thing="full ten frames"),
+        S(["Build each number with rods and cubes.", "Only rods, no loose cubes: a multiple of 10."], ["Find each number on a hundred square.", "Ring the ones in the last column: 40, 90, 100."],
+          "“A multiple of 10 is only whole tens: no ones left over.”", [H10(40, 90, 100), BU(7, 3)]),
+        S(["Build 6 rods. Count in tens: 60.", "Count out 80 in rods: 8 rods."], ["Draw 6 sticks. Write 10 ... 60.", "Draw sticks to 80. Count them: 8."], "“6 tens is 60. 80 is 8 tens.”",
+          [BU(6), BU(8), H10(60, 80)]),
+        TENS(8, "“Each bag is 10. 8 bags is 80 sweets.”", thing="bags of 10 counters"),
+        S(["Make 8 bundles of 10 and 1 loose straw.", "Count the bundles in tens: 80. Count on the loose one: 81."], ["Draw 8 sticks and 1 dot.", "Write 10 ... 80, then 81."],
+          "“A bundle is 10 straws, not 1. There are 81, not 9.”", [BU(8, 1), {"k": "hundred", "end": 100, "shade": [81]}]),
+        TENS(9, "“Each dart scores 10. 9 tens is 90.”", thing="ten rods (1 for each dart)"),
+    ],
+    "exit": [
+        TENS(7, "“7 full frames is 7 tens: 70.”", thing="full ten frames"),
+        S(["Lay 10 loose cubes next to a ten rod.", "Count the cubes: 10. Same length: equal."], ["Draw 10 small squares under a long stick.", "Count the squares: 10."], "“1 ten is equal to 10 ones: True.”", [BU(1), BU(0, 10)]),
+    ],
+})
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we count counters.", steps=["Touch each counter.", "Say one number for each.", "Write 8."],
+        point="The last number we say tells how many: 8.", ell="Frame: “There are 8 counters.”", tier2="Touch and slide each counter.",
+        watch="Counting the empty spaces. Response: “Count only the counters.”", tools=[{"k": "tenframe", "count": 8}],
+        support=S(["Put 8 counters on a ten frame.", "5 on top, 3 below: 8."], ["Draw 8 dots on a ten frame.", "Tick each dot as you count."], "“5 and 3 more is 8.”", [{"k": "tenframe", "count": 8}])),
+    _gd(intro="In this box we find the triangle.", steps=["Look at the 3 shapes.", "Count the sides: 3 is a triangle.", "Circle it."],
+        point="A triangle has 3 straight sides and 3 corners.", ell="Frame: “This is a triangle. It has 3 sides.”", tier2="Trace each shape with a finger.",
+        watch="Circling the square. Response: “Count the sides: 3 or 4?”", tools=[{"k": "shapes2d", "shapes": ["square", "triangle", "circle"], "show": ["sides"], "hideNames": True}],
+        support=S(["Hold a square, a triangle and a circle tile.", "Put a counter on each side. Find the one with 3."], ["Draw the 3 shapes.", "Number the sides. Ring the one with 3."],
+                  "“3 sides: a triangle.”", [{"k": "shapes2d", "shapes": ["square", "triangle", "circle"], "show": ["sides"]}])),
+    _gd(intro="In this box we compare 36 and 63.", steps=["36 is 3 tens and 6.", "63 is 6 tens and 3.", "6 tens is more. Circle 63."],
+        point="Compare the tens first: 6 tens is more than 3 tens, so 63 is bigger.", ell="Frame: “63 is bigger than 36.”", tier2="Build both with bundles and loose straws.",
+        watch="Circling 36 (sees the 6). Response: “Which has more tens?”", tools=[{"k": "compare", "a": 36, "b": 63}, {"k": "hundred", "end": 100, "shade": [36, 63]}],
+        support=S(["Build 36: 3 bundles and 6 loose. Build 63: 6 bundles and 3 loose.", "Compare the bundles: 6 is more."], ["Find 36 and 63 on a hundred square.", "63 is further down: bigger."],
+                  "“More tens makes a bigger number.”", [BU(3, 6), BU(6, 3), {"k": "compare", "a": 36, "b": 63}])),
+    _gd(intro="In this box we count in 10s.", steps=["Read 10, 20.", "Say the next ten: 30.", "Check: 30, then 40. Write 30."],
+        point="Counting in tens adds 1 ten each time: 10, 20, 30, 40.", ell="Choral: “10, 20, 30, 40.”", tier2="Count bundles of 10 straws.",
+        watch="Writing 21. Response: “1 more ten, not 1 more.”", tools=[NL10(50, marks=[10, 20, {"at": 30, "show": "?"}, 40]), H10(30)],
+        support=S(["Lay out bundles of 10 one at a time.", "Count: 10, 20, 30, 40."], ["Draw jumps of 10 on a line.", "Write 10, 20, 30, 40 under them."], "“Each jump is 1 more ten.”",
+                  [BU(3), NL10(50, jumps=[[0, 10, ""], [10, 20, ""], [20, 30, ""], [30, 40, ""]])])),
+]

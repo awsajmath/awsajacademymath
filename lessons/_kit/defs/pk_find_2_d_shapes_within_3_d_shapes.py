@@ -215,7 +215,7 @@ for p, g in zip(L["youdo"], [
 for p, g in zip(L["exit"], [
     _gd(intro="In this problem we name a face. We find a circle print.",
         steps=["Point to a face on the cube.", "Say: “This shape has a square face.”", "Look at the circle print.", "Circle the cone: its face is a circle."],
-        tools=[{"k": "shapes3d", "shapes": ["cube", "cylinder", "cone"]}, {"k": "shapes2d", "shapes": ["square", "circle"]}],
+        tools=[{"k": "shapes3d", "shapes": ["cube", "cuboid", "cone"]}, {"k": "shapes2d", "shapes": ["square", "circle"]}],
         point="Name the 2-D face of a solid; match a print to a solid and say why.",
         reveals="Says “square” (not “cube”) and circles the cone. Note who names the solid for the face.",
         ell="Frame: “This shape has a ___ face.”", tier2="Allow real shapes and a print to check.",
@@ -226,3 +226,82 @@ for p, g in zip(L["exit"], [
 from defs import _pk_w4 as w
 _E = L["warm4"]
 w.w4(L, [w.dots(5), _E[0], w.count("apple", 10, [8, 9, 10], when="last month"), _E[1]])
+
+
+# ---- qw7 (26 Nov additions): Visual / concrete support card on every problem; warm4_guides
+def _S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _add26(L, cards):
+    for sec, lst in cards.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, sup in zip(L[sec], lst):
+            p["guide"] = str(p.get("guide", "")) + _gd(support=sup)
+
+
+_3 = lambda *k: {"k": "shapes3d", "shapes": list(k), "show": ["faces2d"]}
+_2 = lambda *k: {"k": "shapes2d", "shapes": list(k), "show": ["sides"]}
+_add26(L, {
+    "prereq": [
+        _S(["Give a real ball and a real cube.", "Try to roll each one.", "The cube has flat faces: it does not roll."], ["Point to each shape.", "Find the flat faces. Circle the cube."],
+           "“A cube has flat faces, so it stays still.”", [{"k": "shapes3d", "shapes": ["sphere", "cube"]}]),
+        _S(["Give a circle, a triangle and a square card.", "Run a finger along each side and count.", "The square has 4 sides, all the same."], ["Point to each shape.", "Count the sides. Circle the one with 4."],
+           "“4 sides, all the same: a square.”", [_2("circle", "triangle", "square")]),
+    ],
+    "ido": [
+        _S(["Hold a real cube. Rub a flat face.", "Press it in paint or dough.", "Look at the mark: a square."], ["Draw around a face of the cube on paper.", "Look: a square."],
+           "“The face is flat. It makes a square.”", [_3("cube"), _2("square")]),
+        _S(["Hold a tube or a can. Rub the flat end.", "Press it in dough: a circle.", "Roll the curved side: no flat mark."], ["Draw around the end of the can.", "Look: a circle."],
+           "“The flat end makes a circle. The curved side rolls.”", [_3("cylinder"), _2("circle")]),
+    ],
+    "wedo": [
+        _S(["Hold a small box. Press a face in dough.", "Look at the mark: long sides and short sides.", "It is a rectangle."], ["Draw around a face of the box.", "Trace the long sides, then the short sides."],
+           "“Long and short sides: a rectangle face.”", [_3("cuboid"), _2("rectangle", "square")]),
+        _S(["Hold a real cone. Rub the bottom: flat.", "Press it in dough: a circle.", "Try the point: no flat mark."], ["Draw around the bottom of the cone.", "Look: a circle."],
+           "“The cone has 1 flat face. It makes a circle.”", [_3("cone"), _2("circle")]),
+        _S(["Put a square print on the table.", "Hold each real shape over it.", "The cube fits: its face is a square."], ["Point to the print: a square.", "Point to the shape with a square face."],
+           "“The print shows the face that touched it: a square, so the cube.”", [_3("cube", "cylinder", "cone", "cuboid"), _2("square")]),
+        _S(["Press a cylinder in dough, then a cone.", "Both make a circle.", "Put both by the circle print."], ["Point to the circle print.", "Point to each shape with a circle face."],
+           "“Both have a circle face, so both could make it.”", [_3("cylinder", "cone"), _2("circle")]),
+    ],
+    "youdo": [
+        _S(["Hold a real cube and a can over the circle print.", "Which one fits?"], ["Point to the print: a circle.", "Circle the shape with a circle face."],
+           "“A circle print comes from a circle face.”", [_3("cube", "cylinder"), _2("circle")]),
+        _S(["Press a real cube in dough.", "Lay the circle, square and triangle cards by the mark.", "Which card is the same?"], ["Count the sides of a cube face: 4.", "Circle the square."],
+           "“Name the flat face, not the shape: a square.”", [_3("cube"), _2("circle", "square", "triangle")]),
+        _S(["Press a cube, a can and a box in dough.", "Put each shape by its mark."], ["Point to a shape, then its print.", "Join them with a finger, then a line."],
+           "“Cube: square. Cylinder: circle. Cuboid: rectangle.”", [_3("cube", "cylinder", "cuboid"), _2("rectangle", "square", "circle")]),
+        _S(["Press a real cone in dough.", "Look at the mark it makes."], ["Draw around the bottom of a real cone.", "Then draw a circle in the box."],
+           "“Only the flat face prints. It is a circle.”", [_3("cone"), _2("circle")]),
+    ],
+    "exit": [
+        _S(["Hold a real cube. Rub a face.", "Hold a box and a cone over the circle print."], ["Point to a face: a square.", "Circle the shape with a circle face: the cone."],
+           "“The cube has a square face. The cone has a circle face.”", [_3("cube", "cuboid", "cone"), _2("square", "circle")]),
+    ],
+})
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we count the dots.", steps=["Touch each dot.", "Say one number for each dot.", "The last number is how many: 5."],
+        point="The last number we say tells how many: 5.", ell="Frame: “There are 5 dots.”", tier2="Put a counter on each dot.",
+        watch="Counting a dot twice. Response: “One touch, one number.”", tools=[{"k": "dice", "n": 1, "value": 5}],
+        support=_S(["Put a counter on each dot.", "Count: 1, 2, 3, 4, 5."], ["Draw 5 dots like the dice.", "Tick each dot as you count."], "“The last number tells how many: 5.”",
+                   [{"k": "dotcards", "n": 5}, {"k": "fingers", "n": 5}])),
+    _gd(intro="In this box we find the empty cup.", steps=["Look at the 2 cups.", "Which has no water?", "Circle the empty cup."],
+        point="Empty means nothing is inside.", ell="Frame: “This cup is empty.” Turn a real cup upside down: nothing comes out.", tier2="Hold a real full cup and an empty cup.",
+        watch="Circling the full cup. Response: “Is there water inside? Empty has none.”", tools=[{"k": "jug", "scale": False, "jugs": [0.9, 0]}],
+        support=_S(["Fill one cup with water. Leave one cup empty.", "Look inside each cup.", "Point to the one with nothing in it."], ["Point to the water in the cups.", "Circle the cup with no water."],
+                   "“Empty: nothing inside.”", [{"k": "jug", "scale": False, "jugs": [0.9, 0]}])),
+    _gd(intro="In this box we count the apples.", steps=["Touch each apple.", "Count to the last one: 10.", "Circle 10."],
+        point="The last number we say tells how many: 10.", ell="Frame: “There are 10 apples.”", tier2="Put each apple's counter in a ten frame.",
+        watch="Stopping at 8 or 9. Response: “Touch each one. Did you touch them all?”", tools=[{"k": "objects", "items": [{"kind": "apple", "n": 10}]}, {"k": "tenframe", "count": 10}],
+        support=_S(["Put a counter on each apple.", "Move the counters into a ten frame.", "It is full: 10."], ["Cross off each apple as you count.", "Circle the last number you say."],
+                   "“A full ten frame is 10.”", [{"k": "tenframe", "count": 10}, {"k": "numcards", "from": 8, "to": 10}])),
+    _gd(intro="In this box we find the double.", steps=["Count the dots on each side.", "Are both sides the same?", "Circle 4 and 4."],
+        point="A double has the same number on both sides.", ell="Frame: “4 and 4 is a double.”", tier2="Put counters on each side and match them.",
+        watch="Circling 4 and 3. Response: “Count each side. Are they the same?”", tools=[{"k": "dotcards", "n": 8, "layout": "domino", "parts": [4, 4]}],
+        support=_S(["Make 2 towers: 4 cubes and 4 cubes.", "Stand them side by side: the same.", "Make 4 and 3: not the same."], ["Draw a line from each dot on one side to a dot on the other.", "None left over: a double."],
+                   "“Same on both sides: a double.”", [{"k": "dotcards", "n": 8, "layout": "domino", "parts": [4, 4]}, {"k": "dice", "n": 2, "values": [4, 4], "doubles": True}])),
+]

@@ -12,6 +12,8 @@ from defs._pk_a import hand, container, line_of
 from defs._pk_b3 import skycard
 
 F = lambda s: frame(s, pad=10)
+# qw7: pattern maker opened with this problem's own rule, repeats and blanks
+_PM = lambda pat, rep, bl, items="objects": {"k": "patternmaker", "pattern": pat, "repeats": rep, "blanks": bl, "items": items}
 JP, JR, JG = ("jewel", PUR), ("jewel", RED), ("jewel", GRN)
 ST, SH = ("stone", None), ("shell", None)
 
@@ -135,45 +137,45 @@ attach(L, {
     "prereq": [
         _gd(intro="In this problem we find what comes next. Fish, duck.",
             steps=["Say: fish, duck, fish, duck, fish.", "Say what comes after fish.", "Circle the duck."],
-            tools=[OBJ, PM], point="The part fish, duck repeats, so after fish comes duck.", ell="Frame: “The duck comes next.”", tier2="Picture cards to continue.",
+            tools=[_PM("AB", 2, 2)], point="The part fish, duck repeats, so after fish comes duck.", ell="Frame: “The duck comes next.”", tier2="Picture cards to continue.",
             watch="Circling the fish. Response: “Say it with me. After fish comes ...? Duck, every time.”", say="“What comes next? How do you know?”"),
         _gd(intro="In this problem we find the repeat: flower, flower, leaf.",
             steps=["Say: flower, flower, leaf ...", "Look at the 2 cards.", "Circle the card that matches."],
-            tools=[PM], point="The repeat is the part that goes again and again: flower, flower, leaf.", ell="Frame: “The repeat is flower, flower, leaf.”", tier2="Cover the line after the first 3.",
+            tools=[_PM("AAB", 2, 1)], point="The repeat is the part that goes again and again: flower, flower, leaf.", ell="Frame: “The repeat is flower, flower, leaf.”", tier2="Cover the line after the first 3.",
             watch="Circling flower, leaf. Response: “Count the flowers before each leaf: 1, 2.”",
             stuck="Gate: if a child cannot find the repeat, practice pulling out repeats with cubes first.", say="“Which card shows the repeat? How do you know?”"),
     ],
     "ido": [
         _gd(intro="In this problem we find the rule in a sand pattern.",
             steps=["Point and say: stone, shell, stone, shell.", "Find where stone comes again.", "Loop stone, shell.", "Say: “The rule is stone, shell.”"],
-            tools=[OBJ, PM], point="The rule is the part that repeats: stone, shell, again and again.", say="“What pattern can you see? What repeats?”",
+            tools=[_PM("AB", 3, 0)], point="The rule is the part that repeats: stone, shell, again and again.", say="“What pattern can you see? What repeats?”",
             student="“This is a stone, shell pattern. The rule is stone, shell.”", ell="Hold up a real stone and a real shell as you say them.",
             tier2="Real stones and shells in a sand tray.", watch="Saying stone, stone. Response: “Touch each one: stone, shell. What comes after stone?”"),
         _gd(intro="In this problem we copy the pattern. What do we need next?",
             steps=["Say the rule: stone, shell.", "Copy: first a stone, next a shell.", "Point to the gap: “Next we need a ___.”", "Check: is it the same?"],
-            tools=[OBJ, PM], point="Copy a pattern by its rule: the rule tells us what comes next.", say="“Next we need a ___. How do you know?”", student="“Next we need a shell.”",
+            tools=[_PM("AB", 2, 3)], point="Copy a pattern by its rule: the rule tells us what comes next.", say="“Next we need a ___. How do you know?”", student="“Next we need a shell.”",
             ell="Frame: “Next we need a ___.”", tier2="Lay each real object under the one it copies.",
             watch="Putting a stone. Response: “Look up. What is above the gap? The rule is stone, shell.”"),
     ],
     "wedo": [
         _gd(intro="In this problem we copy each repeat: purple, red, green.",
             steps=["Say the rule: purple, red, green.", "Copy one repeat.", "Copy it again.", "Say: “The rule is purple, red, green.”"],
-            tools=[OBJ, PM], point="Copy a 3-part rule one repeat at a time, in the same order: purple, red, green.", say="“First purple, next ...? How do you know?”",
+            tools=[_PM("ABC", 3, 0, "colors"), _PM("ABC", 1, 6, "colors")], point="Copy a 3-part rule one repeat at a time, in the same order: purple, red, green.", say="“First purple, next ...? How do you know?”",
             student="“The rule is purple, red, green.”", ell="Chant the 3 colors with a clap for each.", tier2="Real jewels or beads; copy one repeat at a time.",
             watch="Copying purple, green. Response: “Look again: purple, red, green. Red is in the rule. Chant it.”"),
         _gd(intro="In this problem we show the same rule with cubes.",
             steps=["Say: shell, shell, stone.", "Choose 2 colors: red, blue.", "Make red, red, blue.", "Say: “New things, same rule.”"],
-            tools=[CUBE, PM], point="The same rule can use different things: same, same, different. Shell, shell, stone is red, red, blue.", say="“Can you show the same rule with cubes? How is it the same?”",
+            tools=[_PM("AAB", 2, 0), _PM("AAB", 1, 3, "colors")], point="The same rule can use different things: same, same, different. Shell, shell, stone is red, red, blue.", say="“Can you show the same rule with cubes? How is it the same?”",
             student="“Shell, shell, stone. Red, red, blue.”", ell="Point to a shell, then a red cube: “same place.”", tier2="Put each cube under the object it matches.",
             watch="Making red, blue, red. Response: “How many shells first? 2. So 2 reds, then 1 different.”"),
         _gd(intro="In this problem we copy the plate pattern around the outside.",
             steps=["Say the inside rule: red, yellow.", "Copy it around the outside.", "Keep going: red, yellow.", "Count the counters: 8."],
-            tools=[CNT, PM], point="A bigger space needs more repeats of the rule, until it is full.", say="“Is the pattern finished? How do you know?”", student="“We need more red, yellow.”",
+            tools=[_PM("AB", 2, 6, "colors"), CNT], point="A bigger space needs more repeats of the rule, until it is full.", say="“Is the pattern finished? How do you know?”", student="“We need more red, yellow.”",
             ell="Trace around the plate as you say the rule.", tier2="A real paper plate and counters.",
             watch="Stopping after 4 counters. Response: “Is the outside full? Keep copying the rule.”"),
         _gd(intro="In this problem we say which line is a pattern.",
             steps=["Read the top line aloud.", "Read the bottom line aloud.", "Find the line that goes again and again.", "Say how you know."],
-            tools=[OBJ, PM], point="A pattern has a rule that repeats; a random line has no part that goes again.", say="“Which one is a pattern? How do you know?”",
+            tools=[_PM("AB", 3, 0)], point="A pattern has a rule that repeats; a random line has no part that goes again.", say="“Which one is a pattern? How do you know?”",
             student="“My pattern is a shell, stone pattern. I know this because it goes again and again.”",
             ell="Frame: “I know this because ___.”", tier2="Loop the repeat with a finger on each line.",
             watch="Choosing the bottom line. Response: “Read it. Does the same part go again and again?”"),
@@ -181,27 +183,111 @@ attach(L, {
     "youdo": [
         _gd(intro="In this problem we copy the pattern: shell, stone.",
             steps=["Say: shell, stone, shell, stone.", "Draw a shell, then a stone.", "Draw them again."],
-            tools=[OBJ, PM], point="Copy a pattern: the rule shell, stone repeats.", ell="Frame: “The rule is shell, stone.”", tier2="Copy with real objects first, then draw.",
+            tools=[_PM("AB", 2, 4)], point="Copy a pattern: the rule shell, stone repeats.", ell="Frame: “The rule is shell, stone.”", tier2="Copy with real objects first, then draw.",
             tell="“Draw it the same.”", watch="Drawing shell, shell. Response: “Look up. The rule is shell, stone. What is next?”"),
         _gd(intro="In this problem we find the pattern.",
             steps=["Read the top line: cup, spoon ...", "Read the bottom line.", "Circle the line that goes again and again."],
-            tools=[OBJ, PM], point="A pattern repeats the same part: cup, spoon, again and again.", ell="Frame: “This one is a pattern.”", tier2="Real cups and spoons to lay out.",
+            tools=[_PM("AB", 3, 0), {"k": "objects", "items": [{"kind": "cup", "n": 3, "color": "blue"}, {"kind": "spoon", "n": 3, "color": "green"}]}], point="A pattern repeats the same part: cup, spoon, again and again.", ell="Frame: “This one is a pattern.”", tier2="Real cups and spoons to lay out.",
             tell="“A pattern goes again and again.”", watch="Circling the bottom line. Response: “Read it with me. Is the same part there each time?”"),
         _gd(intro="In this problem we finish the copy of the jewels.",
             steps=["Say: purple, red, green.", "Look at the box that is done.", "Color purple, red, green."],
-            tools=[OBJ, PM], point="★★ Copy the 3-part rule in the same order: purple, red, green.", ell="Say each color as you color.", tier2="Give only 3 crayons: purple, red, green.",
+            tools=[_PM("ABC", 2, 3, "colors")], point="★★ Copy the 3-part rule in the same order: purple, red, green.", ell="Say each color as you color.", tier2="Give only 3 crayons: purple, red, green.",
             tell="“Copy the whole rule.”", watch="Coloring red, purple, green. Response: “What is first in the rule? Purple.”"),
         _gd(intro="In this problem we show the same rule with cubes.",
             steps=["Say: shell, shell, stone.", "Choose 2 colors.", "Color same, same, different.", "Do it again."],
-            tools=[CUBE, PM], point="★★★ Same rule, new things: 2 the same, then 1 different.", ell="Frame: “Shell, shell, stone. Red, red, blue.”", tier2="Build it with real cubes first.",
+            tools=[_PM("AAB", 2, 0), _PM("AAB", 1, 3, "colors")], point="★★★ Same rule, new things: 2 the same, then 1 different.", ell="Frame: “Shell, shell, stone. Red, red, blue.”", tier2="Build it with real cubes first.",
             tell="“2 the same, then 1 different.”", watch="Using 3 colors. Response: “The rule has 2 kinds of things. Choose 2 colors.”",
             reveals="Sees the rule apart from the things. Skip if overloaded."),
     ],
     "exit": [
         _gd(intro="In this problem we copy the pattern and say the rule.",
             steps=["Say: stone, shell, shell.", "Copy it one repeat at a time.", "Say: “The rule is stone, shell, shell.”"],
-            tools=[OBJ, PM], point="Copy a pattern by its rule and say the rule.",
+            tools=[_PM("ABB", 2, 3)], point="Copy a pattern by its rule and say the rule.",
             reveals="Copies whole repeats and says the rule. Note who copies item by item without the rule.",
             ell="Frame: “The rule is ___.”", tier2="Allow real stones and shells.", watch="Copying stone, shell. Note it; do not correct during the exit ticket."),
     ],
 })
+
+# ---- qw7 b15 (26 Nov additions): pre-loaded tools + Visual / concrete support card on every problem; warm4_guides
+from lessons import _gd as _gd26
+
+
+def _S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _sup26(L, cards):
+    """cards: {section: [support or (tools, support), ...]}; puts tools first in a note that has none and adds the
+    support card at the end of each problem's note."""
+    for sec, lst in cards.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, c in zip(L[sec], lst):
+            tools, sup = c if isinstance(c, tuple) else (None, c)
+            g = str(p.get("guide", ""))
+            head = _gd26(tools=tools) if tools and "gtools" not in g else ""
+            p["guide"] = head + g + _gd26(support=sup)
+
+
+_sup26(L, {
+    "prereq": [
+        _S(["Lay picture cards: fish, duck, fish, duck, fish.", "Say each one and clap.", "Say what comes after fish: duck."], ["Point to each picture and say it.", "Loop fish, duck: the part that repeats."],
+           "“Fish, duck repeats. After fish comes duck.”", [_PM("AB", 2, 2, "colors")]),
+        _S(["Lay real flowers and leaves: flower, flower, leaf, flower, flower, leaf.", "Put a ring round the first 3."], ["Loop the first flower, flower, leaf.", "Find the card that matches the loop."],
+           "“Flower, flower, leaf goes again and again: that is the repeat.”", [_PM("AAB", 2, 1, "colors")]),
+    ],
+    "ido": [
+        _S(["Lay real stones and shells in a sand tray: stone, shell, stone, shell.", "Put a ring round stone, shell."], ["Loop the first stone and shell.", "Point along: the loop goes again and again."],
+           "“Stone, shell is the rule. It repeats.”", [_PM("AB", 3, 0, "colors")]),
+        _S(["Copy with real stones and shells, one at a time.", "Say: first stone, next shell, next stone.", "Next we need a shell."], ["Point to each picture in the top line, then the copy below.", "Say the next one: shell."],
+           "“The rule stone, shell tells us what comes next.”", [_PM("AB", 2, 3, "colors")]),
+    ],
+    "wedo": [
+        _S(["Give out purple, red and green beads or cubes.", "Copy one repeat: purple, red, green.", "Copy it again."], ["Loop each purple, red, green in the top line.", "Color the copy one loop at a time."],
+           "“One repeat, then copy it again.”", [_PM("ABC", 1, 6, "colors")]),
+        _S(["Lay shell, shell, stone.", "Under each, put a cube: red, red, blue.", "Keep going: red, red, blue."], ["Write 1, 1, 2 under shell, shell, stone.", "Color the cubes 1, 1, 2 the same way."],
+           "“New things, same rule: same, same, different.”", [_PM("AAB", 1, 3, "colors")]),
+        _S(["Put red, yellow, red, yellow counters in a paper plate.", "Copy round the outside: red, yellow, again and again.", "Stop when the circle is full: 8."], ["Point to each counter on the outside and say its color.", "Say the next color in each gap."],
+           "“A bigger space needs more repeats.”", [_PM("AB", 2, 6, "colors"), {"k": "counters", "n": 8, "color": "red", "rows": 2}]),
+        _S(["Lay both lines with real shells and stones.", "Try to put a ring round a part that goes again and again."], ["Loop shell, stone in the top line: it goes again.", "Try in the bottom line: it does not repeat."],
+           "“A pattern has a rule that goes again and again.”", [_PM("AB", 3, 0, "colors")]),
+    ],
+    "youdo": [
+        _S(["Copy the line with real shells and stones."], ["Point to each picture and say it.", "Draw the same in each box: shell, stone, shell, stone."],
+           "“Copy the rule: shell, stone.”", [_PM("AB", 2, 4, "colors")]),
+        _S(["Lay cups and spoons like both lines.", "Try to ring a part that repeats."], ["Loop cup, spoon in each line.", "Circle the line where it goes again and again."],
+           "“Cup, spoon, cup, spoon: it repeats. That is a pattern.”", [_PM("AB", 3, 0), {"k": "objects", "items": [{"kind": "cup", "n": 3, "color": "blue"}, {"kind": "spoon", "n": 3, "color": "green"}]}]),
+        _S(["Give out a purple, a red and a green crayon only.", "Point to each jewel and pick its crayon."], ["Color the boxes in order: purple, red, green.", "Check each box against the line above."],
+           "“Same order every time: purple, red, green.”", [_PM("ABC", 2, 3, "colors")]),
+        _S(["Build the rule with real cubes: red, red, blue.", "Build it again: red, red, blue."], ["Write 1, 1, 2 under shell, shell, stone.", "Color the cubes the same way: same, same, different."],
+           "“Shell, shell, stone is same, same, different, like red, red, blue.”", [_PM("AAB", 1, 3, "colors")]),
+    ],
+    "exit": [
+        _S(["Copy the line with real stones and shells.", "Put a ring round stone, shell, shell."], ["Loop the first stone, shell, shell.", "Draw the same in each box."],
+           "“The rule is stone, shell, shell.”", [_PM("ABB", 2, 3, "colors")]),
+    ],
+})
+
+L["warm4_guides"] = [
+    _gd26(intro="In this box we count the fingers.", steps=["Touch each finger.", "Say one number for each finger.", "The last number is how many: 4."],
+          point="The last number we say tells how many fingers: 4.", ell="Frame: “There are 4 fingers.”", tier2="Children hold up the same fingers and count them.",
+          watch="Counting the thumb that is down. Response: “Count only the fingers that are up.”", tools=[{"k": "fingers", "n": 4}],
+          support=_S(["Hold up 4 fingers.", "Touch each one as you count: 1, 2, 3, 4."], ["Draw 4 lines for the fingers.", "Tick each line as you count."],
+                     "“The last number tells how many: 4.”", [{"k": "fingers", "n": 4, "hide": True}, {"k": "counters", "n": 4, "color": "red"}])),
+    _gd26(intro="In this box we find the full cup.", steps=["Look at the water in each cup.", "Find the cup with water to the top.", "Circle it."],
+          point="Full means the water is at the top.", ell="Frame: “This cup is full.” Hand flat at the top: full.", tier2="Fill a real cup to the top.",
+          watch="Circling the half full cup. Response: “Is the water at the top?”", tools=[{"k": "jug", "scale": False, "jugs": [0.2, 0.95, 0.5]}],
+          support=_S(["Pour water into 3 cups: a little, to the top, half.", "Touch the top of each cup: is the water there?"], ["Point to the top of each cup.", "Circle the cup with water at the top."],
+                     "“Water right to the top: full.”", [{"k": "jug", "scale": False, "jugs": [0.2, 0.95, 0.5]}])),
+    _gd26(intro="In this box we count the groups of 2.", steps=["Point to each box: 2 apples.", "Count the boxes: 1, 2, 3.", "There are 3 groups of 2."],
+          point="We count the groups, not the apples: 3 groups.", ell="Frame: “There are 3 groups of 2.”", tier2="Put a counter on each box as you count.",
+          watch="Saying 6 (the apples). Response: “Count the groups. How many boxes?”", tools=[{"k": "equalgroups", "groups": 3, "each": 2, "total": 6, "item": "apples"}],
+          support=_S(["Put 2 cubes on each of 3 plates.", "Touch each plate and count: 1, 2, 3 groups."], ["Draw a loop round each 2 apples.", "Count the loops: 3."],
+                     "“Each group has 2. We count the groups: 3.”", [{"k": "equalgroups", "groups": 3, "each": 2, "total": 6, "item": "apples"}, {"k": "counters", "n": 6, "color": "red", "rows": 2}])),
+    _gd26(intro="In this box we find the night picture.", steps=["Look at each picture.", "Find the moon and stars.", "Circle the night."],
+          point="At night the sky is dark: we see the moon and stars. In the day we see the sun.", ell="Frame: “It is night. I see the moon.”", tier2="Show a sun card and a moon card.",
+          watch="Circling the sun picture. Response: “Is the sky dark? Can you see the moon?”", tools=[{"k": "clock", "time": "8:00", "digital": False}],
+          support=_S(["Close the curtains and turn off the lights: dark like night.", "Open them: light like day."], ["Point to the sun in one picture, the moon in the other.", "Circle the moon: night."],
+                     "“The moon and stars come out at night.”", [{"k": "clock", "time": "8:00", "digital": False}])),
+]

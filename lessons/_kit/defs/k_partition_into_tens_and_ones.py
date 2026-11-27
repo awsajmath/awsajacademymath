@@ -164,7 +164,7 @@ attach(L, {
           "Build 32 with rods and cubes. Count the tens in 10s.", "Circling True. Response: “Do 3 and 2 make 32?”", tools=[BU(3, 2), PWT(32, 30, 2)]),
         N("In this problem we partition 50.", "5 tens is 50 and there are no ones, so the ones part is 0.",
           ["Count the rods: 10, 20, 30, 40, 50.", "Tens part: 50.", "Ones part: 0."], "Frame: “50 is a part and 0 is a part.”",
-          "Build 50 with 5 rods: no cubes.", "Leaving the ones part empty. Response: “How many ones? 0.”", tools=[BU(5, 0)]),
+          "Build 50 with 5 rods: no cubes.", "Leaving the ones part empty. Response: “How many ones? 0.”", tools=[BU(5, 0), PWT(50, 50, 0)]),
     ],
     "youdo": [
         N("In this problem we partition 28.", "2 tens is 20, 8 ones is 8.", ["Count the rods: 10, 20.", "Write 20 in one part.", "Write 8 in the other part."],
@@ -192,11 +192,101 @@ attach(L, {
     ],
     "exit": [
         N("In this problem we partition 35.", "30 and 5; 3 tens and 5 ones.", ["Write 30 and 5 in the parts.", "Write 3 and 5 in the sentence."],
-          "Read the question aloud.", "Read aloud; allow rods and cubes.", "Writing 3 and 5 in the parts. Note it.", reveals="Partitions by value."),
+          "Read the question aloud.", "Read aloud; allow rods and cubes.", "Writing 3 and 5 in the parts. Note it.", reveals="Partitions by value.", tools=[BU(3, 5), PWT(35, 30, 5)]),
         N("In this problem the parts are 4 and 30.", "30 and 4 make 34.", ["Find the tens part: 30.", "Write 34."],
-          "Read the question aloud.", "Read aloud.", "Writing 43. Note it.", reveals="Finds the whole when the parts are swapped."),
+          "Read the question aloud.", "Read aloud.", "Writing 43. Note it.", reveals="Finds the whole when the parts are swapped.", tools=[BU(3, 4), PWT(34, 4, 30)]),
     ],
 })
 
 # R7 (page cap: the last I Do is taught on the slides only)
 L["ido"][-1]["sheet"] = False
+
+
+# ---- 26 Nov (qw7): Visual / concrete support card on every problem, warm-up teacher wording and tools
+from lessons import _gd
+
+
+def S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def add_support(L, cards):
+    for sec, lst in cards.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, s in zip(L[sec], lst):
+            p["guide"] = str(p["guide"]) + _gd(support=s)
+
+
+PV = lambda n: {"k": "pvchart", "cols": ["T", "O"], "digits": n}
+
+
+def PART(n, where="top"):
+    t, o = divmod(n, 10)
+    return S([f"Build {n} with {t} rod{'s' if t != 1 else ''} and {o} cube{'s' if o != 1 else ''} in the whole of a part-whole mat" + (" (whole at the bottom)." if where == "bottom" else "."),
+              f"Slide the rods to one part: count 10s to {10 * t}.", f"Slide the cubes to the other part: {o}."],
+             [f"Draw the model with {n} in the whole.", f"Draw {t} long rods in one part, {o} small squares in the other.", f"Write {10 * t} and {o}."],
+             f"“The rods are worth {10 * t}, not {t}. {n} is the whole. {10 * t} is a part and {o} is a part.”", [PWT(n, 10 * t, o), BU(t, o), PV(n)])
+
+
+add_support(L, {
+    "prereq": [
+        S(["Lay 2 bundles of 10 straws and 4 single straws.", "Count the bundles: 10, 20.", "Count on the singles: 21, 22, 23, 24."], ["Draw 2 rods and 4 squares.", "Write 10, 20, then 21 to 24."],
+          "“Each rod is 10. 2 tens and 4 ones is 24.”", [BU(2, 4), PV(24)]),
+        S(["Put 10 counters in the whole of a mat.", "Move 6 to one part.", "Move the rest to the other part: 4."], ["Draw a ten frame with 6 dots.", "Count the empty squares: 4."],
+          "“6 and 4 make 10. The other part is 4.”", [PWT(10, 6, 4), {"k": "tenframe", "count": 6}]),
+        S(["Snap 10 cubes into a rod.", "Count the cubes in the rod: 10."], ["Draw a rod.", "Draw lines to show its 10 cubes. Count them."], "“1 ten is 10 ones stuck together.”", [BU(1, 0), {"k": "tenframe", "count": 10}]),
+    ],
+    "ido": [
+        PART(47),
+        S(["Put 3 rods in one part and 1 cube in the other.", "Push them together into the whole.", "Count 10, 20, 30, then 31."], ["Draw the model with 1 and 30 in the parts.", "Write 31 in the whole."],
+          "“30 and 1 make 31, whichever way round the parts are.”", [PWT(31, 1, 30), BU(3, 1)]),
+    ],
+    "wedo": [
+        S(["Lay 1 rod and 6 cubes.", "Say: 1 ten.", "Count the cubes: 6 ones. The number is 16."], ["Draw 1 rod and 6 squares.", "Write 1 under the rod and 6 under the squares."],
+          "“1 ten and 6 ones is 16.”", [BU(1, 6), PV(16)]),
+        PART(35, "bottom"),
+        S(["Build 32 with rods and cubes.", "Slide the rods to one part: 10, 20, 30.", "Slide the cubes to the other part: 2. Not 3 and 2."], ["Draw 3 rods and 2 squares.", "Write 30 and 2 under them."],
+          "“3 tens is worth 30, not 3. Tiny is wrong.”", [PWT(32, 30, 2), BU(3, 2)]),
+        S(["Build 50 with 5 rods.", "Slide the rods to one part: 50.", "No cubes: the other part is 0."], ["Draw 5 rods in one part.", "Write 0 in the other part."],
+          "“5 tens is 50. There are no ones, so the ones part is 0.”", [PWT(50, 50, 0), BU(5, 0)]),
+    ],
+    "youdo": [
+        PART(28),
+        S(["Lay 1 rod and 4 cubes.", "Say: 1 ten.", "Count the cubes: 4 ones. The number is 14."], ["Draw 1 rod and 4 squares.", "Write 1 and 4 under them."],
+          "“1 ten and 4 ones is 14.”", [BU(1, 4), PV(14)]),
+        PART(41, "bottom"),
+        S(["Build 23 with 2 rods and 3 cubes.", "Take the 2 rods away: that part is 20.", "The cubes left are the other part: 3."], ["Draw 2 rods and 3 squares.", "Ring the rods: 20. Ring the squares: 3."],
+          "“23 is 20 and 3. The missing part is 3.”", [PWT(23, 20, 3), BU(2, 3)]),
+        PART(36),
+        S(["Build 28 with 2 rods and 8 cubes.", "Count the rods in 10s: 20.", "Jo's 2 and 8 make 10, not 28."], ["Draw 2 rods and 8 squares.", "Write 20 and 8."],
+          "“2 tens is worth 20, so Max is right.”", [PWT(28, 20, 8), BU(2, 8)]),
+        PART(26),
+    ],
+    "exit": [PART(35), S(["Put 3 rods and 4 cubes on the parts of a mat.", "Push them together: 10, 20, 30, 31, 32, 33, 34."], ["Draw 4 squares and 3 rods in the parts.", "Write 34 in the whole."],
+                         "“4 and 30 make 34.”", [PWT(34, 4, 30), BU(3, 4)])],
+})
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we count apples.", steps=["Touch each apple once.", "Say one number for each apple.", "Write the last number: 6."],
+        point="The last number we say tells how many: 6.", ell="Frame: “There are 6 apples.”", tier2="Put a counter on each apple as you count.",
+        watch="Counting an apple twice. Response: “Touch each apple once.”", tools=[{"k": "objects", "kind": "apple", "n": 6}],
+        support=S(["Put 6 counters in a line.", "Move each one as you count: 1 to 6."], ["Draw 6 dots.", "Tick each dot as you count."],
+                  "“The last number tells how many: 6.”", [{"k": "objects", "kind": "apple", "n": 6}, {"k": "tenframe", "count": 6}])),
+    _gd(intro="In this box we find the number after 19.", steps=["Read 17, 18, 19.", "Say the next number.", "Write 20."],
+        point="After 19 comes 20: 10 ones make a new ten, so we have 2 tens.", ell="Frame: “After 19 comes 20.”", tier2="Point along a number track.",
+        watch="Writing 10 or 110. Response: “Count on: 18, 19, 20.”", tools=[{"k": "numbertrack", "from": 17, "to": 20, "hide": [20]}],
+        support=S(["Lay 1 rod and 9 cubes: 19.", "Add 1 cube: 10 cubes. Snap them into a rod.", "Now 2 rods: 20."], ["Draw a track 17 to 20.", "Ring 19. Hop on 1: 20."],
+                  "“19 and 1 more is 20: 2 tens.”", [BU(1, 9), {"k": "numbertrack", "from": 17, "to": 20, "marker": 19}])),
+    _gd(intro="In this box we name the turn.", steps=["Look at the start arrow.", "Look at where it ends.", "1 quarter of the way round: circle quarter turn."],
+        point="A quarter turn goes 1 quarter of the way round. A half turn faces the other way.", ell="Frame: “It is a quarter turn.”", tier2="Stand up. Turn a quarter turn, then a half turn.",
+        watch="Circling half turn. Response: “Does it face the other way?”", tools=[{"k": "turns", "start": "up", "turn": "quarter", "end": True, "hide": True}],
+        support=S(["Stand and face the board.", "Turn to face the side wall: a quarter turn.", "Turn again to face the back: that is a half turn."], ["Draw a circle cut into 4.", "Shade 1 quarter: a quarter turn."],
+                  "“A quarter turn is 1 of 4 turns to go all the way round.”", [{"k": "turns", "start": "up", "turn": "quarter"}])),
+    _gd(intro="In this box we add 4 and 3.", steps=["Show 4 fingers.", "Put up 3 more.", "Count all: 7."],
+        point="Adding puts 2 parts together: 4 and 3 make 7.", ell="Frame: “4 plus 3 is equal to 7.”", tier2="Count on 3 from 4 with cubes.",
+        watch="Writing 1 (takes away). Response: “Plus means put together.”", tools=[{"k": "fingers", "n": 7}, PWT(7, 4, 3)],
+        support=S(["Put 4 red and 3 yellow counters on a ten frame.", "Count all: 7."], ["Draw 4 dots and 3 dots.", "Count all: 7."],
+                  "“4 and 3 more is 7.”", [{"k": "tenframe", "count": 7}, PWT(7, 4, 3)])),
+]

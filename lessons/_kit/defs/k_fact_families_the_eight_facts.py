@@ -275,3 +275,101 @@ L["ido"][-1]["sheet"] = False
 
 # R7 (page cap: K pictures stay full size, so the I Do model is on the slides only)
 L["ido"][0]["sheet"] = False
+
+
+# ---- 26 Nov (qw7): Visual / concrete support card on every problem, warm-up teacher wording and tools
+def S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def add_support(L, cards):
+    for sec, lst in cards.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, s in zip(L[sec], lst):
+            p["guide"] = str(p["guide"]) + _gd(support=s)
+
+
+CT = lambda n, rows=None: dict({"k": "counters", "n": n}, **({"rows": rows} if rows else {}))
+BM = lambda w, a, b: {"k": "barmodel", "mode": "partwhole", "whole": w, "parts": [a, b]}
+add_support(L, {
+    "prereq": [
+        S(["Put 7 red counters and 1 yellow counter on a part-whole mat.", "Push them together into the whole.", "Count all: 8."],
+          ["Draw a part-whole model: 7 and 1.", "Write 8 in the whole."], "“7 and 1 make 8. The parts make the whole.”", [PW(8, 7, 1), CT(8)]),
+        S(["Put 10 counters in the whole circle.", "Move 8 into one part.", "Count the rest into the other part: 2."],
+          ["Draw a ten frame with 8 dots.", "Count the empty squares: 2."], "“10 is the whole. 8 is a part. The other part is 2.”", [PW(10, 8, 2), {"k": "tenframe", "count": 8}]),
+        S(["Put 7 counters in a row.", "Sweep 1 counter off the table.", "Count what is left: 6."], ["Draw 7 dots.", "Cross out 1. Count the rest: 6."],
+          "“Take away means 1 goes. 6 are left.”", [CT(7), {"k": "numbertrack", "from": 0, "to": 10, "marker": 7}]),
+    ],
+    "ido": [
+        S(["Put 2 red and 3 green counters in the whole of a part-whole mat.", "Move them to the parts: 2 and 3. Push back: 5.",
+           "Cover the red part with your hand: 3 are left. That is 5 − 2 = 3."],
+          ["Draw the model: 5 on top, 2 and 3 below.", "Write 2 + 3 and 3 + 2.", "Cross out 2 of 5 dots: 3 left."],
+          "“The parts make the whole. The whole take away a part leaves the other part.”", [PW(5, 2, 3), BM(5, 2, 3)]),
+        S(["Put 9 counters on a part-whole mat: 5 in one part, 4 in the other.", "Say each fact as you move them.", "Lay 8 fact cards in 2 columns. Count: 8."],
+          ["Draw the model: 9 on top, 5 and 4 below.", "Write 4 add facts on the left, 4 subtract facts on the right.", "Tick each fact: 1 to 8."],
+          "“Same 3 numbers, 8 facts. 4 add and 4 subtract.”", [PW(9, 5, 4), FF(9, 5, 4)]),
+    ],
+    "wedo": [
+        S(["Put 10 counters in the whole at the bottom of the mat.", "Move 3 and 7 into the parts.", "Cover the 3: 7 are left."],
+          ["Draw the model with the whole at the bottom: 10.", "Color the whole one color, the parts another."], "“The whole is the biggest number: 10. It goes first in a subtract fact.”",
+          [PW(10, 3, 7), CT(10, 5)]),
+        S(["Put 5 counters in the whole circle.", "Split them: 4 and 1.", "The whole is 5, not 4."], ["Draw the model: 5 on top, 4 and 1 below.", "Write 5 = 1 + 4."],
+          "“The whole is 5. part + part = whole: 5 = 1 + 4.”", [PW(5, 4, 1), CT(5)]),
+        S(["Put 4 red and 3 yellow counters in a row.", "Cover the red with your hand: 3 are left.", "Cover the yellow: 4 are left."],
+          ["Draw 7 dots: 4 and 3.", "Cross out 4: 3 left. Cross out 3: 4 left."], "“7 take away 4 is 3. 7 take away 3 is 4.”", [PW(7, 4, 3), CT(7)]),
+        S(["Make 4 fact cards for Jo's facts.", "Turn each card the other way round: whole first.", "Now there are 8 cards."],
+          ["Draw the model: 9, 1 and 8.", "Write each fact the other way: 9 = 1 + 8.", "Count all the facts: 8."], "“A fact family has 8 facts. Jo has 4, so there are 4 more.”",
+          [FF(9, 1, 8), PW(9, 1, 8)]),
+    ],
+    "youdo": [
+        S(["Put 2 counters and 1 counter in the parts.", "Push them into the whole: 3.", "Swap the parts: still 3."], ["Draw the model: 3, 2 and 1.", "Write 2 + 1 = 3 and 1 + 2 = 3."],
+          "“Swap the parts. The whole stays the same.”", [PW(3, 2, 1), CT(3)]),
+        S(["Put 8 counters in the whole.", "Take away 6: 2 are left.", "Put them back. Take away 2: 6 are left."], ["Draw 8 dots.", "Cross out 6: 2 left. Then cross out 2: 6 left."],
+          "“Start with the whole, 8. Take away a part. The other part is left.”", [PW(8, 6, 2), CT(8, 4)]),
+        S(["Put 3 counters for the sheep and 5 for the cows.", "Push them together: 8 animals.", "Cover the sheep: 5 cows are left."],
+          ["Draw the model: 8 on top, 3 and 5 below.", "Write 3 + 5 = 8 and 8 − 3 = 5."], "“All the animals are the whole: 8.”", [PW(8, 3, 5), BM(8, 3, 5)]),
+        S(["Put 9 counters in the whole.", "Split them: 2 and 7.", "Say: “9 is equal to 2 plus 7.”"], ["Draw the model: 9, 2 and 7.", "Write the whole first: 9 = 2 + 7."],
+          "“The = can come first. 9 is equal to 2 plus 7.”", [PW(9, 2, 7), CT(9)]),
+        S(["Put 9 counters in the whole.", "Cover 6: 3 are left. Cover 3: 6 are left.", "Say each fact both ways round the =."],
+          ["Draw the model: 9, 6 and 3.", "Write 9 − 6 = 3, then 3 = 9 − 6."], "“Every subtract fact starts with the whole, 9.”", [PW(9, 6, 3), FF(9, 6, 3)]),
+        S(["Put 1 counter on the table.", "Try to take away 6. You can not.", "Start with 6 counters. Take away 1: 5 are left."], ["Draw the model: 6, 1 and 5.", "Write 6 − 1 = 5."],
+          "“The whole must come first. We can not take 6 from 1.”", [PW(6, 1, 5), CT(6)]),
+        S(["Lay out the cards 4, 6 and 10.", "Count out 10 counters: the biggest card is the whole.", "Take away 4: 6 left. Take away 6: 4 left."],
+          ["Draw the model with the 3 cards.", "Write 10 − 4 = 6 and 10 − 6 = 4."], "“The biggest number is the whole: 10.”", [PW(10, 4, 6), CT(10, 5)]),
+        S(["Put 1 red and 3 yellow counters for the T-shirts.", "Say the 4 add facts as you move them.", "Say the 4 subtract facts as you cover a part."],
+          ["Draw the model: 4, 1 and 3.", "Write 4 add facts and 4 subtract facts.", "Tick each fact: 1 to 8."], "“1, 3 and 4 make 8 facts. Count them to check.”",
+          [PW(4, 1, 3), FF(4, 1, 3)]),
+    ],
+    "exit": [
+        S(["Put 7 counters in the whole.", "Take away 2: 5 left. Take away 5: 2 left."], ["Draw 7 dots.", "Cross out 2, then cross out 5."],
+          "“Start with the whole, 7.”", [PW(7, 2, 5), CT(7)]),
+        S(["Put 3 counters on the table.", "Try to take away 8. You can not.", "Start with 8: take away 3, 5 are left."], ["Draw the model: 8, 3 and 5.", "Ring the whole: it goes first."],
+          "“Subtraction does not swap. The whole comes first.”", [PW(8, 3, 5), CT(8)]),
+    ],
+})
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we count birds.", steps=["Touch each bird once.", "Say one number for each bird.", "Write the last number: 6."],
+        point="The last number we say tells how many: 6.", ell="Frame: “There are 6 birds.”", tier2="Put a counter on each bird as you count.",
+        watch="Counting a bird twice. Response: “Touch each bird once.”", tools=[CT(6, 3)],
+        support=S(["Put 6 counters in 2 rows of 3.", "Move each one as you count: 1 to 6."], ["Draw 6 dots.", "Tick each dot as you count."],
+                  "“The last number tells how many: 6.”", [CT(6, 3), {"k": "tenframe", "count": 6}])),
+    _gd(intro="In this box we find the square.", steps=["Look at the 3 shapes.", "Find 4 straight sides, all the same.", "Circle the square."],
+        point="A square has 4 straight sides that are the same length and 4 corners.", ell="Frame: “This is a square. It has 4 sides.”",
+        tier2="Trace each shape with a finger. Count the sides.", watch="Circling the triangle. Response: “Count the sides: 3 or 4?”",
+        tools=[{"k": "shapes2d", "shapes": ["triangle", "square", "circle"], "hideNames": True}],
+        support=S(["Hold a triangle, a square and a circle block.", "Run a finger round each. Count the sides."], ["Draw a square.", "Number its 4 sides."],
+                  "“4 sides, all the same: a square.”", [{"k": "shapes2d", "shapes": ["triangle", "square", "circle"], "show": ["sides"]}])),
+    _gd(intro="In this box 3 more apples come.", steps=["Start at 6.", "Count on 3: 7, 8, 9.", "Write 9."],
+        point="Add more: start with 6 and count on the 3 that come.", ell="Frame: “6 and 3 more is 9.”", tier2="Show 6 fingers. Put up 3 more. Count on.",
+        watch="Counting all from 1 and losing count. Response: “Start at 6. Count on 3.”", tools=[{"k": "tenframe", "count": 6}, {"k": "numbertrack", "from": 0, "to": 10, "marker": 6}],
+        support=S(["Put 6 counters on a ten frame.", "Put 3 more counters on it.", "Count on: 7, 8, 9."], ["Draw a number track 0 to 10.", "Start at 6. Draw 3 hops: 9."],
+                  "“6 and 3 more is 9.”", [{"k": "tenframe", "count": 9}, {"k": "numbertrack", "from": 0, "to": 10, "marker": 6}])),
+    _gd(intro="In this box we find the number after 79.", steps=["Read 78, 79.", "Say the next number.", "Circle 80."],
+        point="After 79 comes 80: 7 tens and 10 ones make 8 tens.", ell="Frame: “After 79 comes 80.”", tier2="Point along the hundred square: 78, 79, 80.",
+        watch="Circling 710. Response: “Count on the hundred square: after 79 is the next row.”", tools=[{"k": "hundred", "shade": [78, 79], "window": [71, 90]}],
+        support=S(["Make 7 bundles of 10 straws and 9 ones.", "Add 1 more one: 10 ones make a new bundle.", "Now 8 bundles: 80."], ["Point along the hundred square row: 78, 79.", "Go to the next row: 80."],
+                  "“10 ones make a new ten. 79 and 1 more is 80.”", [{"k": "bundles", "tens": 7, "ones": 9}, {"k": "hundred", "shade": [79, 80], "window": [71, 90]}])),
+]

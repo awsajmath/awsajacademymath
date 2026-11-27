@@ -28,7 +28,7 @@ def shelf(labels, s=60):
 
 L = dict(
     id="PK_Match_pictures_and_objects", warm_h=30, check_h=46,
-    tools=["counters", "timer"],
+    tools=["objects", "counters", "timer"],
     grade="PK4",
     title="Match pictures and objects",
     ican="I can match an object to its picture.",
@@ -140,44 +140,44 @@ L["learn_guide"] = _gd(intro="In this lesson we will match objects to their pict
                        watch="Matching by color only (a red ball to a red apple card). Response: “Same color. Same thing?”")
 for p, g in zip(L["ido"], [
     _gd(intro="Here is a pear. We find its picture card.", steps=["Say: “I can see a pear.”", "Hold it next to each card: “Same?”", "Put it on the pear card.", "Say the stem."],
-        tools=[{"k": "objects"}], point="Hold the pear on each card. The picture that shows the same thing is the match.", say="“Same? No. Same? Yes!”", student="“The pear matches the picture.”",
+        tools=[{"k": "objects", "label": "Picture counters: find the match", "items": [{"kind": "leaf", "n": 1, "color": "brown"}, {"kind": "apple", "n": 2, "color": "green"}, {"kind": "teddy", "n": 1, "color": "brown"}, {"kind": "cube", "n": 1, "color": "red"}]}], point="Hold the pear on each card. The picture that shows the same thing is the match.", say="“Same? No. Same? Yes!”", student="“The pear matches the picture.”",
         ell="Point: “pear”, “pear”.", tier2="Use a real pear and 2 cards only.", watch="Choosing the acorn (also brown or round). Response: “Is it a pear? Look again.”"),
     _gd(intro="Here is a sheep. We find its picture card.", steps=["Say: “I can see a sheep.”", "Find the sheep card.", "Put the sheep on it.", "Say the stem."],
-        tools=[{"k": "objects"}], point="The picture shows the same thing, even when it is smaller: the same shape, the same color.", say="“How do you know the picture matches?”", student="“The sheep matches the picture.”",
+        tools=[{"k": "objects", "label": "Picture counters: find the match", "items": [{"kind": "leaf", "n": 1, "color": "brown"}, {"kind": "apple", "n": 1, "color": "green"}, {"kind": "teddy", "n": 2, "color": "brown"}, {"kind": "cube", "n": 1, "color": "red"}]}], point="The picture shows the same thing, even when it is smaller: the same shape, the same color.", say="“How do you know the picture matches?”", student="“The sheep matches the picture.”",
         ell="Frame: “They are the same.”", tier2="Use a toy sheep on the card.", watch="Saying it does not match because the card is small. Response: “Same thing. Same shape.”"),
 ]): p["guide"] = g
 for p, g in zip(L["wedo"], [
     _gd(intro="Here is a button. Who can find its card?", steps=["Name it: “button”.", "Find the button card.", "Say why they match."],
-        tools=[{"k": "objects"}], point="Match and say why: the same color and the same shape as the real button.", say="“How do you know?”", student="“The button matches the picture. Same color, same shape.”",
+        tools=[{"k": "objects", "label": "Picture counters: find the match", "items": [{"kind": "leaf", "n": 1, "color": "brown"}, {"kind": "apple", "n": 1, "color": "green"}, {"kind": "teddy", "n": 1, "color": "brown"}, {"kind": "cube", "n": 2, "color": "red"}]}], point="Match and say why: the same color and the same shape as the real button.", say="“How do you know?”", student="“The button matches the picture. Same color, same shape.”",
         ell="Echo: “same color”, “same shape”.", tier2="Give a real button to place on the card.", watch="Pointing without words. Response: “Same color? Same shape?”"),
     _gd(intro="A shadow is a dark picture. It has the same shape.", steps=["Look at the teddy.", "Look at each shadow's shape.", "Find the teddy shape."],
-        tools=[{"k": "objects"}], point="A shadow has no color, only shape. Look at the shape: ears, beak, handle.", say="“Same shape? How do you know?”", student="“The teddy matches the shadow.”",
+        tools=[{"k": "objects", "label": "Picture counters: teddy, fish, cup", "items": [{"kind": "teddy", "n": 2, "color": "brown"}, {"kind": "fish", "n": 1, "color": "orange"}, {"kind": "cup", "n": 1, "color": "blue"}]}], point="A shadow has no color, only shape. Look at the shape: ears, beak, handle.", say="“Same shape? How do you know?”", student="“The teddy matches the shadow.”",
         ell="Teach “shadow” with a lamp and a real teddy.", tier2="Trace the shadow's edge with a finger.", watch="Choosing the duck shadow. Response: “Trace it. Does it have ears?”"),
     _gd(intro="We play snap. Are the cards the same?", steps=["Turn over 2 cards.", "Look: same or different?", "If the same, shout “match!”"],
-        tools=[{"k": "timer"}], point="Two cards match when they show the same thing.", say="“Are they the same? What is the same?”", student="“Match! They are the same.”",
+        tools=[{"k": "timer"}, {"k": "objects", "label": "Picture counters: 2 leaf cards", "items": [{"kind": "leaf", "n": 2, "color": "green"}]}], point="Two cards match when they show the same thing.", say="“Are they the same? What is the same?”", student="“Match! They are the same.”",
         ell="Shout the word together: “match!”", tier2="Play with only 3 kinds of cards.", watch="Shouting “match” for any 2 cards. Response: “Look again. Same?”"),
     _gd(intro="It is tidy-up time. Where does the pencil go?", steps=["Look at the pencil.", "Look at each label.", "Find the pencil picture.", "Put the pencil in that box."],
-        tools=[{"k": "objects"}], point="The picture on the label shows what is in the box. Match the object to the picture.", say="“Where does this belong?”", student="“The pencil goes here. It matches the picture.”",
+        tools=[{"k": "objects", "label": "Picture counters: find the match", "items": [{"kind": "spoon", "n": 2, "color": "green"}, {"kind": "cube", "n": 1, "color": "yellow"}, {"kind": "ball", "n": 1, "color": "blue"}]}], point="The picture on the label shows what is in the box. Match the object to the picture.", say="“Where does this belong?”", student="“The pencil goes here. It matches the picture.”",
         ell="Frame: “It goes here.”", tier2="Use the real class boxes and labels.", watch="Putting it in the nearest box. Response: “Look at the picture. Same?”"),
 ]): p["guide"] = g
 for p, g in zip(L["youdo"], [
     _gd(intro="Here is a mug. Find its picture card.", steps=["Look at the mug.", "Look at each card.", "Circle the mug card."],
-        tools=[{"k": "objects"}], point="★ The card that matches shows the same thing as the mug.", ell="Frame: “The mug matches the picture.”", tier2="Give a real mug and 2 cards.",
+        tools=[{"k": "objects", "label": "Picture counters: find the match", "items": [{"kind": "cup", "n": 2, "color": "blue"}, {"kind": "spoon", "n": 1, "color": "green"}, {"kind": "cube", "n": 1, "color": "yellow"}]}], point="★ The card that matches shows the same thing as the mug.", ell="Frame: “The mug matches the picture.”", tier2="Give a real mug and 2 cards.",
         tell="“Find the card that is the same.”", watch="Circling the key. Response: “Is it a mug? Look again.”"),
     _gd(intro="Match each one to its shadow.", steps=["Touch the teddy.", "Find the teddy shape.", "Draw a line, dot to dot.", "Do the duck, then the mug."],
-        tools=[{"k": "objects"}], point="★ A shadow shows only the shape. Find the same shape: ears, beak, handle.", ell="Say each name, then “shadow”.", tier2="Do the first line together.",
+        tools=[{"k": "objects", "label": "Picture counters: match the pairs", "items": [{"kind": "teddy", "n": 2, "color": "brown"}, {"kind": "fish", "n": 2, "color": "orange"}, {"kind": "cup", "n": 2, "color": "blue"}]}], point="★ A shadow shows only the shape. Find the same shape: ears, beak, handle.", ell="Say each name, then “shadow”.", tier2="Do the first line together.",
         tell="“Look at the shape. Ears? Beak? Handle?”", watch="Lines straight across. Response: “Same shape? Find the teddy.”"),
     _gd(intro="Match each object to its picture card.", steps=["Touch the apple.", "Find the apple card.", "Draw a line.", "Do the car, then the fish."],
-        tools=[{"k": "objects"}], point="★★ Each object has one card that shows the same thing. One line for each pair.", ell="Frame: “The ___ matches the picture.”", tier2="Cover 2 rows; do one at a time.",
+        tools=[{"k": "objects", "label": "Picture counters: match the pairs", "items": [{"kind": "apple", "n": 2, "color": "red"}, {"kind": "car", "n": 2, "color": "red"}, {"kind": "fish", "n": 2, "color": "orange"}]}], point="★★ Each object has one card that shows the same thing. One line for each pair.", ell="Frame: “The ___ matches the picture.”", tier2="Cover 2 rows; do one at a time.",
         tell="“One line for each object.”", watch="Two lines to one card. Response: “Each card has one match.”"),
     _gd(intro="Snap! 2 cards are the same.", steps=["Look at each card.", "Find 2 that are the same.", "Circle both."],
-        tools=[{"k": "objects"}], point="★★★ Find 2 cards that show the same thing. That is a matching pair.", ell="Frame: “The ball matches the ball.”", tier2="Cover the car and cat first.",
+        tools=[{"k": "objects", "label": "Picture counters: car, ball, teddy, ball", "items": [{"kind": "car", "n": 1, "color": "red"}, {"kind": "ball", "n": 2, "color": "blue"}, {"kind": "teddy", "n": 1, "color": "brown"}]}], point="★★★ Find 2 cards that show the same thing. That is a matching pair.", ell="Frame: “The ball matches the ball.”", tier2="Cover the car and cat first.",
         tell="“Find 2 cards that are the same. Circle both.”", watch="Circling only one ball. Response: “Snap needs 2 cards. Find the other one.”",
         reveals="Matches picture to picture. Skip if overloaded."),
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [
     _gd(intro="Here is a ball. Find its picture card.", steps=["Name it: “ball”.", "Find the ball card.", "Say: “The ball matches the picture.”"],
-        tools=[{"k": "objects"}], point="Match object to picture and say the stem.", reveals="Finds the ball card and says the stem. Note who needs the real ball.",
+        tools=[{"k": "objects", "label": "Picture counters: find the match", "items": [{"kind": "teddy", "n": 1, "color": "brown"}, {"kind": "fish", "n": 1, "color": "orange"}, {"kind": "ball", "n": 2, "color": "blue"}]}], point="Match object to picture and say the stem.", reveals="Finds the ball card and says the stem. Note who needs the real ball.",
         ell="Frame: “The ___ matches the picture.”", tier2="Allow the child to hold a real ball next to each card.",
         watch="Pointing to the duck (also yellow). Note it; do not correct during the exit ticket."),
 ]): p["guide"] = g
@@ -186,3 +186,89 @@ for p, g in zip(L["exit"], [
 from defs import _pk_w4 as w
 _E = L["warm4"]
 w.w4(L, [_E[1], w.fingers(2), w.big("ball", word="small", when="earlier grade"), _E[0]])
+
+
+# ---- qw7 (26 Nov additions): Visual / concrete support card on every problem; warm4_guides
+from lessons import _gd as _gd26
+
+
+def _S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _add26(L, cards):
+    for sec, lst in cards.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, sup in zip(L[sec], lst):
+            p["guide"] = str(p.get("guide", "")) + _gd26(support=sup)
+
+
+_O = lambda label, *it: {"k": "objects", "label": label, "items": [dict(zip(("kind", "n", "color"), x)) for x in it]}
+_M = lambda *it: _O("Picture counters: find the match", *it)
+_add26(L, {
+    "prereq": [
+        _S(["Put a real mug, spoon and key on the table.", "Hold a second spoon next to each one."], ["Look at the spoon on the left.", "Point to the same one. Circle it."],
+           "“The spoon matches the spoon.”", [_M(("cup", 1, "blue"), ("spoon", 2, "green"), ("cube", 1, "yellow"))]),
+        _S(["Show a real pear.", "Children touch it and say “pear”."], ["Point to the picture.", "Say: “I can see a pear.”"],
+           "“I can see a pear.”", [_O("Picture counters: name it", ("apple", 1, "green"))]),
+    ],
+    "ido": [
+        _S(["Hold a real pear.", "Put it on each picture card: same?", "Stop at the pear card."], ["Touch each card: same as the pear?", "Point to the pear card."],
+           "“Same? No. Same? Yes! The pear matches the picture.”", [_M(("leaf", 1, "brown"), ("apple", 2, "green"), ("teddy", 1, "brown"), ("cube", 1, "red"))]),
+        _S(["Hold a toy sheep.", "Put it on each picture card.", "Stop at the sheep card."], ["Touch each card: same as the sheep?", "Point to the sheep card."],
+           "“The sheep matches the picture. The picture is smaller, but the same.”", [_M(("leaf", 1, "brown"), ("apple", 1, "green"), ("teddy", 2, "brown"), ("cube", 1, "red"))]),
+    ],
+    "wedo": [
+        _S(["Hold a real button.", "Put it on each picture card."], ["Touch each card: same color, same shape?", "Point to the button card."],
+           "“Same color, same shape. The button matches the picture.”", [_M(("leaf", 1, "brown"), ("apple", 1, "green"), ("teddy", 1, "brown"), ("cube", 2, "red"))]),
+        _S(["Shine a flashlight on a teddy. Look at its shadow.", "Hold the teddy next to each shadow card."], ["Trace the outline of each shadow.", "Find the ears: it is the teddy."],
+           "“Same shape. The teddy matches the shadow.”", [_O("Picture counters: teddy, fish, cup", ("teddy", 2, "brown"), ("fish", 1, "orange"), ("cup", 1, "blue"))]),
+        _S(["Play Snap with real picture cards.", "Put 2 cards side by side: same?"], ["Point to each card and say what it shows.", "Same thing? Say “match!”"],
+           "“Leaf and leaf. Match!”", [_O("Picture counters: 2 leaf cards", ("leaf", 2, "green"))]),
+        _S(["Put labels with pictures on 3 boxes.", "Hold the pencil next to each label.", "Put it in the box with the pencil picture."], ["Point to each label picture.", "Point to the one that shows a pencil."],
+           "“The pencil goes here. It matches the picture.”", [_M(("spoon", 2, "green"), ("cube", 1, "yellow"), ("ball", 1, "blue"))]),
+    ],
+    "youdo": [
+        _S(["Hold a real mug.", "Put it on each card: same?"], ["Look at the mug on top.", "Circle the card that shows a mug."],
+           "“The mug matches the picture.”", [_M(("cup", 2, "blue"), ("spoon", 1, "green"), ("cube", 1, "yellow"))]),
+        _S(["Hold a teddy, a toy duck and a mug.", "Put each one on its shadow."], ["Trace each shadow outline.", "Find its ears, beak or handle. Draw the line."],
+           "“The handle shows it is the mug.”", [_O("Picture counters: match the pairs", ("teddy", 2, "brown"), ("fish", 2, "orange"), ("cup", 2, "blue"))]),
+        _S(["Put a real apple, toy car and toy fish in a line.", "Put each one on its card."], ["Point to the apple on the left.", "Find the apple card. Draw a line."],
+           "“The apple matches the apple card.”", [_O("Picture counters: match the pairs", ("apple", 2, "red"), ("car", 2, "red"), ("fish", 2, "orange"))]),
+        _S(["Lay 4 real picture cards: car, ball, cat, ball.", "Pick up each card. Find one the same."], ["Say what each card shows.", "Circle the 2 that show the same thing."],
+           "“Ball and ball. They match.”", [_O("Picture counters: car, ball, teddy, ball", ("car", 1, "red"), ("ball", 2, "blue"), ("teddy", 1, "brown"))]),
+    ],
+    "exit": [
+        _S(["Hold a real ball.", "Put it on each card: same?"], ["Touch each card: same as the ball?", "Point to the ball card. Say the stem."],
+           "“The ball matches the picture.”", [_M(("teddy", 1, "brown"), ("fish", 1, "orange"), ("ball", 2, "blue"))]),
+    ],
+})
+
+L["warm4_guides"] = [
+    _gd26(intro="In this box we find the yellow duck.", steps=["Look at the 3 ducks.", "Find the yellow one.", "Circle it."],
+          point="We find the duck by its color: yellow.", ell="Frame: “This duck is yellow.”", tier2="Hold a yellow crayon next to each duck.",
+          watch="Circling the red duck. Response: “Is it the same color as my crayon? Yellow?”",
+          tools=[{"k": "objects", "label": "Picture counters: red, blue, yellow", "items": [{"kind": "fish", "n": 1, "color": "red"}, {"kind": "fish", "n": 1, "color": "blue"}, {"kind": "fish", "n": 1, "color": "yellow"}]}],
+          support=_S(["Put a red, a blue and a yellow cube on the table.", "Hold a yellow crayon next to each one.", "Pick the one that matches."], ["Point to each duck and say its color.", "Circle the yellow one."],
+                     "“This duck is yellow.”", [{"k": "objects", "items": [{"kind": "cube", "n": 1, "color": "red"}, {"kind": "cube", "n": 1, "color": "blue"}, {"kind": "cube", "n": 1, "color": "yellow"}]}])),
+    _gd26(intro="In this box we count the fingers.", steps=["Touch each finger.", "Count: 1, 2.", "Say: “2.”"],
+          point="Touch each finger once. The last number we say is how many.", ell="Frame: “There are 2 fingers.”", tier2="Show the same fingers on your hand.",
+          watch="Counting a finger twice. Response: “One touch, one number.”",
+          tools=[{"k": "fingers", "n": 2}],
+          support=_S(["Hold up 2 fingers like the picture.", "Touch each finger and count: 1, 2."], ["Point to each finger in the picture.", "Say the last number."],
+                     "“1, 2. There are 2 fingers.”", [{"k": "fingers", "n": 2}])),
+    _gd26(intro="In this box we find the small ball.", steps=["Look at the 2 balls.", "Which one takes up less space?", "Circle the small ball."],
+          point="Small means it takes up less space.", ell="Frame: “This ball is small.”", tier2="Hold a big and a small real ball.",
+          watch="Circling the big ball. Response: “Show me small with your hands. Which one?”",
+          tools=[{"k": "objects", "items": [{"kind": "ball", "n": 1}, {"kind": "ball", "n": 1, "size": "small"}]}],
+          support=_S(["Hold a big ball and a small ball.", "Which one fits in your hand?"], ["Point to each ball.", "Circle the smaller one."],
+                     "“This ball is small.”", [{"k": "objects", "items": [{"kind": "ball", "n": 1}, {"kind": "ball", "n": 1, "size": "small"}]}])),
+    _gd26(intro="In this box we find the match for the ball.", steps=["Look at the ball on top.", "Look at the 3 below.", "Circle the ball."],
+          point="The match is the one that is the same: the same shape and color.", ell="Frame: “The ball matches the ball.”", tier2="Hold a real ball next to each picture.",
+          watch="Circling the car. Response: “Is it the same as the ball? Same shape?”",
+          tools=[{"k": "objects", "items": [{"kind": "ball", "n": 2, "color": "blue"}, {"kind": "car", "n": 1, "color": "red"}, {"kind": "teddy", "n": 1}]}],
+          support=_S(["Hold a real ball.", "Hold it next to a car, a ball and a cat toy.", "Pick the one that is the same."], ["Point to the ball on top.", "Circle the same one below."],
+                     "“Same? No. Same? Yes! The ball matches the ball.”", [{"k": "objects", "items": [{"kind": "ball", "n": 2, "color": "blue"}, {"kind": "car", "n": 1, "color": "red"}, {"kind": "teddy", "n": 1}]}])),
+]

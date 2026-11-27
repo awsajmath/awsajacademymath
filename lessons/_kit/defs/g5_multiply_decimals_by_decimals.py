@@ -228,7 +228,7 @@ FR = lambda t: f'<p class="frame">{t}</p>'
 NW = lambda t: f'<span style="white-space:nowrap">{t}</span>'
 L["wedo"][3] = dict(prompt="Dates cost QR 1.20 for 1 kg. Max buys 2.5 kg. How much does Max pay?",
                     work=FR(f"12 × 25 = {BOX}") + FR(f"1.20 × 2.5 = {NW('QR ' + BOX)}"), a="300. QR 3.00",
-                    notes="ASK: “Estimate: about QR 1 × 2.5 = QR 2.50, a bit more.” Whole-number fact: 12 × 25 = 300. “1.20 has 2 decimal places, 2.5 has 1: 3 places in all, 3.000 = QR 3.00.” Write money with 2 places.",
+                    notes="ASK: “Estimate: about QR 1 × 2.5 = QR 2.50, a bit more.” Whole-number fact: 12 × 25 = 300. “1.2 is 12 tenths and 2.5 is 25 tenths. Tenths × tenths = hundredths: 300 hundredths = 3.00, so QR 3.00.” Write money with 2 places.",
                     guide=_gd(point="Money: 12 × 25 = 300, so 1.20 × 2.5 = 3.00: QR 3.00.",
                               say="“About QR 1 × 2.5. A bit more.”", ell="Teach “for 1 kg” = the price of 1 kilogram. Frame: “Max pays QR ___.”",
                               tier2="Add: QR 1.20 + QR 1.20 + QR 0.60 (half of 1.20).",
@@ -242,16 +242,16 @@ L["youdo"][2] = dict(stars=1, wide=True, prompt="Circle True or False.",
                                ell="Frame: “3 tenths × 3 tenths = ___ hundredths.”", tier2="Shade a 10 × 10 grid for 0.3 × 0.3.",
                                watch="Circling True for 0.3 × 0.3 = 0.9. Response: “Tenths × tenths: tenths or hundredths?”"))
 L["youdo"][5] = dict(stars=2, prompt="Find 3.5 × 0.4. Circle the answer.", work=mc(["14", "1.4", "0.14", "140"]), a="b) 1.4 (35 × 4 = 140, 1.40)",
-                     guide=_gd(point="★★ Use the fact 35 × 4 = 140; 3.5 × 0.4 has 2 decimal places: 1.40 = 1.4. Estimate: 3.5 × 0.4 is a bit more than 1.",
-                               steps="1. 35 × 4 = 140. 2. 1 + 1 = 2 decimal places: 1.40. 3. Estimate: about 4 × 0.4 = 1.6. 4. Circle b) 1.4.",
+                     guide=_gd(point="★★ Use the fact 35 × 4 = 140; 35 tenths × 4 tenths = 140 hundredths = 1.40 = 1.4. Estimate: 3.5 × 0.4 is a bit more than 1.",
+                               steps="1. 35 × 4 = 140. 2. Tenths × tenths = hundredths: 140 hundredths = 1.40. 3. Estimate: about 4 × 0.4 = 1.6. 4. Circle b) 1.4.",
                                tell="“Estimate first. Which choice is close?”", ell="Read the choices aloud. Frame: “3.5 × 0.4 = ___.”",
                                tier2="Allow a multiplication chart for 35 × 4.",
-                               watch="Circling 0.14 (3 places). Response: “3.5 has 1 place, 0.4 has 1 place: 2 in all.”"))
+                               watch="Circling 0.14. Response: “140 hundredths is more than 1. Check the estimate: about 1.6.”"))
 L["youdo"][7] = dict(stars=3, prompt="Ribbon costs QR 2.40 for 1 m. Ella buys 1.5 m. She pays with QR 5. How much change does she get?",
                      work=FR(f"Cost: {NW('QR ' + BOX)}") + FR(f"Change: {NW('QR ' + BOX)}"), multistep=True,
                      a="2.40 × 1.5 = QR 3.60. 5 − 3.60 = QR 1.40 change",
                      guide=_gd(point="★★★ Two steps: multiply to find the cost (24 × 15 = 360, so QR 3.60), then subtract for the change: QR 1.40.",
-                               steps="1. 24 × 15 = 360. 2. 2 decimal places: 3.60. 3. 5 − 3.60 = 1.40. 4. QR 1.40.",
+                               steps="1. 24 × 15 = 360. 2. Tenths × tenths = hundredths: 360 hundredths = 3.60. 3. 5 − 3.60 = 1.40. 4. QR 1.40.",
                                tell="“2 steps: find the cost first. Then the change.”",
                                ell="Teach “change” = money back. Frame: “Ella gets QR ___ back.”",
                                tier2="Step 1 with the fact 24 × 15. Step 2 with play coins.",
@@ -261,7 +261,7 @@ L["guide"]["We Do"] = L["guide"]["We Do"].replace("<li><b>Money:</b> write 2 pla
 up(L,
    warm4=[
        dict(q='<p class="big">6 × 7 =</p>', a="42", slide="6 × 7 = ___", strand="Multiply", when="fluency", calc=True),
-       dict(q='<p class="big">4.7 + 2.85 =</p>', a="7.55", slide="4.7 + 2.85 = ___", strand="Decimals", when="last week", calc=True),
+       dict(q=f'Write &lt;, &gt; or =.<p class="big">0.8 {BOX} 0.75</p>', a=">", slide="0.8 ___ 0.75", strand="Decimals", when="last week", calc=False),
        dict(q='<p class="big">2,345 × 6 =</p>', a="14,070", slide="2,345 × 6 = ___", strand="Multiply", when="last month", calc=True),
        dict(q=f'A rectangle is 8 m long and 6 m wide. Find the area.<p class="frame">{BOX} m²</p>', a="48 m²",
             slide="A rectangle is 8 m long and 6 m wide. Find the area.", strand="Measurement", when="last term"),
@@ -302,3 +302,108 @@ L["guide"]["We Do"] = L["guide"]["We Do"].replace("<li><b>0.2 × 0.9 = 1.8:</b>"
 
 # R7 (page cap: the last I Do is taught on the slides only)
 L["ido"][-1]["sheet"] = False
+
+
+# ---------- 26 Nov (qw7): visual / concrete support card on every problem + warm-up guides (def-only) ----------
+from lessons import _gd as _gd_s
+
+
+def _S(concrete, visual, say, tools, ideas=None, pt=None):
+    """pt: the problem's own tools (pre-loaded), added in front of the note when the note has none."""
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    if pt: d["_pt"] = pt
+    return d
+
+
+def _add_support(L, S):
+    for sec, lst in S.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, s in zip(L[sec], lst):
+            g = p.get("guide", "")
+            pt = s.pop("_pt", None)
+            top = _gd_s(tools=pt) if pt and "gtools" not in str(g) else ""
+            ng = type(g)(top + g + _gd_s(support=s))
+            if hasattr(g, "kw"): ng.kw = dict(g.kw, support=s)
+            p["guide"] = ng
+
+
+DG = lambda a, b=0: {"k": "decimalgrid", "shaded": a, **({"shaded2": b} if b else {})}
+AR = lambda r, c: {"k": "array", "rows": r, "cols": c, "showTotal": True}
+PV = lambda d: {"k": "pvchart", "cols": ["O", "t", "h"], "digits": d}
+COL = lambda a, b: {"k": "column", "op": "×", "a": a, "b": b}
+_add_support(L, {
+    "prereq": [
+        _S(["Make 3 rows of 4 counters.", "Count: 12."], ["Draw an array 3 by 4.", "Count in 4s: 4, 8, 12."], "“3 × 4 is 3 equal rows of 4.”", [AR(3, 4)], pt=[AR(3, 4)]),
+        _S(["Take a hundred flat (1 whole).", "Put 12 small cubes on it: 12 hundredths.", "1 ten stick and 2 cubes: 1 tenth, 2 hundredths."],
+           ["Shade 12 squares on a hundred grid.", "Write 0.12 on a chart: O 0, t 1, h 2."], "“Each small square is 1 hundredth.”", [DG(12), PV("0.12")], pt=[DG(12), PV("0.12")]),
+        _S(["Make 4 groups of 3 tenth sticks.", "Count the tenths: 12.", "10 tenths make 1 whole: 1.2."], ["Number line 0 to 2 in tenths.", "4 jumps of 0.3: 0.3, 0.6, 0.9, 1.2."],
+           "“4 lots of 3 tenths is 12 tenths: 1.2.”", [{"k": "numberline", "from": 0, "to": 2, "step": 0.1, "decimals": 1, "labels": [0, 1, 2], "jumps": [[0, 0.3, "0.3"], [0.3, 0.6, "0.3"], [0.6, 0.9, "0.3"], [0.9, 1.2, "0.3"]]}],
+           pt=[{"k": "pvchart", "cols": ["O", "t"], "digits": "1.2"}, {"k": "barmodel", "mode": "equal", "groups": 4, "each": 0.3, "total": "?", "answer": 1.2}]),
+    ],
+    "ido": [
+        _S(["Lay a clear 10 by 10 grid on paper: 1 whole.", "Cover 3 columns with blue strips: 0.3.", "Cover 4 rows with yellow strips: 0.4. Count the overlap: 12."],
+           ["Draw the grid. Shade 3 columns, then 4 rows.", "The green overlap is 12 hundredths: 0.12."], "“0.3 of 0.4 is part of a part, so it is small: 12 hundredths.”",
+           [DG(30, 40), AR(3, 4)], pt=[DG(30, 40), AR(3, 4)]),
+        _S(["Show 1.2 as 12 tenth sticks.", "Take 3 tenths of each: think 12 × 3 = 36.", "Tenths of tenths are hundredths: 36 hundredths."],
+           ["Area model: 1.2 by 0.3 on grid paper (1 whole and 2 tenths across).", "Count the small squares: 36 hundredths = 0.36."],
+           "“12 tenths × 3 tenths = 36 hundredths.”", [AR(3, 12), PV("0.36")], pt=[COL(12, 3), PV("0.36")]),
+    ],
+    "wedo": [
+        _S(["Estimate: 2 × 0.2 = 0.4.", "Think 24 × 2 = 48.", "24 tenths × 2 tenths = 48 hundredths: 0.48."],
+           ["Area model: 2.4 across, 0.2 down, on grid paper.", "Count the small squares: 48 hundredths."], "“Our estimate was 0.4. 0.48 is close.”",
+           [AR(2, 24), PV("0.48")], pt=[COL(24, 2), PV("0.48")]),
+        _S(["Put QR 1.20 in coins for each kg: 2 kg is QR 2.40.", "Half a kg is half of QR 1.20: QR 0.60.", "QR 2.40 + QR 0.60 = QR 3.00."],
+           ["Bar model: 2.5 bars of QR 1.20.", "1.20 + 1.20 + 0.60 = 3.00."], "“2.5 kg is 2 kg and half a kg.”",
+           [{"k": "coins", "bills": [1, 1], "coins": [50, 50], "price": "QR 3.00"}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [1.2, 1.2, 0.6], "unit": "QR", "answer": 3}],
+           pt=[COL(12, 25), {"k": "coins", "bills": [1], "coins": [10, 10], "price": "QR 1.20"}]),
+    ],
+    "youdo": [
+        _S(["Line 1: shade 3 columns and 3 rows on a hundred grid. Count: 9 squares.", "Line 2: 1 column and 1 row: 1 square.", "Line 3: 5 columns and 4 rows: 20 squares."],
+           ["Draw 3 small grids, one for each line.", "Write the overlap as hundredths."], "“Tenths × tenths = hundredths. The answer is smaller than both.”",
+           [DG(30, 30), DG(10, 10), DG(50, 40)], pt=[DG(30, 30), DG(50, 40)]),
+        _S(["Cover 2 columns blue and 3 rows yellow on a hundred grid.", "Count the green overlap: 6."], ["Shade the grid: 2 columns, 3 rows.", "6 hundredths: 0.06."],
+           "“6 small squares are 6 hundredths.”", [DG(20, 30), AR(2, 3)], pt=[DG(20, 30)]),
+        _S(["Estimate: about 1 × 0.2 = 0.2.", "Think 13 × 2 = 26.", "13 tenths × 2 tenths = 26 hundredths."],
+           ["Area model: 1.3 across, 0.2 down.", "26 small squares: 0.26."], "“Tenths × tenths = hundredths: 0.26.”", [AR(2, 13), PV("0.26")], pt=[COL(13, 2), PV("0.26")]),
+        _S(["Estimate: about 4 × 0.4 = 1.6.", "Think 35 × 4 = 140.", "140 hundredths = 1 whole and 40 hundredths: 1.4."],
+           ["Area model: 3.5 across, 0.4 down.", "Count: 140 hundredths. Circle 1.4."], "“Which choice is close to 1.6? 1.4.”", [AR(4, 35), PV("1.40")], pt=[COL(35, 4), PV("1.40")]),
+        _S(["Shade 3 columns and 2 rows on a hundred grid.", "Count the overlap: 6 squares.", "6 hundredths is 0.06, not 0.6."],
+           ["Draw the grid and the overlap.", "0.6 would be 60 squares: too many."], "“The product is smaller than 0.2, so 0.6 cannot be right.”",
+           [DG(30, 20), DG(6)], pt=[DG(30, 20)]),
+        _S(["Put QR 2.40 for 1 m, then half of it (QR 1.20) for half a meter.", "Cost: QR 3.60.", "From QR 5, count on from QR 3.60 to QR 5: QR 1.40."],
+           ["Bar model: 2.40 + 1.20 = 3.60.", "Bar model: whole 5, parts 3.60 and ?: 1.40."], "“First the cost. Then the change from QR 5.”",
+           [{"k": "barmodel", "mode": "partwhole", "whole": 5, "parts": [3.6, "?"], "unit": "QR", "answer": 1.4}, {"k": "coins", "bills": [5], "price": "QR 3.60"}],
+           pt=[COL(24, 15), {"k": "column", "op": "-", "a": "5.00", "b": "3.60"}]),
+    ],
+    "exit": [
+        _S(["Shade 6 columns and 3 rows on a hundred grid.", "Count the overlap: 18."], ["Think 6 × 3 = 18.", "18 hundredths: 0.18."], "“6 tenths × 3 tenths = 18 hundredths.”",
+           [DG(60, 30), AR(3, 6)], pt=[DG(60, 30)]),
+        _S(["Estimate: about 1 × 0.2 = 0.2.", "Think 14 × 2 = 28: 28 hundredths."], ["Area model: 1.4 across, 0.2 down.", "28 small squares: 0.28."],
+           "“14 tenths × 2 tenths = 28 hundredths.”", [AR(2, 14), PV("0.28")], pt=[COL(14, 2), PV("0.28")]),
+    ],
+})
+
+L["warm4_guides"] = [
+    _gd_s(intro="In this box we multiply 6 × 7.", steps=["Think 5 × 7 = 35.", "Add one more 7: 42.", "Write 42."],
+          point="6 groups of 7 is 5 groups of 7 and 1 more group.", ell="Frame: “6 times 7 is ___.”", tier2="Multiplication chart: column 7, row 6.",
+          watch="Writing 48 or 36. Response: “5 sevens is 35. Add one 7.”", tools=[{"k": "multchart", "col": 7, "hit": [6, 7]}, AR(6, 7)],
+          support=_S(["Make 6 rows of 7 counters.", "Count 5 rows (35) and 1 more row: 42."], ["Draw an array 6 by 7.", "Split it into 5 rows and 1 row."],
+                     "“6 × 7 is 6 equal rows of 7.”", [AR(6, 7)])),
+    _gd_s(intro="In this box we compare 0.8 and 0.75.", steps=["Write 0.8 as 0.80.", "Compare tenths: 8 and 7.", "8 tenths is more: write >."],
+          point="We compare the biggest place first: 8 tenths is more than 7 tenths.", ell="Frame: “0.8 is greater than 0.75.”", tier2="Decimal grid: 80 and 75 hundredths.",
+          watch="Writing < because 75 is more than 8. Response: “Compare the tenths first.”", tools=[DG(80), DG(75)],
+          support=_S(["Show 0.8 and 0.75 with place value counters.", "Line up the tenths: 8 and 7."], ["Shade 0.8 and 0.75 on two hundred grids.", "0.8 covers more squares."],
+                     "“0.8 is 80 hundredths. 80 is more than 75.”", [PV("0.80"), PV("0.75")])),
+    _gd_s(intro="In this box we multiply 2,345 × 6.", steps=["5 × 6 = 30: write 0, exchange 3 tens.", "4 tens × 6 = 24 tens, + 3 = 27: write 7, exchange 2.", "3 hundreds × 6 = 18, + 2 = 20: write 0, exchange 2.", "2 thousands × 6 = 12, + 2 = 14: write 14,070."],
+          point="We multiply each place by 6 and exchange 10 of a place for 1 of the next.", ell="Frame: “2,345 times 6 is ___.”", tier2="Place value counters: 6 rows of 2,345.",
+          watch="Forgetting the exchanged digits. Response: “Write the exchange small, then add it.”", tools=[COL("2,345", 6), {"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": 2345}],
+          support=_S(["Show 2,345 with place value counters, 6 times.", "Count each column; exchange groups of 10."], ["Area model: 2,000 + 300 + 40 + 5 by 6.", "12,000 + 1,800 + 240 + 30 = 14,070."],
+                     "“6 groups of 2,345: each place times 6.”", [{"k": "pvchart", "cols": ["TTh", "Th", "H", "T", "O"], "digits": 14070}, COL("2,345", 6)])),
+    _gd_s(intro="In this box we find the area of a rectangle 8 m by 6 m.", steps=["Area = length × width.", "8 × 6 = 48.", "Write 48 m²."],
+          point="Area counts the squares inside: 6 rows of 8 squares.", ell="Frame: “The area is ___ square meters.”", tier2="Grid paper: draw 8 by 6 and count.",
+          watch="Writing 28 m (the perimeter). Response: “Area is the squares inside.”", tools=[AR(6, 8), {"k": "grid", "cols": 8, "rows": 6}],
+          support=_S(["Cover a rectangle with square tiles: 6 rows of 8.", "Count the tiles: 48."], ["Draw it on grid paper.", "Count in 8s: 8, 16 ... 48."],
+                     "“Area is how many squares cover the shape.”", [{"k": "grid", "cols": 8, "rows": 6}])),
+]
+for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g

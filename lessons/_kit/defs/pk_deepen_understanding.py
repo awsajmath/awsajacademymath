@@ -261,3 +261,89 @@ for p, g in zip(L["exit"], [
 from defs import _pk_w4 as w
 _E = L["warm4"]
 w.w4(L, [w.nextnum([7, 8, 9]), _E[1], w.night(when="last term"), _E[0]])
+
+
+# ---- qw7 (26 Nov additions): intro + pre-loaded tools + Visual / concrete support card on every problem; warm4_guides
+from lessons import _gd as _gd26
+
+
+def _S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _add26(L, cards):
+    """cards: {section: [(intro, tools, support), ...]}; adds an intro and tools at the top (if the note has none) and the card."""
+    for sec, lst in cards.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, (intro, tools, sup) in zip(L[sec], lst):
+            g = str(p.get("guide", ""))
+            head = _gd26(intro=intro if "<h4>Introduce</h4>" not in g else None,
+                         tools=tools if "gtools" not in g.split("gsupport")[0] else None)
+            p["guide"] = head + g + _gd26(support=sup)
+
+_TF = lambda n: {"k": "tenframe", "count": n, "frames": 1}
+_OB = lambda kind, n, col=None: {"k": "objects", "kind": kind, "n": n, **({"color": col} if col else {})}
+_add26(L, {
+    "prereq": [
+        (None, None, _S(["Put 3 counters on one plate and 5 on the other.", "Line them up in 2 rows, one under one.", "The row that goes on is more: 5."],
+                        ["Draw a line from each marble to one on the other plate.", "The plate with marbles left over has more."], "“5 is more than 3: it has some left over.”",
+                        [{"k": "compare", "a": 3, "b": 5}, _TF(5)])),
+        (None, None, _S(["Put 4 counters on a ten frame, one in each box.", "Count: 1, 2, 3, 4. Stop."], ["Color 1 box, say 1.", "Keep going and stop at 4."],
+                        "“One box for each number. Stop at 4.”", [_TF(4), {"k": "fingers", "n": 4}])),
+    ],
+    "ido": [
+        (None, None, _S(["Float a small foil boat in a tub.", "Add marbles one at a time and count.", "It sinks at 5: it held 4."], ["Point to the floating boat: count 4.", "Point to the sinking boat: 5 is too many."],
+                        "“The boat held 4. The 5th made it sink.”", [_TF(4), _TF(5)])),
+        (None, None, _S(["Make a bigger foil boat with higher sides.", "Add marbles one at a time and count.", "It holds more: 8."], ["Point to the small boat: 4.", "Point to the big boat: 8. 8 is more."],
+                        "“A bigger boat holds more marbles.”", [_TF(8), {"k": "compare", "a": 4, "b": 8}])),
+    ],
+    "wedo": [
+        (None, None, _S(["Put a counter on each leg: hen 2, goat 4.", "Move the counters onto a ten frame.", "Count them all: 6."], ["Color 2 boxes for the hen, 4 for the goat.", "Count all the colored boxes: 6."],
+                        "“2 legs and 4 legs make 6 legs altogether.”", [_TF(6), {"k": "partwhole", "whole": 6, "parts": [2, 4]}])),
+        (None, None, _S(["Put 3 toy ducks here and 2 there.", "Count them all, touching each one: 5."], ["Draw 3 dots and 2 dots.", "Count all the dots: 5."],
+                        "“3 here and 2 there: 5 altogether.”", [_TF(5), {"k": "dotcards", "n": 5, "layout": "frame", "parts": [3, 2]}])),
+        (None, None, _S(["Make 3 towers of cubes: Ali 3, Mona 6, Sara 4.", "Stand them side by side. The tallest has the most."], ["Point to each boat and count: 3, 6, 4.", "Find 6 on the number track: the furthest along."],
+                        "“6 is the most: it comes last when we count.”", [{"k": "numbertrack", "from": 1, "to": 6, "marker": 6}, {"k": "unitmeasure", "mode": "height", "unit": "cubes", "units": True, "items": [{"name": "Ali", "len": 3, "color": "red"}, {"name": "Mona", "len": 6, "color": "blue"}, {"name": "Sara", "len": 4, "color": "yellow"}]}])),
+        (None, None, _S(["Put a counter on each leg: the fish has none, the hen has 2.", "Count the counters: 2."], ["Color 0 boxes for the fish, 2 for the hen.", "Count: 2."],
+                        "“0 and 2 make 2 legs altogether.”", [_TF(2), {"k": "partwhole", "whole": 2, "parts": [0, 2]}])),
+    ],
+    "youdo": [
+        (None, None, _S(["Put a counter on each marble.", "Count the counters: 5."], ["Touch each marble and count.", "Circle 5."],
+                        "“The last number tells how many: 5.”", [_TF(5), {"k": "numcards", "from": 4, "to": 6}])),
+        (None, None, _S(["Make cube towers for each boat: 3, 7, 5.", "Stand them side by side. The tallest has the most: 7."], ["Count each boat: 3, 7, 5.", "Find which comes last on the track: 7."],
+                        "“7 is the most.”", [{"k": "numbertrack", "from": 1, "to": 7, "marker": 7}, {"k": "unitmeasure", "mode": "height", "unit": "cubes", "units": True, "items": [{"name": "boat 1", "len": 3, "color": "red"}, {"name": "boat 2", "len": 7, "color": "blue"}, {"name": "boat 3", "len": 5, "color": "yellow"}]}])),
+        (None, None, _S(["Put a counter on each hen leg: 2 and 2.", "Move them onto a ten frame. Count: 4."], ["Color 1 box for each leg.", "Count the colored boxes: 4."],
+                        "“2 legs and 2 legs make 4 legs.”", [_TF(4), {"k": "partwhole", "whole": 4, "parts": [2, 2]}])),
+        (None, None, _S(["Put 4 counters in one bowl and 3 in the other.", "Count them all: 7."], ["Draw 4 dots and 3 dots.", "Count all the dots: 7. Circle 7."],
+                        "“4 here and 3 there: 7 altogether.”", [_TF(7), {"k": "dotcards", "n": 7, "layout": "frame", "parts": [4, 3]}])),
+    ],
+    "exit": [
+        (None, None, _S(["Put a counter on each marble.", "Move each one onto a ten frame. Count: 6."], ["Color 1 box for each marble.", "Count the colored boxes: 6."],
+                        "“One box for each marble: 6 altogether.”", [_TF(6), _OB("ball", 6)])),
+    ],
+})
+
+L["warm4_guides"] = [
+    _gd26(intro="In this box we find the next number.", steps=["Say the numbers: 7, 8, 9.", "Say the next number.", "It is 10."],
+          point="The next number is 1 more: after 9 comes 10.", ell="Frame: “After 9 comes 10.”", tier2="Step along a floor number track.",
+          watch="Saying 8. Response: “Count on from 9.”", tools=[{"k": "numbertrack", "from": 6, "to": 11, "marker": 9, "hide": [10]}],
+          support=_S(["Walk on a floor number track: 7, 8, 9.", "Step 1 more and say it: 10."], ["Point to 7, 8, 9 on the track.", "Step 1 box along: 10."],
+                     "“1 more than 9 is 10.”", [{"k": "numbertrack", "from": 6, "to": 11, "marker": 9, "hide": [10]}, _TF(9)])),
+    _gd26(intro="In this box we find the triangle.", steps=["Look at the 3 shapes.", "Count the corners.", "Circle the shape with 3 corners."],
+          point="A triangle has 3 straight sides and 3 corners.", ell="Frame: “This is a triangle. It has 3 corners.”", tier2="Trace each shape with a finger.",
+          watch="Circling the square. Response: “Count the corners: 3 or 4?”", tools=[{"k": "shapes2d", "shapes": ["circle", "square", "triangle"], "hideNames": True}],
+          support=_S(["Hold a circle, a square and a triangle block.", "Touch each corner and count."], ["Draw a triangle.", "Dot its 3 corners."],
+                     "“3 corners, 3 sides: a triangle.”", [{"k": "shapes2d", "shapes": ["circle", "square", "triangle"], "show": ["vertices"]}])),
+    _gd26(intro="In this box we find the night picture.", steps=["Look at both pictures.", "Find the moon.", "Circle the night picture."],
+          point="At night it is dark and we see the moon and stars.", ell="Frame: “It is night. I see the moon.”", tier2="Talk about day and night: sun, moon.",
+          watch="Circling the sunny picture. Response: “Do we see the sun at night?”", tools=[{"k": "clock", "time": "8:00"}],
+          support=_S(["Hold up a sun card and a moon card.", "Act: wake up (sun), sleep (moon)."], ["Point to the sun: day.", "Point to the moon: night. Circle it."],
+                     "“Night is dark. We see the moon.”", [{"k": "clock", "time": "8:00"}])),
+    _gd26(intro="In this box we find the ball under the table.", steps=["Look at each picture.", "Find the ball below the table.", "Circle that picture."],
+          point="Under means below something: the table is over the ball.", ell="Frame: “The ball is under the table.”", tier2="Put a real ball on, then under, a table.",
+          watch="Circling the ball on the table. Response: “Is the ball below the table?”", tools=[{"k": "position", "obj": "ball", "hide": True}],
+          support=_S(["Put a ball on a table. Say “on”.", "Put it under the table. Say “under”."], ["Point to the table in each picture.", "Is the ball below it?"],
+                     "“Under means below.”", [{"k": "position", "obj": "ball", "hide": True}])),
+]

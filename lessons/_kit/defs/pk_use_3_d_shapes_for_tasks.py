@@ -223,3 +223,81 @@ for p, g in zip(L["exit"], [
 from defs import _pk_w4 as w
 _E = L["warm4"]
 w.w4(L, [w.fingers(3), w.night(when="last term"), _E[0], _E[1]])
+
+
+# ---- qw7 (26 Nov additions): Visual / concrete support card on every problem; warm4_guides
+def _S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _add26(L, cards):
+    for sec, lst in cards.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, sup in zip(L[sec], lst):
+            p["guide"] = str(p.get("guide", "")) + _gd(support=sup)
+
+
+_3 = lambda *sh, **k: [{"k": "shapes3d", "shapes": list(sh), **k}]
+_add26(L, {
+    "prereq": [
+        _S(["Put a real cube, cone and ball in a feely bag.", "Find the one with a point on top and a round flat bottom."], ["Point to each shape.", "Circle the one with a point: the cone."],
+           "“A cone has a point and a round flat face.”", _3("cube", "cone", "sphere")),
+        _S(["Hold a real tin and a box.", "Rub every side: flat or curved?"], ["Point to each face in the picture.", "Circle the shape with no curved part."],
+           "“The box has only flat faces. The tin has a curved surface.”", _3("cylinder", "cuboid", show=["faces"])),
+    ],
+    "ido": [
+        _S(["Rub a real ball, cone and tin: curved.", "Roll each one on the carpet."], ["Trace the curved part of each shape in the picture."],
+           "“A curved surface can roll.”", _3("sphere", "cone", "cylinder")),
+        _S(["Rub each face of a real cube, box and pyramid: flat.", "Try to roll them: they slide or stay."], ["Point to each flat face in the picture."],
+           "“Flat faces do not roll. They can sit and stack.”", _3("cube", "cuboid", "square pyramid", show=["faces"])),
+    ],
+    "wedo": [
+        _S(["Make a ramp with a book.", "Let go of a ball, then a cube."], ["Draw an arrow down the ramp for the shape that rolls.", "Draw a stop sign for the one that stays."],
+           "“The ball has a curved surface, so it rolls. The cube has flat faces, so it stays.”", _3("sphere", "cube")),
+        _S(["Build a box and a cube tower. Put a ball on top.", "Watch it roll off. Try a cube instead."], ["Point to the top of the tower: flat.", "Point to the ball: curved."],
+           "“A curved surface rolls off. Flat faces stay on.”", _3("cuboid", "cube", "sphere")),
+        _S(["Try each real shape at the bottom of a tower.", "Put a cube on top of each: does it stay?"], ["Point to the flat top and bottom of the box.", "Circle it."],
+           "“The box has a flat top and a flat bottom, so the tower stands.”", _3("cuboid", "cylinder", "square pyramid", "sphere")),
+        _S(["Put a cone and a ball on top of a block tower.", "Which one stays?"], ["Point to the flat face at the bottom of the cone.", "Point to the ball: no flat face."],
+           "“The cone has a flat face to sit on. The ball rolls off.”", _3("cone", "sphere", show=["faces2d"])),
+    ],
+    "youdo": [
+        _S(["Put a pyramid and a tin (lying down) on a book ramp.", "Let go: which rolls?"], ["Point to the curved part of each shape.", "Circle the one with a curved surface."],
+           "“The tin has a curved surface, so it rolls.”", _3("square pyramid", "cylinder")),
+        _S(["Try to roll a cube, a pyramid and a ball to a partner.", "Which one rolls every way?"], ["Point to the curved shape.", "Circle the ball."],
+           "“A sphere is curved all over, so it rolls every way.”", _3("cube", "square pyramid", "sphere")),
+        _S(["Roll or stack each real shape.", "Put it by the roll card or the stack card."], ["Point to each shape: curved or flat?", "Draw a line to roll or stack."],
+           "“Curved: rolls. Flat faces: stacks.”", _3("sphere", "cube", "cuboid")),
+        _S(["Build a tower with real cubes and boxes.", "Put a cone on top if you like."], ["Draw a box at the bottom.", "Draw squares on top. A triangle roof last."],
+           "“Flat faces stack, so I use cubes and boxes.”", _3("cube", "cuboid", "cone")),
+    ],
+    "exit": [
+        _S(["Give the child a real ball, cube, cone and box.", "Ask: “Which one will be good in a tower?”"], ["Point to each shape: flat or curved?", "Choose a shape with flat faces."],
+           "“I chose the cube because it has flat faces.”", _3("sphere", "cube", "cone", "cuboid")),
+    ],
+})
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we count the fingers.", steps=["Touch each finger that is up.", "Count: 1, 2, 3.", "Say: “3.”"],
+        point="Count only the fingers that stand up. The last number is how many.", ell="Show 3 fingers and say “3”.", tier2="Copy the hand with your own fingers.",
+        watch="Counting the folded fingers. Response: “Count only the ones that stand up.”", tools=[{"k": "fingers", "n": 3}],
+        support=_S(["Copy the hand: lift 3 fingers.", "Touch each one: 1, 2, 3."], ["Point to each finger that is up.", "Say the last number: 3."],
+                   "“3 fingers up: 3.”", [{"k": "fingers", "n": 3}, {"k": "dotcards", "n": 3}])),
+    _gd(intro="In this box we find the night picture.", steps=["Look at the 2 pictures.", "Find the moon and stars.", "Circle the night picture."],
+        point="At night the sky is dark and we see the moon and stars.", ell="Frame: “It is night. It is dark.”", tier2="Talk about bedtime: what do you see in the sky?",
+        watch="Circling the sun. Response: “Is it dark? Do we see the moon?”", tools=[{"k": "clock", "time": "8:00"}],
+        support=_S(["Turn off the lights: dark like night.", "Hold up a sun card and a moon card."], ["Point to the sun picture: day.", "Point to the moon picture: night."],
+                   "“Dark sky, moon and stars: night.”", [{"k": "clock", "time": "8:00"}])),
+    _gd(intro="In this box we find the group with more fish.", steps=["Look at the 2 groups.", "Match the fish 1 to 1.", "Circle the group with some left over."],
+        point="When we match 1 to 1, the group with some left over has more.", ell="Frame: “This group has more.”", tier2="Put counters on the fish.",
+        watch="Circling the group of 6. Response: “Match them. Which group has some left over?”", tools=[{"k": "compare", "a": 6, "b": 9}],
+        support=_S(["Make 2 lines of counters: 6 and 9.", "Match them 1 to 1.", "The line with counters left over has more."], ["Draw a line from each fish in the small group to one in the big group.", "Point to the ones left over."],
+                   "“Some are left over, so this group has more.”", [{"k": "compare", "a": 6, "b": 9}, {"k": "tenframe", "count": 6, "count2": 9}])),
+    _gd(intro="In this box we find the cylinder.", steps=["Look at the 3 shapes.", "Find the one with 2 round flat faces and a curved side.", "Circle it."],
+        point="A cylinder has 2 flat round faces and a curved surface, like a tin.", ell="Frame: “This is a cylinder.”", tier2="Hold a real tin.",
+        watch="Circling the sphere. Response: “Does it have flat faces?”", tools=[{"k": "shapes3d", "shapes": ["cube", "cylinder", "sphere"]}],
+        support=_S(["Hold a real tin, a cube and a ball.", "Find the one with 2 flat round ends."], ["Point to the flat ends in the picture.", "Circle the cylinder."],
+                   "“2 round flat faces and a curved side: a cylinder.”", [{"k": "shapes3d", "shapes": ["cube", "cylinder", "sphere"], "show": ["faces2d"]}])),
+]

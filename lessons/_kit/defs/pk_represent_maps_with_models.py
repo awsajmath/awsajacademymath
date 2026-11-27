@@ -152,7 +152,7 @@ L["warm_guide"] = _gd(intro="In this warm-up we practice 2 skills from before.",
 for p, g in zip(L["prereq"], [
     _gd(intro="In this problem we find the cat next to the box.",
         steps=["Look at both pictures.", "Find the cat beside the box.", "Circle it."],
-        tools=[{"k": "counters", "n": 1, "color": "red"}],
+        tools=[{"k": "position", "obj": "teddy"}],
         point="Next to means beside, not inside. The place word tells where the cat is.", say="“Where is the cat? How do you know?”", ell="Show “next to” with a teddy and a box. Frame: “The cat is next to the box.”",
         tier2="Act it: a child stands next to a chair, then sits in a box or hoop.",
         watch="Circling the cat in the box. Response: “Is it in or next to? Next to is beside.”"),
@@ -247,3 +247,87 @@ for p, g in zip(L["exit"], [
 from defs import _pk_w4 as w
 _E = L["warm4"]
 w.w4(L, [w.dots(6), _E[1], _E[0], w.pattern_next(["star", "ball", "star", "ball"], ["ball", "star", "car"], "star", when="last month")])
+
+# ---- qw7 b18 (26 Nov additions): Visual / concrete support card on every problem; warm4_guides with tools
+from lessons import _gd as _gd26
+
+
+def _S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _add26(L, cards):
+    for sec, lst in cards.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, sup in zip(L[sec], lst):
+            p["guide"] = str(p.get("guide", "")) + _gd26(support=sup)
+
+
+GM = lambda items, cols=8, rows=5, **k: {"k": "gridmap", "char": "none", "cols": cols, "rows": rows, "items": items, **k}
+FARM = [[1, 3, "tree"], [3, 3, "cow"], [2, 1, "ducks"], [6, 1, "sheep"]]
+SMALL = [[1, 2, "house"], [3, 2, "tree"], [4, 0, "pond"]]
+_add26(L, {
+    "prereq": [
+        _S(["Put a toy cat right beside a box.", "Then put it far from the box.", "Which time is it next to the box?"], ["Point to the box in each picture.", "Find the cat that touches its side."],
+           "“Next to means right beside.”", [{"k": "position", "obj": "teddy"}]),
+        _S(["Put a blue paper pond, a toy house and a toy tree on a tray.", "Point to the pond."], ["Name each thing on the map.", "Find the blue one: the pond."],
+           "“The blue shape on the map is the pond.”", [GM([[1, 2, "house"], [4, 1, "pond"], [4, 2, "tree"]], cols=6, rows=4)]),
+    ],
+    "ido": [
+        _S(["Put a toy farm on a tray: tree, cow, pond with ducks, sheep.", "Touch each toy and name it."], ["Point to each picture on the map.", "Say its name."],
+           "“A map shows the things from above. Each picture is a thing.”", [GM(FARM)]),
+        _S(["Put the toy tree where the map tree is.", "Find the cow on the map: next to the tree.", "Put the toy cow next to the toy tree."],
+           ["Put a finger on the map cow.", "Point to the same place on the tray."], "“Same place as the map: the cow is next to the tree.”", [GM(FARM)]),
+    ],
+    "wedo": [
+        _S(["Put a blue paper pond on the tray.", "Put toy ducks in it."], ["Find the ducks on the map.", "Trace round the pond: the ducks are inside."],
+           "“The ducks are in the pond.”", [GM(FARM)]),
+        _S(["Find the sheep on the map.", "Put the toy sheep next to the pond on the tray.", "Check the map again."], ["Point to the sheep on the map.", "Point to the pond beside it."],
+           "“The sheep are next to the pond, on the map and on the model.”", [GM(FARM)]),
+        _S(["Set up the tray with the cow and the sheep swapped.", "Hold the map next to the tray.", "Check each toy: same place?"],
+           ["Point to the cow on the map, then on the model.", "Not the same: swap the cow and the sheep."], "“The cow and the sheep are in the wrong places. Swap them.”",
+           [GM(FARM, label="Grid map: the map"), GM([[1, 3, "tree"], [3, 3, "sheep"], [2, 1, "ducks"], [6, 1, "cow"]], label="Grid map: the model")]),
+        _S(["Pick a block for the swings, a toy tree and a blue paper pond.", "Put each one where the map shows it."], ["Point to the swings, the tree and the pond on the map.", "Point to the same places on the table."],
+           "“Each block goes in the same place as on the map.”", [GM([[2, 3, "swings"], [6, 3, "tree"], [4, 1, "pond"]]), {"k": "shapes3d", "shapes": ["cube", "cuboid", "cylinder"]}]),
+    ],
+    "youdo": [
+        _S(["Build a house, a tree and a pond on a tray.", "Find the tree on the map. Touch the toy tree."], ["Point to the tree on the map: next to the house.", "Find the tree next to the house on the model."],
+           "“The tree is next to the house on both.”", [GM(SMALL, cols=6, rows=4)]),
+        _S(["Put toy ducks in a paper pond.", "Look at the map: ducks in the pond."], ["Find the pond on the model.", "Draw the ducks inside it."],
+           "“On the map the ducks are in the pond, so we draw them in the pond.”", [GM([[1, 2, "house"], [4, 0, "ducks"]], cols=6, rows=4), {"k": "objects", "kind": "fish", "n": 2, "color": "yellow"}]),
+        _S(["Build the map with toys: tree, sheep next to it, house, pond.", "Build model A and model B.", "Find the model with the sheep next to the tree."],
+           ["Point to the sheep on the map: next to the tree.", "Look at each model for the sheep next to the tree."], "“The bottom model matches: the sheep is next to the tree.”",
+           [GM([[1, 3, "tree"], [3, 3, "sheep"], [6, 3, "house"], [3, 1, "pond"]], label="Grid map: the map")]),
+        _S(["Put a toy house on the tray.", "Look at the map: the tree is next to the house.", "Put the toy tree there."], ["Point to the tree on the map.", "Draw the tree next to the house on the model."],
+           "“The tree goes next to the house, the same as the map.”", [GM(SMALL, cols=6, rows=4)]),
+    ],
+    "exit": [
+        _S(["Put a toy tree, house and ducks on a tray like the map.", "Child touches the house on the map, then on the tray."], ["Point to the house on the map.", "Point to the house on the model."],
+           "“The house is next to the tree.”", [GM([[1, 3, "tree"], [3, 3, "house"], [5, 1, "ducks"]])]),
+    ],
+})
+
+L["warm4_guides"] = [
+    _gd26(intro="In this box we count dots.", steps=["Touch each dot once.", "Say one number for each dot.", "Say the last number: 6."],
+          point="The last number we say tells how many: 6.", ell="Frame: “There are 6 dots.”", tier2="Put a counter on each dot as you count.",
+          watch="Counting a dot twice. Response: “Touch each dot once.”", tools=[{"k": "dotcards", "n": 6}],
+          support=_S(["Put a counter on each dot.", "Move each counter as you count: 1 to 6."], ["Point to each dot.", "3 and 3: 6."],
+                     "“The last number is how many: 6.”", [{"k": "dotcards", "n": 6}, {"k": "fingers", "n": 6}])),
+    _gd26(intro="In this box we find the full cup.", steps=["Look at the 2 cups.", "Find the one filled to the top.", "Circle it."],
+          point="Full means filled to the top.", ell="Frame: “This cup is full.”", tier2="Fill a real cup to the top.",
+          watch="Circling the nearly empty cup. Response: “Is it filled to the top?”", tools=[{"k": "jug", "scale": False, "jugs": [0.15, 1]}],
+          support=_S(["Fill one cup to the top. Put a little water in another.", "Look at the water in each."], ["Point to the top of each cup.", "Water to the top: full."],
+                     "“Full means to the top.”", [{"k": "jug", "scale": False, "jugs": [0.15, 1]}])),
+    _gd26(intro="In this box we count apples.", steps=["Touch each apple once.", "Count: 1 to 5.", "Circle 5."],
+          point="The last number we say is how many: 5.", ell="Frame: “There are 5 apples.”", tier2="Put a counter on each apple.",
+          watch="Circling 6. Response: “Touch each apple once. Count again.”", tools=[{"k": "objects", "kind": "apple", "n": 5}, {"k": "numcards", "from": 4, "to": 6}],
+          support=_S(["Put a counter on each apple.", "Move them to a five frame: full, 5."], ["Point to each apple.", "Tick each as you count."],
+                     "“5 apples fill a five frame.”", [{"k": "tenframe", "count": 5, "frames": 1}, {"k": "numcards", "from": 4, "to": 6}])),
+    _gd26(intro="In this box we find what comes next.", steps=["Say: star, ball, star, ball.", "Say what comes next.", "Circle the star."],
+          point="Star, ball repeats. After ball comes star.", ell="Frame: “Star comes next.”", tier2="Lay star and ball cards in a row.",
+          watch="Circling the ball. Response: “Say it with me: star, ball, star, ball, ...?”", tools=[{"k": "patternmaker", "pattern": "AB", "items": "objects", "repeats": 2, "blanks": 1}],
+          support=_S(["Lay star, ball, star, ball cards.", "Say each one. Put the next card."], ["Point to each picture and say it.", "Clap on star, tap on ball."],
+                     "“Star, ball repeats. Next is star.”", [{"k": "patternmaker", "pattern": "AB", "items": "objects", "repeats": 2, "blanks": 1}])),
+]

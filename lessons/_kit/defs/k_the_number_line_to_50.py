@@ -220,3 +220,97 @@ L["wedo"][1]["wide"] = True
 
 # R7 (page cap: the last I Do is taught on the slides only)
 L["ido"][-1]["sheet"] = False
+
+# ---- 26 Nov: Visual / concrete support card on every problem, warm-up teacher wording and tools (QA qw7)
+def S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def add_support(L, cards):
+    for sec, lst in cards.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, s in zip(L[sec], lst):
+            p["guide"] = str(p["guide"]) + _gd(support=s)
+
+
+def NLQ(a, b, step, miss):
+    """a number line a..b with the missing numbers as tap-to-show "?" boxes (their labels hidden)."""
+    return {"k": "numberline", "from": a, "to": b, "step": step, "labels": [v for v in range(a, b + 1, step) if v not in miss],
+            "marks": [{"at": v, "show": "?"} for v in miss]}
+
+
+def FILL(a, b, miss, say):
+    """fill a 1s line: count on along the marks."""
+    return S(["Lay number cards " + str(a) + " to " + str(b) + " on a floor number line, 1 on each mark.", "Hop along: 1 hop for each mark. Say each number.",
+              "Put the missing cards " + ", ".join(map(str, miss)) + " on their marks."],
+             ["Draw the line with " + str(b - a + 1) + " marks.", "Start at " + str(a) + ". Write a number under every mark."],
+             say, [NLQ(a, b, 1, miss), {"k": "hundred", "end": 100, "window": [(a // 10) * 10 + 1, (a // 10) * 10 + 20], "shade": list(miss)}])
+
+
+add_support(L, {
+    "prereq": [
+        S(["Show 3 tens and 6 ones with rods and cubes: 36.", "Add 1 cube at a time: 37, 38, 39."], ["Draw the track 36, 37, 38, ___.", "Hop on 1 box: 39."], "“1 more than 38 is 39, not 40.”",
+          [NLQ(34, 40, 1, [39]), {"k": "bundles", "tens": 3, "ones": 9}]),
+        S(["Lay ten rods down 1 at a time: 10, 20, 30.", "3 rods is 30."], ["Draw jumps of 10 on a line from 0.", "Write 10, 20, 30 under them."], "“Count in 10s: 1 more ten each time.”",
+          [NLQ(0, 50, 10, [30]), {"k": "bundles", "tens": 3, "ones": 0}]),
+        S(["Build 27 with 2 rods and 7 cubes.", "Add 1 cube: 28."], ["Draw the track 26, 27, ___.", "Hop on 1 from 27: 28."], "“1 more is the next number: 28.”", [NLQ(25, 30, 1, [28])]),
+    ],
+    "ido": [
+        S(["Put number cards in the boxes of a floor track.", "Now put the same cards on the marks of a floor line."], ["Draw a track with 10 in a box.", "Draw a line with 10 under a mark."],
+          "“On a number line the number sits on the mark.”", [{"k": "numbertrack", "from": 0, "to": 10}, {"k": "numberline", "from": 0, "to": 50, "step": 10, "labels": "all"}]),
+        FILL(30, 40, [33, 36, 38], "“First 30, last 40, it goes up in 1s.”"),
+    ],
+    "wedo": [
+        S(["Stand on 23 on a floor line.", "Step left: 22, 21, 20. These are less than 23."], ["Draw the line 20 to 30.", "Ring 23. Color the marks to its left."], "“Less than 23 is to the left. 23 is not less than 23.”",
+          [{"k": "numberline", "from": 20, "to": 30, "step": 1, "labels": "all", "marks": [23], "jumps": [[23, 22, ""], [22, 21, ""], [21, 20, ""]]}]),
+        S(["Stand on 45 on a floor line.", "Step right: 46, 47, 48, 49, 50. These are greater than 45."], ["Draw the line 40 to 50.", "Ring 45. Color the marks to its right."],
+          "“Greater than 45 is to the right. Do not circle 45.”", [{"k": "numberline", "from": 40, "to": 50, "step": 1, "labels": "all", "marks": [45], "jumps": [[45 + i, 46 + i, ""] for i in range(5)]}]),
+        S(["Put a counter on 30 on a floor line.", "Hop 1 mark at a time and count: 31 to 37.", "Stop at the arrow: 37."], ["Draw the line 30 to 40.", "Write a number under each mark from 30 to the arrow."],
+          "“Start at 30. Count every mark: the arrow is on 37.”", [{"k": "numberline", "from": 30, "to": 40, "step": 1, "labels": [30, 40], "marks": [{"at": 37, "show": "?"}]}]),
+    ],
+    "youdo": [
+        FILL(20, 30, [21, 24, 28], "“Start at 20. Touch every mark: 21, 24, 28.”"),
+        FILL(40, 50, [41, 44, 48], "“Start at 40. Count on to each box.”"),
+        FILL(10, 20, [11, 14, 18], "“Start at 10. 11, 14, 18: the ones are the same as before.”"),
+        S(["Put cards 28, 29, 30 on a floor line.", "Step back: 27, 26, 25. Step on: 31, 32."], ["Draw the line 25 to 32.", "Write the numbers from 28 back, then from 30 on."],
+          "“Start from the numbers you know. Count back, then count on.”", [NLQ(25, 32, 1, [25, 26, 27, 31, 32])]),
+        S(["Put a counter on 20 on a floor line.", "Hop 1 mark at a time: 21 to 26."], ["Draw the line 20 to 30.", "Write a number under each mark up to the arrow: 26."],
+          "“Count the marks from 20, not the gaps: 26.”", [{"k": "numberline", "from": 20, "to": 30, "step": 1, "labels": [20, 30], "marks": [{"at": 26, "show": "?"}]}]),
+        S(["Lay ten rods along a 0 to 50 line, 1 for each jump.", "Count in tens to each arrow: 10, then 40."], ["Draw jumps of 10 from 0.", "Write 10, 20, 30, 40 under the marks."],
+          "“Each mark is 10 more: 10 and 40.”", [NLQ(0, 50, 10, [10, 40]), {"k": "bundles", "tens": 4, "ones": 0}]),
+        S(["Put counters on 43 and 46 on a floor line.", "Stand on the marks between them: 44, 45."], ["Draw the line 40 to 50.", "Ring 43 and 46. Color the marks between."],
+          "“Greater than 43 and less than 46: 44 or 45.”", [{"k": "numberline", "from": 40, "to": 50, "step": 1, "labels": "all", "marks": [43, 46]}]),
+        S(["Lay ten rods along a 0 to 50 line.", "Each rod reaches the next mark: 10 each time."], ["Write 0 and 10 on the first 2 marks.", "Keep going in 10s: 20, 30, 40, 50."],
+          "“0, then 10 on the next mark: it goes up in 10s, not 1s.”", [NLQ(0, 50, 10, [20, 30, 40]), {"k": "bundles", "tens": 5, "ones": 0}]),
+    ],
+    "exit": [
+        FILL(30, 35, [32, 33, 34], "“30, 31, then 32, 33, 34, 35.”"),
+        S(["Lay ten rods along a 0 to 50 line.", "Count in tens: 10, 20, 30, 40, 50."], ["Draw jumps of 10 from 0.", "Write 20 and 30 in the gaps."], "“Each jump is 10: it goes up in 10s.”",
+          [NLQ(0, 50, 10, [20, 30]), {"k": "bundles", "tens": 3, "ones": 0}]),
+    ],
+})
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we count cars.", steps=["Touch each car.", "Say one number for each car.", "Write 8."],
+        point="The last number we say tells how many: 8.", ell="Frame: “There are 8 cars.”", tier2="Put a counter on each car.",
+        watch="Counting a car twice. Response: “Touch each car once.”", tools=[{"k": "objects", "kind": "car", "n": 8}],
+        support=S(["Put 8 toy cars in 2 rows of 4.", "Move each one as you count: 1 to 8."], ["Draw 8 dots.", "Tick each dot as you count."], "“The last number tells how many: 8.”",
+                  [{"k": "objects", "kind": "car", "n": 8}, {"k": "tenframe", "count": 8}])),
+    _gd(intro="In this box we find the triangle.", steps=["Look at the 3 shapes.", "Count the sides: 3 is a triangle.", "Circle it."],
+        point="A triangle has 3 straight sides and 3 corners.", ell="Frame: “This is a triangle. It has 3 sides.”", tier2="Trace each shape with a finger.",
+        watch="Circling the square. Response: “Count the sides: 3 or 4?”", tools=[{"k": "shapes2d", "shapes": ["square", "circle", "triangle"], "show": ["sides"], "hideNames": True}],
+        support=S(["Hold a square, a circle and a triangle tile.", "Put a counter on each side. Find the one with 3."], ["Draw the 3 shapes.", "Number the sides. Ring the one with 3."],
+                  "“3 sides: a triangle.”", [{"k": "shapes2d", "shapes": ["square", "circle", "triangle"], "show": ["sides"]}])),
+    _gd(intro="In this box we count in 10s.", steps=["Say 10, 20, 30.", "The next ten is 40.", "Circle 40."],
+        point="Counting in tens adds 1 ten each time: 30, then 40, not 31.", ell="Choral: “10, 20, 30, 40.”", tier2="Lay down a ten rod for each count.",
+        watch="Circling 31. Response: “1 more ten, not 1 more.”", tools=[NLQ(0, 50, 10, [40])],
+        support=S(["Lay ten rods down 1 at a time: 10, 20, 30.", "1 more rod: 40."], ["Draw jumps of 10 from 0.", "Write 10, 20, 30, 40."], "“30 and 1 more ten is 40.”",
+                  [{"k": "bundles", "tens": 4, "ones": 0}, NLQ(0, 50, 10, [40])])),
+    _gd(intro="In this box we find the taller tower.", steps=["Look at the 2 towers.", "Line up the bottoms.", "Circle the one that goes higher."],
+        point="When the bottoms line up, the taller tower goes higher: 6 cubes is taller than 3.", ell="Frame: “This tower is taller.”", tier2="Build the towers with real cubes.",
+        watch="Circling the shorter tower. Response: “Which goes higher?”", tools=[{"k": "unitmeasure", "mode": "height", "unit": "cubes", "items": [{"name": "1st", "len": 3, "color": "red"}, {"name": "2nd", "len": 6, "color": "blue"}]}],
+        support=S(["Build towers of 3 and 6 cubes.", "Stand them side by side. Which goes higher?"], ["Draw the 2 towers from the same bottom line.", "Ring the higher one."], "“Same bottom. The taller one goes higher.”",
+                  [{"k": "unitmeasure", "mode": "height", "unit": "cubes", "units": True, "items": [{"name": "1st", "len": 3, "color": "red"}, {"name": "2nd", "len": 6, "color": "blue"}]}])),
+]

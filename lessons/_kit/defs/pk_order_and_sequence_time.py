@@ -178,7 +178,7 @@ for p, g in zip(L["youdo"], [
         tell="“What happens after the sprout?”", watch="Circling the seed. Response: “Did the seed come before or after?”"),
     _gd(intro="Three towers. Put them in order: 1 cube, 3 cubes, 5 cubes.",
         steps=["Find the tower with 1 cube: write 1.", "Find the tower with 3 cubes: write 2.", "Find the tower with 5 cubes: write 3."],
-        tools=[{"k": "cube"}, TRACK(3)],
+        tools=[{"k": "cube", "towers": [5, 1, 3]}, {"k": "unitmeasure", "mode": "height", "items": [{"name": "tower A", "len": 5, "color": "blue"}, {"name": "tower B", "len": 1, "color": "red"}, {"name": "tower C", "len": 3, "color": "green"}], "unit": "cubes"}, TRACK(3)],
         point="★★ The tower grows: 1 cube, then 3, then 5. The smallest is first.", ell="Frame: “First 1 cube, then 3, finally 5.”", tier2="Build the 3 towers and line them up.",
         tell="“Start with the smallest tower.”", watch="Writing 1, 2, 3 left to right. Response: “Which tower is first?”"),
     _gd(intro="An egg, then a crack. What happens finally?",
@@ -201,3 +201,87 @@ for p, g in zip(L["exit"], [
 from defs import _pk_w4 as w
 _E = L["warm4"]
 w.w4(L, [w.dots(4), _E[0], _E[1], w.count("duck", 6, [5, 6, 7], when="last month")])
+
+
+# ---- qw7 (26 Nov additions): Visual / concrete support card on every problem; warm4_guides
+from lessons import _gd as _gd26
+
+
+def _S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _add26(L, cards):
+    for sec, lst in cards.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, sup in zip(L[sec], lst):
+            p["guide"] = str(p.get("guide", "")) + _gd26(support=sup)
+
+
+_add26(L, {
+    "prereq": [
+        _S(["Hold a real seed and a flower.", "Ask: “Which comes first? The seed grows into the flower.”"], ["Point to the seed, then the flower.", "Circle the one that comes first."],
+           "“First the seed. Then it grows.”", [TRACK(2, 1)]),
+        _S(["Turn a real sand timer over.", "Watch the sand fall. Stop when it is all at the bottom."], ["Point to the sand in each timer.", "Circle the one with no sand at the top."],
+           "“All the sand is at the bottom. It has finished.”", [{"k": "timer"}]),
+    ],
+    "ido": [
+        _S(["Make a real cheese sandwich.", "Say each step as you do it: first, then, finally."], ["Point to each card: 1, 2, 3.", "Say first, then, finally."],
+           "“First the bread, then the cheese, finally the sandwich is ready.”", [TRACK(3)]),
+        _S(["Lay 7 day cards on the floor, Sunday first.", "Say the days, stepping on each one.", "Stop on Thursday."], ["Point along the week strip.", "Find the cookie: Thursday."],
+           "“On Thursday Jo bakes cookies.”", [TRACK(7, 5)]),
+    ],
+    "wedo": [
+        _S(["Step along the 7 day cards to Friday.", "Step 1 more: Saturday."], ["Point to Friday on the week strip.", "Point to the next day."],
+           "“After Friday comes Saturday.”", [TRACK(7, 6, [7])]),
+        _S(["Lay the 3 plant cards out of order.", "Ask: “What comes first?” Move the seed first."], ["Point to each card.", "Number them 1, 2, 3."],
+           "“First the seed, then the sprout, finally the flower.”", [TRACK(3)]),
+        _S(["Lay the 3 chick cards out of order.", "Move the egg first, then the crack, then the chick."], ["Point to each card.", "Number them 1, 2, 3."],
+           "“First the egg, then the crack, finally the chick.”", [TRACK(3)]),
+        _S(["Step along the day cards: Sunday, Monday, Tuesday.", "Put a ball on Tuesday."], ["Point along the week strip.", "Find Tuesday: day 3."],
+           "“We have P.E. on Tuesday.”", [TRACK(7, 3)]),
+    ],
+    "youdo": [
+        _S(["Hold real bread and a sandwich.", "Ask: “Which do we need first?”"], ["Point to each picture.", "Circle the one that comes first."],
+           "“First the bread.”", [TRACK(2, 1)]),
+        _S(["Lay a seed card and a sprout card.", "Ask: “What grows next?”"], ["Point to the seed, then the sprout.", "Circle what comes next: the flower."],
+           "“Seed, sprout, then the flower.”", [TRACK(3, 2, [3])]),
+        _S(["Build towers of 5, 1 and 3 cubes.", "Stand them in order: short to tall."], ["Count the cubes in each tower.", "Write 1 on the shortest, then 2, then 3."],
+           "“1 cube is the shortest. Then 3. Then 5 is the tallest.”", [{"k": "cube", "towers": [5, 1, 3]}, TRACK(3)]),
+        _S(["Act it out: curl up like an egg, crack open, pop out.", "Ask: “What comes finally?”"], ["Point to the egg, then the crack.", "Draw the chick in the last box."],
+           "“First the egg, then the crack, finally the chick.”", [TRACK(3, 2, [3])]),
+    ],
+    "exit": [
+        _S(["Lay the 3 sandwich cards out of order.", "Move them: first, then, finally."], ["Point to each card.", "Number them 1, 2, 3."],
+           "“First the bread, then the cheese, finally the sandwich.”", [TRACK(3)]),
+    ],
+})
+
+L["warm4_guides"] = [
+    _gd26(intro="In this box we count the dots.", steps=["Touch each dot.", "Count: 1, 2, 3, 4.", "Say: “4.”"],
+          point="Touch each dot once. The last number we say is how many.", ell="Frame: “There are 4 dots.”", tier2="Put a counter on each dot.",
+          watch="Counting a dot twice. Response: “One touch, one number.”",
+          tools=[{"k": "dotcards", "n": 4, "layout": "dice"}],
+          support=_S(["Put a counter on each dot.", "Move them and count: 1 to 4."], ["Point to each dot and count.", "Show 4 fingers."],
+                     "“There are 4 dots.”", [{"k": "dotcards", "n": 4, "layout": "dice"}, {"k": "fingers", "n": 4}])),
+    _gd26(intro="In this box we find the triangle.", steps=["Look at the 3 shapes.", "Count the corners.", "Circle the shape with 3 corners."],
+          point="A triangle has 3 straight sides and 3 corners.", ell="Frame: “This is a triangle.”", tier2="Trace a real triangle tile.",
+          watch="Circling the square. Response: “Count its corners: 4. A triangle has 3.”",
+          tools=[{"k": "shapes2d", "shapes": ["square", "triangle", "circle"], "show": ["sides", "vertices"]}],
+          support=_S(["Hold a triangle tile.", "Touch each corner: 1, 2, 3."], ["Put a dot on each corner of each shape.", "Circle the one with 3 dots."],
+                     "“3 corners. It is a triangle.”", [{"k": "shapes2d", "shapes": ["square", "triangle", "circle"], "show": ["sides", "vertices"]}])),
+    _gd26(intro="In this box we find the taller tower.", steps=["Look at the 2 towers.", "Start at the bottom line.", "Circle the one that goes higher."],
+          point="Taller means it goes higher from the same bottom line.", ell="Frame: “The orange tower is taller.”", tier2="Build 2 real cube towers: 2 and 4.",
+          watch="Circling the short tower. Response: “Which one goes up higher?”",
+          tools=[{"k": "unitmeasure", "mode": "height", "items": [{"name": "purple tower", "len": 2, "color": "purple"}, {"name": "orange tower", "len": 4, "color": "orange"}], "unit": "cubes"}],
+          support=_S(["Build towers of 2 cubes and 4 cubes.", "Stand them side by side on the table."], ["Count the cubes in each tower.", "Circle the tower that goes higher."],
+                     "“Same bottom. The orange tower goes higher. It is taller.”", [{"k": "unitmeasure", "mode": "height", "items": [{"name": "purple tower", "len": 2, "color": "purple"}, {"name": "orange tower", "len": 4, "color": "orange"}], "unit": "cubes"}])),
+    _gd26(intro="In this box we count the ducks.", steps=["Touch each duck.", "Count: 1 to 6.", "Circle 6."],
+          point="The last number we say tells how many ducks.", ell="Frame: “There are 6 ducks.”", tier2="Put a counter on each duck.",
+          watch="Circling 7. Response: “Touch each duck once. What did you say last?”",
+          tools=[{"k": "counters", "n": 6, "color": "yellow"}, {"k": "numcards", "from": 5, "to": 7}],
+          support=_S(["Put a counter on each duck.", "Move them into a ten frame. Count: 6."], ["Point to each duck and count.", "Circle the number you said last."],
+                     "“5 and 1 more. 6 ducks.”", [{"k": "tenframe", "count": 6}])),
+]
