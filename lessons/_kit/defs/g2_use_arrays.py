@@ -79,8 +79,8 @@ L = dict(
              work=frame(f'{BOX} × 3 = 15'), a="5 rows of 3. 5 × 3 = 15"),
         dict(stars=2, prompt="Draw an array to show 3 × 10. Write both facts.", svg=WR(draw_box(320, 200)),
              work=mult() + mult(), a="3 rows of 10. 3 × 10 = 30 and 10 × 3 = 30"),
-        dict(stars=2, prompt="Circle the cards that match the array.",
-             svg=svg.stack(arr(4, 5, r=10, gap=27, color=GRN), card_row(["5 + 5 + 5 + 5", "4 × 5", "4 × 4"]), card_row(["5 × 4", "4 + 4 + 4 + 4 + 4", "25"]), gap=12),
+        dict(stars=2, wide=True, prompt="Circle the cards that match the array.",
+             svg=svg.side_by_side(arr(4, 5, r=16, gap=42, color=GRN), svg.stack(card_row(["5 + 5 + 5 + 5", "4 × 5", "4 × 4"], fs=28, h=58), card_row(["5 × 4", "4 + 4 + 4 + 4 + 4", "25"], fs=28, h=58), gap=16), gap=36),
              work=frame(f'Total = {BOX}'), a="5 + 5 + 5 + 5, 4 × 5, 5 × 4, 4 + 4 + 4 + 4 + 4. The total is 20"),
         dict(stars=3, prompt="Tiny says 4 × 5 = 14. Circle Tiny's mistake.", svg=arr(4, 5, r=12, gap=32, hollow=True),
              work=picks("The middle is empty.", "The rows are equal.") + frame(f'4 × 5 = {BOX}'), a="The middle is empty, so it is not an array. 4 × 5 = 20"),
@@ -286,4 +286,103 @@ upgrade(L, {
         ("In this problem we write two multiplications for 4 rows of 10.", None, [{"k": "array", "rows": 4, "cols": 10, "showTotal": True}]),
         ("In this problem we decide if 12 counters make 5 equal rows.", None, [{"k": "counters", "n": 12, "rows": 5}]),
     ],
+})
+
+
+# ---------------------------------------------------------------- 26 Nov: support cards, warm-up guides (def-only)
+from lessons import _gd as _gd_s
+
+
+class _Gs(str):
+    pass
+
+
+def _S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _G(**kw):
+    g = _Gs(_gd_s(**kw)); g.kw = kw
+    return g
+
+
+def _add_support(L, cards):
+    for sec, lst in cards.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, s in zip(L[sec], lst):
+            g = p.get("guide")
+            kw = dict(getattr(g, "kw", None) or {})
+            if kw:
+                kw["support"] = s
+                p["guide"] = _G(**kw)
+            else:                                   # an older note string: add the card after it
+                assert g, (L["id"], sec, "no guide")
+                p["guide"] = str(g) + _gd_s(support=s)
+
+
+AR = lambda r, c: {"k": "array", "rows": r, "cols": c, "showTotal": True}
+
+
+def _arr(r, c, both=True, extra=None):
+    """support card: an r by c array read by rows (and by columns)."""
+    t = r * c
+    conc = [f"Put {t} counters in {r} rows of {c}.", f"Slide a ruler across each row: {' + '.join([str(c)] * r)} = {t}."]
+    if both:
+        conc.append(f"Slide the ruler down each column: {c} columns of {r}.")
+    vis = [f"Draw {r} rows of {c} dots on squared paper.", f"Ring each row: {r} × {c} = {t}."]
+    if both:
+        vis.append(f"Ring each column: {c} × {r} = {t}.")
+    return _S(conc, vis, f"“Same counters, so the same total: {t}.”", [AR(r, c), {"k": "multchart", "col": c, "hit": [r, c]}], extra)
+
+
+L["warm4_guides"] = [
+    _G(intro="In this box we take 6 from 14.", steps=["Take 4 to get to 10.", "Take 2 more: 8.", "Write 8."],
+       point="6 is 4 and 2: taking 4 first stops at 10.", ell="Frame: “14 − 6 = ___.”", tier2="2 ten frames with 14 counters.",
+       watch="Writing 12. Response: “Take away 6 in all.”", tools=[{"k": "tenframe", "count": 10, "count2": 4}],
+       support=_S(["Put 14 counters on 2 ten frames.", "Take 4 from the second frame, then 2 from the first: 8."], ["Draw a line 8 to 14. Jump −4, then −2."], "“Back to 10 first.”",
+                  [{"k": "tenframe", "count": 10, "count2": 4}])),
+    _G(intro="In this box we read a place value chart.", steps=["Hundreds: 2.", "Tens: 5.", "Ones: 3. Write 253."],
+       point="Each column tells how many of that place: 2 hundreds, 5 tens, 3 ones is 253.", ell="Frame: “2 hundreds, 5 tens and 3 ones is ___.”", tier2="Real counters on a chart.",
+       watch="Writing 235. Response: “Hundreds, then tens, then ones.”", tools=[{"k": "pvchart", "digits": 253}],
+       support=_S(["Put 2 flats, 5 rods, 3 cubes on a chart.", "Read each column."], ["Draw H | T | O. Write 2, 5, 3."], "“The 5 is in the tens: 50.”", [{"k": "pvchart", "digits": 253}])),
+    _G(intro="In this box we count the money.", steps=["10 and 10 is 20.", "20 and 5 is 25.", "Count on 1, 1, 1: 28."],
+       point="Start with the biggest coins and count on.", ell="Frame: “There are ___ dirhams.”", tier2="Coin circles.",
+       watch="Writing 6. Response: “Count the dirhams.”", tools=[{"k": "coins", "coins": [10, 10, 5, 1, 1, 1]}],
+       support=_S(["Lay the coins biggest first.", "Count on: 10, 20, 25, 26, 27, 28."], ["Draw a line 0 to 30. Jump +10, +10, +5, +1, +1, +1."], "“Count the dirhams.”",
+                  [{"k": "coins", "coins": [10, 10, 5, 1, 1, 1]}])),
+    _G(intro="In this box we read the clock.", steps=["The long hand points to 12.", "The short hand points to 11.", "Write 11 o’clock."],
+       point="Long hand on 12 means o’clock; the short hand shows the hour.", ell="Frame: “It is ___ o’clock.”", tier2="A real clock.",
+       watch="Writing 12. Response: “The short hand shows the hour.”", tools=[{"k": "clock", "time": "11:00"}],
+       support=_S(["Set a real clock to 11 o’clock.", "Point to the short hand: 11."], ["Draw a clock: long hand to 12, short hand to 11."], "“The short hand tells the hour.”",
+                  [{"k": "clock", "time": "11:00"}])),
+]
+
+_add_support(L, {
+    "prereq": [_S(["Put 2 counters on each of 4 plates.", "Count in 2s: 2, 4, 6, 8."], ["Draw 4 circles with 2 dots each.", "Count in 2s."], "“4 groups, 2 in each.”",
+                  [{"k": "equalgroups", "groups": 4, "each": 2, "total": 8}]),
+               _S(["Make 3 towers of 5 cubes.", "Count in 5s: 5, 10, 15."], ["Draw a line 0 to 15. Jump 5 three times."], "“Three 5s is 15.”",
+                  [{"k": "numberline", "from": 0, "to": 15, "step": 1, "labels": [0, 5, 10, 15], "jumps": [[0, 5, "+5"], [5, 10, "+5"], [10, 15, "+5"]]}]),
+               _S(["Line up 5 chairs (or counters) across the table: a row.", "Stack 5 cubes going down the page: a column."], ["Draw an arrow across: row. Draw an arrow down: column."],
+                  "“A row goes across. A column goes down.”", [{"k": "array", "rows": 1, "cols": 5}])],
+    "ido": [_arr(3, 5, False), _arr(3, 5, True, "Turn the array a quarter turn: the columns become rows.")],
+    "wedo": [_arr(3, 4),
+             _S(["Deal 14 counters into 4 rows, 1 at a time.", "The rows are 4, 4, 3, 3: not equal.", "Try 2 rows: 7 and 7. Equal."], ["Draw 4 rows and share 14 dots.", "Then draw 2 rows of 7."],
+                "“An array needs every row the same.”", [{"k": "counters", "n": 14, "rows": 7}, AR(2, 7)]),
+             _arr(2, 6, False, "Draw the first row of 6, then the next row under it."),
+             _S(["Build 5 rows of 5 counters.", "Take 1 from the last row: 24, rows not equal.", "Put it back: 25."], ["Write the count at the end of each row: 5, 5, 5, 5, 4."],
+                "“Unequal rows are not an array, so it is not 5 × 5.”", [AR(5, 5)])],
+    "youdo": [_arr(4, 6, False), _S(["Put 12 counters in 3 rows of 4.", "Slide a ruler down each column: 4 columns of 3."], ["Ring each column: 3 + 3 + 3 + 3 = 12.", "4 × 3 = 12."],
+                                    "“A column goes down.”", [AR(3, 4), {"k": "multchart", "col": 3, "hit": [4, 3]}]),
+              _arr(2, 4), _arr(5, 3, False, "Each 3 in the addition is one row."), _arr(3, 10),
+              _S(["Build 4 rows of 5 counters.", "Hold each card next to it: does it give 20?", "5 + 5 + 5 + 5, 4 × 5, 5 × 4 and 4 + 4 + 4 + 4 + 4 match."],
+                 ["Draw the array. Ring rows, then columns.", "Write the total on each card that matches."], "“More than 1 card matches.”", [AR(4, 5)]),
+              _S(["Build Tiny's shape: 14 counters round the edge.", "Fill the middle: 6 more.", "4 rows of 5 is 20."], ["Draw 4 rows of 5 dots. Shade the empty middle ones."],
+                 "“An array is full: every row has 5.”", [AR(4, 5)]),
+              _S(["Count out 8 counters, then 10 more: 18.", "Try 2 rows: 9 each. Try 3 rows: 6 each.", "Try 4 rows: not equal."], ["Draw 2 rows of 9 and 3 rows of 6.", "Write 2 × 9 = 18 and 3 × 6 = 18."],
+                 "“Use all 18. Every row the same.”", [{"k": "counters", "n": 18, "rows": 6}, AR(2, 9), AR(3, 6)])],
+    "exit": [_arr(4, 10),
+             _S(["Deal 12 counters into 5 rows.", "The rows are 3, 3, 2, 2, 2: not equal."], ["Draw 5 rows and share 12 dots. Count each row."],
+                "“12 does not share into 5 equal rows.”", [{"k": "counters", "n": 12, "rows": 5}])],
 })
