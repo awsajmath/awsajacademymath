@@ -1550,14 +1550,58 @@
    "ccss": "3.OA.A.2, 4.NBT.B.6"
   },
   {
+   "id": "G2_Divide_2digit_by_1digit_no_exchange",
+   "grade": "G2",
+   "title": "Divide a 2-digit number by a 1-digit number - no exchange",
+   "path": "lessons/g2-divide-a-2-digit-number-by-a-1-digit-number-no-exchange/",
+   "sheet": "lessons/g2-divide-a-2-digit-number-by-a-1-digit-number-no-exchange/sheet.pdf",
+   "extra": "lessons/g2-divide-a-2-digit-number-by-a-1-digit-number-no-exchange/extra.pdf",
+   "slides": 21,
+   "wrm": "WRM Year 3 · Spring Block 1 · Step 7",
+   "ccss": "3.OA.A.2, 4.NBT.B.6"
+  },
+  {
+   "id": "G2_Divide_2digit_by_1digit_with_remainders",
+   "grade": "G2",
+   "title": "Divide a 2-digit number by a 1-digit number - with remainders",
+   "path": "lessons/g2-divide-a-2-digit-number-by-a-1-digit-number-with-remainders/",
+   "sheet": "lessons/g2-divide-a-2-digit-number-by-a-1-digit-number-with-remainders/sheet.pdf",
+   "extra": "lessons/g2-divide-a-2-digit-number-by-a-1-digit-number-with-remainders/extra.pdf",
+   "slides": 19,
+   "wrm": "WRM Year 3 · Spring Block 1 · Step 9",
+   "ccss": "3.OA.A.2, 4.NBT.B.6"
+  },
+  {
+   "id": "G2_Divide_by_3",
+   "grade": "G2",
+   "title": "Divide by 3",
+   "path": "lessons/g2-divide-by-3/",
+   "sheet": "lessons/g2-divide-by-3/sheet.pdf",
+   "extra": "lessons/g2-divide-by-3/extra.pdf",
+   "slides": 22,
+   "wrm": "WRM Year 3 · Autumn Block 3 · Step 7",
+   "ccss": "3.OA.A.2, 3.OA.C.7"
+  },
+  {
    "id": "G2_Divide_by_4",
    "grade": "G2",
    "title": "Divide by 4",
    "path": "lessons/g2-divide-by-4/",
    "sheet": "lessons/g2-divide-by-4/sheet.pdf",
    "extra": "lessons/g2-divide-by-4/extra.pdf",
-   "slides": 23,
+   "slides": 24,
    "wrm": "WRM Year 3 · Autumn Block 3 · Step 10",
+   "ccss": "3.OA.A.2, 3.OA.C.7"
+  },
+  {
+   "id": "G2_Divide_by_8",
+   "grade": "G2",
+   "title": "Divide by 8",
+   "path": "lessons/g2-divide-by-8/",
+   "sheet": "lessons/g2-divide-by-8/sheet.pdf",
+   "extra": "lessons/g2-divide-by-8/extra.pdf",
+   "slides": 23,
+   "wrm": "WRM Year 3 · Autumn Block 3 · Step 13",
    "ccss": "3.OA.A.2, 3.OA.C.7"
   },
   {
@@ -1579,6 +1623,17 @@
    "extra": "lessons/g2-draw-bar-charts/extra.pdf",
    "slides": 18,
    "wrm": "WRM Year 3 · Summer Block 5 · Step 4",
+   "ccss": "2.MD.D.10"
+  },
+  {
+   "id": "G2_Draw_pictograms",
+   "grade": "G2",
+   "title": "Draw pictograms",
+   "path": "lessons/g2-draw-pictograms/",
+   "sheet": "lessons/g2-draw-pictograms/sheet.pdf",
+   "extra": "lessons/g2-draw-pictograms/extra.pdf",
+   "slides": 20,
+   "wrm": "WRM Year 3 · Summer Block 5 · Step 2",
    "ccss": "2.MD.D.10"
   },
   {
@@ -1691,6 +1746,17 @@
    "ccss": ""
   },
   {
+   "id": "G2_Fractions_on_a_number_line",
+   "grade": "G2",
+   "title": "Fractions on a number line",
+   "path": "lessons/g2-fractions-on-a-number-line/",
+   "sheet": "lessons/g2-fractions-on-a-number-line/sheet.pdf",
+   "extra": "lessons/g2-fractions-on-a-number-line/extra.pdf",
+   "slides": 22,
+   "wrm": "WRM Year 3 · Spring Block 3 · Step 7",
+   "ccss": "3.NF.A.2"
+  },
+  {
    "id": "G2_Horizontal_and_vertical",
    "grade": "G2",
    "title": "Horizontal and vertical",
@@ -1702,6 +1768,17 @@
    "ccss": ""
   },
   {
+   "id": "G2_Hours_and_minutes_use_durations",
+   "grade": "G2",
+   "title": "Hours and minutes - use durations",
+   "path": "lessons/g2-hours-and-minutes-use-durations/",
+   "sheet": "lessons/g2-hours-and-minutes-use-durations/sheet.pdf",
+   "extra": "lessons/g2-hours-and-minutes-use-durations/extra.pdf",
+   "slides": 23,
+   "wrm": "WRM Year 3 · Summer Block 3 · Step 9",
+   "ccss": "2.MD.C.7, 3.MD.A.1"
+  },
+  {
    "id": "G2_Hours_and_minutes_use_start_and_end_times",
    "grade": "G2",
    "title": "Hours and minutes - use start and end times",
@@ -1711,6 +1788,17 @@
    "slides": 23,
    "wrm": "WRM Year 3 · Summer Block 3 · Step 8",
    "ccss": "2.MD.C.7, 3.MD.A.1"
+  },
+  {
+   "id": "G2_How_many_ways",
+   "grade": "G2",
+   "title": "How many ways?",
+   "path": "lessons/g2-how-many-ways/",
+   "sheet": "lessons/g2-how-many-ways/sheet.pdf",
+   "extra": "lessons/g2-how-many-ways/extra.pdf",
+   "slides": 21,
+   "wrm": "WRM Year 3 · Spring Block 1 · Step 11",
+   "ccss": "3.OA.A.3"
   },
   {
    "id": "G2_Hundreds",
@@ -1746,6 +1834,17 @@
    "ccss": "2.MD.D.10"
   },
   {
+   "id": "G2_Interpret_pictograms",
+   "grade": "G2",
+   "title": "Interpret pictograms",
+   "path": "lessons/g2-interpret-pictograms/",
+   "sheet": "lessons/g2-interpret-pictograms/sheet.pdf",
+   "extra": "lessons/g2-interpret-pictograms/extra.pdf",
+   "slides": 19,
+   "wrm": "WRM Year 3 · Summer Block 5 · Step 1",
+   "ccss": "2.MD.D.10"
+  },
+  {
    "id": "G2_Inverse_operations",
    "grade": "G2",
    "title": "Inverse operations",
@@ -1766,6 +1865,17 @@
    "slides": 22,
    "wrm": "WRM Year 3 · Autumn Block 2 · Step 22",
    "ccss": "2.NBT.B.5, 2.NBT.B.7"
+  },
+  {
+   "id": "G2_Measure_and_draw_accurately",
+   "grade": "G2",
+   "title": "Measure and draw accurately",
+   "path": "lessons/g2-measure-and-draw-accurately/",
+   "sheet": "lessons/g2-measure-and-draw-accurately/sheet.pdf",
+   "extra": "lessons/g2-measure-and-draw-accurately/extra.pdf",
+   "slides": 19,
+   "wrm": "WRM Year 3 · Summer Block 4 · Step 4",
+   "ccss": "2.MD.A.1, 3.MD.B.4"
   },
   {
    "id": "G2_Measure_estimate_inches_feet",
