@@ -20,8 +20,8 @@ PW = lambda w, p: {"k": "partwhole", "whole": w, "parts": p}
 
 W4, WARM = w4([
     wcount(7),
-    dict(q=f'Complete.{vis(nc(tfn(14, cell=34, frames=2, per=1)))}{big("14 and {B} make 20.")}', a="6", slide="14 and ___ make 20.",
-         strand="Bonds to 20", when="last week"),
+    dict(q=f'Complete.{vis(nc(tfn(4, cell=40, frames=1)))}{big("4 and {B} make 10.")}', a="6", slide="4 and ___ make 10.",
+         strand="Bonds to 10", when="last week"),
     dict(q=f'Find 1 less.{vis(trk([None, 16], cell=70, h=62, fs=32))}', a="15", slide="1 less than 16 is ___", strand="Counting", when="last month"),
     wshape("circle", ("square", "circle", "tri"), "the circle (2nd shape)"),
 ])
@@ -35,7 +35,7 @@ L = dict(
     ccss="K.OA.A.1, 1.OA.C.6",
     wrm="WRM Year 1 · Spring Block 2 · Step 6",
     student_intro="In this lesson we will use a fact we know to subtract. Only the ones change. The ten stays.",
-    warm4=W4, warm=WARM, warm_domains=["Counting", "Bonds to 20", "Counting", "Shape"],
+    warm4=W4, warm=WARM, warm_domains=["Counting", "Bonds to 10", "Counting", "Shape"],
     prereq=[
         dict(q=f'Cross out 2.{vis(ONE(6, cell=40))}{big("6 − 2 = {B}")}', a="4", slide="6 − 2 = ___"),
         dict(q='<p class="big">9 − 1 =</p>', a="8", slide="9 − 1 = ___", calc=True),
@@ -70,8 +70,8 @@ L = dict(
         dict(stars=3, prompt=f"Circle True or False.", work=big(f"13 {M} 3 = 10") + TF, a="True. 3 − 3 = 0, so 13 − 3 = 10."),
     ],
     exit=[
-        dict(wide=True, prompt="Complete.", svg=TWO(18, 1), work=S(8, 1) + S(18, 1), a="7. 17."),
-        dict(wide=True, prompt="Use the fact. Complete.", work=fr(f"I know 9 {M} 5 = 4.") + S(19, 5), a="14"),
+        dict(wide=True, prompt="Complete.", svg=TWO(16, 3), work=S(6, 3) + S(16, 3), a="3. 13."),
+        dict(wide=True, prompt="Use the fact. Complete.", work=fr(f"I know 8 {M} 2 = 6.") + S(18, 2), a="16"),
     ],
 )
 
@@ -82,7 +82,7 @@ L["guide"] = guide(
     dnm="Take away from the ONES only; the full ten frame stays. The answer is 10 greater than the ones fact. No exchanging in this step.",
     model="2 ten frames: the full ten on top, the ones below with the taken-away counters crossed out; 1 frame for the ones fact beside it.",
     avoid="Examples that bridge 10 (13 − 5). Counting back 1 at a time from the teen number when a fact is known.",
-    strands=["counting (fluency)", "bonds to 20 (last week)", "1 less (last month)", "shapes (last term)"],
+    strands=["counting (fluency)", "bonds to 10 (last week)", "1 less (last month)", "shapes (last term)"],
     checks=["6 − 2 = 4 with counters.", "9 − 1 = 8.", "5 − 3 = 2."],
     gate="if subtraction within 10 is not secure, stay with 1 ten frame: cross out, count what is left. Then add the full ten.",
     vocab=[("subtract", "take away: −"), ("ones", "the single counters, not the full ten"), ("I know", "a fact I am sure of")],
@@ -96,12 +96,12 @@ L["guide"] = guide(
     stuck="Give 2 real ten frames. Cover the full ten with a hand, solve the ones, then lift the hand.",
     indep="Check every student's first ★ problem within 2 minutes. Ten frames and counters on the tables. Read each problem aloud.",
     skip="Protect: the ones fact, then the teen fact, the ten stays. Leave the circle-1 and True or False problems until the pairs are secure.",
-    exits=["8 − 1 = 7, 18 − 1 = 17: uses the ones fact; the ten stays.", "9 − 5 = 4, so 19 − 5 = 14: applies a known fact."],
+    exits=["6 − 3 = 3, 16 − 3 = 13: uses the ones fact; the ten stays.", "8 − 2 = 6, so 18 − 2 = 16: applies a known fact."],
     show="Show 7 − 2 = 5 and 17 − 2 = 15 side by side. “What is the same? What is different?” (Same ones; 1 ten more.)",
     stems="“I know ___ − ___ = ___, so ___ − ___ = ___.” “The ten stays.” “Only the ones change.”",
     support="2 ten frames, double-sided counters, a part-whole mat, a number track.",
 )
-L["warm_guide"] = warm_guide(["counting", "bonds to 20", "1 less", "shapes"],
+L["warm_guide"] = warm_guide(["counting", "bonds to 10", "1 less", "shapes"],
                              "Touch each counter once; fill the empty boxes with counters; point to the number before on a track; trace each shape.")
 L["learn_guide"] = learn_guide(
     intro="In this lesson we use a fact we know to subtract ones.",
@@ -142,7 +142,7 @@ fin(L, {
           "Frame: “I know 6 − 4 = 2, so 16 − 4 = 12.”", "Fingers for 6 − 4.", "Writing 2 for 16 − 4. Response: “The ten stays.”", tools=[PW(16, [4, "?"])]),
     ],
     "youdo": [
-        N("In this problem we take away 4 from 7.", "★ 3 are left.", ["Count the crossed out: 4.", "Count what is left.", "Write 3."],
+        N("In this problem we take away 4 from 7.", "★ Crossing out 4 of the 7 leaves the ones not crossed out: 3.", ["Count the crossed out: 4.", "Count what is left.", "Write 3."],
           "Frame: “7 take away 4 is 3.”", "Real counters.", "Writing 4. Response: “Count what is left.”", tell="“Count the ones not crossed out.”", tools=[TFT(7)]),
         N("In this problem we take away 4 from 17.", "★ 7 − 4 = 3, the ten stays: 13.", ["The ten stays.", "Ones: 7 − 4 = 3.", "Write 13."],
           "Frame: “17 − 4 = 13.”", "2 real frames.", "Writing 3. Response: “Where is the ten?”", tell="“The full ten stays.”", tools=[TFT(17)]),
@@ -166,10 +166,84 @@ fin(L, {
           tools=[TFT(13)]),
     ],
     "exit": [
-        N("In this problem we do a pair of facts.", "7 and 17.", ["Do 8 − 1.", "Add the ten."], "Read the problem aloud.", "Allow counters; no prompting.",
-          "Writing 7 twice. Note it for tomorrow.", reveals="Uses the ones fact; the ten stays."),
-        N("In this problem we use a fact.", "14.", ["Read the fact.", "Add the ten."], "Read the problem aloud.", "Allow counters; no prompting.",
-          "Writing 4. Note it for tomorrow.", reveals="Applies a known fact to a teen number."),
+        N("In this problem we do a pair of facts.", "6 − 3 = 3; 16 has the same ones and a full ten that stays, so 16 − 3 = 13.", ["Do 6 − 3.", "Add the ten."], "Read the problem aloud.", "Allow counters; no prompting.",
+          "Writing 3 twice. Note it for tomorrow.", reveals="3 and 13. Uses the ones fact; the ten stays."),
+        N("In this problem we use a fact.", "8 − 2 = 6 in the ones; the ten stays, so 18 − 2 = 16.", ["Read the fact.", "Add the ten."], "Read the problem aloud.", "Allow counters; no prompting.",
+          "Writing 6. Note it for tomorrow.", reveals="16. Applies a known fact to a teen number."),
     ],
 })
 wide3(L)
+
+from lessons import _gd
+# ---------- 26 Nov (Tim 1, 2, 3, 9): Visual / concrete support card on every problem, warm-up guides, pre-loaded tools ----------
+def SC(concrete, visual, say, tools, ideas=None, ptools=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    if ptools: d["_ptools"] = ptools
+    return d
+
+
+def add_support(L, cards):
+    """these notes are plain _gd strings: the card is appended; _ptools adds a Tools row first if the note has none."""
+    for sec, lst in cards.items():
+        assert len(lst) == len(L[sec]), (sec, len(lst), len(L[sec]))
+        for p, c in zip(L[sec], lst):
+            c = dict(c); g = p.get("guide", "")
+            pt = c.pop("_ptools", None)
+            if pt and not g.startswith('<div class="gtools"'):
+                g = _gd(tools=pt) + g
+            p["guide"] = g + _gd(support=c)
+
+
+def WG(intro, steps, point, ell, tier2, watch, tools, support):
+    return _gd(intro=intro, steps=steps, point=point, ell=ell, tier2=tier2, watch=watch, tools=tools, support=support)
+
+
+
+TF2 = lambda n: {"k": "tenframe", "count": 10, "frames": 2, "count2": n - 10}
+
+
+def ONES(a, b):
+    return SC([f"Put {a} counters on a ten frame.", f"Take {b} away.", f"Count what is left: {a - b}."],
+              [f"Draw {a} dots.", f"Cross out {b}.", f"Count the dots left: {a - b}."], f"“{a} take away {b} leaves {a - b}.”", [TFT(a), {"k": "fingers", "n": a}])
+
+
+def TEEN(t, b, pair=True):
+    o = t - 10
+    return SC([f"Fill one ten frame (the ten) and put {o} in a second frame.", "Cover the full ten with a hand: it stays.", f"Take {b} from the ones: {o - b} left.",
+               f"Lift the hand: 1 ten and {o - b} is {t - b}."],
+              ["Draw a full ten frame and a frame with " + f"{o} dots.", f"Cross out {b} dots in the ones frame only.", f"Write {o} − {b} = {o - b}, then {t} − {b} = {t - b}."],
+              f"“I know {o} − {b} = {o - b}, so {t} − {b} = {t - b}. The ten stays.”" if pair else f"“The ten stays. Only the ones change: {t - b}.”",
+              [TF2(t), {"k": "bundles", "tens": 1, "ones": o}])
+
+
+add_support(L, {
+    "prereq": [ONES(6, 2), ONES(9, 1), ONES(5, 3)],
+    "ido": [ONES(8, 3), TEEN(18, 3)],
+    "wedo": [TEEN(17, 2), TEEN(19, 4), TEEN(19, 8), TEEN(16, 4)],
+    "youdo": [ONES(7, 4), TEEN(17, 4, False), TEEN(15, 2, False), TEEN(18, 1), TEEN(19, 5), TEEN(18, 7), TEEN(17, 3), TEEN(13, 3)],
+    "exit": [TEEN(16, 3), TEEN(18, 2)],
+})
+for p, n in zip(L["exit"], (16, 18)):                         # the exit notes had no Tools row
+    if not p["guide"].startswith('<div class="gtools"'):
+        p["guide"] = _gd(tools=[TFT(n)]) + p["guide"]
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we count.", steps=["Touch each one once.", "Say one number for each.", "Write 7."], point="Each object gets one number. The last number tells how many.",
+        ell="Frame: “There are ___.”", tier2="Cross out each one as you count.", watch="Counting one twice. Response: “Touch each one once.”", tools=[{"k": "counters", "n": 7}],
+        support=SC(["Put 7 counters in a row.", "Touch and count each."], ["Draw 7 dots.", "Number them 1 to 7."], "“The last number tells how many.”", [{"k": "counters", "n": 7}])),
+    _gd(intro="In this box we find what makes 10 with 4.", steps=["Count the counters: 4.", "Count the empty boxes: 6.", "Write 6."], point="A ten frame has 10 boxes, so the empty boxes show what 4 needs to make 10.",
+        ell="Frame: “4 and ___ make 10.”", tier2="Fill the empty boxes with real counters.", watch="Writing 10 or 4. Response: “Count the empty boxes.”", tools=[TFT(4)],
+        support=SC(["Put 4 counters on a ten frame.", "Fill the empty boxes with another color.", "Count them: 6."], ["Draw a ten frame with 4 dots.", "Draw dots in the empty boxes: 6."],
+                   "“4 and 6 make 10.”", [TFT(4), {"k": "fingers", "n": 4}])),
+    _gd(intro="In this box we find 1 less than 16.", steps=["Find 16.", "Step back 1.", "Write 15."], point="1 less is the number just before.",
+        ell="Frame: “1 less than 16 is ___.”", tier2="Point along a number track.", watch="Writing 17. Response: “Less: step back.”",
+        tools=[{"k": "numbertrack", "from": 10, "to": 20, "marker": 16, "hide": [15]}],
+        support=SC(["Build 16: a ten stick and 6 cubes.", "Take 1 cube off.", "Count: 15."], ["Draw a track 14 to 17.", "Ring 16, hop back 1: 15."], "“1 less than 16 is 15.”",
+                   [{"k": "numbertrack", "from": 10, "to": 20, "marker": 16, "hide": [15]}])),
+    _gd(intro="In this box we find the circle.", steps=["Look at the 3 shapes.", "Find the round one with no corners.", "Circle it."], point="A circle is round: no straight sides, no corners.",
+        ell="Frame: “It is a circle.”", tier2="Trace each shape.", watch="Circling the square. Response: “Does it have corners?”",
+        tools=[{"k": "shapes2d", "shapes": ["square", "circle", "triangle"], "show": ["vertices"]}],
+        support=SC(["Hold a square, circle and triangle tile.", "Feel for corners.", "Hold up the one with none."], ["Draw the shapes.", "Dot each corner: no dots is the circle."],
+                   "“A circle has no corners.”", [{"k": "shapes2d", "shapes": ["square", "circle", "triangle"], "show": ["vertices"]}])),
+]

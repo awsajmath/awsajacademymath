@@ -32,7 +32,7 @@ L = dict(
     ican="I can find numbers on a number line to 100.",
     ccss="K.CC.A.2, 1.NBT.A.1",
     wrm="WRM Year 1 · Summer Block 4 · Step 4",
-    warm_domains=["Count", "Compare", "Shape", "Length"],
+    warm_domains=["Number bonds to 10", "Compare", "Add more", "Count in 10s"],
     warm=[
         dict(low=dict(q=f'How many?<div class="vis">{svg.dots(7, per_row=4, r=12, gap=32)}</div>', a="7", slide="How many dots?"),
              high=dict(q=f'How many?<div class="vis">{tfn(13, cell=24)}</div>', a="13", slide="How many counters?")),
@@ -125,22 +125,22 @@ L["warm_guide"] = _gd(intro="In this warm-up we practice 4 skills from before.",
     point="Warm-up is review, not new learning. Boxes 1 and 2 are easier. Boxes 3 and 4 are harder.",
     tier2="Read every box aloud. Let students point first. Help: count the empty spaces in the ten frame; find both numbers on a number track; count on from 5 with fingers; count in 10s with ten rods.")
 for p, g in zip(L["prereq"], [
-    _gd(point="Count on in 1s to 70.", say="“68, 69, what comes next?”", ell="Choral count; stretch “seven-TY”.", tier2="Count beads on a bead string.",
+    _gd(point="Counting on, each number is 1 more; after 69 the ones start again and the tens grow: 70.", say="“68, 69, what comes next?”", ell="Choral count; stretch “seven-TY”.", tier2="Count beads on a bead string.",
         watch="Circling 610. Response: “After 69 comes seventy: 70.”"),
-    _gd(point="Cross a ten: 79, 80.", say="“What comes after 79?”", ell="Frame: “After 79 comes 80.”", tier2="Say 77, 78, 79, 80 slowly together.",
+    _gd(point="After 79 we have 10 more ones, which make a new ten: 80.", say="“What comes after 79?”", ell="Frame: “After 79 comes 80.”", tier2="Say 77, 78, 79, 80 slowly together.",
         watch="Saying 70. Response: “79, then a new ten: eighty.”", stuck="Gate: if this breaks, run the TA pre-teach chalk line first."),
-    _gd(point="Read a short number line.", say="“Touch each mark and say the number.”", ell="Teach “mark”: point to one small line.", tier2="Put a counter on each mark as you count.",
+    _gd(point="Each mark is the next number, so we count on mark by mark: 26, 27, 28.", say="“Touch each mark and say the number.”", ell="Teach “mark”: point to one small line.", tier2="Put a counter on each mark as you count.",
         watch="Writing 29 (skipping a mark). Response: “Touch every mark.”"),
 ]): p["guide"] = g
 L["learn_guide"] = _gd(intro="In this part we learn 3 words: number line, mark and midpoint.", point="Equal marks, in order; count on from a mark you know.", ell="Pre-teach 3 words: number line, mark, midpoint. Point to each on the line.",
                        student="“The first number is ___. The last number is ___. It goes up in ___.” Rehearse: choral, partner, on your own.",
                        tier2="Model before procedure: walk a floor number line, one step per mark.")
 for p, g in zip(L["ido"], [
-    _gd(point="Count on from a labeled mark.", say="“Count on from 83: 84.”", student="“The number after 85 is 86.”", ell="Touch each mark and say it together.",
+    _gd(point="The marks go up in 1s, so counting on from a number we know (83) finds the missing one (84).", say="“Count on from 83: 84.”", student="“The number after 85 is 86.”", ell="Touch each mark and say it together.",
         tier2="Put a counter on 83 and slide it along.", watch="Writing 85 at 84. Response: “Start at 83. Next mark: 84.”"),
-    _gd(point="Fill gaps at both ends, across 60.", say="“59, 60, 61, 62, 63.”", student="“After 59 comes 60.”", ell="Stretch “six-TY”.",
+    _gd(point="Counting on works past a ten: 59, then a new ten, 60, 61, 62, 63.", say="“59, 60, 61, 62, 63.”", student="“After 59 comes 60.”", ell="Stretch “six-TY”.",
         tier2="Cover the right half while you do 54 and 55.", watch="Writing 610 or 52. Response: “Count on slowly from 61.”"),
-    _gd(point="A line can go up in 10s.", say="“First 0, last 50. 5 jumps.”", student="“It goes up in 10s.”", ell="Teach “goes up in”: count with jumps.",
+    _gd(point="5 equal jumps from 0 reach 50, so each jump is 10: the line goes up in 10s.", say="“First 0, last 50. 5 jumps.”", student="“It goes up in 10s.”", ell="Teach “goes up in”: count with jumps.",
         tier2="Hold up a ten rod for each jump.", watch="Writing 1, 2, 3, 4. Response: “The last number is 50. Count in 10s.”"),
 ]): p["guide"] = g
 for p, g in zip(L["wedo"], [
@@ -172,9 +172,9 @@ for p, g in zip(L["youdo"], [
         tell="“More than 50 goes on the right.”", watch="Agreeing with Tiny. Response: “Is 59 bigger than 50?”", reveals="Uses the midpoint to reason. Skip if overloaded."),
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [
-    _gd(point="Read a mark by counting on.", reveals="75. Students who write 74 or 76 need tomorrow's pre-teach.", ell="Read the question aloud.",
+    _gd(point="Each mark on 70 to 80 is 1 more; 75 is 5 marks on, the middle.", reveals="75. Students who write 74 or 76 need tomorrow's pre-teach.", ell="Read the question aloud.",
         tier2="Read aloud; let them touch the marks.", watch="Miscounting the marks. Note it; do not correct during the exit ticket."),
-    _gd(point="Estimate with the midpoint.", reveals="Before (left of 50).", ell="Teach “before” as “left” on the line, “after” as “right”.",
+    _gd(point="39 is less than 50, so it is before (left of) the middle.", reveals="Before (left of 50).", ell="Teach “before” as “left” on the line, “after” as “right”.",
         tier2="Read aloud; point to 50 first.", watch="Circling after. Note it for tomorrow."),
 ]): p["guide"] = g
 
@@ -211,3 +211,97 @@ L["warm4"] = [
     dict(q=f'Count in 10s: 40, 50, 60. Circle the next number.{choices([61, 70, 80])}', a="70", slide="Count in 10s: 40, 50, 60, ___", strand="Count in 10s", when="last month", calc=False),
 ]
 L["student_intro"] = "In this lesson we will find numbers on a number line to 100. We count on from a number we know."
+
+from lessons import _gd
+# ---------- 26 Nov (Tim 1, 2, 3, 9): Visual / concrete support card on every problem, warm-up guides, pre-loaded tools ----------
+def S(concrete, visual, say, tools, ideas=None, ptools=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    if ptools: d["_ptools"] = ptools
+    return d
+
+
+def add_support(L, cards):
+    """these notes are plain _gd strings: the card is appended; _ptools adds a Tools row first if the note has none."""
+    for sec, lst in cards.items():
+        assert len(lst) == len(L[sec]), (sec, len(lst), len(L[sec]))
+        for p, c in zip(L[sec], lst):
+            c = dict(c); g = p.get("guide", "")
+            pt = c.pop("_ptools", None)
+            if pt and not g.startswith('<div class="gtools"'):
+                g = _gd(tools=pt) + g
+            p["guide"] = g + _gd(support=c)
+
+
+def WG(intro, steps, point, ell, tier2, watch, tools, support):
+    return _gd(intro=intro, steps=steps, point=point, ell=ell, tier2=tier2, watch=watch, tools=tools, support=support)
+
+
+
+def FLOOR(a, b, gaps):
+    g = ", ".join(map(str, gaps))
+    return ([f"Lay number cards {a} to {b} in a row on the floor, with {g} turned face down.", "Walk along: one step and one number for each card.",
+             f"Say the face-down numbers as you step on them: {g}."],
+            [f"Draw the line {a} to {b} with a mark for each number.", "Touch each mark and say its number.", f"Write {g} in the boxes."])
+
+
+def HALF(n):
+    side = "left" if n < 50 else "right"
+    return ([f"Lay a 0 to 100 bead string (or 10 ten rods) along the floor.", "Put a cone on 50, the middle.", f"Is {n} less or more than 50? Stand on the {side} side."],
+            ["Draw a 0 to 100 line and mark 50 in red.", f"Shade the {side} half.", f"{n} goes in the shaded half."])
+
+
+add_support(L, {
+    "prereq": [
+        S(["Count beads on a bead string: 68, 69.", "Slide the next bead: 70."], ["Draw a track 67 to 70.", "Write 70 in the last box."], "“After 69 comes 70, not 610.”",
+          [{"k": "rekenrek", "beads": 100, "show": 69}]),
+        S(["Show 7 ten rods and 9 cubes: 79.", "Add 1 cube: 10 cubes make a new rod.", "8 rods: 80."], ["Draw 7 sticks and 9 dots.", "Add 1 dot and ring 10 dots: a new ten.", "Write 80."],
+          "“79 and 1 more is 80: a new ten.”", [{"k": "bundles", "tens": 7, "ones": 9}]),
+        S(*FLOOR(26, 29, [28]), "“Each mark is 1 more.”", [NL(26, 29, [28])]),
+    ],
+    "ido": [
+        S(*FLOOR(80, 90, [84, 86, 87]), "“Count on from a number you know.”", [NL(80, 90, [84, 86, 87])]),
+        S(*FLOOR(53, 63, [54, 55, 62, 63]), "“59, 60, 61: slow down at the ten.”", [NL(53, 63, [54, 55, 62, 63])]),
+        S(["Lay 5 ten rods end to end along the line.", "Count the rods in 10s: 10, 20, 30, 40, 50.", "Each rod is one jump."], ["Draw 0 to 50 with 5 jumps.", "Write 10 under each jump end."],
+          "“Each jump is 10.”", [NL(0, 50, [10, 20, 30, 40], step=10), {"k": "bundles", "tens": 5, "ones": 0}]),
+    ],
+    "wedo": [
+        S(*FLOOR(72, 82, [73, 79, 81]), "“Count on from 72, or back from 82.”", [NL(72, 82, [73, 79, 81])]),
+        S(["Lay 10 ten rods end to end.", "Count in 10s at each join: 10, 20 ... 100.", "Put a cone at 50: the middle."], ["Draw 0 to 100 with a mark every 10.", "Write 20, 40, 60, 80."],
+          "“Each mark is 10 more.”", [NL(0, 100, [20, 40, 60, 80], step=10)]),
+        S(*HALF(21), "“21 is less than 50, so it is left of the middle.”", [NL(0, 100, step=10, marks=[21, 50], labels=[0, 50, 100])]),
+        S(*HALF(94), "“94 is close to 100.”", [NL(0, 100, step=10, marks=[94, 50], labels=[0, 50, 100])]),
+    ],
+    "youdo": [
+        S(*FLOOR(0, 10, [2, 5, 9]), "“Touch every mark.”", [NL(0, 10, [2, 5, 9]), {"k": "numbertrack", "from": 0, "to": 10, "hide": [2, 5, 9]}]),
+        S(*FLOOR(50, 60, [52, 55, 59]), "“Fifty-two: 5 tens and 2.”", [NL(50, 60, [52, 55, 59])]),
+        S(*FLOOR(90, 100, [92, 93, 95, 99]), "“After 99 comes 100.”", [NL(90, 100, [92, 93, 95, 99])]),
+        S(*FLOOR(63, 73, [67, 70, 72]), "“Count on from 65.”", [NL(63, 73, [67, 70, 72])]),
+        S(["Lay 10 ten rods end to end.", "Count in 10s at each join."], ["Draw 0 to 100 in 10s.", "Write 30, 50, 70, 90."], "“Each mark is 10 more.”", [NL(0, 100, [30, 50, 70, 90], step=10)]),
+        S(*FLOOR(70, 80, [72, 77]), "“Start at 70. Touch the next mark: 71.”", [NL(70, 80, [72, 77])]),
+        S(["Put a cone at 50 on a floor 0 to 100 line.", "28: less than 50, left side. 65 and 92: right side.", "92 is close to 100: the far right."], ["Draw the line with 50 in red.", "Write L or R next to 28, 65, 92.", "Match to the arrows."],
+          "“Find 50 first. Left or right?”", [NL(0, 100, step=10, marks=[28, 65, 92], labels=[0, 50, 100])]),
+        S(*HALF(59), "“59 is more than 50, so it is right of the middle. Tiny is wrong.”", [NL(0, 100, step=10, marks=[50, 59], labels=[0, 50, 100])]),
+    ],
+    "exit": [
+        S(FLOOR(70, 80, [75])[0] + ["(Reteach after the exit ticket.)"], FLOOR(70, 80, [75])[1], "“5 marks on from 70: 75.”", [NL(70, 80, [75])]),
+        S(HALF(39)[0] + ["(Reteach after the exit ticket.)"], HALF(39)[1], "“39 is less than 50: before the middle.”", [NL(0, 100, step=10, marks=[39, 50], labels=[0, 50, 100])]),
+    ],
+})
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we find how many more make 10.", steps=["Count the counters: 7.", "Count the empty boxes: 3.", "Write 3."], point="A ten frame has 10 boxes, so the empty boxes are the number that makes 10.",
+        ell="Frame: “7 and ___ make 10.”", tier2="Fill the empty boxes with real counters.", watch="Writing 10. Response: “Count only the empty boxes.”", tools=[{"k": "tenframe", "count": 7, "frames": 1}],
+        support=S(["Put 7 counters on a ten frame.", "Fill the empty boxes with another color: 3."], ["Draw a ten frame with 7 dots.", "Draw dots in the empty boxes: 3."], "“7 and 3 make 10.”",
+                  [{"k": "tenframe", "count": 7, "frames": 1}, {"k": "fingers", "n": 7}])),
+    _gd(intro="In this box we find the bigger number.", steps=["Read 18 and 12.", "Both have 1 ten. Look at the ones: 8 and 2.", "Circle 18."], point="Both have 1 ten, so the one with more ones is bigger.",
+        ell="Frame: “18 is bigger than 12.”", tier2="Find both on a number track.", watch="Circling 12. Response: “Which comes later when we count?”", tools=[{"k": "compare", "a": 18, "b": 12}],
+        support=S(["Build 18 and 12 with a ten stick and cubes.", "Compare the loose cubes: 8 and 2."], ["Draw a track 10 to 20.", "Ring 12 and 18: 18 is later."], "“18 has more ones.”",
+                  [{"k": "numbertrack", "from": 10, "to": 20}, {"k": "compare", "a": 18, "b": 12}])),
+    _gd(intro="In this box 2 more birds come.", steps=["Count 5 birds.", "Count on 2: 6, 7.", "Write 7."], point="More birds come, so the group gets bigger: count on from 5.",
+        ell="Frame: “5 and 2 more is ___.”", tier2="Use 5 counters and add 2.", watch="Writing 2 or 5. Response: “How many birds now?”", tools=[{"k": "tenframe", "count": 7, "frames": 1}],
+        support=S(["Put 5 counters out. Add 2 more.", "Count on from 5: 6, 7."], ["Draw 5 dots and 2 dots.", "Count on: 7."], "“5 and 2 more make 7.”", [{"k": "fingers", "n": 7}])),
+    _gd(intro="In this box we count in 10s.", steps=["Read 40, 50, 60.", "Add 1 more ten: 70.", "Circle 70."], point="Counting in 10s adds a whole ten each time, so 60 then 70.",
+        ell="Frame: “After 60 comes ___.”", tier2="Count ten rods: 4, 5, 6, 7 rods.", watch="Circling 61. Response: “We add a ten, not a one.”", tools=[{"k": "hundred", "end": 100, "multiples": 10}],
+        support=S(["Lay 6 ten rods: count 10, 20 ... 60.", "Add 1 rod: 70."], ["Draw 7 sticks.", "Write 10, 20 ... 70 under them."], "“60 and 1 more ten is 70.”", [{"k": "bundles", "tens": 7, "ones": 0}])),
+]
