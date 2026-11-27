@@ -4654,6 +4654,7 @@
    "title": "Find fractions equivalent to a non-unit fraction",
    "path": "lessons/g4-find-fractions-equivalent-to-a-non-unit-fraction/",
    "sheet": "lessons/g4-find-fractions-equivalent-to-a-non-unit-fraction/sheet.pdf",
+   "extra": "lessons/g4-find-fractions-equivalent-to-a-non-unit-fraction/extra.pdf",
    "slides": 17,
    "wrm": "WRM Year 5 · Autumn Block 4 · Step 2",
    "ccss": "4.NF.A.1"
@@ -6475,6 +6476,17 @@
    "extra": "lessons/k-describe-position-above-and-below/extra.pdf",
    "slides": 23,
    "wrm": "WRM Year 1 · Summer Block 3 · Step 4",
+   "ccss": "K.G.A.1"
+  },
+  {
+   "id": "K_Describe_position_forwards_and_backwards",
+   "grade": "K",
+   "title": "Describe position - forwards and backwards",
+   "path": "lessons/k-describe-position-forwards-and-backwards/",
+   "sheet": "lessons/k-describe-position-forwards-and-backwards/sheet.pdf",
+   "extra": "lessons/k-describe-position-forwards-and-backwards/extra.pdf",
+   "slides": 22,
+   "wrm": "WRM Year 1 · Summer Block 3 · Step 3",
    "ccss": "K.G.A.1"
   },
   {
