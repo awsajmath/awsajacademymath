@@ -328,10 +328,12 @@
 
   /* ---------- watching the page ---------- */
   // dragging a docked tool moves it: the tools float again (Popup) and this one starts where it was on screen
+  // it keeps the size it had in the column (QA 27 Nov: it jumped to its full size), so dragging only moves it
   function undock(p) {
-    const r = p.getBoundingClientRect();
+    const r = p.getBoundingClientRect(), tf = p.style.transform;
     st.layout = 'float'; write();
     float(); wasDocked = false;
+    if (tf) { p.style.transformOrigin = '0 0'; p.style.transform = tf; }
     p.style.left = Math.round(r.left) + 'px'; p.style.top = Math.round(r.top) + 'px';
     layout();
   }
