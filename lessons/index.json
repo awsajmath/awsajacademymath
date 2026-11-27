@@ -2846,6 +2846,28 @@
    "ccss": "3.MD.B.3"
   },
   {
+   "id": "G3_Complete_a_symmetric_figure",
+   "grade": "G3",
+   "title": "Complete a symmetric figure",
+   "path": "lessons/g3-complete-a-symmetric-figure/",
+   "sheet": "lessons/g3-complete-a-symmetric-figure/sheet.pdf",
+   "extra": "lessons/g3-complete-a-symmetric-figure/extra.pdf",
+   "slides": 22,
+   "wrm": "WRM Year 4 · Summer Block 4 · Step 8",
+   "ccss": "3.G.A.1, 4.G.A.3"
+  },
+  {
+   "id": "G3_Convert_between_pounds_and_pence",
+   "grade": "G3",
+   "title": "Convert between pounds and pence",
+   "path": "lessons/g3-convert-between-pounds-and-pence/",
+   "sheet": "lessons/g3-convert-between-pounds-and-pence/sheet.pdf",
+   "extra": "lessons/g3-convert-between-pounds-and-pence/extra.pdf",
+   "slides": 23,
+   "wrm": "WRM Year 4 · Summer Block 2 · Step 2",
+   "ccss": "2.MD.C.8, 4.MD.A.1"
+  },
+  {
    "id": "G3_Convert_from_the_24_hour_clock",
    "grade": "G3",
    "title": "Convert from the 24 hour clock",
@@ -2894,8 +2916,8 @@
    "title": "Correspondence problems",
    "path": "lessons/g3-correspondence-problems/",
    "sheet": "lessons/g3-correspondence-problems/sheet.pdf",
-   "extra": "lessons/g3-correspondence-problems/extra.pdf",
-   "slides": 17,
+   "extra": null,
+   "slides": 16,
    "wrm": "WRM Year 4 · Spring Block 1 · Step 14",
    "ccss": "3.OA.A.3, 3.OA.D.8"
   },
