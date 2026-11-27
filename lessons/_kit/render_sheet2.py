@@ -239,6 +239,8 @@ body.fillg p.ans { display: flex; flex-wrap: wrap; justify-content: center; alig
 /* a wrapping flex row inside a column-flex cell: without a definite width WeasyPrint sizes its height as if every
    item wrapped onto its own line (the row then reserves 2x the height and starves the picture above it) */
 body.fillg p.ans { min-width: 100%; box-sizing: border-box; }
+/* a wrapped sentence's last line: its glyph box (Andika's tall descent) hangs below the line; hold it in the unit */
+body.fillg p.ans .u.wd { padding-bottom: 0.1em; }
 body.fillg p.ans .u { white-space: nowrap; } body.fillg p.ans .u.wd { white-space: normal; max-width: 100%; } body.fillg p.ans .nw { white-space: nowrap; }
 body.fillg p.ans .box, body.fillg p.ans .box.sm { height: 1.35em; margin: 0 0.1em; vertical-align: middle; }
 body.fillg .cell > p.frame:not(.ans), body.fillg .cell > p.big:not(.ans), body.fillg .choices { text-align: center; }
@@ -284,6 +286,8 @@ body.gpk .warmrow.w4 .cell, body.gk .warmrow.w4 .cell { min-height: calc(36mm * 
   min-height: calc(var(--gr, 5) * var(--sq)); width: auto !important; margin: 1mm -3mm -2.5mm !important; border-left: 0; border-right: 0; border-bottom: 0; }
 body[data-level="1"] .row > .cell.hasgrid > .gridpad, body[data-level="2"] .row > .cell.hasgrid > .gridpad,
 div[data-level] .row > .cell.hasgrid > .gridpad { min-height: calc(var(--grs, 4) * var(--sq)); }
+/* page 1 step t1 and on: warm-up cells have 1.5 mm bottom padding, so their grid bleeds 1.5 mm (not 2.5) to the edge */
+.p1.t1 .warmrow .cell.hasgrid > .gridpad { margin-bottom: -1.5mm !important; }
 
 /* multi-step problems: the problem on the left (40%), grid paper to work on at the right (60%), edge to edge */
 .cell.mstep { display: flex !important; flex-direction: row !important; padding-right: 0 !important; padding-bottom: 0 !important; overflow: hidden; }

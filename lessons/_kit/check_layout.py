@@ -348,7 +348,9 @@ def check_sheet(L, RW, R2, doc, rep, html, extra=False):
                         add('FAIL', pi, lab, 'split', f'answer line {x1 - x0:.0f} mm wide, its cell has {a1 - a0:.0f} mm: it runs out of the box')
             if 'nw' in c and el.tag == 'span' and S.first(el)[1] is b:
                 boxes = S.byel.get(id(el), [])
-                ys = {round(x[1].position_y / S.mm / 2) for x in boxes if x[0] == pi}
+                # the line boxes its words and boxes sit in (a 2 mm rounding grid on their tops split 106.9 / 107.1 mm
+                # into two lines, and a tall box beside small words has a different top on the same line)
+                ys = {LINE.get(id(x)) for f in boxes if f[0] == pi for x in S.leaves(f[1])}
                 if len(ys) > 1:
                     add('FAIL', pi, S.label(anc, el), 'split', 'an answer box sits on a different line from its words')
 

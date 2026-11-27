@@ -38,7 +38,7 @@ L = dict(
     prereq=[
         dict(q=f'How many sixths make one whole?{pies(6, 6, r=36)}<p class="frame">{SBOX} sixths</p>', a="6",
              slide="How many sixths make one whole?"),
-        dict(q=f'5 wholes. Each whole is 6 parts. Find how many parts.<p class="frame">5 × 6 = {BOX}</p>', a="30",
+        dict(q=f'5 wholes. Each whole is 6 parts. Find how many parts.<p class="frame">5 × 6 = {BOX}</p>', a="30", multistep=False,
              slide="5 wholes of 6 parts: 5 × 6 = ___"),
         dict(q=f'Circle the improper fraction.{choices(["7/2", "3 1/2"])}', a="7/2",
              slide="Which is the improper fraction: 7/2 or 3 1/2?"),

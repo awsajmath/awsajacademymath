@@ -30,7 +30,7 @@ L = dict(
              high=dict(q=f'<p class="frame">1,000 less than 12,640 = {SBOX}</p>', a="11,640", slide="1,000 less than 12,640 = ___")),
     ],
     prereq=[
-        dict(q=f'<p class="frame">80 + 40 = 120</p><p class="frame">120 − 80 = {SBOX}</p>', a="40", slide="80 + 40 = 120, so 120 − 80 = ___"),
+        dict(q=f'Use 80 + 40 = 120.<p class="big">120 − 80 = {SBOX}</p>', a="40", slide="80 + 40 = 120, so 120 − 80 = ___"),
         dict(q=f'{bar_model(["30", "?"], "50", w=300, h=44, fs=24)}<p class="frame">50 − 30 = {SBOX}</p>', a="20",
              slide="Whole 50, part 30. The other part is ___"),
         dict(q=f'<p class="big">1,000 − 473 = {SBOX}</p>', a="527", slide="1,000 − 473 = ___"),
