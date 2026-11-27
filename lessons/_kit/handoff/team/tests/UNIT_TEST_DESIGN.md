@@ -172,6 +172,12 @@ start-of-year check for that strand.
   "area with unit squared", "mixed number", and so on. The test uses the exam's own type for each skill.
 - **No timers, no trick items.** Items go from easiest to hardest inside each part.
 
+### Never the exam's own items
+Exam style means the exam's **format and problem type with different numbers and contexts**, never the exam's own
+numbers: students must not see real exam questions before the exam. `render_test.py` checks every test item against
+the exam items in `coverage.json` (the item's numbers and the exam row's numbers) and refuses to build a test that
+repeats any exam number set. The same rule applies to Ready, New and diagnostic items.
+
 ### Scoring
 - 1 point per answer box. Items with 2 boxes (e.g. "___ tens ___ ones") score 1 only when both are right. Explain
   items score 0, 1 or 2 with a 3-line rubric in the key (2 = right answer + reason with the frame, 1 = one of them).
@@ -295,7 +301,7 @@ For each student and ladder, one line:
 ### Teacher answer keys
 One `key.pdf` per test, the same layout as the student test with the answers in red in the boxes (like
 `render_sheet.answer_key`), and beside each item: the skill, the lesson it was taught in, the stars, what counts
-as right (and as "careless"), the common wrong answer and what it means (e.g. "467: the student compared the ones
+as right (and as "careless"), the common wrong answer and what it means (e.g. "537 for 573 ◯ 537: the student compared the ones
 first"), and "If wrong, reteach: <lesson>". The last page is a **class record grid** (students down, items across,
 part totals, band) to fill in by hand. Diagnostic keys add the stop rule and the rung strip.
 
@@ -339,10 +345,10 @@ Ready? (from G1.NBT.1)
 New
 4. [3 hundred flats] How many hundreds? ___ hundreds **3** (exam Q2)
 5. [2 flats, 5 rods, 3 cubes] What number is it? ___ **253** (exam Q4)
-6. 5 hundreds, 3 tens and 6 ones. Write the number. ___ **536** (exam Q1)
+6. 4 hundreds, 2 tens and 9 ones. Write the number. ___ **429** (exam Q1 type)
 7. Partition 587. ___ + ___ + ___ **500 + 80 + 7** (exam Q6)
-8. Count in 10s. 372, 382, ___, ___ **392, 402** (exam Q5)
-9. 10 more than 197 is ___. **207** (exam Q11)
+8. Count in 10s. 538, 548, ___, ___ **558, 568** (exam Q5 type)
+9. 10 more than 296 is ___. **306** (exam Q11 type)
 10. [number line 0 to 1,000, marked every 100, arrow at 600] Write the number. ___ **600**
 
 ### 5.3 G2.NBT.1: post-test (Form B, 10 items, 2 pages, read aloud)
@@ -351,18 +357,18 @@ New (same skills as pre items 4-10, new numbers, one step harder)
 2. [3 flats, 1 rod, 8 cubes] What number is it? ___ **318**
 3. 7 hundreds, 0 tens and 4 ones. Write the number. ___ **704** (zero digit)
 4. Write the number. six hundred seventy ___ **670** (exam Q6, words)
-5. Count in 5s. 58, 63, ___, ___ **68, 73** (exam Q5)
-6. Fill in. 853 − 100 = ___ **753** and 218 − 10 = ___ **208** (exam Q11)
-7. Write the numbers in order. Start with the smallest. 431, 413, 341 **341, 413, 431**
+5. Count in 5s. 74, 79, ___, ___ **84, 89** (exam Q5 type)
+6. Fill in. 645 − 100 = ___ **545** and 307 − 10 = ___ **297** (exam Q11 type)
+7. Write the numbers in order. Start with the smallest. 352, 325, 235 **235, 325, 352**
 
 Exam style (red bar)
-8. Write >, < or = in the circle. 476 ◯ 467 **>** and 153 ◯ 160 **<** (exam Q7, "symbol in circle")
-9. [15 tens rods] Circle groups of 10 tens. How many groups of 100? ___ **1** (exam Q3)
-10. Explain why 325 = 300 + 20 + 5. Use the frame: "325 has ___ hundreds, ___ tens and ___ ones."
-    **3, 2, 5**; rubric 2 / 1 / 0 (exam Q12)
+8. Write >, < or = in the circle. 573 ◯ 537 **>** and 241 ◯ 250 **<** (exam Q7 type, "symbol in circle")
+9. [23 tens rods] Circle groups of 10 tens. How many groups of 100? ___ **2** (exam Q3 type)
+10. Explain why 418 = 400 + 10 + 8. Use the frame: "418 has ___ hundreds, ___ ten and ___ ones."
+    **4, 1, 8**; rubric 2 / 1 / 0 (exam Q12 type)
 
 Key notes (examples): item 3, wrong answer "74" = the zero was left out: reteach "Hundreds, tens and ones";
-item 8, "<" for 476 ◯ 467 = compared the ones first: reteach "Compare numbers to 1,000".
+item 8, "<" for 573 ◯ 537 = compared the ones first: reteach "Compare numbers to 1,000".
 
 ### 5.4 G4.NBT.1 Place Value (G4 W01-W03): pre-test (Form A, 11 items, 2 pages)
 Ready? (from G3.NBT.1)
@@ -373,34 +379,34 @@ Ready? (from G3.NBT.1)
 New
 4. [place value table HTh TTh Th H T O: 3 0 4 5 1 9] Write the number. [digit strip _ _ _ , _ _ _] **304,519**
 5. What is the value of the 7 in 472,105? ___ **70,000**
-6. Write 134,923 in expanded form. ___ **100,000 + 30,000 + 4,000 + 900 + 20 + 3** (exam Q3)
+6. Write 251,846 in expanded form. ___ **200,000 + 50,000 + 1,000 + 800 + 40 + 6** (exam Q3 type)
 7. Find 10,000 more than 245,300. ___ **255,300**
-8. Write >, < or = in the circle. 726,189 ◯ 725,189 **>** (exam Q4)
-9. Round 547,639 to the nearest 1,000. ___ **548,000** (exam Q5)
+8. Write >, < or = in the circle. 438,207 ◯ 437,207 **>** (exam Q4 type)
+9. Round 362,718 to the nearest 1,000. ___ **363,000** (exam Q5 type)
 10. [number line 0 to 1,000,000, marked every 100,000, arrow at 700,000] Write the number. ___ **700,000**
-11. Write the numbers in order. Start with the smallest. 96,211; 96,121; 92,611 **92,611; 96,121; 96,211**
+11. Write the numbers in order. Start with the smallest. 74,311; 74,131; 71,431 **71,431; 74,131; 74,311**
 
 ### 5.5 G4.NBT.1: post-test (Form B, 12 items, 2-3 pages)
 New
 1. [place value table: 6 0 2 0 7 3] Write the number. [digit strip] **602,073**
 2. What is the value of the 5 in 358,914? ___ **50,000**
-3. Write 82,163 in words. **eighty-two thousand, one hundred sixty-three** (exam Q3, word form)
+3. Write 71,254 in words. **seventy-one thousand, two hundred fifty-four** (exam Q3, word form)
 4. Write the number. 500,000 + 40,000 + 7,000 + 60 + 1 = ___ **547,061** (exam Q3, expanded to standard)
 5. Find 100,000 less than 1,023,000. ___ **923,000**
-6. Write >, < or = in the circle. 96,121 ◯ 96,211 **<**
+6. Write >, < or = in the circle. 58,342 ◯ 58,432 **<**
 7. Round 676,052 to the nearest 10,000. ___ **680,000**
 8. Write the numbers in order. Start with the greatest. 405,312; 450,312; 45,312 **450,312; 405,312; 45,312**
 
 Exam style
-9. Round 547,639 to the nearest: hundred ___ thousand ___ ten thousand ___ hundred thousand ___
-   **547,600; 548,000; 550,000; 500,000** (exam Q5, table of 4)
-10. Which number has a 4 worth <sup>1</sup>&frasl;<sub>10</sub> (stacked on the sheet) of the 4 in 32,427? Circle the letter.
-    a) 43,804 b) 19,542 c) 4,310 d) 24,100 **b) 19,542** (the 4 is worth 40, one tenth of 400) (exam Q2, "circle letter")
-11. Fill in. 300 ÷ 30 = ___ **10** and 90 × 50 = ___ **4,500** (exam Q1)
+9. Round 683,452 to the nearest: hundred ___ thousand ___ ten thousand ___ hundred thousand ___
+   **683,500; 683,000; 680,000; 700,000** (exam Q5 type, table of 4)
+10. Which number has a 6 worth <sup>1</sup>&frasl;<sub>10</sub> (stacked on the sheet) of the 6 in 15,673? Circle the letter.
+    a) 61,205 b) 38,062 c) 6,140 d) 26,300 **b) 38,062** (the 6 is worth 60, one tenth of 600) (exam Q2 type, "circle letter")
+11. Fill in. 400 ÷ 40 = ___ **10** and 70 × 60 = ___ **4,200** (exam Q1 type)
 
 Explain
-12. Tiny says: "96,121 is greater than 96,211. It ends in 1." Circle True or False. Explain.
-    Frame: "I look at the ___ place first. ___ is greater." **False; the hundreds: 2 hundreds > 1 hundred.**
+12. Tiny says: "58,342 is greater than 58,432. It ends in 2." Circle True or False. Explain.
+    Frame: "I look at the ___ place first. ___ is greater." **False; the hundreds: 4 hundreds > 3 hundreds.**
     Rubric 2 / 1 / 0.
 
 ### 5.6 Place value diagnostic ladder (Form C, 3 items per rung; teacher reads K-G1 rungs)
@@ -410,9 +416,9 @@ Explain
 | 2 | K.NBT.1 (to 50) | [3 tens, 4 ones] ___ tens ___ ones **3, 4** | Write the number. [4 tens, 0 ones] **40** | Count in 10s. 10, 20, ___, ___ **30, 40** |
 | 3 | K.NBT.2 (to 100) | Circle the greater number. 67  76 **76** | 1 more than 89 is ___. **90** | [7 tens, 5 ones] ___ **75** |
 | 4 | G1.NBT.1 | Partition 58. 50 + ___ **8** | 10 more than 46 is ___. **56** | Write <, > or =. 81 ◯ 18 **>** |
-| 5 | G2.NBT.1 | [2 flats, 5 rods, 3 cubes] ___ **253** | Write >, < or =. 476 ◯ 467 **>** | 7 hundreds, 0 tens, 4 ones **704** |
+| 5 | G2.NBT.1 | [2 flats, 5 rods, 3 cubes] ___ **253** | Write >, < or =. 693 ◯ 639 **>** | 7 hundreds, 0 tens, 4 ones **704** |
 | 6 | G3.NBT.1 | Find 1,000 more than 6,450. **7,450** | Round 3,482 to the nearest 100. **3,500** | Write the numbers in order. 5,061; 5,610; 5,106 **5,061; 5,106; 5,610** |
-| 7 | G4.NBT.1 | Value of the 7 in 472,105 **70,000** | Round 676,052 to the nearest 10,000 **680,000** | 726,189 ◯ 725,189 **>** |
+| 7 | G4.NBT.1 | Value of the 7 in 472,105 **70,000** | Round 676,052 to the nearest 10,000 **680,000** | 519,340 ◯ 518,340 **>** |
 | 8 | G4.NBT.5 | [thermometer −5 to 5, at −3] Write the temperature. **−3 °C** | Which is colder, −2 °C or 1 °C? Circle. **−2 °C** | Count back. 2, 1, 0, ___, ___ **−1, −2** |
 | 9 | G5.NBT.1 | Write 4,250,000 in words. **four million, two hundred fifty thousand** | 10 × 10 × 10 = ___ **1,000** | Round 3,684,512 to the nearest 100,000 **3,700,000** |
 
