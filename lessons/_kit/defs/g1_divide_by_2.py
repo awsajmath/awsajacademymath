@@ -179,3 +179,74 @@ attach(L, {
 })
 big_boxes(L)
 finish(L)
+
+
+# ---- 27 Nov (content gaps): Visual / concrete support and tools on every problem, warm-up box notes
+from defs._gapg1 import S, add_support, warm_guides, W, TF, NL, BUN, HUND, EQG, ARR, COL  # noqa: E402
+_J2 = lambda n: NL(0, n, *[[i, i + 2, "2"] for i in range(0, n, 2)], labels=list(range(0, n + 1, 2)))
+_GRP = lambda n: {"k": "barmodel", "mode": "group", "total": n, "each": 2, "groups": n // 2}
+_SHR = lambda n: {"k": "barmodel", "mode": "share", "total": n, "groups": 2, "each": n // 2}
+
+
+def _pairs(n, thing="counters", say=None):
+    """how many groups of 2 in n."""
+    return S([f"Count out {n} {thing}.", "Put them in pairs: 2 in each group.", f"Count the pairs: {n // 2}."], [f"Draw {n} dots.", f"Ring 2 at a time. Count the rings: {n // 2}."],
+             say or f"“{n} ÷ 2 = {n // 2}. There are {n // 2} groups of 2.”", [EQG(n // 2, 2, total=n), _J2(n)])
+
+
+def _share(n, thing="counters", into="plates", say=None):
+    """share n into 2 equal groups."""
+    return S([f"Put out 2 {into}.", f"Deal {n} {thing} one at a time: 1 for you, 1 for you.", f"Count 1 {into[:-1]}: {n // 2}."], ["Draw 2 circles.", f"Draw 1 dot in each, again and again, until {n}."],
+             say or f"“Share equally. Each gets {n // 2}.”", [_SHR(n), EQG(2, n // 2, total=n)])
+
+
+add_support(L, {
+    "prereq": [
+        S(["Put out pairs of socks (or cubes).", "Count each pair: 2, 4, 6, 8."], ["Draw jumps of 2 on a number line.", "Fill in 6."], "“2 more each time.”", [_J2(8), HUND([2, 4, 6, 8])]),
+        S(["Make 6 pairs of cubes.", "Count in 2s: 2, 4, 6, 8, 10, 12."], ["Draw 6 rings with 2 dots in each.", "Count in 2s: 12."], "“6 groups of 2 is 12.”", [EQG(6, 2, total=12), _J2(12)]),
+        S(["Put 8 counters in rings of 2.", "Check each ring: 2, 2, 2, 2.", "All the same: equal groups."], ["Draw the rings.", "Write 2 in each ring."], "“Every ring has 2. Equal groups.”",
+          [EQG(4, 2, total=8)]),
+    ],
+    "ido": [
+        _pairs(8, "apples", say="“8 apples, 2 in each bag: 4 bags.”"),
+        _share(6, "children (counters)", "teams", say="“6 shared into 2 teams: 3 in each.”"),
+    ],
+    "wedo": [
+        S(["Make a floor number line.", "Hop 2 at a time from 0 to 12.", "Count the hops: 6."], ["Draw jumps of 2 from 0 to 12.", "Count the jumps."], "“6 jumps of 2 make 12.”", [_J2(12), EQG(6, 2, total=12)]),
+        _pairs(14),
+        S(["Make 2 rows of 5 counters.", "2 × 5 = 10.", "10 in 2 rows: 5 in each row."], ["Draw the array: 2 rows of 5.", "Count 1 row: 5."], "“2 × 5 = 10, so 10 ÷ 2 = 5.”", [ARR(2, 5), _SHR(10)]),
+    ],
+    "youdo": [
+        _pairs(12, "cherries (counters)", say="“12 cherries, 2 in each group: 6 groups.”"),
+        _share(10),
+        _pairs(6),
+        S(["Make 2 rows of 8 counters.", "Count all: 16.", "1 row has 8."], ["Draw the array: 2 rows of 8.", "Count 1 row: 8."], "“8 × 2 = 16, so 16 ÷ 2 = 8.”", [ARR(2, 8), _SHR(16)]),
+        S(["Make a floor number line.", "Hop 2 at a time from 0 to 18.", "Count the hops: 9."], ["Draw jumps of 2 from 0 to 18.", "Count the jumps."], "“9 jumps of 2 make 18.”", [_J2(18), EQG(9, 2, total=18)]),
+        S(["Share 10 counters into 2 groups: 5.", "Share 14: 7, not 6.", "Share 20: 10."], ["Draw 2 circles for each.", "Deal dots 1 at a time. Count 1 circle."], "“Share it out to check each one.”",
+          [_SHR(14), EQG(2, 7, total=14), _SHR(20)]),
+        S(["Make 9 pairs of cubes: 18.", "Now put 18 cubes back in pairs: 9 pairs."], ["Draw an array: 2 rows of 9.", "Read it both ways: 9 × 2 = 18 and 18 ÷ 2 = 9."],
+          "“Multiply and divide use the same fact.”", [ARR(2, 9), EQG(9, 2, total=18)]),
+        S(["Put out 10 grapes and 6 grapes (counters).", "Push them together: 16.", "Put them in pairs: 8."], ["Draw 16 dots.", "Ring 2 at a time: 8 rings."], "“Add first. Then make pairs.”",
+          [_GRP(16), COL("+", 10, 6)]),
+    ],
+    "exit": [
+        _pairs(16, say="“16 in 2s: 8 jumps. 8 × 2 = 16.”"),
+        _share(10, "counters", "groups", say="“Share 10 into 2 equal groups: 5. This is sharing.”"),
+    ],
+})
+
+warm_guides(L, [
+    W("In this box we find 5 groups of 2.", ["5 × 2 means 5 groups of 2.", "Count in 2s: 2, 4, 6, 8, 10.", "Write 10."], "5 groups of 2 is 10.",
+      "Frame: “5 groups of 2 is ___.”", "Make 5 pairs of cubes.", "Writing 7 (added). Response: “5 groups of 2. Count in 2s.”", [EQG(5, 2, total=10), _J2(10)],
+      S(["Make 5 pairs of cubes.", "Count in 2s: 10."], ["Draw 5 rings with 2 dots.", "Count in 2s."], "“5 groups of 2 is 10.”", [EQG(5, 2, total=10)])),
+    W("In this box we count in 2s.", ["Say 2, 4, 6.", "Add 2 each time.", "The missing numbers are 8 and 12."], "Counting in 2s: 2 more each time.",
+      "Frame: “After 6 comes ___.”", "Count pairs of cubes.", "Writing 7 or 11. Response: “We count in 2s.”", [_J2(12), HUND([2, 4, 6, 8, 10, 12])],
+      S(["Put out pairs of cubes.", "Count each pair: 2, 4, 6, 8, 10, 12."], ["Draw jumps of 2 on a number line.", "Write each number."], "“2 more each time.”", [_J2(12)])),
+    W("In this box we add 8 and 7.", ["Show 8 on a ten frame.", "Move 2 from the 7 to fill it.", "10 and 5 is 15."], "Make 10 first: 7 is 2 and 5.",
+      "Frame: “8 + 7 = ___.”", "Use two ten frames.", "Writing 14 or 16. Response: “Fill the frame. How many are left?”", [TF(8, 7)],
+      S(["Put 8 and 7 counters on two ten frames.", "Move 2 to fill the first frame.", "10 and 5 is 15."], ["Draw a number line 0 to 20.", "Jump 2 to 10, then 5 more."],
+        "“Make 10. 10 and 5 is 15.”", [TF(8, 7), NL(0, 20, [8, 10, "+2"], [10, 15, "+5"])])),
+    W("In this box we add 2 tens to 43.", ["43 is 4 tens and 3 ones.", "Add 2 tens: 6 tens.", "The ones stay 3: 63."], "Adding tens changes only the tens digit.",
+      "Frame: “4 tens and 2 tens is 6 tens.”", "Build 43 and add 2 rods.", "Writing 45 (added 2 ones). Response: “20 is 2 tens.”", [BUN(43), HUND([43, 53, 63])],
+      S(["Build 43 with rods and cubes.", "Add 2 rods. Count in 10s from 43: 53, 63."], ["Find 43 on a hundred square.", "Go down 2 rows: 63."], "“Only the tens change.”", [BUN(63), HUND([43, 53, 63])])),
+])

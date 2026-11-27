@@ -277,3 +277,62 @@ upall(L, {
 
 # R7 (page cap: the last I Do is taught on the slides only)
 L["ido"][-1]["sheet"] = False
+
+
+# ---- 27 Nov (content gaps): Visual / concrete support and tools on every problem, warm-up box notes
+from defs._gapg1 import S, add_support, warm_guides, W, TF, NL, BUN, PV, HUND, COL, SUB2, BARPW, BARCMP, CMP, COINS  # noqa: E402
+
+add_support(L, {
+    "prereq": [
+        S(["Put 13 counters: a full ten frame and 3.", "Take away the 3. 10 are left."], ["Draw 13 dots. Cross out the 3 ones."], "“13 − 3 = 10.”", [TF(10, 3), NL(0, 15, [13, 10, "−3"])]),
+        S(["Count 10 cubes.", "Snap them into 1 rod: 1 ten."], ["Draw 1 rod. Draw 10 dots next to it."], "“1 ten is 10 ones.”", [BUN(10), TF(10)]),
+        S(["Put 15 counters: a full ten frame and 5.", "Take 5, then 1 more from the full frame.", "9 are left."], ["Draw a number line.", "Jump back 5 to 10, then 1 to 9."], "“6 is 5 and 1. Back to 10, then 1.”",
+          [TF(10, 5), NL(0, 15, [15, 10, "−5"], [10, 9, "−1"])]),
+    ],
+    "ido": [
+        SUB2(34, 5, say="“Only 4 ones. Exchange 1 ten: 2 tens and 14 ones. 14 − 5 = 9.”"),
+        SUB2(43, 16, say="“3 − 6? Not enough. Exchange: 13 − 6 = 7. 3 − 1 = 2 tens.”"),
+    ],
+    "wedo": [
+        S(["Build 56 with rods and cubes.", "Take 2 cubes: easy, 6 is enough.", "Take 8 cubes: only 6. Exchange 1 rod."], ["Write the ones digits: 6 − 2 and 6 − 8.", "Top digit smaller? Exchange."],
+          "“Look at the ones. Not enough? Exchange.”", [BUN(56), COL("-", 56, 32), COL("-", 56, 38)]),
+        SUB2(62, 37, say="“62 is 5 tens and 12 ones. 12 − 7 = 5. 5 − 3 = 2 tens.”"),
+        SUB2(80, 46, say="“No ones. Exchange 1 ten: 7 tens and 10 ones. 10 − 6 = 4. 7 − 4 = 3.”"),
+        SUB2(56, 29, say="“All 56. Take away the 29 blue. The rest are orange.”", extra=[BARPW(56, [29, "?"])]),
+    ],
+    "youdo": [
+        S(["Build 31 as 3 rods and 1 cube.", "Swap 1 rod for 10 cubes: 2 rods and 11 cubes.", "Count both: 31 and 31."], ["Draw both pictures.", "Count each: 31."],
+          "“Exchange 1 ten for 10 ones. The number stays the same.”", [BUN(31), {"k": "bundles", "tens": 2, "ones": 11}, PV(31)]),
+        SUB2(52, 27),
+        SUB2(33, 17),
+        SUB2(64, 18, say="“The whole is 64. Take the part 18: 46.”", extra=[BARPW(64, [18, "?"])]),
+        S(["Build 53.", "Count on from 46 to 50: 4. Then 50 to 53: 3.", "4 + 3 = 7."], ["Draw a number line from 46 to 53.", "Jump 4 to 50, then 3 to 53."],
+          "“The parts are close: count on from 46.”", [NL(45, 55, [46, 50, "+4"], [50, 53, "+3"], labels="all"), {"k": "partwhole", "whole": 53, "parts": [46, "?"]}]),
+        S(["Build Mo's 33 and Kim's 19 with rods and cubes.", "Push them together: 52.", "Line them up: Mo has 14 more."], ["Draw 2 bars: 33 and 19.", "Whole: 52. Gap: 14."],
+          "“Altogether: add. How many more: subtract.”", [BARCMP("Mo", 33, "Kim", 19), COL("+", 33, 19), COL("-", 33, 19)]),
+        SUB2(94, 37, say="“Difference: take 37 from 94. Exchange 1 ten: 14 − 7 = 7.”", extra=[BARCMP("94", 94, "37", 37)]),
+        S(["Use 3 number cards: 74, 28, 46.", "Put 28 and 46 together: 74.", "Swap them round. Take away each part."], ["Draw a bar of 74: 28 and 46.", "Read it 4 ways."],
+          "“3 numbers, 4 facts.”", [BARPW(74, [28, 46]), {"k": "factfamily", "whole": 74, "parts": [28, 46]}]),
+    ],
+    "exit": [
+        SUB2(43, 25, say="“3 − 5? Not enough: exchange. 13 − 5 = 8. 3 − 2 = 1 ten. 18.”"),
+        SUB2(65, 29, say="“Always top take bottom. 5 − 9? Exchange: 15 − 9 = 6. 36.”"),
+    ],
+})
+
+warm_guides(L, [
+    W("In this box we take 5 from 11.", ["Show 11: a full ten frame and 1.", "Take away 1 to get to 10.", "Take away 4 more: 6."], "11 − 5: take 1 to get to 10, then 4 more.",
+      "Frame: “11 − 5 = ___.”", "Use two ten frames.", "Writing 16 (added). Response: “Take away means fewer.”", [TF(10, 1), NL(0, 12, [11, 10, "−1"], [10, 6, "−4"])],
+      S(["Put 11 counters on two ten frames.", "Take 1 off the small frame, then 4 off the full one.", "Count: 6."], ["Draw a number line 0 to 12.", "Jump back 1 to 10, then 4 to 6."],
+        "“5 is 1 and 4. Back to 10, then 4 more.”", [TF(10, 1), NL(0, 12, [11, 10, "−1"], [10, 6, "−4"])])),
+    W("In this box we find the greatest number.", ["Look at the tens: 5, 8, 8.", "85 and 80 have 8 tens. Compare the ones: 5 and 0.", "Circle 85."], "Tens first, then ones.",
+      "Frame: “85 is the greatest.”", "Build all 3 with rods and cubes.", "Circling 58 (it starts with 5). Response: “Which has the most tens?”", [HUND([58, 80, 85]), CMP(85, 80)],
+      S(["Build 58, 85 and 80 with rods and cubes.", "85 and 80 have 8 rods. 85 has more cubes."], ["Find all 3 on a hundred square.", "85 comes last: greatest."], "“Most tens, then most ones.”",
+        [HUND([58, 80, 85]), BUN(85)])),
+    W("In this box we add money.", ["Start with 25.", "Count on 10: 35.", "Write 35 dirhams."], "Start with the bigger amount. Count on.",
+      "Frame: “25 and 10 is ___ dirhams.”", "Use play coins.", "Writing 2 (counting coins). Response: “Count the value on each coin.”", [COINS([25, 10]), NL(20, 40, [25, 35, "+10"], labels="all")],
+      S(["Put out a 25 dh coin and a 10 dh coin.", "Count on from 25: 35."], ["Draw the coins with their values.", "Count on 10 from 25."], "“25 and 10 more is 35.”", [COINS([25, 10])])),
+    W("In this box we take 10 from 74.", ["74 is 7 tens and 4 ones.", "Take 1 ten: 6 tens.", "Write 64."], "Take 10: the tens digit goes down 1.",
+      "Frame: “10 less than 74 is ___.”", "Build 74 and take 1 rod.", "Writing 73 (took 1). Response: “10 is 1 ten.”", [BUN(74), HUND([74, 64])],
+      S(["Build 74 with rods and cubes.", "Take away 1 rod. Count: 64."], ["Find 74 on a hundred square.", "Go up 1 row: 64."], "“Only the tens change.”", [BUN(64), HUND([74, 64])])),
+])

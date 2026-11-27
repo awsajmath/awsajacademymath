@@ -221,3 +221,76 @@ for p, g in zip(L["exit"], [
         point="Sort into 2D and 3D.", reveals="Sorts by flat or solid.", ell="Read the headings aloud.", tier2="Allow real shapes.",
         watch="The circle under 3D. Note it; feel a tile and a cylinder tomorrow."),
 ]): p["guide"] = g
+
+
+# ---- 27 Nov (content gaps): Visual / concrete support on every problem, warm-up box notes
+from defs._gapg1 import S, add_support, warm_guides, W, TF, NL, BUN, PV, HUND, SH2, SH3, OBJ  # noqa: E402
+
+
+def _sort(two, three, say="“Flat shapes are 2D. Solid shapes are 3D.”"):
+    return S(["Put out card shapes and solid shapes.", "Try to pick each one up and hold it like a ball.", "Flat cards: 2D. Solids you can hold: 3D."],
+             ["Draw 2 hoops: 2D and 3D.", "Write each letter in its hoop."], say, [SH2(two), SH3(three)])
+
+
+add_support(L, {
+    "prereq": [
+        S(["Give card shapes: square, triangle, circle.", "Count the sides of each.", "3 sides: the triangle."], ["Mark each side on the picture.", "Find the shape with 3."], "“A triangle has 3 sides.”",
+          [SH2(["square", "triangle", "circle"], show=["sides"])]),
+        S(["Hold a cube, a ball and a can.", "Roll each one. The ball rolls every way."], ["Draw a circle and shade it round.", "That is a sphere."], "“A sphere is round like a ball.”",
+          [SH3(["cube", "sphere", "cylinder"])]),
+        S(["Give a card pentagon and a card hexagon.", "Lay a straw on each side. Count."], ["Mark each side on the picture.", "5 sides: pentagon."], "“5 sides is a pentagon. 6 sides is a hexagon.”",
+          [SH2(["pentagon", "hexagon"], show=["sides"])]),
+    ],
+    "ido": [
+        S(["Hold a card square and a cube.", "The card is flat: 2D.", "The cube is solid: 3D. Its faces are squares."], ["Draw a square.", "Draw a cube with depth lines."],
+          "“A square is flat: 2D. A cube is solid: 3D.”", [SH2("square"), SH3("cube", show=["faces"])]),
+        S(["Give card shapes A to D.", "Lay a straw on each side. Count.", "6 sides: a hexagon, even when it is turned."], ["Mark each side on the pictures.", "Circle the ones with 6."],
+          "“Any shape with 6 straight sides is a hexagon.”", [SH2(["hexagon", {"name": "hexagon", "rotate": 30}, {"name": "hexagon", "regular": False}, "pentagon"], show=["sides"])]),
+    ],
+    "wedo": [
+        _sort(["triangle", "circle", "square"], ["square pyramid", "cylinder", "cube"]),
+        S(["Hold a cylinder, a sphere and a cone.", "Feel the faces: 2 circles, none, 1 circle and a point."], ["Draw each one.", "Write the name under it."],
+          "“Cylinder: 2 circle faces. Sphere: round. Cone: a point.”", [SH3(["sphere", "cone", "cylinder"], show=["faces"])]),
+        S(["Put out the 4 shapes (or real ones).", "Try to stand each one up.", "The triangle card is flat: it is the odd one out."], ["Write 2D or 3D under each.", "Circle the one that is different."],
+          "“3 are solid. 1 is flat.”", [SH3(["cube", "cuboid", "square pyramid"]), SH2("triangle")]),
+        S(["Hold a cube.", "Press one face onto paper and draw round it: a square.", "The cube is solid: not a square."], ["Draw a cube.", "Shade 1 face: that face is a square."],
+          "“It is a cube. Its faces are squares.”", [SH3("cube", show=["faces", "faces2d"]), SH2("square")]),
+    ],
+    "youdo": [
+        S(["Give card shapes.", "Count the sides of each: 0, 4, 5, 6."], ["Mark each side on the pictures.", "Match: 0 sides circle, 5 pentagon, 6 hexagon, 4 rectangle."],
+          "“Count the sides to name the shape.”", [SH2(["circle", "rectangle", "pentagon", "hexagon"], show=["sides"])]),
+        S(["Hold a card circle, a card rectangle and a can.", "The can is solid: 3D."], ["Write 2D or 3D under each.", "Circle the 3D one."], "“Solid shapes are 3D.”",
+          [SH2(["circle", "rectangle"]), SH3("cylinder")]),
+        S(["Hold a cube, a pyramid and a cuboid.", "Feel the faces: all squares, a point, long faces."], ["Draw each one.", "Write the name under it."],
+          "“A cube has square faces. A cuboid is longer.”", [SH3(["cube", "square pyramid", "cuboid"], show=["faces"])]),
+        S(["Put out 3 card squares and a cube.", "Which one can you hold like a box? The cube."], ["Write 2D or 3D under each.", "Circle the one that is different."], "“3 are flat. The cube is solid.”",
+          [SH2("square"), SH3("cube")]),
+        _sort(["rectangle", "triangle", "hexagon"], ["cone", "sphere", "cuboid"]),
+        S(["Give card shapes A to D.", "Lay a straw on each side. Count.", "3 sides: a triangle, even when it is turned or long."], ["Mark each side on the pictures.", "Circle the ones with 3 sides."],
+          "“Any shape with 3 straight sides is a triangle.”", [SH2([{"name": "triangle", "rotate": 180}, {"name": "triangle", "regular": False}, "right triangle", "square"], show=["sides"])]),
+        S(["Tiny's shape is flat: put away the solid.", "Count the sides of the flat ones.", "5 sides: the pentagon."], ["Write 2D or 3D under each.", "Count the sides of the 2D ones."],
+          "“2D and 5 sides: a pentagon.”", [SH2(["hexagon", "pentagon", "square"], show=["sides"]), SH3("square pyramid")]),
+        S(["Give card shapes like the picture.", "Sort them into piles: triangles, circles, squares, rectangles.", "Count each pile."], ["Tick each shape as you count it.", "Write the count for each kind."],
+          "“Sort first. Then count each pile.”", [SH2(["triangle", "circle", "square", "rectangle"]), {"k": "tally", "cats": ["triangle", "circle", "square", "rectangle"], "counts": [5, 4, 3, 2], "hide": True}]),
+    ],
+    "exit": [
+        S(["Hold a cube.", "It is solid. You can hold it like a box."], ["Draw a cube with depth lines."], "“A cube is a 3D shape. True.”", [SH3("cube")]),
+        _sort(["triangle", "circle"], ["cylinder", "cube"]),
+    ],
+})
+
+warm_guides(L, [
+    W("In this box we add 8 and 7.", ["Show 8 on a ten frame.", "Move 2 from the 7 to fill it.", "10 and 5 is 15."], "Make 10 first: 7 is 2 and 5.",
+      "Frame: “8 + 7 = ___.”", "Use two ten frames.", "Writing 14 or 16. Response: “Fill the frame. How many are left?”", [TF(8, 7)],
+      S(["Put 8 and 7 counters on two ten frames.", "Move 2 to fill the first frame.", "10 and 5 is 15."], ["Draw a number line 0 to 20.", "Jump 2 to 10, then 5 more."],
+        "“Make 10. 10 and 5 is 15.”", [TF(8, 7), NL(0, 20, [8, 10, "+2"], [10, 15, "+5"])])),
+    W("In this box we count in 10s.", ["Say 40, 50.", "Add 1 ten each time.", "Next is 60."], "Counting in 10s: the tens digit goes up 1.",
+      "Frame: “After 50 comes ___.”", "Count rods: 4, 5, 6 tens.", "Writing 51. Response: “10 more, not 1 more.”", [HUND([40, 50, 60]), NL(0, 100, step=10, labels="all", marks=[60])],
+      S(["Put out rods one at a time: 40, 50, 60."], ["Draw a number line in 10s.", "Jump 10 from 50: 60."], "“10 more each time.”", [HUND([40, 50, 60])])),
+    W("In this box we find 5 tens and 3 ones.", ["5 tens is 50.", "3 ones is 3.", "Write 53."], "Tens digit first, then the ones digit.",
+      "Frame: “5 tens and 3 ones is ___.”", "Build it with rods and cubes.", "Writing 35. Response: “Which digit tells the tens?”", [BUN(53), PV(53)],
+      S(["Build 5 rods and 3 cubes.", "Count in 10s, then on: 53."], ["Write 5 under T and 3 under O."], "“5 tens and 3 ones is 53.”", [BUN(53), PV(53)])),
+    W("In this box we take 2 tens from 46.", ["46 is 4 tens and 6 ones.", "Take 2 tens: 2 tens.", "The ones stay 6: 26."], "Taking tens changes only the tens digit.",
+      "Frame: “4 tens take 2 tens is 2 tens.”", "Build 46 and take 2 rods.", "Writing 44 (took 2 ones). Response: “20 is 2 tens.”", [BUN(46), HUND([46, 36, 26])],
+      S(["Build 46 with rods and cubes.", "Take away 2 rods. Count: 26."], ["Find 46 on a hundred square.", "Go up 2 rows: 26."], "“Only the tens change.”", [BUN(26), HUND([46, 36, 26])])),
+])

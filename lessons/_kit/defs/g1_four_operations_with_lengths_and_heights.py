@@ -187,3 +187,79 @@ finish(L, {
           "Adding (34). Note it.", tools=[CMPT(20, 14)], reveals="Subtracts to find a difference."),
     ],
 })
+
+
+# ---- 27 Nov (content gaps): Visual / concrete support on every problem, warm-up box notes
+from defs._gapg1 import S, add_support, warm_guides, W, TF, NL, BUN, HUND, EQG, COL, BARPW, BARCMP, RULER, UM  # noqa: E402
+_CUBES = lambda n, each=5: {"k": "unitmeasure", "mode": "height", "unit": "cubes", "items": [{"name": "tower", "len": n, "color": "blue"}]}
+
+
+def _cmp(a, av, b, bv, word="longer"):
+    return S([f"Make cube trains of {av} and {bv} (1 cube is 1 cm).", "Line up the ends.", f"Count the extra cubes: {av - bv}."], [f"Draw 2 bars: {av} and {bv}.", f"The gap is {av - bv} cm."],
+             f"“How much {word}? Find the difference: {av} − {bv} = {av - bv}.”", [BARCMP(a, av, b, bv, unit="cm"), NL(0, max(av, 10) + 2, [bv, av, f"+{av - bv}"])])
+
+
+def _join(a, b):
+    return S([f"Cut strips of {a} cm and {b} cm (or use rods of 10).", "Lay them end to end.", f"Measure the whole: {a + b} cm."], ["Draw 2 bars end to end.", f"The whole bar is {a} + {b} = {a + b}."],
+             "“Altogether means add the parts.”", [BARPW("?", [a, b], "cm"), BUN(a + b)])
+
+
+add_support(L, {
+    "prereq": [
+        S(["Put out 5 rods and 3 rods.", "Count in 10s: 80."], ["Draw a number line in 10s.", "Start at 50. Jump 3 tens: 80."], "“5 tens and 3 tens is 8 tens.”",
+          [BUN(80), NL(0, 100, [50, 80, "+30"], step=10, labels="all")]),
+        S(["Make a train of 6 cubes.", "Break it into 2 equal trains: 3 and 3."], ["Draw 6 cubes. Split them into 2 equal groups."], "“Half of 6 is 3.”", [EQG(2, 3, total=6)]),
+        S(["Make 3 trains of 5 cubes.", "Count in 5s: 5, 10, 15."], ["Draw 3 groups of 5.", "Count in 5s."], "“3 groups of 5 is 15.”", [EQG(3, 5, total=15)]),
+    ],
+    "ido": [
+        _join(50, 30),
+        S(["Build towers of 7 and 3 cubes (1 cube is 1 cm).", "Stand them side by side.", "Count the extra cubes on A: 4."], ["Draw 2 towers on one base line.", "The gap at the top is 4."],
+          "“How much taller? Find the difference.”", [BARCMP("A", 7, "B", 3, unit="cm"), UM([("A", 7, "red"), ("B", 3, "blue")], mode="height")]),
+        S(["Stack 3 blocks. Say 5 cm for each.", "Count in 5s: 5, 10, 15."], ["Draw 3 boxes in a tower. Write 5 cm in each.", "5 + 5 + 5 = 15."], "“3 groups of 5 cm is 15 cm.”",
+          [EQG(3, 5, total=15), NL(0, 15, [0, 5, "5"], [5, 10, "5"], [10, 15, "5"], step=5, labels="all")]),
+    ],
+    "wedo": [
+        _cmp("A", 10, "B", 6),
+        S(["Make a train of 12 cubes (Dan).", "Break it into 2 equal trains: 6 and 6.", "Max's card is 1 of them: 6 cm."], ["Draw a bar of 12 in 2 equal parts.", "1 part is 6."],
+          "“Half as tall: share into 2 equal parts.”", [EQG(2, 6, total=12), {"k": "barmodel", "mode": "share", "total": 12, "groups": 2, "each": 6}]),
+        S(["Make a train of 8 cubes.", "Make another 8. Join them: 16."], ["Draw a bar of 8. Draw another 8 next to it.", "8 + 8 = 16."], "“Double means 2 of the same.”", [TF(8, 8), EQG(2, 8, total=16)]),
+        S(["Make a train of 12 cubes.", "Share it into 6 equal blocks.", "Each block is 2 cubes: 2 cm."], ["Draw a bar of 12 in 6 equal parts.", "Count each part: 2."], "“12 shared into 6 equal parts: 2 each.”",
+          [{"k": "barmodel", "mode": "share", "total": 12, "groups": 6, "each": 2}, EQG(6, 2, total=12)]),
+    ],
+    "youdo": [
+        _join(20, 40),
+        _cmp("A", 15, "B", 9),
+        S(["Make a train of 7 cubes.", "Make another 7. Join them: 14."], ["Draw 2 bars of 7 end to end.", "7 + 7 = 14."], "“Double 7 cm is 14 cm.”", [TF(7, 7), EQG(2, 7, total=14)]),
+        S(["Make a train of 18 cubes.", "Break it into 2 equal trains: 9 and 9."], ["Draw a bar of 18 in 2 equal parts.", "1 part is 9."], "“Half of 18 cm is 9 cm.”",
+          [EQG(2, 9, total=18), {"k": "barmodel", "mode": "share", "total": 18, "groups": 2, "each": 9}]),
+        _cmp("Sara", 20, "Ali", 12),
+        S(["Stack 4 blocks. Say 5 cm for each.", "Count in 5s: 5, 10, 15, 20."], ["Draw 4 boxes in a tower. Write 5 cm in each.", "5 + 5 + 5 + 5 = 20."], "“4 groups of 5 is 20. True.”",
+          [EQG(4, 5, total=20), NL(0, 20, [0, 5, "5"], [5, 10, "5"], [10, 15, "5"], [15, 20, "5"], step=5, labels="all")]),
+        S(["Make Dan's card: 12 cubes.", "Max: half of 12 is 6. Ann: 12 and 3 more is 15.", "Line up Max and Ann: 9 extra."], ["Draw 3 bars: Dan 12, Max 6, Ann 15.", "Find the gap between Max and Ann."],
+          "“Find each card first. Then the difference.”", [BARCMP("Ann", 15, "Max", 6, unit="cm"), NL(0, 16, [6, 15, "+9"])]),
+        S(["Lay out a meter stick: 100 cm.", "Put a 38 cm strip at one end.", "Measure the rest: 62 cm."], ["Draw a bar of 100 cm.", "Mark 38. The other part is 100 − 38."],
+          "“1 m is 100 cm. Take away the part you know.”", [BARPW(100, [38, "?"], "cm"), COL("-", 100, 38)]),
+    ],
+    "exit": [
+        _join(45, 30),
+        _cmp("A", 20, "B", 14, "taller"),
+    ],
+})
+
+warm_guides(L, [
+    W("In this box we double 6.", ["Double means 2 of the same.", "6 + 6.", "Write 12."], "Double 6 is 6 + 6 = 12.",
+      "Frame: “Double 6 is ___.”", "Put 6 counters on each ten frame.", "Writing 66 or 8. Response: “Show 6 and 6 more. Count them.”", [TF(6, 6)],
+      S(["Put 6 counters on each ten frame.", "Move 4 to fill the first frame: 10 and 2."], ["Draw 2 groups of 6 dots.", "Count: 12."], "“6 and 6 is 12.”", [TF(6, 6), EQG(2, 6, total=12)])),
+    W("In this box we find the shortest line.", ["Look at where each line ends.", "Line B stops first.", "Circle B."], "Shortest means it has the least length.",
+      "Frame: “Line B is the shortest.”", "Make cube trains of 6, 3 and 8.", "Circling C (the longest). Response: “Shortest means the least long.”",
+      [UM([("A", 6, "red"), ("B", 3, "blue"), ("C", 8, "green")])],
+      S(["Make cube trains of 6, 3 and 8.", "Line up the ends. Which stops first?"], ["Draw the 3 lines from one start line.", "The shortest stops first."], "“Shortest: B.”",
+        [UM([("A", 6, "red"), ("B", 3, "blue"), ("C", 8, "green")])])),
+    W("In this box we count in 5s.", ["Say 5, 10, 15.", "Add 5 each time.", "Next is 20."], "Counting in 5s: 5 more each time.",
+      "Frame: “After 15 comes ___.”", "Count fingers on hands: 5 each.", "Writing 16. Response: “We count in 5s.”", [NL(0, 20, [0, 5, "+5"], [5, 10, "+5"], [10, 15, "+5"], [15, 20, "+5"], step=5, labels="all")],
+      S(["Hold up hands one at a time.", "Count 5 fingers each: 5, 10, 15, 20."], ["Draw a number line in 5s.", "Jump 5 each time."], "“5 more each time.”", [HUND([5, 10, 15, 20])])),
+    W("In this box we subtract 12 from 37.", ["Ones: 7 − 2 = 5.", "Tens: 3 − 1 = 2.", "Write 25."], "Subtract the ones, then the tens.",
+      "Frame: “37 − 12 = ___.”", "Build 37 with rods and cubes.", "Writing 49 (added). Response: “Take away. The answer is less.”", [COL("-", 37, 12), BUN(37)],
+      S(["Build 37 with rods and cubes.", "Take away 2 cubes, then 1 rod.", "Count: 25."], ["Draw 3 sticks and 7 dots.", "Cross out 2 dots and 1 stick. 25 left."], "“Ones first, then tens.”",
+        [BUN(37), COL("-", 37, 12)])),
+])

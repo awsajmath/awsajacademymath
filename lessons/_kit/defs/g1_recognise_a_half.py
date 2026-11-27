@@ -189,3 +189,70 @@ attach(L, {
           reveals="Judges by equal parts and explains (test format: explain)."),
     ],
 })
+
+
+# ---- 27 Nov (content gaps): Visual / concrete support on every problem, warm-up box notes
+from defs._gapg1 import S, add_support, warm_guides, W, TF, NL, BUN, HUND, CMP, EQG, CNT, FB, SH2  # noqa: E402
+_SY = lambda s: SH2(s, show=["symmetry"])
+
+
+def _fold(shape, ok, say=None, tools=None):
+    """is 1 half shaded? fold it: do the 2 parts match?"""
+    return S([f"Cut out a paper {shape} like the picture.", "Fold it on the line.", ("The 2 parts match exactly: equal." if ok else "The 2 parts do not match: not equal.")],
+             ["Count the parts.", "Are there 2 parts? Are they the same size?"],
+             say or ("“2 equal parts, 1 shaded: 1 half.”" if ok else "“The parts are not equal. It is not 1 half.”"), tools or [_SY(shape), FB(2, 1)])
+
+
+add_support(L, {
+    "prereq": [
+        _fold("rectangle", True, "“The 2 parts match. They are equal.”"),
+        S(["Cut a paper circle in 2 equal parts.", "Count the parts: 2."], ["Number each part: 1, 2."], "“2 equal parts.”", [_SY("circle"), FB(2, 0)]),
+        S(["Share 10 cubes onto 2 plates: 1 for you, 1 for you.", "Count 1 plate: 5."], ["Draw 2 circles.", "Deal 10 dots: 5 each."], "“10 shared onto 2 plates: 5 each.”", [EQG(2, 5, total=10), CNT(10, rows=5)]),
+    ],
+    "ido": [
+        _fold("circle", True),
+        S(["Fold a paper strip in half.", "Color 1 part.", "1 of 2 equal parts: 1 half."], ["Draw a bar in 2 equal parts.", "Shade 1. Write 1 over 2."], "“1 part of 2 equal parts: 1 half.”", [FB(2, 1)]),
+        _fold("rectangle", False),
+    ],
+    "wedo": [
+        S(["Cut out paper copies of the shapes.", "Fold each one on the line.", "Parts match and 1 is shaded? That shows 1 half."], ["Look at each shape.", "2 equal parts? 1 shaded? Circle it."],
+          "“1 half: 2 equal parts, 1 shaded.”", [_SY("rectangle"), FB(2, 1)]),
+        S(["Fold a paper square on the line.", "The parts match.", "Color 1 part."], ["Draw the line.", "Shade 1 side."], "“Color 1 of the 2 equal parts.”", [_SY("square"), FB(2, 1)]),
+        S(["Put a small mirror on the red line.", "Look: the mirror shows the other half.", "Draw what you see."], ["Count the squares on the left of the line.", "Draw the same on the right."],
+          "“Both halves match.”", [{"k": "grid", "cols": 10, "rows": 8}, _SY("square")]),
+        S(["Fold a paper rectangle in half.", "Lay the 2 halves on top of each other.", "They are the same size."], ["Draw 2 equal parts.", "Both parts are the same."],
+          "“Halves are equal. There is no bigger half.”", [_SY("rectangle"), FB(2, 1)]),
+    ],
+    "youdo": [
+        _fold("kite", True),
+        S(["Fold a paper circle in half.", "Color 1 part."], ["Draw the line across the middle.", "Shade 1 side."], "“Color 1 of the 2 equal parts.”", [_SY("circle"), FB(2, 1)]),
+        S(["Fold a paper strip in half.", "Color 1 part: 1 half."], ["Count the equal parts: 2. Shaded: 1."], "“1 of 2 equal parts: 1 half.”", [FB(2, 1)]),
+        S(["Fold a paper circle like the picture.", "2 equal parts. 1 is shaded."], ["Count the parts: 2.", "Shaded: 1. It is 1 half."], "“1 of 2 equal parts: one half.”", [_SY("circle"), FB(2, 1)]),
+        _fold("circle", False, "“3 parts, not 2. It is not 1 half.”", [_SY("circle"), FB(3, 1)]),
+        S(["Fold a paper rectangle so the ends meet.", "Open it. Draw on the fold."], ["Draw a line through the middle.", "Check: both parts are the same size."], "“1 line through the middle: 2 halves.”",
+          [_SY("rectangle"), FB(2, 1)]),
+        S(["Put a small mirror on the red line.", "Look: the mirror shows the other half.", "Draw what you see."], ["Count the squares on the left of the line.", "Draw the same on the right."],
+          "“The other half matches.”", [{"k": "grid", "cols": 10, "rows": 8}, _SY("triangle")]),
+        S(["Share 8 cubes onto 2 plates.", "Count 1 plate: 4."], ["Draw 2 circles.", "Deal 8 dots: 4 each."], "“1 half of 8 is 4.”", [EQG(2, 4, total=8), CNT(8, rows=4)]),
+    ],
+    "exit": [
+        S(["Fold a paper square in half.", "Color 1 part.", "1 of 2 equal parts: 1 half."], ["Draw a line through the middle.", "Shade 1 side."], "“1 of 2 equal parts: 1 half.”", [_SY("square"), FB(2, 1)]),
+        _fold("rectangle", False),
+    ],
+})
+
+warm_guides(L, [
+    W("In this box we take 6 from 14.", ["Show 14: a full ten frame and 4.", "Take away 4 to get to 10.", "Take away 2 more: 8."], "14 − 6: take 4 to get to 10, then 2 more.",
+      "Frame: “14 − 6 = ___.”", "Use two ten frames.", "Writing 20 (added). Response: “Take away means fewer.”", [TF(10, 4), NL(0, 20, [14, 10, "−4"], [10, 8, "−2"])],
+      S(["Put 14 counters on two ten frames.", "Take 4 off the small frame, then 2 off the full one.", "Count: 8."], ["Draw a number line 0 to 20.", "Jump back 4 to 10, then 2 to 8."],
+        "“6 is 4 and 2. Back to 10, then 2 more.”", [TF(10, 4), NL(0, 20, [14, 10, "−4"], [10, 8, "−2"])])),
+    W("In this box we count equal parts.", ["Look at the square.", "Count the parts: 3.", "They are the same size: 3 equal parts."], "Equal parts are the same size.",
+      "Frame: “There are ___ equal parts.”", "Fold a paper strip into 3.", "Counting the lines (2). Response: “Count the spaces, not the lines.”", [FB(3, 0)],
+      S(["Fold a paper strip into 3 equal parts.", "Count the parts: 3."], ["Number each part: 1, 2, 3."], "“Count the parts: 3.”", [FB(3, 0)])),
+    W("In this box we compare 43 and 34.", ["Look at the tens first.", "43 has 4 tens. 34 has 3 tens.", "Circle 43."], "Compare the tens first.",
+      "Frame: “43 is greater than 34.”", "Build both with rods and cubes.", "Circling 34. Response: “Which has more tens?”", [CMP(43, 34), BUN(43), BUN(34)],
+      S(["Build 43 and 34 with rods and cubes.", "43 has 1 more rod."], ["Find both on a hundred square.", "43 comes later: it is greater."], "“More tens means greater.”", [BUN(43), HUND([34, 43])])),
+    W("In this box we read a number line.", ["The line counts in 10s: 0, 10, 20 ...", "Follow the arrow down to a mark.", "Read the number: 70."], "This number line counts in 10s.",
+      "Frame: “The arrow is on ___.”", "Put a finger on the arrow. Go straight down.", "Writing 60 or 80. Response: “Go straight down from the arrow.”", [NL(0, 100, step=10, marks=[70])],
+      S(["Make a floor number line: 0, 10, 20 ... 100.", "Walk in 10s. Stop at 70."], ["Draw 7 sticks of 10.", "Count in 10s: 10, 20 ... 70."], "“Count in 10s to the arrow: 70.”", [NL(0, 100, step=10, marks=[70])])),
+])

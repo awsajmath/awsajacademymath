@@ -264,3 +264,74 @@ for p, g in zip(L["exit"], [
         watch="Writing 12 (taking 2). Response: “Share into 2 equal boxes.”",
         reveals="Halving makes 2 equal parts."),
 ]): p["guide"] = g
+
+
+# ---- 27 Nov (content gaps): Visual / concrete support on every problem, warm-up box notes
+from defs._gapg1 import S, add_support, warm_guides, W, TF, NL, BUN, PV, EQG, CNT, COINS, CLOCK  # noqa: E402
+
+
+def _dbl(n, say=None):
+    return S([f"Make {n} with cubes.", f"Make {n} more, the same.", f"Push them together and count: {2 * n}."], [f"Draw {n} dots. Draw {n} more below.", f"Count all: {2 * n}."],
+             say or f"“Double {n} is {n} and {n} more: {2 * n}.”", [TF(n, n) if n <= 10 else EQG(2, n, total=2 * n), EQG(2, n, total=2 * n)])
+
+
+def _half(n, say=None):
+    return S([f"Count out {n} counters.", "Share them onto 2 plates: 1 for you, 1 for you.", f"Count 1 plate: {n // 2}."], ["Draw 2 circles.", f"Draw dots in each, 1 at a time, until {n}."],
+             say or f"“Half of {n} is {n // 2}. 2 equal groups.”", [EQG(2, n // 2, total=n), CNT(n)])
+
+
+add_support(L, {
+    "prereq": [
+        _dbl(5, "“5 and 5 make 10.”"),
+        S(["Make 4 pairs of cubes.", "Count in 2s: 2, 4, 6, 8."], ["Draw 4 rings with 2 dots each.", "Count in 2s: 8."], "“4 groups of 2 is 8.”", [EQG(4, 2, total=8)]),
+        S(["Put 4 counters on one plate and 2 on the other.", "Line them up in 2 rows.", "One row is longer: not equal."], ["Draw the 2 rows of dots.", "Match them 1 to 1. 2 are left over."],
+          "“Equal means the same number.”", [CNT(6, rows=4)]),
+    ],
+    "ido": [
+        _dbl(3, "“3 + 3 = 6. 3 × 2 = 6. Double 3 is 6.”"),
+        _half(10, "“10 ÷ 2 = 5. Half of 10 is 5.”"),
+    ],
+    "wedo": [
+        S(["Make 4 cubes. Add 4 more (B).", "Make 4 cubes. Add 2 more (A).", "Double means the same again: B."], ["Draw both pictures.", "Which one has 2 groups the same?"],
+          "“Double means the same number again.”", [TF(4, 4), TF(4, 2)]),
+        _dbl(5, "“5 + 5 = 10. 5 × 2 = 10. Double 5 is 10.”"),
+        S(["Make 8 counters. Split into 4 and 4 (A).", "Split 8 into 5 and 3 (B).", "Halving needs 2 equal parts: A."], ["Draw both splits.", "Match the dots 1 to 1."],
+          "“Half means 2 equal parts.”", [EQG(2, 4, total=8)]),
+        S(["Make 2 cubes and 2 more: 4.", "Make 2 rods and 2 more rods: 4 rods, 40."], ["Draw 2 sticks and 2 sticks.", "4 sticks of 10: 40."], "“Double 2 is 4, so double 2 tens is 4 tens: 40.”",
+          [BUN(20), BUN(40)]),
+    ],
+    "youdo": [
+        _dbl(4),
+        _dbl(6),
+        _half(8),
+        S(["Count out 12 counters.", "Share them onto 2 plates: 6 each.", "Taking away 2 gives 10, not half."], ["Draw 2 circles.", "Deal 12 dots: 6 in each."],
+          "“Half means 2 equal groups. Half of 12 is 6.”", [EQG(2, 6, total=12), TF(10, 2)]),
+        _half(16),
+        S(["Double 3 cubes: 6.", "Double 3 rods: 6 rods, 60."], ["Draw 3 dots and 3 dots.", "Draw 3 sticks and 3 sticks: 60."], "“Double 3 is 6, so double 3 tens is 6 tens.”", [BUN(30), BUN(60)]),
+        S(["Kim's half is 6: put 6 counters on 1 plate.", "The other plate is the same: 6.", "Both plates: 12."], ["Draw 2 circles with 6 dots each.", "Count all: 12."],
+          "“Half is 6. The whole is double 6: 12.”", [EQG(2, 6, total=12)]),
+        S(["Double 7: make 7 and 7 more. 14.", "Half of 10: share 10 onto 2 plates. 5."], ["Draw 7 dots and 7 dots: 14.", "Draw 2 circles with 5 dots: 10."],
+          "“Double and half are opposites.”", [TF(7, 7), EQG(2, 5, total=10)]),
+    ],
+    "exit": [
+        _dbl(9, "“9 and 9 more: 18.”"),
+        _half(14),
+    ],
+})
+
+warm_guides(L, [
+    W("In this box we add 9 and 5.", ["Show 9 on a ten frame.", "Move 1 from the 5 to fill it.", "10 and 4 is 14."], "Make 10 first: 5 is 1 and 4.",
+      "Frame: “9 + 5 = ___.”", "Use two ten frames.", "Writing 13 or 15. Response: “Fill the frame. How many are left?”", [TF(9, 5)],
+      S(["Put 9 and 5 counters on two ten frames.", "Move 1 to fill the first frame.", "10 and 4 is 14."], ["Draw a number line 0 to 20.", "Jump 1 to 10, then 4 more."],
+        "“Make 10. 10 and 4 is 14.”", [TF(9, 5), NL(0, 20, [9, 10, "+1"], [10, 14, "+4"])])),
+    W("In this box we count tens and ones.", ["Count the rods in 10s: 10, 20, 30, 40.", "Count on the cubes: 41, 42, 43.", "Write 43."], "4 tens and 3 ones is 43.",
+      "Frame: “4 tens and 3 ones is ___.”", "Build it with rods and cubes.", "Writing 34 or 7. Response: “Count the rods in 10s.”", [BUN(43), PV(43)],
+      S(["Build 4 rods and 3 cubes.", "Count in 10s, then on: 43."], ["Write 4 under T and 3 under O.", "Read it: 43."], "“4 tens and 3 ones is 43.”", [BUN(43), PV(43)])),
+    W("In this box we count money.", ["Start with the biggest coin: 10.", "Count on 5: 15.", "Count on 1, 1: 16, 17."], "Start with the biggest coin. Count on.",
+      "Frame: “It is ___ dirhams.”", "Use play coins.", "Writing 4 (counting coins). Response: “Count the value on each coin.”", [COINS([10, 5, 1, 1]), NL(0, 20, [10, 15, "+5"], [15, 17, "+2"])],
+      S(["Put out play coins: 10, 5, 1, 1.", "Count on from 10: 15, 16, 17."], ["Draw the coins with their values.", "Count on from 10."], "“Biggest coin first. Count on.”", [COINS([10, 5, 1, 1])])),
+    W("In this box we tell the time.", ["Find the minute hand: it points to 12.", "Find the hour hand: it points to 4.", "It is 4 o’clock."], "Minute hand on 12 means o’clock.",
+      "Frame: “It is ___ o’clock.”", "Use a clock with hands.", "Writing 12 o’clock. Response: “Read the short hand, the hour hand.”", [CLOCK("4:00")],
+      S(["Set a toy clock to 4 o’clock.", "Point to the short hand: 4. The long hand: 12."], ["Draw a clock face.", "Draw the short hand to 4 and the long hand to 12."], "“The hour hand points to 4.”",
+        [CLOCK("4:00")])),
+])

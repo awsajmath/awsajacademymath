@@ -206,3 +206,76 @@ attach(L, {
 
 from defs._yb24 import finish as _finish  # teacher wording: fractions in words, never a slash
 _finish(L)
+
+
+# ---- 27 Nov (content gaps): Visual / concrete support on every problem, tools on every problem, warm-up box notes
+from defs._gapg1 import S, add_support, warm_guides, W, TF, NL, CNT, BUN, PV, FB, CMP, HUND, OBJ  # noqa: E402
+
+add_support(L, {
+    "prereq": [
+        S(["Put 7 counters on a ten frame.", "Fill the empty squares: 3 more.", "The frame is full: 10."], ["Draw a ten frame with 7 dots.", "Draw 3 more dots. Count: 10."],
+          "“7 and 3 make 10. The frame is full.”", [TF(7), NL(0, 10, [7, 10, "+3"])]),
+        S(["Put a full ten frame and 6 counters.", "Say 10, then count on: 11 to 16."], ["Draw 1 rod and 6 dots.", "1 ten and 6 ones is 16."],
+          "“Start at 10. Count on 6.”", [TF(10, 6), BUN(16)]),
+        S(["Put 4 counters on a ten frame.", "Try 5 more: not full. Try 6 more: full."], ["Draw a ten frame with 4 dots.", "Count the empty squares: 6."],
+          "“4 and 6 make 10.”", [TF(4), NL(0, 10, [4, 10, "+6"])]),
+    ],
+    "ido": [
+        S(["Make 3 groups: 5, 9 and 1 counters.", "Slide the 9 and the 1 onto one ten frame: full.", "Add the 5: 15."], ["Draw the 3 groups.", "Loop 9 and 1: 10. Then 10 and 5."],
+          "“9 and 1 make 10. 10 + 5 = 15.”", [TF(10, 5), CNT(15)]),
+        S(["Use 3 number cards: 5, 9, 1.", "Move them into a new order.", "Count the counters again: still 15."], ["Draw the 3 groups in each order.", "Same dots each time: 15."],
+          "“Same numbers. Same total.”", [CNT(15), TF(10, 5)]),
+        S(["Use 6 red, 5 blue and 4 green cubes.", "Put the 6 and the 4 together: 10.", "Add the 5: 15."], ["Draw 3 groups of crayons.", "Loop 6 and 4: 10. Then 5 more."],
+          "“6 and 4 make 10. Then add 5.”", [OBJ(("cube", 6, "red"), ("cube", 5, "blue"), ("cube", 4, "green")), TF(10, 5)]),
+    ],
+    "wedo": [
+        S(["Make groups of 7, 6 and 3 counters.", "Put the 7 and 3 on one ten frame: full.", "Add the 6: 16."], ["Draw 7, 6 and 3 dots.", "Loop 7 and 3. Write 10. Then 10 + 6."],
+          "“Find the 10 first.”", [TF(10, 6), NL(0, 20, [7, 10, "+3"], [10, 16, "+6"])]),
+        S(["Make groups of 4, 8 and 2 counters.", "Put the 8 and 2 on one frame: full.", "Add the 4: 14."], ["Loop the 8 and the 2 on the picture.", "Write 10, then 10 + 4."],
+          "“8 and 2 make 10.”", [TF(10, 4), CNT(14)]),
+        S(["Put out 3 pens, 5 pencils and 7 crayons (or cubes).", "Put the 3 and 7 together: 10.", "Add the 5: 15."], ["Draw 3 groups of dots.", "Loop 3 and 7: 10. Then 5 more."],
+          "“3 groups, so 3 numbers to add.”", [OBJ(("cube", 3, "red"), ("cube", 5, "blue"), ("cube", 7, "green")), TF(10, 5)]),
+        S(["Make 4, 3 and 6 counters on one side.", "Make 6, 3 and 4 on the other side.", "Count both: 13 and 13."], ["Draw both sides as dots.", "Same dots, same total."],
+          "“Both sides have 4, 3 and 6. Both are 13.”", [CNT(13), TF(10, 3)]),
+    ],
+    "youdo": [
+        S(["Make groups of 2, 5 and 8 counters.", "Put the 2 and 8 together: 10.", "Add the 5: 15."], ["Loop 2 and 8 on the picture.", "Write 10, then 10 + 5."],
+          "“2 and 8 make 10.”", [TF(10, 5), CNT(15)]),
+        S(["Make 9, 2 and 1 counters.", "Put the 9 and 1 on a frame: full.", "Add the 2: 12."], ["Draw 9, 2 and 1 dots.", "Loop 9 and 1. Then 10 + 2."],
+          "“9 and 1 make 10.”", [TF(10, 2), NL(0, 20, [9, 10, "+1"], [10, 12, "+2"])]),
+        S(["Make 6, 4 and 7 counters.", "Put the 6 and 4 on a frame: full.", "Add the 7: 17."], ["Draw the dots. Loop 6 and 4.", "10 and 7 is 17."],
+          "“6 and 4 make 10.”", [TF(10, 7), CNT(17)]),
+        S(["Make 9, 2 and 3 counters.", "No pair makes 10. Add 2 and 3: 5.", "Put 9 on a frame. Move 1 of the 5 to fill it. 4 left: 14."], ["Draw a number line.", "Start at 9. Jump 1 to 10, then 4 to 14."],
+          "“No 10? Add any 2 first. Then make 10.”", [TF(9, 5), NL(0, 20, [9, 10, "+1"], [10, 14, "+4"])]),
+        S(["Put 9 counters on a ten frame.", "Add counters until there are 14.", "Count the ones you added: 5."], ["Draw a number line 9 to 14.", "Count the jumps: 5."],
+          "“14 is the whole. 9 is one part. Find the other part.”", [TF(9), NL(9, 14, [9, 14, "?"]), {"k": "partwhole", "whole": 14, "parts": [9, "?"]}]),
+        S(["Use 6 red, 6 blue and 5 green cubes.", "Double 6: 12.", "Add the 5: 17."], ["Draw 3 groups of crayons.", "Loop the 2 sixes: 12. Then 5 more."],
+          "“Write all 3 numbers. Then add.”", [OBJ(("cube", 6, "red"), ("cube", 6, "blue"), ("cube", 5, "green")), TF(10, 7)]),
+        S(["Build each side with counters.", "5 + 8 + 5: 18. 8 + 10: 18. Same.", "3 + 7 + 4: 14, not 15."], ["Draw dots for each side.", "Count both sides. Same? True."],
+          "“Work out both sides. Then compare.”", [CNT(18), TF(10, 8), CNT(14)]),
+        S(["Use the 4 cards: 9, 1, 5, 4.", "Pick 9 and 1: 10.", "What makes 10 into 15? The 5."], ["Draw a ten frame full and 5 more.", "That is 9 + 1 + 5."],
+          "“Make 10 first. Then what is left to 15?”", [TF(10, 5), NL(0, 20, [9, 10, "+1"], [10, 15, "+5"])]),
+    ],
+    "exit": [
+        S(["Make 8, 5 and 2 counters.", "Put the 8 and 2 on a frame: full.", "Add the 5: 15."], ["Loop 8 and 2. Write 10.", "10 + 5 = 15."],
+          "“8 and 2 make 10.”", [TF(10, 5), CNT(15)]),
+        S(["Put 8 counters on a ten frame.", "Add counters until there are 15.", "Count the ones you added: 7."], ["Draw a number line 8 to 15.", "Count the jumps: 7."],
+          "“15 is the whole. Find the missing part.”", [TF(8, 7), NL(8, 15, [8, 15, "?"])]),
+    ],
+})
+
+warm_guides(L, [
+    W("In this box we add 8 and 2.", ["Show 8 on a ten frame.", "Add 2 more.", "The frame is full: 10."], "8 and 2 make 10.",
+      "Frame: “8 + 2 = ___.”", "Use a ten frame and counters.", "Writing 82 or 6. Response: “Add means put together. Count them.”", [TF(8), NL(0, 10, [8, 10, "+2"])],
+      S(["Put 8 counters on a ten frame.", "Add 2 more. Count: 10."], ["Draw a ten frame with 8 dots.", "Draw 2 more dots: full."], "“8 and 2 make 10.”", [TF(8), TF(10)])),
+    W("In this box we name the shaded part.", ["Count the equal parts: 4.", "Count the shaded parts: 1.", "1 of 4 equal parts is 1 quarter."], "4 equal parts, 1 shaded: 1 quarter.",
+      "Frame: “1 of 4 equal parts is shaded.”", "Fold a paper strip into 4. Color 1 part.", "Writing 1 half. Response: “How many equal parts?”", [FB(4, 1)],
+      S(["Fold a paper strip in half, then in half again: 4 parts.", "Color 1 part."], ["Draw a bar in 4 equal parts.", "Shade 1 part."], "“4 equal parts. 1 is shaded.”", [FB(4, 1)])),
+    W("In this box we compare 56 and 65.", ["Look at the tens first.", "56 has 5 tens. 65 has 6 tens.", "6 tens is more: circle 65."], "Compare the tens first.",
+      "Frame: “65 is greater than 56.”", "Build both with rods and cubes.", "Circling 56 (it has a 6). Response: “Which has more tens?”", [CMP(56, 65), BUN(56), BUN(65)],
+      S(["Build 56 and 65 with rods and cubes.", "Line up the rods. 65 has 1 more rod."], ["Find 56 and 65 on a hundred square.", "65 comes later: it is greater."], "“More tens means greater.”", [BUN(65), HUND([56, 65])])),
+    W("In this box we find 3 tens and 4 ones.", ["Count the rods in 10s: 10, 20, 30.", "Count on the cubes: 31, 32, 33, 34.", "Write 34."], "3 tens and 4 ones is 34.",
+      "Frame: “3 tens and 4 ones is ___.”", "Build it with rods and cubes.", "Writing 43. Response: “Tens digit first.”", [BUN(34), PV(34)],
+      S(["Build 3 rods and 4 cubes.", "Count in 10s, then on in 1s: 34."], ["Write 3 under T and 4 under O.", "Read it: 34."], "“3 tens and 4 ones is 34.”", [BUN(34), PV(34)])),
+])
+L["warm4"][1]["a"] = "1 quarter"  # no slash fraction on the answer slide

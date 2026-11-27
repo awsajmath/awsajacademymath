@@ -427,3 +427,77 @@ L["warm4"] = [
 L["warm"] = [dict(low=w, high=w) for w in L["warm4"]]
 L["warm_domains"] = [w["strand"] for w in L["warm4"]]
 L["student_intro"] = "In this lesson we will see that 1 half and 2 quarters are the same amount."
+
+
+# ---- 27 Nov (content gaps): Visual / concrete support on every problem, warm-up box notes
+from defs._gapg1 import S, add_support, warm_guides, W, TF, NL, BUN, PV, EQG, CNT, FB, COINS  # noqa: E402
+_FL = {"k": "fractionlines", "dens": [2, 4], "marks": ["1/2", "2/4"]}
+_SAME = S(["Fold one paper strip in half. Color 1 part.", "Fold a same-size strip into 4. Color 2 parts.", "Lay them side by side: the same length is colored."],
+          ["Draw 2 bars the same length: halves and quarters.", "Shade 1 half and 2 quarters. Draw a line down: they end at the same place."],
+          "“1 half and 2 quarters are the same amount.”", [FB(2, 1, 1), FB(4, 2, 1), _FL])
+
+
+def _of(n, say=None):
+    return S([f"Count out {n} counters.", f"Share them onto 2 plates: {n // 2} each. That is 1 half.", f"Share {n} into 4 cups: {n // 4} each. 2 cups: {n // 2}."],
+             [f"Draw 2 bars of {n}: one in halves, one in quarters.", f"1 half: {n // 2}. 2 quarters: {n // 4} + {n // 4} = {n // 2}."],
+             say or f"“1 half of {n} and 2 quarters of {n} are both {n // 2}.”", [EQG(2, n // 2, total=n), EQG(4, n // 4, total=n)])
+
+
+add_support(L, {
+    "prereq": [
+        S(["Fold a paper strip in half. Color 1 part.", "2 equal parts, 1 colored: 1 half."], ["Count the equal parts: 2."], "“2 equal parts: halves.”", [FB(2, 1, 1)]),
+        S(["Fold a paper strip into 4. Color 1 part.", "4 equal parts, 1 colored: 1 quarter."], ["Count the equal parts: 4."], "“4 equal parts: quarters.”", [FB(4, 1, 1)]),
+        S(["Fold a strip into 4. Color 2 parts.", "Count: 4 parts, 2 colored."], ["Number the parts 1 to 4.", "Count the shaded ones."], "“4 equal parts. 2 are shaded.”", [FB(4, 2, 1)]),
+    ],
+    "ido": [
+        _SAME,
+        S(["Cut a paper circle into 4 equal parts.", "Color 2 parts.", "Lay a half circle on top: it covers the same."], ["Draw a circle in 4 parts.", "Shade 2 next to each other: half the circle."],
+          "“2 quarters cover 1 half.”", [{"k": "fractioncircles", "den": 4, "shaded": 2}, FB(4, 2, 1), FB(2, 1, 1)]),
+        _of(8),
+    ],
+    "wedo": [
+        S(["Cut 2 same-size paper circles: one in halves, one in quarters.", "Color 1 half and 2 quarters.", "Lay them on top of each other: the same."], ["Draw both circles.", "Shade 1 half and 2 quarters."],
+          "“Same amount shaded: yes.”", [{"k": "fractioncircles", "den": 2, "shaded": 1}, {"k": "fractioncircles", "den": 4, "shaded": 2}, _FL]),
+        S(["Fold a paper square into 4. Color 2 parts.", "Fold another square in half. Color 1 part.", "They match."], ["Draw the square in quarters.", "2 quarters is the same as 1 half."],
+          "“2 quarters is the same amount as 1 half.”", [FB(4, 2, 1), FB(2, 1, 1), _FL]),
+        S(["Count out 16 counters.", "Share them into 4 cups: 4 each.", "Pour 2 cups together: 8."], ["Draw a bar of 16 in 4 parts.", "Write 4 in each. Shade 2: 8."],
+          "“1 quarter of 16 is 4. 2 quarters is 8.”", [EQG(4, 4, total=16), CNT(16)]),
+        _SAME,
+    ],
+    "youdo": [
+        S(["Cut out paper copies of the shapes.", "Fold each one in half. Is half of it colored?"], ["Look at each shape.", "1 half or 2 quarters shaded? Circle it."],
+          "“1 half and 2 quarters are the same amount.”", [FB(2, 1, 1), FB(4, 2, 1)]),
+        S(["Fold a paper strip into 4.", "Color 2 parts."], ["Shade any 2 of the 4 parts."], "“2 of 4 equal parts: 2 quarters.”", [FB(4, 2, 1)]),
+        S(["Cut 2 same-size paper circles: halves and quarters.", "Color 1 half. Color 2 quarters.", "Lay them on top: the same."], ["Shade 1 half and 2 quarters.", "Compare: the same amount."],
+          "“Same amount.”", [{"k": "fractioncircles", "den": 2, "shaded": 1}, {"k": "fractioncircles", "den": 4, "shaded": 2}]),
+        S(["Count out 12 counters.", "Share them onto 2 plates: 6 each."], ["Draw 2 circles.", "Deal 12 dots: 6 each."], "“1 half of 12 is 6.”", [EQG(2, 6, total=12), CNT(12)]),
+        S(["Count out 12 counters.", "Share them into 4 cups: 3 each.", "Pour 2 cups together: 6."], ["Draw a bar of 12 in 4 parts.", "Write 3 in each. Shade 2: 6."],
+          "“2 quarters of 12 is 6. The same as 1 half.”", [EQG(4, 3, total=12), CNT(12)]),
+        _SAME,
+        S(["Fold a strip in half: 2 equal parts.", "Fold it again: now 4 parts.", "2 quarters is 1 of the halves: color 1 half."], ["Draw the bar in 2 parts.", "Draw a dashed line in each half: quarters."],
+          "“2 quarters fill 1 half.”", [FB(2, 1, 1), FB(4, 2, 1)]),
+        S(["Put out 8 coins of 1 dh.", "Share them into 4 cups: 2 each.", "Pour 2 cups together: 4 dirhams."], ["Draw a bar of 8 in 4 parts.", "Write 2 in each. Shade 2: 4."],
+          "“2 quarters of 8 is 4.”", [EQG(4, 2, total=8), COINS([1] * 8)]),
+    ],
+    "exit": [
+        _SAME,
+        _of(20),
+    ],
+})
+
+warm_guides(L, [
+    W("In this box we add 8 and 7.", ["Show 8 on a ten frame.", "Move 2 from the 7 to fill it.", "10 and 5 is 15."], "Make 10 first: 7 is 2 and 5.",
+      "Frame: “8 + 7 = ___.”", "Use two ten frames.", "Writing 14 or 16. Response: “Fill the frame. How many are left?”", [TF(8, 7)],
+      S(["Put 8 and 7 counters on two ten frames.", "Move 2 to fill the first frame.", "10 and 5 is 15."], ["Draw a number line 0 to 20.", "Jump 2 to 10, then 5 more."],
+        "“Make 10. 10 and 5 is 15.”", [TF(8, 7), NL(0, 20, [8, 10, "+2"], [10, 15, "+5"])])),
+    W("In this box we count tens and ones.", ["Count the rods in 10s: 10, 20, 30.", "Count on the cubes: 31 to 37.", "Write 37."], "3 tens and 7 ones is 37.",
+      "Frame: “3 tens and 7 ones is ___.”", "Build it with rods and cubes.", "Writing 73 or 10. Response: “Count the rods in 10s.”", [BUN(37), PV(37)],
+      S(["Build 3 rods and 7 cubes.", "Count in 10s, then on: 37."], ["Write 3 under T and 7 under O."], "“3 tens and 7 ones is 37.”", [BUN(37), PV(37)])),
+    W("In this box we count money.", ["Start with the biggest coin: 10.", "Count on: 20, 25.", "Then 26."], "Start with the biggest coin. Count on.",
+      "Frame: “It is ___ dirhams.”", "Use play coins.", "Writing 4 (counting coins). Response: “Count the value on each coin.”", [COINS([10, 10, 5, 1]), NL(0, 30, [10, 20, "+10"], [20, 25, "+5"], [25, 26, "+1"])],
+      S(["Put out play coins: 10, 10, 5, 1.", "Count on: 10, 20, 25, 26."], ["Draw the coins with their values.", "Count on from 10."], "“Biggest coin first. Count on.”", [COINS([10, 10, 5, 1])])),
+    W("In this box we take 8 from 15.", ["Show 15: a full ten frame and 5.", "Take away 5 to get to 10.", "Take away 3 more: 7."], "15 − 8: take 5 to get to 10, then 3 more.",
+      "Frame: “15 − 8 = ___.”", "Use two ten frames.", "Writing 23 (added). Response: “Take away means fewer.”", [TF(10, 5), NL(0, 20, [15, 10, "−5"], [10, 7, "−3"])],
+      S(["Put 15 counters on two ten frames.", "Take 5 off the small frame, then 3 off the full one.", "Count: 7."], ["Draw a number line 0 to 20.", "Jump back 5 to 10, then 3 to 7."],
+        "“8 is 5 and 3. Back to 10, then 3 more.”", [TF(10, 5), NL(0, 20, [15, 10, "−5"], [10, 7, "−3"])])),
+])

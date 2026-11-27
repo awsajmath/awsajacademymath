@@ -182,3 +182,73 @@ guides(L, "exit", [
     _gd(intro="In this problem we find how many 2s make 14.", steps=["Count in 2s to 14.", "Count the 2s: 7."],
         point="Count in 2s to 14 and count the steps: 7 groups of 2 make 14.", reveals="7.", ell="Read aloud.", tier2="Read aloud.", watch="Writing 12. Note it for tomorrow."),
 ])
+
+
+# ---- 27 Nov (content gaps): Visual / concrete support and tools on every problem, warm-up box notes
+from defs._gapg1 import S, add_support, warm_guides, W, TF, NL, BUN, HUND, EQG, ARR, MULT, SH2, UM, BARCMP  # noqa: E402
+_J2 = lambda n: NL(0, max(n, 4), *[[i, i + 2, "+2"] for i in range(0, n, 2)], labels=list(range(0, max(n, 4) + 1, 2)))
+
+
+def _t2(g, thing="cubes", say=None, arr=False):
+    return S([f"Make {g} pairs of {thing}.", f"Count in 2s: {', '.join(str(2 * i) for i in range(1, g + 1))}.", f"{g} groups of 2 is {2 * g}."],
+             ([f"Draw an array: 2 rows of {g}.", f"Each column has 2. Count the columns in 2s: {2 * g}."] if arr else [f"Draw {g} rings with 2 dots in each.", f"Jump in 2s on a number line to {2 * g}."]),
+             say or f"“{g} × 2 = {2 * g}. {g} groups of 2.”", ([ARR(2, g)] if arr else [EQG(g, 2, total=2 * g)]) + [_J2(2 * g), MULT(2, g)])
+
+
+def _miss(t, say=None):
+    g = t // 2
+    return S([f"Count out {t} cubes.", "Put them in pairs.", f"Count the pairs: {g}."], [f"Draw jumps of 2 from 0 to {t}.", f"Count the jumps: {g}."],
+             say or f"“{g} groups of 2 make {t}. {g} × 2 = {t}.”", [_J2(t), EQG(g, 2, total=t), MULT(2, g)])
+
+
+add_support(L, {
+    "prereq": [
+        S(["Put out pairs of socks (or cubes).", "Count each pair: 2, 4, 6, 8."], ["Draw jumps of 2 on a number line.", "Fill in 8."], "“2 more each time.”", [_J2(8), HUND([2, 4, 6, 8])]),
+        S(["Put 8 counters in rings of 2.", "Count the rings: 4."], ["Draw the rings.", "Count them: 4 groups of 2."], "“4 groups of 2.”", [EQG(4, 2, total=8)]),
+        S(["Make 3 pairs of cubes.", "2 + 2 + 2: 3 groups of 2."], ["Draw 3 rings with 2 dots.", "Write 3 × 2."], "“3 groups of 2 is 3 × 2.”", [EQG(3, 2, total=6), _J2(6)]),
+    ],
+    "ido": [
+        _t2(3),
+        _t2(4, arr=True),
+    ],
+    "wedo": [
+        _t2(7, "shoes (cubes)", "“7 pairs of shoes: 7 × 2 = 14.”"),
+        S(["Make a floor number line.", "Hop 2 at a time. Say each number.", "Fill the gaps: 6, 8, 10, 14, 16."], ["Draw jumps of 2 from 0 to 16."], "“2 more each time.”", [_J2(16), HUND([2, 4, 6, 8, 10, 12, 14, 16])]),
+        _t2(5, arr=True),
+        _miss(18),
+    ],
+    "youdo": [
+        _t2(5),
+        _t2(3, arr=True),
+        _t2(8),
+        _t2(10),
+        _miss(8),
+        S(["Make each number with cubes in pairs: 7, 12, 15, 16, 20.", "Which make pairs with none left over?"], ["Shade the 2s on a hundred square.", "Circle 12, 16 and 20."],
+          "“The 2 times-table numbers are even.”", [HUND([12, 16, 20], end=20, multiples=2), _J2(20)]),
+        S(["Make Omar's 8 cubes.", "2 times as many: make 8 and 8 more.", "Count: 16."], ["Draw 2 bars: Omar 8, Sara 8 and 8.", "8 × 2 = 16."], "“2 times as many: double 8.”",
+          [BARCMP("Sara", 16, "Omar", 8, diff=8), EQG(2, 8, total=16)]),
+        S(["Make 11 pairs of cubes: 22.", "Every cube has a partner: even."], ["Draw 11 rings of 2.", "No dot is left over."], "“Groups of 2 always make an even number.”", [EQG(11, 2, total=22), _J2(22)]),
+    ],
+    "exit": [
+        _t2(6),
+        _miss(14),
+    ],
+})
+
+warm_guides(L, [
+    W("In this box we add 5 and 6.", ["Show 6 on a ten frame.", "Move 4 from the 5 to fill it.", "10 and 1 is 11."], "Make 10 first: 5 is 4 and 1.",
+      "Frame: “5 + 6 = ___.”", "Use two ten frames.", "Writing 10 or 12. Response: “Fill the frame. How many are left?”", [TF(6, 5)],
+      S(["Put 6 and 5 counters on two ten frames.", "Move 4 to fill the first frame.", "10 and 1 is 11."], ["Draw a number line 0 to 20.", "Jump 4 to 10, then 1 more."],
+        "“Make 10. 10 and 1 is 11.”", [TF(6, 5), NL(0, 20, [6, 10, "+4"], [10, 11, "+1"])])),
+    W("In this box we find the triangle.", ["Count the sides of each shape.", "The triangle has 3.", "Circle it."], "A triangle has 3 sides.",
+      "Frame: “It has 3 sides.”", "Trace each side with a finger.", "Circling the square. Response: “Count the sides: 1, 2, 3, 4.”", [SH2(["circle", "square", "triangle"], show=["sides"])],
+      S(["Give card shapes.", "Lay a straw on each side. Find the one with 3."], ["Mark each side on the picture.", "Count the marks."], "“3 sides: the triangle.”",
+        [SH2(["circle", "square", "triangle"], show=["sides"])])),
+    W("In this box we find the longer line.", ["Line up the starts.", "See which one goes further.", "Circle the top line."], "Longer means it has more length.",
+      "Frame: “The top line is longer.”", "Make 2 cube trains.", "Circling the thicker line. Response: “Which one goes further?”", [UM([("top", 9, "red"), ("bottom", 5, "blue")])],
+      S(["Make 2 cube trains like the lines.", "Line up the ends. Which one sticks out?"], ["Draw both lines from one start line."], "“The one that goes further is longer.”",
+        [UM([("top", 9, "red"), ("bottom", 5, "blue")])])),
+    W("In this box we add 10 to 58.", ["58 is 5 tens and 8 ones.", "Add 1 ten: 6 tens.", "Write 68."], "10 more: the tens digit goes up 1.",
+      "Frame: “58 + 10 = ___.”", "Build 58 and add 1 rod.", "Writing 59 (1 more). Response: “10 more is 1 more ten.”", [BUN(58), HUND([58, 68])],
+      S(["Build 58 with rods and cubes.", "Add 1 rod. Count: 68."], ["Find 58 on a hundred square.", "Go down 1 row: 68."], "“10 more: 1 more ten.”", [BUN(68), HUND([58, 68])])),
+])

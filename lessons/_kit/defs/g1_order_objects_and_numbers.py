@@ -248,3 +248,76 @@ _fix("ido", 2, point="Same tens, so the ones decide: 5 ones is less than 7 ones,
 _fix("wedo", 0, student="“C is the greatest. B is the smallest.”", ell="Frame: “___ is the greatest.” Point to the letter.")
 _fix("youdo", 2, point="Greatest first: start with the most tens.", steps="1. Find the greatest: 50. 2. Then 35. 3. Then 15. 4. Write 50, 35, 15.",
      watch="Writing 15, 35, 50. Response: “Greatest first. Which is the most?”")
+
+
+# ---- 27 Nov (content gaps): Visual / concrete support and tools on every problem, warm-up box notes
+from defs._gapg1 import S, add_support, warm_guides, W, TF, NL, BUN, PV, HUND, CMP, FB  # noqa: E402
+
+
+def _ord(nums, big_first=False, say=None):
+    s = sorted(nums, reverse=big_first)
+    lo, hi = min(nums), max(nums)
+    a, b = (lo // 10) * 10, ((hi // 10) + 1) * 10
+    return S([f"Build {', '.join(map(str, nums))} with rods and cubes.", "Line them up. Compare the rods (tens) first.", "Same tens? Compare the cubes (ones)."],
+             [f"Mark each number on a number line from {a} to {b}.", ("Read them from right to left: greatest first." if big_first else "Read them from left to right: smallest first.")],
+             say or f"“{', '.join(map(str, s))}.”", [NL(a, b, marks=list(nums), step=1 if b - a <= 20 else 5, labels="all" if b - a <= 20 else None), HUND(list(nums))])
+
+
+add_support(L, {
+    "prereq": [
+        S(["Build 45 and 54 with rods and cubes.", "45 has 4 rods. 54 has 5 rods.", "45 is smaller."], ["Find both on a hundred square.", "45 comes first."], "“Fewer tens: smaller.”",
+          [CMP(45, 54), HUND([45, 54])]),
+        S(["Build 38 and 83 with rods and cubes.", "83 has 8 rods. 38 has 3 rods.", "83 is greater."], ["Find both on a hundred square.", "83 comes later."], "“More tens: greater.”",
+          [CMP(38, 83), HUND([38, 83])]),
+        S(["Build 2 rods and 6 cubes.", "Count in 10s, then on: 26."], ["Write 2 under T and 6 under O."], "“2 tens and 6 ones is 26.”", [BUN(26), PV(26)]),
+    ],
+    "ido": [
+        S(["Build Dora 35, Mo 32 and Jo 40 with rods and cubes.", "Jo has 4 rods: the most.", "Dora and Mo both have 3 rods. Mo has fewer cubes: the fewest."],
+          ["Mark 32, 35 and 40 on a number line.", "Furthest right: most. Furthest left: fewest."], "“Compare the tens first. Then the ones.”",
+          [BUN(35), BUN(32), BUN(40), NL(30, 40, marks=[32, 35, 40], labels="all")]),
+        _ord([64, 58, 68]),
+        _ord([49, 45, 47], say="“45 < 47 < 49. Same tens: compare the ones.”"),
+    ],
+    "wedo": [
+        S(["Build A 54, B 19 and C 56 with rods and cubes.", "B has 1 rod: the smallest.", "A and C both have 5 rods. C has more cubes: the greatest."],
+          ["Mark 19, 54 and 56 on a number line.", "Furthest right: greatest."], "“Tens first, then ones.”", [BUN(54), BUN(19), BUN(56), NL(10, 60, marks=[19, 54, 56], step=5)]),
+        _ord([87, 78, 83]),
+        S(["Say each word. Build it: forty-eight, fourteen, eighty-four.", "14 has 1 rod. 48 has 4. 84 has 8."], ["Write each as a number: 48, 14, 84.", "Mark them on a number line."],
+          "“14, 48, 84.”", [BUN(48), BUN(14), BUN(84), HUND([14, 48, 84])]),
+        _ord([57, 12, 49, 75, 59]),
+    ],
+    "youdo": [
+        S(["Count each group: 22, 17, 26.", "Build them with rods and cubes.", "1 rod is the smallest. Then compare the 2-rod numbers."], ["Mark 17, 22 and 26 on a number line."],
+          "“17, 22, 26.”", [BUN(22), BUN(17), BUN(26), NL(15, 30, marks=[17, 22, 26], labels="all")]),
+        _ord([27, 22, 30]),
+        _ord([50, 15, 35], big_first=True, say="“Greatest first: 50, 35, 15.”"),
+        _ord([68, 61, 64], big_first=True, say="“Greatest first: 68, 64, 61.”"),
+        S(["Count each picture: 23, 45, 55, 18.", "Build them with rods and cubes.", "Fewest rods: 18. Most rods: 55."], ["Mark the 4 numbers on a number line.", "Left end: smallest. Right end: greatest."],
+          "“Smallest 18. Greatest 55.”", [BUN(18), BUN(55), NL(10, 60, marks=[18, 23, 45, 55], step=5)]),
+        _ord([31, 42, 29, 36, 9]),
+        S(["Build 24 and 21: same rods, 24 has more cubes. 24 is greater.", "Build 19 and 31: 19 has more cubes, but fewer rods. 31 is greater."], ["Draw both pairs as sticks and dots.", "Tens decide first."],
+          "“More ones is only sometimes greater. Tens come first.”", [BUN(24), BUN(21), BUN(19), BUN(31)]),
+        S(["Use cards 4, 9, 2.", "Make 3 numbers: for example 24, 49, 92.", "Build each with rods and cubes. Put them in order."], ["Write each number in a T and O chart.", "Order them by the tens digit."],
+          "“Make 3 numbers. Order by the tens first.”", [PV(49), HUND([24, 49, 92])]),
+    ],
+    "exit": [
+        _ord([73, 37, 70], big_first=True, say="“Greatest first: 73, 70, 37.”"),
+        S(["Build 58, 85 and 8.", "8 has no rods: the smallest.", "85 has more rods than 58."], ["Mark 8, 58 and 85 on a hundred square."], "“8, 58, 85.”", [HUND([8, 58, 85]), BUN(58), BUN(85)]),
+    ],
+})
+
+warm_guides(L, [
+    W("In this box we add 6, 4 and 3.", ["Find 2 numbers that make 10: 6 and 4.", "10 + 3.", "Write 13."], "Make 10 first. Then add the last number.",
+      "Frame: “6 and 4 make 10. 10 + 3 = ___.”", "Use a ten frame and counters.", "Writing 12 or 14. Response: “Make 10 first, then count on.”", [TF(10, 3)],
+      S(["Put 6 and 4 counters on a ten frame: full.", "Put 3 on the next frame. Count: 13."], ["Draw 6, 4 and 3 dots.", "Loop 6 and 4. Then 10 + 3."], "“6 and 4 make 10.”", [TF(10, 3)])),
+    W("In this box we name the shaded part.", ["Count the equal parts: 3.", "Count the shaded parts: 1.", "1 of 3 is 1 third."], "3 equal parts, 1 shaded: 1 third.",
+      "Frame: “1 of 3 equal parts is shaded.”", "Fold a paper strip into 3.", "Writing 1 half. Response: “How many equal parts?”", [FB(3, 1)],
+      S(["Fold a strip into 3 equal parts.", "Color 1 part."], ["Draw a bar in 3 equal parts.", "Shade 1."], "“3 equal parts. 1 is shaded: 1 third.”", [FB(3, 1)])),
+    W("In this box we make 10 from 8.", ["Show 8 on a ten frame.", "Count the empty squares: 2.", "Write 2."], "8 and 2 make 10.",
+      "Frame: “8 and ___ make 10.”", "Use a ten frame.", "Writing 18 (added). Response: “How many more to fill the frame?”", [TF(8), NL(0, 10, [8, 10, "+2"])],
+      S(["Put 8 counters on a ten frame.", "Fill the empty squares: 2."], ["Draw a ten frame with 8 dots.", "Count the empty squares."], "“8 and 2 make 10.”", [TF(8)])),
+    W("In this box we read a number line.", ["The line counts in 10s: 0, 10, 20 ...", "Follow the arrow down to a mark.", "Read the number: 40."], "This number line counts in 10s.",
+      "Frame: “The arrow is on ___.”", "Put a finger on the arrow. Go straight down.", "Writing 30 or 50. Response: “Go straight down from the arrow.”", [NL(0, 100, step=10, marks=[40])],
+      S(["Make a floor number line: 0, 10, 20 ... 100.", "Walk in 10s. Stop at 40."], ["Draw 4 sticks of 10.", "Count in 10s: 10, 20, 30, 40."], "“Count in 10s to the arrow: 40.”", [NL(0, 100, step=10, marks=[40])])),
+])
+L["warm4"][1]["a"] = "1 third"  # no slash fraction on the answer slide

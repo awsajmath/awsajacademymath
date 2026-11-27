@@ -370,3 +370,99 @@ for p, g in zip(L["exit"], [
 ]): p["guide"] = g
 
 L["student_intro"] = "In this lesson we will look at the symbol and choose to add or subtract."
+
+
+# ---- 27 Nov (content gaps): Visual / concrete support on every problem, warm-up box notes
+from defs._gapg1 import S, add_support, warm_guides, W, TF, NL, BUN, PV, HUND, COL, BARPW, BARCMP, CLOCK, ADD2, SUB2  # noqa: E402
+
+
+def _nl(a, b, op):
+    """a number line step across a 10 (+ or −)."""
+    r = a + b if op == "+" else a - b
+    ten = (a // 10 + 1) * 10 if op == "+" else a // 10 * 10
+    first = abs(ten - a); rest = b - first
+    return S([f"Put {a} on a floor number line (or bead string).", f"{'Jump on' if op == '+' else 'Jump back'} {first} to {ten}.", f"Then {rest} more: {r}."],
+             [f"Draw a number line from {min(a, r) - 2} to {max(a, r) + 2}.", f"Draw 2 jumps: {first} to the ten, then {rest}."],
+             f"“{'Add' if op == '+' else 'Take'} {b}: {first} to make the ten, then {rest}.”",
+             [NL(min(a, r) - 2, max(a, r) + 2, [a, ten, f"{op}{first}"], [ten, r, f"{op}{rest}"], labels="all")])
+
+
+def _jumps(a, b, sign):
+    """the jumps for a ± b on a number line: stop at the ten only when the jump crosses it."""
+    r = a + b if sign == "+" else a - b
+    t = (a // 10 + 1) * 10 if sign == "+" else a // 10 * 10
+    if (sign == "+" and r <= t) or (sign == "−" and r >= t) or t == a:
+        return [[a, r, f"{sign}{b}"]], f"Jump {'on' if sign == '+' else 'back'} {b}: {r}."
+    f = abs(t - a)
+    return [[a, t, f"{sign}{f}"], [t, r, f"{sign}{b - f}"]], f"Jump {'on' if sign == '+' else 'back'} {f} to {t}, then {b - f} more: {r}."
+
+
+def _two(a, b, c, d):
+    """2 number line facts on one card: + jumps go right, − jumps go left."""
+    j1, w1 = _jumps(a, b, "+"); j2, w2 = _jumps(c, d, "−")
+    lo, hi = min(a, c - d) - 1, max(a + b, c) + 1
+    return S([f"Stand on {a} on a floor number line.", w1, f"Stand on {c}.", w2],
+             ["Draw the number line.", f"+ {b}: the jumps go right. − {d}: the jumps go left."],
+             "“+ jumps right. − jumps left.”", [NL(lo, hi, *j1, labels="all"), NL(lo, hi, *j2, labels="all")])
+
+
+def _bars(a, b):
+    """add and subtract the same 2 numbers with base 10."""
+    return S([f"Build {a} with rods and cubes.", f"Add {b}: put {b // 10} rods and {b % 10} cubes with it. Count: {a + b}.", f"Build {a} again. Take away {b}: {a - b}."],
+             [f"Draw {a} as sticks and dots.", f"Draw {b} more for +. Cross out {b} for −."], "“Read the symbol first: + or −.”",
+             [BUN(a), COL("+", a, b), COL("-", a, b)])
+
+
+add_support(L, {
+    "prereq": [
+        S(["Build 63 with rods and cubes.", "The − sign means take away. Take 21."], ["Circle the sign: −.", "Minus means subtract."], "“Read the symbol first. − means subtract.”",
+          [BUN(63), COL("-", 63, 21)]),
+        ADD2(31, 26),
+        S(["Count 10 cubes.", "Snap them into 1 tower: 1 ten."], ["Draw 1 rod. Draw 10 dots next to it."], "“1 ten is 10 ones.”", [BUN(10), TF(10)]),
+    ],
+    "ido": [
+        _two(58, 5, 61, 6),
+        S(["Build 46 and 72 with rods and cubes.", "Count on from 46 to 50: 4. Then 50 to 72: 22.", "4 + 22 = 26."], ["Draw a number line from 46 to 72.", "Jump 4 to 50, then 22 to 72."],
+          "“Difference: count on from the smaller number.”", [NL(40, 75, [46, 50, "+4"], [50, 72, "+22"], labels="all"), BARCMP("72", 72, "46", 46)]),
+    ],
+    "wedo": [
+        _two(37, 6, 44, 7),
+        _bars(45, 23),
+        SUB2(48, 13, say="“The whole is 48. One part is 13. Find the other part.”", extra=[BARPW(48, [13, "?"])]),
+        S(["Make Mariam's 23 with rods and cubes.", "Make Omar's: 23 and 14 more.", "Count Omar's: 37."], ["Draw 2 bars: Mariam 23, Omar 23 and 14 more.", "23 + 14 = 37."],
+          "“14 more than 23: add.”", [BARCMP("Omar", 37, "Mariam", 23, diff=14), COL("+", 23, 14)]),
+    ],
+    "youdo": [
+        _two(37, 2, 44, 3),
+        _bars(36, 21),
+        ADD2(26, 35, extra=[BARPW("?", [26, 35])]),
+        SUB2(56, 23, say="“The whole is 56. Take the part: 56 − 23.”", extra=[BARPW(56, [23, "?"])]),
+        SUB2(82, 36, say="“The whole is 82. Take the part: 82 − 36.”", extra=[BARPW(82, ["?", 36])]),
+        SUB2(34, 17, say="“All 34. Take the 17 blue. The rest are green.”", extra=[BARPW(34, [17, "?"])]),
+        S(["Make 34 blue with rods and cubes.", "Green is 34 and 17 more.", "Count green: 51."], ["Draw 2 bars: blue 34, green 34 and 17 more.", "34 + 17 = 51."],
+          "“More than: add.”", [BARCMP("green", 51, "blue", 34, diff=17), COL("+", 34, 17)]),
+        S(["Make Sara's 35.", "Noor: take 16 away: 19.", "Huda: 19 and 28 more: 47."], ["Draw a number line.", "Jump back 16 from 35. Then jump on 28."],
+          "“Find Noor first. Then Huda.”", [NL(15, 50, [35, 19, "−16"], [19, 47, "+28"], labels="all"), COL("-", 35, 16), COL("+", 19, 28)]),
+    ],
+    "exit": [
+        _bars(45, 16),
+        S(["Make 68 with rods and cubes.", "Take away the 11 more: 57.", "Check: 57 and 11 more is 68."], ["Draw a bar of 68: ? and 11.", "68 − 11 = 57."],
+          "“11 more than her number is 68. Take the 11 away.”", [BARPW(68, ["?", 11]), COL("-", 68, 11)]),
+    ],
+})
+
+warm_guides(L, [
+    W("In this box we double 8.", ["8 + 8.", "Fill a ten frame: 8 + 2 = 10.", "10 and 6 is 16."], "Double 8 is 16.",
+      "Frame: “8 + 8 = ___.”", "Use two ten frames.", "Writing 15 or 88. Response: “Show 8 and 8 more. Count them.”", [TF(8, 8)],
+      S(["Put 8 counters on each ten frame.", "Move 2 to fill the first frame: 10 and 6."], ["Draw 2 ten frames with 8 dots.", "Count: 16."], "“8 and 8 is 16.”", [TF(8, 8)])),
+    W("In this box we tell the time.", ["The minute hand points to 12.", "The hour hand points to 3.", "It is 3 o’clock."], "Minute hand on 12 means o’clock.",
+      "Frame: “It is ___ o’clock.”", "Use a toy clock.", "Writing 12 o’clock. Response: “Read the short hand.”", [CLOCK("3:00", digital=False, hands=True)],
+      S(["Set a toy clock to 3 o’clock.", "Point to the short hand: 3."], ["Draw the clock. Hour hand to 3, minute hand to 12."], "“The hour hand points to 3.”", [CLOCK("3:00", digital=False, hands=True)])),
+    W("In this box we count on past 117.", ["Say 117, 118.", "Count on 1: 119.", "Then 120."], "Count on 1 each time.",
+      "Frame: “After 118 comes ___.”", "Use a 120 chart.", "Writing 1110 for 120. Response: “After 119 comes 120.”", [HUND([117, 118, 119, 120], end=120, window=[101, 120])],
+      S(["Point along a 120 chart: 117, 118, 119, 120."], ["Draw a number track 115 to 120.", "Fill in 119 and 120."], "“1 more each time.”",
+        [{"k": "numbertrack", "from": 115, "to": 120, "hide": [119, 120]}])),
+    W("In this box we find 10 more than 46.", ["46 is 4 tens and 6 ones.", "Add 1 ten: 5 tens.", "Write 56."], "10 more: the tens digit goes up 1.",
+      "Frame: “10 more than 46 is ___.”", "Build 46 and add 1 rod.", "Writing 47 (1 more). Response: “10 more is 1 more ten.”", [BUN(46), HUND([46, 56])],
+      S(["Build 46 with rods and cubes.", "Add 1 rod. Count: 56."], ["Find 46 on a hundred square.", "Go down 1 row: 56."], "“10 more: 1 more ten.”", [BUN(56), HUND([46, 56])])),
+])

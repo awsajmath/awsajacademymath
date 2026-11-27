@@ -30,7 +30,7 @@ L = dict(
     ccss="2.MD.C.7",
     wrm="WRM Year 2 · Summer Block 2 · Step 5",
     prereq=[
-        dict(q=big("30, 35, 40, {B}, {B}, {B}"), a="45, 50, 55", slide="Count in 5s: 30, 35, 40, ___, ___, ___"),
+        dict(q=fr("30, 35, 40, {B}, {B}, {B}"), a="45, 50, 55", slide="Count in 5s: 30, 35, 40, ___, ___, ___"),
         dict(q=wq("Circle the minute hand.", clk(2, 15, r=80)) + fr(pick("long hand", "short hand")), a="long hand",
              slide="Circle the minute hand: the long hand or the short hand?"),
         dict(q=wq("What time is it?", clk(4, 15, r=70), "quarter past {B}"), a="quarter past 4", slide="What time is it? (quarter past 4)"),
@@ -183,3 +183,76 @@ attach(L, {
     ],
 })
 keep_amounts(L)
+
+
+# ---- 27 Nov (content gaps): Visual / concrete support and tools on every problem, warm-up box notes
+from defs._gapg1 import S, add_support, warm_guides, W, NL, HUND, BUN, CLOCK, FB, SH2  # noqa: E402
+_CK = lambda t: CLOCK(t, digital=False, hands=True)
+_N5 = lambda m: NL(0, 60, [0, m, f"{m} minutes"], step=5, labels="all")
+
+
+def _past(h, m, draw=False, say=None):
+    n = m // 5
+    c = ([f"Set a toy clock to {h} o’clock.", f"Move the minute hand on {n} numbers. Count in 5s: {', '.join(str(5 * i) for i in range(1, n + 1))}.", f"The hour hand moves just past {h}."] if draw else
+         [f"Copy the time on a toy clock.", f"Start at 12. Count in 5s to the minute hand: {', '.join(str(5 * i) for i in range(1, n + 1))}.", f"The hour hand is just past {h}: {m} minutes past {h}."])
+    return S(c, ["Draw the clock. Write 5, 10, 15 ... round the outside.", f"Shade from 12 to the minute hand. Read: {m} minutes past."],
+             say or f"“Count in 5s from 12: {m} minutes past {h}.”", [_CK(f"{h}:{m:02d}"), _N5(m)])
+
+
+def _to(h, m, draw=False, say=None):
+    """m minutes to h (h is the next hour)."""
+    n = m // 5; mm = 60 - m; hb = h - 1 if h > 1 else 12
+    c = ([f"Set a toy clock to {hb} o’clock.", f"Move the minute hand round to {12 - n}. It is {n} number{'s' if n > 1 else ''} before 12.", f"The hour hand is nearly at {h}."] if draw else
+         ["Copy the time on a toy clock.", f"Count back in 5s from 12 to the minute hand: {', '.join(str(5 * i) for i in range(1, n + 1))}.", f"The hour hand is nearly at {h}: {m} minutes to {h}."])
+    return S(c, ["Draw the clock. Shade the left side: the “to” side.", f"Count back in 5s from 12 to the minute hand: {m}."],
+             say or f"“On the left side we count back to 12: {m} minutes to {h}.”", [_CK(f"{hb}:{mm:02d}"), NL(0, 60, [60, mm, f"{m} minutes to"], step=5, labels="all")])
+
+
+add_support(L, {
+    "prereq": [
+        S(["Hold up hands: count in 5s from 30.", "35, 40, 45, 50, 55."], ["Draw jumps of 5 on a number line.", "Write 45, 50, 55."], "“5 more each time.”",
+          [NL(25, 60, [40, 45, "+5"], [45, 50, "+5"], [50, 55, "+5"], step=5, labels="all"), HUND([30, 35, 40, 45, 50, 55])]),
+        S(["Hold a toy clock.", "Run a finger along each hand. The long one is the minute hand."], ["Draw both hands.", "Color the long one: minutes."], "“The long hand shows the minutes.”", [_CK("2:15")]),
+        S(["Set a toy clock to 4 o’clock.", "Move the minute hand a quarter of the way: to 3.", "Quarter past 4."], ["Draw the clock. Shade from 12 to 3: a quarter."], "“A quarter of the way round: quarter past.”",
+          [_CK("4:15"), FB(4, 1)]),
+    ],
+    "ido": [
+        _past(2, 10),
+        _to(4, 20),
+    ],
+    "wedo": [
+        _past(9, 25),
+        _to(7, 5),
+        _past(3, 20, draw=True, say="“20 minutes: the long hand on 4. The short hand just past 3.”"),
+        _past(6, 10, say="“The minute hand on 2 means 10 minutes, not 2. Each number is 5 minutes.”"),
+    ],
+    "youdo": [
+        _past(8, 5),
+        _past(1, 25),
+        _past(11, 10, draw=True, say="“10 minutes: the long hand on 2. The short hand just past 11.”"),
+        _to(5, 10),
+        _past(7, 20, say="“The minute hand is on 4: 4 fives is 20. 20 minutes past 7.”"),
+        _to(6, 25, draw=True, say="“25 minutes to 6: the long hand on 7. The short hand nearly at 6.”"),
+        _past(10, 20, say="“Each number is 5 minutes. The 4 means 20 minutes past.”"),
+        _to(6, 15, say="“Quarter to 6 is 15 minutes to 6.”"),
+    ],
+    "exit": [
+        _past(3, 20),
+        _to(8, 10, draw=True, say="“10 minutes to 8: the long hand on 10. The short hand nearly at 8.”"),
+    ],
+})
+
+warm_guides(L, [
+    W("In this box we count in 5s.", ["Say 5, 10, 15.", "Add 5 each time.", "Next: 20, 25."], "Counting in 5s: 5 more each time.",
+      "Frame: “After 15 comes ___.”", "Count fingers on hands: 5 each.", "Writing 16, 17. Response: “We count in 5s.”", [NL(0, 25, [10, 15, "+5"], [15, 20, "+5"], [20, 25, "+5"], step=5, labels="all")],
+      S(["Hold up hands one at a time.", "Count 5 fingers each: 5, 10, 15, 20, 25."], ["Draw a number line in 5s.", "Jump 5 each time."], "“5 more each time.”", [HUND([5, 10, 15, 20, 25])])),
+    W("In this box we add 3 tens and 2 tens.", ["30 is 3 tens. 20 is 2 tens.", "3 tens and 2 tens is 5 tens.", "Write 50."], "Add the tens like ones: 3 + 2 = 5.",
+      "Frame: “3 tens and 2 tens is ___ tens.”", "Put out 3 rods and 2 rods.", "Writing 5. Response: “5 tens is 50.”", [BUN(50), NL(0, 60, [30, 50, "+20"], step=10, labels="all")],
+      S(["Put out 3 rods, then 2 more.", "Count in 10s: 50."], ["Draw 3 sticks and 2 sticks.", "Count in 10s."], "“3 + 2 = 5, so 30 + 20 = 50.”", [BUN(50)])),
+    W("In this box we tell the time.", ["The minute hand points to 6.", "The hour hand is between 3 and 4.", "It is half past 3."], "Minute hand on 6 means half past.",
+      "Frame: “It is half past ___.”", "Use a toy clock.", "Saying half past 4. Response: “The hour hand has gone past 3, not 4.”", [_CK("3:30")],
+      S(["Set a toy clock to 3 o’clock.", "Move the minute hand half way round, to 6."], ["Draw the clock. Shade half of it."], "“Half way round: half past 3.”", [_CK("3:30")])),
+    W("In this box we color half.", ["Count the parts: 2 equal parts.", "Color 1 part.", "1 of 2 equal parts is 1 half."], "Half: 1 of 2 equal parts.",
+      "Frame: “I colored 1 half.”", "Fold a paper shape in half.", "Coloring both parts. Response: “Half is 1 of the 2 parts.”", [FB(2, 1), SH2("rectangle", show=["symmetry"])],
+      S(["Fold a paper shape in half.", "Color 1 part."], ["Draw a line through the middle.", "Shade 1 side."], "“1 of 2 equal parts.”", [FB(2, 1)])),
+])

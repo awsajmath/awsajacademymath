@@ -186,3 +186,72 @@ attach(L, {
 })
 finish(L)
 unstack(L)
+
+
+# ---- 27 Nov (content gaps): Visual / concrete support and tools on every problem, warm-up box notes
+from defs._gapg1 import S, add_support, warm_guides, W, TF, NL, BUN, HUND, EQG, CNT, FB, ARR, COL  # noqa: E402
+_SH4 = lambda n: {"k": "barmodel", "mode": "share", "total": n, "groups": 4, "each": n // 4}
+
+
+def _tq(n, say=None, extra=None):
+    """three quarters of n: share into 4 equal parts, take 3 of them."""
+    q = n // 4
+    return S([f"Count out {n} counters.", f"Share them into 4 cups: {q} in each.", f"Pour 3 cups together: {q} + {q} + {q} = {3 * q}."],
+             [f"Draw a bar of {n} in 4 equal parts.", f"Write {q} in each part.", f"Shade 3 parts: {3 * q}."],
+             say or f"“1 quarter of {n} is {q}. 3 quarters is 3 of those: {3 * q}.”", [_SH4(n), EQG(4, q, total=n), FB(4, 3)] + (extra or []))
+
+
+add_support(L, {
+    "prereq": [
+        S(["Put out 4 cups.", "Deal 8 counters, 1 in each cup, again and again.", "Count 1 cup: 2."], ["Draw 4 circles.", "Draw dots 1 at a time until 8."], "“Share equally: 2 in each group.”",
+          [_SH4(8), EQG(4, 2, total=8)]),
+        S(["Fold a strip into 4 equal parts.", "Color 3 parts.", "Count the colored parts: 3 quarters."], ["Draw a bar in 4 parts.", "Shade 3."], "“3 of 4 equal parts: 3 quarters.”", [FB(4, 3)]),
+        S(["Make the 4 groups with counters.", "Line them up in rows.", "The rows are not the same length: not equal."], ["Draw the 4 groups as rows.", "Compare the rows."],
+          "“Equal groups have the same number.”", [CNT(12, rows=3)]),
+    ],
+    "ido": [
+        _tq(8),
+        _tq(12),
+    ],
+    "wedo": [
+        S(["Make 16 counters in 4 rows of 4.", "1 row is 1 quarter: 4.", "Cover 1 row. 3 rows are left: 12."], ["Draw the 4 by 4 array.", "Ring 3 rows. Count: 12."],
+          "“1 row is 1 quarter. 3 rows are 3 quarters.”", [ARR(4, 4), _SH4(16), FB(4, 3)]),
+        _tq(12, say="“3 is only 1 quarter. 3 quarters is 3 + 3 + 3 = 9.”"),
+        _tq(20),
+        _tq(8, say="“1 quarter of 8 is 2. 3 quarters is 6.”"),
+    ],
+    "youdo": [
+        _tq(4),
+        _tq(8),
+        S(["Make 12 counters in 4 rows of 3.", "1 row is 1 quarter: 3.", "3 rows: 9."], ["Draw the array.", "Ring 3 rows. Count: 9."], "“3 rows of 3: 9.”", [ARR(4, 3), _SH4(12), FB(4, 3)]),
+        _tq(24),
+        S(["Share 8 counters into 4 cups: 2 each.", "1 cup: 2. 2 cups: 4. 3 cups: 6."], ["Draw a bar of 8 in 4 parts.", "Shade 1, then 2, then 3 parts."], "“Add 1 quarter each time: 2, 4, 6.”",
+          [_SH4(8), FB(4, 3)]),
+        S(["Share 12 into 4 cups. 3 cups: 9.", "Share 12 into 2 cups. 1 cup: 6.", "9 is more than 6."], ["Draw 2 bars of 12.", "Shade 3 quarters of one and 1 half of the other."],
+          "“Work out both. Then compare.”", [_SH4(12), {"k": "barmodel", "mode": "share", "total": 12, "groups": 2, "each": 6}, FB(4, 3)]),
+        S(["Share 4 rods (40) into 4 cups: 1 rod (10) each.", "3 cups: 30."], ["Draw a bar of 40 in 4 parts. Write 10 in each.", "Shade 3: 30."], "“1 quarter is 10. 3 quarters: 30.”",
+          [_SH4(40), BUN(40), FB(4, 3)]),
+        _tq(16, say="“1 quarter is 4. She eats 3 quarters: 12. 1 quarter is left: 4.”", extra=[COL("-", 16, 12)]),
+    ],
+    "exit": [
+        _tq(8),
+        _tq(20),
+    ],
+})
+
+warm_guides(L, [
+    W("In this box we add 8 and 6.", ["Show 8 on a ten frame.", "Move 2 from the 6 to fill it.", "10 and 4 is 14."], "Make 10 first: 6 is 2 and 4.",
+      "Frame: “8 + 6 = ___.”", "Use two ten frames.", "Writing 13 or 15. Response: “Fill the frame. How many are left?”", [TF(8, 6)],
+      S(["Put 8 and 6 counters on two ten frames.", "Move 2 to fill the first frame.", "10 and 4 is 14."], ["Draw a number line 0 to 20.", "Jump 2 to 10, then 4 more."],
+        "“Make 10. 10 and 4 is 14.”", [TF(8, 6), NL(0, 20, [8, 10, "+2"], [10, 14, "+4"])])),
+    W("In this box we find half of 10.", ["Share 10 into 2 equal groups.", "Each group has 5.", "Write 5."], "Half means 2 equal groups.",
+      "Frame: “Half of 10 is ___.”", "Share 10 counters onto 2 plates.", "Writing 8 (took 2). Response: “2 equal groups. Share them.”", [EQG(2, 5, total=10)],
+      S(["Share 10 counters onto 2 plates.", "Count 1 plate: 5."], ["Draw 2 circles.", "Deal 10 dots: 5 each."], "“Half of 10 is 5.”", [EQG(2, 5, total=10), FB(2, 1)])),
+    W("In this box we add 10 to 45.", ["45 is 4 tens and 5 ones.", "Add 1 ten: 5 tens.", "Write 55."], "10 more: the tens digit goes up 1.",
+      "Frame: “10 more than 45 is ___.”", "Build 45 and add 1 rod.", "Writing 46 (1 more). Response: “10 more is 1 more ten.”", [BUN(45), HUND([45, 55])],
+      S(["Build 45 with rods and cubes.", "Add 1 rod. Count: 55."], ["Find 45 on a hundred square.", "Go down 1 row: 55."], "“10 more: 1 more ten.”", [BUN(55), HUND([45, 55])])),
+    W("In this box we take 7 from 20.", ["20 is 2 full ten frames.", "Take 7 from one frame: 3 left.", "10 and 3 is 13."], "Take from one ten: 10 − 7 = 3, so 20 − 7 = 13.",
+      "Frame: “20 − 7 = ___.”", "Use two full ten frames.", "Writing 27 (added). Response: “Take away means fewer.”", [TF(10, 10), NL(0, 20, [20, 13, "−7"])],
+      S(["Fill 2 ten frames.", "Take 7 off one frame. Count what is left: 13."], ["Draw a number line 0 to 20.", "Jump back 7 from 20."], "“10 take 7 is 3. So 20 take 7 is 13.”",
+        [TF(10, 10), NL(0, 20, [20, 13, "−7"])])),
+])
