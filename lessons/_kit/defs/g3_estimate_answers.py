@@ -280,3 +280,6 @@ warm_guides(L, [
          support=S(["Take 2 strips cut in quarters.", "Shade 3 parts on one and 2 parts on the other.", "Lay them side by side."], ["Draw 2 bars in 4 equal parts.", "Shade 3 and 2. Compare."],
                    "“Same size parts. 3 parts is more than 2 parts.”", [FBAR(4, 3), FBAR(4, 2)])),
 ])
+
+# Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
+L["enrichment"] = "Beyond the Grade 3 CCSS: Most items estimate 4-digit sums by rounding to the nearest 1,000: Grade 4 (4.NBT.A.3, 4.NBT.B.4)."

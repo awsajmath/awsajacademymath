@@ -244,3 +244,6 @@ L["warm4_guides"] = [
                  "“10 ones make 1 ten.”", "Try 45 + 28 first.", [{"k": "pvchart", "digits": 345}])),
 ]
 for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g
+
+# Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
+L["enrichment"] = "Beyond the Grade 3 CCSS: Kilometres and metres (1 km = 1,000 m) are Grade 4 (4.MD.A.1)."

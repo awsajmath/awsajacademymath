@@ -262,3 +262,6 @@ L["warm4_guides"] = [
                  [{"k": "coins", "coins": [25, 10, 50], "total": True}])),
 ]
 for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g
+
+# Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
+L["enrichment"] = "Beyond the Grade 3 CCSS: Translation on a coordinate grid is Grade 5 (5.G.A.1) and transformations Grade 8 (8.G.A.1)."

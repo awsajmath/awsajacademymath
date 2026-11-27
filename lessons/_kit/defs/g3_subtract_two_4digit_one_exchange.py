@@ -246,3 +246,6 @@ done(L, warm=[
         S(["Count 10 hundred flats.", "Stack them: the same as 1 thousand cube."], ["Draw 1 thousand on the chart.", "Exchange it: 10 hundreds."], "“1 thousand is 10 hundreds.”", [PV(1000, ["Th", "H", "T", "O"])]),
     ],
 })
+
+# Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
+L["enrichment"] = "Beyond the Grade 3 CCSS: Subtracting 4-digit numbers is Grade 4 (4.NBT.B.4)."

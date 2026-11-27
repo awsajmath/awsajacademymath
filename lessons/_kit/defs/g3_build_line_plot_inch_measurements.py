@@ -32,7 +32,7 @@ L = dict(
         dict(q='<p class="big">6 × 8 =</p>', a="48", slide="6 × 8 = ___", strand="Multiply", when="fluency", calc=True),
         dict(q=f'Write &lt;, &gt; or =.<div class="vis">{xeq([(3, 8), "o", (5, 8)], fs=40)}</div>',
              a="3/8 &lt; 5/8", slide="Write <, > or =: 3/8 ___ 5/8", strand="Fractions", when="last term"),
-        dict(q='<p class="big">4,205 − 1,368 =</p>', a="2,837", slide="4,205 − 1,368 = ___", strand="Add and subtract", when="last term", calc=True),
+        dict(q='<p class="big">805 − 368 =</p>', a="437", slide="805 − 368 = ___", strand="Add and subtract", when="last term", calc=True),   # off-grade audit 27 Nov: was 4,205 − 1,368 (4-digit is 4.NBT.B.4)
         dict(q=f'Find how long it is from 9:15 to 9:50.<div class="vis">{svg.side_by_side(svg.clock(9, 15, label=True), svg.clock(9, 50, label=True), gap=40)}</div><p class="frame">{BOX} minutes</p>',
              a="35 minutes", slide="How long is it from 9:15 to 9:50? ___ minutes", strand="Time", when="last month"),
     ],
@@ -281,7 +281,7 @@ done(L, warm=[
       "Writing >. Response: “Shade both. Which covers more?”", [FB(8, 3), FB(8, 5)],
       S(["Fold 2 strips into 8 parts.", "Shade 3 on one and 5 on the other. Lay them side by side."], ["Draw 2 bars in 8 parts. Shade 3 and 5.", "The longer shading is greater."],
         "“Same size parts. 3 parts is less than 5 parts.”", [FB(8, 3), FB(8, 5)])),
-    wsub(4205, 1368),
+    wsub(805, 368),
     W("In this box we find the time from 9:15 to 9:50.", ["Start at 9:15.", "Count on in 5s to 9:50: 20, 25 … 50.", "35 minutes."],
       "Time from start to end: count on the minutes.", "Frame: “From 9:15 to 9:50 is ___ minutes.”", "Move the minute hand on a real clock from 3 to 10, counting in 5s.",
       "Writing 50 (reads the end time). Response: “Start at 15. Count on to 50.”", [CLK("9:15", "9:50")],

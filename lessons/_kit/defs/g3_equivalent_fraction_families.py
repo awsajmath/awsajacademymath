@@ -54,7 +54,7 @@ def GROW(s):
     q = round(min(140, max(24, float(m.group(1)) * 0.2)))
     i = s.index('>') + 1
     return s[:i] + f'<rect x="0" y="0" width="{q}" height="{q}" fill="white" stroke="white" stroke-width="0"/>' + s[i:]
-PV = _pvchart("3524")
+PV = _pvchart("524")   # off-grade audit 27 Nov: was 3,524 (4-digit place value is 4.NBT.A.2)
 
 L = dict(
     id="G3_Equivalent_fraction_families", warm_h=30, check_h=48,
@@ -70,8 +70,8 @@ L = dict(
         dict(q=f'Write the time.<div class="vis">{CLOCK}</div><p class="frame">{BOX} : {BOX}</p>', a="6:15",
              slide="What time does the clock show?", strand="Time", when="last term", calc=False),
         dict(q='<p class="big">604 − 258 =</p>', a="346", slide="604 − 258 = ___", strand="Add and subtract", when="last month", calc=True),
-        dict(q=f'Write the number.<div class="vis">{PV}</div><p class="frame">{BOX}</p>', a="3,524",
-             slide="3 thousands, 5 hundreds, 2 tens, 4 ones = ___", strand="Place value", when="last term", calc=False),
+        dict(q=f'Write the number.<div class="vis">{PV}</div><p class="frame">{BOX}</p>', a="524",
+             slide="5 hundreds, 2 tens, 4 ones = ___", strand="Place value", when="last term", calc=False),
     ],
     prereq=[
         dict(q=f'Same amount shaded?<div class="vis">{GROW(pic(barsm(2, 1, w=220, h=50), barsm(4, 2, w=220, h=50)))}</div>{choices(["Yes", "No"])}', a="Yes: 1/2 = 2/4", slide="1/2 and 2/4: same amount shaded?"),
@@ -378,10 +378,10 @@ L["warm4_guides"] = [
         support=dict(concrete=["Make 604 with 6 hundreds and 4 ones.", "Exchange 1 hundred for 10 tens, then 1 ten for 10 ones.", "Take away 258. Count: 346."],
                      visual=["Draw a number line.", "Count on from 258 to 300 (42), then to 600 (300), then to 604 (4).", "42 + 300 + 4 = 346."],
                      say="“No tens? Exchange a hundred first.”", ideas="Count on from 258 instead of taking away.", tools=[{"k": "column", "op": "−", "a": 604, "b": 258}])),
-    _gd(intro="In this box we write a number from a place value chart.", steps=["Read each column: 3 thousands, 5 hundreds, 2 tens, 4 ones.", "Write the digits in order.", "Write 3,524."],
-        point="Each digit's place gives its value: the 3 is 3 thousands.", ell="Frame: “The number is ___.”", tier2="Give place value counters.",
-        watch="Writing 3524 with the digits mixed. Response: “Read from the thousands to the ones.”", tools=[{"k": "pvchart", "digits": 3524}],
-        support=dict(concrete=["Put 3 thousand, 5 hundred, 2 ten and 4 one counters on a chart.", "Read the counts in order: 3,524."], visual=["Copy the chart.", "Read it aloud: three thousand five hundred twenty-four."],
-                     say="“Thousands, hundreds, tens, ones: in that order.”", ideas="Use arrow cards: 3,000 + 500 + 20 + 4.", tools=[{"k": "pvchart", "digits": 3524}])),
+    _gd(intro="In this box we write a number from a place value chart.", steps=["Read each column: 5 hundreds, 2 tens, 4 ones.", "Write the digits in order.", "Write 524."],
+        point="Each digit's place gives its value: the 5 is 5 hundreds.", ell="Frame: “The number is ___.”", tier2="Give place value counters.",
+        watch="Writing 524 with the digits mixed. Response: “Read from the hundreds to the ones.”", tools=[{"k": "pvchart", "digits": 524}],
+        support=dict(concrete=["Put 5 hundred, 2 ten and 4 one counters on a chart.", "Read the counts in order: 524."], visual=["Copy the chart.", "Read it aloud: five hundred twenty-four."],
+                     say="“Hundreds, tens, ones: in that order.”", ideas="Use arrow cards: 500 + 20 + 4.", tools=[{"k": "pvchart", "digits": 524}])),
 ]
 for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g

@@ -330,3 +330,6 @@ L["warm4_guides"] = [
 ]
 for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g
 L["exit"][1]["calc"] = False
+
+# Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
+L["enrichment"] = "Beyond the Grade 3 CCSS: Most items check 4-digit sums and differences (3,215 + 1,432): 4-digit addition and subtraction is Grade 4 (4.NBT.B.4)."

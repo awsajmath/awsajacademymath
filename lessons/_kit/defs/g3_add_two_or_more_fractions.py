@@ -331,3 +331,6 @@ done(L, warm=[
     ],
     "exit": [fadd([3, 1], 8), fadd([3, 4], 5)],
 })
+
+# Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
+L["enrichment"] = "Beyond the Grade 3 CCSS: Adding fractions is Grade 4 (4.NF.B.3a)."
