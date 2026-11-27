@@ -58,3 +58,10 @@
 - answers rechecked (7, 4; 8, 5; 6, 6, 7, 8; 4, 5, 6, 8; exit 7): no errors; problem tools already pre-loaded
 - practice level checked: warm-up 5 fingers, double 2 and 2, 3 stones, day (PK): no change
 - audit 0 missing, check_layout 0 FAIL
+
+## PK_Combine_shapes_with_4_sides
+- [tools] We Do 4 (fill the big square, no gaps) had a bare {"k": "shapes2d"}; You Do ★★★ (draw lines, make 4 small squares) had a bare {"k": "grid"} -> shapes2d square, square, rectangle + grid 2 x 2; grid 6 x 6 (halfway lines on grid lines) + shapes2d square with sides
+- [support] support cards on 13 problems + 4 warm4_guides; tools preloaded (shapes2d with the joined / folded shapes and sides shown, grid 2 x 2 / 6 x 6; warm: dice 5, counters 4 + number cards 3 to 5, position ball, balance leaf vs bricks)
+- answers rechecked (square, rectangle; square, rectangle; rectangle, square, 4, 1 rectangle + 2 squares; square, rectangle, rectangle, 2 lines; exit tall rectangle): no errors; pictures match (2 tall rectangles -> square, horizontal fold -> wide rectangle, vertical fold -> tall rectangle)
+- practice level checked: warm-up dots 5, 4 ducks, under, heavier (PK): no change
+- audit 0 missing, check_layout 0 FAIL

@@ -59,3 +59,15 @@
 - [support] support cards on 19 problems (cut paper copies on the line, lay one part on the other; color the 2 parts, ring the equal ones) + 4 warm4_guides; tools preloaded (shapes2d with the shape and its fold lines, fraction bar 2 halves / 2 parts not shaded, 4 strips; warm: fingers / partwhole 8 = 5 + 3, tenframe 9, shapes2d, hundred multiples of 10 + bundles)
 - practice level checked: warm-up 5 + 3, count 9, triangle, count in 10s to 40 (K): no change
 - audit 0 missing, check_layout 0 FAIL
+
+## K_Recognise_and_name_2D_shapes
+- r7 baseline check_layout: 2 FAIL (p1 Check A picture off center + crosses its cell edge by 21.5 mm; round 7 owns layout)
+- [practice-level] warm-up box 3: circle the bigger of 12 and 17 (G1) -> 6 and 8 (K.CC.C.7); slide and warm tier2 hint updated
+- [tools] I Do 1, You Do 6 and 7 shapes2d tools had a top-level "rotate" (not a tool field) -> shape objects {name, rotate} (and regular: false for the long thin triangle); the color-by-key test problem had a generic {"k": "shapes2d"} -> the 4 key shapes plus a turned square and a standing rectangle
+- [support] support cards on 20 problems (sticks laid on each side and counted, turn the card back, play-dough prints of 3D faces; draw, number the sides, ring) + 4 warm4_guides; tools preloaded (shapes2d with the problem's shapes and turns, shapes3d with faces2d; warm: fingers / partwhole 5 = 3 + 2, tenframe 8, compare 6/8, hundred multiples of 10 + bundles)
+- audit 0 missing, check_layout 2 FAIL (same as before the edit: r7 layout, p1 Check A)
+
+## Needs shared fix
+- none from this batch. (Seen in passing, not mine: `python3 -c "import lessons"` printed "skipped defs/g5_form_ordered_pairs.py: NameError: name '_sup' is not defined" during my last run; another reviewer's file, probably mid-edit.)
+
+COUNTS reviewed=11 found=25 fixed=24 by type: math=0, picture-mismatch=0, count-mismatch=0, unanswerable=0, wording-sped-ell=0, teacher-notes=0, omission=0, fraction-slash=0, money=0, layout-overflow=0, layout-fill=0, layout-pages=0, work-area=0, ccss-test-type=0, spelling-style=0, repeat=0, other=2 (1 not fixed: r7 warm strands), support=11, practice-level=5, tools=7

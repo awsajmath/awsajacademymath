@@ -164,7 +164,7 @@ for p, g in zip(L["wedo"], [
         watch="Counting the lines, not the shapes. Response: “Touch each small square. Count the shapes, not the lines.”"),
     _gd(intro="We fill the big square with shapes.",
         steps=["Put a shape in a corner.", "Add shapes edge to edge.", "Check: no gaps."],
-        tools=[{"k": "shapes2d"}],
+        tools=[{"k": "shapes2d", "shapes": ["square", "square", "rectangle"]}, {"k": "grid", "cols": 2, "rows": 2}],
         point="Fill a space with no gaps and no overlaps. The shapes fit when their sides match.", say="“Any gaps? Which shape fits the gap? Why?”", student="“No gaps.”",
         ell="Frame: “I used ___.”", tier2="Give the exact shapes needed.",
         watch="Leaving gaps. Response: “What shape is the gap? Find a shape with the same sides.”"),
@@ -187,7 +187,7 @@ for p, g in zip(L["youdo"], [
         tell="“The new shape is long.”", watch="Circling a square. Response: “Put 2 squares together. Is it long? Count the sides.”"),
     _gd(intro="In this problem we draw lines in the square.",
         steps=["Draw 1 line down the middle.", "Draw 1 line across the middle.", "Count the small squares: 4."],
-        tools=[{"k": "grid"}],
+        tools=[{"k": "grid", "cols": 6, "rows": 6}, {"k": "shapes2d", "shape": "square", "show": ["sides"]}],
         point="★★★ 1 line down and 1 line across make 4 small squares inside the big square.", ell="Frame: “I see 4 squares.”", tier2="Fold a paper square 2 times first.",
         tell="“Go from side to side.”", watch="Lines that stop in the middle. Response: “Go all the way to the side, so each small shape is closed.”",
         reveals="Sees shapes inside a shape."),
@@ -205,3 +205,85 @@ for p, g in zip(L["exit"], [
 from defs import _pk_w4 as w
 _E = L["warm4"]
 w.w4(L, [w.dots(5), w.count("duck", 4, [3, 4, 5], when="last week"), _E[0], _E[1]])
+
+
+# ---- qw7 (26 Nov additions): intro + pre-loaded tools + Visual / concrete support card on every problem; warm4_guides
+from lessons import _gd as _gd26
+
+
+def _S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _add26(L, cards):
+    """cards: {section: [(intro, tools, support), ...]}; adds an intro and tools at the top (if the note has none) and the card."""
+    for sec, lst in cards.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, (intro, tools, sup) in zip(L[sec], lst):
+            g = str(p.get("guide", ""))
+            head = _gd26(intro=intro if "<h4>Introduce</h4>" not in g else None,
+                         tools=tools if "gtools" not in g.split("gsupport")[0] else None)
+            p["guide"] = head + g + _gd26(support=sup)
+
+
+SH = lambda *n, **k: {"k": "shapes2d", "shapes": list(n), **k}
+JOIN_RR = _S(["Cut 2 paper rectangles, long and thin.", "Push the long sides together. No gap.", "Count the sides of the new shape: 4, all the same."],
+             ["Draw 2 rectangles side by side.", "Trace round the outside: a square."], "“2 rectangles joined make a square.”", [SH("rectangle", "rectangle", "square", show=["sides"])])
+FOLD_SR = _S(["Take a paper square.", "Fold it so the edges meet.", "Look at the folded shape: 2 long and 2 short sides."],
+             ["Draw the square and its fold line.", "Color one half: a rectangle."], "“Half of a square is a rectangle.”", [SH("square", "rectangle", show=["sides"])])
+JOIN_SS = _S(["Take 2 paper squares.", "Push 2 sides together. No gap.", "Count the sides: 2 long, 2 short."],
+             ["Draw 2 squares side by side.", "Trace round the outside: a rectangle."], "“2 squares joined make a long rectangle.”", [SH("square", "square", "rectangle", show=["sides"])])
+_add26(L, {
+    "prereq": [
+        (None, None, _S(["Hold a rectangle, a square and a circle.", "Run a finger along each side. Find 4 sides, all the same."], ["Number the 4 sides of the square.", "Point to each corner."],
+                        "“4 sides, all the same: a square.”", [SH("rectangle", "square", "circle", show=["sides"])])),
+        (None, None, _S(["Hold a triangle, a square and a rectangle.", "Find 4 sides: 2 long, 2 short."], ["Trace the long sides in red, the short sides in blue."],
+                        "“2 long sides and 2 short sides: a rectangle.”", [SH("triangle", "square", "rectangle", show=["sides"])])),
+    ],
+    "ido": [(None, None, JOIN_RR), (None, None, FOLD_SR)],
+    "wedo": [
+        (None, None, JOIN_SS),
+        (None, None, _S(["Take a paper rectangle.", "Fold it on the dashed line.", "Count the sides: 4, all the same."], ["Draw the rectangle and the fold line.", "Color one half: a square."],
+                        "“Half of this rectangle is a square.”", [SH("rectangle", "square", show=["sides"])])),
+        (None, None, _S(["Fold a paper square in half, then in half again.", "Open it. Trace the fold lines.", "Count the small squares: 4."],
+                        ["Draw a square. Draw 1 line down and 1 line across.", "Number the small squares 1 to 4."], "“2 folds make 4 small squares inside.”",
+                        [{"k": "grid", "cols": 2, "rows": 2}, SH("square", show=["sides"])])),
+        (None, None, _S(["Put a big square outline on the table.", "Fill it with 1 paper rectangle and 2 paper squares.", "Check: no gaps, no shapes on top of each other."],
+                        ["Draw the big square on squared paper.", "Color 1 rectangle and 2 squares inside it."], "“The sides match, so the shapes fit with no gaps.”",
+                        [{"k": "grid", "cols": 2, "rows": 2}, SH("square", "square", "rectangle")])),
+    ],
+    "youdo": [
+        (None, None, JOIN_RR),
+        (None, None, FOLD_SR),
+        (None, None, JOIN_SS),
+        (None, None, _S(["Fold a paper square 2 times.", "Open it. Draw on the fold lines."], ["Draw 1 line from top to bottom in the middle.", "Draw 1 line from side to side. Count: 4."],
+                        "“Each line goes all the way across. Now there are 4 small squares.”", [{"k": "grid", "cols": 6, "rows": 6}])),
+    ],
+    "exit": [(None, None, FOLD_SR)],
+})
+
+L["warm4_guides"] = [
+    _gd26(intro="In this box we count the dots.", steps=["Touch each dot.", "Say one number for each dot.", "The last number is how many: 5."],
+          point="We see 5 dots like a dice: 4 corners and 1 in the middle.", ell="Frame: “There are 5 dots.”", tier2="Put a counter on each dot.",
+          watch="Counting the middle dot twice. Response: “Touch each dot once.”", tools=[{"k": "dice", "n": 1, "value": 5}],
+          support=_S(["Put 5 counters on the dots.", "Move each one as you count: 1 to 5."], ["Draw the 5 dots.", "Tick each one as you count."],
+                     "“The last number tells how many: 5.”", [{"k": "dotcards", "n": 5}, {"k": "fingers", "n": 5}])),
+    _gd26(intro="In this box we count the ducks.", steps=["Touch each duck.", "Count: 1, 2, 3, 4.", "Circle 4."],
+          point="One number for each duck. The last number tells how many: 4.", ell="Frame: “There are 4 ducks.”", tier2="Put a counter on each duck.",
+          watch="Circling 5. Response: “Touch each duck once. Say the last number.”", tools=[{"k": "counters", "n": 4, "color": "yellow"}, {"k": "numcards", "from": 3, "to": 5}],
+          support=_S(["Put a counter on each duck.", "Move each one as you count: 1 to 4."], ["Point to each duck.", "Find the card 4."],
+                     "“The last number is how many: 4.”", [{"k": "counters", "n": 4, "color": "yellow"}, {"k": "fingers", "n": 4}])),
+    _gd26(intro="In this box we find the ball under the table.", steps=["Look at each picture.", "Find the ball below the table top.", "Circle that picture."],
+          point="Under means below something: the table top is over the ball.", ell="Frame: “The ball is under the table.” Point down for “under”.",
+          tier2="Put a real ball on, then under, a table.", watch="Circling the ball on the table. Response: “On is on top. Under is below.”",
+          tools=[{"k": "position", "obj": "ball", "hide": True}],
+          support=_S(["Put a ball on a table. Say “on”.", "Put it under the table. Say “under”."], ["Point to the table top in each picture.", "Is the ball above or below it?"],
+                     "“Under means below.”", [{"k": "position", "obj": "ball", "hide": True}])),
+    _gd26(intro="In this box we find the heavier one.", steps=["Look at the balance.", "Find the side that is down.", "Circle the brick."],
+          point="The heavier one pushes its side of the balance down.", ell="Frame: “The brick is heavier.”", tier2="Hold a brick in one hand and a feather in the other.",
+          watch="Circling the side that is up. Response: “Heavy goes down.”", tools=[{"k": "scale", "mode": "balance", "left": ["leaf"], "right": ["cube", "cube", "cube"]}],
+          support=_S(["Put a feather and a brick on a balance.", "The brick side goes down."], ["Point to the low side.", "Circle what is on it."],
+                     "“The heavier side goes down.”", [{"k": "scale", "mode": "balance", "left": ["leaf"], "right": ["cube", "cube", "cube"]}])),
+]

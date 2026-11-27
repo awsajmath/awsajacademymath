@@ -201,3 +201,98 @@ attach(L,
             watch="Choosing the bottle (tallest). Note it; do not correct during the exit ticket."),
     ],
 )
+
+
+# ---- qw7 (26 Nov additions): intro + pre-loaded tools + Visual / concrete support card on every problem; warm4_guides
+from lessons import _gd as _gd26
+
+
+def _S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _add26(L, cards):
+    """cards: {section: [(tools, support), ...]}; adds tools at the top (if the note has none) and the support card."""
+    for sec, lst in cards.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, (tools, sup) in zip(L[sec], lst):
+            g = str(p.get("guide", ""))
+            head = _gd26(tools=tools) if tools and "gtools" not in g else ""
+            p["guide"] = head + g + _gd26(support=sup)
+
+
+CT = lambda n: {"k": "counters", "n": n, "color": "yellow"}
+TW = lambda *its: {"k": "unitmeasure", "mode": "height", "unit": "cubes", "units": True,
+                   "items": [{"name": n, "len": v, "color": c} for (n, v), c in zip(its, ["red", "blue", "green"])]}
+POUR = "Pour 1 full cup at a time. Fill the cup to the top each time."
+_add26(L, {
+    "prereq": [
+        (None, _S(["Drop 4 real stones into a jug, one at a time.", "Count each stone: 1, 2, 3, 4.", "Point to the card 4."],
+                  ["Draw a dot for each stone.", "Count the dots: 4."], "“4 stones fill the jug. The jug holds 4 stones.”", [CT(4), {"k": "dotcards", "n": 4}])),
+        (None, _S(["Line up 3 real cups.", "Touch each cup and count: 1, 2, 3."], ["Draw a dot under each cup.", "Count the dots: 3."],
+                  "“One number for each cup. The last number is how many: 3.”", [CT(3), {"k": "objects", "kind": "cup", "n": 3}])),
+    ],
+    "ido": [
+        ([TW(("small glass", 2), ("tall glass", 2), ("big glass", 3))],
+         _S(["Stand the 3 glasses on a tray.", POUR, "Count the cupfuls in each: 2, 2, 3."],
+            ["Build a cube tower for each glass: 1 cube for each cupful.", "The tallest tower holds the most: the big glass."],
+            "“We cannot tell by looking. We check with the same cup.”", [TW(("small glass", 2), ("tall glass", 2), ("big glass", 3))])),
+        (None, _S(["Fill the cup to the top. Pour it into the small glass: 1.", "Pour again: 2. It is full."],
+                  ["Put a counter down for each cupful.", "Count the counters: 2."], "“The small glass holds 2 cupfuls.”", [CT(2), TW(("small glass", 2))])),
+    ],
+    "wedo": [
+        (None, _S(["Pour cup by cup into the tall glass.", "Count: 1, 2. It is full."], ["Build a tower of 2 cubes for the small glass and 2 for the tall glass.", "The towers are the same."],
+                  "“Tall does not mean more. Both hold 2 cupfuls.”", [CT(2), TW(("small glass", 2), ("tall glass", 2))])),
+        (None, _S(["Pour cup by cup into the big glass.", "Count: 1, 2, 3. It is full."], ["Build a tower of 3 cubes next to the tower of 2.", "3 is taller: it holds more."],
+                  "“3 cupfuls is more than 2 cupfuls.”", [CT(3), TW(("small glass", 2), ("big glass", 3))])),
+        (None, _S(["Put 2, 2 and 3 counters under the 3 glasses.", "Find the most counters: 3."], ["Build cube towers of 2, 2 and 3.", "Point to the tallest tower: the big glass."],
+                  "“The most cupfuls holds the most: the big glass.”", [TW(("small glass", 2), ("tall glass", 2), ("big glass", 3))])),
+        ([TW(("mug", 1), ("bottle", 2), ("bucket", 4))],
+         _S(["Fill each one cup by cup: mug 1, bottle 2, bucket 4.", "Put the mug first, then the bottle, then the bucket."],
+            ["Build cube towers of 1, 2 and 4.", "Line them up from the shortest to the tallest."],
+            "“Fewer cupfuls: it holds less. Mug, bottle, bucket.”", [TW(("mug", 1), ("bottle", 2), ("bucket", 4))])),
+    ],
+    "youdo": [
+        ([{"k": "jug", "scale": False, "jugs": [0.2, 1]}],
+         _S(["Fill a real mug with water.", "Pour it into a bucket.", "The bucket is not full: it holds more."],
+            ["Draw a big bucket and a small mug.", "Draw the mug inside the bucket: it fits."],
+            "“The mug fits inside the bucket many times. The bucket holds more.”", [{"k": "jug", "scale": False, "jugs": [0.2, 1]}])),
+        (None, _S(["Put a counter on each cup.", "Count the counters: 1, 2, 3.", "Point to the card 3."], ["Draw a dot for each cup.", "Count the dots: 3."],
+                  "“3 cups fill the bowl. The bowl holds 3 cupfuls.”", [CT(3), TW(("bowl", 3))])),
+        (None, _S(["Put 1, 4 and 2 counters in 3 rows.", "Find the longest row: 4."], ["Build cube towers of 1, 4 and 2.", "Point to the tallest: the bowl."],
+                  "“4 cupfuls is the most. The bowl holds the most.”", [TW(("mug", 1), ("bowl", 4), ("tall glass", 2))])),
+        (None, _S(["Fill a tall glass and pour it into a wide tub.", "The tub is not full: it holds more.", "Count: tall 2, wide 3."],
+                  ["Build a tower of 2 cubes for the tall glass and 3 for the wide tub.", "3 is taller: the tub holds more."],
+                  "“Count the cups, not how tall it looks.”", [TW(("tall glass", 2), ("wide tub", 3))])),
+    ],
+    "exit": [
+        (None, _S(["Put 2, 4 and 3 counters under the glass, jug and bottle.", "Find the most: 4."], ["Build cube towers of 2, 4 and 3.", "Point to the tallest tower: the jug."],
+                  "“The jug has the most cupfuls: 4.”", [TW(("glass", 2), ("jug", 4), ("bottle", 3))])),
+    ],
+})
+
+L["warm4_guides"] = [
+    _gd26(intro="In this box we count the fingers.", steps=["Touch each finger.", "Say one number for each finger.", "The last number is how many: 4."],
+          point="One number for each finger. The last number we say is how many.", ell="Frame: “There are 4 fingers.”", tier2="Show 4 fingers and count them together.",
+          watch="Counting the thumb twice. Response: “Touch each finger once.”", tools=[{"k": "fingers", "n": 4, "hide": True}],
+          support=_S(["Hold up 4 fingers.", "Touch each one and count: 1, 2, 3, 4."], ["Draw 4 dots.", "Tick each dot as you count."],
+                     "“The last number tells how many: 4.”", [{"k": "fingers", "n": 4}, {"k": "dotcards", "n": 4}])),
+    _gd26(intro="In this box we find the lighter one.", steps=["Look at the balance.", "Find the side that is up.", "Circle the feather."],
+          point="The lighter one does not push its side down, so its side goes up.", ell="Frame: “The feather is lighter.” Lift a hand up for “lighter”.",
+          tier2="Hold a feather in one hand and a teddy in the other.", watch="Circling the side that is down. Response: “Light goes up.”",
+          tools=[{"k": "scale", "mode": "balance", "left": ["leaf"], "right": ["teddy"]}],
+          support=_S(["Put a feather and a teddy on a balance.", "Watch which side goes up: the feather."], ["Point to the high side of the balance.", "Circle what is on it."],
+                     "“The lighter side goes up.”", [{"k": "scale", "mode": "balance", "left": ["leaf"], "right": ["teddy"]}])),
+    _gd26(intro="In this box we find 1 more than 3.", steps=["Count the counters: 3.", "Add 1 more.", "Count: 4. Circle 4."],
+          point="1 more is the next number: after 3 comes 4.", ell="Frame: “1 more than 3 is 4.”", tier2="Put 3 real counters on a five frame and add 1.",
+          watch="Circling 3. Response: “Add the new counter. Count again.”", tools=[{"k": "tenframe", "count": 3, "frames": 1}],
+          support=_S(["Put 3 counters on a five frame.", "Put 1 more. Count: 4."], ["Point to 3 on the track.", "Step 1 box along: 4."],
+                     "“1 more than 3 is 4.”", [{"k": "tenframe", "count": 3, "frames": 1}, {"k": "numbertrack", "from": 1, "to": 5, "marker": 3, "hide": [4]}])),
+    _gd26(intro="In this box we find what comes next.", steps=["Say the pattern: apple, banana, apple.", "Say what comes next: banana.", "Circle the banana."],
+          point="An AB pattern repeats: apple, banana, apple, banana.", ell="Say it like a song and clap each item.", tier2="Lay out a real apple, banana, apple.",
+          watch="Circling the apple. Response: “Say it again: apple, banana, apple ...”", tools=[{"k": "patternmaker", "pattern": "AB", "repeats": 1, "blanks": 2, "items": "objects"}],
+          support=_S(["Lay out red, yellow, red cubes.", "Say the colors. Put the next cube: yellow."], ["Draw the pattern.", "Ring apple, banana: it repeats."],
+                     "“Apple, banana, apple, banana. It repeats.”", [{"k": "patternmaker", "pattern": "AB", "repeats": 2, "blanks": 1, "items": "colors"}])),
+]
