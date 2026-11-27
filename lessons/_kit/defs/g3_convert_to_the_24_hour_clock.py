@@ -15,7 +15,7 @@ WARM4 = [
     calc("7 × 8 =", "56", "Multiply", "fluency"),
     Wm(wq("Convert 3 minutes to seconds.", None, "{B} seconds"), "180", "3 minutes = ___ seconds", "Time", "last week"),
     Wm(wq("Write the mass in grams.", None, "2 kg = {B} g"), "2,000", "2 kg = ___ g", "Mass", "last month"),
-    dict(q='<p class="big">4,250 + 1,380 =</p>', a="5,630", slide="4,250 + 1,380 = ___", strand="Add 4-digit numbers", when="last term", calc=True),
+    dict(q='<p class="big">425 + 138 =</p>', a="563", slide="425 + 138 = ___", strand="Add", when="last term", calc=True),
 ]
 
 L = dict(
@@ -67,8 +67,8 @@ L = dict(
              work=fr("8:00 a.m. = {B}") + fr("We add 12 only for {B} times."), a="08:00; p.m."),
     ],
     exit=[
-        dict(wide=True, prompt="Write 2:35 p.m. on the 24-hour clock.", svg=None, work=fr("{B}"), a="14:35"),
-        dict(wide=True, prompt="Write 8:45 a.m. on the 24-hour clock.", svg=None, work=fr("{B}"), a="08:45"),
+        dict(wide=True, prompt="Write 5:50 p.m. on the 24-hour clock.", svg=None, work=fr("{B}"), a="17:50"),
+        dict(wide=True, prompt="Write 6:10 a.m. on the 24-hour clock.", svg=None, work=fr("{B}"), a="06:10"),
     ],
 )
 L["student_intro"] = "In this lesson we will write times on the 24-hour clock. We use 4 digits and no a.m. or p.m."
@@ -81,7 +81,7 @@ L["guide"] = guide(
     dnm="Add 12 only to p.m. times. Midnight is 00:00 (not 12:00 or 24:00). Always 4 digits: 08:45, not 8:45. No a.m. or p.m. on a 24-hour time.",
     model="A day number line: 12-hour times (a.m. half, p.m. half) on top and 24-hour times below, read straight down.",
     avoid="“Always add 12.” Writing 20:45 p.m. Converting back from the 24-hour clock (next step).",
-    strands=["multiply (fluency)", "time (last week)", "mass (last month)", "add 4-digit numbers (last term)"],
+    strands=["multiply (fluency)", "time (last week)", "mass (last month)", "add (last term)"],
     checks=["School ends at 2:30 p.m.", "12 + 8 = 20.", "Reads 4:15 on a clock."],
     gate="if a.m. and p.m. are not secure, sort day events (breakfast, lunch, bed) into a.m. and p.m. before the +12 rule.",
     vocab=[("24-hour clock", "counts the hours of the day from 00 to 23"), ("midnight", "12 a.m., 00:00 on the 24-hour clock"),
@@ -99,7 +99,7 @@ L["guide"] = guide(
     stuck="Forced choice “keep the hour or add 12?”; o'clock times before times with minutes; keep the day line on the desk.",
     indep="Check every student's first ★ problem within 2 minutes. Day line strip on every desk. Read each question aloud.",
     skip="Protect: a.m. keeps the hour, p.m. adds 12, 4 digits. Leave the ★★★ added-time problem until the rule is secure.",
-    exits=["2:35 p.m. = 14:35: adds 12 for p.m.", "8:45 a.m. = 08:45: keeps the hour, writes 4 digits."],
+    exits=["5:50 p.m. = 17:50: adds 12 for p.m.", "6:10 a.m. = 06:10: keeps the hour, writes 4 digits."],
     show="“Do we always add 12?” Show 8:00 a.m. and 8:00 p.m. on the day line: 08:00 and 20:00.",
     stems="“It is p.m., so I add 12 to the hour.” “It is a.m., so the hour stays the same.” “A 24-hour time has 4 digits and no a.m. or p.m.”",
     support="A day number line strip (12-hour above, 24-hour below), digital display cards with 4 boxes, geared clocks.",
@@ -111,7 +111,7 @@ L["learn_guide"] = gd(intro="In this part we learn 3 words: 24-hour clock, midni
                       tier2="Give a strip with 12-hour times on top and 24-hour times below; students slide a finger straight down.",
                       watch="Students who add 12 to every time. Response: “Find 8 a.m. on the line. What is below it?”")
 
-attach(L, {
+_NOTES = {
     "prereq": [
         N("In this problem we choose a.m. or p.m.", "School ends in the afternoon, after noon: p.m.", ["Think: after noon?", "Circle p.m."], "Frame: “School ends after noon, so p.m.”",
           "Point to the p.m. half of the day line.", "Circling a.m. Response: “Is 2:30 before or after lunch?”", tools=[DL]),
@@ -160,9 +160,96 @@ attach(L, {
           tell="“Use an a.m. example.”", reveals="Explains when to add 12. Skip if overloaded.", tools=[DL]),
     ],
     "exit": [
-        N("In this problem we write a p.m. time.", "2 + 12 = 14: 14:35.", ["p.m.: add 12."], "Read the question aloud.", "Read aloud; no prompting.", "Writing 02:35. Note it.",
+        N("In this problem we write a p.m. time.", "5 + 12 = 17: 17:50.", ["p.m.: add 12."], "Read the question aloud.", "Read aloud; no prompting.", "Writing 05:50. Note it.",
           reveals="Adds 12 for p.m."),
-        N("In this problem we write an a.m. time.", "Keep 8, 4 digits: 08:45.", ["a.m.: keep the hour."], "Read the question aloud.", "Read aloud.", "Writing 20:45 or 8:45. Note it.",
+        N("In this problem we write an a.m. time.", "Keep 6, 4 digits: 06:10.", ["a.m.: keep the hour."], "Read the question aloud.", "Read aloud.", "Writing 18:10 or 6:10. Note it.",
           reveals="Keeps the hour; writes 4 digits."),
     ],
-})
+}
+
+# Problem tools pre-loaded with each problem's time (27 Nov): the clock shows the time, the day line marks the hour
+# (and the + 12 jump for p.m.).
+def DLm(h, pm=False, to=None):
+    d = dict(DL, marks=[h])
+    if pm: d["jumps"] = [[h, h + 12, "+ 12"]]
+    if to is not None: d["jumps"] = [[h, to, "later"]]
+    return d
+
+
+S = lambda concrete, visual, say, ideas, tools: dict(concrete=concrete, visual=visual, say=say, ideas=ideas, tools=tools)
+_TOOLS = {
+    "prereq": [[DLm(14.5), CL("2:30 p.m.")], [{"k": "numberline", "from": 0, "to": 24, "step": 1, "marks": [12], "jumps": [[12, 20, "+ 8"]]}], [CL("4:15")]],
+    "ido": [[CL("8:45 a.m."), DLm(8)], [CL("8:45 p.m."), DLm(8, pm=True)], [CL("12:41 a.m."), DLm(0)]],
+    "wedo": [[CL("3:15 p.m."), DLm(3, pm=True)], [CL("7:05 a.m."), DLm(7)], [CL("10:22 a.m."), DLm(10)], [CL("11:30 p.m.", "12:45 a.m."), DLm(23.5, to=24.75)]],
+    "youdo": [[CL("4:00 p.m."), DLm(4, pm=True)], [CL("9:30 a.m."), DLm(9)], [CL("6:20 p.m."), DLm(6, pm=True)], [CL("2:35 p.m."), DLm(2, pm=True)],
+              [CL("12:15 p.m."), DLm(12)], [CL("12:00 a.m."), DLm(0)], [CL("7:30 a.m.", "2:00 p.m."), DLm(7.5, to=14)], [CL("8:00 a.m."), DLm(8), DLm(8, pm=True)]],
+    "exit": [[CL("5:50 p.m."), DLm(5, pm=True)], [CL("6:10 a.m."), DLm(6)]],
+}
+_SUP = {
+    "prereq": [
+        S(["Put day cards in order: breakfast, school, lunch, school ends, bed.", "Put a line after lunch: noon.", "School ends after the line: p.m."], ["Draw a day line.", "Shade the morning yellow (a.m.), the afternoon blue (p.m.)."],
+          "“a.m. is before noon. p.m. is after noon.”", "Ask: “Is it light or dark? Before or after lunch?”", _TOOLS["prereq"][0]),
+        S(["Make 12 with a ten rod and 2 cubes.", "Add 8 cubes: 20."], ["Draw a number line from 12.", "Jump 8: land on 20."], "“Start at 12. Count on 8.”", "Use 2 + 8 = 10 to help.", _TOOLS["prereq"][1]),
+        S(["Use a geared clock set to 4:15.", "Point to the short hand: just past 4.", "Count the long hand in 5s: 15."], ["Draw the clock.", "Color the hour hand red, the minute hand blue."],
+          "“The short hand shows the hour. The long hand shows the minutes.”", "Count in 5s around the clock first.", _TOOLS["prereq"][2]),
+    ],
+    "ido": [
+        S(["Use 4 digit cards: 0, 8, 4, 5.", "Put them in 4 boxes: 08:45."], ["Find 8 a.m. on the day line.", "Look straight down: 08:00."], "“a.m.: the hour stays the same. Write 4 digits.”", "Fill the 0 first.", _TOOLS["ido"][0]),
+        S(["Count 12 hours on a clock from 8 a.m. to 8 p.m.", "Add 12 cubes to 8 cubes: 20.", "Write 20:45 with digit cards."], ["Find 8 p.m. on the day line.", "Look straight down: 20:00."], "“p.m.: add 12 to the hour.”", "Do 8 + 12 on fingers: 8, then 10 more, then 2 more.", _TOOLS["ido"][1]),
+        S(["Put a counter at the start of the day line: midnight, 00:00.", "Move it 41 minutes along."], ["Draw the day line.", "Mark 00:00 at the start.", "Write 00:41 just after it."], "“The day starts at midnight: 00:00.”", "Ask: “Is 12:41 a.m. in the night or the day?”", _TOOLS["ido"][2]),
+    ],
+    "wedo": [
+        S(["Use digit cards.", "3 + 12 = 15: put 1 and 5 in the hour boxes.", "Put 1 and 5 in the minute boxes."], ["Find 3 p.m. on the day line.", "Look down: 15:00."], "“p.m., so I add 12 to the hour.”", "Use a 12 + ___ number line.", _TOOLS["wedo"][0]),
+        S(["Use digit cards: 0, 7, 0, 5.", "Hours first, then minutes."], ["Find 7 a.m. on the day line.", "Look down: 07:00."], "“a.m.: keep 7. 4 digits: 07:05.”", "Point: 2 boxes for hours, 2 boxes for minutes.", _TOOLS["wedo"][1]),
+        S(["Make 10:22 with digit cards: 1, 0, 2, 2.", "Make Tiny's 22:10. Are the cards in the same places?"], ["Find 10 a.m. and 22:00 on the day line.", "22:00 is at night."], "“Hours first, then minutes. 22:10 is at night.”", "Ask: “Is 10:22 a.m. in the morning?”", _TOOLS["wedo"][2]),
+        S(["Set a geared clock to 11:30.", "Turn it 30 minutes: midnight.", "Turn it 45 more minutes: 12:45."], ["Draw a time line: 11:30, 12:00, 12:45.", "Write the jumps: 30 minutes, 45 minutes."],
+          "“After midnight the day starts again at 00:00.”", "Split 1 hour 15 minutes into 30 and 45.", _TOOLS["wedo"][3]),
+    ],
+    "youdo": [
+        S(["Use digit cards: 4 + 12 = 16.", "Put 1, 6, 0, 0 in the boxes."], ["Find 4 p.m. on the day line.", "Look down: 16:00."], "“p.m.: add 12.”", "Count on 12 from 4.", _TOOLS["youdo"][0]),
+        S(["Use digit cards: 0, 9, 3, 0."], ["Find 9 a.m. on the day line.", "Look down: 09:00."], "“a.m.: keep the hour. Write 4 digits.”", "Fill the 0 first.", _TOOLS["youdo"][1]),
+        S(["Set a geared clock to 6:20.", "It is evening: p.m.", "6 + 12 = 18."], ["Draw the clock and a moon.", "Find 6 p.m. on the day line. Look down: 18:00."], "“Read the clock first. Evening is p.m.”", "Read the hour, then count the minutes in 5s.", _TOOLS["youdo"][2]),
+        S(["Use digit cards: 2 + 12 = 14.", "Make 14:35. Find the same card."], ["Find 2 p.m. on the day line.", "Look down: 14:00."], "“p.m.: add 12. The minutes stay 35.”", "Cross out 02:35: that is a.m.", _TOOLS["youdo"][3]),
+        S(["Point to noon on the day line: 12:00.", "Move 15 minutes: 12:15."], ["Draw the day line.", "Mark noon in the middle: 12:00."], "“Noon is 12:00. We do not add 12.”", "Ask: “What is 12 + 12? Is that a time?”", _TOOLS["youdo"][4]),
+        S(["Walk a finger along the day line to 23:59.", "The next minute starts a new day: 00:00."], ["Draw the day line.", "Write 00:00 at the start."], "“The day starts at 00:00.”", "A digital clock goes from 23:59 to 00:00.", _TOOLS["youdo"][5]),
+        S(["Set a geared clock to 7:30.", "Turn it 6 hours: 1:30 p.m. = 13:30.", "Turn it 30 more minutes: 14:00."], ["Draw a time line: 7:30, 13:30, 14:00.", "Write the jumps: 6 hours, 30 minutes."],
+          "“Add the hours first. Then the minutes.”", "Count 6 hours on fingers.", _TOOLS["youdo"][6]),
+        S(["Show 8:00 a.m. and 8:00 p.m. on 2 clocks.", "Find each on the day line."], ["Draw the day line.", "Mark 08:00 and 20:00."], "“Add 12 only for p.m. times.”", "Use the Show call: 8 a.m. and 8 p.m.", _TOOLS["youdo"][7]),
+    ],
+    "exit": [
+        S(["Use digit cards: 5 + 12 = 17."], ["Find 5 p.m. on the day line."], "“p.m.: add 12.”", "Exit ticket: support only after the student tries alone.", _TOOLS["exit"][0]),
+        S(["Use digit cards: 0, 6, 1, 0."], ["Find 6 a.m. on the day line."], "“a.m.: keep the hour. 4 digits.”", "Exit ticket: support only after the student tries alone.", _TOOLS["exit"][1]),
+    ],
+}
+for _sec, _ss in _SUP.items():
+    assert len(_ss) == len(_NOTES[_sec]) == len(_TOOLS[_sec]), _sec
+    for _n, _s, _t in zip(_NOTES[_sec], _ss, _TOOLS[_sec]):
+        _n["tools"] = _t
+        _n["support"] = _s
+attach(L, _NOTES)
+
+# Warm-up teacher wording, tools and support for each of the 4 boxes (27 Nov).
+L["warm4_guides"] = [
+    gd(intro="In this box we multiply.", steps=["Read 7 × 8.", "Think 7 × 7 = 49, then 7 more.", "Write 56."],
+       point="7 × 8 is 8 groups of 7.", ell="Frame: “7 × 8 = ___.”", tier2="Give a multiplication chart.",
+       watch="Writing 15 (7 + 8). Response: “8 groups of 7, not 7 add 8.”", tools=[{"k": "multchart", "hit": [7, 8]}, {"k": "array", "rows": 7, "cols": 8, "showTotal": True}],
+       support=S(["Make 7 rows of 8 counters.", "Count 5 rows (40), then 2 rows (16): 56."], ["Draw the array.", "Split it after 5 rows."],
+                 "“7 × 8 is 5 × 8 and 2 × 8.”", "5 × 8 = 40 first.", [{"k": "array", "rows": 7, "cols": 8, "showTotal": True}])),
+    gd(intro="In this box we change minutes to seconds.", steps=["1 minute = 60 seconds.", "3 minutes = 60 + 60 + 60.", "Write 180."],
+       point="Each minute is 60 seconds, so 3 minutes is 3 groups of 60.", ell="Frame: “3 minutes = ___ seconds.”", tier2="Give a table: 1 minute = 60 seconds.",
+       watch="Writing 3 or 30. Response: “How many seconds in 1 minute?”", tools=[{"k": "equalgroups", "groups": 3, "each": 60, "total": "?", "answer": 180}],
+       support=S(["Use a timer: 1 minute.", "Count the seconds in 1 minute: 60.", "Add 3 lots of 60."], ["Draw 3 bars of 60.", "Add: 60 + 60 + 60 = 180."],
+                 "“1 minute is 60 seconds.”", "Count in 60s: 60, 120, 180.", [{"k": "timer"}])),
+    gd(intro="In this box we change kilograms to grams.", steps=["1 kg = 1,000 g.", "2 kg = 1,000 + 1,000.", "Write 2,000."],
+       point="Each kilogram is 1,000 grams, so 2 kg is 2 groups of 1,000.", ell="Frame: “2 kg = ___ g.”", tier2="Give a table: 1 kg = 1,000 g.",
+       watch="Writing 200 or 20. Response: “How many grams in 1 kg?”", tools=[{"k": "convert", "pair": "kg-g", "rows": [1, 2]}],
+       support=S(["Hold a 1 kg bag of sugar: 1,000 g.", "Hold 2 bags: 2,000 g."], ["Draw 2 bags.", "Write 1,000 g on each.", "Add."],
+                 "“1 kg is 1,000 g.”", "Count in thousands: 1,000, 2,000.", [{"k": "convert", "pair": "kg-g", "rows": [1, 2]}])),
+    gd(intro="In this box we add.", steps=["Write 425 + 138 in columns.", "Ones: 5 + 8 = 13. Write 3, carry 1 ten.", "Tens: 2 + 3 + 1 = 6.", "Hundreds: 4 + 1 = 5. Write 563."],
+       point="13 ones is 1 ten and 3 ones, so we regroup.", ell="Frame: “425 + 138 = ___.”", tier2="Give base 10 blocks.",
+       watch="Writing 5,513 (no regrouping). Response: “13 ones: make a ten.”", tools=[{"k": "column", "op": "+", "a": 425, "b": 138, "mode": "steps"}],
+       support=S(["Make 425 and 138 with base 10 blocks.", "Put the ones together: 13. Swap 10 ones for 1 ten.", "Count: 563."], ["Draw a number line.", "Jump 100 from 425, then 30, then 8."],
+                 "“10 ones make 1 ten.”", "Add 425 + 100 first.", [{"k": "column", "op": "+", "a": 425, "b": 138, "mode": "steps"},
+                                                                    {"k": "numberline", "from": 420, "to": 570, "step": 10, "marks": [425], "jumps": [[425, 525, "+100"], [525, 555, "+30"], [555, 563, "+8"]]}])),
+]
+for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g

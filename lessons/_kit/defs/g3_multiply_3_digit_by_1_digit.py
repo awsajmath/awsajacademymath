@@ -24,7 +24,7 @@ L = dict(
     wrm="WRM Year 4 · Spring Block 1 · Step 10",
     warm4=[
         W(big("305 − 128 ="), "177", "305 − 128 = ___", "Add and subtract", "fluency", calc=True),
-        W(f'Complete.{big(f"3/4 = {BOX} eighths")}', "6 eighths (6/8)", "3/4 = ___ eighths", "Fractions", "last week"),
+        W(f'Complete.{big(f'<span class="sfrac"><span class="fn">3</span><span class="fd">4</span></span> = {BOX} eighths')}', "6 eighths", "3 quarters = ___ eighths", "Fractions", "last week"),
         W(f'Complete.{big(f"1 kg = {BOX} g")}', "1,000 g", "1 kg = ___ g", "Measurement", "last month"),
         W(f'Count the right angles.{vis(RECT)}{fr(f"{BOX} right angles")}', "4 right angles", "How many right angles does a rectangle have?",
           "Shapes", "last term"),
@@ -32,7 +32,7 @@ L = dict(
     prereq=[
         dict(q=eqs("34 × 3 = []", fs=34, bw=70, bh=50, split=False), a="102", slide="34 × 3 = ___"),
         dict(q=vis(eq(["7", "×", "6", "=", None], fs=34, bw=70, bh=50)), a="42", slide="7 × 6 = ___"),
-        dict(q=eqs("10 tens = [] hundred", fs=30, bw=60, bh=46), a="1", slide="10 tens = ___ hundred"),
+        dict(q=f'Complete.{big(f"10 tens = {BOX} hundred")}', a="1", slide="10 tens = ___ hundred"),
     ],
     intro=dict(
         vocab=[("exchange", "swap 10 ones for 1 ten, or 10 tens for 1 hundred"), ("column method", "line up ones under ones; start with the ones"),
@@ -62,7 +62,7 @@ L = dict(
         dict(prompt="Moe works out 152 × 5 = 550. Is Moe correct?", svg=colwork(152, 5, 550, {1: 1, 2: 2}),
              work=choices(["Yes", "No"]) + fr(f"152 × 5 = {BOX}"), a="No. Moe did not add the exchanges. 152 × 5 = 760.",
              notes="ASK: 'Moe wrote the small 1 and 2. Did Moe add them?' (No.) Tens: 25 + 1 = 26: write 6, exchange 2. Hundreds: 5 + 2 = 7. 760."),
-        dict(prompt="Estimate 247 × 4. Then work it out.", work=fr(f"Estimate: 250 × 4 = {BOX}") + big("247 × 4 ="), calc=False,
+        dict(prompt="Estimate 247 × 4. Then work it out.", work=fr(f"Estimate: 250 × 4 = {BOX}") + fr(f"247 × 4 = {BOX}"), calc=False,
              a="Estimate 1,000. 247 × 4 = 988.",
              notes="SAY: '247 is close to 250. 250 × 4 = 1,000.' Then the column method: 28 ones (8, exchange 2), 16 + 2 = 18 tens (8, exchange 1), 8 + 1 = 9. "
                    "988 is close to 1,000: sensible."),
@@ -82,7 +82,7 @@ L = dict(
     ],
     exit=[
         dict(prompt="", work=big("214 × 4 ="), calc=True, a="856"),
-        dict(prompt="Estimate 198 × 3. Then work it out.", work=fr(f"Estimate: 200 × 3 = {BOX}") + big("198 × 3 ="), calc=False,
+        dict(prompt="Estimate 198 × 3. Then work it out.", work=fr(f"Estimate: 200 × 3 = {BOX}") + fr(f"198 × 3 = {BOX}"), calc=False,
              a="Estimate 600. 198 × 3 = 594."),
     ],
 )
@@ -128,7 +128,7 @@ COL = lambda a, b: {"k": "column", "op": "×", "a": a, "b": b, "mode": "steps"}
 PV = lambda n: {"k": "pvchart", "digits": n}
 MC = lambda c, r: {"k": "multchart", "col": c, "row": r}
 
-finish(L, {
+_NOTES = {
     "prereq": [
         N("In this problem we work out 34 × 3.", "Last step: multiply the ones, then the tens. 12 ones: exchange 1 ten. 9 + 1 = 10 tens = 100. 102.",
           ["Ones: 4 × 3 = 12. Write 2, exchange 1 ten.", "Tens: 3 × 3 = 9, add 1: 10 tens.", "Write 102."],
@@ -216,4 +216,99 @@ finish(L, {
           ["Round 198 to 200.", "200 × 3 = 600.", "Column method: 594."], "Point to “estimate”.", "No adult prompting.",
           "No estimate. Response: note it; practice rounding first tomorrow.", tools=[COL(198, 3)], reveals="Estimates to check."),
     ],
-})
+}
+
+# Visual / concrete support card for every problem (27 Nov), in the order of the lists above.
+SP = lambda c, v, say, ideas, tools: dict(concrete=c, visual=v, say=say, ideas=ideas, tools=tools)
+EG = lambda g, e: {"k": "equalgroups", "groups": g, "each": e}
+AM = lambda a, b: {"k": "barmodel", "mode": "equal", "groups": b, "each": a, "total": "?", "answer": a * b}
+
+
+def _pv(n, k):
+    h, t, o = n // 100, n // 10 % 10, n % 10
+    parts = [f"{h} hundreds" if h else "", f"{t} tens" if t else "", f"{o} ones" if o else ""]
+    return f"Make {n} with " + ", ".join(x for x in parts if x) + f", {k} times."
+
+
+def CS(n, k, say, ideas, extra=()):
+    """support card for n × k with counters and a part-by-part picture."""
+    h, t, o = n // 100, n // 10 % 10, n % 10
+    return SP([_pv(n, k), "Put the ones together. 10 or more? Exchange 10 ones for 1 ten.", "Do the same with the tens, then the hundreds.", f"Read the total: {n * k:,}."],
+              [f"Draw a bar split into {h * 100}, {t * 10} and {o}.", f"Multiply each part by {k}: {h * 100 * k}, {t * 10 * k} and {o * k}.", f"Add: {n * k:,}."],
+              say, ideas, [PV(n), AM(n, k), *extra])
+
+
+_SUP = {
+    "prereq": [
+        SP(["Make 34 with 3 tens and 4 ones, 3 times.", "12 ones: exchange 10 ones for 1 ten.", "10 tens: exchange for 1 hundred. Read 102."], ["Split 34 into 30 and 4.", "30 × 3 = 90, 4 × 3 = 12.", "90 + 12 = 102."],
+           "“34 × 3 is 3 groups of 34.”", "Do 4 × 3 first, then 30 × 3.", [PV(34), AM(34, 3)]),
+        SP(["Make 7 groups of 6 counters.", "Count in 6s: 6, 12 ... 42."], ["Draw 7 rows of 6 dots.", "Ring 5 rows: 30. Add 2 rows: 12."],
+           "“7 × 6 is 7 groups of 6.”", "Use 5 × 6 = 30, then 2 more 6s.", [EG(7, 6), MC(7, 6)]),
+        SP(["Count 10 ten rods.", "Lay them on a hundred flat: they match.", "Swap them for 1 flat."], ["Draw 10 rods side by side.", "Draw a square around them: 1 hundred."],
+           "“10 tens make 1 hundred.”", "Count in tens to 100.", [{"k": "bundles", "tens": 10, "ones": 0}]),
+    ],
+    "ido": [
+        CS(243, 4, "“4 groups of 243. Ones first, then tens, then hundreds.”", "Do 243 × 2 first, then double."),
+        CS(251, 3, "“15 tens: exchange 10 tens for 1 hundred.”", "Point to the counters, then the same place in the column.", [COL(251, 3)]),
+        SP(["Make 150 with 1 hundred and 5 tens, 3 times.", "15 tens: exchange 10 tens for 1 hundred.", "Count: 4 hundreds and 5 tens: 450."], ["Split 150 into 100 and 50.", "100 × 3 = 300, 50 × 3 = 150.", "300 + 150 = 450."],
+           "“No ones: write 0 to hold the place.”", "Do 15 × 3 = 45 first, then 15 tens × 3 = 45 tens.", [PV(150), AM(150, 3)]),
+    ],
+    "wedo": [
+        CS(213, 3, "“No place reaches 10, so no exchange.”", "Say each place with a partner."),
+        CS(216, 4, "“24 ones: write 4, exchange 2 tens.”", "Do 16 × 4 first.", [COL(216, 4)]),
+        SP(["Make 152 with counters, 5 times.", "10 ones: exchange for 1 ten. 26 tens: exchange 20 tens for 2 hundreds.", "Count: 7 hundreds, 6 tens: 760."], ["Split 152 into 100, 50 and 2.", "× 5: 500, 250 and 10.", "Add: 760."],
+           "“Moe wrote the exchanges but did not add them.”", "Circle each small digit and add it.", [COL(152, 5), AM(152, 5)]),
+        SP(["Make 250 with counters, 4 times: 1,000.", "Take 3 ones away from each group: 12 less.", "1,000 − 12 = 988."], ["Draw a number line: 250, 500, 750, 1,000.", "Mark 988 near 1,000."],
+           "“247 is close to 250, so the answer is close to 1,000.”", "Count in 250s first.", [COL(247, 4), AM(247, 4)]),
+    ],
+    "youdo": [
+        CS(312, 3, "“No exchange: each place times 3.”", "Say each place aloud."),
+        CS(122, 4, "“Each place times 4. No place reaches 10.”", "Do 22 × 4 first.", [COL(122, 4)]),
+        CS(106, 5, "“30 ones: write 0, exchange 3 tens. 0 tens × 5 is 0, add the 3.”", "Do 6 × 5 first.", [COL(106, 5)]),
+        CS(163, 5, "“2 exchanges: ones to tens, tens to hundreds.”", "Do 63 × 5 first.", [COL(163, 5)]),
+        SP(["Make 301 with counters, 3 times.", "There are no tens. 0 tens × 3 = 0 tens.", "Count: 903."], ["Split 301 into 300 and 1.", "300 × 3 = 900, 1 × 3 = 3.", "900 + 3 = 903."],
+           "“Zero times a number is zero. The 0 stays.”", "Show the empty tens column.", [PV(301), AM(301, 3)]),
+        SP(["Make 245 with counters, 5 times.", "Exchange the ones, then the tens, then the hundreds.", "Count: 1,225."], ["Split 245 into 200, 40 and 5.", "× 5: 1,000, 200 and 25.", "Add: 1,225."],
+           "“200 × 5 is already 1,000. 5 × 5 ends in 5.”", "Check Ron first, then Teddy.", [PV(245), AM(245, 5)]),
+        SP(["Make 156 with counters, 3 times.", "Exchange the ones, then the tens.", "Count: 468."], ["Draw 3 bars of 156 km.", "Split 156 into 100, 50, 6. × 3: 300, 150, 18.", "Add: 468 km."],
+           "“3 days of 156 km: 3 groups of 156.”", "Act it out: 1 step for each day.", [AM(156, 3), PV(156)]),
+        SP(["Make 112 with counters, 7 times.", "14 ones: exchange 1 ten.", "Count: 784."], ["Draw 7 bars of 112.", "Split 112 into 100, 10, 2. × 7: 700, 70, 14.", "Add: 784."],
+           "“7 grades of 112: 7 groups of 112.”", "Do 112 × 2 first, then more groups.", [AM(112, 7), PV(112)]),
+    ],
+    "exit": [
+        CS(214, 4, "“16 ones: exchange 1 ten.”", "Exit ticket: support only after the student tries alone."),
+        SP(["Make 200 with counters, 3 times: 600.", "Take 2 away from each group: 6 less.", "600 − 6 = 594."], ["Draw a number line from 590 to 600.", "Mark 594 near 600."],
+           "“198 is close to 200, so the answer is close to 600.”", "Exit ticket: support only after the student tries alone.", [COL(198, 3)]),
+    ],
+}
+for _sec, _ss in _SUP.items():
+    assert len(_ss) == len(_NOTES[_sec]), _sec
+    for _n, _s in zip(_NOTES[_sec], _ss):
+        _n["support"] = _s
+finish(L, _NOTES)
+
+# Warm-up teacher wording, tools and support for each of the 4 boxes (27 Nov).
+L["warm4_guides"] = [
+    gd(intro="In this box we subtract.", steps=["Write 305 − 128 in columns.", "Ones: 5 − 8? No tens: exchange 1 hundred for 10 tens.", "Exchange 1 ten for 10 ones: 15 − 8 = 7.", "Tens: 9 − 2 = 7. Hundreds: 2 − 1 = 1: 177."],
+       point="When a place has 0, exchange from the next place first.", ell="Frame: “305 − 128 = ___.”", tier2="Give base 10 blocks to make 305.",
+       watch="Writing 223 (8 − 5 in the ones). Response: “Top number first: 5 − 8. Exchange.”", tools=[{"k": "column", "op": "-", "a": 305, "b": 128}, PV(305)],
+       support=SP(["Make 305 with 3 hundreds and 5 ones.", "Exchange 1 hundred for 10 tens, then 1 ten for 10 ones.", "Take away 1 hundred, 2 tens, 8 ones: 177."],
+                  ["Draw a number line from 128 to 305.", "Count on: +2 to 130, +170 to 300, +5 to 305: 177."], "“There are no tens, so we exchange a hundred first.”",
+                  "Count on from 128 instead.", [{"k": "column", "op": "-", "a": 305, "b": 128}])),
+    gd(intro="In this box we find an equal fraction.", steps=["Show 3 quarters on a fraction bar.", "Split each quarter into 2 equal parts.", "Count the eighths: 6."],
+       point="1 quarter is the same as 2 eighths, so 3 quarters is 6 eighths.", ell="Frame: “3 quarters = ___ eighths.”", tier2="Give fraction strips for quarters and eighths.",
+       watch="Writing 3 or 7. Response: “Line up the strips. How many eighths match 3 quarters?”", tools=[{"k": "fractionstrips"}, {"k": "fractionbar", "den": 8, "shaded": 6}],
+       support=SP(["Lay a quarters strip and an eighths strip one above the other.", "Cover 3 quarters.", "Count the eighths under them: 6."], ["Draw a bar in 4 parts. Shade 3.", "Draw a line through each part: 8 parts. Count the shaded parts."],
+                  "“Each quarter is 2 eighths.”", "Start with 1 quarter = 2 eighths.", [{"k": "fractionbar", "den": 4, "shaded": 3}])),
+    gd(intro="In this box we change kilograms to grams.", steps=["1 kilogram is 1,000 grams.", "Write 1,000."],
+       point="Kilo means 1,000: 1 kg = 1,000 g.", ell="Frame: “1 kg = ___ g.”", tier2="Hold a 1 kg bag.",
+       watch="Writing 100. Response: “Kilo means 1,000.”", tools=[{"k": "convert", "pair": "kg-g", "rows": [1, 2, 3]}, {"k": "scale", "mode": "dial", "value": 1000, "max": 1000, "step": 100, "unit": "g"}],
+       support=SP(["Hold a 1 kg bag of rice.", "Put it on a scale in grams: 1,000 g."], ["Draw a scale from 0 to 1,000 g.", "Mark 1 kg at 1,000 g."],
+                  "“Kilo means 1,000.”", "Compare with 1 m = 100 cm: kilo is bigger.", [{"k": "convert", "pair": "kg-g", "rows": [1, 2, 3]}])),
+    gd(intro="In this box we count right angles.", steps=["Find each corner of the rectangle.", "Each corner is a square corner.", "Count: 4."],
+       point="A right angle is a square corner. A rectangle has 4.", ell="Frame: “A rectangle has ___ right angles.”", tier2="Give a paper square corner to test each corner.",
+       watch="Writing 2 or 0. Response: “Test every corner.”", tools=[{"k": "shapes2d", "shape": "rectangle", "show": ["angles"]}, {"k": "angle", "deg": 90}],
+       support=SP(["Fold a paper to make a square corner.", "Put it in each corner of the rectangle.", "Count the corners that match: 4."], ["Draw a small square in each corner.", "Count them."],
+                  "“A square corner is a right angle.”", "Find right angles in the room: a door, a book.", [{"k": "shapes2d", "shape": "rectangle", "show": ["angles"]}])),
+]
+for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g

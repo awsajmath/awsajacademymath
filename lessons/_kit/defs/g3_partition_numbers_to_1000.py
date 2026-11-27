@@ -224,8 +224,8 @@ PV = lambda n: {"k": "pvchart", "digits": n}
 PWT = lambda w, parts: {"k": "partwhole", "whole": w, "parts": parts}
 upgrade(L, warm4=[
     W(big("63 − 28 ="), "35", "63 − 28 = ___", "Add and subtract", "fluency", calc=True),
-    W(f'Subtract the fractions.{big(f"7/8 − 3/8 = {BOX}")}', "4/8", "7/8 − 3/8 = ___", "Fractions", "last week"),
-    W(f'Write the total.{vis(money_svg([1], [25], grade="Grade 3"))}{fr(f"QR {BOX} and {BOX} dh")}', "QR 1 and 25 dh", "A QR 1 note and a 25 dh coin. Total = QR ___ and ___ dh",
+    W(f'Find half of 16.{big(f"Half of 16 = {BOX}")}', "8", "Half of 16 = ___", "Fractions", "last week"),
+    W(f'Write the total.{vis(money_svg([1], [25], grade="Grade 2"))}{fr(f"QR {BOX} and {BOX} dh")}', "QR 1 and 25 dh", "A QR 1 note and a 25 dh coin. Total = QR ___ and ___ dh",
       "Money", "last month"),
     W(f'Circle the longer length.{choices(["45 cm", "1 m"])}', "1 m", "Circle the longer length: 45 cm or 1 m.", "Measurement", "last term"),
 ], student_intro="In this lesson we will partition 3-digit numbers into hundreds, tens and ones.",
@@ -266,3 +266,77 @@ upgrade(L, warm4=[
         dict(intro="In this problem we partition 250 and 405 into 2 parts.", steps=["250 = 200 + 50.", "405 = 400 + 5."], tools=[PV(250), PV(405)]),
     ],
 })
+
+
+# ---------- 26 Nov: visual / concrete support card on every problem, warm-up guides with tools ----------
+from lessons import _gd as _gd0  # noqa: E402
+S = lambda concrete, visual, say, ideas, tools: dict(concrete=concrete, visual=visual, say=say, ideas=ideas, tools=tools)
+
+
+def SP(n, h, t, o, extra=None):
+    """support card: partition n with base 10 (h hundreds, t tens, o ones)."""
+    parts = " + ".join(str(v) for v in (h * 100, t * 10, o) if v)
+    return S([f"Build {n} with base 10: {h} flats, {t} rods, {o} cubes.", "Put the flats, the rods and the cubes in 3 groups.", f"Say: {h} hundreds, {t} tens, {o} ones."] + ([extra] if extra else []),
+             [f"Write {n} in a place value chart.", "Draw an arrow down from each digit. Write its value.", f"{n} = {parts}"],
+             "“Each digit is worth its place: the hundreds digit is hundreds, not ones.”", "Use arrow cards: put the cards on top of each other to make the number.",
+             [PV(n), PWT(n, [v for v in (h * 100, t * 10, o) if v])])
+
+
+_SUP = {
+    "prereq": [
+        S(["Build 47 with 4 rods and 7 cubes.", "Move the 4 rods away: 40. The cubes left: 7."], ["Draw 4 tens and 7 ones.", "Ring the tens: 40. Ring the ones: 7."],
+          "“47 is 40 and 7.”", "Use arrow cards 40 and 7.", [PWT(47, [40, 7])]),
+        S(["Build 93 with 9 rods and 3 cubes.", "Put the 9 rods in one circle: 90. The cubes in the other: 3."], ["Draw the part-whole model. Write 90 and 3."],
+          "“The whole is 93. 90 and 3 make 93.”", "Count on from 90 to 93.", [PWT(93, [90, "?"])]),
+        S(["Build 38 with 3 rods and 8 cubes.", "Count the rods in tens: 10, 20, 30."], ["Write 38 in a T O chart.", "The 3 is under T: 3 tens = 30."],
+          "“The 3 is in the tens place. It is worth 30.”", "Ask: “Is it 3 cubes or 3 rods?”", [PV(38)]),
+    ],
+    "ido": [SP(259, 2, 5, 9), SP(182, 1, 8, 2), SP(609, 6, 0, 9, "There are no rods: the tens place is 0.")],
+    "wedo": [SP(425, 4, 2, 5, "Sort the counters into 3 piles first: 100s, 10s, 1s."), SP(735, 7, 3, 5), SP(631, 6, 3, 1), SP(283, 2, 8, 3)],
+    "youdo": [
+        SP(364, 3, 6, 4), SP(491, 4, 9, 1), SP(216, 2, 1, 6, "Read the number on each counter: 100, 10 or 1."),
+        S(["Build 328, 249 and 804 with base 10.", "Cover the parts that are written. What is left?"], ["Write each number in a place value chart.", "Find the place that is missing."],
+          "“The missing part is the place that is not written yet.”", "804 has no tens: only 2 parts.", [PV(328), PV(249), PV(804)]),
+        SP(507, 5, 0, 7, "There are no rods: put a 0 card in the tens."),
+        S(["Build 435 with base 10: 4 flats, 3 rods, 5 cubes.", "Build Tiny's 4 + 3 + 5 with cubes: only 12."], ["Write 435 in a place value chart.", "Write the value of each digit: 400, 30, 5."],
+          "“Tiny wrote the digits, not their values. 4 + 3 + 5 is 12, not 435.”", "Ask: “Is the 4 worth 4 or 400?”", [PV(435), PWT(435, [400, 30, 5])]),
+        S(["Put the 3 cards on a place value chart.", "Put 6 or 8 in the hundreds: then the number is greater than 500.", "Build it with base 10 and partition it."],
+          ["Write the number in the chart.", "Write each digit's value."], "“Greater than 500: the hundreds digit must be 6 or 8.”", "Make 638 first, then try another.", [PV(638), PWT(638, [600, 30, 8])]),
+        S(["Build each part with base 10: 900 and 40.", "Put the parts on a chart: hundreds, then tens, then ones.", "Read the number."],
+          ["Write each part under its place in a chart.", "Write 0 in an empty place: 705."], "“The parts can be in any order. The hundreds go first in the number.”",
+          "Do 900 + 40 first.", [PV(940), PV(705), PV(263)]),
+    ],
+    "exit": [
+        S(["Build 486 with base 10."], ["Write 486 in a place value chart."], "“Each digit is worth its place.”", "Exit ticket: support only after the student tries alone.", [PV(486)]),
+        S(["Build 250 and 405 with base 10."], ["Write each number in a place value chart."], "“A 0 means no tens or no ones.”", "Exit ticket: support only after the student tries alone.", [PV(250), PV(405)]),
+    ],
+}
+for _sec, _ss in _SUP.items():
+    assert len(_ss) == len(L[_sec]), _sec
+    for _p, _s in zip(L[_sec], _ss):
+        _p["guide"] = _p["guide"] + _gd0(support=_s)
+
+L["warm4_guides"] = [
+    _gd0(intro="In this box we subtract 28 from 63.", steps=["Ones: 3 − 8? Exchange 1 ten for 10 ones.", "13 − 8 = 5.", "5 tens − 2 tens = 3 tens.", "Write 35."],
+         point="We exchange 1 ten for 10 ones when there are not enough ones.", ell="Frame: “63 − 28 = ___.”", tier2="Give base 10 blocks to make 63.",
+         watch="Writing 45 (8 − 3). Response: “Top number first: 3 − 8. Exchange.”",
+         tools=[{"k": "column", "op": "-", "a": 63, "b": 28}, {"k": "numberline", "from": 30, "to": 65, "step": 5, "marks": [63], "jumps": [[63, 43, "−20"], [43, 35, "−8"]]}],
+         support=S(["Make 63 with 6 rods and 3 cubes.", "Exchange 1 rod for 10 cubes.", "Take away 2 rods and 8 cubes: 35."], ["Jump back 20 from 63, then 8."],
+                   "“Not enough ones: exchange a ten.”", "Do 63 − 20 first.", [{"k": "bundles", "tens": 6, "ones": 3}])),
+    _gd0(intro="In this box we find half of 16.", steps=["Half means 2 equal groups.", "Share 16 into 2 groups.", "Write 8."], point="Half of 16 is one of 2 equal parts: 8 + 8 = 16.",
+         ell="Frame: “Half of 16 is ___.”", tier2="Give 16 counters.", watch="Writing 32 (double). Response: “Half is smaller.”",
+         tools=[{"k": "barmodel", "mode": "share", "total": 16, "groups": 2, "each": "?", "answer": 8}],
+         support=S(["Share 16 counters into 2 groups, 1 at a time.", "Count 1 group: 8."], ["Draw a bar of 16 split into 2 equal parts."], "“Half means 2 equal parts.”",
+                   "Double 8 to check.", [{"k": "counters", "n": 16, "rows": 8}])),
+    _gd0(intro="In this box we find a money total.", steps=["The note is QR 1.", "The coin is 25 dh.", "Write QR 1 and 25 dh."],
+         point="Count riyals and dirhams apart: 100 dh make QR 1.", ell="Frame: “It is QR ___ and ___ dh.”", tier2="Give a play QR 1 note and a 25 dh coin.",
+         watch="Writing QR 26. Response: “The note is riyals; the coin is dirhams.”", tools=[{"k": "coins", "bills": [1], "coins": [25], "grade": "Grade 2"}],
+         support=S(["Hold the QR 1 note and the 25 dh coin.", "Say: 1 riyal and 25 dirhams."], ["Draw the note and the coin. Write QR 1 under the note and 25 dh under the coin."],
+                   "“Riyals and dirhams are counted apart.”", "Swap the note for 100 dh coins to see QR 1 = 100 dh.", [{"k": "coins", "bills": [1], "coins": [25], "grade": "Grade 2"}])),
+    _gd0(intro="In this box we compare 45 cm and 1 m.", steps=["1 m is 100 cm.", "Compare 45 cm and 100 cm.", "Circle 1 m."], point="To compare lengths, use the same unit: 1 m = 100 cm.",
+         ell="Frame: “1 m is longer than 45 cm.”", tier2="Give a meter stick.", watch="Circling 45 cm (45 is more than 1). Response: “1 m is 100 cm.”",
+         tools=[{"k": "ruler", "unit": "cm", "length": 30}, {"k": "compare", "a": 45, "b": 100}],
+         support=S(["Hold a meter stick next to a 45 cm strip.", "Which is longer? The meter stick."], ["Draw a bar of 100 cm and a bar of 45 cm."], "“1 m is 100 cm. 100 is greater than 45.”",
+                   "Measure your arm in cm first.", [{"k": "compare", "a": 45, "b": 100}])),
+]
+for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g

@@ -40,7 +40,7 @@ DIFF = big("{B} − {B} = {B}")
 
 WARM4 = [
     calc("6 × 4 =", "24", "Multiply facts", "fluency"),
-    calc("35 ÷ 5 =", "7", "Divide facts", "last week"),
+    Wm(big("Round 47 to the nearest 10.") + big("{B}"), "50", "Round 47 to the nearest 10.", "Rounding", "last week"),
     Wm(big(f"Find {sf(1, 4)} of 20.") + big("{B}"), "5", "Find 1 fourth of 20.", "Fractions", "last month"),
     calc("342 + 157 =", "499", "Add", "last term"),
 ]
@@ -75,12 +75,12 @@ L = dict(
              a="About 10 cm: between 8 cm (day 4) and 12 cm (day 6)."),
         dict(prompt="Tiny says: “The plant is 3 cm on day 2.” Is Tiny right? Explain why.", svg=G(plant()),
              work=yes_no() + lines(1), a="No. The scale goes up in 2s. Day 2 is 4 cm."),
-        dict(prompt="Which day was the plant 12 cm? Circle it.", svg=None, work=mc(["day 4", "day 5", "day 6", "day 7"]), a="c) day 6"),
+        dict(prompt="Which day was the plant 12 cm? Circle it.", svg=G(plant()), work=mc(["day 4", "day 5", "day 6", "day 7"]), a="c) day 6"),
     ],
     youdo=[
         dict(stars=1, prompt="Find the temperature at 11 o'clock.", svg=G(temp()), work=big("{B} °C"), a="30 °C"),
         dict(stars=1, prompt="Find the height of the plant on day 3.", svg=G(plant()), work=big("{B} cm"), a="6 cm"),
-        dict(stars=1, prompt="When was it hottest? Circle it.", svg=None, work=mc(["8 o'clock", "10 o'clock", "12 o'clock"]), a="c) 12 o'clock (35 °C)"),
+        dict(stars=1, prompt="When was it hottest? Circle it.", svg=G(temp()), work=mc(["8 o'clock", "10 o'clock", "12 o'clock"]), a="c) 12 o'clock (35 °C)"),
         dict(stars=2, prompt="How much did the plant grow from day 1 to day 7?", svg=G(plant()), work=DIFF, a="14 − 2 = 12 cm"),
         dict(stars=2, wide=True, prompt="Look at the tree graph. Circle True or False for each one.", svg=G(tree(w=620, h=340), 4.5),
              work=tf_rows("The tree is 13 m in year 3.", "The tree gets taller every year.", "In year 4 the tree is 7 m."), a="True. False. True."),
@@ -92,12 +92,12 @@ L = dict(
            work=fr("{B} °C warmer") + fr("Now it is {B} °C."), a="35 − 20 = 15 °C warmer. 35 − 5 = 30 °C."),
     ],
     exit=[
-        dict(wide=True, prompt="Find the height of the tree in year 2.", svg=G(tree(w=620, h=320), 4.5), work=big("{B} m"), a="11 m"),
-        dict(wide=True, prompt="In which year was the tree 7 m?", work=big("year {B}"), a="year 4"),
+        dict(prompt="Find the height of the tree in year 2.", svg=G(tree()), work=big("{B} m"), a="11 m"),
+        dict(prompt="In which year was the tree 7 m?", svg=G(tree()), work=big("year {B}"), a="year 4"),
     ],
 )
 L["student_intro"] = "In this lesson we will read values and times from line graphs."
-finish_warm(L, WARM4, "Multiplication chart for box 1; tenths counters for box 2; 20 counters in 4 groups for box 3; a place value chart for box 4.")
+finish_warm(L, WARM4, "Multiplication chart for box 1; a number line 40 to 50 for box 2; 20 counters in 4 groups for box 3; a place value chart for box 4.")
 
 L["guide_src"] = "Guide D · WRM Y4 · Summer · Block 5 · Step 3 · Interpret line graphs"
 L["guide_url"] = "https://drive.google.com/file/d/1iYqMCWO1B6Eun5jo6dL-9fswHIr6FAYq/view"
@@ -106,7 +106,7 @@ L["guide"] = guide(
     dnm="name both axes and the scale first. A value: up from the time to the line, then across. A time: across from the value to the line, then down. Between 2 points we can only estimate.",
     model="The line graph with an L-shaped trace (a ruler or a finger): from the axis to the line to the other axis.",
     avoid="Reading the scale in 1s when it goes up in 2s, 5s or 10s. Saying a value between points cannot be found (estimate it).",
-    strands=["multiply facts (fluency)", "divide facts (last week)", "fractions (last month)", "add (last term)"],
+    strands=["multiply facts (fluency)", "rounding (last week)", "fractions (last month)", "add (last term)"],
     checks=["Count in 5s.", "A scale in 2s: 0, 2, 4, 6, 8.", "35 − 20 = 15."],
     gate="if students cannot say which axis is time and which is the amount, compare a bar graph and a line graph and label both axes first (TA pre-teach).",
     vocab=[("axis", "the number line across or up the side of a graph"), ("scale", "the numbers along the side"), ("estimate", "a careful guess")],
@@ -134,7 +134,7 @@ L["learn_guide"] = gd(intro="In this part we learn 3 words: axis, scale and esti
                       tier2="Give a ruler. Put it up from 10 o'clock to the line, then turn it across to the scale. Read the number.",
                       watch="Reading across first from a time. Response: “From a time: go up to the line first.”")
 
-attach(L, {
+_NOTES = {
     "prereq": [
         N("In this problem we count in 5s.", "Equal jumps of 5: 10 + 5 = 15. A graph scale counts like this.", ["Say the count.", "Add 5 each time."],
           "Frame: “5, 10, 15, 20.”", "Jump on a number line.", "Writing 11. Response: “Each jump is 5.”", tools=[NL(0, 25, 5)]),
@@ -192,7 +192,97 @@ attach(L, {
         N("In this problem we find a time.", "Across from 7 m, then down: year 4.", ["Across, then down."], "Read it aloud.", "Allow a ruler.",
           "Reading the value axis. Note it for tomorrow.", reveals="Reads a time."),
     ],
-})
+}
+
+# 26 Nov: tools pre-loaded with each graph's values (a data table of the graph) and a visual / concrete support card.
+S = lambda concrete, visual, say, ideas, tools: dict(concrete=concrete, visual=visual, say=say, ideas=ideas, tools=tools)
+TT = {"k": "datatable", "title": "Temperature", "cols": ["8", "9", "10", "11", "12", "1"], "rows": ["°C"], "data": [TEMP], "corner": "time (o'clock)"}
+PT = {"k": "datatable", "title": "Plant height", "cols": DAY, "rows": ["cm"], "data": [["?" if v is None else v for v in PLANT]], "answers": [[10 if v is None else v for v in PLANT]], "corner": "day"}
+YT = {"k": "datatable", "title": "Tree height", "cols": YR, "rows": ["m"], "data": [TREE], "corner": "year"}
+for _sec, _ts in {"ido": [TT, TT], "wedo": [TT, PT, PT, PT], "youdo": [TT, PT, TT, PT, YT, TT, YT, TT], "exit": [YT, YT]}.items():
+    for _n, _t in zip(_NOTES[_sec], _ts):
+        _n["tools"] = [_t] + [x for x in _n.get("tools", []) if x != _t]
+TRACE = ["Put a ruler up from the time to the line.", "Turn the ruler across to the scale.", "Read the number."]
+TRACE_T = ["Put a ruler across from the number to the line.", "Turn the ruler down to the time axis.", "Read the time."]
+_SUP = {
+    "prereq": [
+        S(["Show 5 fingers, then 5 more: 10. 5 more: 15."], ["Draw a number line 0 to 25 with jumps of 5.", "Write the missing number under the jump."],
+          "“Each jump is 5. 10 + 5 = 15.”", "Count in 5s on a hundred square.", [NL(0, 25, 5)]),
+        S(["Put counters in pairs: 2, 4, 6, 8."], ["Draw a scale with lines at 0, 2, 4, 6, 8.", "Write the missing number."],
+          "“The scale goes up in 2s. 4 + 2 = 6.”", "Count in 2s on fingers.", [NL(0, 10, 2)]),
+        S(["Make 35 with 3 ten rods and 5 ones.", "Take away 2 ten rods. Count: 15."], ["Draw a number line.", "Jump back 10 and 10 from 35: 25, 15."],
+          "“35 − 20: take away 2 tens.”", "Do 3 tens − 2 tens first.", [NL(10, 40, 5), {"k": "bundles", "tens": 3, "ones": 5}]),
+    ],
+    "ido": [
+        S(TRACE + ["10 o'clock: the line is halfway between 20 and 30: 25 °C."], ["Draw an L from 10 o'clock up to the line and across.", "Write 25 where the L meets the scale."],
+          "“From a time, go up to the line, then across.”", "Cover the other times with sticky notes.", [TT]),
+        S(TRACE_T + ["35 °C meets the line at 12 o'clock."], ["Draw a backwards L from 35 across to the line and down.", "Ring the time: 12."],
+          "“From a value, go across to the line, then down.”", "Act it: hand flat across, then finger down.", [TT]),
+    ],
+    "wedo": [
+        S(["Make a tower of 35 cubes in tens (12 o'clock) and a tower of 20 (8 o'clock).", "Compare: the extra is 15."], ["Mark both readings on the graph.", "Draw 2 bars of 35 and 20 and shade the gap."],
+          "“How much warmer: subtract the 2 readings. 35 − 20 = 15.”", "Read each value first and write it on the graph.",
+          [TT, {"k": "barmodel", "mode": "compare", "bars": [{"label": "12 o'clock", "value": 35}, {"label": "8 o'clock", "value": 20}], "diff": "?", "answer": 15}]),
+        S(["Make cube towers for day 4 (8 cubes) and day 6 (12 cubes).", "Make a tower that is between them: 10 cubes."], ["Put a ruler from the day 4 dot to the day 6 dot.", "Go up from day 5 to the ruler, then across: about 10."],
+          "“No one measured day 5. Between 8 and 12 is about 10.”", "Ask: “Which number is halfway between 8 and 12?”", [PT, NL(8, 12, 1)]),
+        S(["Count the scale lines aloud: 0, 2, 4.", "Put a finger on day 2 and trace up and across."], ["Write the value of each line on the scale in pencil.", "Read day 2: 4 cm."],
+          "“Each line on the scale is 2 cm, not 1 cm. So day 2 is 4 cm.”", "Point to where 3 cm would be: between 2 and 4.", [PT, NL(0, 8, 1)]),
+        S(TRACE_T + ["12 cm meets the line at day 6."], ["Draw a line across from 12 cm.", "Ring the dot it touches. Go down: day 6."],
+          "“From a value, go across, then down.”", "Cover the choices; find the day first, then circle it.", [PT]),
+    ],
+    "youdo": [
+        S(TRACE + ["11 o'clock: 30 °C."], ["Draw an L from 11 up and across.", "Write 30 on the scale."], "“Up, then across.”", "Use a ruler, not a finger, for accuracy.", [TT]),
+        S(TRACE + ["Day 3: 6 cm."], ["Write 2, 4, 6 next to the scale lines.", "Draw an L from day 3."], "“The scale goes up in 2s.”", "Count the scale lines in 2s first.", [PT]),
+        S(["Put a counter on the highest dot of the line.", "Slide it down to the time axis: 12 o'clock."], ["Ring the highest point.", "Draw a line down to the time."],
+          "“Hottest is the highest point on the line.”", "Compare 2 dots at a time: which is higher?", [TT]),
+        S(["Make a tower of 2 cubes (day 1) and 14 cubes (day 7).", "Count the extra cubes: 12."], ["Mark day 1 and day 7 on the graph.", "Subtract: 14 − 2."],
+          "“How much it grew is the difference: subtract the 2 readings.”", "Read each day first and write it on the graph.",
+          [PT, {"k": "barmodel", "mode": "compare", "bars": [{"label": "day 7", "value": 14}, {"label": "day 1", "value": 2}], "diff": "?", "answer": 12}]),
+        S(["Read each sentence. Put a ruler on the graph to check it.", "Write T or F next to it."], ["Write the height on each dot: 9, 11, 13, 7, 9, 11.", "Check each sentence with the numbers."],
+          "“Read the graph, then decide. Year 3 to year 4 goes down, so not taller every year.”", "Do 1 sentence at a time; cover the others.", [YT]),
+        S(["Lay a ruler across from 25 °C.", "Move along: it touches the line at 9 and at 10."], ["Draw a line across the graph at 25.", "Ring every point it touches."],
+          "“The line is flat from 9 to 10: the same temperature, 2 times.”", "Keep going across to the end of the graph.", [TT]),
+        S(["Make cube towers of 13 and 7.", "Which is shorter? By how many? 6."], ["Point to the line going down from year 3 to year 4.", "Write: down by 6 m."],
+          "“The line goes down: the tree got shorter. Think of a reason.”", "Ask: “What can make a tree shorter?”", [YT]),
+        S(["Make 35 with cubes. Take away 20: 15 left.", "From 35 take away 5: 30."], ["Draw a number line 20 to 35.", "Jump back 5 from 35 to 30."],
+          "“Step 1: the difference. Step 2: start at 35 and take 5.”", "Check: 1 o'clock on the graph is 30 °C.", [NL(20, 35, 5), TT]),
+    ],
+    "exit": [
+        S(TRACE, ["Draw an L from year 2."], "“Up, then across.”", "Exit ticket: support only after the student tries alone.", [YT]),
+        S(TRACE_T, ["Draw a line across from 7 m."], "“Across, then down.”", "Exit ticket: support only after the student tries alone.", [YT]),
+    ],
+}
+for _sec, _ss in _SUP.items():
+    assert len(_ss) == len(_NOTES[_sec]), _sec
+    for _n, _s in zip(_NOTES[_sec], _ss):
+        _n["support"] = _s
+attach(L, _NOTES)
+
+L["warm4_guides"] = [
+    gd(intro="In this box we multiply 6 by 4.", steps=["Read 6 × 4.", "6 groups of 4: count in 4s.", "Write 24."], point="6 × 4 is 6 equal groups of 4.",
+       ell="Frame: “6 × 4 = ___.”", tier2="Give a multiplication chart, 4s column.", watch="Writing 10 (6 + 4). Response: “6 groups of 4.”",
+       tools=[{"k": "multchart", "col": 4, "hit": [6, 4]}, {"k": "array", "rows": 6, "cols": 4, "showTotal": True}],
+       support=S(["Make 6 groups of 4 counters.", "Count in 4s: 4, 8 ... 24."], ["Draw 6 rows of 4 dots."], "“Double 3 × 4 = 12: 24.”", "Count in 4s on the chart.",
+                 [{"k": "equalgroups", "groups": 6, "each": 4, "total": "?", "answer": 24}])),
+    gd(intro="In this box we round 47 to the nearest 10.", steps=["47 is between 40 and 50.", "The ones digit is 7: 5 or more rounds up.", "Write 50."],
+       point="Round to the closer ten; 47 is 3 away from 50 and 7 away from 40.", ell="Frame: “47 rounds to ___.”", tier2="Give a number line 40 to 50.",
+       watch="Writing 40. Response: “Is 47 closer to 40 or 50?”", tools=[NL(40, 50, 1)],
+       support=S(["Walk a floor line from 40 to 50. Stand on 47.", "Which end is closer? 50."], ["Draw a line 40 to 50. Mark 45 halfway.", "47 is past halfway."],
+                 "“Past the halfway 45, we round up.”", "Round 43 first (40).", [{"k": "numberline", "from": 40, "to": 50, "step": 1, "labels": "all", "marks": [45, 47]}])),
+    gd(intro="In this box we find 1 fourth of 20.", steps=["1 fourth means 4 equal groups.", "Share 20 into 4 groups.", "1 group is 5."],
+       point="A fourth of an amount is 1 of 4 equal parts: 20 ÷ 4 = 5.", ell="Frame: “1 fourth of 20 is ___.”", tier2="Give 20 counters and 4 cups.",
+       watch="Writing 4 or 16. Response: “Share 20 into 4 equal groups. How many in 1 group?”",
+       tools=[{"k": "barmodel", "mode": "share", "total": 20, "groups": 4, "each": "?", "answer": 5}],
+       support=S(["Share 20 counters into 4 cups, 1 at a time.", "Count 1 cup: 5."], ["Draw a bar of 20 with 4 equal parts.", "Write 5 in each part."],
+                 "“A fourth is 1 of 4 equal parts.”", "Halve 20, then halve again.", [{"k": "counters", "n": 20, "rows": 5}])),
+    gd(intro="In this box we add 342 and 157.", steps=["Ones: 2 + 7 = 9.", "Tens: 4 + 5 = 9.", "Hundreds: 3 + 1 = 4.", "Write 499."],
+       point="Add each place from the ones; no place makes 10 here.", ell="Frame: “342 + 157 = ___.”", tier2="Give a place value chart.",
+       watch="Adding from the hundreds and losing a place. Response: “Start with the ones.”",
+       tools=[{"k": "column", "op": "+", "a": 342, "b": 157}, {"k": "pvchart", "digits": 342}],
+       support=S(["Make 342 and 157 with base 10 blocks.", "Join the ones, the tens, the hundreds."], ["Draw both numbers in an H T O chart.", "Add each column."],
+                 "“Ones join ones, tens join tens.”", "Add 42 + 57 first.", [{"k": "column", "op": "+", "a": 342, "b": 157}])),
+]
+for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g
 big_boxes(L)
 finish(L)
 unstack(L)

@@ -13,6 +13,7 @@ from defs._yb48 import (N, attach, finish_warm, guide, gd, big, fr, choices, TF,
                         poly, rect, regpoly, angles_row, svgw, _wh, _lab, FILL, BLUE_L)
 from defs._yb40 import place
 from defs._yb19 import col_sum
+from defs._yb54 import angle
 
 
 def lrow(pics, gap=40, fs=34, per=2):
@@ -66,6 +67,11 @@ def lhex(hide_right=True, fs=30, scale=26):
     return poly([(0, 0), (9, 0), (9, 4), (4, 4), (4, 10), (0, 10)], labs, scale=scale, fs=fs, right=True)
 
 
+def lhex2(fs=30, scale=26):
+    """L-shaped hexagon: top 8, right ? (3), inner 5, inner 6, bottom 3, left 9 (perimeter 34)."""
+    return poly([(0, 0), (8, 0), (8, 3), (3, 3), (3, 9), (0, 9)], [8, "? cm", 5, 6, 3, 9], scale=scale, fs=fs, right=True)
+
+
 def rhombus(side=None, s=4.6, fs=30):
     dx, dy = s * 0.5, s * math.sqrt(3) / 2
     return poly([(0, 0), (s, 0), (s + dx, dy), (dx, dy)], [side] + [None] * 3 if side else None, scale=34, fs=fs,
@@ -97,8 +103,9 @@ NL = lambda a, b, jumps: {"k": "numberline", "from": a, "to": b, "step": 1, "lab
 
 WARM4 = [
     calc("6 × 8 =", "48", "Multiplication", "fluency"),
-    Wm(wq("Find the perimeter.", rect(7, 3), "{B} cm"), "20 cm", "A rectangle is 7 cm by 3 cm. Find the perimeter.", "Perimeter", "last week"),
-    Wm(wq("Circle the right angle.", angles_row([50, 90, 130], R=80)), "B", "Which angle is a right angle: A, B or C?", "Angles", "last month"),
+    Wm(big("1 m = {B} cm"), "100", "1 m = ___ cm", "Length", "last week"),
+    Wm(wq("Is this a right angle?", angle(90, rot=20, L=120, arc=False, right_mark=False)) + choices(["Yes", "No"]), "Yes",
+       "Is this a right angle? Check with a right angle checker.", "Angles", "last month"),
     calc("356 + 248 =", "604", "Addition", "last term"),
 ]
 
@@ -152,19 +159,19 @@ L = dict(
              work=col_sum(47, 28) + fr("{S} + {S} = {B} cm"), a="47 + 28 = 75; 75 + 75 = 150 cm"),
         dict(stars=2, prompt="Tiny says: “This shape is regular. All its sides are equal.” True or false? Explain why.", svg=rhombus(side=5),
              work=TF + fr("because") + lines(1), a="False. The sides are equal, but the angles are not equal."),
-        dict(stars=3, prompt="The perimeter is 38 cm. Find the missing side.", svg=lhex(), work=fr("Missing side = {B} cm"),
-             a="38 − (9 + 5 + 6 + 4 + 10) = 38 − 34 = 4 cm", **MS),
+        dict(stars=3, prompt="The perimeter is 34 cm. Find the missing side.", svg=lhex2(), work=fr("Missing side = {B} cm"),
+             a="34 − (8 + 5 + 6 + 3 + 9) = 34 − 31 = 3 cm", **MS),
         dict(stars=3, prompt="A garden is a regular pentagon. Each side is 6 m. Amir has 40 m of fence. How much fence is left?",
              work=fr("Perimeter = {B} m") + fr("Left = {B} m"), a="6 × 5 = 30 m; 40 − 30 = 10 m", **MS),
     ],
     exit=[
-        dict(wide=True, prompt="Find the perimeter of the triangle.", svg=tri(6, 8, scale=22), work=P(), a="6 + 8 + 8 = 22 cm"),
-        dict(wide=True, prompt="A rectangle has a perimeter of 28 cm. The length is 9 cm. Find the width.", work=fr("Width = {B} cm"),
-             a="9 + 9 = 18; 28 − 18 = 10; 10 ÷ 2 = 5 cm", **MS),
+        dict(prompt="Find the perimeter of the triangle.", svg=tri(6, 8, scale=22), work=P(), a="6 + 8 + 8 = 22 cm"),
+        dict(prompt="A rectangle has a perimeter of 26 cm. The length is 8 cm. Find the width.", work=fr("Width = {B} cm"),
+             a="8 + 8 = 16; 26 − 16 = 10; 10 ÷ 2 = 5 cm"),
     ],
 )
 L["student_intro"] = "In this lesson we will find the perimeter of polygons. We add every side once. We find a missing side."
-finish_warm(L, WARM4, "Use arrays for 6 × 8; trace the rectangle and say each side; use a square corner of paper to test the angles; use base 10 blocks for 356 + 248.")
+finish_warm(L, WARM4, "Use arrays for 6 × 8; a meter stick for 1 m = 100 cm; a square corner of paper to test the angle; base 10 blocks for 356 + 248.")
 
 L["guide_src"] = "Guide D · WRM Y4 · Spring · Block 2 · Step 9 · Perimeter of polygons"
 L["guide_url"] = "https://drive.google.com/file/d/1SdWAySCqdzGjrBJ9uYtPj2h_NI55k-ul/view"
@@ -173,7 +180,7 @@ L["guide"] = guide(
     dnm="add every side once, from a start dot, going around. Regular needs equal sides AND equal angles (a rhombus is not regular).",
     model="A labeled-side diagram: dot a start, tick each side as you add it; equal-side marks pair equal sides; perimeter take away the known sides for a missing side.",
     avoid="A length × width formula; counting squares inside (that is area); thinking unlabeled sides are equal when the shape is not regular.",
-    strands=["multiplication (fluency)", "perimeter (last week)", "angles (last month)", "addition (last term)"],
+    strands=["multiplication (fluency)", "length (last week)", "angles (last month)", "addition (last term)"],
     checks=["6 + 7 + 4 = 17.", "40 − 37 = 3.", "Perimeter is the distance all the way around."],
     gate="if students cannot add a string of 3 or 4 lengths, stop and practice adding in pairs first (TA pre-teach). Every perimeter here is an addition.",
     vocab=[("perimeter", "the distance all the way around a shape"), ("regular polygon", "all sides equal and all angles equal"),
@@ -192,7 +199,7 @@ L["guide"] = guide(
     stuck="Give a shape with whole-number sides to trace with a finger; say each side; keep a running total on show.",
     indep="Check every student's first ★ problem within 2 minutes. Read each question aloud. Rulers and shape cards on the tables.",
     skip="Protect: add all the sides of regular and irregular shapes. Leave the ★★★ missing-side and fence problems until adding is secure.",
-    exits=["22 cm: adds all 3 sides of a triangle.", "5 cm: uses a known perimeter to find a missing side (28 − 18 = 10, 10 ÷ 2)."],
+    exits=["22 cm: adds all 3 sides of a triangle.", "5 cm: uses a known perimeter to find a missing side (26 − 16 = 10, 10 ÷ 2)."],
     show="Show: “10 + 2 + 6 + 6 + 10 + 2 + 6 = 42 m. True?” Ask “Which sides are equal? Did we add every side once?”",
     stems="“Perimeter is the distance around.” “I add every side once.” “It is not regular because the angles are not equal.” “The missing side is the perimeter minus the sides I know.”",
     support="Rulers, shape cards with labeled sides, a 0 to 50 number line and part-whole mats on the tables.",
@@ -204,7 +211,7 @@ L["learn_guide"] = gd(intro="In this part we learn 3 words: perimeter, regular p
                       tier2="Give the trapezoid on card. Student dots a start, traces each side with a finger, and says the length.",
                       watch="Calling every 4-sided shape with equal sides regular. Response: “Check the corners too.”")
 
-attach(L, {
+_NOTES = {
     "prereq": [
         N("In this problem we add 3 numbers.", "Add in an easy order: 6 + 4 = 10, 10 + 7 = 17.", ["Find 2 that make a ten.", "6 + 4 = 10.", "10 + 7 = 17."],
           "Frame: “___ + ___ = ___.”", "Use base 10 rods.", "Writing 13 (adds only 2). Response: “3 numbers: add all 3.”",
@@ -270,9 +277,9 @@ attach(L, {
           "Frame: “It is false because the angles are not equal.”", "Compare the rhombus with a square card.", "Circling True. Response: “Look at the corners.”",
           tell="“Check sides AND angles. Then write why.”", tools=[S2("rhombus", "square", show=["angles"])]),
         N("In this problem we find a missing side.", "Perimeter take away the sides we know gives the missing side.",
-          ["Add the known sides: 9 + 5 + 6 + 4 + 10 = 34.", "38 − 34 = 4 cm.", "Check: 4 + 6 = 10."],
-          "Frame: “The missing side is ___ cm.”", "Part-whole bar: 38, then 34 and ?.", "Writing 72 (38 + 34). Response: “Whole take away part.”",
-          tell="“Add what you know. Take it away from the perimeter.”", reveals="Reverses perimeter. Skip if overloaded.", tools=[PW(38, [34, "?"])]),
+          ["Add the known sides: 8 + 5 + 6 + 3 + 9 = 31.", "34 − 31 = 3 cm.", "Check: 3 + 6 = 9 (the left side)."],
+          "Frame: “The missing side is ___ cm.”", "Part-whole bar: 34, then 31 and ?.", "Writing 65 (34 + 31). Response: “Whole take away part.”",
+          tell="“Add what you know. Take it away from the perimeter.”", reveals="Reverses perimeter. Skip if overloaded.", tools=[PW(34, [31, "?"])]),
         N("In this problem we find fence that is left.", "2 steps: perimeter of the garden, then 40 take away the perimeter.",
           ["Perimeter: 6 × 5 = 30 m.", "Left: 40 − 30 = 10 m.", "Use the grid."],
           "Pre-teach “fence” (goes around a garden). Frame: “Step 1 ___. Step 2 ___.”", "Draw a pentagon on the grid; label each side 6 m.",
@@ -281,8 +288,87 @@ attach(L, {
     ],
     "exit": [
         N("In this problem we find the perimeter of a triangle.", "22 cm.", ["Add all 3 sides."], "Read the question aloud.", "Read aloud.",
-          "Writing 14 (6 + 8). Note it; do not correct now.", reveals="Adds every side once."),
-        N("In this problem we find the width.", "5 cm.", ["9 + 9 = 18.", "28 − 18 = 10.", "10 ÷ 2 = 5."], "Read the question aloud.", "Read aloud.",
-          "Writing 19 (28 − 9). Note it for tomorrow.", reveals="Uses a known perimeter to find a missing side."),
+          "Writing 14 (6 + 8). Note it; do not correct now.", reveals="Adds every side once.", tools=[S2("isosceles triangle")]),
+        N("In this problem we find the width.", "5 cm.", ["8 + 8 = 16.", "26 − 16 = 10.", "10 ÷ 2 = 5."], "Read the question aloud.", "Read aloud.",
+          "Writing 18 (26 − 8). Note it for tomorrow.", reveals="Uses a known perimeter to find a missing side.", tools=[PW(26, [8, 8, "?", "?"])]),
     ],
-})
+}
+
+# Visual / concrete support card for every problem (26 Nov), in the order of the lists above.
+S = lambda concrete, visual, say, ideas, tools: dict(concrete=concrete, visual=visual, say=say, ideas=ideas, tools=tools)
+EX = "Exit ticket: support only after the student tries alone."
+STRAW = "Make the shape with straws cut to length; lay them end to end in a line and measure the line."
+TICK = ["Put a dot at a start corner.", "Tick each side as you add it.", "Stop when you are back at the dot."]
+_SUP = {
+    "prereq": [
+        S(["Make 6, 7 and 4 with cubes.", "Put 6 and 4 together: 10.", "Add 7: 17."], ["Draw a number line.", "Jump 6, then 4, then 7."], "“Find a pair that makes 10 first.”", "Use a ten frame for 6 + 4.",
+          [NL(0, 20, [[0, 6, "+6"], [6, 10, "+4"], [10, 17, "+7"]])]),
+        S(["Make 37 with cubes.", "Add cubes until you have 40: 3."], ["Draw a number line from 35 to 40.", "Jump from 37 to 40."], "“Count on from 37 to 40.”", "Count on with fingers.", [NL(35, 40, [[37, 40, "+3"]])]),
+        S(["Run a finger all the way around a book's edge.", "Put a string around the edge. That is the perimeter."], ["Draw a shape.", "Trace its edge in red."], "“Perimeter is the edge, all the way around.”",
+          "Walk around the edge of a rug.", [RU]),
+    ],
+    "ido": [
+        S(["Hold a square card on a rhombus card.", "Sides match, corners do not."], ["Mark equal sides with ticks.", "Draw a square corner in each angle that fits."], "“Regular: equal sides AND equal angles.”",
+          "Use a paper square corner to test each angle.", [S2("rhombus", "square", "kite", show=["sides", "angles"])]),
+        S([STRAW, "Count: 3 + 10 + 6 + 10 = 29 cm."], TICK, "“Add every side once: 29 cm.”", "Add the 2 tens first: 10 + 10 = 20.", [S2("trapezoid"), NL(0, 30, [[0, 20, "+20"], [20, 23, "+3"], [23, 29, "+6"]])]),
+        S(["Take a 38 cm string.", "Lay the 5 known sides along it: 34 cm.", "The rest is 4 cm."], ["Draw a bar of 38.", "Write 34 and ? under it."], "“The perimeter is the whole. Take away the parts you know.”",
+          "Add the known sides in pairs first.", [PW(38, [34, "?"])]),
+    ],
+    "wedo": [
+        S([STRAW, "Count: 6 + 6 + 4 + 8 + 4 = 28 cm."], TICK, "“5 sides: add 5 numbers.”", "Pair the equal sides: 6 + 6, 4 + 4.", [S2("pentagon")]),
+        S(["Make the hexagon with 6 straws of 5 cm.", "Lay them in a line: 30 cm."], ["Write 5 on every side.", "Count in 5s 6 times."], "“Regular: all 6 sides are 5 cm. 6 × 5 = 30.”", "Count in 5s on fingers.",
+          [S2("hexagon"), {"k": "barmodel", "mode": "equal", "groups": 6, "each": 5, "total": "?", "answer": 30, "unit": "cm"}]),
+        S(["Take a 30 cm string.", "Mark 9 cm twice: 18 cm.", "Fold the rest (12 cm) in half: 6 cm."], ["Draw the rectangle.", "Write 9 on both long sides.", "Share what is left between the 2 short sides."],
+          "“2 lengths and 2 widths make the perimeter.”", "Check: 9 + 6 + 9 + 6 = 30.", [PW(30, [9, 9, "?", "?"])]),
+    ],
+    "youdo": [
+        S([STRAW, "Count: 7 + 7 + 5 = 19 cm."], TICK, "“3 sides: add 3 numbers.”", "Add 7 + 7 first.", [S2("isosceles triangle")]),
+        S(["Make the pentagon with 5 straws of 9 cm.", "Count in 9s: 45."], ["Write 9 on every side.", "Add 9 five times."], "“Regular: 5 sides of 9 cm.”", "Do 5 × 10 = 50, then take 5.",
+          [S2("pentagon"), {"k": "multchart", "col": 9, "hit": [5, 9]}]),
+        S(["Put a paper square corner on each angle.", "The rhombus angles do not fit: irregular."], ["Draw a square corner in each angle that fits."], "“Irregular: not all sides or not all angles are equal.”",
+          "Check the angles one shape at a time.", [S2("equilateral triangle", "rhombus", "square", show=["sides", "angles"])]),
+        S(["Color equal sides the same color.", "Write 12 on the bottom and 4 on the other point side.", "Add all 5 sides: 39 cm."], TICK, "“Same mark, same length.”", "Add 12 + 12 first.", [RU]),
+        S(["Make 47 and 28 with base 10 blocks.", "Put them together: 75.", "Do it twice: 150."], ["Draw the rectangle.", "Write 47, 28, 47, 28 on the sides."], "“Length + width is half way around. Double it.”",
+          "Add 47 + 28 with a number line first.", [COL(47, 28), COL(75, 75)]),
+        S(["Lay a square card on the rhombus card.", "The sides match. The corners do not."], ["Draw both shapes.", "Mark the angles: square corners only on the square."], "“Equal sides is not enough. Check the angles.”",
+          "Compare 1 corner at a time.", [S2("rhombus", "square", show=["angles"])]),
+        S(["Take a 34 cm string.", "Lay the 5 known sides along it: 31 cm.", "The rest is 3 cm."], ["Draw a bar of 34.", "Write 31 and ? under it."], "“Perimeter take away the sides you know.”",
+          "Add the known sides in pairs first.", [PW(34, [31, "?"])]),
+        S(["Make a pentagon with 5 straws of 6 cm (1 cm for 1 m).", "Lay them in a line: 30.", "40 − 30 = 10."], ["Draw a bar of 40.", "Write 30 and ? under it."], "“Step 1: the perimeter. Step 2: what is left.”",
+          "Count in 6s 5 times.", [PW(40, [30, "?"])]),
+    ],
+    "exit": [
+        S([STRAW, "Count: 8 + 8 + 6 = 22 cm."], TICK, "“Add every side once.”", EX, [S2("isosceles triangle")]),
+        S(["Take a 26 cm string.", "Mark 8 cm twice: 16 cm.", "Fold the rest (10 cm) in half: 5 cm."], ["Draw the rectangle.", "Write 8 on both long sides."], "“2 lengths, 2 widths.”", EX, [PW(26, [8, 8, "?", "?"])]),
+    ],
+}
+for _sec, _ss in _SUP.items():
+    assert len(_ss) == len(_NOTES[_sec]), _sec
+    for _n, _s in zip(_NOTES[_sec], _ss):
+        _n["support"] = _s
+attach(L, _NOTES)
+
+# Warm-up teacher wording, tools and support for each of the 4 boxes (26 Nov).
+L["warm4_guides"] = [
+    gd(intro="In this box we multiply.", steps=["Read 6 × 8.", "Think 5 × 8 = 40.", "Add 1 more 8: 48."], point="6 × 8 is 6 groups of 8: 5 eights and 1 more eight.",
+       ell="Frame: “6 × 8 = ___.”", tier2="Give a multiplication chart.", watch="Writing 14 (6 + 8). Response: “6 groups of 8.”",
+       tools=[{"k": "multchart", "col": 8, "hit": [6, 8]}, {"k": "array", "rows": 6, "cols": 8, "showTotal": True}],
+       support=S(["Make 6 rows of 8 counters.", "Count 5 rows: 40. Add 1 row: 48."], ["Draw 6 rows of 8 dots.", "Ring 5 rows, then 1 row."], "“5 × 8 = 40. 1 more 8 is 48.”", "Count in 8s on the chart.",
+                 [{"k": "array", "rows": 6, "cols": 8, "showTotal": True}])),
+    gd(intro="In this box we change meters to centimeters.", steps=["Look at a meter stick.", "Count the centimeters: 100.", "Write 100."], point="1 meter is 100 centimeters.",
+       ell="Frame: “1 m = 100 cm.”", tier2="Give a meter stick.", watch="Writing 10 or 1,000. Response: “Count in 10s along the meter stick.”",
+       tools=[{"k": "ruler", "unit": "cm", "length": 30}, {"k": "convert", "pair": "m-cm", "rows": [1, 2, 3]}],
+       support=S(["Lay 10 rulers of 10 cm end to end.", "They make 1 meter: 100 cm."], ["Draw a long bar for 1 m.", "Mark 10 parts of 10 cm."], "“1 m = 100 cm.”", "Walk 1 meter with a meter stick.",
+                 [{"k": "convert", "pair": "m-cm", "rows": [1, 2, 3]}])),
+    gd(intro="In this box we check a right angle.", steps=["Fold a paper corner: a right angle checker.", "Put it on the angle.", "It fits: Yes."],
+       point="A right angle is a quarter turn. Turned, it is still a right angle.", ell="Frame: “It is a right angle.”", tier2="Give a paper right angle checker.",
+       watch="Saying No because it is turned. Response: “Turn the checker. Does it fit?”", tools=[{"k": "angle", "deg": 90, "hideDeg": True}],
+       support=S(["Fold a paper corner.", "Turn it to fit the angle."], ["Draw the small square in the corner."], "“A turned right angle is still a right angle.”", "Turn the paper so one line is flat.",
+                 [{"k": "angle", "deg": 90, "hideDeg": True}])),
+    gd(intro="In this box we add.", steps=["Write 356 + 248 in columns.", "Ones: 6 + 8 = 14. Write 4, exchange 1 ten.", "Tens: 5 + 4 + 1 = 10. Write 0, exchange 1 hundred.", "Hundreds: 3 + 2 + 1 = 6: 604."],
+       point="We exchange 10 ones for 1 ten and 10 tens for 1 hundred.", ell="Frame: “356 + 248 = ___.”", tier2="Give base 10 blocks.",
+       watch="Writing 5,914 (no exchange). Response: “14 ones is 1 ten and 4 ones.”", tools=[COL(356, 248)],
+       support=S(["Make 356 and 248 with base 10 blocks.", "Exchange 10 ones for 1 ten, 10 tens for 1 hundred.", "Count: 604."], ["Draw a number line.", "Jump 200, 40, then 8 from 356."],
+                 "“10 of a place make 1 of the next place.”", "Try 356 + 200 first.", [COL(356, 248)])),
+]
+for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g

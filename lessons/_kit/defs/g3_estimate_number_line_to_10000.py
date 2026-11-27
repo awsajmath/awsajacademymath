@@ -43,10 +43,10 @@ L = dict(
         stem="The midpoint is ___. ___ is closer to ___ than ___.",
     ),
     ido=[
-        dict(wide=True, prompt="What is the midpoint of the number line?", svg=rline(0, 100, 2, labels=[0, 100], half_box=True),
+        dict(prompt="What is the midpoint of the number line?", svg=rline(0, 100, 2, labels=[0, 100], half_box=True, W=440),
              work=f'<p class="frame">100 ÷ 2 = {BOX}</p>', a="50 (100 ÷ 2)",
              notes="DO: Fold a paper strip labeled 0 and 100 in half. SAY: 'The fold is the midpoint. It is halfway. 100 ÷ 2 = 50.' Students say: 'The midpoint of the number line is 50.' SAY: 'Bigger lines work the same way: end ÷ 2.'"),
-        dict(wide=True, prompt="Estimate the number the arrow is pointing to.", svg=nline(0, 10000, 10, labels=[0, 5000, 10000], arrows=[(1500, None)], W=W),
+        dict(prompt="Estimate the number the arrow is pointing to.", svg=nline(0, 10000, 10, labels=[0, 5000, 10000], arrows=[(1500, None)], W=440),
              work=ABOUT, a="about 1,500 (halfway between 1,000 and 2,000)",
              notes="ASK: 'What is each interval?' (1,000). Count the jumps: 1,000. 'The arrow is past 1,000 but not at 2,000. It is about halfway.' Half of 1,000 is 500, so about 1,500. SAY: 'We need about, not exactly.'"),
         dict(wide=True, prompt="Teddy says the arrow is pointing to 6,500. Estimate the number.", svg=nline(0, 10000, 5, labels="all", arrows=[(7000, None)], W=W),
@@ -54,10 +54,10 @@ L = dict(
              notes="ASK: 'How many intervals?' (5). '10,000 ÷ 5?' (2,000). The arrow is halfway between 6,000 and 8,000. Half of 2,000 is 1,000: 7,000. SAY: 'Teddy thought each step was 1,000. Check the interval first.'"),
     ],
     wedo=[
-        dict(wide=True, prompt="Draw an arrow to estimate 4,500.", svg=write(rline(0, 10000, 4, labels="all")),
+        dict(prompt="Draw an arrow to estimate 4,500.", svg=write(rline(0, 10000, 4, labels="all", W=440)),
              work=f'<p class="frame">4,500 is closer to {BOX} than {BOX}.</p>', a="Just left of the midpoint. 4,500 is closer to 5,000 than 2,500.",
              notes="ASK: 'Is 4,500 more or less than the midpoint?' (less, so left). 'Is it nearer 5,000 or 2,500?' Partners point, then draw the arrow just before 5,000. Choral: '4,500 is closer to 5,000 than 2,500.'"),
-        dict(wide=True, prompt="Draw an arrow to estimate 7,300.", svg=write(rline(0, 10000, 4, labels="all")),
+        dict(prompt="Draw an arrow to estimate 7,300.", svg=write(rline(0, 10000, 4, labels="all", W=440)),
              work=f'<p class="frame">7,300 is closer to {BOX} than {BOX}.</p>', a="Just left of 7,500. 7,300 is closer to 7,500 than 5,000.",
              notes="ASK: 'Left or right of the midpoint?' (right). 'Which quarter mark is it near?' (7,500). Students draw the arrow a little before 7,500 and say the stem to a partner."),
         dict(wide=True, prompt="Match the numbers to the arrows A, B and C.", svg=nline(0, 10000, 1, labels=[0, 5000, 10000], extra_marks=[5000], arrows=[(1200, "A"), (2900, "B"), (9900, "C")], W=W),
@@ -78,16 +78,16 @@ L = dict(
         dict(stars=2, prompt="Draw arrows to estimate 3,450 and 3,900.", svg=write(rline(3000, 4000, 2, labels="all", W=440)),
              work="", a="3,450: just left of 3,500 · 3,900: very close to 4,000"),
         dict(stars=2, prompt="Estimate the values of A, B and C.", svg=nline(0, 10000, 1, labels=[0, 5000, 10000], extra_marks=[5000], arrows=[(1000, "A"), (7000, "B"), (9900, "C")], **H),
-             work=f'<p class="frame">A ≈ {SBOX} B ≈ {SBOX} C ≈ {SBOX}</p>', a="about A = 1,000 · B = 7,000 · C = 9,900 (accept close estimates)"),
+             work=f'<p class="frame">A ≈ {SBOX} &nbsp; B ≈ {SBOX}</p><p class="frame">C ≈ {SBOX}</p>', a="about A = 1,000 · B = 7,000 · C = 9,900 (accept close estimates)"),
         dict(stars=3, prompt="Sam says the arrow points to about 900. Huan says about 9,000. Who has the better estimate?", svg=nline(0, 10000, 1, labels=[0, 5000, 10000], extra_marks=[5000], arrows=[(9000, "")], **H),
              work=f'<p class="frame"><span class="pick">Sam</span> <span class="pick">Huan</span></p>', a="Huan. The arrow is past the midpoint 5,000 and nearly at 10,000, so it is about 9,000. 900 would be near 0."),
         dict(stars=3, prompt="3,000 is the midpoint. What is the end point?", svg=nline(0, 6000, 2, labels=[0, 3000], **H),
              work=f'<p class="frame">The end point is {BOX}</p>', a="6,000 (3,000 + 3,000)"),
     ],
     exit=[
-        dict(wide=True, prompt="What is the midpoint? Draw an arrow to about 7,500.", svg=rline(0, 10000, 2, labels=[0, 10000], half_box=True, W=440),
+        dict(prompt="What is the midpoint? Draw an arrow to about 7,500.", svg=rline(0, 10000, 2, labels=[0, 10000], half_box=True, W=440),
              work="", a="Midpoint 5,000. 7,500 is halfway between 5,000 and 10,000."),
-        dict(wide=True, prompt="Is the arrow closer to 5,000 or 10,000? Estimate the number.", svg=nline(0, 10000, 2, labels="all", arrows=[(6000, "")], **H),
+        dict(prompt="Is the arrow closer to 5,000 or 10,000? Estimate the number.", svg=nline(0, 10000, 2, labels="all", arrows=[(6000, "")], **H),
              work=ABOUT, a="Closer to 5,000. About 6,000."),
     ],
 )
@@ -186,6 +186,13 @@ from lessons import coins_svg, notes_svg
 from defs._yb12 import upgrade_all, bar10
 
 
+def bar8(k, w=260, h=50):
+    """a bar cut into 8 equal parts, k shaded (G3 denominators: no tenths)."""
+    u = w / 8
+    b = "".join(f'<rect x="{3 + i * u:.1f}" y="3" width="{u:.1f}" height="{h}" fill="{"#f6c945" if i < k else "white"}" stroke="#222" stroke-width="2"/>' for i in range(8))
+    return svg._svg(w + 6, h + 6, b)
+
+
 def _nl(lo, hi, step, marks=(), labels=None):
     d = {"k": "numberline", "from": lo, "to": hi, "step": step, "labels": labels or [lo, (lo + hi) // 2, hi]}
     if marks: d["marks"] = list(marks)
@@ -199,10 +206,10 @@ L["warm4"] = [
     dict(q='<p class="big">9 × 3 =</p>', a="27", slide="9 × 3 = ___", strand="Multiply", when="fluency", calc=True),
     dict(q=f'Write the time.<div class="vis">{svg.clock(9, 45, r=70)}</div><p class="frame">{BOX} : {BOX}</p>', a="9:45 (quarter to 10)",
          slide="Write the time.", strand="Time", when="last term", calc=False),
-    dict(q=f'Write the fraction that is <b>not</b> shaded.<div class="vis">{bar10(6, w=260, h=50)}</div><p class="frame">{BOX}</p>', a="4/10",
-         slide="Write the fraction that is not shaded. (6 of 10 equal parts are shaded)", strand="Fractions", when="last month", calc=False),
-    dict(q=f'Find the total.<div class="vis">{coins_svg([100, 100, 25, 10], grade="Grade 3")}</div><p class="frame">QR {BOX} and {BOX} dh</p>', a="QR 2 and 35 dh",
-         slide="Find the total: QR 1, QR 1, 25 dh and 10 dh. QR ___ and ___ dh", strand="Money", when="last week", calc=False),
+    dict(q=f'Write the fraction that is <b>not</b> shaded.<div class="vis">{bar8(5)}</div><p class="frame">{BOX}</p>', a="3/8",
+         slide="Write the fraction that is not shaded.", strand="Fractions", when="last month", calc=False),
+    dict(q=f'Find the total.<div class="vis">{coins_svg([100, 100, 25, 10], grade="Grade 2")}</div><p class="frame">QR {BOX} and {BOX} dh</p>', a="QR 2 and 35 dh",
+         slide="Find the total. QR ___ and ___ dh", strand="Money", when="last week", calc=False),
 ]
 L["student_intro"] = "In this lesson we will find the midpoint of a number line. We will use it to estimate numbers to 10,000."
 L["guide"]["Warm-up"] = "<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: multiply, time, fractions, money.</p>"
@@ -244,3 +251,99 @@ upgrade_all(L, "exit", [
     ("In this problem we find the midpoint and draw an arrow to about 7,500.", SD, _nl(0, 10000, 2500, [5000, 7500], labels="all")),
     ("In this problem we estimate the arrow.", SE, _nl(0, 10000, 1000, [6000])),
 ])
+
+# ---------- 26 Nov: visual / concrete support card on every problem, warm-up guides with tools ----------
+S = lambda concrete, visual, say, ideas, tools: dict(concrete=concrete, visual=visual, say=say, ideas=ideas, tools=tools)
+STRIP = lambda lo, hi: f"Take a paper strip. Write {lo:,} at one end and {hi:,} at the other."
+_SUP = {
+    "prereq": [
+        S(["Take 10 hundred flats.", "Share them into 2 equal groups.", "Count 1 group: 5 hundreds = 500."], ["Draw a bar of 1,000.", "Split it into 2 equal parts. Write 500 in each."],
+          "“Half means 2 equal parts. 500 + 500 = 1,000.”", "Halve 10 first: 5.", _nl(0, 1000, 100, [500])),
+        S(["Take 10 thousand cubes (or cards that say 1,000).", "Share them into 2 groups: 5 each.", "5 thousands = 5,000."], ["Draw a bar of 10,000.", "Split it in half. Write 5,000 in each part."],
+          "“Half of 10 thousands is 5 thousands.”", "Use 1,000 ÷ 2 = 500 first, then 10,000 ÷ 2.", _nl(0, 10000, 1000, [5000])),
+        S(["Take 100 counters (10 rows of 10).", "Share them into 4 equal groups.", "Count 1 group: 25."], ["Fold a 0 to 100 strip in half, then in half again.", "The first fold mark is 25."],
+          "“A quarter is 1 of 4 equal parts. Halve, then halve again.”", "Halve 100: 50. Halve 50: 25.", [{"k": "barmodel", "mode": "share", "total": 100, "groups": 4, "each": "?", "answer": 25}]),
+    ],
+    "ido": [
+        S([STRIP(0, 100), "Fold it in half. Open it.", "The fold is the midpoint: 50."], ["Draw the line 0 to 100.", "Draw 2 equal jumps of 50 to the end."],
+          "“The midpoint is halfway: 100 ÷ 2 = 50.”", "Stand at each end of a rope; meet in the middle.", _nl(0, 100, 10, [50])),
+        S([STRIP(0, 10000), "Fold it into 10 equal parts (or mark 10 equal steps).", "Put a finger on the arrow: between 1,000 and 2,000."],
+          ["Label every mark: 1,000, 2,000 ... 10,000.", "The arrow is halfway between 1,000 and 2,000: about 1,500."],
+          "“Each interval is 1,000. The arrow is about halfway between 2 marks.”", "Count the jumps aloud in 1,000s.", _nl(0, 10000, 1000, [1500], labels="all")),
+        S([STRIP(0, 10000), "Fold it into 5 equal parts.", "Each part is 2,000. Label the folds."],
+          ["Write 2,000, 4,000, 6,000, 8,000 under the marks.", "The arrow is halfway between 6,000 and 8,000: 7,000."],
+          "“Count the intervals first: 5. 10,000 ÷ 5 = 2,000 each.”", "Ask: “Is each step 1,000 or 2,000?”", _nl(0, 10000, 2000, [6500, 7000], labels="all")),
+    ],
+    "wedo": [
+        S([STRIP(0, 10000), "Fold in half: 5,000. Fold again: 2,500 and 7,500.", "4,500 is a little before 5,000. Put a sticker there."],
+          ["Shade from 2,500 to 5,000.", "4,500 is near the 5,000 end. Draw the arrow."],
+          "“4,500 is less than 5,000, so it is left of the midpoint, close to it.”", "Forced choice: nearer 2,500 or 5,000?", _nl(0, 10000, 2500, [4500], labels="all")),
+        S([STRIP(0, 10000), "Fold in half, then in quarters.", "7,300 is a little before 7,500. Put a sticker there."],
+          ["Shade from 5,000 to 7,500.", "7,300 is near the 7,500 end. Draw the arrow."],
+          "“7,300 is more than 5,000: right of the midpoint, close to 7,500.”", "Forced choice: nearer 5,000 or 7,500?", _nl(0, 10000, 2500, [7300], labels="all")),
+        S(["Write 1,200, 2,900 and 9,900 on cards.", "Put them in order: smallest first.", "Place each card on a 0 to 10,000 floor line."],
+          ["Mark the midpoint 5,000.", "Which number is nearly 10,000? Which 2 are less than 5,000?"],
+          "“Smaller numbers are further left. 9,900 is almost at the end.”", "Start with C, the easiest.", _nl(0, 10000, 1000, [1200, 2900, 9900])),
+        S(["Take a strip with 0 and 4,000 in the middle.", "Fold it at 4,000: both halves match.", "The other end is 4,000 + 4,000 = 8,000."],
+          ["Draw a jump from 0 to 4,000.", "Draw the same jump again from 4,000 to the end."],
+          "“The midpoint is halfway, so the end is double the midpoint.”", "Try a small one first: midpoint 5, end 10.", _nl(0, 8000, 1000, [4000])),
+    ],
+    "youdo": [
+        S([STRIP(0, 1000), "Fold it in half.", "The fold is 500."], ["Draw 2 equal jumps from 0 to 1,000.", "Each jump is 500."],
+          "“Midpoint = end ÷ 2.”", "500 + 500 = 1,000.", _nl(0, 1000, 100, [500])),
+        S(["Walk a floor line with 10 steps from 0 to 10,000.", "Say 1,000, 2,000, 3,000 as you step. Stop at the arrow."],
+          ["Write 1,000 at each mark.", "The arrow is on the 3rd mark: about 3,000."],
+          "“Each interval is 1,000. Count the jumps.”", "Touch each mark as you count.", _nl(0, 10000, 1000, [3000], labels="all")),
+        S(["Stand at the middle of a floor line (5,000).", "Step left for 3,000, right for 9,000."], ["Write 5,000 over the red mark.", "Smaller numbers: left. Greater numbers: right."],
+          "“Compare with the midpoint first.”", "Gesture left and right.", _nl(0, 10000, 1000, [3000, 5000, 9000])),
+        S([STRIP(6000, 7000), "Fold it into 10 equal parts: each is 100.", "Count from 6,000 in 100s to each arrow."],
+          ["Label 6,500 in the middle.", "The first arrow is between 6,200 and 6,300; the second is on 6,800."],
+          "“The line starts at 6,000. Each interval is 100.”", "Label every mark in pencil first.", _nl(6000, 7000, 100, [6250, 6800], labels="all")),
+        S([STRIP(3000, 4000), "Fold it in half: 3,500.", "3,450 is just before the fold. 3,900 is nearly at 4,000."],
+          ["Write 3,500 over the red mark.", "Draw the arrows: one just left of 3,500, one close to 4,000."],
+          "“3,450 is only 50 less than 3,500.”", "Forced choice for each: nearer 3,500 or 4,000?", _nl(3000, 4000, 100, [3450, 3500, 3900], labels="all")),
+        S([STRIP(0, 10000), "Fold in half and in quarters: 2,500, 5,000, 7,500.", "Put a finger on each arrow. Which fold is it near?"],
+          ["Draw the quarter marks lightly.", "A is near 1,000, B near 7,000, C almost at 10,000."], "“Any close estimate is good. Use the marks to help.”",
+          "Do C first: it is nearly the end.", _nl(0, 10000, 2500, [1000, 7000, 9900], labels="all")),
+        S(["On a 0 to 10,000 floor line, stand where 900 is (near 0).", "Then stand where 9,000 is (near the end).", "Where is the arrow? Near the end."],
+          ["Mark 900 and 9,000 on the line.", "The arrow is next to 9,000."], "“900 is near 0. 9,000 is near 10,000. The arrow is near the end.”",
+          "Ask: is the arrow left or right of 5,000?", _nl(0, 10000, 1000, [900, 9000])),
+        S(["Take a strip with 0 and 3,000 in the middle.", "Fold it at 3,000: the other end is the same jump again.", "3,000 + 3,000 = 6,000."],
+          ["Draw a jump from 0 to 3,000.", "Draw the same jump again: 6,000."], "“The end is double the midpoint.”", "Do midpoint 4,000 (end 8,000) again first.", _nl(0, 6000, 1000, [3000])),
+    ],
+    "exit": [
+        S([STRIP(0, 10000), "Fold in half: 5,000. Fold again: 7,500."], ["Draw the quarter mark between 5,000 and 10,000."],
+          "“7,500 is halfway between the midpoint and the end.”", "Exit ticket: support only after the student tries alone.", _nl(0, 10000, 2500, [5000, 7500], labels="all")),
+        S([STRIP(0, 10000), "Fold in half: 5,000. Is the arrow nearer the fold or the end?"], ["Write 5,000 at the middle. Mark the arrow."],
+          "“Just past the middle is closer to 5,000.”", "Exit ticket: support only after the student tries alone.", _nl(0, 10000, 1000, [6000])),
+    ],
+}
+for _sec, _ss in _SUP.items():
+    assert len(_ss) == len(L[_sec]), _sec
+    for _p, _s in zip(L[_sec], _ss):
+        _p["guide"] += _gd(support=_s)
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we multiply 9 by 3.", steps=["Read 9 × 3.", "Count in 3s 9 times.", "Write 27."], point="9 × 3 is 9 groups of 3.",
+        ell="Frame: “9 × 3 = ___.”", tier2="Give a multiplication chart, 3s column.", watch="Writing 12 (9 + 3). Response: “9 groups of 3.”",
+        tools=[{"k": "multchart", "col": 3, "hit": [9, 3]}, {"k": "equalgroups", "groups": 9, "each": 3, "total": "?", "answer": 27}],
+        support=S(["Make 9 groups of 3 counters.", "Count in 3s: 3, 6 ... 27."], ["Draw 9 rows of 3 dots.", "Count in 3s."],
+                  "“9 threes is 10 threes take away 1 three: 30 − 3 = 27.”", "Count in 3s on fingers.", [{"k": "array", "rows": 9, "cols": 3, "showTotal": True}])),
+    _gd(intro="In this box we read a clock.", steps=["The short hand is just before 10.", "The long hand is on 9: 45 minutes.", "Write 9:45."],
+        point="The hour hand has not reached 10, so it is still 9 o'clock and 45 minutes.", ell="Frame: “It is ___ : ___.”", tier2="Give a clock to move.",
+        watch="Writing 10:45. Response: “Has the short hand reached 10 yet?”", tools=[{"k": "clock", "time": "9:45"}],
+        support=S(["Set a clock to 9:00. Move the long hand round to 9.", "Count in 5s: 45 minutes."], ["Draw the clock. Count the 5s from 12 to 9."],
+                  "“The long hand on 9 means 45 minutes past.”", "It is also quarter to 10.", [{"k": "clock", "time": "9:45"}])),
+    _gd(intro="In this box we find the fraction not shaded.", steps=["Count all the equal parts: 8.", "Count the parts not shaded: 3.", "Write 3 over 8."],
+        point="The denominator is all the equal parts; the numerator is the parts we count.", ell="Frame: “___ out of 8 are not shaded.”", tier2="Give fraction strips (eighths).",
+        watch="Writing 5 over 8 (the shaded part). Response: “Count the white parts.”", tools=[{"k": "fractionbar", "den": 8, "shaded": 5}],
+        support=S(["Take 8 cubes: 5 yellow, 3 white.", "Count the white cubes: 3 out of 8."], ["Draw the bar. Put a dot on each white part.", "Write 3 over 8."],
+                  "“8 equal parts. 3 are not shaded.”", "Count the shaded parts first: 5. 8 − 5 = 3.", [{"k": "fractionbar", "den": 8, "shaded": 5}])),
+    _gd(intro="In this box we find a money total.", steps=["Count the notes: QR 1 + QR 1 = QR 2.", "Count the coins: 25 dh + 10 dh = 35 dh.", "Write QR 2 and 35 dh."],
+        point="Count the riyals, then the dirhams. 100 dh make QR 1.", ell="Frame: “It is QR ___ and ___ dh.”", tier2="Give play notes and coins.",
+        watch="Writing QR 37 (adding all the numbers). Response: “Notes are riyals, coins are dirhams. Count them apart.”",
+        tools=[{"k": "coins", "bills": [1, 1], "coins": [25, 10], "grade": "Grade 2"}],
+        support=S(["Lay out QR 1, QR 1, 25 dh and 10 dh.", "Put the notes together: QR 2. Put the coins together: 35 dh."], ["Draw 2 note boxes and 2 coin circles.", "Write the totals under each group."],
+                  "“Riyals and dirhams are counted apart.”", "Count the coins on: 25, 35.", [{"k": "coins", "bills": [1, 1], "coins": [25, 10], "grade": "Grade 2"}])),
+]
+for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g

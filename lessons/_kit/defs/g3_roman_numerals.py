@@ -78,8 +78,8 @@ L = dict(
              work=f'<p class="frame">{BOX} and {BOX}</p>', a="e.g. VI and I, or IV and III (the total is 7, VII)"),
     ],
     exit=[
-        dict(wide=True, prompt="Write 64 and 99 in Roman numerals.", work=f'<p class="frame">64 = {BOX}</p><p class="frame">99 = {BOX}</p>', a="LXIV · XCIX"),
-        dict(wide=True, prompt="What number is XCVII? How do you know?", work=f'<p class="frame">XC = {BOX} &nbsp; VII = {BOX}</p><p class="frame">XCVII = {BOX}</p>',
+        dict(prompt="Write 64 and 99 in Roman numerals.", work=f'<p class="frame">64 = {BOX}</p><p class="frame">99 = {BOX}</p>', a="LXIV · XCIX"),
+        dict(prompt="What number is XCVII? How do you know?", work=f'<p class="frame">XC = {BOX} &nbsp; VII = {BOX}</p><p class="frame">XCVII = {BOX}</p>',
              a="XC = 90 · VII = 7 · XCVII = 97"),
     ],
 )
@@ -183,13 +183,13 @@ def _pv(n):
     return [{"k": "pvchart", "cols": ["H", "T", "O"] if n >= 100 else ["T", "O"], "digits": n}]
 
 
-L["warm"][1] = dict(low=dict(q=f'Find the total.{coins_svg([50, 10, 5], grade="Grade 3")}', a="65 dh", slide="Find the total."),
-                    high=dict(q=f'Find the total.{coins_svg([50, 10, 5], grade="Grade 3")}', a="65 dh", slide="Find the total."))
+L["warm"][1] = dict(low=dict(q=f'Find the total.{coins_svg([50, 10, 5])}', a="65 dh", slide="Find the total."),
+                    high=dict(q=f'Find the total.{coins_svg([50, 10, 5])}', a="65 dh", slide="Find the total."))
 L["warm4"] = [
     dict(q='<p class="big">48 ÷ 6 =</p>', a="8", slide="48 ÷ 6 = ___", strand="Divide", when="fluency", calc=True),
     dict(q=f'Count the vertices.<div class="vis">{polygon(6, r=56)}</div><p class="frame">{BOX} vertices</p>', a="6 vertices (a hexagon)",
          slide="Count the vertices of the shape. ___ vertices", strand="Geometry", when="last term", calc=False),
-    dict(q=f'Find the total.<div class="vis">{coins_svg([50, 10, 5], grade="Grade 3")}</div><p class="frame">{BOX} dh</p>', a="65 dh",
+    dict(q=f'Find the total.<div class="vis">{coins_svg([50, 10, 5])}</div><p class="frame">{BOX} dh</p>', a="65 dh",
          slide="Find the total: 50 dh, 10 dh and 5 dh. ___ dh", strand="Money", when="last month", calc=False),
     dict(q=f'Circle the <b>greater</b> fraction.{fbars([FR_(9, 2, lab=(2, 9)), FR_(9, 6, lab=(6, 9))], unit=220, h=40)}', a="6/9",
          slide="Circle the greater fraction: 2/9 or 6/9.", strand="Fractions", when="last week", calc=False),
@@ -235,3 +235,75 @@ upgrade_all(L, "exit", [
     ("In this problem we write 64 and 99 in Roman numerals.", SW, _pv(64) + _pv(99)),
     ("In this problem we read XCVII.", SR, _pv(97)),
 ])
+
+# Visual / concrete support card for every problem (27 Nov), appended to each problem's note (after the upgrade).
+SP = lambda c, v, say, ideas, tools: dict(concrete=c, visual=v, say=say, ideas=ideas, tools=tools)
+VAL = {"I": 1, "V": 5, "X": 10, "L": 50, "C": 100}
+
+
+def RD(numeral, n, ideas="Keep the I V X L C card on the table."):
+    """support card: read a numeral with letter cards."""
+    return SP([f"Lay out letter cards: {' '.join(numeral)}.", "Turn each card over to show its value: " + ", ".join(f"{c} = {VAL[c]}" for c in numeral) + ".",
+               "A smaller card before a bigger card? Put those 2 together and subtract.", f"Add the rest: {n}."],
+              ["Write the value under each letter.", "Ring any small-before-big pair.", f"Add: {n}."],
+              "“Smaller after bigger: add. Smaller before bigger: subtract.”", ideas, _pv(n))
+
+
+def WR(n, numeral, ideas="Use place value counters for the tens and ones first."):
+    """support card: write a number in Roman numerals."""
+    t, o = n // 10 * 10, n % 10
+    return SP([f"Build {n} with ten rods and ones: {t} and {o}." if t and o else f"Build {n} with ten rods and ones.", "Find the tens on the Roman numeral card, then the ones.",
+               f"Lay the letter cards in order: {numeral}."],
+              [f"Write {n} = {t} + {o}." if t and o else f"Write {n}.", "Write the Roman numeral under each part.", "Join them: tens first."],
+              "“Tens first, then ones. Never 4 of the same letter.”", ideas, _pv(n))
+
+
+_SUP = {
+    "prereq": [RD("IV", 4, "Find IV on a Roman numeral clock."), RD("IX", 9, "Find IX on a Roman numeral clock."),
+               SP(["Build 72 with 7 ten rods and 2 ones.", "Take away the 7 rods (70). Count what is left: 2."], ["Draw a part-whole model: 72, 70 and ___."],
+                  "“72 is 7 tens and 2 ones.”", "Use place value arrow cards: 70 and 2.", _pv(72) + [{"k": "partwhole", "whole": 72, "parts": [70, "?"]}])],
+    "ido": [RD("LXXVI", 76), RD("XLVI", 46), WR(94, "XC IV")],
+    "wedo": [
+        SP(["Make 5 cards: I, V, X, L, C.", "Write the value on the back: 1, 5, 10, 50, 100.", "Partners quiz: one points, one says the value."], ["Draw a number line from 0 to 100.", "Write each letter at its value."],
+           "“I is 1, V is 5, X is 10, L is 50, C is 100.”", "Gestures: 1 finger for I, a hand for V, crossed arms for X.",
+           [{"k": "numberline", "from": 0, "to": 100, "step": 10, "labels": [0, 1, 5, 10, 50, 100], "marks": [1, 5, 10, 50, 100]}]),
+        WR(59, "L IX"), RD("XLIII", 43, "Make 41 first, then add 2 I cards."), RD("VI", 6, "Make VI and IV with cards side by side. Then 6 + 4 = 10 = X."),
+    ],
+    "youdo": [
+        WR(23, "XX III", "Do 7 = V and II first."), RD("XXIV", 24), RD("LXXI", 71, "Do XVIII the same way: 10 + 5 + 1 + 1 + 1 = 18."), WR(41, "XL I", "Do 55 = L and V first."),
+        RD("LXXI", 71, "Make LXI with cards. Add an X card: LXXI. For LXXV − 1, change V to IV."), WR(26, "XX VI"),
+        WR(49, "XL IX", "Show XXXX: 4 of the same letter is not allowed."),
+        SP(["Make V and II with cards: 5 + 2 = 7.", "Find 2 dice numbers that make 7: 6 and 1, 4 and 3.", "Write them: VI and I, IV and III."], ["Draw a number line from 0 to 7.", "Jump 5, then 2. Find other jumps to 7."],
+           "“A dice shows 1 to 6: I to VI.”", "List I to VI on a card first.", [{"k": "numberline", "from": 0, "to": 10, "step": 1, "labels": "all", "marks": [7]}]),
+    ],
+    "exit": [WR(64, "LX IV", "Exit ticket: support only after the student tries alone."), RD("XCVII", 97, "Exit ticket: support only after the student tries alone.")],
+}
+for _sec, _ss in _SUP.items():
+    assert len(_ss) == len(L[_sec]), _sec
+    for _p, _s in zip(L[_sec], _ss):
+        _p["guide"] += _gd(support=_s)
+
+# Warm-up teacher wording, tools and support for each of the 4 boxes (27 Nov).
+L["warm4_guides"] = [
+    _gd(intro="In this box we divide by 6.", steps=["Read 48 ÷ 6.", "Think: 6 × ? = 48.", "6 × 8 = 48: write 8."],
+        point="Division is the inverse of multiplication.", ell="Frame: “48 ÷ 6 = ___.”", tier2="Give a multiplication chart, 6s column.",
+        watch="Writing 7 or 9. Response: “Count in 6s to 48.”", tools=[{"k": "multchart", "col": 6, "hit": [8, 6]}, {"k": "barmodel", "mode": "share", "total": 48, "groups": 6, "each": "?", "answer": 8}],
+        support=SP(["Take 48 counters.", "Share them into 6 groups.", "Count 1 group: 8."], ["Draw 6 circles.", "Share 48 dots, 1 at a time."],
+                   "“48 shared into 6 equal groups.”", "Start from 5 × 6 = 30, then count on in 6s.", [{"k": "equalgroups", "groups": 6, "each": 8, "total": 48}])),
+    _gd(intro="In this box we count vertices.", steps=["A vertex is a corner.", "Touch each corner and count.", "Write 6."],
+        point="A vertex is where 2 sides meet. A hexagon has 6.", ell="Frame: “It has ___ vertices.”", tier2="Give a shape card to touch.",
+        watch="Counting the same corner twice. Response: “Put a dot on each corner as you count.”", tools=[{"k": "shapes2d", "shape": "hexagon", "show": ["vertices"]}],
+        support=SP(["Put a counter on each corner of a hexagon card.", "Count the counters: 6."], ["Dot each corner on the picture.", "Count the dots."],
+                   "“A vertex is a corner.”", "Count the sides too: 6 sides, 6 vertices.", [{"k": "shapes2d", "shape": "hexagon", "show": ["vertices", "sides"]}])),
+    _gd(intro="In this box we count coins.", steps=["Start with the biggest coin: 50 dh.", "Count on 10: 60 dh.", "Count on 5: 65 dh."],
+        point="Count the biggest coin first, then count on.", ell="Frame: “The total is ___ dh.”", tier2="Give play coins.",
+        watch="Writing 3 (counting coins). Response: “Count the value, not the number of coins.”", tools=[{"k": "coins", "coins": [50, 10, 5], "grade": "Grade 2"}],
+        support=SP(["Put out a 50 dh, a 10 dh and a 5 dh coin.", "Count on: 50, 60, 65."], ["Draw a number line from 50.", "Jump + 10, then + 5."],
+                   "“Start with the biggest coin. Count on.”", "Count in 10s and 5s first.", [{"k": "coins", "coins": [50, 10, 5], "grade": "Grade 2"}])),
+    _gd(intro="In this box we compare 2 fractions.", steps=["Both are ninths.", "Count the shaded parts: 2 and 6.", "6 ninths is more: circle it."],
+        point="Same size parts: more parts is the greater fraction.", ell="Frame: “6 ninths is greater than 2 ninths.”", tier2="Give ninths fraction strips.",
+        watch="Circling 2 ninths. Response: “Which bar has more shaded?”", tools=[{"k": "fractionbar", "den": 9, "shaded": 6}, {"k": "fractionbar", "den": 9, "shaded": 2}],
+        support=SP(["Take 2 ninths strips.", "Shade 2 on one and 6 on the other.", "Lay them side by side."], ["Look at the 2 bars.", "Which shaded part is longer?"],
+                   "“The parts are the same size, so 6 parts is more.”", "Count the shaded parts aloud.", [{"k": "fractionbar", "den": 9, "shaded": 6}])),
+]
+for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g

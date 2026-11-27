@@ -46,3 +46,15 @@ Rendered lesson folders: took ours on conflict, then re-rendered each lesson who
 
 ## Left failing
 - None (all re-rendered lessons 0 FAIL; WARNs are "box N% empty" space warnings only).
+
+# Round 2 (later pushes from qw4, qw5, qw6)
+
+## qw4 round 2 (G3)
+- 131 conflicting files: 22 G3 defs + rendered files in 26 folders.
+- Every def conflict was the same warm-up/money box decimal-proofed by both sides; took qw4's version (it carries
+  the matching warm guides and its other review changes). divide_by_10: kept dc1's "Writing 52 or 5,200" watch note
+  (qw4's side still had "5.2").
+- G3_Multiply_2digit_by_1digit warm-up 4 failed layout after the r7 renderer (answer line with &nbsp; overflowed):
+  answer line now wraps ("QR _ and _ dh"); 0 FAIL.
+- 26 lessons re-rendered (resolved defs + conflicted folders + clean both-side defs): audit 0 missing,
+  check_decimals 0 FAIL, check_layout 0 FAIL.

@@ -56,7 +56,7 @@ def cards(digits, w=74, h=92, fs=50, gap=16, per=3):
 
 WARM4 = [
     calc("8 × 3 =", "24", "Multiplication facts", "fluency"),
-    calc("4 × 12 =", "48", "Times tables", "last week"),
+    calc("56 + 27 =", "83", "Add 2-digit numbers", "last week"),
     calc("503 − 128 =", "375", "Subtract 3-digit numbers", "last month"),
     dict(q=big("Round 238 to the nearest 100.") + big("{B}"), a="200", slide="Round 238 to the nearest 100.", strand="Rounding",
          when="last term", calc=False),
@@ -82,16 +82,16 @@ L = dict(
         stem="___ lots of 1 = ___. ___ lots of 0 = 0.",
     ),
     ido=[
-        dict(prompt="There are 4 plates. There is 1 strawberry on each plate.", svg=plates(4, 1),
+        dict(prompt="There are 4 plates. There is 1 strawberry on each plate.", svg=plates(4, 1, per=2),
              work=frs("4 × 1 = {B}", "1 × 4 = {B}"), a="4 and 4", notes="4 lots of 1 = 4. The order does not change the product."),
-        dict(prompt="There are 4 plates. There are 0 strawberries on each plate.", svg=plates(4, 0),
+        dict(prompt="There are 4 plates. There are 0 strawberries on each plate.", svg=plates(4, 0, per=2),
              work=fr("4 × 0 = {B}"), a="0", notes="4 lots of 0 = 0. Every plate is empty."),
         dict(prompt="Find 5 × 1 × 3. The 1 does not change the number.", work=frs("5 × 1 = {B}", "{B} × 3 = {B}"),
              a="5; 5 × 3 = 15", notes="5 × 1 = 5. Then 5 × 3 = 15. So 5 × 1 × 3 = 5 × 3."),
     ],
     wedo=[
-        dict(prompt="Write a multiplication for the strawberries.", svg=plates(6, 1), work=fr("{B} × {B} = {B}"), a="6 × 1 = 6"),
-        dict(prompt="There are 8 vases. There are 0 flowers in each vase. Write a multiplication.", svg=vases(8),
+        dict(prompt="Write a multiplication for the strawberries.", svg=plates(6, 1, per=3), work=fr("{B} × {B} = {B}"), a="6 × 1 = 6"),
+        dict(prompt="There are 8 vases. There are 0 flowers in each vase. Write a multiplication.", svg=vases(8, w=46, h=62, gap=14),
              work=fr("{B} × {B} = {B}"), a="8 × 0 = 0"),
         dict(prompt="Tiny says 9 × 0 = 9. Circle True or False. Explain.", work=TF + fr("9 × 0 = {B}"),
              a="False. 9 lots of 0 = 0."),
@@ -114,13 +114,13 @@ L = dict(
              work=fr("product = {B}"), a="0. One factor is 0, so the product is 0."),
     ],
     exit=[
-        dict(wide=True, prompt="Complete.", work=fr("6 × 1 = {B}&emsp;&emsp;6 × 0 = {B}"), a="6 and 0"),
-        dict(wide=True, prompt="12 × 0 = 12. Circle True or False. Explain.", work=TF + fr("12 × 0 = {B}"),
-             a="False. 12 lots of 0 = 0."),
+        dict(wide=True, prompt="Complete.", work=fr("11 × 1 = {B}&emsp;&emsp;11 × 0 = {B}"), a="11 and 0"),
+        dict(wide=True, prompt="15 × 0 = 15. Circle True or False. Explain.", work=TF + fr("15 × 0 = {B}"),
+             a="False. 15 lots of 0 = 0."),
     ],
 )
 L["student_intro"] = "In this lesson we will multiply by 1 and by 0. We use plates to see groups of 1 and groups of 0."
-finish_warm(L, WARM4, "Give a multiplication chart for boxes 1 and 2, the column method for box 3 and a number line in 100s for box 4.")
+finish_warm(L, WARM4, "Give a multiplication chart for box 1, base 10 blocks for box 2, the column method for box 3 and a number line in 100s for box 4.")
 
 L["guide_src"] = "Guide D · WRM Y4 · Autumn · Block 4 · Step 11 · Multiply by 1 and 0"
 L["guide_url"] = "https://drive.google.com/file/d/1X9VH8xCQgYoHZVZ4YIlHEoR0rRB41Qh_/view"
@@ -129,7 +129,7 @@ L["guide"] = guide(
     dnm="× 1 is not + 1 and × 0 is not + 0: 12 × 0 = 0, not 12. A big factor × 0 is still 0.",
     model="Plates with 1 strawberry each, then empty plates (groups of 0); keep both pictures side by side.",
     avoid="Stating the rule before students see it in the pictures; saying “times zero is the number”.",
-    strands=["multiplication facts (fluency)", "times tables (last week)", "subtract 3-digit numbers (last month)", "rounding (last term)"],
+    strands=["multiplication facts (fluency)", "add 2-digit numbers (last week)", "subtract 3-digit numbers (last month)", "rounding (last term)"],
     checks=["4 × 3 = 12.", "12 + 0 = 12.", "12 + 1 = 13."],
     gate="if students cannot read a picture as “___ groups of ___”, build groups on real plates with cubes first, then take the cubes away.",
     vocab=[("factor", "a number we multiply"), ("product", "the answer when we multiply"), ("zero", "0, none")],
@@ -145,7 +145,7 @@ L["guide"] = guide(
     stuck="Draw empty plates for × 0 and plates of 1 for × 1. Ask: “Is the answer the number, or 0?”",
     indep="Check every student's first ★ problem within 2 minutes. Read each problem aloud.",
     skip="Protect: a × 1 = a and a × 0 = 0 from the pictures. Leave the “Find b” grouping problem and the cards (★★★) until the rules are secure.",
-    exits=["6 × 1 = 6 and 6 × 0 = 0.", "False: 12 lots of 0 = 0."],
+    exits=["11 × 1 = 11 and 11 × 0 = 0.", "False: 15 lots of 0 = 0."],
     show="Show 379 × 0 and 1 × 7. “Which is greater? Convince me.” (0 and 7, so 1 × 7.)",
     stems="“___ lots of 1 = ___.” “___ lots of 0 = 0.” “When a factor is 1, the product is the other factor.” “When a factor is 0, the product is 0.”",
     support="Paper plates and cubes, counters, a multiplication chart.",
@@ -157,7 +157,7 @@ L["learn_guide"] = gd(intro="In this part we learn 3 words: factor, product and 
                       tier2="Real plates and cubes: put 1 cube on each plate, count, then take the cubes away and count again.",
                       watch="Students who say 4 × 0 = 4. Response: “Look at the plates. How many strawberries now?”")
 
-attach(L, {
+_NOTES = {
     "prereq": [
         N("In this problem we multiply.", "4 × 3 is 4 groups of 3: 12.", ["4 groups.", "3 in each.", "12."], "Frame: “4 groups of 3 = ___.”",
           "Draw 4 plates with 3 dots each.", "Writing 7. Response: “That is 4 + 3. We need 4 groups of 3.”", tools=[EQG(4, 3)]),
@@ -216,9 +216,80 @@ attach(L, {
           tell="“Look for a 0 first.”", reveals="Applies a × 0 = 0 to a long chain."),
     ],
     "exit": [
-        N("In this problem we multiply by 1 and 0.", "6 lots of 1 = 6. 6 lots of 0 = 0.", ["× 1: 6.", "× 0: 0."], "Read the question aloud.",
-          "Read aloud; no prompting.", "Writing 7 or 6 for 6 × 0. Note it.", reveals="Both rules applied."),
-        N("In this problem we test 12 × 0 = 12.", "12 lots of 0 = 0, so False.", ["Circle False.", "Write 0."], "Read it aloud.", "Read aloud.",
+        N("In this problem we multiply by 1 and 0.", "11 lots of 1 = 11. 11 lots of 0 = 0.", ["× 1: 11.", "× 0: 0."], "Read the question aloud.",
+          "Read aloud; no prompting.", "Writing 12, or 11 for 11 × 0. Note it.", reveals="Both rules applied."),
+        N("In this problem we test 15 × 0 = 15.", "15 lots of 0 = 0, so False.", ["Circle False.", "Write 0."], "Read it aloud.", "Read aloud.",
           "Circling True. Note it.", reveals="Catches the × 0 and × 1 mix-up."),
     ],
-})
+}
+
+# Tools for every problem (pre-loaded with its numbers) and the Visual / concrete support card (27 Nov).
+NL = lambda a, b, jumps: {"k": "numberline", "from": a, "to": b, "step": 1, "jumps": jumps}
+_TOOLS = {
+    "prereq": [[EQG(4, 3), ARR(4, 3)], [NL(10, 14, []) | {"marks": [12]}], [NL(10, 14, [[12, 13, "+1"]])]],
+    "ido": [[EQG(4, 1), ARR(4, 1)], [EQG(4, 0)], [ARR(5, 1), ARR(5, 3)]],
+    "wedo": [[EQG(6, 1)], [EQG(8, 0)], [EQG(9, 0)], [EQG(379, 0), EQG(1, 7)]],
+    "youdo": [[EQG(5, 1)], [EQG(3, 1), EQG(1, 9), EQG(7, 0)], [{"k": "equalgroups", "groups": 1, "each": "?", "total": 14, "answer": 14}, {"k": "equalgroups", "groups": 12, "each": "?", "total": 0, "answer": 0}],
+              [EQG(95, 0), EQG(0, 16)], [{"k": "equalgroups", "groups": 37, "each": "?", "total": 0, "answer": 0}, {"k": "equalgroups", "groups": 25, "each": "?", "total": 25, "answer": 1}],
+              [EQG(1, 8), NL(0, 10, [[8, 9, "+1"]])], [ARR(3, 6), ARR(6, 8)], [EQG(3, 0)]],
+    "exit": [[EQG(11, 1), EQG(11, 0)], [EQG(15, 0)]],
+}
+S = lambda concrete, visual, say, ideas, tools: dict(concrete=concrete, visual=visual, say=say, ideas=ideas, tools=tools)
+G1 = lambda n, what="cube": S([f"Put out {n} paper plates.", f"Put 1 {what} on each plate.", f"Count all the {what}s: {n}."], [f"Draw {n} circles.", "Draw 1 dot in each.", "Count the dots."],
+                              f"“{n} lots of 1 = {n}. When a factor is 1, the product is the other factor.”", "Turn it round: 1 plate with " + str(n) + " cubes is the same total.", [EQG(n, 1)])
+G0 = lambda n: S([f"Put out {n} paper plates.", "Put nothing on them.", "Count the cubes: 0."], [f"Draw {n} empty circles.", "Count the dots: 0."],
+                 f"“{n} lots of 0 = 0. When a factor is 0, the product is 0.”", "Put 1 cube on each plate first, then take them all away.", [EQG(n, 0)])
+_SUP = {
+    "prereq": [
+        S(["Put out 4 plates.", "Put 3 cubes on each plate.", "Count in 3s: 12."], ["Draw 4 circles with 3 dots each.", "Count in 3s."], "“4 groups of 3 = 12.”", "Skip count 3, 6, 9, 12 on fingers.", _TOOLS["prereq"][0]),
+        S(["Make 12 with cubes.", "Add no cubes.", "Count: still 12."], ["Draw 12 on a number line.", "Jump 0: stay on 12."], "“Adding 0 adds nothing.”", "Compare with 12 × 0 later in the lesson.", _TOOLS["prereq"][1]),
+        S(["Make 12 with cubes.", "Add 1 cube: 13."], ["Draw a number line.", "Jump 1 from 12 to 13."], "“1 more than 12 is 13.”", "Say the number after 12.", _TOOLS["prereq"][2]),
+    ],
+    "ido": [G1(4, "strawberry"), G0(4),
+            S(["Put out 5 plates with 1 cube each: 5.", "Make 3 groups of that 5: 15."], ["Draw 5 dots. Ring them as 1 group of 5.", "Draw 3 groups of 5.", "Count in 5s."],
+              "“× 1 does not change the number, so 5 × 1 × 3 = 5 × 3.”", "Cover the × 1 with a finger.", _TOOLS["ido"][2])],
+    "wedo": [G1(6, "strawberry"), G0(8),
+             S(["Put out 9 plates.", "Put 0 cubes on each.", "Count the cubes: 0."], ["Draw 9 empty circles.", "Count the dots: 0."], "“9 lots of 0 = 0, not 9.”", "Ask: “Is that × 1 or × 0?”", _TOOLS["wedo"][2]),
+             S(["Show 0 cubes for 379 × 0.", "Show 1 plate with 7 cubes for 1 × 7.", "Which pile has more?"], ["Write 379 × 0 = 0 and 1 × 7 = 7.", "Compare 0 and 7."],
+               "“379 groups of nothing is still nothing.”", "Forced choice: “Is it 379 or 0?”", _TOOLS["wedo"][3])],
+    "youdo": [G1(5, "strawberry"),
+              S(["Plates: 3 plates of 1 cube, 1 plate of 9 cubes, 7 empty plates.", "Count each."], ["Draw each one with circles and dots."], "“× 1: the other factor. × 0: 0.”", "Look for the 1 or the 0 first.", _TOOLS["youdo"][1]),
+              S(["1 plate with how many cubes makes 14? 14.", "12 plates: how many on each to make 0? 0."], ["Draw 1 circle with 14 dots.", "Draw 12 empty circles."], "“Which rule fits: × 1 or × 0?”", "Try a number and check.", _TOOLS["youdo"][2]),
+              S(["Model each one with plates and cubes.", "Which ones have 0 cubes in all?"], ["Circle each 0 factor.", "Write the product next to each."], "“A factor of 0 makes the product 0.”", "The 0 can be first or second.", _TOOLS["youdo"][3]),
+              S(["37 plates: what goes on each to make 0? Nothing: 0.", "25 plates: what goes on each to make 25? 1."], ["Write 37 × 0 = 0 and 25 × 1 = 25."], "“Product 0: b is 0. Same number: b is 1.”", "Forced choice: 0 or 1.", _TOOLS["youdo"][4]),
+              S(["Put 1 plate with 8 cubes.", "Count: 8, not 9."], ["Draw 1 circle with 8 dots.", "Draw 8 + 1 on a number line: that is 9."], "“1 × 8 is 1 group of 8. Eva added.”", "Compare + 1 and × 1 side by side.", _TOOLS["youdo"][5]),
+              S(["Write 3, 6, 8 on cards for each side.", "Match the cards with string."], ["Draw lines from each factor on the left to the same factor on the right."], "“Same factors, grouped in a different way: same product.”", "Do not work it out: match.", _TOOLS["youdo"][6]),
+              S(["Put the 6 cards in a row.", "Cover all but the 0.", "Any number × 0 = 0."], ["Circle the 0 card.", "Write: a factor is 0, so the product is 0."], "“If one factor is 0, the product is 0.”", "Start with 3 × 0, then add more cards.", _TOOLS["youdo"][7])],
+    "exit": [S(["Use plates and cubes."], ["Draw circles and dots."], "“× 1: the same number. × 0: 0.”", "Exit ticket: support only after the student tries alone.", _TOOLS["exit"][0]),
+             S(["Use empty plates."], ["Draw 15 empty circles."], "“15 lots of 0 = 0.”", "Exit ticket: support only after the student tries alone.", _TOOLS["exit"][1])],
+}
+for _sec, _ss in _SUP.items():
+    assert len(_ss) == len(_NOTES[_sec]) == len(_TOOLS[_sec]), _sec
+    for _n, _s, _t in zip(_NOTES[_sec], _ss, _TOOLS[_sec]):
+        _n["tools"] = _t
+        _n["support"] = _s
+attach(L, _NOTES)
+
+# Warm-up teacher wording, tools and support for each of the 4 boxes (27 Nov).
+L["warm4_guides"] = [
+    gd(intro="In this box we multiply by 3.", steps=["Read 8 × 3.", "Count in 3s 8 times.", "Write 24."],
+       point="8 × 3 is 8 groups of 3.", ell="Frame: “8 × 3 = ___.”", tier2="Give a multiplication chart.",
+       watch="Writing 11 (8 + 3). Response: “8 groups of 3.”", tools=[MCH(3), EQG(8, 3)],
+       support=S(["Make 8 groups of 3 counters.", "Count in 3s: 24."], ["Draw 8 circles with 3 dots each.", "Count in 3s."], "“8 groups of 3.”", "Use 4 × 3 = 12, then double.", [EQG(8, 3)])),
+    gd(intro="In this box we add.", steps=["Write 56 + 27 in columns.", "Ones: 6 + 7 = 13. Write 3, carry 1 ten.", "Tens: 5 + 2 + 1 = 8.", "Write 83."],
+       point="13 ones is 1 ten and 3 ones, so we regroup.", ell="Frame: “56 + 27 = ___.”", tier2="Give base 10 blocks.",
+       watch="Writing 713 (no regrouping). Response: “13 ones: make a ten.”", tools=[{"k": "column", "op": "+", "a": 56, "b": 27, "mode": "steps"}],
+       support=S(["Make 56 and 27 with tens and ones.", "Put the ones together: 13. Swap 10 ones for 1 ten.", "Count: 83."], ["Draw a number line.", "Jump 20 from 56 to 76, then 7 to 83."],
+                 "“10 ones make 1 ten.”", "Add 56 + 20 first.", [{"k": "numberline", "from": 50, "to": 90, "step": 5, "marks": [56], "jumps": [[56, 76, "+20"], [76, 83, "+7"]]}])),
+    gd(intro="In this box we subtract 3-digit numbers.", steps=["Write 503 − 128 in columns.", "Ones: 3 − 8? No tens: exchange 1 hundred for 10 tens, then 1 ten for 10 ones.", "13 − 8 = 5. 9 − 2 = 7. 4 − 1 = 3.", "Write 375."],
+       point="When a place is 0, we exchange from the next place first.", ell="Frame: “503 − 128 = ___.”", tier2="Give base 10 blocks.",
+       watch="Writing 425 (smaller from bigger). Response: “Top number first. Exchange.”", tools=[{"k": "column", "op": "−", "a": 503, "b": 128, "mode": "steps"}],
+       support=S(["Make 503 with base 10 blocks.", "Exchange 1 hundred for 10 tens, then 1 ten for 10 ones.", "Take away 128: 375."], ["Draw a number line.", "Jump back 100 from 503 to 403, then 28 to 375."],
+                 "“No tens, so exchange a hundred first.”", "Check: 375 + 128 = 503.", [{"k": "numberline", "from": 370, "to": 510, "step": 10, "marks": [503], "jumps": [[503, 403, "− 100"], [403, 375, "− 28"]]}])),
+    gd(intro="In this box we round to the nearest 100.", steps=["238 is between 200 and 300.", "Look at the tens digit: 3.", "3 is less than 5: round down.", "Write 200."],
+       point="238 is closer to 200 than to 300.", ell="Frame: “238 rounds to ___.”", tier2="Give a number line 200 to 300.",
+       watch="Writing 300. Response: “Which hundred is 238 closer to?”", tools=[{"k": "numberline", "from": 200, "to": 300, "step": 10, "marks": [238]}],
+       support=S(["Put a counter on 238 on a 200 to 300 number line.", "Count the steps to 200 and to 300."], ["Draw the number line.", "Mark 250 in the middle.", "238 is before the middle."],
+                 "“Before the middle, round down.”", "Round 23 to the nearest 10 first.", [{"k": "numberline", "from": 200, "to": 300, "step": 10, "marks": [238, 250]}])),
+]
+for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g

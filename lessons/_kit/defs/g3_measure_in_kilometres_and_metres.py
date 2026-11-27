@@ -12,12 +12,13 @@ from defs._yb64 import (N, attach, finish_warm, guide, gd, big, fr, frs, TF, wq,
 SP = "&nbsp;&nbsp;&nbsp;"
 P2 = lambda *x: fr(SP.join(x))
 KM = CONV_T("km-m")
+S = lambda concrete, visual, say, ideas, tools: dict(concrete=concrete, visual=visual, say=say, ideas=ideas, tools=tools)
 
 WARM4 = [
     calc("6 × 9 =", "54", "Multiply", "fluency"),
     calc("460 ÷ 10 =", "46", "Divide by 10", "last week"),
     Wm(wq("Count the sides of a pentagon.", None, "{B} sides"), "5", "A pentagon has ___ sides.", "Shape", "last month"),
-    calc("3,450 + 1,280 =", "4,730", "Add 4-digit numbers", "last term"),
+    calc("345 + 128 =", "473", "Add 3-digit numbers", "last term"),
 ]
 
 L = dict(
@@ -42,7 +43,7 @@ L = dict(
     ),
     ido=[
         dict(prompt="The road is 3 km long. Convert to meters.", svg=road("Home", "Souq", "3 km"), work=fr("3 km = {B} m"), a="3,000 m",
-             notes="1 km = 1,000 m. 3 km is 3 lots of 1,000 m: 3,000 m."),
+             notes="1 km = 1,000 m. 3 km is 3 groups of 1,000 m: 3,000 m."),
         dict(prompt="The walk is 4 km and 800 m. Write it in meters.", svg=road("School", "Beach", "", parts=[("4 km", .8), ("800 m", .2)]),
              work=fr("4 km 800 m = {B} m"), a="4,800 m", notes="4 km is 4,000 m. Add the 800 m: 4,000 + 800 = 4,800 m."),
     ],
@@ -57,21 +58,21 @@ L = dict(
         dict(stars=1, prompt="Write the distance in meters.", svg=road("Mosque", "Shop", "", parts=[("2 km", .75), ("400 m", .25)]),
              work=fr("2 km 400 m = {B} m"), a="2,400 m"),
         dict(stars=1, prompt="Circle the best unit for the length of a football field.", work=mc(["mm", "cm", "m", "km"]), a="c) m"),
-        dict(stars=2, prompt="Write &gt;, &lt; or =.", work=P2("3 km {B} 3,100 m", "4 km 300 m {B} 4,300 m"), a="&lt;; ="),
+        dict(stars=2, prompt="Write &gt;, &lt; or =.", work=P2("3 km {B} 3,100 m", "4 km 300 m {B} 4,300 m"), a="3 km < 3,100 m (3,000 m); 4 km 300 m = 4,300 m"),
         dict(stars=2, prompt="Circle True or False.", work=tf_rows("1 km = 100 m", "2 km = 2,000 m", "1,500 m = 1 km 500 m"), a="False, True, True"),
         dict(stars=2, prompt="Order from shortest to longest.", work=big("1 km 200 m · 900 m · 2 km") + fr("{B}, {B}, {B}"), a="900 m, 1 km 200 m, 2 km"),
         dict(stars=3, prompt="Noor runs 1 km 500 m on Monday. She runs 2 km 800 m on Tuesday. How far does she run in total?",
              work=frs("{B} m + {B} m = {B} m", "= {B} km {B} m"), a="1,500 + 2,800 = 4,300 m = 4 km 300 m", multistep=True),
-        dict(stars=3, prompt="A walk is 650 m. How many more meters make 1 km? Explain how you know.", work=fr("1,000 − 650 = {B} m"),
-             a="350 m. 1 km = 1,000 m.", multistep=True),
+        dict(stars=3, prompt="A walk is 650 m. How many more meters make 1 km? Explain how you know.", work=fr("{B} m") + fr("I know because 1 km = {B} m."),
+             a="350 m. 1 km = 1,000 m, and 1,000 − 650 = 350.", multistep=True),
     ],
     exit=[
-        dict(wide=True, prompt="Complete.", work=fr("There are {B} meters in 1 kilometer."), a="1,000"),
-        dict(wide=True, prompt="Which is greater? Circle.", work=mc(["4 km", "4 km 300 m"]), a="b) 4 km 300 m (4,300 m &gt; 4,000 m)"),
+        dict(prompt="Complete.", work=fr("There are {B} meters in 1 kilometer."), a="1,000"),
+        dict(prompt="Which is greater? Circle.", work=mc(["5 km 600 m", "5,060 m"]), a="a) 5 km 600 m (5,600 m is greater than 5,060 m)"),
     ],
 )
 L["student_intro"] = "In this lesson we will measure long distances in kilometers. 1 kilometer is 1,000 meters."
-finish_warm(L, WARM4, "Give a multiplication chart for box 1, a place value chart for box 2, shape cards for box 3 and grid paper for box 4.")
+finish_warm(L, WARM4, "Give a multiplication chart for box 1, a place value chart for box 2, shape cards for box 3 and base 10 blocks for box 4.")
 
 L["guide_src"] = "Guide D · WRM Y4 · Spring · Block 2 · Step 1 · Measure in kilometres and metres"
 L["guide"] = guide(
@@ -79,7 +80,7 @@ L["guide"] = guide(
     dnm="1 km = 1,000 m (not 100). Compare the km first, then the m: 2 km 50 m is longer than 1 km 750 m.",
     model="A long road bar: the whole distance on top, split into a km part and an m part (part-whole).",
     avoid="Comparing only the meters (50 m &lt; 750 m); 1 km = 100 m; perimeter (later steps); customary units.",
-    strands=["multiply (fluency)", "divide by 10 (last week)", "shape (last month)", "add 4-digit numbers (last term)"],
+    strands=["multiply (fluency)", "divide by 10 (last week)", "shape (last month)", "add 3-digit numbers (last term)"],
     checks=["1 m = 100 cm.", "1,000 − 300 = 700.", "A pencil is measured in cm."],
     gate="if 1 m = 100 cm is not secure, measure with a meter stick first (TA pre-teach).",
     vocab=[("kilometer (km)", "1 km = 1,000 m"), ("meter (m)", "1 m = 100 cm"), ("distance", "how far it is")],
@@ -93,7 +94,7 @@ L["guide"] = guide(
     stuck="Use a number line 0 to 1,000 m in 100s. Show 1 km as 10 jumps of 100 m.",
     indep="Check every student's first ★ problem within 2 minutes. Read each word problem aloud.",
     skip="Protect: 1 km = 1,000 m and km + m in meters (★). Leave ordering and word problems until it is secure.",
-    exits=["1,000. Shows: knows the fact.", "4 km 300 m. Shows: compares km, then m."],
+    exits=["1,000. Shows: knows the fact.", "5 km 600 m (5,600 m is greater than 5,060 m). Shows: makes the units the same, then compares."],
     show="Display “2 km 50 m ◯ 1 km 750 m”. “Do you agree with Tiny that the first is smaller? Prove it.”",
     stems="“1 kilometer is 1,000 meters.” “This distance is ___ km and ___ m.” “___ is longer because ___.”",
     support="A meter stick, a 0 to 1,000 m number line, a map of Doha with distances, a place value chart.",
@@ -105,7 +106,7 @@ L["learn_guide"] = gd(intro="In this part we learn 3 words: kilometer, meter, di
                       tier2="Hold a meter stick. Count 10 jumps of 100 m on a number line to 1,000 m.",
                       watch="Students who say 1 km = 100 m. Response: “Kilo means 1,000.”")
 
-attach(L, {
+_NOTES = {
     "prereq": [
         N("In this problem we recall a fact.", "1 m = 100 cm.", ["Look at a meter stick.", "Write 100."], "Frame: “1 m = ___ cm.”", "Meter stick.",
           "Writing 10. Response: “Count the cm on the meter stick.”", stuck="Gate: if this is not secure, measure with a meter stick first.", tools=[CONV_T("m-cm")]),
@@ -155,9 +156,91 @@ attach(L, {
           tell="“Count on to 1,000.”", reveals="Finds the difference to 1 km. Skip if overloaded.", tools=[NL_T(600, 1000, 50)]),
     ],
     "exit": [
-        N("In this problem we recall the fact.", "1,000.", ["Kilo means 1,000."], "Read the question aloud.", "Read aloud; no prompting.",
-          "Writing 100. Note it.", reveals="Knows 1 km = 1,000 m."),
-        N("In this problem we compare.", "4 km 300 m = 4,300 m &gt; 4,000 m.", ["Same km; compare the m."], "Read the question aloud.", "Read aloud.",
-          "Circling 4 km. Note it.", reveals="Compares km, then m."),
+        N("In this problem we recall the fact.", "1 kilometer is 1,000 meters: kilo means 1,000.", ["Say “1 km = 1,000 m.”", "Write 1,000."], "Read the question aloud.", "Read aloud; no prompting.",
+          "Writing 100. Note it.", reveals="Knows 1 km = 1,000 m.", tools=[KM]),
+        N("In this problem we compare.", "Make the units the same: 5 km 600 m = 5,600 m. 5,600 m is greater than 5,060 m.", ["Change 5 km 600 m to m: 5,600 m.", "Compare 5,600 and 5,060.", "Circle a)."],
+          "Read the question aloud.", "Read aloud.", "Circling 5,060 m (sees 60 vs 600 wrongly). Note it.", reveals="Compares km, then m.", tools=[PW_T(5600, [5000, 600]), KM]),
     ],
-})
+}
+
+# Visual / concrete support card for every problem (27 Nov), in the order of the lists above.
+_KMM = lambda k, m, ideas: S([f"Use place value cards: {k} thousands card (each 1,000 m) and a {m} card.", f"Put the {m} card on the 0s of the 1,000s card.",
+                              f"Read the number: {k * 1000 + m:,} m."],
+                             ["Draw a road bar.", f"Split it into a km part ({k} km = {k * 1000:,} m) and an m part ({m} m).", f"Add: {k * 1000:,} + {m} = {k * 1000 + m:,} m."],
+                             "“Change the km to m first: 1 km is 1,000 m. Then add the m.”", ideas, [PW_T(k * 1000 + m, [k * 1000, m]), KM])
+_UNIT = lambda what, u, ideas: S([f"Hold a ruler (cm), a meter stick (m) and point out of the window to a far place (km).", f"Ask: is {what} short, medium or very long?"],
+                                 ["Draw 3 boxes: cm (short), m (medium), km (very long).", f"Draw {what} in the right box."],
+                                 f"“Short things: cm. Rooms and fields: m. Roads between towns: km. So {u}.”", ideas, [CONV_T("m-cm"), KM])
+_SUP = {
+    "prereq": [
+        S(["Lay a meter stick on the floor.", "Count the cm in 10s: 10, 20 ... 100."], ["Draw a bar of 1 m.", "Mark 10 parts of 10 cm."], "“1 m is 100 cm.”",
+          "Lay 10 rulers of 10 cm end to end.", [CONV_T("m-cm")]),
+        S(["Make 1,000 with 10 hundred flats.", "Take away 3 flats.", "Count: 7 hundreds = 700."], ["Draw a number line 0 to 1,000 in 100s.", "Jump back 3 hundreds."],
+          "“10 hundreds take away 3 hundreds is 7 hundreds.”", "Do 10 − 3 first.", [NL_T(0, 1000, 100)]),
+        _UNIT("a pencil", "cm", "Hold a pencil next to a ruler."),
+    ],
+    "ido": [
+        S(["Lay 3 cards of 1,000 m in a line.", "Count in 1,000s: 1,000, 2,000, 3,000."], ["Draw a number line in 1,000s.", "Jump 3 times."],
+          "“1 kilometer is 1,000 meters. 3 km is 3 groups of 1,000 m.”", "Do 1 km first, then 2 km.", [KM, NL_T(0, 3000, 1000)]),
+        _KMM(4, 800, "Say “4 thousand 800”."),
+    ],
+    "wedo": [
+        _UNIT("the road from Doha to Al Khor", "km", "Show the distance on a map of Qatar."),
+        _KMM(7, 350, "For 2,500 m: how many whole 1,000s? 2 km, and 500 m left."),
+        S(["Write both distances in m on cards: 2,050 m and 1,750 m.", "Compare the thousands first: 2 is more than 1."],
+          ["Draw a number line 0 to 3,000 m.", "Mark 1,750 and 2,050.", "The one further right is longer."],
+          "“Compare the km first: 2 km is more than 1 km.”", "Ask: “Which has more whole km?”", [NL_T(0, 3000, 500)]),
+    ],
+    "youdo": [
+        S(["Lay 5 cards of 1,000 m: 5,000 m.", "Count 6,000 m in 1,000s: 6 cards, so 6 km."], ["Draw a number line in 1,000s.", "Count the jumps."],
+          "“1 km = 1,000 m.”", "Count in 1,000s aloud first.", [KM, NL_T(0, 6000, 1000)]),
+        _KMM(2, 400, "Point to the km part, then the m part of the road."),
+        _UNIT("a football field", "m", "A football field is about 100 big steps."),
+        S(["Write 3 km as 3,000 m on a card.", "Put it next to 3,100 m.", "Compare the hundreds: 0 is less than 1."], ["Draw a number line 2,900 to 3,200.", "Mark 3,000 and 3,100."],
+          "“Make the units the same, then compare.”", "Do the second row the same way: 4,300 = 4,300.", [KM, NL_T(2900, 3200, 100)]),
+        S(["Use the fact card: 1 km = 1,000 m.", "Check each line against the card."], ["Draw a bar of 1 km split into 1,000 m.", "Draw 1,500 m as 1 km and 500 m."],
+          "“Kilo means 1,000.”", "Check line 1 together first.", [KM]),
+        S(["Write each distance in m on a card: 1,200 m, 900 m, 2,000 m.", "Put the cards in order."], ["Draw a number line 0 to 2,000.", "Mark each distance."],
+          "“Make the units the same, then order.”", "Find the shortest first.", [NL_T(0, 2000, 200)]),
+        S(["Change both runs to m: 1,500 m and 2,800 m.", "Add with base 10 blocks: 4,300 m.", "Change back: 4 km 300 m."], ["Draw a bar model: 2 parts, 1,500 and 2,800.", "Add the parts."],
+          "“Change to meters, add, then change back.”", "Add the thousands first: 1,000 + 2,000.", [{"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [1500, 2800], "unit": "m", "answer": 4300}]),
+        S(["Walk along a number line from 650.", "Count on to 700 (50), then to 1,000 (300).", "50 + 300 = 350 m."], ["Draw a bar of 1,000 m.", "Write 650 in one part.", "Find the other part."],
+          "“1 km is 1,000 m. Count on from 650 to 1,000.”", "Count on to the next hundred first.", [NL_T(600, 1000, 50), PW_T(1000, [650, "?"])]),
+    ],
+    "exit": [
+        S(["Hold up the 1,000 m card.", "Say “1 km = 1,000 m.”"], ["Draw a bar of 1 km split into 10 parts of 100 m."], "“Kilo means 1,000.”",
+          "Exit ticket: support only after the student tries alone.", [KM]),
+        S(["Write 5 km 600 m as 5,600 m on a card.", "Put it next to 5,060 m.", "Compare the hundreds: 6 is more than 0."], ["Draw a number line 5,000 to 5,700.", "Mark both distances."],
+          "“Make the units the same, then compare.”", "Exit ticket: support only after the student tries alone.", [PW_T(5600, [5000, 600])]),
+    ],
+}
+for _sec, _ss in _SUP.items():
+    assert len(_ss) == len(_NOTES[_sec]), _sec
+    for _n, _s in zip(_NOTES[_sec], _ss):
+        _n["support"] = _s
+attach(L, _NOTES)
+
+# Warm-up teacher wording, tools and support for each of the 4 boxes (27 Nov).
+L["warm4_guides"] = [
+    gd(intro="In this box we multiply.", steps=["Read 6 × 9.", "Think 6 × 10 = 60.", "Take away 1 group of 6: 54.", "Write 54."],
+       point="6 × 9 is 6 groups of 9: 6 tens take away 6.", ell="Frame: “6 × 9 = ___.”", tier2="Give a multiplication chart, 9s column.",
+       watch="Writing 15 (6 + 9). Response: “6 groups of 9, not 6 + 9.”", tools=[{"k": "multchart", "hit": [6, 9]}, {"k": "array", "rows": 6, "cols": 9, "showTotal": True}],
+       support=S(["Make 6 rows of 10 counters: 60.", "Take 1 counter off each row: 54."], ["Draw an array: 6 rows of 9.", "Count in 9s."], "“9 is 1 less than 10.”",
+                 "Use the 9s finger trick only after the array.", [{"k": "array", "rows": 6, "cols": 9, "showTotal": True}])),
+    gd(intro="In this box we divide by 10.", steps=["Read 460 ÷ 10.", "How many tens in 460?", "46 tens.", "Write 46."],
+       point="Dividing by 10: every digit moves one place to the right.", ell="Frame: “There are ___ tens in 460.”", tier2="Give a place value chart.",
+       watch="Writing 406 (moved one digit). Response: “Every digit moves.”", tools=[{"k": "pvchart", "digits": 460}],
+       support=S(["Make 460 with 4 flats and 6 rods.", "Exchange the flats for rods: 46 rods."], ["Write 460 on a place value chart.", "Draw arrows one place right."],
+                 "“How many tens in 460?”", "Do 60 ÷ 10 first.", [{"k": "bundles", "tens": 46, "ones": 0}])),
+    gd(intro="In this box we count the sides of a pentagon.", steps=["Draw or hold a pentagon.", "Count each side once.", "Write 5."],
+       point="A pentagon has 5 straight sides.", ell="Frame: “A pentagon has ___ sides.”", tier2="Give a pentagon shape card.",
+       watch="Writing 6 (thinks of a hexagon). Response: “Count the sides with a finger.”", tools=[{"k": "shapes2d", "shape": "pentagon", "show": ["sides"]}],
+       support=S(["Hold a pentagon shape.", "Touch and count each side."], ["Draw a pentagon.", "Number the sides 1 to 5."], "“Penta means 5.”",
+                 "Compare with a square: 4 sides.", [{"k": "shapes2d", "shape": "pentagon", "show": ["sides"]}])),
+    gd(intro="In this box we add 3-digit numbers.", steps=["Write 345 + 128 in columns.", "Ones: 5 + 8 = 13. Exchange 10 ones for 1 ten.", "Tens: 4 + 2 + 1 = 7.", "Hundreds: 3 + 1 = 4: 473."],
+       point="We exchange 10 ones for 1 ten.", ell="Frame: “345 + 128 = ___.”", tier2="Give base 10 blocks.",
+       watch="Writing 4,613 or 463 (no exchange). Response: “13 ones: exchange 10 ones for 1 ten.”", tools=[{"k": "column", "op": "+", "a": 345, "b": 128}],
+       support=S(["Make 345 and 128 with base 10.", "Put the ones together: 13. Exchange.", "Count: 473."], ["Draw a number line.", "Jump 100, then 20, then 8 from 345."],
+                 "“10 ones make 1 ten.”", "Try 45 + 28 first.", [{"k": "pvchart", "digits": 345}])),
+]
+for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g
