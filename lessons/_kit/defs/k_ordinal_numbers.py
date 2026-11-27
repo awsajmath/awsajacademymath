@@ -297,3 +297,72 @@ L["warm4_guides"] = [
         support=dict(concrete=["Hold up 9 fingers.", "Fold down 4.", "Count the fingers up: 5."], visual=["Draw 9 dots in a ten frame.", "Cross out 4.", "Count the rest: 5."],
                      say="“9 take away 4 is 5.”", tools=[{"k": "tenframe", "count": 9}, {"k": "fingers", "n": 5}])),
 ]
+
+# ---------- best tools (27 Nov; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------
+# Ordinal position: the line-up behind a flag (planned seqcards line-up mode: tap a thing to read 1st, 2nd, 3rd ...
+# last; take one away and the places change) first; the same pictures in a line (built picture counters) second; number
+# cards 1 to n laid under the line (the place numbers) third.
+from lessons import set_best, set_support_tools  # noqa: E402
+LU = lambda items, **k: dict({"k": "seqcards", "set": "lineup", "items": items, "front": "left"}, **k)
+C = lambda *cols: [{"kind": "cube", "color": c} for c in cols]
+K = lambda kind, n: [{"kind": kind} for _ in range(n)]
+OB = lambda items: {"k": "objects", "items": [dict(i, n=1) for i in items]}
+NC = lambda n: {"k": "numcards", "from": 1, "to": n}
+set_best(L, {
+    "warm": [
+        [{"k": "cube", "towers": [3, 3]}, {"k": "tenframe", "count": 3, "count2": 3}, {"k": "fingers", "n": 6}],
+        [{"k": "shapes2d", "shapes": ["square", "circle", "triangle"], "show": ["vertices"]}, {"k": "patternblocks", "pieces": ["square", "triangle"]}],
+        [{"k": "scale", "mode": "balance", "left": ["cup"], "right": ["apple"]}, {"k": "objects", "items": [{"kind": "cup", "n": 1}, {"kind": "apple", "n": 1}]}],
+        [{"k": "tenframe", "count": 9}, {"k": "fingers", "n": 9}, {"k": "numberline", "from": 0, "to": 10, "jumps": [[9, 8, "-1"], [8, 7, "-1"], [7, 6, "-1"], [6, 5, "-1"]]}],
+    ],
+    "prereq": [
+        [{"k": "countmat", "n": 6, "kind": "cube", "layout": "line"}, OB(C("red", "blue", "yellow", "green", "purple", "orange")), NC(6)],
+        [{"k": "numbertrack", "from": 1, "to": 6, "hide": [6], "marker": 5}, {"k": "numcards", "from": 1, "to": 6, "hide": [6]}],
+        [LU([{"kind": "car", "color": c} for c in ("red", "blue", "green")], marker=1, ask="position", answer="1st"), OB([{"kind": "car", "color": c} for c in ("red", "blue", "green")])],
+    ],
+    "ido": [
+        [LU(C("red", "blue", "yellow", "green", "purple"), marker=3, ask="position", answer="yellow"), OB(C("red", "blue", "yellow", "green", "purple")), NC(5)],
+        [LU([{"kind": "car", "color": c} for c in ("red", "blue", "green", "yellow")], marker="last", ask="position", answer="yellow"), OB([{"kind": "car", "color": c} for c in ("red", "blue", "green", "yellow")]), NC(4)],
+    ],
+    "wedo": [
+        [{"k": "seqcards", "set": "events", "cards": ["1st", "2nd", "3rd"]}, {"k": "seqcards", "set": "events", "cards": ["first", "second", "third"]}, NC(3)],
+        [LU([{"kind": "circle"}, {"kind": "square"}, {"kind": "triangle"}, {"kind": "star"}, {"kind": "heart"}], marker=4, ask="position", answer="star"), {"k": "shapes2d", "shapes": ["circle", "square", "triangle"]}, NC(5)],
+        [LU(K("cube", 6), marker=5, ask="position"), {"k": "objects", "kind": "cube", "n": 6}, NC(6)],
+        [LU(C("red", "blue", "yellow", "green"), remove=0, marker="yellow", ask="position", answer="2nd"), OB(C("red", "blue", "yellow", "green")), NC(4)],
+    ],
+    "youdo": [
+        [LU(K("apple", 4), marker=2, ask="position"), {"k": "objects", "kind": "apple", "n": 4}, NC(4)],
+        [LU(C("green", "red", "yellow", "blue"), marker="last", ask="position", answer="blue"), OB(C("green", "red", "yellow", "blue")), NC(4)],
+        [LU([{"kind": "circle"}, {"kind": "star"}, {"kind": "square"}], marker="star", ask="position", answer="2nd"), {"k": "shapes2d", "shapes": ["circle", "square"]}, NC(3)],
+        [LU(K("cube", 6), marker=4, ask="position"), {"k": "objects", "kind": "cube", "n": 6}, NC(6)],
+        [LU(K("ball", 6), marker=5, ask="position"), {"k": "objects", "kind": "ball", "n": 6}, NC(6)],
+        [LU(C("purple", "yellow", "blue", "green", "red"), front="right", marker="green", ask="position", answer="4th"), OB(C("purple", "yellow", "blue", "green", "red")), {"k": "numcards", "from": 1, "to": 5, "order": "shuffle"}],
+        [LU([{"kind": "circle"}, {"kind": "square"}, {"kind": "triangle"}]), {"k": "shapes2d", "shapes": ["circle", "square", "triangle"]}, NC(3)],
+        [LU(C("red", "blue", "yellow", "green"), marker=3, ask="position"), OB(C("red", "blue", "yellow", "green")), {"k": "cube", "n": 3}],
+    ],
+    "exit": [
+        [LU([{"kind": "teddy"}, {"kind": "ball"}, {"kind": "apple"}, {"kind": "car"}], marker=3, ask="position", answer="apple"), OB([{"kind": "teddy"}, {"kind": "ball"}, {"kind": "apple"}, {"kind": "car"}]), NC(4)],
+        [LU(K("star", 5), marker=5, ask="position", answer="5th, last"), {"k": "objects", "kind": "star", "n": 5}, NC(5)],
+    ],
+})
+set_support_tools(L, {
+    "warm": [
+        ({"k": "cube", "towers": [3, 3]}, {"k": "dotcards", "n": 6, "layout": "domino", "parts": [3, 3]}),
+        ({"k": "patternblocks", "pieces": ["square", "triangle"]}, {"k": "shapes2d", "shapes": ["square", "circle", "triangle"], "show": ["vertices"]}),
+        ({"k": "scale", "mode": "balance", "left": ["cup"], "right": ["apple"]}, {"k": "scale", "mode": "balance", "left": ["cup"], "right": ["apple"]}),
+        ({"k": "fingers", "n": 9}, {"k": "tenframe", "count": 9}),
+    ],
+    "prereq": [(OB(C("red", "blue", "yellow", "green", "purple", "orange")), {"k": "countmat", "n": 6, "kind": "cube", "layout": "line"}),
+               ({"k": "numbertrack", "from": 1, "to": 6, "marker": 5}, {"k": "numbertrack", "from": 3, "to": 6, "hide": [6]}),
+               (LU([{"kind": "car", "color": c} for c in ("red", "blue", "green")]), OB([{"kind": "car", "color": c} for c in ("red", "blue", "green")]))],
+    "ido": [(LU(C("red", "blue", "yellow", "green", "purple"), marker=3), NC(5)), (LU([{"kind": "car", "color": c} for c in ("red", "blue", "green", "yellow")], marker="last"), NC(4))],
+    "wedo": [({"k": "seqcards", "set": "events", "cards": ["1st", "2nd", "3rd"]}, {"k": "seqcards", "set": "events", "cards": ["first", "second", "third"]}),
+             (LU([{"kind": "circle"}, {"kind": "square"}, {"kind": "triangle"}, {"kind": "star"}, {"kind": "heart"}], marker=4), NC(4)),
+             (LU(K("cube", 6), marker=5), NC(5)), (LU(C("red", "blue", "yellow", "green"), remove=0), NC(3))],
+    "youdo": [(LU(K("apple", 4), marker=2), NC(3)), (LU(C("green", "red", "yellow", "blue"), marker="last"), OB(C("green", "red", "yellow", "blue"))),
+              (LU([{"kind": "circle"}, {"kind": "star"}, {"kind": "square"}], marker=2), NC(3)), (LU(K("cube", 6), marker=4), NC(4)), (LU(K("ball", 6), marker=5), NC(5)),
+              (LU(C("purple", "yellow", "blue", "green", "red"), front="right", marker=4), NC(4)),
+              (LU([{"kind": "circle"}, {"kind": "square"}, {"kind": "triangle"}]), {"k": "shapes2d", "shapes": ["circle", "square", "triangle"]}),
+              (LU(C("red", "blue", "yellow", "green"), marker=3), [OB(C("red", "blue", "yellow", "green")), {"k": "cube", "n": 3}])],
+    "exit": [(LU([{"kind": "teddy"}, {"kind": "ball"}, {"kind": "apple"}, {"kind": "car"}], marker=3), NC(3)), (LU(K("star", 5), marker=5), NC(5))],
+})

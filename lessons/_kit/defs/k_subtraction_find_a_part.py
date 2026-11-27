@@ -344,3 +344,44 @@ L["warm4_guides"] = [
         watch="Writing 1 or 01. Response: “1 less than 11 is 10.”", tools=[NT(12, 8, hide=[10], marker=11)],
         support=S(["Build a tower of 12 cubes.", "Take 1 off: 11. Take 1 off: 10."], ["Draw the track 12, 11, ___.", "Hop back 1 box: 10."], "“Back 1 box is 1 less.”", [NT(12, 8, hide=[10], marker=11)])),
 ]
+
+# ---------- best tools (27 Nov; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------
+# Subtraction finds a part: the part-whole model with the whole and one part known (the lesson's model; the whole
+# comes first in the sentence) first; the counters moved out of the whole onto one part of a mat and the rest counted
+# (planned partmat) second; the two parts in two colours on a ten frame (cover the known part, count what is left) third.
+from lessons import set_best, set_support_tools  # noqa: E402
+PQ = lambda w, a: {"k": "partwhole", "whole": w, "parts": [a, "?"], "answer": w - a}
+PM = lambda w, a, **k: dict({"k": "partmat", "whole": w, "parts": [a, w - a], "start": "whole"}, **k)
+TF = lambda w, a: {"k": "tenframe", "count": a, "count2": w - a}
+DC = lambda w, a: {"k": "dotcards", "n": w, "layout": "frame", "parts": [a, w - a]}
+FP = lambda w, a: [PQ(w, a), PM(w, a), TF(w, a)]
+ORDER = lambda w, a: [{"k": "partwhole", "whole": w, "parts": [a, w - a]}, {"k": "barmodel", "mode": "partwhole", "whole": w, "parts": [a, "?"], "answer": w - a}, {"k": "equationbalance", "left": f"{a} − {w}", "right": f"{w - a}", "show": "numbers"}]
+set_best(L, {
+    "warm": [
+        [{"k": "shapes2d", "shapes": ["square", "triangle", "circle"], "show": ["sides"], "hideNames": True}, {"k": "patternblocks", "pieces": ["square", "triangle"]}],
+        [{"k": "unitmeasure", "mode": "length", "items": [{"name": "top pencil", "len": 5, "color": "red"}, {"name": "bottom pencil", "len": 8, "color": "blue"}]}, {"k": "matchline", "a": 5, "b": 8, "mode": "lengths"}],
+        [{"k": "compare", "a": 14, "b": 11}, {"k": "tenframe", "frames": 2, "count": 10, "count2": 1}, {"k": "numbertrack", "from": 10, "to": 15, "marker": 11}],
+        [{"k": "numbertrack", "from": 12, "to": 8, "hide": [10], "marker": 11}, {"k": "cube", "n": 12}, {"k": "numberline", "from": 8, "to": 12, "jumps": [[12, 11, "-1"], [11, 10, "-1"]]}],
+    ],
+    "prereq": [FP(6, 4), [{"k": "partwhole", "whole": 9, "parts": [5, 4]}, PM(9, 5, start="parts"), DC(9, 5)], [{"k": "cube", "towers": [2, 3]}, {"k": "objects", "items": [{"kind": "cube", "n": 2, "color": "red"}, {"kind": "cube", "n": 3, "color": "green"}]}, {"k": "countmat", "n": 3, "kind": "cube", "layout": "line"}]],
+    "ido": [[PQ(6, 2), TF(6, 2), {"k": "storymat", "scene": "park", "item": "balloon", "start": 6, "change": 2, "action": "together", "unknown": "part", "answer": 4}], FP(8, 5)],
+    "wedo": [FP(5, 3), ORDER(5, 2), FP(8, 4), FP(6, 4)],
+    "youdo": [FP(5, 2), FP(7, 4), FP(6, 4), [PQ(8, 7), TF(8, 7), {"k": "numbertrack", "from": 5, "to": 10, "marker": 7}], [PQ(10, 3), {"k": "tenframe", "count": 3}, PM(10, 3)],
+              [PQ(8, 5), TF(8, 5), {"k": "objects", "items": [{"kind": "cube", "n": 5, "color": "red"}, {"kind": "cube", "n": 3, "color": "blue"}]}],
+              [{"k": "factfamily", "whole": 9, "parts": [6, 3]}, TF(9, 6), PM(9, 6)], ORDER(5, 2)],
+    "exit": [FP(6, 2), FP(5, 3)],
+})
+set_support_tools(L, {
+    "warm": [
+        ({"k": "patternblocks", "pieces": ["square", "triangle"]}, {"k": "shapes2d", "shapes": ["square", "triangle", "circle"], "show": ["sides"]}),
+        ({"k": "matchline", "a": 5, "b": 8, "mode": "lengths"}, {"k": "unitmeasure", "mode": "length", "items": [{"name": "top pencil", "len": 5, "color": "red"}, {"name": "bottom pencil", "len": 8, "color": "blue"}], "units": True}),
+        ({"k": "tenframe", "frames": 2, "count": 10, "count2": 1}, {"k": "cube", "towers": [11, 14]}),
+        ({"k": "cube", "n": 12}, {"k": "numbertrack", "from": 12, "to": 10, "hide": [10]}),
+    ],
+    "prereq": [(PM(6, 4), DC(6, 4)), (PM(9, 5, start="parts"), {"k": "partwhole", "whole": 9, "parts": [5, 4]}), ({"k": "cube", "towers": [2, 3]}, {"k": "objects", "items": [{"kind": "cube", "n": 2, "color": "red"}, {"kind": "cube", "n": 3, "color": "green"}]})],
+    "ido": [(TF(6, 2), DC(6, 2)), (PM(8, 5), DC(8, 5))],
+    "wedo": [(PM(5, 3), DC(5, 3)), ({"k": "counters", "n": 5, "rows": 5}, {"k": "partwhole", "whole": 5, "parts": [2, 3]}), (PM(8, 4), DC(8, 4)), ({"k": "cube", "towers": [4, 2]}, DC(6, 4))],
+    "youdo": [(PM(5, 2), DC(5, 2)), (PM(7, 4), DC(7, 4)), (PM(6, 4), DC(6, 4)), (PM(8, 7), DC(8, 7)), (PM(10, 3), DC(10, 3)),
+              ({"k": "cube", "towers": [5, 3]}, DC(8, 5)), (PM(9, 6, hide="part"), DC(9, 6)), ({"k": "counters", "n": 5, "rows": 5}, {"k": "partwhole", "whole": 5, "parts": [2, 3]})],
+    "exit": [(PM(6, 2), DC(6, 2)), (PM(5, 3), DC(5, 3))],
+})

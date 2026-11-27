@@ -315,3 +315,63 @@ L["warm4_guides"] = [
        "Frame: “7 is greater than 4.”", "Build the two cube towers.", "Circling 4. Response: “Which has more cubes?”", [{"k": "compare", "a": 4, "b": 7}],
        S(["Build towers of 4 and 7 cubes.", "Stand them side by side."], ["Draw 4 dots and 7 dots in rows.", "Match them. 7 has more."], "“7 is greater than 4.”", [{"k": "compare", "a": 4, "b": 7}])),
 ]
+
+# ---------- best tools (27 Nov; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------
+# A bond splits a whole into 2 parts: the part-whole model (the lesson's model) first; the two-colour cube tower snapped
+# at the colour change (or the ten frame in 2 colours) second; the two-colour dot card or counters third. "Find 2 ways":
+# two-colour counters to flip (a new bond each time) and the part-whole mat (planned partmat). "Circle the bonds": the
+# balance shows which sentence makes the whole.
+from lessons import set_best, set_support_tools  # noqa: E402
+PW = lambda w, a, b, **k: dict({"k": "partwhole", "whole": w, "parts": [a, b]}, **k)
+TW = lambda a, b: {"k": "cube", "towers": [a, b]}
+TF = lambda a, b: dict({"k": "tenframe", "count": a}, **({"count2": b} if b else {}))
+DC = lambda a, b: {"k": "dotcards", "n": a + b, "layout": "dice", "parts": [a, b]}
+CT = lambda n: {"k": "counters", "n": n, "rows": n}
+PM = lambda w, a, b, **k: dict({"k": "partmat", "whole": w, "parts": [a, b], "start": "whole"}, **k)
+set_best(L, {
+    "warm": [
+        [{"k": "countmat", "n": 8, "kind": "ball", "layout": "scatter"}, {"k": "objects", "kind": "ball", "n": 8}, {"k": "tenframe", "count": 8}],
+        [{"k": "unitmeasure", "mode": "length", "items": [{"name": "A", "len": 4}, {"name": "B", "len": 7}]}, {"k": "matchline", "a": 4, "b": 7, "mode": "lengths"}],
+        [{"k": "numbertrack", "from": 8, "to": 4, "hide": [5]}, {"k": "cube", "n": 8}, {"k": "numberline", "from": 0, "to": 10, "jumps": [[8, 7, "-1"], [7, 6, "-1"], [6, 5, "-1"]]}],
+        [{"k": "compare", "a": 4, "b": 7}, {"k": "matchline", "a": 4, "b": 7, "kind_a": "counter", "kind_b": "counter", "spread": "even"}, {"k": "cube", "towers": [4, 7]}],
+    ],
+    "prereq": [
+        [{"k": "countmat", "n": 4, "kind": "cube", "layout": "line"}, {"k": "cube", "n": 4}, {"k": "dotcards", "n": 4, "layout": "dice"}],
+        [PW("?", 5, 3, answer=8), PM(8, 5, 3, start="parts"), TF(5, 3)],
+        [TF(3, 7), {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [3, 7], "answer": 10}, PW("?", 3, 7, answer=10)],
+    ],
+    "ido": [[PW(4, 3, 1), TW(3, 1), DC(3, 1)], [PW(8, 8, 0), TF(8, None), {"k": "fingers", "n": 8}]],
+    "wedo": [
+        [PW(9, 4, 5), DC(4, 5), TF(4, 5)],
+        [PW(9, 8, 1), TF(8, 1), TW(8, 1)],
+        [PW(4, "?", "?", answers=[3, 1]), CT(4), PM(4, 3, 1)],
+        [PW(5, 1, 4), {"k": "equationbalance", "left": "1 + 4", "right": "5", "show": "cubes"}, CT(5)],
+    ],
+    "youdo": [
+        [PW(7, 4, 3), DC(4, 3), TF(4, 3)],
+        [PW(6, 4, 2), TW(4, 2), DC(4, 2)],
+        [PW(6, "?", "?", answers=[4, 2]), CT(6), PM(6, 4, 2)],
+        [PW(6, 0, 6), TF(5, 1), {"k": "equationbalance", "left": "0 + 6", "right": "6", "show": "cubes"}],
+        [PW(9, 2, 7), TF(2, 7), {"k": "equationbalance", "left": "2 + 7", "right": "9", "show": "cubes"}],
+        [PW(7, 7, "?", answer=0), TF(7, None), PM(7, 7, 0)],
+    ],
+    "exit": [
+        [PW(8, 6, "?", answer=2), PM(8, 6, 2, hide="part"), TF(6, 2)],
+        [{"k": "equationbalance", "left": "5 + 1", "right": "5", "show": "cubes"}, PW(6, 5, 1), TF(5, 1)],
+    ],
+})
+set_support_tools(L, {
+    "warm": [
+        (TF(8, None), {"k": "dotcards", "n": 8, "layout": "line"}),
+        ({"k": "matchline", "a": 4, "b": 7, "mode": "lengths"}, {"k": "unitmeasure", "mode": "length", "items": [{"name": "A", "len": 4}, {"name": "B", "len": 7}], "units": True}),
+        ({"k": "cube", "n": 8}, {"k": "numbertrack", "from": 8, "to": 4, "hide": [5]}),
+        ({"k": "cube", "towers": [4, 7]}, {"k": "matchline", "a": 4, "b": 7, "kind_a": "counter", "kind_b": "counter", "spread": "even"}),
+    ],
+    "prereq": [({"k": "cube", "n": 4}, {"k": "dotcards", "n": 4, "layout": "line"}), (PM(8, 5, 3, start="parts"), PW(8, 5, 3)), (TF(3, 7), TF(3, 7))],
+    "ido": [(TW(3, 1), PW(4, 3, 1)), (PM(8, 8, 0), PW(8, 8, 0))],
+    "wedo": [(PM(9, 4, 5, start="parts"), PW(9, 4, 5)), (TF(8, 1), TF(8, 1)), (CT(4), PM(4, 3, 1)),
+             ({"k": "cube", "towers": [1, 4]}, DC(1, 4))],
+    "youdo": [(PM(7, 4, 3, start="parts"), PW(7, 4, 3)), (TW(4, 2), PW(6, 4, 2)), (CT(6), PM(6, 3, 3)),
+              ({"k": "cube", "towers": [0, 6]}, DC(5, 1)), (TF(2, 7), DC(2, 7)), (PM(7, 7, 0), PW(7, 7, 0))],
+    "exit": [(PM(8, 6, 2), {"k": "dotcards", "n": 8, "layout": "line", "parts": [6, 2]}), (TW(5, 1), {"k": "dotcards", "n": 6, "layout": "line", "parts": [5, 1]})],
+})

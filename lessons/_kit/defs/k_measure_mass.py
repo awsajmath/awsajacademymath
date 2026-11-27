@@ -282,3 +282,60 @@ L["warm4_guides"] = [
          support=_S(["Put 3 red and 4 yellow counters on a ten frame.", "Count them all: 7."], ["Draw the domino: 3 dots and 4 dots. Count on from 4: 5, 6, 7."],
                     "“3 and 4 make 7. We can start with the bigger part and count on.”", [{"k": "tenframe", "count": 3, "count2": 4}, {"k": "dotcards", "n": 7, "parts": [3, 4]}])),
 ]
+
+# ---------- best tools (27 Nov; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------
+# The balance scale with cubes (the lesson's model: level means the same mass) first; then the cubes stacked as a tower
+# (the mass as a count you can see); then counting the cubes one by one, or two towers to compare which is heavier.
+from lessons import set_best, set_support_tools  # noqa: E402
+BAL = lambda obj, n: {"k": "scale", "mode": "balance", "left": [obj], "right": ["cube"] * n}
+TW = lambda n: {"k": "cube", "n": n}
+CM = lambda n: {"k": "countmat", "n": n, "kind": "cube", "layout": "line"}
+set_best(L, {
+    "warm": [
+        [{"k": "countmat", "n": 7, "kind": "apple", "layout": "line"}, {"k": "objects", "kind": "apple", "n": 7}, {"k": "tenframe", "count": 7}],
+        [{"k": "numbertrack", "from": 14, "to": 20, "marker": 18, "hide": [19]}, {"k": "tenframe", "count": 18, "frames": 2}, {"k": "numcards", "from": 14, "to": 20, "hide": [19]}],
+        [{"k": "scale", "mode": "balance", "left": ["apple"], "right": ["leaf"]}, {"k": "objects", "items": [{"kind": "apple", "n": 1}, {"kind": "leaf", "n": 1}]}],
+        [{"k": "tenframe", "count": 3, "count2": 4}, {"k": "dotcards", "n": 7, "layout": "domino", "parts": [3, 4]}, {"k": "partwhole", "whole": "?", "parts": [3, 4], "answer": 7}],
+    ],
+    "prereq": [
+        [{"k": "scale", "mode": "balance", "left": ["teddy"], "right": ["cube"]}, {"k": "objects", "items": [{"kind": "teddy", "n": 1}, {"kind": "cube", "n": 1}]}],
+        [{"k": "scale", "mode": "balance", "left": ["cube", "cube"], "right": ["cube", "cube"]}, {"k": "cube", "towers": [2, 2]}, {"k": "equationbalance", "left": "2", "right": "2", "show": "cubes"}],
+        [CM(6), TW(6), {"k": "counters", "n": 6, "rows": 3}],
+    ],
+    "ido": [[BAL("apple", 3), TW(3), CM(3)], [BAL("cup", 9), TW(9), CM(9)]],
+    "wedo": [
+        [BAL("cup", 6), TW(6), CM(6)],
+        [BAL("apple", 2), {"k": "cube", "towers": [2, 3]}],
+        [BAL("car", 5), TW(5), {"k": "numbertrack", "from": 1, "to": 10, "marker": 5}],
+        [{"k": "cube", "towers": [2, 7]}, BAL("cup", 7), {"k": "compare", "a": 2, "b": 7}],
+    ],
+    "youdo": [
+        [BAL("cup", 4), TW(4), CM(4)],
+        [BAL("ball", 2), TW(2), CM(2)],
+        [BAL("apple", 8), TW(8), CM(8)],
+        [BAL("cup", 3), TW(3), {"k": "numbertrack", "from": 1, "to": 10, "marker": 3}],
+        [BAL("cup", 5), {"k": "cube", "towers": [5, 6]}],
+        [{"k": "cube", "towers": [3, 6]}, BAL("apple", 6), {"k": "compare", "a": 3, "b": 6}],
+        [BAL("cup", 4), BAL("ball", 4), TW(4)],
+        [BAL("apple", 5), {"k": "cube", "towers": [7, 5]}, {"k": "numberline", "from": 0, "to": 10, "jumps": [[7, 6, "-1"], [6, 5, "-1"]]}],
+    ],
+    "exit": [[BAL("cup", 7), TW(7), CM(7)], [BAL("ball", 4), {"k": "cube", "towers": [4, 5]}]],
+})
+set_support_tools(L, {
+    "warm": [
+        ({"k": "counters", "n": 7, "rows": 7}, {"k": "objects", "kind": "apple", "n": 7}),
+        ({"k": "tenframe", "count": 18, "frames": 2}, {"k": "numbertrack", "from": 14, "to": 20, "marker": 18}),
+        ({"k": "scale", "mode": "balance", "left": ["apple"], "right": ["leaf"]}, {"k": "scale", "mode": "balance", "left": ["apple"], "right": ["leaf"]}),
+        ({"k": "tenframe", "count": 3, "count2": 4}, {"k": "dotcards", "n": 7, "layout": "domino", "parts": [3, 4]}),
+    ],
+    "prereq": [({"k": "scale", "mode": "balance", "left": ["teddy"], "right": ["cube"]}, {"k": "scale", "mode": "balance", "left": ["teddy"], "right": ["cube"]}),
+               ({"k": "scale", "mode": "balance", "left": ["cube", "cube"], "right": ["cube", "cube"]}, {"k": "cube", "towers": [2, 2]}),
+               (TW(6), CM(6))],
+    "ido": [(BAL("apple", 3), TW(3)), (BAL("cup", 9), TW(9))],
+    "wedo": [(BAL("cup", 6), TW(6)), (BAL("apple", 2), {"k": "cube", "towers": [2, 3]}), (BAL("car", 5), TW(5)),
+             ({"k": "cube", "towers": [2, 7]}, {"k": "compare", "a": 2, "b": 7})],
+    "youdo": [(BAL("cup", 4), TW(4)), (BAL("ball", 2), TW(2)), (BAL("apple", 8), TW(8)), (BAL("cup", 3), TW(3)),
+              (BAL("cup", 5), {"k": "cube", "towers": [5, 6]}), ({"k": "cube", "towers": [3, 6]}, {"k": "compare", "a": 3, "b": 6}),
+              ([BAL("cup", 4), BAL("ball", 4)], TW(4)), (BAL("apple", 5), {"k": "cube", "towers": [7, 5]})],
+    "exit": [(BAL("cup", 7), TW(7)), (BAL("ball", 4), {"k": "cube", "towers": [4, 5]})],
+})

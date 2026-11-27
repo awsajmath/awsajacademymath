@@ -228,3 +228,63 @@ L["warm4_guides"] = [
         support=_S(["Lay 5 ten rods: 50. Add 1: 60. Add 1: 70."], ["Draw ten rods as long lines and count in 10s."], "“Each rod is 10 more: 60, 70, 80.”",
                    [{"k": "bundles", "tens": 7, "ones": 0}, {"k": "numberline", "from": 0, "to": 100, "step": 10, "marks": [50, 60, 80]}])),
 ]
+
+# ---------- best tools (27 Nov; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------
+# The array (the lesson's model: equal rows and columns) first, then the concrete twin (counters laid in the same rows),
+# then the skip count it gives (jumps on a number line) or the equal-groups view of the rows. Warm-ups: their own skill.
+from lessons import set_best, set_support_tools  # noqa: E402
+AR = lambda r, c, **k: dict({"k": "array", "rows": r, "cols": c}, **k)
+CT = lambda r, c: {"k": "counters", "n": r * c, "rows": c}
+NJ = lambda step, n: {"k": "numberline", "from": 0, "to": step * n, "step": step, "jumps": [[i * step, (i + 1) * step, f"+{step}"] for i in range(n)]}
+EG = lambda g, e, item=None: dict({"k": "equalgroups", "groups": g, "each": e, "total": "?", "answer": g * e}, **({"item": item} if item else {}))
+set_best(L, {
+    "warm": [
+        [{"k": "tenframe", "count": 7}, {"k": "fingers", "n": 7}, {"k": "dotcards", "n": 7, "layout": "frame"}],
+        [{"k": "shapes2d", "shapes": ["circle", "triangle", "square"], "show": ["sides"]}, {"k": "geoboard", "size": 5, "shapes": [[[0, 0], [3, 0], [3, 3], [0, 3]]], "show": ["sides"]}, {"k": "patternblocks", "pieces": ["square", "triangle"]}],
+        [{"k": "compare", "a": 19, "b": 15}, {"k": "tenframe", "count": 19, "frames": 2}, {"k": "numbertrack", "from": 10, "to": 20, "marker": 19}],
+        [{"k": "numberline", "from": 0, "to": 100, "step": 10, "marks": [50, 60, {"at": 70, "show": "?", "answer": 70}, 80]}, {"k": "bundles", "tens": 7, "ones": 0}, {"k": "hundred", "end": 100, "multiples": 10}],
+    ],
+    "prereq": [
+        [{"k": "numbertrack", "from": 0, "to": 10, "hide": [8], "marker": 6}, {"k": "cube", "towers": [2, 2, 2, 2]}, NJ(2, 4)],
+        [{"k": "hundred", "end": 100, "multiples": 5, "window": [1, 30]}, {"k": "fingers", "n": 10}, NJ(5, 4)],
+        [AR(2, 3), CT(2, 3), {"k": "dotcards", "n": 6, "layout": "dice"}],
+    ],
+    "ido": [
+        [AR(3, 5, showTotal=True), CT(3, 5), NJ(5, 3)],
+        [AR(3, 5, showTotal=True), CT(3, 5), NJ(3, 5)],
+    ],
+    "wedo": [
+        [AR(3, 4), CT(3, 4), NJ(3, 4)],
+        [{"k": "matchline", "a": 5, "b": 4, "kind_a": "counter", "kind_b": "counter", "spread": "even"}, {"k": "counters", "n": 9, "rows": 5}, AR(2, 5)],
+        [AR(5, 2, showTotal=True), EG(5, 2, "birds"), NJ(2, 5)],
+    ],
+    "youdo": [
+        [AR(3, 4), CT(3, 4), NJ(4, 3)],
+        [AR(2, 5, showTotal=True), CT(2, 5), {"k": "tenframe", "count": 10}],
+        [AR(3, 3), {"k": "counters", "n": 8, "rows": 3}, {"k": "matchline", "a": 3, "b": 2, "kind_a": "counter", "kind_b": "counter", "spread": "even"}],
+        [AR(4, 10, showTotal=True), {"k": "rod", "n": 4}, NJ(10, 4)],
+        [AR(2, 6), CT(2, 6), NJ(2, 6)],
+        [AR(3, 2, showTotal=True), CT(3, 2), {"k": "grid", "cols": 6, "rows": 4}],
+    ],
+    "exit": [
+        [AR(2, 4, showTotal=True), CT(2, 4), NJ(4, 2)],
+    ],
+})
+set_support_tools(L, {
+    "warm": [
+        ({"k": "tenframe", "count": 7}, {"k": "dotcards", "n": 7, "layout": "frame"}),
+        ({"k": "patternblocks", "pieces": ["square"]}, {"k": "shapes2d", "shapes": ["circle", "triangle", "square"], "show": ["sides"]}),
+        ({"k": "tenframe", "count": 19, "frames": 2}, {"k": "numbertrack", "from": 10, "to": 20, "marker": 19}),
+        ({"k": "rod", "n": 7}, {"k": "numberline", "from": 0, "to": 100, "step": 10, "jumps": [[50, 60, "+10"], [60, 70, "+10"]]}),
+    ],
+    "prereq": [({"k": "cube", "towers": [2, 2, 2, 2]}, {"k": "numbertrack", "from": 0, "to": 10, "hide": [8]}),
+               ({"k": "fingers", "n": 10}, {"k": "hundred", "end": 100, "multiples": 5, "window": [1, 30]}),
+               (CT(2, 3), AR(2, 3))],
+    "ido": [(CT(3, 5), AR(3, 5)), (CT(3, 5), AR(3, 5))],
+    "wedo": [(CT(3, 4), AR(3, 4)),
+             ({"k": "counters", "n": 9, "rows": 5}, {"k": "matchline", "a": 5, "b": 4, "kind_a": "counter", "kind_b": "counter", "spread": "even"}),
+             (EG(5, 2, "birds"), AR(5, 2))],
+    "youdo": [(CT(3, 4), AR(3, 4)), (CT(2, 5), AR(2, 5)), ({"k": "counters", "n": 8, "rows": 3}, AR(3, 3)),
+              ({"k": "rod", "n": 4}, AR(4, 10)), (CT(2, 6), AR(2, 6)), (CT(3, 2), AR(3, 2))],
+    "exit": [(CT(2, 4), AR(2, 4))],
+})

@@ -239,3 +239,61 @@ L["warm4_guides"] = [
         support=S(["Put 4 counters on one plate and 4 on another.", "Count them all: 8."], ["Draw 4 dots and 4 dots.", "Count all: 8."],
                   "“Double 4 is 4 and 4 more: 8.”", [{"k": "fingers", "n": 8}])),
 ]
+
+# ---------- best tools (27 Nov; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------
+# Halves of a group are 2 EQUAL groups. Equal: the 2 hoops (equal groups, the page's picture), then the two groups
+# matched 1 to 1 (planned matchline: none left over), then 2 cube towers the same height. Not equal (Tiny's "2 groups"):
+# the 1-to-1 match first (one is left over), the towers, and the fair-share mode (planned sharemat) that makes halves.
+from lessons import set_best, set_support_tools  # noqa: E402
+EG = lambda e: {"k": "equalgroups", "groups": 2, "each": e, "total": 2 * e, "item": "counters"}
+ML = lambda a, b, kind="counter": {"k": "matchline", "a": a, "b": b, "kind_a": kind, "kind_b": kind, "spread": "even"}
+TW = lambda a, b: {"k": "cube", "towers": [a, b]}
+FAIR = lambda a, b: {"k": "sharemat", "mode": "fair", "start": [a, b], "total": a + b, "groups": 2, "item": "counter"}
+HALF = lambda t: {"k": "sharemat", "mode": "share", "total": t, "groups": 2, "item": "counter", "answer": t // 2}
+YES = lambda e, kind="counter": [EG(e), ML(e, e, kind), TW(e, e)]
+NO = lambda a, b, kind="counter": [ML(a, b, kind), TW(a, b), FAIR(a, b)]
+set_best(L, {
+    "warm": [
+        [{"k": "countmat", "n": 5, "kind": "cube", "layout": "line"}, {"k": "cube", "n": 5}, {"k": "fingers", "n": 5}],
+        [{"k": "shapes2d", "shapes": ["square", "circle", "triangle"], "show": ["sides"]}, {"k": "patternblocks", "pieces": ["triangle", "square"]}],
+        [{"k": "bundles", "tens": 2, "ones": 1}, {"k": "compare", "a": 12, "b": 21}, {"k": "numbertrack", "from": 10, "to": 22, "marker": 21}],
+        [{"k": "tenframe", "count": 4, "count2": 4}, TW(4, 4), {"k": "fingers", "n": 8}],
+    ],
+    "prereq": [
+        [{"k": "countmat", "n": 5, "kind": "apple", "layout": "line"}, {"k": "objects", "kind": "apple", "n": 5}, {"k": "counters", "n": 5, "rows": 5}],
+        NO(3, 2),
+        [EG(2), {"k": "objects", "items": [{"kind": "star", "n": 2}, {"kind": "star", "n": 2}]}, {"k": "dotcards", "n": 2, "layout": "dice"}],
+    ],
+    "ido": [YES(3)],
+    "wedo": [
+        NO(2, 4),
+        [EG(3), {"k": "counters", "n": 6, "rows": 3}, {"k": "matchline", "a": 1, "b": 5, "kind_a": "counter", "kind_b": "counter", "spread": "even"}],
+        YES(4, "star"),
+        NO(2, 3, "ball"),
+    ],
+    "youdo": [
+        YES(2, "apple"),
+        NO(1, 3),
+        [EG(4), {"k": "fractionofset", "total": 8, "num": 1, "den": 2, "answer": 4}, TW(4, 4)],
+        [EG(4), TW(4, 4), {"k": "cube", "towers": [5, 3]}],
+        [EG(5), {"k": "tenframe", "count": 5, "count2": 5}, ML(5, 5)],
+        NO(4, 2),
+        NO(3, 4),
+        [HALF(10), EG(5), {"k": "tenframe", "count": 5, "count2": 5}],
+    ],
+    "exit": [YES(6), NO(5, 2)],
+})
+set_support_tools(L, {
+    "warm": [
+        ({"k": "cube", "n": 5}, {"k": "countmat", "n": 5, "kind": "cube", "layout": "line"}),
+        ({"k": "patternblocks", "pieces": ["triangle", "square"]}, {"k": "shapes2d", "shape": "triangle", "show": ["sides"]}),
+        ({"k": "bundles", "tens": 2, "ones": 1}, {"k": "numbertrack", "from": 10, "to": 22, "marker": 12}),
+        (TW(4, 4), {"k": "dotcards", "n": 8, "layout": "domino", "parts": [4, 4]}),
+    ],
+    "prereq": [({"k": "counters", "n": 5, "rows": 5}, {"k": "objects", "kind": "apple", "n": 5}), (TW(3, 2), ML(3, 2)), (EG(2), EG(2))],
+    "ido": [(TW(3, 3), ML(3, 3))],
+    "wedo": [(TW(2, 4), ML(2, 4)), ({"k": "counters", "n": 6, "rows": 3}, EG(3)), (TW(4, 4), ML(4, 4, "star")), (TW(2, 3), ML(2, 3, "ball"))],
+    "youdo": [(TW(2, 2), ML(2, 2, "apple")), (TW(1, 3), ML(1, 3)), (TW(4, 4), ML(4, 4)), (TW(4, 4), [ML(4, 4), ML(5, 3)]), (TW(5, 5), ML(5, 5)),
+              (TW(4, 2), ML(4, 2)), (TW(3, 4), ML(3, 4)), (HALF(10), EG(5))],
+    "exit": [(TW(6, 6), ML(6, 6)), (TW(5, 2), ML(5, 2))],
+})

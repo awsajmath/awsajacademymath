@@ -267,3 +267,48 @@ L["warm4_guides"] = [
         support=S(["Put 3 red and 2 yellow counters on a five frame.", "Count them all: 5."], ["Draw 3 dots and 2 dots.", "Count all: 5."], "“3 and 2 more is 5.”",
                   [{"k": "tenframe", "count": 5}])),
 ]
+
+# ---------- best tools (27 Nov; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------
+# Unitising: one counter (or coin) can stand for 2, 5 or 10. The value of one counter: its dot card (the counter's
+# number seen at once) first, then the counter's value as a coin or ones (counters) second. A total: the counters as
+# equal groups of that value first, the skip count as jumps on a number line second, the coins of that value third.
+from lessons import set_best, set_support_tools  # noqa: E402
+DC = lambda v: {"k": "dotcards", "n": v, "layout": "frame" if v == 10 else "dice"}
+CO = lambda *c: {"k": "coins", "coins": list(c), "grade": "K"}
+EG = lambda g, v: {"k": "equalgroups", "groups": g, "each": v, "total": "?", "answer": g * v}
+NJ = lambda g, v: {"k": "numberline", "from": 0, "to": max(10, g * v), "step": v, "labels": "all", "jumps": [[i * v, (i + 1) * v, f"+{v}"] for i in range(g)], "marks": [{"at": g * v, "show": "?", "answer": g * v}]}
+TOT = lambda g, v: [EG(g, v), NJ(g, v), CO(*[v] * g)]
+VAL = lambda v: [DC(v), {"k": "counters", "n": v, "rows": 5}, CO(v)]
+MATCH = lambda v, coins: [DC(v), CO(*coins), {"k": "counters", "n": v, "rows": 5}]
+set_best(L, {
+    "warm": [
+        [{"k": "countmat", "n": 7, "kind": "apple", "layout": "scatter"}, {"k": "objects", "kind": "apple", "n": 7}, {"k": "tenframe", "count": 7}],
+        [{"k": "shapes2d", "shapes": ["circle", "square", "triangle"], "show": ["sides"]}, {"k": "patternblocks", "pieces": ["square", "triangle"]}],
+        [{"k": "numbertrack", "from": 15, "to": 22, "hide": [20], "marker": 19}, {"k": "rekenrek", "beads": 20, "show": 19}, {"k": "tenframe", "count": 10, "count2": 9, "frames": 2}],
+        [{"k": "tenframe", "count": 3, "count2": 2}, {"k": "fingers", "n": 5}, {"k": "partwhole", "whole": "?", "parts": [3, 2], "answer": 5}],
+    ],
+    "prereq": [
+        [DC(4), {"k": "flashdots", "n": 4, "style": "dice", "seconds": 2}, {"k": "counters", "n": 4}],
+        [NJ(4, 2), {"k": "hundred", "multiples": 2, "window": [1, 20]}, {"k": "cube", "towers": [2, 2, 2, 2]}],
+        [NJ(4, 10), {"k": "bundles", "tens": 4, "ones": 0}, {"k": "hundred", "multiples": 10}],
+    ],
+    "ido": [VAL(5), TOT(4, 5)],
+    "wedo": [MATCH(10, [1, 5, 10]), TOT(3, 2), TOT(3, 10), [EG(4, 2), NJ(4, 2), {"k": "counters", "n": 8, "rows": 2}]],
+    "youdo": [VAL(2), VAL(10), [{"k": "counters", "n": 3}, CO(1, 1, 1), NJ(3, 1)], TOT(4, 2), TOT(3, 5), MATCH(5, [10, 1, 5]), TOT(4, 10),
+              [EG(2, 5), EG(3, 2), NJ(2, 5)]],
+    "exit": [TOT(5, 2), MATCH(1, [5, 10, 1])],
+})
+set_support_tools(L, {
+    "warm": [
+        ({"k": "tenframe", "count": 7}, {"k": "objects", "kind": "apple", "n": 7}),
+        ({"k": "patternblocks", "pieces": ["square", "triangle"]}, {"k": "shapes2d", "shape": "square", "show": ["sides"]}),
+        ({"k": "rekenrek", "beads": 20, "show": 19}, {"k": "numbertrack", "from": 17, "to": 20, "hide": [20]}),
+        ({"k": "tenframe", "count": 3, "count2": 2}, {"k": "dotcards", "n": 5, "layout": "line", "parts": [3, 2]}),
+    ],
+    "prereq": [({"k": "counters", "n": 4}, DC(4)), ({"k": "cube", "towers": [2, 2, 2, 2]}, NJ(4, 2)), ({"k": "bundles", "tens": 4, "ones": 0}, NJ(4, 10))],
+    "ido": [({"k": "counters", "n": 5}, DC(5)), (CO(5, 5, 5, 5), NJ(4, 5))],
+    "wedo": [(CO(1, 5, 10), DC(10)), (EG(3, 2), NJ(3, 2)), (CO(10, 10, 10), NJ(3, 10)), (EG(4, 2), NJ(4, 2))],
+    "youdo": [({"k": "counters", "n": 2}, DC(2)), ({"k": "counters", "n": 10, "rows": 5}, DC(10)), (CO(1, 1, 1), {"k": "counters", "n": 3}), (EG(4, 2), NJ(4, 2)),
+              (CO(5, 5, 5), NJ(3, 5)), (CO(10, 1, 5), DC(5)), (CO(10, 10, 10, 10), NJ(4, 10)), ([EG(2, 5), EG(3, 2)], NJ(2, 5))],
+    "exit": [(EG(5, 2), NJ(5, 2)), (CO(5, 10, 1), DC(1))],
+})

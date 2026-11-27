@@ -316,3 +316,60 @@ L["warm4_guides"] = [
         support=S(["Hold a cube, a ball and a cone.", "Try to roll each one.", "The ball rolls every way: a sphere."], ["Draw a circle.", "Shade it like a ball: a sphere."],
                   "“Round all over, like a ball: a sphere.”", [{"k": "shapes3d", "shapes": ["cube", "sphere", "cone"], "show": ["faces"]}])),
 ]
+
+# ---------- best tools (27 Nov; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------
+# A repeating pattern has a unit that repeats: the pattern maker (the lesson's model: ring the unit, "?" for what comes
+# next, or a mistake to spot) first; the real shapes of the pattern (2D tiles or 3D solids to lay in a row) second; the
+# same unit as a colour cube train (patternmaker colours) or the shapes' names third.
+from lessons import set_best, set_support_tools  # noqa: E402
+PT = lambda p, b=2, **k: dict({"k": "patternmaker", "pattern": p, "items": "shapes", "blanks": b}, **k)
+PC = lambda p, b=2: {"k": "patternmaker", "pattern": p, "items": "colors", "blanks": b}
+S2 = lambda *s: {"k": "shapes2d", "shapes": list(s)}
+S3 = lambda *s: {"k": "shapes3d", "shapes": list(s)}
+PB = lambda *s: {"k": "patternblocks", "pieces": list(s)}
+set_best(L, {
+    "warm": [
+        [{"k": "countmat", "n": 7, "kind": "ball", "layout": "line"}, {"k": "objects", "kind": "ball", "n": 7}, {"k": "tenframe", "count": 7}],
+        [{"k": "unitmeasure", "mode": "length", "items": [{"name": "A", "len": 8, "color": "green"}, {"name": "B", "len": 5, "color": "blue"}], "unit": "cubes"}, {"k": "matchline", "a": 8, "b": 5, "mode": "lengths"}],
+        [{"k": "numbertrack", "from": 5, "to": 10, "marker": 7, "hide": [9]}, {"k": "tenframe", "count": 7, "count2": 2}, {"k": "numberline", "from": 0, "to": 10, "jumps": [[7, 8, "+1"], [8, 9, "+1"]]}],
+        [{"k": "shapes3d", "shapes": ["cube", "sphere", "cone"], "show": ["faces"]}, {"k": "shapes2d", "shape": "circle"}],
+    ],
+    "prereq": [
+        [S3("square pyramid"), S2("triangle"), {"k": "sorter", "items": ["triangle", "pyramid", "square", "cube"], "groups": ["flat (2D)", "solid (3D)"]}],
+        [{"k": "shapes3d", "shape": "cube", "show": ["faces", "faces2d"]}, S3("cube", "sphere", "cone")],
+        [PT("AB", 1), {"k": "turns", "start": "up", "turn": "half"}, PC("AB", 1)],
+    ],
+    "ido": [[PT("AB"), PB("square", "triangle"), PC("AB")], [PT("ABC"), S3("cube", "square pyramid", "sphere"), PC("ABC")]],
+    "wedo": [
+        [PT("AB", 1), S3("cylinder", "cone"), PC("AB", 1)],
+        [PT("AAB", 1), PB("square"), PC("AAB", 1)],
+        [PT("ABC", 0, mistake=4), S3("cube", "square pyramid", "sphere")],
+        [PT("ABC", 3), S2("rectangle", "square", "triangle"), PC("ABC", 3)],
+    ],
+    "youdo": [
+        [PC("AB"), {"k": "counters", "n": 6, "rows": 6}, PT("AB")],
+        [PT("AB", 1), S2("rectangle", "square"), PC("AB", 1)],
+        [PT("AB", 1), PB("triangle", "square"), PC("AB", 1)],
+        [PT("AB", 2), S2("triangle", "circle"), PC("AB", 2)],
+        [PT("AB", 1), S3("cube", "cylinder"), PC("AB", 1)],
+        [PT("AAB", 3), S2("circle", "square"), PC("AAB", 3)],
+        [PT("AB", 0, mistake=5), PB("triangle", "square"), PC("AB", 0)],
+        [PT("AB", 4), PB("square", "triangle", "hexagon"), PC("AB", 4)],
+    ],
+    "exit": [[PT("AAB", 2), S2("circle", "square"), PC("AAB", 2)], [PT("AB", 0), PB("square", "triangle"), PC("AB", 0)]],
+})
+set_support_tools(L, {
+    "warm": [
+        ({"k": "counters", "n": 7, "rows": 7}, {"k": "dotcards", "n": 7, "layout": "line"}),
+        ({"k": "matchline", "a": 8, "b": 5, "mode": "lengths"}, {"k": "unitmeasure", "mode": "length", "items": [{"name": "A", "len": 8, "color": "green"}, {"name": "B", "len": 5, "color": "blue"}], "unit": "cubes", "units": True}),
+        ({"k": "tenframe", "count": 7, "count2": 2}, {"k": "numbertrack", "from": 5, "to": 10, "marker": 7}),
+        (S3("cube", "sphere", "cone"), {"k": "shapes2d", "shape": "circle"}),
+    ],
+    "prereq": [(S3("square pyramid"), S2("triangle")), ({"k": "shapes3d", "shape": "cube", "show": ["faces"]}, {"k": "shapes3d", "shape": "cube", "show": ["faces2d"]}),
+               ({"k": "turns", "start": "up", "turn": "half"}, PT("AB", 1))],
+    "ido": [(PB("square", "triangle"), PT("AB")), (S3("cube", "square pyramid", "sphere"), PT("ABC"))],
+    "wedo": [(S3("cylinder", "cone"), PT("AB", 1)), (PB("square"), PT("AAB", 1)), (S3("cube", "square pyramid", "sphere"), PT("ABC", 0, mistake=4)), (S2("rectangle", "square", "triangle"), PT("ABC", 3))],
+    "youdo": [({"k": "counters", "n": 6, "rows": 6}, PC("AB")), (S2("rectangle", "square"), PT("AB", 1)), (PB("triangle", "square"), PT("AB", 1)), (S2("triangle", "circle"), PT("AB", 2)),
+              (S3("cube", "cylinder"), PT("AB", 1)), (S2("circle", "square"), PT("AAB", 3)), (PB("triangle", "square"), PT("AB", 0, mistake=5)), (PB("square", "triangle", "hexagon"), PT("AB", 4))],
+    "exit": [(S2("circle", "square"), PT("AAB", 2)), (PB("square", "triangle"), PT("AB", 0))],
+})

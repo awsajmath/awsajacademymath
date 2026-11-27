@@ -385,3 +385,47 @@ L["warm4_guides"] = [
         support=S(["Put 9 counters on the whole of a mat.", "Move 5 to one part. Count the rest: 4."], ["Draw 9 dots. Ring 5.", "Count the dots not ringed: 4."], "“5 and 4 make 9.”",
                   [{"k": "partwhole", "whole": 9, "parts": [5, "?"], "answer": 4}, {"k": "tenframe", "count": 9}])),
 ]
+
+# ---------- best tools (27 Nov; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------
+# Take away and write how many are left: the whole on a ten frame with the taken ones crossed out (the page's picture;
+# the whole is written first) first; the story acted out in its scene with the subtraction building under it (planned
+# storymat, show "sentence") second; the part-whole (whole, part taken away, part left) third, the bridge to the
+# written 5 - 3 = 2. Two take-aways (3 and 2): the bar model with both parts.
+from lessons import set_best, set_support_tools  # noqa: E402
+TF = lambda a: {"k": "tenframe", "count": a}
+ST = lambda scene, item, a, b: {"k": "storymat", "scene": scene, "item": item, "start": a, "change": b, "action": "leave", "show": "sentence", "answer": a - b}
+PQ = lambda a, b: {"k": "partwhole", "whole": a, "parts": [b, "?"], "answer": a - b}
+HL = lambda a, b, scene="plate", item="counter": [TF(a), ST(scene, item, a, b), PQ(a, b)]
+WF = lambda a, b: [PQ(a, b), {"k": "equationbalance", "left": f"{b} − {a}", "right": f"{a - b}", "show": "numbers"}, TF(a)]
+set_best(L, {
+    "warm": [
+        [TF(8), {"k": "flashdots", "n": 8, "style": "tenframe", "seconds": 2}, {"k": "counters", "n": 8, "rows": 5}],
+        [{"k": "compare", "a": 16, "b": 13}, {"k": "tenframe", "frames": 2, "count": 10, "count2": 3}, {"k": "numbertrack", "from": 10, "to": 20, "marker": 13}],
+        [{"k": "numbertrack", "from": 38, "to": 41, "hide": [40], "marker": 39}, {"k": "bundles", "tens": 3, "ones": 9}, {"k": "hundred", "window": [31, 50], "shade": [39], "hide": [40]}],
+        [PQ(9, 5), TF(9), {"k": "partmat", "whole": 9, "parts": [5, 4], "start": "whole", "hide": "part"}],
+    ],
+    "prereq": [HL(6, 2), [TF(9), {"k": "countmat", "n": 9, "kind": "cube", "layout": "array"}, {"k": "fingers", "n": 9}],
+               [{"k": "storymat", "scene": "plate", "item": "counter", "start": 5, "change": 2, "action": "leave", "show": "sentence", "answer": 3}, {"k": "counters", "n": 5, "rows": 5}, PQ(5, 2)]],
+    "ido": [HL(5, 3, "tree", "bird"), HL(7, 2)],
+    "wedo": [HL(10, 3), HL(6, 4), HL(8, 3, "beach", "child"),
+             [{"k": "barmodel", "mode": "partwhole", "whole": 7, "parts": [3, 2, "?"], "answer": 2}, ST("plate", "cookie", 7, 5), TF(7)]],
+    "youdo": [HL(9, 4), [{"k": "cube", "n": 5}, PQ(5, 4), TF(5)], HL(4, 4), HL(10, 4, "park", "car"), HL(7, 4), HL(9, 2, "tree", "apple"),
+              [{"k": "barmodel", "mode": "partwhole", "whole": 9, "parts": [2, 1, "?"], "answer": 6}, ST("park", "balloon", 9, 3), TF(9)], WF(8, 3)],
+    "exit": [HL(8, 2), WF(7, 3)],
+})
+set_support_tools(L, {
+    "warm": [
+        (TF(8), {"k": "dotcards", "n": 8, "layout": "frame"}),
+        ({"k": "tenframe", "frames": 2, "count": 10, "count2": 3}, {"k": "cube", "towers": [13, 16]}),
+        ({"k": "bundles", "tens": 3, "ones": 9}, {"k": "numbertrack", "from": 38, "to": 41, "hide": [40]}),
+        ({"k": "partmat", "whole": 9, "parts": [5, 4], "start": "whole"}, {"k": "dotcards", "n": 9, "layout": "frame", "parts": [5, 4]}),
+    ],
+    "prereq": [(ST("plate", "counter", 6, 2), TF(6)), (TF(9), TF(9)), ({"k": "cube", "n": 5}, {"k": "counters", "n": 5, "rows": 5})],
+    "ido": [(ST("tree", "bird", 5, 3), TF(5)), (ST("plate", "counter", 7, 2), TF(7))],
+    "wedo": [(ST("plate", "counter", 10, 3), TF(10)), (ST("plate", "counter", 6, 4), TF(6)), (ST("beach", "child", 8, 3), {"k": "counters", "n": 8, "rows": 5}),
+             (ST("plate", "cookie", 7, 5), {"k": "barmodel", "mode": "partwhole", "whole": 7, "parts": [5, "?"], "answer": 2})],
+    "youdo": [(ST("plate", "counter", 9, 4), TF(9)), ({"k": "cube", "towers": [5, 4]}, {"k": "objects", "kind": "cube", "n": 5, "color": "blue"}), (ST("plate", "counter", 4, 4), TF(4)),
+              (ST("park", "car", 10, 4), TF(10)), (ST("plate", "counter", 7, 4), TF(7)), (ST("tree", "apple", 9, 2), TF(9)), (ST("park", "balloon", 9, 3), {"k": "counters", "n": 9, "rows": 5}),
+              ({"k": "counters", "n": 8, "rows": 5}, TF(8))],
+    "exit": [(ST("plate", "counter", 8, 2), TF(8)), ({"k": "counters", "n": 7, "rows": 5}, PQ(7, 3))],
+})

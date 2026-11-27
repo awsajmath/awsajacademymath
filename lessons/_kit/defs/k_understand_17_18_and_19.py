@@ -267,3 +267,49 @@ L["warm4_guides"] = [
         support=dict(concrete=["Hold up 6 fingers.", "Fold down 1.", "Count the fingers up: 5."], visual=["Draw 6 dots.", "Cross out 1.", "Count the rest: 5."],
                      say="“6 take away 1 is 5.”", tools=[TF_(6), {"k": "numbertrack", "from": 1, "to": 6, "marker": 6}])),
 ]
+
+# ---------- best tools (27 Nov; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------
+# A teen number is 1 ten and some ones: the double ten frame (a full frame is the ten, the ones in the second frame;
+# the lesson's model) first; the ten rod (bundle) and loose ones second; the third view is the 20 bead rekenrek (10 red
+# beads and the white ones), the part-whole of 10 and the ones, or the tens-and-ones arrow cards (planned: 10 and 3 stack
+# to 13, never 103 or 31) when the digits are the trap.
+from lessons import set_best, set_support_tools  # noqa: E402
+T2 = lambda o: {"k": "tenframe", "count": 10, "count2": o, "frames": 2}
+BU = lambda o, t=1: {"k": "bundles", "tens": t, "ones": o}
+RK = lambda n: {"k": "rekenrek", "beads": 20, "show": n}
+PW = lambda o, q="o": {"k": "partwhole", "whole": "?" if q == "w" else 10 + o, "parts": [10, "?" if q == "o" else o], "answer": 10 + o if q == "w" else o}
+PF = lambda o: {"k": "partwhole", "whole": 10 + o, "parts": [10, o]}
+AC = lambda n: {"k": "arrowcards", "n": n, "split": True}
+TEEN = lambda o: [T2(o), BU(o), RK(10 + o)]
+PART = lambda o: [T2(o), BU(o), PW(o)]
+DIG = lambda o: [T2(o), AC(10 + o), BU(o)]
+SUP = lambda o: ([T2(o), BU(o)], PF(o))
+BEAD = lambda o: (RK(10 + o), T2(o))
+set_best(L, {
+    "warm": [
+        [{"k": "countmat", "n": 8, "kind": "apple", "layout": "scatter"}, {"k": "objects", "kind": "apple", "n": 8}, {"k": "tenframe", "count": 8}],
+        [{"k": "shapes2d", "shape": "triangle", "show": ["sides"]}, {"k": "geoboard", "size": 5, "shapes": [[[0, 0], [4, 0], [2, 3]]], "show": ["sides"]}],
+        [{"k": "scale", "mode": "balance", "left": ["cup"], "right": ["apple"]}, {"k": "objects", "items": [{"kind": "cup", "n": 1}, {"kind": "apple", "n": 1}]}],
+        [{"k": "numbertrack", "from": 1, "to": 6, "marker": 6, "hide": [5]}, {"k": "fingers", "n": 6}, {"k": "tenframe", "count": 6}],
+    ],
+    "prereq": [TEEN(6), [{"k": "tenframe", "count": 10}, {"k": "rod", "n": 1}, {"k": "fingers", "n": 10}], [{"k": "numbertrack", "from": 10, "to": 14, "marker": 12, "hide": [13]}, T2(3), RK(13)]],
+    "ido": [PART(7), TEEN(8)],
+    "wedo": [[T2(7), {"k": "partwhole", "whole": "?", "parts": [10, 7], "answer": 17}, BU(7)], [RK(18), T2(8), BU(8)], TEEN(9),
+             [{"k": "numcards", "from": 11, "to": 19, "hide": [18]}, {"k": "numbertrack", "from": 11, "to": 19, "hide": [18]}, T2(8)]],
+    "youdo": [TEEN(7), [T2(9), {"k": "partwhole", "whole": 10, "parts": [9, "?"], "answer": 1}, RK(19)], PART(8), [T2(9), PW(9, "w"), BU(9)], DIG(7), [T2(8), BU(8), {"k": "cube", "towers": [10, 8]}],
+              DIG(8), [PW(9, "w"), T2(9), BU(9)]],
+    "exit": [PART(9), TEEN(8)],
+})
+set_support_tools(L, {
+    "warm": [
+        ({"k": "counters", "n": 8, "rows": 4}, {"k": "tenframe", "count": 8}),
+        ({"k": "geoboard", "size": 5, "shapes": [[[0, 0], [4, 0], [2, 3]]], "show": ["sides"]}, {"k": "shapes2d", "shape": "triangle", "show": ["sides"]}),
+        ({"k": "scale", "mode": "balance", "left": ["cup"], "right": ["apple"]}, {"k": "scale", "mode": "balance", "left": ["cup"], "right": ["apple"]}),
+        ({"k": "tenframe", "count": 6}, {"k": "numbertrack", "from": 1, "to": 6, "marker": 6}),
+    ],
+    "prereq": [SUP(6), ({"k": "tenframe", "count": 10}, {"k": "tenframe", "count": 10}), (T2(2), {"k": "numbertrack", "from": 10, "to": 14, "marker": 12})],
+    "ido": [SUP(7), SUP(8)],
+    "wedo": [SUP(7), BEAD(8), SUP(9), ({"k": "numcards", "from": 11, "to": 19, "hide": [18]}, {"k": "numbertrack", "from": 11, "to": 19, "hide": [18]})],
+    "youdo": [SUP(7), (T2(9), T2(9)), SUP(8), SUP(9), (BU(7), AC(17)), SUP(8), (T2(8), AC(18)), (BU(9), PW(9, "w"))],
+    "exit": [SUP(9), SUP(8)],
+})

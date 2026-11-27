@@ -248,3 +248,47 @@ L["warm4_guides"] = [
        support=dict(concrete=["Put 6 counters on a ten frame.", "Add 2 more.", "Count: 8."], visual=["Ring 6 on a number line.", "Draw 2 jumps: 7, 8."],
                     say="“6 and 2 more is 8.”", tools=[{"k": "tenframe", "count": 8}])),
 ]
+
+# ---------- best tools (27 Nov; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------
+# Half past: the geared clock at that time (the long hand half way round to 6, the short hand halfway between the
+# hours) first; the hours as a 1 to 12 number line with the halfway point marked (the short hand has passed 3 but not
+# reached 4) second; a circle cut in half with one half shaded (the long hand has gone half way round) third.
+# Which is first: a time line from the o'clock to the half past (planned timeline).
+from lessons import set_best, set_support_tools  # noqa: E402
+CL = lambda h, m=30: {"k": "clock", "time": f"{h}:{m:02d}"}
+HL = lambda h: {"k": "numberline", "from": 1, "to": 12, "labels": "all", "marks": [h + 0.5] if h < 12 else [12]}
+HALF = {"k": "fractioncircles", "den": 2, "shaded": 1}
+HP = lambda h: [CL(h), HL(h), HALF]
+set_best(L, {
+    "warm": [
+        [{"k": "countmat", "n": 8, "kind": "ball", "layout": "scatter"}, {"k": "objects", "kind": "ball", "n": 8}, {"k": "tenframe", "count": 8}],
+        [{"k": "turns", "start": "up", "turn": "half", "end": True, "hide": True}, {"k": "turns", "start": "up", "turn": "quarter"}, HALF],
+        [{"k": "compare", "a": 9, "b": 4}, {"k": "cube", "towers": [9, 4]}, {"k": "matchline", "a": 9, "b": 4, "kind_a": "counter", "kind_b": "counter", "spread": "even"}],
+        [{"k": "numberline", "from": 0, "to": 10, "labels": "all", "jumps": [[6, 7, ""], [7, 8, ""]], "marks": [{"at": 8, "show": "?", "answer": 8}]}, {"k": "tenframe", "count": 6, "count2": 2}, {"k": "fingers", "n": 8}],
+    ],
+    "prereq": [
+        [CL(4, 0), {"k": "numberline", "from": 1, "to": 12, "labels": "all", "marks": [4]}],
+        [CL(3, 0), {"k": "unitmeasure", "mode": "length", "items": [{"name": "minute hand", "len": 8, "color": "blue"}, {"name": "hour hand", "len": 5, "color": "red"}]}],
+        [{"k": "numberline", "from": 3, "to": 8, "labels": "all", "marks": [5.5]}, {"k": "numbertrack", "from": 3, "to": 8, "marker": 5}],
+    ],
+    "ido": [HP(1), HP(7)],
+    "wedo": [HP(3), HP(9), HP(2), [CL(1), HL(1), CL(2)]],
+    "youdo": [HP(4), HP(10), [CL(6), CL(6, 0), HL(6)], HP(5), HP(8), [CL(12), HALF, {"k": "clock", "time": "12:00", "to": "12:30"}], [CL(11), HL(11), CL(11, 0)],
+              [{"k": "timeline", "start": "7:00", "end": "7:30", "ticks": 30}, {"k": "clock", "time": "7:00", "to": "7:30"}, CL(7)]],
+    "exit": [HP(8), HP(11)],
+})
+set_support_tools(L, {
+    "warm": [
+        ({"k": "tenframe", "count": 8}, {"k": "objects", "kind": "ball", "n": 8}),
+        ({"k": "turns", "start": "up", "turn": "half"}, HALF),
+        ({"k": "cube", "towers": [9, 4]}, {"k": "matchline", "a": 9, "b": 4, "kind_a": "counter", "kind_b": "counter", "spread": "even"}),
+        ({"k": "tenframe", "count": 6, "count2": 2}, {"k": "numberline", "from": 0, "to": 10, "labels": "all", "jumps": [[6, 7, ""], [7, 8, ""]]}),
+    ],
+    "prereq": [(CL(4, 0), CL(4, 0)), ({"k": "unitmeasure", "mode": "length", "items": [{"name": "long pencil", "len": 8, "color": "blue"}, {"name": "short pencil", "len": 5, "color": "red"}]}, CL(3, 0)),
+               ({"k": "numbertrack", "from": 3, "to": 8, "marker": 5}, {"k": "numberline", "from": 3, "to": 8, "labels": "all", "marks": [5.5]})],
+    "ido": [(CL(1), HL(1)), (CL(7), HL(7))],
+    "wedo": [(CL(3), HL(3)), (CL(9), HL(9)), (CL(2), HL(2)), (CL(1), HL(1))],
+    "youdo": [(CL(4), HL(4)), (CL(10), HL(10)), (CL(6), HL(6)), (CL(5), HL(5)), (CL(8), HL(8)), (CL(12), HALF), (CL(11), HL(11)),
+              ({"k": "clock", "time": "7:00", "to": "7:30"}, {"k": "timeline", "start": "7:00", "end": "7:30", "ticks": 30})],
+    "exit": [(CL(8), HL(8)), (CL(11), HL(11))],
+})

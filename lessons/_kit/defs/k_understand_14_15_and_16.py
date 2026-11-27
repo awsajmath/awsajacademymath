@@ -227,3 +227,48 @@ L["warm4_guides"] = [
          ell="Frame: “Double 2 is ___.”", tier2="Use 2 hands.", watch="Writing 2. Response: “Double means 2 of them.”", tools=[{"k": "fingers", "n": 4}],
          support=_S(["Put 2 counters and 2 more counters.", "Count all: 4."], ["Draw 2 dots and 2 dots. Count them."], "“Double 2 is 2 and 2 again: 4.”", [{"k": "fingers", "n": 4}])),
 ]
+
+# ---------- best tools (27 Nov; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------
+# A teen number is 1 ten and some ones: the double ten frame (a full frame is the ten, the ones in the second frame;
+# the lesson's model) first; the ten rod (bundle) and loose ones second; the third view is the 20 bead rekenrek (10 red
+# beads and the white ones), the part-whole of 10 and the ones, or the tens-and-ones arrow cards (planned: 10 and 3 stack
+# to 13, never 103 or 31) when the digits are the trap.
+from lessons import set_best, set_support_tools  # noqa: E402
+T2 = lambda o: {"k": "tenframe", "count": 10, "count2": o, "frames": 2}
+BU = lambda o, t=1: {"k": "bundles", "tens": t, "ones": o}
+RK = lambda n: {"k": "rekenrek", "beads": 20, "show": n}
+PW = lambda o, q="o": {"k": "partwhole", "whole": "?" if q == "w" else 10 + o, "parts": [10, "?" if q == "o" else o], "answer": 10 + o if q == "w" else o}
+PF = lambda o: {"k": "partwhole", "whole": 10 + o, "parts": [10, o]}
+AC = lambda n: {"k": "arrowcards", "n": n, "split": True}
+TEEN = lambda o: [T2(o), BU(o), RK(10 + o)]
+PART = lambda o: [T2(o), BU(o), PW(o)]
+DIG = lambda o: [T2(o), AC(10 + o), BU(o)]
+SUP = lambda o: ([T2(o), BU(o)], PF(o))
+BEAD = lambda o: (RK(10 + o), T2(o))
+set_best(L, {
+    "warm": [
+        [{"k": "dotcards", "n": 5, "layout": "dice", "parts": [3, 2]}, {"k": "fingers", "n": 5}, {"k": "tenframe", "count": 3, "count2": 2}],
+        [{"k": "bundles", "tens": 4, "ones": 0}, {"k": "numberline", "from": 0, "to": 50, "step": 10, "labels": "all", "jumps": [[0, 10, "+10"], [10, 20, "+10"], [20, 30, "+10"], [30, 40, "+10"]]}, {"k": "hundred", "end": 50, "multiples": 10}],
+        [{"k": "tenframe", "count": 7}, {"k": "fingers", "n": 7}, {"k": "numberline", "from": 0, "to": 10, "jumps": [[7, 6, ""], [6, 5, ""], [5, 4, ""]], "marks": [{"at": 4, "show": "?", "answer": 4}]}],
+        [{"k": "cube", "towers": [2, 2]}, {"k": "fingers", "n": 4}, {"k": "dotcards", "n": 4, "layout": "domino", "parts": [2, 2]}],
+    ],
+    "prereq": [TEEN(3), [{"k": "tenframe", "count": 10}, {"k": "rod", "n": 1}, {"k": "fingers", "n": 10}], PART(2)],
+    "ido": [PART(4), [RK(15), T2(5), BU(5)]],
+    "wedo": [[T2(5), PW(5), BU(5)], DIG(4), [PW(6), T2(6), BU(6)]],
+    "youdo": [TEEN(6), [BU(6), T2(6), {"k": "pvchart", "cols": ["T", "O"], "digits": 16}], DIG(5), [T2(4), PW(4), BU(4)], [PW(5), T2(5), BU(5)], [T2(6), BU(6), RK(16)],
+              [PF(6), BU(6), T2(4)], [T2(6), PW(6), BU(6)]],
+    "exit": [TEEN(4), [T2(5), PW(5), BU(5)]],
+})
+set_support_tools(L, {
+    "warm": [
+        ({"k": "cube", "towers": [3, 2]}, {"k": "dotcards", "n": 5, "layout": "domino", "parts": [3, 2]}),
+        ({"k": "rod", "n": 4}, {"k": "numberline", "from": 0, "to": 40, "step": 10, "labels": "all"}),
+        ({"k": "tenframe", "count": 7}, {"k": "fingers", "n": 7}),
+        ({"k": "cube", "towers": [2, 2]}, {"k": "dotcards", "n": 4, "layout": "domino", "parts": [2, 2]}),
+    ],
+    "prereq": [SUP(3), ({"k": "tenframe", "count": 10}, {"k": "tenframe", "count": 10}), SUP(2)],
+    "ido": [SUP(4), BEAD(5)],
+    "wedo": [SUP(5), (T2(4), AC(14)), SUP(6)],
+    "youdo": [SUP(6), SUP(6), (BU(5), AC(15)), SUP(4), SUP(5), (T2(6), T2(6)), (BU(6), [PF(6), PF(4)]), SUP(6)],
+    "exit": [SUP(4), SUP(5)],
+})

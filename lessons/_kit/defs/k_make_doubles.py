@@ -282,3 +282,65 @@ L["warm4_guides"] = [
                      visual=["Find 49 on a hundred square.", "The next square starts a new row: 50."], say="“49 and 1 more is 50. The ones make a new ten.”",
                      tools=[{"k": "bundles", "tens": 4, "ones": 9}, {"k": "hundred", "shade": [49, 50]}])),
 ]
+
+# ---------- best tools (27 Nov; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------
+# A double is the same group again: two cube towers the same height (the lesson's hands-on model), the ten frame in two
+# colours (a and a), and the domino dot card or part-whole with two equal parts. Warm-ups: their own skill.
+from lessons import set_best, set_support_tools  # noqa: E402
+TW = lambda a: {"k": "cube", "towers": [a, a]}
+TF = lambda a: dict({"k": "tenframe", "count": a, "count2": a}, **({"frames": 2} if 2 * a > 10 else {}))
+DOM = lambda a: {"k": "dotcards", "n": 2 * a, "layout": "domino", "parts": [a, a]}
+PWD = lambda a: {"k": "partwhole", "whole": "?", "parts": [a, a], "answer": 2 * a}
+set_best(L, {
+    "warm": [
+        [{"k": "countmat", "n": 7, "kind": "cube", "layout": "line"}, {"k": "cube", "n": 7}, {"k": "tenframe", "count": 7}],
+        [{"k": "shapes2d", "shapes": ["circle", "triangle", "square"], "show": ["sides"]}, {"k": "patternblocks", "pieces": ["triangle", "square"]}],
+        [{"k": "compare", "a": 14, "b": 19}, {"k": "cube", "towers": [14, 19]}, {"k": "numbertrack", "from": 10, "to": 20, "marker": 19}],
+        [{"k": "hundred", "end": 100, "shade": [49], "hide": [50], "window": [41, 60]}, {"k": "bundles", "tens": 4, "ones": 9}, {"k": "numbertrack", "from": 45, "to": 52, "hide": [50], "marker": 49}],
+    ],
+    "prereq": [
+        [{"k": "matchline", "a": 3, "b": 2, "kind_a": "apple", "kind_b": "apple", "spread": "even"}, {"k": "objects", "items": [{"kind": "apple", "n": 3, "color": "red"}, {"kind": "apple", "n": 2, "color": "green"}]}, {"k": "cube", "towers": [3, 2]}],
+        [DOM(2), {"k": "counters", "n": 4, "rows": 2}, PWD(2)],
+        [{"k": "fingers", "n": 7}, {"k": "numbertrack", "from": 1, "to": 10, "marker": 4}, {"k": "dotcards", "n": 7, "layout": "line", "parts": [4, 3]}],
+    ],
+    "ido": [[TW(3), TF(3), {"k": "fingers", "n": 6}]],
+    "wedo": [
+        [TF(4), TW(4), DOM(4)],
+        [DOM(3), DOM(5), TW(2)],
+        [{"k": "matchline", "a": 4, "b": 3, "kind_a": "cookie", "kind_b": "cookie", "spread": "even"}, {"k": "dotcards", "n": 7, "layout": "domino", "parts": [4, 3]}, {"k": "cube", "towers": [4, 3]}],
+        [TW(3), DOM(3), {"k": "numberline", "from": 0, "to": 6, "marks": [4, {"at": 6, "show": "?", "answer": 6}], "jumps": [[0, 3, "+3"], [3, 6, "+3"]]}],
+    ],
+    "youdo": [
+        [TW(2), {"k": "fingers", "n": 4}, DOM(2)],
+        [{"k": "dice", "n": 2, "values": [4, 4]}, TW(4), TF(4)],
+        [{"k": "equalgroups", "groups": 2, "each": 3, "total": "?", "answer": 6, "item": "counters"}, TW(3), DOM(3)],
+        [DOM(1), DOM(4), DOM(6)],
+        [TF(7), TW(7), {"k": "rekenrek", "beads": 20, "show": 14}],
+        [TF(4), {"k": "partwhole", "whole": 8, "parts": ["?", "?"], "answers": [4, 4]}, TW(4)],
+        [{"k": "bundles", "tens": 2, "ones": 0}, {"k": "tenframe", "count": 10, "count2": 10, "frames": 2}, {"k": "rod", "n": 2}],
+        [{"k": "equalgroups", "groups": 2, "each": "?", "total": 10, "answer": 5, "item": "cookies"}, {"k": "partwhole", "whole": 10, "parts": ["?", "?"], "answers": [5, 5]}, TF(5)],
+    ],
+    "exit": [
+        [TW(2), {"k": "equalgroups", "groups": 2, "each": 2, "total": "?", "answer": 4, "item": "stars"}, DOM(2)],
+        [TF(5), TW(5), {"k": "fingers", "n": 10}],
+    ],
+})
+set_support_tools(L, {
+    "warm": [
+        ({"k": "cube", "n": 7}, {"k": "countmat", "n": 7, "kind": "cube", "layout": "line"}),
+        ({"k": "patternblocks", "pieces": ["triangle", "square"]}, {"k": "shapes2d", "shapes": ["circle", "triangle", "square"], "show": ["sides"]}),
+        ({"k": "cube", "towers": [14, 19]}, {"k": "numbertrack", "from": 10, "to": 20, "marker": 19}),
+        ({"k": "bundles", "tens": 4, "ones": 9}, {"k": "hundred", "end": 100, "shade": [49, 50], "window": [41, 60]}),
+    ],
+    "prereq": [({"k": "objects", "items": [{"kind": "apple", "n": 3, "color": "red"}, {"kind": "apple", "n": 2, "color": "green"}]}, {"k": "matchline", "a": 3, "b": 2, "kind_a": "apple", "kind_b": "apple", "spread": "even"}),
+               ({"k": "counters", "n": 4, "rows": 2}, DOM(2)),
+               ({"k": "fingers", "n": 7}, {"k": "dotcards", "n": 7, "layout": "line", "parts": [4, 3]})],
+    "ido": [(TW(3), TF(3))],
+    "wedo": [(TW(4), TF(4)), (TW(3), DOM(3)),
+             ({"k": "counters", "n": 7, "rows": 4}, {"k": "matchline", "a": 4, "b": 3, "kind_a": "cookie", "kind_b": "cookie", "spread": "even"}),
+             (TW(3), DOM(3))],
+    "youdo": [(TW(2), TF(2)), (TW(4), TF(4)), (TW(3), TF(3)), (TW(1), DOM(1)), (TW(7), TF(7)),
+              ({"k": "counters", "n": 8, "rows": 4}, TF(4)), ({"k": "rod", "n": 2}, {"k": "bundles", "tens": 2, "ones": 0}),
+              ({"k": "counters", "n": 10, "rows": 5}, {"k": "equalgroups", "groups": 2, "each": "?", "total": 10, "answer": 5, "item": "cookies"})],
+    "exit": [(TW(2), TF(2)), (TW(5), TF(5))],
+})

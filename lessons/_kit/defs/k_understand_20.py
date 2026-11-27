@@ -284,3 +284,58 @@ L["warm4_guides"] = [
        "Frame: “7 take away 2 is ___.”", "Use 7 cubes and push 2 away.", "Writing 9. Response: “Take away makes it smaller.”", [{"k": "tenframe", "count": 7, "frames": 1}],
        S(["Put 7 counters out.", "Take 2 away.", "Count what is left: 5."], ["Draw 7 dots.", "Cross out 2.", "Count the dots left: 5."], "“7 take away 2 leaves 5.”", [{"k": "fingers", "n": 7}])),
 ]
+
+# ---------- best tools (27 Nov; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------
+# A teen number is 1 ten and some ones: the double ten frame (a full frame is the ten, the ones in the second frame;
+# the lesson's model) first; the ten rod (bundle) and loose ones second; the third view is the 20 bead rekenrek (10 red
+# beads and the white ones), the part-whole of 10 and the ones, or the tens-and-ones arrow cards (planned: 10 and 3 stack
+# to 13, never 103 or 31) when the digits are the trap.
+from lessons import set_best, set_support_tools  # noqa: E402
+T2 = lambda o: {"k": "tenframe", "count": 10, "count2": o, "frames": 2}
+BU = lambda o, t=1: {"k": "bundles", "tens": t, "ones": o}
+RK = lambda n: {"k": "rekenrek", "beads": 20, "show": n}
+PW = lambda o, q="o": {"k": "partwhole", "whole": "?" if q == "w" else 10 + o, "parts": [10, "?" if q == "o" else o], "answer": 10 + o if q == "w" else o}
+PF = lambda o: {"k": "partwhole", "whole": 10 + o, "parts": [10, o]}
+AC = lambda n: {"k": "arrowcards", "n": n, "split": True}
+TEEN = lambda o: [T2(o), BU(o), RK(10 + o)]
+PART = lambda o: [T2(o), BU(o), PW(o)]
+DIG = lambda o: [T2(o), AC(10 + o), BU(o)]
+SUP = lambda o: ([T2(o), BU(o)], PF(o))
+BEAD = lambda o: (RK(10 + o), T2(o))
+T20 = {"k": "tenframe", "count": 10, "count2": 10, "frames": 2}
+B20 = BU(0, 2)
+set_best(L, {
+    "warm": [
+        [{"k": "dotcards", "n": 9, "layout": "dice"}, {"k": "flashdots", "n": 9, "style": "dice", "seconds": 2}, {"k": "tenframe", "count": 9, "frames": 1}],
+        [{"k": "shapes2d", "shape": "square", "show": ["vertices"]}, {"k": "geoboard", "size": 5, "shapes": [[[0, 0], [3, 0], [3, 3], [0, 3]]], "show": ["sides"]}],
+        [{"k": "sharemat", "mode": "share", "total": 4, "groups": 4, "item": "counter", "answer": 1}, {"k": "equalgroups", "groups": 4, "each": "?", "total": 4, "answer": 1}],
+        [{"k": "tenframe", "count": 7, "frames": 1}, {"k": "fingers", "n": 7}, {"k": "numberline", "from": 0, "to": 10, "jumps": [[7, 6, ""], [6, 5, ""]], "marks": [{"at": 5, "show": "?", "answer": 5}]}],
+    ],
+    "prereq": [
+        [{"k": "tenframe", "count": 10}, {"k": "rod", "n": 1}, {"k": "fingers", "n": 10}],
+        [{"k": "numbertrack", "from": 15, "to": 20, "marker": 18, "hide": [19]}, T2(8), RK(19)],
+        TEEN(4),
+    ],
+    "ido": [[T2(9), {"k": "numbertrack", "from": 15, "to": 20, "marker": 19, "hide": [20]}, RK(20)], [T20, B20, {"k": "counters", "n": 20, "rows": 10}]],
+    "wedo": [[B20, T20, {"k": "rod", "n": 2}], [T20, T2(8), {"k": "matchline", "a": 20, "b": 18, "kind_a": "counter", "kind_b": "counter", "spread": "even"}],
+             [{"k": "numbertrack", "from": 15, "to": 20, "marker": 19, "hide": [20]}, T2(9), {"k": "numberline", "from": 10, "to": 20, "labels": "all", "marks": [19, {"at": 20, "show": "?", "answer": 20}]}],
+             [B20, AC(20), {"k": "pvchart", "cols": ["T", "O"], "digits": 20}]],
+    "youdo": [[T20, B20, RK(20)], [RK(20), T20, B20], [B20, {"k": "rod", "n": 2}, T20], [{"k": "tenframe", "count": 10, "frames": 2}, {"k": "partwhole", "whole": 20, "parts": [10, "?"], "answer": 10}, B20],
+              [{"k": "tenframe", "count": 2}, T20, AC(20)], [T20, {"k": "partwhole", "whole": 20, "parts": [10, "?"], "answer": 10}, B20], [T20, B20, T2(9)],
+              [B20, {"k": "counters", "n": 20, "rows": 10}, {"k": "bundles", "tens": 0, "ones": 20}]],
+    "exit": [[T20, {"k": "pvchart", "cols": ["T", "O"], "digits": 20}, B20], [T20, T2(9), {"k": "matchline", "a": 19, "b": 20, "kind_a": "counter", "kind_b": "counter", "spread": "even"}]],
+})
+set_support_tools(L, {
+    "warm": [
+        ({"k": "tenframe", "count": 9, "frames": 1}, {"k": "dotcards", "n": 9, "layout": "dice"}),
+        ({"k": "geoboard", "size": 5, "shapes": [[[0, 0], [3, 0], [3, 3], [0, 3]]], "show": ["sides"]}, {"k": "shapes2d", "shape": "square", "show": ["vertices"]}),
+        ({"k": "sharemat", "mode": "share", "total": 4, "groups": 4, "item": "counter"}, {"k": "equalgroups", "groups": 4, "each": 1, "total": 4}),
+        ({"k": "fingers", "n": 7}, {"k": "tenframe", "count": 7, "frames": 1}),
+    ],
+    "prereq": [({"k": "tenframe", "count": 10}, {"k": "tenframe", "count": 10}), (T2(8), {"k": "numbertrack", "from": 15, "to": 20, "marker": 18, "hide": [19]}), SUP(4)],
+    "ido": [(T2(9), [T2(9), T20]), ([T20, B20], T20)],
+    "wedo": [(B20, T20), ([T20, T2(8)], [T20, T2(8)]), (T2(9), {"k": "numbertrack", "from": 15, "to": 20, "marker": 19, "hide": [20]}), (B20, {"k": "pvchart", "cols": ["T", "O"], "digits": 20})],
+    "youdo": [(T20, T20), (RK(20), T20), (B20, B20), ({"k": "tenframe", "count": 10, "frames": 2}, T20), ({"k": "tenframe", "count": 2}, [{"k": "tenframe", "count": 2}, T20]),
+              (T20, {"k": "partwhole", "whole": 20, "parts": [10, 10]}), ([T20, B20], [T20, T2(9)]), ([B20, {"k": "counters", "n": 20, "rows": 10}], T20)],
+    "exit": [(T20, {"k": "pvchart", "cols": ["T", "O"], "digits": 20}), ([T2(9), T20], [T2(9), T20])],
+})

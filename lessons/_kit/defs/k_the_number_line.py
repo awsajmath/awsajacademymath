@@ -251,3 +251,47 @@ L["warm4_guides"] = [
         support=dict(concrete=["Put 4 red and 2 yellow counters on a ten frame.", "Count all: 6."], visual=["Draw 4 dots and 2 dots.", "Count all: 6."],
                      say="“4 and 2 more make 6.”", tools=[{"k": "partwhole", "whole": 6, "parts": [4, 2]}, NL_T(0, 10, jumps=[[4, 5, ""], [5, 6, ""]])])),
 ]
+
+# ---------- best tools (27 Nov; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------
+# The 0 to 10 number line: the line with the problem's marks, "?" boxes and hops (the lesson's model: each number is a
+# mark, a jump is the space between two marks) first; the number track (a box for each number: the step before the
+# line, and the floor line children walk on) second; number cards laid in order and turned over (missing numbers) or a
+# cube train from 0 (6 is 6 cubes along) third.
+from lessons import set_best, set_support_tools  # noqa: E402
+NL = lambda **k: dict({"k": "numberline", "from": 0, "to": 10, "step": 1, "labels": "all"}, **k)
+HOP = lambda a, b, lab="": [[a + i * (1 if b > a else -1), a + (i + 1) * (1 if b > a else -1), lab] for i in range(abs(b - a))]
+Q = lambda *v: [{"at": x, "show": "?", "answer": x} for x in v]
+TR = lambda m=None, **k: dict({"k": "numbertrack", "from": 0, "to": 10}, **({"marker": m} if m is not None else {}), **k)
+NC = lambda hide, lo=0, hi=10: {"k": "numcards", "from": lo, "to": hi, "hide": list(hide)}
+FIND = lambda n: [NL(marks=Q(n), jumps=HOP(0, n)), TR(hide=[n]), {"k": "cube", "n": n}]
+MORE = lambda a, b: [NL(marks=[a] + Q(b), jumps=HOP(a, b, "+1" if b > a else "−1")), TR(a, hide=[b]), {"k": "cube", "n": a}]
+JUMPS = lambda a, b: [NL(marks=[a, b], jumps=HOP(a, b)), TR(a), {"k": "countmat", "n": abs(b - a), "kind": "counter", "layout": "line"}]
+MISS = lambda vals, lo=0, hi=10: [dict(NL(marks=Q(*vals)), **{"from": lo, "to": hi}), NC(vals, lo, hi), TR(hide=list(vals), **{"from": lo, "to": hi})]
+set_best(L, {
+    "warm": [
+        [{"k": "tenframe", "count": 9}, {"k": "flashdots", "n": 9, "style": "tenframe", "seconds": 2}, {"k": "fingers", "n": 9}],
+        [{"k": "shapes2d", "shapes": ["square", "circle", "triangle"], "show": ["vertices"]}, {"k": "patternblocks", "pieces": ["square", "triangle"]}],
+        [{"k": "numbertrack", "from": 5, "to": 1, "hide": [2], "marker": 3}, {"k": "fingers", "n": 5}, NL(jumps=HOP(5, 2), marks=Q(2))],
+        [{"k": "tenframe", "count": 4, "count2": 2}, NL(jumps=HOP(4, 6), marks=Q(6)), {"k": "fingers", "n": 6}],
+    ],
+    "prereq": [MISS([3], 0, 4), MORE(8, 9), MORE(3, 2)],
+    "ido": [FIND(6), MORE(6, 7), JUMPS(8, 5)],
+    "wedo": [MISS([7, 8, 9, 10]), MORE(5, 4), [NL(labels="ends", marks=Q(5)), TR(5), {"k": "cube", "n": 5}]],
+    "youdo": [FIND(2), [NL(marks=[8], jumps=HOP(8, 10)), TR(8), {"k": "compare", "a": 9, "b": 8}], MISS([3, 4, 5]), MISS([4, 5, 6], 2, 8), JUMPS(1, 5),
+              [NL(marks=[4, 6, 9]), {"k": "cube", "towers": [4, 9, 6]}, TR(9)], JUMPS(8, 2), MORE(9, 10)],
+    "exit": [FIND(7), JUMPS(3, 6)],
+})
+set_support_tools(L, {
+    "warm": [
+        ({"k": "tenframe", "count": 9}, {"k": "tenframe", "count": 9}),
+        ({"k": "patternblocks", "pieces": ["square", "triangle"]}, {"k": "shapes2d", "shapes": ["square", "circle", "triangle"], "show": ["vertices"]}),
+        ({"k": "fingers", "n": 5}, {"k": "numbertrack", "from": 5, "to": 1, "marker": 3}),
+        ({"k": "tenframe", "count": 4, "count2": 2}, NL(jumps=HOP(4, 6))),
+    ],
+    "prereq": [(NC([3], 0, 4), dict(NL(marks=Q(3)), to=4)), (TR(8), NL(jumps=HOP(8, 9, "+1"))), (TR(3), NL(jumps=HOP(3, 2, "−1")))],
+    "ido": [(TR(0), NL(jumps=HOP(0, 6))), (TR(6), NL(jumps=HOP(6, 7, "+1"))), (TR(8), NL(jumps=HOP(8, 5)))],
+    "wedo": [(NC([7, 8, 9, 10]), NL(marks=Q(7, 8, 9, 10))), (TR(5), NL(jumps=HOP(5, 4, "−1"))), (TR(0), NL(labels="ends", marks=Q(5)))],
+    "youdo": [(TR(0), NL(jumps=HOP(0, 2))), (TR(8), NL(jumps=HOP(8, 10))), (NC([3, 4, 5]), NL(marks=Q(3, 4, 5))), (NC([4, 5, 6], 2, 8), dict(NL(marks=Q(4, 5, 6)), **{"from": 2, "to": 8})),
+              (TR(1), NL(jumps=HOP(1, 5))), ({"k": "cube", "towers": [4, 9, 6]}, NL(marks=[4, 6, 9])), (TR(8), NL(jumps=HOP(8, 2))), (TR(9), NL(jumps=HOP(9, 10, "+1")))],
+    "exit": [(TR(0), NL(jumps=HOP(0, 7))), (TR(3), NL(jumps=HOP(3, 6)))],
+})

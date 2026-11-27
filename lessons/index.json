@@ -6564,7 +6564,7 @@
    "path": "lessons/g5-convert-metric-measures/",
    "sheet": "lessons/g5-convert-metric-measures/sheet.pdf",
    "extra": "lessons/g5-convert-metric-measures/extra.pdf",
-   "slides": 20,
+   "slides": 21,
    "wrm": "WRM Year 6 · Autumn Block 5 · Step 2",
    "ccss": "5.MD.A.1, 4.MD.A.1"
   },
@@ -6608,7 +6608,7 @@
    "path": "lessons/g5-divide-any-fraction-by-an-integer/",
    "sheet": "lessons/g5-divide-any-fraction-by-an-integer/sheet.pdf",
    "extra": "lessons/g5-divide-any-fraction-by-an-integer/extra.pdf",
-   "slides": 21,
+   "slides": 22,
    "wrm": "WRM Year 6 · Autumn Block 4 · Step 4",
    "ccss": "5.NF.B.7"
   },
@@ -6868,7 +6868,7 @@
    "path": "lessons/g5-fractions-to-percentages/",
    "sheet": "lessons/g5-fractions-to-percentages/sheet.pdf",
    "extra": "lessons/g5-fractions-to-percentages/extra.pdf",
-   "slides": 20,
+   "slides": 21,
    "wrm": "WRM Year 6 · Spring Block 4 · Step 4",
    "ccss": "6.RP.A.3"
   },
