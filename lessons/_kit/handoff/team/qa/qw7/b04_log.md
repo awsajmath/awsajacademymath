@@ -106,3 +106,8 @@
 - [practice-level] warm-up box 4: 3,456 + 2,378 (4-digit, G4) -> 456 + 378 = 834; warm tier2 line and guide strands updated
 - [support] support cards on 20 problems + 4 warm4_guides; tools preloaded (problems without a Tools row get the support tools)
 - audit 0 missing, check_layout 0 FAIL
+
+## Needs shared fix
+- none (all changes def-only). Note for the decimals owner (dc1): 6 lessons in this batch are G5/G6 content kept as G4 files but off the G4 calendar (G4_Subtract_decimals_with_different_numbers_of_decimal_places, G4_Thousandths_as_decimals, G4_Thousandths_as_fractions, G4_Thousandths_on_a_place_value_chart, G4_Understand_percentages, G4_Use_known_facts_to_add_and_subtract_decimals_within_1); their own skill was not changed, only warm-ups were brought down to G3 level.
+
+COUNTS reviewed=12 found=47 fixed=41 by type: math=1, wording-sped-ell=5, practice-level=17, tools=6, support=12, other=6 (not fixed: off-calendar G5/G6 content, decimals owner), picture-mismatch=0, count-mismatch=0, unanswerable=0, teacher-notes=0, omission=0, fraction-slash=0, money=0, layout-overflow=0, layout-fill=0, layout-pages=0, work-area=0, ccss-test-type=0, spelling-style=0, repeat=0
