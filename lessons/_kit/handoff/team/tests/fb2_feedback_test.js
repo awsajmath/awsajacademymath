@@ -17,11 +17,15 @@ const LESSONS = ['g4-multiples', 'k-count-from-50-to-100', 'g2-the-3-times-table
 const TYPES = { html: 'text/html', js: 'text/javascript', mjs: 'text/javascript', css: 'text/css', json: 'application/json', pdf: 'application/pdf',
   png: 'image/png', jpg: 'image/jpeg', svg: 'image/svg+xml', woff2: 'font/woff2', woff: 'font/woff', ttf: 'font/ttf', md: 'text/plain' };
 let fails = 0, passes = 0;
+// APLUS=1: the A+ layout on (lessons/_kit/handoff/team/APLUS.md): the old bar's buttons are hidden, the new bar has the same ones
+const AP = process.env.APLUS === '1';
+const APMAP = { '#mgFb': '#apPen [data-fbm]', '#fbBtn': '#apFbB', '#modeSheet': '#apViews [data-v=sheet]' };
 const ok = (c, m) => { if (c) passes++; else { fails++; console.log('FAIL', m); } };
 
 // one browser page with the site served from the repo and a mock tracker. mock.fb: 'ok' | 'missing' (404 like today)
 async function open(b, mock, vp) {
-  const p = await b.newPage({ viewport: vp || { width: 1366, height: 768 } });
+  const p = await b.newPage({ viewport: vp || { width: 1366, height: 768 } }); if (process.env.APLUS === '1') await p.addInitScript(() => { try { localStorage.setItem('awsajPlayer:layout', 'aplus'); } catch (e) { } });   // the A+ layout on (APLUS.md)
+  if (AP) { const c0 = p.click.bind(p); p.click = (sel, o) => c0(APMAP[sel] || sel, o); }   // A+: the same buttons in the new bar
   const rec = { posts: [], gets: [], errs: [] };
   p.on('pageerror', e => rec.errs.push('pageerror: ' + e.message));
   p.on('console', m => { if (m.type() !== 'error') return; const t = m.text();
@@ -133,7 +137,7 @@ function common(it, L, tag, msg) {
 
     // 4. magic pen: 💬 Magic pen while it is on
     await p.evaluate(() => window.AwsajMagic && window.AwsajMagic.set('color')); await p.waitForTimeout(150);
-    ok(await p.evaluate(() => { const m = document.getElementById('mgFb'); return !!m && !m.hidden && m.getBoundingClientRect().width > 0; }), `${slug}: magic pen 💬 shows`);
+    ok(await p.evaluate(s => { const m = document.querySelector(s); return !!m && !m.hidden && m.getBoundingClientRect().width > 0; }, APMAP['#mgFb'] && AP ? APMAP['#mgFb'] : '#mgFb'), `${slug}: magic pen 💬 shows`);
     await p.click('#mgFb'); await p.waitForTimeout(200);
     d = await dlg(p);
     ok(d.open && d.scope === 'tool' && /Magic colour/.test(d.label), `${slug}: magic 💬 ${JSON.stringify(d)}`);

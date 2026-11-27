@@ -17,6 +17,10 @@ const OTHERS = dd >= 0 ? argv.slice(dd + 1) : ['g3-understand-improper-fractions
   'g3-understand-improper-fractions', 'g4-multiples', 'g4-short-division', 'g5-solve-multi-step-problems', 'g5-fraction-of-an-amount'];
 const MIME = { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/css', '.json': 'application/json', '.pdf': 'application/pdf', '.svg': 'image/svg+xml', '.png': 'image/png', '.woff2': 'font/woff2', '.woff': 'font/woff', '.ttf': 'font/ttf' };
 let fails = 0, passes = 0;
+// APLUS=1: the A+ layout is on (lessons/_kit/handoff/team/APLUS.md): the support card lives in the 🧩 Support tab (#apSupport)
+// instead of a closed card at the end of the guide; the rest of the guide (best row, boxes, Expand all) is the same.
+const AP = process.env.APLUS === '1';
+const SUP = AP ? '#apSupport .ap-sup' : '#guideBody details.gsupport';
 const ok = (c, m) => { if (c) passes++; else { fails++; console.log('  FAIL', m); } };
 
 async function slideWith(pg, pred) {   // first slide index whose guide note matches pred(html) (string test in the page)
@@ -30,6 +34,9 @@ async function go(pg, base, slug, i) {
 const opened = pg => pg.evaluate(() => ({ panels: [...document.querySelectorAll('.panel')].map(p => p.dataset.tool || p.id), pieces: document.querySelectorAll('#manip > *').length }));
 
 async function pilot(pg, base, slug, vp) {
+  try { await pilot0(pg, base, slug, vp); } catch (e) { ok(false, `${slug} ${vp}: crashed ${String(e.message).split('\n')[0]}`); }
+}
+async function pilot0(pg, base, slug, vp) {
   const errs = []; pg.removeAllListeners('pageerror'); pg.removeAllListeners('console');
   pg.on('pageerror', e => errs.push(String(e))); pg.on('console', m => { if (m.type() === 'error' && !/favicon|Failed to load resource/.test(m.text())) errs.push(m.text()); });
   await go(pg, base, slug, 0);
@@ -73,15 +80,16 @@ async function pilot(pg, base, slug, vp) {
   if (pi >= 0) {
     await go(pg, base, slug, pi);
     await pg.evaluate(() => { if (!document.querySelector('#guideBody > .gbest-top .gbb.planned')) document.querySelectorAll('#guideBody details.gsupport').forEach(d => d.open = true); });
-    const chip = pg.locator('#guideBody .gbb.planned').first();
+    if (AP && !(await pg.locator('#guideBody .gbb.planned').filter({ visible: true }).count())) { await pg.evaluate(() => window.AwsajAplus.activate('support')); await pg.waitForTimeout(300); }
+    const chip = AP ? pg.locator('#guideBody .gbb.planned, #apSupport .gbb.planned').filter({ visible: true }).first() : pg.locator('#guideBody .gbb.planned').first();
     ok(await chip.count() === 1, `${slug}: a planned chip (best row or support card)`);
     if (await chip.count()) {
       const t = await chip.evaluate(b => ({ s: (b.querySelector('.gbs') || {}).textContent, title: b.title, bg: getComputedStyle(b).backgroundColor }));
       ok(t.s === 'coming soon' && /Coming soon: /.test(t.title), `${slug}: chip says coming soon, tooltip has the purpose`);
       await chip.click(); await pg.waitForTimeout(200);
-      const pop = await pg.evaluate(() => { const p = document.querySelector('#guideBody .gbpop'); return p ? p.textContent : ''; });
+      const pop = await pg.evaluate(() => { const p = document.querySelector('#guideBody .gbpop, #apSupport .gbpop'); return p ? p.textContent : ''; });
       ok(/coming soon/.test(pop) && pop.length > 40, `${slug}: popover with the tool's purpose`);
-      await pg.locator('#guideBody .gbpop .gbfb').click(); await pg.waitForTimeout(250);
+      await pg.locator('#guideBody .gbpop .gbfb, #apSupport .gbpop .gbfb').filter({ visible: true }).first().click(); await pg.waitForTimeout(250);
       const fb = await pg.evaluate(() => ({ open: document.getElementById('fbm').classList.contains('open'), tool: document.getElementById('fbOnTool').textContent,
         tag: [...document.querySelectorAll('#fbTags button.on')].map(b => b.dataset.t) }));
       ok(fb.open && /planned, not built yet/.test(fb.tool) && (fb.tag.includes('Need a feature') || fb.tag.includes('Tool problem')), `${slug}: 💬 opens feedback on the planned tool (${fb.tool})`);
@@ -91,14 +99,16 @@ async function pilot(pg, base, slug, vp) {
   }
   // 4. support card: a concrete and a visual tool row, buttons open tools
   await go(pg, base, slug, i1);
-  r = await pg.evaluate(() => { const d = document.querySelector('#guideBody details.gsupport'); if (!d) return null; d.open = true;
-    return { roles: [...d.querySelectorAll('.gstool')].map(g => g.dataset.role + ':' + g.querySelectorAll('.gbb').length + ':' + g.querySelector('.gbh2').textContent) }; });
+  if (AP) { await pg.evaluate(() => window.AwsajAplus.activate('support')); await pg.waitForTimeout(300); }
+  r = await pg.evaluate(S => { const d = document.querySelector(S); if (!d) return null; d.open = true;
+    return { roles: [...d.querySelectorAll('.gstool')].map(g => g.dataset.role + ':' + g.querySelectorAll('.gbb').length + ':' + g.querySelector('.gbh2').textContent) }; }, SUP);
   ok(r && r.roles.some(x => /^concrete:[12]:/.test(x)) && r.roles.some(x => /^visual:[12]:/.test(x)), `${slug}: support card has concrete + visual tool rows (${r && r.roles})`);
-  const sb = pg.locator('#guideBody details.gsupport .gstool .gbb:not(.planned)').first();
+  const sb = pg.locator(SUP + ' .gstool .gbb:not(.planned)').first();
   if (await sb.count()) { await pg.evaluate(() => { document.getElementById('manip').innerHTML = ''; }); const before = await opened(pg); await sb.click(); await pg.waitForTimeout(400); const after = await opened(pg);
     ok(after.panels.length > before.panels.length || after.pieces > before.pieces, `${slug}: support tool opens`);
     if (SHOTS) await pg.screenshot({ path: path.join(SHOTS, `${slug}_${vp}_support.png`) });
     await pg.evaluate(() => document.querySelectorAll('.panel').forEach(p => p.remove())); }
+  if (AP) { await pg.evaluate(() => window.AwsajAplus.activate('guide')); await pg.waitForTimeout(200); }
   // 5. warm-up slide (4 boxes): each box its own row; the picked box pinned on top with its label
   const wi = await slideWith(pg, `(h.match(/class="gbest"/g) || []).length >= 2 && h.includes('Warm-up 1')`);
   ok(wi >= 0, `${slug}: warm-up slide with a best row per box`);
@@ -108,7 +118,7 @@ async function pilot(pg, base, slug, vp) {
     ok(r.inline >= 2, `${slug}: inline rows in the warm-up boxes (${r.inline})`);
     await pg.keyboard.press('ArrowRight'); await pg.waitForTimeout(300);
     r = await pg.evaluate(() => { const t = document.querySelector('#guideBody > .gbest-top'); const pk = document.querySelector('#guideBody .gq.gpick');
-      return { top: !!t, head: t ? t.querySelector('.gbh2').textContent : '', pick: pk ? (pk.querySelector('.gqh') || {}).textContent : '' }; });
+      return { top: !!t, head: t ? t.querySelector('.gbh2').textContent : '', pick: pk ? ((pk.querySelector('.gqh') || {}).textContent || '').replace('💬', '').trim() : '' }; });   // the heading's 💬 button is not part of the label
     ok(!r.pick || (r.top && r.head.includes(r.pick)), `${slug}: the picked box's row on top (${r.head} / ${r.pick})`);
   }
   // 6. guide at the top and at the bottom: still one guide, the row still first
@@ -141,7 +151,8 @@ async function pilot(pg, base, slug, vp) {
   ok(!errs.length, `${slug} ${vp}: no console errors ${errs.slice(0, 3).join(' | ')}`);
 }
 
-async function other(pg, base, slug, vp) {
+async function other(pg, base, slug, vp) { try { await other0(pg, base, slug, vp); } catch (e) { ok(false, `${slug} ${vp}: crashed ${String(e.message).split("\n")[0]}`); } }
+async function other0(pg, base, slug, vp) {
   const errs = []; pg.removeAllListeners('pageerror'); pg.removeAllListeners('console');
   pg.on('pageerror', e => errs.push(String(e))); pg.on('console', m => { if (m.type() === 'error' && !/favicon|Failed to load resource/.test(m.text())) errs.push(m.text()); });
   if (!fs.existsSync(path.join(ROOT, 'lessons', slug, 'index.html'))) { console.log('  skip (not built)', slug); return; }
@@ -155,7 +166,7 @@ async function other(pg, base, slug, vp) {
   if (j >= 0) {
     ok(r.tools >= 1, `${slug}: old Tools buttons present (${r.tools})`);
     ok(r.top && r.head === 'Tools', `${slug}: falls back to a "Tools" row on top (${r.head})`);
-    const before = await opened(pg); await pg.locator('#guideBody .gtools .gtb:not(:disabled)').first().click(); await pg.waitForTimeout(400);
+    const before = await opened(pg); await pg.locator('#guideBody .gtools .gtb:not(:disabled)').filter(AP ? { visible: true } : {}).first().click(); await pg.waitForTimeout(400);
     const after = await opened(pg); ok(after.panels.length > before.panels.length || after.pieces > before.pieces, `${slug}: an old Tools button still opens its tool`);
   }
   ok(!errs.length, `${slug} ${vp}: no console errors ${errs.slice(0, 3).join(' | ')}`);
@@ -169,7 +180,7 @@ srv.listen(0, async () => {
   if (SHOTS) fs.mkdirSync(SHOTS, { recursive: true });
   const b = await chromium.launch();
   for (const [w, h] of [[1920, 1080], [1366, 768]]) {
-    const vp = `${w}x${h}`, ctx = await b.newContext({ viewport: { width: w, height: h } }), pg = await ctx.newPage();
+    const vp = `${w}x${h}`, ctx = await b.newContext({ viewport: { width: w, height: h } }), pg = await ctx.newPage(); if (process.env.APLUS === '1') await ctx.addInitScript(() => { try { localStorage.setItem('awsajPlayer:layout', 'aplus'); Object.keys(localStorage).filter(k => k.startsWith('awsajPlayer:aplus:deck:')).forEach(k => localStorage.removeItem(k)); } catch (e) { } });   // the A+ layout on (APLUS.md); each visit starts with a fresh deck (A+ remembers a lesson's open tools)
     for (const s of PILOTS) { console.log(vp, 'pilot', s); await pilot(pg, base, s, vp); }
     for (const s of OTHERS) { console.log(vp, 'other', s); await other(pg, base, s, vp); }
     await ctx.close();
