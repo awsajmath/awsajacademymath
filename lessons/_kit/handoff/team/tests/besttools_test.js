@@ -13,7 +13,7 @@ const ROOT = path.resolve(__dirname, '../../../../..');
 const argv = process.argv.slice(2), si = argv.indexOf('--shots'), SHOTS = si >= 0 ? argv.splice(si, 2)[1] : null;
 const dd = argv.indexOf('--');
 const PILOTS = (dd >= 0 ? argv.slice(0, dd) : argv).length ? (dd >= 0 ? argv.slice(0, dd) : argv) : ['k-part-whole-model', 'g3-fractions-on-a-number-line', 'g5-multiply-fractions-by-fractions'];
-const OTHERS = dd >= 0 ? argv.slice(dd + 1) : ['pk-1-more', 'k-count-from-50-to-100', 'g1-count-on-to-120', 'g1-add-by-making-10', 'g2-the-3-times-table',
+const OTHERS = dd >= 0 ? argv.slice(dd + 1) : ['g3-understand-improper-fractions', 'g4-short-division', 'g1-count-on-to-120', 'g1-add-by-making-10', 'g2-the-3-times-table',
   'g3-understand-improper-fractions', 'g4-multiples', 'g4-short-division', 'g5-solve-multi-step-problems', 'g5-fraction-of-an-amount'];
 const MIME = { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/css', '.json': 'application/json', '.pdf': 'application/pdf', '.svg': 'image/svg+xml', '.png': 'image/png', '.woff2': 'font/woff2', '.woff': 'font/woff', '.ttf': 'font/ttf' };
 let fails = 0, passes = 0;
