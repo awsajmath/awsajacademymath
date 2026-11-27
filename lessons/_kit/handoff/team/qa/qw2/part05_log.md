@@ -96,3 +96,14 @@
 - [tools] check A and B, We Do 4 (Tiny "twenty-ten"), You Do 6 and 7 and both exits had no tools -> ten frame 9, bundles 17, 100 square 29/30, bundles + pvchart 42 / 53 / 91, rods for forty and twenty
 - [support] support cards on 20 problems + 4 warm4_guides; tools preloaded (bundles tens/ones, part-whole with the tens value, 100 square with the number shaded, pvchart T/O, ten frames, number line −5 −2)
 - answers recomputed: correct (nine, seventeen, 3/5; seventy-six, eighty-three, 58; 45 forty-five, thirty-nine, 48, False thirty; seventy, twenty-one, 64, 36, eighty-seven, b) 42, forty and twenty, False fifty-seven; 53 fifty-three, 91); cube pictures checked (48, 36, 53 in rows of 10). Practice level: 9 + 4, 15 − 7, 4 tens 7 ones, count in 10s (K). No CCSS gaps listed. slashcheck TOTAL 0. Audit 0, check_layout 0 FAIL (5 + 1 Extra).
+
+## All 14 lessons above (lead note)
+- [support] each def now also sets L["warm4"][i]["guide"] = L["warm4_guides"][i] (render_site shows the warm-up note from warm4); checked in lessons.LESSONS (all 14 equal) and re-rendered all 14: audit 0 missing, check_layout 0 FAIL.
+
+## Needs shared fix
+- defs/_yb65.py hthermo(): a horizontal thermometer is very wide and short, so in a half-width cell it prints small (G1_Temperature: 11 to 13 "space" WARNs; labels crowd if w is reduced). Proposed: an upright (vertical) option, or let the renderer give thermometer cells a full row.
+- defs/_yb26.py coins_row(..., r=26): coin labels "10 dh" touch or cross the coin rim at warm-up size (G1_Use_arrays and G1_The_5_times_table warm box 2). Proposed: scale the label font to r (e.g. fs = r * 0.55) or a minimum r of 30.
+- render_sheet2.py: when You Do / Extra Practice are full, items go to "slides only" (G1_Subtract_two_2digit_not_across_10 We Do 4 + You Do 6, G1_The_5_times_table We Do 4, G1_Two_step_problems We Do 4 + You Do 6, G1_Use_arrays We Do 4). Not an error, but these items never print.
+- render_sheet2.py: long sums wrap mid-expression in half cells ("3 + 3 + 3 + 3 / + 3 =" in G1_Use_arrays I Do 2; "QR 15 + / QR 12 =" style). Proposed: wrap only before "=".
+
+COUNTS reviewed=14 found=55 fixed=47 by type: repeat=9, practice-level=6, tools=10, support=14, wording-sped-ell=4, math=1, layout-overflow=2, layout-pages=1, layout-fill=5 (1 fixed), other=4 (0 fixed: slides-only items), fraction-slash=0, money=0, ccss-test-type=0
