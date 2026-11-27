@@ -78,3 +78,24 @@
 - [tools] exit[0], exit[1] had no tools -> clock 10:40 (digital) and clock 5:20
 - [support] support cards on 19 problems + 4 warm4_guides; tools preloaded (clock at each problem's time, 9:10 to 9:40, number track in 5s)
 - clock hands checked against every answer (2:10, 4:35, 8:50, 3:25, 5:20, 11:05, 1:45, 5:10, 5:50): correct. No CCSS gaps (10:40 test item present). audit 0, check_layout 0 FAIL (5/5 + 2 Extra).
+
+## G2_Two_step_word_problems
+- [omission] renderer left We Do 3 (Ben and Sam) and We Do 4 (Jo's shells) on the slides only (Extra Practice full: each two-step problem has a grid) -> took out You Do ★ cookies (− then +, same as the exit) and ★★ Lily (− then −, same as We Do apples); now every problem is on paper
+- [teacher-notes] check B, We Do 1 to 4, You Do gym / Tom / hall / birds and both exit Points only named the operations ("Add, then subtract (bars given).") -> why added (bigger or smaller in the story; the hidden number first; work back = undo)
+- [support] support cards on 17 problems + 4 warm4_guides; tools preloaded (column + / − for each step, part-whole and compare bars, coins, open number line 41 → 61 → 45)
+- practice level OK (2 × 6, 10 more than 46, 75 dh, quarters). Answers all recomputed: correct. No CCSS gaps. audit 0, check_layout 0 FAIL (5/5 + 2 Extra).
+- [other] not fixed: check boxes print in the order C, A, B on page 1 (renderer puts the wide check C first) -> renderer, see Needs shared fix
+
+## G2_Use_am_and_pm
+- [teacher-notes] exit[0] Point "Breakfast is in the morning: a.m." -> says why (morning is before 12 noon)
+- [tools] check C (morning job), exit[0], exit[1] had no tools -> clock + day time line (7:00; 8:00; 10:00 and 2:00)
+- [support] support cards on 20 problems + 4 warm4_guides; tools preloaded (clock at each time, day time line 0 to 24, ruler 12 in, column 46 + 37)
+- practice level OK (5 × 3, 1 foot = 12 in, 46 + 37, 4:35). Answers and clock hands checked: correct. No CCSS gaps (draw 7:40 test item present). audit 0, check_layout 0 FAIL (5/5 + 1 Extra).
+
+## Needs shared fix
+- render_sheet_weasy.build_pdf / drop_extra: when the Extra Practice PDF is full, We Do problems are dropped to "slides only" first (seen in Estimate answers, Interpret pictograms, Multiply by 4, Two-step word problems). Taught We Do content then never reaches paper and the only def-side fix is cutting You Do problems. Proposed: drop the last ★★/★★★ You Do before any We Do, or let a moved We Do squeeze (level 1/2) before it is dropped; print a check_layout WARN for every dropped problem.
+- render_sheet2 check row: in G2_Two_step_word_problems the check boxes print in the order C, A, B (the wide check C is placed first). Proposed: keep check order A, B, C (put a wide check last in the def order, or place wide cells after the narrow pair).
+- Environment: weasyprint was not installed in this container (render_site.py crashed); I installed weasyprint 70.0 with pip to render. Pin the version the site expects in lessons/_kit/README.md if it matters.
+- Player: warm4_guides are data only so far (no renderer/player code reads L["warm4_guides"] yet; PLAYER.md item 9).
+
+COUNTS reviewed=14 found=55 fixed=54 by type: math=0, picture-mismatch=0, count-mismatch=0, unanswerable=0, wording-sped-ell=2, teacher-notes=13, omission=4, fraction-slash=1, money=0, layout-overflow=1, layout-fill=0, layout-pages=0, work-area=0, ccss-test-type=0, spelling-style=0, repeat=0, other=1, support=14, practice-level=10, tools=9

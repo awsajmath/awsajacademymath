@@ -100,3 +100,13 @@
 - [tools] Check C, I Do 3, We Do 4, You Do 5 and both exits had no tools -> fraction bars with each problem's denominator and shaded parts (fraction circles for the circle problems)
 - [support] support cards on 20 problems + 4 warm4_guides (fractions written in words in the cards); tools preloaded
 - [practice-level] warm-up (5 × 4, 46 + 27, 50 dh, 3:25) G1 level / non-operation; no change
+
+## Tools row follow-up (all 14)
+- [tools] Compare mass, Divide with remainders, Equivalent capacities, Horizontal and vertical, Make decisions, Multiplication equal groups: problems still without a Tools row (2 to 11 each) now take their support card's pre-loaded tools; re-rendered, audit 0, check_layout 0 FAIL. Every problem in all 14 lessons now has a Tools row and a support card.
+
+## Needs shared fix
+1. render_sheet_weasy.py drop_extra / render_site.py: the Extra Practice 2-page cap drops problems to "slides only" with no check_layout WARN or FAIL. Still dropped in this set: G2_Make_decisions We Do 3, We Do 4, You Do 6; G2_Reasoning_about_multiplication We Do 4; G2_The_4_times_table We Do 3, We Do 4; G2_One_step_word_problems_bar_models We Do 4 (birds; chosen over the dirham problem). Proposal: report dropped items in check_layout (WARN), or allow a 3rd Extra page when only We Do items would be dropped.
+2. lessons.py _gd(support=...) cards and L["warm4_guides"] are data only so far: the player (pl1 session) still has to show them (PLAYER.md items 8 and 9).
+3. Tool keys "fractioncircles", "fractionstrips", "partition" and "roman" are in README's fixed tool list but have no setup fields in TOOLS_SPEC.md; supports pass den / shaded to fractioncircles as for fractionbar. Please document (or confirm) their fields.
+
+COUNTS reviewed=14 found=49 fixed=46 by type: math=0, picture-mismatch=3, count-mismatch=0, unanswerable=1, wording-sped-ell=15, teacher-notes=0, omission=4 (fixed 1), fraction-slash=0, money=0, layout-overflow=2, layout-fill=1, layout-pages=1, work-area=1, ccss-test-type=0 (OA Q3 already present), spelling-style=1, repeat=2, other=0, tools=12, practice-level=6, support=14 lessons (support cards on 274 problems + 56 warm4_guides)

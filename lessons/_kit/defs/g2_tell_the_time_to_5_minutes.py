@@ -27,7 +27,7 @@ def show_w(h, m, r=100):
 WARM4 = [
     calc("8 × 5 =", "40", "Multiplication", "fluency"),
     Wm(wq("How much money?", money_svg(coins=[50, 25, 10]), "{B} dh"), "85 dh", "How much money? 50 dh, 25 dh, 10 dh", "Money", "last week"),
-    calc("245 + 130 =", "375", "Addition", "last month"),
+    calc("34 + 25 =", "59", "Addition", "last month"),
     calc("18 ÷ 2 =", "9", "Division", "last term"),
 ]
 
@@ -87,7 +87,7 @@ L = dict(
     ],
 )
 L["student_intro"] = "In this lesson we will tell and show the time to 5 minutes. Each number on the clock is 5 minutes."
-finish_warm(L, WARM4, "Count in 5s on a number track for 8 × 5; count coins from the biggest; use base 10 for 245 + 130; share 18 counters into 2 groups.")
+finish_warm(L, WARM4, "Count in 5s on a number track for 8 × 5; count coins from the biggest; use base 10 for 34 + 25; share 18 counters into 2 groups.")
 
 L["guide_src"] = "Guide D · WRM Y3 · Summer · Block 3 · Step 2 · Tell the time to 5 minutes"
 L["guide_url"] = "https://drive.google.com/file/d/1qp54w7DDbZE5tNlS8Y_IrbrM6-Kyz75a/view"
@@ -195,10 +195,83 @@ attach(L, {
           tell="“Step 1: start time. Step 2: add 30 minutes.”", reveals="Plans 2 steps. Skip if overloaded.", tools=[T(9, 10)]),
     ],
     "exit": [
-        N("In this problem we draw the hands for 10:40.", "Long hand on 8, short hand between 10 and 11.", ["40 ÷ 5 = 8.", "Long hand on 8.", "Short hand nearly at 11."],
-          "Read the question aloud.", "Read aloud.", "Long hand on 4 or 10. Note it for tomorrow.", reveals="Shows a digital time on a clock."),
-        N("In this problem we read a time.", "20 minutes past 5.", ["4 × 5 = 20.", "Past. Hour: 5."], "Read the question aloud.", "Read aloud.",
-          "Writing 4 minutes past 5. Note it; do not correct now.", reveals="Number × 5 on the past side."),
+        N("In this problem we draw the hands for 10:40.", "Each number is 5 minutes, so 40 minutes is 8 fives: the long hand on 8; the hour is not 11 yet, so the short hand is between 10 and 11.", ["40 ÷ 5 = 8.", "Long hand on 8.", "Short hand nearly at 11."],
+          "Read the question aloud.", "Read aloud.", "Long hand on 4 or 10. Note it for tomorrow.", reveals="Shows a digital time on a clock.", tools=[T(10, 40, digital_=True)]),
+        N("In this problem we read a time.", "Each number is 5 minutes, so the hand on 4 is 4 × 5 = 20, on the right side: 20 minutes past 5.", ["4 × 5 = 20.", "Past. Hour: 5."], "Read the question aloud.", "Read aloud.",
+          "Writing 4 minutes past 5. Note it; do not correct now.", reveals="Number × 5 on the past side.", tools=[T(5, 20)]),
     ],
 })
 keep_amounts(L)
+
+# ---------------------------------------------------------------- 26 Nov: support card on every problem + warm-up guides
+from lessons import _gd as _gd0
+
+
+def _S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _add_support(L, sup):
+    for sec, lst in sup.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, s in zip(L[sec], lst):
+            p["guide"] = p["guide"] + _gd0(support=s)
+
+
+def _read(h, m):
+    n = m // 5
+    if m <= 30:
+        t, words = f"{m} minutes past {h}", f"Count in 5s from 12 to {n}: {', '.join(str(5 * i) for i in range(1, n + 1))}."
+    else:
+        k = (60 - m) // 5
+        t, words = f"{60 - m} minutes to {h + 1}", f"Count in 5s from {n} up to 12: {', '.join(str(5 * i) for i in range(1, k + 1))}."
+    return _S([f"Set a geared clock to {h}:00.", f"Turn the minute hand to {n}, counting in 5s.", "Watch the hour hand move a little.", f"Say: {t}."],
+              ["Draw a clock. Write 5, 10 ... 55 outside the numbers.", words, "Right side: past. Left side: to."],
+              f"“Each number is 5 minutes. {t}.”", [T(h, m), {"k": "numbertrack", "from": 0, "to": 60, "label": "Count in 5s"}])
+
+
+def _draw(h, m, digi=True):
+    n = m // 5
+    return _S([f"Set a geared clock to {h}:00.", f"Count in 5s to {m}: the long hand stops on {n}.", f"Look: the short hand has moved past {h}."],
+              [f"Draw the long hand to {n}.", f"Draw the short hand just past {h}" + (" (more than half way to the next number)." if m > 30 else ".")],
+              f"“{m} minutes is {n} fives, so the long hand points to {n}.”", [T(h, m, digital_=digi)])
+
+
+_add_support(L, {
+    "prereq": [
+        _S(["Turn the minute hand on a clock once all the way round.", "Count in 5s at each number: 60."], ["Draw a clock. Write 5, 10 ... 60 round it."], "“One turn of the minute hand is 60 minutes.”", [T(3, 0)]),
+        _S(["Make 7 towers of 5 cubes.", "Count in 5s: 35."], ["Number track 0 to 40: jump 5 seven times."], "“7 fives are 35.”", [{"k": "numbertrack", "from": 0, "to": 40}, {"k": "equalgroups", "groups": 7, "each": 5, "total": 35}]),
+        _S(["Fold a paper circle into 4 quarters.", "Turn the minute hand a quarter turn from 12: it stops on 3."], ["Draw a clock. Shade from 12 to 3."], "“Quarter past: a quarter of the way round.”", [T(3, 15)]),
+    ],
+    "ido": [_read(2, 10), _read(4, 35)],
+    "wedo": [_read(8, 50), _draw(10, 40), _read(3, 25),
+             _S(["Set a clock to 9:00.", "Turn it back a quarter turn: the long hand on 9.", "The short hand is just before 9."], ["Draw the long hand to 9 and the short hand nearly at 9."],
+                "“Quarter to 9: it is not 9 yet.”", [T(8, 45)])],
+    "youdo": [_read(5, 20), _read(11, 5), _draw(7, 35), _read(1, 45), _read(5, 10),
+              _S(["Set a clock to 4:00.", "Turn it back 4 numbers from 12: the long hand on 8.", "The short hand is nearly at 4."], ["Draw the long hand to 8 and the short hand nearly at 4."],
+                 "“To: count back from 12.”", [T(3, 40)]),
+              _S(["Set a clock to 5:50.", "Count in 5s from 12 to 10: 50 minutes past 5.", "Count from 10 up to 12: 10 minutes to 6.", "Both are the same time."],
+                 ["Draw the clock. Mark 50 on one side and 10 on the other: 50 + 10 = 60."], "“Past and to: two ways to say one time.”", [T(5, 50)]),
+              _S(["Set a clock to 9:10.", "Turn the minute hand 6 numbers (30 minutes): 5, 10 ... 30.", "Read: 9:40, 20 minutes to 10."], ["Number line 9:10 to 9:40 in jumps of 5 minutes: 6 jumps."],
+                 "“Start time, then add 30 minutes.”", [{"k": "clock", "time": "9:10", "to": "9:40"}])],
+    "exit": [_draw(10, 40), _read(5, 20)],
+})
+
+L["warm4_guides"] = [
+    _gd0(intro="Box 1: we multiply 8 by 5.", steps=["8 × 5 is 8 groups of 5.", "Count in 5s 8 times: 40."], point="8 equal groups of 5: count in 5s 8 times.", ell="Frame: “8 fives are ___.”",
+         tier2="Count on a number track.", watch="Writing 13. Response: “× means groups.”", tools=[{"k": "equalgroups", "groups": 8, "each": 5, "total": 40}],
+         support=_S(["Make 8 towers of 5 cubes.", "Count in 5s: 40."], ["Number track 0 to 40 in jumps of 5."], "“8 fives are 40.”", [{"k": "equalgroups", "groups": 8, "each": 5, "total": 40}])),
+    _gd0(intro="Box 2: we count dirhams.", steps=["50.", "75.", "85."], point="Start with the coin worth the most, then count on.", ell="Frame: “There are ___ dh.”",
+         tier2="Use play coins.", watch="Writing 3. Response: “What is each coin worth?”", tools=[{"k": "coins", "coins": [50, 25, 10]}],
+         support=_S(["Lay out play coins 50, 25, 10.", "Count on: 50, 75, 85."], ["Write the count under each coin."], "“Start with the biggest coin.”", [{"k": "coins", "coins": [50, 25, 10]}])),
+    _gd0(intro="Box 3: we add 34 and 25.", steps=["Tens: 30 + 20 = 50.", "Ones: 4 + 5 = 9.", "59."], point="Tens with tens, ones with ones: 5 tens and 9 ones.", ell="Frame: “34 + 25 = ___.”",
+         tier2="Use base 10.", watch="Writing 95. Response: “Tens first, then ones.”", tools=[{"k": "column", "op": "+", "a": 34, "b": 25}],
+         support=_S(["Make 34 and 25 with rods and cubes.", "Push the rods together: 5 tens. Cubes: 9. 59."], ["Number line: 34, jump 20 to 54, jump 5 to 59."], "“Tens with tens, ones with ones.”",
+                    [{"k": "numberline", "from": 30, "to": 60, "step": 2, "labels": [30, 34, 54, 59, 60], "jumps": [[34, 54, "+20"], [54, 59, "+5"]]}])),
+    _gd0(intro="Box 4: we halve 18.", steps=["Share 18 into 2 equal groups.", "9 each."], point="÷ 2 shares into 2 equal groups: 9 and 9 make 18.", ell="Frame: “18 ÷ 2 = ___.”",
+         tier2="Share 18 counters onto 2 plates.", watch="Writing 16. Response: “Share, not take away.”", tools=[{"k": "barmodel", "mode": "share", "total": 18, "groups": 2, "each": "?", "answer": 9}],
+         support=_S(["Share 18 counters onto 2 plates, 1 at a time.", "Count 1 plate: 9."], ["Draw a bar of 18 split into 2 equal parts: 9 each."], "“Double 9 is 18, so half of 18 is 9.”",
+                    [{"k": "barmodel", "mode": "share", "total": 18, "groups": 2, "each": "?", "answer": 9}])),
+]

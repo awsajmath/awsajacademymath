@@ -111,7 +111,7 @@ L = dict(
     prereq=[
         dict(q=f'Count in 4s.<p class="big">4, 8, 12, {SBOX}</p>', a="16", slide="Count in 4s: 4, 8, 12, ___"),
         dict(q=f'<p class="big">6 × 2 = {SBOX}</p>', a="12", slide="6 × 2 = ___"),
-        dict(q=f'How many?<div class="vis">{array(3, 4, r=10, gap=27)}</div><p class="big">{SBOX}</p>', a="12", slide="3 rows of 4 counters. How many?"),
+        dict(q=f'Count the counters.<div class="vis">{array(3, 4, r=10, gap=27)}</div><p class="big">{SBOX}</p>', a="12", slide="3 rows of 4 counters. How many?"),
     ],
     intro=dict(
         vocab=[("equal groups", "groups with the same number in each"), ("array", "rows and columns"), ("double", "2 times as many")],
@@ -133,7 +133,7 @@ L = dict(
              svg=track4(["4", "8", "12", "", "", "24", "", "32", "", "40", "", "48"], per_row=6),
              work="", a="16, 20, 28, 36, 44",
              notes="Count in 4s together, finger on each box. ASK: 'What comes after 12? How do you know?' (add 4). Students write, then show."),
-        dict(prompt="7 plates. 4 apples on each plate. How many apples?", svg=groups(7, color=RED), work=mult(),
+        dict(prompt="7 plates. 4 apples on each plate. Find how many apples.", svg=groups(7, color=RED), work=mult(),
              a="7 × 4 = 28",
              notes="ASK: 'How many groups? How many in each group?' Count in 4s together, touching each plate. Partners say: '7 groups of 4 = 28. 7 × 4 = 28.'"),
         dict(prompt="Here is an array. Write 4 facts.", svg=array(4, 6, color=BLUE), work=facts4(),
@@ -145,7 +145,7 @@ L = dict(
              notes="Cold call: '11 × 2? Now double it.' SAY: '4 is double 2, so 11 × 4 is double 22.' Check: double 22 is 44. Count on from 40 in the 4s: 44."),
     ],
     youdo=[
-        dict(stars=1, prompt="How many? Complete.", svg=groups(5, color=YEL),
+        dict(stars=1, prompt="Count the groups. Complete.", svg=groups(5, color=YEL),
              work=f'<p class="frame">{BOX} groups of 4 = {BOX}</p><p class="frame">{BOX} × 4 = {BOX}</p>', a="5 groups of 4 = 20. 5 × 4 = 20"),
         dict(stars=1, prompt="Count in 4s. Fill in the missing numbers.", svg=track4(["0", "4", "8", "", "16", "", "24", ""], per_row=4),
              work="", a="12, 20, 28"),
@@ -161,7 +161,7 @@ L = dict(
         dict(stars=3, prompt="Write &lt;, &gt; or =.",
              work=f'<p class="frame">4 × 5 {SBOX} 5 × 4</p><p class="frame">15 × 4 {SBOX} 17 × 4</p><p class="frame">3 × 4 {SBOX} 10</p>',
              a="= · < · >"),
-        dict(stars=3, prompt="Teddy says 3 × 4 = 6. Is Teddy correct?", svg=svg.speech("Teddy", "3 × 2 = 6, so 3 × 4 = 6.", 250),
+        dict(stars=3, prompt="Teddy says 3 × 4 = 6. Is Teddy correct? Circle Yes or No.", svg=svg.speech("Teddy", "3 × 2 = 6, so 3 × 4 = 6.", 250),
              work=yes_no() + f'<p class="frame">3 × 4 = {BOX}</p>', a="No. Double 6 again: 3 × 4 = 12"),
     ],
     exit=[
@@ -325,7 +325,7 @@ from defs._yb07 import (w4 as _w4, big as _big, vis as _vis, add_intros as _add_
                         upgrade_notes as _upgrade_notes)
 L["warm4"], L["warm"] = _w4([
     dict(q=_big("8 + 9 = {B}"), a="17", slide="8 + 9 = ___", strand="Add facts", when="fluency", calc=True),
-    dict(q=f'How many sides?{_vis(_outline(_PENT, 110, "orange"))}<p class="big">{SBOX} sides</p>', a="5 sides",
+    dict(q=f'Count the sides.{_vis(_outline(_PENT, 110, "orange"))}<p class="big">{SBOX} sides</p>', a="5 sides",
          slide="How many sides does this shape have?", strand="Shapes", when="last term"),
     dict(q=f'Count the money.{_vis(_coins([25, 10, 10, 5], grade="Grade 2"))}<p class="big">{SBOX} dirhams</p>', a="50 dirhams",
          slide="25 dh, 10 dh, 10 dh and 5 dh. How many dirhams?", strand="Money", when="last term"),
@@ -349,3 +349,66 @@ _add_intros(L, {
 for _sec, _i in (("ido", 0), ("wedo", 2), ("youdo", 3)):
     L[_sec][_i]["wide"] = True          # 4 facts from an array need the full width
 _upgrade_notes(L)
+
+
+# ---------- 26 Nov: problem tools (pre-loaded), Visual / concrete support card on every problem; warm-up wording ----------
+AR = lambda r, c: {"k": "array", "rows": r, "cols": c, "showTotal": True}
+EG4 = lambda g: {"k": "equalgroups", "groups": g, "each": 4, "total": 4 * g}
+MC4 = {"k": "multchart", "col": 4, "upTo": 12}
+NL4 = lambda n: {"k": "numberline", "from": 0, "to": 4 * n, "step": 1, "labels": [4 * i for i in range(n + 1)], "jumps": [[4 * i, 4 * i + 4, "+4"] for i in range(n)]}
+DBL = lambda n: [{"k": "array", "rows": 2, "cols": n, "label": f"{n} × 2"}, {"k": "array", "rows": 4, "cols": n, "label": f"{n} × 4: double it"}]
+def _add(p, tools, concrete, visual, say, stools):
+    g = str(p.get("guide", ""))
+    if "data-tools" not in g: g = _gd(tools=tools) + g
+    p["guide"] = g + _gd(support=dict(concrete=concrete, visual=visual, say=say, tools=stools))
+CUPS4 = lambda g: [f"Put out {g} cups.", "Put 4 cubes in each cup.", f"Count in 4s: {', '.join(str(4 * i) for i in range(1, g + 1))}."]
+TWO = lambda n: [f"Make {n} towers of 2 cubes: {2 * n}.", f"Make {n} more towers of 2 next to them: each pair is now 4.", f"Count all: {4 * n}. It is double."]
+for p, a in zip(L["prereq"] + L["ido"] + L["wedo"] + L["youdo"] + L["exit"], [
+    ([NL4(4)], ["Make towers of 4 cubes.", "Add one tower at a time: 4, 8, 12, 16."], ["Number line 0 to 16.", "Jump in 4s."], "“Each jump adds 4.”", [NL4(4)]),
+    ([{"k": "equalgroups", "groups": 6, "each": 2, "total": 12}], ["Make 6 pairs of socks (or cubes).", "Count in 2s: 12."], ["Draw 6 groups of 2 dots.", "Count in 2s."], "“6 twos is 12.”", [{"k": "equalgroups", "groups": 6, "each": 2, "total": 12}]),
+    ([AR(3, 4)], ["Build 3 rows of 4 counters.", "Count in 4s: 4, 8, 12."], ["Draw a loop round each row.", "Write 4, 8, 12 at the ends."], "“3 rows of 4 is 12.”", [AR(3, 4)]),
+    ([AR(4, 8), MC4], ["Build 4 rows of 8 counters.", "Count the columns in 4s: 32.", "Share the 32 back into 4 rows: 8 each."], ["Draw the array.", "Loop the rows (4 × 8), then the columns (8 × 4)."], "“One array, 4 facts.”", [AR(4, 8), AR(8, 4)]),
+    ([{"k": "numberline", "from": 0, "to": 32, "step": 2, "labels": "all", "marks": [12, 24]}, MC4], TWO(6), ["Draw the 2s track over the 4s track.", "Ring 12 in the 2s and 24 under it."], "“4 is double 2, so 6 × 4 is double 6 × 2.”", DBL(6)),
+    ([NL4(12)], ["Make towers of 4 cubes up to 48.", "Count the towers in 4s, finger on each."], ["Number line 0 to 48.", "Jump in 4s. Write each landing."], "“Add 4 each time.”", [NL4(12), {"k": "hundred", "multiples": 4, "window": [1, 50]}]),
+    ([EG4(7), NL4(7)], CUPS4(7), ["Draw 7 plates of 4 dots.", "Count in 4s: 28."], "“7 groups of 4 is 28.”", [EG4(7)]),
+    ([AR(4, 6), MC4], ["Build 4 rows of 6 counters: 24.", "Share them into 4 rows: 6 each. Into 6 columns: 4 each."], ["Draw the array.", "Loop rows, then columns."], "“4 × 6 = 24 and 24 ÷ 4 = 6.”", [AR(4, 6), AR(6, 4)]),
+    ([MC4, {"k": "array", "rows": 4, "cols": 11}], TWO(11), ["Draw 11 × 2 as 2 rows of 11.", "Draw 2 more rows: 4 rows of 11 = 44."], "“Double 22 is 44.”", DBL(11)),
+    ([EG4(5)], CUPS4(5), ["Draw 5 circles of 4 dots.", "Count in 4s: 20."], "“5 groups of 4 is 20.”", [EG4(5)]),
+    ([NL4(7)], ["Make towers of 4 cubes.", "Count on in 4s to find 12, 20, 28."], ["Number line 0 to 28.", "Jump in 4s; write the missing ones."], "“Add 4 each time.”", [NL4(7)]),
+    ([MC4], ["Make 2, 5 and 10 cups of 4 cubes.", "Count each in 4s: 8, 20, 40."], ["Multiplication chart: read down the 4 column.", "Stop at 2, 5 and 10."], "“10 × 4 is 10 groups of 4: 40.”", [MC4, EG4(10)]),
+    ([AR(4, 5), MC4], ["Build 4 rows of 5 counters: 20.", "Share into 4 rows: 5 each. Into 5 columns: 4 each."], ["Draw the array.", "Loop the rows, then the columns."], "“One array, 4 facts.”", [AR(4, 5), AR(5, 4)]),
+    ([MC4], TWO(9), ["Draw 2 rows of 9: 18.", "Draw 2 more rows: 36."], "“Double 18 is 36.”", DBL(9)),
+    ([MC4, NL4(12)], ["Make towers of 4 until you have 28: count the towers (7).", "Make 48 with towers of 4: count the towers (12).", "Share 24 into 4 cups: 6 each."], ["Read down the 4 column of the multiplication chart.", "Find 28, 48 and 24."], "“Multiply and divide are inverses.”", [EG4(7), EG4(12), MC4]),
+    ([AR(4, 5), AR(4, 15), MC4], ["Build 4 × 5 and turn it: 5 × 4.", "15 groups of 4 and 17 groups of 4: 17 has 2 more groups.", "Build 3 groups of 4: 12, more than 10."], ["Draw each pair as arrays.", "Same factor 4? Compare the other number."], "“Swapped: equal. More groups of 4: more.”", [AR(4, 5), AR(5, 4), EG4(3)]),
+    ([EG4(3), MC4], ["Make 3 cups of 2 cubes: 6.", "Make 3 cups of 4 cubes: 12.", "4 is double 2, so double 6: 12."], ["Draw 3 groups of 2 and 3 groups of 4.", "Count both."], "“Teddy did not double. 3 × 4 = 12.”", DBL(3)),
+    ([AR(4, 7), MC4], ["Build 4 rows of 7 counters: 28.", "Share them into 4 rows: 7 each."], ["Draw the array.", "Write 4 × 7 = 28 and 28 ÷ 4 = 7."], "“4 rows of 7 is 28, so 28 ÷ 4 = 7.”", [AR(4, 7)]),
+    ([MC4], TWO(8), ["Draw 2 rows of 8: 16.", "Draw 2 more rows: 32."], "“Double 16 is 32.”", DBL(8)),
+]):
+    _add(p, *a)
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we find 8 + 9.", steps=["Make 10: 8 + 2 = 10.", "7 more: 17.", "Write 17."],
+        point="Split 9 into 2 and 7 so 8 makes 10 first: 10 and 7 is 17.", ell="Frame: “8 + 9 = ___.”",
+        tier2="Use 2 ten frames.", watch="Writing 16. Response: “Make 10 first, then count on.”",
+        tools=[{"k": "tenframe", "count": 8, "count2": 9}],
+        support=dict(concrete=["Put 8 and 9 counters on 2 ten frames.", "Move 2 to fill the first frame: 10 and 7."], visual=["Number line 0 to 20.", "Jump 2 from 8 to 10, then 7 to 17."],
+                     say="“8 and 2 make 10. 10 and 7 is 17.”", tools=[{"k": "numberline", "from": 0, "to": 20, "step": 1, "labels": "all", "jumps": [[8, 10, "+2"], [10, 17, "+7"]]}])),
+    _gd(intro="In this box we count the sides of a shape.", steps=["Put a finger on one side.", "Count each side once.", "Write 5."],
+        point="A side is a straight line. This shape has 5 sides, so it is a pentagon.", ell="Frame: “It has ___ sides.”",
+        tier2="Mark each side with a dot as you count.", watch="Counting a side twice. Response: “Start at the dot. Stop when you get back.”",
+        tools=[{"k": "shapes2d", "shape": "pentagon", "show": ["sides"]}],
+        support=dict(concrete=["Make the shape on a geoboard.", "Count the bands: 5 sides."], visual=["Number each side 1 to 5 on the picture."],
+                     say="“Count each side once: 5 sides.”", tools=[{"k": "shapes2d", "shape": "pentagon", "show": ["sides"]}])),
+    _gd(intro="In this box we count the money.", steps=["Start with the biggest coin: 25.", "Count on 10, 10: 35, 45.", "Count on 5: 50 dirhams."],
+        point="Start with the biggest coin and count on, so we count less.", ell="Frame: “There are ___ dirhams.”",
+        tier2="Touch each coin as you count on.", watch="Writing 4 (counts coins). Response: “Count the dirhams, not the coins.”",
+        tools=[{"k": "coins", "coins": [25, 10, 10, 5], "grade": "Grade 2"}],
+        support=dict(concrete=["Lay out play coins: 25, 10, 10, 5 dh.", "Count on: 25, 35, 45, 50."], visual=["Number line 0 to 50.", "Jump 25, 10, 10, 5."],
+                     say="“50 dirhams.”", tools=[{"k": "coins", "coins": [25, 10, 10, 5], "grade": "Grade 2"}])),
+    _gd(intro="In this box we find 92 − 45.", steps=["Subtract 40: 92 − 40 = 52.", "Subtract 5: 52 − 2 = 50, 50 − 3 = 47.", "Write 47."],
+        point="Take the tens, then the ones; crossing the ten in 2 small jumps keeps it easy.", ell="Frame: “92 − 45 = ___.”",
+        tier2="Build 92 with base 10; exchange a ten for 10 ones.", watch="Writing 53 (5 − 2). Response: “2 take away 5? Exchange a ten.”",
+        tools=[{"k": "numberline", "from": 40, "to": 100, "step": 10, "labels": "all", "open": True, "jumps": [[92, 52, "−40"], [52, 50, "−2"], [50, 47, "−3"]]}, {"k": "column", "op": "-", "a": 92, "b": 45}],
+        support=dict(concrete=["Build 92: 9 rods, 2 cubes.", "Take away 4 rods. Exchange 1 rod for 10 cubes.", "Take away 5 cubes: 4 rods and 7 cubes."], visual=["Open number line.", "Jump back 40 to 52, 2 to 50, 3 to 47."],
+                     say="“92 take away 45 is 47.”", tools=[{"k": "bundles", "tens": 9, "ones": 2}])),
+]

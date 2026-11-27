@@ -24,12 +24,12 @@ WARM4 = [
     calc("7 × 5 =", "35", "Multiply", "fluency"),
     Wm(wq("What time is it?", clock(8, 20, r=100), "{B} minutes past 8"), "20", "What time does the clock show?", "Time", "last week"),
     Wm(wq("Complete.", None, "40 + {B} = 60"), "20", "40 + ___ = 60", "Number bonds", "last month"),
-    dict(q='<p class="big">520 − 140</p>', a="380", slide="520 − 140 = ___ (column method)", strand="Subtract 3-digit numbers", when="last term", calc=True),
+    dict(q='<p class="big">52 − 14</p>', a="38", slide="52 − 14 = ___ (column method)", strand="Subtract 2-digit numbers", when="last term", calc=True),
 ]
 
 L = dict(
     id="G2_Tell_the_time_to_the_minute", warm_h=30, check_h=46,
-    tools=["clock", "numberline", "bar"],
+    tools=["clock", "numberline", "barmodel"],
     grade="Grade 2",
     title="Tell the time to the minute",
     ican="I can tell the time to the minute. I can say it as minutes past or minutes to.",
@@ -90,7 +90,7 @@ L["guide"] = guide(
     dnm="on the “to” side count BACK to the 12, and name the next hour: 31 minutes past 2 is 29 minutes to 3, not to 2.",
     model="A clock with all 60 minute marks and the 5s round the outside; a part-whole bar of 60 (41 and 19).",
     avoid="Digital clocks (next step); bonds to 100 instead of 60.",
-    strands=["multiply (fluency)", "time (last week)", "number bonds to 60 (last month)", "subtract 3-digit numbers (last term)"],
+    strands=["multiply (fluency)", "time (last week)", "number bonds to 60 (last month)", "subtract 2-digit numbers (last term)"],
     checks=["Read quarter to.", "41 + 19 = 60.", "Count on in 1s."],
     gate="if telling the time to 5 minutes or bonds to 60 are not secure, practice them first.",
     vocab=[("minute", "each small mark on the clock is 1 minute"), ("past", "minutes after the hour"), ("to", "minutes before the next hour")],
@@ -142,7 +142,7 @@ attach(L, {
         N("In this problem we read to.", "60 − 47 = 13: 13 to 12.", ["Count back to 12: 13.", "Next hour: 12."], "Frame: “It is 13 minutes to 12.”",
           "Number line 45 to 60.", "Saying 13 to 11. Response: “Which hour is next?”", tools=[CL("11:47")]),
         N("In this problem past and to make 60.", "41 + 19 = 60, so 41 past 1 is 19 to 2.", ["The whole is 60.", "60 − 41 = 19.", "Write 19."],
-          "Frame: “41 past is 19 to.”", "Use a part-whole bar.", "Writing 59. Response: “The whole is 60.”", tools=[{"k": "bar", "parts": [41, 19]}]),
+          "Frame: “41 past is 19 to.”", "Use a part-whole bar.", "Writing 59. Response: “The whole is 60.”", tools=[{"k": "barmodel", "mode": "partwhole", "whole": 60, "parts": [41, "?"], "unit": "minutes", "answer": 19}]),
         N("In this problem we draw 10:40.", "40 minutes: count in 5s to 8. The hour hand is past 10, nearer 11.", ["Minute hand to 8.", "Hour hand past 10.", "Draw both."],
           "Frame: “The minute hand is on 8.”", "Set a clock first.", "Minute hand on 4. Response: “Count in 5s to 40.”", tools=[CL("10:40")]),
     ],
@@ -162,15 +162,111 @@ attach(L, {
           tell="“Draw the long hand carefully.”", tools=[CL("2:17")]),
         N("In this problem we check past and to.", "35 + 25 = 60, so it is True.", ["Add 35 and 25.", "60: True."], "Frame: “35 and 25 make 60.”",
           "Part-whole bar.", "Circling False. Response: “Do they make 60?”", tell="“Check: do they make 60?”", reveals="Links past and to. Skip if overloaded.",
-          tools=[{"k": "bar", "parts": [35, 25]}]),
+          tools=[{"k": "barmodel", "mode": "partwhole", "whole": 60, "parts": [35, 25], "unit": "minutes"}]),
         N("In this problem Tiny is wrong.", "The hour hand is going to 3, so it is 29 minutes to 3.", ["Look at the hour hand.", "Next hour: 3.", "Write 3, 3."],
           "Frame: “It is 29 minutes to 3.”", "Show the clock.", "Writing 2. Response: “Which hour is next?”",
           tell="“Look at the hour hand.”", reveals="Names the next hour. Skip if overloaded.", tools=[CL("2:31")]),
     ],
     "exit": [
         N("In this problem we read past.", "15, then 16, 17, 18.", ["5s to 15.", "1s to 18."], "Read the question aloud.",
-          "Read aloud; no prompting.", "Writing 15 or 20. Note it.", reveals="Counts on in 1s."),
+          "Read aloud; no prompting.", "Writing 15 or 20. Note it.", reveals="Counts on in 1s.", tools=[CL("6:18")]),
         N("In this problem we read to.", "6 to 1.", ["Count back to 12.", "Next hour: 1."], "Read the question aloud.",
-          "Read aloud.", "Writing 6 to 12. Note it.", reveals="Names the next hour."),
+          "Read aloud.", "Writing 6 to 12. Note it.", reveals="Names the next hour.", tools=[CL("12:54")]),
     ],
+})
+
+
+# ---------------------------------------------------------------- 26 Nov: support cards, warm-up guides (def-only)
+from lessons import _gd as _gd_s
+
+
+class _Gs(str):
+    pass
+
+
+def _S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _G(**kw):
+    g = _Gs(_gd_s(**kw)); g.kw = kw
+    return g
+
+
+def _add_support(L, cards):
+    for sec, lst in cards.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, s in zip(L[sec], lst):
+            g = p.get("guide")
+            kw = dict(getattr(g, "kw", None) or {})
+            if kw:
+                kw["support"] = s
+                p["guide"] = _G(**kw)
+            else:                                   # an older note string: add the card after it
+                assert g, (L["id"], sec, "no guide")
+                p["guide"] = str(g) + _gd_s(support=s)
+
+
+def _past(h, m, extra=None):
+    """support card: read m minutes past h."""
+    f = m // 5 * 5
+    return _S([f"Set a geared clock to {h}:{m:02d}.", f"Move a finger round from the 12 in 5s to {f}." if f else "Start at the 12.",
+               f"Then tap each small mark in 1s to {m}." if m % 5 else "The hand is on the number."],
+              [f"Draw a number line 0 to 60 (the clock edge opened out).", f"Jump in 5s to {f}, then in 1s to {m}." if f else f"Jump in 1s to {m}."],
+              f"“Each small mark is 1 minute. It is {m} minutes past {h}.”", [CL(f"{h}:{m:02d}"), {"k": "numberline", "from": 0, "to": 60, "step": 5, "marks": [m]}], extra)
+
+
+def _to(h, m, extra=None):
+    """support card: read 60 − m minutes to the next hour."""
+    n = 60 - m
+    nh = h % 12 + 1
+    return _S([f"Set a geared clock to {h}:{m:02d}.", f"Move a finger from the minute hand back to the 12, tapping each mark: {n}.", f"The hour hand is going to {nh}."],
+              [f"Draw a bar of 60 split into {m} and ?.", f"60 − {m} = {n}."],
+              f"“On the left side we count to the next hour: {n} minutes to {nh}.”",
+              [CL(f"{h}:{m:02d}"), {"k": "barmodel", "mode": "partwhole", "whole": 60, "parts": [m, "?"], "unit": "minutes", "answer": n}], extra)
+
+
+L["warm4_guides"] = [
+    _G(intro="In this box we multiply 7 by 5.", steps=["7 groups of 5.", "Count in 5s 7 times: 5 ... 35.", "Write 35."],
+       point="7 × 5 is 7 groups of 5, so we count in 5s 7 times.", ell="Frame: “7 groups of 5 is ___.”", tier2="Hands of 5 fingers.",
+       watch="Writing 12 (adds). Response: “× means groups of.”", tools=[{"k": "array", "rows": 7, "cols": 5}],
+       support=_S(["Put 5 counters on each of 7 plates.", "Count in 5s: 35."], ["Draw 7 rows of 5 dots.", "Count in 5s."], "“7 groups of 5 is 35.”",
+                  [{"k": "equalgroups", "groups": 7, "each": 5, "total": 35}])),
+    _G(intro="In this box we read the clock.", steps=["The minute hand is on 4.", "Count in 5s to the 4: 20.", "It is 20 minutes past 8."],
+       point="Each number on the clock is 5 minutes more, so the 4 is 20 minutes.", ell="Frame: “It is ___ minutes past 8.”", tier2="A real clock.",
+       watch="Writing 4. Response: “Count in 5s to the 4.”", tools=[CL("8:20")],
+       support=_S(["Set a clock to 8:20.", "Count in 5s from 12 to the 4: 20."], ["Write 5, 10, 15, 20 by the numbers on a clock drawing."], "“The 4 means 20 minutes.”", [CL("8:20")])),
+    _G(intro="In this box we make 60.", steps=["4 + 2 = 6.", "So 40 + 20 = 60.", "Write 20."],
+       point="4 tens and 2 tens make 6 tens: 60.", ell="Frame: “40 + ___ = 60.”", tier2="Rods.",
+       watch="Writing 2. Response: “2 tens: 20.”", tools=[{"k": "barmodel", "mode": "partwhole", "whole": 60, "parts": [40, "?"]}],
+       support=_S(["Lay 6 rods: 60.", "Cover 4 rods: 40.", "2 rods are left: 20."], ["Draw a bar of 60 split into 40 and ?."], "“4 tens and 2 tens make 6 tens.”",
+                  [{"k": "bundles", "tens": 6, "ones": 0}])),
+    _G(intro="In this box we subtract 14 from 52.", steps=["Take 10: 42.", "Take 2: 40.", "Take 2 more: 38."],
+       point="We take 14 as 10 and 4, and stop at 40 to cross the ten.", ell="Frame: “52 − 14 = ___.”", tier2="Rods and cubes; swap a rod for 10 cubes.",
+       watch="Writing 42 (2 − 4 turned round). Response: “Swap a ten for 10 ones.”", tools=[{"k": "column", "op": "-", "a": 52, "b": 14}],
+       support=_S(["Show 52: 5 rods, 2 cubes.", "Take 1 rod: 42.", "Swap a rod for 10 cubes. Take 4 cubes: 38."], ["Draw a line 38 to 52.", "Jump −10, −2, −2."], "“Swap 1 ten for 10 ones to take 4.”",
+                  [{"k": "bundles", "tens": 5, "ones": 2}, {"k": "numberline", "from": 35, "to": 55, "step": 1, "jumps": [[52, 42, "−10"], [42, 40, "−2"], [40, 38, "−2"]]}])),
+]
+
+_add_support(L, {
+    "prereq": [_S(["Set a clock to 3:45.", "The minute hand is on the 9: on the left side.", "The hour hand is near 4: quarter to 4."], ["Shade the last quarter of a clock drawing: 9 to 12."],
+                  "“A quarter more turn makes 4 o’clock.”", [CL("3:45")]),
+               _S(["Lay 4 rods and 1 cube: 41.", "Add 9 cubes: 50 (swap for a rod).", "Add 1 rod: 60. You added 19."], ["Draw a line 41 to 60.", "Jump +9 to 50, +10 to 60."],
+                  "“41 and 19 make 60.”", [{"k": "numberline", "from": 40, "to": 60, "step": 1, "jumps": [[41, 50, "+9"], [50, 60, "+10"]]}]),
+               _S(["Count cubes into a line: 20, 21, 22, 23."], ["Draw a line 20 to 25. Jump 1."], "“1 more each time.”", [{"k": "numberline", "from": 15, "to": 30, "step": 1}])],
+    "ido": [_past(1, 7), _past(4, 23), _to(9, 52)],
+    "wedo": [_past(6, 14), _to(11, 47),
+             _S(["Use a geared clock at 1:41.", "Count the marks from the hand to the 12: 19.", "41 and 19 make 60."], ["Draw a bar of 60: 41 and ?.", "60 − 41 = 19."],
+                "“Past and to make 60 minutes.”", [CL("1:41"), {"k": "barmodel", "mode": "partwhole", "whole": 60, "parts": [41, "?"], "unit": "minutes", "answer": 19}]),
+             _S(["Set a geared clock to 10:00.", "Turn the minute hand to the 8: 40 minutes.", "See the hour hand move past 10."], ["Draw the long hand to the 8.", "Draw the short hand between 10 and 11."],
+                "“40 minutes: the 8. The hour hand moves too.”", [CL("10:40")])],
+    "youdo": [_past(2, 12), _past(7, 3), _past(5, 28, "The hand is on the right side, so it is past."), _to(8, 56), _to(3, 38),
+              _S(["Set a geared clock to 2:00.", "Turn the minute hand to the 3 (15), then 2 marks: 17.", "See the hour hand just past 2."], ["Draw the long hand 2 marks past the 3.", "Draw the short hand just past 2."],
+                 "“15 and 2 more is 17.”", [CL("2:17")]),
+              _S(["Set a clock to 10:35.", "Count the marks to the 12: 25.", "35 and 25 make 60: True."], ["Draw a bar of 60: 35 and 25."], "“Past and to make 60.”",
+                 [CL("10:35"), {"k": "barmodel", "mode": "partwhole", "whole": 60, "parts": [35, 25], "unit": "minutes"}]),
+              _to(2, 31, "Tiny named the hour just passed. The hour hand is going to 3.")],
+    "exit": [_past(6, 18), _to(12, 54)],
 })
