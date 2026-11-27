@@ -20,7 +20,7 @@ L = dict(
         dict(q='Count in 5s.' + eq("5, 10, 15, {S}"), a="20", slide="Count in 5s: 5, 10, 15, ___"),
         dict(q=f'Count the groups. Count in each group.<div class="vis">{plates(3, 2, r=10)}</div>' + eq("{S} groups") + eq("{S} in each"),
              a="3 groups of 2", slide="Count the groups. Count in each group."),
-        dict(q=calc("2 + 2 + 2"), a="6", slide="2 + 2 + 2 = ___", calc=True),
+        dict(q="Add the 2s." + eq("2 + 2 + 2 = {B}"), a="6", slide="Add the 2s: 2 + 2 + 2 = ___"),
     ],
     intro=dict(
         vocab=[("equal groups", "the same number in each group"), ("repeated addition", "add the same number again"), ("multiply", "× means groups of, times")],
@@ -73,10 +73,10 @@ for _k in ("ido", "wedo", "youdo"):
 L["student_intro"] = "In this lesson we will write equal groups with the × symbol."
 
 L["warm4"] = [
-    W(calc("10 − 3"), "7", "10 − 3 = ___", "Subtract", "fluency", calc=True),
+    W(eq("10 − 3 = {B}"), "7", "10 − 3 = ___", "Subtract", "fluency"),
     W(f'Circle the number <b>between</b> 46 and 48.{picks(45, 47, 49)}', "47", "Circle the number between 46 and 48: 45, 47, 49.", "Place value", "last month"),
     W(f'Count the sides.<div class="vis">{svg.triangle()}</div>' + eq("{B} sides"), "3 sides", "A triangle has ___ sides.", "Shapes", "last term"),
-    W(calc("35 + 20"), "55", "35 + 20 = ___", "Add", "last week", calc=True),
+    W(calc("30 + 20"), "50", "30 + 20 = ___", "Add", "last week", calc=True),
 ]
 
 L["guide_src"] = "Guide D · WRM Y2 · Spring · Block 2 · Step 4 · Introduce the multiplication symbol"
@@ -86,7 +86,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> one number in the addition for each GROUP, not for each counter. In 4 × 3, the 4 is the groups and the 3 is in each group.</div>
 <h4>Key model</h4><p>Plates (each plate is one group), then repeated addition, then the × sentence.</p>
 <h4>Avoid</h4><p>Times-table drills. Saying “lots of” (our word is “groups of”). Marking 3 × 5 wrong for 5 groups of 3: both make 15.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: subtract (fluency), place value, shapes, add 10s.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: subtract (fluency), place value, shapes, add tens.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Count in 5s.</li><li>See equal groups: 3 groups of 2.</li><li>Repeated addition: 2 + 2 + 2 = 6.</li></ul>
 <div class="dnm"><b>Gate:</b> if repeated addition of equal groups is not secure, stay there: draw 3 groups of 2 and write 2 + 2 + 2 first.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>equal groups</b> = the same number in each group</li><li><b>repeated addition</b> = add the same number again</li><li><b>multiply</b> (×) = groups of, times</li></ul>
@@ -187,3 +187,92 @@ guides(L, "exit", [
     _gd(intro="In this problem we change an addition into ×.", steps=["Count the 2s: 5.", "5 × 2."],
         point="2 is added 5 times, so it is 5 groups of 2: 5 × 2.", reveals="5 × 2.", ell="Read aloud.", tier2="Read aloud.", watch="Writing 2 × 2. Note it for tomorrow."),
 ])
+
+
+# ---------- 26 Nov (Tim, HANDOFF 1, 2, 3): support card on every problem, exit tools, warm-up guides ----------
+def _sup(p, concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    p["guide"] = p.get("guide", "") + _gd(support=d)
+
+
+def _nl(g, e):
+    t = g * e
+    return {"k": "numberline", "from": 0, "to": t, "step": 1 if t <= 20 else 2, "labels": [e * i for i in range(g + 1)],
+            "jumps": [[e * i, e * (i + 1), f"+{e}"] for i in range(g)]}
+
+
+def _eg(g, e, thing="counters"):
+    return dict(concrete=[f"Put out {g} plates.", f"Put {e} {thing} on each plate.", f"Count in {e}s, one plate at a time: {', '.join(str(e * i) for i in range(1, g + 1))}.",
+                          f"Say: “{g} groups of {e} is {g} × {e}.”"],
+                visual=[f"Draw {g} circles with {e} dots in each.", f"Write {e} under each circle: {' + '.join([str(e)] * g)}.", f"Jump {g} jumps of {e} on a number line to {g * e}."],
+                say=f"“{g} equal groups with {e} in each. One {e} for each group, so {g} × {e}.”",
+                tools=[EG(g, e), _nl(g, e)])
+
+
+_sup(L["prereq"][0], concrete=["Build towers of 5 cubes.", "Add one tower at a time: 5, 10, 15.", "Add one more tower: 20."],
+     visual=["Draw a number line 0 to 20.", "Jump 5 each time: 5, 10, 15, 20."], say="“Each tower is 5 more.”",
+     tools=[{"k": "numberline", "from": 0, "to": 20, "step": 1, "labels": [0, 5, 10, 15, 20], "jumps": [[0, 5, "+5"], [5, 10, "+5"], [10, 15, "+5"], [15, 20, "+5"]]},
+            {"k": "hundred", "window": [1, 20], "multiples": 5}])
+_sup(L["prereq"][1], **_eg(3, 2) | dict(say="“Count the plates: 3. Count one plate: 2. 3 groups of 2.”"))
+_sup(L["prereq"][2], concrete=["Make 3 pairs of cubes.", "Count the cubes in 2s: 2, 4, 6."], visual=["Draw 3 circles with 2 dots.", "Jump 3 jumps of 2 on a number line: 6."],
+     say="“One 2 for each pair. 2, 4, 6.”", tools=[EG(3, 2), _nl(3, 2)])
+_sup(L["ido"][0], **_eg(4, 3))
+_sup(L["ido"][1], **_eg(5, 4))
+_sup(L["wedo"][0], **_eg(2, 3))
+_sup(L["wedo"][1], **_eg(3, 6, "cubes") | dict(concrete=["Put out 3 boxes (or cups).", "Put 6 cubes in each box.", "Count in 6s: 6, 12, 18.", "Say: “3 groups of 6 is 3 × 6.”"]))
+_sup(L["wedo"][2], concrete=["Make 3 towers of 5 cubes.", "Touch each tower: one 5, two 5s, three 5s.", "3 towers of 5 is 3 × 5."],
+     visual=["Draw a bar split into 3 equal parts.", "Write 5 in each part.", "Count the parts: 3. So 3 × 5."], say="“How many 5s? That is how many groups.”",
+     tools=[EG(3, 5), {"k": "barmodel", "mode": "equal", "groups": 3, "each": 5, "total": 15}])
+_sup(L["wedo"][3], concrete=["Take 2 ten rods.", "Each rod is a group of 10.", "Write one 10 for each rod: 10 + 10."],
+     visual=["Draw 2 sticks of 10.", "Write 10 under each stick.", "Jump 2 jumps of 10 on a number line: 20."], say="“2 × 10 is 2 groups of 10: 10 + 10.”",
+     tools=[{"k": "bundles", "tens": 2, "ones": 0}, {"k": "numberline", "from": 0, "to": 20, "step": 1, "labels": [0, 10, 20], "jumps": [[0, 10, "+10"], [10, 20, "+10"]]}])
+_sup(L["youdo"][0], **_eg(4, 5))
+_sup(L["youdo"][1], **_eg(2, 4))
+_sup(L["youdo"][2], concrete=["Make 4 pairs of cubes.", "Touch each pair and count the pairs: 4.", "4 groups of 2 is 4 × 2."],
+     visual=["Draw a bar split into 4 equal parts.", "Write 2 in each part.", "Count the parts: 4. So 4 × 2."], say="“Count the 2s. 4 twos is 4 × 2.”",
+     tools=[EG(4, 2), {"k": "barmodel", "mode": "equal", "groups": 4, "each": 2, "total": 8}])
+_sup(L["youdo"][3], concrete=["Take 3 ten rods.", "Each rod is a group of 10.", "Write one 10 for each rod: 10 + 10 + 10."],
+     visual=["Draw 3 sticks of 10.", "Write 10 under each stick.", "Jump 3 jumps of 10 on a number line: 30."], say="“3 groups of 10, so three 10s.”",
+     tools=[{"k": "bundles", "tens": 3, "ones": 0}, {"k": "numberline", "from": 0, "to": 30, "step": 2, "labels": [0, 10, 20, 30], "jumps": [[0, 10, "+10"], [10, 20, "+10"], [20, 30, "+10"]]}])
+_sup(L["youdo"][4], concrete=["Take 12 counters and 3 plates.", "Put 1 on each plate, again and again.", "When all are used, count one plate: 4."],
+     visual=["Draw 3 circles.", "Draw 1 dot in each circle until there are 12 dots.", "Count one circle: 4."], say="“3 equal groups make 12. Each group has the same number.”",
+     tools=[{"k": "counters", "n": 12}, {"k": "barmodel", "mode": "share", "total": 12, "groups": 3, "each": "?", "answer": 4}])
+_sup(L["youdo"][5], concrete=["Take 8 counters.", "Put 4 on a plate. Put 4 on the next plate.", "Count the plates: 2."],
+     visual=["Draw a number line 0 to 8.", "Jump 4 each time: 4, 8.", "Count the jumps: 2."], say="“Groups of 4 until we reach 8. How many groups?”",
+     tools=[{"k": "counters", "n": 8, "rows": 4}, {"k": "numberline", "from": 0, "to": 8, "step": 1, "labels": "all", "jumps": [[0, 4, "+4"], [4, 8, "+4"]]}])
+_sup(L["youdo"][6], **_eg(2, 5))
+_sup(L["youdo"][7], concrete=["Take 16 counters.", "Make groups of 2 until none are left: 8 groups.", "Try groups of 4: 4 groups."],
+     visual=["Draw 16 dots in rows of 4.", "Ring each row: 4 groups of 4.", "Write 4 × 4 = 16."], say="“Every group the same size. 8 groups of 2 or 4 groups of 4 both make 16.”",
+     tools=[{"k": "counters", "n": 16, "rows": 4}, EG(8, 2), EG(4, 4)])
+for _p, _t in zip(L["exit"], ([EG(3, 4)], [EG(5, 2)])):
+    import json as _j, html as _h
+    _p["guide"] = f'<div class="gtools" data-tools="{_h.escape(_j.dumps(_t))}"></div>' + _p["guide"]
+_sup(L["exit"][0], **_eg(3, 4))
+_sup(L["exit"][1], concrete=["Make 5 pairs of cubes.", "Count the pairs: 5.", "5 groups of 2 is 5 × 2."],
+     visual=["Draw a bar split into 5 equal parts.", "Write 2 in each part.", "Count the parts: 5. So 5 × 2."], say="“Count the 2s: 5 twos is 5 × 2.”",
+     tools=[EG(5, 2), {"k": "barmodel", "mode": "equal", "groups": 5, "each": 2, "total": 10}])
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we take 3 from 10.", steps=["Show 10 on a ten frame.", "Take away 3.", "Count what is left: 7."], point="10 − 3 is a bond to 10: 7 and 3 make 10.",
+        ell="Frame: “10 take away 3 is ___.”", tier2="Use a ten frame and counters.", watch="Writing 13. Response: “Take away makes it smaller.”",
+        tools=[{"k": "tenframe", "count": 10}],
+        support=dict(concrete=["Put 10 counters on a ten frame.", "Take 3 off.", "Count the counters left: 7."], visual=["Draw a ten frame with 10 dots.", "Cross out 3 dots. Count the rest: 7."],
+                     say="“7 and 3 make 10, so 10 − 3 = 7.”", tools=[{"k": "tenframe", "count": 10}, {"k": "numberline", "from": 0, "to": 10, "jumps": [[10, 7, "−3"]]}])),
+    _gd(intro="In this box we find the number between 46 and 48.", steps=["Say 46, then the next number.", "47 comes before 48.", "Circle 47."], point="Between means after 46 and before 48: the number that comes next when we count.",
+        ell="Frame: “___ is between 46 and 48.”", tier2="Use a number track.", watch="Circling 45 or 49. Response: “Count on from 46. What comes next?”",
+        tools=[{"k": "numbertrack", "from": 44, "to": 50, "marker": 46, "hide": [47]}],
+        support=dict(concrete=["Build 46 with 4 rods and 6 cubes.", "Add 1 cube: 47.", "Add 1 more: 48. So 47 is between."], visual=["Find 46 and 48 on the hundred square.", "Point to the square between them: 47."],
+                     say="“Count 46, 47, 48. The middle one is between.”", tools=[{"k": "hundred", "window": [41, 50], "hide": [47]}, {"k": "bundles", "tens": 4, "ones": 6}])),
+    _gd(intro="In this box we count the sides of a triangle.", steps=["Put a finger on one side.", "Count each side as you touch it.", "Write 3."], point="A side is a straight line; a triangle has 3 straight sides.",
+        ell="Frame: “A triangle has ___ sides.”", tier2="Give a card triangle to hold.", watch="Counting a side twice. Response: “Start at a dot. Stop when you get back.”",
+        tools=[{"k": "shapes2d", "shapes": ["triangle"]}],
+        support=dict(concrete=["Hold a card triangle.", "Run a finger along each side and count: 1, 2, 3."], visual=["Draw a triangle.", "Color each side a different color.", "Count the colors: 3."],
+                     say="“Touch and count each straight side once.”", tools=[{"k": "shapes2d", "shapes": ["triangle"]}, {"k": "patternblocks", "set": "blocks", "pieces": ["triangle"]}])),
+    _gd(intro="In this box we add tens.", steps=["30 is 3 tens.", "20 is 2 tens.", "3 tens and 2 tens is 5 tens: 50."], point="3 + 2 = 5, so 3 tens + 2 tens = 5 tens = 50.",
+        ell="Frame: “3 tens and 2 tens is ___ tens.”", tier2="Use ten rods.", watch="Writing 5. Response: “5 tens is 50.”",
+        tools=[{"k": "bundles", "tens": 3, "ones": 0}, {"k": "numberline", "from": 0, "to": 50, "step": 10, "labels": "all", "jumps": [[30, 40, "+10"], [40, 50, "+10"]]}],
+        support=dict(concrete=["Lay down 3 ten rods.", "Add 2 more rods.", "Count the rods in 10s: 10, 20, 30, 40, 50."], visual=["Draw a number line 0 to 50 in 10s.", "Start at 30. Jump 10, then 10: 50."],
+                     say="“3 tens and 2 tens is 5 tens.”", tools=[{"k": "bundles", "tens": 3, "ones": 0}, {"k": "numberline", "from": 0, "to": 50, "step": 10, "labels": "all", "jumps": [[30, 40, "+10"], [40, 50, "+10"]]}])),
+]
+for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g

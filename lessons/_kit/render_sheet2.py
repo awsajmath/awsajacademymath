@@ -925,7 +925,7 @@ def _main(L, blk, rows, G_, youdo=None, wedo=None, exits=None, exit_small=False)
     warm_cells = [f'<div class="row warmrow w4">{"".join(r)}</div>' for r in wrows]
     def chk(i, p):
         if RH.is_calc(p):
-            nck = len(L['prereq']); frac = 1 / (nck + len(WIDES))
+            nck = len(L['prereq']) - (FULL_CHK >= 0); frac = 1 / (nck + len(WIDES))   # (a full-row check leaves the others its row)
             c = calc_cell(RH.calc_text(p), f'pre-{i}', chr(65 + i), '', 'third narrow' if WIDES else 'third', avail=(182 - 3 * (nck - 1)) * frac)
             if WIDES: c = c.replace('class="cell calcA', f'style="width:calc((100% - {3 * (nck - 1)}mm) * {frac:.4f}) !important" class="cell calcA', 1)
             return c
@@ -933,7 +933,7 @@ def _main(L, blk, rows, G_, youdo=None, wedo=None, exits=None, exit_small=False)
         wide = i in WIDES
         narrow = bool(WIDES) and not wide
         # the real share of the row (a wide check takes 2 shares): its picture and answer line are sized to it
-        nck = len(L['prereq']); shares = nck + len(WIDES)
+        nck = len(L['prereq']) - (FULL_CHK >= 0); shares = nck + len(WIDES)
         frac = (2 if wide else 1) / shares
         wmm = (182 - 3 * (nck - 1)) * frac
         sty = f' style="width:calc((100% - {3 * (nck - 1)}mm) * {frac:.4f}) !important"' if WIDES else ''
@@ -944,8 +944,8 @@ def _main(L, blk, rows, G_, youdo=None, wedo=None, exits=None, exit_small=False)
     else: WIDE_CHK = -1
     # a check line that will not fit even two thirds (landscape boxes, Tim Q4) takes the whole width in a row of its own
     FULL_CHK = -1
-    if WIDE_CHK >= 0 and not _answers(f'<div class="cell">{_vis(_pull(L["prereq"][WIDE_CHK]["q"]))}</div>', G_, 78)[1]:
-        FULL_CHK, WIDE_CHK = WIDE_CHK, -1
+    if WIDE_CHK >= 0 and (not _answers(f'<div class="cell">{_vis(_pull(L["prereq"][WIDE_CHK]["q"]))}</div>', G_, 78)[1] or sum(_w) >= 2):
+        FULL_CHK, WIDE_CHK = WIDE_CHK, -1             # (two checks too wide for a third: the first takes a row, the others share halves)
     def _track(p): return G_ in FILL_GRADES and any(_is_track(m.group(0)) for m in re.finditer(r'<svg\b.*?</svg>', _vis(_pull(p['q'])), re.S))
     WIDES = {i for i, p in enumerate(L['prereq']) if (i == WIDE_CHK or _track(p)) and i != FULL_CHK}
     if FULL_CHK >= 0: WIDES = set()                     # the other two share their row in halves
@@ -1187,6 +1187,7 @@ def _answers(cell, grade, avail, wr=.72, floor=False):
     fits = [True]
     def one(m):
         kind, extra, inner = m.group(1), m.group(2), m.group(3)
+        inner = re.sub(r'<span class="box( sm)?" style="[^"]*"></span>', lambda b: f'<span class="box{b.group(1) or ""}"></span>', inner)   # sized here, not by hand
         if 'class="box' not in inner or '<svg' in inner or 'class="pick"' in inner: return m.group(0)
         units = [u for u in _split_top(inner) if u.strip()]
         lead = re.match(r'^((?:[^<]|</?b>){4,}?[.?!:])\s+(.+)$', units[0], re.S) if units else None
@@ -1232,15 +1233,15 @@ def _answers(cell, grade, avail, wr=.72, floor=False):
                     if 1.12 * _w(left) * FD > avail * .9:   # even the sum (with its boxes) is too wide: break it at its signs
                         lw = re.sub(r'([+\u2212×÷])\s+', '\\1&nbsp;', left)
                         u = f'<span>{lw}</span> <span class="nw">{right}</span>'
-                        w = max([_em(x) for x in _text(lw).replace('&nbsp;', '~').split()] + [_em(_text(_BOXT.sub(' ', right))) + bwf * len(_BOXT.findall(right))])
+                        w = max([_em(x) for x in _text(lw).replace('&nbsp;', '~').split()] + [_em(_text(BOXRE_ALL.sub(' ', right))) + bwf * len(BOXRE_ALL.findall(right))])
                         for pc in re.split(r'\s(?=[+\u2212×÷])', left):      # each piece of the broken sum must fit too
-                            parts.append((_em(_text(_BOXT.sub(' ', pc))), len(_BOXT.findall(pc)), bw, anf))
+                            parts.append((_em(_text(BOXRE_ALL.sub(' ', pc))), len(BOXRE_ALL.findall(pc)), bw, anf))
                     else:
                         u = f'<span class="nw">{left}</span> <span class="nw">{right}</span>'
-                        w = max(_em(_text(_BOXT.sub(' ', left))), _em(_text(_BOXT.sub(' ', right))) + bwf * len(_BOXT.findall(right)))
+                        w = max(_em(_text(BOXRE_ALL.sub(' ', left))), _em(_text(BOXRE_ALL.sub(' ', right))) + bwf * len(BOXRE_ALL.findall(right)))
                     out.append(f'<span class="u wd ns">{u}</span>'); widest = max(widest, w); total += w + .8
-                    if '<span class="nw">' + left in u: parts.append((_em(_text(_BOXT.sub(' ', left))), len(_BOXT.findall(left)), bw, 0))
-                    parts.append((_em(_text(_BOXT.sub(' ', right))), len(_BOXT.findall(right)), bw, max(2.5 * H_ if 'wbx' in right else 0, anf if 'data-an' in right else 0)))
+                    if '<span class="nw">' + left in u: parts.append((_em(_text(BOXRE_ALL.sub(' ', left))), len(BOXRE_ALL.findall(left)), bw, 0))
+                    parts.append((_em(_text(BOXRE_ALL.sub(' ', right))), len(BOXRE_ALL.findall(right)), bw, max(2.5 * H_ if 'wbx' in right else 0, anf if 'data-an' in right else 0)))
                     continue
                 if long_:                                            # a number sentence that must wrap: keep "= 12" together
                     u = re.sub(r'([=+\u2212×÷<>])\s+(\d)', '\\1&nbsp;\\2', u)
@@ -1271,7 +1272,7 @@ def _answers(cell, grade, avail, wr=.72, floor=False):
         def need(f):
             g = max(f, FD) if digits and wordyf else f                 # number units in a sentence line print at FD
             return max([1.12 * t * (max(g, FD) if pp[4:] and pp[4] else g) + 1.04 * n * (max(b * ((lambda x: min(F, 1.6 * x) if wordy else x)(max(g, FD) if pp[4:] and pp[4] else g)), floor_w, fl) + .3 * g)
-                        for pp in parts for t, n, b, fl in [pp[:4]]] + [widest * 1.08 * f if wordy else 0])
+                        for pp in parts for t, n, b, fl in [pp[:4]]] + [widest * 1.08 * f if wordy or any('u wd' in o for o in out) else 0])
         av = avail * .94                                               # room for rounding in the estimate
         if need(f) > av:
             while need(f) > av and f > lo: f = max(lo, f * .97)

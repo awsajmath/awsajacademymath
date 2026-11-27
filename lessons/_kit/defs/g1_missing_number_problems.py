@@ -22,12 +22,12 @@ L = dict(
     ican="I can find a missing number so both sides of = are equal.",
     ccss="1.OA.D.8",
     wrm="WRM Year 2 · Autumn Block 2 · Step 21",
-    warm_domains=["Add", "Place value", "Place value", "Money"],
+    warm_domains=["Add", "Place value", "Subtract", "Money"],
     warm=[],
     prereq=[
-        dict(q=f'Complete the part-whole model.<div class="vis">{svg.part_whole(7, [3, None])}</div>', a="4", slide="7 is the whole. 3 is a part. What is the other part?"),
+        dict(q=f'Complete the part-whole model.<div class="vis">{svg.part_whole(7, [3, None])}</div>', a="4", slide="7 is the whole. 3 is a part. Write the other part."),
         dict(q=calc("14 − 7"), a="7", slide="14 − 7 = ___", calc=True),
-        dict(q=f'Is 10 + 6 <b>equal to</b> 12 + 4?{yes_no()}', a="Yes (16 = 16)", slide="Is 10 + 6 equal to 12 + 4?"),
+        dict(q='Circle Yes or No. Are the two sides <b>equal</b>?' + eq("10 + 6 = 12 + 4") + yes_no(), a="Yes (16 = 16)", slide="Circle Yes or No. Is 10 + 6 equal to 12 + 4?"),
     ],
     intro=dict(
         vocab=[("equal to", "= the same on both sides"), ("partition", "split a number into parts"), ("missing number", "the number we find")],
@@ -53,7 +53,7 @@ L = dict(
         dict(prompt="Complete the part-whole model. Then find the missing number.", svg=PW(7, 4),
              work=eq("34 − 7 = 30 − {B}"), a="3",
              notes="SAY: '34 is 4 more than 30. 30 has 4 fewer, so we take away 4 less: 7 − 4 = 3.' Check: 27 = 27."),
-        dict(prompt="Kim finds the missing number. Use Kim's way.",
+        dict(prompt="Find the missing number. Use Kim's way.",
              svg=say("Kim", "42 is 1 less than 43,|so the missing number|is 1 more than 5.", fs=20),
              work=eq("43 + 5 = 42 + {B}"), a="6",
              notes="Read Kim's words together. ASK: 'Why 1 more?' (The other part is 1 less, so this part must be 1 more.) Check: 48 = 48."),
@@ -68,7 +68,7 @@ L = dict(
         dict(stars=2, prompt="Complete the part-whole model. Then find the missing number.", svg=PW(9, 6),
              work=eq("56 − 9 = 50 − {B}"), a="3"),
         dict(stars=2, prompt="Find the missing number.", work=eq("28 − 6 = 25 − {B}"), a="3"),
-        dict(stars=3, prompt="Tiny says the missing number is 20. Is Tiny right? Circle Yes or No.",
+        dict(stars=3, prompt="Tiny says the missing number is 20. Circle Yes or No. Then find the missing number.",
              svg=say("Tiny", "35 is 3 more than 32,|so I add 3 more: 20.", fs=20),
              work=yes_no() + eq("32 + 17 = 35 + {B}"), a="No. 14 (35 is 3 more than 32, so add 3 less than 17)"),
         dict(stars=3, multistep=True, prompt="An apple (28 dh) and a pineapple (43 dh) cost the same as an orange (41 dh) and a banana. Find the cost of the banana.",
@@ -91,7 +91,7 @@ L["student_intro"] = "In this lesson we will find a missing number. Both sides o
 L["warm4"] = [
     W(calc("6 + 6"), "12", "6 + 6 = ___", "Add", "fluency", calc=True),
     W(f'Circle the <b>smaller</b> number.{picks(53, 35)}', "35", "Circle the smaller number: 53 or 35.", "Place value", "last month"),
-    W(calc("62 − 10"), "52", "Find 10 less: 62 − 10 = ___", "Place value", "last week", calc=True),
+    W(calc("70 − 20"), "50", "70 − 20 = ___", "Subtract", "last week", calc=True),
     W(f'Count the money.{coins_svg([10, 5, 1], grade="Grade 1")}' + eq("{B} dirhams"), "16 dirhams",
       "10 dh + 5 dh + 1 dh = ___ dirhams", "Money", "last term"),
 ]
@@ -103,7 +103,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> the direction. If one part is more, the other part must be less to stay equal (for addition).</div>
 <h4>Key model</h4><p>Ten frames for both sides; a part-whole model to partition one number.</p>
 <h4>Avoid</h4><p>Reading = as “makes” or “the answer is”. Column methods. A letter for the unknown.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: add (fluency), place value, 10 less, money.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: add (fluency), place value, subtract tens, money.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Find a missing part: 7 is 3 and 4.</li><li>Subtract within 20: 14 − 7 = 7.</li><li>= means the same on both sides: 10 + 6 = 12 + 4.</li></ul>
 <div class="dnm"><b>Gate:</b> if students cannot find a missing part of a part-whole model within 20, rebuild that first with cubes.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>equal to</b> = the same on both sides</li><li><b>partition</b> = split a number into parts</li><li><b>missing number</b> = the number we find</li></ul>
@@ -172,7 +172,7 @@ guides(L, "wedo", [
         say="“30 has 4 fewer. Take away 4 less.”", student="“30 is 4 less than 34, so take away 4 less than 7.”", ell="Point down for “less”.",
         tier2="Check both sides on a number line.", watch="Writing 11. Response: “Check: 30 − 11 is 19, not 27.”"),
     _gd(intro="In this problem we use Kim's way.", steps=["42 is 1 less than 43.", "So the other part is 1 more than 5.", "Write 6.", "Check: 48 = 48."],
-        tools=[{"k": "balance"}], point="One part is 1 less, so the other part is 1 more.", say="“Why 1 more?”",
+        tools=[{"k": "barmodel", "mode": "partwhole", "whole": 48, "parts": [42, "?"]}, {"k": "numberline", "from": 40, "to": 50, "marks": [42, 43], "jumps": [[43, 48, "+5"], [42, 48, "+6"]]}], point="One part is 1 less, so the other part is 1 more.", say="“Why 1 more?”",
         student="“42 is 1 less than 43, so the missing number is 1 more than 5.”", ell="Read Kim's words together.", tier2="Check by working out both sides.",
         watch="Writing 4. Response: “The left side is 48. 42 + 4 is 46.”"),
 ])
@@ -218,3 +218,103 @@ guides(L, "exit", [
 del L["youdo"][5]
 del L["youdo"][2]
 del L["youdo"][1]
+
+
+# ---------- 26 Nov (Tim, HANDOFF 1, 2, 3): support card on every problem, pre-loaded tools, warm-up guides ----------
+import re as _re  # noqa: E402
+
+
+def _settools(p, tools):
+    import json as _j, html as _h
+    new = f'<div class="gtools" data-tools="{_h.escape(_j.dumps(tools))}"></div>'
+    g = p.get("guide", "")
+    p["guide"] = _re.sub(r'^<div class="gtools" data-tools="[^"]*"></div>', lambda m: new, g, 1) if g.startswith('<div class="gtools"') else new + g
+
+
+def _sup(p, concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    p["guide"] = p.get("guide", "") + _gd(support=d)
+
+
+NL = lambda a, b, **k: {"k": "numberline", "from": a, "to": b, **k}
+
+
+def _bal(l1, l2, r1, r2=0, op="+"):
+    """support for l1 op l2 = r1 op ?: build both sides with cubes and match the parts."""
+    tot = l1 + l2 if op == "+" else l1 - l2
+    miss = tot - r1 if op == "+" else r1 - tot
+    sign = "add" if op == "+" else "take away"
+    return dict(concrete=[f"Build {l1} {op} {l2} with rods and cubes on the left: {tot}.", f"Build {r1} on the right.",
+                          f"{sign.capitalize()} cubes on the right until both sides show {tot}: {miss}."],
+                visual=([f"Draw a bar for each side, both {tot} long.", f"Mark {r1} on the right bar.", f"The gap is the missing number: {miss}."] if op == "+" else
+                        [f"Draw a number line. Mark {tot} and {r1}.", f"Jump back from {r1} to {tot}.", f"The jump is the missing number: {miss}."]),
+                say=f"“Both sides must show {tot}. {r1} {op} {miss} is {tot}.”",
+                tools=[{"k": "barmodel", "mode": "partwhole", "whole": max(tot, r1), "parts": [min(tot, r1), "?"]},
+                       NL(min(tot, r1) - 2, max(tot, r1) + 2, marks=[tot, r1], jumps=[[r1, tot, f"{'+' if op == '+' else '−'}{miss}"]])])
+
+
+_sup(L["prereq"][0], concrete=["Take 7 cubes.", "Put 3 on one side.", "Count the rest: 4."], visual=["Draw the part-whole model.", "Draw 3 dots in one part.", "Draw dots to make 7 in all: 4."],
+     say="“3 and 4 make 7. The parts make the whole.”", tools=[{"k": "partwhole", "whole": 7, "parts": [3, "?"]}, {"k": "counters", "n": 7}])
+_sup(L["prereq"][1], concrete=["Put 14 counters on two ten frames.", "Take 4 from the second frame: 10 left.", "Take 3 more: 7."],
+     visual=["Draw a number line 0 to 15.", "Jump back 4 from 14 to 10.", "Jump back 3 to 7."], say="“Take 4 to make 10, then 3 more.”",
+     tools=[{"k": "tenframe", "count": 14}, NL(0, 15, jumps=[[14, 10, "−4"], [10, 7, "−3"]])])
+_sup(L["prereq"][2], concrete=["Make a tower of 10 + 6 cubes.", "Make a tower of 12 + 4 cubes.", "Stand them side by side: the same height."],
+     visual=["Draw two ten frames for each side.", "Count each side: 16 and 16."], say="“Same height, same value. That is what = means.”",
+     tools=[{"k": "compare", "a": 16, "b": 16}, {"k": "tenframe", "count": 16, "count2": 16}])
+_sup(L["ido"][0], concrete=["Left: 10 red and 6 yellow counters.", "Right: 12 blue counters.", "Add blue counters until both sides show 16: 4."],
+     visual=["Draw both ten frames.", "Draw dots on the right until it matches the left.", "Count the new dots: 4."],
+     say="“The right side already has 2 more than 10, so it needs 2 less than 6.”", tools=[{"k": "tenframe", "count": 16, "count2": 12}, {"k": "counters", "n": 16}])
+_sup(L["ido"][1], concrete=["Take 7 cubes. Split them into 3 and 4.", "Put the 3 with 10: 13.", "The 4 is left: 13 + 4."],
+     visual=["Draw a part-whole model: 7 is 3 and 4.", "Write 10 + 3 + 4 = 13 + 4."], say="“10 and 3 make 13. The other part of 7 is 4.”",
+     tools=[{"k": "partwhole", "whole": 7, "parts": [3, "?"]}, {"k": "bundles", "tens": 1, "ones": 7}])
+_sup(L["wedo"][0], concrete=["Take 8 cubes. Split them into 4 and 4.", "Put 4 with 10: 14.", "4 is left over."],
+     visual=["Draw a part-whole model: 8 is 4 and 4.", "Write 10 + 4 + 4 = 14 + 4."], say="“14 is 10 and 4. The other 4 is the missing number.”",
+     tools=[{"k": "partwhole", "whole": 8, "parts": [4, "?"]}, {"k": "bundles", "tens": 1, "ones": 8}])
+_sup(L["wedo"][1], concrete=["Build 20 + 6 with 2 rods and 6 cubes.", "Move 3 cubes next to the rods: 23.", "3 cubes are left."],
+     visual=["Draw a part-whole model: 6 is 3 and 3.", "Write 20 + 3 + 3 = 23 + 3."], say="“23 is 20 and 3. 3 of the 6 is left.”",
+     tools=[{"k": "partwhole", "whole": 6, "parts": [3, "?"]}, {"k": "bundles", "tens": 2, "ones": 6}])
+_sup(L["wedo"][2], **_bal(34, 7, 30, 0, "−") | dict(concrete=["Build 34 with 3 rods and 4 cubes. Take away 7: 27 left.", "Build 30 with 3 rods.", "Take away cubes from 30 until 27 is left: 3."],
+     say="“30 is 4 less than 34, so we take away 4 less than 7: 3.”"))
+_settools(L["wedo"][2], [{"k": "partwhole", "whole": 7, "parts": [4, "?"]}, NL(25, 35, marks=[27, 30, 34], jumps=[[34, 27, "−7"], [30, 27, "−3"]])])
+_sup(L["wedo"][3], **_bal(43, 5, 42))
+_sup(L["youdo"][0], **_bal(10, 4, 12) | dict(concrete=["Left: 10 red and 4 yellow counters: 14.", "Right: 12 blue counters.", "Add blue until both show 14: 2."]))
+_settools(L["youdo"][1], [NL(10, 18, marks=[12, 17], jumps=[[17, 12, "−5"]]), {"k": "tenframe", "count": 17}])
+_sup(L["youdo"][1], concrete=["Put 17 counters on two ten frames.", "The other side is 10 + 2 = 12.", "Take away counters until 12 are left: 5."],
+     visual=["Draw a number line 10 to 18.", "Jump back from 17 to 12.", "Count the jumps: 5."], say="“17 take away something must leave 12.”",
+     tools=[{"k": "tenframe", "count": 17}, NL(10, 18, marks=[12, 17], jumps=[[17, 12, "−5"]])])
+_sup(L["youdo"][2], **_bal(56, 9, 50, 0, "−") | dict(concrete=["Build 56 with 5 rods and 6 cubes. Take away 9: 47.", "Build 50 with 5 rods.", "Take away cubes from 50 until 47 is left: 3."],
+     say="“50 is 6 less than 56, so we take away 6 less than 9: 3.”"))
+_settools(L["youdo"][2], [{"k": "partwhole", "whole": 9, "parts": [6, "?"]}, NL(45, 57, marks=[47, 50, 56], jumps=[[56, 47, "−9"], [50, 47, "−3"]])])
+_sup(L["youdo"][3], **_bal(32, 17, 35) | dict(say="“35 is 3 more than 32, so the other part is 3 less than 17: 14, not 20.”"))
+_sup(L["youdo"][4], **_bal(28, 43, 41) | dict(concrete=["Build 28 dh and 43 dh with 10 dh and 1 dh coins: 71 dh.", "Build 41 dh.", "Add coins to 41 dh until it is 71 dh: 30 dh."],
+     say="“Both pairs cost 71 dh. 41 dh and 30 dh make 71 dh.”"))
+_settools(L["exit"][0], [{"k": "partwhole", "whole": 9, "parts": [5, "?"]}, {"k": "bundles", "tens": 2, "ones": 9}])
+_sup(L["exit"][0], **_bal(20, 9, 25) | dict(concrete=["Take 9 cubes. Split them into 5 and 4.", "Put 5 with 20: 25.", "4 is left."]))
+_settools(L["exit"][1], [{"k": "partwhole", "whole": 9, "parts": [3, "?"]}, NL(40, 55, marks=[44, 50, 53], jumps=[[53, 44, "−9"], [50, 44, "−6"]])])
+_sup(L["exit"][1], **_bal(53, 9, 50, 0, "−") | dict(concrete=["Build 53 with 5 rods and 3 cubes. Take away 9: 44.", "Build 50 with 5 rods.", "Take away cubes from 50 until 44 is left: 6."],
+     say="“50 is 3 less than 53, so we take away 3 less than 9: 6.”"))
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we add the double 6 + 6.", steps=["Show 6 and 6.", "Fill a ten frame: 6 + 4.", "2 more: 12."], point="Double 6: 6 + 4 makes 10, and 2 more is 12.",
+        ell="Frame: “6 + 6 = ___.”", tier2="Use two ten frames.", watch="Writing 66 or 11. Response: “6 and 6 more. Fill the frame first.”",
+        tools=[{"k": "tenframe", "count": 6, "count2": 6}],
+        support=dict(concrete=["Put 6 counters on each ten frame.", "Move 4 to fill the first frame.", "10 and 2 is 12."], visual=["Draw 2 ten frames with 6 dots.", "Ring 10. Count 2 more."],
+                     say="“Double 6 is 12.”", tools=[{"k": "tenframe", "count": 6, "count2": 6}, NL(0, 12, jumps=[[6, 10, "+4"], [10, 12, "+2"]])])),
+    _gd(intro="In this box we find the smaller number.", steps=["Look at the tens.", "53 has 5 tens. 35 has 3 tens.", "3 tens is less: circle 35."], point="Compare the tens first: 3 tens is less than 5 tens.",
+        ell="Frame: “___ is smaller than ___.”", tier2="Build both with rods.", watch="Circling 53 (sees the 3). Response: “Which has fewer tens?”",
+        tools=[{"k": "compare", "a": 35, "b": 53}],
+        support=dict(concrete=["Build 53: 5 rods, 3 cubes.", "Build 35: 3 rods, 5 cubes.", "Fewer rods: 35 is smaller."], visual=["Find 35 and 53 on a number line.", "35 is further left: smaller."],
+                     say="“The tens tell us first.”", tools=[{"k": "bundles", "tens": 5, "ones": 3}, {"k": "bundles", "tens": 3, "ones": 5}, NL(30, 60, step=5, labels="all", marks=[35, 53])])),
+    _gd(intro="In this box we take away tens.", steps=["70 is 7 tens.", "Take away 2 tens.", "5 tens is 50."], point="7 − 2 = 5, so 7 tens − 2 tens = 5 tens.",
+        ell="Frame: “70 − 20 = ___.”", tier2="Use 7 rods.", watch="Writing 5 or 68. Response: “We take away tens. 5 tens is 50.”",
+        tools=[{"k": "bundles", "tens": 7, "ones": 0}],
+        support=dict(concrete=["Lay down 7 rods.", "Take away 2 rods.", "Count in 10s: 50."], visual=["Draw a number line 0 to 80 in 10s.", "Jump back 2 tens from 70: 50."],
+                     say="“7 tens take away 2 tens is 5 tens.”", tools=[{"k": "bundles", "tens": 7, "ones": 0}, NL(0, 80, step=10, labels="all", jumps=[[70, 60, "−10"], [60, 50, "−10"]])])),
+    _gd(intro="In this box we count the money.", steps=["Start with 10 dh.", "Count on 5: 15.", "Count on 1: 16."], point="Start with the coin worth the most.",
+        ell="Frame: “There are ___ dirhams.”", tier2="Use coin cards.", watch="Writing 3 (coins). Response: “Read the number on each coin.”",
+        tools=[{"k": "coins", "coins": [10, 5, 1], "price": "16 dh"}],
+        support=dict(concrete=["Use coin cards 10 dh, 5 dh, 1 dh.", "Swap each for cubes: 1 rod, 5 cubes, 1 cube.", "Count: 16."], visual=["Draw a number line 0 to 20.", "Jump 10, then 5, then 1."],
+                     say="“Count on from 10: 15, 16.”", tools=[{"k": "coins", "coins": [10, 5, 1], "price": "16 dh"}, NL(0, 20, jumps=[[0, 10, "+10"], [10, 15, "+5"], [15, 16, "+1"]])])),
+]
+for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g

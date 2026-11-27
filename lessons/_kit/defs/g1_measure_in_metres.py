@@ -366,13 +366,13 @@ L = dict(
         dict(q='<p class="big">9 + 6 =</p>', a="15", slide="9 + 6 = ___", strand="Add", when="fluency", calc=True),
         dict(q=f'Find the total.{coins_svg([10, 10, 5], grade="Grade 1")}{fr("{B} dh")}', a="25 dh", slide="Find the total: 10 dh, 10 dh and 5 dh.",
              strand="Money", when="last week", calc=False),
-        dict(q=f'Find 10 more.{vis(svg.base10(6, 8))}{big("68 + 10 = {B}")}', a="78", slide="Find 10 more than 68.",
+        dict(q=f'Add the tens.{vis(svg.base10(6, 0))}{big("60 + 10 = {B}")}', a="70", slide="Add the tens: 60 + 10 = ___",
              strand="Place value", when="last term", calc=False),
     ],
     prereq=[
-        dict(q=f'Find the length.{vis(measure("crayon", 7, "cm", n=10))}{big("{B} cm")}', a="7 cm", slide="How long is the crayon? ___ cm"),
-        dict(q=f'Start measuring at {SBOX} on a ruler.', a="0", slide="On a ruler, where do we start measuring?"),
-        dict(q=f'Circle the longer one.{vis(two_bars())}{choices(["A", "B"])}', a="A", slide="Which is longer: A or B?"),
+        dict(q=f'Find the length.{vis(measure("crayon", 7, "cm", n=10))}{big("{B} cm")}', a="7 cm", slide="Find the length of the crayon: ___ cm"),
+        dict(q=f'Start measuring at {SBOX} on a ruler.', a="0", slide="Complete: On a ruler, we start measuring at ___."),
+        dict(q=f'Circle the longer one.{vis(two_bars())}{choices(["A", "B"])}', a="A", slide="Circle the longer one: A or B."),
     ],
     intro=dict(
         vocab=[("meter (m)", "a long unit: about 1 big step"), ("meter stick", "a stick that is 1 meter long"), ("longer / shorter", "more length / less length")],
@@ -442,9 +442,9 @@ L["guide"] = {
 L["warm_guide"] = _gd(intro="In this warm-up we practice 4 skills from before.",
     steps=["Read each box aloud.", "Students do box 1 and box 2.", "Then box 3 and box 4.", "Check the answers together."],
     point="Warm-up is review, not new learning. Boxes 1 and 2 are easier. Boxes 3 and 4 are harder.",
-    ell="Read each box aloud once. Point to the key word: sides, total, 10 more.",
+    ell="Read each box aloud once. Point to the key word: sides, add, total, tens.",
     tier2="Read every box aloud. Help: touch each side; make 10 (9 + 1 + 5); count the coins on from 10; add 1 rod.",
-    tools=[{"k": "coins"}, {"k": "rod"}])
+    tools=[{"k": "coins", "coins": [10, 10, 5], "price": "25 dh"}, {"k": "bundles", "tens": 6, "ones": 0}])
 L["learn_guide"] = _gd(intro="In this part we learn 3 words: meter, meter stick, longer and shorter.",
     point="1 meter is a long unit: 100 centimeters fill 1 meter stick. We use meters for big things, so we need fewer units.",
     ell="Pre-teach 3 words with real things: hold a meter stick (“meter”), take 1 big step (“about 1 meter”), show a fingertip (“about 1 centimeter”).",
@@ -575,3 +575,104 @@ for p, g in zip(L["exit"], [
         point="A door is taller than a meter stick, so meters fit better than centimeters.", reveals="m. Knows big things are measured in meters.", ell="Read the prompt aloud.",
         tier2="Read the choices aloud.", watch="Circling cm. Note it for tomorrow."),
 ]): p["guide"] = g
+
+
+# ---------- 26 Nov (Tim, HANDOFF 1, 2, 3): support card on every problem, warm-up guides ----------
+def _sup(p, concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    p["guide"] = p.get("guide", "") + _gd(support=d)
+
+
+def _sticks(thing, n):
+    return dict(concrete=[f"Lay {n} meter sticks end to end on the floor: no gaps.", f"Put the {thing} (or a strip of tape as long) next to them.", f"Touch each stick and count: {', '.join(f'{i} m' for i in range(1, n + 1))}."],
+                visual=[f"Draw a number line from 0 to {n}.", "Draw one jump for each meter stick.", f"Count the jumps: {n} m."],
+                say=f"“Each stick is 1 meter. {n} sticks end to end is {n} meters.”",
+                tools=[NL(n)])
+
+
+def _sticks2(thing, n):
+    d = _sticks(thing, n)
+    d["tools"] = [NL(n), {"k": "numberline", "from": 0, "to": n, "step": 0.5, "labels": "all", "jumps": [[i, i + 1, "1 m"] for i in range(n)]}]
+    return d
+
+
+def _vs(thing, tenths, tall):
+    rel = "taller" if tall else "shorter"
+    return dict(concrete=["Stand a meter stick on the floor.", f"Stand the {thing} (or one like it) next to it, also on the floor.", f"Look at the tops. The {thing} is {rel}."],
+                visual=["Draw a floor line.", f"Draw the stick and the {thing} both standing on it.", f"Draw a line across from the top of the stick: is the {thing} above or below?"],
+                say=f"“Same start on the floor. Which top is higher?”", tools=[CMP(thing, tenths, tall=True)])
+
+
+def _unit(thing, big_):
+    u = "meters" if big_ else "centimeters"
+    return dict(concrete=["Hold up a meter stick and a 1 cm cube.", f"Ask: is a {thing} longer than the meter stick?", f"{'Yes: many meter sticks fit, so use m.' if big_ else 'No: many cm cubes fit, so use cm.'}"],
+                visual=[f"Draw a meter stick and a {thing} side by side.", f"Circle the one that is longer.", f"Big things: m. Small things: cm. Write {('m' if big_ else 'cm')}."],
+                say=f"“A {thing} is {'big' if big_ else 'small'}, so we use {u}: we need fewer units.”",
+                tools=[{"k": "unitmeasure", "items": [{"name": thing, "len": 20 if big_ else 2, "color": "blue"}, {"name": "1 m stick", "len": 10, "color": "red"}]}])
+
+
+_sup(L["prereq"][0], concrete=["Put a real crayon on a cm ruler.", "Line up the end with 0.", "Read the number at the tip: 7."],
+     visual=["Draw a line 7 cm long under a ruler.", "Count the 1 cm gaps from 0: 7 gaps."], say="“Start at 0. Count the gaps, not the lines.”",
+     tools=[{"k": "ruler", "unit": "cm", "length": 10, "start": 0, "end": 7, "object": "crayon"}, {"k": "numberline", "from": 0, "to": 10, "labels": "all", "jumps": [[0, 7, "7 cm"]]}])
+_sup(L["prereq"][1], concrete=["Hold a ruler and a meter stick.", "Put a finger on the very first mark of each.", "Read it: 0."],
+     visual=["Draw a ruler with 0, 1, 2, 3.", "Circle the 0 at the start."], say="“We start at 0, so the number we read is the length.”",
+     tools=[{"k": "ruler", "unit": "cm", "length": 10, "start": 0, "end": 4}])
+_sup(L["prereq"][2], concrete=["Cut 2 paper strips: 8 and 5 cubes long.", "Line up the left ends.", "The one that goes further is longer: A."],
+     visual=["Draw 2 bars that start at the same line.", "Color the extra part of the longer bar."], say="“Same start. Which end goes further?”",
+     tools=[{"k": "unitmeasure", "items": [{"name": "A", "len": 8, "color": "red"}, {"name": "B", "len": 5, "color": "blue"}], "units": True}])
+_sup(L["ido"][0], **_sticks2("table", 2))
+_sup(L["ido"][1], **_vs("chair", 8, False))
+_sup(L["wedo"][0], **_vs("bookcase", 18, True))
+_sup(L["wedo"][1], concrete=["Put tape on the classroom door frame at 0 m (floor), 1 m and 2 m.", "Hold 2 meter sticks up, one on top of the other.", "The door top is at 2 m."],
+     visual=["Draw a tape standing up: 0 m, 1 m, 2 m, 3 m.", "Draw a line from the door top to the tape.", "Read 2 m."], say="“0 m is on the floor. Follow the line from the top.”",
+     tools=[{"k": "numberline", "from": 0, "to": 3, "labels": "all", "jumps": [[0, 1, "1 m"], [1, 2, "1 m"]], "marks": [{"at": 2, "show": "?"}]}, CMP("door", 20, tall=True)])
+_sup(L["wedo"][2], concrete=["Lay a 3 m tape on the floor.", "Put a bench (or a strip of tape) at 0 m.", "Put one hand on 2 m and one on 3 m. Which hand is closer to the end? 3 m."],
+     visual=["Draw a line 0 m to 3 m.", "Mark the end of the bench.", "Count the small marks back to 2 m and on to 3 m: fewer to 3 m."],
+     say="“The end is closer to 3 m, so the bench is about 3 meters.”", tools=[{"k": "numberline", "from": 0, "to": 3, "step": 0.1, "labels": [0, 1, 2, 3], "marks": [2.8]}])
+_sup(L["wedo"][3], **_unit("pencil", False) | dict(tools=[{"k": "ruler", "unit": "cm", "length": 20, "start": 0, "end": 15, "object": "pencil"},
+                                                        {"k": "unitmeasure", "items": [{"name": "pencil", "len": 2, "color": "yellow"}, {"name": "1 m stick", "len": 10, "color": "red"}]}]))
+_sup(L["youdo"][0], **_sticks("rug", 3))
+_sup(L["youdo"][1], **_vs("school bag", 4, False))
+_sup(L["youdo"][2], **_unit("playground", True) | dict(ideas="Walk across the playground in big steps. Each big step is about 1 m."))
+_sup(L["youdo"][3], concrete=["Stand 4 meter sticks up a wall, one on top of the other (teacher holds them).", "Count the sticks from the floor: 1 m, 2 m, 3 m, 4 m."],
+     visual=["Draw a tape standing up: 0 m to 5 m.", "Draw a line from the palm top to the tape.", "Read 4 m."], say="“Count up from 0 m on the ground.”",
+     tools=[{"k": "numberline", "from": 0, "to": 5, "labels": "all", "jumps": [[i, i + 1, "1 m"] for i in range(4)], "marks": [{"at": 4, "show": "?"}]}])
+_sup(L["youdo"][4], concrete=["Lay a 3 m tape on the floor.", "Put a strip of tape from 0 m to just past 2 m.", "Put a hand on 2 m and on 3 m. Which is closer to the end? 2 m."],
+     visual=["Draw a line 0 m to 3 m.", "Mark the end of the whiteboard.", "Count the small marks back to 2 m and on to 3 m: fewer to 2 m."],
+     say="“The end is closer to 2 m, so it is about 2 meters.”", tools=[{"k": "numberline", "from": 0, "to": 3, "step": 0.1, "labels": [0, 1, 2, 3], "marks": [2.2]}])
+_sup(L["youdo"][5], concrete=["Hold up a meter stick.", "Hold a pencil and a spoon next to it: shorter.", "Think of a bus and a classroom: many meter sticks long."],
+     visual=["Draw a meter stick.", "Under it draw a pencil (short) and a bus (much longer).", "Circle the things longer than the stick."], say="“Is it longer than this stick?”",
+     tools=[{"k": "unitmeasure", "items": [{"name": "pencil", "len": 2, "color": "yellow"}, {"name": "spoon", "len": 2, "color": "green"}, {"name": "1 m stick", "len": 10, "color": "red"}, {"name": "bus", "len": 30, "color": "blue"}]}])
+_sup(L["youdo"][6], concrete=["Use 1 meter stick along a wall.", "Chalk a mark at its end. Move the stick to the mark.", "Do it 3 times and count the moves: 3 m."],
+     visual=["Draw a line 0 to 3.", "Draw a jump for each move of the stick.", "Count the jumps: 3."], say="“Mark, move, count. Each move is 1 meter.”",
+     tools=[NL(3), {"k": "unitmeasure", "items": [{"name": "wall", "len": 15, "color": "orange"}], "unit": "clips"}])
+_sup(L["youdo"][7], concrete=["Put a foot next to a meter stick: the foot is much shorter.", "Measure a paper foot on a cm ruler: about 18 cm."],
+     visual=["Draw 18 meter sticks end to end: longer than the classroom!", "Draw a foot on a cm ruler: 0 to 18."], say="“18 m is longer than the classroom. A foot is small, so cm.”",
+     tools=[{"k": "ruler", "unit": "cm", "length": 20, "start": 0, "end": 18}, {"k": "numberline", "from": 0, "to": 20, "labels": "all", "jumps": [[0, 18, "18 m"]]}])
+_sup(L["exit"][0], **_sticks("rope", 4))
+_sup(L["exit"][1], **_unit("door", True) | dict(tools=[CMP("door", 20, tall=True)]))
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we count the sides of a hexagon.", steps=["Put a finger on one side.", "Touch and count each side.", "Write 6."], point="A side is a straight line; a hexagon has 6 straight sides.",
+        ell="Frame: “The shape has ___ sides.”", tier2="Mark the first side with a dot.", watch="Counting a side twice. Response: “Start at the dot. Stop when you get back.”",
+        tools=[{"k": "shapes2d", "shapes": ["hexagon"]}],
+        support=dict(concrete=["Hold a hexagon pattern block.", "Run a finger along each side and count: 1 to 6."], visual=["Draw the hexagon.", "Color each side a different color.", "Count the colors: 6."],
+                     say="“Touch and count each straight side once.”", tools=[{"k": "patternblocks", "set": "blocks", "pieces": ["hexagon"]}, {"k": "shapes2d", "shapes": ["hexagon"]}])),
+    _gd(intro="In this box we add 9 + 6.", steps=["Start at 9.", "Take 1 from the 6 to make 10.", "10 + 5 = 15."], point="Make 10 first: 9 + 1 = 10, and 5 more is 15.",
+        ell="Frame: “9 + 6 = ___.”", tier2="Use two ten frames.", watch="Writing 14. Response: “Count on from 9: 10, 11, 12, 13, 14, 15.”",
+        tools=[{"k": "tenframe", "count": 9, "count2": 6}],
+        support=dict(concrete=["Put 9 counters on a ten frame and 6 on another.", "Move 1 to fill the first frame.", "10 and 5 is 15."], visual=["Draw a number line 0 to 20.", "Start at 9. Jump 1 to 10, then 5 to 15."],
+                     say="“Fill the ten first.”", tools=[{"k": "tenframe", "count": 9, "count2": 6}, {"k": "numberline", "from": 0, "to": 20, "jumps": [[9, 10, "+1"], [10, 15, "+5"]]}])),
+    _gd(intro="In this box we find the total of 3 coins.", steps=["Start with 10 dh.", "Count on 10: 20.", "Count on 5: 25."], point="Count on from the biggest coin: 10, 20, 25.",
+        ell="Frame: “The total is ___ dirhams.”", tier2="Use coin cards.", watch="Writing 3 (coins). Response: “Read the number on each coin.”",
+        tools=[{"k": "coins", "coins": [10, 10, 5], "price": "25 dh"}],
+        support=dict(concrete=["Use coin cards 10 dh, 10 dh, 5 dh.", "Swap each for cubes: 1 rod, 1 rod, 5 cubes.", "Count: 10, 20, 25."], visual=["Draw a number line 0 to 30.", "Jump 10, 10, then 5: 25."],
+                     say="“10, 20, then 5 more: 25 dirhams.”", tools=[{"k": "coins", "coins": [10, 10, 5], "price": "25 dh"}, {"k": "numberline", "from": 0, "to": 30, "step": 5, "labels": "all", "jumps": [[0, 10, "+10"], [10, 20, "+10"], [20, 25, "+5"]]}])),
+    _gd(intro="In this box we add 1 ten to 6 tens.", steps=["60 is 6 tens.", "Add 1 ten: 7 tens.", "Write 70."], point="6 tens and 1 ten is 7 tens, so 60 + 10 = 70.",
+        ell="Frame: “6 tens and 1 ten is ___ tens.”", tier2="Use ten rods.", watch="Writing 61. Response: “We add a ten, not a one.”",
+        tools=[{"k": "bundles", "tens": 6, "ones": 0}],
+        support=dict(concrete=["Lay down 6 ten rods.", "Add 1 more rod.", "Count the rods in 10s: 70."], visual=["Draw a number line 0 to 100 in 10s.", "Start at 60. Jump 10: 70."],
+                     say="“6 tens and 1 ten is 7 tens: 70.”", tools=[{"k": "bundles", "tens": 6, "ones": 0}, {"k": "numberline", "from": 0, "to": 100, "step": 10, "labels": "all", "jumps": [[60, 70, "+10"]]}])),
+]
+for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g

@@ -1034,6 +1034,17 @@
    "ccss": "1.NBT.C.6, 2.NBT.B.5"
   },
   {
+   "id": "G1_Tables",
+   "grade": "G1",
+   "title": "Tables",
+   "path": "lessons/g1-tables/",
+   "sheet": "lessons/g1-tables/sheet.pdf",
+   "extra": "lessons/g1-tables/extra.pdf",
+   "slides": 19,
+   "wrm": "WRM Year 2 · Summer Block 3 · Step 2",
+   "ccss": "1.MD.C.4"
+  },
+  {
    "id": "G1_Tell_the_time_to_5_minutes",
    "grade": "G1",
    "title": "Tell the time to 5 minutes",
@@ -1051,9 +1062,20 @@
    "path": "lessons/g1-tell-time-past-the-hour/",
    "sheet": "lessons/g1-tell-time-past-the-hour/sheet.pdf",
    "extra": "lessons/g1-tell-time-past-the-hour/extra.pdf",
-   "slides": 19,
+   "slides": 21,
    "wrm": "WRM Year 2 · Summer Block 2 · Step 3",
    "ccss": "2.MD.C.7"
+  },
+  {
+   "id": "G1_Tell_time_to_the_hour",
+   "grade": "G1",
+   "title": "Tell time to the hour",
+   "path": "lessons/g1-tell-time-to-the-hour/",
+   "sheet": "lessons/g1-tell-time-to-the-hour/sheet.pdf",
+   "extra": "lessons/g1-tell-time-to-the-hour/extra.pdf",
+   "slides": 23,
+   "wrm": "WRM Year 2 · Summer Block 2 · Step 4",
+   "ccss": "1.MD.B.3, 2.MD.C.7 (readiness)"
   },
   {
    "id": "G1_Temperature",
@@ -1100,6 +1122,17 @@
    "ccss": "2.NBT.A.2, 2.OA.C.4"
   },
   {
+   "id": "G1_Two_step_problems",
+   "grade": "G1",
+   "title": "Two-step problems (riyals and dirhams)",
+   "path": "lessons/g1-two-step-problems-us-dollars-cents/",
+   "sheet": "lessons/g1-two-step-problems-us-dollars-cents/sheet.pdf",
+   "extra": "lessons/g1-two-step-problems-us-dollars-cents/extra.pdf",
+   "slides": 22,
+   "wrm": "WRM Year 2 · Spring Block 1 · Step 10",
+   "ccss": "2.MD.C.8, 2.OA.A.1"
+  },
+  {
    "id": "G1_Unit_fractions",
    "grade": "G1",
    "title": "Unit fractions",
@@ -1142,6 +1175,17 @@
    "slides": 20,
    "wrm": "WRM Year 2 · Autumn Block 3 · Step 6",
    "ccss": "1.G.A.1, 4.G.A.3"
+  },
+  {
+   "id": "G1_Write_numbers_to_100_in_expanded_form",
+   "grade": "G1",
+   "title": "Write numbers to 100 in expanded form",
+   "path": "lessons/g1-write-numbers-to-100-in-expanded-form/",
+   "sheet": "lessons/g1-write-numbers-to-100-in-expanded-form/sheet.pdf",
+   "extra": "lessons/g1-write-numbers-to-100-in-expanded-form/extra.pdf",
+   "slides": 20,
+   "wrm": "WRM Year 2 · Autumn Block 1 · Step 8",
+   "ccss": "1.NBT.B.2, 2.NBT.A.3"
   },
   {
    "id": "G1_Write_numbers_to_100_in_words",
@@ -1296,6 +1340,17 @@
    "ccss": "2.MD.D.10"
   },
   {
+   "id": "G2_Compare_and_order_non_unit_fractions",
+   "grade": "G2",
+   "title": "Compare and order non-unit fractions",
+   "path": "lessons/g2-compare-and-order-non-unit-fractions/",
+   "sheet": "lessons/g2-compare-and-order-non-unit-fractions/sheet.pdf",
+   "extra": "lessons/g2-compare-and-order-non-unit-fractions/extra.pdf",
+   "slides": 19,
+   "wrm": "WRM Year 3 · Spring Block 3 · Step 5",
+   "ccss": "3.NF.A.1, 3.NF.A.3.D"
+  },
+  {
    "id": "G2_Compare_and_order_unit_fractions",
    "grade": "G2",
    "title": "Compare and order unit fractions",
@@ -1305,6 +1360,28 @@
    "slides": 19,
    "wrm": "WRM Year 3 · Spring Block 3 · Step 2",
    "ccss": "3.NF.A.1, 3.NF.A.3.D"
+  },
+  {
+   "id": "G2_Compare_capacity_and_volume",
+   "grade": "G2",
+   "title": "Compare capacity and volume",
+   "path": "lessons/g2-compare-capacity-and-volume/",
+   "sheet": "lessons/g2-compare-capacity-and-volume/sheet.pdf",
+   "extra": "lessons/g2-compare-capacity-and-volume/extra.pdf",
+   "slides": 18,
+   "wrm": "WRM Year 3 · Spring Block 4 · Step 10",
+   "ccss": "K.MD.A.2, 2.NBT.A.4"
+  },
+  {
+   "id": "G2_Compare_lengths",
+   "grade": "G2",
+   "title": "Compare lengths",
+   "path": "lessons/g2-compare-lengths/",
+   "sheet": "lessons/g2-compare-lengths/sheet.pdf",
+   "extra": "lessons/g2-compare-lengths/extra.pdf",
+   "slides": 19,
+   "wrm": "WRM Year 3 · Spring Block 2 · Step 7",
+   "ccss": "2.MD.A.4"
   },
   {
    "id": "G2_Compare_mass",
@@ -1359,6 +1436,28 @@
    "slides": 23,
    "wrm": "WRM Year 3 · Autumn Block 1 · Step 14",
    "ccss": "2.NBT.A.2"
+  },
+  {
+   "id": "G2_Count_in_fractions_on_a_number_line",
+   "grade": "G2",
+   "title": "Count in fractions on a number line",
+   "path": "lessons/g2-count-in-fractions-on-a-number-line/",
+   "sheet": "lessons/g2-count-in-fractions-on-a-number-line/sheet.pdf",
+   "extra": "lessons/g2-count-in-fractions-on-a-number-line/extra.pdf",
+   "slides": 24,
+   "wrm": "WRM Year 3 · Spring Block 3 · Step 8",
+   "ccss": "3.NF.A.2"
+  },
+  {
+   "id": "G2_Days_and_hours",
+   "grade": "G2",
+   "title": "Days and hours",
+   "path": "lessons/g2-days-and-hours/",
+   "sheet": "lessons/g2-days-and-hours/sheet.pdf",
+   "extra": "lessons/g2-days-and-hours/extra.pdf",
+   "slides": 22,
+   "wrm": "WRM Year 3 · Summer Block 3 · Step 7",
+   "ccss": "2.MD.C.7"
   },
   {
    "id": "G2_Divide_2digit_by_1digit_flexible_partitioning",
