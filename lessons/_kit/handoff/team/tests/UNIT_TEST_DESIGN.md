@@ -497,3 +497,4 @@ Next: build plan steps 1-2 for the place value strand only (blueprints + 14 test
 - The design's own sample items (253, 587, 676,052, 3 hundreds) repeat exam numbers; the gate refuses them and the
   pilot uses new numbers.
 - Pages: K-G2 are 2 pages where they fit; several K-G2 tests need 3 at the big K-G2 type (WARN, Tim to decide).
+Pilot follow-up (27 Nov, recommended choices under Tim's "do everything as recommended"): K–G2 tests may run to 3 pages to keep the big K–G2 type (do not shrink type); G4.NBT.5 Negative Numbers gets no test (6.NS, beyond grade); G3 place value tests stay rounding-only (3.NBT.A.1), the unit's other steps are beyond-grade review. Pilot is for Tim's in-depth review before other strands.
