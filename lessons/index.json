@@ -6329,6 +6329,17 @@
    "ccss": "4.OA.B.4"
   },
   {
+   "id": "G5_Find_pairs_of_values",
+   "grade": "G5",
+   "title": "Find pairs of values",
+   "path": "lessons/g5-find-pairs-of-values/",
+   "sheet": "lessons/g5-find-pairs-of-values/sheet.pdf",
+   "extra": "lessons/g5-find-pairs-of-values/extra.pdf",
+   "slides": 16,
+   "wrm": "WRM Year 6 · Spring Block 2 · Step 9",
+   "ccss": "4.OA.B.4, 6.EE.B.6"
+  },
+  {
    "id": "G5_Form_equations",
    "grade": "G5",
    "title": "Form equations",
