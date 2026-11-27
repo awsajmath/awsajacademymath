@@ -90,3 +90,15 @@
 - [support] support cards on 19 problems + 4 warm4_guides; tools preloaded (grouped pvcharts with each number, part-whole models split at the comma and in expanded form, 17,000 vs 70,000, 904,006 vs 904,600, array 9 × 8, QR notes 20 with price 7, number line 7 to 20, convert m-cm, fraction bar 4 quarters)
 - answers recomputed (three hundred eighty-four; 200,000; 4,010; words; 6,000; expanded 134,923; 82,163; 17,000; 317,413; words; 253,471; expanded 362,519; b; 3 cards; six hundred eight thousand, thirty; False 904,006; 213; expanded + words 207,045; 306,015): correct
 - audit 0 missing, check_layout 0 FAIL
+
+## G4_Regular_and_irregular_polygons
+- check_layout before edit: 1 FAIL (p3 We Do 1 picture uses 46% of the cell height, round 7 owns it), 4 WARN
+- [fraction-slash] warm4 box 3 "45/100 + 3/10 =" (calc cell, slashes, and a G4 decimal-fraction skill) -> "Circle the fraction equal to 1/2: 2/4, 2/3, 3/4" (stacked choices, G3 3.NF.A.3)
+- [repeat] warm4 box 2 "faces of a cube" (geometry = today's domain) -> "How many minutes are in 1 hour?" (60, time)
+- [practice-level] warm4 box 1: 9 × 12 (beyond 10 × 10) -> 8 × 9 = 72; warm tier2 and guide strands updated
+- [wording-sped-ell] "Is it regular?" / "Is this hexagon regular or irregular?" / "True or false? ..." / "How many sides?" / "What 2 things must be true ...?" (questions with no command verb) -> "Circle regular or irregular. Explain." (I Do 2, I Do 3, We Do 4, You Do 1, 2, 5), "Circle True or False. Explain." (We Do 3), "Write the number of sides." (You Do 6), "Complete the 2 rules for a regular polygon." (exit 1)
+- [tools] We Do 2, You Do 3, You Do 5 and both exit items had no tools -> shapes2d with that problem's shapes (irregular pentagon / hexagon as {regular: false})
+- [support] support cards on 20 problems + 4 warm4_guides; tools preloaded (shapes2d with sides and angles shown for each problem's shapes, protractor at 60° / 108° / 120° / 150°, pattern blocks square + triangle and rhombus, equal bar 8 × 4 cm, grid 10 by 6, array 8 × 9, clock 3:00 to 4:00, fraction lines halves / quarters / thirds, number line 4,600 to 4,700)
+- answers rechecked against the pictures (no; 6; yes; A regular B irregular; irregular; regular; acute A C D, parallel A D; regular A C, irregular B D; False; irregular; regular; irregular; b; A and C; irregular; 8 sides 32 cm; drawings; equal equal; irregular): correct
+- check_layout after: the same 1 FAIL (not worse), 4 WARN
+- audit 0 missing, check_layout 1 FAIL (pre-existing r7 picture size, unchanged)

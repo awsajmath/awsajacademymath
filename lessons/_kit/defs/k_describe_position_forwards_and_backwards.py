@@ -128,6 +128,7 @@ L["learn_guide"] = gd(intro="In this part we learn 3 words: move forwards, move 
 
 NT = lambda a, b, m=None: dict({"k": "numbertrack", "from": a, "to": b}, **({"marker": m} if m else {}))
 POS = {"k": "position", "obj": "car"}
+LRS = {"k": "gridmap", "cols": 3, "rows": 1, "char": "none", "items": [[0, 0, "circle"], [1, 0, "square"]], "label": "Track: circle and square"}
 
 
 def TR(n, at, face, goal=None, **k):
@@ -140,12 +141,12 @@ attach(L, {
     "prereq": [
         N("In this problem we use left and right.", "The circle is on the left side of the square.", ["Find the square.", "Look at the circle.", "Circle left."],
           "Make an L with the left hand.", "Point with the left hand.", "Circling right. Response: “Make your L.”",
-          stuck="Gate: left and right must be secure first. Do the L hand again.", tools=[POS]),
+          stuck="Gate: left and right must be secure first. Do the L hand again.", tools=[LRS, POS]),
         N("In this problem we count squares.", "We count each square once.", ["Touch each square.", "Count to 6.", "Write 6."],
           "Frame: “There are 6 squares.”", "Put a cube in each square.", "Writing 5. Response: “Touch each one.”", tools=[NT(1, 6)]),
         N("In this problem we find the way the car faces.", "The front of the car and the green arrow point →.",
           ["Find the front light.", "Look at the green arrow.", "Circle →."], "Gesture: point the way the car faces.",
-          "Hold a toy car the same way.", "Circling ←. Response: “Where is the front?”", tools=[POS]),
+          "Hold a toy car the same way.", "Circling ←. Response: “Where is the front?”", tools=[TR(3, 0, "right"), POS]),
     ],
     "ido": [
         N("In this problem the car moves the way it faces.", "The car faces right and moves right: forwards. 3 squares.",
@@ -202,8 +203,102 @@ attach(L, {
     ],
     "exit": [
         N("In this problem we read the facing.", "The car moves the way it faces: forwards.", ["Look at the arrow.", "Circle the word."],
-          "Read the question aloud.", "Read aloud; no prompting.", "Circling backwards. Note it.", reveals="Reads the facing to pick the word."),
+          "Read the question aloud.", "Read aloud; no prompting.", "Circling backwards. Note it.", reveals="Reads the facing to pick the word.", tools=[TR(6, 1, "right", 4)]),
         N("In this problem the bus moves forwards.", "The bus faces left. 2 squares to the left: the 3rd square.", ["Arrow: ←.", "Count 1, 2."],
-          "Read the question aloud.", "Read aloud.", "Dot to the right. Note it.", reveals="Counts and moves the way it faces."),
+          "Read the question aloud.", "Read aloud.", "Dot to the right. Note it.", reveals="Counts and moves the way it faces.", tools=[TR(6, 4, "left")]),
     ],
 })
+
+# ---- 26 Nov (qw7): Visual / concrete support card on every problem, warm-up teacher wording and tools
+from lessons import _gd
+
+
+def S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def add_support(L, cards):
+    for sec, lst in cards.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, s in zip(L[sec], lst):
+            p["guide"] = str(p["guide"]) + _gd(support=s)
+
+
+add_support(L, {
+    "prereq": [
+        S(["Put a circle block and a square block on the table.", "Make an L with your left hand.", "The circle is on the L side: left."],
+          ["Draw the square. Draw the circle next to it.", "Write L on the left side."], "“Left is the L hand side. The circle is to the left.”", [LRS]),
+        S(["Lay 6 paper squares in a row.", "Put 1 cube on each square.", "Count the cubes: 6."], ["Draw the track.", "Tick each square as you count."],
+          "“Touch each square once. The last number is how many: 6.”", [NT(1, 6)]),
+        S(["Hold a toy car the same way as the picture.", "Find its front.", "Point the way the front faces: →."], ["Draw the car.", "Draw an arrow out of its front."],
+          "“The arrow comes out of the front. The car faces →.”", [TR(3, 0, "right")]),
+    ],
+    "ido": [
+        S(["Face the same way as the car.", "Step 3 steps the way you face.", "That is forwards: 3 steps."], ["Draw the track. Draw the car's arrow →.", "Draw 3 hops →: 1, 2, 3."],
+          "“It goes the way it faces, so it moves forwards. 3 squares.”", [TR(6, 1, "right", 4)]),
+        S(["Face the same way as the bus: ←.", "Step back 2 steps without turning.", "That is backwards: 2 steps."], ["Draw the bus's arrow ←.", "Draw 2 hops →, the other way."],
+          "“It moves the other way from its arrow, so it moves backwards. 2 squares.”", [TR(6, 2, "left", 4)]),
+    ],
+    "wedo": [
+        S(["Put a toy car on a 6-square track, facing →.", "Push it ← 2 squares without turning it.", "Say: backwards, 2 squares."], ["Draw the arrow →.", "Draw 2 hops ←."],
+          "“The car faces →. It goes ←, the other way: backwards.”", [TR(6, 3, "right", 1)]),
+        S(["Put a toy bus on the track, facing ←.", "Push it the way it faces: 1, 2, 3.", "Put a cube where it stops."], ["Draw the arrow ←.", "Draw 3 hops ←. Draw the dot."],
+          "“Forwards is the way the arrow points: ←. 3 squares.”", [TR(6, 5, "left", 2)]),
+        S(["Put a toy car on the track, facing →.", "Push it back 2 squares: 1, 2.", "Put a cube where it stops."], ["Draw the arrow →.", "Draw 2 hops ←. Draw the dot."],
+          "“Backwards is the other way from the arrow: ←. 2 squares.”", [TR(6, 3, "right", 1)]),
+        S(["Hold a toy bus facing ←. Step it forwards: it goes ←.", "Turn it round. Step it forwards: it goes →."], ["Draw the bus and its arrow ←.", "Draw one forwards hop ←."],
+          "“Forwards is the way it faces. This bus faces ←, so Tiny is wrong.”", [TR(6, 3, "left"), {"k": "turns", "start": "left", "char": "car", "turn": "half"}]),
+    ],
+    "youdo": [
+        S(["Put a toy car facing →.", "Push it → to the dot.", "Same way as it faces: forwards."], ["Draw the arrow →.", "Draw the hops →."],
+          "“Same way as the arrow is forwards.”", [TR(5, 0, "right", 2)]),
+        S(["Put a toy car facing ←.", "Push it → to the dot.", "Not the way it faces: backwards."], ["Draw the arrow ←.", "Draw the hop →."],
+          "“The other way from the arrow is backwards.”", [TR(5, 3, "left", 4)]),
+        S(["Put a counter on the car's square.", "Hop it to the dot: 1, 2, 3.", "Count the hops: 3."], ["Draw the track.", "Draw 3 hops from the car to the dot."],
+          "“We count the hops, not the start square: 3.”", [TR(6, 1, "right", 4)]),
+        S(["Put a toy bus facing →.", "Push it → 2 squares: 1, 2.", "Put a cube where it stops."], ["Draw the arrow →.", "Draw 2 hops →. Draw the dot."],
+          "“Forwards is →, the way it faces. 2 hops.”", [TR(6, 1, "right", 3)]),
+        S(["Put a toy bus facing ←.", "Push it → 3 squares: 1, 2, 3.", "Put a cube where it stops."], ["Draw the arrow ←.", "Draw 3 hops →. Draw the dot."],
+          "“Backwards is the other way: →. 3 hops.”", [TR(6, 2, "left", 5)]),
+        S(["Put a counter on square 6.", "Hop it back 4 squares: 5, 4, 3, 2.", "It stops on 2."], ["Draw a track 1 to 7.", "Draw 4 hops ← from 6. Ring 2."],
+          "“The car faces →, so backwards is ←. Count back 4: square 2.”", [TR(7, 5, "right", 1), NT(1, 7, 6)]),
+        S(["Push a toy car → 4 squares.", "Then push it ← 1 square.", "Put a cube where it stops."], ["Draw 4 hops →.", "Draw 1 hop ←. Draw the dot."],
+          "“Do one move, then the next move. It stops 3 squares from the start.”", [TR(6, 0, "right", 3, route="4 forwards, 1 backwards")]),
+        S(["Put a toy car facing →. Put a toy bus facing ←.", "Push each one forwards.", "They go different ways."], ["Draw the car's arrow →.", "Draw the bus's arrow ←."],
+          "“Forwards is the way each one faces. They face different ways.”", [TR(6, 1, "right", label="Track: the car"), TR(6, 4, "left", label="Track: the bus")]),
+    ],
+    "exit": [
+        S(["Put a toy car facing →.", "Push it → to the dot.", "Same way as it faces: forwards."], ["Draw the arrow →.", "Draw 3 hops →."],
+          "“Same way as the arrow is forwards.”", [TR(6, 1, "right", 4)]),
+        S(["Put a toy bus facing ←.", "Push it ← 2 squares: 1, 2.", "Put a cube where it stops."], ["Draw the arrow ←.", "Draw 2 hops ←. Draw the dot."],
+          "“Forwards is the way it faces: ←. 2 hops.”", [TR(6, 4, "left", 2)]),
+    ],
+})
+
+DOTS7 = {"k": "dotcards", "n": 7, "layout": "dice"}
+RIB = {"k": "unitmeasure", "mode": "length", "items": [{"name": "top ribbon", "len": 10, "color": "red"}, {"name": "bottom ribbon", "len": 6, "color": "blue"}], "unit": "cubes"}
+TF13 = {"k": "tenframe", "count": 10, "frames": 2, "count2": 3}
+L["warm4_guides"] = [
+    _gd(intro="In this box we count dots.", steps=["Touch each dot once.", "Say one number for each dot.", "Write the last number: 7."],
+        point="The last number we say tells how many: 7.", ell="Frame: “There are 7 dots.”", tier2="Put a counter on each dot as you count.",
+        watch="Counting a dot twice. Response: “Touch each dot once.”", tools=[DOTS7],
+        support=S(["Put 7 counters in rows of 4 and 3.", "Move each one as you count: 1 to 7."], ["Draw 7 dots.", "Tick each dot as you count."],
+                  "“The last number tells how many: 7.”", [{"k": "counters", "n": 7, "rows": 4}, DOTS7])),
+    _gd(intro="In this box we find the longer ribbon.", steps=["Look at the left ends: they line up.", "Look at the right ends.", "Circle the one that goes further."],
+        point="When the ends line up, the longer ribbon goes further at the other end.", ell="Frame: “The top ribbon is longer.”",
+        tier2="Lay 2 real ribbons side by side. Line up the ends.", watch="Choosing the thicker or lower one. Response: “Look at the ends.”", tools=[RIB],
+        support=S(["Cut 2 paper strips like the ribbons.", "Line up the left ends.", "Touch the end that sticks out: longer."], ["Draw 2 lines from one start line.", "Ring the one that goes further."],
+                  "“Line up the ends. The longer one goes further.”", [RIB])),
+    _gd(intro="In this box we write a teen number.", steps=["Count the full ten frame: 10.", "Count on the ones: 11, 12, 13.", "Write 13."],
+        point="A full ten frame is 10. 3 more ones makes 13: 10 and 3.", ell="Frame: “10 and 3 is 13.”", tier2="Fill a real ten frame, then put 3 more counters next to it.",
+        watch="Writing 31. Response: “The ten comes first: 1 ten, 3 ones, 13.”", tools=[TF13],
+        support=S(["Fill a ten frame with 10 counters.", "Put 3 counters in a second frame.", "Say 10, then count on 11, 12, 13."], ["Draw a full ten frame and 3 dots.", "Write 10 and 3 under them."],
+                  "“10 and 3 more is 13.”", [TF13, {"k": "bundles", "tens": 1, "ones": 3}])),
+    _gd(intro="In this box we take away 3 from 7.", steps=["Show 7 fingers.", "Put 3 fingers down.", "Count the fingers up: 4."],
+        point="Take away means some go. We count what is left: 4.", ell="Frame: “7 take away 3 is 4.”", tier2="Use 7 cubes. Take 3 off. Count the rest.",
+        watch="Writing 10 (adds). Response: “The − sign means take away.”", tools=[{"k": "fingers", "n": 7}],
+        support=S(["Build a tower of 7 cubes.", "Take 3 cubes off.", "Count the cubes left: 4."], ["Draw 7 dots.", "Cross out 3. Count the rest: 4."],
+                  "“7 take away 3 leaves 4.”", [{"k": "counters", "n": 7}, {"k": "numbertrack", "from": 0, "to": 10, "marker": 7}])),
+]

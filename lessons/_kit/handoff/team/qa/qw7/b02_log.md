@@ -43,7 +43,7 @@
 - audit 0 missing, check_layout 0 FAIL
 
 ## G4_Measure_angles_up_to_180
-- mode r7-additions-only; check_layout before edit (HEAD def): 1 FAIL (p5 space You Do 7 picture 43% of cell height); after: the same 1 FAIL, not worse (round 7 owns layout)
+- mode r7-additions-only; check_layout before edit (pre-qw7 def, commit ab2b6b4b): 1 FAIL (p5 space You Do 7 picture 43% of cell height); after: the same 1 FAIL, not worse (round 7 owns layout)
 - [repeat] warm4 box 2: "Is the angle acute or obtuse?" (today's CCSS cluster 4.MD.C and Check A) -> "What time is 30 minutes after 4:45?" (5:15, time); guide Rotate line and warm tier2 updated
 - [practice-level] warm4 box 4: 4,000 − 1,250 (G4) -> 400 − 125 = 275 (G3)
 - [tools] Check C numberline used keys min/max (not in TOOLS_SPEC: opened with defaults) -> from 100 to 150 step 10 with marks 110, 120, 130
@@ -89,3 +89,21 @@
 - [support] support cards on 18 problems + 4 warm4_guides; tools preloaded (column method × with each problem's numbers, grid paper for the area model, place value charts 210 / 47 / 560, number line in 30s, array 4 by 36, multchart 8 × 7, clock 3:40 to 4:15, number line 6,740 to 6,750, coins 0.50 0.50 0.50 0.10); no problem had a Tools row before, each now gets the card's tools
 - answers all recomputed (210; 141; 644; 672; No 1,148; 805; 1 2 3 (312, 520, 832); 56 560 69 690; 372; 288; 1,440; 1,608; 864; 1,456; 16,732; 322; 2,961): correct
 - audit 0 missing, check_layout 0 FAIL
+
+## G4_Multiply_a_mixed_number_by_an_integer
+- mode full; pages, Extra Practice and slides looked at; check_layout before edit: 0 FAIL (3 WARN, level 2)
+- [repeat] warm4 box 2: "2/7 × 3" (fraction × integer = Check A and what today builds on) and box 3: "2 1/3 as an improper fraction" (today's domain, 2 fraction boxes in one warm-up) -> box 2 "702 − 348 =" (354, subtract, G3), box 3 "From 9:35 to 10:10 is ___ minutes." (35, time); Rotate line (finish_warm) and warm tier2 updated
+- [practice-level] the same change: warm-up now 9 × 6, 702 − 348, elapsed time, rounding (no G4 operations)
+- [wording-sped-ell] warm4 box 4 "34,567 to the nearest 1,000:" had no command verb -> "Round 34,567 to the nearest 1,000."; You Do 4 "How many meters of ribbon does she need?" (guessed pronoun, question) -> "Find how many meters of ribbon Fatima needs."; You Do 7 "Is the answer finished? Explain." -> "... Circle Yes or No. Explain."
+- [teacher-notes] I Do 1 and 2 points were steps only -> say why: 3 lots of 2 1/5 is 3 lots of 2 and 3 lots of 1/5 (so both parts are multiplied); 5 fifths make 1 whole (so 16/5 = 3 1/5)
+- [tools] Check B tool was grid paper 8 by 4 for 4 × 3 -> array 4 by 3; You Do 8 (missing whole number) grid paper -> multchart 3 × 3 and mixed numbers 3 3/4
+- [support] support cards on 20 problems + 4 warm4_guides; tools preloaded (part-whole with each mixed number, mixed numbers tool with each fraction part total, fraction bars with all the parts, fraction number line 3 lots of 2/5, array 4 × 3, column 702 − 348, clock 9:35 to 10:10, number line 34,000 to 35,000)
+- [layout-pages] Exit 2 (3 × 2 2/5) is printed on Extra Practice, not on the exit ticket: the renderer's exit_plan keeps only exit 1 when 2 box-over-box mixed-number exits do not fit half a page (tried making the exits not wide: no change, reverted) -> not fixed: renderer rule (Tim Q6), see Needs shared fix
+- answers all recomputed (6/5; 12; 1 1/5; 6 3/5; 16/5 and 7 1/5; 3 3/4; 3 6/7; 5 2/4; T F; b 4 1/8; 4 4/6; 6 3/9; 4 1/2; 9 3/5 m; 5 1/4; c 6 2/3; No 7 4/5; 3; 3 3/7; 7 1/5): correct. CCSS test types: no entry in gaps_by_lesson.md. Fractions stacked on sheet and slides; no em dashes, no $.
+- audit 0 missing, check_layout 0 FAIL
+
+## Needs shared fix
+- render_sheet_weasy.py exit_plan: G4_Multiply_a_mixed_number_by_an_integer (and any lesson whose 2 exit problems use box-over-box mixed-number answers) prints only exit 1 on the sheet; exit 2 goes to Extra Practice. Proposed: try the 2 exits side by side (2 columns) before dropping exit 2, or allow the exit block up to ~55% of the page.
+- Warm-up cells whose text says "From ... to ..." (time) get an automatic empty line (div.nline) under the text (seen in G4_Find_the_whole box 2 and G4_Multiply_a_mixed_number_by_an_integer box 3). Harmless, but it looks like a stray rule; if it is meant as a time line, give it ticks/labels, else drop it for warm boxes.
+
+COUNTS reviewed=12 found=45 fixed=44 by type: math=0, picture-mismatch=0, count-mismatch=0, unanswerable=0, wording-sped-ell=3, teacher-notes=1, omission=0, fraction-slash=1, money=0, layout-overflow=0, layout-fill=0, layout-pages=1 (not fixed), work-area=0, ccss-test-type=0, spelling-style=0, repeat=11, other=0, support=12, practice-level=11, tools=5
