@@ -25,3 +25,19 @@ render_sheet_weasy.py, svg.py, check_layout.py belong to round 7). Read lessons/
 12. Commit often, push pl1 (the lead merges). Never commit lessons/index.json. Messages end with:
     Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
 Report what changed, with screenshots paths.
+
+## Added 27 Nov (Tim)
+13. Feedback button on EVERY tool window (small 💬 in its title bar). It reuses the existing feedback flow in
+    player.js (fbBtn / TRACKER /api/feedback, offline queue) and records automatically: lesson id, slide, the exact
+    problem (data-q id + its label, e.g. "You Do 3"), the tool key and its loaded values.
+14. Every feedback (slide button and tool button) identifies the specific problem when the slide/page shows one, and
+    offers quick tags: Too hard · Too easy · Mistake/error · Tool problem · Wording · Other (+ free text). Show the
+    problem in the feedback dialog ("Feedback on: You Do 3 — Round 3,748,215 ...") so the teacher can confirm it.
+    Make sure the tracker side stores the new fields (look at the tracker code/API in the repo; if it lives elsewhere,
+    send them inside the existing body fields so nothing is lost, and note it for the lead).
+15. Pen tool on the Promethean board (large touch screen) was hard to use: rebuild it on Pointer Events
+    (pointerdown/move/up with setPointerCapture, getCoalescedEvents for smooth lines), `touch-action: none` on the
+    canvas, no page scroll/zoom while drawing, palm rejection (ignore extra simultaneous touches; pen > touch), big
+    toolbar buttons (>= 56 px), thick default stroke, eraser, clear, undo, works with finger, stylus and mouse; canvas
+    resolution follows devicePixelRatio and resizes without losing ink. Test with Playwright touch emulation at
+    1920x1080 and 3840x2160.
