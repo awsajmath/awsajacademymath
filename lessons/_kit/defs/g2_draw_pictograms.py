@@ -63,7 +63,7 @@ L = dict(
         dict(prompt="Draw a picture graph. 1 circle = 1 vote.", wide=True,
              svg=blank(["blue", "yellow", "green", "red"], ("Color", "Picture graph"), "1 vote", [6, 7, 5, 2], "Votes", slots=7),
              a="blue 6, yellow 7, green 5, red 2 circles", notes="Test format: draw 1 circle for each vote, lined up from the left."),
-        dict(prompt="Use the picture graph. 1. Find how many children voted. 2. Find how many more chose yellow than red.", svg=VOTE_T, work=True,
+        dict(prompt="Use the picture graph. 1. Find how many children voted. 2. Find how many more chose yellow than red.", svg=VOTE_T, work=fr("1. {S} children") + fr("2. {S} more"), multistep=True,
              a="1. 6 + 7 + 5 + 2 = 20 children. 2. 7 − 2 = 5 more", notes="2 steps: total first (add every row), then the difference (7 − 2)."),
     ],
     youdo=[
@@ -79,8 +79,8 @@ L = dict(
         dict(stars=2, prompt="Draw a picture graph. 1 square = 1 vote.", wide=True,
              svg=blank(["apple", "banana", "grapes", "melon"], ("Fruit", "Picture graph"), "1 vote", [8, 4, 6, 3], "Votes", sym="square", slots=8),
              a="apple 8, banana 4, grapes 6, melon 3 squares"),
-        dict(stars=3, prompt="Use the picture graph. 1. Find how many children voted. 2. Find how many more chose apple than melon.", svg=FRUIT_T,
-             work=True, a="1. 8 + 4 + 6 + 3 = 21 children. 2. 8 − 3 = 5 more"),
+        dict(stars=3, prompt="Use the picture graph. 1. Find how many children voted. 2. Find how many more chose apple than melon.", svg=FRUIT_T, wide=True,
+             work=fr("1. {S} children") + fr("2. {S} more"), multistep=False, a="1. 8 + 4 + 6 + 3 = 21 children. 2. 8 − 3 = 5 more"),
         dict(stars=3, prompt="10 people voted for red. Twice as many voted for blue. Half as many voted for green. Complete the pictogram. 1 circle = 5 people.",
              svg=pictogram(["red", "blue", "green"], [None, None, None], key="5 people", head=("Color", "Pictogram"), slots=5), work=True,
              a="red 10: 2 circles. blue 20: 4 circles. green 5: 1 circle."),
@@ -190,3 +190,100 @@ attach(L, {
     ],
 })
 finish(L)
+
+# ---------- qw3 (27 Nov): visual / concrete support card on every problem, warm-up guides, tools preloaded ----------
+from lessons import _gd as _g0  # noqa: E402
+
+
+def _S(c, v, s, *t, i=None):
+    d = dict(concrete=c, visual=v, say=s, tools=list(t))
+    if i: d["ideas"] = i
+    return d
+
+
+def _sup(L, sups):
+    for sec, lst in sups.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, s in zip(L[sec], lst):
+            kw = getattr(p.get("guide"), "kw", None)
+            if kw is not None:
+                kw = dict(kw); kw.setdefault("tools", s["tools"])
+                p["guide"] = _g0(**{**kw, "support": s})
+            else:
+                p["guide"] = p.get("guide", "") + _g0(support=s)
+
+
+def _pg(cats, vals, key, unit, sym="circle"):
+    """support card: draw a pictogram of vals with key (1 symbol = key)"""
+    eg = next((v for v in vals if v % key), vals[0])
+    half = eg % key
+    return _S([f"For each row, make the number with cubes in towers of {key}." if key > 1 else "For each row, put 1 cube for each one.",
+               f"Put 1 paper {sym} on each tower." + (f" A tower of {half} (half of {key}) gets half a {sym}." if half else ""),
+               "Line the symbols up from the left, the same size."],
+              [f"Skip count by {key} along the row and draw a {sym} at each count.", f"Example: {eg} is " + (f"{eg // key} and a half {sym}s." if half else f"{eg // key} {sym}s.")],
+              f"“The key says 1 {sym} is {key} {unit}. So we count in {key}s.”",
+              {"k": "pictogram", "mode": "picture", "cats": cats, "vals": [0] * len(cats), "key": key, "unit": unit, "icon": sym, "answers": vals},
+              {"k": "numbertrack", "from": 0, "to": max(vals), "label": f"Count in {key}s"})
+
+
+def _tot(cats, vals, a, b, unit="children"):
+    i, j = cats.index(a), cats.index(b)
+    return _S(["Make each row with cubes: one tower for each row.", "Join all the towers. Count them all.", f"Stand the {a} and {b} towers side by side. Count the extra cubes."],
+              ["Write the number at the end of each row.", "Add the numbers for the total.", f"Ring the extra {a} symbols: that is how many more."],
+              "“Total: add every row. How many more: the difference.”",
+              {"k": "barchart", "cats": cats, "vals": vals, "showValues": True}, {"k": "barmodel", "mode": "compare", "bars": [{"label": a, "value": vals[i]}, {"label": b, "value": vals[j]}], "diff": "?", "answer": vals[i] - vals[j], "unit": unit})
+
+
+def _key(n, k, sym, unit):
+    return _S([f"Count out {n} cubes. Share them onto {n // k} paper {sym}s.", f"Count 1 {sym}'s cubes: {k}."],
+              [f"Draw {n // k} {sym}s. Count in {k}s under them to {n}."], f"“{n} shared into {n // k} {sym}s is {k} each: 1 {sym} = {k} {unit}.”",
+              {"k": "equalgroups", "groups": n // k, "each": "?", "total": n, "answer": k})
+
+
+def _skip(n, k):
+    return _S([f"Make {n} with towers of {k} cubes.", "Count the towers."], [f"Draw a number track. Jump in {k}s to {n}.", "Count the jumps."],
+              f"“Each circle is {k}. {n // k} jumps of {k} make {n}.”", {"k": "numberline", "from": 0, "to": n, "step": k, "labels": "all", "jumps": [[i, i + k, f"+{k}"] for i in range(0, n, k)]})
+
+
+FR = ["apple", "orange", "banana", "pear"]
+_sup(L, {
+    "prereq": [_S(["Make 4 towers of 5 cubes.", "Count in 5s: 5, 10, 15, 20."], ["Draw 4 groups of 5 dots.", "Count in 5s."], "“4 groups of 5 is 20.”", {"k": "equalgroups", "groups": 4, "each": 5, "total": 20}),
+               _S(["Share 2 cubes into 2 cups.", "1 in each."], ["Draw a circle. Cut it in 2 equal parts."], "“Half of 2 is 1, because 2 equal parts of 2 are 1 each.”", {"k": "counters", "n": 2}),
+               _skip(70, 10)],
+    "ido": [_pg(FR, [6, 8, 3, 5], 1, "piece"), _pg(FR, [6, 8, 3, 5], 2, "pieces")],
+    "wedo": [_key(8, 2, "triangle", "children"), _pg(["0 pets", "1 pet", "2 pets", "3 pets"], [8, 14, 9, 5], 2, "children"),
+             _pg(["blue", "yellow", "green", "red"], [6, 7, 5, 2], 1, "vote"), _tot(["blue", "yellow", "green", "red"], [6, 7, 5, 2], "yellow", "red")],
+    "youdo": [_skip(30, 10), _skip(15, 5), _pg(["cars"], [12], 2, "cars"), _pg(["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], [60, 20, 50, 50, 80], 10, "minutes"),
+              _S(["Try each key with cubes: towers of 1, 5 and 20 for 45.", "Which gives a small number of whole or half towers?"], ["Skip count 10, 20 and 45 in 5s on a number line.", "2, 4 and 9 jumps: easy to draw."],
+                 "“A good key gives few symbols and no small bits.”", {"k": "numberline", "from": 0, "to": 45, "step": 5, "labels": "all", "marks": [10, 20, 45]}),
+              _pg(["apple", "banana", "grapes", "melon"], [8, 4, 6, 3], 1, "vote", "square"), _tot(["apple", "banana", "grapes", "melon"], [8, 4, 6, 3], "apple", "melon"),
+              _S(["Make red: 10 cubes.", "Blue: make 2 towers of 10 (twice as many): 20.", "Green: share 10 into 2: 5.", "Put cubes in towers of 5. 1 circle for each tower."],
+                 ["Draw bars: red 10, blue 2 bars of 10, green half of red.", "Count each in 5s."], "“Twice as many is double. Half as many is share into 2.”",
+                 {"k": "pictogram", "mode": "picture", "cats": ["red", "blue", "green"], "vals": [0, 0, 0], "key": 5, "unit": "people", "answers": [10, 20, 5]},
+                 {"k": "barmodel", "mode": "compare", "bars": [{"label": "red", "value": 10}, {"label": "blue", "value": 20}], "diff": "?", "answer": 10})],
+    "exit": [_pg(["cats", "dogs", "fish"], [4, 10, 7], 2, "pets"), _key(50, 10, "square", "children")],
+})
+
+L["warm4_guides"] = [
+    gd(intro="We multiply by 2.", steps=["2 × 7 is 2 groups of 7, or 7 groups of 2.", "Count in 2s 7 times: 2, 4 ... 14.", "Write 14."],
+       point="2 × 7 is double 7: 7 and 7 more is 14.", ell="Frame: “Double 7 is ___.”", tier2="Count 7 pairs of cubes in 2s.",
+       watch="Writing 9 (added). Response: “× means groups.”", tools=[{"k": "array", "rows": 2, "cols": 7, "showTotal": True}],
+       support=_S(["Make 2 rows of 7 cubes.", "Count them all."], ["Draw 2 rows of 7 dots.", "Count in 2s down the columns."], "“2 groups of 7 is 14.”", {"k": "equalgroups", "groups": 2, "each": 7, "total": 14})),
+    gd(intro="We find the time 30 minutes later.", steps=["Start at 4:00.", "Move the minute hand half way round: 30 minutes.", "It is 4:30."],
+       point="30 minutes is half an hour, so the minute hand goes half way round the clock.", ell="Frame: “30 minutes after 4:00 is ___.”",
+       tier2="Use a real clock and move the hand.", watch="Writing 34:00 or 7:00. Response: “Minutes change, not the hour.”",
+       tools=[{"k": "clock", "time": "4:00", "to": "4:30"}],
+       support=_S(["Set a clock to 4:00.", "Turn the minute hand 6 big numbers: 5, 10 ... 30 minutes."], ["Draw a time line from 4:00 to 5:00.", "Jump 30 minutes."],
+                  "“Half way round the clock is 30 minutes.”", {"k": "clock", "time": "4:00", "to": "4:30"})),
+    gd(intro="We take away tens.", steps=["63 is 6 tens and 3 ones.", "Take away 2 tens: 4 tens.", "4 tens and 3 ones is 43."],
+       point="Taking tens changes only the tens digit, because the ones stay the same.", ell="Frame: “63 take away 2 tens is ___.”",
+       tier2="Use a 100 square: go up 2 rows from 63.", watch="Writing 61. Response: “20 is 2 tens.”",
+       tools=[{"k": "hundred", "shade": [63, 43]}],
+       support=_S(["Make 63: 6 rods, 3 cubes.", "Take away 2 rods. Count what is left."], ["Draw 6 sticks and 3 dots.", "Cross out 2 sticks."], "“6 tens take away 2 tens is 4 tens.”",
+                  {"k": "bundles", "tens": 6, "ones": 3})),
+    gd(intro="We add money.", steps=["Start at 50 dh.", "Count on 25: 60, 70, 75.", "Write 75."],
+       point="We add the values of the coins, not how many coins there are.", ell="Frame: “50 dh and 25 dh is ___ dh.”", tier2="Use real coins.",
+       watch="Writing 2 (counted coins). Response: “What is each coin worth?”", tools=[{"k": "coins", "coins": [50, 25]}],
+       support=_S(["Put down a 50 dh coin and a 25 dh coin.", "Count on from 50: 75."], ["Draw a number line from 50. Jump +25 to 75."], "“50 and 25 more is 75.”",
+                  {"k": "numberline", "from": 50, "to": 80, "step": 5, "labels": "all", "jumps": [[50, 75, "+25"]]})),
+]

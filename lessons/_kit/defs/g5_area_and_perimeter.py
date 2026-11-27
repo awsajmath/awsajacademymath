@@ -15,7 +15,7 @@ AP = lambda u="cm": fr("Area = {B} square&nbsp;" + u) + fr("Perimeter = {B} " + 
 
 LA = shape([(0, 0), (7, 0), (7, 3), (3, 3), (3, 6), (0, 6)], {0: "7 cm", 1: "3 cm", 2: "4 cm", 3: "3 cm", 4: "3 cm", 5: "6 cm"}, unit=40, corners=True, fs=30, write=True)
 LB = shape([(0, 0), (4, 0), (4, 3), (8, 3), (8, 6), (0, 6)], {0: "4 cm", 1: "3 cm", 2: "4 cm", 3: "3 cm", 4: "8 cm", 5: "6 cm"}, unit=40, fill="g", corners=True, fs=30, write=True)
-LC = shape([(0, 0), (9, 0), (9, 3), (5, 3), (5, 7), (0, 7)], {0: "9 m", 1: "3 m", 2: "4 m", 3: "4 m", 4: "5 m", 5: "7 m"}, unit=40, fill="o", corners=True, fs=30, write=True)
+LC = shape([(0, 0), (9, 0), (9, 3), (5, 3), (5, 6), (0, 6)], {0: "9 m", 1: "3 m", 2: "4 m", 3: "3 m", 4: "5 m", 5: "6 m"}, unit=40, fill="o", corners=True, fs=44)
 LD = shape([(0, 0), (5, 0), (5, 3), (8, 3), (8, 6), (0, 6)], {0: "5 cm", 1: "3 cm", 2: "3 cm", 3: "3 cm", 4: "8 cm", 5: "6 cm"}, unit=40, fill="y", corners=True, fs=30, write=True)
 
 WARM4 = [
@@ -73,7 +73,7 @@ L = dict(
              a="Area: 25 square m. Perimeter: 20 m."),
         dict(stars=1, prompt="A fence goes around a garden. Do you need the area or the perimeter? Circle one.", work=choices(["area", "perimeter"]), a="perimeter"),
         dict(stars=2, wide=True, prompt="Find the area and the perimeter of the rectilinear shape.", svg=LC, work=AP("m"),
-             a="Area: 9 × 3 = 27 and 5 × 4 = 20, so 47 square m. Perimeter: 9 + 3 + 4 + 4 + 5 + 7 = 32 m."),
+             a="Area: 9 × 3 = 27 and 5 × 3 = 15, so 42 square m. Perimeter: 9 + 3 + 4 + 3 + 5 + 6 = 30 m."),
         dict(stars=2, wide=True, work=True, prompt="A rectangle has an area of 36 square cm. It is 9 cm long. 1. Find the width. 2. Find the perimeter.",
              a="36 ÷ 9 = 4 cm. 9 + 4 + 9 + 4 = 26 cm."),
         dict(stars=2, wide=True, prompt="Which rectangles have an area of 24 square cm AND a perimeter of 20 cm? Circle all that apply.",
@@ -161,12 +161,12 @@ attach(L, {
           "Writing 10 for perimeter. Response: “4 sides.”", tell="“A square has 4 equal sides.”", tools=[AR(5, 5)]),
         N("In this problem we choose the measure.", "A fence goes around: perimeter.", ["Around?", "Perimeter."], "Gesture around.", "Picture a fence.",
           "Circling area. Response: “Does a fence cover the grass or go around?”", tell="“Around or inside?”", tools=[GR(6, 4)]),
-        N("In this problem we split a shape.", "9 by 3 and 5 by 4: 27 + 20 = 47 square m. 6 sides: 32 m.", ["Split.", "27 + 20 = 47.", "Tick 6 sides: 32."],
-          "Frame: “I split the shape into ___ and ___.”", "Draw the split line.", "9 × 7 = 63. Response: “Is it a whole rectangle?”", tell="“Split it into rectangles.”", tools=[GR(9, 7)]),
+        N("In this problem we split a shape.", "9 by 3 and 5 by 3: 27 + 15 = 42 square m. 6 sides: 30 m.", ["Split.", "27 + 15 = 42.", "Tick 6 sides: 30."],
+          "Frame: “I split the shape into ___ and ___.”", "Draw the split line.", "9 × 6 = 54. Response: “Is it a whole rectangle?”", tell="“Split it into rectangles.”", tools=[GR(9, 7)]),
         N("In this problem we work back from the area.", "36 ÷ 9 = 4 cm; 9 + 4 + 9 + 4 = 26 cm.", ["Width: 36 ÷ 9.", "Perimeter: add 4 sides."], "Frame: “9 times ___ is 36.”",
           "Tiles in rows of 9.", "Writing 27 (36 − 9). Response: “9 times what?”", tell="“Write each step on the grid.”", tools=[AR(4, 9)]),
         N("In this problem we circle all that fit.", "Area 24 AND perimeter 20: only 6 by 4 (and 4 by 6).", ["Check area.", "Check perimeter.", "Circle a) and d)."],
-          "Read: “AND” means both.", "Check one at a time.", "Circling b) (area 24 only). Response: “Is its perimeter 20?”", tell="“Both must be true.”", tools=[{"k": "multchart"}]),
+          "Read: “AND” means both.", "Check one at a time.", "Circling b) (area 24 only). Response: “Is its perimeter 20?”", tell="“Both must be true.”", tools=[AR(4, 6), AR(3, 8)]),
         N("In this problem we design a fence.", "Half of 20 is 10, so length + width = 10. The nearer to a square, the greater the area: 5 by 5 = 25.",
           ["Length + width = 10.", "Try 9 by 1, 7 by 3, 5 by 5.", "Find each area.", "Greatest: 25."], "Frame: “___ + ___ = 10.”", "20 cm string bent into rectangles.",
           "Making length + width = 20. Response: “Check: add 4 sides.”", tell="“Make a table.”", reveals="Same perimeter, different areas. Skip if overloaded.", tools=[GR(10, 10)]),
@@ -181,3 +181,86 @@ attach(L, {
     ],
 })
 finish(L)
+
+
+# ---------- 26 Nov: Visual / concrete support card on every problem + warm-up guides (QA qw6 part 4)
+from lessons import _gd as _gd26
+def _S(c, v, s, t, i=None):
+    return dict(concrete=c, visual=v, say=s, tools=t, **({"ideas": i} if i else {}))
+def _RECT(l, w, u="cm"):
+    return _S([f"Lay square tiles in {w} rows of {l}.", f"Count the tiles: {l} × {w} = {l * w}. That is the area.", f"Lay string around the edge. Count the sides: {l} + {w} + {l} + {w} = {2 * (l + w)}."],
+              [f"Draw a {l} by {w} rectangle on squared paper.", "Shade inside for area.", "Trace around in a new color for perimeter."],
+              f"“Inside: {l * w} square {u}. Around: {2 * (l + w)} {u}.”", [AR(w, l), GR(l + 2, w + 2)])
+def _RL(a, b, c, d, area, per, u="cm"):
+    return _S([f"Build the shape with square tiles.", f"Split it into 2 rectangles: {a} and {b}.", f"Add the tiles: {area}.", f"Lay string around every side and add: {per} {u}."],
+              ["Draw a split line on the shape.", f"Write each area: {c}.", f"Tick each side as you add: {d}."],
+              "“Split for area. Tick every side for perimeter.”", [GR(10, 8)])
+_SUP = {
+    "prereq": [
+        _S(["Lay square tiles in 4 rows of 5.", "Count the tiles: 20."], ["Draw 4 rows of 5 squares.", "4 × 5 = 20."], "“Area counts the squares inside.”", [AR(4, 5)]),
+        _S(["Lay string around a 5 by 4 tile shape.", "Count along each side: 5, 4, 5, 4."], ["Trace around the rectangle.", "Write each side and add: 18."],
+           "“Perimeter is the distance around.”", [GR(7, 6)]),
+        _S(["Run a finger around the edge of a book.", "Say “perimeter”. Then rub the cover: “area”."], ["Draw a rectangle.", "Trace around it in red: perimeter."],
+           "“Around is perimeter. Inside is area.”", [GR(6, 4)]),
+    ],
+    "ido": [
+        _RECT(6, 4),
+        _RL("7 by 3", "3 by 3", "21 + 9 = 30", "7 + 3 + 4 + 3 + 3 + 6 = 26", 30, 26),
+        _S(["Take 32 tiles.", "Make rows of 8. Count the rows: 4.", "Lay string around: 8 + 4 + 8 + 4 = 24."],
+           ["Draw a rectangle. Write 8 cm on the length.", "Write 32 inside. 8 × ? = 32: 4.", "Add the 4 sides."], "“The area tells us how many rows of 8.”", [AR(4, 8)]),
+    ],
+    "wedo": [
+        _RECT(7, 5),
+        _RL("4 by 6", "4 by 3", "24 + 12 = 36", "4 + 3 + 4 + 3 + 8 + 6 = 28", 36, 28),
+        _S(["Make A (6 by 2) and B (4 by 3) with 12 tiles each.", "Lay string around each. Measure the string: A is longer."],
+           ["Draw A and B on squared paper.", "Count around each: 16 and 14."], "“Same tiles inside, different distance around.”", [AR(2, 6), AR(3, 4)]),
+        _S(["Use the A and B tiles again: same area, different perimeters.", "Make a 5 by 5 square: 25 tiles."],
+           ["Draw a 5 by 5 square. 5 × 5 = 25."], "“Test each sentence with a shape.”", [AR(5, 5)]),
+    ],
+    "youdo": [
+        _RECT(8, 3),
+        _RECT(5, 5, "m"),
+        _S(["Walk around the edge of a table or rug.", "Say: “A fence goes around, like this.”"], ["Draw a garden. Trace the fence around it."], "“A fence goes around: perimeter.”", [GR(6, 4)]),
+        _RL("9 by 3", "5 by 3", "27 + 15 = 42", "9 + 3 + 4 + 3 + 5 + 6 = 30", 42, 30, "m"),
+        _S(["Take 36 tiles.", "Make rows of 9. Count the rows: 4.", "Lay string around: 9 + 4 + 9 + 4 = 26."],
+           ["Draw a rectangle. Write 9 cm and 36 inside.", "9 × ? = 36: 4.", "Add the 4 sides: 26."], "“How many rows of 9 make 36?”", [AR(4, 9)]),
+        _S(["Make each rectangle with 24 tiles.", "Lay a 20 cm string around each one."], ["Sketch each rectangle.", "Write the area and the perimeter."],
+           "“Both must be true: 24 inside and 20 around.”", [AR(4, 6), AR(3, 8), AR(2, 12)]),
+        _S(["Take a 20 cm string. Make rectangles with it.", "Count the tiles inside each one."], ["Sketch 9 by 1, 7 by 3, 5 by 5.", "Write each area: 9, 21, 25."],
+           "“Same fence, different space inside.”", [GR(10, 10)]),
+        _RECT(9, 8, "feet"),
+    ],
+    "exit": [
+        _RECT(7, 4),
+        _RL("5 by 6", "3 by 3", "30 + 9 = 39", "5 + 3 + 3 + 3 + 8 + 6 = 28", 39, 28),
+    ],
+}
+for _k, _rows in _SUP.items():
+    assert len(_rows) == len(L[_k]), (_k, len(_rows), len(L[_k]))
+    for _p, _s in zip(L[_k], _rows):
+        _p["guide"] = _p["guide"] + _gd26(support=_s)
+L["warm4_guides"] = [
+    _gd26(intro="In this box we multiply 12 by 7.", steps=["Split 12 into 10 and 2.", "10 × 7 = 70, 2 × 7 = 14.", "70 + 14 = 84."],
+          point="12 sevens is 10 sevens and 2 sevens.", ell="Frame: “12 times 7 is ___.”", tier2="Multiplication chart, row 12.",
+          watch="Writing 74. Response: “What is 2 × 7?”", tools=[{"k": "array", "rows": 7, "cols": 12, "split": 10}, {"k": "multchart", "col": 7}],
+          support=_S(["Make 7 rows of 12 counters.", "Split each row after 10.", "70 and 14: 84."], ["Draw a 7 by 12 array split at 10."],
+                     "“10 sevens and 2 sevens.”", [{"k": "array", "rows": 7, "cols": 12, "split": 10}])),
+    _gd26(intro="In this box we change 3 feet to inches.", steps=["1 foot = 12 inches.", "3 feet = 3 × 12.", "36 inches."],
+          point="Each foot is 12 inches, so 3 feet is 3 groups of 12.", ell="Frame: “3 feet is ___ inches.”", tier2="A foot ruler, laid 3 times.",
+          watch="Writing 30 or 15. Response: “How many inches in 1 foot?”", tools=[{"k": "convert", "pair": "ft-in", "rows": [1, 2, 3]}],
+          support=_S(["Lay a 12-inch ruler 3 times end to end.", "Count on in 12s: 12, 24, 36."], ["Draw 3 bars of 12.", "12 + 12 + 12 = 36."],
+                     "“3 feet is 3 twelves.”", [{"k": "barmodel", "mode": "equal", "groups": 3, "each": 12, "total": 36, "unit": "inches"}])),
+    _gd26(intro="In this box we write 1 quarter as a decimal.", steps=["1 quarter = 25 hundredths.", "25 hundredths = 0.25."],
+          point="A whole is 100 hundredths; a quarter of 100 is 25, so 1 quarter is 0.25.", ell="Frame: “1 quarter is ___.”",
+          tier2="Hundred grid: shade a quarter.", watch="Writing 0.4 or 1.4. Response: “How many hundredths is a quarter?”", tools=[{"k": "decimalgrid", "shaded": 25}],
+          support=_S(["Fold a hundred grid into 4 equal parts.", "Count the squares in 1 part: 25."], ["Shade 25 of 100 squares.", "Write 0.25."],
+                     "“A quarter of 100 hundredths is 25 hundredths.”", [{"k": "decimalgrid", "shaded": 25}, {"k": "fractionbar", "den": 4, "shaded": 1}])),
+    _gd26(intro="In this box we multiply 345 by 6.", steps=["5 × 6 = 30: write 0, exchange 3 tens.", "4 tens × 6 = 24 tens, + 3 = 27 tens: write 7, exchange 2.", "3 hundreds × 6 = 18, + 2 = 20: 2,070."],
+          point="We multiply each place by 6 and exchange 10 of a place for 1 of the next.", ell="Frame: “345 times 6 is ___.”", tier2="Place value counters: 6 rows of 345.",
+          watch="Forgetting the exchanged tens (2,040). Response: “Add the exchanged 3.”", tools=[{"k": "column", "op": "x", "a": 345, "b": 6}],
+          support=_S(["Make 345 with place value counters 6 times.", "Put the ones together: 30. Exchange for 3 tens.", "Do the tens, then the hundreds: 2,070."],
+                     ["Area model: 300, 40, 5 across, 6 down.", "1,800 + 240 + 30 = 2,070."], "“Multiply each place, then add.”",
+                     [{"k": "pvchart", "digits": 345, "cols": ["Th", "H", "T", "O"]}, {"k": "column", "op": "x", "a": 345, "b": 6}])),
+]
+for _w, _g in zip(L["warm4"], L["warm4_guides"]):
+    _w["guide"] = _g

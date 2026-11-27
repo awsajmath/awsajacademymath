@@ -12,16 +12,15 @@ from defs._yb36 import finish, SF, bar_parts
 from defs._yb57 import fline, ruler1, jug1, dial1, row
 
 FB = lambda d, s=1: {"k": "fractionbar", "den": d, "shaded": s}
-NL = lambda d, at=None: {"k": "numberline", "from": 0, "to": 1, "step": f"1/{d}", "labels": "all", **({"mark": f"{at}/{d}"} if at else {})}
-JUG = lambda d, k: {"k": "jug", "max": 1, "unit": "L", "step": f"1/{d}", "value": f"{k}/{d}"}
-SCALE = lambda d, k: {"k": "scale", "max": 1, "unit": "kg", "step": f"1/{d}", "value": f"{k}/{d}"}
-RUL = {"k": "ruler", "unit": "m"}
+NL = lambda d, at=None: {"k": "numberline", "from": 0, "to": 1, "den": d, "labels": "all", **({"marks": [f"{at}/{d}"]} if at else {})}
+JUG = lambda d, k: {"k": "jug", "max": 1, "unit": "liter", "step": round(1 / d, 4), "minor": 1, "value": round(k / d, 4)}
+SCALE = lambda d, k: {"k": "scale", "mode": "dial", "max": 1, "unit": "kg", "step": round(1 / d, 4), "minor": 1, "value": round(k / d, 4)}
 
 WARM4 = [
     calc("5 × 4 =", "20", "Times tables", "fluency"),
-    Wm(wq("Count in 3s.", trk([3, 6, 9, None], cell=70, h=62, fs=32)), "12", "3, 6, 9, ___", "Times tables", "last month"),
-    Wm(wq("What fraction is shaded?", bar_parts(4, 1, w=260, h=70)) + fr("1/{S}"), "1/4", "What fraction is shaded?", "Fractions", "last week"),
-    dict(q='<p class="big">63 − 28 =</p>', a="35", slide="63 − 28 = ___ (column method)", strand="Subtract 2-digit numbers",
+    Wm(wq("Count in 5s.", trk([5, 10, 15, None], cell=70, h=62, fs=32)), "20", "5, 10, 15, ___", "Count in 5s", "last month"),
+    Wm(wq("What fraction is shaded?", bar_parts(4, 1, w=260, h=70)) + fr("{B}"), "1/4", "What fraction is shaded?", "Fractions", "last week"),
+    dict(q='<p class="big">68 − 23 =</p>', a="45", slide="68 − 23 = ___", strand="Subtract 2-digit numbers",
          when="last term", calc=True),
 ]
 
@@ -83,7 +82,7 @@ L = dict(
     ],
 )
 L["student_intro"] = "In this lesson we will read scales as fractions. The whole scale is 1."
-finish_warm(L, WARM4, "Make 5 groups of 4 with cubes; count in 3s on a hundred square; fold a paper strip into 4; subtract with base ten.")
+finish_warm(L, WARM4, "Make 5 groups of 4 with cubes; count in 5s on a hundred square; fold a paper strip into 4; subtract with base ten.")
 
 L["guide_src"] = "Guide D · WRM Y3 · Spring · Block 3 · Step 6 · Fractions and scales"
 L["guide_url"] = "https://drive.google.com/file/d/1Y28fbJy7U9CiIqNfUzbuFKhbd5Pi_DLM/view"
@@ -92,7 +91,7 @@ L["guide"] = guide(
     dnm="count the equal PARTS (the gaps), not the lines: that is the denominator. Count the parts up to the arrow or the water: that is the numerator. The whole is always 1 (1 m, 1 liter, 1 kg).",
     model="A 0 to 1 number line as a fraction strip, then a 1 meter stick, a 1 liter jug and a 1 kg scale beside the same strip.",
     avoid="Changing units (no 50 cm, no 500 g). Letting a tall jug decide the answer. Counting the lines for the denominator.",
-    strands=["times tables (fluency)", "count in 3s (last month)", "fractions (last week)", "subtract 2-digit numbers (last term)"],
+    strands=["times tables (fluency)", "count in 5s (last month)", "fractions (last week)", "subtract 2-digit numbers (last term)"],
     checks=["A bar in 4 equal parts.", "2 of 3 equal parts shaded: 2 thirds.", "Reads a whole-number arrow on a 0 to 5 line."],
     gate="if students count the lines, not the parts, stay here: run the TA pre-teach (fold a 0 to 1 strip into thirds, count the 3 equal parts).",
     vocab=[("equal parts", "parts of the whole that are the same size"), ("denominator", "the bottom number: how many equal parts"),
@@ -143,7 +142,7 @@ attach(L, {
         N("In this problem we read a length on a meter stick.", "The stick is 1 meter in 2 equal parts; the ribbon fills 1 part: 1 half meter.",
           ["The whole stick is 1 m.", "Count the equal parts: 2.", "The ribbon fills 1 part.", "Write 1 over 2."],
           "Frame: “The ribbon is 1 half meter long.”", "A real meter stick and a ribbon folded in half.",
-          "Saying 50 cm. Response: “Write it as a fraction of 1 meter.”", tools=[RUL, FB(2)]),
+          "Saying 50 cm. Response: “Write it as a fraction of 1 meter.”", tools=[NL(2, 1), FB(2, 1)]),
     ],
     "wedo": [
         N("In this problem we read thirds.", "3 equal parts; the arrow is 1 part along: 1 third.", ["Count the gaps: 3.", "Count to the arrow: 1.", "Write 1 over 3."],
@@ -165,7 +164,7 @@ attach(L, {
           "Frame: “The fraction is 1 half.”", "Fold a strip in 2.", "Writing 2 over 1. Response: “Bottom: the equal parts.”", tell=T3, tools=[NL(2, 1)]),
         N("In this problem we read a ribbon on a meter stick.", "1 m in 4 equal parts; the ribbon fills 1 part: 1 quarter meter.",
           ["1. Count the parts: 4.", "2. The ribbon fills 1.", "3. Write 1 over 4."], "Frame: “1 quarter meter.”", "Meter stick and a folded ribbon.",
-          "Writing 25 cm. Response: “A fraction of 1 meter.”", tell="“The whole stick is 1 meter.”", tools=[RUL, FB(4)]),
+          "Writing 25 cm. Response: “A fraction of 1 meter.”", tell="“The whole stick is 1 meter.”", tools=[NL(4, 1), FB(4, 1)]),
         N("In this problem we read a jug in thirds.", "1 liter in 3 equal parts; water at 2 parts: 2 thirds liter.",
           ["1. Count the parts: 3.", "2. Count up to the water: 2.", "3. Write 2 over 3."], "Frame: “2 thirds of a liter.”", "Fraction strip upright beside the jug.",
           "Writing 1 over 3 (the empty part). Response: “Count the parts with water.”", tell="“Count from the bottom.”", tools=[JUG(3, 2)]),
@@ -195,3 +194,83 @@ attach(L, {
     ],
 })
 finish(L)
+
+# ---------- qw3 (27 Nov): visual / concrete support card on every problem, warm-up guides, tools preloaded ----------
+from lessons import _gd as _g0  # noqa: E402
+
+
+def _S(c, v, s, *t, i=None):
+    d = dict(concrete=c, visual=v, say=s, tools=list(t))
+    if i: d["ideas"] = i
+    return d
+
+
+def _sup(L, sups):
+    for sec, lst in sups.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, s in zip(L[sec], lst):
+            kw = getattr(p.get("guide"), "kw", None)
+            if kw is not None:
+                kw = dict(kw); kw.setdefault("tools", s["tools"])
+                p["guide"] = _g0(**{**kw, "support": s})
+            else:
+                p["guide"] = p.get("guide", "") + _g0(support=s)
+
+
+NAME = {2: "half", 3: "third", 4: "quarter"}
+
+
+def _rd(d, k, what="the arrow", whole="1", tool=None):
+    """support card: read k/d on a 0 to 1 scale"""
+    nm = NAME[d] + ("s" if k > 1 else "")
+    return _S([f"Fold a paper strip into {d} equal parts. It is the whole: {whole}.", f"Lay it on the scale. Shade the parts up to {what}: {k}.",
+               f"Count: {k} of {d} equal parts."],
+              [f"Draw a bar from 0 to 1. Split it into {d} equal parts.", f"Shade {k} part{'s' if k > 1 else ''}. Write {k} over {d}."],
+              f"“{d} equal parts, so each part is 1 {NAME[d]}. {k} {nm}.”", tool or NL(d, k), FB(d, k))
+
+
+_sup(L, {
+    "prereq": [_S(["Fold a strip into 4 equal parts.", "Put a cube on each part. Count the cubes."], ["Draw the bar. Number each part 1, 2, 3, 4."],
+                  "“We count the parts, not the lines.”", FB(4, 0)),
+               _S(["Fold a strip into 3. Color 2 parts.", "Count all the parts, then the colored parts."], ["Draw a bar in 3 parts. Shade 2."],
+                  "“2 of 3 equal parts: 2 thirds.”", FB(3, 2)),
+               _S(["Walk a finger along a 0 to 5 number track, 1 step a mark.", "Stop at the arrow."], ["Draw the line. Write 1, 2, 3, 4 under the marks."],
+                  "“Each step is 1. We start at 0.”", {"k": "numberline", "from": 0, "to": 5, "labels": "ends", "marks": [3]})],
+    "ido": [_rd(4, 3), _rd(2, 1, "the end of the ribbon", "1 meter")],
+    "wedo": [_rd(3, 1), _rd(4, 3, "the water", "1 liter", JUG(4, 3)), _rd(4, 1, "the needle", "1 kg", SCALE(4, 1)),
+             _S(["Fold a strip into 4. Lay it on the line.", "Shade 1 part, then 2, then 3. Say each fraction."], ["Write 4 on the bottom of every box.", "Count the parts to each mark for the top: 1, 2, 3."],
+                "“Every part is 1 quarter: 1 quarter, 2 quarters, 3 quarters.”", NL(4), FB(4, 3))],
+    "youdo": [_rd(2, 1), _rd(4, 1, "the end of the ribbon", "1 meter"), _rd(3, 2, "the water", "1 liter", JUG(3, 2)), _rd(4, 3, "the needle", "1 kg", SCALE(4, 3)),
+              _rd(3, 2), _S(["Fold a strip into 4. Lay it on the line from 0.", "Put your finger at the end of the first part. Draw the arrow there."],
+                            ["Draw the 4 parts. Shade the first part."], "“1 quarter is 1 part of 4, counted from 0.”", NL(4, 1), FB(4, 1)),
+              _S(["Pour 1 liter of water into a tall jug. Fill a wide jug to half.", "Pour each into 2 cups of the same size: both fill 1 cup."],
+                 ["Draw 2 bars of the same length (1 liter each).", "Shade half of each bar."], "“Both wholes are 1 liter. Half of 1 liter is the same, tall or wide.”",
+                 JUG(2, 1), FB(2, 1)),
+              _S(["Fold 3 strips into 4. Shade 1, 3 and 2 parts.", "Line them up. Which has the most shaded?"], ["Draw 3 bars in quarters under each other.", "Shade 1, 3 and 2 parts. Compare."],
+                 "“Same size parts, so more parts is heavier: 3 quarters is the most.”", SCALE(4, 3), {"k": "fractionlines", "dens": [4], "marks": ["1/4", "3/4", "2/4"]})],
+    "exit": [_rd(4, 3, "the needle", "1 kg", SCALE(4, 3)),
+             _S(["Fill 2 different jugs with half a liter each.", "Pour each into the same cup. Compare."], ["Draw 2 bars of 1 liter. Shade half of each."],
+                "“The jug's shape does not change the amount.”", JUG(2, 1), FB(2, 1))],
+})
+
+L["warm4_guides"] = [
+    gd(intro="We multiply by 5.", steps=["5 × 4 is 5 groups of 4, or 4 groups of 5.", "Count in 5s: 5, 10, 15, 20.", "Write 20."],
+       point="Multiplying counts equal groups: 4 fives make 20.", ell="Frame: “4 groups of 5 is ___.”", tier2="Count in 5s on a hand.",
+       watch="Writing 9 (added). Response: “× means groups.”", tools=[{"k": "array", "rows": 4, "cols": 5, "showTotal": True}],
+       support=_S(["Make 4 towers of 5 cubes.", "Count in 5s."], ["Draw 4 rows of 5 dots.", "Count in 5s."], "“4 groups of 5 is 20.”", {"k": "equalgroups", "groups": 4, "each": 5, "total": 20})),
+    gd(intro="We count in 5s.", steps=["Say 5, 10, 15.", "Add 5 more: 20.", "Write 20."],
+       point="Counting in 5s adds the same 5 each time, so the next number is 5 more.", ell="Frame: “After 15 comes ___.”", tier2="Use a hundred square: shade the 5s.",
+       watch="Writing 16. Response: “We count in 5s, not 1s.”", tools=[{"k": "numberline", "from": 0, "to": 25, "step": 5, "labels": "all", "marks": [5, 10, 15, 20]}],
+       support=_S(["Make towers of 5 cubes. Add 1 tower at a time.", "Count all the cubes in 5s."], ["Draw jumps of 5 on a number line.", "Write the number at each jump."],
+                  "“Each jump is 5 more.”", {"k": "hundred", "multiples": 5, "window": [1, 30]})),
+    gd(intro="We name the shaded part.", steps=["Count the equal parts: 4.", "Count the shaded part: 1.", "Write 1 over 4."],
+       point="The bottom number says how many equal parts make the whole; the top says how many are shaded.", ell="Frame: “1 of 4 equal parts is 1 ___.”",
+       tier2="Fold a strip into 4 and color 1.", watch="Writing 1 over 3 (the white parts). Response: “Count all the equal parts.”", tools=[FB(4, 1)],
+       support=_S(["Fold a strip into 4. Color 1 part.", "Count all the parts: 4. Count the colored part: 1."], ["Draw the bar. Number the parts 1 to 4."],
+                  "“1 of 4 equal parts is 1 quarter.”", FB(4, 1))),
+    gd(intro="We subtract 23 from 68.", steps=["Ones: 8 − 3 = 5.", "Tens: 6 − 2 = 4.", "Write 45."],
+       point="We take ones from ones and tens from tens because they are different sizes.", ell="Frame: “68 take away 23 is ___.”",
+       tier2="Build 68 with rods and cubes.", watch="Writing 91 (added). Response: “Take away means subtract.”", tools=[{"k": "column", "op": "-", "a": 68, "b": 23}],
+       support=_S(["Build 68: 6 rods, 8 cubes.", "Take away 2 rods and 3 cubes. Count what is left."], ["Draw 6 sticks and 8 dots.", "Cross out 2 sticks and 3 dots."],
+                  "“Ones from ones, tens from tens.”", {"k": "bundles", "tens": 6, "ones": 8})),
+]

@@ -28,7 +28,7 @@ L = dict(
     warm4=[
         W(big("7 × 10 ="), "70", "7 × 10 = ___", "Multiply", "fluency", calc=True),
         W(f'Complete.{fr(f"4 m = {BOX} cm")}', "400", "4 m = ___ cm", "Length", "last week"),
-        W(big("586 − 243 ="), "343", "586 − 243 = ___", "Subtract in columns", "last month", calc=True),
+        W(big("86 − 43 ="), "43", "86 − 43 = ___", "Subtract", "last month", calc=True),
         W(f'Count in 10s.{vis(track(["30", "40", "50", ""], w=74, h=60, fs=26))}',
           "60", "Count in 10s: 30, 40, 50, ___", "Place value", "last term"),
     ],
@@ -81,7 +81,7 @@ L = dict(
              a="9 cm = 90 mm · 90 − 65 = 25 mm"),
     ],
     exit=[
-        dict(wide=True, prompt="Complete.", work=fr(f"8 cm = {BOX} mm"), a="80 mm"),
+        dict(wide=True, prompt="Complete.", work=fr(f"7 cm = {BOX} mm"), a="70 mm"),
         dict(wide=True, prompt="Complete.", work=fr(f"64 mm = {BOX} cm {BOX} mm"), a="6 cm 4 mm"),
     ],
 )
@@ -94,7 +94,7 @@ L["guide"] = guide(
     dnm="one length has two names (8 cm = 80 mm). Split mixed lengths into tens of mm and the rest: 52 mm = 50 mm + 2 mm = 5 cm 2 mm, never “50 cm 2 mm”.",
     model="One line read on a cm ruler and an mm ruler; a double number line (cm above, mm below); 1 cm bars marked 10 mm.",
     avoid="Meters and decimals (7.2 cm). A written × or ÷ method.",
-    strands=["multiply by 10", "meters and cm", "column subtraction", "count in 10s"],
+    strands=["multiply by 10", "meters and cm", "subtraction", "count in 10s"],
     checks=["1 cm = 10 mm.", "60 ÷ 10 = 6.", "Partition 52 = 50 + 2."],
     gate="if 1 cm = 10 mm is not automatic, stay here: count the 10 small marks between 0 and 1 cm on a ruler (TA pre-teach).",
     vocab=[("millimeter", "a very small unit: 10 mm = 1 cm"), ("centimeter", "a small unit (cm)"), ("equivalent", "the same length, another way")],
@@ -107,11 +107,11 @@ L["guide"] = guide(
     stuck="Give a ruler with mm marks. Count the mm in 1 cm, then in 2 cm.",
     indep="Check every student's first ★ problem within 2 minutes. Rulers with mm marks on the tables.",
     skip="Protect: whole cm to mm and back. Leave the circle-all and pencil problems until 1 cm = 10 mm is secure.",
-    exits=["8 cm = 80 mm. Shows: × 10 for whole cm.", "64 mm = 6 cm 4 mm. Shows: splits into tens of mm and the rest."],
+    exits=["7 cm = 70 mm. Shows: × 10 for whole cm.", "64 mm = 6 cm 4 mm. Shows: splits into tens of mm and the rest."],
     show="“Ali says 3 cm 5 mm = 305 mm. Is Ali right?” (No: 30 + 5 = 35 mm.)",
     stems="“There are ___ mm in ___ cm.” · “___ mm is ___ cm and ___ mm.”",
     support="Rulers with mm marks, a double number line, part-whole mats, base 10 rods (1 rod = 10 mm).")
-L["warm_guide"] = warm_guide(["multiply by 10", "meters and cm", "column subtraction", "count in 10s"],
+L["warm_guide"] = warm_guide(["multiply by 10", "meters and cm", "subtraction", "count in 10s"],
                              "Read the boxes aloud. Have a meter stick and base 10 on the table.")
 L["learn_guide"] = gd(intro="In this lesson we will change centimeters to millimeters.",
     point="1 cm and 10 mm are the same length: each cm on a ruler has 10 small mm marks. So we count the cm in 10s.",
@@ -175,9 +175,93 @@ finish(L, {
           tell="“2 steps: change the unit, then subtract.”", tools=[CV([9])], reveals="Converts before subtracting."),
     ],
     "exit": [
-        N("In this problem we write 8 cm in mm.", "8 × 10 = 80 mm.", ["8 cm = 80 mm."], "Read the prompt aloud once.", "No help: this is the check.",
-          "Writing 8 or 800. Note it.", tools=[CV([8])], reveals="Whole cm to mm."),
+        N("In this problem we write 7 cm in mm.", "7 × 10 = 70 mm.", ["7 cm = 70 mm."], "Read the prompt aloud once.", "No help: this is the check.",
+          "Writing 7 or 700. Note it.", tools=[CV([7])], reveals="Whole cm to mm."),
         N("In this problem we write 64 mm in cm and mm.", "64 = 60 + 4: 6 cm 4 mm.", ["Split 64: 60 and 4.", "6 cm 4 mm."], "Frame: “64 mm is ___ cm and ___ mm.”",
           "Part-whole mat allowed.", "Writing 60 cm 4 mm. Note it: reteach.", tools=[PW(64, [60, 4])], reveals="Partitions into cm and mm."),
     ],
 })
+
+
+# ---------------- 26 Nov: visual / concrete support card on every problem, warm-up teacher wording + tools (def-only)
+from lessons import _gd as _gd_s
+
+
+def S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _add_support(L, cards):
+    for sec, lst in cards.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, s in zip(L[sec], lst):
+            g = p.get("guide") or ""
+            ng = type(g)(g + _gd_s(support=s))
+            if hasattr(g, "kw"): ng.kw = {**g.kw, "support": s}
+            p["guide"] = ng
+
+
+def WG(intro, steps, point, ell, tier2, watch, tools, support):
+    return _gd_s(intro=intro, steps=steps, point=point, ell=ell, tier2=tier2, watch=watch, tools=tools, support=support)
+
+
+def _cm2mm(c, m=0):
+    t = c * 10 + m
+    extra = f" Add {m} single cubes: {t}." if m else ""
+    return S([f"Lay {c} rods (each 1 cm = 10 mm) in a row.", f"Count in 10s: {c * 10} mm.{extra}", f"Check on a real ruler: the line ends at {c} cm{' ' + str(m) + ' mm' if m else ''}."],
+             [f"Draw {c} bars. Write 10 mm under each.", f"Count in 10s: {c * 10}.{' Add ' + str(m) + ': ' + str(t) + '.' if m else ''}", f"Write {c} cm{' ' + str(m) + ' mm' if m else ''} = {t} mm."],
+             f"“Each cm is 10 mm, so {c} cm is {c} tens of mm.”", [RU(c + m / 10), CV([c])])
+
+
+def _mm2cm(t):
+    c, m = divmod(t, 10)
+    rest = f" and {m} single cubes" if m else ""
+    return S([f"Build {t} mm as {c} rods{rest} (1 rod = 10 mm = 1 cm).", f"Each rod is 1 cm: {c} cm.", f"Cubes left are mm: {m} mm." if m else "No cubes left."],
+             [f"Part-whole: {t} is {c * 10} and {m}.", f"{c * 10} mm = {c} cm.", f"Write {t} mm = {c} cm{' ' + str(m) + ' mm' if m else ''}."],
+             f"“Every 10 mm makes 1 cm. What is left stays mm.”", [PW(t, [c * 10, m]), RU(t / 10)])
+
+
+_add_support(L, {
+    "prereq": [S(["Put a finger on 0 of a ruler. Slide to 1 cm.", "Count the small marks: 10."], ["Draw 1 cm long. Split it into 10 tiny parts.", "Write 1 cm = 10 mm."],
+                 "“10 tiny steps fill 1 cm.”", [RU(1)]),
+               S(["Take 60 cubes as 6 rods of 10.", "Count the rods: 6."], ["Draw 6 sticks of 10.", "Write 60 ÷ 10 = 6."], "“60 is 6 tens, so 60 ÷ 10 = 6.”",
+                 [{"k": "bundles", "tens": 6, "ones": 0}]),
+               S(["Build 52 with 5 rods and 2 cubes.", "Move the 5 rods (50) aside.", "Count what is left: 2."], ["Draw 5 sticks and 2 dots.", "Ring the sticks: 50. 2 dots left."],
+                 "“52 is 50 and 2.”", [PW(52, [50, "?"])])],
+    "ido": [_cm2mm(8), _cm2mm(4), _mm2cm(52)],
+    "wedo": [_cm2mm(3), _mm2cm(20), _cm2mm(5, 3),
+             S(["Build 72 mm: 7 rods and 2 cubes.", "Each rod is 1 cm: 7 cm, not 70 cm.", "Hold up a real 70 cm length: far too long!"],
+               ["Part-whole: 72 is 70 and 2.", "70 mm = 7 cm. Write 7 cm 2 mm."], "“70 mm is 7 cm. Tiny mixed up the units.”", [PW(72, [70, 2]), RU(7.2)])],
+    "youdo": [_cm2mm(6), _cm2mm(9), _mm2cm(40), _cm2mm(7, 5), _mm2cm(38),
+              S(["Build 4 cm 6 mm: 4 rods and 6 cubes.", "Count: 40, then 46 mm.", "406 mm would be 40 rods: much too long."],
+                ["Part-whole: 40 and 6 make 46.", "Circle False: 4 cm 6 mm = 46 mm."], "“4 cm is 40 mm, not 400 mm.”", [RU(4.6), PW("?", [40, 6])]),
+              S(["Lay 5 rods: 5 cm = 50 mm.", "Lay 4 rods and 10 cubes: also 50 mm.", "5 mm is only 5 cubes: too short."],
+                ["Draw a 5 cm bar split into 10 mm parts.", "Check each card in mm: 50, 5, 50, 500."], "“Same length, different names.”", [CV([5]), RU(5)]),
+              S(["Lay a 9 cm strip and a 65 mm strip side by side on a ruler.", "Change 9 cm to 90 mm.", "Count on from 65 to 90: 25 mm."],
+                ["Bar model: 90 mm on top, 65 mm below, ? is the difference.", "Number line: 65 to 70 is 5, 70 to 90 is 20: 25."], "“Use the same unit first. Then compare.”",
+                [CV([9]), {"k": "barmodel", "mode": "compare", "bars": [{"label": "pencil", "value": 90}, {"label": "crayon", "value": 65}], "diff": "?", "answer": 25, "unit": "mm"}])],
+    "exit": [_cm2mm(7), _mm2cm(64)],
+})
+
+L["warm4_guides"] = [
+    gd(intro="In this box we multiply by 10.", steps=["7 × 10 is 7 tens.", "Count in 10s 7 times.", "Write 70."],
+       point="7 groups of 10 is 7 tens, which is 70.", ell="Frame: “7 tens is ___.”", tier2="Use 7 base 10 rods.",
+       watch="Writing 17. Response: “7 groups of 10.”", tools=[{"k": "bundles", "tens": 7, "ones": 0}],
+       support=S(["Lay 7 rods of 10.", "Count in 10s: 70."], ["Draw 7 sticks. Count in 10s."], "“7 tens is 70.”", [{"k": "numberline", "from": 0, "to": 100, "step": 10, "labels": "all", "marks": [70]}])),
+    gd(intro="In this box we change meters to centimeters.", steps=["1 m = 100 cm.", "4 m is 4 hundreds.", "Write 400."],
+       point="Each meter is 100 cm, so 4 m is 4 hundred cm.", ell="Frame: “4 m is ___ cm.”", tier2="Use a meter stick.",
+       watch="Writing 40. Response: “1 m is 100 cm.”", tools=[{"k": "convert", "pair": "m-cm", "rows": [1, 2, 3, 4]}],
+       support=S(["Lay 4 meter sticks end to end.", "Count in 100s: 100, 200, 300, 400."], ["Draw 4 bars, each labeled 100 cm.", "Count in 100s."], "“4 meters is 4 hundred cm.”",
+                 [{"k": "convert", "pair": "m-cm", "rows": [4]}])),
+    gd(intro="In this box we subtract: 86 − 43.", steps=["Ones: 6 − 3 = 3.", "Tens: 8 tens − 4 tens = 4 tens.", "Write 43."],
+       point="Subtract ones from ones and tens from tens.", ell="Frame: “86 take away 43 is ___.”", tier2="Use base 10 rods and cubes.",
+       watch="Writing 49 (adding). Response: “Minus means take away.”", tools=[{"k": "column", "op": "-", "a": 86, "b": 43, "mode": "steps"}],
+       support=S(["Build 86 with 8 rods and 6 cubes.", "Take away 4 rods and 3 cubes.", "Count what is left: 43."], ["Draw 86 as sticks and dots. Cross out 4 sticks and 3 dots."],
+                 "“We take tens from tens and ones from ones.”", [{"k": "bundles", "tens": 8, "ones": 6}])),
+    gd(intro="In this box we count in 10s.", steps=["Read 30, 40, 50.", "Add 1 ten.", "Write 60."],
+       point="Each step adds 1 ten, so the tens digit goes up by 1.", ell="Choral count in 10s.", tier2="Add a rod each time.",
+       watch="Writing 51. Response: “Add 1 ten, not 1 one.”", tools=[{"k": "numberline", "from": 0, "to": 100, "step": 10, "labels": "all", "marks": [60]}],
+       support=S(["Lay 3 rods. Add 1 rod at a time: 40, 50, 60."], ["Number line in 10s. Jump from 50 to 60."], "“Each rod is 1 more ten.”", [{"k": "bundles", "tens": 6, "ones": 0}])),
+]

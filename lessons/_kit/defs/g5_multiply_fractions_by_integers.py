@@ -30,7 +30,7 @@ L = dict(
         dict(q=calc("6 × 8 ="), a="48", slide="6 × 8 = ___", strand="Multiply", when="fluency", calc=True),
         dict(q=f'Write in simplest form.{V((9, 12), "=", FB_, fs=40)}', a="3/4", slide="Write 9/12 in simplest form.", strand="Fractions", when="last month"),
         dict(q=calc("3.45 + 1.2 ="), a="4.65", slide="3.45 + 1.2 = ___", strand="Decimals", when="last term", calc=True),
-        dict(q=f'Complete.{V((3, 4), "+", (1, 8), "=", FB_, fs=40)}', a="7/8", slide="3/4 + 1/8 = ___", strand="Fractions", when="last week"),
+        dict(q=f'Complete.{V((3, 8), "+", (4, 8), "=", FB_, fs=40)}', a="7/8", slide="3/8 + 4/8 = ___", strand="Fractions", when="last week"),
     ],
     prereq=[
         dict(q=f'Complete.{V((2, 7), "+", (2, 7), "+", (2, 7), "=", FB_, fs=34)}', a="6/7", slide="2/7 + 2/7 + 2/7 = ___"),
@@ -77,8 +77,8 @@ L = dict(
              work=True, a="2 1/4 × 4 = 9 cm; 1 1/2 × 2 = 3 cm; 9 + 3 = 12 cm"),
     ],
     exit=[
-        dict(prompt="Write the answer 2 ways.", svg="", work=V((2, 5), "×", "4", "=", FB_, "=", MB), a="8/5 = 1 3/5"),
-        dict(prompt="Find the product.", svg="", work=V(("m", 2, 2, 5), "×", "3", "=", MB), a="7 1/5"),
+        dict(prompt="Write the answer 2 ways.", svg="", work=V((3, 7), "×", "4", "=", FB_, "=", MB), a="12/7 = 1 5/7"),
+        dict(prompt="Find the product.", svg="", work=V(("m", 1, 3, 4), "×", "3", "=", MB), a="5 1/4"),
     ],
 )
 
@@ -103,7 +103,7 @@ L["guide"] = guide(
     stuck="Draw one bar per whole; shade the fraction once per lot; count wholes and parts.",
     indep="Check every student's first ★ problem within 2 minutes. Fraction strips and the Mixed numbers tool ready.",
     skip="Protect: fraction × integer with conversion; mixed number × integer by partitioning. Leave the true or false and the tower problem until this is secure.",
-    exits=["2/5 × 4 = 8/5 = 1 3/5. Shows: numerator rule and converting.", "2 2/5 × 3 = 7 1/5. Shows: partitions a mixed number."],
+    exits=["3/7 × 4 = 12/7 = 1 5/7. Shows: numerator rule and converting.", "1 3/4 × 3 = 3 + 9/4 = 5 1/4. Shows: partitions a mixed number."],
     show="True or false: “2/5 × 4 = 8/20.” (False: 4 lots of 2 fifths is 8 fifths.)",
     stems="“___ lots of ___ fifths is ___ fifths.” · “I multiply the whole: ___. I multiply the fraction: ___. Total: ___.”",
     support="Fraction strips, the Mixed numbers tool, multiplication chart, grid paper.",
@@ -171,14 +171,100 @@ fin(L, {
           "Frame: “It is true because ___.”", "Fraction strips.", "Saying false because 12/8 ≠ 1 1/2. Response: “Simplify both.”",
           tell="“Explain with the steps.”", reveals="Reasons with equivalence. Skip if overloaded.", tools=[MIXT(12, 8)]),
         N("Find the height of the tower.", "★★★ 3 steps: 2 1/4 × 4 = 9 cm; 1 1/2 × 2 = 3 cm; 9 + 3 = 12 cm.",
-          ["1. Grey: 2 1/4 × 4 = 8 + 1 = 9 cm.", "2. Red: 1 1/2 × 2 = 3 cm.", "3. Add: 12 cm."], "Frame: “The gray blocks are ___. The red blocks are ___.”",
+          ["1. Gray: 2 1/4 × 4 = 8 + 1 = 9 cm.", "2. Red: 1 1/2 × 2 = 3 cm.", "3. Add: 12 cm."], "Frame: “The gray blocks are ___. The red blocks are ___.”",
           "Draw the tower block by block.", "Adding 2 1/4 + 1 1/2 once. Response: “How many of each block?”",
-          tell="“Work on the grid. One step at a time.”", reveals="Multi-step problem. Skip if overloaded."),
+          tell="“Work on the grid. One step at a time.”", reveals="Multi-step problem. Skip if overloaded.", tools=[{"k": "mixedfrac", "whole": 2, "num": 1, "den": 4}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [9, 3], "answer": 12}]),
     ],
     "exit": [
-        N("Find 2/5 × 4.", "8/5 = 1 3/5.", ["Multiply the numerator.", "Convert."], "Read the task aloud once.", "No prompting.",
-          "Writing 8/20. Note it for tomorrow.", reveals="Numerator rule and conversion."),
-        N("Find 2 2/5 × 3.", "7 1/5.", ["Partition.", "Multiply both parts.", "Recombine."], "Read the task aloud once.", "No prompting.",
-          "Writing 6 2/5. Note it for tomorrow.", reveals="Partitions a mixed number."),
+        N("Find 3/7 × 4.", "3 sevenths 4 times is 12 sevenths: 12/7 = 1 5/7.", ["Multiply the numerator.", "Convert."], "Read the task aloud once.", "No prompting.",
+          "Writing 12/28. Note it for tomorrow.", reveals="Numerator rule and conversion.", tools=[{"k": "fractionbar", "den": 7, "shaded": 12, "bars": 2}, MIXT(12, 7)]),
+        N("Find 1 3/4 × 3.", "1 × 3 = 3; 3/4 × 3 = 9/4 = 2 1/4; 3 + 2 1/4 = 5 1/4.", ["Partition.", "Multiply both parts.", "Recombine."], "Read the task aloud once.", "No prompting.",
+          "Writing 3 9/4 or 3 3/4. Note it for tomorrow.", reveals="Partitions a mixed number.", tools=[{"k": "mixedfrac", "whole": 1, "num": 3, "den": 4}]),
     ],
 })
+
+
+# ---------- 26 Nov additions (qw6): support card on every problem, warm-up guides with tools ----------
+from lessons import _gd
+
+
+def _sup(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return _gd(support=d)
+
+
+def _cards(kind, cards):
+    assert len(cards) == len(L[kind]), (kind, len(cards), len(L[kind]))
+    for p, c in zip(L[kind], cards):
+        p["guide"] = p.get("guide", "") + c
+
+
+from math import gcd as _gcd
+FBA = lambda d, k: {"k": "fractionbar", "den": d, "shaded": k, "bars": max(1, -(-k // d))}
+
+
+def MF(n, d, k):
+    """support: n/d × k."""
+    t = n * k
+    w, r = divmod(t, d)
+    g = _gcd(r, d) if r else d
+    mixed = f"{w} {r}/{d}" if w and r else (str(w) if not r else f"{r}/{d}")
+    simp = f" = {w} {r // g}/{d // g}" if r and g > 1 and w else (f" = {r // g}/{d // g}" if r and g > 1 else "")
+    return _sup([f"Make {k} groups of {n} fraction pieces labeled 1/{d}.", f"Count all the pieces: {t} pieces of 1/{d}, so {t}/{d}.",
+                 (f"Fill whole bars with {d} pieces each: {w} whole{'s' if w != 1 else ''} and {r}/{d} left." if w else "It is less than 1 whole.")],
+                [f"Draw {k} jumps of {n}/{d} on a number line from 0.", f"It lands on {t}/{d} = {mixed}{simp}."],
+                f"“{k} lots of {n}/{d}. The parts stay 1/{d} in size; we have {t} of them.”",
+                [FBA(d, t), {"k": "mixedfrac", "num": t, "den": d}, {"k": "numberline", "from": 0, "to": max(1, -(-t // d)), "den": d,
+                                                                     "jumps": [[i * n / d, (i + 1) * n / d, ""] for i in range(k)]}])
+
+
+def MM(w, n, d, k):
+    """support: w n/d × k by partitioning."""
+    t = n * k
+    ww, r = divmod(t, d)
+    return _sup([f"Make {w} n/d with fraction strips: {w} whole bar{'s' if w > 1 else ''} and {n}/{d}.".replace("n/d", f"{n}/{d}"), f"Make it {k} times.",
+                 f"Wholes: {w} × {k} = {w * k}. Parts: {k} × {n}/{d} = {t}/{d}" + (f" = {ww} {r}/{d}." if ww and r else (f" = {ww}." if ww else ".")),
+                 "Put them together."],
+                [f"Part-whole model: {w} {n}/{d} split into {w} and {n}/{d}.", "Multiply each part by " + str(k) + ", then add."],
+                "“Multiply the wholes, multiply the fraction, then add them.”",
+                [{"k": "mixedfrac", "whole": w, "num": n, "den": d}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [w * k, f"{t}/{d}"]}])
+
+
+_cards("prereq", [
+    _sup(["Take 3 pieces of 2/7: 2 + 2 + 2 sevenths.", "Count: 6 sevenths."], ["Bar of 7: shade 2, 2, 2."], "“Same size parts. Add how many.”", [FBA(7, 6)]),
+    _sup(["Take 13 fifth pieces.", "Fill bars with 5 pieces each: 2 bars.", "3 fifths left: 2 3/5."], ["3 bars of 5: shade 13 parts."], "“5 fifths make 1 whole.”",
+         [FBA(5, 13), {"k": "mixedfrac", "num": 13, "den": 5}]),
+    MF(1, 6, 4),
+])
+_cards("ido", [MF(2, 5, 4), MM(2, 1, 5, 3)])
+_cards("wedo", [MF(3, 4, 2), MF(5, 12, 4), MM(1, 1, 2, 3),
+                _sup(["Take 3 1/2 paper tins for 1 week.", "Make 4 weeks: 4 × 3 = 12 whole tins, 4 halves = 2 tins.", "12 + 2 = 14 tins."],
+                     ["Bar model: 4 bars of 3 1/2."], "“4 weeks: 4 lots of 3 1/2.”", [{"k": "mixedfrac", "whole": 3, "num": 1, "den": 2}, {"k": "barmodel", "mode": "equal", "groups": 4, "each": "3 1/2", "total": "?", "answer": 14}])])
+_cards("youdo", [MF(2, 7, 3), MF(3, 5, 2), MF(2, 9, 4), MF(3, 4, 6), MM(2, 2, 5, 3), MF(2, 9, 3), MF(3, 8, 4),
+                 _sup(["Gray: 4 blocks of 2 1/4: 4 × 2 = 8 and 4 quarters = 1. 9 cm.", "Red: 2 blocks of 1 1/2: 2 + 1 = 3 cm.", "Stack them: 9 + 3 = 12 cm."],
+                      ["Draw the tower: 4 gray blocks and 2 red blocks with their heights."], "“Multiply each kind of block, then add.”",
+                      [{"k": "mixedfrac", "whole": 2, "num": 1, "den": 4}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [9, 3], "answer": 12}])])
+_cards("exit", [MF(3, 7, 4), MM(1, 3, 4, 3)])
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we use a times fact.", steps=["6 × 8: 5 × 8 = 40.", "1 more 8: 48."], point="6 eights is 5 eights and 1 more eight.",
+        ell="Frame: “6 times 8 is ___.”", tier2="Multiplication chart: row 6, column 8.", watch="Writing 46 or 56.", tools=[{"k": "multchart", "row": 6, "col": 8}],
+        support=dict(concrete=["Make 6 rows of 8 counters.", "5 rows are 40. 1 more row: 48."], visual=["Array 6 by 8 split after 5 rows."], say="“5 eights and 1 more eight.”",
+                     tools=[{"k": "array", "rows": 6, "cols": 8, "showTotal": True}])),
+    _gd(intro="In this box we simplify a fraction.", steps=["Find a number that divides 9 and 12: 3.", "9 ÷ 3 = 3. 12 ÷ 3 = 4.", "3/4."],
+        point="9/12 and 3/4 cover the same part of the bar; the parts are just bigger.", ell="Frame: “9/12 is the same as ___.”",
+        tier2="Fraction strips: twelfths under quarters.", watch="Dividing only the top.", tools=[{"k": "fractionlines", "dens": [4, 12], "marks": ["9/12", "3/4"]}],
+        support=dict(concrete=["Lay 9 twelfth pieces under a quarters strip.", "They match 3 quarters."], visual=["Bar of 12 with 9 shaded; group the parts in 3s."],
+                     say="“Same amount, bigger parts.”", tools=[{"k": "fractionlines", "dens": [4, 12], "marks": ["9/12", "3/4"]}])),
+    _gd(intro="In this box we add decimals.", steps=["Line up the decimal points: 3.45 and 1.20.", "Add hundredths, tenths, ones.", "4.65."],
+        point="We add the same place values: tenths to tenths.", ell="Frame: “3.45 plus 1.2 is ___.”", tier2="Place value chart.", watch="Writing 3.57 (lining up the right ends).",
+        tools=[{"k": "column", "op": "+", "a": 3.45, "b": 1.2}],
+        support=dict(concrete=["Make 3.45 and 1.2 with place value counters.", "Put the same columns together.", "4 ones, 6 tenths, 5 hundredths."],
+                     visual=["Place value chart with both numbers lined up."], say="“Tenths go with tenths.”",
+                     tools=[{"k": "pvchart", "cols": ["O", "t", "h"], "digits": 3.45}, {"k": "column", "op": "+", "a": 3.45, "b": 1.2}])),
+    _gd(intro="In this box we add fractions with the same denominator.", steps=["Both are eighths.", "3 eighths + 4 eighths = 7 eighths."], point="Same size parts: add how many parts.",
+        ell="Frame: “3 eighths and 4 eighths is ___ eighths.”", tier2="Fraction strip of 8.", watch="Writing 7/16.", tools=[FBA(8, 7)],
+        support=dict(concrete=["Take 3 eighth pieces and 4 eighth pieces.", "Count: 7 eighths."], visual=["Bar of 8: shade 3, then 4 more."], say="“The parts are still eighths.”",
+                     tools=[FBA(8, 7), {"k": "fractionlines", "dens": [8], "marks": ["3/8", "7/8"]}])),
+]

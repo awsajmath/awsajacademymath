@@ -54,3 +54,65 @@
 - [support] support cards on 20 problems + 4 warm4_guides; tools preloaded (equalgroups with each problem's groups and size, counters total, number lines in 2s / 5s)
 - [other] the sheet prints the check as C (full row) above A and B -> not fixed: renderer box order (Needs shared fix)
 - audit 0 missing, check_layout 0 FAIL, slashcheck 0
+
+## G1_Make_equal_groups_grouping
+- [practice-level] warm-up box 4: 53 − 20 -> 40 − 20 (subtract tens, K level)
+- [other] warm-up box 3 "Share 12 into 3 equal groups" practised division (the lesson's own cluster, last week's step) -> place value "3 tens and 6 ones = [ ]" (36); tier2 line and Rotate strands updated
+- [repeat] exit 1 (10 apples, 2 on each plate) repeated I Do 1 -> 12 apples, 2 on each plate (6; 12 ÷ 2 = 6), prompt now has a command ("Circle groups of 2."); exit 2 (15 in groups of 3) repeated We Do 1 -> 20 in groups of 4 (5); notes and guide exit lines updated
+- [wording-sped-ell] We Do 4 "Is Sam right? Explain." -> "Is Sam right? Circle Yes or No. Explain why."
+- [tools] exit tools added (equal groups 6 of 2; 5 of 4 and a number line in 4s); support tools pre-load equal groups and numbered jumps for each total and group size
+- [support] support cards on 19 problems + 4 warm4_guides
+- audit 0 missing, check_layout 0 FAIL, slashcheck 0
+
+## G1_Make_equal_groups_sharing
+- [practice-level] warm-up box 4: 47 − 5 -> 17 − 5 (within 20)
+- [repeat] You Do ★ "Share 12 counters into 3 equal groups" repeated We Do 4 (12 dates between 3 friends) -> 9 counters into 3 groups (3); exit 1 "Share 20 into 5 equal groups" repeated You Do ★★ (20 into 5 parts) -> 18 into 3 groups (6), with "Draw them."; notes, tools and guide exit line updated
+- [wording-sped-ell] We Do 3 "True or false?" -> "Circle True or False."; You Do 1 (no command) -> "... Complete the sentence."
+- [spelling-style] "go round (again)", "round and round" in notes and guide -> "around"
+- [tools] bar model tools were bare {"k": "barmodel"} (no values) -> share mode with total, groups and answer (12 ÷ 4, 20 ÷ 5); exit tools added (3 groups of 6; 30 flowers into 5 vases)
+- [support] support cards on 19 problems + 4 warm4_guides; tools preloaded (equal groups, share bar models, ten rods)
+- audit 0 missing, check_layout 0 FAIL, slashcheck 0
+
+## G1_Make_tally_charts
+- [practice-level] warm-up box 4: 26 + 10 -> 30 + 20 (add tens, K level)
+- [other] warm-up box 1 "Count in 5s" was the lesson's own method (gates are counted in 5s; Check A also counts in 5s) -> "Count in 2s: 2, 4, 6, ___, ___"; Rotate strands and tier2 line updated
+- [repeat] exit 1 "Draw tally marks for 12" repeated I Do 2 -> 14; exit 2 (count 6 marks) repeated You Do ★★★ Sam's 6 marks -> 11 marks; notes, tools and guide exit lines updated
+- [support] support cards on 21 problems + 4 warm4_guides; tools preloaded (tally with each number or chart rows, counters, picture counters per shape, compare bars)
+- [other] We Do 4 and You Do 6 stay slides-only (sheet 5/5 and Extra 2/2 full) -> not fixed: caps
+- audit 0 missing, check_layout 0 FAIL, slashcheck 0
+
+## G1_Make_the_same_amount
+- [wording-sped-ell] We Do 4 "True or false? Explain." -> "Circle True or False. Explain why."
+- [tools] exit 1 and exit 2 had no tools -> coins 50, 10, 10 and 25, 25, 10, 10; sets A (25, 25) and C (10 x 4, 5)
+- [support] support cards on 19 problems + 4 warm4_guides; tools preloaded (coins / notes with each problem's own set, equal-parts bar models for swaps, part-whole and number line for the missing coin)
+- [layout-fill] Extra Practice QR 50 / QR 10 notes and exit 2 coin sets print small in their cells -> not fixed: helper C() sizes (g1_count_money_pence), not a FAIL
+- [other] lesson title reads "Make the same amount (riyals and dirhams)" (slug keeps the old US title) -> left as is
+- audit 0 missing, check_layout 0 FAIL, slashcheck 0
+
+## G1_Measure_in_centimetres
+- [tools] ruler tools for objects that do not start at 0 were loaded with the LENGTH as the end mark (straw 2 to 9 instead of 2 to 11; Kim's crayon 1 to 5 instead of 1 to 6; stick 3 to 7 instead of 3 to 10; exit line 2 to 6 instead of 2 to 8) -> end marks fixed; exit 2 also gets the number line with the 2 to 8 jump
+- [practice-level] warm-up box 4: 42 − 7 -> 15 − 7 (within 20); warm tier2 help updated
+- [wording-sped-ell] Check B "Is the arrow the length or the height?" -> "... Circle."
+- [teacher-notes] notes were built with lessons._gd directly (fields lost) -> def-local _gd wrapper keeps the fields so the support card can be added (def-only)
+- [support] support cards on 20 problems + 4 warm4_guides; tools preloaded (ruler with each object's start and end, cm cubes, number line jumps for not-at-0 items)
+- audit 0 missing, check_layout 0 FAIL, slashcheck 0
+
+## G1_Measure_in_litres
+- [practice-level] warm-up box 4: 68 − 35 (column) -> 16 − 5 (within 20); strand, Rotate and tier2 updated
+- [repeat] exit 1 (bucket at 8 L, lines in 2s) repeated I Do 2 -> 4 L (lines in 2s); notes, tools and guide exit line updated
+- [layout-fill] exit 1 bucket printed tiny in a full-width exit row -> both exit problems half width; bucket now fills its cell
+- [picture-mismatch] You Do ★★ "Each bucket holds 10 L" but the picture shows bottles -> "Each bottle holds 10 L"; steps updated
+- [wording-sped-ell] You Do ★★★ "Circle True or False. Explain." -> "Explain why."
+- [tools] We Do 3, You Do 3, You Do 6, You Do 8 and exit 2 had no tools -> jug (big/small containers, 1 L), equal-groups bar of 3 x 10 L, jug 6 L in 2s
+- [support] support cards on 20 problems + 4 warm4_guides; tools preloaded (jug with each value, max and line step; number lines in the scale's step; bar models for totals)
+- [layout-fill] You Do ★★★ Kim's bucket prints small in its Extra cell -> not fixed (not a FAIL)
+- audit 0 missing, check_layout 0 FAIL, slashcheck 0
+
+## G1_Measure_in_millilitres
+- [practice-level] warm-up box 4: 54 + 32 (column) -> 40 + 30 (add tens, K level)
+- [other] warm-up box 2 "Circle the glass with more water" (volume: the lesson's own measure, and the Check does full/not full) -> place value "5 tens and 2 ones = [ ]" (52); Rotate strands and tier2 line updated
+- [repeat] exit 1 (70 mL) repeated We Do 3 (draw 70 mL) -> 20 mL; exit 2 (45 mL) repeated I Do 2 -> 85 mL (lines worth 5); notes, tools and guide exit lines updated
+- [tools] Check B / C and We Do 4 number lines had no step, marks or jumps -> 10s with the 30 to 40 jump, 40 to 45 jump, 5s jumps to 15; exit tools added (jug 20 mL; 85 mL in 5s)
+- [support] support cards on 20 problems + 4 warm4_guides; tools preloaded (jug with each volume and line step, number lines around each reading)
+- [other] Check prints B (full row) above A and C -> renderer box order (Needs shared fix)
+- audit 0 missing, check_layout 0 FAIL, slashcheck 0

@@ -67,7 +67,7 @@ L = dict(
         dict(prompt="Mo works out 45 − 8. Split 8 to reach the ten.", svg=bridge_line(37, 45, hops=[(45, 40), (40, 37)], ring=40, unit=46),
              work=two_steps(45, 8, 5, 3), a="8 = 5 and 3 · 45 − 5 = 40 · 40 − 3 = 37",
              notes="THINK ALOUD: 'How many to get back to 40? 5.' Split 8 into 5 and 3. '45 − 5 = 40. Stop on the ten. Now 3 more: 40 − 3 = 37.' SAY: 'I subtract 5 to reach the ten, then subtract another 3.'"),
-        dict(prompt="Tiny works out 23 − 7 with base 10. “I do not have enough ones!”", svg=fit(to_chart([(1, 13)], cross=[(0, 7)], ghost={0: 1}, s=13, cs=21), 300),
+        dict(prompt="Tiny works out 23 − 7 with base 10. “I do not have enough ones!” Write the answer.", svg=fit(to_chart([(1, 13)], cross=[(0, 7)], ghost={0: 1}, s=13, cs=21), 300),
              work=eq("23 − 7 = {B}"), a="Exchange 1 ten for 10 ones: 1 ten and 13 ones. 13 − 7 = 6. 23 − 7 = 16",
              notes="SAY: '3 ones. Not enough to take 7. Exchange 1 ten for 10 ones: 1 ten and 13 ones.' Cross out 7: 6 ones left. '1 ten and 6 ones is 16.' ASK: 'Which way do you prefer: base 10 or the number line?'"),
     ],
@@ -95,7 +95,7 @@ L = dict(
              work=eq("31 − 4 = {B}"), a="Exchange: 2 tens and 11 ones. 11 − 4 = 7. 31 − 4 = 27"),
         dict(stars=2, prompt="Complete the subtractions.", work=eqs("14 − 9 = {S} &nbsp; 17 − 8 = {S}", "15 − 7 = {S} &nbsp; 12 − 3 = {S}"), a="5 · 9 · 8 · 9"),
         dict(stars=2, prompt="Complete the subtractions.", work=eqs("31 − 7 = {S} &nbsp; 64 − 9 = {S}", "32 − 8 = {S} &nbsp; 74 − 9 = {S}"), a="24 · 55 · 24 · 65"),
-        dict(stars=3, prompt="Tiny says: “34 − 7 = 33, because 7 − 4 = 3.” Is Tiny correct?", svg=bridge_line(26, 34, ring=30, unit=40, write=True),
+        dict(stars=3, prompt="Tiny says: “34 − 7 = 33, because 7 − 4 = 3.” Is Tiny correct? Circle.", svg=bridge_line(26, 34, ring=30, unit=40, write=True),
              work=yes_no() + eq("34 − 7 = {B}"), a="No. Tiny took 4 from 7. 34 − 4 = 30, 30 − 3 = 27."),
         dict(stars=3, prompt="Use the digit cards to make a subtraction: 2-digit − 1-digit.", svg=digit_row([6, 7, 2]),
              work=eq("{B}{B} − {B} = {B}") + eq("Greatest answer: {B}") + eq("Smallest answer: {B}"),
@@ -104,7 +104,7 @@ L = dict(
     exit=[
         dict(wide=True, prompt="Work out 36 − 8. Show the 2 steps.", svg=bridge_line(27, 37, ring=30, unit=40, write=True),
              work=two_steps(36, 8), a="8 = 6 and 2 · 36 − 6 = 30 · 30 − 2 = 28"),
-        dict(wide=True, prompt="Work out 46 − 9. Use base 10 or a number line. Which did you choose? Why?",
+        dict(wide=True, prompt="Work out 46 − 9. Circle the method you used. Explain why.",
              work=eq("46 − 9 = {B}") + '<p class="frame"><span class="pick">base 10</span> <span class="pick">number line</span></p>' + lines(1),
              a="46 − 9 = 37 (46 − 6 = 40, 40 − 3 = 37)"),
     ],
@@ -217,8 +217,8 @@ L["student_intro"] = "In this lesson we will subtract a 1-digit number from a 2-
 L["warm4"], L["warm"] = _w4([
     W(_calc("9 − 3"), "6", "9 − 3 = ___", "Subtract", "fluency", calc=True),
     W(f'Circle the shape with <b>no</b> corners. <div class="vis">{svg.shapes_row()}</div>', "the circle", "Circle the shape with no corners.", "Shapes", "last term"),
-    W(f'How much money?{coins_svg([25, 5], grade="Grade 1")}<p class="frame">{BOX} dirhams</p>', "30 dirhams", "25 dh + 5 dh = ___ dirhams", "Money", "last month"),
-    W(_calc("26 + 7"), "33", "26 + 7 = ___", "Add", "last week", calc=True),
+    W(f'Count the money.{coins_svg([25, 5], grade="Grade 1")}<p class="frame">{BOX} dirhams</p>', "30 dirhams", "25 dh + 5 dh = ___ dirhams", "Money", "last month"),
+    W(_calc("8 + 7"), "15", "8 + 7 = ___", "Add", "last week", calc=True),
 ])
 # yb29: fewer problems so the sheet keeps 5 pages and Extra Practice 2 (the pattern and missing-number
 # We Do, the second split, the teen set and the digit cards are left out: the same skills are in the problems kept).
@@ -260,3 +260,76 @@ upall(L, {
         dict(intro="In this problem we choose a method.", steps=["46 − 6 = 40.", "40 − 3 = 37.", "Say why you chose it."]),
     ],
 })
+
+
+# ---------------------------------------------------------------- 26 Nov: support cards, warm-up guides
+def S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def S_br(a, b):
+    """support card: a − b across a ten: split b to reach the ten, base 10 and a 2-jump number line."""
+    t = a // 10 * 10
+    p1, p2 = a - t, b - (a - t)
+    r = a - b
+    return S([f"Build {a}: {a // 10} ten rods and {a % 10} cubes.", f"Take away the {p1} cube{'s' if p1 > 1 else ''}: {t} is left.",
+              f"Exchange 1 rod for 10 cubes. Take away {p2} more.", f"Count what is left: {r}."],
+             [f"Draw a part-whole: {b} split into {p1} and {p2}.", f"Draw a number line {r - 1} to {a + 1}. Ring {t}.", f"Jump back {p1} to {t}, then {p2} to {r}."],
+             f"“{b} is {p1} and {p2}. {p1} takes us to the ten, {t}. Then {p2} more: {r}.”",
+             [NL(r - 1, a + 1, [(a, t), (t, r)]), {"k": "partwhole", "whole": b, "parts": [p1, p2]}, {"k": "bundles", "tens": a // 10, "ones": a % 10}])
+
+
+SUPPORT = {
+    "prereq": [S(["Build 40 with 4 rods.", "Exchange 1 rod for 10 cubes.", "Take away 6 cubes: 3 rods and 4 cubes, 34."], ["Draw a number line 30 to 40.", "Jump back 6 from 40."],
+                 "“10 − 6 = 4, so 40 − 6 is 34: one ten fewer and 4 ones.”", [NL(30, 40, [(40, 34)]), {"k": "bundles", "tens": 4, "ones": 0}]),
+               S(["Make a stick of 8 cubes.", "Break off 6.", "Count the rest: 2."], ["Draw a part-whole: 8 on top, 6 in one part.", "Write 2 in the other part."],
+                 "“8 is the whole. 6 and 2 are its parts.”", [{"k": "partwhole", "whole": 8, "parts": [6, "?"]}, {"k": "counters", "n": 8}]),
+               S(["Put 15 counters on 2 ten frames.", "Take away the 5 on the second frame.", "1 full frame is left: 10."], ["Draw 1 stick and 5 dots.", "Cross out the 5 dots."],
+                 "“Taking away the ones lands on the ten.”", [{"k": "tenframe", "count": 10, "frames": 2, "count2": 5}])],
+    "ido": [S_br(45, 8),
+            S(["Build 23: 2 rods and 3 cubes.", "Try to take 7 cubes: only 3.", "Exchange 1 rod for 10 cubes: 1 rod and 13 cubes.", "Take away 7: 1 rod and 6 cubes, 16."],
+              ["Draw a T | O chart with 2 sticks and 3 dots.", "Cross out 1 stick. Draw 10 more dots.", "Cross out 7 dots. Count: 16."],
+              "“Exchanging does not change the number: 1 ten and 13 ones is still 23.”", [PV(23), {"k": "bundles", "tens": 2, "ones": 3}, NL(15, 24, [(23, 20), (20, 16)])])],
+    "wedo": [S_br(43, 7),
+             S(["Put a counter on 32 on a number track.", "Move back 2: 30.", "Move back 3 more: 29, 28, 27."], ["Draw a number line 26 to 32.", "Jump back 2 to 30, then 3 to 27."],
+               "“After 30, going back, comes 29: we cross into the 20s.”", [NL(26, 32, [(32, 30), (30, 27)]), {"k": "numbertrack", "from": 32, "to": 26}])],
+    "youdo": [S(["Put a counter on 22 on a number track.", "Move back 2: 20.", "Move back 5 more: 15."], ["Draw a number line 14 to 22.", "Jump back 2 to 20, then 5 to 15."],
+                "“After 20, going back, comes 19.”", [NL(14, 22, [(22, 20), (20, 15)]), {"k": "numbertrack", "from": 22, "to": 14}]),
+              S_br(12, 9),
+              S(["Build 31: 3 rods and 1 cube.", "Only 1 cube: exchange 1 rod for 10 cubes.", "2 rods and 11 cubes. Take away 4: 2 rods and 7 cubes, 27."],
+                ["Draw 3 sticks and 1 dot.", "Cross out 1 stick, draw 10 dots.", "Cross out 4 dots. Count: 27."], "“Not enough ones, so we exchange a ten.”",
+                [PV(31), {"k": "bundles", "tens": 3, "ones": 1}, NL(26, 32, [(31, 30), (30, 27)])]),
+              S_br(31, 7),
+              S(["Build 34. Take away 4 cubes: 30.", "Exchange a rod. Take away 3 more: 27.", "Tiny took 4 from 7: that is not 34 − 7."], ["Draw a number line 25 to 35.", "Jump back 4 to 30, then 3 to 27."],
+                "“We take 7 away from 34. Count back 7: we land on 27, not 33.”", [NL(25, 35, [(34, 30), (30, 27)]), {"k": "partwhole", "whole": 7, "parts": [4, 3]}])],
+    "exit": [S_br(36, 8), S_br(46, 9)],
+}
+for _sec, _lst in SUPPORT.items():
+    assert len(_lst) == len(L[_sec]), (_sec, len(_lst), len(L[_sec]))
+    for _p, _s in zip(L[_sec], _lst):
+        _p["guide"] = _p["guide"] + _gd(support=_s)
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we subtract 3 from 9.", steps=["Start at 9.", "Count back 3: 8, 7, 6.", "Write 6."], point="Take away 3 from 9 leaves 6: 6 and 3 make 9.",
+        ell="Frame: “9 take away 3 is ___.”", tier2="9 counters: take 3 away.", watch="Writing 12. Response: “Take away makes it smaller.”",
+        tools=[{"k": "tenframe", "count": 9}, {"k": "numberline", "from": 0, "to": 10, "jumps": [[9, 6, "−3"]]}],
+        support=S(["Put 9 counters on a ten frame.", "Take 3 away.", "Count what is left: 6."], ["Draw 9 dots.", "Cross out 3.", "Count the rest."], "“9 take away 3 leaves 6.”",
+                  [{"k": "tenframe", "count": 9}, {"k": "partwhole", "whole": 9, "parts": [3, "?"]}])),
+    _gd(intro="In this box we find the shape with no corners.", steps=["Look at each shape.", "Run a finger round it.", "Circle the circle."],
+        point="A corner is where 2 straight sides meet. A circle has a curved edge and no corners.", ell="Frame: “The circle has no corners.”",
+        tier2="Hold real shape tiles.", watch="Circling a shape with corners. Response: “Feel for a corner.”", tools=[{"k": "shapes2d", "shapes": ["circle", "square", "triangle"], "show": ["vertices"]}],
+        support=S(["Hold a circle, a square and a triangle tile.", "Feel each edge for a corner.", "The circle has none."], ["Draw a dot on every corner of each shape.", "The circle has no dots."],
+                  "“A curve has no corners.”", [{"k": "shapes2d", "shapes": ["circle", "square", "triangle"], "show": ["vertices"]}])),
+    _gd(intro="In this box we count the money.", steps=["Start with the 25 dh coin.", "Add 5: 30.", "Write 30 dirhams."], point="We count the value of each coin, not the number of coins: 25 and 5 is 30.",
+        ell="Frame: “There are ___ dirhams.”", tier2="Count real 25 dh and 5 dh coins.", watch="Writing 2 (the coins). Response: “What is each coin worth?”",
+        tools=[{"k": "coins", "coins": [25, 5]}],
+        support=S(["Lay a 25 dh coin and a 5 dh coin.", "Start at 25. Count on 5: 26 ... 30."], ["Draw a number line 20 to 30.", "Jump 5 from 25."], "“25 and 5 more is 30 dirhams.”",
+                  [{"k": "coins", "coins": [25, 5]}, {"k": "numberline", "from": 20, "to": 30, "jumps": [[25, 30, "+5"]]}])),
+    _gd(intro="In this box we add 8 and 7.", steps=["8 needs 2 to make 10.", "7 is 2 and 5.", "10 and 5 is 15.", "Write 15."], point="Make 10 first: 8 + 2 = 10, then 5 more is 15.",
+        ell="Frame: “8 and 7 is ___.”", tier2="2 ten frames: 8, then add 7, filling the first frame.", watch="Writing 14. Response: “Count the second frame.”",
+        tools=[{"k": "tenframe", "count": 10, "frames": 2, "count2": 5}, {"k": "numberline", "from": 5, "to": 20, "jumps": [[8, 10, "+2"], [10, 15, "+5"]]}],
+        support=S(["Put 8 counters on a ten frame.", "Add 7: 2 fill the frame, 5 go on the next.", "10 and 5 is 15."], ["Draw a number line 5 to 20.", "Jump 2 to 10, then 5 to 15."],
+                  "“Make 10 first, then add the rest.”", [{"k": "tenframe", "count": 10, "frames": 2, "count2": 5}, {"k": "partwhole", "whole": 7, "parts": [2, 5]}])),
+]

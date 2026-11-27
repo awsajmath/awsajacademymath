@@ -7,6 +7,7 @@ practised: multiple choice, True / False with "Explain", multi-step problems wit
 Year build yb71."""
 from defs._yb71 import N, attach, finish_warm, guide, gd, fr, frs, TF, wq, Wm, calc, mc, choices, pct_table, cuboid
 from defs._yb54 import rect_lab
+from lessons import lines
 
 GRID = {"k": "grid"}
 DT = {"k": "datatable"}
@@ -15,9 +16,9 @@ BED = rect_lab(6, 4, "m")
 
 WARM4 = [
     calc("25 × 4 =", "100", "Multiplication facts", "fluency"),
-    calc("1/2 of 60 =", "30", "Pie charts with fractions", "last week"),
+    calc("1/4 of 60 =", "15", "Fractions of an amount", "last year"),
     Wm(wq("Find the volume. Each cube is 1 cm³.", cuboid(3, 2, 2, s=30)) + fr("{B} cm³"), "12 cm³", "Find the volume of a 3 by 2 by 2 cuboid.", "Volume", "last month"),
-    calc("4.2 × 3 =", "12.6", "Multiply decimals", "last term"),
+    calc("5,000 − 2,346 =", "2,654", "Subtract", "last term"),
 ]
 
 L = dict(
@@ -50,7 +51,7 @@ L = dict(
     wedo=[
         dict(wide=True, prompt="24 students chose a sport. What fraction chose football?", svg=SURVEY, work=fr("{B}"), a="1/2 (12 out of 24 is a half)"),
         dict(wide=True, prompt="What fraction chose basketball?", svg=SURVEY, work=fr("{B}"), a="1/4 (6 out of 24 is a quarter)"),
-        dict(prompt="Tiny says: “Most students chose swimming.” Circle True or False. Explain.", work=TF, a="False. Football has the most: 12 students."),
+        dict(prompt="Tiny says: “Most students chose swimming.” Circle True or False. Explain.", work=TF + lines(1), a="False. Football has the most: 12 students."),
         dict(prompt="Which graph best shows parts of a whole? Circle.", work=mc(["pie chart", "line graph", "table"]), a="a) pie chart"),
     ],
     youdo=[
@@ -80,7 +81,7 @@ L["guide"] = guide(
     dnm="Every answer goes back to the question (enough money? how many packets?). Write the units: QR, m, m², cm³. Explain the choice.",
     model="A project card for each investigation: the question, a table of data, the steps on squared paper, and a sentence answer.",
     avoid="Calculating without a plan. Leaving out the units. One right answer where many work (box designs).",
-    strands=["multiplication facts (fluency)", "pie charts with fractions (last week)", "volume (last month)", "multiply decimals (last term)"],
+    strands=["multiplication facts (fluency)", "fractions of an amount (last year)", "volume (last month)", "subtract (last term)"],
     checks=["4 × QR 2.50 = QR 10.", "Area of 5 m by 3 m = 15 m².", "6 out of 24 = 1/4."],
     gate="if students cannot multiply money (4 × QR 2.50), stop: use play money notes and coins, then write it as 4 × 2 and 4 × 0.50.",
     vocab=[("investigate", "ask a question and find out the answer"), ("data", "the facts and numbers we collect"), ("budget", "the money we can spend")],
@@ -99,7 +100,7 @@ L["guide"] = guide(
     stems="“Our question is ___.” “I found that ___ because ___.” “There is enough money because ___.”",
     support="Play QR notes and coins, squared paper, cubes, a data table, a multiplication chart.",
 )
-finish_warm(L, WARM4, "Give a multiplication chart for box 1, a bar of 2 parts for box 2, cubes for box 3 and a place value header for box 4.")
+finish_warm(L, WARM4, "Give a multiplication chart for box 1, a bar of 4 parts for box 2, cubes for box 3 and place value counters for box 4.")
 L["learn_guide"] = gd(intro="In this part we learn 3 words: investigate, data and budget.",
                       point="The table is our data: 24 students in all, 12 chose football. 12 is half of 24, so 1/2 chose football. Data helps us answer the question.",
                       ell="Point to the table: “data”. Hold up QR 200 in play money: “budget”. Echo: “I found that ___.”",
@@ -169,3 +170,100 @@ attach(L, {
           "Writing 1/5. Note it.", reveals="Fraction of a total."),
     ],
 })
+
+
+# ---- 26 Nov additions: support card on every problem, warm-up guides, tools pre-loaded with each problem's numbers ----
+from lessons import _gd as _gdl
+
+
+def SC(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _support(L, cards, warm):
+    for sec, lst in cards.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, s in zip(L[sec], lst):
+            g = p.get("guide", "")
+            kw = getattr(g, "kw", None)
+            if kw is not None:
+                kw = dict(kw, support=s); kw.setdefault("tools", s["tools"])
+                g2 = type(g)(_gdl(**kw)); g2.kw = kw; p["guide"] = g2
+            else:
+                p["guide"] = ("" if "gtools" in g else _gdl(tools=s["tools"])) + g + _gdl(support=s)
+    assert len(warm) == 4
+    L["warm4_guides"] = [_gdl(**w) for w in warm]
+    for w, g in zip(L["warm4"], L["warm4_guides"]): w["guide"] = g
+
+SPORT = {"k": "datatable", "cols": ["Sport", "Students"], "data": [["Football", 12], ["Basketball", 6], ["Swimming", 4], ["Tennis", 2]]}
+def _pct(part, whole, frac, pc):
+    return SC([f"Take {whole} counters. Put {part} in a red group.", f"Share the {whole} into equal groups of {part}: {whole // part} groups, so {part} is {frac} of {whole}.", f"{frac} of 100 squares is {pc} squares: {pc}%."],
+              [f"Bar of {whole} split into {whole // part} equal parts; shade 1 part ({part}).", f"Under it a bar of 100% split the same way: 1 part is {pc}%."],
+              f"“Percent means out of 100. {part} out of {whole} is the same part as {pc} out of 100.”",
+              [{"k": "barmodel", "mode": "share", "total": whole, "groups": whole // part, "each": part}, {"k": "decimalgrid", "shaded": pc}])
+def _area(l, w):
+    return SC([f"Lay {l} by {w} square tiles (each 1 m² on paper) to make the bed.", f"Count the rows: {w} rows of {l} = {l * w}."], [f"Draw a {l} by {w} array on squared paper.", f"{w} × {l} = {l * w} m²."],
+              "“Area counts the squares inside.”", [{"k": "array", "rows": w, "cols": l, "showTotal": True}, {"k": "grid", "cols": l + 2, "rows": w + 2}])
+_support(L, {
+    "prereq": [SC(["Play money: 4 lots of QR 2 notes and 50 dirham coins.", "Notes: 4 × 2 = QR 8. Coins: 4 × 50 dirhams = QR 2. Total QR 10."], ["Bar model: 4 equal parts of QR 2.50.", "Whole: QR 10."],
+                  "“Multiply the riyals, then the dirhams. 100 dirhams make QR 1.”", [{"k": "coins", "bills": [1, 1, 1, 1, 1, 1, 1, 1], "coins": [50, 50, 50, 50], "total": True}]),
+               _area(5, 3),
+               SC(["Take 24 counters. Make groups of 6: 4 groups.", "6 is 1 of the 4 equal groups: 1 quarter."], ["Bar of 24 in 4 equal parts of 6. Shade 1 part."], "“6 is one of 4 equal parts of 24.”",
+                  [{"k": "barmodel", "mode": "share", "total": 24, "groups": 4, "each": 6}, {"k": "fractionbar", "den": 4, "shaded": 1}])],
+    "ido": [SC(["Play money: 1 juice is QR 2.50. 24 juices: 24 notes of QR 2 and 24 coins of 50 dirhams.", "24 × QR 2 = 48. 24 × 50 dirhams = QR 12. Total QR 60."],
+               ["Area model: 24 by 2 and 24 by 0.50.", "48 + 12 = 60."], "“Each student gets 1 juice, so it is 24 lots of QR 2.50.”",
+               [{"k": "column", "op": "x", "a": "24", "b": "2.50"}, {"k": "barmodel", "mode": "equal", "groups": 24, "each": 2.5, "total": "?", "unit": "QR"}]),
+            SC(["Play money: QR 200. Take QR 60 for the juice: QR 140 left.", "Make piles of QR 35 from QR 140: 4 piles."], ["Bar: 200 = 60 + 140.", "Bar of 140 cut into parts of 35: 4 parts."],
+               "“First the money left, then how many pizzas fit.”", [{"k": "barmodel", "mode": "partwhole", "whole": 200, "parts": [60, "?"], "unit": "QR"}, {"k": "barmodel", "mode": "group", "total": 140, "each": 35, "groups": "?"}]),
+            SC(["Take 24 cubes.", "Build a cuboid 2 long, 3 wide, 4 tall. Then try 1 by 4 by 6."], ["Draw each box with its layers: 2 × 3 = 6 in a layer, 4 layers = 24."],
+               "“Volume is length × width × height. Many boxes hold 24 cubes.”", [{"k": "volume", "l": 2, "w": 3, "h": 4, "layers": True}, {"k": "volume", "l": 1, "w": 4, "h": 6}])],
+    "wedo": [_pct(12, 24, "1 half", 50), _pct(6, 24, "1 quarter", 25),
+             SC(["Make cube towers: 12, 6, 4 and 2 for the 4 sports.", "The tallest tower is football."], ["Draw a bar graph of the table.", "The tallest bar shows the most."],
+                "“Most means the greatest number.”", [{"k": "barchart", "cats": ["Football", "Basketball", "Swimming", "Tennis"], "vals": [12, 6, 4, 2]}, SPORT]),
+             SC(["Cut a paper circle into 4 parts for the 4 sports.", "The whole circle is all 24 students."], ["Sketch a pie chart and a line graph side by side.", "The pie chart shows parts of 1 whole."],
+                "“A pie chart is one whole cut into parts.”", [{"k": "barchart", "cats": ["Football", "Basketball", "Swimming", "Tennis"], "vals": [12, 6, 4, 2]}])],
+    "youdo": [_area(6, 4),
+              SC(["Walk around a 6 by 4 rectangle of tiles, counting each edge.", "6 + 4 + 6 + 4 = 20."], ["Draw the bed. Write each side length.", "Add the 4 sides: 20 m."],
+                 "“Perimeter is the distance around the edge.”", [{"k": "grid", "cols": 8, "rows": 6}]),
+              SC(["20 meters of fence: 20 lots of QR 15.", "Play money: 20 × QR 10 = 200 and 20 × QR 5 = 100."], ["Area model: 20 by 10 and 20 by 5.", "200 + 100 = 300."],
+                 "“Each meter costs QR 15, so 20 meters cost 20 times as much.”", [{"k": "column", "op": "x", "a": 20, "b": 15}, {"k": "barmodel", "mode": "equal", "groups": 20, "each": 15, "total": "?", "unit": "QR"}]),
+              SC(["Take 24 squares (24 m²).", "Cover them with packets: each packet covers 3 squares. Count the packets: 8."], ["Bar of 24 cut into parts of 3.", "8 parts."],
+                 "“How many 3s fit in 24?”", [{"k": "barmodel", "mode": "group", "total": 24, "each": 3, "groups": "?"}]),
+              SC(["Play money: 8 lots of QR 4.50.", "8 × QR 4 = 32. 8 × 50 dirhams = QR 4. Total QR 36."], ["Bar of 8 equal parts of QR 4.50.", "32 + 4 = 36."],
+                 "“Multiply the riyals, then the dirhams.”", [{"k": "column", "op": "x", "a": "4.50", "b": 8}]),
+              SC(["Play money: QR 350.", "Pay QR 300 and QR 36. Count what is left: QR 14."], ["Bar: 350 = 300 + 36 + ?.", "? = 14."], "“Add the costs, then compare with the money we have.”",
+                 [{"k": "barmodel", "mode": "partwhole", "whole": 350, "parts": [300, 36, "?"], "unit": "QR"}]),
+              SC(["Build cube towers: 2, 5, 9 cubes.", "Each new tower adds 1 more cube than last time: +3, +4, +5, +6."], ["Table: week 1 to 5, heights 2, 5, 9, 14, 20.", "Write the jumps under the table."],
+                 "“The jump grows by 1 each week.”", [{"k": "datatable", "cols": ["Week", "Height (cm)"], "data": [[1, 2], [2, 5], [3, 9], [4, "?"], [5, "?"]], "answers": [14, 20]}]),
+              SC(["Take 24 square tiles.", "Make every rectangle: 1 × 24, 2 × 12, 3 × 8, 4 × 6.", "Count around each one: 50, 28, 22, 20."],
+                 ["Draw the 4 rectangles on squared paper.", "Table of side lengths and perimeters."], "“Same area, different fences. The squarest shape needs the least fence.”",
+                 [{"k": "array", "rows": 4, "cols": 6, "showTotal": True}, {"k": "grid", "cols": 26, "rows": 14}])],
+    "exit": [SC(["Build a cuboid with cubes: 3 long, 2 wide = 6 in a layer.", "Stack 5 layers: 30."], ["Draw the layers: 6, 12, 18, 24, 30."], "“Volume counts the cubes.”",
+                [{"k": "volume", "l": 3, "w": 2, "h": 5, "layers": True}]), _pct(5, 20, "1 quarter", 25)],
+}, [
+    dict(intro="In this box we multiply 25 by 4.", point="4 quarters of 100: 25 + 25 + 25 + 25 = 100.", steps=["25 + 25 = 50.", "50 + 50 = 100."],
+         ell="Frame: “25 times 4 is ___.”", tier2="4 coins of 25 dirhams.", watch="Writing 90 or 80. Response: “Double 25, then double 50.”",
+         tools=[{"k": "coins", "coins": [25, 25, 25, 25], "total": True}],
+         support=SC(["Take 4 coins of 25 dirhams.", "Together they make 100 dirhams = QR 1."], ["Bar of 100 in 4 equal parts of 25."], "“4 twenty-fives make 100.”",
+                    [{"k": "coins", "coins": [25, 25, 25, 25], "total": True}, {"k": "barmodel", "mode": "equal", "groups": 4, "each": 25, "total": "?"}])),
+    dict(intro="In this box we find a quarter of 60.", point="A quarter is 1 of 4 equal parts: 60 ÷ 4 = 15.", steps=["Split 60 into 4 equal parts.", "1 part is 15."],
+         ell="Frame: “A quarter of 60 is ___.”", tier2="60 counters in 4 cups.", watch="Writing 240 or 56. Response: “4 equal parts: share.”",
+         tools=[{"k": "barmodel", "mode": "share", "total": 60, "groups": 4, "each": "?"}],
+         support=SC(["Share 60 counters (6 tens) into 4 cups.", "Each cup: 15."], ["Bar of 60 in 4 equal parts.", "1 part: 15."], "“A quarter means 4 equal parts. We take 1.”",
+                    [{"k": "barmodel", "mode": "share", "total": 60, "groups": 4, "each": "?"}])),
+    dict(intro="In this box we find the volume.", point="One layer has 3 × 2 = 6 cubes; 2 layers: 12 cm³.", steps=["Count one layer: 6.", "2 layers: 12."],
+         ell="Frame: “The volume is ___ cm³.”", tier2="Build it with cubes.", watch="Counting only the faces you see. Response: “Count the hidden cubes too.”",
+         tools=[{"k": "volume", "l": 3, "w": 2, "h": 2, "layers": True}],
+         support=SC(["Build a 3 by 2 layer of cubes: 6.", "Add a second layer: 12."], ["Draw the 2 layers apart: 6 + 6 = 12."], "“Volume counts every cube, the hidden ones too.”",
+                    [{"k": "volume", "l": 3, "w": 2, "h": 2, "layers": True}])),
+    dict(intro="In this box we subtract from 5,000.", point="5,000 has no ones, tens or hundreds: regroup 1 thousand into 10 hundreds, 1 hundred into 10 tens, 1 ten into 10 ones.",
+         steps=["Regroup: 5,000 = 4 thousands, 9 hundreds, 9 tens, 10 ones.", "Ones: 10 − 6 = 4. Tens: 9 − 4 = 5.", "Hundreds: 9 − 3 = 6. Thousands: 4 − 2 = 2."],
+         ell="Frame: “5,000 minus 2,346 is ___.”", tier2="Place value counters; or count on from 2,346.", watch="Writing 3,346 (took the smaller digit away). Response: “Can we take 6 from 0? Regroup.”",
+         tools=[{"k": "column", "op": "-", "a": "5,000", "b": "2,346"}],
+         support=SC(["Show 5,000 with 5 thousand counters.", "Swap 1 thousand for 10 hundreds, 1 hundred for 10 tens, 1 ten for 10 ones.", "Take away 2,346: 2,654 left."],
+                    ["Number line: count on from 2,346 to 2,400 (+54), to 3,000 (+600), to 5,000 (+2,000).", "54 + 600 + 2,000 = 2,654."], "“Regrouping changes how 5,000 looks, not how much it is.”",
+                    [{"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": "5,000"}, {"k": "numberline", "from": 2300, "to": 5000, "step": 100, "labels": "ends", "open": True,
+                     "jumps": [[2346, 2400, "+54"], [2400, 3000, "+600"], [3000, 5000, "+2,000"]]}])),
+])

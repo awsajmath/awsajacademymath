@@ -28,3 +28,30 @@
 - [layout-fill] Extra Practice clocks for You Do 6 and 8 (circle all / same or different) print small under 3 stacked choices -> not fixed: making them half-width pushed You Do 6 to slides only; reverted (renderer sizing)
 - [support] support cards on 20 problems + 4 warm4_guides; tools preloaded (clock times, number line 0 to 60 in 5s with the jumps, turns half, bundles)
 - answers recomputed: correct; clocks match the times (hour hands past the hour; Tiny's wrong clock shows the minute hand on 10). No CCSS gaps listed. slashcheck TOTAL 0. Audit 0, check_layout 0 FAIL (5 + 2 Extra).
+
+## G1_Tell_time_to_the_hour
+- [repeat] warm4 box 2 read half past 4 and box 4 drew half past 4 (same time twice) -> box 2 now half past 7
+- [wording-sped-ell] warm4 box 4 "Show 4:30." (digital notation; slide says half past 4) -> "Show half past 4."
+- [tools] prereq C number line 0 to 20 with no step or jumps -> step 5, jumps back 20, 15, 10, 5; exits had no tools -> clock 7:50 / 4:45 + count-back number line
+- [support] support cards on 21 problems + 4 warm4_guides; tools preloaded (clock times, number line 0 to 60 counting back in 5s from 60 to the minute hand, ten frame 10, part-whole 10)
+- answers recomputed: correct (20 past 2, 9, 5; 20 to 7, 10 to 5, quarter to 3; 25 to 9, 5 to 11, quarter to 2, False 20 to 6; 10 to 4, quarter to 12, 7 o'clock, 20 to 10, 25 to 3, 10 to 6, B and C, 25; 10 to 8, quarter to 5). Practice level: 10 − 4 (K). No CCSS gaps listed. slashcheck TOTAL 0. Audit 0, check_layout 0 FAIL (5 + 2 Extra).
+
+## G1_Temperature
+- [repeat] exit 1 read the arrow at 14 °C on the 0 to 20 thermometer (marks of 2) = I Do 1 -> arrow at 12 °C; note, watch line, guide exits line updated
+- [tools] I Do 3, We Do 3, You Do 5, 6, 8 and both exits had no tools -> number lines with the thermometer's marks and the reading marked / jumps +5, −3 (the fixed-list "thermometer" key has no player tool, so a number line with the same scale stands in)
+- [layout-fill] horizontal thermometers in half-width cells print short (11 to 13 space WARNs) -> not fixed: a shorter tube (w=260) only crowded the labels; reverted. Needs renderer/helper sizing (see Needs shared fix)
+- [support] support cards on 20 problems + 4 warm4_guides; tools preloaded (thermometer number lines, compare 24/18, bar model Doha 32 / London 14, ten frames, equal groups 14 into 2, coins 10 5 5)
+- answers recomputed: correct (40, 6, 25; 2/14, 35, 30; 70, False 38, B, 17; 9, 40, 60, 2/16, 45, 9, 18, True; 2/12, 14). Practice level: 8 + 6, half of 14, 10 + 5 + 5 dh, count in 2s (K). No CCSS gaps listed. slashcheck TOTAL 0. Audit 0, check_layout 0 FAIL (5 + 2 Extra).
+
+## G1_The_5_and_10_times_tables
+- [repeat] You Do 8 true/false "6 × 5 = 3 × 10" repeated I Do 1 (6 × 5 and 3 × 10) -> "10 × 5 = 5 × 10" (True); steps updated
+- [support] support cards on 21 problems + 4 warm4_guides; tools preloaded (arrays 6×5 / 3×10 etc., equal groups, number lines in 5s and 10s with jumps, 100 square multiples, coins 10 dh ×4 and 5 5 5 10 10, compare 30/60 and 46/64)
+- answers recomputed: correct (40, 15, 40; 30/30, tracks; 35 5s only / 80 both / 65 5s only, 20/20, <, 6; 40/40 dh, 25/50, 20 40 60, 25 30 45 50, 1/10, b) 40, 35 dh, T T F; 35/70, 8). Practice level: 6 + 4, 3 coins of 5 dh, 46 vs 64, 4 × 5 (K: small equal groups of 5). No CCSS gaps listed. slashcheck TOTAL 0. Audit 0, check_layout 0 FAIL (5 + 2 Extra).
+
+## G1_The_5_times_table
+- [repeat] exit 1 "8 × 5 = ___" repeated We Do 4 (40 = 5 × 8) and "___ × 5 = 25" repeated exit 2 (5 coins, 5 × 5) -> "10 × 5 = 50", "3 × 5 = 15"; note, tools, guide exit line updated
+- [wording-sped-ell] You Do 7 "He pays with 50 dh" (guessed pronoun for Jack) -> "Jack pays with 50 dh"; watch line too
+- [layout-overflow] You Do 6 "6 × 5 ? 4 × 5 + 2 × 5" wrapped inside "2 × 5" in a half cell -> wide=True (one line)
+- [support] support cards on 21 problems + 4 warm4_guides; tools preloaded (equal groups of 5 with totals, 5s number lines with the jumps, fingers 5, coins 5 dh ×4/5/6, arrays, compare 35/40, bar model 50 = 20 + ?)
+- [other] the planner keeps We Do 4 (missing numbers 9 × 5, 5 × 8) on slides only (sheet 5/5 + Extra 2/2 full) -> not fixed: caps reached
+- answers recomputed: correct (20, 10, 15; 15, 35; 30, 20, <, 45/8; 10, 20, 20 25, 55/7/0/2, c), =, 30 dh, No 35; 50/3, 25). Practice level: 8 + 2, 2 coins of 10 dh, 75 vs 57, 2 × 3 array (K). No CCSS gaps listed. slashcheck TOTAL 0. Audit 0, check_layout 0 FAIL (5 + 2 Extra).

@@ -22,3 +22,35 @@
 - [tools] generic tools (number line 10 to 30, hundred square 1 to 100, line 78 to 85 with no jumps) -> each problem's own jumps / numbers
 - [support] support cards on 17 problems + 4 warm4_guides; tools preloaded
 - practice level OK (6 + 4, 15 dh, 52, 40 + 30). CCSS column + "10 + ___" formats already present. Answers recomputed: correct. slashcheck 0.
+
+## G1_Add_and_subtract_10s
+- [practice-level] warm4 box 4: 38 + 5 (2-digit across 10, G1) -> 15 − 6 (= 9, subtract within 20); Rotate line updated
+- [unanswerable] youdo Kim: "Kim has [ ]" box first (answer 40, reads as the result) -> "40 + 30 = [ ]", "Kim has [ ] marbles." (70 · 70)
+- [wording-sped-ell] check B "What number?", wedo "Work out both. Why are the answers the same?", "What is 50 more than 23?", "How many now?", exit "True or false?" -> Write / Find / Explain / Circle True or False
+- [tools] exit problems had no tools; Kim, Alex, shapes had generic bundles -> pre-loaded (bundles, number-line jumps, bar model)
+- [support] support cards on 15 problems + 4 warm4_guides; tools preloaded
+- answers recomputed: correct. CCSS column subtraction of tens present (wedo + youdo). slashcheck 0.
+
+## G1_Add_and_subtract_1s
+- [picture-mismatch] wedo "Start at 19. Count back 13" and youdo "Start at 5. Count on 7": the hops were drawn to the end number (gave the answer away) -> plain 0 to 20 line, students draw the hops
+- [layout-overflow] those 0 to 20 lines: labels 10 to 20 ran together ("1011121314") -> font 24 -> 19, labels now separate
+- [wording-sped-ell] check A "What number is shown?" -> "Write the number."; youdo "Which is the same as 64 + 3? Circle." -> "Circle the answer to 64 + 3."
+- [tools] tools loaded the ANSWER (bundles 69 for 65 + 4, 45 for 42 + 3, 55 for 57 − 2, 67 for 64 + 3, 24 for 23 + 1) and exits had none -> each problem's start numbers, hops, columns
+- [support] support cards on 20 problems + 4 warm4_guides; tools preloaded
+- practice level OK (6 + 3, 9 − 4). CCSS count on/back, column, MC, T/F present. Answers recomputed: correct. slashcheck 0.
+
+## G1_Add_by_making_10
+- [wording-sped-ell] 5 prompts began with a bare sum ("8 + 5. Fill the ten frame first.") -> "Find 8 + 5. ..."; "Fill in the blank." x3 -> "Complete the sentence."; story "How many cars are there now?" -> "Find how many ..."; "Which is easier to add ...? Explain." -> "Find 9 + 6 and 10 + 5. Explain which is easier."
+- [layout-fill] ido[1] number line 9 to 13 tiny (w 300) -> w 520
+- [tools] exits had no tools; wedo T/F, circle-all, story had one frame only -> all their numbers pre-loaded
+- [support] support cards on 18 problems + 4 warm4_guides; tools preloaded
+- practice level OK (5 + 5, 7 + _ = 10, 9 − 4). CCSS "is the same as 10 + ___", column, MC, T/F present. Answers recomputed: correct. slashcheck 0.
+- [layout-fill] page 5 has an empty top half above the exit ticket (renderer page break, WARN only) -> not fixed: renderer placement
+
+## G1_Add_equal_groups
+- [practice-level] warm4 box 3: "10 more than 45" (G1 place value skill) -> "1 more than 45" (= 46); Rotate line updated
+- [wording-sped-ell] check A/B, wedo "How many fingers?", "How many dirhams?", "True or false?", youdo Kim "How many ... could Kim have?", "Is 2 + 2 + 2 + 3 equal groups?" -> Count / Circle the answer / Find / Circle True or False / Circle Yes or No (sheet + slides)
+- [layout-fill] check C count-in-2s track tiny (48 x 40) -> 70 x 58; wedo towers of 5 tiny (s 20) -> s 32
+- [tools] exits had no tools -> equal groups 3 x 6, 3 x 5; circle-all now loads each grouping
+- [support] support cards on 19 problems + 4 warm4_guides; tools preloaded
+- answers recomputed: correct. No CCSS gaps listed. slashcheck 0.

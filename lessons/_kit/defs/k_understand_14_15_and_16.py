@@ -161,3 +161,69 @@ attach(L, {
           "Read aloud.", "Writing 15. Note it.", reveals="Teen = 10 + ones."),
     ],
 })
+
+
+# ---------- QA qw1 (27 Nov): visual / concrete support cards, warm-up teacher notes ----------
+from lessons import _gd as _lgd
+
+
+def _set(p, **upd):
+    kw = dict(getattr(p.get("guide"), "kw", None) or {})
+    assert kw, p.get("prompt") or p.get("q")
+    kw.update(upd); p["guide"] = gd(**kw)
+
+
+def _S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def teen_card(n, ask="number"):          # n = 10 + ones
+    o = n - 10
+    end = {"number": f"Write the ten first: {n}.", "ones": f"The ones: {o}.", "missing": f"10 + {o} = {n}: write {o}."}[ask]
+    return _S([f"Fill a ten frame with 10 red counters: 1 full ten.", f"Put {o} yellow counters on a second frame.", f"Count: 10, then on: " + ", ".join(str(10 + i) for i in range(1, o + 1)) + ".", end],
+              [f"Draw a full ten frame and {o} more dots.", f"Draw a part-whole model: {n} on top, 10 and {o} below."],
+              f"“{n} is 1 full ten and {o} ones. We say the ten first, so we write 1 then {o}: {n}.”",
+              [{"k": "tenframe", "count": 10, "count2": o}, {"k": "bundles", "tens": 1, "ones": o}])
+
+
+for p, s in zip(L["prereq"], [teen_card(13), 
+                             _S(["Fill a ten frame with counters, 1 at a time: 10.", "Every box is full."], ["Count the empty boxes: 0. A full frame is 10."], "“A full ten frame is always 10.”",
+                                [{"k": "tenframe", "count": 10}]),
+                             teen_card(12, "ones")]):
+    _set(p, support=s)
+for p, s in zip(L["ido"], [teen_card(14, "ones"),
+                          _S(["Slide 10 red beads on a bead string (rekenrek): 1 ten.", "Slide 5 white beads: count on 11 to 15."], ["Draw 10 red dots and 5 white dots in a line. Ring the 10."],
+                             "“10 red beads are 1 ten. 10 and 5 more is 15.”", [{"k": "rekenrek", "beads": 20, "show": 15}])]):
+    _set(p, support=s)
+t = teen_card(14); t["say"] = "“1 ten and 4 ones is 14, not 41. 41 would be 4 tens. We write the ten first: 1, then 4.”"
+for p, s in zip(L["wedo"], [teen_card(15, "missing"), t, teen_card(16, "missing")]): _set(p, support=s)
+fif = _S(["Build 15: 1 ten rod and 5 cubes.", "Say “fifteen”: the “fif” is five, the “teen” is the ten."], ["Write 15 under the rod and cubes. 51 would be 5 rods."],
+         "“Fifteen is 1 ten and 5 ones: 15.”", [{"k": "bundles", "tens": 1, "ones": 5}, {"k": "numcards", "from": 10, "to": 16}])
+draw16 = teen_card(16); draw16["visual"] = ["Draw 6 counters on the empty frame.", "Count: 10, then 11 to 16."]
+not16 = _S(["Build 16 with a ten rod and 6 cubes.", "Check each picture: A is 10 and 6, B is a rod and 6 cubes, C says 14."],
+           ["Write the number under each picture: 16, 16, 14. Ring the one that is not 16."], "“16 is 1 ten and 6 ones. 14 is only 4 ones.”",
+           [{"k": "bundles", "tens": 1, "ones": 6}, PW(16)])
+for p, s in zip(L["youdo"], [teen_card(16), teen_card(16, "ones"), fif, teen_card(14, "missing"), teen_card(15, "missing"), draw16, not16, teen_card(16, "missing")]):
+    _set(p, support=s)
+for p, s in zip(L["exit"], [teen_card(14), teen_card(15, "missing")]): _set(p, support=s)
+
+L["warm4_guides"] = [
+    _lgd(intro="In this box we add 3 and 2.", steps=["Count the dots: 3.", "Count on 2: 4, 5.", "Write 5."], point="Adding puts the 2 parts together: 3 and 2 make 5.",
+         ell="Frame: “3 and 2 make ___.”", tier2="Use fingers: 3 and 2.", watch="Writing 32 or 1. Response: “Count all the dots.”", tools=[{"k": "dotcards", "n": 5, "parts": [3, 2]}],
+         support=_S(["Put 3 red and 2 yellow counters in a line. Count all: 5."], ["Draw the domino: 3 dots and 2 dots. Count on from 3."], "“3 and 2 more is 5.”",
+                    [{"k": "dotcards", "n": 5, "parts": [3, 2]}, {"k": "fingers", "n": 5}])),
+    _lgd(intro="In this box we count in 10s.", steps=["Read 10, 20, 30.", "Say the next ten: 40.", "Write 40."], point="Counting in 10s adds 1 ten each time.",
+         ell="Frame: “After 30 comes ___.”", tier2="Count ten rods: 10, 20, 30, 40.", watch="Writing 31. Response: “We count in tens.”",
+         tools=[{"k": "bundles", "tens": 4, "ones": 0}],
+         support=_S(["Lay ten rods one at a time: 10, 20, 30, 40."], ["Draw 4 long lines. Write 10, 20, 30, 40."], "“Each rod is 10 more.”", [{"k": "bundles", "tens": 4, "ones": 0}])),
+    _lgd(intro="In this box we take 3 away from 7.", steps=["Count 7 apples.", "Cross out 3.", "Count what is left: 4.", "Write 4."], point="Take away: 7 take away 3 leaves 4.",
+         ell="Frame: “7 take away 3 is ___.”", tier2="Use 7 counters and move 3 away.", watch="Writing 10 (adding). Response: “Take away makes it smaller.”",
+         tools=[{"k": "tenframe", "count": 7}],
+         support=_S(["Put 7 counters on a ten frame. Take 3 away.", "Count what is left: 4."], ["Draw 7 dots. Cross out 3. Count the rest."], "“We take 3 away, so 4 are left.”",
+                    [{"k": "tenframe", "count": 7}, {"k": "fingers", "n": 7}])),
+    _lgd(intro="In this box we double 2.", steps=["Show 2 fingers on each hand.", "Count them all: 4.", "Write 4."], point="Double means 2 groups the same: 2 and 2.",
+         ell="Frame: “Double 2 is ___.”", tier2="Use 2 hands.", watch="Writing 2. Response: “Double means 2 of them.”", tools=[{"k": "fingers", "n": 4}],
+         support=_S(["Put 2 counters and 2 more counters.", "Count all: 4."], ["Draw 2 dots and 2 dots. Count them."], "“Double 2 is 2 and 2 again: 4.”", [{"k": "fingers", "n": 4}])),
+]

@@ -11,8 +11,10 @@ CURVED, FLAT = "curved surface", "flat faces"
 LET = "Write the letters in the hoops."
 
 
-def sortq(items, labels, size=84, hw=250, hh=170):
-    """a row of lettered solids with empty labeled hoops under it."""
+def sortq(items, labels, size=84, hw=250, hh=170, per=None):
+    """a row of lettered solids with empty labeled hoops under it (per: shapes in a row, so 6 shapes make 2 rows and print bigger)."""
+    if per:                                                   # 2 rows of shapes with the hoops beside them: prints bigger in a wide box
+        return hstack(row3(items, size=size, gap=24, per=per), hoops3([[], []], labels, w=hw, h=hh), gap=40)
     return vstack(row3(items, size=size, gap=24), hoops3([[], []], labels, w=hw, h=hh), gap=14)
 
 
@@ -82,7 +84,7 @@ L = dict(
         dict(stars=2, prompt="Which shapes stack? Tick them.", svg=row3([("sphere", "orange"), ("cube", "green"), ("cone", "purple"), ("cuboid", "red")], per=2, size=74, box=True, ticks=True),
              a="B (cube) and D (cuboid)"),
         dict(stars=2, wide=True, prompt="Sort the shapes. " + LET,
-             svg=sortq([("cylinder", "blue"), ("sphere", "green"), ("cylinder", "orange"), ("sphere", "yellow"), ("sphere", "purple"), ("cylinder", "red")], ["cylinders", "spheres"], size=76),
+             svg=sortq([("cylinder", "blue"), ("sphere", "green"), ("cylinder", "orange"), ("sphere", "yellow"), ("sphere", "purple"), ("cylinder", "red")], ["cylinders", "spheres"], size=76, per=3),
              a="cylinders: A, C, F · spheres: B, D, E"),
         dict(stars=2, prompt="How are the shapes sorted? Circle.",
              svg=hoops3([[("sphere", "blue"), ("cylinder", "red"), ("cone", "yellow")], [("cube", "red"), ("cuboid", "yellow"), ("pyramid", "blue")]],
@@ -91,7 +93,7 @@ L = dict(
         dict(stars=3, prompt="A cylinder can roll. Can it stack too?", svg=_sol(("cylinder", "purple"), 110),
              work=yes_no(), a="Yes. It has 2 flat faces, so it can stack."),
         dict(stars=3, wide=True, prompt="Sort a new way. " + LET,
-             svg=sortq([("sphere", "red"), ("cube", "blue"), ("cylinder", "green"), ("pyramid", "orange"), ("cone", "purple"), ("cuboid", "yellow")], ["rolls", "does not roll"], size=76),
+             svg=sortq([("sphere", "red"), ("cube", "blue"), ("cylinder", "green"), ("pyramid", "orange"), ("cone", "purple"), ("cuboid", "yellow")], ["rolls", "does not roll"], size=76, per=3),
              a="rolls: A, C, E · does not roll: B, D, F"),
     ],
     exit=[
@@ -123,7 +125,7 @@ L["guide"] = {
 <h4>Watch for</h4><ul><li><b>A cone counted as stacking:</b> “Put one on top. Does it stay?”</li><li><b>No clear rule:</b> “Choose your rule first. What is the same?”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Real solids on every table: cube, cuboid, cylinder, cone, sphere, pyramid. Check every student's first ★ problem within 2 minutes. Read each question aloud.</p>
 <h4>Skip if overloaded</h4><p>Protect: odd one out and sorting by name. Leave “sort a new way” until sorting by one rule is secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>Cube, cube, cube, cylinder: D, it has a curved surface. Shows: finds the odd one out by a property.</li><li>Spheres A, C; cylinders B, D. Shows: sorts by name.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>Cube, cube, cube, cylinder: the cylinder, it has a curved surface. Shows: finds the odd one out by a property.</li><li>Spheres A, C; cylinders B, D. Shows: sorts by name.</li></ul>
 <h4>Show call</h4><p>Show two hoops: sphere, cone and cylinder; cube and pyramid. “What is my rule? Where does this cuboid go?” (Only flat faces.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“The ___ goes in this group because it has ___.” “The ___ is the odd one out because ___.”</p><h4>Support</h4><p>Real solids, two hoops, a feely bag.</p>""",
@@ -201,8 +203,88 @@ for p, g in zip(L["youdo"], [
         tier2="Roll each real shape first.", watch="Putting the cone in “does not roll”. Response: “Roll it. It goes round.”", reveals="Sorts the same set by a new rule. Skip if overloaded."),
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [
-    _gd(intro="In this problem we find the odd one out.", steps=["Name each shape.", "3 are cubes.", "Circle D, the cylinder."], tools=SH3("cube", "cylinder"),
-        point="Odd one out by a property.", reveals="D: it has a curved surface.", ell="Read the prompt aloud.", tier2="Allow real solids.", watch="Choosing by color. Note it for tomorrow."),
+    _gd(intro="In this problem we find the odd one out.", steps=["Name each shape.", "3 are cubes.", "Circle the cylinder (the 4th shape)."], tools=SH3("cube", "cylinder"),
+        point="Odd one out by a property.", reveals="The cylinder: it has a curved surface.", ell="Read the prompt aloud.", tier2="Allow real solids.", watch="Choosing by color. Note it for tomorrow."),
     _gd(intro="In this problem we sort spheres and cylinders.", steps=["Name each shape.", "Write A and C in spheres.", "Write B and D in cylinders."], tools=SH3("sphere", "cylinder"),
         point="Sort by name.", reveals="Spheres A, C; cylinders B, D.", ell="Read the hoop labels aloud.", tier2="Allow pointing first.", watch="Mixing groups. Note it; re-sort real solids tomorrow."),
 ]): p["guide"] = g
+
+# ---------- 26 Nov additions (QA qw1 w4): per-problem tools + Visual / concrete support card ----------
+SOL = lambda *s: {"k": "shapes3d", "shapes": list(s)}
+
+
+def _odd(many, one, n=3):
+    return dict(concrete=[f"Put {n} real {many}s and 1 {one} on the table.", "Feel each one: flat faces or a curved surface?", f"The {one} feels different: it is the odd one out."],
+                visual=[f"Point to each shape and say its name.", f"Put a cross on the one that is not a {many}: the {one}."],
+                say=f"“{n} are {many}s. The {one} does not match, so it is the odd one out.”", tools=[SOL(many, one)])
+
+
+def _roll(shapes, yes, verb="roll"):
+    return dict(concrete=[f"Put real {', '.join(shapes)} on a tray.", f"Try to {verb} each one." if verb == "roll" else "Try to put a cube on top of each one.",
+                          f"These {verb}: {' and '.join(yes)}."],
+                visual=["Look at each shape: curved surface or flat faces?", f"Tick the ones that {verb}: {' and '.join(yes)}."],
+                say=("“It rolls because it has a curved surface.”" if verb == "roll" else "“It stacks because it has flat faces top and bottom.”"),
+                tools=[SOL(*shapes)])
+
+
+def _sort(groups, rule):
+    a, b = groups
+    return dict(concrete=["Put 2 hoops on the table: " + rule + ".", "Pick up each real shape. Feel it and name it.", "Put it in the hoop that matches."],
+                visual=["Say the name of each lettered shape.", f"Write the letters in the hoops: {a} and {b}."],
+                say="“The ___ goes in this group because it has ___.”", tools=[SOL("sphere", "cylinder", "cube", "cuboid", "cone", "square pyramid")])
+
+
+_SUP = {
+    "prereq": [dict(concrete=["Put a real cube, sphere and cone on the table.", "Roll each one. The sphere rolls every way: it is round like a ball."],
+                    visual=["Name each picture.", "Ring the ball shape: the sphere, B."], say="“A sphere is round all over, like a ball.”", tools=[SOL("cube", "sphere", "cone")]),
+               dict(concrete=["Give a real cube and a can (cylinder).", "Run a hand over each.", "The can has a round side: a curved surface."],
+                    visual=["Trace the round side of the cylinder.", "Ring B."], say="“A curved surface is round. The cylinder has one.”", tools=[SOL("cube", "cylinder")]),
+               dict(concrete=["Put 3 red balls and 1 blue ball in a line.", "Point to the one that looks different: blue."], visual=["Say the color of each.", "Ring the blue one: C."],
+                    say="“3 are red. The blue one is different.”", tools=[{"k": "objects", "items": [{"kind": "ball", "n": 3, "color": "red"}, {"kind": "ball", "n": 1, "color": "blue"}]}])],
+    "ido": [_odd("cuboid", "cylinder"), _sort(("flat faces: A, C", "curved surface: B, D"), "flat faces and curved surface")],
+    "wedo": [_roll(["sphere", "cube", "cylinder", "square pyramid"], ["sphere", "cylinder"]), _roll(["cube", "sphere", "cuboid", "cone"], ["cube", "cuboid"], "stack"),
+             dict(concrete=["Make 2 hoops: 3 spheres of mixed colors, 3 cylinders of mixed colors.", "Ask: what is the same in this hoop? Not color: the shape."],
+                  visual=["Name the shapes in each hoop.", "One hoop is all spheres, one is all cylinders: by name."], say="“The colors are mixed. The names are the same. They are sorted by name.”",
+                  tools=[SOL("sphere", "cylinder")]),
+             dict(concrete=["Put 2 cones and 1 sphere in a cones hoop.", "Check each one: is it a cone?", "Take out the sphere."], visual=["Name each shape in the hoop.", "Ring the one that is not a cone: the sphere."],
+                  say="“Every shape must match the rule. The sphere is not a cone.”", tools=[SOL("cone", "sphere", "cube")])],
+    "youdo": [_odd("cylinder", "cone"), _odd("sphere", "cube"), _roll(["cuboid", "sphere", "square pyramid", "cylinder"], ["sphere", "cylinder"]),
+              _roll(["sphere", "cube", "cone", "cuboid"], ["cube", "cuboid"], "stack"),
+              _sort(("cylinders: A, C, F", "spheres: B, D, E"), "cylinders and spheres"),
+              dict(concrete=["Make 2 hoops: sphere, cylinder, cone in one; cube, cuboid, pyramid in the other.", "Feel each one: the first hoop all have a curved surface."],
+                   visual=["Ring the curved part of each shape in hoop 1.", "Hoop 2 has only flat faces."], say="“The colors are mixed. The rule is curved or flat.”",
+                   tools=[SOL("sphere", "cylinder", "cone", "cube", "cuboid", "square pyramid")]),
+              dict(concrete=["Roll a real can: it rolls.", "Stand it up. Put a block on top: it stays.", "So it can roll and stack."], visual=["Ring the round side: it rolls.", "Ring the flat top: it stacks."],
+                   say="“A cylinder has a curved surface and 2 flat faces. It can roll and stack.”", tools=[SOL("cylinder")]),
+              _sort(("rolls: A, C, E", "does not roll: B, D, F"), "rolls and does not roll")],
+    "exit": [_odd("cube", "cylinder"), _sort(("spheres: A, C", "cylinders: B, D"), "spheres and cylinders")],
+}
+for _k, _lst in _SUP.items():
+    assert len(_lst) == len(L[_k]), (_k, len(_lst), len(L[_k]))
+    for _p, _s in zip(L[_k], _lst):
+        _g = _p["guide"]
+        if not _g.startswith('<div class="gtools"'): _g = _gd(tools=_s["tools"]) + _g
+        _p["guide"] = _g + _gd(support=_s)
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we add 4 and 1.", steps=["Show 4 fingers.", "Put up 1 more.", "Count: 5."],
+        point="4 and 1 more is 5: the next number.", ell="Frame: “4 and 1 make 5.”", tier2="Use 4 cubes and 1 more.",
+        watch="Writing 41 or 4. Say: “Plus means put together.”", tools=[{"k": "fingers", "n": 5}],
+        support=dict(concrete=["Put 4 counters on a ten frame.", "Add 1 more.", "Count: 5."], visual=["Draw 4 dots and 1 dot.", "Count all: 5."],
+                     say="“4 and 1 more is 5.”", tools=[{"k": "tenframe", "count": 5}, {"k": "partwhole", "whole": 5, "parts": [4, 1]}])),
+    _gd(intro="In this box we count 6 bears.", steps=["Touch each bear once.", "Count: 1 to 6.", "Write 6."],
+        point="The last number we say tells how many: 6.", ell="Frame: “There are 6 bears.”", tier2="Count 6 real toys.",
+        watch="Counting a bear twice. Say: “Touch each one once.”", tools=[{"k": "objects", "kind": "teddy", "n": 6}],
+        support=dict(concrete=["Line up 6 cubes.", "Move each cube as you count."], visual=["Cross out each bear as you count.", "Write 6."],
+                     say="“The last number tells how many: 6.”", tools=[{"k": "tenframe", "count": 6}])),
+    _gd(intro="In this box we find the bigger number: 7 or 9.", steps=["Find 7 and 9 on a track.", "9 is further on.", "Circle 9."],
+        point="9 comes after 7 when we count, so 9 is bigger.", ell="Frame: “9 is bigger than 7.”", tier2="Build towers of 7 and 9.",
+        watch="Circling 7. Say: “Which tower is taller?”", tools=[{"k": "compare", "a": 7, "b": 9}],
+        support=dict(concrete=["Build towers of 7 and 9 cubes.", "Stand them side by side: 9 is taller."], visual=["Draw 7 dots and 9 dots in rows.", "Match them: 9 has 2 left over."],
+                     say="“9 has more. 9 is bigger than 7.”", tools=[{"k": "compare", "a": 7, "b": 9}, {"k": "numbertrack", "from": 1, "to": 10}])),
+    _gd(intro="In this box we find the cube.", steps=["Name each shape.", "A cube has 6 square faces.", "Circle B."],
+        point="A cube has only flat faces, all squares.", ell="Frame: “This is a cube.”", tier2="Hold a real cube and a cuboid.",
+        watch="Circling the cuboid. Say: “Are all the faces squares?”", tools=[SOL("cuboid", "cube", "cylinder")],
+        support=dict(concrete=["Give a real cuboid, cube and can.", "Feel each face of the cube: all squares, all the same."], visual=["Look at the faces you can see.", "All squares: the cube, B."],
+                     say="“A cube has square faces, all the same size.”", tools=[{"k": "shapes3d", "shapes": ["cuboid", "cube", "cylinder"], "show": ["faces"]}])),
+]

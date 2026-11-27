@@ -12,3 +12,30 @@
 - [support] support cards on 19 problems (check notes are old strings: card appended) + 4 warm4_guides; tools preloaded (fraction bar + number line hops per problem, column 45 + 38, coins, clock 8:45, pvchart 632)
 - [practice-level] warm-up checked: 45 + 38 (2-digit + 2-digit, G1 level), money 76 dh: no change
 - result: audit 0 missing, check_layout 0 FAIL (5 + 2 pages; We Do 4 slides only, as before); import OK
+
+## G2_Compare_capacity_and_volume
+- [practice-level] warm-up box 2: 256 + 132 (3-digit, column) -> 56 + 32 (2-digit + 2-digit, G1 level); strand label and guide rotate line updated
+- [repeat] Exit 2 "half a liter or 600 mL" repeated You Do 7 -> Exit 2 is "half a liter or 400 mL" (answer half a liter, 500 mL; note, tools and guide exit line updated)
+- [layout-overflow] compare sentences broke amounts across lines ("200 / mL", "400 / mL") -> amounts kept together with no-break spaces; I Do 2 and You Do 2 made wide so they fit (check_layout 0 FAIL)
+- [layout-fill] jug pictures were small -> jugs drawn bigger (single jugs h 280, pairs h 250, check C h 220); check C jug is still small in its short cell -> not fixed: check cell height (renderer)
+- [tools] exits had no tools -> compare 5,000 / 200 and jug 500 + compare 500 / 400
+- [support] support cards on 20 problems + 4 warm4_guides; tools preloaded (jug value / max / step per problem, compare pairs in mL, convert l-ml, array 3 x 5, column 56 + 32, grid 7 x 5, ruler 12 in)
+- result: audit 0 missing, check_layout 0 FAIL (5 + 2 pages); import OK
+
+## G2_Divide_2digit_by_1digit_flexible_partitioning
+- [math] You Do 4 (circle all ways to partition 64 for ÷ 4): "60 and 4" also works (60 = 15 × 4) but was marked wrong -> option replaced by "54 and 10"; note updated (answer b and c)
+- [repeat] 42 ÷ 3 was I Do 1 and Exit 1 -> Exit 1 is 81 ÷ 3 (60 and 21: 27)
+- [repeat] 48 ÷ 3 with 30 and 18 was We Do 1, You Do 8 (Jack) and Exit 2 -> Jack is 75 ÷ 3 (70 and 5 -> 60 and 15: 25); Exit 2 is "Why partition 87 into 60 and 27"; guide exits / show call updated
+- [repeat] 54 ÷ 3 was We Do 3 and We Do 4 (Tiny) -> Tiny is 78 ÷ 3 = 25 with 70 and 8 (False: 26); We Do watch line updated
+- [practice-level] warm-up: 8 × 3 -> 5 × 4; 84 ÷ 4 (today's skill family) -> half of 18; 24 × 3 -> 34 + 25; 452 − ___ = 400 -> 86 − ___ = 60; strands, rotate line and warm tier 2 updated
+- [tools] You Do 8 and exits had no tools -> part-whole 75 / 81 and 3 multiplication chart
+- [support] support cards on 21 problems + 4 warm4_guides; tools preloaded (pvchart, part-whole and share bar model with each problem's numbers, multchart column)
+- result: audit 0 missing, check_layout 0 FAIL (5 + 2 pages); import OK
+
+## G2_Draw_bar_charts
+- [picture-mismatch] bars named for colors were drawn in other colors (the "Red" bar blue, "Red" yellow in You Do 8, "Blue" orange in check C) -> a def wrapper colors color-name categories to match (Red red, Blue blue, Green green, Yellow yellow)
+- [layout-fill] I Do 2 table and graph were tiny in a half cell -> I Do 2 wide
+- [other] check order printed B, A, C (full-width check placed first) -> checks reordered so A (count in 2s) is the full-width one; guide check list updated
+- [support] support cards on 21 problems + 4 warm4_guides; tools preloaded (barchart with each graph's cats / vals / step / max, empty barchart to draw, compare bar model for how many more, tally 9, pictogram, coins 25 + 5, column 52 − 18)
+- [practice-level] warm-up checked (9 + 6, 25 dh + 5 dh, 52 − 18): G1 level, no change
+- result: audit 0 missing, check_layout 0 FAIL (5 + 2 pages); import OK

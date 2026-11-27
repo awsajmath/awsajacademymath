@@ -68,7 +68,7 @@ L = dict(
              multistep=True, work=True, a="QR 6 and 50 dh"),
     ],
     exit=[
-        dict(wide=True, prompt="How much money?", svg=C(500, 50, 100, 25, 5, per=5), work=fr(QD), a="QR 6 and 80 dh"),
+        dict(wide=True, prompt="How much money?", svg=C(500, 25, 100, 100, 10, 1, per=6), work=fr(QD), a="QR 7 and 36 dh"),
         dict(wide=True, prompt="Find the missing note.", work=fr("QR 10 + QR {B} + QR 1 + 50 dh = QR 16 and 50 dh"), a="QR 5"),
     ],
 )
@@ -96,7 +96,7 @@ L["guide"] = guide(
     stuck="Give 2 trays labeled QR and dh. Sort first, then count each tray.",
     indep="Check every student's first ★ problem within 2 minutes. Keep sorting trays, notes and coins on the tables. Read each question aloud.",
     skip="Protect: sort, then count riyals and dirhams. Leave the compare and the 2-step problem until sorting is secure.",
-    exits=["QR 6 and 80 dh: sorts, counts riyals then dirhams.", "QR 5: part-whole reasoning on the riyals."],
+    exits=["QR 7 and 36 dh: sorts, counts riyals then dirhams.", "QR 5: part-whole reasoning on the riyals."],
     show="Show QR 5, 10 dh. “Tiny says 15 dh. Is Tiny right?” (No: QR 5 and 10 dh.)",
     stems="“The riyals are QR ___.” “The dirhams are ___ dh.” “There is QR ___ and ___ dh altogether.”",
     support="Plain notes and coins, sorting trays labeled QR and dh, a part-whole mat, number tracks.",
@@ -162,10 +162,97 @@ attach(L, {
           tell="“Step 1: add the riyals. Step 2: add the dirhams.”", reveals="Adds in 2 parts. Skip if overloaded.", tools=[CO((5, 1), (10, 10, 25, 5))]),
     ],
     "exit": [
-        N("In this problem we sort and count.", "QR 6 and 80 dh.", ["Riyals: QR 6.", "Dirhams: 80."], "Read the question aloud.", "Read aloud; no prompting.",
-          "Writing 86. Note it.", reveals="Sorts, counts riyals then dirhams."),
+        N("In this problem we sort and count.", "Riyals 5, 6, 7; dirhams 25, 35, 36: QR 7 and 36 dh.", ["Riyals: QR 7.", "Dirhams: 36."], "Read the question aloud.", "Read aloud; no prompting.",
+          "Writing 43. Note it.", reveals="Sorts, counts riyals then dirhams."),
         N("In this problem a note is missing.", "The riyals make QR 16: 10 + 1 + 5.", ["Riyals: 16.", "10 + 1 + ? = 16.", "QR 5."], "Read the sentence aloud.", "Read aloud.",
           "Writing QR 16. Note it for tomorrow.", reveals="Part-whole reasoning on the riyals."),
     ],
 })
 finish(L)
+
+# ---- 26 Nov: visual / concrete support card on every problem, warm-up guides, tools pre-loaded (def-only) ----
+from lessons import _gd  # noqa: E402
+
+
+def S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def add_support(L, sups):
+    """rebuild each remembered note (defs._yb18.G) with its support card; give tools to notes that had none."""
+    for sec, lst in sups.items():
+        assert len(lst) == len(L[sec]), (sec, len(lst), len(L[sec]))
+        for p, s in zip(L[sec], lst):
+            kw = dict(p["guide"].kw)
+            kw["support"] = s
+            if not kw.get("tools"): kw["tools"] = s["tools"]
+            p["guide"] = gd(**kw)
+
+
+TRAY = "Sort into 2 trays: QR notes in one, dh coins in the other."
+TW = "Draw 2 boxes: QR and dh. Draw each piece in its box."
+add_support(L, {
+    "prereq": [
+        S(["Put the coins in a line, the most first.", "Count on: 25, 35, 40, 41."], ["Draw jumps 25, 10, 5, 1 on a number line."], "“Start with 25. 41 dh.”",
+          [CO((), (25, 10, 5, 1)), {"k": "numberline", "from": 0, "to": 45, "step": 5, "jumps": [[0, 25, "+25"], [25, 35, "+10"], [35, 40, "+5"], [40, 41, "+1"]]}]),
+        S(["Put the notes in a line, the most first.", "Count on: 10, 15, 16."], ["Draw jumps 10, 5, 1."], "“QR 16.”", [CO((10, 5, 1))]),
+        S(["Put a pile of notes and coins on the table.", "Move the notes to one side.", "Notes are riyals."], ["Draw a rectangle (note) and a circle (coin).", "Label QR and dh."],
+          "“The note is riyals. The coin is dirhams.”", [CO((5,), (5,))]),
+    ],
+    "ido": [
+        S([TRAY, "Count the QR tray: 5, 6.", "Count the dh tray: 10, 20, 21."], [TW, "Write QR 6 and 21 dh."], "“2 kinds of money, 2 parts. QR 6 and 21 dh.”",
+          [CO((5, 1), (10, 10, 1)), PW("QR 6 and 21 dh", "QR 6", "21 dh")]),
+        S([TRAY, "Count the QR tray: 5, 6.", "Count the dh tray: 50, 75, 80."], ["Draw a part-whole model.", "Write QR 6 in one part and 80 dh in the other."], "“The riyals part and the dirhams part make the whole.”",
+          [CO((5, 1), (50, 25, 5)), PW("QR 6 and 80 dh", "QR 6", "80 dh")]),
+    ],
+    "wedo": [
+        S([TRAY, "QR tray: 10, 11.", "dh tray: 50, 75."], [TW], "“QR 11 and 75 dh.”", [CO((10, 1), (50, 25)), PW("QR 11 and 75 dh", "QR 11", "75 dh")]),
+        S(["Lay out real money for the list.", TRAY, "Count each tray."], ["Underline QR words. Circle dh words.", "Count each kind."], "“QR 15 and 36 dh.”", [CO((10, 5), (25, 10, 1))]),
+        S(["Put QR 10 on a part-whole mat.", "Add QR 1 notes until the notes make QR 15.", "5 notes of QR 1: one QR 5 note."], ["Draw a bar of 15 with a part of 10.", "The other part is 5."],
+          "“10 and 5 make 15. The missing note is QR 5.”", [PW(15, 10, "?"), {"k": "barmodel", "mode": "partwhole", "whole": 15, "parts": [10, "?"], "unit": "riyals", "answer": 5}]),
+        S(["Hold a QR 5 note in one hand, a 10 dh coin in the other.", "Put them in 2 trays.", "They do not go in one tray."], [TW, "Write QR 5 and 10 dh."],
+          "“Riyals and dirhams are different. QR 5 and 10 dh, not 15 dh.”", [CO((5,), (10,))]),
+    ],
+    "youdo": [
+        S([TRAY, "QR: 5, 6. dh: 10, 15."], [TW], "“QR 6 and 15 dh.”", [CO((5, 1), (10, 5)), PW("QR 6 and 15 dh", "QR 6", "15 dh")]),
+        S([TRAY, "QR: 10, 20. dh: 50, 51."], [TW], "“QR 20 and 51 dh.”", [CO((10, 10), (50, 1)), PW("QR 20 and 51 dh", "QR 20", "51 dh")]),
+        S([TRAY, "QR: 5. dh: 25, 50."], [TW, "Find the choice with both parts."], "“QR 5 and 50 dh.”", [CO((5,), (25, 25))]),
+        S([TRAY, "QR: 5, 6, 7. dh: 25, 35, 40."], [TW, "Cross out each as you count."], "“QR 7 and 40 dh.”", [CO((5, 1, 1), (25, 10, 5)), PW("QR 7 and 40 dh", "QR 7", "40 dh")]),
+        S(["Lay out real money for the list.", TRAY, "QR: 2. dh: 25, 50, 60, 65, 66."], ["Underline QR words. Circle dh words."], "“QR 2 and 66 dh.”", [CO((1, 1), (25, 25, 10, 5, 1))]),
+        S(["Put QR 10 on a part-whole mat.", "Add QR 1 notes until the notes make QR 11.", "Only 1 note: QR 1."], ["Draw a bar of 11 with a part of 10."], "“10 and 1 make 11. The missing note is QR 1.”",
+          [PW(11, 10, "?")]),
+        S(["Lay out Huda's and Ali's money in trays.", "Compare the QR trays first: 5 and 3.", "5 riyals is more."], ["Draw a bar for each riyals part: 5 and 3."], "“Compare the riyals first. Huda has more.”",
+          [CO((5,), (50,)), CO((1, 1, 1), (50, 25)), {"k": "barmodel", "mode": "compare", "bars": [{"label": "Huda", "value": 5}, {"label": "Ali", "value": 3}], "unit": "riyals"}]),
+        S(["Put Ahmed's money in 2 trays: QR 5, 20 dh.", "Add QR 1 to the QR tray: 6.", "Add 30 dh to the dh tray: 50."], ["Draw 2 bars: riyals 5 + 1, dirhams 20 + 30."],
+          "“Riyals with riyals, dirhams with dirhams. QR 6 and 50 dh.”", [CO((5, 1), (10, 10, 25, 5)), PW("QR 6 and 50 dh", "QR 6", "50 dh")]),
+    ],
+    "exit": [
+        S([TRAY, "QR: 5, 6, 7. dh: 25, 35, 36."], [TW], "“QR 7 and 36 dh.”", [CO((5, 1, 1), (25, 10, 1)), PW("QR 7 and 36 dh", "QR 7", "36 dh")]),
+        S(["Put QR 10 and QR 1 on a part-whole mat.", "Add QR 1 notes until the notes make QR 16: 5 more.", "Swap them for a QR 5 note."], ["Draw a bar of 16 with parts 10 and 1."],
+          "“10 and 1 make 11. 11 and 5 make 16. QR 5.”", [{"k": "barmodel", "mode": "partwhole", "whole": 16, "parts": [10, 1, "?"], "unit": "riyals", "answer": 5}]),
+    ],
+})
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we take 8 from 16.", steps=["Start at 16.", "Take away 6 to get to 10.", "Take away 2 more: 8."],
+        point="8 and 8 make 16 (a double), so 16 take away 8 leaves 8.", ell="Frame: “16 − 8 = 8.”", tier2="Give 2 ten frames and counters.",
+        watch="Writing 9. Response: “8 and 8 is 16.”", tools=[{"k": "tenframe", "count": 10, "count2": 6}, {"k": "numberline", "from": 0, "to": 20, "jumps": [[16, 10, "−6"], [10, 8, "−2"]]}],
+        support=S(["Show 16 with 2 ten frames: 10 and 6.", "Take away 8 counters.", "Count the rest: 8."], ["Draw 16 dots.", "Cross out 8."], "“8 and 8 make 16, so 16 − 8 = 8.”",
+                  [{"k": "tenframe", "count": 10, "count2": 6}])),
+    _gd(intro="In this box we count 3 coins.", steps=["Start with 10.", "Count on 10: 20.", "Count on 5: 25 dh."],
+        point="We count the value of each coin, not the number of coins: 10, 20, 25.", ell="Frame: “There are 25 dirhams.”", tier2="Give coins to touch.",
+        watch="Writing 3. Response: “What is each coin worth?”", tools=[CO((), (10, 10, 5))],
+        support=S(["Put out the 3 coins.", "Count on: 10, 20, 25."], ["Draw jumps 10, 10, 5."], "“10, 20, 25 dirhams.”", [CO((), (10, 10, 5))])),
+    _gd(intro="In this box we count in 5s from 35.", steps=["Read 35, 40, 45.", "Add 5: 50.", "Add 5: 55."],
+        point="Counting in 5s adds 5 each time; the ones digits go 5, 0, 5, 0.", ell="Hold up a hand for each 5.", tier2="Use a hundred square.",
+        watch="Writing 46. Response: “Add 5, not 1.”", tools=[{"k": "numberline", "from": 30, "to": 60, "step": 5, "jumps": [[45, 50, "+5"], [50, 55, "+5"]]}],
+        support=S(["Put a counter on 45 on a 100 square.", "Hop 5 squares: 50. Hop 5: 55."], ["Draw jumps of 5 from 45."], "“45, then 50, then 55.”",
+                  [{"k": "hundred", "multiples": 5, "window": [31, 60]}])),
+    _gd(intro="In this box we find a bond to 10.", steps=["Show 3 in a ten frame.", "Add 7.", "The frame is full: 10."],
+        point="3 and 7 fill a ten frame, so they are a number bond to 10.", ell="Frame: “3 + 7 = 10.”", tier2="Give a ten frame and counters.",
+        watch="Writing 11. Response: “Is the frame full?”", tools=[{"k": "tenframe", "count": 3}],
+        support=S(["Put 3 red counters in a ten frame.", "Fill the gaps with 7 yellow.", "Count: 10."], ["Draw a ten frame: 3 dots and 7 dots."], "“3 and 7 make 10.”",
+                  [{"k": "tenframe", "count": 3}, {"k": "partwhole", "whole": 10, "parts": [3, 7]}])),
+]

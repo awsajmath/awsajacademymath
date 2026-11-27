@@ -3,7 +3,7 @@ Sources: WRM Y2 Autumn Block 2 Step 2 teaching slides, worksheet, answers, TA pr
 guide (Curriculum Hub). Pictures redrawn for SPED/ELL: two big ten frames (red, then yellow counters), big part-whole
 models and one bar model. One move every time: find the whole, find the 2 parts, then write 2 add and 2 subtract facts."""
 import svg
-from lessons import _gd, yes_no
+from lessons import _gd, yes_no, coins_svg
 from defs._k_w09 import tfn, trk
 from defs._cc_b1 import fr, frs, choices, vis, big, w4
 
@@ -42,7 +42,8 @@ W4, WARM = w4([
          strand="Compare", when="last month"),
     dict(q=f'Count the sides.{vis(svg.side_by_side(svg.triangle(), gap=0))}{big("{B} sides")}', a="3",
          slide="How many sides does a triangle have?", strand="Shapes", when="last term"),
-    dict(q=big("23 + 14 = {B}"), a="37", slide="23 + 14 = ___", strand="Add", when="last week", calc=True),
+    dict(q=f'How much money?{coins_svg([10, 10, 5], grade="Grade 1")}{big("{B} dh")}', a="25 dh", slide="How much money? 10 dh, 10 dh, 5 dh.",
+         strand="Money", when="last week"),
 ])
 
 L = dict(
@@ -53,7 +54,7 @@ L = dict(
     ican="I can write the 4 facts in a fact family.",
     ccss="1.OA.B.3, 1.OA.B.4, 1.OA.C.6",
     wrm="WRM Year 2 · Autumn Block 2 · Step 2",
-    warm_domains=["Counting", "Compare", "Shapes", "Add"],
+    warm_domains=["Counting", "Compare", "Shapes", "Money"],
     warm4=W4, warm=WARM,
     prereq=[
         dict(q=f'Find the missing part.{vis(PW(10, [6, None], r=30))}', a="4", slide="The whole is 10. One part is 6. What is the other part?"),
@@ -79,7 +80,7 @@ L = dict(
              notes="ASK: “How many red? How many yellow? The whole?” Partners say the stem, then write. 20 − 7: start at the whole, take the 7 yellow."),
         dict(prompt="Use the bond to 10.", work=frs("4 + 6 = 10", "14 + {B} = 20"), a="6",
              notes="SAY: “4 + 6 = 10. 14 is 10 more than 4. So 14 + 6 = 20.” Show it on 2 ten frames: 1 full frame and 4, then 6 more."),
-        dict(wide=True, prompt="Write the fact family.", svg=svg.bar_model([7, 5], whole=12, unit=30), work=FAM(12, 7, 5), a="5 · 7 · 5 · 7",
+        dict(prompt="Write the fact family.", svg=svg.bar_model([7, 5], whole=12, unit=14), work=FAM(12, 7, 5), a="5 · 7 · 5 · 7",
              notes="ASK: “Which number is the whole?” (12.) Write the 2 add facts first. Then the 2 subtract facts, the whole first."),
         dict(prompt="There are 6 girls and 9 boys in a class. How many children?", svg=svg.bar_model([6, 9], whole="?", unit=22),
              work=frs("6 + 9 = {B}", "15 − 9 = {B}"), a="15 · 6",
@@ -96,7 +97,7 @@ L = dict(
         dict(stars=2, prompt="Use the bond to 10.", work=frs("3 + 7 = 10", "13 + 7 = {B}", "20 − 7 = {B}"), a="20 · 13"),
         dict(stars=3, prompt="Use 3 cards. Make an add fact.", svg=svg.digit_cards([5, 2, 7, 13, 6], w=58, h=66),
              work=fr("{B} + {B} = {B}"), a="5 + 2 = 7, 2 + 5 = 7, 7 + 6 = 13 or 6 + 7 = 13"),
-        dict(stars=3, wide=True, prompt="Write the fact family for the bar model.", svg=svg.bar_model([11, 7], whole=18, unit=18),
+        dict(stars=3, prompt="Write the fact family for the bar model.", svg=svg.bar_model([11, 7], whole=18, unit=10),
              work=FAM(18, 11, 7), a="7 · 11 · 7 · 11"),
     ],
     exit=[
@@ -114,7 +115,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> add facts can go in either order (8 + 6 = 6 + 8). Subtract facts always start with the whole (14 − 6, never 6 − 14).</div>
 <h4>Key model</h4><p>Two ten frames (red, then yellow), then the part-whole model, then the 4 facts.</p>
 <h4>Avoid</h4><p>Demanding instant recall: a quick working-out strategy is enough. The word “commutative”.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: counting, compare, shapes, add.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: counting, compare, shapes, money.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Bonds to 10: 6 + 4 = 10.</li><li>Parts make the whole: 8 and 2 make 10.</li><li>Subtract a part: 10 − 7 = 3.</li></ul>
 <div class="dnm"><b>Gate:</b> if bonds to 10 are shaky, stay there: build them on one ten frame first (TA pre-teach), then go to 20.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>whole</b> = all of it: the top circle</li><li><b>part</b> = some of the whole</li><li><b>fact family</b> = 3 numbers, 4 facts</li></ul>
@@ -290,3 +291,79 @@ for p, g in zip(L["exit"], [
 ]): p["guide"] = g
 
 L["student_intro"] = "In this lesson we will write the 4 facts in a fact family."
+
+# 26 Nov (Tim): a visual / concrete support card on every problem and teacher wording + tools for each warm-up box.
+def S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return _gd(support=d)
+
+
+def FF(w, a, b, sub=True):
+    """support card for one family: a + b = w, built with 2 colors of counters on 2 ten frames, then a part-whole model."""
+    c = [f"Put {a} red counters on 2 ten frames, then {b} yellow.", f"Count all: {w}. That is the whole."]
+    if sub: c.append(f"Take the {b} yellow away: {a} are left. So {w} − {b} = {a}.")
+    return S(c, [f"Draw a part-whole model: {w} on top, {a} and {b} below.", "Point: part + part = whole.", "Point: whole − part = part."],
+             f"“The parts are {a} and {b}. Together they make {w}. If we take one part away, the other part is left.”",
+             [T_TF(a, b), T_PW(w, [a, b])])
+
+
+SUP = {
+    "prereq": [
+        S(["Put 6 counters in a ten frame.", "Count the empty boxes: 4.", "6 and 4 fill the frame: 10."], ["Draw 10 boxes. Color 6.", "Count the white boxes."], "“The empty boxes are the missing part.”",
+          [{"k": "tenframe", "count": 6}, T_PW(10, [6, "?"])]),
+        S(["Put 8 red and 2 yellow counters on a part-whole mat.", "Push them together into the top circle.", "Count: 10."], ["Draw 8 dots and 2 dots.", "Ring them all: 10."], "“The parts together make the whole.”",
+          [T_PW("?", [8, 2]), T_TF(8, 2)]),
+        S(["Fill a ten frame: 10.", "Take away 7.", "Count what is left: 3."], ["Draw 10 dots. Cross out 7.", "Count the rest."], "“10 is the whole. Take a part away: the other part is left.”",
+          [{"k": "tenframe", "count": 10}, T_PW(10, [7, "?"])]),
+    ],
+    "ido": [FF(14, 8, 6),
+            S(["Make 9 with 3 red and 6 yellow counters.", "Act out each fact: can 3 and 9 make 6? No.", "Start with 6, take 3: is 9 left? No."], ["Draw a part-whole model: 9 on top, 3 and 6 below.", "Tick a fact if it matches the model."],
+              "“Each fact must match the model: parts make the whole; take away starts at the whole.”", [T_PW(9, [3, 6]), T_TF(3, 6)])],
+    "wedo": [FF(20, 13, 7),
+             S(["Show 4 red and 6 yellow on 1 ten frame: 10.", "Put a full ten frame in front of the 4: now 14 and 6.", "Both frames are full: 20."], ["Draw 4 + 6 = 10 as a bar.", "Add a 10 to the 4: 14 + 6 = 20."],
+               "“10 more in one part makes 10 more in the whole.”", [T_TF(14, 6), {"k": "rekenrek", "beads": 20, "show": 14}]),
+             FF(12, 7, 5),
+             S(["Make a cube tower of 6 (girls) and a tower of 9 (boys).", "Join them: 15 children.", "Take the 9 off: 6 left."], ["Draw the bar model: 6 and 9 under a whole bar.", "Write 15 in the whole bar."],
+               "“The whole is missing, so we add the parts.”", [T_BAR("?", [6, 9]), T_PW("?", [6, 9])])],
+    "youdo": [FF(20, 16, 4, False), FF(11, 5, 6), FF(17, 15, 2),
+              S(["Give 2 counters. Ask: can you take 17 away? No.", "Give 17 counters. Take 2 away: 15 left."], ["Draw 17 on top of a part-whole model.", "Subtract from the top number."],
+                "“We can only take a part away from the whole. The whole comes first.”", [T_PW(17, [2, 15]), {"k": "counters", "n": 17, "rows": 10}]),
+              S(["Put 3 red and 7 yellow in a ten frame.", "Test each fact with the counters.", "10 = 7 + 3 works: = means “the same as”."], ["Draw the part-whole model: 10, 3, 7.", "Cross out facts that do not match."],
+                "“10 is the same as 7 and 3, so 10 = 7 + 3 is right.”", [T_PW(10, [3, 7]), T_TF(3, 7)]),
+              S(["Show 3 red and 7 yellow on 1 frame: 10.", "Add a full ten frame to the 3: 13 + 7 = 20.", "Take the 7 away: 13 left."], ["Draw 3 + 7 = 10 as a bar.", "Make the 3 into 13: the whole is 20."],
+                "“10 more in one part makes 10 more in the whole.”", [T_TF(13, 7), {"k": "rekenrek", "beads": 20, "show": 13}]),
+              S(["Make each card with cubes.", "Join 2 towers. Is it as tall as a third card?", "5 and 2 make 7; 7 and 6 make 13."], ["Draw a part-whole model.", "Put 2 cards as parts, the third as the whole."],
+                "“3 numbers in a family: 2 parts and the whole.”", [T_PW(7, [5, 2]), T_PW(13, [7, 6])]),
+              FF(18, 11, 7)],
+    "exit": [FF(17, 9, 8),
+             S(["Put 13 counters on 2 ten frames.", "Add counters until there are 15: 2.", "Take the 2 away: 13."], ["Draw a number line 13 to 15.", "Jump 2 to 15. Jump back 2 to 13."],
+               "“13 and 2 make 15, so 15 − 2 = 13.”", [T_PW(15, [13, "?"]), {"k": "numberline", "from": 10, "to": 20, "jumps": [[13, 15, "+2"]]}])],
+}
+for sec in SUP:
+    assert len(SUP[sec]) == len(L[sec]), sec
+    for p, c in zip(L[sec], SUP[sec]): p["guide"] = p["guide"] + c
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we count in 5s.", steps=["Read 5, 10, 15.", "5 more is 20."], point="Counting in 5s adds 5 each time: the ones digit goes 5, 0, 5, 0.",
+        ell="Count aloud together with a clap on each number.", tier2="Show 5 fingers for each count.", watch="Writing 16. Response: “Count 5 more.”",
+        tools=[{"k": "numbertrack", "from": 5, "to": 20, "hide": [20], "marker": 5}],
+        support=dict(concrete=["Hold up hands: 5 fingers for each count.", "Count the hands: 5, 10, 15, 20."], visual=["Draw a number line in 5s.", "Jump 5 from 15: 20."],
+                     say="“Each hand is 5 more.”", tools=[{"k": "numberline", "from": 0, "to": 25, "step": 5, "jumps": [[15, 20, "+5"]]}, {"k": "hundred", "multiples": 5}])),
+    _gd(intro="In this box we compare 47 and 74.", steps=["Look at the tens.", "47 has 4 tens. 74 has 7 tens.", "Circle 74."], point="Compare the tens first: 7 tens is more than 4 tens.",
+        ell="Frame: “74 is greater than 47.”", tier2="Build both with rods and cubes.", watch="Circling 47 because 7 is big. Response: “Look at the tens first.”",
+        tools=[{"k": "compare", "a": 47, "b": 74}],
+        support=dict(concrete=["Build 47: 4 rods, 7 cubes. Build 74: 7 rods, 4 cubes.", "Line up the rods: 7 rods is longer."], visual=["Mark 47 and 74 on a 0 to 100 line.", "The one further right is greater."],
+                     say="“More tens means a greater number.”", tools=[{"k": "compare", "a": 47, "b": 74}, {"k": "numberline", "from": 0, "to": 100, "step": 10, "marks": [47, 74]}])),
+    _gd(intro="In this box we count the sides of a triangle.", steps=["Put a finger on one side.", "Go round: 1, 2, 3.", "Write 3."], point="A side is a straight edge; a triangle has 3.",
+        ell="Frame: “A triangle has 3 sides.”", tier2="Trace each side of a triangle tile.", watch="Counting a side twice. Response: “Stop at your start.”",
+        tools=[{"k": "shapes2d", "shape": "triangle", "show": ["sides"]}],
+        support=dict(concrete=["Hold a triangle tile.", "Run a finger along each side: 1, 2, 3."], visual=["Tick each side of the drawing.", "Count the ticks."],
+                     say="“Tri means 3: 3 sides.”", tools=[{"k": "shapes2d", "shape": "triangle", "show": ["sides"]}])),
+    _gd(intro="In this box we count the money.", steps=["10, 20.", "Then 5 more: 25.", "Write 25."], point="Count the biggest coins first, then count on.",
+        ell="Frame: “There is 25 dh.”", tier2="Give real or paper coins.", watch="Writing 3 (the number of coins). Response: “How much is each coin worth?”",
+        tools=[{"k": "coins", "coins": [10, 10, 5]}],
+        support=dict(concrete=["Lay the coins in order: 10, 10, 5.", "Touch and count on: 10, 20, 25."], visual=["Draw a number line 0 to 30.", "Jump 10, 10, 5."],
+                     say="“Each coin has its own value. We count on.”", tools=[{"k": "coins", "coins": [10, 10, 5]}, {"k": "numberline", "from": 0, "to": 30, "step": 5, "jumps": [[0, 10, "+10"], [10, 20, "+10"], [20, 25, "+5"]]}])),
+]
+for w, g in zip(L["warm4"], L["warm4_guides"]): w["guide"] = g

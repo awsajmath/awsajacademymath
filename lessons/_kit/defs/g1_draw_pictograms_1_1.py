@@ -22,8 +22,8 @@ WARM4 = [
     calc("8 + 6 =", "14", "Addition", "fluency"),
     Wm(wq("Circle the heavier one.", balance("melon", "apple", "left", s=70, W=300)) + choices(["melon", "apple"]), "melon",
        "Which is heavier?", "Mass", "last week"),
-    Wm(wq("Count the tally marks.", tally(13)) + big("{B}"), "13", "Count the tally marks.", "Data", "last month"),
-    calc("4 + 3 + 6 + 3 =", "16", "Add 4 numbers", "last term"),
+    calc("Half of 12 =", "6", "Halves", "last month"),
+    calc("20 + 30 =", "50", "Add 10s", "last term"),
 ]
 
 L = dict(
@@ -88,7 +88,7 @@ L = dict(
     ],
 )
 L["student_intro"] = "In this lesson we will draw pictograms. 1 symbol shows 1. Every pictogram has a key."
-finish_warm(L, WARM4, "Make 10 first with a ten frame; act out box 2; count the gate in 5s; add 4 + 6 first to make 10.")
+finish_warm(L, WARM4, "Make 10 first with a ten frame; act out box 2; share 12 cubes onto 2 plates for box 3; count ten rods for box 4.")
 
 L["guide_src"] = "Guide D · WRM Y2 · Summer · Block 3 · Step 4 · Draw pictograms (1-1)"
 L["guide_url"] = "https://drive.google.com/file/d/1ZNnjpXTfajBk93LZBelam87ywKS0SQwz/view"
@@ -97,7 +97,7 @@ L["guide"] = guide(
     dnm="1 symbol = 1, and every pictogram needs a key. Same symbol, same size, evenly spaced, lined up from the left. A row with no symbols is 0.",
     model="Real objects in a line with one counter on each (a 3-D pictogram), then the drawn pictogram with its key.",
     avoid="One symbol worth 2, 5 or 10 (the next lessons); hard-to-draw symbols.",
-    strands=["addition (fluency)", "mass (last week)", "data (last month)", "add 4 numbers (last term)"],
+    strands=["addition (fluency)", "mass (last week)", "halves (last month)", "add 10s (last term)"],
     checks=["Count a tally of 9.", "Double 3.", "Count 7 apples."],
     gate="if a child cannot match 1 to 1 (one counter on each object), stop: run the TA pre-teach with real objects and counters first.",
     vocab=[("pictogram", "a chart that uses symbols to show how many"), ("key", "tells what 1 symbol shows"),
@@ -190,3 +190,103 @@ attach(L, {
     ],
 })
 finish(L)
+
+# 26 Nov (Tim): tools pre-loaded with each problem's data, a visual / concrete support card on every problem, and
+# teacher wording + tools for each warm-up box.
+import re as _re  # noqa: E402
+from lessons import _gd  # noqa: E402
+
+
+def PG(cats, vals, unit="children", icon="circle", **k):
+    return {"k": "pictogram", "mode": "picture", "cats": cats, "vals": vals, "key": 1, "unit": unit, "icon": icon, **k}
+
+
+def TL(cats, counts):
+    return {"k": "tally", "cats": cats, "counts": counts}
+
+
+def S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return _gd(support=d)
+
+
+def DRAWP(cats, vals, unit, icon="circle", src="number"):
+    """support card: draw a 1-1 pictogram from the data."""
+    rows = ", ".join(f"{c} {v}" for c, v in zip(cats, vals))
+    first = "Count each tally first (the gate is 5). " if src == "tally" else ""
+    return S([first + f"Put 1 counter in a line for each one: {rows}.", "Line the rows up from the left.", "Count each line to check."],
+             ["Draw 1 circle for each counter, the same size.", "Start each row at the left.", "Write the key: 1 circle = 1."],
+             f"“1 circle shows 1. {vals[0]} {cats[0]}, so {vals[0]} circles.”", [PG(cats, vals, unit, icon), CT(max(vals))])
+
+
+TOOLS = {
+    "prereq": [[TL(["marks"], [9])], [{"k": "tenframe", "count": 3, "count2": 3}], [{"k": "objects", "kind": "apple", "n": 7, "color": "red"}]],
+    "ido": [[PG(["spotty", "stripy", "plain"], [5, 4, 6], "socks"), CT(6)], [TL(["cat", "dog", "bird"], [4, 6, 3]), PG(["cat", "dog", "bird"], [4, 6, 3], "animals")]],
+    "wedo": [[TL(["apple", "banana", "pear"], [7, 3, 5]), PG(["apple", "banana", "pear"], [7, 3, 5])],
+             [PG(["football", "tennis", "rugby"], [5, 0, 6], icon="square")],
+             [PG(["blue", "yellow", "green"], [6, 7, 5], "votes"), CT(7)]],
+    "youdo": [[PG(["red"], [4]), CT(4)], [PG(["cat", "dog"], [3, 5]), CT(5)], [PG(["square", "triangle"], [5, 3], "shapes"), CT(5)],
+              [TL(["pencil", "eraser", "ruler"], [4, 7, 6]), PG(["pencil", "eraser", "ruler"], [4, 7, 6], "items")],
+              [PG(["rice", "fish", "salad"], [6, 3, 4], icon="triangle", hideKey=True)], [CT(7), PG(["football"], [7])],
+              [PG(["sunflower", "daisy"], [4, 3], "flowers", "star"), {"k": "numberline", "from": 0, "to": 6, "marks": [4], "jumps": [[4, 3, "1 fewer"]]}],
+              [PG(["sunflower", "daisy", "tulip"], [4, 3, 5], "flowers", "star"), {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [4, 3, 5], "answer": 12}]],
+    "exit": [[PG(["blue", "red"], [5, 3], "votes"), CT(5)], [CT(8)]],
+}
+SUP = {
+    "prereq": [
+        S(["Make 1 bundle of 5 sticks and 4 more sticks.", "Count the bundle as 5, then 6, 7, 8, 9."], ["Point to the gate: say 5.", "Touch each mark after it: 6, 7, 8, 9."],
+          "“A gate is 5 marks. We count on from 5.”", [TL(["marks"], [9])]),
+        S(["Show 3 fingers on each hand.", "Count all: 6."], ["Draw 3 dots and 3 more dots.", "Count them all."], "“Double means the same again: 3 and 3.”", [{"k": "tenframe", "count": 3, "count2": 3}]),
+        S(["Put 1 counter on each apple.", "Count the counters: 7."], ["Cross off each apple as you count."], "“Touch each one once.”", [{"k": "objects", "kind": "apple", "n": 7, "color": "red"}]),
+    ],
+    "ido": [DRAWP(["spotty", "stripy", "plain"], [5, 4, 6], "socks"),
+            S(["Put a counter on each animal picture, one kind at a time.", "Move the cat counters into a line: 4. Then dogs: 6. Then birds: 3."],
+              ["Cross off each animal as you count.", "Draw 1 circle in the row for each one crossed off."], "“Count one kind at a time. 1 animal, 1 circle.”",
+              [TL(["cat", "dog", "bird"], [4, 6, 3]), PG(["cat", "dog", "bird"], [4, 6, 3], "animals")])],
+    "wedo": [DRAWP(["apple", "banana", "pear"], [7, 3, 5], "children", src="tally"),
+             S(["Make the chart with cubes: 5 football, 0 tennis, 6 rugby.", "Point to the tennis row: no cubes."], ["Count the squares in each row.", "The tennis row has none: write 0."],
+               "“No symbols means nobody chose it: 0.”", [PG(["football", "tennis", "rugby"], [5, 0, 6], icon="square")]),
+             DRAWP(["blue", "yellow", "green"], [6, 7, 5], "votes")],
+    "youdo": [DRAWP(["red"], [4], "children"), DRAWP(["cat", "dog"], [3, 5], "children"),
+              S(["Put a counter on each shape: squares, then triangles.", "Line them up: 5 and 3."], ["Cross off each shape as you count.", "Draw 5 circles, then 3 circles."],
+                "“1 shape, 1 circle.”", [PG(["square", "triangle"], [5, 3], "shapes"), CT(5)]),
+              DRAWP(["pencil", "eraser", "ruler"], [4, 7, 6], "items", src="tally"),
+              S(["Show a pictogram card with its key covered.", "Ask: “How many does 1 triangle show?” We can not tell."], ["Point to where the key goes.", "Draw the key: 1 triangle = 1 child."],
+                "“The key tells what 1 symbol shows.”", [PG(["rice", "fish", "salad"], [6, 3, 4], icon="triangle", hideKey=True)]),
+              S(["Put 7 counters in a line for 7 children.", "Put 6 counters under them, 1 under each.", "1 child has no counter."], ["Draw 7 circles under Sam's 6.", "Ring the one Sam missed."],
+                "“7 children need 7 circles, 1 for each.”", [CT(7), PG(["football"], [7])]),
+              S(["Make a line of 4 cubes for sunflowers.", "Make the daisy line 1 shorter: 3 cubes."], ["Draw 4 stars. Under them draw stars, stop 1 before the end: 3."],
+                "“1 fewer means 1 less than 4: 3.”", [PG(["sunflower", "daisy"], [4, 3], "flowers", "star"), {"k": "numberline", "from": 0, "to": 6, "jumps": [[4, 3, "1 fewer"]]}]),
+              S(["Put 1 cube on each star: 4, 3, 5.", "Join all the cubes in one tower.", "Count the tower: 12."], ["Draw a bar model: 4, 3 and 5 make the whole.", "Add 4 + 3 = 7, then 7 + 5 = 12."],
+                "“In total means all the rows together.”", [{"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [4, 3, 5], "answer": 12}])],
+    "exit": [DRAWP(["blue", "red"], [5, 3], "votes"),
+             S(["Put 8 counters in a line, 1 for each vote."], ["Draw 8 circles, 1 for each vote."], "“1 circle shows 1 vote. 8 votes, 8 circles.”", [CT(8)])],
+}
+for sec in SUP:
+    assert len(SUP[sec]) == len(L[sec]) == len(TOOLS[sec]), sec
+    for p, t, c in zip(L[sec], TOOLS[sec], SUP[sec]):
+        p["guide"] = _gd(tools=t) + _re.sub(r'^<div class="gtools" data-tools="[^"]*"></div>', "", p["guide"]) + c
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we add 8 and 6.", steps=["Start at 8.", "Make 10: 8 + 2.", "4 more: 14."], point="8 + 6 is 10 + 4: we move 2 to make a ten.",
+        ell="Frame: “8 + 6 = 14.”", tier2="Give 2 ten frames and counters.", watch="Answering 13. Response: “Start at 8, count on 6.”", tools=[{"k": "tenframe", "count": 8, "count2": 6}],
+        support=dict(concrete=["Put 8 counters in a ten frame.", "Add 6: 2 fill the frame, 4 go in the next.", "1 ten and 4: 14."], visual=["Draw a number line 8 to 14.", "Jump 2 to 10, then 4 to 14."],
+                     say="“Fill the ten first, then count the rest.”", tools=[{"k": "tenframe", "count": 8, "count2": 6}, {"k": "numberline", "from": 7, "to": 15, "jumps": [[8, 10, "+2"], [10, 14, "+4"]]}])),
+    _gd(intro="In this box we find the heavier one.", steps=["Look at the scale.", "The melon side is down.", "Circle melon."], point="The heavier side goes down.",
+        ell="Frame: “The melon is heavier.”", tier2="Hold a heavy and a light object, one in each hand.", watch="Circling the higher side. Response: “Heavy goes down.”",
+        tools=[{"k": "scale", "mode": "balance", "left": ["ball"], "right": ["apple"]}],
+        support=dict(concrete=["Put 2 objects on a balance.", "Watch which side goes down."], visual=["Draw the scale. Draw an arrow down on the heavy side."],
+                     say="“The heavier one pulls its side down.”", tools=[{"k": "scale", "mode": "balance", "left": ["ball"], "right": ["apple"]}])),
+    _gd(intro="In this box we find half of 12.", steps=["Share 12 onto 2 plates.", "1 each, again and again.", "6 on each plate."], point="Half is 1 of 2 equal parts: 6 + 6 = 12.",
+        ell="Frame: “Half of 12 is 6.”", tier2="Give 12 cubes and 2 plates.", watch="Writing 10 (taking 2 away). Response: “Share into 2 equal groups.”",
+        tools=[{"k": "equalgroups", "groups": 2, "each": 6, "total": 12}],
+        support=dict(concrete=["Take 12 cubes and 2 plates.", "Deal 1 to each plate until none are left.", "Count 1 plate: 6."], visual=["Draw 12 dots in 2 rows of 6.", "Ring 1 row."],
+                     say="“Double 6 is 12, so half of 12 is 6.”", tools=[{"k": "equalgroups", "groups": 2, "each": 6, "total": 12}])),
+    _gd(intro="In this box we add 2 tens and 3 tens.", steps=["20 is 2 tens.", "30 is 3 tens.", "5 tens is 50."], point="2 tens and 3 tens make 5 tens, like 2 + 3 = 5.",
+        ell="Frame: “2 tens and 3 tens is 5 tens: 50.”", tier2="Give ten rods.", watch="Writing 5. Response: “5 tens: how much is that?”",
+        tools=[{"k": "bundles", "tens": 5, "ones": 0}],
+        support=dict(concrete=["Take 2 ten rods and 3 ten rods.", "Count the rods in 10s: 10, 20, 30, 40, 50."], visual=["Draw 2 long lines and 3 long lines.", "Count in 10s."],
+                     say="“2 + 3 = 5, so 2 tens + 3 tens = 5 tens.”", tools=[{"k": "bundles", "tens": 5, "ones": 0}, {"k": "numberline", "from": 0, "to": 60, "step": 10, "jumps": [[20, 50, "+30"]]}])),
+]
+for w, g in zip(L["warm4"], L["warm4_guides"]): w["guide"] = g

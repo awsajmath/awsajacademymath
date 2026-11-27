@@ -1,0 +1,72 @@
+# QA wave 6, part 2 (G5)
+
+## G5_2_step_function_machines
+- [practice-level] warm4 box 3: 1.25 × 4 (G5 decimal × whole, not today's skill) -> 1,236 × 4 = 4,944 (G4 4-digit × 1-digit); strand + Guide "Warm-up" rotation updated
+- [support] support cards on 19 problems + 4 warm4_guides (intro, steps, point, ell, tier2, watch, tools, support)
+- [tools] support tools preloaded with each problem's machine / numbers (functionmachine, equalgroups, barmodel share, numberline jumps, ruletable, array, coins QR 14)
+- answers recomputed (15; ÷ 5; 10; 7; 5; 3/4; 7,12,17,52; 1; 48/48 × 24; 12; 5; 9,29,44,7; 5; 13; 7/15; × 10, + 10, × 4; QR 14; 19; 11): correct. No CCSS gaps listed. Exit 2 goes to Extra Practice by the renderer's half-page exit rule (Q6).
+
+## G5_Angles_in_polygons
+- [practice-level] warm4 box 3: "Convert 2.5 kg to grams" (G5 decimal conversion) -> "Convert 2 kg 500 g to grams" (G4 mixed units), answer 2,500 kept
+- [tools] wedo[0] tools pentagon/hexagon for a heptagon/octagon table -> octagon + column 180 × 5, 180 × 6; youdo[7] shapes2d "decagon" (not a shapes2d name) -> column 180 × 8; barmodel share answers added (108, 120); exit[0], exit[1] had no tools -> octagon + column 180 × 6 / share 1,080 by 8
+- [support] support cards on 20 problems + 4 warm4_guides; tools preloaded
+- answers recomputed (180; 360; 540; 3/540; 4/720; 108; 5/900, 6/1,080; False 540; 72; 720; 4; 900; 120; 144; 612/108; a 108; 150; 8/1,440; 1,080; 135): correct.
+
+## G5_Area_of_any_triangle
+- [repeat] warm4 box 2: "6 × 5 ÷ 2" (triangle area = today's skill) -> "A rectangle is 7 cm long and 4 cm wide. Find the area." (28, area of rectangles, last week)
+- [tools] prereq[2] barmodel equal (no each/answer) -> share 42 into 2, answer 21; exit[0], exit[1] had no tools -> arrays 6 × 8, 4 × 5
+- [support] support cards on 20 problems (rectangle-halving on geoboard / squared paper with each triangle's own base and height) + 4 warm4_guides; tools preloaded
+- [picture-mismatch] youdo[7] (height outside): the "6 cm" height label sits inside the triangle next to the slanted side (helper _yb51.tri puts it on the wider side) -> not fixed: helper; see Needs shared fix
+- answers recomputed (6; 18; 21; 9; 14; 12; 20; 30; a; 3; 12; 15; 8/3; 30; 36; F/T; 4; 12; 24; 10): correct.
+
+## G5_Compare_and_order_denominator
+- [unanswerable] ido[2], youdo[5], youdo[7] "Order from smallest to greatest": order3() only showed the fractions that change (3/8, 5/9, 7/9 never shown) -> order3 now draws the 3 given fractions on a top row first
+- [support] support cards on 20 problems (fraction strips cut into the common denominator, bars / number line with the problem's fractions) + 4 warm4_guides; tools preloaded (fractionlines marks, fractionbar den/shaded, coordgrid point B)
+- answers recomputed (8/20; 12; <; >; <; 3/8,1/2,3/4; <; >; <; No; >; >; <; >; <; 5/9,2/3,7/9; Amir; 7/12,5/8,3/4; <; True): correct. Warm-up at G4 level or not operations.
+- [layout-fill] ido[1] and the ★ bar problems draw small (check_layout WARN, not FAIL) -> not fixed: picture is a helper stack (_yb17 pcmp); fits the page cap
+
+## G5_Divide_a_fraction_by_an_integer
+- [tools] exit[0], exit[1] had no tools -> fractionbar 6 of 7 / 1 of 27
+- [support] support cards on 18 problems (deal fraction pieces into piles; fold every part to split; bars ringed into shares) + 4 warm4_guides; tools preloaded
+- [layout-fill] check row prints B (wide, full width) above A and C -> not fixed: renderer packing order; see Needs shared fix
+- answers recomputed (2; 3 sevenths; 3/5; 3/7; 1/27; 3/10; No 2/16; 1/8; 2/5; 2/11; 3/13, 2/17; 1/10, 1/27; a; T F T; 5/27; 2/10): correct. Warm-up G4 level (2/5 × 3 is 4.NF.4).
+
+## G5_Draw_pie_charts
+- [tools] generic grid tools replaced: prereq[1] -> column 360 ÷ 36; youdo[6] -> multchart 6s + protractor 120 / 96; youdo[7] -> barmodel 360 = 100 + 50 + 30 + 170 + ?; exit[0] had no tools -> datatable red/blue/green with answers + column 360 ÷ 24
+- [support] support cards on 16 problems (a ring of cubes, one per child, round a paper circle; protractor running totals) + 4 warm4_guides; tools preloaded
+- answers recomputed (360; 10; 25; 10° each: 50, 30, 180; 40/15/25/20; False 204; 1/4, 3/8, 1/4; 360/180/90; 2,1,3,2 parts; 90, 80, 70; c 90; chicken 120 fish 16; 350; 15°: 120, 150, 90): correct. Warm-up not above G4 for operations.
+
+## G5_Equivalent_fractions_decimals_and_percentages
+- [repeat] warm4 box 2: "3/5 = __%" (fraction to percent = today's skill) -> "50% of 36" (18, percent of an amount)
+- [repeat] exit[0] 44% as decimal and fraction (same as youdo[7] 44%) -> 36% = 0.36 = 36/100; exit[1] 14% or 0.4 (same as wedo[2] Amir) -> 35% or 0.6 (0.6); exit notes, Guide exits and tools updated
+- [tools] bare {"k": "pvchart"} on 6 problems -> pvchart O/t/h with each problem's decimal (0.1, 0.56, 0.09, 0.45, 0.27, 0.03) + decimalgrid; youdo[7] bare multchart -> col 4 + decimalgrid 44; exits had no tools -> decimalgrid 36 / 60 and 35
+- [support] support cards on 19 problems (hundred square shading + place value counters, fraction strip over a hundred square) + 4 warm4_guides; tools preloaded
+- answers recomputed (100; 80; 10; 56%/0.56; 80/100, 0.8, 80%; 9/100, 0.09; 7/10, 70/100, 70%; No 40%; 0.75, 3/4, 75/100; 31%; 45%; 0.27; 50%, 3/10, 0.25; b; 75/100, 0.75, 75%; Ali; 0.44, 11/25; 0.36; 0.6): correct.
+
+## G5_Fractions_as_division
+- [practice-level] warm4 box 2: 8/9 ÷ 4 (G5 fraction ÷ integer) -> 2/9 + 5/9 = 7/9 (G4 add like fractions); Guide warm-up rotation updated
+- [teacher-notes] "add a zero" trick in Guide Learn routine, I Do route, I Do watch, ido[2] say/watch, youdo[3] tell -> exchange the tenths left for hundredths and keep sharing (place value reason)
+- [tools] exit[0], exit[1] had no tools -> pvchart 1 + fractionbar 1/8; mixedfrac 7/3 + equalgroups 7 dates in 3 (remainder 1)
+- [support] support cards on 20 problems (paper pizzas / strips shared, counters exchanged on a place value chart, dates dealt into groups) + 4 warm4_guides; tools preloaded
+- answers recomputed (3; 10; 0.75; 3/4; 0.5; 0.75; 2÷3, 4÷7, 3/5; 0.8; 5 1/2, 5 and 6; No; 1÷3, 5÷8; 2/9, 7/10; 0.25; 0.375; b; T F T; 2 2/5, 2 and 3; 5 friends; 0.125; 2 1/3): correct. 0.375 / 0.125 answers are in a=.
+
+## G5_Long_division_with_remainders
+- [practice-level] warm4 box 2: 598 ÷ 13 (G5 long division by 2 digits) -> 936 ÷ 4 = 234 (G4 short division by 1 digit); Guide strands updated
+- [teacher-notes] prereq[2] tier2 "Cover the zeros: 80 ÷ 2" (trick) -> "800 is 80 tens and 20 is 2 tens: 80 tens ÷ 2 tens = 40"
+- [tools] prereq[2], wedo[2], youdo[2], exit[0], exit[1] had no tools -> column 800 ÷ 20 + numberline; column 380 ÷ 15; remainder counters/equalgroups; column 834 ÷ 18; column 500 ÷ 18. prereq[1] counters -> rows of 4 + equalgroups 3 × 4 r 1
+- [support] support cards on 20 problems (place value counters grouped by the divisor, multiples strip, what the remainder means in the story) + 4 warm4_guides; tools preloaded
+- answers recomputed (16s to 128; 3 r 1; 40; 22 r 7; 16; 14; 54 r 8; False 49 r 2; 26; 102 r 4; 50 r 10; 63 r 1; 5, 11; 43; 34; 27; QR 528; 32; 46 r 6; 28): correct.
+
+## G5_Multiply_fractions_by_integers
+- [practice-level] warm4 box 4: 3/4 + 1/8 (G5 unlike denominators) -> 3/8 + 4/8 = 7/8 (G4 like denominators)
+- [repeat] exit[0] 2/5 × 4 (= I Do 1) -> 3/7 × 4 = 12/7 = 1 5/7; exit[1] 2 2/5 × 3 (= You Do 5) -> 1 3/4 × 3 = 5 1/4; exit notes, Guide exits, tools updated
+- [spelling-style] youdo[7] steps "Grey" -> "Gray"
+- [tools] youdo[7], exit[0], exit[1] had no tools -> mixedfrac 2 1/4 + barmodel 9 + 3; fractionbar 12 sevenths + mixedfrac 12/7; mixedfrac 1 3/4
+- [support] support cards on 19 problems (k groups of fraction pieces, fill whole bars, jumps on a fraction number line, partition the mixed number) + 4 warm4_guides; tools preloaded
+- answers recomputed (6/7; 2 3/5; 4/6; 8/5 = 1 3/5; 6 3/5; 1 1/2; 1 2/3; 4 1/2; 14 tins; 6/7; 1 1/5; 8/9; a; 7 1/5; 2/3; True; 12 cm; 1 5/7; 5 1/4): correct.
+
+## G5_Numbers_to_1000000
+- [wording-sped-ell] "What number is shown?" (prereq A, I Do 1, You Do 1) and "What is the value of the _ in _?" (prereq C, You Do 2, exit 1) had no command verb -> "Write the number shown." / "Write the value of the _ in _."
+- [tools] exit[0], exit[1] had no tools -> pvchart 472,692 / pvchart 604,821 + partwhole
+- [support] support cards on 19 problems (place value counters on a chart with the problem's number, arrow cards / part-whole) + 4 warm4_guides; tools preloaded
+- answers recomputed (31,043; 2,000; 300; 512,407; 3,000; False 308,105; 247,130; 762,508; c; 430,562; 90,000; 352,140 parts; 142,300 and 41,230; <; 100,000; True; 70,000 / 7,000; 400,000; 4,000 and 800): correct; counter pictures match.

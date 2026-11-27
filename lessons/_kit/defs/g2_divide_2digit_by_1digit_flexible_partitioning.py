@@ -13,10 +13,10 @@ MC = lambda col: {"k": "multchart", "col": col, "upTo": 10}
 PVC = lambda n: {"k": "pvchart", "cols": ["T", "O"], "digits": n}
 
 WARM4 = [
-    calc("8 × 3 =", "24", "Multiplication facts", "fluency"),
-    calc("84 ÷ 4 =", "21", "Divide 2-digit by 1-digit", "last week"),
-    calc("24 × 3 =", "72", "Multiply 2-digit by 1-digit", "last month"),
-    Wm(wq("Write the missing number.") + big("452 − {B} = 400"), "52", "452 − ___ = 400", "Add and subtract", "last term"),
+    calc("5 × 4 =", "20", "Multiplication facts", "fluency"),
+    Wm(wq("Find half.") + big("Half of 18 = {B}"), "9", "Half of 18 = ___", "Fractions (halves)", "last term"),
+    calc("34 + 25 =", "59", "Add 2-digit numbers", "last month"),
+    Wm(wq("Write the missing number.") + big("86 − {B} = 60"), "26", "86 − ___ = 60", "Subtract", "last week"),
 ]
 
 L = dict(
@@ -53,31 +53,31 @@ L = dict(
         dict(prompt="Find 72 ÷ 4. Complete the parts.", svg=pwd(72, [40, None], 4), a="32; 10 + 8 = 18"),
         dict(prompt="Which partition helps you find 54 ÷ 3? Circle it.", work=mc(["50 and 4", "30 and 24", "40 and 14"]),
              a="b) 30 and 24 (both multiples of 3: 10 + 8 = 18)"),
-        dict(prompt="Tiny says: “54 ÷ 3 = 17. I did 50 ÷ 3 and 4 ÷ 3.” Circle True or False. Explain.",
-             work=TF + fr("54 ÷ 3 = {B}"), a="False. 50 and 4 are not multiples of 3. 30 and 24: 10 + 8 = 18."),
+        dict(prompt="Tiny says: “78 ÷ 3 = 25. I did 70 ÷ 3 and 8 ÷ 3.” Circle True or False. Explain.",
+             work=TF + fr("78 ÷ 3 = {B}"), a="False. 70 and 8 are not multiples of 3. 60 and 18: 20 + 6 = 26."),
     ],
     youdo=[
         dict(stars=1, prompt="Find 45 ÷ 3. Partition 45 into 30 and 15.", svg=pwd(45, [30, 15], 3), a="10 + 5 = 15"),
         dict(stars=1, prompt="Find 56 ÷ 4. Partition 56 into 40 and 16.", svg=pwd(56, [40, 16], 4), a="10 + 4 = 14"),
         dict(stars=1, prompt="Find 38 ÷ 2. Complete the parts.", svg=pwd(38, [20, None], 2), a="18; 10 + 9 = 19"),
-        dict(stars=2, prompt="Circle all the ways to partition 64 for ÷ 4.", work=mc(["60 and 4", "40 and 24", "32 and 32", "50 and 14"]),
+        dict(stars=2, prompt="Circle all the ways to partition 64 for ÷ 4.", work=mc(["54 and 10", "40 and 24", "32 and 32", "50 and 14"]),
              a="b) 40 and 24 and c) 32 and 32 (64 ÷ 4 = 16)"),
         cq("", "57 ÷ 3 =", "19 (30 ÷ 3 = 10, 27 ÷ 3 = 9)", stars=2),
         dict(stars=2, prompt="5 boxes hold 75 crayons. Each box holds the same. How many crayons are in each box?",
              work=fr("{B} crayons"), a="15 (50 ÷ 5 = 10, 25 ÷ 5 = 5)", multistep=True),
         dict(stars=3, prompt="Huda and her 3 friends share 92 beads equally. How many beads does each girl get?",
              work=fr("{B} beads"), a="23 (4 girls: 80 ÷ 4 = 20, 12 ÷ 4 = 3)", multistep=True),
-        dict(stars=3, prompt="Jack partitions 48 into 40 and 8 to divide by 3. Explain a better way.",
-             work=frs("48 = {B} + {B}", "48 ÷ 3 = {B}"), a="30 and 18 (both multiples of 3); 10 + 6 = 16"),
+        dict(stars=3, prompt="Jack partitions 75 into 70 and 5 to divide by 3. Explain a better way.",
+             work=frs("75 = {B} + {B}", "75 ÷ 3 = {B}"), a="60 and 15 (both multiples of 3); 20 + 5 = 25"),
     ],
     exit=[
-        dict(wide=True, prompt="Find 42 ÷ 3. Partition 42 into 2 multiples of 3.", svg=pwd(42, [None, None], 3), a="30 and 12; 10 + 4 = 14"),
-        dict(wide=True, prompt="Why partition 48 into 30 and 18 to divide by 3? Circle it.",
-             work=mc(["30 and 18 are multiples of 3", "30 and 18 are even", "48 is big"]), a="a) both are multiples of 3"),
+        dict(wide=True, prompt="Find 81 ÷ 3. Partition 81 into 2 multiples of 3.", svg=pwd(81, [None, None], 3), a="60 and 21; 20 + 7 = 27"),
+        dict(wide=True, prompt="Why partition 87 into 60 and 27 to divide by 3? Circle it.",
+             work=mc(["60 and 27 are multiples of 3", "60 and 27 are even", "87 is big"]), a="a) both are multiples of 3"),
     ],
 )
 L["student_intro"] = "In this lesson we will partition a number in a new way. Each part divides with none left."
-finish_warm(L, WARM4, "Give a multiplication chart for boxes 1 and 2, base 10 for box 3 and a number line for box 4.")
+finish_warm(L, WARM4, "Give counters for boxes 1 and 2, base 10 for box 3 and a number line for box 4.")
 
 L["guide_src"] = "Guide D · WRM Y3 · Spring · Block 1 · Step 8 · Divide a 2-digit number by a 1-digit number - flexible partitioning"
 L["guide_url"] = "https://drive.google.com/file/d/1HYXlsk8qb5urBO4-CXbCr_oGdLQUkw1s/view"
@@ -86,8 +86,7 @@ L["guide"] = guide(
     dnm="each part must be a multiple of the divisor (42 ÷ 3: 30 and 12, not 40 and 2). Then divide each part and add.",
     model="A part-whole model with ÷ on each part. Show why on a Tens | Ones chart: 1 ten is exchanged for 10 ones.",
     avoid="Short division; remainders; insisting on the tens and ones split every time.",
-    strands=["multiplication facts (fluency)", "divide 2-digit by 1-digit (last week)", "multiply 2-digit by 1-digit (last month)",
-             "add and subtract (last term)"],
+    strands=["multiplication facts (fluency)", "halves (last term)", "add 2-digit numbers (last month)", "subtract (last week)"],
     checks=["12, 18 and 30 are multiples of 3.", "12 ÷ 3 = 4.", "63 ÷ 3 = 21."],
     gate="if students cannot list multiples of 3 and 4, stop. Count in 3s on a number line and ring the multiples first.",
     vocab=[("partition", "split a number into parts: 42 = 30 + 12"), ("multiple", "a number in the times table: 30 and 12 are multiples of 3"),
@@ -101,12 +100,12 @@ L["guide"] = guide(
     ido_watch=["<b>Keeps 40 and 2:</b> “Does 40 share into 3 equal groups? Find a part in the 3 times table.”",
                "<b>Forgets to add:</b> “Put the 2 answers together.”"],
     talk="Partner A says the partition and why it works. Partner B divides each part and adds.",
-    wedo_watch=["<b>Agrees with Tiny:</b> “Is 50 a multiple of 3? Count in 3s: 48, 51.”", "<b>Circles 50 and 4:</b> “Test each part. Does 4 divide by 3?”"],
+    wedo_watch=["<b>Agrees with Tiny:</b> “Is 70 a multiple of 3? Count in 3s: 69, 72.”", "<b>Circles 50 and 4:</b> “Test each part. Does 4 divide by 3?”"],
     stuck="Give a multiplication chart. Read down the column for the divisor and find 2 numbers that add to the whole.",
     indep="Check every student's first ★ problem within 2 minutes. Read each problem aloud. Word problems have a grid to work on.",
     skip="Protect: partition into multiples, divide, add, on one model. Leave the Jack problem (★★★) until the split is secure.",
-    exits=["42 = 30 + 12; 10 + 4 = 14.", "Both parts are multiples of 3."],
-    show="Show Jack: “48 ÷ 3, I partition 40 and 8.” “Improve Jack's method.”",
+    exits=["81 = 60 + 21; 20 + 7 = 27.", "60 and 27 are both multiples of 3."],
+    show="Show Jack: “75 ÷ 3, I partition 70 and 5.” “Improve Jack's method.”",
     stems="“___ can be partitioned into ___ and ___.” “Both are multiples of ___.” “___ ÷ ___ = ___.”",
     support="Base 10, a part-whole mat, a multiplication chart, a list of multiples.",
 )
@@ -150,9 +149,9 @@ attach(L, {
         N("In this problem we choose a partition.", "Both parts must be multiples of 3. 30 and 24 are; 50 and 4 are not; 40 and 14 are not.",
           ["Test each part.", "30 and 24 both divide by 3.", "Circle b)."], "Frame: “___ and ___ are both multiples of 3.”",
           "Multiplication chart: is the number in the 3 column?", "Circling a). Response: “Does 4 divide by 3?”", tools=[MC(3)]),
-        N("In this problem we test Tiny's way.", "50 and 4 are not multiples of 3, so they do not divide. 30 and 24 do: 10 + 8 = 18.",
-          ["Is 50 a multiple of 3? No.", "Use 30 and 24.", "18. Circle False."], "Frame: “Tiny is wrong because ___.”", "Count in 3s to 54.",
-          "Circling True. Response: “Does 4 share into 3 groups?”", tools=[PW(54, [30, 24])]),
+        N("In this problem we test Tiny's way.", "70 and 8 are not multiples of 3, so they do not divide. 60 and 18 do: 20 + 6 = 26.",
+          ["Is 70 a multiple of 3? No.", "Use 60 and 18.", "26. Circle False."], "Frame: “Tiny is wrong because ___.”", "Count in 3s to 18.",
+          "Circling True. Response: “Does 8 share into 3 groups?”", tools=[PW(78, [60, 18])]),
     ],
     "youdo": [
         N("In this problem we divide each part.", "30 ÷ 3 = 10, 15 ÷ 3 = 5. 15.", ["30 ÷ 3 = 10.", "15 ÷ 3 = 5.", "10 + 5 = 15."],
@@ -164,7 +163,7 @@ attach(L, {
         N("In this problem we find the missing part.", "38 − 20 = 18. 20 ÷ 2 = 10, 18 ÷ 2 = 9. 19.", ["38 − 20 = 18.", "10 + 9 = 19."],
           "Frame: “38 is 20 and ___.”", "Base 10: 3 rods, 8 cubes. Exchange 1 rod.", "Writing 8. Response: “20 and 8 is only 28.”",
           tell="“The 2 parts add to 38.”", tools=[PW(38, [20, 18])]),
-        N("In this problem we circle all the good partitions.", "40 and 24, and 32 and 32, are multiples of 4. 60 and 4: 60 ÷ 4 does not share into tens. 50 and 14 are not multiples of 4.",
+        N("In this problem we circle all the good partitions.", "40 and 24, and 32 and 32, are multiples of 4. 54 and 10, and 50 and 14, are not multiples of 4.",
           ["Test each part: in the 4 times table?", "Circle every pair that works."], "Frame: “___ and ___ are multiples of 4.”",
           "Multiplication chart: the 4 column.", "Circling only 1. Response: “More than 1 split can work.”", tell="“More than 1 answer.”", tools=[MC(4)]),
         N("In this problem we divide on the grid.", "57 = 30 + 27. 10 + 9 = 19.", ["Partition: 30 and 27.", "30 ÷ 3 = 10.", "27 ÷ 3 = 9.", "19."],
@@ -176,14 +175,104 @@ attach(L, {
         N("In this problem we find the hidden number of girls.", "Huda and her 3 friends are 4 girls. 92 ÷ 4: 80 and 12. 20 + 3 = 23.",
           ["Count: Huda + 3 = 4.", "92 = 80 + 12.", "20 + 3 = 23."], "Frame: “There are ___ girls.”", "Draw 4 stick people.",
           "Dividing by 3. Response: “Count Huda too.”", tell="“Count Huda too.”", tools=[SH(92, 4)], reveals="Finds the hidden divisor (test format)."),
-        N("In this problem we improve Jack's method.", "40 and 8 are not multiples of 3. 30 and 18 are: 10 + 6 = 16.", ["Test 40 and 8: no.", "Use 30 and 18.", "16."],
-          "Frame: “A better way is ___ and ___ because ___.”", "Count in 3s to 18.", "Writing 40 and 8. Response: “Does 8 divide by 3?”",
-          tell="“Both parts must be in the 3 times table.”", reveals="Explains the flexible partition."),
+        N("In this problem we improve Jack's method.", "70 and 5 are not multiples of 3. 60 and 15 are: 20 + 5 = 25.", ["Test 70 and 5: no.", "Use 60 and 15.", "20 + 5 = 25."],
+          "Frame: “A better way is ___ and ___ because ___.”", "Count in 3s to 15.", "Writing 70 and 5. Response: “Does 5 divide by 3?”",
+          tell="“Both parts must be in the 3 times table.”", reveals="Explains the flexible partition.", tools=[PW(75, [60, 15])]),
     ],
     "exit": [
-        N("In this problem we partition and divide.", "30 and 12 are multiples of 3. 10 + 4 = 14.", ["Choose 30 and 12.", "10 + 4 = 14."], "Read the question aloud.",
-          "Read aloud; no prompting.", "Using 40 and 2. Note it.", reveals="Chooses a multiple split and adds."),
-        N("In this problem we explain the partition.", "30 and 18 are both multiples of 3, so both divide with none left.", ["Read the choices.", "Circle a)."],
-          "Read the choices aloud.", "Read aloud.", "Circling b). Note it.", reveals="Justifies the flexible split."),
+        N("In this problem we partition and divide.", "60 and 21 are multiples of 3. 20 + 7 = 27.", ["Choose 60 and 21.", "20 + 7 = 27."], "Read the question aloud.",
+          "Read aloud; no prompting.", "Using 80 and 1. Note it.", reveals="Chooses a multiple split and adds.", tools=[PW(81, [60, 21])]),
+        N("In this problem we explain the partition.", "60 and 27 are both multiples of 3, so both divide with none left.", ["Read the choices.", "Circle a)."],
+          "Read the choices aloud.", "Read aloud.", "Circling b). Note it.", reveals="Justifies the flexible split.", tools=[MC(3)]),
     ],
+})
+
+
+# ---------------------------------------------------------------- 26 Nov: support cards, warm-up guides (def-only)
+from lessons import _gd as _gd_s
+
+
+class _Gs(str):
+    pass
+
+
+def _S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _G(**kw):
+    g = _Gs(_gd_s(**kw)); g.kw = kw
+    return g
+
+
+def _add_support(L, cards):
+    for sec, lst in cards.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, s in zip(L[sec], lst):
+            g = p.get("guide")
+            kw = dict(getattr(g, "kw", None) or {})
+            if kw:
+                kw["support"] = s
+                p["guide"] = _G(**kw)
+            else:                                   # an older note string: add the card after it
+                assert g, (L["id"], sec, "no guide")
+                p["guide"] = str(g) + _gd_s(support=s)
+
+
+def _dv(n, a, b, d):
+    """support card: n ÷ d by partitioning n into a and b (both multiples of d)."""
+    t, o = divmod(n, 10)
+    return _S([f"Show {n}: {t} ten rods and {o} cubes.", f"Share the rods into {d} groups. If a rod is left, swap it for 10 cubes.",
+               f"Now the parts are {a} and {b}. Share them: {a // d} and {b // d} in each group.", f"Count 1 group: {n // d}."],
+              [f"Draw a part-whole model: {n} into {a} and {b}.", f"Write ÷ {d} under each part: {a // d} and {b // d}.", f"Add: {a // d} + {b // d} = {n // d}."],
+              f"“{a} and {b} are both multiples of {d}, so each part shares with none left.”",
+              [PVC(n), PW(n, [a, b]), SH(n, d)])
+
+
+L["warm4_guides"] = [
+    _G(intro="In this box we multiply 5 by 4.", steps=["Make 4 groups of 5.", "Count in 5s: 5, 10, 15, 20.", "Write 20."],
+       point="5 × 4 is 4 groups of 5, so we count in 5s 4 times.", ell="Frame: “4 groups of 5 is ___.”", tier2="Counters on 4 plates.",
+       watch="Writing 9 (adds). Response: “× means groups of.”", tools=[{"k": "array", "rows": 4, "cols": 5}],
+       support=_S(["Put 5 counters on each of 4 plates.", "Count in 5s: 20."], ["Draw 4 rows of 5 dots.", "Count each row: 5, 10, 15, 20."],
+                  "“4 groups of 5 is 20.”", [{"k": "equalgroups", "groups": 4, "each": 5, "total": 20}, {"k": "array", "rows": 4, "cols": 5}])),
+    _G(intro="In this box we find half of 18.", steps=["Share 18 into 2 equal groups.", "Count 1 group: 9.", "Write 9."],
+       point="Half means 2 equal parts, so we share 18 into 2 equal groups.", ell="Frame: “Half of 18 is ___.”", tier2="18 counters and 2 plates.",
+       watch="Writing 8 (takes 10). Response: “Are the 2 groups equal?”", tools=[{"k": "counters", "n": 18, "rows": 9}],
+       support=_S(["Take 18 counters.", "Share them onto 2 plates, 1 at a time.", "Count 1 plate: 9."], ["Draw a bar of 18 split into 2 equal parts.", "Each part is 9."],
+                  "“Half: 2 equal parts.”", [{"k": "barmodel", "mode": "share", "total": 18, "groups": 2, "each": 9}])),
+    _G(intro="In this box we add 34 and 25.", steps=["Add the tens: 30 + 20 = 50.", "Add the ones: 4 + 5 = 9.", "50 + 9 = 59."],
+       point="We add tens to tens and ones to ones because they are the same kind of thing.", ell="Frame: “34 + 25 = ___.”", tier2="Rods and cubes.",
+       watch="Writing 5 9 as 14 (adds all digits). Response: “Tens with tens, ones with ones.”", tools=[{"k": "column", "op": "+", "a": 34, "b": 25}],
+       support=_S(["Show 34 and 25 with rods and cubes.", "Put rods together: 5 tens.", "Put cubes together: 9 ones."], ["Draw a line from 34.", "Jump +20 to 54, then +5 to 59."],
+                  "“Tens with tens, ones with ones.”", [{"k": "bundles", "tens": 3, "ones": 4}, {"k": "numberline", "from": 30, "to": 60, "step": 1, "jumps": [[34, 54, "+20"], [54, 59, "+5"]]}])),
+    _G(intro="In this box we find the missing number.", steps=["Start at 60.", "Count on to 86: 26.", "Write 26."],
+       point="Take away and the part left make the whole: 60 + 26 = 86, so 86 − 26 = 60.", ell="Frame: “86 − ___ = 60.”", tier2="A number line 60 to 86.",
+       watch="Writing 146 (adds). Response: “Is 60 more or less than 86?”", tools=[{"k": "numberline", "from": 60, "to": 90, "step": 1, "jumps": [[60, 80, "+20"], [80, 86, "+6"]]}],
+       support=_S(["Show 86 with rods and cubes.", "Take away cubes and rods until 60 is left.", "Count what you took: 26."], ["Draw a bar: 86 split into 60 and ?.", "Count on from 60: +20, +6."],
+                  "“86 is 60 and 26.”", [{"k": "partwhole", "whole": 86, "parts": [60, "?"]}, {"k": "numberline", "from": 60, "to": 90, "step": 1, "jumps": [[60, 80, "+20"], [80, 86, "+6"]]}])),
+]
+
+_add_support(L, {
+    "prereq": [
+        _S(["Count in 3s with cubes: make towers of 3.", "Stop at 12, 18 and 30: these are multiples.", "20 cubes leave 2 over: not a multiple."],
+           ["Draw a number line 0 to 30. Hop in 3s.", "Ring the numbers you land on."], "“A multiple of 3 is a number we land on when we count in 3s.”",
+           [MC(3), {"k": "numberline", "from": 0, "to": 30, "step": 3, "marks": [12, 18, 20, 30]}]),
+        _S(["Share 12 counters onto 3 plates, 1 at a time.", "Count 1 plate: 4."], ["Draw 3 circles. Put 12 dots in turn.", "Each has 4."], "“12 shared into 3 is 4 each.”",
+           [SH(12, 3), {"k": "equalgroups", "groups": 3, "each": 4, "total": 12}]),
+        _dv(63, 60, 3, 3),
+    ],
+    "ido": [_dv(42, 30, 12, 3), _dv(51, 30, 21, 3), _dv(96, 80, 16, 4)],
+    "wedo": [_dv(48, 30, 18, 3), _dv(72, 40, 32, 4),
+             _S(["Show 54 with rods and cubes.", "Try each split: can each part share into 3 groups?", "Only 30 and 24 share with none left."],
+                ["Write each pair. Ring the parts in the 3 times table.", "Both ringed: 30 and 24."], "“Both parts must be multiples of 3.”", [MC(3), PW(54, [30, 24])]),
+             _dv(78, 60, 18, 3)],
+    "youdo": [_dv(45, 30, 15, 3), _dv(56, 40, 16, 4), _dv(38, 20, 18, 2),
+              _S(["Show 64 with rods and cubes.", "Try each split: share each part into 4 groups.", "40 and 24, 32 and 32 share with none left."],
+                 ["Write each pair. Ring the parts in the 4 times table.", "Both ringed: it works."], "“Both parts must be multiples of 4.”", [MC(4), PW(64, [40, 24])]),
+              _dv(57, 30, 27, 3), _dv(75, 50, 25, 5), _dv(92, 80, 12, 4), _dv(75, 60, 15, 3)],
+    "exit": [_dv(81, 60, 21, 3),
+             _S(["Show 87 with rods and cubes.", "Share 60 into 3 groups: 20 each. Share 27: 9 each.", "No cubes left over."], ["Draw 87 into 60 and 27.", "Ring both in the 3 times table."],
+                "“Multiples of 3 share into 3 with none left.”", [MC(3), PW(87, [60, 27])])],
 })

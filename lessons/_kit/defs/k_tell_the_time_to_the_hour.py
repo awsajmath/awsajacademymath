@@ -186,3 +186,82 @@ attach(L, {
           "Read the question aloud.", "Read aloud.", "Circling 5. Note it.", reveals="Knows o’clock = minute hand on 12."),
     ],
 })
+
+
+# ---------- QA qw1 (27 Nov): tools preloaded, visual / concrete support cards, warm-up teacher notes ----------
+from lessons import _gd as _lgd
+
+
+def _set(p, **upd):
+    kw = dict(getattr(p.get("guide"), "kw", None) or {})
+    assert kw, p.get("prompt") or p.get("q")
+    kw.update(upd); p["guide"] = gd(**kw)
+
+
+def _S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def read(h):                         # read an o'clock time
+    return _S([f"Use a big teaching clock. Set the long hand to 12 and the short hand to {h}.", "Put a finger on the short hand. Follow it to the number: " + str(h) + ".",
+               "Put a finger on the long hand: it points to 12, so it is o’clock.", f"Say: “It is {h} o’clock.”"],
+              [f"Draw an arrow along the short hand to the {h}.", "Color the long hand blue and ring the 12.", "Lay a 1 to 12 number track round the clock face: it is the same numbers."],
+              f"“The short hand tells the hour. The long hand on 12 means o’clock. So it is {h} o’clock.”", [CLK(h), {"k": "numbertrack", "from": 1, "to": 12, "marker": h}])
+
+
+def draw(h):                         # draw the hands for h o'clock
+    return _S([f"On a teaching clock, turn the long hand to 12 first.", f"Then turn the short hand to {h}.", "Check: the short hand is shorter and points at the number."],
+              [f"On the blank clock, draw a long line from the middle to 12.", f"Draw a short line from the middle to {h}."],
+              f"“At {h} o’clock the long hand points to 12 and the short hand points to {h}.”", [CLK(h)])
+
+
+for p, s in zip(L["prereq"], [
+    _S(["Lay number cards 1 to 12 in a line. Touch and say them.", "After 11 comes 12."], ["Number track 9 to 12: step 1 right from 11."], "“The numbers on a clock go 1 to 12. After 11 is 12.”",
+       [{"k": "numbertrack", "from": 1, "to": 12, "marker": 11}]),
+    _S(["Lay 2 pencils, a long one and a short one, from the middle of a paper clock.", "Point to the long one."], ["Trace the long blue hand with a finger. Trace the short hand."],
+       "“A clock has a long hand and a short hand. The long hand is the minute hand.”", [CLK(3)]),
+    _S(["Act it out: eat breakfast, then walk to lunch.", "Put the breakfast card first."], ["Draw a sun rising next to breakfast."], "“We eat breakfast in the morning, before lunch.”",
+       [{"k": "numcards", "from": 1, "to": 2, "label": "Order cards 1, 2"}]),
+]): _set(p, support=s, tools=s["tools"])
+for p, s in zip(L["ido"], [read(3), draw(10)]): _set(p, support=s)
+w1 = read(9); w1["concrete"] = ["Set 3 teaching clocks to 5, 9 and 2 o’clock.", "All the long hands point to 12. Look at the short hands.", "The short hand on 9: that clock is 9 o’clock."]
+w4 = read(5); w4["say"] = "“Tiny read the long hand. The long hand on 12 only tells o’clock. The short hand points to 5, so it is 5 o’clock.”"
+for p, s in zip(L["wedo"], [w1, read(8), draw(4), w4]): _set(p, support=s)
+pat = _S(["Set a teaching clock to 1 o’clock. Turn the long hand once all the way round: 2 o’clock.", "Again: 3 o’clock. Again: 4 o’clock."],
+         ["Number track 1 to 12: hop 1, 2, 3, then 4."], "“Each full turn of the long hand is 1 hour. After 3 o’clock comes 4 o’clock.”", [CLK(3), CLK(4)])
+lunch = _S(["Set one clock to 3 o’clock and one to 12 o’clock.", "Act out the school day: morning lessons, then lunch in the middle of the day."],
+           ["Draw the sun high in the sky at 12 o’clock."], "“Lunch is in the middle of the day, at about 12 o’clock.”", [CLK(12), CLK(3)])
+t4 = read(4); t4["say"] = "“The long hand points to 12, but the short hand tells the hour. It points to 4, so it is 4 o’clock, not 12 o’clock.”"
+kb = _S(["Set one clock to 6 o’clock (Kay) and one to 8 o’clock (Ben).", "Turn the hands on from 6 o’clock: 7, then 8. 6 comes first."],
+        ["Number track 1 to 12: ring 6 and 8. 6 comes before 8."], "“6 o’clock is earlier than 8 o’clock, so Kay goes to bed first.”",
+        [{"k": "clock", "time": "6:00", "to": "8:00"}])
+y = [read(2), read(6), read(11), draw(1), pat, lunch, t4, kb]
+for p, s in zip(L["youdo"], y): _set(p, support=s)
+_set(L["youdo"][4], tools=[CLK(3), CLK(4)])
+_set(L["youdo"][5], tools=[CLK(12), CLK(3)])
+_set(L["youdo"][7], tools=[{"k": "clock", "time": "6:00", "to": "8:00"}])
+e2 = draw(5); e2["say"] = "“At every o’clock time the long minute hand points to 12. At 5 o’clock the short hand points to 5.”"
+for p, s in zip(L["exit"], [read(2), e2]): _set(p, support=s)
+
+L["warm4_guides"] = [
+    _lgd(intro="In this box we count the cars.", steps=["Touch each car once.", "Count: 1 to 7.", "Write 7."], point="The last number we say is how many cars.",
+         ell="Frame: “There are ___ cars.”", tier2="Put a counter on each car.", watch="Counting one twice. Response: “Touch each one once.”",
+         tools=[{"k": "objects", "kind": "car", "n": 7}],
+         support=_S(["Put 7 toy cars or counters in a line. Move each one as you count."], ["Draw a dot on each car: 4 and 3."], "“The last number tells how many: 7.”",
+                    [{"k": "objects", "kind": "car", "n": 7}, {"k": "tenframe", "count": 7}])),
+    _lgd(intro="In this box we count the sides of a square.", steps=["Put a finger on one side.", "Count each side: 1, 2, 3, 4.", "Write 4."], point="A square has 4 straight sides, all the same length.",
+         ell="Frame: “A square has ___ sides.”", tier2="Trace a real square tile.", watch="Counting a side twice. Response: “Start at a dot. Go round once.”",
+         tools=[{"k": "shapes2d", "shape": "square", "show": ["sides"]}],
+         support=_S(["Make a square with 4 straws. Count the straws: 4."], ["Number each side of the square 1 to 4."], "“4 straight sides make a square.”",
+                    [{"k": "shapes2d", "shape": "square", "show": ["sides"]}])),
+    _lgd(intro="In this box we write the number for 1 ten and 7 ones.", steps=["The rod is 1 ten: 10.", "Count on the cubes: 11 to 17.", "Write 17."], point="1 ten and 7 ones is 17.",
+         ell="Frame: “1 ten and 7 ones is ___.”", tier2="Build it with a real rod and 7 cubes.", watch="Writing 71 or 8. Response: “The rod is 10. Count on.”",
+         tools=[{"k": "bundles", "tens": 1, "ones": 7}],
+         support=_S(["Lay 1 ten rod and 7 cubes.", "Say 10, then count on: 11 to 17."], ["Draw a long line and 7 dots. Write 10 and 7."], "“1 ten is 10. 10 and 7 more is 17.”",
+                    [{"k": "bundles", "tens": 1, "ones": 7}, {"k": "tenframe", "count": 17}])),
+    _lgd(intro="In this box we add 5 and 5.", steps=["Show 5 fingers.", "Show 5 more.", "Count all: 10.", "Write 10."], point="5 and 5 fill a ten frame: 10.",
+         ell="Frame: “5 and 5 make ___.”", tier2="Use 2 hands.", watch="Writing 55. Response: “Count both hands.”", tools=[{"k": "fingers", "n": 10}],
+         support=_S(["Put 5 red and 5 yellow counters on a ten frame."], ["Draw a full ten frame: 2 rows of 5."], "“2 rows of 5 fill the frame: 10.”", [{"k": "tenframe", "count": 5, "count2": 5}])),
+]
