@@ -533,3 +533,61 @@ L["warm4_guides"] = [
         support=S(["Lay out bundles of 10 straws one at a time: 10, 20, 30.", "Add 1 more bundle: 40."], ["Point down the last column of the hundred square: 10, 20, 30.", "The next one: 40."],
                   "“1 more ten each time: 40.”", [{"k": "bundles", "tens": 4, "ones": 0}, {"k": "hundred", "multiples": 10, "window": [1, 50]}])),
 ]
+
+# ---------- best tools (27 Nov; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------
+# A half is 1 of 2 EQUAL parts: cutting the shape into 2 parts (planned partition: equal, or the unequal non-example)
+# first; the built picture of the same halves (fraction circle for round things, fraction bar for bars, the shape's line
+# of symmetry for squares and triangles) second; folding paper and laying one part on the other (planned paperfold)
+# third. Concrete: the paper fold (or cut circle), visual: the shape drawn with its line and one half coloured.
+from lessons import set_best, set_support_tools  # noqa: E402
+PT = lambda shape, eq=True, **k: dict({"k": "partition", "shape": shape, "parts": 2, "shade": 1}, **({} if eq else {"unequal": True}), **k)
+SY = lambda shape: {"k": "shapes2d", "shape": shape, "show": ["symmetry"]}
+FC = lambda: {"k": "fractioncircles", "den": 2, "shaded": 1}
+FB = lambda den=2, sh=1: {"k": "fractionbar", "den": den, "shaded": sh}
+PFs = lambda **k: dict({"k": "paperfold", "shape": "square", "folds": ["half"], "shade": 1}, **k)
+PFr = lambda **k: dict({"k": "paperfold", "shape": "strip", "parts": 2, "shade": 1}, **k)
+CIR = lambda eq=True: [PT("circle", eq), FC(), SY("circle")]
+SQ = lambda eq=True: [PT("square", eq), SY("square"), PFs()]
+RE = lambda eq=True: [PT("rectangle", eq), FB(), PFr()]
+TR = lambda eq=True: [PT("triangle", eq), SY("triangle"), PFs(diagonal=True)]
+set_best(L, {
+    "warm": [
+        [{"k": "tenframe", "count": 5, "count2": 3}, {"k": "partwhole", "whole": "?", "parts": [5, 3], "answer": 8}, {"k": "fingers", "n": 8}],
+        [{"k": "tenframe", "count": 9}, {"k": "flashdots", "n": 9, "style": "tenframe", "seconds": 2}, {"k": "fingers", "n": 9}],
+        [{"k": "shapes2d", "shapes": ["circle", "square", "triangle"], "show": ["sides"], "hideNames": True}, {"k": "patternblocks", "pieces": ["triangle", "square"]}],
+        [{"k": "hundred", "multiples": 10, "window": [1, 50]}, {"k": "bundles", "tens": 4, "ones": 0}, {"k": "numberline", "from": 0, "to": 50, "step": 10, "marks": [10, 20, 30, {"at": 40, "show": "?", "answer": 40}]}],
+    ],
+    "prereq": [
+        [PT("rectangle"), SY("rectangle"), PFr()],
+        [PT("square", False), SY("square"), PFs()],
+        [{"k": "partition", "shape": "circle", "parts": 2, "shade": 2}, {"k": "fractioncircles", "den": 2, "shaded": 2}, FB(2, 2)],
+    ],
+    "ido": [CIR(), CIR(False)],
+    "wedo": [
+        CIR(),
+        [{"k": "partition", "shape": "circle", "parts": 2, "ways": 2}, FC(), SY("circle")],
+        [PT("square", ways=2), SY("square"), PT("triangle")],
+        SQ(False),
+    ],
+    "youdo": [
+        CIR(), RE(), [PT("square"), SY("square"), PFs(diagonal=True)], [{"k": "partition", "shape": "circle", "parts": 2, "ways": 2}, FC(), PT("circle", False)],
+        [{"k": "partition", "shape": "square", "parts": 2, "ways": 2}, SY("square"), PT("square", False)], TR(),
+        [FB(4, 2), {"k": "partition", "shape": "rectangle", "parts": 4, "shade": 2}, PFr(parts=4, shade=2)],
+        RE(False),
+    ],
+    "exit": [CIR(), [PT("square"), SY("square"), PFs(diagonal=True)]],
+})
+set_support_tools(L, {
+    "warm": [
+        ({"k": "tenframe", "count": 5, "count2": 3}, {"k": "dotcards", "n": 8, "layout": "line", "parts": [5, 3]}),
+        ({"k": "tenframe", "count": 9}, {"k": "tenframe", "count": 9}),
+        ({"k": "patternblocks", "pieces": ["triangle", "square"]}, {"k": "shapes2d", "shape": "triangle", "show": ["sides"]}),
+        ({"k": "bundles", "tens": 4, "ones": 0}, {"k": "hundred", "multiples": 10, "window": [1, 50]}),
+    ],
+    "prereq": [(PFr(shade=0), PT("rectangle", shade=0)), (PT("square", False), SY("square")), ({"k": "partition", "shape": "circle", "parts": 2, "shade": 2}, {"k": "fractioncircles", "den": 2, "shaded": 2})],
+    "ido": [(PT("circle"), FC()), (PT("circle", False), SY("circle"))],
+    "wedo": [(PT("circle"), FC()), (PT("circle", ways=2), [FC(), SY("circle")]), (PT("square", ways=2), [SY("square"), SY("triangle")]), (PT("square", False), SY("square"))],
+    "youdo": [(PT("circle"), FC()), (PFr(), FB()), (PFs(diagonal=True), SY("square")), (PT("circle", ways=2), FC()), (PFs(), SY("square")),
+              (PT("triangle"), SY("triangle")), (PFr(parts=4, shade=2), FB(4, 2)), (PFr(unequal=True), PT("rectangle", False))],
+    "exit": [(PT("circle"), FC()), (PFs(diagonal=True), SY("square"))],
+})

@@ -281,3 +281,50 @@ L["warm4_guides"] = [
        "Frame: “4 and 3 make 7.”", "Use 4 red and 3 yellow counters.", "Writing 43. Response: “Put them together and count.”", [{"k": "tenframe", "count": 7}, {"k": "fingers", "n": 7}],
        S(["Put 4 red and 3 yellow counters on a ten frame.", "Count all: 7."], ["Draw 4 dots and 3 dots.", "Count on from 4: 7."], "“4 and 3 make 7.”", [{"k": "partwhole", "whole": "?", "parts": [4, 3], "answer": 7}])),
 ]
+
+# ---------- best tools (27 Nov; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------
+# Using a number line to 20: the problem's line with the arrow (or the hop for 1 more / 1 less, the "?" boxes for
+# hidden numbers; the lesson's model) first; the 20 bead rekenrek (where the number sits: 10 and some more) or the number
+# track (a box for each number, the step before the line) second; counting on from a known mark third.
+# Counting crayons: one-to-one counting (planned countmat) and the ten frame.
+from lessons import set_best, set_support_tools  # noqa: E402
+NL = lambda lo, hi, **k: dict({"k": "numberline", "from": lo, "to": hi, "step": 1, "labels": "all"}, **k)
+Q = lambda *v: [{"at": x, "show": "?", "answer": x} for x in v]
+RK = lambda n: {"k": "rekenrek", "beads": 20, "show": n}
+TR = lambda lo, hi, **k: dict({"k": "numbertrack", "from": lo, "to": hi}, **k)
+ARROW = lambda n, lo=10, hi=20: [dict(NL(lo, hi, marks=Q(n)), labels=[lo, hi]), RK(n), TR(lo, hi, marker=n)]
+MORE = lambda n, d: [NL(10, 20, marks=[n] + Q(n + d), jumps=[[n, n + d, "+1" if d > 0 else "−1"]]), RK(n), TR(10, 20, marker=n, hide=[n + d])]
+HID = lambda lo, hi, *h: [NL(lo, hi, marks=Q(*h)), TR(lo, hi, hide=list(h)), {"k": "numcards", "from": lo, "to": hi, "hide": list(h)}]
+CNT = lambda n: [{"k": "countmat", "n": n, "kind": "counter", "layout": "line"}, {"k": "tenframe", "count": n, **({"frames": 2} if n > 10 else {})}, {"k": "counters", "n": n, "rows": 5}]
+set_best(L, {
+    "warm": [
+        [{"k": "tenframe", "count": 9}, {"k": "flashdots", "n": 9, "style": "tenframe", "seconds": 2}, {"k": "fingers", "n": 9}],
+        [TR(10, 15, hide=[14], marker=13), {"k": "tenframe", "count": 14, "frames": 2}, RK(14)],
+        [{"k": "compare", "a": 8, "b": 5}, {"k": "cube", "towers": [8, 5]}, NL(0, 10, marks=[5, 8])],
+        [{"k": "tenframe", "count": 4, "count2": 3}, {"k": "partwhole", "whole": "?", "parts": [4, 3], "answer": 7}, {"k": "fingers", "n": 7}],
+    ],
+    "prereq": [[TR(10, 14, hide=[12, 14]), NL(10, 14, marks=Q(12, 14)), {"k": "numcards", "from": 10, "to": 14, "hide": [12, 14]}],
+               [TR(12, 18, marker=15, hide=[16]), RK(15), NL(10, 20, jumps=[[15, 16, "+1"]])],
+               [TR(12, 18, marker=15, hide=[14]), RK(15), NL(10, 20, jumps=[[15, 14, "−1"]])]],
+    "ido": [ARROW(8, 0, 10), MORE(12, 1), HID(10, 20, 15, 16, 17)],
+    "wedo": [MORE(12, -1), ARROW(18), HID(10, 20, 12, 15, 18), [dict(NL(0, 10, marks=Q(9)), labels=[0, 10]), TR(0, 10, marker=9), {"k": "cube", "n": 9}]],
+    "youdo": [HID(0, 10, 3, 6, 8), MORE(16, 1), CNT(8), ARROW(13), CNT(14), MORE(19, -1),
+              [NL(10, 20, marks=[10, 13, 20], jumps=[[13, 12, ""], [12, 11, ""], [11, 10, ""]]), TR(10, 20, marker=13), RK(13)],
+              [dict(NL(10, 20, marks=[15] + Q(17)), labels=[10, 15, 20]), RK(17), TR(10, 20, marker=17)]],
+    "exit": [CNT(9), [NL(10, 20, marks=[14] + Q(13, 15), jumps=[[14, 15, "+1"], [14, 13, "−1"]]), RK(14), TR(10, 20, marker=14, hide=[13, 15])]],
+})
+set_support_tools(L, {
+    "warm": [
+        ({"k": "tenframe", "count": 9}, {"k": "tenframe", "count": 9}),
+        ({"k": "tenframe", "count": 14, "frames": 2}, TR(10, 15, hide=[14])),
+        ({"k": "cube", "towers": [8, 5]}, {"k": "compare", "a": 8, "b": 5}),
+        ({"k": "tenframe", "count": 4, "count2": 3}, {"k": "partwhole", "whole": "?", "parts": [4, 3], "answer": 7}),
+    ],
+    "prereq": [({"k": "numcards", "from": 10, "to": 14, "hide": [12, 14]}, TR(10, 14, hide=[12, 14])), (RK(15), TR(12, 18, marker=15, hide=[16])), (RK(15), TR(12, 18, marker=15, hide=[14]))],
+    "ido": [(TR(0, 10), NL(0, 10, marks=[8])), (RK(12), NL(10, 20, marks=[12], jumps=[[12, 13, "+1"]])), (TR(10, 20, hide=[15, 16, 17]), NL(10, 20, marks=Q(15, 16, 17)))],
+    "wedo": [(RK(12), NL(10, 20, marks=[12], jumps=[[12, 11, "−1"]])), (RK(18), NL(10, 20, marks=[18])), (TR(10, 20, hide=[12, 15, 18]), NL(10, 20, marks=Q(12, 15, 18))), (TR(0, 10, marker=9), NL(0, 10, marks=[9]))],
+    "youdo": [(TR(0, 10, hide=[3, 6, 8]), NL(0, 10, marks=Q(3, 6, 8))), (RK(16), NL(10, 20, marks=[16], jumps=[[16, 17, "+1"]])), ({"k": "counters", "n": 8}, {"k": "tenframe", "count": 8}),
+              (RK(13), NL(10, 20, marks=[13])), ({"k": "counters", "n": 14}, {"k": "tenframe", "count": 14, "frames": 2}), (RK(19), NL(10, 20, marks=[19], jumps=[[19, 18, "−1"]])),
+              (TR(10, 20, marker=13), NL(10, 20, marks=[10, 13, 20])), (RK(17), NL(10, 20, marks=[15, 17]))],
+    "exit": [({"k": "counters", "n": 9}, {"k": "tenframe", "count": 9}), (RK(14), NL(10, 20, marks=[14], jumps=[[14, 15, "+1"], [14, 13, "−1"]]))],
+})

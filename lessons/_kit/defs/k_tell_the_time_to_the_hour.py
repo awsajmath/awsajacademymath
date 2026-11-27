@@ -265,3 +265,50 @@ L["warm4_guides"] = [
          ell="Frame: “5 and 5 make ___.”", tier2="Use 2 hands.", watch="Writing 55. Response: “Count both hands.”", tools=[{"k": "fingers", "n": 10}],
          support=_S(["Put 5 red and 5 yellow counters on a ten frame."], ["Draw a full ten frame: 2 rows of 5."], "“2 rows of 5 fill the frame: 10.”", [{"k": "tenframe", "count": 5, "count2": 5}])),
 ]
+
+# ---------- best tools (27 Nov; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------
+# O'clock: the teaching clock at that time (long hand on 12, the short hand names the hour) first; the hour on a 1 to 12
+# number track (the clock face's numbers laid in a line: the short hand is a marker on it) second; the same clock with
+# the time hidden as digital (tap to show) or the next hour third. Order of times / the day: a time line (planned
+# timeline) and sequence cards (planned seqcards events).
+from lessons import set_best, set_support_tools  # noqa: E402
+CL = lambda h, **k: dict({"k": "clock", "time": f"{h}:00"}, **k)
+TR = lambda h: {"k": "numbertrack", "from": 1, "to": 12, "marker": h}
+OC = lambda h: [CL(h), TR(h), CL(h, digital=True)]
+DR = lambda h: [CL(h), CL(12), TR(h)]
+set_best(L, {
+    "warm": [
+        [{"k": "countmat", "n": 7, "kind": "car", "layout": "line"}, {"k": "objects", "kind": "car", "n": 7}, {"k": "tenframe", "count": 7}],
+        [{"k": "shapes2d", "shape": "square", "show": ["sides"]}, {"k": "geoboard", "size": 5, "shapes": [[[0, 0], [3, 0], [3, 3], [0, 3]]], "show": ["sides"]}],
+        [{"k": "bundles", "tens": 1, "ones": 7}, {"k": "tenframe", "count": 17, "frames": 2}, {"k": "pvchart", "cols": ["T", "O"], "digits": 17, "show": "hidden"}],
+        [{"k": "tenframe", "count": 5, "count2": 5}, {"k": "fingers", "n": 10}, {"k": "cube", "towers": [5, 5]}],
+    ],
+    "prereq": [
+        [TR(11), {"k": "numcards", "from": 1, "to": 12, "hide": [12]}, CL(11)],
+        [CL(3), {"k": "unitmeasure", "mode": "length", "items": [{"name": "long hand", "len": 8, "color": "blue"}, {"name": "short hand", "len": 5, "color": "black"}]}],
+        [{"k": "seqcards", "set": "events", "cards": ["breakfast", "lunch"]}, {"k": "numcards", "from": 1, "to": 2}],
+    ],
+    "ido": [OC(3), DR(10)],
+    "wedo": [[CL(9), TR(9), CL(5)], OC(8), DR(4), [CL(5), CL(12), TR(5)]],
+    "youdo": [OC(2), OC(6), [CL(11), CL(12), TR(11)], DR(1),
+              [CL(4), {"k": "numbertrack", "from": 1, "to": 12, "marker": 3, "hide": [4]}, {"k": "clock", "time": "3:00", "to": "4:00"}],
+              [CL(12), {"k": "seqcards", "set": "events", "cards": ["wake up", "school", "lunch", "home", "bed"]}, CL(3)],
+              [CL(4), CL(12), TR(4)],
+              [{"k": "timeline", "start": "6:00", "end": "8:00", "ticks": 30}, CL(6, to="8:00"), {"k": "numbertrack", "from": 1, "to": 12, "marker": 6}]],
+    "exit": [OC(2), [CL(5), CL(12), TR(5)]],
+})
+set_support_tools(L, {
+    "warm": [
+        ({"k": "tenframe", "count": 7}, {"k": "objects", "kind": "car", "n": 7}),
+        ({"k": "geoboard", "size": 5, "shapes": [[[0, 0], [3, 0], [3, 3], [0, 3]]], "show": ["sides"]}, {"k": "shapes2d", "shape": "square", "show": ["sides"]}),
+        ({"k": "bundles", "tens": 1, "ones": 7}, {"k": "tenframe", "count": 17, "frames": 2}),
+        ({"k": "tenframe", "count": 5, "count2": 5}, {"k": "tenframe", "count": 10}),
+    ],
+    "prereq": [({"k": "numcards", "from": 1, "to": 12}, {"k": "numbertrack", "from": 9, "to": 12, "marker": 11}), (CL(3), CL(3)),
+               ({"k": "seqcards", "set": "events", "cards": ["breakfast", "lunch"]}, {"k": "seqcards", "set": "events", "cards": ["breakfast", "lunch"]})],
+    "ido": [(CL(3), TR(3)), (CL(10), CL(10))],
+    "wedo": [(CL(9), TR(9)), (CL(8), TR(8)), (CL(4), CL(4)), (CL(5), TR(5))],
+    "youdo": [(CL(2), TR(2)), (CL(6), TR(6)), (CL(11), TR(11)), (CL(1), CL(1)), ({"k": "clock", "time": "1:00", "to": "4:00"}, {"k": "numbertrack", "from": 1, "to": 12, "marker": 4}),
+              (CL(12), {"k": "seqcards", "set": "events", "cards": ["morning lessons", "lunch", "home"]}), (CL(4), TR(4)), (CL(6, to="8:00"), {"k": "numbertrack", "from": 1, "to": 12, "marker": 6})],
+    "exit": [(CL(2), TR(2)), (CL(5), CL(5))],
+})

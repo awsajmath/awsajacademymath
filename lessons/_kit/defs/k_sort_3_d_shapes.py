@@ -269,3 +269,66 @@ L["warm4_guides"] = [
          support=_S(["Build 15: 1 ten rod and 5 cubes. Build 51: 5 ten rods and 1 cube.", "51 has more."], ["Find 15 and 51 on a hundred square: 51 is further on."],
                     "“51 has 5 tens; 15 has only 1 ten. So 51 is greater.”", [{"k": "compare", "a": 15, "b": 51}, {"k": "bundles", "tens": 5, "ones": 1}])),
 ]
+
+# ---------- best tools (27 Nov; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------
+# Sorting solids and saying the rule (name, flat faces or a curved surface, rolls or stacks): the sorter with the
+# problem's solids in labelled hoops first; the 3D shapes tool with the same solids (turn them, tap the faces and the
+# curved surface) second; the faces laid out flat (faces2d: an all-flat solid stacks, a curved one rolls) third.
+from lessons import set_best, set_support_tools  # noqa: E402
+SO = lambda items, groups: {"k": "sorter", "items": items, "groups": groups}
+S3 = lambda *s: {"k": "shapes3d", "shapes": list(s), "show": ["faces"]}
+F2 = lambda *s: {"k": "shapes3d", "shapes": list(s), "show": ["faces2d"]}
+FC = ["only flat faces", "curved surface"]
+set_best(L, {
+    "warm": [
+        [{"k": "hundred", "window": [1, 20], "multiples": 5}, {"k": "fingers", "n": 10}, {"k": "numberline", "from": 0, "to": 20, "step": 5, "jumps": [[0, 5, "+5"], [5, 10, "+5"], [10, 15, "+5"]]}],
+        [{"k": "tenframe", "count": 5, "count2": 5}, {"k": "fingers", "n": 10}, {"k": "cube", "towers": [5, 5]}],
+        [S3("sphere", "cube", "cone"), F2("cube"), {"k": "dice", "n": 1, "value": 6}],
+        [{"k": "bundles", "tens": 5, "ones": 1}, {"k": "compare", "a": 15, "b": 51}, {"k": "hundred", "shade": [15, 51]}],
+    ],
+    "prereq": [
+        [S3("sphere", "cylinder"), SO(["sphere", "cylinder"], ["round all over", "not round all over"])],
+        [S3("cylinder", "cube"), F2("cylinder", "cube")],
+        [S3("cube", "sphere"), SO(["cube", "sphere"], ["rolls", "does not roll"])],
+    ],
+    "ido": [[SO(["A ball", "B box", "C can", "D dice"], FC), S3("sphere", "cuboid", "cylinder", "cube"), F2("sphere", "cuboid", "cylinder", "cube")]],
+    "wedo": [
+        [SO(["cube", "cube", "sphere", "cube"], ["cubes", "not a cube"]), S3("cube", "sphere"), F2("cube", "sphere")],
+        [SO(["A box", "B ball", "C dice"], ["stacks", "does not stack"]), S3("cuboid", "sphere", "cube"), F2("cuboid", "sphere", "cube")],
+        [SO(["red cone", "blue cone", "red cylinder", "blue cylinder"], ["cones", "cylinders"]), S3("cone", "cylinder"), F2("cone", "cylinder")],
+        [S3("cylinder"), F2("cylinder"), {"k": "objects", "items": [{"kind": "cup", "n": 1}]}],
+    ],
+    "youdo": [
+        [SO(["cylinder", "cuboid", "cylinder"], ["cylinders", "not a cylinder"]), S3("cylinder", "cuboid"), F2("cylinder", "cuboid")],
+        [SO(["A can", "B box", "C ball"], ["rolls", "does not roll"]), S3("cylinder", "cuboid", "sphere"), {"k": "objects", "items": [{"kind": "cup", "n": 1}, {"kind": "cube", "n": 1}, {"kind": "ball", "n": 1}]}],
+        [SO(["sphere", "sphere", "cube"], ["spheres", "not a sphere"]), S3("sphere", "cube", "cone"), F2("sphere", "cube")],
+        [SO(["A cone", "B cube", "C cylinder", "D pyramid"], FC), S3("cone", "cube", "cylinder", "square pyramid"), F2("cone", "cube", "cylinder", "square pyramid")],
+        [S3("cone", "square pyramid", "cuboid"), F2("cone", "square pyramid"), SO(["party hat", "tent", "box"], ["cone", "not a cone"])],
+        [SO(["circle", "cube", "triangle", "cylinder", "square", "cone"], ["flat", "solid"]), S3("cube", "cylinder", "cone"), {"k": "shapes2d", "shapes": ["circle", "triangle", "square"]}],
+        [SO(["cube", "cuboid", "pyramid", "sphere", "cone"], FC), S3("cube", "cuboid", "square pyramid", "sphere", "cone"), F2("cube", "cuboid", "square pyramid", "sphere", "cone")],
+        [SO(["A ball", "B dice", "C ball", "D can"], ["spheres", "not spheres"]), S3("sphere", "cube", "cylinder")],
+    ],
+    "exit": [[SO(["cone", "cone", "cube"], ["cones", "not a cone"]), S3("cone", "cube"), F2("cone", "cube")],
+             [SO(["A ball", "B dice", "C can"], ["rolls", "does not roll"]), S3("sphere", "cube", "cylinder"), {"k": "objects", "items": [{"kind": "ball", "n": 1}, {"kind": "cube", "n": 1}, {"kind": "cup", "n": 1}]}]],
+})
+set_support_tools(L, {
+    "warm": [
+        ({"k": "fingers", "n": 10}, {"k": "hundred", "window": [1, 20], "multiples": 5}),
+        ({"k": "tenframe", "count": 5, "count2": 5}, {"k": "tenframe", "count": 10}),
+        ({"k": "dice", "n": 1, "value": 6}, F2("cube")),
+        ({"k": "bundles", "tens": 1, "ones": 5}, {"k": "hundred", "shade": [15, 51]}),
+    ],
+    "prereq": [(S3("sphere", "cylinder"), S3("sphere", "cylinder")), (S3("cylinder", "cube"), F2("cylinder")), (S3("cube", "sphere"), S3("cube", "sphere"))],
+    "ido": [(SO(["A ball", "B box", "C can", "D dice"], FC), S3("sphere", "cuboid", "cylinder", "cube"))],
+    "wedo": [(S3("cube", "sphere"), SO(["cube", "cube", "sphere", "cube"], ["cubes", "not a cube"])), (S3("cuboid", "sphere", "cube"), F2("cuboid", "cube")),
+             (SO(["red cone", "blue cone", "red cylinder", "blue cylinder"], ["cones", "cylinders"]), S3("cone", "cylinder")), (S3("cylinder"), F2("cylinder"))],
+    "youdo": [(S3("cylinder", "cuboid"), SO(["cylinder", "cuboid", "cylinder"], ["cylinders", "not a cylinder"])),
+              ({"k": "objects", "items": [{"kind": "cup", "n": 1}, {"kind": "cube", "n": 1}, {"kind": "ball", "n": 1}]}, S3("sphere", "cylinder", "cube")),
+              (S3("sphere", "cube"), SO(["sphere", "sphere", "cube"], ["spheres", "not a sphere"])),
+              (SO(["A cone", "B cube", "C cylinder", "D pyramid"], FC), S3("cone", "cube", "cylinder", "square pyramid")),
+              (S3("cone", "square pyramid", "cuboid"), F2("cone", "square pyramid", "cuboid")),
+              (SO(["circle", "cube", "triangle", "cylinder", "square", "cone"], ["flat", "solid"]), [{"k": "shapes2d", "shapes": ["circle", "triangle", "square"]}, S3("cube", "cylinder", "cone")]),
+              (S3("cube", "cuboid", "square pyramid", "sphere", "cone"), SO(["cube", "cuboid", "pyramid", "sphere", "cone"], ["flat", "curved"])),
+              (S3("sphere", "cube", "cylinder"), SO(["A ball", "B dice", "C ball", "D can"], ["spheres", "not spheres"]))],
+    "exit": [(S3("cone", "cube"), SO(["cone", "cone", "cube"], ["cones", "not a cone"])), ({"k": "objects", "items": [{"kind": "ball", "n": 1}, {"kind": "cube", "n": 1}, {"kind": "cup", "n": 1}]}, S3("sphere", "cube", "cylinder"))],
+})

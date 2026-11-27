@@ -372,3 +372,59 @@ L["warm4_guides"] = [
         support=S(["Lay out 7 bundles of 10 straws.", "Touch each and count: 10, 20, 30, 40, 50, 60, 70."], ["Draw 7 long sticks.", "Write 10, 20, 30 ... under them."], "“7 tens is 70.”",
                   [{"k": "bundles", "tens": 7, "ones": 0}, {"k": "hundred", "multiples": 10, "window": [1, 70]}])),
 ]
+
+# ---------- best tools (27 Nov; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------
+# Take away by crossing out (First, Then, Now): the problem's pictures to cross out one at a time (picture counters;
+# the page's model) first; the story acted out in its scene so "then 3 fly away" is seen and the sentence builds
+# (planned storymat) second; the part-whole with the whole and the part taken away, the bridge to 5 - 3 = 2, third.
+from lessons import set_best, set_support_tools  # noqa: E402
+OB = lambda kind, n, color=None: {"k": "objects", "items": [dict({"kind": kind, "n": n}, **({"color": color} if color else {}))]}
+ST = lambda scene, item, a, b: {"k": "storymat", "scene": scene, "item": item, "start": a, "change": b, "action": "leave", "show": "sentence", "answer": a - b}
+PQ = lambda a, b: {"k": "partwhole", "whole": a, "parts": [b, "?"], "answer": a - b}
+TF = lambda a: {"k": "tenframe", "count": a}
+TA = lambda pic, scene, item, a, b: [pic, ST(scene, item, a, b), PQ(a, b)]
+set_best(L, {
+    "warm": [
+        [{"k": "countmat", "n": 7, "kind": "star", "layout": "line"}, OB("star", 7, "yellow"), TF(7)],
+        [{"k": "shapes2d", "shapes": ["square", "circle", "triangle"], "show": ["sides"], "hideNames": True}, {"k": "patternblocks", "pieces": ["square", "triangle"]}],
+        [{"k": "numberline", "from": 0, "to": 20, "marks": [13, 20, 8]}, {"k": "cube", "towers": [13, 20, 8]}, {"k": "tenframe", "frames": 2, "count": 10, "count2": 10}],
+        [{"k": "bundles", "tens": 7, "ones": 0}, {"k": "hundred", "multiples": 10, "window": [1, 70]}, {"k": "rod", "n": 7}],
+    ],
+    "prereq": [
+        [{"k": "countmat", "n": 6, "kind": "apple", "layout": "line"}, OB("apple", 6, "red"), TF(6)],
+        [{"k": "partwhole", "whole": "?", "parts": [3, 2], "answer": 5}, {"k": "dotcards", "n": 5, "layout": "frame", "parts": [3, 2]}, {"k": "partmat", "whole": 5, "parts": [3, 2], "start": "parts"}],
+        [PQ(4, 3), {"k": "partmat", "whole": 4, "parts": [3, 1], "start": "whole", "hide": "part"}, TF(4)],
+    ],
+    "ido": [TA(OB("fish", 5), "tree", "bird", 5, 3), TA(OB("apple", 7, "red"), "plate", "apple", 7, 5)],
+    "wedo": [
+        TA({"k": "counters", "n": 6, "rows": 6}, "bus", "child", 6, 2),
+        [OB("car", 7), ST("park", "car", 7, 2), {"k": "equationbalance", "left": "7 − 2", "right": "9", "show": "cubes"}],
+        TA(TF(8), "plate", "counter", 8, 3),
+        TA(TF(10), "plate", "counter", 10, 4),
+    ],
+    "youdo": [
+        TA({"k": "counters", "n": 5, "rows": 5}, "pond", "frog", 5, 1),
+        TA(OB("ball", 6), "beach", "ball", 6, 3),
+        [{"k": "cube", "n": 5}, PQ(5, 4), TF(5)],
+        TA(OB("apple", 9, "red"), "plate", "apple", 9, 4),
+        TA(TF(8), "plate", "candy", 8, 3),
+        [{"k": "partwhole", "whole": "?", "parts": [3, 2], "answer": 5}, {"k": "storymat", "scene": "plate", "item": "counter", "start": "?", "change": 2, "action": "leave", "show": "sentence", "answer": 5}, {"k": "tenframe", "count": 3, "count2": 2}],
+    ],
+    "exit": [TA(TF(6), "plate", "cookie", 6, 4), TA({"k": "counters", "n": 5, "rows": 5}, "plate", "counter", 5, 3)],
+})
+set_support_tools(L, {
+    "warm": [
+        ({"k": "counters", "n": 7, "rows": 7}, {"k": "dotcards", "n": 7, "layout": "line"}),
+        ({"k": "patternblocks", "pieces": ["square", "triangle"]}, {"k": "shapes2d", "shapes": ["square", "circle", "triangle"], "show": ["sides"]}),
+        ({"k": "tenframe", "frames": 2, "count": 10, "count2": 10}, {"k": "cube", "towers": [8, 13, 20]}),
+        ({"k": "bundles", "tens": 7, "ones": 0}, {"k": "numberline", "from": 0, "to": 70, "step": 10, "labels": "all"}),
+    ],
+    "prereq": [({"k": "counters", "n": 6, "rows": 6}, {"k": "dotcards", "n": 6, "layout": "line"}), ({"k": "partmat", "whole": 5, "parts": [3, 2], "start": "parts"}, {"k": "dotcards", "n": 5, "layout": "line", "parts": [3, 2]}),
+               ({"k": "partmat", "whole": 4, "parts": [3, 1], "start": "whole", "hide": "part"}, PQ(4, 3))],
+    "ido": [(ST("tree", "bird", 5, 3), {"k": "counters", "n": 5, "rows": 5}), (ST("plate", "apple", 7, 5), OB("apple", 7, "red"))],
+    "wedo": [(ST("bus", "child", 6, 2), {"k": "counters", "n": 6, "rows": 6}), (ST("park", "car", 7, 2), OB("car", 7)), (ST("plate", "counter", 8, 3), TF(8)), (ST("plate", "counter", 10, 4), TF(10))],
+    "youdo": [(ST("pond", "frog", 5, 1), {"k": "counters", "n": 5, "rows": 5}), (ST("beach", "ball", 6, 3), OB("ball", 6)), ({"k": "cube", "n": 5}, {"k": "counters", "n": 5, "rows": 5}),
+              (ST("plate", "apple", 9, 4), OB("apple", 9, "red")), (ST("plate", "candy", 8, 3), TF(8)),
+              ({"k": "partmat", "whole": 5, "parts": [3, 2], "start": "parts"}, {"k": "tenframe", "count": 3, "count2": 2})],
+    "exit": [(ST("plate", "cookie", 6, 4), TF(6)), (ST("plate", "counter", 5, 3), {"k": "counters", "n": 5, "rows": 5})],
+})

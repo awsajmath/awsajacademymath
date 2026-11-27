@@ -542,16 +542,6 @@ P('numeralwrite', 'Write the number (formation)', 31, 150, 'PK-K', 'K.CC.A.3',
   {'n': 5, 'show_amount': True},
   'Making the numeral with playdough or sand -> tracing on screen -> writing it on paper.',
   near='numcards, tenframe')
-P('sharemat', 'Share fairly (one for you, one for me)', 32, 150, 'PK-1', 'K.OA.A.3 (readiness), 1.OA.C.6 (doubles), 2.OA.C.3 (even and odd)',
-  'Share objects onto 2 (or 3, 4) plates one at a time: are the shares equal, or is 1 left over? Even and odd, doubles, halving.',
-  'Pictures (cookies, cars, cubes) start in a pile; each tap deals the next one onto the next plate ("one for you, one for me"), '
-  'or drag them. When the pile is empty it reads "4 and 4: fair, 8 is even" or "4 and 4 and 1 left over: 9 is odd"; the '
-  'two shares can be lined up in pairs (the double) and slid back together (double 4 is 8). Groups mode: put n into groups '
-  'of a size (2s, 3s) and see the groups and what is left. The virtual twin of sharing real snacks between two teddies.',
-  'n, groups (2), kind (picture-counter kind), deal ("one"|"drag"), mode ("share"|"groups"), size (groups mode), pairs (true: line the shares up in pairs)',
-  {'n': 7, 'groups': 2, 'kind': 'cookie'},
-  'Sharing real snacks between 2 teddies -> dealing on screen -> "equal or 1 left over" and the double / even-odd words.',
-  near='equalgroups, objects, tenframe, counters')
 P('pour', 'Pour and compare (capacity)', 33, 120, 'PK-1', 'K.MD.A.1, K.MD.A.2, 1.MD.A.2 (readiness)',
   'Fill one container, pour it into another: does it overflow, fit exactly or leave space? Holds more, holds less, full, half full, empty.',
   'Two or three containers (cup, bottle, jug, bucket, bowl, a tall thin and a short wide one). Tap a tap to fill one; drag it '
@@ -647,6 +637,51 @@ P('numrods', 'Number rods (Cuisenaire-style, lengths 1 to 10)', 35, 200, 'PK-2',
   {'rods': [{'len': 4}], 'trains': [[2, 2]], 'units': True},
   'Real number rods lined up on the table -> rods snapping into trains on screen -> "4 is double 2" and number bonds.',
   near='unitmeasure, cube, numbertrack')
+P('sharemat', 'Share and group (deal one by one)', 32, 530, 'PK-3', 'K.OA.A.1 (readiness), 1.OA, 2.OA.C.3-4, 2.G.A.3 (readiness), 3.OA.A.2',
+  'A pile of objects dealt one at a time onto plates ("one for you, one for you") or taken away in groups of n until none are left; then "Is it fair?".',
+  'Share mode: a pile of total objects and groups plates (or children, boxes); tap Deal and one object goes to each plate in '
+  'turn, so the shares are always equal; the count under each plate grows; a leftover (remainder) is flagged. Group mode: '
+  'drag (or tap) a group of each objects into a new hoop until the pile is empty; the hoops are counted ("4 groups of 2"). '
+  'Fair-check mode: start with an uneven share (start [6, 4]) and move one object at a time until every plate has the same; '
+  'each plate\'s objects line up in a row so the rows can be matched. Halves mode: 2 plates, read as "half of 8 is 4". '
+  'Below, the words build: "8 shared between 2 is 4 each" (later "8 ÷ 2 = 4"). Reuses countmat counters and speech.',
+  'total (alias n), groups (plates; share mode), each (group mode; alias size), mode ("share"|"group"|"fair"|"groups"=group), pairs (true: line the two shares up in pairs to show the double / even-odd), deal ("one"|"drag"), start ([6, 4]: an uneven share to fix), '
+  'item (picture kind; alias kind), plate ("plate"|"child"|"box"|"hoop"), answer',
+  {'total': 8, 'groups': 2, 'mode': 'share', 'item': 'sweet', 'answer': 4},
+  'Dealing real sweets onto paper plates -> dealing on screen with the count under each plate -> "8 shared between 2 is 4" '
+  'and the bar model share later.',
+  near='equalgroups, barmodel (share), counters')
+P('pourfill', 'Fill and count (capacity with cups)', 33, 120, 'PK-2', 'K.MD.A.1, K.MD.A.2, 1.MD.A.2 (readiness), 2.MD.A.1 (readiness)',
+  'Pour full cups (scoops, spoons) one at a time into a jug, bucket or bottle until it is full, and count the pours: "4 cups fill the jug".',
+  'A container with a fill line at the top and a cup beside it. Tap Pour: the cup fills to its top line, tips into the '
+  'container and a cube drops into the tally pot, so each pour is counted once; the level rises in equal steps. Half mode '
+  '(Tiny\'s mistake): the cup is poured only half full, the container is not full after that many pours, and "Is each cup '
+  'full?" is asked. Compare mode: two containers side by side filled with the same cup; the pour counts become two cube '
+  'towers to compare (more cups = greater capacity). Repeat mode: "4 cups fill 1 jug, 2 jugs?" shows the jugs with their '
+  'cups in equal groups. Overflow is shown if one pour too many is made.',
+  'container ("jug"|"bucket"|"bottle"|"glass"|"pot"|"tank"|"cup"), cups (pours that fill it), unit ("cup"|"scoop"|"spoon"), '
+  'half (true: half-full pours, the non-example), compare ({container, cups}: a second container), repeat (number of '
+  'containers), answer',
+  {'container': 'jug', 'cups': 4, 'unit': 'cup', 'answer': 4},
+  'Pouring real cups of rice or water and dropping a cube for each -> pouring on screen with the tally -> "the capacity '
+  'is 4 cups" and the measuring jug scale later.',
+  near='jug, objects, cube')
+P('seqcards', 'Sequence cards (days, months, events, line-ups)', 34, 200, 'PK-2', 'K.CC.A.1 (readiness), K.CC.A.2, K.CC.B.4 (ordinal readiness), 1.MD.B.3 (readiness), 2.MD.C.7 (readiness)',
+  'Cards in order (the days of the week, the 12 months, the seasons, a day\'s events, or a line-up of pictures with 1st, 2nd, 3rd ... last) to line up, chant, turn over and find before, after, between, missing or the position.',
+  'A row of big word cards (with a small picture and the order number, 1st to 12th, tap-to-show) that the class drags into '
+  'order or reads as a strip; the strip can loop round (Sunday after Saturday, January after December) as a ring. Hide a '
+  'card ("?" face down) for the missing one; a marker on one card asks the card before or after it; two markers ask for '
+  'every card between; Count counts the cards (7 days, 12 months). Shuffle mode for ordering; events mode takes custom '
+  'cards (wake up, school, lunch, bed) for first, next, then, last. Line-up mode (ordinal numbers): a queue of pictures '
+  '(cubes, cars, children) behind a flag at the front (left or right); tap one to read its place (1st, 2nd, 3rd ... last); '
+  'take one away and the places re-read; "3rd" rings 1 thing while "3" rings 3 things.',
+  'set ("days"|"months"|"seasons"|"events"|"lineup"), cards (custom list for events), items ([{kind, color}]: the '
+  'line-up pictures), front ("left"|"right"), remove (index taken away), hide [names], marker (name or place), ask '
+  '("before"|"after"|"between"|"position"), to (second marker for between), ring (true: loop), order ("shuffle"), count (true), answer',
+  {'set': 'months', 'marker': 'April', 'ask': 'after', 'answer': 'May'},
+  'Children holding month cards and standing in order -> the strip on screen with before / after / missing -> reading '
+  'the calendar\'s months and dates.',
+  near='calendar, numcards')
 
 # build priority = rank by estimated use (ties: the order above); best_tools_report.py gives the real counts
 for _i, _t in enumerate(sorted(PLANNED.values(), key=lambda t: (-t['est_problems'], t['priority']))): _t['priority'] = _i + 1

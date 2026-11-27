@@ -260,3 +260,59 @@ L["warm4_guides"] = [
         support=S(["Put 3 counters and 2 counters.", "Push them together. Count all: 5."], ["Draw 3 dots and 2 dots.", "Ring them all. Count: 5."], "“Put them together and count them all.”",
                   [{"k": "objects", "items": [{"kind": "apple", "n": 3, "color": "red"}, {"kind": "apple", "n": 2, "color": "green"}]}, {"k": "dotcards", "n": 5, "parts": [3, 2]}])),
 ]
+
+# ---------- best tools (27 Nov; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------
+# Showing objects with counters on a ten frame: the ten frame (the lesson's model: fill the top row from the left, 5
+# and some more) first; the objects themselves counted one to one (planned countmat: each tapped once, the last number
+# says how many; built picture counters stand in) second; one counter matched to each object (planned matchline) or the
+# dot card / quick look third.
+from lessons import set_best, set_support_tools  # noqa: E402
+TF = lambda n, **k: dict({"k": "tenframe", "count": n}, **k)
+CM = lambda n, kind="cube", layout="line": {"k": "countmat", "n": n, "kind": kind, "layout": layout}
+OB = lambda kind, n: {"k": "objects", "items": [{"kind": kind, "n": n}]}
+ML = lambda n, kind: {"k": "matchline", "a": n, "b": n, "kind_a": kind, "kind_b": "counter", "spread": "even"}
+REP = lambda n, kind: [TF(n), OB(kind, n), ML(n, kind)]
+set_best(L, {
+    "warm": [
+        [CM(7, "star", "scatter"), {"k": "objects", "kind": "star", "n": 7}, TF(7)],
+        [{"k": "shapes2d", "shape": "square", "show": ["vertices"]}, {"k": "geoboard", "size": 5, "shapes": [[[0, 0], [3, 0], [3, 3], [0, 3]]], "show": ["sides"]}],
+        [{"k": "numbertrack", "from": 14, "to": 17, "hide": [17], "marker": 16}, TF(16, frames=2), {"k": "cube", "towers": [14, 15, 16, 17]}],
+        [{"k": "objects", "items": [{"kind": "apple", "n": 3, "color": "red"}, {"kind": "apple", "n": 2, "color": "green"}]}, {"k": "dotcards", "n": 5, "layout": "dice", "parts": [3, 2]}, TF(3, count2=2)],
+    ],
+    "prereq": [
+        [{"k": "numbertrack", "from": 5, "to": 8, "hide": [8], "marker": 7}, {"k": "cube", "towers": [5, 6, 7, 8]}, {"k": "numcards", "from": 5, "to": 8, "hide": [8]}],
+        [TF(5), {"k": "flashdots", "n": 5, "style": "tenframe", "seconds": 2}, {"k": "fingers", "n": 5}],
+        [CM(4, "counter"), {"k": "counters", "n": 4}, {"k": "dotcards", "n": 4, "layout": "line"}],
+    ],
+    "ido": [REP(4, "bird"), [OB("car", 7), TF(7), ML(7, "car")]],
+    "wedo": [
+        REP(6, "apple"),
+        [{"k": "dotcards", "n": 9, "layout": "domino", "parts": [4, 5]}, TF(4, count2=5), CM(9, "counter", "scatter")],
+        [TF(9), TF(8), {"k": "matchline", "a": 9, "b": 8, "kind_a": "counter", "kind_b": "counter", "spread": "even"}],
+    ],
+    "youdo": [
+        REP(5, "star"),
+        [TF(3), {"k": "flashdots", "n": 3, "style": "tenframe", "seconds": 2}, {"k": "fingers", "n": 3}],
+        [TF(6), TF(4), {"k": "matchline", "a": 6, "b": 4, "kind_a": "counter", "kind_b": "counter", "spread": "even"}],
+        [{"k": "dotcards", "n": 9, "layout": "domino", "parts": [6, 3]}, TF(6, count2=3), CM(9, "counter", "scatter")],
+        REP(8, "ball"),
+        [TF(8), CM(8, "counter", "array"), {"k": "fingers", "n": 8}],
+        [TF(5, count2=6, frames=2), TF(10, count2=1, frames=2), CM(11, "counter", "scatter")],
+        [TF(10), ML(10, "cookie"), {"k": "counters", "n": 10, "rows": 5}],
+    ],
+    "exit": [REP(7, "car"), [TF(5), {"k": "fingers", "n": 5}, {"k": "dotcards", "n": 5, "layout": "frame"}]],
+})
+set_support_tools(L, {
+    "warm": [
+        ({"k": "counters", "n": 7, "rows": 7}, CM(7, "star", "scatter")),
+        ({"k": "shapes2d", "shape": "square", "show": ["vertices"]}, {"k": "shapes2d", "shape": "square", "show": ["vertices"]}),
+        ({"k": "cube", "towers": [14, 15, 16]}, {"k": "numbertrack", "from": 14, "to": 17, "hide": [17]}),
+        ({"k": "counters", "n": 5, "rows": 5}, {"k": "dotcards", "n": 5, "layout": "line", "parts": [3, 2]}),
+    ],
+    "prereq": [({"k": "cube", "towers": [5, 6, 7]}, {"k": "numbertrack", "from": 5, "to": 8, "hide": [8]}), (TF(5), TF(5)), ({"k": "counters", "n": 4}, {"k": "dotcards", "n": 4, "layout": "line"})],
+    "ido": [(ML(4, "bird"), TF(4)), (ML(7, "car"), TF(7))],
+    "wedo": [(ML(6, "apple"), TF(6)), (CM(9, "counter", "scatter"), {"k": "dotcards", "n": 9, "layout": "domino", "parts": [4, 5]}), ([TF(8), TF(9)], [TF(9), TF(8)])],
+    "youdo": [(ML(5, "star"), TF(5)), (TF(3), {"k": "dotcards", "n": 3, "layout": "line"}), ([TF(6), TF(4)], [TF(6), TF(4)]), (CM(9, "counter", "scatter"), {"k": "dotcards", "n": 9, "layout": "domino", "parts": [6, 3]}),
+              (ML(8, "ball"), TF(8)), (TF(8), CM(8, "counter", "array")), (TF(10, count2=1, frames=2), TF(5, count2=6, frames=2)), (ML(10, "cookie"), TF(10))],
+    "exit": [(TF(7), TF(7)), (TF(5), TF(5))],
+})

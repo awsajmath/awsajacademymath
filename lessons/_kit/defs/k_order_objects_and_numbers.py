@@ -253,3 +253,61 @@ L["warm4_guides"] = [
          support=_S(["Put 8 counters on a ten frame: 5 on top, 3 below."], ["Count the empty boxes: 2. 10 take away 2 is 8."], "“5 and 3 more is 8. 2 empty boxes, so 2 less than 10.”",
                     [{"k": "tenframe", "count": 8}])),
 ]
+
+# ---------- best tools (27 Nov; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------
+# Ordering 3 groups or numbers to 10: cube towers stood side by side with the bottoms lined up (the lesson's model; the
+# heights show the order) first; the 0 to 10 number line with the numbers marked (left is smaller) second; the groups
+# as pictures or number cards third. Group problems: the picture groups first, then their towers.
+from lessons import set_best, set_support_tools  # noqa: E402
+COL = ["red", "blue", "green", "yellow"]
+UH = lambda *ns: {"k": "unitmeasure", "mode": "height", "unit": "cubes", "units": True, "items": [{"name": f"{n} cubes", "len": n, "color": COL[i]} for i, n in enumerate(ns)]}
+NL = lambda *ns: {"k": "numberline", "from": 0, "to": 10, "marks": list(ns)}
+GR = lambda *g: {"k": "objects", "items": [{"kind": k, "n": n, "color": c} for k, n, c in g]}
+set_best(L, {
+    "warm": [
+        [{"k": "countmat", "n": 6, "kind": "star", "layout": "scatter"}, {"k": "objects", "kind": "star", "n": 6}, {"k": "dotcards", "n": 6, "layout": "dice", "parts": [3, 3]}],
+        [{"k": "compare", "a": 4, "b": 7}, UH(4, 7), {"k": "numbertrack", "from": 0, "to": 10, "marker": 7}],
+        [{"k": "numbertrack", "from": 5, "to": 10, "marker": 9, "hide": [10]}, {"k": "tenframe", "count": 9}, {"k": "numcards", "from": 5, "to": 10, "hide": [10]}],
+        [{"k": "tenframe", "count": 8}, {"k": "flashdots", "n": 8, "style": "tenframe", "seconds": 2}, {"k": "fingers", "n": 8}],
+    ],
+    "prereq": [
+        [UH(4, 6), {"k": "compare", "a": 4, "b": 6}, NL(4, 6)],
+        [UH(5, 3), {"k": "matchline", "a": 5, "b": 3, "mode": "towers"}],
+        [{"k": "countmat", "n": 7, "kind": "apple", "layout": "scatter"}, {"k": "objects", "kind": "apple", "n": 7}, {"k": "tenframe", "count": 7}],
+    ],
+    "ido": [
+        [GR(("star", 2, "yellow"), ("apple", 5, "red"), ("ball", 3, "blue")), UH(2, 5, 3), NL(2, 5, 3)],
+        [UH(5, 9, 3), NL(5, 9, 3), {"k": "numcards", "from": 3, "to": 9, "order": "shuffle"}],
+    ],
+    "wedo": [
+        [GR(("apple", 4, "yellow"), ("star", 1, "red"), ("ball", 6, "blue")), UH(4, 1, 6), NL(4, 1, 6)],
+        [UH(6, 3, 9), NL(6, 3, 9), {"k": "numcards", "from": 3, "to": 9, "order": "shuffle"}],
+        [UH(9, 4, 1), NL(9, 4, 1), {"k": "numcards", "from": 1, "to": 9}],
+    ],
+    "youdo": [
+        [UH(2, 7, 4), NL(2, 7, 4), {"k": "cube", "towers": [2, 4, 7]}],
+        [UH(8, 3, 5), NL(8, 3, 5), {"k": "compare", "a": 8, "b": 5}],
+        [GR(("ball", 3, "yellow"), ("apple", 2, "red"), ("star", 6, "blue")), UH(3, 2, 6), {"k": "matchline", "a": 6, "b": 3, "kind_a": "star", "kind_b": "ball", "spread": "even"}],
+        [UH(1, 9, 4), NL(1, 9, 4), {"k": "cube", "towers": [1, 4, 9]}],
+        [UH(0, 6, 5), NL(0, 6, 5), {"k": "numcards", "from": 0, "to": 6}],
+        [UH(2, 5, 7, 8), NL(2, {"at": 5, "show": "?", "answer": "5 or 7"}, 8), {"k": "numcards", "from": 1, "to": 9}],
+        [UH(3, 4, 6), NL(3, {"at": 4, "show": "?", "answer": "4 or 5"}, 6), {"k": "cube", "towers": [3, 5, 6]}],
+    ],
+    "exit": [[UH(5, 2, 8), NL(5, 2, 8), {"k": "cube", "towers": [2, 5, 8]}], [UH(7, 4, 9), NL(7, 4, 9), {"k": "compare", "a": 7, "b": 4}]],
+})
+CT = lambda *ns: {"k": "cube", "towers": list(ns)}
+set_support_tools(L, {
+    "warm": [
+        ({"k": "counters", "n": 6, "rows": 6}, {"k": "dotcards", "n": 6, "layout": "dice", "parts": [3, 3]}),
+        (CT(4, 7), {"k": "numbertrack", "from": 0, "to": 10, "marker": 4}),
+        ({"k": "tenframe", "count": 9}, {"k": "numbertrack", "from": 5, "to": 10, "marker": 9}),
+        ({"k": "tenframe", "count": 8}, {"k": "tenframe", "count": 8}),
+    ],
+    "prereq": [(CT(4, 6), NL(4, 6)), (CT(5, 3), {"k": "grid", "cols": 4, "rows": 6}), ({"k": "counters", "n": 7, "rows": 7}, {"k": "objects", "kind": "apple", "n": 7})],
+    "ido": [(CT(2, 5, 3), GR(("star", 2, "yellow"), ("apple", 5, "red"), ("ball", 3, "blue"))), (CT(9, 5, 3), NL(5, 9, 3))],
+    "wedo": [(CT(4, 1, 6), GR(("apple", 4, "yellow"), ("star", 1, "red"), ("ball", 6, "blue"))), (CT(3, 6, 9), NL(6, 3, 9)), (CT(1, 4, 9), NL(9, 4, 1))],
+    "youdo": [(CT(2, 4, 7), NL(2, 7, 4)), (CT(8, 3, 5), NL(8, 3, 5)), (CT(3, 2, 6), GR(("ball", 3, "yellow"), ("apple", 2, "red"), ("star", 6, "blue"))),
+              (CT(1, 4, 9), NL(1, 9, 4)), (CT(6, 5, 0), NL(0, 6, 5)), (CT(2, 5, 7, 8), {"k": "numbertrack", "from": 0, "to": 10, "hide": [0, 1, 9, 10]}),
+              (CT(3, 4, 6), UH(3, 4, 6))],
+    "exit": [(CT(2, 5, 8), NL(5, 2, 8)), (CT(7, 4, 9), NL(7, 4, 9))],
+})

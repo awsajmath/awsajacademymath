@@ -354,3 +354,82 @@ L["warm4_guides"] = [
         watch="Writing 5. Response: “Forwards is 1 more.”", tools=[NT(5, 10, hide=[8], marker=7)],
         support=S(["Build towers of 6 and 7 cubes.", "Build the next: 1 more. Count: 8."], ["Draw the track 6, 7, ___.", "Hop on 1 box: 8."], "“1 more than 7 is 8.”", [NT(5, 10, hide=[8], marker=7)])),
 ]
+
+# ---------- best tools (27 Nov; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------
+# Sorting by one rule (kind, colour, shape, size, holes) and saying the rule: the picture counters with the problem's
+# things and the sorting hoops (the lesson's activity) first; the sorter with the hoops labelled by the rule second;
+# for "another way to sort" the same things in a 2 by 2 Carroll grid (planned venn: kind one way, colour the other) so
+# both rules are seen at once; shape sorts use the 2D shapes tool.
+from lessons import set_best, set_support_tools  # noqa: E402
+OB = lambda *g: {"k": "objects", "items": [dict({"kind": k, "n": n}, **({"color": c} if c else {}), **({"size": s} if s else {})) for k, n, c, s in [(x + (None,) * (4 - len(x))) for x in g]]}
+SO = lambda items, groups: {"k": "sorter", "items": items, "groups": groups}
+S2 = lambda *s: {"k": "shapes2d", "shapes": list(s)}
+CAR = lambda rules, items: {"k": "venn", "rules": rules, "items": items, "type": "carroll"}
+BALLS = OB(("ball", 1, "red"), ("ball", 1, "blue"), ("ball", 1, "yellow"), ("ball", 1, "yellow", "small"), ("ball", 1, "red", "small"), ("ball", 1, "blue", "small"))
+set_best(L, {
+    "warm": [
+        [{"k": "countmat", "n": 4, "kind": "star", "layout": "line"}, OB(("star", 4, "yellow")), {"k": "dotcards", "n": 4, "layout": "dice"}],
+        [{"k": "shapes2d", "shapes": ["triangle", "square", "circle"], "show": ["vertices"], "hideNames": True}, {"k": "patternblocks", "pieces": ["triangle", "square"]}],
+        [{"k": "matchline", "a": 2, "b": 5, "kind_a": "apple", "kind_b": "apple", "spread": "even"}, OB(("apple", 2, "red"), ("apple", 5, "green")), {"k": "compare", "a": 2, "b": 5}],
+        [{"k": "numbertrack", "from": 5, "to": 10, "hide": [8], "marker": 7}, {"k": "cube", "towers": [6, 7, 8]}, {"k": "numcards", "from": 5, "to": 10, "hide": [8]}],
+    ],
+    "prereq": [
+        [OB(("ball", 1, "red"), ("ball", 1, "blue"), ("ball", 1, "yellow")), SO(["red ball", "blue ball", "yellow ball"], ["blue", "not blue"])],
+        [OB(("apple", 2, "red"), ("star", 1, "yellow")), SO(["apple", "star", "apple"], ["the same", "different"])],
+        [OB(("car", 3, "blue"), ("car", 1, "red")), SO(["blue car", "blue car", "red car", "blue car"], ["blue", "red"])],
+    ],
+    "ido": [
+        [OB(("cube", 4, "red"), ("cube", 3, "yellow")), SO(["red", "red", "yellow", "red", "yellow", "red", "yellow"], ["red", "yellow"]), {"k": "cube", "towers": [4, 3]}],
+        [OB(("apple", 2, "red"), ("apple", 2, "green"), ("cube", 2, "green")), SO(["red apple", "red apple", "green apple", "green apple", "green pear", "green pear"], ["red", "green"]),
+         CAR(["apple", "red"], ["red apple", "red apple", "green apple", "green apple", "green pear", "green pear"])],
+    ],
+    "wedo": [
+        [OB(("car", 3, "blue"), ("ball", 4, "yellow")), SO(["car", "ball", "car", "ball", "ball", "car", "ball"], ["cars", "balls"])],
+        [S2("square", "square", "square", "triangle", "triangle", "triangle", "rectangle", "rectangle", "rectangle"), SO(["red square", "blue square", "green square", "red triangle", "blue triangle", "green triangle", "red rectangle", "blue rectangle", "green rectangle"], ["squares", "triangles", "rectangles"])],
+        [SO(["blue circle", "blue circle", "blue circle", "blue triangle", "blue triangle", "blue triangle", "red circle", "red circle"], ["blue circles", "blue triangles", "red circles"]), S2("circle", "triangle", "circle", "circle", "triangle", "circle", "circle", "triangle"),
+         CAR(["circle", "blue"], ["blue circle", "blue triangle", "red circle"])],
+        [SO(["2 holes", "4 holes", "2 holes", "4 holes", "2 holes", "4 holes"], ["2 holes", "4 holes"]), OB(("cube", 1, "red"), ("cube", 1, "blue"), ("cube", 1, "green"), ("cube", 1, "blue"), ("cube", 1, "green"), ("cube", 1, "red"))],
+    ],
+    "youdo": [
+        [OB(("apple", 3, "red"), ("cube", 4, "green")), SO(["apple", "pear", "apple", "pear", "pear", "apple", "pear"], ["apples", "pears"])],
+        [OB(("ball", 3, "red"), ("ball", 4, "blue")), SO(["red", "red", "blue", "red"], ["red", "not red"])],
+        [BALLS, SO(["big red", "big blue", "big yellow", "small yellow", "small red", "small blue"], ["big", "small"]), CAR(["big", "red"], ["big red", "big blue", "big yellow", "small yellow", "small red", "small blue"])],
+        [SO(["triangle", "circle", "triangle", "circle", "circle"], ["triangles", "circles"]), S2("triangle", "circle", "triangle", "circle", "circle")],
+        [OB(("cube", 3, "brown"), ("cube", 3, "orange")), SO(["dog", "dog", "dog", "cat", "cat", "cat"], ["dogs", "cats"])],
+        [S2("circle", "circle", "circle", "square", "square", "square"), SO(["red circle", "blue circle", "red circle", "blue square", "red square", "blue square"], ["red", "blue"]),
+         CAR(["circle", "red"], ["red circle", "blue circle", "red circle", "blue square", "red square", "blue square"])],
+        [SO(["red triangle", "red square", "red triangle", "blue square", "blue triangle", "blue square"], ["red", "blue"]), S2("triangle", "square", "triangle", "square", "triangle", "square")],
+        [OB(("leaf", 4, "green"), ("leaf", 3, "orange")), {"k": "countmat", "n": 7, "kind": "leaf", "layout": "scatter"}, {"k": "tally", "cats": ["green", "orange"], "counts": [4, 3], "hide": True}],
+    ],
+    "exit": [
+        [OB(("star", 1, "yellow"), ("star", 1, "red"), ("star", 1, "blue")), SO(["yellow star", "red star", "blue star", "red circle", "blue circle", "yellow circle"], ["stars", "circles"]), S2("circle", "circle", "circle")],
+        [OB(("apple", 1, "red"), ("apple", 1, "green"), ("apple", 1, "red", "small"), ("apple", 1, "green", "small")), SO(["big red", "big green", "small red", "small green"], ["big", "small"]),
+         CAR(["big", "red"], ["big red", "big green", "small red", "small green"])],
+    ],
+})
+set_support_tools(L, {
+    "warm": [
+        ({"k": "counters", "n": 4, "rows": 4}, OB(("star", 4, "yellow"))),
+        ({"k": "patternblocks", "pieces": ["triangle", "square"]}, {"k": "shapes2d", "shapes": ["triangle", "square", "circle"], "show": ["vertices"]}),
+        ({"k": "cube", "towers": [2, 5]}, {"k": "matchline", "a": 2, "b": 5, "kind_a": "counter", "kind_b": "counter", "spread": "even"}),
+        ({"k": "cube", "towers": [6, 7]}, {"k": "numbertrack", "from": 6, "to": 8, "hide": [8]}),
+    ],
+    "prereq": [(OB(("cube", 1, "red"), ("cube", 1, "blue"), ("cube", 1, "yellow")), OB(("ball", 1, "red"), ("ball", 1, "blue"), ("ball", 1, "yellow"))),
+               (OB(("apple", 2, "red"), ("star", 1, "yellow")), OB(("apple", 2, "red"), ("star", 1, "yellow"))),
+               (OB(("cube", 3, "blue"), ("cube", 1, "red")), OB(("car", 3, "blue"), ("car", 1, "red")))],
+    "ido": [(OB(("cube", 4, "red"), ("cube", 3, "yellow")), SO(["red", "red", "yellow", "red", "yellow", "red", "yellow"], ["red", "yellow"])),
+            (OB(("apple", 2, "red"), ("apple", 2, "green"), ("cube", 2, "green")), SO(["red apple", "red apple", "green apple", "green apple", "green pear", "green pear"], ["red", "green"]))],
+    "wedo": [(OB(("car", 3, "blue"), ("ball", 4, "yellow")), SO(["car", "ball", "car", "ball", "ball", "car", "ball"], ["cars", "balls"])),
+             ({"k": "patternblocks", "pieces": ["square", "triangle"]}, S2("square", "triangle", "rectangle")),
+             ({"k": "patternblocks", "pieces": ["triangle"]}, S2("circle", "triangle", "circle", "circle", "triangle", "circle", "circle", "triangle")),
+             (SO(["2 holes", "4 holes", "2 holes", "4 holes", "2 holes", "4 holes"], ["2 holes", "4 holes"]), OB(("cube", 1, "red"), ("cube", 1, "blue"), ("cube", 1, "green"), ("cube", 1, "blue"), ("cube", 1, "green"), ("cube", 1, "red")))],
+    "youdo": [(OB(("apple", 3, "red"), ("cube", 4, "green")), OB(("apple", 3, "red"), ("cube", 4, "green"))), (OB(("ball", 3, "red"), ("ball", 4, "blue")), SO(["red", "red", "blue", "red"], ["red", "not red"])),
+              (BALLS, SO(["big red", "big blue", "big yellow", "small yellow", "small red", "small blue"], ["big", "small"])),
+              ({"k": "patternblocks", "pieces": ["triangle"]}, S2("triangle", "circle", "triangle", "circle", "circle")),
+              (OB(("cube", 3, "brown"), ("cube", 3, "orange")), SO(["dog", "dog", "dog", "cat", "cat", "cat"], ["dogs", "cats"])),
+              (SO(["red circle", "blue circle", "red circle", "blue square", "red square", "blue square"], ["red", "blue"]), S2("circle", "circle", "circle", "square", "square", "square")),
+              (SO(["red triangle", "red square", "red triangle", "blue square", "blue triangle", "blue square"], ["red", "blue"]), S2("triangle", "square", "triangle", "square", "triangle", "square")),
+              (OB(("leaf", 4, "green"), ("leaf", 3, "orange")), {"k": "countmat", "n": 7, "kind": "leaf", "layout": "scatter"})],
+    "exit": [(SO(["yellow star", "red star", "blue star", "red circle", "blue circle", "yellow circle"], ["stars", "circles"]), [OB(("star", 1, "yellow"), ("star", 1, "red"), ("star", 1, "blue")), S2("circle", "circle", "circle")]),
+             (OB(("apple", 1, "red"), ("apple", 1, "green"), ("apple", 1, "red", "small"), ("apple", 1, "green", "small")), SO(["big red", "big green", "small red", "small green"], ["big", "small"]))],
+})

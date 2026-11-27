@@ -314,3 +314,57 @@ L["warm4_guides"] = [
         support=S(["Build towers of 3 and 6 cubes.", "Stand them side by side. Which goes higher?"], ["Draw the 2 towers from the same bottom line.", "Ring the higher one."], "“Same bottom. The taller one goes higher.”",
                   [{"k": "unitmeasure", "mode": "height", "unit": "cubes", "units": True, "items": [{"name": "1st", "len": 3, "color": "red"}, {"name": "2nd", "len": 6, "color": "blue"}]}])),
 ]
+
+# ---------- best tools (27 Nov; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------
+# Numbers on a number line to 50: the problem's piece of the line, its missing labels as "?" (the lesson's model:
+# numbers sit on the marks, count on mark by mark) first; number cards laid on the floor line, one per mark (the walk)
+# second; the same row of the hundred square (or ten rods along a 0 to 50 line counted in tens) third.
+from lessons import set_best, set_support_tools  # noqa: E402
+def SEG(lo, hi, *q, step=1, marks=()):
+    lab = [x for x in range(lo, hi + 1, step) if x not in q]
+    return {"k": "numberline", "from": lo, "to": hi, "step": step, "labels": lab, "marks": list(marks) + [{"at": x, "show": "?", "answer": x} for x in q]}
+NC = lambda lo, hi, *q: {"k": "numcards", "from": lo, "to": hi, "hide": list(q)}
+HR = lambda lo, hi, *q: {"k": "hundred", "end": 100, "window": [(lo // 10) * 10 + 1 if lo % 10 else lo - 9, ((hi + 9) // 10) * 10], "hide": list(q)}
+MISS = lambda lo, hi, *q: [SEG(lo, hi, *q), NC(lo, hi, *q), HR(lo, hi, *q)]
+TENS = lambda *q: [SEG(0, 50, *q, step=10), {"k": "bundles", "tens": max(q) // 10, "ones": 0}, {"k": "hundred", "end": 50, "multiples": 10, "hide": list(q)}]
+NL = lambda lo, hi, **k: dict({"k": "numberline", "from": lo, "to": hi, "step": 1, "labels": "all"}, **k)
+set_best(L, {
+    "warm": [
+        [{"k": "countmat", "n": 8, "kind": "car", "layout": "array"}, {"k": "objects", "kind": "car", "n": 8}, {"k": "tenframe", "count": 8}],
+        [{"k": "shapes2d", "shapes": ["square", "circle", "triangle"], "show": ["sides"], "hideNames": True}, {"k": "patternblocks", "pieces": ["square", "triangle"]}],
+        TENS(40),
+        [{"k": "unitmeasure", "mode": "height", "unit": "cubes", "items": [{"name": "1st", "len": 3, "color": "red"}, {"name": "2nd", "len": 6, "color": "blue"}]}, {"k": "cube", "towers": [3, 6]}, {"k": "matchline", "a": 3, "b": 6, "mode": "towers"}],
+    ],
+    "prereq": [[SEG(34, 40, 39), {"k": "bundles", "tens": 3, "ones": 9}, HR(34, 40, 39)], TENS(30), [SEG(25, 30, 28), {"k": "bundles", "tens": 2, "ones": 8}, {"k": "numbertrack", "from": 25, "to": 30, "marker": 27, "hide": [28]}]],
+    "ido": [[{"k": "numbertrack", "from": 0, "to": 10}, NL(0, 50, step=10), {"k": "numberline", "from": 0, "to": 10, "step": 1, "labels": "all"}], MISS(30, 40, 33, 36, 38)],
+    "wedo": [
+        [NL(20, 30, marks=[23], jumps=[[23, 22, ""], [22, 21, ""], [21, 20, ""]]), {"k": "numbertrack", "from": 20, "to": 30, "marker": 23}, HR(20, 30)],
+        [NL(40, 50, marks=[45], jumps=[[45 + i, 46 + i, ""] for i in range(5)]), {"k": "numbertrack", "from": 40, "to": 50, "marker": 45}, HR(41, 50)],
+        [{"k": "numberline", "from": 30, "to": 40, "step": 1, "labels": [30, 40], "marks": [{"at": 37, "show": "?", "answer": 37}]}, {"k": "numbertrack", "from": 30, "to": 40, "marker": 30}, {"k": "rekenrek", "beads": 100, "show": 37}],
+    ],
+    "youdo": [
+        MISS(20, 30, 21, 24, 28), MISS(40, 50, 41, 44, 48), MISS(10, 20, 11, 14, 18), MISS(25, 32, 25, 26, 27, 31, 32),
+        [{"k": "numberline", "from": 20, "to": 30, "step": 1, "labels": [20, 30], "marks": [{"at": 26, "show": "?", "answer": 26}]}, {"k": "numbertrack", "from": 20, "to": 30, "marker": 20}, {"k": "rekenrek", "beads": 100, "show": 26}],
+        TENS(10, 40),
+        [NL(40, 50, marks=[43, 46, {"at": 44, "show": "?", "answer": "44 or 45"}]), {"k": "numbertrack", "from": 40, "to": 50, "marker": 43}, {"k": "cube", "towers": [3, 5, 6]}],
+        [SEG(0, 50, 20, 30, 40, step=10), {"k": "bundles", "tens": 5, "ones": 0}, {"k": "numberline", "from": 0, "to": 10, "step": 1, "labels": "all"}],
+    ],
+    "exit": [MISS(30, 35, 32, 33, 34), TENS(20, 30)],
+})
+set_support_tools(L, {
+    "warm": [
+        ({"k": "counters", "n": 8, "rows": 4}, {"k": "objects", "kind": "car", "n": 8}),
+        ({"k": "patternblocks", "pieces": ["square", "triangle"]}, {"k": "shapes2d", "shapes": ["square", "circle", "triangle"], "show": ["sides"]}),
+        ({"k": "rod", "n": 4}, SEG(0, 50, 40, step=10)),
+        ({"k": "cube", "towers": [3, 6]}, {"k": "unitmeasure", "mode": "height", "unit": "cubes", "units": True, "items": [{"name": "1st", "len": 3, "color": "red"}, {"name": "2nd", "len": 6, "color": "blue"}]}),
+    ],
+    "prereq": [({"k": "bundles", "tens": 3, "ones": 9}, {"k": "numbertrack", "from": 36, "to": 39, "hide": [39]}), ({"k": "rod", "n": 3}, SEG(0, 50, 30, step=10)), ({"k": "bundles", "tens": 2, "ones": 8}, {"k": "numbertrack", "from": 26, "to": 28, "hide": [28]})],
+    "ido": [({"k": "numbertrack", "from": 0, "to": 10}, NL(0, 50, step=10)), (NC(30, 40, 33, 36, 38), SEG(30, 40, 33, 36, 38))],
+    "wedo": [({"k": "numbertrack", "from": 20, "to": 30, "marker": 23}, NL(20, 30, marks=[23], jumps=[[23, 22, ""], [22, 21, ""], [21, 20, ""]])),
+             ({"k": "numbertrack", "from": 40, "to": 50, "marker": 45}, NL(40, 50, marks=[45], jumps=[[45 + i, 46 + i, ""] for i in range(5)])),
+             ({"k": "numbertrack", "from": 30, "to": 40, "marker": 30}, {"k": "numberline", "from": 30, "to": 40, "step": 1, "labels": [30, 40], "marks": [{"at": 37, "show": "?", "answer": 37}]})],
+    "youdo": [(NC(20, 30, 21, 24, 28), SEG(20, 30, 21, 24, 28)), (NC(40, 50, 41, 44, 48), SEG(40, 50, 41, 44, 48)), (NC(10, 20, 11, 14, 18), SEG(10, 20, 11, 14, 18)),
+              (NC(25, 32, 25, 26, 27, 31, 32), SEG(25, 32, 25, 26, 27, 31, 32)), ({"k": "numbertrack", "from": 20, "to": 30, "marker": 20}, {"k": "numberline", "from": 20, "to": 30, "step": 1, "labels": [20, 30], "marks": [{"at": 26, "show": "?", "answer": 26}]}),
+              ({"k": "rod", "n": 4}, SEG(0, 50, 10, 40, step=10)), ({"k": "numbertrack", "from": 40, "to": 50, "marker": 43}, NL(40, 50, marks=[43, 46])), ({"k": "rod", "n": 5}, SEG(0, 50, 20, 30, 40, step=10))],
+    "exit": [(NC(30, 35, 32, 33, 34), SEG(30, 35, 32, 33, 34)), ({"k": "rod", "n": 3}, SEG(0, 50, 20, 30, step=10))],
+})

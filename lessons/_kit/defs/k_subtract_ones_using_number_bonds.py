@@ -247,3 +247,44 @@ L["warm4_guides"] = [
         support=SC(["Hold a square, circle and triangle tile.", "Feel for corners.", "Hold up the one with none."], ["Draw the shapes.", "Dot each corner: no dots is the circle."],
                    "“A circle has no corners.”", [{"k": "shapes2d", "shapes": ["square", "circle", "triangle"], "show": ["vertices"]}])),
 ]
+
+# ---------- best tools (27 Nov; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------
+# 8 - 3 = 5, so 18 - 3 = 15: the double ten frame (a full ten and the ones; cover the ten, take from the ones) first;
+# the same number as 1 ten bundle and loose ones (take only loose ones away; the ten stays) second; the two hops back on
+# a 0 to 20 number line (8 back 3 to 5, and 18 back 3 to 15: the same jump, 10 further on) third. Within 10: the ten
+# frame, fingers and the hops back.
+from lessons import set_best, set_support_tools  # noqa: E402
+T2 = lambda ones: {"k": "tenframe", "count": 10, "count2": ones, "frames": 2}
+BU = lambda ones: {"k": "bundles", "tens": 1, "ones": ones}
+NL2 = lambda a, b: {"k": "numberline", "from": 0, "to": 20, "jumps": [[a, a - b, f"-{b}"], [10 + a, 10 + a - b, f"-{b}"]], "marks": [{"at": 10 + a - b, "show": "?", "answer": 10 + a - b}]}
+NL1 = lambda a, b: {"k": "numberline", "from": 0, "to": 10, "jumps": [[a - i, a - i - 1, ""] for i in range(b)], "marks": [{"at": a - b, "show": "?", "answer": a - b}]}
+TF = lambda n: {"k": "tenframe", "count": n, "frames": 1}
+TEEN = lambda a, b: [T2(a), BU(a), NL2(a, b)]
+ONE = lambda a, b: [TF(a), {"k": "fingers", "n": a}, NL1(a, b)]
+set_best(L, {
+    "warm": [
+        [{"k": "countmat", "n": 7, "kind": "cube", "layout": "line"}, {"k": "counters", "n": 7, "rows": 7}, TF(7)],
+        [TF(4), {"k": "partwhole", "whole": 10, "parts": [4, "?"], "answer": 6}, {"k": "fingers", "n": 4}],
+        [{"k": "numbertrack", "from": 10, "to": 20, "marker": 16, "hide": [15]}, BU(6), {"k": "numberline", "from": 10, "to": 20, "jumps": [[16, 15, "-1"]]}],
+        [{"k": "shapes2d", "shapes": ["square", "circle", "triangle"], "show": ["vertices"]}, {"k": "patternblocks", "pieces": ["square", "triangle"]}],
+    ],
+    "prereq": [ONE(6, 2), ONE(9, 1), ONE(5, 3)],
+    "ido": [ONE(8, 3), TEEN(8, 3)],
+    "wedo": [TEEN(7, 2), TEEN(9, 4), TEEN(9, 8), [T2(6), {"k": "partwhole", "whole": 16, "parts": [4, "?"], "answer": 12}, NL2(6, 4)]],
+    "youdo": [ONE(7, 4), TEEN(7, 4), TEEN(5, 2), TEEN(8, 1), TEEN(9, 5), TEEN(8, 7), TEEN(7, 3), TEEN(3, 3)],
+    "exit": [TEEN(6, 3), TEEN(8, 2)],
+})
+set_support_tools(L, {
+    "warm": [
+        ({"k": "counters", "n": 7, "rows": 7}, {"k": "dotcards", "n": 7, "layout": "line"}),
+        (TF(4), {"k": "tenframe", "count": 4, "count2": 6}),
+        (BU(6), {"k": "numbertrack", "from": 14, "to": 17, "marker": 16}),
+        ({"k": "patternblocks", "pieces": ["square", "triangle"]}, {"k": "shapes2d", "shapes": ["square", "circle", "triangle"], "show": ["vertices"]}),
+    ],
+    "prereq": [(TF(6), NL1(6, 2)), (TF(9), NL1(9, 1)), (TF(5), NL1(5, 3))],
+    "ido": [(TF(8), NL1(8, 3)), ([T2(8), BU(8)], T2(8))],
+    "wedo": [([T2(7), BU(7)], T2(7)), ([T2(9), BU(9)], T2(9)), ([T2(9), BU(9)], T2(9)), ([T2(6), BU(6)], T2(6))],
+    "youdo": [(TF(7), NL1(7, 4)), ([T2(7), BU(7)], T2(7)), ([T2(5), BU(5)], T2(5)), ([T2(8), BU(8)], T2(8)), ([T2(9), BU(9)], T2(9)),
+              ([T2(8), BU(8)], T2(8)), ([T2(7), BU(7)], T2(7)), ([T2(3), BU(3)], T2(3))],
+    "exit": [([T2(6), BU(6)], T2(6)), ([T2(8), BU(8)], T2(8))],
+})

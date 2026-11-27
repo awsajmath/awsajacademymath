@@ -309,3 +309,50 @@ L["warm4_guides"] = [
         support=S(["Lay down bundles of 10 straws: 30, 40, 50.", "Add 1 more bundle: 60."], ["Point down the 10s column of a hundred square: 30, 40, 50, 60."],
                   "“Each bundle is 10.”", [{"k": "bundles", "tens": 6, "ones": 0}])),
 ]
+
+# ---------- best tools (27 Nov; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------
+# Labelling a number line to 20: the problem's line with its "?" marks (the lesson's model: one number per mark, count
+# on or back from a known mark) first; number cards laid on a floor line, face down where the boxes are (the concrete
+# walk) second; the 20 bead rekenrek (a teen is 10 and some more beads: where on the line it sits) third.
+from lessons import set_best, set_support_tools  # noqa: E402
+SEG = lambda lo, hi, *q, marks=(): {"k": "numberline", "from": lo, "to": hi, "step": 1, "labels": "all", "marks": list(marks) + [{"at": x, "show": "?", "answer": x} for x in q]}
+NC = lambda lo, hi, *q: {"k": "numcards", "from": lo, "to": hi, "hide": list(q)}
+RK = lambda n: {"k": "rekenrek", "beads": 20, "show": n}
+MISS = lambda lo, hi, *q: [SEG(lo, hi, *q), NC(lo, hi, *q), RK(max(q))]
+set_best(L, {
+    "warm": [
+        [{"k": "countmat", "n": 8, "kind": "star", "layout": "scatter"}, {"k": "objects", "kind": "star", "n": 8}, {"k": "tenframe", "count": 8}],
+        [{"k": "shapes2d", "shapes": ["square", "circle", "triangle"], "show": ["vertices"]}, {"k": "patternblocks", "pieces": ["square", "triangle"]}],
+        [{"k": "tenframe", "count": 5, "count2": 2}, {"k": "fingers", "n": 7}, {"k": "partwhole", "whole": "?", "parts": [5, 2], "answer": 7}],
+        [{"k": "hundred", "multiples": 10, "window": [21, 70], "hide": [60]}, {"k": "bundles", "tens": 6, "ones": 0}, {"k": "numberline", "from": 0, "to": 70, "step": 10, "labels": "all", "marks": [30, 40, 50, {"at": 60, "show": "?", "answer": 60}]}],
+    ],
+    "prereq": [
+        [{"k": "numbertrack", "from": 10, "to": 20, "marker": 15, "hide": [16]}, SEG(10, 20, 16, marks=[14, 15]), RK(16)],
+        [{"k": "numbertrack", "from": 10, "to": 15, "marker": 13, "hide": [12]}, RK(13), SEG(10, 20, 12, marks=[13])],
+        [{"k": "tenframe", "count": 10, "count2": 7, "frames": 2}, {"k": "bundles", "tens": 1, "ones": 7}, {"k": "numeralwrite", "n": 17, "show_amount": True}],
+    ],
+    "ido": [MISS(10, 20, 16, 17, 18, 19, 20), MISS(10, 20, 10, 11, 12, 13), MISS(8, 16, 8, 9, 10, 14, 15, 16)],
+    "wedo": [MISS(10, 20, 13, 17),
+             [SEG(10, 20, marks=[13, {"at": 16, "show": "?", "answer": "14 to 20"}]), {"k": "numbertrack", "from": 10, "to": 20, "marker": 13}, {"k": "compare", "a": 16, "b": 13}],
+             MISS(5, 12, 6, 10, 11, 12), [SEG(9, 19, 9, 10, 11, 19, marks=[12, 13]), NC(9, 19, 9, 10, 11), RK(19)]],
+    "youdo": [[SEG(0, 10, 3, 6, 9), NC(0, 10, 3, 6, 9), {"k": "tenframe", "count": 9}], MISS(10, 20, 12, 15, 18), MISS(10, 20, 17, 18, 19, 20), MISS(13, 18, 13, 14, 15, 16),
+              MISS(10, 16, 10, 11, 14, 15, 16), [SEG(10, 20, 14), RK(14), {"k": "tenframe", "count": 14, "frames": 2}], MISS(7, 17, 7, 17), MISS(16, 20, 16, 17, 18, 19)],
+    "exit": [MISS(8, 13, 9, 10, 12), MISS(17, 20, 18, 19)],
+})
+set_support_tools(L, {
+    "warm": [
+        ({"k": "counters", "n": 8, "rows": 4}, {"k": "objects", "kind": "star", "n": 8}),
+        ({"k": "patternblocks", "pieces": ["square", "triangle"]}, {"k": "shapes2d", "shape": "circle"}),
+        ({"k": "tenframe", "count": 5, "count2": 2}, {"k": "dotcards", "n": 7, "layout": "line", "parts": [5, 2]}),
+        ({"k": "bundles", "tens": 6, "ones": 0}, {"k": "hundred", "multiples": 10, "window": [21, 70]}),
+    ],
+    "prereq": [({"k": "numbertrack", "from": 10, "to": 20, "marker": 15}, SEG(10, 20, 16, marks=[14, 15])), (RK(13), {"k": "numbertrack", "from": 10, "to": 20, "marker": 13}),
+               ({"k": "tenframe", "count": 10, "count2": 7, "frames": 2}, {"k": "bundles", "tens": 1, "ones": 7})],
+    "ido": [(NC(10, 20, 16, 17, 18, 19, 20), SEG(10, 20, 16, 17, 18, 19, 20)), (NC(10, 20, 10, 11, 12, 13), SEG(10, 20, 10, 11, 12, 13)), (NC(8, 16, 8, 9, 10, 14, 15, 16), SEG(8, 16, 8, 9, 10, 14, 15, 16))],
+    "wedo": [(NC(10, 20, 13, 17), SEG(10, 20, 13, 17)), ({"k": "numbertrack", "from": 10, "to": 20, "marker": 13}, SEG(10, 20, marks=[13])), (NC(5, 12, 6, 10, 11, 12), SEG(5, 12, 6, 10, 11, 12)),
+             (NC(9, 19, 9, 10, 11), SEG(9, 19, 9, 10, 11, marks=[12, 13]))],
+    "youdo": [(NC(0, 10, 3, 6, 9), SEG(0, 10, 3, 6, 9)), (NC(10, 20, 12, 15, 18), SEG(10, 20, 12, 15, 18)), (NC(10, 20, 17, 18, 19, 20), SEG(10, 20, 17, 18, 19, 20)),
+              (NC(13, 18, 13, 14, 15, 16), SEG(13, 18, 13, 14, 15, 16)), (NC(10, 16, 10, 11, 14, 15, 16), SEG(10, 16, 10, 11, 14, 15, 16)), (RK(14), SEG(10, 20, marks=[14])),
+              (NC(7, 17, 7, 17), SEG(7, 17, 7, 17)), (NC(16, 20, 16, 17, 18, 19), SEG(16, 20, 16, 17, 18, 19))],
+    "exit": [(NC(8, 13, 9, 10, 12), SEG(8, 13, 9, 10, 12)), (NC(17, 20, 18, 19), SEG(17, 20, 18, 19))],
+})

@@ -236,3 +236,71 @@ L["warm4_guides"] = [
         support=dict(concrete=["Give a square, circle and triangle block.", "Run a finger around each edge."], visual=["Put a dot on each corner.", "0 dots: the circle."],
                      say="“A circle is round. It has no corners.”", tools=[{"k": "shapes2d", "shapes": ["square", "circle", "triangle"], "show": ["vertices"]}])),
 ]
+
+# ---------- best tools (27 Nov; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------
+# The months as an ordered strip of cards (planned seqcards: the children-holding-cards activity, before / after /
+# missing) first; the calendar's year view (built: the real months with their days) second; the month numbers 1 to 12
+# (number cards) or the month page third. Days of the week: the same cards with the days set.
+from lessons import set_best, set_support_tools  # noqa: E402
+MO = lambda **k: dict({"k": "seqcards", "set": "months"}, **k)
+DA = lambda **k: dict({"k": "seqcards", "set": "days"}, **k)
+YR = {"k": "calendar", "mode": "year", "year": 2026}
+N12 = lambda **k: dict({"k": "numcards", "from": 1, "to": 12}, **k)
+set_best(L, {
+    "warm": [
+        [{"k": "tenframe", "count": 3, "count2": 2}, {"k": "fingers", "n": 5}, {"k": "partwhole", "whole": "?", "parts": [3, 2], "answer": 5}],
+        [{"k": "numbertrack", "from": 9, "to": 13, "hide": [12], "marker": 11}, {"k": "tenframe", "count": 12, "frames": 2}, {"k": "numcards", "from": 9, "to": 13, "hide": [12]}],
+        [DA(marker="Monday", ask="after", answer="Tuesday"), {"k": "calendar", "month": "June", "year": 2026}],
+        [{"k": "shapes2d", "shapes": ["square", "circle", "triangle"], "show": ["vertices"]}, {"k": "patternblocks", "pieces": ["square", "triangle"]}],
+    ],
+    "prereq": [
+        [DA(count=True, answer=7), {"k": "calendar", "month": "June", "year": 2026}, {"k": "numcards", "from": 1, "to": 7}],
+        [DA(marker="Friday", ask="before", answer="Thursday"), {"k": "calendar", "month": "June", "year": 2026}],
+        [{"k": "numbertrack", "from": 9, "to": 13, "marker": 11, "hide": [12]}, {"k": "numberline", "from": 0, "to": 12, "marks": [{"at": 12, "show": "?", "answer": 12}]}],
+    ],
+    "ido": [
+        [MO(count=True, answer=12), YR, N12()],
+        [MO(marker="April", ask="after", answer="May"), YR, N12(hide=[5])],
+    ],
+    "wedo": [
+        [MO(hide=["February"], answer="February"), YR, N12(hide=[2])],
+        [MO(marker="July", ask="before", answer="June"), YR, N12(hide=[6])],
+        [{"k": "calendar", "month": "June", "year": 2026, "start": "Monday", "highlight": [14]}, DA(marker="Sunday")],
+        [MO(count=True, answer=12), YR, N12()],
+    ],
+    "youdo": [
+        [MO(marker="January"), YR],
+        [MO(count=True, answer=12), N12(), YR],
+        [MO(marker="March", ask="after", answer="April"), YR, N12(hide=[4])],
+        [MO(hide=["June"], answer="June"), YR, N12(hide=[6])],
+        [MO(marker="October", ask="before", answer="September"), YR, N12(hide=[9])],
+        [{"k": "calendar", "month": "April", "year": 2026, "start": "Wednesday", "days": 30, "highlight": [30]}, {"k": "numberline", "from": 0, "to": 30, "step": 5, "marks": [{"at": 30, "show": "?", "answer": 30}]}],
+        [MO(marker="April", to="August", ask="between", answer="May, June, July"), YR, N12(hide=[5, 6, 7])],
+        [{"k": "calendar", "month": "March", "year": 2026, "start": "Sunday", "highlight": [3]}, DA(marker="Tuesday")],
+    ],
+    "exit": [
+        [MO(marker="May", ask="after", answer="June"), YR, N12(hide=[6])],
+        [MO(hide=["November"], answer="November"), YR, N12(hide=[11])],
+    ],
+})
+S3 = lambda a, b, c: (MO(marker=b), {"k": "seqcards", "set": "events", "cards": [a, b, c]})
+set_support_tools(L, {
+    "warm": [
+        ({"k": "cube", "towers": [3, 2]}, {"k": "dotcards", "n": 5, "layout": "line", "parts": [3, 2]}),
+        ({"k": "numbertrack", "from": 9, "to": 13, "marker": 9}, {"k": "numbertrack", "from": 9, "to": 12, "hide": [12]}),
+        (DA(marker="Monday"), {"k": "seqcards", "set": "events", "cards": ["Sunday", "Monday", "Tuesday"]}),
+        ({"k": "patternblocks", "pieces": ["square", "triangle"]}, {"k": "shapes2d", "shapes": ["square", "circle", "triangle"], "show": ["vertices"]}),
+    ],
+    "prereq": [(DA(count=True), {"k": "numcards", "from": 1, "to": 7}), (DA(marker="Friday"), {"k": "seqcards", "set": "events", "cards": ["Thursday", "Friday", "Saturday"]}),
+               ({"k": "numbertrack", "from": 9, "to": 13, "marker": 11}, {"k": "numbertrack", "from": 9, "to": 13, "marker": 11})],
+    "ido": [(MO(count=True), N12()), S3("March", "April", "May")],
+    "wedo": [S3("January", "February", "March"), S3("June", "July", "August"),
+             ({"k": "calendar", "month": "June", "year": 2026, "start": "Monday", "highlight": [14]}, {"k": "calendar", "month": "June", "year": 2026, "start": "Monday", "highlight": [14]}),
+             (MO(count=True), N12())],
+    "youdo": [(MO(marker="January"), YR), (MO(count=True), N12()), S3("February", "March", "April"), S3("May", "June", "July"),
+              S3("September", "October", "November"),
+              ({"k": "calendar", "month": "April", "year": 2026, "start": "Wednesday", "days": 30}, {"k": "calendar", "month": "April", "year": 2026, "start": "Wednesday", "days": 30, "highlight": [30]}),
+              (MO(marker="April", to="August", ask="between"), {"k": "seqcards", "set": "events", "cards": ["April", "May", "June", "July", "August"]}),
+              ({"k": "calendar", "month": "March", "year": 2026, "start": "Sunday", "highlight": [3]}, {"k": "calendar", "month": "March", "year": 2026, "start": "Sunday", "highlight": [3]})],
+    "exit": [S3("April", "May", "June"), S3("October", "November", "December")],
+})
