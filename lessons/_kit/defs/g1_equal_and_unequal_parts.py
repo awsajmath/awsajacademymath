@@ -16,7 +16,7 @@ WARM4 = [
     calc("9 + 4 =", "13", "Addition", "fluency"),
     Wm(wq("Circle the <b>longer</b> pencil.", pencils(150, 230)), "the bottom pencil", "Circle the longer pencil.", "Length", "last term"),
     Wm(wq("Write the number.") + fr("40 + 3 = {B}"), "43", "Write the number: 40 + 3 = ___", "Place value", "last month"),
-    Wm(wq("Write the number the arrow is on.", nl100(40), "{B}"), "40", "What number is the arrow on?", "Number line", "last week"),
+    Wm(wq("Write the number the arrow is on.", nl100(40), "{B}"), "40", "Write the number the arrow is on.", "Number line", "last week"),
 ]
 
 L = dict(
@@ -28,9 +28,9 @@ L = dict(
     ccss="1.G.A.3",
     wrm="WRM Year 2 · Summer Block 1 · Step 2",
     prereq=[
-        dict(q=wq("Are the groups equal? Circle yes or no.", plates([3, 3, 3], per=2, s=34), None) + yes_no(), a="yes (3 on each plate)", slide="Are the groups equal?"),
-        dict(q=wq("Count the sweets on each plate.", plates([4, 4], per=2, s=34), "{B}"), a="4", slide="How many sweets on each plate?"),
-        dict(q=wq("Circle the 2 towers that are equal.", towers(3, 5, 3)), a="the 1st and 3rd towers (3 cubes each)", slide="Which 2 towers are equal?"),
+        dict(q=wq("Are the groups equal? Circle yes or no.", plates([3, 3, 3], per=2, s=34), None) + yes_no(), a="yes (3 on each plate)", slide="Are the groups equal? Circle yes or no."),
+        dict(q=wq("Count the sweets on each plate.", plates([4, 4], per=2, s=34), "{B}"), a="4", slide="Count the sweets on each plate."),
+        dict(q=wq("Circle the 2 towers that are equal.", towers(3, 5, 3)), a="the 1st and 3rd towers (3 cubes each)", slide="Circle the 2 towers that are equal."),
     ],
     intro=dict(
         vocab=[("equal parts", "parts that are the same size"), ("unequal parts", "parts that are not the same size"), ("whole", "all of the shape")],
@@ -40,13 +40,13 @@ L = dict(
     ),
     ido=[
         dict(prompt="1. Count the groups. 2. Count the sweets in each group.", svg=plates([3, 3, 3, 3], kind="sweet", per=2, s=40),
-             work=frs("{S} groups", "{S} in each"), a="Yes. 4 equal groups. 3 in each group.",
+             work=frs("{S} groups", "{S} in each"), a="4 equal groups. 3 in each group.",
              notes="Count each plate: 3, 3, 3, 3. Every group has 3, so the groups are equal. Say: “There are 4 equal groups.”"),
         dict(prompt="1. Circle equal or unequal. 2. Count the parts.", svg=square_grid(2, 2, shaded=(0,)),
-             work=fr(YN) + fr("{S} parts"), a="Yes, equal. 4 equal parts.",
+             work=fr(YN) + fr("{S} parts"), a="Equal. 4 equal parts.",
              notes="Lay the shaded part on each other part: it fits every time. The parts are equal. There are 4 equal parts."),
         dict(prompt="Circle equal or unequal.", svg=rect_parts([1, 1, 2]),
-             work=fr(YN), a="No. The parts are unequal: the last part is bigger.",
+             work=fr(YN), a="Unequal. The last part is bigger.",
              notes="Lay the first part on the last part: it does not fit. The parts are not the same size. They are unequal."),
     ],
     wedo=[
@@ -64,7 +64,7 @@ L = dict(
              notes="Ask for a second way: down the middle, across the middle or corner to corner. Each makes 2 equal parts."),
     ],
     youdo=[
-        dict(stars=1, prompt="Circle the shapes with equal parts.", svg=labeled([rect_parts([1, 1], w=140, h=90), rect_parts([1, 2], w=140, h=90), circle_parts([90, 90, 90, 90], r=48)]),
+        dict(stars=1, prompt="Circle the shapes with equal parts.", svg=labeled([rect_parts([1, 1], w=170, h=120), rect_parts([1, 3], w=170, h=120), circle_parts([90, 90, 90, 90], r=62)]),
              a="A and C"),
         dict(stars=1, prompt="Count the equal parts.", svg=rect_parts([1, 1], shaded=(0,), w=200, h=100), work=fr("{S} parts"), a="2"),
         dict(stars=1, prompt="Count the equal parts.", svg=poly_parts(5), work=fr("{S} parts"), a="5"),
@@ -79,8 +79,8 @@ L = dict(
              work=yes_no() + fr("{S} in each"), a="No. Each group has 4. The groups are equal."),
     ],
     exit=[
-        dict(wide=True, prompt="Draw 1 line. Split the square into 2 equal parts.", svg=blank("square", s=100), a="A line down the middle, across the middle or corner to corner."),
-        dict(wide=True, prompt="Circle equal or unequal.", svg=rect_parts([1, 3, 2], w=240, h=80), work=fr(YN), a="Unequal. The parts are different sizes."),
+        dict(wide=True, prompt="Draw 1 line. Split the square into 2 equal parts.", svg=blank("square", s=70), a="A line down the middle, across the middle or corner to corner."),
+        dict(wide=True, prompt="Circle equal or unequal.", svg=rect_parts([1, 3, 2], w=240, h=60), work=fr(YN), a="Unequal. The parts are different sizes."),
     ],
 )
 L["student_intro"] = "In this lesson we will find equal parts. Equal parts are the same size. We check by folding or laying one part on another."
@@ -137,7 +137,7 @@ attach(L, {
         N("In this problem we find 2 towers that are equal.", "Equal means the same: the same number of cubes.",
           ["Count each tower: 3, 5, 3.", "Find 2 the same: 3 and 3.", "Circle them."], "Hands level for “equal”.",
           "Build the towers with real cubes and stand them together.", "Circling the tallest tower. Response: “Equal means the same. Which 2 are the same?”",
-          stuck="Gate: if “equal” is not secure, run the TA pre-teach before the lesson.", tools=[{"k": "counters", "n": 11}]),
+          stuck="Gate: if “equal” is not secure, run the TA pre-teach before the lesson.", tools=[{"k": "unitmeasure", "mode": "height", "items": [{"name": "A", "len": 3, "color": "green"}, {"name": "B", "len": 5, "color": "yellow"}, {"name": "C", "len": 3, "color": "blue"}], "unit": "cubes", "units": True}]),
     ],
     "ido": [
         N("In this problem we check if 4 plates are equal groups.", "Each plate has 3, so every group is the same: equal groups.",
@@ -149,12 +149,12 @@ attach(L, {
           ["Look at the shaded part.", "Lay it on each other part: it fits.", "Circle equal.", "Count the parts: 4."],
           "Do the fold with a paper square: fold in half, then in half again.", "Fold a real paper square into 4 and open it.",
           "Saying “4 parts” without checking size. Response: “Same size? Check first.”", student="“There are 4 equal parts.”",
-          tools=[T_SQ, {"k": "grid"}]),
+          tools=[T_SQ, {"k": "fractionbar", "den": 4, "shaded": 1}, {"k": "grid", "cols": 2, "rows": 2}]),
         N("In this problem we check the parts of a rectangle.", "The last part is bigger, so the parts are not the same size: unequal.",
           ["Lay the first part on the last part.", "It does not fit: the last part is bigger.", "Circle unequal."],
           "Frame: “The parts are unequal because they are not the same size.”", "Cut the 3 strips from paper and lay them on top of each other.",
           "Saying equal because there are 3 parts. Response: “Do all the parts fit on each other?”",
-          student="“The parts are unequal.”", tools=[T_RE]),
+          student="“The parts are unequal.”", tools=[T_RE, {"k": "grid", "cols": 4, "rows": 2}]),
     ],
     "wedo": [
         N("In this problem we share 12 counters into 2 equal groups.", "Sharing one at a time keeps the groups equal: 6 and 6.",
@@ -172,14 +172,14 @@ attach(L, {
         N("In this problem we split a rectangle into 2 equal parts.", "One line through the middle makes 2 equal parts. There is more than one way.",
           ["Fold a paper rectangle in half.", "Open it: the fold is the middle.", "Draw 1 line on the middle.", "Find another way."],
           "Frame: “I split it into 2 equal parts.”", "Fold paper first; draw on the fold.",
-          "Drawing the line near one end. Response: “Fold it. Do the 2 parts fit?”", tools=[T_RE, {"k": "grid"}]),
+          "Drawing the line near one end. Response: “Fold it. Do the 2 parts fit?”", tools=[T_RE, {"k": "grid", "cols": 4, "rows": 2}, {"k": "fractionbar", "den": 2}]),
     ],
     "youdo": [
         N("In this problem we find shapes with equal parts.", "Equal parts are the same size. B has a small part and a big part.",
           ["Look at A. Same size? Yes.", "Look at B. Same size? No.", "Look at C. Same size? Yes.", "Circle A and C."],
           "Say “equal” or “unequal” for each shape.", "Cover 2 shapes; check one at a time.",
           "Circling B. Response: “Lay one part of B on the other. Does it fit?”", tell="“Check every part is the same size.”",
-          tools=[T_RE, T_CI]),
+          tools=[T_RE, T_CI, {"k": "fractionbar", "den": 2}]),
         N("In this problem we count equal parts.", "The rectangle is split into 2 parts of the same size.",
           ["Check the parts are the same size.", "Count the parts: 2.", "Write 2."], "Frame: “There are 2 equal parts.”",
           "Fold a paper rectangle in half.", "Writing 1 (only the shaded part). Response: “Count all the parts.”",
@@ -199,11 +199,11 @@ attach(L, {
         N("In this problem we check the parts of the bread.", "The 3 pieces are different lengths, so the parts are unequal.",
           ["Look at each piece.", "Are they the same length? No.", "Circle unequal."], "Frame: “The parts are unequal because they are not the same size.”",
           "Cut 3 paper strips of these sizes and lay them together.", "Circling equal because there are 3 pieces. Response: “Same size? Line them up.”",
-          tell="“Compare the size of each piece.”", tools=[T_RE]),
+          tell="“Compare the size of each piece.”", tools=[T_RE, {"k": "grid", "cols": 6, "rows": 1}]),
         N("In this problem we make 2 parts that are not equal.", "A line away from the middle makes 1 big part and 1 small part.",
           ["Draw 1 line, not on the middle.", "Check: is one part bigger?", "Yes: the parts are unequal."], "Frame: “The parts are unequal.”",
           "Fold a paper square NOT in half and open it.", "Drawing a line on the middle (equal). Response: “Do the parts fit? Make one bigger.”",
-          tell="“Make one part big and one part small.”", reveals="Can make unequal parts on purpose. Skip if overloaded.", tools=[T_SQ, {"k": "grid"}]),
+          tell="“Make one part big and one part small.”", reveals="Can make unequal parts on purpose. Skip if overloaded.", tools=[T_SQ, {"k": "grid", "cols": 4, "rows": 4}]),
         N("In this problem we check Tiny's idea.", "The sweets are in different places, but each plate has 4: the groups are equal.",
           ["Count the first plate: 4.", "Count the second plate: 4.", "Same number: equal.", "Circle no."],
           "Frame: “Tiny is wrong. Each group has 4.”", "Move the sweets into the same shape to see they match.",
@@ -214,9 +214,107 @@ attach(L, {
         N("In this problem we split a square into 2 equal parts.", "One line through the middle makes 2 equal parts.",
           ["Find the middle.", "Draw 1 line.", "Check the parts are the same size."], "Read the question aloud.",
           "Read aloud; allow a paper square to fold.", "A line away from the middle. Note it; do not correct during the exit ticket.",
-          reveals="Can make 2 equal parts (down, across or corner to corner)."),
+          reveals="Can make 2 equal parts (down, across or corner to corner).", tools=[T_SQ, {"k": "grid", "cols": 4, "rows": 4}]),
         N("In this problem we say if the parts are equal.", "The parts are different sizes, so they are unequal.",
           ["Look at each part.", "Same size? No.", "Circle unequal."], "Read the question aloud.",
-          "Read aloud.", "Circling equal. Note it for tomorrow.", reveals="Judges parts by size."),
+          "Read aloud.", "Circling equal. Note it for tomorrow.", reveals="Judges parts by size.", tools=[T_RE, {"k": "grid", "cols": 6, "rows": 1}]),
     ],
 })
+
+# ---------- Visual / concrete support cards (Tim, 26 Nov): one per problem, pre-loaded tools ----------
+from lessons import _gd
+def _s(concrete, visual, say, tools): return dict(concrete=concrete, visual=visual, say=say, tools=tools)
+_EG = lambda g, e, item="sweets": {"k": "equalgroups", "groups": g, "each": e, "item": item}
+_SUP = {
+ "prereq": [
+  _s(["Put 3 paper plates out.", "Put 3 counters on each plate.", "Count each plate: 3, 3, 3. All the same."],
+     ["Draw 3 circles.", "Draw 3 dots in each. Write 3 under each."], "“Same number on every plate: equal groups.”", [_EG(3, 3)]),
+  _s(["Put 4 counters on each of 2 plates.", "Touch and count ONE plate: 4."],
+     ["Draw 2 circles with 4 dots each.", "Write 4 under one circle."], "“How many on one plate? 4.”", [_EG(2, 4), {"k": "counters", "n": 8, "rows": 4}]),
+  _s(["Build towers of 3, 5 and 3 cubes.", "Stand them side by side.", "Find the 2 that are the same height."],
+     ["Draw the 3 towers on squared paper.", "Write 3, 5, 3 under them."], "“Equal means the same: 3 and 3.”",
+     [{"k": "unitmeasure", "mode": "height", "items": [{"name": "A", "len": 3, "color": "green"}, {"name": "B", "len": 5, "color": "yellow"}, {"name": "C", "len": 3, "color": "blue"}], "unit": "cubes", "units": True}]),
+ ],
+ "ido": [
+  _s(["Put 4 paper plates out.", "Share 12 counters: 3 on each.", "Count each plate: 3, 3, 3, 3."],
+     ["Draw 4 circles.", "Draw 3 dots in each. Write 3 under each."], "“4 groups, 3 in each. Same number: equal.”", [_EG(4, 3), {"k": "counters", "n": 12, "rows": 3}]),
+  _s(["Fold a paper square in half, then in half again.", "Open it: 4 parts.", "Cut 1 part out. Lay it on the others: it fits."],
+     ["Draw a square on grid paper, 2 by 2.", "Shade 1 part. Count 4 same-size parts."], "“It fits on every part, so the parts are equal.”",
+     [{"k": "grid", "cols": 2, "rows": 2}, {"k": "fractionbar", "den": 4, "shaded": 1}]),
+  _s(["Cut a paper strip 4 squares long into 1, 1 and 2 squares.", "Lay a small part on the big part.", "It does not cover it: unequal."],
+     ["Draw a 4-square strip on grid paper.", "Split it 1, 1, 2. Count squares in each part."], "“The last part has 2 squares. The others have 1. Not the same size.”",
+     [{"k": "grid", "cols": 4, "rows": 1}, T_RE]),
+ ],
+ "wedo": [
+  _s(["Take 12 counters and 2 plates.", "Give 1 to each plate, again and again.", "Count each plate: 6 and 6."],
+     ["Draw 2 circles.", "Draw dots 1 at a time in each, to 12.", "Count: 6 in each."], "“One for you, one for you. Same number: equal.”", [_EG(2, 6, "counters"), {"k": "counters", "n": 12, "rows": 6}]),
+  _s(["Fold a paper square corner to corner, both ways.", "Open it: 4 triangles.", "Cut 1 out. Lay it on each other triangle: it fits."],
+     ["Draw a square with both corner-to-corner lines.", "Shade 1 triangle. Trace it and turn it on the others."], "“They are triangles, but they fit: equal parts.”",
+     [T_SQ, {"k": "shapes2d", "shape": "square", "show": ["symmetry"]}]),
+  _s(["Take a paper circle cut into 3 same-size parts.", "Lay the parts on top of each other: they match.", "Count the parts: 3."],
+     ["Draw a circle split into 3 like the picture.", "Put a dot in each part. Count the dots: 3."], "“Same size first. Then count: 3 equal parts.”",
+     [T_CI, {"k": "fractionbar", "den": 3}]),
+  _s(["Fold a paper rectangle in half.", "Open it and draw on the fold.", "Fold it a new way. Draw again."],
+     ["Draw a 4 by 2 rectangle on grid paper.", "Draw 1 line after 2 squares.", "Count: 4 squares each side."], "“Each part has the same number of squares: equal.”",
+     [{"k": "grid", "cols": 4, "rows": 2}, {"k": "fractionbar", "den": 2}]),
+ ],
+ "youdo": [
+  _s(["Cut paper shapes like A, B and C.", "Fold each on its lines.", "Do the parts fit? A yes, B no, C yes."],
+     ["Draw each shape on grid paper.", "Count the squares in each part."], "“Same size? Then equal.”", [T_RE, T_CI, {"k": "fractionbar", "den": 2}]),
+  _s(["Fold a paper rectangle in half.", "Open it. Count the parts: 2."],
+     ["Draw a rectangle split in the middle.", "Put a dot in each part. Count: 2."], "“Count all the parts, shaded or not.”", [{"k": "fractionbar", "den": 2, "shaded": 1}]),
+  _s(["Give a paper pentagon cut into 5 parts.", "Lay the parts on each other: they match.", "Put a counter on each part: 5."],
+     ["Draw a dot in each part of the picture.", "Count the dots: 5."], "“1 counter on each part. 5 parts, all the same size.”", [{"k": "shapes2d", "shape": "pentagon"}, {"k": "counters", "n": 5}]),
+  _s(["Put 3 plates out.", "Put 2 counters on each plate.", "Count the plates: 3. Count one plate: 2."],
+     ["Draw 3 circles with 2 dots each.", "Write 3 groups, 2 in each."], "“3 groups. 2 in each group.”", [_EG(3, 2), {"k": "counters", "n": 6, "rows": 2}]),
+  _s(["Cut 3 paper circles into parts like A, B and C.", "Lay the parts of each on top of each other.", "Only B's 4 parts all match."],
+     ["Draw circles A, B and C.", "Color one part of each. Is it the same as the others?"], "“Look at the size, not how many parts.”", [T_CI, {"k": "fractionbar", "den": 4}]),
+  _s(["Cut a paper strip into 3, 1 and 2 squares long.", "Line the pieces up.", "They are different lengths: unequal."],
+     ["Draw a 6-square strip on grid paper.", "Split it 3, 1, 2. Count the squares in each part."], "“3, 1 and 2 squares are not the same size.”", [{"k": "grid", "cols": 6, "rows": 1}, T_RE]),
+  _s(["Fold a paper square, but NOT in half.", "Open it: 1 big part and 1 small part.", "Lay them on each other: they do not fit."],
+     ["Draw a 4 by 4 square on grid paper.", "Draw a line after 1 square: 4 squares and 12 squares."], "“One part big, one part small: unequal.”", [{"k": "grid", "cols": 4, "rows": 4}, T_SQ]),
+  _s(["Put 4 counters on a plate in 2 rows.", "Put 4 counters in a line on another plate.", "Count each: 4 and 4. Same number."],
+     ["Draw both groups.", "Write 4 under each."], "“Different look, same number: equal groups.”", [_EG(2, 4), {"k": "counters", "n": 8, "rows": 4}]),
+ ],
+ "exit": [
+  _s(["Fold a paper square in half.", "Open it and draw on the fold."],
+     ["Draw a 4 by 4 square on grid paper.", "Draw a line after 2 squares: 8 and 8."], "“Fold it. Do the 2 parts fit?”", [{"k": "grid", "cols": 4, "rows": 4}, {"k": "fractionbar", "den": 2}]),
+  _s(["Cut a paper strip 6 squares long into 1, 3 and 2 squares.", "Lay the pieces side by side."],
+     ["Draw a 6-square strip on grid paper.", "Split it 1, 3, 2. Count the squares in each part."], "“1, 3 and 2 squares: not the same size.”", [{"k": "grid", "cols": 6, "rows": 1}, T_RE]),
+ ],
+}
+for _k, _cards in _SUP.items():
+    assert len(_cards) == len(L[_k]), _k
+    for _p, _c in zip(L[_k], _cards): _p["guide"] = gd(**{**_p["guide"].kw, "support": _c})
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we add 9 and 4.", steps=["Show 9 on a ten frame.", "Move 1 of the 4 to fill the frame.", "10 and 3 is 13. Write 13."],
+        point="Make 10 first: 9 + 1 = 10, then 3 more. 4 is 1 and 3.", ell="Frame: “9 + 4 = ___.”", tier2="Count on from 9 with fingers: 10, 11, 12, 13.",
+        watch="Answer 12 (counting 9 as the first count). Response: “Start at 9. The first count is 10.”",
+        tools=[{"k": "tenframe", "count": 9, "count2": 4}, {"k": "numberline", "from": 0, "to": 20, "jumps": [[9, 10, "+1"], [10, 13, "+3"]]}],
+        support=dict(concrete=["Put 9 red counters and 4 yellow on two ten frames.", "Move 1 yellow to fill the first frame.", "Count: 10 and 3 is 13."],
+                     visual=["Draw a number line 0 to 20.", "Jump from 9 to 10, then 3 more to 13."],
+                     say="“Make 10 first. 10 and 3 is 13.”", tools=[{"k": "tenframe", "count": 9, "count2": 4}, {"k": "numberline", "from": 0, "to": 20, "jumps": [[9, 10, "+1"], [10, 13, "+3"]]}])),
+    _gd(intro="In this box we find the longer pencil.", steps=["Look: both pencils start at the same place.", "Find the end that goes further.", "Circle the bottom pencil."],
+        point="Line up the starts. The one that goes further is longer.", ell="Frame: “The ___ pencil is longer.”", tier2="Lay 2 real pencils side by side.",
+        watch="Looking at the thicker pencil. Response: “Same start. Which one goes further?”",
+        tools=[{"k": "unitmeasure", "mode": "length", "items": [{"name": "top", "len": 6, "color": "yellow"}, {"name": "bottom", "len": 9, "color": "blue"}], "unit": "cubes"}],
+        support=dict(concrete=["Line up 2 real pencils on a desk edge.", "Point to the end that sticks out.", "Count cubes along each one."],
+                     visual=["Draw a start line.", "Draw one pencil 6 cubes long, one 9 cubes long."],
+                     say="“Same start. The bottom one goes further, so it is longer.”", tools=[{"k": "unitmeasure", "mode": "length", "items": [{"name": "top", "len": 6, "color": "yellow"}, {"name": "bottom", "len": 9, "color": "blue"}], "unit": "cubes", "units": True}])),
+    _gd(intro="In this box we write 40 + 3 as a number.", steps=["40 is 4 tens.", "3 is 3 ones.", "4 tens and 3 ones is 43. Write 43."],
+        point="40 + 3 is 4 tens and 3 ones, so the number is 43.", ell="Frame: “4 tens and 3 ones is ___.”", tier2="Build it with 4 rods and 3 cubes.",
+        watch="Writing 403. Response: “4 tens and 3 ones. 2 digits: 43.”",
+        tools=[{"k": "bundles", "tens": 4, "ones": 3}, {"k": "pvchart", "cols": ["T", "O"], "digits": 43}],
+        support=dict(concrete=["Show 4 bundles of 10 straws: 40.", "Add 3 loose straws.", "Count: 40, 41, 42, 43."],
+                     visual=["Draw 4 tens sticks and 3 dots.", "Write 43: 4 in the tens, 3 in the ones."],
+                     say="“40 is 4 tens. 3 more ones: 43.”", tools=[{"k": "bundles", "tens": 4, "ones": 3}, {"k": "pvchart", "cols": ["T", "O"], "digits": 43}])),
+    _gd(intro="In this box we read a number line in 10s.", steps=["Start at 0.", "Count the 10s: 10, 20, 30, 40.", "The arrow is on 40. Write 40."],
+        point="Each step on this line is 10 more, so we count in 10s to the arrow.", ell="Frame: “The arrow is on ___.”", tier2="Count in 10s with a finger on each mark.",
+        watch="Writing 4 (counting the marks). Response: “Each mark is 10 more. Count in 10s.”",
+        tools=[{"k": "numberline", "from": 0, "to": 100, "step": 10, "labels": "all", "marks": [{"at": 40, "show": "?"}], "answer": 40}],
+        support=dict(concrete=["Lay 10 bundles of 10 in a line.", "Count bundles in 10s to the 4th one: 40."],
+                     visual=["Draw a line 0 to 100 in 10s.", "Draw jumps of 10 from 0 to the arrow: 10, 20, 30, 40."],
+                     say="“Each jump is 10. 4 jumps is 40.”", tools=[{"k": "numberline", "from": 0, "to": 100, "step": 10, "labels": "all", "jumps": [[0, 10, "+10"], [10, 20, "+10"], [20, 30, "+10"], [30, 40, "+10"]]}, {"k": "bundles", "tens": 4, "ones": 0}])),
+]
+for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g

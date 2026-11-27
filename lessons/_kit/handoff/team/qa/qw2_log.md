@@ -740,3 +740,12 @@ COUNTS reviewed=14 found=50 fixed=49 by type: math=0, picture-mismatch=1, count-
 
 COUNTS reviewed=14 found=55 fixed=47 by type: repeat=9, practice-level=6, tools=10, support=14, wording-sped-ell=4, math=1, layout-overflow=2, layout-pages=1, layout-fill=5 (1 fixed), other=4 (0 fixed: slides-only items), fraction-slash=0, money=0, ccss-test-type=0
 
+
+# qw2 follow-up (27 Nov): remaining 10 new-design G1 lessons (parts 06-10)
+Scope recheck after merging drafts-w09: 128 G1 lessons, all new design; 31 in r7_fail_ids.txt skipped; 87 logged above;
+10 not yet logged -> qw2/part06..part10 (2 each). All 10: audit "missing something: 0", check_layout 0 FAIL, slashcheck 0,
+support cards on every problem, 4 warm4_guides (also on warm4[i]["guide"]), tools preloaded.
+reviewed=10 found=51 fixed=48 (not fixed: 3 WARN-only layout/renderer items).
+Needs shared fix (new): slides lose the fraction line on the stacked "1 over box" frame (_yb18.unit_slots, G1_Unit_fractions);
+render_sheet_weasy exit_plan silently moves exit 2 to Extra Practice (add a check_layout WARN); shapes2d tool lacks a quarter
+circle; qa_lesson.sh uses /usr/local/bin/python3 which lacks weasyprint in fresh containers (put /usr/bin first or pip install).
