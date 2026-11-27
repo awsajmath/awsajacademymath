@@ -167,3 +167,125 @@ attach(L, {
           "Read aloud.", "Writing &lt;. Note it.", reveals="Records the comparison with a sign."),
     ],
 })
+
+# ---------- 26 Nov (Tim 1, 2, 3, 9): Visual / concrete support card on every problem, warm-up guides, pre-loaded tools ----------
+from lessons import _gd
+
+
+def S(concrete, visual, say, tools, ideas=None, ptools=None):
+    """one support card; ptools (optional) replaces the problem's own tools with pre-loaded ones."""
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    if ptools: d["_ptools"] = ptools
+    return d
+
+
+def add_support(L, cards):
+    for sec, lst in cards.items():
+        assert len(lst) == len(L[sec]), (sec, len(lst), len(L[sec]))
+        for p, c in zip(L[sec], lst):
+            kw = dict(p["guide"].kw)
+            c = dict(c)
+            if "_ptools" in c: kw["tools"] = c.pop("_ptools")
+            kw["support"] = c
+            p["guide"] = gd(**kw)
+
+
+def WG(intro, steps, point, ell, tier2, watch, tools, support):
+    return _gd(intro=intro, steps=steps, point=point, ell=ell, tier2=tier2, watch=watch, tools=tools, support=support)
+
+
+CUPS = "Fill it with one small cup of rice or water. Count each cup."
+add_support(L, {
+    "prereq": [
+        S(["Show 2 real cups: one full of water, one empty.", "Touch the top of the water.", "Say: “Full: water to the top.”"],
+          ["Draw 2 glasses.", "Color one to the top.", "Circle the colored one: full."],
+          "“Full means it can not hold any more.”", [JUG(1.0, 0.0)]),
+        S(["Fill a glass with 3 small cups of rice.", "Put a counter down for each cup.", "Count the counters: 3."],
+          ["Draw the glass.", "Draw 3 cups under it.", "Touch and count: 3."],
+          "“3 cups fill the glass. Its capacity is 3 cups.”", [CT(3)]),
+        S(["Build a tower of 5 cubes and a tower of 3.", "Stand them side by side.", "The taller tower is 5: 5 is greater."],
+          ["Draw 5 dots in a row and 3 dots under them.", "Match the dots with lines.", "5 has dots left over: 5 is greater."],
+          "“5 comes after 3 when we count, so 5 is greater.”", [{"k": "compare", "a": 5, "b": 3}]),
+    ],
+    "ido": [
+        S([CUPS, "Jug A: 5 cups. Glass B: 3 cups.", "Line up 5 counters and 3 counters. A has more."],
+          ["Draw A and B.", "Draw 5 cups under A and 3 under B.", "Match cup to cup: A has 2 left over."],
+          "“More cups to fill it means it holds more.”", [JUG(0.9, 0.5), {"k": "compare", "a": 5, "b": 3}]),
+        S(["Fill a tall thin bottle (2 cups) and a wide bowl (4 cups).", "Put a counter down for each cup.", "4 counters beat 2: the bowl holds more."],
+          ["Draw the tall one and the wide one.", "Draw 2 cups and 4 cups under them.", "Circle the longer row: B."],
+          "“Tall does not mean more. We count the cups.”", [JUG(0.4, 0.8), {"k": "compare", "a": 2, "b": 4}]),
+    ],
+    "wedo": [
+        S([CUPS, "Bottle A: 3 cups. Pot B: 6 cups.", "Line up the counters: B has more."],
+          ["Draw 3 cups under A and 6 under B.", "Match them with lines.", "B has 3 left over: circle B."],
+          "“6 cups is more than 3 cups. B holds more.”", [JUG(0.5, 1.0), {"k": "compare", "a": 3, "b": 6}]),
+        S(["Build a tower of 4 and a tower of 6 cubes.", "The 4 tower is shorter.", "Say: “4 is less than 6.” Write &lt;."],
+          ["Draw 4 cups and 6 cups in 2 rows.", "Match them with lines.", "The open side of &lt; faces the 6."],
+          "“The mug holds less than the bucket: 4 &lt; 6.”", [{"k": "compare", "a": 4, "b": 6}, CT(10)]),
+        S([CUPS, "Mug A: 2 cups. Jug B: 5 cups.", "Fewer cups: A holds less."],
+          ["Draw 2 cups and 5 cups in 2 rows.", "Match them with lines.", "Circle the shorter row: A."],
+          "“Smaller capacity means fewer cups.”", [JUG(0.3, 0.9), {"k": "compare", "a": 2, "b": 5}]),
+        S(["Fill one glass with marbles, one with cubes.", "Show a marble and a cube: not the same size.", "Say: “Not the same unit. We can not compare.”"],
+          ["Draw a marble and a cube.", "Draw an X between them: different.", "Circle No."],
+          "“We must use the same cup for both.”", [{"k": "objects", "items": [{"kind": "ball", "n": 6, "color": "blue"}, {"kind": "cube", "n": 4, "color": "red"}]}]),
+    ],
+    "youdo": [
+        S([CUPS, "Glass A: 2 cups. Jug B: 5 cups.", "More cups: B."],
+          ["Draw 2 cups and 5 cups in 2 rows.", "Match with lines.", "Circle the longer row: B."],
+          "“5 cups is more than 2. B holds more.”", [JUG(0.4, 0.9), {"k": "compare", "a": 2, "b": 5}]),
+        S([CUPS, "Bucket A: 6 cups. Mug B: 3 cups.", "More cups: A."],
+          ["Draw 6 cups and 3 cups in 2 rows.", "Match with lines.", "Circle the longer row: A."],
+          "“6 cups is more than 3. A holds more.”", [JUG(1.0, 0.5), {"k": "compare", "a": 6, "b": 3}]),
+        S([CUPS, "Tall A: 4 cups. Wide B: 2 cups.", "Fewer cups: B holds less."],
+          ["Draw 4 cups and 2 cups in 2 rows.", "Match with lines.", "Circle the shorter row: B."],
+          "“Smaller capacity: fewer cups.”", [JUG(0.8, 0.4), {"k": "compare", "a": 4, "b": 2}]),
+        S(["Build 2 towers of 5 cubes.", "Stand them side by side: same height.", "Write =."],
+          ["Draw 5 cups and 5 cups in 2 rows.", "Match with lines: none left over.", "Write =."],
+          "“5 is equal to 5. They hold the same.”", [{"k": "compare", "a": 5, "b": 5}, CT(10)]),
+        S(["Build towers of 3 and 6 cubes.", "3 is shorter.", "Say: “3 is less than 6.” Write &lt;."],
+          ["Draw 3 cups and 6 cups in 2 rows.", "Match with lines.", "The open side of &lt; faces the 6."],
+          "“3 cups is less than 6 cups.”", [{"k": "compare", "a": 3, "b": 6}]),
+        S(["Make 3 towers: 3, 7 and 5 cubes.", "Stand them side by side.", "The tallest is 7: B."],
+          ["Write 3, 7, 5 under A, B, C.", "Draw a dot row for each.", "Circle the longest row: B."],
+          "“Greatest capacity: the most cups.”", [CT(7), {"k": "jug", "scale": False, "jugs": [0.4, 1.0, 0.7]}]),
+        S(["Put 4 counters under A.", "Put the same number under B: 4.", "Draw the 4 cups."],
+          ["Draw A's 4 cups.", "Draw lines down to B.", "Draw one cup at the end of each line: 4."],
+          "“The same capacity means the same number of cups.”", [CT(4)]),
+        S(["Fill a tall thin glass (3 cups) and a short wide bowl (5 cups).", "Count the cups for each.", "The short bowl holds more: False."],
+          ["Draw 3 cups and 5 cups in 2 rows.", "The tall one has fewer.", "Circle False."],
+          "“We check by counting, not by looking at the height.”", [JUG(0.5, 0.9), {"k": "compare", "a": 3, "b": 5}]),
+    ],
+    "exit": [
+        S([CUPS, "Jug A: 5 cups. Cup B: 2 cups.", "More cups: A. (Reteach after the exit ticket.)"],
+          ["Draw 5 cups and 2 cups.", "Match with lines.", "Circle A."], "“5 cups is more than 2 cups.”", [JUG(0.9, 0.3), {"k": "compare", "a": 5, "b": 2}],
+          ptools=[JUG(0.9, 0.3)]),
+        S(["Build towers of 7 and 2 cubes.", "7 is taller.", "Write &gt;. (Reteach after the exit ticket.)"],
+          ["Draw 7 dots and 2 dots.", "Match with lines.", "The open side of &gt; faces the 7."], "“7 is greater than 2.”", [{"k": "compare", "a": 7, "b": 2}],
+          ptools=[{"k": "compare", "a": 7, "b": 2}]),
+    ],
+})
+
+L["warm4_guides"] = [
+    WG("In this box we count dots.", ["Touch each dot once.", "Say one number for each dot.", "Write 8."],
+       "Each dot gets one number. The last number tells how many.", "Frame: “There are ___ dots.”", "Cross out each dot as you count.",
+       "Counting a dot twice. Response: “Touch, say, cross out.”", [{"k": "dotcards", "n": 8, "layout": "frame"}],
+       S(["Put 8 counters in 2 rows of 4.", "Touch and count each one.", "Say: “8.”"], ["Draw 2 rows of 4 dots.", "Count 4, then 5, 6, 7, 8."],
+         "“The last number tells how many.”", [CT(8)])),
+    WG("In this box we add 2 to 5.", ["Show 5.", "Count on 2: 6, 7.", "Write 7."],
+       "Adding 2 more makes the group bigger: we count on from 5.", "Frame: “5 and 2 more is ___.”", "Use 5 fingers and 2 more.",
+       "Writing 6. Response: “Count on 2: 6, 7.”", [{"k": "tenframe", "count": 7, "frames": 1}],
+       S(["Put 5 red and 2 yellow counters on a ten frame.", "Touch 5. Count on: 6, 7."], ["Draw 5 dots and 2 dots.", "Count on from 5: 7."],
+         "“5 and 2 more make 7.”", [{"k": "tenframe", "count": 7, "frames": 1}, {"k": "fingers", "n": 7}])),
+    WG("In this box we find the heavier one.", ["Look at the balance.", "The low side is heavier.", "Circle melon."],
+       "The heavier thing pulls its side of the balance down.", "Frame: “The ___ is heavier.”", "Push down on a real balance with a hand.",
+       "Circling the cube (it is up). Response: “Which side went down?”", [{"k": "scale", "mode": "balance", "left": ["cube"], "right": ["ball"]}],
+       S(["Hold a cube in one hand and a melon (or a big book) in the other.", "Feel which pulls down more.", "Put both on a balance."],
+         ["Draw the balance.", "Draw an arrow on the side that goes down.", "That one is heavier."],
+         "“Heavier goes down.”", [{"k": "scale", "mode": "balance", "left": ["cube"], "right": ["ball"]}])),
+    WG("In this box we write the number for 1 full ten frame and 6.", ["The full frame is 10.", "Count on: 11, 12 ... 16.", "Write 16."],
+       "A full ten frame is one ten, so we start at 10 and count on the 6 ones.", "Frame: “10 and 6 is ___.”", "Real ten frames and counters.",
+       "Writing 61 or 6. Response: “10 and 6 more: 16.”", [{"k": "tenframe", "count": 10, "frames": 2, "count2": 6}],
+       S(["Fill one ten frame. Put 6 in the next.", "Touch the full one: 10.", "Count on: 11 ... 16."], ["Draw a full frame: write 10.", "Draw 6 dots: count on to 16."],
+         "“10 and 6 make 16.”", [{"k": "tenframe", "count": 10, "frames": 2, "count2": 6}, {"k": "bundles", "tens": 1, "ones": 6}])),
+]

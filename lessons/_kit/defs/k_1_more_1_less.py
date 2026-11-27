@@ -233,3 +233,119 @@ upgrade(L, {
    "Touch each car once; say the pattern aloud, “triangle, circle”; find 6 and 9 on a number track; count on from 10 along the line.",
    learn=dict(intro="In this part we learn: 1 more, 1 less, before and after.",
               point="1 more is the number after: count on 1. 1 less is the number before: count back 1. Usually only the ones change."))
+
+
+# ---------- QA qw1 (27 Nov): tools preloaded, visual / concrete support cards, warm-up teacher notes ----------
+from lessons import _gd as _lgd
+from defs._yb18 import gd as _G
+L["prereq"][1]["q"] = L["prereq"][1]["q"].replace(nc(b10(34, s=10)), nc(b10(34, s=15)))
+
+
+def _set(p, **upd):
+    kw = dict(getattr(p.get("guide"), "kw", None) or {})
+    if kw:
+        kw.update(upd); p["guide"] = _G(**kw)
+    else:
+        assert set(upd) == {"support"}, upd
+        p["guide"] = (p.get("guide") or "") + _lgd(support=upd["support"])
+
+
+def _S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+BUN = lambda t, o: {"k": "bundles", "tens": t, "ones": o}
+NTR = lambda a, b, m=None: {"k": "numbertrack", "from": a, "to": b, **({"marker": m} if m is not None else {})}
+TFR = lambda n: {"k": "tenframe", "count": n, "frames": 2}
+FIN = lambda n: {"k": "fingers", "n": n}
+# the ten frame tool holds at most 20: numbers past 20 open as tens and ones bundles and a number track
+_set(L["ido"][0], tools=[BUN(3, 5), NTR(32, 38, 35)])
+_set(L["wedo"][2], tools=[BUN(4, 9), NTR(45, 52, 49)])
+_set(L["youdo"][0], tools=[TFR(17)])
+_set(L["youdo"][1], tools=[BUN(2, 2), NTR(18, 25, 22)])
+_set(L["exit"][1], tools=[BUN(3, 4), NTR(31, 37, 34)])
+
+
+def _more(n, how):    # support card for "1 more than n" (how: "frame", "bundle" or "track")
+    t = [TFR(n) if n <= 19 else BUN(n // 10, n % 10), NTR(max(0, n - 3), n + 3, n)]
+    return _S([f"Make {n}: {'counters on 2 ten frames' if n <= 19 else f'{n // 10} ten sticks and {n % 10} cubes'}.", f"Add 1 more {'counter' if n <= 19 else 'cube'}.",
+               f"Count on from {n}: “{n}, {n + 1}.”", f"Say: “1 more than {n} is {n + 1}.”"],
+              [f"Draw {n} as tens (lines) and ones (dots).", "Draw 1 more dot in a new color.", f"On a number track, put a finger on {n}. Step 1 to the right: {n + 1}."],
+              f"“1 more is the next number. We add one ONE, so we count on one: {n}, {n + 1}.”", t)
+
+
+def _less(n):
+    t = [TFR(n) if n <= 20 else BUN(n // 10, n % 10), NTR(max(0, n - 3), n + 3, n)]
+    tens = "1 counter away." if n <= 20 else ("Swap 1 ten stick for 10 cubes. Take 1 cube away." if n % 10 == 0 else "1 cube away.")
+    return _S([f"Make {n}: {'counters on 2 ten frames' if n <= 20 else f'{n // 10} ten sticks and {n % 10} cubes'}.", f"Take {tens}" if not tens.startswith("Swap") else tens,
+               f"Count back from {n}: “{n}, {n - 1}.”", f"Say: “1 less than {n} is {n - 1}.”"],
+              ([f"Draw {n // 10} full ten frames.", f"Cross out 1 dot: {n // 10 - 1} full frames and 9."] if n % 10 == 0 else [f"Draw {n} as tens and ones dots.", "Cross out 1 one."])
+              + [f"On a number track, finger on {n}. Step 1 to the left: {n - 1}."],
+              f"“1 less is the number before. We take away one ONE, so we count back one: {n}, {n - 1}.”", t)
+
+
+for p, s in zip(L["prereq"], [
+    _more(12, "frame"),
+    _S(["Build 34: 3 ten sticks and 4 cubes.", "Touch each stick: “10, 20, 30.” That is 3 tens.", "The cubes are ones: 4 ones."],
+       ["Draw 3 long lines (tens) and 4 dots (ones).", "Ring the long lines and count them: 3."],
+       "“Each stick is 10 cubes stuck together. 3 sticks are 3 tens, 30.”", [BUN(3, 4)]),
+    _S(["Lay number cards 27, 28, 29 in a line.", "Count on aloud, touching each: “27, 28, 29 ...”", "Show 29 cubes as 2 sticks and 9 cubes; add 1 cube: 10 cubes make a new stick, 3 tens."],
+       ["Draw a number track 27 to 30.", "Step 1 to the right from 29: 30."],
+       "“After 29 we have 3 full tens. 3 tens is thirty.”", [NTR(26, 32, 29), BUN(2, 9)]),
+]): _set(p, support=s)
+for p, s in zip(L["ido"], [_more(35, "bundle"), _less(35)]): _set(p, support=s)
+for p, s in zip(L["wedo"], [_more(46, "track"), _less(39),
+                           _S(["Make 49: 4 ten sticks and 9 cubes.", "Add 1 cube: now 10 cubes.", "Swap the 10 cubes for 1 ten stick: 5 sticks.", "Say: “1 more than 49 is 50.”"],
+                              ["Draw 4 full ten frames and one with 9 dots.", "Draw 1 more dot: the frame is full.", "Count the full frames: 10, 20, 30, 40, 50."],
+                              "“The 10 ones make a new ten. So the tens digit changes: 49, 50.”", [BUN(4, 9), NTR(46, 52, 49)]),
+                           _less(20)]): _set(p, support=s)
+for p, s in zip(L["youdo"], [
+    _more(17, "frame"), _less(22),
+    _S(["Put a counter on 14 on a number track.", "Slide it 1 right: 15 (1 more).", "Back to 14, slide it 1 left: 13 (1 less)."],
+       ["Draw 14 dots as 1 ten frame and 4.", "Add a dot: 15. Cross out a dot instead: 13."],
+       "“1 more goes up to the next number. 1 less goes back to the number before.”", [NTR(11, 17, 14), TFR(14)]),
+    _S(["Build 45: 4 ten sticks and 5 cubes.", "Take 1 cube: 44. Put it back and add 1 cube: 46.", "Write 44 on the left, 46 on the right."],
+       ["Draw a number track 43 to 47.", "Ring 45. Step left: 44. Step right: 46."],
+       "“The number in the middle stays. Left is 1 less, right is 1 more.”", [BUN(4, 5), NTR(42, 48, 45)]),
+    _S(["Build 38: 3 ten sticks and 8 cubes.", "Take 1 cube: 37. Put it back, add 1 cube: 39."],
+       ["Draw 3 lines and 8 dots.", "Cross out a dot: 37. Draw an extra dot: 39."],
+       "“We change only one cube, so only the ones change: 37, 38, 39.”", [BUN(3, 8), NTR(35, 41, 38)]),
+    _S(["Build 36 with sticks and cubes. Add 1 cube: 37.", "Build 41. Take 1 cube: 40, 4 full tens."],
+       ["Number track 35 to 42: from 36 step right, from 41 step left."],
+       "“1 more counts on one. 1 less counts back one. 41, 40: the ones go back to 0.”", [NTR(34, 42), BUN(4, 1)]),
+    _S(["Put a counter on 24 on a number track.", "Which number has 24 after it? Step left: 23.", "Counter on 27. Which number has 27 before it? Step right: 28."],
+       ["Draw arrows on the track: 23 → 24 (1 more), 28 → 27 (1 less)."],
+       "“If 24 is 1 more, the start is 1 before 24. We go the other way.”", [NTR(22, 28, 24)]),
+    _S(["Hold up 3 ten sticks: 30. Add 1 cube: 31.", "31 has 1 one. So Kim's number is 30.", "Test 29 and 31 the same way."],
+       ["Number track 28 to 32: write the number 1 more under each.", "Ring the one with 3 tens whose 1 more has 1 one: 30."],
+       "“Check each clue with the cubes. 30 has 3 tens, and 1 more is 31.”", [BUN(3, 0), NTR(28, 32)]),
+]): _set(p, support=s)
+for p, s in zip(L["exit"], [_less(40), _more(34, "bundle")]): _set(p, support=s)
+
+L["warm4_guides"] = [
+    _lgd(intro="In this box we count the cars.", steps=["Touch each car once.", "Say one number for each car.", "The last number is how many: 6.", "Write 6."],
+         point="The last number we say tells how many cars there are.", ell="Frame: “There are ___ cars.”", tier2="Give 6 real counters to touch and move as they count.",
+         watch="Touching a car twice or skipping one. Response: “Move each one as you count it.”", tools=[{"k": "objects", "kind": "car", "n": 6}],
+         support=_S(["Put 6 toy cars or counters in a line.", "Move each one to the side as you count.", "Say the last number: 6."],
+                    ["Draw a dot on each car as you count."], "“The last number we say is how many.”", [{"k": "objects", "kind": "car", "n": 6}, {"k": "dotcards", "n": 6, "layout": "line"}])),
+    _lgd(intro="In this box we find what comes next in a pattern.", steps=["Say the pattern: triangle, circle, triangle, circle.", "Say what comes next: triangle.", "Draw a triangle."],
+         point="A pattern repeats the same part (triangle, circle) again and again.", ell="Frame: “Next is a ___.”", tier2="Build the pattern with real shapes and add the next one.",
+         watch="Drawing a circle. Response: “Say it aloud: triangle, circle, triangle, circle ... what next?”", tools=[{"k": "patternmaker", "pattern": "AB", "items": "shapes", "repeats": 2, "blanks": 1}],
+         support=_S(["Lay out real shapes: triangle, circle, triangle, circle.", "Say the pattern aloud with a clap on each.", "Add the next shape: a triangle."],
+                    ["Ring each triangle-circle pair. The next pair starts with a triangle."], "“The pattern repeats triangle, circle. After a circle comes a triangle.”",
+                    [{"k": "patternmaker", "pattern": "AB", "items": "shapes", "repeats": 2, "blanks": 1}])),
+    _lgd(intro="In this box we find the greater number.", steps=["Make 6 and 9 with cubes.", "Line the towers up.", "The taller tower is greater: 9.", "Circle 9."],
+         point="Greater means more. 9 is after 6 when we count, so it is more.", ell="Frame: “___ is greater than ___.”", tier2="Build 2 cube towers, 6 and 9, side by side.",
+         watch="Circling 6. Response: “Which tower has more cubes?”", tools=[{"k": "compare", "a": 6, "b": 9}],
+         support=_S(["Build a tower of 6 cubes and a tower of 9 cubes.", "Stand them side by side.", "The taller tower has more: 9 is greater."],
+                    ["Find 6 and 9 on a number track. The one further right is greater."], "“9 comes after 6 when we count, so 9 is more.”",
+                    [{"k": "compare", "a": 6, "b": 9}, NTR(0, 10)])),
+    _lgd(intro="In this box we read the number the arrow is on.", steps=["Start at 10.", "Count each mark: 11, 12, 13, 14.", "The arrow is on 14.", "Write 14."],
+         point="Each mark is the next number, so we count on from 10.", ell="Frame: “The arrow is on ___.”", tier2="Touch each mark with a finger as you count.",
+         watch="Counting from 1, or writing 13. Response: “Start at 10. Touch each mark.”", tools=[{"k": "numberline", "from": 10, "to": 20, "marks": [14]}],
+         support=_S(["Lay a number track 10 to 20 on the table.", "Walk a counter from 10, one box at a time, to 14."],
+                    ["Point to each mark on the line and say its number up to the arrow."], "“Each mark is 1 more. 10, 11, 12, 13, 14.”",
+                    [{"k": "numberline", "from": 10, "to": 20, "marks": [14]}, NTR(10, 20, 14)])),
+]
