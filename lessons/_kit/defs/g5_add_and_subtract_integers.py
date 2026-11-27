@@ -279,3 +279,6 @@ L["warm4_guides"] = [
         support=_S(["Put 1 counter in the M column.", "Swap it for 10 HTh counters.", "Share them into 10 groups: 1 HTh in each = 100,000."],
                    ["Draw the chart. Draw an arrow from M to HTh."], "“10 times smaller: 1 column to the right.”", [PV(1000000), PV(100000)])),
 ]
+
+# the renderer shows a warm-up box note from L["warm4"][i]["guide"]
+for w, g in zip(L["warm4"], L["warm4_guides"]): w["guide"] = g

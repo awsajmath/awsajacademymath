@@ -293,3 +293,6 @@ L["warm4_guides"] = [
         support=_S(["Share 20 counters into 4 equal groups: 5 in each.", "Take 3 groups: 15."], ["Draw a bar for 20 split into 4 equal parts.", "Shade 3 parts: 5 + 5 + 5 = 15."],
                    "“4 equal parts, take 3 of them.”", [{"k": "barmodel", "mode": "share", "total": 20, "groups": 4, "each": 5}, {"k": "counters", "n": 20, "rows": 5}])),
 ]
+
+# the renderer shows a warm-up box note from L["warm4"][i]["guide"]
+for w, g in zip(L["warm4"], L["warm4_guides"]): w["guide"] = g

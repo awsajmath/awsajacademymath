@@ -299,7 +299,16 @@ body.fillg .cell.hasgrid > p.ans, body.fillg .cell.hasgrid > .frame { margin-top
 .box, .box.sm { height: calc(var(--ah) * var(--k)); min-width: calc(1.5 * var(--ah) * var(--k)); flex: none; }
 p.choices, .cell p:not(.ans) { flex-wrap: wrap; }
 .frame .box { min-width: calc(1.5 * var(--ah) * var(--k)); }
+body.fillg .cell > .frame .box { min-width: calc(1.55 * max(var(--ah), var(--bh) * 1.25) * var(--k)); }
 body { --ah: 15mm; } body.g3 { --ah: 16mm; } body.g2 { --ah: 17mm; } body.g1 { --ah: 18mm; } body.gk { --ah: 20mm; } body.gpk { --ah: 22mm; }
+/* request 10: digit strips (one square per digit, comma / point printed) */
+.box.dstrip, body.fillg p.ans .box.dstrip { display: inline-block; border: 0 !important; background: none; min-width: 0; padding: 0; margin: 0 0.15em;
+  vertical-align: middle; flex: none; box-sizing: content-box; white-space: nowrap; line-height: 0; font-size: 0; }
+.dstrip .dc { display: inline-block; width: var(--dsq); height: var(--dsq); border: 1px solid #111; background: #fff; box-sizing: border-box;
+  vertical-align: top; }
+.dstrip .dc + .dc { margin-left: -0.45mm; }
+.dstrip .dsep { display: inline-block; width: 4.2mm; height: var(--dsq); vertical-align: top; text-align: center; font-weight: 700;
+  font-size: calc(var(--dsq) * .7); line-height: calc(var(--dsq) * 1.18); }
 /* Q6: an exit ticket taller than half a page is made a little smaller first */
 .exitblk.exsm { --k: .88; }
 

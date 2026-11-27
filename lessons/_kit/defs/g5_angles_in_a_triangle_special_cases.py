@@ -284,3 +284,6 @@ L["warm4_guides"] = [
                    ["Number line: 1,580 to 2,000 (420), to 4,000 (2,000), to 4,306 (306).", "420 + 2,000 + 306 = 2,726."], "“We exchange when a place does not have enough.”",
                    [{"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": 4306}, {"k": "numberline", "from": 1500, "to": 4400, "step": 100, "labels": [1580, 2000, 4000, 4306], "jumps": [[1580, 2000, "+ 420"], [2000, 4000, "+ 2,000"], [4000, 4306, "+ 306"]]}])),
 ]
+
+# the renderer reads each warm-up box guide from L["warm4"][i]["guide"]
+for w, g in zip(L["warm4"], L["warm4_guides"]): w["guide"] = g

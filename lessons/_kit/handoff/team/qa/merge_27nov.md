@@ -26,3 +26,23 @@ Rendered lesson folders: took ours on conflict, then re-rendered each lesson who
   Teacher may want to skim these new cards.
 - Also re-rendered G4_Decimals_up_to_2_decimal_places (both sides edited, merged cleanly).
 - 12 lessons: audit 0 missing, check_decimals 0 FAIL, check_layout 0 FAIL.
+
+## qw6 (G5 review)
+- 32 conflicting files: 5 G5 defs + rendered files in 7 folders.
+- nets_of_3d_shapes, reasoning_tasks, solve_problems_with_two_unknowns: took qw6's percent-free warm-ups.
+- problem_solving_across_strands: qw6 warm-ups; kept dc1's fraction wording on the Tiny (1/2 vs 2/5) and the
+  1/4-of-240 notes, with qw6's tools added (bar of 30 in 5 parts; share 240 into 4). Rewrote the qw6 support card
+  that still said 40%.
+- solve_2_step_equations: qw6 had kept "25% of 80" -> kept dc1's "1/4 of 80" and took qw6's 2,406 × 3; rewrote
+  the box-2 warm4_guide for 1/4.
+- reasoning_tasks: two qw6 support cards still said 50% / 25% (dc1 changed the cards to 5/10, 25/100) -> fixed.
+- Merged cleanly but mismatched (qw6 wrote cards for the old percent problems): G5_Circles warm4_guides box 3
+  (now 1/5 of 40) and G5_Draw_pie_charts prereq 3 card (5 out of 20 = 1/4), We Do 1 card (circle in 8 parts) and
+  warm4_guides box 2 (now 3/4 of 60 = 45; the old guide said 15). Rewritten. Teacher may want to skim.
+- 7 lessons re-rendered: audit 0 missing, check_decimals 0 FAIL, check_layout 0 FAIL.
+
+## Checks on cleanly merged files edited by both sides
+- qw4 (7 more G3 defs) and r7 (4 G3 defs): check_decimals 0 findings, audit 0 missing. Not re-rendered (no conflicts).
+
+## Left failing
+- None (all re-rendered lessons 0 FAIL; WARNs are "box N% empty" space warnings only).

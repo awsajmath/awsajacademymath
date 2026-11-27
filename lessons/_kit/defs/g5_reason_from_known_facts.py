@@ -61,7 +61,7 @@ L = dict(
         dict(stars=2, prompt="Circle all that are equal to 4,000.", work=mc(["6,000 − 2,000", "5,999 − 1,999", "6,001 − 2,001", "6,000 − 1,999"]),
              a="a), b) and c). 6,000 − 1,999 = 4,001."),
         dict(stars=3, wide=True, prompt="A pen costs QR 0.99. Omar buys 8 pens. How much does he pay?",
-             work=frs("8 × QR&nbsp;1 = QR&nbsp;{B}", "QR&nbsp;8 − QR&nbsp;{B} = QR&nbsp;{B}"), a="QR 8; QR 0.08; QR 7.92", multistep=True),
+             work=frs("8 × QR&nbsp;1 = QR&nbsp;{B}", "8 × QR&nbsp;0.01 = QR&nbsp;{B}", "Omar pays QR&nbsp;{B}"), a="QR 8; QR 0.08; QR 7.92", multistep=True),
         dict(stars=3, wide=True, prompt="Tiny says: “834 − 309 = 843 − 300.” Explain why Tiny is wrong.",
              work=frs("834 − 9 = {B}", "{B} − 300 = {B}") + lines(1),
              a="825; 825 − 300 = 525. For a difference, take 9 from BOTH numbers. Tiny added 9 to one.", multistep=True),
@@ -170,3 +170,87 @@ attach(L, {
           "Writing 426 or 430. Note it.", reveals="Adjusts a product by 1 group."),
     ],
 })
+
+
+# ---- 26 Nov additions: support card on every problem, warm-up guides, tools pre-loaded with each problem's numbers ----
+from lessons import _gd as _gdl
+
+
+def SC(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _support(L, cards, warm):
+    for sec, lst in cards.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, s in zip(L[sec], lst):
+            g = p.get("guide", "")
+            kw = getattr(g, "kw", None)
+            if kw is not None:
+                kw = dict(kw, support=s); kw.setdefault("tools", s["tools"])
+                g2 = type(g)(_gdl(**kw)); g2.kw = kw; p["guide"] = g2
+            else:
+                p["guide"] = ("" if "gtools" in g else _gdl(tools=s["tools"])) + g + _gdl(support=s)
+    assert len(warm) == 4
+    L["warm4_guides"] = [_gdl(**w) for w in warm]
+    for w, g in zip(L["warm4"], L["warm4_guides"]): w["guide"] = g
+
+def _ten(fact, a, b, outs):
+    """fact a × b; outs: list of (text, value) scaled facts"""
+    return SC([f"Build {a} × {b} with counters: {a} groups of {b} = {a * b}.", "Swap every counter for a ten (or a hundred, or a tenth): the groups look the same, each is worth more or less.",
+               "; ".join(f"{t} = {v}" for t, v in outs) + "."],
+              [f"Place value chart: write {a * b}, then the same digits moved one or two places.", f"Array {a} by {b} with each square worth 10 or 100 or 0.1."],
+              "“Same digits, different place value: the fact still works.”", [{"k": "array", "rows": a, "cols": b, "showTotal": True}, {"k": "pvchart", "cols": ["Th", "H", "T", "O", "t"], "digits": outs[0][1]}])
+def _adj(n, k, known, more=True):
+    new = n * (k + 1) if more else n * (k - 1)
+    return SC([f"Make {k} groups of {n} with base-10 pieces: {known}.", f"{'Add' if more else 'Take away'} 1 more group of {n}: {new}."],
+              [f"Bar of {k} parts of {n} = {known}.", f"{'Add' if more else 'Cross out'} 1 part: {known} {'+' if more else '−'} {n} = {new}."],
+              f"“{k + 1 if more else k - 1} groups is {k} groups {'and 1 more' if more else 'take away 1'}.”",
+              [EQ_T(k + 1 if more else k - 1, n), {"k": "barmodel", "mode": "equal", "groups": k, "each": n, "total": known}])
+def _inv(a, b, big):
+    return SC([f"Take {big} counters (as {big // 10} tens). Share into {b} groups: {big // b} each.", f"Share into {a} groups: {big // a} each."],
+              [f"Array {a} by {b} = {a * b}; each square worth 10: {big}.", f"{big} ÷ {b} = {big // b}; {big} ÷ {a} = {big // a}."],
+              "“Division undoes multiplication. 10 times the product: 10 times the answer.”",
+              [{"k": "array", "rows": a, "cols": b, "showTotal": True}, {"k": "column", "op": "÷", "a": big, "b": b}])
+_support(L, {
+    "prereq": [SC(["Make 3 groups of 4 counters: 12."], ["Array 3 by 4."], "“3 fours make 12.”", [{"k": "array", "rows": 3, "cols": 4, "showTotal": True}]),
+               _ten("3 × 4", 4, 3, [("30 × 4", 120)]), SC(["Take 12 counters. Share into 4 groups: 3 each."], ["Array 4 by 3."], "“12 ÷ 4 undoes 3 × 4.”", [{"k": "array", "rows": 4, "cols": 3, "showTotal": True}])],
+    "ido": [_ten("3 × 4", 3, 4, [("3 × 40", 120), ("3 × 400", "1,200"), ("0.3 × 4", 1.2)]), _adj(45, 5, 225)],
+    "wedo": [_inv(6, 8, 480), _adj(64, 5, 320, more=False),
+             SC(["Number line: put 1,999 and 5,999. Slide both 1 to the right: 2,000 and 6,000. The gap stays 4,000.", "6,000 − 1,999: the gap from 1,999 to 6,000 is 1 more than 4,000."],
+                ["Two number lines with the same jump length.", "Count on from 1,999: + 1 to 2,000, + 4,000 to 6,000: 4,001."], "“Move both numbers the same way: the difference stays the same.”",
+                [{"k": "numberline", "from": 1000, "to": 7000, "step": 1000, "labels": "all", "open": True, "jumps": [[1999, 2000, "+1"], [2000, 6000, "+4,000"]]}])],
+    "youdo": [_ten("7 × 6", 7, 6, [("70 × 6", 420), ("7 × 600", "4,200"), ("0.7 × 6", 4.2)]), _inv(9, 4, 360), _adj(25, 4, 100),
+              SC(["48 × 10 = 480: 10 groups of 48.", "Take 1 group away: 9 groups = 432. Add 1 group: 11 groups = 528."], ["Bar of 10 parts of 48; cross 1 out or add 1."], "“9 is 1 less than 10, 11 is 1 more.”",
+                 [EQ_T(9, 48), EQ_T(11, 48)]),
+              _adj(12, 15, 180), SC(["Number line: slide 6,000 − 2,000 one left: 5,999 − 1,999; one right: 6,001 − 2,001. Same gap.", "6,000 − 1,999: only one number moved: 4,001."],
+                                    ["Draw each pair on a number line and the gap between."], "“Same change to both: same difference.”",
+                                    [{"k": "numberline", "from": 1000, "to": 7000, "step": 1000, "labels": "all", "marks": [1999, 2000, 2001, 5999, 6000, 6001]}]),
+              SC(["Play money: 8 pens at QR 1 = QR 8 (8 notes).", "Each pen is 1 dirham less: give back 8 dirhams: QR 7.92."], ["Bar: 8 parts of QR 0.99 is 8 parts of QR 1 minus 8 × 0.01.", "8 − 0.08 = 7.92."],
+                 "“QR 0.99 is 1 dirham less than QR 1.”", [{"k": "coins", "bills": [1, 1, 1, 1, 1, 1, 1, 1], "price": "QR 7.92"}, {"k": "column", "op": "-", "a": "8.00", "b": "0.08"}]),
+              SC(["Number line: 309 to 834. Slide both 9 left: 300 to 825. The gap stays 525.", "Tiny moved 834 up and 309 down: the gap changed."], ["Two number lines: 309 to 834 and 300 to 825: same length."],
+                 "“For a difference, move both numbers the same way.”", [{"k": "numberline", "from": 300, "to": 850, "step": 50, "labels": "all", "marks": [300, 309, 825, 834]}])],
+    "exit": [_inv(8, 9, 720), _adj(85, 5, 425)],
+}, [
+    dict(intro="In this box we multiply 6 by 7.", point="6 × 7 is 5 sevens (35) and 1 more seven: 42.", steps=["5 × 7 = 35.", "35 + 7 = 42."],
+         ell="Frame: “6 times 7 is ___.”", tier2="Multiplication chart: the 7 column.", watch="Saying 48. Response: “5 sevens and 1 more.”",
+         tools=[{"k": "array", "rows": 6, "cols": 7, "showTotal": True}],
+         support=SC(["Make 6 rows of 7 cubes. Split into 5 rows and 1 row: 35 + 7."], ["Array 6 by 7 split after 5 rows."], "“Split it into facts you know.”", [{"k": "array", "rows": 6, "cols": 7, "showTotal": True}])),
+    dict(intro="In this box we divide by 6.", point="24 hundreds ÷ 6 = 4 hundreds; 3 tens will not share: 0, exchange; 36 ones ÷ 6 = 6: 406.", steps=["24 ÷ 6 = 4.", "3 ÷ 6 = 0: write 0.", "36 ÷ 6 = 6."],
+         ell="Frame: “2,436 divided by 6 is ___.”", tier2="Place value counters in 6 groups.", watch="Writing 46 (no 0). Response: “What goes in the tens?”",
+         tools=[{"k": "column", "op": "÷", "a": "2,436", "b": 6}],
+         support=SC(["Show 2,436 with counters. Exchange 2 thousands for 20 hundreds: 24 hundreds. Share into 6: 4 each.", "3 tens will not share: exchange for 30 ones. 36 ones: 6 each."],
+                    ["Bar of 2,436 in 6 equal parts: 406."], "“A place that will not share gets a 0.”", [{"k": "column", "op": "÷", "a": "2,436", "b": 6}])),
+    dict(intro="In this box we multiply a 4-digit number by 3.", point="3 × 4,213: 3 × 4,000 = 12,000; 3 × 200 = 600; 3 × 10 = 30; 3 × 3 = 9: 12,639.", steps=["Multiply each place.", "Add: 12,000 + 600 + 30 + 9."],
+         ell="Frame: “4,213 times 3 is ___.”", tier2="Place value counters: 3 groups.", watch="Writing 2,639 (lost the ten thousand). Response: “12 thousands is 1 ten thousand and 2 thousands.”",
+         tools=[{"k": "column", "op": "x", "a": "4,213", "b": "3"}],
+         support=SC(["Make 4,213 with counters 3 times. Join each column.", "12 thousands: swap 10 for 1 ten thousand."], ["Area model: 3 by 4,000 + 200 + 10 + 3."], "“Multiply each place, then regroup.”",
+                    [{"k": "pvchart", "cols": ["TTh", "Th", "H", "T", "O"], "digits": "4,213"}, {"k": "column", "op": "x", "a": "4,213", "b": "3"}])),
+    dict(intro="In this box we subtract money.", point="Count on from QR 1.75: + 25 dirhams to QR 2, + QR 3 to QR 5: QR 3.25.", steps=["1.75 to 2.00: 0.25.", "2.00 to 5.00: 3.00.", "0.25 + 3 = 3.25."],
+         ell="Frame: “The change is QR ___.”", tier2="Play coins and notes.", watch="Writing QR 4.35. Response: “Count on from 1.75.”",
+         tools=[{"k": "coins", "bills": [5], "price": "QR 1.75"}],
+         support=SC(["Play money: QR 5 note; pay QR 1.75.", "Count on with coins: 25 dirhams to QR 2, then QR 3: change QR 3.25."], ["Number line 1.75 to 5: jumps + 0.25 and + 3."],
+                    "“Counting on finds the difference.”", [{"k": "coins", "bills": [5], "price": "QR 1.75"}, {"k": "numberline", "from": 1.5, "to": 5, "step": 0.25, "labels": "ends", "open": True, "jumps": [[1.75, 2, "+0.25"], [2, 5, "+3"]]}])),
+])

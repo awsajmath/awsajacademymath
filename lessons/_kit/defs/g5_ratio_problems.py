@@ -200,3 +200,115 @@ attach(L, {
           "Read the question aloud.", "Read aloud.", "Writing 17 (35 ÷ 2). Note it.", reveals="Uses total ÷ all the parts."),
     ],
 })
+
+
+# ---------- 26 Nov additions (qw6): support card on every problem, warm-up guides with tools ----------
+from lessons import _gd
+
+
+def _sup(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return _gd(support=d)
+
+
+def _cards(kind, cards):
+    assert len(cards) == len(L[kind]), (kind, len(cards), len(L[kind]))
+    for p, c in zip(L[kind], cards):
+        p["guide"] = p.get("guide", "") + c
+
+
+def _tools(kind, i, tools):
+    """give a problem with no Tools row its pre-loaded tools (qw6)."""
+    import json as _j, html as _h
+    p = L[kind][i]
+    if 'class="gtools"' not in p.get("guide", "").split("<h4>")[0]:
+        p["guide"] = f'<div class="gtools" data-tools="{_h.escape(_j.dumps(tools))}"></div>' + p.get("guide", "")
+
+
+RTAB = lambda rule, ins: {"k": "ruletable", "rule": rule, "inputs": ins, "outputs": ["?"] * len(ins)}
+_tools("wedo", 3, [RTAB("× 2", [2, 3]), {"k": "barmodel", "mode": "compare", "bars": [{"label": "2 : 3", "value": 2}, {"label": "4 : 6", "value": 4}]}])
+_tools("youdo", 1, [{"k": "counters", "n": 12, "rows": 3}])
+_tools("youdo", 4, [RTAB("× 2", [1, 4]), RTAB("× 5", [1, 4]), RTAB("× 10", [1, 4])])
+_tools("youdo", 6, [{"k": "barmodel", "mode": "compare", "bars": [{"label": "boys", "value": 12}, {"label": "girls", "value": 20}], "diff": 8}])
+_tools("youdo", 7, [RTAB("× 2", [2, 3]), RTAB("+ 3", [2, 3])])
+_tools("exit", 0, [RTAB("× 10", [1, 4])])
+_tools("exit", 1, [{"k": "barmodel", "mode": "equal", "groups": 7, "each": "?", "total": 35, "answer": 5}])
+
+
+def SB(a, b, given, gval, ask, ans, total=None, diff=None, names=("A", "B")):
+    """support card: ratio a : b with a bar model."""
+    if total:
+        one = total // (a + b)
+        conc = [f"Take {total} counters.", f"Make {a + b} equal piles ({a} for {names[0]}, {b} for {names[1]}): {one} in each.",
+                f"{ask}: count {b if ask == names[1] else a} piles: {ans}."]
+        vis = [f"Bar model: {names[0]} {a} boxes, {names[1]} {b} boxes, {total} in all.", f"{total} ÷ {a + b} = {one} in each box."]
+    elif diff:
+        one = diff // (b - a)
+        conc = [f"Build {names[0]} with {a} cube towers and {names[1]} with {b} towers.", f"The {b - a} extra towers hold the {diff} more: {one} in each.",
+                f"{ask}: {b} towers of {one} = {ans}."]
+        vis = [f"Bar model: {names[1]} is {b - a} boxes longer. Those boxes are {diff}."]
+    else:
+        k = a if given == names[0] else b
+        one = gval // k
+        other = b if given == names[0] else a
+        conc = [f"Make {k} equal towers with {gval} cubes for {given}: {one} in each.", f"Make {other} towers of {one} for {ask}.", f"Count: {ans}."]
+        vis = [f"Bar model: {names[0]} {a} boxes, {names[1]} {b} boxes.", f"Write {one} in every box."]
+    return _sup(conc, vis, "“Find 1 part first, then multiply. The parts are all the same size.”",
+                [{"k": "barmodel", "mode": "equal", "groups": a + b if total else (b if ask == names[1] else a), "each": "?" if total else (gval // (a if given == names[0] else b) if gval else "?"), "total": total or "?", "answer": total // (a + b) if total else ans},
+                 {"k": "counters", "n": (total or gval), "rows": max(a, b)}])
+
+
+def ST(a, b, k, extra=None):
+    """support: scale a : b by k."""
+    conc = [f"Make 1 group: {a} red and {b} blue cubes.", f"Make {k} groups the same.", f"Count: {a * k} red and {b * k} blue."]
+    if extra: conc.append(extra)
+    return _sup(conc, [f"Ratio table: {a} : {b}, then × {k} on both: {a * k} : {b * k}."], "“Do the same to both amounts. Multiply, never add.”",
+                [RTAB(f"× {k}", [a, b]), {"k": "counters", "n": (a + b) * k, "rows": a + b}])
+
+
+_cards("prereq", [
+    _sup(["Make the loop: 2 red counters and 3 blue counters.", "Say: for every 2 red there are 3 blue."], ["Draw 2 red and 3 blue dots in one ring."], "“A ratio compares the 2 colors.”",
+         [{"k": "counters", "n": 5}]),
+    _sup(["Take 20 counters.", "Make groups of 4: 5 groups."], ["Bar of 20 in 4s: 5 parts."], "“How many 4s make 20?”", [{"k": "equalgroups", "groups": 5, "each": 4, "total": 20}]),
+    _sup(["Make 7 groups of 5 cubes.", "Count in 5s: 35."], ["Array 7 by 5."], "“7 groups of 5.”", [{"k": "array", "rows": 7, "cols": 5, "showTotal": True}]),
+])
+_cards("ido", [ST(2, 3, 4, "8 red is 4 groups, so 4 groups of 3 blue: 12."),
+               SB(2, 7, "cows", 4, "sheep", 14, names=("cows", "sheep")),
+               SB(1, 3, None, None, "red", 6, total=24, names=("red", "blue"))])
+_cards("wedo", [ST(1, 3, 6), ST(1, 3, 10, "Tiny added 10 + 3 = 13. Groups show 10 groups of 3 = 30."),
+                SB(2, 5, "juice", 6, "water", 15, names=("juice", "water")),
+                ST(2, 3, 2, "4 : 6 is 2 groups of 2 : 3. 4 : 5 is not.")])
+_cards("youdo", [ST(1, 5, 4),
+                 _sup(["Make 4 groups of 2 red and 1 blue cubes.", "Count the red: 8. Count the blue: 4."], ["Ring each group of 3 beads."], "“Every group has 2 red and 1 blue.”",
+                      [{"k": "counters", "n": 12, "rows": 3}]),
+                 ST(3, 4, 2, "Second row: 4 × 5 = 20, so 3 × 5 = 15."),
+                 SB(3, 5, "pens", 12, "pencils", 20, names=("pens", "pencils")),
+                 ST(1, 4, 5, "2 : 8, 5 : 20 and 10 : 40 are 1 : 4 times 2, 5 and 10. 3 : 7 is not."),
+                 SB(2, 3, None, None, "blue", 18, total=30, names=("red", "blue")),
+                 SB(3, 5, None, None, "girls", 20, diff=8, names=("boys", "girls")),
+                 ST(2, 3, 2, "Adding 3 to both: 5 : 6 does not make equal groups of 2 : 3.")])
+_cards("exit", [ST(1, 4, 10), SB(2, 5, None, None, "cows", 10, total=35, names=("cows", "sheep"))])
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we use a times fact.", steps=["8 × 7: 8 × 5 = 40.", "8 × 2 = 16.", "40 + 16 = 56."], point="7 eights is 5 eights and 2 eights.",
+        ell="Frame: “8 times 7 is ___.”", tier2="Multiplication chart: row 8, column 7.", watch="Writing 54 or 58.", tools=[{"k": "multchart", "row": 8, "col": 7}],
+        support=dict(concrete=["Make 8 rows of 7 counters.", "Split after 5 columns: 40 and 16."], visual=["Array 8 by 7 split at 5."], say="“5 eights and 2 eights.”",
+                     tools=[{"k": "array", "rows": 8, "cols": 7, "split": 5, "showTotal": True}])),
+    _gd(intro="In this box we find a temperature below zero.", steps=["Start at 3 on the thermometer.", "Go down 3 to 0.", "Go down 2 more: −2 °C."], point="Colder means down the scale; past 0 we count below zero.",
+        ell="Frame: “The new temperature is ___ °C.”", tier2="Vertical number line from −5 to 5.", watch="Writing 2 °C (forgetting the minus).",
+        tools=[{"k": "numberline", "from": -5, "to": 5, "step": 1, "marks": [3, -2], "jumps": [[3, -2, "− 5"]]}],
+        support=dict(concrete=["Put a counter on 3 on a floor number line.", "Step back 5: 2, 1, 0, −1, −2."], visual=["Thermometer from −5 to 5 with an arrow down 5."],
+                     say="“Below zero we use a minus sign.”", tools=[{"k": "thermometer", "value": 3}, {"k": "numberline", "from": -5, "to": 5, "step": 1, "marks": [3, -2]}])),
+    _gd(intro="In this box we find the third angle of a triangle.", steps=["70 + 50 = 120.", "180 − 120 = 60."], point="The 3 angles of a triangle always make 180°.",
+        ell="Frame: “The third angle is ___°.”", tier2="Bar of 180 split into 70, 50 and ?.", watch="Writing 120.",
+        tools=[{"k": "barmodel", "mode": "partwhole", "whole": 180, "parts": [70, 50, "?"], "answer": 60}],
+        support=dict(concrete=["Tear the 3 corners off a paper triangle: they make a straight line, 180°.", "70 + 50 + ? fills 180: 60."],
+                     visual=["Bar of 180: 70, 50, ?."], say="“3 angles make 180°.”", tools=[{"k": "angle", "deg": 60}])),
+    _gd(intro="In this box we find a fraction of an amount.", steps=["20 ÷ 4 = 5: 1 quarter.", "3 quarters: 15."], point="Find 1 quarter first, then take 3 of them.",
+        ell="Frame: “1 quarter is ___, so 3 quarters is ___.”", tier2="20 counters in 4 groups.", watch="Writing 5.",
+        tools=[{"k": "barmodel", "mode": "share", "total": 20, "groups": 4, "each": "?", "answer": 5}],
+        support=dict(concrete=["Share 20 counters into 4 groups: 5.", "Take 3 groups: 15."], visual=["Bar of 20 in 4 parts; shade 3."], say="“4 equal groups. Take 3.”",
+                     tools=[{"k": "equalgroups", "groups": 4, "each": 5, "total": 20}, {"k": "fractionbar", "den": 4, "shaded": 3}])),
+]
+for w, g in zip(L["warm4"], L["warm4_guides"]): w["guide"] = g

@@ -201,7 +201,7 @@ def _tri(base, A, B):
 def _grid(c, r, what):
     return _S([f"Build it on a geoboard: {what}.", "The pegs are in rows and columns, so the corners are right angles."],
               [f"On squared paper, count {c} squares along and {r} squares up from one corner.", "Join with a ruler."],
-              "“Count the spaces, not the lines.”", [{"k": "grid", "cols": max(12, c + 2), "rows": max(8, r + 2)}, {"k": "geoboard"}])
+              "“Count the spaces, not the lines.”", [{"k": "grid", "cols": max(12, c + 2), "rows": max(8, r + 2)}])
 
 
 SUP = {
@@ -236,7 +236,7 @@ SUP = {
         _S(["Make each pair with the angle tool on a straw: 90° + 95° and 120° + 70° open apart.", "60° and 60° lean in and meet."], ["Draw a 180 bar under each pair. Only 60 + 60 = 120 fits."],
            "“The 2 angles must be less than 180° together.”", [{"k": "barmodel", "mode": "partwhole", "whole": 180, "parts": [60, 60, "?"], "answer": 60}]),
         _S(["Take 12 square tiles. Make rectangles: 1 by 12, 2 by 6, 3 by 4.", "Count the edge of each: 26, 16, 14. Keep 3 by 4."], ["Draw each rectangle on squared paper. Write area and perimeter."],
-           "“Area counts the squares inside. Perimeter counts around the edge.”", [{"k": "areatiles", "cols": 4, "rows": 3}, {"k": "grid", "cols": 12, "rows": 8}]),
+           "“Area counts the squares inside. Perimeter counts around the edge.”", [{"k": "array", "rows": 3, "cols": 4, "showTotal": True}, {"k": "grid", "cols": 12, "rows": 8}]),
         _tri(6, 65, 65),
         _S(["Tear the corners off a correct 30°, 80° triangle: the top is 70°.", "Mo's 80° is too big: 30 + 80 + 80 = 190."], ["Draw a 180 bar: 30, 80, ?. ? = 70, not 80."],
            "“The 3 angles must sum to 180°.”", [PR(70), {"k": "barmodel", "mode": "partwhole", "whole": 180, "parts": [30, 80, "?"], "answer": 70}]),
@@ -260,9 +260,9 @@ L["warm4_guides"] = [
         support=_S(["Build 10 rows of 6 cubes: 60.", "Take 1 row away: 54."], ["Draw a 9 by 6 array."], "“10 sixes take away 1 six.”", [{"k": "array", "rows": 9, "cols": 6, "showTotal": True}])),
     _gd(intro="We find the perimeter.", steps=["Add the 4 sides: 8 + 5 + 8 + 5.", "26 cm."], point="Perimeter is the distance all the way around, so we add every side.",
         ell="Frame: “The perimeter is ___ cm.”", tier2="Trace the 4 sides with a finger.", watch="Writing 13 (2 sides) or 40 (area). Response: “Go all the way around.”",
-        tools=[{"k": "areatiles", "cols": 8, "rows": 5}],
+        tools=[{"k": "grid", "cols": 10, "rows": 7}],
         support=_S(["Make the rectangle with 8 and 5 cm straws (2 of each).", "Lay the straws end to end: 26 cm."], ["Draw it on squared paper. Write each side. Add."],
-                   "“All the way around.”", [{"k": "areatiles", "cols": 8, "rows": 5}, {"k": "grid", "cols": 12, "rows": 8}])),
+                   "“All the way around.”", [{"k": "grid", "cols": 10, "rows": 7}])),
     _gd(intro="We round to the nearest 100.", steps=["6,482 is between 6,400 and 6,500.", "Look at the tens: 8.", "Round up: 6,500."], point="6,482 is past the halfway point 6,450, so it is nearer 6,500.",
         ell="Frame: “6,482 is nearer ___.”", tier2="Use the number line.", watch="Writing 6,400. Response: “Is it past 6,450?”",
         tools=[{"k": "numberline", "from": 6400, "to": 6500, "step": 10, "labels": "all", "marks": [6450, 6482]}],
@@ -274,3 +274,6 @@ L["warm4_guides"] = [
         support=_S(["Share 30 counters into 5 equal groups: 6 each.", "Take 2 groups: 12."], ["Draw a bar of 30 in 5 parts. Shade 2: 12."], "“5 equal parts, take 2.”",
                    [{"k": "barmodel", "mode": "share", "total": 30, "groups": 5, "each": 6}, {"k": "counters", "n": 30, "rows": 6}])),
 ]
+
+# the renderer shows a warm-up box note from L["warm4"][i]["guide"]
+for w, g in zip(L["warm4"], L["warm4_guides"]): w["guide"] = g

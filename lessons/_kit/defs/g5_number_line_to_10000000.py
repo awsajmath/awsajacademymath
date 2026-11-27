@@ -12,9 +12,9 @@ ARR = f"The arrow points to {wb(9)}."
 
 WARM4 = [
     calc("8 × 8 =", "64", "Times tables", "fluency"),
-    Wm(wq("In 6,250,000, what is the 2 worth?", None, "{B}"), "200,000", "In 6,250,000, what is the 2 worth?", "Place value", "last week"),
-    calc("1,000,000 ÷ 5 =", "200,000", "Division", "last term"),
-    calc("100,000 ÷ 4 =", "25,000", "Division", "last term"),
+    Wm(wq("Convert to minutes.", None, "5 hours = {B} minutes"), "300", "5 hours = ___ minutes", "Time", "last week"),
+    calc("4,108 − 1,659 =", "2,449", "Subtraction", "last month"),
+    Wm(wq("Circle the obtuse angle.") + choices(["45°", "90°", "120°"]), "120°", "Circle the obtuse angle: 45°, 90°, 120°", "Angles", "last term"),
 ]
 
 L = dict(
@@ -39,9 +39,9 @@ L = dict(
     ido=[
         dict(wide=True, prompt="Find the value of each interval.", svg=nl(0, 10000000, 10, labels="ends", hl=(0, 0)), work=fr(EACH), a="1,000,000",
              notes="Difference 10,000,000. Count the spaces: 10. Each is 1,000,000."),
-        dict(wide=True, prompt="What number is at the arrow?", svg=nl(0, 1000000, 10, labels="ends", arrows=(700000,)), work=frs(EACH, ARR), a="100,000; 700,000",
+        dict(wide=True, prompt="Write the number at the arrow.", svg=nl(0, 1000000, 10, labels="ends", arrows=(700000,)), work=frs(EACH, ARR), a="100,000; 700,000",
              notes="Same structure, smaller scale: 1,000,000 ÷ 10 = 100,000. Count up 7."),
-        dict(wide=True, prompt="What number is at the arrow?", svg=nl(0, 10000000, 5, labels="ends", arrows=(6000000,)), work=frs(EACH, ARR), a="2,000,000; 6,000,000",
+        dict(wide=True, prompt="Write the number at the arrow.", svg=nl(0, 10000000, 5, labels="ends", arrows=(6000000,)), work=frs(EACH, ARR), a="2,000,000; 6,000,000",
              notes="Only 5 intervals: 10,000,000 ÷ 5 = 2,000,000. Count up 3: 6,000,000."),
     ],
     wedo=[
@@ -57,10 +57,10 @@ L = dict(
              notes="10,000,000 ÷ 5 = 2,000,000. The arrow is on the 4th mark: 8,000,000."),
     ],
     youdo=[
-        dict(stars=1, wide=True, prompt="What number is at the arrow?", svg=nl(0, 10000000, 10, labels="ends", arrows=(4000000,)), work=fr(ARR), a="4,000,000"),
-        dict(stars=1, wide=True, prompt="What number is at the arrow?", svg=nl(0, 1000000, 10, labels="ends", arrows=(300000,)), work=frs(EACH, ARR), a="100,000; 300,000"),
+        dict(stars=1, wide=True, prompt="Write the number at the arrow.", svg=nl(0, 10000000, 10, labels="ends", arrows=(4000000,)), work=fr(ARR), a="4,000,000"),
+        dict(stars=1, wide=True, prompt="Write the number at the arrow.", svg=nl(0, 1000000, 10, labels="ends", arrows=(300000,)), work=frs(EACH, ARR), a="100,000; 300,000"),
         dict(stars=1, wide=True, prompt="Label the marks.", svg=nl(2000000, 3000000, 10, labels="ends", boxes=(2, 6), fs=22), work="", a="2,200,000 and 2,600,000"),
-        dict(stars=2, wide=True, prompt="What number is at the arrow?", svg=nl(0, 10000000, 4, labels="ends", arrows=(7500000,)), work=frs(EACH, ARR), a="2,500,000; 7,500,000"),
+        dict(stars=2, wide=True, prompt="Write the number at the arrow.", svg=nl(0, 10000000, 4, labels="ends", arrows=(7500000,)), work=frs(EACH, ARR), a="2,500,000; 7,500,000"),
         dict(stars=2, wide=True, prompt="Draw an arrow at 4,500,000.", svg=W(nl(0, 10000000, 10, labels="ends")), work="", a="Halfway between 4,000,000 and 5,000,000"),
         dict(stars=2, wide=True, prompt="Estimate the number at the arrow. Circle it.", svg=nl(6000000, 7000000, 10, labels="ends", arrows=(6820000,)),
              work=mc(["6,200,000", "6,500,000", "6,800,000"]), a="c) 6,800,000"),
@@ -69,12 +69,12 @@ L = dict(
         dict(stars=3, wide=True, prompt="The midpoint of a line is 6,000,000. The start is 4,000,000. Find the end.", work=fr(f"The end is {wb(9)}."), a="8,000,000"),
     ],
     exit=[
-        dict(wide=True, prompt="A line from 0 to 10,000,000 has 5 equal parts.", svg=nl(0, 10000000, 5, labels="ends"), work=fr(EACH), a="2,000,000"),
+        dict(wide=True, prompt="A line from 0 to 10,000,000 has 5 equal parts. Find the value of each interval.", svg=nl(0, 10000000, 5, labels="ends"), work=fr(EACH), a="2,000,000"),
         dict(wide=True, prompt="Find the midpoint of 3,000,000 and 4,000,000.", work=fr(f"The midpoint is {wb(9)}."), a="3,500,000"),
     ],
 )
 L["student_intro"] = "In this lesson we will read and mark numbers on number lines to 10,000,000. We find what one interval is worth."
-finish_warm(L, WARM4, "A multiplication chart for box 1; a place value chart to M for box 2; known facts (10 ÷ 5) for boxes 3 and 4.")
+finish_warm(L, WARM4, "A multiplication chart for box 1; a clock for box 2; place value counters for box 3; a paper right angle to compare for box 4.")
 
 L["guide_src"] = "Guide D · WRM Y6 · Autumn · Block 1 · Step 5 · Number line to 10,000,000"
 L["guide_url"] = ""
@@ -83,7 +83,7 @@ L["guide"] = guide(
     dnm="count the intervals (gaps), not the marks. Read the end points first: not every line counts in millions. Half of 1,000,000 is 500,000, so the midpoint of 3 and 4 million is 3,500,000.",
     model="A number line with the end points labeled; one interval shaded and its value written in it.",
     avoid="Reading the arrow before finding the interval; assuming every line jumps in 1,000,000s.",
-    strands=["times tables (fluency)", "place value (last week)", "division (last term)", "division (last term)"],
+    strands=["times tables (fluency)", "time (last week)", "subtraction (last month)", "angles (last term)"],
     checks=["10,000,000 ÷ 10 = 1,000,000.", "Half of 1,000,000 is 500,000.", "1,000,000 ÷ 10 = 100,000."],
     gate="if “each interval is worth the difference ÷ the intervals” is not secure on a 0 to 1,000,000 line, stay there first.",
     vocab=[("interval", "the space between 2 marks"), ("difference", "end − start"), ("midpoint", "halfway")],
@@ -172,3 +172,90 @@ attach(L, {
           reveals="Half a million, not 50,000."),
     ],
 })
+
+
+# ---------- 26 Nov: visual / concrete support card on every problem + warm-up guides (def-only) ----------
+from lessons import _gd
+
+
+def _S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _add_support(L, S):
+    for sec, lst in S.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, s in zip(L[sec], lst):
+            g = p.get("guide", "")
+            ng = type(g)(g + _gd(support=s))
+            if hasattr(g, "kw"): ng.kw = dict(g.kw, support=s)
+            p["guide"] = ng
+
+
+f_ = lambda n: f"{n:,}"
+
+
+def LS(a, b, k, find, say=None, marks=None):
+    """a line from a to b in k intervals: a paper strip folded into k equal parts, then the labeled number line."""
+    each = (b - a) // k
+    t = {"k": "numberline", "from": a, "to": b, "step": each, "labels": "all"}
+    if marks: t["marks"] = marks
+    return _S([f"Take a paper strip. Write {f_(a)} at one end and {f_(b)} at the other.", f"Fold it into {k} equal parts. Count the parts (gaps), not the folds.",
+               f"Each part is ({f_(b)} − {f_(a)}) ÷ {k} = {f_(each)}. {find}"],
+              [f"Draw the line with {k} gaps. Write {f_(each)} in one gap.", "Label every mark by counting on."],
+              say or f"“The difference is {f_(b - a)}. There are {k} intervals. Each interval is worth {f_(each)}.”", [t, {"k": "pvchart", "cols": ["M", "HTh", "TTh", "Th", "H", "T", "O"], "digits": each}])
+
+
+_add_support(L, {
+    "prereq": [
+        _S(["Show 10,000,000 on a place value chart with 1 counter in the ten millions (TM).", "Share it into 10: each counter moves 1 column right: 1,000,000."], ["Bar of 10,000,000 in 10 equal parts: 1,000,000 each."],
+           "“÷ 10: the digits move 1 place to the right.”", [{"k": "barmodel", "mode": "share", "total": 10000000, "groups": 10, "each": "?", "answer": 1000000}]),
+        _S(["Show 1,000,000 as 10 hundred thousand counters.", "Share them into 2 groups: 5 each = 500,000."], ["Bar of 1,000,000 in 2 parts: 500,000 each."],
+           "“Half of 10 hundred thousands is 5 hundred thousands.”", [{"k": "pvchart", "cols": ["M", "HTh", "TTh", "Th", "H", "T", "O"], "digits": 500000}, {"k": "barmodel", "mode": "share", "total": 1000000, "groups": 2, "each": "?", "answer": 500000}]),
+        _S(["Show 1,000,000 with 1 counter in the millions.", "Share into 10: exchange for 10 hundred thousands, 1 in each group."], ["Bar of 1,000,000 in 10 parts: 100,000 each."],
+           "“÷ 10: 1 place to the right.”", [{"k": "barmodel", "mode": "share", "total": 1000000, "groups": 10, "each": "?", "answer": 100000}]),
+    ],
+    "ido": [LS(0, 10000000, 10, "Each part is 1,000,000."), LS(0, 1000000, 10, "Count 7 parts: 700,000.", marks=[700000]), LS(0, 10000000, 5, "Count 3 parts: 6,000,000.", marks=[6000000])],
+    "wedo": [LS(5000000, 10000000, 4, "Count on: 6,250,000, 7,500,000, 8,750,000."),
+             LS(1000000, 2000000, 2, "The fold is the midpoint: 1,500,000.", "“Halfway between 1,000,000 and 2,000,000 is 1,500,000.”", marks=[1500000]),
+             LS(3000000, 4000000, 2, "Fold in half: the fold is at 3,500,000, not 3,050,000.", "“Half of 1,000,000 is 500,000, not 50,000.”", marks=[3500000]),
+             LS(0, 10000000, 5, "Count 4 parts: 8,000,000.", "“Each part is 2,000,000, so no mark is at 7,500,000.”", marks=[8000000])],
+    "youdo": [LS(0, 10000000, 10, "Count 4 parts: 4,000,000.", marks=[4000000]), LS(0, 1000000, 10, "Count 3 parts: 300,000.", marks=[300000]),
+              LS(2000000, 3000000, 10, "Count 2 and 6 parts: 2,200,000 and 2,600,000."), LS(0, 10000000, 4, "Count 3 parts: 7,500,000.", marks=[7500000]),
+              LS(0, 10000000, 10, "Find 4,000,000 and 5,000,000; fold that part in half: 4,500,000.", marks=[4500000]),
+              LS(6000000, 7000000, 10, "The arrow is just past the 8th fold: about 6,800,000.", marks=[6800000]),
+              LS(0, 10000000, 10, "A is at 2 parts, B at 5 and a half parts. Count from A to B: 3 and a half parts = 3,500,000.", marks=[2000000, 5500000]),
+              _S(["Put a counter at 4,000,000 and one at 6,000,000 on a strip.", "The gap is 2,000,000.", "The end is the same gap past the midpoint: 8,000,000."],
+                 ["Sketch: start 4,000,000, midpoint 6,000,000, end ?. Mark 2 equal jumps."], "“A midpoint is halfway: the 2 halves are equal.”",
+                 [{"k": "numberline", "from": 4000000, "to": 8000000, "step": 1000000, "labels": "all", "jumps": [[4000000, 6000000, "+ 2,000,000"], [6000000, 8000000, "+ 2,000,000"]]}])],
+    "exit": [LS(0, 10000000, 5, "Each part is 2,000,000."), LS(3000000, 4000000, 2, "The fold is 3,500,000.", marks=[3500000])],
+})
+
+L["warm4_guides"] = [
+    gd(intro="In this box we multiply 8 × 8.", steps=["Think 8 × 4 = 32.", "Double it: 64.", "Write 64."],
+       point="8 groups of 8 is double 8 groups of 4.", ell="Frame: “8 times 8 is ___.”", tier2="Multiplication chart: column 8, down to row 8.",
+       watch="Writing 56 or 72. Response: “8 fours is 32. Double it.”", tools=[{"k": "multchart", "col": 8, "hit": [8, 8]}, {"k": "array", "rows": 8, "cols": 8}],
+       support=_S(["Make 8 rows of 8 counters.", "Split it down the middle: 32 and 32."], ["Draw an 8 by 8 array split in half."], "“8 × 8 = double 8 × 4.”", [{"k": "array", "rows": 8, "cols": 8}])),
+    gd(intro="In this box we convert 5 hours to minutes.", steps=["1 hour = 60 minutes.", "5 hours = 5 × 60.", "Write 300."],
+       point="Each hour is 60 minutes, so 5 hours is 5 groups of 60.", ell="Frame: “5 hours is ___ minutes.”", tier2="Conversion table: 1 to 5 hours.",
+       watch="Writing 500 (100 minutes in an hour). Response: “An hour has 60 minutes.”", tools=[{"k": "convert", "pair": "h-min", "rows": [1, 2, 3, 4, 5]}],
+       support=_S(["Turn the minute hand of a clock all the way round 5 times.", "Count 60 each time: 60, 120, 180, 240, 300."], ["Bar of 5 parts, 60 each."], "“5 hours is 5 groups of 60 minutes.”",
+                  [{"k": "convert", "pair": "h-min", "rows": [1, 2, 3, 4, 5]}, {"k": "barmodel", "mode": "equal", "groups": 5, "each": 60, "total": "?", "answer": 300}])),
+    gd(intro="In this box we subtract 1,659 from 4,108.", steps=["Ones: 8 − 9. 0 tens: exchange 1 hundred, then 1 ten. 18 − 9 = 9.", "Tens: 9 − 5 = 4.", "Hundreds: 0 − 6: exchange 1 thousand. 10 − 6 = 4.", "Thousands: 3 − 1 = 2. Write 2,449."],
+       point="When a place does not have enough, we exchange 1 from the next place.", ell="Frame: “4,108 minus 1,659 is ___.”", tier2="Place value counters on a chart.",
+       watch="Writing 3,551 (smaller digit from bigger). Response: “8 − 9: do we have enough ones? Exchange.”",
+       tools=[{"k": "column", "op": "-", "a": "4,108", "b": "1,659"}, {"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": 4108}],
+       support=_S(["Show 4,108 with place value counters.", "Exchange where a place does not have enough.", "Take away 1,659 one place at a time."],
+                  ["Number line: 1,659 to 2,000 (341), to 4,000 (2,000), to 4,108 (108)."], "“341 + 2,000 + 108 = 2,449.”",
+                  [{"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": 4108}, {"k": "numberline", "from": 1600, "to": 4200, "step": 100, "labels": [1659, 2000, 4000, 4108], "jumps": [[1659, 2000, "+ 341"], [2000, 4000, "+ 2,000"], [4000, 4108, "+ 108"]]}])),
+    gd(intro="In this box we find the obtuse angle.", steps=["A right angle is 90°.", "Acute is less than 90°. Obtuse is between 90° and 180°.", "Circle 120°."],
+       point="An obtuse angle is more than a right angle and less than a straight line.", ell="Frame: “120° is obtuse because it is more than 90°.”", tier2="Compare each angle with a paper square corner.",
+       watch="Circling 90°. Response: “90° is a right angle. Obtuse is more.”", tools=[{"k": "angle", "deg": 120}],
+       support=_S(["Make 45°, 90° and 120° with 2 rulers or the angle tool.", "Hold a square corner on each: 120° is wider."], ["Draw the 3 angles. Mark the right angle with a square."],
+                  "“Obtuse: wider than a square corner.”", [{"k": "angle", "deg": 120}, {"k": "angle", "deg": 90}])),
+]
+
+# the renderer reads each warm-up box guide from L["warm4"][i]["guide"]
+for w, g in zip(L["warm4"], L["warm4_guides"]): w["guide"] = g

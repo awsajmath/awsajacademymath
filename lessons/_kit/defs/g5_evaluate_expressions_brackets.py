@@ -246,12 +246,12 @@ L["warm4"] = [
     dict(q='<p class="big">12 × 6 =</p>', a="72", slide="12 × 6 = ___", strand="Multiply", when="fluency", calc=True),
     dict(q=f'Circle a common multiple of 4 and 6.{choices([16, 18, 24])}', a="24", slide="Circle a common multiple of 4 and 6: 16, 18, 24.",
          strand="Multiples", when="last week", calc=False),
-    dict(q='<p class="big">0.4 × 3 =</p>', a="1.2", slide="0.4 × 3 = ___", strand="Decimals", when="last month", calc=True),
+    dict(q='<p class="big">4,312 − 1,856 =</p>', a="2,456", slide="4,312 − 1,856 = ___", strand="Subtract", when="last month", calc=True),
     dict(q=f'Round 248,615 to the nearest 10,000.<p class="frame">{BOX}</p>', a="250,000", slide="Round 248,615 to the nearest 10,000.",
          strand="Rounding", when="last term", calc=False),
 ]
 L["student_intro"] = "In this lesson we will work out expressions with ( ), [ ] and { }. We work from the inside out."
-warm_guide(L, ["multiply", "common multiples", "decimals", "rounding"])
+warm_guide(L, ["multiply", "common multiples", "subtract", "rounding"])
 intros(L,
     learn="In this part we learn 3 words: parentheses, brackets and braces.",
     prereq=["In this problem we multiply before we add.", "In this problem we work out the parentheses first.",
@@ -264,3 +264,81 @@ intros(L,
            "In this problem we work out 3 layers.", "In this problem we draw ( ) and [ ] to make it true."],
     exit=["In this problem we work from the inside out.", "In this problem we work out 3 layers."])
 fit_boxes(L)
+
+for _p in L["prereq"]:
+    _p["calc"] = False
+    _p["q"] = _p["q"].replace('<p class="big">', '<p class="frame" style="white-space:nowrap">')          # keep each expression on one line (the 3 narrow grid cells split "3 + 4 × 2")
+
+# ---------- 26 Nov: Visual / concrete support card on every problem + warm-up guides (QA qw6 part 4)
+from lessons import _gd as _gd26
+def _S(c, v, s, t, i=None):
+    return dict(concrete=c, visual=v, say=s, tools=t, **({"ideas": i} if i else {}))
+EG = lambda g, e, **k: dict({"k": "equalgroups", "groups": g, "each": e, "total": g * e}, **k)
+NL = lambda a, b, st, **k: dict({"k": "numberline", "from": a, "to": b, "step": st}, **k)
+CUPS = "Nest 3 cups: blue cup inside a green cup inside a purple box. Put the inside numbers in each."
+def _LY(expr_, steps, tools, say="“Open the inside layer first.”"):
+    return _S(["Write each layer on a card in its color: blue ( ), green [ ], purple { }.", "Stack the cards: the blue card on top.", "Work out the top card with counters, then the next: " + steps],
+              ["Trace each layer in its color.", "Write each value in its color box under the expression.", "Rewrite the line after each step."], say, tools)
+_SUP = {
+    "prereq": [
+        _S(["Make 4 × 2 as 2 groups of 4 counters: 8.", "Add 3 more counters: 11."], ["Ring 4 × 2 and write 8 under it.", "Then 3 + 8 = 11."], "“× before +.”", [EG(2, 4)]),
+        _S(["Make 3 + 4 = 7 counters in a cup (the parentheses).", "Make 2 cups of 7: 14."], ["Draw 2 rows of 7.", "Count: 14."], "“The parentheses are a group: do them first.”", [EG(2, 7)]),
+        _S(["Share 6 counters into 2 groups: 3.", "Take 3 away from 12: 9."], ["Ring 6 ÷ 2 and write 3.", "Number line: 12 back 3 to 9."], "“÷ before −.”", [EG(2, 3), NL(0, 12, 1, marks=[9, 12])]),
+    ],
+    "ido": [
+        _LY("2 × [3 + (10 − 4)]", "10 − 4 = 6, 3 + 6 = 9, 2 × 9 = 18.", [EG(2, 9)]),
+        _LY("{20 − [2 × (3 + 1)]} ÷ 4", "3 + 1 = 4, 2 × 4 = 8, 20 − 8 = 12, 12 ÷ 4 = 3.", [EG(2, 4), {"k": "barmodel", "mode": "share", "total": 12, "groups": 4, "each": 3}]),
+    ],
+    "wedo": [
+        _LY("[(6 + 4) × 3] − 5", "6 + 4 = 10, 10 × 3 = 30, 30 − 5 = 25.", [EG(3, 10)]),
+        _LY("40 ÷ [2 × (7 − 2)]", "7 − 2 = 5, 2 × 5 = 10, 40 ÷ 10 = 4.", [EG(2, 5), {"k": "barmodel", "mode": "share", "total": 40, "groups": 10, "each": 4}], "“The ÷ waits until the [ ] is one number.”"),
+        _S(["Make (12 − 4) × 2: 8 counters, 2 times: 16.", "Make 12 − 4 × 2: 12 counters, take away 2 groups of 4: 4."], ["Draw 2 rows of 8.", "Draw 12, cross out 2 rows of 4."],
+           "“Same numbers, different order, different value.”", [EG(2, 8), EG(2, 4)]),
+        _LY("3 × [2 + (8 − 6)]", "8 − 6 = 2, 2 + 2 = 4, 3 × 4 = 12 (not 8).", [EG(3, 4)], "“Where did Tiny start? Start at the blue layer.”"),
+    ],
+    "youdo": [
+        _LY("(5 + 3) × 2", "5 + 3 = 8, 8 × 2 = 16.", [EG(2, 8)]),
+        _LY("[10 − (2 + 3)] × 4", "2 + 3 = 5, 10 − 5 = 5, 5 × 4 = 20.", [EG(4, 5)]),
+        _LY("2 × [12 − (4 + 5)]", "4 + 5 = 9, 12 − 9 = 3, 2 × 3 = 6.", [EG(2, 3), NL(0, 12, 1, marks=[3, 12])]),
+        _LY("[(9 − 3) × 5] ÷ 3", "9 − 3 = 6, 6 × 5 = 30, 30 ÷ 3 = 10.", [EG(5, 6), {"k": "barmodel", "mode": "share", "total": 30, "groups": 3, "each": 10}]),
+        _LY("{50 − [4 × (2 + 3)]} ÷ 3", "2 + 3 = 5, 4 × 5 = 20, 50 − 20 = 30, 30 ÷ 3 = 10.", [EG(4, 5), {"k": "barmodel", "mode": "share", "total": 30, "groups": 3, "each": 10}]),
+        _S(["Make (18 − 6) ÷ 3: 12 counters shared into 3 groups: 4.", "Make 2 × (5 − 3): 2 groups of 2: 4."], ["Draw both. Write 4 and 4."], "“Compare the values, not the numbers.”",
+           [{"k": "barmodel", "mode": "share", "total": 12, "groups": 3, "each": 4}, EG(2, 2)]),
+        _LY("{[(3 + 5) × 2] − 6} × 5", "3 + 5 = 8, 8 × 2 = 16, 16 − 6 = 10, 10 × 5 = 50.", [EG(2, 8), EG(5, 10)]),
+        _S(["Write 2, ×, 3, +, 4, −, 1 on cards.", "Put a cup over 3 + 4 − 1: 6. Then 2 × 6 = 12."], ["Draw ( ) round 3 + 4 and [ ] round (3 + 4) − 1.", "Check: 2 × 6 = 12."],
+           "“What times 2 makes 12? Make the brackets give 6.”", [EG(2, 6)]),
+    ],
+    "exit": [
+        _LY("[(8 + 2) × 3] − 4", "8 + 2 = 10, 10 × 3 = 30, 30 − 4 = 26.", [EG(3, 10)]),
+        _LY("{24 ÷ [2 × (1 + 2)]} + 5", "1 + 2 = 3, 2 × 3 = 6, 24 ÷ 6 = 4, 4 + 5 = 9.", [EG(2, 3), {"k": "barmodel", "mode": "share", "total": 24, "groups": 6, "each": 4}]),
+    ],
+}
+for _k, _rows in _SUP.items():
+    assert len(_rows) == len(L[_k]), (_k, len(_rows), len(L[_k]))
+    for _p, _s in zip(L[_k], _rows):
+        _p["guide"] = _p["guide"] + _gd26(support=_s)
+L["warm4_guides"] = [
+    _gd26(intro="In this box we multiply 12 by 6.", steps=["Split 12 into 10 and 2.", "10 × 6 = 60, 2 × 6 = 12.", "60 + 12 = 72."], point="12 sixes is 10 sixes and 2 sixes.",
+          ell="Frame: “12 times 6 is ___.”", tier2="Multiplication chart, row 12.", watch="Writing 62. Response: “What is 2 × 6?”",
+          tools=[{"k": "array", "rows": 6, "cols": 12, "split": 10}, {"k": "multchart", "col": 6}],
+          support=_S(["Make 6 rows of 12 counters.", "Split each row after 10.", "60 and 12: 72."], ["Draw a 6 by 12 array split at 10."], "“10 sixes and 2 sixes.”",
+                     [{"k": "array", "rows": 6, "cols": 12, "split": 10}])),
+    _gd26(intro="In this box we find a common multiple of 4 and 6.", steps=["Count in 4s: 4, 8, 12, 16, 20, 24.", "Count in 6s: 6, 12, 18, 24.", "24 is in both lists."],
+          point="A common multiple is in both times tables; 16 is only a multiple of 4 and 18 only of 6.", ell="Frame: “24 is a multiple of 4 and of 6.”", tier2="Hundred square: shade 4s and 6s.",
+          watch="Circling 16 or 18. Response: “Is it in BOTH lists?”", tools=[{"k": "hundred", "multiples": 4, "window": [1, 30]}, {"k": "hundred", "multiples": 6, "window": [1, 30]}],
+          support=_S(["Make jumps of 4 and of 6 with 2 colors of cubes on a number track.", "Find where both land: 12, 24."], ["Number line: jumps of 4 above, jumps of 6 below.", "Ring the numbers both hit."],
+                     "“Both jumps land on 24.”", [NL(0, 24, 2, jumps=[[0, 4, "+4"], [4, 8, "+4"], [8, 12, "+4"], [12, 16, "+4"], [16, 20, "+4"], [20, 24, "+4"]], marks=[12, 24])])),
+    _gd26(intro="In this box we subtract 1,856 from 4,312.", steps=["Line up the places.", "Exchange where the top digit is smaller.", "Subtract each place: 2,456."],
+          point="When a place has too few, we exchange 1 from the next place for 10.", ell="Frame: “4,312 take away 1,856 is ___.”", tier2="Place value counters.",
+          watch="Writing 3,544 (took smaller from bigger). Response: “Top minus bottom. Exchange.”", tools=[{"k": "column", "op": "-", "a": "4,312", "b": "1,856"}],
+          support=_S(["Make 4,312 with place value counters.", "Exchange 1 ten for 10 ones, 1 hundred for 10 tens, 1 thousand for 10 hundreds.", "Take away 1,856. Count: 2,456."],
+                     ["Number line: count on from 1,856 to 2,000 (144), to 4,000 (2,000), to 4,312 (312).", "144 + 2,000 + 312 = 2,456."], "“Count on to find the difference.”",
+                     [{"k": "pvchart", "digits": "4,312", "cols": ["Th", "H", "T", "O"]}, NL(1500, 4500, 500, marks=[1856, 2000, 4000, 4312])])),
+    _gd26(intro="In this box we round 248,615 to the nearest 10,000.", steps=["It is between 240,000 and 250,000.", "Look at the thousands digit: 8.", "8 rounds up: 250,000."],
+          point="248,615 is past the halfway point 245,000, so it is closer to 250,000.", ell="Frame: “It rounds to ___.”", tier2="Number line 240,000 to 250,000.",
+          watch="Writing 240,000 or 249,000. Response: “Nearest 10,000: which ten thousands is it between?”", tools=[NL(240000, 250000, 1000, labels="ends", marks=[245000, 248615])],
+          support=_S(["Put 248,615 on a place value chart.", "Cover the digits after the ten thousands.", "Look at the thousands: 8, round up."], ["Number line 240,000 to 250,000.", "Mark halfway and 248,615."],
+                     "“Which ten thousand is it closer to?”", [{"k": "pvchart", "digits": "248,615"}, NL(240000, 250000, 1000, labels="ends", marks=[245000, 248615])])),
+]
+for _w, _g in zip(L["warm4"], L["warm4_guides"]):
+    _w["guide"] = _g

@@ -297,3 +297,6 @@ L["warm4_guides"] = [
         support=_S(["Shade 0.6 on one hundred grid and 0.58 on another.", "0.6 fills 6 columns; 0.58 fills 5 columns and 8 squares."], ["Put both on a place value chart: tenths 6 and 5."],
                    "“Compare the tenths first.”", [{"k": "decimalgrid", "shaded": 60}, {"k": "decimalgrid", "shaded": 58}, {"k": "pvchart", "cols": ["O", "t", "h"], "digits": "0.58"}])),
 ]
+
+# the renderer shows a warm-up box note from L["warm4"][i]["guide"]
+for w, g in zip(L["warm4"], L["warm4_guides"]): w["guide"] = g

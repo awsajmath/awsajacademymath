@@ -268,3 +268,4 @@ L["warm4_guides"] = [
         support=dict(concrete=["Take 3 eighth pieces and 4 eighth pieces.", "Count: 7 eighths."], visual=["Bar of 8: shade 3, then 4 more."], say="“The parts are still eighths.”",
                      tools=[FBA(8, 7), {"k": "fractionlines", "dens": [8], "marks": ["3/8", "7/8"]}])),
 ]
+for w, g in zip(L["warm4"], L["warm4_guides"]): w["guide"] = g

@@ -296,3 +296,4 @@ L["warm4_guides"] = [
                      visual=["Number line 4.6 to 4.7. Mark 4.67. Count steps to each end."], say="“Which tenth is closer?”",
                      tools=[{"k": "numberline", "from": 4.6, "to": 4.7, "step": 0.01, "decimals": 2, "marks": [4.67]}, {"k": "decimalgrid", "shaded": 67}])),
 ]
+for w, g in zip(L["warm4"], L["warm4_guides"]): w["guide"] = g

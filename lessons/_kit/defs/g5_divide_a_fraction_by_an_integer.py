@@ -288,3 +288,4 @@ L["warm4_guides"] = [
                      visual=["Place value chart: arrows 2 columns left for each digit."], say="“Every digit is worth 100 times as much. The ones place is empty, so we write 0 there.”",
                      tools=[{"k": "pvchart", "cols": ["H", "T", "O", "t"], "digits": 4.7}, {"k": "pvchart", "cols": ["H", "T", "O", "t"], "digits": 470}])),
 ]
+for w, g in zip(L["warm4"], L["warm4_guides"]): w["guide"] = g

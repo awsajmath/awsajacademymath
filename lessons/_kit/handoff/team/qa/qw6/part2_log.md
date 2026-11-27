@@ -70,3 +70,69 @@
 - [tools] exit[0], exit[1] had no tools -> pvchart 472,692 / pvchart 604,821 + partwhole
 - [support] support cards on 19 problems (place value counters on a chart with the problem's number, arrow cards / part-whole) + 4 warm4_guides; tools preloaded
 - answers recomputed (31,043; 2,000; 300; 512,407; 3,000; False 308,105; 247,130; 762,508; c; 430,562; 90,000; 352,140 parts; 142,300 and 41,230; <; 100,000; True; 70,000 / 7,000; 400,000; 4,000 and 800): correct; counter pictures match.
+
+## G5_Percentages_missing_values
+- [picture-mismatch] ido[2] work "10% = 210 ÷ 3 = [ ]" wrapped after 210, so the sheet read "10% = 210" (wrong: 30% = 210) -> "210 ÷ 3 = [ ]", "So 10% = [ ]", "100% = [ ]" (a= "70; 70; 700")
+- [tools] find-the-whole bar models (ido 1-3, wedo 1, 2, 4, youdo 1-4, 7, 8) opened with the whole already drawn -> total "?" with answer (tap to show); exit[0], exit[1] had no tools -> barmodel 4 × 45 = ?; decimalgrid 15 + column 90 ÷ 15
+- [support] support cards on 20 problems (towers of cubes for each percent part, bar of 10 parts / hundred square, find 10% or 1% first) + 4 warm4_guides; tools preloaded
+- answers recomputed (35; 4; 700; 500; 1,000; 70/700; 3,420; False 2,000; 3/300; c 140; 240; 684; 15/150; 300, 400; 25, 10; 3 true; 47/470/282; 50; 180; 6/600): correct.
+
+## G5_Powers_of_10_with_exponents
+- [repeat] warm4 box 2: 2.47 × 10 (× 10 with decimals = today's skill) -> "Write < or >: 2.47 _ 2.5" (compare decimals); Guide warm text updated
+- [layout-fill] youdo[6] True/False rows broke across the half cell (the False of row 1 dropped to its own line) -> wide=True, rows now line up
+- [wording-sped-ell] youdo[5] "smallest to largest" -> "smallest to greatest" (fixed math word), ELL note too
+- [support] support cards on 20 problems (digit cards / counters slid on a place value chart, the exponent counts the moves, decimal point stays still) + 4 warm4_guides; tools preloaded (pvchart start and end numbers)
+- answers recomputed (1,000; 390; 0.73; 60/600/6,000; 460; 0.052; 10², 10³, 10¹; 72.5/725/7,250; 3.8; 45/4.5/0.45; c; 340; 6.8; 750/0.091/20.6; 3/2/1; C,B,A; T F T; 0.64 g; 630; 0.045, 3 right): correct.
+
+## G5_Ratio_problems
+- [tools] wedo[3], youdo[1], youdo[4], youdo[6], youdo[7], exit[0], exit[1] had no tools -> ruletable × 2 on 2 : 3; counters 12 in 3s; ruletables 1 : 4 × 2/5/10; compare bars boys 12 / girls 20 diff 8; ruletables × 2 vs + 3; ruletable × 10 on 1 : 4; barmodel 7 parts = 35
+- [support] support cards on 20 problems (cube towers as equal parts, groups of colored cubes scaled, ratio table) + 4 warm4_guides; tools preloaded
+- answers recomputed (3; 5; 35; 12; 14; 6; 18; False 30; 15; b; 20; 8 red 4 blue; 8 and 15; 20; 2:8, 5:20, 10:40; 18; 20; False multiply; 40; 10): correct. Warm-up: 8 × 7, −2 °C, 60°, 15 (not above G4 for operations).
+
+## G5_Recipes
+- [practice-level] warm4 box 3: 2.5 kg = __ g (G5 decimal conversion) -> 2 kg 500 g = __ g (G4), answer 2,500 kept
+- [tools] prereq[2], wedo[1], wedo[2], wedo[3], youdo[4], youdo[7], exit[0], exit[1] had no tools -> barmodel 2 × 150; ruletables with each recipe's amounts and × / ÷ factor; barmodel group 240 in 60s
+- [support] support cards on 20 problems (recipe cards copied or shared k times, ratio table with × / ÷ on every column, unit-rate bars) + 4 warm4_guides; tools preloaded
+- answers recomputed (3; 2; 300 g; 4 / 1,200; 2 / 12; 400, 100, 500; 450 / 900; ÷ 2, 150; 600, False; b 18; 200; 400 / 4; 100 / 1 / 150; 24 / 1,200; 4 eggs, 300 g; 60 / 180; 16; False 100 mL; 100 / 180; 24): correct.
+
+## G5_Scale_drawing
+- [practice-level] warm4 box 4: 2.5 × 4 (G5 decimal × whole) -> 1,205 × 4 = 4,820 (G4); Guide strands updated
+- [picture-mismatch] exit[1] prompt "B is A stretched taller. Is B a scale drawing of A?" gave the reason away -> "Is B a scale drawing of A? Circle Yes or No. Explain."
+- [tools] 13 problems had no tools (prereq C, I Do 2, We Do 2-4, You Do 1, 3, 5-8, exits) -> grids sized to the picture, double number lines in the problem's scale (2s, 4s, 10s ...), datatable for the 12 cm square, perimeter bar 40 + 25 + 40 + 25
+- [support] support cards on 20 problems (cube strip where 1 cube stands for the scale, tiles to test "same × on both sides", double number line) + 4 warm4_guides; tools preloaded
+- answers recomputed (6; 4; 7.5; 6; B; 20/15; 10 by 2; False; 4,3,1; b 20 m; 5; 3; 60 m; 5 by 2; B, C, E; False 1 1/2; 130 cm; 12/8; 4; No): correct; picture grids match the counts.
+
+## G5_Solve_2_step_equations
+- [practice-level] warm4 box 4: 2.4 × 3 (G5 decimal × whole) -> 2,406 × 3 = 7,218 (G4); Guide strands updated
+- [tools] prereq B, C, wedo[2], wedo[3], youdo[0], youdo[3], youdo[4], exit[0], exit[1] had no tools -> bar models with the equation's parts + function machines run backwards (answer tap-to-show)
+- [support] support cards on 20 problems (cups of counters and loose counters / a balance: undo + or − first, then share into the cups; bar model) + 4 warm4_guides; tools preloaded
+- answers recomputed (16; 10; − 5; 8/4; 18/6; 40/10; 12/6; 36/12; a 6; False 14/7; 12/4; 12/6; 15/5; 48/4.8; 3 true; 6; x 7, 75 cm²; 11 and 14; 15/5; 18/4.5): correct. Exit 2 goes to Extra Practice by the renderer's half-page exit rule.
+
+## G5_Square_and_cube_numbers
+- [repeat] youdo[5] "What is 2³?" (= I Do 2 2³ and prereq B) -> "What is 1³?" (b 1); exit[0] 3³ (= I Do 3) -> 8² and 6³ (64, 216); exit[1] "2³ = 6" (= I Do 2) -> "4² = 8" True or False (False, 16); notes, Guide exits, tools updated
+- [tools] exit[0], exit[1] had no tools -> array 8 by 8 + volume 6 cubed; array 4 by 4; youdo[6] bare pvchart -> Th-O 1,000 + column 1,000 − 100
+- [support] support cards on 20 problems (tiles in n rows of n for squares, n layers of n by n cubes for cubes, try-to-build tests) + 4 warm4_guides; tools preloaded
+- answers recomputed (16; 8; 12; 16; 8; 27; Yes; 25/125; False 9; 1, 36; 36; 49/100; 64; > and =; 1, 27; b 1; 100/1,000/900; 121, 144, 169, 196; 64/216; False 16): correct. Warm-up G4 level.
+
+## G5_Understand_percentages
+- [repeat] exit[0] 38 squares shaded (= We Do 2, 38%) -> 54 squares (54%, 46%); exit[1] 5 parts 3 shaded (= We Do 3, 60%) -> 2 shaded (40%); notes, Guide exits, tools updated
+- [tools] bare {"k": "pvchart"} (prereq A) -> H/T/O 200 + share 200 into 100; bare {"k": "barmodel"} (ido[1], youdo[6]) -> share 100% into 4 (25%); partwhole 100 = 45 + 30 + ?; exits had no tools -> decimalgrid 54; fractionbar 2 of 5
+- [support] support cards on 19 problems (hundred square / 100 cubes, a 100 cm strip cut into equal parts) + 4 warm4_guides; tools preloaded
+- answers recomputed (2; 0.23; 60; 49; 25%; No 60%; 38/62; d 60%; T T F; 81; 90%; 8 and a half; 36/64; No 10%; 3 ways; 25%; 65% ways; 54/46; 40%): correct.
+
+## G5_Volume_of_a_cuboid
+- [repeat] warm4 box 2: count cubes for volume (today's skill, same picture as check A) -> "Round 3,462 to the nearest 100" (3,500, rounding); Guide strands + warm tier2 updated
+- [practice-level] warm4 box 3: 1/2 + 1/4 (G5 unlike denominators) -> 1/4 + 2/4 = 3/4 (G4), answer 3 kept
+- [repeat] exit[0] 6 × 4 × 8 = 192 (= I Do 2) -> 5 × 4 × 6 = 120 cm³; Guide exits + note updated
+- [tools] bare multchart (prereq C, wedo[2]) -> multchart 4 × 5 + volume 4 by 5 by 3; volume 2 × 3 × 4 and 3 × 3 × 3; exits had no tools -> volume 5 by 4 by 6; column 72 × 7 + volume 9 by 8 by 7
+- [support] support cards on 19 problems (build 1 layer of cubes, stack the layers; layers of a given base for the missing height) + 4 warm4_guides; tools preloaded
+- answers recomputed (12; 24; 60; 24; 192; 4 m; 60; No 60; 3 cuboids; 30; 80; 60; 105; any 48; 4; T F T; 240; 120; 504): correct.
+- [support] all 20 lessons: warm4_guides also copied into warm4[i]['guide'] (renderer reads only that); re-rendered
+
+## Needs shared fix
+- defs/_yb51.py tri(): the height label goes on the "wider side" of the dashed height; for a triangle whose height is outside (G5_Area_of_any_triangle youdo[7]) it lands inside the triangle next to the slanted side. Proposed: when foot is outside the base, put the label on the outer side of the dashed line.
+- render_sheet_weasy.py check packing: a wide check problem is printed first (B above A and C) in G5_Divide_a_fraction_by_an_integer and G5_Equivalent_fractions_decimals_and_percentages. Proposed: keep A, B, C order (wide one full width in its own place).
+- _yb17 pcmp / order rows (G5_Compare_and_order_denominator): bar + equation stacks draw small in half cells (check_layout WARN only).
+- Exit half-page rule (render_sheet_weasy.exit_plan) moves exit 2 to Extra Practice in G5_2_step_function_machines and G5_Solve_2_step_equations (by design, Q6); noted only.
+
+COUNTS reviewed=20 found=68 fixed=65 by type: math=0, picture-mismatch=3, count-mismatch=0, unanswerable=1, wording-sped-ell=2, teacher-notes=2, omission=0, fraction-slash=0, money=0, layout-overflow=0, layout-fill=3, layout-pages=0, work-area=0, ccss-test-type=0, spelling-style=1, repeat=9, other=0, support=20, practice-level=9, tools=18

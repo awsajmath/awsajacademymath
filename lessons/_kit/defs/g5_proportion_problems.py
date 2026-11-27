@@ -19,10 +19,9 @@ def D(top, bot, ut, ub, w=None):
 
 WARM4 = [
     calc("9 × 6 =", "54", "Multiplication facts", "fluency"),
-    Wm(wq("Write the ratio red : blue.", beads(1, 1, 2), "{B} : {B}"), "1 : 2", "Write the ratio of red beads to blue beads.",
-       "Ratio symbol", "last week"),
+    Wm(big("3 km = {B} m"), "3,000", "3 km = ___ m", "Convert units", "last year"),
     calc("180 − 135 =", "45", "Angles on a line", "last month"),
-    calc("0.4 × 3 =", "1.2", "Multiply decimals", "last term"),
+    calc("2/5 + 1/5 =", "3/5", "Add fractions", "last term"),
 ]
 
 L = dict(
@@ -92,7 +91,7 @@ L = dict(
     ],
 )
 L["student_intro"] = "In this lesson we will solve proportion problems on a double number line. We do the same to both lines."
-finish_warm(L, WARM4, "Give a multiplication chart for box 1, counters for box 2, a 180° bar for box 3 and place value counters for box 4.")
+finish_warm(L, WARM4, "Give a multiplication chart for box 1, a meter stick for box 2, a 180° bar for box 3 and fraction strips in fifths for box 4.")
 
 L["guide_src"] = "Guide D · WRM Y6 · Spring · Block 1 · Step 9 · Proportion problems"
 L["guide_url"] = "https://drive.google.com/file/d/1XR_hxUGjzVK_wdzYztIOHtRpmMF-oBl2/view"
@@ -101,7 +100,7 @@ L["guide"] = guide(
     dnm="ring the jump on the top line, then do the SAME jump on the bottom line. No easy jump? Find 1 first. Units must match first.",
     model="A double number line, labeled on both lines (pens and QR); then a ratio table.",
     avoid="Adding or subtracting to scale; mixing g and kg; formal unitary-method notation.",
-    strands=["multiplication facts (fluency)", "ratio symbol (last week)", "angles (last month)", "multiply decimals (last term)"],
+    strands=["multiplication facts (fluency)", "convert units (last year)", "angles (last month)", "add fractions (last term)"],
     checks=["3 packs of 10: 30.", "4 × 3 = 12.", "2.68 × 3 = 8.04."],
     gate="if students cannot label a double number line, stop. Build one together: 1 lollipop QR 0.50, 2 lollipops QR 1.00, and so on.",
     vocab=[("proportion", "2 amounts that grow by the same ×"), ("double number line", "2 lines: the pairs line up"), ("each", "for 1")],
@@ -193,3 +192,74 @@ attach(L, {
           "Read the question aloud.", "Read aloud.", "Writing QR 13.50 (added 10). Note it.", reveals="Uses the same multiplier on both lines."),
     ],
 })
+
+
+# ---- 26 Nov additions: support card on every problem, warm-up guides, tools pre-loaded with each problem's numbers ----
+from lessons import _gd as _gdl
+
+
+def SC(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _support(L, cards, warm):
+    for sec, lst in cards.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, s in zip(L[sec], lst):
+            g = p.get("guide", "")
+            kw = getattr(g, "kw", None)
+            if kw is not None:
+                kw = dict(kw, support=s); kw.setdefault("tools", s["tools"])
+                g2 = type(g)(_gdl(**kw)); g2.kw = kw; p["guide"] = g2
+            else:
+                p["guide"] = ("" if "gtools" in g else _gdl(tools=s["tools"])) + g + _gdl(support=s)
+    assert len(warm) == 4
+    L["warm4_guides"] = [_gdl(**w) for w in warm]
+    for w, g in zip(L["warm4"], L["warm4_guides"]): w["guide"] = g
+
+def _pr(a, pa, b, pb, unit, thing, one=None):
+    """a things cost pa; find b things (pb). one: the price of 1 if we go through 1."""
+    if one is None:
+        k = b / a; op = f"× {k:g}" if k >= 1 else f"÷ {a / b:g}"
+        steps = [f"{a} to {b} is {op}.", f"Do {op} to the other line too: {pa} {op} = {pb}."]
+        tools = [RT(op, [a, b]), {"k": "numberline", "from": 0, "to": max(a, b), "step": 1, "labels": "all", "marks": [a, b]}]
+    else:
+        steps = [f"No easy jump from {a} to {b}: find 1 first. {pa} ÷ {a} = {one}.", f"Then × {b}: {one} × {b} = {pb}."]
+        tools = [RT(f"× {one}", [1, a, b]), {"k": "barmodel", "mode": "share", "total": float(str(pa).replace(",", "")), "groups": a, "each": "?", "unit": unit}]
+    return SC([f"Make {a} {thing} with cubes (or cards), each with its share of {unit} {pa} in play money / counters.", f"Add or take away {thing} until there are {b}. Move the money with them.", f"Count: {unit} {pb}." if unit == "QR" else f"Count: {pb} {unit}."],
+              [f"Double number line: {thing} on top, {unit} below; 0 lines up with 0.", *steps], "“Whatever we do to one line, we do to the other. The pairs stay together.”", tools)
+_support(L, {
+    "prereq": [_pr(1, 10, 3, 30, "pens", "packs"),
+               SC(["Take 12 counters. Make groups of 4.", "Count the groups: 3."], ["Array 4 by 3: 12."], "“4 times what makes 12?”", [{"k": "array", "rows": 3, "cols": 4, "showTotal": True}]),
+               SC(["Play money: 3 lots of QR 2.68 (QR 2, 50 dh, 10 dh, 5 dh, 1 dh, 1 dh, 1 dh).", "Join and swap: QR 6 + QR 2.04 = QR 8.04."], ["Area model: 3 × 2 = 6, 3 × 0.6 = 1.8, 3 × 0.08 = 0.24.", "6 + 1.8 + 0.24 = 8.04."],
+                  "“Multiply each place, then add.”", [{"k": "column", "op": "x", "a": "2.68", "b": "3"}])],
+    "ido": [_pr(4, "2.68", 12, "8.04", "QR", "pens"), _pr(3, "0.75", 5, "1.25", "QR", "rolls", one="0.25"), _pr(6, 300, 2, 100, "g", "cakes")],
+    "wedo": [_pr(2, 18, 6, 54, "QR", "books"), _pr(5, "1.50", 2, "0.60", "QR", "apples", one="0.30"), _pr(3, 36, 7, 84, "pencils", "boxes", one=12), _pr(8, 4, 2, 1, "QR", "stickers")],
+    "youdo": [_pr(1, 3, 5, 15, "QR", "notebooks"), _pr(2, 3, 10, 15, "liters", "bottles"), _pr(4, 20, 2, 10, "QR", "tickets"), _pr(3, 45, 5, 75, "QR", "pizzas", one=15),
+              SC(["1 kg bag = QR 6. Make 2, 3, 5 and 10 bags with QR 6 each.", "Count the money for each."], ["Table: kg 1, 2, 3, 5, 10; QR 6, 12, 18, 30, 60.", "3 kg is QR 18, not QR 9."], "“Each kg adds QR 6.”",
+                 [RT("× 6", [1, 2, 3, 5, 10])]),
+              _pr(6, "4.80", 9, "7.20", "QR", "eggs", one="0.80"), _pr(5, 500, 3, 300, "g", "cakes", one=100),
+              SC(["Play money: share QR 6 into 4 piles (QR 1.50) and QR 8.40 into 6 piles (QR 1.40).", "Compare 1 pile from each shop."], ["Two double number lines, each down to 1 pen.", "1.40 < 1.50: Shop B."],
+                 "“Find the price of 1 in each shop, then compare.”", [RT("÷ 4", [6]), RT("÷ 6", [8.4])])],
+    "exit": [_pr(3, "2.40", 5, "4.00", "QR", "juices", one="0.80"), _pr(5, "3.50", 15, "10.50", "QR", "pencils")],
+}, [
+    dict(intro="In this box we multiply 9 by 6.", point="9 × 6 is 10 sixes take away 1 six: 60 − 6 = 54.", steps=["10 × 6 = 60.", "60 − 6 = 54."],
+         ell="Frame: “9 times 6 is ___.”", tier2="Multiplication chart: the 6 column.", watch="Saying 56 or 48. Response: “10 sixes, then take one 6 away.”",
+         tools=[{"k": "array", "rows": 9, "cols": 6, "showTotal": True}],
+         support=SC(["Make 10 rows of 6 cubes. Take 1 row away: 54."], ["Array 10 by 6, cross out 1 row."], "“9 sixes is 1 six less than 10 sixes.”", [{"k": "array", "rows": 9, "cols": 6, "showTotal": True}])),
+    dict(intro="In this box we change km to m.", point="1 km is 1,000 m, so 3 km is 3 lots of 1,000: 3,000 m.", steps=["1 km = 1,000 m.", "3 × 1,000 = 3,000."],
+         ell="Frame: “3 km is ___ m.”", tier2="Count in thousands: 1,000, 2,000, 3,000.", watch="Writing 300 or 30. Response: “1 km is 1,000 m.”",
+         tools=[{"k": "convert", "pair": "km-m", "rows": [1, 2, 3]}],
+         support=SC(["1 km is about 2 laps of the school track (1,000 m).", "3 km: 3 lots of 1,000 m."], ["Bar of 3 equal parts, 1,000 m each."], "“Kilo means 1,000.”", [{"k": "convert", "pair": "km-m", "rows": [1, 2, 3]}])),
+    dict(intro="In this box we find the angle on a line.", point="A straight line is 180°: 180 − 135 = 45.", steps=["Count on from 135 to 140: 5.", "140 to 180: 40.", "5 + 40 = 45."],
+         ell="Frame: “180 minus 135 is ___.”", tier2="Number line 135 to 180.", watch="Writing 55. Response: “Count on to 140 first.”",
+         tools=[{"k": "angle", "deg": 180, "split": 135}],
+         support=SC(["Lay a ruler: a straight line. Open the angle maker to 135°: the rest is 45°."], ["Number line from 135: + 5 to 140, + 40 to 180."], "“Count on to find the difference.”",
+                    [{"k": "numberline", "from": 130, "to": 180, "step": 5, "labels": "all", "open": True, "jumps": [[135, 140, "+5"], [140, 180, "+40"]]}])),
+    dict(intro="In this box we add fifths.", point="Same size parts: 2 fifths and 1 fifth make 3 fifths.", steps=["Both are fifths.", "2 + 1 = 3: 3 fifths."],
+         ell="Frame: “2 fifths and 1 fifth is ___ fifths.”", tier2="Fraction strips in fifths.", watch="Writing 3/10. Response: “The parts stay fifths.”",
+         tools=[{"k": "fractionbar", "den": 5, "shaded": 3}],
+         support=SC(["Take 2 fifth strips and 1 fifth strip. Put them together: 3 fifths."], ["Bar in 5 parts: shade 2, then 1 more."], "“We count the parts. They stay fifths.”", [{"k": "fractionbar", "den": 5, "shaded": 3}])),
+])

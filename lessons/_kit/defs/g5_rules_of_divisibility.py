@@ -55,11 +55,11 @@ L = dict(
              svg=grid100(30, shade={10, 20, 30}, ring={5, 10, 15, 20, 25, 30}, cell=44, fs=19),
              work=S("÷ 10: the ones digit is □ &nbsp;&nbsp; ÷ 5: the ones digit is □ or □"), a="0 · 0 or 5",
              notes="DO: Point down the shaded column: 'Every multiple of 10 ends in 0.' Point to the rings: 'Every multiple of 5 ends in 0 or 5.' SAY: 'A number is divisible by 10 if its ones digit is 0.' Test 2,300 (yes, yes) and 2,375 (5 only)."),
-        dict(prompt="Is 513 divisible by 3? Is it divisible by 9?",
+        dict(prompt="Test 513 for 3 and for 9.",
              svg=digit_sum(513, fs=34),
              work=S("÷ 3? □   ÷ 9? □"), a="5 + 1 + 3 = 9. 9 is divisible by 3 and by 9, so 513 is divisible by 3 and by 9.",
              notes="THINK ALOUD: 'I do not divide 513. I add the digits: 5 + 1 + 3 = 9.' Point to the card: '9 is divisible by 3, so 513 is too. 9 is divisible by 9, so 513 is too.' Check: 513 ÷ 9 = 57."),
-        dict(prompt="Is 84 divisible by 6? Use two rules.",
+        dict(prompt="Test 84 for 6. Use two rules.",
              svg=rules_card(["2", "3", "6"], hi="6", w=520, rh=38, fs=20),
              work=S("Even? □", "8 + 4 = □   ÷ 3? □", "÷ 6? □"), a="84 is even. 8 + 4 = 12, divisible by 3. So 84 is divisible by 6 (84 = 6 × 14).",
              notes="SAY: '6 = 2 × 3. So I need both rules.' Test 2: 'Ones digit 4: even.' Test 3: 'Digit sum 12: yes.' 'Both are true, so 84 is divisible by 6.' Contrast 94: even, but 9 + 4 = 13, so no."),
@@ -86,21 +86,21 @@ L = dict(
              work=choices([46, 73, 108, 251, 990]), a="46, 108, 990"),
         dict(stars=1, prompt="Is 261 divisible by 9?",
              svg=digit_sum(261), work=yes_no(), a="2 + 6 + 1 = 9. Yes (261 = 9 × 29)."),
-        dict(stars=2, prompt="Is 7,425 divisible by 3? By 9? By 5?",
+        dict(stars=2, prompt="Test 7,425 for 3, for 9 and for 5.",
              svg=digit_sum(7425, fs=28), work=S("÷ 3? □   ÷ 9? □   ÷ 5? □"), a="Digit sum 18: ÷3 yes, ÷9 yes. Ends in 5: ÷5 yes."),
         dict(stars=2, prompt="Tick the boxes.",
              svg=tick_table([84, 156, 448], [3, 4, 12]), work="", a="84: ✓ ✓ ✓. 156: ✓ ✓ ✓. 448: ✗ ✓ ✗."),
         dict(stars=2, prompt="Circle the numbers divisible by 6.",
              work=choices([78, 94, 111, 126]), a="78 and 126 (even, and the digit sum is divisible by 3)."),
-        dict(stars=3, prompt="Dora says: “Every number divisible by 5 is divisible by 10.” Do you agree?",
+        dict(stars=3, prompt="Dora says: “Every number divisible by 5 is divisible by 10.” Circle Yes or No. Explain.",
              work=yes_no() + lines(2), a="No. 15 is divisible by 5 but not by 10."),
-        dict(stars=3, prompt="315 books are packed in boxes of 2, 3, 5, 9 or 10. Which box sizes leave no books over?",
+        dict(stars=3, prompt="315 books are packed in boxes of 2, 3, 5, 9 or 10. Circle the box sizes that leave no books over.",
              work=choices([2, 3, 5, 9, 10]) + lines(1), a="3, 5 and 9. Digit sum 9 (÷3, ÷9); ends in 5 (÷5); odd (not ÷2); not 0 (not ÷10)."),
     ],
     exit=[
-        dict(wide=True, prompt="Is 702 divisible by 3, 6 and 9? Explain.",
+        dict(wide=True, prompt="Test 702 for 3, 6 and 9. Explain.",
              work=S("÷ 3? □   ÷ 6? □   ÷ 9? □") + lines(1), a="Yes to all. Digit sum 9 (÷3, ÷9); even and ÷3, so ÷6."),
-        dict(wide=True, prompt="True or false: every number ending in 4 is divisible by 4.",
+        dict(wide=True, prompt="Circle True or False: every number ending in 4 is divisible by 4.",
              work=choices(["True", "False"]) + lines(1), a="False. 14 ends in 4 but 14 ÷ 4 = 3 r 2."),
     ],
 )
@@ -251,18 +251,18 @@ L["youdo"][2].update(prompt="Is 261 divisible by 9? Circle the answer.",
 L["exit"][1]["work"] = TF + lines(1)
 L["wedo"][1].update(prompt="÷ 4: halve it. Is the half even? Test 92 and 74.",
                     work=S("Half of 92 = □", "Half of 74 = □") + '<p class="frame">Divisible by 4: <span class="pick">92</span> <span class="pick">74</span></p>')
-L["ido"][2].update(wide=True, svg=rules_card(["2", "3", "6"], hi="6", w=540, rh=52, fs=24))
+L["ido"][2].update(wide=False, svg=rules_card(["2", "3", "6"], hi="6", w=540, rh=60, fs=26))
 
 WARM4 = [
     Wm(big("72 ÷ 8 ="), "9", "72 ÷ 8 = ___", "Divide", "fluency", calc=True),
-    Wm(f'Circle all the multiples of 6.{mc(["12", "16", "24", "32"], letters=False)}', "12 and 24", "Circle all the multiples of 6: 12, 16, 24, 32.", "Multiples", "last week"),
+    Wm(big("3 weeks = {B} days"), "21", "3 weeks = ___ days", "Time", "last week"),
     Wm(big("4.68 rounded to the nearest tenth is {B}"), "4.7", "Round 4.68 to the nearest tenth.", "Decimals", "last month"),
     Wm(f'A rectangle is 8 cm long and 3 cm wide.{big("Perimeter = {B} cm")}', "22", "A rectangle is 8 cm long and 3 cm wide. Perimeter = ___ cm", "Measurement", "last term"),
 ]
 upgrade(L, {
     "prereq": [
         dict(intro="In this problem we test if 96 is a multiple of 4.", steps=["Count in 4s or use 4 × 24.", "4 × 24 = 96.", "Yes, 96 is a multiple of 4."], tools=[MC(4)]),
-        dict(intro="In this problem we find the ones digit.", steps=["The ones digit is the last digit.", "5,462: the last digit is 2."], tools=[{"k": "pvchart", "n": 5462}]),
+        dict(intro="In this problem we find the ones digit.", steps=["The ones digit is the last digit.", "5,462: the last digit is 2."], tools=[{"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": 5462}]),
         dict(intro="In this problem we add the digits of 801.", steps=["8 + 0 + 1.", "= 9."]),
     ],
     "ido": [
@@ -296,8 +296,98 @@ upgrade(L, {
         dict(intro="In this problem we check a sentence about 4.", steps=["Test 14: it ends in 4.", "14 ÷ 4 = 3 r 2.", "Circle False."]),
     ],
 }, WARM4, "In this lesson we will use rules to test if a number is divisible by 2, 3, 4, 5, 6, 9 or 10.",
-   "Multiplication chart for boxes 1 and 2; number line from 4.6 to 4.7 for box 3; draw the rectangle for box 4.",
+   "Multiplication chart for box 1; a calendar for box 2; number line from 4.6 to 4.7 for box 3; draw the rectangle for box 4.",
    learn=dict(intro="In this part we learn 3 words: divisible by, ones digit, digit sum.",
               point="A rule saves dividing. The ones digit works for 2, 5 and 10 because 10 is divisible by them; the digit sum works for 3 and 9."))
 big_boxes(L)
 done(L)
+
+
+# ---------- 26 Nov: visual / concrete support card on every problem + warm-up guides (def-only) ----------
+from lessons import _gd as _gd0
+
+
+def _S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _add_support(L, S):
+    for sec, lst in S.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, s in zip(L[sec], lst):
+            g = p.get("guide", "")
+            ng = type(g)(g + _gd0(support=s))
+            if hasattr(g, "kw"): ng.kw = dict(g.kw, support=s)
+            p["guide"] = ng
+
+
+PV4 = lambda n: {"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": n}
+DS = lambda n, d, say: _S([f"Show {n:,} with place value counters.", f"Each hundred and each ten is 1 more than a multiple of {d} (100 = 99 + 1, 10 = 9 + 1), so take out the 99s and 9s.",
+                           f"The counters left equal the digit sum. Can they share into groups of {d}?"],
+                          [f"Write the digits in boxes and add them.", f"Test the digit sum on the multiplication chart, column {d}."], say,
+                          [PV4(n), MC(d)])
+OD = lambda nums, d, say: _S([f"Make each number with place value counters.", f"The tens and hundreds always share into {d}s (10 is 2 fives, 5 twos). Look only at the ones counters.", "Can the ones share equally?"],
+                             [f"Hundred square: shade the multiples of {d}. Look at the ones digits."], say, [HUN(multiples=d), PV4(nums[0])])
+_add_support(L, {
+    "prereq": [
+        _S(["Make 96 counters in rows of 4.", "Count the rows: 24. None left over."], ["Number line: jumps of 4 from 80 to 96."], "“96 shares into 4s with none left: a multiple of 4.”",
+           [{"k": "array", "rows": 24, "cols": 4}, {"k": "numberline", "from": 80, "to": 100, "step": 4, "jumps": [[80, 84, "+ 4"], [84, 88, "+ 4"], [88, 92, "+ 4"], [92, 96, "+ 4"]]}]),
+        _S(["Put 5,462 on a place value chart with digit cards.", "Point to the right-hand column: ones. The card is 2."], ["Draw the chart; color the ones column."], "“The ones digit is the last digit.”", [PV4(5462)]),
+        _S(["Write 8, 0 and 1 on 3 cards.", "Put out 8 counters, 0, then 1: count 9."], ["Draw 3 boxes: 8 + 0 + 1 = 9."], "“Add each digit, not the whole number.”", [PV4(801)]),
+    ],
+    "ido": [
+        OD([2375], 5, "“10s always share into 5s, so only the ones digit decides: 0 or 5.”"),
+        DS(513, 9, "“5 hundreds and 1 ten leave 5 and 1 after taking out 99s and 9s: 5 + 1 + 3 = 9. 9 shares into 3s and 9s.”"),
+        _S(["Make 84 counters. Share into 2 rows: even.", "Share into 3 rows: 28 each.", "Both work, so 6 rows of 14 works."], ["Array 6 by 14."], "“6 = 2 × 3: both rules must be true.”",
+           [{"k": "array", "rows": 6, "cols": 14}, MC(6)]),
+    ],
+    "wedo": [
+        DS(63, 9, "“6 + 3 = 9: 63 shares into 9s. 5 + 7 = 12: 57 does not.”"),
+        _S(["Make 92 counters. Halve: 46. Halve again: 23. No left over.", "Make 74. Halve: 37. 37 will not halve."], ["Bar of 92 in 4 parts: 23 each."], "“4 = 2 × 2: halve twice.”",
+           [{"k": "barmodel", "mode": "share", "total": 92, "groups": 4, "each": "?", "answer": 23}, {"k": "barmodel", "mode": "share", "total": 74, "groups": 2, "each": "?", "answer": 37}]),
+        _S(["Make 6 counters. Share into 2s: yes. Share into 4s: 2 left over."], ["Draw 6 dots in groups of 4: 1 group and 2 over."], "“6 is even but not divisible by 4: false.”",
+           [{"k": "equalgroups", "groups": 1, "each": 4, "total": 6, "remainder": 2}]),
+        _S(["Make 36 counters: rows of 3 work, rows of 4 work, rows of 12 work.", "Make 93: rows of 3 work; rows of 4 leave 1."], ["Arrays 3 × 12 and 4 × 9 for 36."], "“12 needs ÷ 3 and ÷ 4 both.”",
+           [{"k": "array", "rows": 3, "cols": 12}, {"k": "array", "rows": 3, "cols": 31}]),
+    ],
+    "youdo": [
+        OD([35, 52, 70, 91, 125], 5, "“Ones digit 0 or 5: divisible by 5.”"), OD([46, 73, 108, 251, 990], 2, "“Even ones digit: divisible by 2.”"),
+        DS(261, 9, "“2 + 6 + 1 = 9: divisible by 9.”"), DS(7425, 9, "“Digit sum 18: ÷ 3 and ÷ 9. Ones digit 5: ÷ 5.”"),
+        _S(["Test each number: digit sum for 3, halve twice for 4.", "Tick 12 only when 3 and 4 both work."], ["Table with ticks; 448: 4 + 4 + 8 = 16, not ÷ 3."], "“12 needs ÷ 3 and ÷ 4.”", [MC(12), PV4(448)]),
+        _S(["For each number: is it even? Is the digit sum ÷ 3?", "Put a counter in each box that is yes. 2 counters: ÷ 6."], ["2-box checklist for 78, 94, 111, 126."], "“6 needs even AND ÷ 3.”",
+           [MC(6), HUN(multiples=6)]),
+        _S(["Make 15 counters. Share into 5s: yes. Share into 10s: 5 left over."], ["Hundred square: the 5s and the 10s. 15, 25, 35 are 5s but not 10s."], "“One example that breaks it is enough.”",
+           [HUN(multiples=5), {"k": "equalgroups", "groups": 1, "each": 10, "total": 15, "remainder": 5}]),
+        DS(315, 9, "“Digit sum 9: ÷ 3 and ÷ 9. Ends in 5: ÷ 5. Odd: not ÷ 2. Not 0: not ÷ 10.”"),
+    ],
+    "exit": [DS(702, 9, "“7 + 0 + 2 = 9: ÷ 3 and ÷ 9. Even and ÷ 3: ÷ 6.”"),
+             _S(["Make 14 counters. Share into 4s: 2 left over."], ["Number line in 4s: 12, 16. 14 is not on it."], "“14 ends in 4 but is not divisible by 4.”",
+                [{"k": "numberline", "from": 0, "to": 20, "step": 4, "marks": [14]}])],
+})
+
+L["warm4_guides"] = [
+    _gd0(intro="In this box we divide 72 by 8.", steps=["Think: 8 times what is 72?", "8 × 9 = 72.", "Write 9."],
+         point="Division undoes multiplication: 72 shared into 8 groups is 9 each.", ell="Frame: “72 divided by 8 is ___.”", tier2="Multiplication chart: column 8, find 72.",
+         watch="Writing 8 or 7. Response: “Check: 8 × 9 = 72.”", tools=[MC(8), {"k": "array", "rows": 9, "cols": 8}],
+         support=_S(["Take 72 counters. Make rows of 8.", "Count the rows: 9."], ["Draw 72 as 9 rows of 8."], "“How many 8s make 72?”", [{"k": "array", "rows": 9, "cols": 8}])),
+    _gd0(intro="In this box we convert 3 weeks to days.", steps=["1 week = 7 days.", "3 weeks = 3 × 7.", "Write 21."],
+         point="Each week is 7 days, so 3 weeks is 3 groups of 7.", ell="Frame: “3 weeks is ___ days.”", tier2="A calendar: count 3 rows.",
+         watch="Writing 10 or 30. Response: “1 week is 7 days.”", tools=[{"k": "convert", "pair": "wk-d", "rows": [1, 2, 3]}, {"k": "calendar", "month": "November", "days": 30}],
+         support=_S(["On a calendar, run a finger along 3 full weeks.", "Count the days: 21."], ["Draw 3 bars of 7."], "“3 weeks is 3 groups of 7 days.”",
+                    [{"k": "convert", "pair": "wk-d", "rows": [1, 2, 3]}, {"k": "barmodel", "mode": "equal", "groups": 3, "each": 7, "total": "?", "answer": 21}])),
+    _gd0(intro="In this box we round 4.68 to the nearest tenth.", steps=["The tenths before and after: 4.6 and 4.7.", "Halfway is 4.65.", "4.68 is past halfway: 4.7."],
+         point="We round to the closer tenth; 4.68 is 2 hundredths from 4.7.", ell="Frame: “4.68 is closer to ___.”", tier2="Number line 4.6 to 4.7 in hundredths.",
+         watch="Writing 4.6 or 4.8. Response: “Look at the hundredths: 8 rounds up.”", tools=[{"k": "numberline", "from": 4.6, "to": 4.7, "step": 0.01, "decimals": 2, "labels": [4.6, 4.65, 4.7], "marks": [4.68]}],
+         support=_S(["Show 4.68 with place value counters.", "8 hundredths is 5 or more: round up to 4.7."], ["Number line 4.6 to 4.7. Mark 4.68."], "“4.68 is closer to 4.7.”",
+                    [{"k": "pvchart", "cols": ["O", "t", "h"], "digits": "4.68"}, {"k": "numberline", "from": 4.6, "to": 4.7, "step": 0.01, "decimals": 2, "labels": [4.6, 4.65, 4.7], "marks": [4.68]}])),
+    _gd0(intro="In this box we find the perimeter of an 8 cm by 3 cm rectangle.", steps=["8 + 3 = 11.", "Double: 22.", "Write 22 cm."],
+         point="The perimeter is the distance all the way around: 2 lengths and 2 widths.", ell="Frame: “The perimeter is ___ cm.”", tier2="Draw the rectangle on squared paper.",
+         watch="Writing 24 (area) or 11. Response: “Go all the way around.”", tools=[{"k": "grid", "cols": 10, "rows": 5}],
+         support=_S(["Make the rectangle with 2 straws of 8 cm and 2 of 3 cm.", "Lay them in a line: 22 cm."], ["Draw it and label 8, 3, 8, 3."], "“8 + 3 + 8 + 3 = 22.”",
+                    [{"k": "grid", "cols": 10, "rows": 5}, {"k": "ruler", "unit": "cm", "length": 30, "start": 0, "end": 22}])),
+]
+
+# the renderer reads each warm-up box guide from L["warm4"][i]["guide"]
+for w, g in zip(L["warm4"], L["warm4_guides"]): w["guide"] = g

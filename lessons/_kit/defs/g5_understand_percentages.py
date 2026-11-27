@@ -78,9 +78,9 @@ L = dict(
              work=frs("65% = {B}% + {B}%", "65% = {B}% − {B}%"), a="For example 50% + 15% (or 60% + 5%); 100% − 35% (or 75% − 10%)."),
     ],
     exit=[
-        dict(wide=True, prompt="38 squares are shaded on a hundred square.", work=frs("Shaded: {B}%", "Not shaded: {B}%"), a="38%. 62%."),
-        dict(wide=True, prompt="A bar has 5 equal parts. 3 parts are shaded. What percent is shaded?", svg=pbar(3, parts=5, lab=None, w=520, h=50),
-             work=fr("{B}%"), a="60% (each part is 20%)."),
+        dict(wide=True, prompt="54 squares are shaded on a hundred square.", work=frs("Shaded: {B}%", "Not shaded: {B}%"), a="54%. 46%."),
+        dict(wide=True, prompt="A bar has 5 equal parts. 2 parts are shaded. What percent is shaded?", svg=pbar(2, parts=5, lab=None, w=520, h=50),
+             work=fr("{B}%"), a="40% (each part is 20%)."),
     ],
 )
 
@@ -127,7 +127,7 @@ L["guide"] = guide(
     stuck="Use a friendly percent first (10%, 50%) on the bar, then return to the problem.",
     indep="Check every student's first ★ problem within 2 minutes. Hundred squares and 10-part bars on every desk.",
     skip="Protect: read and shade percents and the not-shaded part. Leave the ★★★ problems (ways to make a %) until reading is secure.",
-    exits=["38 shaded: 38%, 62% not shaded (bond to 100).", "3 of 5 parts: 60% (each part 20%)."],
+    exits=["54 shaded: 54%, 46% not shaded (bond to 100).", "2 of 5 parts: 40% (each part 20%)."],
     show="Show a 10-part bar with 4 parts shaded. “Is this 4%? Prove it.” (4 tenths = 40 hundredths = 40%.)",
     stems="“There are ___ parts out of 100 shaded. This is ___%.” “Each part is ___%.” “100% − ___% = ___% not shaded.”",
     support="Hundred squares, 100% bars (2, 4, 5 and 10 parts), colored pencils, a decimal grid on the board.",
@@ -143,7 +143,7 @@ attach(L, {
     "prereq": [
         N("In this problem we divide by 100.", "200 is 2 hundreds. 200 shared into 100 equal groups is 2 in each.", ["Think: 100 × ? = 200.", "Write 2."],
           "Frame: “200 ÷ 100 = 2.”", "Use a place value chart: the digits move 2 places to the right.",
-          "Writing 20. Response: “100 × 20 = 2,000. Is that 200?”", tools=[{"k": "pvchart"}]),
+          "Writing 20. Response: “100 × 20 = 2,000. Is that 200?”", tools=[{"k": "pvchart", "cols": ["H", "T", "O"], "digits": 200}, {"k": "barmodel", "mode": "share", "total": 200, "groups": 100, "each": "?", "answer": 2}]),
         N("In this problem we read hundredths.", "2 full columns and 3 squares: 23 out of 100 = 23 hundredths = 0.23.",
           ["Count the columns: 10, 20.", "Count on: 21, 22, 23.", "Write 0.23."], "Frame: “23 out of 100 is 0.23.”", "Count with a finger, column by column.",
           "Writing 2.3. Response: “Is it more than 1 whole? No: 0.23.”", tools=[DG(23)]),
@@ -160,7 +160,7 @@ attach(L, {
         N("In this problem we split 100% into 4 parts.", "The whole bar is 100%. 4 equal parts, so each part is 100 ÷ 4 = 25%. 4 × 25% = 100%.",
           ["The whole is 100%.", "4 equal parts: 100 ÷ 4 = 25.", "Write 25% in each part.", "Check: 25 + 25 + 25 + 25 = 100."],
           "Frame: “Each part is 25%.”", "Fold a paper strip into 4.", "Writing 4% or 1%. Response: “The parts must add to 100%.”",
-          say="“The whole is 100%. How much is each part?”", tools=[FB(4, 0), BM]),
+          say="“The whole is 100%. How much is each part?”", tools=[FB(4, 0), {"k": "barmodel", "mode": "share", "total": 100, "groups": 4, "each": "?", "answer": 25, "unit": "%"}]),
     ],
     "wedo": [
         N("In this problem we check Tiny.", "Each part of a 10-part bar is 10%, so 6 parts are 60%. 6% is only 6 small squares.",
@@ -197,19 +197,101 @@ attach(L, {
           "Circling 8 × 1%. Response: “8 × 1 = 8. Is 8% the same as 80%?”", tell="“There can be more than 1 answer. Check every card.”", tools=[FB(10, 8)]),
         N("In this problem we solve a 2-step problem.", "★★★ The whole class is 100%. Walk and bus: 45% + 30% = 75%. The rest: 100% − 75% = 25% by car.",
           ["Add the parts you know: 45 + 30.", "Take it from 100%.", "Write the answer."], "Frame: “___% come by car.”", "Draw a 100% bar split into 3 parts.",
-          "Writing 75%. Response: “75% walk or take the bus. What is left?”", tell="“Step 1: add. Step 2: take from 100%.”", tools=[DG(75), BM]),
+          "Writing 75%. Response: “75% walk or take the bus. What is left?”", tell="“Step 1: add. Step 2: take from 100%.”", tools=[DG(75), {"k": "barmodel", "mode": "partwhole", "whole": 100, "parts": [45, 30, "?"], "answer": 25, "unit": "%"}]),
         N("In this problem we make 65% 2 ways.", "★★★ A percentage can be made many ways: 50% + 15%, 60% + 5%, 100% − 35%.",
           ["Pick a friendly %: 50% or 100%.", "Find what to add or take.", "Check each way makes 65."], "Frame: “65% = ___% + ___%.”",
           "Use a 10-part bar: 6 parts and a half part.", "Both lines the same way. Response: “Line 2 takes away from a bigger %.”",
           tell="“Start from 50% or 100%.”", reveals="Sees a % as a number that can be made many ways. Skip if overloaded.", tools=[FB(10, 6)]),
     ],
     "exit": [
-        N("In this problem we read a hundred square.", "38 out of 100 = 38%. 100 − 38 = 62% not shaded.", ["Write 38%.", "100 − 38."], "Read it aloud.",
-          "Allow a hundred square.", "Not shaded = 38%. Note it; reteach the bond to 100.", reveals="Reads % and uses a bond to 100."),
-        N("In this problem we read a 5-part bar.", "Each part is 100 ÷ 5 = 20%: 3 parts = 60%.", ["Each part is 20%.", "Count 20, 40, 60."], "Read it aloud.",
-          "Allow a hundred square.", "Writing 3%. Note it; reteach “each part is ___%”.", reveals="Makes “out of 5” into out of 100."),
+        N("In this problem we read a hundred square.", "54 out of 100 = 54%. 100 − 54 = 46% not shaded.", ["Write 54%.", "100 − 54."], "Read it aloud.",
+          "Allow a hundred square.", "Not shaded = 54%. Note it; reteach the bond to 100.", reveals="Reads % and uses a bond to 100.", tools=[DG(54)]),
+        N("In this problem we read a 5-part bar.", "Each part is 100 ÷ 5 = 20%: 2 parts = 40%.", ["Each part is 20%.", "Count 20, 40."], "Read it aloud.",
+          "Allow a hundred square.", "Writing 2%. Note it; reteach “each part is ___%”.", reveals="Makes “out of 5” into out of 100.", tools=[FB(5, 2)]),
     ],
 })
 big_boxes(L)
 finish(L)
 unstack(L)
+
+
+# ---------- 26 Nov additions (qw6): support card on every problem, warm-up guides with tools ----------
+from lessons import _gd
+
+
+def _sup(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return _gd(support=d)
+
+
+def _cards(kind, cards):
+    assert len(cards) == len(L[kind]), (kind, len(cards), len(L[kind]))
+    for p, c in zip(L[kind], cards):
+        p["guide"] = p.get("guide", "") + c
+
+
+def _tools(kind, i, tools):
+    """give a problem with no Tools row its pre-loaded tools (qw6)."""
+    import json as _j, html as _h
+    p = L[kind][i]
+    if 'class="gtools"' not in p.get("guide", "").split("<h4>")[0]:
+        p["guide"] = f'<div class="gtools" data-tools="{_h.escape(_j.dumps(tools))}"></div>' + p.get("guide", "")
+
+
+def HS(n, extra=None):
+    return _sup([f"Use a hundred square (or 100 cubes): 100 small squares is the whole, 100%.", f"Shade (or count) {n} squares: whole columns of 10 first.",
+                 f"{n} out of 100 = {n}%." + (f" Not shaded: 100 − {n} = {100 - n}%." if extra is None else "")] + ([extra] if extra else []),
+                [f"Hundred square with {n} shaded in columns of 10.", f"Bar of 100%: {n}% and {100 - n}%."], "“Percent means out of 100. Each small square is 1%.”",
+                [DG(n), {"k": "barmodel", "mode": "partwhole", "whole": 100, "parts": [n, "?"], "answer": 100 - n, "unit": "%"}])
+
+
+def BP(parts, shaded, extra=None):
+    each = 100 // parts
+    return _sup([f"Cut a 100 cm strip (100%) into {parts} equal parts: {each} cm each.", f"Lay {shaded} parts end to end: {shaded} × {each} = {shaded * each}."] + ([extra] if extra else []),
+                [f"Bar of 100% in {parts} parts. Write {each}% in each part.", f"Count: " + ", ".join(str(each * (i + 1)) for i in range(shaded)) + "%."],
+                f"“The whole bar is 100%. {parts} equal parts: each is {each}%.”", [FB(parts, shaded), DG(shaded * each)])
+
+
+_cards("prereq", [
+    _sup(["Make 200 with 2 hundred flats.", "Each flat is 100: 2 hundreds."], ["Number line 0 to 200 in jumps of 100."], "“How many 100s make 200?”", [{"k": "pvchart", "cols": ["H", "T", "O"], "digits": 200}]),
+    _sup(["Count the shaded squares: 2 columns of 10 and 3 more: 23.", "23 hundredths = 0.23."], ["Hundred square with 23 shaded."], "“2 tenths and 3 hundredths.”", [DG(23)]),
+    _sup(["Lay a tenths strip with 6 shaded over a hundred square.", "Each tenth covers 10 small squares: 60."], ["Hundred square: 6 columns shaded."], "“1 tenth is 10 hundredths.”", [FB(10, 6), DG(60)]),
+])
+_cards("ido", [HS(49, "The squares are not in order: count them in 10s with a pencil tick."), BP(4, 1, "We find 1 part: 100 ÷ 4 = 25%.")])
+_cards("wedo", [BP(10, 6, "Tiny counted parts, not percent: each part is 10%, so 60%."), HS(38), BP(5, 3),
+                _sup(["Use a 100% strip cut into 4 parts of 25%.", "75% = 3 parts: 50% + 25% and 3 × 25% work.", "100% − 20% = 80%, not 75%."],
+                     ["Bar of 100% in quarters; shade 3."], "“Check each one on the bar.”", [FB(4, 3), DG(75)])])
+_cards("youdo", [HS(81), BP(10, 9),
+                 _sup(["Cut a strip into 10 parts of 10%.", "Shade 8 parts: 80%.", "Shade half of the next part: 5% more. 85%."], ["Bar of 10 parts; 8 shaded and a half."],
+                      "“Half of 10% is 5%.”", [FB(20, 17), DG(85)]),
+                 HS(36), BP(10, 1, "The bar has 10 parts, so 1 part is 10%, not 1%."),
+                 _sup(["Use a 100% strip in parts of 10%.", "Test each: 4 × 20 = 80, 100 − 20 = 80, 50 + 30 = 80, 8 × 1 = 8."], ["Bars for each way."], "“Which ones fill 80 of 100?”",
+                      [FB(10, 8), DG(80)]),
+                 _sup(["Shade 45 squares (walk) and 30 more (bus) on a hundred square: 75.", "The squares left: 25%."], ["Bar: 100% = 45% + 30% + ?."], "“The 3 groups make the whole class, 100%.”",
+                      [DG(75), {"k": "barmodel", "mode": "partwhole", "whole": 100, "parts": [45, 30, "?"], "answer": 25, "unit": "%"}]),
+                 _sup(["Shade 65 squares on a hundred square.", "Split it: 50 + 15, or 60 + 5.", "Or start at 100 and take away 35."], ["Bar of 100%: 65% and 35%."], "“Many ways make the same 65 out of 100.”",
+                      [DG(65), {"k": "barmodel", "mode": "partwhole", "whole": 65, "parts": [50, 15], "unit": "%"}])])
+_cards("exit", [HS(54), BP(5, 2)])
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we use a times fact.", steps=["7 × 8: 7 × 4 = 28.", "Double it: 56."], point="8 sevens is 2 lots of 4 sevens.", ell="Frame: “7 times 8 is ___.”",
+        tier2="Multiplication chart: row 7, column 8.", watch="Writing 54.", tools=[{"k": "multchart", "row": 7, "col": 8}],
+        support=dict(concrete=["Make 7 rows of 8 counters.", "Split in half: 28 and 28."], visual=["Array 7 by 8 split at 4."], say="“Double 28.”",
+                     tools=[{"k": "array", "rows": 7, "cols": 8, "split": 4, "showTotal": True}])),
+    _gd(intro="In this box we solve an equation.", steps=["a + 15 = 42.", "Undo + 15: 42 − 15.", "a = 27."], point="a and 15 are the parts; 42 is the whole.",
+        ell="Frame: “a is ___.”", tier2="Bar: 42 = a + 15.", watch="Writing 57 (adding).", tools=[{"k": "barmodel", "mode": "partwhole", "whole": 42, "parts": ["?", 15], "answer": 27}],
+        support=dict(concrete=["Take 42 counters. Take away 15.", "27 are left: a = 27."], visual=["Bar: 42 on top, a and 15 below."], say="“Whole take away the part we know.”",
+                     tools=[{"k": "numberline", "from": 10, "to": 45, "step": 1, "labels": [15, 20, 30, 40, 42], "marks": [15, 42], "jumps": [[15, 42, "a"]]}])),
+    _gd(intro="In this box we simplify a fraction.", steps=["6 and 8 can both be divided by 2.", "6 ÷ 2 = 3, 8 ÷ 2 = 4.", "3/4."], point="6/8 and 3/4 are the same amount with bigger parts.",
+        ell="Frame: “6/8 is the same as ___.”", tier2="Fraction strips: eighths under quarters.", watch="Dividing only the top.",
+        tools=[{"k": "fractionlines", "dens": [4, 8], "marks": ["6/8", "3/4"]}],
+        support=dict(concrete=["Lay 6 eighth pieces under a quarters strip.", "They match 3 quarters."], visual=["Bar of 8 with 6 shaded; group the parts in 2s."],
+                     say="“Same amount, bigger parts.”", tools=[{"k": "fractionlines", "dens": [4, 8], "marks": ["6/8", "3/4"]}])),
+    _gd(intro="In this box we multiply a decimal by 10.", steps=["× 10: every digit is worth 10 times as much.", "3 ones become 3 tens; 6 tenths become 6 ones.", "36."],
+        point="Each digit moves 1 place to the left because it is worth 10 times as much.", ell="Frame: “3.6 times 10 is ___.”", tier2="Place value chart.", watch="Writing 3.60.",
+        tools=[{"k": "pvchart", "cols": ["T", "O", "t"], "digits": 3.6}],
+        support=dict(concrete=["Show 3.6 with counters: 3 ones, 6 tenths.", "Swap each counter for one in the next column left: 3 tens, 6 ones."], visual=["Place value chart with arrows 1 place left."],
+                     say="“10 times as much.”", tools=[{"k": "pvchart", "cols": ["T", "O", "t"], "digits": 3.6}, {"k": "pvchart", "cols": ["T", "O", "t"], "digits": 36}])),
+]
+for w, g in zip(L["warm4"], L["warm4_guides"]): w["guide"] = g

@@ -21,9 +21,9 @@ def G(a, b, show=False, **k):
 WARM4 = [
     calc("9 × 7 =", "63", "Multiply", "fluency"),
     Wm(wq("Write the value of the 6 in 365,021.", None, "{B}"), "60,000", "Write the value of the 6 in 365,021.", "Place value", "last week"),
-    Wm(wq("A rectangle is 12 cm long and 5 cm wide. Find the perimeter.", None, "{B} cm"), "34", "Perimeter of a 12 cm by 5 cm rectangle = ___ cm",
+    Wm(wq("A rectangle is 12 cm long and 5 cm wide. Find the perimeter.", None, "{B} cm"), "34", "Find the perimeter of a 12 cm by 5 cm rectangle.",
        "Perimeter", "last term"),
-    calc("34,562 + 21,315 =", "55,877", "Add", "last month"),
+    calc("4,562 + 3,819 =", "8,381", "Add", "last month"),
 ]
 
 L = dict(
@@ -37,7 +37,7 @@ L = dict(
     prereq=[
         calc("147 × 6 =", "882", "Multiply by 1 digit", "check"),
         Wm(wq("12 × 6 = 72. Find 12 × 60.", None, "12 × 60 = {B}"), "720", "12 × 6 = 72, so 12 × 60 = ___", "Multiply by tens", "check"),
-        Wm(wq("Add.", None, "7,242 + 36,210 = {B}"), "43,452", "7,242 + 36,210 = ___", "Add", "check"),
+        calc("7,242 + 36,210 =", "43,452", "Add", "check"),
     ],
     intro=dict(
         vocab=[("partial product", "the answer for one row: 1,207 × 6 = 7,242"), ("placeholder", "a 0 in the ones when we multiply by tens"),
@@ -67,7 +67,7 @@ L = dict(
         dict(stars=2, prompt="Which is the best estimate for 2,031 × 29? Circle.", work=mc(["600", "6,000", "60,000", "600,000"]),
              a="c) 60,000 (2,000 × 30)"),
         dict(stars=2, prompt="Write &lt;, &gt; or =.", work=fr("1,247 × 37 {B} 2,031 × 29"), a="&lt; (46,139 &lt; 58,899)", multistep=True),
-        dict(stars=2, prompt="A car park has 230 rows of 17 spaces. 1,250 cars are parked. How many spaces are empty?",
+        dict(stars=2, prompt="A car park has 230 rows of 17 spaces. 1,250 cars are parked. Find the number of empty spaces.",
              work=frs("230 × 17 = {B}", "Empty spaces: {B}"), a="3,910; 2,660", multistep=True),
         dict(stars=3, prompt="A floor has 25 rows of 25 tiles. Each tile costs QR 18. Find the cost of all the tiles.",
              work=frs("25 × 25 = {B} tiles", "{B} × 18 = QR {B}"), a="625; QR 11,250", multistep=True),
@@ -75,8 +75,8 @@ L = dict(
              work=TF + fr("1,000 × 10 = {B}"), a="False; 10,000", multistep=True),
     ],
     exit=[
-        dict(wide=True, prompt="Find 312 × 23. Complete the column method.", svg=G(312, 23, n=5), work="", a="936; 6,240; 7,176"),
-        dict(wide=True, prompt="43 × 6 = 258. Find 43 × 60.", work=fr("43 × 60 = {B}"), a="2,580"),
+        dict(prompt="Find 312 × 23. Complete the column method.", svg=G(312, 23, n=5), work="", a="936; 6,240; 7,176"),
+        dict(prompt="43 × 6 = 258. Find 43 × 60.", work=fr("43 × 60 = {B}"), a="2,580"),
     ],
 )
 L["student_intro"] = "In this lesson we will multiply up to a 4-digit number by a 2-digit number. We do the ones row, the tens row, then add."
@@ -183,3 +183,84 @@ attach(L, {
           "Writing 258. Note it.", reveals="× 60 is × 6 then × 10."),
     ],
 })
+
+# ---- 26 Nov additions: Visual / concrete support card on every problem + warm-up notes (qw6 part 3) ----
+from lessons import _gd
+
+
+def _S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _lm(a, b):
+    o, t = b % 10, b // 10
+    r1, r2 = a * o, a * t * 10
+    return _S([f"Split {b} into {t} tens and {o} ones (place value counters: {t} tens, {o} ones).", f"Ones part: {o} groups of {a:,} = {r1:,}.",
+               f"Tens part: {t} tens groups of {a:,} = {a * t:,} tens = {r2:,}.", f"Put the 2 parts together: {r1 + r2:,}."],
+              [f"Draw an area model: {a:,} along the top, {t * 10} and {o} down the side.", f"Write {r1:,} and {r2:,} in the 2 parts. Add them."],
+              f"“{b} is {t * 10} and {o}, so we multiply by each part, then add.”",
+              [COL_T("×", str(a), str(b)), COL_T("×", str(a), str(o)), COL_T("×", str(a), str(t * 10))])
+
+
+SUP = {
+    "prereq": [
+        _S(["Build 147 with place value counters, 6 times.", "Join the ones: 42 = 4 tens 2 ones. Join the tens: 24 + 4 = 28 tens. Hundreds: 6 + 2 = 8."],
+           ["Draw an area model: 100, 40, 7 by 6: 600 + 240 + 42 = 882."], "“Multiply each part, then exchange.”",
+           [COL_T("×", "147", "6"), {"k": "barmodel", "mode": "equal", "groups": 6, "each": 147, "total": "?", "answer": 882}]),
+        _S(["Make 12 × 6 = 72 with counters.", "Now each counter is a ten: 72 tens = 720."], ["Place value chart: 72 moves 1 column to the left."], "“6 tens is 10 times 6, so the answer is 10 times bigger.”",
+           [PV_T(720, ["H", "T", "O"]), {"k": "array", "rows": 6, "cols": 12, "showTotal": True}]),
+        _S(["Build 7,242 and 36,210 on a place value chart.", "Join each column from the ones."], ["Write ones under ones. Add each column."], "“Same column, same value.”",
+           [COL_T("+", "7242", "36210")]),
+    ],
+    "ido": [_lm(1207, 36),
+            _S(["Round: 4,267 is about 4,000; 34 is about 30. 4 × 3 = 12, so 120,000.", "Then split 34 into 30 and 4: 17,068 + 128,010 = 145,078."],
+               ["Draw an area model 4,267 by 30 and 4.", "Check: 145,078 is close to 120,000."], "“Estimate first: is the answer sensible?”",
+               [COL_T("×", "4267", "34"), COL_T("×", "4267", "4"), COL_T("×", "4267", "30")])],
+    "wedo": [_lm(356, 47), _lm(1235, 53),
+             _S(["Make 4 groups of 7 ones counters: 28. The ones digit is 8.", "The other digits only make tens, hundreds and thousands."], ["Ring only the ones column: 7 × 4."],
+                "“Only the ones digits make the ones.”", [MC_T(4), COL_T("×", "3257", "4")])],
+    "youdo": [_lm(4036, 24), _lm(2413, 23), _lm(4958, 26),
+              _S(["Round 2,031 to 2,000 and 29 to 30.", "2 thousands × 3 tens = 6 ten thousands = 60,000."], ["Mark 2,031 near 2,000 and 29 near 30 on number lines."],
+                 "“Round, then multiply the round numbers.”", [{"k": "numberline", "from": 0, "to": 100000, "step": 10000, "labels": "all", "marks": [60000, 58899]}]),
+              _S(["Estimate both: 1,000 × 40 = 40,000 and 2,000 × 30 = 60,000.", "Work out both: 46,139 and 58,899."], ["Mark both on a number line 0 to 100,000."],
+                 "“Estimate both first.”", [COL_T("×", "1247", "37"), COL_T("×", "2031", "29")]),
+              _S(["Find all the spaces: 230 × 17 = 3,910.", "Take away 1,250 parked cars: 2,660."], ["Draw a bar: 3,910 = 1,250 + ?."], "“All spaces, then take away the full ones.”",
+                 [COL_T("×", "230", "17"), {"k": "barmodel", "mode": "partwhole", "whole": 3910, "parts": [1250, "?"], "answer": 2660}]),
+              _S(["Build a small 25 by 25 grid (or count rows of 25): 625 tiles.", "625 × 18: 625 × 10 = 6,250 and 625 × 8 = 5,000. Total QR 11,250."],
+                 ["Draw an area model 625 by 10 and 8."], "“How many tiles, then the cost of all.”",
+                 [COL_T("×", "625", "18"), COL_T("×", "625", "8"), COL_T("×", "625", "10")]),
+              _S(["Try the smallest numbers: 1,000 × 10.", "Put 1,000 on a place value chart; × 10 moves it 1 column: 10,000 (5 digits)."], ["Write the digits in boxes: 1 0 0 0 0."],
+                 "“One example that does not work makes it false.”", [PV_T(10000)])],
+    "exit": [_lm(312, 23),
+             _S(["Make 43 × 6 = 258 with counters.", "Each counter is now a ten: 258 tens = 2,580."], ["Place value chart: 258 moves 1 column left."], "“60 is 6 tens.”",
+                 [PV_T(2580, ["Th", "H", "T", "O"])])],
+}
+for _k, _lst in SUP.items():
+    assert len(_lst) == len(L[_k]), (_k, len(_lst), len(L[_k]))
+    for _p, _s in zip(L[_k], _lst):
+        _p["guide"] = _p["guide"] + _gd(support=_s)
+L["exit"][0]["guide"] = _gd(tools=[COL_T("×", "312", "23")]) + L["exit"][0]["guide"]
+L["exit"][1]["guide"] = _gd(tools=[PV_T(2580, ["Th", "H", "T", "O"])]) + L["exit"][1]["guide"]
+
+L["warm4_guides"] = [
+    _gd(intro="We multiply 9 by 7.", steps=["10 × 7 = 70.", "Take 1 seven: 63."], point="9 sevens is 1 seven less than 10 sevens.", ell="Frame: “9 times 7 is ___.”",
+        tier2="Read down the 7 column of the chart.", watch="Writing 72. Response: “70 take away 7.”", tools=[{"k": "multchart", "col": 7, "hit": [9, 7]}],
+        support=_S(["Build 10 rows of 7 cubes: 70. Take away 1 row: 63."], ["Draw a 9 by 7 array."], "“10 sevens take away 1 seven.”", [{"k": "array", "rows": 9, "cols": 7, "showTotal": True}])),
+    _gd(intro="We find the value of a digit.", steps=["Find the 6.", "Its column: ten thousands.", "Write 60,000."], point="A digit's value is the digit times its column.",
+        ell="Frame: “The 6 is worth ___.”", tier2="Use a place value chart.", watch="Writing 6,000. Response: “Count the columns from the ones.”", tools=[PV_T(365021)],
+        support=_S(["Put 365,021 on a place value chart.", "Keep only the 6 counters in TTh: 60,000."], ["Write the column names over the digits."], "“The column tells the value.”", [PV_T(365021), PV_T(60000)])),
+    _gd(intro="We find the perimeter.", steps=["12 + 5 + 12 + 5.", "34 cm."], point="Perimeter is the distance all the way around: add every side.", ell="Frame: “The perimeter is ___ cm.”",
+        tier2="Trace the 4 sides.", watch="Writing 17 or 60. Response: “All the way around.”", tools=[{"k": "grid", "cols": 14, "rows": 7}],
+        support=_S(["Make the rectangle with straws: 2 of 12 cm, 2 of 5 cm.", "Lay them end to end: 34 cm."], ["Draw it on squared paper. Write each side."], "“All 4 sides.”",
+                   [{"k": "grid", "cols": 14, "rows": 7}])),
+    _gd(intro="We add 4-digit numbers.", steps=["Ones 2 + 9 = 11: exchange.", "Tens 6 + 1 + 1 = 8. Hundreds 5 + 8 = 13: exchange.", "Thousands 4 + 3 + 1 = 8: 8,381."],
+        point="10 in a column makes 1 in the next column.", ell="Frame: “4,562 add 3,819 is ___.”", tier2="Use the column method.", watch="Writing 7,381. Response: “Where did the exchanged thousand go?”",
+        tools=[COL_T("+", "4562", "3819")],
+        support=_S(["Build both numbers with base-10. Join each column; swap 10 for 1."], ["Write ones under ones; write each exchange small."], "“10 ones make 1 ten.”",
+                   [COL_T("+", "4562", "3819"), PV_T(4562, ["Th", "H", "T", "O"])])),
+]
+
+# the renderer shows a warm-up box note from L["warm4"][i]["guide"]
+for w, g in zip(L["warm4"], L["warm4_guides"]): w["guide"] = g

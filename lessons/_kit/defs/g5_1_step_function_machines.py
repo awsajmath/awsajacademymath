@@ -395,3 +395,6 @@ L["warm4_guides"] = [
                    ["Draw 4 circles. Share 600, then 70, then 2 with exchanges.", "Each circle: 168."], "“We share equally, one place at a time.”",
                    [{"k": "pvchart", "cols": ["H", "T", "O"], "digits": 672}, {"k": "column", "op": "÷", "a": 672, "b": 4, "layout": "short"}])),
 ]
+
+# the renderer reads each warm-up box guide from L["warm4"][i]["guide"]
+for w, g in zip(L["warm4"], L["warm4_guides"]): w["guide"] = g

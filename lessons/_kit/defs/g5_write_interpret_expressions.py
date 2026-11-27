@@ -34,7 +34,7 @@ L = dict(
     prereq=[
         dict(q=f'<p class="big">(5 + 7) × 2 = {SBOX}</p>', a="24", slide="(5 + 7) × 2 = ___"),
         dict(calc=True, q=f'<p class="big">double 9 = {SBOX}</p>', a="18", slide="double 9 = ___"),
-        dict(q=f'Which is “the sum of 4 and 5”?{choices(["4 × 5", "4 + 5", "5 − 4"])}', a="4 + 5", slide="Which is “the sum of 4 and 5”?"),
+        dict(q=f'Circle “the sum of 4 and 5”.{choices(["4 × 5", "4 + 5", "5 − 4"])}', a="4 + 5", slide="Circle “the sum of 4 and 5”: 4 × 5, 4 + 5 or 5 − 4."),
     ],
     intro=dict(
         vocab=[("expression", "numbers and signs, no =, like 2 × (8 + 7)"), ("sum / product", "sum = add, product = multiply"),
@@ -58,7 +58,7 @@ L = dict(
         dict(prompt="Write an expression: add 6 and 9, then divide by 3.", svg=chunks_v("add 6 and 9", "divide by 3"),
              work=EXPR, a="(6 + 9) ÷ 3",
              notes="First step in ( ): (6 + 9). Then ÷ 3 outside. For ÷ the order matters: (6 + 9) ÷ 3, not 3 ÷ (6 + 9). Say: 'First add 6 and 9, then divide by 3. I write (6 + 9) ÷ 3.'"),
-        dict(prompt="Which words match 5 × (12 − 4)?", svg=expr("5 × (12 − 4)", fs=44),
+        dict(prompt="Circle the words that match 5 × (12 − 4).", svg=expr("5 × (12 − 4)", fs=44),
              work=choices(["A: multiply 5 by 12, then subtract 4", "B: subtract 4 from 12, then multiply by 5"]), a="B: subtract 4 from 12, then multiply by 5",
              notes="ASK: 'What is in the parentheses? That happens first.' (12 − 4.) 'What is outside?' (× 5.) So: subtract 4 from 12, then multiply by 5. The first choice would be 5 × 12 − 4."),
         dict(prompt="Compare (562 + 438) ÷ 2 with 562 + 438. Do not work it out.", svg=expr("(562 + 438) ÷ 2", fs=44),
@@ -68,23 +68,23 @@ L = dict(
     youdo=[
         dict(stars=1, prompt="Write an expression: add 4 and 5, then multiply by 3.", svg=chunks_v("add 4 and 5", "multiply by 3"), work=EXPR, a="3 × (4 + 5)"),
         dict(stars=1, prompt="Write an expression: subtract 2 from 9, then multiply by 6.", svg=chunks_v("subtract 2 from 9", "multiply by 6"), work=EXPR, a="6 × (9 − 2)"),
-        dict(stars=1, prompt="Which expression is “the sum of 20 and 30, then double it”?", svg=chunks_v("add 20 and 30", "double it"),
+        dict(stars=1, prompt="Circle the expression for “the sum of 20 and 30, then double it”.", svg=chunks_v("add 20 and 30", "double it"),
              work=choices(["A: 2 × 20 + 30", "B: 2 × (20 + 30)", "C: 20 + 30 + 2"]), a="B: 2 × (20 + 30)"),
         dict(stars=2, prompt="Write it in words.", svg=expr("(15 − 6) × 2", fs=44),
              work=f'<p class="frame">Subtract {SBOX} from {SBOX},</p><p class="frame">then multiply by {SBOX}.</p>', a="Subtract 6 from 15, then multiply by 2."),
         dict(stars=2, prompt="Do not work it out. Complete the sentence.", svg=bar_stack("2,345 + 678", 4),
              work=f'<p class="frame">4 × (2,345 + 678) is {SBOX} times as large as 2,345 + 678.</p>', a="4"),
-        dict(stars=2, prompt="Which is larger? Do not work it out.",
+        dict(stars=2, prompt="Circle the larger one. Do not work it out.",
              svg=vstack(expr("7 × (48 + 25)", fs=40), expr("5 × (48 + 25)", fs=40), gap=12),
              work=choices(["A: 7 × (48 + 25)", "B: 5 × (48 + 25)"]), a="A: 7 × (48 + 25): 7 of them is more than 5 of them."),
         dict(stars=3, prompt="Sam has 12 stickers. Sam gets 8 more. Then Sam shares them equally among 4 friends. Write one expression.",
              work=EXPR + f'<p class="frame">Each friend gets {SBOX}.</p>', a="(12 + 8) ÷ 4 = 5"),
-        dict(stars=3, prompt="Tiny says (1,250 + 375) + 3 is 3 times as large as 1,250 + 375. Is Tiny correct? Fix the expression.",
+        dict(stars=3, prompt="Tiny says (1,250 + 375) + 3 is 3 times as large as 1,250 + 375. Is Tiny correct? Circle Yes or No. Fix the expression.",
              work=choices(["Yes", "No"]) + EXPR, a="No. + 3 only adds 3. 3 × (1,250 + 375) is 3 times as large."),
     ],
     exit=[
-        dict(wide=True, prompt="Write an expression: add 9 and 6, then multiply by 5.", svg=chunks_v("add 9 and 6", "multiply by 5"), work=EXPR, a="5 × (9 + 6)"),
-        dict(wide=True, prompt="Do not work it out. How does 2 × (3,456 + 128) compare with 3,456 + 128?", svg=expr("2 × (3,456 + 128)", fs=40),
+        dict(prompt="Write an expression: add 9 and 6, then multiply by 5.", svg=chunks_v("add 9 and 6", "multiply by 5"), work=EXPR, a="5 × (9 + 6)"),
+        dict(prompt="Do not work it out. How does 2 × (3,456 + 128) compare with 3,456 + 128?", svg=expr("2 × (3,456 + 128)", fs=40),
              work=f'<p class="frame">It is {SBOX} times as large.</p>', a="2 times as large (twice as large)"),
     ],
 )
@@ -227,11 +227,11 @@ L["warm4"] = [
     dict(q='<p class="big">81 ÷ 9 =</p>', a="9", slide="81 ÷ 9 = ___", strand="Divide", when="fluency", calc=True),
     dict(q=f'Circle the prime number.{choices([21, 23, 27])}', a="23", slide="Circle the prime number: 21, 23, 27.",
          strand="Prime numbers", when="last week", calc=False),
-    dict(q='<p class="big">2.5 × 10 =</p>', a="25", slide="2.5 × 10 = ___", strand="Decimals", when="last month", calc=True),
+    dict(q=f'Round to the nearest 100.<p class="big">4,850 → {BOX}</p>', a="4,900", slide="Round 4,850 to the nearest 100.", strand="Rounding", when="last month", calc=False),
     dict(q='<p class="big">7,003 − 2,648 =</p>', a="4,355", slide="7,003 − 2,648 = ___", strand="Subtract", when="last term", calc=True),
 ]
 L["student_intro"] = "In this lesson we will write expressions from words. We will say what an expression means in words."
-warm_guide(L, ["divide", "prime numbers", "decimals", "subtract"])
+warm_guide(L, ["divide", "prime numbers", "rounding", "subtract"])
 _w = "In this problem we write an expression from words."
 intros(L,
     learn="In this part we learn the words expression, sum, product and times as large.",
@@ -244,3 +244,86 @@ intros(L,
            "In this problem we write one expression for a story.", "In this problem we check what Tiny says."],
     exit=[_w, "In this problem we compare without working it out."])
 fit_boxes(L)
+
+
+# ---- 26 Nov additions: tools on every problem, Visual / concrete support card on every problem, warm-up notes (qw6 part 3) ----
+def _S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def EQ(g, e, tot=True):
+    return {"k": "barmodel", "mode": "equal", "groups": g, "each": e, "total": "?", **({"answer": g * e} if tot else {})}
+
+
+def PW(parts):
+    return {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": list(parts), "answer": sum(parts)}
+
+
+def _two(a, op, b, op2, n):
+    first = a + b if op == "+" else a - b
+    inner = f"{a} {op} {b}" if op == "+" else f"{a} − {b}"
+    tot = first * n if op2 == "×" else first // n
+    expr_ = f"{n} × ({inner})" if op2 == "×" else f"({inner}) ÷ {n}"
+    t1 = PW([a, b]) if op == "+" else {"k": "barmodel", "mode": "partwhole", "whole": a, "parts": [b, "?"], "answer": first}
+    t2 = EQ(n, first) if op2 == "×" else {"k": "barmodel", "mode": "share", "total": first, "groups": n, "each": "?", "answer": tot}
+    con = [f"Build the first step with cubes: {inner} makes a tower of {first}.",
+           (f"Then multiply by {n}: build {n} towers the same." if op2 == "×" else f"Then divide by {n}: share the tower into {n} equal parts."),
+           f"The cup or ring round the first tower is the ( ): {expr_}."]
+    vis = [f"Draw one bar for {inner}.", (f"Draw {n} of the same bar under it." if op2 == "×" else f"Cut the bar into {n} equal parts."), f"Write {expr_}."]
+    return _S(con, vis, "“The first step goes in ( ). Then the second step goes outside.”", [t1, t2]), [t1, t2]
+
+
+def _large(n, inner, half=False):
+    t = EQ(n, 1, tot=False) if not half else {"k": "barmodel", "mode": "share", "total": 1, "groups": 2, "each": "?"}
+    return _S([f"Make one tower of cubes for {inner} (any size: we do not count it).",
+               (f"Make {n} towers the same. Line them up: {n} times as large." if not half else "Split the tower into 2 equal parts: one part is half as large.")],
+              [f"Draw one bar for {inner}.", (f"Draw {n} of the same bar: {n} times as large." if not half else "Cut the bar in half.")],
+              "“We do not need to work it out. Count how many of the same bar.”", [t]), [t]
+
+
+SUP, TOOLS = {}, {}
+c, t = _two(8, "+", 7, "×", 2); ido0 = (c, t)
+c2, t2 = _large(3, "18,932 + 921")
+SUP["ido"] = [ido0[0], c2]; TOOLS["ido"] = [ido0[1], t2]
+w = [_two(10, "−", 3, "×", 4), _two(6, "+", 9, "÷", 3), _two(12, "−", 4, "×", 5), _large(2, "562 + 438", half=True)]
+SUP["wedo"] = [x[0] for x in w]; TOOLS["wedo"] = [x[1] for x in w]
+y = [_two(4, "+", 5, "×", 3), _two(9, "−", 2, "×", 6), _two(20, "+", 30, "×", 2), _two(15, "−", 6, "×", 2), _large(4, "2,345 + 678"),
+     (_S(["Make 1 tower for 48 + 25. Make 7 towers and 5 towers the same.", "7 towers are more than 5 towers."], ["Draw 7 bars and 5 bars of the same length."],
+         "“Same inside. Compare how many.”", [EQ(7, 73), EQ(5, 73)]), [EQ(7, 73), EQ(5, 73)]),
+     _two(12, "+", 8, "÷", 4),
+     (_S(["Make a tower for 1,250 + 375. Add 3 cubes: just a little taller.", "Make 3 towers the same: 3 times as large."], ["Draw the bar and a tiny bit more; then 3 bars."],
+         "“+ 3 adds 3. × 3 makes 3 of them.”", [EQ(3, 1625)]), [EQ(3, 1625)])]
+SUP["youdo"] = [x[0] for x in y]; TOOLS["youdo"] = [x[1] for x in y]
+e = [_two(9, "+", 6, "×", 5), _large(2, "3,456 + 128")]
+SUP["exit"] = [x[0] for x in e]; TOOLS["exit"] = [x[1] for x in e]
+SUP["prereq"] = [_S(["Build 5 + 7 as one tower: 12. Make 2 towers the same: 24."], ["Draw a bar of 5 and 7. Draw it twice."], "“Parentheses first.”", [PW([5, 7]), EQ(2, 12)]),
+                 _S(["Put 9 counters in each hand: 18."], ["Draw 2 bars of 9."], "“Double is 2 of them.”", [EQ(2, 9)]),
+                 _S(["Join 4 cubes and 5 cubes: a sum is an add."], ["Draw a bar of 4 and 5 joined."], "“Sum means add.”", [PW([4, 5])])]
+TOOLS["prereq"] = [[PW([5, 7]), EQ(2, 12)], [EQ(2, 9), {"k": "multchart", "col": 2, "hit": [9, 2]}], [PW([4, 5])]]
+for _k in SUP:
+    assert len(SUP[_k]) == len(L[_k]) == len(TOOLS[_k]), _k
+    for _p, _s, _t in zip(L[_k], SUP[_k], TOOLS[_k]):
+        _p["guide"] = _gd(tools=_t) + _p["guide"] + _gd(support=_s)
+
+L["warm4_guides"] = [
+    _gd(intro="We divide 81 by 9.", steps=["Think: 9 times what is 81?", "9 × 9 = 81.", "Write 9."], point="Division undoes multiplication.", ell="Frame: “81 divided by 9 is ___.”",
+        tier2="Read down the 9 column of the chart.", watch="Writing 8. Response: “Check: 9 × 8 = 72.”", tools=[{"k": "multchart", "col": 9, "hit": [9, 9]}],
+        support=_S(["Make groups of 9 from 81 cubes: 9 groups."], ["Draw a 9 by 9 array."], "“How many 9s make 81?”", [{"k": "array", "rows": 9, "cols": 9, "showTotal": True}])),
+    _gd(intro="We find a prime number.", steps=["21 = 3 × 7.", "27 = 3 × 9.", "23 has only 1 × 23: circle 23."], point="A prime has exactly 2 factors: 1 and itself.",
+        ell="Frame: “23 is prime because ___.”", tier2="Try rectangles with counters.", watch="Circling 21 (odd). Response: “Is 21 in the 3 times table?”",
+        tools=[{"k": "array", "rows": 3, "cols": 7, "showTotal": True}, {"k": "array", "rows": 1, "cols": 23, "showTotal": True}],
+        support=_S(["Make rectangles with 21, 23 and 27 counters. Only 23 makes just 1 row."], ["Draw the rectangles."], "“1 rectangle only: prime.”", [{"k": "array", "rows": 1, "cols": 23}])),
+    _gd(intro="We round to the nearest 100.", steps=["4,850 is between 4,800 and 4,900.", "It is exactly halfway: round up.", "4,900."], point="A number exactly halfway rounds up.",
+        ell="Frame: “4,850 rounds to ___.”", tier2="Use the number line.", watch="Writing 4,800. Response: “Halfway rounds up.”",
+        tools=[{"k": "numberline", "from": 4800, "to": 4900, "step": 10, "labels": "all", "marks": [4850]}],
+        support=_S(["Build 4,850 with base-10: 48 hundreds and 5 tens."], ["Draw the line 4,800 to 4,900. Mark 4,850 in the middle."], "“Halfway rounds up.”",
+                   [{"k": "numberline", "from": 4800, "to": 4900, "step": 10, "labels": "all", "marks": [4850]}])),
+    _gd(intro="We subtract 4-digit numbers.", steps=["Ones 3 − 8: exchange through the zeros: 13 − 8 = 5.", "Tens 9 − 4 = 5. Hundreds 9 − 6 = 3.", "Thousands 6 − 2 = 4: 4,355."],
+        point="7,003 has no tens or hundreds, so we exchange 1 thousand down the columns.", ell="Frame: “7,003 take away 2,648 is ___.”", tier2="Use the column method in steps.",
+        watch="Writing 5,645 (smaller from larger). Response: “Top minus bottom. Exchange.”", tools=[{"k": "column", "op": "-", "a": "7003", "b": "2648"}],
+        support=_S(["Build 7,003 with base-10. Exchange 1 thousand into hundreds, tens and ones. Take away 2,648."], ["Draw a bar: 7,003 = 2,648 + ?."], "“Exchange when the top is too small.”",
+                   [{"k": "column", "op": "-", "a": "7003", "b": "2648"}])),
+]
+for w_, g_ in zip(L["warm4"], L["warm4_guides"]): w_["guide"] = g_

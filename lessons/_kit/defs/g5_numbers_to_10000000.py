@@ -28,9 +28,9 @@ L = dict(
     ccss="5.NBT.A.1, 4.NBT.A.2",
     wrm="WRM Year 6 · Autumn Block 1 · Step 2",
     prereq=[
-        Q("What is the value of the 4 in 415,208?", "400,000", "The value of the 4 in 415,208 is ___.", None, bx("400,000")),
+        Q("Write the value of the 4 in 415,208.", "400,000", "The value of the 4 in 415,208 is ___.", None, bx("400,000")),
         Q("Name the place left of the hundred thousands. Circle.", "millions", "Which place is left of the hundred thousands?", None, None),
-        Q("What does the 0 in 302,530 hold? Circle.", "the ten thousands", "Which place does the first 0 in 302,530 hold?", None, None),
+        Q("Circle the place of the first 0 in 302,530.", "the ten thousands", "Which place does the first 0 in 302,530 hold?", None, None),
     ],
     intro=dict(
         vocab=[("million", "1,000 thousands: 1,000,000"), ("group", "3 places: millions, thousands, ones"),
@@ -40,21 +40,21 @@ L = dict(
         stem="There are ___ millions, ___ thousands and ___ ones. The number is ___.",
     ),
     ido=[
-        dict(wide=True, prompt="What number is shown?", svg=pvc(2080201, C7, group=True), work=fr(bx("2,080,201")), a="2,080,201",
+        dict(wide=True, prompt="Write the number shown.", svg=pvc(2080201, C7, group=True), work=fr(bx("2,080,201")), a="2,080,201",
              notes="Millions: 2. Thousands group: 0 hundreds, 8 tens, 0 ones = 080 thousand. Ones group: 201. Every empty place needs a 0."),
         dict(prompt="Ron reads 367842 on a meter. He writes 3,678,42. Put the commas in the right places.", svg=pvc(367842, ["HTh", "TTh", "Th", "H", "T", "O"], mode="digits"),
              work=fr(bx("367,842")), a="367,842", notes="Group in 3s from the right: 842 is the ones group, 367 the thousands group. So 367,842."),
     ],
     wedo=[
-        dict(prompt="What is the value of the 4 in 1,432,310?", svg=pvc(1432310, C7, group=True, mode="digits"), work=fr(bx("400,000")), a="400,000"),
-        dict(prompt="Complete.", svg=pwl("4,260,800", ["4,000,000", None, "60,000", "800"]), work=fr("4,260,800 = 4,000,000 + {B} + 60,000 + 800"),
+        dict(prompt="Write the value of the 4 in 1,432,310.", svg=pvc(1432310, C7, group=True, mode="digits"), work=fr(bx("400,000")), a="400,000"),
+        dict(prompt="Complete.", svg=pwl("4,260,800", ["4,000,000", None, "60,000", "800"]), work=fr("The missing part is {B}."),
              a="200,000"),
         dict(prompt="Write the number with commas.", work=fr("4104053 = {B}"), a="4,104,053"),
-        dict(prompt="True or False? There are 52 hundred thousands in 5,200,000.", work=TF, a="True: 50 hundred thousands make 5 million, and 2 more make 52."),
+        dict(prompt="There are 52 hundred thousands in 5,200,000. Circle True or False.", work=TF, a="True: 50 hundred thousands make 5 million, and 2 more make 52."),
     ],
     youdo=[
-        dict(stars=1, prompt="What number is shown?", svg=pvc(3125406, C7, group=True), work=fr(bx("3,125,406")), a="3,125,406"),
-        dict(stars=1, prompt="What is the value of the 6 in 6,051,327?", work=mc(["6", "6,000", "600,000", "6,000,000"]), a="d) 6,000,000"),
+        dict(stars=1, prompt="Write the number shown.", svg=pvc(3125406, C7, group=True), work=fr(bx("3,125,406")), a="3,125,406"),
+        dict(stars=1, prompt="Circle the value of the 6 in 6,051,327.", work=mc(["6", "6,000", "600,000", "6,000,000"]), a="d) 6,000,000"),
         dict(stars=1, prompt="Write the number with commas.", work=fr("1360325 = {B}"), a="1,360,325"),
         dict(stars=2, prompt="Write 1,204,514 in the chart.", svg=pvc(None, C7, mode="write", group=True), work="", a="1 2 0 4 5 1 4"),
         dict(stars=2, prompt="Circle all the numbers with a 3 worth 30,000.", work=choices(["2,437,105", "5,031,284", "3,300,000", "8,130,562"]),
@@ -67,7 +67,7 @@ L = dict(
     exit=[
         dict(wide=True, prompt="Write the numeral: three million, twenty thousand, five hundred three.", svg=pvc(None, C7, mode="write", group=True), work="",
              a="3,020,503"),
-        dict(wide=True, prompt="What is the value of the 4 in 2,741,906?", work=fr(bx("40,000")), a="40,000"),
+        dict(wide=True, prompt="Write the value of the 4 in 2,741,906.", work=fr(bx("40,000")), a="40,000"),
     ],
 )
 L["prereq"][1]["q"] += choices(["millions", "ten thousands"])
@@ -170,3 +170,89 @@ attach(L, {
           "Writing 4,000. Note it.", reveals="Value of a digit in a 7-digit number."),
     ],
 })
+
+
+# ---- 26 Nov additions: Visual / concrete support card on every problem + warm-up notes (qw6 part 3) ----
+from lessons import _gd
+
+
+def _S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _read(n, cols=C7):
+    s = f"{n:,}"
+    return _S([f"Build {s} with place value counters on a grouped chart (millions | thousands | ones).", "Cover 2 groups with cards. Read 1 group at a time.",
+               "Put a 0 counter-card in every empty place."],
+              [f"Write the digits in the grouped chart boxes, one per box, from the ones.", f"Draw a comma between the groups: {s}."],
+              "“Read the millions, then the thousands, then the ones.”", [PVT(n, cols)])
+
+
+def _val(n, d, v, cols=C7):
+    return _S([f"Build {n:,} on a place value chart.", f"Take away every counter except the {d}s in its column.", f"What is left is {v}."],
+              [f"Write the column names over the digits of {n:,}.", f"Write the {d} and fill the places to its right with 0: {v}."],
+              "“The column tells the value of the digit.”", [PVT(n, cols), PVT(int(v.replace(',', '')), cols)])
+
+
+SUP = {
+    "prereq": [_val(415208, 4, "400,000", ["HTh", "TTh", "Th", "H", "T", "O"]),
+               _S(["Make 10 hundred thousand counters. Swap them for 1 million counter.", "The million goes in the next column on the left."],
+                  ["Draw the place strip: M, HTh, TTh, Th, H, T, O. Circle M."], "“10 of one place make 1 of the next place left.”", [PVT(1000000, C7)]),
+               _S(["Build 302,530 with counters: no counters in the ten thousands column.", "That empty column is the first 0."], ["Write the digits under the column names. Ring the first 0: TTh."],
+                  "“A 0 holds an empty place.”", [PVT(302530, ["HTh", "TTh", "Th", "H", "T", "O"])])],
+    "ido": [_read(2080201),
+            _S(["Write 367842 on digit cards in a place value chart.", "Count 3 cards from the ones: 842. Put a comma card. The rest is 367."], ["Ring groups of 3 from the right."],
+               "“Group in 3s from the right.”", [PVT(367842, ["HTh", "TTh", "Th", "H", "T", "O"])])],
+    "wedo": [_val(1432310, 4, "400,000"),
+             _S(["Build 4,260,800 with counters.", "Make a pile for each column with counters: 4 millions, 2 hundred thousands, 6 ten thousands, 8 hundreds.", "The missing pile is 2 hundred thousands: 200,000."],
+                ["Draw the part-whole model. Write each part under its column."], "“Each part is one place.”",
+                [{"k": "partwhole", "whole": 4260800, "parts": [4000000, 200000, 60000, 800]}, PVT(4260800, C7)]),
+             _S(["Put the digit cards 4 1 0 4 0 5 3 in a chart.", "From the ones: 053, comma, 104, comma, 4."], ["Ring groups of 3 from the right."], "“Group in 3s from the right.”", [PVT(4104053, C7)]),
+             _S(["Build 5,200,000. Swap each million for 10 hundred thousands: 50.", "Add the 2 hundred thousands: 52."], ["Cover the last 5 digits of 5,200,000: 52 is left."],
+                "“1 million is 10 hundred thousands.”", [PVT(5200000, C7)])],
+    "youdo": [_read(3125406), _val(6051327, 6, "6,000,000"),
+              _S(["Put the digit cards 1 3 6 0 3 2 5 in a chart.", "From the ones: 325, comma, 360, comma, 1."], ["Ring groups of 3 from the right."], "“Group in 3s from the right.”", [PVT(1360325, C7)]),
+              _read(1204514),
+              _S(["Build each number. Look only at the ten thousands column.", "A 3 there is 30,000: 2,437,105 and 5,031,284."], ["Write each number under column names. Ring the TTh digit."],
+                 "“30,000 is 3 in the ten thousands.”", [PVT(2437105, C7), PVT(5031284, C7)]),
+              _S(["Build 6,040,300 with counters.", "Pile each column: 6 millions, 4 ten thousands, 3 hundreds."], ["Draw the part-whole model: 6,000,000, 40,000, 300."], "“Each part is one place.”",
+                 [{"k": "partwhole", "whole": 6040300, "parts": [6000000, 40000, 300]}]),
+              _S(["Build 7,305,062 with counters.", "Make a card for each column with counters: 7,000,000, 300,000, 5,000, 60, 2."], ["Write each value under the chart. Skip the 0s."],
+                 "“5 digits that are not 0 make 5 parts.”", [PVT(7305062, C7), {"k": "partwhole", "whole": 7305062, "parts": [7000000, 300000, 5000, 60, 2]}]),
+              _S(["Build 5,020,000 with counters. The HTh and TTh columns are empty.", "Take the 0s away: the 2 slides to the wrong place: 52,000."], ["Write the digits under column names. Ring the 2 zeros."],
+                 "“A 0 holds an empty place.”", [PVT(5020000, C7)])],
+    "exit": [_read(3020503), _val(2741906, 4, "40,000")],
+}
+for _k, _lst in SUP.items():
+    assert len(_lst) == len(L[_k]), (_k, len(_lst), len(L[_k]))
+    for _p, _s in zip(L[_k], _lst):
+        _p["guide"] = _p["guide"] + _gd(support=_s)
+L["exit"][0]["guide"] = _gd(tools=[PVT(3020503, C7)]) + L["exit"][0]["guide"]
+L["exit"][1]["guide"] = _gd(tools=[PVT(2741906, C7)]) + L["exit"][1]["guide"]
+
+L["warm4_guides"] = [
+    _gd(intro="We multiply 245 by 3.", steps=["5 × 3 = 15: write 5, exchange 1 ten.", "4 × 3 = 12, + 1 = 13: write 3, exchange 1 hundred.", "2 × 3 = 6, + 1 = 7: 735."],
+        point="We multiply each place, then exchange 10 for 1 in the next place.", ell="Frame: “245 times 3 is ___.”", tier2="Use the column method.", watch="Writing 6,125. Response: “Exchange, do not write 2 digits.”",
+        tools=[{"k": "column", "op": "x", "a": "245", "b": "3"}],
+        support=_S(["Build 245 with base-10 three times.", "Join: 6 hundreds, 12 tens, 15 ones. Exchange: 735."], ["Draw 3 bars of 245."], "“3 groups of 245.”",
+                   [{"k": "barmodel", "mode": "equal", "groups": 3, "each": 245, "total": "?", "answer": 735}])),
+    _gd(intro="We find the area.", steps=["5 rows of 8 squares.", "5 × 8 = 40.", "40 square meters."], point="Area counts the squares inside: rows times squares in a row.",
+        ell="Frame: “The area is ___ square meters.”", tier2="Draw the squares on grid paper.", watch="Writing 26 (perimeter). Response: “Inside, not around.”",
+        tools=[{"k": "array", "rows": 5, "cols": 8, "showTotal": True}],
+        support=_S(["Cover a 8 by 5 rectangle with square tiles.", "Count rows of 8: 40."], ["Draw the grid inside the rectangle."], "“Area is the squares inside.”", [{"k": "array", "rows": 5, "cols": 8, "showTotal": True}])),
+    _gd(intro="We find an equivalent fraction.", steps=["Fold a strip in half.", "Fold it again: 2 of 4 parts.", "Circle 2/4."], point="2/4 covers the same length as 1/2.",
+        ell="Frame: “2 fourths is the same as 1 half.”", tier2="Use fraction strips.", watch="Circling 2/3. Response: “Lay the strips side by side.”",
+        tools=[{"k": "fractionlines", "dens": [2, 3, 4], "marks": ["1/2", "2/4", "2/3"]}],
+        support=_S(["Lay a 1/2 strip, then 2 of 1/4, then 2 of 1/3 under it.", "Only 2 fourths matches."], ["Draw 3 bars the same length. Shade 1/2, 2/4, 2/3."], "“Same length, same value.”",
+                   [{"k": "fractionlines", "dens": [2, 3, 4], "marks": ["1/2", "2/4", "2/3"]}])),
+    _gd(intro="We add money.", steps=["QR 4 + QR 2 = QR 6.", "75 dirhams + 50 dirhams = 125 dirhams = QR 1.25.", "QR 7.25."], point="100 dirhams make QR 1, so 125 dirhams is QR 1 and 25 dirhams.",
+        ell="Frame: “QR 4.75 add QR 2.50 is QR ___.”", tier2="Use money cards.", watch="Writing QR 6.125. Response: “100 dirhams make 1 riyal.”",
+        tools=[{"k": "coins", "bills": [1, 1, 1, 1, 1, 1], "coins": [0.5, 0.25, 0.5]}],
+        support=_S(["Show QR 4.75 and QR 2.50 with notes and coins.", "Swap 4 coins of 25 dirhams for QR 1. Count: QR 7.25."], ["Draw a bar: 4.75 and 2.50 make ?."],
+                   "“100 dirhams make 1 riyal.”", [{"k": "coins", "bills": [1, 1, 1, 1, 1, 1], "coins": [0.5, 0.25, 0.5]}, {"k": "column", "op": "+", "a": "4.75", "b": "2.50"}])),
+]
+
+# the renderer shows a warm-up box note from L["warm4"][i]["guide"]
+for w, g in zip(L["warm4"], L["warm4_guides"]): w["guide"] = g

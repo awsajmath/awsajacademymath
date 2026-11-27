@@ -274,3 +274,6 @@ L["warm4_guides"] = [
        support=_S(["Show both numbers with place value counters.", "Join each place, ones first.", "Exchange 10 for 1 in the next place."], ["Column method on squared paper."],
                   "“We exchange when a place has 10 or more.”", [{"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": 2476}, {"k": "column", "op": "+", "a": "2,476", "b": "3,859"}])),
 ]
+
+# the renderer reads each warm-up box guide from L["warm4"][i]["guide"]
+for w, g in zip(L["warm4"], L["warm4_guides"]): w["guide"] = g

@@ -20,7 +20,7 @@ WARM4 = [
     calc("48 ÷ 6 =", "8", "Division facts", "fluency"),
     calc("6 × 6 =", "36", "Square numbers", "last week"),
     calc("180 − 65 =", "115", "Angles on a line", "last month"),
-    calc("2.5 × 4 =", "10", "Multiply decimals", "last term"),
+    calc("1,205 × 4 =", "4,820", "Multiply", "last term"),
 ]
 
 L = dict(
@@ -86,7 +86,7 @@ L = dict(
     ],
     exit=[
         dict(wide=True, prompt="Each square represents 2 cm. A square has sides of 8 cm. Find the squares on each side.", work=fr("{B} squares"), a="4"),
-        dict(wide=True, prompt="B is A stretched taller. Is B a scale drawing of A? Circle Yes or No. Explain.",
+        dict(wide=True, prompt="Is B a scale drawing of A? Circle Yes or No. Explain.",
              svg=shapes3([(2, 2, (1, 1), "A"), (2, 4, (5, 1), "B")], 8, 6, cell=44, fs=32), work=fr(YN), a="No. Only the height changed."),
     ],
 )
@@ -100,7 +100,7 @@ L["guide"] = guide(
     dnm="read the key first: 1 square is a real length, not 1 cm. Squares = real length ÷ scale. Both sides change the same way.",
     model="A grid with a scale key and a strip: squares 1, 2, 3 ... under real cm 2, 4, 6 ...",
     avoid="Calling it “bigger” or “smaller” without the same shape; enlarging by a scale factor (next lesson); area scaling.",
-    strands=["division facts (fluency)", "square numbers (last week)", "angles on a line (last month)", "multiply decimals (last term)"],
+    strands=["division facts (fluency)", "square numbers (last week)", "angles on a line (last month)", "4-digit × 1-digit (last term)"],
     checks=["30 ÷ 5 = 6.", "Count the squares: 4.", "15 ÷ 2 = 7.5."],
     gate="if students do not read the key (“each square represents ___”), every drawing will be the wrong size. Read the key together before any drawing.",
     vocab=[("scale drawing", "the same shape: every length changes the same way"), ("scale", "1 square = a real length"), ("represents", "stands for")],
@@ -193,3 +193,109 @@ attach(L, {
           reveals="Knows a scale drawing keeps the shape."),
     ],
 })
+
+
+# ---------- 26 Nov additions (qw6): support card on every problem, warm-up guides with tools ----------
+from lessons import _gd
+
+
+def _sup(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return _gd(support=d)
+
+
+def _cards(kind, cards):
+    assert len(cards) == len(L[kind]), (kind, len(cards), len(L[kind]))
+    for p, c in zip(L[kind], cards):
+        p["guide"] = p.get("guide", "") + c
+
+
+def _tools(kind, i, tools):
+    """give a problem with no Tools row its pre-loaded tools (qw6)."""
+    import json as _j, html as _h
+    p = L[kind][i]
+    if 'class="gtools"' not in p.get("guide", "").split("<h4>")[0]:
+        p["guide"] = f'<div class="gtools" data-tools="{_h.escape(_j.dumps(tools))}"></div>' + p.get("guide", "")
+
+
+GR_ = lambda c, r: {"k": "grid", "cols": c, "rows": r}
+NLS = lambda step, n: {"k": "numberline", "from": 0, "to": step * n, "step": step, "labels": "all", "marks": [step * n]}
+_tools("prereq", 2, [{"k": "barmodel", "mode": "share", "total": 15, "groups": 2, "each": "?", "answer": 7.5}, {"k": "numberline", "from": 0, "to": 15, "step": 0.5, "labels": [0, 5, 7.5, 10, 15], "marks": [7.5]}])
+_tools("ido", 1, [GR_(21, 6)])
+_tools("wedo", 1, [GR_(12, 8)])
+_tools("wedo", 2, [{"k": "datatable", "cols": ["1 square", "squares"], "rows": ["", "", "", ""], "data": [["2 cm", "6"], ["3 cm", "?"], ["4 cm", "?"], ["12 cm", "?"]], "answers": ["4", "3", "1"]}])
+_tools("wedo", 3, [NLS(4, 5)])
+_tools("youdo", 0, [NLS(2, 5)])
+_tools("youdo", 2, [NLS(10, 6), GR_(8, 5)])
+_tools("youdo", 4, [GR_(23, 6)])
+_tools("youdo", 5, [{"k": "numberline", "from": 0, "to": 4, "step": 0.5, "labels": [0, 1, 2, 3, 4], "marks": [3]}])
+_tools("youdo", 6, [GR_(10, 7), {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [40, 25, 40, 25], "answer": 130}])
+_tools("youdo", 7, [GR_(8, 6), NLS(2, 6)])
+_tools("exit", 0, [NLS(2, 4), GR_(6, 6)])
+_tools("exit", 1, [GR_(8, 6)])
+
+
+def SQ(each, unit, real, sq, draw=None):
+    """support: squares <-> real length."""
+    return _sup([f"Use a strip of cubes: 1 cube stands for {each} {unit}.", f"Line up cubes until they make {real} {unit}: count in {each}s.",
+                 f"{sq} cube{'s' if sq != 1 else ''}, so {sq} square{'s' if sq != 1 else ''}."] + ([draw] if draw else []),
+                [f"Double number line: squares 0, 1, 2 ... {sq} on top; {unit} 0, {each}, {2 * each} ... {real} below."],
+                f"“Each square stands for {each} {unit}. How many {each}s make {real}?”", [NLS(each, sq), GR_(max(sq, 2) + 2, 5)])
+
+
+def SS(pairs, yes):
+    """support: is it a scale drawing? pairs = [(name, w, h)]"""
+    a = pairs[0]
+    return _sup(["Build each rectangle with square tiles: " + ", ".join(f"{n} {w} by {h}" for n, w, h in pairs) + ".",
+                 f"For a scale drawing, both sides of A ({a[1]} by {a[2]}) are multiplied by the same number.",
+                 "Check each: same × on the length and the width? " + ", ".join(yes) + "."],
+                ["Draw arrows from A's sides to each shape's sides and write the ×."], "“Same shape: every length changes the same way.”",
+                [GR_(max(w for _, w, _ in pairs) * 2 + 6, 6)])
+
+
+_cards("prereq", [
+    _sup(["Take 30 counters. Make groups of 5: 6 groups."], ["Number line 0 to 30 in jumps of 5."], "“How many 5s make 30?”", [{"k": "equalgroups", "groups": 6, "each": 5, "total": 30}]),
+    _sup(["Put a ruler along the long side of the shape.", "Touch each square and count: 4."], ["Number each square along the side."], "“Count the squares, not the lines.”", [GR_(6, 4)]),
+    _sup(["Share 15 counters into 2 groups: 7 each and 1 left.", "Cut the last one in half: 7.5 each."], ["Number line 0 to 15: half way is 7.5."], "“Half of 1 is 0.5.”",
+         [{"k": "barmodel", "mode": "share", "total": 15, "groups": 2, "each": "?", "answer": 7.5}]),
+])
+_cards("ido", [SQ(2, "cm", 12, 6, "Draw 6 squares on each side of the square."),
+               SS([("A", 3, 2), ("B", 6, 4), ("C", 6, 2)], ["B: × 2 and × 2, yes", "C: × 2 and × 1, no"]),
+               _sup(["Count the squares: 4 long, 3 wide.", "Each square is 5 m: 4 × 5 = 20 m, 3 × 5 = 15 m."], ["Write 5 m in each square along each side."],
+                    "“Each square stands for 5 m.”", [NLS(5, 4), NLS(5, 3)])])
+_cards("wedo", [SQ(3, "cm", 30, 10, "Width: 6 cm is 2 squares. Draw 10 by 2."),
+                SS([("A", 3, 1), ("B", 6, 2)], ["B turned is 6 by 2: × 2 and × 2, yes"]),
+                _sup(["Make a 12 cm strip of cubes.", "Group them in 2s: 6 squares. In 3s: 4. In 4s: 3. In 12s: 1."], ["Double number lines for each scale."],
+                     "“A bigger square means fewer squares.”", [NLS(2, 6), NLS(3, 4), NLS(4, 3)]),
+                SQ(4, "m", 20, 5)])
+_cards("youdo", [SQ(2, "cm", 10, 5), SQ(5, "cm", 15, 3), SQ(10, "m", 60, 6), SQ(4, "m", 20, 5, "Width: 8 m is 2 squares. Draw 5 by 2."),
+                 SS([("A", 2, 1), ("B", 4, 2), ("C", 6, 3), ("D", 4, 1), ("E", 1, 2)], ["B × 2, C × 3, E is A turned: yes", "D: × 2 and × 1, no"]),
+                 _sup(["1 square is 2 m. 3 m is 1 square and 1 more meter.", "1 m is half a square: 1 1/2 squares.", "We can draw half a square."],
+                      ["Number line 0 to 4 m with squares 0, 1, 2 under 0, 2, 4."], "“Half a square stands for 1 m.”",
+                      [{"k": "numberline", "from": 0, "to": 4, "step": 0.5, "labels": [0, 1, 2, 3, 4], "marks": [3]}]),
+                 _sup(["Real sides: 8 × 5 = 40 cm and 5 × 5 = 25 cm.", "Walk a string round: 40 + 25 + 40 + 25 = 130 cm."], ["Write the real length on each side of the drawing."],
+                      "“Find the real sides first, then add all 4.”", [{"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [40, 25, 40, 25], "answer": 130}]),
+                 _sup(["Count the squares: 6 long, 4 wide.", "Each square is 2 m: 12 m and 8 m."], ["Write 2 m in each square along the sides."], "“Each square stands for 2 m.”",
+                      [NLS(2, 6), NLS(2, 4)])])
+_cards("exit", [SQ(2, "cm", 8, 4), SS([("A", 2, 2), ("B", 2, 4)], ["B: × 1 and × 2, no"])])
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we use a division fact.", steps=["6 × ? = 48.", "6 × 8 = 48.", "48 ÷ 6 = 8."], point="Division undoes multiplication.",
+        ell="Frame: “48 divided by 6 is ___.”", tier2="Multiplication chart: column 6.", watch="Writing 7 or 9.", tools=[{"k": "multchart", "col": 6}],
+        support=dict(concrete=["Take 48 counters. Make rows of 6: 8 rows."], visual=["Array 8 by 6."], say="“How many 6s make 48?”", tools=[{"k": "array", "rows": 8, "cols": 6, "showTotal": True}])),
+    _gd(intro="In this box we find a square number.", steps=["6 × 6.", "36."], point="A square number makes a square array: 6 rows of 6.",
+        ell="Frame: “6 squared is ___.”", tier2="6 by 6 grid.", watch="Writing 12 (6 + 6).", tools=[{"k": "array", "rows": 6, "cols": 6, "showTotal": True}],
+        support=dict(concrete=["Make a 6 by 6 square with tiles.", "Count: 36."], visual=["6 by 6 grid."], say="“6 rows of 6 make a square.”", tools=[GR_(6, 6)])),
+    _gd(intro="In this box we subtract from 180.", steps=["180 − 65.", "180 − 60 = 120.", "120 − 5 = 115."], point="Angles on a straight line make 180°, so the other angle is 180 − 65.",
+        ell="Frame: “180 take away 65 is ___.”", tier2="Number line from 65 to 180.", watch="Writing 125.",
+        tools=[{"k": "numberline", "from": 60, "to": 180, "step": 5, "labels": [65, 100, 180], "marks": [65, 180], "jumps": [[65, 100, "35"], [100, 180, "80"]]}],
+        support=dict(concrete=["Make 180 with counters: 1 hundred, 8 tens.", "Exchange 1 ten for 10 ones. Take away 6 tens and 5 ones: 115."], visual=["Bar of 180: 65 and ?."],
+                     say="“Count on from 65: 35 to 100, 80 to 180.”", tools=[{"k": "barmodel", "mode": "partwhole", "whole": 180, "parts": [65, "?"], "answer": 115}])),
+    _gd(intro="In this box we multiply a 4-digit number by 4.", steps=["1,000 × 4 = 4,000.", "200 × 4 = 800. 5 × 4 = 20.", "4,000 + 800 + 20 = 4,820."],
+        point="We multiply each place value, then add.", ell="Frame: “1,205 times 4 is ___.”", tier2="Place value counters.", watch="Writing 4,802 (forgetting the 0 tens).",
+        tools=[{"k": "column", "op": "x", "a": "1,205", "b": 4}],
+        support=dict(concrete=["Make 1,205 with place value counters 4 times.", "Exchange 20 ones for 2 tens."], visual=["Area model: 1,000 | 200 | 5 by 4."],
+                     say="“4 groups of 1,205.”", tools=[{"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": "1,205"}, {"k": "column", "op": "x", "a": "1,205", "b": 4}])),
+]
+for w, g in zip(L["warm4"], L["warm4_guides"]): w["guide"] = g
