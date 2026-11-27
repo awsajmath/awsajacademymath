@@ -3246,14 +3246,25 @@
    "ccss": "K.CC.C.7, 1.NBT.B.3"
   },
   {
+   "id": "K_Compare_numbers_with_the_same_number_of_tens",
+   "grade": "K",
+   "title": "Compare numbers with the same number of tens",
+   "path": "lessons/k-compare-numbers-with-the-same-number-of-tens/",
+   "sheet": "lessons/k-compare-numbers-with-the-same-number-of-tens/sheet.pdf",
+   "extra": "lessons/k-compare-numbers-with-the-same-number-of-tens/extra.pdf",
+   "slides": 21,
+   "wrm": "WRM Year 1 · Summer Block 4 · Step 6",
+   "ccss": "1.NBT.B.2, 1.NBT.B.3"
+  },
+  {
    "id": "K_Compose_shapes",
    "grade": "K",
    "title": "Compose shapes from smaller shapes",
    "path": "lessons/k-compose-shapes-from-smaller-shapes/",
    "sheet": "lessons/k-compose-shapes-from-smaller-shapes/sheet.pdf",
    "extra": "lessons/k-compose-shapes-from-smaller-shapes/extra.pdf",
-   "slides": 21,
-   "wrm": "Custom CCSS lesson · #60",
+   "slides": 23,
+   "wrm": "Custom CCSS lesson · #4",
    "ccss": "K.G.B.6"
   },
   {
@@ -3334,6 +3345,17 @@
    "ccss": "K.CC.B.5"
   },
   {
+   "id": "K_Count_on_from_any_number",
+   "grade": "K",
+   "title": "Count on from any number",
+   "path": "lessons/k-count-on-from-any-number/",
+   "sheet": "lessons/k-count-on-from-any-number/sheet.pdf",
+   "extra": "lessons/k-count-on-from-any-number/extra.pdf",
+   "slides": 24,
+   "wrm": "WRM Year 1 · Autumn Block 1 · Step 6",
+   "ccss": "K.CC.A.2"
+  },
+  {
    "id": "K_Count_within_20",
    "grade": "K",
    "title": "Count within 20",
@@ -3400,6 +3422,17 @@
    "ccss": "K.OA.A.1, 1.OA.C.6"
   },
   {
+   "id": "K_Estimate_on_a_number_line_to_20",
+   "grade": "K",
+   "title": "Estimate on a number line to 20",
+   "path": "lessons/k-estimate-on-a-number-line-to-20/",
+   "sheet": "lessons/k-estimate-on-a-number-line-to-20/sheet.pdf",
+   "extra": "lessons/k-estimate-on-a-number-line-to-20/extra.pdf",
+   "slides": 23,
+   "wrm": "WRM Year 1 · Spring Block 1 · Step 10",
+   "ccss": "K.CC.A.3"
+  },
+  {
    "id": "K_Estimate_on_a_number_line_to_50",
    "grade": "K",
    "title": "Estimate on a number line to 50",
@@ -3437,7 +3470,7 @@
    "path": "lessons/k-find-a-half-of-a-quantity/",
    "sheet": "lessons/k-find-a-half-of-a-quantity/sheet.pdf",
    "extra": "lessons/k-find-a-half-of-a-quantity/extra.pdf",
-   "slides": 20,
+   "slides": 22,
    "wrm": "WRM Year 1 · Summer Block 2 · Step 4",
    "ccss": ""
   },
@@ -3448,7 +3481,7 @@
    "path": "lessons/k-find-a-half-of-an-object-or-a-shape/",
    "sheet": "lessons/k-find-a-half-of-an-object-or-a-shape/sheet.pdf",
    "extra": "lessons/k-find-a-half-of-an-object-or-a-shape/extra.pdf",
-   "slides": 21,
+   "slides": 23,
    "wrm": "WRM Year 1 · Summer Block 2 · Step 2",
    "ccss": "1.G.A.3"
   },
@@ -3464,15 +3497,37 @@
    "ccss": "K.OA.A.3"
   },
   {
+   "id": "K_Find_a_quarter_of_a_quantity",
+   "grade": "K",
+   "title": "Find a quarter of a quantity",
+   "path": "lessons/k-find-a-quarter-of-a-quantity/",
+   "sheet": "lessons/k-find-a-quarter-of-a-quantity/sheet.pdf",
+   "extra": "lessons/k-find-a-quarter-of-a-quantity/extra.pdf",
+   "slides": 23,
+   "wrm": "WRM Year 1 · Summer Block 2 · Step 8",
+   "ccss": "K.OA.A.3 (readiness), 1.G.A.3 (readiness)"
+  },
+  {
    "id": "K_Find_a_quarter_of_an_object_or_a_shape",
    "grade": "K",
    "title": "Find a quarter of an object or a shape",
    "path": "lessons/k-find-a-quarter-of-an-object-or-a-shape/",
    "sheet": "lessons/k-find-a-quarter-of-an-object-or-a-shape/sheet.pdf",
    "extra": "lessons/k-find-a-quarter-of-an-object-or-a-shape/extra.pdf",
-   "slides": 18,
+   "slides": 22,
    "wrm": "WRM Year 1 · Summer Block 2 · Step 6",
    "ccss": "1.G.A.3"
+  },
+  {
+   "id": "K_Find_and_make_number_bonds_to_20",
+   "grade": "K",
+   "title": "Find and make number bonds to 20",
+   "path": "lessons/k-find-and-make-number-bonds-to-20/",
+   "sheet": "lessons/k-find-and-make-number-bonds-to-20/sheet.pdf",
+   "extra": "lessons/k-find-and-make-number-bonds-to-20/extra.pdf",
+   "slides": 23,
+   "wrm": "WRM Year 1 · Spring Block 2 · Step 3",
+   "ccss": "K.OA.A.1, 1.OA.C.6"
   },
   {
    "id": "K_Full_and_empty",
@@ -3486,6 +3541,39 @@
    "ccss": "K.MD.A.1"
   },
   {
+   "id": "K_Groups_of_tens_and_ones",
+   "grade": "K",
+   "title": "Groups of tens and ones",
+   "path": "lessons/k-groups-of-tens-and-ones/",
+   "sheet": "lessons/k-groups-of-tens-and-ones/sheet.pdf",
+   "extra": "lessons/k-groups-of-tens-and-ones/extra.pdf",
+   "slides": 21,
+   "wrm": "WRM Year 1 · Spring Block 3 · Step 4",
+   "ccss": "K.NBT.A.1, 1.NBT.B.2"
+  },
+  {
+   "id": "K_Heavier_and_lighter",
+   "grade": "K",
+   "title": "Heavier and lighter",
+   "path": "lessons/k-heavier-and-lighter/",
+   "sheet": "lessons/k-heavier-and-lighter/sheet.pdf",
+   "extra": "lessons/k-heavier-and-lighter/extra.pdf",
+   "slides": 23,
+   "wrm": "WRM Year 1 · Spring Block 5 · Step 1",
+   "ccss": "K.MD.A.1, K.MD.A.2 (readiness)"
+  },
+  {
+   "id": "K_Hours_minutes_and_seconds",
+   "grade": "K",
+   "title": "Hours, minutes and seconds",
+   "path": "lessons/k-hours-minutes-and-seconds/",
+   "sheet": "lessons/k-hours-minutes-and-seconds/sheet.pdf",
+   "extra": "lessons/k-hours-minutes-and-seconds/extra.pdf",
+   "slides": 21,
+   "wrm": "WRM Year 1 · Summer Block 6 · Step 4",
+   "ccss": "1.MD.B.3"
+  },
+  {
    "id": "K_Introduce_parts_and_wholes",
    "grade": "K",
    "title": "Introduce parts and wholes",
@@ -3494,6 +3582,17 @@
    "slides": 16,
    "wrm": "WRM Year 1 · Autumn Block 2 · Step 1",
    "ccss": "K.OA.A.1"
+  },
+  {
+   "id": "K_Less_than_greater_than_equal_to",
+   "grade": "K",
+   "title": "Less than, greater than, equal to",
+   "path": "lessons/k-less-than-greater-than-equal-to/",
+   "sheet": "lessons/k-less-than-greater-than-equal-to/sheet.pdf",
+   "extra": "lessons/k-less-than-greater-than-equal-to/extra.pdf",
+   "slides": 21,
+   "wrm": "WRM Year 1 · Autumn Block 1 · Step 12",
+   "ccss": ""
   },
   {
    "id": "K_Make_arrays",
