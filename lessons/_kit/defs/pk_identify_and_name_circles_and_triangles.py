@@ -261,3 +261,33 @@ L["warm4_guides"] = [
           support=_S(["Hold a toy dog in one hand and a feather in the other.", "Which hand goes down?"], ["Point to the low side of the balance.", "Circle what is on it."],
                      "“The dog side is down. The dog is heavier.”", [{"k": "scale", "mode": "balance", "left": ["teddy"], "right": ["leaf"]}])),
 ]
+
+
+# ---- best tools (Tim, 27 Nov; handoff/team/BESTTOOLS.md): 2-3 ranked tools per problem, then the support card's
+# concrete and visual tools. Circles and triangles: shapes2d with sides and corners to tap (built), pattern-block
+# triangles to fit and turn, and geoboard (planned: stretch a band round 3 pegs, 3 sides and 3 corners).
+from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
+import defs._bestpkb as bt  # noqa: E402
+o = lambda s, i, j=0, **k: bt.own(L, s, i, j, **k)
+c = lambda s, i, j=0, **k: bt.card(L, s, i, j, **k)
+TRI = bt.GB([[[0, 0], [4, 0], [2, 3]]], show=["sides"])
+PBT = bt.PB(["triangle", "triangle"])
+CIR = bt.S3("cylinder", show=["faces2d"])
+_sb(L, {
+    "warm": [[o("warm", 0), bt.NT(1, 5, hide=[3])], [o("warm", 1), bt.JG(1, 0)],
+             [bt.CM(2, "duck", "line"), o("warm", 2, 0), o("warm", 2, 1)], [o("warm", 3), bt.BAL(["leaf"], ["leaf"])]],
+    "prereq": [[c("prereq", 0), bt.VE(["has points"], ["star", "star", "ball"])], [bt.CM(3, "counter", "line"), bt.DC(3, "line"), bt.CT(3)]],
+    "ido": [[o("ido", 0), CIR], [o("ido", 1), PBT, TRI]],
+    "wedo": [[o("wedo", 0), CIR], [bt.S2({"name": "triangle", "rotate": 180}, show=["sides", "vertices"]), PBT, TRI],
+             [o("wedo", 2), PBT], [o("wedo", 3), PBT, TRI]],
+    "youdo": [[o("youdo", 0), PBT, TRI], [o("youdo", 1), CIR], [o("youdo", 2), CIR], [o("youdo", 3), TRI, PBT]],
+    "exit": [[o("exit", 0), PBT, TRI]],
+})
+_sst(L, {
+    "warm": [(o("warm", 0), bt.NT(1, 5, hide=[3])), (o("warm", 1), o("warm", 1)), (bt.CT(2, color="yellow"), bt.CM(2, "duck", "line")), (o("warm", 3), o("warm", 3))],
+    "prereq": [(c("prereq", 0), bt.VE(["has points"], ["star", "star", "ball"])), (bt.CT(3), bt.DC(3, "line"))],
+    "ido": [(CIR, o("ido", 0)), (PBT, o("ido", 1))],
+    "wedo": [(CIR, o("wedo", 0)), (PBT, bt.S2({"name": "triangle", "rotate": 180}, show=["sides", "vertices"])), (PBT, o("wedo", 2)), (PBT, o("wedo", 3))],
+    "youdo": [(PBT, o("youdo", 0)), (CIR, o("youdo", 1)), (CIR, o("youdo", 2)), (TRI, o("youdo", 3))],
+    "exit": [(PBT, o("exit", 0))],
+})

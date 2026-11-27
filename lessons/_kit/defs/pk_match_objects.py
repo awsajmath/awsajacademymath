@@ -261,3 +261,32 @@ L["warm4_guides"] = [
           support=_S(["Stand a big and a small teddy side by side.", "Which one is taller and wider?"], ["Point to each teddy.", "Circle the bigger one."],
                      "“This teddy is big. That teddy is small.”", [{"k": "objects", "items": [{"kind": "teddy", "n": 1, "size": "small"}, {"kind": "teddy", "n": 1}]}])),
 ]
+
+
+# ---- best tools (Tim, 27 Nov; handoff/team/BESTTOOLS.md): 2-3 ranked tools per problem, then the support card's
+# concrete and visual tools. Match objects: picture counters of this problem (built: drag the same two together),
+# matchline (planned: draw a line from each thing to its match) and venn (planned: "the same" or "not the same").
+from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
+import defs._bestpkb as bt  # noqa: E402
+o = lambda s, i, j=0, **k: bt.own(L, s, i, j, **k)
+c = lambda s, i, j=0, **k: bt.card(L, s, i, j, **k)
+M1 = lambda kind: bt.ML(1, 1, kind)
+_sb(L, {
+    "warm": [[o("warm", 0), bt.VE(["red"], ["blue ball", "red ball", "yellow ball"])], [o("warm", 1, show=["sides", "vertices"]), bt.S3("cylinder", show=["faces2d"])],
+             [o("warm", 2), bt.FD(2, "dice"), bt.CM(2, "counter", "line")], [o("warm", 3), bt.OBS(("ball", 1, None, "small"), ("ball", 1))]],
+    "prereq": [[c("prereq", 0), bt.OB("teddy", 1, "brown")], [c("prereq", 1), M1("cube")]],
+    "ido": [[o("ido", 0), M1("cow")], [o("ido", 1), M1("frog")]],
+    "wedo": [[o("wedo", 0), M1("button")], [o("wedo", 1), M1("pencil")], [bt.ML(4, 4, "object"), o("wedo", 2)],
+             [o("wedo", 3), bt.VE(["red car"], ["red car", "red car", "blue car", "red car"])]],
+    "youdo": [[o("youdo", 0), M1("duck")], [bt.ML(3, 3, "object"), o("youdo", 1)], [o("youdo", 2), bt.VE(["red apple"], ["red apple", "green apple", "red ball"])],
+              [o("youdo", 3), bt.VE(["yellow star"], ["yellow star", "yellow star", "yellow star", "blue star"])]],
+    "exit": [[o("exit", 0), M1("pencil")]],
+})
+_sst(L, {
+    "warm": [(o("warm", 0), o("warm", 0)), (o("warm", 1), o("warm", 1, show=["sides", "vertices"])), (bt.CT(2), o("warm", 2)), (o("warm", 3), o("warm", 3))],
+    "prereq": [(c("prereq", 0), c("prereq", 0)), (c("prereq", 1), M1("cube"))],
+    "ido": [(o("ido", 0), M1("cow")), (o("ido", 1), M1("frog"))],
+    "wedo": [(o("wedo", 0), M1("button")), (o("wedo", 1), M1("pencil")), (o("wedo", 2), bt.ML(4, 4, "object")), (o("wedo", 3), bt.VE(["red car"], ["red car", "red car", "blue car", "red car"]))],
+    "youdo": [(o("youdo", 0), M1("duck")), (o("youdo", 1), bt.ML(3, 3, "object")), (o("youdo", 2), o("youdo", 2)), (o("youdo", 3), o("youdo", 3))],
+    "exit": [(o("exit", 0), M1("pencil"))],
+})

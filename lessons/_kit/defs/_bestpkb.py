@@ -78,6 +78,7 @@ CL = lambda time, **k: _d("clock", time=time, **k)
 CAL = lambda **k: _d("calendar", **k)
 TM = lambda: {"k": "timer"}
 SQ = lambda cards, mode=None, **k: _d("sequencecards", cards=list(cards), mode=mode, **k)                      # planned
+RD = lambda rods=None, trains=None, **k: _d("numrods", rods=rods, trains=trains, **k)                          # planned
 
 
 # ---- reuse a problem's own tool setups (already pre-loaded with its values): own() = the note's tools row,

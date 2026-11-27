@@ -559,9 +559,9 @@ P('topview', 'Scene and map builder (side view and view from above)', 33, 150, '
   'A mat with a bar of small-world pieces (house, school, tree, road, car, bridge, pond, blocks). Drag pieces on; a '
   'Turn button tilts the camera from the side view down to the bird\'s-eye view, so each piece becomes its map symbol '
   '(a roof becomes a square, a tree a circle). Copy mode shows a model scene or a map beside an empty mat to rebuild it '
-  'piece by piece; Route mode draws a path between two places and reads the position words (next to, in front of, '
+  'piece by piece; From turns the side view round (front, back, left, right) so children see that one is in front of the log from one side and behind it from the other, and what is hidden; Route mode draws a path between two places and reads the position words (next to, in front of, '
   'behind, between, above). Pre-load the pieces at their places so the teacher opens THIS scene.',
-  'items ([[x, y, "house"], ...]), cols, rows, view ("side"|"above"|"both"), copy (true: rebuild a model), route ([[x, y], ...]), words (true)',
+  'items ([[x, y, "house"], ...]), cols, rows, view ("side"|"above"|"both"), from ("front"|"back"|"left"|"right": walk round the scene; what each child can see), copy (true: rebuild a model), route ([[x, y], ...]), words (true)',
   {'items': [[0, 0, 'house'], [2, 0, 'tree'], [1, 2, 'school']], 'cols': 4, 'rows': 4, 'view': 'both'},
   'Building with real blocks and toys and looking down on them -> the scene tilting into a map on screen -> reading and drawing a simple map.',
   near='gridmap, position, shapes3d')
@@ -575,6 +575,17 @@ P('sequencecards', 'Sequence cards (first, then, finally)', 34, 120, 'PK-K', 'K.
   {'cards': ['seed', 'sprout', 'flower'], 'slots': ['First', 'Then', 'Finally']},
   'Ordering real photo cards of the class day -> dragging cards into First / Then / Finally on screen -> telling the sequence in words.',
   near='clock, calendar, numbertrack')
+P('numrods', 'Number rods (Cuisenaire-style, lengths 1 to 10)', 35, 200, 'PK-2', 'K.MD.A.2, K.OA.A.3, 1.MD.A.1-2, 1.OA.C.6',
+  'Colored rods of length 1 to 10 (white 1, red 2 ... orange 10) to line up, compare, match with small rods end to end and build stairs and doubles.',
+  'A mat with a bar of the 10 rods (same colors every time). Drag rods out; they snap end to end into a train and line '
+  'up at a start line (a "not fair" warning when the ends are not lined up). Tap a rod to show its unit cubes (4 = 4 '
+  'white rods), compare two trains ("2 red rods measure the same as 1 purple rod": double), build a staircase 1 to 10 '
+  'with a "?" step, and make 10 from two rods (number bonds). Lengths only at first; numbers on the rods are tap-to-show, '
+  'so PK children reason about length before number.',
+  'rods ([{"len": 4}, {"len": 2, "n": 2}] or lengths [4, 2, 2]), trains (lists of rods end to end), aligned (false: ends not lined up), units (true: show unit cubes), stairs (true: 1 to n with "hide"), hide, numbers (true)',
+  {'rods': [{'len': 4}], 'trains': [[2, 2]], 'units': True},
+  'Real number rods lined up on the table -> rods snapping into trains on screen -> "4 is double 2" and number bonds.',
+  near='unitmeasure, cube, numbertrack')
 
 # build priority = rank by estimated use (ties: the order above); best_tools_report.py gives the real counts
 for _i, _t in enumerate(sorted(PLANNED.values(), key=lambda t: (-t['est_problems'], t['priority']))): _t['priority'] = _i + 1

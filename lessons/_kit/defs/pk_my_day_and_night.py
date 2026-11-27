@@ -273,3 +273,33 @@ L["warm4_guides"] = [
           support=_S(["Pour water into a real bottle up to the top.", "Can more fit? No. It is full."], ["Point to the water in each bottle.", "Circle the one with water at the top."],
                      "“The water is at the top. It is full.”", [{"k": "jug", "scale": False, "jugs": [1, 0]}])),
 ]
+
+
+# ---- best tools (Tim, 27 Nov; handoff/team/BESTTOOLS.md): 2-3 ranked tools per problem, then the support card's
+# concrete and visual tools. My day and night: sequencecards (planned: sort routine cards into day and night, or order
+# them first, then), the clock at that time of day (built), and cubes / a number track to count the sleeps.
+from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
+import defs._bestpkb as bt  # noqa: E402
+o = lambda s, i, j=0, **k: bt.own(L, s, i, j, **k)
+DN = lambda *cards: bt.SQ(cards, mode="sort", groups=["day", "night"])
+FT = lambda *cards: bt.SQ(cards, slots=["First", "Then"])
+_sb(L, {
+    "warm": [[o("warm", 0), bt.FD(4, "dice"), bt.CM(4, "counter", "line")], [o("warm", 1), bt.PB(["square", "triangle"])],
+             [o("warm", 2), bt.TV([[1, 1, "box"], [1, 1, "cat"]], cols=3, rows=2, view="side", words=True)], [o("warm", 3), bt.JG(1, 0.5, 0)]],
+    "prereq": [[DN("sun", "moon"), o("prereq", 0)], [DN("child asleep", "child awake"), o("prereq", 1)]],
+    "ido": [[FT("wake up", "breakfast"), o("ido", 0), DN("wake up", "sleep")], [DN("wake up", "sleep"), o("ido", 1)]],
+    "wedo": [[DN("school", "breakfast", "playing", "pajamas", "bed", "brushing teeth"), o("wedo", 0, 0), o("wedo", 0, 1)],
+             [FT("wake up", "go to school"), o("wedo", 1, 1)],
+             [bt.CU(3), bt.NT(3, 0, marker=3), bt.CAL(highlight=[1, 2, 3])]],
+    "youdo": [[DN("toys", "pajamas"), o("youdo", 0)], [DN("bed", "breakfast"), o("youdo", 1)], [DN("bed", "school"), o("youdo", 2, 0), o("youdo", 2, 1)],
+              [DN("sleeping", "pajamas", "story"), o("youdo", 3)]],
+    "exit": [[DN("pajamas", "bed", "school"), FT("wake up", "go to school"), o("exit", 0, 0)]],
+})
+_sst(L, {
+    "warm": [(bt.CT(4), o("warm", 0)), (bt.PB(["square", "triangle"]), o("warm", 1)), (o("warm", 2), o("warm", 2)), (o("warm", 3), o("warm", 3))],
+    "prereq": [(DN("sun", "moon"), o("prereq", 0)), (DN("child asleep", "child awake"), o("prereq", 1))],
+    "ido": [(FT("wake up", "breakfast"), o("ido", 0)), (DN("wake up", "sleep"), o("ido", 1))],
+    "wedo": [(DN("school", "breakfast", "playing", "pajamas", "bed", "brushing teeth"), o("wedo", 0, 1)), (FT("wake up", "go to school"), o("wedo", 1, 1)), (bt.CU(3), bt.NT(3, 0, marker=3))],
+    "youdo": [(DN("toys", "pajamas"), o("youdo", 0)), (DN("bed", "breakfast"), o("youdo", 1)), (DN("bed", "school"), o("youdo", 2, 0)), (DN("sleeping", "pajamas", "story"), o("youdo", 3))],
+    "exit": [(DN("pajamas", "bed", "school"), FT("wake up", "go to school"))],
+})
