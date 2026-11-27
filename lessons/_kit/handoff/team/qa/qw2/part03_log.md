@@ -27,3 +27,30 @@
 - [support] support cards on 20 problems + 4 warm4_guides
 - content checked (all answers, pictures, left/right, clues): no errors
 - audit 0 missing, check_layout 0 FAIL, slashcheck 0
+
+## G1_Lines_of_symmetry_on_shapes
+- [wording-sped-ell] no command verb: Check A, B, C, I Do 1, We Do 1, We Do 3 ("Both right?"), We Do 4 ("Agree?"), exit 2 -> "Circle the word." / "Circle Yes or No." / "Circle the name of this shape." / "Are both right? Circle Yes or No." / "Is Ron right? Circle Yes or No."
+- [practice-level] warm-up box 2: 10 less than 58 -> 10 less than 40 (tens only, K level); box 3: 47 − 20 -> 60 − 20 (subtract tens, K level)
+- [spelling-style] I Do 2 note "turn A round" -> "around"
+- [tools] no problem had tools -> every note now pre-loads shapes2d with the problem's own shapes and symmetry shown (grid paper for the complete-the-shape items)
+- [teacher-notes] notes were built with lessons._gd directly (fields lost) -> def-local _gd wrapper keeps the fields so the support card and tools can be added (def-only)
+- [layout-fill] Ron's pentagon picture made bigger (size 140 -> 210) -> still small in its Extra cell (the planner caps it beside Yes/No and the frame); not a FAIL
+- [support] support cards on 20 problems + 4 warm4_guides
+- audit 0 missing, check_layout 0 FAIL, slashcheck 0
+
+## G1_Make_a_pound
+- [money] You Do ★★★ Omar (2 balls at QR 1 each) answer "QR 1 and 43 dh" (G1 writes amounts of 100 or more in dirhams, Tim Q7) -> "2 balls cost 200 dh. 57 + 43 = 100, then 100 more: 143 dh"; steps and point rewritten; its number line tool now 50 to 200 with the +100 jump
+- [wording-sped-ell] We Do 4 "True or false? ... Explain." -> "... Circle True or False. Explain why."
+- [tools] Check A ten frame tool used "n" (not a tenframe field) -> count 6; exit 1 and 2 had no tools -> ten 10 dh coins / number line 58 to 60 to 100
+- [support] support cards on 19 problems + 4 warm4_guides; tools preloaded (coins with each problem's coins, number lines with the next-ten jumps, 100 square shaded to the amount, part-whole bonds to 100, equal-coins bar models)
+- [other] lesson title reads "Make a riyal" (slug g1-make-a-pound kept) -> left as is (title not changed by QA)
+- audit 0 missing, check_layout 0 FAIL, slashcheck 0
+
+## G1_Make_equal_groups
+- [practice-level] warm-up box 4: 56 − 23 -> 18 − 6 (within 20); warm tier2 line updated
+- [wording-sped-ell] "Describe the groups." (Describe is not a command verb from the set; 5 places) -> "Complete the sentence."; "Describe the dice." -> "Look at the dice. Complete the sentence."; warm box 3 and Check C bare number strings -> "Count in 5s." / "Count in 2s."; Check A "Circle." -> "Circle Yes or No."
+- [tools] Check C number line jumps were bare numbers [2, 2, ...] (not the jumps format) -> [[6, 8, "+2"], [8, 10, "+2"]]; We Do 3 counters 11 -> part-whole 4, 4, 3; exit 1 and 2 had no tools -> equal groups 5 of 4, 2 of 6
+- [spelling-style] guide "rings drawn round counters" -> "around"
+- [support] support cards on 20 problems + 4 warm4_guides; tools preloaded (equalgroups with each problem's groups and size, counters total, number lines in 2s / 5s)
+- [other] the sheet prints the check as C (full row) above A and B -> not fixed: renderer box order (Needs shared fix)
+- audit 0 missing, check_layout 0 FAIL, slashcheck 0

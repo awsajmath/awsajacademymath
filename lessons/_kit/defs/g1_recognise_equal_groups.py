@@ -4,6 +4,7 @@ guide (Curriculum Hub). Pictures are redrawn for SPED/ELL: counters in plates, c
 does not change the number), letter-labeled sets for multiple choice. No × symbol, no "times", no addition yet.
 Helpers here (grp, sets, rod_row, nline10, hand) are shared by g1_add_equal_groups and g1_divide_by_10 (yb29)."""
 import svg
+from defs._yb15 import poly as _poly
 from lessons import BOX, SBOX, yes_no, _gd
 from defs._yb02 import eq, eqs, calc, picks, W, guides, plates, DRAW, RED, GRN, YEL, BLUE
 
@@ -142,30 +143,30 @@ L = dict(
     ican="I can tell if groups are equal and describe them.",
     ccss="3.OA.A.1",
     wrm="WRM Year 2 · Spring Block 2 · Step 1",
-    warm_domains=["Add", "Place value", "Counting", "Add"],
+    warm_domains=["Add", "Place value", "Counting", "Shape"],
     warm=[],
     prereq=[
-        dict(q=f'How many counters?<div class="vis">{grp([5], r=13)}</div>' + eq("{B}"), a="5", slide="How many counters are on the plate?"),
+        dict(q=f'Count the counters.<div class="vis">{grp([5], r=13)}</div>' + eq("{B}"), a="5", slide="How many counters are on the plate?"),
         dict(q='Count in 3s.<div class="vis">' + svg.track(["3", "6", "9", "", ""], w=48, h=40) + '</div>', a="12, 15",
              slide="Count in 3s: 3, 6, 9, ___, ___"),
-        dict(q=f'Do the plates have the <b>same</b> number?<div class="vis">{grp([4, 4], r=12, color=RED)}</div>' + yes_no(),
+        dict(q=f'Count each plate. The <b>same</b> number? Circle.<div class="vis">{grp([4, 4], r=12, color=RED)}</div>' + yes_no(),
              a="Yes (4 and 4)", slide="Do the plates have the same number?"),
     ],
     intro=dict(
         vocab=[("equal groups", "the same number in each group"), ("unequal", "not the same number"), ("in each group", "inside one group")],
-        svg=svg.side_by_side(grp([5, 5, 5], r=11), grp([3, 3, 2, 3], r=11, color=RED), gap=40),
+        svg=svg.side_by_side(grp([6, 6, 6], r=10), grp([3, 3, 2, 3], r=11, color=RED), gap=40),
         rule="Count each group. The same number in every group? The groups are equal. One group is different? The groups are unequal.",
         stem="There are ___ equal groups. There are ___ in each group. There are ___ altogether.",
     ),
     ido=[
-        dict(prompt="Are the groups equal or unequal?", svg=grp([3, 3, 2, 3], r=13, color=RED),
+        dict(prompt="Circle equal or unequal.", svg=grp([3, 3, 2, 3], r=13, color=RED),
              work=EQ_UNEQ + eq("One group has {B}."), a="Unequal. One group has 2.",
              notes="DO: Point and count each plate: 3, 3, 2, 3. SAY: 'One plate has 2. Not the same. The groups are unequal.'"),
         dict(prompt="Complete the sentences.", svg=grp([4, 4, 4], r=14), work=STEM3, a="3 equal groups · 4 in each group · 12 altogether",
              notes="THINK ALOUD: 'How many groups? 3. How many in each group? 4. Count them all: 12. There are 3 equal groups. There are 4 in each group. There are 12 altogether.'"),
     ],
     wedo=[
-        dict(prompt="The groups look different. Are they equal?", svg=grp([2, 2, 2, 2, 2], r=13, color=GRN, styles=["dice", "line", "spread", "dice", "line"]),
+        dict(prompt="The groups look different. Circle equal or unequal.", svg=grp([2, 2, 2, 2, 2], r=13, color=GRN, styles=["dice", "line", "spread", "dice", "line"]),
              work=EQ_UNEQ + eq("{B} in each group"), a="Equal. There are 2 in each group.",
              notes="ASK: 'Do they look the same? No. Count each group: 2, 2, 2, 2, 2.' SAY: 'The look does not matter. The number matters. Equal.'"),
         dict(prompt="Draw the missing group. Make the groups equal.", svg=grp([3, 3, 3, None], r=13, color=YEL),
@@ -174,7 +175,7 @@ L = dict(
         dict(prompt="Which group is <b>not</b> equal to the others? Circle the letter.", svg=sets([[5], [5], [4], [5]], r=10),
              work=picks("A", "B", "C", "D"), a="C (4, the others have 5)",
              notes="Count each plate with the class: 5, 5, 4, 5. ASK: 'Which one is different?' C. 'How do you know?'"),
-        dict(prompt="Tiny says: “I see 5 equal groups of 2.” True or false?", svg=grp([5, 5], r=14, color=RED),
+        dict(prompt="Tiny says: “I see 5 equal groups of 2.” Circle true or false.", svg=grp([5, 5], r=14, color=RED),
              work=TF + eq("{B} equal groups of {B}"), a="False. There are 2 equal groups of 5.",
              notes="ASK: 'How many plates? 2. How many on each? 5.' SAY: 'Tiny swapped them. It is 2 equal groups of 5.'"),
     ],
@@ -188,16 +189,16 @@ L = dict(
         dict(stars=2, prompt="2 equal groups. 4 in each group. Circle the picture.", svg=sets([[4, 4], [2, 2, 2, 2], [4, 2]], r=8, gap=26),
              work=picks("A", "B", "C"), a="A"),
         dict(stars=2, prompt="Draw 2 equal groups of 5.", work=DRAW + eq("{B} altogether"), a="2 circles with 5 in each · 10 altogether"),
-        dict(stars=3, prompt="4 groups of 2. 2 groups of 4. They have the same number altogether. True or false?",
+        dict(stars=3, prompt="4 groups of 2. 2 groups of 4. They have the same number altogether. Circle true or false.",
              svg=svg.stack(grp([2, 2, 2, 2], r=11), grp([4, 4], r=11, color=RED), gap=16),
              work=TF + eq("Both have {B}."), a="True. Both have 8 altogether."),
         dict(stars=3, prompt="Are the groups equal? Explain why.", svg=grp([5, 5, 4], r=13, color=YEL),
              work=yes_no() + eq("One group has {B}."), a="No. One group has 4. The others have 5."),
     ],
     exit=[
-        dict(wide=True, prompt="Draw 4 equal groups of 3. Complete the sentences.", work=DRAW + STEM3, a="4 circles with 3 in each · 4 · 3 · 12"),
-        dict(wide=True, prompt="One group is joined. One is spread out. Equal or unequal?", svg=grp([2, 2], r=15, color=GRN, styles=["line", "spread"]),
-             work=EQ_UNEQ + eq("{B} in each group"), a="Equal. There are 2 in each group."),
+        dict(wide=True, prompt="Draw 3 equal groups of 2. Complete the sentences.", work=DRAW + STEM3, a="3 circles with 2 in each · 3 · 2 · 6"),
+        dict(wide=True, prompt="One group is joined. One is spread out. Circle equal or unequal.", svg=grp([3, 3], r=15, color=GRN, styles=["line", "spread"]),
+             work=EQ_UNEQ + eq("{B} in each group"), a="Equal. There are 3 in each group."),
     ],
 )
 
@@ -208,9 +209,9 @@ L["student_intro"] = "In this lesson we will find equal groups. Equal groups hav
 
 L["warm4"] = [
     W(calc("7 + 3"), "10", "7 + 3 = ___", "Add", "fluency", calc=True),
-    W(f'Circle the <b>greater</b> number.{picks(46, 64)}', "64", "Circle the greater number: 46 or 64.", "Place value", "last month"),
-    W('Count in 2s.<div class="vis">' + svg.track(["2", "4", "6", "", ""], w=48, h=40) + '</div>', "8, 10", "Count in 2s: 2, 4, 6, ___, ___", "Counting", "last term"),
-    W(calc("8 + 5"), "13", "8 + 5 = ___", "Add", "last week", calc=True),
+    W(f'Circle the <b>greater</b> number.{picks(46, 64)}', "64", "Circle the greater number: 46 or 64.", "Place value", "last week"),
+    W('Count in 2s.<div class="vis">' + svg.track(["2", "4", "6", "", ""], w=48, h=40) + '</div>', "8, 10", "Count in 2s: 2, 4, 6, ___, ___", "Counting", "last month"),
+    W(f'Count the sides.<div class="vis">{_poly(5, r=50)}</div>' + eq("{B} sides"), "5", "Count the sides of the shape.", "Shape", "last term"),
 ]
 
 L["guide_src"] = "Guide D · WRM Y2 · Spring · Block 2 · Step 1 · Recognise equal groups"
@@ -220,7 +221,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> count each group. The number matters, not how the group looks.</div>
 <h4>Key model</h4><p>Counters on plates (circled groups), cubes joined or spread out.</p>
 <h4>Avoid</h4><p>The × symbol, the word “times” and addition sentences (later steps). Say “groups of”, never “lots of”.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: add (fluency), compare numbers, count in 2s, add across 10.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: add (fluency), compare numbers (last week), count in 2s (last month), shape (last term).</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Count a small group: 5.</li><li>Count in 3s: 12, 15.</li><li>Find 2 plates with the same number.</li></ul>
 <div class="dnm"><b>Gate:</b> if counting a group one by one is not secure, stay here. Share 8 cubes “one for you, one for you” and count each pile: 4 and 4.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>equal groups</b> = the same number in each</li><li><b>unequal</b> = not the same</li><li><b>in each group</b> = inside one group</li></ul>
@@ -232,7 +233,7 @@ L["guide"] = {
 <h4>Watch for</h4><ul><li><b>Says spread-out groups are unequal:</b> count them: 2 each, equal.</li><li><b>Swaps groups and in each (Tiny):</b> “How many plates? Now how many on ONE plate?”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep counters and paper plates on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: recognise, complete and describe equal groups. Leave the ★★★ “same total” and “explain why” problems until counting each group is secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>Draw 4 equal groups of 3: 4, 3, 12. Shows: makes and describes equal groups.</li><li>Joined and spread groups of 2: equal. Shows: beats the look distractor.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>Draw 3 equal groups of 2: 3, 2, 6. Shows: makes and describes equal groups.</li><li>Joined and spread groups of 3: equal. Shows: beats the look distractor.</li></ul>
 <h4>Show call</h4><p>Tiny: “I see 5 equal groups of 2” beside 2 plates of 5. “Is Tiny correct? How do you know?” (No: 2 equal groups of 5.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stem</h4><p>“There are ___ equal groups. There are ___ in each group. There are ___ altogether.”</p><h4>Support</h4><p>Counters, cubes, paper plates or hoops.</p>""",
@@ -323,10 +324,85 @@ guides(L, "youdo", [
         tier2="Count each plate with a finger.", watch="Writing “they look different”. Response: “Use numbers. How many in each?”", reveals="Explains with counts. Skip if overloaded."),
 ])
 guides(L, "exit", [
-    _gd(intro="In this problem we draw and describe 4 equal groups of 3.", steps=["Draw 4 circles.", "3 dots in each.", "4, 3, 12."],
-        point="Make and describe equal groups.", reveals="4 · 3 · 12. Students who draw 3 groups of 4 swap groups and in each.",
+    _gd(intro="In this problem we draw and describe 3 equal groups of 2.", steps=["Draw 3 circles.", "2 dots in each.", "3, 2, 6."], tools=[EG(3, 2)],
+        point="Make and describe equal groups.", reveals="3 · 2 · 6. Students who draw 2 groups of 3 swap groups and in each.",
         ell="Read aloud.", tier2="Read aloud; allow counters.", watch="Writing 3 equal groups. Note it for tomorrow."),
-    _gd(intro="In this problem one group is joined and one is spread out.", steps=["Count each: 2 and 2.", "Equal.", "Write 2."],
-        point="Beat the look distractor.", reveals="Equal, 2. Students who say unequal still judge by the look.",
+    _gd(intro="In this problem one group is joined and one is spread out.", steps=["Count each: 3 and 3.", "Equal.", "Write 3."], tools=[EG(2, 3)],
+        point="Beat the look distractor.", reveals="Equal, 3. Students who say unequal still judge by the look.",
         ell="Read aloud.", tier2="Read aloud.", watch="Circling Unequal. Note it; recount with cubes tomorrow."),
 ])
+
+
+# ---------------------------------------------------------------- 26 Nov: support cards, warm-up guides
+def S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def S_eq(g, e):
+    """support card: make g equal groups of e on paper plates, then draw them."""
+    return S([f"Put {g} paper plates on the table.", f"Put {e} cubes on each plate, one plate at a time.", f"Count one plate: {e}. Count the plates: {g}.",
+              f"Count all the cubes: {g * e}."],
+             [f"Draw {g} circles.", f"Draw {e} dots in each circle.", f"Write {g} groups of {e}, {g * e} altogether."],
+             f"“Every plate has {e}, so the groups are equal.”", [EG(g, e), {"k": "counters", "n": g * e, "rows": e}])
+
+
+def S_cnt(counts, why):
+    """support card: count each group of a set (equal or not)."""
+    return S(["Put cubes on paper plates like the picture: " + ", ".join(str(c) for c in counts) + ".", "Count each plate. Say the number.", why],
+             ["Write the number under each group in the picture.", "Ring the numbers that are the same."],
+             "“We count each group. The same number in every group means equal.”", [{"k": "counters", "n": sum(counts)}, EG(len(counts), max(counts))])
+
+
+SUPPORT = {
+    "prereq": [
+        S(["Put 5 cubes on a plate.", "Move each cube off as you count it.", "Say the last number: 5."], ["Draw 5 dots.", "Cross each dot as you count it."],
+          "“The last number we say is how many.”", [{"k": "counters", "n": 5}, {"k": "dotcards", "n": 5}]),
+        S(["Make towers of 3 cubes.", "Add 1 tower at a time: 3, 6, 9, 12, 15."], ["Draw a number line 0 to 15.", "Draw jumps of 3.", "Write 12 and 15."],
+          "“Each jump is 3 more.”", [{"k": "numbertrack", "from": 0, "to": 15, "hide": [12, 15]}, {"k": "numberline", "from": 0, "to": 15, "jumps": [[0, 3, "+3"], [3, 6, "+3"], [6, 9, "+3"], [9, 12, "+3"], [12, 15, "+3"]]}]),
+        S(["Put 4 cubes on each of 2 plates.", "Line the cubes of each plate up side by side.", "Each cube has a partner: same number."], ["Draw the 2 groups.", "Draw a line from each dot to a dot in the other group."],
+          "“Every cube has a partner, so both plates have the same number.”", [EG(2, 4)]),
+    ],
+    "ido": [S_cnt([3, 3, 2, 3], "One plate has 2: unequal."), S_eq(3, 4)],
+    "wedo": [S(["Make 5 groups of 2 cubes: some joined, some apart.", "Count each group: 2.", "Join the apart ones: still 2."], ["Write 2 under each group.", "All the numbers are 2: equal."],
+               "“How a group looks does not change how many.”", [EG(5, 2)]),
+             S_eq(4, 3), S_cnt([5, 5, 4, 5], "C has 4: not equal to the others."), S_eq(2, 5)],
+    "youdo": [S_eq(4, 2), S_eq(3, 5), S_eq(5, 2),
+              S(["Build each set with cubes on plates.", "Count each plate in A, then B, then C.", "Keep the sets where every plate matches."], ["Write the number under each plate.", "Tick the sets where all the numbers are the same."],
+                "“A set is equal only if every group has the same number.”", [EG(3, 4), EG(4, 2), {"k": "counters", "n": 7}]),
+              S_eq(2, 4), S_eq(2, 5),
+              S(["Make 4 groups of 2 cubes. Count all: 8.", "Push them together and make 2 groups of 4.", "Count all again: 8."], ["Draw 4 circles of 2 and 2 circles of 4.", "Write the total under each: 8."],
+                "“We moved the same 8 cubes. The total did not change.”", [EG(4, 2), EG(2, 4)]),
+              S_cnt([5, 5, 4], "One plate has 4, not 5: not equal.")],
+    "exit": [S_eq(3, 2),
+             S(["Make 3 cubes joined and 3 cubes spread out.", "Count each group: 3 and 3.", "Join the spread ones: still 3."], ["Write 3 under each group.", "Same numbers: equal."],
+               "“Joined or spread out, it is still 3.”", [EG(2, 3)])],
+}
+for _sec, _lst in SUPPORT.items():
+    assert len(_lst) == len(L[_sec]), (_sec, len(_lst), len(L[_sec]))
+    for _p, _s in zip(L[_sec], _lst):
+        _p["guide"] = _p["guide"] + _gd(support=_s)
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we add 7 and 3.", steps=["Start at 7.", "Count on 3: 8, 9, 10.", "Write 10."],
+        point="7 and 3 is a number bond to 10: they fill a ten frame.", ell="Frame: “7 and 3 is ___.”", tier2="Fill a ten frame: 7 red, 3 yellow.",
+        watch="Writing 9. Response: “Count on from 7.”", tools=[{"k": "tenframe", "count": 10}, {"k": "partwhole", "whole": 10, "parts": [7, 3]}],
+        support=S(["Put 7 red counters on a ten frame.", "Add 3 yellow counters.", "The frame is full: 10."], ["Draw a ten frame.", "Draw 7 dots and 3 crosses.", "Write 7 + 3 = 10."],
+                  "“7 and 3 fill the frame, so they make 10.”", [{"k": "tenframe", "count": 10}])),
+    _gd(intro="In this box we compare 46 and 64.", steps=["Look at the tens: 4 and 6.", "6 tens is more.", "Circle 64."],
+        point="We compare the tens first: 64 has 6 tens, 46 has only 4 tens.", ell="Frame: “___ is greater than ___.”", tier2="Build both with rods and cubes.",
+        watch="Circling 46 (6 ones). Response: “Look at the tens first.”", tools=[{"k": "compare", "a": 46, "b": 64}],
+        support=S(["Build 46 and 64 with rods and cubes.", "Count the rods in each: 4 and 6.", "More rods: 64 is greater."], ["Draw 4 sticks and 6 dots; 6 sticks and 4 dots.", "Compare the sticks."],
+                  "“Tens are worth more than ones, so compare the tens first.”", [{"k": "compare", "a": 46, "b": 64}, {"k": "bundles", "tens": 6, "ones": 4}])),
+    _gd(intro="In this box we count in 2s.", steps=["Say 2, 4, 6.", "2 more: 8.", "2 more: 10."],
+        point="Counting in 2s adds 2 each time.", ell="Frame: “After 6 comes ___.”", tier2="Count pairs of cubes.",
+        watch="Writing 7, 8. Response: “Jump 2 each time.”", tools=[{"k": "numbertrack", "from": 0, "to": 10, "hide": [8, 10]}],
+        support=S(["Make 5 pairs of cubes.", "Count each pair: 2, 4, 6, 8, 10."], ["Draw a number line 0 to 10.", "Draw jumps of 2.", "Write 8 and 10."],
+                  "“Each jump is 2 more.”", [{"k": "counters", "n": 10, "rows": 2}, {"k": "numberline", "from": 0, "to": 10, "jumps": [[6, 8, "+2"], [8, 10, "+2"]]}])),
+    _gd(intro="In this box we count the sides of a pentagon.", steps=["Put a finger on one side.", "Count each side once.", "Write 5."],
+        point="A side is a straight line on the shape. This shape has 5 sides.", ell="Frame: “It has ___ sides.”", tier2="Mark the first side with a dot.",
+        watch="Counting a side twice. Response: “Start at the dot.”", tools=[{"k": "shapes2d", "shape": "pentagon", "show": ["sides"]}],
+        support=S(["Make the shape with 5 sticks.", "Touch each stick and count.", "5 sticks: 5 sides."], ["Draw the shape.", "Number each side 1 to 5."],
+                  "“Each straight line is 1 side.”", [{"k": "shapes2d", "shape": "pentagon", "show": ["sides"]}])),
+]

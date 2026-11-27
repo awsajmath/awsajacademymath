@@ -16,9 +16,9 @@ QT = fr("It is quarter to {B}.")
 
 WARM4 = [
     calc("9 + 6 =", "15", "Addition", "fluency"),
-    Wm(wq("What time is it?", clk(5, 30, r=50), "half past {B}"), "5", "What time is it? half past ___", "Time", "last week"),
-    Wm(wq("How many quarters make a whole?", pie(4, 0, r=44), "{B}"), "4", "How many quarters make a whole?", "Fractions", "last month"),
-    calc("63 − 30 =", "33", "Subtraction", "last term"),
+    Wm(wq("Write the hour.", clk(5, 30, r=50), "half past {B}"), "5", "What time is it? half past ___", "Time", "last week"),
+    Wm(wq("Count the quarters in the whole.", pie(4, 0, r=44), "{B} quarters"), "4", "How many quarters make a whole?", "Fractions", "last month"),
+    calc("70 − 30 =", "40", "Subtracting tens", "last term"),
 ]
 
 L = dict(
@@ -30,7 +30,7 @@ L = dict(
     ccss="2.MD.C.7",
     wrm="WRM Year 2 · Summer Block 2 · Step 2",
     prereq=[
-        dict(q=wq("It is half past what? Write the hour.", clk(7, 30, r=46), "{B}"), a="7 (half past 7)", slide="What time is it? half past ___"),
+        dict(q=wq("Write the hour.", clk(7, 30, r=46), "half past {B}"), a="7 (half past 7)", slide="What time is it? half past ___"),
         dict(q=wq(f"Is {Q} shaded? Circle.", pie(4, 1, r=38)) + yes_no(), a="yes", slide="Is 1 quarter of the circle shaded?"),
         dict(q=wq("Write the number on the right side.", clk(None, hands=False, r=42), "{B}"), a="3", slide="Which number is on the right side of the clock?"),
     ],
@@ -70,9 +70,9 @@ L = dict(
              work=fr("It is quarter to {B} because the minute hand points to {B}."), a="quarter to 4; the minute hand points to 9"),
     ],
     exit=[
-        dict(wide=True, prompt="Draw the hands. Show quarter past 3.", svg=blank(), a="minute hand to 3; hour hand just past 3"),
-        dict(wide=True, prompt="Circle past or to. Write the hour.", svg=clk(8, 45), work=f'<p class="frame">{pick("quarter past", "quarter to")}</p>' + fr("{B}"),
-             a="quarter to 9"),
+        dict(wide=True, prompt="Draw the hands. Show quarter past 12.", svg=blank(), a="minute hand to 3; hour hand just past 12"),
+        dict(wide=True, prompt="Circle past or to. Write the hour.", svg=clk(1, 45), work=f'<p class="frame">{pick("quarter past", "quarter to")}</p>' + fr("{B}"),
+             a="quarter to 2"),
     ],
 )
 L["student_intro"] = "In this lesson we will read quarter past and quarter to. The minute hand points to 3 or to 9."
@@ -85,7 +85,7 @@ L["guide"] = guide(
     dnm="right side = past, left side = to. At quarter to, say the NEXT hour (quarter to 5: the hour hand is nearly at 5).",
     model="A geared clock with the first quarter shaded and a past / to arrow round the face.",
     avoid="5-minute times and “15 minutes past” (next step).",
-    strands=["addition (fluency)", "time (last week)", "fractions (last month)", "subtraction (last term)"],
+    strands=["addition (fluency)", "time (last week)", "fractions (last month)", "subtracting tens (last term)"],
     checks=["Half past 7.", "A circle in 4 equal parts, 1 shaded: a quarter.", "3 is on the right side of the clock."],
     gate="if o’clock and half past are not secure, stay on the last step. Run the TA pre-teach (4 quarters; quarter past only) first.",
     vocab=[("quarter past", "the minute hand points to 3"), ("quarter to", "the minute hand points to 9"), ("past / to", "the right side / the left side")],
@@ -103,7 +103,7 @@ L["guide"] = guide(
     stuck="Turn a geared clock from 4 o’clock to quarter past 4, then on round to quarter to 5. Say each time.",
     indep="Check every student's first ★ problem within 2 minutes. Pupil clocks on the tables. Read each question aloud.",
     skip="Protect: read and draw quarter past and quarter to. Leave ordering and Jo (★★★) until reading is secure.",
-    exits=["Draw quarter past 3: minute hand on 3, hour hand just past 3.", "Quarter to 9: reads “to” and the next hour."],
+    exits=["Draw quarter past 12: minute hand on 3, hour hand just past 12.", "Quarter to 2: reads “to” and the next hour."],
     show="Show quarter to 4. Jo says “quarter past 9”. “What did Jo read wrong?” (Jo read the hands the wrong way round.)",
     stems="“The time shown is quarter past ___.” “The time shown is quarter to ___.” “The minute hand is on the past / to side.”",
     support="A geared demo clock, pupil clocks, a paper circle folded into 4.",
@@ -175,10 +175,90 @@ attach(L, {
           reveals="Explains with both hands. Skip if overloaded.", tools=[CLK(3, 45)]),
     ],
     "exit": [
-        N("In this problem we draw quarter past 3.", "Minute hand to 3; hour hand just past 3.", ["Draw the long hand to 3.", "Draw the short hand just past 3."],
-          "Read the question aloud.", "Read aloud; no prompting.", "Long hand to 9. Note it.", reveals="Shows quarter past correctly."),
-        N("In this problem we read quarter to 9.", "Minute hand on 9: quarter to; hour hand nearly at 9.", ["Circle quarter to.", "Write 9."],
-          "Read the question aloud.", "Read aloud.", "Writing quarter past 8. Note it.", reveals="Reads “to” and the next hour."),
+        N("In this problem we draw quarter past 12.", "Minute hand to 3; hour hand just past 12.", ["Draw the long hand to 3.", "Draw the short hand just past 12."],
+          "Read the question aloud.", "Read aloud; no prompting.", "Long hand to 9. Note it.", reveals="Shows quarter past correctly.", tools=[CLK(12, 15)]),
+        N("In this problem we read quarter to 2.", "Minute hand on 9: quarter to; hour hand nearly at 2.", ["Circle quarter to.", "Write 2."],
+          "Read the question aloud.", "Read aloud.", "Writing quarter past 1. Note it.", reveals="Reads “to” and the next hour.", tools=[CLK(1, 45)]),
     ],
 })
 finish36(L)
+
+
+# ---------------------------------------------------------------- 26 Nov: support cards, warm-up guides
+from lessons import _gd as _gd_s
+
+
+def S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def S_qp(h):
+    return S([f"Set a geared clock to {h} o’clock.", "Lay a paper circle folded in 4 on the face.", "Turn the long hand 1 quarter to 3.",
+              f"Watch the short hand move just past {h}. Say “quarter past {h}”."],
+             ["Draw a clock face. Shade from 12 to 3.", "Draw the long hand on 3.", f"Draw the short hand just past {h}."],
+             f"“The long hand has gone 1 quarter of the way round, so it is a quarter past {h}.”", [CLK(h, 15), {"k": "fractioncircles"}])
+
+
+def S_qt(h):
+    n = h % 12 + 1
+    return S([f"Set a geared clock to {h} o’clock.", "Turn the long hand round to 9: 3 quarters gone.", "1 quarter is left to 12.",
+              f"The short hand is nearly at {n}. Say “quarter to {n}”."],
+             ["Draw a clock face. Shade from 9 to 12: the quarter left.", "Draw the long hand on 9.", f"Draw the short hand nearly at {n}."],
+             f"“1 quarter more and it is {n} o’clock, so it is a quarter to {n}.”", [CLK(h, 45), {"k": "fractioncircles"}])
+
+
+SUPPORT = {
+    "prereq": [
+        S(["Set a geared clock to 7 o’clock.", "Turn the long hand to 6.", "The short hand has passed 7: half past 7."], ["Draw a clock. Shade the right half.", "Long hand on 6, short hand past 7."],
+          "“The long hand went half way round. The short hand passed 7.”", [CLK(7, 30)]),
+        S(["Fold a paper circle in half, then half again.", "Open it: 4 equal parts.", "Color 1 part: a quarter."], ["Draw a circle with a + inside.", "Shade 1 part.", "Write 1 of 4."],
+          "“4 equal parts. 1 part is a quarter.”", [{"k": "fractionbar", "den": 4, "shaded": 1}, {"k": "fractioncircles"}]),
+        S(["Put a finger on 12 on a pupil clock.", "Slide it round to the right a quarter of the way.", "Read the number: 3."], ["Draw a clock and a + through 12, 3, 6, 9.", "Circle the number on the right side: 3."],
+          "“3 is a quarter of the way round from 12.”", [CLK(12, 15)]),
+    ],
+    "ido": [S_qp(4), S_qt(4)],
+    "wedo": [S_qt(4), S_qp(8), S_qp(3),
+             S(["Set quarter to 5 on a geared clock.", "Point to the long hand: 9.", "Point to the short hand: between 4 and 5."], ["Draw a clock.", "Draw the long hand on 9.", "Ring the numbers 4 and 5 around the short hand."],
+               "“At quarter to 5 the hour hand has nearly reached 5, so it is between 4 and 5.”", [CLK(4, 45)])],
+    "youdo": [S_qp(2), S_qt(10), S_qt(6), S_qt(8), S_qp(11),
+              S(["Set pupil clocks to 1:15, 3:45, 7:15 and 9 o’clock.", "Put a sticker on the 3 of each face.", "Keep the clocks whose long hand is on the sticker."],
+                ["Draw a dot on the 3 of each clock picture.", "Tick the clocks whose long hand touches the dot."], "“Quarter past always has the long hand on 3.”",
+                [CLK(1, 15), CLK(7, 15), CLK(3, 45)]),
+              S(["Set a geared clock to quarter to 4.", "Turn on to 4 o’clock.", "Turn on to quarter past 4.", "Say the 3 times in that order."],
+                ["Draw a time line 3 to 5.", "Mark quarter to 4 just before 4.", "Mark 4 o’clock, then quarter past 4 just after."],
+                "“Quarter to 4 comes before 4 o’clock. Quarter past 4 comes after.”", [CLK(3, 45), CLK(4), CLK(4, 15)]),
+              S_qt(3)],
+    "exit": [S_qp(12), S_qt(1)],
+}
+for _sec, _lst in SUPPORT.items():
+    assert len(_lst) == len(L[_sec]), (_sec, len(_lst), len(L[_sec]))
+    for _p, _s in zip(L[_sec], _lst):
+        _p["guide"] = _p["guide"] + _gd_s(support=_s)
+
+L["warm4_guides"] = [
+    _gd_s(intro="In this box we add 9 and 6.", steps=["Start at 9.", "Make 10: 9 and 1.", "5 more: 15.", "Write 15."],
+          point="6 is 1 and 5. 9 + 1 makes 10, then 5 more is 15.", ell="Frame: “9 and 6 is ___.”", tier2="Fill a ten frame with 9, then add 6 counters.",
+          watch="Writing 14. Response: “Count the counters on the second frame.”",
+          tools=[{"k": "tenframe", "count": 10, "frames": 2, "count2": 5}, {"k": "numberline", "from": 0, "to": 20, "jumps": [[9, 10, "+1"], [10, 15, "+5"]]}],
+          support=S(["Put 9 counters on a ten frame.", "Add 6: 1 fills the frame, 5 go on the next.", "10 and 5 is 15."], ["Draw a number line 5 to 20.", "Jump 1 to 10.", "Jump 5 to 15."],
+                    "“Make 10 first. 10 and 5 is 15.”", [{"k": "tenframe", "count": 10, "frames": 2, "count2": 5}, {"k": "partwhole", "whole": 6, "parts": [1, 5]}])),
+    _gd_s(intro="In this box we read half past 5.", steps=["Minute hand on 6: half past.", "Hour hand passed 5.", "Write 5."],
+          point="The minute hand went half way round, so it is half past. The hour hand has passed 5.", ell="Frame: “It is half past ___.”",
+          tier2="Set half past 5 on a pupil clock.", watch="Writing 6. Response: “Has the hour hand reached 6?”", tools=[CLK(5, 30)],
+          support=S(["Set a geared clock to 5 o’clock.", "Turn the long hand to 6.", "The short hand moves half way to 6."], ["Draw a clock. Shade the right half.", "Draw the short hand between 5 and 6."],
+                    "“Half way round: half past 5.”", [CLK(5, 30)])),
+    _gd_s(intro="In this box we count the quarters in a whole.", steps=["Count the equal parts.", "There are 4.", "Write 4."],
+          point="A whole circle cut into 4 equal parts has 4 quarters. 4 quarters make 1 whole.", ell="Frame: “___ quarters make a whole.”",
+          tier2="Fold a paper circle into 4 and count the parts.", watch="Writing 1. Response: “Count all the parts.”",
+          tools=[{"k": "fractionbar", "den": 4, "shaded": 4}],
+          support=S(["Cut a paper circle into 4 equal parts.", "Count them: 4.", "Put them back: 1 whole."], ["Draw a circle with a +.", "Number the parts 1 to 4."],
+                    "“4 quarters fit back together to make 1 whole.”", [{"k": "fractionbar", "den": 4, "shaded": 4}, {"k": "fractioncircles"}])),
+    _gd_s(intro="In this box we subtract 30 from 70.", steps=["70 is 7 tens.", "Take away 3 tens.", "4 tens is 40.", "Write 40."],
+          point="We subtract tens like ones: 7 − 3 = 4, so 7 tens − 3 tens = 4 tens, 40.", ell="Frame: “7 tens take away 3 tens is ___ tens.”",
+          tier2="Take 3 rods away from 7 rods.", watch="Writing 4. Response: “4 what? 4 tens is 40.”",
+          tools=[{"k": "bundles", "tens": 7, "ones": 0}, {"k": "numberline", "from": 0, "to": 80, "step": 10, "jumps": [[70, 60, "−10"], [60, 50, "−10"], [50, 40, "−10"]]}],
+          support=S(["Take 7 bundles of 10 straws.", "Take away 3 bundles.", "Count the rest in tens: 40."], ["Draw 7 sticks.", "Cross out 3.", "Count in tens: 10, 20, 30, 40."],
+                    "“7 tens take away 3 tens leaves 4 tens: 40.”", [{"k": "bundles", "tens": 7, "ones": 0}, {"k": "hundred", "shade": [70, 60, 50, 40]}])),
+]

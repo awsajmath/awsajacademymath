@@ -3,10 +3,24 @@ Sources: WRM Y2 Autumn Block 3 Step 5 teaching slides, worksheet, TA pre-teach a
 and its Guide D teaching guide (Curriculum Hub). Shapes are redrawn as clean svg with a red dashed line where a line is
 shown; half shapes to complete sit on squared grids."""
 import svg
-from lessons import BOX, SBOX, yes_no, choices, _gd
+from lessons import BOX, SBOX, yes_no, choices, _gd as _gd0
 from defs._g1_shapes import (pic, pics, paper, frame, GAP, GAPS, RED, INK, FILLS,
                              SQUARE, TRI, PENT, HEX, RECT, HOUSE, RIGHT_TRI, ISO, TALL_RECT, DIAMOND, TRAP, HOUSE_R, CROSS,
                              KITE, PARA)
+
+
+class _G(str):
+    pass
+
+
+def _gd(**k):
+    """lessons._gd that keeps its fields (so the support card can be added later in this def)."""
+    s = _G(_gd0(**k))
+    s.kw = dict(k)
+    return s
+
+
+gd = _gd
 
 
 def wsvg(s):
@@ -52,9 +66,9 @@ L = dict(
              high=dict(q=f'Two 10 dh coins and three 1 dh coins =<p class="big">{SBOX} dirhams</p>', a="23", slide="Two 10 dh coins and three 1 dh coins = ___ dirhams")),
     ],
     prereq=[
-        dict(q=f'Is this line vertical or horizontal? <div class="vis">{vertical_line()}</div>{choices(["vertical", "horizontal"])}', a="vertical", slide="Is this line vertical or horizontal?"),
-        dict(q=f'Are the two halves the same? <div class="vis">{two_halves()}</div>{yes_no()}', a="Yes (one is a mirror of the other)", slide="Are the two halves the same?"),
-        dict(q=f'What is this shape called? <div class="vis">{pic(RECT, 100, "blue", write=False)}</div>{choices(["rectangle", "circle"])}', a="rectangle", slide="What is this shape called? rectangle or circle?"),
+        dict(q=f'Circle the word. Is this line vertical or horizontal? <div class="vis">{vertical_line()}</div>{choices(["vertical", "horizontal"])}', a="vertical", slide="Is this line vertical or horizontal?"),
+        dict(q=f'Are the two halves the same? Circle Yes or No. <div class="vis">{two_halves()}</div>{yes_no()}', a="Yes (one is a mirror of the other)", slide="Are the two halves the same?"),
+        dict(q=f'Circle the name of this shape. <div class="vis">{pic(RECT, 100, "blue", write=False)}</div>{choices(["rectangle", "circle"])}', a="rectangle", slide="What is this shape called? rectangle or circle?"),
     ],
     intro=dict(
         vocab=[("symmetrical", "the same on both sides"), ("vertical", "straight up and down"), ("line of symmetry", "the fold line where the halves match")],
@@ -63,28 +77,28 @@ L = dict(
         stem="This shape is symmetrical because both sides are the same.",
     ),
     ido=[
-        dict(prompt="Fold on the line. Do both halves match?", svg=pic("oval", 150, "blue", vline=0, write=False),
+        dict(prompt="Fold on the line. Do both halves match? Circle Yes or No.", svg=pic("oval", 150, "blue", vline=0, write=False),
              work=yes_no() + frame(f'Both sides are the {GAP}'), a="Yes. It is symmetrical because both sides are the same.",
              notes="Hold up a paper oval with a vertical line. SAY: 'Vertical means straight up and down.' Fold on the line. ASK: 'Do the halves land on top of each other?' (Yes.) SAY: 'This shape is symmetrical because both sides are the same.' Students repeat."),
         dict(prompt="Find the shapes with a vertical line of symmetry. Color the box.",
              svg=pics([dict(p=RIGHT_TRI, fill="blue"), dict(p=CROSS, fill="orange", vline=1.5), dict(p=ISO, fill="green", vline=1)], size=100, per=3, box="side", gap=40),
              a="B and C (the cross and the triangle). A has no vertical line of symmetry.",
-             notes="Fold each paper shape on a vertical line. The right-angled triangle: the halves do not match. The cross and the triangle: they match. ASK: 'What happens if you turn A round?' (It still has no vertical line of symmetry.)"),
+             notes="Fold each paper shape on a vertical line. The right-angled triangle: the halves do not match. The cross and the triangle: they match. ASK: 'What happens if you turn A around?' (It still has no vertical line of symmetry.)"),
     ],
     wedo=[
-        dict(prompt="Tiny drew this line. Is it a line of symmetry?", svg=pic(PARA, 175, "green", vline=1.3, write=False),
+        dict(prompt="Tiny drew this line. Is it a line of symmetry? Circle Yes or No.", svg=pic(PARA, 175, "green", vline=1.3, write=False),
              work=yes_no(), a="No. The two sides are not the same.",
              notes="SAY: 'Tiny says: I started in the middle, so it is right.' ASK: 'Fold on the line. Do the halves match?' (No: the slanted sides lean the same way, so the halves do not land on top of each other.) SAY: 'A middle line is not always a line of symmetry. Fold to check.'"),
         dict(prompt="Draw the vertical line of symmetry.", svg=wsvg(svg.side_by_side(pic(HOUSE, 120, "pink", write=False), pic(DIAMOND, 120, "yellow", write=False), gap=50)),
              a="a line straight down the middle of each shape, from the top vertex to the bottom",
              notes="ASK: 'Where is the middle? Put your finger on the top vertex.' Draw with a ruler, straight up and down, from top to bottom. ASK: 'Is it vertical? Is it in the middle? Fold: do the halves match?'"),
-        dict(prompt="Dora and Mo drew these lines. Both right?",
+        dict(prompt="Dora and Mo drew these lines. Are both right? Circle Yes or No.",
              svg=svg.side_by_side(paper(6, 6, 26, draw=[dict(p=[(3, 0.5), (5.5, 3), (3, 5.5), (0.5, 3)], fill="yellow")], vline=3, write=False),
                                   paper(6, 6, 26, draw=[dict(p=[(1, 1), (5, 1), (5, 5), (1, 5)], fill="blue")], vline=3, write=False), gap=30),
              work=yes_no(), a="Yes. Both lines are vertical and both sides are equal.",
              notes="ASK: 'Each child drew a shape with 4 sides and a vertical line of symmetry. Are they both correct?' Count squares on each side of the line: the same. SAY: 'Both sides are equal, so both are correct.'"),
-        dict(prompt="Ron says this picture is symmetrical. Agree?",
-             svg=pic(PENT, 140, "grey", dots=[(-0.38, -0.05, RED), (0.38, -0.05, "#f2c418"), (-0.3, 0.45, "#f2c418"), (0.3, 0.45, RED)], vline=0, write=False),
+        dict(prompt="Ron says this picture is symmetrical. Is Ron right? Circle Yes or No.",
+             svg=pic(PENT, 210, "grey", dots=[(-0.38, -0.05, RED), (0.38, -0.05, "#f2c418"), (-0.3, 0.45, "#f2c418"), (0.3, 0.45, RED)], vline=0, write=False),
              work=yes_no() + frame(f'The dots do not {GAPS}'), a="No. The pentagon shape is symmetrical, but the dots do not match, so the picture is not.",
              notes="SAY: 'Ron knows a pentagon is symmetrical.' ASK: 'Fold on the line. Does red land on red?' (No, red lands on yellow.) SAY: 'The outline matches, but the picture does not.' ASK: 'How could we make it symmetrical?' (Swap two dots.)"),
     ],
@@ -108,7 +122,7 @@ L = dict(
     exit=[
         dict(wide=True, prompt="Draw the vertical line of symmetry.", svg=wsvg(svg.side_by_side(pic(TALL_RECT, 120, "blue", write=False), pic(ISO, 120, "orange", write=False), gap=50)),
              work=frame(f'Both sides are the {GAP}'), a="a vertical line down the middle of the rectangle and of the triangle. Both sides are the same."),
-        dict(wide=True, prompt="Does this triangle have a vertical line of symmetry?", svg=pic(RIGHT_TRI, 130, "green"),
+        dict(wide=True, prompt="Does this triangle have a vertical line of symmetry? Circle Yes or No.", svg=pic(RIGHT_TRI, 130, "green"),
              work=yes_no() + frame(f'When I fold it, the sides do not {GAPS}'), a="No. When I fold it, the two sides do not match."),
     ],
 )
@@ -214,9 +228,119 @@ for p, g in zip(L["exit"], [
 # ---------- Spaced warm-up: 4 boxes, 1-2 easier, 3-4 harder (Tim, 24 Nov). Never today's skill.
 L["warm4"] = [
     dict(q='<p class="big">5 + 5 =</p>', a="10", slide="5 + 5 = ___", strand="Add", when="fluency", calc=True),
-    dict(q=f'Find 10 less.<div class="vis">{svg.base10(5, 8)}</div><p class="frame">10 less than 58 is {BOX}</p>', a="48",
-         slide="Find 10 less. 10 less than 58 is ___.", strand="Place value", when="last month", calc=False),
-    dict(q='<p class="big">47 − 20 =</p>', a="27", slide="47 − 20 = ___", strand="Subtract", when="last week", calc=True),
+    dict(q=f'Find 10 less.<div class="vis">{svg.base10(4, 0)}</div><p class="frame">10 less than 40 is {BOX}</p>', a="30",
+         slide="Find 10 less. 10 less than 40 is ___.", strand="Place value", when="last month", calc=False),
+    dict(q='<p class="big">60 − 20 =</p>', a="40", slide="60 − 20 = ___", strand="Subtract", when="last week", calc=True),
     dict(q=f'Count in 10s.<p class="frame">43, 53, {BOX}</p>', a="63", slide="Count in 10s: 43, 53, ___", strand="Count", when="last term", calc=False),
 ]
 L["student_intro"] = "In this lesson we will find and draw a vertical line of symmetry on a shape."
+
+# ---- 26 Nov: visual / concrete support card on every problem, warm-up teacher wording (def-only)
+def SUP(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def add_support(L, sups):
+    for sec, lst in sups.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, sp in zip(L[sec], lst):
+            kw = dict(getattr(p["guide"], "kw", {}) or {})
+            assert kw, (L["id"], sec)
+            kw["support"] = sp
+            p["guide"] = gd(**kw)
+
+
+
+def add_support_tools(L, sups):
+    """sups: {sec: [(support, tools), ...]}: the support card and the problem's own pre-loaded tools."""
+    for sec, lst in sups.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, (sp, tl) in zip(L[sec], lst):
+            kw = dict(p["guide"].kw)
+            kw["support"] = sp
+            kw["tools"] = tl
+            p["guide"] = gd(**kw)
+
+
+SH = lambda *n: {"k": "shapes2d", "shapes": list(n), "show": ["symmetry"]}
+GR = {"k": "grid", "cols": 6, "rows": 6}
+
+
+def FOLD(names, ans):
+    return SUP([f"Give paper cut-outs: {', '.join(names)}.", "Fold each one straight up and down, in the middle.", f"Halves land on top of each other? {ans}"],
+               ["Draw a dashed line straight down the middle of the picture.", "Check: is each side the same, like a mirror?"],
+               "“Fold it. If the halves match, the fold line is a line of symmetry.”", [SH(*names)], ideas="Stand a small mirror on the line: the half and its mirror make the whole shape.")
+
+
+def DRAW(names):
+    return SUP([f"Fold paper cut-outs of the {' and the '.join(names)} in half, up and down.", "Open them: the crease is the line of symmetry.", "Lay a ruler on the crease."],
+               ["Dot the middle of the top and the middle of the bottom.", "Join the dots with a ruler.", "Count: same space on each side?"],
+               "“The line goes straight up and down, exactly in the middle, so the halves match.”", [SH(*names)])
+
+
+def COMP(sides, name):
+    return SUP(["Stand a mirror on the dashed line.", "Look in the mirror: you see the whole shape.", f"Copy each vertex across with counters on squared paper."],
+               ["Count the squares from the line to each vertex.", "Dot the same count on the other side.", f"Join the dots. Count: {sides} sides, {sides} vertices."],
+               f"“The other half is a mirror: the same distance from the line. It is a {name} with {sides} sides.”", [GR])
+
+
+add_support_tools(L, {
+    "prereq": [
+        (SUP(["Stand up tall: arm straight up and down is vertical.", "Arm flat across like the floor is horizontal."], ["Draw a door (vertical edges) and the floor (horizontal)."],
+             "“Vertical goes up and down, like a tall building.”", [{"k": "angle", "deg": 90}]), [{"k": "grid", "cols": 4, "rows": 4, "label": "Grid: draw vertical and horizontal lines"}]),
+        (SUP(["Cut out the 2 triangles.", "Flip one over and put it on the other.", "They match: the same."], ["Draw a line between the halves.", "Each point is the same distance from the line."],
+             "“One half is the mirror of the other.”", [SH("right triangle")]), [SH("right triangle")]),
+        (SUP(["Hold a paper rectangle.", "Count the sides: 4, 2 long and 2 short."], ["Mark the long sides one color and the short sides another."],
+             "“4 sides, 2 long and 2 short: a rectangle.”", [SH("rectangle", "circle")]), [SH("rectangle", "circle")]),
+    ],
+    "ido": [(FOLD(["oval"], "Yes."), [SH("oval")]), (FOLD(["right triangle", "isosceles triangle"], "The triangle B side: yes; A: no."), [SH("right triangle", "isosceles triangle"), GR])],
+    "wedo": [
+        (SUP(["Cut out a parallelogram.", "Fold it on Tiny's line.", "The slanted sides do not land on each other: no."], ["Draw the shape again on the other side of the line as a mirror.", "It does not match the real shape."],
+             "“A middle line is not always a line of symmetry. Fold to check.”", [SH("parallelogram")]), [SH("parallelogram")]),
+        (DRAW(["house", "rhombus"]), [SH("pentagon", "rhombus")]),
+        (SUP(["Copy both shapes on squared paper.", "Count the squares left of the line and right of the line.", "The same on each side: both right."],
+             ["Shade the squares on each side of each line.", "Count them: equal."], "“Both sides are equal, so both lines are lines of symmetry.”", [SH("rhombus", "square")]),
+         [SH("rhombus", "square"), GR]),
+        (SUP(["Draw the pentagon on paper with 2 red and 2 yellow dots.", "Fold on the line.", "Red lands on yellow: no match."], ["Draw an arrow from each dot across the line.", "Check the color it lands on."],
+             "“The outline matches, but the dots do not, so the picture is not symmetrical.”", [SH("pentagon")]), [SH("pentagon")]),
+    ],
+    "youdo": [
+        (FOLD(["rectangle", "circle", "right triangle", "square", "isosceles triangle", "pentagon"], "A, B, D, E: yes."),
+         [SH("rectangle", "circle", "right triangle", "square", "isosceles triangle", {"name": "pentagon", "rotate": 90})]),
+        (DRAW(["trapezoid", "kite"]), [SH("trapezoid", "kite")]),
+        (DRAW(["hexagon", "pentagon"]), [SH("hexagon", "pentagon")]),
+        (SUP(["Cut out the 6 shapes.", "Fold each one on Jo's line.", "Halves match: correct (A, B, E)."], ["Measure each side of each line with a ruler.", "Same both sides AND the halves match: correct."],
+             "“A correct line is vertical, in the middle, and the halves match.”", [SH("rectangle", "isosceles triangle", "pentagon", "circle", "trapezoid", "right triangle")]),
+         [SH("rectangle", "isosceles triangle", "pentagon", "circle", "trapezoid", "right triangle")]),
+        (COMP(3, "triangle"), [GR, SH("isosceles triangle")]),
+        (COMP(5, "pentagon"), [GR, SH("pentagon")]),
+        (COMP(8, "T shape"), [GR]),
+        (SUP(["Put a hexagon pattern block on the line, its middle on the line.", "Trace around it.", "Fold: the halves match."], ["Draw 3 sides on one side of the line, from the top of the line to the bottom.", "Mirror them on the other side.", "Count: 6 sides."],
+             "“Draw half, then mirror it. Both halves are the same, so the line is a line of symmetry.”", [{"k": "patternblocks", "pieces": ["hexagon"]}]), [GR, SH("hexagon")]),
+    ],
+    "exit": [(DRAW(["rectangle", "triangle"]), [SH("rectangle", "isosceles triangle")]),
+             (FOLD(["right triangle"], "No: the halves do not match."), [SH("right triangle")])],
+})
+L["warm4_guides"] = [
+    gd(intro="In this box we add 5 and 5.", steps=["Show 5 fingers on each hand.", "5 + 5 = 10."], point="5 and 5 is a double: 2 hands of 5 fingers make 10.",
+       ell="Frame: “5 and 5 make 10.”", tier2="Fill a ten frame: 5 red, 5 yellow.", watch="Writing 55. Response: “Add: how many altogether?”",
+       tools=[{"k": "tenframe", "count": 10}],
+       support=SUP(["Put 5 red and 5 yellow counters on a ten frame.", "The frame is full: 10."], ["Draw 2 rows of 5 dots.", "Count all: 10."], "“2 fives make a full ten frame: 10.”",
+                   [{"k": "fingers", "n": 10}])),
+    gd(intro="In this box we find 10 less than 40.", steps=["Count the tens: 4 tens.", "Take away 1 ten.", "3 tens: 30."],
+       point="10 less is 1 ten fewer, so the tens digit goes down by 1: 40 becomes 30.", ell="Frame: “10 less than 40 is 30.”",
+       tier2="Take 1 rod away from 4 rods.", watch="Writing 39. Response: “Take 1 ten, not 1 one.”", tools=[{"k": "bundles", "tens": 4, "ones": 0}],
+       support=SUP(["Lay 4 ten rods.", "Take 1 rod away.", "Count in 10s: 10, 20, 30."], ["Cross out 1 ten in the picture.", "Count the tens left: 30."], "“1 ten less: 4 tens become 3 tens.”",
+                   [{"k": "numberline", "from": 0, "to": 50, "step": 10, "labels": "all", "jumps": [[40, 30, "−10"]]}])),
+    gd(intro="In this box we subtract 20 from 60.", steps=["60 is 6 tens.", "Take away 2 tens.", "4 tens: 40."], point="6 tens take away 2 tens is 4 tens, just like 6 − 2 = 4.",
+       ell="Frame: “60 take away 20 is 40.”", tier2="Take 2 rods away from 6 rods.", watch="Writing 58. Response: “20 is 2 tens.”", tools=[{"k": "bundles", "tens": 6, "ones": 0}],
+       support=SUP(["Lay 6 ten rods.", "Take away 2 rods.", "Count in 10s: 40."], ["Draw a number line in 10s.", "Jump back 2 tens from 60 to 40."], "“6 tens take away 2 tens is 4 tens.”",
+                   [{"k": "numberline", "from": 0, "to": 70, "step": 10, "labels": "all", "jumps": [[60, 50, "−10"], [50, 40, "−10"]]}])),
+    gd(intro="In this box we count in 10s from 43.", steps=["43, 53: 1 more ten.", "53 and 1 more ten is 63."], point="Each step adds 1 ten, so the tens digit goes up and the ones digit stays 3.",
+       ell="Frame: “After 53 comes 63.”", tier2="Point down the 3 column of a 100 square.", watch="Writing 54. Response: “We add a ten, not a one.”",
+       tools=[{"k": "hundred", "shade": [43, 53, 63]}],
+       support=SUP(["Build 43 with 4 rods and 3 cubes.", "Add 1 rod: 53. Add 1 more rod: 63."], ["On a 100 square, move down 1 row each time: 43, 53, 63."], "“1 more ten each time. The ones stay 3.”",
+                   [{"k": "bundles", "tens": 4, "ones": 3}])),
+]
