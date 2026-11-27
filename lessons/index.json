@@ -868,7 +868,8 @@
    "title": "Mixed addition and subtraction",
    "path": "lessons/g1-mixed-addition-and-subtraction/",
    "sheet": "lessons/g1-mixed-addition-and-subtraction/sheet.pdf",
-   "slides": 17,
+   "extra": "lessons/g1-mixed-addition-and-subtraction/extra.pdf",
+   "slides": 22,
    "wrm": "WRM Year 2 · Autumn Block 2 · Step 19",
    "ccss": "1.NBT.C.4, 1.OA.A.1"
   },
@@ -1404,8 +1405,9 @@
    "title": "Add and subtract within 100 on a number line (jumps of tens and ones)",
    "path": "lessons/g2-add-and-subtract-within-100-on-a-number-line-jumps-of-tens-and-ones/",
    "sheet": "lessons/g2-add-and-subtract-within-100-on-a-number-line-jumps-of-tens-and-ones/sheet.pdf",
-   "slides": 16,
-   "wrm": "Custom CCSS lesson · #28",
+   "extra": "lessons/g2-add-and-subtract-within-100-on-a-number-line-jumps-of-tens-and-ones/extra.pdf",
+   "slides": 20,
+   "wrm": "Custom CCSS lesson · #13",
    "ccss": "2.MD.B.6, 2.NBT.B.5"
   },
   {
@@ -2911,7 +2913,8 @@
    "title": "Add two or more fractions",
    "path": "lessons/g3-add-two-or-more-fractions/",
    "sheet": "lessons/g3-add-two-or-more-fractions/sheet.pdf",
-   "slides": 17,
+   "extra": "lessons/g3-add-two-or-more-fractions/extra.pdf",
+   "slides": 24,
    "wrm": "WRM Year 4 · Spring Block 3 · Step 11",
    "ccss": "3.NF.A.1, 4.NF.B.3"
   },
