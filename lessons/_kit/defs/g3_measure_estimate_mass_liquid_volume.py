@@ -42,7 +42,7 @@ L = dict(
         stem="The mass is ___ g. The liquid volume is ___ mL.",
     ),
     ido=[
-        dict(prompt="Read the mass.", svg=dial(400, r=100, label_every=100), work=FR(f'{BOX} g'), a="400 g",
+        dict(prompt="Read the mass.", svg=dial(400, r=110, label_every=200), work=FR(f'{BOX} g'), a="400 g",
              notes="DO: Point to 0 at the top. Each long line is 100: count round 100, 200, 300, 400. SAY: “The pointer is on 400. The mass is 400 grams.”"),
         dict(prompt="Read the liquid volume.", svg=jug(600, unit="mL", label_every=200), work=FR(f'{BOX} mL'), a="600 mL",
              notes="SAY: “Look at the top of the water.” The labels go up in 200s. Count the long lines: 100s. “The water is at 600. The liquid volume is 600 milliliters.”"),
@@ -51,21 +51,21 @@ L = dict(
              notes="SAY: “1 liter is a big bottle of water. 1 milliliter is a few drops.” ASK: “A cup: a little or a lot?” (a little: 250 mL.) “A bucket?” (a lot: 10 L.)"),
     ],
     wedo=[
-        dict(prompt="Read the mass.", svg=dial(3, maxv=5, major=1, minor=0.5, unit="kg", r=72), work=FR(f'{BOX} kg'), a="3 kg",
+        dict(prompt="Read the mass.", svg=dial(3, maxv=5, major=1, minor=0.5, unit="kg", r=110), work=FR(f'{BOX} kg'), a="3 kg",
              notes="Partners: find 0, count round in kg: 1, 2, 3. ASK: “What do the small lines show?” (halves.) The pointer is on 3: 3 kg."),
-        dict(prompt="Read the liquid volume.", svg=jug(350, maxv=500, major=100, minor=50, unit="mL", h=170, w=120), work=FR(f'{BOX} mL'), a="350 mL",
+        dict(prompt="Read the liquid volume.", svg=jug(350, maxv=500, major=100, minor=50, unit="mL"), work=FR(f'{BOX} mL'), a="350 mL",
              notes="ASK: “Which numbers is the water between?” (300 and 400.) “What is the small line?” (350, halfway.) The liquid volume is 350 mL."),
         dict(prompt="Circle g or kg for each.", work=FR('a paper clip: <span class="pick">g</span> <span class="pick">kg</span>') + FR('a bag of rice: <span class="pick">g</span> <span class="pick">kg</span>'), a="clip: g; bag of rice: kg",
              notes="ASK: “Light or heavy?” A paper clip is about 1 gram: g. A bag of rice is heavy: kg. Hold a 1 kg bag if you have one."),
-        dict(prompt="A bag of rice is 5 kg. Another bag is 3 kg. Find the total mass.", svg=row(lab(icon("rice", 80), "5 kg"), lab(icon("rice", 80), "3 kg"), gap=40),
+        dict(prompt="A bag of rice is 5 kg. Another bag is 3 kg. Find the total mass.", svg=None,
              work=FR(f'5 + 3 = {BOX} kg'), a="8 kg",
              notes="SAY: “Same unit, so we can add.” 5 kg + 3 kg = 8 kg. Draw a bar: parts 5 and 3, whole ?."),
     ],
     youdo=[
-        dict(wide=True, stars=1, prompt="Read the mass.", svg=dial(200, maxv=500, major=100, minor=50, r=72), work=FR(f'{BOX} g'), a="200 g"),
-        dict(wide=True, stars=1, prompt="Read the liquid volume.", svg=jug(800, unit="mL", major=200, minor=100, h=170, w=120), work=FR(f'{BOX} mL'), a="800 mL"),
+        dict(stars=1, prompt="Read the mass.", svg=dial(200, maxv=500, major=100, minor=50, r=110), work=FR(f'{BOX} g'), a="200 g"),
+        dict(stars=1, prompt="Read the liquid volume.", svg=jug(800, unit="mL", major=200, minor=100), work=FR(f'{BOX} mL'), a="800 mL"),
         dict(stars=1, prompt="A big bottle of water. Circle the best estimate.", svg=icon("bottle", 90), work=choices(["1 mL", "10 mL", "1 L", "100 L"]), a="1 L"),
-        dict(wide=True, stars=2, prompt="Read the mass.", svg=dial(750, r=80, label_every=200), work=FR(f'{BOX} g'), a="750 g"),
+        dict(stars=2, prompt="Read the mass.", svg=dial(750, r=110, label_every=200), work=FR(f'{BOX} g'), a="750 g"),
         dict(stars=2, prompt="True or false? A school bag has a mass of about 3 g. Explain why.", svg=icon("bag", 90),
              work=FR('<span class="pick">True</span> <span class="pick">False</span>') + FR("because") + lines(1), a="False. 3 g is very light, like 3 paper clips. A school bag is about 3 kg."),
         dict(stars=2, prompt="A jug has 900 mL of juice. Huda pours out 350 mL. Find how much is left.", svg=bar([(350, "350"), (550, "?", "#e6e9ee")], whole="900 mL", w=300, h=58),
@@ -76,8 +76,8 @@ L = dict(
              work=FR(f'{BOX} ÷ {BOX} = {BOX} L'), a="20 ÷ 4 = 5 L"),
     ],
     exit=[
-        dict(prompt="Read the mass.", svg=dial(300, maxv=500, major=100, minor=50, r=90), work="", a="300 g"),
-        dict(prompt="Circle the better estimate for a glass of milk.", svg=icon("cup", 80), work=choices(["200 mL", "200 L"]), a="200 mL"),
+        dict(prompt="Read the mass.", svg=dial(450, maxv=500, major=100, minor=50, r=110), work=FR(f'{BOX} g'), a="450 g"),
+        dict(prompt="Circle the better estimate for the mass of a melon.", svg=icon("melon", 80), work=choices(["2 g", "2 kg"]), a="2 kg"),
     ],
 )
 L["warm"] = [dict(low=L["warm4"][0], high=L["warm4"][2]), dict(low=L["warm4"][1], high=L["warm4"][3])]
@@ -103,7 +103,7 @@ L["guide"] = {
 <h4>If stuck</h4><p>Real scales and jugs: weigh classroom objects and pour water (EE.3.MD.2: choose the tool first).</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. A scale, a jug and a 1 L bottle at the front.</p>
 <h4>Skip if overloaded</h4><p>Protect: read a scale in 100s, read a jug, choose g or kg. Leave the ★★★ word problems until reading is secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>300 g. Shows: reads a dial.</li><li>200 mL. Shows: estimates with the right unit.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>450 g. Shows: reads a dial between the labels (small lines are 50 g).</li><li>2 kg. Shows: estimates mass with the right unit.</li></ul>
 <h4>Show call</h4><p>“Tiny says a school bag is 3 g.” (No: a paper clip is about 1 g. 3 kg makes sense.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“The mass is ___ g.” “The liquid volume is ___ mL.” “I chose kg because it is heavy.”</p><h4>Support</h4><p>Kitchen scale, measuring jug, 1 kg bag, 1 L bottle, paper clips.</p>""",
@@ -120,7 +120,7 @@ L["learn_guide"] = _gd(intro="In this lesson we will read scales and jugs, and c
                        student="“The mass is ___ g. The liquid volume is ___ mL.” Rehearse: choral, partner, alone.",
                        tier2="EE.3.MD.2 (choose the tool): show a scale and a jug. “Mass: scale. Liquid: jug.” Sort real objects before reading.")
 SC = lambda v, mx=1000, u="g": {"k": "scale", "mode": "dial", "value": v, "max": mx, "step": (1 if u == "kg" else 100), "minor": 2, "unit": u}
-JG = lambda ml: {"k": "jug", "value": ml, "max": (500 if ml <= 500 else 1000), "step": 100, "minor": 2, "unit": "ml"}
+JG = lambda ml: {"k": "jug", "value": ml, "max": (500 if ml <= 500 else 1000), "step": 100, "minor": 2, "unit": "mL"}
 for p, g in zip(L["prereq"], [
     _gd(intro="In this problem we count in 100s.", steps=["100, 200.", "Next: 300."], tools=[{"k": "numberline", "from": 0, "to": 500, "step": 100, "labels": "all"}],
         point="Each jump adds 1 hundred.", ell="Choral count with a clap.", tier2="Count hundred flats.", watch="Writing 201. Response: “Count in 100s.”"),
@@ -183,8 +183,77 @@ for p, g in zip(L["youdo"], [
         watch="Writing 16 (subtracts 4). Response: “Shared into 4 groups.”", reveals="One-step ÷ with a measure."),
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [
-    _gd(intro="In this problem we read the mass.", steps=["Find 0.", "Count to the pointer: 300 g."], tools=[SC(300, 500)], point="Count the 100s to the pointer.", ell="Read the task aloud once.",
-        tier2="No prompting.", watch="Reading 400. Note who reads the next label.", reveals="Reads a scale."),
-    _gd(intro="In this problem we estimate a glass of milk.", steps=["A glass holds a little.", "Circle 200 mL."], tools=[JG(200)], point="A glass holds a little milk, so mL.", ell="Read the task aloud once.",
-        tier2="No prompting.", watch="Choosing 200 L. Note it for tomorrow.", reveals="Estimates liquid volume."),
+    _gd(intro="In this problem we read the mass.", steps=["Find 0.", "Count in 100s to 400.", "The small line is 50: 450 g."], tools=[SC(450, 500)],
+        point="The pointer is between 400 and 500 on the halfway line, and each small line is 50 g: 450 g.", ell="Read the task aloud once.",
+        tier2="No prompting.", watch="Reading 405 or 500. Note who reads the next label.", reveals="Reads a scale between the labels."),
+    _gd(intro="In this problem we estimate the mass of a melon.", steps=["A melon is heavy to lift.", "Heavy: kg.", "Circle 2 kg."], tools=[SC(2, 5, "kg")],
+        point="A melon is heavy, so we use kilograms; 2 g is as light as 2 paper clips.", ell="Read the task aloud once.",
+        tier2="No prompting.", watch="Choosing 2 g. Note it for tomorrow.", reveals="Estimates mass with the right unit."),
 ]): p["guide"] = g
+
+# ---------- Visual / concrete support card for every problem, warm-up guides with tools (26 Nov) ----------
+S = lambda concrete, visual, say, ideas, tools: dict(concrete=concrete, visual=visual, say=say, ideas=ideas, tools=tools)
+RD = lambda v, u, step, tool: S([f"Use a real scale or jug. Find 0.", f"Count the long lines in {step}s with a finger.", f"Stop at the pointer or the top of the liquid: {v} {u}."],
+                                [f"Draw the scale as a number line from 0.", f"Mark every {step}.", f"Mark {v} {u}."],
+                                f"“A scale is a number line. Find what each line is worth, then count to {v}.”", "Say what the small lines are worth before reading.", [tool])
+SUP = {
+    "prereq": [
+        S(["Count hundred flats: 100, 200, 300."], ["Draw a number line in 100s. Jump 100 each time."], "“Each jump is 1 hundred.”", "Count in 1s: 1, 2, 3, then in 100s.",
+          [{"k": "numberline", "from": 0, "to": 500, "step": 100, "labels": "all"}]),
+        S(["Put down 100 dh.", "Add a 50 dh coin.", "Count: 150."], ["Draw a number line in 50s.", "Jump 50 from 100."], "“50 more than 100 is 150.”", "Count in 50s: 50, 100, 150.",
+          [{"k": "numberline", "from": 0, "to": 300, "step": 50, "jumps": [[100, 150, "+50"]]}]),
+        S(["Hold an apple in one hand and a melon in the other.", "Which hand goes down?"], ["Draw a balance scale.", "The heavier side goes down."], "“Heavier means more mass.”",
+          "Use a balance scale.", [{"k": "scale", "mode": "balance", "left": ["apple"], "right": ["ball"]}]),
+    ],
+    "ido": [RD(400, "g", 100, SC(400)), RD(600, "mL", 100, JG(600)),
+            S(["Pour a cup of water into a 1 L bottle: it fills only a part.", "Fill a bucket with bottles: many liters."], ["Draw a cup and a bucket.", "Write mL by the cup and L by the bucket."],
+              "“A little liquid: mL. A lot of liquid: L.”", "Hold a 1 L bottle as the benchmark.", [JG(250)])],
+    "wedo": [RD(3, "kg", 1, SC(3, 5, "kg")), RD(350, "mL", 50, JG(350)),
+             S(["Hold a paper clip: very light.", "Lift a bag of rice: heavy."], ["Sort pictures into 2 boxes: g and kg."], "“Light: grams. Heavy: kilograms.”",
+               "Compare with a 1 kg bag.", [SC(1, 1000, "g"), SC(5, 10, "kg")]),
+             S(["Put a 5 kg bag and a 3 kg bag on a scale together.", "Read: 8 kg."], ["Draw a bar: parts 5 and 3, whole ?.", "Add: 8 kg."], "“Same unit, so we add.”",
+               "Count on 3 from 5.", [{"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [5, 3], "answer": 8, "unit": "kg"}])],
+    "youdo": [RD(200, "g", 100, SC(200, 500)), RD(800, "mL", 200, JG(800)),
+              S(["Hold a 1 L bottle.", "Show 1 mL with a dropper: a few drops."], ["Draw a big bottle.", "Cross out the choices that are too small or too big."],
+                "“A big bottle holds about 1 L.”", "Cross out 2 choices first.", [JG(1000)]),
+              RD(750, "g", 50, SC(750)),
+              S(["Hold 3 paper clips: about 3 g.", "Lift a school bag: much heavier."], ["Draw 3 paper clips and a bag.", "Write g by the clips and kg by the bag."],
+                "“3 g is as light as 3 paper clips. A bag is about 3 kg.”", "Weigh a bag on a bathroom scale.", [SC(3, 5, "kg")]),
+              S(["Pour 900 mL of water into a jug.", "Pour out 350 mL into a cup.", "Read the jug: 550 mL."], ["Draw a bar of 900 with a part of 350.", "Find the other part: 550."],
+                "“Pour out: what is left is the other part.”", "Count on from 350 to 900.", [{"k": "barmodel", "mode": "partwhole", "whole": 900, "parts": [350, "?"], "answer": 550, "unit": "mL"}]),
+              S(["Put 4 bags of 2 kg on a scale: 8 kg.", "Take off 3 kg.", "Read: 5 kg."], ["Draw 4 bars of 2 kg.", "Cross out 3 kg.", "Count what is left."],
+                "“Step 1: the total. Step 2: take away.”", "Count in 2s: 2, 4, 6, 8.", [{"k": "barmodel", "mode": "equal", "groups": 4, "each": 2, "total": "?", "answer": 8, "unit": "kg"}]),
+              S(["Share 20 counters (liters) into 4 cups.", "Count 1 cup: 5."], ["Draw a bar of 20 in 4 equal parts.", "Write 5 in each part."], "“Shared equally: 20 ÷ 4 = 5.”",
+                "Count in 4s to 20.", [{"k": "barmodel", "mode": "share", "total": 20, "groups": 4, "each": "?", "answer": 5, "unit": "L"}])],
+    "exit": [RD(450, "g", 50, SC(450, 500)),
+             S(["Lift a melon or a 2 kg bag: heavy.", "Hold 2 paper clips: very light."], ["Draw a melon and 2 paper clips. Write kg and g."], "“Heavy: kilograms.”",
+               "Exit ticket: support only after the student tries alone.", [SC(2, 5, "kg")])],
+}
+for _sec, _ss in SUP.items():
+    assert len(_ss) == len(L[_sec]), _sec
+    for _p, _s in zip(L[_sec], _ss):
+        _p["guide"] = _p["guide"] + _gd(support=_s)
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we add.", steps=["Ones: 6 + 5 = 11. Exchange 10 ones for 1 ten.", "Tens: 3 + 4 + 1 = 8 tens.", "Write 81."], point="11 ones is 1 ten and 1 one, so we exchange.",
+        ell="Frame: “36 + 45 = ___.”", tier2="Give base 10.", watch="Writing 711. Response: “11 ones: exchange 10 ones for 1 ten.”",
+        tools=[{"k": "column", "op": "+", "a": 36, "b": 45}, {"k": "numberline", "from": 30, "to": 90, "step": 5, "jumps": [[36, 76, "+40"], [76, 81, "+5"]]}],
+        support=S(["Make 36 and 45 with base 10.", "Put the ones together: 11. Exchange 10 for a ten.", "Count: 8 tens and 1 one."], ["Jump + 40 from 36 to 76.", "Jump + 5 to 81."],
+                  "“Ten ones make 1 ten.”", "Add 36 + 40 first.", [{"k": "column", "op": "+", "a": 36, "b": 45}])),
+    _gd(intro="In this box we find the area.", steps=["4 rows.", "5 squares in each row.", "4 × 5 = 20 square cm."], point="Area is rows × squares in each row: 4 × 5 = 20.",
+        ell="Frame: “The area is ___ square cm.”", tier2="Give square tiles.", watch="Writing 18 (perimeter). Response: “Area: the squares inside.”",
+        tools=[{"k": "array", "rows": 4, "cols": 5, "showTotal": True}],
+        support=S(["Cover the rectangle with 20 square tiles: 4 rows of 5."], ["Count the squares by rows: 5, 10, 15, 20."], "“4 rows of 5 squares.”", "Count 1 by 1 to check.",
+                  [{"k": "array", "rows": 4, "cols": 5, "showTotal": True}])),
+    _gd(intro="In this box we find the perimeter.", steps=["Add all 4 sides.", "6 + 2 + 6 + 2 = 16.", "Write 16 cm."], point="Perimeter is the distance all around: add all 4 sides.",
+        ell="Frame: “The perimeter is ___ cm.”", tier2="Trace round the sides with a finger.", watch="Writing 12 (area) or 8 (2 sides). Response: “All 4 sides.”",
+        tools=[{"k": "grid", "cols": 6, "rows": 2}],
+        support=S(["Lay a string all around the rectangle.", "Measure the string: 16 cm."], ["Write the length on every side.", "Add: 6 + 2 + 6 + 2."], "“Go all the way around.”",
+                  "Tick each side as you add it.", [{"k": "grid", "cols": 6, "rows": 2}])),
+    _gd(intro="In this box we multiply.", steps=["7 × 9: use 7 × 10 = 70.", "Take away 1 group of 7: 63."], point="9 is 1 less than 10, so 7 × 9 is 7 × 10 take away 7.",
+        ell="Frame: “7 × 9 = ___.”", tier2="Give a multiplication chart.", watch="Writing 16 (7 + 9). Response: “7 groups of 9.”",
+        tools=[{"k": "multchart", "col": 9, "hit": [7, 9]}, {"k": "array", "rows": 7, "cols": 10, "split": 9, "showTotal": True}],
+        support=S(["Make 7 rows of 10 counters: 70.", "Take 1 counter from each row: 63."], ["Draw 7 rows of 9 dots.", "Count in 9s."], "“7 × 10 is 70, take away 7.”", "Count in 7s 9 times.",
+                  [{"k": "array", "rows": 7, "cols": 9, "showTotal": True}])),
+]
+for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g

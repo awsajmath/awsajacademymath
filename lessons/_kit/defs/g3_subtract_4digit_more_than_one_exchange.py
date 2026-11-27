@@ -23,7 +23,7 @@ L = dict(
     warm4=[
         Wm(calc("8 × 4 ="), "32", "8 × 4 = ___", "Times facts", "fluency", calc=True),
         Wm(f'How many hundreds make 1 thousand?{fr("{B}")}', "10", "1 thousand = ___ hundreds", "Place value", "last month"),
-        Wm(calc("4,526 − 1,314 ="), "3,212", "4,526 − 1,314 = ___", "Subtract", "last week", calc=True),
+        Wm(calc("58 + 36 ="), "94", "58 + 36 = ___", "Add", "last week", calc=True),
         Wm(f'A square has sides of 5 cm. Find its perimeter.{fr("{B} cm")}', "20 cm", "A square has sides of 5 cm. Find its perimeter.",
            "Perimeter", "last term"),
     ],
@@ -56,20 +56,20 @@ L = dict(
     youdo=[
         dict(stars=1, prompt="Subtract 7,325 − 2,406.", svg=colm("7325", "2406", "−"), a="4,919"),
         dict(stars=1, prompt="Subtract 7,112 − 398. Line up the digits.", svg=colm("7112", " 398", "−"), a="6,714"),
-        dict(stars=1, prompt="Subtract 5,435 − 2,136. Use the place value chart.", svg=pvc([(5, 4, 3, 5)], cw=120, r=12),
-             work=fr("5,435 − 2,136 = {B}"), a="3,299"),
+        dict(stars=1, prompt="Subtract 6,254 − 3,178. Use the place value chart.", svg=pvc([(6, 2, 5, 4)], cw=120, r=12),
+             work=fr("6,254 − 3,178 = {B}"), a="3,076"),
         dict(stars=2, prompt="6,502 − 3,263 =", work="", calc=True, a="3,239"),
         dict(stars=2, prompt="9,100 − 4,356 =", work="", calc=True, a="4,744"),
         dict(stars=2, prompt="Find 2,103 − 1,743. Circle the correct answer.", work=mc(["1,360", "360", "460", "1,640"]), a="b) 360"),
         dict(stars=3, prompt="A jug has 1,500 ml of juice. Mo fills 2 glasses. Each glass has 258 ml. How much juice is left in the jug?",
              work=fr("{B} ml"), a="984 ml (258 + 258 = 516; 1,500 − 516 = 984)", multistep=True),
         dict(stars=3, prompt="Circle True or False for each one.",
-             work=tf_rows("8,203 − 2,456 = 5,747", "3,402 − 1,319 = 2,123", "5,000 − 1,745 = 3,255"), wide=True,
-             a="True. False (2,083). True."),
+             work=tf_rows("8,203 − 2,456 = 5,747", "4,301 − 1,276 = 3,135", "6,000 − 2,358 = 3,642"), wide=True,
+             a="True. False (3,025). True."),
     ],
     exit=[
-        dict(wide=True, prompt="Subtract 5,634 − 2,745.", svg=colm("5634", "2745", "−"), a="2,889"),
-        dict(wide=True, prompt="Subtract 1,702 − 928.", svg=colm("1702", " 928", "−"), a="774"),
+        dict(prompt="Subtract 5,634 − 2,745.", svg=colm("5634", "2745", "−"), a="2,889"),
+        dict(prompt="Subtract 1,702 − 928.", svg=colm("1702", " 928", "−"), a="774"),
     ],
 )
 
@@ -96,12 +96,12 @@ L["guide"] = {
 <h4>Show call</h4><p>Show 3,402 − 1,319 worked out. “Where did each exchange happen? How many were there?” (2)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: the 4 warm-up boxes and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“There are not enough ___, so I exchange 1 ___ for 10 ___.” “___ subtract ___ is equal to ___.”</p><h4>Support</h4><p>Place value counters (1, 10, 100, 1,000), a Th | H | T | O chart, squared paper.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: times facts (fluency), place value (last month), subtract (last week), perimeter (last term).</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: times facts (fluency), place value (last month), add (last week), perimeter (last term).</p>""",
 }
 L["warm_guide"] = _gd(intro="In this warm-up we practice 4 skills from before.",
     steps=["Read each box aloud.", "Students do box 1 and box 2.", "Then box 3 and box 4.", "Check the answers together."],
-    point="Review, not today's lesson. Rotate: times facts, place value, subtract, perimeter.",
-    ell="Point to the key word in each box: “thousand”, “perimeter”.", tier2="Multiplication chart for box 1; counters for box 2; a Th H T O grid for box 3.",
+    point="Review, not today's lesson. Rotate: times facts, place value, add, perimeter.",
+    ell="Point to the key word in each box: “thousand”, “perimeter”.", tier2="Multiplication chart for box 1; counters for box 2; base 10 blocks for box 3.",
     watch="Students who stop at box 1. Response: “Do box 2 next. Then try box 3.”")
 L["learn_guide"] = _gd(point="An exchange keeps the value the same: 1 ten is 10 ones. We exchange only when a column does not have enough.",
     ell="Pre-teach exchange, difference, column method. Gesture: hand over 1, get back 10.",
@@ -173,11 +173,11 @@ finish(L, {
              steps="1. 398: 8 under the ones. 2. Ones, tens, hundreds all need an exchange. 3. Thousands: 6. 4. Answer 6,714.",
              tell="“Line up the ones first. Look out: 3 exchanges in a row.”", ell="Frame: “The 8 goes under the ___.”",
              tier2="Label the grid Th H T O.", watch="Lining up 398 on the left. Response: “Where are the ones of 398?”", tools=[COLT("7,112", "398")]),
-        dict(intro="In this problem we subtract 5,435 − 2,136 with counters.", point="★ Exchange 1 ten (5 − 6), then 1 hundred (2 − 3): 3,299.",
-             steps="1. Ones: exchange 1 ten. 15 − 6 = 9. 2. Tens: 2 − 3: exchange 1 hundred. 12 − 3 = 9. 3. Hundreds: 3 − 1 = 2. 4. Thousands: 5 − 2 = 3.",
+        dict(intro="In this problem we subtract 6,254 − 3,178 with counters.", point="★ Exchange 1 ten (4 − 8), then 1 hundred (4 − 7): 3,076.",
+             steps="1. Ones: exchange 1 ten. 14 − 8 = 6. 2. Tens: 4 − 7: exchange 1 hundred. 14 − 7 = 7. 3. Hundreds: 1 − 1 = 0. 4. Thousands: 6 − 3 = 3.",
              tell="“Cross out a counter when you exchange it.”", ell="Frame: “I exchange 1 ___ for 10 ___.”",
-             tier2="Real counters on a chart.", watch="Writing 3,309 (forgets the tens is 2). Response: “You exchanged 1 ten. How many tens now?”",
-             tools=[PV("5,435"), COLT("5,435", "2,136")]),
+             tier2="Real counters on a chart.", watch="Writing 3,086 (forgets the tens is 4). Response: “You exchanged 1 ten. How many tens now?”",
+             tools=[PV("6,254"), COLT("6,254", "3,178")]),
         dict(intro="In this problem we subtract 6,502 − 3,263 on the grid.", point="★★ Exchanges in the ones and across the 0 tens: 3,239.",
              steps="1. Write the column on the grid. 2. Ones: 2 − 3: no tens, exchange 1 hundred, then 1 ten. 3. Keep going: 3,239.",
              tell="“A 0 in the top number: go next door.”", ell="Frame: “There are no tens, so I go to the hundreds.”",
@@ -199,11 +199,11 @@ finish(L, {
              tier2="Draw a bar: 1,500 ml, with 258 and 258 taken away.", watch="Doing only 1,500 − 258. Response: “How many glasses?”",
              tools=[{"k": "barmodel", "mode": "partwhole", "whole": 1500, "parts": [258, 258, "?"], "unit": "ml"}, COLT("1,500", "516")],
              reveals="Plans a 2-step problem. Skip if overloaded."),
-        dict(intro="In this problem we check if each subtraction is true.", point="★★★ Work out each one, or check with addition: 2,083 + 1,319 = 3,402, so 2,123 is false.",
+        dict(intro="In this problem we check if each subtraction is true.", point="★★★ Work out each one, or check with addition: 3,135 + 1,276 = 4,411, not 4,301, so it is false (4,301 − 1,276 = 3,025).",
              steps="1. Work out each subtraction. 2. Same answer: True. 3. Different answer: False.",
              tell="“Check by adding: the answer + the number you took away = the top number.”", ell="Teach True = right, False = not right.",
-             tier2="Do one line at a time on the grid.", watch="Calling 2,123 true. Response: “Add 2,123 + 1,319. Do we get 3,402?”",
-             tools=[COLT("8,203", "2,456"), COLT("3,402", "1,319")], reveals="Checks answers. Skip if overloaded."),
+             tier2="Do one line at a time on the grid.", watch="Calling 3,135 true. Response: “Add 3,135 + 1,276. Do we get 4,301?”",
+             tools=[COLT("8,203", "2,456"), COLT("4,301", "1,276"), COLT("6,000", "2,358")], reveals="Checks answers. Skip if overloaded."),
     ],
     "exit": [
         dict(intro="In this problem we subtract 5,634 − 2,745.", point="3 exchanges: 2,889.", ell="Read the problem aloud once.",
@@ -225,10 +225,73 @@ def _crop(s, dx=32):
     return s.replace(m.group(0), f'viewBox="{dx} 0 {w-dx:.0f} {h:.0f}" width="{w-dx:.0f}" height="{h:.0f}"', 1)
 
 
-L["ido"][0]["svg"] = side(_crop(pvc([(4, 0, 6, 5)], cw=104, r=11)), colm("4065", "2128", "−"))
-L["youdo"][2]["svg"] = _crop(pvc([(5, 4, 3, 5)], cw=96, r=10), dx=32)
+L["ido"][0]["svg"] = side(_crop(pvc([(4, 0, 6, 5)], cw=128, r=10)), colm("4065", "2128", "−"))  # 5 counters a row fit the cell
+L["youdo"][2]["svg"] = _crop(pvc([(6, 2, 5, 4)], cw=96, r=10), dx=32)
 for _i, _t in ((3, "6,502 − 3,263 ="), (4, "9,100 − 4,356 =")):
     L["youdo"][_i].update(prompt=f"{_t} {BOX}", work="", calc=True)
 L["youdo"][3]["wide"] = True
 L["youdo"][4]["wide"] = True
-L["youdo"][2]["svg"] = _crop(pvc([(5, 4, 3, 5)], cw=120, r=11), dx=32)
+L["youdo"][2]["svg"] = _crop(pvc([(6, 2, 5, 4)], cw=140, r=11), dx=32)  # 5 counters a row fit the cell
+
+# Visual / concrete support card for every problem (26 Nov), added to each problem's guide.
+S = lambda concrete, visual, say, ideas, tools: _gd(support=dict(concrete=concrete, visual=visual, say=say, ideas=ideas, tools=tools))
+MAKE = lambda top, bot: [f"Make {top} with place value counters on a Th | H | T | O chart.", "Start with the ones. Not enough? Swap 1 counter from the next column for 10.",
+                         f"Take away {bot}, one column at a time.", "Count what is left."]
+VIS = ["Draw the counters in a chart.", "Cross out 1 counter and draw 10 in the next column for each exchange.", "Write the new digit small above the crossed digit."]
+_SUP = {
+    "prereq": [
+        S(MAKE("402", "181"), VIS[:2], "“0 tens: exchange 1 hundred for 10 tens.”", "Do 40 − 18 first.", [PV("402"), COLT("402", "181")]),
+        S(["Take 1 hundred flat.", "Lay 10 ten rods on it: they cover it.", "Count the rods: 10."], ["Draw 1 hundred square.", "Split it into 10 strips."], "“1 hundred is 10 tens: same value.”", "Count in 10s to 100 on fingers.", [PV("100"), {"k": "bundles", "tens": 10, "ones": 0}]),
+        S(["Put a counter in each column.", "Put your finger on the right: the ones."], ["Color the ones column.", "Draw an arrow from right to left."], "“We start with the ones, so we know if we need to exchange.”", "Say the columns from the right: ones, tens, hundreds, thousands.", [COLT("4,065", "2,128")]),
+    ],
+    "ido": [
+        S(MAKE("4,065", "2,128"), VIS, "“Each crossed counter matches a crossed digit.”", "Do the ones exchange, stop, then the hundreds.", [PV("4,065"), COLT("4,065", "2,128")]),
+        S(MAKE("3,402", "1,319"), VIS, "“No tens: 1 hundred becomes 10 tens, then 1 ten becomes 10 ones.”", "Do 402 − 19 first.", [PV("3,402"), COLT("3,402", "1,319")]),
+        S(MAKE("5,000", "1,745"), VIS, "“Walk left until you find a digit. Exchange step by step.”", "Do 50 − 17 first, then 500 − 174.", [PV("5,000"), COLT("5,000", "1,745")]),
+    ],
+    "wedo": [
+        S(MAKE("4,061", "1,528"), VIS, "“You took 1 ten. Use the new tens digit.”", "Check: 2,533 + 1,528 = 4,061.", [PV("4,061"), COLT("4,061", "1,528")]),
+        S(["Make 5,435 with counters.", "For each choice, look at each column: is the top digit smaller?", "Put a sticky note on each column that needs an exchange."], ["Write each subtraction in a grid.", "Circle the columns where the top digit is smaller."],
+          "“Count the columns that need an exchange.”", "Check b) column by column with counters.", [COLT("5,435", "2,136"), COLT("5,435", "1,416")]),
+        S(["Make 6,013 with counters.", "Try to take 4 ones from 3 ones: not enough.", "Exchange and finish: 4,179."], ["Write Tiny's answer.", "Add 5,821 + 1,834: is it 6,013?"], "“The top number is the whole. Take from the top.”", "Check by adding.", [PV("6,013"), COLT("6,013", "1,834")]),
+        S(["Make the bottom number, 2,417, and the answer, 3,415, with counters.", "Put them together: 5,832.", "The hundreds: 8."], ["Write ? − 4 = 4 for the hundreds.", "Count on from 4 to find ?."], "“What do we take 4 from to leave 4?”", "Use addition: 3,415 + 2,417.", [COLT("5,832", "2,417"), {"k": "column", "op": "+", "a": 3415, "b": 2417}]),
+    ],
+    "youdo": [
+        S(MAKE("7,325", "2,406"), VIS, "“Ask in every column: are there enough?”", "Check: 4,919 + 2,406 = 7,325.", [PV("7,325"), COLT("7,325", "2,406")]),
+        S(MAKE("7,112", "398"), VIS, "“Line up the ones first. 3 exchanges in a row.”", "Label the grid Th H T O before you write.", [PV("7,112"), COLT("7,112", "398")]),
+        S(MAKE("6,254", "3,178"), VIS, "“Cross out a counter when you exchange it.”", "Do the ones, stop and check, then the tens.", [PV("6,254"), COLT("6,254", "3,178")]),
+        S(MAKE("6,502", "3,263"), VIS, "“A 0 in the top number: go next door.”", "Check: 3,239 + 3,263 = 6,502.", [PV("6,502"), COLT("6,502", "3,263")]),
+        S(MAKE("9,100", "4,356"), VIS, "“Two zeros: walk left until you find a digit.”", "Do 100 − 56 first.", [PV("9,100"), COLT("9,100", "4,356")]),
+        S(MAKE("2,103", "1,743"), VIS, "“Check the thousands: 1 − 1 = 0.”", "Add each choice to 1,743. Which makes 2,103?", [PV("2,103"), COLT("2,103", "1,743")]),
+        S(["Fill a jug with 1,500 ml of water (or use 15 cubes, 1 cube = 100 ml).", "Pour 2 glasses of 258 ml: 516 ml.", "Subtract: 1,500 − 516 = 984 ml."], ["Draw a bar: 1,500 ml.", "Mark 258 and 258.", "The rest is ?"],
+          "“First how much is poured. Then how much is left.”", "Do step 1, stop, check, then step 2.", [{"k": "barmodel", "mode": "partwhole", "whole": 1500, "parts": [258, 258, "?"], "unit": "ml", "answer": 984}, COLT("1,500", "516")]),
+        S(["Work out each line with counters or the column method.", "Same answer: True. Different: False."], ["Check each line by adding: answer + bottom number = top number."], "“Adding checks subtracting.”", "Do 1 line at a time; cover the others.", [COLT("4,301", "1,276"), {"k": "column", "op": "+", "a": 3135, "b": 1276}]),
+    ],
+    "exit": [
+        S(MAKE("5,634", "2,745"), VIS[:2], "“Not enough? Exchange.”", "Exit ticket: support only after the student tries alone.", [PV("5,634"), COLT("5,634", "2,745")]),
+        S(MAKE("1,702", "928"), VIS[:2], "“No tens: exchange 1 hundred first.”", "Exit ticket: support only after the student tries alone.", [PV("1,702"), COLT("1,702", "928")]),
+    ],
+}
+for _sec, _ss in _SUP.items():
+    assert len(_ss) == len(L[_sec]), _sec
+    for _p, _s in zip(L[_sec], _ss):
+        _p["guide"] = str(_p.get("guide", "")) + _s
+
+# Warm-up teacher wording, tools and support for each of the 4 boxes (26 Nov).
+L["warm4_guides"] = [
+    _gd(intro="In this box we multiply 8 by 4.", steps=["Read 8 × 4.", "Double 8: 16. Double again: 32.", "Write 32."], point="× 4 is double, then double again.",
+        ell="Frame: “8 × 4 = ___.”", tier2="Multiplication chart.", watch="Writing 12 (adds). Response: “8 groups of 4.”", tools=[{"k": "multchart", "hit": [8, 4]}, {"k": "array", "rows": 8, "cols": 4, "showTotal": True}],
+        support=dict(concrete=["Make 8 rows of 4 counters.", "Count in 4s: 4, 8 ... 32."], visual=["Draw 8 rows of 4 dots.", "Count in 4s."], say="“Double 8 is 16. Double 16 is 32.”", ideas="Use 4 × 8: the same answer.", tools=[{"k": "array", "rows": 8, "cols": 4, "showTotal": True}])),
+    _gd(intro="In this box we say how many hundreds make 1 thousand.", steps=["Show 1 thousand counter.", "Swap it for 10 hundred counters.", "Write 10."], point="1 thousand is 10 hundreds: today we exchange 1 thousand for 10 hundreds.",
+        ell="Frame: “1 thousand is ___ hundreds.”", tier2="Place value counters.", watch="Writing 100 or 1,000. Response: “Count the hundreds: 100, 200 ... 1,000.”", tools=[PV("1,000")],
+        support=dict(concrete=["Stack 10 hundred flats: a thousand cube.", "Count the flats: 10."], visual=["Draw 10 hundred squares.", "Count in 100s to 1,000."], say="“10 hundreds make 1 thousand.”", ideas="Count in 100s on a number line to 1,000.",
+                     tools=[{"k": "numberline", "from": 0, "to": 1000, "step": 100, "labels": "all"}])),
+    _gd(intro="In this box we add 58 and 36.", steps=["Ones: 8 + 6 = 14. Exchange 10 ones.", "Tens: 5 + 3 + 1 = 9.", "Write 94."], point="14 ones is 1 ten and 4 ones, so the tens go up by 1.",
+        ell="Frame: “58 + 36 = ___.”", tier2="Base 10 blocks.", watch="Writing 814 (no exchange). Response: “14 ones: exchange 10 ones.”", tools=[{"k": "column", "op": "+", "a": 58, "b": 36}],
+        support=dict(concrete=["Make 58 and 36 with base 10 blocks.", "Exchange 10 ones for 1 ten.", "Count: 9 tens, 4 ones."], visual=["Draw a number line.", "Jump 30 from 58 to 88, then 6 to 94."], say="“10 ones make 1 ten.”",
+                     ideas="Round to check: 60 + 40 = 100, close.", tools=[{"k": "numberline", "from": 50, "to": 100, "step": 1, "labels": [50, 58, 88, 94, 100], "jumps": [[58, 88, "+30"], [88, 94, "+6"]]}])),
+    _gd(intro="In this box we find the perimeter of a square.", steps=["A square has 4 equal sides.", "5 + 5 + 5 + 5 = 20.", "Write 20 cm."], point="Perimeter is the distance all the way round, so we add the 4 sides.",
+        ell="Frame: “The perimeter is ___ cm.”", tier2="Draw the square and label each side.", watch="Writing 25 (area). Response: “Perimeter goes round the edge.”", tools=[{"k": "grid", "cols": 7, "rows": 7}],
+        support=dict(concrete=["Make a square with 4 straws of 5 cm.", "Lay them in a line: 20 cm."], visual=["Draw the square.", "Write 5 on each side.", "Count on in 5s round it."], say="“Walk round the edge: 5, 10, 15, 20.”", ideas="Use 4 × 5 = 20.", tools=[{"k": "grid", "cols": 7, "rows": 7}])),
+]
+for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g

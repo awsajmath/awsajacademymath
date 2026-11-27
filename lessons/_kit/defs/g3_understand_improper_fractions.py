@@ -312,3 +312,85 @@ L["warm4"] = [
          slide="Write the multiplication: ___ × ___ = 12", strand="Multiply", when="last month", calc=False),
 ]
 L["student_intro"] = "In this lesson we will count equal parts past 1 whole. We will name improper fractions."
+
+# ---------- Visual / concrete support card for every problem (QA 27 Nov) ----------
+SP = lambda concrete, visual, say, ideas, tools: dict(concrete=concrete, visual=visual, say=say, ideas=ideas, tools=tools)
+FB = lambda d, k, bars: {"k": "fractionbar", "den": d, "shaded": k, "bars": bars}
+_PW = {2: "halves", 3: "thirds", 4: "quarters", 5: "fifths", 6: "sixths", 10: "tenths"}
+
+
+def CNT(d, k, ideas=None):
+    """support: count k d-ths across whole bars."""
+    w, r = divmod(k, d)
+    bars = w + (1 if r else 0)
+    tail = f"{w} wholes and {r} {_PW[d]}" if r else f"{w} whole{'s' if w != 1 else ''}"
+    return SP([f"Take {k} {_PW[d]} pieces.", f"Fill whole strips: {d} pieces make 1 whole.", f"Count: {tail}."],
+              [f"Draw {bars} bars, each cut into {d} parts.", f"Shade {k} parts: fill each bar before the next.", f"Count all the shaded parts: {k} over {d}."],
+              f"“There are {d} {_PW[d]} in 1 whole. Count every part across the wholes.”",
+              ideas or f"Count on in {d}s: one {d} for each whole.", [FB(d, k, bars)])
+
+
+_SUP = {
+    "prereq": [
+        SP(["Fold a paper strip into 3 equal parts.", "Count the parts: 3."], ["Draw a bar in 3 parts.", "Number them 1, 2, 3."], "“3 thirds make 1 whole.”", "Touch each part as you count.", [FB(3, 3, 1)]),
+        SP(["Put 4 quarter pieces on a whole strip.", "The strip is full: 1 whole."], ["Draw a bar in 4 parts.", "Shade all 4."], "“All the parts of a whole make 1 whole.”", "Try 3 thirds and 5 fifths too.", [FB(4, 4, 1)]),
+        SP(["Put quarter pieces on a strip one at a time.", "Say each one: 1 quarter, 2 quarters, 3 quarters, 4 quarters."], ["Draw a line 0 to 1 in quarters.", "Write each fraction under its mark."],
+           "“The denominator stays 4. Only the numerator counts on.”", "Clap on each quarter as you count.", [{"k": "numberline", "from": 0, "to": 1, "den": 4}]),
+    ],
+    "ido": [CNT(4, 12),
+            SP(["Make 3 whole strips of thirds, 3 of fifths, 3 of tenths.", "Count the parts in each row: 9, 15, 30.", "Every row is 3 wholes."], ["Draw 3 rows of 3 bars.", "Cut each row into a different number of parts."],
+               "“The same 3 wholes, cut into different parts. The denominator is the parts in 1 whole.”", "Lay 3 whole strips next to each row.", [FB(3, 9, 3), FB(5, 15, 3), FB(10, 30, 3)]),
+            SP(["Walk a floor line 0 to 2 in quarters.", "Count 5 quarter steps.", "You passed 1 whole: 1 and 1 quarter."], ["Draw 2 lines lined up: wholes on top, quarters below.", "Mark 5 quarters on the bottom.", "Look up: 1 and 1 quarter."],
+               "“A point has 2 names: 5 quarters and 1 and 1 quarter.”", "Count the jumps aloud from 0.", [{"k": "numberline", "from": 0, "to": 2, "den": 4, "marks": ["5/4"]}])],
+    "wedo": [CNT(3, 12),
+             SP(["Count the shaded halves in the first picture: 5.", "Count the shaded quarters in the second: 9."], ["Number the shaded parts.", "Write the number of shaded parts over the parts in 1 bar."],
+                "“The denominator is the parts in ONE bar. The numerator counts every shaded part.”", "Do the halves first, then the quarters.", [FB(2, 5, 3), FB(4, 9, 3)]),
+             SP(["Fill 1 strip with 6 sixths: 1 whole.", "Add 1 more sixth on a new strip.", "That is 7 sixths: 1 and 1 sixth, not 2."], ["Draw a line 0 to 2 in sixths.", "Mark 6 sixths and 7 sixths.", "Mark 12 sixths: that is 2."],
+                "“1 more part is not 1 more whole.”", "Ask: how many sixths make 2 wholes?", [FB(6, 7, 2), {"k": "numberline", "from": 0, "to": 2, "den": 6, "marks": ["7/6", 2]}]),
+             SP(["Make each fraction with pieces.", "Does it fill 1 whole strip or more? Then it is improper."], ["For each card, compare the top and bottom numbers.", "Top same or bigger: tick it."],
+                "“Same as or greater than: 5 fifths counts too.”", "Sort the cards into 2 piles: less than 1 whole, 1 whole or more.", [FB(4, 7, 2), FB(5, 5, 1)])],
+    "youdo": [CNT(4, 8, "Do 4 quarters first: 1 whole."),
+              SP(["Take 12 counters.", "Make groups of 2, then 4, then 6.", "Count the groups: 6, 3, 2 wholes."], ["Draw 12 dots.", "Ring groups of the denominator.", "Count the rings."],
+                 "“The denominator is the parts in 1 whole. Count groups of that size.”", "Start with 12 halves: count in 2s.", [FB(2, 12, 6), FB(4, 12, 3), FB(6, 12, 2)]),
+              SP(["Count the shaded thirds: 8.", "Count the shaded fifths: 12."], ["Number the shaded parts.", "Write the count over the parts in 1 bar."], "“The denominator is the parts in ONE bar.”", "Do the thirds first.", [FB(3, 8, 3), FB(5, 12, 3)]),
+              SP(["Take 5 third pieces: fill 1 strip with 3, put 2 on the next.", "Take 8 fifth pieces: fill 1 strip with 5, put 3 on the next."], ["Shade 1 whole bar first.", "Shade the rest on the next bar."],
+                 "“5 thirds is more than 1 whole: fill one bar, then 2 more.”", "Count as you shade: 1, 2, 3 ...", [FB(3, 5, 2), FB(5, 8, 2)]),
+              SP(["Walk a floor line 0 to 3 in thirds.", "Say each step: 1 third, 2 thirds, 3 thirds ...", "Write the missing ones."], ["Draw the line.", "Write every third under its mark."],
+                 "“After 3 thirds we keep counting: 4 thirds, 5 thirds.”", "Chorus the count.", [{"k": "numberline", "from": 0, "to": 3, "den": 3}]),
+              SP(["Take 15 counters. Make groups of 3: 5. Groups of 5: 3.", "Take 20 counters. Make groups of 10: 2."], ["Draw the dots.", "Ring groups of the denominator.", "Count the rings."],
+                 "“Count groups the size of the denominator.”", "Count in 3s, 5s, 10s on fingers.", [FB(3, 15, 5), FB(5, 15, 3), FB(10, 20, 2)]),
+              SP(["Take 11 third pieces.", "Fill strips: 3 full strips and 2 pieces left.", "11 thirds is 3 and 2 thirds."], ["Draw 4 bars in thirds.", "Shade 11 parts: fill each bar first."],
+                 "“One picture, 2 names: 11 thirds and 3 and 2 thirds.”", "Count the parts, then count the full bars.", [FB(3, 11, 4)]),
+              SP(["Make 1 whole with sixths: 6 pieces.", "Make 3 wholes: 18 pieces.", "Keep the cards with 7 to 17 sixths."], ["Draw a line 0 to 4 in sixths.", "Mark 6 sixths and 18 sixths.", "Mark each card. Circle the ones between."],
+                 "“1 is 6 sixths and 3 is 18 sixths.”", "Write 1 and 3 as sixths first.", [{"k": "numberline", "from": 0, "to": 4, "den": 6, "marks": [1, 3, "13/6", "17/6"]}])],
+    "exit": [CNT(4, 12, "Exit ticket: support only after the student tries alone."),
+             SP(["Make each fraction with pieces.", "Does it fill 1 whole strip or more?"], ["Compare the top and bottom numbers on each card."],
+                "“Same as or greater than: improper.”", "Exit ticket: support only after the student tries alone.", [FB(5, 5, 1), FB(4, 7, 2)])],
+}
+for _sec, _ss in _SUP.items():
+    assert len(_ss) == len(L[_sec]), _sec
+    for _p, _s in zip(L[_sec], _ss):
+        _p["guide"] = _p.get("guide", "") + _gd(support=_s)
+
+# ---------- Warm-up teacher wording, tools and support for each of the 4 boxes (QA 27 Nov) ----------
+L["warm4_guides"] = [
+    _gd(intro="In this box we add 57 + 26.", steps=["Add the tens: 50 + 20 = 70.", "Add the ones: 7 + 6 = 13.", "70 + 13 = 83."],
+        point="13 ones is 1 ten and 3 ones, so 83.", ell="Frame: “57 + 26 = ___.”", tier2="Give base 10 blocks.",
+        watch="Writing 713. Response: “13 ones is 1 ten and 3 ones.”", tools=[{"k": "column", "op": "+", "a": 57, "b": 26}],
+        support=SP(["Build 57 and 26 with rods and cubes.", "Put the cubes together: 13. Exchange 10 for a rod.", "Count: 8 tens, 3 ones."], ["Draw a number line.", "Jump 20 from 57 to 77.", "Jump 6 to 83."],
+                   "“10 ones make 1 ten.”", "Make 57 + 3 = 60 first, then add 23.", [{"k": "numberline", "from": 50, "to": 90, "step": 10, "open": True, "jumps": [[57, 77, "+20"], [77, 83, "+6"]]}])),
+    _gd(intro="In this box we change QR 1 into dirhams.", steps=["QR 1 is 100 dirhams.", "Write 100."],
+        point="100 dirhams make QR 1.", ell="Frame: “QR 1 = ___ dirhams.”", tier2="Give a play QR 1 note and dirham coins.",
+        watch="Writing 10. Response: “How many 1 dh coins make QR 1? 100.”", tools=[{"k": "coins", "coins": [50, 50], "bills": [1], "grade": "Grade 3", "total": False}],
+        support=SP(["Put a QR 1 note next to 2 coins of 50 dh.", "50 + 50 = 100 dh: the same as QR 1."], ["Draw the note and the 2 coins.", "Write = between them."],
+                   "“QR 1 and 100 dirhams are the same money.”", "Swap 4 coins of 25 dh for the note too.", [{"k": "coins", "coins": [50, 50], "bills": [1], "grade": "Grade 3", "total": False}])),
+    _gd(intro="In this box we compare 2 sixths and 5 sixths.", steps=["Both are sixths: same-size parts.", "5 parts is more than 2 parts.", "Circle 5 sixths."],
+        point="Same denominator: the parts are the same size, so more parts is greater.", ell="Frame: “5 sixths is greater than 2 sixths.”", tier2="Give a sixths strip.",
+        watch="Circling 2 sixths. Response: “Which has more shaded?”", tools=[{"k": "fractionbar", "den": 6, "shaded": 2}, {"k": "fractionbar", "den": 6, "shaded": 5}],
+        support=SP(["Shade 2 and 5 parts on 2 sixths strips.", "Lay them side by side."], ["Draw 2 bars in 6 parts.", "Shade 2 and 5."], "“Same-size parts: count the parts.”", "Use 6 cubes: 2 red, then 5 red.", [{"k": "fractionbar", "den": 6, "shaded": 5}])),
+    _gd(intro="In this box we write the multiplication for an array.", steps=["Count the rows: 3.", "Count in each row: 4.", "Write 3 × 4 = 12."],
+        point="An array is equal rows: 3 rows of 4 is 3 × 4.", ell="Frame: “___ rows of ___ is 12.”", tier2="Give 12 counters to make the array.",
+        watch="Writing 3 + 4 = 12. Response: “3 rows of 4 is 3 groups of 4: ×.”", tools=[{"k": "array", "rows": 3, "cols": 4}],
+        support=SP(["Make 3 rows of 4 counters.", "Count the rows, then the counters in a row."], ["Draw the array.", "Ring each row."], "“Rows × in each row = total.”", "Turn the array: 4 rows of 3 is 12 too.", [{"k": "array", "rows": 3, "cols": 4}])),
+]
+for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g

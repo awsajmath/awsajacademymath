@@ -12,7 +12,7 @@ WARM4 = [
     calc("4 × 3 =", "12", "Multiply", "fluency"),
     Wm(wq("Write the number.", None, "300 + 40 + 5 = {B}"), "345", "300 + 40 + 5 = ___", "Place value", "last week"),
     calc("46 + 27 =", "73", "Add", "last term"),
-    Wm(wq("Write &lt;, &gt; or =.", None, "5 × 10 {B} 45"), "&gt;", "5 × 10 ___ 45", "Compare", "last month"),
+    Wm(wq("Write &lt;, &gt; or =.", None, "5 × 10 {B} 45"), ">", "5 × 10 ___ 45", "Compare", "last month"),
 ]
 
 L = dict(
@@ -67,8 +67,8 @@ L = dict(
              multistep=True),
     ],
     exit=[
-        dict(wide=True, prompt="Find 8 × 6. Use a 3s fact.", work=frs("8 × 3 = {B}", "8 × 6 = {B}"), a="24; 48"),
-        dict(wide=True, prompt="Find the answer.", work=big("30 ÷ 6 ="), calc=True, a="5"),
+        dict(prompt="Find 6 × 6. Use a 3s fact.", work=frs("6 × 3 = {B}", "6 × 6 = {B}"), calc=False, a="18; 36"),
+        dict(prompt="Find the answer.", work=fr("60 ÷ 6 = {B}"), calc=False, a="10"),
     ],
 )
 L["student_intro"] = "In this lesson we will multiply and divide by 6. We use equal groups, arrays and the 3s facts."
@@ -98,7 +98,7 @@ L["guide"] = guide(
     stuck="Give a known 3s fact and ask them to double it. Then show why on the array split down the middle.",
     indep="Check every student's first ★ problem within 2 minutes. Counters, multiplication charts and grid paper on the tables.",
     skip="Protect: equal groups, the array facts and ÷ 6 (★ and ★★). Leave the ribbon problem and Tiny's counters until × and ÷ 6 are secure.",
-    exits=["24; 48. Shows: builds a 6s fact by doubling the 3s.", "5. Shows: divides by 6 (inverse of 5 × 6 = 30)."],
+    exits=["18; 36. Shows: builds a 6s fact by doubling the 3s.", "10. Shows: divides by 6 (inverse of 10 × 6 = 60)."],
     show="Show the 6 × 7 array: “Write all 4 facts this array shows.” (6 × 7, 7 × 6, 42 ÷ 6, 42 ÷ 7)",
     stems="“There are ___ groups of 6, so ___ altogether.” “___ × 3 = ___, so ___ × 6 = ___.” “___ ÷ 6 = ___ because 6 × ___ = ___.”",
     support="Counters, plates, a multiplication chart, arrays on grid paper.",
@@ -170,9 +170,74 @@ attach(L, {
           reveals="Uses the 6s to explain. Skip if overloaded.", tools=[CNT_T(25)]),
     ],
     "exit": [
-        N("In this problem we use a 3s fact.", "8 × 3 = 24, double: 48.", ["8 × 3 = 24.", "Double: 48."], "Read the question aloud.", "Read aloud; no prompting.",
-          "Writing 30. Note it.", reveals="Builds a 6s fact from the 3s."),
-        N("In this problem we divide by 6.", "6 × 5 = 30, so 30 ÷ 6 = 5.", ["Think: 6 × ___ = 30.", "Write 5."], "Read the question aloud.", "Read aloud.",
-          "Writing 6 or 24. Note it.", reveals="Divides by 6 with the inverse."),
+        N("In this problem we use a 3s fact.", "6 × 3 = 18, double: 36.", ["6 × 3 = 18.", "Double: 36."], "Read the question aloud.", "Read aloud; no prompting.",
+          "Writing 24 (18 + 6). Note it.", reveals="Builds a 6s fact from the 3s.", tools=[ARR_T(6, 6), MC_T(6)]),
+        N("In this problem we divide by 6.", "6 × 10 = 60, so 60 ÷ 6 = 10.", ["Think: 6 × ___ = 60.", "Write 10."], "Read the question aloud.", "Read aloud.",
+          "Writing 54 or 6. Note it.", reveals="Divides by 6 with the inverse.", tools=[BAR_T(60, 6, 10), MC_T(6)]),
     ],
 })
+
+# Visual / concrete support card for every problem (26 Nov), added to each problem's guide.
+from lessons import _gd as _gd0
+S = lambda concrete, visual, say, ideas, tools: _gd0(support=dict(concrete=concrete, visual=visual, say=say, ideas=ideas, tools=tools))
+SPL3 = lambda r: {"k": "array", "rows": r, "cols": 6, "split": 3, "showTotal": True}
+_SUP = {
+    "prereq": [
+        S(["Make 5 cups with 3 counters in each.", "Count in 3s: 3, 6, 9, 12, 15."], ["Draw 5 rows of 3 dots.", "Count in 3s."], "“5 × 3 is 5 groups of 3.”", "Count in 3s on fingers: 1 finger a group.", [EQG_T(5, 3)]),
+        S(["Make 8 cups of 3 counters.", "Count 4 cups: 12. The other 4 cups: 12 again.", "12 + 12 = 24."], ["Draw 8 rows of 3 dots.", "Ring 4 rows, then the other 4.", "Double 12."], "“8 × 3 is double 4 × 3.”", "Start from 4 × 3 = 12.", [ARR_T(8, 3)]),
+        S(["Take 12 counters.", "Move 3 at a time into a cup.", "Count the cups: 4."], ["Ring groups of 3 on the picture.", "Count the rings."], "“Groups of 3: how many groups?”", "Count 3, 6, 9, 12 on fingers: 4 fingers.", [CNT_T(12), EQG_T(4, 3)]),
+    ],
+    "ido": [
+        S(["Fill 4 egg boxes (or cups) with 6 counters each.", "Count in 6s: 6, 12, 18, 24."], ["Draw 4 boxes with 6 dots each.", "Write 6 under each box.", "Count on in 6s."],
+          "“4 groups of 6. Count in 6s, not 1s.”", "Count 1 box of 6 first, then add a box at a time.", [EQG_T(4, 6)]),
+        S(["Make 9 rows of 3 red counters: 27.", "Make 9 rows of 3 yellow counters beside them.", "Count all: 54."], ["Draw 9 rows of 6 dots.", "Draw a line down the middle.", "Each half is 9 × 3."],
+          "“6 is double 3. So 9 × 6 is double 9 × 3.”", "Check: 10 rows of 6 is 60. Take 1 row away: 54.", [SPL3(9)]),
+    ],
+    "wedo": [
+        S(["Put 6 plates on the table.", "Give 1 strawberry (counter) to each plate, then again.", "Stop at 24. Count 1 plate: 4."], ["Draw 6 circles.", "Draw 1 dot in each, again and again, to 24.", "Count 1 circle."],
+          "“Sharing: every plate gets the same.”", "Try 12 on 6 plates first: 2 each.", [EQG_T(6, 4), BAR_T(24, 6, 4)]),
+        S(["Make 6 rows of 7 counters.", "Count the rows and the columns.", "Turn the tray: 7 rows of 6."], ["Draw the array.", "Ring the rows: 6 rows of 7.", "Ring the columns: 7 columns of 6."],
+          "“1 array, 4 facts. The total, 42, starts each ÷ fact.”", "Write the 2 × facts first.", [ARR_T(6, 7)]),
+        S(["Make 3 rows of 6. Turn it: 6 rows of 3. Same counters: true.", "Take 42 counters. Share into 6 groups: 7. Try 6 counters into 42 groups: no."], ["Draw the 3 by 6 array and turn it.", "Draw 42 shared into 6 groups."],
+          "“× turns around. ÷ does not.”", "Test 1 line at a time.", [ARR_T(3, 6), BAR_T(42, 6, 7)]),
+    ],
+    "youdo": [
+        S(["Take 5 dice (or 5 cards with 6 dots).", "Count in 6s: 6, 12, 18, 24, 30."], ["Draw 5 groups of 6 dots.", "Count in 6s."], "“5 groups of 6.”", "Use 5 × 6 = half of 10 × 6.", [EQG_T(5, 6)]),
+        S(["Take 30 counters.", "Put 6 in each bag (cup).", "Count the bags: 5."], ["Ring groups of 6 on the picture.", "Count the rings."], "“Grouping: bags OF 6. How many bags?”", "Count 6, 12, 18, 24, 30 on fingers: 5.", [CNT_T(30), EQG_T(5, 6)]),
+        S(["Make 7 rows of 3 red counters: 21.", "Add 7 rows of 3 yellow beside them.", "Count all: 42."], ["Draw 7 rows of 6 dots.", "Split each row in half: 3 and 3."], "“7 × 3 = 21. Double 21 is 42.”", "Use 5 × 6 = 30, then 2 more 6s.", [SPL3(7)]),
+        S(["Make 4 rows of 6 counters.", "Count rows, then columns.", "Turn the tray: 6 rows of 4."], ["Draw the array.", "Ring the rows, then the columns."], "“The total, 24, goes first in each ÷ fact.”", "Write 4 × 6 = 24 first.", [ARR_T(4, 6)]),
+        S(["Make 8 rows of 3 counters: 24.", "Make 8 more rows of 3 beside them.", "Count all: 48."], ["Draw 8 rows of 6 dots.", "Split each row in half."], "“Double 24 is 48.”", "Cross out the answers that are not double 24.", [SPL3(8)]),
+        S(["Make rows of 6 counters (6 children in a row).", "10 rows: 60. 1 more row: 66.", "Count the rows: 11."], ["Draw a number line 0 to 66.", "Jump in 6s.", "Count the jumps."], "“10 rows is 60. 6 more is 1 more row.”", "Use 10 × 6 = 60 first.", [NL_T(0, 66, 6)]),
+        S(["Cut a red strip 6 cm long.", "Cut 7 more strips of 6 cm for the blue ribbon.", "Lay all strips in a line and count: 48 cm."], ["Draw 1 red bar of 6.", "Draw a blue bar of 7 parts of 6.", "Add the bars."],
+          "“7 times as long: 7 × 6. Then add the red ribbon.”", "Do step 1, stop, then step 2.", [EQG_T(7, 6), {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [42, 6], "answer": 48}]),
+        S(["Take 25 counters and 6 plates.", "Share 1 at a time.", "4 on each plate, 1 left over."], ["Draw a number line in 6s: 24, 30.", "Mark 25: it is not on a jump."], "“25 is not in the 6s count, so it does not share equally.”", "Try 24 counters: they share.", [CNT_T(25), EQG_T(6, 4, 1)]),
+    ],
+    "exit": [
+        S(["Make 6 rows of 3 counters: 18.", "Make 6 more rows of 3 beside them: 36."], ["Draw 6 rows of 6 dots.", "Split each row in half."], "“Double 18 is 36.”", "Exit ticket: support only after the student tries alone.", [SPL3(6)]),
+        S(["Take 60 counters.", "Share them into 6 cups.", "Count 1 cup: 10."], ["Draw a bar of 60 in 6 equal parts."], "“6 × 10 = 60, so 60 ÷ 6 = 10.”", "Exit ticket: support only after the student tries alone.", [BAR_T(60, 6, 10)]),
+    ],
+}
+for _sec, _ss in _SUP.items():
+    assert len(_ss) == len(L[_sec]), _sec
+    for _p, _s in zip(L[_sec], _ss):
+        _p["guide"] = str(_p.get("guide", "")) + _s
+
+# Warm-up teacher wording, tools and support for each of the 4 boxes (26 Nov).
+L["warm4_guides"] = [
+    gd(intro="In this box we multiply 4 by 3.", steps=["Read 4 × 3.", "Count in 3s 4 times: 3, 6, 9, 12.", "Write 12."], point="4 × 3 is 4 groups of 3.",
+       ell="Frame: “4 × 3 = ___.”", tier2="Multiplication chart, 3s column.", watch="Writing 7 (adds). Response: “4 groups of 3.”", tools=[MC_T(3), EQG_T(4, 3)],
+       support=dict(concrete=["Make 4 cups of 3 counters.", "Count in 3s."], visual=["Draw 4 rows of 3 dots."], say="“4 groups of 3 is 12.”", ideas="Count in 3s on fingers.", tools=[EQG_T(4, 3)])),
+    gd(intro="In this box we put the parts together.", steps=["300 is 3 hundreds.", "40 is 4 tens. 5 is 5 ones.", "Write 345."], point="Each part goes in its own place: hundreds, tens, ones.",
+       ell="Frame: “300 + 40 + 5 = ___.”", tier2="Base 10 blocks or arrow cards.", watch="Writing 30045. Response: “Put each digit in its place.”", tools=[{"k": "pvchart", "digits": 345}],
+       support=dict(concrete=["Lay arrow cards 300, 40 and 5 on top of each other.", "Read the number: 345."], visual=["Draw a place value chart.", "Write 3, 4, 5 in the places."], say="“3 hundreds, 4 tens, 5 ones.”",
+                    ideas="Build it with base 10 blocks.", tools=[{"k": "pvchart", "digits": 345}])),
+    gd(intro="In this box we add 46 and 27.", steps=["Ones: 6 + 7 = 13. Exchange 10 ones.", "Tens: 4 + 2 + 1 = 7.", "Write 73."], point="13 ones is 1 ten and 3 ones, so the tens go up by 1.",
+       ell="Frame: “46 + 27 = ___.”", tier2="Base 10 blocks.", watch="Writing 613 (no exchange). Response: “13 ones: exchange 10 ones.”", tools=[{"k": "column", "op": "+", "a": 46, "b": 27}],
+       support=dict(concrete=["Make 46 and 27 with base 10 blocks.", "Exchange 10 ones for 1 ten.", "Count: 7 tens, 3 ones."], visual=["Draw a number line.", "Jump 20 from 46 to 66, then 7 to 73."], say="“10 ones make 1 ten.”",
+                    ideas="Round to check: 50 + 30 = 80, close.", tools=[NL_T(40, 80, 1, labels=[40, 46, 66, 73, 80], jumps=[[46, 66, "+20"], [66, 73, "+7"]])])),
+    gd(intro="In this box we compare.", steps=["Work out 5 × 10 = 50.", "Compare 50 and 45.", "50 is greater: write &gt;."], point="Work out each side first, then compare the numbers.",
+       ell="Frame: “50 is greater than 45.”", tier2="A number line 40 to 55.", watch="Writing &lt; because 5 is less than 45. Response: “Work out 5 × 10 first.”", tools=[{"k": "compare", "a": 50, "b": 45}],
+       support=dict(concrete=["Make 5 rods of 10: 50.", "Make 45: 4 rods and 5 cubes.", "Which is more?"], visual=["Draw a number line 40 to 55.", "Mark 45 and 50."], say="“5 × 10 is 50. 50 is greater than 45.”",
+                    ideas="Say it with the hand mouth open to 50.", tools=[{"k": "compare", "a": 50, "b": 45}])),
+]
+for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g

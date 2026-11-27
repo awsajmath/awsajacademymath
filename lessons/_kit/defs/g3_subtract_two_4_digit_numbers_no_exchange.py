@@ -26,9 +26,9 @@ L = dict(
         dict(q=big("6 × 8 ="), a="48", slide="6 × 8 = ___", strand="Multiply", when="fluency", calc=True),
         dict(q=f'What time is it?<div class="vis">{svg.clock(3, 45, r=58)}</div>{fr("{B}")}', a="3:45 (quarter to 4)",
              slide="What time does the clock show?", strand="Time", when="last term"),
-        dict(q=f'Count the money.<div class="vis">{money_svg([10, 5], [50, 25], grade="Grade 3")}</div>{fr("QR {B} and {B} dh")}', a="QR 15 and 75 dh",
+        dict(q=f'Count the money.<div class="vis">{money_svg([10, 5], [50, 25], grade="Grade 2")}</div>{fr("QR {B} and {B} dh")}', a="QR 15 and 75 dh",
              slide="Count the money: QR 10, QR 5, 50 dh, 25 dh. QR ___ and ___ dh", strand="Money", when="last month"),
-        dict(q=f'Compare. Write &lt;, &gt; or =.{big("3/8 {B} 5/8")}', a="3/8 &lt; 5/8", slide="Compare 3/8 and 5/8: <, > or =",
+        dict(q=f'Compare. Write &lt;, &gt; or =.{big("3/8 {B} 5/8")}', a="3/8 < 5/8", slide="Compare 3/8 and 5/8: <, > or =",
              strand="Fractions", when="last week"),
     ],
     prereq=[
@@ -41,19 +41,19 @@ L = dict(
         vocab=[("subtract", "take away the bottom number from the top number"),
                ("column method", "line up the digits; start with the ones"),
                ("difference", "the answer when we subtract")],
-        svg=side(pvsub(4562, 3152, cw=96, r=11), S(4562, 3152, ans=1410, sq=46)),
+        svg=side(pvsub(4562, 3152, cw=126, r=11), S(4562, 3152, ans=1410, sq=46)),
         rule="Make only the greater number. Line up the digits. Start with the ones. Subtract each place.",
         stem="___ ones subtract ___ ones is equal to ___ ones.",
     ),
     ido=[
-        dict(wide=True, prompt="Subtract 7,438 − 7,206. Use the place value chart.", svg=cstack(pvsub(7438, 7206, cw=130, r=15), S(7438, 7206, sq=46)),
+        dict(wide=True, prompt="Subtract 7,438 − 7,206. Use the place value chart.", svg=cstack(pvsub(7438, 7206, cw=130, r=11), S(7438, 7206, sq=46)),
              a="232"),
         dict(prompt="Subtract 5,647 − 2,406.", svg=S(5647, 2406), a="3,241"),
         dict(prompt="Ali walks 8,850 steps. Huda walks 4,810 steps. How many more steps does Ali walk?",
              svg=cmpbars("Ali", 8850, "Huda", 4810), work=fr(f"8,850 − 4,810 = {BOX}"), a="4,040 steps"),
     ],
     wedo=[
-        dict(wide=True, prompt="Subtract 2,154 − 1,021. Make only 2,154. Cross out 1,021.", svg=cstack(pvsub(2154, 1021, cw=130, r=15), S(2154, 1021, sq=46)),
+        dict(wide=True, prompt="Subtract 2,154 − 1,021. Make only 2,154. Cross out 1,021.", svg=cstack(pvsub(2154, 1021, cw=130, r=11), S(2154, 1021, sq=46)),
              a="1,133"),
         dict(prompt="Kim writes 2,815 − 514 like this. Is Kim correct? Explain why.", svg=S(2815, 514, shift_b=1, ans=None),
              work=choices(["Yes", "No"]) + fr(f"2,815 − 514 = {BOX}"),
@@ -66,7 +66,7 @@ L = dict(
     youdo=[
         dict(stars=1, prompt="Subtract 9,316 − 7,205.", svg=S(9316, 7205), a="2,111"),
         dict(stars=1, prompt="Subtract 4,927 − 315. Line up the digits.", svg=S(4927, 315), a="4,612"),
-        dict(stars=1, prompt="Subtract 3,412 − 1,201. Use the place value chart.", svg=pvsub(3412, 1201, cw=100, r=15), work=fr(f"3,412 − 1,201 = {BOX}"),
+        dict(stars=1, prompt="Subtract 3,412 − 1,201. Use the place value chart.", svg=pvsub(3412, 1201, cw=130, r=11), work=fr(f"3,412 − 1,201 = {BOX}"),
              a="2,211"),
         dict(stars=2, prompt=f"8,061 − 3,060 = {BOX}", work="", calc=True, a="5,001"),
         dict(stars=2, prompt="Circle all the subtractions that are equal to 2,000.",
@@ -124,7 +124,7 @@ L["learn_guide"] = _gd(intro="In this lesson we will subtract two 4-digit number
     tier2="Concrete first: make the greater number with counters, cross out each place, then write the digit.",
     watch="Students who make both numbers in counters. Response: “We only make the number we start with. Then we take away.”")
 
-finish(L, {
+_NOTES = {
     "prereq": [
         dict(intro="In this problem we subtract two 3-digit numbers.", point="Subtract each place from the ones: 511.",
              steps=["Ones: 3 − 2 = 1.", "Tens: 5 − 4 = 1.", "Hundreds: 7 − 2 = 5."],
@@ -238,5 +238,91 @@ finish(L, {
              ell="Point to “line up”.", tier2="Allow a Th H T O label.",
              watch="404 lined up on the left. Note it.", reveals="Lines up a 3-digit number and handles 0s.", tools=[SUBT(7405, 404)]),
     ],
-})
+}
+
+# 26 Nov: a visual / concrete support card on every problem (tools pre-loaded with the problem's numbers).
+Sp = lambda concrete, visual, say, ideas, tools: dict(concrete=concrete, visual=visual, say=say, ideas=ideas, tools=tools)
+
+
+def SS(a, b, extra=None):
+    """support card for a column subtraction a − b with no exchange, with this problem's numbers."""
+    return Sp([f"Make only {fmt(a)} with place value counters on a Th H T O chart.", f"Take away {fmt(b)}: cross out counters in each place, ones first.",
+               f"Count the counters left: {fmt(a - b)}."] + ([extra] if extra else []),
+              [f"Write {fmt(a)} and {fmt(b)} on squared paper, ones under ones.", "Label the columns Th H T O.", "Subtract each column from the ones: top take away bottom."],
+              "“We make only the number we start with, then take away. Ones from ones, tens from tens.”",
+              "Cover every column but the ones with a card. Slide it left after each place.", [PVT(a), SUBT(a, b)])
+
+
+from defs._g3_place_value import fmt  # noqa: E402
+PW = lambda w, p: {"k": "partwhole", "whole": w, "parts": [p, "?"]}
+_SUP = {
+    "prereq": [
+        SS(753, 242),
+        Sp(["Make 4,562 with place value counters.", "Point to the hundreds: 5 counters of 100."], ["Write 4,562 in a Th H T O chart.", "Ring the digit under H."],
+           "“The hundreds digit tells how many hundreds: 5.”", "Say the places from the ones: ones, tens, hundreds.", [PVT(4562)]),
+        Sp(["Take 8 counters. Take away 3.", "Count what is left: 5."], ["Draw 8 dots. Cross out 3."], "“Start at 8 and count back 3.”", "Show 8 fingers; put 3 down.",
+           [{"k": "tenframe", "count": 8}]),
+    ],
+    "ido": [
+        SS(7438, 7206, "7 thousands take away 7 thousands leaves 0 thousands: the answer is 232."),
+        SS(5647, 2406, "2,406 has 0 tens: take away no tens, so 4 tens stay."),
+        Sp(["Make 2 cube trains: 8 (Ali, thousands) and 4 (Huda).", "Stand them side by side. The extra part is the difference."],
+           ["Draw the 2 bars. Shade the gap.", "Write 8,850 − 4,810 in columns."], "“How many more: find the difference. Subtract.”", "Read each bar first.",
+           [CMPT("Ali", 8850, "Huda", 4810), SUBT(8850, 4810)]),
+    ],
+    "wedo": [
+        SS(2154, 1021),
+        SS(2815, 514, "514 has no thousands: its 4 goes in the ones column."),
+        SS(6293, 190, "Then compare your answer with 6,103."),
+        Sp(["Make 3,658 with counters: all the tickets.", "Take away the 3,443 home tickets.", "Count what is left: 215."], ["Draw the part-whole model.", "Whole − part = the other part."],
+           "“We know the whole and one part. Subtract to find the other part.”", "Point to the empty circle: that is the away fans.", [PW(3658, 3443), SUBT(3658, 3443)]),
+    ],
+    "youdo": [
+        SS(9316, 7205), SS(4927, 315, "315 has no thousands: the 5 goes under the 7 ones."), SS(3412, 1201),
+        SS(8061, 3060, "0 take away 0 is 0: write the 0 to hold the place."),
+        Sp(["Make 5,400 with counters. Take away 3,400: 2,000 left.", "Do the same for each card."], ["Subtract the thousands, then the hundreds, for each card.", "Ring every answer of 2,000."],
+           "“Check every card. More than 1 can be right.”", "Do the cards with no hundreds to take away first.", [SUBT(5400, 3400), SUBT(6500, 4000), SUBT(8275, 6275), SUBT(9000, 7500)]),
+        Sp(["Make 3,749 with counters: all the pencils.", "Take away the 1,642 blue pencils.", "Count what is left: 2,107."], ["Draw the part-whole model.", "Whole − part = the other part."],
+           "“Not blue is the other part. Subtract.”", "Point to the empty circle first.", [PW(3749, 1642), SUBT(3749, 1642)]),
+        Sp(["Make Huda's 1,353 with counters.", "Make Ali's: take away 2 hundreds and 3 tens: 1,123.", "Put both together: 2,476."],
+           ["Draw 2 bars: Huda, and Ali shorter by 230.", "Find Ali's bar, then add both bars."], "“Fewer: subtract to find Ali. Altogether: add both.”", "Do step 1, check, then step 2.",
+           [CMPT("Huda", 1353, "Ali", 1123), SUBT(1353, 230), {"k": "column", "op": "+", "a": "1,353", "b": "1,123"}]),
+        SS(7585, 316, "Aisha put 316 on the left: the 6 must go under the 5 ones."),
+    ],
+    "exit": [
+        Sp(["Make 5,624 with counters. Cross out 2,301."], ["Write the column method on squared paper."], "“Ones first. Top take away bottom.”",
+           "Exit ticket: support only after the student tries alone.", [SUBT(5624, 2301)]),
+        Sp(["Make 7,405 with counters. Cross out 404."], ["Line up 404: 4 under the 5 ones."], "“Ones under ones.”", "Exit ticket: support only after the student tries alone.", [SUBT(7405, 404)]),
+    ],
+}
+for _sec, _ss in _SUP.items():
+    assert len(_ss) == len(_NOTES[_sec]), _sec
+    for _n, _s in zip(_NOTES[_sec], _ss):
+        _n["support"] = _s
+finish(L, _NOTES)
+
+# Warm-up teacher wording, tools and support for each of the 4 boxes (26 Nov).
+L["warm4_guides"] = [
+    _gd(intro="In this box we multiply 6 by 8.", steps=["Read 6 × 8.", "5 × 8 = 40 and 1 more 8: 48.", "Write 48."], point="6 × 8 is 6 groups of 8: 5 eights and 1 more eight.",
+        ell="Frame: “6 × 8 = ___.”", tier2="Give a multiplication chart, 8s column.", watch="Writing 14 (6 + 8). Response: “6 groups of 8.”",
+        tools=[{"k": "multchart", "col": 8, "hit": [6, 8]}, {"k": "array", "rows": 6, "cols": 8, "split": 5, "showTotal": True}],
+        support=Sp(["Make 6 rows of 8 counters.", "Count 5 rows: 40. 1 more row: 48."], ["Draw an array 6 by 8."], "“5 eights and 1 eight.”", "Double 3 × 8 = 24.",
+                   [{"k": "equalgroups", "groups": 6, "each": 8, "total": "?", "answer": 48}])),
+    _gd(intro="In this box we read a clock.", steps=["The short hand is just before 4.", "The long hand is on 9: 45 minutes.", "Write 3:45."],
+        point="The hour hand has not reached 4, so it is 3 o'clock and 45 minutes.", ell="Frame: “It is ___ : ___.”", tier2="Give a clock to move.",
+        watch="Writing 4:45 or 9:15. Response: “The short hand shows the hour. Has it reached 4?”", tools=[{"k": "clock", "time": "3:45"}],
+        support=Sp(["Set a clock to 3:00. Move the long hand round to 9.", "Count in 5s: 45."], ["Count the 5s from 12 to 9."], "“The long hand on 9 means 45 minutes past.”",
+                   "It is also quarter to 4.", [{"k": "clock", "time": "3:45"}])),
+    _gd(intro="In this box we count money.", steps=["Count the notes: QR 10 + QR 5 = QR 15.", "Count the coins: 50 dh + 25 dh = 75 dh.", "Write QR 15 and 75 dh."],
+        point="Count the riyals, then the dirhams. 100 dh make QR 1.", ell="Frame: “It is QR ___ and ___ dh.”", tier2="Give play notes and coins.",
+        watch="Writing QR 90 (adding all the numbers). Response: “Notes are riyals; coins are dirhams.”", tools=[{"k": "coins", "bills": [10, 5], "coins": [50, 25], "grade": "Grade 2"}],
+        support=Sp(["Lay out the notes and the coins in 2 groups.", "Count the notes: 15 riyals. Count the coins: 75 dirhams."], ["Draw the notes and the coins. Write each total."],
+                   "“Riyals and dirhams are counted apart.”", "Count the coins on: 50, 75.", [{"k": "coins", "bills": [10, 5], "coins": [50, 25], "grade": "Grade 2"}])),
+    _gd(intro="In this box we compare 2 fractions.", steps=["Both are eighths: the parts are the same size.", "3 parts is less than 5 parts.", "Write <."],
+        point="Same denominator: the greater numerator is the greater fraction.", ell="Frame: “3 eighths is less than 5 eighths.”", tier2="Give fraction strips (eighths).",
+        watch="Writing > (reading 8 and 8). Response: “Count the shaded parts.”", tools=[{"k": "fractionbar", "den": 8, "shaded": 3}, {"k": "fractionbar", "den": 8, "shaded": 5}],
+        support=Sp(["Take 2 eighths strips. Shade 3 parts on one and 5 parts on the other.", "Which has more shaded? 5 eighths."], ["Draw 2 bars of 8 parts. Shade 3 and 5."],
+                   "“The parts are the same size, so more parts is more.”", "Compare 1 eighth and 2 eighths first.", [{"k": "fractionbar", "den": 8, "shaded": 3}])),
+]
+for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g
 nofrac(L)

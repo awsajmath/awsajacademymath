@@ -25,7 +25,7 @@ L = dict(
     warm4=[
         dict(q=big("6 × 8 ="), a="48", slide="6 × 8 = ___", strand="Multiply", when="fluency", calc=True),
         dict(q=big("472 + 156 ="), a="628", slide="472 + 156 = ___", strand="Add and subtract", when="last month", calc=True),
-        dict(q=f'Count the money.<div class="vis">{money_svg([5, 1], [50, 10], grade="Grade 3")}</div>{big(f"QR {BOX} and {BOX} dh")}', a="QR 6 and 60 dh",
+        dict(q=f'Count the money.<div class="vis">{money_svg([5, 1], [50, 10])}</div>{big(f"QR {BOX} and {BOX} dh")}', a="QR 6 and 60 dh",
              slide="Count the money: QR 5, QR 1, 50 dh and 10 dh.", strand="Money", when="last term"),
         dict(q=f'Write the time.<div class="vis">{clock(11, 35, r=70)}</div>{big(f"{BOX} : {BOX}")}', a="11:35",
              slide="What time does the clock show?", strand="Time", when="last term"),
@@ -65,7 +65,7 @@ L = dict(
     ],
     exit=[
         dict(prompt="Work out 26 × 10.", svg="", work=big(f"26 × 10 = {BOX}"), a="260", calc=True),
-        dict(prompt="Work out 80 × 2.", svg="", work=big(f"80 × 2 = {BOX}"), a="160", calc=True),
+        dict(prompt="Work out 50 × 4.", svg="", work=big(f"50 × 4 = {BOX}"), a="200", calc=True),
     ],
 )
 
@@ -89,7 +89,7 @@ L["guide"] = {
 <h4>If stuck</h4><p>Build the number with place value counters and swap each counter for the next one up.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Place value charts and counters on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: × 10 on the chart and multiples of 10 × a 1-digit number. Leave the ★★★ word problems until this is secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>26 × 10 = 260. Shows: × 10 by place value.</li><li>80 × 2 = 160. Shows: uses a tens fact (8 × 2 = 16 tens).</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>26 × 10 = 260. Shows: × 10 by place value.</li><li>50 × 4 = 200. Shows: uses a tens fact (5 × 4 = 20 tens).</li></ul>
 <h4>Show call</h4><p>“True or false: to multiply by 10 you just add a zero.” (It works for whole numbers, but the real reason is that every digit moves 1 place to the left.)</p>""",
     "Sheet": sheet_guide("“___ ones become ___ tens.” “___ × 10 = ___.” “8 × 2 = 16, so 80 × 2 = 16 tens = 160.”",
                          "Place value charts (H T O) and counters, base ten blocks, a multiplication chart."),
@@ -103,14 +103,48 @@ L["learn_guide"] = _gd(intro="In this lesson we will multiply by 10. Each digit 
     tier2="Build 23 with counters. Swap each 1 for a 10 and each 10 for a 100. Read the new number: 230.",
     watch="Students who say “add a zero”. Response: “Show me on the chart. Where does each digit go?”")
 
-finish(L, {
+# Visual / concrete support card for every problem, warm-up guides with tools (26 Nov).
+S = lambda concrete, visual, say, ideas, tools: dict(concrete=concrete, visual=visual, say=say, ideas=ideas, tools=tools)
+X10 = lambda n: S([f"Build {n} with place value counters.", "Swap each 1 for a 10 and each 10 for a 100.", f"Read the new number: {n * 10}."],
+                  ["Draw an H T O chart.", f"Draw {n} on the top chart.", "Draw each counter 1 column left on the bottom chart."],
+                  "“× 10: each 1 becomes a 10, each 10 becomes a 100. 0 holds the ones place.”", "Start with a 1-digit number: 3 × 10.", PV(n))
+TF_ = lambda a, b: S([f"Make {b} groups of {a // 10} ten rods.", f"Count the rods: {a // 10 * b} tens.", f"Swap 10 rods for a hundred flat: {a * b}."],
+                     [f"Write the fact: {a // 10} × {b} = {a // 10 * b}.", f"Write “tens” after it: {a // 10 * b} tens = {a * b}."],
+                     f"“{a // 10} × {b} = {a // 10 * b}, so {a // 10} tens × {b} = {a // 10 * b} tens.”", "Use the multiplication chart for the small fact.", COL(a, b))
+SUP = {
+    "prereq": [S(["Count 5 ten rods in 10s: 10, 20, 30, 40, 50."], ["Draw 5 rods. Write 10 on each."], "“5 tens is 50.”", "Count 5 bundles of 10 straws.", [{"k": "bundles", "tens": 5, "ones": 0}]),
+               S(["Count bundles of 10 straws: 40, 50. Add 1 more bundle: 60."], ["Draw a number line in 10s. Jump 10 from 50."], "“10 more each time.”", "Move down 1 row on a hundred square.",
+                 [{"k": "numberline", "from": 0, "to": 100, "step": 10, "jumps": [[40, 50, "+10"], [50, 60, "+10"]]}]),
+               S(["Build 142 with base 10: 1 flat, 4 rods, 2 cubes.", "The 4 is 4 rods: 40."], ["Write 142 in a place value chart.", "Point to the tens column."], "“The 4 is in the tens place: 4 tens.”",
+                 "Read each digit with its place.", PV(142))],
+    "ido": [S(["Count 5 ten rods: 10, 20, 30, 40, 50."], ["Draw 5 bars of 10.", "Count in 10s."], "“5 × 10 is 5 groups of 10.”", "Count on fingers in 10s.", [{"k": "bundles", "tens": 5, "ones": 0}]),
+            X10(23), TF_(40, 3)],
+    "wedo": [S(["Count 7 ten rods: 70."], ["Draw 7 parts of 10.", "Count in 10s."], "“7 groups of 10 is 70.”", "Count on fingers in 10s.", [{"k": "bundles", "tens": 7, "ones": 0}]),
+             X10(35), TF_(70, 6),
+             S(["Build 45 with counters.", "Swap each 1 for a 10, each 10 for a 100: 450.", "4,500 needs 2 moves: that is × 100."], ["Draw 45 and 450 in charts.", "Draw arrows 1 column left."],
+               "“× 10 moves each digit 1 place, not 2.”", "Compare 45 × 10 and 45 × 100.", PV(45))],
+    "youdo": [S(["Count 4 rods, then 6 rods, then 9 rods, in 10s."], ["Draw the rods for each one."], "“A number × 10 is that many tens.”", "10 × 6 is the same as 6 × 10.", [{"k": "bundles", "tens": 4, "ones": 0}]),
+              TF_(80, 2),
+              S(["Make 7 groups of 4 ten rods: 28 tens.", "Swap 20 rods for 2 hundred flats: 280."], ["Draw 7 bars of 40.", "Write 7 × 4 = 28, so 7 × 40 = 280."],
+                "“7 books of 40 pages: 7 × 4 tens = 28 tens.”", "Count in 40s: 40, 80, 120 ...", COL(40, 7)),
+              TF_(60, 5), X10(31),
+              S(["Build 140 with counters: 1 hundred, 4 tens.", "Move each counter 1 column right: 1 ten, 4 ones = 14."], ["Draw 140 in a chart.", "Draw each digit 1 column right."],
+                "“To undo × 10, move each digit 1 place right.”", "Check: 14 × 10 = 140?", PV(140)),
+              S(["Make 6 groups of 3 ten rods: 18 tens.", "18 tens = 180."], ["Draw 6 bars of 30.", "Write 6 × 3 = 18, so 6 × 30 = 180."], "“6 times 3 tens is 18 tens.”",
+                "Count in 30s: 30, 60, 90 ...", COL(30, 6)),
+              S(["Make Eva's 60 with 6 rods.", "Ben walks 10 times as far: swap each rod for a hundred flat: 600.", "Take 60 from 600: 540."], ["Draw 1 bar for Eva (60) and a long bar for Ben (600).", "Find the difference."],
+                "“Step 1: × 10. Step 2: how much farther: subtract.”", "Use a number line from 60 to 600.", [{"k": "barmodel", "mode": "compare", "bars": [{"label": "Ben", "value": 600}, {"label": "Eva", "value": 60}], "diff": "?", "answer": 540, "unit": "m"}])],
+    "exit": [X10(26), TF_(50, 4)],
+}
+
+_NOTES = {
     "prereq": [
-        dict(intro="In this problem we count tens.", point="5 tens are 50.", ell="Frame: “5 tens is ___.”",
-             tier2="Count the rods in 10s: 10, 20, 30, 40, 50.", watch="Writing 5. Response: “Each rod is 10.”", tools=[{"k": "pv10"}],
+        dict(intro="In this problem we count tens.", point="Each rod is 1 ten, so 5 rods are 5 tens: 50.", steps=["Count the rods: 5.", "Count in 10s: 50."], ell="Frame: “5 tens is ___.”",
+             tier2="Count the rods in 10s: 10, 20, 30, 40, 50.", watch="Writing 5. Response: “Each rod is 10.”", tools=[{"k": "bundles", "tens": 5, "ones": 0}],
              stuck="Gate: if counting in tens is not secure, count rods first."),
-        dict(intro="In this problem we count in 10s.", point="Each step is 10 more: 60.", ell="Choral count in 10s.",
-             tier2="Hundred square: move down 1 row.", watch="Writing 51. Response: “10 more, not 1 more.”", tools=[{"k": "hundred", "multiples": 10}]),
-        dict(intro="In this problem we find the value of a digit.", point="The 4 is in the tens place: 4 tens = 40.", ell="Frame: “The 4 is worth ___.”",
+        dict(intro="In this problem we count in 10s.", point="Each step is 1 more ten: 4 tens, 5 tens, 6 tens. 60.", steps=["Say 40, 50.", "1 more ten: 60."], ell="Choral count in 10s.",
+             tier2="Hundred square: move down 1 row.", watch="Writing 51. Response: “10 more, not 1 more.”", tools=[{"k": "hundred", "multiples": 10}, {"k": "numberline", "from": 0, "to": 100, "step": 10, "marks": [40, 50]}]),
+        dict(intro="In this problem we find the value of a digit.", point="The 4 is in the tens place: 4 tens = 40.", steps=["Find the place of the 4: tens.", "4 tens is 40.", "Circle 40."], ell="Frame: “The 4 is worth ___.”",
              tier2="Put 142 in a place value chart.", watch="Circling 4. Response: “Which column is it in?”", tools=PV(142)),
     ],
     "ido": [
@@ -149,48 +183,79 @@ finish(L, {
     ],
     "youdo": [
         dict(intro="Multiply by 10.", point="A 1-digit number × 10 is that many tens.",
-             steps=["1. Say the tens: 4 tens.", "2. Write 40.", "3. Do the next two."],
+             steps=["Say the tens: 4 tens.", "Write 40.", "Do the next two."],
              tell="“10 × 6 is the same as 6 × 10.”", ell="Frame: “___ tens is ___.”",
              tier2="Count in 10s on fingers.", watch="Writing 14. Response: “4 GROUPS of 10.”", tools=MC(10)),
         dict(intro="Use the chart for 31 × 10.", point="3 tens become 3 hundreds, 1 one becomes 1 ten: 310.",
-             steps=["1. Look at 31 on the top chart.", "2. Look at the bottom chart.", "3. Read 310."],
+             steps=["Look at 31 on the top chart.", "Look at the bottom chart.", "Read 310."],
              tell="“Every counter moved 1 column left.”", ell="Frame: “31 × 10 = ___.”",
              tier2="Move counters on a chart.", watch="Writing 301. Response: “Where did the 1 one go? It became 1 ten.”", tools=PV(31)),
         dict(intro="Use a fact you know.", point="8 × 2 = 16, so 80 × 2 = 16 tens = 160. 3 × 9 = 27, so 30 × 9 = 270.",
-             steps=["1. Cover the 0: 8 × 2 = 16.", "2. It is 16 tens.", "3. Write 160. Do 30 × 9 the same way."],
+             steps=["Cover the 0: 8 × 2 = 16.", "It is 16 tens.", "Write 160. Do 30 × 9 the same way."],
              tell="“Find the small fact first.”", ell="Frame: “8 × 2 = 16, so 80 × 2 = ___.”",
              tier2="Multiplication chart.", watch="Writing 16. Response: “16 TENS.”", tools=MC(2)),
         dict(intro="Multiply in a column.", point="6 tens × 5 = 30 tens = 300.",
-             steps=["1. Ones: 0 × 5 = 0.", "2. Tens: 6 × 5 = 30 tens.", "3. Write 300."],
+             steps=["Ones: 0 × 5 = 0.", "Tens: 6 × 5 = 30 tens.", "Write 300."],
              tell="“Start with the ones.”", ell="Frame: “6 × 5 = 30, so 60 × 5 = ___.”",
              tier2="Base ten rods.", watch="Writing 30. Response: “30 TENS.”", tools=COL(60, 5)),
         dict(intro="Find the missing numbers.", point="× 10 moves each digit 1 place left, so go back 1 place: 140 is 14 × 10.",
-             steps=["1. What × 10 makes 140?", "2. Move each digit 1 place right: 14.", "3. Do 670 the same way: 67."],
+             steps=["What × 10 makes 140?", "Move each digit 1 place right: 14.", "Do 670 the same way: 67."],
              tell="“Check: does 14 × 10 make 140?”", ell="Frame: “___ × 10 = 140.”",
              tier2="Use a place value chart backward.", watch="Writing 1,400. Response: “Check it: 1,400 × 10 is bigger.”", tools=PV(140)),
         dict(intro="Solve the word problem.", point="7 books of 40 pages: 7 × 40 = 7 × 4 tens = 28 tens = 280.",
-             steps=["1. Find the groups: 7 books.", "2. Each has 40 pages.", "3. 7 × 4 = 28, so 7 × 40 = 280."],
+             steps=["Find the groups: 7 books.", "Each has 40 pages.", "7 × 4 = 28, so 7 × 40 = 280."],
              tell="“Equal groups: multiply.”", ell="Pre-teach “each”. Frame: “Omar reads ___ pages.”",
              tier2="Draw 7 bars of 40.", watch="Writing 47 (adds). Response: “7 GROUPS of 40.”", tools=COL(40, 7)),
         dict(intro="Solve the word problem.", point="30 m, 6 times: 6 × 3 tens = 18 tens = 180 m.",
-             steps=["1. 6 groups of 30.", "2. 6 × 3 = 18.", "3. 18 tens = 180 m."],
+             steps=["6 groups of 30.", "6 × 3 = 18.", "18 tens = 180 m."],
              tell="“Write the unit: m.”", ell="Frame: “Sara runs ___ m.”",
              tier2="Draw 6 bars of 30.", watch="Writing 36. Response: “6 GROUPS of 30.”", reveals="Uses tens facts in context.", tools=COL(30, 6)),
         dict(intro="Solve the two-step problem.", point="Ben walks 60 × 10 = 600 m. Then compare: 600 − 60 = 540 m farther.",
-             steps=["1. Ben: 60 × 10 = 600 m.", "2. Compare: 600 − 60.", "3. 540 m farther."],
+             steps=["Ben: 60 × 10 = 600 m.", "Compare: 600 − 60.", "540 m farther."],
              tell="“Two steps: multiply, then subtract.”", ell="Pre-teach “10 times as far” and “farther”.",
              tier2="Draw a bar for Eva and 10 bars for Ben.", watch="Stopping at 600. Response: “How much FARTHER? Subtract.”",
-             reveals="Solves a two-step problem with × 10."),
+             reveals="Solves a two-step problem with × 10.", tools=[{"k": "barmodel", "mode": "compare", "bars": [{"label": "Ben", "value": 600}, {"label": "Eva", "value": 60}], "diff": "?", "answer": 540, "unit": "m"}]),
     ],
     "exit": [
-        dict(intro="Multiply by 10.", point="26 × 10 = 260.", ell="Read the task aloud once.", tier2="Place value chart allowed.",
-             watch="Writing 2,600 or 206. Note it for tomorrow.", reveals="× 10 by place value.", calc=True),
-        dict(intro="Use a fact you know.", point="8 × 2 = 16, so 80 × 2 = 16 tens = 160.", ell="Read the task aloud once.", tier2="No prompting.",
-             watch="Writing 16. Note it for tomorrow.", reveals="Uses a tens fact.", calc=True),
+        dict(intro="In this problem we multiply 26 by 10.", point="Every digit moves 1 place to the left: 2 tens become 2 hundreds, 6 ones become 6 tens, 0 holds the ones: 260.",
+             steps=["2 tens become 2 hundreds.", "6 ones become 6 tens.", "0 holds the ones: 260."], ell="Read the task aloud once.", tier2="Place value chart allowed.",
+             watch="Writing 2,600 or 206. Note it for tomorrow.", reveals="× 10 by place value.", tools=PV(26), calc=True),
+        dict(intro="In this problem we use a fact we know.", point="50 is 5 tens. 5 × 4 = 20, so 5 tens × 4 = 20 tens = 200.",
+             steps=["Cover the 0: 5 × 4 = 20.", "It is 20 tens: 200."], ell="Read the task aloud once.", tier2="No prompting.",
+             watch="Writing 20. Note it for tomorrow.", reveals="Uses a tens fact.", tools=COL(50, 4), calc=True),
     ],
-})
+}
+for _sec, _ss in SUP.items():
+    assert len(_ss) == len(_NOTES[_sec]), _sec
+    for _n, _s in zip(_NOTES[_sec], _ss):
+        _n["support"] = _s
+finish(L, _NOTES)
 
 # keep the CCSS test items (NBT Q10 row form, Q11 word problem) early in You Do so they stay on the main sheet
 _yd = L["youdo"]
 L["youdo"] = [_yd[0], _yd[2], _yd[5], _yd[3], _yd[1], _yd[4], _yd[6], _yd[7]]
 for p_, st in zip(L["youdo"], (1, 1, 1, 2, 2, 2, 3, 3)): p_["stars"] = st
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we multiply.", steps=["Read 6 × 8.", "5 × 8 = 40, add 1 more 8.", "Write 48."], point="6 × 8 is 6 groups of 8: 5 groups is 40, 1 more group is 48.",
+        ell="Frame: “6 × 8 = ___.”", tier2="Give a multiplication chart.", watch="Writing 14 (6 + 8). Response: “6 groups of 8.”",
+        tools=[{"k": "multchart", "col": 8, "hit": [6, 8]}, {"k": "array", "rows": 6, "cols": 8, "showTotal": True}],
+        support=S(["Make 6 rows of 8 counters.", "Count in 8s: 8, 16 ... 48."], ["Draw 6 rows of 8 dots.", "Ring 5 rows: 40. Add 1 row: 48."], "“5 eights and 1 more eight.”",
+                  "Double 3 × 8 = 24.", [{"k": "array", "rows": 6, "cols": 8, "showTotal": True}])),
+    _gd(intro="In this box we add 3-digit numbers.", steps=["Ones: 2 + 6 = 8.", "Tens: 7 + 5 = 12 tens. Exchange 10 tens for 1 hundred.", "Hundreds: 4 + 1 + 1 = 6.", "Write 628."],
+        point="12 tens is 1 hundred and 2 tens, so we exchange.", ell="Frame: “472 + 156 = ___.”", tier2="Give base 10.", watch="Writing 5,128. Response: “12 tens: exchange 10 tens for a hundred.”",
+        tools=[{"k": "column", "op": "+", "a": 472, "b": 156}],
+        support=S(["Make 472 and 156 with base 10.", "Put the ones, tens and hundreds together.", "Exchange 10 tens for 1 hundred."], ["Jump + 100, + 50, + 6 on a number line from 472."],
+                  "“Ten tens make 1 hundred.”", "Add the hundreds first: 400 + 100.", [{"k": "column", "op": "+", "a": 472, "b": 156}])),
+    _gd(intro="In this box we count money.", steps=["Count the notes: QR 5 + QR 1 = QR 6.", "Count the coins: 50 dh + 10 dh = 60 dh.", "Write QR 6 and 60 dh."],
+        point="Count the riyals first, then the dirhams.", ell="Frame: “QR ___ and ___ dh.”", tier2="Give play notes and coins.",
+        watch="Writing QR 66. Response: “Notes are riyals. Coins are dirhams.”", tools=[{"k": "coins", "bills": [5, 1], "coins": [50, 10], "total": True}],
+        support=S(["Put down QR 5 and QR 1: QR 6.", "Add 50 dh and 10 dh: 60 dh."], ["Draw the notes and coins.", "Write the riyals, then the dirhams."], "“Riyals first, then dirhams.”",
+                  "Count the notes alone first.", [{"k": "coins", "bills": [5, 1], "coins": [50, 10]}])),
+    _gd(intro="In this box we tell the time.", steps=["The short hand is past 11: 11.", "The long hand is on 7: count in 5s to 35.", "Write 11:35."],
+        point="Count the minutes in 5s to the long hand; the short hand shows the hour it has passed.", ell="Frame: “It is ___.”", tier2="Give a geared clock.",
+        watch="Writing 7:55 (swaps the hands). Response: “The short hand shows the hour.”", tools=[{"k": "clock", "time": "11:35"}],
+        support=S(["Set a geared clock to 11:00.", "Turn the long hand to 7, counting in 5s: 35."], ["Write 5, 10, 15 ... around the clock face."], "“Count in 5s for the minutes.”",
+                  "Do 11:30 first.", [{"k": "clock", "time": "11:35"}])),
+]
+for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g

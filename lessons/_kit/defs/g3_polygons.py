@@ -18,9 +18,9 @@ RI = f'<p class="frame">{pick("regular", "irregular")}</p>'
 
 WARM4 = [
     calc("8 × 7 =", "56", "Times tables", "fluency"),
-    Wm(big("2 hours = {B} minutes"), "120", "2 hours = ___ minutes", "Time", "last month"),
+    Wm(wq("Write the time 20 minutes after 4:10.", None, "{B}"), "4:30", "20 minutes after 4:10 is ___", "Time", "last month"),
     Wm(big("12 + 8 + 6 = {B}"), "26", "Total of 12, 8 and 6?", "Statistics", "last week"),
-    dict(q='<p class="big">4 × 23 =</p>', a="92", slide="4 × 23 = ___", strand="Multiplication", when="last term", calc=True),
+    dict(q='<p class="big">63 + 29 =</p>', a="92", slide="63 + 29 = ___", strand="Add", when="last term", calc=True),
 ]
 
 L = dict(
@@ -75,9 +75,9 @@ L = dict(
              work=True, a="8 × 4 = 32 inches"),
     ],
     exit=[
-        dict(wide=True, prompt="This polygon has 8 straight sides. Write the name.", svg=pshape("octagon", 60, ticks=True),
-             work=fr("It is an {B}.") + f'<p class="frame">A regular octagon has {pick("equal", "different")} sides.</p>', a="octagon; equal"),
-        dict(wide=True, prompt="A regular pentagon has sides of 5 cm. Find the perimeter.", svg=pshape("pentagon", 119, ticks=True, labels=[5] + [None] * 4, fs=46),
+        dict(prompt="This polygon has 8 straight sides. Write the name.", svg=pshape("octagon", 60, ticks=True),
+             work=fr("It is an {B}.") + f'<p class="frame">Its sides are</p><p class="frame">{pick("equal", "different")}</p>', a="octagon; equal"),
+        dict(prompt="A regular pentagon has sides of 5 cm. Find the perimeter.", svg=pshape("pentagon", 90, ticks=True, labels=[5] + [None] * 4, fs=46),
              work=fr("{B} cm"), a="25"),
     ],
 )
@@ -92,7 +92,7 @@ L["guide"] = guide(
     dnm="regular needs BOTH tests: equal sides (marks) and equal angles. A rhombus or a plus shape has equal sides but is irregular. Angles are compared, not measured.",
     model="Shape cards sorted twice: polygon or not, then regular or irregular, with equal-side marks drawn on.",
     avoid="Calling a shape regular from equal sides alone. Measuring angles in degrees. Everyday names (diamond).",
-    strands=["times tables (fluency)", "time (last month)", "statistics (last week)", "multiplication (last term)"],
+    strands=["times tables (fluency)", "time (last month)", "statistics (last week)", "add (last term)"],
     checks=["A hexagon has 6 sides.", "Rectangle 5 cm by 2 cm: perimeter 14 cm.", "Picks the square (all sides equal)."],
     gate="if naming by sides is shaky, run the TA pre-teach (draw triangle to octagon, count sides and vertices) first.",
     vocab=[("polygon", "a closed 2D shape with straight sides"), ("regular", "all sides equal AND all angles equal"),
@@ -121,7 +121,7 @@ L["learn_guide"] = gd(intro="In this part we learn 3 words: polygon, regular, ir
                       watch="Students who check only sides. Response: “Now check the angles.”")
 
 TB = "“Check the sides, then the angles.”"
-attach(L, {
+_NOTES = {
     "prereq": [
         N("In this problem we count sides.", "A hexagon has 6 sides.", ["Tick each side.", "Write 6."], "Frame: “It has 6 sides.”", "Counter on each side.",
           "Writing 5. Response: “Mark where you start.”", tools=[SH("hexagon")], stuck="Gate: if counting sides is shaky, draw triangle to octagon first."),
@@ -181,5 +181,103 @@ attach(L, {
         N("In this problem we find a perimeter.", "5 × 5 = 25 cm.", ["5 sides of 5 cm."], "Read aloud.", "Read aloud.", "Writing 10. Note it.",
           reveals="Perimeter of a regular polygon."),
     ],
-})
+}
+
+# 26 Nov: tools pre-loaded with this problem's shapes and a visual / concrete support card on every problem.
+S = lambda concrete, visual, say, ideas, tools: dict(concrete=concrete, visual=visual, say=say, ideas=ideas, tools=tools)
+SA = lambda *names: {"k": "shapes2d", "shapes": list(names), "show": ["sides", "angles"]}
+IRR = lambda n: {"name": n, "regular": False}
+GEO = lambda: {"k": "geoboard"}
+T = {
+    ("ido", 0): [{"k": "shapes2d", "shapes": ["triangle", "circle", "hexagon", IRR("pentagon")], "show": ["sides"]}],
+    ("ido", 1): [SA("rhombus")],
+    ("wedo", 1): [{"k": "grid", "cols": 6, "rows": 6}, SA("square")],
+    ("wedo", 2): [SA("square", "rectangle", "equilateral triangle", "rhombus", "hexagon", IRR("pentagon"))],
+    ("wedo", 3): [SH("hexagon"), {"k": "barmodel", "mode": "equal", "groups": 6, "each": 4, "total": "?", "answer": 24, "unit": "cm"}],
+    ("youdo", 1): [{"k": "shapes2d", "shapes": ["triangle", "semicircle"], "show": ["sides"]}],
+    ("youdo", 2): [{"k": "shapes2d", "shapes": [IRR("hexagon")], "show": ["sides", "vertices"]}, {"k": "grid", "cols": 6, "rows": 6}],
+    ("youdo", 4): [SA("rectangle", "square")],
+    ("youdo", 5): [DOTS],
+    ("youdo", 6): [DOTS],
+    ("youdo", 7): [SH("octagon"), {"k": "barmodel", "mode": "equal", "groups": 8, "each": 4, "total": "?", "answer": 32, "unit": "in"}],
+    ("exit", 0): [SA("octagon")],
+    ("exit", 1): [SH("pentagon"), {"k": "barmodel", "mode": "equal", "groups": 5, "each": 5, "total": "?", "answer": 25, "unit": "cm"}],
+    ("prereq", 1): [{"k": "grid", "cols": 8, "rows": 5}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [5, 2, 5, 2], "answer": 14, "unit": "cm"}],
+}
+for (_sec, _i), _t in T.items():
+    _NOTES[_sec][_i]["tools"] = _t
+STRAW = "Build it with straws of equal length (or geostrips)."
+_SUP = {
+    "prereq": [
+        S(["Hold a hexagon pattern block.", "Put a counter on each side as you count: 6."], ["Draw the hexagon. Number each side 1 to 6."], "“Count each side once. Mark where you start.”",
+          "Count the vertices too: also 6.", [SH("hexagon")]),
+        S(["Lay strips of 5, 2, 5 and 2 squares around a rectangle.", "Count all the squares round the edge: 14."], ["Write the length on all 4 sides.", "Add: 5 + 2 + 5 + 2."],
+          "“Perimeter is all the way around: all 4 sides.”", "Walk a finger round and say each length.", [{"k": "grid", "cols": 8, "rows": 5}]),
+        S(["Put a paper strip on one side of each shape. Mark its length.", "Check the other sides with the strip."], ["Write the side lengths on each shape."],
+          "“A square has 4 equal sides. A rectangle has 2 long and 2 short.”", "Fold the square corner to corner: the sides match.", [SA("square", "rectangle")]),
+    ],
+    "ido": [
+        S(["Run a finger round each shape card: is there a gap? Is there a curve?", "Put the cards in 2 piles: polygon, not a polygon."], ["Tick each straight side. Ring any curve or gap."],
+          "“A polygon is closed, with only straight sides.”", "Test 1 shape at a time.", [{"k": "shapes2d", "shapes": ["triangle", "circle", "hexagon", IRR("pentagon")], "show": ["sides"]}]),
+        S([STRAW + " Make a square, then push it into a rhombus.", "The sides stay equal. The corners change."], ["Mark the equal sides with ticks.", "Color the 2 sharp angles and the 2 wide angles."],
+          "“Regular needs equal sides AND equal angles. The rhombus angles are not equal.”", "Lay a paper corner on each angle to compare.", [SA("square", "rhombus")]),
+    ],
+    "wedo": [
+        S(["Hold an octagon shape. Put a counter on each side: 8."], ["Draw it. Number the sides 1 to 8."], "“8 sides: octagon. Octo means 8.”", "Link to an octopus: 8 arms.", [SH("octagon")]),
+        S(["Build the plus shape with 12 equal straws.", "Look at the corners: some point in, some point out."], ["Draw the plus on grid paper.", "Color the corners that point in."],
+          "“All the sides are equal but the angles are not. So it is not regular.”", "Compare with a square: all corners the same.", [{"k": "grid", "cols": 6, "rows": 6}]),
+        S(["Test each shape card: lay a strip on each side, then a paper corner on each angle.", "Put the cards in 2 piles: regular, irregular."],
+          ["Mark equal sides with ticks.", "Ring a shape only if all sides AND all angles match."], "“Both tests must pass: sides and angles.”", "Do the square and the rectangle first.",
+          [SA("square", "rectangle", "equilateral triangle", "rhombus", "hexagon", IRR("pentagon"))]),
+        S(["Lay 6 strips of 4 cm around a hexagon.", "Put the strips end to end and measure: 24 cm."], ["Write 4 on every side.", "Count in 4s 6 times: 24."],
+          "“Regular: every side is 4 cm. 6 sides × 4 cm.”", "Add 4 six times if × is hard.", [{"k": "barmodel", "mode": "equal", "groups": 6, "each": 4, "total": "?", "answer": 24, "unit": "cm"}]),
+    ],
+    "youdo": [
+        S(["Hold a pentagon. Put a counter on each side: 5."], ["Number the sides 1 to 5."], "“5 sides: pentagon.”", "Use a word card list: 3 triangle ... 8 octagon.", [SH("pentagon")]),
+        S(["Lay a ruler on each side.", "One side does not touch the ruler all the way: it is curved."], ["Ring the curved side."], "“A polygon has only straight sides.”",
+          "Compare with a triangle.", [{"k": "shapes2d", "shapes": ["triangle", "semicircle"], "show": ["sides"]}]),
+        S(["Make the L shape on a geoboard.", "Put a counter on each side as you count: 6."], ["Draw the L on grid paper. Number the sides."], "“6 sides: a hexagon, even if it looks like an L.”",
+          "Count the vertices too: 6.", [{"k": "grid", "cols": 6, "rows": 6}]),
+        S(["Build a shape with 8 straws."], ["Read the word cards: hexagon 6, octagon 8, pentagon 5."], "“Octagon is 8 sides.”", "Match each name to its number first.", [SH("octagon")]),
+        S(["Measure a long side and a short side of the rectangle with a strip.", "The angles are all square corners."], ["Write the side lengths. Mark the right angles."],
+          "“The angles are equal but the sides are not. So it is irregular.”", "Compare with a square: both tests pass.", [SA("rectangle", "square")]),
+        S(["Make a quadrilateral on a geoboard with 1 band: 4 sides.", "Make a different one: change a corner."], ["Join 4 dots with a ruler.", "Join 4 different dots."],
+          "“Quad means 4. Any closed shape with 4 straight sides.”", "Try a square, then a kite.", [DOTS]),
+        S(["Make a triangle on a geoboard: 3 sides.", "Make a pentagon: 5 sides."], ["Join 3 dots. Join 5 dots."], "“Not a quadrilateral: not 4 sides.”", "Count the sides before you draw.", [DOTS]),
+        S(["Lay 8 strips of 4 inches around an octagon.", "Count in 4s 8 times: 32."], ["Write 4 on every side.", "8 × 4 = 32."], "“8 equal sides of 4: multiply.”", "Add in pairs: 8, 16, 24, 32.",
+          [{"k": "barmodel", "mode": "equal", "groups": 8, "each": 4, "total": "?", "answer": 32, "unit": "in"}]),
+    ],
+    "exit": [
+        S(["Put a counter on each side: 8."], ["Number the sides."], "“8 sides: octagon.”", "Exit ticket: support only after the student tries alone.", [SH("octagon")]),
+        S(["Lay 5 strips of 5 cm around a pentagon."], ["Write 5 on every side."], "“5 sides × 5 cm.”", "Exit ticket: support only after the student tries alone.",
+          [{"k": "barmodel", "mode": "equal", "groups": 5, "each": 5, "total": "?", "answer": 25, "unit": "cm"}]),
+    ],
+}
+for _sec, _ss in _SUP.items():
+    assert len(_ss) == len(_NOTES[_sec]), _sec
+    for _n, _s in zip(_NOTES[_sec], _ss):
+        _n["support"] = _s
+attach(L, _NOTES)
+
+L["warm4_guides"] = [
+    gd(intro="In this box we multiply 8 by 7.", steps=["Read 8 × 7.", "5 × 7 = 35 and 3 × 7 = 21.", "35 + 21 = 56."], point="8 × 7 is 8 groups of 7: split 8 into 5 and 3.",
+       ell="Frame: “8 × 7 = ___.”", tier2="Give a multiplication chart, 7s column.", watch="Writing 15. Response: “8 groups of 7.”",
+       tools=[{"k": "multchart", "col": 7, "hit": [8, 7]}, {"k": "array", "rows": 8, "cols": 7, "split": 5, "showTotal": True}],
+       support=S(["Make 8 rows of 7 counters.", "Count 5 rows: 35. Count 3 rows: 21. Add: 56."], ["Draw an array 8 by 7. Split after 5 rows."], "“5 sevens and 3 sevens make 8 sevens.”",
+                 "Double 4 × 7 = 28: 56.", [{"k": "array", "rows": 8, "cols": 7, "split": 5, "showTotal": True}])),
+    gd(intro="In this box we find a time 20 minutes later.", steps=["Show 4:10 on the clock.", "Count on 20 minutes: 4:20, 4:30.", "Write 4:30."], point="Count on in minutes from the start time.",
+       ell="Frame: “20 minutes after 4:10 is ___.”", tier2="Give a clock.", watch="Writing 4:20. Response: “Count on 20, not 10.”", tools=[{"k": "clock", "time": "4:10", "to": "4:30"}],
+       support=S(["Set a clock to 4:10. Move the minute hand 4 jumps of 5."], ["Draw a time line 4:10 to 4:30."], "“20 minutes later.”", "Count on in 10s.", [{"k": "clock", "time": "4:10", "to": "4:30"}])),
+    gd(intro="In this box we add 3 numbers.", steps=["Make 10 first? 12 + 8 = 20.", "20 + 6 = 26.", "Write 26."], point="Add in any order: find a pair that makes a ten.",
+       ell="Frame: “12 + 8 + 6 = ___.”", tier2="Give base 10 blocks.", watch="Leaving out a number. Response: “Tick each number as you add it.”",
+       tools=[{"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [12, 8, 6], "answer": 26}],
+       support=S(["Make 12, 8 and 6 with cubes.", "Join 12 and 8: 20. Add 6: 26."], ["Draw 3 parts of a bar: 12, 8, 6."], "“2 ones and 8 ones make a ten.”", "Add 2 numbers, then the third.",
+                 [{"k": "bundles", "tens": 2, "ones": 6}])),
+    gd(intro="In this box we add 63 and 29.", steps=["Ones: 3 + 9 = 12. Exchange 10 ones for 1 ten.", "Tens: 6 + 2 + 1 = 9.", "Write 92."], point="When the ones make 10 or more, exchange 10 ones for 1 ten.",
+       ell="Frame: “63 + 29 = ___.”", tier2="Give base 10 blocks.", watch="Writing 812. Response: “12 ones is 1 ten and 2 ones.”",
+       tools=[{"k": "column", "op": "+", "a": 63, "b": 29}, {"k": "numberline", "from": 60, "to": 95, "step": 5, "marks": [63], "jumps": [[63, 93, "+30"], [93, 92, "−1"]]}],
+       support=S(["Make 63 and 29 with rods and cubes.", "Join the cubes: 12. Exchange 10 cubes for 1 rod.", "Count: 9 rods and 2 cubes = 92."], ["Jump + 30 from 63 to 93, then back 1."],
+                 "“29 is 1 less than 30.”", "Add 30, then take 1.", [{"k": "column", "op": "+", "a": 63, "b": 29}])),
+]
+for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g
 finish(L)

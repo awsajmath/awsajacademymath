@@ -24,7 +24,7 @@ def chart(num, write=True, label=None):
     s = f"{num:03d}"
     top = {"H": s[0], "T": s[1], "O": s[2]}
     bot = {"H": "", "T": None, "O": None} if write else {"H": "", "T": s[0], "O": s[1]}
-    return pv_digits([top, bot], arrows=True, labels=label, cw=76, rh=60, fs=38)
+    return pv_digits([top, bot], arrows=True, labels=label, cw=100, rh=60, fs=38)
 
 
 L = dict(
@@ -37,7 +37,7 @@ L = dict(
     wrm="WRM Year 4 · Spring Block 1 · Step 5",
     warm4=[
         W(big("83 − 47 ="), "36", "83 − 47 = ___", "Add and subtract", "fluency", calc=True),
-        W(f'Subtract the fractions.{big(f"5/6 − 2/6 = {BOX}")}', "3/6", "5/6 − 2/6 = ___", "Fractions", "last week"),
+        W(f'Find half.{big(f"Half of 18 = {BOX}")}', "9", "Half of 18 = ___", "Fractions", "last week"),
         W(f'Count the sides.{vis(hexagon())}{fr(f"{BOX} sides")}', "6 sides", "How many sides does a hexagon have?", "Shapes", "last month"),
         W(f'Complete.{big(f"1 m = {BOX} cm")}', "100 cm", "1 m = ___ cm", "Measurement", "last term"),
     ],
@@ -53,7 +53,7 @@ L = dict(
         stem="There are ___ tens in ___. ___ ÷ 10 = ___.",
     ),
     ido=[
-        dict(prompt="Divide 220 by 10. Exchange the hundreds for tens.", svg=svg.base10_hto(2, 2, 0, s=9),
+        dict(prompt="Divide 220 by 10. Exchange the hundreds for tens.", svg=svg.base10_hto(2, 2, 0, s=6),
              work=fr(f"220 = {BOX} tens") + fr(f"220 ÷ 10 = {BOX}"), a="22 tens. 220 ÷ 10 = 22.",
              notes="SAY: 'We need groups of 10. The hundreds are too big.' 'Exchange 1 hundred for 10 tens.' 2 hundreds = 20 tens. "
                    "'20 tens and 2 more tens: 22 tens.' Write 220 ÷ 10 = 22."),
@@ -63,10 +63,10 @@ L = dict(
                    "5 tens become 5 ones. Write 35. ASK: 'Did every digit move?'"),
     ],
     wedo=[
-        dict(prompt="Divide 70 by 10. Use the array.", svg=rows10(7, r=9, gap=24),
+        dict(prompt="Divide 70 by 10. Use the array.", svg=rows10(7, r=6, gap=16),
              work=fr(f"70 = {BOX} tens") + fr(f"70 ÷ 10 = {BOX}"), a="7 groups of 10. 70 ÷ 10 = 7.",
              notes="Partners count the rows of 10 together. Both say: 'There are 7 groups of 10 in 70.'"),
-        dict(prompt="Whitney divides 150 by 10. Complete.", svg=svg.base10_hto(1, 5, 0, s=9),
+        dict(prompt="Whitney divides 150 by 10. Complete.", svg=svg.base10_hto(1, 5, 0, s=6),
              work=fr(f"1 hundred = {BOX} tens") + fr(f"150 = {BOX} tens") + fr(f"150 ÷ 10 = {BOX}"),
              a="1 hundred = 10 tens. 15 tens. 150 ÷ 10 = 15.",
              notes="ASK: 'Why does Whitney exchange the hundred?' (To have only tens.) '10 tens and 5 tens: 15 tens.' Write 15."),
@@ -74,26 +74,26 @@ L = dict(
                                                                                  labels=["250", "Tiny"]),
              work=choices(["Yes", "No"]) + fr(f"250 ÷ 10 = {BOX}"), a="No. Tiny only moved the tens. Every digit moves: 25.",
              notes="ASK: 'Which digit did Tiny move?' (Only the 5.) 'The 2 hundreds must move too.' Move both: 2 tens, 5 ones = 25."),
-        dict(prompt="Balloons come in bags of 10. Sara has 130 balloons. Find the bags.", svg=svg.base10_hto(1, 3, 0, s=9),
+        dict(prompt="Balloons come in bags of 10. Sara has 130 balloons. Find the bags.", svg=None,
              work=fr(f"130 ÷ 10 = {BOX} bags"), a="13 bags",
              notes="ASK: 'How many balloons in 1 bag?' (10.) 'So we find the tens in 130.' 1 hundred = 10 tens, and 3 tens: 13 tens. 13 bags."),
     ],
     youdo=[
-        dict(stars=1, prompt="", work=big("30 ÷ 10 ="), calc=True, a="3"),
-        dict(stars=1, prompt="Divide 50 by 10. Use the array.", svg=rows10(5, r=8, gap=21),
+        dict(stars=1, prompt="Divide by 10.", work=big(f"30 ÷ 10 = {BOX}"), calc=False, a="3"),
+        dict(stars=1, prompt="Divide 50 by 10. Use the array.", svg=rows10(5, r=6, gap=16),
              work=fr(f"50 = {BOX} tens") + fr(f"50 ÷ 10 = {BOX}"), a="5 groups of 10. 50 ÷ 10 = 5."),
-        dict(stars=1, prompt="Divide 230 by 10.", svg=svg.base10_hto(2, 3, 0, s=9),
+        dict(stars=1, prompt="Divide 230 by 10.", svg=svg.base10_hto(2, 3, 0, s=6),
              work=fr(f"230 = {BOX} hundreds + {BOX} tens") + fr(f"230 ÷ 10 = {BOX}"), a="2 hundreds + 3 tens. 230 ÷ 10 = 23."),
         dict(stars=2, prompt="Divide 410 by 10 on the place value chart.", svg=chart(410), work=fr(f"410 ÷ 10 = {BOX}"), a="41"),
-        dict(stars=2, prompt="Complete.", work=fr(f"270 ÷ 10 = {BOX}") + fr(f"720 ÷ 10 = {BOX}"), a="27 and 72"),
+        dict(stars=2, prompt="Divide by 10.", work=fr(f"270 ÷ 10 = {BOX}") + fr(f"720 ÷ 10 = {BOX}"), a="27 and 72", calc=False),
         dict(stars=2, prompt="Find the missing number.", work=fr(f"{BOX} ÷ 10 = 52") + fr(f"{BOX} ÷ 10 = 9"), a="520 and 90"),
-        dict(stars=3, multistep=True, prompt="Aisha has QR 3 and 40 dh in 10 dh coins. Find the coins.", svg=coins_svg([10], grade="Grade 3"),
-             work=fr(f"QR 3 and 40 dh = {BOX} dirhams") + fr(f"{BOX} ÷ 10 = {BOX} coins"), a="340 dirhams. 340 ÷ 10 = 34 coins."),
+        dict(stars=3, multistep=True, prompt="Aisha has QR 3 and 40 dh in 10 dh coins. How many coins?", svg=coins_svg([10], grade="Grade 2"),
+             work=fr(f"QR 3 and 40 dh = {BOX} dh") + fr(f"{BOX} ÷ 10 = {BOX} coins"), a="340 dh. 340 ÷ 10 = 34 coins."),
         dict(stars=3, prompt="Divide by 10. Then divide by 3.", work=fr(f"360 ÷ 10 = {BOX}") + fr(f"{BOX} ÷ 3 = {BOX}"), a="36. 36 ÷ 3 = 12."),
     ],
     exit=[
-        dict(wide=True, prompt="Complete.", work=fr(f"480 ÷ 10 = {BOX}") + fr(f"840 ÷ 10 = {BOX}"), a="48 and 84"),
-        dict(wide=True, prompt="Show 520 ÷ 10 on the chart. Write the digits.", svg=chart(520), work=fr(f"520 ÷ 10 = {BOX}"), a="52"),
+        dict(prompt="Divide by 10.", work=fr(f"480 ÷ 10 = {BOX}") + fr(f"840 ÷ 10 = {BOX}"), a="48 and 84", calc=False),
+        dict(prompt="Find the missing number.", work=fr(f"{BOX} ÷ 10 = 36"), a="360"),
     ],
 )
 
@@ -122,12 +122,12 @@ L["guide"] = guide(
     stuck="Go back to a 2-digit number: 60 ÷ 10 with rows of 10. Then 310 ÷ 10 on the chart.",
     indep="Check every student's first ★ problem within 2 minutes. Keep the place value chart and base 10 on the tables.",
     skip="Protect: count the tens and move every digit one place right. Leave the ★★★ money and two-step problems until the chart move is secure.",
-    exits=["480 ÷ 10 = 48 and 840 ÷ 10 = 84. Shows: divides multiples of 10 by 10.", "520 ÷ 10 = 52 on the chart. Shows: every digit moves one place right."],
+    exits=["480 ÷ 10 = 48 and 840 ÷ 10 = 84. Shows: divides multiples of 10 by 10.", "___ ÷ 10 = 36: 360. Shows: uses the inverse (× 10)."],
     show="Show Tiny's chart for 370 ÷ 10 = 307. “What mistake did Tiny make? Fix it.” (Only the tens moved: 37.)",
     stems="“There are ___ tens in ___.” “___ ÷ 10 = ___.” “Every digit moves one place to the right.”",
     support="Base 10 (flats and rods), place value counters and an H | T | O chart.")
 L["warm_guide"] = warm_guide(["add and subtract", "fractions", "shapes", "measurement"],
-                             "Read the boxes aloud. Have a 100 square, fraction strips, shape cards and a meter stick.")
+                             "Read the boxes aloud. Have a 100 square, 18 counters to share, shape cards and a meter stick.")
 L["learn_guide"] = gd(intro="In this lesson we will divide by 10.",
                       point="Dividing by 10 asks: how many tens? Each hundred is 10 tens, so every digit moves one place to the right.",
                       ell="Pre-teach 3 words: divide, tens, place. Gesture: sweep a hand to the right for ÷ 10.",
@@ -139,7 +139,7 @@ AR = lambda r: {"k": "array", "rows": r, "cols": 10, "showTotal": True}
 BU = lambda t: {"k": "bundles", "tens": t, "ones": 0}
 EG = lambda g: {"k": "equalgroups", "groups": g, "each": 10}
 
-finish(L, {
+_NOTES = {
     "prereq": [
         N("In this problem we find the tens in 100.", "1 hundred is 10 tens. We will use this to exchange.",
           ["Show 1 hundred flat.", "Lay 10 rods on it.", "Write 10."], "Frame: “100 = ___ tens.”", "Count 10 rods onto a flat.",
@@ -204,11 +204,11 @@ finish(L, {
           ["Use the inverse: × 10.", "52 × 10 = 520.", "9 × 10 = 90."],
           "Frame: “___ ÷ 10 = 52.”", "Put 52 on the chart. Move each digit one place left.",
           "Writing 52 or 5,200. Response: “Which number has 52 tens?”", tell="“Multiply by 10 to go back.”", tools=[PV(520), PV(90)]),
-        N("In this problem we find the 10 dh coins in QR 3 and 40 dh.", "QR 3 and 40 dh is 340 dirhams. Each coin is 10 dirhams, so 340 ÷ 10 = 34 coins.",
-          ["Write QR 3 and 40 dh as 340 dirhams.", "Each coin is 10 dirhams.", "340 ÷ 10 = 34.", "Write 34 coins."],
-          "Pre-teach: “100 dirhams = QR 1.” Frame: “QR 3 and 40 dh = ___ dirhams.”", "Use play 10 dh coins: 10 coins make QR 1.",
-          "Writing 3 or 340. Response: “How many groups of 10 dirhams?”", tell="“QR 1 = 100 dirhams.”",
-          tools=[{"k": "coins", "coins": [10, 10, 10], "grade": 3, "price": 340}, PV(340)], reveals="Uses ÷ 10 with money."),
+        N("In this problem we find the 10 dh coins in QR 3 and 40 dh.", "QR 3 and 40 dh is 340 dh. Each coin is 10 dh, so we count the tens in 340: 340 ÷ 10 = 34 coins.",
+          ["Write QR 3 and 40 dh as 340 dh.", "Each coin is 10 dh.", "340 ÷ 10 = 34.", "Write 34 coins."],
+          "Pre-teach: “QR 1 = 100 dh.” Frame: “QR 3 and 40 dh = ___ dh.”", "Use play 10 dh coins: 10 coins make QR 1.",
+          "Writing 3 or 340. Response: “How many groups of 10 dh?”", tell="“QR 1 = 100 dh.”",
+          tools=[{"k": "coins", "coins": [10, 10, 10], "bills": [1, 1, 1], "price": "340 dh", "grade": "Grade 2"}, PV(340)], reveals="Uses ÷ 10 with money."),
         N("In this problem we divide by 10, then by 3.", "Two steps: 360 ÷ 10 = 36. Then 36 ÷ 3 = 12.",
           ["Divide 360 by 10: 36.", "Write 36 in the box.", "Divide 36 by 3: 12."],
           "Frame: “First ___. Then ___.”", "Use 36 counters in 3 equal groups.",
@@ -219,8 +219,89 @@ finish(L, {
         N("In this problem we divide 480 and 840 by 10.", "Count the tens: 48 tens and 84 tens.",
           ["Move every digit one place right.", "Write 48 and 84."], "Read it aloud once.", "Allow the chart.",
           "Writing 408 or 804. Response: note who moves one digit only.", tools=[PV(480), PV(840)], reveals="Divides by 10."),
-        N("In this problem we show 520 ÷ 10 on the chart.", "Every digit moves one place to the right: 52.",
-          ["Move the 5 to the tens.", "Move the 2 to the ones.", "Write 52."], "Point to the arrows.", "No adult prompting.",
-          "Writing 502. Response: note it; reteach with counters tomorrow.", tools=[PV(520)], reveals="Every digit moves one place right."),
+        N("In this problem we find the number before ÷ 10.", "× 10 undoes ÷ 10: 36 tens is 360, so 360 ÷ 10 = 36.",
+          ["Use the inverse: 36 × 10.", "Every digit moves one place to the left: 360.", "Write 360."], "Read it aloud once.", "No adult prompting.",
+          "Writing 36 or 3.6. Note it; reteach with the chart tomorrow.", tools=[PV(360)], reveals="Knows ÷ 10 and × 10 are inverses."),
     ],
-})
+}
+
+# Visual / concrete support card for every problem (27 Nov), in the order of the lists above.
+S = lambda concrete, visual, say, ideas, tools: dict(concrete=concrete, visual=visual, say=say, ideas=ideas, tools=tools)
+
+
+def _HT(n, ideas):
+    """support for n ÷ 10 (n a multiple of 10 up to 990): base 10, exchange the hundreds, count the tens."""
+    h, t = divmod(n // 10, 10)
+    con = ([f"Make {n} with {h} hundred flats and {t} ten rods." if h else f"Make {n} with {t} ten rods.",
+            f"Exchange each flat for 10 rods: {h * 10} + {t} = {n // 10} rods." if h else f"Count the rods: {t}.",
+            f"{n} ÷ 10 = {n // 10}."])
+    vis_ = ["Draw a place value chart: H, T, O.", f"Write {n}.", "Draw an arrow from each digit one place to the right.", f"Read {n // 10}."]
+    return S(con, vis_, f"“How many tens in {n}? Every digit moves one place to the right.”", ideas, [BU(n // 10), PV(n)])
+
+
+_SUP = {
+    "prereq": [
+        S(["Lay 10 ten rods on a hundred flat.", "Count the rods: 10."], ["Draw a hundred square.", "Ring each row of 10.", "Count the rows: 10."],
+          "“1 hundred is 10 tens.”", "Count in 10s to 100 on fingers.", [BU(10)]),
+        S(["Make 4 groups of 10 counters.", "Count in 10s: 10, 20, 30, 40."], ["Draw 4 ten rods.", "Count in 10s."],
+          "“4 × 10 is 4 groups of 10.”", "Say “4 tens is 40.”", [EG(4)]),
+        S(["Take 40 straws in bundles of 10.", "Count the bundles: 4."], ["Draw 4 rows of 10 dots.", "Count the rows."],
+          "“40 is 4 tens.”", "Count in 10s to 40 with a finger for each ten.", [BU(4), AR(4)]),
+    ],
+    "ido": [_HT(220, "Do 20 ÷ 10 first: 2 tens."), _HT(350, "Slide real counters on a chart, one column to the right.")],
+    "wedo": [
+        S(["Make 7 rows of 10 counters.", "Count the rows: 7."], ["Draw 7 ten rods.", "Count the rods."], "“70 is 7 groups of 10.”", "Count in 10s to 70.", [AR(7)]),
+        _HT(150, "Swap 1 real flat for 10 rods, then count 15 rods."),
+        _HT(250, "Put Tiny's 205 next to 25: which shows 25 tens?"),
+        S(["Make 130 with 1 flat and 3 rods.", "Exchange the flat for 10 rods.", "Each rod is 1 bag of 10: 13 bags."],
+          ["Draw 13 bags.", "Write 10 in each bag.", "Count in 10s to 130."], "“Bags of 10: count the tens in 130.”", "Start with 30 balloons: 3 bags.", [BU(13), EG(13)]),
+    ],
+    "youdo": [
+        S(["Make 30 with 3 rods.", "Count the rods: 3."], ["Draw 3 ten rods."], "“How many tens in 30?”", "Count in 10s on fingers.", [BU(3)]),
+        S(["Make 5 rows of 10 counters.", "Count the rows: 5."], ["Draw 5 ten rods."], "“Each row is 10. Count the rows.”", "Touch each row and say “10”.", [AR(5)]),
+        _HT(230, "Write the hundreds and tens first, then exchange."),
+        _HT(410, "Cover the 0 in the ones: it moves off the chart."),
+        S(["Make 270 and 720 with flats and rods.", "Exchange the flats for rods.", "Count: 27 rods, 72 rods."], ["Put each number on a chart.", "Move every digit one place right."],
+          "“Same digits, different places. Read the digits in order.”", "Do 270 first, then 720.", [PV(270), PV(720)]),
+        S(["Put 52 rods out: that is 520.", "Put 9 rods out: that is 90."], ["Put 52 on a chart.", "Move each digit one place left: 520."],
+          "“× 10 undoes ÷ 10.”", "Ask: “What has 52 tens?”", [PV(520), PV(90)]),
+        S(["Use play money: QR 3 (3 groups of 100 dh) and 4 coins of 10 dh.", "Change each QR 1 for 10 coins of 10 dh.", "Count all the 10 dh coins: 34."],
+          ["Draw 3 squares of 100 dh and 4 circles of 10 dh.", "Each 100 is 10 tens.", "30 + 4 = 34 coins."],
+          "“QR 1 is 100 dh: that is 10 coins of 10 dh.”", "Start with QR 1: 10 coins.", [{"k": "coins", "coins": [10, 10, 10, 10], "bills": [1, 1, 1], "grade": "Grade 2"}, BU(34)]),
+        S(["Make 360 with flats and rods. Exchange: 36 rods.", "Share 36 counters into 3 groups: 12 in each."], ["Put 360 on a chart and move the digits: 36.", "Draw 3 circles. Share 36 dots."],
+          "“2 steps: ÷ 10, then ÷ 3.”", "Do step 1 and check it before step 2.", [PV(360), {"k": "equalgroups", "groups": 3, "each": 12}]),
+    ],
+    "exit": [_HT(480, "Exit ticket: support only after the student tries alone."), S(["Put 36 rods out: 36 tens.", "Exchange 30 rods for 3 flats: 3 hundreds and 6 tens = 360."], ["Put 36 on a chart.", "Move each digit one place left: 360."], "“What number has 36 tens?”", "Exit ticket: support only after the student tries alone.", [BU(36), PV(360)])],
+}
+_SUP["exit"][0]["say"] = "“How many tens in 480? In 840?”"
+for _sec, _ss in _SUP.items():
+    assert len(_ss) == len(_NOTES[_sec]), _sec
+    for _n, _s in zip(_NOTES[_sec], _ss):
+        _n["support"] = _s
+finish(L, _NOTES)
+
+# Warm-up teacher wording, tools and support for each of the 4 boxes (27 Nov).
+L["warm4_guides"] = [
+    gd(intro="In this box we subtract.", steps=["Write 83 − 47 in columns.", "Ones: 3 − 7? Exchange 1 ten for 10 ones.", "13 − 7 = 6.", "7 tens − 4 tens = 3 tens: 36."],
+       point="We exchange 1 ten for 10 ones when there are not enough ones.", ell="Frame: “83 − 47 = ___.”", tier2="Give base 10 blocks to make 83.",
+       watch="Writing 44 (7 − 3 in the ones). Response: “Top number first: 3 − 7. Exchange a ten.”", tools=[{"k": "column", "op": "-", "a": 83, "b": 47}],
+       support=S(["Make 83 with 8 tens and 3 ones.", "Exchange 1 ten for 10 ones.", "Take away 4 tens and 7 ones.", "Count: 36."],
+                 ["Draw a number line.", "Jump back 40 from 83 to 43.", "Jump back 7 to 36."], "“Not enough ones: exchange a ten.”", "Try 83 − 40 first.",
+                 [{"k": "numberline", "from": 30, "to": 90, "step": 5, "marks": [83], "jumps": [[83, 43, "−40"], [43, 36, "−7"]]}])),
+    gd(intro="In this box we find half.", steps=["Half means 2 equal parts.", "Share 18 into 2 equal groups.", "Write 9."],
+       point="Half of 18 is one of 2 equal parts: 9 + 9 = 18.", ell="Frame: “Half of 18 is ___.”", tier2="Give 18 counters to share.",
+       watch="Writing 36 (double). Response: “Half is smaller. Share into 2 equal parts.”", tools=[{"k": "barmodel", "mode": "share", "total": 18, "groups": 2, "each": "?", "answer": 9}],
+       support=S(["Take 18 counters.", "Share them into 2 groups, 1 at a time.", "Count 1 group: 9."], ["Draw a bar for 18.", "Split it into 2 equal parts."],
+                 "“Half means 2 equal parts.”", "Halve 10 and halve 8: 5 + 4.", [{"k": "counters", "n": 18}])),
+    gd(intro="In this box we count the sides of a shape.", steps=["Put a finger on 1 side.", "Count each side once, going around.", "Write 6 sides."],
+       point="A hexagon has 6 straight sides.", ell="Frame: “A hexagon has ___ sides.”", tier2="Give a hexagon pattern block to trace.",
+       watch="Counting a side twice (7). Response: “Mark the side you start on.”", tools=[{"k": "shapes2d", "shape": "hexagon", "show": ["sides"]}],
+       support=S(["Hold a hexagon pattern block.", "Run a finger along each side and count."], ["Draw the hexagon.", "Number each side 1 to 6."],
+                 "“Count each side once. Start at a mark.”", "Compare with a square: 4 sides.", [{"k": "shapes2d", "shape": "hexagon", "show": ["sides"]}])),
+    gd(intro="In this box we change meters to centimeters.", steps=["Read 1 m = ___ cm.", "A meter stick has 100 cm.", "Write 100."],
+       point="1 meter is 100 centimeters.", ell="Frame: “1 m = ___ cm.”", tier2="Show a meter stick.",
+       watch="Writing 10. Response: “Count the 10s on the meter stick: 10 groups of 10 cm.”", tools=[{"k": "convert", "pair": "m-cm", "rows": [1, 2, 3]}],
+       support=S(["Lay a meter stick on the floor.", "Count in 10s along it: 10, 20 ... 100 cm."], ["Draw a long bar.", "Mark 10 cm parts: 10 parts."],
+                 "“1 m is 100 cm.”", "Line up 10 rulers of 10 cm.", [{"k": "ruler", "unit": "cm", "length": 30}])),
+]
+for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g

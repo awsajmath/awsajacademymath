@@ -22,8 +22,8 @@ L = dict(
     wrm="WRM Year 4 · Autumn Block 1 · Step 3",
     prereq=[
         dict(q=f'100 less than 700?{big(BOX)}', a="600", slide="100 less than 700 = ___"),
-        dict(q=vis(eq(["1,000", "÷", "10", "=", None], fs=34, bw=70, bh=50)), a="100", slide="1,000 ÷ 10 = ___"),
-        dict(q=f'Find each gap.{vis(fit(nline(0, 100, 5, W=300), 1.4))}{big(BOX)}', a="20", slide="0 to 100 in 5 equal intervals. Each interval = ___"),
+        dict(q=f'<p class="big">1,000 ÷ 10 =</p>{big(BOX)}', a="100", slide="1,000 ÷ 10 = ___"),
+        dict(q=f'Find each gap.{vis(nline(0, 100, 5, W=220, fs=30))}{big(BOX)}', a="20", slide="0 to 100 in 5 equal intervals. Each interval = ___"),
     ],
     intro=dict(
         vocab=[("interval", "the gap between two marks"), ("difference", "end − start"), ("midpoint", "halfway between two marks")],
@@ -76,10 +76,10 @@ L = dict(
              work=f'<p class="frame">Each interval is {BOX} g</p>', a="Arrow on the 3rd mark after 0 g. Each interval is 100 g."),
     ],
     exit=[
-        dict(wide=True, prompt="Write what each interval is worth. Write the number at the arrow.", svg=nline(0, 1000, 10, labels=[0, 1000], arrows=[(200, None)], W=420),
-             work=f'<p class="frame">Each interval is {BOX}</p>', a="100 each · the arrow is at 200"),
-        dict(wide=True, prompt="Find the midpoint of 800 and 900.", svg=nline(800, 900, 2, labels=[800, 900], arrows=[(850, None)], W=360),
-             work="", a="850 (100 ÷ 2 = 50)"),
+        dict(prompt="Write the number at the arrow.", svg=nline(0, 1000, 10, labels=[0, 1000], arrows=[(800, None)], W=300),
+             work="", a="800 (each interval is 100)"),
+        dict(prompt="Find the midpoint of 800 and 900.",
+             work=fr(f"The midpoint is {BOX}"), a="850 (900 − 800 = 100, 100 ÷ 2 = 50, 800 + 50 = 850)"),
     ],
 )
 
@@ -104,7 +104,7 @@ L["guide"] = {
 <h4>If stuck</h4><p>Start on a 0 to 100 line with 10 gaps (each is 10), then scale up to 1,000.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep a big labeled 0 to 1,000 line on the board.</p>
 <h4>Skip if overloaded</h4><p>Protect: find the whole, count intervals, divide, count on. Leave the ★★★ estimating and the measuring scale until reading a marked line is secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>0 to 1,000 line, 10 intervals: 100 each, the arrow is at 200. Shows: interval value and count on.</li><li>Midpoint of 800 and 900: 850. Shows: midpoint by halving an interval.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>0 to 1,000 line, 10 intervals: 100 each, the arrow is at 800. Shows: interval value and count on.</li><li>Midpoint of 800 and 900: 850. Shows: midpoint by halving an interval.</li></ul>
 <h4>Show call</h4><p>Show a 0 to 600 line with 4 intervals. “Do you agree with Tiny that number lines always go up in 10s, 20s or 100s? How do you know?” (No: count the gaps, 600 ÷ 4 = 150 each.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stem</h4><p>“The difference is ___. There are ___ intervals. ___ ÷ ___ = ___ each.”</p><h4>Support</h4><p>Keep a large 0 to 1,000 number line visible, and 100 flats to show each interval is 100.</p>""",
@@ -216,11 +216,11 @@ for p, g in zip(L["youdo"], [
         reveals="Applies the routine to measures."),
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [
-    _gd(point="Interval value and count on: 100 each, arrow at 200.",
+    _gd(point="Interval value and count on: 100 each, arrow at 800.",
         ell="Read both questions aloud once. Point to “each interval”.",
         tier2="Allow a finger or pencil to hop; no adult prompting.",
-        watch="Writing 2 or 20 for the arrow. Note it for tomorrow.",
-        reveals="Interval value + count on. Students who write 2 or 20 need the TA pre-teach tomorrow."),
+        watch="Writing 8 or 80 for the arrow. Note it for tomorrow.",
+        reveals="Interval value + count on. Students who write 8 or 80 need the TA pre-teach tomorrow."),
     _gd(point="Midpoint of 800 and 900 is 850.",
         ell="Point to “midpoint” on the word wall before students start.",
         tier2="No adult prompting; the line is on the sheet.",
@@ -234,12 +234,12 @@ from lessons import money_svg  # noqa: E402
 NL = lambda lo, hi, step, **k: dict({"k": "numberline", "from": lo, "to": hi, "step": step}, **k)
 upgrade(L, warm4=[
     W(big("7 × 4 ="), "28", "7 × 4 = ___", "Multiply", "fluency", calc=True),
-    W(f'Add the fractions.{big(f"3/9 + 4/9 = {BOX}")}', "7/9", "3/9 + 4/9 = ___", "Fractions", "last week"),
-    W(f'Write the total.{vis(money_svg([5], [50], grade="Grade 3"))}{fr(f"QR {BOX} and {BOX} dh")}', "QR 5 and 50 dh", "A QR 5 note and a 50 dh coin. Total = QR ___ and ___ dh",
+    W(big("84 − 37 ="), "47", "84 − 37 = ___", "Subtract", "last week", calc=True),
+    W(f'Write the total.{vis(money_svg([5], [50]))}{fr(f"QR 5 and {BOX} dh")}', "QR 5 and 50 dh", "A QR 5 note and a 50 dh coin. Total = ___",
       "Money", "last month"),
     W(f'Write the time.{vis(svg.clock(3, 40, r=70))}{fr(f"{BOX} : {BOX}")}', "3:40", "What time is it? (3:40)", "Time", "last term"),
 ], student_intro="In this lesson we will find what each interval on a number line is worth. Then we read and place numbers to 1,000.",
-   warm_tier2="Read the boxes aloud. Have a multiplication chart, fraction strips, play QR notes and coins, and a clock.",
+   warm_tier2="Read the boxes aloud. Have a multiplication chart, base 10 blocks, play QR notes and coins, and a clock.",
    learn=dict(intro="In this lesson we will read number lines to 1,000."),
    extra={
     "prereq": [
@@ -292,9 +292,78 @@ upgrade(L, warm4=[
         dict(intro="In this problem we draw an arrow to 300 g on a scale.", tools=[NL(0, 1000, 100, labels="ends", marks=[300])]),
     ],
     "exit": [
-        dict(intro="In this problem we find each interval and read the arrow.", steps=["1,000 ÷ 10 = 100 each.", "Count on 2 intervals: 200."],
-             tools=[NL(0, 1000, 100, labels="ends", marks=[200])]),
+        dict(intro="In this problem we find each interval and read the arrow.", steps=["1,000 ÷ 10 = 100 each.", "Count on 8 intervals: 800."],
+             tools=[NL(0, 1000, 100, labels="ends", marks=[800])]),
         dict(intro="In this problem we find the midpoint of 800 and 900.", steps=["Difference: 100.", "Half of 100 is 50.", "800 + 50 = 850."],
              tools=[NL(800, 900, 50, labels="ends", marks=[850])]),
     ],
 })
+
+
+# Visual / concrete support card for every problem (26 Nov), in the order of the lists above.
+S = lambda concrete, visual, say, ideas, tools: dict(concrete=concrete, visual=visual, say=say, ideas=ideas, tools=tools)
+EX = "Exit ticket: support only after the student tries alone."
+GAP = "Draw a small arc over each gap and count the arcs."
+FLR = "Make a floor number line with tape; walk 1 step for each interval."
+_SUP = {
+    "prereq": [
+        S(["Make 700 with 7 hundred flats.", "Take 1 flat away.", "Count: 600."], ["Draw a number line in 100s.", "Jump back 100 from 700."], "“100 less: the hundreds digit goes down 1.”", "Count back in 100s from 1,000.", [NL(0, 1000, 100, labels="all", marks=[700, 600])]),
+        S(["Take 10 hundred flats (1,000).", "Share them into 10 groups: 1 flat each.", "Each group is 100."], ["Draw a bar of 1,000 in 10 equal parts.", "Write 100 in each part."], "“10 groups of 100 make 1,000.”", "Do 100 ÷ 10 = 10 first.",
+          [{"k": "barmodel", "mode": "share", "total": 1000, "groups": 10, "each": "?", "answer": 100}]),
+        S(["Take 10 ten rods (100).", "Share them along 5 gaps: 2 rods each.", "Each gap is 20."], ["Draw the line 0 to 100 with 5 gaps.", GAP, "Count on in 20s."], "“5 equal gaps make 100. 100 ÷ 5 = 20.”", FLR, [NL(0, 100, 20, labels="ends")]),
+    ],
+    "ido": [
+        S(["Lay 10 hundred flats along a floor line, 1 in each gap.", "Count on: 100, 200 ... 1,000."], ["Draw an arc over each gap.", "Write 100 on each arc.", "Count on in 100s."], "“Count the gaps, not the marks: 10 gaps.”", FLR,
+          [NL(0, 1000, 100, labels="all")]),
+        S(["Walk the floor line: 1 step is 100.", "Walk 3 steps: 300.", "Start at 500, walk 2 steps: 700."], ["Draw the jumps from 0 to the first arrow.", "Count 100, 200, 300."], "“Find the step first. Then count on.”", "Use the labeled 500 for the second arrow.",
+          [NL(0, 1000, 100, labels=[0, 500, 1000], marks=[300, 700])]),
+        S(["Make 300 to 400 with a paper strip.", "Fold it in half: the fold is 350."], ["Label the 100s under the marks.", "Mark the middle of each gap with the arrow."], "“The arrow is between 2 marks: halfway.”", "Fold a strip to find halfway.",
+          [NL(300, 400, 50, labels="all", marks=[350]), NL(500, 600, 50, labels="all", marks=[550])]),
+    ],
+    "wedo": [
+        S(["Lay 10 ten rods between 300 and 400.", "Count on in 10s: 310, 320 ... 390."], ["Draw an arc over each gap. Write 10 on each.", "Count on from 300."], "“100 ÷ 10 = 10 each.”", GAP, [NL(300, 400, 10, labels="all")]),
+        S(["Use 10 cards of 50 along the line.", "Count on in 50s: 50, 100, 150."], ["Write 50 over each gap.", "Count on to each arrow."], "“500 ÷ 10 = 50 each. Not every line goes up in 10s.”", "Count in 50s aloud first.", [NL(0, 500, 50, labels="all", marks=[150, 350, 450])]),
+        S(["Walk the floor line to 200, then half a step: 250.", "Walk to 600, then half a step: 650."], ["Label the 100s.", "Draw each arrow in the middle of its gap."], "“250 is halfway between 200 and 300.”", FLR, [NL(0, 1000, 50, labels=[0, 500, 1000], marks=[250, 650])]),
+        S(["Take 10 ten rods for 100.", "Split them into 2 equal piles: 5 rods, 50.", "500 + 50 = 550."], ["Fold a strip from 500 to 600 in half.", "Write 550 at the fold."], "“Half the difference, then add to the start.”", "Do 0 to 100 first: halfway is 50.", [NL(500, 600, 10, labels=[500, 550, 600])]),
+    ],
+    "youdo": [
+        S(["Count on in 100s with flats: 100, 200, 300."], ["Write 100 over each gap.", "Count on."], "“Each interval is 100.”", "Touch each mark as you count.", [NL(0, 500, 100, labels="all")]),
+        S(["Walk the floor line in steps of 100.", "Stop at each arrow."], ["Draw jumps from 0 to each arrow."], "“500 ÷ 5 = 100 each.”", GAP, [NL(0, 500, 100, labels="all", marks=[200, 400])]),
+        S(["Start at 500 on the floor line.", "Step 100 each time: 600 ... 900."], ["Write 500 at the start.", "Count on in 100s."], "“This line starts at 500.”", "Cover the 0 side of a long line.", [NL(500, 1000, 100, labels="all", marks=[600, 900])]),
+        S(["Make 4 strips of 250.", "Lay them along 0 to 1,000.", "B is at the end of the first strip."], ["Write 250 over each gap.", "Count on: 250."], "“The step is given: 250.”", "Fold 0 to 500 in half.", [NL(0, 1000, 250, labels="all")]),
+        S(["Count on in 10s along the 10 gaps.", "You reach 100, not 200: Tiny is wrong."], ["Write 20 over each gap.", "Count on in 20s to 200."], "“200 ÷ 10 = 20. Check: do you reach 200?”", GAP, [NL(0, 200, 20, labels="all")]),
+        S(["Lay 10 ten rods between 400 and 500.", "Count on in 10s to each arrow."], ["Write 10 over each gap.", "Count on from 400."], "“100 ÷ 10 = 10 each.”", "Count in 10s from 400 aloud.", [NL(400, 500, 10, labels="all", marks=[420, 450, 480])]),
+        S(["Fold a strip 0 to 1,000 in half, then in half again.", "Use the folds: 250, 500, 750."], ["Mark 250 and 750 lightly.", "Which mark is each arrow near?"], "“Use 500 to help: halfway to 500 is 250.”", "Any answer close to 250 and 900 is good.", [NL(0, 1000, 250, labels="all", marks=[250, 900])]),
+        S(["Put a 1 kg bag of rice on a kitchen scale.", "Each step on the scale is 100 g.", "Count on 3 steps: 300 g."], ["Write 100 over each gap.", "Count 100, 200, 300 g."], "“A scale is a number line. 1,000 ÷ 10 = 100 g.”", "Use real 100 g weights.", [NL(0, 1000, 100, labels="all", marks=[300])]),
+    ],
+    "exit": [
+        S(["Lay 10 hundred flats along the line.", "Count on 8 flats: 800."], ["Draw an arc over each gap.", "Count on in 100s."], "“1,000 ÷ 10 = 100 each.”", EX, [NL(0, 1000, 100, labels="ends", marks=[800])]),
+        S(["Take 10 ten rods for 100.", "Split into 2 piles: 50.", "800 + 50 = 850."], ["Fold a strip 800 to 900 in half."], "“Half the difference, then add to 800.”", EX, [NL(800, 900, 10, labels="ends")]),
+    ],
+}
+for _sec, _ss in _SUP.items():
+    assert len(_ss) == len(L[_sec]), _sec
+    for _p, _s in zip(L[_sec], _ss):
+        _p["guide"] = _gd(**dict(_p["guide"].kw, support=_s))
+
+# Warm-up teacher wording, tools and support for each of the 4 boxes (26 Nov).
+L["warm4_guides"] = [
+    _gd(intro="In this box we multiply.", steps=["Read 7 × 4.", "Double 7 = 14. Double 14 = 28.", "Write 28."], point="× 4 is double, then double again.",
+        ell="Frame: “7 × 4 = ___.”", tier2="Give a multiplication chart.", watch="Writing 11 (7 + 4). Response: “7 groups of 4.”",
+        tools=[{"k": "multchart", "col": 4, "hit": [7, 4]}, {"k": "array", "rows": 7, "cols": 4, "showTotal": True}],
+        support=S(["Make 7 groups of 4 counters.", "Count in 4s: 28."], ["Draw 7 rows of 4 dots."], "“Double 7, then double again.”", "Count in 4s on the chart.", [{"k": "equalgroups", "groups": 7, "each": 4, "total": 28}])),
+    _gd(intro="In this box we subtract.", steps=["Write 84 − 37 in columns.", "4 − 7? Exchange 1 ten: 14 − 7 = 7.", "7 tens − 3 tens = 4 tens: 47."], point="Exchange 1 ten for 10 ones when there are not enough ones.",
+        ell="Frame: “84 − 37 = ___.”", tier2="Give base 10 blocks.", watch="Writing 53 (7 − 4). Response: “Top number first: 4 − 7. Exchange.”",
+        tools=[{"k": "column", "op": "-", "a": 84, "b": 37}, NL(40, 85, 5, jumps=[[84, 54, "−30"], [54, 47, "−7"]])],
+        support=S(["Make 84 with 8 tens and 4 ones.", "Exchange 1 ten for 10 ones.", "Take away 3 tens and 7 ones: 47."], ["Draw a number line.", "Jump back 30, then 7."], "“Not enough ones: exchange a ten.”", "Try 84 − 30 first.",
+                  [{"k": "column", "op": "-", "a": 84, "b": 37}])),
+    _gd(intro="In this box we find the total of money.", steps=["The note is QR 5.", "The coin is 50 dh.", "Write QR 5 and 50 dh."], point="Count the riyals, then the dirhams.",
+        ell="Frame: “It is QR 5 and ___ dh.”", tier2="Give play notes and coins.", watch="Writing 55. Response: “QR 5 is riyals. 50 is dirhams.”",
+        tools=[{"k": "coins", "bills": [5], "coins": [50]}],
+        support=S(["Put out a QR 5 note and a 50 dh coin.", "Say: QR 5 and 50 dh."], ["Draw the note and the coin.", "Write QR under the note, dh under the coin."], "“Riyals first, then dirhams.”", "Use real-size play money.", [{"k": "coins", "bills": [5], "coins": [50]}])),
+    _gd(intro="In this box we read the time.", steps=["The short hand is between 3 and 4.", "The long hand is on 8: 40 minutes.", "Write 3 : 40."], point="Count the minute hand in 5s: 8 × 5 = 40.",
+        ell="Frame: “It is ___ : ___.”", tier2="Give a clock to move the hands.", watch="Writing 4:40 or 8:15. Response: “The short hand has not reached 4 yet.”",
+        tools=[{"k": "clock", "time": "3:40"}],
+        support=S(["Set a clock to 3:40.", "Count the minutes in 5s: 5 ... 40."], ["Draw a clock.", "Write 5, 10 ... 40 by the numbers."], "“Short hand: hour. Long hand: minutes.”", "Color the hour hand red.", [{"k": "clock", "time": "3:40"}])),
+]
+for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g

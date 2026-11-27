@@ -165,6 +165,28 @@
    "ccss": "1.NBT.B.2, 1.NBT.C.4, K.OA.A.4"
   },
   {
+   "id": "G1_Calculate_with_money",
+   "grade": "G1",
+   "title": "Calculate with money",
+   "path": "lessons/g1-calculate-with-money/",
+   "sheet": "lessons/g1-calculate-with-money/sheet.pdf",
+   "extra": "lessons/g1-calculate-with-money/extra.pdf",
+   "slides": 22,
+   "wrm": "WRM Year 2 · Spring Block 1 · Step 7",
+   "ccss": "2.MD.C.8"
+  },
+  {
+   "id": "G1_Choose_notes_and_coins",
+   "grade": "G1",
+   "title": "Choose notes and coins",
+   "path": "lessons/g1-choose-notes-and-coins/",
+   "sheet": "lessons/g1-choose-notes-and-coins/sheet.pdf",
+   "extra": "lessons/g1-choose-notes-and-coins/extra.pdf",
+   "slides": 20,
+   "wrm": "WRM Year 2 · Spring Block 1 · Step 4",
+   "ccss": "2.MD.C.8"
+  },
+  {
    "id": "G1_Compare_amounts_of_money",
    "grade": "G1",
    "title": "Compare amounts of money",
@@ -295,6 +317,17 @@
    "ccss": "2.MD.C.8"
   },
   {
+   "id": "G1_Count_money_notes_and_coins",
+   "grade": "G1",
+   "title": "Count money - notes and coins (riyals and dirhams)",
+   "path": "lessons/g1-count-money-notes-and-coins-us-dollars-cents/",
+   "sheet": "lessons/g1-count-money-notes-and-coins-us-dollars-cents/sheet.pdf",
+   "extra": "lessons/g1-count-money-notes-and-coins-us-dollars-cents/extra.pdf",
+   "slides": 16,
+   "wrm": "WRM Year 2 · Spring Block 1 · Step 2",
+   "ccss": "2.MD.C.8"
+  },
+  {
    "id": "G1_Count_money_pounds",
    "grade": "G1",
    "title": "Count money - riyals (notes and coins)",
@@ -323,7 +356,7 @@
    "path": "lessons/g1-count-objects-to-100-by-making-10s/",
    "sheet": "lessons/g1-count-objects-to-100-by-making-10s/sheet.pdf",
    "extra": "lessons/g1-count-objects-to-100-by-making-10s/extra.pdf",
-   "slides": 20,
+   "slides": 21,
    "wrm": "WRM Year 2 · Autumn Block 1 · Step 2",
    "ccss": "1.NBT.A.1, 1.NBT.B.2"
   },

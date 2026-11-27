@@ -46,14 +46,14 @@ L = dict(
     wedo=[
         dict(prompt="I know 4 × 6 = 24. Complete.", work=frs("4 × 6 tens = {B} tens", "4 × 60 = {B}", "4 × 600 = {B}"),
              a="24 tens. 240. 2,400."),
-        dict(prompt="Complete.", work=frs("36 ÷ 4 = {B}", "360 ÷ 4 = {B}", "3,600 ÷ 4 = {B}"), a="9. 90. 900."),
+        dict(prompt="I know 36 ÷ 4 = 9. Complete.", work=frs("36 ÷ 4 = {B}", "360 ÷ 4 = {B}", "3,600 ÷ 4 = {B}"), a="9. 90. 900.", calc=False),
         dict(prompt="Tiny says: “12 ÷ 3 = 4, so 12 ÷ 30 = 40.” Is Tiny right? Explain.",
              svg=svg.speech("Tiny", "12 ÷ 30 = 40", 230), work=yes_no() + lines(1),
              a="No. 120 ÷ 3 = 40. 12 ÷ 30 is not 40: only × can swap."),
         dict(prompt="1 bus ticket costs QR 30. How much do 7 tickets cost?", work=fr("7 × 30 = QR {B}"), a="QR 210"),
     ],
     youdo=[
-        dict(stars=1, prompt="I know 8 × 7 = 56. Complete.", work=frs("80 × 7 = {B}", "800 × 7 = {B}"), a="560. 5,600."),
+        dict(stars=1, prompt="I know 8 × 7 = 56. Complete.", work=frs("80 × 7 = {B}", "800 × 7 = {B}"), a="560. 5,600.", calc=False),
         dict(stars=1, prompt="I know 21 ÷ 7 = 3. Complete.", work=frs("21 tens ÷ 7 = {B} tens", "210 ÷ 7 = {B}"), a="3 tens. 30."),
         dict(stars=1, prompt="Find the answer.", work=big("5 × 700 = {B}"), calc=False, a="3,500"),
         dict(stars=2, prompt="I know 6 × 4 = 24. Which facts are true? Circle all that apply.",
@@ -72,8 +72,8 @@ L = dict(
              a="For example: 90 × 3 = 270. 9 × 300 = 2,700. 270 ÷ 3 = 90. 2,700 ÷ 9 = 300."),
     ],
     exit=[
-        dict(wide=True, prompt="I know 8 × 6 = 48. Complete.", work=frs("80 × 6 = {B}", "8 × 600 = {B}"), a="480. 4,800."),
-        dict(wide=True, prompt="I know 42 ÷ 6 = 7. Complete.", work=fr("420 ÷ 6 = {B}"), a="70"),
+        dict(prompt="I know 8 × 6 = 48. Complete.", work=frs("80 × 6 = {B}", "8 × 600 = {B}"), a="480. 4,800.", calc=False),
+        dict(prompt="I know 42 ÷ 6 = 7. Complete.", work=fr("420 ÷ 6 = {B}"), a="70", calc=False),
     ],
 )
 
@@ -92,7 +92,7 @@ L["warm4"] = [
        "Round to the nearest 10. Estimate 49 + 32.", "Estimate", "last week"),
     Wm(f'Find the area. Each square is 1 square unit.{vis(_sq())}{big("Area = {B} square units")}',
        "24 square units (4 × 6)", "4 rows of 6 squares. Find the area.", "Area", "last month"),
-    calc("2,345 + 1,432 =", "3,777", "Add", "last term"),
+    calc("345 + 428 =", "773", "Add", "last term"),
 ]
 
 # ---------- Guide D (Y4 Spr B1 Step 7), keyed to problem types ----------
@@ -121,7 +121,7 @@ L["guide"] = {
     "Sheet": """<h4>Student sheet</h4><p>Page 1: the 4 warm-up boxes and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“I know ___ × ___ = ___, so ___ × ___ tens = ___ tens.” “___ tens ÷ ___ = ___ tens.”</p><h4>Support</h4><p>Place value counters (1, 10, 100), a multiplication chart, grid paper.</p>""",
 }
-L["warm_guide"] = warm_guide("Multiplication chart for box 1; a 0 to 100 number line for box 2; square tiles for box 3; grid paper for box 4.")
+L["warm_guide"] = warm_guide("Multiplication chart for box 1; a 0 to 100 number line for box 2; square tiles for box 3; base 10 blocks for box 4.")
 L["learn_guide"] = _gd(intro="In this part we learn 3 words: array, fact family and times the size.",
                        point="The array stays the same; only the counter value changes. So the answer is 10 times the size each time.",
                        ell="Point to a counter and say its value: “one”, “ten”, “hundred”. Students echo. Frame: “I know ___, so I know ___.”",
@@ -217,19 +217,108 @@ for p, g in zip(L["youdo"], [
     _gd(intro="In this problem we compare 2 answers and explain.", point="★★★ Both use 9 × 7 = 63: 63 hundreds = 6,300. They are the same.",
         steps="1. Find the fact in each: 9 × 7 and 7 × 9. 2. Both are 63 hundreds. 3. Circle “Both the same”. 4. Write why.",
         tell="“Look at the fact inside each one.”", ell="Frame: “They are the same because ___.”", tier2="Show 9 × 7 hundreds and 7 × 9 hundreds as arrays.",
-        watch="Choosing Annie because 900 is bigger. Response: “Teddy has more groups. Find both totals.”", reveals="Reasons from the fact, not one number."),
+        watch="Choosing Annie because 900 is bigger. Response: “Teddy has more groups. Find both totals.”", reveals="Reasons from the fact, not one number.",
+        tools=[{"k": "multchart", "hit": [9, 7]}, {"k": "pvchart", "digits": "6300", "cols": ["Th", "H", "T", "O"]}]),
     _gd(intro="In this problem we write 4 facts from 9 × 3 = 27.", point="★★★ Scale one number by 10 or 100, then use the inverse to write ÷ facts.",
         steps="1. Make a × fact with tens: 90 × 3 = 270. 2. Make one with hundreds: 9 × 300 = 2,700. 3. Write the ÷ facts: 270 ÷ 3 = 90, 2,700 ÷ 9 = 300.",
         tell="“Make one number 10 times the size. Then the answer is 10 times the size.”", ell="Frame: “I know 9 × 3 = 27, so I know ___.”",
         tier2="Start with 90 × 3 together, then students write one more.", watch="Writing 270 ÷ 30 = 9. Response: “Check it: 9 × 30 = 270. Yes! That one is true too.”",
-        reveals="Derives facts flexibly, including division. Skip if overloaded."),
+        reveals="Derives facts flexibly, including division. Skip if overloaded.", tools=[{"k": "multchart", "hit": [9, 3]}, {"k": "array", "rows": 3, "cols": 9, "showTotal": True}]),
 ]): p["guide"] = g
+S = lambda concrete, visual, say, ideas, tools: dict(concrete=concrete, visual=visual, say=say, ideas=ideas, tools=tools)
+SUPX = [
+    S(["Build 8 rows of 6 ten counters: 48 tens.", "Count in hundreds: 10 tens make 100. 48 tens = 480.", "Swap for hundred counters: 48 hundreds = 4,800."],
+      ["Write 8 × 6 = 48.", "Write “48 tens” and “48 hundreds” under it.", "Write each as a number."], "“Same fact, bigger counters. Say the unit first.”",
+      "Exit ticket: support only after the student tries alone.", [{"k": "array", "rows": 8, "cols": 6, "showTotal": True}]),
+    S(["Share 42 ten counters into 6 equal rows.", "Count 1 row: 7 tens = 70."], ["Draw 6 rows.", "Share 42 tens: 7 tens in each."], "“42 tens ÷ 6 = 7 tens.”",
+      "Exit ticket: support only after the student tries alone.", [{"k": "equalgroups", "groups": 6, "each": 7, "total": 42}]),
+]
 for p, g in zip(L["exit"], [
-    _gd(intro="In this problem we use 8 × 6 = 48.", point="80 × 6 = 48 tens = 480; 8 × 600 = 48 hundreds = 4,800.", reveals="Scales a × fact by 10 and 100.",
-        ell="Read it aloud.", tier2="Allow place value counters.", watch="Writing 4,800 for 80 × 6. Note it; reteach saying the unit."),
-    _gd(intro="In this problem we use 42 ÷ 6 = 7.", point="42 tens ÷ 6 = 7 tens = 70.", reveals="Scales a ÷ fact by 10.",
-        ell="Read it aloud. Point to the box.", tier2="Allow place value counters.", watch="Writing 7. Note it; reteach “7 tens”."),
+    _gd(intro="In this problem we use 8 × 6 = 48.", point="80 is 8 tens, so 80 × 6 = 48 tens = 480. 600 is 6 hundreds, so 8 × 600 = 48 hundreds = 4,800.",
+        steps=["Say 8 × 6 = 48.", "80 × 6: 48 tens = 480.", "8 × 600: 48 hundreds = 4,800."], reveals="Scales a × fact by 10 and 100.",
+        ell="Read it aloud.", tier2="Allow place value counters.", watch="Writing 4,800 for 80 × 6. Note it; reteach saying the unit.",
+        tools=[{"k": "pvchart", "digits": "480", "cols": ["Th", "H", "T", "O"]}, {"k": "pvchart", "digits": "4800", "cols": ["Th", "H", "T", "O"]}],
+        support=SUPX[0]),
+    _gd(intro="In this problem we use 42 ÷ 6 = 7.", point="420 is 42 tens. 42 tens ÷ 6 = 7 tens = 70.", steps=["Say 42 ÷ 6 = 7.", "420 is 42 tens.", "42 tens ÷ 6 = 7 tens = 70."],
+        reveals="Scales a ÷ fact by 10.", ell="Read it aloud. Point to the box.", tier2="Allow place value counters.", watch="Writing 7. Note it; reteach “7 tens”.",
+        tools=[{"k": "counters", "n": 42, "rows": 6}], support=SUPX[1]),
 ]): p["guide"] = g
 L["ido"].pop(2)  # the fact family from one array is practised in You Do 8 (4 facts from 9 × 3); 2 I Do keep the sheet at 5 pages
 big_boxes(L)
 finish(L)
+
+# Visual / concrete support card for every problem (27 Nov), appended to each note (exit cards are in SUPX above).
+_SC = lambda a, b, big, ideas, tools: S([f"Build {a} × {b} with 1 counters: {a * b}.", "Swap every counter for a 10 counter: " + f"{a * b} tens = {a * b * 10:,}.",
+                                         f"Swap again for 100 counters: {a * b} hundreds = {a * b * 100:,}."],
+                                        [f"Draw the array: {a} rows of {b}.", "Write the value on the counters: 1, then 10, then 100.", "Say the unit, then write the number."],
+                                        f"“Same array, bigger counters. {a} × {b} = {a * b}, so the answer is {a * b} {big}.”", ideas, tools)
+_SUP = {
+    "prereq": [
+        S(["Count 4 ten rods: 10, 20, 30, 40."], ["Draw 4 rods.", "Count in 10s."], "“4 groups of 10 is 4 tens.”", "Count in 10s on fingers.", [{"k": "bundles", "tens": 4, "ones": 0}]),
+        S(["Count 3 hundred flats: 100, 200, 300."], ["Write 300 in a place value chart.", "Read the hundreds digit: 3."], "“300 is 3 hundreds.”", "Count in 100s.",
+          [{"k": "pvchart", "digits": "300", "cols": ["H", "T", "O"]}]),
+        S(["Count 15 ten rods in 10s.", "Swap 10 rods for 1 flat: 1 hundred and 5 tens = 150."], ["Draw 15 rods.", "Ring 10 of them: 100."], "“10 tens make 100. 5 more tens is 50.”",
+          "Count in 10s to 150 with a number line.", [{"k": "bundles", "tens": 15, "ones": 0}]),
+    ],
+    "ido": [
+        _SC(3, 5, "tens for 3 × 50 and 15 hundreds for 3 × 500", "Swap one row at a time.", [{"k": "array", "rows": 3, "cols": 5, "showTotal": True}]),
+        S(["Share 18 ten counters into 3 equal rows.", "Count 1 row: 6 tens = 60."], ["Draw 3 rows.", "Deal 18 tens: 6 in each row."], "“18 ÷ 3 = 6, so 18 tens ÷ 3 = 6 tens.”",
+          "Do 18 ÷ 3 with 1 counters first.", [{"k": "equalgroups", "groups": 3, "each": 6, "total": 18}]),
+    ],
+    "wedo": [
+        _SC(4, 6, "tens = 240 and 24 hundreds = 2,400", "Find 4 × 6 on the chart first.", [{"k": "array", "rows": 4, "cols": 6, "showTotal": True}]),
+        S(["Share 36 ten counters into 4 rows: 9 tens = 90.", "Share 36 hundred counters into 4 rows: 9 hundreds = 900."],
+          ["Write 360 as 36 tens and 3,600 as 36 hundreds.", "Divide 36 by 4 each time."], "“36 tens ÷ 4 = 9 tens.”", "Say the unit after each answer.",
+          [{"k": "equalgroups", "groups": 4, "each": 9, "total": 36}]),
+        S(["Take 12 counters.", "Try to share them into 30 groups: not possible with 40 in each.", "Share 120 (12 tens) into 3 groups: 4 tens = 40 each."],
+          ["Write 12 ÷ 3 = 4.", "Write 120 ÷ 3 = 40.", "Check Tiny: 40 × 30 = 1,200, not 12."], "“Only × can swap. For ÷, the total gets bigger.”", "Check with ×: does 40 × 30 make 12?",
+          [{"k": "equalgroups", "groups": 3, "each": 40, "total": 120}]),
+        S(["Use 7 rows of 3 ten counters (7 tickets of QR 30).", "Count: 21 tens = 210."], ["Draw 7 notes of QR 30 as 3 tens each.", "Write 7 × 3 = 21, so 7 × 30 = 210."],
+          "“7 × 3 = 21, so 7 × 3 tens = 21 tens.”", "Count in 30s: 30, 60, 90 ... 210.", [{"k": "array", "rows": 7, "cols": 3, "showTotal": True}]),
+    ],
+    "youdo": [
+        _SC(8, 7, "tens = 560 and 56 hundreds = 5,600", "Find 8 × 7 on the chart first.", [{"k": "multchart", "hit": [8, 7]}]),
+        S(["Share 21 ten counters into 7 rows.", "Count 1 row: 3 tens = 30."], ["Draw 7 rows.", "Deal 21 tens: 3 in each."], "“21 tens ÷ 7 = 3 tens.”", "Do 21 ÷ 7 with 1 counters first.",
+          [{"k": "equalgroups", "groups": 7, "each": 3, "total": 21}]),
+        _SC(5, 7, "hundreds = 3,500", "Count in 700s: 700, 1,400 ... 3,500.", [{"k": "pvchart", "digits": "3500", "cols": ["Th", "H", "T", "O"]}]),
+        S(["Build each card with 10 or 100 counters.", "Count the counters and say the unit."], ["Write the unit under each card: 24 tens, 4 tens ...", "Check each card."],
+          "“Only one number grows. The answer grows the same.”", "Check one card at a time.", [{"k": "multchart", "hit": [6, 4]}]),
+        S(["Build 6 × 8 hundreds and 8 × 6 hundreds: both 48 hundreds.", "Share 72 and 720 into 8: 9 and 90."], ["Write the unit under each side.", "Same unit and number: True."],
+          "“Find the fact in each side, then say the unit.”", "Do one row at a time.", [{"k": "multchart", "hit": [6, 8]}]),
+        S(["Make 3 groups of 4 hundred counters: 12 hundreds = 1,200.", "Share 12 hundreds into 6 boxes: 2 hundreds each = 200."],
+          ["Draw a bar of 3 parts of 400.", "Draw the total 1,200 split into 6 parts."], "“2 steps: find all the toys, then share them.”", "Do step 1 and check it before step 2.",
+          [{"k": "barmodel", "mode": "equal", "groups": 3, "each": 400, "total": "?", "answer": 1200}, {"k": "barmodel", "mode": "share", "total": 1200, "groups": 6, "each": "?", "answer": 200}]),
+        S(["Build 9 rows of 7 hundred counters, and 7 rows of 9.", "Count both: 63 hundreds = 6,300."], ["Draw both arrays.", "Turn one: it is the same array."],
+          "“9 × 7 and 7 × 9 are the same fact. Both are 63 hundreds.”", "Write the fact inside each one first.", [{"k": "array", "rows": 9, "cols": 7, "showTotal": True}]),
+        _SC(9, 3, "tens = 270 and 27 hundreds = 2,700", "Write one × fact, then turn it into a ÷ fact.", [{"k": "array", "rows": 9, "cols": 3, "showTotal": True}]),
+    ],
+}
+for _sec, _ss in _SUP.items():
+    assert len(_ss) == len(L[_sec]), _sec
+    for _p, _s in zip(L[_sec], _ss):
+        _p["guide"] = _p["guide"] + _gd(support=_s)
+
+# Warm-up teacher wording, tools and support for each of the 4 boxes (27 Nov).
+L["warm4_guides"] = [
+    _gd(intro="In this box we multiply.", steps=["Read 7 × 6.", "Think 5 × 6 = 30.", "2 more sixes: 12. 30 + 12 = 42.", "Write 42."],
+        point="7 × 6 is 7 groups of 6: 5 groups and 2 more groups.", ell="Frame: “7 × 6 = ___.”", tier2="Give a multiplication chart, 6s column.",
+        watch="Writing 13 (7 + 6). Response: “7 groups of 6, not 7 + 6.”", tools=[{"k": "multchart", "hit": [7, 6]}, {"k": "array", "rows": 7, "cols": 6, "showTotal": True}],
+        support=S(["Make 7 rows of 6 counters.", "Count 5 rows: 30. 2 more rows: 42."], ["Draw an array: 7 rows of 6.", "Ring 5 rows."], "“5 groups and 2 more groups.”",
+                  "Start with 5 × 6 = 30.", [{"k": "array", "rows": 7, "cols": 6, "showTotal": True}])),
+    _gd(intro="In this box we estimate.", steps=["Round 49 to the nearest 10: 50.", "Round 32 to the nearest 10: 30.", "Add: 50 + 30 = 80.", "Write 80."],
+        point="An estimate is a close answer. We round each number, then add.", ell="Frame: “49 + 32 is about ___.”", tier2="Give a 0 to 100 number line.",
+        watch="Writing 81 (the exact answer). Response: “Round first, then add.”", tools=[{"k": "numberline", "from": 20, "to": 60, "step": 1, "labels": [20, 30, 40, 50, 60], "marks": [32, 49]}],
+        support=S(["Stand on 49 on a floor number line. Which ten is closer: 40 or 50?", "Do the same for 32."], ["Draw a number line from 20 to 60.", "Mark 32 and 49.", "Circle the closer tens."],
+                  "“Round to the closer ten, then add the tens.”", "Round one number at a time.", [{"k": "numberline", "from": 20, "to": 60, "step": 1, "labels": [20, 30, 40, 50, 60], "marks": [32, 49]}])),
+    _gd(intro="In this box we find the area.", steps=["Count the rows: 4.", "Count the squares in a row: 6.", "4 × 6 = 24.", "Write 24 square units."],
+        point="Area is the number of squares that cover the shape. Rows × squares in a row.", ell="Frame: “The area is ___ square units.”", tier2="Give square tiles.",
+        watch="Writing 20 (counts the edge). Response: “Count the squares inside.”", tools=[{"k": "array", "rows": 4, "cols": 6, "showTotal": True}, {"k": "grid", "rows": 4, "cols": 6}],
+        support=S(["Cover the rectangle with 24 square tiles.", "Count in 6s: 6, 12, 18, 24."], ["Put a dot in each square as you count."], "“Area is the squares inside.”",
+                  "Count 1 row, then count in 6s.", [{"k": "grid", "rows": 4, "cols": 6}])),
+    _gd(intro="In this box we add 3-digit numbers.", steps=["Write 345 + 428 in columns.", "Ones: 5 + 8 = 13. Exchange 10 ones for 1 ten.", "Tens: 4 + 2 + 1 = 7.", "Hundreds: 3 + 4 = 7: 773."],
+        point="We exchange 10 ones for 1 ten.", ell="Frame: “345 + 428 = ___.”", tier2="Give base 10 blocks.",
+        watch="Writing 7,613 or 763 (no exchange). Response: “13 ones: exchange 10 ones for 1 ten.”", tools=[{"k": "column", "op": "+", "a": 345, "b": 428}],
+        support=S(["Make 345 and 428 with base 10.", "Put the ones together: 13. Exchange.", "Count: 773."], ["Draw a number line.", "Jump 400, then 20, then 8 from 345."],
+                  "“10 ones make 1 ten.”", "Try 45 + 28 first.", [{"k": "pvchart", "digits": 345}])),
+]
+for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g

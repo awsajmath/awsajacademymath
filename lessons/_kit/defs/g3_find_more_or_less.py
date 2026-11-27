@@ -87,7 +87,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> change only the matching place, and watch for an exchange when the place is 9 (or 0 for less).</div>
 <h4>Key model</h4><p>The Th | H | T | O place value chart with counters: add or take away one counter in the matching place.</p>
 <h4>Avoid</h4><p>Teaching it as written column addition or subtraction. Never give the rule “only one digit ever changes”: it fails on 100 more than 4,907 = 5,007.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: multiply, divide, fractions, time.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: multiply, divide, subtract, time.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Read a 4-digit number in a chart: 3,615 has 6 hundreds.</li><li>10 more or less to 1,000: 10 more than 132 is 142.</li><li>Exchange: ten tens make one hundred.</li></ul>
 <div class="dnm"><b>Gate:</b> if a student cannot say how many hundreds or tens are in a 4-digit number, stay here. Run the WR TA Pre-teach and build the number in the chart before finding more or less.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>place</b> = where a digit is: thousands, hundreds, tens or ones</li><li><b>more / less</b> = add / take away one counter</li><li><b>exchange</b> = swap 10 for 1 in the next place</li></ul>
@@ -105,7 +105,7 @@ L["guide"] = {
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stem</h4><p>“___ more than ___ is ___. The ___ place changed.”</p><h4>Support</h4><p>A Th | H | T | O chart and place value counters on every table.</p>""",
 }
-L["warm_guide"] = _gd(intro='In this warm-up we practice 4 skills from before.', steps=['Read each box aloud.', 'Students do box 1 and box 2.', 'Then box 3 and box 4.', 'Check the answers together.'], point="Warm-up is review, not new learning. Boxes 1 and 2 are easier. Boxes 3 and 4 are harder.", tier2="Read the boxes aloud. Have a multiplication chart, fraction strips and a clock face.")
+L["warm_guide"] = _gd(intro='In this warm-up we practice 4 skills from before.', steps=['Read each box aloud.', 'Students do box 1 and box 2.', 'Then box 3 and box 4.', 'Check the answers together.'], point="Warm-up is review, not new learning. Boxes 1 and 2 are easier. Boxes 3 and 4 are harder.", tier2="Read the boxes aloud. Have a multiplication chart, base 10 blocks and a clock face.")
 for p, g in zip(L["prereq"], [
     _gd(intro='In this problem we find the hundreds digit.', steps=['Say the places: thousands, hundreds, tens, ones.', 'Point to the hundreds.', 'Write 6.'], tools=[{'k': 'pvchart', 'cols': ['Th', 'H', 'T', 'O'], 'digits': 3615}], point="Read a 4-digit number: 3,615 has 6 hundreds.", say="“How many thousands, hundreds, tens and ones in 3,615?”", ell="Point to each digit and say its place name: “thousands, hundreds, tens, ones”.", tier2="Build 3,615 with counters on a chart, place by place.", watch="Answering 600 or 36. Response: “How many hundred counters? Just count them: 6.”", stuck="Gate: if this is not secure, run the TA pre-teach and build numbers in the chart before more or less."),
     _gd(intro='In this problem we find 10 more than 132.', steps=['10 lives in the tens.', 'Add 1 ten: 3 tens become 4.', 'Write 142.'], tools=[{'k': 'pvchart', 'digits': 132}, {'k': 'numberline', 'from': 130, 'to': 145, 'jumps': [[132, 142, '+10']]}], point="10 more to 1,000 (Y3).", say="“10 more: which place changes?”", ell="Frame: “10 more than ___ is ___.”", tier2="Base 10: add one rod to 1 flat, 3 rods, 2 cubes.", watch="Writing 133 (changing the ones). Response: “10 lives in the tens place.”"),
@@ -173,8 +173,84 @@ for p, g in zip(L["exit"], [
 L["warm4"] = [
     dict(q='<p class="big">9 × 4 =</p>', a="36", slide="9 × 4 = ___", strand="Multiply", when="fluency", calc=True),
     dict(q=f'Complete.<p class="frame">4 × {BOX} = 28</p>', a="7", slide="4 × ___ = 28", strand="Divide", when="last month"),
-    dict(q='<p class="big">2 3/5 − 1/5 =</p>', a="2 2/5", slide="2 3/5 − 1/5 = ___", strand="Fractions", when="last week", calc=True),
+    dict(q='<p class="big">73 − 28 =</p>', a="45", slide="73 − 28 = ___", strand="Subtract", when="last week", calc=True),
     dict(q=f'Write the time.<div class="vis">{svg.clock(3, 25, r=60)}</div><p class="frame">{BOX} : {BOX}</p>', a="3:25",
          slide="What time does the clock show?", strand="Time", when="last term"),
 ]
 L["student_intro"] = "In this lesson we will find 1, 10, 100 and 1,000 more or less than a number."
+
+# Visual / concrete support card for every problem (27 Nov): appended to each problem's note.
+PV = lambda n: {"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": n}
+S = lambda concrete, visual, say, ideas, tools: dict(concrete=concrete, visual=visual, say=say, ideas=ideas, tools=tools)
+ONE = lambda n, amt, more, res, ex=None: S(
+    [f"Build {n:,} with place value counters on a Th H T O chart.", f"{'Add' if more else 'Take away'} one {amt:,} counter." + (f" {ex}" if ex else ""), f"Read the new number: {res:,}."],
+    [f"Draw the chart with dots for {n:,}.", f"{'Draw' if more else 'Cross out'} one dot in the {({1: 'ones', 10: 'tens', 100: 'hundreds', 1000: 'thousands'})[amt]}.", "Write the new number."],
+    f"“{amt:,} lives in the {({1: 'ones', 10: 'tens', 100: 'hundreds', 1000: 'thousands'})[amt]} place. Change one counter there.”",
+    "Use a number line: jump " + ("on " if more else "back ") + f"{amt:,} from {n:,}.", [PV(n), PV(res)])
+_SUP = {
+    "prereq": [
+        S(["Build 3,615 with counters: 3 thousands, 6 hundreds, 1 ten, 5 ones.", "Count the hundred counters: 6."], ["Write 3,615 in a Th H T O chart.", "Circle the digit under H."], "“The hundreds digit tells how many hundreds.”", "Say the places left to right first.", [PV(3615)]),
+        ONE(132, 10, True, 142),
+        S(["Count out 10 ten rods.", "Lay them next to 1 hundred flat: same size."], ["Draw 10 tens in a row.", "Ring them all: 1 hundred."], "“10 tens make 1 hundred.”", "Count in 10s to 100.", [{"k": "bundles", "tens": 10, "ones": 0}]),
+    ],
+    "ido": [
+        S(["Build 3,615 with counters.", "Add one counter in a place, read the number, take it off again.", "Do the same taking one counter away."], ["Write 3,615 in the chart.", "Change one digit at a time by 1.", "Circle the digit that changed."],
+          "“Only the place we change goes up or down by 1.”", "Do the 4 more boxes first, then the 4 less boxes.", [PV(3615)]),
+        ONE(4907, 100, True, 5007, "Now 10 hundreds: exchange them for 1 thousand."),
+    ],
+    "wedo": [
+        ONE(1239, 1, True, 1240, "Now 10 ones: exchange them for 1 ten."),
+        ONE(1302, 10, False, 1292, "No tens: first exchange 1 hundred for 10 tens."),
+        S(["Build 3,567 with counters.", "For each box, change one counter, read the number, put it back."], ["Write 3,567 in the chart.", "Change the tens or hundreds digit by 1 for each box."],
+          "“10 more or less: the tens. 100 more or less: the hundreds.”", "Do 10 more and 10 less first.", [PV(3567)]),
+        S(["Build 3,562 with counters.", "Take one thousand counter away: 2,562.", "Add it back: 3,562 again."], ["Draw a number line 2,000 to 4,000.", "Mark 3,562. Jump back 1,000."],
+          "“3,562 is bigger, so the missing number is 1,000 less.”", "Check: 1,000 more than 2,562 is 3,562.", [PV(3562), {"k": "numberline", "from": 2000, "to": 4000, "step": 1000, "labels": "all", "marks": [2562, 3562], "jumps": [[3562, 2562, "− 1,000"]]}]),
+    ],
+    "youdo": [
+        ONE(2436, 100, True, 2536),
+        ONE(3251, 10, False, 3241),
+        S(["Build 4,523 with counters.", "Add a thousand counter: 5,523. Take it off.", "Take a thousand counter away: 3,523."], ["Write 4,523 in the chart.", "Change only the thousands digit."],
+          "“1,000 lives in the thousands place.”", "Cover the other digits with a finger.", [PV(4523), PV(5523), PV(3523)]),
+        ONE(2942, 100, True, 3042, "Now 10 hundreds: exchange them for 1 thousand."),
+        S(["Build 5,813. Take one ten away: 5,803.", "Build 9,101. Take one hundred away: 9,001."], ["Write each number in the chart.", "Change the tens, then the hundreds digit."],
+          "“The empty place gets a 0.”", "Read each new number aloud with the 0.", [PV(5813), PV(9101)]),
+        S(["Build 2,906 with counters.", "10 less: no tens, so exchange 1 hundred for 10 tens first.", "100 more: 10 hundreds, so exchange for 1 thousand."], ["Write 2,906 in the chart.", "Change one digit for each box.", "Look out for the 9 and the 0."],
+          "“Watch for 9s and 0s: they need an exchange.”", "Do 10 more and 100 less first: no exchange.", [PV(2906)]),
+        ONE(8950, 100, True, 9050, "Now 10 hundreds: exchange them for 1 thousand."),
+        S(["Build 1,314 with counters.", "Add one counter in each place, one at a time.", "Write each number you make."], ["Write 1,314 in the chart 4 times.", "Change a different digit each time."],
+          "“One counter changes one place.”", "Check each choice: which digit changed?", [PV(1314)]),
+    ],
+    "exit": [
+        S(["Build 3,904. Add one hundred: 10 hundreds.", "Exchange for 1 thousand."], ["Draw the chart.", "Change the hundreds, then exchange."], "“10 hundreds make 1 thousand.”", "Exit ticket: support only after the student tries alone.", [PV(3904)]),
+        S(["Build 3,942. Take one thousand away."], ["Draw a number line. Jump back 1,000 from 3,942."], "“Ron's number is the smaller number.”", "Exit ticket: support only after the student tries alone.", [PV(3942)]),
+    ],
+}
+for _sec, _ss in _SUP.items():
+    assert len(_ss) == len(L[_sec]), _sec
+    for _p, _s in zip(L[_sec], _ss):
+        _p["guide"] = _p["guide"] + _gd(support=_s)
+
+# Warm-up teacher wording, tools and support for each of the 4 boxes (27 Nov).
+L["warm4_guides"] = [
+    _gd(intro="In this box we multiply by 4.", steps=["Read 9 × 4.", "Double 9: 18. Double 18: 36.", "Write 36."],
+        point="× 4 is double, then double again.", ell="Frame: “9 × 4 = ___.”", tier2="Give a multiplication chart.",
+        watch="Writing 13 (9 + 4). Response: “9 groups of 4.”", tools=[{"k": "multchart", "hit": [9, 4]}, {"k": "array", "rows": 9, "cols": 4, "showTotal": True}],
+        support=S(["Make 9 rows of 4 counters.", "Count in 4s: 36."], ["Draw 9 rows of 4 dots.", "Count 10 rows of 4 (40), take 4 away."], "“9 × 4 is 1 four less than 10 × 4.”", "10 × 4 = 40 first.",
+                  [{"k": "array", "rows": 9, "cols": 4, "showTotal": True}])),
+    _gd(intro="In this box we find the missing number.", steps=["Read 4 × ___ = 28.", "Count in 4s to 28: 7 jumps.", "Write 7."],
+        point="The missing number makes both sides equal: 4 × 7 = 28, so 28 ÷ 4 = 7.", ell="Frame: “4 × ___ = 28.”", tier2="Give 28 counters to share into 4 rows.",
+        watch="Writing 24 (28 − 4). Response: “4 times what makes 28?”", tools=[{"k": "multchart", "col": 4}, {"k": "barmodel", "mode": "share", "total": 28, "groups": 4, "each": "?", "answer": 7}],
+        support=S(["Take 28 counters.", "Share them into 4 rows.", "Count 1 row: 7."], ["Draw a number line.", "Jump in 4s from 0 to 28.", "Count the jumps: 7."], "“Use the inverse: 28 ÷ 4.”", "Say the 4s: 4, 8, 12 ...",
+                  [{"k": "barmodel", "mode": "share", "total": 28, "groups": 4, "each": "?", "answer": 7}])),
+    _gd(intro="In this box we subtract.", steps=["Write 73 − 28 in columns.", "Ones: 3 − 8? Exchange 1 ten: 13 − 8 = 5.", "Tens: 6 − 2 = 4.", "Write 45."],
+        point="We exchange a ten when there are not enough ones.", ell="Frame: “73 − 28 = ___.”", tier2="Give base 10 blocks.",
+        watch="Writing 55 (8 − 3). Response: “Top number first: 3 − 8. Exchange.”", tools=[{"k": "column", "op": "-", "a": 73, "b": 28, "mode": "steps"}],
+        support=S(["Make 73 with 7 tens and 3 ones.", "Exchange 1 ten for 10 ones.", "Take away 2 tens and 8 ones: 45."], ["Draw a number line.", "Jump back 20 from 73 to 53, then 8 to 45."],
+                  "“Not enough ones, so we exchange a ten.”", "Check: 45 + 28 = 73.", [{"k": "numberline", "from": 40, "to": 75, "step": 5, "marks": [73], "jumps": [[73, 53, "− 20"], [53, 45, "− 8"]]}])),
+    _gd(intro="In this box we read the time.", steps=["Short hand: just past 3.", "Long hand on 5: count in 5s to 25.", "Write 3:25."],
+        point="The long hand counts minutes in 5s; the short hand shows the hour.", ell="Frame: “The time is ___.”", tier2="Give a geared clock.",
+        watch="Writing 5:15. Response: “Short hand: hour. Long hand: minutes.”", tools=[{"k": "clock", "time": "3:25"}],
+        support=S(["Set a geared clock to 3:25.", "Count the minutes in 5s."], ["Draw the clock.", "Color the hour hand red, the minute hand blue."], "“Count in 5s for the minutes.”", "Count 5, 10, 15, 20, 25 on the numbers 1 to 5.",
+                  [{"k": "clock", "time": "3:25"}])),
+]
+for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g

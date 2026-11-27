@@ -39,7 +39,7 @@ L = dict(
              notes="THINK ALOUD: '2 hundreds. Tens? None. 4 ones.' SAY: 'When there are no tens, we write 0 as a place holder.' Write 204. ASK: 'What if I wrote 24?' (a different number)."),
     ],
     wedo=[
-        dict(prompt="The pieces are mixed up. Write the number shown.", svg=base10_jumble(3, 4, 7, s=9, maxw=620), work=HTO + NUM, a="3 hundreds, 4 tens, 7 ones. 347.",
+        dict(wide=True, prompt="The pieces are mixed up. Write the number shown.", svg=base10_jumble(3, 4, 7, s=9, maxw=620), work=HTO + NUM, a="3 hundreds, 4 tens, 7 ones. 347.",
              notes="ASK: 'Which pieces are hundreds?' Partners sort the pieces (or point and tick): flats first, then rods, then cubes. Then the stem."),
         dict(prompt="Count the sweets.", svg=objects_hto(6, 5, 0), work=NUM, a="6 hundreds, 5 tens, 0 ones. 650.",
              notes="ASK: 'Are there any loose sweets?' (No.) 'So how many ones?' (0). SAY: 'There are no ones, so we use 0 as a place holder: 650.'"),
@@ -214,11 +214,11 @@ PV = lambda n: {"k": "pvchart", "digits": n}
 B10 = lambda n: {"k": "bundles", "tens": n // 10, "ones": n % 10}
 upgrade(L, warm4=[
     W(big("48 + 35 ="), "83", "48 + 35 = ___", "Add and subtract", "fluency", calc=True),
-    W(f'Add the fractions.{big(f"2/5 + 2/5 = {BOX}")}', "4/5", "2/5 + 2/5 = ___", "Fractions", "last week"),
+    W(f'Count in 5s.{big(f"35, 40, 45, {BOX}")}', "50", "35, 40, 45, ___", "Counting", "last week"),
     W(f'Write the time.{vis(svg.clock(6, 30, r=70))}{fr(f"{BOX} : {BOX}")}', "6:30", "What time is it? (6:30)", "Time", "last month"),
     W(f'Circle the heavier mass.{choices(["800 g", "1 kg"])}', "1 kg", "Circle the heavier mass: 800 g or 1 kg.", "Measurement", "last term"),
 ], student_intro="In this lesson we will show 3-digit numbers with base 10 and counters, and write the number.",
-   warm_tier2="Read the boxes aloud. Have a 100 square, fraction strips, a clock and a 1 kg bag.",
+   warm_tier2="Read the boxes aloud. Have base 10 blocks, a 100 square, a clock and a 1 kg bag.",
    learn=dict(intro="In this lesson we will represent numbers to 1,000."),
    extra={
     "prereq": [
@@ -227,7 +227,7 @@ upgrade(L, warm4=[
         dict(intro="In this problem we read 3 tens and 5 ones.", steps=["Count the 10 counters: 10, 20, 30.", "Count on the 1 counters: 31 … 35.", "Write 35."], tools=[PV(35)]),
     ],
     "ido": [
-        dict(intro="In this problem we count the sweets in jars and bags.", steps=["Count the jars of 100: 3 hundreds.", "Count the bags of 10: 6 tens.", "Count the loose sweets: 4 ones.", "Write 364."], tools=[PV(364)]),
+        dict(intro="In this problem we count the sweets in jars.", steps=["Count the jars of 100: 3 hundreds.", "Count the jars of 10: 6 tens.", "Count the loose sweets: 4 ones.", "Write 364."], tools=[PV(364)]),
         dict(intro="In this problem we read base 10.", steps=["Flats: 2 hundreds.", "Rods: 5 tens.", "Cubes: 8 ones.", "Write 258."], tools=[PV(258), B10(258)]),
         dict(intro="In this problem we read base 10 with no tens.", steps=["2 hundreds.", "No tens: write 0.", "4 ones.", "Write 204."], tools=[PV(204)]),
     ],
@@ -252,3 +252,58 @@ upgrade(L, warm4=[
         dict(intro="In this problem we find the counters Dani still needs.", steps=["634 is 6 hundreds, 3 tens, 4 ones.", "Dani has 3, 1, 3.", "Missing: 3 hundreds, 2 tens, 1 one."], tools=[PV(313), PV(634)]),
     ],
 })
+
+# Visual / concrete support card for every problem (27 Nov): appended to each problem's note.
+S = lambda concrete, visual, say, ideas, tools: dict(concrete=concrete, visual=visual, say=say, ideas=ideas, tools=tools)
+def REP(n, what="base 10"):
+    h, t, o = n // 100, n // 10 % 10, n % 10
+    return S([f"Build {n} with {what} on an H T O mat.", f"Put {h} hundreds, {t} tens and {o} ones in their columns.", "Count: hundreds first, then tens, then ones."],
+             ["Draw the H T O chart.", f"Write {h}, {t}, {o} under H, T, O." + (" Write 0 in the empty column." if 0 in (t, o) else "")],
+             f"“There are {h} hundreds, {t} tens and {o} ones. The number is {n}.”", "Count on: 100, 200 ... then in 10s, then in 1s.", [PV(n), B10(n)])
+def MISS(want, have):
+    w = [want // 100, want // 10 % 10, want % 10]; h = [have // 100, have // 10 % 10, have % 10]
+    return S([f"Build {want} on one mat and {have} on another.", "Compare each column.", "Count what is missing in each column."],
+             ["Draw 2 H T O charts.", "Write what is needed and what is there.", "Subtract each column."],
+             "“Compare one column at a time.”", f"Missing: {w[0] - h[0]} hundreds, {w[1] - h[1]} tens, {w[2] - h[2]} ones.", [PV(have), PV(want)])
+_SUP = {
+    "prereq": [
+        S(["Lay 10 rods on a flat.", "They cover it: 10 tens = 100."], ["Draw a flat as a big square.", "Draw 10 lines inside."], "“A flat is 10 tens: 100.”", "Count the rods in 10s: 10, 20 ... 100.", [PV(100)]),
+        S(["Put out 4 flats.", "Count in 100s: 100, 200, 300, 400."], ["Draw 4 squares.", "Write 100 in each. Count in 100s."], "“4 hundreds = 400.”", "Count in 1s first: 1, 2, 3, 4 hundreds.", [PV(400)]),
+        REP(35, "place value counters"),
+    ],
+    "ido": [REP(364, "jars of sweets or base 10"), REP(258), REP(204)],
+    "wedo": [REP(347), REP(650, "jars of sweets or base 10"), REP(523, "place value counters"), REP(340)],
+    "youdo": [REP(243, "jars of sweets or base 10"), REP(236), REP(417, "place value counters"), REP(310), REP(508, "place value counters"), REP(606, "place value counters"),
+              S(["Build 406 with counters: 4 hundreds, 0 tens, 6 ones.", "Build 64 and 460 too. Which looks like the picture?"], ["Write 406, 64 and 460 in H T O charts.", "Compare with the counters."],
+                "“The value of the counters counts, not how many there are.”", "Forced choice: “406 or 460?”", [PV(406), PV(460)]),
+              MISS(452, 251)],
+    "exit": [REP(306, "place value counters"), MISS(634, 313)],
+}
+for _sec, _ss in _SUP.items():
+    assert len(_ss) == len(L[_sec]), _sec
+    for _p, _s in zip(L[_sec], _ss):
+        _p["guide"] = _p["guide"] + _gd(support=_s)
+
+# Warm-up teacher wording, tools and support for each of the 4 boxes (27 Nov).
+L["warm4_guides"] = [
+    _gd(intro="In this box we add.", steps=["Write 48 + 35 in columns.", "Ones: 8 + 5 = 13. Write 3, carry 1 ten.", "Tens: 4 + 3 + 1 = 8.", "Write 83."],
+        point="13 ones is 1 ten and 3 ones, so we regroup.", ell="Frame: “48 + 35 = ___.”", tier2="Give base 10 blocks.",
+        watch="Writing 713. Response: “13 ones: make a ten.”", tools=[{"k": "column", "op": "+", "a": 48, "b": 35, "mode": "steps"}],
+        support=S(["Make 48 and 35 with tens and ones.", "Swap 10 ones for 1 ten.", "Count: 83."], ["Draw a number line.", "Jump 30 from 48 to 78, then 5 to 83."], "“10 ones make 1 ten.”", "Add 48 + 30 first.",
+                  [{"k": "numberline", "from": 45, "to": 85, "step": 5, "marks": [48], "jumps": [[48, 78, "+30"], [78, 83, "+5"]]}])),
+    _gd(intro="In this box we count in 5s.", steps=["Read 35, 40, 45.", "Each number is 5 more.", "45 + 5 = 50."],
+        point="Counting in 5s adds 5 each time.", ell="Frame: “After 45 comes ___.”", tier2="Give a 100 square.",
+        watch="Writing 46. Response: “We count in 5s, not 1s.”", tools=[{"k": "hundred", "multiples": 5}, {"k": "numberline", "from": 30, "to": 55, "step": 5, "jumps": [[45, 50, "+5"]]}],
+        support=S(["Use hands of 5 fingers.", "Count on 1 more hand from 45."], ["Shade the 5s on a 100 square.", "Find 45. The next shaded number is 50."], "“+ 5 each time.”", "Count in 5s from 0 together.",
+                  [{"k": "hundred", "multiples": 5}])),
+    _gd(intro="In this box we read the time.", steps=["The short hand is between 6 and 7.", "The long hand is on 6: 30 minutes.", "Write 6:30."],
+        point="The long hand on 6 is half past: 30 minutes.", ell="Frame: “The time is ___.”", tier2="Give a geared clock.",
+        watch="Writing 7:30 or 6:6. Response: “The short hand has not reached 7. The long hand on 6 is 30.”", tools=[{"k": "clock", "time": "6:30"}],
+        support=S(["Set a geared clock to 6:30.", "Count the minutes in 5s to the 6: 30."], ["Draw the clock.", "Color half of it."], "“Long hand on 6: half past.”", "Count 5, 10 ... 30.", [{"k": "clock", "time": "6:30"}])),
+    _gd(intro="In this box we compare masses.", steps=["1 kg = 1,000 g.", "Compare 800 g and 1,000 g.", "Circle 1 kg."],
+        point="1 kg is 1,000 g, which is more than 800 g.", ell="Frame: “___ is heavier.”", tier2="Give a 1 kg bag to hold.",
+        watch="Circling 800 g (800 is bigger than 1). Response: “1 kg is 1,000 g.”", tools=[{"k": "convert", "pair": "kg-g", "rows": [1]}, {"k": "numberline", "from": 0, "to": 1000, "step": 100, "marks": [800, 1000]}],
+        support=S(["Hold a 1 kg bag and an 800 g bag.", "Which pulls down more?"], ["Draw a number line from 0 to 1,000 g.", "Mark 800 and 1,000."], "“Change kg to g, then compare.”", "Write both in grams first.",
+                  [{"k": "convert", "pair": "kg-g", "rows": [1]}])),
+]
+for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g
