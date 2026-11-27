@@ -1,0 +1,237 @@
+"""G2 · Solve 'longer by' problems using bar models. Custom CCSS lesson #19 (2.MD.B.5).
+No White Rose step. Sources: the CCSS standard (add and subtract within 100 to solve word problems with lengths in the
+same unit, using drawings such as drawings of rulers and equations with a symbol for the unknown), its EE M.EE.2.MD.5
+("Increase or decrease length by adding or subtracting unit(s)."), MW4K "Length · 03 Measuring and Comparing Lengths"
+(ideas only, redrawn). Pictures: comparison bars (two bars, the dashed gap is the difference, red ? = the unknown) and
+two objects over one ruler."""
+from lessons import BOX, SBOX, choices, _gd
+from defs._cc_b2 import (cmpb as cmp, bm, measure_set, frame, vis, pick, finish, sheet_guide, warm_guide)
+
+PM = pick("+", "−")
+OP = lambda a, b, u: f'<p class="big">{a} {PM} {b} = ?</p>' + frame(f'? = {BOX} {"in" if u == "inches" else u}')   # circle + or −
+EQ = lambda e, u: f'<p class="big">{e}</p>' + frame(f'? = {BOX} {"in" if u == "inches" else u}')
+BAR = lambda a, b, d=None, u="": {"k": "barmodel", "mode": "compare", "bars": [{"label": a[0], "value": a[1]}, {"label": b[0], "value": b[1]}], "diff": "?", "unit": u, "answer": d}
+NL = lambda a, b, j: {"k": "numberline", "from": a, "to": b, "step": 1, "labels": [a, b], "jumps": j}
+
+L = dict(
+    id="G2_Solve_longer_by_problems_bar_models", warm_h=30, check_h=46,
+    tools=["numberline", "counters", "cube", "hundred"],
+    grade="Grade 2",
+    title="Solve 'longer by' problems using bar models",
+    ican="I can use a bar model to find how much longer.",
+    ccss="2.MD.B.5",
+    wrm="Custom CCSS lesson · #19",
+    student_intro="In this lesson we will draw bars to compare two lengths. We will find how much longer one is.",
+    warm4=[
+        dict(q=f'<p class="big">7 + 6 = {SBOX}</p>', a="13", slide="7 + 6 = ___", strand="Add and subtract", when="fluency", calc=True),
+        dict(q=f'A triangle has {SBOX} vertices.', a="3", slide="A triangle has ___ vertices.", strand="Shapes", when="last term"),
+        dict(q=f'Circle. 17 is{choices(["odd", "even"])}', a="odd", slide="Is 17 odd or even?", strand="Number", when="last month"),
+        dict(q=f'<p>Circle &lt; or &gt;.</p><p class="big">467 ___ 476</p>{choices(["&lt;", "&gt;"])}', a="&lt;", slide="467 ___ 476: circle < or >", strand="Place value", when="last term"),
+    ],
+    prereq=[
+        dict(q=f'<p class="big">45 − 20 = {SBOX}</p>', a="25", slide="45 − 20 = ___", calc=True),
+        dict(q=f'Circle the longer length.{choices(["12 cm", "9 cm"])}', a="12 cm", slide="Which is longer: 12 cm or 9 cm?"),
+        dict(q=f'Find the missing part.<div class="vis">{bm(20, [12, "?"], W=240, h=40)}</div><p class="big">? = {SBOX}</p>', a="8", slide="The whole is 20. One part is 12. What is the other part?"),
+    ],
+    intro=dict(
+        vocab=[("longer", "has more length"), ("difference", "how much longer or shorter"), ("bar model", "bars that show the lengths")],
+        svg=cmp("A", 20, "B", 32, diff=12),
+        rule="Draw a bar for each length. The dashed gap is the difference. Longer − shorter = difference.",
+        stem="The ___ is ___ cm longer than the ___.",
+    ),
+    ido=[
+        dict(prompt="The red ribbon is 45 cm. The blue ribbon is 28 cm. Find how much longer the red ribbon is.", svg=cmp("blue", 28, "red", 45),
+             work=EQ("45 − 28 = ?", "cm"), a="45 − 28 = ? · ? = 17 cm"),
+        dict(prompt="The red rope is 30 inches. The blue rope is 15 inches longer. Find the length of the blue rope.",
+             svg=cmp("red", 30, "blue", "?", diff=15, wa=30, wb=45), work=EQ("30 + 15 = ?", "inches"), a="30 + 15 = ? · ? = 45 inches"),
+        dict(prompt="Find how much longer the pencil is than the crayon.", wide=True,
+             svg=measure_set([("A", "pencil", 9), ("B", "crayon", 5)], "in", n=10, ppu=40),
+             work=EQ("9 − 5 = ?", "inches"), a="9 − 5 = ? · ? = 4 inches"),
+    ],
+    wedo=[
+        dict(prompt="Omar's stick is 52 cm. Sara's stick is 36 cm. Find how much longer Omar's stick is.", svg=cmp("Sara", 36, "Omar", 52),
+             work=OP(52, 36, "cm"), a="52 − 36 = ? · ? = 16 cm"),
+        dict(prompt="Find how much longer the straw is than the eraser.", svg=measure_set([("A", "straw", 7), ("B", "eraser", 2)], "in", n=8, ppu=40),
+             work=OP(7, 2, "inches"), a="7 − 2 = ? · ? = 5 inches"),
+        dict(prompt="The green ribbon is 24 cm. The yellow ribbon is 18 cm longer. Find the length of the yellow ribbon.",
+             svg=cmp("green", 24, "yellow", "?", diff=18, wa=24, wb=42), work=OP(24, 18, "cm"), a="24 + 18 = ? · ? = 42 cm"),
+        dict(prompt="The table is 60 inches. The desk is 48 inches. Write the lengths in the bars. Find how much longer the table is.",
+             svg=cmp("desk", None, "table", None, wa=48, wb=60), work=OP(60, 48, "inches"), a="Bars: desk 48, table 60 · 60 − 48 = ? · ? = 12 inches"),
+    ],
+    youdo=[
+        dict(stars=1, prompt="The crayon is 8 cm. The pencil is 15 cm. Find how much longer the pencil is.", svg=cmp("crayon", 8, "pencil", 15),
+             work=OP(15, 8, "cm"), a="15 − 8 = ? · ? = 7 cm"),
+        dict(stars=1, prompt="Find how much longer the marker is than the eraser.", svg=measure_set([("A", "marker", 6), ("B", "eraser", 2)], "in", n=7, ppu=40),
+             work=OP(6, 2, "inches"), a="6 − 2 = ? · ? = 4 inches"),
+        dict(stars=1, prompt="The blue ribbon is 20 cm. The red ribbon is 50 cm. Find how much longer the red ribbon is.", svg=cmp("blue", 20, "red", 50),
+             work=OP(50, 20, "cm"), a="50 − 20 = ? · ? = 30 cm"),
+        dict(stars=2, prompt="Noor's rope is 61 inches. Ali's rope is 34 inches. Find how much longer Noor's rope is.", svg=cmp("Ali", 34, "Noor", 61),
+             work=OP(61, 34, "inches"), a="61 − 34 = ? · ? = 27 inches"),
+        dict(stars=2, prompt="The paper strip is 25 cm. The ribbon is 19 cm longer. Find the length of the ribbon.",
+             svg=cmp("strip", 25, "ribbon", "?", diff=19, wa=25, wb=44), work=OP(25, 19, "cm"), a="25 + 19 = ? · ? = 44 cm"),
+        dict(stars=2, prompt="Ali starts at the 17 m line. Ali runs to the 54 m line. Find how far Ali runs.",
+             svg=cmp("start", 17, "stop", 54), work=EQ("17 + ? = 54", "m"), a="17 + ? = 54 · ? = 37 m"),
+        dict(stars=3, prompt="Fatima's ribbon is 47 cm. It is 9 cm longer than Yusuf's ribbon. Find the length of Yusuf's ribbon.",
+             svg=cmp("Yusuf", "?", "Fatima", 47, diff=9, wa=38, wb=47), work=OP(47, 9, "cm"), a="47 − 9 = ? · ? = 38 cm"),
+        dict(stars=3, prompt="The blue rope is 56 inches. The red rope is 17 inches longer. Find the length of the red rope.",
+             svg=cmp("blue", 56, "red", None, diff=17, wa=56, wb=73), work=OP(56, 17, "inches"), a="56 + 17 = ? · ? = 73 inches"),
+    ],
+    exit=[
+        dict(wide=True, prompt="The green ribbon is 29 cm. The black ribbon is 64 cm. Find how much longer the black ribbon is.",
+             work=vis(cmp("green", 29, "black", 64)) + OP(64, 29, "cm"), a="64 − 29 = ? · ? = 35 cm"),
+        dict(prompt="The mat is 40 inches. The rug is 26 inches longer. Find the length of the rug.",
+             svg=cmp("mat", 40, "rug", "?", diff=26, wa=40, wb=66), work=OP(40, 26, "inches"), a="40 + 26 = ? · ? = 66 inches"),
+    ],
+)
+
+L["guide_src"] = "Awsaj custom guide (Guide D format) · 2.MD.B.5"
+L["guide_url"] = ""
+L["guide"] = {
+    "Title": """<h4>Lesson in one sentence</h4><p>Draw two bars, find the dashed gap and write an equation with ?: longer − shorter = difference, or shorter + difference = longer: “The ___ is ___ cm longer than the ___.”</p>
+<div class="dnm"><b>Do not miss:</b> both lengths in the same unit; the gap is the difference; when the longer length is the ?, add.</div>
+<h4>Key model</h4><p>Comparison bars (shorter on top, longer below, dashed gap), and two objects over one ruler.</p>
+<h4>Avoid</h4><p>“Longer means add” as a key word. Mixed units in one problem.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>4 boxes, easy to hard. 4 minutes. Rotate: add facts, shapes, odd and even, compare numbers.</p>""",
+    "Check": """<h4>Prerequisite check</h4><ul><li>Subtract tens.</li><li>Compare two lengths.</li><li>Find a missing part in a bar.</li></ul>
+<div class="dnm"><b>Gate:</b> if the missing part is not secure, build both bars with cubes first.</div>""",
+    "Learn": """<h4>Teach 3 words only</h4><ul><li><b>longer</b> = has more length</li><li><b>difference</b> = how much longer or shorter</li><li><b>bar model</b> = bars that show the lengths</li></ul>
+<h4>Teacher words</h4><ul><li>“Which bar is longer? Where is the gap?”</li><li>“Is the ? the gap or a bar?”</li></ul>
+<h4>Routine</h4><p>Read, draw two bars, put the ?, write the equation, solve, check. Choral, partner, alone.</p>""",
+    "I Do": """<h4>Teaching route</h4><ol><li>Two bars: the gap is the ?: subtract.</li><li>Two objects on a ruler: subtract the lengths.</li><li>The longer bar is the ?: add.</li></ol>
+<h4>Watch for</h4><ul><li><b>Adds because of “longer”</b>: “Is the ? the gap? Then subtract.”</li></ul>""",
+    "We Do": """<h4>Partner talk</h4><p>A points to the gap or the ?, B says “subtract” or “add” and why.</p>
+<h4>Watch for</h4><ul><li><b>Puts the bigger number on the short bar</b>: “Which is longer? Its bar is longer.”</li></ul>""",
+    "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Cubes and paper strips on the tables.</p>
+<h4>Skip if overloaded</h4><p>Protect: find the gap (difference) with bars. Leave the ★★★ problems where the ? is a bar.</p>""",
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>64 − 29 = 35 cm. Shows: finds the difference with bars.</li><li>40 + 26 = 66 inches. Shows: adds when the longer length is unknown.</li></ul>
+<h4>Show call</h4><p>Show two bars, 50 and 23. “How much longer? Which equation?”</p>""",
+    "Sheet": sheet_guide("“The ___ is ___ cm longer than the ___.” “The ? is the gap, so I subtract.”", "Cubes, paper strips, rulers, a number line to 100."),
+}
+L["warm_guide"] = warm_guide(["add facts", "shapes", "odd and even", "compare numbers"], "Give counters for box 1 and 3, a triangle for box 2, base ten for box 4.")
+L["learn_guide"] = _gd(
+    intro="In this lesson we will draw bars to compare two lengths.",
+    point="Two bars: the dashed gap is the difference.",
+    ell="Pre-teach longer, difference, bar model with two paper strips. Frame: “The ___ is ___ cm longer than the ___.”",
+    student="“The ? is the gap, so I subtract.” Choral, partner, alone.",
+    tier2="EE access (M.EE.2.MD.5, increase or decrease length by adding or subtracting units): build two cube trains, add cubes to the short one until they match, count the cubes added.",
+    watch="Students who add every time they read “longer”. Response: “Where is the ?”")
+
+finish(L, {
+    "prereq": [
+        dict(intro="We subtract tens.", point="45 is 4 tens 5 ones. Take away 2 tens: 2 tens 5 ones = 25.",
+             steps=["45 is 4 tens and 5 ones.", "Take away 2 tens.", "2 tens 5 ones = 25."],
+             ell="Frame: “45 − 20 = ___.”", tier2="Base ten: take away 2 rods.",
+             watch="Writing 43. Response: “20 is 2 tens, not 2 ones.”",
+             stuck="Gate: if subtracting tens is not secure, use base ten every time."),
+        dict(intro="We compare two lengths.", point="Same unit: the bigger number is longer.",
+             steps=["Both are in cm.", "12 is more than 9.", "Circle 12 cm."],
+             ell="Frame: “___ is longer.”", tier2="Show 12 and 9 on a ruler.",
+             watch="Circling 9 cm. Response: “Which number is bigger?”"),
+        dict(intro="We find a missing part.", point="The parts make the whole, so the missing part is whole − part: 20 − 12 = 8.",
+             steps=["The whole is 20.", "One part is 12.", "Count on from 12 to 20: 8."],
+             ell="Frame: “The missing part is ___.”", tier2="20 cubes: cover 12, count the rest.",
+             watch="Writing 32 (adding). Response: “The parts are smaller than the whole.”",
+             tools=[{"k": "barmodel", "mode": "partwhole", "whole": 20, "parts": [12, "?"], "answer": 8}]),
+    ],
+    "ido": [
+        dict(intro="We compare two ribbons with bars.", point="The gap is the difference: subtract.",
+             steps=["Shorter bar: 28.", "Longer bar: 45.", "The ? is the gap.", "45 − 28 = 17."],
+             say="“Which ribbon is longer? Where is the gap?”", student="“The red ribbon is 17 cm longer than the blue ribbon.”",
+             ell="Pre-teach “longer” with two strips. Frame: “The ___ is ___ cm longer.”", tier2="Cube trains of 28 and 45 side by side.",
+             watch="Writing 73 (adding). Response: “Is the ? a bar or the gap?”", tools=[BAR(("blue", 28), ("red", 45), 17, "cm")]),
+        dict(intro="We find the longer length.", point="The longer bar is the ?: add.",
+             steps=["Red: 30.", "Blue is 15 longer.", "Blue = 30 + 15 = 45."],
+             say="“Is the ? the gap or a bar?”", student="“The ? is the long bar, so I add.”",
+             ell="Frame: “The blue rope is ___ inches.”", tier2="Cube train of 30, add 15 more.",
+             watch="Writing 15. Response: “15 is the gap. Find the whole blue bar.”", tools=[BAR(("red", 30), ("blue", "?"), 45, "inches")]),
+        dict(intro="We compare two objects on one ruler.", point="Read both lengths, then subtract.",
+             steps=["Pencil: 9 inches.", "Crayon: 5 inches.", "9 − 5 = 4."],
+             say="“Count the inches from the crayon's end to the pencil's end.”", student="“The pencil is 4 inches longer.”",
+             ell="Frame: “The ___ is ___ inches longer than the ___.”", tier2="Count the inch spaces between the two red lines.",
+             watch="Writing 9 (the pencil's length). Response: “How much longer: the gap only.”", tools=[NL(0, 10, [[5, 9, "+4"]])]),
+    ],
+    "wedo": [
+        dict(intro="We compare two sticks.", point="Both bars start at the same place, so the dashed gap is how much longer: 52 − 36 = 16.",
+             steps=["Find the gap.", "Subtract: 52 − 36.", "Check: 36 + 16 = 52."],
+             ell="Partners: A points to the gap, B says the equation.", tier2="Count on from 36 to 52 on a number line.",
+             watch="Writing 88. Response: “The ? is the gap. Subtract.”", tools=[BAR(("Sara", 36), ("Omar", 52), 16, "cm")]),
+        dict(intro="We compare two objects on a ruler.", point="Both objects start at 0, so the difference of the ends is how much longer: 7 − 2 = 5.",
+             steps=["Straw: 7.", "Eraser: 2.", "7 − 2 = 5."],
+             ell="Frame: “The straw is ___ inches longer.”", tier2="Count the spaces between the red lines.",
+             watch="Writing 7. Response: “How much longer, not how long.”", tools=[NL(0, 8, [[2, 7, "+5"]])]),
+        dict(intro="We find the longer ribbon.", point="The yellow bar is the green bar plus the gap, so add: 24 + 18 = 42.",
+             steps=["Green: 24.", "Yellow is 18 longer.", "Add: 24 + 18."],
+             ell="Frame: “The yellow ribbon is ___ cm.”", tier2="Base ten: 24 and 18 more.",
+             watch="Writing 6 (24 − 18). Response: “Yellow is longer than 24. Add.”", tools=[BAR(("green", 24), ("yellow", "?"), 42, "cm")]),
+        dict(intro="We fill the bars, then compare.", point="The longer object gets the longer bar; the dashed gap is how much longer: 60 − 48 = 12.",
+             steps=["Write 48 in the desk bar.", "Write 60 in the table bar.", "Subtract."],
+             ell="Frame: “The table is ___ inches longer.”", tier2="Give number cards 48 and 60 to place.",
+             watch="Putting 60 in the short bar. Response: “The longer object gets the longer bar.”", tools=[BAR(("desk", 48), ("table", 60), 12, "inches")]),
+    ],
+    "youdo": [
+        dict(intro="Compare the crayon and the pencil.", point="Same start, so the dashed gap is how much longer: 15 − 8 = 7.",
+             steps=["1. Find the gap.", "2. Longer − shorter.", "3. Write the unit."],
+             tell="“The ? is the gap. Subtract.”", ell="Frame: “The pencil is ___ cm longer.”",
+             tier2="Cube trains of 8 and 15.", watch="Writing 23. Response: “Is the ? a bar?”", tools=[BAR(("crayon", 8), ("pencil", 15), 7, "cm")]),
+        dict(intro="Compare two objects on a ruler.", point="Both objects start at 0, so the difference of the ends is how much longer: 6 − 2 = 4.",
+             steps=["1. Read each length.", "2. Subtract.", "3. Write inches."],
+             tell="“Read where each object ends.”", ell="Frame: “The marker is ___ inches longer.”",
+             tier2="Count the spaces between the red lines.", watch="Writing 6. Response: “How much longer?”", tools=[NL(0, 7, [[2, 6, "+4"]])]),
+        dict(intro="Compare two ribbons.", point="Same start, so the dashed gap is how much longer: 50 − 20 = 30.",
+             steps=["1. Find the gap.", "2. Subtract tens.", "3. Write cm."],
+             tell="“Count back in tens.”", ell="Frame: “The red ribbon is ___ cm longer.”",
+             tier2="Base ten rods.", watch="Writing 70. Response: “Subtract to find the gap.”", tools=[BAR(("blue", 20), ("red", 50), 30, "cm")]),
+        dict(intro="Compare two ropes.", point="Same start, so the dashed gap is how much longer: 61 − 34 = 27.",
+             steps=["1. Put 34 and 61 in the equation.", "2. Subtract.", "3. Check with addition."],
+             tell="“Exchange a ten if you need to.”", ell="Frame: “Noor's rope is ___ inches longer.”",
+             tier2="Count on from 34: +6 to 40, +21 to 61.", watch="Writing 33 (6 − 4 and 6 − 3). Response: “Count on from 34 to check.”",
+             tools=[BAR(("Ali", 34), ("Noor", 61), 27, "inches")]),
+        dict(intro="Find the length of the ribbon.", point="The ribbon bar is the strip bar plus the gap, so add: 25 + 19 = 44.",
+             steps=["1. The ribbon is the ? bar.", "2. Add: 25 + 19.", "3. Write cm."],
+             tell="“The ? is a whole bar. Add.”", ell="Frame: “The ribbon is ___ cm.”",
+             tier2="Base ten: 25 and 19.", watch="Writing 6. Response: “The ribbon is longer than 25.”", tools=[BAR(("strip", 25), ("ribbon", "?"), 44, "cm")]),
+        dict(intro="Find how far Ali runs.", point="Ali starts at 17 and stops at 54. The run is the gap between them, so 17 + ? = 54, and ? = 54 − 17 = 37 m.",
+             steps=["1. Start bar: 17. Stop bar: 54.", "2. The run is the dashed gap.", "3. Count on from 17 to 54, or 54 − 17.", "4. Write 37 m."],
+             tell="“Ali runs from 17 to 54. Find the gap.”", ell="Pre-teach “line”, “start”, “stop”. Frame: “Ali runs ___ m.”",
+             tier2="Number line 0 to 60: jump from 17 to 20, then 20 to 50, then 50 to 54.", watch="Writing 71 (adding 17 and 54). Response: “Ali stops at 54. Can the run be more than 54?”",
+             tools=[NL(17, 54, [[17, 20, "+3"], [20, 50, "+30"], [50, 54, "+4"]]), BAR(("start", 17), ("stop", 54), 37, "m")]),
+        dict(intro="Find the shorter ribbon.", point="The short bar is the ?: 47 − 9 = 38.",
+             steps=["1. Fatima's bar is 47.", "2. Yusuf's bar is 9 shorter.", "3. Subtract."],
+             tell="“Careful: the ? is the short bar.”", ell="Frame: “Yusuf's ribbon is ___ cm.”",
+             tier2="Cube train of 47, take off 9.", watch="Writing 56 (adding). Response: “Is Yusuf's ribbon longer or shorter?”",
+             tools=[BAR(("Yusuf", "?"), ("Fatima", 47), 38, "cm")], reveals="Chooses the operation from the bars, not the word."),
+        dict(intro="Find the red rope.", point="The red bar is the blue bar plus the gap, so add: 56 + 17 = 73.",
+             steps=["1. Write ? in the red bar.", "2. Add: 56 + 17.", "3. Write inches."],
+             tell="“Red is longer, so its bar is longer.”", ell="Frame: “The red rope is ___ inches.”",
+             tier2="Base ten: 56 and 17.", watch="Writing 39. Response: “Red is longer than 56. Add.”",
+             tools=[BAR(("blue", 56), ("red", "?"), 73, "inches")], reveals="Adds to find the longer length."),
+    ],
+    "exit": [
+        dict(intro="Compare two ribbons.", point="Same start, so the dashed gap is how much longer: 64 − 29 = 35.",
+             ell="Read aloud. Point to “longer”.", tier2="Allow cubes or a number line.",
+             watch="Writing 93. Response: “The ? is the gap.”", reveals="Finds the difference with bars.", tools=[BAR(("green", 29), ("black", 64), 35, "cm")]),
+        dict(intro="Find the rug's length.", point="The rug bar is the mat bar plus the gap, so add: 40 + 26 = 66.",
+             ell="Frame: “The rug is ___ inches.”", tier2="Allow base ten.",
+             watch="Writing 14. Response: “The rug is longer than the mat. Add.”", reveals="Adds when the longer length is unknown.",
+             tools=[BAR(("mat", 40), ("rug", "?"), 66, "inches")]),
+    ],
+})
+
+# ---------- CCSS test gap (G2 MD test Q6): start, change, end on a field; the change is unknown (branch tgaps) ----------
+from defs._tgaps import field_line
+L["youdo"].insert(3, dict(stars=2, wide=True, prompt="Ali starts on the 17-meter line. He runs to the 54-meter line. Find how far he runs.",
+    svg=field_line(17, 54), work=frame(f"17 + {BOX} = 54") + frame(f"Ali runs {BOX} m"),
+    a="17 + ? = 54 · 54 − 17 = 37 · Ali runs 37 m",
+    guide=_gd(intro="In this problem Ali runs on a field. We know where he starts and where he stops. We find how far he runs.",
+        point="★★ How far = the gap between the start and the stop, like the difference between 2 lengths. "
+              "17 + ? = 54, so we can count on from 17 to 54, or subtract 54 − 17. Both find the gap: 37 m.",
+        steps=["Find the start on the field: 17.", "Find the stop: 54.", "Write it as 17 + ? = 54.",
+               "Count on: 17 + 3 = 20, 20 + 30 = 50, 50 + 4 = 54.", "Add the jumps: 3 + 30 + 4 = 37.", "Write: Ali runs 37 m."],
+        tools=[NL(17, 54, [3, 30, 4]), {"k": "barmodel", "whole": 54, "parts": [17, "?"]}],
+        tell="“How far is the gap from start to stop. Count on from the start.”",
+        ell="Act it out: walk from one line to another. Frame: “Ali starts at ___. He stops at ___. He runs ___ m.”",
+        tier2="Use a 0 to 60 number line. Put a finger on 17. Jump to 20, then 50, then 54.",
+        watch="Adding 17 + 54 = 71. Response: “Did Ali run past 54? The stop is 54, so the answer is less than 54.”")))
+# Page caps: the field problem takes the place of the paper strip problem (the same "___ longer, find the length" type is in
+# We Do 3, You Do ★★★ 2 and Exit 2), so the Extra Practice sheet stays within 2 pages.
+L["youdo"] = [p for p in L["youdo"] if not p["prompt"].startswith("The paper strip is 25 cm.")]

@@ -2231,7 +2231,7 @@
    "path": "lessons/g2-represent-numbers-to-100/",
    "sheet": "lessons/g2-represent-numbers-to-100/sheet.pdf",
    "extra": "lessons/g2-represent-numbers-to-100/extra.pdf",
-   "slides": 20,
+   "slides": 22,
    "wrm": "WRM Year 3 · Autumn Block 1 · Step 1",
    "ccss": "2.NBT.A.1"
   },
@@ -2291,6 +2291,17 @@
    "ccss": "2.MD.D.9"
   },
   {
+   "id": "G2_Solve_longer_by_problems_bar_models",
+   "grade": "G2",
+   "title": "Solve 'longer by' problems using bar models",
+   "path": "lessons/g2-solve-longer-by-problems-using-bar-models/",
+   "sheet": "lessons/g2-solve-longer-by-problems-using-bar-models/sheet.pdf",
+   "extra": "lessons/g2-solve-longer-by-problems-using-bar-models/extra.pdf",
+   "slides": 23,
+   "wrm": "Custom CCSS lesson · #19",
+   "ccss": "2.MD.B.5"
+  },
+  {
    "id": "G2_Solve_shorter_by_problems_bar_models",
    "grade": "G2",
    "title": "Solve 'shorter by' problems using bar models",
@@ -2311,6 +2322,17 @@
    "slides": 21,
    "wrm": "Custom CCSS lesson · #17",
    "ccss": "2.OA.A.1"
+  },
+  {
+   "id": "G2_Solve_problems_with_time",
+   "grade": "G2",
+   "title": "Solve problems with time",
+   "path": "lessons/g2-solve-problems-with-time/",
+   "sheet": "lessons/g2-solve-problems-with-time/sheet.pdf",
+   "extra": "lessons/g2-solve-problems-with-time/extra.pdf",
+   "slides": 20,
+   "wrm": "WRM Year 3 · Summer Block 3 · Step 12",
+   "ccss": "2.MD.C.7, 3.MD.A.1"
   },
   {
    "id": "G2_Two_step_word_problems",
@@ -2352,7 +2374,7 @@
    "path": "lessons/g2-subtract-1s-across-a-10/",
    "sheet": "lessons/g2-subtract-1s-across-a-10/sheet.pdf",
    "extra": "lessons/g2-subtract-1s-across-a-10/extra.pdf",
-   "slides": 19,
+   "slides": 20,
    "wrm": "WRM Year 3 · Autumn Block 2 · Step 8",
    "ccss": "2.NBT.B.5"
   },
@@ -2428,7 +2450,7 @@
    "path": "lessons/g2-the-2-4-and-8-times-tables/",
    "sheet": "lessons/g2-the-2-4-and-8-times-tables/sheet.pdf",
    "extra": "lessons/g2-the-2-4-and-8-times-tables/extra.pdf",
-   "slides": 17,
+   "slides": 19,
    "wrm": "WRM Year 3 · Autumn Block 3 · Step 15",
    "ccss": "3.OA.B.5, 3.OA.C.7"
   },
