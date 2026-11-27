@@ -1412,7 +1412,8 @@
    "title": "Complements to 100",
    "path": "lessons/g2-complements-to-100/",
    "sheet": "lessons/g2-complements-to-100/sheet.pdf",
-   "slides": 17,
+   "extra": "lessons/g2-complements-to-100/extra.pdf",
+   "slides": 23,
    "wrm": "WRM Year 3 · Autumn Block 2 · Step 19",
    "ccss": "2.NBT.B.5"
   },
@@ -4866,7 +4867,7 @@
    "path": "lessons/k-20-30-40-and-50/",
    "sheet": "lessons/k-20-30-40-and-50/sheet.pdf",
    "extra": "lessons/k-20-30-40-and-50/extra.pdf",
-   "slides": 22,
+   "slides": 24,
    "wrm": "WRM Year 1 · Spring Block 3 · Step 2",
    "ccss": "K.CC.A.1, 1.NBT.B.2"
   },
