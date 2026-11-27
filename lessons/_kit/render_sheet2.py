@@ -272,6 +272,9 @@ body.gpk .warmrow.w4 .cell, body.gk .warmrow.w4 .cell { min-height: calc(36mm * 
 .pw.pwx > .vis { flex: 1 1 0; width: calc((100% - 4mm) * 0.35); } .pw.pwx > .pwork { flex: 1.9 1 0; width: calc((100% - 4mm) * 0.65); }
 .pw.pwr > .vis { flex: 1 1 0; width: calc((100% - 4mm) * 0.42); } .pw.pwr > .pwork { flex: 1.4 1 0; width: calc((100% - 4mm) * 0.58); }
 .cell.stack > .vis { flex: 1 1 auto; }
+.cell.stack > .pw > .vis { flex: 1 1 0; min-width: 0; width: calc((100% - 4mm) / 2); }
+.cell.stack > .pw > .vis > svg, .cell.stack > .pw > .vis > img { max-width: 100%; height: auto; }
+.row > .cell.stack { min-width: 0; }
 .exitblk .cell.stack > .vis, div[data-level] .exitblk .cell.stack > .vis { min-height: 20mm !important; } .cell.stack > .pwork { flex: none; text-align: center; }
 /* working grids fill the rest of their cell: down to the bottom edge and out to both sides (teacher, 24 Nov) */
 .row > .cell.hasgrid > .gridpad, .warmrow.w4 .cell.hasgrid > .gridpad { flex: 1 1 auto; align-self: stretch; height: auto !important;
@@ -289,6 +292,7 @@ div[data-level] .row > .cell.hasgrid > .gridpad { min-height: calc(var(--grs, 4)
 .cell.mstep > .mleft { padding-top: 7mm; } .cell.mstep > .mleft > p.ans { justify-content: center; text-align: center; width: 100%; margin-left: 0; margin-right: 0; } .warmrow.w4 .cell.mstep { padding-top: 2.5mm !important; }
 body.fillg .cell.hasgrid > p.ans, body.fillg .cell.hasgrid > .frame { margin-top: 1mm !important; margin-bottom: 1mm !important; }
 .row > .cell > .vis:only-of-type { flex: 1 1 auto; }
+.row > .cell > svg { max-width: 100%; }   /* a bare picture in the work never runs past its cell */
 /* Q3: option A calculation cells: grid paper edge to edge, the problem big on a white band, no answer box */
 .cell.calcA { padding: 0 !important; display: flex; flex-direction: column; overflow: hidden; position: relative; }
 .cell.calcA .cband { flex: none; background: #fff; border-bottom: 0.4mm solid #9fb6cf; padding: 1.5mm 14mm 0.5mm 8mm; text-align: center; position: relative; }
@@ -808,7 +812,8 @@ def _cell(p, n, cls='', stars=None):
                     return f'<div class="cell {cls} full">{head}<div class="{pwc}">{pic}<div class="pwork">{side}</div></div></div>'
         below = _answers(rest, GRADE, 164)[0] if 'class="box' in rest else rest
         if pic.count('<svg') + pic.count('<img') > 1 and pic.count('<div class="vis">') > 1:   # two pictures: side by side, the line under
-            return f'<div class="cell {cls} full stack">{head}<div class="pw">{pic}</div><div class="pwork">{below}</div></div>'
+            pic2 = pic.replace('<div class="vis">', '<div class="vis" style="max-width:84mm;overflow:hidden">')
+            return f'<div class="cell {cls} full stack">{head}<div class="pw">{pic2}</div><div class="pwork">{below}</div></div>'
         return f'<div class="cell {cls} full stack">{head}{pic}<div class="pwork">{below}</div></div>'
     cp = calc_parts(p)
     if cp:
@@ -824,6 +829,19 @@ def _cell(p, n, cls='', stars=None):
 def _tag(html, key):
     """mark a problem cell so the player can find it on the printed page (guide follows the sheet)."""
     return re.sub(r'<div class="((?:hasgrid )?cell)', lambda m: f'<div data-q="{key}" class="{m.group(1)}', html, count=1)
+
+
+def _cap_minh(html, maxw=80):
+    """A picture's min-height from its def never makes it wider than a half cell (maxw mm): a wide picture with a
+    tall minimum would push past its cell edge."""
+    def one(m):
+        tag = m.group(0)
+        mh = re.search(r'min-height:\s*([0-9.]+)mm', tag); vb = re.search(r'viewBox="[-0-9.]+ [-0-9.]+ ([0-9.]+) ([0-9.]+)"', tag)
+        if not mh or not vb or float(vb.group(2)) <= 0: return tag
+        ar = float(vb.group(1)) / float(vb.group(2))
+        if float(mh.group(1)) * ar <= maxw: return tag
+        return tag.replace(mh.group(0), f'min-height:{maxw / ar:.1f}mm', 1)
+    return re.sub(r'<svg\b[^>]*min-height:[^>]*>', one, html)
 
 
 def build_html(L, youdo=None, extra=None, wedo=None, exits=None, exit_small=False, mstep_compact=False):
@@ -845,6 +863,7 @@ def build_html(L, youdo=None, extra=None, wedo=None, exits=None, exit_small=Fals
     def blk(inner, cls='', grow=False, newpage=False):
         inner = _num_space(inner, L.get('grade'), *((0.8, 55) if cls == 'p1' else (1, 180)))
         inner = RH.stack_fracs(flatten_svgs(flexcells(inner)))                # teacher: fractions are always stacked, never "4/6"
+        inner = _cap_minh(inner)
         B_.append(f'<div class="blk {cls}{" grow" if grow else ""}"{" data-newpage=\"1\"" if newpage else ""}>{inner}</div>')
     G_ = L.get('grade')
     def rows(cells, per=2, cls=''):
@@ -931,6 +950,7 @@ def _main(L, blk, rows, G_, youdo=None, wedo=None, exits=None, exit_small=False)
             return c
         q = _vis(_pull(RH.frac_box(p['q'], p.get('a'))))
         wide = i in WIDES
+        q = _cap_minh(q, ((182 - 3 * (len(L['prereq']) - 1)) * (2 if wide else 1) / (len(L['prereq']) + len(WIDES))) - 8)
         narrow = bool(WIDES) and not wide
         # the real share of the row (a wide check takes 2 shares): its picture and answer line are sized to it
         nck = len(L['prereq']) - (FULL_CHK >= 0); shares = nck + len(WIDES)
