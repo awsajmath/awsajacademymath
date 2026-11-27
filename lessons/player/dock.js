@@ -7,10 +7,11 @@
                      stacked top to bottom (2 tools: one at the top, one at the bottom; 3 or more: spread evenly).
                      The slide (or the student sheet) gets narrower, so nothing sits under the tools.
      ⧉ Popup         the tools float and can be moved, as before (they go back to where they were).
-     Auto (the first choice) is Side by side on a wide screen and Popup on a small one.
+     Auto is Side by side on a wide screen and Popup on a small one. Popup is the first choice (Tim 27 Nov).
      ⇆               (side by side only) moves the column to the other side.
-   Zoom to the problem (⚙ settings, on at first)
-     When a tool opens, the view zooms in on the current problem (the picked problem on a slide, the You Do pop-up,
+   Zoom to the problem (🔍 on a tool, or ⚙ settings to do it each time a tool opens: off at first, Tim 27 Nov -
+     opening a tool must never shrink, move or clip the lesson; the zoom only ever makes the problem bigger)
+     When zoomed, the view zooms in on the current problem (the picked problem on a slide, the You Do pop-up,
      or the problem picked on the student sheet), the rest of the page is dimmed, and the teacher wording for that
      problem (from Guide D) shows in a strip along the top or the bottom. The pen writes on the zoomed problem, and the
      ink stays in place after zooming out. Click the dimmed area, press 🔍 on a tool, or close the last tool to zoom out.
@@ -30,11 +31,15 @@
   /* ---------- settings (remembered) ---------- */
   const saved = (() => { try { const v = JSON.parse(localStorage.getItem(KEY) || 'null'); return v && typeof v === 'object' ? v : {}; } catch (e) { return {}; } })();
   const st = {
-    layout: ['auto', 'side', 'float'].includes(saved.layout) ? saved.layout : ('on' in saved ? (saved.on ? 'side' : 'float') : 'auto'),
+    // Popup unless Side by side or Auto was chosen in ⚙ (Tim 27 Nov: opening a tool must not squeeze the lesson into a small
+    // part of the screen). 'lay' is the new setting; the old 'layout' (Auto by default) is not carried over.
+    layout: ['auto', 'side', 'float'].includes(saved.lay) ? saved.lay : 'float',
     side: saved.side === 'l' ? 'l' : 'r',
-    zoom: saved.zoom !== false
+    // zoom to the problem when a tool opens: OFF unless chosen in ⚙ (Tim, 27 Nov: opening a tool must never shrink,
+    // move or clip the lesson). 'az' is the new setting; the old 'zoom' value (on by default) is not carried over.
+    zoom: saved.az === true
   };
-  const write = () => { try { localStorage.setItem(KEY, JSON.stringify(st)); } catch (e) { } };
+  const write = () => { try { localStorage.setItem(KEY, JSON.stringify({ lay: st.layout, side: st.side, az: st.zoom })); } catch (e) { } };
   const docked = () => st.layout === 'side' || (st.layout === 'auto' && window.innerWidth >= AUTO_W);
 
   const home = {};          // panel id -> { left, top } where it floated before docking
@@ -88,7 +93,7 @@
     if (ro) ro.observe(p);
     const grp = p.querySelector('.ph > span:last-child'); if (!grp) return;
     const mk = (cls, fn) => { const b = document.createElement('button'); b.className = cls; b.type = 'button'; b.onclick = e => { e.stopPropagation(); fn(); }; return b; };
-    const z = mk('dz', () => { if (Z.box) zoomOut(); else { if (!st.zoom) { st.zoom = true; write(); } Z.wanted = true; layout(); } });
+    const z = mk('dz', () => { if (Z.box) zoomOut(); else { Z.manual = true; Z.wanted = true; layout(); } });
     const b = mk('dk', () => setLayout(docked() ? 'float' : 'side'));
     const s = mk('dks', () => setSide(st.side === 'l' ? 'r' : 'l')); s.textContent = '⇆'; s.title = 'Move the tool column to the other side';
     grp.insertBefore(s, grp.firstChild); grp.insertBefore(b, grp.firstChild); grp.insertBefore(z, grp.firstChild);
@@ -129,7 +134,7 @@
         window.dispatchEvent(new Event('resize'));       // player.js fit() runs again (and asks reserve() if it has the hook)
         if (hookCalls === before) fallbackFit(R);
       } else if (!hasHook()) fallbackFit(R);
-      if (!list.length) Z.wanted = false;
+      if (!list.length) Z.wanted = Z.manual = false;
       zoom();
       list.forEach(label);
       syncMenu();
@@ -173,8 +178,8 @@
     let html = '', title = '';
     if (sheetMode()) {
       const pg = t.closest('.spage'), pages = [...document.querySelectorAll('#sheet .spage')], pi = pages.indexOf(pg);
-      const tt = parseFloat(t.style.top) / 100, ll = parseFloat(t.style.left) / 100;
-      const m = SMAP.find(m => m.p === pi && Math.abs(m.t - tt) < 0.003 && Math.abs(m.l - ll) < 0.003);
+      const fq = t.dataset.q, fp = t.dataset.p != null ? +t.dataset.p : pi;
+      const m = SMAP.find(m => m.q === fq && m.p === fp) || SMAP.find(m => m.q === fq);
       const gq = m && GP[m.q]; if (!gq || !gq.html) return null;
       html = gq.html; title = gq.label || '';
     } else {
@@ -246,11 +251,11 @@
     Z.box = null; clearDim(); if (stripEl) { stripEl.remove(); stripEl = null; stripKey = ''; }
     if (body.classList.contains('dock-zoom')) body.classList.remove('dock-zoom');
   }
-  function zoomOut() { Z.wanted = false; zoomOff(); panels().forEach(label); if (Z.openedGuide) { Z.openedGuide = false; if (window.AwsajPlayer && window.AwsajPlayer.guide) window.AwsajPlayer.guide(false); } }
+  function zoomOut() { Z.wanted = Z.manual = false; zoomOff(); panels().forEach(label); if (Z.openedGuide) { Z.openedGuide = false; if (window.AwsajPlayer && window.AwsajPlayer.guide) window.AwsajPlayer.guide(false); } }
   function zoom() {
     if (Z.busy) return; Z.busy = true;
     try {
-      if (!st.zoom || !Z.wanted || !panels().length) return zoomOff();
+      if (!(st.zoom || Z.manual) || !Z.wanted || !panels().length) return zoomOff();
       const box = sheetMode() ? $('sheet') : $('wrap'); if (!box) return zoomOff();
       if (Z.box && Z.box !== box) zoomOff();
       const t = target(); if (!t) return zoomOff();
@@ -271,6 +276,7 @@
       const A = { x: x0 + PAD, y: PAD + G.top, w: x1 - x0 - 2 * PAD, h: vh - 2 * PAD - G.top - G.bottom };
       if (A.w < 80 || A.h < 80) return zoomOff();
       const z = Math.min(ZMAX, A.w / r.width, A.h / r.height);
+      if (!(z > 1.05)) return zoomOff();      // the problem already fills the view: never make the page smaller
       const hole = { w: r.width * z, h: r.height * z }; hole.x = A.x + (A.w - hole.w) / 2; hole.y = A.y + (A.h - hole.h) / 2;
       const tx = hole.x - br.left - (r.left - br.left) * z, ty = hole.y - br.top - (r.top - br.top) * z;
       box.style.transform = `translate(${tx.toFixed(1)}px,${ty.toFixed(1)}px) scale(${z.toFixed(4)})`;
@@ -300,9 +306,9 @@
     menu.innerHTML = `<h3>⚙ Tool settings</h3>
 <label class="dmz"><input type="checkbox" data-k="zoom"> 🔍 Zoom in on the problem when a tool opens</label>
 <div class="dmg">Where the tools go:</div>
+<label><input type="radio" name="dockLay" value="float"> ⧉ Popup (the tools float over the lesson, and you can move them)</label>
+<label><input type="radio" name="dockLay" value="side"> ◫ Side by side, in a column (the lesson gets narrower)</label>
 <label><input type="radio" name="dockLay" value="auto"> Auto (side by side on a wide screen, popup on a small one)</label>
-<label><input type="radio" name="dockLay" value="side"> ◫ Side by side, in a column</label>
-<label><input type="radio" name="dockLay" value="float"> ⧉ Popup (the tools float, and you can move them)</label>
 <div class="dmg">Column side:</div>
 <label class="dmi"><input type="radio" name="dockSide" value="r"> Right</label><label class="dmi"><input type="radio" name="dockSide" value="l"> Left</label>
 <div class="dmg">Teacher guide (one at a time):</div>
@@ -368,7 +374,7 @@
 
   window.AwsajDock = {
     reserve, layout, zoomOut, undock,
-    zoomIn: () => { Z.wanted = true; layout(); },
+    zoomIn: () => { Z.manual = Z.wanted = true; layout(); },
     dock: () => setLayout('side'), float: () => setLayout('float'), auto: () => setLayout('auto'), side: setSide,
     setZoom: on => { st.zoom = !!on; write(); layout(); },
     state: () => ({ layout: st.layout, docked: docked(), side: st.side, zoom: st.zoom, zoomed: !!Z.box, z: Z.z, hole: Z.hole, top: Z.top, hook: hasHook() })

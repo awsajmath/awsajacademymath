@@ -10,8 +10,10 @@ body.dock-on .panel[data-docked="1"] .ph button.zm,
 body.dock-on .panel[data-docked="1"] .ph button.zp{display:none}
 body.dock-on .panel[data-docked="1"]{transition:left .2s,top .2s}
 /* the slide and the student sheet leave room for the column (dock.js sets the two widths; the guide's width is in --dock-right) */
-body.dock-on #wrap{left:var(--dock-left,0px);right:var(--dock-right,0px)}
-body.dock-on.sheetmode #sheet{left:var(--dock-left,0px);right:var(--dock-right,0px)}
+/* (the extra selectors beat player.css's guide-at-the-side rule, which otherwise kept the full width and put the column ON
+   the sheet or the slide) */
+body.dock-on #wrap,body.dock-on.guideopen:not(.gpos-top):not(.gpos-bottom) #wrap{left:var(--dock-left,0px);right:var(--dock-right,0px)}
+body.dock-on.sheetmode #sheet,body.dock-on.guideopen.sheetmode:not(.gpos-top):not(.gpos-bottom) #sheet{left:var(--dock-left,0px);right:var(--dock-right,0px)}
 body.dock-on.sheetmode .spage{width:min(980px,94%)}
 @media print{body.dock-on #sheet{left:0!important;right:0!important}body.dock-on .spage{width:210mm!important}}
 .panel .ph button.dz{font-size:16px;border:1px solid #888;border-radius:6px;padding:0 5px;margin-left:6px}
