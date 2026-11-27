@@ -37,7 +37,7 @@ WARM4 = [
     Wm(wq("Round 4,650 to the nearest 100.") + big("{B}"), "4,700", "Round 4,650 to the nearest 100.", "Rounding", "last year"),
     Wm(wq("3 angles in a quadrilateral are 90°, 90° and 100°. Find the 4th angle.") + big("{B} °"), "80°",
        "A quadrilateral has angles 90°, 90° and 100°. Find the 4th angle.", "Angles", "last month"),
-    calc("1/4 + 2/4 =", "3/4", "Add fractions", "last term"),
+    dict(calc("1/4 + 2/4 =", "3 quarters", "Add fractions", "last term"), slide="1 quarter + 2 quarters = ___"),
 ]
 
 L = dict(

@@ -23,7 +23,7 @@ def CT(pts):
 
 WARM4 = [
     calc("7 × 13 =", "91", "Multiply", "fluency"),
-    Wm(wq("Find 1/4 of 36.", None, "{B}"), "9", "Find 1/4 of 36.", "Fractions", "last week"),
+    Wm(wq("Find 1/4 of 36.", None, "{B}"), "9", "Find 1 quarter of 36.", "Fractions", "last week"),
     Wm(wq("An isosceles triangle has base angles of 70°. Find the top angle.", None, "{B}°"), "40", "An isosceles triangle has base angles of 70°. Find the top angle.", "Angles", "last month"),
     Wm(wq("Write 3 and 5 tenths as a decimal.", None, "{B}"), "3.5", "Write 3 and 5 tenths as a decimal.", "Decimals", "last term"),
 ]

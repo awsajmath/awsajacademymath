@@ -26,7 +26,7 @@ L = dict(
     student_intro="In this lesson we will make shapes bigger by multiplying every side by the same number.",
     warm4=[
         calc("7 × 6 =", "42", "Multiply", "fluency"),
-        Wm(f'Write as a decimal.{big(sf(2, 5) + " = {B}")}', "0.4", "2/5 = ___", "Decimals", "last week"),
+        Wm(f'Write as a decimal.{big(sf(2, 5) + " = {B}")}', "0.4", "2 fifths = ___", "Decimals", "last week"),
         Wm(f'A rectangle is 6 cm by 4 cm.<br>Find its area.{big("{B} square cm")}', "24 square cm", "Area of a 6 cm by 4 cm rectangle", "Measure", "last month"),
         calc("324 × 6 =", "1,944", "Multiply", "last term"),
     ],
