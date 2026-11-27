@@ -323,3 +323,47 @@ L["warm4_guides"] = [
           support=_S(["Lay out real apple, banana, apple, banana, apple.", "Say it aloud. Put the next one: a banana."], ["Ring each apple, banana.", "The last ring has only the apple: a banana comes next."],
                      "“Apple, banana. The banana comes next.”", [{"k": "patternmaker", "pattern": "AB", "repeats": 2, "blanks": 2, "items": "objects"}])),
 ]
+
+
+# ---------- best tools (handoff/team/BESTTOOLS.md, Tim 27 Nov): each problem's 2-3 best tools, ranked, pre-loaded with its
+# values (rank 1 = the lesson's own model, then the bridge, then another view), and the support card's concrete / visual tools
+from lessons import set_best, set_support_tools  # noqa: E402
+from defs import _bpka as b  # noqa: E402
+def _gm(sec, i):
+    return [t for t in b.note_tools(L, sec, i) if t["k"] == "gridmap"][0]
+
+
+def _mb(sec, i, ask=None):
+    """story map: the grid map path (route on it), the same places as a picture scene seen from above with the path to
+    walk (planned), then the order of the places on a number track (first, next, last)."""
+    gm = _gm(sec, i); names = [it[2] for it in gm.get("items", [])]
+    return [dict(gm, showRoute=True), b.PS("park", [[n, "on", "path"] for n in names], ask=ask, above=True, path=[names[0], names[-1]]), b.NT(1, len(names), marker=1)]
+
+
+def _ms(sec, i):
+    gm = _gm(sec, i); names = [it[2] for it in gm.get("items", [])]
+    return (b.PS("park", [[n, "on", "path"] for n in names], above=False, path=[names[0], names[-1]]), dict(gm, showRoute=True))
+
+
+set_best(L, {
+    "warm": [
+        [b.DC(5, "dice"), b.FD(5, "dice"), b.DI(5)],
+        [b.CM(7, "star", "scatter"), b.TF(5, 2), b.OB("star", 7)],
+        [b.BAL(["teddy"], ["leaf"]), b.BAL(["teddy"], ["cube", "cube", "cube"])],
+        b.PATB("AB", 2, 2, items="objects", colors=("red", "yellow")),
+    ],
+    "prereq": [_mb("prereq", 0, ask="first"), [b.SEQ("egg to chick", 2, ask="first"), b.NT(1, 2), b.NC(1, 2)]],
+    "ido": [_mb("ido", 0, ask="end"), _mb("ido", 1)],
+    "wedo": [_mb("wedo", 0, ask="after ducks"), _mb("wedo", 1, ask="end"), _mb("wedo", 2, ask="end"), _mb("wedo", 3)],
+    "youdo": [_mb("youdo", 0), _mb("youdo", 1, ask="end"), _mb("youdo", 2, ask="after river"), _mb("youdo", 3, ask="end")],
+    "exit": [_mb("exit", 0, ask="end")],
+})
+set_support_tools(L, {
+    "warm": [(b.CN(5, color="red"), b.DC(5, "dice")), (b.CM(7, "star", "scatter"), b.TF(5, 2)), (b.BAL(["teddy"], ["leaf"]), b.BAL(["teddy"], ["leaf"])),
+             b.PATS("AB", 2, 2, items="objects", colors=("red", "yellow"))],
+    "prereq": [_ms("prereq", 0), (b.SEQ("egg to chick", 2, ask="first"), b.NT(1, 2))],
+    "ido": [_ms("ido", 0), _ms("ido", 1)],
+    "wedo": [_ms("wedo", 0), _ms("wedo", 1), _ms("wedo", 2), _ms("wedo", 3)],
+    "youdo": [_ms("youdo", 0), _ms("youdo", 1), _ms("youdo", 2), _ms("youdo", 3)],
+    "exit": [_ms("exit", 0)],
+})

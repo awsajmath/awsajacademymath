@@ -305,3 +305,32 @@ L["warm4_guides"] = [
           support=_S(["Put a real ball on a table, then under it.", "Say where it is each time."], ["Point to the ball in each picture.", "Say “on” or “under”."],
                      "“The ball is under the table.”", [{"k": "position", "obj": "ball", "hide": True}])),
 ]
+
+
+# ---- best tools (Tim, 27 Nov; handoff/team/BESTTOOLS.md): 2-3 ranked tools per problem, then the support card's
+# concrete and visual tools. More complex patterns: actionpattern (planned) for the clap / stamp / jump patterns of the
+# slides, patternmaker (built) for the cubes and pictures with the unit ringed, and the same rule in the other form.
+from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
+import defs._bestpkb as bt  # noqa: E402
+o = lambda s, i, j=0, **k: bt.own(L, s, i, j, **k)
+P, A = bt.PM, bt.AP
+_sb(L, {
+    "warm": [[o("warm", 0, 0), bt.FD(6, "dice"), o("warm", 0, 1)], [o("warm", 1), bt.CU(3, 3)],
+             [bt.CM(9, "apple", "scatter"), o("warm", 2, 0), bt.TF(9)], [o("warm", 3), bt.TV([[1, 1, "table"], [1, 0, "ball"]], cols=3, rows=2, view="side", words=True)]],
+    "prereq": [[o("prereq", 0), A("AB", 3, 1)], [o("prereq", 1), P("AB", "colors", 3, 1), A("AB", 3, 1)]],
+    "ido": [[A("AAB", 3, show="letters", acts=["clap", "clap", "stamp"]), o("ido", 0)], [A("ABB", 3, show="letters", acts=["clap", "stamp", "stamp"]), o("ido", 1)]],
+    "wedo": [[A("ABC", 3, acts=["tap head", "jump", "stamp"]), o("wedo", 0)], [A("AABB", 2, acts=["clap", "clap", "jump", "jump"]), o("wedo", 1)],
+             [A("ABBA", 2, acts=["stamp", "clap", "clap", "stamp"]), o("wedo", 2)], [o("wedo", 3), P("ABCD", "colors", 2, 0), A("ABCD", 2)]],
+    "youdo": [[P("AAB", "objects", 3, 0), o("youdo", 0), A("AAB", 3)], [P("ABB", "objects", 2, 2), o("youdo", 1), A("ABB", 2, 2)],
+              [o("youdo", 2), P("ABC", "colors", 2, 3), A("ABC", 2, 3)], [o("youdo", 3), P("AAB", "objects", 3, 0, mistake=8), A("AAB", 3, mistake=8)]],
+    "exit": [[A("AAB", 2, 3, acts=["clap", "clap", "stamp"]), o("exit", 0)]],
+})
+_sst(L, {
+    "warm": [(bt.CT(6), o("warm", 0, 0)), (o("warm", 1), bt.CU(3, 3)), (bt.TF(9), o("warm", 2, 1)), (o("warm", 3), o("warm", 3))],
+    "prereq": [(o("prereq", 0), o("prereq", 0)), (o("prereq", 1), P("AB", "colors", 3, 1))],
+    "ido": [(A("AAB", 3, acts=["clap", "clap", "stamp"]), o("ido", 0)), (A("ABB", 3, acts=["clap", "stamp", "stamp"]), o("ido", 1))],
+    "wedo": [(A("ABC", 3, acts=["tap head", "jump", "stamp"]), o("wedo", 0)), (A("AABB", 2, acts=["clap", "clap", "jump", "jump"]), o("wedo", 1)),
+             (A("ABBA", 2, acts=["stamp", "clap", "clap", "stamp"]), o("wedo", 2)), (o("wedo", 3), P("ABCD", "colors", 2, 0))],
+    "youdo": [(o("youdo", 0), P("AAB", "objects", 3, 0)), (o("youdo", 1), P("ABB", "objects", 2, 2)), (P("ABC", "colors", 2, 3), o("youdo", 2)), (o("youdo", 3), P("AAB", "objects", 3, 0, mistake=8))],
+    "exit": [(A("AAB", 2, 3, acts=["clap", "clap", "stamp"]), o("exit", 0))],
+})

@@ -314,3 +314,55 @@ L["warm4_guides"] = [
           support=_S(["Hold a circle, a square and a triangle block.", "Run a finger along each side and count."], ["Draw a square.", "Count its 4 sides."],
                      "“4 sides, all the same: a square.”", [{"k": "shapes2d", "shapes": ["circle", "square", "triangle"], "show": ["sides"]}])),
 ]
+
+
+# ---------- best tools (handoff/team/BESTTOOLS.md, Tim 27 Nov): each problem's 2-3 best tools, ranked, pre-loaded with its
+# values (rank 1 = the lesson's own model, then the bridge, then another view), and the support card's concrete / visual tools
+from lessons import set_best, set_support_tools  # noqa: E402
+from defs import _bpka as b  # noqa: E402
+def _gm(sec, i):
+    return [t for t in b.note_tools(L, sec, i) if t["k"] == "gridmap"][0]
+
+
+_P = lambda scene, items, ask: b.PS(scene, items, ask=ask)
+set_best(L, {
+    "warm": [
+        [b.CM(6, "apple", "scatter"), b.OB("apple", 6, "red"), b.DC(6, "dice")],
+        [b.BAL(["leaf"], ["teddy"]), b.BAL(["teddy"], ["cube", "cube", "cube"])],
+        [b.DI(2, 2, doubles=True), b.DC(4, "domino", parts=[2, 2]), b.ML(2, 2, "dot", "dot")],
+        [b.S2("circle", "square", "triangle", show=["sides"], hide=True), b.GB([[[0, 0], [2, 0], [2, 2], [0, 2]]], show=["sides"]), b.PB(["square"])],
+    ],
+    "prereq": [
+        [_P("bedroom", [["teddy", "in front of", "box"], ["teddy", "behind", "box"]], "in front of"), b.POS("teddy")],
+        [_P("park", [["slide", "next to", "swing"]], "slide"), _gm("prereq", 1)],
+    ],
+    "ido": [
+        [_P("park", [["children", "in front of", "school"]], "in front of"), _gm("ido", 0), b.POS("ball")],
+        [_P("table", [["bananas", "above", "plums"], ["plums", "above", "apples"]], "under"), _gm("ido", 1), b.POS("apple")],
+    ],
+    "wedo": [
+        [_P("park", [["trees", "behind", "slide"], ["trees", "behind", "swing"]], "behind"), _gm("wedo", 0), b.POS("ball")],
+        [_P("table", [["pears", "above", "apples"], ["apples", "above", "strawberries"]], "above"), _gm("wedo", 1), b.POS("apple")],
+        [_P("park", [["bird", "above", "bus"]], "above"), _gm("wedo", 2), b.POS("ball")],
+    ],
+    "youdo": [
+        [_P("park", [["dog", "on", "bench"], ["dog", "under", "bench"]], "under"), b.POS("ball")],
+        [_P("table", [["bananas", "above", "strawberries"], ["strawberries", "above", "pears"]], "under"), _gm("youdo", 1), b.POS("apple")],
+        [_P("park", [["ball", "in front of", "school"]], "in front of"), _gm("youdo", 2), b.POS("ball")],
+        [_P("park", [["sun", "above", "bus"]], "above"), _gm("youdo", 3), b.POS("ball")],
+    ],
+    "exit": [
+        [_P("park", [["ball", "between", "slide", "swing"]], "between"), _gm("exit", 0), b.POS("ball")],
+    ],
+})
+_S = lambda sec, i, scene, items: (b.PS(scene, items, hide=False), _gm(sec, i))
+set_support_tools(L, {
+    "warm": [(b.CM(6, "apple", "scatter"), b.DC(6)), (b.BAL(["leaf"], ["teddy"]), b.BAL(["leaf"], ["teddy"])), (b.DI(2, 2, doubles=True), b.DC(4, "domino", parts=[2, 2])),
+             (b.PB(["square", "triangle"]), b.S2("circle", "square", "triangle", show=["sides"]))],
+    "prereq": [(b.PS("bedroom", [["teddy", "in front of", "box"], ["teddy", "behind", "box"]], hide=False), b.POS("teddy")), _S("prereq", 1, "park", [["slide", "next to", "swing"]])],
+    "ido": [_S("ido", 0, "park", [["children", "in front of", "school"]]), _S("ido", 1, "table", [["bananas", "above", "plums"], ["plums", "above", "apples"]])],
+    "wedo": [_S("wedo", 0, "park", [["trees", "behind", "slide"]]), _S("wedo", 1, "table", [["pears", "above", "apples"], ["apples", "above", "strawberries"]]), _S("wedo", 2, "park", [["bird", "above", "bus"]])],
+    "youdo": [(b.PS("park", [["dog", "on", "bench"], ["dog", "under", "bench"]], hide=False), b.POS("ball")), _S("youdo", 1, "table", [["bananas", "above", "strawberries"]]),
+              _S("youdo", 2, "park", [["ball", "in front of", "school"]]), _S("youdo", 3, "park", [["sun", "above", "bus"]])],
+    "exit": [_S("exit", 0, "park", [["ball", "between", "slide", "swing"]])],
+})

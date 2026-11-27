@@ -276,3 +276,58 @@ L["warm4_guides"] = [
           support=_S(["Put a counter on each chick.", "Move each one as you count: 1, 2, 3."], ["Draw 3 dots.", "Tick each dot as you count."],
                      "“The last number tells how many: 3.”", [{"k": "counters", "n": 3, "color": "yellow"}, {"k": "numcards", "from": 1, "to": 3}])),
 ]
+
+
+# ---------- best tools (handoff/team/BESTTOOLS.md, Tim 27 Nov): each problem's 2-3 best tools, ranked, pre-loaded with its
+# values (rank 1 = the lesson's own model, then the bridge, then another view), and the support card's concrete / visual tools
+from lessons import set_best, set_support_tools  # noqa: E402
+from defs import _bpka as b  # noqa: E402
+_SV = lambda *s, **k: b.S2(*s, show=["sides", "vertices"], **k)
+_TRI = [[[0, 0], [4, 0], [2, 3]]]
+_SRT = lambda items: b.SORT(items, ["circles", "triangles"], answers=["circles" if i.startswith("circle") else "triangles" for i in items])
+set_best(L, {
+    "warm": [
+        [b.FG(3, hide=True), b.DC(3, "dice"), b.FD(3, "fingers")],
+        [b.PAT("AB", repeats=3, blanks=0, items="objects", mistake=5), b.PAT("AB", repeats=3, blanks=0, items="colors", mistake=5)],
+        [b.DC(2), b.FD(2, "dice"), b.NC(1, 3)],
+        [b.CM(3, "counter", "line"), b.CN(3, color="yellow"), b.NC(1, 3)],
+    ],
+    "prereq": [
+        [_SV("circle", "triangle", hide=True), b.GB(_TRI, show=["sides"]), b.PB(["triangle"])],
+        [b.S2("circle", "circle"), b.ML(2, 1, mode="lengths")],
+    ],
+    "ido": [
+        [_SV("circle", "triangle", "right triangle", "circle", {"name": "triangle", "rotate": 180}), _SRT(["circle", "triangle", "right triangle", "circle", "triangle"]), b.HUNT(["clock", "pizza slice", "plate", "sign"], ["circle", "triangle"], mode="2d")],
+        [_SV({"name": "triangle", "rotate": 180}, "triangle"), b.GB([[[0, 3], [4, 3], [2, 0]]], show=["sides"]), b.PB(["triangle"])],
+    ],
+    "wedo": [
+        [_SV("circle", "circle", "triangle", "right triangle"), b.HUNT(["plate", "clock", "pizza slice"], ["circle"], mode="2d", ask="circle")],
+        [_SV("triangle", {"name": "triangle", "rotate": 180}, "circle"), _SRT(["triangle", "triangle", "circle"])],
+        [_SRT(["circle", "triangle", "circle", "right triangle"]), _SV("circle", "triangle", "circle", "right triangle"), b.HUNT(["plate", "sign", "clock", "pizza slice"], ["circle", "triangle"], mode="2d")],
+        [b.SORT(["big circle", "big triangle", "small triangle", "small circle"], ["big", "small"], answers=["big", "big", "small", "small"]), b.S2("circle", "triangle", "triangle", "circle")],
+    ],
+    "youdo": [
+        [_SV("triangle", {"name": "triangle", "rotate": 180}, "circle", "right triangle"), _SRT(["triangle", "triangle", "circle", "right triangle"])],
+        [_SV("circle", "triangle", {"name": "triangle", "rotate": 180}, "circle"), b.ML(2, 2, "circle", "triangle")],
+        [_SV("triangle", "circle", {"name": "triangle", "rotate": 180}, "right triangle", "circle"), _SRT(["triangle", "circle", "triangle", "right triangle", "circle"])],
+        [b.GB([[[0, 0], [2, 0], [1, 2]]], show=["sides"]), _SV("triangle"), b.PB(["triangle"])],
+    ],
+    "exit": [
+        [_SV({"name": "right triangle", "rotate": 90}), b.GB([[[0, 0], [0, 3], [3, 0]]], show=["sides"]), b.PB(["triangle"])],
+    ],
+})
+set_support_tools(L, {
+    "warm": [(b.FG(3), b.DC(3, "dice")), (b.PAT("AB", repeats=3, blanks=0, items="colors", mistake=5), b.PAT("AB", repeats=3, blanks=0, items="objects", mistake=5)),
+             (b.CN(2, color="red"), b.DC(2)), (b.CN(3, color="yellow"), b.NC(1, 3))],
+    "prereq": [(b.PB(["triangle"]), _SV("circle", "triangle", hide=True)), (b.S2("circle", "circle"), b.S2("circle", "circle"))],
+    "ido": [(_SRT(["circle", "triangle", "right triangle", "circle", "triangle"]), _SV("circle", "triangle", "right triangle", "circle", {"name": "triangle", "rotate": 180})),
+            (b.PB(["triangle"]), _SV({"name": "triangle", "rotate": 180}, "triangle"))],
+    "wedo": [(b.PB(["triangle"]), _SV("circle", "circle", "triangle", "right triangle")), (b.PB(["triangle"]), _SV("triangle", {"name": "triangle", "rotate": 180}, "circle")),
+             (_SRT(["circle", "triangle", "circle", "right triangle"]), _SV("circle", "triangle", "circle", "right triangle")),
+             (b.SORT(["big circle", "big triangle", "small triangle", "small circle"], ["big", "small"], answers=["big", "big", "small", "small"]), b.S2("circle", "triangle", "triangle", "circle"))],
+    "youdo": [(_SRT(["triangle", "triangle", "circle", "right triangle"]), _SV("triangle", {"name": "triangle", "rotate": 180}, "circle", "right triangle")),
+              (b.ML(2, 2, "circle", "triangle"), _SV("circle", "triangle", {"name": "triangle", "rotate": 180}, "circle")),
+              (_SRT(["triangle", "circle", "triangle", "right triangle", "circle"]), _SV("triangle", "circle", {"name": "triangle", "rotate": 180}, "right triangle", "circle")),
+              (b.GB([[[0, 0], [2, 0], [1, 2]]], show=["sides"]), _SV("triangle"))],
+    "exit": [(b.PB(["triangle"]), _SV({"name": "right triangle", "rotate": 90}))],
+})

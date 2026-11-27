@@ -170,3 +170,90 @@ attach(L, {
           "Read aloud.", "Writing 2. Note it.", reveals="Totals kg weights."),
     ],
 })
+
+
+# ---- 27 Nov (content gaps): Visual / concrete support and tools on every problem, warm-up box notes
+from defs._gapg1 import S, add_support, warm_guides, W, TF, NL, BUN, HUND, COL, CMP, SCALE, BAL  # noqa: E402
+
+
+def _dial(v):
+    return SCALE(v, 20, "kg", 2, 1) if v <= 20 else SCALE(v, 50, "kg", 10, 1)
+
+
+def _read(v, say=None):
+    step = 2 if v <= 20 else 10
+    lo = v // step * step
+    if v == lo:
+        return S(["Stand on a bathroom scale, or put a bag on it.", f"Follow the pointer to the number: {v}.", f"Write the unit: {v} kg."],
+                 [f"Draw the dial. Write the numbers in {step}s.", f"Color from 0 to the pointer. It stops at {v}."],
+                 say or f"“The pointer is on {v}: {v} kg.”", [_dial(v), NL(0, v + step, step=step, marks=[v])])
+    return S(["Stand on a bathroom scale, or put a bag on it.", f"Find the number just before the pointer: {lo}.", f"Count on the marks to the pointer: {v} kg."],
+             [f"Draw the dial. Write the numbers in {step}s.", f"Color from 0 to the pointer. It stops at {v}."],
+             say or f"“Count on from {lo}: {v} kg.”", [_dial(v), NL(lo, lo + step, marks=[v]) if v != lo else NL(0, v + step, step=step, marks=[v])])
+
+
+def _add(obj, ws, say=None):
+    t = sum(ws); run = []
+    for i in range(len(ws)): run.append(str(sum(ws[:i + 1])))
+    return S([f"Put the {obj} on one side of a balance.", f"Add weights to the other side: {', '.join(f'{w} kg' for w in ws)}.", "Level? Count on: " + ", ".join(run) + " kg."],
+             [f"Draw the weights in a row: {' + '.join(str(w) for w in ws)}.", f"Count on from the biggest: {t} kg."],
+             say or f"“The {obj} balances {t} kg. Its mass is {t} kg.”",
+             [BAL(["teddy"], ["cube"] * len(ws)), NL(0, max(t + 2, 10), *[[sum(ws[:i]), sum(ws[:i + 1]), f"+{ws[i]}"] for i in range(len(ws))])])
+
+
+add_support(L, {
+    "prereq": [
+        S(["Put a toy on a kitchen scale.", "Find where the pointer stops: 60."], ["Draw the dial. Write 0, 10, 20 ... 100.", "Color from 0 to 60."], "“The pointer is on 60: 60 g.”",
+          [SCALE(60, 100, "g", 10, 4)]),
+        S(["Put a full ten frame and 5 counters.", "Say 10, then count on: 11 to 15."], ["Draw 1 rod and 5 dots."], "“10 and 5 is 15.”", [TF(10, 5), NL(0, 20, [10, 15, "+5"])]),
+        S(["Put out pairs of cubes.", "Count on in 2s from 12: 14, 16, 18."], ["Draw jumps of 2 on a number line."], "“2 more each time.”", [NL(10, 20, [12, 14, "+2"], [14, 16, "+2"], [16, 18, "+2"])]),
+    ],
+    "ido": [
+        _add("bag", [10, 5, 2, 1]),
+        _read(12),
+        _read(15),
+    ],
+    "wedo": [
+        _add("chair", [5, 2, 1]),
+        S(["Make a floor number line in 10s.", "Hop 10 at a time: 20, 30, 40, 50, 60."], ["Draw jumps of 10.", "Fill the gaps: 40 and 60."], "“10 more each time.”",
+          [NL(0, 60, [20, 30, "+10"], [30, 40, "+10"], [40, 50, "+10"], [50, 60, "+10"], step=10, labels="all"), HUND([20, 30, 40, 50, 60])]),
+        _read(30),
+        S(["Hold a 1 g paper clip and a 1 kg bag of rice.", "Which pulls your hand down? The 1 kg."], ["Draw a tiny clip and a big bag.", "Write 1 g and 1 kg."],
+          "“1 kg is much heavier than 1 g.”", [BAL(["cube"], ["teddy"]), CMP(1, 1000)]),
+    ],
+    "youdo": [
+        _add("bucket", [10, 2]),
+        _read(8),
+        S(["Hold a paper clip, a pencil and lift a big bag.", "Which is heavy? We use kg for heavy things."], ["Draw the 3 things.", "Circle the heavy one: the child."],
+          "“Heavy things are measured in kilograms.”", [SCALE(20, 50, "kg", 10, 1)]),
+        _read(17),
+        S(["Make a floor number line.", "Hop 2 at a time: 10, 12, 14, 16, 18."], ["Draw jumps of 2.", "Fill the gaps: 14 and 18."], "“2 more each time.”",
+          [NL(10, 20, [10, 12, "+2"], [12, 14, "+2"], [14, 16, "+2"], [16, 18, "+2"], labels="all")]),
+        _read(40, "“The pointer is on 40: 40 kg.”"),
+        S(["Use weight cards: 5 kg, 2 kg, 2 kg, 1 kg, 1 kg.", "Make 9: 5 + 2 + 2.", "Make 9 another way: 5 + 2 + 1 + 1."], ["Draw a number line 0 to 9.", "Jump 5, then 2, then 2."],
+          "“Different weights can make the same 9 kg.”", [NL(0, 10, [0, 5, "+5"], [5, 7, "+2"], [7, 9, "+2"]), BAL(["teddy"], ["cube", "cube", "cube"])]),
+        S(["Put 1 g clips on a toy dog: so many!", "Use 1 kg weights instead: only a few."], ["Draw many tiny clips and a few big weights.", "Kilograms are easier."],
+          "“A dog is heavy. Grams would need too many weights.”", [SCALE(12, 20, "kg", 2, 1)]),
+    ],
+    "exit": [
+        _read(6),
+        _add("melon", [2, 1]),
+    ],
+})
+
+warm_guides(L, [
+    W("In this box we take 6 from 14.", ["Show 14: a full ten frame and 4.", "Take away 4 to get to 10.", "Take away 2 more: 8."], "14 − 6: take 4 to get to 10, then 2 more.",
+      "Frame: “14 − 6 = ___.”", "Use two ten frames.", "Writing 20 (added). Response: “Take away means fewer.”", [TF(10, 4), NL(0, 20, [14, 10, "−4"], [10, 8, "−2"])],
+      S(["Put 14 counters on two ten frames.", "Take 4 off the small frame, then 2 off the full one.", "Count: 8."], ["Draw a number line 0 to 20.", "Jump back 4 to 10, then 2 to 8."],
+        "“6 is 4 and 2. Back to 10, then 2 more.”", [TF(10, 4), NL(0, 20, [14, 10, "−4"], [10, 8, "−2"])])),
+    W("In this box we read a scale in grams.", ["Find the pointer.", "Read the number it points to.", "Write 30 g."], "Read the number at the pointer. Write the unit.",
+      "Frame: “The mass is ___ g.”", "Use a real kitchen scale.", "Writing 3. Response: “Read the whole number: 30.”", [SCALE(30, 100, "g", 10, 4)],
+      S(["Put a toy on a kitchen scale.", "Read the pointer: 30 g."], ["Draw the dial. Color from 0 to 30."], "“The pointer is on 30: 30 g.”", [SCALE(30, 100, "g", 10, 4)])),
+    W("In this box we count in 10s.", ["Say 20, 30, 40.", "Add 1 ten each time.", "Next is 50."], "Counting in 10s: the tens digit goes up 1.",
+      "Frame: “After 40 comes ___.”", "Count rods: 2, 3, 4, 5 tens.", "Writing 41. Response: “10 more, not 1 more.”", [HUND([20, 30, 40, 50]), NL(0, 60, step=10, labels="all", marks=[50])],
+      S(["Put out rods one at a time: 20, 30, 40, 50."], ["Draw a number line in 10s.", "Jump 10 from 40: 50."], "“10 more each time.”", [HUND([20, 30, 40, 50])])),
+    W("In this box we subtract 25 from 47.", ["Ones: 7 − 5 = 2.", "Tens: 4 − 2 = 2.", "Write 22."], "Subtract the ones, then the tens.",
+      "Frame: “47 − 25 = ___.”", "Build 47 with base ten.", "Writing 72 (added). Response: “Take away. The answer is less.”", [COL("-", 47, 25), BUN(47)],
+      S(["Build 47 with rods and cubes.", "Take away 5 cubes, then 2 rods.", "Count: 22."], ["Draw 4 sticks and 7 dots.", "Cross out 5 dots and 2 sticks."], "“Ones first, then tens.”",
+        [BUN(47), COL("-", 47, 25)])),
+])

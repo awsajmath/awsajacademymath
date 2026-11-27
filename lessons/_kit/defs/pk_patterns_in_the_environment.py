@@ -285,3 +285,31 @@ L["warm4_guides"] = [
           support=_S(["Put 3 counters on each wing.", "Match them in pairs: 3 and 3, the same."], ["Point to the spots on each side.", "Count: 3 and 3. Same."],
                      "“Same on both sides is a double.”", [{"k": "dotcards", "n": 6, "layout": "domino", "parts": [3, 3]}, {"k": "dice", "n": 2, "values": [3, 3]}])),
 ]
+
+
+# ---- best tools (Tim, 27 Nov; handoff/team/BESTTOOLS.md): 2-3 ranked tools per problem, then the support card's
+# concrete and visual tools. Patterns around us: patternmaker (built: this scarf, tile or band with "?" next), the same
+# rule in cubes, counters round a plate (ring), and actionpattern (planned: clap / stamp the rule, then letters).
+from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
+import defs._bestpkb as bt  # noqa: E402
+o = lambda s, i, j=0, **k: bt.own(L, s, i, j, **k)
+P, A = bt.PM, bt.AP
+_sb(L, {
+    "warm": [[bt.TF(7), bt.CM(7, "counter", "line"), bt.FG(7)], [o("warm", 1), bt.S2("circle", "square")],
+             [o("warm", 2), bt.BAL(["teddy"], ["teddy"])], [o("warm", 3), bt.DC(6, "domino", parts=[3, 3]), bt.CU(3, 3)]],
+    "prereq": [[o("prereq", 0, 0), A("AB", 2, 2)], [o("prereq", 1), A("ABB", 2, 3), P("ABB", "objects", 2, 3)]],
+    "ido": [[o("ido", 0), A("AB", 3, 1, show="letters")], [o("ido", 1), P("AB", "shapes", 3, 0, mistake=4), A("AB", 3)]],
+    "wedo": [[o("wedo", 0), P("AB", "shapes", 3, 2), A("AB", 3, 2)], [o("wedo", 1), A("ABC", 3, show="letters")],
+             [o("wedo", 2, 1), bt.CM(10, "counter", "ring"), bt.CT(10)], [o("wedo", 3), P("AB", "colors", 2, 4), A("AB", 2, 4)]],
+    "youdo": [[o("youdo", 0), P("AB", "shapes", 2, 1, mistake=3)], [o("youdo", 1), A("AB", 3, 2)], [o("youdo", 2), P("AB", "objects", 4, 3)],
+              [o("youdo", 3, 0), bt.CM(9, "bead", "ring"), A("ABB", 2, 3)]],
+    "exit": [[o("exit", 0), A("AB", 3, show="letters"), P("AB", "colors", 3, 0)]],
+})
+_sst(L, {
+    "warm": [(bt.TF(7), bt.FG(7)), (o("warm", 1), o("warm", 1)), (o("warm", 2), o("warm", 2)), (bt.CU(3, 3), o("warm", 3))],
+    "prereq": [(o("prereq", 0, 1), o("prereq", 0, 0)), (P("ABB", "colors", 2, 3), o("prereq", 1))],
+    "ido": [(P("AB", "colors", 5, 1), o("ido", 0)), (o("ido", 1), P("AB", "shapes", 3, 0, mistake=4))],
+    "wedo": [(P("AB", "colors", 3, 2), o("wedo", 0)), (P("ABC", "colors", 1, 6), o("wedo", 1)), (bt.CT(10), o("wedo", 2, 1)), (P("AB", "shapes", 2, 4), o("wedo", 3))],
+    "youdo": [(o("youdo", 0), o("youdo", 0)), (P("AB", "colors", 3, 2), o("youdo", 1)), (P("AB", "colors", 4, 3), o("youdo", 2)), (o("youdo", 3, 1), o("youdo", 3, 0))],
+    "exit": [(P("AB", "shapes", 3, 0), o("exit", 0))],
+})

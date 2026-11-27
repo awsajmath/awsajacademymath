@@ -283,3 +283,35 @@ L["warm4_guides"] = [
           support=_S(["Make car, ball, car with toys.", "Say it. Put the next one: a ball."], ["Point to each picture and say it.", "Say the next one: ball."],
                      "“Car, ball, car ... ball comes next.”", [{"k": "patternmaker", "pattern": "AB", "repeats": 1, "blanks": 2, "items": "objects"}])),
 ]
+
+
+# ---------- best tools (handoff/team/BESTTOOLS.md, Tim 27 Nov): each problem's 2-3 best tools, ranked, pre-loaded with its
+# values (rank 1 = the lesson's own model, then the bridge, then another view), and the support card's concrete / visual tools
+from lessons import set_best, set_support_tools  # noqa: E402
+from defs import _bpka as b  # noqa: E402
+_MK = lambda n, k="counter": [b.ML(n, n, k, k), b.DC(2 * n, "domino", parts=[n, n]), b.PW(2 * n, [n, n])]
+set_best(L, {
+    "warm": [
+        [b.CM(5, "duck", "scatter"), b.DC(5), b.FV(5)],
+        [b.OBI(("sock", 2, "red"), ("sock", 1, "blue")), b.ML(1, 1, "sock", "sock"), b.SORT(["red sock", "blue sock", "red sock"], ["a pair", "not"], answers=["a pair", "not", "a pair"])],
+        [b.JUG(1, 0), b.POUR(["glass", "glass"], [1, 0], ask="empty")],
+        b.PATB("AB", 1, 2, items="objects", colors=("red", "blue")),
+    ],
+    "prereq": [
+        [b.DI(2, 2), b.ML(2, 2, "dot", "dot"), b.DC(4, "domino", parts=[2, 2])],
+        [b.CT(2, 3, 4), b.CM(3, "cube", "line"), b.CN(3, color="red")],
+    ],
+    "ido": [_MK(1, "strawberry"), [b.DC(8, "domino", parts=[4, 4]), b.TF(4, 4), b.ML(4, 4, "dot", "dot")]],
+    "wedo": [_MK(3, "cube"), _MK(2, "apple"), [b.TF(3, 3), b.ML(3, 3), b.PW(6, [3, 3])]],
+    "youdo": [_MK(2, "apple"), [b.TF(3, 3), b.ML(3, 3), b.PW(6, [3, 3])], [b.DC(8, "domino", parts=[4, 4]), b.PW(8, [4, 4]), b.ML(4, 4)], _MK(3, "spot")],
+    "exit": [[b.TF(4, 4), b.ML(4, 4), b.CT(3, 3)]],
+})
+set_support_tools(L, {
+    "warm": [(b.CM(5, "duck", "scatter"), b.FV(5)), (b.OBI(("sock", 3, "red"), ("sock", 1, "blue")), b.ML(1, 1, "sock", "sock")), (b.POUR(["cup", "cup"], [1, 0], ask="empty"), b.JUG(1, 0)),
+             b.PATS("AB", 1, 2, items="objects", colors=("red", "blue"))],
+    "prereq": [(b.ML(2, 2, "counter", "counter"), b.DC(4, "domino", parts=[2, 2])), (b.CT(2, 3, 4), b.CN(3, color="red"))],
+    "ido": [(b.ML(1, 1, "strawberry", "strawberry"), b.FG(2)), (b.TF(4, 4), b.DC(8, "domino", parts=[4, 4]))],
+    "wedo": [(b.ML(3, 3, "cube", "cube"), b.DC(6, "domino", parts=[3, 3])), (b.ML(2, 2, "apple", "apple"), b.DC(4, "domino", parts=[2, 2])), (b.TF(3, 3), b.PW(6, [3, 3]))],
+    "youdo": [(b.ML(2, 2, "apple", "apple"), b.CN(4, color="red")), (b.TF(3, 3), b.PW(6, [3, 3])), (b.TF(4, 4), b.PW(8, [4, 4])), (b.ML(3, 3, "counter", "counter"), b.DC(6, "domino", parts=[3, 3]))],
+    "exit": [(b.TF(4, 4), b.PW(8, [4, 4]))],
+})

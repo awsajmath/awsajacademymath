@@ -282,3 +282,31 @@ L["warm4_guides"] = [
         support=_S(["Walk along a floor number track: 27, 28, 29.", "Take 1 more step: 30."], ["Point to 27, 28, 29.", "Say the next number: 30."],
                    "“After 29 comes 30.”", [{"k": "numbertrack", "from": 27, "to": 30, "hide": [30]}, {"k": "hundred", "end": 100, "window": [21, 30], "shade": [30]}])),
 ]
+
+
+# ---- best tools (Tim, 27 Nov; handoff/team/BESTTOOLS.md): 2-3 ranked tools per problem, then the support card's
+# concrete and visual tools. How many did I add (change unknown): the ten frame with first (red) and added (yellow),
+# storymat (planned: act out "first ..., now ..." with the change as "?"), and the number track counting on.
+from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
+import defs._bestpkb as bt  # noqa: E402
+o = lambda s, i, j=0, **k: bt.own(L, s, i, j, **k)
+TF, NT = bt.TF, bt.NT
+A = lambda a, b, scene="plate", item="counter": [TF(a, b - a), bt.SM(scene, item, a, "?", "join"), NT(0, 10, marker=a)]
+S = lambda a, b: (TF(a, b - a), NT(0, 10, marker=a))
+_sb(L, {
+    "warm": [[TF(6), bt.CM(6, "counter", "line"), bt.FG(6)], [o("warm", 1), bt.BAL(["leaf"], ["leaf"])],
+             [o("warm", 2), bt.CU(10, 6), bt.RK(16)], [o("warm", 3), bt.HU(100, window=[21, 30], shade=[30])]],
+    "prereq": [[TF(6, 3), bt.SM("plate", "counter", 6, 3, "join"), NT(0, 10, marker=6)], [o("prereq", 1), bt.FG(7), bt.RK(7)]],
+    "ido": [A(1, 4, "plate", "marble"), A(4, 6, "plate", "marble")],
+    "wedo": [A(6, 9), A(9, 10), [bt.PMAT(8, [5, "?"], hide="part"), TF(5, 3), NT(0, 10, marker=5)], A(3, 5, "bus", "person")],
+    "youdo": [[TF(5, 2), bt.NC(2, 7), bt.DC(7, "frame", parts=[5, 2])], A(3, 5, "plate", "cube"), A(6, 8), A(4, 7, "pond", "duck")],
+    "exit": [A(4, 7)],
+})
+_sst(L, {
+    "warm": [(TF(6), bt.FG(6)), (o("warm", 1), o("warm", 1)), (bt.CU(10, 6), o("warm", 2)), (o("warm", 3), bt.HU(100, window=[21, 30], shade=[30]))],
+    "prereq": [S(6, 9), (o("prereq", 1), bt.FG(7))],
+    "ido": [S(1, 4), S(4, 6)],
+    "wedo": [S(6, 9), S(9, 10), (bt.PMAT(8, [5, 3], hide="part"), NT(0, 10, marker=5)), (bt.SM("bus", "person", 3, 2, "join"), NT(0, 10, marker=3))],
+    "youdo": [(TF(5, 2), bt.NC(2, 7)), (bt.CU(3, 2), NT(0, 10, marker=3)), S(6, 8), (bt.SM("pond", "duck", 4, 3, "join"), NT(0, 10, marker=4))],
+    "exit": [S(4, 7)],
+})

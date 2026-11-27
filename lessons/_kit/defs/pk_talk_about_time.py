@@ -289,3 +289,34 @@ L["warm4_guides"] = [
         support=_S(["Put 5 counters down. Add 1 more.", "Count them all: 1 to 6."], ["Point to each ball, the dashed one too.", "Circle the number you said last."],
                    "“1 more than 5 is 6: the next number.”", [{"k": "tenframe", "count": 5, "count2": 1}, {"k": "numbertrack", "from": 1, "to": 10, "marker": 5}])),
 ]
+
+
+# ---- best tools (Tim, 27 Nov; handoff/team/BESTTOOLS.md): 2-3 ranked tools per problem, then the support card's
+# concrete and visual tools. Talk about time: the sand timer (built: how many in one go), a tally chart to count the
+# jumps or claps, and sequencecards (planned: week mode for yesterday, today, tomorrow; short / long time to sort).
+from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
+import defs._bestpkb as bt  # noqa: E402
+o = lambda s, i, j=0, **k: bt.own(L, s, i, j, **k)
+TM = bt.TM()
+TL = lambda n: {"k": "tally", "n": n}
+WK = bt.SQ(["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"], mode="week", find="Wednesday")
+LS = lambda *c: bt.SQ(c, mode="sort", groups=["a short time", "a long time"])
+_sb(L, {
+    "warm": [[o("warm", 0), bt.NC(5, 10, hide=[9]), bt.FG(9)], [o("warm", 1), bt.ML(8, 5, "pencil", mode="lengths")],
+             [o("warm", 2), bt.AP("AB", 2, 2), bt.PM("AB", "colors", 2, 2)], [bt.TF(5, 1), o("warm", 3, 1), bt.FG(6)]],
+    "prereq": [[bt.SQ(["sun", "moon"], mode="sort", groups=["day", "night"]), bt.CL("8:00")], [bt.CM(5, "ball", "line"), bt.TF5(5), bt.CT(5)]],
+    "ido": [[TM, TL(15), bt.CT(10)], [WK, bt.CAL(month="November", highlight=[24, 25, 26]), o("ido", 1)]],
+    "wedo": [[TM, TL(20)], [bt.CM(8, "pom-pom", "scatter"), bt.TF(8), TM], [TM, bt.SQ(["timer just started", "timer half way", "timer finished"], slots=["First", "Then", "Finally"])],
+             [LS("light toast", "dark toast"), TM]],
+    "youdo": [[TM, bt.SQ(["timer just started", "timer finished"], slots=["First", "Then"])], [bt.CM(6, "marble", "scatter"), bt.TF(6), bt.NC(5, 7)],
+              [LS("light toast", "dark toast", "bread"), TM], [WK, o("youdo", 3)]],
+    "exit": [[TM, TL(10), WK]],
+})
+_sst(L, {
+    "warm": [(bt.FG(9), o("warm", 0)), (o("warm", 1), bt.ML(8, 5, "pencil", mode="lengths")), (bt.PM("AB", "colors", 2, 2), o("warm", 2)), (bt.TF(5, 1), o("warm", 3, 1))],
+    "prereq": [(bt.CL("8:00"), bt.SQ(["sun", "moon"], mode="sort", groups=["day", "night"])), (bt.CT(5), bt.TF5(5))],
+    "ido": [(TM, TL(15)), (WK, bt.CAL(month="November", highlight=[24, 25, 26]))],
+    "wedo": [(TM, TL(20)), (bt.TF(8), TM), (TM, bt.SQ(["timer just started", "timer half way", "timer finished"], slots=["First", "Then", "Finally"])), (TM, LS("light toast", "dark toast"))],
+    "youdo": [(TM, bt.SQ(["timer just started", "timer finished"], slots=["First", "Then"])), (bt.TF(6), bt.NC(5, 7)), (TM, LS("light toast", "dark toast", "bread")), (WK, o("youdo", 3))],
+    "exit": [(TM, TL(10))],
+})

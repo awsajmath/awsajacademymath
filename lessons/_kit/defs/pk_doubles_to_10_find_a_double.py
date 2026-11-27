@@ -308,3 +308,42 @@ L["warm4_guides"] = [
           support=_S(["Put 6 red counters on a ten frame.", "Put 4 yellow counters in the gaps. Count all: 10."], ["Draw 6 dots and 4 dots.", "Count all: 10."],
                      "“6 and 4 fill the ten frame: 10.”", [{"k": "tenframe", "count": 10}, {"k": "partwhole", "whole": 10, "parts": [6, 4]}])),
 ]
+
+
+# ---------- best tools (handoff/team/BESTTOOLS.md, Tim 27 Nov): each problem's 2-3 best tools, ranked, pre-loaded with its
+# values (rank 1 = the lesson's own model, then the bridge, then another view), and the support card's concrete / visual tools
+from lessons import set_best, set_support_tools  # noqa: E402
+from defs import _bpka as b  # noqa: E402
+_D = lambda n: [b.TF(n, n), b.DC(2 * n, "domino", parts=[n, n]), b.ML(n, n)]
+_DS = lambda n, k="counter": (b.ML(n, n, k, k), b.DC(2 * n, "domino", parts=[n, n]))
+set_best(L, {
+    "warm": [
+        [b.NT(3, 8, marker=6, hide=[7]), b.FG(6), b.NC(4, 7, hide=[7])],
+        [b.JUG(1, 0), b.POUR(["cup", "cup"], [1, 0], ask="full")],
+        [b.UM(("pink", 6, "pink"), ("blue", 3, "blue")), b.ML(6, 3, mode="lengths"), b.CT(6, 3)],
+        [b.TF(6, 4), b.PW(10, [6, 4]), b.MAT(10, [6, 4], start="parts")],
+    ],
+    "prereq": [
+        [b.FG(4), b.CM(4, "finger", "line"), b.TF(4)],
+        [b.DC(4, "domino", parts=[2, 2]), b.TF(2, 2), b.PW(4, [2, 2])],
+    ],
+    "ido": [[b.FG(10), b.TF(5, 5), b.PW(10, [5, 5])], _D(4)],
+    "wedo": [[b.CT(3, 3), b.DC(6, "domino", parts=[3, 3]), b.ML(3, 3, "cube", "cube")], [b.DC(4, "domino", parts=[2, 2]), b.ML(2, 2, "spot", "spot"), b.PW(4, [2, 2])],
+             [b.ML(3, 4, "spot", "spot"), b.DC(6, "domino", parts=[3, 3]), b.DC(7, "domino", parts=[3, 4])],
+             [b.DC(4, "dice"), b.ML(4, 4, "dot", "dot"), b.TF(4, 4)]],
+    "youdo": [[b.DC(6, "domino", parts=[3, 3]), b.DC(7, "domino", parts=[3, 4]), b.ML(3, 4, "spot", "spot")],
+              [b.TF(3, 3), b.DC(6, "domino", parts=[3, 3]), b.PW(6, [3, 3])],
+              [b.DC(2, "domino", parts=[1, 1]), b.DC(10, "domino", parts=[5, 5]), b.ML(2, 3, "dot", "dot")],
+              [b.NC(2, 5, order="shuffle"), b.TF(5, 5), b.PW(10, [5, 5])]],
+    "exit": [[b.FG(8), b.DC(4, "domino", parts=[2, 2]), b.DC(3, "domino", parts=[1, 2])]],
+})
+set_support_tools(L, {
+    "warm": [(b.NT(3, 8, marker=6, hide=[7]), b.TF(6)), (b.POUR(["cup", "cup"], [1, 0], ask="full"), b.JUG(1, 0)), (b.UM(("pink", 6, "pink"), ("blue", 3, "blue")), b.ML(6, 3, mode="lengths")),
+             (b.TF(6, 4), b.PW(10, [6, 4]))],
+    "prereq": [(b.FG(4), b.TF(4)), (b.ML(2, 2, "counter", "counter"), b.DC(4, "domino", parts=[2, 2]))],
+    "ido": [(b.FG(10), b.TF(5, 5)), (b.TF(4, 4), b.DC(8, "domino", parts=[4, 4]))],
+    "wedo": [_DS(3, "cube"), _DS(2, "spot"), (b.ML(3, 4, "counter", "counter"), [b.DC(6, "domino", parts=[3, 3]), b.DC(7, "domino", parts=[3, 4])]), (b.ML(4, 4, "counter", "counter"), b.DC(8, "domino", parts=[4, 4]))],
+    "youdo": [(b.ML(3, 4, "counter", "counter"), [b.DC(6, "domino", parts=[3, 3]), b.DC(7, "domino", parts=[3, 4])]), (b.TF(3, 3), b.PW(6, [3, 3])),
+              (b.ML(5, 5, "counter", "counter"), [b.DC(2, "domino", parts=[1, 1]), b.DC(10, "domino", parts=[5, 5])]), (b.NC(2, 5), b.PW(10, [5, 5]))],
+    "exit": [(b.FG(8), [b.DC(4, "domino", parts=[2, 2]), b.DC(3, "domino", parts=[1, 2])])],
+})

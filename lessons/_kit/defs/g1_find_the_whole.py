@@ -193,3 +193,74 @@ attach(L, {
           "Read the question aloud; point to the bar.", "Read aloud.", "Writing 5 (halving). Note it for tomorrow.", reveals="20 m."),
     ],
 })
+
+
+# ---- 27 Nov (content gaps): Visual / concrete support and tools on every problem, warm-up box notes
+from defs._gapg1 import S, add_support, warm_guides, W, TF, NL, BUN, PV, EQG, CNT, FB, UM  # noqa: E402
+_EQ = lambda g, e: {"k": "barmodel", "mode": "equal", "groups": g, "each": e, "total": "?", "answer": g * e}
+_NM = {2: "half", 3: "third", 4: "quarter"}
+
+
+def _whole(g, e, thing="counters", say=None):
+    """1 part of g equal parts is e: build every part the same and count the whole."""
+    n = _NM[g]
+    return S([f"Put out {g} cups: {g} equal parts.", f"1 {n} is {e}: put {e} counters in each cup.", f"Count all the counters: {g * e}."],
+             [f"Draw a bar in {g} equal parts.", f"Write {e} in every part.", f"Add the parts: {' + '.join([str(e)] * g)} = {g * e}."],
+             say or f"“Every part is the same: {e}. The whole is {g * e}.”", [_EQ(g, e), EQG(g, e, total=g * e)])
+
+
+add_support(L, {
+    "prereq": [
+        S(["Count out 8 counters.", "Share them onto 2 plates.", "Count 1 plate: 4."], ["Draw a bar in 2 equal parts.", "Split 8: 4 and 4."], "“1 half of 8 is 4.”",
+          [EQG(2, 4, total=8), FB(2, 1)]),
+        S(["Fold a paper strip into 3 equal parts.", "Count the parts: 3."], ["Draw the bar.", "Number each part: 1, 2, 3."], "“Count the equal parts.”", [FB(3, 0)]),
+        S(["Put 3 counters in each of 2 cups.", "Pour them all together: 6.", "6 is all of them: the whole."], ["Draw a bar of 6 split into 3 and 3.", "The whole is on top."],
+          "“The whole is all the parts together.”", [{"k": "barmodel", "mode": "equal", "groups": 2, "each": 3, "total": 6}]),
+    ],
+    "ido": [
+        S(["Count out 8 counters.", "Share them into 4 cups.", "Count 1 cup: 2."], ["Draw a bar of 8 in 4 equal parts.", "Share 8: 2 in each part."], "“1 quarter of 8 is 2.”",
+          [{"k": "barmodel", "mode": "share", "total": 8, "groups": 4, "each": 2}, EQG(4, 2, total=8)]),
+        _whole(3, 4, say="“1 third is 4. 3 thirds: 4 + 4 + 4 = 12.”"),
+        _whole(4, 5, say="“1 quarter is 5. Count in 5s: 5, 10, 15, 20.”"),
+    ],
+    "wedo": [
+        _whole(2, 3),
+        _whole(4, 2),
+        _whole(2, 8, say="“1 half is 8. The whole is 8 + 8 = 16, not 4.”"),
+        _whole(3, 2),
+    ],
+    "youdo": [
+        _whole(2, 4),
+        _whole(3, 3),
+        _whole(4, 1),
+        _whole(2, 5),
+        _whole(3, 6, say="“1 third is 6. Count in 6s: 6, 12, 18.”"),
+        _whole(4, 3),
+        S(["Cut 3 paper strips, each 3 cm.", "Lay them end to end.", "Measure: 9 cm."], ["Draw a bar in 3 equal parts.", "Write 3 cm in each: 9 cm."], "“1 third is 3 cm. 3 thirds: 9 cm.”",
+          [_EQ(3, 3), UM([("1 third", 3, "red"), ("ribbon", 9, "blue")], unit="cubes")]),
+        S(["1 half is 7: make 2 cups of 7. Count: 14.", "1 quarter is 3: make 4 cups of 3. Count: 12.", "14 is greater."], ["Draw 2 bars.", "Write the parts. Add each bar."],
+          "“Find each whole. Then compare.”", [_EQ(2, 7), _EQ(4, 3)]),
+    ],
+    "exit": [
+        _whole(3, 5),
+        S(["Walk 10 steps. That is half.", "Walk 10 more steps: the other half.", "10 + 10 = 20."], ["Draw a bar in 2 equal parts.", "Write 10 m in each: 20 m."], "“1 half is 10 m. The whole race is 20 m.”",
+          [_EQ(2, 10), NL(0, 20, [0, 10, "10"], [10, 20, "10"], step=10, labels="all")]),
+    ],
+})
+
+warm_guides(L, [
+    W("In this box we take 6 from 15.", ["Show 15: a full ten frame and 5.", "Take away 5 to get to 10.", "Take away 1 more: 9."], "15 − 6: take 5 to get to 10, then 1 more.",
+      "Frame: “15 − 6 = ___.”", "Use two ten frames.", "Writing 21 (added). Response: “Take away means fewer.”", [TF(10, 5), NL(0, 20, [15, 10, "−5"], [10, 9, "−1"])],
+      S(["Put 15 counters on two ten frames.", "Take 5 off the small frame, then 1 off the full one.", "Count: 9."], ["Draw a number line 0 to 20.", "Jump back 5 to 10, then 1 to 9."],
+        "“6 is 5 and 1. Back to 10, then 1 more.”", [TF(10, 5), NL(0, 20, [15, 10, "−5"], [10, 9, "−1"])])),
+    W("In this box we find the taller tower.", ["Look at the tops of the towers.", "Count the cubes in each.", "Circle the tower with 8 cubes."], "The taller tower has more cubes.",
+      "Frame: “This tower is taller.”", "Build the towers with cubes.", "Circling the wider one. Response: “Taller means higher.”", [UM([("tower 1", 5, "red"), ("tower 2", 8, "blue")], mode="height")],
+      S(["Build 2 cube towers on a table.", "Put a ruler across the top of the short one."], ["Draw both towers on one line.", "Which top is higher?"], "“Taller means higher.”",
+        [UM([("tower 1", 5, "red"), ("tower 2", 8, "blue")], mode="height")])),
+    W("In this box we write 50 + 6.", ["50 is 5 tens.", "6 is 6 ones.", "5 tens and 6 ones is 56."], "Put the tens and the ones together.",
+      "Frame: “50 and 6 is ___.”", "Build it with rods and cubes.", "Writing 506. Response: “5 tens and 6 ones. 2 digits.”", [BUN(56), PV(56)],
+      S(["Build 5 rods and 6 cubes.", "Count in 10s, then on: 56."], ["Write 5 under T and 6 under O.", "Read it: 56."], "“50 and 6 make 56.”", [BUN(56), PV(56)])),
+    W("In this box we read a number line.", ["The line counts in 10s: 0, 10, 20 ...", "Follow the arrow down to a mark.", "Read the number: 70."], "This number line counts in 10s.",
+      "Frame: “The arrow is on ___.”", "Put a finger on the arrow. Go straight down.", "Writing 60 or 80. Response: “Go straight down from the arrow.”", [NL(0, 100, step=10, marks=[70])],
+      S(["Make a floor number line: 0, 10, 20 ... 100.", "Walk in 10s. Stop at 70."], ["Draw 7 sticks of 10.", "Count in 10s: 10, 20 ... 70."], "“Count in 10s to the arrow: 70.”", [NL(0, 100, step=10, marks=[70])])),
+])

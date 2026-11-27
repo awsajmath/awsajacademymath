@@ -173,3 +173,85 @@ attach(L, {
           "Read aloud.", "Writing 70. Note it.", reveals="Totals gram weights."),
     ],
 })
+
+
+# ---- 27 Nov (content gaps): Visual / concrete support and tools on every problem, warm-up box notes
+from defs._gapg1 import S, add_support, warm_guides, W, TF, NL, BUN, HUND, COL, CMP, SCALE, BAL  # noqa: E402
+_D = lambda v: SCALE(v, 100, "g", 10, 4)
+
+
+def _read(v, say=None):
+    lo = v // 10 * 10
+    if v == lo:
+        return S(["Put a toy on a kitchen scale.", f"Follow the pointer to the number: {v}.", f"Write the unit: {v} g."],
+                 ["Draw the dial. Write 0, 10, 20 ... 100.", f"Color from 0 to the pointer. It stops at {v}."],
+                 say or f"“The pointer is on {v}: {v} g.”", [_D(v), NL(0, 100, step=10, marks=[v])])
+    return S(["Put a toy on a kitchen scale.", f"Find the 10 just before the pointer: {lo}.", f"Count on the small marks to the pointer: {v} g."],
+             [f"Draw the dial. Write 0, 10, 20 ... 100.", f"Color from 0 to the pointer. It stops at {v}."],
+             say or f"“Find the 10 before. Count on: {v} g.”", [_D(v), NL(lo, lo + 10, marks=[v])])
+
+
+def _add(obj, ws, say=None):
+    t = sum(ws); steps = []; run = 0
+    for w in ws: steps.append(f"{run + w}"); run += w
+    return S([f"Put the {obj} on one side of a balance.", f"Add weights to the other side: {', '.join(f'{w} g' for w in ws)}.", "Level? Add the weights: " + ", ".join(steps) + " g."],
+             [f"Draw the weights in a row: {' + '.join(str(w) for w in ws)}.", f"Count on from the biggest: {t} g."],
+             say or f"“The {obj} balances {t} g of weights. Its mass is {t} g.”", [BAL([obj if obj in ("teddy", "apple", "ball", "cup") else "teddy"], ["cube"] * len(ws)),
+                                                                                   NL(0, max(t + 5, 20), *[[sum(ws[:i]), sum(ws[:i + 1]), f"+{ws[i]}"] for i in range(len(ws))])])
+
+
+add_support(L, {
+    "prereq": [
+        S(["Put a book and an apple on a balance.", "The apple side goes up.", "Up means lighter."], ["Draw the balance tipped.", "Circle the side that is up."], "“The side that goes up is lighter.”",
+          [BAL(["teddy"], ["apple"])]),
+        S(["Put out 5 rods, then 2 more rods.", "Count in 10s: 70."], ["Draw a number line in 10s.", "Start at 50. Jump 2 tens: 70."], "“5 tens and 2 tens is 7 tens.”",
+          [BUN(70), NL(0, 100, [50, 70, "+20"], step=10, labels="all")]),
+        S(["Put out pairs of cubes.", "Count on in 2s from 10: 12, 14, 16."], ["Draw jumps of 2 on a number line."], "“2 more each time.”", [NL(10, 20, [10, 12, "+2"], [12, 14, "+2"], [14, 16, "+2"])]),
+    ],
+    "ido": [
+        _add("pencil", [10, 2, 1]),
+        _read(22),
+        _read(55),
+    ],
+    "wedo": [
+        _add("apple", [50, 20, 5]),
+        _read(36),
+        S(["Put 2 fruits on a balance.", "The heavier side goes down.", "Read both scales: 40 g and 70 g."], ["Draw 2 bars: 40 and 70.", "The longer bar is heavier."],
+          "“70 g is more than 40 g: B is heavier.”", [_D(40), _D(70), CMP(40, 70)]),
+        _read(14, "“The pointer is past 10. Count on: 14 g, not 4 g.”"),
+    ],
+    "youdo": [
+        _add("ball", [10, 10]),
+        _read(30),
+        S(["Hold a paper clip in one hand.", "Hold a bag of 100 g in the other.", "The clip is very light: about 1 g."], ["Draw a tiny clip and a big bag.", "Write 1 g under the clip."],
+          "“1 g is very light, like a paper clip.”", [_D(1), BAL(["cube"], ["cube"])]),
+        _read(46),
+        _add("cup", [50, 10, 2, 1]),
+        _read(65),
+        S(["Read each scale: 58 g, 85 g, 38 g.", "Line up the numbers. The smallest is lightest."], ["Draw 3 bars: 58, 85, 38.", "The shortest bar is lightest."],
+          "“The smallest mass is the lightest: 38 g.”", [_D(58), _D(85), _D(38)]),
+        S(["Weigh a toy with big cubes, then with small cubes.", "The number of cubes changes.", "Weigh it in grams: always the same."], ["Draw big and small cubes.", "A gram is always one size."],
+          "“Cubes can be different sizes. A gram is always the same.”", [BAL(["teddy"], ["cube", "cube", "cube"]), _D(30)]),
+    ],
+    "exit": [
+        _read(44),
+        _add("book", [50, 20, 2]),
+    ],
+})
+
+warm_guides(L, [
+    W("In this box we add 8 and 5.", ["Show 8 on a ten frame.", "Move 2 from the 5 to fill it.", "10 and 3 is 13."], "Make 10 first: 5 is 2 and 3.",
+      "Frame: “8 + 5 = ___.”", "Use two ten frames.", "Writing 12 or 14. Response: “Fill the frame. How many are left?”", [TF(8, 5)],
+      S(["Put 8 and 5 counters on two ten frames.", "Move 2 to fill the first frame.", "10 and 3 is 13."], ["Draw a number line 0 to 20.", "Jump 2 to 10, then 3 more."],
+        "“Make 10. 10 and 3 is 13.”", [TF(8, 5), NL(0, 20, [8, 10, "+2"], [10, 13, "+3"])])),
+    W("In this box we find the heavier one.", ["Look at the balance.", "The melon side went down.", "Down means heavier: circle melon."], "The heavier side goes down.",
+      "Frame: “The melon is heavier.”", "Use a real balance.", "Circling the apple (it is up high). Response: “Down is heavier.”", [BAL(["ball"], ["apple"])],
+      S(["Put 2 objects on a balance.", "Watch which side goes down."], ["Draw the balance tipped.", "Circle the side that is down."], "“The side that goes down is heavier.”", [BAL(["ball"], ["apple"])])),
+    W("In this box we compare 45 and 54.", ["Look at the tens first.", "45 has 4 tens. 54 has 5 tens.", "Write <."], "Compare the tens first.",
+      "Frame: “45 is less than 54.”", "Build both with rods and cubes.", "Writing > (5 is big). Response: “Which has more tens?”", [CMP(45, 54), BUN(45), BUN(54)],
+      S(["Build 45 and 54 with rods and cubes.", "54 has 1 more rod."], ["Find both on a hundred square.", "45 comes first: it is less."], "“Fewer tens means less.”", [BUN(54), HUND([45, 54])])),
+    W("In this box we add 36 and 22.", ["Ones: 6 + 2 = 8.", "Tens: 3 + 2 = 5.", "Write 58."], "Add the ones, then the tens.",
+      "Frame: “36 + 22 = ___.”", "Build both with base ten.", "Writing 14 (adding the digits). Response: “Ones with ones, tens with tens.”", [COL("+", 36, 22), BUN(36), BUN(22)],
+      S(["Build 36 and 22 with rods and cubes.", "Push the ones together: 8. The tens: 5."], ["Draw sticks and dots for both.", "Count: 58."], "“Ones with ones. Tens with tens.”",
+        [COL("+", 36, 22), BUN(58)])),
+])

@@ -165,3 +165,67 @@ attach(L, {
           "Writing 16. Note it for tomorrow.", reveals="Understands “10 times as old”."),
     ],
 })
+
+
+# ---- 27 Nov (content gaps): Visual / concrete support and tools on every problem, warm-up box notes
+from defs._gapg1 import S, add_support, warm_guides, W, TF, NL, BUN, HUND, EQG, MULT, BARPW, SH2  # noqa: E402
+_J10 = lambda n: NL(0, max(n, 10), *[[i, i + 10, "+10"] for i in range(0, n, 10)], step=10, labels="all")
+_EQB = lambda g: {"k": "barmodel", "mode": "equal", "groups": g, "each": 10, "total": "?", "answer": g * 10}
+
+
+def _t10(g, thing="cubes", say=None):
+    return S([f"Make {g} rods of 10 {thing} (or {g} bags of 10).", f"Count in 10s: {', '.join(str(10 * i) for i in range(1, g + 1))}." if g else "There are no groups: 0.",
+              f"{g} groups of 10 is {10 * g}."], [f"Draw {g} sticks of 10.", f"Jump in 10s on a number line to {10 * g}."],
+             say or f"“{g} × 10 = {10 * g}. {g} groups of 10.”", [EQG(g, 10, total=10 * g), _J10(10 * g), MULT(10, g)])
+
+
+add_support(L, {
+    "prereq": [
+        S(["Put out rods one at a time.", "Count in 10s: 10, 20, 30, 40."], ["Draw a number line in 10s.", "Fill in 40."], "“10 more each time.”", [_J10(40), HUND(multiples=10)]),
+        S(["Put out 3 rods.", "Count in 10s: 10, 20, 30."], ["Draw 3 sticks of 10."], "“3 rods of 10 is 30 cubes.”", [BUN(30), EQG(3, 10, total=30)]),
+        S(["Put 5 counters in each of 2 jars (cups).", "Count: 5, 10."], ["Draw 2 jars with 5 dots in each.", "Count in 5s."], "“2 groups of 5 is 10.”", [EQG(2, 5, total=10)]),
+    ],
+    "ido": [
+        _t10(6, "cookies (counters)", "“6 plates of 10: 6 × 10 = 60.”"),
+        _t10(4, say="“4 groups of 10: 4 × 10 = 40.”"),
+        _t10(7),
+    ],
+    "wedo": [
+        _t10(5),
+        _t10(7, say="“7 groups of 10. The whole is 70.”"),
+        S(["Count out rods in 10s until you reach 80.", "Count the rods: 8."], ["Draw jumps of 10 from 0 to 80.", "Count the jumps: 8."], "“8 groups of 10 make 80.”", [_J10(80), MULT(10, 8)]),
+        S(["Make Kim's age: 7 cubes.", "10 times as old: 7 rods of 10.", "Count in 10s: 70."], ["Draw 7 sticks of 10.", "Count in 10s: 70."], "“10 times as old: 7 × 10 = 70.”", [_EQB(7), _J10(70)]),
+    ],
+    "youdo": [
+        _t10(3, "cookies (counters)"),
+        _t10(2),
+        _t10(5, say="“5 groups of 10. The whole is 50.”"),
+        S(["Make a floor number line in 10s.", "Hop 10 at a time. Say each number.", "Fill the gaps: 20, 40, 50."], ["Draw jumps of 10 from 0 to 60."], "“10 more each time.”", [_J10(60), HUND(multiples=10)]),
+        _t10(9, say="“9 × 10 is 9 tens: 90.”"),
+        S(["Put out 0 bags of 10.", "How many cubes? None: 0."], ["Draw 0 groups.", "There is nothing to count."], "“0 groups of 10 is 0. False.”", [EQG(0, 10, total=0), MULT(10)]),
+        S(["Shade the 10s on a hundred square: 10, 20, 30 ...", "Find each number. Is it shaded?", "40, 70 and 100 are."], ["Look at the ones digit.", "The 10 times-table ends in 0."],
+          "“Numbers in the 10 times-table end in 0.”", [HUND([40, 70, 100], multiples=10)]),
+        S(["Make Ali's 3 bags of 10: 30.", "Make Sara's 2 bags of 10: 20.", "Count all the bags in 10s: 50."], ["Draw 3 sticks and 2 sticks.", "Count in 10s: 50."],
+          "“3 tens and 2 tens is 5 tens: 50.”", [BARPW("?", [30, 20], "pens"), EQG(5, 10, total=50)]),
+    ],
+    "exit": [
+        _t10(4, "cookies (counters)"),
+        S(["Make Kim's age: 6 cubes.", "10 times as old: 6 rods of 10.", "Count in 10s: 60."], ["Draw 6 sticks of 10.", "Count in 10s: 60."], "“6 × 10 = 60.”", [_EQB(6), _J10(60)]),
+    ],
+})
+
+warm_guides(L, [
+    W("In this box we add 9 and 6.", ["Show 9 on a ten frame.", "Move 1 from the 6 to fill it.", "10 and 5 is 15."], "Make 10 first: 6 is 1 and 5.",
+      "Frame: “9 + 6 = ___.”", "Use two ten frames.", "Writing 14 or 16. Response: “Fill the frame. How many are left?”", [TF(9, 6)],
+      S(["Put 9 and 6 counters on two ten frames.", "Move 1 to fill the first frame.", "10 and 5 is 15."], ["Draw a number line 0 to 20.", "Jump 1 to 10, then 5 more."],
+        "“Make 10. 10 and 5 is 15.”", [TF(9, 6), NL(0, 20, [9, 10, "+1"], [10, 15, "+5"])])),
+    W("In this box we double 7.", ["Double means 2 of the same.", "7 + 7.", "Write 14."], "Double 7 is 7 + 7 = 14.",
+      "Frame: “Double 7 is ___.”", "Put 7 counters on each ten frame.", "Writing 77 or 9. Response: “Show 7 and 7 more. Count them.”", [TF(7, 7)],
+      S(["Put 7 counters on each ten frame.", "Move 3 to fill the first frame: 10 and 4."], ["Draw 2 groups of 7 dots.", "Count: 14."], "“7 and 7 is 14.”", [TF(7, 7), EQG(2, 7, total=14)])),
+    W("In this box we count in 5s.", ["Say 10, 15.", "Add 5 each time.", "Next is 20."], "Counting in 5s: 5 more each time.",
+      "Frame: “After 15 comes ___.”", "Count fingers on hands: 5 each.", "Writing 16. Response: “We count in 5s.”", [NL(0, 25, [10, 15, "+5"], [15, 20, "+5"], step=5, labels="all")],
+      S(["Hold up hands: count in 5s from 10.", "15, 20."], ["Draw jumps of 5 on a number line."], "“5 more each time.”", [HUND([5, 10, 15, 20])])),
+    W("In this box we count the sides.", ["Put a finger on one side.", "Count each side as you go round: 6.", "Write 6."], "This shape (a hexagon) has 6 sides.",
+      "Frame: “The shape has ___ sides.”", "Trace each side with a finger.", "Counting a side twice. Response: “Start at the dot. Stop when you get back.”", [SH2("hexagon", show=["sides"])],
+      S(["Give a card hexagon.", "Lay a straw on each side. Count the straws: 6."], ["Mark each side on the picture.", "Count the marks."], "“6 sides.”", [SH2("hexagon", show=["sides"])])),
+])

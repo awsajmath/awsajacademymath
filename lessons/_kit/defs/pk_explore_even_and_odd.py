@@ -295,3 +295,38 @@ L["warm4_guides"] = [
           support=_S(["Make 2 towers of 4 cubes.", "Put them side by side: the same.", "Count all the cubes: 8."], ["Draw 4 dots and 4 dots.", "Count all the dots: 8."],
                      "“4 and the same again, 4, makes 8.”", [{"k": "dotcards", "n": 8, "layout": "domino", "parts": [4, 4]}, {"k": "fingers", "n": 8}])),
 ]
+
+
+# ---------- best tools (handoff/team/BESTTOOLS.md, Tim 27 Nov): each problem's 2-3 best tools, ranked, pre-loaded with its
+# values (rank 1 = the lesson's own model, then the bridge, then another view), and the support card's concrete / visual tools
+from lessons import set_best, set_support_tools  # noqa: E402
+from defs import _bpka as b  # noqa: E402
+_PR = lambda n, k="cube": [b.SH(n, 2, k, pairs=True), b.CN(n, rows=2, color="red"), b.TF(n)]
+_PS = lambda n, k="cube": (b.SH(n, 2, k, pairs=True), b.CN(n, rows=2, color="red"))
+set_best(L, {
+    "warm": [
+        [b.DI(6), b.DC(6, "dice"), b.CM(6, "dot", "array")],
+        [b.S2("triangle", "square", "circle", show=["sides"], hide=True), b.GB([[[0, 0], [2, 0], [2, 2], [0, 2]]], show=["sides"]), b.PB(["square"])],
+        [b.CM(9, "star", "scatter"), b.TF(9), b.NC(8, 10)],
+        [b.CT(4, 4), b.DC(8, "domino", parts=[4, 4]), b.FG(8)],
+    ],
+    "prereq": [
+        [b.CM(8, "car", "array"), b.CN(8, rows=4, color="red"), b.TF(8)],
+        [b.ML(3, 3, "apple", "apple"), b.ML(3, 2, "apple", "apple"), b.PW(6, [3, 3])],
+    ],
+    "ido": [_PR(3), _PR(2)],
+    "wedo": [_PR(5), _PR(4), _PR(6), _PR(7)],
+    "youdo": [_PR(7, "apple"), [b.SH(6, 2, "cube", pairs=True), b.SH(3, 2, "cube", pairs=True), b.CN(6, rows=2, color="red")],
+              [b.SH(3, 2, "cube", pairs=True), b.SH(4, 2, "cube", pairs=True), b.CN(4, rows=2, color="red")], _PR(5)],
+    "exit": [[b.SH(4, 2, "counter", pairs=True), b.SH(5, 2, "counter", pairs=True), b.CN(5, rows=2, color="yellow")]],
+})
+set_support_tools(L, {
+    "warm": [(b.CN(6, rows=3, color="red"), b.DC(6)), (b.PB(["square", "triangle"]), b.S2("triangle", "square", "circle", show=["sides"])), (b.CM(9, "star", "scatter"), b.TF(9)),
+             (b.CT(4, 4), b.DC(8, "domino", parts=[4, 4]))],
+    "prereq": [(b.CM(8, "car", "array"), b.CN(8, rows=4, color="red")), (b.ML(3, 3, "apple", "apple"), b.PW(6, [3, 3]))],
+    "ido": [_PS(3), _PS(2)],
+    "wedo": [_PS(5), _PS(4), _PS(6), _PS(7)],
+    "youdo": [_PS(7, "apple"), ([b.SH(6, 2, "cube", pairs=True), b.SH(3, 2, "cube", pairs=True)], [b.CN(6, rows=2, color="red"), b.CN(3, rows=2, color="red")]),
+              ([b.SH(3, 2, "cube", pairs=True), b.SH(4, 2, "cube", pairs=True)], [b.CN(3, rows=2, color="red"), b.CN(4, rows=2, color="red")]), _PS(5)],
+    "exit": [([b.SH(4, 2, "counter", pairs=True), b.SH(5, 2, "counter", pairs=True)], [b.CN(4, rows=2, color="red"), b.CN(5, rows=2, color="yellow")])],
+})

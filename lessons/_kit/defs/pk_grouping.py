@@ -296,3 +296,31 @@ L["warm4_guides"] = [
         support=_S(["Put a feather and a brick on a balance.", "Watch which side goes down: the brick."], ["Point to the low side of the balance.", "Circle what is on it."],
                    "“The heavier side goes down.”", [{"k": "scale", "mode": "balance", "left": ["leaf"], "right": ["cube", "cube", "cube"]}])),
 ]
+
+
+# ---- best tools (Tim, 27 Nov; handoff/team/BESTTOOLS.md): 2-3 ranked tools per problem, then the support card's
+# concrete and visual tools. Grouping: equalgroups (plates, pots, teams with the same number in each; a left-over),
+# counters in rows of the group size, and cube towers of that size.
+from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
+import defs._bestpkb as bt  # noqa: E402
+o = lambda s, i, j=0, **k: bt.own(L, s, i, j, **k)
+EG, CT, CU = bt.EG, bt.CT, bt.CU
+_sb(L, {
+    "warm": [[o("warm", 0), bt.DC(4), bt.CM(4, "counter", "line")], [o("warm", 1, show=["sides", "vertices"]), bt.PB(["triangle", "square"])],
+             [o("warm", 2), bt.ML(9, 5, "ribbon", mode="lengths")], [o("warm", 3), bt.BAL(["leaf"], ["leaf"])]],
+    "prereq": [[bt.CM(6, "raisin", "scatter"), bt.TF(6), CT(6)], [o("prereq", 0), o("prereq", 1), bt.ML(3, 3, "cube", mode="towers")]],
+    "ido": [[EG(2, 3, 6, "raisins"), CT(6, rows=3), CU(3, 3)], [EG(3, 3, 9, "raisins"), CT(9, rows=3), CU(3, 3, 3)]],
+    "wedo": [[EG(4, 2, 8, "raisins"), CT(8, rows=2), CU(2, 2, 2, 2)], [CU(3, 3, 3, 3), EG(4, 3, 12, "cubes"), CT(12, rows=3)],
+             [o("wedo", 2), CT(7, rows=3), CU(3, 3, 1)], [EG(2, 4, 8, "children"), CT(8, rows=4), CU(4, 4)]],
+    "youdo": [[EG(3, 2, 6, "raisins"), CT(6, rows=2)], [EG(3, 2, 6, "counters"), CT(6, rows=2), bt.NC(2, 4)],
+              [o("youdo", 2), CT(7, rows=3)], [EG(3, 4, 12, "children"), CT(12, rows=4), bt.NC(2, 4)]],
+    "exit": [[EG(3, 3, 9, "raisins"), CT(9, rows=3), CU(3, 3, 3)]],
+})
+_sst(L, {
+    "warm": [(bt.CT(4), bt.DC(4)), (bt.PB(["triangle", "square"]), o("warm", 1, show=["sides", "vertices"])), (o("warm", 2), o("warm", 2)), (o("warm", 3), o("warm", 3))],
+    "prereq": [(bt.TF(6), bt.CM(6, "raisin", "scatter")), (o("prereq", 0), o("prereq", 1))],
+    "ido": [(EG(2, 3, 6, "raisins"), CT(6, rows=3)), (EG(3, 3, 9, "raisins"), CT(9, rows=3))],
+    "wedo": [(EG(4, 2, 8, "raisins"), CT(8, rows=2)), (CU(3, 3, 3, 3), CT(12, rows=3)), (o("wedo", 2), CT(7, rows=3)), (EG(2, 4, 8, "children"), CT(8, rows=4))],
+    "youdo": [(EG(3, 2, 6, "raisins"), CT(6, rows=2)), (CT(6, rows=2), EG(3, 2, 6, "counters")), (o("youdo", 2), CT(7, rows=3)), (CT(12, rows=4), EG(3, 4, 12, "children"))],
+    "exit": [(EG(3, 3, 9, "raisins"), CT(9, rows=3))],
+})

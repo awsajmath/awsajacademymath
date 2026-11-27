@@ -366,3 +366,52 @@ L["warm4_guides"] = [
           support=_S(["Put a teddy and a brick on a balance.", "Watch which side goes down: the brick."], ["Point to the low side of the balance.", "Circle what is on it."],
                      "“The heavier side goes down.”", [{"k": "scale", "mode": "balance", "left": ["teddy"], "right": ["cube", "cube", "cube"]}])),
 ]
+
+
+# ---------- best tools (handoff/team/BESTTOOLS.md, Tim 27 Nov): each problem's 2-3 best tools, ranked, pre-loaded with its
+# values (rank 1 = the lesson's own model, then the bridge, then another view), and the support card's concrete / visual tools
+from lessons import set_best, set_support_tools  # noqa: E402
+from defs import _bpka as b  # noqa: E402
+_T5 = lambda m, **k: b.NT(1, 5, marker=m, **k)
+_MORE = lambda n, item: b.SM("plate", item, n, 1, "join", show="pictures")
+set_best(L, {
+    "warm": [
+        [b.DI(3), b.DC(3, "dice"), b.CM(3, "star", "line")],
+        [b.S2("circle", "triangle", "square", show=["vertices"], hide=True), b.PB(["triangle", "square"])],
+        [b.POS("ball"), b.PS("table", [["ball", "in", "box"]], ask="in")],
+        [b.BAL(["teddy"], ["cube", "cube", "cube"]), b.BAL(["teddy"], ["cube"])],
+    ],
+    "prereq": [
+        [b.CM(4, "apple", "line"), b.CN(4, color="red"), b.FV(4)],
+        [_T5(3, hide=[4]), b.FG(3), b.NC(1, 5, hide=[4])],
+    ],
+    "ido": [
+        [b.FV(3), _MORE(3, "apple"), _T5(3, hide=[4])],
+        [b.FV(1), b.FG(1), _T5(1, hide=[2])],
+    ],
+    "wedo": [
+        [b.FV(2), _MORE(2, "apple"), _T5(2, hide=[3])],
+        [b.FV(4), _T5(4, hide=[5]), b.FG(4)],
+        [b.CT(1, 2), _T5(2, hide=[3]), b.UM(("2", 2, "blue"), ("3", 3, "red"), mode="height", unit="cubes", units=True)],
+        [b.CT(3, 4), _T5(3, hide=[4]), b.FV(3)],
+    ],
+    "youdo": [
+        [b.FV(3), _MORE(3, "apple"), _T5(3, hide=[4])],
+        [b.OB("ball", 2), _T5(2, hide=[3]), b.FV(2)],
+        [b.ML(3, 4, "fish", "fish"), b.FV(3), _T5(3, hide=[4])],
+        [b.FV(4), b.FG(4), _T5(4, hide=[5])],
+    ],
+    "exit": [
+        [b.FV(3), _T5(3, hide=[4]), b.FG(3)],
+    ],
+})
+set_support_tools(L, {
+    "warm": [(b.CN(3, color="red"), b.DI(3)), (b.PB(["triangle", "square"]), b.S2("circle", "triangle", "square", show=["vertices"])),
+             (b.PS("table", [["ball", "in", "box"], ["ball", "in front of", "box"]], ask="in"), b.POS("ball")),
+             (b.BAL(["teddy"], ["cube", "cube", "cube"]), b.BAL(["teddy"], ["cube", "cube", "cube"]))],
+    "prereq": [(b.CM(4, "apple", "line"), b.DC(4, "line")), (b.FG(3), _T5(3, hide=[4]))],
+    "ido": [(b.FV(3), _T5(3)), (b.FV(1), b.FG(1))],
+    "wedo": [(b.FV(2), _T5(2)), (b.FV(4), _T5(4)), (b.CT(2, 3), _T5(2, hide=[3])), (b.CT(3, 4), _T5(3, hide=[4]))],
+    "youdo": [(b.CN(4, color="red"), b.OB("apple", 3)), (b.OB("ball", 3), _T5(2)), (b.ML(4, 4, "counter", "fish"), _T5(3)), (b.FV(4), b.FG(4))],
+    "exit": [(b.FV(3), _T5(3))],
+})

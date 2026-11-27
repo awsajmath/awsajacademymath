@@ -275,3 +275,32 @@ L["warm4_guides"] = [
         support=_S(["Build a stick of 10 yellow cubes and 6 blue cubes.", "Say 10, then count on: 11 to 16."], ["Point to the 10 yellow cubes.", "Touch each blue cube: 11, 12, 13, 14, 15, 16."],
                    "“10 and 6 more is 16.”", [{"k": "tenframe", "count": 10, "count2": 6}])),
 ]
+
+
+# ---- best tools (Tim, 27 Nov; handoff/team/BESTTOOLS.md): 2-3 ranked tools per problem, then the support card's
+# concrete and visual tools. Counting beyond 20: the number track and the 100 square (built: the next number, 20 then
+# 21, count back), countmat (planned: touch each fish once, past 20) and ten frames (2 full tens and some more).
+from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
+import defs._bestpkb as bt  # noqa: E402
+o = lambda s, i, j=0, **k: bt.own(L, s, i, j, **k)
+NT, HU, CM = bt.NT, bt.HU, bt.CM
+TFS = lambda n: {"k": "tenframe", "count": n, "frames": 3}
+C = lambda n, kind: [CM(n, kind, "scatter", done_side=True), TFS(n), NT(1, 30, marker=n)]
+_sb(L, {
+    "warm": [[bt.TF(9), CM(9, "counter", "line"), bt.FG(9)], [o("warm", 1, show=["sides", "vertices"]), bt.PB(["square", "triangle"])],
+             [o("warm", 2), bt.ML(4, 7, "ribbon", mode="lengths")], [bt.TF(10, 6), bt.CU(10, 6), bt.RK(16)]],
+    "prereq": [C(17, "fish"), [o("prereq", 1), HU(100, window=[11, 30], shade=[19, 20]), bt.NC(17, 20, hide=[20])]],
+    "ido": [C(27, "fish"), C(18, "crab")],
+    "wedo": [C(21, "starfish"), [NT(20, 30, marker=22), HU(100, window=[21, 30], shade=[22, 23]), bt.CS(1, **{"from": 20})],
+             [NT(20, 30, marker=23), HU(100, window=[21, 30], shade=[23]), bt.CS(1, **{"from": 20})], [NT(30, 20, marker=25), HU(100, window=[11, 30], shade=[25]), bt.CS(1, **{"from": 20})]],
+    "youdo": [C(22, "fish"), [o("youdo", 1), HU(100, window=[21, 30], hide=[27])], C(25, "shell"), [o("youdo", 3), HU(100, window=[21, 30], hide=[25]), bt.NC(20, 30, hide=[25])]],
+    "exit": [[o("exit", 0), HU(100, window=[11, 30], hide=[25]), bt.CS(1, **{"from": 18})]],
+})
+_sst(L, {
+    "warm": [(bt.TF(9), bt.FG(9)), (bt.PB(["square", "triangle"]), o("warm", 1)), (o("warm", 2), o("warm", 2)), (bt.CU(10, 6), bt.TF(10, 6))],
+    "prereq": [(TFS(17), CM(17, "fish", "scatter", done_side=True)), (o("prereq", 1), HU(100, window=[11, 30], shade=[19, 20]))],
+    "ido": [(TFS(27), NT(1, 30, marker=27)), (TFS(18), NT(1, 30, marker=18))],
+    "wedo": [(TFS(21), NT(1, 30, marker=21)), (NT(20, 30, marker=22), HU(100, window=[21, 30], shade=[22, 23])), (NT(20, 30, marker=23), HU(100, window=[21, 30], shade=[23])), (NT(30, 20, marker=25), HU(100, window=[11, 30], shade=[25]))],
+    "youdo": [(TFS(22), NT(1, 30, marker=22)), (o("youdo", 1), HU(100, window=[21, 30], hide=[27])), (TFS(25), NT(1, 30, marker=25)), (bt.NC(20, 30, hide=[25]), o("youdo", 3))],
+    "exit": [(o("exit", 0), HU(100, window=[11, 30], hide=[25]))],
+})

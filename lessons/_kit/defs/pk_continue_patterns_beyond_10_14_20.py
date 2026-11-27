@@ -284,3 +284,52 @@ L["warm4_guides"] = [
           support=_S(["Put 7 counters in a ten frame.", "Fill the empty boxes with yellow counters: 3."], ["Point to each empty box: 1, 2, 3.", "Circle 3."],
                      "“7 and 3 make 10.”", [{"k": "tenframe", "count": 7}, {"k": "partwhole", "whole": 10, "parts": [7, "?"], "answer": 3}])),
 ]
+
+
+# ---------- best tools (handoff/team/BESTTOOLS.md, Tim 27 Nov): each problem's 2-3 best tools, ranked, pre-loaded with its
+# values (rank 1 = the lesson's own model, then the bridge, then another view), and the support card's concrete / visual tools
+from lessons import set_best, set_support_tools  # noqa: E402
+from defs import _bpka as b  # noqa: E402
+_TT = lambda n: b.TF(10, n, frames=2)
+_TW = lambda n: b.CT(10, n)
+_ST = lambda a, z: b.CT(*range(a, z + 1))
+set_best(L, {
+    "warm": [
+        [b.POS("ball"), b.PS("table", [["ball", "on", "table"]], ask="on")],
+        [b.S3("cylinder", "cone", "cube", show=["faces2d"], hide=True), b.HUNT(["tin", "party hat", "dice"], ["cylinder"], ask="cylinder")],
+        [_TT(3), b.RK(13), b.NT(10, 20, marker=10, hide=[13])],
+        [b.TF(7), b.PW(10, [7, "?"], answer=3), b.FG(7)],
+    ],
+    "prereq": [
+        [_TW(5), _TT(5), b.RK(15)],
+        [b.NT(12, 16, marker=14, hide=[15]), _TT(5), b.CT(10, 5)],
+    ],
+    "ido": [
+        [b.NT(10, 20, hide=[15]), _ST(10, 20), _TT(5)],
+        [b.NT(10, 20, hide=[18]), _ST(10, 20), _TT(8)],
+    ],
+    "wedo": [
+        [b.NT(14, 18, marker=16), b.NC(14, 18), b.RK(16)],
+        [b.NT(10, 14, marker=12), b.NC(10, 14), b.RK(12)],
+        [b.CT(16, 14, 17, 15), b.NT(14, 17), b.NC(14, 17, order="shuffle")],
+        [b.NC(14, 18, hide=[16]), b.NT(14, 18, hide=[16]), _TT(6)],
+    ],
+    "youdo": [
+        [b.NT(12, 16, hide=[14]), _ST(12, 16), _TT(4)],
+        [b.NT(15, 20, marker=19, hide=[20]), _TT(10), b.RK(20)],
+        [b.NT(15, 20, marker=20, hide=[19]), _TT(9), b.RK(19)],
+        [b.CT(15, 16, 17, 18, 19), b.NT(15, 19, hide=[17]), _TT(7)],
+    ],
+    "exit": [
+        [b.NT(11, 15, hide=[13]), _ST(11, 15), b.NC(11, 15, hide=[13])],
+    ],
+})
+set_support_tools(L, {
+    "warm": [(b.PS("table", [["ball", "on", "table"], ["ball", "under", "table"]], ask="on"), b.POS("ball")), (b.S3("cylinder", "cone", "cube", show=["faces2d"]), b.HUNT(["tin", "party hat", "dice"], ["cylinder"])),
+             (_TT(3), b.NT(10, 20, marker=10, hide=[13])), (b.TF(7), b.PW(10, [7, "?"], answer=3))],
+    "prereq": [(_TW(5), b.NT(10, 20, marker=10, hide=[15])), (b.CT(14), b.NT(12, 16, marker=14, hide=[15]))],
+    "ido": [(_ST(10, 20), b.NT(10, 20, hide=[15])), (_ST(10, 20), b.NT(10, 20, hide=[18]))],
+    "wedo": [(b.NT(14, 18, marker=16), b.NC(14, 18)), (b.NT(10, 14, marker=12), b.NC(10, 14)), (b.CT(16, 14, 17, 15), b.NT(14, 17)), (b.NC(14, 18, hide=[16]), b.NT(14, 18, hide=[16]))],
+    "youdo": [(_ST(12, 16), b.NT(12, 16, hide=[14])), (b.NT(15, 20, marker=19, hide=[20]), _TT(10)), (b.NT(15, 20, marker=20, hide=[19]), _TT(9)), (b.CT(15, 16, 17, 18, 19), _TT(7))],
+    "exit": [(_ST(11, 15), b.NT(11, 15, hide=[13]))],
+})

@@ -283,3 +283,54 @@ L["warm4_guides"] = [
           support=_S(["Lay 2 real ribbons side by side.", "Line up the ends at one side.", "Point to the one that goes further."], ["Draw 2 lines from the same start.", "Circle the longer line."],
                      "“Line up the ends. The longer one goes further.”", [{"k": "unitmeasure", "items": [{"name": "blue", "len": 5, "color": "blue"}, {"name": "red", "len": 9, "color": "red"}]}])),
 ]
+
+
+# ---------- best tools (handoff/team/BESTTOOLS.md, Tim 27 Nov): each problem's 2-3 best tools, ranked, pre-loaded with its
+# values (rank 1 = the lesson's own model, then the bridge, then another view), and the support card's concrete / visual tools
+from lessons import set_best, set_support_tools  # noqa: E402
+from defs import _bpka as b  # noqa: E402
+_TT = lambda n: b.TF(10, n, frames=2)
+_TW = lambda n: b.CT(10, n)
+_TR = lambda n: b.NT(10, 20, marker=10, hide=[10 + n])
+set_best(L, {
+    "warm": [
+        [b.TF(9), b.CM(9, "counter", "array"), b.RK(9)],
+        [b.BAL(["leaf"], ["cube", "cube", "cube"]), b.BAL(["leaf"], ["cube"])],
+        [b.PAT("ABB", repeats=1, blanks=1, items="shapes"), b.PAT("ABB", repeats=2, blanks=1, items="colors")],
+        [b.UM(("blue", 5, "blue"), ("red", 9, "red")), b.ML(5, 9, mode="lengths"), b.CT(5, 9)],
+    ],
+    "prereq": [
+        [_TW(2), _TT(2), b.NT(10, 20, marker=10, hide=[12])],
+        [b.NT(10, 20, marker=17), b.NC(10, 20, order="shuffle"), _TT(7)],
+    ],
+    "ido": [
+        [_TW(4), _TT(4), b.RK(14)],
+        [_TW(8), _TT(8), b.RK(18)],
+    ],
+    "wedo": [
+        [_TT(6), b.RK(16), _TR(6)],
+        [_TW(7), _TT(7), b.RK(17)],
+        [_TT(5), _TW(5), b.RK(15)],
+        [_TW(10), _TT(10), b.RK(20)],
+    ],
+    "youdo": [
+        [_TW(5), _TT(5), _TR(5)],
+        [_TW(9), _TT(9), b.RK(19)],
+        [_TT(9), _TT(4), b.RK(19)],
+        [_TT(8), _TW(8), b.RK(18)],
+    ],
+    "exit": [
+        [_TW(6), _TT(6), b.RK(16)],
+    ],
+})
+_N = b.NT(10, 20, marker=10)
+set_support_tools(L, {
+    "warm": [(b.TF(9), b.CM(9, "counter", "array")), (b.BAL(["leaf"], ["cube", "cube", "cube"]), b.BAL(["leaf"], ["cube", "cube", "cube"])),
+             (b.PAT("ABB", repeats=1, blanks=1, items="objects"), b.PAT("ABB", repeats=1, blanks=1, items="shapes")),
+             (b.UM(("blue", 5, "blue"), ("red", 9, "red")), b.ML(5, 9, mode="lengths"))],
+    "prereq": [(_TW(2), _N), (b.NT(10, 20, marker=17), b.NC(10, 20))],
+    "ido": [(_TW(4), _N), (_TW(8), _N)],
+    "wedo": [(_TT(6), _N), (_TW(7), _N), ([_TW(5), _TT(5)], b.NC(15, 15)), (_TW(10), _N)],
+    "youdo": [(_TW(5), _N), (_TW(9), _N), ([_TT(9), _TT(4)], [_TT(9), _TT(4)]), (_TT(8), _N)],
+    "exit": [(_TW(6), _N)],
+})

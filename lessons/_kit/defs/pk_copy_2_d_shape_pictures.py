@@ -285,3 +285,52 @@ L["warm4_guides"] = [
           support=_S(["Hold a teddy in one hand and a feather in the other.", "Which hand goes up? The feather: lighter."], ["Point to the high pan of the balance.", "Circle what is in it: the feather."],
                      "“The lighter one goes up.”", [{"k": "scale", "mode": "balance", "left": ["teddy"], "right": ["leaf"]}])),
 ]
+
+
+# ---------- best tools (handoff/team/BESTTOOLS.md, Tim 27 Nov): each problem's 2-3 best tools, ranked, pre-loaded with its
+# values (rank 1 = the lesson's own model, then the bridge, then another view), and the support card's concrete / visual tools
+from lessons import set_best, set_support_tools  # noqa: E402
+from defs import _bpka as b  # noqa: E402
+_S = lambda *s: b.S2(*s)
+set_best(L, {
+    "warm": [
+        [b.CM(6, "star", "array"), b.OB("star", 6), b.TF(6)],
+        [b.SM("pond", "duck", 4, 1, "join"), b.FV(4, 1), b.PW(5, [4, 1])],
+        [b.NT(18, 22, hide=[20]), b.NC(18, 22, hide=[20]), b.RK(20)],
+        [b.BAL(["teddy"], ["leaf"]), b.BAL(["leaf"], ["cube"])],
+    ],
+    "prereq": [
+        [_S("square", "triangle", "circle"), b.HUNT(["clock", "door", "pizza slice"], ["circle"], mode="2d", ask="circle"), b.PB(["square", "triangle"])],
+        [b.SP([{"name": "triangle", "x": 0, "y": 0}, {"name": "square", "x": 0, "y": 1}, {"name": "circle", "x": 0, "y": 2}], mode="describe"), _S("triangle", "square", "circle"), b.PS("table", [["triangle", "above", "square"]], ask="above")],
+    ],
+    "ido": [
+        [b.SP("dog", mode="describe"), _S("rectangle", "circle", "triangle"), b.PB(["square", "triangle"])],
+        [b.SP("dog", mode="copy"), b.PB(["square", "triangle", "trapezoid"]), _S("rectangle", "circle", "triangle")],
+    ],
+    "wedo": [
+        [b.SP("flower", mode="describe"), _S("circle", "triangle", "rectangle"), b.CM(6, "counter", "ring")],
+        [b.SP("flower", mode="outline"), b.PB(["hexagon", "triangle", "triangle", "triangle", "triangle", "triangle", "triangle"]), _S("circle", "triangle")],
+        [b.SP("boat", mode="copy"), b.PB(["trapezoid", "triangle"]), _S("triangle", "trapezoid", "rectangle")],
+        [b.SP("rocket", mode="spot", diff={"shape": "triangle", "kind": "turned"}), _S("triangle", {"name": "triangle", "rotate": 180}, "rectangle"), b.PB(["triangle"])],
+    ],
+    "youdo": [
+        [b.SP("house", mode="spot", diff={"shape": "circle", "kind": "swapped"}), _S("square", "triangle", "circle")],
+        [b.SP("boat", mode="outline", colors=True), _S("trapezoid", "triangle", "rectangle")],
+        [b.SP("rocket", mode="spot", diff={"shape": "triangle", "kind": "turned"}), _S("triangle", "rectangle", "circle")],
+        [b.SP("dog", mode="missing", diff={"shape": "circle", "kind": "missing"}), _S("circle", "rectangle", "triangle")],
+    ],
+    "exit": [
+        [b.SP("house", mode="missing", diff={"shape": "triangle", "kind": "missing"}), _S("square", "triangle", "circle"), b.PB(["square", "triangle"])],
+    ],
+})
+set_support_tools(L, {
+    "warm": [(b.CM(6, "star", "array"), b.TF(6)), (b.SM("pond", "duck", 4, 1, "join"), b.FV(4, 1)), (b.NC(18, 22, hide=[20]), b.NT(18, 22, hide=[20])),
+             (b.BAL(["teddy"], ["leaf"]), b.BAL(["teddy"], ["leaf"]))],
+    "prereq": [(b.PB(["square", "triangle"]), _S("square", "triangle", "circle")), (b.SP([{"name": "triangle", "x": 0, "y": 0}, {"name": "square", "x": 0, "y": 1}, {"name": "circle", "x": 0, "y": 2}], mode="describe"), _S("triangle", "square", "circle"))],
+    "ido": [(b.SP("dog", mode="outline"), _S("rectangle", "circle", "triangle")), (b.SP("dog", mode="outline"), b.SP("dog", mode="spot"))],
+    "wedo": [(b.SP("flower", mode="outline"), _S("circle", "triangle", "rectangle")), (b.SP("flower", mode="outline"), b.SP("flower", mode="spot")),
+             (b.SP("boat", mode="copy"), _S("triangle", "trapezoid", "rectangle")), (b.SP("rocket", mode="spot", diff={"shape": "triangle", "kind": "turned"}), _S("triangle", {"name": "triangle", "rotate": 180}, "rectangle"))],
+    "youdo": [(b.SP("house", mode="copy"), _S("square", "triangle", "circle")), (b.SP("boat", mode="outline", colors=True), _S("trapezoid", "rectangle", "triangle")),
+              (b.SP("rocket", mode="copy"), _S("triangle", "rectangle", "circle")), (b.SP("dog", mode="missing"), _S("circle", "rectangle", "triangle"))],
+    "exit": [(b.PB(["square", "triangle"]), _S("square", "triangle", "circle"))],
+})

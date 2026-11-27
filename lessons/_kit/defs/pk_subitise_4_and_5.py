@@ -271,3 +271,30 @@ L["warm4_guides"] = [
         support=_S(["Lay out real apples and bananas in the pattern.", "Say it. Add the next fruit."], ["Point and say each fruit.", "Circle the next one: banana."],
                    "“After apple comes banana.”", [{"k": "patternmaker", "pattern": "AB", "items": "objects", "repeats": 2, "blanks": 2}])),
 ]
+
+
+# ---- best tools (Tim, 27 Nov; handoff/team/BESTTOOLS.md): 2-3 ranked tools per problem, then the support card's
+# concrete and visual tools. Subitise 4 and 5: flashdots (planned: a quick look, then hide; "I saw 2 and 2"), dot cards
+# (built: the same amount in different patterns, two colors) and fingers to show it.
+from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
+import defs._bestpkb as bt  # noqa: E402
+o = lambda s, i, j=0, **k: bt.own(L, s, i, j, **k)
+FD, DC, FG = bt.FD, bt.DC, bt.FG
+_sb(L, {
+    "warm": [[o("warm", 0), bt.NC(1, 5, hide=[4]), FG(4)], [o("warm", 1, show=["vertices"]), bt.VE(["round"], ["circle", "triangle", "circle"])],
+             [o("warm", 2), bt.TV([[1, 1, "table"], [1, 0, "ball"]], cols=3, rows=2, view="side", words=True)], [o("warm", 3), bt.AP("AB", 2, 2), bt.PM("AB", "colors", 2, 2)]],
+    "prereq": [[FD(3, "dice"), DC(3), FG(3)], [bt.CM(4, "car", "line"), bt.TF5(4), bt.CT(4)]],
+    "ido": [[FD(4, "dice", parts=[2, 2]), DC(4, "dice", parts=[2, 2]), FG(4)], [FD(5, "random"), DC(5, "line"), FG(5)]],
+    "wedo": [[FD(4, "random"), DC(4, "scatter"), FG(4)], [FD(5, "domino", parts=[3, 2]), DC(5, "dice", parts=[3, 2]), FG(5)],
+             [bt.NC(1, 5), DC(4, "scatter"), DC(5, "scatter")], [FD(4, "random"), bt.NC(1, 5), DC(4)]],
+    "youdo": [[DC(4), FD(4, "random"), FG(4)], [DC(5, "dice"), FG(5), DC(3, "line")], [DC(5, "scatter"), DC(5, "dice", parts=[2, 3]), FD(5, "random")], [DC(5, "scatter"), FG(5), bt.TF5(5)]],
+    "exit": [[FD(4, "random"), FD(5, "random"), FG(5)]],
+})
+_sst(L, {
+    "warm": [(FG(4), o("warm", 0)), (bt.PB(["triangle", "hexagon"]), o("warm", 1)), (o("warm", 2), o("warm", 2)), (bt.PM("AB", "objects", 2, 2), o("warm", 3))],
+    "prereq": [(FG(3), DC(3)), (bt.CM(4, "car", "line"), bt.TF5(4))],
+    "ido": [(FG(4), DC(4, "dice", parts=[2, 2])), (FG(5), DC(5, "line"))],
+    "wedo": [(FG(4), DC(4, "scatter")), (FG(5), DC(5, "dice", parts=[3, 2])), (bt.NC(1, 5), DC(5)), (bt.NC(1, 5), DC(4))],
+    "youdo": [(bt.CT(4), DC(4)), (FG(5), DC(5)), (bt.CT(5), DC(5, "dice", parts=[2, 3])), (bt.CT(5), DC(5, "scatter"))],
+    "exit": [(FG(5), DC(5, "scatter"))],
+})

@@ -273,3 +273,33 @@ L["warm4_guides"] = [
         support=_S(["Put a teddy on a table, then under it.", "Say: “on”, then “under”."], ["Point to each cat.", "Circle the one below the table."],
                    "“Under: below the table.”", [{"k": "position", "obj": "teddy"}])),
 ]
+
+
+# ---- best tools (Tim, 27 Nov; handoff/team/BESTTOOLS.md): 2-3 ranked tools per problem, then the support card's
+# concrete and visual tools. Find 6, 7 and 8: countmat (planned: touch each one once), the ten frame (5 and some more),
+# the rekenrek (5 red beads, then count on), fingers and number cards.
+from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
+import defs._bestpkb as bt  # noqa: E402
+o = lambda s, i, j=0, **k: bt.own(L, s, i, j, **k)
+CM, TF, RK, FG, NC = bt.CM, bt.TF, bt.RK, bt.FG, bt.NC
+_sb(L, {
+    "warm": [[o("warm", 0), bt.DC(4), CM(4, "counter", "line")],
+             [bt.FD(5, "dice", parts=[3, 2]), o("warm", 1), FG(5)],
+             [bt.SQ(["sun", "moon"], mode="sort", groups=["day", "night"]), o("warm", 2)],
+             [o("warm", 3), bt.TV([[1, 1, "table"], [1, 1, "cat"]], cols=3, rows=3, view="side", words=True)]],
+    "prereq": [[CM(5, "duck", "line"), bt.TF5(5), FG(5)], [NC(1, 5), bt.NT(1, 5, marker=5), FG(5)]],
+    "ido": [[TF(8), RK(8), FG(8)], [bt.ML(6, 6, "chick", "dot"), bt.DI(6), TF(6)]],
+    "wedo": [[FG(7), TF(7), RK(7)], [CM(8, "pencil", "line"), TF(8), bt.CT(8)],
+             [TF(7), bt.DI(6), NC(6, 8)], [CM(6, "button", "scatter", done_side=True), TF(6), bt.CT(10)]],
+    "youdo": [[CM(6, "strawberry", "scatter"), TF(6), NC(6, 8)], [TF(8), TF(7), RK(8)],
+              [bt.CT(7), TF(7), CM(7, "counter", "line")], [NC(6, 8), bt.DI(6), FG(7)]],
+    "exit": [[bt.DC(6, "scatter"), NC(6, 8), CM(8, "cube", "scatter", done_side=True)]],
+})
+_sst(L, {
+    "warm": [(bt.CT(4), bt.DC(4)), (o("warm", 1), FG(5)), (o("warm", 2), bt.SQ(["sun", "moon"], mode="sort", groups=["day", "night"])), (o("warm", 3), o("warm", 3))],
+    "prereq": [(CM(5, "duck", "line"), bt.TF5(5)), (FG(5), NC(1, 5))],
+    "ido": [(TF(8), FG(8)), (bt.ML(6, 6, "chick", "dot"), TF(6))],
+    "wedo": [(FG(7), TF(7)), (bt.CT(8), TF(8)), (bt.CT(8), NC(6, 8)), (bt.CT(10), TF(6))],
+    "youdo": [(TF(6), NC(6, 8)), (TF(8), TF(7)), (bt.CT(7), TF(7)), (bt.CT(8), NC(6, 8))],
+    "exit": [(bt.CT(6), bt.DC(6, "scatter"))],
+})

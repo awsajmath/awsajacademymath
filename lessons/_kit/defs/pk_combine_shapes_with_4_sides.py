@@ -287,3 +287,54 @@ L["warm4_guides"] = [
           support=_S(["Put a feather and a brick on a balance.", "The brick side goes down."], ["Point to the low side.", "Circle what is on it."],
                      "“The heavier side goes down.”", [{"k": "scale", "mode": "balance", "left": ["leaf"], "right": ["cube", "cube", "cube"]}])),
 ]
+
+
+# ---------- best tools (handoff/team/BESTTOOLS.md, Tim 27 Nov): each problem's 2-3 best tools, ranked, pre-loaded with its
+# values (rank 1 = the lesson's own model, then the bridge, then another view), and the support card's concrete / visual tools
+from lessons import set_best, set_support_tools  # noqa: E402
+from defs import _bpka as b  # noqa: E402
+_SQ2 = lambda *s: b.S2(*s, show=["sides"])
+_GSQ = [[[0, 0], [2, 0], [2, 2], [0, 2]]]
+set_best(L, {
+    "warm": [
+        [b.DI(5), b.DC(5, "dice"), b.FD(5, "dice")],
+        [b.CM(4, "duck", "line"), b.CN(4, color="yellow"), b.NC(3, 5)],
+        [b.POS("ball"), b.PS("table", [["ball", "under", "table"]], ask="under")],
+        [b.BAL(["leaf"], ["cube", "cube", "cube"]), b.BAL(["leaf"], ["cube"])],
+    ],
+    "prereq": [
+        [b.S2("rectangle", "square", "circle", show=["sides"], hide=True), b.GB([[[0, 0], [2, 0], [2, 2], [0, 2]]], show=["sides"]), b.PB(["square"])],
+        [b.S2("triangle", "square", "rectangle", show=["sides"], hide=True), b.GB([[[0, 0], [4, 0], [4, 2], [0, 2]]], show=["sides"]), b.HUNT(["door", "book", "window"], ["rectangle"], mode="2d")],
+    ],
+    "ido": [
+        [b.PF("square", folds=["half"]), _SQ2("rectangle", "rectangle", "square"), b.GB([[[0, 0], [1, 0], [1, 2], [0, 2]], [[1, 0], [2, 0], [2, 2], [1, 2]]], show=["sides"])],
+        [b.PF("square", folds=["half"]), _SQ2("square", "rectangle"), b.PART("square", 2)],
+    ],
+    "wedo": [
+        [b.PB(["square", "square"], outline="rectangle"), _SQ2("square", "square", "rectangle"), b.GB([[[0, 0], [2, 0], [2, 2], [0, 2]], [[2, 0], [4, 0], [4, 2], [2, 2]]], show=["sides"])],
+        [b.PF("strip", folds=["half"]), _SQ2("rectangle", "square"), b.PART("rectangle", 2)],
+        [b.PF("square", folds=["half", "half"]), b.PART("square", 4), {"k": "grid", "cols": 2, "rows": 2}],
+        [b.PB(["square", "square"], outline="square", big=True), {"k": "grid", "cols": 2, "rows": 2}, _SQ2("square", "square", "rectangle")],
+    ],
+    "youdo": [
+        [_SQ2("rectangle", "rectangle", "square"), b.PF("square", folds=["half"]), b.GB([[[0, 0], [1, 0], [1, 2], [0, 2]], [[1, 0], [2, 0], [2, 2], [1, 2]]], show=["sides"])],
+        [b.PF("square", folds=["half"]), _SQ2("square", "rectangle"), b.PART("square", 2)],
+        [b.PB(["square", "square"], outline="rectangle"), _SQ2("square", "square", "rectangle")],
+        [b.PF("square", folds=["half", "half"]), b.PART("square", 4), {"k": "grid", "cols": 2, "rows": 2}],
+    ],
+    "exit": [
+        [b.PF("square", folds=["half"]), _SQ2("square", "rectangle"), b.PART("square", 2)],
+    ],
+})
+set_support_tools(L, {
+    "warm": [(b.CN(5, color="red"), b.DC(5, "dice")), (b.CM(4, "duck", "line"), b.NC(3, 5)),
+             (b.PS("table", [["ball", "on", "table"], ["ball", "under", "table"]], ask="under"), b.POS("ball")),
+             (b.BAL(["leaf"], ["cube", "cube", "cube"]), b.BAL(["leaf"], ["cube", "cube", "cube"]))],
+    "prereq": [(b.PB(["square"]), b.S2("rectangle", "square", "circle", show=["sides"])), (b.PB(["square"]), b.S2("triangle", "square", "rectangle", show=["sides"]))],
+    "ido": [(b.PF("square", folds=["half"]), _SQ2("rectangle", "rectangle", "square")), (b.PF("square", folds=["half"]), _SQ2("square", "rectangle"))],
+    "wedo": [(b.PB(["square", "square"], outline="rectangle"), _SQ2("square", "square", "rectangle")), (b.PF("strip", folds=["half"]), _SQ2("rectangle", "square")),
+             (b.PF("square", folds=["half", "half"]), {"k": "grid", "cols": 2, "rows": 2}), (b.PB(["square", "square"], outline="square", big=True), {"k": "grid", "cols": 2, "rows": 2})],
+    "youdo": [(b.PF("square", folds=["half"]), _SQ2("rectangle", "rectangle", "square")), (b.PF("square", folds=["half"]), _SQ2("square", "rectangle")),
+              (b.PB(["square", "square"], outline="rectangle"), _SQ2("square", "square", "rectangle")), (b.PF("square", folds=["half", "half"]), {"k": "grid", "cols": 2, "rows": 2})],
+    "exit": [(b.PF("square", folds=["half"]), _SQ2("square", "rectangle"))],
+})

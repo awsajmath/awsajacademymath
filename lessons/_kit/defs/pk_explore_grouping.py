@@ -255,3 +255,42 @@ L["warm4_guides"] = [
           support=_S(["Put red counters on one side of each domino and blue on the other.", "Make a tower for each side.", "The towers are the same only for 2 and 2."], ["Write the number on each side: 3 and 1, 2 and 2, 4 and 1.", "Circle the one with the same numbers."],
                      "“The same on both sides: a double.”", [{"k": "dotcards", "n": 4, "layout": "domino", "parts": [2, 2]}, {"k": "dotcards", "n": 4, "layout": "domino", "parts": [3, 1]}])),
 ]
+
+
+# ---------- best tools (handoff/team/BESTTOOLS.md, Tim 27 Nov): each problem's 2-3 best tools, ranked, pre-loaded with its
+# values (rank 1 = the lesson's own model, then the bridge, then another view), and the support card's concrete / visual tools
+from lessons import set_best, set_support_tools  # noqa: E402
+from defs import _bpka as b  # noqa: E402
+def _eg(g, e, t, item):
+    return dict({"k": "equalgroups", "groups": g, "each": e, "total": t, "item": item}, **({"remainder": t - g * e} if t - g * e else {"remainder": 0}))
+
+
+_GR = lambda n, size, item: b.SH(n, kind=item, mode="groups", size=size)
+_GB = lambda g, e, t, item: [_GR(t, e, item), _eg(g, e, t, item), b.CN(t, rows=e, color="red")]
+_GS = lambda g, e, t, item: (_GR(t, e, item), _eg(g, e, t, item))
+set_best(L, {
+    "warm": [
+        [b.DI(4), b.DC(4, "dice"), b.FD(4, "dice")],
+        [b.SP("house", mode="spot", diff={"shape": "square", "kind": "missing"}), b.PB(["square", "triangle"])],
+        [b.NT(20, 24, marker=20, hide=[22]), b.NC(20, 24, hide=[22]), b.RK(22)],
+        [b.DC(4, "domino", parts=[2, 2]), b.ML(2, 2), b.CT(2, 2)],
+    ],
+    "prereq": [
+        [b.ML(3, 3, "cookie", "cookie"), _eg(2, 3, 6, "cookies"), b.SH(6, 2, "cookie")],
+        [b.CM(8, "sheep", "scatter"), b.CN(8, rows=4, color="red"), b.TF(8)],
+    ],
+    "ido": [_GB(4, 2, 8, "sheep"), [b.SH(8, 4, "sheep"), _eg(4, 2, 8, "sheep"), b.SORT(["3, 1, 2, 2", "2, 2, 2, 2"], ["equal", "not equal"], answers=["not equal", "equal"])]],
+    "wedo": [_GB(2, 4, 8, "cows"), _GB(3, 3, 10, "chicks"), _GB(2, 3, 6, "cakes"), [_GR(6, 2, "ball"), _GR(6, 3, "ball"), _eg(3, 2, 6, "balls")]],
+    "youdo": [_GB(3, 2, 6, "ducks"), _GB(3, 2, 6, "balls"), [b.SORT(["2, 2, 2", "3, 1, 2"], ["equal", "not equal"], answers=["equal", "not equal"]), _eg(3, 2, 6, "sheep"), b.SH(6, 3, "sheep")],
+              _GB(2, 3, 7, "apples")],
+    "exit": [_GB(3, 2, 6, "sheep")],
+})
+set_support_tools(L, {
+    "warm": [(b.CN(4, rows=2, color="red"), b.DC(4, "dice")), (b.PB(["square", "triangle"]), b.SP("house", mode="spot")), (b.NC(20, 24, hide=[22]), b.NT(20, 24, marker=20, hide=[22])),
+             (b.CT(2, 2), b.DC(4, "domino", parts=[2, 2]))],
+    "prereq": [(b.SH(6, 2, "cookie"), b.ML(3, 3, "cookie", "cookie")), (b.CM(8, "sheep", "scatter"), b.CN(8, rows=4, color="red"))],
+    "ido": [_GS(4, 2, 8, "sheep"), (b.SH(8, 4, "sheep"), _eg(4, 2, 8, "sheep"))],
+    "wedo": [_GS(2, 4, 8, "cows"), _GS(3, 3, 10, "chicks"), _GS(2, 3, 6, "cakes"), ([_GR(6, 2, "ball"), _GR(6, 3, "ball")], [_eg(3, 2, 6, "balls"), _eg(2, 3, 6, "balls")])],
+    "youdo": [_GS(3, 2, 6, "ducks"), _GS(3, 2, 6, "balls"), (b.SH(6, 3, "sheep"), _eg(3, 2, 6, "sheep")), _GS(2, 3, 7, "apples")],
+    "exit": [_GS(3, 2, 6, "sheep")],
+})

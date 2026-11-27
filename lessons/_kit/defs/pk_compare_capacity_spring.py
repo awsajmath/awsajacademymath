@@ -296,3 +296,55 @@ L["warm4_guides"] = [
           support=_S(["Lay out red, yellow, red cubes.", "Say the colors. Put the next cube: yellow."], ["Draw the pattern.", "Ring apple, banana: it repeats."],
                      "“Apple, banana, apple, banana. It repeats.”", [{"k": "patternmaker", "pattern": "AB", "repeats": 2, "blanks": 1, "items": "colors"}])),
 ]
+
+
+# ---------- best tools (handoff/team/BESTTOOLS.md, Tim 27 Nov): each problem's 2-3 best tools, ranked, pre-loaded with its
+# values (rank 1 = the lesson's own model, then the bridge, then another view), and the support card's concrete / visual tools
+from lessons import set_best, set_support_tools  # noqa: E402
+from defs import _bpka as b  # noqa: E402
+_SC = lambda names, holds: b.POUR(names, mode="scoops", holds=holds, scoop="cup", ask="more")
+_U = lambda *it: b.UM(*it, mode="height", unit="cubes", units=True)
+_G3 = (("small glass", 2, "red"), ("tall glass", 2, "blue"), ("big glass", 3, "green"))
+set_best(L, {
+    "warm": [
+        [b.FG(4, hide=True), b.DC(4, "dice"), b.FD(4, "fingers")],
+        [b.BAL(["leaf"], ["teddy"]), b.BAL(["leaf"], ["cube"])],
+        [b.FV(3), b.NT(1, 5, marker=3, hide=[4]), b.FG(3)],
+        [b.PAT("AB", repeats=1, blanks=2, items="objects"), b.PAT("AB", repeats=2, blanks=1, items="colors")],
+    ],
+    "prereq": [
+        [b.CM(4, "counter", "line"), b.CN(4, color="yellow"), b.NC(3, 5)],
+        [b.CM(3, "cup", "line"), b.OB("cup", 3), b.CN(3, color="yellow")],
+    ],
+    "ido": [
+        [_SC(["small glass", "tall glass", "big glass"], [2, 2, 3]), _U(*_G3), b.CT(2, 3)],
+        [_SC(["small glass"], [2]), b.CN(2, color="yellow"), _U(("small glass", 2, "red"))],
+    ],
+    "wedo": [
+        [_SC(["small glass", "tall glass"], [2, 2]), _U(("small glass", 2, "red"), ("tall glass", 2, "blue")), b.CT(2, 2)],
+        [_SC(["small glass", "big glass"], [2, 3]), _U(("small glass", 2, "red"), ("big glass", 3, "blue")), b.CT(2, 3)],
+        [_U(*_G3), _SC(["small glass", "tall glass", "big glass"], [2, 2, 3]), b.ML(2, 3, mode="towers")],
+        [_U(("mug", 1, "red"), ("bottle", 2, "blue"), ("bucket", 4, "green")), _SC(["mug", "bottle", "bucket"], [1, 2, 4])],
+    ],
+    "youdo": [
+        [b.POUR(["cup", "bucket"], [1, 0], ask="more"), b.JUG(0.2, 1)],
+        [b.CM(3, "cup", "line"), b.CN(3, color="yellow"), b.NC(1, 5)],
+        [_U(("mug", 1, "red"), ("bowl", 4, "blue"), ("tall glass", 2, "green")), _SC(["mug", "bowl", "tall glass"], [1, 4, 2])],
+        [_SC(["tall", "wide"], [2, 3]), _U(("tall glass", 2, "red"), ("wide tub", 3, "blue")), b.JUG(1, 0.7)],
+    ],
+    "exit": [
+        [_U(("glass", 2, "red"), ("jug", 4, "blue"), ("bottle", 3, "green")), _SC(["glass", "jug", "bottle"], [2, 4, 3]), b.CT(2, 4)],
+    ],
+})
+set_support_tools(L, {
+    "warm": [(b.FG(4), b.DC(4, "dice")), (b.BAL(["leaf"], ["teddy"]), b.BAL(["leaf"], ["teddy"])), (b.FV(3), b.NT(1, 5, marker=3, hide=[4])),
+             (b.PAT("AB", repeats=2, blanks=1, items="colors"), b.PAT("AB", repeats=1, blanks=2, items="objects"))],
+    "prereq": [(b.CN(4, color="yellow"), b.DC(4, "line")), (b.CM(3, "cup", "line"), b.OB("cup", 3))],
+    "ido": [(_SC(["small glass", "tall glass", "big glass"], [2, 2, 3]), _U(*_G3)), (_SC(["small glass"], [2]), _U(("small glass", 2, "red")))],
+    "wedo": [(_SC(["tall glass"], [2]), _U(("small glass", 2, "red"), ("tall glass", 2, "blue"))), (_SC(["big glass"], [3]), _U(("small glass", 2, "red"), ("big glass", 3, "blue"))),
+             (b.CN(7, rows=3, color="yellow"), _U(*_G3)), (_SC(["mug", "bottle", "bucket"], [1, 2, 4]), _U(("mug", 1, "red"), ("bottle", 2, "blue"), ("bucket", 4, "green")))],
+    "youdo": [(b.POUR(["mug", "bucket"], [1, 0], ask="more"), b.JUG(0.2, 1)), (b.CN(3, color="yellow"), b.DC(3, "line")),
+              (b.CN(7, rows=4, color="yellow"), _U(("mug", 1, "red"), ("bowl", 4, "blue"), ("tall glass", 2, "green"))),
+              (b.POUR(["tall", "wide"], [1, 0], ask="more"), _U(("tall glass", 2, "red"), ("wide tub", 3, "blue")))],
+    "exit": [(b.CN(9, rows=4, color="yellow"), _U(("glass", 2, "red"), ("jug", 4, "blue"), ("bottle", 3, "green")))],
+})

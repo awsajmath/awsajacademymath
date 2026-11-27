@@ -309,3 +309,41 @@ L["warm4_guides"] = [
           support=_S(["Make the pattern with red and blue cubes: red, blue, red, blue.", "Say it. Add the next cube: red."], ["Point to each picture and say it.", "Say the next one: apple."],
                      "“Apple, ball, apple, ball ... apple comes next.”", [{"k": "patternmaker", "pattern": "AB", "repeats": 2, "blanks": 1, "items": "colors"}])),
 ]
+
+
+# ---------- best tools (handoff/team/BESTTOOLS.md, Tim 27 Nov): each problem's 2-3 best tools, ranked, pre-loaded with its
+# values (rank 1 = the lesson's own model, then the bridge, then another view), and the support card's concrete / visual tools
+from lessons import set_best, set_support_tools  # noqa: E402
+from defs import _bpka as b  # noqa: E402
+def _eg(n):
+    e, r = divmod(n, 2)
+    return dict({"k": "equalgroups", "groups": 2, "each": e, "total": n, "item": "counters"}, **({"remainder": r} if r else {}))
+
+
+_SB = lambda n: [b.SH(n, 2, "counter"), _eg(n), b.CN(n, rows=2, color="red")]
+_SS = lambda n: (b.SH(n, 2, "counter"), _eg(n))
+set_best(L, {
+    "warm": [
+        [b.DI(6), b.DC(6, "dice"), b.CM(6, "dot", "array")],
+        [b.JUG(0.3, 1), b.POUR(["glass", "glass"], [0.3, 1], ask="full")],
+        [b.POS("ball"), b.PS("table", [["ball", "on", "table"]], ask="on")],
+        b.PATB("AB", 2, 1, items="objects", colors=("red", "blue")),
+    ],
+    "prereq": [
+        [b.ML(3, 3, "counter", "counter"), _eg(6), b.SH(6, 2, "counter")],
+        [b.CM(6, "counter", "line"), b.CN(6, rows=3, color="red"), b.NC(5, 6)],
+    ],
+    "ido": [_SB(6), _SB(5)],
+    "wedo": [_SB(8), _SB(3), [b.SH(7, 2, "counter"), _eg(7), b.SORT([4, 7], ["even", "odd"], sort="even")]],
+    "youdo": [_SB(4), [b.ML(3, 3, "counter", "counter"), _eg(6), b.SH(6, 2, "counter")], [_eg(5), b.SH(5, 2, "counter"), b.ML(2, 3)], _SB(9)],
+    "exit": [_SB(8)],
+})
+set_support_tools(L, {
+    "warm": [(b.CN(6, rows=3, color="red"), b.DC(6)), (b.POUR(["cup", "cup"], [1, 0.3], ask="full"), b.JUG(1, 0.3)), (b.PS("table", [["ball", "on", "table"], ["ball", "under", "table"]], ask="on"), b.POS("ball")),
+             b.PATS("AB", 2, 1, colors=("red", "blue"))],
+    "prereq": [(b.SH(6, 2, "counter"), b.ML(3, 3, "counter", "counter")), (b.CM(6, "counter", "line"), b.CN(6, rows=3, color="red"))],
+    "ido": [(b.SH(6, 2, "counter"), b.CN(6, rows=3, color="red")), (b.SH(5, 2, "counter"), b.CN(5, rows=2, color="red"))],
+    "wedo": [(b.SH(8, 2, "counter"), b.CN(8, rows=4, color="red")), (b.SH(3, 2, "counter"), b.CN(3, rows=2, color="red")), ([b.SH(4, 2, "counter"), b.SH(7, 2, "counter")], [_eg(4), _eg(7)])],
+    "youdo": [_SS(4), (b.SH(6, 2, "counter"), b.ML(3, 3, "counter", "counter")), _SS(5), _SS(9)],
+    "exit": [_SS(8)],
+})

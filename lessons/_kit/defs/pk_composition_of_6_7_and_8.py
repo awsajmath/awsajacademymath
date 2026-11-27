@@ -264,3 +264,35 @@ L["warm4_guides"] = [
           support=_S(["Put a ball on a box. Say “on”.", "Put the ball in the box. Say “in”."], ["Point to the top of the box in each picture.", "Circle the ball on top."],
                      "“On is on top. In is inside.”", [{"k": "position", "obj": "ball"}])),
 ]
+
+
+# ---------- best tools (handoff/team/BESTTOOLS.md, Tim 27 Nov): each problem's 2-3 best tools, ranked, pre-loaded with its
+# values (rank 1 = the lesson's own model, then the bridge, then another view), and the support card's concrete / visual tools
+from lessons import set_best, set_support_tools  # noqa: E402
+from defs import _bpka as b  # noqa: E402
+_K = "ladybug spot"
+set_best(L, {
+    "warm": [
+        [b.CM(6, "star", "array"), b.OB("star", 6), b.TF(6)],
+        [b.TF(6, 1), b.NT(1, 10, marker=6, hide=[7]), b.FG(7)],
+        [b.JUG(0.2, 0.5, 1), b.POUR(["cup", "bowl", "bucket"], mode="scoops", holds=[1, 3, 8], ask="more")],
+        [b.POS("ball"), b.PS("table", [["ball", "on", "box"]], ask="on")],
+    ],
+    "prereq": [
+        [b.CM(8, "counter", "line"), b.TF(8), b.CN(8, rows=4, color="red")],
+        [b.FD(5, "dice", parts=[3, 2]), b.DI(3, 2), b.DC(5, "dice", parts=[3, 2], flash=2)],
+    ],
+    "ido": [b.PWB(6, 3, _K), b.PWB(6, 4, _K)],
+    "wedo": [b.PWB(8, 4, _K), b.PWB(8, 5, _K), b.PWB(7, 5, _K), b.PWB(7, 4, _K)],
+    "youdo": [b.PWB(6, 4, _K), b.PWB(6, 3, _K, q=True), b.PWB(7, 5, _K, q=True), [b.MAT(8, [4, 4], kind=_K), b.PW(8, [4, 4]), b.PW(8, [5, 3])]],
+    "exit": [b.PWB(6, 4, _K, q=True)],
+})
+set_support_tools(L, {
+    "warm": [(b.CM(6, "star", "array"), b.TF(6)), (b.TF(6, 1), b.NT(1, 10, marker=6, hide=[7])), (b.POUR(["egg cup", "bucket"], [1, 0], ask="more"), b.JUG(0.2, 0.5, 1)),
+             (b.PS("table", [["ball", "on", "box"], ["ball", "in", "box"]], ask="on"), b.POS("ball"))],
+    "prereq": [(b.CM(8, "counter", "line"), b.TF(8)), (b.DI(3, 2), b.DC(5, "dice", parts=[3, 2], flash=2))],
+    "ido": [b.PWS(6, 3, _K), b.PWS(6, 4, _K)],
+    "wedo": [b.PWS(8, 4, _K), b.PWS(8, 5, _K), b.PWS(7, 5, _K), b.PWS(7, 4, _K)],
+    "youdo": [b.PWS(6, 4, _K), b.PWS(6, 3, _K), b.PWS(7, 5, _K), (b.MAT(8, [4, 4], kind=_K), [b.DC(8, "frame", parts=[4, 4]), b.DC(8, "frame", parts=[5, 3])])],
+    "exit": [b.PWS(6, 4, _K)],
+})

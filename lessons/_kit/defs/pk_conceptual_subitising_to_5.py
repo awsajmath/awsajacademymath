@@ -282,3 +282,37 @@ L["warm4_guides"] = [
           support=_S(["Hold a ball in one hand and a brick in the other.", "Which hand goes down? The brick: heavier."], ["Point to the low pan of the balance.", "Circle what is in it: the brick."],
                      "“The heavier one goes down.”", [{"k": "scale", "mode": "balance", "left": ["ball"], "right": ["cube", "cube", "cube"]}])),
 ]
+
+
+# ---------- best tools (handoff/team/BESTTOOLS.md, Tim 27 Nov): each problem's 2-3 best tools, ranked, pre-loaded with its
+# values (rank 1 = the lesson's own model, then the bridge, then another view), and the support card's concrete / visual tools
+from lessons import set_best, set_support_tools  # noqa: E402
+from defs import _bpka as b  # noqa: E402
+_SB = lambda w, a, lay="dice", s=2: [b.FD(w, lay, s, parts=[a, w - a]), b.DC(w, lay, parts=[a, w - a], flash=s), b.PW(w, [a, w - a])]
+_SS = lambda w, a, lay="dice", s=2: (b.DC(w, lay, parts=[a, w - a], flash=s), b.PW(w, [a, w - a]))
+set_best(L, {
+    "warm": [
+        [b.NT(1, 5, marker=4, hide=[5]), b.CT(2, 3, 4, 5), b.FG(4)],
+        [b.FV(0), b.NT(0, 5, marker=0), b.FG(0)],
+        [b.S2("triangle", "circle", "square", show=["sides"], hide=True), b.GB([[[0, 0], [2, 0], [2, 2], [0, 2]]], show=["sides"]), b.PB(["square"])],
+        [b.BAL(["ball"], ["cube", "cube", "cube"]), b.BAL(["ball"], ["cube"])],
+    ],
+    "prereq": [
+        [b.FD(3, "dice", 2), b.DC(3, "dice", flash=2), b.DC(2, "dice")],
+        [b.MAT(5, [4, 1], kind="apple", start="parts"), b.PW(5, [4, 1]), b.FV(4, 1)],
+    ],
+    "ido": [_SB(5, 2, "line"), _SB(4, 1)],
+    "wedo": [[b.CN(5), b.FD(5, "random", 2, parts=[3, 2]), b.PW(5, [3, 2])], [b.DC(5, "dice", parts=[2, 3], flash=2), b.DC(5, "scatter", parts=[2, 3]), b.FD(5, "random", 2, parts=[2, 3])],
+             [b.FD(5, "dice", 2, parts=[4, 1]), b.DC(5, "dice", flash=2), b.PW(5, [4, 1])]],
+    "youdo": [_SB(3, 2, "line"), _SB(4, 2), [b.DC(4, "line", parts=[1, 3]), b.PW(4, [1, 3]), b.FV(1, 3)], [b.DC(4, "dice", parts=[2, 2]), b.PW(4, [2, 2]), b.FV(2, 2)]],
+    "exit": [_SB(5, 1)],
+})
+set_support_tools(L, {
+    "warm": [(b.CT(2, 3, 4, 5), b.NT(1, 5, marker=4, hide=[5])), (b.FV(2), b.FV(0)), (b.PB(["square", "triangle"]), b.S2("triangle", "circle", "square", show=["sides"])),
+             (b.BAL(["ball"], ["cube", "cube", "cube"]), b.BAL(["ball"], ["cube", "cube", "cube"]))],
+    "prereq": [(b.DC(3, "dice", flash=2), b.DC(2, "dice")), (b.MAT(5, [4, 1], kind="apple", start="parts"), b.PW(5, [4, 1]))],
+    "ido": [_SS(5, 2, "line"), _SS(4, 1)],
+    "wedo": [(b.CN(5), b.DC(5, "line", parts=[3, 2])), (b.DC(5, "dice", parts=[2, 3], flash=2), b.DC(5, "scatter", parts=[2, 3])), (b.DC(5, "dice", flash=2), b.PW(5, [4, 1]))],
+    "youdo": [_SS(3, 2, "line"), _SS(4, 2), (b.DC(4, "line", parts=[1, 3]), b.PW(4, [1, 3])), (b.DC(4, "dice", parts=[2, 2]), b.PW(4, [2, 2]))],
+    "exit": [_SS(5, 1)],
+})

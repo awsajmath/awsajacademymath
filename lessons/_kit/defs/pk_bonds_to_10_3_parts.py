@@ -320,3 +320,53 @@ L["warm4_guides"] = [
           support=_S(["Lay out toy car, ball, car, ball.", "Say it. Put the next one: car."], ["Point to each picture and say it.", "Draw what comes next."],
                      "“Car, ball repeats. Next is car.”", [{"k": "patternmaker", "pattern": "AB", "repeats": 2, "blanks": 1, "items": "objects"}])),
 ]
+
+
+# ---------- best tools (handoff/team/BESTTOOLS.md, Tim 27 Nov): each problem's 2-3 best tools, ranked, pre-loaded with its
+# values (rank 1 = the lesson's own model, then the bridge, then another view), and the support card's concrete / visual tools
+from lessons import set_best, set_support_tools  # noqa: E402
+from defs import _bpka as b  # noqa: E402
+_P3 = lambda *p, **k: b.PW(10, list(p), **k)
+_M3 = lambda *p, **k: b.MAT(10, list(p), kind=k.pop("kind", "duck"), **k)
+_TF = lambda a, c: b.TF(a, c)
+set_best(L, {
+    "warm": [
+        [b.DI(4), b.DC(4, "dice"), b.FD(4, "dice")],
+        [b.POS("teddy"), b.PS("table", [["cat", "under", "table"]], ask="under")],
+        [b.BAL(["leaf"], ["teddy"]), b.BAL(["teddy"], ["cube", "cube", "cube"])],
+        [b.PAT("AB", repeats=2, blanks=1, items="objects"), b.PAT("AB", repeats=2, blanks=1, items="colors")],
+    ],
+    "prereq": [
+        [b.TF(6), b.PW(10, [6, "?"], answer=4), b.FG(6)],
+        [b.CN(10, rows=5, color="yellow"), b.TF(5, 5), b.CM(10, "duck", "array")],
+    ],
+    "ido": [
+        [_M3(4, 5, 1), _P3(4, 5, 1), _TF(4, 6)],
+        [_M3(2, 5, 3), _P3(2, 5, 3), _TF(2, 8)],
+    ],
+    "wedo": [
+        [_M3(3, 3, 4), _P3(3, 3, 4), _TF(3, 7)],
+        [_M3(0, 8, 2), _P3(0, 8, 2), _TF(8, 2)],
+        [_TF(5, 3), _P3(5, 3, "?", answer=2), b.NT(1, 10, marker=8)],
+        [_P3(4, 3, "?", answer=3), b.NT(1, 10, marker=7, hide=[10]), _TF(4, 3)],
+    ],
+    "youdo": [
+        [_P3(2, 3, 5), _M3(2, 3, 5), _TF(2, 8)],
+        [b.TF(10), _P3(6, 2, 2), b.CT(6, 2)],
+        [_TF(1, 5), _P3(1, 5, "?", answer=4), b.NT(1, 10, marker=6)],
+        [_M3(3, 5, 2, start="parts"), _P3("?", "?", "?"), b.CN(10, color="yellow")],
+    ],
+    "exit": [
+        [_P3(6, 3, 1), _M3(6, 3, 1), _TF(6, 4)],
+    ],
+})
+set_support_tools(L, {
+    "warm": [(b.CN(4, color="red"), b.DC(4, "dice")), (b.PS("table", [["cat", "on", "table"], ["cat", "under", "table"]], ask="under"), b.POS("teddy")),
+             (b.BAL(["leaf"], ["teddy"]), b.BAL(["leaf"], ["teddy"])), (b.PAT("AB", repeats=2, blanks=1, items="objects"), b.PAT("AB", repeats=2, blanks=1, items="objects"))],
+    "prereq": [(b.TF(6), b.PW(10, [6, "?"], answer=4)), (b.CN(10, rows=5, color="yellow"), b.TF(5, 5))],
+    "ido": [(_M3(4, 5, 1, kind="counter"), _TF(4, 6)), (_M3(2, 5, 3, kind="counter"), _TF(2, 8))],
+    "wedo": [(_M3(3, 3, 4, kind="counter"), _TF(3, 7)), (_M3(0, 8, 2, kind="counter"), _TF(8, 2)), (_TF(5, 3), b.TF(8)),
+             (b.CN(7, color="red"), b.NT(1, 10, marker=7))],
+    "youdo": [(_M3(2, 3, 5, kind="counter"), _TF(2, 8)), (b.TF(10), _P3(6, 2, 2)), (_TF(1, 5), b.NT(1, 10, marker=6)), (_M3(3, 5, 2, start="parts"), _P3("?", "?", "?"))],
+    "exit": [(_M3(6, 3, 1, kind="counter"), _TF(6, 4))],
+})

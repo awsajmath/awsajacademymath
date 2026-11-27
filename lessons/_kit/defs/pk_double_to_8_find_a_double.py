@@ -278,3 +278,47 @@ L["warm4_guides"] = [
           support=_S(["Hold a square, a triangle and a circle block.", "Touch each corner and count."], ["Draw a triangle.", "Dot its 3 corners."],
                      "“3 corners: a triangle.”", [{"k": "shapes2d", "shapes": ["square", "triangle", "circle"], "show": ["vertices"]}])),
 ]
+
+
+# ---------- best tools (handoff/team/BESTTOOLS.md, Tim 27 Nov): each problem's 2-3 best tools, ranked, pre-loaded with its
+# values (rank 1 = the lesson's own model, then the bridge, then another view), and the support card's concrete / visual tools
+from lessons import set_best, set_support_tools  # noqa: E402
+from defs import _bpka as b  # noqa: E402
+_D = lambda a, c, k="dot": [b.DC(a + c, "domino", parts=[a, c]), b.ML(a, c, k, k), b.DI(a, c)]
+_DS = lambda a, c, k="counter": (b.ML(a, c, k, k), b.DC(a + c, "domino", parts=[a, c]))
+set_best(L, {
+    "warm": [
+        [b.FG(3), b.DC(3, "line"), b.FD(3, "fingers")],
+        [b.TF(7, 1), b.NT(1, 10, marker=7, hide=[8]), b.FG(8)],
+        [b.JUG(1, 0.4), b.POUR(["jug", "jug"], [1, 0.4], ask="full")],
+        [b.S2("square", "triangle", "circle", show=["vertices"], hide=True), b.PB(["triangle"]), b.GB([[[0, 0], [4, 0], [2, 3]]], show=["sides"])],
+    ],
+    "prereq": [
+        [b.CM(6, "dot", "array"), b.DI(6), b.CN(6, rows=3, color="red")],
+        [b.DI(3, 3), b.ML(3, 3, "dot", "dot"), b.DC(6, "domino", parts=[3, 3])],
+    ],
+    "ido": [
+        [b.FG(4), b.ML(2, 2, "finger", "finger"), b.PW(4, [2, 2])],
+        [b.ML(1, 3, "banana", "banana"), b.PW(2, [1, 1]), b.CN(3, color="yellow")],
+    ],
+    "wedo": [_D(4, 4), [b.ML(3, 2, "cube", "cube"), b.DC(5, "domino", parts=[3, 2]), b.CT(3, 2)], _D(3, 3)],
+    "youdo": [
+        [b.DC(4, "domino", parts=[2, 2]), b.DC(4, "domino", parts=[1, 3]), b.ML(2, 2)],
+        [b.ML(2, 2, "strawberry", "strawberry"), b.DC(4, "domino", parts=[2, 2]), b.PW(4, [2, 2])],
+        [b.DI(4, 4), b.DI(4, 3), b.ML(4, 4)],
+        [b.SH(6, 2, "apple", pairs=True), b.PW(6, [3, 3]), b.DI(3, 3, doubles=True)],
+    ],
+    "exit": [
+        [b.DC(6, "domino", parts=[3, 3]), b.DC(6, "domino", parts=[2, 4]), b.ML(4, 4, "finger", "finger")],
+    ],
+})
+set_support_tools(L, {
+    "warm": [(b.FG(3), b.DC(3, "line")), (b.TF(7, 1), b.NT(1, 10, marker=7, hide=[8])), (b.POUR(["jug", "jug"], [1, 0.4], ask="full"), b.JUG(1, 0.4)),
+             (b.PB(["triangle", "square"]), b.S2("square", "triangle", "circle", show=["vertices"]))],
+    "prereq": [(b.CN(6, rows=3, color="red"), b.DI(6)), _DS(3, 3)],
+    "ido": [(b.FG(4), b.PW(4, [2, 2])), (b.ML(1, 3, "banana", "banana"), b.PW(2, [1, 1]))],
+    "wedo": [(b.ML(4, 4, "counter", "counter"), b.TF(4, 4)), _DS(3, 2, "cube"), _DS(3, 3)],
+    "youdo": [(b.ML(2, 2, "counter", "counter"), [b.DC(4, "domino", parts=[2, 2]), b.DC(4, "domino", parts=[1, 3])]), _DS(2, 2, "strawberry"),
+              (b.ML(4, 4, "counter", "counter"), [b.DI(4, 4), b.DI(4, 3)]), (b.SH(6, 2, "apple", pairs=True), b.PW(6, [3, 3]))],
+    "exit": [(b.ML(3, 3, "counter", "counter"), [b.DC(6, "domino", parts=[3, 3]), b.PW(8, [4, 4])])],
+})

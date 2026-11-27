@@ -272,3 +272,32 @@ L["warm4_guides"] = [
           support=_S(["Hold a real ball.", "Hold it next to a car, a ball and a cat toy.", "Pick the one that is the same."], ["Point to the ball on top.", "Circle the same one below."],
                      "“Same? No. Same? Yes! The ball matches the ball.”", [{"k": "objects", "items": [{"kind": "ball", "n": 2, "color": "blue"}, {"kind": "car", "n": 1, "color": "red"}, {"kind": "teddy", "n": 1}]}])),
 ]
+
+
+# ---- best tools (Tim, 27 Nov; handoff/team/BESTTOOLS.md): 2-3 ranked tools per problem, then the support card's
+# concrete and visual tools. Match pictures and objects: picture counters of this problem (built), and matchline
+# (planned: draw a line from each object to its picture card or shadow, kind_b = the card or shadow).
+from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
+import defs._bestpkb as bt  # noqa: E402
+o = lambda s, i, j=0, **k: bt.own(L, s, i, j, **k)
+c = lambda s, i, j=0, **k: bt.card(L, s, i, j, **k)
+MC = lambda kind, n=1, b="card": bt.ML(n, n, kind, kind + " " + b)
+_sb(L, {
+    "warm": [[o("warm", 0), bt.VE(["yellow"], ["red duck", "blue duck", "yellow duck"])], [bt.FG(2), bt.DC(2), bt.CM(2, "counter", "line")],
+             [o("warm", 2), bt.OBS(("teddy", 1), ("teddy", 1, None, "small"))], [o("warm", 3), bt.ML(1, 1, "ball")]],
+    "prereq": [[c("prereq", 0), bt.ML(1, 1, "spoon")], [c("prereq", 1), MC("pear")]],
+    "ido": [[MC("pear"), o("ido", 0)], [MC("sheep"), o("ido", 1)]],
+    "wedo": [[MC("button"), o("wedo", 0)], [MC("teddy", b="shadow"), o("wedo", 1)], [o("wedo", 2, 1), bt.ML(1, 1, "leaf card"), o("wedo", 2, 0)],
+             [MC("pencil", b="box"), o("wedo", 3)]],
+    "youdo": [[MC("mug"), o("youdo", 0)], [bt.ML(3, 3, "toy", "shadow"), o("youdo", 1)], [bt.ML(3, 3, "object", "card"), o("youdo", 2)],
+              [o("youdo", 3), bt.ML(1, 1, "ball card")]],
+    "exit": [[MC("ball"), o("exit", 0)]],
+})
+_sst(L, {
+    "warm": [(o("warm", 0), o("warm", 0)), (bt.FG(2), bt.DC(2)), (o("warm", 2), o("warm", 2)), (o("warm", 3), bt.ML(1, 1, "ball"))],
+    "prereq": [(c("prereq", 0), bt.ML(1, 1, "spoon")), (c("prereq", 1), c("prereq", 1))],
+    "ido": [(o("ido", 0), MC("pear")), (o("ido", 1), MC("sheep"))],
+    "wedo": [(o("wedo", 0), MC("button")), (o("wedo", 1), MC("teddy", b="shadow")), (o("wedo", 2, 1), bt.ML(1, 1, "leaf card")), (o("wedo", 3), MC("pencil", b="box"))],
+    "youdo": [(o("youdo", 0), MC("mug")), (o("youdo", 1), bt.ML(3, 3, "toy", "shadow")), (o("youdo", 2), bt.ML(3, 3, "object", "card")), (o("youdo", 3), bt.ML(1, 1, "ball card"))],
+    "exit": [(o("exit", 0), MC("ball"))],
+})

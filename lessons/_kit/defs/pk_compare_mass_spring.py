@@ -284,3 +284,56 @@ L["warm4_guides"] = [
           support=_S(["Hold a circle, a triangle and a square tile.", "Touch each corner and count."], ["Draw a triangle.", "Dot its 3 corners."],
                      "“3 corners, 3 sides: a triangle.”", [{"k": "shapes2d", "shapes": ["circle", "triangle", "square"], "show": ["vertices"]}])),
 ]
+
+
+# ---------- best tools (handoff/team/BESTTOOLS.md, Tim 27 Nov): each problem's 2-3 best tools, ranked, pre-loaded with its
+# values (rank 1 = the lesson's own model, then the bridge, then another view), and the support card's concrete / visual tools
+from lessons import set_best, set_support_tools  # noqa: E402
+from defs import _bpka as b  # noqa: E402
+_B = lambda l, r, lab: dict(b.BAL(l, r), label=lab)
+_BC = lambda thing, n: dict(b.BAL([thing], ["cube"] * n), label=f"Balance: how many cubes balance the {thing}?")
+_S = lambda l, r, lab: (_B(l, r, lab), _B(l, r, lab))
+_C4, _C5 = ["cube"] * 4, ["cube"] * 5
+set_best(L, {
+    "warm": [
+        [b.CM(4, "fish", "line"), b.OB("fish", 4, "orange"), b.FG(4)],
+        [b.FV(0), b.NT(0, 5, marker=0), b.FG(0)],
+        [b.SEQ("day and night", 2, ask="night"), {"k": "clock", "time": "8:00", "digital": False}],
+        [b.S2("circle", "triangle", "square", show=["vertices"], hide=True), b.PB(["triangle"])],
+    ],
+    "prereq": [
+        [_B(["leaf"], _C4, "Balance: feather and brick"), b.SORT(["feather", "brick"], ["heavy", "light"], answers=["light", "heavy"])],
+        [{"k": "objects", "items": [{"kind": "ball", "n": 1, "color": "red", "size": "small"}, {"kind": "ball", "n": 1, "color": "red"}]}, b.UM(("small ball", 3, "red"), ("big ball", 6, "red"), mode="height")],
+    ],
+    "ido": [
+        [_B(["apple"], ["cube"], "Balance: apple and strawberry"), _BC("apple", 3)],
+        [_B(_C4, ["leaf"], "Balance: brick and feather"), _BC("leaf", 1)],
+    ],
+    "wedo": [
+        [_B(["cube"], ["teddy"], "Balance: button and teddy"), _BC("teddy", 4)],
+        [_B(_C5, ["leaf"], "Balance: 5 cubes and pencil"), b.CT(5)],
+        [_B(["leaf"], ["cube", "cube"], "Balance: big feather and small shell"), b.UM(("big feather", 7, "blue"), ("small shell", 2, "red"), mode="height")],
+        [_B(["apple", "apple"], ["apple"], "Balance: 2 apples and 1 apple"), b.CMP(2, 1), b.EB("2", "1", show="cubes")],
+    ],
+    "youdo": [
+        [_B(["apple", "apple", "apple"], ["leaf"], "Balance: bucket and feather"), _BC("leaf", 1)],
+        [_B(["teddy"], _C5, "Balance: teddy and brick"), _BC("teddy", 3)],
+        [_B(["cube", "cube"], ["leaf"], "Balance: shell and feather"), _BC("leaf", 1)],
+        [_B([], ["leaf"], "Balance: something heavier than a feather"), b.SORT(["book", "bag", "brick", "leaf"], ["heavier than the feather", "not heavier"], answers=["heavier than the feather", "heavier than the feather", "heavier than the feather", "not heavier"])],
+    ],
+    "exit": [
+        [_B(_C4, ["ball"], "Balance: brick and ball"), _BC("ball", 2)],
+    ],
+})
+set_support_tools(L, {
+    "warm": [(b.CN(4, color="red"), b.FG(4)), (b.FV(0), b.NT(0, 5, marker=0)), (b.SEQ("day and night", 2, ask="night"), {"k": "clock", "time": "8:00", "digital": False}),
+             (b.PB(["triangle", "square"]), b.S2("circle", "triangle", "square", show=["vertices"]))],
+    "prereq": [_S(["leaf"], _C4, "Balance: feather and brick"),
+               ({"k": "objects", "items": [{"kind": "ball", "n": 1, "color": "red", "size": "small"}, {"kind": "ball", "n": 1, "color": "red"}]}, b.UM(("small ball", 3, "red"), ("big ball", 6, "red"), mode="height"))],
+    "ido": [_S(["apple"], ["cube"], "Balance: apple and strawberry"), _S(_C4, ["leaf"], "Balance: brick and feather")],
+    "wedo": [_S(["cube"], ["teddy"], "Balance: button and teddy"), _S(_C5, ["leaf"], "Balance: 5 cubes and pencil"), _S(["leaf"], ["cube", "cube"], "Balance: big feather and small shell"),
+             (_B(["apple", "apple"], ["apple"], "Balance: 2 apples and 1 apple"), b.CMP(2, 1))],
+    "youdo": [_S(["apple", "apple", "apple"], ["leaf"], "Balance: bucket and feather"), _S(["teddy"], _C5, "Balance: teddy and brick"),
+              _S(["cube", "cube"], ["leaf"], "Balance: shell and feather"), _S(_C4, ["leaf"], "Balance: book and feather")],
+    "exit": [_S(_C4, ["ball"], "Balance: brick and ball")],
+})

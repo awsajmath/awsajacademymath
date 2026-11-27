@@ -277,3 +277,63 @@ L["warm4_guides"] = [
           support=_S(["Put 3 apples and 1 toy car on a tray.", "Sort: apples in a hoop. The car is left out."], ["Draw a ring round the apples.", "The one outside is the odd one out."],
                      "“3 apples and a car. The car does not belong.”", [OBJ(("apple", "red", "b"), ("apple", "red", "b"), ("car", "blue", "b"), ("apple", "red", "b"))])),
 ]
+
+
+# ---------- best tools (handoff/team/BESTTOOLS.md, Tim 27 Nov): each problem's 2-3 best tools, ranked, pre-loaded with its
+# values (rank 1 = the lesson's own model, then the bridge, then another view), and the support card's concrete / visual tools
+from lessons import set_best, set_support_tools  # noqa: E402
+from defs import _bpka as b  # noqa: E402
+_O = lambda lab, *it: dict(b.OBI(*[(i[0], 1, i[1]) for i in it]), label=lab, items=[dict({"kind": i[0], "n": 1, "color": i[1]}, **({"size": "small"} if len(i) > 2 else {})) for i in it])
+_BS = lambda big, small: b.SORT([f"big {big}", f"small {small}"], ["big", "small"], answers=["big", "small"])
+_UH = lambda *it: b.UM(*it, mode="height", unit="cubes", units=True)
+set_best(L, {
+    "warm": [
+        [b.FG(2, hide=True), b.DC(2, "dice"), b.FD(2, "fingers")],
+        [_O("Picture counters", ("star", "yellow"), ("fish", "orange"), ("star", "yellow")), b.SORT(["star", "balloon", "fish"], ["the same as star", "not the same"], answers=["the same as star", "not the same", "not the same"])],
+        [b.ML(4, 1, "star", "star"), b.CMP(4, 1), b.CT(4, 1)],
+        [_O("Picture counters", ("apple", "red"), ("apple", "red"), ("car", "blue"), ("apple", "red")), b.SORT(["apple", "apple", "car", "apple"], ["apples", "odd one out"], answers=["apples", "apples", "odd one out", "apples"])],
+    ],
+    "prereq": [
+        [_O("Picture counters: the same?", ("ball", "red"), ("ball", "red")), b.ML(1, 1, "ball", "ball")],
+        [_O("Picture counters: small ball, big ball", ("ball", "red", "s"), ("ball", "red")), _UH(("small ball", 3, "red"), ("big ball", 6, "red"))],
+    ],
+    "ido": [
+        [_O("Picture counters: small bear, big bear", ("teddy", "brown", "s"), ("teddy", "brown")), _UH(("small bear", 3, "brown"), ("big bear", 7, "brown")), _BS("bear", "bear")],
+        [_O("Picture counters: bears and plates", ("teddy", "brown", "s"), ("teddy", "brown"), ("cup", "blue"), ("cup", "blue", "s")),
+         b.SORT(["big plate", "small plate"], ["big bear", "small bear"], answers=["big bear", "small bear"])],
+    ],
+    "wedo": [
+        [_O("Picture counters: bears and cups", ("teddy", "brown", "s"), ("teddy", "brown"), ("cup", "red"), ("cup", "red", "s")),
+         b.SORT(["big cup", "small cup"], ["big bear", "small bear"], answers=["big bear", "small bear"])],
+        [_O("Picture counters: small spoon, big spoon", ("spoon", "purple", "s"), ("spoon", "purple")), b.UM(("small spoon", 3, "purple"), ("big spoon", 6, "purple"))],
+        [_UH(("red tower", 6, "red"), ("blue tower", 3, "blue")), b.CT(6, 3), b.ML(6, 3, mode="towers")],
+        [b.UM(("red ribbon", 10, "red"), ("blue ribbon", 5, "blue")), b.ML(10, 5, mode="lengths"), b.CT(10, 5)],
+    ],
+    "youdo": [
+        [_O("Picture counters: small ball, big ball", ("ball", "red", "s"), ("ball", "red")), _UH(("small ball", 3, "red"), ("big ball", 6, "red"))],
+        [_O("Picture counters: big and small (the camels)", ("teddy", "brown"), ("teddy", "brown", "s")), _UH(("big camel", 7, "brown"), ("small camel", 3, "brown"))],
+        [_O("Picture counters: bears and cups", ("teddy", "brown"), ("teddy", "brown", "s"), ("cup", "red", "s"), ("cup", "red")),
+         b.SORT(["big cup", "small cup"], ["big bear", "small bear"], answers=["big bear", "small bear"])],
+        [_UH(("green tower", 2, "green"), ("yellow tower", 6, "yellow"), ("red tower", 3, "red")), b.CT(2, 6, 3)],
+    ],
+    "exit": [
+        [_O("Picture counters: big apple, small apple", ("apple", "red"), ("apple", "red", "s")), _UH(("big apple", 6, "red"), ("small apple", 3, "red")), _BS("apple", "apple")],
+    ],
+})
+set_support_tools(L, {
+    "warm": [(b.FG(2), b.DC(2, "dice")), (_O("Picture counters", ("star", "yellow"), ("fish", "orange"), ("star", "yellow")), b.ML(1, 1, "star", "star")),
+             (b.ML(4, 1, "counter", "counter"), b.ML(4, 1, "star", "star")),
+             (_O("Picture counters", ("apple", "red"), ("apple", "red"), ("car", "blue"), ("apple", "red")), b.SORT(["apple", "apple", "car", "apple"], ["apples", "odd one out"], answers=["apples", "apples", "odd one out", "apples"]))],
+    "prereq": [(_O("Picture counters: the same?", ("ball", "red"), ("ball", "red")), b.ML(1, 1, "ball", "ball")),
+               (_O("Picture counters: small ball, big ball", ("ball", "red", "s"), ("ball", "red")), _UH(("small ball", 3, "red"), ("big ball", 6, "red")))],
+    "ido": [(_O("Picture counters: small bear, big bear", ("teddy", "brown", "s"), ("teddy", "brown")), _UH(("small bear", 3, "brown"), ("big bear", 7, "brown"))),
+            (_O("Picture counters: bears and plates", ("teddy", "brown", "s"), ("teddy", "brown"), ("cup", "blue"), ("cup", "blue", "s")), b.SORT(["big plate", "small plate"], ["big bear", "small bear"], answers=["big bear", "small bear"]))],
+    "wedo": [(_O("Picture counters: bears and cups", ("teddy", "brown", "s"), ("teddy", "brown"), ("cup", "red"), ("cup", "red", "s")), b.SORT(["big cup", "small cup"], ["big bear", "small bear"], answers=["big bear", "small bear"])),
+             (_O("Picture counters: small spoon, big spoon", ("spoon", "purple", "s"), ("spoon", "purple")), b.UM(("small spoon", 3, "purple"), ("big spoon", 6, "purple"))),
+             (b.CT(6, 3), _UH(("red tower", 6, "red"), ("blue tower", 3, "blue"))), (b.UM(("red ribbon", 10, "red"), ("blue ribbon", 5, "blue")), b.ML(10, 5, mode="lengths"))],
+    "youdo": [(_O("Picture counters: small ball, big ball", ("ball", "red", "s"), ("ball", "red")), _UH(("small ball", 3, "red"), ("big ball", 6, "red"))),
+              (_O("Picture counters: big and small (the camels)", ("teddy", "brown"), ("teddy", "brown", "s")), _UH(("big camel", 7, "brown"), ("small camel", 3, "brown"))),
+              (_O("Picture counters: bears and cups", ("teddy", "brown"), ("teddy", "brown", "s"), ("cup", "red", "s"), ("cup", "red")), b.SORT(["big cup", "small cup"], ["big bear", "small bear"], answers=["big bear", "small bear"])),
+              (b.CT(2, 6, 3), _UH(("green tower", 2, "green"), ("yellow tower", 6, "yellow"), ("red tower", 3, "red")))],
+    "exit": [(_O("Picture counters: big apple, small apple", ("apple", "red"), ("apple", "red", "s")), _UH(("big apple", 6, "red"), ("small apple", 3, "red")))],
+})

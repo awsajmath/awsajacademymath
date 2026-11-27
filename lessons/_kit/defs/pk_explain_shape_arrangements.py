@@ -296,3 +296,51 @@ L["warm4_guides"] = [
           support=_S(["Build towers of 3, 6 and 4 cubes on the table.", "Put a hand flat on top of each one.", "The highest hand is on the red tower."], ["Draw a line along the top of each tower.", "Circle the tower with the highest line."],
                      "“The red tower goes up highest, so it is taller.”", [{"k": "unitmeasure", "mode": "height", "items": [{"name": "blue", "len": 3, "color": "blue"}, {"name": "red", "len": 6, "color": "red"}, {"name": "green", "len": 4, "color": "green"}], "unit": "cubes", "units": True}])),
 ]
+
+
+# ---------- best tools (handoff/team/BESTTOOLS.md, Tim 27 Nov): each problem's 2-3 best tools, ranked, pre-loaded with its
+# values (rank 1 = the lesson's own model, then the bridge, then another view), and the support card's concrete / visual tools
+from lessons import set_best, set_support_tools  # noqa: E402
+from defs import _bpka as b  # noqa: E402
+def _st(sec, i):
+    return [t for t in b.note_tools(L, sec, i) if t["k"] == "shapes2d"][0]
+
+
+_DS = lambda shapes, ask: b.SP([{"name": s, "x": x, "y": y} for s, x, y in shapes], mode="describe", ask=ask)
+_ROW = [("triangle", 0, 0), ("square", 1, 0), ("circle", 2, 0), ("rectangle", 0, 1), ("circle", 1, 1), ("square", 2, 1)]
+_COL = [("triangle", 0, 0), ("square", 0, 1), ("circle", 0, 2)]
+set_best(L, {
+    "warm": [
+        [b.FG(4), b.DC(4, "line"), b.FD(4, "fingers")],
+        [b.SM("bus", "car", 5, 2, "leave"), b.OB("car", 5), b.NT(0, 5, marker=5, hide=[3])],
+        [b.DC(6, "domino", parts=[3, 3]), b.DI(3, 3, doubles=True), b.ML(3, 3, "dot", "dot")],
+        [b.UM(("blue", 3, "blue"), ("red", 6, "red"), ("green", 4, "green"), mode="height", unit="cubes"), b.CT(3, 6, 4)],
+    ],
+    "prereq": [
+        [b.S2("circle", "rectangle", "triangle", show=["sides"], hide=True), b.GB([[[0, 0], [4, 0], [4, 2], [0, 2]]], show=["sides"]), b.PB(["square"])],
+        [b.POS("ball"), b.PS("table", [["ball", "on", "box"], ["ball", "in front of", "box"]], ask="on")],
+    ],
+    "ido": [[_DS(_ROW, "the blue square"), _st("ido", 0), b.PS("table", [["square", "next to", "triangle"]], ask="next to")],
+            [_DS(_ROW[:3], "between"), _st("ido", 1), b.PS("table", [["square", "between", "triangle", "circle"]], ask="between")]],
+    "wedo": [[_DS([("square", 0, 0), ("circle", 0, 1)], "below"), _st("wedo", 0), b.PS("table", [["circle", "below", "square"]], ask="below")],
+             [_DS([("circle", 0, 0), ("square", 0, 1), ("circle", 1, 1)], "orange square"), _st("wedo", 1)],
+             [_DS([("square", 0, 0), ("triangle", 1, 0), ("circle", 0, 1), ("rectangle", 1, 1)], "a square"), _st("wedo", 2), b.PB(["square", "triangle"])],
+             [_DS([("circle", 0, 0), ("square", 0, 1)], "above"), _st("wedo", 3), b.PS("table", [["circle", "above", "square"]], ask="above")]],
+    "youdo": [[_DS([("circle", 0, 0), ("square", 1, 0), ("triangle", 2, 0)], "next to the circle"), _st("youdo", 0)],
+              [_DS(_COL, "above the square"), _st("youdo", 1)],
+              [_DS([("triangle", 0, 0), ("circle", 1, 0), ("square", 2, 0), ("circle", 3, 0)], "between the circles"), _st("youdo", 2)],
+              [_DS([("square", 0, 1)], "draw a triangle above"), _st("youdo", 3), b.PB(["square", "triangle"])]],
+    "exit": [[_DS([("triangle", 0, 0), ("square", 0, 1), ("rectangle", 1, 1), ("circle", 2, 1)], "the square"), _st("exit", 0), b.PS("table", [["square", "below", "triangle"], ["square", "next to", "rectangle"]], ask="where")]],
+})
+_SS = lambda sec, i, shapes: (b.SP([{"name": s, "x": x, "y": y} for s, x, y in shapes], mode="copy"), _st(sec, i))
+set_support_tools(L, {
+    "warm": [(b.FG(4), b.CN(4, color="red")), (b.SM("bus", "car", 5, 2, "leave"), b.NT(0, 5, marker=5)), (b.ML(3, 3, "counter", "counter"), b.DC(6, "domino", parts=[3, 3])),
+             (b.CT(3, 6, 4), b.UM(("blue", 3, "blue"), ("red", 6, "red"), ("green", 4, "green"), mode="height", unit="cubes"))],
+    "prereq": [(b.PB(["square"]), b.S2("circle", "rectangle", "triangle", show=["sides"])), (b.PS("table", [["ball", "on", "box"], ["ball", "in front of", "box"]], ask="on", hide=False), b.POS("ball"))],
+    "ido": [_SS("ido", 0, _ROW), _SS("ido", 1, _ROW[:3])],
+    "wedo": [_SS("wedo", 0, [("square", 0, 0), ("circle", 0, 1)]), _SS("wedo", 1, [("circle", 0, 0), ("square", 0, 1), ("circle", 1, 1)]),
+             _SS("wedo", 2, [("square", 0, 0), ("triangle", 1, 0), ("circle", 0, 1), ("rectangle", 1, 1)]), _SS("wedo", 3, [("circle", 0, 0), ("square", 0, 1)])],
+    "youdo": [_SS("youdo", 0, [("circle", 0, 0), ("square", 1, 0), ("triangle", 2, 0)]), _SS("youdo", 1, _COL),
+              _SS("youdo", 2, [("triangle", 0, 0), ("circle", 1, 0), ("square", 2, 0), ("circle", 3, 0)]), _SS("youdo", 3, [("triangle", 0, 0), ("square", 0, 1)])],
+    "exit": [_SS("exit", 0, [("triangle", 0, 0), ("square", 0, 1), ("rectangle", 1, 1), ("circle", 2, 1)])],
+})

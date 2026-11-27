@@ -282,3 +282,38 @@ L["warm4_guides"] = [
           support=_S(["Lay 2 real ribbons side by side.", "Line up the ends.", "The one that stops first is shorter."], ["Draw a line where each ribbon ends.", "Circle the shorter one: yellow."],
                      "“Line up the ends. The yellow ribbon is shorter.”", [{"k": "unitmeasure", "mode": "length", "items": [{"name": "purple ribbon", "len": 9, "color": "purple"}, {"name": "yellow ribbon", "len": 5, "color": "yellow"}]}])),
 ]
+
+
+# ---------- best tools (handoff/team/BESTTOOLS.md, Tim 27 Nov): each problem's 2-3 best tools, ranked, pre-loaded with its
+# values (rank 1 = the lesson's own model, then the bridge, then another view), and the support card's concrete / visual tools
+from lessons import set_best, set_support_tools  # noqa: E402
+from defs import _bpka as b  # noqa: E402
+_SB = lambda w, a, s=3: [b.FD(w, "random", s, parts=[a, w - a]), b.DC(w, "frame", parts=[a, w - a], flash=s), b.TF(a, w - a)]
+_SS = lambda w, a, s=3: (b.DC(w, "frame", parts=[a, w - a], flash=s), b.PW(w, [a, w - a]))
+set_best(L, {
+    "warm": [
+        [b.NT(1, 10, marker=9, hide=[10]), b.TF(9), b.FG(9)],
+        [b.S2("circle", "square", "triangle", show=["sides"], hide=True), b.GB([[[0, 0], [4, 0], [2, 3]]], show=["sides"]), b.PB(["triangle"])],
+        [b.SEQ("day and night", 2, ask="night"), {"k": "clock", "time": "8:00", "digital": False}],
+        [b.UM(("purple ribbon", 9, "purple"), ("yellow ribbon", 5, "yellow")), b.ML(9, 5, mode="lengths"), b.CT(9, 5)],
+    ],
+    "prereq": [
+        [b.FD(4, "dice", 2), b.DC(4, "dice", flash=2), b.DI(4)],
+        [b.DC(5, "line", parts=[3, 2]), b.PW(5, [3, 2]), b.CN(5)],
+    ],
+    "ido": [_SB(6, 4), _SB(8, 4)],
+    "wedo": [_SB(9, 6), _SB(7, 5), _SB(10, 9), [b.TF(5, 3), b.FD(8, "tenframe", 3, parts=[5, 3]), b.DC(8, "frame", parts=[5, 3], flash=3)]],
+    "youdo": [_SB(6, 3), [b.TF(5, 2), b.FD(7, "tenframe", 3, parts=[5, 2]), b.PW(7, [5, 2])],
+              [b.DC(8, "frame", parts=[4, 4]), b.DC(8, "frame", parts=[5, 3]), b.PW(7, [6, 1])],
+              [b.TF(5, 5), b.PW(10, [5, 5]), b.MAT(10, [6, 4])]],
+    "exit": [[b.FD(8, "random", 3, parts=[6, 2]), b.DC(8, "frame", parts=[6, 2], flash=3), b.TF(6, 4)]],
+})
+set_support_tools(L, {
+    "warm": [(b.TF(9), b.NT(1, 10, marker=9, hide=[10])), (b.PB(["square", "triangle"]), b.S2("circle", "square", "triangle", show=["sides"])),
+             (b.SEQ("day and night", 2, ask="night"), {"k": "clock", "time": "8:00", "digital": False}), (b.UM(("purple ribbon", 9, "purple"), ("yellow ribbon", 5, "yellow")), b.ML(9, 5, mode="lengths"))],
+    "prereq": [(b.DC(4, "dice", flash=2), b.DI(4)), (b.CN(5), b.PW(5, [3, 2]))],
+    "ido": [_SS(6, 4), _SS(8, 4)],
+    "wedo": [_SS(9, 6), _SS(7, 5), _SS(10, 9), (b.TF(5, 3), b.PW(8, [5, 3]))],
+    "youdo": [_SS(6, 3), (b.TF(5, 2), b.PW(7, [5, 2])), ([b.DC(8, "frame", parts=[4, 4]), b.DC(8, "frame", parts=[5, 3])], [b.PW(8, [4, 4]), b.PW(8, [5, 3])]), (b.TF(5, 5), b.DC(10, "frame", parts=[6, 4]))],
+    "exit": [(b.DC(8, "frame", parts=[6, 2], flash=3), [b.PW(8, [6, 2]), b.TF(9, 1)])],
+})

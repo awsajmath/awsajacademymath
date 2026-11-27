@@ -331,3 +331,36 @@ L["warm4_guides"] = [
           support=_S(["Lay star, ball, star, ball cards.", "Say each one. Put the next card."], ["Point to each picture and say it.", "Clap on star, tap on ball."],
                      "“Star, ball repeats. Next is star.”", [{"k": "patternmaker", "pattern": "AB", "items": "objects", "repeats": 2, "blanks": 1}])),
 ]
+
+
+# ---- best tools (Tim, 27 Nov; handoff/team/BESTTOOLS.md): 2-3 ranked tools per problem, then the support card's
+# concrete and visual tools. Maps and models: topview (planned: the model seen from the side, tilted to the view from
+# above = the map; copy mode to build the model from the map), gridmap (built: this map) and position for the words.
+from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
+import defs._bestpkb as bt  # noqa: E402
+o = lambda s, i, j=0, **k: bt.own(L, s, i, j, **k)
+FARM = [[1, 3, "tree"], [3, 3, "cow"], [2, 1, "ducks"], [6, 1, "sheep"]]
+PARK = [[2, 3, "park"], [6, 3, "tree"], [4, 1, "pond"]]
+SMALL = [[1, 2, "house"], [3, 2, "tree"], [4, 0, "pond"]]
+TV = lambda items, cols=8, rows=5, **k: bt.TV(items, cols=cols, rows=rows, **k)
+G = lambda s, i, j=0: o(s, i, j)
+_sb(L, {
+    "warm": [[o("warm", 0), bt.FD(6, "dice"), bt.CM(6, "counter", "line")], [o("warm", 1), bt.JG(1, 0)],
+             [bt.CM(5, "apple", "line"), o("warm", 2, 0), o("warm", 2, 1)], [o("warm", 3), bt.AP("AB", 2, 1), bt.PM("AB", "colors", 2, 1)]],
+    "prereq": [[o("prereq", 0), TV([[1, 1, "box"], [2, 1, "cat"]], cols=3, rows=2, view="side", words=True)], [G("prereq", 1), TV([[1, 2, "house"], [4, 1, "pond"], [4, 2, "tree"]], cols=6, rows=4)]],
+    "ido": [[TV(FARM), G("ido", 0)], [TV(FARM, copy=True, words=True), G("ido", 1), bt.POS("teddy")]],
+    "wedo": [[TV(FARM, words=True), G("wedo", 0)], [TV(FARM, copy=True, words=True), G("wedo", 1)], [TV(FARM, copy=True), G("wedo", 2, 0), G("wedo", 2, 1)],
+             [TV(PARK, copy=True), G("wedo", 3, 0), G("wedo", 3, 1)]],
+    "youdo": [[TV(SMALL, cols=6, rows=4), G("youdo", 0)], [TV(FARM, copy=True), bt.CT(2, color="yellow")], [TV([[1, 3, "tree"], [3, 3, "sheep"], [6, 3, "house"], [3, 1, "pond"]], copy=True), G("youdo", 2, 0), G("youdo", 2, 1)],
+              [TV(SMALL, cols=6, rows=4, copy=True, words=True), G("youdo", 3)]],
+    "exit": [[TV([[1, 3, "tree"], [3, 3, "house"], [5, 1, "ducks"]], words=True), G("exit", 0)]],
+})
+_sst(L, {
+    "warm": [(bt.CT(6), o("warm", 0)), (o("warm", 1), o("warm", 1)), (bt.CM(5, "apple", "line"), o("warm", 2, 1)), (bt.PM("AB", "colors", 2, 1), o("warm", 3))],
+    "prereq": [(o("prereq", 0), TV([[1, 1, "box"], [2, 1, "cat"]], cols=3, rows=2, view="side", words=True)), (TV([[1, 2, "house"], [4, 1, "pond"], [4, 2, "tree"]], cols=6, rows=4, view="side"), G("prereq", 1))],
+    "ido": [(TV(FARM, view="side"), G("ido", 0)), (TV(FARM, copy=True, words=True), G("ido", 1))],
+    "wedo": [(TV(FARM, view="side"), G("wedo", 0)), (TV(FARM, copy=True, words=True), G("wedo", 1)), (TV(FARM, copy=True), G("wedo", 2, 0)), (TV(PARK, copy=True), G("wedo", 3, 0))],
+    "youdo": [(TV(SMALL, cols=6, rows=4, view="side"), G("youdo", 0)), (TV(FARM, copy=True), G("ido", 0)), (TV([[1, 3, "tree"], [3, 3, "sheep"], [6, 3, "house"], [3, 1, "pond"]], copy=True), G("youdo", 2, 0)),
+              (TV(SMALL, cols=6, rows=4, copy=True, words=True), G("youdo", 3))],
+    "exit": [(TV([[1, 3, "tree"], [3, 3, "house"], [5, 1, "ducks"]], view="side"), G("exit", 0))],
+})
