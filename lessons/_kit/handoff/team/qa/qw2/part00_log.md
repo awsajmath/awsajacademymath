@@ -54,3 +54,11 @@
 - [tools] exits had no tools -> equal groups 3 x 6, 3 x 5; circle-all now loads each grouping
 - [support] support cards on 19 problems + 4 warm4_guides; tools preloaded
 - answers recomputed: correct. No CCSS gaps listed. slashcheck 0.
+
+## G1_Add_to_the_next_10
+- [picture-mismatch] wedo[0] 84 + ___ = 90: base 10 showed the 6 yellow ones already added (answer in the picture) -> plain 84 to draw on, "Draw ones to make the next 10."
+- [layout-fill] youdo[0] ten frames tiny (cell 24) -> 30; youdo[3] number line 30 to 40 tiny (unit 40) -> 60
+- [wording-sped-ell] check B/C questions, "Is Rosie right?", "Is Sam right?", "Fill in the missing numbers." -> Write / Circle Yes or No / Complete (sheet + slides)
+- [tools] generic tools (hundred square 1 to 100, number lines with no jump, ten frame 7 for a 4-line list, exit lines with no jump) -> each problem's own start, jump and bond
+- [support] support cards on 20 problems + 4 warm4_guides; tools preloaded
+- practice level OK (8 + 2, 40 dh, 58/85, 60 + 30). MC test format present. Answers recomputed: correct. slashcheck 0.

@@ -184,3 +184,117 @@ attach(L, {
     ],
 })
 finish(L)
+
+# ---- 26 Nov: visual / concrete support card on every problem, warm-up guides, tools pre-loaded (def-only) ----
+from lessons import _gd  # noqa: E402
+
+
+def S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def GMR(cols, rows, start, goal=None, rt=None, item=None):
+    """the grid map tool set up like the sheet's grid: squares (col, row) with row 0 at the top -> [x, y] from the bottom left;
+    start = (col, row, facing); rt = the route words (Follow the route button)."""
+    xy = lambda c, r: [c, rows - 1 - r]
+    d = {"k": "gridmap", "cols": cols, "rows": rows, "start": xy(start[0], start[1]), "face": start[2], "mode": "turns", "char": "arrow"}
+    if goal: d["goal"] = xy(*goal)
+    if goal and item: d["items"] = [xy(*goal) + [item]]
+    if rt: d["route"] = rt
+    return d
+
+
+def add_support(L, sups):
+    """rebuild each remembered note (defs._yb18.G) with its support card. A note whose tools were only blank grid paper
+    gets the card's pre-loaded tools instead; a note with no tools gets them too."""
+    for sec, lst in sups.items():
+        assert len(lst) == len(L[sec]), (sec, len(lst), len(L[sec]))
+        for p, s in zip(L[sec], lst):
+            kw = dict(p["guide"].kw)
+            kw["support"] = s
+            old = kw.get("tools") or []
+            if all(t.get("k") == "grid" for t in old): kw["tools"] = s["tools"]
+            p["guide"] = gd(**kw)
+
+
+MAT = "Use a floor grid (tape or tiles). A student is the token and holds an arrow card."
+TOK = "Push a token with an arrow on a grid mat."
+
+
+def RT(steps, say, tool):
+    """support card for a route: steps = the route in words."""
+    return S([MAT, "Face the way the arrow shows.", *steps], ["Copy the grid.", "Draw an arrow for each square moved.", "Draw a small curved arrow for each turn."], say, [tool])
+
+
+add_support(L, {
+    "prereq": [
+        S([TOK, "Push it 1 square at a time: say 1, 2, 3."], ["Draw 3 arrows, one in each new square."], "“We count the squares it moves into: 3.”", [GMR(5, 1, (0, 0, "right"), (3, 0), "3 forwards")]),
+        S(["Hold an arrow card pointing up.", "Turn it a quarter of the way round, clockwise: right.", "Show the same turn on a clock: 12 to 3."], ["Draw the arrow before and after.", "Shade a quarter of a circle."],
+          "“Up to right is a quarter turn.”", [{"k": "turns", "start": "up", "turn": "quarter", "dir": "clockwise", "end": True}, CL("12:00", "3:00")]),
+        S(["Hold up the L-hand.", "Put arrow cards on the table.", "Match the arrow that points to the L."], ["Draw an L next to the left arrow."], "“B points left.”",
+          [{"k": "turns", "start": "left"}]),
+    ],
+    "ido": [
+        RT(["Move 2 squares forwards (right).", "Turn left: now face up.", "Move 3 squares forwards (up)."], "“First 2 forwards. Then turn left. Then 3 forwards.”",
+           GMR(4, 4, (0, 3, "right"), (2, 0), "2 forwards, turn left, 3 forwards", "house")),
+        RT(["Move 1 square forwards.", "Turn left: face up.", "Move 2 squares forwards."], "“A turn does not move the token. It changes the way it faces.”",
+           GMR(4, 3, (0, 2, "right"), None, "1 forwards, turn left, 2 forwards")),
+    ],
+    "wedo": [
+        S([MAT, "Face up the room.", "Step 1 square back: backwards."], ["Draw the token facing up.", "Draw 1 arrow down: backwards."], "“It faces up and moves down: backwards.”",
+          [GMR(1, 3, (0, 1, "up"), (0, 2), "1 backwards")]),
+        S(["Stand facing the board.", "Do a quarter turn the way clock hands go.", "Now you face right: a right turn."], ["Draw the arrow up, then right.", "Draw a clockwise curve."],
+          "“A quarter turn clockwise is a right turn.”", [{"k": "turns", "start": "up", "turn": "quarter", "dir": "clockwise", "end": True}]),
+        RT(["Move 2 squares forwards (up).", "Turn right: face right.", "Move 3 squares forwards."], "“First 2 forwards. Then turn right. Then 3 forwards.”",
+           GMR(4, 3, (0, 2, "up"), (3, 0), "2 forwards, turn right, 3 forwards", "school")),
+        S(["Face the board.", "Turn left. Turn left again.", "You face the back: a half turn."], ["Draw up, then left, then down.", "Shade half a circle."], "“2 quarter turns make a half turn, every time.”",
+          [{"k": "turns", "start": "up", "turn": "half", "dir": "counterclockwise", "end": True}]),
+    ],
+    "youdo": [
+        S([TOK, "Push it 1 square at a time: 1, 2, 3."], ["Draw 3 arrows in the new squares."], "“3 squares forwards.”", [GMR(5, 1, (0, 0, "right"), (3, 0), "3 forwards")]),
+        S(["Face the board.", "Turn right (clockwise).", "Point the way you face: right."], ["Draw the arrow up, then right."], "“Up, turn right: it faces right. B.”",
+          [{"k": "turns", "start": "up", "turn": "quarter", "dir": "clockwise", "end": True}]),
+        S([MAT, "Face the left wall.", "Step 1 square to the right: you step back."], ["Draw the token facing left.", "Draw 1 arrow right."], "“It faces left and moves right: backwards.”",
+          [GMR(4, 1, (2, 0, "left"), (3, 0), "1 backwards")]),
+        RT(["Move 1 square forwards (up).", "Turn right.", "Move 2 squares forwards."], "“1 forwards, turn right, 2 forwards.”",
+           GMR(3, 2, (0, 1, "up"), (2, 0), "1 forwards, turn right, 2 forwards", "tree")),
+        RT(["Move 2 squares forwards (up).", "Turn right.", "Move 3 squares forwards."], "“Do 1 step at a time. Check: you reach the star.”",
+           GMR(4, 4, (0, 3, "up"), (3, 1), "2 forwards, turn right, 3 forwards")),
+        S(["Turn an arrow card a quarter clockwise.", "Turn another arrow card right.", "Both face right."], ["Draw both turns.", "They end the same."], "“A quarter turn clockwise is a right turn: True.”",
+          [{"k": "turns", "start": "up", "turn": "quarter", "dir": "clockwise", "end": True}]),
+        RT(["Move 2 squares forwards (right).", "Turn left: face up.", "Move 2 squares forwards."], "“2 forwards, turn left, 2 forwards.”",
+           GMR(4, 3, (0, 2, "right"), (2, 0), "2 forwards, turn left, 2 forwards", "house")),
+        RT(["Turn left: face up.", "Move 2 squares forwards.", "Turn right. Move 2 squares forwards."], "“Tiny ends at the house too. There can be 2 routes.”",
+           GMR(4, 3, (0, 2, "right"), (2, 0), "turn left, 2 forwards, turn right, 2 forwards", "house")),
+    ],
+    "exit": [
+        S(["Face the board.", "Turn left: the way opposite to clock hands."], ["Draw the arrow up, then left.", "Draw a counterclockwise curve."], "“A left turn is a quarter turn counterclockwise.”",
+          [{"k": "turns", "start": "up", "turn": "quarter", "dir": "counterclockwise", "end": True}]),
+        RT(["Move 1 square forwards (up).", "Turn right.", "Move 3 squares forwards."], "“1 forwards, turn right, 3 forwards.”",
+           GMR(4, 3, (0, 2, "up"), (3, 1), "1 forwards, turn right, 3 forwards")),
+    ],
+})
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we take 5 from 12.", steps=["Start at 12.", "Take away 2 to get to 10.", "Take away 3 more: 7."],
+        point="We split 5 into 2 and 3 so we stop at 10: 12 − 2 = 10, 10 − 3 = 7.", ell="Frame: “12 − 5 = 7.”", tier2="Give 2 ten frames.",
+        watch="Writing 17. Response: “Take away makes it smaller.”", tools=[{"k": "tenframe", "count": 10, "count2": 2}, {"k": "numberline", "from": 0, "to": 15, "jumps": [[12, 10, "−2"], [10, 7, "−3"]]}],
+        support=S(["Show 12: a full ten frame and 2.", "Take away the 2, then 3 from the full frame.", "Count the rest: 7."], ["Draw 12 dots.", "Cross out 5."], "“12 take away 2 is 10. 10 take away 3 is 7.”",
+                  [{"k": "tenframe", "count": 10, "count2": 2}])),
+    _gd(intro="In this box we find left of.", steps=["Find the tree.", "Look at the star.", "The star is on the L-hand side: left of."],
+        point="Left of means on the left side, the side of the L-hand.", ell="Frame: “The star is left of the tree.”", tier2="Use real objects.",
+        watch="Circling right of. Response: “Make your L.”", tools=[{"k": "position", "obj": "ball"}],
+        support=S(["Put a toy star and a toy tree on the table like the picture.", "Hold up the L-hand.", "The star is on the L side."], ["Draw the star and the tree.", "Write L under the star."],
+                  "“The star is left of the tree.”", [{"k": "position", "obj": "ball"}])),
+    _gd(intro="In this box we count in 10s.", steps=["Read 10, 20, 30.", "Add 10: 40.", "Add 10: 50."],
+        point="Each step adds 1 ten, so the tens digit goes up by 1.", ell="Choral count in 10s.", tier2="Give ten rods.",
+        watch="Writing 31. Response: “Add 10, not 1.”", tools=[{"k": "numberline", "from": 0, "to": 50, "step": 10, "jumps": [[30, 40, "+10"], [40, 50, "+10"]]}],
+        support=S(["Lay 5 ten rods.", "Count in 10s: 10 to 50."], ["Draw 5 long sticks."], "“30, then 40, then 50.”", [{"k": "bundles", "tens": 5, "ones": 0}])),
+    _gd(intro="In this box we name the turn.", steps=["Start: the arrow points up.", "End: it points down.", "Opposite way: a half turn."],
+        point="Up to down is half of the way round, so it is a half turn.", ell="Frame: “It is a half turn.”", tier2="Turn a paper arrow.",
+        watch="Circling quarter. Response: “Does it face the opposite way?”", tools=[{"k": "turns", "start": "up", "turn": "half", "end": True}],
+        support=S(["Stand facing the board.", "Turn until you face the back wall: half a turn."], ["Draw the arrow up and down.", "Shade half a circle."], "“Up to down is a half turn.”",
+                  [{"k": "turns", "start": "up", "turn": "half", "end": True}, CL("12:00", "6:00")])),
+]
