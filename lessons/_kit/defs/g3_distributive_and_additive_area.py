@@ -24,12 +24,12 @@ L = dict(
     wrm="Custom CCSS lesson · #29",
     student_intro="In this lesson we will split shapes into 2 rectangles, find each area and add the areas.",
     warm4=[
-        dict(q=f'<p class="big">23 × 3 = {SBOX}</p>', a="69", slide="23 × 3 = ___", strand="Multiplication", when="last week", calc=True),
+        dict(q=f'<p class="big">56 + 27 = {SBOX}</p>', a="83", slide="56 + 27 = ___", strand="Addition", when="last week", calc=True),
         dict(q=f'Round 347 to the nearest 100.<div class="vis">{svg.round_line(300, 400, 347)}</div><p class="frame">{BOX}</p>', a="300", slide="Round 347 to the nearest 100.", strand="Place value", when="last month"),
         dict(q=f'Write the time.{clock(7, 15, r=60)}<p class="big">{SBOX}</p>', a="7:15 (quarter past 7)", slide="Write the time.", strand="Time", when="last term"),
         dict(q=f'<p class="big">8 × 7 = {SBOX}</p>', a="56", slide="8 × 7 = ___", strand="Multiplication", when="fluency", calc=True),
     ],
-    warm_domains=["Multiplication", "Time"],
+    warm_domains=["Addition", "Time"],
     prereq=[
         dict(q=f'<p class="big">6 × 3 = {SBOX}</p>', a="18", slide="6 × 3 = ___"),
         dict(q=f'Find the area.{area(2, 4, s=30)}<p class="big">{SBOX}</p>', a="8 square units", slide="Find the area: 2 rows of 4 squares."),
@@ -100,7 +100,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> each rectangle needs its OWN two side lengths. The parts must not overlap. Splitting a rectangle shows 4 × 7 = 4 × 4 + 4 × 3.</div>
 <h4>Key model</h4><p>A rectangle split by a red line into two colored parts; an L shape split into rectangles A and B.</p>
 <h4>Avoid</h4><p>Perimeter. Multiplying all the side lengths of the L shape together.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>4 boxes, 4 minutes: 1 and 2 first, then 3 and 4. 23 × 3 (last week), rounding (last month), the time (last term), 8 × 7 (fluency).</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>4 boxes, 4 minutes: 1 and 2 first, then 3 and 4. 56 + 27 (last week), rounding (last month), the time (last term), 8 × 7 (fluency).</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>6 × 3 = 18.</li><li>Area of 2 rows of 4: 8 square units.</li><li>24 + 18 = 42.</li></ul>
 <div class="dnm"><b>Gate:</b> if area as rows × squares is not secure, reteach yesterday's tiles and arrays first (EE.4.MD.3).</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>split</b> = cut a shape into 2 rectangles</li><li><b>rectilinear shape</b> = a shape made of rectangles, with square corners</li><li><b>total area</b> = the areas of the parts added</li></ul>
@@ -186,3 +186,80 @@ for p, g in zip(L["exit"], [
     _gd(intro="We find the area of the L shape.", steps=["A: 6 × 2 = 12.", "B: 4 × 3 = 12.", "12 + 12 = 24 square cm."], tools=[AR(2, 6), AR(3, 4)], point="Cut the L into 2 rectangles and add the areas.",
         ell="Read the task aloud once.", tier2="No prompting.", watch="Using 5 cm for B. Note it for tomorrow.", reveals="Additive area from side lengths."),
 ]): p["guide"] = g
+
+# Visual / concrete support card for every problem (26 Nov), added to each problem's guide.
+S = lambda concrete, visual, say, ideas, tools: _gd(support=dict(concrete=concrete, visual=visual, say=say, ideas=ideas, tools=tools))
+TILES = lambda shape: ["Build the shape with square tiles: " + shape + ".", "Push A and B apart. Count the tiles in each part.", "Push them back. Add the 2 counts."]
+_SUP = {
+    "prereq": [
+        S(["Make 6 cups with 3 counters in each.", "Count in 3s: 3, 6 ... 18."], ["Draw 6 rows of 3 dots.", "Count in 3s."], "“6 × 3 is 6 groups of 3.”", "Use 5 × 3 = 15, then 3 more.", [{"k": "array", "rows": 6, "cols": 3, "showTotal": True}]),
+        S(["Make 2 rows of 4 square tiles.", "Count the tiles: 8."], ["Draw 2 rows of 4 squares.", "Count by rows: 4, 8."], "“Area is how many squares cover the shape.”", "Write 2 × 4 under the tiles.", [AR(2, 4)]),
+        S(["Make 24 and 18 with base 10 blocks.", "Put the ones together: 12 ones. Exchange 10 ones.", "Count: 4 tens and 2 ones."], ["Draw a number line.", "Jump 10 from 24 to 34.", "Jump 8 to 42."],
+          "“10 ones make 1 ten.”", "Do 24 + 10 first.", [{"k": "numberline", "from": 20, "to": 45, "jumps": [[24, 34, "+10"], [34, 42, "+8"]]}]),
+    ],
+    "ido": [
+        S(TILES("4 rows of 7, A is 4 columns, B is 3 columns"), ["Draw the 4 by 7 grid.", "Color 4 columns blue (A) and 3 orange (B).", "Write 4 × 4 and 4 × 3."],
+          "“We cut the rectangle. No squares are lost.”", "Check: count all 28 squares in 4s.", [AR(4, 7, 4)]),
+        S(TILES("3 rows of 8, A is 5 columns, B is 3 columns"), ["Draw 3 rows of 8 squares.", "Draw a line after 5 columns.", "Write 3 × 5 and 3 × 3."],
+          "“3 × 5 and 3 × 3 are facts we know.”", "Count in 5s for A, 3s for B.", [AR(3, 8, 5)]),
+        S(TILES("A is 2 rows of 6, B is 3 rows of 3 under it"), ["Draw the L on grid paper.", "Color A and B.", "Write 6 × 2 and 3 × 3."],
+          "“The L is not 1 rectangle. Make it 2 rectangles.”", "Cut the L out of grid paper along the red line.", [AR(2, 6), AR(3, 3)]),
+    ],
+    "wedo": [
+        S(TILES("6 rows of 9, A is 5 columns, B is 4 columns"), ["Draw a 6 by 9 rectangle.", "Split it after 5.", "Write 6 × 5 and 6 × 4."],
+          "“Two easy facts make the hard fact 6 × 9.”", "Use 6 × 10 = 60 and take 6 away to check.", [AR(6, 9, 5)]),
+        S(TILES("A is 2 rows of 5, B is 3 rows of 2 under it"), ["Draw the L on grid paper.", "Color A and B.", "Count each part."],
+          "“Count each square once. The parts do not overlap.”", "Touch and count A, then B.", [AR(2, 5), AR(3, 2)]),
+        S(["Build A: 3 rows of 7 tiles. Build B: 2 rows of 4 tiles.", "Put B under A to make the L.", "Count A, count B, add."], ["Sketch the L.", "Draw the squares inside A and B.", "Write 7 × 3 and 4 × 2."],
+          "“Each rectangle uses its own 2 side lengths.”", "Point to the 2 sides of A, then the 2 sides of B.", [AR(3, 7), AR(2, 4)]),
+        S(TILES("4 rows of 6, A is 4 columns, B is 2 columns"), ["Draw 4 rows of 6 squares.", "Split after 4 columns.", "Write rows × squares for each part."],
+          "“Each part is rows × squares. Then add.”", "Read each card and point to the parts.", [AR(4, 6, 4)]),
+    ],
+    "youdo": [
+        S(TILES("3 rows of 6, A is 4 columns, B is 2 columns"), ["Draw 3 rows of 6.", "Split after 4.", "Write 3 × 4 and 3 × 2."], "“Find A, find B, add.”", "Count in 3s down each column.", [AR(3, 6, 4)]),
+        S(TILES("A is 2 rows of 4, B is 2 rows of 2 under it"), ["Draw the L on grid paper.", "Color A and B.", "Write 4 × 2 and 2 × 2."], "“2 rectangles. Find each area. Add.”", "Count the squares to check: 12.", [AR(2, 4), AR(2, 2)]),
+        S(TILES("2 rows of 9, A is 5 columns, B is 4 columns"), ["Draw 2 rows of 9.", "Split after 5.", "Write 2 × 5 and 2 × 4."], "“2 × 9 is 2 × 5 and 2 × 4.”", "Count in 2s.", [AR(2, 9, 5)]),
+        S(["Build A: 3 rows of 6 tiles. Build B: 2 rows of 3 tiles.", "Make the L. Count each part.", "Add: 18 + 6."], ["Sketch the L.", "Draw the squares in A and B.", "Write 6 × 3 and 3 × 2."],
+          "“Match each rectangle to its 2 sides.”", "B is 2 cm tall, not 5 cm.", [AR(3, 6), AR(2, 3)]),
+        S(TILES("7 rows of 8, A is 5 columns, B is 3 columns"), ["Draw a 7 by 8 rectangle.", "Split it after 5.", "Write 7 × 5 and 7 × 3."], "“7 × 5 and 7 × 3 are easier than 7 × 8.”", "Count in 5s for A.", [AR(7, 8, 5)]),
+        S(["Build A: 2 rows of 8 tiles. Build B: 4 rows of 3 tiles.", "Make the L. Count each part.", "Add: 16 + 12."], ["Sketch the L.", "Draw the squares in A and B.", "Write 8 × 2 and 3 × 4."],
+          "“Which 2 sides belong to B?”", "Cover A with paper. Look only at B.", [AR(2, 8), AR(4, 3)]),
+        S(["Build the shape with tiles.", "Try a split: lift off a rectangle.", "Count both parts and add."], ["Draw the shape on grid paper.", "Draw a line that makes 2 rectangles.", "Color them and count."],
+          "“Any split works if both parts are rectangles.”", "Try the other split too: 3 × 3 and 2 × 5. Same area.", [{"k": "grid", "rows": 5, "cols": 5}, AR(3, 5), AR(2, 2)]),
+        S(["Build A: 4 rows of 9 tiles. Build B: 3 rows of 5 tiles.", "Make the L. Count each part.", "Add: 36 + 15."], ["Sketch the room.", "Draw squares in A and B.", "Write 9 × 4 and 5 × 3."],
+          "“The floor is 2 rectangles. Add their areas.”", "Use a multiplication chart for 9 × 4.", [AR(4, 9), AR(3, 5)]),
+    ],
+    "exit": [
+        S(TILES("4 rows of 8, A is 5 columns, B is 3 columns"), ["Draw 4 rows of 8.", "Split after 5.", "Write 4 × 5 and 4 × 3."], "“Find A, find B, add.”", "Exit ticket: support only after the student tries alone.", [AR(4, 8, 5)]),
+        S(["Build A: 2 rows of 6 tiles. Build B: 3 rows of 4 tiles.", "Count each part and add."], ["Sketch the L.", "Draw squares in A and B."], "“Each rectangle uses its own 2 sides.”", "Exit ticket: support only after the student tries alone.", [AR(2, 6), AR(3, 4)]),
+    ],
+}
+for _sec, _ss in _SUP.items():
+    assert len(_ss) == len(L[_sec]), _sec
+    for _p, _s in zip(L[_sec], _ss):
+        _p["guide"] = _p.get("guide", "") + _s
+
+# Warm-up teacher wording, tools and support for each of the 4 boxes (26 Nov).
+L["warm4_guides"] = [
+    _gd(intro="In this box we add 56 and 27.", steps=["Ones: 6 + 7 = 13. Exchange 10 ones.", "Tens: 5 + 2 + 1 = 8.", "Write 83."],
+        point="13 ones is 1 ten and 3 ones, so the tens go up by 1.", ell="Frame: “56 + 27 = ___.”", tier2="Base 10 blocks.",
+        watch="Writing 713 (no exchange). Response: “13 ones: exchange 10 ones for 1 ten.”", tools=[{"k": "column", "op": "+", "a": 56, "b": 27}, {"k": "numberline", "from": 50, "to": 90, "step": 1, "labels": [50, 56, 76, 83, 90], "jumps": [[56, 76, "+20"], [76, 83, "+7"]]}],
+        support=dict(concrete=["Make 56 and 27 with base 10 blocks.", "Put the ones together: 13. Exchange 10 ones for 1 ten.", "Count: 8 tens and 3 ones."], visual=["Draw a number line.", "Jump 20 from 56 to 76.", "Jump 7 to 83."],
+                     say="“Add the tens, then the ones.”", ideas="Round to check: 60 + 30 = 90, close.", tools=[{"k": "bundles", "tens": 5, "ones": 6}])),
+    _gd(intro="In this box we round 347 to the nearest 100.", steps=["347 is between 300 and 400.", "Halfway is 350.", "347 is before 350: round down to 300."],
+        point="347 is closer to 300 than to 400, so it rounds to 300.", ell="Frame: “347 rounds to ___.”", tier2="Number line 300 to 400 with 350 marked.",
+        watch="Writing 350 or 400. Response: “Which hundred is closer?”", tools=[{"k": "numberline", "from": 300, "to": 400, "step": 10, "marks": [347, 350]}],
+        support=dict(concrete=["Make 347 with blocks: 3 hundreds, 4 tens, 7 ones.", "Is 4 tens less than 5 tens? Yes: round down."], visual=["Draw a number line 300 to 400.", "Mark 350 in the middle.", "Mark 347."],
+                     say="“Look at the tens digit. 4 is less than 5, so round down.”", ideas="Round 357 too: it rounds up.", tools=[{"k": "numberline", "from": 300, "to": 400, "step": 10, "marks": [347, 350]}])),
+    _gd(intro="In this box we read the time.", steps=["The minute hand is on 3: 15 minutes.", "The hour hand is just past 7.", "Write 7:15."],
+        point="The minute hand on 3 is a quarter of the way round: 15 minutes past 7.", ell="Frame: “It is quarter past ___.”", tier2="A geared clock. Count in 5s to 3.",
+        watch="Writing 3:07. Response: “The short hand shows the hour.”", tools=[{"k": "clock", "time": "7:15"}],
+        support=dict(concrete=["Use a real clock. Set it to 7:00.", "Move the minute hand to 3: count 5, 10, 15."], visual=["Draw a clock.", "Write 5, 10, 15 by 1, 2, 3."],
+                     say="“The long hand shows the minutes. The short hand shows the hour.”", ideas="Show 7:30 too: half past 7.", tools=[{"k": "clock", "time": "7:15"}])),
+    _gd(intro="In this box we multiply 8 by 7.", steps=["Read 8 × 7.", "Use 8 × 5 = 40.", "Add 8 × 2 = 16: 56."],
+        point="7 is 5 and 2, so 8 × 7 is 8 × 5 and 8 × 2: today's split.", ell="Frame: “8 × 7 = ___.”", tier2="Multiplication chart.",
+        watch="Writing 54 or 15. Response: “8 groups of 7. Split 7 into 5 and 2.”", tools=[{"k": "multchart", "hit": [8, 7]}, AR(8, 7, 5)],
+        support=dict(concrete=["Make 8 rows of 7 counters.", "Lay a pencil after 5 columns.", "40 and 16: 56."], visual=["Draw an 8 by 7 array.", "Split it after 5 columns."],
+                     say="“Split a hard fact into 2 easy facts.”", ideas="Count in 7s on fingers.", tools=[AR(8, 7, 5)])),
+]
+for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g

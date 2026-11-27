@@ -20,3 +20,17 @@
 - [practice-level] warm4 checked (9 × 6, 18:00 to p.m., perimeter of a 4 cm square, 503 − 276): G3 or lower -> no change
 - answers recomputed (graphs: sun 7, 4, 5, 0, 3; points 6, 6, 13, 7; votes 8, 5, 13, 12; fruit 12, 20, 6, 8): all correct
 - after: audit 0 missing, check_layout 0 FAIL 0 WARN, slashcheck 0
+
+## G3_Divide_a_3_digit_number_by_a_1_digit_number
+- [omission] We Do 3 (638 ÷ 3 = 212 r 2, the only remainder problem) was dropped from print ("slides only, Extra Practice PDF full") -> You Do ★★★ Tiny 317 ÷ 5 check is no longer multistep (its own working frames, no grid), so We Do 3 now prints on Extra Practice page 1
+- [repeat] You Do ★★ "636 ÷ 6" repeated exit 1 (636 ÷ 6) -> "728 ÷ 7" (choices 14, 104, 114, 1,004; b) 104); note updated
+- [repeat] You Do ★ "848 ÷ 4" repeated exit 2 (848 cm ÷ 4) -> "884 ÷ 4" = 221; note and tool updated
+- [repeat] You Do ★★ T/F "844 ÷ 2 = 422" repeated I Do 1's 844 -> "862 ÷ 2 = 431" (True)
+- [other] warm4 box 2 answer "&lt;" showed as a literal entity on the slides (slashcheck 1) -> "<"
+- [practice-level] warm4 box 2: compare 4-digit numbers (G4, 4.NBT.A.2) -> 435 ___ 453 (G2); box 3: lines of symmetry (G4, 4.G.A.3) -> sides of a hexagon (G2); box 4: 2 hours = 120 minutes (G4, 4.MD.A.1) -> 20 minutes after 3:30 = 3:50 (G3); warm tier2 and guide Rotate line updated
+- [tools-preload] exits, T/F, Tiny check and We Do 3 tools added/loaded (part-whole with the parts, share bar 848 ÷ 4, equal groups 8 ÷ 3 r 2, column 63 × 5)
+- [support-card] all 20 problems (check 3, I Do 2, We Do 3, You Do 8, exit 2): added support cards with pre-loaded tools
+- [support-card] warm4: added L["warm4_guides"] (4 boxes) and attached
+- [layout-fill] page 2 is half empty (Learn only; the I Do pair is too tall to follow it) -> not fixed: renderer page plan; I Do pictures already reduced, the 4-line work frames set the height
+- answers recomputed (20, 200, 211, 144, 213, 152, 212 r 2, 243, 321, 221, 105, 104, T T F (102), 125, 73 / 53, True 317, 106, 212 cm): all correct
+- after: audit 0 missing, check_layout 0 FAIL (6 WARN), slashcheck 0

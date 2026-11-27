@@ -10,3 +10,23 @@
 - [support-card] warm4: added L["warm4_guides"] (4 boxes, each with tools and support) and attached to the boxes
 - [practice-level] warm4 checked (6 × 5, 8 × 10, money, 6s count): G2/G3 fluency -> no change
 - after: audit 0 missing, check_layout 0 FAIL (7 WARN), slashcheck 0
+
+## G3_Compare_and_order_angles
+- [money] warm4 box 2 "QR 3 + QR 2.50 = QR 5.50" (decimal in G3) -> "QR 3 + QR 2 and 50 dh =" answer "QR 5 and 50 dh"
+- [practice-level] warm4 box 4 "5,000 − 1,250" (G4 subtraction) -> "500 − 125 =" (375, 3-digit); strand and guide Rotate line updated
+- [unanswerable] warm4 box 3 "Count the squares": the filled rectangle hid the grid, no squares to count -> rect drawn with fill="none", 4 × 3 grid shows (12)
+- [layout-fill] check C: 3 angles in one row printed tiny (about 1 cm) -> angles [40, (90, 0), (120, 0)] with a flat arm (narrower, prints about twice as big); note updated
+- [tools-preload] exits had no tools -> angle makers 90 / 140 / 40 and 60
+- [support-card] all 20 problems (check 3, I Do 3, We Do 4, You Do 8, exit 2): added support cards (angle maker, tracing paper, right angle checker)
+- [support-card] warm4: added L["warm4_guides"] (array 8 × 6 split at 5, money notes, area tiles 4 by 3, column 500 − 125) and attached to the boxes
+- after: audit 0 missing, check_layout 0 FAIL (3 WARN), slashcheck 0
+
+## G3_Correspondence_problems
+- [money] warm4 box 3: coins "0.50", "0.25", answer "QR 1.75" (decimal in G3) -> coins "50 dh", "25 dh", work "QR 1 and ___ dh", answer "QR 1 and 75 dh"; slide text matches
+- [omission] exit: the 2-problem exit ticket was over half a page, so exit 2 (Aisha / Kim) went to Extra Practice and the sheet exit had 1 problem -> exits not wide, exit 2 work is a 2-card choice ("Aisha: 3 × 5" / "Kim: 2 × 6"), shorter prompt; both exits on page 5 now (Extra Practice now empty, 0 pages)
+- [repeat] exit 1 "2 breads and 3 fillings" repeated You Do ★★★ (2 breads, 3 fillings) and We Do 2 (2 × 3) -> "4 breads and 5 fillings" (20); notes and guide exit line updated
+- [tools-preload] exit tools now match the new numbers (array 4 × 5, multchart 4 × 5; arrays 3 × 5 and 2 × 6); I Do 1 / I Do 3 / We Do 2 support cards add a combination table (datatable) with the problem's own row and column names
+- [support-card] all 20 problems (check 3, I Do 3, We Do 4, You Do 8, exit 2): per-problem notes kept as fields and rebuilt with _gd(..., support=...)
+- [support-card] warm4: added L["warm4_guides"] (array 6 × 7 split at 5, clock 2:25, money, 2 × 3 × 5) and attached to the boxes
+- [practice-level] warm4 checked (6 × 7, time, money, 2 × 3 × 5): G3 fluency -> no change
+- after: audit 0 missing, check_layout 0 FAIL (3 WARN), slashcheck 0
