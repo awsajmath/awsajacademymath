@@ -62,7 +62,15 @@ def render(L):
     pre = joined(L['prereq'], lambda i, p: 'Check ' + chr(65 + i))
     yd = joined([L['youdo'][i] for i in yk], lambda i, p: f'{i + 1} · ' + '★' * p.get('stars', 1))
     ex = joined([L['exit'][i] for i in ek], lambda i, p: f'Exit {i + 1}')
-    per = ['', L.get('warm_guide', ''), L.get('warm_guide', ''), pre, pre, L.get('learn_guide', '')]
+    # warm-up: each of the 4 boxes has its own teacher wording and tools (L['warm4_guides'] = 4 _gd(...), or a box's own
+    # 'guide'); a box without one falls back to L['warm_guide']
+    W4 = R.warm4(L); wg = list(L.get('warm4_guides') or [])
+    w4g = [(w.get('guide') or (wg[i] if i < len(wg) else '') or '') for i, w in enumerate(W4)]
+    if any(w4g):
+        wslide = ''.join(f'<div class="gq"><div class="gqh">Warm-up {i + 1}</div>{g or L.get("warm_guide", "")}</div>' for i, g in enumerate(w4g))
+    else:
+        wslide = L.get('warm_guide', '')
+    per = ['', wslide, wslide, pre, pre, L.get('learn_guide', '')]
     per += [p.get('guide', '') for p in L['ido']] + [p.get('guide', '') for p in L['wedo']] + [yd, yd, ex] + [L[k][i].get('guide', '') for k, i in xk]
     assert len(per) == len(S), (len(per), len(S))
     # the student-facing line for each slide's guide (lesson line on the title and Learn slides, the problem's own line on
@@ -127,9 +135,11 @@ def render(L):
     gp = {'warm': {'label': 'Warm-up', 'sec': 'Warm-up', 'html': L.get('warm_guide', ''), 'intro': ''},
           'learn': {'label': 'Learn', 'sec': 'Learn', 'html': L.get('learn_guide', ''), 'intro': L.get('student_intro', ''),
                     'keyWords': R.key_words(L)}}
-    for i, w in enumerate(R.warm4(L)):                 # the 4 warm-up boxes (data-q warm-0 .. warm-3 on the sheet)
-        gp[f'warm-{i}'] = {'label': f'Warm-up {i + 1}', 'sec': 'Warm-up', 'html': w.get('guide') or L.get('warm_guide', ''),
-                           'intro': R.student_line(w) if w.get('guide') else '', 'strand': w.get('strand', ''), 'when': w.get('when', '')}
+    for i, w in enumerate(W4):                         # the 4 warm-up boxes (data-q warm-0 .. warm-3 on the sheet)
+        own = w4g[i] if i < len(w4g) else ''
+        if own and not w.get('guide'): w = dict(w, guide=own)
+        gp[f'warm-{i}'] = {'label': f'Warm-up {i + 1}', 'sec': 'Warm-up', 'html': own or L.get('warm_guide', ''),
+                           'intro': R.student_line(w) if own else '', 'strand': w.get('strand', ''), 'when': w.get('when', '')}
     for key, sec, items in (('pre', 'Check', L['prereq']), ('ido', 'I Do', L['ido']), ('wedo', 'We Do', L['wedo']),
                             ('youdo', 'You Do', L['youdo']), ('exit', 'Exit', L['exit'])):
         for i, p in enumerate(items):

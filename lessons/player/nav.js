@@ -214,12 +214,13 @@
   const noteKind = t => { const k = GKIND.find(g => g[1].test(t.trim())); return k ? k : ['oth', null, t.trim()]; };
   const toolName = k => { const T = (window.AwsajPlayer || {}).TOOLS || {}; return T[k] ? T[k][0] : k; };
   function shapeHost(el) {                          // same blocks as player.js shapeHost (.gblk .gbh .gbl .gsub)
-    const lead = [], blocks = [], tools = []; let part = null;
+    const lead = [], blocks = [], tools = [], sup = []; let part = null;
     const blockOf = (kind, label) => { let b = blocks.find(x => x.kind === kind && (kind !== 'oth' || x.label === label));
       if (!b) { b = { kind, label, parts: [] }; blocks.push(b); } return b; };
     [...el.childNodes].forEach(n => {
       if (n.nodeType === 3 && !n.textContent.trim()) return;
       if (n.nodeType === 1 && n.matches('.gtools')) return tools.push(n);
+      if (n.nodeType === 1 && n.matches('.gsupport')) return sup.push(n);
       if (n.nodeType === 1 && n.tagName === 'H4') {
         const t = n.textContent.trim(), k = noteKind(t);
         const sub = k[0] === 'oth' || GMAIN.test(t) || k[2].toLowerCase() === t.toLowerCase() ? '' : (GSUB[t.toLowerCase()] || t);
@@ -244,6 +245,7 @@
     lead.forEach(n => el.appendChild(n));
     blocks.filter(b => b.kind !== 'stu').forEach(add);
     tools.forEach(n => el.appendChild(n));
+    sup.forEach(n => el.appendChild(n));
   }
   const withIntro = (html, intro) => {
     if (!intro || /<h4>\s*Introduce/i.test(html)) return html;
@@ -259,7 +261,7 @@
   }
   // the parts of one shaped note: { stu, point, steps, say, student, watch, ell, tier2, other: [{label, html}], tools }
   function parts(host) {
-    const P = { stu: [], point: [], steps: [], say: [], student: [], watch: [], ell: [], tier2: [], other: [], tools: null };
+    const P = { stu: [], point: [], steps: [], say: [], student: [], watch: [], ell: [], tier2: [], other: [], tools: null, support: null };
     const inner = gbl => { const c = gbl.cloneNode(true); const s = c.querySelector('.gsub'); const sub = s ? s.textContent.replace(/:\s*$/, '').trim() : '';
       if (s) s.remove(); let h = c.innerHTML.trim(); const m = h.match(/^<p>([\s\S]*)<\/p>$/); if (m && !/<p>/.test(m[1])) h = m[1].trim(); return { sub, h }; };
     const stepsOf = h => { const box = document.createElement('div'); box.innerHTML = h;
@@ -268,6 +270,7 @@
       return bits.length > 1 ? bits : [t]; };
     [...host.children].forEach(b => {
       if (b.matches('.gtools')) { P.tools = b; return; }
+      if (b.matches('.gsupport')) { P.support = b; return; }
       if (!b.matches('.gblk')) return;
       const kind = (b.className.match(/k-(\w+)/) || [])[1], label = ((b.querySelector('.gbh') || {}).textContent || '').trim();
       b.querySelectorAll(':scope > .gbl').forEach(g => { const { sub, h } = inner(g); if (!h) return;
@@ -311,12 +314,13 @@
     hosts.forEach(host => {
       const P = parts(host); if (!hasParts(P) || (!P.steps.length && !P.say.length && !P.student.length)) return;
       host.dataset.tws = '1';
-      const keep = [...host.children].filter(c => !c.matches('.gblk, .gtools'));   // headings (.gph, .gqh) stay on top
-      const tools = P.tools;
+      const keep = [...host.children].filter(c => !c.matches('.gblk, .gtools, .gsupport'));   // headings (.gph, .gqh) stay on top
+      const tools = P.tools, sup = P.support;
       host.textContent = '';
       keep.forEach(n => host.appendChild(n));
       const d = document.createElement('div'); d.className = 'tws'; d.innerHTML = scriptHtml(P); host.appendChild(d);
       if (tools) host.appendChild(tools);                                         // the same buttons, still wired to the tools
+      if (sup) host.appendChild(sup);                                             // Visual / concrete support card (closed until tapped)
     });
     if (gb.querySelector('[data-tws]') && !gb.querySelector('.tws-all')) {
       const b = document.createElement('button'); b.className = 'tws-all' + (expandAll ? ' on' : '');
@@ -349,6 +353,15 @@
   const toolsText = P => { if (!P.tools) return ''; let list = []; try { list = JSON.parse(P.tools.dataset.tools || '[]'); } catch (e) { }
     return list.length ? list.map(c => esc(c.label || toolName(c.k))).join(' · ') : ''; };
   const notePartsOf = (html, intro) => { const box = shapedBox(html, intro); return parts(box); };
+  // the Visual / concrete support card in print: its parts, and its tools by name
+  function supportHtml(P) {
+    const d = P.support; if (!d) return '';
+    const c = d.cloneNode(true); const sm = c.querySelector('summary'); if (sm) sm.remove();
+    let tl = ''; c.querySelectorAll('.gtools').forEach(g => { let l = []; try { l = JSON.parse(g.dataset.tools || '[]'); } catch (e) { }
+      if (l.length) tl = l.map(x => esc(x.label || toolName(x.k))).join(' · '); g.remove(); });
+    c.querySelectorAll('h5').forEach(h => { const b = document.createElement('b'); b.className = 'sh'; b.textContent = h.textContent + ': '; h.replaceWith(b); });
+    return c.innerHTML + (tl ? `<div class="tl"><b>Tools:</b> ${tl}</div>` : '');
+  }
   // one entry per problem: { label, q, P, same } (P = the note in parts; same = the label of the problem with the same note)
   function entries(p) {
     const out = [], seen = new Set(); let prev = null;
@@ -386,6 +399,7 @@
     if (P.watch.length) h += `<h5 class="watch">Watch for</h5><p>${P.watch.map(watchHtml).join('<br>')}</p>`;
     if (P.ell.length || P.tier2.length) h += `<h5 class="ell">ELL / Tier 2</h5><p>${P.ell.map(x => '<b>ELL:</b> ' + x).concat(P.tier2.map(x => '<b>Tier 2:</b> ' + x)).join('<br>')}</p>`;
     const t = toolsText(P); if (t) h += `<div class="tl"><b>Tools:</b> ${t}</div>`;
+    const s = supportHtml(P); if (s) h += `<div class="sup"><h5>🧩 Visual / concrete support</h5>${s}</div>`;
     return h + '</div>';
   }
   function row(e) {
@@ -398,7 +412,8 @@
     const c3 = P.say.map(s => `<b>${unq(s)}</b>`).join('<br>') + (P.student.length ? `<br>Students: ${P.student.map(unq).join(' ')}` : '');
     const c4 = P.watch.map(watchHtml).join('<br>');
     const c5 = P.ell.map(x => '<b>ELL:</b> ' + x).concat(P.tier2.map(x => '<b>Tier 2:</b> ' + x)).join('<br>');
-    return `<tr><td>${c1}</td><td>${c2}</td><td>${c3}</td><td>${c4}</td><td>${c5}</td></tr>`;
+    const s = supportHtml(P);
+    return `<tr><td>${c1}</td><td>${c2}</td><td>${c3}</td><td>${c4}</td><td>${c5}</td></tr>` + (s ? `<tr class="suprow"><td class="suph">🧩 Visual / concrete support</td><td colspan="4" class="sup">${s}</td></tr>` : '');
   }
   function teacherDoc(which, layout) {
     which = which || 'lesson'; layout = layout === 'table' ? 'table' : 'cards';
@@ -445,6 +460,8 @@ h2.sec:first-of-type{margin-top:0}.brk{break-before:page}
 table{width:100%;border-collapse:collapse}thead{display:table-header-group}
 th{font:700 9pt Lexend,sans-serif;text-transform:uppercase;text-align:left;padding:1.8mm 2mm;border-bottom:2px solid #333}
 td{vertical-align:top;padding:2mm;border-bottom:1px solid #ccc}tr{break-inside:avoid}
+.sup{background:#f1f8f4;border:1.2px solid #2e7d5b;border-radius:2mm;padding:1.5mm 2.5mm;margin-top:2mm;font-size:9.5pt}.card .sup h5{margin:0 0 .8mm;color:#1f6b4a}
+.sup p,.sup ol{margin:0 0 1mm}.sup ol{padding-left:5mm}.sup b.sh{color:#1f6b4a}tr.suprow td{border-bottom:1px solid #ccc}td.suph{font:700 9pt Lexend,sans-serif;color:#1f6b4a;text-align:right}td.sup{border-radius:0;margin:0}
 td:first-child{width:23%}td b.t{font:700 10.5pt Lexend,sans-serif;color:#1f4e8c;display:block}
 td .q{font-style:italic;color:#444;font-size:9pt;font-family:Andika,Lexend,sans-serif}.ptl{font-size:9pt;margin-top:1mm}
 tr.sec td{background:var(--pc,#1f4e8c);color:#fff;font:700 10pt Lexend,sans-serif;padding:1.3mm 2mm}
