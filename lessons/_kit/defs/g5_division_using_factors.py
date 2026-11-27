@@ -94,8 +94,8 @@ def arr(rows, cols, r=16, gap=8):
 
 WARM4 = [
     calc("8 × 7 =", "56", "Multiplication facts", "fluency"),
-    calc("3,248 ÷ 4 =", "812", "Short division", "last week"),
-    Wm(wq("Is 6 a factor of 24? Circle it.") + fr(pick("Yes", "No")), "Yes (6 × 4 = 24)", "Is 6 a factor of 24?", "Factors", "last month"),
+    Wm(wq("A rectangle is 9 cm long and 6 cm wide. Find the perimeter.") + big("{B} cm"), "30", "Perimeter of a 9 cm by 6 cm rectangle: ___ cm", "Measurement", "last week"),
+    Wm(wq("How many lines of symmetry does a square have?") + big("{B}"), "4", "How many lines of symmetry does a square have?", "Geometry", "last month"),
     Wm(wq("Round 3,456,789 to the nearest 100,000.") + big("{B}"), "3,500,000", "Round 3,456,789 to the nearest 100,000.", "Rounding", "last term"),
 ]
 
@@ -145,20 +145,20 @@ L = dict(
         cq("Use factors. 15 = 5 × 3.", "1,275 ÷ 15 =", "85 (1,275 ÷ 5 = 255, 255 ÷ 3 = 85)", stars=2),
         dict(stars=2, prompt="Circle all the ways that find 3,024 ÷ 36.", work=choices(["3,024 ÷ 6 ÷ 6", "3,024 ÷ 18 ÷ 18", "3,024 ÷ 9 ÷ 4", "3,024 ÷ 30 ÷ 6"]),
              a="3,024 ÷ 6 ÷ 6 and 3,024 ÷ 9 ÷ 4 (6 × 6 = 36, 9 × 4 = 36). Answer 84."),
-        dict(stars=3, prompt="A school pays QR 7,200 for 18 laptops. Each laptop costs the same. 1. Find the cost of 1 laptop. 2. Find the cost of 3 laptops.",
+        dict(stars=3, prompt="A school pays QR 7,200 for 18 laptops. Each laptop costs the same. Find the cost of 1 laptop. Then find the cost of 3 laptops.",
              work=frs("1 laptop: QR {B}", "3 laptops: QR {B}"), a="QR 400 (7,200 ÷ 2 = 3,600, 3,600 ÷ 9 = 400); QR 1,200", multistep=True),
         dict(stars=3, prompt="Mo and Dora find 2,560 ÷ 16. Mo divides by 10, then by 6. Dora divides by 4, then by 4. Who is correct? Explain.",
              work=fr(pick("Mo", "Dora")) + fr("2,560 ÷ 16 = {B}"), a="Dora. 4 × 4 = 16, but 10 × 6 = 60. 2,560 ÷ 4 = 640, 640 ÷ 4 = 160."),
     ],
     exit=[
-        cq("Use factors.", "720 ÷ 24 =", "30 (÷ 6, then ÷ 4; or ÷ 12, then ÷ 2)", wide=True),
+        cq("Use factors.", "864 ÷ 24 =", "36 (÷ 4, then ÷ 6: 216, then 36)", wide=True),
         dict(wide=True, prompt="Tommy says: “To find 4,320 ÷ 15, I divide by 5, then by 10.” Is Tommy correct? Circle it.",
              work=mc(["Yes: 5 + 10 = 15", "No: 15 = 3 × 5, so divide by 3, then by 5", "No: divide by 15, then by 1"]),
              a="b) 15 = 3 × 5 (5 × 10 = 50). 4,320 ÷ 15 = 288"),
     ],
 )
 L["student_intro"] = "In this lesson we will divide by a 2-digit number. We use a factor pair: we divide by 1 factor, then by the other."
-finish_warm(L, WARM4, "Give a multiplication chart for box 1, the column method tool for box 2, cubes to make arrays for box 3 and a place value chart for box 4.")
+finish_warm(L, WARM4, "Give a multiplication chart for box 1, a rectangle on squared paper for box 2, a paper square to fold for box 3 and a place value chart for box 4.")
 
 L["guide_src"] = "Guide D · WRM Y6 · Autumn · Block 2 · Step 10 · Division using factors"
 L["guide_url"] = "https://drive.google.com/file/d/1kxubCdrXCXsw2U9mpg-nJxQAVCNq3SLf/view"
@@ -167,7 +167,7 @@ L["guide"] = guide(
     dnm="use a factor PAIR (2 × 7 = 14), never a partition (10 + 4 = 14). Divide the ANSWER of step 1, do not add 2 answers.",
     model="An array of counters to find the factor pairs, then a division chain: the number, ÷ the first factor, the answer, ÷ the second factor.",
     avoid="Long division here; 1 and the number as the pair (it does not help); adding the 2 answers.",
-    strands=["multiplication facts (fluency)", "short division (last week)", "factors (last month)", "rounding (last term)"],
+    strands=["multiplication facts (fluency)", "perimeter (last week)", "symmetry (last month)", "rounding (last term)"],
     checks=["2 × 15, 3 × 10, 5 × 6 = 30.", "390 ÷ 10 = 39.", "840 ÷ 4 = 210 (halve, then halve again)."],
     gate="if children cannot list factor pairs of a 2-digit number, stop. Build arrays of 24 and 30 with counters first.",
     vocab=[("factor", "a number that divides another number exactly"), ("factor pair", "2 factors that multiply to make the number: 3 × 10 = 30"),
@@ -185,7 +185,7 @@ L["guide"] = guide(
     stuck="List the factor pairs first with an array or a multiplication chart, then return to the chain.",
     indep="Check every student's first ★ problem within 2 minutes. Read each problem aloud. Word problems have a grid to work on.",
     skip="Protect: a factor pair, ÷ 1 factor, ÷ the other. Leave Mo and Dora (★★★) until the chain is secure.",
-    exits=["720 ÷ 24 = 30 (÷ 6 ÷ 4, or ÷ 12 ÷ 2).", "Tommy is wrong: 5 × 10 = 50. Use 3 × 5."],
+    exits=["864 ÷ 24 = 36 (÷ 4 ÷ 6, or ÷ 12 ÷ 2).", "Tommy is wrong: 5 × 10 = 50. Use 3 × 5."],
     show="Show Tiny: “2,100 ÷ 14: divide by 10, then by 4.” “Do you agree? Is 10 × 4 = 14? Which factor pair should Tiny use?” (2 and 7.)",
     stems="“The factor pairs of ___ are ___.” “___ = ___ × ___, so I divide by ___, then by ___.” “I divide by the easier factor first.” “It gives the same answer in either order.”",
     support="Counters for arrays, a multiplication chart, the column method tool, grid paper.",
@@ -254,9 +254,102 @@ attach(L, {
           "Circling Mo. Response: “Does 10 × 6 make 16?”", tell="“Multiply the 2 divisors. Do they make 16?”", reveals="Factor pair versus partition."),
     ],
     "exit": [
-        N("In this problem we use factors.", "24 = 6 × 4: 720 ÷ 6 = 120, 120 ÷ 4 = 30.", ["Pick a factor pair.", "Divide twice."], "Read the question aloud.",
-          "Read aloud; no prompting.", "Writing 120. Note it.", reveals="Chooses a factor pair and chains the divisions."),
+        N("In this problem we use factors.", "24 = 4 × 6: 864 ÷ 4 = 216, 216 ÷ 6 = 36.", ["Pick a factor pair.", "Divide twice."], "Read the question aloud.",
+          "Read aloud; no prompting.", "Writing 216. Note it.", reveals="Chooses a factor pair and chains the divisions."),
         N("In this problem we check Tommy.", "5 × 10 = 50, not 15. 15 = 3 × 5.", ["Multiply 5 × 10.", "Circle b)."], "Read the choices aloud.", "Read aloud.",
           "Circling a). Note it.", reveals="Factor pair versus partition."),
     ],
 })
+
+
+# ---------- 26 Nov: visual / concrete support card on every problem + warm-up guides (def-only) ----------
+from lessons import _gd
+
+
+def _S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _add_support(L, S):
+    for sec, lst in S.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, s in zip(L[sec], lst):
+            g = p.get("guide", "")
+            ng = type(g)(g + _gd(support=s))
+            if hasattr(g, "kw"): ng.kw = dict(g.kw, support=s)
+            p["guide"] = ng
+
+
+def DS(n, d, f1, f2, say=None):
+    """divide n by d = f1 × f2: share counters into f1 groups, then share each group into f2; a bar picture."""
+    m = n // f1
+    return _S([f"Build {d} as an array: {f1} rows of {f2}. It shows {d} = {f1} × {f2}.", f"Share {n:,} (place value counters) into {f1} equal groups: {m:,} each.",
+               f"Share one group of {m:,} into {f2} equal groups: {m // f2:,} each."],
+              [f"Bar of {n:,} cut into {f1} parts of {m:,}.", f"Cut one part into {f2}: {m // f2:,}.", f"Check: {m // f2:,} × {d} = {n:,}."],
+              say or f"“{d} = {f1} × {f2}. Dividing by {f1}, then by {f2}, is the same as dividing by {d}.”",
+              [{"k": "barmodel", "mode": "share", "total": n, "groups": f1, "each": "?", "answer": m}, COL(m, f2), ARR(f1, f2)])
+
+
+_add_support(L, {
+    "prereq": [
+        _S(["Take 30 counters.", "Make arrays: 2 rows, 3 rows, 5 rows.", "Count the columns: 15, 10, 6."], ["Draw the 3 arrays of 30."], "“A factor pair multiplies to 30.”", [ARR(2, 15), ARR(3, 10), ARR(5, 6)]),
+        _S(["Show 390 on a place value chart: 3 hundreds, 9 tens.", "Share into 10 groups: each hundred becomes 1 ten, each ten becomes 1 one.", "39 in each group."],
+           ["Draw a bar of 390 cut into 10 parts: 39 each."], "“÷ 10: the digits move 1 place to the right.”", [{"k": "pvchart", "cols": ["H", "T", "O"], "digits": 390}, {"k": "pvchart", "cols": ["H", "T", "O"], "digits": 39}]),
+        _S(["Show 840 with place value counters.", "Halve it: 420.", "Halve again: 210."], ["Bar of 840 in 2 parts (420), then each part in 2 (210)."], "“÷ 4 is halve, then halve again, because 4 = 2 × 2.”",
+           [{"k": "barmodel", "mode": "share", "total": 840, "groups": 4, "each": "?", "answer": 210}, {"k": "pvchart", "cols": ["H", "T", "O"], "digits": 840}]),
+    ],
+    "ido": [
+        _S(["Take 30 counters. Make 3 rows of 10.", "Rebuild as 2 rows of 15 and 5 rows of 6.", "1 row of 30 does not help."], ["Draw each array. Write the pair under it."],
+           "“3 × 10 is the easiest: dividing by 10 is easy.”", [ARR(3, 10), ARR(5, 6)]),
+        DS(390, 30, 10, 3), DS(720, 24, 6, 4, "“6 × 4 = 24 and 12 × 2 = 24. Both routes give 30.”"),
+    ],
+    "wedo": [
+        DS(260, 20, 10, 2),
+        _S(["Build 10 × 4 as an array: it is 40, not 14.", "Build 14 as an array: 2 rows of 7.", "Share 2,100 into 2 groups (1,050), then 1,050 into 7 (150)."],
+           ["Write 10 + 4 = 14 and 10 × 4 = 40 side by side.", "Bar of 2,100 in 2 parts, then 7 parts."], "“A factor pair multiplies to 14. 10 and 4 add to 14.”",
+           [ARR(2, 7), {"k": "barmodel", "mode": "share", "total": 2100, "groups": 2, "each": "?", "answer": 1050}, COL(1050, 7)]),
+        _S(["For each way, build the divisors as an array: 4 × 8, 16 × 16, 2 × 4 × 4 (layers), 30 × 2.", "Count each: is it 32?"], ["Write the product under each way: 32, 256, 32, 60."],
+           "“Only the ways whose divisors multiply to 32 work.”", [ARR(4, 8), {"k": "multchart", "col": 8, "hit": [4, 8]}]),
+        DS(360, 40, 10, 4),
+    ],
+    "youdo": [
+        DS(360, 30, 10, 3), DS(480, 24, 4, 6), DS(240, 60, 10, 6), DS(625, 25, 5, 5), DS(1275, 15, 5, 3),
+        _S(["Build 6 × 6, 18 × 18, 9 × 4 and 30 × 6 on the multiplication chart.", "Keep the ways that make 36."], ["Write the product under each way: 36, 324, 36, 180."],
+           "“Divisors must multiply to 36.”", [ARR(6, 6), ARR(9, 4)]),
+        _S(["Share 72 QR 100 notes into 18 groups: 2 groups first (36 each), then each into 9 (4 each).", "1 laptop: 4 notes = QR 400.", "3 laptops: 3 × 400."],
+           ["Bar of QR 7,200 in 18 equal parts: QR 400 each.", "Shade 3 parts: QR 1,200."], "“18 = 2 × 9. Divide by 2, then by 9. Then multiply by 3.”",
+           [{"k": "barmodel", "mode": "share", "total": 7200, "groups": 18, "each": "?", "unit": "QR", "answer": 400}, COL(3600, 9), {"k": "coins", "bills": [100, 100, 100, 100], "price": "QR 400"}]),
+        _S(["Build 4 × 4 = 16 as an array: a factor pair.", "Build 10 × 6: it is 60.", "Share 2,560 into 4 (640), then 4 (160)."], ["Bar of 2,560 in 4 parts, then each part in 4."],
+           "“Dora's divisors multiply to 16. Mo's make 60.”", [ARR(4, 4), COL(640, 4)]),
+    ],
+    "exit": [
+        DS(864, 24, 4, 6),
+        _S(["Build 5 × 10: it is 50, not 15.", "Build 15 as 3 rows of 5."], ["Write 5 × 10 = 50 and 3 × 5 = 15."], "“A factor pair of 15 is 3 and 5.”", [ARR(3, 5), COL(4320, 5)]),
+    ],
+})
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we multiply 8 × 7.", steps=["Think 8 × 5 = 40.", "8 × 2 = 16.", "40 + 16 = 56."],
+        point="8 groups of 7 is 8 groups of 5 and 8 groups of 2.", ell="Frame: “8 times 7 is ___.”", tier2="Multiplication chart: column 7, down to row 8.",
+        watch="Writing 54 or 48. Response: “8 fives is 40. 8 twos is 16.”", tools=[MC(7), ARR(8, 7)],
+        support=_S(["Make 8 rows of 7 counters.", "Split each row into 5 and 2."], ["Draw an 8 by 7 array split after 5 columns: 40 + 16."], "“8 × 7 = 8 × 5 + 8 × 2.”", [ARR(8, 7)])),
+    _gd(intro="In this box we find the perimeter of a rectangle.", steps=["Add the length and width: 9 + 6 = 15.", "Double it: 30.", "Write 30 cm."],
+        point="The perimeter is the distance all the way around: 2 lengths and 2 widths.", ell="Frame: “The perimeter is ___ cm.”", tier2="Squared paper rectangle to trace around.",
+        watch="Writing 54 (area) or 15. Response: “Go all the way around: 4 sides.”", tools=[{"k": "grid", "cols": 11, "rows": 8}],
+        support=_S(["Make the rectangle with 2 straws of 9 cm and 2 of 6 cm.", "Lay the straws in a line and measure: 30 cm."], ["Draw the rectangle. Label all 4 sides: 9, 6, 9, 6."],
+                   "“9 + 6 + 9 + 6 = 30.”", [{"k": "grid", "cols": 11, "rows": 8}, {"k": "ruler", "unit": "cm", "length": 30, "start": 0, "end": 30}])),
+    _gd(intro="In this box we count the lines of symmetry of a square.", steps=["Fold top to bottom.", "Fold side to side.", "Fold on both diagonals.", "Count: 4."],
+        point="A line of symmetry folds a shape into matching halves; a square folds 4 ways.", ell="Frame: “A square has ___ lines of symmetry.”", tier2="A paper square to fold.",
+        watch="Writing 2 (missing the diagonals). Response: “Try folding corner to corner.”", tools=[{"k": "shapes2d", "shape": "square", "show": ["symmetry"]}],
+        support=_S(["Fold a paper square 4 ways.", "Open it: count the fold lines."], ["Draw a square with its 4 lines of symmetry."], "“Each fold makes matching halves.”",
+                   [{"k": "shapes2d", "shape": "square", "show": ["symmetry"]}])),
+    _gd(intro="In this box we round 3,456,789 to the nearest 100,000.", steps=["Find the hundred thousands before and after: 3,400,000 and 3,500,000.", "Halfway is 3,450,000.", "3,456,789 is past halfway: 3,500,000."],
+        point="We round to the closer hundred thousand; the ten thousands digit 5 means it is halfway or more.", ell="Frame: “3,456,789 is closer to ___.”", tier2="Number line 3,400,000 to 3,500,000.",
+        watch="Writing 3,400,000 or 3,460,000. Response: “Look at the ten thousands: 5 rounds up.”",
+        tools=[{"k": "numberline", "from": 3400000, "to": 3500000, "step": 10000, "labels": [3400000, 3450000, 3500000], "marks": [3456789]}],
+        support=_S(["Show 3,456,789 on a place value chart.", "Look at the ten thousands: 5, so go up."], ["Number line 3,400,000 to 3,500,000. Mark the number and halfway."],
+                   "“It is past halfway, so it rounds up.”", [{"k": "pvchart", "cols": ["M", "HTh", "TTh", "Th", "H", "T", "O"], "digits": 3456789},
+                                                              {"k": "numberline", "from": 3400000, "to": 3500000, "step": 10000, "labels": [3400000, 3450000, 3500000], "marks": [3456789]}])),
+]

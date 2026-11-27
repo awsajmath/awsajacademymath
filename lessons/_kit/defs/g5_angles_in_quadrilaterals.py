@@ -14,10 +14,10 @@ Q = lambda ang, lens, labels, s=155, **k: poly(ang, lens, labels=labels, s=s, **
 
 WARM4 = [
     calc("12 × 8 =", "96", "Multiplication facts", "fluency"),
-    Wm(wq("2 lines cross. One angle is 40°. Find the vertically opposite angle.", None, "{B}°"), "40", "Vertically opposite to 40°?",
+    Wm(wq("2 lines cross. One angle is 40°. Find the vertically opposite angle.", None, "{B}°"), "40", "Find the angle vertically opposite 40°.",
        "Angles", "last week"),
-    Wm(wq("Find the volume. The cuboid is 5 cm by 3 cm by 2 cm.", None, "{B} cm³"), "30", "Volume of 5 × 3 × 2?", "Volume", "last month"),
-    Wm(wq("Find 3/4 of 20.", None, "{B}"), "15", "3/4 of 20 = ___", "Fractions of an amount", "last term"),
+    Wm(wq("Find the volume. The cuboid is 5 cm by 3 cm by 2 cm.", None, "{B} cm³"), "30", "Find the volume: 5 cm × 3 cm × 2 cm.", "Volume", "last month"),
+    Wm(wq("Find 3/4 of 20.", None, "{B}"), "15", "Find 3/4 of 20.", "Fractions of an amount", "last term"),
 ]
 
 L = dict(
@@ -82,8 +82,8 @@ L = dict(
              work=TF + fr("A {B} has 4 equal sides. Its angles are not all 90°."), a="False; rhombus"),
     ],
     exit=[
-        dict(wide=True, prompt="Find angle a.", svg=Q([156, 64, 97, 43], [1.2, 2.2], [156, 64, "a", 43], s=190), work=fr("a = {B}°"), a="97"),
-        dict(wide=True, prompt="Find angle x.", svg=Q([90, 90, 50, 130], [1.6, 2.2], [90, 90, "x", 130]), work=fr("x = {B}°"), a="50"),
+        dict(prompt="Find angle a.", svg=Q([156, 64, 97, 43], [1.2, 2.2], [156, 64, "a", 43], s=190), work=fr("a = {B}°"), a="97"),
+        dict(prompt="Find angle x.", svg=Q([90, 90, 50, 130], [1.6, 2.2], [90, 90, "x", 130]), work=fr("x = {B}°"), a="50"),
     ],
 )
 L["student_intro"] = "In this lesson we will find missing angles in quadrilaterals. The 4 angles sum to 360°."
@@ -130,7 +130,7 @@ attach(L, {
         N("In this problem we recall the triangle sum.", "The 3 angles of a triangle make a straight line: 180°.", ["Think of the torn corners.", "They make a straight line.", "Write 180."],
           "Frame: “The angles in a triangle sum to 180°.”", "Tear the corners of a paper triangle.", "Writing 360. Response: “That is 4 corners. A triangle has 3.”", tools=[AN(180)]),
         N("In this problem we find an angle in a triangle.", "70 + 50 = 120; 180 − 120 = 60°.", ["Add 70 + 50.", "180 − 120.", "Write 60."],
-          "Frame: “180° − 120° = 60°.”", "Bar model: 180 on top.", "Writing 240. Response: “A triangle is 180, not 360.”", tools=[AN(60)]),
+          "Frame: “180° − 120° = 60°.”", "Bar model: 180 on top.", "Writing 240. Response: “A triangle is 180, not 360.”", tools=[{"k": "barmodel", "mode": "partwhole", "whole": 180, "parts": [70, 50, "?"], "answer": 60}, AN(60)]),
         N("In this problem we subtract from 360.", "360 − 285 = 75: count on from 285 to 360.", ["285 + 15 = 300.", "300 + 60 = 360.", "15 + 60 = 75."],
           "Frame: “360 − 285 = 75.”", "Count on with a number line.", "Writing 125. Response: “Count on to 300 first.”",
           tools=[{"k": "numberline", "from": 280, "to": 360, "step": 5, "jumps": [[285, 300, ""], [300, 360, ""]]}]),
@@ -141,7 +141,7 @@ attach(L, {
           tools=[AN(90)]),
         N("In this problem we split a quadrilateral.", "1 line from a vertex makes 2 triangles; 2 × 180° = 360° for any quadrilateral.",
           ["Draw the line from 1 vertex.", "Count the triangles: 2.", "2 × 180 = 360."], "Frame: “2 triangles, so 2 × 180° = 360°.”", "Cut a paper quadrilateral on the line.",
-          "Drawing both lines (4 triangles). Response: “One line only, from one vertex.”", say="“Every quadrilateral is 2 triangles.”", tools=[{"k": "shapes2d"}]),
+          "Drawing both lines (4 triangles). Response: “One line only, from one vertex.”", say="“Every quadrilateral is 2 triangles.”", tools=[{"k": "barmodel", "mode": "equal", "groups": 2, "each": 180, "total": "?", "answer": 360, "unit": "°"}]),
         N("In this problem we find a missing angle.", "90 + 90 + 105 = 285; 360 − 285 = 75°.", ["Add the 3 known angles: 285.", "360 − 285.", "Write 75."],
           "Frame: “The angles I know sum to 285°. 360° − 285° = 75°.”", "Bar model: 360 on top; 90, 90, 105, ? below.", "Writing 255 (360 − 105). Response: “Add ALL the known angles.”",
           say="“Add first, then subtract.”", tools=[BAR([90, 90, 105], 75)]),
@@ -155,7 +155,7 @@ attach(L, {
           ["Add 3 right angles: 270.", "360 − 270 = 90.", "Circle False."], "Frame: “It is false because the 4th angle is 90° too.”", "Draw it on grid paper.",
           "Circling True. Response: “What is left for the 4th angle?”", tools=[AN(90)]),
         N("In this problem we choose a set.", "The 4 angles must sum to 360°: only b) does (100 + 80 + 100 + 80).", ["Add each set.", "Find 360.", "Circle b."],
-          "Frame: “___ + ___ + ___ + ___ = 360, so it works.”", "Add the sets in pairs.", "Circling a) (it looks right). Response: “Add it: 350.”", tools=[AN(360)]),
+          "Frame: “___ + ___ + ___ + ___ = 360, so it works.”", "Add the sets in pairs.", "Circling a) (it looks right). Response: “Add it: 350.”", tools=[{"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [100, 80, 100, 80], "answer": 360}]),
     ],
     "youdo": [
         N("In this problem we find a missing angle.", "90 + 63 + 90 = 243; 360 − 243 = 117°.", ["1. Add the 3 angles.", "2. 360 − 243.", "3. Write 117."],
@@ -170,7 +170,7 @@ attach(L, {
           "Frame: “c is opposite 45°, so c = 45°.”", "Trace opposite angles.", "Writing 135. Response: “Which angle is opposite c?”", tell="“Opposite angles are equal.”", tools=[AN(45)]),
         N("In this problem we circle all that apply.", "A set works when its sum is 360°: 4 × 90, 100 + 100 + 80 + 80 and 150 + 30 + 150 + 30. 120 + 120 + 60 + 90 = 390.",
           ["1. Add each set.", "2. Is it 360?", "3. Circle every set that makes 360."], "Frame: “It sums to 360, so yes.”", "Add in pairs.", "Circling only one. Response: “Circle all.”",
-          tell="“Circle all. Add each set.”", tools=[AN(360)]),
+          tell="“Circle all. Add each set.”", tools=[{"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [120, 120, 60, 90], "answer": 390}]),
         N("In this problem there is no picture.", "85 + 95 + 120 = 300; 360 − 300 = 60°.", ["1. Add the 3 angles on the grid.", "2. 360 − 300.", "3. Write 60."],
           "Frame: “The angles I know sum to 300°.”", "Sketch a quadrilateral and label it.", "Writing 300 (the sum). Response: “Now take it from 360.”",
           tell="“Write the sum first, then subtract.”", tools=[BAR([85, 95, 120], 60)]),
@@ -180,7 +180,7 @@ attach(L, {
         N("In this problem we check Tiny.", "A rhombus has 4 equal sides but angles 61° and 119°: equal sides do not make right angles.",
           ["1. Look at the angles: 61°, 119°.", "2. Not 90°.", "3. Circle False. Write rhombus."], "Frame: “It is false because a rhombus has 4 equal sides but no right angles.”",
           "Push a square of straws into a rhombus.", "Circling True. Response: “Are the angles 90°?”", tell="“Look at the angles, not the sides.”",
-          reveals="Separates equal sides from equal angles. Skip if overloaded.", tools=[{"k": "shapes2d"}]),
+          reveals="Separates equal sides from equal angles. Skip if overloaded.", tools=[{"k": "shapes2d", "shapes": ["rhombus", "square"], "show": ["angles"]}, AN(61)]),
     ],
     "exit": [
         N("In this problem we find a missing angle.", "64 + 156 + 43 = 263; 360 − 263 = 97°.", ["Add, then subtract from 360."], "Read the question aloud.",
@@ -189,3 +189,107 @@ attach(L, {
           "Read aloud.", "Forgetting a right angle. Note it.", reveals="Uses right-angle marks."),
     ],
 })
+
+
+# ---- 26 Nov additions: Visual / concrete support card on every problem + warm-up notes (qw6 part 3) ----
+from lessons import _gd
+
+
+def _S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _miss(known, ans, x="x"):
+    tot = sum(known); ks = " + ".join(str(k) for k in known)
+    return _S([f"Draw the quadrilateral on paper. Tear off the 4 corners.", "Fit the corners round a dot: they make a full turn, 360°.",
+               f"The known corners {ks} make {tot}°. The gap left is {x}."],
+              [f"Draw a bar for 360°. Split it into {ks} and ?.", f"{tot} + ? = 360, so ? = {ans}°."],
+              "“The 4 angles fill a full turn, so they sum to 360°.”", [BAR(list(known), ans), AN(ans)])
+
+
+SUP = {
+    "prereq": [
+        _S(["Cut out a paper triangle. Tear off the 3 corners.", "Put the corners side by side on a ruler edge.", "They make a straight line: 180°."],
+           ["Draw a triangle. Color the 3 angles.", "Draw the 3 colored angles in a row on a straight line."], "“3 corners make a straight line, a half turn.”", [AN(180)]),
+        _S(["Tear the 3 corners off a paper triangle with 70° and 50° marked.", "Put them on a straight line: 70 + 50 = 120.", "The third corner fills the rest: 60°."],
+           ["Draw a bar for 180°. Split it into 70, 50 and ?.", "180 − 120 = 60."], "“The 3 angles make a straight line, 180°.”",
+           [{"k": "barmodel", "mode": "partwhole", "whole": 180, "parts": [70, 50, "?"], "answer": 60}]),
+        _S(["Count on with base-10: 285 + 5 = 290, + 10 = 300.", "Add 6 tens: 360.", "Count what you added: 5 + 10 + 60 = 75."],
+           ["Draw a number line from 285 to 360.", "Jump to 300 (15), then to 360 (60). 15 + 60 = 75."], "“Subtract by counting on to 360.”",
+           [{"k": "numberline", "from": 280, "to": 360, "step": 5, "jumps": [[285, 300, "+ 15"], [300, 360, "+ 60"]]}]),
+    ],
+    "ido": [
+        _S(["Take 4 square paper corners (right angles).", "Fit them round a dot: no gap.", "4 × 90° = 360°, a full turn."],
+           ["Draw a square. Mark the 4 right angles.", "Draw a bar of 4 equal parts of 90: 360."], "“4 right angles make a full turn.”",
+           [{"k": "barmodel", "mode": "equal", "groups": 4, "each": 90, "total": "?", "answer": 360}, AN(90)]),
+        _S(["Cut out a paper quadrilateral. Cut on 1 line from a vertex to the opposite vertex.", "Now there are 2 triangles.", "Each triangle is 180°: 180 + 180 = 360."],
+           ["Draw the quadrilateral and the red line.", "Shade one triangle. Write 180° in each triangle."], "“Every quadrilateral splits into 2 triangles.”",
+           [{"k": "barmodel", "mode": "equal", "groups": 2, "each": 180, "total": "?", "answer": 360}]),
+        _miss([90, 90, 105], 75),
+    ],
+    "wedo": [
+        _miss([87, 113, 91], 69, "y"),
+        _S(["Cut out a paper parallelogram. Cut it on the line from corner to corner.", "Turn one triangle round: it fits on the other.", "So opposite angles match: x = 80°."],
+           ["Draw the parallelogram. Color 80° and x the same color.", "Check: 80 + 100 + 80 + 100 = 360."], "“Opposite angles of a parallelogram are equal.”",
+           [AN(80), {"k": "shapes2d", "shape": "parallelogram", "show": ["angles"]}]),
+        _S(["Make 3 right angles with paper corners. Fit them round a dot.", "The gap left is a quarter turn: 90°.", "So the 4th angle is a right angle too."],
+           ["Draw a bar for 360. Split into 90, 90, 90 and ?.", "360 − 270 = 90."], "“3 right angles leave room for 1 more right angle.”",
+           [BAR([90, 90, 90], 90), AN(90)]),
+        _S(["Write each set on a card.", "Add each set with base-10: only 100 + 80 + 100 + 80 makes 360.", "The others make 350, 370 and 280."],
+           ["Draw a bar of 360 under each set's bar.", "Circle the set that fits exactly."], "“The 4 angles must sum to 360°.”",
+           [{"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [100, 80, 100, 80], "answer": 360}]),
+    ],
+    "youdo": [
+        _miss([90, 63, 90], 117, "a"),
+        _miss([70, 110, 80], 100),
+        _miss([57, 123, 123], 57, "b"),
+        _S(["Cut out a paper parallelogram. Cut it corner to corner.", "Turn one triangle: 45° fits on c.", "c = 45°."],
+           ["Color the 2 opposite angles the same color.", "Check: 45 + 135 + 45 + 135 = 360."], "“Opposite angles of a parallelogram are equal.”",
+           [AN(45), {"k": "shapes2d", "shape": "parallelogram", "show": ["angles"]}]),
+        _S(["Write each set on a card.", "Add each set in pairs: 90 + 90 + 90 + 90, 100 + 100 + 80 + 80, 150 + 30 + 150 + 30 make 360.", "120 + 120 + 60 + 90 = 390: too much."],
+           ["Draw a 360 bar. Draw each set's bar under it.", "Circle every set that fits exactly."], "“A set works only if its sum is 360°.”",
+           [{"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [120, 120, 60, 90], "answer": 390}]),
+        _miss([85, 95, 120], 60),
+        _S(["Fold a paper kite on its line of symmetry: the 2 x angles match.", "Tear off 104° and 68°: together 172°. The rest of the full turn is 188°.", "Share 188° into 2 equal angles: 94° each."],
+           ["Draw a bar for 360. Parts: 104, 68, x, x.", "360 − 172 = 188. 188 ÷ 2 = 94."], "“Same letter, same size: the 2 x angles share what is left.”",
+           [BAR([104, 68], 188), {"k": "barmodel", "mode": "share", "total": 188, "groups": 2, "each": "?", "answer": 94}]),
+        _S(["Make a square from 4 equal straws.", "Push it over: it is a rhombus. The sides stay equal.", "The angles change to 61° and 119°: not 90°."],
+           ["Draw a square and a rhombus with the same side.", "Mark the angles: 90° and 61°, 119°."], "“Equal sides do not mean right angles.”",
+           [{"k": "shapes2d", "shapes": ["rhombus", "square"], "show": ["angles"]}, AN(61)]),
+    ],
+    "exit": [
+        _miss([64, 156, 43], 97, "a"),
+        _miss([90, 90, 130], 50),
+    ],
+}
+for _k, _lst in SUP.items():
+    assert len(_lst) == len(L[_k]), (_k, len(_lst), len(L[_k]))
+    for _p, _s in zip(L[_k], _lst):
+        _p["guide"] = _p["guide"] + _gd(support=_s)
+L["exit"][0]["guide"] = _gd(tools=[BAR([64, 156, 43], 97)]) + L["exit"][0]["guide"]
+L["exit"][1]["guide"] = _gd(tools=[BAR([90, 90, 130], 50)]) + L["exit"][1]["guide"]
+
+L["warm4_guides"] = [
+    _gd(intro="We multiply 12 by 8.", steps=["Split 12 into 10 and 2.", "10 × 8 = 80. 2 × 8 = 16.", "80 + 16 = 96."], point="12 groups of 8 is 10 groups of 8 and 2 more groups of 8.",
+        ell="Frame: “12 times 8 is ___.”", tier2="Read the chart down the 8 column.", watch="Writing 86. Response: “10 × 8 and 2 × 8. Add both.”",
+        tools=[{"k": "multchart", "col": 8, "hit": [12, 8]}, {"k": "array", "rows": 8, "cols": 12, "split": 10, "showTotal": True}],
+        support=_S(["Build 8 rows of 12 cubes.", "Split each row into 10 and 2.", "Count 80 and 16: 96."], ["Draw an area model 12 by 8. Split 12 into 10 and 2.", "80 + 16 = 96."],
+                   "“12 is 10 and 2, so 12 eights is 10 eights and 2 eights.”", [{"k": "array", "rows": 8, "cols": 12, "split": 10, "showTotal": True}])),
+    _gd(intro="We find a vertically opposite angle.", steps=["Find the angle across the cross.", "Vertically opposite angles are equal.", "Write 40."],
+        point="Each angle and its neighbor make a straight line, 180°, so the 2 opposite angles are both 180 − 140 = 40.",
+        ell="Frame: “Vertically opposite angles are equal.”", tier2="Cross 2 straws and point to the opposite angle.", watch="Writing 140. Response: “That one is next to 40. Which one is across?”",
+        tools=[AN(40)], support=_S(["Cross 2 straws. Make one angle 40°.", "Turn the straws: the angle across the cross is the same size."],
+                                   ["Draw 2 crossing lines. Color 40° and the angle across it the same color."], "“Across the cross, the angles match.”", [AN(40), AN(140)])),
+    _gd(intro="We find the volume of a cuboid.", steps=["1 layer: 5 × 3 = 15 cubes.", "2 layers: 15 × 2 = 30.", "Write 30 cm³."], point="Volume counts the cubes inside: one layer, then the number of layers.",
+        ell="Frame: “The volume is ___ cubic centimeters.”", tier2="Build it with cubes.", watch="Adding 5 + 3 + 2 = 10. Response: “Count the cubes in 1 layer.”",
+        tools=[{"k": "volume", "l": 5, "w": 3, "h": 2, "layers": True}],
+        support=_S(["Build a layer of 5 by 3 cubes: 15.", "Put a second layer on top: 30 cubes."], ["Draw the cuboid. Draw the layer lines.", "15 + 15 = 30."],
+                   "“1 layer is 15 cubes. 2 layers are 30 cubes.”", [{"k": "volume", "l": 5, "w": 3, "h": 2, "layers": True}])),
+    _gd(intro="We find a fraction of an amount.", steps=["Share 20 into 4 equal parts: 5 each.", "Take 3 parts: 3 × 5.", "Write 15."], point="The denominator 4 shares 20 into 4 equal parts; the numerator 3 takes 3 of them.",
+        ell="Frame: “3 fourths of 20 is ___.”", tier2="Share 20 counters into 4 groups.", watch="Writing 5 (only 1 part). Response: “How many parts do we take? 3.”",
+        tools=[{"k": "barmodel", "mode": "share", "total": 20, "groups": 4, "each": 5}, {"k": "counters", "n": 20, "rows": 5}],
+        support=_S(["Share 20 counters into 4 equal groups: 5 in each.", "Take 3 groups: 15."], ["Draw a bar for 20 split into 4 equal parts.", "Shade 3 parts: 5 + 5 + 5 = 15."],
+                   "“4 equal parts, take 3 of them.”", [{"k": "barmodel", "mode": "share", "total": 20, "groups": 4, "each": 5}, {"k": "counters", "n": 20, "rows": 5}])),
+]

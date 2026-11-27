@@ -42,7 +42,7 @@ L = dict(
     ),
     ido=[
         dict(prompt="Use the Gattegno chart. What is 3 ÷ 10? What is 80 ÷ 100?",
-             svg=gattegno(ring=["3", "0.3", "80", "0.8"], arrows=[("3", "0.3", "÷ 10"), ("80", "0.8", "÷ 100")]),
+             svg=gattegno(ring=["3", "0.3", "80", "0.8"], arrows=[("3", "0.3", "÷ 10"), ("80", "0.8", "÷ 100")], cw=62, rh=50, fs=27),
              work=S("3 ÷ 10 = □", "80 ÷ 100 = □"), a="0.3 and 0.8",
              notes="DO: Point to 3. SAY: “÷ 10 goes down 1 row: 0.3.” “0.3 is one-tenth the size of 3.” Then 80: “÷ 100 is ÷ 10, then ÷ 10 again: down 2 rows. 0.8.” ASK: “Bigger or smaller?” Smaller."),
         dict(prompt="Work out 210 ÷ 10. Watch the digits move.",
@@ -86,7 +86,7 @@ L = dict(
         dict(stars=2, prompt="Find the missing numbers.",
              work=S("332 ÷ □ = 0.332", "□ ÷ 10 = 5.09", "20.7 ÷ 100 = □"), a="1,000. 50.9. 0.207."),
         dict(stars=2, prompt="Complete the chain. Then work out 586 ÷ 1,000.",
-             svg=chain(["586", None, None, None], ["÷ 10", "÷ 10", "÷ 10"], fs=26, gap=80, minw=88),
+             svg=chain(["586", None, None, None], ["÷ 10", "÷ 10", "÷ 10"], fs=34, bh=90, gap=80, minw=96),
              work=S("586 ÷ 1,000 = □"), a="58.6, 5.86, 0.586. 586 ÷ 1,000 = 0.586 (÷ 10 ÷ 10 ÷ 10 = ÷ 1,000)."),
         dict(stars=3, prompt="Dexter says: “5,400 ÷ 100 = 54.00.” Is Dexter correct? Explain.",
              svg=svg.speech("Dexter", "5,400 ÷ 100 = 54.00", 230),
@@ -265,7 +265,7 @@ L["youdo"][6] = dict(stars=3, prompt="Circle True or False for each one.",
 L["student_intro"] = "In this lesson we will divide by 10, 100 and 1,000. The digits move to the right."
 L["warm4"] = [
     dict(q=calc("56 ÷ 7 ="), a="8", slide="56 ÷ 7 = ___", strand="Divide", when="fluency", calc=True),
-    dict(q=calc("3.4 × 100 ="), a="340", slide="3.4 × 100 = ___", strand="Decimals", when="last week", calc=True),
+    dict(q=calc("34 × 100 ="), a="3,400", slide="34 × 100 = ___", strand="Multiply", when="last week", calc=True),
     dict(q=calc("1,000 − 368 ="), a="632", slide="1,000 − 368 = ___", strand="Subtract", when="last month", calc=True),
     dict(q=f'Circle the triangle with a right angle.{choices(["right", "acute", "obtuse"])}', a="right",
          slide="A triangle has one right angle. Is it right, acute or obtuse?", strand="Geometry", when="last term", calc=False),
@@ -292,3 +292,86 @@ add_tools(L, "youdo", [[PV("64", C[2:5])], [PV("48", C[2:6])], [PV("35", C[2:6])
 add_tools(L, "exit", [[PV("506", C[1:6])], [PV("63", C[2:6])]])
 big_boxes(L)
 L["warm"] = []  # replaced by warm4 (the old rows held slash fractions)
+
+
+# ---------- 26 Nov: Visual / concrete support card on every problem + warm-up guides (QA qw6 part 4)
+from lessons import _gd as _gd26
+def _S(c, v, s, t, i=None):
+    return dict(concrete=c, visual=v, say=s, tools=t, **({"ideas": i} if i else {}))
+def _DV(n, d, ans, cols, k):
+    pl = {10: "1 place", 100: "2 places", 1000: "3 places"}[d]
+    return _S([f"Put {n} on a place value chart with counters.", f"Slide every counter {pl} to the right (each place is 10 times smaller).", f"Put a 0 in any empty place up to the ones. Read: {ans}."],
+              [f"Write {n} on a chart.", f"Draw an arrow from each digit, {pl} right.", f"Read the new number: {ans}."],
+              f"“÷ {d:,}: every digit is worth {k} the size, so it moves {pl} right.”", [PV(n, cols)])
+_T = {10: "one-tenth", 100: "one-hundredth", 1000: "one-thousandth"}
+_SUP = {
+    "prereq": [
+        _S(["Put 3.2 on a place value chart with counters.", "× 100: slide each counter 2 places left.", "Fill the ones with 0: 320."], ["Draw arrows 2 places left from 3 and 2."],
+           "“× 100 makes each digit 100 times bigger.”", [PV("3.2", C[1:5])]),
+        _S(["Put 5.06 on a chart with counters.", "Count the places right of the point: tenths (0), hundredths (6)."], ["Label the columns O, t, h.", "The 6 is in the hundredths: 0.06."],
+           "“6 hundredths is 0.06.”", [PV("5.06", ["O", "t", "h"]), {"k": "decimalgrid", "shaded": 6}]),
+        _DV("4,200", 100, "42", C[:4], _T[100]),
+    ],
+    "ido": [
+        _S(["Put 3 ones counters on a chart. Exchange each for 10 tenths and share by 10: 3 tenths.", "Put 8 tens counters. ÷ 100: slide 2 places right: 8 tenths."],
+           ["On the Gattegno chart: 3 down 1 row is 0.3.", "80 down 2 rows is 0.8."], "“Each row down is ÷ 10.”", [PV("3", ["O", "t"]), PV("80", ["T", "O", "t"])]),
+        _DV("210", 10, "21", C[1:5], _T[10]),
+        _DV("210", 1000, "0.21", C[1:6], _T[1000]),
+    ],
+    "wedo": [
+        _DV("43.4", 100, "0.434", C[2:7], _T[100]),
+        _S(["Put 123 on a chart with counters.", "Slide all counters 1 place right, then again, then again.", "Read each time: 12.3, 1.23, 0.123."],
+           ["Write the 4 answers under each other.", "Line up the digits 1, 2, 3: they move right each time."], "“Same digits, 1 more place right each time.”", [PV("123", C[1:7])]),
+        _S(["Share 40.8 into 2 equal groups with counters: 20.4.", "Then slide the counters 1 place right: 2.04."], ["Draw the chain: 40.8 → ÷ 2 → 20.4 → ÷ 10 → 2.04."],
+           "“20 is 2 × 10, so ÷ 20 is ÷ 2 then ÷ 10.”", [{"k": "barmodel", "mode": "share", "total": 40.8, "groups": 2, "each": 20.4}, PV("20.4", C[2:6])]),
+        _S(["Put 5.7 on one chart and 57 on another.", "Slide 5.7 one place right; slide 57 two places right.", "Both show 0.57."], ["Draw both charts. Compare the digits."],
+           "“Work out each side, then compare.”", [PV("5.7", C[3:6]), PV("57", C[2:6])]),
+    ],
+    "youdo": [
+        _DV("64", 10, "6.4", C[2:5], _T[10]),
+        _DV("48", 100, "0.48", C[2:6], _T[100]),
+        _DV("35", 100, "0.35", C[2:6], _T[100]),
+        _S(["Put each number on a chart with counters.", "Slide 1, 3 or 2 places right.", "Fill empty places up to the ones with 0: 2.9, 0.614, 0.075."],
+           ["Draw arrows on a chart for each line."], "“Count the zeros in what you divide by: that many places.”", [PV("29", C[2:5]), PV("614", C[1:7]), PV("7.5", C[3:6])]),
+        _S(["Put 332 and 0.332 on one chart: the digits moved 3 places: ÷ 1,000.", "For □ ÷ 10 = 5.09, slide 5.09 one place LEFT: 50.9.", "20.7: slide 2 places right: 0.207."],
+           ["Write both numbers on one chart.", "Count the places between them."], "“Undo ÷ 10 with × 10.”", [PV("332", C[1:7]), PV("5.09", C[2:6]), PV("20.7", C[2:7])]),
+        _S(["Put 586 on a chart.", "Slide the counters 1 place right 3 times: 58.6, 5.86, 0.586."], ["Draw the chain with ÷ 10 on each arrow.", "3 steps of ÷ 10 is ÷ 1,000."],
+           "“÷ 10 three times is ÷ 1,000.”", [PV("586", C[1:7])]),
+        _S(["Check each with counters on a chart.", "64 ÷ 10: 1 place: 6.4. 5,400 ÷ 100: 2 places: 54. 7 ÷ 1,000: 3 places: 0.007."],
+           ["Draw arrows for each one.", "Compare with the given answer."], "“Do it, then compare.”", [PV("64", C[2:5]), PV("5400", C[:5]), PV("7", C[3:])]),
+        _DV("3,006", 100, "30.06", C[:6], _T[100]),
+    ],
+    "exit": [
+        _S(["Put 506 on a chart. Slide 2 places right: 5.06.", "Put 2.4 on a chart. Slide 2 places right: 0.024."], ["Draw arrows 2 places right for each."],
+           "“The 0 moves too.”", [PV("506", C[1:6]), PV("2.4", C[3:7])]),
+        _DV("63", 100, "0.63", C[2:6], _T[100]),
+    ],
+}
+for _k, _rows in _SUP.items():
+    assert len(_rows) == len(L[_k]), (_k, len(_rows), len(L[_k]))
+    for _p, _s in zip(L[_k], _rows):
+        _p["guide"] = _p["guide"] + _gd26(support=_s)
+L["warm4_guides"] = [
+    _gd26(intro="In this box we divide 56 by 7.", steps=["Think: 7 × ? = 56.", "7 × 8 = 56.", "56 ÷ 7 = 8."], point="Division undoes multiplication: 56 shared into 7 groups is 8 each.",
+          ell="Frame: “56 divided by 7 is ___.”", tier2="Multiplication chart, column 7.", watch="Writing 7 or 9. Response: “Check: 7 × 8 = ?”",
+          tools=[{"k": "multchart", "col": 7, "hit": [8, 7]}],
+          support=_S(["Take 56 counters.", "Share them into 7 groups: 8 each."], ["Draw a 7 by 8 array.", "Count one row: 8."], "“7 groups of 8 make 56.”",
+                     [{"k": "equalgroups", "groups": 7, "each": 8, "total": 56}])),
+    _gd26(intro="In this box we multiply 34 by 100.", steps=["× 100: each digit is 100 times bigger.", "Move each digit 2 places left.", "Fill the tens and ones with 0: 3,400."],
+          point="34 hundreds is 3,400: each digit is worth 100 times more.", ell="Frame: “34 times 100 is ___.”", tier2="Place value chart with counters.",
+          watch="Writing 340 (1 place). Response: “× 100 is 2 places.”", tools=[PV("34", C[:4])],
+          support=_S(["Put 34 on a chart with counters.", "Slide each counter 2 places left.", "Fill empty places with 0: 3,400."], ["Draw arrows 2 places left."],
+                     "“34 hundreds is 3,400.”", [PV("34", C[:4])])),
+    _gd26(intro="In this box we subtract 368 from 1,000.", steps=["Count on from 368 to 370 (2), to 400 (30), to 1,000 (600).", "2 + 30 + 600 = 632."],
+          point="Counting on finds the difference without many exchanges across the zeros.", ell="Frame: “1,000 take away 368 is ___.”", tier2="Number line 368 to 1,000.",
+          watch="Writing 768 (took the smaller digit from the bigger). Response: “Count on from 368.”", tools=[{"k": "numberline", "from": 300, "to": 1000, "step": 50, "marks": [368, 370, 400, 1000]}],
+          support=_S(["Make 1,000 with a thousand block. Exchange it for 10 hundreds, then tens and ones.", "Take away 368. Count: 632."], ["Number line: jumps of 2, 30 and 600 from 368 to 1,000."],
+                     "“Count on to find the difference.”", [{"k": "numberline", "from": 300, "to": 1000, "step": 50, "marks": [368, 370, 400, 1000]}, {"k": "column", "op": "-", "a": "1,000", "b": 368}])),
+    _gd26(intro="In this box we name a triangle with a right angle.", steps=["A right angle is a square corner.", "The triangle has one: a right triangle."],
+          point="We name triangles by their biggest angle: a square corner makes a right triangle.", ell="Frame: “It is a ___ triangle.”", tier2="A paper square corner to test.",
+          watch="Circling acute. Response: “Does it have a square corner?”", tools=[{"k": "shapes2d", "shapes": ["right triangle", "triangle"]}],
+          support=_S(["Fold a paper corner to make a square corner.", "Fit it in the corner of a right triangle: it fits."], ["Draw a right triangle. Mark the square corner."],
+                     "“A square corner is a right angle.”", [{"k": "shapes2d", "shapes": ["right triangle"]}, {"k": "angle", "deg": 90}])),
+]
+for _w, _g in zip(L["warm4"], L["warm4_guides"]):
+    _w["guide"] = _g

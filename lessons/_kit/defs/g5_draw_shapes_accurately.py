@@ -22,9 +22,9 @@ def sketch(A, B, base, fs=46):
 
 WARM4 = [
     calc("9 × 6 =", "54", "Multiply", "fluency"),
-    Wm(wq("A triangle has angles 90° and 35°. Find the 3rd angle.", None, "{B}°"), "55", "180 − 90 − 35 = ___", "Angles", "last week"),
-    Wm(wq("Read the protractor.", protractor(65, R=150, fs=16), "{B}°"), "65", "Read the protractor: ___°", "Angles", "last month"),
-    Wm(wq("Find 3/4 of 20.", None, "{B}"), "15", "3/4 of 20 = ___", "Fractions", "last term"),
+    Wm(wq("A rectangle is 8 cm by 5 cm. Find its perimeter.", None, "{B} cm"), "26", "Find the perimeter of a rectangle 8 cm by 5 cm.", "Perimeter", "last month"),
+    Wm(wq("Round 6,482 to the nearest 100.", None, "{B}"), "6,500", "Round 6,482 to the nearest 100.", "Rounding", "last term"),
+    Wm(wq("Find 2/5 of 30.", None, "{B}"), "12", "Find 2/5 of 30.", "Fractions", "last term"),
 ]
 
 L = dict(
@@ -77,12 +77,12 @@ L = dict(
              work=frs("180 − 30 − 80 = {B}", "The 3rd angle should be {B}°."), multistep=False, a="70; 70"),
     ],
     exit=[
-        dict(wide=True, prompt="Draw a triangle. The base is 5 cm. The angles at the base are 45° and 70°.", svg=None, work=DB + fr("The 3rd angle is {B}°."), a="65"),
-        dict(wide=True, prompt="Which tool do you use to draw a 45° angle? Circle.", work=mc(["a ruler", "a protractor", "squared paper"]), a="b) a protractor"),
+        dict(prompt="Draw a triangle. The base is 5 cm. The angles at the base are 45° and 70°.", svg=None, work=DB + fr("The 3rd angle is {B}°."), a="65"),
+        dict(prompt="Which tool do you use to draw a 45° angle? Circle.", work=mc(["a ruler", "a protractor", "squared paper"]), a="b) a protractor"),
     ],
 )
 L["student_intro"] = "In this lesson we will draw shapes accurately. We use squared paper, a ruler and a protractor."
-finish_warm(L, WARM4, "Give a multiplication chart for box 1, a bar of 180 for box 2, the protractor tool for box 3 and 20 counters for box 4.")
+finish_warm(L, WARM4, "Give a multiplication chart for box 1, squared paper for box 2, a number line from 6,400 to 6,500 for box 3 and 30 counters for box 4.")
 
 L["guide_src"] = "Guide D · WRM Y6 · Summer · Block 1 · Step 10 · Draw shapes accurately"
 L["guide_url"] = "https://drive.google.com/file/d/17yly07ZLxbyyROU8mfFSoKQuwNMuuw3g/view"
@@ -91,7 +91,7 @@ L["guide"] = guide(
     dnm="Draw the base first. Protractor center on the vertex, 0 on the line, read the scale that starts at 0. Label and check: the 3rd angle = 180 − the 2 angles.",
     model="Ruler draws the 8 cm base, then the protractor at each end marks 30° and 80°, then join.",
     avoid="Freehand sketching. Reading the wrong protractor scale. Skipping the label and check step.",
-    strands=["multiply (fluency)", "angles (last week)", "measuring angles (last month)", "fractions (last term)"],
+    strands=["multiply (fluency)", "perimeter (last month)", "rounding (last term)", "fractions (last term)"],
     checks=["The pencil is 7 cm.", "Read 50° on a protractor.", "180 − 30 − 80 = 70."],
     gate="if students cannot read a protractor from 0 on either scale, practice measuring acute and obtuse angles first.",
     vocab=[("accurate", "exactly the right size"), ("vertex", "a corner where 2 lines meet"), ("protractor", "a tool to measure and draw angles")],
@@ -177,3 +177,100 @@ attach(L, {
           reveals="Chooses the right tool."),
     ],
 })
+
+
+# ---- 26 Nov additions: Visual / concrete support card on every problem + warm-up notes (qw6 part 3) ----
+from lessons import _gd
+
+
+def _S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _tri(base, A, B):
+    C = 180 - A - B
+    return _S([f"Lay a straw {base} cm long on the table (use a ruler from 0).", f"Put a paper angle of {A}° at the left end and {B}° at the right end; lay a straw along each arm.",
+               f"Slide the straws until they meet: the top angle is {C}°."],
+              [f"Draw the base {base} cm first. Mark {A}° and {B}° with the protractor.", f"Join the arms. Check: 180 − {A} − {B} = {C}."],
+              "“The base is the line both angles stand on, so it comes first.”",
+              [RU(base), PR(A), PR(B), {"k": "barmodel", "mode": "partwhole", "whole": 180, "parts": [A, B, "?"], "answer": C}])
+
+
+def _grid(c, r, what):
+    return _S([f"Build it on a geoboard: {what}.", "The pegs are in rows and columns, so the corners are right angles."],
+              [f"On squared paper, count {c} squares along and {r} squares up from one corner.", "Join with a ruler."],
+              "“Count the spaces, not the lines.”", [{"k": "grid", "cols": max(12, c + 2), "rows": max(8, r + 2)}, {"k": "geoboard"}])
+
+
+SUP = {
+    "prereq": [
+        _S(["Lay a real pencil on a ruler with its end at 0.", "Read the number at the other end: 7."], ["Draw the ruler. Count the 1 cm spaces from 0 to 7."], "“Start at 0. Count spaces.”", [RU(7)]),
+        _S(["Open a paper angle to match. Lay a protractor on it, center on the corner, 0 on one arm.", "Follow the scale that starts at 0: 50."], ["Trace the scale from 0 with a finger up to the arm."],
+           "“Read the scale that starts at 0 on your line.”", [PR(50)]),
+        _S(["Show 180 with base-10: 1 hundred, 8 tens.", "Take away 3 tens and 8 tens: 7 tens are left."], ["Draw a bar of 180: 30, 80 and ?. ? = 70."], "“Take both parts from the whole.”",
+           [{"k": "barmodel", "mode": "partwhole", "whole": 180, "parts": [30, 80, "?"], "answer": 70}]),
+    ],
+    "ido": [
+        _grid(6, 4, "a band 6 pegs along and 4 up"),
+        _tri(8, 30, 80),
+        _S(["Tear the 3 corners off your paper triangle.", "Put them on a straight line: 30 + 80 + the top fill 180°.", "The top corner is 70°."],
+           ["Draw a bar of 180: 30, 80, ?.", "Measure the top angle: about 70°."], "“The 3 angles make a straight line, so the top must be 70°.”",
+           [PR(70), {"k": "barmodel", "mode": "partwhole", "whole": 180, "parts": [30, 80, "?"], "answer": 70}]),
+    ],
+    "wedo": [
+        _grid(5, 3, "a band 5 pegs along and 3 up from one corner, then across"),
+        _S(["Hold the 50° and 60° paper angles. Ask: what do they sit on?", "Both sit on the 6 cm straw: lay it first."], ["Number the sketch: 1 the base, 2 the 50°, 3 the 60°, 4 join."],
+           "“Angles need a line to stand on.”", [RU(6), PR(50)]),
+        _tri(6, 50, 60),
+        _S(["Open the angle tool to 100° at one end and 90° at the other end of a straw.", "The arms go apart: they never meet."], ["Draw a bar of 180. 100 + 90 = 190 does not fit."],
+           "“3 angles of a triangle make 180°. 190° is too much.”", [PR(100), {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [100, 90], "answer": 190}]),
+    ],
+    "youdo": [
+        _grid(5, 5, "a band 5 pegs on every side"),
+        _grid(4, 6, "a band 4 pegs along and 6 up from one corner, then across"),
+        _S(["Lay a 7 cm straw from 0 on a ruler.", "Put a 70° paper angle at one end. Lay a second straw on its arm."], ["Draw 7 cm. Protractor center on the end, 0 on the line, dot at 70. Join."],
+           "“70° is acute: smaller than a square corner.”", [RU(7), PR(70)]),
+        _tri(7, 40, 60),
+        _S(["Make each pair with the angle tool on a straw: 90° + 95° and 120° + 70° open apart.", "60° and 60° lean in and meet."], ["Draw a 180 bar under each pair. Only 60 + 60 = 120 fits."],
+           "“The 2 angles must be less than 180° together.”", [{"k": "barmodel", "mode": "partwhole", "whole": 180, "parts": [60, 60, "?"], "answer": 60}]),
+        _S(["Take 12 square tiles. Make rectangles: 1 by 12, 2 by 6, 3 by 4.", "Count the edge of each: 26, 16, 14. Keep 3 by 4."], ["Draw each rectangle on squared paper. Write area and perimeter."],
+           "“Area counts the squares inside. Perimeter counts around the edge.”", [{"k": "areatiles", "cols": 4, "rows": 3}, {"k": "grid", "cols": 12, "rows": 8}]),
+        _tri(6, 65, 65),
+        _S(["Tear the corners off a correct 30°, 80° triangle: the top is 70°.", "Mo's 80° is too big: 30 + 80 + 80 = 190."], ["Draw a 180 bar: 30, 80, ?. ? = 70, not 80."],
+           "“The 3 angles must sum to 180°.”", [PR(70), {"k": "barmodel", "mode": "partwhole", "whole": 180, "parts": [30, 80, "?"], "answer": 70}]),
+    ],
+    "exit": [
+        _tri(5, 45, 70),
+        _S(["Hold a ruler, a protractor and squared paper.", "Which one has degrees on it? The protractor."], ["Draw a protractor and a 45° angle on it."], "“Lengths: ruler. Angles: protractor.”", [PR(45)]),
+    ],
+}
+for _k, _lst in SUP.items():
+    assert len(_lst) == len(L[_k]), (_k, len(_lst), len(L[_k]))
+    for _p, _s in zip(L[_k], _lst):
+        _p["guide"] = _p["guide"] + _gd(support=_s)
+L["exit"][0]["guide"] = _gd(tools=[RU(5), PR(45), PR(70)]) + L["exit"][0]["guide"]
+L["exit"][1]["guide"] = _gd(tools=[PR(45)]) + L["exit"][1]["guide"]
+
+L["warm4_guides"] = [
+    _gd(intro="We multiply 9 by 6.", steps=["10 × 6 = 60.", "Take 1 group of 6: 54."], point="9 sixes is 1 six less than 10 sixes.", ell="Frame: “9 times 6 is ___.”",
+        tier2="Read down the 6 column of the chart.", watch="Writing 56. Response: “60 take away 6.”",
+        tools=[{"k": "multchart", "col": 6, "hit": [9, 6]}, {"k": "array", "rows": 9, "cols": 6, "showTotal": True}],
+        support=_S(["Build 10 rows of 6 cubes: 60.", "Take 1 row away: 54."], ["Draw a 9 by 6 array."], "“10 sixes take away 1 six.”", [{"k": "array", "rows": 9, "cols": 6, "showTotal": True}])),
+    _gd(intro="We find the perimeter.", steps=["Add the 4 sides: 8 + 5 + 8 + 5.", "26 cm."], point="Perimeter is the distance all the way around, so we add every side.",
+        ell="Frame: “The perimeter is ___ cm.”", tier2="Trace the 4 sides with a finger.", watch="Writing 13 (2 sides) or 40 (area). Response: “Go all the way around.”",
+        tools=[{"k": "areatiles", "cols": 8, "rows": 5}],
+        support=_S(["Make the rectangle with 8 and 5 cm straws (2 of each).", "Lay the straws end to end: 26 cm."], ["Draw it on squared paper. Write each side. Add."],
+                   "“All the way around.”", [{"k": "areatiles", "cols": 8, "rows": 5}, {"k": "grid", "cols": 12, "rows": 8}])),
+    _gd(intro="We round to the nearest 100.", steps=["6,482 is between 6,400 and 6,500.", "Look at the tens: 8.", "Round up: 6,500."], point="6,482 is past the halfway point 6,450, so it is nearer 6,500.",
+        ell="Frame: “6,482 is nearer ___.”", tier2="Use the number line.", watch="Writing 6,400. Response: “Is it past 6,450?”",
+        tools=[{"k": "numberline", "from": 6400, "to": 6500, "step": 10, "labels": "all", "marks": [6450, 6482]}],
+        support=_S(["Build 6,482 with base-10.", "Is it nearer 64 hundreds or 65 hundreds?"], ["Draw the line 6,400 to 6,500. Mark 6,450 and 6,482."], "“Which hundred is it nearer?”",
+                   [{"k": "numberline", "from": 6400, "to": 6500, "step": 10, "labels": "all", "marks": [6450, 6482]}])),
+    _gd(intro="We find a fraction of an amount.", steps=["Share 30 into 5 equal parts: 6 each.", "Take 2 parts: 12."], point="The denominator 5 makes 5 equal parts; the numerator 2 takes 2 of them.",
+        ell="Frame: “2 fifths of 30 is ___.”", tier2="Share 30 counters into 5 groups.", watch="Writing 6. Response: “How many parts do we take? 2.”",
+        tools=[{"k": "barmodel", "mode": "share", "total": 30, "groups": 5, "each": 6}],
+        support=_S(["Share 30 counters into 5 equal groups: 6 each.", "Take 2 groups: 12."], ["Draw a bar of 30 in 5 parts. Shade 2: 12."], "“5 equal parts, take 2.”",
+                   [{"k": "barmodel", "mode": "share", "total": 30, "groups": 5, "each": 6}, {"k": "counters", "n": 30, "rows": 6}])),
+]

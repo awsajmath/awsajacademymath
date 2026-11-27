@@ -16,7 +16,7 @@ EQ = fr("{B} × {B} = {B} cm²")
 WARM4 = [
     calc("8 × 7 =", "56", "Multiply", "fluency"),
     Wm(big("3 ft = {B} in"), "36", "3 feet = ___ inches", "Convert units", "last week"),
-    calc("4.5 + 2.75 =", "7.25", "Decimals", "last term"),
+    calc("2,645 + 1,378 =", "4,023", "Add", "last term"),
     Wm(big(sf(2, 3) + " × 6 = {B}"), "4", "2/3 × 6 = ___", "Fractions", "last month"),
 ]
 
@@ -85,7 +85,7 @@ L["guide"] = guide(
     dnm="Cut the end triangle off and move it: the shape is now a rectangle, so nothing is lost. Use the perpendicular height (dashed, right angle), never the slant side.",
     model="A paper parallelogram cut along the dashed height and moved to make a rectangle; then the same move on a 1 cm grid.",
     avoid="Multiplying the two side lengths. A formula with no picture of why.",
-    strands=["multiply (fluency)", "convert units (last week)", "decimals (last term)", "fractions (last month)"],
+    strands=["multiply (fluency)", "convert units (last week)", "add (last term)", "fractions (last month)"],
     checks=["Area of a 6 cm by 4 cm rectangle: 24 cm².", "9 × 4 = 36.", "6 × ___ = 24: 4."],
     gate="if the area of a rectangle is not secure, stay here. Run the TA pre-teach: count squares in rectangles, then cut a paper parallelogram into a rectangle.",
     vocab=[("parallelogram", "4 sides; opposite sides are parallel"), ("base", "the side the shape stands on"),
@@ -107,7 +107,7 @@ L["guide"] = guide(
     stems="“The base is ___ cm.” “The perpendicular height is ___ cm.” “Area = ___ × ___ = ___ cm².” “I do not use the slant side because ___.”",
     support="Paper parallelograms and scissors, 1 cm grid paper, a right-angle checker (a folded paper corner).",
 )
-finish_warm(L, WARM4, "Multiplication chart for box 1; a ruler in inches for box 2; place value chart for box 3; fraction bars for box 4.")
+finish_warm(L, WARM4, "Multiplication chart for box 1; a ruler in inches for box 2; place value chart or the column method for box 3; fraction bars for box 4.")
 L["learn_guide"] = gd(intro="In this part we learn 3 words: parallelogram, base and perpendicular height.",
                       point="Cut the yellow triangle off one end and move it to the other: the parallelogram becomes a rectangle with the same base and height, so area = base × perpendicular height.",
                       ell="Trace the base with a finger: “base.” Trace the dashed line: “perpendicular height, straight up.” Students echo with the gesture.",
@@ -181,3 +181,82 @@ attach(L, {
 })
 big_boxes(L)
 finish(L)
+
+
+# ---- 26 Nov additions: support card on every problem, warm-up guides, tools pre-loaded with each problem's numbers ----
+from lessons import _gd as _gdl
+
+
+def S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _support(L, cards, warm):
+    for sec, lst in cards.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, s in zip(L[sec], lst):
+            g = p.get("guide", "")
+            kw = getattr(g, "kw", None)
+            if kw is not None:
+                kw = dict(kw, support=s); kw.setdefault("tools", s["tools"])
+                g2 = type(g)(_gdl(**kw)); g2.kw = kw; p["guide"] = g2
+            else:
+                p["guide"] = ("" if "gtools" in g else _gdl(tools=s["tools"])) + g + _gdl(support=s)
+    assert len(warm) == 4
+    L["warm4_guides"] = [_gdl(**w) for w in warm]
+    for w, g in zip(L["warm4"], L["warm4_guides"]): w["guide"] = g
+
+AR = lambda r, c: {"k": "array", "rows": r, "cols": c, "showTotal": True}
+def _par(b, h, slant=None, u="cm"):
+    sl = f" Put the {slant} {u} slant side away: it is not the height." if slant else ""
+    return S([f"Cut a paper parallelogram with base {b} and height {h} squares (1 cm grid).", "Cut along the dashed height. Move the triangle to the other end.",
+              f"It is now a {b} by {h} rectangle. Count the squares: {b * h}." + sl],
+             [f"Draw a {b} by {h} rectangle (an array): {h} rows of {b}.", f"{h} × {b} = {b * h} {u}²."],
+             "“We only moved a piece, so the area stays the same. Rows times squares in a row.”", [AR(h, b), GR(b + 3, h + 1)])
+def _miss(known, area, ans, what):
+    return S([f"Take {area} square tiles.", f"Lay them in rows of {known}.", f"Count the rows: {ans}. That is the {what}."],
+             [f"Draw a rectangle with {known} along one side and {area} cm² inside.", f"Count in {known}s to {area}: {ans} times."],
+             f"“The area is {known} times the {what}. What times {known} makes {area}?”", [AR(ans, known) if what == "height" else AR(known, ans), {"k": "multchart", "col": known}])
+_support(L, {
+    "prereq": [S(["Cover a 6 cm by 4 cm card with 1 cm squares.", "Count the rows of 6: 4 rows, 24 squares."], ["Draw a 6 by 4 array.", "4 × 6 = 24 cm²."],
+                 "“Area counts the squares inside. Rows times squares in a row.”", [AR(4, 6)]),
+               S(["Make 9 groups of 4 counters.", "Count in 4s: 36."], ["Draw a 9 by 4 array.", "Split it: 5 × 4 = 20 and 4 × 4 = 16; 20 + 16 = 36."],
+                 "“9 fours is 5 fours and 4 more fours.”", [AR(9, 4), {"k": "multchart", "col": 4}]),
+               _miss(6, 24, 4, "missing factor")],
+    "ido": [_par(5, 3), _par(6, 5, 7), _miss(3, 12, 4, "height")],
+    "wedo": [_par(4, 3), _par(8, 4, 5), _par(9, 5, 6)],
+    "youdo": [_par(6, 2), _par(7, 4), _par(10, 6, 8), _par(12, 5, 7, "m"), _miss(6, 48, 8, "base"),
+              S(["Make a paper parallelogram, base 5, height 4. Cut and move the triangle: 20 squares.", "Measure the slant side: it is longer than the height."],
+                ["Draw the parallelogram and the rectangle it makes.", "Same base, same height: same area."],
+                "“The height goes straight up from the base, at a right angle.”", [AR(4, 5), P2]),
+              S(["Take 12 square tiles.", "Make a 4 by 3 rectangle, then a 6 by 2 rectangle.", "Slide the top row along: each becomes a parallelogram."],
+                ["On grid paper draw base 4, height 3.", "Then base 6, height 2. Both are 12 cm²."], "“Base times height must make 12.”", [AR(3, 4), AR(2, 6), GR(12, 6)]),
+              S(["Build the flag as an 8 by 5 rectangle of tiles: 40.", "Build the square flag 6 by 6: 36.", "Line them up: 4 tiles more."],
+                ["Draw both rectangles on grid paper.", "Bar model: 40 and 36; the difference is 4."], "“Find each area first. Then compare.”",
+                [AR(5, 8), AR(6, 6), {"k": "barmodel", "mode": "compare", "bars": [{"label": "parallelogram", "value": 40}, {"label": "square", "value": 36}], "diff": "?"}])],
+    "exit": [_par(6, 5, 7), _miss(3, 12, 4, "height")],
+}, [
+    dict(intro="In this box we multiply 8 by 7.", point="8 × 7 is 8 groups of 7. Double 4 × 7 = 28: 56.", steps=["Find 4 × 7 = 28.", "Double it: 56."],
+         ell="Frame: “8 times 7 is ___.”", tier2="Give the multiplication chart: read down the 7 column.", watch="Saying 54 or 63. Response: “Double 28.”",
+         tools=[AR(8, 7)], support=S(["Make 8 rows of 7 cubes.", "Split into 4 rows and 4 rows: 28 + 28 = 56."], ["Draw an 8 by 7 array split in half.", "28 + 28 = 56."],
+                                     "“8 sevens is double 4 sevens.”", [{"k": "array", "rows": 8, "cols": 7, "split": 4}])),
+    dict(intro="In this box we change feet to inches.", point="1 foot is 12 inches, so 3 feet is 3 groups of 12: 36 inches.", steps=["1 ft = 12 in.", "3 × 12 = 36."],
+         ell="Frame: “3 feet is ___ inches.”", tier2="Lay 3 rulers end to end and count on in 12s.", watch="Writing 15 (12 + 3). Response: “3 rulers of 12.”",
+         tools=[{"k": "convert", "pair": "ft-in", "rows": [1, 2, 3]}],
+         support=S(["Put 3 foot rulers end to end.", "Count the inches in 12s: 12, 24, 36."], ["Draw a bar of 3 equal parts, 12 in each.", "12 + 12 + 12 = 36."],
+                   "“Each foot is 12 inches. 3 feet is 3 twelves.”", [{"k": "convert", "pair": "ft-in", "rows": [1, 2, 3]}])),
+    dict(intro="In this box we add two 4-digit numbers.", point="Add each place: 5 + 8 = 13 ones, so 1 ten is regrouped; 40 + 70 + 10 = 120, so 1 hundred is regrouped.",
+         steps=["Ones: 5 + 8 = 13. Write 3, regroup 1 ten.", "Tens: 4 + 7 + 1 = 12. Write 2, regroup 1 hundred.", "Hundreds: 6 + 3 + 1 = 10. Write 0, regroup 1 thousand.", "Thousands: 2 + 1 + 1 = 4."],
+         ell="Frame: “The total is ___.”", tier2="Use place value counters on a chart.", watch="Not regrouping. Response: “13 ones: is that more than 9?”",
+         tools=[{"k": "column", "op": "+", "a": "2,645", "b": "1,378"}],
+         support=S(["Put 2,645 and 1,378 as counters on a place value chart.", "Join each column. Swap 10 ones for 1 ten, 10 tens for 1 hundred, 10 hundreds for 1 thousand."],
+                   ["Draw the column method.", "Write each regrouped 1 above the next column."], "“10 of a place make 1 of the next place.”",
+                   [{"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": "2,645"}, {"k": "column", "op": "+", "a": "2,645", "b": "1,378"}])),
+    dict(intro="In this box we find two thirds of 6.", point="2/3 × 6 means 2 thirds of 6: one third of 6 is 2, so two thirds is 4.",
+         steps=["Split 6 into 3 equal groups: 2 each.", "Take 2 groups: 4."], ell="Frame: “2 thirds of 6 is ___.”", tier2="Share 6 counters into 3 cups.",
+         watch="Writing 12 (2 × 6) or 18. Response: “Thirds: split into 3 groups first.”", tools=[{"k": "barmodel", "mode": "share", "total": 6, "groups": 3, "each": 2}],
+         support=S(["Share 6 counters into 3 cups: 2 in each.", "Take 2 cups: 4 counters."], ["Draw a bar of 6 split into 3 equal parts.", "Shade 2 parts: 4."],
+                   "“Thirds means 3 equal groups. We take 2 of them.”", [{"k": "barmodel", "mode": "share", "total": 6, "groups": 3, "each": 2}, {"k": "fractionbar", "den": 3, "shaded": 2}])),
+])

@@ -22,7 +22,7 @@ def T(b, h, apex, bl, hl, side=None, unit=28, fill="o"):
 
 WARM4 = [
     calc("8 × 12 =", "96", "Multiplication", "fluency"),
-    Wm(big("6 × 5 ÷ 2 = {B}"), "15", "Right-angled triangle: 6 × 5 ÷ 2 = ___", "Area", "last week"),
+    Wm(wq("A rectangle is 7 cm long and 4 cm wide. Find the area.", None, "{B} square&nbsp;cm"), "28", "Rectangle 7 cm by 4 cm: area = ___ square cm", "Area of rectangles", "last week"),
     calc("6.2 − 2.5 =", "3.7", "Decimals", "last month"),
     Wm(big(sf(3, 4) + " of 20 = {B}"), "15", "3 quarters of 20 = ___", "Fractions", "last term"),
 ]
@@ -131,7 +131,7 @@ attach(L, {
         N("In this problem we multiply and halve.", "9 × 4 = 36; half: 18.", ["9 × 4 = 36.", "36 ÷ 2 = 18."], "Frame: “36 ÷ 2 = 18.”", "Multiplication chart.",
           "Writing 36. Response: “÷ 2 too.”", tools=[AR(4, 9)]),
         N("In this problem we halve.", "Half of 42: 20 + 1 = 21.", ["Half of 40 = 20.", "Half of 2 = 1.", "21."], "Frame: “Half of 42 is 21.”", "Base 10.",
-          "Writing 84. Response: “Half is smaller.”", stuck="Gate: if halving a rectangle is not secure, re-teach yesterday first.", tools=[{"k": "barmodel", "mode": "equal", "groups": 2, "total": 42}]),
+          "Writing 84. Response: “Half is smaller.”", stuck="Gate: if halving a rectangle is not secure, re-teach yesterday first.", tools=[{"k": "barmodel", "mode": "share", "total": 42, "groups": 2, "each": "?", "answer": 21}]),
     ],
     "ido": [
         N("In this problem we use the formula.", "The triangle fills half of the 6 by 3 rectangle around it, so 6 × 3 ÷ 2 = 9.",
@@ -176,8 +176,88 @@ attach(L, {
     ],
     "exit": [
         N("In this problem we use the formula alone.", "24 square cm.", ["8 × 6 ÷ 2."], "Read aloud.", "Read aloud; no prompting.", "Using 7. Note it.",
-          reveals="Ignores the slanted side."),
-        N("In this problem there is no picture.", "10 square cm.", ["5 × 4 ÷ 2."], "Read aloud.", "Read aloud.", "Writing 20. Note it for tomorrow.", reveals="Uses the formula from words."),
+          reveals="Ignores the slanted side.", tools=[AR(6, 8)]),
+        N("In this problem there is no picture.", "10 square cm.", ["5 × 4 ÷ 2."], "Read aloud.", "Read aloud.", "Writing 20. Note it for tomorrow.", reveals="Uses the formula from words.", tools=[AR(4, 5)]),
     ],
 })
 finish(L)
+
+
+# ---------- 26 Nov additions (qw6): support card on every problem, warm-up guides with tools ----------
+from lessons import _gd
+
+
+def _sup(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return _gd(support=d)
+
+
+def _cards(kind, cards):
+    assert len(cards) == len(L[kind]), (kind, len(cards), len(L[kind]))
+    for p, c in zip(L[kind], cards):
+        p["guide"] = p.get("guide", "") + c
+
+
+COLM = lambda op, a, b: {"k": "column", "op": op, "a": a, "b": b}
+
+
+def TRI(b, h, extra=None):
+    """support card for a triangle with base b and height h"""
+    return _sup([f"Make a {b} by {h} rectangle on a geoboard (or squared paper).", f"Count the squares: {b} × {h} = {b * h}.",
+                 "Put a band (or cut) from corner to the top: the triangle is half of it.", f"{b * h} ÷ 2 = {b * h // 2} square units."],
+                [f"Draw the {b} by {h} rectangle around the triangle.", "Shade the triangle. The 2 white parts fill the other half."],
+                f"“The triangle is half of the {b} by {h} rectangle. Half of {b * h} is {b * h // 2}.”",
+                [AR(h, b), GR(b + 2, h + 2)], ideas=extra)
+
+
+_cards("prereq", [
+    TRI(4, 3),
+    _sup(["Make a 9 by 4 array of counters: 36.", "Split it into 2 equal halves.", "Each half: 18."], ["Array 4 rows of 9, cut in half."], "“× first, then ÷ 2: half of 36.”", [AR(4, 9)]),
+    _sup(["Show 42 with 4 tens and 2 ones.", "Share into 2 groups: 2 tens and 1 one each.", "21."], ["Bar of 42 in 2 equal parts."], "“Half means 2 equal parts.”",
+         [{"k": "barmodel", "mode": "share", "total": 42, "groups": 2, "each": "?", "answer": 21}, {"k": "pvchart", "cols": ["T", "O"], "digits": 42}]),
+])
+_cards("ido", [TRI(6, 3),
+               TRI(7, 4, "Hold a ruler on the slanted 6 cm side: it leans, so it is not the height."),
+               TRI(6, 4, "The 7 cm side is slanted. The dashed line makes a right angle with the base.")])
+_cards("wedo", [TRI(8, 5), TRI(10, 6),
+                TRI(9, 4, "Hold a set square at the base: only the 4 cm line fits the right angle."),
+                _sup(["Make the rectangle twice the triangle: 24 squares.", "Put 8 squares in each row.", "Count the rows: 3."],
+                     ["Bar of 24 in rows of 8: 3 rows."], "“The rectangle is 2 × 12 = 24. 8 × ___ = 24.”", [AR(3, 8), {"k": "multchart", "col": 8}])])
+_cards("youdo", [TRI(6, 4), TRI(10, 3),
+                 _sup(["Lay a ruler on the base: 8 cm.", "Put a set square at the base: the 3 cm dashed line is the height.", "The 5 cm side leans: not the height."],
+                      ["Color the base red and the height blue."], "“The height meets the base at a right angle.”", [GR(10, 5), {"k": "angle", "deg": 90}]),
+                 TRI(12, 5), TRI(9, 8),
+                 _sup(["Make a 6 by 4 rectangle: 24 squares.", "The triangle is half: 12 squares.", "24 is the rectangle, not the triangle."],
+                      ["Draw the rectangle and shade half."], "“24 is the whole rectangle. The triangle is half: 12.”", [AR(4, 6)]),
+                 _sup(["Make the rectangle: 2 × 24 = 48 squares.", "Put 12 squares in each row.", "Count the rows: 4."],
+                      ["Bar of 48 in rows of 12: 4 rows."], "“12 × ___ = 48.”", [AR(4, 12), {"k": "multchart", "col": 12}]),
+                 _sup(["On a geoboard make the triangle: base 4, top 3 to the right.", "Put a band round the 7 by 6 rectangle. Then cut out the right triangle that is not ours.",
+                       "Our triangle is half of a 4 by 6 rectangle: 12."],
+                      ["Extend the base with a dashed line.", "Draw the 4 by 6 rectangle: half of 24 is 12."], "“The height is still at a right angle to the base line.”",
+                      [AR(6, 4), GR(9, 7)])])
+_cards("exit", [TRI(8, 6, "The 7 cm side is slanted, not the height."), TRI(5, 4)])
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we use a times fact.", steps=["8 × 12 is 8 × 10 and 8 × 2.", "80 + 16 = 96."],
+        point="12 groups of 8 split into 10 groups and 2 groups, then add.", ell="Frame: “8 times 12 is ___.”",
+        tier2="Multiplication chart: row 8, column 12.", watch="Writing 86 or 106.", tools=[{"k": "multchart", "row": 8, "col": 12}],
+        support=dict(concrete=["Make 8 rows of 12 counters.", "Split after 10 columns.", "80 + 16 = 96."], visual=["Array 8 by 12 split into 10 and 2."],
+                     say="“10 eights and 2 eights.”", tools=[{"k": "array", "rows": 8, "cols": 12, "split": 10, "showTotal": True}])),
+    _gd(intro="In this box we find the area of a rectangle.", steps=["Length 7, width 4.", "7 × 4 = 28.", "Write square cm."],
+        point="A rectangle is rows of squares: 4 rows of 7 squares.", ell="Frame: “The area is ___ square cm.”",
+        tier2="Squared paper: draw the rectangle and count.", watch="Adding: 7 + 4 = 11 or the perimeter 22.",
+        tools=[AR(4, 7)], support=dict(concrete=["Cover a 7 by 4 rectangle with square tiles.", "Count rows of 7: 4 rows.", "28 squares."],
+                                       visual=["Draw it on squared paper. Count by rows: 7, 14, 21, 28."], say="“Area is how many squares cover it.”", tools=[AR(4, 7), GR(9, 6)])),
+    _gd(intro="In this box we subtract decimals.", steps=["Line up the decimal points.", "Tenths: 2 − 5: exchange 1 one for 10 tenths.", "12 − 5 = 7 tenths; 5 − 2 = 3.", "3.7."],
+        point="1 one is 10 tenths, so we can exchange when the tenths are too few.", ell="Frame: “6.2 take away 2.5 is ___.”",
+        tier2="Number line: 2.5 to 6.2, count on.", watch="Writing 4.3 (5 − 2 in the tenths).", tools=[COLM("-", 6.2, 2.5)],
+        support=dict(concrete=["Make 6.2 with place value counters: 6 ones, 2 tenths.", "Exchange 1 one for 10 tenths.", "Take away 2 ones and 5 tenths: 3.7."],
+                     visual=["Number line: from 2.5 count on 0.5 to 3, then 3 to 6, then 0.2: 3.7."], say="“1 one is 10 tenths. Exchange, then take away.”",
+                     tools=[{"k": "pvchart", "cols": ["O", "t"], "digits": 6.2}, {"k": "numberline", "from": 2, "to": 7, "step": 0.5, "decimals": 1, "marks": [2.5, 6.2]}])),
+    _gd(intro="In this box we find a fraction of an amount.", steps=["Split 20 into 4 equal groups: 5.", "3 groups: 3 × 5 = 15."],
+        point="The denominator tells how many equal groups; the numerator how many groups we take.", ell="Frame: “1 quarter is ___, so 3 quarters is ___.”",
+        tier2="20 counters in 4 groups.", watch="Writing 5 (only 1 quarter).", tools=[{"k": "barmodel", "mode": "share", "total": 20, "groups": 4, "each": "?", "answer": 5}],
+        support=dict(concrete=["Share 20 counters into 4 equal groups: 5 each.", "Take 3 groups.", "15 counters."], visual=["Bar of 20 in 4 parts of 5. Shade 3 parts."],
+                     say="“Quarters: 4 equal groups. We take 3.”", tools=[{"k": "fractionbar", "den": 4, "shaded": 3}, {"k": "equalgroups", "groups": 4, "each": 5, "total": 20}])),
+]

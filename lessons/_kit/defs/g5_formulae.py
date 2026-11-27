@@ -12,7 +12,7 @@ MC = lambda col: {"k": "multchart", "col": col, "upTo": 12}
 
 WARM4 = [
     calc("7 × 9 =", "63", "Multiplication facts", "fluency"),
-    Wm(wq("a = 3. Find the value of 5a + 2.") + fr("5a + 2 = {B}"), "17", "a = 3. Find the value of 5a + 2.", "Substitution", "last week"),
+    Wm(wq("Round 6,482 to the nearest 100.") + fr("{B}"), "6,500", "Round 6,482 to the nearest 100.", "Rounding", "last year"),
     Wm(wq("2 angles are on a straight line. 1 angle is 130°. Find the other angle.") + fr("{B}°"), "50°",
        "2 angles on a straight line. 1 is 130°. Find the other.", "Angles", "last month"),
     calc("3/4 of 12 =", "9", "Fractions of amounts", "last term"),
@@ -80,7 +80,7 @@ L = dict(
     ],
 )
 L["student_intro"] = "In this lesson we will use formulae. We say what each letter represents. Then we substitute to find the answer."
-finish_warm(L, WARM4, "Give a multiplication chart for box 1, letter cubes for box 2, a 180° bar for box 3 and a 4-part bar for box 4.")
+finish_warm(L, WARM4, "Give a multiplication chart for box 1, a number line from 6,400 to 6,500 for box 2, a 180° bar for box 3 and a 4-part bar for box 4.")
 
 L["guide_src"] = "Guide D · WRM Y6 · Spring · Block 2 · Step 5 · Formulae"
 L["guide_url"] = "https://drive.google.com/file/d/1hf3FPUmrBJQqTH7Mf7q6vNvtR95Y6hoL/view"
@@ -89,7 +89,7 @@ L["guide"] = guide(
     dnm="a formula has an = sign, an expression does not. 9h + 3 means 9 × h + 3, never 9 + h + 3. Test a formula with 1 (1 spider has 8 legs: l = 8s).",
     model="Table, spot the rule, write it in words, then in letters (legs = 8 × spiders, l = 8s), then substitute.",
     avoid="Naming letters before saying what each one represents; forming or solving equations (later steps); index notation (t²).",
-    strands=["multiplication facts (fluency)", "substitution (last week)", "angles (last month)", "fractions of amounts (last term)"],
+    strands=["multiplication facts (fluency)", "rounding (last year)", "angles (last month)", "fractions of amounts (last term)"],
     checks=["3a + b = 34 when a = 10, b = 4.", "The rule is × 2.", "Area 6 cm × 4 cm = 24 cm²."],
     gate="if a student cannot substitute (last lesson), stop: a formula is no use without it. Rehearse “replace the letter with its value, then calculate”.",
     vocab=[("formula", "a rule with letters and an = sign"), ("rule", "what we do to one amount to get the other"),
@@ -187,3 +187,92 @@ attach(L, {
           "Read aloud.", "Writing 17 (9 + 5 + 3). Note it.", reveals="Substitutes into a 2-step formula."),
     ],
 })
+
+
+# ---- 26 Nov additions: support card on every problem, warm-up guides, tools pre-loaded with each problem's numbers ----
+from lessons import _gd as _gdl
+
+
+def SC(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _support(L, cards, warm):
+    for sec, lst in cards.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, s in zip(L[sec], lst):
+            g = p.get("guide", "")
+            kw = getattr(g, "kw", None)
+            if kw is not None:
+                kw = dict(kw, support=s); kw.setdefault("tools", s["tools"])
+                g2 = type(g)(_gdl(**kw)); g2.kw = kw; p["guide"] = g2
+            else:
+                p["guide"] = ("" if "gtools" in g else _gdl(tools=s["tools"])) + g + _gdl(support=s)
+    assert len(warm) == 4
+    L["warm4_guides"] = [_gdl(**w) for w in warm]
+    for w, g in zip(L["warm4"], L["warm4_guides"]): w["guide"] = g
+
+def _sub(form, k, v, mul, add, ans, what):
+    """substitute: form 'c = 9h + 3', letter k = v; mul × v + add = ans"""
+    t = [{"k": "ruletable", "rule": f"× {mul}" + (f" + {add}" if add else ""), "inputs": [1, 2, v]}]
+    if mul * v <= 144: t.append({"k": "equalgroups", "groups": v, "each": mul, "item": what})
+    return SC([f"Make {v} groups of {mul} counters ({k} = {v}).", f"Count them: {mul * v}." + (f" Put {add} more counters to the side, once: {ans}." if add else "")],
+              [f"Bar model: {v} equal parts of {mul}" + (f", then 1 part of {add}." if add else "."), f"{form}: {mul} × {v}" + (f" + {add}" if add else "") + f" = {ans}."],
+              f"“{mul}{k} means {mul} groups of {k}: multiply. {'The ' + str(add) + ' is added once.' if add else ''}”".replace(" ”", "”"), t)
+def _write(words, form, unit_each, fixed, k):
+    return SC([f"Act it out with play money or counters: {unit_each} for every {k}, " + (f"plus {fixed} once." if fixed else "nothing else."),
+               f"Try {k} = 1, 2, 3 and make a table.", "Look at the table: what do we always do?"],
+              [f"Table of {k} and the total.", f"In words: {words}. In letters: {form}."], "“Test your formula with 1. Does it give the right amount?”",
+              [{"k": "ruletable", "rule": f"× {unit_each}" + (f" + {fixed}" if fixed else ""), "inputs": [1, 2, 3]}])
+_support(L, {
+    "prereq": [_sub("3a + b", "a", 10, 3, 4, 34, "counters"),
+               SC(["Build it: 1 square card with 2 circle counters, then 2 squares with 4, then 3 with 6.", "Each square always has 2 circles."], ["Table of squares and circles: each row × 2."],
+                  "“The rule is what we do every time.”", [RT("× 2", [1, 2, 3])]),
+               SC(["Cover a 6 cm by 4 cm card with 1 cm squares.", "4 rows of 6: 24."], ["Draw a 6 by 4 array: 24 cm²."], "“Area = length × width counts the squares.”",
+                  [{"k": "array", "rows": 4, "cols": 6, "showTotal": True}])],
+    "ido": [SC(["Build 1, 2, 3 squares with 2 circles each.", "Count circles: 2, 4, 6. Circles are always 2 times squares."], ["Table s and c: c = 2 × s.", "Write c = 2s."],
+               "“The letter stands for any number of squares. The rule works for all of them.”", [RT("× 2", [1, 2, 3])]),
+            _sub("l = 8s", "s", 5, 8, 0, 40, "legs"), _sub("c = 9h + 3", "h", 4, 9, 3, 39, "riyals")],
+    "wedo": [SC(["Make a square with 4 sticks, each 6 cm.", "Add the 4 sides: 6 + 6 + 6 + 6 = 24."], ["Draw the square; label each side 6.", "P = 4 × 6 = 24 cm."], "“4t means 4 sides of t.”",
+                [{"k": "equalgroups", "groups": 4, "each": 6}, {"k": "grid", "cols": 8, "rows": 8}]),
+             SC(["Cards: 3a + 1, y = 2x + 5, 4t, 9h + 3.", "Sort: has an = sign / no = sign."], ["Highlight every = sign.", "Only y = 2x + 5 links 2 amounts."], "“A formula links 2 amounts with =.”",
+                [{"k": "ruletable", "rule": "× 2 + 5", "inputs": [1, 2, 3]}]),
+             SC(["Draw 1 spider; count its legs: 8.", "Test Sam: s = 8l with l = 8 gives 64 spiders. That is wrong."], ["Table: spiders 1, 2; legs 8, 16.", "Legs = 8 × spiders: l = 8s."],
+                "“Test a formula with 1. Does it match the picture?”", [RT("× 8", [1, 2, 3])]),
+             _write("cost = 2 × days + 5", "c = 2d + 5", 2, 5, "d")],
+    "youdo": [_sub("l = 8s", "s", 3, 8, 0, 24, "legs"),
+              SC(["Cover a 7 by 3 rectangle with squares.", "3 rows of 7: 21."], ["Array 3 by 7: 21 cm².", "A = l × w = 7 × 3."], "“lw means l times w.”",
+                 [{"k": "array", "rows": 3, "cols": 7, "showTotal": True}]),
+              SC(["Counters: 4 groups of 2, then 10 groups of 2, then 25 groups of 2.", "Count: 8, 20, 50."], ["Table: s = 4, 10, 25; c = 2 × s."], "“Use the same rule on every row.”",
+                 [RT("× 2", [4, 10, 25])]),
+              _write("legs = 6 × ants", "l = 6a", 6, 0, "a"), _sub("c = 9h + 3", "h", 2, 9, 3, 21, "riyals"), _sub("c = 5p + 20", "p", 10, 5, 20, 70, "riyals"),
+              _sub("c = 9h + 3", "h", 4, 9, 3, 39, "riyals"),
+              SC(["Make a square with 4 sticks of 3 cm (t = 3).", "Count around: 12. Fill it with squares: 9.", "Test each card with t = 3."],
+                 ["Draw the 3 by 3 square.", "P = 4 × 3 = 12; A = 3 × 3 = 9. P = t + 4 gives 7 and A = 4t gives 12: wrong."], "“Test every formula with a number.”",
+                 [{"k": "array", "rows": 3, "cols": 3, "showTotal": True}])],
+    "exit": [_write("cost = 2 × km + 3", "c = 2k + 3", 2, 3, "k"), _sub("c = 9h + 3", "h", 5, 9, 3, 48, "riyals")],
+}, [
+    dict(intro="In this box we multiply 7 by 9.", point="7 × 9 is 7 × 10 take away 7: 70 − 7 = 63.", steps=["7 × 10 = 70.", "70 − 7 = 63."],
+         ell="Frame: “7 times 9 is ___.”", tier2="Multiplication chart: the 9 column.", watch="Saying 56 or 72. Response: “7 tens, take one 7 away.”",
+         tools=[{"k": "array", "rows": 7, "cols": 9, "showTotal": True}],
+         support=SC(["Make 7 rows of 10 cubes. Take 1 off each row.", "Count: 63."], ["Draw a 7 by 10 array. Cross out the last column.", "70 − 7 = 63."], "“9 is 1 less than 10.”",
+                    [{"k": "array", "rows": 7, "cols": 9, "showTotal": True}])),
+    dict(intro="In this box we round to the nearest hundred.", point="6,482 is between 6,400 and 6,500. 82 is past the halfway 50, so it is nearer 6,500.",
+         steps=["Find the hundreds on each side: 6,400 and 6,500.", "Halfway is 6,450.", "6,482 is past halfway: 6,500."], ell="Frame: “6,482 rounds to ___.”",
+         tier2="Number line 6,400 to 6,500.", watch="Writing 6,400 or 6,480. Response: “Which hundred is it nearer?”",
+         tools=[{"k": "numberline", "from": 6400, "to": 6500, "step": 10, "labels": [6400, 6450, 6500], "marks": [6482]}],
+         support=SC(["Show 6,482 with place value counters.", "Is 8 tens more than 5 tens? Yes: it is nearer 6,500."], ["Number line 6,400 to 6,500 with 6,450 halfway.", "Mark 6,482: closer to 6,500."],
+                    "“We round to the nearest hundred: the closer one.”", [{"k": "numberline", "from": 6400, "to": 6500, "step": 10, "labels": [6400, 6450, 6500], "marks": [6482]}])),
+    dict(intro="In this box we find an angle on a straight line.", point="A straight line is a half turn, 180°: 180 − 130 = 50°.", steps=["Angles on a line add to 180°.", "180 − 130 = 50."],
+         ell="Frame: “The other angle is ___°.”", tier2="A 180° bar.", watch="Writing 230 (used 360). Response: “Straight line: 180.”",
+         tools=[{"k": "angle", "deg": 180, "split": 130}],
+         support=SC(["Lay a ruler: a straight line.", "Open an angle maker to 130° on it. The rest of the line is 50°."], ["Bar of 180 split into 130 and ?.", "? = 50."], "“A straight line is 180°.”",
+                    [{"k": "angle", "deg": 180, "split": 130}, {"k": "barmodel", "mode": "partwhole", "whole": 180, "parts": [130, "?"]}])),
+    dict(intro="In this box we find 3 quarters of 12.", point="1 quarter of 12 is 3, so 3 quarters is 9.", steps=["12 ÷ 4 = 3.", "3 × 3 = 9."],
+         ell="Frame: “3 quarters of 12 is ___.”", tier2="12 counters in 4 cups.", watch="Writing 3 (only 1 quarter). Response: “How many quarters?”",
+         tools=[{"k": "barmodel", "mode": "share", "total": 12, "groups": 4, "each": 3}],
+         support=SC(["Share 12 counters into 4 cups: 3 each.", "Take 3 cups: 9."], ["Bar of 12 in 4 parts. Shade 3 parts: 9."], "“Quarters: 4 equal parts. We take 3 of them.”",
+                    [{"k": "barmodel", "mode": "share", "total": 12, "groups": 4, "each": 3}, {"k": "fractionbar", "den": 4, "shaded": 3}])),
+])

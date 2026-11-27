@@ -269,7 +269,7 @@ L = dict(
              a="b) 23 (124 × 23 = 2,852)"),
     ],
     exit=[
-        dict(prompt="Divide 578 ÷ 34. Use long division.", svg=ldiv(578, 34, show="none"), a="17", wide=True),
+        dict(prompt="Divide 714 ÷ 42. Use long division.", svg=ldiv(714, 42, show="none"), a="17", wide=True),
         dict(wide=True, prompt="6,120 ÷ 17 = 360. Find the missing number. 6,480 ÷ ___ = 360.", work=fr("{B}"),
              a="18 (360 × 18 = 6,480)"),
     ],
@@ -302,7 +302,7 @@ L["guide"] = guide(
     stuck="Give a forced choice: “34 × 7 or 34 × 8?” Cover all but the line you are on.",
     indep="Check every student's first ★ problem within 2 minutes. Read each problem aloud. Word problems have a grid to work on.",
     skip="Protect: D, M, S, B on a 3-digit ÷ 2-digit (★). Leave the flags problem and the missing number (★★★) until the method is secure.",
-    exits=["578 ÷ 34 = 17.", "6,480 ÷ 18 = 360."],
+    exits=["714 ÷ 42 = 17.", "6,480 ÷ 18 = 360."],
     show="Show a finished 589 ÷ 19. “Point to where we divided, multiplied, subtracted and brought down. Why does it end in 0?”",
     stems="“___ tens divided by ___ is ___ with a remainder of ___.” “The remainder is exchanged into ___ ones.” “There is 0 left, so it divides exactly.”",
     support="Squared paper, the multiples track, the column method tool (÷), place value counters.",
@@ -389,10 +389,97 @@ attach(L, {
           tell="“Multiply back to test each choice.”", reveals="Uses the inverse to reason."),
     ],
     "exit": [
-        N("In this problem we divide 578 by 34.", "57 − 34 = 23. Bring down 8: 238. 34 × 7 = 238. 17.", ["D, M, S.", "B: 238.", "D: 7."],
-          "Read the question aloud.", "Read aloud; no prompting.", "Writing 1 r 23. Note it.", reveals="The full DMSB cycle."),
+        N("In this problem we divide 714 by 42.", "71 − 42 = 29. Bring down 4: 294. 42 × 7 = 294. 17.", ["D, M, S.", "B: 294.", "D: 7."],
+          "Read the question aloud.", "Read aloud; no prompting.", "Writing 1 r 29. Note it.", reveals="The full DMSB cycle."),
         N("In this problem we reason from a known division.", "360 × 17 = 6,120. 6,480 − 6,120 = 360, so 360 × 18 = 6,480. The missing number is 18.",
           ["6,480 is 360 more.", "1 more group of 360.", "17 + 1 = 18."], "Read the question aloud.", "Read aloud.",
           "Writing 17. Note it.", reveals="Reasons with multiplication and division."),
     ],
 })
+
+
+# ---- 26 Nov additions: support card on every problem, warm-up guides, tools pre-loaded with each problem's numbers ----
+from lessons import _gd as _gdl
+
+
+def SC(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _support(L, cards, warm):
+    for sec, lst in cards.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, s in zip(L[sec], lst):
+            g = p.get("guide", "")
+            kw = getattr(g, "kw", None)
+            if kw is not None:
+                kw = dict(kw, support=s); kw.setdefault("tools", s["tools"])
+                g2 = type(g)(_gdl(**kw)); g2.kw = kw; p["guide"] = g2
+            else:
+                p["guide"] = ("" if "gtools" in g else _gdl(tools=s["tools"])) + g + _gdl(support=s)
+    assert len(warm) == 4
+    L["warm4_guides"] = [_gdl(**w) for w in warm]
+    for w, g in zip(L["warm4"], L["warm4_guides"]): w["guide"] = g
+
+def _ld(n, d):
+    q = n // d
+    parts = []; r = n; 
+    for pv in (1000, 100, 10, 1):
+        k = (r // (d * pv)) * pv
+        if k: parts.append(k); r -= k * d
+    chunks = " + ".join(f"{d} × {k:,} = {d * k:,}" for k in parts)
+    return SC([f"Show {n:,} with place value counters.", f"Take away groups of {d}, the biggest first: {chunks}.", f"Count the groups: {' + '.join(f'{k:,}' for k in parts)} = {q}."],
+              [f"Write the multiples of {d}: {', '.join(f'{d * i:,}' for i in range(1, 6))} ...", f"Bar of {n:,} cut into chunks of {d} × {parts[0]:,}" + (f" and {d} × {parts[1]:,}" if len(parts) > 1 else "") + ".", f"Check: {q} × {d} = {n:,}."],
+              "“Long division takes away the biggest groups of the divisor first, place by place. What is left is exchanged into the next place.”",
+              [COL(n, d), {"k": "numberline", "from": 0, "to": d * 10, "step": d, "labels": "all"}])
+def _mult(d, upto):
+    return SC([f"Make sticks of {d} cubes (or {d // 10} ten rods and {d % 10} ones).", f"Add one more stick each time and count: {', '.join(str(d * i) for i in range(1, upto + 1))}."],
+              [f"Number line from 0 to {d * upto}: jumps of {d}.", f"Each jump: + {d // 10 * 10}, then + {d % 10}."], f"“Multiples of {d} go up by {d} each time.”",
+              [{"k": "numberline", "from": 0, "to": d * upto, "step": d, "labels": "all"}, {"k": "multchart", "upTo": 12}])
+_support(L, {
+    "prereq": [_mult(13, 8),
+               SC(["Make 13 with 1 ten rod and 3 ones. Make 4 of them: 52.", "Make it 10 times bigger: every one becomes a ten, so 52 tens = 520."], ["Area model 13 by 40: 10 × 40 = 400 and 3 × 40 = 120.", "400 + 120 = 520."],
+                  "“× 40 is × 4, then × 10.”", [{"k": "array", "rows": 13, "cols": 4, "showTotal": True}, {"k": "pvchart", "cols": ["H", "T", "O"], "digits": 520}]),
+               SC(["Show 846 with counters. Share into 3 groups.", "8 hundreds: 2 each, 2 left: exchange for 20 tens. 24 tens: 8 each. 6 ones: 2 each."], ["Bar of 846 in 3 equal parts: 282 each."],
+                  "“Share each place. Exchange what is left into the next place.”", [{"k": "pvchart", "cols": ["H", "T", "O"], "digits": 846}, COL(846, 3)])],
+    "ido": [_ld(598, 13), _ld(589, 19), _ld(4320, 32)],
+    "wedo": [_ld(741, 13), _ld(578, 34),
+             SC(["Divide each card with the column method tool, or count in 35s, 24s and 31s.", "Write each answer on a sticky note on the card."], ["Line up the 3 answers: 78, 87, 78.", "Same answer: a) and c)."],
+                "“Read the answer digits carefully: 78 is not 87.”", [COL(2730, 35), COL(2088, 24), COL(2418, 31)]),
+             _ld(2924, 68)],
+    "youdo": [_ld(273, 13), _ld(442, 13), _mult(23, 8), _ld(943, 23),
+              SC(["Make 16 × 52 as an area model with base-10 pieces: 10 × 50, 10 × 2, 6 × 50, 6 × 2.", "500 + 20 + 300 + 12 = 832."], ["Area model 16 by 52.", "832 = 832, so True."],
+                 "“Multiply back to check a division.”", [{"k": "column", "op": "x", "a": 52, "b": 16}]),
+              _ld(3264, 32),
+              SC(["Make 31 star groups of 19 from 589 stars, and 29 heart groups of 31 from 899 hearts.", "Each flag needs both: hearts run out after 29 flags."],
+                 ["Two bars: stars make 31 flags, hearts make 29.", "The shorter bar wins: 29."], "“We can only make as many flags as the part that runs out first.”",
+                 [COL(589, 19), COL(899, 31)]),
+              SC(["Try each card: build 124 × 21, 124 × 23, 124 × 32 with the column tool.", "Only 124 × 23 makes 2,852."], ["Number line: 124 × 20 = 2,480, 124 × 30 = 3,720. 2,852 is between: try 23."],
+                 "“Division and multiplication undo each other.”", [{"k": "column", "op": "x", "a": 124, "b": 23}, COL(2852, 23)])],
+    "exit": [_ld(714, 42),
+             SC(["360 groups of 17 make 6,120.", "6,480 is 360 more: one more of each group, so 18 in each."], ["Bar: 6,120 + 360 = 6,480.", "17 + 1 = 18."], "“Use what you know: one more in each of the 360 groups.”",
+                [{"k": "barmodel", "mode": "partwhole", "whole": 6480, "parts": [6120, 360]}, COL(6480, 18)])],
+}, [
+    dict(intro="In this box we use a division fact.", point="72 ÷ 8 asks how many 8s make 72: 9 × 8 = 72, so 9.", steps=["Think: 8 × ___ = 72.", "8 × 9 = 72: 9."],
+         ell="Frame: “72 divided by 8 is ___.”", tier2="Multiplication chart: find 72 in the 8 column.", watch="Writing 8 or 7. Response: “Count in 8s to 72.”",
+         tools=[{"k": "multchart", "col": 8}],
+         support=SC(["Take 72 counters. Make groups of 8.", "Count the groups: 9."], ["Array of 9 rows of 8."], "“Division undoes multiplication.”",
+                    [{"k": "array", "rows": 9, "cols": 8, "showTotal": True}])),
+    dict(intro="In this box we use short division.", point="Share each place: 8 hundreds ÷ 4 = 2, 4 tens ÷ 4 = 1, 8 ones ÷ 4 = 2: 212.", steps=["8 ÷ 4 = 2.", "4 ÷ 4 = 1.", "8 ÷ 4 = 2."],
+         ell="Frame: “848 divided by 4 is ___.”", tier2="Place value counters in 4 groups.", watch="Writing 2,12. Response: “One digit for each place.”",
+         tools=[COL(848, 4)],
+         support=SC(["Show 848 with counters. Share into 4 groups.", "Each group: 2 hundreds, 1 ten, 2 ones."], ["Bar of 848 in 4 equal parts: 212."], "“Share each place equally.”",
+                    [{"k": "pvchart", "cols": ["H", "T", "O"], "digits": 848}, COL(848, 4)])),
+    dict(intro="In this box we round to the nearest thousand.", point="356,812 is between 356,000 and 357,000; 812 is past halfway (500), so 357,000.",
+         steps=["Find the thousands on each side.", "Halfway is 356,500.", "356,812 is past halfway: 357,000."], ell="Frame: “356,812 rounds to ___.”", tier2="Number line 356,000 to 357,000.",
+         watch="Writing 356,000 or 360,000. Response: “Nearest thousand: which is closer?”",
+         tools=[{"k": "numberline", "from": 356000, "to": 357000, "step": 100, "labels": [356000, 356500, 357000], "marks": [356812]}],
+         support=SC(["Show 356,812 on a place value chart.", "Look at the hundreds: 8 hundreds is more than 5 hundreds: round up."], ["Number line 356,000 to 357,000. Mark 356,812: nearer 357,000."],
+                    "“Round to the closer thousand.”", [{"k": "numberline", "from": 356000, "to": 357000, "step": 100, "labels": [356000, 356500, 357000], "marks": [356812]}])),
+    dict(intro="In this box we find the area of a rectangle.", point="6 rows of 9 squares: 9 × 6 = 54 cm².", steps=["9 × 6 = 54.", "Write cm²."], ell="Frame: “The area is ___ cm².”",
+         tier2="Squared paper: draw 9 by 6.", watch="Writing 30 (the perimeter). Response: “Area is inside: multiply.”", tools=[{"k": "array", "rows": 6, "cols": 9, "showTotal": True}],
+         support=SC(["Cover a 9 by 6 rectangle with 1 cm squares.", "6 rows of 9: 54."], ["Array 6 by 9: 54."], "“Area counts the squares inside.”",
+                    [{"k": "array", "rows": 6, "cols": 9, "showTotal": True}])),
+])
