@@ -297,7 +297,7 @@ set_best(L, {
     "warm": [
         [{"k": "dotcards", "n": 8, "layout": "frame"}, {"k": "flashdots", "n": 8, "style": "tenframe", "seconds": 2}, {"k": "tenframe", "count": 8}],
         [{"k": "tenframe", "count": 7, "frames": 1}, {"k": "dotcards", "n": 7, "layout": "frame"}, {"k": "rekenrek", "beads": 20, "show": 7}],
-        [{"k": "scale", "mode": "balance", "left": ["cube"], "right": ["ball"]}, {"k": "balance", "left": ["cube"], "right": ["ball"]}],
+        [{"k": "scale", "mode": "balance", "left": ["cube"], "right": ["ball"]}, {"k": "cube", "n": 1}, {"k": "sorter", "items": ["cube", "ball"], "groups": ["heavier", "lighter"]}],
         [{"k": "tenframe", "count": 10, "frames": 2, "count2": 6}, {"k": "rekenrek", "beads": 20, "show": 16}, {"k": "cube", "towers": [10, 6]}],
     ],
     "prereq": [
@@ -335,7 +335,7 @@ set_support_tools(L, {
     "warm": [
         ({"k": "countmat", "n": 8, "kind": "counter", "layout": "line"}, {"k": "dotcards", "n": 2, "layout": "line"}),
         ({"k": "tenframe", "count": 5, "count2": 2}, {"k": "dotcards", "n": 5, "layout": "line", "parts": [5, 2]}),
-        ({"k": "scale", "mode": "balance", "left": ["cube"], "right": ["ball"]}, {"k": "balance", "left": ["cube"], "right": ["ball"]}),
+        ({"k": "scale", "mode": "balance", "left": ["cube"], "right": ["ball"]}, {"k": "cube", "n": 1}),
         ({"k": "tenframe", "count": 6}, {"k": "dotcards", "n": 10, "layout": "line"}),
     ],
     "prereq": [

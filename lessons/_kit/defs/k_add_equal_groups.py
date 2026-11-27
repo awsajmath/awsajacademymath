@@ -309,7 +309,7 @@ set_best(L, {
     "warm": [
         [{"k": "dotcards", "n": 6, "layout": "dice"}, {"k": "flashdots", "n": 6, "style": "dice", "seconds": 2}, {"k": "tenframe", "count": 6}],
         [{"k": "shapes2d", "shapes": ["circle", "square", "triangle"]}, {"k": "geoboard", "size": 5, "shapes": [[[0, 0], [3, 0], [3, 3], [0, 3]]], "show": ["sides", "vertices"]}, {"k": "patternblocks", "pieces": ["square"]}],
-        [{"k": "scale", "mode": "balance", "left": ["cup"], "right": ["teddy"]}, {"k": "balance", "left": ["cup"], "right": ["teddy"]}],
+        [{"k": "scale", "mode": "balance", "left": ["cup"], "right": ["teddy"]}, {"k": "sorter", "items": ["cup", "teddy"], "groups": ["heavier", "lighter"]}],
         [{"k": "numberline", "from": 0, "to": 10, "jumps": [[7, 8, "+1"], [8, 9, "+1"]]}, {"k": "numbertrack", "from": 0, "to": 10}, {"k": "tenframe", "count": 10}],
     ],
     "prereq": [
