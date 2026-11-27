@@ -140,7 +140,7 @@ L = dict(
         dict(stars=3, wide=True, prompt="Make your own rule. Write the labels. Sort.",
              svg=sortpic(["cube", "pyramid", "sphere", "prism", "tetra", "cuboid"], [None, None]),
              a="e.g. has a triangle face: B, D, E · no triangle face: A, C, F (or curved surface: C · no curved surface: A, B, D, E, F)"),
-        dict(stars=3, prompt="Tiny asks: “Why are the cube and the cuboid always in the same group?” Complete.",
+        dict(wide=True, stars=3, prompt="Tiny asks: “Why are the cube and the cuboid always in the same group?” Complete.",
              svg=vsolids(["cube", "cuboid"], 110, ["yellow", "blue"], letters=False, names=True),
              work=frame(f'They both have {BOX} faces.') + frame(f'They both have {BOX} vertices.'), a="They both have 6 faces and 8 vertices (and 12 edges)."),
     ],

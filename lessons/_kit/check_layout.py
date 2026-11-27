@@ -457,7 +457,7 @@ def check_sheet(L, RW, R2, doc, rep, html, extra=False):
                 ml = [x for x, a in P['boxes'] if el in a and 'mleft' in _cls(x.element) and x.element in el.iter()]
                 if ml: lim = ml[0].width
                 vs = [x for x, a in P['boxes'] if el in a and 'vis' in _cls(x.element) and 'pw' in _cls(PARENT.get(id(x.element)))]
-                if len(vs) >= 2: lim = min(x.width for x in vs)   # pictures side by side: each is limited by its own half
+                if vs: lim = min(x.width for x in vs)   # side by side (with another picture or the work): limited by its own column
                 if free > 0 and ph < .5 * free and S.h(b) > 30 and pw < .85 * lim:   # not when the width is what limits it
                     add('FAIL', pi, lab, 'space', f'picture uses {ph / free:.0%} of the free height in its cell ({ph / S.mm:.0f} of {free / S.mm:.0f} mm): scale it up')
 

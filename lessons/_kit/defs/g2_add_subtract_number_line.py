@@ -15,7 +15,7 @@ HL = dict(room=60, draw=True, W=440, fs=24)   # a half-width line students draw 
 
 
 def jump_frame(sentence):
-    return frame(f'Jump {BOX} tens and {BOX} ones. &nbsp; {sentence} = {BOX}')
+    return frame(f'Jump {BOX} tens and {BOX} ones.') + frame(f'{sentence} = {BOX}')   # two lines: the sum keeps its digit size
 
 
 def draw_line(a, b, start):

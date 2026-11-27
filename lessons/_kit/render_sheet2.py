@@ -346,6 +346,8 @@ body { --ah: 15mm; } body.g3 { --ah: 16mm; } body.g2 { --ah: 17mm; } body.g1 { -
 /* choice boxes: at least the grade's box height, landscape (1.5 x as wide as tall) */
 .choices .ch, .pick { display: inline-block; min-height: calc(var(--ah) * var(--k)); min-width: calc(1.5 * var(--ah) * var(--k)); box-sizing: border-box;
   line-height: calc(var(--ah) * var(--k) - 1mm); text-align: center; vertical-align: middle; }
+/* a word to circle never runs past its cell: narrow cells (a third of the row) give it slimmer side padding */
+.cell .pick { max-width: 100%; } .cell.third .pick, .cell.narrow .pick { padding-left: 2.5mm; padding-right: 2.5mm; margin-right: 1.5mm; }
 /* Q10: Arabic key words under the Learn words (Arabic script + English-letter transliteration) */
 .chip .arw { display: block; margin-top: 0.6mm; font-weight: 400; color: #1E6F66; font-size: .92em; }
 .chip .arw .ar { font-family: 'DejaVu Sans', 'Noto Naskh Arabic', sans-serif; font-size: 1.05em; }

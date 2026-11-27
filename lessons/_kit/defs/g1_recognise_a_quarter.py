@@ -22,7 +22,7 @@ def quarter_piece(s=70, area=230):
 WARM4 = [
     calc("8 + 8 =", "16", "Addition", "fluency"),
     Wm(big("5 tens and 3 ones = {B}"), "53", "5 tens and 3 ones = ___", "Place value", "last term"),
-    Wm("Count in 5s." + fr("5, 10, 15, {B}"), "20", "Count in 5s: 5, 10, 15, ___", "Count in 5s", "last week"),
+    Wm("Count in 5s." + fr("10, 15, {B}"), "20", "Count in 5s: 10, 15, ___", "Count in 5s", "last week"),
     calc("60 − 20 =", "40", "Subtract tens", "last month"),
 ]
 

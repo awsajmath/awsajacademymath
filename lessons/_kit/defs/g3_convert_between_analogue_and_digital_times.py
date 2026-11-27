@@ -30,7 +30,7 @@ L = dict(
     prereq=[
         dict(q=wq("Write the time.", clock(2, 25, r=96), "{B}"), a="2:25", slide="What time does the clock show?"),
         dict(q="You eat lunch. Circle a.m. or p.m." + AP, a="p.m.", slide="Lunch: a.m. or p.m.?"),
-        dict(q=wq("The minute hand points to 3. Count the minutes.", None, "{B} min"), a="15", slide="The minute hand points to 3: how many minutes past?"),
+        dict(q=wq("The minute hand points to 3. Count the minutes.") + fr("{B} min"), a="15", slide="The minute hand points to 3: how many minutes past?"),
     ],
     intro=dict(
         vocab=[("analog clock", "a clock with hands"), ("digital clock", "a clock with only numbers"),
