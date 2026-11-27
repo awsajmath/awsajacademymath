@@ -34,9 +34,9 @@ L = dict(
              high=dict(q=f'A pentagon has {SBOX} corners.', a="5", slide="A pentagon has ___ corners.")),
     ],
     prereq=[
-        dict(q=f'Count on.<div class="vis">{trk([97, 98, 99, None], cell=50, h=48, fs=23)}</div>', a="100", slide="97, 98, 99, ___"),
-        dict(q=f'<p>Count on.</p><div class="vis">{trk([58, 59, None], cell=56, h=48, fs=23)}</div>', a="60", slide="Count on: 58, 59, ___"),
-        dict(q=f'<p>Count the straws.</p><div class="vis">{bundles(10, loose=0, s=0.45, per=5)}</div>' + eq("{B}"), a="100", slide="10 bundles of 10 straws. Count in 10s: ___"),
+        dict(q=f'Count on.<div class="vis">{trk([97, 98, 99, None], cell=50, h=48, fs=23)}</div>', a="100", slide="Count on: 97, 98, 99, ___"),
+        dict(q=f'<p>Count on.</p><div class="vis">{trk([58, 59, None], cell=64, h=58, fs=28)}</div>', a="60", slide="Count on: 58, 59, ___"),
+        dict(q=f'<p>Count the straws.</p><div class="vis">{bundles(10, loose=0, s=0.6, per=5)}</div>' + eq("{B}"), a="100", slide="10 bundles of 10 straws. Count in 10s: ___"),
     ],
     intro=dict(
         vocab=[("count on", "start at a number and say 1 more each time"), ("one hundred ___", "101 is one hundred one"), ("120 chart", "numbers 1 to 120 in rows of 10")],
@@ -76,8 +76,8 @@ L = dict(
         dict(stars=3, prompt="Start at 100. Count on 10. Circle where you land.", work=choices([120, 109, 110, 111]), a="110"),
     ],
     exit=[
-        dict(wide=True, prompt="Count on from 96.", svg=trk([96, 97, None, None, None, None], cell=72, h=60, fs=30), a="98, 99, 100, 101"),
-        dict(wide=True, prompt="Count the straws. Write the number.", svg=bundles(11, loose=3, s=0.8, per=6), work=eq("The number is {B}."), a="113"),
+        dict(prompt="Count on from 96.", svg=trk([96, 97, None, None, None, None], cell=44, h=40, fs=21), a="98, 99, 100, 101"),
+        dict(prompt="Count the straws. Write the number.", svg=bundles(11, loose=3, s=0.6, per=12), work=eq("The number is {B}."), a="113"),
     ],
 )
 
@@ -229,3 +229,118 @@ L["warm4"] = [
     dict(q='<p class="big">13 − 5 =</p>', a="8", slide="13 − 5 = ___", strand="Subtract", when="last term", calc=True),
 ]
 L["student_intro"] = "In this lesson we will count on to 120. We will read and write the numbers."
+
+# ---------- Visual / concrete support cards (Tim, 26 Nov): one per problem, pre-loaded tools ----------
+def _sup(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return _gd(support=d)
+def _trk(a, b, hide, m=None): return {"k": "numbertrack", "from": a, "to": b, "hide": hide, "marker": a if m is None else m}
+def _hw(a, b, hide=()): return {"k": "hundred", "end": 120, "window": [a, b], "hide": list(hide)}
+_SUP = {
+ "prereq": [
+  _sup(["Put 99 on a bead string: 9 tens and 9 ones.", "Push 1 more bead across.", "Now there are 10 full tens: 100."],
+       ["Draw a track 97, 98, 99, box.", "Draw a jump of 1 to the box. Write 100."],
+       "“99 and 1 more makes 10 tens. That is 100.”", [_trk(97, 100, [100]), {"k": "bundles", "tens": 9, "ones": 9}]),
+  _sup(["Show 5 bundles and 9 straws: 59.", "Add 1 straw: now 10 loose straws.", "Bundle them: 6 tens, 60."],
+       ["Draw 5 tens sticks and 9 dots.", "Draw 1 more dot. Circle 10 dots as a new ten."],
+       "“10 ones make a new ten. 59, 60.”", [{"k": "bundles", "tens": 5, "ones": 9}, _trk(57, 60, [60])]),
+  _sup(["Lay out 10 bundles of 10 straws.", "Touch each bundle: 10, 20 ... 100."],
+       ["Draw 10 tens sticks.", "Write 10, 20 ... 100 under them."],
+       "“Each bundle is 10. 10 bundles are 100.”", [{"k": "bundles", "tens": 10, "ones": 0}, {"k": "hundred", "end": 100, "multiples": 10}]),
+ ],
+ "ido": [
+  _sup(["Walk a counter along a floor track 97 to 102.", "Say each number as you step."],
+       ["Draw a number line 97 to 102.", "Draw 5 jumps of 1. Write 100, 101, 102."],
+       "“Each step is 1 more. After 99 comes 100.”", [_trk(97, 102, [100, 101, 102]), {"k": "numberline", "from": 97, "to": 102, "labels": [97, 98, 99], "jumps": [[99, 100, "+1"], [100, 101, "+1"], [101, 102, "+1"]]}]),
+  _sup(["Show 10 bundles and 9 straws: 109.", "Add 1 straw. Bundle the 10 loose: 11 tens, 110.", "Add 1, then 1 more: 111, 112."],
+       ["Draw a track 107 to 112.", "Shade 110: a new ten."],
+       "“109 and 1 more is a new ten: 110.”", [{"k": "bundles", "tens": 10, "ones": 9}, _trk(107, 112, [110, 111, 112])]),
+  _sup(["Put out 11 bundles and 4 straws.", "Count bundles: 10, 20 ... 110.", "Count on the straws: 111, 112, 113, 114."],
+       ["Draw 11 tens sticks and 4 dots.", "Write 110 under the sticks, then 114."],
+       "“Tens first, then ones. 110 and 4 is 114.”", [{"k": "bundles", "tens": 11, "ones": 4}, _hw(101, 120, [114])]),
+ ],
+ "wedo": [
+  _sup(["Lay number cards 103 to 107 and 113 to 117 in 2 rows.", "Turn over 104, 107, 113, 116.", "Say the row; name each hidden card."],
+       ["Draw the 2 rows of 5.", "Draw an arrow down from 103 to 113: 10 more."],
+       "“Along a row is 1 more. Down is 10 more.”", [_hw(101, 120, [104, 107, 113, 116])]),
+  _sup(["Show 10 bundles: 100.", "Add 1 straw at a time: 101, 102, 103, 104."],
+       ["Draw a track 99 to 104.", "Jump 1 each box and write the number."],
+       "“After 100 the ones go 1, 2, 3 again.”", [{"k": "bundles", "tens": 10, "ones": 0}, _trk(99, 104, [101, 102, 104])]),
+  _sup(["Show 10 bundles and 7 straws.", "Say: one hundred and seven ones.", "Put digit cards 1, 0, 7 under the hundred, tens and ones."],
+       ["Draw 10 tens sticks and 7 dots.", "Write 107 under them."],
+       "“No loose tens, so the tens digit is 0: 107.”", [{"k": "bundles", "tens": 10, "ones": 7}, _hw(101, 110)]),
+  _sup(["Put a counter on 89 on a floor track.", "Step 7 times. Raise a finger each step.", "Stop: 96."],
+       ["Draw a number line 89 to 96.", "Draw 7 jumps of 1. Write 96 at the end."],
+       "“We start on 89. The first jump lands on 90.”", [_trk(89, 96, [90, 91, 92, 93, 94, 95, 96]), {"k": "numberline", "from": 89, "to": 96, "labels": [89], "jumps": [[89, 90, "1"], [90, 91, "2"], [91, 92, "3"], [92, 93, "4"], [93, 94, "5"], [94, 95, "6"], [95, 96, "7"]]}]),
+ ],
+ "youdo": [
+  _sup(["Show 10 bundles and 2 straws: 102.", "Add 1 straw at a time; say 103 ... 107."],
+       ["Draw a track 102 to 107.", "Write each number 1 more."],
+       "“Each box is 1 more straw.”", [{"k": "bundles", "tens": 10, "ones": 2}, _trk(102, 107, [104, 105, 106])]),
+  _sup(["Show 11 bundles and 5 straws: 115.", "Add straws: 116 ... 119.", "Add 1 more and bundle the 10 loose: 12 tens, 120."],
+       ["Draw a track 115 to 120.", "Shade 120: 12 tens."],
+       "“119 and 1 more is a new ten: 120.”", [{"k": "bundles", "tens": 11, "ones": 5}, _trk(115, 120, [117, 118, 119, 120])]),
+  _sup(["For each number word, build it: 11 bundles and 2; 12 bundles; 10 bundles and 5.", "Put digit cards under each one."],
+       ["Draw tens sticks and dots for each number.", "Write 112, 120, 105."],
+       "“How many tens? How many ones? Write them.”", [{"k": "bundles", "tens": 11, "ones": 2}, {"k": "bundles", "tens": 12, "ones": 0}, {"k": "bundles", "tens": 10, "ones": 5}]),
+  _sup(["Show 12 bundles: 120.", "Take away 1 straw at a time (open a bundle): 119, 118, 117, 116."],
+       ["Draw a number line 115 to 120.", "Draw jumps back of 1 from 120."],
+       "“Count back: 1 less each time.”", [_trk(120, 116, [118, 117, 116], 120), {"k": "numberline", "from": 115, "to": 120, "labels": [120, 119], "jumps": [[120, 119, "−1"], [119, 118, "−1"], [118, 117, "−1"], [117, 116, "−1"]]}]),
+  _sup(["Put out 10 bundles and 6 straws.", "Count bundles: 10 ... 100. Count on: 101 ... 106."],
+       ["Draw 10 tens sticks and 6 dots.", "Write 100, then 106."],
+       "“10 tens are 100. 6 more is 106.”", [{"k": "bundles", "tens": 10, "ones": 6}, _hw(101, 110, [106])]),
+  _sup(["Lay number cards 96 to 120 in rows of 10.", "Turn over 98, 100, 107, 109, 118, 120.", "Name each hidden card from its neighbours."],
+       ["Draw the 3 rows of 5.", "Draw arrows: across is 1 more, down is 10 more."],
+       "“Look beside it: 1 more. Look above it: 10 more.”", [_hw(91, 120, [98, 100, 107, 109, 118, 120])]),
+  _sup(["Show 10 bundles and 9 straws: 109.", "Add 1 straw. Bundle the loose 10: 110.", "Is that 200 straws? No."],
+       ["Draw a track 108, 109, box.", "Write 110 in the box: 1 jump of 1."],
+       "“1 more straw. The number grows by 1, not 91.”", [{"k": "bundles", "tens": 10, "ones": 9}, _trk(108, 110, [110])]),
+  _sup(["Show 10 bundles: 100.", "Add 10 straws one at a time, a finger each.", "Bundle them: 11 tens, 110."],
+       ["Draw a number line 100 to 110.", "Draw 10 jumps of 1. Then 1 jump of 10 on top."],
+       "“10 ones make 1 more ten: 110.”", [{"k": "bundles", "tens": 10, "ones": 0}, {"k": "numberline", "from": 100, "to": 110, "labels": [100], "marks": [{"at": 110, "show": "?"}], "jumps": [[100, 110, "+10"]]}]),
+ ],
+ "exit": [
+  _sup(["Walk a counter on a floor track 96 to 101.", "Say each number."],
+       ["Draw a number line 96 to 101.", "Draw 4 jumps of 1 from 97."],
+       "“Each step is 1 more, also past 100.”", [_trk(96, 101, [98, 99, 100, 101])]),
+  _sup(["Put out 11 bundles and 3 straws.", "Count bundles: 10 ... 110. Count on: 111, 112, 113."],
+       ["Draw 11 tens sticks and 3 dots.", "Write 110, then 113."],
+       "“Tens first, then ones: 113.”", [{"k": "bundles", "tens": 11, "ones": 3}, _hw(101, 120, [113])]),
+ ],
+}
+for _k, _cards in _SUP.items():
+    assert len(_cards) == len(L[_k]), _k
+    for _p, _c in zip(L[_k], _cards): _p["guide"] = _p.get("guide", "") + _c
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we add 6 and 4.", steps=["Show 6 on a ten frame.", "Add 4 more counters.", "The frame is full: write 10."],
+        point="6 and 4 fill a ten frame, so 6 + 4 = 10: a bond to 10.", ell="Frame: “6 + 4 = ___.”", tier2="Use a ten frame and counters.",
+        watch="Answer 9 or 11 (counting slip). Response: “Fill the frame. Is it full?”",
+        tools=[{"k": "tenframe", "count": 6, "count2": 4}],
+        support=dict(concrete=["Put 6 red counters on a ten frame.", "Add 4 yellow.", "The frame is full: 10."],
+                     visual=["Draw a ten frame.", "Dot 6, then 4 more. Count: 10."],
+                     say="“6 and 4 make a full ten.”", tools=[{"k": "tenframe", "count": 6, "count2": 4}, {"k": "numberline", "from": 0, "to": 10, "jumps": [[6, 10, "+4"]]}])),
+    _gd(intro="In this box we count tens and ones.", steps=["Count the rods: 10, 20, 30, 40.", "Count the cubes: 1, 2, 3.", "Write 4 tens and 3 ones."],
+        point="Each rod is 10 cubes, so 4 rods are 40; 3 ones more make 43.", ell="Frame: “___ tens and ___ ones.”", tier2="Build 43 with real rods and cubes.",
+        watch="Writing 7 (counting rods as ones). Response: “Each rod is a ten.”",
+        tools=[{"k": "pvchart", "cols": ["T", "O"], "digits": 43}],
+        support=dict(concrete=["Build 43 with 4 rods and 3 cubes.", "Lay 10 cubes next to a rod: the same.", "Count rods in 10s, cubes in 1s."],
+                     visual=["Draw 4 sticks and 3 dots.", "Write 40 under the sticks, 3 under the dots."],
+                     say="“A rod is 10. 4 rods are 4 tens.”", tools=[{"k": "pvchart", "cols": ["T", "O"], "digits": 43}, {"k": "bundles", "tens": 4, "ones": 3}])),
+    _gd(intro="In this box we find the greatest number.", steps=["Look at the tens first.", "64 has 6 tens. 46 has 4, 40 has 4.", "Circle 64."],
+        point="Tens are worth more than ones, so the most tens is the greatest.", ell="Frame: “___ is the greatest.”", tier2="Build each number with bundles.",
+        watch="Circling 46 (looking at the 6 ones). Response: “Compare the tens first.”",
+        tools=[{"k": "bundles", "tens": 6, "ones": 4}, {"k": "numberline", "from": 40, "to": 70, "step": 1, "labels": [40, 50, 60, 70], "marks": [40, 46, 64]}],
+        support=dict(concrete=["Build 46, 64 and 40 with bundles.", "Line up the bundles.", "64 has the most tens."],
+                     visual=["Draw a number line 40 to 70.", "Mark 40, 46, 64. The one furthest right is greatest."],
+                     say="“More tens means a bigger number.”", tools=[{"k": "bundles", "tens": 6, "ones": 4}, {"k": "bundles", "tens": 4, "ones": 6}, {"k": "numberline", "from": 40, "to": 70, "labels": [40, 50, 60, 70], "marks": [40, 46, 64]}])),
+    _gd(intro="In this box we subtract 5 from 13.", steps=["Show 13: a full ten frame and 3.", "Take away the 3. Then take away 2 more.", "Write 8."],
+        point="13 − 5: take 3 to get to 10, then 2 more. 5 is 3 and 2.", ell="Frame: “13 − 5 = ___.”", tier2="Use 13 counters on two ten frames.",
+        watch="Answer 9 (counting 13 as the first step back). Response: “Take away 1 counter for each count.”",
+        tools=[{"k": "tenframe", "count": 10, "count2": 3}, {"k": "numberline", "from": 0, "to": 13, "jumps": [[13, 10, "−3"], [10, 8, "−2"]]}],
+        support=dict(concrete=["Put 13 counters on two ten frames.", "Take 3 off the small frame.", "Take 2 off the full frame. Count: 8."],
+                     visual=["Draw a number line 0 to 13.", "Jump back 3 to 10, then 2 to 8."],
+                     say="“5 is 3 and 2. Back to 10, then 2 more.”", tools=[{"k": "tenframe", "count": 10, "count2": 3}, {"k": "numberline", "from": 0, "to": 13, "jumps": [[13, 10, "−3"], [10, 8, "−2"]]}])),
+]
+for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g
