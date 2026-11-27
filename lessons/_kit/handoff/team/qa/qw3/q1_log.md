@@ -81,3 +81,23 @@
 - [tools] "rod" tool entries (key with no setup fields in TOOLS_SPEC) -> bundles with the problem's tens and ones
 - [support] support cards on 21 problems + 4 warm4_guides; tools preloaded (bundles tens / ones, T O pvchart with the number, number lines in 2s / 5s, ten frames, hundred square)
 - result: audit 0 missing, check_layout 0 FAIL (5 + 2 pages); import OK
+
+## G2_Subtract_10s_across_a_100
+- [repeat] You Do 7 "Explain why 430 − 80 crosses a hundred" repeated I Do 2 (430 − 80) -> "Explain why 520 − 70 crosses a hundred" (520 has only 2 tens); note and tools updated
+- [practice-level] warm-up box 2: 380 + 50 -> 38 + 50; box 4: count back in 10s 460, 450, 440 (3-digit, next to today's check) -> 90, 80, 70, ___ (60)
+- [support] support cards on 21 problems + 4 warm4_guides; tools preloaded (two-jump number lines with each problem's hundred, pvchart, part-whole split of the tens, number tracks, ten frames, coins, bundles 38)
+- result: audit 0 missing, check_layout 0 FAIL (5 + 2 pages); import OK
+
+## G2_Tell_the_time_to_the_minute
+- [practice-level] warm-up box 4: 520 − 140 (3-digit column) -> 52 − 14 (2-digit, G1 level); strand and rotate line updated
+- [tools] "bar" tool key (not in the fixed list) on We Do 3 and You Do 7 -> barmodel part-whole 60 with 41 / ? and 35 / 25; lesson tools list "bar" -> "barmodel"; exits had no tools -> clocks 6:18 and 12:54
+- [layout-fill] clocks in half-width cells print small (r 120 shrinks under the big "___ minutes past ___" frame; the small minute marks are hard to read) -> not fixed: a one-line smaller frame (frame hto) had no effect; needs the cell fill to grow the clock (renderer)
+- [support] support cards on 21 problems + 4 warm4_guides; tools preloaded (clock at each problem's time, number line 0 to 60 marking the minutes, bar model 60 = minutes past + ?, array 7 x 5, column 52 − 14)
+- result: audit 0 missing, check_layout 0 FAIL (5 + 2 pages); import OK
+
+## G2_Two_way_tables
+- [picture-mismatch] We Do 1 (how many boys chose Football?) showed the Total column (20, 14), which gives away We Do 2 "Find the totals" -> We Do 1 table has no Total column; watch line updated
+- [repeat] Exit 2 "row total 10, one part 5" repeated I Do 3 (total 10, part 5) -> total 12, part 7 (12 − 7 = 5); note, tools and guide exit line updated
+- [other] warm-up box 2 was a picture graph "how many more" (data, today's strand) -> "A hexagon has ___ sides." (shape); rotate line and tier 2 hint updated
+- [support] support cards on 21 problems + 4 warm4_guides; tools preloaded (datatable with each table and the row / column highlighted, hidden totals, part-whole whole − part, compare bar models, coins 10 x 10 dh, bundles 65, hexagon)
+- result: audit 0 missing, check_layout 0 FAIL (5 + 2 pages; You Do 6 slides only, as before); import OK

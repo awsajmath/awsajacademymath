@@ -58,3 +58,23 @@
 - [teacher-notes] check A to C, all 8 You Do and both exit Points only named the type ("★ Part-whole model.", "Partitions into values.") -> why added (place gives the value; 0 tens means no tens part; 500 + 3 + 8 is only 511)
 - [support] support cards on 20 problems + 4 warm4_guides; tools preloaded (pvchart and part-whole with each number's parts, clock 3:30, coins 25/10/5, tens jumps)
 - practice level OK (7 + 6, half past, 40 dh, 46 − 20). Pictures (blocks, charts) match the numbers; answers recomputed: correct. No CCSS gaps. audit 0, check_layout 0 FAIL (5/5 + 1 Extra), nothing slides-only.
+
+## G2_Related_calculations
+- [practice-level] warm4 box 1: 4 × 8 -> 4 × 5 (20); box 2: 56 ÷ 8 -> 30 ÷ 5 (6); box 4: 150 + 70 -> 56 + 30 (86); warm help note and guide strand updated
+- [teacher-notes] check A, B, C and exit[0], exit[1] Point was only the answer ("6 tens is 60.", "8 and 80.", "40.") -> says why (each rod is 10; 120 is 12 tens, 12 ÷ 3 = 4 so 4 tens)
+- [tools] exit[0], exit[1] had no tools -> bundles 8 tens + equal groups 4 of 2; bundles 12 tens
+- [support] support cards on 19 problems + 4 warm4_guides; tools preloaded
+- answers all recomputed: correct (pictures: 3 plates of 2 cubes / 2 rods, 4 plates of 3 rods, 2 plates of 4 rods). No CCSS gaps. audit 0, check_layout 0 FAIL (5/5 + 1 Extra).
+
+## G2_Spot_the_pattern
+- [practice-level] warm4 box 2: 352 + 4 -> 52 + 4 (56); warm help note updated
+- [tools] wedo[0], youdo[3], youdo[4], exit[0], exit[1] had no tools -> pvchart with the problem's numbers (315/335, 238/729/429, 352/614, 452/482); rule table + 50 from 445
+- [support] support cards on 20 problems + 4 warm4_guides; tools preloaded (pvchart, column, rule tables with the inputs)
+- teacher notes already say why. Answers all recomputed: correct; counters in the charts match 444, 666, 222. No CCSS gaps. audit 0, check_layout 0 FAIL (5/5 + 2 Extra), nothing slides-only.
+
+## G2_Tell_the_time_to_5_minutes
+- [practice-level] warm4 box 3: 245 + 130 -> 34 + 25 (59); warm help note updated
+- [teacher-notes] exit[0], exit[1] Point was only the answer ("Long hand on 8, short hand between 10 and 11.", "20 minutes past 5.") -> says why (each number is 5 minutes; the hour is not 11 yet)
+- [tools] exit[0], exit[1] had no tools -> clock 10:40 (digital) and clock 5:20
+- [support] support cards on 19 problems + 4 warm4_guides; tools preloaded (clock at each problem's time, 9:10 to 9:40, number track in 5s)
+- clock hands checked against every answer (2:10, 4:35, 8:50, 3:25, 5:20, 11:05, 1:45, 5:10, 5:50): correct. No CCSS gaps (10:40 test item present). audit 0, check_layout 0 FAIL (5/5 + 2 Extra).

@@ -234,3 +234,12 @@ L["warm4_guides"] = [
          support=dict(concrete=["Set a clock to 1:35.", "Move the long hand from 12, counting in 5s to 7: 35."], visual=["Draw a clock.", "Write 5, 10 ... 35 to the 7."],
                       say="“35 minutes past 1: 1:35.”", tools=[{"k": "clock", "time": "1:35"}])),
 ]
+
+# every problem gets a Tools row: problems without one take the pre-loaded tools of their support card
+import re as _re
+for _k in ("prereq", "ido", "wedo", "youdo", "exit"):
+    for _p in L[_k]:
+        _g = str(_p.get("guide", ""))
+        if "data-tools" not in _g.split("<details")[0]:
+            _m = _re.search(r'<details class="gsupport"><summary>[^<]*</summary><div class="gtools" data-tools="([^"]*)"', _g)
+            if _m: _p["guide"] = f'<div class="gtools" data-tools="{_m.group(1)}"></div>' + _g

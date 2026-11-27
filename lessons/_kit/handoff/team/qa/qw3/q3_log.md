@@ -78,3 +78,25 @@
 - [tools] Roman number track tools opened the same blank 1 to 12 track for every problem -> support tools put the marker on the problem's own numbers (2, 5, 10; 4, 6, 11; gaps 4 and 6 hidden) and the clock at each problem's time
 - [support] support cards on 20 problems + 4 warm4_guides; tools preloaded
 - [practice-level] warm-up (3 × 4, 85 dh, perimeter 5 cm by 3 cm, 56 + 37) G1 level or earlier-taught measure; no change
+
+## G2_Subtract_2digit_from_3digit
+- [practice-level] warm-up 4: 245 + 32 (3-digit + 2-digit) -> 45 + 32 = 77; tier-2 kit line updated
+- [wording-sped-ell] question stems -> "Find how many more stickers Layla has.", "Find how long the rope is now.", "Find how many chairs are not in the hall.", "Explain the mistake Fatima made.", "Find the missing digits."
+- [tools] Exit 1 and 2 had no tools -> column method and place value chart with 463 − 38 / 302 − 45
+- [support] support cards on 19 problems + 4 warm4_guides; tools preloaded (place value chart with the 3-digit number, open number lines with the problem's jumps, column steps)
+- all answers rechecked (16 calculations); clean otherwise
+
+## G2_The_4_times_table
+- [tools] no problem had a Tools row (0 of 19) -> pre-loaded tools on every problem: arrays with the problem's rows and columns, equal groups of 4, 4s number lines with jumps, multiplication chart column 4, 2s-to-4s doubling arrays
+- [wording-sped-ell] Check C "How many?" -> "Count the counters."; warm-up 2 "How many sides?" -> "Count the sides."; We Do 2 "How many apples?" -> "Find how many apples."; You Do 1 "How many? Complete." -> "Count the groups. Complete."; You Do 8 adds "Circle Yes or No."
+- [omission] We Do 3 (array 4 × 6, 4 facts) and We Do 4 (11 × 4 by doubling) are slides only (Extra Practice cap; already so before this review) -> not fixed (tried: You Do 3 without its calc grid freed no room); both skills stay in You Do 4 and You Do 5 (Needs shared fix 1)
+- [support] support cards on 19 problems + 4 warm4_guides; tools preloaded
+- [practice-level] warm-up (8 + 9, pentagon, 50 dh, 92 − 45) G1 level; no change
+
+## G2_Understand_the_numerators_of_non_unit_fractions
+- [wording-sped-ell] "What fraction is shaded?" (Check A, I Do 1-2, We Do 1, You Do 2-3, Exit 1) -> "Write the fraction that is shaded."; You Do 7 -> "Circle the fraction that is shaded."; Check C -> "Circle Yes or No. ..."; We Do 4 "True or false? ..." -> "Circle True or False. ..."; You Do 1 "Complete the sentences." (one sentence) -> "Complete the sentence."
+- [spelling-style] You Do 8 Rosie: "Explain her mistake", choices "She counted ..." (guessed pronoun) -> "Explain Rosie's mistake.", "Rosie counted ..."
+- [layout-fill] You Do 5 six fraction cards tiny in a half cell -> wide=True
+- [tools] Check C, I Do 3, We Do 4, You Do 5 and both exits had no tools -> fraction bars with each problem's denominator and shaded parts (fraction circles for the circle problems)
+- [support] support cards on 20 problems + 4 warm4_guides (fractions written in words in the cards); tools preloaded
+- [practice-level] warm-up (5 × 4, 46 + 27, 50 dh, 3:25) G1 level / non-operation; no change
