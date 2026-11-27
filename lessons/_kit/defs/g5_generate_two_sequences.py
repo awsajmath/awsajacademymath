@@ -336,3 +336,83 @@ L["warm4_guides"] = [
        (["Make 4,750 and 3,080 with place value counters.", "Put the tens together: 13 tens. Exchange 10 tens for 1 hundred."], ["Draw both numbers in a place value chart.", "Add column by column."], "“10 tens make 1 hundred.”")),
 ]
 for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g
+
+# ---------- best tools (G5 wave, 27 Nov; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------
+# datatable ruletable coordgrid numberline hundred (lesson order); word problems: barbuilder (planned) then barmodel. Support: (concrete_tool, visual_tool).
+from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
+_sb(L, {
+    "warm": [
+        [{"k": "multchart", "col": 9, "hit": [6, 9]}, {"k": "array", "rows": 6, "cols": 9}, {"k": "areamodel", "a": 6, "b": 9, "split": [[6], [5, 4]]}],
+        [{"k": "numberline", "from": 5300, "to": 5400, "step": 10, "labels": [5300, 5350, 5400], "marks": [5349]}, {"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": 5349}, {"k": "zoomline", "n": "5349", "round": "100"}],
+        [{"k": "barmodel", "mode": "share", "total": 35, "groups": 5, "each": "?", "answer": 7}, {"k": "fractionbar", "den": 5, "shaded": 2}, {"k": "barbuilder", "story": "⅖ of 35 =", "target": {"mode": "share", "total": 35, "groups": 5, "each": "?", "answer": 7, "k": "barmodel"}}],
+        [{"k": "column", "op": "+", "a": "4,750", "b": "3,080"}, {"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": 4750}, {"k": "base10", "a": 4750, "b": 3080, "op": "+"}],
+    ],
+    "prereq": [
+        [{"k": "numberline", "from": 0, "to": 16, "step": 4, "jumps": [[0, 4, "+ 4"], [4, 8, "+ 4"], [8, 12, "+ 4"], [12, 16, "+ 4"]]}, {"k": "hundred", "multiples": 4, "window": [1, 20]}, {"k": "countingstick", "step": 4, "from": 0, "ask": 4}],
+        [{"k": "numberline", "from": 0, "to": 20, "step": 5, "jumps": [[0, 5, "+ 5"], [5, 10, "+ 5"], [10, 15, "+ 5"], [15, 20, "+ 5"]]}, {"k": "hundred", "multiples": 5, "window": [1, 20]}, {"k": "countingstick", "step": 5, "from": 0, "ask": 4}],
+        [{"k": "equalgroups", "groups": 3, "each": 4, "total": 12}, {"k": "multchart", "col": 4, "hit": [3, 4]}, {"k": "array", "rows": 3, "cols": 4, "showTotal": True}],
+    ],
+    "ido": [
+        [{"k": "datatable", "corner": "Term", "cols": ["1", "2", "3", "4", "5"], "rows": ["Add 3"], "data": [["0", "3", "6", "?", "?"]], "answers": ["9", "12"]}, {"k": "numberline", "from": 0, "to": 12, "step": 3, "jumps": [[0, 3, "+ 3"], [3, 6, "+ 3"], [6, 9, "+ 3"], [9, 12, "+ 3"]]}],
+        [{"k": "datatable", "corner": "Term", "cols": ["1", "2", "3", "4", "5"], "rows": ["A: add 3", "B: add 6"], "data": [["0", "?", "?", "?", "?"], ["?", "?", "?", "?", "?"]], "answers": ["3", "6", "9", "12", "0", "6", "12", "18", "24"]}, {"k": "numberline", "from": 0, "to": 24, "step": 3, "jumps": [[0, 3, "+ 3"], [3, 6, "+ 3"], [6, 9, "+ 3"], [9, 12, "+ 3"], [12, 15, "+ 3"], [15, 18, "+ 3"], [18, 21, "+ 3"], [21, 24, "+ 3"]]}],
+        [{"k": "datatable", "corner": "Term", "cols": ["1", "2", "3", "4", "5"], "rows": ["A: add 3", "B: add 6"], "data": [["0", "3", "6", "9", "12"], ["0", "6", "12", "18", "24"]], "answers": []}, {"k": "ruletable", "rule": "× 2", "inputs": [3, 6, 9, 12], "outputs": ["?", "?", "?", "?"], "hideRule": True}, {"k": "functionmachine", "input": 3, "rules": ["× 2"], "output": "?"}],
+    ],
+    "wedo": [
+        [{"k": "datatable", "corner": "Term", "cols": ["1", "2", "3", "4", "5"], "rows": ["A: add 2", "B: add 4"], "data": [["0", "?", "?", "?", "?"], ["?", "?", "?", "?", "?"]], "answers": ["2", "4", "6", "8", "0", "4", "8", "12", "16"]}, {"k": "ruletable", "rule": "× 2", "inputs": [2, 4, 6, 8], "outputs": ["?", "?", "?", "?"], "hideRule": True}, {"k": "functionmachine", "input": 2, "rules": ["× 2"], "output": "?"}],
+        [{"k": "datatable", "corner": "Term", "cols": ["1", "2", "3", "4", "5"], "rows": ["A: add 1", "B: add 5"], "data": [["0", "?", "?", "?", "?"], ["?", "?", "?", "?", "?"]], "answers": ["1", "2", "3", "4", "0", "5", "10", "15", "20"]}, {"k": "ruletable", "rule": "× 5", "inputs": [1, 2, 3, 4], "outputs": ["?", "?", "?", "?"], "hideRule": True}, {"k": "functionmachine", "input": 1, "rules": ["× 5"], "output": "?"}],
+        [{"k": "datatable", "corner": "Term", "cols": ["1", "2", "3", "4", "5"], "rows": ["A: add 4", "B: add 2"], "data": [["0", "4", "8", "12", "16"], ["0", "2", "4", "6", "8"]], "answers": []}, {"k": "ruletable", "rule": "× 2", "inputs": [2, 4, 6, 8], "outputs": ["?", "?", "?", "?"], "hideRule": True}, {"k": "functionmachine", "input": 2, "rules": ["× 2"], "output": "?"}],
+        [{"k": "datatable", "corner": "Term", "cols": ["1", "2", "3", "4", "5"], "rows": ["Sam: add QR 2", "Kim: add QR 6"], "data": [["0", "?", "?", "?", "?"], ["?", "?", "?", "?", "?"]], "answers": ["2", "4", "6", "8", "0", "6", "12", "18", "24"]}, {"k": "coins", "bills": [1, 1, 1, 1, 1, 1, 1, 1], "price": "QR 8", "grade": "Grade 5"}],
+    ],
+    "youdo": [
+        [{"k": "datatable", "corner": "Term", "cols": ["1", "2", "3", "4", "5"], "rows": ["Add 5"], "data": [["0", "5", "10", "?", "?"]], "answers": ["15", "20"]}, {"k": "numberline", "from": 0, "to": 20, "step": 5, "jumps": [[0, 5, "+ 5"], [5, 10, "+ 5"], [10, 15, "+ 5"], [15, 20, "+ 5"]]}],
+        [{"k": "datatable", "corner": "Term", "cols": ["1", "2", "3", "4", "5"], "rows": ["A: add 4", "B: add 12"], "data": [["0", "?", "?", "?", "?"], ["?", "?", "?", "?", "?"]], "answers": ["4", "8", "12", "16", "0", "12", "24", "36", "48"]}, {"k": "ruletable", "rule": "× 3", "inputs": [4, 8, 12, 16], "outputs": ["?", "?", "?", "?"], "hideRule": True}, {"k": "functionmachine", "input": 4, "rules": ["× 3"], "output": "?"}],
+        [{"k": "datatable", "corner": "Term", "cols": ["1", "2", "3", "4", "5"], "rows": ["A: add 5", "B: add 10"], "data": [["0", "5", "10", "15", "20"], ["0", "10", "20", "30", "40"]], "answers": []}, {"k": "ruletable", "rule": "× 2", "inputs": [5, 10, 15, 20], "outputs": ["?", "?", "?", "?"], "hideRule": True}, {"k": "functionmachine", "input": 5, "rules": ["× 2"], "output": "?"}],
+        [{"k": "datatable", "corner": "Term", "cols": ["1", "2", "3", "4", "5"], "rows": ["A", "B"], "data": [["0", "6", "12", "18", "24"], ["0", "12", "24", "36", "48"]], "answers": []}, {"k": "numberline", "from": 0, "to": 24, "step": 6, "jumps": [[0, 6, "+ 6"], [6, 12, "+ 6"], [12, 18, "+ 6"], [18, 24, "+ 6"]]}],
+        [{"k": "datatable", "corner": "Term", "cols": ["1", "2", "3", "4", "5"], "rows": ["A: add 3", "B: add 9"], "data": [["0", "3", "6", "9", "12"], ["0", "9", "18", "27", "36"]], "answers": []}, {"k": "ruletable", "rule": "× 3", "inputs": [3, 6, 9, 12], "outputs": ["?", "?", "?", "?"], "hideRule": True}, {"k": "functionmachine", "input": 3, "rules": ["× 3"], "output": "?"}],
+        [{"k": "datatable", "corner": "Term", "cols": ["1", "2", "3", "4", "5"], "rows": ["Cars", "Wheels"], "data": [["0", "1", "2", "?", "?"], ["0", "4", "?", "?", "?"]], "answers": ["3", "4", "8", "12", "16"]}, {"k": "equalgroups", "groups": 4, "each": 4, "total": 16, "item": "wheels"}, {"k": "array", "rows": 4, "cols": 4, "showTotal": True}],
+        [{"k": "barbuilder", "story": "Pattern A: start at 0, add 7. Pattern B: start at 0, add 14. A term in pattern A is 35. Find the corresponding term in pattern B.", "target": {"mode": "equal", "groups": 2, "each": 35, "total": "?", "answer": 70, "k": "barmodel"}}, {"k": "barmodel", "mode": "equal", "groups": 2, "each": 35, "total": "?", "answer": 70}, {"k": "ruletable", "rule": "× 2", "inputs": [7, 14, 35], "outputs": ["?", "?", "?"], "hideRule": True}],
+        [{"k": "datatable", "corner": "Term", "cols": ["1", "2", "3", "4", "5"], "rows": ["A: add 2", "B: add ?"], "data": [["0", "2", "4", "6", "8"], ["?", "?", "?", "?", "?"]], "answers": ["0", "8", "16", "24", "32"]}, {"k": "ruletable", "rule": "× 4", "inputs": [2, 4, 6, 8], "outputs": ["?", "?", "?", "?"], "hideRule": True}, {"k": "functionmachine", "input": 2, "rules": ["× 4"], "output": "?"}],
+    ],
+    "exit": [
+        [{"k": "datatable", "corner": "Term", "cols": ["1", "2", "3", "4"], "rows": ["A: add 4", "B: add 8"], "data": [["0", "?", "?", "?"], ["?", "?", "?", "?"]], "answers": ["4", "8", "12", "0", "8", "16", "24"]}, {"k": "numberline", "from": 0, "to": 24, "step": 4, "jumps": [[0, 4, "+ 4"], [4, 8, "+ 4"], [8, 12, "+ 4"], [12, 16, "+ 4"], [16, 20, "+ 4"], [20, 24, "+ 4"]]}],
+        [{"k": "ruletable", "rule": "× 2", "inputs": [4, 8, 12], "outputs": ["?", "?", "?"], "hideRule": True}, {"k": "functionmachine", "input": 4, "rules": ["× 2"], "output": "?"}],
+    ],
+})
+_sst(L, {
+    "warm": [
+        ({"k": "counters", "n": 54, "rows": 9}, {"k": "array", "rows": 6, "cols": 9}),
+        ({"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": 5349}, {"k": "numberline", "from": 5300, "to": 5400, "step": 10, "labels": [5300, 5350, 5400], "marks": [5349]}),
+        ({"k": "sharemat", "total": 35, "groups": 5, "mode": "share"}, {"k": "barmodel", "mode": "share", "total": 35, "groups": 5, "each": "?", "answer": 7}),
+        ({"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": 4750}, {"k": "column", "op": "+", "a": "4,750", "b": "3,080"}),
+    ],
+    "prereq": [
+        ({"k": "numberline", "from": 0, "to": 16, "step": 4, "jumps": [[0, 4, "+ 4"], [4, 8, "+ 4"], [8, 12, "+ 4"], [12, 16, "+ 4"]]}, {"k": "hundred", "multiples": 4, "window": [1, 20]}),
+        ({"k": "numberline", "from": 0, "to": 20, "step": 5, "jumps": [[0, 5, "+ 5"], [5, 10, "+ 5"], [10, 15, "+ 5"], [15, 20, "+ 5"]]}, {"k": "hundred", "multiples": 5, "window": [1, 20]}),
+        ({"k": "sharemat", "total": 12, "groups": 3, "mode": "share"}, {"k": "equalgroups", "groups": 3, "each": 4, "total": 12}),
+    ],
+    "ido": [
+        ({"k": "numberline", "from": 0, "to": 12, "step": 3, "jumps": [[0, 3, "+ 3"], [3, 6, "+ 3"], [6, 9, "+ 3"], [9, 12, "+ 3"]]}, {"k": "datatable", "corner": "Term", "cols": ["1", "2", "3", "4", "5"], "rows": ["Add 3"], "data": [["0", "3", "6", "?", "?"]], "answers": ["9", "12"]}),
+        ({"k": "datatable", "corner": "Term", "cols": ["1", "2", "3", "4", "5"], "rows": ["A: add 3", "B: add 6"], "data": [["0", "?", "?", "?", "?"], ["?", "?", "?", "?", "?"]], "answers": ["3", "6", "9", "12", "0", "6", "12", "18", "24"]}, {"k": "numberline", "from": 0, "to": 24, "step": 3, "jumps": [[0, 3, "+ 3"], [3, 6, "+ 3"], [6, 9, "+ 3"], [9, 12, "+ 3"], [12, 15, "+ 3"], [15, 18, "+ 3"], [18, 21, "+ 3"], [21, 24, "+ 3"]]}),
+        ({"k": "datatable", "corner": "Term", "cols": ["1", "2", "3", "4", "5"], "rows": ["A: add 3", "B: add 6"], "data": [["0", "3", "6", "9", "12"], ["0", "6", "12", "18", "24"]], "answers": []}, {"k": "ruletable", "rule": "× 2", "inputs": [3, 6, 9, 12], "outputs": ["?", "?", "?", "?"], "hideRule": True}),
+    ],
+    "wedo": [
+        ({"k": "datatable", "corner": "Term", "cols": ["1", "2", "3", "4", "5"], "rows": ["A: add 2", "B: add 4"], "data": [["0", "?", "?", "?", "?"], ["?", "?", "?", "?", "?"]], "answers": ["2", "4", "6", "8", "0", "4", "8", "12", "16"]}, {"k": "ruletable", "rule": "× 2", "inputs": [2, 4, 6, 8], "outputs": ["?", "?", "?", "?"], "hideRule": True}),
+        ({"k": "datatable", "corner": "Term", "cols": ["1", "2", "3", "4", "5"], "rows": ["A: add 1", "B: add 5"], "data": [["0", "?", "?", "?", "?"], ["?", "?", "?", "?", "?"]], "answers": ["1", "2", "3", "4", "0", "5", "10", "15", "20"]}, {"k": "ruletable", "rule": "× 5", "inputs": [1, 2, 3, 4], "outputs": ["?", "?", "?", "?"], "hideRule": True}),
+        ({"k": "datatable", "corner": "Term", "cols": ["1", "2", "3", "4", "5"], "rows": ["A: add 4", "B: add 2"], "data": [["0", "4", "8", "12", "16"], ["0", "2", "4", "6", "8"]], "answers": []}, {"k": "ruletable", "rule": "× 2", "inputs": [2, 4, 6, 8], "outputs": ["?", "?", "?", "?"], "hideRule": True}),
+        ({"k": "coins", "bills": [1, 1, 1, 1, 1, 1, 1, 1], "price": "QR 8", "grade": "Grade 5"}, {"k": "datatable", "corner": "Term", "cols": ["1", "2", "3", "4", "5"], "rows": ["Sam: add QR 2", "Kim: add QR 6"], "data": [["0", "?", "?", "?", "?"], ["?", "?", "?", "?", "?"]], "answers": ["2", "4", "6", "8", "0", "6", "12", "18", "24"]}),
+    ],
+    "youdo": [
+        ({"k": "numberline", "from": 0, "to": 20, "step": 5, "jumps": [[0, 5, "+ 5"], [5, 10, "+ 5"], [10, 15, "+ 5"], [15, 20, "+ 5"]]}, {"k": "datatable", "corner": "Term", "cols": ["1", "2", "3", "4", "5"], "rows": ["Add 5"], "data": [["0", "5", "10", "?", "?"]], "answers": ["15", "20"]}),
+        ({"k": "datatable", "corner": "Term", "cols": ["1", "2", "3", "4", "5"], "rows": ["A: add 4", "B: add 12"], "data": [["0", "?", "?", "?", "?"], ["?", "?", "?", "?", "?"]], "answers": ["4", "8", "12", "16", "0", "12", "24", "36", "48"]}, {"k": "ruletable", "rule": "× 3", "inputs": [4, 8, 12, 16], "outputs": ["?", "?", "?", "?"], "hideRule": True}),
+        ({"k": "datatable", "corner": "Term", "cols": ["1", "2", "3", "4", "5"], "rows": ["A: add 5", "B: add 10"], "data": [["0", "5", "10", "15", "20"], ["0", "10", "20", "30", "40"]], "answers": []}, {"k": "ruletable", "rule": "× 2", "inputs": [5, 10, 15, 20], "outputs": ["?", "?", "?", "?"], "hideRule": True}),
+        ({"k": "datatable", "corner": "Term", "cols": ["1", "2", "3", "4", "5"], "rows": ["A", "B"], "data": [["0", "6", "12", "18", "24"], ["0", "12", "24", "36", "48"]], "answers": []}, {"k": "numberline", "from": 0, "to": 24, "step": 6, "jumps": [[0, 6, "+ 6"], [6, 12, "+ 6"], [12, 18, "+ 6"], [18, 24, "+ 6"]]}),
+        ({"k": "datatable", "corner": "Term", "cols": ["1", "2", "3", "4", "5"], "rows": ["A: add 3", "B: add 9"], "data": [["0", "3", "6", "9", "12"], ["0", "9", "18", "27", "36"]], "answers": []}, {"k": "ruletable", "rule": "× 3", "inputs": [3, 6, 9, 12], "outputs": ["?", "?", "?", "?"], "hideRule": True}),
+        ({"k": "equalgroups", "groups": 4, "each": 4, "total": 16, "item": "wheels"}, {"k": "datatable", "corner": "Term", "cols": ["1", "2", "3", "4", "5"], "rows": ["Cars", "Wheels"], "data": [["0", "1", "2", "?", "?"], ["0", "4", "?", "?", "?"]], "answers": ["3", "4", "8", "12", "16"]}),
+        ({"k": "equalgroups", "groups": 2, "each": 35, "total": "?"}, {"k": "barmodel", "mode": "equal", "groups": 2, "each": 35, "total": "?", "answer": 70}),
+        ({"k": "datatable", "corner": "Term", "cols": ["1", "2", "3", "4", "5"], "rows": ["A: add 2", "B: add ?"], "data": [["0", "2", "4", "6", "8"], ["?", "?", "?", "?", "?"]], "answers": ["0", "8", "16", "24", "32"]}, {"k": "ruletable", "rule": "× 4", "inputs": [2, 4, 6, 8], "outputs": ["?", "?", "?", "?"], "hideRule": True}),
+    ],
+    "exit": [
+        ({"k": "datatable", "corner": "Term", "cols": ["1", "2", "3", "4"], "rows": ["A: add 4", "B: add 8"], "data": [["0", "?", "?", "?"], ["?", "?", "?", "?"]], "answers": ["4", "8", "12", "0", "8", "16", "24"]}, {"k": "numberline", "from": 0, "to": 24, "step": 4, "jumps": [[0, 4, "+ 4"], [4, 8, "+ 4"], [8, 12, "+ 4"], [12, 16, "+ 4"], [16, 20, "+ 4"], [20, 24, "+ 4"]]}),
+        ({"k": "ruletable", "rule": "× 2", "inputs": [4, 8, 12], "outputs": ["?", "?", "?"], "hideRule": True}, {"k": "functionmachine", "input": 4, "rules": ["× 2"], "output": "?"}),
+    ],
+})

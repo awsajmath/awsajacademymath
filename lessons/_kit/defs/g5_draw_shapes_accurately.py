@@ -277,3 +277,83 @@ L["warm4_guides"] = [
 
 # the renderer shows a warm-up box note from L["warm4"][i]["guide"]
 for w, g in zip(L["warm4"], L["warm4_guides"]): w["guide"] = g
+
+# ---------- best tools (G5 wave, 27 Nov; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------
+# protractor ruler grid angle barmodel (lesson order); word problems: barbuilder (planned) then barmodel. Support: (concrete_tool, visual_tool).
+from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
+_sb(L, {
+    "warm": [
+        [{"k": "multchart", "col": 6, "hit": [9, 6]}, {"k": "array", "rows": 9, "cols": 6, "showTotal": True}, {"k": "areamodel", "a": 6, "b": 9, "split": [[6], [5, 4]]}],
+        [{"k": "grid", "cols": 10, "rows": 7}, {"k": "array", "rows": 7, "cols": 10, "showTotal": True}, {"k": "perimeter", "sides": [10, 7, 10, 7], "show": "both", "units": True}],
+        [{"k": "numberline", "from": 6400, "to": 6500, "step": 10, "labels": "all", "marks": [6450, 6482]}, {"k": "zoomline", "n": "6,482", "round": "100"}, {"k": "pvchart", "digits": "6,482", "cols": ["Th", "H", "T", "O"]}],
+        [{"k": "barmodel", "mode": "share", "total": 30, "groups": 5, "each": 6}, {"k": "counters", "n": 30, "rows": 6}, {"k": "barbuilder", "target": {"mode": "share", "total": 30, "groups": 5, "each": 6, "k": "barmodel"}}],
+    ],
+    "prereq": [
+        [{"k": "ruler", "unit": "cm", "length": 15, "start": 0, "end": 7}, {"k": "convert", "pair": "m-cm", "rows": [1, 2, 3, 4]}],
+        [{"k": "protractor", "deg": 50, "protractor": True}, {"k": "angle", "deg": 50, "protractor": True}],
+        [{"k": "barmodel", "mode": "partwhole", "whole": 180, "parts": [30, 80, "?"]}, {"k": "barbuilder", "story": "180 − 30 − 80 =", "target": {"mode": "partwhole", "whole": 180, "parts": [30, 80, "?"], "k": "barmodel"}}, {"k": "column", "op": "-", "a": "180", "b": "30", "mode": "steps"}],
+    ],
+    "ido": [
+        [{"k": "grid", "cols": 12, "rows": 8}, {"k": "array", "rows": 8, "cols": 12, "showTotal": True}, {"k": "perimeter", "sides": [12, 8, 12, 8], "show": "both", "units": True}],
+        [{"k": "protractor", "deg": 30, "protractor": True}, {"k": "ruler", "unit": "cm", "length": 15, "start": 0, "end": 8}, {"k": "angle", "deg": 30, "protractor": True}],
+        [{"k": "protractor", "deg": 70, "protractor": True}, {"k": "angle", "deg": 70, "protractor": True}, {"k": "barmodel", "mode": "partwhole", "whole": 180, "parts": [30, 80, "?"], "answer": 70}],
+    ],
+    "wedo": [
+        [{"k": "grid", "cols": 12, "rows": 8}, {"k": "array", "rows": 8, "cols": 12, "showTotal": True}, {"k": "perimeter", "sides": [12, 8, 12, 8], "show": "both", "units": True}],
+        [{"k": "protractor", "deg": 50, "protractor": True}, {"k": "ruler", "unit": "cm", "length": 15, "start": 0, "end": 6}, {"k": "angle", "deg": 50, "protractor": True}],
+        [{"k": "protractor", "deg": 50, "protractor": True}, {"k": "ruler", "unit": "cm", "length": 15, "start": 0, "end": 6}, {"k": "angle", "deg": 50, "protractor": True}],
+        [{"k": "protractor", "deg": 100, "protractor": True}, {"k": "angle", "deg": 100, "protractor": True}, {"k": "barmodel", "mode": "partwhole", "whole": 180, "parts": [100, 90]}],
+    ],
+    "youdo": [
+        [{"k": "grid", "cols": 12, "rows": 8}, {"k": "array", "rows": 8, "cols": 12, "showTotal": True}, {"k": "perimeter", "sides": [12, 8, 12, 8], "show": "both", "units": True}],
+        [{"k": "grid", "cols": 12, "rows": 8}, {"k": "array", "rows": 8, "cols": 12, "showTotal": True}, {"k": "perimeter", "sides": [12, 8, 12, 8], "show": "both", "units": True}],
+        [{"k": "protractor", "deg": 70, "protractor": True}, {"k": "ruler", "unit": "cm", "length": 15, "start": 0, "end": 7}, {"k": "angle", "deg": 70, "protractor": True}],
+        [{"k": "protractor", "deg": 40, "protractor": True}, {"k": "ruler", "unit": "cm", "length": 15, "start": 0, "end": 7}, {"k": "angle", "deg": 40, "protractor": True}],
+        [{"k": "barmodel", "mode": "partwhole", "whole": 180, "parts": [60, 60, "?"]}, {"k": "barbuilder", "story": "Which triangle can you draw? Circle.", "target": {"mode": "partwhole", "whole": 180, "parts": [60, 60, "?"], "k": "barmodel"}}],
+        [{"k": "grid", "cols": 12, "rows": 8}, {"k": "array", "rows": 3, "cols": 4, "showTotal": True}, {"k": "perimeter", "sides": [12, 8, 12, 8], "show": "both", "units": True}],
+        [{"k": "protractor", "deg": 65, "protractor": True}, {"k": "ruler", "unit": "cm", "length": 15, "start": 0, "end": 6}, {"k": "angle", "deg": 65, "protractor": True}],
+        [{"k": "protractor", "deg": 70, "protractor": True}, {"k": "angle", "deg": 70, "protractor": True}, {"k": "barmodel", "mode": "partwhole", "whole": 180, "parts": [30, 80, "?"], "answer": 70}],
+    ],
+    "exit": [
+        [{"k": "protractor", "deg": 45, "protractor": True}, {"k": "ruler", "unit": "cm", "length": 15, "start": 0, "end": 5}, {"k": "angle", "deg": 45, "protractor": True}],
+        [{"k": "protractor", "deg": 45, "protractor": True}, {"k": "angle", "deg": 45, "protractor": True}],
+    ],
+})
+_sst(L, {
+    "warm": [
+        ({"k": "counters", "n": 54, "rows": 6}, {"k": "array", "rows": 9, "cols": 6, "showTotal": True}),
+        ({"k": "areatiles", "cols": 10, "rows": 7}, {"k": "grid", "cols": 10, "rows": 7}),
+        ({"k": "pvchart", "digits": "6,482", "cols": ["Th", "H", "T", "O"]}, {"k": "numberline", "from": 6400, "to": 6500, "step": 10, "labels": "all", "marks": [6450, 6482]}),
+        ({"k": "sharemat", "total": 30, "groups": 5, "mode": "share"}, {"k": "barmodel", "mode": "share", "total": 30, "groups": 5, "each": 6}),
+    ],
+    "prereq": [
+        ({"k": "ruler", "unit": "cm", "length": 15, "start": 0, "end": 7}, {"k": "convert", "pair": "m-cm", "rows": [1, 2, 3, 4]}),
+        ({"k": "protractor", "deg": 50, "protractor": True}, {"k": "angle", "deg": 50, "protractor": True}),
+        ({"k": "base10", "a": 180, "b": 30, "op": "-"}, {"k": "barmodel", "mode": "partwhole", "whole": 180, "parts": [30, 80, "?"], "answer": 70}),
+    ],
+    "ido": [
+        ({"k": "grid", "cols": 12, "rows": 8}, {"k": "array", "rows": 8, "cols": 12, "showTotal": True}),
+        ({"k": "ruler", "unit": "cm", "length": 15, "start": 0, "end": 8}, {"k": "protractor", "deg": 30, "protractor": True}),
+        ({"k": "protractor", "deg": 70, "protractor": True}, {"k": "barmodel", "mode": "partwhole", "whole": 180, "parts": [30, 80, "?"], "answer": 70}),
+    ],
+    "wedo": [
+        ({"k": "grid", "cols": 12, "rows": 8}, {"k": "array", "rows": 8, "cols": 12, "showTotal": True}),
+        ({"k": "ruler", "unit": "cm", "length": 15, "start": 0, "end": 6}, {"k": "protractor", "deg": 50, "protractor": True}),
+        ({"k": "ruler", "unit": "cm", "length": 15, "start": 0, "end": 6}, {"k": "protractor", "deg": 50, "protractor": True}),
+        ({"k": "protractor", "deg": 100, "protractor": True}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [100, 90], "answer": 190}),
+    ],
+    "youdo": [
+        ({"k": "grid", "cols": 12, "rows": 8}, {"k": "array", "rows": 8, "cols": 12, "showTotal": True}),
+        ({"k": "grid", "cols": 12, "rows": 8}, {"k": "array", "rows": 8, "cols": 12, "showTotal": True}),
+        ({"k": "ruler", "unit": "cm", "length": 15, "start": 0, "end": 7}, {"k": "protractor", "deg": 70, "protractor": True}),
+        ({"k": "ruler", "unit": "cm", "length": 15, "start": 0, "end": 7}, {"k": "protractor", "deg": 40, "protractor": True}),
+        ({"k": "barmodel", "mode": "partwhole", "whole": 180, "parts": [60, 60, "?"], "answer": 60}, {"k": "barmodel", "mode": "partwhole", "whole": 180, "parts": [60, 60, "?"]}),
+        ({"k": "areatiles", "cols": 4, "rows": 3}, {"k": "array", "rows": 3, "cols": 4, "showTotal": True}),
+        ({"k": "ruler", "unit": "cm", "length": 15, "start": 0, "end": 6}, {"k": "protractor", "deg": 65, "protractor": True}),
+        ({"k": "pvchart", "digits": "180", "cols": ["H", "T", "O"]}, {"k": "barmodel", "mode": "partwhole", "whole": 180, "parts": [30, 80, "?"], "answer": 70}),
+    ],
+    "exit": [
+        ({"k": "ruler", "unit": "cm", "length": 15, "start": 0, "end": 5}, {"k": "protractor", "deg": 45, "protractor": True}),
+        ({"k": "protractor", "deg": 45, "protractor": True}, {"k": "angle", "deg": 45, "protractor": True}),
+    ],
+})

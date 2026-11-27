@@ -277,3 +277,81 @@ L["warm4_guides"] = [
 
 # the renderer reads each warm-up box guide from L["warm4"][i]["guide"]
 for w, g in zip(L["warm4"], L["warm4_guides"]): w["guide"] = g
+
+# ---------- best tools (G5 wave, 27 Nov; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------
+# linegraph coordgrid numberline datatable (lesson order); word problems: barbuilder (planned) then barmodel. Support: (concrete_tool, visual_tool).
+from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
+_sb(L, {
+    "warm": [
+        [{"k": "multchart", "col": 7, "hit": [11, 7]}, {"k": "array", "rows": 11, "cols": 7}, {"k": "areamodel", "a": 11, "b": 7, "split": "place"}],
+        [{"k": "barmodel", "mode": "partwhole", "whole": 180, "parts": [40, "?"], "answer": 140}, {"k": "angle", "deg": 140}, {"k": "barbuilder", "story": "2 angles make a straight line. One is 40°. Find the other. °", "target": {"mode": "partwhole", "whole": 180, "parts": [40, "?"], "answer": 140, "k": "barmodel"}}],
+        [{"k": "barchart", "cats": ["A", "B", "C"], "vals": [10, 20, 30]}, {"k": "datatable", "cols": ["A", "B", "C"], "rows": ["Number"], "data": [[10, 20, 30]]}],
+        [{"k": "column", "op": "+", "a": "2,476", "b": "3,859"}, {"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": 2476}, {"k": "base10", "a": 2476, "b": 3859, "op": "+"}],
+    ],
+    "prereq": [
+        [{"k": "coordgrid", "xmax": 6, "ymax": 6, "points": [[2, 5, "P"]]}, {"k": "gridmap", "cols": 6, "rows": 6, "start": [0, 0], "goal": [2, 5], "mode": "arrows", "coords": True}],
+        [{"k": "numberline", "from": 0, "to": 20, "step": 4}, {"k": "barmodel", "mode": "share", "total": 20, "groups": 5, "each": "?", "answer": 4}, {"k": "pvchart", "digits": "20", "cols": ["T", "O"]}],
+        [{"k": "numberline", "from": 15, "to": 35}, {"k": "pvchart", "digits": "32", "cols": ["T", "O"]}],
+    ],
+    "ido": [
+        [{"k": "coordgrid", "xmax": 6, "ymax": 20, "points": [[2, 8, ""]]}, {"k": "numberline", "from": 0, "to": 16, "step": 4, "marks": [8]}],
+        [{"k": "linegraph", "xs": [2, 3], "ys": [8, 8]}, {"k": "coordgrid", "xmax": 6, "ymax": 20, "points": [[2, 8, ""], [3, 8, ""]]}, {"k": "datatable", "cols": ["1", "2"], "rows": ["x", "y"], "data": [[2, 3], [8, 8]]}],
+    ],
+    "wedo": [
+        [{"k": "coordgrid", "xmax": 6, "ymax": 16, "points": [[3, 9, ""]]}, {"k": "numberline", "from": 0, "to": 10, "step": 1, "marks": [9]}],
+        [{"k": "coordgrid", "xmax": 6, "ymax": 50, "points": [[1, 40, ""]]}, {"k": "numberline", "from": 0, "to": 45, "step": 5, "marks": [40]}],
+        [{"k": "coordgrid", "xmax": 6, "ymax": 50, "points": [[3, 30, ""]]}, {"k": "numberline", "from": 0, "to": 35, "step": 5, "marks": [30]}],
+        [{"k": "linegraph", "xs": [1, 2, 3, 4, 5], "ys": [8, 6, 7, 9, 5]}, {"k": "coordgrid", "xmax": 6, "ymax": 10, "points": [[1, 8, ""], [2, 6, ""], [3, 7, ""], [4, 9, ""], [5, 5, ""]], "plot": True}, {"k": "datatable", "cols": ["Day", "Distance (km)"], "data": [[1, 8], [2, 6], [3, 7], [4, 9], [5, 5]]}],
+    ],
+    "youdo": [
+        [{"k": "coordgrid", "xmax": 6, "ymax": 20, "points": [[1, 4, ""]]}, {"k": "numberline", "from": 0, "to": 16, "step": 4, "marks": [4]}],
+        [{"k": "coordgrid", "xmax": 6, "ymax": 16, "points": [[5, 14, ""]]}, {"k": "numberline", "from": 0, "to": 15, "step": 1, "marks": [14]}],
+        [{"k": "coordgrid", "xmax": 6, "ymax": 40, "points": [[4, 27, ""]]}, {"k": "numberline", "from": 0, "to": 32, "step": 5, "marks": [27]}],
+        [{"k": "linegraph", "xs": [1, 4], "ys": [4, 9]}, {"k": "coordgrid", "xmax": 6, "ymax": 16, "points": [[1, 4, ""], [4, 9, ""]]}, {"k": "numberline", "from": 0, "to": 10, "jumps": [[4, 9, "+ 5"]]}],
+        [{"k": "linegraph", "xs": [2, 3], "ys": [30, 30]}, {"k": "coordgrid", "xmax": 6, "ymax": 50, "points": [[2, 30, ""], [3, 30, ""]]}, {"k": "datatable", "cols": ["1", "2"], "rows": ["x", "y"], "data": [[2, 3], [30, 30]]}],
+        [{"k": "coordgrid", "xmax": 6, "ymax": 40, "points": [[4, 11, ""]]}, {"k": "numberline", "from": 0, "to": 40, "step": 5, "labels": "all", "marks": [11]}],
+        [{"k": "linegraph", "xs": [1, 2, 3, 4, 5], "ys": [20, 24, 30, 32, 28]}, {"k": "coordgrid", "xmax": 5, "ymax": 35, "points": [[1, 20, ""], [2, 24, ""], [3, 30, ""], [4, 32, ""], [5, 28, ""]], "plot": True}, {"k": "datatable", "cols": ["Time", "Temp (°C)"], "data": [["8:00", 20], ["10:00", 24], ["12:00", 30], ["14:00", 32], ["16:00", 28]]}],
+        [{"k": "coordgrid", "xmax": 6, "ymax": 20, "points": [[4, 12, ""]]}, {"k": "numberline", "from": 0, "to": 20, "step": 4, "marks": [12]}],
+    ],
+    "exit": [
+        [{"k": "coordgrid", "xmax": 6, "ymax": 20, "points": [[5, 16, ""]]}, {"k": "numberline", "from": 0, "to": 20, "step": 4, "marks": [16]}],
+        [{"k": "linegraph", "xs": [3, 3], "ys": [8, 22]}, {"k": "coordgrid", "xmax": 6, "ymax": 40, "points": [[3, 22, ""], [3, 8, ""]]}, {"k": "numberline", "from": 5, "to": 25, "jumps": [[8, 10, "+ 2"], [10, 22, "+ 12"]]}],
+    ],
+})
+_sst(L, {
+    "warm": [
+        ({"k": "counters", "n": 77, "rows": 7}, {"k": "array", "rows": 11, "cols": 7}),
+        ({"k": "pvchart", "digits": "180", "cols": ["H", "T", "O"]}, {"k": "barmodel", "mode": "partwhole", "whole": 180, "parts": [40, "?"], "answer": 140}),
+        ({"k": "barchart", "cats": ["A", "B", "C"], "vals": [10, 20, 30], "showValues": True}, {"k": "datatable", "cols": ["A", "B", "C"], "rows": ["Number"], "data": [[10, 20, 30]]}),
+        ({"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": 2476}, {"k": "column", "op": "+", "a": "2,476", "b": "3,859"}),
+    ],
+    "prereq": [
+        ({"k": "coordgrid", "xmax": 6, "ymax": 6, "points": [[2, 5, "P"]]}, {"k": "gridmap", "cols": 6, "rows": 6, "start": [0, 0], "goal": [2, 5], "mode": "arrows", "coords": True}),
+        ({"k": "sharemat", "total": 20, "groups": 5, "mode": "share"}, {"k": "barmodel", "mode": "share", "total": 20, "groups": 5, "each": "?", "answer": 4}),
+        ({"k": "base10", "a": 32, "b": 18, "op": "-"}, {"k": "numberline", "from": 15, "to": 35, "jumps": [[18, 20, "+ 2"], [20, 32, "+ 12"]]}),
+    ],
+    "ido": [
+        ({"k": "coordgrid", "xmax": 6, "ymax": 20, "points": [[2, 8, ""]]}, {"k": "numberline", "from": 0, "to": 16, "step": 4, "marks": [8]}),
+        ({"k": "coordgrid", "xmax": 6, "ymax": 20, "points": [[2, 8, ""], [3, 8, ""]]}, {"k": "datatable", "cols": ["1", "2"], "rows": ["x", "y"], "data": [[2, 3], [8, 8]]}),
+    ],
+    "wedo": [
+        ({"k": "coordgrid", "xmax": 6, "ymax": 16, "points": [[3, 9, ""]]}, {"k": "numberline", "from": 0, "to": 10, "step": 1, "marks": [9]}),
+        ({"k": "coordgrid", "xmax": 6, "ymax": 50, "points": [[1, 40, ""]]}, {"k": "numberline", "from": 0, "to": 45, "step": 5, "marks": [40]}),
+        ({"k": "coordgrid", "xmax": 6, "ymax": 50, "points": [[3, 30, ""]]}, {"k": "numberline", "from": 0, "to": 35, "step": 5, "marks": [30]}),
+        ({"k": "coordgrid", "xmax": 6, "ymax": 10, "points": [[1, 8, ""], [2, 6, ""], [3, 7, ""], [4, 9, ""], [5, 5, ""]], "plot": True}, {"k": "datatable", "cols": ["Day", "Distance (km)"], "data": [[1, 8], [2, 6], [3, 7], [4, 9], [5, 5]]}),
+    ],
+    "youdo": [
+        ({"k": "coordgrid", "xmax": 6, "ymax": 20, "points": [[1, 4, ""]]}, {"k": "numberline", "from": 0, "to": 16, "step": 4, "marks": [4]}),
+        ({"k": "coordgrid", "xmax": 6, "ymax": 16, "points": [[5, 14, ""]]}, {"k": "numberline", "from": 0, "to": 15, "step": 1, "marks": [14]}),
+        ({"k": "coordgrid", "xmax": 6, "ymax": 40, "points": [[4, 27, ""]]}, {"k": "numberline", "from": 0, "to": 32, "step": 5, "marks": [27]}),
+        ({"k": "convert", "pair": "m-cm", "rows": [1, 2, 3, 4]}, {"k": "numberline", "from": 0, "to": 10, "jumps": [[4, 9, "+ 5"]]}),
+        ({"k": "coordgrid", "xmax": 6, "ymax": 50, "points": [[2, 30, ""], [3, 30, ""]]}, {"k": "datatable", "cols": ["1", "2"], "rows": ["x", "y"], "data": [[2, 3], [30, 30]]}),
+        ({"k": "coordgrid", "xmax": 6, "ymax": 40, "points": [[4, 11, ""]]}, {"k": "numberline", "from": 0, "to": 40, "step": 5, "labels": "all", "marks": [11]}),
+        ({"k": "coordgrid", "xmax": 5, "ymax": 35, "points": [[1, 20, ""], [2, 24, ""], [3, 30, ""], [4, 32, ""], [5, 28, ""]], "plot": True}, {"k": "datatable", "cols": ["Time", "Temp (°C)"], "data": [["8:00", 20], ["10:00", 24], ["12:00", 30], ["14:00", 32], ["16:00", 28]]}),
+        ({"k": "coordgrid", "xmax": 6, "ymax": 20, "points": [[4, 12, ""]]}, {"k": "numberline", "from": 0, "to": 20, "step": 4, "marks": [12]}),
+    ],
+    "exit": [
+        ({"k": "coordgrid", "xmax": 6, "ymax": 20, "points": [[5, 16, ""]]}, {"k": "numberline", "from": 0, "to": 20, "step": 4, "marks": [16]}),
+        ({"k": "coordgrid", "xmax": 6, "ymax": 40, "points": [[3, 22, ""], [3, 8, ""]]}, {"k": "numberline", "from": 5, "to": 25, "jumps": [[8, 10, "+ 2"], [10, 22, "+ 12"]]}),
+    ],
+})

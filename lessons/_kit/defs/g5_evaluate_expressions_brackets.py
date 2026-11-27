@@ -342,3 +342,81 @@ L["warm4_guides"] = [
 ]
 for _w, _g in zip(L["warm4"], L["warm4_guides"]):
     _w["guide"] = _g
+
+# ---------- best tools (G5 wave, 27 Nov; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------
+# expression equalgroups barmodel numberline array (lesson order); word problems: barbuilder (planned) then barmodel. Support: (concrete_tool, visual_tool).
+from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
+_sb(L, {
+    "warm": [
+        [{"k": "array", "rows": 6, "cols": 12, "split": 10}, {"k": "multchart", "col": 6}, {"k": "areamodel", "a": 12, "b": 6, "split": "place"}],
+        [{"k": "hundred", "multiples": 4, "window": [1, 30]}, {"k": "multchart", "col": 4}],
+        [{"k": "column", "op": "-", "a": "4,312", "b": "1,856"}, {"k": "pvchart", "digits": "4,312", "cols": ["Th", "H", "T", "O"]}, {"k": "base10", "a": 4312, "b": 1856, "op": "-"}],
+        [{"k": "numberline", "from": 240000, "to": 250000, "step": 1000, "labels": "ends", "marks": [245000, 248615]}, {"k": "pvchart", "digits": "248,615"}, {"k": "zoomline", "n": "248,615", "round": "10000"}],
+    ],
+    "prereq": [
+        [{"k": "expression", "expr": "3 + 4 × 2", "steps": True, "model": True}, {"k": "equalgroups", "groups": 2, "each": 4, "total": 8}, {"k": "numberline", "open": True, "from": 3, "to": 7, "jumps": [[3, 7, "+4"]]}],
+        [{"k": "expression", "expr": "(3 + 4) × 2", "steps": True, "model": True}, {"k": "equalgroups", "groups": 2, "each": 7, "total": 14}, {"k": "numberline", "open": True, "from": 3, "to": 7, "jumps": [[3, 7, "+4"]]}],
+        [{"k": "expression", "expr": "12 − 6 ÷ 2", "steps": True, "model": True}, {"k": "equalgroups", "groups": 2, "each": 3, "total": 6}, {"k": "numberline", "from": 0, "to": 12, "step": 1, "marks": [9, 12]}],
+    ],
+    "ido": [
+        [{"k": "equalgroups", "groups": 2, "each": 9, "total": 18}, {"k": "array", "rows": 2, "cols": 9, "showTotal": True}, {"k": "sharemat", "total": 18, "groups": 2, "mode": "share"}],
+        [{"k": "equalgroups", "groups": 2, "each": 4, "total": 8}, {"k": "barmodel", "mode": "share", "total": 12, "groups": 4, "each": 3}, {"k": "array", "rows": 2, "cols": 4, "showTotal": True}],
+    ],
+    "wedo": [
+        [{"k": "equalgroups", "groups": 3, "each": 10, "total": 30}, {"k": "array", "rows": 3, "cols": 10, "showTotal": True}, {"k": "sharemat", "total": 30, "groups": 3, "mode": "share"}],
+        [{"k": "barbuilder", "story": "Work from the inside out. Write the value of each layer.", "target": {"mode": "share", "total": 40, "groups": 10, "each": 4, "k": "barmodel"}}, {"k": "barmodel", "mode": "share", "total": 40, "groups": 10, "each": 4}, {"k": "equalgroups", "groups": 2, "each": 5, "total": 10}],
+        [{"k": "expression", "expr": "(12 − 4) × 2", "steps": True, "model": True}, {"k": "equalgroups", "groups": 2, "each": 8, "total": 16}, {"k": "numberline", "open": True, "from": 8, "to": 12, "jumps": [[12, 8, "−4"]]}],
+        [{"k": "expression", "expr": "2 + (8 − 6)", "steps": True, "model": True}, {"k": "equalgroups", "groups": 3, "each": 4, "total": 12}, {"k": "numberline", "open": True, "from": 2, "to": 8, "jumps": [[8, 2, "−6"]]}],
+    ],
+    "youdo": [
+        [{"k": "equalgroups", "groups": 2, "each": 8, "total": 16}, {"k": "array", "rows": 2, "cols": 8, "showTotal": True}, {"k": "sharemat", "total": 16, "groups": 2, "mode": "share"}],
+        [{"k": "equalgroups", "groups": 4, "each": 5, "total": 20}, {"k": "array", "rows": 4, "cols": 5, "showTotal": True}, {"k": "sharemat", "total": 20, "groups": 4, "mode": "share"}],
+        [{"k": "equalgroups", "groups": 2, "each": 3, "total": 6}, {"k": "numberline", "from": 0, "to": 12, "step": 1, "marks": [3, 12]}, {"k": "array", "rows": 2, "cols": 3, "showTotal": True}],
+        [{"k": "equalgroups", "groups": 5, "each": 6, "total": 30}, {"k": "barmodel", "mode": "share", "total": 30, "groups": 3, "each": 10}, {"k": "array", "rows": 5, "cols": 6, "showTotal": True}],
+        [{"k": "equalgroups", "groups": 4, "each": 5, "total": 20}, {"k": "barmodel", "mode": "share", "total": 30, "groups": 3, "each": 10}, {"k": "array", "rows": 4, "cols": 5, "showTotal": True}],
+        [{"k": "equalgroups", "groups": 2, "each": 2, "total": 4}, {"k": "barmodel", "mode": "share", "total": 12, "groups": 3, "each": 4}, {"k": "array", "rows": 2, "cols": 2, "showTotal": True}],
+        [{"k": "equalgroups", "groups": 2, "each": 8, "total": 16}, {"k": "array", "rows": 2, "cols": 8, "showTotal": True}, {"k": "sharemat", "total": 16, "groups": 2, "mode": "share"}],
+        [{"k": "equalgroups", "groups": 2, "each": 6, "total": 12}, {"k": "array", "rows": 2, "cols": 6, "showTotal": True}, {"k": "sharemat", "total": 12, "groups": 2, "mode": "share"}],
+    ],
+    "exit": [
+        [{"k": "expression", "expr": "(8 + 2) × 3", "steps": True, "model": True}, {"k": "equalgroups", "groups": 3, "each": 10, "total": 30}, {"k": "numberline", "open": True, "from": 8, "to": 10, "jumps": [[8, 10, "+2"]]}],
+        [{"k": "expression", "expr": "2 × (1 + 2)", "steps": True, "model": True}, {"k": "equalgroups", "groups": 2, "each": 3, "total": 6}, {"k": "barmodel", "mode": "share", "total": 24, "groups": 6, "each": 4}],
+    ],
+})
+_sst(L, {
+    "warm": [
+        ({"k": "counters", "n": 72, "rows": 12}, {"k": "array", "rows": 6, "cols": 12, "split": 10}),
+        ({"k": "numberline", "from": 0, "to": 24, "step": 2, "jumps": [[0, 4, "+4"], [4, 8, "+4"], [8, 12, "+4"], [12, 16, "+4"], [16, 20, "+4"], [20, 24, "+4"]], "marks": [12, 24]}, {"k": "hundred", "multiples": 4, "window": [1, 30]}),
+        ({"k": "pvchart", "digits": "4,312", "cols": ["Th", "H", "T", "O"]}, {"k": "numberline", "from": 1500, "to": 4500, "step": 500, "marks": [1856, 2000, 4000, 4312]}),
+        ({"k": "pvchart", "digits": "248,615"}, {"k": "numberline", "from": 240000, "to": 250000, "step": 1000, "labels": "ends", "marks": [245000, 248615]}),
+    ],
+    "prereq": [
+        ({"k": "sharemat", "total": 8, "groups": 2, "mode": "share"}, {"k": "equalgroups", "groups": 2, "each": 4, "total": 8}),
+        ({"k": "sharemat", "total": 14, "groups": 2, "mode": "share"}, {"k": "equalgroups", "groups": 2, "each": 7, "total": 14}),
+        ({"k": "sharemat", "total": 6, "groups": 2, "mode": "share"}, {"k": "numberline", "from": 0, "to": 12, "step": 1, "marks": [9, 12]}),
+    ],
+    "ido": [
+        ({"k": "equalgroups", "groups": 2, "each": 9, "total": 18}, {"k": "array", "rows": 2, "cols": 9, "showTotal": True}),
+        ({"k": "equalgroups", "groups": 2, "each": 4, "total": 8}, {"k": "barmodel", "mode": "share", "total": 12, "groups": 4, "each": 3}),
+    ],
+    "wedo": [
+        ({"k": "equalgroups", "groups": 3, "each": 10, "total": 30}, {"k": "array", "rows": 3, "cols": 10, "showTotal": True}),
+        ({"k": "equalgroups", "groups": 2, "each": 5, "total": 10}, {"k": "barmodel", "mode": "share", "total": 40, "groups": 10, "each": 4}),
+        ({"k": "sharemat", "total": 16, "groups": 2, "mode": "share"}, {"k": "equalgroups", "groups": 2, "each": 8, "total": 16}),
+        ({"k": "equalgroups", "groups": 3, "each": 4, "total": 12}, {"k": "numberline", "open": True, "from": 2, "to": 8, "jumps": [[8, 2, "−6"]]}),
+    ],
+    "youdo": [
+        ({"k": "equalgroups", "groups": 2, "each": 8, "total": 16}, {"k": "array", "rows": 2, "cols": 8, "showTotal": True}),
+        ({"k": "equalgroups", "groups": 4, "each": 5, "total": 20}, {"k": "array", "rows": 4, "cols": 5, "showTotal": True}),
+        ({"k": "equalgroups", "groups": 2, "each": 3, "total": 6}, {"k": "numberline", "from": 0, "to": 12, "step": 1, "marks": [3, 12]}),
+        ({"k": "equalgroups", "groups": 5, "each": 6, "total": 30}, {"k": "barmodel", "mode": "share", "total": 30, "groups": 3, "each": 10}),
+        ({"k": "equalgroups", "groups": 4, "each": 5, "total": 20}, {"k": "barmodel", "mode": "share", "total": 30, "groups": 3, "each": 10}),
+        ({"k": "sharemat", "total": 12, "groups": 3, "mode": "share"}, {"k": "barmodel", "mode": "share", "total": 12, "groups": 3, "each": 4}),
+        ({"k": "equalgroups", "groups": 2, "each": 8, "total": 16}, {"k": "array", "rows": 2, "cols": 8, "showTotal": True}),
+        ({"k": "equalgroups", "groups": 2, "each": 6, "total": 12}, {"k": "array", "rows": 2, "cols": 6, "showTotal": True}),
+    ],
+    "exit": [
+        ({"k": "equalgroups", "groups": 3, "each": 10, "total": 30}, {"k": "numberline", "open": True, "from": 8, "to": 10, "jumps": [[8, 10, "+2"]]}),
+        ({"k": "equalgroups", "groups": 2, "each": 3, "total": 6}, {"k": "barmodel", "mode": "share", "total": 24, "groups": 6, "each": 4}),
+    ],
+})
