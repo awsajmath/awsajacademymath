@@ -415,3 +415,13 @@ Also for Tim:
   - G2.NBT.1: the number line lessons are on the calendar in W13 (unit W01-W03): pre item 10 (52 + 30 on a number line) -> "How many hundreds?" (6 flats); post item 7 (37 + 25) -> "Partition 728"; S7 kept in the blueprint with test=False; G2 MD Q7 is carried by the unit that teaches number lines.
   - G5.NBT.1: decimal digit values (W06) and powers of 10 with exponents and decimals (W07, G5 NBT Q2) are taught after the unit (W01-W02): the exponent and decimal items became whole-number items (36 x 100, 4,800 ÷ 10, 52 x 1,000, 27 x 100 and 2,500 ÷ 100, 58 x 10/100/1,000, 4,100 ÷ 10), the two decimal Exam-style items use 26,371 and 45,382, and the Explain item is "Sam says 45 x 100 = 450".
   - K.NBT.2 and G3.NBT.1 already left out the above-grade steps (2-digit compare; numbers to 10,000, rounding to 1,000); the gate now enforces it. G4.NBT.5 Negative Numbers (6.NS) has no test and its Units unit is gone.
+
+## 5. Gate results (27 Nov)
+
+- Every changed lesson (250 marked enrichment, 44 mixed, all K, G1 money boxes) re-rendered with render_site.py and gated with `P.check(x)` + `P.fractions(x)` (audit + layout + slash fractions).
+- **Audit and layout: all clean** (the last layout FAILs, G1 Add and subtract 10s base 10 picture and G4 Compare calculations answer line, were fixed; G5 Vertically opposite angles shard time-out re-gated clean).
+- **Slash fractions:** only slide strings that were already on drafts-w09 before this work (not touched here) remain:
+  - mixed lessons: G3 Factor pairs, G4 Perimeter of rectilinear shapes, G5 Calculate angles;
+  - moved (enrichment) lessons: G2 Fractions and scales, G2 Partition the whole, G3 Checking strategies, G3 Describe position using coordinates, G3 Roman numerals, G3 Thousands, G3 Add and subtract 1s/10s/100s/1,000s, G3 Number line to 10,000, G3 Subtract two 4-digit numbers (no exchange), G3 Informal written methods, G3 Multiply 2-digit by 1-digit, G3 Number lines with mixed numbers, G4 Cube numbers, G4 Find the difference, G4 Cubic centimetres, G4 Multiply 4-digit by 2-digit, G4 Translation, G5 Angles in a triangle, G5 Nets of 3D shapes.
+- Not changed this pass (see section 2 list): G1 cm-ruler items, G3 Round to the nearest 10, 100 or 1,000 (1,000 items), G3 Related facts (4.NBT items).
+- Unit tests: `render_test.py` place value pilot 0 FAIL, 19 WARN; all 7 units and the ladder PASS; decimals check clean.
