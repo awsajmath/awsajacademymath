@@ -128,3 +128,20 @@
 - [tools] no problem had a Tools row -> compare mat with the two numbers, bundles, T/O chart, number lines with both marks
 - [support] support cards on 19 problems + 4 warm4_guides (attached to warm4 boxes); tools preloaded
 - practice level OK (9 + 4). No CCSS gaps listed. Answers recomputed: correct.
+
+## G1_Compare_objects
+- [money] dead old warm-up list in the def still had US coins (penny, nickel, dime, "2 dimes = ___ cents"); not rendered, but removed (warm=[])
+- [other] answers with "&lt;" / "&gt;" would show literally on slides -> plain < and > in a=
+- [wording-sped-ell] check "How many?", "How many counters?", "How many tens are in 50?", 3 x "Who has more / fewer?", "True or false?", "Do you agree?", exit "Who has more stickers?", warm "What number is the arrow on?" -> Write / Count / Circle who ... / Circle True or False / Circle Yes or No. Explain why.
+- [spelling-style] Warm-up Rotate line "add, shapes, time, money" did not match the boxes -> "add, shape, missing number, number line"
+- [layout-fill] check B ten frames tiny (cell 15) -> 22
+- [tools] exits had no tools -> bundles for both groups + compare mat
+- [support] support cards on 20 problems + 4 warm4_guides (attached to warm4 boxes); tools preloaded
+- practice level OK (8 + 6, 7 + _ = 15). Answers recomputed: correct. slashcheck 0.
+
+## Needs shared fix
+- render_site.py / slides: an answer (a=) or vocab text written with "&lt;" / "&gt;" is escaped again and shows as literal "&lt;" on slides and in the teacher guide (fixed def-side with plain < >; other compare lessons may still have it: grep `a="[^"]*&lt;` in defs/).
+- check_layout.py: the "picture uses under 50% of the free height" FAIL fires on coin pictures whose height is capped by the renderer (size params change nothing); only a picture that fills 85% of the width passes. Worked around with one-row coin pictures.
+- The scale tool (balance) has no melon / book / pencil / bottle / can kinds; mass lessons use labelled stand-ins (ball, teddy, leaf, cup).
+
+COUNTS reviewed=17 found=86 fixed=84 by type: math=0, picture-mismatch=2, count-mismatch=0, unanswerable=2, wording-sped-ell=19, teacher-notes=1, omission=0, fraction-slash=0, money=1, layout-overflow=1, layout-fill=14, layout-pages=0, work-area=0, ccss-test-type=2, spelling-style=2, repeat=1, other=4, support=17, practice-level=5, tools=15 (not fixed: 2 layout-fill WARN-only, renderer page level)
