@@ -30,7 +30,7 @@ Screenshots: lessons/_kit/handoff/tim-feedback-2026-11-24/ (calc-cells-too-small
 12. **Number-line tool:** jumps appear one by one, with a "Show all" button.
 13. **Sign-off:** after Tim approves the 7 samples, publish each rollout batch once it passes check_layout.py and a visual review, then send Tim a short summary.
 14. **Rollout order:** the current week (W11) first, then 3 weeks ahead (W12 to W14), then 4 weeks back (W07 to W10), then forward from W15 through the year, then back to W01.
-15c. Coin labels (Tim, 24 Nov): from G3 the generic coin circles show riyal decimals (0.01, 0.05, 0.10, 0.25, 0.50) and amounts read QR 1.25; K to G2 coins show whole dirhams (25 dh). Still plain circles, no real designs.
+15c. Coin labels (Tim, 24 Nov; changed 27 Nov, decimals start where the CCSS does): from G4 the generic coin circles show riyal decimals (0.01, 0.05, 0.10, 0.25, 0.50) and amounts read QR 1.25; K to G3 coins show whole dirhams (25 dh) and G3 amounts read "QR 1 and 25 dh" (no decimal point in G3). Still plain circles, no real designs.
 15b. **Extra Practice PDF cap (Tim, 24 Nov):** at most 2 pages, every grade.
 15. **Branches:** main stays frozen (live, 171 lessons) until Tim approves the samples; all work on drafts-w09. wip-lessons-w09-w13 deleted (its work is already on main).
 Also 24 Nov: the pencil size control (thin / medium / thick, [ and ] keys) is live; nothing to build.

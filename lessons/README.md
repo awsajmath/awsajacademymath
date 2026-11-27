@@ -75,7 +75,7 @@ Test: `node lessons/_kit/handoff/team/tests/tools_preload_test.js` (with `python
 - `bundles`: tens, ones (bundles of 10 sticks and single sticks; tap a bundle to break it).
 - `calendar`: month, start (weekday of the 1st), days, highlight (dates), mode ("year": the months of the year).
 - `clock`: time ("3:45", "1:07 p.m."), to (an end time: two clocks and the time between), digital (true always, false off, else tap to show), hands (false: hands hidden until tapped).
-- `coins` / `money`: coins (dh: 50, 25, 10, 5, 1), bills / notes (QR: 1, 5, 10, 50, 100, 200, 500), price ("45 dh", "QR 4.50"), grade (dirhams up to Grade 2, riyals from Grade 3), total (true shows the total). No coins or notes given: a starter purse. Money is always Qatari (QR and dh); currency is ignored.
+- `coins` / `money`: coins (dh: 50, 25, 10, 5, 1), bills / notes (QR: 1, 5, 10, 50, 100, 200, 500), price ("45 dh", "QR 4.50"), grade (dirhams up to Grade 2; Grade 3 "QR 4 and 50 dh", no decimal point; riyal decimals from Grade 4), total (true shows the total). No coins or notes given: a starter purse. Money is always Qatari (QR and dh); currency is ignored.
 - `column`: op ("+", "−", "×", "÷"), a, b (the numbers, decimals allowed), mode ("steps": one step at a time; "manual": the class fills it in), layout.
 - `compare`: a, b (the two numbers), towers (false hides the cube towers); tap the box for <, > or =.
 - `convert`: pair ("l-ml", "km-m", "ft-in", ...) or from, to, factor (any two units), rows (the amounts in the first unit), value.
