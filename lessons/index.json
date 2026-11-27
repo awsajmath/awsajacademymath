@@ -220,6 +220,17 @@
    "ccss": "K.MD.A.2"
   },
   {
+   "id": "G1_Compare_number_sentences",
+   "grade": "G1",
+   "title": "Compare number sentences",
+   "path": "lessons/g1-compare-number-sentences/",
+   "sheet": "lessons/g1-compare-number-sentences/sheet.pdf",
+   "extra": "lessons/g1-compare-number-sentences/extra.pdf",
+   "slides": 21,
+   "wrm": "WRM Year 2 · Autumn Block 2 · Step 20",
+   "ccss": "1.OA.D.7"
+  },
+  {
    "id": "G1_Compare_numbers",
    "grade": "G1",
    "title": "Compare numbers",
@@ -304,6 +315,17 @@
    "slides": 21,
    "wrm": "WRM Year 2 · Autumn Block 1 · Step 16",
    "ccss": "1.NBT.A.1"
+  },
+  {
+   "id": "G1_Count_in_fractions_up_to_a_whole",
+   "grade": "G1",
+   "title": "Count in fractions up to a whole",
+   "path": "lessons/g1-count-in-fractions-up-to-a-whole/",
+   "sheet": "lessons/g1-count-in-fractions-up-to-a-whole/sheet.pdf",
+   "extra": "lessons/g1-count-in-fractions-up-to-a-whole/extra.pdf",
+   "slides": 19,
+   "wrm": "WRM Year 2 · Summer Block 1 · Step 15",
+   "ccss": "3.NF.A.1, 3.NF.A.3.C"
   },
   {
    "id": "G1_Count_money_pence",
@@ -468,6 +490,17 @@
    "slides": 16,
    "wrm": "WRM Year 2 · Spring Block 2 · Step 16",
    "ccss": "3.OA.A.2, 3.OA.C.7"
+  },
+  {
+   "id": "G1_Doubling_and_halving",
+   "grade": "G1",
+   "title": "Doubling and halving",
+   "path": "lessons/g1-doubling-and-halving/",
+   "sheet": "lessons/g1-doubling-and-halving/sheet.pdf",
+   "extra": "lessons/g1-doubling-and-halving/extra.pdf",
+   "slides": 22,
+   "wrm": "WRM Year 2 · Spring Block 2 · Step 11",
+   "ccss": "2.OA.C.3, 3.OA.A.1, 3.OA.A.2"
   },
   {
    "id": "G1_Draw_2D_shapes",
