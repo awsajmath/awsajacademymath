@@ -86,3 +86,10 @@ Rendered lesson folders: took ours on conflict, then re-rendered each lesson who
 - check_decimals (calendar lessons, no args): 0 FAIL. Naming parked G4 lessons explicitly (thousandths,
   percentages) still lists FAILs, as on drafts-w09 before the merge (qw7 lowered them); they are off the calendar.
 - audit 0 missing on all 72 qw7-changed lessons; the 14 conflicted lessons re-rendered, check_layout 0 FAIL.
+
+## r7 round 3 (layout)
+- 1 new commit (calc grid share, side-by-side picture rule, page-cap content); merged with no conflicts.
+- Re-rendered the 4 lessons whose defs r7 changed: audit 0 missing, check_decimals 0 FAIL.
+- check_layout FAIL (left for r7, not fixed here): K_Addition_add_more and K_Addition_add_together are 5 pages
+  against the Kindergarten cap of 4 ("renderer could not keep the sheet within its page cap").
+  G1_Find_a_half, G2_Compare_numbers_to_1000: 0 FAIL.
