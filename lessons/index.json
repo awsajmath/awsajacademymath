@@ -2493,7 +2493,7 @@
    "path": "lessons/g2-turns-and-angles/",
    "sheet": "lessons/g2-turns-and-angles/sheet.pdf",
    "extra": "lessons/g2-turns-and-angles/extra.pdf",
-   "slides": 18,
+   "slides": 19,
    "wrm": "WRM Year 3 · Summer Block 4 · Step 1",
    "ccss": "2.G.A.1"
   },
@@ -2592,7 +2592,7 @@
    "path": "lessons/g3-11-times-table-and-division-facts/",
    "sheet": "lessons/g3-11-times-table-and-division-facts/sheet.pdf",
    "extra": "lessons/g3-11-times-table-and-division-facts/extra.pdf",
-   "slides": 18,
+   "slides": 20,
    "wrm": "WRM Year 4 · Autumn Block 4 · Step 9",
    "ccss": "3.OA.B.6, 3.OA.C.7"
   },
@@ -2608,13 +2608,24 @@
    "ccss": "3.OA.B.6, 3.OA.C.7"
   },
   {
+   "id": "G3_6_times_table_and_division_facts",
+   "grade": "G3",
+   "title": "6 times-table and division facts",
+   "path": "lessons/g3-6-times-table-and-division-facts/",
+   "sheet": "lessons/g3-6-times-table-and-division-facts/sheet.pdf",
+   "extra": "lessons/g3-6-times-table-and-division-facts/extra.pdf",
+   "slides": 21,
+   "wrm": "WRM Year 4 · Autumn Block 4 · Step 3",
+   "ccss": "3.OA.B.6, 3.OA.C.7"
+  },
+  {
    "id": "G3_7_times_table_and_division_facts",
    "grade": "G3",
    "title": "7 times-table and division facts",
    "path": "lessons/g3-7-times-table-and-division-facts/",
    "sheet": "lessons/g3-7-times-table-and-division-facts/sheet.pdf",
    "extra": "lessons/g3-7-times-table-and-division-facts/extra.pdf",
-   "slides": 22,
+   "slides": 21,
    "wrm": "WRM Year 4 · Autumn Block 4 · Step 8",
    "ccss": "3.OA.B.6, 3.OA.C.7"
   },
@@ -2636,7 +2647,7 @@
    "path": "lessons/g3-add-and-subtract-1s-10s-100s-and-1000s/",
    "sheet": "lessons/g3-add-and-subtract-1s-10s-100s-and-1000s/sheet.pdf",
    "extra": "lessons/g3-add-and-subtract-1s-10s-100s-and-1000s/extra.pdf",
-   "slides": 23,
+   "slides": 22,
    "wrm": "WRM Year 4 · Autumn Block 2 · Step 1",
    "ccss": "3.NBT.A.2"
   },
@@ -2733,7 +2744,7 @@
    "path": "lessons/g3-calculate-with-money-us-dollars-cents/",
    "sheet": "lessons/g3-calculate-with-money-us-dollars-cents/sheet.pdf",
    "extra": "lessons/g3-calculate-with-money-us-dollars-cents/extra.pdf",
-   "slides": 18,
+   "slides": 22,
    "wrm": "WRM Year 4 · Summer Block 2 · Step 5",
    "ccss": "3.OA.D.8, 4.MD.A.2"
   },
@@ -2755,7 +2766,7 @@
    "path": "lessons/g3-compare-amounts-of-money/",
    "sheet": "lessons/g3-compare-amounts-of-money/sheet.pdf",
    "extra": "lessons/g3-compare-amounts-of-money/extra.pdf",
-   "slides": 22,
+   "slides": 23,
    "wrm": "WRM Year 4 · Summer Block 2 · Step 3",
    "ccss": "2.MD.C.8"
   },
@@ -2797,7 +2808,7 @@
    "path": "lessons/g3-compare-areas/",
    "sheet": "lessons/g3-compare-areas/sheet.pdf",
    "extra": "lessons/g3-compare-areas/extra.pdf",
-   "slides": 21,
+   "slides": 20,
    "wrm": "WRM Year 4 · Autumn Block 3 · Step 4",
    "ccss": "3.MD.C.6"
   },
