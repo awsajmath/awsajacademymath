@@ -653,6 +653,39 @@
    "ccss": "2.MD.C.8"
   },
   {
+   "id": "G1_Make_equal_groups",
+   "grade": "G1",
+   "title": "Make equal groups",
+   "path": "lessons/g1-make-equal-groups/",
+   "sheet": "lessons/g1-make-equal-groups/sheet.pdf",
+   "extra": "lessons/g1-make-equal-groups/extra.pdf",
+   "slides": 21,
+   "wrm": "WRM Year 2 · Spring Block 2 · Step 2",
+   "ccss": "3.OA.A.1"
+  },
+  {
+   "id": "G1_Make_equal_groups_grouping",
+   "grade": "G1",
+   "title": "Make equal groups – grouping",
+   "path": "lessons/g1-make-equal-groups-grouping/",
+   "sheet": "lessons/g1-make-equal-groups-grouping/sheet.pdf",
+   "extra": "lessons/g1-make-equal-groups-grouping/extra.pdf",
+   "slides": 22,
+   "wrm": "WRM Year 2 · Spring Block 2 · Step 7",
+   "ccss": "3.OA.A.2"
+  },
+  {
+   "id": "G1_Make_equal_groups_sharing",
+   "grade": "G1",
+   "title": "Make equal groups – sharing",
+   "path": "lessons/g1-make-equal-groups-sharing/",
+   "sheet": "lessons/g1-make-equal-groups-sharing/sheet.pdf",
+   "extra": "lessons/g1-make-equal-groups-sharing/extra.pdf",
+   "slides": 20,
+   "wrm": "WRM Year 2 · Spring Block 2 · Step 8",
+   "ccss": "3.OA.A.2"
+  },
+  {
    "id": "G1_Make_patterns_with_2D_and_3D_shapes",
    "grade": "G1",
    "title": "Make patterns with 2D and 3D shapes",
