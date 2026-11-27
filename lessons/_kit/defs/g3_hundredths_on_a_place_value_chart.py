@@ -28,7 +28,7 @@ L = dict(
              slide="What number is halfway between 400 and 500?", strand="Place value", when="last week"),
         dict(q=f'Circle the <b>greater</b> fraction.<div class="vis">{fbars([R(4, 3, nb=1, lab=(3, 4)), R(8, 3, nb=1, fill=C2, lab=(3, 8))], unit=200, h=40)}</div>',
              a="3/4", slide="Circle the greater fraction: 3/4 or 3/8.", strand="Fractions", when="last month"),
-        dict(q=f'Find the total.<div class="vis">{coins_svg([50, 50, 25, 5], grade="Grade 3")}</div><p class="frame">QR {BOX}</p>', a="QR 1.30",
+        dict(q=f'Find the total.<div class="vis">{coins_svg([50, 50, 25, 5], grade="Grade 4")}</div><p class="frame">QR {BOX}</p>', a="QR 1.30",
              slide="Find the total: 0.50, 0.50, 0.25 and 0.05.", strand="Money", when="last term"),
     ],
     prereq=[
