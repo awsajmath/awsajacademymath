@@ -1,0 +1,3630 @@
+[
+ {
+  "key": "counters",
+  "name": "Two-color counters",
+  "file": "player.js",
+  "grades": "PK-3",
+  "variant_of": null,
+  "example": {
+   "k": "counters",
+   "n": 7,
+   "color": "red",
+   "rows": 5
+  },
+  "opened": true,
+  "ms": 1261,
+  "errors": [],
+  "window": false,
+  "pieces": 7,
+  "dock": {
+   "layout": "auto",
+   "docked": true,
+   "side": "r",
+   "zoom": true,
+   "zoomed": false,
+   "hook": true
+  },
+  "scale": 0.720822
+ },
+ {
+  "key": "objects",
+  "name": "Picture counters",
+  "file": "tools2.js",
+  "grades": "PK-1",
+  "variant_of": null,
+  "example": {
+   "k": "objects",
+   "items": [
+    {
+     "kind": "apple",
+     "n": 3,
+     "color": "red"
+    },
+    {
+     "kind": "apple",
+     "n": 2,
+     "color": "green"
+    }
+   ]
+  },
+  "opened": true,
+  "ms": 891,
+  "errors": [],
+  "window": true,
+  "pieces": 0,
+  "dock": {
+   "layout": "auto",
+   "docked": true,
+   "side": "r",
+   "zoom": true,
+   "zoomed": true,
+   "z": 0.9608481624853835,
+   "hole": {
+    "w": 522,
+    "h": 293.6249706772411,
+    "x": 12,
+    "y": 205.18751466137945
+   },
+   "top": false,
+   "hook": true
+  },
+  "scale": 0.339544,
+  "title": "Picture counters: tap a picture to add it, drag to move",
+  "rect": [
+   554,
+   8,
+   464,
+   324
+  ],
+  "inView": true,
+  "docked": true,
+  "innerV": true,
+  "innerH": false,
+  "xSize": 15,
+  "settings": true,
+  "buttons": 26,
+  "buttonsBelowFold": 6,
+  "minBtn": 17,
+  "hidden": 1,
+  "valsMissing": []
+ },
+ {
+  "key": "fingers",
+  "name": "Fingers",
+  "file": "tools2.js",
+  "grades": "PK-1",
+  "variant_of": null,
+  "example": {
+   "k": "fingers",
+   "n": 7
+  },
+  "opened": true,
+  "ms": 847,
+  "errors": [],
+  "window": true,
+  "pieces": 0,
+  "dock": {
+   "layout": "auto",
+   "docked": true,
+   "side": "r",
+   "zoom": true,
+   "zoomed": true,
+   "z": 0.9608481624853835,
+   "hole": {
+    "w": 522,
+    "h": 293.6249706772411,
+    "x": 12,
+    "y": 205.18751466137945
+   },
+   "top": false,
+   "hook": true
+  },
+  "scale": 0.339544,
+  "title": "Fingers: tap a finger to show that many",
+  "rect": [
+   554,
+   8,
+   464,
+   348
+  ],
+  "inView": true,
+  "docked": true,
+  "innerV": true,
+  "innerH": false,
+  "xSize": 16,
+  "settings": true,
+  "buttons": 7,
+  "buttonsBelowFold": 0,
+  "minBtn": 20,
+  "hidden": 0,
+  "valsMissing": []
+ },
+ {
+  "key": "dice",
+  "name": "Dice",
+  "file": "tools2.js",
+  "grades": "PK-2",
+  "variant_of": null,
+  "example": {
+   "k": "dice",
+   "n": 2,
+   "values": [
+    3,
+    4
+   ]
+  },
+  "opened": true,
+  "ms": 1068,
+  "errors": [],
+  "window": true,
+  "pieces": 0,
+  "dock": {
+   "layout": "auto",
+   "docked": true,
+   "side": "r",
+   "zoom": true,
+   "zoomed": true,
+   "z": 0.9608481624853835,
+   "hole": {
+    "w": 522,
+    "h": 293.6249706772411,
+    "x": 12,
+    "y": 205.18751466137945
+   },
+   "top": false,
+   "hook": true
+  },
+  "scale": 0.339544,
+  "title": "Dice: roll, or tap a dice to change it",
+  "rect": [
+   554,
+   8,
+   464,
+   254
+  ],
+  "inView": true,
+  "docked": true,
+  "innerV": false,
+  "innerH": false,
+  "xSize": 16,
+  "settings": true,
+  "buttons": 4,
+  "buttonsBelowFold": 0,
+  "minBtn": 24,
+  "hidden": 1,
+  "valsMissing": [
+   "2"
+  ]
+ },
+ {
+  "key": "dotcards",
+  "name": "Dot cards",
+  "file": "tools2.js",
+  "grades": "PK-1",
+  "variant_of": null,
+  "example": {
+   "k": "dotcards",
+   "n": 5,
+   "layout": "dice",
+   "parts": [
+    3,
+    2
+   ]
+  },
+  "opened": true,
+  "ms": 1055,
+  "errors": [],
+  "window": true,
+  "pieces": 0,
+  "dock": {
+   "layout": "auto",
+   "docked": true,
+   "side": "r",
+   "zoom": true,
+   "zoomed": true,
+   "z": 0.9608481624853835,
+   "hole": {
+    "w": 522,
+    "h": 293.6249706772411,
+    "x": 12,
+    "y": 205.18751466137945
+   },
+   "top": false,
+   "hook": true
+  },
+  "scale": 0.339544,
+  "title": "Dot cards: how many?",
+  "rect": [
+   554,
+   8,
+   464,
+   467
+  ],
+  "inView": true,
+  "docked": true,
+  "innerV": false,
+  "innerH": false,
+  "xSize": 22,
+  "settings": true,
+  "buttons": 15,
+  "buttonsBelowFold": 0,
+  "minBtn": 33,
+  "hidden": 2,
+  "valsMissing": []
+ },
+ {
+  "key": "dots",
+  "name": "Dot paper / dot cards",
+  "file": "tools2.js",
+  "grades": "PK-5",
+  "variant_of": "dotcards",
+  "example": {
+   "k": "dots",
+   "n": 4
+  },
+  "opened": true,
+  "ms": 952,
+  "errors": [],
+  "window": true,
+  "pieces": 0,
+  "dock": {
+   "layout": "auto",
+   "docked": true,
+   "side": "r",
+   "zoom": true,
+   "zoomed": true,
+   "z": 0.9608481624853835,
+   "hole": {
+    "w": 522,
+    "h": 293.6249706772411,
+    "x": 12,
+    "y": 205.18751466137945
+   },
+   "top": false,
+   "hook": true
+  },
+  "scale": 0.339544,
+  "title": "Dot cards: how many?",
+  "rect": [
+   554,
+   8,
+   464,
+   467
+  ],
+  "inView": true,
+  "docked": true,
+  "innerV": false,
+  "innerH": false,
+  "xSize": 22,
+  "settings": true,
+  "buttons": 15,
+  "buttonsBelowFold": 0,
+  "minBtn": 33,
+  "hidden": 1,
+  "valsMissing": []
+ },
+ {
+  "key": "tenframe",
+  "name": "Ten frame",
+  "file": "player.js",
+  "grades": "PK-2",
+  "variant_of": null,
+  "example": {
+   "k": "tenframe",
+   "count": 8,
+   "count2": 5
+  },
+  "opened": true,
+  "ms": 867,
+  "errors": [],
+  "window": false,
+  "pieces": 1,
+  "dock": {
+   "layout": "auto",
+   "docked": true,
+   "side": "r",
+   "zoom": true,
+   "zoomed": false,
+   "hook": true
+  },
+  "scale": 0.720822
+ },
+ {
+  "key": "rekenrek",
+  "name": "Rekenrek (bead string)",
+  "file": "tools.js",
+  "grades": "K-2",
+  "variant_of": null,
+  "example": {
+   "k": "rekenrek",
+   "beads": 20,
+   "show": 13
+  },
+  "opened": true,
+  "ms": 1037,
+  "errors": [],
+  "window": true,
+  "pieces": 0,
+  "dock": {
+   "layout": "auto",
+   "docked": true,
+   "side": "r",
+   "zoom": true,
+   "zoomed": true,
+   "z": 0.9608481624853835,
+   "hole": {
+    "w": 522,
+    "h": 293.6249706772411,
+    "x": 12,
+    "y": 205.18751466137945
+   },
+   "top": false,
+   "hook": true
+  },
+  "scale": 0.339544,
+  "title": "Rekenrek: tap a bead to slide it",
+  "rect": [
+   554,
+   8,
+   464,
+   207
+  ],
+  "inView": true,
+  "docked": true,
+  "innerV": false,
+  "innerH": false,
+  "xSize": 15,
+  "settings": true,
+  "buttons": 2,
+  "buttonsBelowFold": 0,
+  "minBtn": 22,
+  "hidden": 1,
+  "valsMissing": []
+ },
+ {
+  "key": "numbertrack",
+  "name": "Number track",
+  "file": "tools.js",
+  "grades": "PK-1",
+  "variant_of": null,
+  "example": {
+   "k": "numbertrack",
+   "from": 0,
+   "to": 10,
+   "hide": [
+    7
+   ],
+   "marker": 4
+  },
+  "opened": true,
+  "ms": 978,
+  "errors": [],
+  "window": true,
+  "pieces": 0,
+  "dock": {
+   "layout": "auto",
+   "docked": true,
+   "side": "r",
+   "zoom": true,
+   "zoomed": true,
+   "z": 0.9608481624853835,
+   "hole": {
+    "w": 522,
+    "h": 293.6249706772411,
+    "x": 12,
+    "y": 205.18751466137945
+   },
+   "top": false,
+   "hook": true
+  },
+  "scale": 0.339544,
+  "title": "Number track",
+  "rect": [
+   554,
+   8,
+   464,
+   172
+  ],
+  "inView": true,
+  "docked": true,
+  "innerV": false,
+  "innerH": false,
+  "xSize": 15,
+  "settings": true,
+  "buttons": 3,
+  "buttonsBelowFold": 0,
+  "minBtn": 22,
+  "hidden": 0,
+  "valsMissing": []
+ },
+ {
+  "key": "numcards",
+  "name": "Number cards",
+  "file": "tools2.js",
+  "grades": "PK-2",
+  "variant_of": null,
+  "example": {
+   "k": "numcards",
+   "from": 11,
+   "to": 20,
+   "order": "shuffle"
+  },
+  "opened": true,
+  "ms": 952,
+  "errors": [],
+  "window": true,
+  "pieces": 0,
+  "dock": {
+   "layout": "auto",
+   "docked": true,
+   "side": "r",
+   "zoom": true,
+   "zoomed": true,
+   "z": 0.9608481624853835,
+   "hole": {
+    "w": 522,
+    "h": 293.6249706772411,
+    "x": 12,
+    "y": 205.18751466137945
+   },
+   "top": false,
+   "hook": true
+  },
+  "scale": 0.339544,
+  "title": "Number cards: drag into order, tap to turn over",
+  "rect": [
+   554,
+   8,
+   464,
+   161
+  ],
+  "inView": true,
+  "docked": true,
+  "innerV": false,
+  "innerH": false,
+  "xSize": 15,
+  "settings": true,
+  "buttons": 4,
+  "buttonsBelowFold": 0,
+  "minBtn": 22,
+  "hidden": 0,
+  "valsMissing": []
+ },
+ {
+  "key": "hundred",
+  "name": "100 square / 120 chart",
+  "file": "player.js",
+  "grades": "K-4",
+  "variant_of": null,
+  "example": {
+   "k": "hundred",
+   "end": 100,
+   "shade": [
+    34,
+    44,
+    54
+   ],
+   "window": [
+    31,
+    60
+   ]
+  },
+  "opened": true,
+  "ms": 976,
+  "errors": [],
+  "window": true,
+  "pieces": 0,
+  "dock": {
+   "layout": "auto",
+   "docked": true,
+   "side": "r",
+   "zoom": true,
+   "zoomed": true,
+   "z": 0.9608481624853835,
+   "hole": {
+    "w": 522,
+    "h": 293.6249706772411,
+    "x": 12,
+    "y": 205.18751466137945
+   },
+   "top": false,
+   "hook": true
+  },
+  "scale": 0.339544,
+  "title": "100 square: pick a color, then click or drag over squares",
+  "rect": [
+   554,
+   8,
+   464,
+   148
+  ],
+  "inView": true,
+  "docked": true,
+  "innerV": false,
+  "innerH": false,
+  "xSize": 20,
+  "settings": false,
+  "buttons": 8,
+  "buttonsBelowFold": 0,
+  "minBtn": 14,
+  "hidden": 0,
+  "valsMissing": []
+ },
+ {
+  "key": "compare",
+  "name": "Compare (<, >, =)",
+  "file": "tools2.js",
+  "grades": "K-2",
+  "variant_of": null,
+  "example": {
+   "k": "compare",
+   "a": 14,
+   "b": 9
+  },
+  "opened": true,
+  "ms": 969,
+  "errors": [],
+  "window": true,
+  "pieces": 0,
+  "dock": {
+   "layout": "auto",
+   "docked": true,
+   "side": "r",
+   "zoom": true,
+   "zoomed": true,
+   "z": 0.9608481624853835,
+   "hole": {
+    "w": 522,
+    "h": 293.6249706772411,
+    "x": 12,
+    "y": 205.18751466137945
+   },
+   "top": false,
+   "hook": true
+  },
+  "scale": 0.339544,
+  "title": "Compare: tap the box for <, > or =",
+  "rect": [
+   554,
+   8,
+   464,
+   346
+  ],
+  "inView": true,
+  "docked": true,
+  "innerV": false,
+  "innerH": false,
+  "xSize": 16,
+  "settings": true,
+  "buttons": 2,
+  "buttonsBelowFold": 0,
+  "minBtn": 24,
+  "hidden": 1,
+  "valsMissing": []
+ },
+ {
+  "key": "bundles",
+  "name": "Tens and ones bundles",
+  "file": "tools.js",
+  "grades": "K-2",
+  "variant_of": null,
+  "example": {
+   "k": "bundles",
+   "tens": 3,
+   "ones": 6
+  },
+  "opened": true,
+  "ms": 944,
+  "errors": [],
+  "window": true,
+  "pieces": 0,
+  "dock": {
+   "layout": "auto",
+   "docked": true,
+   "side": "r",
+   "zoom": true,
+   "zoomed": true,
+   "z": 0.9608481624853835,
+   "hole": {
+    "w": 522,
+    "h": 293.6249706772411,
+    "x": 12,
+    "y": 205.18751466137945
+   },
+   "top": false,
+   "hook": true
+  },
+  "scale": 0.339544,
+  "title": "Hundreds, tens and ones: tap a bundle to break it",
+  "rect": [
+   554,
+   8,
+   464,
+   242
+  ],
+  "inView": true,
+  "docked": true,
+  "innerV": false,
+  "innerH": false,
+  "xSize": 15,
+  "settings": true,
+  "buttons": 11,
+  "buttonsBelowFold": 0,
+  "minBtn": 22,
+  "hidden": 3,
+  "valsMissing": []
+ },
+ {
+  "key": "rod",
+  "name": "Ten rods (base-10)",
+  "file": "player.js",
+  "grades": "K-3",
+  "variant_of": null,
+  "example": {
+   "k": "rod",
+   "n": 4
+  },
+  "opened": true,
+  "ms": 948,
+  "errors": [],
+  "window": false,
+  "pieces": 4,
+  "dock": {
+   "layout": "auto",
+   "docked": true,
+   "side": "r",
+   "zoom": true,
+   "zoomed": false,
+   "hook": true
+  },
+  "scale": 0.720822
+ },
+ {
+  "key": "cube",
+  "name": "Unit cubes / cube towers",
+  "file": "player.js",
+  "grades": "PK-2",
+  "variant_of": null,
+  "example": {
+   "k": "cube",
+   "towers": [
+    6,
+    4
+   ]
+  },
+  "opened": true,
+  "ms": 978,
+  "errors": [],
+  "window": false,
+  "pieces": 10,
+  "dock": {
+   "layout": "auto",
+   "docked": true,
+   "side": "r",
+   "zoom": true,
+   "zoomed": false,
+   "hook": true
+  },
+  "scale": 0.720822
+ },
+ {
+  "key": "cubes",
+  "name": "Cube towers",
+  "file": "player.js",
+  "grades": "PK-2",
+  "variant_of": "cube",
+  "example": {
+   "k": "cubes",
+   "towers": [
+    5,
+    3
+   ]
+  },
+  "opened": true,
+  "ms": 992,
+  "errors": [],
+  "window": false,
+  "pieces": 8,
+  "dock": {
+   "layout": "auto",
+   "docked": true,
+   "side": "r",
+   "zoom": true,
+   "zoomed": false,
+   "hook": true
+  },
+  "scale": 0.720822
+ },
+ {
+  "key": "flat",
+  "name": "Hundred flat (base-10)",
+  "file": "player.js",
+  "grades": "2-3",
+  "variant_of": null,
+  "example": {
+   "k": "flat"
+  },
+  "opened": true,
+  "ms": 944,
+  "errors": [],
+  "window": false,
+  "pieces": 1,
+  "dock": {
+   "layout": "auto",
+   "docked": true,
+   "side": "r",
+   "zoom": true,
+   "zoomed": false,
+   "hook": true
+  },
+  "scale": 0.720822
+ },
+ {
+  "key": "pv100",
+  "name": "Place value counter 100",
+  "file": "player.js",
+  "grades": "2-4",
+  "variant_of": null,
+  "example": {
+   "k": "pv100"
+  },
+  "opened": true,
+  "ms": 1105,
+  "errors": [],
+  "window": false,
+  "pieces": 1,
+  "dock": {
+   "layout": "auto",
+   "docked": true,
+   "side": "r",
+   "zoom": true,
+   "zoomed": false,
+   "hook": true
+  },
+  "scale": 0.720822
+ },
+ {
+  "key": "pv10",
+  "name": "Place value counter 10",
+  "file": "player.js",
+  "grades": "1-4",
+  "variant_of": null,
+  "example": {
+   "k": "pv10"
+  },
+  "opened": true,
+  "ms": 950,
+  "errors": [],
+  "window": false,
+  "pieces": 1,
+  "dock": {
+   "layout": "auto",
+   "docked": true,
+   "side": "r",
+   "zoom": true,
+   "zoomed": false,
+   "hook": true
+  },
+  "scale": 0.720822
+ },
+ {
+  "key": "pv1",
+  "name": "Place value counter 1",
+  "file": "player.js",
+  "grades": "1-4",
+  "variant_of": null,
+  "example": {
+   "k": "pv1"
+  },
+  "opened": true,
+  "ms": 976,
+  "errors": [],
+  "window": false,
+  "pieces": 1,
+  "dock": {
+   "layout": "auto",
+   "docked": true,
+   "side": "r",
+   "zoom": true,
+   "zoomed": false,
+   "hook": true
+  },
+  "scale": 0.720822
+ },
+ {
+  "key": "pvchart",
+  "name": "Place value chart (with counters / disks)",
+  "file": "tools.js",
+  "grades": "1-5",
+  "variant_of": null,
+  "example": {
+   "k": "pvchart",
+   "digits": "3,045.27"
+  },
+  "opened": true,
+  "ms": 970,
+  "errors": [],
+  "window": true,
+  "pieces": 0,
+  "dock": {
+   "layout": "auto",
+   "docked": true,
+   "side": "r",
+   "zoom": true,
+   "zoomed": true,
+   "z": 0.9608481624853835,
+   "hole": {
+    "w": 522,
+    "h": 293.6249706772411,
+    "x": 12,
+    "y": 205.18751466137945
+   },
+   "top": false,
+   "hook": true
+  },
+  "scale": 0.339544,
+  "title": "Place value chart: tap a column to add a counter, tap a counter to take it away",
+  "rect": [
+   554,
+   8,
+   464,
+   274
+  ],
+  "inView": true,
+  "docked": true,
+  "innerV": false,
+  "innerH": false,
+  "xSize": 15,
+  "settings": true,
+  "buttons": 2,
+  "buttonsBelowFold": 0,
+  "minBtn": 22,
+  "hidden": 25,
+  "valsMissing": [
+   "3,045.27"
+  ]
+ },
+ {
+  "key": "partwhole",
+  "name": "Part-whole model (number bond)",
+  "file": "tools.js",
+  "grades": "K-3",
+  "variant_of": null,
+  "example": {
+   "k": "partwhole",
+   "whole": 10,
+   "parts": [
+    7,
+    "?"
+   ],
+   "answer": 3
+  },
+  "opened": true,
+  "ms": 2076,
+  "errors": [],
+  "window": true,
+  "pieces": 0,
+  "dock": {
+   "layout": "auto",
+   "docked": true,
+   "side": "r",
+   "zoom": true,
+   "zoomed": true,
+   "z": 0.9608481624853835,
+   "hole": {
+    "w": 522,
+    "h": 293.6249706772411,
+    "x": 12,
+    "y": 205.18751466137945
+   },
+   "top": false,
+   "hook": true
+  },
+  "scale": 0.339544,
+  "title": "Part-whole model",
+  "rect": [
+   554,
+   8,
+   464,
+   346
+  ],
+  "inView": true,
+  "docked": true,
+  "innerV": false,
+  "innerH": false,
+  "xSize": 18,
+  "settings": true,
+  "buttons": 1,
+  "buttonsBelowFold": 0,
+  "minBtn": 26,
+  "hidden": 1,
+  "valsMissing": []
+ },
+ {
+  "key": "factfamily",
+  "name": "Fact family",
+  "file": "tools.js",
+  "grades": "1-3",
+  "variant_of": "partwhole",
+  "example": {
+   "k": "factfamily",
+   "whole": 12,
+   "parts": [
+    8,
+    4
+   ]
+  },
+  "opened": true,
+  "ms": 954,
+  "errors": [],
+  "window": true,
+  "pieces": 0,
+  "dock": {
+   "layout": "auto",
+   "docked": true,
+   "side": "r",
+   "zoom": true,
+   "zoomed": true,
+   "z": 0.9608481624853835,
+   "hole": {
+    "w": 522,
+    "h": 293.6249706772411,
+    "x": 12,
+    "y": 205.18751466137945
+   },
+   "top": false,
+   "hook": true
+  },
+  "scale": 0.339544,
+  "title": "Fact family",
+  "rect": [
+   554,
+   8,
+   464,
+   383
+  ],
+  "inView": true,
+  "docked": true,
+  "innerV": true,
+  "innerH": false,
+  "xSize": 18,
+  "settings": true,
+  "buttons": 2,
+  "buttonsBelowFold": 2,
+  "minBtn": 26,
+  "hidden": 4,
+  "valsMissing": []
+ },
+ {
+  "key": "numberline",
+  "name": "Number line (open, fractions, decimals, jumps)",
+  "file": "player.js",
+  "grades": "K-5",
+  "variant_of": null,
+  "example": {
+   "k": "numberline",
+   "from": 0,
+   "to": 1,
+   "den": 4,
+   "labels": "ends",
+   "marks": [
+    {
+     "at": "3/4",
+     "show": "?"
+    }
+   ]
+  },
+  "opened": true,
+  "ms": 889,
+  "errors": [],
+  "window": true,
+  "pieces": 0,
+  "dock": {
+   "layout": "auto",
+   "docked": true,
+   "side": "r",
+   "zoom": true,
+   "zoomed": true,
+   "z": 0.9608481624853835,
+   "hole": {
+    "w": 522,
+    "h": 293.6249706772411,
+    "x": 12,
+    "y": 205.18751466137945
+   },
+   "top": false,
+   "hook": true
+  },
+  "scale": 0.339544,
+  "title": "Number line",
+  "rect": [
+   554,
+   8,
+   464,
+   127
+  ],
+  "inView": true,
+  "docked": true,
+  "innerV": false,
+  "innerH": false,
+  "xSize": 14,
+  "settings": false,
+  "buttons": 2,
+  "buttonsBelowFold": 0,
+  "minBtn": 12,
+  "hidden": 0,
+  "valsMissing": [
+   "4"
+  ]
+ },
+ {
+  "key": "barmodel",
+  "name": "Bar model (tape diagram)",
+  "file": "tools.js",
+  "grades": "1-5",
+  "variant_of": null,
+  "example": {
+   "k": "barmodel",
+   "mode": "compare",
+   "bars": [
+    {
+     "label": "Amir",
+     "value": 45
+    },
+    {
+     "label": "Noor",
+     "value": 28
+    }
+   ],
+   "diff": "?",
+   "answer": 17
+  },
+  "opened": true,
+  "ms": 869,
+  "errors": [],
+  "window": true,
+  "pieces": 0,
+  "dock": {
+   "layout": "auto",
+   "docked": true,
+   "side": "r",
+   "zoom": true,
+   "zoomed": true,
+   "z": 0.9608481624853835,
+   "hole": {
+    "w": 522,
+    "h": 293.6249706772411,
+    "x": 12,
+    "y": 205.18751466137945
+   },
+   "top": false,
+   "hook": true
+  },
+  "scale": 0.339544,
+  "title": "Bar model",
+  "rect": [
+   554,
+   8,
+   464,
+   213
+  ],
+  "inView": true,
+  "docked": true,
+  "innerV": false,
+  "innerH": false,
+  "xSize": 15,
+  "settings": true,
+  "buttons": 1,
+  "buttonsBelowFold": 0,
+  "minBtn": 22,
+  "hidden": 1,
+  "valsMissing": []
+ },
+ {
+  "key": "bar",
+  "name": "Bar model (from parts)",
+  "file": "tools.js",
+  "grades": "1-5",
+  "variant_of": "barmodel",
+  "example": {
+   "k": "bar",
+   "parts": [
+    41,
+    19
+   ]
+  },
+  "opened": true,
+  "ms": 1181,
+  "errors": [],
+  "window": true,
+  "pieces": 0,
+  "dock": {
+   "layout": "auto",
+   "docked": true,
+   "side": "r",
+   "zoom": true,
+   "zoomed": true,
+   "z": 0.9608481624853835,
+   "hole": {
+    "w": 522,
+    "h": 293.6249706772411,
+    "x": 12,
+    "y": 205.18751466137945
+   },
+   "top": false,
+   "hook": true
+  },
+  "scale": 0.339544,
+  "title": "Bar model",
+  "rect": [
+   554,
+   8,
+   464,
+   197
+  ],
+  "inView": true,
+  "docked": true,
+  "innerV": false,
+  "innerH": false,
+  "xSize": 15,
+  "settings": true,
+  "buttons": 1,
+  "buttonsBelowFold": 0,
+  "minBtn": 22,
+  "hidden": 0,
+  "valsMissing": []
+ },
+ {
+  "key": "column",
+  "name": "Column method (+, −, ×, ÷)",
+  "file": "toolscol.js",
+  "grades": "2-5",
+  "variant_of": null,
+  "example": {
+   "k": "column",
+   "op": "-",
+   "a": 506,
+   "b": 248,
+   "mode": "steps"
+  },
+  "opened": true,
+  "ms": 1021,
+  "errors": [],
+  "window": true,
+  "pieces": 0,
+  "dock": {
+   "layout": "auto",
+   "docked": true,
+   "side": "r",
+   "zoom": true,
+   "zoomed": true,
+   "z": 0.9608481624853835,
+   "hole": {
+    "w": 522,
+    "h": 293.6249706772411,
+    "x": 12,
+    "y": 205.18751466137945
+   },
+   "top": false,
+   "hook": true
+  },
+  "scale": 0.339544,
+  "title": "Column method: 506 − 248",
+  "rect": [
+   554,
+   8,
+   464,
+   282
+  ],
+  "inView": true,
+  "docked": true,
+  "innerV": false,
+  "innerH": false,
+  "xSize": 15,
+  "settings": false,
+  "buttons": 5,
+  "buttonsBelowFold": 0,
+  "minBtn": 24,
+  "hidden": 0,
+  "valsMissing": []
+ },
+ {
+  "key": "balance",
+  "name": "Balance (objects)",
+  "file": "tools2.js",
+  "grades": "PK-2",
+  "variant_of": "scale",
+  "example": {
+   "k": "balance",
+   "left": [
+    "apple",
+    "apple"
+   ],
+   "right": [
+    "teddy"
+   ]
+  },
+  "opened": true,
+  "ms": 936,
+  "errors": [],
+  "window": true,
+  "pieces": 0,
+  "dock": {
+   "layout": "auto",
+   "docked": true,
+   "side": "r",
+   "zoom": true,
+   "zoomed": true,
+   "z": 0.9608481624853835,
+   "hole": {
+    "w": 522,
+    "h": 293.6249706772411,
+    "x": 12,
+    "y": 205.18751466137945
+   },
+   "top": false,
+   "hook": true
+  },
+  "scale": 0.339544,
+  "title": "Balance",
+  "rect": [
+   554,
+   8,
+   464,
+   325
+  ],
+  "inView": true,
+  "docked": true,
+  "innerV": true,
+  "innerH": false,
+  "xSize": 15,
+  "settings": true,
+  "buttons": 10,
+  "buttonsBelowFold": 2,
+  "minBtn": 22,
+  "hidden": 1,
+  "valsMissing": []
+ },
+ {
+  "key": "multchart",
+  "name": "Multiplication chart",
+  "file": "player.js",
+  "grades": "2-5",
+  "variant_of": null,
+  "example": {
+   "k": "multchart",
+   "col": 6,
+   "hit": [
+    7,
+    6
+   ]
+  },
+  "opened": true,
+  "ms": 1198,
+  "errors": [],
+  "window": true,
+  "pieces": 0,
+  "dock": {
+   "layout": "auto",
+   "docked": true,
+   "side": "r",
+   "zoom": true,
+   "zoomed": true,
+   "z": 0.9608481624853835,
+   "hole": {
+    "w": 522,
+    "h": 293.6249706772411,
+    "x": 12,
+    "y": 205.18751466137945
+   },
+   "top": false,
+   "hook": true
+  },
+  "scale": 0.339544,
+  "title": "Multiplication chart: click a top number to go DOWN its column",
+  "rect": [
+   554,
+   8,
+   464,
+   284
+  ],
+  "inView": true,
+  "docked": true,
+  "innerV": false,
+  "innerH": false,
+  "xSize": 19,
+  "settings": false,
+  "buttons": 0,
+  "buttonsBelowFold": 0,
+  "minBtn": null,
+  "hidden": 0,
+  "valsMissing": []
+ },
+ {
+  "key": "array",
+  "name": "Array",
+  "file": "tools.js",
+  "grades": "2-4",
+  "variant_of": null,
+  "example": {
+   "k": "array",
+   "rows": 4,
+   "cols": 7,
+   "split": 5
+  },
+  "opened": true,
+  "ms": 1035,
+  "errors": [],
+  "window": true,
+  "pieces": 0,
+  "dock": {
+   "layout": "auto",
+   "docked": true,
+   "side": "r",
+   "zoom": true,
+   "zoomed": true,
+   "z": 0.9608481624853835,
+   "hole": {
+    "w": 522,
+    "h": 293.6249706772411,
+    "x": 12,
+    "y": 205.18751466137945
+   },
+   "top": false,
+   "hook": true
+  },
+  "scale": 0.339544,
+  "title": "Array",
+  "rect": [
+   554,
+   8,
+   464,
+   319
+  ],
+  "inView": true,
+  "docked": true,
+  "innerV": false,
+  "innerH": false,
+  "xSize": 15,
+  "settings": true,
+  "buttons": 2,
+  "buttonsBelowFold": 0,
+  "minBtn": 22,
+  "hidden": 3,
+  "valsMissing": []
+ },
+ {
+  "key": "equalgroups",
+  "name": "Equal groups",
+  "file": "tools.js",
+  "grades": "1-4",
+  "variant_of": null,
+  "example": {
+   "k": "equalgroups",
+   "groups": 4,
+   "each": 5,
+   "total": "?",
+   "answer": 20,
+   "item": "cookies"
+  },
+  "opened": true,
+  "ms": 1154,
+  "errors": [],
+  "window": true,
+  "pieces": 0,
+  "dock": {
+   "layout": "auto",
+   "docked": true,
+   "side": "r",
+   "zoom": true,
+   "zoomed": true,
+   "z": 0.9608481624853835,
+   "hole": {
+    "w": 522,
+    "h": 293.6249706772411,
+    "x": 12,
+    "y": 205.18751466137945
+   },
+   "top": false,
+   "hook": true
+  },
+  "scale": 0.339544,
+  "title": "Equal groups",
+  "rect": [
+   554,
+   8,
+   464,
+   192
+  ],
+  "inView": true,
+  "docked": true,
+  "innerV": false,
+  "innerH": false,
+  "xSize": 15,
+  "settings": true,
+  "buttons": 5,
+  "buttonsBelowFold": 0,
+  "minBtn": 22,
+  "hidden": 1,
+  "valsMissing": []
+ },
+ {
+  "key": "factorpairs",
+  "name": "Factor pairs",
+  "file": "tools2.js",
+  "grades": "4-5",
+  "variant_of": null,
+  "example": {
+   "k": "factorpairs",
+   "n": 24
+  },
+  "opened": true,
+  "ms": 1669,
+  "errors": [],
+  "window": true,
+  "pieces": 0,
+  "dock": {
+   "layout": "auto",
+   "docked": true,
+   "side": "r",
+   "zoom": true,
+   "zoomed": true,
+   "z": 0.9608481624853835,
+   "hole": {
+    "w": 522,
+    "h": 293.6249706772411,
+    "x": 12,
+    "y": 205.18751466137945
+   },
+   "top": false,
+   "hook": true
+  },
+  "scale": 0.339544,
+  "title": "Factor pairs: tap ? to show a pair",
+  "rect": [
+   554,
+   8,
+   464,
+   180
+  ],
+  "inView": true,
+  "docked": true,
+  "innerV": false,
+  "innerH": false,
+  "xSize": 15,
+  "settings": true,
+  "buttons": 2,
+  "buttonsBelowFold": 0,
+  "minBtn": 22,
+  "hidden": 5,
+  "valsMissing": []
+ },
+ {
+  "key": "sorter",
+  "name": "Sorter",
+  "file": "tools2.js",
+  "grades": "K-5",
+  "variant_of": null,
+  "example": {
+   "k": "sorter",
+   "items": [
+    12,
+    15,
+    20,
+    7
+   ],
+   "groups": [
+    "even",
+    "odd"
+   ],
+   "sort": "even"
+  },
+  "opened": true,
+  "ms": 1000,
+  "errors": [],
+  "window": true,
+  "pieces": 0,
+  "dock": {
+   "layout": "auto",
+   "docked": true,
+   "side": "r",
+   "zoom": true,
+   "zoomed": true,
+   "z": 0.9608481624853835,
+   "hole": {
+    "w": 522,
+    "h": 293.6249706772411,
+    "x": 12,
+    "y": 205.18751466137945
+   },
+   "top": false,
+   "hook": true
+  },
+  "scale": 0.339544,
+  "title": "Sorter: tap a card, then tap a box",
+  "rect": [
+   554,
+   8,
+   465,
+   395
+  ],
+  "inView": true,
+  "docked": true,
+  "innerV": false,
+  "innerH": false,
+  "xSize": 27,
+  "settings": true,
+  "buttons": 7,
+  "buttonsBelowFold": 0,
+  "minBtn": 40,
+  "hidden": 0,
+  "valsMissing": []
+ },
+ {
+  "key": "fractionbar",
+  "name": "Fraction bars",
+  "file": "tools.js",
+  "grades": "1-5",
+  "variant_of": null,
+  "example": {
+   "k": "fractionbar",
+   "den": 4,
+   "shaded": 3,
+   "labelParts": true
+  },
+  "opened": true,
+  "ms": 996,
+  "errors": [],
+  "window": true,
+  "pieces": 0,
+  "dock": {
+   "layout": "auto",
+   "docked": true,
+   "side": "r",
+   "zoom": true,
+   "zoomed": true,
+   "z": 0.9608481624853835,
+   "hole": {
+    "w": 522,
+    "h": 293.6249706772411,
+    "x": 12,
+    "y": 205.18751466137945
+   },
+   "top": false,
+   "hook": true
+  },
+  "scale": 0.339544,
+  "title": "Fraction bars: tap a part to shade it",
+  "rect": [
+   554,
+   8,
+   464,
+   185
+  ],
+  "inView": true,
+  "docked": true,
+  "innerV": false,
+  "innerH": false,
+  "xSize": 15,
+  "settings": true,
+  "buttons": 3,
+  "buttonsBelowFold": 0,
+  "minBtn": 22,
+  "hidden": 1,
+  "valsMissing": []
+ },
+ {
+  "key": "fractioncircles",
+  "name": "Fraction circles",
+  "file": "tools.js",
+  "grades": "2-5",
+  "variant_of": "mixedfrac",
+  "example": {
+   "k": "fractioncircles",
+   "den": 8,
+   "shaded": 5
+  },
+  "opened": true,
+  "ms": 1087,
+  "errors": [],
+  "window": true,
+  "pieces": 0,
+  "dock": {
+   "layout": "auto",
+   "docked": true,
+   "side": "r",
+   "zoom": true,
+   "zoomed": true,
+   "z": 0.9608481624853835,
+   "hole": {
+    "w": 522,
+    "h": 293.6249706772411,
+    "x": 12,
+    "y": 205.18751466137945
+   },
+   "top": false,
+   "hook": true
+  },
+  "scale": 0.339544,
+  "title": "Fraction circles: tap a part to shade it",
+  "rect": [
+   554,
+   8,
+   464,
+   278
+  ],
+  "inView": true,
+  "docked": true,
+  "innerV": false,
+  "innerH": false,
+  "xSize": 15,
+  "settings": true,
+  "buttons": 5,
+  "buttonsBelowFold": 0,
+  "minBtn": 22,
+  "hidden": 1,
+  "valsMissing": [
+   "8"
+  ]
+ },
+ {
+  "key": "mixedfrac",
+  "name": "Mixed numbers",
+  "file": "tools.js",
+  "grades": "3-5",
+  "variant_of": null,
+  "example": {
+   "k": "mixedfrac",
+   "num": 11,
+   "den": 4
+  },
+  "opened": true,
+  "ms": 1179,
+  "errors": [],
+  "window": true,
+  "pieces": 0,
+  "dock": {
+   "layout": "auto",
+   "docked": true,
+   "side": "r",
+   "zoom": true,
+   "zoomed": true,
+   "z": 0.9608481624853835,
+   "hole": {
+    "w": 522,
+    "h": 293.6249706772411,
+    "x": 12,
+    "y": 205.18751466137945
+   },
+   "top": false,
+   "hook": true
+  },
+  "scale": 0.339544,
+  "title": "Mixed numbers: tap a part to shade it",
+  "rect": [
+   554,
+   8,
+   464,
+   278
+  ],
+  "inView": true,
+  "docked": true,
+  "innerV": false,
+  "innerH": false,
+  "xSize": 15,
+  "settings": true,
+  "buttons": 5,
+  "buttonsBelowFold": 0,
+  "minBtn": 22,
+  "hidden": 0,
+  "valsMissing": []
+ },
+ {
+  "key": "fractionlines",
+  "name": "Compare fraction lines",
+  "file": "tools.js",
+  "grades": "3-5",
+  "variant_of": null,
+  "example": {
+   "k": "fractionlines",
+   "dens": [
+    2,
+    4,
+    8
+   ],
+   "marks": [
+    "1/2"
+   ]
+  },
+  "opened": true,
+  "ms": 1171,
+  "errors": [],
+  "window": true,
+  "pieces": 0,
+  "dock": {
+   "layout": "auto",
+   "docked": true,
+   "side": "r",
+   "zoom": true,
+   "zoomed": true,
+   "z": 0.9608481624853835,
+   "hole": {
+    "w": 522,
+    "h": 293.6249706772411,
+    "x": 12,
+    "y": 205.18751466137945
+   },
+   "top": false,
+   "hook": true
+  },
+  "scale": 0.339544,
+  "title": "Compare fraction lines: tap or drag to line up",
+  "rect": [
+   554,
+   8,
+   464,
+   319
+  ],
+  "inView": true,
+  "docked": true,
+  "innerV": false,
+  "innerH": false,
+  "xSize": 15,
+  "settings": true,
+  "buttons": 5,
+  "buttonsBelowFold": 0,
+  "minBtn": 22,
+  "hidden": 0,
+  "valsMissing": []
+ },
+ {
+  "key": "decimalgrid",
+  "name": "Decimal grid",
+  "file": "tools2.js",
+  "grades": "3-5",
+  "variant_of": null,
+  "example": {
+   "k": "decimalgrid",
+   "grid": 100,
+   "shaded": 30,
+   "shaded2": 25
+  },
+  "opened": true,
+  "ms": 1045,
+  "errors": [],
+  "window": true,
+  "pieces": 0,
+  "dock": {
+   "layout": "auto",
+   "docked": true,
+   "side": "r",
+   "zoom": true,
+   "zoomed": true,
+   "z": 0.9608481624853835,
+   "hole": {
+    "w": 522,
+    "h": 293.6249706772411,
+    "x": 12,
+    "y": 205.18751466137945
+   },
+   "top": false,
+   "hook": true
+  },
+  "scale": 0.339544,
+  "title": "Decimal grid: tap or drag to shade",
+  "rect": [
+   554,
+   8,
+   464,
+   325
+  ],
+  "inView": true,
+  "docked": true,
+  "innerV": true,
+  "innerH": false,
+  "xSize": 15,
+  "settings": true,
+  "buttons": 6,
+  "buttonsBelowFold": 6,
+  "minBtn": 22,
+  "hidden": 0,
+  "valsMissing": []
+ },
+ {
+  "key": "patternblocks",
+  "name": "Pattern blocks",
+  "file": "tools2.js",
+  "grades": "PK-3",
+  "variant_of": null,
+  "example": {
+   "k": "patternblocks",
+   "outline": "hexagon",
+   "pieces": [
+    "trapezoid",
+    "triangle"
+   ]
+  },
+  "opened": true,
+  "ms": 1033,
+  "errors": [],
+  "window": true,
+  "pieces": 0,
+  "dock": {
+   "layout": "auto",
+   "docked": true,
+   "side": "r",
+   "zoom": true,
+   "zoomed": true,
+   "z": 0.9608481624853835,
+   "hole": {
+    "w": 522,
+    "h": 293.6249706772411,
+    "x": 12,
+    "y": 205.18751466137945
+   },
+   "top": false,
+   "hook": true
+  },
+  "scale": 0.339544,
+  "title": "Pattern blocks: tap a shape to add it, drag to move",
+  "rect": [
+   554,
+   8,
+   464,
+   325
+  ],
+  "inView": true,
+  "docked": true,
+  "innerV": true,
+  "innerH": false,
+  "xSize": 15,
+  "settings": true,
+  "buttons": 7,
+  "buttonsBelowFold": 7,
+  "minBtn": 22,
+  "hidden": 0,
+  "valsMissing": []
+ },
+ {
+  "key": "tangram",
+  "name": "Tangram",
+  "file": "tools2.js",
+  "grades": "K-3",
+  "variant_of": "patternblocks",
+  "example": {
+   "k": "tangram"
+  },
+  "opened": true,
+  "ms": 915,
+  "errors": [],
+  "window": true,
+  "pieces": 0,
+  "dock": {
+   "layout": "auto",
+   "docked": true,
+   "side": "r",
+   "zoom": true,
+   "zoomed": true,
+   "z": 0.9608481624853835,
+   "hole": {
+    "w": 522,
+    "h": 293.6249706772411,
+    "x": 12,
+    "y": 205.18751466137945
+   },
+   "top": false,
+   "hook": true
+  },
+  "scale": 0.339544,
+  "title": "Tangram: tap a piece to add it, drag to move",
+  "rect": [
+   554,
+   8,
+   464,
+   325
+  ],
+  "inView": true,
+  "docked": true,
+  "innerV": true,
+  "innerH": false,
+  "xSize": 15,
+  "settings": true,
+  "buttons": 7,
+  "buttonsBelowFold": 7,
+  "minBtn": 22,
+  "hidden": 0,
+  "valsMissing": []
+ },
+ {
+  "key": "ruler",
+  "name": "Ruler",
+  "file": "tools2.js",
+  "grades": "1-4",
+  "variant_of": null,
+  "example": {
+   "k": "ruler",
+   "unit": "cm",
+   "start": 2,
+   "end": 9,
+   "object": "pencil"
+  },
+  "opened": true,
+  "ms": 952,
+  "errors": [],
+  "window": true,
+  "pieces": 0,
+  "dock": {
+   "layout": "auto",
+   "docked": true,
+   "side": "r",
+   "zoom": true,
+   "zoomed": true,
+   "z": 0.9608481624853835,
+   "hole": {
+    "w": 522,
+    "h": 293.6249706772411,
+    "x": 12,
+    "y": 205.18751466137945
+   },
+   "top": false,
+   "hook": true
+  },
+  "scale": 0.339544,
+  "title": "Ruler: drag the ruler or the object; drag the dashed end to change the length",
+  "rect": [
+   554,
+   8,
+   464,
+   278
+  ],
+  "inView": true,
+  "docked": true,
+  "innerV": false,
+  "innerH": false,
+  "xSize": 15,
+  "settings": true,
+  "buttons": 3,
+  "buttonsBelowFold": 0,
+  "minBtn": 22,
+  "hidden": 1,
+  "valsMissing": []
+ },
+ {
+  "key": "unitmeasure",
+  "name": "Measure with units",
+  "file": "tools2.js",
+  "grades": "PK-1",
+  "variant_of": null,
+  "example": {
+   "k": "unitmeasure",
+   "items": [
+    {
+     "name": "red",
+     "len": 8,
+     "color": "red"
+    },
+    {
+     "name": "blue",
+     "len": 5,
+     "color": "blue"
+    }
+   ],
+   "unit": "cubes"
+  },
+  "opened": true,
+  "ms": 1072,
+  "errors": [],
+  "window": true,
+  "pieces": 0,
+  "dock": {
+   "layout": "auto",
+   "docked": true,
+   "side": "r",
+   "zoom": true,
+   "zoomed": true,
+   "z": 0.9608481624853835,
+   "hole": {
+    "w": 522,
+    "h": 293.6249706772411,
+    "x": 12,
+    "y": 205.18751466137945
+   },
+   "top": false,
+   "hook": true
+  },
+  "scale": 0.339544,
+  "title": "Compare and measure: drag to move, drag the end circle to change",
+  "rect": [
+   554,
+   8,
+   464,
+   253
+  ],
+  "inView": true,
+  "docked": true,
+  "innerV": false,
+  "innerH": false,
+  "xSize": 15,
+  "settings": true,
+  "buttons": 5,
+  "buttonsBelowFold": 0,
+  "minBtn": 22,
+  "hidden": 1,
+  "valsMissing": []
+ },
+ {
+  "key": "scale",
+  "name": "Weighing scale",
+  "file": "tools2.js",
+  "grades": "PK-5",
+  "variant_of": null,
+  "example": {
+   "k": "scale",
+   "mode": "dial",
+   "value": 750,
+   "max": 1000,
+   "step": 100,
+   "unit": "g"
+  },
+  "opened": true,
+  "ms": 938,
+  "errors": [],
+  "window": true,
+  "pieces": 0,
+  "dock": {
+   "layout": "auto",
+   "docked": true,
+   "side": "r",
+   "zoom": true,
+   "zoomed": true,
+   "z": 0.9608481624853835,
+   "hole": {
+    "w": 522,
+    "h": 293.6249706772411,
+    "x": 12,
+    "y": 205.18751466137945
+   },
+   "top": false,
+   "hook": true
+  },
+  "scale": 0.339544,
+  "title": "Scale",
+  "rect": [
+   554,
+   8,
+   464,
+   325
+  ],
+  "inView": true,
+  "docked": true,
+  "innerV": true,
+  "innerH": false,
+  "xSize": 15,
+  "settings": true,
+  "buttons": 1,
+  "buttonsBelowFold": 1,
+  "minBtn": 22,
+  "hidden": 1,
+  "valsMissing": [
+   "750"
+  ]
+ },
+ {
+  "key": "jug",
+  "name": "Measuring jug",
+  "file": "tools2.js",
+  "grades": "PK-5",
+  "variant_of": null,
+  "example": {
+   "k": "jug",
+   "value": 400,
+   "max": 1000,
+   "step": 100,
+   "unit": "ml"
+  },
+  "opened": true,
+  "ms": 1079,
+  "errors": [],
+  "window": true,
+  "pieces": 0,
+  "dock": {
+   "layout": "auto",
+   "docked": true,
+   "side": "r",
+   "zoom": true,
+   "zoomed": true,
+   "z": 0.9608481624853835,
+   "hole": {
+    "w": 522,
+    "h": 293.6249706772411,
+    "x": 12,
+    "y": 205.18751466137945
+   },
+   "top": false,
+   "hook": true
+  },
+  "scale": 0.339544,
+  "title": "Capacity: drag the water up or down",
+  "rect": [
+   554,
+   8,
+   464,
+   325
+  ],
+  "inView": true,
+  "docked": true,
+  "innerV": true,
+  "innerH": false,
+  "xSize": 15,
+  "settings": true,
+  "buttons": 4,
+  "buttonsBelowFold": 4,
+  "minBtn": 22,
+  "hidden": 1,
+  "valsMissing": []
+ },
+ {
+  "key": "convert",
+  "name": "Convert units",
+  "file": "tools2.js",
+  "grades": "4-5",
+  "variant_of": null,
+  "example": {
+   "k": "convert",
+   "pair": "m-cm",
+   "rows": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  "opened": true,
+  "ms": 1024,
+  "errors": [],
+  "window": true,
+  "pieces": 0,
+  "dock": {
+   "layout": "auto",
+   "docked": true,
+   "side": "r",
+   "zoom": true,
+   "zoomed": true,
+   "z": 0.9608481624853835,
+   "hole": {
+    "w": 522,
+    "h": 293.6249706772411,
+    "x": 12,
+    "y": 205.18751466137945
+   },
+   "top": false,
+   "hook": true
+  },
+  "scale": 0.339544,
+  "title": "Convert units: tap ? to show",
+  "rect": [
+   554,
+   8,
+   464,
+   274
+  ],
+  "inView": true,
+  "docked": true,
+  "innerV": false,
+  "innerH": false,
+  "xSize": 15,
+  "settings": true,
+  "buttons": 2,
+  "buttonsBelowFold": 0,
+  "minBtn": 22,
+  "hidden": 4,
+  "valsMissing": []
+ },
+ {
+  "key": "clock",
+  "name": "Clock",
+  "file": "tools.js",
+  "grades": "1-3",
+  "variant_of": null,
+  "example": {
+   "k": "clock",
+   "time": "9:20",
+   "to": "9:45"
+  },
+  "opened": true,
+  "ms": 897,
+  "errors": [],
+  "window": true,
+  "pieces": 0,
+  "dock": {
+   "layout": "auto",
+   "docked": true,
+   "side": "r",
+   "zoom": true,
+   "zoomed": true,
+   "z": 0.9608481624853835,
+   "hole": {
+    "w": 522,
+    "h": 293.6249706772411,
+    "x": 12,
+    "y": 205.18751466137945
+   },
+   "top": false,
+   "hook": true
+  },
+  "scale": 0.339544,
+  "title": "Clock: drag the minute hand",
+  "rect": [
+   554,
+   8,
+   464,
+   325
+  ],
+  "inView": true,
+  "docked": true,
+  "innerV": true,
+  "innerH": false,
+  "xSize": 15,
+  "settings": true,
+  "buttons": 5,
+  "buttonsBelowFold": 5,
+  "minBtn": 22,
+  "hidden": 4,
+  "valsMissing": []
+ },
+ {
+  "key": "calendar",
+  "name": "Calendar",
+  "file": "tools2.js",
+  "grades": "K-3",
+  "variant_of": null,
+  "example": {
+   "k": "calendar",
+   "month": "March",
+   "from": 3,
+   "to": 20
+  },
+  "opened": true,
+  "ms": 933,
+  "errors": [],
+  "window": true,
+  "pieces": 0,
+  "dock": {
+   "layout": "auto",
+   "docked": true,
+   "side": "r",
+   "zoom": true,
+   "zoomed": true,
+   "z": 0.9608481624853835,
+   "hole": {
+    "w": 522,
+    "h": 293.6249706772411,
+    "x": 12,
+    "y": 205.18751466137945
+   },
+   "top": false,
+   "hook": true
+  },
+  "scale": 0.339544,
+  "title": "Calendar: tap 2 dates to count the days",
+  "rect": [
+   554,
+   8,
+   464,
+   446
+  ],
+  "inView": true,
+  "docked": true,
+  "innerV": true,
+  "innerH": false,
+  "xSize": 21,
+  "settings": true,
+  "buttons": 5,
+  "buttonsBelowFold": 0,
+  "minBtn": 30,
+  "hidden": 0,
+  "valsMissing": []
+ },
+ {
+  "key": "timer",
+  "name": "Timer",
+  "file": "player.js",
+  "grades": "PK-5",
+  "variant_of": null,
+  "example": {
+   "k": "timer"
+  },
+  "opened": true,
+  "ms": 891,
+  "errors": [],
+  "window": true,
+  "pieces": 0,
+  "dock": {
+   "layout": "auto",
+   "docked": true,
+   "side": "r",
+   "zoom": true,
+   "zoomed": true,
+   "z": 0.9670995447199513,
+   "hole": {
+    "w": 612,
+    "h": 344.24992621616025,
+    "x": 12,
+    "y": 179.87503689191988
+   },
+   "top": false,
+   "hook": true
+  },
+  "scale": 0.395513,
+  "title": "Timer",
+  "rect": [
+   644,
+   8,
+   374,
+   234
+  ],
+  "inView": true,
+  "docked": true,
+  "innerV": false,
+  "innerH": false,
+  "xSize": 38,
+  "settings": false,
+  "buttons": 5,
+  "buttonsBelowFold": 0,
+  "minBtn": 39,
+  "hidden": 0,
+  "valsMissing": []
+ },
+ {
+  "key": "coins",
+  "name": "Money (QR notes, dh coins)",
+  "file": "tools.js",
+  "grades": "K-4",
+  "variant_of": null,
+  "example": {
+   "k": "coins",
+   "coins": [
+    25,
+    25,
+    10,
+    5
+   ],
+   "price": "65 dh"
+  },
+  "opened": true,
+  "ms": 1091,
+  "errors": [],
+  "window": true,
+  "pieces": 0,
+  "dock": {
+   "layout": "auto",
+   "docked": true,
+   "side": "r",
+   "zoom": true,
+   "zoomed": true,
+   "z": 0.9608481624853835,
+   "hole": {
+    "w": 522,
+    "h": 293.6249706772411,
+    "x": 12,
+    "y": 205.18751466137945
+   },
+   "top": false,
+   "hook": true
+  },
+  "scale": 0.339544,
+  "title": "Money (QR notes, dh coins): drag them",
+  "rect": [
+   554,
+   8,
+   464,
+   322
+  ],
+  "inView": true,
+  "docked": true,
+  "innerV": false,
+  "innerH": false,
+  "xSize": 15,
+  "settings": true,
+  "buttons": 13,
+  "buttonsBelowFold": 0,
+  "minBtn": 22,
+  "hidden": 1,
+  "valsMissing": [
+   "65 dh"
+  ]
+ },
+ {
+  "key": "money",
+  "name": "Money",
+  "file": "tools.js",
+  "grades": "K-4",
+  "variant_of": "coins",
+  "example": {
+   "k": "money",
+   "bills": [
+    5,
+    1
+   ],
+   "coins": [
+    50
+   ]
+  },
+  "opened": true,
+  "ms": 1089,
+  "errors": [],
+  "window": true,
+  "pieces": 0,
+  "dock": {
+   "layout": "auto",
+   "docked": true,
+   "side": "r",
+   "zoom": true,
+   "zoomed": true,
+   "z": 0.9608481624853835,
+   "hole": {
+    "w": 522,
+    "h": 293.6249706772411,
+    "x": 12,
+    "y": 205.18751466137945
+   },
+   "top": false,
+   "hook": true
+  },
+  "scale": 0.339544,
+  "title": "Money (QR notes, dh coins): drag them",
+  "rect": [
+   554,
+   8,
+   464,
+   322
+  ],
+  "inView": true,
+  "docked": true,
+  "innerV": false,
+  "innerH": false,
+  "xSize": 15,
+  "settings": true,
+  "buttons": 13,
+  "buttonsBelowFold": 0,
+  "minBtn": 22,
+  "hidden": 1,
+  "valsMissing": []
+ },
+ {
+  "key": "volume",
+  "name": "Volume explorer",
+  "file": "tools3d.js",
+  "grades": "4-5",
+  "variant_of": null,
+  "example": {
+   "k": "volume",
+   "l": 4,
+   "w": 3,
+   "h": 2,
+   "layers": true
+  },
+  "opened": true,
+  "ms": 885,
+  "errors": [],
+  "window": true,
+  "pieces": 0,
+  "dock": {
+   "layout": "auto",
+   "docked": true,
+   "side": "r",
+   "zoom": true,
+   "zoomed": true,
+   "z": 0.9608481624853835,
+   "hole": {
+    "w": 522,
+    "h": 293.6249706772411,
+    "x": 12,
+    "y": 205.18751466137945
+   },
+   "top": false,
+   "hook": true
+  },
+  "scale": 0.339544,
+  "title": "Volume explorer",
+  "rect": [
+   554,
+   8,
+   464,
+   324
+  ],
+  "inView": true,
+  "docked": true,
+  "innerV": true,
+  "innerH": false,
+  "xSize": 15,
+  "settings": false,
+  "buttons": 12,
+  "buttonsBelowFold": 12,
+  "minBtn": 22,
+  "hidden": 0,
+  "valsMissing": []
+ },
+ {
+  "key": "areatiles",
+  "name": "Area tiles",
+  "file": "player.js",
+  "grades": "2-4",
+  "variant_of": null,
+  "example": {
+   "k": "areatiles",
+   "cols": 6,
+   "rows": 4
+  },
+  "opened": true,
+  "ms": 1235,
+  "errors": [],
+  "window": false,
+  "pieces": 1,
+  "dock": {
+   "layout": "auto",
+   "docked": true,
+   "side": "r",
+   "zoom": true,
+   "zoomed": false,
+   "hook": true
+  },
+  "scale": 0.720822
+ },
+ {
+  "key": "shapes2d",
+  "name": "2D shapes",
+  "file": "tools3d.js",
+  "grades": "PK-5",
+  "variant_of": null,
+  "example": {
+   "k": "shapes2d",
+   "shapes": [
+    "triangle",
+    "square",
+    "hexagon"
+   ],
+   "show": [
+    "sides"
+   ]
+  },
+  "opened": true,
+  "ms": 1036,
+  "errors": [],
+  "window": true,
+  "pieces": 0,
+  "dock": {
+   "layout": "auto",
+   "docked": true,
+   "side": "r",
+   "zoom": true,
+   "zoomed": true,
+   "z": 0.9608481624853835,
+   "hole": {
+    "w": 522,
+    "h": 293.6249706772411,
+    "x": 12,
+    "y": 205.18751466137945
+   },
+   "top": false,
+   "hook": true
+  },
+  "scale": 0.339544,
+  "title": "2D shapes: tap sides and vertices, drag to move",
+  "rect": [
+   554,
+   8,
+   464,
+   324
+  ],
+  "inView": true,
+  "docked": true,
+  "innerV": true,
+  "innerH": false,
+  "xSize": 15,
+  "settings": false,
+  "buttons": 8,
+  "buttonsBelowFold": 0,
+  "minBtn": 22,
+  "hidden": 0,
+  "valsMissing": []
+ },
+ {
+  "key": "shapes3d",
+  "name": "3D shapes",
+  "file": "tools3d.js",
+  "grades": "PK-5",
+  "variant_of": null,
+  "example": {
+   "k": "shapes3d",
+   "shape": "cube",
+   "show": [
+    "faces"
+   ]
+  },
+  "opened": true,
+  "ms": 882,
+  "errors": [],
+  "window": true,
+  "pieces": 0,
+  "dock": {
+   "layout": "auto",
+   "docked": true,
+   "side": "r",
+   "zoom": true,
+   "zoomed": true,
+   "z": 0.9608481624853835,
+   "hole": {
+    "w": 522,
+    "h": 293.6249706772411,
+    "x": 12,
+    "y": 205.18751466137945
+   },
+   "top": false,
+   "hook": true
+  },
+  "scale": 0.339544,
+  "title": "3D shapes: drag to turn, tap faces, edges and vertices",
+  "rect": [
+   554,
+   8,
+   464,
+   307
+  ],
+  "inView": true,
+  "docked": true,
+  "innerV": false,
+  "innerH": false,
+  "xSize": 15,
+  "settings": false,
+  "buttons": 12,
+  "buttonsBelowFold": 0,
+  "minBtn": 22,
+  "hidden": 0,
+  "valsMissing": []
+ },
+ {
+  "key": "angle",
+  "name": "Angle maker",
+  "file": "tools2.js",
+  "grades": "3-5",
+  "variant_of": null,
+  "example": {
+   "k": "angle",
+   "deg": 60,
+   "split": 25
+  },
+  "opened": true,
+  "ms": 1640,
+  "errors": [],
+  "window": true,
+  "pieces": 0,
+  "dock": {
+   "layout": "auto",
+   "docked": true,
+   "side": "r",
+   "zoom": true,
+   "zoomed": true,
+   "z": 0.9608481624853835,
+   "hole": {
+    "w": 522,
+    "h": 293.6249706772411,
+    "x": 12,
+    "y": 205.18751466137945
+   },
+   "top": false,
+   "hook": true
+  },
+  "scale": 0.339544,
+  "title": "Angle: drag the white circles to turn",
+  "rect": [
+   554,
+   8,
+   464,
+   325
+  ],
+  "inView": true,
+  "docked": true,
+  "innerV": true,
+  "innerH": false,
+  "xSize": 15,
+  "settings": true,
+  "buttons": 11,
+  "buttonsBelowFold": 4,
+  "minBtn": 22,
+  "hidden": 1,
+  "valsMissing": []
+ },
+ {
+  "key": "protractor",
+  "name": "Protractor",
+  "file": "tools2.js",
+  "grades": "4-5",
+  "variant_of": "angle",
+  "example": {
+   "k": "protractor",
+   "deg": 135
+  },
+  "opened": true,
+  "ms": 987,
+  "errors": [],
+  "window": true,
+  "pieces": 0,
+  "dock": {
+   "layout": "auto",
+   "docked": true,
+   "side": "r",
+   "zoom": true,
+   "zoomed": true,
+   "z": 0.9608481624853835,
+   "hole": {
+    "w": 522,
+    "h": 293.6249706772411,
+    "x": 12,
+    "y": 205.18751466137945
+   },
+   "top": false,
+   "hook": true
+  },
+  "scale": 0.339544,
+  "title": "Protractor: drag the white circles to turn",
+  "rect": [
+   554,
+   8,
+   464,
+   325
+  ],
+  "inView": true,
+  "docked": true,
+  "innerV": true,
+  "innerH": false,
+  "xSize": 15,
+  "settings": true,
+  "buttons": 11,
+  "buttonsBelowFold": 4,
+  "minBtn": 22,
+  "hidden": 1,
+  "valsMissing": []
+ },
+ {
+  "key": "grid",
+  "name": "Grid paper",
+  "file": "player.js",
+  "grades": "1-5",
+  "variant_of": null,
+  "example": {
+   "k": "grid",
+   "cols": 10,
+   "rows": 6
+  },
+  "opened": true,
+  "ms": 1109,
+  "errors": [],
+  "window": false,
+  "pieces": 1,
+  "dock": {
+   "layout": "auto",
+   "docked": true,
+   "side": "r",
+   "zoom": true,
+   "zoomed": false,
+   "hook": true
+  },
+  "scale": 0.720822
+ },
+ {
+  "key": "position",
+  "name": "Position",
+  "file": "tools2.js",
+  "grades": "PK-K",
+  "variant_of": null,
+  "example": {
+   "k": "position",
+   "obj": "teddy"
+  },
+  "opened": true,
+  "ms": 1220,
+  "errors": [],
+  "window": true,
+  "pieces": 0,
+  "dock": {
+   "layout": "auto",
+   "docked": true,
+   "side": "r",
+   "zoom": true,
+   "zoomed": true,
+   "z": 0.9608481624853835,
+   "hole": {
+    "w": 522,
+    "h": 293.6249706772411,
+    "x": 12,
+    "y": 205.18751466137945
+   },
+   "top": false,
+   "hook": true
+  },
+  "scale": 0.339544,
+  "title": "Position: drag the teddy",
+  "rect": [
+   554,
+   8,
+   464,
+   325
+  ],
+  "inView": true,
+  "docked": true,
+  "innerV": true,
+  "innerH": false,
+  "xSize": 15,
+  "settings": true,
+  "buttons": 7,
+  "buttonsBelowFold": 7,
+  "minBtn": 22,
+  "hidden": 0,
+  "valsMissing": []
+ },
+ {
+  "key": "turns",
+  "name": "Turns and directions",
+  "file": "tools2.js",
+  "grades": "K-4",
+  "variant_of": null,
+  "example": {
+   "k": "turns",
+   "start": "up",
+   "turn": "quarter",
+   "dir": "clockwise"
+  },
+  "opened": true,
+  "ms": 1082,
+  "errors": [],
+  "window": true,
+  "pieces": 0,
+  "dock": {
+   "layout": "auto",
+   "docked": true,
+   "side": "r",
+   "zoom": true,
+   "zoomed": true,
+   "z": 0.9608481624853835,
+   "hole": {
+    "w": 522,
+    "h": 293.6249706772411,
+    "x": 12,
+    "y": 205.18751466137945
+   },
+   "top": false,
+   "hook": true
+  },
+  "scale": 0.339544,
+  "title": "Turns: tap a turn, or drag the arrow round",
+  "rect": [
+   554,
+   8,
+   464,
+   325
+  ],
+  "inView": true,
+  "docked": true,
+  "innerV": true,
+  "innerH": false,
+  "xSize": 15,
+  "settings": true,
+  "buttons": 12,
+  "buttonsBelowFold": 12,
+  "minBtn": 21,
+  "hidden": 0,
+  "valsMissing": []
+ },
+ {
+  "key": "gridmap",
+  "name": "Grid map moves",
+  "file": "tools2.js",
+  "grades": "K-5",
+  "variant_of": null,
+  "example": {
+   "k": "gridmap",
+   "size": 5,
+   "start": [
+    0,
+    0
+   ],
+   "goal": [
+    3,
+    2
+   ],
+   "mode": "arrows"
+  },
+  "opened": true,
+  "ms": 1208,
+  "errors": [],
+  "window": true,
+  "pieces": 0,
+  "dock": {
+   "layout": "auto",
+   "docked": true,
+   "side": "r",
+   "zoom": true,
+   "zoomed": true,
+   "z": 0.9608481624853835,
+   "hole": {
+    "w": 522,
+    "h": 293.6249706772411,
+    "x": 12,
+    "y": 205.18751466137945
+   },
+   "top": false,
+   "hook": true
+  },
+  "scale": 0.339544,
+  "title": "Grid map: move with the buttons, or drag",
+  "rect": [
+   554,
+   8,
+   464,
+   325
+  ],
+  "inView": true,
+  "docked": true,
+  "innerV": true,
+  "innerH": false,
+  "xSize": 15,
+  "settings": true,
+  "buttons": 8,
+  "buttonsBelowFold": 8,
+  "minBtn": 22,
+  "hidden": 0,
+  "valsMissing": []
+ },
+ {
+  "key": "coordgrid",
+  "name": "Coordinate grid",
+  "file": "tools2.js",
+  "grades": "4-5",
+  "variant_of": "gridmap",
+  "example": {
+   "k": "coordgrid",
+   "xmax": 10,
+   "ymax": 10,
+   "points": [
+    [
+     3,
+     7,
+     "A"
+    ]
+   ],
+   "plot": true
+  },
+  "opened": true,
+  "ms": 1103,
+  "errors": [],
+  "window": true,
+  "pieces": 0,
+  "dock": {
+   "layout": "auto",
+   "docked": true,
+   "side": "r",
+   "zoom": true,
+   "zoomed": true,
+   "z": 0.9608481624853835,
+   "hole": {
+    "w": 522,
+    "h": 293.6249706772411,
+    "x": 12,
+    "y": 205.18751466137945
+   },
+   "top": false,
+   "hook": true
+  },
+  "scale": 0.339544,
+  "title": "Coordinate grid: tap a point to plot it",
+  "rect": [
+   554,
+   8,
+   464,
+   325
+  ],
+  "inView": true,
+  "docked": true,
+  "innerV": true,
+  "innerH": false,
+  "xSize": 15,
+  "settings": true,
+  "buttons": 3,
+  "buttonsBelowFold": 3,
+  "minBtn": 22,
+  "hidden": 0,
+  "valsMissing": []
+ },
+ {
+  "key": "tally",
+  "name": "Tally chart",
+  "file": "tools2.js",
+  "grades": "K-3",
+  "variant_of": null,
+  "example": {
+   "k": "tally",
+   "cats": [
+    "red",
+    "blue",
+    "green"
+   ],
+   "counts": [
+    7,
+    4,
+    9
+   ]
+  },
+  "opened": true,
+  "ms": 922,
+  "errors": [],
+  "window": true,
+  "pieces": 0,
+  "dock": {
+   "layout": "auto",
+   "docked": true,
+   "side": "r",
+   "zoom": true,
+   "zoomed": true,
+   "z": 0.9608481624853835,
+   "hole": {
+    "w": 522,
+    "h": 293.6249706772411,
+    "x": 12,
+    "y": 205.18751466137945
+   },
+   "top": false,
+   "hook": true
+  },
+  "scale": 0.339544,
+  "title": "Tally chart: tap + to add a mark",
+  "rect": [
+   554,
+   8,
+   465,
+   405
+  ],
+  "inView": true,
+  "docked": true,
+  "innerV": false,
+  "innerH": false,
+  "xSize": 24,
+  "settings": true,
+  "buttons": 9,
+  "buttonsBelowFold": 0,
+  "minBtn": 36,
+  "hidden": 1,
+  "valsMissing": []
+ },
+ {
+  "key": "pictogram",
+  "name": "Picture graph",
+  "file": "tools2.js",
+  "grades": "1-3",
+  "variant_of": "barchart",
+  "example": {
+   "k": "pictogram",
+   "cats": [
+    "Mon",
+    "Tue"
+   ],
+   "vals": [
+    6,
+    4
+   ],
+   "key": 2
+  },
+  "opened": true,
+  "ms": 954,
+  "errors": [],
+  "window": true,
+  "pieces": 0,
+  "dock": {
+   "layout": "auto",
+   "docked": true,
+   "side": "r",
+   "zoom": true,
+   "zoomed": true,
+   "z": 0.9608481624853835,
+   "hole": {
+    "w": 522,
+    "h": 293.6249706772411,
+    "x": 12,
+    "y": 205.18751466137945
+   },
+   "top": false,
+   "hook": true
+  },
+  "scale": 0.339544,
+  "title": "Picture graph: drag along a row, tap 2 rows to compare",
+  "rect": [
+   554,
+   8,
+   464,
+   232
+  ],
+  "inView": true,
+  "docked": true,
+  "innerV": false,
+  "innerH": false,
+  "xSize": 15,
+  "settings": true,
+  "buttons": 4,
+  "buttonsBelowFold": 0,
+  "minBtn": 22,
+  "hidden": 1,
+  "valsMissing": []
+ },
+ {
+  "key": "picturegraph",
+  "name": "Picture graph",
+  "file": "tools2.js",
+  "grades": "1-3",
+  "variant_of": "barchart",
+  "example": {
+   "k": "picturegraph",
+   "cats": [
+    "A",
+    "B"
+   ],
+   "vals": [
+    3,
+    5
+   ]
+  },
+  "opened": true,
+  "ms": 1284,
+  "errors": [],
+  "window": true,
+  "pieces": 0,
+  "dock": {
+   "layout": "auto",
+   "docked": true,
+   "side": "r",
+   "zoom": true,
+   "zoomed": true,
+   "z": 0.9608481624853835,
+   "hole": {
+    "w": 522,
+    "h": 293.6249706772411,
+    "x": 12,
+    "y": 205.18751466137945
+   },
+   "top": false,
+   "hook": true
+  },
+  "scale": 0.339544,
+  "title": "Picture graph: drag along a row, tap 2 rows to compare",
+  "rect": [
+   554,
+   8,
+   464,
+   232
+  ],
+  "inView": true,
+  "docked": true,
+  "innerV": false,
+  "innerH": false,
+  "xSize": 15,
+  "settings": true,
+  "buttons": 4,
+  "buttonsBelowFold": 0,
+  "minBtn": 22,
+  "hidden": 1,
+  "valsMissing": []
+ },
+ {
+  "key": "barchart",
+  "name": "Bar graph",
+  "file": "tools2.js",
+  "grades": "1-5",
+  "variant_of": null,
+  "example": {
+   "k": "barchart",
+   "cats": [
+    "PE",
+    "Art",
+    "Math"
+   ],
+   "vals": [
+    8,
+    6,
+    10
+   ],
+   "step": 2
+  },
+  "opened": true,
+  "ms": 938,
+  "errors": [],
+  "window": true,
+  "pieces": 0,
+  "dock": {
+   "layout": "auto",
+   "docked": true,
+   "side": "r",
+   "zoom": true,
+   "zoomed": true,
+   "z": 0.9608481624853835,
+   "hole": {
+    "w": 522,
+    "h": 293.6249706772411,
+    "x": 12,
+    "y": 205.18751466137945
+   },
+   "top": false,
+   "hook": true
+  },
+  "scale": 0.339544,
+  "title": "Bar graph: drag a bar to its number, tap 2 bars to compare",
+  "rect": [
+   554,
+   8,
+   464,
+   325
+  ],
+  "inView": true,
+  "docked": true,
+  "innerV": true,
+  "innerH": false,
+  "xSize": 15,
+  "settings": true,
+  "buttons": 4,
+  "buttonsBelowFold": 0,
+  "minBtn": 22,
+  "hidden": 1,
+  "valsMissing": []
+ },
+ {
+  "key": "bargraph",
+  "name": "Bar graph",
+  "file": "tools2.js",
+  "grades": "1-5",
+  "variant_of": "barchart",
+  "example": {
+   "k": "bargraph",
+   "cats": [
+    "A",
+    "B"
+   ],
+   "vals": [
+    4,
+    7
+   ]
+  },
+  "opened": true,
+  "ms": 1121,
+  "errors": [],
+  "window": true,
+  "pieces": 0,
+  "dock": {
+   "layout": "auto",
+   "docked": true,
+   "side": "r",
+   "zoom": true,
+   "zoomed": true,
+   "z": 0.9608481624853835,
+   "hole": {
+    "w": 522,
+    "h": 293.6249706772411,
+    "x": 12,
+    "y": 205.18751466137945
+   },
+   "top": false,
+   "hook": true
+  },
+  "scale": 0.339544,
+  "title": "Bar graph: drag a bar to its number, tap 2 bars to compare",
+  "rect": [
+   554,
+   8,
+   464,
+   325
+  ],
+  "inView": true,
+  "docked": true,
+  "innerV": true,
+  "innerH": false,
+  "xSize": 15,
+  "settings": true,
+  "buttons": 4,
+  "buttonsBelowFold": 0,
+  "minBtn": 22,
+  "hidden": 1,
+  "valsMissing": []
+ },
+ {
+  "key": "lineplot",
+  "name": "Line plot",
+  "file": "tools2.js",
+  "grades": "2-5",
+  "variant_of": null,
+  "example": {
+   "k": "lineplot",
+   "from": 0,
+   "to": 2,
+   "den": 4,
+   "data": [
+    "1/4",
+    "1/2",
+    "1/2",
+    "1 1/4"
+   ]
+  },
+  "opened": true,
+  "ms": 932,
+  "errors": [],
+  "window": true,
+  "pieces": 0,
+  "dock": {
+   "layout": "auto",
+   "docked": true,
+   "side": "r",
+   "zoom": true,
+   "zoomed": true,
+   "z": 0.9608481624853835,
+   "hole": {
+    "w": 522,
+    "h": 293.6249706772411,
+    "x": 12,
+    "y": 205.18751466137945
+   },
+   "top": false,
+   "hook": true
+  },
+  "scale": 0.339544,
+  "title": "Line plot: tap above a mark to add an X",
+  "rect": [
+   554,
+   8,
+   464,
+   298
+  ],
+  "inView": true,
+  "docked": true,
+  "innerV": false,
+  "innerH": false,
+  "xSize": 15,
+  "settings": true,
+  "buttons": 3,
+  "buttonsBelowFold": 0,
+  "minBtn": 22,
+  "hidden": 0,
+  "valsMissing": []
+ },
+ {
+  "key": "datatable",
+  "name": "Table",
+  "file": "tools2.js",
+  "grades": "1-5",
+  "variant_of": null,
+  "example": {
+   "k": "datatable",
+   "cols": [
+    "Boys",
+    "Girls"
+   ],
+   "rows": [
+    "G4",
+    "G5"
+   ],
+   "data": [
+    [
+     12,
+     14
+    ],
+    [
+     11,
+     "?"
+    ]
+   ],
+   "answers": [
+    15
+   ]
+  },
+  "opened": true,
+  "ms": 895,
+  "errors": [],
+  "window": true,
+  "pieces": 0,
+  "dock": {
+   "layout": "auto",
+   "docked": true,
+   "side": "r",
+   "zoom": true,
+   "zoomed": true,
+   "z": 0.9608481624853835,
+   "hole": {
+    "w": 522,
+    "h": 293.6249706772411,
+    "x": 12,
+    "y": 205.18751466137945
+   },
+   "top": false,
+   "hook": true
+  },
+  "scale": 0.339544,
+  "title": "Table: tap 2 cells to compare",
+  "rect": [
+   554,
+   8,
+   464,
+   393
+  ],
+  "inView": true,
+  "docked": true,
+  "innerV": false,
+  "innerH": false,
+  "xSize": 29,
+  "settings": true,
+  "buttons": 3,
+  "buttonsBelowFold": 0,
+  "minBtn": 43,
+  "hidden": 1,
+  "valsMissing": []
+ },
+ {
+  "key": "patternmaker",
+  "name": "Pattern maker",
+  "file": "tools2.js",
+  "grades": "PK-2",
+  "variant_of": null,
+  "example": {
+   "k": "patternmaker",
+   "pattern": "ABB",
+   "blanks": 2
+  },
+  "opened": true,
+  "ms": 1041,
+  "errors": [],
+  "window": true,
+  "pieces": 0,
+  "dock": {
+   "layout": "auto",
+   "docked": true,
+   "side": "r",
+   "zoom": true,
+   "zoomed": true,
+   "z": 0.9608481624853835,
+   "hole": {
+    "w": 522,
+    "h": 293.6249706772411,
+    "x": 12,
+    "y": 205.18751466137945
+   },
+   "top": false,
+   "hook": true
+  },
+  "scale": 0.339544,
+  "title": "Pattern maker: what comes next?",
+  "rect": [
+   554,
+   8,
+   464,
+   285
+  ],
+  "inView": true,
+  "docked": true,
+  "innerV": false,
+  "innerH": false,
+  "xSize": 15,
+  "settings": true,
+  "buttons": 10,
+  "buttonsBelowFold": 0,
+  "minBtn": 22,
+  "hidden": 3,
+  "valsMissing": []
+ },
+ {
+  "key": "ruletable",
+  "name": "Rule table",
+  "file": "tools2.js",
+  "grades": "2-5",
+  "variant_of": null,
+  "example": {
+   "k": "ruletable",
+   "rule": "× 4",
+   "inputs": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  "opened": true,
+  "ms": 1275,
+  "errors": [],
+  "window": true,
+  "pieces": 0,
+  "dock": {
+   "layout": "auto",
+   "docked": true,
+   "side": "r",
+   "zoom": true,
+   "zoomed": true,
+   "z": 0.9608481624853835,
+   "hole": {
+    "w": 522,
+    "h": 293.6249706772411,
+    "x": 12,
+    "y": 205.18751466137945
+   },
+   "top": false,
+   "hook": true
+  },
+  "scale": 0.339544,
+  "title": "Rule table: tap ? to show",
+  "rect": [
+   554,
+   8,
+   464,
+   233
+  ],
+  "inView": true,
+  "docked": true,
+  "innerV": false,
+  "innerH": false,
+  "xSize": 15,
+  "settings": true,
+  "buttons": 4,
+  "buttonsBelowFold": 0,
+  "minBtn": 22,
+  "hidden": 5,
+  "valsMissing": []
+ },
+ {
+  "key": "functionmachine",
+  "name": "Function machine",
+  "file": "tools2.js",
+  "grades": "2-5",
+  "variant_of": null,
+  "example": {
+   "k": "functionmachine",
+   "input": 7,
+   "rules": [
+    "× 6"
+   ],
+   "output": "?",
+   "answer": 42
+  },
+  "opened": true,
+  "ms": 952,
+  "errors": [],
+  "window": true,
+  "pieces": 0,
+  "dock": {
+   "layout": "auto",
+   "docked": true,
+   "side": "r",
+   "zoom": true,
+   "zoomed": true,
+   "z": 0.9608481624853835,
+   "hole": {
+    "w": 522,
+    "h": 293.6249706772411,
+    "x": 12,
+    "y": 205.18751466137945
+   },
+   "top": false,
+   "hook": true
+  },
+  "scale": 0.339544,
+  "title": "Function machine: tap ? to show",
+  "rect": [
+   554,
+   8,
+   464,
+   187
+  ],
+  "inView": true,
+  "docked": true,
+  "innerV": false,
+  "innerH": false,
+  "xSize": 15,
+  "settings": true,
+  "buttons": 1,
+  "buttonsBelowFold": 0,
+  "minBtn": 22,
+  "hidden": 1,
+  "valsMissing": []
+ }
+]
