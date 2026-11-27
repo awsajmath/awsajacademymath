@@ -128,3 +128,21 @@
 - [practice-level] warm4 box 3: "Find 10% of 350" (percent of an amount, G6/Y6) -> 6,432 − 2,519 = 3,913 (G4)
 - [support] support cards on 20 problems + 4 warm4_guides (each with tools and a support card: cube towers, take the difference off, share equally); tools preloaded (compare bars with each item's two answers, part-whole bar of the sum, equal-parts bar and array for multiples, QR notes for the shopping rows, conversion km-m, column 6,432 − 2,519, rounding line)
 - answers all recomputed (6; a; 10; 26 13 17; 12 12 24; QR 2 QR 1; 16 8 12; 19 32; a; False 17 23; 12 6 11; 8 8 16; 6 12; 14 26; 2 pairs; QR 3 QR 6; 480 g; 120 64; 4 9; 10 20): correct. No CCSS gaps listed. audit 0, check_layout 0 FAIL.
+
+## G5_Translations
+- [repeat] exit[0] "(2, 3) translated 4 right and 5 down" was the same item as I Do 3 -> "(1, 4) translated 3 right and 6 down" (4, −2); exit note and guide exit line updated
+- [repeat] warm4 box 2: "Write the coordinates of A" (coordinates = today's domain, also Check A) -> "7 m = ___ cm" (700, measurement); strands, warm tier2, guide Rotate updated
+- [practice-level] warm4 box 4: 3.6 × 4 (decimal × whole, G5) -> 4,750 + 2,368 = 7,118 (G4)
+- [wording-sped-ell] wedo[0] "Is Tiny right? Explain." -> "Circle Yes or No. Explain."
+- [layout-fill] tried bigger draw-on grids (sized k 7 -> 10, 8.5): We Do 4 then dropped to "slides only (Extra Practice PDF full)" -> kept the original size (k 7); all problems on the sheet or Extra Practice
+- [support] support cards on 20 problems + 4 warm4_guides (each with tools and a support card: counters slid on a floor grid, tracing paper); tools preloaded (number line −5 to 6 with the x or y jump, coordinate grid for first-quadrant items, grid paper for 4-quadrant items, conversion m-cm, bar of 180, column 4,750 + 2,368)
+- [tools] the coordgrid tool has no negative axes (no xmin/ymin), so 4-quadrant items open 10 by 10 grid paper (see Needs shared fix)
+- answers all recomputed (P (2, −3); −1; slide; 5 right 2 up; (0, −2) (2, −2) (0, 1); (6, −2); No 4 and 4; rectangle; axes; B D; 5 right; (1, 1); triangle; a; 5 right 4 up; F T F; (−2, 1) (−2, −3) (2, −2) (2, 0); (3, 1); (4, −2); 4 right 3 down): correct. audit 0, check_layout 0 FAIL.
+
+## G5_Volume_counting_cubes
+- [repeat] warm4 box 2: area of a parallelogram (G6 area; measurement cluster of today) -> "3 minutes = ___ seconds" (180, time); strands, warm tier2, guide Rotate updated
+- [practice-level] warm4 box 4: 0.6 × 4 (decimal × whole, G5) -> 5,204 − 1,867 = 3,337 (G4)
+- [wording-sped-ell] wedo[2] "Is Tiny right? Explain." -> "Circle Yes or No. Explain."; youdo[6] "How many cubes fill the box?" -> "Find how many cubes fill the box."
+- [tools] 3 stacked-solid items had the generic {"k": "cube"}; check C a bare multchart -> volume explorer per level (3 × 2 × 1, 2 × 2 × 1, ...) and multchart column 3 row 12
+- [support] support cards on 20 problems + 4 warm4_guides (each with tools and a support card: build 1 layer, stack layers, build stacked solids level by level); tools preloaded (volume explorer l × w × h of each cuboid, layer arrays, conversion min-s, quarters of 12, column 5,204 − 1,867)
+- answers all recomputed (6; 12; 36; 18; 12; 24; 20; 14; No 18; 8; 12; A; 30; 13; T F T; 60; e.g. 4 × 3 × 2; 18; 7): correct. No CCSS gaps listed. audit 0, check_layout 0 FAIL.

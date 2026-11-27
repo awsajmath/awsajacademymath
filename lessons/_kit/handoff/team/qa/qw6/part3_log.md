@@ -151,3 +151,28 @@
 
 ## Note (all lessons above)
 - [support] lead note 27 Nov: the renderer reads warm-up box notes from L["warm4"][i]["guide"] only -> every def above now also sets `for w, g in zip(L["warm4"], L["warm4_guides"]): w["guide"] = g` after L["warm4_guides"]; all lessons re-rendered in the final pass.
+
+## G5_Use_ratio_language
+- [repeat] warm4 box 3 "Circle a common factor of 12 and 18" practises what the lesson builds on (check C is a common factor of 10 and 15) -> "Round 6,750 to the nearest 1,000." (7,000)
+- [practice-level] warm4 box 4: 3.6 × 4 (decimal ×, G5) -> "Circle the greater number: 0.8 or 0.75." (0.8, G4)
+- [teacher-notes] guide strand list (division, decimals, angles, factors) did not match the warm-up order -> division, angles, rounding, decimals; warm tools note updated
+- [wording-sped-ell] We Do 3 "Use ratio words." -> "Complete the sentence with ratio words."; We Do 4 "Which sentence matches? Circle 1 answer." -> "Circle the sentence that matches."; You Do 7 and exit 2 "How many red cubes ...?" -> "Find the number of red cubes."; check B slide "How many groups of 3?" -> "Count the groups of 3."
+- [support] support cards on all 20 problems (counters sorted into cups with the same mix until none are left; double number line built group by group) + 4 warm4_guides (also set on L["warm4"][i]["guide"])
+- answers recomputed (3, 4, 5; 4 apples / 2 pears both ways; 1 blue : 2 orange; 2 squares : 1 circle; 2 red : 3 blue; 8, 12; 1 red : 2 blue; a); 1 red : 3 yellow; 5 blue : 2 green both ways; 1 star : 2 circles; 2 purple : 1 green; 6, 9, 12; True; 4; 3 boys : 2 girls; 2 red : 1 yellow; 4; warm 9, 180, 7,000, 0.8): correct.
+
+## G5_Write_and_interpret_numerical_expressions
+- [tools] no problem had a tools row (0 tools in the lesson) -> every problem pre-loads bar models with its numbers (first step as a part-whole bar, then equal bars × n or a share ÷ n; "times as large" as n equal bars)
+- [omission] exit: exit 2 (2 × (3,456 + 128), times as large) was pushed to Extra Practice -> dropped wide=True on both exits; both on the exit ticket
+- [practice-level] warm4 box 3: 2.5 × 10 (decimal × 10, G5) -> "Round 4,850 to the nearest 100." (4,900); warm guide strands updated
+- [wording-sped-ell] check C, We Do 3, You Do 3, You Do 6 "Which ...?" -> "Circle ..."; You Do 8 "Is Tiny correct?" -> "+ Circle Yes or No."
+- [support] support cards on all 21 problems (cube towers: the first step is one tower in a cup = the ( ), then n towers the same or shared into n parts; bars for "times as large" without working it out) + 4 warm4_guides (also set on L["warm4"][i]["guide"])
+- answers recomputed (24, 18, 4 + 5, 2 × (8 + 7), 3 times, 4 × (10 − 3), (6 + 9) ÷ 3, B, half as large, 3 × (4 + 5), 6 × (9 − 2), B, subtract 6 from 15 then multiply by 2, 4, A, (12 + 8) ÷ 4 = 5, No 3 × (1,250 + 375), 5 × (9 + 6), 2 times; warm 9, 23, 4,900, 4,355): correct.
+
+## Needs shared fix
+- lessons/player/tools2.js `coordgrid`: no negative axes (only 0..xmax, 0..ymax). The 4-quadrant lessons (Read and plot points in four quadrants, Reflections, Solve problems with coordinates) pre-load x and y number lines instead. Proposed: add `xmin` / `ymin` (e.g. −6) so `{"k": "coordgrid", "xmin": -6, "xmax": 6, "ymin": -6, "ymax": 6, "points": [[-3, 2, "A"]]}` draws 4 quadrants.
+- lessons/_kit/render_site.py: reads warm-up box notes only from L["warm4"][i]["guide"], not L["warm4_guides"] (worked around in every def per the lead's note). Proposed: `w.get('guide') or (L.get('warm4_guides') or [None]*4)[i]`.
+- lessons/_kit/render_sheet2.py exit placement (`_main`, exits fitter): a tall second exit (G5_Primes_to_100 factor tree for 30) is moved to Extra Practice although the half-page exit ticket has room beside exit 1; also any `wide=True` or `multistep=True` exit pushes exit 2 off. Proposed: try exits side by side at the exit's own size before moving one.
+- lessons/_kit/render_sheet2.py picture sizing: pictures marked as non-write (`nc`) such as small coordinate grids (I Do in G5 four-quadrant lessons, check grids) and area rectangles (G5 Shapes same area I Do 1 / You Do 1) print 15 to 25 mm wide in cells with spare room. Proposed: a minimum picture height (e.g. 40 mm) for grid pictures, or let a def set `minpic`.
+- lessons/README.md "Fixed tool list" lists keys with no tool in lessons/player (areamodel, percentgrid, geoboard, areatiles, expression ...): they show "Coming soon". Not used in part 3 defs (replaced by column / bar model / array / decimal grid / grid).
+
+COUNTS reviewed=20 found=80 fixed=77 by type: math=0, picture-mismatch=2, count-mismatch=0, unanswerable=1, wording-sped-ell=17, teacher-notes=3, omission=9, fraction-slash=0, money=0, layout-overflow=3, layout-fill=5, layout-pages=0, work-area=0, ccss-test-type=0, spelling-style=0, repeat=10, other=0, support=20, practice-level=14, tools=16 (not fixed: Primes exit 2 on Extra Practice; small pictures in Circles and Shapes same area; partly: I Do grids in Read and plot points / Solve problems with coordinates). Support cards on every problem + 4 warm4_guides in all 20 lessons.

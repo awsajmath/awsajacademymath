@@ -15,8 +15,8 @@ CNT = lambda n, rows=None: {"k": "counters", "n": n, **({"rows": rows} if rows e
 WARM4 = [
     calc("72 ÷ 8 =", "9", "Division", "fluency"),
     Wm(big("A triangle's angles add up to {B}°."), "180", "A triangle's angles add up to ___ degrees.", "Angles", "last month"),
-    Wm(f'Circle a common factor of 12 and 18.{choices([4, 6, 9])}', "6", "Circle a common factor of 12 and 18: 4, 6 or 9.", "Factors", "last term"),
-    calc("3.6 × 4 =", "14.4", "Decimals", "last term"),
+    Wm(big("Round 6,750 to the nearest 1,000: {B}"), "7,000", "Round 6,750 to the nearest 1,000.", "Rounding", "last term"),
+    Wm(f'Circle the greater number.{choices(["0.8", "0.75"])}', "0.8", "Circle the greater number: 0.8 or 0.75.", "Decimals", "last term"),
 ]
 
 L = dict(
@@ -29,7 +29,7 @@ L = dict(
     wrm="WRM Year 6 · Spring Block 1 · Step 2",
     prereq=[
         dict(q=big("12 is {B} times as many as 4."), a="3", slide="12 is ___ times as many as 4."),
-        dict(q=wq("Count the groups.", groups([(3, BLU)], 4, r=20, per=2)), a="4", slide="How many groups of 3?"),
+        dict(q=wq("Count the groups.", groups([(3, BLU)], 4, r=20, per=2)), a="4", slide="Count the groups of 3."),
         dict(q=big("A common factor of 10 and 15 is {B}"), a="5", slide="A common factor of 10 and 15 is ___"),
     ],
     intro=dict(
@@ -55,10 +55,10 @@ L = dict(
              a="For every 2 red, there are 3 blue.", notes="Each ring has 2 red and 3 blue."),
         dict(wide=True, prompt="Complete the double number line.", svg=dnl2(["0", "1", "2", "3"], ["0", "4", None, None], ("horses", "birds")),
              a="8, 12", notes="For every 1 horse there are 4 birds: 2 horses, 8 birds; 3 horses, 12 birds."),
-        dict(prompt="Kamal says: “There is 1 more blue than red, so for every 1 red there is 1 more blue.” Use ratio words.",
+        dict(prompt="Kamal says: “There is 1 more blue than red, so for every 1 red there is 1 more blue.” Complete the sentence with ratio words.",
              svg=crow([(3, RED), (6, BLU)], r=22), work=FE("red", "blue"), a="For every 1 red, there are 2 blue.",
              notes="Ratio is not “how many more”. 3 red, 6 blue: ring 1 red with 2 blue, 3 times."),
-        dict(prompt="Which sentence matches? Circle 1 answer.", svg=crow([(2, GRN, "tri"), (8, ORANGE)], r=20),
+        dict(prompt="Circle the sentence that matches.", svg=crow([(2, GRN, "tri"), (8, ORANGE)], r=20),
              work=mc(["For every 1 triangle, there are 4 circles.", "For every 1 triangle, there are 6 circles.", "For every 4 triangles, there is 1 circle."]),
              a="a) For every 1 triangle, there are 4 circles.", notes="2 triangles and 8 circles. Divide both by 2: 1 and 4."),
     ],
@@ -75,7 +75,7 @@ L = dict(
         dict(stars=2, prompt="Tiny says: “For every 1 green, there are 2 purple.” There are 12 purple and 6 green. Circle True or False.", work=TF,
              a="True. 12 ÷ 6 = 2 and 6 ÷ 6 = 1."),
         dict(stars=3, wide=True, work=True, multistep=True,
-             prompt="For every 1 red cube, there are 3 green cubes. There are 12 green cubes. How many red cubes are there?",
+             prompt="For every 1 red cube, there are 3 green cubes. There are 12 green cubes. Find the number of red cubes.",
              a="12 ÷ 3 = 4 groups, so 4 red cubes."),
         dict(stars=3, wide=True, work=True, multistep=True,
              prompt="A class has 18 boys and 12 girls. 1. Divide both by a common factor. 2. Write the simplest “for every” sentence.",
@@ -84,12 +84,12 @@ L = dict(
     exit=[
         dict(wide=True, prompt="6 red and 3 yellow. Write the simplest sentence.", svg=crow([(6, RED), (3, YEL)], r=24), work=FE("red", "yellow"),
              a="For every 2 red, there is 1 yellow."),
-        dict(wide=True, prompt="For every red cube, there are 3 green cubes. There are 12 green cubes. How many red cubes?",
+        dict(wide=True, prompt="For every red cube, there are 3 green cubes. There are 12 green cubes. Find the number of red cubes.",
              work=fr("There are {B} red cubes."), a="4"),
     ],
 )
 L["student_intro"] = "In this lesson we will compare two amounts with ratio words: “for every ___, there are ___”."
-finish_warm(L, WARM4, "Multiplication chart for box 1; a triangle picture for box 2; factor lists for box 3; column method on grid paper for box 4.")
+finish_warm(L, WARM4, "Multiplication chart for box 1; a triangle picture for box 2; a number line 6,000 to 7,000 for box 3; decimal grids for box 4.")
 
 L["guide_src"] = "Guide D · WRM Y6 · Spring · Block 1 · Step 2 · Use ratio language"
 L["guide_url"] = "https://drive.google.com/file/d/1TyAfZjcG0JRGzs5jabkIa0Jg83vI4O_I/view"
@@ -98,7 +98,7 @@ L["guide"] = guide(
     dnm="group the objects, do not count the difference. “1 more blue” is not a ratio; “for every 1 red, there are 2 blue” is.",
     model="Objects ringed into equal “for every” groups; a double number line; divide both by a common factor to simplify.",
     avoid="The ratio symbol (:): stay in words this lesson. Additive comparison (“how many more”).",
-    strands=["division (fluency)", "decimals (last week)", "angles (last month)", "factors (last term)"],
+    strands=["division (fluency)", "angles (last month)", "rounding (last term)", "decimals (last term)"],
     checks=["12 is 3 times as many as 4.", "4 groups of 3.", "A common factor of 10 and 15 is 5."],
     gate="if students compare by “one more / one less”, stop: show a ringed set and insist on “For every ___, there are ___”.",
     vocab=[("ratio", "how two amounts compare by multiplying"), ("for every", "each time we have this many"),
@@ -188,3 +188,72 @@ attach(L, {
     ],
 })
 finish(L)
+
+
+# ---- 26 Nov additions: Visual / concrete support card on every problem + warm-up notes (qw6 part 3) ----
+from lessons import _gd
+
+
+def _S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _fe(a, an, b, bn, ga=None):
+    g = ga or 1
+    return _S([f"Put {a * g} {an} counters and {b * g} {bn} counters on the table.", f"Make cups with {a} {an} and {b} {bn} in each. Keep going until none are left.",
+               f"Every cup is the same: for every {a} {an}, there {'is' if b == 1 else 'are'} {b} {bn}."],
+              [f"Draw rings round each group of {a} {an} and {b} {bn}.", "Check: nothing is left outside a ring."], "“For every ___, there are ___. Count inside 1 ring.”",
+              [EQG(g, a + b), CNT(g * (a + b))])
+
+
+SUP = {
+    "prereq": [_S(["Make a tower of 4 cubes. Make towers of 4 until you have 12 cubes: 3 towers."], ["Draw 3 bars of 4 under a bar of 12."], "“How many times as many?”",
+                  [{"k": "barmodel", "mode": "equal", "groups": 3, "each": 4, "total": 12}]),
+               _S(["Put 12 counters into cups of 3: 4 cups."], ["Ring each group of 3."], "“Count the rings.”", [EQG(4, 3)]),
+               _S(["Make 10 and 15 counters into groups of 5: both work, nothing left."], ["List the factors of 10 and 15. Ring the one in both."], "“A common factor divides both.”",
+                  [{"k": "multchart", "col": 5}])],
+    "ido": [_S(["Put 4 red counters (apples) and 2 green counters (pears) in a row.", "Say the apples first, then the pears. Swap and say it the other way."], ["Write the 2 sentences under the picture."],
+               "“The first word gets the first number.”", [CNT(6)]),
+            _fe(1, "blue", 2, "orange", 4), _fe(2, "squares", 1, "circle", 6)],
+    "wedo": [_fe(2, "red", 3, "blue", 3),
+             _S(["Put 1 horse cube with 4 bird counters. Add another horse and 4 birds, and another.", "Count: 1 and 4, 2 and 8, 3 and 12."], ["Write the numbers on the double number line."],
+                "“Every step adds 1 horse and 4 birds.”", [{"k": "ruletable", "rule": "× 4", "inputs": [1, 2, 3]}, EQG(3, 5)]),
+             _fe(1, "red", 2, "blue", 3), _fe(1, "triangle", 4, "circles", 2)],
+    "youdo": [_fe(1, "red", 3, "yellow", 3),
+              _S(["Put 5 blue and 2 green counters in a row.", "Say blue first, then green first."], ["Write both sentences."], "“Swap the words, swap the numbers.”", [CNT(7)]),
+              _fe(1, "star", 2, "circles", 3), _fe(2, "purple", 1, "green", 5),
+              _S(["Put 1 red cube with 3 green. Add groups: 2 and 6, 3 and 9, 4 and 12."], ["Write the numbers on the double number line."], "“Add 3 green for each red.”",
+                 [{"k": "ruletable", "rule": "× 3", "inputs": [1, 2, 3, 4]}]),
+              _fe(2, "purple", 1, "green", 6),
+              _S(["Put 12 green cubes into groups of 3: 4 groups.", "Each group has 1 red cube: 4 red."], ["Draw 4 rings: 3 green and 1 red in each."], "“How many groups of 3?”", [EQG(4, 4)]),
+              _fe(3, "boys", 2, "girls", 6)],
+    "exit": [_fe(2, "red", 1, "yellow", 3),
+             _S(["Put 12 green cubes into groups of 3: 4 groups, 1 red each."], ["Draw the 4 groups."], "“1 red for every 3 green.”", [EQG(4, 4)])],
+}
+for _k, _lst in SUP.items():
+    assert len(_lst) == len(L[_k]), (_k, len(_lst), len(L[_k]))
+    for _p, _s in zip(L[_k], _lst):
+        _p["guide"] = _p["guide"] + _gd(support=_s)
+
+L["warm4_guides"] = [
+    _gd(intro="We divide 72 by 8.", steps=["Think: 8 times what is 72?", "8 × 9 = 72.", "Write 9."], point="Division undoes multiplication: 72 in groups of 8.", ell="Frame: “72 divided by 8 is ___.”",
+        tier2="Read down the 8 column of the chart.", watch="Writing 8. Response: “Check: 8 × 8 = 64.”", tools=[{"k": "multchart", "col": 8, "hit": [9, 8]}],
+        support=_S(["Make groups of 8 from 72 cubes: 9 groups."], ["Draw a bar of 72 in groups of 8."], "“How many 8s make 72?”",
+                   [{"k": "barmodel", "mode": "group", "total": 72, "each": 8, "groups": "?", "answer": 9}])),
+    _gd(intro="We recall the angles in a triangle.", steps=["Tear the 3 corners.", "They make a straight line.", "180°."], point="The 3 angles fit on a straight line, a half turn.",
+        ell="Frame: “The angles add up to 180°.”", tier2="Use the angle tool at 180.", watch="Writing 360. Response: “That is 4 corners.”", tools=[{"k": "angle", "deg": 180}],
+        support=_S(["Tear the 3 corners off a paper triangle. Put them side by side on a ruler edge."], ["Draw the 3 angles on a straight line."], "“3 corners make a straight line.”", [{"k": "angle", "deg": 180}])),
+    _gd(intro="We round to the nearest 1,000.", steps=["6,750 is between 6,000 and 7,000.", "Look at the hundreds: 7.", "Round up: 7,000."], point="6,750 is past the halfway point 6,500, so it is nearer 7,000.",
+        ell="Frame: “6,750 is nearer ___.”", tier2="Use the number line.", watch="Writing 6,000. Response: “Is it past 6,500?”",
+        tools=[{"k": "numberline", "from": 6000, "to": 7000, "step": 100, "labels": "all", "marks": [6500, 6750]}],
+        support=_S(["Build 6,750 with base-10. Is it nearer 6 or 7 thousands?"], ["Draw the line 6,000 to 7,000. Mark 6,500 and 6,750."], "“Which thousand is it nearer?”",
+                   [{"k": "numberline", "from": 6000, "to": 7000, "step": 100, "labels": "all", "marks": [6500, 6750]}])),
+    _gd(intro="We compare decimals.", steps=["0.8 = 0.80.", "80 hundredths and 75 hundredths.", "Circle 0.8."], point="0.8 is 8 tenths, which is 80 hundredths, more than 75 hundredths.",
+        ell="Frame: “0.8 is greater than 0.75.”", tier2="Shade both on decimal grids.", watch="Circling 0.75 (more digits). Response: “Compare the tenths first.”",
+        tools=[{"k": "decimalgrid", "shaded": 80}, {"k": "compare", "a": 0.8, "b": 0.75}],
+        support=_S(["Shade 0.8 and 0.75 on 2 hundred grids. 0.8 covers more."], ["Put both on a place value chart: 8 tenths and 7 tenths."], "“Compare the tenths first.”",
+                   [{"k": "decimalgrid", "shaded": 80}, {"k": "decimalgrid", "shaded": 75}])),
+]
+for w, g in zip(L["warm4"], L["warm4_guides"]): w["guide"] = g

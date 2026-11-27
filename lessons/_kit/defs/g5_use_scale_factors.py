@@ -8,6 +8,7 @@ from defs._yb42 import (_gd, fr, frs, big, calc, Wm, vis, lines, yes_no, mc, tf_
                         finish)
 from defs._yb42_g5 import gshape, rect_cells, rtable, two_rects, lrect, SHAPE, SHAPE2
 import svg
+from defs._yb13 import sized
 
 GRID = lambda c, r: {"k": "grid", "cols": c, "rows": r}
 RT = lambda rule, ins: {"k": "ruletable", "rule": rule, "inputs": ins}
@@ -55,7 +56,7 @@ L = dict(
     ],
     wedo=[
         dict(wide=True, multistep=False, prompt="Enlarge the shape by scale factor 2. Draw it on the grid.",
-             svg=gshape(L_SHAPE, 9, 5, cell=30, at=(1, 0)), work="", a="An L shape: each side × 2 (2, 4, 4, 2, 2, 2 squares)."),
+             svg=sized(gshape(L_SHAPE, 9, 5, cell=30, at=(1, 0)), 4.5), work="", a="An L shape: each side × 2 (2, 4, 4, 2, 2, 2 squares)."),
         dict(wide=True, prompt="Rectangle A is enlarged to make rectangle B. Find the scale factor.",
              svg=two_rects(("3 cm", "2 cm", 60, 40, "A", SHAPE), ("9 cm", "6 cm", 180, 120, "B", SHAPE2)),
              work=fr("The scale factor is {B}"), a="3 (3 × 3 = 9, 2 × 3 = 6)"),
@@ -66,7 +67,7 @@ L = dict(
     ],
     youdo=[
         dict(stars=1, wide=True, multistep=False, prompt="Enlarge the rectangle by scale factor 2. Draw it on the grid.",
-             svg=gshape(rect_cells(3, 1), 11, 4, cell=30, at=(1, 1)), work="", a="A rectangle 6 by 2 squares."),
+             svg=sized(gshape(rect_cells(3, 1), 11, 4, cell=30, at=(1, 1)), 3.5), work="", a="A rectangle 6 by 2 squares."),
         dict(stars=1, prompt="A rectangle is 7 cm by 2 cm. Enlarge it by scale factor 3. Complete the table.",
              svg=rtable(["length", "width"], ["7 cm", "2 cm"], [None, None], sf=3), work="", a="21 cm. 6 cm."),
         dict(stars=1, wide=True, prompt="Complete each sentence.",
@@ -217,3 +218,82 @@ for p, g in zip(L["exit"], [
 ]): p["guide"] = g
 big_boxes(L)
 finish(L)
+
+
+# ---------- 26 Nov: Visual / concrete support card on every problem + warm-up guides (QA qw6 part 4)
+def _S(c, v, s, t, i=None):
+    return dict(concrete=c, visual=v, say=s, tools=t, **({"ideas": i} if i else {}))
+def _EN(l, w, k, unit="squares"):
+    return _S([f"Build a {l} by {w} rectangle with square tiles.", f"Build it again with every side {k} times as long: {l * k} by {w * k}.", "Lay the 2 shapes side by side: same shape, bigger."],
+              [f"Draw {l} by {w} on squared paper.", f"Count each new side: {l} × {k} = {l * k}, {w} × {k} = {w * k}. Draw it."],
+              f"“Every side × {k}: the same shape, {k} times as long.”", [GRID(l * k + 3, w * k + 2), RT(f"× {k}", [l, w])])
+def _SF(a, b, a2, b2, unit="cm"):
+    k = a2 // a
+    return _S([f"Cut paper strips {a} and {a2} long (1 square = 1 {unit}). How many short strips fit along the long one? {k}.", f"Check the other side: {b} × {k} = {b2}."],
+              [f"Bar model: {a2} split into parts of {a}: {k} parts.", f"Write {a} × ? = {a2}."], "“How many times as long? That is the scale factor.”",
+              [{"k": "barmodel", "mode": "group", "total": a2, "each": a, "groups": k}, RT(f"× {k}", [a, b])])
+_SUP = {
+    "prereq": [
+        _S(["Build a tower of 5 cubes. Build 3 towers of 5 and stack them: 15."], ["Bar model: 3 parts of 5."], "“3 times as big: 3 lots of 5.”", [{"k": "barmodel", "mode": "equal", "groups": 3, "each": 5, "total": 15}]),
+        _S(["Share 24 counters into 4 groups: 6 each."], ["Multiplication chart: read down column 4 to 24."], "“4 times what is 24?”", [{"k": "equalgroups", "groups": 4, "each": 6, "total": 24}]),
+        _S(["Trace the top of the rectangle with a finger, counting squares: 3.", "Trace down the side: 2."], ["Number the squares along each side."], "“Count along one side only.”", [GRID(5, 4)]),
+    ],
+    "ido": [
+        _EN(2, 1, 3),
+        _SF(1, 1, 4, 4, "square"),
+        _S(["Cut strips 6 cm and 5 cm. Make each 4 times as long by laying 4 strips end to end.", "Measure: 24 cm and 20 cm."], ["Ratio table: original row × 4 = new row."],
+           "“Same × for every side.”", [RT("× 4", [6, 5]), {"k": "barmodel", "mode": "equal", "groups": 4, "each": 6, "total": 24}]),
+    ],
+    "wedo": [
+        _S(["Build the L with 3 tiles.", "Replace each tile with a 2 by 2 block of tiles: the new L.", "Count each side: 2, 4, 4, 2, 2, 2."], ["Go round the L on squared paper. Double each side as you draw."],
+           "“Go round the shape. Double each side.”", [GRID(9, 5)]),
+        _SF(3, 2, 9, 6),
+        _S(["Make a 4-cube tower. Make it 3 times as tall: 12 cubes.", "Now add 3 cubes to a 4-cube tower: 7. Not 3 times as tall."], ["Bar model: 3 parts of 4 = 12. Compare with 4 + 3 = 7."],
+           "“Times as long means multiply.”", [{"k": "barmodel", "mode": "equal", "groups": 3, "each": 4, "total": 12}]),
+        _S(["Cut a 12 cm strip. Lay 1 whole strip, then fold another in half and add it: 18 cm."], ["Bar model: 12 and half of 12 (6). 12 + 6 = 18."], "“1 and a half lots of 12.”",
+           [{"k": "barmodel", "mode": "partwhole", "whole": 18, "parts": [12, 6]}]),
+    ],
+    "youdo": [
+        _EN(3, 1, 2),
+        _S(["Cut strips 7 cm and 2 cm. Make each 3 times as long (3 strips end to end).", "Measure: 21 cm and 6 cm."], ["Ratio table: 7 × 3, 2 × 3."], "“Same × for every side.”", [RT("× 3", [7, 2])]),
+        _S(["Show a strip and a strip 3 times as long. Say: “3 times as long: scale factor 3.”"], ["Draw 1 bar and a bar of 3 copies."], "“The times number is the scale factor.”",
+           [{"k": "barmodel", "mode": "equal", "groups": 3, "each": 1, "total": 3}]),
+        _SF(5, 2, 20, 8),
+        _S(["Make a 4-cube tower 3 times as tall: 12 cubes."], ["Bar model: 3 parts of 4."], "“× 3, not + 3.”", [{"k": "barmodel", "mode": "equal", "groups": 3, "each": 4, "total": 12}]),
+        _S(["Build 2 by 1 with tiles. Build each choice. Can you make it by copying 2 by 1 the same number of times both ways?"], ["For each choice: length ÷ 2 and width ÷ 1. Same number?"],
+           "“Both sides need the same scale factor.”", [GRID(12, 6), RT("× 2", [2, 1])]),
+        _S(["Cut a 30 cm strip into 5 equal parts: 6 cm. Cut a 15 cm strip into 5: 3 cm."], ["Ratio table: new row ÷ 5 = original row."], "“Go back: divide.”",
+           [{"k": "barmodel", "mode": "share", "total": 30, "groups": 5, "each": 6}, RT("× 5", [6, 3])]),
+        _S(["Lay string around a 4 by 2 tile rectangle: 12. Around 12 by 6: 36.", "36 is 3 times 12."], ["Draw A and B. Add the 4 sides of each."], "“Every side × 3, so the perimeter × 3.”",
+           [GRID(14, 8), RT("× 3", [4, 2, 12])]),
+    ],
+    "exit": [
+        _S(["Cut strips 5 cm and 3 cm. Lay 4 of each end to end: 20 cm and 12 cm."], ["Ratio table: 5 × 4, 3 × 4."], "“Every side × 4.”", [RT("× 4", [5, 3])]),
+        _S(["Cut a 9 cm strip into 3 equal parts: 3 cm."], ["Bar of 9 in 3 parts."], "“Go back: divide by 3.”", [{"k": "barmodel", "mode": "share", "total": 9, "groups": 3, "each": 3}]),
+    ],
+}
+for _k, _rows in _SUP.items():
+    assert len(_rows) == len(L[_k]), (_k, len(_rows), len(L[_k]))
+    for _p, _s in zip(L[_k], _rows):
+        _p["guide"] = _p["guide"] + _gd(support=_s)
+L["warm4_guides"] = [
+    _gd(intro="In this box we multiply 7 by 6.", steps=["Think 7 × 5 = 35.", "Add one more 7: 42."], point="6 sevens is 5 sevens and 1 more seven.",
+        ell="Frame: “7 times 6 is ___.”", tier2="Multiplication chart, column 6.", watch="Writing 36 or 48. Response: “5 sevens and 1 more seven.”", tools=[{"k": "multchart", "col": 6, "hit": [7, 6]}],
+        support=_S(["Make 7 rows of 6 counters.", "Count 5 columns of 7 (35), then 1 more column (7): 42."], ["Draw a 7 by 6 array split after 5 columns."], "“5 sevens and 1 seven.”",
+                   [{"k": "array", "rows": 7, "cols": 6, "split": 5}])),
+    _gd(intro="In this box we write 2 fifths as a decimal.", steps=["1 fifth = 2 tenths.", "2 fifths = 4 tenths.", "0.4."], point="A fifth is 2 tenths, so 2 fifths is 4 tenths: 0.4.",
+        ell="Frame: “2 fifths is ___.”", tier2="Fraction strips: fifths under tenths.", watch="Writing 0.25 or 2.5. Response: “How many tenths make 2 fifths?”",
+        tools=[{"k": "fractionlines", "dens": [5, 10], "marks": ["2/5"]}],
+        support=_S(["Lay 2 fifth strips under tenth strips.", "They match 4 tenths: 0.4."], ["Draw a bar in 5 parts and one in 10 parts. Shade 2 fifths and 4 tenths."], "“2 fifths = 4 tenths.”",
+                   [{"k": "fractionlines", "dens": [5, 10], "marks": ["2/5", "4/10"]}, {"k": "decimalgrid", "grid": 10, "shaded": 4}])),
+    _gd(intro="In this box we find the area of a 6 cm by 4 cm rectangle.", steps=["4 rows of 6 squares.", "6 × 4 = 24.", "24 square cm."], point="Area counts the squares inside: 4 rows of 6.",
+        ell="Frame: “The area is ___ square cm.”", tier2="Square tiles.", watch="Writing 20 (the perimeter). Response: “Inside or around?”", tools=[{"k": "array", "rows": 4, "cols": 6, "showTotal": True}],
+        support=_S(["Lay square tiles in 4 rows of 6.", "Count: 24."], ["Draw 6 by 4 on squared paper. 6 × 4 = 24."], "“Area is inside: count the squares.”", [{"k": "array", "rows": 4, "cols": 6}])),
+    _gd(intro="In this box we multiply 324 by 6.", steps=["4 × 6 = 24: write 4, exchange 2 tens.", "2 tens × 6 = 12, + 2 = 14: write 4, exchange 1.", "3 hundreds × 6 = 18, + 1 = 19: 1,944."],
+        point="We multiply each place by 6 and exchange 10 of a place for 1 of the next.", ell="Frame: “324 times 6 is ___.”", tier2="Place value counters: 6 rows of 324.",
+        watch="Writing 1,824 (lost exchanged digits). Response: “Add the exchanged tens.”", tools=[{"k": "column", "op": "x", "a": 324, "b": 6}],
+        support=_S(["Make 324 with place value counters 6 times.", "Put each place together and exchange: 1,944."], ["Area model: 300, 20, 4 across, 6 down.", "1,800 + 120 + 24 = 1,944."],
+                   "“Multiply each place, then add.”", [{"k": "pvchart", "digits": 324, "cols": ["Th", "H", "T", "O"]}, {"k": "column", "op": "x", "a": 324, "b": 6}])),
+]
+for _w, _g in zip(L["warm4"], L["warm4_guides"]):
+    _w["guide"] = _g
