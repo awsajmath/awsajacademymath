@@ -38,7 +38,7 @@
 ## G3_Estimate_on_a_number_line_to_10000
 - [money] warm4 box 4: "QR 2.35" with coins drawn "0.25", "0.10" (G3 has no decimals) -> coins drawn "25 dh", "10 dh"; frame "QR ___ and ___ dh"; answer "QR 2 and 35 dh"; slide text without decimals
 - [practice-level] warm4 box 3: not-shaded fraction of a bar of 10 (tenths are G4) -> bar of 8 equal parts, 5 shaded: 3/8 (renders stacked)
-- [omission] We Do 3 and We Do 4 were both dropped from print (Extra Practice full) -> I Do 1 / I Do 2 and We Do 1 / We Do 2 lines made half-width (W 440), exits not wide (both exits now on page 5, exit 2 was on Extra Practice); We Do 3 now prints
+- [omission] We Do 3 and We Do 4 were both dropped from print (Extra Practice full) -> We Do 1 / We Do 2 lines made half-width (W 440) and paired, exits not wide (both exits now on page 5, exit 2 was on Extra Practice); We Do 3 now prints
 - [omission] We Do 4 (end point 8,000 from midpoint 4,000) still slides only -> not fixed: the Extra Practice rows (We Do 4 352 px, ★ 321, ★ / ★★ pair 512, ★★ A B C 486, ★★★ 308) pack to 3 pages by the renderer; tried shorter left/right work, no picture, dropping the ★★★ repeat: still 3 pages. Taught on its slide.
 - [layout-fill] You Do ★★ A, B, C: "A ≈ B ≈ C ≈" frame split boxes from words (check_layout FAIL after the moves) -> 2 frames (A, B / C)
 - [tools-preload] every problem already had a number line with marks (yb12 upgrade) -> no change; warm-ups got tools (multchart 3, clock 9:45, fraction bar 8 with 5 shaded, coins QR 1, QR 1, 25 dh, 10 dh)
@@ -98,3 +98,21 @@
 - [layout-fill] Extra Practice ★ 3,412 − 1,201 chart prints small (a wide, short picture in a half cell) -> not fixed: renderer sizes it by width; still readable at 100%
 - answers recomputed (511, 5, 5, 232, 3,241, 4,040, 1,133, No 2,301, True 6,103, 215, 2,111, 4,612, 2,211, 5,001, 5,400 − 3,400 and 8,275 − 6,275, 2,107, 1,123 / 2,476, 7,269, 3,323, 7,001): all correct; crossed-out counters match the subtrahends
 - after: audit 0 missing, check_layout 0 FAIL (5 WARN), slashcheck 0
+
+## G3_Years_months_weeks_and_days
+- [omission] exit: both exits were wide, so exit 2 (is 2040 a leap year?) went to Extra Practice -> exits not wide, exit 2 frame "Gap: ___ years"; both exits on page 5
+- [other] We Do 1 and You Do ★★ compare answers "&lt;; =" and "&gt;; &lt;" showed as literal entities on the slides (slashcheck 3) -> "<; =" and ">; <"
+- [practice-level] warm4 box 4: 23 × 4 (2-digit × 1-digit is G4) -> 54 − 28 = 26 (G2 subtract); guide Rotate line and warm tier2 updated
+- [layout-overflow] warm4 boxes 1 and 2 (calc grids only 22 mm tall: check_layout 4 FAIL after the swap) -> 6 × 7 and 450 g + 300 g as fact boxes with a write-in box (no grid needed)
+- [tools-preload] check A (months in order) and We Do 2 (calendar) loaded a blank clock -> calendar (year view; September starting Monday with the Fridays 5, 12, 19 marked); conversions now load the convert tool (weeks to days rows 1 to 6, years to months), jumps of 7 / 4 on number lines, compare tools, group bar models (56 ÷ 7, 60 ÷ 12); exits had no tools -> added
+- [support-card] all 19 problems (check 3, I Do 3, We Do 4, You Do 8, exit 2): added support cards (week strips, month cards, knuckle months, calendar)
+- [support-card] warm4: added L["warm4_guides"] (multchart 6 × 7, dial scale 750 g, area tiles 6 by 3, column 54 − 28) and attached
+- answers recomputed (March, 7, 28, 21, 24, 2024 Yes, < and =, September 19 (Sept 1 is a Monday), May and July, 17, 35, 31 / 30, False, 14 / 28 / 42, 8, > and <, Yes (12 ÷ 4 = 3), sometimes true (31 + 30), 42 / 5, Yes (24 ÷ 4 = 6)): all correct
+- after: audit 0 missing, check_layout 0 FAIL (5 WARN), slashcheck 0
+
+## Needs shared fix
+- lessons/player: the `geoboard` tool key (listed in lessons/README.md "Fixed tool list") is not registered in player/tools*.js, so it would show "Coming soon"; G3_Polygons uses dot paper instead. Proposed: build `geoboard` or drop it from the README list.
+- render_sheet_weasy.py build_pdf / drop_extra: in G3_Estimate_on_a_number_line_to_10000 the Extra Practice rows pack to 3 pages, so We Do 4 is left to the slides only; number-line problems always take a full row even when not wide (picture aspect). Proposed: let a non-wide number-line problem share a row, or try dropping a later ★★ You Do before a We Do.
+- lessons.py money(): still writes G3 amounts as "QR 1.25" and coins_svg(grade="Grade 3") draws "0.25" coins (dc1 rule: no decimals in G3). The 4 money boxes fixed here draw coins with grade="Grade 2" and write "QR ___ and ___ dh" by hand until dc1 lands.
+
+COUNTS reviewed=10 found=70 fixed=67 by type: math=0, picture-mismatch=0, count-mismatch=0, unanswerable=2, wording-sped-ell=0, teacher-notes=0, omission=7, fraction-slash=0, money=4, layout-overflow=2, layout-fill=4, layout-pages=0, work-area=0, ccss-test-type=0, spelling-style=1, repeat=5, other=6, practice-level=9, tools-preload=10, support-card=20 (not fixed 3: We Do 4 print in Estimate to 10,000; Divide 3-digit page 2 half empty; Subtract Extra ★ chart prints small)
