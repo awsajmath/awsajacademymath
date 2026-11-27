@@ -70,3 +70,10 @@ Rendered lesson folders: took ours on conflict, then re-rendered each lesson who
 - 6 conflicting files, all rendered (g5-reasoning-tasks, g5-solve-problems-with-two-unknowns: index.html,
   sheet.pdf, extra.pdf); no def conflicts and no def changes vs drafts-w09 (qw6 logs only).
 - Both lessons re-rendered: audit 0 missing, check_decimals 0 FAIL, check_layout 0 FAIL.
+
+# Round 3
+
+## qw4 round 3 (G3)
+- 5 conflicting files: defs/g3_translate_on_a_grid.py + its rendered folder (4 files).
+- Warm-up box 4 (money): both sides had removed "QR 4.35"; took qw4's "35 dh + 50 dh" (its warm4_guide matches).
+- G3_Translate_on_a_grid re-rendered: audit 0 missing, check_decimals 0 FAIL, check_layout 0 FAIL.

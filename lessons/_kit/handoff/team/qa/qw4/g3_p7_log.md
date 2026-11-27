@@ -89,3 +89,22 @@
 - [support-card] warm4: added L["warm4_guides"] (column 48 + 35, 100 square 5s, clock 6:30, kg-g convert) and attached to the boxes
 - [repeat] checked: no repeated problem between I Do / We Do / You Do / exit
 - after: audit 0 missing, check_layout 0 FAIL (11 WARN), slashcheck 0
+
+## G3_Translate_on_a_grid
+- [money] warm4 box 4 "Write QR 4 and 35 dh with a decimal point. QR 4.35" (decimal, dc1 rule) -> "35 dh + 50 dh = ___ dh" (85); guide Rotate "money (last term)", warm tier2 "dirham coins"
+- [omission] exit: 2 exits with their own grids were 668 > 475 (half page), so exit 2 went to Extra Practice and Extra was full (We Do 4 and You Do ★★ "describe A to B" slides only) -> exits not wide; exit 2 now gives the coordinates ("A is at (1, 1). B is at (4, 3). Describe the translation") with no second grid; both exits on page 5, You Do ★★ back on Extra Practice
+- [omission] We Do 4 (Tiny's square) is still slides only (Extra Practice at its 2-page cap; renderer drops We Do first) -> not fixed; on the slides
+- [repeat] You Do ★★★ rectangle (1, 1), (4, 1), (4, 3), (1, 3) was the I Do 3 rectangle -> (1, 2), (3, 2), (3, 4), (1, 4), 3 right 2 up = (4, 4), (6, 4), (6, 6), (4, 6); note and tool updated
+- [layout-fill] check A grid prints tiny in its third-width cell -> grid 5 by 4 with bigger squares; still small (cell width), readable at print size -> partly fixed
+- [tools-preload] check C and both exits had no tools -> shapes2d triangle; grid map "4 right, 2 down" from (2, 5); grid map "3 right, 2 up" from (1, 1)
+- [support-card] all 20 problems (check 3, I Do 3, We Do 4, You Do 8, exit 2): added support cards (counter on a floor grid / grid mat, cut-out shape to slide, old/new point table)
+- [support-card] warm4: added L["warm4_guides"] (array 6 × 7, share bar 72 ÷ 8, grid 5 by 3 perimeter, dh coins 35 + 50) and attached to the boxes
+- after: audit 0 missing, check_layout 0 FAIL (5 WARN), slashcheck 0
+
+## Needs shared fix
+- render_sheet_weasy.exit_plan: an exit ticket over half a page silently moves exit 2 to Extra Practice (4 of 10 lessons here: 7 times-table, Checking strategies, Draw 2-D shapes, Translate). Exit problems with their own picture are laid out one per row ("cell full ex"), so 2 pictured exits rarely fit; an audit flag "exit moved to Extra" would catch it.
+- render_sheet_weasy.drop_extra: when Extra Practice hits its 2-page cap, We Do problems become slides only (Checking strategies We Do 3 and 4, Translate We Do 4) while Extra pages still have empty space; the cap check looks too strict.
+- lessons.money / coins_svg: for Grade 3 a 50 dh coin is labeled "0.50" and money() returns "QR 6.50" (decimal). Under the 27 Nov dc1 rule G3 should read "50 dh" / "QR 6 and 50 dh" (worked around in Measure by drawing the coin without grade=).
+- Several G3 lessons (Checking strategies, Find 1, 10, 100, 1,000 more or less) use 4-digit numbers from WRM Y4 although CCSS G3 place value / add-subtract is within 1,000; the lead should decide the scope.
+
+COUNTS reviewed=10 found=66 fixed=57 by type: math=0, picture-mismatch=1, count-mismatch=0, unanswerable=0, wording-sped-ell=0, teacher-notes=1, omission=8 (3 not fixed), fraction-slash=0, money=3, layout-overflow=1, layout-fill=7 (4 not or partly fixed), layout-pages=0, work-area=0, ccss-test-type=0, spelling-style=0, repeat=10, practice-level=7, tools-preload=6, support-card=20, other=2 (not fixed)
