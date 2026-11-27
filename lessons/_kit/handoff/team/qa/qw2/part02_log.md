@@ -54,3 +54,10 @@
 - [support] support cards on 22 problems + 4 warm4_guides; existing tools already pre-loaded with each problem's numbers (kept)
 - [ccss-test-type] "___ + 7 = 13 and 13 − 7 = ___" think-addition (OA Q6, listed for unbuilt Related facts): already practised by exit 2 "13 + ___ = 15, 15 − ___ = 13"; no change
 - answers recomputed: all correct. slashcheck 0. audit 0, check_layout 0 FAIL (5 pages + 2 Extra).
+
+## G1_Find_a_quarter
+- [repeat] warm4 box 3 "Is 1 half shaded?" (fractions = today's domain, same as check B) -> money "How much money? 10 dh, 5 dh, 1 dh" (16 dh)
+- [practice-level] warm4 box 4: "56 − 30 =" (2-digit minus tens, G1/G2) -> "50 − 30 =" (20, subtract tens); strands and warm tier2 updated
+- [layout-fill] page 2 holds only the Learn box (I Do starts page 3, half a page empty) -> not fixed: renderer pagination (0 FAIL)
+- [support] support cards on 22 problems + 4 warm4_guides; existing tools already pre-loaded with each problem's numbers (kept)
+- answers and picture counts recomputed: all correct. No CCSS gaps listed. slashcheck 0. audit 0, check_layout 0 FAIL (5 pages + 2 Extra).

@@ -116,3 +116,20 @@
 - [support] support cards on 20 problems + 4 warm4_guides; tools preloaded (jug with each volume and line step, number lines around each reading)
 - [other] Check prints B (full row) above A and C -> renderer box order (Needs shared fix)
 - audit 0 missing, check_layout 0 FAIL, slashcheck 0
+
+## G1_Non_unit_fractions
+- [other] warm-up box 2 "What fraction is shaded?" (1 third: last week's unit fractions, what today's lesson builds on) -> money "Count the money: 10 dh and 5 dh" (15); Rotate strands and tier2 line updated
+- [wording-sped-ell] "What fraction is shaded? / circled?" (no command verb, 8 prompts) -> "Write the shaded fraction." / "Write the circled fraction." (a longer wording pushed the sheet to 6 pages)
+- [repeat] exit 1 (square, 3 of 4 shaded) repeated I Do 1 / You Do ★ 3 quarters -> bar with 4 of 5 shaded; notes, tools and guide exit line updated
+- [tools] exit 1 and exit 2 had no tools -> fraction bars (5 / 4 shaded; thirds 1 and 2)
+- [support] support cards on 19 problems + 4 warm4_guides; tools preloaded (fraction bars with each denominator and shaded count, fraction lines with the fraction marked as {den, num}); support text passes through the def's _finish so its fractions are written in words
+- [layout-fill] I Do 1 triangle prints small above the 2 stem frames -> not fixed (planner; not a FAIL)
+- audit 0 missing, check_layout 0 FAIL, slashcheck 0
+
+## Needs shared fix
+- render_sheet2 check / box order: when one check box needs a full row it prints first, so the sheet reads C, A, B (G1_Make_equal_groups) or B, A, C (G1_Measure_in_millilitres). Proposed: keep the A, B, C order (full-row box last, or letter boxes in print order).
+- Planner caps: pictogram lessons (G1_Interpret_pictograms_1_1, G1_Make_tally_charts) leave 2 to 3 We Do / You Do problems slides-only because every pictogram takes a full row and sheet 5/5 + Extra 2/2 are full. Proposed: let pictograms with 3 or 4 rows sit in half-width cells.
+- Small pictures in half cells next to a Yes/No pair plus a frame line (symmetry Ron's pentagon, litres Kim's bucket, non-unit fractions I Do 1 triangle, same-amount QR notes): planner gives the work area the height. Proposed: scale the picture up to the free cell height (Tim's "fill the cell").
+- L["warm4_guides"] is set in every def of this part, but no renderer / player code reads it yet (grep finds it only in defs). Proposed: render each warm-up box's guide on the warm-up slide and in the guide like the problem notes.
+
+COUNTS reviewed=15 found=65 fixed=54 by type: math=0, picture-mismatch=2, count-mismatch=0, unanswerable=0, wording-sped-ell=10, teacher-notes=2, omission=0, fraction-slash=0, money=1, layout-overflow=0, layout-fill=5, layout-pages=0, work-area=0, ccss-test-type=0, spelling-style=5, repeat=6, other=13, practice-level=8, tools=13, support=15 lessons (293 support cards + 60 warm4_guides)

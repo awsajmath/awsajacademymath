@@ -16,8 +16,8 @@ from defs._yb59_money import bar, two_bars
 WARM4 = [
     calc("14 − 6 =", "8", "Subtract within 20", "fluency"),
     Wm(wq("How much money?", C(500, 50, 50, per=3)) + big("QR {B}"), "QR 6", "How much money? QR 5, 50 dh, 50 dh", "Count money", "last week"),
-    Wm(big("70 + {B} = 100"), "30", "70 + ___ = 100", "Bonds to 100", "last month"),
-    calc("45 + 30 =", "75", "Add tens", "last term"),
+    Wm(big("13 + {B} = 20"), "7", "13 + ___ = 20", "Bonds to 20", "last month"),
+    calc("40 + 30 =", "70", "Add tens", "last term"),
 ]
 
 L = dict(
@@ -30,8 +30,8 @@ L = dict(
     ccss="2.MD.C.8, 2.OA.A.1",
     wrm="WRM Year 2 · Spring Block 1 · Step 10",
     prereq=[
-        dict(q=big("QR 15 + QR 12 = QR {B}"), a="QR 27", slide="QR 15 + QR 12 = ___"),
-        dict(q=big("QR 20 − QR 7 = QR {B}"), a="QR 13", slide="QR 20 − QR 7 = ___"),
+        dict(q=big("QR 15 + QR 12 =") + big("QR {B}"), a="QR 27", slide="QR 15 + QR 12 = ___"),
+        dict(q=big("QR 20 − QR 7 =") + big("QR {B}"), a="QR 13", slide="QR 20 − QR 7 = ___"),
         dict(q=wq("Find the missing part.", bar("QR 10", ["QR 6", "?"], [6, 4])) + big("QR {B}"), a="QR 4", slide="The whole is QR 10. One part is QR 6. Find the other part."),
     ],
     intro=dict(
@@ -45,16 +45,16 @@ L = dict(
              svg=two_bars(bar("?", ["QR 15", "QR 12"], [15, 12], title="Step 1"), bar("QR 27", ["QR 17", "?"], [17, 10], title="Step 2")),
              work=big("QR {B}"), a="QR 10 (15 + 12 = 27, 27 − 17 = 10)", multistep=False,
              notes="Step 1, the total: 15 + 12 = 27. Ring 27. Step 2, what is left: 27 − 17 = 10. QR 10."),
-        dict(prompt="Ali buys a pencil for 36 dh and a ruler for 25 dh. He pays with QR 1. How much change does he get?",
+        dict(prompt="Ali buys a pencil for 36 dh and a ruler for 25 dh. Ali pays with QR 1. How much change does Ali get?",
              svg=shop([("pencil", "36 dh"), ("ruler", "25 dh")], s=80),
              work=big("{B} dh"), a="39 dh (36 + 25 = 61, 100 − 61 = 39)", multistep=False,
              notes="Step 1, the total cost: 36 + 25 = 61. Step 2, change from QR 1 = 100 dh: 61 to 70 is 9, 70 to 100 is 30. 39 dh."),
     ],
     wedo=[
-        dict(prompt="Tom has 2 notes of QR 10. He buys a cap for QR 12. How much money does he have now?",
+        dict(prompt="Tom has 2 notes of QR 10. Tom buys a cap for QR 12. How much money does Tom have now?",
              svg=row_of([C(1000, 1000, per=2), shop([("cap", "QR 12")], s=80)], 50),
              work=frs("10 + 10 = {B}", "{B} − 12 = {B}"), a="QR 20; QR 20 − QR 12 = QR 8", multistep=True,
-             notes="Step 1: his money, 10 + 10 = 20. Step 2: 20 − 12 = 8. QR 8."),
+             notes="Step 1: Tom's money, 10 + 10 = 20. Step 2: 20 − 12 = 8. QR 8."),
         dict(prompt="A juice costs 45 dh. An apple costs 30 dh. Tiny buys both and pays QR 1. Tiny says: “My change is 75 dh.” True or false? Explain.",
              svg=shop([("juice", "45 dh"), ("apple", "30 dh")], s=80),
              work=TF + fr("The change is {B} dh.") + fr("I know because ___."), a="False. 75 dh is the total cost. 100 − 75 = 25: the change is 25 dh.",
@@ -68,31 +68,31 @@ L = dict(
     ],
     youdo=[
         dict(stars=1, prompt="Find the missing part.", svg=bar("QR 50", ["QR 20", "QR 20", "?"], [20, 20, 10]), work=big("QR {B}"), a="QR 10"),
-        dict(stars=1, prompt="Sara has QR 20. Dad gives her QR 5. Then she spends QR 10. How much money does she have now?",
+        dict(stars=1, prompt="Sara has QR 20. Dad gives Sara QR 5. Then Sara spends QR 10. How much money does Sara have now?",
              work=frs("20 + 5 = {B}", "{B} − 10 = {B}"), a="QR 25; QR 15", multistep=True),
-        dict(stars=1, prompt="Omar buys a ball for QR 6 and a kite for QR 3. He pays with a QR 10 note. How much change does he get?",
+        dict(stars=1, prompt="Omar buys a ball for QR 6 and a kite for QR 3. Omar pays with a QR 10 note. How much change does Omar get?",
              svg=shop([("ball", "QR 6"), ("kite", "QR 3")], s=80), work=frs("6 + 3 = {B}", "10 − {B} = {B}"), a="QR 9; QR 1",
              multistep=True),
         dict(stars=2, prompt="A bag costs QR 47. A cap costs QR 26. Add in columns. Find the total.", svg=col_sum(47, 26), a="QR 73"),
-        dict(stars=2, prompt="Huda has 80 dh. She buys an apple for 25 dh and a juice for 30 dh. How much money is left? Circle the answer.",
+        dict(stars=2, prompt="Huda has 80 dh. Huda buys an apple for 25 dh and a juice for 30 dh. How much money is left? Circle the answer.",
              work=mc(["55 dh", "25 dh", "35 dh", "135 dh"]), a="b) 25 dh", multistep=True),
         dict(stars=2, prompt="There is QR 83 in a box. Ali takes QR 22. Mona takes QR 37. How much money is left in the box?",
              work=True, multistep=True, a="QR 24 (83 − 22 = 61, 61 − 37 = 24)"),
-        dict(stars=3, prompt="Ben has QR 20. He buys a ball for QR 9 and a kite for QR 7. Ben says: “My change is QR 16.” Explain why Ben is wrong.",
+        dict(stars=3, prompt="Ben has QR 20. Ben buys a ball for QR 9 and a kite for QR 7. Ben says: “My change is QR 16.” Explain why Ben is wrong.",
              work=fr("The change is QR {B}.") + fr("Ben found the ___."), multistep=True,
              a="QR 16 is the total cost (9 + 7). The change is QR 20 − QR 16 = QR 4."),
         dict(stars=3, prompt="A book costs QR 6. A game costs QR 12. A cap costs QR 9. How much more do the book and the game cost than the cap?",
              work=True, multistep=True, a="QR 9 more (6 + 12 = 18, 18 − 9 = 9)"),
     ],
     exit=[
-        dict(wide=True, prompt="Lina has QR 30. Dad gives her QR 15. She spends QR 20. How much money does she have now?",
+        dict(wide=True, prompt="Lina has QR 30. Dad gives Lina QR 15. Lina spends QR 20. How much money does Lina have now?",
              work=frs("30 + 15 = {B}", "{B} − 20 = {B}"), a="QR 45; QR 25", multistep=True),
-        dict(wide=True, prompt="A book costs QR 8. A ruler costs QR 5. Ali pays with a QR 20 note. How much change does he get?",
+        dict(wide=True, prompt="A book costs QR 8. A ruler costs QR 5. Ali pays with a QR 20 note. How much change does Ali get?",
              work=frs("8 + 5 = {B}", "20 − {B} = {B}"), a="QR 13; QR 7", multistep=True),
     ],
 )
 L["student_intro"] = "In this lesson we will solve money problems with 2 steps. We find the first answer, then use it."
-finish_warm(L, WARM4, "Give counters for box 1, play coins and notes for box 2, a hundred square for box 3 and base 10 tens for box 4.")
+finish_warm(L, WARM4, "Give counters for box 1, play coins and notes for box 2, 2 ten frames for box 3 and base 10 tens for box 4.")
 
 L["guide_src"] = "Guide D · WRM Y2 · Spring · Block 1 · Step 10 · Two-step problems"
 L["guide_url"] = "https://drive.google.com/file/d/1EidIoxTp0YfPCUe52JuJfB3rJTAjRS4H/view"
@@ -101,7 +101,7 @@ L["guide"] = guide(
     dnm="ring the step 1 answer and carry it into step 2. Never stop after step 1; re-read the question to check what it asks.",
     model="2 bar models stacked: step 1 on top, its answer becomes the whole or a part in step 2. Play notes and coins.",
     avoid="Key-word tricks (“more” means add); mixing riyals and dirhams in one sum; any new written method.",
-    strands=["subtract within 20 (fluency)", "count money (last week)", "bonds to 100 (last month)", "add tens (last term)"],
+    strands=["subtract within 20 (fluency)", "count money (last week)", "bonds to 20 (last month)", "add tens (last term)"],
     checks=["QR 15 + QR 12 = QR 27 (a total).", "QR 20 − QR 7 = QR 13 (what is left).", "A missing part in a bar: QR 4."],
     gate="if a total, a difference or change in one step is not secure, teach one-step problems today (WRM TA pre-teach).",
     vocab=[("step", "one part of the work: add or subtract"), ("total", "all the money together"), ("left", "the money we still have")],
@@ -116,7 +116,7 @@ L["guide"] = guide(
     stuck="Act it out with play money: give the money, take or add the money for each step.",
     indep="Check every student's first ★ problem within 2 minutes. Bar model mats, play notes and coins on the tables. Read each question aloud.",
     skip="Protect: total then what is left; total then change. Leave the ★★★ compare and Ben's mistake until 2 steps are secure.",
-    exits=["QR 25: add, then subtract what she spends.", "QR 7: total cost, then change from QR 20."],
+    exits=["QR 25: add, then subtract what Lina spends.", "QR 7: total cost, then change from QR 20."],
     show="Show Ben's “My change is QR 16.” “Is QR 16 the change? How do you know?” (No: 9 + 7 = 16 is the cost. 20 − 16 = 4.)",
     stems="“First I find ___. Then I find ___. The answer is ___.” “The total is ___. The change is ___.”",
     support="Bar model mats, play QR notes and dh coins, price tags, a hundred square, base 10.",
@@ -154,7 +154,7 @@ attach(L, {
     ],
     "wedo": [
         N("In this problem Tom has 2 notes.", "Step 1: QR 20. Step 2: 20 − 12 = 8.", ["10 + 10 = 20.", "20 − 12 = 8.", "QR 8."],
-          "Partner A says step 1, partner B says step 2.", "Use play notes.", "Writing QR 22 (10 + 12). Response: “He buys: take away.”", tools=[CO((10, 10)), BM(20, [12, None])]),
+          "Partner A says step 1, partner B says step 2.", "Use play notes.", "Writing QR 22 (10 + 12). Response: “Tom buys: take away.”", tools=[CO((10, 10)), BM(20, [12, None])]),
         N("In this problem we check Tiny.", "75 dh is the cost, step 1 only. Step 2: 100 − 75 = 25. False.", ["45 + 30 = 75.", "100 − 75 = 25.", "False."],
           "Frame: “False. The change is 25 dh because ___.”", "Act it: pay QR 1 with play coins.", "Saying true. Response: “Is 75 dh the cost or the change?”",
           reveals="Sees a one-step answer is not enough.", tools=[BM(100, [75, None], "dh")]),
@@ -168,7 +168,7 @@ attach(L, {
         N("In this problem we find a missing part.", "50 − 20 − 20 = 10.", ["1. 20 + 20 = 40.", "2. 50 − 40 = 10.", "3. QR 10."], "Frame: “The missing part is QR 10.”",
           "Lay 5 QR 10 notes, cover 4.", "Writing QR 30 (one 20 only). Response: “There are 2 parts of QR 20.”", tell="“Use both parts.”", tools=[BM(50, [20, 20, None])]),
         N("In this problem Sara gets money, then spends.", "Step 1: 20 + 5 = 25. Step 2: 25 − 10 = 15.", ["1. 20 + 5 = 25.", "2. Ring 25.", "3. 25 − 10 = 15."],
-          "Frame: “First ___. Then ___.”", "Use play notes.", "Writing QR 35 (adds all). Response: “She spends: take away.”",
+          "Frame: “First ___. Then ___.”", "Use play notes.", "Writing QR 35 (adds all). Response: “Sara spends: take away.”",
           tell="“Step 1: add. Step 2: take away.”", tools=[BM(25, [20, 5]), BM(25, [10, None])]),
         N("In this problem Omar gets change.", "Step 1: 6 + 3 = 9. Step 2: 10 − 9 = 1.", ["1. 6 + 3 = 9.", "2. 10 − 9 = 1.", "3. QR 1."], "Frame: “The change is QR 1.”",
           "Count on from 9 to 10.", "Writing QR 9. Response: “QR 9 is the cost. What is the change?”", tell="“Total first. Then change.”", tools=[CO((10,)), BM(10, [9, None])]),
@@ -182,7 +182,7 @@ attach(L, {
           "Frame: “First Ali takes ___. Then Mona takes ___.”", "Draw a bar: QR 83, 2 parts and a ? part.", "Adding 22 + 37 + 83. Response: “Money is taken out.”",
           tell="“Take away one part at a time.”", reveals="Total minus 2 parts (test type).", tools=[BM(83, [22, 37, None])]),
         N("In this problem we find Ben's mistake.", "QR 16 is the cost (9 + 7). Change: 20 − 16 = 4.", ["1. 9 + 7 = 16: the cost.", "2. 20 − 16 = 4.", "3. Ben found the total cost."],
-          "Frame: “Ben is wrong because ___.”", "Act it with play notes.", "Agreeing with Ben. Response: “Is QR 16 what he pays or what he gets back?”",
+          "Frame: “Ben is wrong because ___.”", "Act it with play notes.", "Agreeing with Ben. Response: “Is QR 16 what Ben pays or what Ben gets back?”",
           tell="“Check what the question asks.”", reveals="Explains a one-step mistake. Skip if overloaded.", tools=[BM(20, [16, None])]),
         N("In this problem we compare.", "Step 1: 6 + 12 = 18. Step 2: 18 − 9 = 9 more.", ["1. 6 + 12 = 18.", "2. Compare 18 and 9.", "3. 18 − 9 = 9."],
           "Frame: “They cost QR 9 more.”", "Draw 2 bars, one for 18, one for 9.", "Adding all 3 (27). Response: “How much MORE: find the difference.”",
@@ -197,3 +197,77 @@ attach(L, {
 })
 keep_amounts(L)
 finish(L)
+
+
+# ---------- 26 Nov additions (qw2 part05): support cards, warm4_guides, tools pre-loaded ----------
+from lessons import _gd as _gd26
+
+
+def _s(c, v, say, tools, ideas=None):
+    d = dict(concrete=c, visual=v, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _add(sec, sups):
+    assert len(sups) == len(L[sec]), (sec, len(sups), len(L[sec]))
+    for p, s in zip(L[sec], sups): p["guide"] = p.get("guide", "") + _gd26(support=s)
+
+
+def _two(c, v, say, tools):
+    return _s(c, v, say, tools, "Act it out: one student is the shop, one pays with play money.")
+
+
+_add("prereq", [
+    _s(["Show QR 15 and QR 12 with QR 10 and QR 1 notes.", "Put the QR 10 notes together: 20. The QR 1 notes: 7.", "QR 27."], ["Draw a bar: 15 and 12 under a ? whole."], "“The total is both amounts together.”", [BM(None, [15, 12]), CO((10, 5, 10, 1, 1))]),
+    _s(["Put out 20 QR 1 notes (or counters).", "Take 7 away.", "Count what is left: 13."], ["Draw a number line 10 to 20.", "Jump back 7 from 20."], "“What is left is the whole take away the part.”", [BM(20, [7, None]), {"k": "numberline", "from": 10, "to": 20, "jumps": [[20, 13, "−7"]]}]),
+    _s(["Lay 10 QR 1 notes in a row.", "Cover 6. Count the rest: 4."], ["Draw a bar of 10 with a part of 6.", "The other part is 4."], "“6 and 4 make 10, so the missing part is 4.”", [BM(10, [6, None]), {"k": "tenframe", "count": 6}]),
+])
+_add("ido", [
+    _two(["Give Sam QR 15, then QR 12 in play notes.", "Count it all: QR 27. Ring it.", "Take QR 17 away for the ball.", "Count what is left: QR 10."], ["Draw the step 1 bar: 15 and 12, total ?.", "Draw the step 2 bar: 27 whole, 17 and ?."], "“Step 1 finds the total. It becomes the whole in step 2.”", [BM(27, [15, 12]), BM(27, [17, None])]),
+    _two(["Put out coins for 36 dh and 25 dh: 61 dh.", "Lay a QR 1 note: 100 dh.", "Count on from 61 with coins: 9 to 70, 30 to 100.", "Change: 39 dh."], ["Draw a number line 60 to 100.", "Jump +9 to 70, then +30 to 100."], "“First the cost. Then the change is the gap up to what we pay.”",
+         [BM(100, [61, None], "dh"), {"k": "numberline", "from": 60, "to": 100, "step": 10, "jumps": [[61, 70, "+9"], [70, 100, "+30"]]}]),
+])
+_add("wedo", [
+    _two(["Give Tom 2 play QR 10 notes: QR 20.", "Pay QR 12 for the cap: swap a QR 10 note for 10 QR 1 notes, take 12.", "Count what is left: QR 8."], ["Draw a bar: 20 whole, 12 and ?."], "“Tom's money first, then take the cap away.”", [CO((10, 10)), BM(20, [12, None])]),
+    _two(["Put out 45 dh and 30 dh in coins: 75 dh. That is the cost.", "Pay with QR 1 = 100 dh.", "Count on from 75 to 100: 25 dh change."], ["Draw a bar: 100 whole, 75 and ?."], "“75 dh is what Tiny pays for. The change is what comes back.”", [BM(100, [75, None], "dh"), CO((), (25,))]),
+    _two(["Build 25 and 32 with base 10: 57. Ring it.", "Add 19 more: 7 tens and 6 ones.", "QR 76."], ["Draw a bar with 3 parts: 25, 32, 19.", "Add 2 parts, then the third."], "“Add 2 prices first, then the third.”", [BM(None, [25, 32, 19]), {"k": "column", "op": "+", "a": 57, "b": 19}]),
+    _two(["Build 64: 6 rods, 4 cubes.", "Need 8 ones: exchange 1 rod for 10 cubes. 14 ones.", "Take 8 cubes, then 2 rods: 3 tens 6 ones."], ["Draw 64 as sticks and dots.", "Break 1 stick into 10 dots, cross out 28."], "“We exchange 1 ten for 10 ones so there are enough ones.”", [{"k": "column", "op": "-", "a": 64, "b": 28}, {"k": "bundles", "tens": 6, "ones": 4}]),
+])
+_add("youdo", [
+    _s(["Lay 5 QR 10 notes.", "Cover 2 notes for each QR 20 part.", "1 note is left: QR 10."], ["Draw a bar of 50: 20, 20, ?."], "“The 3 parts make 50.”", [BM(50, [20, 20, None]), CO((10, 10, 10, 10, 10))]),
+    _two(["Give Sara QR 20, then QR 5: QR 25. Ring it.", "Take QR 10 away.", "QR 15 left."], ["Step 1 bar: 20 and 5. Step 2 bar: 25 whole, 10 and ?."], "“Sara gets money: add. Sara spends: take away.”", [BM(25, [20, 5]), BM(25, [10, None])]),
+    _two(["Put out the ball QR 6 and the kite QR 3: QR 9.", "Pay with a QR 10 note.", "Count on from 9 to 10: QR 1 change."], ["Draw a number line 0 to 10.", "Mark 9. The gap to 10 is 1."], "“Total first. The change is the gap to 10.”", [CO((10,)), BM(10, [9, None])]),
+    _s(["Build 47 and 26 with base 10.", "Join the ones: 13. Exchange 10 ones for 1 ten.", "Count: 7 tens and 3 ones, 73."], ["Draw sticks and dots for both.", "Ring 10 dots: a new ten."], "“10 ones make 1 ten, so we exchange.”", [{"k": "column", "op": "+", "a": 47, "b": 26}, {"k": "bundles", "tens": 6, "ones": 13}]),
+    _two(["Put out 80 dh in 10 dh coins.", "Pay 25 dh, then 30 dh.", "Count what is left: 25 dh."], ["Draw a bar of 80: 25, 30, ?."], "“Spend 2 times, then see what is left.”", [CO((), (10, 10, 10, 10, 10, 10, 10, 10)), BM(80, [25, 30, None], "dh")]),
+    _two(["Build 83 with base 10.", "Take 22 away: 61. Ring it.", "Take 37 away: exchange 1 ten. 24 left."], ["Draw a bar of 83: 22, 37, ?.", "Take one part at a time."], "“Money is taken out 2 times, so we subtract 2 times.”", [BM(83, [22, 37, None]), {"k": "column", "op": "-", "a": 61, "b": 37}]),
+    _two(["Put out QR 9 and QR 7: QR 16. That is the cost.", "Pay with QR 20.", "Count on from 16 to 20: QR 4 change."], ["Draw a bar: 20 whole, 16 and ?."], "“QR 16 is what Ben pays for. The change is QR 4.”", [BM(20, [16, None]), CO((10, 10))]),
+    _two(["Make a tower of 6 + 12 = 18 cubes.", "Make a tower of 9 cubes.", "Stand them side by side: 9 more."], ["Draw 2 bars: 18 and 9.", "Shade the gap: 9."], "“Step 1 the total. Step 2 the difference between 2 bars.”",
+         [{"k": "barmodel", "mode": "compare", "bars": [{"label": "book and game", "value": 18}, {"label": "cap", "value": 9}], "diff": "?", "answer": 9}, BM(None, [6, 12])]),
+])
+_add("exit", [
+    _two(["Give Lina QR 30, then QR 15: QR 45.", "Take QR 20 away.", "QR 25 left."], ["Step 1 bar: 30 and 15. Step 2 bar: 45, 20 and ?."], "“Add what Lina gets, then take what Lina spends.”", [BM(45, [30, 15]), BM(45, [20, None])]),
+    _two(["Put out QR 8 and QR 5: QR 13.", "Pay with QR 20.", "Count on from 13 to 20: QR 7."], ["Draw a number line 13 to 20.", "Jump +7."], "“Total first, then the change up to 20.”", [BM(20, [13, None]), {"k": "numberline", "from": 10, "to": 20, "jumps": [[13, 20, "+7"]]}]),
+])
+for p, t in zip(L["exit"], [[BM(45, [30, 15]), BM(45, [20, None])], [BM(13, [8, 5]), BM(20, [13, None])]]):
+    p["guide"] = _gd26(tools=t) + p["guide"]
+
+L["warm4_guides"] = [
+    _gd26(intro="In this box we take 6 from 14.", steps=["14 − 4 = 10.", "6 is 4 and 2.", "10 − 2 = 8."], point="Take away to 10 first, then the rest.",
+          ell="Frame: “14 take away 6 is ___.”", tier2="2 ten frames and counters.", watch="Writing 20 (added). Response: “Take away makes fewer.”",
+          tools=[{"k": "tenframe", "count": 10, "frames": 2, "count2": 4}],
+          support=_s(["Put 14 counters on 2 ten frames.", "Take 4 loose ones: 10.", "Take 2 more: 8."], ["Draw a number line 6 to 14.", "Jump −4 to 10, then −2."], "“6 is 4 and 2. 14 − 4 = 10, 10 − 2 = 8.”",
+                     [{"k": "numberline", "from": 6, "to": 14, "jumps": [[14, 10, "−4"], [10, 8, "−2"]]}])),
+    _gd26(intro="In this box we count money in riyals.", steps=["QR 5 note: 5.", "50 dh and 50 dh make 100 dh: QR 1.", "QR 5 and QR 1: QR 6."], point="100 dirhams make 1 riyal.",
+          ell="Frame: “There is QR ___.”", tier2="Play notes and coins.", watch="Writing QR 105. Response: “2 coins of 50 dh make QR 1.”",
+          tools=[CO((5,), (50, 50))], support=_s(["Put out a QR 5 note and 2 coins of 50 dh.", "Swap the 2 coins for a QR 1 note.", "QR 5 and QR 1: QR 6."], ["Draw the note and coins.", "Ring the 2 coins: QR 1."], "“50 dh and 50 dh is 100 dh, and 100 dh is QR 1.”", [CO((5,), (50, 50))])),
+    _gd26(intro="In this box we find a bond to 20.", steps=["Start at 13.", "Count on to 20: 7.", "Write 7."], point="13 and 7 make 20: 3 and 7 make 10, and 10 more is 20.",
+          ell="Frame: “13 and ___ make 20.”", tier2="2 ten frames.", watch="Writing 6. Response: “Count the empty boxes.”",
+          tools=[{"k": "tenframe", "count": 10, "frames": 2, "count2": 3}],
+          support=_s(["Put 13 counters on 2 ten frames.", "Count the empty boxes: 7."], ["Draw a number line 13 to 20.", "Jump to 20: 7."], "“3 and 7 make 10, so 13 and 7 make 20.”", [{"k": "numberline", "from": 10, "to": 20, "jumps": [[13, 20, "+7"]]}])),
+    _gd26(intro="In this box we add 2 tens numbers.", steps=["40 is 4 tens. 30 is 3 tens.", "4 tens + 3 tens = 7 tens.", "Write 70."], point="We add tens like ones: 4 + 3 = 7, so 4 tens + 3 tens = 7 tens.",
+          ell="Frame: “4 tens + 3 tens = ___ tens.”", tier2="Ten rods.", watch="Writing 7. Response: “7 tens. What is that worth?”",
+          tools=[{"k": "bundles", "tens": 7, "ones": 0}],
+          support=_s(["Put out 4 ten rods and 3 ten rods.", "Count in tens: 10, 20 … 70."], ["Draw a number line in tens.", "Start at 40, jump +10 three times."], "“4 tens and 3 tens make 7 tens: 70.”",
+                     [{"k": "bundles", "tens": 7, "ones": 0}, {"k": "numberline", "from": 0, "to": 100, "step": 10, "jumps": [[40, 50, "+10"], [50, 60, "+10"], [60, 70, "+10"]]}])),
+]

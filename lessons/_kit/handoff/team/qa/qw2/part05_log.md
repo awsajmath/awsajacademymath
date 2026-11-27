@@ -55,3 +55,12 @@
 - [support] support cards on 21 problems + 4 warm4_guides; tools preloaded (equal groups of 5 with totals, 5s number lines with the jumps, fingers 5, coins 5 dh ×4/5/6, arrays, compare 35/40, bar model 50 = 20 + ?)
 - [other] the planner keeps We Do 4 (missing numbers 9 × 5, 5 × 8) on slides only (sheet 5/5 + Extra 2/2 full) -> not fixed: caps reached
 - answers recomputed: correct (20, 10, 15; 15, 35; 30, 20, <, 45/8; 10, 20, 20 25, 55/7/0/2, c), =, 30 dh, No 35; 50/3, 25). Practice level: 8 + 2, 2 coins of 10 dh, 75 vs 57, 2 × 3 array (K). No CCSS gaps listed. slashcheck TOTAL 0. Audit 0, check_layout 0 FAIL (5 + 2 Extra).
+
+## G1_Two_step_problems
+- [wording-sped-ell] guessed pronouns for named characters (Ali, Tom, Sara, Omar, Huda, Ben, Lina: "he/she/her/his") in 9 prompts and 4 notes -> the name each time
+- [practice-level] warm4 box 4: 45 + 30 -> 40 + 30 = 70 (add tens); box 3: 70 + ___ = 100 (bonds to 100, G1 level) -> 13 + ___ = 20 (bonds to 20); strands, tier2 line and guide Rotate updated
+- [layout-overflow] Check A and B "QR 15 + QR 12 = QR ___" crossed the 54 mm cell (2 FAIL each after the warm change re-flowed page 1) -> the sum on one line, "QR ___" on the next
+- [tools] exits had no tools -> bar models 30 + 15 / 45 − 20 and 8 + 5 / 20 − 13
+- [support] support cards on 21 problems + 4 warm4_guides; tools preloaded (bar models per step, play QR notes and dh coins, number lines for change, column 64 − 28 / 47 + 26 / 61 − 37, compare bars 18 vs 9)
+- [other] the planner keeps We Do 4 and You Do 6 on slides only (sheet 5/5 + Extra 2/2 full) -> not fixed: caps reached
+- answers recomputed: correct (27, 13, 4; 10, 39 dh; 8, False 25 dh, 76, 36; 10, 25/15, 9/1, 73, b) 25 dh, 24, 4, 9; 45/25, 13/7). No CCSS gaps listed. slashcheck TOTAL 0. Audit 0, check_layout 0 FAIL (5 + 2 Extra).
