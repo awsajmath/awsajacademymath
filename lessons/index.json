@@ -126,7 +126,8 @@
    "title": "Add two 2-digit numbers (not across a 10)",
    "path": "lessons/g1-add-two-2-digit-numbers-not-across-a-10/",
    "sheet": "lessons/g1-add-two-2-digit-numbers-not-across-a-10/sheet.pdf",
-   "slides": 16,
+   "extra": "lessons/g1-add-two-2-digit-numbers-not-across-a-10/extra.pdf",
+   "slides": 20,
    "wrm": "WRM Year 2 · Autumn Block 2 · Step 15",
    "ccss": "1.NBT.C.4"
   },
@@ -1018,7 +1019,7 @@
    "path": "lessons/g1-subtract-two-2-digit-numbers-across-a-10/",
    "sheet": "lessons/g1-subtract-two-2-digit-numbers-across-a-10/sheet.pdf",
    "extra": "lessons/g1-subtract-two-2-digit-numbers-across-a-10/extra.pdf",
-   "slides": 19,
+   "slides": 22,
    "wrm": "WRM Year 2 · Autumn Block 2 · Step 18",
    "ccss": "1.NBT.C.6, 2.NBT.B.5"
   },
@@ -3477,7 +3478,8 @@
    "title": "Subtract from mixed numbers",
    "path": "lessons/g3-subtract-from-mixed-numbers/",
    "sheet": "lessons/g3-subtract-from-mixed-numbers/sheet.pdf",
-   "slides": 17,
+   "extra": "lessons/g3-subtract-from-mixed-numbers/extra.pdf",
+   "slides": 21,
    "wrm": "WRM Year 4 · Spring Block 3 · Step 15",
    "ccss": "3.NF.A.1, 4.NF.B.3"
   },
@@ -3487,7 +3489,8 @@
    "title": "Subtract from whole amounts",
    "path": "lessons/g3-subtract-from-whole-amounts/",
    "sheet": "lessons/g3-subtract-from-whole-amounts/sheet.pdf",
-   "slides": 17,
+   "extra": "lessons/g3-subtract-from-whole-amounts/extra.pdf",
+   "slides": 22,
    "wrm": "WRM Year 4 · Spring Block 3 · Step 14",
    "ccss": "3.NF.A.1, 4.NF.B.3"
   },
@@ -4601,7 +4604,8 @@
    "title": "Order of operations",
    "path": "lessons/g5-order-of-operations/",
    "sheet": "lessons/g5-order-of-operations/sheet.pdf",
-   "slides": 17,
+   "extra": "lessons/g5-order-of-operations/extra.pdf",
+   "slides": 19,
    "wrm": "WRM Year 6 · Autumn Block 2 · Step 15",
    "ccss": "5.OA.A.1"
   },
