@@ -1562,6 +1562,17 @@
    "ccss": "K.MD.A.2, 2.NBT.A.4"
   },
   {
+   "id": "G2_Compare_numbers_to_1000",
+   "grade": "G2",
+   "title": "Compare numbers to 1,000",
+   "path": "lessons/g2-compare-numbers-to-1000/",
+   "sheet": "lessons/g2-compare-numbers-to-1000/sheet.pdf",
+   "extra": "lessons/g2-compare-numbers-to-1000/extra.pdf",
+   "slides": 16,
+   "wrm": "WRM Year 3 · Autumn Block 1 · Step 12",
+   "ccss": "2.NBT.A.4"
+  },
+  {
    "id": "G2_Compare_units_inches_feet_yards_cm",
    "grade": "G2",
    "title": "Compare units: inches, feet, yards and centimeters",
@@ -1612,7 +1623,7 @@
    "path": "lessons/g2-count-in-fractions-on-a-number-line/",
    "sheet": "lessons/g2-count-in-fractions-on-a-number-line/sheet.pdf",
    "extra": "lessons/g2-count-in-fractions-on-a-number-line/extra.pdf",
-   "slides": 24,
+   "slides": 23,
    "wrm": "WRM Year 3 · Spring Block 3 · Step 8",
    "ccss": "3.NF.A.2"
   },
@@ -1721,7 +1732,7 @@
    "path": "lessons/g2-draw-pictograms/",
    "sheet": "lessons/g2-draw-pictograms/sheet.pdf",
    "extra": "lessons/g2-draw-pictograms/extra.pdf",
-   "slides": 20,
+   "slides": 18,
    "wrm": "WRM Year 3 · Summer Block 5 · Step 2",
    "ccss": "2.MD.D.10"
   },
