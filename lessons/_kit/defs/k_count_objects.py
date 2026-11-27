@@ -308,3 +308,80 @@ L["warm4_guides"] = [
        support=S(["Put 2 tens rods and 3 cubes on the table.", "Touch the rods: 10, 20. Touch the cubes: 21, 22, 23."], ["Draw 2 long sticks and 3 dots.", "Write 10, 20 under the sticks. Count on."],
                  "“2 tens is 20. 3 more ones make 23.”", [{"k": "bundles", "tens": 2, "ones": 3}, {"k": "pvchart", "cols": ["T", "O"], "digits": 23}])),
 ]
+
+# ---------- best tools (27 Nov, handoff/team/BESTTOOLS.md, PK/K wave): the lesson's own model first (pre-loaded with ----------
+# this problem's numbers), then the concrete or picture bridge, then another view. Planned keys show as "coming soon".
+from lessons import set_best, set_support_tools  # noqa: E402
+set_best(L, {
+    "warm": [
+        [{"k": "objects", "kind": "star", "n": 5}, {"k": "countmat", "n": 5, "kind": "star", "layout": "line"}, {"k": "tenframe", "count": 5}],
+        [{"k": "shapes2d", "shape": "triangle", "show": ["vertices"]}, {"k": "geoboard", "size": 5, "shapes": [[[0, 0], [4, 0], [2, 3]]], "show": ["sides", "vertices"]}, {"k": "patternblocks", "pieces": ["triangle"]}],
+        [{"k": "numbertrack", "from": 17, "to": 20}, {"k": "numberline", "from": 17, "to": 20, "labels": "all"}, {"k": "numcards", "from": 17, "to": 20}],
+        [{"k": "bundles", "tens": 2, "ones": 3}, {"k": "base10", "a": 23, "op": "show", "cols": ["T", "O"]}, {"k": "tenframe", "count": 23, "frames": 3}],
+    ],
+    "prereq": [
+        [{"k": "numbertrack", "from": 1, "to": 10}, {"k": "numberline", "from": 1, "to": 10, "labels": "all"}, {"k": "numcards", "from": 1, "to": 10}],
+        [{"k": "countmat", "n": 5, "kind": "counter", "layout": "line"}, {"k": "counters", "n": 5}, {"k": "tenframe", "count": 5}],
+        [{"k": "countmat", "n": 4, "kind": "cube", "layout": "line"}, {"k": "objects", "kind": "cube", "n": 4}, {"k": "tenframe", "count": 4}],
+    ],
+    "ido": [
+        [{"k": "countmat", "n": 6, "kind": "cube", "layout": "scatter"}, {"k": "objects", "kind": "cube", "n": 6}, {"k": "tenframe", "count": 6}],
+        [{"k": "countmat", "n": 4, "kind": "apple", "layout": "line"}, {"k": "objects", "kind": "apple", "n": 4}, {"k": "tenframe", "count": 4}],
+    ],
+    "wedo": [
+        [{"k": "countmat", "n": 7, "kind": "apple", "layout": "scatter"}, {"k": "objects", "kind": "apple", "n": 7}, {"k": "tenframe", "count": 7}],
+        [{"k": "tenframe", "count": 9}, {"k": "dotcards", "n": 9, "layout": "frame"}, {"k": "rekenrek", "beads": 20, "show": 9}],
+        [{"k": "countmat", "n": 8, "kind": "counter", "layout": "scatter"}, {"k": "counters", "n": 8, "label": "Counters: 8 crayons"}, {"k": "tenframe", "count": 8}],
+        [{"k": "tenframe", "count": 9}, {"k": "dotcards", "n": 9, "layout": "frame"}, {"k": "rekenrek", "beads": 20, "show": 9}],
+    ],
+    "youdo": [
+        [{"k": "countmat", "n": 5, "kind": "ball", "layout": "line"}, {"k": "objects", "kind": "ball", "n": 5}, {"k": "tenframe", "count": 5}],
+        [{"k": "countmat", "n": 7, "kind": "teddy", "layout": "scatter"}, {"k": "objects", "kind": "teddy", "n": 7}, {"k": "tenframe", "count": 7}],
+        [{"k": "tenframe", "count": 10}, {"k": "dotcards", "n": 10, "layout": "frame"}, {"k": "rekenrek", "beads": 20, "show": 10}],
+        [{"k": "countmat", "n": 8, "kind": "frog", "layout": "scatter"}, {"k": "counters", "n": 8, "label": "Counters: 8 frogs"}, {"k": "tenframe", "count": 8}],
+        [{"k": "countmat", "n": 6, "kind": "counter", "layout": "scatter"}, {"k": "counters", "n": 6}, {"k": "tenframe", "count": 6}],
+        [{"k": "countmat", "n": 7, "kind": "star", "layout": "scatter"}, {"k": "objects", "kind": "star", "n": 7}, {"k": "tenframe", "count": 7}],
+        [{"k": "countmat", "n": 8, "kind": "counter", "layout": "scatter"}, {"k": "counters", "n": 8}, {"k": "tenframe", "count": 8}],
+    ],
+    "exit": [
+        [{"k": "countmat", "n": 7, "kind": "counter", "layout": "scatter"}, {"k": "counters", "n": 7, "label": "Counters: 7 crayons"}, {"k": "tenframe", "count": 7}],
+        [{"k": "tenframe", "count": 9}, {"k": "dotcards", "n": 9, "layout": "frame"}, {"k": "rekenrek", "beads": 20, "show": 9}],
+    ],
+})
+# support card: (concrete_tool = the virtual twin of the hands-on materials, visual_tool = the picture way)
+set_support_tools(L, {
+    "warm": [
+        ({"k": "countmat", "n": 5, "kind": "counter", "layout": "line"}, {"k": "dotcards", "n": 5, "layout": "line"}),
+        ({"k": "shapes2d", "shape": "triangle", "show": ["vertices"]}, {"k": "geoboard", "size": 5, "shapes": [[[0, 0], [4, 0], [2, 3]]], "show": ["sides", "vertices"]}),
+        ({"k": "tenframe", "count": 1}, {"k": "numbertrack", "from": 17, "to": 19}),
+        ({"k": "bundles", "tens": 2, "ones": 3}, {"k": "base10", "a": 23, "op": "show", "cols": ["T", "O"]}),
+    ],
+    "prereq": [
+        ({"k": "cube", "towers": [6, 7, 8]}, {"k": "numbertrack", "from": 6, "to": 8}),
+        ({"k": "countmat", "n": 1, "kind": "counter", "layout": "scatter"}, {"k": "dotcards", "n": 5, "layout": "line"}),
+        ({"k": "cube", "n": 4}, {"k": "tenframe", "count": 4}),
+    ],
+    "ido": [
+        ({"k": "cube", "n": 6}, {"k": "tenframe", "count": 6}),
+        ({"k": "countmat", "n": 4, "kind": "apple", "layout": "line"}, {"k": "dotcards", "n": 4, "layout": "line"}),
+    ],
+    "wedo": [
+        ({"k": "countmat", "n": 7, "kind": "counter", "layout": "line"}, {"k": "dotcards", "n": 7, "layout": "line"}),
+        ({"k": "tenframe", "count": 9}, {"k": "dotcards", "n": 9, "layout": "frame"}),
+        ({"k": "countmat", "n": 8, "kind": "counter", "layout": "line"}, {"k": "tenframe", "count": 8}),
+        ({"k": "tenframe", "count": 9}, {"k": "counters", "n": 9}),
+    ],
+    "youdo": [
+        ({"k": "countmat", "n": 5, "kind": "ball", "layout": "line"}, {"k": "tenframe", "count": 5}),
+        ({"k": "countmat", "n": 7, "kind": "counter", "layout": "line"}, {"k": "tenframe", "count": 7}),
+        ({"k": "tenframe", "count": 10}, {"k": "dotcards", "n": 10, "layout": "frame"}),
+        ({"k": "countmat", "n": 8, "kind": "counter", "layout": "line"}, {"k": "tenframe", "count": 8}),
+        ({"k": "countmat", "n": 6, "kind": "counter", "layout": "scatter"}, {"k": "tenframe", "count": 1}),
+        ({"k": "countmat", "n": 6, "kind": "star", "layout": "scatter"}, {"k": "countmat", "n": 7, "kind": "star", "layout": "scatter"}),
+        ({"k": "countmat", "n": 8, "kind": "car", "layout": "scatter"}, {"k": "dotcards", "n": 2, "layout": "line"}),
+    ],
+    "exit": [
+        ({"k": "countmat", "n": 7, "kind": "counter", "layout": "line"}, {"k": "tenframe", "count": 7}),
+        ({"k": "tenframe", "count": 9}, {"k": "dotcards", "n": 9, "layout": "line"}),
+    ],
+})

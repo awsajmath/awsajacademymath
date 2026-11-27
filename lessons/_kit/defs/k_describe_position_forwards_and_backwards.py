@@ -302,3 +302,82 @@ L["warm4_guides"] = [
         support=S(["Build a tower of 7 cubes.", "Take 3 cubes off.", "Count the cubes left: 4."], ["Draw 7 dots.", "Cross out 3. Count the rest: 4."],
                   "“7 take away 3 leaves 4.”", [{"k": "counters", "n": 7}, {"k": "numbertrack", "from": 0, "to": 10, "marker": 7}])),
 ]
+
+# ---------- best tools (27 Nov, handoff/team/BESTTOOLS.md, PK/K wave): the lesson's own model first (pre-loaded with ----------
+# this problem's numbers), then the concrete or picture bridge, then another view. Planned keys show as "coming soon".
+from lessons import set_best, set_support_tools  # noqa: E402
+set_best(L, {
+    "warm": [
+        [{"k": "dotcards", "n": 7, "layout": "dice"}, {"k": "flashdots", "n": 7, "style": "dice", "seconds": 2}, {"k": "tenframe", "count": 7}],
+        [{"k": "unitmeasure", "mode": "length", "items": [{"name": "top ribbon", "len": 10, "color": "red"}, {"name": "bottom ribbon", "len": 6, "color": "blue"}], "unit": "cubes"}, {"k": "matchline", "a": 10, "b": 6, "kind_a": "apple", "kind_b": "apple", "mode": "lengths"}, {"k": "cube", "towers": [10, 6]}],
+        [{"k": "tenframe", "count": 10, "frames": 2, "count2": 3}, {"k": "rekenrek", "beads": 20, "show": 13}, {"k": "cube", "towers": [10, 3]}],
+        [{"k": "fingers", "n": 7}, {"k": "tenframe", "count": 7}, {"k": "numberline", "from": 2, "to": 8, "labels": "all", "marks": [7], "jumps": [[7, 4, "-3"]]}],
+    ],
+    "prereq": [
+        [{"k": "gridmap", "cols": 3, "rows": 1, "char": "none", "items": [[0, 0, "circle"], [1, 0, "square"]], "label": "Track: circle and square"}, {"k": "numbertrack", "from": 1, "to": 3, "hide": [1], "marker": 1}, {"k": "turns", "start": "right", "turn": "half", "dir": "clockwise"}],
+        [{"k": "numbertrack", "from": 1, "to": 6}, {"k": "numberline", "from": 1, "to": 6, "labels": "all"}, {"k": "cube", "towers": [1, 2, 3, 4, 5, 6]}],
+        [{"k": "gridmap", "cols": 3, "rows": 1, "start": [0, 0], "face": "right", "mode": "turns", "char": "car"}, {"k": "numbertrack", "from": 1, "to": 3, "hide": [1], "marker": 1}, {"k": "turns", "start": "right", "turn": "half", "dir": "clockwise"}],
+    ],
+    "ido": [
+        [{"k": "gridmap", "cols": 6, "rows": 1, "start": [1, 0], "face": "right", "mode": "turns", "char": "car", "goal": [4, 0]}, {"k": "numbertrack", "from": 1, "to": 6, "hide": [5], "marker": 2}, {"k": "numberline", "from": 0, "to": 6, "labels": "all", "marks": [1], "jumps": [[1, 2, "+1"], [2, 3, "+1"], [3, 4, "+1"]]}],
+        [{"k": "gridmap", "cols": 6, "rows": 1, "start": [2, 0], "face": "left", "mode": "turns", "char": "car", "goal": [4, 0]}, {"k": "numbertrack", "from": 1, "to": 6, "hide": [5], "marker": 3}, {"k": "numberline", "from": 0, "to": 6, "labels": "all", "marks": [2], "jumps": [[2, 3, "+1"], [3, 4, "+1"]]}],
+    ],
+    "wedo": [
+        [{"k": "gridmap", "cols": 6, "rows": 1, "start": [3, 0], "face": "right", "mode": "turns", "char": "car", "goal": [1, 0]}, {"k": "numbertrack", "from": 1, "to": 6, "hide": [2], "marker": 4}, {"k": "numberline", "from": 0, "to": 6, "labels": "all", "marks": [3], "jumps": [[3, 2, "-1"], [2, 1, "-1"]]}],
+        [{"k": "gridmap", "cols": 6, "rows": 1, "start": [5, 0], "face": "left", "mode": "turns", "char": "car"}, {"k": "numbertrack", "from": 1, "to": 6, "hide": [3], "marker": 6}, {"k": "numberline", "from": 0, "to": 6, "labels": "all", "marks": [5], "jumps": [[5, 4, "-1"], [4, 3, "-1"], [3, 2, "-1"]]}],
+        [{"k": "gridmap", "cols": 6, "rows": 1, "start": [3, 0], "face": "right", "mode": "turns", "char": "car"}, {"k": "numbertrack", "from": 1, "to": 6, "hide": [2], "marker": 4}, {"k": "numberline", "from": 0, "to": 6, "labels": "all", "marks": [3], "jumps": [[3, 2, "-1"], [2, 1, "-1"]]}],
+        [{"k": "gridmap", "cols": 6, "rows": 1, "start": [3, 0], "face": "left", "mode": "turns", "char": "car"}, {"k": "numbertrack", "from": 1, "to": 6, "hide": [2], "marker": 4}, {"k": "numberline", "from": 0, "to": 6, "labels": "all", "marks": [3], "jumps": [[3, 2, "-1"], [2, 1, "-1"]]}],
+    ],
+    "youdo": [
+        [{"k": "gridmap", "cols": 5, "rows": 1, "start": [0, 0], "face": "right", "mode": "turns", "char": "car", "goal": [2, 0]}, {"k": "numbertrack", "from": 1, "to": 5, "hide": [3], "marker": 1}, {"k": "numberline", "from": 0, "to": 5, "labels": "all", "marks": [0], "jumps": [[0, 1, "+1"], [1, 2, "+1"]]}],
+        [{"k": "gridmap", "cols": 5, "rows": 1, "start": [3, 0], "face": "left", "mode": "turns", "char": "car", "goal": [4, 0]}, {"k": "numbertrack", "from": 1, "to": 5, "hide": [5], "marker": 4}, {"k": "numberline", "from": 0, "to": 5, "labels": "all", "marks": [3], "jumps": [[3, 4, "+1"]]}],
+        [{"k": "gridmap", "cols": 6, "rows": 1, "start": [1, 0], "face": "right", "mode": "turns", "char": "car", "goal": [4, 0]}, {"k": "numbertrack", "from": 1, "to": 6, "hide": [1], "marker": 2}, {"k": "numberline", "from": 0, "to": 6, "labels": "all", "marks": [1], "jumps": [[1, 0, "-1"]]}],
+        [{"k": "gridmap", "cols": 6, "rows": 1, "start": [1, 0], "face": "right", "mode": "turns", "char": "car"}, {"k": "numbertrack", "from": 1, "to": 6, "hide": [4], "marker": 2}, {"k": "numberline", "from": 0, "to": 6, "labels": "all", "marks": [1], "jumps": [[1, 2, "+1"], [2, 3, "+1"]]}],
+        [{"k": "gridmap", "cols": 6, "rows": 1, "start": [2, 0], "face": "left", "mode": "turns", "char": "car"}, {"k": "numbertrack", "from": 1, "to": 6, "hide": [6], "marker": 3}, {"k": "numberline", "from": 0, "to": 6, "labels": "all", "marks": [2], "jumps": [[2, 3, "+1"], [3, 4, "+1"], [4, 5, "+1"]]}],
+        [{"k": "gridmap", "cols": 7, "rows": 1, "start": [5, 0], "face": "right", "mode": "turns", "char": "car"}, {"k": "numbertrack", "from": 1, "to": 7, "hide": [2], "marker": 6}, {"k": "numberline", "from": 0, "to": 7, "labels": "all", "marks": [5], "jumps": [[5, 4, "-1"], [4, 3, "-1"], [3, 2, "-1"], [2, 1, "-1"]]}],
+        [{"k": "gridmap", "cols": 6, "rows": 1, "start": [0, 0], "face": "right", "mode": "turns", "char": "car"}, {"k": "numbertrack", "from": 1, "to": 6, "hide": [5], "marker": 1}, {"k": "numberline", "from": 0, "to": 6, "labels": "all", "marks": [0], "jumps": [[0, 1, "+1"], [1, 2, "+1"], [2, 3, "+1"], [3, 4, "+1"]]}],
+        [{"k": "gridmap", "cols": 6, "rows": 1, "start": [1, 0], "face": "right", "mode": "turns", "char": "car", "label": "Track: the car"}, {"k": "numbertrack", "from": 1, "to": 6, "hide": [4], "marker": 2}, {"k": "numberline", "from": 0, "to": 6, "labels": "all", "marks": [1], "jumps": [[1, 2, "+1"], [2, 3, "+1"]]}],
+    ],
+    "exit": [
+        [{"k": "gridmap", "cols": 6, "rows": 1, "start": [1, 0], "face": "right", "mode": "turns", "char": "car", "goal": [4, 0]}, {"k": "numbertrack", "from": 1, "to": 6, "hide": [4], "marker": 2}, {"k": "numberline", "from": 0, "to": 6, "labels": "all", "marks": [1], "jumps": [[1, 2, "+1"], [2, 3, "+1"]]}],
+        [{"k": "gridmap", "cols": 6, "rows": 1, "start": [4, 0], "face": "left", "mode": "turns", "char": "car"}, {"k": "numbertrack", "from": 1, "to": 6, "hide": [3], "marker": 5}, {"k": "numberline", "from": 0, "to": 6, "labels": "all", "marks": [4], "jumps": [[4, 3, "-1"], [3, 2, "-1"]]}],
+    ],
+})
+# support card: (concrete_tool = the virtual twin of the hands-on materials, visual_tool = the picture way)
+set_support_tools(L, {
+    "warm": [
+        ({"k": "countmat", "n": 7, "kind": "counter", "layout": "line"}, {"k": "dotcards", "n": 7, "layout": "line"}),
+        ({"k": "bundles", "tens": 0, "ones": 2}, {"k": "unitmeasure", "mode": "length", "items": [{"name": "top ribbon", "len": 10, "color": "red"}, {"name": "bottom ribbon", "len": 6, "color": "blue"}], "unit": "cubes"}),
+        ({"k": "tenframe", "count": 10}, {"k": "tenframe", "count": 3}),
+        ({"k": "cube", "n": 7}, {"k": "dotcards", "n": 7, "layout": "line"}),
+    ],
+    "prereq": [
+        ({"k": "gridmap", "cols": 3, "rows": 1, "char": "none", "items": [[0, 0, "circle"], [1, 0, "square"]], "label": "Track: circle and square"}, {"k": "numbertrack", "from": 1, "to": 3, "hide": [1], "marker": 1}),
+        ({"k": "cube", "n": 6}, {"k": "numbertrack", "from": 1, "to": 6}),
+        ({"k": "numbertrack", "from": 1, "to": 3, "hide": [1], "marker": 1}, {"k": "gridmap", "cols": 3, "rows": 1, "start": [0, 0], "face": "right", "mode": "turns", "char": "car"}),
+    ],
+    "ido": [
+        ({"k": "gridmap", "cols": 6, "rows": 1, "start": [1, 0], "face": "right", "mode": "turns", "char": "car", "goal": [4, 0]}, {"k": "numbertrack", "from": 1, "to": 6, "hide": [5], "marker": 2}),
+        ({"k": "turns", "start": "up", "turn": "quarter", "dir": "clockwise"}, {"k": "numbertrack", "from": 1, "to": 6, "hide": [5], "marker": 3}),
+    ],
+    "wedo": [
+        ({"k": "turns", "start": "up", "turn": "quarter", "dir": "clockwise"}, {"k": "numbertrack", "from": 1, "to": 6, "hide": [2], "marker": 4}),
+        ({"k": "cube", "n": 1}, {"k": "numbertrack", "from": 1, "to": 6, "hide": [3], "marker": 6}),
+        ({"k": "cube", "n": 2}, {"k": "numbertrack", "from": 1, "to": 6, "hide": [2], "marker": 4}),
+        ({"k": "turns", "start": "left", "char": "car", "turn": "half"}, {"k": "numbertrack", "from": 1, "to": 6, "hide": [2], "marker": 4}),
+    ],
+    "youdo": [
+        ({"k": "gridmap", "cols": 5, "rows": 1, "start": [0, 0], "face": "right", "mode": "turns", "char": "car", "goal": [2, 0]}, {"k": "numbertrack", "from": 1, "to": 5, "hide": [3], "marker": 1}),
+        ({"k": "gridmap", "cols": 5, "rows": 1, "start": [3, 0], "face": "left", "mode": "turns", "char": "car", "goal": [4, 0]}, {"k": "numbertrack", "from": 1, "to": 5, "hide": [5], "marker": 4}),
+        ({"k": "numbertrack", "from": 1, "to": 6, "hide": [1], "marker": 2}, {"k": "gridmap", "cols": 6, "rows": 1, "start": [1, 0], "face": "right", "mode": "turns", "char": "car", "goal": [4, 0]}),
+        ({"k": "cube", "n": 2}, {"k": "numbertrack", "from": 1, "to": 6, "hide": [4], "marker": 2}),
+        ({"k": "cube", "n": 3}, {"k": "numbertrack", "from": 1, "to": 6, "hide": [6], "marker": 3}),
+        ({"k": "numbertrack", "from": 1, "to": 7, "hide": [2], "marker": 6}, {"k": "numbertrack", "from": 1, "to": 7, "marker": 2}),
+        ({"k": "cube", "n": 4}, {"k": "numbertrack", "from": 1, "to": 6, "hide": [5], "marker": 1}),
+        ({"k": "gridmap", "cols": 6, "rows": 1, "start": [1, 0], "face": "right", "mode": "turns", "char": "car", "label": "Track: the car"}, {"k": "numbertrack", "from": 1, "to": 6, "hide": [4], "marker": 2}),
+    ],
+    "exit": [
+        ({"k": "gridmap", "cols": 6, "rows": 1, "start": [1, 0], "face": "right", "mode": "turns", "char": "car", "goal": [4, 0]}, {"k": "numbertrack", "from": 1, "to": 6, "hide": [4], "marker": 2}),
+        ({"k": "cube", "n": 2}, {"k": "numbertrack", "from": 1, "to": 6, "hide": [3], "marker": 5}),
+    ],
+})
