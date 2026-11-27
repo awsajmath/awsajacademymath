@@ -60,3 +60,9 @@
 - answers rechecked (9, green pencil, banana, 6; night, 5; jumps / claps any count, yesterday Tuesday / tomorrow Thursday, 8 pom poms, starting timer middle, light toast; You Do finished timer right, 6, dark toast, drawing; exit): no errors; note: the lesson uses a 30-second timer while the I can line says one minute (WRM uses both) -> left
 - practice level checked: warm-up next number 9, longer, AB pattern, 1 more than 5 (PK): no change
 - audit 0 missing, check_layout 0 FAIL
+
+## PK_Use_3_D_shapes_for_tasks
+- [support] support cards on 15 problems + 4 warm4_guides; tools preloaded (shapes3d with each problem's solids, faces / faces2d shown where flat faces matter; warm: fingers 3, clock 8:00 for night, compare 6 and 9, shapes3d cube / cylinder / sphere)
+- answers rechecked (3, night, group of 9, cylinder; cone, cuboid; curved, flat; sphere rolls, sphere rolls off, cuboid at the bottom, cone on top; You Do cylinder, sphere, sphere-roll / cube and cuboid-stack, tower; exit cube or cuboid): no errors; problem tools already pre-loaded; steps already lists
+- practice level checked: warm-up fingers 3, night, more of 6 and 9, cylinder (PK): no change
+- audit 0 missing, check_layout 0 FAIL
