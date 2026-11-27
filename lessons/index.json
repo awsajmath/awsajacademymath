@@ -5781,6 +5781,17 @@
    "ccss": "3.MD.C.7"
   },
   {
+   "id": "G5_Area_of_a_triangle_counting_squares",
+   "grade": "G5",
+   "title": "Area of a triangle (counting squares)",
+   "path": "lessons/g5-area-of-a-triangle-counting-squares/",
+   "sheet": "lessons/g5-area-of-a-triangle-counting-squares/sheet.pdf",
+   "extra": "lessons/g5-area-of-a-triangle-counting-squares/extra.pdf",
+   "slides": 23,
+   "wrm": "WRM Year 6 · Spring Block 5 · Step 3",
+   "ccss": "3.MD.C.6"
+  },
+  {
    "id": "G5_Area_of_any_triangle",
    "grade": "G5",
    "title": "Area of any triangle",
@@ -5792,6 +5803,28 @@
    "ccss": "3.MD.C.7"
   },
   {
+   "id": "G5_Calculate_angles",
+   "grade": "G5",
+   "title": "Calculate angles",
+   "path": "lessons/g5-calculate-angles/",
+   "sheet": "lessons/g5-calculate-angles/sheet.pdf",
+   "extra": "lessons/g5-calculate-angles/extra.pdf",
+   "slides": 20,
+   "wrm": "WRM Year 6 · Summer Block 1 · Step 2",
+   "ccss": "4.MD.C.7"
+  },
+  {
+   "id": "G5_Calculate_with_metric_measures",
+   "grade": "G5",
+   "title": "Calculate with metric measures",
+   "path": "lessons/g5-calculate-with-metric-measures/",
+   "sheet": "lessons/g5-calculate-with-metric-measures/sheet.pdf",
+   "extra": "lessons/g5-calculate-with-metric-measures/extra.pdf",
+   "slides": 21,
+   "wrm": "WRM Year 6 · Autumn Block 5 · Step 3",
+   "ccss": "5.MD.A.1"
+  },
+  {
    "id": "G5_Circles",
    "grade": "G5",
    "title": "Circles",
@@ -5801,6 +5834,17 @@
    "slides": 19,
    "wrm": "WRM Year 6 · Summer Block 1 · Step 9",
    "ccss": ""
+  },
+  {
+   "id": "G5_Classify_two_dimensional_figures_in_a_hierarchy",
+   "grade": "G5",
+   "title": "Classify two-dimensional figures in a hierarchy",
+   "path": "lessons/g5-classify-two-dimensional-figures-in-a-hierarchy/",
+   "sheet": "lessons/g5-classify-two-dimensional-figures-in-a-hierarchy/sheet.pdf",
+   "extra": "lessons/g5-classify-two-dimensional-figures-in-a-hierarchy/extra.pdf",
+   "slides": 19,
+   "wrm": "Custom CCSS lesson · #64",
+   "ccss": "5.G.B.3, 5.G.B.4"
   },
   {
    "id": "G5_Common_factors",
@@ -6036,8 +6080,8 @@
    "title": "Equivalent fractions, decimals and percentages",
    "path": "lessons/g5-equivalent-fractions-decimals-and-percentages/",
    "sheet": "lessons/g5-equivalent-fractions-decimals-and-percentages/sheet.pdf",
-   "extra": null,
-   "slides": 15,
+   "extra": "lessons/g5-equivalent-fractions-decimals-and-percentages/extra.pdf",
+   "slides": 17,
    "wrm": "WRM Year 6 · Spring Block 4 · Step 5",
    "ccss": "4.NF.C.6, 6.RP.A.3"
   },
@@ -6061,6 +6105,17 @@
    "slides": 17,
    "wrm": "WRM Year 5 · Autumn Block 3 · Step 3",
    "ccss": "4.OA.B.4"
+  },
+  {
+   "id": "G5_Form_equations",
+   "grade": "G5",
+   "title": "Form equations",
+   "path": "lessons/g5-form-equations/",
+   "sheet": "lessons/g5-form-equations/sheet.pdf",
+   "extra": null,
+   "slides": 16,
+   "wrm": "WRM Year 6 · Spring Block 2 · Step 6",
+   "ccss": "6.EE.B.6, 6.EE.B.7"
   },
   {
    "id": "G5_Form_expressions",
@@ -6094,6 +6149,39 @@
    "ccss": "5.OA.A.2, 6.EE.A.2.C"
   },
   {
+   "id": "G5_Fraction_line_plots",
+   "grade": "G5",
+   "title": "Fraction line plots",
+   "path": "lessons/g5-fraction-line-plots/",
+   "sheet": "lessons/g5-fraction-line-plots/sheet.pdf",
+   "extra": "lessons/g5-fraction-line-plots/extra.pdf",
+   "slides": 17,
+   "wrm": "Custom CCSS lesson · #63",
+   "ccss": "5.MD.B.2"
+  },
+  {
+   "id": "G5_Fraction_of_an_amount",
+   "grade": "G5",
+   "title": "Fraction of an amount",
+   "path": "lessons/g5-fraction-of-an-amount/",
+   "sheet": "lessons/g5-fraction-of-an-amount/sheet.pdf",
+   "extra": null,
+   "slides": 16,
+   "wrm": "WRM Year 6 · Autumn Block 4 · Step 6",
+   "ccss": "5.NF.B.4"
+  },
+  {
+   "id": "G5_Fraction_of_an_amount_find_the_whole",
+   "grade": "G5",
+   "title": "Fraction of an amount - find the whole",
+   "path": "lessons/g5-fraction-of-an-amount-find-the-whole/",
+   "sheet": "lessons/g5-fraction-of-an-amount-find-the-whole/sheet.pdf",
+   "extra": "lessons/g5-fraction-of-an-amount-find-the-whole/extra.pdf",
+   "slides": 17,
+   "wrm": "WRM Year 6 · Autumn Block 4 · Step 7",
+   "ccss": "5.NF.B.4"
+  },
+  {
    "id": "G5_Fractions_as_division",
    "grade": "G5",
    "title": "Fractions as division",
@@ -6111,7 +6199,7 @@
    "path": "lessons/g5-fractions-to-percentages/",
    "sheet": "lessons/g5-fractions-to-percentages/sheet.pdf",
    "extra": "lessons/g5-fractions-to-percentages/extra.pdf",
-   "slides": 21,
+   "slides": 20,
    "wrm": "WRM Year 6 · Spring Block 4 · Step 4",
    "ccss": "6.RP.A.3"
   },
@@ -6126,6 +6214,61 @@
    "ccss": "5.OA.B.3"
   },
   {
+   "id": "G5_Imperial_measures",
+   "grade": "G5",
+   "title": "Imperial measures",
+   "path": "lessons/g5-imperial-measures/",
+   "sheet": "lessons/g5-imperial-measures/sheet.pdf",
+   "extra": "lessons/g5-imperial-measures/extra.pdf",
+   "slides": 20,
+   "wrm": "WRM Year 6 · Autumn Block 5 · Step 5",
+   "ccss": "5.MD.A.1"
+  },
+  {
+   "id": "G5_Introduction_to_long_division",
+   "grade": "G5",
+   "title": "Introduction to long division",
+   "path": "lessons/g5-introduction-to-long-division/",
+   "sheet": "lessons/g5-introduction-to-long-division/sheet.pdf",
+   "extra": null,
+   "slides": 16,
+   "wrm": "WRM Year 6 · Autumn Block 2 · Step 11",
+   "ccss": "5.NBT.B.6"
+  },
+  {
+   "id": "G5_Line_graphs",
+   "grade": "G5",
+   "title": "Line graphs",
+   "path": "lessons/g5-line-graphs/",
+   "sheet": "lessons/g5-line-graphs/sheet.pdf",
+   "extra": "lessons/g5-line-graphs/extra.pdf",
+   "slides": 19,
+   "wrm": "WRM Year 6 · Spring Block 6 · Step 1",
+   "ccss": "5.G.A.2"
+  },
+  {
+   "id": "G5_Long_division_with_remainders",
+   "grade": "G5",
+   "title": "Long division with remainders",
+   "path": "lessons/g5-long-division-with-remainders/",
+   "sheet": "lessons/g5-long-division-with-remainders/sheet.pdf",
+   "extra": null,
+   "slides": 16,
+   "wrm": "WRM Year 6 · Autumn Block 2 · Step 12",
+   "ccss": "5.NBT.B.6"
+  },
+  {
+   "id": "G5_Measure_and_classify_angles",
+   "grade": "G5",
+   "title": "Measure and classify angles",
+   "path": "lessons/g5-measure-and-classify-angles/",
+   "sheet": "lessons/g5-measure-and-classify-angles/sheet.pdf",
+   "extra": null,
+   "slides": 16,
+   "wrm": "WRM Year 6 · Summer Block 1 · Step 1",
+   "ccss": "4.MD.C.5, 4.MD.C.6"
+  },
+  {
    "id": "G5_Mental_calculations_and_estimation",
    "grade": "G5",
    "title": "Mental calculations and estimation",
@@ -6134,6 +6277,17 @@
    "slides": 17,
    "wrm": "WRM Year 6 · Autumn Block 2 · Step 16",
    "ccss": "5.OA.A.2, 4.NBT.A.3"
+  },
+  {
+   "id": "G5_Metric_measures",
+   "grade": "G5",
+   "title": "Metric measures",
+   "path": "lessons/g5-metric-measures/",
+   "sheet": "lessons/g5-metric-measures/sheet.pdf",
+   "extra": "lessons/g5-metric-measures/extra.pdf",
+   "slides": 18,
+   "wrm": "WRM Year 6 · Autumn Block 5 · Step 1",
+   "ccss": "5.MD.A.1"
   },
   {
    "id": "G5_Multi_step_problems",
