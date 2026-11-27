@@ -19,10 +19,10 @@ D1000b = dict(maxv=1000, major=100, minor=100, r=150, fs=28)
 D500 = dict(maxv=500, major=50, minor=10, r=150, fs=28)
 
 WARM4 = [
-    calc("7 × 4 =", "28", "Multiplication facts", "fluency"),
+    calc("5 × 4 =", "20", "Multiplication facts", "fluency"),
     Wm(wq("Read the jug.", jugw(300, h=220, w=110, fs=26)) + fr("{B} mL"), "300 mL", "Read the jug. How many milliliters?", "Capacity", "last week"),
-    calc("48 ÷ 4 =", "12", "Divide 2-digit numbers", "last month"),
-    calc("352 + 140 =", "492", "Add 3-digit numbers", "last term"),
+    calc("30 ÷ 5 =", "6", "Divide by 5", "last month"),
+    calc("52 + 40 =", "92", "Add tens", "last term"),
 ]
 
 L = dict(
@@ -192,3 +192,89 @@ attach(L, {
           "Read aloud.", "Writing 700. Note it.", reveals="Reads between marks."),
     ],
 })
+
+
+# ---- 27 Nov (G2 gaps, half B): Visual / concrete support card on every problem; tools on every problem;
+# teacher wording and pre-loaded tools for each of the 4 warm-up boxes (defs/_g2b.py)
+from defs._g2b import S, sup, W as Wn, warm, NL as NLn, PW, EQ, ARR, COL, BUN, DIAL as DL, JUG, SHARE, MCH
+
+
+def _d100(v, what):
+    return S([f"Put the {what} (or a bag of {v} g) on a kitchen scale.", "Read the start and the end: 0 g and 1,000 g.", f"Count in 100s to the arrow: {v} g."],
+             ["Unroll the dial: draw a line from 0 to 1,000 in 100s.", f"Mark the arrow at {v}."], "“The scale counts in 100s. Count to the arrow.”",
+             [DL(v), NLn(0, 1000, 100, marks=[v])])
+
+
+def _half(v, what):
+    lo = v - 50
+    return S([f"Put the {what} on a kitchen scale.", f"The arrow is between {lo} and {lo + 100}.", f"Half way between is {v}."],
+             [f"Draw a line from {lo} to {lo + 100}. Fold it in half.", f"The middle is {v}."], f"“Half way between {lo} and {lo + 100} is {v}.”",
+             [DL(v), NLn(lo, lo + 100, 10, marks=[v])])
+
+
+def _d50(v, what):
+    return S(["Look at 0 to 50 on the scale. Count the gaps: 5.", "50 ÷ 5 = 10: each gap is 10 g.", f"Count in 10s to the arrow: {v} g."],
+             ["Draw a line from 0 to 50 with 5 gaps.", f"Jump in 10s: 10, 20 ... {v}."], "“Count the gaps, not the lines. Each gap is 10 g.”",
+             [DL(v, 500, 50, minor=5), NLn(0, 100, 10, marks=[v])])
+
+
+sup(L, {
+    "prereq": [
+        S(["Put a counter on 0 on a number line in 10s.", "Hop in 10s to the arrow: 10, 20 ... 60."], ["Draw the line. Write the missing 10s under the marks."],
+          "“Each jump is 10. Count the jumps.”", [NLn(0, 100, 10, marks=[60])]),
+        S(["Lay out 50 dh coins (or bags of 50 g) one at a time.", "Count on: 100, 150, 200, 250, 300."], ["Draw jumps of 50 on a number line from 100."],
+          "“Each jump is 50.”", [NLn(0, 300, 50, marks=[250, 300])]),
+        S(["Share 50 cubes into 5 equal piles.", "Count one pile: 10."], ["Draw a bar of 50. Split it into 5 equal parts of 10."],
+          "“50 shared into 5 groups is 10 each.”", [SHARE(50, 5, 10), EQ(5, 10)]),
+    ],
+    "ido": [_d100(300, "melon"), _half(650, "apples"), _d50(30, "box")],
+    "wedo": [
+        _d100(800, "rice"), S(["Look at 100 to 150 on the scale: 5 gaps of 10 g.", "Count from 150 in 10s: 160, 170."],
+                              ["Draw a line from 150 to 200 with 5 gaps.", "Mark 170."], "“Each gap is 10 g. Count on from 150.”",
+                              [DL(170, 500, 50, minor=5), NLn(150, 200, 10, marks=[170])]),
+        S(["Find 600 and 700 on the scale.", "Put a finger half way between them: 650."], ["Draw a line from 600 to 700. Fold it in half. Mark 650."],
+          "“650 is half way between 600 and 700.”", [DL(650), NLn(600, 700, 10, marks=[650])]),
+        S(["Put an apple on one side of a balance.", "Add weights on the other side: 100 g, 50 g, 50 g, 50 g. It balances.", "Add the weights: 250 g."],
+          ["Draw the weights as bars end to end: 100, 50, 50, 50.", "The whole bar is 250."], "“The scale balances, so the apple has the same mass as the weights.”",
+          [PW(250, [100, 50, 50, 50], "g"), NLn(0, 300, 50, marks=[100, 150, 200, 250])]),
+    ],
+    "youdo": [
+        _d100(200, "can"), _half(450, "bag"), _d50(60, "eraser"),
+        S(["Hold a real apple. Hold a 2 g paper clip and a 1 kg bag of rice.", "The apple is much heavier than a clip, much lighter than the bag."],
+          ["Draw 3 bars: 2 g (tiny), 200 g, 2,000 g (very long). Circle 200 g."], "“An apple is about as heavy as 200 paper clips.”", [DL(200)]),
+        S(["Build 164 with base 10.", "Take away 96: exchange a ten, then a hundred.", "68 is left."], ["Draw a bar of 164. Cut off 96. The rest is ?"],
+          "“Not enough ones or tens: exchange.”", [COL("-", 164, 96), PW(164, [96, "?"], "g", answer=68)]),
+        _half(650, "melon"),
+        S(["Put 3 equal boxes on one side, 100 g and 50 g on the other.", "The weights make 150 g. Share 150 g into 3 equal parts: 50 g."],
+          ["Draw a bar of 150 g. Split it into 3 equal parts.", "Each part is 50."], "“3 equal boxes share 150 g.”", [SHARE(150, 3, 50, "g"), PW(150, [50, 50, 50], "g")]),
+        S(["Pour 250 g of rice. Add 140 g: 390 g.", "Scoop out 90 g. 300 g is left."], ["Draw a bar of 250 and 140: 390.", "Cut off 90: 300 is left."],
+          "“First add. Then take away.”", [PW(390, [250, 140], "g"), PW(390, [90, "?"], "g", answer=300)]),
+    ],
+    "exit": [
+        _d50(40, "eraser"),
+        S(["Find 600 and 700 on a kitchen scale.", "Put a finger half way between: 650."], ["Draw a line from 600 to 700. Fold it in half. Mark 650."],
+          "“Half way between 600 and 700 is 650.”", [DL(650), NLn(600, 700, 10, marks=[650])]),
+    ],
+})
+
+warm(L, [
+    Wn("In this box we find 5 × 4.", ["4 groups of 5.", "Count in 5s: 5, 10, 15, 20.", "Write 20."],
+       "5 × 4 is 4 equal groups of 5, so we count in 5s.", "Frame: “4 groups of 5 is ___.”", "Hold up 4 hands. Count the fingers in 5s.",
+       "Writing 9 (5 + 4). Response: “× means groups. Count in 5s 4 times.”", [EQ(4, 5), MCH(5, 4)],
+       S(["Make 4 groups of 5 counters.", "Count in 5s: 5, 10, 15, 20."], ["Draw 4 rows of 5 dots. Write 5, 10, 15, 20."], "“4 fives is 20.”", [ARR(4, 5)])),
+    Wn("In this box we read the jug.", ["Find the marks: 100, 200, 300.", "Look at the top of the water.", "It is at 300: 300 mL."],
+       "Read the number at the top of the water.", "Frame: “There is ___ mL in the jug.”", "Pour water into a real jug to the 300 mL mark.",
+       "Reading the bottom of the jug. Response: “Look at the top of the water.”", [JUG(300)],
+       S(["Pour water to 300 mL in a measuring jug.", "Put your finger on the top of the water. Read the mark."], ["Draw the jug. Shade the water to 300."],
+         "“Read the top of the water.”", [JUG(300)])),
+    Wn("In this box we find 30 ÷ 5.", ["Share 30 into 5 equal groups.", "Or count in 5s to 30: 6 fives.", "Write 6."],
+       "30 ÷ 5 asks: how many 5s make 30?", "Frame: “There are ___ fives in 30.”", "Give 30 counters. Make groups of 5.",
+       "Writing 25 (30 − 5). Response: “÷ means share or group. How many groups of 5?”", [EQ(6, 5, 30), NLn(0, 30, 5, marks=[30])],
+       S(["Put 30 counters in groups of 5.", "Count the groups: 6."], ["Jump in 5s on a number line to 30.", "Count the jumps: 6."],
+         "“6 jumps of 5 make 30.”", [EQ(6, 5, 30), NLn(0, 30, 5, jumps=[[0, 5, "5"], [5, 10, "5"], [10, 15, "5"], [15, 20, "5"], [20, 25, "5"], [25, 30, "5"]])])),
+    Wn("In this box we add 4 tens to 52.", ["52 is 5 tens and 2 ones.", "Add 4 tens: 9 tens.", "The ones stay 2: 92."],
+       "Adding tens changes only the tens digit.", "Frame: “5 tens and 4 tens is 9 tens.”", "Build 52 with base 10. Add 4 rods.",
+       "Writing 56 (added 4 ones). Response: “40 is 4 tens. Add 4 rods.”", [BUN(52), {"k": "hundred", "shade": [52, 62, 72, 82, 92]}],
+       S(["Build 52 with 5 rods and 2 cubes.", "Add 4 rods. Count in 10s from 52: 62, 72, 82, 92."], ["Find 52 on a 100 square. Jump down 4 rows: 92."],
+         "“Only the tens change.”", [BUN(92), {"k": "hundred", "shade": [52, 62, 72, 82, 92]}])),
+])

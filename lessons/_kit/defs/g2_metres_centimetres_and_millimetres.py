@@ -207,3 +207,88 @@ finish(L, {
              reveals="Compares in the same unit.", tools=[CV("cm-mm", [1, 8])]),
     ],
 })
+
+
+# ---- 27 Nov (G2 gaps, half B): Visual / concrete support card on every problem; tools on every problem;
+# teacher wording and pre-loaded tools for each of the 4 warm-up boxes (defs/_g2b.py)
+from defs._g2b import S, sup, W, warm, RUL, NL, CV, EQ, ARR, MONEY, TF, HUND, CNT
+
+
+def _unit(what, best, why):
+    return S([f"Show a ruler with mm, a ruler with cm and a meter stick.", f"Hold each one by the {what}. Which fits best? {best}."],
+             ["Draw 3 bars: a tiny mm, a small cm, a long m.", f"Draw the {what} next to the bar that fits: {best}."], f"“{why}”",
+             [RUL(10, length=15, mm=True), CV("m-cm", [1]), CV("cm-mm", [1])])
+
+
+def _cmp(a, b, conv, note):
+    return S([f"Show {a} and {b} with a ruler and a meter stick.", note], [f"Draw both as bars in the same unit.", "The longer bar is bigger."],
+             "“Make the units the same. Then compare.”", conv)
+
+
+sup(L, {
+    "prereq": [
+        S(["Look at 1 cm on a ruler.", "Count the small marks inside it: 10."], ["Draw 1 cm. Draw 10 small marks inside it."],
+          "“10 mm make 1 cm.”", [CV("cm-mm", [1, 2]), RUL(1, length=3, mm=True)]),
+        S(["Lay 10 rulers of 10 cm along a meter stick.", "Count in 10s: 10, 20 ... 100."], ["Draw a bar for 1 m. Split it into 10 parts of 10 cm."],
+          "“100 cm make 1 m.”", [CV("m-cm", [1, 2]), NL(0, 100, 10, marks=[100])]),
+        _cmp("1 m", "1 mm", [CV("m-cm", [1]), CV("cm-mm", [1])], "1 mm is one tiny space. 1 m is the whole stick."),
+    ],
+    "ido": [
+        _unit("crayon", "cm", "A crayon is a few cm long: cm fits best."),
+        _cmp("1 m", "1 cm", [CV("m-cm", [1])], "1 m is 100 cm, so 1 m is longer: >."),
+        S(["Lay a 7 cm strip on a ruler with mm marks.", "Count the mm in 10s: 70 mm.", "Lay a 65 mm strip beside it: 7 cm is longer."],
+          ["Draw 7 bars of 10 mm: 70 mm.", "Draw a 65 mm bar under it. 70 is more than 65."], "“7 cm is 70 mm. 70 mm is longer than 65 mm.”",
+          [CV("cm-mm", [1, 7]), RUL(7, length=10, mm=True)]),
+    ],
+    "wedo": [
+        _unit("football field", "m", "A field is very long: use meters."),
+        _unit("ant", "mm", "An ant is tiny: use mm."),
+        S(["Look at 1 cm on a ruler. Count 10 small marks.", "10 mm fill 1 cm."], ["Draw 10 tiny bars of 1 mm end to end. They make 1 cm."],
+          "“10 mm is the same as 1 cm.”", [CV("cm-mm", [1]), RUL(1, length=3, mm=True)]),
+        S(["Lay a 4 cm strip on a ruler: 40 mm.", "Lay a 6 mm strip beside it: much shorter."], ["Draw a 40 mm bar and a 6 mm bar. The worm bar is longer."],
+          "“4 cm is 40 mm. 40 mm is longer than 6 mm.”", [CV("cm-mm", [1, 4]), RUL(4, length=10, mm=True)]),
+    ],
+    "youdo": [
+        _unit("door", "m", "A door is tall: use meters."),
+        _unit("eraser", "cm", "An eraser is a few cm long: cm fits best."),
+        _cmp("1 cm", "1 mm", [CV("cm-mm", [1]), RUL(1, length=3, mm=True)], "1 cm is 10 mm, so 1 cm is longer: >."),
+        S(["Lay 10 rulers of 10 cm along a meter stick.", "Count in 10s to 100."], ["Draw 1 m as a bar of 10 tens."], "“100 cm make 1 m.”",
+          [CV("m-cm", [1]), NL(0, 100, 10, marks=[100])]),
+        S(["Change each length to cm: 3 m = 300 cm, 2 cm, 98 cm.", "Line up 3 strips by size."], ["Draw 3 bars in cm: 2, 98, 300.", "Order from the shortest bar."],
+          "“Same unit first. Then order.”", [CV("m-cm", [1, 3]), NL(0, 300, 50, marks=[2, 98, 300])]),
+        S(["Lay a 6 cm strip on a ruler with mm: 60 mm.", "Lay a 50 mm strip beside it: 6 cm is longer."], ["Draw 6 bars of 10 mm.", "Draw 5 bars of 10 mm under it."],
+          "“6 cm is 60 mm. 60 is more than 50.”", [CV("cm-mm", [1, 6]), RUL(6, length=10, mm=True)]),
+        S(["Hold a meter stick by a child: 1 m = 100 cm.", "Add a 31 cm ruler on top: 131 cm. Omar is taller."], ["Draw a bar of 100 cm and a bar of 131 cm.", "The 131 bar is longer."],
+          "“1 m is 100 cm. 131 cm is more.”", [CV("m-cm", [1]), NL(0, 150, 10, marks=[100, 131])]),
+        S(["Measure a door with a meter stick: about 2 m.", "Count how many mm that is: 2,000. A very big number."],
+          ["Draw the door. Write 2 m beside it, and 2,000 mm. Which is easier?"], "“You can use mm, but m is the best unit.”",
+          [CV("m-cm", [1, 2]), CV("cm-mm", [1, 10])]),
+    ],
+    "exit": [
+        _cmp("50 cm", "1 m", [CV("m-cm", [1]), NL(0, 100, 10, marks=[50, 100])], "1 m is 100 cm. 50 cm is half of it: <."),
+        S(["Lay an 8 cm strip on a ruler with mm: 80 mm.", "Lay a 94 mm strip beside it: 94 mm is longer."], ["Draw 8 bars of 10 mm: 80.", "Draw a 94 mm bar under it."],
+          "“8 cm is 80 mm. 94 is more than 80.”", [CV("cm-mm", [1, 8]), RUL(9.4, length=10, mm=True)]),
+    ],
+})
+
+warm(L, [
+    W("In this box we subtract 9 from 16.", ["Start at 16.", "Take 6 to get to 10.", "Take 3 more: 7."],
+      "Take away to 10 first, then the rest.", "Frame: “16 take away 9 is ___.”", "Use 2 ten frames with 16 counters.",
+      "Writing 25 (added). Response: “The sign is minus. Take away.”", [TF(10, 6)],
+      S(["Fill a ten frame and 6 more: 16.", "Take away 6, then 3 more. Count: 7."], ["Draw a number line. Jump back 6 to 10, then 3 to 7."],
+        "“Back to 10 first.”", [TF(10, 6), NL(0, 20, jumps=[[16, 10, "−6"], [10, 7, "−3"]])])),
+    W("In this box we count dirham coins.", ["Start with the 25s: 25, 50.", "Count on 10: 60.", "Write 60 dirhams."],
+      "Count the biggest coins first, then count on.", "Frame: “There are ___ dirhams.”", "Real coins. Touch each one as you count.",
+      "Writing 3 (coins). Response: “Read the value on each coin.”", [MONEY(coins=[25, 25, 10])],
+      S(["Lay out 25 dh, 25 dh and 10 dh.", "Count on: 25, 50, 60."], ["Draw the 3 coins. Jump on a number line: 25, 50, 60."],
+        "“Big coins first. Count on.”", [MONEY(coins=[25, 25, 10]), NL(0, 60, 5, marks=[25, 50, 60])])),
+    W("In this box we find the odd number.", ["Make pairs for each number.", "Odd: 1 is left over.", "17 is odd."],
+      "Odd numbers have 1 left over when we make pairs. They end in 1, 3, 5, 7 or 9.", "Frame: “___ is odd. 1 is left over.”", "Build each number with cubes in pairs.",
+      "Circling 20 (biggest). Response: “Make pairs. Is one left over?”", [CNT(17, 2)],
+      S(["Make 17 counters into pairs.", "8 pairs and 1 left over: odd."], ["Draw 17 dots in 2 rows.", "One dot has no partner."],
+        "“1 left over: odd.”", [CNT(17, 2), HUND([14, 17, 20])])),
+    W("In this box we find 5 × 7.", ["7 groups of 5.", "Count in 5s: 5, 10 ... 35.", "Write 35."],
+      "5 × 7 is 7 equal groups of 5.", "Frame: “7 groups of 5 is ___.”", "Count in 5s on fingers.",
+      "Writing 12 (5 + 7). Response: “× means groups. Count in 5s 7 times.”", [EQ(7, 5), ARR(7, 5)],
+      S(["Make 7 groups of 5 counters.", "Count in 5s: 5, 10 ... 35."], ["Draw 7 rows of 5 dots.", "Write 5, 10 ... 35."], "“7 fives is 35.”", [ARR(7, 5)])),
+])

@@ -23,7 +23,7 @@ L = dict(
     warm4=[
         dict(q=f'Count the money.<div class="vis">{coins_svg([10, 10, 5, 5], grade="Grade 2")}</div><p class="frame">{BOX} dirhams</p>', a="30 dirhams", slide="Count the money: 10 dh, 10 dh, 5 dh, 5 dh. ___ dirhams", strand="Money", when="last term"),
         dict(q=f'A pentagon has {SBOX} sides.', a="5", slide="A pentagon has ___ sides.", strand="Shapes", when="last term"),
-        dict(q=f'<p class="big">3 × 6 = {SBOX}</p>', a="18", slide="3 × 6 = ___", strand="Multiply", when="last month", calc=True),
+        dict(q=f'<p class="big">5 × 6 = {SBOX}</p>', a="30", slide="5 × 6 = ___", strand="Multiply", when="last month", calc=True),
         dict(q=f'<p class="big">52 − 28 = {SBOX}</p>', a="24", slide="52 − 28 = ___", strand="Add and subtract", when="last term", calc=True),
     ],
     prereq=[
@@ -216,3 +216,81 @@ finish(L, {
              watch="Writing 8. Response: “Closer, not before.”", reveals="Rounds up when the end is past halfway.", tools=[NL(0, 11, [9])]),
     ],
 })
+
+
+# ---- 27 Nov (G2 gaps, half B): Visual / concrete support card on every problem; tools on every problem;
+# teacher wording and pre-loaded tools for each of the 4 warm-up boxes (defs/_g2b.py)
+from defs._g2b import S, sup, W, warm, RUL, NL, EQ, ARR, COL, BUN, MONEY, SH2
+
+_U = {"in": ("inch", "inches", 12), "cm": ("cm", "cm", 15)}
+
+
+def _near(v, u, obj="pencil", start=0):
+    one, many, ln = _U[u]
+    end = start + v
+    lo, hi = int(end), int(end) + 1
+    near = round(end)
+    return S([f"Lay a real {obj} on a ruler. One end on {start}.", f"The end is between {lo} and {hi}.", f"Which mark is closer? {near}." +
+              (f" From {start} to {near} is {near - start} {many}." if start else "")],
+             [f"Draw a line from {lo} to {hi}. Mark the half way point.", f"The end is on the {near} side of half way: about {near - start} {many}."],
+             "“Find the 2 marks. Which one is the end closer to?”", [RUL(round(end * 4) / 4 if u == "in" else end, start=start, unit=u, length=ln, obj=obj),
+                                                                     NL(lo, hi, 1, marks=[near])])
+
+
+def _set(items, u):
+    one, many, ln = _U[u]
+    ns = [round(v) for _, v in items]
+    names = ", ".join(f"{k}: about {n}" for (k, _), n in zip(items, ns))
+    return S(["Measure one object at a time. One end on 0.", "Find the 2 marks round its end. Pick the closer one.", names + f" {many}."],
+             ["Draw each end between 2 marks.", "Circle the closer mark for each one."], "“One object at a time. Which mark is closer?”",
+             [RUL(round(items[0][1] * 4) / 4 if u == "in" else items[0][1], unit=u, length=ln), NL(0, max(ns) + 1, 1, marks=ns)])
+
+
+sup(L, {
+    "prereq": [
+        S(["Lay a pencil on a ruler. One end on 0.", "Count the inch spaces: 4."], ["Draw a ruler line. Shade 4 spaces from 0."],
+          "“Start at 0. Count the spaces.”", [RUL(4, unit="in", length=6, obj="pencil"), NL(0, 5, marks=[4])]),
+        S(["Put a counter on the arrow on a number line from 3 to 4.", "Slide it to the nearest whole number: 3."],
+          ["Draw 3 and 4 with a half way mark.", "The arrow is before half way: 3."], "“Before half way: go back. After half way: go on.”", [NL(3, 4, 1, marks=[3])]),
+        S(["Cut strips of 5 inches and 8 inches.", "Line up the ends: 8 inches sticks out."], ["Draw 2 bars from the same start.", "The longer bar is 8."],
+          "“Line up the ends. The longer one sticks out.”", [NL(0, 8, marks=[5, 8]), RUL(8, unit="in", length=10)]),
+    ],
+    "ido": [_near(5.2, "in"), _near(7.8, "cm", "crayon"), _set([("A", 3.1), ("B", 5.8), ("C", 2.2)], "in")],
+    "wedo": [
+        _near(4.8, "in", "marker"), _near(9.2, "cm", "ribbon"), _set([("A", 4.1), ("B", 6.9), ("C", 8.2)], "cm"),
+        S(["Lay a pencil on a ruler. The end is between 5 and 6.", "It is just past 5: closer to 5."], ["Draw 5 and 6 with a half way mark.", "The end is before half way: about 5."],
+          "“Is the end closer to 5 or to 6?”", [RUL(5.25, unit="in", length=7, obj="pencil"), NL(5, 6, 1, marks=[5])]),
+    ],
+    "youdo": [
+        _near(3.1, "in", "crayon"), _near(6.2, "cm", "stick"), _near(4.9, "in", "straw"),
+        _set([("A", 2.8), ("B", 5.1), ("C", 4.2)], "in"), _near(7.2, "cm", "stick"),
+        _set([("A", 3.2), ("B", 9.1), ("C", 6.8)], "cm"), _near(4.1, "in", "pencil", start=2),
+        S(["Measure A, B and C one at a time: about 4, 4 and 5 inches.", "Lay them side by side: C sticks out."], ["Draw 3 bars from the same start.", "Write about 4, 4, 5. Circle C."],
+          "“Measure each one. The biggest number is the longest.”", [RUL(4.75, unit="in", length=6), NL(0, 6, 1, marks=[4, 5])]),
+    ],
+    "exit": [_near(6.2, "in", "ribbon"), _near(8.8, "cm", "crayon")],
+})
+
+warm(L, [
+    W("In this box we count the money.", ["Start with the 10s: 10, 20.", "Count on the 5s: 25, 30.", "Write 30 dirhams."],
+      "Count the biggest coins first, then count on.", "Frame: “There are ___ dirhams.”", "Real coins. Touch each one as you count.",
+      "Writing 4 (the number of coins). Response: “Read the value on each coin.”", [MONEY(coins=[10, 10, 5, 5])],
+      S(["Lay out 10 dh, 10 dh, 5 dh, 5 dh.", "Count on as you touch: 10, 20, 25, 30."], ["Draw the 4 coins. Jump on a number line: 10, 20, 25, 30."],
+        "“Big coins first. Count on.”", [MONEY(coins=[10, 10, 5, 5]), NL(0, 30, 5, marks=[10, 20, 25, 30])])),
+    W("In this box we count the sides of a pentagon.", ["Put a dot on one side.", "Count each side once, round the shape.", "Stop at the dot: 5."],
+      "A pentagon has 5 straight sides.", "Frame: “A pentagon has ___ sides.”", "Trace each side of a pentagon card with a finger.",
+      "Counting a side twice. Response: “Mark where you start.”", [SH2(["pentagon"])],
+      S(["Make a pentagon with 5 straws.", "Count the straws: 5 sides."], ["Draw a pentagon. Tick each side as you count."],
+        "“5 sides: a pentagon.”", [SH2(["pentagon"])])),
+    W("In this box we find 5 × 6.", ["6 groups of 5.", "Count in 5s 6 times: 5, 10, 15, 20, 25, 30.", "Write 30."],
+      "5 × 6 is 6 equal groups of 5, so we count in 5s.", "Frame: “6 groups of 5 is ___.”", "Count in 5s on fingers, one hand at a time.",
+      "Writing 11 (5 + 6). Response: “× means groups. Count in 5s 6 times.”", [EQ(6, 5), ARR(6, 5)],
+      S(["Make 6 groups of 5 counters.", "Count in 5s: 5, 10 ... 30."], ["Draw 6 rows of 5 dots. Write 5, 10 ... 30."],
+        "“6 fives is 30.”", [EQ(6, 5), ARR(6, 5)])),
+    W("In this box we subtract 28 from 52.", ["Ones: 2 take 8? Not enough.", "Exchange 1 ten: 12 − 8 = 4.", "Tens: 4 − 2 = 2. Write 24."],
+      "When there are not enough ones, exchange 1 ten for 10 ones.", "Frame: “I exchange 1 ten for 10 ones.”", "Build 52 with base 10.",
+      "Writing 36 (8 − 2). Response: “We take 8 from 2: not enough. Exchange.”", [COL("-", 52, 28)],
+      S(["Build 52 with 5 rods and 2 cubes.", "Swap 1 rod for 10 cubes. Take away 2 rods and 8 cubes.", "Count what is left: 24."],
+        ["Draw 5 sticks and 2 dots.", "Cross out 1 stick, draw 10 dots. Cross out 2 sticks and 8 dots."], "“Not enough ones: exchange a ten.”",
+        [BUN(52), COL("-", 52, 28)])),
+])

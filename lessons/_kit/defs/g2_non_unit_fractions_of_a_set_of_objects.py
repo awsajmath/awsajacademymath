@@ -17,11 +17,11 @@ L = dict(
     ican="I can find a non-unit fraction of a set: divide to find one part, then take more parts.",
     ccss="3.NF.A.1, 3.OA.A.2",
     wrm="WRM Year 3 · Summer Block 1 · Step 5",
-    student_intro="In this lesson we will find fractions like 3/4 of 12. We find one part first. Then we take more parts.",
+    student_intro="In this lesson we will find fractions like three quarters of 12. We find one part first. Then we take more parts.",
     warm4=[
         C("4 × 5 =", "20", "Multiply", "fluency"),
         Wb(f'Write the time.{vis(clock(7, 30, r=70))}{big(f"{BOX} : {BOX}")}', "7:30", "What time does the clock show?", "Time", "last month"),
-        C("245 + 132 =", "377", "Add", "last term"),
+        C("45 + 32 =", "77", "Add", "last term"),
         Wb(f'Count the money.{vis(coins_svg([50, 25, 10, 5], grade="Grade 2"))}{big(f"{BOX} dirhams")}', "90 dirhams",
            "Count the money: 50 dh, 25 dh, 10 dh, 5 dh.", "Money", "last month"),
     ],
@@ -205,11 +205,74 @@ for p, g in zip(L["exit"], [
          tools=[BAR_T(25, 5, 5)]),
 ]): p["g"] = g
 
-done(L, ["multiply facts", "time", "add 3-digit numbers", "money in dirhams"],
+done(L, ["multiply facts", "time", "add 2-digit numbers", "money in dirhams"],
      "Read the boxes aloud. Have a multiplication chart, a real clock, base 10 blocks and play dirham coins.",
-     dict(intro="In this lesson we will find fractions like 3/4 of 12. We find one part first. Then we take more parts.",
+     dict(intro="In this lesson we will find fractions like three quarters of 12. We find one part first. Then we take more parts.",
           point="The bar shows the whole split into equal parts. The denominator says how many parts, so we divide by it to find one part. The numerator says how many parts we take, so we multiply.",
           ell="Pre-teach 3 words with the bar: point to the denominator, then the parts. Gesture: chop for “divide”, scoop for “take”.",
           student="“The whole is divided into ___ equal parts. One part is ___. ___ parts are ___.” Choral, partner, alone.",
           tier2="Real counters dealt into a paper bar before any picture. Keep the bar visible while writing.",
           watch="Students who divide by the numerator. Response: “Count the parts in the bar. That is the number we divide by.”"))
+
+
+# ---- 27 Nov (G2 gaps, half B): Visual / concrete support card on every problem; tools on every problem;
+# teacher wording and pre-loaded tools for each of the 4 warm-up boxes (defs/_g2b.py)
+from defs._g2b import S, sup, W as Wn, warm, NL, EQ, ARR, BUN, CNT, SHARE, FB, CLK, MONEY, COL
+
+_NAME = {2: "halves", 3: "thirds", 4: "quarters", 5: "fifths", 8: "eighths"}
+
+
+def _fs(n, d, tot, what="counters"):
+    e = tot // d
+    return S([f"Count out {tot} {what}.", f"Share them into {d} equal groups: {e} in each.", f"Take {n} groups: {n} × {e} = {n * e}."],
+             [f"Draw a bar of {tot}. Split it into {d} equal parts. Write {e} in each.", f"Shade {n} parts: {n * e}."],
+             f"“Divide by {d} to find 1 part. Then take {n} parts.”", [SHARE(tot, d, e), FB(d, n), CNT(tot, e)])
+
+
+sup(L, {
+    "prereq": [
+        S(["Share 12 counters into 4 equal groups.", "Count one group: 3."], ["Draw a bar of 12. Split it into 4 equal parts of 3."],
+          "“12 shared into 4 groups is 3 each.”", [SHARE(12, 4, 3), CNT(12, 3)]),
+        S(["Share 15 counters into 3 equal groups.", "One group is 1 third: 5."], ["Draw a bar of 15. Split it into 3 equal parts. 1 part is 5."],
+          "“1 third: share into 3, take 1 group.”", [SHARE(15, 3, 5), FB(3, 1)]),
+        S(["Fold a paper strip into 4 equal parts. Shade 3.", "The 4 parts is the bottom number."], ["Draw a bar in 4 parts. Shade 3. Point to the 4 under the line."],
+          "“The denominator tells how many equal parts.”", [FB(4, 3)]),
+    ],
+    "ido": [_fs(3, 4, 12), _fs(2, 3, 15),
+            S(["Make 40 with 4 rods of 10. Share into 5 equal groups: 8 each (swap rods for cubes).", "Take 3 groups: 24."],
+              ["Draw a bar of 40 in 5 equal parts of 8.", "Shade 3 parts: 8, 16, 24."], "“Divide by 5. Then take 3 parts.”", [SHARE(40, 5, 8), FB(5, 3)])],
+    "wedo": [_fs(2, 3, 9), _fs(3, 5, 15),
+             S(["Share 12 counters into 4 groups (the denominator): 3 each.", "Take 3 groups (the numerator): 9.", "Try Tiny’s way: 12 ÷ 3 = 4, × 4 = 16. Too many."],
+               ["Draw a bar in 4 parts of 3. Shade 3 parts: 9."], "“Divide by the bottom number. Multiply by the top number.”", [SHARE(12, 4, 3), FB(4, 3)]),
+             _fs(5, 8, 16)],
+    "youdo": [_fs(2, 3, 12), _fs(3, 4, 8), _fs(2, 5, 20), _fs(3, 4, 20), _fs(3, 5, 10), _fs(3, 8, 24, "dates"),
+              S(["Use counters for each one. Share, then take the parts.", "2 thirds of 9 = 6. 3 quarters of 8 = 6. 2 fifths of 20 = 8. 3 fifths of 10 = 6."],
+                ["Draw a bar for each one. Write the answer under it.", "Circle the bars that show 6."], "“Work out each one. Then check: is it 6?”",
+                [SHARE(9, 3, 3), SHARE(8, 4, 2), SHARE(20, 5, 4), SHARE(10, 5, 2)]),
+              S(["Share 12 counters into 3 groups: 4 each. Take 2: 8. True.", "Share 12 into 4 groups: 3 each. Take 3: 9, not 4. False."],
+                ["Draw 2 bars of 12: one in 3 parts, one in 4 parts.", "Shade the parts. Count."], "“Work it out. Then check the sentence.”",
+                [SHARE(12, 3, 4), SHARE(12, 4, 3)])],
+    "exit": [_fs(3, 4, 16), _fs(2, 5, 25)],
+})
+
+warm(L, [
+    Wn("In this box we find 4 × 5.", ["4 groups of 5.", "Count in 5s: 5, 10, 15, 20.", "Write 20."],
+       "4 × 5 is 4 equal groups of 5.", "Frame: “4 groups of 5 is ___.”", "Hold up 4 hands. Count the fingers in 5s.",
+       "Writing 9 (4 + 5). Response: “× means groups. Count in 5s.”", [EQ(4, 5), ARR(4, 5)],
+       S(["Make 4 groups of 5 counters.", "Count in 5s: 5, 10, 15, 20."], ["Draw 4 rows of 5 dots."], "“4 fives is 20.”", [ARR(4, 5)])),
+    Wn("In this box we read the time.", ["The long hand points to 6: 30 minutes.", "The short hand is past 7.", "Write 7:30."],
+       "Half past 7 is 7:30: 30 minutes past 7.", "Frame: “It is 7:30.”", "Use a real clock with a digital card.",
+       "Writing 6:30. Response: “The short hand has just passed 7.”", [CLK("7:30", digital=True, hands=True)],
+       S(["Set a toy clock to 7 o’clock.", "Move the long hand to 6: 30 minutes. Write 7:30."], ["Draw a clock. Shade the half from 12 to 6."],
+         "“Half past 7 is 7:30.”", [CLK("7:30", digital=True, hands=True)])),
+    Wn("In this box we add 45 and 32.", ["Ones: 5 + 2 = 7.", "Tens: 4 + 3 = 7.", "Write 77."],
+       "Add the ones, then the tens.", "Frame: “4 tens and 3 tens is 7 tens.”", "Build both numbers with base 10.",
+       "Adding the tens to the ones (45 + 3). Response: “32 has 3 tens.”", [COL("+", 45, 32), BUN(77)],
+       S(["Build 45 and 32 with rods and cubes.", "Count the tens: 7. Count the ones: 7."], ["Draw sticks and dots for both. Count: 77."],
+         "“Tens with tens. Ones with ones.”", [BUN(77), COL("+", 45, 32)])),
+    Wn("In this box we count the money.", ["Start with 50.", "Count on: 75, 85, 90.", "Write 90 dirhams."],
+       "Count the biggest coins first, then count on.", "Frame: “There are ___ dirhams.”", "Real coins. Touch each one as you count.",
+       "Writing 4 (coins). Response: “Read the value on each coin.”", [MONEY(coins=[50, 25, 10, 5])],
+       S(["Lay out 50, 25, 10 and 5 dh.", "Count on: 50, 75, 85, 90."], ["Draw the coins. Jump on a number line: 50, 75, 85, 90."],
+         "“Big coins first. Count on.”", [MONEY(coins=[50, 25, 10, 5]), NL(0, 90, 5, labels=[0, 50, 75, 85, 90], marks=[50, 75, 85, 90])])),
+])

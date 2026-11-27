@@ -208,3 +208,71 @@ for p, g in zip(L["exit"], [
         tools=[{"k": "pvchart", "digits": 135}], point="Exchange in the ones and the tens.", ell="Frame: “45 × 3 is ___.”", tier2="Allow a partition tree.",
         watch="Writing 1215. Response: “Add 120 and 15.”", reveals="Exchanges in both places."),
 ]): p["guide"] = g
+
+
+# ---- 27 Nov (G2 gaps, half B): Visual / concrete support card on every problem; tools on every problem;
+# teacher wording and pre-loaded tools for each of the 4 warm-up boxes (defs/_g2b.py)
+from defs._g2b import S, sup, W, warm, NL, EQ, ARR, BUN, PV, MCH, PWM, MONEY, CLK, EQB
+
+
+def _mx(a, b):
+    t, o = a // 10 * 10, a % 10
+    ones, tens = o * b, t * b
+    ex = f" {ones} ones: exchange 10 ones for 1 ten." if ones >= 10 else ""
+    return S([f"Make {b} groups of {a} with base 10 ({t // 10} tens and {o} ones each).", f"Put all the ones together: {ones}.{ex}",
+              f"Count the tens: {tens}. Add: {tens} + {ones} = {a * b}."],
+             [f"Draw a part-whole: {a} splits into {t} and {o}.", f"{t} × {b} = {tens}. {o} × {b} = {ones}. {tens} + {ones} = {a * b}."],
+             f"“{b} groups of {a}: multiply the tens, multiply the ones, then add.”", [EQ(b, a), PV(a * b), PWM(a, [t, o])])
+
+
+sup(L, {
+    "prereq": [
+        S(["Make 4 groups of 3 counters.", "Count in 3s: 3, 6, 9, 12."], ["Draw 4 rows of 3 dots. Count them."], "“4 groups of 3 is 12.”", [EQ(4, 3), MCH(3, 4)]),
+        S(["Make 4 groups of 3 rods (3 tens).", "Count the rods: 12 tens = 120."], ["Draw 4 groups of 3 sticks. 12 tens is 120."],
+          "“4 × 3 = 12, so 4 × 3 tens = 12 tens.”", [EQ(4, 30), PV(120)]),
+        S(["Make 2 groups of 23 with base 10.", "Tens: 4. Ones: 6. 46."], ["Draw 2 groups of 2 sticks and 3 dots.", "Count: 46."], "“2 groups of 23 is 46.”",
+          [EQ(2, 23), PV(46)]),
+    ],
+    "ido": [_mx(24, 4), _mx(26, 3)],
+    "wedo": [
+        _mx(15, 4),
+        S(["Build 5 groups of 32 with base 10.", "Ones: 10: exchange for 1 ten. Tens: 15 tens = 150, and 1 more ten: 160."],
+          ["Draw 5 rows of 3 sticks and 2 dots.", "30 × 5 = 150. 2 × 5 = 10. 160."], "“5 groups of 32: tens, then ones.”", [EQ(5, 32), PV(160), PWM(32, [30, 2])]),
+        S(["Build 4 groups of 14 with base 10.", "Group the 4 tens: 40. Group the 16 ones: 1 ten and 6. Total 56."],
+          ["Draw the part-whole: 14 is 10 and 4.", "10 × 4 = 40. 4 × 4 = 16. 40 + 16 = 56."], "“Split 14 into 10 and 4.”", [PWM(14, [10, 4]), EQ(4, 14), PV(56)]),
+        S(["Build 3 groups of 25 with base 10.", "15 ones: exchange 10 ones for 1 ten. 6 tens + 1 ten = 7 tens.", "75, not 615."],
+          ["Draw a place value chart. Write 60 in tens and 15 in ones.", "Move 10 ones across as 1 ten: 75."], "“15 ones does not fit in one column. Exchange.”",
+          [EQ(3, 25), PV(75)]),
+    ],
+    "youdo": [
+        _mx(23, 5), _mx(24, 3), _mx(35, 4), _mx(17, 3), _mx(34, 4), _mx(25, 5),
+        S(["Make groups of 22 with base 10 until you reach 88.", "Count the groups: 4."], ["Jump in 22s on a number line: 22, 44, 66, 88."],
+          "“How many 22s make 88?”", [NL(0, 88, 22, labels="all", jumps=[[0, 22, "22"], [22, 44, "22"], [44, 66, "22"], [66, 88, "22"]]), EQ(4, 22)]),
+        S(["Pick 3 digit cards. Make a 2-digit number and a 1-digit number.", "Build the groups with base 10. Count the tens and ones."],
+          ["Draw the part-whole for your 2-digit number.", "Multiply each part. Add."], "“Tens times, ones times, then add.”", [EQ(5, 21), PV(105), PWM(21, [20, 1])]),
+    ],
+    "exit": [_mx(27, 3), _mx(45, 3)],
+})
+
+warm(L, [
+    W("In this box we add 45 and 8.", ["Make 50 first: 45 + 5 = 50.", "8 is 5 and 3.", "50 + 3 = 53."],
+      "Make the next ten first, then add the rest.", "Frame: “45 and 5 make 50. 50 and 3 is 53.”", "Build 45 with base 10. Add 8 cubes.",
+      "Writing 413 or 43. Response: “13 ones: make a new ten.”", [BUN(45), NL(40, 60, jumps=[[45, 50, "+5"], [50, 53, "+3"]])],
+      S(["Build 45. Add 8 cubes.", "Swap 10 cubes for 1 rod: 5 tens and 3 ones."], ["Jump on a number line: 45 to 50, then to 53."],
+        "“Make the next ten.”", [BUN(53), NL(40, 60, jumps=[[45, 50, "+5"], [50, 53, "+3"]])])),
+    W("In this box we write a number with 0 tens.", ["4 hundreds: write 4.", "0 tens: write 0.", "6 ones: write 6. 406."],
+      "A 0 holds the tens place so the 4 stays in the hundreds.", "Frame: “4 hundreds, 0 tens and 6 ones is ___.”", "Build it on a place value chart.",
+      "Writing 46. Response: “Where are the hundreds? Hold the tens place with 0.”", [PV(406)],
+      S(["Put 4 hundreds and 6 ones on a place value chart.", "The tens column is empty: write 0."], ["Draw the H T O chart. Write 4, 0, 6."],
+        "“0 means no tens.”", [PV(406)])),
+    W("In this box we count the money.", ["Start with 50.", "Count on 25: 75. Count on 5: 80.", "Write 80 dirhams."],
+      "Count the biggest coins first, then count on.", "Frame: “There are ___ dirhams.”", "Real coins. Touch each one as you count.",
+      "Writing 3 (coins). Response: “Read the value on each coin.”", [MONEY(coins=[50, 25, 5])],
+      S(["Lay out 50 dh, 25 dh and 5 dh.", "Count on: 50, 75, 80."], ["Draw the coins. Jump on a number line: 50, 75, 80."],
+        "“Big coins first. Count on.”", [MONEY(coins=[50, 25, 5]), NL(0, 80, 5, labels=[0, 50, 75, 80], marks=[50, 75, 80])])),
+    W("In this box we read the time.", ["The long hand points to 6: half past.", "The short hand is past 2.", "Half past 2."],
+      "When the long hand points to 6, it is half past.", "Frame: “It is half past ___.”", "Use a real clock.",
+      "Saying half past 3. Response: “The short hand has just passed 2.”", [CLK("2:30", digital=False, hands=True)],
+      S(["Set a toy clock to 2 o’clock.", "Move the long hand half way round, to 6."], ["Draw a clock. Shade the half from 12 to 6."],
+        "“Half way round is half past.”", [CLK("2:30", digital=False, hands=True)])),
+])
