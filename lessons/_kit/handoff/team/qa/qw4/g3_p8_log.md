@@ -47,3 +47,11 @@
 - [support-card] warm4: added L["warm4_guides"] (multchart 9 × 4, angle 90, clock 15:45, column 602 − 245) and attached to the boxes
 - [practice-level] warm4 checked (9 × 4, right angle, 24-hour time, 602 − 245): fluency / review level -> no change
 - after: audit 0 missing, check_layout 0 FAIL (4 WARN), slashcheck 0
+
+## G3_Multiples_of_3
+- [practice-level] warm4 box 2 "4,385 − 1,142" (G4 subtraction) -> "485 − 142 =" (343); strand in guide Rotate and warm guide updated
+- [repeat] You Do ★ circle-all had 27, the same number as exit 2 (Is 27 a multiple of 3?) -> 18 (answer 9, 15 and 18); note updated
+- [support-card] all 19 problems (check 3, I Do 2, We Do 4, You Do 8, exit 2): added support cards (cube towers of 3, groups, number line, split arrays)
+- [support-card] warm4: added L["warm4_guides"] (column 62 + 29, column 485 − 142, compare 4,068 / 4,608, clock 4:25) and attached to the boxes
+- [layout-fill] Extra Practice ★★★ tower bar model prints small beside its work grid -> not fixed: readable; a bigger picture would push the problem off the 2-page Extra cap
+- after: audit 0 missing, check_layout 0 FAIL (4 WARN), slashcheck 0
