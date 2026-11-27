@@ -82,3 +82,12 @@
 - [tools] every problem's number line now marks its own temperatures / numbers with the problem's jumps (prereq C had none: counters 23)
 - [support] support cards on 20 problems + 4 warm4_guides (also warm4[i]["guide"])
 - answers all recomputed (0, 6 °C, 0, −3 °C, −1 −3 −5, B −5 °C, −7 °C, −2 −6, False −1, −8 °C, −4 °C, −3, −1 −2, −6 and −12, −5 −1 3, −2 °C, 7, False −1, −5 °C, −6 °C): correct.
+
+## G4_Use_fractions_as_operators
+- [repeat] warm4 box 2: "3/5 of 20" (fraction of an amount = today's skill) -> "Round 3,482 to the nearest 100" (3,500); guide Warm-up rotate line and tier 2 updated
+- [practice-level] warm4 box 4: "4,000 − 1,265" (4-digit, G4) -> "400 − 165" (235, G3)
+- [repeat] exit[0] "2/3 of 6 and 6 × 2/3" repeated ido[1]; exit[1] "3/4 of 24" repeated youdo[2] (both also on Extra Practice) -> "3/5 of 10 and 10 × 3/5" (6, 6, same) and "4/5 of 25" (20); notes and guide Exit updated
+- [teacher-notes] 10 notes had steps as one "1. ... 2. ..." string -> lists
+- [tools] Teddy / Annie had no tools -> added; every problem's tools pre-loaded (share bar model with total, groups and answer; equal groups; fraction bars and mixed-number tool with its own fractions; jug at 300 of 750 ml)
+- [support] support cards on 19 problems + 4 warm4_guides (also warm4[i]["guide"])
+- answers all recomputed (4, 2, 6/5, 2 / 2, 4 / 4, 3 / 3, 9 / 9, 7/5 = 1 2/5, 300 ml, 5 / 5, 10 / 10, 18, three cards = 6, T F T, c), both 18, 45 boxes, 6 / 6, 20): correct. All fractions on the sheet stacked; warm-up slide text in words.

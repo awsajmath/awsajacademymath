@@ -60,3 +60,18 @@
 - [tools] 8 problems had an empty coordinate grid (CG([])) and 3 had none -> every problem: coordgrid with the shape's vertices, plus a second coordgrid with the image vertices to plot (plot: true)
 - [support] support cards on 20 problems (fold and pin / mirror; count squares to the line) + 4 warm-up notes (warm4_guides + each box's guide)
 - No CCSS gaps listed. No fractions.
+
+## G4_Roman_numerals_to_1000
+- [repeat] exit 1 "Write 974" repeated I Do 2 (974) -> 683 (DCLXXXIII); exit 2 "CD, DC" repeated I Do 1 -> DCX = 610, CDX = 410; You Do TF "CD = 400" repeated I Do 1 -> "CDL = 450" (True); notes and Guide D exits updated
+- [practice-level] warm4 box 1: 7 × 12 -> 7 × 8 = 56; box 4: 3,708 − 1,495 -> 605 − 287 = 318
+- [wording-sped-ell] "What is XV? Circle." / "What is IX? Circle." -> "Circle the number for XV / IX."; "Which is 444? Circle." -> "Circle 444 in Roman numerals."; warm "A right angle is ? degrees. Circle." -> "Circle the size of a right angle."; book problem "How many pages are left?" -> "Find the pages left."
+- [tools] generic pvchart rows (no number) -> Roman numeral key table, place value chart with each problem's number, part-whole with its parts, column method for 465 − 150 (the "roman" builder tool is not built yet, so not used); [support] support cards on 20 problems + 4 warm-up notes (warm4_guides + each box's guide)
+- answers recomputed (15, 300 + 40 + 6, 9, 600 / 400, CMLXXIV, 250 / 90, CCXXXVIII, False XCIX, 40 / 60, CCC / D, 700 / 900, CDXLIV, T T F, <, 315, 10 / 40, DCLXXXIII, 610 / 410): correct. No CCSS code, no gaps listed.
+
+## G4_Round_to_1_decimal_place
+- [repeat] warm4 box 2 "Round 4.7 to the nearest whole number" was the same item as check C -> "Round 8.3 ..." (8); exit 2 "Round 10.65" repeated We Do 4 -> "Round 8.45" (8.5); notes and Guide D exits updated
+- [practice-level] warm4 box 3: 2,413 × 21 (4-digit × 2-digit) -> 34 × 6 = 204
+- [wording-sped-ell] check B "Circle it." for a Yes / No -> "Circle Yes or No."
+- [tools] number lines kept but now set per problem with the number marked; added place value chart (O, t, h) and decimal grid with the number; 3,086.157 chart with Th to th columns; [support] support cards on 20 problems + 4 warm-up notes (warm4_guides + each box's guide)
+- answers recomputed (4.15, Yes, 5, 3.7, 3.5, 7.0, 5.6, 3.8, False 34.0, 10.7, 2.3, 8.6, 4.3 / 7.9, 2.45 2.54 2.49, 3,086.2, 1.7 L, 4.25 and 4.34, False 10.0, 6.5, 8.5): correct. CCSS test item (3,086.157 to the nearest tenth) present.
+- [layout-fill] check A number line prints small (check cells cap pictures at 22 mm; renderer)

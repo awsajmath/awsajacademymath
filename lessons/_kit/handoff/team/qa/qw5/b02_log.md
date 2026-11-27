@@ -86,3 +86,10 @@
 - [tools] no problem had tools -> preloaded bar models (share by each split divisor), short division, arrays, place value charts on all 20 problems
 - [support] support cards on 20 problems + 4 warm4_guides with tools
 - answers recomputed (20; 4; 213; 40 ÷ 8 = 5; 23; No 42; 4; Both 21; 30, 300, 303; 117; 12, 4, 4; ÷ 2 then ÷ 4; 16; 27; 57; 60, 600, 606; 806, 63; 2, 3, 4, 6, 7; 66; 300): correct. No CCSS gaps listed. (Old ¢ warm literal is overwritten by the QR warm4; not shown.)
+
+## G4_Efficient_strategies_for_adding_and_subtracting_decimals
+- [repeat] exit 1 "16 − 6.33" was an exact copy of I Do 2 -> "15 − 4.25" (10.75); You Do ★★ "Add in columns 18.02 + 34.19" used the same numbers as We Do 4 -> 27.46 + 15.87 = 43.33; notes, tools, guide exits updated
+- [tools] You Do ★★★ tool key "money" (not a tool) -> "coins" preloaded QR 20 and price QR 12.49; check A generic place value chart -> digits 2.3; exit tools added
+- [practice-level] warm4 box 2: 8.45 − 3.21 (decimals, G4/G5) -> 845 − 321 = 524; box 3: round 6.82 to 1 decimal place (G5) -> round 682 to the nearest 10 = 680; box 4: 3,406 + 2,795 (G4) -> 406 + 295 = 701; strands and warm tier2 note updated
+- [support] support cards on 19 problems + 4 warm4_guides with tools; tools preloaded
+- answers recomputed (0.3; 9.4; 9.5; 4.76; 9.67; 11.1; No 5.3; 7.29; column; 9.5; 6.5; 7.2; 8.4; 9.19; 43.33; QR 12.49, QR 7.51; Yes 14.49; 10.75; 4.39): correct. No CCSS gaps listed. QR money only.

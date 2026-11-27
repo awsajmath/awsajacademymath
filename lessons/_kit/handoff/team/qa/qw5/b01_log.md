@@ -75,3 +75,17 @@
 - [teacher-notes] exit Points were answers only -> say why (same-size cubes; 3 groups of 4 layers); tools added to We Do 3, We Do 4, You Do 3 and both exits (had none)
 - answers recomputed (cube counts of every solid from its build list: 5, 7, 6, 8, 12, 6=6, 8&lt;12, 4/7/6, 6, 5&lt;6, 7/9, 16, 24, 12&gt;8, 13 to 17, 24 = 4 × 3 × 2, 5&lt;6, 12): correct. CCSS types (count cubes, cubic inches by layers, lengths for a volume) present.
 - [support] support cards on 20 problems + 4 warm4_guides (set as each box's guide); tools preloaded (cube n, volume l/w/h, compare a/b)
+
+## G4_Complements_to_1
+- [repeat] warm4 box 2 "0.6 + ___ = 0.9" (adding decimals within 1 = today's skill) -> time "3 hours = ___ minutes" (180)
+- [practice-level] warm4 box 3 "4 × 4 × 4" cube numbers (G5) -> symmetry "A square has ___ lines of symmetry." (4); strands, tier2, Rotate line updated
+- [repeat] exit 1 "0.35 + ___ = 1" was We Do 1 -> 0.58 + ___ = 1 and 58 + ___ = 100 (0.42; 42)
+- [repeat] exit 2 ribbon "0.744 m" was I Do 3 -> 0.385 m (rest 0.615 m); exit Points say why, exit tools added; tools added to We Do 4 and You Do 4 (had none)
+- answers recomputed (incl. 0.444 + 0.556, QR 0.35, 0.764, 0.99 / 0.001): correct. Warm 3/4 fraction stacked. ccss 5.NBT.B.7 kept (WRM Y5 step).
+- [support] support cards on 20 problems + 4 warm4_guides (set as each box's guide); tools preloaded (decimal grid shaded with the problem's hundredths, part-whole bar with whole 1, pvchart thousandths, coins)
+
+## G4_Convert_improper_fractions_to_mixed_numbers
+- [practice-level] warm4 box 4: 43 ÷ 5 = 8 r 3 (division with remainder, the step today's lesson uses, G4) -> 567 − 289 = 278 (3-digit); Rotate line updated
+- [omission] no problem had a Tools row -> tools added to all 20 problems (mixed-number tool with the fraction, number line in the unit fraction, equal groups with the remainder, multiplication chart column)
+- answers recomputed (2 1/3, 3 5/6, 4 4/7, 4 1/2, 2 3/4, 7 1/3, 10 7/10, 1 3/4, 12/5 = 2 2/5, 2 2/3, 3 1/3, 6 3/4, 3 1/2 L, 10 3/4, 5, 1 3/5, 3 7/8): correct; bar and circle pictures match the fractions. No CCSS gaps listed.
+- [support] support cards on 20 problems + 4 warm4_guides (set as each box's guide); tools preloaded

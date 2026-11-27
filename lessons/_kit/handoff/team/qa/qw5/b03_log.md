@@ -83,3 +83,19 @@
 - [omission] no Extra Practice PDF: the whole lesson fits in 5 pages, and the renderer only makes Extra Practice from moved items -> not fixed in the def (see Needs shared fix)
 - [support] support cards on 20 problems (hop a counter on a number line with the rule; doubling counters for × 2) + 4 warm4_guides (multchart 6 × 8, grid 6 × 4, number line 4,000 to 5,000 with 4,682, clock 8:45 to 9:00)
 - answers recomputed (48, 20 cm, 5,000, 8:45; 25 30, 53, 52; 6..16, 71..55, 3..48; 18..58, 30 20, − 2: 19 17, Tiny 15 to 21 -> 20; 15 20 25, 34, 14..20, 63 56 49, + 3: 15 18, T F T, 42 36, no (27, 31); 15..33, − 4: 34): correct.
+
+## G4_Lengths_and_angles_in_shapes
+- [picture-mismatch] L shapes (I Do 3, You Do ★★ 4, exit 2): the step label "a" was drawn on top of the upper-right side label ("4 cm" / "3 cm" / "2 cm") -> taller top part in lshape(), labels apart
+- [repeat] warm4 box 2 "180 − 125" (Angles: today's CCSS cluster 4.MD.C.7) -> "500 − 125 = 375" (Subtraction, G3); box 3 perimeter of a square (perimeter is practised today in You Do 6 and 7) -> "Write the bigger fraction: 2/6 or 5/6" (5/6); rotate + warm tier2 updated
+- [tools] exit 1 and 2 had no tools -> angle tool 90° split 28°; part-whole bars 9 = 4 + a, 6 = 2 + b
+- [support] support cards on 20 problems (paper corner fold / split corner bar model 90 = k + a, L shape on grid paper with part-whole bars, opposite-side strips, triangle pattern blocks) + 4 warm4_guides (multchart 7 × 6, column 500 − 125, fraction lines 2/6 vs 5/6, number line 4,600 to 4,700)
+- [layout-fill] I Do 3 and exit 2 L shapes stay small in their cells -> not fixed (fig size; check_layout passes)
+- answers recomputed (42, 375, 5/6, 4,700; 90, 180, 55; 45, 55, 5 and 4; 9, 120, 9 and 4, False; 30, 12 and 5, 45, 4 and 4, 120, 30 cm, 30 cm, 90/45; 62, 5 and 4): correct.
+
+## Needs shared fix
+- render_html.py `plain()` (slide problem work, `pbody` / `exit_body`): a stacked fraction with an answer box (`.sfrac.fbox`, e.g. box over 100 in G4_Equivalent_fractions_and_decimals I Do 1, We Do 1 and 3) is flattened to "□ 100" side by side on the slides (already listed in qa1_log). Proposed: keep `<span class="sfrac ...">` spans through plain() (or turn them into a placeholder the slide box pass renders stacked, as frac_box does).
+- Extra Practice only exists when problems overflow the sheet: a lesson that fits in 5 pages (G4_Follow_a_given_rule_to_extend_a_number_pattern) has no Extra Practice PDF. Proposed: render_sheet2 / render_site always build an Extra Practice sheet (e.g. from the ★★★ You Do items or a def's own L["extra_items"]).
+- Small fixed-size pictures in half-width cells (strack pattern tracks, hopline, steps_row + step_table, nline, fig L shapes) are not scaled up to fill the cell (fillpics / flexcells): G4_Extend_growing_shape_patterns, G4_Find_emergent_features, G4_Follow_a_given_rule…, G4_Find_the_difference checks, G4_Lengths_and_angles_in_shapes L shapes. Proposed: scale such svgs to the cell width in render_sheet2 (fill the cell rule).
+- L["warm4_guides"] is set in all 12 defs (and each warm4 box also carries the same note as w["guide"], which render_site already uses for the warm-0..3 guide hooks); the player still needs to read warm4_guides (PLAYER.md item 9).
+
+COUNTS reviewed=12 found=44 fixed=37 by type: math=0, picture-mismatch=2, count-mismatch=0, unanswerable=0, wording-sped-ell=8, teacher-notes=1, omission=1, fraction-slash=2, money=0, layout-overflow=0, layout-fill=7, layout-pages=0, work-area=0, ccss-test-type=0, spelling-style=0, repeat=8, other=0, practice-level=9, tools=6, support=12 (support cards on 239 problems + 48 warm4_guides)

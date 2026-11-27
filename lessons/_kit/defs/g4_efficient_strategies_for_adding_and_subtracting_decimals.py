@@ -15,9 +15,9 @@ PV = {"k": "pvchart"}
 
 WARM4 = [
     calc("6 × 8 =", "48", "Multiply facts", "fluency"),
-    calc("8.45 − 3.21 =", "5.24", "Decimals", "last week"),
-    Wm(big("Round 6.82 to 1 decimal place.") + big("{B}"), "6.8", "Round 6.82 to 1 decimal place.", "Rounding", "last month"),
-    calc("3,406 + 2,795 =", "6,201", "Add", "last term"),
+    calc("845 − 321 =", "524", "Subtract", "last week"),
+    Wm(big("Round 682 to the nearest 10.") + big("{B}"), "680", "Round 682 to the nearest 10.", "Rounding", "last month"),
+    calc("406 + 295 =", "701", "Add", "last term"),
 ]
 
 L = dict(
@@ -63,19 +63,19 @@ L = dict(
         dict(stars=2, prompt="Find 12 − 3.6. Subtract 3, then subtract 0.6.", svg=ejumps("12", [("− 3", "9"), ("− 0.6", "8.4")], ask=[1, 2], back=True),
              work="", a="9, then 8.4"),
         dict(stars=2, prompt="Find 5.99 + 3.2. 5.99 is close to 6.", svg=None, work=big("6 + 3.2 = {B}") + big("{B} − 0.01 = {B}"), a="9.2. 9.19."),
-        dict(stars=2, prompt="Add in columns.", svg=colsub("18.02", "34.19", op="+"), work="", a="52.21"),
+        dict(stars=2, prompt="Add in columns.", svg=colsub("27.46", "15.87", op="+"), work="", a="43.33"),
         MS(stars=3, prompt="Sara buys a book for QR 9.99 and a pen for QR 2.50. She pays with QR 20. 1. Find the total cost. 2. Find her change.",
            work=fr("1. QR {B}") + fr("2. QR {B}"), a="QR 10 + QR 2.50 − QR 0.01 = QR 12.49. QR 20 − QR 12.49 = QR 7.51."),
         dict(stars=3, prompt="Amir finds 9.99 + 4.5 like this: 10 + 4.5 − 0.01. Is Amir right? Explain why.", svg=None,
              work=yes_no() + big("9.99 + 4.5 = {B}") + lines(1), a="Yes. 9.99 is 0.01 less than 10, so take 0.01 off: 14.49."),
     ],
     exit=[
-        dict(wide=True, prompt="Find 16 − 6.33.", work=big("16 − 6.33 = {B}"), a="9.67"),
+        dict(wide=True, prompt="Find 15 − 4.25.", work=big("15 − 4.25 = {B}"), a="10.75"),
         dict(wide=True, prompt="Find 2.99 + 1.4. 2.99 is close to 3.", work=big("3 + 1.4 = {B}") + big("{B} − 0.01 = {B}"), a="4.4. 4.39."),
     ],
 )
 L["student_intro"] = "In this lesson we will choose good ways to add and subtract decimals."
-finish_warm(L, WARM4, "Multiplication chart for box 1; a place value chart for box 2; a number line from 6.8 to 6.9 for box 3; grid paper for box 4.")
+finish_warm(L, WARM4, "Multiplication chart for box 1; base 10 blocks for box 2; a number line from 680 to 690 for box 3; grid paper for box 4.")
 
 L["guide_src"] = "Guide D · WRM Y5 · Summer · Block 3 · Step 8 · Efficient strategies for adding and subtracting decimals"
 L["guide_url"] = "https://drive.google.com/file/d/1uu483eg9KmSExVoJE0Rbj16Hmc4Qosjf/view"
@@ -84,7 +84,7 @@ L["guide"] = guide(
     dnm="do not always use the column method. Whole + decimal: partition and jump. Close to a whole: round and adjust. Many exchanges: column method.",
     model="An empty number line: jump the ones, then the tenths, then the hundredths; round to the whole, then adjust.",
     avoid="Teaching one fixed method. The column method for simple calculations like 7 − 0.5.",
-    strands=["multiply facts (fluency)", "decimals (last week)", "rounding (last month)", "add (last term)"],
+    strands=["multiply facts (fluency)", "subtract (last week)", "rounding (last month)", "add (last term)"],
     checks=["2.3 = 2 + 0.3.", "6 + 3.4 = 9.4.", "10 − 0.5 = 9.5."],
     gate="if counting on and back on a number line is not secure, do 6 + 3.4 on a blank line first: jump 3, then 0.4 (TA pre-teach).",
     vocab=[("mental", "done in your head"), ("number line", "numbers at points on a line"), ("column method", "line up the places; start with the smallest")],
@@ -100,7 +100,7 @@ L["guide"] = guide(
     stuck="Use a number line: jump the whole number first, then the tenths.",
     indep="Check every student's first ★ problem within 2 minutes. Blank number lines and place value charts on every desk.",
     skip="Protect: jump on a number line; round and adjust for 4.99 and 5.99. Leave Sara and Amir (★★★) until the methods are secure.",
-    exits=["16 − 6.33 = 9.67 (16 − 6, then − 0.33).", "2.99 + 1.4 = 4.39 (3 + 1.4 − 0.01)."],
+    exits=["15 − 4.25 = 10.75 (15 − 4, then − 0.25).", "2.99 + 1.4 = 4.39 (3 + 1.4 − 0.01)."],
     show="Show 3.1 + 8 two ways: Amir starts at 3.1, Rosie starts at 8. “Which is quicker? Why?”",
     stems="“___ is close to ___, so I can change it to ___.” “I will use ___ because ___.” “I jump ___, then ___.”",
     support="Blank number lines, a place value chart, the column tool, generic QR notes and dirham coins.",
@@ -115,7 +115,7 @@ L["learn_guide"] = gd(intro="In this part we learn 3 words: mental, number line 
 attach(L, {
     "prereq": [
         N("In this problem we partition a decimal.", "2.3 is 2 ones and 3 tenths: 2 + 0.3.", ["Find the ones: 2.", "Find the tenths: 0.3."], "Frame: “2.3 = 2 + 0.3.”",
-          "Put 2.3 in a place value chart.", "Writing 3. Response: “3 what? 3 tenths: 0.3.”", tools=[PV]),
+          "Put 2.3 in a place value chart.", "Writing 3. Response: “3 what? 3 tenths: 0.3.”", tools=[{"k": "pvchart", "cols": ["O", "t"], "digits": "2.3"}]),
         N("In this problem we add a whole number.", "6 + 3 = 9 ones, and the 0.4 stays: 9.4.", ["Add the ones: 6 + 3 = 9.", "Add the tenths: 9.4."], "Frame: “6 + 3.4 = 9.4.”",
           "Jump 3, then 0.4 on a number line.", "Writing 6.7 (6 + 0.4 + 0.3?). Response: “Add the ones to the ones.”", tools=[NL(6, 10, 1)]),
         N("In this problem we subtract from a whole.", "10 − 0.5: jump back half of 1 from 10: 9.5.", ["Think: 0.5 is half.", "Jump back from 10: 9.5."], "Frame: “10 − 0.5 = 9.5.”",
@@ -154,24 +154,89 @@ attach(L, {
         N("In this problem we round and adjust.", "★★ 5.99 → 6. 6 + 3.2 = 9.2, then − 0.01 = 9.19.", ["Round to 6.", "Add.", "Take off 0.01."],
           "Frame: “5.99 is close to 6.”", "Use dirham coins.", "Writing 9.21. Response: “Did we add too much or too little?”", tell="“Take off the extra.”",
           tools=[NL(9.1, 9.3, 0.01)]),
-        N("In this problem we add in columns.", "★★ Many exchanges, so columns: 2 + 9 = 11 hundredths (exchange), 0 + 1 + 1 = 2 tenths, 8 + 4 = 12 ones (exchange), 1 + 3 + 1 = 5 tens: 52.21.",
+        N("In this problem we add in columns.", "★★ Many exchanges, so columns: 6 + 7 = 13 hundredths (exchange), 4 + 8 + 1 = 13 tenths (exchange), 7 + 5 + 1 = 13 ones (exchange), 2 + 1 + 1 = 4 tens: 43.33.",
           ["Line up the points.", "Hundredths first.", "Exchange when you make 10.", "Work to the tens."], "Frame: “I exchange 10 hundredths for 1 tenth.”",
-          "Use place value counters.", "Forgetting an exchange. Response: “Is the column 10 or more?”", tell="“Line up the decimal points.”", tools=[COL(18.02, 34.19)]),
+          "Use place value counters.", "Forgetting an exchange. Response: “Is the column 10 or more?”", tell="“Line up the decimal points.”", tools=[COL(27.46, 15.87)]),
         N("In this problem we solve a 2-step problem.", "★★★ Total: QR 9.99 is close to QR 10: 10 + 2.50 − 0.01 = 12.49. Change: 20 − 12.49 = 7.51.",
           ["1. Add the 2 prices.", "2. Subtract from QR 20."], "Frame: “The total is QR ___. The change is QR ___.”", "Use generic QR notes and dh coins.",
           "Stopping at the total. Response: “What does she get back?”", tell="“Step 1: total. Step 2: change.”",
-          reveals="Chooses methods in a money problem. Skip if overloaded.", tools=[{"k": "money", "currency": "QR"}]),
+          reveals="Chooses methods in a money problem. Skip if overloaded.", tools=[{"k": "coins", "bills": [10, 10], "price": "QR 12.49"}]),
         N("In this problem we explain why.", "★★★ 9.99 is 0.01 less than 10, so 10 + 4.5 is 0.01 too much: take it off. 14.49.",
           ["Round 9.99 to 10.", "10 + 4.5 = 14.5.", "14.5 − 0.01 = 14.49.", "Write why it works."], "Frame: “Amir is right because 9.99 is 0.01 less than 10.”",
           "Use dirham coins.", "Saying Amir is wrong. Response: “Check with the column method.”", tell="“Close to a whole: round, then adjust.”",
           reveals="Explains round and adjust. Skip if overloaded.", tools=[NL(14.4, 14.6, 0.01)]),
     ],
     "exit": [
-        N("In this problem we subtract.", "16 − 6 = 10, 10 − 0.33 = 9.67.", ["Jump back 6, then 0.33."], "Read it aloud.", "Allow a number line.",
-          "Writing 10.33. Note it; reteach the 2 jumps.", reveals="Partitions to subtract."),
+        N("In this problem we subtract.", "15 − 4 = 11, 11 − 0.25 = 10.75.", ["Jump back 4, then 0.25."], "Read it aloud.", "Allow a number line.",
+          "Writing 11.25. Note it; reteach the 2 jumps.", reveals="Partitions to subtract.", tools=[NL(10, 15, 1)]),
         N("In this problem we round and adjust.", "3 + 1.4 = 4.4, 4.4 − 0.01 = 4.39.", ["Round, add, adjust."], "Read it aloud.", "Allow dirham coins.",
-          "Writing 4.41. Note it for tomorrow.", reveals="Rounds and adjusts."),
+          "Writing 4.41. Note it for tomorrow.", reveals="Rounds and adjusts.", tools=[NL(4.3, 4.5, 0.01)]),
     ],
 })
+from lessons import _gd as _gd0
+
+
+def sup(c, v, say, tools):
+    return dict(concrete=c, visual=v, say=say, tools=tools)
+
+
+PVD = lambda n, cols=("O", "t", "h"): {"k": "pvchart", "cols": list(cols), "digits": n}
+DC = "Place value counters (1, 0.1, 0.01) on a chart."
+SUP = {
+    "prereq": [
+        sup([DC, "Make 2.3: 2 ones and 3 tenths.", "Move the 2 ones to one side."], ["Number line 2 to 3: 2.3 is 3 tenths past 2."], "“2.3 is 2 and 3 tenths.”", [PVD("2.3", ("O", "t"))]),
+        sup([DC, "Make 3.4; add 6 ones."], ["Number line: from 3.4 jump 6 ones."], "“Ones add to ones.”", [PVD("9.4", ("O", "t")), NL(3, 10, 1)]),
+        sup(["Decimal grid as 1 whole: 10 wholes, take away half of one."], ["Number line 9 to 10: jump back 0.5 from 10."], "“0.5 is half of 1.”", [NL(9, 10, 0.1), {"k": "decimalgrid", "shaded": 50}]),
+    ],
+    "ido": [
+        sup([DC, "Make 3. Add 1 one, then 7 tenths, then 6 hundredths."], ["Draw 3 jumps on an empty line: + 1, + 0.7, + 0.06."], "“Partition 1.76 and add one part at a time.”",
+            [PVD("1.76"), {"k": "numberline", "from": 3, "to": 5, "step": 0.1, "decimals": 2, "open": True, "jumps": [[3, 4, "+ 1"], [4, 4.7, "+ 0.7"], [4.7, 4.76, "+ 0.06"]]}]),
+        sup(["Play money: QR 16. Take QR 6 (QR 10 left), then 33 dirhams."], ["Empty line: jump back 6, then 0.33."], "“16 − 6 is easy; then take the rest.”",
+            [{"k": "coins", "bills": [10, 5, 1], "price": "QR 6.33"}, {"k": "numberline", "from": 9, "to": 16, "open": True, "jumps": [[16, 10, "− 6"], [10, 9.67, "− 0.33"]]}]),
+    ],
+    "wedo": [
+        sup([DC, "Make 8; add 3 ones, then 1 tenth."], ["Empty line from 8: + 3, + 0.1."], "“Start with the greater number.”", [{"k": "numberline", "from": 8, "to": 12, "open": True, "jumps": [[8, 11, "+ 3"], [11, 11.1, "+ 0.1"]]}]),
+        sup(["Play money: QR 8. Take QR 2, then 70 dirhams."], ["Empty line from 8: − 2, − 0.7."], "“Take away all of 2.7, not 2.3.”", [{"k": "numberline", "from": 5, "to": 8, "open": True, "jumps": [[8, 6, "− 2"], [6, 5.3, "− 0.7"]]}]),
+        sup(["Play money: QR 4.99 is QR 5 less 1 dirham.", "Add QR 2.30 to QR 5, then give back 1 dirham."], ["Empty line: 5 + 2.3 = 7.3, jump back 0.01."], "“We added 1 dirham too much; take it off.”",
+            [{"k": "coins", "bills": [5, 1, 1], "coins": [0.25, 0.05], "total": True}, NL(7.2, 7.4, 0.01)]),
+        sup([DC, "Make 18.02 and 34.19: count the exchanges (hundredths, ones)."], ["Write it in columns with the points lined up."], "“Many exchanges: the column method is safest.”", [COL(18.02, 34.19)]),
+    ],
+    "youdo": [
+        sup([DC, "Make 3.5; add 6 ones."], ["Empty line from 6: + 3, + 0.5."], "“Ones to ones; the 0.5 stays.”", [{"k": "numberline", "from": 6, "to": 10, "open": True, "jumps": [[6, 9, "+ 3"], [9, 9.5, "+ 0.5"]]}]),
+        sup(["7 wholes (decimal grids); take half of one."], ["Number line 6 to 7: jump back 0.5."], "“Half of 1 is 0.5.”", [NL(6, 7, 0.1)]),
+        sup([DC, "Make 4.2; add 3 ones."], ["Empty line from 4.2: + 3."], "“3 is 3 ones.”", [NL(4, 8, 1)]),
+        sup(["Play money: QR 12. Take QR 3, then 60 dirhams."], ["Empty line: − 3, − 0.6."], "“Ones first, then tenths.”", [{"k": "numberline", "from": 8, "to": 12, "open": True, "jumps": [[12, 9, "− 3"], [9, 8.4, "− 0.6"]]}]),
+        sup(["Play money: QR 5.99 is QR 6 less 1 dirham; add QR 3.20, give back 1 dirham."], ["Empty line: 6 + 3.2 = 9.2, back 0.01."], "“Round, add, then adjust.”", [NL(9.1, 9.3, 0.01)]),
+        sup([DC, "Make 27.46 and 15.87; join each column, exchanging 10 for 1."], ["Columns with the points lined up."], "“Exchange when a column makes 10 or more.”", [COL(27.46, 15.87)]),
+        sup(["Play money: QR 10 less 1 dirham plus QR 2.50 = QR 12.49.", "Pay QR 20; count on to find the change."], ["Bar model: QR 20 = QR 12.49 + change."], "“Step 1: total. Step 2: change.”",
+            [{"k": "coins", "bills": [10, 10], "price": "QR 12.49"}, {"k": "barmodel", "mode": "partwhole", "whole": 20, "parts": [12.49, "?"], "unit": "QR", "answer": 7.51}]),
+        sup(["Play money: QR 9.99 + QR 4.50; swap QR 9.99 for QR 10 and give back 1 dirham."], ["Empty line: 10 + 4.5 = 14.5, back 0.01."], "“9.99 is 0.01 less than 10.”", [NL(14.4, 14.6, 0.01)]),
+    ],
+    "exit": [
+        sup(["Play money: QR 15. Take QR 4 (QR 11), then 25 dirhams."], ["Empty line: − 4, − 0.25."], "“Take the whole number first, then the decimal.”", [{"k": "numberline", "from": 10, "to": 15, "open": True, "jumps": [[15, 11, "− 4"], [11, 10.75, "− 0.25"]]}]),
+        sup(["Play money: QR 2.99 is QR 3 less 1 dirham."], ["Empty line: 3 + 1.4 = 4.4, back 0.01."], "“Round, add, adjust.”", [NL(4.3, 4.5, 0.01)]),
+    ],
+}
+for sec, lst in SUP.items():
+    assert len(lst) == len(L[sec]), (sec, len(lst))
+    for p, sp in zip(L[sec], lst):
+        p["guide"] = gd(**{**p["guide"].kw, "support": sp})
+
+L["warm4_guides"] = [
+    _gd0(intro="In this box we multiply 6 × 8.", steps=["5 × 8 = 40.", "1 more 8: 48."], point="6 eights is 5 eights and 1 more eight.", ell="Frame: “6 × 8 = 48.”",
+         tier2="Multiplication chart: row 6, column 8.", watch="Writing 42 or 46. Response: “40 and 8 more.”", tools=[{"k": "multchart", "hit": [6, 8]}],
+         support=sup(["6 rows of 8 counters; cover 1 row: 40."], ["Draw a 6 by 8 array."], "“40 + 8 = 48.”", [{"k": "array", "rows": 6, "cols": 8, "showTotal": True}])),
+    _gd0(intro="In this box we subtract 845 − 321.", steps=["Ones: 5 − 1 = 4.", "Tens: 4 − 2 = 2.", "Hundreds: 8 − 3 = 5. Answer 524."], point="Subtract each place: no exchanges here.",
+         ell="Frame: “845 − 321 = 524.”", tier2="Base 10 blocks.", watch="Adding a column. Response: “Take away in every column.”", tools=[{"k": "column", "op": "-", "a": 845, "b": 321}],
+         support=sup(["Base 10: build 845; take away 3 flats, 2 rods, 1 cube."], ["Bar model: 845 whole, 321 one part."], "“Take away each place.”", [{"k": "pvchart", "digits": 845}])),
+    _gd0(intro="In this box we round 682 to the nearest 10.", steps=["682 is between 680 and 690.", "Halfway is 685.", "682 is below 685: 680."], point="We round to the nearer ten.",
+         ell="Frame: “682 rounds to 680.”", tier2="Number line 680 to 690.", watch="Writing 690. Response: “Which ten is nearer?”", tools=[{"k": "numberline", "from": 680, "to": 690, "marks": [682, 685]}],
+         support=sup(["Base 10: 68 tens and 2 ones; nearer 68 tens or 69 tens?"], ["Number line 680 to 690; mark 682."], "“682 is closer to 680.”", [{"k": "numberline", "from": 680, "to": 690, "marks": [682, 685]}])),
+    _gd0(intro="In this box we add 406 + 295.", steps=["Ones: 6 + 5 = 11: write 1, exchange 1 ten.", "Tens: 0 + 9 + 1 = 10: write 0, exchange 1 hundred.", "Hundreds: 4 + 2 + 1 = 7. Answer 701."],
+         point="10 ones make a ten and 10 tens make a hundred.", ell="Frame: “406 + 295 = 701.”", tier2="Base 10 blocks.", watch="Writing 691 or 611. Response: “Two exchanges.”",
+         tools=[{"k": "column", "op": "+", "a": 406, "b": 295}],
+         support=sup(["Base 10: build 406 and 295; join and exchange twice."], ["Number line: 406 + 300 = 706, back 5 = 701."], "“295 is close to 300.”", [{"k": "numberline", "from": 400, "to": 710, "open": True, "jumps": [[406, 706, "+ 300"], [706, 701, "− 5"]]}])),
+]
+
 big_boxes(L)
 finish(L)
