@@ -172,3 +172,68 @@ attach(L, {
           reveals="Converts a “to” time."),
     ],
 })
+
+# ---------- 27 Nov gap fix: warm-up box notes, a support card on every problem (defs/_g3gap.py)
+from defs._g3gap import done, S, W, wmul, wadd, wsub, CLK, NL, MON  # noqa: E402
+
+
+def rd(h, m, part=None):
+    """support card: read an analogue clock as a digital time."""
+    t = f"{h}:{m:02d}"
+    tail = f" It is {'morning: a.m.' if part == 'am' else 'afternoon or evening: p.m.'}" if part else ""
+    return S([f"Set a real clock to {t}.", f"Hour hand first: it has just passed {h}. Write {h}.", f"Count the minute hand in 5s from 12: {m} minutes. Write :{m:02d}.{tail}"],
+             ["Draw the clock face. Write 5, 10, 15 … 55 round the outside.", f"Read the hour, then the minutes: {t}."],
+             "“Hour first. Then count the minutes past in 5s.”", [CLK(t)])
+
+
+def later(start, add, end, part="p.m."):
+    sh, sm = map(int, start.split(":"))
+    to_hour = 60 - sm
+    return S([f"Set a clock to {start}.", f"Move the minute hand to the next o'clock: {to_hour} minutes.", f"Move on the rest: {add - to_hour} minutes. It is {end} {part}."],
+             [f"Draw a number line from {start} to {end}.", f"Jump {to_hour} to the o'clock, then {add - to_hour} more."],
+             "“Jump to the o'clock first.”", [CLK(start, end), NL(0, 60 if add <= 60 else 80, 5, labels="none", jumps=[[0, to_hour, f"+{to_hour}"], [to_hour, add, f"+{add - to_hour}"]])])
+
+
+def draw(h, m, where):
+    return S([f"Set a real clock to {h}:{m:02d}.", f"Minute hand: count in 5s to {m}. It points to {m // 5}.", f"Hour hand: {where}."],
+             ["Draw a short hand and a long hand on the blank clock.", "Check: the long hand is the minutes."], "“Long hand for minutes. Short hand for the hour.”", [CLK(f"{h}:{m:02d}")])
+
+
+done(L, warm=[
+    wmul(8, 6),
+    W("In this box we find the days in 2 weeks.", ["1 week has 7 days.", "2 weeks is 7 + 7.", "14 days."],
+      "1 week = 7 days.", "Frame: “2 weeks is ___ days.”", "Count the days on a calendar, 2 rows of 7.",
+      "Writing 2 or 9. Response: “How many days in 1 week? Count 2 weeks.”", [{"k": "calendar", "days": 30, "start": 0, "highlight": list(range(1, 15))}],
+      S(["Lay out 2 rows of 7 cubes: one row for each week.", "Count all the cubes: 14."], ["Draw 2 calendar rows of 7 boxes.", "Count the boxes: 14."],
+        "“1 week is 7 days. 2 weeks is 14 days.”", [{"k": "calendar", "days": 30, "start": 0, "highlight": list(range(1, 15))}])),
+    wadd(250, 125, "dh"),
+    wsub(706, 348),
+], sup={
+    "prereq": [
+        rd(2, 25),
+        S(["Show a picture of lunch at school.", "a.m. is from midnight to noon. Lunch is after noon: p.m."], ["Draw a day line: midnight, noon, midnight.", "Put lunch after noon."], "“Before noon is a.m. After noon is p.m.”", [CLK("12:30")]),
+        S(["Put the minute hand of a real clock on 3.", "Count in 5s from 12: 5, 10, 15."], ["Draw a clock. Write 5, 10, 15 by 1, 2, 3.", "The hand on 3 is 15 minutes past."], "“Count in 5s to the minute hand.”", [CLK("4:15")]),
+    ],
+    "ido": [rd(6, 10, "am"), rd(7, 55, "pm"), later("1:40", 35, "2:15")],
+    "wedo": [
+        rd(11, 40, "pm"),
+        S(["Set a clock to 5:15. Point to the minute hand on 3.", "Count in 5s: 5, 10, 15. It is 15 minutes past, not 3."], ["Draw the clock. Write 15 by the 3.", "Write 5:15."], "“The 3 on the clock means 15 minutes.”", [CLK("5:15")]),
+        draw(10, 40, "between 10 and 11, nearer 11"),
+        later("9:40", 70, "10:50", "a.m."),
+    ],
+    "youdo": [
+        rd(3, 20), rd(8, 45, "am"), draw(4, 30, "halfway between 4 and 5"),
+        S(["Set a clock to 3:00. Move the minute hand back 20 minutes, to 8.", "The hour hand is before 3: it is 2:40."], ["Draw a clock. Shade 20 minutes back from 12.", "40 minutes past 2 is 2:40."],
+          "“20 minutes to 3 is 40 minutes past 2.”", [CLK("2:40")]),
+        S(["Set a clock: minute hand on 3, hour hand just past 9.", "Quarter past is 15 minutes. Evening is p.m."], ["Draw a clock. Shade one quarter after 12.", "Write 9:15 p.m."], "“Quarter past 9 is 9:15.”", [CLK("9:15")]),
+        S(["Set a clock to 12:05.", "Midnight is 12:00 a.m. 5 minutes later is 12:05 a.m."], ["Draw a day line. Mark midnight at the start.", "Just after midnight is a.m."], "“Just after midnight is still a.m.”", [CLK("12:05")]),
+        later("2:50", 25, "3:15"),
+        S(["Show 7:00 on a clock with a morning picture and an evening picture.", "The clock looks the same both times."], ["Draw a day line: 7 a.m. near the start, 7 p.m. near the end.", "The hands are the same at both."],
+          "“The clock does not show morning or evening. a.m. and p.m. do.”", [CLK("7:00")]),
+    ],
+    "exit": [
+        rd(5, 15, "pm"),
+        S(["Set a clock to 8:00. Move the minute hand back 5 minutes, to 11.", "The hour hand is just before 8: 7:55."], ["Draw a clock. Shade 5 minutes back from 12.", "55 minutes past 7 is 7:55."],
+          "“5 to 8 is 55 minutes past 7.”", [CLK("7:55")]),
+    ],
+})

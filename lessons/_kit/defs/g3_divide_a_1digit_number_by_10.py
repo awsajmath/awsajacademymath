@@ -26,8 +26,8 @@ L = dict(
         W(big("7 × 4 ="), "28", "7 × 4 = ___", "Multiply", "fluency", calc=True),
         W(f'Write 3 tenths as a decimal.{fr(BOX)}', "0.3", "Write 3 tenths as a decimal.", "Decimals", "last week"),
         W(big("2,436 + 1,258 ="), "3,694", "2,436 + 1,258 = ___", "Add", "last month", calc=True),
-        W(f'Find the total.{vis(coins_svg([25, 25, 10, 5], grade="Grade 3"))}{fr("QR " + BOX)}', "QR 0.65",
-          "Find the total: 0.25, 0.25, 0.10 and 0.05.", "Money", "last term"),
+        W(f'Find the total.{vis(coins_svg([25, 25, 10, 5], grade="Grade 3"))}{fr(BOX + " dh")}', "65 dh",
+          "Find the total: 25 dh, 25 dh, 10 dh and 5 dh.", "Money", "last term"),
     ],
     prereq=[
         dict(q=fr(f"30 ÷ 10 = {BOX}"), a="3", slide="30 ÷ 10 = ___", calc=False),
@@ -207,3 +207,64 @@ finish(L, {
 for _p in L["youdo"]:
     if _p.get("work") is True:
         _p["multistep"] = True      # multi-step: grid paper beside it (render_sheet2 reads multistep)
+
+# ---------- 27 Nov gap fix: warm-up box notes, a support card on every problem (defs/_g3gap.py)
+from defs._g3gap import done, S, W, wmul, wadd, PV, DG, NL, MON  # noqa: E402
+
+OT = lambda n: PV(n, ["O", "t"])
+NL1 = lambda *m: NL(0, 1, 0.1, labels="ends", decimals=1, marks=list(m))
+
+
+def d10(n, extra=None):
+    """support card: a 1-digit number divided by 10."""
+    return S([f"Put {n} one counter{'s' if n > 1 else ''} in a place value chart.", f"Exchange each one for 10 tenths: {n * 10} tenths.", f"Share the {n * 10} tenths into 10 equal groups: {n} tenths in each. {n} ÷ 10 = 0.{n}."],
+             [f"Draw a bar of 10 equal parts for each one. Shade {n} parts of one bar.", f"Or draw the O t chart: the {n} moves 1 place right, from ones to tenths."],
+             "“Divide by 10: each digit moves 1 place right.”", [OT(n), DG(n, grid=10), NL1(round(n / 10, 1))], extra)
+
+
+done(L, warm=[
+    wmul(7, 4),
+    W("In this box we write 3 tenths as a decimal.", ["Tenths are the first place after the decimal point.", "0 ones, 3 tenths.", "0.3."],
+      "3 tenths is 0.3.", "Frame: “3 tenths is 0.___.”", "Shade 3 of 10 parts on a tenths strip.",
+      "Writing 3.0 or 0.03. Response: “0 ones. 3 tenths. 1 place after the point.”", [DG(3, grid=10), OT(0.3)],
+      S(["Fold a strip into 10 equal parts. Shade 3.", "Each part is 1 tenth: 3 tenths."], ["Draw an O t chart: 0 ones, 3 tenths.", "Read it: 0.3."], "“3 tenths is 0.3.”", [DG(3, grid=10), OT(0.3)])),
+    wadd(2436, 1258),
+    W("In this box we find the total of 25 dh, 25 dh, 10 dh and 5 dh.", ["Count the biggest coins first: 25, 50.", "Count on: 60, 65.", "65 dh."],
+      "Count on from the biggest coin.", "Frame: “The total is ___ dh.”", "Give play coins: 25, 25, 10 and 5 dh.",
+      "Writing 4 (counts the coins). Response: “Read the number on each coin. Count on.”", [MON([], [25, 25, 10, 5])],
+      S(["Lay the coins in a row, biggest first.", "Count on: 25, 50, 60, 65."], ["Draw 4 circles: 25, 25, 10, 5.", "Write the running total under each."], "“Count on from the biggest coin.”", [MON([], [25, 25, 10, 5])])),
+], sup={
+    "prereq": [
+        S(["Build 30 with 3 ten rods.", "Share the rods into 10 groups? Swap each rod for 10 ones: 30 ones. 3 in each group."], ["Draw a T O chart with 3 in the tens.", "Divide by 10: the 3 moves 1 place right: 3."],
+          "“30 ÷ 10 = 3.”", [PV(30, ["T", "O"])]),
+        S(["Fold a strip into 10 equal parts.", "10 tenths fill the whole strip: 1 one."], ["Draw a bar in 10 parts. Shade all 10.", "10 tenths = 1."], "“10 tenths make 1 one.”", [DG(10, grid=10)]),
+        S(["Build 300 with 3 hundred flats.", "Swap each flat for 10 ten rods: 30 tens.", "Share the 30 tens into 10 groups: 3 tens (30) in each."],
+          ["Draw an H T O chart with 300.", "Divide by 10: each digit moves 1 place right: 30."], "“300 ÷ 10 = 30.”", [PV(300, ["H", "T", "O"])]),
+    ],
+    "ido": [d10(1), d10(5), d10(3)],
+    "wedo": [
+        d10(4), d10(7),
+        S(["Dora shares 4 ones into 10 equal groups: 4 tenths each.", "Alex moves the 4 one place right on the chart: 0.4.", "Both get 0.4."], ["Draw both ways side by side.", "Same answer: 0.4."],
+          "“2 ways, the same answer.”", [OT(4), DG(4, grid=10)]),
+        S(["2 ÷ 10: share 2 ones into 10 groups: 2 tenths, less than 1.", "10 ÷ 2: share 10 cubes into 2 groups: 5."], ["Draw both on a number line from 0 to 5.", "0.2 is near 0. 5 is far right."],
+          "“Dividing by 10 makes a small number.”", [NL(0, 5, 1, labels="all", marks=[0.2, 5])]),
+    ],
+    "youdo": [
+        d10(6), d10(2), d10(9),
+        S(["7 ÷ 10: share 7 ones into 10 groups: 7 tenths, 0.7.", "? ÷ 10 = 0.8: 8 tenths in each group. 10 groups of 8 tenths is 8 ones."], ["Draw the O t chart.", "0.8 moved 1 place right from 8."],
+          "“Divide by 10: 1 place right. Multiply by 10: 1 place left.”", [OT(7), OT(0.8)]),
+        S(["Build each with counters: 4 ÷ 10, 6 ÷ 10, 1 ÷ 10.", "6 ones shared by 10 is 6 tenths, not 60."], ["Draw the O t chart for each.", "The digit moves right, so the number gets smaller."],
+          "“Divide by 10 makes the number smaller.”", [OT(4), OT(6), OT(1)]),
+        S(["Shade 7 tenths and 3 tenths on 2 strips: 7 is more.", "Shade 4 ÷ 10 and 0.4: the same."], ["Mark 0.7, 0.3 and 0.4 on a 0 to 1 line.", "Further right is greater."],
+          "“Change each to tenths. Then compare.”", [NL1(0.7, 0.3, 0.4)]),
+        S(["Build each card with counters.", "5 ÷ 10 is 5 tenths. 50 ÷ 10 is 5. 0.05 is 5 hundredths."], ["Draw the O t h chart for each card.", "Circle the ones that show 5 tenths."],
+          "“0.5 is 5 tenths.”", [OT(0.5), DG(5, grid=10)]),
+        S(["Put 4 kg and 3 kg of rice (cubes) together: 7 kg.", "Share 7 into 10 bags: exchange each kg for 10 tenths: 70 tenths, 7 tenths in each bag."], ["Draw a bar of 7 kg. Split it into 10 equal bags.", "Each bag is 0.7 kg."],
+          "“Add first. Then share by 10.”", [OT(7), DG(7, grid=10)]),
+    ],
+    "exit": [
+        S(["7 ÷ 10: 7 ones shared into 10 groups: 7 tenths.", "? ÷ 10 = 0.8: 10 groups of 8 tenths make 8 ones."], ["Draw the O t chart.", "Move 7 one place right. Move 0.8 one place left."],
+          "“÷ 10: 1 place right.”", [OT(7), OT(0.8)]),
+        d10(6),
+    ],
+})

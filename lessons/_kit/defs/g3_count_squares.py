@@ -216,3 +216,70 @@ attach(L, {
     ],
 })
 finish(L)
+
+# ---------- 27 Nov gap fix: warm-up box notes, a support card on every problem (defs/_g3gap.py)
+from defs._g3gap import done, S, W, wmul, wsub, ARR, GRID, FB, MULT  # noqa: E402
+
+
+def cover(n, cols, rows, extra=None):
+    """support card: count the squares that cover a shape."""
+    return S([f"Cover the shape with square tiles. No gaps, no overlaps.", "Move each tile off as you count it.", f"Count the tiles: {n}."],
+             ["Draw the shape on grid paper.", "Write 1, 2, 3 … in each square. Tick as you go.", f"The last number is the area: {n} squares."],
+             "“Area is how many squares cover the shape.”", [GRID(cols, rows)], extra)
+
+
+def rows(r, c):
+    return S([f"Make {r} rows of {c} square tiles.", f"Count in {c}s, one row at a time: " + ", ".join(str(c * i) for i in range(1, r + 1)) + "."],
+             [f"Draw a {r} by {c} rectangle on grid paper.", f"Write {c} at the end of each row. Add the rows."],
+             f"“{r} rows of {c} squares.”", [ARR(r, c, showTotal=True), GRID(c, r)])
+
+
+done(L, warm=[
+    wmul(6, 3),
+    W("In this box we add 1 half and 1 half.", ["Fold a strip in half. Shade 1 half.", "Shade the other half.", "2 halves make 1 whole."],
+      "2 halves make 1 whole.", "Frame: “1 half and 1 half is ___ whole.”", "Fold a paper strip in half and shade both parts.",
+      "Writing 2 halves only, or 2. Response: “How many wholes is that?”", [FB(2, 2)],
+      S(["Cut a paper circle in half.", "Put the 2 halves together: 1 whole circle."], ["Draw a bar in 2 parts. Shade both.", "The whole bar is shaded: 1."],
+        "“2 halves make 1 whole.”", [FB(2, 2)])),
+    W("In this box we write 5 + 5 + 5 as 3 × 5.", ["Count the 5s: 1, 2, 3.", "3 lots of 5.", "5 + 5 + 5 = 3 × 5."],
+      "Adding the same number again and again is multiplying.", "Frame: “5 + 5 + 5 is ___ lots of 5.”", "Make 3 groups of 5 cubes.",
+      "Writing 15 in the box. Response: “How many 5s are there?”", [ARR(3, 5, showTotal=True)],
+      S(["Make 3 towers of 5 cubes.", "Count the towers: 3. Each tower is 5."], ["Draw 3 rows of 5 dots.", "Write 5 by each row. 3 rows."],
+        "“3 groups of 5 is 3 × 5.”", [ARR(3, 5, showTotal=True), MULT(5, 3)])),
+    wsub(456, 120),
+], sup={
+    "prereq": [
+        rows(3, 4),
+        S(["Try to cover a rectangle with coins, then with square tiles.", "The coins leave gaps. The squares fit with no gaps."], ["Draw circles in a rectangle: see the gaps.", "Draw squares: no gaps."],
+          "“Squares fit together with no gaps.”", [GRID(4, 3)]),
+        S(["Fold a paper square in half. Shade 1 part.", "2 equal parts, 1 shaded: 1 half."], ["Draw a square. Split it in 2 equal parts. Shade 1.", "Write 1/2."], "“2 equal parts. 1 is shaded.”", [FB(2, 1)]),
+    ],
+    "ido": [
+        rows(4, 5),
+        cover(13, 7, 4),
+        S(["Cover the shape with tiles. Cut 2 tiles in half for the half squares.", "Put the 2 halves together: 1 whole square.", "3 squares + 1 square = 4 squares."],
+          ["Count the whole squares: 3.", "Pair the half squares: 2 halves = 1 square."], "“2 half squares make 1 whole square.”", [GRID(6, 3)]),
+    ],
+    "wedo": [
+        rows(3, 5),
+        cover(9, 6, 4),
+        S(["Build each shape with tiles: A, B and C.", "Count the tiles in each: A 6, B 5, C 7."], ["Number the squares in each shape.", "Circle the shape whose last number is 6."],
+          "“Count every square once.”", [GRID(3, 3)]),
+        S(["Build 5 rows of 3 tiles: 15.", "Take away the 2 missing tiles: 13."], ["Draw the 5 by 3 rectangle. Cross out the 2 missing squares.", "15 − 2 = 13 squares."],
+          "“It is not a full rectangle. Count what is there.”", [GRID(7, 5), ARR(5, 3, showTotal=True)]),
+    ],
+    "youdo": [
+        rows(3, 4),
+        cover(10, 6, 4),
+        rows(2, 6),
+        cover(18, 8, 4, "Count the full rows first, then the extra squares."),
+        S(["Cover the shape with tiles. Cut 2 tiles in half for the half squares.", "6 whole squares. 2 halves make 1 more: 7 squares."], ["Count the whole squares: 6.", "Pair the half squares: 1 square."],
+          "“2 half squares make 1 square.”", [GRID(7, 4)]),
+        S(["Build each shape with tiles: A, B and C.", "Count the tiles: A 8, B 8, C 7."], ["Number the squares in each shape.", "Circle each shape whose last number is 8."], "“Count every square once.”", [GRID(4, 4)]),
+        S(["Cover shape A with small tiles and shape B with big tiles.", "Lay A on top of B: B covers more space."], ["Draw both shapes on the same grid paper.", "Count B in the small squares."],
+          "“We can only compare areas in squares of the same size.”", [GRID(6, 4)]),
+        S(["Take 6 square tiles.", "Make 2 different shapes. Each tile touches another along a full side."], ["Shade 6 squares on grid paper: 2 rows of 3.", "Shade 6 more in a new shape: a line of 6."],
+          "“Any shape of 6 squares has an area of 6 squares.”", [GRID(12, 5)]),
+    ],
+    "exit": [cover(11, 6, 4), rows(3, 4)],
+})

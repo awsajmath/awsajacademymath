@@ -36,8 +36,8 @@ L = dict(
         W(f'Write 7 tenths as a decimal.{fr(BOX)}', "0.7", "Write 7 tenths as a decimal.", "Decimals", "last week"),
         W(f'Circle the greater number.{choices(["3,405", "3,450"])}', "3,450", "Circle the greater number: 3,405 or 3,450",
           "Place value", "last month"),
-        W(f'Find the total.{vis(coins_svg([10, 10, 10, 5], grade="Grade 3"))}{fr("QR " + BOX)}', "QR 0.35",
-          "Find the total: 0.10, 0.10, 0.10 and 0.05.", "Money", "last term"),
+        W(f'Find the total.{vis(coins_svg([10, 10, 10, 5], grade="Grade 3"))}{fr(BOX + " dh")}', "35 dh",
+          "Find the total: 10 dh, 10 dh, 10 dh and 5 dh.", "Money", "last term"),
     ],
     prereq=[
         dict(q=fr(f"40 ÷ 10 = {BOX}"), a="4", slide="40 ÷ 10 = ___", calc=False),
@@ -203,4 +203,61 @@ finish(L, {
           "Accept the frame and one short reason.", "Saying the point moves. Note it: reteach “the digits move, the point stays”.",
           tools=[PV(47)], reveals="Explains the place value move."),
     ],
+})
+
+# ---------- 27 Nov gap fix: warm-up box notes, a support card on every problem (defs/_g3gap.py)
+from defs._g3gap import done, S, W, wmul, PV, DG, NL, MON, CMP, PW  # noqa: E402
+
+C = ["T", "O", "t"]
+
+
+def d10(n, extra=None):
+    """support card: a 2-digit number divided by 10."""
+    t, o = divmod(n, 10)
+    q = f"{t}.{o}" if t else f"0.{o}"
+    tl = [f"Divide by 10: the {t} tens become {t} ones and the {o} ones become {o} tenths." if t else f"Divide by 10: the {o} ones become {o} tenths."]
+    return S([f"Build {n} with counters on a T O t chart."] + tl + [f"{n} ÷ 10 = {q}."],
+             [f"Draw a part-whole model: {n} = {t * 10} + {o}." if t else f"Draw a bar of 10 parts. Shade {o}.", f"Divide each part by 10: {t} and 0.{o}. Together: {q}." if t else f"Write 0.{o}."],
+             "“Divide by 10: each digit moves 1 place right.”", [PV(n, C)] + ([PW(n, [t * 10, o])] if t and o else []), extra)
+
+
+done(L, warm=[
+    wmul(6, 4),
+    W("In this box we write 7 tenths as a decimal.", ["Tenths are the first place after the decimal point.", "0 ones, 7 tenths.", "0.7."],
+      "7 tenths is 0.7.", "Frame: “7 tenths is 0.___.”", "Shade 7 of 10 parts on a tenths strip.",
+      "Writing 7.0 or 0.07. Response: “0 ones. 7 tenths. 1 place after the point.”", [DG(7, grid=10)],
+      S(["Fold a strip into 10 equal parts. Shade 7.", "Each part is 1 tenth: 7 tenths."], ["Draw an O t chart: 0 ones, 7 tenths.", "Read: 0.7."], "“7 tenths is 0.7.”", [DG(7, grid=10), PV(0.7, ["O", "t"])])),
+    W("In this box we find the greater number: 3,405 or 3,450.", ["Thousands: 3 and 3. Hundreds: 4 and 4.", "Tens: 0 and 5.", "3,450 is greater."],
+      "Compare from the biggest place. The first different digit decides.", "Frame: “3,450 is greater than 3,405.”", "Write both in a Th H T O chart, one under the other.",
+      "Circling 3,405 because 5 ones. Response: “Start on the left. Which column is different first?”", [CMP(3405, 3450)],
+      S(["Build both numbers with place value counters.", "The tens are different: 0 tens and 5 tens."], ["Write both in a chart. Ring the first different column.", "5 tens > 0 tens."],
+        "“Start with the biggest place.”", [PV(3405), PV(3450)])),
+    W("In this box we find the total of 10 dh, 10 dh, 10 dh and 5 dh.", ["Count the 10s: 10, 20, 30.", "Count on 5: 35.", "35 dh."],
+      "Count on from the biggest coin.", "Frame: “The total is ___ dh.”", "Give play coins: 3 of 10 dh and 1 of 5 dh.",
+      "Writing 4 (counts the coins). Response: “Read the number on each coin. Count on.”", [MON([], [10, 10, 10, 5])],
+      S(["Lay the coins in a row, biggest first.", "Count on: 10, 20, 30, 35."], ["Draw 4 circles: 10, 10, 10, 5.", "Write the running total under each."], "“Count on in 10s, then add 5.”", [MON([], [10, 10, 10, 5])])),
+], sup={
+    "prereq": [
+        S(["Build 40 with 4 ten rods.", "Swap each rod for 10 ones. Share into 10 groups: 4 each."], ["Draw a T O chart. Move the 4 one place right.", "40 ÷ 10 = 4."], "“40 ÷ 10 = 4.”", [PV(40, C)]),
+        S(["Build 37 with 3 ten rods and 7 cubes.", "Take away the 3 tens (30). 7 cubes are left."], ["Draw a part-whole model: 37 = 30 + ?.", "The ones are 7."], "“37 is 30 and 7.”", [PW(37, [30, "?"])]),
+        S(["Fold a strip into 10 equal parts.", "10 tenths fill the whole strip: 1 one."], ["Draw a bar in 10 parts. Shade all 10.", "10 tenths = 1."], "“10 tenths make 1 one.”", [DG(10, grid=10)]),
+    ],
+    "ido": [d10(4), d10(32), d10(43, "40 ÷ 10 = 4 and 3 ÷ 10 = 0.3. 4 + 0.3 = 4.3.")],
+    "wedo": [
+        d10(35),
+        d10(13, "Any number can be divided by 10. 13 ÷ 10 is between 1 and 2."),
+        d10(56),
+        d10(37, "37 × 10 = 370 moves the digits left. ÷ 10 moves them right."),
+    ],
+    "youdo": [
+        S(["80 ÷ 10: 8 tens become 8 ones: 8.", "8 ÷ 10: 8 ones become 8 tenths: 0.8."], ["Draw the T O t chart twice.", "Move each digit 1 place right."], "“÷ 10: 1 place right.”", [PV(80, C), PV(8, C)]),
+        d10(24), d10(71),
+        S(["Build 37, 48 and 99 on the chart.", "Move every counter 1 place right: 3.7, 4.8, 9.9."], ["Draw the chart for each.", "Tens become ones. Ones become tenths."], "“Every digit moves 1 place right.”", [PV(37, C), PV(48, C), PV(99, C)]),
+        S(["? ÷ 10 = 6.3: move 6.3 one place left: 63.", "29 ÷ 10: move 29 one place right: 2.9."], ["Draw the chart.", "× 10 undoes ÷ 10."], "“Undo ÷ 10 with × 10.”", [PV(6.3, C), PV(29, C)]),
+        d10(11, "1 ten becomes 1 one. 1 one becomes 1 tenth."),
+        S(["Build 45 and 4.5 on the chart.", "45 ÷ 10 = 4.5. 4 + 0.5 = 4.5."], ["Draw each card on the chart.", "Circle the cards that show 4 ones and 5 tenths."], "“4.5 is 4 ones and 5 tenths.”", [PV(45, C), PV(4.5, C)]),
+        S(["Cut a 68 cm strip of paper into 10 equal pieces.", "68 ÷ 10: 6 tens become 6 ones, 8 ones become 8 tenths: 6.8 cm."], ["Draw a number line from 6 to 7 in tenths.", "Mark 6.8."],
+          "“Cut into 10 equal pieces: ÷ 10.”", [PV(68, C), NL(6, 7, 0.1, labels="ends", decimals=1, marks=[6.8])]),
+    ],
+    "exit": [d10(52), d10(47, "The 7 ones move 1 place right and become 7 tenths.")],
 })
