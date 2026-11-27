@@ -42,3 +42,18 @@
 - [teacher-notes] I Do 1 and You Do 1 notes named "Ron" / "Mo", who are not in the problem -> "there are 5 coins" / "there are 8 marbles"
 - [support] support cards on 15 problems (notes are plain _gd strings: card added at the end of each) + 4 warm4_guides; tools preloaded (part-whole with the problem's whole and part)
 - practice level: warm-ups count 7, count in 10s to 40: K/PK, no change
+- [teacher-notes] (K_Compare_groups_by_matching and K_Find_a_part, later pass) teacher steps written as "1. ... 2. ..." strings / list items with leading numbers (player splits them, double numbers) -> plain lists, no leading numbers; both re-rendered (audit 0, 0 FAIL)
+
+## K_Hours_minutes_and_seconds
+- [math] exit 1 "A football game. Circle the unit." key minutes, but a match is 90 minutes (1.5 hours): two units fit -> "Wash your hands." (seconds); note, exits line and show call updated
+- [teacher-notes] 12 of 18 problems had no tools -> clock (with the problem's time / elapsed time), timer, number track, race table (datatable with the names and seconds) on every problem
+- [layout-fill] Check C and warm-up 3 clocks drawn small in narrow cells; space WARNs on text-only problems -> not changed (cell widths are the renderer's; still readable)
+- [support] support cards on 18 problems + 4 warm4_guides; tools preloaded
+- practice level: 4 + 3, count on 12 to 15: no change
+
+## K_Make_equal_groups_sharing
+- [repeat] exit 1 (8 into 2) repeated I Do 1 (8 sweets into 2) and exit 2 (10 into 5) repeated We Do 3 (10 apples, 5 children) -> exit 12 counters into 3 groups (4) and 15 counters into 5 groups (3); notes, tools and guide exits line updated
+- [picture-mismatch] You Do ★★ 9 bananas and ★★★ 20 bananas: bananas drawn as tiny thin marks, hard to see and count -> 9 stars and 20 balls; notes updated
+- [teacher-notes] steps had leading "1. 2. 3." in the list items -> plain lists; exit notes had no tools -> bar model share 12 / 3 and 15 / 5
+- [support] support cards on 18 problems (plain _gd notes: card added at the end) + 4 warm4_guides; tools preloaded
+- practice level: warm-ups count 7, 15 vs 18, after 69: K level, no operations, no change
