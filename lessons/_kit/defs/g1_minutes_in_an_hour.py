@@ -1,0 +1,172 @@
+"""Grade 1 · Minutes in an hour (support block).
+Sources: WRM Y2 Summer Block 2 (Time) Step 6 teaching slides, worksheet, answers and its Guide D teaching guide
+(Curriculum Hub). Count in 5s round the clock: 12 numbers, 5 minutes each, 60 minutes in an hour. Half an hour is 30
+minutes, a quarter of an hour 15, three quarters 45. 1 hour and some more minutes as a bar model (60 + 20 = 80
+minutes) and back (85 minutes = 1 hour and 25 minutes); compare durations in minutes. Durations stay under 100
+minutes. Fractions of an hour are written in words. Pictures are our own: a clock with the minutes in 5s round the
+outside, bar models. Test formats: multiple choice, true or false, "Explain why". Year build yb46 (24 Nov)."""
+from defs._yb46 import (N, attach, finish_warm, guide, gd, wq, Wm, calc, fr, frs, big, choices, TF, mc, clock, min_bar)
+from defs._k_w09 import trk
+
+MIN = fr("{B} minutes")
+CL = lambda t="12:00", **k: dict({"k": "clock", "time": t, "digital": False, "hands": True}, **k)
+NL = lambda a, b: {"k": "numberline", "from": a, "to": b}
+
+WARM4 = [
+    calc("9 + 9 =", "18", "Doubles", "fluency"),
+    Wm(wq("What time is it?", clock(3, 0, r=100), "{B} o'clock"), "3 o'clock", "What time does the clock show?", "Time", "last week"),
+    Wm(wq("Count in 5s.", trk([20, 25, 30, None], cell=64, h=60, fs=30)), "35", "Count in 5s: 20, 25, 30, ___", "Counting", "last month"),
+    dict(q='<p class="big">60 − 20</p>', a="40", slide="60 − 20 = ___", strand="Subtract tens", when="last term", calc=True),
+]
+
+L = dict(
+    id="G1_Minutes_in_an_hour", warm_h=30, check_h=46,
+    tools=["clock", "numberline", "bar"],
+    grade="Grade 1",
+    title="Minutes in an hour",
+    ican="I can say how many minutes are in an hour. I can find minutes in half and a quarter of an hour.",
+    ccss="1.MD.B.3 (readiness), 2.MD.C.7 (readiness)",
+    wrm="WRM Year 2 · Summer Block 2 · Step 6",
+    prereq=[
+        dict(q=wq("What time is it?", clock(6, 30, r=100), "half past {B}"), a="6", slide="What time does the clock show?"),
+        dict(q=wq("Count in 5s.", trk([5, 10, 15, None], cell=64, h=60, fs=30)), a="20", slide="Count in 5s: 5, 10, 15, ___"),
+        dict(q=wq("Circle the longer time.", None, None) + choices(["1 minute", "1 hour"]), a="1 hour", slide="Which is longer: 1 minute or 1 hour?"),
+    ],
+    intro=dict(
+        vocab=[("minute", "a short unit of time"), ("hour", "60 minutes"), ("minute hand", "the long hand on a clock")],
+        svg=clock(12, 0, r=110, fives=True),
+        rule="The minute hand goes all the way round in 1 hour. Count in 5s: 60 minutes in 1 hour.",
+        stem="There are ___ minutes in an hour. There are ___ minutes in half an hour.",
+    ),
+    ido=[
+        dict(prompt="Count in 5s round the clock.", svg=clock(None, r=110, fives=True, five_blanks=(15, 30, 45, 60)), work=MIN,
+             a="15, 30, 45, 60; 60 minutes",
+             notes="Each number is 5 minutes. Count 5, 10, 15 ... 60. There are 60 minutes in 1 hour."),
+        dict(prompt="How many minutes in half an hour?", svg=clock(12, 30, r=110, fives=True), work=MIN, a="30",
+             notes="The minute hand goes half way round, to the 6. Count in 5s to 6: 30. Half an hour is 30 minutes."),
+        dict(prompt="1 hour and 20 minutes. How many minutes?", svg=min_bar([(60, "60"), (20, "20")]), work=MIN, a="80",
+             notes="1 hour is 60 minutes. 60 + 20 = 80. So 1 hour and 20 minutes is 80 minutes."),
+    ],
+    wedo=[
+        dict(prompt="How many minutes in a quarter of an hour?", svg=clock(12, 15, r=110, fives=True), work=MIN, a="15"),
+        dict(prompt="How many minutes in three quarters of an hour?", svg=clock(12, 45, r=110, fives=True), work=MIN, a="45"),
+        dict(prompt="1 hour and 30 minutes. How many minutes?", svg=min_bar([(60, "60"), (30, "30")]), work=MIN, a="90"),
+        dict(prompt="Tiny says: “There are 100 minutes in an hour.” Circle True or False.", svg=None, work=TF + MIN,
+             a="False. 60 minutes."),
+    ],
+    youdo=[
+        dict(stars=1, prompt="How many minutes in 1 hour?", svg=None, work=MIN, a="60"),
+        dict(stars=1, prompt="How many minutes in half an hour?", svg=None, work=MIN, a="30"),
+        dict(stars=1, prompt="Circle the time for a quarter of an hour.", svg=None, work=mc(["4 minutes", "15 minutes", "25 minutes"]),
+             a="b) 15 minutes"),
+        dict(stars=2, prompt="1 hour and 10 minutes. How many minutes?", svg=min_bar([(60, "60"), (10, "10")]), work=MIN, a="70"),
+        dict(stars=2, prompt="85 minutes is 1 hour and how many minutes?", svg=min_bar([(60, "60"), (25, "?")], whole="85"), work=MIN,
+             a="25"),
+        dict(stars=2, prompt="Write &lt;, &gt; or =.", svg=None, work=big("1 hour {B} 50 minutes"), a=">"),
+        dict(stars=3, wide=True, prompt="Amir reads for 1 hour and 5 minutes. Ann reads for 70 minutes. Who reads for longer?",
+             svg=None, work=fr("Amir: {B} minutes") + choices(["Amir", "Ann"]), a="65; Ann", multistep=True),
+        dict(stars=3, wide=True, prompt="Explain why half an hour is 30 minutes.", svg=clock(12, 30, r=100, fives=True),
+             work=frs("1 hour is {B} minutes.", "Half of 60 is {B}."), a="60; 30"),
+    ],
+    exit=[
+        dict(wide=True, prompt="Complete.", svg=None, work=frs("1 hour: {B} minutes", "A quarter of an hour: {B} minutes"), a="60; 15"),
+        dict(wide=True, prompt="1 hour and 15 minutes. How many minutes?", svg=min_bar([(60, "60"), (15, "15")]), work=MIN, a="75"),
+    ],
+)
+L["student_intro"] = "In this lesson we will learn that 1 hour is 60 minutes. We find minutes in half and a quarter of an hour."
+finish_warm(L, WARM4, "Give cubes for box 1, a clock for box 2, a number line for box 3 and ten rods for box 4.")
+
+L["guide_src"] = "Guide D · WRM Y2 · Summer · Block 2 · Step 6 · Minutes in an hour"
+L["guide_url"] = "https://drive.google.com/file/d/1ssJtG-lntVij4QfbLOR3XWZMDaSElvt4/view"
+L["guide"] = guide(
+    one="The minute hand goes round once in an hour, 5 minutes for each of the 12 numbers, so there are 60 minutes in an hour: “There are ___ minutes in an hour / half an hour / a quarter of an hour.”",
+    dnm="change both times to minutes before you compare: 1 hour and 5 minutes is 65 minutes, so 70 minutes is longer.",
+    model="A clock with the minutes in 5s round the outside (5 to 60), then a bar model: 60 minutes and the extra minutes.",
+    avoid="Durations over 100 minutes; reading times to the minute (later).",
+    strands=["doubles (fluency)", "time (last week)", "counting in 5s (last month)", "subtract tens (last term)"],
+    checks=["Read half past.", "Count in 5s.", "1 hour is longer than 1 minute."],
+    gate="if counting in 5s to 60 is not secure, label the 12 numbers of a clock in 5s together first.",
+    vocab=[("minute", "a short unit of time"), ("hour", "60 minutes"), ("minute hand", "the long hand on a clock")],
+    words=["“How many minutes does each number stand for?”", "“How far round does the minute hand go in half an hour?”",
+           "“Change both to minutes. Which is longer?”"],
+    routine="Count in 5s round the clock. Say the minutes. For more than 1 hour: 60 and the extra.",
+    route=["Count in 5s round the clock: 60.", "60 minutes in 1 hour.", "Half an hour: count to the 6, 30.",
+           "A quarter of an hour: count to the 3, 15. Three quarters: to the 9, 45.", "1 hour and more: 60 + 20 = 80 on a bar model.",
+           "Back again: 85 = 60 + 25, so 1 hour and 25 minutes."],
+    ido_watch=["<b>Says 12 minutes in an hour:</b> “Each number is 5 minutes. Count in 5s.”",
+               "<b>Says half an hour is 50 minutes:</b> “Half of 60 is 30. Count to the 6.”"],
+    talk="Partner A points to a number on the clock. Partner B counts in 5s to it and says the minutes. Swap.",
+    wedo_watch=["<b>Says three quarters is 34:</b> “Count in 5s to the 9.”", "<b>Agrees with Tiny:</b> “Count round the clock. Where do we stop?”"],
+    stuck="Count round a real clock with a finger, 5 at each number. Write the 5s round the outside first.",
+    indep="Check every student's first ★ problem within 2 minutes. Clocks and number lines at a station. Read each question aloud.",
+    skip="Protect: 60, 30, 15. Leave the missing part and the Amir and Ann problem until the bar model is secure.",
+    exits=["60 and 15: knows the facts.", "75: adds 60 and the extra minutes."],
+    show="Show the bar model 60 and 15. “How many minutes in all? How do you know?”",
+    stems="“There are 60 minutes in an hour.” “Half an hour is 30 minutes.” “1 hour and ___ minutes is ___ minutes.”",
+    support="A teaching clock, clocks with 5s written round, cubes in 5s, number lines to 100.",
+)
+L["learn_guide"] = gd(intro="In this part we learn 3 words: minute, hour, minute hand.",
+                      point="The minute hand goes all the way round in 1 hour; each of the 12 numbers is 5 minutes, so 12 fives make 60.",
+                      ell="Move the minute hand round a real clock as the class counts in 5s. Point: “minute hand”. Students echo.",
+                      student="“There are 60 minutes in an hour.” Rehearse: choral, partner, on your own.",
+                      tier2="Students put 12 sticks of 5 cubes round a paper clock and count them in 5s.",
+                      watch="Students who count the numbers 1 to 12 as minutes. Response: “Each number is 5 minutes.”")
+
+attach(L, {
+    "prereq": [
+        N("In this problem we read half past.", "The minute hand on 6 means half past; the hour hand is past 6.", ["Minute hand on 6: half past.", "Hour hand past 6.", "Write 6."],
+          "Frame: “It is half past 6.”", "Use a teaching clock.", "Writing 7. Response: “Which number did the hour hand pass?”", tools=[CL("6:30")]),
+        N("In this problem we count in 5s.", "5s are the minutes round the clock.", ["Say 5, 10, 15.", "Write 20."], "Choral count with claps.",
+          "Use a number line in 5s.", "Writing 16. Response: “Jump 5.”", tools=[NL(0, 30)]),
+        N("In this problem we compare times.", "An hour is much longer than a minute.", ["Think: a minute is short.", "Circle 1 hour."],
+          "Frame: “1 hour is longer.”", "Use a sand timer for 1 minute.", "Circling 1 minute. Response: “Which takes longer?”"),
+    ],
+    "ido": [
+        N("In this problem we count round the clock.", "Each number is 5 minutes, so 12 numbers make 60.", ["Start at 1: 5.", "Count in 5s to 12.", "Write 60."],
+          "Choral count with the clock.", "Point to each number as you count.", "Writing 12. Response: “Each number is 5 minutes.”",
+          say="“How many minutes does each number stand for?”", tools=[CL("12:00")]),
+        N("In this problem we find half an hour.", "Half way round is to the 6: 30 minutes. Half of 60 is 30.", ["Move the minute hand to 6.", "Count 5s to 30.", "Write 30."],
+          "Frame: “Half an hour is 30 minutes.”", "Fold a paper clock in half.", "Writing 50. Response: “Count in 5s to the 6.”", tools=[CL("12:30")]),
+        N("In this problem we add 1 hour and 20 minutes.", "1 hour is 60 minutes. 60 + 20 = 80.", ["1 hour = 60.", "Add 20.", "Write 80."],
+          "Frame: “1 hour and 20 minutes is 80 minutes.”", "Use ten rods: 6 and 2.", "Writing 120 (1 and 20). Response: “1 hour is 60, not 100.”",
+          say="“How many minutes is 1 hour?”", tools=[{"k": "bar", "parts": [60, 20]}]),
+    ],
+    "wedo": [
+        N("In this problem we find a quarter of an hour.", "A quarter of the way round is to the 3: 15 minutes.", ["Move to 3.", "Count 5, 10, 15.", "Write 15."],
+          "Frame: “A quarter of an hour is 15 minutes.”", "Fold a paper clock in 4.", "Writing 4. Response: “Count in 5s to the 3.”", tools=[CL("12:15")]),
+        N("In this problem we find three quarters.", "Three quarters of the way round is to the 9: 45 minutes.", ["Move to 9.", "Count in 5s.", "Write 45."],
+          "Frame: “Three quarters of an hour is 45 minutes.”", "Count on the clock.", "Writing 34. Response: “Count in 5s to the 9.”", tools=[CL("12:45")]),
+        N("In this problem we add 1 hour and 30 minutes.", "60 + 30 = 90.", ["1 hour = 60.", "Add 30.", "Write 90."], "Frame: “60 and 30 is 90.”",
+          "Use ten rods.", "Writing 130. Response: “1 hour is 60.”", tools=[{"k": "bar", "parts": [60, 30]}]),
+        N("In this problem we check Tiny.", "Count round in 5s: 60, not 100.", ["Count in 5s round the clock.", "Circle False.", "Write 60."],
+          "Frame: “False. There are 60 minutes.”", "Count on a real clock.", "Agreeing with Tiny. Response: “Count round the clock.”", tools=[CL("12:00")]),
+    ],
+    "youdo": [
+        N("In this problem we write the fact.", "1 hour = 60 minutes.", ["Write 60."], "Frame: “1 hour is 60 minutes.”", "Count round a clock.",
+          "Writing 12. Response: “Each number is 5.”", tell="“Count in 5s if you forget.”", tools=[CL("12:00")]),
+        N("In this problem we write half an hour.", "Half of 60 is 30.", ["Write 30."], "Frame: “Half an hour is 30 minutes.”",
+          "Fold a paper clock.", "Writing 50. Response: “Count to the 6.”", tell="“Half way round is the 6.”", tools=[CL("12:30")]),
+        N("In this problem we choose a quarter of an hour.", "A quarter of the way round is to the 3: 15 minutes.", ["Count to the 3.", "Circle b."],
+          "Frame: “A quarter of an hour is 15 minutes.”", "Use a clock.", "Circling 4 minutes. Response: “Count in 5s.”", tell="“Count in 5s to the 3.”", tools=[CL("12:15")]),
+        N("In this problem we add 1 hour and 10.", "60 + 10 = 70.", ["1 hour = 60.", "Add 10.", "Write 70."], "Frame: “60 and 10 is 70.”",
+          "Use ten rods.", "Writing 110. Response: “1 hour is 60.”", tell="“1 hour is 60 minutes.”", tools=[{"k": "bar", "parts": [60, 10]}]),
+        N("In this problem we find the missing part.", "85 = 60 + 25, so 1 hour and 25 minutes.", ["Take away the hour: 85 − 60.", "Write 25."],
+          "Frame: “85 is 60 and 25.”", "Use a number line from 60 to 85.", "Writing 85. Response: “What is left after 60?”",
+          tell="“Find the part after 60.”", tools=[NL(60, 90)]),
+        N("In this problem we compare.", "1 hour is 60 minutes; 60 > 50.", ["Change 1 hour to 60.", "Compare 60 and 50.", "Write >."],
+          "Frame: “1 hour is more than 50 minutes.”", "Use a number line.", "Writing < (1 < 50). Response: “Change the hour to minutes first.”",
+          tell="“Change hours to minutes first.”", tools=[{"k": "compare", "a": 60, "b": 50}]),
+        N("In this problem we compare 2 times.", "Amir: 60 + 5 = 65 minutes. Ann: 70. 70 > 65, so Ann reads for longer.", ["Change Amir's time to minutes.", "Compare 65 and 70.", "Circle Ann."],
+          "Frame: “Ann reads for longer.”", "Draw a bar model for Amir.", "Circling Amir (sees “1 hour”). Response: “Change both to minutes.”",
+          tell="“Change both times to minutes.”", reveals="Converts, then compares. Skip if overloaded.", tools=[{"k": "bar", "parts": [60, 5]}]),
+        N("In this problem we explain why.", "1 hour is 60 minutes, and half of 60 is 30.", ["Write 60.", "Write 30."],
+          "Frame: “Half of 60 is 30.”", "Fold a paper clock.", "Writing 50. Response: “What is half of 60?”",
+          tell="“Use the clock to help.”", reveals="Explains half an hour. Skip if overloaded.", tools=[CL("12:30")]),
+    ],
+    "exit": [
+        N("In this problem we write 2 facts.", "60 and 15.", ["Write 60.", "Write 15."], "Read the question aloud.",
+          "Read aloud; no prompting.", "Writing 100 or 25. Note it.", reveals="Knows 60 and 15."),
+        N("In this problem we add 60 and 15.", "60 + 15 = 75.", ["1 hour = 60.", "Add 15.", "Write 75."], "Read the question aloud.",
+          "Read aloud.", "Writing 115. Note it.", reveals="Adds 1 hour and minutes."),
+    ],
+})

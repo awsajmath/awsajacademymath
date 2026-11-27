@@ -841,6 +841,17 @@
    "ccss": "K.MD.A.2, 3.MD.A.2 (readiness)"
   },
   {
+   "id": "G1_Minutes_in_an_hour",
+   "grade": "G1",
+   "title": "Minutes in an hour",
+   "path": "lessons/g1-minutes-in-an-hour/",
+   "sheet": "lessons/g1-minutes-in-an-hour/sheet.pdf",
+   "extra": "lessons/g1-minutes-in-an-hour/extra.pdf",
+   "slides": 19,
+   "wrm": "WRM Year 2 · Summer Block 2 · Step 6",
+   "ccss": "1.MD.B.3 (readiness), 2.MD.C.7 (readiness)"
+  },
+  {
    "id": "G1_Missing_number_problems",
    "grade": "G1",
    "title": "Missing number problems",
