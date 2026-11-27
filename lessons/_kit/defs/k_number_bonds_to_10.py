@@ -486,3 +486,70 @@ L["warm4_guides"] = [
         support=_S(["Feel a triangle, a circle and a square block.", "Count the sides of each."], ["Trace the triangle. Number its sides 1, 2, 3."],
                    "“A triangle has 3 sides.”", [{"k": "shapes2d", "shape": "triangle", "show": ["sides"]}])),
 ]
+
+# ---------- best tools (27 Nov; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------
+# Bonds to 10: the ten frame in two colours (the lesson's model: a full frame is 10; the empty squares are the missing
+# part) first; the part-whole model of 10 second; then fingers (10 fingers, a up) or the rekenrek (a beads across, the
+# rest still to come) as the third view. Missing part: the frame shows only the known part.
+from lessons import set_best, set_support_tools  # noqa: E402
+TF = lambda a, b=None: dict({"k": "tenframe", "count": a, "frames": 1}, **({"count2": b} if b else {}))
+PW = lambda a, b: {"k": "partwhole", "whole": 10, "parts": [a, b]}
+PQ = lambda a, ans: {"k": "partwhole", "whole": 10, "parts": [a, "?"], "answer": ans}
+FG = lambda a: {"k": "fingers", "n": a}
+RK = lambda a: {"k": "rekenrek", "beads": 20, "show": a}
+PM = lambda a, b, **k: dict({"k": "partmat", "whole": 10, "parts": [a, b], "start": "whole"}, **k)
+set_best(L, {
+    "warm": [
+        [{"k": "dotcards", "n": 6, "layout": "dice"}, {"k": "flashdots", "n": 6, "style": "dice", "seconds": 2}, {"k": "counters", "n": 6, "rows": 3}],
+        [{"k": "compare", "a": 12, "b": 17}, {"k": "cube", "towers": [12, 17]}, {"k": "numbertrack", "from": 10, "to": 20, "marker": 17}],
+        [{"k": "numbertrack", "from": 44, "to": 48, "hide": [47], "marker": 46}, {"k": "bundles", "tens": 4, "ones": 6}, {"k": "hundred", "window": [41, 50], "shade": [46]}],
+        [{"k": "shapes2d", "shapes": ["circle", "triangle", "square"], "show": ["sides"]}, {"k": "patternblocks", "pieces": ["triangle", "square"]}],
+    ],
+    "prereq": [
+        [TF(10), {"k": "countmat", "n": 10, "kind": "cube", "layout": "array"}, FG(10)],
+        [TF(3, 2), {"k": "partwhole", "whole": "?", "parts": [3, 2], "answer": 5}, {"k": "dotcards", "n": 5, "layout": "dice", "parts": [3, 2]}],
+        [{"k": "partwhole", "whole": 8, "parts": [6, "?"], "answer": 2}, {"k": "partmat", "whole": 8, "parts": [6, 2], "start": "whole", "hide": "part"}, TF(6)],
+    ],
+    "ido": [
+        [{"k": "cube", "towers": [4, 6]}, TF(4, 6), PW(4, 6)],
+        [TF(7, 3), PW(7, 3), FG(10)],
+    ],
+    "wedo": [
+        [TF(1, 9), PW(1, 9), FG(10)],
+        [TF(2), PQ(2, 8), RK(2)],
+        [TF(10), PW(10, 0), FG(10)],
+        [{"k": "barmodel", "mode": "partwhole", "whole": 10, "parts": [5, "?"], "answer": 5}, TF(5), {"k": "storymat", "scene": "park", "item": "child", "start": 10, "change": 5, "action": "leave", "show": "sentence", "answer": 5}],
+    ],
+    "youdo": [
+        [TF(9, 1), PW(9, 1), FG(10)],
+        [TF(10), PW(0, 10), FG(10)],
+        [TF(5), PQ(5, 5), FG(5)],
+        [{"k": "barmodel", "mode": "partwhole", "whole": 10, "parts": [7, "?"], "answer": 3}, TF(7), PQ(7, 3)],
+        [{"k": "cube", "towers": [10, 6]}, TF(6), PQ(6, 4)],
+        [PQ(4, 6), PM(4, 6, hide="part"), TF(4)],
+        [TF(5, 4), PQ(5, 5), {"k": "equationbalance", "left": "5 + 4", "right": "10", "show": "cubes"}],
+        [TF(3, 7), TF(5, 5), PW(3, 7)],
+    ],
+    "exit": [
+        [PQ(3, 7), TF(3), FG(3)],
+        [TF(8, 2), PW(8, 2), RK(8)],
+    ],
+})
+set_support_tools(L, {
+    "warm": [
+        ({"k": "counters", "n": 6, "rows": 3}, {"k": "dotcards", "n": 6, "layout": "dice"}),
+        ({"k": "cube", "towers": [12, 17]}, {"k": "numbertrack", "from": 10, "to": 20, "marker": 12}),
+        ({"k": "bundles", "tens": 4, "ones": 6}, {"k": "hundred", "window": [41, 50], "shade": [46, 47]}),
+        ({"k": "patternblocks", "pieces": ["triangle", "square"]}, {"k": "shapes2d", "shape": "triangle", "show": ["sides"]}),
+    ],
+    "prereq": [(TF(10), {"k": "counters", "n": 10, "rows": 5}),
+               (TF(3, 2), {"k": "dotcards", "n": 5, "layout": "line", "parts": [3, 2]}),
+               ({"k": "partmat", "whole": 8, "parts": [6, 2], "start": "whole"}, {"k": "numberline", "from": 0, "to": 10, "jumps": [[6, 7, ""], [7, 8, ""]]})],
+    "ido": [({"k": "cube", "towers": [4, 6]}, PW(4, 6)), (TF(7, 3), TF(7, 3))],
+    "wedo": [(TF(1, 9), TF(1, 9)), (TF(2), TF(2, 8)), (TF(10), TF(10)),
+             ({"k": "storymat", "scene": "park", "item": "child", "start": 10, "change": 5, "action": "leave"}, {"k": "barmodel", "mode": "partwhole", "whole": 10, "parts": [5, 5]})],
+    "youdo": [(TF(9), TF(9, 1)), (TF(10), PW(0, 10)), (TF(5), TF(5, 5)), (TF(7), TF(7, 3)),
+              ({"k": "cube", "towers": [10, 6]}, {"k": "unitmeasure", "mode": "length", "items": [{"name": "ten rod", "len": 10, "color": "blue"}, {"name": "cubes", "len": 6, "color": "red"}], "unit": "cubes", "units": True}),
+              (PM(4, 6), PW(4, 6)), (TF(5, 4), TF(5, 5)), (TF(3, 7), [TF(3, 7), TF(5, 5)])],
+    "exit": [(TF(3), TF(3, 7)), (TF(8, 2), TF(8, 2))],
+})
