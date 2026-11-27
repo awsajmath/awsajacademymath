@@ -65,3 +65,25 @@
 - [support-card] all 20 problems (check 3, I Do 3, We Do 4, You Do 8, exit 2): added support cards (floor number line, hundred flats, folded strips for midpoints)
 - [support-card] warm4: added L["warm4_guides"] (multchart 7 × 4, column 84 − 37, money QR 5 + 50 dh, clock 3:40) and attached to the boxes
 - after: audit 0 missing, check_layout 0 FAIL (5 WARN), slashcheck 0
+
+## G3_Perimeter_of_polygons
+- [omission] exit: the 2-problem exit ticket (both wide, exit 2 with a grid) was over half a page, so exit 2 (rectangle width) went to Extra Practice -> exits not wide, exit 2 without the grid (414 px of 475 allowed); both exits on page 5
+- [work-area] exit 2 (2 steps: 8 + 8, then 26 − 16, then ÷ 2) now has no grid, only the answer box with blank room below -> not fixed further: with a grid the exit no longer fits half a page and exit 2 drops off the sheet again
+- [repeat] You Do ★★★ missing side was the same L-shape, numbers and answer as I Do 3 (38 cm, 4 cm) -> new L-shape lhex2 (8, ?, 5, 6, 3, 9; perimeter 34 cm; missing side 3 cm); note updated
+- [repeat] exit 2 rectangle (perimeter 28, length 9) used the same length as We Do 3 (perimeter 30, length 9) -> perimeter 26, length 8 (width 5); note and guide exit line updated
+- [omission] warm4 box 2 was perimeter of a rectangle (today's skill in the warm-up) -> "1 m = ___ cm" (length, 100); guide Rotate line and warm tier2 updated
+- [layout-fill] warm4 box 3: 3 angles in a row printed tiny -> one big turned right angle, "Is this a right angle?" Yes / No
+- [tools-preload] exits had no tools -> 2D shape (isosceles triangle); bar 26 = 8 + 8 + ? + ?
+- [support-card] all 19 problems (check 3, I Do 3, We Do 3, You Do 8, exit 2): added support cards (straws laid end to end, dot-and-tick routine, string for missing sides)
+- [support-card] warm4: added L["warm4_guides"] (array 6 × 8, convert m-cm, angle 90, column 356 + 248) and attached to the boxes
+- after: audit 0 missing, check_layout 0 FAIL (2 WARN), slashcheck 0
+
+## G3_Represent_numbers_to_10000
+- [practice-level] warm4 box 2 "3 − 1/4 = 2 3/4" (G4 fractions; slash fraction in the def) -> "Half of 16 = ___" (8); warm tier2 updated (counters, not fraction strips)
+- [practice-level] warm4 box 3 "Write a factor pair of 18" (factor pairs are G4) -> "6 × 3 =" (18)
+- [money] warm4 box 4 "pen QR 0.75, pay QR 2, change QR 1.25" (decimals in G3) -> "A pen costs 75 dh. Pay with QR 2." answer "QR 1 and 25 dh"
+- [layout-fill] We Do 2 (gray counters 5,740) and We Do 3 (2,304) charts printed small in half-width cells with empty space -> wide=True (bigger charts; still 5 pages)
+- [support-card] all 20 problems (check 3, I Do 3, We Do 4, You Do 8, exit 2): per-problem notes kept as fields and rebuilt with _gd(..., support=...)
+- [support-card] warm4: added L["warm4_guides"] (column 58 + 37, share 16, equal groups 6 × 3, money change 75 dh from QR 2) and attached to the boxes
+- [layout-fill] check B 3-digit chart prints small in its third-width cell -> not fixed: readable (4, 1, 3 counters), the check row is fixed at 3 cells
+- after: audit 0 missing, check_layout 0 FAIL (14 WARN), slashcheck 0

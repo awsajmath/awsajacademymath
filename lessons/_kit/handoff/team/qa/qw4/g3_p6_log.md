@@ -76,3 +76,12 @@
 - [support-card] all 20 problems (check 3, I Do 3, We Do 4, You Do 8, exit 2): added support cards (slide counters 2 columns left with this number, flats, QR 100 notes)
 - [support-card] warm4: added warm4_guides (array 9 × 6, place value 34 × 10, notes QR 5 + QR 5 + 50 dh, clock 2:50) and attached to the boxes
 - after: audit 0 missing, check_layout 0 FAIL (5 WARN), slashcheck 0
+
+## G3_Partition_shapes_into_equal_areas
+- [fraction-slash] Learn "Say it" stem, guide Title / Sheet stems, learn student line and You Do ★ 2 ELL frame showed "1/___" -> stacked 1 over a blank (sfrac span)
+- [money] warm4 box 3 "QR 1.85" with 0.50 / 0.25 / 0.10 coins (decimals) -> coins drawn 50 dh, 25 dh, 10 dh; frame "QR ___ and ___ dh" (QR 1 and 85 dh); slide, warm tier2 updated
+- [omission] exit 2 (equal area, different shapes) was on Extra Practice: the exit ticket was taller than half a page -> exit 1 needs no picture (the prompt gives the 3 equal parts), exit 2 asks only "Are the 3 parts equal?" (naming the fraction is exit 1); both exits on page 5
+- [tools-preload] check B / C, I Do 1, We Do 4, You Do ★ 1-3, ★★★ Amira / Omar and exit 1 had no tools -> fractionbar / fractioncircles with this problem's denominator and 1 part shaded, 2D shapes, grid
+- [support-card] all 20 problems (check 3, I Do 3, We Do 4, You Do 8, exit 2): support card appended (fold paper into equal parts, square tiles counted per part)
+- [support-card] warm4: added warm4_guides (multchart 4 × 9, 503 − 10 number line, notes and coins, clock 6:40) and attached to the boxes
+- after: audit 0 missing, check_layout 0 FAIL (7 WARN), slashcheck 0

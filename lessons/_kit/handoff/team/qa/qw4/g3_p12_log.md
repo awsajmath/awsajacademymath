@@ -77,3 +77,24 @@
 - [support-card] warm4: added L["warm4_guides"] (column 63 − 28, share bar 16, coins QR 1 + 25 dh, compare 45 / 100) and attached
 - answers recomputed (7, 3, 30, 259 / 182 / 609 parts, 425, 30 and 5, 631, 283, 364, 491, 216, 300 / 40 / 800, 507, No 400 + 30 + 5, 638 (683, 836, 863), 940 / 705 / 263, 486, 50 / 5): all correct; base 10 and counter pictures match the numbers
 - after: audit 0 missing, check_layout 0 FAIL (27 WARN: box-shape / space only), slashcheck 0
+
+## G3_Polygons
+- [omission] exit: both exits were wide, so exit 2 (regular pentagon perimeter) went to Extra Practice -> exits not wide, exit 1's choice on its own line ("Its sides are: equal / different"), pentagon picture smaller; both exits on page 5
+- [practice-level] warm4 box 2: 2 hours = 120 minutes (G4, 4.MD.A.1) -> 20 minutes after 4:10 = 4:30; box 4: 4 × 23 (2-digit × 1-digit is G4) -> 63 + 29 = 92 (G2 add); guide Rotate line updated
+- [tools-preload] tools did not match the shapes (Tiny's plus shape loaded a square; I Do 1, We Do 3 loaded only 2 or 3 of the 6 shapes; rhombus / rectangle without angles) -> each tool loads the problem's shapes (irregular pentagon / hexagon as regular: false) with sides and angles shown; perimeters get an equal-groups bar (6 × 4, 8 × 4, 5 × 5); check B perimeter bar 5 + 2 + 5 + 2; plus shape and L shape on grid paper
+- [support-card] all 19 problems (check 3, I Do 2, We Do 4, You Do 8, exit 2): added support cards (straws / geostrips, paper corners to compare angles, counting sides with counters)
+- [support-card] warm4: added L["warm4_guides"] (4 boxes) and attached
+- [other] geoboard tool key is not built in the player (would show "Coming soon") -> not used; dot paper instead
+- answers recomputed (6, 14 cm, B, A D F, irregular, 8 octagon, False, A C E, 24 cm, pentagon, No, hexagon, octagon, irregular, 2 quadrilaterals, 2 non-quadrilaterals, 32 inches, octagon / equal, 25 cm): all correct; pictures match
+- after: audit 0 missing, check_layout 0 FAIL (1 WARN), slashcheck 0
+
+## G3_Subtract_two_4_digit_numbers_no_exchange
+- [layout-overflow] I Do 1, We Do 1, You Do ★ 3 (and Learn) place value charts: the counters ran past the column edges (thousands counters cut off at the left, ones over the border; up to 5 counters a row did not fit cw 100 to 130 at r 15) -> r 11 with cw 126 / 130; all counters now inside their columns
+- [money] warm4 box 3: "QR 15.75" with coins drawn "0.50", "0.25" (G3 has no decimals) -> coins "50 dh", "25 dh", frame "QR ___ and ___ dh", answer "QR 15 and 75 dh", slide text without decimals
+- [other] warm4 box 4 answer "3/8 &lt; 5/8" showed a literal entity on the slides (slashcheck 1) -> "3/8 < 5/8" (renders stacked)
+- [tools-preload] all existing tools already carry values (column a / b, pvchart digits, compare bars, part-whole) -> kept; added the 4 "circle all" columns and the 1,353 + 1,123 column for the 2-step problem
+- [support-card] all 20 problems (check 3, I Do 3, We Do 4, You Do 8, exit 2): added support cards ("make only the greater number, cross out", column method on squared paper, part-whole / bar)
+- [support-card] warm4: added L["warm4_guides"] (multchart / array 6 × 8, clock 3:45, coins, fraction bars 3 and 5 eighths) and attached
+- [layout-fill] Extra Practice ★ 3,412 − 1,201 chart prints small (a wide, short picture in a half cell) -> not fixed: renderer sizes it by width; still readable at 100%
+- answers recomputed (511, 5, 5, 232, 3,241, 4,040, 1,133, No 2,301, True 6,103, 215, 2,111, 4,612, 2,211, 5,001, 5,400 − 3,400 and 8,275 − 6,275, 2,107, 1,123 / 2,476, 7,269, 3,323, 7,001): all correct; crossed-out counters match the subtrahends
+- after: audit 0 missing, check_layout 0 FAIL (5 WARN), slashcheck 0

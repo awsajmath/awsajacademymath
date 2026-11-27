@@ -67,3 +67,43 @@
 - [support-card] warm4: added L["warm4_guides"] (7 × 6, 3 vs 5 eighths, round 460, QR 1 and 75 dh) with tools and support; attached to the boxes
 - math: all answers recomputed (500; 200; 5; 1,000s; 6,500; 200s; 8,100 and 8,600; 100s; 3,000 and 7,000 marks; 3,500; 2,000 and 8,000; 1,600; 6,000 to 9,000; 1,500 and 3,500; 7,140; 2,400 to 2,800; 500s; 2,300 and 2,500 open; 3,000; 2,500) -> correct
 - after: audit 0 missing, check_layout 0 FAIL (box-fit/space WARN), slashcheck 0
+
+## G3_Perimeter_of_rectilinear_shapes
+- [omission] exit: exit ticket taller than half a page, so exit 2 (Tiny adds 5 sides) went to Extra Practice -> exits not wide, exit 1 picture smaller with one answer frame, exit 2 refers to the shape in problem 1 (no second picture); both exits on page 5
+- [unanswerable] warm4 box 2 "Find the area. 1 square = 1 square cm": the filled rectangle covered the grid, so no squares to count -> gridshape fill="none" (grid squares show inside); same for the grid perimeter shapes (I Do 1, We Do 1, You Do ★) so each side can be counted in squares
+- [practice-level] warm4 box 3 "84 ÷ 4" (2-digit ÷ 1-digit is G4) -> "28 ÷ 4" (7); box 4 "Round 6,750 to the nearest 1,000" (G4) -> "Round 750 to the nearest 100" (800); guide Rotate line updated
+- [other] check A slide read "2 × (6 + 3) = ___" (gives the method; sheet says "Find the perimeter") -> slide "Find the perimeter of a rectangle 6 cm long and 3 cm wide."
+- [layout-fill] You Do ★★★ compare A and B printed tiny with unreadable labels on Extra Practice -> wide, labels readable
+- [tools-preload] check C, You Do ★★ rectilinear shapes, rug, ★★★ compare and both exits had no tools -> number line 8 + 3 + 5 jumps, 2D shapes with angles, part-whole bars of the side lengths, grid
+- [support-card] all 20 problems (check 3, I Do 3, We Do 4, You Do 8, exit 2): added support cards (straws cut to each side, side-length part-whole bar with this shape's sides, grid)
+- [support-card] warm4: added L["warm4_guides"] (8 × 4, area 2 by 5, 28 ÷ 4, round 750) with tools and support; attached to the boxes
+- math: every shape's sides recomputed from its corner points (18, 22, 24, 16, 28, 18 with Tiny's missed 2, 18, 14, 18, 8 sides, 26, A and B, rug 18, missed 3 cm, 16 vs 14, 24, 6 sides) -> correct
+- after: audit 0 missing, check_layout 0 FAIL (1 space WARN), slashcheck 0
+
+## G3_Roman_numerals
+- [money] warm4 box 3 coins labelled "0.50 / 0.10 / 0.05", answer "QR 0.65", slide "0.50, 0.10 and 0.05" (decimals, G3 has none) -> coins "50 dh / 10 dh / 5 dh", frame "___ dh", answer "65 dh", slide "50 dh, 10 dh and 5 dh"; old-style L["warm"][1] fixed the same way
+- [omission] exits were wide=True (exit ticket over half a page risk, as in this batch's other lessons) -> not wide; both exits side by side on page 5
+- [support-card] all 20 problems (check 3, I Do 3, We Do 4, You Do 8, exit 2): support cards appended after the yb12 upgrade (letter cards with values on the back, tens-and-ones build then letters, place value chart with the number)
+- [support-card] warm4: added L["warm4_guides"] (48 ÷ 6, hexagon vertices, 65 dh, 2 vs 6 ninths) with tools and support; attached to the boxes
+- [tools-preload] no Roman numeral tool is built yet (TOOLS_CATALOGUE "roman" NEW) -> kept the place value chart with each number; noted under Needs shared fix
+- math: all answers recomputed (4; 9; 2; 76; 40, 6, 46; XC, IV, XCIV; values; LIX, 95; XLIII; Yes 10; VII XII XXIII; 24; 71, 18; LV LXXII XLI; LXXI, LXXIV; XXVI, 13; False XLIX; total 7; LXIV XCIX; 97) -> correct
+- after: audit 0 missing, check_layout 0 FAIL (10 space WARN), slashcheck 0
+
+## G3_Understand_angles_as_turns
+- [practice-level] warm4 box 3 "38 × 4" (2-digit × 1-digit is G4) -> "30 × 4" (120, multiply tens); box 4 "Round 2,481 to the nearest 100" (4-digit rounding, G4) -> "Round 481 to the nearest 100" (500); guide Rotate line and warm tier2 updated
+- [omission] exits were wide=True: tested, wide makes exit 2 (half turn from north) go to Extra Practice -> exits not wide; both exits on page 5
+- [tools-preload] every turns tool opened only with a start ({"k": "turns", "start": "up"}) -> each now has the problem's turn size, direction and end (and N E S W around for the compass problems; Tiny problems get both turns); clocks 12:00 to 12:30 / 12:45; check C and both exits had no tools -> fraction circles / bar, turns
+- [support-card] all 20 problems (check 3, I Do 3, We Do 4, You Do 8, exit 2): added support cards (arrow card on a paper fastener turned in quarters, body turns to N E S W wall signs, clock hand)
+- [support-card] warm4: added L["warm4_guides"] (7 × 4, area 5 by 4, 30 × 4, round 481) with tools and support; attached to the boxes
+- [layout-fill] page 5 has the exit at the bottom and an empty top half (level 2 squeeze, WARN "no practice problems above the exit ticket") while 5 You Do go to Extra Practice -> not fixed: renderer placement, not changeable in the def without dropping content
+- math: all turns recomputed (right; B; 4; quarter clockwise; half counterclockwise; east; three-quarter clockwise; counterclockwise; b) half; True; half; clockwise; arrow right; west; a) and c); c) three-quarter; east then west; True left; quarter clockwise; south) -> correct
+- after: audit 0 missing, check_layout 0 FAIL (3 WARN), slashcheck 0
+
+## Needs shared fix
+- render_sheet_weasy.exit_plan: in 6 of these 10 lessons the 2-problem exit ticket (often wide=True with a picture) was over half a page, so exit 2 silently moved to Extra Practice. Fixed per lesson (exits not wide, smaller pictures, exit 2 without a second picture). An audit flag for "exit moved to Extra" would catch the rest.
+- render_site / render_sheet2 drop_extra: "slides only (Extra Practice PDF full)" silently removes We Do problems from print (Add and subtract 1s..., Efficient subtraction). Fixed per lesson; worth an audit FAIL.
+- lessons.money(…, 'Grade 3') and coin_label / coins_svg(grade="Grade 3") still write riyal decimals ("QR 2.50", coin "0.50"); the coins tool for G3 also reads decimals. Per the 27 Nov rule G3 should read "QR 2 and 50 dh" / "50 dh". Worked around in the defs (no grade on coins_svg/money_svg, tools with grade "Grade 2"), but the helpers need the dc1 change.
+- defs/_yb48.gridshape fills the shape opaque, hiding the grid squares inside (an "area: count the squares" box was unanswerable). Worked around with fill="none"; the default could be a light fill drawn under the grid lines.
+- No "roman" tool yet (TOOLS_CATALOGUE lists it as NEW); Roman numerals notes use the place value chart.
+
+COUNTS reviewed=10 found=56 fixed=52 by type: support-card=20, omission=8, practice-level=6, layout-fill=6 (3 not fixed), tools-preload=5 (1 not fixed), money=3, wording-sped-ell=2, other=2, repeat=1, work-area=1, fraction-slash=1, unanswerable=1, math=0

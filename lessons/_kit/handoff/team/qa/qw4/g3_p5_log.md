@@ -59,3 +59,21 @@
 - [support-card] warm4: added L["warm4_guides"] (column 36 + 45, array 4 × 5, grid 6 by 2, multchart 7 × 9) and attached to the boxes
 - [practice-level] warm4 checked (36 + 45, area, perimeter, 7 × 9): G2 / earlier G3 -> no change
 - after: audit 0 missing, check_layout 0 FAIL (5 space WARN), slashcheck 0
+
+## G3_Multiply_by_10
+- [money] warm4 box 3: coins drawn "0.50" / "0.10" (money_svg grade="Grade 3") and answer "QR 6.60" -> coins "50 dh", "10 dh"; frame "QR ___ and ___ dh", answer QR 6 and 60 dh; slide text updated
+- [repeat] exit 2 "80 × 2" was the You Do ★ fact item (80 × 2) -> "50 × 4" (20 tens = 200); note and guide exit line updated
+- [teacher-notes] You Do steps had manual "1. 2. 3." inside the numbered list -> removed; check and exit notes had no steps, exit points were answers only, exits and Eva had no tools -> steps, why (every digit moves 1 place left; 5 tens × 4 = 20 tens) and tools added (pvchart 26, column 50 × 4, compare bar 600 / 60); check A tool "pv10" with no values -> bundles 5 tens
+- [support-card] all 21 problems (check 3, I Do 3, We Do 4, You Do 8, exit 2): support cards (place value chart with this number, column / bundles tools)
+- [support-card] warm4: added L["warm4_guides"] (multchart 6 × 8, column 472 + 156, coins QR 6 and 60 dh, clock 11:35) and attached to the boxes
+- [practice-level] warm4 checked (6 × 8, 472 + 156, money, 11:35): earlier G3 level -> no other change
+- after: audit 0 missing, check_layout 0 FAIL (5 WARN), slashcheck 0
+
+## G3_Partition_numbers_to_10000
+- [omission] exit ticket (wide expanded form + word-form line, wide 4-choice) was over half a page, so exit 2 (9,108) moved to Extra Practice and the sheet had a 1-problem exit -> exits not wide; exit 1 is expanded form only (word form is practiced in We Do 3 and You Do ★★★); both exits on page 5; guide exit line updated
+- [wording-sped-ell] We Do 3 and You Do ★★★ prompts "1. Write ... 2. Write it in words." -> "Write ... in expanded form. Then write it in words." (one numbered list inside a numbered problem)
+- [teacher-notes] exit points were answers only and exits had no tools; We Do 3 / You Do ★★★ steps carried manual "1. 2." -> why added (each digit is worth its column; the 0 ten gives no part), pvchart / part-whole tools, step numbers removed
+- [support-card] all 21 problems (check 3, I Do 3, We Do 4, You Do 8, exit 2): support cards with this number's column values (pvchart + part-whole pre-loaded)
+- [support-card] warm4: added L["warm4_guides"] (multchart 8 × 6, right-angle maker, clock hour, grid 6 by 3) and attached to the boxes
+- [practice-level] warm4 checked (8 × 6, right angles, 1 hour = 60 minutes, perimeter): earlier G3 -> no change
+- after: audit 0 missing, check_layout 0 FAIL (4 WARN), slashcheck 0

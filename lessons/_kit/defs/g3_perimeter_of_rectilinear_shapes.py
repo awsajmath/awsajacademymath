@@ -38,10 +38,10 @@ def two_shapes():
 
 WARM4 = [
     calc("8 × 4 =", "32", "Multiply", "fluency"),
-    Wm(wq("Find the area. 1 square = 1 square cm.", gridshape([(0, 0), (5, 0), (5, 2), (0, 2)])) + big("{B} square cm"), "10 square cm",
+    Wm(wq("Find the area. 1 square = 1 square cm.", gridshape([(0, 0), (5, 0), (5, 2), (0, 2)], fill="none")) + big("{B} square cm"), "10 square cm",
        "Count the squares: 2 rows of 5.", "Area", "last week"),
-    calc("84 ÷ 4 =", "21", "Divide 2-digit by 1-digit", "last month"),
-    Wm(wq("Round 6,750 to the nearest 1,000.", None, "{B}"), "7,000", "Round 6,750 to the nearest 1,000.", "Rounding", "last term"),
+    calc("28 ÷ 4 =", "7", "Divide", "last month"),
+    Wm(wq("Round 750 to the nearest 100.", None, "{B}"), "800", "Round 750 to the nearest 100.", "Rounding", "last term"),
 ]
 
 L = dict(
@@ -53,7 +53,7 @@ L = dict(
     ccss="3.MD.D.8",
     wrm="WRM Year 4 · Spring Block 2 · Step 5",
     prereq=[
-        dict(q=wq("Find the perimeter.", rect(6, 3)) + big("{B} cm"), a="18 cm", slide="2 × (6 + 3) = ___"),
+        dict(q=wq("Find the perimeter.", rect(6, 3)) + big("{B} cm"), a="18 cm", slide="Find the perimeter of a rectangle 6 cm long and 3 cm wide."),
         dict(q=wq("Count the sides.", plain(L_A)) + big("{B} sides"), a="6 sides", slide="Count the sides: touch each one."),
         calc("8 + 3 + 5 =", "16", "Add", "check"),
     ],
@@ -65,7 +65,7 @@ L = dict(
         stem="The shape has ___ sides, so I add ___ lengths. The perimeter is ___ cm.",
     ),
     ido=[
-        dict(prompt="Find the perimeter. 1 square = 1 cm.", svg=gridshape(L_A, 46),
+        dict(prompt="Find the perimeter. 1 square = 1 cm.", svg=gridshape(L_A, 46, fill="none"),
              work=frs("The shape has {B} sides.", "The perimeter is {B} cm."), a="6 sides; 3 + 2 + 2 + 2 + 5 + 4 = 18 cm",
              notes="Count each side in squares, start at the top left corner, go around once."),
         dict(prompt="Find the perimeter.", svg=lab(L_B), work=fr("6 + 2 + 3 + 3 + 3 + 5 = {B} cm"), a="22 cm",
@@ -75,14 +75,14 @@ L = dict(
              notes="8 sides: 7 + 2 + 2 + 3 + 3 + 3 + 2 + 2 = 24 cm. Count the numbers in your sum: 8."),
     ],
     wedo=[
-        dict(prompt="Find the perimeter. 1 square = 1 cm.", svg=gridshape(S_D, 46), work=fr("The perimeter is {B} cm."), a="16 cm"),
+        dict(prompt="Find the perimeter. 1 square = 1 cm.", svg=gridshape(S_D, 46, fill="none"), work=fr("The perimeter is {B} cm."), a="16 cm"),
         dict(prompt="Find the perimeter.", svg=lab(L_E, "m", 50), work=fr("The perimeter is {B} m."), a="28 m"),
         dict(prompt="Tiny adds: 4 + 2 + 2 + 3 + 5 = 16 cm. Tiny says: “The perimeter is 16 cm.” Circle True or False.", svg=lab(L_F),
              work=TF + fr("The perimeter is {B} cm."), a="False. Tiny missed a 2 cm side: 18 cm."),
         dict(prompt="Circle the perimeter.", svg=lab(L_G), work=mc(["9 cm", "16 cm", "18 cm", "20 cm"]), a="c) 18 cm"),
     ],
     youdo=[
-        dict(stars=1, prompt="Find the perimeter. 1 square = 1 cm.", svg=gridshape(S_H, 46), work=fr("The perimeter is {B} cm."), a="14 cm"),
+        dict(stars=1, prompt="Find the perimeter. 1 square = 1 cm.", svg=gridshape(S_H, 46, fill="none"), work=fr("The perimeter is {B} cm."), a="14 cm"),
         dict(stars=1, prompt="Find the perimeter.", svg=lab(L_I), work=fr("The perimeter is {B} cm."), a="18 cm"),
         dict(stars=1, prompt="Count the sides.", svg=plain(U_C), work=fr("The shape has {B} sides."), a="8 sides"),
         dict(stars=2, prompt="Find the perimeter.", svg=lab(L_J, "m", 50), work=fr("The perimeter is {B} m."), a="26 m"),
@@ -91,13 +91,13 @@ L = dict(
              work=fr("The perimeter is {B} m."), a="18 m", multistep=True),
         dict(stars=3, prompt="Tiny says: “The perimeter is 21 cm.” Explain Tiny's mistake.", svg=lab(U_C, sc=50),
              work=frs("Tiny missed a side of {B} cm.", "The perimeter is {B} cm."), a="Tiny missed a 3 cm side; 24 cm", multistep=False),
-        dict(stars=3, prompt="Which shape has the greater perimeter? Circle A or B.", svg=two_shapes(),
+        dict(stars=3, wide=True, prompt="Which shape has the greater perimeter? Circle A or B.", svg=two_shapes(),
              work=frs("A: {B} cm", "B: {B} cm") + choices(["A", "B"]), a="A: 16 cm, B: 14 cm. A is greater.", multistep=False),
     ],
     exit=[
-        dict(wide=True, prompt="Find the perimeter.", svg=lab(L_X), work=frs("The shape has {B} sides.", "The perimeter is {B} cm."),
-             a="6 sides; 24 cm"),
-        dict(wide=True, prompt="Tiny adds 5 sides of this shape. Tiny says: “That is the perimeter.” Circle True or False.", svg=plain(L_X),
+        dict(prompt="Find the perimeter.", svg=lab(L_X, sc=34), work=fr("The perimeter is {B} cm."),
+             a="24 cm (6 sides)"),
+        dict(prompt="Look at the shape in problem 1. Tiny adds 5 of its sides. Tiny says: “That is the perimeter.” Circle True or False.", svg=None,
              work=TF, a="False. The shape has 6 sides: add all 6."),
     ],
 )
@@ -111,7 +111,7 @@ L["guide"] = guide(
     dnm="count the sides before adding, then check the sum has the same number of lengths. Missing a side is the biggest error.",
     model="A labeled L shape; a finger traces around from one corner, ticking each side.",
     avoid="Finding missing lengths (next step); area; adding a side twice.",
-    strands=["multiply (fluency)", "area (last week)", "divide 2-digit by 1-digit (last month)", "rounding (last term)"],
+    strands=["multiply (fluency)", "area (last week)", "divide (last month)", "rounding (last term)"],
     checks=["Perimeter of a 6 cm by 3 cm rectangle: 18 cm.", "Counts the 6 sides of an L shape.", "Adds 3 numbers: 16."],
     gate="if students lose track of sides, give a colored pencil to tick each side as it is added.",
     vocab=[("rectilinear shape", "a shape with straight sides and only right angles"), ("side", "a straight edge of a shape"),
@@ -140,14 +140,15 @@ L["learn_guide"] = gd(intro="In this part we learn 3 words: rectilinear shape, s
                       tier2="Students tick each side with a colored pencil as they say its length.",
                       watch="Students who skip the short inner sides. Response: “Touch every side. Count them.”")
 
-attach(L, {
+_NOTES = {
     "prereq": [
         N("In this problem we find a rectangle's perimeter.", "Opposite sides are equal: 2 × (6 + 3) = 18 cm.", ["6 + 3 = 9.", "Double: 18 cm."],
           "Frame: “The perimeter is 18 cm.”", "Label all 4 sides first.", "Writing 9. Response: “That is half way around.”", tools=[G(6, 3)]),
         N("In this problem we count sides.", "Each straight edge is one side; this L shape has 6.", ["Start at a corner.", "Touch and count each side.", "Write 6."],
           "Frame: “The shape has 6 sides.”", "Put a counter on each side.", "Counting 4. Response: “Count the short inside sides too.”", tools=[{"k": "shapes2d", "shape": "hexagon", "show": ["sides"]}]),
         N("In this problem we add 3 numbers.", "Add in any order: 8 + 3 + 5 = 16.", ["Add 8 + 3 = 11.", "Add 5 = 16."],
-          "Frame: “The total is 16.”", "Use a number line for each jump.", "Missing a number. Response: “Tick each number.”"),
+          "Frame: “The total is 16.”", "Use a number line for each jump.", "Missing a number. Response: “Tick each number.”",
+          tools=[{"k": "numberline", "from": 0, "to": 20, "step": 1, "labels": "all", "jumps": [[0, 8, "+8"], [8, 11, "+3"], [11, 16, "+5"]]}]),
     ],
     "ido": [
         N("In this problem we find a perimeter on a grid.", "Each square edge is 1 cm, so the sides are 3, 2, 2, 2, 5, 4: 18 cm.",
@@ -189,10 +190,10 @@ attach(L, {
         N("In this problem we circle all that work.", "A and B have straight sides and only right angles; C and D do not.",
           ["Look at each shape.", "Are all angles right angles?", "Circle A and B."], "Frame: “It is rectilinear because ___.”",
           "Check each corner with the corner of a card.", "Missing the rectangle. Response: “A rectangle has only right angles too.”",
-          tell="“Circle all. There may be more than 1.”"),
+          tell="“Circle all. There may be more than 1.”", tools=[{"k": "shapes2d", "shapes": ["rectangle", "triangle", "hexagon"], "show": ["angles"]}]),
         N("In this problem a rug has 6 sides.", "Add the 6 lengths: 4 + 2 + 2 + 3 + 2 + 5 = 18 m.", ["Write the 6 numbers.", "Add: 18 m."],
           "Pre-teach “rug”. Frame: “The perimeter is ___ m.”", "Give a picture of an L shape to label.", "Adding 5 numbers. Response: “6 sides, 6 numbers.”",
-          tell="“Use the grid to add.”"),
+          tell="“Use the grid to add.”", tools=[G(6, 5), {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [4, 2, 2, 3, 2, 5], "unit": "m", "answer": 18}]),
         N("In this problem we find Tiny's mistake.", "The real perimeter is 24 cm; 24 − 21 = 3, so Tiny missed a 3 cm side.",
           ["Find the perimeter: 24 cm.", "24 − 21 = 3.", "Tiny missed 3 cm."], "Frame: “Tiny missed a side of ___ cm.”",
           "Tick each side as you add.", "Writing 21. Response: “Find the real perimeter first.”",
@@ -200,12 +201,91 @@ attach(L, {
         N("In this problem we compare 2 perimeters.", "A: 4 + 2 + 2 + 2 + 2 + 4 = 16. B: 2 × (5 + 2) = 14. A is greater.",
           ["Find A: 16 cm.", "Find B: 14 cm.", "Circle A."], "Frame: “A is greater because 16 > 14.”",
           "Do one shape at a time; cover the other.", "Choosing the bigger-looking shape. Response: “Work them out.”",
-          tell="“Find both. Then compare.”", reveals="Compares perimeters. Skip if overloaded."),
+          tell="“Find both. Then compare.”", reveals="Compares perimeters. Skip if overloaded.", tools=[G(6, 5)]),
     ],
     "exit": [
         N("In this problem we find a perimeter.", "6 sides: 7 + 3 + 3 + 2 + 4 + 5 = 24 cm.", ["Count the sides.", "Add each once."],
-          "Read the question aloud.", "Read aloud; no prompting.", "Writing 21 (missed a side). Note it.", reveals="Adds every side once."),
+          "Read the question aloud.", "Read aloud; no prompting.", "Writing 21 (missed a side). Note it.", reveals="Adds every side once.", tools=[G(8, 6)]),
         N("In this problem we check Tiny.", "The shape has 6 sides; 5 is not enough.", ["Count the sides.", "Circle False."],
-          "Read the question aloud.", "Read aloud.", "Circling True. Note it.", reveals="Reasons about a missed side."),
+          "Read the question aloud.", "Read aloud.", "Circling True. Note it.", reveals="Reasons about a missed side.", tools=[G(8, 6)]),
     ],
-})
+}
+
+# Visual / concrete support card for every problem (27 Nov), in the order of the lists above.
+SP = lambda c, v, say, ideas, tools: dict(concrete=c, visual=v, say=say, ideas=ideas, tools=tools)
+PW = lambda parts, unit="cm": {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": list(parts), "unit": unit, "answer": sum(parts)}
+
+
+def SIDES(pts):
+    return [abs(pts[(i + 1) % len(pts)][0] - pts[i][0]) + abs(pts[(i + 1) % len(pts)][1] - pts[i][1]) for i in range(len(pts))]
+
+
+def PC(pts, unit="cm", grid=False, ideas="Cover each side with a sticky note after you add it.", say=None):
+    s = SIDES(pts)
+    n, tot = len(s), sum(s)
+    conc = (["Make the shape on a geoboard or grid paper.", "Lay a string around the edge.", f"Count the edge squares on each side: {', '.join(map(str, s))}."] if grid else
+            ["Make the shape with straws or strips cut to each length.", f"Count the straws: {n} sides.", f"Lay the straws end to end and measure: {tot} {unit}."])
+    vis = [f"Number the sides 1 to {n} around the shape.", f"Write each length: {' + '.join(map(str, s))}.", f"Add: {tot} {unit}."]
+    return SP(conc, vis, say or f"“The shape has {n} sides, so I add {n} lengths.”", ideas, [PW(s, unit), G(max(p[0] for p in pts) + 1, max(p[1] for p in pts) + 1)])
+
+
+_SUP = {
+    "prereq": [
+        SP(["Make the rectangle with 4 strips: 6, 3, 6, 3 cm.", "Lay them in a line: 18 cm."], ["Label all 4 sides.", "Add: 6 + 3 + 6 + 3 = 18."],
+           "“Opposite sides are equal. Go all the way around.”", "Walk around a rectangle on the floor.", [PW([6, 3, 6, 3]), G(6, 3)]),
+        SP(["Put a counter on each side of the shape.", "Count the counters: 6."], ["Number each side 1 to 6 as you go around."],
+           "“Each straight edge is one side.”", "Trace with a finger from one corner back to the start.", [G(6, 5)]),
+        SP(["Make 8, 3 and 5 with cubes.", "Put them together and count: 16."], ["Draw a number line.", "Jump + 8, + 3, + 5."],
+           "“Add one number at a time.”", "Make 10 first: 8 + 2, then 1 + 5.", [PW([8, 3, 5], "")]),
+    ],
+    "ido": [PC(L_A, grid=True), PC(L_B), PC(U_C, say="“8 sides, so 8 numbers in the sum.”")],
+    "wedo": [PC(S_D, grid=True), PC(L_E, "m"), PC(L_F, say="“6 sides, 6 numbers. Tiny added only 5.”"), PC(L_G)],
+    "youdo": [
+        PC(S_H, grid=True), PC(L_I),
+        SP(["Put a counter on each side of the T shape.", "Count the counters: 8."], ["Number the sides 1 to 8."], "“Count the short sides too.”",
+           "Trace with a finger from one corner back to the start.", [G(8, 6)]),
+        PC(L_J, "m"),
+        SP(["Test each corner with the corner of a card.", "All square corners and straight sides: rectilinear."], ["Draw a small square in each right angle.", "Cross out shapes with other angles."],
+           "“Rectilinear: straight sides and only right angles.”", "Find rectilinear shapes in the room: a door, a book.", [{"k": "shapes2d", "shapes": ["rectangle", "triangle", "hexagon"], "show": ["angles"]}]),
+        SP(["Cut 6 straws: 4, 2, 2, 3, 2 and 5 cm.", "Make the rug shape. Lay the straws end to end: 18."], ["Write the 6 numbers in a bar.", "Add: 18 m."],
+           "“6 sides, so 6 numbers.”", "Tick each number as you add it.", [PW([4, 2, 2, 3, 2, 5], "m")]),
+        PC(U_C, say="“The real perimeter is 24 cm. 24 − 21 = 3: Tiny missed a 3 cm side.”", ideas="Find the real perimeter first, then compare."),
+        SP(["Make A and B with straws.", "Lay each set end to end: 16 cm and 14 cm.", "The longer line is the greater perimeter."], ["Write each shape's sides.", "Add each: 16 and 14."],
+           "“Find both perimeters. Then compare.”", "Do one shape at a time; cover the other.", [PW([4, 2, 2, 2, 2, 4]), PW([5, 2, 5, 2])]),
+    ],
+    "exit": [
+        PC(L_X, ideas="Exit ticket: support only after the student tries alone."),
+        SP(["Put a counter on each side: 6.", "Tiny used 5: 1 is missing."], ["Number the sides 1 to 6."], "“The shape has 6 sides, so add all 6.”",
+           "Exit ticket: support only after the student tries alone.", [G(8, 6)]),
+    ],
+}
+for _sec, _ss in _SUP.items():
+    assert len(_ss) == len(_NOTES[_sec]), _sec
+    for _n, _s in zip(_NOTES[_sec], _ss):
+        _n["support"] = _s
+attach(L, _NOTES)
+
+# Warm-up teacher wording, tools and support for each of the 4 boxes (27 Nov).
+L["warm4_guides"] = [
+    gd(intro="In this box we multiply by 4.", steps=["Read 8 × 4.", "Double 8: 16.", "Double 16: 32."],
+       point="× 4 is double, then double again.", ell="Frame: “8 × 4 = ___.”", tier2="Give a multiplication chart, 4s column.",
+       watch="Writing 12 (8 + 4). Response: “8 groups of 4.”", tools=[{"k": "multchart", "col": 4, "hit": [8, 4]}, {"k": "array", "rows": 8, "cols": 4, "showTotal": True}],
+       support=SP(["Make 8 groups of 4 counters.", "Count in 4s: 4, 8 ... 32."], ["Draw 8 rows of 4 dots.", "Count in 4s."], "“8 × 4 is 8 groups of 4.”",
+                  "Use 8 × 2 = 16, then double.", [{"k": "equalgroups", "groups": 8, "each": 4}])),
+    gd(intro="In this box we find an area.", steps=["Count the squares in 1 row: 5.", "There are 2 rows.", "5 + 5 = 10 square cm."],
+       point="Area is the number of squares that cover the shape.", ell="Frame: “The area is ___ square cm.”", tier2="Put a counter on each square.",
+       watch="Writing 14 (the perimeter). Response: “Count the squares inside, not the edge.”", tools=[{"k": "array", "rows": 2, "cols": 5, "showTotal": True}, {"k": "grid", "cols": 5, "rows": 2}],
+       support=SP(["Cover the rectangle with 10 square tiles.", "Count the tiles: 10."], ["Dot each square as you count.", "Count in rows: 5, 10."],
+                  "“Area is the squares inside.”", "Count 1 row, then double.", [{"k": "array", "rows": 2, "cols": 5, "showTotal": True}])),
+    gd(intro="In this box we divide by 4.", steps=["Read 28 ÷ 4.", "Think: 4 × ? = 28.", "4 × 7 = 28: write 7."],
+       point="Division is the inverse of multiplication.", ell="Frame: “28 ÷ 4 = ___.”", tier2="Give a multiplication chart, 4s column.",
+       watch="Writing 24 or 32. Response: “How many 4s make 28?”", tools=[{"k": "multchart", "col": 4, "hit": [7, 4]}, {"k": "barmodel", "mode": "share", "total": 28, "groups": 4, "each": "?", "answer": 7}],
+       support=SP(["Take 28 counters.", "Share them into 4 groups.", "Count 1 group: 7."], ["Draw 4 circles.", "Share 28 dots, 1 at a time."],
+                  "“28 shared into 4 equal groups.”", "Count in 4s to 28 on fingers.", [{"k": "equalgroups", "groups": 4, "each": 7, "total": 28}])),
+    gd(intro="In this box we round to the nearest 100.", steps=["750 is between 700 and 800.", "750 is halfway.", "Halfway rounds up: 800."],
+       point="Halfway (50) rounds up.", ell="Frame: “750 rounds to ___.”", tier2="Give a number line from 700 to 800.",
+       watch="Writing 700. Response: “50 is halfway. Halfway rounds up.”", tools=[{"k": "numberline", "from": 700, "to": 800, "step": 10, "labels": "ends", "marks": [750]}],
+       support=SP(["Walk a floor number line from 700 to 800.", "Stand on 750: the middle.", "The rule: the middle goes up to 800."], ["Draw a line from 700 to 800.", "Mark 750 in the middle."],
+                  "“Halfway rounds up.”", "Round 75 to the nearest 10 first: 80.", [{"k": "numberline", "from": 700, "to": 800, "step": 10, "labels": "all", "marks": [750]}])),
+]
+for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g

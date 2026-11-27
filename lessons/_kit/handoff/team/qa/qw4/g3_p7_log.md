@@ -62,3 +62,21 @@
 - [support-card] warm4: added L["warm4_guides"] (share bar 63 ÷ 7, money QR 5 + QR 1 + 50 dh, clock 7:30 to 9:30, area tiles 3 by 8) and attached to the boxes
 - [tools-preload] existing tools already loaded each length -> no change
 - after: audit 0 missing, check_layout 0 FAIL (4 WARN), slashcheck 0
+
+## G3_Multiply_by_1_and_0
+- [practice-level] warm4 box 2 "4 × 12" (12s, beyond G3 fluency, and a second × box) -> "56 + 27" (83, add 2-digit numbers); guide Rotate and warm tier2 updated
+- [repeat] exit 1 "6 × 1, 6 × 0" repeated We Do 1 (6 × 1 = 6) -> "11 × 1, 11 × 0"; exit 2 "12 × 0 = 12" repeated You Do ★ "12 × ___ = 0" -> "15 × 0 = 15" (False); notes and guide exit lines updated
+- [layout-fill] I Do 1 / I Do 2 plates (4 in a row) and We Do 1 (6 in a row) printed tiny in half-width cells -> plates in 2 rows (2 by 2, 3 by 3); now readable
+- [tools-preload] 14 problems had no tools (check B, C; We Do 2 to 4; You Do 2 to 8; exits) -> equal groups / arrays / number lines with each problem's numbers ("?" for the missing factor and b)
+- [support-card] all 20 problems (check 3, I Do 3, We Do 4, You Do 8, exit 2): added support cards (paper plates and cubes, empty plates, match the factors)
+- [support-card] warm4: added L["warm4_guides"] (multchart 8 × 3, column 56 + 27, number line 503 − 128, number line 200 to 300) and attached to the boxes
+- after: audit 0 missing, check_layout 0 FAIL (7 WARN), slashcheck 0
+
+## G3_Patterns_on_the_multiplication_table
+- [teacher-notes] guide Warm-up line and warm tier2 named "coins in dirhams" / "dirham coins for box 3" but box 3 is a fraction (1 fourth shaded) -> "fractions (earlier)", "fraction strips for box 3"
+- [repeat] You Do ★ even/odd "3 × 5" repeated check C (3 × 5) -> "3 × 7" (odd)
+- [layout-fill] You Do ★★ 9 column: chart printed tiny under a 2-line frame (blanks too small to write in) -> frame shortened to "The ones go ___ by 1.", chart cell 64; We Do 3 (every 12) chart cell 58; both readable now (a wide-cell try made the charts smaller and failed check_layout, reverted)
+- [support-card] all 20 problems (check 3, I Do 3, We Do 4, You Do 8, exit 2): added support cards (cube towers, pairing counters for even/odd, double arrays), tools multchart column + number line / array with the problem's numbers
+- [support-card] warm4: added L["warm4_guides"] (equal groups 7 × 0 and 3 × 6, fraction bar 1 fourth, column 46 + 37) and attached to the boxes
+- [tools-preload] existing tools already loaded each problem -> no change
+- after: audit 0 missing, check_layout 0 FAIL (11 WARN), slashcheck 0
