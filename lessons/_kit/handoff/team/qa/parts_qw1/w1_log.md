@@ -81,3 +81,18 @@
 - [teacher-notes] You Do steps were one "1. ... 2. ..." string -> plain lists
 - [support] support cards on 17 problems + 4 warm4_guides; tools preloaded (part-whole with each whole and parts, ten frames, dot cards)
 - [practice-level] none needed (warm-ups within 10)
+
+## K_Recognise_a_quarter_of_a_quantity
+- [repeat] exit 1 (12 on 4 plates of 3) was the I Do 1 item; exit 2 (plates 3, 3, 2, 4) was the You Do 7 item -> exit 1 = 20 counters on 4 plates of 5; exit 2 = plates 2, 2, 3, 1 (No); notes, tools, Guide exit line updated
+- [repeat] You Do 2 (4 rings of 2 stars, Yes) was the We Do 1 item (4 rings of 2) -> 4 rings of 3 stars; note and tool updated
+- [omission] warm-up box 4 "Half of 6" is what today builds on (also Check B) -> "Count in 2s. 2, 4, 6, ___" (last month); Rotate line, warm_domains and warm tier2 updated
+- [teacher-notes] You Do steps started "1. ", "2. " inside the list (double numbers in the player) -> numbers removed
+- [support] support cards on 18 problems + 4 warm4_guides; tools preloaded (equal groups with each problem's numbers, bar models)
+- [practice-level] none needed
+
+## K_Recognise_numbers_as_words
+- [spelling-style] warm-up "last term" / "last month" in K W02 (shape, compare not taught yet in K) -> "earlier grade"; Rotate line updated
+- [other] tools: bare "cube" (ignores n) for "circle four cubes" / "count 8 cubes" -> picture counters of 7 and 8 cubes; exit 1 and exit 2 had no tools -> number cards, fingers 5
+- [repeat] exit 2 (word for 5: four / five / nine) is close to I Do 2 and We Do 4 (four or five) -> not fixed: Guide D exit item, look-alike words are the point
+- [support] support cards on 20 problems + 4 warm4_guides; tools preloaded
+- [practice-level] none needed
