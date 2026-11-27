@@ -10,7 +10,8 @@ from defs._yb40 import (N, attach, finish_warm, guide, gd, fr, frs, pick, TF, wq
 
 
 def P(groups, kind="sweet", s=34, per=None):
-    return nc(plates(groups, kind=kind, s=s, per=per or (5 if max(groups) >= 5 else 3)))
+    """plates of pictures; 4 sit as 2 and 2, 5 as 3 and 2 (QA qw1: a 5-wide row made the pictures tiny)."""
+    return nc(plates(groups, kind=kind, s=s, per=per or {1: 1, 2: 2, 3: 3, 4: 2}.get(max(groups), 3)))
 
 
 def handsx(n=2, s=0.7):
@@ -188,8 +189,115 @@ attach(L, {
     ],
     "exit": [
         N("In this problem we write the number sentence.", "3 groups of 2: 2 + 2 + 2 = 6.", ["Write 2 for each plate.", "Add."],
-          "Read the question aloud.", "Read aloud; no prompting.", "Writing 3 + 2 = 5. Note it.", reveals="Adds equal groups from a picture."),
+          "Read the question aloud.", "Read aloud; no prompting.", "Writing 3 + 2 = 5. Note it.", reveals="Adds equal groups from a picture.", tools=[EG(3, 2)]),
         N("In this problem we add 4 groups of 5.", "4 hands of 5: 20.", ["Count in 5s."],
-          "Read the question aloud.", "Read aloud.", "Writing 4 or 9. Note it.", reveals="Counts in the group size."),
+          "Read the question aloud.", "Read aloud.", "Writing 4 or 9. Note it.", reveals="Counts in the group size.", tools=[{"k": "fingers", "n": 10}, NL(20, 5)]),
     ],
 })
+
+# ---------- Visual / concrete support cards + warm-up wording and tools (QA qw1, 26 Nov additions) ----------
+def S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _support(L, cards):
+    for sec, lst in cards.items():
+        assert len(lst) == len(L[sec]), (sec, len(lst), len(L[sec]))
+        for p, c in zip(L[sec], lst):
+            kw = dict(getattr(p["guide"], "kw", {}) or {}); kw["support"] = c; p["guide"] = gd(**kw)
+
+
+def plates_card(g, e, item="counters", count="1s"):
+    """hands-on and picture way for g equal groups of e."""
+    return (["Put " + str(g) + " paper plates on the table.", f"Put {e} {item} on each plate.",
+             f"Touch each plate and count in {count}.", f"Say: “{g} groups of {e} is {g * e}.”"],
+            [f"Draw {g} circles.", f"Draw {e} dots in each circle.", f"Write {e} under each circle.", f"Add: {' + '.join([str(e)] * g)} = {g * e}."])
+
+
+c = {k: plates_card(*v) for k, v in {"i1": (3, 2, "sweets", "2s"), "i2": (4, 5, "apples", "5s"), "w3": (5, 2, "balls", "2s"),
+                                    "y1": (4, 2, "sweets", "2s"), "y2": (2, 5, "apples", "5s"), "y3": (3, 3, "sweets", "1s"),
+                                    "y5": (3, 5, "stars", "5s"), "e1": (3, 2, "sweets", "2s")}.items()}
+_support(L, {
+    "prereq": [
+        S(["Put 3, 3 and 2 counters on 3 plates.", "Count each plate.", "Move the plate that is different."],
+          ["Draw the 3 plates as circles.", "Write the number on each: 3, 3, 2.", "Circle the number that is not the same."],
+          "“Equal means the same. Is every plate the same?”", [EG(3, 3), {"k": "counters", "n": 8, "rows": 3}]),
+        S(["Make cube pairs: 1 pair, 2 pairs, 3 pairs.", "Count the cubes in 2s: 2, 4, 6.", "Add 1 more pair: 8."],
+          ["Draw 4 pairs of dots.", "Write 2, 4, 6, 8 under the pairs."], "“Each pair is 2. Count in 2s.”",
+          [HS(2), {"k": "numbertrack", "from": 0, "to": 10, "hide": [8]}]),
+        S(["Show 1 hand: 5.", "Add a hand each time: 10, 15.", "One more hand: 20."],
+          ["Draw 4 hands (or 4 groups of 5 dots).", "Write 5, 10, 15, 20 under them."], "“Each hand is 5. Count in 5s.”",
+          [{"k": "fingers", "n": 10}, HS(5)]),
+    ],
+    "ido": [
+        S(c["i1"][0], c["i1"][1], "“3 groups of 2. One 2 for each group. 2, 4, 6.”", [EG(3, 2), NL(10, 2)]),
+        S(c["i2"][0], c["i2"][1], "“4 groups of 5. One 5 for each group. 5, 10, 15, 20.”", [EG(4, 5, "apples"), NL(20, 5)],
+          ideas="Hold up one hand for each plate."),
+    ],
+    "wedo": [
+        S(["Make 3 towers of 10 cubes.", "Lay each tower next to a rod.", "Count the towers in 10s: 10, 20, 30."],
+          ["Draw 3 long rods.", "Write 10 on each rod.", "Write 10 + 10 + 10 = 30."], "“Each rod is 10. Count in 10s.”",
+          [{"k": "bundles", "tens": 3, "ones": 0}, NL(30, 10)]),
+        S(["Build A: 3 plates of 2.", "Build B: 2 plates of 3.", "Which has a 3 on each plate? B."],
+          ["Draw 2 circles with 3 dots each.", "Write 3 under each circle: 3 + 3.", "Find the picture that looks the same."],
+          "“3 + 3 means 2 groups. Each group has 3.”", [EG(2, 3), EG(3, 2)]),
+        S(c["w3"][0], c["w3"][1], "“5 groups of 2. 2, 4, 6, 8, 10.”", [EG(5, 2, "balls"), NL(10, 2)]),
+        S(["Put 2, 3, 2, 2 counters on 4 plates.", "Count each plate.", "One plate has 3: not equal.", "Count all: 9."],
+          ["Draw 4 circles with 2, 3, 2, 2 dots.", "Write the number under each.", "Is every number 2? No."],
+          "“Jack wrote 2 four times. Is every group 2?”", [{"k": "counters", "n": 9}, NL(10, 1)]),
+    ],
+    "youdo": [
+        S(c["y1"][0], c["y1"][1], "“4 groups of 2. 2, 4, 6, 8.”", [EG(4, 2), NL(10, 2)]),
+        S(c["y2"][0], c["y2"][1], "“2 groups of 5. 5, 10.”", [EG(2, 5, "apples"), {"k": "fingers", "n": 10}]),
+        S(c["y3"][0], c["y3"][1], "“Count the plates first: 3 groups. Then one plate: 3 in each.”", [EG(3, 3)]),
+        S(["Fill 4 ten frames with 10 counters.", "Point to each full frame: 10, 20, 30, 40."],
+          ["Draw 4 loops.", "Write 10 in each loop.", "Write 10, 20, 30, 40 under them."], "“Each loop is 10. Count in 10s.”",
+          [EG(4, 10, "balls"), {"k": "bundles", "tens": 4, "ones": 0}, HS(10)]),
+        S(c["y5"][0], c["y5"][1], "“One 5 for each plate: 5 + 5 + 5.”", [EG(3, 5, "stars"), NL(15, 5)]),
+        S(["Build A (2, 2, 2), B (3, 1, 2) and C (4, 4) with counters.", "Count each plate.", "Keep the sets where every plate is the same."],
+          ["Write the numbers under each picture: 2, 2, 2 / 3, 1, 2 / 4, 4.", "Circle the rows where all the numbers match."],
+          "“Equal groups: every group has the same number.”", [EG(3, 2), EG(2, 4)]),
+        S(["Make 2 towers of 10 cubes.", "Make 4 towers of 5 cubes.", "Stand them side by side: the same height, 20 each."],
+          ["Draw a number line 0 to 20.", "Jump 10, 10.", "Jump 5, 5, 5, 5.", "Both land on 20."], "“Different groups can make the same total.”",
+          [NL(20, 5), {"k": "bundles", "tens": 2, "ones": 0}]),
+        S(["Put 7 hands up in the class (or 7 cube towers of 5).", "Count in 5s, touching each: 5, 10 ... 35."],
+          ["Draw 7 circles.", "Write 5 in each.", "Count in 5s under them: 5, 10, 15, 20, 25, 30, 35."], "“7 groups of 5. Count the groups as you go.”",
+          [EG(7, 5), HS(5)]),
+    ],
+    "exit": [
+        S(c["e1"][0], c["e1"][1], "“One 2 for each plate.”", [EG(3, 2)]),
+        S(["2 students hold up both hands.", "Count each hand in 5s: 5, 10, 15, 20."],
+          ["Draw 4 hands as 4 groups of 5 dots.", "Write 5 under each and count in 5s."], "“4 hands. Each hand is 5.”",
+          [{"k": "fingers", "n": 10}, NL(20, 5)]),
+    ],
+})
+
+from lessons import _gd
+L["warm4_guides"] = [
+    _gd(intro="Count the dots.", steps=["Touch each dot once.", "Say one number for each dot.", "The last number is how many: 6."],
+        point="The last number we say tells how many.", ell="Frame: “There are 6 dots.”", tier2="Put a counter on each dot as you count.",
+        watch="Counting a dot twice. Response: “Touch each dot once.”", tools=[{"k": "dotcards", "n": 6, "layout": "dice"}],
+        support=S(["Put 6 counters in 2 rows of 3.", "Move each counter as you count it."], ["Cross out each dot as you count it."],
+                  "“Touch, then say the number.”", [{"k": "counters", "n": 6, "rows": 3}])),
+    _gd(intro="Find the square.", steps=["Look at each shape.", "Count the sides: 4 equal sides.", "Circle the square."],
+        point="A square has 4 straight sides, all the same length, and 4 corners.", ell="Frame: “This is a square. It has 4 sides.”",
+        tier2="Hold a real square block. Run a finger along each side.", watch="Circling the triangle. Response: “Count the sides.”",
+        tools=[{"k": "shapes2d", "shapes": ["circle", "square", "triangle"]}],
+        support=S(["Feel a square block, a circle and a triangle.", "Count the sides of each."], ["Trace each shape with a finger.", "Mark each side of the square: 1, 2, 3, 4."],
+                  "“A square has 4 sides the same.”", [{"k": "shapes2d", "shape": "square", "show": ["sides"]}])),
+    _gd(intro="Which is lighter: the cup or the book?", steps=["Look at the scale.", "The heavy side goes down.", "The light side goes up.", "Circle the cup."],
+        point="On a balance the lighter object goes up.", ell="Frame: “The cup is lighter.” Gesture: hands up and down.",
+        tier2="Hold a cup in one hand and a book in the other.", watch="Circling the side that is down. Response: “Down is heavy. Up is light.”",
+        tools=[{"k": "scale", "mode": "balance", "left": ["cup"], "right": ["teddy"]}],
+        support=S(["Hold a cup and a book, one in each hand.", "Which hand goes down? The book.", "The cup is lighter."],
+                  ["Point to the high pan.", "Draw an up arrow by the cup."], "“The lighter one goes up.”",
+                  [{"k": "scale", "mode": "balance", "left": ["cup"], "right": ["teddy"]}])),
+    _gd(intro="Add 7 and 2.", steps=["Start at 7.", "Count on 2: 8, 9.", "Write 9."],
+        point="Start at the bigger number and count on.", ell="Frame: “7 and 2 make 9.”", tier2="Show 7 fingers, then 2 more.",
+        watch="Counting from 1 again. Response: “Say 7. Then count on.”",
+        tools=[{"k": "numberline", "from": 0, "to": 10, "jumps": [[7, 8, "+1"], [8, 9, "+1"]]}],
+        support=S(["Put 7 counters on a ten frame.", "Add 2 more.", "Count: 9."], ["Draw a number track 0 to 10.", "Start at 7. Hop 2: 8, 9."],
+                  "“Start at 7. Count on 2.”", [{"k": "tenframe", "count": 9}, {"k": "numbertrack", "from": 0, "to": 10, "marker": 7}])),
+]
