@@ -147,25 +147,26 @@ L["learn_guide"] = gd(intro="In this part we learn 3 words: 1st, last, position.
 
 OB = lambda kind, n: {"k": "objects", "kind": kind, "n": n}
 NC = {"k": "numcards", "from": 1, "to": 6}
+LINE = lambda kind, *cols: {"k": "objects", "items": [{"kind": kind, "n": 1, "color": c} for c in cols]}
 attach(L, {
     "prereq": [
         N("In this problem we count cubes.", "We count each cube once.", ["Touch each cube.", "Count to 6.", "Write 6."],
           "Frame: “There are 6 cubes.”", "Touch and count real cubes.", "Writing 5. Response: “Touch each one.”",
-          stuck="Gate: if counting to 6 is not secure, count a line of 6 objects first.", tools=[OB("cube", 6)]),
+          stuck="Gate: if counting to 6 is not secure, count a line of 6 objects first.", tools=[LINE("cube", "red", "blue", "yellow", "green", "purple", "orange")]),
         N("In this problem we say the next number.", "After 5 comes 6.", ["Say 3, 4, 5.", "Say the next number.", "Write 6."],
-          "Choral count.", "Point along a number track.", "Writing 7. Response: “Say it again: 3, 4, 5 ...”", tools=[{"k": "numbertrack", "from": 1, "to": 6}]),
+          "Choral count.", "Point along a number track.", "Writing 7. Response: “Say it again: 3, 4, 5 ...”", tools=[{"k": "numbertrack", "from": 1, "to": 6, "hide": [6]}]),
         N("In this problem we find the front.", "The flag shows the front. The red car is at the front.", ["Find the flag.", "Look at the car next to it.", "Circle it."],
           "Gesture: point to the front of the class line.", "Line up 3 toy cars.", "Circling the green car. Response: “Where is the flag?”",
-          tools=[OB("car", 3)]),
+          tools=[LINE("car", "red", "blue", "green")]),
     ],
     "ido": [
         N("In this problem we find the 3rd cube.", "Count positions from the front: 1st, 2nd, 3rd. The 3rd cube is yellow. It is 1 cube.",
           ["Start at the flag.", "Point: 1st, 2nd, 3rd.", "Circle the yellow cube."], "Frame: “The yellow one is 3rd.”",
           "Touch real cubes in a line.", "Circling 3 cubes. Response: “3rd is one cube: the one in place 3.”",
-          say="“Which end do we start counting from?”", student="“The yellow one is 3rd.”", tools=[OB("cube", 5), NC]),
+          say="“Which end do we start counting from?”", student="“The yellow one is 3rd.”", tools=[LINE("cube", "red", "blue", "yellow", "green", "purple"), NC]),
         N("In this problem we find the last car.", "The last car is at the end, far from the flag.", ["Find the flag.", "Look at the other end.", "Circle that car."],
           "Frame: “The yellow car is last.”", "Line up toy cars.", "Circling the front car. Response: “Last is at the end.”",
-          tools=[OB("car", 4)]),
+          tools=[LINE("car", "red", "blue", "green", "yellow")]),
     ],
     "wedo": [
         N("In this problem we match words and numbers.", "1st is first. 2nd is second. 3rd is third.", ["Read 1st.", "Find first.", "Draw a line.", "Do 2nd and 3rd."],
@@ -173,14 +174,14 @@ attach(L, {
         N("In this problem we find the 4th shape.", "From the front: circle, square, triangle, star. The star is 4th.",
           ["Start at the flag.", "Point: 1st, 2nd, 3rd, 4th.", "Circle the star."], "Partner talk: “The star is 4th.”",
           "Touch each shape.", "Circling the heart (5th). Response: “Say each position as you touch.”",
-          tools=[{"k": "shapes2d", "shapes": ["circle", "square", "triangle"]}]),
+          tools=[{"k": "shapes2d", "shapes": ["circle", "square", "triangle"]}, {"k": "numcards", "from": 1, "to": 5}]),
         N("In this problem we color the 5th cube.", "Count from the front to 5th. Color only that cube.",
           ["Start at the flag.", "Point: 1st to 5th.", "Color the 5th."], "Frame: “I colored the 5th cube.”",
           "Touch each cube.", "Coloring 5 cubes. Response: “5th is one cube.”", tools=[OB("cube", 6)]),
         N("In this problem the line changes.", "The red cube goes. Now blue is 1st, so yellow is 2nd.",
           ["Cover the red cube.", "Count again: 1st blue, 2nd yellow.", "Circle 2nd."], "Frame: “The yellow cube is 2nd now.”",
           "Take a real cube away and recount.", "Circling 3rd. Response: “Count again from the front.”",
-          reveals="Positions change when the line changes. Skip if overloaded.", tools=[OB("cube", 4)]),
+          reveals="Positions change when the line changes. Skip if overloaded.", tools=[LINE("cube", "red", "blue", "yellow", "green")]),
     ],
     "youdo": [
         N("In this problem we find the 2nd apple.", "From the front: 1st, 2nd.", ["Start at the flag.", "Point: 1st, 2nd.", "Circle it."],
@@ -188,7 +189,7 @@ attach(L, {
           tell="“Start at the flag.”", tools=[OB("apple", 4)]),
         N("In this problem we find the last cube.", "The last cube is at the end, far from the flag.", ["Find the flag.", "Look at the other end.", "Circle the blue cube."],
           "Frame: “The blue cube is last.”", "Use real cubes.", "Circling the green cube. Response: “Last is at the end.”",
-          tell="“Last is at the end.”", tools=[OB("cube", 4)]),
+          tell="“Last is at the end.”", tools=[LINE("cube", "green", "red", "yellow", "blue")]),
         N("In this problem we say the star's position.", "From the front: circle 1st, star 2nd.", ["Start at the flag.", "Point: 1st, 2nd.", "Circle 2nd."],
           "Frame: “The star is 2nd.”", "Touch each shape.", "Circling 1st. Response: “Touch the circle first: 1st.”",
           tell="“Say a position for each shape.”", tools=[NC]),
@@ -201,7 +202,7 @@ attach(L, {
         N("In this problem the front is on the right.", "Start at the flag on the right: purple 1st, yellow 2nd, blue 3rd, green 4th.",
           ["Find the flag: right.", "Point from the right: 1st to 4th.", "Circle 4th."], "Frame: “The green cube is 4th.”",
           "Turn round so the flag is in front of you.", "Circling 2nd (counts from the left). Response: “Where is the flag?”",
-          tell="“Look for the flag first.”", tools=[OB("cube", 5)]),
+          tell="“Look for the flag first.”", tools=[LINE("cube", "purple", "yellow", "blue", "green", "red")]),
         N("In this problem we draw shapes in order.", "1st is next to the flag. Then 2nd, then 3rd.",
           ["Draw a circle in the 1st box.", "Draw a square in the 2nd box.", "Draw a triangle in the 3rd box."],
           "Frame: “The circle is 1st.”", "Use shape tiles first.", "Drawing them in the wrong boxes. Response: “Which box is 1st?”",
@@ -209,7 +210,7 @@ attach(L, {
         N("In this problem we explain why.", "3rd is a position: 1 cube, the one in place 3. 3 cubes is how many.",
           ["Point to the 3rd cube.", "It is 1 cube.", "Circle False."], "Frame: “False. 3rd is 1 cube.”",
           "Hold up 1 cube: “3rd.” Hold up 3 cubes: “3.”", "Circling True. Response: “Is that a position or how many?”",
-          tell="“Is it a position or how many?”", reveals="Position is not quantity. Skip if overloaded.", tools=[OB("cube", 4)]),
+          tell="“Is it a position or how many?”", reveals="Position is not quantity. Skip if overloaded.", tools=[LINE("cube", "red", "blue", "yellow", "green")]),
     ],
     "exit": [
         N("In this problem we find the 3rd one.", "From the front: bear, ball, apple. The apple is 3rd.", ["Start at the flag.", "Count to 3rd."],
@@ -218,3 +219,81 @@ attach(L, {
           "Read the question aloud.", "Read aloud.", "Coloring 5 stars. Note it.", reveals="Links 5th and last."),
     ],
 })
+
+# ---------- 26 Nov additions (QA qw1 w4): per-problem tools + Visual / concrete support card ----------
+from lessons import _gd
+
+
+def _pos(n, what, ans, tool, front="left"):
+    """Support: find the n-th thing from the front."""
+    ords = ["1st", "2nd", "3rd", "4th", "5th", "6th"][:n]
+    return dict(concrete=[f"Line up real {what} with a flag at the front ({front}).", "Touch each one from the flag and say: " + ", ".join(ords) + ".",
+                          f"Stop at {ords[-1]}: {ans}. It is 1 thing."],
+                visual=["Write 1st, 2nd, 3rd ... under the picture, starting at the flag.", f"Ring the one with {ords[-1]} under it."],
+                say=f"“We start at the front. {ords[-1]} is a place in the line: just 1 thing.”", tools=[tool, {"k": "numcards", "from": 1, "to": max(n, 3)}])
+
+
+_SUP = {
+    "prereq": [dict(concrete=["Line up 6 real cubes.", "Touch each one once and count: 6."], visual=["Put a dot on each cube as you count.", "Write 6."],
+                    say="“The last number tells how many: 6.”", tools=[LINE("cube", "red", "blue", "yellow", "green", "purple", "orange")]),
+               dict(concrete=["Put a counter on 5 on a number track.", "Move 1 step: 6."], visual=["Draw a track 3 to 6.", "Write 6 in the last box."],
+                    say="“3, 4, 5, 6. After 5 comes 6.”", tools=[{"k": "numbertrack", "from": 1, "to": 6, "marker": 5}]),
+               dict(concrete=["Line up 3 toy cars behind a flag.", "Touch the car next to the flag: the front."], visual=["Draw an arrow from the flag to the next car.", "That car is at the front: red."],
+                    say="“The front is next to the flag. The red car is at the front.”", tools=[LINE("car", "red", "blue", "green")])],
+    "ido": [_pos(3, "cubes", "the yellow cube", LINE("cube", "red", "blue", "yellow", "green", "purple")),
+            dict(concrete=["Line up 4 toy cars behind a flag.", "Walk a finger to the other end.", "The car at the end is last: yellow."],
+                 visual=["Draw an arrow from the flag along the line.", "Ring the car at the end of the arrow."], say="“Last is at the end, far from the flag. It is also the 4th.”",
+                 tools=[LINE("car", "red", "blue", "green", "yellow"), {"k": "numcards", "from": 1, "to": 4}])],
+    "wedo": [dict(concrete=["Line up 3 children. Give cards 1st, 2nd, 3rd.", "Give word cards first, second, third.", "Each child holds the matching pair."],
+                  visual=["Read each card aloud.", "Draw a line between the cards that sound the same."], say="“1st and first are the same place. 2nd is second. 3rd is third.”",
+                  tools=[{"k": "numcards", "from": 1, "to": 3}]),
+             _pos(4, "shape tiles", "the star", {"k": "shapes2d", "shapes": ["circle", "square", "triangle"]}),
+             _pos(5, "cubes", "1 cube to color", {"k": "objects", "kind": "cube", "n": 6}),
+             dict(concrete=["Line up red, blue, yellow, green cubes behind a flag.", "Take the red cube away.", "Count again from the flag: blue 1st, yellow 2nd."],
+                  visual=["Cross out the red cube.", "Write 1st, 2nd ... again from the flag."], say="“The line changed, so we count again. Yellow is 2nd now.”",
+                  tools=[LINE("cube", "red", "blue", "yellow", "green")])],
+    "youdo": [_pos(2, "apples", "the 2nd apple", {"k": "objects", "kind": "apple", "n": 4}),
+              dict(concrete=["Line up green, red, yellow, blue cubes behind a flag.", "Walk a finger to the other end: blue."], visual=["Draw an arrow along the line from the flag.", "Ring the cube at the end."],
+                   say="“Last is at the end: the blue cube.”", tools=[LINE("cube", "green", "red", "yellow", "blue")]),
+              _pos(2, "shape tiles", "the star", {"k": "shapes2d", "shapes": ["circle", "square"]}),
+              _pos(4, "cubes", "1 cube to color", {"k": "objects", "kind": "cube", "n": 6}),
+              _pos(5, "balls", "the 5th ball", {"k": "objects", "kind": "ball", "n": 6}),
+              _pos(4, "cubes", "the green cube", LINE("cube", "purple", "yellow", "blue", "green", "red"), front="right"),
+              dict(concrete=["Lay 3 boxes behind a flag.", "Put a circle tile in the 1st box, a square in the 2nd, a triangle in the 3rd."],
+                   visual=["Write 1st, 2nd, 3rd under the boxes.", "Draw each shape in its box."], say="“1st is next to the flag. Then 2nd, then 3rd.”",
+                   tools=[{"k": "shapes2d", "shapes": ["circle", "square", "triangle"]}]),
+              dict(concrete=["Line up 4 cubes. Point to the 3rd: 1 cube.", "Now hold up 3 cubes: that is how many.", "3rd and 3 are different."],
+                   visual=["Ring the 3rd cube: 1 ring, 1 cube.", "Ring 3 cubes: 1 ring, 3 cubes."], say="“3rd is a place: 1 cube. 3 is how many. Tiny is wrong.”",
+                   tools=[LINE("cube", "red", "blue", "yellow", "green")])],
+    "exit": [_pos(3, "toys", "the apple", {"k": "objects", "items": [{"kind": "teddy", "n": 1}, {"kind": "ball", "n": 1}, {"kind": "apple", "n": 1}, {"kind": "car", "n": 1}]}),
+             _pos(5, "stars", "the 5th star, the last one", {"k": "objects", "kind": "star", "n": 5})],
+}
+for _k, _lst in _SUP.items():
+    assert len(_lst) == len(L[_k]), (_k, len(_lst), len(L[_k]))
+    for _p, _s in zip(L[_k], _lst):
+        _g = _p["guide"]
+        if not _g.startswith('<div class="gtools"'): _g = _gd(tools=_s["tools"]) + _g
+        _p["guide"] = _g + _gd(support=_s)
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we add 3 and 3.", steps=["Show 3 fingers.", "Show 3 more.", "Count all: 6."],
+        point="3 and 3 make 6: we put both parts together.", ell="Frame: “3 and 3 make 6.”", tier2="Use 3 and 3 cubes.",
+        watch="Writing 33. Say: “Plus means put together. Count them all.”", tools=[{"k": "fingers", "n": 6}],
+        support=dict(concrete=["Build 2 towers of 3 cubes.", "Join them and count: 6."], visual=["Draw 3 dots and 3 dots.", "Count all: 6."],
+                     say="“3 and 3 more make 6.”", tools=[{"k": "partwhole", "whole": 6, "parts": [3, 3]}, {"k": "tenframe", "count": 6}])),
+    _gd(intro="In this box we find the circle.", steps=["Look at each shape.", "Find the round one.", "Circle it."],
+        point="A circle is round. It has no corners.", ell="Frame: “This is a circle.”", tier2="Trace real shapes.",
+        watch="Circling the square. Say: “Does it have corners?”", tools=[{"k": "shapes2d", "shapes": ["square", "circle", "triangle"]}],
+        support=dict(concrete=["Give a square, circle and triangle block.", "Run a finger around each edge."], visual=["Put a dot on each corner.", "0 dots: the circle."],
+                     say="“A circle is round. It has no corners.”", tools=[{"k": "shapes2d", "shapes": ["square", "circle", "triangle"], "show": ["vertices"]}])),
+    _gd(intro="In this box we find the lighter one.", steps=["Look at the scale.", "The side that goes up is lighter.", "Circle the apple."],
+        point="The heavier thing pulls its side down, so the side that is up is lighter.", ell="Frame: “The apple is lighter.”", tier2="Hold a book and an apple, one in each hand.",
+        watch="Circling the book (the low side). Say: “Lighter goes up.”", tools=[{"k": "scale", "mode": "balance", "left": ["cup"], "right": ["apple"]}],
+        support=dict(concrete=["Hold a book in one hand and an apple in the other.", "Which hand goes up? The apple: lighter."], visual=["Draw an arrow up on the high side.", "The high side is lighter."],
+                     say="“Lighter goes up. The apple is lighter than the book.”", tools=[{"k": "scale", "mode": "balance", "left": ["cup"], "right": ["apple"]}])),
+    _gd(intro="In this box we take 4 from 9.", steps=["Show 9 counters.", "Take away 4.", "Count what is left: 5."],
+        point="9 take away 4 leaves 5.", ell="Frame: “9 take away 4 is 5.”", tier2="Use 9 fingers and fold down 4.",
+        watch="Writing 13. Say: “Minus means take away. Fewer or more?”", tools=[{"k": "tenframe", "count": 9}],
+        support=dict(concrete=["Hold up 9 fingers.", "Fold down 4.", "Count the fingers up: 5."], visual=["Draw 9 dots in a ten frame.", "Cross out 4.", "Count the rest: 5."],
+                     say="“9 take away 4 is 5.”", tools=[{"k": "tenframe", "count": 9}, {"k": "fingers", "n": 5}])),
+]

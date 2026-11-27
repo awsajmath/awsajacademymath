@@ -103,10 +103,10 @@ for p, g in zip(L["prereq"], [
 ]): p["guide"] = g
 for p, g in zip(L["ido"], [
     _gd(point="Name a coin by the number on it.", say="“This is a 10 dirham coin. Its value is 10 dirhams.”", student="“This is a 10 dirham coin.”",
-        steps="1. Point to a coin. 2. Read the number. 3. Say the stem.", ell="Point and read each coin together.", tier2="Hold real or paper coins.",
+        steps=["Point to a coin.", "Read the number.", "Say the stem."], ell="Point and read each coin together.", tier2="Hold real or paper coins.",
         watch="Saying “10” only. Response: “10 dirhams. Say the whole name.”", tools=[M([1, 5, 10, 25, 50])]),
     _gd(point="Coins are round; notes are paper.", say="“Touch the coins. Touch the notes.”", student="“There are 3 coins and 2 notes.”",
-        steps="1. Touch each round coin: 3. 2. Touch each note: 2.", ell="Teach coin and note with real examples.", tier2="Sort paper money into 2 trays.",
+        steps=["Touch each round coin: 3.", "Touch each note: 2."], ell="Teach coin and note with real examples.", tier2="Sort paper money into 2 trays.",
         watch="Counting the notes as coins. Response: “Is it round? Coins are round.”", tools=[M([25, 10, 1], [1, 5])]),
 ]): p["guide"] = g
 for p, g in zip(L["wedo"], [
@@ -118,15 +118,15 @@ for p, g in zip(L["wedo"], [
         watch="Choosing by size. Response: “Read the number. Size does not tell value.”", tools=[M([10, 50, 5])]),
 ]): p["guide"] = g
 for p, g in zip(L["youdo"], [
-    _gd(point="★ Find the 1 dh coin.", steps="1. Read each coin. 2. Find the number 1. 3. Circle it.", tell="“Read the number on each coin.”",
+    _gd(point="★ Find the 1 dh coin.", steps=["Read each coin.", "Find the number 1.", "Circle it."], tell="“Read the number on each coin.”",
         ell="Frame: “This is a 1 dirham coin.”", tier2="Paper coins to match.", watch="Circling 10. Response: “10 has 2 digits. Find just 1.”", tools=[M([10, 25, 1, 5])]),
-    _gd(point="★ Count the 10 dh coins: 4.", steps="1. Read each coin. 2. Touch each 10 dh coin. 3. Count: 1, 2, 3, 4.", tell="“Count only the 10 dh coins.”",
+    _gd(point="★ Count the 10 dh coins: 4.", steps=["Read each coin.", "Touch each 10 dh coin.", "Count: 1, 2, 3, 4."], tell="“Count only the 10 dh coins.”",
         ell="Frame: “There are ___ 10 dirham coins.”", tier2="Put a counter on each 10 dh coin.", watch="Writing 6 (all coins). Response: “Read each one: is it 10?”", tools=[M([10, 1, 10, 50, 10, 10])]),
-    _gd(point="★★ Circle all: 3 coins of 50 dh.", steps="1. Read each coin. 2. Circle every 50 dh coin. 3. Check: 3 circles.", tell="“Circle all, not just one.”",
+    _gd(point="★★ Circle all: 3 coins of 50 dh.", steps=["Read each coin.", "Circle every 50 dh coin.", "Check: 3 circles."], tell="“Circle all, not just one.”",
         ell="Teach “all” = every one.", tier2="Touch each coin and say yes or no.", watch="Circling 1 coin only. Response: “Are there more 50 dh coins?”", tools=[M([50, 5, 50, 25, 1, 50])]),
-    _gd(point="★★ Smallest value: 1 dh.", steps="1. Read the numbers: 25, 5, 10, 1. 2. Find the smallest number. 3. Circle it.", tell="“Smallest value means the smallest number.”",
+    _gd(point="★★ Smallest value: 1 dh.", steps=["Read the numbers: 25, 5, 10, 1.", "Find the smallest number.", "Circle it."], tell="“Smallest value means the smallest number.”",
         ell="Teach smallest = worth the least.", tier2="Number cards in order.", watch="Circling 5 or 10. Response: “Which number is the smallest?”", tools=[M([25, 5, 10, 1])]),
-    _gd(point="★★★ QR 1 is a note, not a coin.", steps="1. Look: is it round or paper? 2. QR 1 is paper: a note. 3. Circle No.", tell="“Coins are round. Notes are paper.”",
+    _gd(point="★★★ QR 1 is a note, not a coin.", steps=["Look: is it round or paper?", "QR 1 is paper: a note.", "Circle No."], tell="“Coins are round. Notes are paper.”",
         ell="Frame: “Tiny is not right because ___.”", tier2="Hold a paper note and a coin.", watch="Saying yes because it says 1. Response: “Is it round?”",
         reveals="Tells coins and notes apart. Skip if overloaded.", tools=[M([1], [1])]),
 ]): p["guide"] = g
@@ -141,3 +141,79 @@ add_intros(L,
     youdo=["In this problem we find the 1 dh coin.", "In this problem we count the 10 dh coins.", "In this problem we circle all the 50 dh coins.",
            "In this problem we find the smallest value.", "In this problem we check Tiny's idea."],
     exit=["In this problem we find the 50 dh coin.", "In this problem we count the 25 dh coins."])
+
+# ---------- 26 Nov additions (QA qw1 w4): per-problem tools + Visual / concrete support card ----------
+
+
+def _find(coins, v, how="find"):
+    """Support: find (or count) the v dh coins in a row of coins."""
+    k = coins.count(v)
+    if how == "count":
+        con = [f"Lay out paper coins: {', '.join(str(c) for c in coins)} dh.", f"Read each coin. Move every {v} dh coin to a tray.", f"Count the tray: {k}."]
+        vis = [f"Read each coin aloud.", f"Put a tick on each {v} dh coin.", f"Count the ticks: {k}."]
+        say = f"“Read the number first. Only the {v} dh coins count. There are {k}.”"
+    else:
+        con = [f"Lay out paper coins: {', '.join(str(c) for c in coins)} dh.", "Touch each coin and read its number.", f"Pick up the coin that says {v}."]
+        vis = ["Point to each coin and read the number.", f"Ring the coin with {v} on it."]
+        say = f"“The number on the coin is its value. This is a {v} dirham coin.”"
+    return dict(concrete=con, visual=vis, say=say, tools=[M(coins)])
+
+
+def _cmpv(coins, most=True):
+    v = max(coins) if most else min(coins)
+    return dict(concrete=[f"Lay out paper coins: {', '.join(str(c) for c in coins)} dh.", "Put matching number cards under them in order.",
+                          f"The {'biggest' if most else 'smallest'} number is {v}: that coin."],
+                visual=["Write the number of each coin on a number line 0 to 50.", f"The one {'furthest along' if most else 'nearest 0'} is {v}."],
+                say=f"“Value is the number, not the size. {v} dh is worth the {'most' if most else 'least'}.”",
+                tools=[M(coins), {"k": "numcards", "from": min(coins), "to": max(coins)} if max(coins) - min(coins) <= 19 else {"k": "numberline", "from": 0, "to": 50, "step": 5, "marks": list(coins)}])
+
+
+_SUP = {
+    "prereq": [dict(concrete=["Build 25 with 2 rods and 5 cubes.", "Build 52 with 5 rods and 2 cubes.", "25 has 2 tens."], visual=["Write 25 and 52.", "Ring the one that starts with 2: 25."],
+                    say="“25 is 2 tens and 5 ones.”", tools=[{"k": "bundles", "tens": 2, "ones": 5}]),
+               dict(concrete=["Show 5 rods: 10, 20, 30, 40, 50.", "Show 5 cubes: 5."], visual=["Write 5 and 50.", "50 has 2 digits: 5 and 0."],
+                    say="“50 is 5 tens. 5 is just 5 ones.”", tools=[{"k": "bundles", "tens": 5, "ones": 0}]),
+               dict(concrete=["Build a tower of 10 cubes and a tower of 1.", "The 10 tower is taller: more."], visual=["Draw 10 dots and 1 dot.", "10 has more dots."],
+                    say="“10 is more than 1.”", tools=[{"k": "compare", "a": 10, "b": 1}])],
+    "ido": [_find([1, 5, 10, 25, 50], 10),
+            dict(concrete=["Mix paper coins (25, 10, 1 dh) and notes (QR 1, QR 5).", "Sort: round coins in one tray, paper notes in the other.", "Count each tray: 3 coins, 2 notes."],
+                 visual=["Ring the round ones: coins.", "Box the paper ones: notes.", "Count the rings and the boxes."], say="“Coins are round. Notes are paper. 3 coins and 2 notes.”",
+                 tools=[M([25, 10, 1], [1, 5])])],
+    "wedo": [_find([5, 25, 1, 50], 25), _find([5, 10, 5, 1, 5], 5, "count"), _cmpv([10, 50, 5])],
+    "youdo": [_find([10, 25, 1, 5], 1), _find([10, 1, 10, 50, 10, 10], 10, "count"),
+              dict(concrete=["Lay out paper coins: 50, 5, 50, 25, 1, 50 dh.", "Read each coin. Move every 50 dh coin to a tray.", "There are 3."],
+                   visual=["Read each coin aloud.", "Ring every coin that says 50: 3 rings."], say="“Circle all: every 50 dh coin, not just one.”", tools=[M([50, 5, 50, 25, 1, 50])]),
+              _cmpv([25, 5, 10, 1], most=False),
+              dict(concrete=["Hold a paper QR 1 note and a 1 dh coin.", "Feel them: the coin is round and hard, the note is paper."], visual=["Ring the round one: coin.", "Box the paper one: note."],
+                   say="“QR 1 is paper, so it is a note. Tiny is not right.”", tools=[M([1], [1])])],
+    "exit": [_find([5, 50, 10], 50), _find([25, 1, 25], 25, "count")],
+}
+for _k, _lst in _SUP.items():
+    assert len(_lst) == len(L[_k]), (_k, len(_lst), len(L[_k]))
+    for _p, _s in zip(L[_k], _lst):
+        _g = _p["guide"]
+        if not _g.startswith('<div class="gtools"'): _g = _gd(tools=_s["tools"]) + _g
+        _p["guide"] = _g + _gd(support=_s)
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we count 7 apples.", steps=["Touch each apple once.", "Count: 1 to 7.", "Write 7."],
+        point="The last number we say tells how many: 7.", ell="Frame: “There are 7 apples.”", tier2="Count 7 real objects.",
+        watch="Counting an apple twice. Say: “Touch each one once.”", tools=[{"k": "objects", "kind": "apple", "n": 7}],
+        support=dict(concrete=["Put 7 cubes in a line.", "Move each one as you count."], visual=["Cross out each apple as you count.", "Write 7."],
+                     say="“The last number tells how many: 7.”", tools=[{"k": "tenframe", "count": 7}])),
+    _gd(intro="In this box we find the square.", steps=["Look at each shape.", "Count the sides: 4, all the same.", "Circle the square."],
+        point="A square has 4 straight sides, all the same length.", ell="Frame: “This is a square. It has 4 sides.”", tier2="Trace a real square block.",
+        watch="Circling the triangle. Say: “Count the sides.”", tools=[{"k": "shapes2d", "shapes": ["circle", "square", "triangle"]}],
+        support=dict(concrete=["Give a circle, square and triangle block.", "Trace each side and count."], visual=["Put a dot on each side.", "4 dots: the square."],
+                     say="“A square has 4 sides.”", tools=[{"k": "shapes2d", "shapes": ["circle", "square", "triangle"], "show": ["sides"]}])),
+    _gd(intro="In this box we count in 10s.", steps=["Say 10, 20, 30.", "Say the next ten: 40.", "Circle 40."],
+        point="Counting in 10s, each number is 10 more.", ell="Frame: “After 30 comes 40.”", tier2="Count rods of 10.",
+        watch="Circling 31. Say: “10 more, not 1 more.”", tools=[{"k": "hundred", "multiples": 10, "window": [1, 40]}],
+        support=dict(concrete=["Give 4 rods of 10.", "Touch each rod: 10, 20, 30, 40."], visual=["Draw 4 sticks.", "Write 10, 20, 30, 40."],
+                     say="“Each rod is 10 more: 40.”", tools=[{"k": "bundles", "tens": 4, "ones": 0}])),
+    _gd(intro="In this box we compare 25 and 52.", steps=["Look at the tens: 2 and 5.", "5 tens is more.", "Circle 52."],
+        point="52 has 5 tens; 25 has 2 tens. More tens is greater.", ell="Frame: “52 is greater than 25.”", tier2="Build both with rods and cubes.",
+        watch="Circling 25 (same digits). Say: “Which has more tens?”", tools=[{"k": "compare", "a": 25, "b": 52}],
+        support=dict(concrete=["Build 25: 2 rods, 5 cubes.", "Build 52: 5 rods, 2 cubes.", "52 has more rods."], visual=["Draw 2 sticks and 5 dots. Draw 5 sticks and 2 dots.", "More sticks: 52."],
+                     say="“52 has 5 tens. 25 has 2 tens. 52 is greater.”", tools=[{"k": "compare", "a": 25, "b": 52}, {"k": "bundles", "tens": 5, "ones": 2}])),
+]

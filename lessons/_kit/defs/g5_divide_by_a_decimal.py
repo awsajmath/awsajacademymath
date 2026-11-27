@@ -276,8 +276,8 @@ L["guide"]["We Do"] = L["guide"]["We Do"].replace("<li><b>Quarters:</b> “4 qua
 up(L,
    warm4=[
        dict(q='<p class="big">9 × 8 =</p>', a="72", slide="9 × 8 = ___", strand="Multiply", when="fluency", calc=True),
-       dict(q=f'Find 3.45 × 100.<p class="frame">{BOX}</p>', a="345", slide="3.45 × 100 = ___", strand="Decimals", when="last week"),
-       dict(q='<p class="big">456 × 23 =</p>', a="10,488", slide="456 × 23 = ___", strand="Multiply", when="last month", calc=True),
+       dict(q=f'Circle the larger decimal.{mc(["0.38", "0.4"])}', a="b) 0.4", slide="Which is larger: 0.38 or 0.4?", strand="Decimals", when="last week"),
+       dict(q='<p class="big">46 × 23 =</p>', a="1,058", slide="46 × 23 = ___", strand="Multiply", when="last month", calc=True),
        dict(q=f'A cuboid is 4 cm long, 3 cm wide and 2 cm tall. Find the volume.<p class="frame">{BOX} cm³</p>', a="24 cm³",
             slide="A cuboid is 4 cm long, 3 cm wide and 2 cm tall. Find the volume.", strand="Measurement", when="last term"),
    ],
@@ -303,3 +303,90 @@ split_frames(L)
 L["prereq"][1].update(q=f'<p class="frame">0.6 × 10 = {BOX}</p>', calc=False)
 L["prereq"][1]["q"] = f'<p class="frame">0.6 × 10</p><p class="frame">= {BOX}</p>'
 L["youdo"][7]["work"] = FR(f'Money left: <span style="white-space:nowrap">QR {BOX}</span>') + FR(f"Stickers: {BOX}")
+
+
+# ---- 26 Nov additions: support card on every problem, warm-up guides, tools pre-loaded with each problem's numbers ----
+from lessons import _gd as _gdl
+
+
+def SC(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _support(L, cards, warm):
+    for sec, lst in cards.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, s in zip(L[sec], lst):
+            g = p.get("guide", "")
+            kw = getattr(g, "kw", None)
+            if kw is not None:
+                kw = dict(kw, support=s); kw.setdefault("tools", s["tools"])
+                g2 = type(g)(_gdl(**kw)); g2.kw = kw; p["guide"] = g2
+            else:
+                p["guide"] = ("" if "gtools" in g else _gdl(tools=s["tools"])) + g + _gdl(support=s)
+    assert len(warm) == 4
+    L["warm4_guides"] = [_gdl(**w) for w in warm]
+    for w, g in zip(L["warm4"], L["warm4_guides"]): w["guide"] = g
+
+def _grp(total, size, ans, den=10):
+    """how many groups of `size` (a decimal) in `total`: tenths (den 10) or hundredths (den 100)"""
+    nt, ns = round(total * den), round(size * den)
+    unit = "tenths" if den == 10 else "hundredths"
+    tools = ([{"k": "fractionbar", "den": 10, "shaded": nt, "bars": max(1, -(-nt // 10))}] if den == 10 else [{"k": "decimalgrid", "shaded": nt}]) + \
+            [{"k": "numberline", "from": 0, "to": max(1, -(-nt // den)), "step": 1 / den, "labels": "ends",
+              "jumps": [[round(i * size, 2), round((i + 1) * size, 2), ""] for i in range(ans)]}]
+    return SC([f"Show {total} as {nt} {unit} (tenths strips{' or a hundredths grid' if den == 100 else ''}).", f"Make groups of {ns} {unit} ({size}).", f"Count the groups: {ans}."],
+              [f"Number line 0 to {max(1, -(-nt // den))}: jump in {size}s from 0 to {total}.", f"Count the jumps: {ans}. So {total} ÷ {size} = {ans}."],
+              f"“{total} ÷ {size} asks: how many {size}s fit in {total}? {nt} {unit} ÷ {ns} {unit} is {nt} ÷ {ns}.”", tools)
+def _x10(a, b, ans, k=10):
+    A, B = round(a * k), round(b * k)
+    return SC([f"Put {a} on a place value chart with counters. Make every counter {k} times bigger: {A:,}.", f"Do the same to {b}: {B}.",
+               f"Share {A:,} into groups of {B}: {ans} groups."],
+              [f"Number line: {ans} jumps of {b} reach {a}.", f"Scaled up {k} times: {ans} jumps of {B} reach {A:,}. Same number of jumps."],
+              f"“× {k} both numbers: the jumps get bigger, but the number of jumps stays the same.”",
+              [{"k": "pvchart", "cols": ["T", "O", "t", "h"] if k == 10 else ["H", "T", "O", "t", "h"], "digits": a}, {"k": "column", "op": "÷", "a": A, "b": B}])
+_support(L, {
+    "prereq": [SC(["Take 10 counters.", "Make groups of 2: 5 groups."], ["Number line 0 to 10: jumps of 2.", "Count the jumps: 5."], "“How many 2s fit in 10?”",
+                  [{"k": "equalgroups", "groups": 5, "each": 2, "total": 10}]),
+               SC(["Put 6 tenth counters on a place value chart.", "Make each 10 times bigger: 10 tenths is 1 one, so 6 tenths become 6 ones."], ["Draw the chart; arrow from tenths to ones.", "0.6 × 10 = 6."],
+                  "“× 10: each digit is worth 10 times more.”", [{"k": "pvchart", "cols": ["T", "O", "t"], "digits": "0.6"}]),
+               SC(["Show 2.4 with 2 whole strips and 4 tenths.", "Cut each whole into 10 tenths: 20 + 4 = 24 tenths."], ["Draw 2 bars of 10 tenths and 4 more tenths.", "Count: 24."],
+                  "“1 whole is 10 tenths.”", [{"k": "fractionbar", "den": 10, "shaded": 24, "bars": 3}])],
+    "ido": [_grp(1, 0.2, 5), _grp(1.2, 0.3, 4), _x10(3.6, 0.4, 9)],
+    "wedo": [_grp(0.48, 0.12, 4, 100), _grp(2, 0.5, 4), _x10(4.8, 0.6, 8),
+             SC(["Take QR 3 in play money: 3 QR 1 notes.", "Swap each QR 1 for 4 coins of 25 dirhams (QR 0.25).", "Count the coins: 12."],
+                ["Bar of 3 wholes, each cut into 4 quarters.", "3 × 4 = 12 parts."], "“4 coins of QR 0.25 make QR 1, so QR 3 is 12 coins.”",
+                [{"k": "coins", "coins": [25] * 12, "price": "QR 3"}, {"k": "fractionbar", "den": 4, "shaded": 12, "bars": 3}])],
+    "youdo": [_grp(1, 0.5, 2), _grp(0.8, 0.2, 4), _grp(0.36, 0.12, 3, 100), _x10(2.7, 0.9, 3),
+              SC(["Check 1.5 ÷ 0.5 with strips: 1.5 is 15 tenths, groups of 5 tenths: 3 groups (not 0.3).", "Check 4 ÷ 0.2: 5 groups in each 1, so 20 in 4."],
+                 ["Number line 0 to 2: jumps of 0.5 to 1.5: 3 jumps.", "× 10 both: 56 ÷ 7 = 8, 15 ÷ 5 = 3, 40 ÷ 2 = 20."], "“Dividing by a number less than 1 gives an answer bigger than the number.”",
+                 [{"k": "numberline", "from": 0, "to": 2, "step": 0.1, "labels": "ends", "jumps": [[0, 0.5, ""], [0.5, 1, ""], [1, 1.5, ""]]}, {"k": "column", "op": "÷", "a": 56, "b": 7}]),
+              _x10(6, 0.2, 30), _grp(3, 0.5, 6),
+              SC(["Play money: QR 5. Take away QR 2.20 for the pen: QR 2.80 left.", "Make groups of QR 0.35 (35 dirhams) from QR 2.80: 8 groups."],
+                 ["Bar: QR 5 = QR 2.20 + ?. The ? is QR 2.80.", "Count on in 35s: 35, 70, 105, 140, 175, 210, 245, 280: 8."], "“First the money left, then how many QR 0.35 fit.”",
+                 [{"k": "barmodel", "mode": "partwhole", "whole": 5, "parts": [2.2, "?"], "unit": "QR"}, {"k": "column", "op": "÷", "a": 280, "b": 35}])],
+    "exit": [_x10(2.4, 0.3, 8), _grp(0.6, 0.2, 3)],
+}, [
+    dict(intro="In this box we multiply 9 by 8.", point="9 × 8 is 10 eights take away 1 eight: 80 − 8 = 72.", steps=["10 × 8 = 80.", "80 − 8 = 72."],
+         ell="Frame: “9 times 8 is ___.”", tier2="Multiplication chart: the 8 column.", watch="Saying 63 or 81. Response: “10 eights, then take one 8 away.”",
+         tools=[{"k": "array", "rows": 9, "cols": 8, "showTotal": True}],
+         support=SC(["Make 10 rows of 8 cubes. Take 1 row away.", "Count: 72."], ["Draw a 10 by 8 array. Cross out 1 row.", "80 − 8 = 72."], "“9 eights is 1 eight less than 10 eights.”",
+                    [{"k": "array", "rows": 9, "cols": 8, "showTotal": True}])),
+    dict(intro="In this box we compare 2 decimals.", point="0.4 is 4 tenths = 40 hundredths; 0.38 is 38 hundredths. 40 hundredths is more.",
+         steps=["Compare the tenths: 3 and 4.", "4 tenths is more: 0.4 is larger."], ell="Frame: “___ is larger than ___.”", tier2="Shade both on a hundred grid.",
+         watch="Choosing 0.38 because 38 > 4. Response: “Compare the tenths first.”", tools=[{"k": "decimalgrid", "shaded": 40}, {"k": "decimalgrid", "shaded": 38}],
+         support=SC(["Put 0.38 and 0.4 with counters on a place value chart.", "4 tenths beats 3 tenths."], ["Shade 38 and 40 squares on two hundred grids.", "40 is more."],
+                    "“Tenths are worth more than hundredths. Compare the tenths first.”", [{"k": "decimalgrid", "shaded": 40}, {"k": "decimalgrid", "shaded": 38}])),
+    dict(intro="In this box we multiply 46 by 23.", point="46 × 23 = 46 × 20 + 46 × 3 = 920 + 138 = 1,058.", steps=["46 × 3 = 138.", "46 × 20 = 920.", "920 + 138 = 1,058."],
+         ell="Frame: “46 times 23 is ___.”", tier2="Area model with 4 parts.", watch="Forgetting the 20 is 2 tens (writing 92). Response: “2 tens times 46 is 920.”",
+         tools=[{"k": "column", "op": "x", "a": 46, "b": 23}],
+         support=SC(["Build the area model with base-10 pieces: 40 + 6 by 20 + 3.", "Find each part: 800, 120, 120, 18."], ["Draw the area model.", "800 + 120 + 120 + 18 = 1,058."],
+                    "“We split both numbers into tens and ones and multiply every part.”", [{"k": "column", "op": "x", "a": 46, "b": 23}, {"k": "grid", "cols": 46, "rows": 23}])),
+    dict(intro="In this box we find the volume of a cuboid.", point="One layer is 4 × 3 = 12 cubes; 2 layers: 24 cm³.", steps=["4 × 3 = 12.", "12 × 2 = 24."],
+         ell="Frame: “The volume is ___ cm³.”", tier2="Build it with cubes.", watch="Adding 4 + 3 + 2 = 9. Response: “How many cubes in one layer?”",
+         tools=[{"k": "volume", "l": 4, "w": 3, "h": 2, "layers": True}],
+         support=SC(["Build one layer: 4 by 3 = 12 cubes.", "Stack a second layer: 24."], ["Draw the cuboid with layers.", "12 + 12 = 24."], "“Volume counts the cubes that fill it.”",
+                    [{"k": "volume", "l": 4, "w": 3, "h": 2, "layers": True}])),
+])

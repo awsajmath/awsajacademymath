@@ -18,7 +18,7 @@ WARM4 = [
     Wm(wq("Circle the triangle.", wshapes("circle", "square", "tri")), "the triangle (on the right)", "Circle the triangle.", "Shape", "last term"),
     Wm(wq("Count the counters.", nc(tfn(7, cell=52)), "{B}"), "7", "Count the counters.", "Counting", "fluency"),
     Wm(wq("What is 1 more than 6?", TRK([5, 6, None])), "7", "What is 1 more than 6?", "1 more", "last month"),
-    Wm(wq("Count the counters.", nc(frames([10, 4], cell=40)), "{B}"), "14", "Count the counters. 10 and 4 more.", "Count within 20", "last week"),
+    Wm(fr("5 + 3 = {B}"), "8", "5 + 3 = ___", "Addition", "last term"),
 ]
 
 L = dict(
@@ -30,7 +30,7 @@ L = dict(
     ccss="K.CC.A.3",
     wrm="WRM Year 1 · Spring Block 1 · Step 10",
     prereq=[
-        dict(q=wq("Write the missing number.", kline(0, 10, 1, label_list=[0, 6, 8, 10], boxes=(7,), w=420, fs=32)), a="7",
+        dict(q=wq("Write the missing number.", kline(0, 10, 1, label_list=[0, 5, 10], boxes=(7,), w=420, fs=32)), a="7",
              slide="0, 1, 2, 3, 4, 5, 6, ___, 8, 9, 10"),
         dict(q=wq("Write the number halfway.", kline(0, 10, 1, boxes=(5,), w=420, fs=32)), a="5", slide="What number is halfway between 0 and 10?"),
         dict(q=wq("Is 2 closer to 0 or to 10? Circle.", kline(0, 10, 1, label_list=[0, 2, 10], w=420, fs=32)) + fr(pick("0", "10")), a="0",
@@ -63,10 +63,11 @@ L = dict(
              work=fr("It could be {B}."), a="about 19 (accept 18 or 19)"),
     ],
     youdo=[
-        dict(stars=1, wide=True, prompt="Write the number halfway.", svg=kline(10, 20, 1, boxes=(H,)), a="15"),
+        dict(stars=1, wide=True, prompt="Is 19 closer to 10 or to 20? Circle.", svg=kline(10, 20, 1, label_list=[10, 19, 20], mid=H),
+             work=fr(pick("10", "20")), a="20"),
         dict(stars=1, wide=True, prompt="Write 2 numbers between 15 and 20.", svg=kline(10, 20, 1, label_list=[10, 15, 20]), work=fr("{B} and {B}"),
              a="any 2 of 16, 17, 18, 19"),
-        dict(stars=1, wide=True, prompt="Is 12 closer to 10 or to 20? Circle.", svg=kline(10, 20, 10, label_list=[10, 12, 20], mid=H),
+        dict(stars=1, wide=True, prompt="Is 12 closer to 10 or to 20? Circle.", svg=kline(10, 20, 1, label_list=[10, 12, 20], mid=H),
              work=fr(pick("10", "20")), a="10"),
         dict(stars=2, wide=True, prompt="Draw an arrow to estimate 16.", svg=kdraw(10, 20, 10, label_list=[10, 15, 20], mid=H),
              a="just after 15 (between 15 and 20, near 15)"),
@@ -80,9 +81,10 @@ L = dict(
              a="10 (the ends are 0 and 20, so halfway is 10, not 15)"),
     ],
     exit=[
-        dict(wide=True, prompt="Write the number halfway.", svg=kline(10, 20, 1, boxes=(H,)), a="15"),
-        dict(wide=True, prompt="Draw an arrow to estimate 17.", svg=kdraw(10, 20, 10, label_list=[10, 15, 20], mid=H),
-             a="just after 15, closer to 15 than to 20"),
+        dict(wide=True, prompt="Which arrow shows 14? Circle.", svg=kline(10, 20, 10, label_list=[10, 15, 20], mid=H, arrows=[(14, "A"), (17.5, "B")]),
+             work=choices(["A", "B"]), a="A"),
+        dict(wide=True, prompt="Draw an arrow to estimate 18.", svg=kdraw(10, 20, 10, label_list=[10, 15, 20], mid=H),
+             a="after 15, close to 20"),
     ],
 )
 L["student_intro"] = "In this lesson we will estimate where a number goes on a number line. We find halfway first."
@@ -94,7 +96,7 @@ L["guide"] = guide(
     dnm="Find halfway first (10 to 20: 15), then decide which end is closer. An estimate is a good guess: close answers are all right.",
     model="A 10 to 20 line under a matching 0 to 10 line: 13 sits under 3, 19 sits under 9. Halfway marked with a blue dashed line.",
     avoid="Counting every mark (estimate instead). Asking for one exact answer. Saying halfway of 10 to 20 is 5.",
-    strands=["shape (last term)", "counting (fluency)", "1 more (last month)", "count within 20 (last week)"],
+    strands=["shape (last term)", "counting (fluency)", "1 more (last month)", "addition within 10 (last term)"],
     checks=["7 on a 0 to 10 line.", "Halfway on 0 to 10 is 5.", "2 is closer to 0."],
     gate="if children cannot find halfway or say “closer to” on a 0 to 10 line, run the TA pre-teach first: children in a line, “Who is closer to the door?”",
     vocab=[("estimate", "a good guess"), ("halfway", "the middle of the line"), ("closer to", "nearer to")],
@@ -109,12 +111,12 @@ L["guide"] = guide(
     stuck="Mark only 10, 15 and 20. Ask: “Is it more or less than 15?” Then: “Closer to 10 or 20?”",
     indep="Check every child's first ★ problem within 2 minutes. Read each problem aloud. A 0 to 20 number line on every table.",
     skip="Protect: find halfway, say before or after, draw the arrow. Leave the paint spill and the 0 to 20 line (★★★) until 10 to 20 is secure.",
-    exits=["15 is halfway on 10 to 20.", "17: an arrow just after 15."],
+    exits=["14: picks the arrow just before halfway.", "18: an arrow after 15, close to 20."],
     show="Show an arrow at about 13. “Tiny says the arrow shows 15. True or false? How do you know?” False: 15 is halfway and the arrow is before it.",
     stems="“___ is halfway.” “___ is closer to ___ than ___.” “My estimate is about ___.”",
     support="A 0 to 10 line strip, a 0 to 20 number line, number cards, ten frames.",
 )
-finish_warm(L, WARM4, "Trace each shape with a finger; touch each counter once; say 6, then 1 more on the track; count 10, then 11, 12, 13, 14.")
+finish_warm(L, WARM4, "Trace each shape with a finger; touch each counter once; say 6, then 1 more on the track; show 5 fingers and 3 more.")
 L["learn_guide"] = gd(intro="In this part we learn 3 words: estimate, halfway and closer to.",
                       point="We do not count every mark. We find halfway, then see which end the number is closer to. 13 is less than 15, so it is before halfway, closer to 10.",
                       ell="Halfway: 2 hands meet in the middle. Closer to: 1 hand near the other. Echo: “13 is closer to 10.”",
@@ -158,9 +160,9 @@ attach(L, {
           "Count back from 20: 19, 18.", "Writing 20. Response: “Is the arrow on 20? A little less.”", tools=[NL(10, 20)]),
     ],
     "youdo": [
-        N("In this problem we find halfway.", "Ends 10 and 20, so halfway is 15.", ["Read the ends.", "Find the middle.", "Write 15."],
-          "Frame: “15 is halfway.”", "Count 5 marks from each end.", "Writing 5. Response: “Read the ends first.”", tell="“Read both ends first.”",
-          tools=[NL(10, 20, labels="all")]),
+        N("In this problem we say which end is closer.", "19 is after halfway (15) and 1 step from 20, so it is closer to 20.", ["Find 19.", "Is it after 15?", "Circle 20."],
+          "Frame: “19 is closer to 20.”", "Hop from 19 to each end and count the hops.", "Circling 10. Response: “Which end do you reach first?”",
+          tell="“Look at halfway first.”", tools=[NL(10, 20, marks=[15, 19])]),
         N("In this problem we write numbers between 15 and 20.", "Between 15 and 20: 16, 17, 18 or 19.", ["Find 15 and 20.", "Look at the gap.", "Write 2 numbers."],
           "Frame: “16 is between 15 and 20.”", "Number track from 15 to 20.", "Writing 15 or 20. Response: “Not the ends: in between.”",
           tell="“Between means in the gap.”", tools=[{"k": "numbertrack", "from": 15, "to": 20}]),
@@ -185,9 +187,83 @@ attach(L, {
           tell="“Read the ends first.”", reveals="Halfway depends on the ends.", tools=[NL(0, 20)]),
     ],
     "exit": [
-        N("In this problem we find halfway.", "Halfway on 10 to 20 is 15.", ["Read the ends.", "Write 15."], "Read the question aloud.", "Read aloud; no prompting.",
-          "Writing 5. Note it.", reveals="Halfway on 10 to 20."),
-        N("In this problem we estimate 17.", "17 is just after halfway.", ["Find 15.", "Draw just after it."], "Read the question aloud.", "Read aloud.",
-          "Arrow before 15 or at 20. Note it.", reveals="Uses halfway to estimate."),
+        N("In this problem we choose the arrow for 14.", "14 is less than 15, so it is just before halfway: A.", ["Find halfway: 15.", "14 is 1 less: just before it.", "Circle A."],
+          "Read the question aloud.", "Read aloud; no prompting.", "Circling B. Note it.", reveals="Uses halfway to place a number.", tools=[NL(10, 20, marks=[15])]),
+        N("In this problem we estimate 18.", "18 is after halfway and close to 20.", ["Find 15.", "18 is more: go right.", "Draw the arrow near 20."], "Read the question aloud.", "Read aloud.",
+          "Arrow before 15. Note it.", reveals="Uses halfway to estimate.", tools=[NL(10, 20, marks=[15])]),
     ],
 })
+
+# ---- 26 Nov: Visual / concrete support card on every problem, warm-up teacher wording and tools (QA qw1)
+from lessons import _gd
+
+
+def S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def add_support(L, cards):
+    for sec, lst in cards.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, s in zip(L[sec], lst):
+            p["guide"] = str(p["guide"]) + _gd(support=s)
+
+
+def WG(intro, steps, point, ell, tier2, watch, tools, support):
+    return _gd(intro=intro, steps=steps, point=point, ell=ell, tier2=tier2, watch=watch, tools=tools, support=support)
+
+RK = lambda n: {"k": "rekenrek", "beads": 20, "show": n}
+NTR = lambda a, b, **k: dict({"k": "numbertrack", "from": a, "to": b}, **k)
+FOLD = "Fold a 10 to 20 paper strip in half. The fold is 15."
+add_support(L, {
+    "prereq": [
+        S(["Lay number cards 0 to 10 in a line; turn 7 face down.", "Count along the cards: 6, then 7."], ["Draw the line 0 to 10.", "Touch each mark from 0. Write 7."], "“Each mark is 1 more.”", [NTR(0, 10, hide=[7])]),
+        S(["Fold a 0 to 10 paper strip in half.", "Open it. The fold is on 5."], ["Draw the line 0 to 10.", "Count 5 marks from each end. They meet at 5."], "“Halfway is the middle: 5 steps from each end.”", [NL(0, 10, labels="all"), RK(5)]),
+        S(["Put a counter on 2 on a 0 to 10 track.", "Hop to 0: 2 hops. Hop to 10: 8 hops."], ["Draw the line.", "Draw the hops to each end. Count them."], "“Fewer hops means closer: 2 is closer to 0.”", [NTR(0, 10, marker=2)]),
+    ],
+    "ido": [
+        S([FOLD, "Lay number cards 10 to 20 under it."], ["Draw the line 10 to 20.", "Count 5 marks from each end. They meet at 15."], "“The ends are 10 and 20. The middle is 15.”", [NL(10, 20, labels="all"), RK(15)]),
+        S(["Lay a 0 to 10 strip on top of a 10 to 20 strip, same length.", "Put a finger on 3, slide down: 13. Do it for 9: 19."], ["Draw both lines, one under the other.", "Draw a straight line down from 3 and from 9."],
+          "“13 sits like 3. 19 sits like 9, next to the end.”", [NL(0, 10, marks=[3, 9]), NL(10, 20, marks=[13, 19])]),
+        S([FOLD, "Put a counter just right of the fold for 17."], ["Draw the line with 15 in the middle.", "17 is more: draw the arrow just after 15."], "“17 is more than 15, so it goes after halfway.”", [NL(10, 20, marks=[15, 17]), RK(17)]),
+    ],
+    "wedo": [
+        S(["Slide 12 beads on a 20-bead rekenrek.", "See: 10 and 2, near the 10 end."], ["Draw the line with 15 in the middle.", "12 is less: look before 15."], "“12 is before halfway, close to 10: B.”", [RK(12), NL(10, 20, marks=[15])]),
+        S(["Lay cards 10 and 15 with a gap.", "Fill the gap with cards 11, 12, 13, 14."], ["Draw the line 10 to 15.", "Write a number on 2 marks in the gap."], "“Between means in the gap, not the ends.”", [NTR(10, 15, hide=[11, 12, 13, 14])]),
+        S([FOLD, "Put a counter where the arrow is: before the fold."], ["Draw the line. Mark 15 in the middle.", "Is the arrow on 15? No: before it."], "“The arrow is before 15, so it is less: about 13.”", [NL(10, 20, marks=[15, 13])]),
+        S(["Slide 19 beads on a rekenrek.", "See: 1 short of 20."], ["Draw the line.", "Count back 1 mark from 20: 19."], "“Close to 20, a little less: about 19.”", [RK(19), NL(10, 20, marks=[19])]),
+    ],
+    "youdo": [
+        S(["Put a counter on 19 on a 10 to 20 track.", "Hop to 20: 1 hop. Hop to 10: 9 hops."], ["Draw the line with 15 in the middle.", "19 is after 15, next to 20."], "“1 hop to 20, so 19 is closer to 20.”", [NTR(10, 20, marker=19)]),
+        S(["Lay cards 15 and 20 with a gap.", "Fill the gap: 16, 17, 18, 19."], ["Draw the line 15 to 20.", "Write a number on 2 marks in the gap."], "“Between 15 and 20 means 16, 17, 18 or 19.”", [NTR(15, 20, hide=[16, 17, 18, 19])]),
+        S(["Put a counter on 12 on a 10 to 20 track.", "Hop to 10: 2 hops. Hop to 20: 8 hops."], ["Draw the line with 15 in the middle.", "12 is before 15."], "“12 is before halfway, so it is closer to 10.”", [NTR(10, 20, marker=12)]),
+        S([FOLD, "Put a counter just right of the fold: 16."], ["Mark 15 in the middle.", "16 is 1 more: draw the arrow just after 15."], "“16 is just 1 more than halfway.”", [NL(10, 20, marks=[15, 16])]),
+        S(["Slide 18 beads on a rekenrek: 10 and 8.", "8 of the second 10: near the end."], ["Draw the line. Mark 15.", "Look after 15 near 20: C."], "“18 is after 15, close to 20.”", [RK(18), NL(10, 20, marks=[15])]),
+        S(["Slide 11 beads on a rekenrek: 10 and 1.", "Just 1 past 10."], ["Draw the line.", "Count on 1 mark from 10: 11."], "“The arrow is near 10, a little more: about 11.”", [RK(11), NL(10, 20, marks=[11])]),
+        S([FOLD, "Cover 16 to 19 with paper: the paint."], ["Draw the line. Mark 15.", "The paint is after 15: write a number from 16 to 19."], "“Many answers are right: 16, 17, 18 or 19.”", [NL(10, 20, marks=[15])]),
+        S(["Fold a 0 to 20 strip in half.", "The fold is 10, not 15."], ["Draw the line 0 to 20.", "Count 10 marks from each end. They meet at 10."], "“Halfway depends on the ends: 0 and 20 meet at 10.”", [NL(0, 20, labels="all"), RK(10)]),
+    ],
+    "exit": [
+        S([FOLD, "Put a counter just before the fold: 14."], ["Draw the line. Mark 15.", "14 is 1 less: just before 15."], "“14 is just before halfway.”", [NL(10, 20, marks=[15, 14])]),
+        S(["Slide 18 beads on a rekenrek.", FOLD], ["Mark 15.", "Draw the arrow after 15, near 20."], "“18 is more than 15 and close to 20.”", [RK(18), NL(10, 20, marks=[15])]),
+    ],
+})
+
+L["warm4_guides"] = [
+    WG("In this box we find the triangle.", ["Look at the 3 shapes.", "Count the sides.", "Circle the shape with 3 sides."], "A triangle has 3 straight sides and 3 corners.",
+       "Frame: “This is a triangle.”", "Trace each shape with a finger.", "Circling the square. Response: “Count the sides: 3 or 4?”",
+       [{"k": "shapes2d", "shapes": ["circle", "square", "triangle"], "hideNames": True}],
+       S(["Hold a circle, square and triangle block.", "Count the sides of each."], ["Draw a triangle.", "Number its 3 sides."], "“3 sides, 3 corners: a triangle.”", [{"k": "shapes2d", "shape": "triangle", "show": ["sides"]}])),
+    WG("In this box we count counters.", ["Touch each counter.", "Say one number for each.", "Write 7."], "The last number we say is how many: 7. A full row is 5, and 2 more.",
+       "Frame: “There are 7 counters.”", "Put real counters on a ten frame.", "Counting the empty boxes. Response: “Count only the counters.”", [{"k": "tenframe", "count": 7}],
+       S(["Put 7 counters on a ten frame.", "Say 5 for the full row, then 6, 7."], ["Draw 7 dots on a ten frame.", "Tick each one."], "“5 and 2 more is 7.”", [{"k": "tenframe", "count": 7}])),
+    WG("In this box we find 1 more than 6.", ["Find 6 on the track.", "Step on 1 box.", "Write 7."], "1 more is the next number: 7.",
+       "Frame: “1 more than 6 is 7.”", "Add 1 cube to a tower of 6.", "Writing 5. Response: “More is bigger. Step on.”", [NTR(4, 8, marker=6, hide=[7])],
+       S(["Build a tower of 6 cubes.", "Add 1. Count: 7."], ["Draw 6 dots and 1 more.", "Count all: 7."], "“1 more makes 1 bigger.”", [{"k": "objects", "kind": "cube", "n": 6}])),
+    WG("In this box we add 5 and 3.", ["Show 5 fingers.", "Show 3 more.", "Count on from 5: 6, 7, 8."], "Add means put together: 5 and 3 make 8.",
+       "Frame: “5 and 3 make 8.”", "Use 5 red and 3 yellow counters on a ten frame.", "Writing 53. Response: “Put them together and count.”",
+       [{"k": "tenframe", "count": 8}, {"k": "fingers", "n": 8}],
+       S(["Put 5 red and 3 yellow counters on a ten frame.", "Count all: 8."], ["Draw 5 dots and 3 dots.", "Count all: 8."], "“5 and 3 make 8 altogether.”", [{"k": "partwhole", "whole": "?", "parts": [5, 3], "answer": 8}])),
+]

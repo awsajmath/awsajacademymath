@@ -113,7 +113,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> an estimate is a careful guess. Two arrows that are both close can both be correct.</div>
 <h4>Key model</h4><p>A 0 to 100 line marked in 10s. Mark halfway, then ask “before or past halfway?”</p>
 <h4>Avoid</h4><p>Demanding one exact point. Marking a close arrow wrong.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: subtract, shape, 10s and 1s, money.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: subtract (fluency), shape (last term), time (last week), money (last month).</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>9 is closer to 10 than to 0.</li><li>Halfway between 0 and 10 is 5.</li><li>Read a 0 to 100 line in 10s: 30.</li></ul>
 <div class="dnm"><b>Gate:</b> if students cannot say what each interval is worth, they cannot estimate. Label a 0 to 100 line in 10s together first.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>estimate</b> = a careful guess</li><li><b>halfway</b> = the middle</li><li><b>closer to</b> = nearer to</li></ul>
@@ -210,8 +210,8 @@ L["warm4"] = [
     dict(q='<p class="big">10 − 6 =</p>', a="4", slide="10 − 6 = ___", strand="Subtract", when="fluency", calc=True),
     dict(q=f'Count the corners.<div class="vis">{shape_row(["square"], s=90)}</div><p class="frame">{BOX} corners</p>', a="4",
          slide="How many corners does a square have?", strand="Shape", when="last term", calc=False),
-    dict(q=f'What number is the arrow pointing to?<div class="vis">{nl(60, 70, 10, arrows=[(64, "")], W=440, fs=20)}</div><p class="frame">It is {BOX}</p>', a="64",
-         slide="60 to 70 in 1s. What number is the arrow pointing to?", strand="Number line", when="last week", calc=False),
+    dict(q=f'What time is it? <div class="vis">{clock(7, 30, r=50)}</div>{choices(["half past 7", "half past 6"])}', a="half past 7",
+         slide="What time is it? Half past 7 or half past 6?", strand="Time", when="last week", calc=False),
     dict(q=f'How much money?{coins_svg([10, 10, 5, 1], grade="Grade 1")}<p class="frame">{BOX} dh</p>', a="26 dh", slide="How much money? 10 dh, 10 dh, 5 dh, 1 dh.",
          strand="Money", when="last month", calc=False),
 ]
@@ -220,3 +220,97 @@ for k in ("ido", "wedo", "youdo"):        # 0 to 100 lines need the whole width 
         if ">100<" in p.get("svg", ""):
             p["wide"] = True
 L["student_intro"] = "In this lesson we will estimate where numbers go on a number line."
+
+# 26 Nov (Tim): tools pre-loaded with each problem's line and numbers, a visual / concrete support card on every problem,
+# and teacher wording + tools for each warm-up box.
+def NLT(a=0, b=100, step=10, marks=(), q=None, labels="all"):
+    """number line tool: the problem's line; marks shown, q = a value hidden as a "?" box."""
+    m = list(marks) + ([{"at": q, "show": "?"}] if q is not None else [])
+    return {"k": "numberline", "from": a, "to": b, "step": step, "labels": labels, "marks": m}
+
+
+def S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return _gd(support=d)
+
+
+def EST(n, lo, hi, place=True):
+    """support card: place or read n between the 10s lo and hi."""
+    mid = (lo + hi) // 2
+    side = "halfway" if n == mid else ("past halfway, closer to " + str(hi)) if n > mid else ("before halfway, closer to " + str(lo))
+    return S([f"Lay a 1 m paper strip as a 0 to 100 line. Put ten rods along it: 10, 20, 30 ...",
+              f"Put one finger on {lo} and one on {hi}.", f"Fold that part in half: the fold is {mid}.",
+              f"{n} is {side}. " + ("Put a peg there." if place else "Check where the arrow is.")],
+             [f"Draw the jump from {lo} to {hi}.", f"Mark {mid} in red in the middle.", f"Draw the arrow {side}."],
+             f"“{n} is between {lo} and {hi}. It is {side}.”", [NLT(lo, hi, 1, [mid], q=n), {"k": "hundred", "shade": [lo, n, hi]}])
+
+
+TOOLS = {
+    "prereq": [[NLT(0, 10, 1, [9])], [NLT(0, 10, 1, q=5, labels="ends")], [NLT(0, 100, 10, q=30, labels=[0, 50, 100])]],
+    "ido": [[NLT(0, 100, 10, [45]), NLT(40, 50, 1, [45])], [NLT(0, 100, 10, q=58), NLT(50, 60, 1, [55], q=58)]],
+    "wedo": [[NLT(0, 100, 10, [22, 28]), NLT(20, 30, 1, [25])], [NLT(0, 100, 10, [43, 61, 97])], [NLT(30, 40, 1, q=35)], [NLT(0, 100, 10, [35], q=25)]],
+    "youdo": [[NLT(0, 10, 1, [5], q=8)], [NLT(0, 100, 10, [15, 55, 95])], [NLT(30, 40, 1, [35, 38]), NLT(60, 70, 1, [62, 65])], [NLT(0, 100, 10, q=33, labels=[0, 50, 100])],
+              [NLT(0, 100, 10, [36, 63, 84], labels=[0, 50, 100])], [NLT(0, 100, 10, [23, 31, 98], labels=[0, 50, 100])], [NLT(0, 100, 10, [40, 60])], [NLT(50, 60, 1, [55, 56, 57, 58])]],
+    "exit": [[NLT(0, 100, 10, [65])], [NLT(0, 100, 10, q=42)]],
+}
+SUP = {
+    "prereq": [
+        S(["Make a 0 to 10 line with 10 cubes in a row.", "Put a finger on 9.", "Count the cubes to 10: 1. Count back to 0: 9."], ["Draw the jumps from 9 to 10 and from 9 to 0.", "The shorter jump is closer."],
+          "“1 jump to 10, 9 jumps to 0. 9 is closer to 10.”", [NLT(0, 10, 1, [9])]),
+        S(["Make a tower of 10 cubes.", "Break it into 2 equal towers: 5 and 5.", "The break is halfway: 5."], ["Fold a 0 to 10 paper strip in half.", "Write 5 on the fold."],
+          "“Halfway is the middle: 5 jumps from each end.”", [NLT(0, 10, 1, q=5, labels="ends")]),
+        S(["Lay 10 ten rods in a line.", "Count in 10s to the arrow: 10, 20, 30."], ["Write the 10s under the marks.", "Read the number at the arrow."],
+          "“Each mark is 10 more. Count in 10s.”", [NLT(0, 100, 10, q=30, labels=[0, 50, 100]), {"k": "bundles", "tens": 3, "ones": 0}]),
+    ],
+    "ido": [EST(45, 40, 50), EST(58, 50, 60, False)],
+    "wedo": [EST(28, 20, 30, False),
+             S(["Write 61 for sixty-one.", "For each number build it with rods and cubes: 4 rods 3 cubes, 9 rods 7 cubes, 6 rods 1 cube.", "The rods say which 10 to start at."],
+               ["Mark each pair of 10s on the line.", "Draw the arrow just past 40, near 100, just past 60."], "“The tens tell us where to look. The ones tell us how far.”",
+               [NLT(0, 100, 10, [43, 61, 97]), {"k": "bundles", "tens": 4, "ones": 3}]),
+             S(["Make a line of 10 cubes. Write 30 at the start and 40 at the end.", "Break it into 2 equal halves.", "The middle is 35."], ["Read the start and the end first.", "Mark the middle: 35."],
+               "“This line starts at 30, not 0. Halfway between 30 and 40 is 35.”", [NLT(30, 40, 1, q=35)]),
+             EST(25, 20, 30, False)],
+    "youdo": [
+        S(["Make a line of 10 cubes. Put a red cube at 5.", "The arrow is past the red cube, near the end."], ["Count the jumps from the arrow to 10: about 2.", "10 − 2 = 8."],
+          "“Past halfway means more than 5.”", [NLT(0, 10, 1, [5], q=8)]),
+        EST(55, 50, 60),
+        S(["Make 30 to 40 with 10 cubes; red cube at 35.", "38 is past the red cube: closer to 40.", "Do the same for 62: before 65, closer to 60."], ["Count the jumps to each end.", "The fewer jumps win."],
+          "“Past halfway: closer to the end. Before halfway: closer to the start.”", [NLT(30, 40, 1, [35, 38]), NLT(60, 70, 1, [62, 65])]),
+        EST(33, 30, 40, False),
+        S(["Build 36 and 63 with rods: 3 rods and 6 rods.", "The rods say which 10s: 30s or 60s.", "84: 8 rods, between 80 and 90."], ["Write the 10s under the marks.", "Match each letter to the 10s it sits between."],
+          "“36 and 63 have the same digits but different tens.”", [NLT(0, 100, 10, [36, 63, 84], labels=[0, 50, 100])]),
+        EST(23, 20, 30),
+        S(["Cover part of a 0 to 100 strip with a sticky note.", "Read the 10s on each side of the note: 40 and 60.", "Any number between them is under the note."], ["Shade the part under the paint.", "Write 2 numbers in that part."],
+          "“The paint covers 40 to 60. Any number there works.”", [NLT(0, 100, 10, [40, 60])]),
+        S(["Put 2 pegs on a 50 to 60 strip, at 56 and 58.", "Find 57: between the pegs.", "Both pegs are close to 57."], ["Draw 50 to 60. Mark 55 in red.", "Draw both arrows just past the red mark."],
+          "“An estimate is a careful guess. Close is good.”", [NLT(50, 60, 1, [55, 56, 57, 58])]),
+    ],
+    "exit": [EST(65, 60, 70), EST(42, 40, 50, False)],
+}
+for sec in SUP:
+    assert len(SUP[sec]) == len(L[sec]) == len(TOOLS[sec]), sec
+    for p, t, c in zip(L[sec], TOOLS[sec], SUP[sec]): p["guide"] = _gd(tools=t) + p["guide"] + c
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we take 6 from 10.", steps=["Start at 10.", "Count back 6.", "Write 4."], point="10 take away 6 is 4, because 6 and 4 make 10.",
+        ell="Frame: “10 − 6 = 4.”", tier2="Show 10 fingers; fold down 6.", watch="Writing 5. Response: “Say the numbers you jump to.”", tools=[{"k": "tenframe", "count": 10}],
+        support=dict(concrete=["Fill a ten frame with 10 counters.", "Take away 6.", "Count what is left: 4."], visual=["Draw 10 dots. Cross out 6.", "Count the rest."],
+                     say="“6 and 4 make 10, so 10 take away 6 is 4.”", tools=[{"k": "tenframe", "count": 10}, {"k": "numberline", "from": 0, "to": 10, "jumps": [[10, 4, "−6"]]}])),
+    _gd(intro="In this box we count the corners of a square.", steps=["Put a finger on 1 corner.", "Go round: 1, 2, 3, 4.", "Write 4."], point="A corner (vertex) is where 2 sides meet; a square has 4.",
+        ell="Frame: “A square has 4 corners.”", tier2="Put a sticker on each corner of a square tile.", watch="Counting a corner twice. Response: “Stop at your start.”",
+        tools=[{"k": "shapes2d", "shape": "square", "show": ["vertices"]}],
+        support=dict(concrete=["Hold a square tile.", "Put a counter on each corner.", "Count the counters: 4."], visual=["Draw a dot on each corner of the square.", "Count the dots."],
+                     say="“2 sides meet at each corner.”", tools=[{"k": "shapes2d", "shape": "square", "show": ["vertices"]}])),
+    _gd(intro="In this box we read half past 7.", steps=["The long hand points to 6: half past.", "The short hand is past 7.", "Circle half past 7."], point="At half past, the long hand has gone half way round, and the short hand is half way to the next hour.",
+        ell="Frame: “It is half past 7.”", tier2="Use a geared clock.", watch="Circling half past 6. Response: “Which number has the short hand just passed?”",
+        tools=[{"k": "clock", "time": "7:30"}],
+        support=dict(concrete=["Set a geared clock to 7 o'clock.", "Turn the long hand half way round to 6.", "The short hand moves half way to 8."],
+                     visual=["Draw a clock. Shade the half the long hand went round."], say="“Half past 7: half an hour after 7 o'clock.”", tools=[{"k": "clock", "time": "7:00", "to": "7:30"}])),
+    _gd(intro="In this box we count the money.", steps=["Start with the biggest coin: 10.", "10, 20.", "Then 5: 25. Then 1: 26."], point="Count the biggest coins first, then count on.",
+        ell="Frame: “There is 26 dh.”", tier2="Give real or paper coins.", watch="Writing 4 (the number of coins). Response: “How much is each coin worth?”",
+        tools=[{"k": "coins", "coins": [10, 10, 5, 1]}],
+        support=dict(concrete=["Lay the coins in order: 10, 10, 5, 1.", "Touch and count on: 10, 20, 25, 26."], visual=["Draw a number line 0 to 30.", "Jump 10, 10, 5, 1."],
+                     say="“Each coin has its own value. We count on.”", tools=[{"k": "coins", "coins": [10, 10, 5, 1]}, {"k": "numberline", "from": 0, "to": 30, "step": 5, "jumps": [[0, 10, "+10"], [10, 20, "+10"], [20, 25, "+5"], [25, 26, "+1"]]}])),
+]
+for w, g in zip(L["warm4"], L["warm4_guides"]): w["guide"] = g

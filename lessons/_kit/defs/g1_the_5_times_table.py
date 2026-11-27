@@ -59,13 +59,13 @@ L = dict(
         dict(stars=2, prompt="Find the missing numbers.", work=eqs("{S} = 11 × 5", "35 = {S} × 5", "5 × 0 = {S}", "10 = 5 × {S}"), a="55 · 7 · 0 · 2"),
         dict(stars=2, prompt="Which times-table does the number line show? Circle it.", svg=nline(5, 3, unit=64),
              work=mc(["1 times-table", "2 times-table", "5 times-table"]), a="c) 5 times-table: the jumps are 5"),
-        dict(stars=2, prompt="Compare. Circle <, > or =.", work=big("6 × 5 &nbsp;?&nbsp; 4 × 5 + 2 × 5") + choices(["<", ">", "="]), a="= (both are 30)"),
-        dict(stars=3, work=True, multistep=True, prompt="A sandwich costs 5 dh. Jack buys 4 sandwiches. He pays with 50 dh. How much change does Jack get?",
+        dict(stars=2, wide=True, prompt="Compare. Circle <, > or =.", work=big("6 × 5 &nbsp;?&nbsp; 4 × 5 + 2 × 5") + choices(["<", ">", "="]), a="= (both are 30)"),
+        dict(stars=3, work=True, multistep=True, prompt="A sandwich costs 5 dh. Jack buys 4 sandwiches. Jack pays with 50 dh. How much change does Jack get?",
              a="30 dh. 4 × 5 = 20, 50 − 20 = 30."),
         dict(stars=3, prompt="Tiny says: “5 × 7 = 30.” Is Tiny right?", svg=nline(5, 7, unit=50), work=yes_no() + eq("5 × 7 = {B}"), a="No. 7 jumps of 5: 35."),
     ],
     exit=[
-        dict(wide=True, prompt="Find the missing numbers.", work=eqs("8 × 5 = {B}", "{B} × 5 = 25"), a="40 · 5"),
+        dict(wide=True, prompt="Find the missing numbers.", work=eqs("10 × 5 = {B}", "{B} × 5 = 15"), a="50 · 3"),
         dict(wide=True, prompt="How much money?", svg=coins_row(5, 5, r=28), work=eqs("5 × 5 = {B}"), a="25 (25 dirhams)"),
     ],
 )
@@ -89,7 +89,7 @@ L["guide"] = {
 <h4>Watch for</h4><ul><li><b>Counts every finger:</b> “Each hand is 5. Count the hands in 5s.”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep a 5s number line and the multiplication chart (the 5 column, read down) on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: count in 5s and the facts to 10 × 5. Leave the comparing and the sandwich story until secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>8 × 5 = 40, 5 × 5 = 25. Shows: knows the facts.</li><li>5 coins of 5 dh: 25. Shows: uses × for money.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>10 × 5 = 50, 3 × 5 = 15. Shows: knows the facts.</li><li>5 coins of 5 dh: 25. Shows: uses × for money.</li></ul>
 <h4>Show call</h4><p>“Is 42 in the 5 times-table? How do you know?” (No: it does not end in 0 or 5.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: the 4 warm-up boxes and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stem</h4><p>“___ groups of 5 = ___. ___ × 5 = ___.”</p><h4>Support</h4><p>A 0 to 60 number line in 5s, 5 dh coins and the multiplication chart.</p>""",
@@ -150,15 +150,15 @@ for p, g in zip(L["youdo"], [
     _gd(intro="In this problem we solve a money story in 2 steps.", steps=["Step 1: 4 × 5 = 20 dh.", "Step 2: 50 − 20 = 30 dh.", "Write: Jack gets 30 dh change."],
         tools=[COINS(4), {"k": "barmodel", "mode": "partwhole", "whole": 50, "parts": [20, "?"]}], point="★★★ Multiply, then find the change.",
         ell="Teach “change”: money you get back.", tier2="Act it out with 5 dh coins and a 50 dh note.", tell="“2 steps. Write each step on the grid.”",
-        watch="Stopping at 20. Response: “He pays 50. What does he get back?”", reveals="Two-step money problem. Skip if overloaded."),
+        watch="Stopping at 20. Response: “Jack pays 50. What does Jack get back?”", reveals="Two-step money problem. Skip if overloaded."),
     _gd(intro="In this problem we check Tiny. Is 5 × 7 = 30?", steps=["5 × 7 = 7 × 5: 7 jumps of 5.", "Count: 35.", "Circle No."], tools=[NL(7)],
         point="★★★ 5 × 7 = 35.", ell="Frame: “Tiny is wrong because ___.”", tier2="Count jumps on the line.", tell="“Count 7 jumps.”",
         watch="Agreeing. Response: “Count the jumps.”", reveals="Checks a fact. Skip if overloaded."),
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [
-    _gd(intro="In this problem we find missing numbers.", steps=["8 × 5 = 40.", "25 is 5 fives."], tools=[NL(8)],
-        point="Facts in the 5 times-table.", reveals="40 and 5. Students who count in 1s need tomorrow's pre-teach.", ell="Read aloud.",
-        tier2="Read aloud; allow a 5s number line.", watch="Writing 13 for 8 × 5. Note it; do not correct during the exit ticket."),
+    _gd(intro="In this problem we find missing numbers.", steps=["10 × 5 = 50.", "15 is 3 fives."], tools=[NL(10), NL(3)],
+        point="Facts in the 5 times-table.", reveals="50 and 3. Students who count in 1s need tomorrow's pre-teach.", ell="Read aloud.",
+        tier2="Read aloud; allow a 5s number line.", watch="Writing 15 for 10 × 5. Note it; do not correct during the exit ticket."),
     _gd(intro="In this problem we count 5 dh coins.", steps=["5 coins of 5 dh.", "5 × 5 = 25."], tools=[COINS(5)],
         point="Money in 5s.", reveals="25. Uses × for money.", ell="Read aloud.", tier2="Read aloud; allow coins.", watch="Writing 10. Note it for tomorrow."),
 ]): p["guide"] = g
@@ -171,3 +171,57 @@ finish(L, "In this lesson we will use the 5 times-table. We count equal groups o
        "add, money, compare, arrays",
        "Read every box aloud. Let students point first. Help: a ten frame for 8 + 2; count the coins in 10s; compare the tens first; count the array row by row.",
        {})
+
+
+# ---------- 26 Nov additions (qw2 part05): support cards, warm4_guides, tools pre-loaded ----------
+def _s(c, v, say, tools, ideas=None):
+    d = dict(concrete=c, visual=v, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _add(sec, sups):
+    assert len(sups) == len(L[sec]), (sec, len(sups), len(L[sec]))
+    for p, s in zip(L[sec], sups): p["guide"] = p.get("guide", "") + _gd(support=s)
+
+
+def EGt(g): return {"k": "equalgroups", "groups": g, "each": 5, "total": 5 * g}
+
+
+def _five(n, extra=None, say=None):
+    cnt = ", ".join(str(5 * i) for i in range(1, n + 1))
+    return _s([f"Make {n} towers of 5 cubes.", f"Count the towers in 5s: {cnt}.", f"{n} groups of 5 = {5 * n}."],
+              [f"Draw {n} rows of 5 dots.", f"Jump {n} times in 5s on a number line: {5 * n}."],
+              say or f"“{n} groups of 5 is {5 * n}. {n} × 5 = {5 * n}.”", [EGt(n), NL(n)] + (extra or []))
+
+
+_add("prereq", [_five(4, say="“Counting in 5s adds 5 each time: 15, then 20.”"), _five(2), _five(3, say="“5 + 5 + 5 is 3 groups of 5: 15.”")])
+_add("ido", [_five(3, [{"k": "fingers", "n": 5}]), _five(7)])
+_add("wedo", [_five(6, [COINS(6)], "“6 coins of 5 dh: 6 × 5 = 30 dirhams.”"), _five(4, [{"k": "array", "rows": 4, "cols": 5}]),
+              _s(["Make 7 towers of 5 and 8 towers of 5.", "Stand them in 2 rows.", "8 towers is more: 7 × 5 < 5 × 8."], ["Draw 7 jumps and 8 jumps of 5.", "8 jumps go further."], "“Both are groups of 5. More groups make more.”",
+                 [{"k": "compare", "a": 35, "b": 40}, NL(8)]),
+              _s(["Make 9 towers of 5: 45.", "Count towers of 5 until you reach 40: 8 towers."], ["Jump in 5s to 45 and count the jumps: 9.", "Jump in 5s to 40: 8 jumps."], "“The missing number is how many 5s.”", [NL(9), EGt(8)])])
+_add("youdo", [_five(2, [{"k": "array", "rows": 2, "cols": 5}]), _five(4), _five(6, [{"k": "hundred", "multiples": 5, "window": [1, 40]}]),
+               _s(["Make towers of 5: 11 towers is 55.", "Count towers to 35: 7.", "0 towers: 0.", "Count towers to 10: 2."], ["Use a number line in 5s to 60.", "Count the jumps for each one."], "“5 × 0 is 5 groups of nothing: 0.”", [MC5, NL(11)]),
+               _s(["Put a counter on 0, jump it to 5, 10, 15.", "Each jump is 5 cubes long."], ["Look at the gap between the numbers: 5."], "“The jump size tells the times-table.”", [NL(3)]),
+               _s(["Make 4 towers of 5 and 2 towers of 5: 6 towers.", "Make 6 towers of 5.", "Both are 30: equal."], ["Draw 4 jumps of 5, then 2 more: 6 jumps."], "“4 fives and 2 fives make 6 fives.”", [EGt(6), NL(6)]),
+               _s(["Put out 4 coins of 5 dh: 20 dh.", "Start with a 50 dh note. Take 20 dh away.", "30 dh is left: the change."], ["Draw a bar of 50 split into 20 and ?.", "50 − 20 = 30."], "“First find what Jack pays for, then what comes back.”",
+                  [COINS(4), {"k": "barmodel", "mode": "partwhole", "whole": 50, "parts": [20, "?"], "answer": 30}]),
+               _five(7, say="“5 × 7 is 7 groups of 5: 35, not 30.”")])
+_add("exit", [_five(10, [NL(3)], "“10 groups of 5 is 50. 15 is 3 groups of 5.”"), _five(5, [COINS(5)], "“5 coins of 5 dh: 25 dirhams.”")])
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we add 8 and 2.", steps=["Show 8 on a ten frame.", "Add 2.", "The frame is full: 10."], point="8 and 2 is a bond to 10.",
+        ell="Frame: “8 and 2 make ___.”", tier2="Ten frame and counters.", watch="Writing 9. Response: “Add 2, not 1.”",
+        tools=[{"k": "tenframe", "count": 10}], support=_s(["Put 8 counters on a ten frame.", "Add 2: it is full, 10."], ["Draw a ten frame with 8 dots. Fill the 2 empty boxes."], "“8 and 2 fill the ten frame.”", [{"k": "tenframe", "count": 8}])),
+    _gd(intro="In this box we count 10 dh coins.", steps=["Each coin is 10 dh.", "10, 20.", "Write 20."], point="Equal coins: count in 10s.",
+        ell="Frame: “There are ___ dirhams.”", tier2="Play coins.", watch="Writing 2. Response: “Each coin is 10.”",
+        tools=[{"k": "coins", "coins": [10, 10]}], support=_s(["Put out 2 coins of 10 dh.", "Touch each: 10, 20."], ["Jump 2 times in 10s on a number line."], "“2 coins of 10 dh is 20 dirhams.”", [{"k": "coins", "coins": [10, 10]}])),
+    _gd(intro="In this box we find the greater number.", steps=["Look at the tens.", "75 has 7 tens; 57 has 5 tens.", "Circle 75."], point="More tens means a greater number.",
+        ell="Frame: “75 is greater than 57.”", tier2="Build both with rods and cubes.", watch="Circling 57. Response: “Look at the tens first.”",
+        tools=[{"k": "compare", "a": 75, "b": 57}], support=_s(["Build 75 and 57 with ten rods and cubes.", "Compare the rods: 7 and 5."], ["Mark 57 and 75 on a number line 0 to 100."], "“7 tens is more than 5 tens.”",
+                                                                                   [{"k": "compare", "a": 75, "b": 57}, {"k": "numberline", "from": 0, "to": 100, "step": 10, "marks": [57, 75]}])),
+    _gd(intro="In this box we count an array.", steps=["2 rows of 3.", "Count each row: 3, 6.", "2 × 3 = 6."], point="An array shows equal rows: 2 rows of 3 is 6.",
+        ell="Frame: “2 rows of 3 is ___.”", tier2="Put counters on the array.", watch="Writing 5 (2 + 3). Response: “2 rows, 3 in each row.”",
+        tools=[{"k": "array", "rows": 2, "cols": 3}], support=_s(["Put out 2 rows of 3 counters.", "Count row by row: 3, 6."], ["Draw 2 rows of 3 dots.", "Ring each row."], "“2 rows of 3 is 6.”", [{"k": "array", "rows": 2, "cols": 3}, {"k": "equalgroups", "groups": 2, "each": 3, "total": 6}])),
+]

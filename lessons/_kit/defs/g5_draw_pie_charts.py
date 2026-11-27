@@ -139,7 +139,7 @@ attach(L, {
           tools=[PRO(90)]),
         N("In this problem we divide 360.", "36 × 10 = 360, so 360 ÷ 36 = 10.", ["Think: 36 × ? = 360.", "36 × 10 = 360."],
           "Frame: “360 ÷ 36 = ___.”", "Multiplication chart.", "Writing 100. Response: “36 × 100 is 3,600.”",
-          stuck="Gate: if 360 ÷ total is not secure, model it before drawing.", tools=[GRID_T]),
+          stuck="Gate: if 360 ÷ total is not secure, model it before drawing.", tools=[{"k": "column", "op": "÷", "a": 360, "b": 36}]),
         N("In this problem we write a percent.", "5 out of 20 = 1/4 = 25%.", ["5/20 = 1/4.", "1/4 = 25%."], "Frame: “5 out of 20 is ___%.”",
           "A 100 square with 4 equal parts.", "Writing 5%. Response: “5 out of 20, not out of 100.”", tools=[FR_T(4, 1)]),
     ],
@@ -185,15 +185,116 @@ attach(L, {
         N("In this problem we work with the table.", "360 ÷ 60 = 6°, so fish 96° is 96 ÷ 6 = 16 people; chicken 20 × 6° = 120°.",
           ["1 person: 360 ÷ 60 = 6°.", "Fish: 96 ÷ 6 = 16.", "Chicken: 20 × 6 = 120°."], "Pre-teach “each person”. Frame: “Each person is ___°.”",
           "Multiplication chart for 6s.", "Writing 96 people. Response: “96 is the angle. Divide by 6.”", tell="“Angle ÷ 6 = people. People × 6 = angle.”",
-          reveals="Works forward and back between number and angle. Skip if overloaded.", tools=[GRID_T]),
+          reveals="Works forward and back between number and angle. Skip if overloaded.", tools=[{"k": "multchart", "col": 6}, PRO(120), PRO(96)]),
         N("In this problem we explain the mistake.", "The whole pie chart is 360°, and 100 + 50 + 30 + 170 = 350°, so 10° is missing.",
           ["Add the angles: 350°.", "A full pie chart is 360°.", "Explain."], "Frame: “It is wrong because the angles add to ___, not 360°.”",
           "A full paper circle with the 4 sectors cut out.", "Saying it is right. Response: “What must the angles add to?”", tell="“Add all the angles. Is it 360°?”",
-          reveals="Knows the angles add to 360°. Skip if overloaded.", tools=[GRID_T]),
+          reveals="Knows the angles add to 360°. Skip if overloaded.", tools=[{"k": "barmodel", "mode": "partwhole", "whole": 360, "parts": [100, 50, 30, 170, "?"], "answer": 10}]),
     ],
     "exit": [
         N("In this problem we find each angle.", "360 ÷ 24 = 15°. red 120°, blue 150°, green 90°.", ["360 ÷ 24 = 15.", "× each number."],
-          "Read the question aloud.", "Read aloud; no prompting.", "Writing 8°. Note it.", reveals="Degrees for 1, then × each number."),
+          "Read the question aloud.", "Read aloud; no prompting.", "Writing 8°. Note it.", reveals="Degrees for 1, then × each number.",
+          tools=[TAB_T(["red", "blue", "green"], [["8", "?"], ["10", "?"], ["6", "?"]], ["Children", "Degrees"]) | {"answers": ["120°", "150°", "90°"]}, {"k": "column", "op": "÷", "a": 360, "b": 24}]),
     ],
 })
 finish(L)
+
+
+# ---------- 26 Nov additions (qw6): support card on every problem, warm-up guides with tools ----------
+from lessons import _gd
+
+
+def _sup(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return _gd(support=d)
+
+
+def _cards(kind, cards):
+    assert len(cards) == len(L[kind]), (kind, len(cards), len(L[kind]))
+    for p, c in zip(L[kind], cards):
+        p["guide"] = p.get("guide", "") + c
+
+
+def PIE(total, rows, unit="children"):
+    """support: find each sector angle. rows = [(name, n)]"""
+    one = 360 // total
+    return _sup([f"Take {total} cubes, one for each of the {total} {unit}. Make a ring of them round a paper circle.",
+                 f"The full turn is 360°, so each cube gets 360 ÷ {total} = {one}°.",
+                 "Group the cubes by color: " + ", ".join(f"{n} × {one} = {n * one}°" for _, n in rows) + "."],
+                [f"Table: add a column “× {one}”.", "Check: the angles add to 360°."],
+                f"“Every {unit[:-1] if unit.endswith('s') else unit} gets the same slice: {one}°. More {unit}, bigger sector.”",
+                [TAB_T([r for r, _ in rows], [[str(n), "?"] for _, n in rows], ["Children", "Degrees"]) | {"answers": [f"{n * one}°" for _, n in rows]},
+                 {"k": "column", "op": "÷", "a": 360, "b": total}])
+
+
+def DRAW(angles):
+    """support: draw sectors with a protractor."""
+    run, marks = 0, []
+    for a in angles:
+        run += a; marks.append(run)
+    return _sup(["Cut a paper circle. Fold it in half and in quarters: 180° and 90° lines.",
+                 "Put the protractor center on the center dot, 0 on the first line.", "Mark each angle from the last line: " + ", ".join(f"{a}°" for a in angles) + "."],
+                ["Running totals round the circle: " + ", ".join(f"{m}°" for m in marks) + ".", "The last line comes back to 0 (360°)."],
+                "“Each new sector starts where the last one ended.”", [PRO(a) for a in angles])
+
+
+_cards("prereq", [
+    _sup(["Stand up. Turn all the way round: 1 full turn.", "Do 4 quarter turns: 90° each.", "4 × 90° = 360°."], ["Circle with 4 right angles marked."],
+         "“A quarter turn is 90°. 4 quarter turns make 360°.”", [{"k": "turns", "turn": "full", "end": True}, PRO(90)]),
+    _sup(["Make 360 with place value counters: 3 hundreds, 6 tens.", "Share them into 36 groups: think 36 × 10 = 360.", "10 in each."],
+         ["Bar of 360 in 36 equal parts of 10."], "“How many 36s make 360? 36 × 10 = 360.”", [{"k": "column", "op": "÷", "a": 360, "b": 36}]),
+    _sup(["Take 20 counters. Put 5 to the side.", "5 is 1 of 4 equal groups of 5: 1 quarter.", "1 quarter = 25 out of 100 = 25%."],
+         ["Bar of 20 in 4 parts of 5. One part = 25%."], "“5 out of 20 is the same as 25 out of 100.”", [FR_T(4, 1), {"k": "barmodel", "mode": "share", "total": 20, "groups": 4, "each": "?", "answer": 5}]),
+])
+_cards("ido", [PIE(36, [("apple", 10), ("banana", 5), ("grapes", 3), ("orange", 18)]), DRAW([100, 50, 30, 180])])
+_cards("wedo", [
+    _sup(["Use a 100 bead string round a circle: each bead is 1%.", "Count 40 beads for running, then 15, 25 and 20.", "Mark each end on the circle."],
+         ["Percent circle: running 0 to 40, swimming 40 to 55, cycling 55 to 80, rowing 80 to 100."], "“Each sector starts where the last one ended. They make 100%.”",
+         [FR_T(20, 8), {"k": "barmodel", "mode": "partwhole", "whole": 100, "parts": [40, 15, 25, 20]}]),
+    _sup(["Take 30 cubes in a ring round a circle: 360 ÷ 30 = 12° each.", "17 cubes for football: 17 × 12.", "10 × 12 = 120 and 7 × 12 = 84: 204°."],
+         ["Bar of 360 in 30 parts of 12. Shade 17 parts."], "“Each child is 12°, not 10°. The total is 30, not 36.”", [PRO(204), {"k": "column", "op": "x", "a": 17, "b": 12}]),
+])
+_cards("youdo", [
+    _sup(["Take 40 cubes: 10 apple, 5 banana, 15 orange, 10 pear.", "Each group out of 40: 10/40, 5/40, 15/40, 10/40.", "10/40 is 1 quarter of 40."],
+         ["Bar of 40 split into 10, 5, 15 and 10."], "“The total is the denominator.”", [FR_T(40, 10), FR_T(8, 3)]),
+    _sup(["Fold a paper circle in half, then in quarters.", "Full turn 360°. Half 180°. Quarter 90°."], ["Circle with the half line and quarter lines."],
+         "“Half of 360 is 180. Half of 180 is 90.”", [PRO(180), PRO(90)]),
+    _sup(["Fold a paper circle into 8 equal parts.", "apple 1/4 = 2 parts, banana 1 part, orange 3 parts, pear 2 parts.", "Color the parts. 2 + 1 + 3 + 2 = 8."],
+         ["Fraction bar of 8 colored the same way."], "“The pie chart has 8 equal parts. 1/4 is 2 of them.”", [FR_T(8, 2), FR_T(8, 3)]),
+    PIE(36, [("football", 12), ("swimming", 9), ("running", 8), ("basketball", 7)]),
+    _sup(["60 people round the circle: 360 ÷ 60 = 6° each.", "15 people: 15 × 6 = 90°.", "90° is a quarter turn: 15 is a quarter of 60."],
+         ["Bar of 60 in 4 parts of 15."], "“15 out of 60 is a quarter. A quarter of 360° is 90°.”", [PRO(90), {"k": "multchart", "col": 6}]),
+    DRAW([120, 90, 80, 70]),
+    _sup(["60 people: each is 360 ÷ 60 = 6°.", "Chicken: 20 groups of 6° = 120°.", "Fish: how many 6s in 96? 16 people."],
+         ["Double number line: people 0, 1, 16, 20, 60; degrees 0, 6, 96, 120, 360."], "“People × 6 = angle. Angle ÷ 6 = people.”",
+         [{"k": "multchart", "col": 6}, {"k": "numberline", "from": 0, "to": 360, "step": 6, "labels": [0, 96, 120, 360], "marks": [96, 120]}]),
+    _sup(["Cut 4 paper sectors: 100°, 50°, 30°, 170°.", "Put them round a circle.", "A gap of 10° is left: 350°, not 360°."],
+         ["Bar of 360: 100, 50, 30, 170 and a gap."], "“The whole pie chart is 360°. Omar's angles do not fill it.”",
+         [{"k": "barmodel", "mode": "partwhole", "whole": 360, "parts": [100, 50, 30, 170, "?"], "answer": 10}]),
+])
+_cards("exit", [PIE(24, [("red", 8), ("blue", 10), ("green", 6)])])
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we multiply by a multiple of 10.", steps=["9 × 4 = 36.", "9 × 40 is 10 times as much: 360."], point="40 is 4 tens, so 9 × 40 is 36 tens = 360.",
+        ell="Frame: “9 times 4 tens is ___ tens.”", tier2="Place value counters: 9 groups of 4 tens.", watch="Writing 36.",
+        tools=[{"k": "pvchart", "cols": ["H", "T", "O"], "digits": 360}],
+        support=dict(concrete=["Make 9 groups of 4 ten counters.", "Count the tens: 36 tens.", "Exchange 30 tens for 3 hundreds: 360."], visual=["Array 9 by 4, each square is a ten."],
+                     say="“36 tens is 360.”", tools=[{"k": "equalgroups", "groups": 9, "each": 40, "total": 360}])),
+    _gd(intro="In this box we find a percent of an amount.", steps=["25% is 1 quarter.", "60 ÷ 4 = 15."], point="25 out of 100 is 1 out of 4 equal parts.",
+        ell="Frame: “25% of 60 is ___.”", tier2="Bar of 60 in 4 parts.", watch="Writing 25 or 35.",
+        tools=[{"k": "barmodel", "mode": "share", "total": 60, "groups": 4, "each": "?", "answer": 15}],
+        support=dict(concrete=["Take 60 counters.", "Share into 4 equal groups.", "1 group: 15."], visual=["Bar of 60 in 4 equal parts; 1 part = 25%."],
+                     say="“25% is a quarter.”", tools=[{"k": "barmodel", "mode": "share", "total": 60, "groups": 4, "each": "?", "answer": 15}])),
+    _gd(intro="In this box we read a pie chart.", steps=["The red sector is 1 quarter of the circle.", "1 quarter of 40 = 10."], point="The whole pie chart is all 40 children, so a quarter of it is a quarter of 40.",
+        ell="Frame: “1 quarter of 40 is ___.”", tier2="Fold a paper circle in 4.", watch="Writing 4 or 25.",
+        tools=[FR_T(4, 1), {"k": "barmodel", "mode": "share", "total": 40, "groups": 4, "each": "?", "answer": 10}],
+        support=dict(concrete=["Put 40 counters on a paper circle folded in 4.", "Share them: 10 in each quarter."], visual=["Bar of 40 in 4 parts of 10."],
+                     say="“The whole circle is 40 children.”", tools=[{"k": "equalgroups", "groups": 4, "each": 10, "total": 40}])),
+    _gd(intro="In this box we find the mean.", steps=["Add: 4 + 6 + 11 = 21.", "Share by 3 numbers: 21 ÷ 3 = 7."], point="The mean levels the towers so they are all the same height.",
+        ell="Frame: “The mean is ___.”", tier2="Cube towers of 4, 6 and 11.", watch="Writing 21 (only adding).",
+        tools=[{"k": "barchart", "cats": ["A", "B", "C"], "vals": [4, 6, 11], "step": 1}],
+        support=dict(concrete=["Build towers of 4, 6 and 11 cubes.", "Move cubes from the tall tower to the short ones.", "All 3 towers are 7."],
+                     visual=["Bar graph of 4, 6, 11 with a line at 7."], say="“Make them fair: all the same height.”",
+                     tools=[{"k": "barchart", "cats": ["A", "B", "C"], "vals": [4, 6, 11], "step": 1}])),
+]
