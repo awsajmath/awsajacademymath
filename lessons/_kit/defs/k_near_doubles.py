@@ -278,3 +278,6 @@ L["warm4_guides"] = [
        S(["Build 15 (1 ten stick, 5 cubes) and 51 (5 ten sticks, 1 cube).", "Compare the ten sticks.", "51 has more tens: bigger."], ["Draw 1 stick and 5 dots; 5 sticks and 1 dot.", "Circle the one with more sticks."],
          "“The same digits, but 51 has 5 tens.”", [{"k": "bundles", "tens": 5, "ones": 1}, {"k": "compare", "a": 15, "b": 51}])),
 ]
+
+# Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
+L["enrichment"] = "Beyond the Kindergarten CCSS: Near doubles (5 + 6, 7 + 8) is a Grade 1 strategy within 20 (1.OA.C.6); Kindergarten adds within 10."

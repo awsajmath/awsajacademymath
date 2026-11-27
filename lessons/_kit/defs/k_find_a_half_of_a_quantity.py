@@ -269,3 +269,6 @@ L["warm4_guides"] = [
        "Frame: “Double 5 is ___.”", "Show 5 and 5 on fingers.", "Writing 6 (5 and 1). Response: “The same again: 5 and 5.”", [{"k": "fingers", "n": 10}],
        S(["Hold up 2 hands.", "Count all the fingers: 10."], ["Draw 5 dots and 5 dots.", "Count all: 10."], "“Double 5 is 5 and 5 again: 10.”", [{"k": "tenframe", "count": 10, "frames": 1}])),
 ]
+
+# Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
+L["enrichment"] = "Beyond the Kindergarten CCSS: Halves are Grade 1 (1.G.A.3, shapes only); a half of a set of objects is later still (3.NF)."

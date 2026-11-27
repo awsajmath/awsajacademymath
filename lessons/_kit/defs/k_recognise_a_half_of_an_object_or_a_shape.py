@@ -533,3 +533,6 @@ L["warm4_guides"] = [
         support=S(["Lay out bundles of 10 straws one at a time: 10, 20, 30.", "Add 1 more bundle: 40."], ["Point down the last column of the hundred square: 10, 20, 30.", "The next one: 40."],
                   "“1 more ten each time: 40.”", [{"k": "bundles", "tens": 4, "ones": 0}, {"k": "hundred", "multiples": 10, "window": [1, 50]}])),
 ]
+
+# Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
+L["enrichment"] = "Beyond the Kindergarten CCSS: Halves of shapes are Grade 1 (1.G.A.3)."

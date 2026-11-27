@@ -286,3 +286,6 @@ L["warm4_guides"] = [
        S(["Show 8 bundles of 10 and 9 straws: 89.", "Add 1 straw: 10 loose straws make a bundle.", "9 bundles: 90."], ["Draw a hundred square row 81 to 90.", "Point to 89, then the next box: 90."],
          "“89 and 1 more is 90.”", [{"k": "bundles", "tens": 8, "ones": 9}, {"k": "hundred", "window": [81, 90], "hide": [90]}])),
 ]
+
+# Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
+L["enrichment"] = "Beyond the Kindergarten CCSS: Grouping into equal groups is division (3.OA.A.2)."

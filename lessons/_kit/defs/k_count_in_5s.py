@@ -241,3 +241,6 @@ L["warm4_guides"] = [
         support=dict(concrete=["Give 4 rods of 10.", "Touch each rod: 10, 20, 30, 40."], visual=["Draw 4 sticks.", "Write 10, 20, 30, 40 under them."],
                      say="“Each rod is 10 more: 40.”", tools=[{"k": "bundles", "tens": 4, "ones": 0}, {"k": "hundred", "multiples": 10, "window": [1, 40]}])),
 ]
+
+# Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
+L["enrichment"] = "Beyond the Kindergarten CCSS: Skip-counting by 5s is Grade 2 (2.NBT.A.2); Kindergarten counts by 1s and 10s only (K.CC.A.1)."

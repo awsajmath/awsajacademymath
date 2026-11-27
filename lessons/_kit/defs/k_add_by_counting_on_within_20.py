@@ -378,3 +378,6 @@ L["warm4_guides"] = [
 ]
 
 done(L)
+
+# Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
+L["enrichment"] = "Beyond the Kindergarten CCSS: Adding within 20 by counting on is Grade 1 (1.OA.C.5, 1.OA.C.6); Kindergarten adds within 10 (K.OA.A.2)."

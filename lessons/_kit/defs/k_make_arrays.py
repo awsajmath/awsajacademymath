@@ -228,3 +228,6 @@ L["warm4_guides"] = [
         support=_S(["Lay 5 ten rods: 50. Add 1: 60. Add 1: 70."], ["Draw ten rods as long lines and count in 10s."], "“Each rod is 10 more: 60, 70, 80.”",
                    [{"k": "bundles", "tens": 7, "ones": 0}, {"k": "numberline", "from": 0, "to": 100, "step": 10, "marks": [50, 60, 80]}])),
 ]
+
+# Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
+L["enrichment"] = "Beyond the Kindergarten CCSS: Arrays are Grade 2 (2.OA.C.4)."

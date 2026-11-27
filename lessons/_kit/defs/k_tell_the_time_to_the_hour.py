@@ -265,3 +265,6 @@ L["warm4_guides"] = [
          ell="Frame: “5 and 5 make ___.”", tier2="Use 2 hands.", watch="Writing 55. Response: “Count both hands.”", tools=[{"k": "fingers", "n": 10}],
          support=_S(["Put 5 red and 5 yellow counters on a ten frame."], ["Draw a full ten frame: 2 rows of 5."], "“2 rows of 5 fill the frame: 10.”", [{"k": "tenframe", "count": 5, "count2": 5}])),
 ]
+
+# Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
+L["enrichment"] = "Beyond the Kindergarten CCSS: Telling time to the hour is Grade 1 (1.MD.B.3)."

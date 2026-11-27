@@ -286,3 +286,6 @@ L["warm4_guides"] = [
                    "“Each rod is 10. One more rod is 10 more.”", [{"k": "bundles", "tens": 4, "ones": 0}])),
 ]
 L["prereq"][0]["guide"] = L["prereq"][0]["guide"].replace("<li>Write 13.</li>", "<li>Circle 13.</li>")   # check A is now circle 1 of 2 (page 1 fit)
+
+# Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
+L["enrichment"] = "Beyond the Kindergarten CCSS: Counting in 2s is Grade 2 (even numbers, 2.OA.C.3); Kindergarten counts by 1s and 10s only (K.CC.A.1)."

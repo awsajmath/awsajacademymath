@@ -301,3 +301,6 @@ L["warm4_guides"] = [
         support=S(["Put 7 counters on a ten frame.", "Add 2 more.", "Count: 9."], ["Draw a number track 0 to 10.", "Start at 7. Hop 2: 8, 9."],
                   "“Start at 7. Count on 2.”", [{"k": "tenframe", "count": 9}, {"k": "numbertrack", "from": 0, "to": 10, "marker": 7}])),
 ]
+
+# Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
+L["enrichment"] = "Beyond the Kindergarten CCSS: Adding equal groups (repeated addition) is Grade 2 (2.OA.C.4)."

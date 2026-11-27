@@ -442,3 +442,6 @@ L["warm4_guides"] = [
         support=S(["Put 4 red counters and 2 yellow counters on a ten frame.", "Count all: 6."], ["Draw 4 dots and 2 dots.", "Count all: 6."],
                   "“4 and 2 more is 6.”", [{"k": "tenframe", "count": 6}, {"k": "partwhole", "whole": 6, "parts": [4, 2]}])),
 ]
+
+# Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
+L["enrichment"] = "Beyond the Kindergarten CCSS: Measuring with length units (cubes, clips) is Grade 1 (1.MD.A.2); Kindergarten compares lengths directly (K.MD.A.2)."

@@ -274,3 +274,6 @@ L["warm4_guides"] = [
        S(["Hold a triangle, square and circle block.", "Run a finger along the sides. Count."], ["Draw a triangle.", "Number its 3 sides."],
          "“3 sides, 3 corners: a triangle.”", [{"k": "shapes2d", "shape": "triangle", "show": ["sides", "vertices"]}])),
 ]
+
+# Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
+L["enrichment"] = "Beyond the Kindergarten CCSS: Adding to a teen number (16 + 2) is Grade 1 (1.OA.C.6); Kindergarten adds within 10."

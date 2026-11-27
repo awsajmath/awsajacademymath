@@ -217,3 +217,6 @@ L["warm4_guides"] = [
         support=dict(concrete=["Build 25: 2 rods, 5 cubes.", "Build 52: 5 rods, 2 cubes.", "52 has more rods."], visual=["Draw 2 sticks and 5 dots. Draw 5 sticks and 2 dots.", "More sticks: 52."],
                      say="“52 has 5 tens. 25 has 2 tens. 52 is greater.”", tools=[{"k": "compare", "a": 25, "b": 52}, {"k": "bundles", "tens": 5, "ones": 2}])),
 ]
+
+# Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
+L["enrichment"] = "Beyond the Kindergarten CCSS: Money is Grade 2 (2.MD.C.8); not in the Kindergarten CCSS."

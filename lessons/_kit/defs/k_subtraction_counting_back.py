@@ -261,3 +261,6 @@ L["warm4_guides"] = [
         support=S(["Lay down bundles of 10 straws along the line, one per mark.", "Count in 10s to the arrow: 60."], ["Write 10, 20, 30 ... under each mark.", "Read the number under the arrow: 60."],
                   "“Count in 10s to the arrow.”", [{"k": "bundles", "tens": 6, "ones": 0}])),
 ]
+
+# Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
+L["enrichment"] = "Beyond the Kindergarten CCSS: Subtracting by counting back, within 20 (15 - 4), is Grade 1 (1.OA.C.5, 1.OA.C.6); Kindergarten subtracts within 10."

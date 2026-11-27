@@ -26,10 +26,19 @@ GRADE_ID = {'PK4': 'PK', 'Kindergarten': 'K', 'Grade 1': 'G1', 'Grade 2': 'G2', 
 
 
 def norm(t):
-    return re.sub(r'[^a-z0-9]+', ' ', (t or '').lower()).strip()
+    """titles as the site writes them: case, punctuation, US/UK spelling (recognize = recognise, meter = metre)."""
+    t = re.sub(r'[^a-z0-9]+', ' ', (t or '').lower()).strip()
+    t = re.sub(r'([a-z])iz(e|es|ed|ing)\b', r'\1is\2', t)
+    return re.sub(r'\b(centi|milli|kilo|)meters?\b', lambda m: m.group(1) + 'metre' + ('s' if m.group(0).endswith('s') else ''), t)
 
 
-# grade-level CCSS review lessons for the freed slots, in order (title as on the site pacing, source grade or None)
+GORD = {'PK': -1, 'K': 0, 'G1': 1, 'G2': 2, 'G3': 3, 'G4': 4, 'G5': 5}
+
+# grade-level CCSS review lessons for the freed slots, in order (title as on the site pacing, source grade or None).
+# Each freed slot takes the first lesson of the list that its track teaches BEFORE that week (a review, not a
+# preview); a track never gets the same review lesson twice unless the list runs out (then it starts again, logged
+# "repeat"). Off-grade audit (27 Nov, qa/OFFGRADE_27nov.md): the lists of enrich_review.json are appended (on-grade
+# built lessons of the grade, the grade's domains interleaved in teaching order).
 REVIEW = {
     # G5 pie charts out of the enrichment weeks (W36-W38): data and graphing that IS Grade 5 CCSS, both built
     'G5': [('Fraction line plots', None),           # 5.MD.B.2 line plots with fractions (Awsaj lesson, the G5 data standard)
@@ -37,10 +46,60 @@ REVIEW = {
            # G5 Circles out (W37 standard; review 6, Tim 27 Nov): the G5 shape standard instead
            ('Classify two-dimensional figures in a hierarchy', None)],   # 5.G.B.3, 5.G.B.4
 }
+_RJ = os.path.join(HERE, 'enrich_review.json')
+if os.path.isfile(_RJ):
+    for _g, _ts in json.load(open(_RJ, encoding='utf-8')).items():
+        _have = {norm(t) for t, _ in REVIEW.get(_g, [])}
+        REVIEW.setdefault(_g, []).extend((t, None) for t in _ts if norm(t) not in _have)
+DNG = 'enrichment: beyond the grade CCSS, do not give'
 # White Rose end-of-block papers that test an enrichment lesson: (grade, block) -> new name
 RENAME = {
     ('G5', 11): 'Statistics (skip the pie chart questions: pie charts are enrichment, beyond CCSS)',
-    ('G5', 12): 'Shape (skip the circle questions: circles are enrichment, beyond CCSS)',
+    ('G5', 12): 'Shape (skip the circle and nets questions: circles and nets are enrichment, beyond CCSS)',
+    # off-grade audit, 27 Nov (Tim: "all off grade level material must be moved into enrichment and cannot be tested")
+    ('K', 5): 'Addition and subtraction within 20 (skip the questions above 10: within 20 is Grade 1)',
+    ('K', 7): 'Length and height (skip the measuring questions: cubes and cm are Grade 1-2)',
+    ('K', 9): f'Multiplication and division ({DNG})',
+    ('K', 10): f'Fractions ({DNG})',
+    ('K', 12): 'Place value within 100 (skip the compare-2-digit-numbers questions: Grade 1)',
+    ('K', 13): f'Money ({DNG})',
+    ('K', 14): f'Time ({DNG})',
+    ('G1', 2): 'Addition and subtraction (skip the subtraction-within-100 questions: Grade 2)',
+    ('G1', 3): 'Shape (skip the symmetry questions: Grade 4)',
+    ('G1', 4): f'Money ({DNG})',
+    ('G1', 5): f'Multiplication and division ({DNG})',
+    ('G1', 6): 'Length and height (skip the cm, m and word problem questions: Grade 2)',
+    ('G1', 7): f'Mass, capacity and temperature ({DNG})',
+    ('G1', 8): 'Fractions (skip the thirds, three quarters and counting in fractions questions)',
+    ('G1', 9): 'Time (skip the quarter past, quarter to and 5-minute questions: Grade 2)',
+    ('G1', 10): 'Statistics (skip the pictograms with 2, 5 and 10: Grade 3)',
+    ('G2', 4): f'Multiplication and division B ({DNG})',
+    ('G2', 5): 'Length and perimeter (skip the perimeter and conversion questions: Grade 3-4)',
+    ('G2', 6): f'Fractions A ({DNG})',
+    ('G2', 7): f'Mass and capacity ({DNG})',
+    ('G2', 8): f'Fractions B ({DNG})',
+    ('G2', 10): 'Time (skip the time to the minute and duration questions: Grade 3)',
+    ('G2', 11): 'Shape (skip the acute/obtuse, parallel and perpendicular questions: Grade 4)',
+    ('G3', 1): 'Place value (skip the numbers to 10,000, round to 1,000 and Roman numeral questions)',
+    ('G3', 2): 'Addition and subtraction (skip the 4-digit questions: Grade 4)',
+    ('G3', 5): 'Multiplication and division B (skip the 2- and 3-digit by 1-digit and remainder questions: Grade 4)',
+    ('G3', 6): 'Length and perimeter (skip the kilometre questions: Grade 4)',
+    ('G3', 7): 'Fractions (skip the mixed number and add/subtract fractions questions: Grade 4)',
+    ('G3', 12): 'Shape (skip the angle and symmetry questions: Grade 4)',
+    ('G3', 13): 'Statistics (skip the line graph questions)',
+    ('G3', 14): f'Position and direction ({DNG})',
+    ('G4', 1): 'Place value (skip the Roman numeral questions)',
+    ('G4', 3): 'Multiplication and division A (skip the square and cube number questions: Grade 6)',
+    ('G4', 5): 'Multiplication and division B (skip the 3- and 4-digit by 2-digit questions: Grade 5)',
+    ('G4', 9): 'Statistics (skip the line graph questions)',
+    ('G4', 11): f'Position and direction ({DNG})',
+    ('G4', 13): f'Negative numbers ({DNG})',
+    ('G4', 15): f'Volume ({DNG})',
+    ('G5', 1): 'Place value (skip the negative number questions: Grade 6)',
+    ('G5', 2): 'Addition, subtraction, multiplication and division (skip the square and cube number questions: Grade 6)',
+    ('G5', 6): f'Ratio ({DNG})',
+    ('G5', 7): f'Algebra ({DNG})',
+    ('G5', 10): 'Area, perimeter and volume (skip the triangle and parallelogram area questions: Grade 6)',
 }
 
 
@@ -77,30 +136,81 @@ def make(P, home, title, src):
     return s
 
 
+def out_titles(EN, g, own_titles=None):
+    """titles that leave grade g: g's own enrichment lessons, and the enrichment lessons of a HIGHER grade copied into
+    g (e.g. G5 Negative numbers on the G3 and G4 calendars) unless g has its own lesson of that title. A lower-grade
+    enrichment lesson copied UP stays (G1 Doubling and halving on the G2 calendar is Grade 2 content)."""
+    out = {norm(t) for t, *_ in EN.get(g, [])}
+    for h, items in EN.items():
+        if GORD.get(h, 9) > GORD.get(g, 9):
+            out |= {norm(t) for t, *_ in items if norm(t) not in (own_titles or set())}
+    return out
+
+
+def own_lesson_titles():
+    """{grade: titles of that grade's on-grade (not enrichment) lessons}"""
+    import lessons
+    out = {}
+    for L in lessons.LESSONS:
+        if not L.get('enrichment'): out.setdefault(GRADE_ID.get(L['grade'], L['grade']), set()).add(norm(L['title']))
+    return out
+
+
+def first_weeks(P, g, tr):
+    """{title: first week number} of one track (the original pacing)."""
+    fw = {}
+    for w in P['grades'][g]['weeks']:
+        for s in w['t'].get(tr, {}).get('st', []):
+            fw.setdefault(norm(s.get('n')), int(w['wk'][1:]))
+    return fw
+
+
 def patch_pacing(P, EN):
     ORIG = copy.deepcopy(P)
     log, was, codes = [], {}, {}
-    for g, items in EN.items():
-        out = {norm(t) for t, *_ in items}
+    OWN = own_lesson_titles()
+    for g in P['grades']:
+        out = out_titles(EN, g, OWN.get(g))
+        if not out: continue
         W = P['grades'][g]['weeks']
         for tr in TRACKS:
-            q = [make(ORIG, g, t, src) for t, src in REVIEW.get(g, [])]
+            full = []
+            for t, src in REVIEW.get(g, []):
+                try: full.append(make(ORIG, g, t, src))
+                except KeyError: log.append(f'{g}: REVIEW lesson "{t}" is not on the {g} calendar (skipped)')
+            full = [s for s in full if norm(s['n']) not in out]
+            fw = first_weeks(ORIG, g, tr)
             used = {norm(s.get('n')) for w in W for s in w['t'].get(tr, {}).get('st', []) if s.get('x') == MARK}
-            q = [s for s in q if norm(s['n']) not in used]
+            q = [s for s in full if norm(s['n']) not in used]
             for w in W:
                 T = w['t'].get(tr)
                 if not T: continue
+                wn = int(w['wk'][1:])
+                here = {norm(s.get('n')) for s in T.get('st', [])}
                 new = []
                 for s in T.get('st', []):
                     if s.get('f') in ('exam', 'map') or norm(s.get('n')) not in out or s.get('x') == MARK:
                         new.append(s); continue
                     k = norm(s['n'])
-                    was.setdefault(k, []).append(f'{w["wk"]} {tr}')
-                    if s.get('c'): codes.setdefault(k, s['c'])
+                    lg = s.get('g') or g                    # the lesson's own grade (a copied-in step names it)
+                    was.setdefault((lg, k), []).append(f'{w["wk"]} {tr}' + (f' ({g} calendar, copied in)' if s.get('g') else ''))
+                    if s.get('c'): codes.setdefault((lg, k), s['c'])
                     log.append(f'{g} {w["wk"]} {tr}: out "{s["n"]}" (enrichment)')
+                    if not q and full:                      # the list ran out: start again (a repeat in this track)
+                        q = [copy.deepcopy(x) for x in full]
+                        log.append(f'{g} {tr}: REVIEW list used up at {w["wk"]}: repeats from here')
                     if q:
-                        r = q.pop(0); new.append(r)
-                        log.append(f'{g} {w["wk"]} {tr}: in  "{r["n"]}" (review)')
+                        # a review: the first lesson this track taught before this week, not already in this week
+                        dom = {c.split('.')[1] for c in s.get('c') or [] if c.count('.') >= 2}
+                        before = lambda r: fw.get(norm(r['n']), 99) < wn and norm(r['n']) not in here
+                        same = lambda r: bool(dom & {c.split('.')[1] for c in r.get('c') or [] if c.count('.') >= 2})
+                        pick = next((i for i, r in enumerate(q) if before(r) and same(r)), None)     # same domain first
+                        if pick is None: pick = next((i for i, r in enumerate(q) if before(r)), None)
+                        if pick is None: pick = next((i for i, r in enumerate(q) if norm(r['n']) not in here), 0)
+                        r = q.pop(pick); new.append(r); here.add(norm(r['n']))
+                        rep = ' repeat' if norm(r['n']) in used else ''
+                        used.add(norm(r['n']))
+                        log.append(f'{g} {w["wk"]} {tr}: in  "{r["n"]}" (review{rep})')
                 T['st'] = new
                 if T.get('pl'):
                     n0 = len(T['pl']); T['pl'] = [p for p in T['pl'] if norm(p.get('name')) not in out]
@@ -114,8 +224,10 @@ def patch_pacing(P, EN):
 
 def patch_curriculum(C, EN):
     log, codes = [], {}
-    for g, items in EN.items():
-        out = {norm(t) for t, *_ in items}
+    OWN = own_lesson_titles()
+    for g in C['grades']:
+        out = out_titles(EN, g, OWN.get(g))
+        if not out: continue
         for d in C['grades'][g]['domains']:
             for u in d['coreUnits']:
                 gone = [s for s in u['steps'] if norm(s['title']) in out]
@@ -123,6 +235,10 @@ def patch_curriculum(C, EN):
                     for s in gone: codes.setdefault(norm(s['title']), s.get('ccss') or [])
                     u['steps'] = [s for s in u['steps'] if s not in gone]
                     log.append(f'Units {g} {d["code"]} {u["name"]}: out ' + ', '.join(f'"{s["title"]}"' for s in gone))
+            empty = [u for u in d['coreUnits'] if not u['steps']]
+            if empty:                                   # a unit that was all enrichment leaves the Units tab
+                d['coreUnits'] = [u for u in d['coreUnits'] if u['steps']]
+                log.append(f'Units {g} {d["code"]}: unit(s) now empty, removed: ' + ', '.join(f'"{u["name"]}"' for u in empty))
             n0 = len(d.get('enrich') or [])
             d['enrich'] = [s for s in d.get('enrich') or [] if norm(s['title']) not in out]
             if len(d['enrich']) != n0: log.append(f'Units {g} {d["code"]} support list: {n0 - len(d["enrich"])} step(s) out')
@@ -146,13 +262,15 @@ def main():
     log, was, codes = patch_pacing(D['PACING'], EN)
     l2, codes2 = patch_curriculum(D['CURRICULUM'], EN)
     log += l2 + patch_assess(D)
-    old = {norm(e['t']): e for es in (D.get('ENRICH') or {}).values() for e in es}
+    old = {norm(e['t']): e for g0, es in (D.get('ENRICH') or {}).items() for e in es if g0 in EN and norm(e['t']) in {norm(x[0]) for x in EN[g0]}}
     E = {}
     for g, items in sorted(EN.items()):
         for t, why, dc in items:
             k = norm(t); o = old.get(k, {})
-            w = ('Was on the calendar: ' + ', '.join(was[k]) + '.') if k in was else o.get('was', '')
-            E.setdefault(g, []).append(dict(t=t, c=codes.get(k) or codes2.get(k) or o.get('c') or dc, why=why, was=w))
+            w = ('Was on the calendar: ' + ', '.join(was[(g, k)]) + '.') if (g, k) in was else o.get('was', '')
+            real = [c for c in dict.fromkeys(re.findall(r'\b(?:K|[1-8])\.[A-Z]{1,3}\.[A-D]\.\d+[a-z]?\b', why))
+                    if (0 if c[0] == 'K' else int(c[0])) > GORD.get(g, 0)]    # the above-grade codes the reason names
+            E.setdefault(g, []).append(dict(t=t, c=real or codes.get((g, k)) or codes2.get(k) or o.get('c') or dc, why=why, was=w))
     if E != D.get('ENRICH'): log.append('ENRICH: ' + '; '.join(f'{g}: ' + ', '.join(e['t'] for e in es) for g, es in E.items()))
     D['ENRICH'] = E
     blob = base64.b64encode(gzip.compress(json.dumps(D, ensure_ascii=False, separators=(',', ':')).encode('utf-8'), 9, mtime=0)).decode()

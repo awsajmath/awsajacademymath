@@ -259,3 +259,6 @@ L["warm4_guides"] = [
                      visual=["Draw a part-whole: parts 4 and 3.", "Draw 4 dots and 3 dots. Count all: 7."], say="“4 and 3 more make 7.”",
                      tools=[{"k": "partwhole", "whole": 7, "parts": [4, 3]}, {"k": "fingers", "n": 7}])),
 ]
+
+# Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
+L["enrichment"] = "Beyond the Kindergarten CCSS: Comparing 2-digit numbers is Grade 1 (1.NBT.B.3); Kindergarten compares numbers to 10 (K.CC.C.7)."

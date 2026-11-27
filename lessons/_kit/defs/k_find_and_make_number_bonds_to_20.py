@@ -249,3 +249,6 @@ L["warm4_guides"] = [
          support=_S(["Hold a real square tile. Run a finger along each side: 4.", "Match it to the shape on the page."], ["Number the sides of each shape. The one with 4 equal sides is the square."],
                     "“A square has 4 sides the same length.”", [{"k": "shapes2d", "shapes": ["triangle", "circle", "square"], "show": ["sides"]}])),
 ]
+
+# Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
+L["enrichment"] = "Beyond the Kindergarten CCSS: Number bonds to 20 are Grade 1 (1.OA.C.6); Kindergarten makes 10 (K.OA.A.4)."

@@ -258,3 +258,6 @@ L["warm4_guides"] = [
         support=S(["Lay a ten rod and 4 cubes on the desk.", "Say 10, then 11, 12, 13, 14."], ["Draw a long rod and 4 small squares.", "Write 10 on the rod. Count on."],
                   "“10 and 4 is 14.”", [{"k": "bundles", "tens": 1, "ones": 4}, {"k": "tenframe", "count": 10, "count2": 4, "frames": 2}])),
 ]
+
+# Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
+L["enrichment"] = "Beyond the Kindergarten CCSS: Telling and measuring time is Grade 1 (1.MD.B.3); minutes and seconds as units are later (3.MD.A.1, 4.MD.A.1)."

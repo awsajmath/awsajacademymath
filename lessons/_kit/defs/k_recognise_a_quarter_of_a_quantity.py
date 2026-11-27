@@ -255,3 +255,6 @@ L["warm4_guides"] = [
        "Frame: “2, 4, 6, 8.”", "Put counters in pairs and count the pairs.", "Writing 7. Response: “We count in 2s. Skip 1 number.”", [{"k": "numbertrack", "from": 0, "to": 10, "hide": [8]}],
        S(["Put counters in pairs: 4 pairs.", "Count the pairs in 2s: 2, 4, 6, 8."], ["Draw 4 pairs of dots.", "Write 2, 4, 6, 8 under them."], "“Each pair adds 2.”", [{"k": "equalgroups", "groups": 4, "each": 2, "total": 8}])),
 ]
+
+# Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
+L["enrichment"] = "Beyond the Kindergarten CCSS: Quarters are Grade 1 (1.G.A.3, shapes only); a quarter of a set of objects is later still (3.NF)."

@@ -247,3 +247,6 @@ L["warm4_guides"] = [
         support=SC(["Hold a square, circle and triangle tile.", "Feel for corners.", "Hold up the one with none."], ["Draw the shapes.", "Dot each corner: no dots is the circle."],
                    "“A circle has no corners.”", [{"k": "shapes2d", "shapes": ["square", "circle", "triangle"], "show": ["vertices"]}])),
 ]
+
+# Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
+L["enrichment"] = "Beyond the Kindergarten CCSS: Subtracting from a teen number is Grade 1 (1.OA.C.6); Kindergarten subtracts within 10."

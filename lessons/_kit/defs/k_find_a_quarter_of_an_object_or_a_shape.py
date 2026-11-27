@@ -289,3 +289,6 @@ L["warm4_guides"] = [
         support=dict(concrete=["Stand on 18 on a floor track.", "Step back: 17, 16, 15."], visual=["Point to 18, 17, 16.", "The next box back: 15."],
                      say="“18, 17, 16, 15. 1 less each time.”", tools=[{"k": "numbertrack", "from": 18, "to": 15, "hide": [15]}])),
 ]
+
+# Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
+L["enrichment"] = "Beyond the Kindergarten CCSS: Quarters of shapes are Grade 1 (1.G.A.3)."

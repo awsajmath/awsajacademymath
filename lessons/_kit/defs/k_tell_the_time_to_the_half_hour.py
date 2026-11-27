@@ -248,3 +248,6 @@ L["warm4_guides"] = [
        support=dict(concrete=["Put 6 counters on a ten frame.", "Add 2 more.", "Count: 8."], visual=["Ring 6 on a number line.", "Draw 2 jumps: 7, 8."],
                     say="“6 and 2 more is 8.”", tools=[{"k": "tenframe", "count": 8}])),
 ]
+
+# Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
+L["enrichment"] = "Beyond the Kindergarten CCSS: Telling time to the half hour is Grade 1 (1.MD.B.3)."

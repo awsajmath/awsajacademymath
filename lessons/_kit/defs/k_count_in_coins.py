@@ -248,3 +248,6 @@ L["warm4_guides"] = [
        S(["Build a tower of 4 and a tower of 7.", "Stand them side by side.", "The taller one is 7."], ["Draw 4 dots and 7 dots in 2 rows.", "Match them: 7 has 3 more."],
          "“7 is more than 4.”", [{"k": "compare", "a": 4, "b": 7}])),
 ]
+
+# Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
+L["enrichment"] = "Beyond the Kindergarten CCSS: Counting money in 5s and 10s is Grade 2 (2.MD.C.8, 2.NBT.A.2)."

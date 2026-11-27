@@ -256,3 +256,6 @@ L["warm4_guides"] = [
         support=S(["Lay 6 bundles of 10 straws and 9 straws.", "Add 1 straw: 10 loose straws make a new bundle: 70."], ["On a hundred square, go to 69 and step to the next square: 70."],
                   "“69, then the next ten: 70.”", [{"k": "bundles", "tens": 6, "ones": 9}])),
 ]
+
+# Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
+L["enrichment"] = "Beyond the Kindergarten CCSS: Sharing equally is division (3.OA.A.2)."

@@ -267,3 +267,6 @@ L["warm4_guides"] = [
         support=S(["Put 3 red and 2 yellow counters on a five frame.", "Count them all: 5."], ["Draw 3 dots and 2 dots.", "Count all: 5."], "“3 and 2 more is 5.”",
                   [{"k": "tenframe", "count": 5}])),
 ]
+
+# Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
+L["enrichment"] = "Beyond the Kindergarten CCSS: Coin values and counting in their value are money, Grade 2 (2.MD.C.8)."

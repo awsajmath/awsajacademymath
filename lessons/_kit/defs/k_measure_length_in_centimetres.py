@@ -314,3 +314,6 @@ L["warm4_guides"] = [
         support=dict(concrete=["Stand on 20 on a floor number line.", "Step back: 19, 18."], visual=["Point to 20, 19 on a line.", "1 more step back: 18."],
                      say="“20, 19, 18. 1 less each time.”", tools=[{"k": "numbertrack", "from": 20, "to": 15}])),
 ]
+
+# Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
+L["enrichment"] = "Beyond the Kindergarten CCSS: Measuring with a ruler in centimetres is Grade 2 (2.MD.A.1); Kindergarten describes and directly compares lengths (K.MD.A.1-2)."

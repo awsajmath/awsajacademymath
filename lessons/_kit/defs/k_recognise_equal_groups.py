@@ -271,3 +271,6 @@ L["warm4_guides"] = [
         support=S(["Build 12 (1 ten stick, 2 cubes) and 21 (2 ten sticks, 1 cube).", "Compare the ten sticks.", "12 has fewer tens: smaller."], ["Draw 1 stick and 2 dots; 2 sticks and 1 dot.", "Circle the one with fewer sticks."],
                   "“The same digits, but 12 has only 1 ten.”", [{"k": "bundles", "tens": 1, "ones": 2}, {"k": "compare", "a": 12, "b": 21}])),
 ]
+
+# Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
+L["enrichment"] = "Beyond the Kindergarten CCSS: Equal groups are the start of multiplication (2.OA.C.4, 3.OA.A.1); not in the Kindergarten CCSS."

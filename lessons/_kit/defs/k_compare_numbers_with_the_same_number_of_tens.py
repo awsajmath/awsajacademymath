@@ -264,3 +264,6 @@ L["warm4_guides"] = [
          support=_S(["Put 5 red counters on a ten frame.", "Add 4 yellow counters.", "Count all: 9 (1 box is empty)."], ["Draw 5 dots and 4 dots. Count on from 5."],
                     "“5 and 4 more make 9. The ten frame shows 1 short of 10.”", [{"k": "tenframe", "count": 5, "count2": 4}, {"k": "fingers", "n": 9}])),
 ]
+
+# Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
+L["enrichment"] = "Beyond the Kindergarten CCSS: Comparing 2-digit numbers by tens and ones is Grade 1 (1.NBT.B.3); Kindergarten compares numbers to 10 (K.CC.C.7)."

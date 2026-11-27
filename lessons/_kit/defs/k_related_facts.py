@@ -323,3 +323,6 @@ L["warm4_guides"] = [
         support=dict(concrete=["Put out 4 ten rods: 40.", "Add 1 more rod: 50."], visual=["Point down the 10s column of a hundred square: 30, 40, 50, 60."],
                      say="“30, 40, 50, 60.”", tools=[{"k": "bundles", "tens": 5, "ones": 0}])),
 ]
+
+# Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
+L["enrichment"] = "Beyond the Kindergarten CCSS: Related facts with teen numbers (10 + 4 = 14, 14 - 10 = 4) are Grade 1 (1.OA.B.3, 1.OA.B.4, 1.OA.C.6)."

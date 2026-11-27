@@ -312,3 +312,6 @@ L["warm4_guides"] = [
         support=S(["Build a tower of 6 cubes and a tower of 9.", "Stand them side by side.", "The taller tower is 9: bigger."], ["Draw a track 0 to 10.", "Ring 6 and 9. 9 comes later."],
                   "“The bigger number has more: 9.”", [{"k": "compare", "a": 6, "b": 9}, {"k": "numbertrack", "from": 0, "to": 10}])),
 ]
+
+# Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
+L["enrichment"] = "Beyond the Kindergarten CCSS: Halves of shapes are Grade 1 (1.G.A.3)."

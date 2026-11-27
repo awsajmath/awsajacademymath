@@ -307,3 +307,6 @@ L["warm4_guides"] = [
         support=S(["Build 19 and 23 with bundles of 10 straws.", "23 has 2 bundles: greater."], ["Find 19 and 23 on a number track.", "23 is further along."],
                   "“23 comes after 19, so 23 is greater.”", [{"k": "bundles", "tens": 2, "ones": 3}, {"k": "compare", "a": 19, "b": 23}])),
 ]
+
+# Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
+L["enrichment"] = "Beyond the Kindergarten CCSS: Money is Grade 2 (2.MD.C.8); not in the Kindergarten CCSS."
