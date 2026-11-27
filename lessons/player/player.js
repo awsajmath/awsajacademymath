@@ -947,6 +947,36 @@
       render();
     }, 120, 120, c);
   }
+  // the old multiplication chart (⚙ "New tools (beta)" off)
+  function multChart(cfg) {
+    const c = cfgOf(cfg), N = c ? clamp(int(c.upTo, 12), 1, 20) : 12;
+    openPanel('p-mult', 'Multiplication chart: click a top number to go DOWN its column', b => {
+      let t = '<table class="mc"><tr><td class="h">×</td>';
+      for (let k = 1; k <= N; k++) t += `<td class="h" data-c="${k}">${k}</td>`;
+      t += '</tr>';
+      for (let r = 1; r <= N; r++) { t += `<tr><td class="h" data-r="${r}">${r}</td>`; for (let k = 1; k <= N; k++) t += `<td data-rr="${r}" data-cc="${k}">${r * k}</td>`; t += '</tr>'; }
+      b.innerHTML = t + '</table>';
+      const cells = [...b.querySelectorAll('td[data-rr]')], heads = [...b.querySelectorAll('td.h')];
+      const clear = () => { cells.forEach(x => x.className = ''); heads.forEach(h => h.classList.remove('hh')); };
+      const head = (a, v) => { const h = b.querySelector(`td[data-${a}="${v}"]`); if (h) h.classList.add('hh'); };
+      const colAt = k => { cells.forEach(x => { if (+x.dataset.cc === k) x.className = 'col'; }); head('c', k); };
+      const rowAt = r => { cells.forEach(x => { if (+x.dataset.rr === r) x.className = 'row'; }); head('r', r); };
+      const hitAt = (r, k) => {
+        cells.forEach(y => { if (+y.dataset.cc === k && +y.dataset.rr <= r) y.className = 'col'; if (+y.dataset.rr === r && +y.dataset.cc <= k) y.className = 'row'; });
+        const x = cells.find(y => +y.dataset.rr === r && +y.dataset.cc === k); if (x) x.className = 'hit';
+        head('c', k); head('r', r);
+      };
+      b.querySelectorAll('td[data-c]').forEach(h => h.onclick = () => { clear(); colAt(+h.dataset.c); });
+      b.querySelectorAll('td[data-r]').forEach(h => h.onclick = () => { clear(); rowAt(+h.dataset.r); });
+      cells.forEach(x => x.onclick = () => { clear(); hitAt(+x.dataset.rr, +x.dataset.cc); });
+      if (c) {
+        const hit = nums(c.hit), col = int(c.col, 0), row = int(c.row, 0);
+        if (hit.length >= 2) hitAt(Math.round(hit[0]), Math.round(hit[1]));
+        else if (col && row) hitAt(row, col);
+        else { if (col) colAt(col); if (row) rowAt(row); }
+      }
+    }, 60, 40, c);
+  }
   const TOOLS = {
     hundred: ['🔢 100 square', cfg => {
       const c = cfgOf(cfg), start = c && int(c.start, 1) === 0 ? 0 : 1, rows = c && int(c.end, 100) >= 120 ? 12 : 10;
@@ -982,35 +1012,8 @@
         const shw = b.querySelector('.shw'); if (shw) shw.onclick = () => b.querySelectorAll('td.hid').forEach(reveal);
       }, 60, 60, c);
     }],
-    multchart: ['✖️ Times chart', cfg => {
-      const c = cfgOf(cfg), N = c ? clamp(int(c.upTo, 12), 1, 20) : 12;
-      openPanel('p-mult', 'Multiplication chart: click a top number to go DOWN its column', b => {
-        let t = '<table class="mc"><tr><td class="h">×</td>';
-        for (let k = 1; k <= N; k++) t += `<td class="h" data-c="${k}">${k}</td>`;
-        t += '</tr>';
-        for (let r = 1; r <= N; r++) { t += `<tr><td class="h" data-r="${r}">${r}</td>`; for (let k = 1; k <= N; k++) t += `<td data-rr="${r}" data-cc="${k}">${r * k}</td>`; t += '</tr>'; }
-        b.innerHTML = t + '</table>';
-        const cells = [...b.querySelectorAll('td[data-rr]')], heads = [...b.querySelectorAll('td.h')];
-        const clear = () => { cells.forEach(x => x.className = ''); heads.forEach(h => h.classList.remove('hh')); };
-        const head = (a, v) => { const h = b.querySelector(`td[data-${a}="${v}"]`); if (h) h.classList.add('hh'); };
-        const colAt = k => { cells.forEach(x => { if (+x.dataset.cc === k) x.className = 'col'; }); head('c', k); };
-        const rowAt = r => { cells.forEach(x => { if (+x.dataset.rr === r) x.className = 'row'; }); head('r', r); };
-        const hitAt = (r, k) => {
-          cells.forEach(y => { if (+y.dataset.cc === k && +y.dataset.rr <= r) y.className = 'col'; if (+y.dataset.rr === r && +y.dataset.cc <= k) y.className = 'row'; });
-          const x = cells.find(y => +y.dataset.rr === r && +y.dataset.cc === k); if (x) x.className = 'hit';
-          head('c', k); head('r', r);
-        };
-        b.querySelectorAll('td[data-c]').forEach(h => h.onclick = () => { clear(); colAt(+h.dataset.c); });
-        b.querySelectorAll('td[data-r]').forEach(h => h.onclick = () => { clear(); rowAt(+h.dataset.r); });
-        cells.forEach(x => x.onclick = () => { clear(); hitAt(+x.dataset.rr, +x.dataset.cc); });
-        if (c) {
-          const hit = nums(c.hit), col = int(c.col, 0), row = int(c.row, 0);
-          if (hit.length >= 2) hitAt(Math.round(hit[0]), Math.round(hit[1]));
-          else if (col && row) hitAt(row, col);
-          else { if (col) colAt(col); if (row) rowAt(row); }
-        }
-      }, 60, 40, c);
-    }],
+    // the kit chart (lessons/player/tk/multchart.js) unless ⚙ "New tools (beta)" is off
+    multchart: ['✖️ Times chart', cfg => (window.AwsajTK && window.AwsajTK.wants('multchart')) ? window.AwsajTK.open('multchart', cfg) : multChart(cfg)],
     // the kit number line (lessons/player/tk/numberline.js) unless ⚙ "New tools (beta)" is off
     numberline: ['📏 Number line', cfg => (window.AwsajTK && window.AwsajTK.wants('numberline')) ? window.AwsajTK.open('numberline', cfg) : numberLine(cfg)],
     tenframe: ['🔟 Ten frame', cfg => {

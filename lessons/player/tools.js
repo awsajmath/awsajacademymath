@@ -1198,5 +1198,7 @@
   if (!window.AwsajTK && document.readyState === 'loading') {
     const me = document.currentScript && document.currentScript.src;
     if (me) ['tk/tk.js', 'tk/numberline.js', 'tk/bundles.js', 'tk/decimalgrid.js'].forEach(f => document.write('<script src="' + me.replace(/tools\.js(\?.*)?$/, f) + '"><\/script>'));
+    // wave 1 part B: multiplication chart, array, equal groups, 2D shapes
+    if (me) ['tk/multchart.js', 'tk/array.js', 'tk/equalgroups.js', 'tk/shapes2d.js'].forEach(f => document.write('<script src="' + me.replace(/tools\.js(\?.*)?$/, f) + '"><\/script>'));
   }
 })();
