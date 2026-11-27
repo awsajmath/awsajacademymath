@@ -181,3 +181,71 @@ fin(L, {
     ],
 })
 wide3(L)
+
+
+# ---------- QA qw1 (27 Nov): visual / concrete support cards, warm-up teacher notes ----------
+from lessons import _gd as _lgd
+
+
+def _S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def b20(a, bar=False):                   # bond a + (20 - a) = 20
+    b = 20 - a
+    ten = f"{a % 10} + {b % 10} = 10" if a % 10 else f"{a} + {b} = 20: 2 full tens"
+    return _S([f"Put {a} red counters on 2 ten frames, filling the top frame first.", f"Fill every empty box with yellow counters.",
+               f"Count the yellow: {b}.", f"Both frames are full: {a} and {b} make 20."],
+              ([f"Draw a bar of 20 on top. Below, a part {a} and a part {b}."] if bar else [f"Draw 2 ten frames. Draw {a} red dots.", f"Draw yellow dots in the empty boxes: {b}."])
+              + [f"Use the bond to 10: {ten}."],
+              f"“20 is 2 full ten frames. The empty boxes show how many more to make 20.”",
+              [TFT(a, b)] + ([BM(20, [a, b])] if bar else []))
+
+
+def b10(a):
+    b = 10 - a
+    return _S([f"Put {a} red counters on a ten frame.", f"Fill the empty boxes with {b} yellow counters.", "The frame is full: 10."],
+              [f"Draw a ten frame with {a} dots. Count the empty boxes: {b}."], f"“{a} and {b} fill a ten frame, so they make 10.”",
+              [{"k": "tenframe", "count": a, "count2": b}, {"k": "fingers", "n": a}])
+
+
+for p, s in zip(L["prereq"], [b10(6), b10(2), b10(7)]): p["guide"] += _lgd(support=s)
+i1 = b20(16); i1["concrete"].insert(0, "First fill 1 frame: 6 red and 4 yellow make 10. Then put a full red frame on top: 16 and 4.")
+for p, s in zip(L["ido"], [i1, b20(13, True)]): p["guide"] += _lgd(support=s)
+t14 = _S(["Put 14 red counters on 2 ten frames.", "Count the empty boxes: 6.", "16 yellow will not fit: 14 + 16 needs 3 frames."],
+         ["Draw 2 ten frames with 14 dots. 6 boxes are empty, not 16."], "“Only 6 more fill the frames. 14 + 6 = 20, so 14 + 16 = 20 is false.”", [TFT(14, 6)])
+pat = b20(17); pat["concrete"] = ["Put 18 red and 2 yellow on 2 frames.", "Turn 1 red counter to yellow: 17 red, 3 yellow.", "Still 20: 1 less red, 1 more yellow."]
+for p, s in zip(L["wedo"], [b20(15), b20(18, True), t14, pat]): p["guide"] += _lgd(support=s)
+y4 = _S(["Put 5 red and 5 yellow on 1 ten frame: 10.", "Add a full frame of yellow: 5 red, 15 yellow: 20."], ["Draw 2 frames: 5 red dots, then 15 yellow dots."],
+        "“5 + 5 = 10. One part gets 1 more ten, so 5 + 15 = 20.”", [TFT(5, 15)])
+y6 = _S(["Put 11 red on 2 frames. Count the empty boxes: 9.", "So 11 + 9 makes 20. 11 + 8 is 19, 11 + 10 is 21."], ["Draw 2 frames with 11 dots. Count the empty boxes."],
+        "“1 + 9 = 10, so 11 + 9 = 20.”", [TFT(11, 9)])
+y7 = _S(["Build each one on 2 ten frames.", "Are both frames full? 10 + 10, 18 + 2, 15 + 5: yes. 13 + 6: 1 box empty."],
+        ["For each one, use the bond to 10: 0 + 10, 8 + 2, 5 + 5 make 10; 3 + 6 makes 9."], "“A bond to 20 fills both frames. 13 + 6 leaves 1 box empty: 19.”", [TFT(13, 6), TFT(18, 2)])
+y8 = _S(["Put 20 counters on 2 frames, 19 red and 1 yellow.", "Then 3 red and 17 yellow."], ["Draw a bar of 20 split into 19 and 1, then 3 and 17."],
+        "“20 = 19 + 1 means 20 is the same as 19 and 1. 3 + 7 = 10, so 3 + 17 = 20.”", [BM(20, [19, 1]), BM(20, [3, 17])])
+for p, s in zip(L["youdo"], [b20(12), b20(17), b20(10, True), y4, b20(16, True), y6, y7, y8]): p["guide"] += _lgd(support=s)
+for p, s in zip(L["exit"], [b20(15), b20(8, True)]): p["guide"] += _lgd(support=s)
+
+L["warm4_guides"] = [
+    _lgd(intro="In this box we count.", steps=["Touch each one once.", "Count: 1 to 8.", "Write 8."], point="The last number we say is how many.",
+         ell="Frame: “There are ___.”", tier2="Move each counter as you count.", watch="Counting one twice. Response: “Touch each one once.”", tools=[{"k": "counters", "n": 8}],
+         support=_S(["Put 8 counters in a line. Move each one as you count."], ["Draw a dot on each one as you count."], "“The last number tells how many: 8.”",
+                    [{"k": "counters", "n": 8}, {"k": "tenframe", "count": 8}])),
+    _lgd(intro="In this box we double 4.", steps=["Count 4 in one frame.", "Count 4 more in the other.", "4 and 4 make 8. Write 8."], point="Double means 2 groups the same: 4 and 4.",
+         ell="Frame: “Double 4 is ___.”", tier2="Show 4 fingers on each hand.", watch="Writing 4. Response: “Double means 2 of them.”", tools=[{"k": "tenframe", "count": 4, "count2": 4}],
+         support=_S(["Show 4 fingers on each hand.", "Count all the fingers: 8."], ["Draw 4 dots and 4 dots. Count them all."], "“Double 4 is 4 and 4 again: 8.”",
+                    [{"k": "fingers", "n": 8}, {"k": "tenframe", "count": 4, "count2": 4}])),
+    _lgd(intro="In this box we find the greater number.", steps=["Read 17 and 13.", "Both have 1 ten. 7 ones is more than 3 ones.", "Circle 17."],
+         point="Same tens, so the ones decide: 17 is greater.", ell="Frame: “17 is greater than 13.”", tier2="Find both on a number track.",
+         watch="Circling 13. Response: “Which comes later when we count?”", tools=[{"k": "compare", "a": 17, "b": 13}],
+         support=_S(["Build 17 and 13 on double ten frames. Compare the second frames: 7 and 3."], ["Number track 10 to 20: 17 is further right."],
+                    "“17 comes after 13 when we count, so 17 is greater.”", [{"k": "compare", "a": 17, "b": 13}, {"k": "numbertrack", "from": 10, "to": 20}])),
+    _lgd(intro="In this box we find the square.", steps=["Look at each shape.", "A square has 4 sides, all the same.", "Circle the square."],
+         point="A square has 4 straight sides, all the same length, and 4 corners.", ell="Frame: “This is a square. It has 4 sides.”", tier2="Trace each shape with a finger and count the sides.",
+         watch="Circling the triangle. Response: “Count the sides: 3 or 4?”", tools=[{"k": "shapes2d", "shapes": ["triangle", "circle", "square"], "show": ["sides"]}],
+         support=_S(["Hold a real square tile. Run a finger along each side: 4.", "Match it to the shape on the page."], ["Number the sides of each shape. The one with 4 equal sides is the square."],
+                    "“A square has 4 sides the same length.”", [{"k": "shapes2d", "shapes": ["triangle", "circle", "square"], "show": ["sides"]}])),
+]

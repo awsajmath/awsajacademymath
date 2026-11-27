@@ -25,3 +25,16 @@
 - [support] support cards on 20 problems + 4 warm4_guides; tools preloaded
 - [practice-level] warm-up ops are PK level (3 + 2, 8 − 5 difference with towers); none changed
 - 4 pages + Extra 2, audit 0, 0 FAIL.
+
+## K_Count_in_10s
+- [repeat] You Do 6 (test format) "10, 20, 30, ? Circle 31 / 40 / 50" repeated Check C (10, 20, 30, ? 31 or 40) -> "20, 30, 40, ?" choices 41 / 50 / 60, answer 50 (note and tool updated)
+- [support] support cards on 17 problems (I Do 1, We Do 3: earlier builder dropped 2 I Do + 1 We Do for the K cap) + 4 warm4_guides; tools preloaded
+- [practice-level] none needed (no operations in warm-ups)
+- note: only 1 I Do problem (brief asks 2-3); the earlier build removed them to hold the K 4-page cap (sheet is full). Kept. 4 pages + Extra 2, audit 0, 0 FAIL.
+
+## K_Count_within_20
+- [other] Warm-up box 2 "Count on: 6, 7, 8, ___" practised today's skill (counting on) -> "Circle the bigger number: 3 or 7" (compare); rotate line + warm tier2 updated
+- [picture-mismatch] Warm-up box 4 "4 apples and 2 apples" showed 6 apples in one row -> rows of 4 and 2
+- [support] support cards on 13 problems + 4 warm4_guides; tools preloaded (exit problems had no tools: support tools give track 16 to 20 and ten frames 10 + 5)
+- [practice-level] Warm-up 4 is 4 + 2 (PK level); none changed
+- note: lesson has 1 I Do, 2 We Do, 5 You Do (earlier build trimmed for the K cap). 4 pages + Extra 2, audit 0, 0 FAIL.

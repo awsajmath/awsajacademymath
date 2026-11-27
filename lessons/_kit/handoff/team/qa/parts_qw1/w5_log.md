@@ -24,3 +24,28 @@
 - [other] ccss is empty (counting back is a support lesson, not a K standard) -> left
 - math, wording checked: all answers correct
 - render: audit 0 missing, check_layout 0 FAIL, 4 pages + Extra 2
+
+## K_Count_in_coins
+- [repeat] warm-up box 4 "5, 10, 15, ? (16 or 20)" was the same item as Check B -> box 4 now "Circle the greater number" (4 or 7; compare numbers, last month); Rotate line and warm guide updated
+- [repeat] exit 2 (three 1 dh coins vs one 5 dh coin) was We Do 2 word for word, and exit 1 (three 10 dh = 30) was You Do 2's total -> exit 1 five 10 dh coins (50 dirhams), exit 2 two 5 dh coins vs four 1 dh coins (10 dirhams is more); notes and guide Exit updated
+- [teacher-notes] 3 check Points were labels ("Count in 10s.") -> say why (each step adds a whole ten / 5; the number on a coin is its value)
+- [support] support cards on 14 problems + 4 warm4_guides (notes here are plain _gd strings: card appended); tools preloaded (coins with the problem's exact coins, hundred square with the 5s / 10s counts shaded, bundles, compare mats); the 3 checks had no tools -> added
+- [practice-level] warm-up: count 8, triangle, 10 dh coin, 4 or 7 -> PK / early K level
+- [other] ccss empty -> left (money is not a K standard)
+- render: audit 0 missing, check_layout 0 FAIL, 4 pages + Extra 2
+
+## K_Describe_position_left_and_right
+- math (every move counted from the next square), pictures, wording checked: all correct
+- [support] support cards on 20 problems + 4 warm4_guides; tools preloaded (grid map track with the shapes, the shape to move and the goal square; number tracks with the start marker); exits got tools
+- [practice-level] warm-up: 2 + 2, triangle corners, 15, 8 − 2 -> within 10, PK / early K level
+- [layout-fill] Check B (5-square track) and Check C (4 cars) print small in the 3-column check row -> left (readable, no FAIL)
+- render: audit 0 missing, check_layout 0 FAIL, 4 pages + Extra 2
+
+## K_Find_a_half_of_a_quantity
+- [repeat] exit 1 "half of 8" repeated I Do (8 sweets) and You Do 7 (Tiny, half of 8); exit 2 "6 is half of ___" was You Do 8 word for word -> exit 1 "Find half of 20 counters" (2 rows of 10: 10), exit 2 "4 is half of ___" (8); notes and guide Exit updated
+- [omission] We Do 4 ("7 is half of ___") is slides only (Extra Practice PDF full) -> left: renderer's Extra cap (You Do 8 now fits again after the exit change)
+- [support] support cards on 18 problems + 4 warm4_guides (plain _gd strings: card appended); tools preloaded (equal groups 2 x the half, share bar models with the total, fingers / ten frames for the doubles); exits got tools
+- [practice-level] warm-up: count 6, rectangle, 13 or 16, double 5 -> within 10 / PK-K level
+- [layout-fill] You Do 1 cookies and Check A stars print small -> left (readable, no FAIL)
+- [other] ccss empty (halving is not a K standard) -> left
+- render: audit 0 missing, check_layout 0 FAIL, 4 pages + Extra 2
