@@ -17,7 +17,7 @@ WARM4 = [
     Wm(wq("Write the time.", clock(8, 20, r=96), "{B} a.m."), "8:20", "What time does the clock show? It is the morning.", "Time", "last week"),
     dict(q='<p class="big">58 + 26</p>', a="84", slide="58 + 26 = ___ (column method)", strand="Add 2-digit numbers",
          when="last term", calc=True),
-    Wm(wq("Complete.", None, "1/4 of 12 = {B}"), "3", "1/4 of 12 = ___", "Fractions", "last month"),
+    Wm(wq("Complete.", None, "1/4 of 12 = {B}"), "3", "One quarter of 12 = ___", "Fractions", "last month"),
 ]
 
 
@@ -178,3 +178,72 @@ attach(L, {
           "Read aloud.", "Writing 60 (used 100). Note it.", reveals="Checks the end and reads the arrow."),
     ],
 })
+
+
+# ---- 27 Nov (G2 gaps, half B): Visual / concrete support card on every problem; tools on every problem;
+# teacher wording and pre-loaded tools for each of the 4 warm-up boxes (defs/_g2b.py)
+from defs._g2b import S, sup, W as Wn, warm, NL, EQ, BUN, SHARE, COL, CLK, CNT, FB
+
+
+def _int(a, b, n):
+    s = (b - a) // n
+    return S([f"Lay a paper strip from {a} to {b} on the floor. Mark {n} equal gaps.", f"Share {b - a} into {n} equal gaps: {s} each.", f"Hop along in {s}s to check you reach {b}."],
+             [f"Draw the scale. Count the gaps: {n}.", f"{b - a} ÷ {n} = {s}."], "“Count the gaps, not the marks.”", [NL(a, b, s, labels="all"), SHARE(b - a, n, s)])
+
+
+def _arr(a, b, n, k, v=None):
+    s = (b - a) // n
+    v = v if v is not None else a + k * s
+    return S([f"Find what 1 gap is worth: {b - a} ÷ {n} = {s}.", f"Put a finger on {a}. Hop {k} gaps of {s}: {v}."],
+             [f"Draw the scale. Write {s}, {2 * s}, {3 * s} ... under the marks.", f"The arrow is at {v}."], f"“Each gap is {s}. Count the gaps to the arrow.”",
+             [NL(a, b, s, labels=[a, b], marks=[v]), SHARE(b - a, n, s)])
+
+
+sup(L, {
+    "prereq": [
+        S(["Share 10 rods (100) into 10 equal groups: 1 rod each.", "Each group is 10."], ["Draw a bar of 100 in 10 parts of 10."], "“100 shared into 10 is 10.”",
+          [SHARE(100, 10, 10), BUN(100)]),
+        S(["Hop on a number line in 20s: 20, 40, 60, 80."], ["Draw jumps of 20. Write the next number."], "“Each jump is 20.”", [NL(0, 100, 20, labels="all", marks=[80])]),
+        S(["Put a finger on 0. Count the marks in 10s to the box: 70."], ["Draw 0 to 100 in 10s. Fill the missing 70."], "“Each mark is 10 more.”",
+          [NL(0, 100, 10, labels="all", marks=[70])]),
+    ],
+    "ido": [_int(0, 100, 10), _arr(0, 100, 5, 3), _int(0, 200, 5)],
+    "wedo": [_int(0, 100, 4),
+             S(["Find what 1 gap is worth: 100 ÷ 10 = 10.", "Hop 3 gaps of 10: 30. Hop on to 8 gaps: 80."], ["Draw the scale. Write 10, 20 ... under the marks.", "The arrows are at 30 and 80."],
+               "“Each gap is 10. Count the gaps to each arrow.”", [NL(0, 100, 10, labels=[0, 100], marks=[30, 80]), SHARE(100, 10, 10)]),
+             _arr(100, 200, 10, 5),
+             S(["Count the gaps from 0 to 200: 10.", "200 ÷ 10 = 20: it counts in 20s, not 10s."], ["Draw the scale. Write 20, 40, 60 ... under the marks."],
+               "“Count the gaps. Each gap is 20.”", [NL(0, 200, 20, labels="all"), SHARE(200, 10, 20)])],
+    "youdo": [_int(0, 100, 2), _arr(0, 100, 10, 4),
+              S(["Count the gaps from 0 to 100: 5.", "100 ÷ 5 = 20. Write 20, 40, 60, 80 on the marks."], ["Draw the scale. Hop in 20s."], "“Each gap is 20.”",
+                [NL(0, 100, 20, labels="all"), SHARE(100, 5, 20)]),
+              _arr(0, 100, 4, 3), _arr(0, 200, 10, 6),
+              S(["Count the gaps from 0 to 100: 5.", "100 ÷ 5 = 20: it counts in 20s."], ["Draw the scale. Write 20, 40, 60, 80."], "“Count the gaps.”",
+                [NL(0, 100, 20, labels="all"), SHARE(100, 5, 20)]),
+              _arr(0, 200, 4, 3),
+              S(["Scale A: 0 to 100 in 10 gaps: each is 10. The arrow is at 50.", "Scale B: 0 to 200 in 10 gaps: each is 20. The arrow is at 100."],
+                ["Draw both scales. Write the numbers under the marks."], "“The arrows look the same, but the gaps are worth different amounts.”",
+                [NL(0, 100, 10, labels="all", marks=[50]), NL(0, 200, 20, labels="all", marks=[100])])],
+    "exit": [_int(0, 100, 5), _arr(0, 200, 5, 3)],
+})
+
+warm(L, [
+    Wn("In this box we find 10 × 5.", ["5 groups of 10.", "Count in 10s: 10, 20 ... 50.", "Write 50."], "10 × 5 is 5 tens: 50.", "Frame: “5 tens is ___.”",
+       "Give 5 rods of 10.", "Writing 15 (10 + 5). Response: “5 groups of 10. Count in 10s.”", [BUN(50), EQ(5, 10)],
+       S(["Lay out 5 rods. Count in 10s: 50."], ["Draw 5 sticks. Write 10, 20 ... 50."], "“5 tens is 50.”", [BUN(50)])),
+    Wn("In this box we read the time.", ["The short hand is just past 8.", "The long hand points to 4: count in 5s to 20.", "8:20 a.m."], "Count the minutes in 5s round the clock.",
+       "Frame: “It is 8:20 in the morning.”", "Use a real clock.", "Writing 4:40 (hands swapped). Response: “The short hand is the hour.”",
+       [CLK("8:20", digital=True, hands=True)],
+       S(["Set a toy clock to 8 o’clock. Move the long hand to 4: 5, 10, 15, 20."], ["Draw a clock. Write 5, 10, 15, 20 by 1 to 4."], "“20 minutes past 8 is 8:20.”",
+         [CLK("8:20", digital=True, hands=True)])),
+    Wn("In this box we add 58 and 26.", ["Ones: 8 + 6 = 14.", "Exchange 10 ones for 1 ten. Write 4.", "Tens: 5 + 2 + 1 = 8. Write 84."],
+       "14 ones is 1 ten and 4 ones, so the tens get 1 more.", "Frame: “14 ones is 1 ten and 4 ones.”", "Build both numbers with base 10.",
+       "Writing 714 or 74. Response: “14 ones: exchange 10 for 1 ten.”", [COL("+", 58, 26)],
+       S(["Build 58 and 26. Put the ones together: 14. Swap 10 for 1 rod.", "Count: 8 tens and 4 ones."], ["Draw sticks and dots. Circle 10 dots: 1 new ten. 84."],
+         "“10 ones make 1 ten.”", [BUN(84), COL("+", 58, 26)])),
+    Wn("In this box we find one quarter of 12.", ["Share 12 into 4 equal groups.", "Count one group: 3.", "Write 3."], "One quarter is 1 of 4 equal parts.",
+       "Frame: “One quarter of 12 is ___.”", "Share 12 counters onto 4 plates.", "Writing 8 (12 − 4). Response: “Quarter means share into 4.”",
+       [SHARE(12, 4, 3), CNT(12, 3)],
+       S(["Share 12 counters onto 4 plates.", "Count one plate: 3."], ["Draw a bar of 12 in 4 equal parts. Write 3 in each."], "“Share into 4. Take 1 part.”",
+         [SHARE(12, 4, 3), FB(4, 1)])),
+])

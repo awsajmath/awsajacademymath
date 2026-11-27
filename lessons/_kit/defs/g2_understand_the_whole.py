@@ -213,3 +213,79 @@ L["ido"][-1]["sheet"] = False
 
 # R7 (page cap: I Do 2 is taught on the slides only too)
 L["ido"][1]["sheet"] = False
+
+
+# ---- 27 Nov (G2 gaps, half B): Visual / concrete support card on every problem; tools on every problem;
+# teacher wording and pre-loaded tools for each of the 4 warm-up boxes (defs/_g2b.py)
+from defs._g2b import S, sup, W, warm, NL, EQ, BUN, FB, PWM, CNT, MONEY, COL, SH2
+
+_NM = {2: "halves", 3: "thirds", 4: "quarters", 5: "fifths", 6: "sixths", 7: "sevenths", 8: "eighths", 9: "ninths", 10: "tenths"}
+
+
+def _all(d):
+    return S([f"Fold a paper strip into {d} equal parts.", f"Colour every part: {d} out of {d}.", "The whole strip is coloured: 1 whole."],
+             [f"Draw a bar in {d} equal parts. Shade them all."], f"“{d} {_NM[d]} is 1 whole.”", [FB(d, d)])
+
+
+def _more(n, d):
+    m = d - n
+    return S([f"Fold a strip into {d} equal parts. Colour {n}.", f"Count the parts still white: {m}.", f"{n} {_NM[d]} and {m} {_NM[d]} make 1 whole."],
+             [f"Draw a bar in {d} parts. Shade {n}. Shade the rest in another colour: {m}."], f"“{n} and {m} make {d}: the whole.”", [FB(d, n), PWM(d, [n, "?"], answer=m)])
+
+
+def _rest(n, d, what, c1, c2):
+    m = d - n
+    return S([f"Count out {d} {what}: {n} {c1}, {m} {c2}.", f"{m} out of {d} are {c2}."], [f"Draw {d} circles. Colour {n} {c1}. The rest are {c2}: {m}."],
+             f"“The whole is all {d}. {m} {_NM[d]} are {c2}.”", [FB(d, n), CNT(d)])
+
+
+sup(L, {
+    "prereq": [
+        S(["Cut out the parts. Lay one on top of another.", "They do not match: not equal."], ["Draw the shape. Measure each part with a ruler."], "“Equal parts match exactly.”",
+          [FB(3, 0)]),
+        S(["Fold a strip into 5 equal parts. Colour 3.", "3 out of 5 parts: 3 fifths."], ["Draw a bar in 5 parts. Shade 3."], "“3 of 5 equal parts is 3 fifths.”", [FB(5, 3)]),
+        S(["Fold a strip into 7 parts. Colour 2.", "The top number counts the shaded parts: 2."], ["Draw the fraction. Label the top: parts we have. The bottom: parts in the whole."],
+          "“The numerator is the top number.”", [FB(7, 2)]),
+    ],
+    "ido": [_all(3), _more(4, 9),
+            S(["Fold strips for each fraction. Shade the top number of parts.", "3 thirds, 4 quarters, 8 eighths: every part shaded."],
+              ["Draw a bar for each one. Circle the bars that are full."], "“Top and bottom the same: 1 whole.”", [FB(3, 3), FB(4, 4), FB(8, 8)])],
+    "wedo": [_more(2, 6),
+             S(["Fold a strip into 5 parts. Colour 2.", "The rest is 3 parts: 3 fifths."], ["Draw the part-whole: whole 1, parts 2 fifths and ?."], "“2 fifths and 3 fifths make 1 whole.”",
+               [FB(5, 2), PWM(5, [2, "?"], answer=3)]),
+             S(["Cut 2 same-size paper squares. Fold each into 4 equal parts a different way.", "Cut out 1 part of each. Lay them on top: the same amount."],
+               ["Draw both squares. Shade 1 quarter of each."], "“Same-size wholes, same fraction: the same amount.”", [FB(4, 1, bars=2), SH2(["square"])]),
+             _rest(3, 7, "crayons", "blue", "red")],
+    "youdo": [_all(6), _more(2, 5),
+              S(["Fold strips for each fraction. Shade the top number of parts.", "2 halves, 9 ninths, 10 tenths: every part shaded."],
+                ["Draw a bar for each one. Circle the bars that are full."], "“Top and bottom the same: 1 whole.”", [FB(2, 2), FB(9, 9), FB(10, 10)]),
+              S(["Fold a strip in 4. Colour 3. 1 part is white: 1 quarter.", "Fold a strip in 9. Colour 7. 2 parts are white: 2 ninths."],
+                ["Draw both bars. Shade the given parts. Count the white parts."], "“Count the parts left to make 1 whole.”", [FB(4, 3), FB(9, 7)]),
+              S(["Fold a strip into 10 parts. Colour 2, then 1 more.", "7 parts are white: 7 tenths."], ["Draw the part-whole: 2 tenths, ?, 1 tenth make 1 whole. 10 − 2 − 1 = 7."],
+                "“All the parts make 10 tenths.”", [FB(10, 3), PWM(10, [2, "?", 1], answer=7)]),
+              S(["Fold one square in 4 and one in 3. Cut out 1 part of each.", "Lay them on top: the third is bigger."], ["Draw both. Shade 1 part of each. Compare."],
+                "“1 quarter and 1 third are not the same amount.”", [FB(4, 1), FB(3, 1)]),
+              _rest(4, 9, "pencils", "red", "green"),
+              S(["Fold a strip into 4 parts. Colour all 4.", "The whole strip is coloured: 1 whole, not less."], ["Draw a bar in 4 parts. Shade all 4."], "“4 quarters is 1 whole.”",
+                [FB(4, 4)])],
+    "exit": [_all(5), _more(2, 5)],
+})
+
+warm(L, [
+    W("In this box we find 10 × 7.", ["7 groups of 10.", "Count in 10s: 10, 20 ... 70.", "Write 70."], "10 × 7 is 7 tens: 70.", "Frame: “7 tens is ___.”",
+      "Give 7 rods of 10.", "Writing 17 (10 + 7). Response: “7 groups of 10. Count in 10s.”", [BUN(70), EQ(7, 10)],
+      S(["Lay out 7 rods. Count in 10s: 70."], ["Draw 7 sticks. Write 10, 20 ... 70."], "“7 tens is 70.”", [BUN(70)])),
+    W("In this box we subtract 35 from 83.", ["Ones: 3 take 5? Not enough.", "Exchange 1 ten: 13 − 5 = 8.", "Tens: 7 − 3 = 4. Write 48."],
+      "When there are not enough ones, exchange 1 ten for 10 ones.", "Frame: “I exchange 1 ten for 10 ones.”", "Build 83 with base 10.",
+      "Writing 52 (5 − 3). Response: “We take 5 from 3: not enough. Exchange.”", [COL("-", 83, 35)],
+      S(["Build 83. Swap 1 rod for 10 cubes.", "Take away 3 rods and 5 cubes. 48 is left."], ["Draw 8 sticks and 3 dots. Cross out 1 stick, draw 10 dots."],
+        "“Not enough ones: exchange a ten.”", [BUN(83), COL("-", 83, 35)])),
+    W("In this box we count the money.", ["Start with 50.", "Count on: 75, 85.", "Write 85 dirhams."], "Count the biggest coins first, then count on.",
+      "Frame: “There are ___ dirhams.”", "Real coins. Touch each one as you count.", "Writing 3 (coins). Response: “Read the value on each coin.”", [MONEY(coins=[50, 25, 10])],
+      S(["Lay out 50, 25 and 10 dh.", "Count on: 50, 75, 85."], ["Draw the coins. Jump on a number line: 50, 75, 85."], "“Big coins first. Count on.”",
+        [MONEY(coins=[50, 25, 10]), NL(0, 90, 5, labels=[0, 50, 75, 85], marks=[50, 75, 85])])),
+    W("In this box we count the sides of a pentagon.", ["Put a dot on one side.", "Count each side once.", "Stop at the dot: 5."], "A pentagon has 5 straight sides.",
+      "Frame: “A pentagon has ___ sides.”", "Trace each side of a pentagon card with a finger.", "Counting a side twice. Response: “Mark where you start.”",
+      [SH2(["pentagon"])],
+      S(["Make a pentagon with 5 straws. Count the straws."], ["Draw a pentagon. Tick each side."], "“5 sides: a pentagon.”", [SH2(["pentagon"])])),
+])
