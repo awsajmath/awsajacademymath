@@ -283,3 +283,6 @@ L["warm4_guides"] = [
                    ["Count the parts in A (4) and B (2).", "4 equal parts, 1 shaded: a quarter."], "“A quarter is 1 of 4 equal parts.”",
                    [{"k": "fractionbar", "den": 4, "shaded": 1}, {"k": "fractionbar", "den": 2, "shaded": 1}])),
 ]
+
+# warm-up notes: render_site reads each warm4 box guide
+for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g

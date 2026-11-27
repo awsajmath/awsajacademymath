@@ -307,3 +307,6 @@ L["warm4_guides"] = [
         support=S(["Build 67 and 76 with rods and cubes.", "Line up the rods.", "76 has 1 more rod."], ["Draw both as tens and ones.", "Circle the number with more tens."],
                   "“7 tens is more than 6 tens. 67 &lt; 76.”", [{"k": "bundles", "tens": 6, "ones": 7}, {"k": "compare", "a": 67, "b": 76}])),
 ]
+
+# warm-up notes: render_site reads each warm4 box guide
+for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g

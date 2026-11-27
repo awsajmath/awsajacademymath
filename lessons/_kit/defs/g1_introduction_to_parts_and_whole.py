@@ -257,3 +257,6 @@ L["warm4_guides"] = [
        support=SUP(["Use a paper pentagon.", "Put a counter on each corner.", "Count the counters: 5."], ["Dot each corner on the picture.", "Count the dots: 5."],
                    "“A vertex is a corner. Dot each one once.”", [{"k": "shapes2d", "shape": "pentagon", "show": ["vertices"]}])),
 ]
+
+# warm-up notes: render_site reads each warm4 box guide
+for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g

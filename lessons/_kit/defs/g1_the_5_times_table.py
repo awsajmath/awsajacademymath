@@ -225,3 +225,5 @@ L["warm4_guides"] = [
         ell="Frame: “2 rows of 3 is ___.”", tier2="Put counters on the array.", watch="Writing 5 (2 + 3). Response: “2 rows, 3 in each row.”",
         tools=[{"k": "array", "rows": 2, "cols": 3}], support=_s(["Put out 2 rows of 3 counters.", "Count row by row: 3, 6."], ["Draw 2 rows of 3 dots.", "Ring each row."], "“2 rows of 3 is 6.”", [{"k": "array", "rows": 2, "cols": 3}, {"k": "equalgroups", "groups": 2, "each": 3, "total": 6}])),
 ]
+
+for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g

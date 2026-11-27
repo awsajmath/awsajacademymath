@@ -406,3 +406,6 @@ L["warm4_guides"] = [
         support=S(["Make the shape with 5 sticks.", "Touch each stick and count.", "5 sticks: 5 sides."], ["Draw the shape.", "Number each side 1 to 5."],
                   "“Each straight line is 1 side.”", [{"k": "shapes2d", "shape": "pentagon", "show": ["sides"]}])),
 ]
+
+# warm-up notes: render_site reads each warm4 box guide
+for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g

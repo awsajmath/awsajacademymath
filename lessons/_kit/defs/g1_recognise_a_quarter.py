@@ -304,3 +304,6 @@ L["warm4_guides"] = [
           support=S(["Take 6 bundles of 10 straws.", "Take away 2 bundles.", "Count in tens: 40."], ["Draw 6 sticks.", "Cross out 2.", "Count in tens: 10, 20, 30, 40."],
                     "“6 tens take away 2 tens leaves 4 tens.”", [{"k": "bundles", "tens": 6, "ones": 0}])),
 ]
+
+# warm-up notes: render_site reads each warm4 box guide
+for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g

@@ -57,53 +57,53 @@ L = dict(
              high=dict(q=f'“I have 6 straight sides.” What shape am I?{choices(["triangle", "hexagon"])}', a="hexagon", slide="I have 6 straight sides. Triangle or hexagon?")),
     ],
     prereq=[
-        dict(q=f'How many tens and ones in 45?<div class="vis">{b10(45, s=10)}</div><p class="frame">{BOX} tens</p><p class="frame">{BOX} ones</p>', a="4 tens 5 ones", slide="45 = ___ tens ___ ones"),
-        dict(q=f'What number is the arrow pointing to?<div class="vis">{nl(30, 40, 10, labels="ends", arrows=[(33, "")], W=460, fs=20)}</div><p class="frame">It is {BOX}</p>', a="33",
-             slide="30 to 40 in 1s. What number is the arrow pointing to?"),
+        dict(q=f'Write the tens and ones in 45.<div class="vis">{b10(45, s=10)}</div><p class="frame">{BOX} tens</p><p class="frame">{BOX} ones</p>', a="4 tens 5 ones", slide="45 = ___ tens ___ ones"),
+        dict(q=f'Write the number the arrow points to.<div class="vis">{nl(30, 40, 10, labels="ends", arrows=[(33, "")], W=360, fs=28)}</div><p class="frame">It is {BOX}</p>', a="33",
+             slide="30 to 40 in 1s. Write the number the arrow points to."),
         dict(q=f'Circle the <b>greater</b> number.<div class="vis">{row_lab([(b10(14, s=10), "14"), (b10(20, s=10), "20")], gap=50)}</div>{choices([14, 20])}', a="20",
              slide="14 and 20. Circle the greater number."),
     ],
     intro=dict(
-        vocab=[("compare", "look at which is more"), ("greater than (&gt;)", "more"), ("less than (&lt;)", "fewer")],
+        vocab=[("compare", "look at which is more"), ("greater than (>)", "more"), ("less than (<)", "fewer")],
         svg=tabs(63, 36),
         rule="Compare the tens first. If the tens are the same, compare the ones. The open side faces the greater number.",
-        stem="___ is greater than ___. ___ &gt; ___",
+        stem="___ is greater than ___. ___ > ___",
     ),
     ido=[
-        dict(prompt=SYM, svg=tabs(65, 25), work=eq("65 {S} 25"), a="65 &gt; 25",
+        dict(prompt=SYM, svg=tabs(65, 25), work=eq("65 {S} 25"), a="65 > 25",
              notes="SAY: 'Look at the tens column only. 6 tens and 2 tens.' THINK ALOUD: '6 tens is more, so 65 is greater. I do not need the ones.' Write &gt;; trace the open side towards 65."),
-        dict(prompt="Tiny says: “18 is greater than 81, because 8 ones is more than 1 one.” True or false?", svg=tabs(18, 81), work=TF + eq("81 {S} 18"),
-             a="False. 81 has 8 tens, 18 has 1 ten. 81 &gt; 18.",
+        dict(prompt="Tiny says: “18 is greater than 81, because 8 ones is more than 1 one.” Circle True or False.", svg=tabs(18, 81), work=TF + eq("81 {S} 18"),
+             a="False. 81 has 8 tens, 18 has 1 ten. 81 > 18.",
              notes="ASK: 'What did Tiny compare?' (the ones). SAY: 'We compare the tens first. 8 tens is more than 1 ten.' Write 81 &gt; 18."),
     ],
     wedo=[
-        dict(prompt="Find 41 and 38 on the number line. Compare them.", svg=nl(35, 45, 10, labels="all", dots=[41, 38], **W), work=ph(41, 38),
-             a="41 is greater than 38. 41 &gt; 38",
+        dict(prompt="Find 41 and 38 on the number line. Compare them.", svg=nl(35, 45, 10, labels="all", dots=[41, 38], W=520, fs=30), work=ph(41, 38),
+             a="41 is greater than 38. 41 > 38",
              notes="ASK: 'Which is further along?' Partners point, then say: '41 is greater than 38.' Then write it."),
-        dict(prompt=SYM, work=eqs("47 {S} 91", "47 {S} 39", "47 {S} 45"), a="47 &lt; 91 · 47 &gt; 39 · 47 &gt; 45",
+        dict(prompt=SYM, work=eqs("47 {S} 91", "47 {S} 39", "47 {S} 45"), a="47 < 91 · 47 > 39 · 47 > 45",
              notes="ASK for each: 'Tens first. Same tens? Then the ones.' For 47 and 45: 'Same tens, so compare the ones: 7 and 5.' Choral after each."),
-        dict(prompt=SYM, svg=tabs(54, 52), work=eq("54 {S} 52"), a="54 &gt; 52",
+        dict(prompt=SYM, svg=tabs(54, 52), work=eq("54 {S} 52"), a="54 > 52",
              notes="ASK: 'Are the tens the same?' (yes). 'Then what do we compare?' (the ones: 4 and 2). Cold call: '54 is greater than 52.'"),
-        dict(prompt=SYM, work=eqs("60 + 7 {S} 87", "5 tens 1 one {S} 2 tens 8 ones"), a="67 &lt; 87 · 51 &gt; 28",
+        dict(prompt=SYM, work=eqs("60 + 7 {S} 87", "5 tens 1 one {S} 2 tens 8 ones"), a="67 < 87 · 51 > 28",
              notes="SAY: 'First work out the number.' ASK: '60 + 7 is?' (67). '5 tens 1 one is?' (51). Partners write the symbol, then share."),
     ],
     youdo=[
-        dict(stars=1, prompt="Find 27 and 23 on the number line. Compare them.", svg=nl(20, 30, 10, labels="all", dots=[27, 23], **W), work=ph(27, 23),
+        dict(stars=1, prompt="Find 27 and 23 on the number line. Compare them.", svg=nl(20, 30, 10, labels="all", dots=[27, 23], W=520, fs=30), work=ph(27, 23),
              a="27 is greater than 23."),
-        dict(stars=1, prompt="Circle the words.", work=ph(31, 34) + ph(16, 6) + ph(70, 17), a="less than · greater than · greater than"),
-        dict(stars=1, prompt=SYM, work=eqs("56 {S} 65", "71 {S} 70", "40 {S} 40"), a="56 &lt; 65 · 71 &gt; 70 · 40 = 40"),
-        dict(stars=2, prompt=SYM, work=eqs("19 {S} 90", "8 tens {S} 9 ones", "30 ones {S} 3 tens"), a="19 &lt; 90 · 80 &gt; 9 · 30 = 30"),
+        dict(stars=1, prompt="Circle the words that make each one true.", work=ph(31, 34) + ph(16, 6) + ph(70, 17), a="less than · greater than · greater than"),
+        dict(stars=1, prompt=SYM, work=eqs("56 {S} 65", "71 {S} 70", "40 {S} 40"), a="56 < 65 · 71 > 70 · 40 = 40"),
+        dict(stars=2, prompt=SYM, work=eqs("19 {S} 90", "8 tens {S} 9 ones", "30 ones {S} 3 tens"), a="19 < 90 · 80 > 9 · 30 = 30"),
         dict(stars=2, prompt="Write a number to make each one true. Some have more than one answer.", work=eqs("forty-eight &gt; {S}", "{S} &lt; 15", "6 tens = {S}"),
              a="Any number less than 48 · Any number less than 15 · 60"),
-        dict(stars=2, wide=True, prompt=SYM, work=eqs("50 {S} 50 + 7", "40 + 5 {S} 45", "10 + 20 {S} 10 + 16"), a="50 &lt; 57 · 45 = 45 · 30 &gt; 26"),
-        dict(stars=3, prompt="“I am greater than 32 and less than 35.” What number could I be?", svg=nl(30, 40, 10, labels="all", **W),
+        dict(stars=2, wide=True, prompt=SYM, work=eqs("50 {S} 50 + 7", "40 + 5 {S} 45", "10 + 20 {S} 10 + 16"), a="50 < 57 · 45 = 45 · 30 > 26"),
+        dict(stars=3, prompt="“I am greater than 32 and less than 35.” Write the numbers I could be.", svg=nl(30, 40, 10, labels="all", **W),
              work=eq("I could be {S} or {S}."), a="33 or 34"),
-        dict(stars=3, prompt="Tiny says: “2 tens and 13 ones is less than 3 tens.” True or false?", work=TF + lines(1),
-             a="False. 2 tens and 13 ones is 33. 33 &gt; 30."),
+        dict(stars=3, prompt="Tiny says: “2 tens and 13 ones is less than 3 tens.” Circle True or False.", work=TF + lines(1),
+             a="False. 2 tens and 13 ones is 33. 33 > 30."),
     ],
     exit=[
-        dict(wide=True, prompt=SYM, work=eqs("93 {S} 39", "62 {S} 69"), a="93 &gt; 39 · 62 &lt; 69"),
-        dict(wide=True, prompt="Which is greater: 9 tens or 9 ones?", work=choices(["9 tens", "9 ones"]) + eq("{S} &gt; {S}"), a="9 tens. 90 &gt; 9"),
+        dict(wide=True, prompt=SYM, work=eqs("93 {S} 39", "62 {S} 69"), a="93 > 39 · 62 < 69"),
+        dict(wide=True, prompt="Circle the greater amount: 9 tens or 9 ones.", work=choices(["9 tens", "9 ones"]) + eq("{S} &gt; {S}"), a="9 tens. 90 > 9"),
     ],
 )
 
@@ -115,7 +115,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> the open side of &lt; and &gt; faces the greater number. Read every symbol aloud as words.</div>
 <h4>Key model</h4><p>A short number line (further right is greater) and Tens | Ones tables side by side.</p>
 <h4>Avoid</h4><p>Comparing the ones first. Calling the symbols “the alligator” without the words.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: shape, add, estimate, money.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: shape, add, number line, money.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>45 is 4 tens and 5 ones.</li><li>Read a 30 to 40 line in 1s: 33.</li><li>14 &lt; 20 with base 10.</li></ul>
 <div class="dnm"><b>Gate:</b> if students cannot split a number into tens and ones, build it with rods and cubes before comparing.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>compare</b> = look at which is more</li><li><b>greater than (&gt;)</b> = more</li><li><b>less than (&lt;)</b> = fewer</li></ul>
@@ -212,9 +212,116 @@ L["warm4"] = [
     dict(q=f'Circle the shape with 4 sides.<div class="vis">{shape_row(["triangle", "circle", "square"], s=70)}</div>', a="the square (on the right)",
          slide="Circle the shape with 4 sides.", strand="Shape", when="last term", calc=False),
     dict(q='<p class="big">9 + 4 =</p>', a="13", slide="9 + 4 = ___", strand="Add", when="fluency", calc=True),
-    dict(q=f'Is 38 closer to 30 or 40?<div class="vis">{nl(30, 40, 10, labels=[30, 35, 38, 40], W=420, fs=20)}</div>{choices([30, 40])}', a="40",
-         slide="Is 38 closer to 30 or 40?", strand="Number line", when="last week", calc=False),
-    dict(q=f'How much money?{coins_svg([10, 10, 5], grade="Grade 1")}<p class="frame">{BOX} dh</p>', a="25 dh", slide="How much money? 10 dh, 10 dh, 5 dh.",
+    dict(q=f'Circle the ten that 38 is closer to.<div class="vis">{nl(30, 40, 10, labels=[30, 35, 38, 40], W=380, fs=28)}</div>{choices([30, 40])}', a="40",
+         slide="Circle the ten that 38 is closer to: 30 or 40.", strand="Number line", when="last week", calc=False),
+    dict(q=f'Count the money.{coins_svg([10, 10, 5], grade="Grade 1")}<p class="frame">{BOX} dh</p>', a="25 dh", slide="Count the money: 10 dh, 10 dh, 5 dh.",
          strand="Money", when="last month", calc=False),
 ]
 L["student_intro"] = "In this lesson we will compare 2 numbers. We will use &lt;, &gt; and =."
+
+
+# ---------- 26 Nov (Tim, HANDOFF 1, 2, 3): tools on every problem, support card on every problem, warm-up guides ----------
+def _settools(p, tools):
+    import json as _j, html as _h
+    new = f'<div class="gtools" data-tools="{_h.escape(_j.dumps(tools))}"></div>'
+    g = p.get("guide", "")
+    p["guide"] = re.sub(r'^<div class="gtools" data-tools="[^"]*"></div>', lambda m: new, g, 1) if g.startswith('<div class="gtools"') else new + g
+
+
+def _sup(p, concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    p["guide"] = p.get("guide", "") + _gd0(support=d)
+
+
+B = lambda n: {"k": "bundles", "tens": n // 10, "ones": n % 10}
+CM = lambda a, b: {"k": "compare", "a": a, "b": b}
+PV = lambda n: {"k": "pvchart", "cols": ["T", "O"], "digits": n}
+
+
+def _c(a, b):
+    rel = "greater than" if a > b else ("less than" if a < b else "equal to")
+    same = a // 10 == b // 10
+    lo, hi = min(a, b) // 10 * 10, (max(a, b) // 10 + 1) * 10
+    return dict(concrete=[f"Build {a} and {b} with rods and cubes.", "Count the rods in each." + (" Same rods: count the cubes." if same else ""),
+                          f"{'More cubes' if same else 'More rods'} is greater."],
+                visual=[f"Mark {a} and {b} on a number line {lo} to {hi}.", "The one further right is greater."],
+                say=f"“{a} is {rel} {b}.” {'The tens are the same, so we compare the ones.' if same else 'We compare the tens first.'}",
+                tools=[CM(a, b), B(a), B(b), {"k": "numberline", "from": lo, "to": hi, "step": 1 if hi - lo <= 20 else 10, "labels": "all" if hi - lo <= 20 else "ends", "marks": [a, b]}])
+
+
+_settools(L["prereq"][0], [B(45), PV(45)])
+_sup(L["prereq"][0], concrete=["Build 45 with rods and cubes.", "Count the rods: 4 tens. Count the cubes: 5 ones."], visual=["Write 45 in a tens and ones chart.", "4 under T, 5 under O."],
+     say="“The first digit tells the tens.”", tools=[B(45), PV(45)])
+_settools(L["prereq"][1], [{"k": "numberline", "from": 30, "to": 40, "labels": "ends", "marks": [{"at": 33, "show": "?"}], "answer": 33}])
+_sup(L["prereq"][1], concrete=["Make a track of 10 cubes from 30 to 40.", "Count on 1 cube at a time: 31, 32, 33."], visual=["Write every number under the marks.", "Read the mark under the arrow: 33."],
+     say="“Each interval is 1. Count on from 30.”", tools=[{"k": "numberline", "from": 30, "to": 40, "labels": "ends", "marks": [{"at": 33, "show": "?"}], "answer": 33}, {"k": "numbertrack", "from": 30, "to": 40, "marker": 30}])
+_settools(L["prereq"][2], [CM(14, 20), B(14), B(20)])
+_sup(L["prereq"][2], **_c(14, 20))
+_settools(L["ido"][0], [CM(65, 25), PV(65), PV(25)])
+_sup(L["ido"][0], **_c(65, 25))
+_settools(L["ido"][1], [CM(81, 18), B(18), B(81)])
+_sup(L["ido"][1], **_c(81, 18) | dict(say="“81 has 8 tens. 18 has 1 ten. Tiny compared the ones first, so Tiny is wrong.”"))
+_settools(L["wedo"][0], [{"k": "numberline", "from": 35, "to": 45, "labels": "all", "marks": [38, 41]}, CM(41, 38)])
+_sup(L["wedo"][0], **_c(41, 38))
+_settools(L["wedo"][1], [CM(47, 91), CM(47, 39), CM(47, 45)])
+_sup(L["wedo"][1], concrete=["Build 47 with rods and cubes.", "Build 91, 39 and 45 one at a time next to it.", "Compare the rods first, then the cubes."],
+     visual=["Mark 39, 45, 47 and 91 on a 0 to 100 line.", "Further right is greater."], say="“Tens first. Same tens? Then the ones.”",
+     tools=[CM(47, 91), CM(47, 39), CM(47, 45), {"k": "numberline", "from": 30, "to": 100, "step": 10, "labels": "all", "marks": [39, 45, 47, 91]}])
+_settools(L["wedo"][2], [CM(54, 52), PV(54), PV(52)])
+_sup(L["wedo"][2], **_c(54, 52))
+_settools(L["wedo"][3], [CM(67, 87), CM(51, 28), B(67), B(51)])
+_sup(L["wedo"][3], concrete=["Build 60 + 7: 6 rods and 7 cubes: 67. Build 87.", "Build 5 tens 1 one: 51. Build 2 tens 8 ones: 28.", "Compare the rods."],
+     visual=["Write the number above each part first: 67, 51, 28.", "Then compare tens first."], say="“Work out the number first. Then compare.”", tools=[CM(67, 87), CM(51, 28), B(67), B(51)])
+_settools(L["youdo"][0], [{"k": "numberline", "from": 20, "to": 30, "labels": "all", "marks": [23, 27]}, CM(27, 23)])
+_sup(L["youdo"][0], **_c(27, 23))
+_settools(L["youdo"][1], [CM(31, 34), CM(16, 6), CM(70, 17)])
+_sup(L["youdo"][1], concrete=["Build each pair with rods and cubes.", "6 has no rods. 70 has 7 rods, 17 has 1 rod."], visual=["Write each pair in a tens and ones chart.", "Compare the tens column first."],
+     say="“Tens first. 16 has 1 ten, 6 has no tens.”", tools=[CM(31, 34), CM(16, 6), CM(70, 17)])
+_settools(L["youdo"][2], [CM(56, 65), CM(71, 70), CM(40, 40)])
+_sup(L["youdo"][2], **_c(56, 65) | dict(ideas="71 and 70: same tens, 1 one more. 40 and 40: equal."))
+_settools(L["youdo"][3], [CM(19, 90), CM(80, 9), CM(30, 30)])
+_sup(L["youdo"][3], concrete=["Build 8 tens (8 rods) and 9 ones (9 cubes).", "Build 30 ones and swap each 10 cubes for a rod: 3 rods."], visual=["Write the number for each part: 80 and 9, 30 and 30.", "Compare."],
+     say="“Write the number first. 8 tens is 80.”", tools=[CM(19, 90), B(80), {"k": "bundles", "tens": 0, "ones": 30}])
+_settools(L["youdo"][4], [{"k": "numberline", "from": 0, "to": 60, "step": 10, "labels": "all", "marks": [15, 48, 60]}, B(48)])
+_sup(L["youdo"][4], concrete=["Build 48 with rods and cubes. Take some away: any number left is less.", "Build 6 rods: 60."], visual=["Mark 48 on a number line. Any mark to the left is less.", "Mark 15. Pick a number before it."],
+     say="“Many answers can be right. Check: is it true?”", tools=[{"k": "numberline", "from": 0, "to": 60, "step": 10, "labels": "all", "marks": [15, 48, 60]}, B(48)])
+_settools(L["youdo"][5], [CM(50, 57), CM(45, 45), CM(30, 26)])
+_sup(L["youdo"][5], concrete=["Build each side with rods and cubes.", "50 + 7: 5 rods and 7 cubes: 57.", "10 + 16: 1 rod, then 1 rod and 6 cubes: 26."],
+     visual=["Write each side's total above it.", "Then compare the 2 totals."], say="“Work out each side first.”", tools=[CM(50, 57), CM(45, 45), CM(30, 26)])
+_settools(L["youdo"][6], [{"k": "numberline", "from": 30, "to": 40, "labels": "all", "marks": [32, 35]}])
+_sup(L["youdo"][6], concrete=["Put counters on 32 and 35 on a number track.", "Point to the boxes between them: 33, 34."], visual=["Shade from 32 to 35 on the number line.", "The marks between are the answers."],
+     say="“Greater than 32 means after 32. Less than 35 means before 35.”", tools=[{"k": "numberline", "from": 30, "to": 40, "labels": "all", "marks": [32, 35]}, {"k": "numbertrack", "from": 30, "to": 40}])
+_settools(L["youdo"][7], [{"k": "bundles", "tens": 2, "ones": 13}, CM(33, 30)])
+_sup(L["youdo"][7], concrete=["Build 2 rods and 13 cubes.", "Swap 10 cubes for 1 rod: 3 rods and 3 cubes, 33.", "Build 3 tens: 30. 33 is more."],
+     visual=["Draw 2 sticks and 13 dots. Ring 10 dots: a new stick.", "Write 33 and 30. Compare."], say="“10 ones make a ten. 33 is greater than 30, so it is False.”",
+     tools=[{"k": "bundles", "tens": 2, "ones": 13}, CM(33, 30)])
+_settools(L["exit"][0], [CM(93, 39), CM(62, 69)])
+_sup(L["exit"][0], **_c(93, 39) | dict(ideas="62 and 69: same tens, so compare the ones."))
+_settools(L["exit"][1], [B(90), {"k": "bundles", "tens": 0, "ones": 9}, CM(90, 9)])
+_sup(L["exit"][1], concrete=["Lay down 9 rods. Lay down 9 cubes.", "Count: 90 and 9."], visual=["Draw 9 sticks and 9 dots.", "Write 90 > 9."],
+     say="“9 tens is 90. 90 is greater than 9.”", tools=[B(90), {"k": "bundles", "tens": 0, "ones": 9}, CM(90, 9)])
+
+L["warm4_guides"] = [
+    _gd0(intro="In this box we find the shape with 4 sides.", steps=["Count the sides of each shape.", "The square has 4.", "Circle it."], point="A square has 4 straight sides.",
+         ell="Frame: “It has ___ sides.”", tier2="Trace each side.", watch="Circling the triangle. Response: “Count the sides: 1, 2, 3.”",
+         tools=[{"k": "shapes2d", "shapes": ["triangle", "circle", "square"], "show": ["sides"]}],
+         support=dict(concrete=["Give card shapes.", "Run a finger along each side and count."], visual=["Tally the sides of each shape.", "Circle the one with 4."],
+                      say="“4 sides: the square.”", tools=[{"k": "shapes2d", "shapes": ["triangle", "circle", "square"], "show": ["sides"]}])),
+    _gd0(intro="In this box we add 9 and 4.", steps=["Show 9 on a ten frame.", "Move 1 from the 4 to make 10.", "10 and 3 is 13."], point="Make 10 first: 4 is 1 and 3.",
+         ell="Frame: “9 + 4 = ___.”", tier2="Use two ten frames.", watch="Writing 12 or 14. Response: “Fill the frame first.”",
+         tools=[{"k": "tenframe", "count": 9, "count2": 4}],
+         support=dict(concrete=["Put 9 and 4 counters on two ten frames.", "Move 1 to fill the first frame.", "10 and 3 is 13."], visual=["Draw a number line 0 to 20.", "Jump 1 to 10, then 3 more."],
+                      say="“Make 10. 10 and 3 is 13.”", tools=[{"k": "tenframe", "count": 9, "count2": 4}, {"k": "numberline", "from": 0, "to": 20, "jumps": [[9, 10, "+1"], [10, 13, "+3"]]}])),
+    _gd0(intro="In this box we find the ten that 38 is closer to.", steps=["Find 38 on the line.", "Count to 40: 2 jumps. Count to 30: 8 jumps.", "Circle 40."], point="The closer ten is fewer jumps away.",
+         ell="Frame: “38 is closer to ___.”", tier2="Count the jumps with a finger.", watch="Circling 30 (first digit 3). Response: “Count the jumps to each ten.”",
+         tools=[{"k": "numberline", "from": 30, "to": 40, "labels": "all", "marks": [38], "jumps": [[38, 40, "+2"]]}],
+         support=dict(concrete=["Make a 30 to 40 track with cubes.", "Put a counter on 38.", "Count the cubes to 40 (2) and to 30 (8)."], visual=["Draw both jumps on the line.", "The shorter jump wins."],
+                      say="“38 is 2 from 40 and 8 from 30. It is closer to 40.”", tools=[{"k": "numberline", "from": 30, "to": 40, "labels": "all", "marks": [38], "jumps": [[38, 40, "+2"], [38, 30, "−8"]]}])),
+    _gd0(intro="In this box we count the money.", steps=["Start with 10 dh.", "Count on: 20, 25.", "Write 25."], point="Count on from the biggest value.",
+         ell="Frame: “There are ___ dh.”", tier2="Use real coins.", watch="Writing 3 (coins). Response: “Read each value.”",
+         tools=[{"k": "coins", "coins": [10, 10, 5], "price": "25 dh"}],
+         support=dict(concrete=["Use coin cards 10, 10, 5.", "Count on: 10, 20, 25."], visual=["Jump 10, 10, 5 on a number line."],
+                      say="“10, 20, 25.”", tools=[{"k": "coins", "coins": [10, 10, 5], "price": "25 dh"}, {"k": "numberline", "from": 0, "to": 25, "step": 5, "jumps": [[0, 10, "+10"], [10, 20, "+10"], [20, 25, "+5"]]}])),
+]
+for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g

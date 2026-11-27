@@ -278,3 +278,6 @@ L["warm4_guides"] = [
 ]
 
 finish(L)
+
+# warm-up notes: render_site reads each warm4 box guide
+for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g

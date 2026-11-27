@@ -178,3 +178,61 @@ finish(L, "In this lesson we will use arrays. We write additions and multiplicat
        "add, money, compare, related facts",
        "Read every box aloud. Let students point first. Help: a ten frame for 7 + 3; count the coins in 10s; compare the tens first; 3 + 4 = 7, so 3 tens + 4 tens.",
        {})
+
+
+# ---------- 26 Nov additions (qw2 part05): support cards, warm4_guides, tools pre-loaded ----------
+def _s(c, v, say, tools, ideas=None):
+    d = dict(concrete=c, visual=v, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _add(sec, sups):
+    assert len(sups) == len(L[sec]), (sec, len(sups), len(L[sec]))
+    for p, s in zip(L[sec], sups): p["guide"] = p.get("guide", "") + _gd(support=s)
+
+
+def _arr(r, c, cols=False, draw=False, say=None):
+    t = r * c
+    if cols:
+        c1 = [f"Build {r} rows of {c} counters.", f"Lay a pencil down each column: {c} columns of {r}.", f"Add the columns: {' + '.join([str(r)] * c)} = {t}."]
+    else:
+        c1 = [f"Build {r} rows of {c} counters." if not draw else f"Put out {r} rows of {c} counters, then copy them as dots.", f"Loop each row: {r} rows, {c} in each.", f"Add the rows: {' + '.join([str(c)] * r)} = {t}."]
+    return _s(c1, [f"Draw {r} rows of {c} dots on grid paper.", f"Ring each {'column' if cols else 'row'}. Count in {r if cols else c}s to {t}."],
+              say or (f"“{c} columns of {r}. {c} × {r} = {t}.”" if cols else f"“{r} rows of {c}. {r} × {c} = {t}.”"),
+              [A(r, c), CT(t, c), {"k": "equalgroups", "groups": c if cols else r, "each": r if cols else c, "total": t}])
+
+
+_add("prereq", [
+    _s(["Make 3 towers of 5 cubes.", "Count in 5s: 5, 10, 15."], ["Draw 3 jumps of 5 on a number line."], "“5 added 3 times is 15.”", [{"k": "equalgroups", "groups": 3, "each": 5, "total": 15}]),
+    _s(["Put 2 counters on each of 3 plates.", "Count in 2s: 2, 4, 6."], ["Draw 3 circles with 2 dots in each."], "“3 groups of 2 is 6.”", [{"k": "equalgroups", "groups": 3, "each": 2, "total": 6}, CT(6, 2)]),
+    _s(["Lay 5 counters in a line across the desk.", "Sweep a hand across: a row."], ["Draw 5 dots across. Draw 5 dots down. Label row and column."], "“A row goes across. A column goes down.”", [A(1, 5), A(5, 1)]),
+])
+_add("ido", [_arr(3, 5), _arr(3, 5, cols=True, say="“Same apples read down: 5 columns of 3. 5 × 3 = 15, the same total.”")])
+_add("wedo", [_arr(2, 6), _arr(3, 4, say="“Across: 3 rows of 4, 3 × 4. Down: 4 columns of 3, 4 × 3. Both 12.”"),
+              _arr(5, 3, draw=True, say="“Each 3 in the addition is 1 row of 3. 5 rows: 5 × 3 = 15.”"), _arr(7, 3, draw=True)])
+_add("youdo", [_arr(2, 5), _arr(2, 4, cols=True), _arr(2, 3), _arr(2, 9, say="“2 rows of 9 and 9 columns of 2: both 18.”"),
+               _arr(4, 3, say="“4 rows of 3 is 4 × 3, not 4 + 3.”"), _arr(3, 2, draw=True, say="“Each 2 is a row. 3 rows of 2: 3 × 2 = 6.”"),
+               _s(["Build 3 rows of 4 counters: the cakes.", "Count: 12.", "Take 2 away: 10 left."], ["Draw 3 rows of 4 dots.", "Cross out 2. Count the rest."], "“First the array, then take away what Sam eats.”",
+                  [A(3, 4), {"k": "barmodel", "mode": "partwhole", "whole": 12, "parts": [2, "?"], "answer": 10}]),
+               _arr(4, 5, say="“4 rows of 5 is 4 × 5. 5 columns of 4 is 5 × 4. Both 20.”")])
+_add("exit", [_arr(3, 6), _s(["Build 4 rows of 2, then turn it: 2 rows of 4. Same counters.", "Build 2 rows of 5: 5 + 5.", "Build 3 rows of 3: 9, not 6."], ["Draw each array. Count the dots."], "“An array shows if a fact is true.”", [A(3, 3), A(4, 2)])])
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we add 7 and 3.", steps=["Show 7 on a ten frame.", "Add 3.", "The frame is full: 10."], point="7 and 3 is a bond to 10.",
+        ell="Frame: “7 and 3 make ___.”", tier2="Ten frame and counters.", watch="Writing 11. Response: “Is the frame full or more?”",
+        tools=[{"k": "tenframe", "count": 10}], support=_s(["Put 7 counters on a ten frame.", "Add 3: it is full, 10."], ["Draw a ten frame: 7 dots, then 3 more."], "“7 and 3 fill the ten frame.”", [{"k": "tenframe", "count": 7}])),
+    _gd(intro="In this box we count 10 dh coins.", steps=["Each coin is 10 dh.", "10, 20, 30.", "Write 30."], point="Equal coins: count in 10s.",
+        ell="Frame: “There are ___ dirhams.”", tier2="Play coins.", watch="Writing 3. Response: “Each coin is 10.”",
+        tools=[{"k": "coins", "coins": [10, 10, 10]}], support=_s(["Put out 3 coins of 10 dh.", "Touch each: 10, 20, 30."], ["Jump 3 times in 10s on a number line."], "“3 coins of 10 dh is 30 dirhams.”", [{"k": "coins", "coins": [10, 10, 10]}])),
+    _gd(intro="In this box we find the smaller number.", steps=["Look at the tens.", "68 has 6 tens; 86 has 8 tens.", "Circle 68."], point="Fewer tens means a smaller number.",
+        ell="Frame: “68 is smaller than 86.”", tier2="Build both with rods and cubes.", watch="Circling 86. Response: “Look at the tens first.”",
+        tools=[{"k": "compare", "a": 68, "b": 86}], support=_s(["Build 68 and 86 with ten rods and cubes.", "Compare the rods: 6 and 8."], ["Mark 68 and 86 on a number line 0 to 100."], "“6 tens is less than 8 tens.”",
+                                                                                   [{"k": "compare", "a": 68, "b": 86}, {"k": "numberline", "from": 0, "to": 100, "step": 10, "marks": [68, 86]}])),
+    _gd(intro="In this box we add tens.", steps=["3 + 4 = 7.", "So 3 tens + 4 tens = 7 tens.", "Write 70."], point="3 + 4 = 7 helps: 3 tens and 4 tens make 7 tens.",
+        ell="Frame: “3 tens + 4 tens = ___ tens.”", tier2="Ten rods.", watch="Writing 7. Response: “7 tens. What is that worth?”",
+        tools=[{"k": "bundles", "tens": 7, "ones": 0}], support=_s(["Put out 3 ten rods and 4 ten rods.", "Count in tens: 10, 20 … 70."], ["Draw a number line in tens. Start at 30, jump +10 four times."], "“3 tens and 4 tens make 7 tens: 70.”",
+                                                                                     [{"k": "bundles", "tens": 7, "ones": 0}, {"k": "numberline", "from": 0, "to": 80, "step": 10, "jumps": [[30, 40, "+10"], [40, 50, "+10"], [50, 60, "+10"], [60, 70, "+10"]]}])),
+]
+
+for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g

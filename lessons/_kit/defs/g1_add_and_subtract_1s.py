@@ -274,3 +274,4 @@ L["warm4_guides"] = [
         support=dict(concrete=["Build 48. Add 1 cube: 49.", "Add 1 more cube: 50."], visual=["Find 47 on the hundred square.", "Move right: 48, 49, 50."],
                      say="“48, then 49, then 50.”", tools=[NT_T(45, 51, hide=[49], marker=48), {"k": "hundred", "window": [41, 60], "hide": [49]}])),
 ]
+for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g

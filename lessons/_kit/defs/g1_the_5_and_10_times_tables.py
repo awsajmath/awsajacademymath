@@ -249,3 +249,5 @@ L["warm4_guides"] = [
         ell="Read × as “groups of”.", tier2="4 hands of 5 fingers.", watch="Writing 9. Response: “4 groups OF 5.”",
         tools=[EG(4, 5)], support=_s(["Make 4 towers of 5 cubes.", "Count in 5s: 5, 10, 15, 20."], ["Draw 4 hands.", "Jump 4 times in 5s."], "“4 groups of 5 is 20.”", [EG(4, 5), NL(5, 4)])),
 ]
+
+for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g

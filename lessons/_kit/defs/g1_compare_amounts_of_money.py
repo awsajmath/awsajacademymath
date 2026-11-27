@@ -16,7 +16,7 @@ AB = lambda a, b, k=1.5: W(labeled([C(*a, k=k), C(*b, k=k)], gap=60, fs=34))
 
 WARM4 = [
     calc("8 + 7 =", "15", "Add within 20", "fluency"),
-    Wm(wq("How much money?", C(25, 10, 1)) + big("{B} dh"), "36 dh", "How much money? 25 dh, 10 dh, 1 dh", "Money", "last month"),
+    Wm(wq("Count the money.", C(25, 10, 1)) + big("{B} dh"), "36 dh", "Count the money: 25 dh, 10 dh, 1 dh", "Money", "last month"),
     Wm(wq("Count in 10s.", trk([40, 50, 60, None, None], cell=64, h=60, fs=30)), "70, 80", "Count in 10s: 40, 50, 60, ___, ___", "Count in 10s", "last week"),
     calc("50 − 20 =", "30", "Subtract tens", "last term"),
 ]
@@ -30,9 +30,9 @@ L = dict(
     ccss="",
     wrm="WRM Year 2 · Spring Block 1 · Step 6",
     prereq=[
-        dict(q=wq("How much money?", C(10, 10, 10)) + big("{B} dh"), a="30 dh", slide="How much money? 10 dh, 10 dh, 10 dh"),
-        dict(q=wq("Circle the greater number.", None, None) + choices(["56", "65"]), a="65", slide="Which is greater: 56 or 65?"),
-        dict(q=wq("Circle the riyal note.", None, None) + choices(["QR 5", "5 dh"]), a="QR 5", slide="Which is a riyal note: QR 5 or 5 dh?"),
+        dict(q=wq("Count the money.", C(10, 10, 10)) + big("{B} dh"), a="30 dh", slide="Count the money: 10 dh, 10 dh, 10 dh"),
+        dict(q=wq("Circle the greater number.", None, None) + choices(["56", "65"]), a="65", slide="Circle the greater number: 56 or 65."),
+        dict(q=wq("Circle the riyal note.", None, None) + choices(["QR 5", "5 dh"]), a="QR 5", slide="Circle the riyal note: QR 5 or 5 dh."),
     ],
     intro=dict(
         vocab=[("more", "the greater amount"), ("less", "the smaller amount"), ("compare", "find which is more or less")],
@@ -43,14 +43,14 @@ L = dict(
     ido=[
         dict(prompt="Circle the greater amount.", svg=AB((10, 10, 5), (25, 25)), work=fr("A: {B} dh &nbsp; B: {B} dh") + choices(["A", "B"]), a="25 dh; 50 dh; B",
              notes="A: 10, 20, 25 dh. B: 25, 50 dh. 50 is more than 25, so B is greater. B has fewer coins but more money."),
-        dict(prompt="Write &lt;, &gt; or =.", svg=AB((500, 100), (1000,), k=1.2), work=big("QR 6 {B} QR 10"), a="&lt;",
+        dict(prompt="Write &lt;, &gt; or =.", svg=AB((500, 100), (1000,), k=1.2), work=big("QR 6 {B} QR 10"), a="<",
              notes="A: QR 5 and QR 1 make QR 6. B: QR 10. 6 is less than 10, so QR 6 &lt; QR 10."),
-        dict(prompt="Write &lt;, &gt; or =. Compare the riyals first.", wide=True, svg=None, work=big("QR 5 and 67 dh {B} QR 2 and 67 dh"), a="&gt;",
+        dict(prompt="Write &lt;, &gt; or =. Compare the riyals first.", wide=True, svg=None, work=big("QR 5 and 67 dh {B} QR 2 and 67 dh"), a=">",
              notes="Riyals first: 5 is more than 2. The amount with QR 5 is greater. We do not need the dirhams."),
     ],
     wedo=[
         dict(prompt="Write &lt;, &gt; or =.", svg=AB((25, 10, 5), (10, 10, 10, 10), k=1.3), work=big("A {B} B"), a="= (40 dh and 40 dh)"),
-        dict(prompt="Write &lt;, &gt; or =.", wide=True, svg=None, work=big("QR 10 and 9 dh {B} QR 10 and 20 dh"), a="&lt;"),
+        dict(prompt="Write &lt;, &gt; or =.", wide=True, svg=None, work=big("QR 10 and 9 dh {B} QR 10 and 20 dh"), a="<"),
         dict(prompt="Ben has 23 dh. Ann has QR 23. Circle who has more. Explain why.", svg=None,
              work=choices(["Ben", "Ann"]) + fr("I know because ___."), a="Ann: a riyal is worth more than a dirham"),
         dict(prompt="Circle all the amounts that are more than 50 dh.", svg=None, work=choices(["25 dh", "60 dh", "QR 1", "45 dh"]), a="60 dh and QR 1"),
@@ -58,19 +58,19 @@ L = dict(
     youdo=[
         dict(stars=1, prompt="Circle the greater amount.", svg=AB((10, 10), (5, 5)), work=choices(["A", "B"]), a="A (20 dh)"),
         dict(stars=1, prompt="Circle the amount that is less.", svg=AB((500,), (1000,), k=1.2), work=choices(["A", "B"]), a="A (QR 5)"),
-        dict(stars=1, prompt="Write &lt;, &gt; or =.", svg=None, work=big("35 dh {B} 53 dh"), a="&lt;"),
-        dict(stars=2, prompt="Write &lt;, &gt; or =.", wide=True, svg=None, work=big("QR 3 and 20 dh {B} QR 3 and 27 dh"), a="&lt; (same riyals, 20 &lt; 27)"),
+        dict(stars=1, prompt="Write &lt;, &gt; or =.", svg=None, work=big("35 dh {B} 53 dh"), a="<"),
+        dict(stars=2, prompt="Write &lt;, &gt; or =.", wide=True, svg=None, work=big("QR 3 and 20 dh {B} QR 3 and 27 dh"), a="< (same riyals, 20 < 27)"),
         dict(stars=2, prompt="Write &lt;, &gt; or =.", svg=AB((25, 25), (50,)), work=big("A {B} B"), a="= (50 dh and 50 dh)"),
         dict(stars=2, prompt="Circle the greatest amount.", svg=None, work=mc(["QR&nbsp;2 and 5&nbsp;dh", "QR&nbsp;5 and 2&nbsp;dh", "QR&nbsp;2 and 50&nbsp;dh", "QR&nbsp;5 and 20&nbsp;dh"]),
              a="d) QR 5 and 20 dh"),
         dict(stars=3, prompt="Ali has 25 dh, 25 dh and 10 dh. Sara has 50 dh and 5 dh. 1. Count each amount. 2. Circle who has more. 3. Find how much more.",
              multistep=True, work=True, a="Ali 60 dh, Sara 55 dh. Ali has 5 dh more."),
-        dict(stars=3, prompt="Tiny says: “A has more coins, so A has more money.” Is Tiny right? Explain why.", svg=AB((5, 5, 5, 5), (25, 10), k=1.2),
+        dict(stars=3, prompt="Tiny says: “A has more coins, so A has more money.” Circle Yes or No. Explain why.", svg=AB((5, 5, 5, 5), (25, 10), k=1.2),
              work=choices(["Yes", "No"]) + fr("I know because ___."), a="No: A is 20 dh, B is 35 dh"),
     ],
     exit=[
-        dict(wide=True, prompt="Write &lt;, &gt; or =.", svg=None, work=big("QR 5 and 67 dh {B} QR 2 and 67 dh") + big("QR 10 and 9 dh {B} QR 10 and 20 dh"),
-             a="&gt;; &lt;"),
+        dict(wide=True, prompt="Write &lt;, &gt; or =.", svg=None, work=big("QR 4 and 15 dh {B} QR 7 and 15 dh") + big("QR 8 and 30 dh {B} QR 8 and 3 dh"),
+             a="<; >"),
         dict(wide=True, prompt="Sara has 30 dh. Ali has QR 3. Circle who has more.", svg=None, work=choices(["Sara", "Ali"]), a="Ali (a riyal is worth more than a dirham)"),
     ],
 )
@@ -101,7 +101,7 @@ L["guide"] = guide(
     stuck="Use real plain coins and notes. Count each set onto a hundred square, then compare.",
     indep="Check every student's first ★ problem within 2 minutes. Coins and a hundred square on every desk. Read each question aloud.",
     skip="Protect: count each amount and compare; riyals before dirhams. Leave the 2-step problem and Explain item until comparing is secure.",
-    exits=["&gt; and &lt;: compares riyals first, then dirhams.", "Ali: knows QR 3 is more than 30 dh."],
+    exits=["&lt; and &gt;: compares riyals first, then dirhams.", "Ali: knows QR 3 is more than 30 dh."],
     show="Show QR 10 and 9 dh and QR 10 and 20 dh. “The riyals are the same. What do we look at next?”",
     stems="“___ is more than ___.” “___ is less than ___.” “The riyals are the same, so I compare the dirhams.”",
     support="Plain coins and notes, a hundred square, compare symbol cards.",
@@ -162,10 +162,117 @@ attach(L, {
           tell="“Count the value, not the coins.”", tools=[MO([5, 5, 5, 5]), MO([25, 10])]),
     ],
     "exit": [
-        N("In this problem we compare riyals and dirhams.", "Riyals first (5 &gt; 2); same riyals, then dirhams (9 &lt; 20).", ["Compare riyals.", "If the same, compare dirhams.", "Write the symbol."],
+        N("In this problem we compare riyals and dirhams.", "Riyals first (4 &lt; 7); same riyals, then dirhams (30 &gt; 3).", ["Compare riyals.", "If the same, compare dirhams.", "Write the symbol."],
           "Read the question aloud.", "Read aloud; no prompting.", "Comparing dirhams first. Note it.", reveals="Compares riyals first, then dirhams."),
         N("In this problem we look at the units.", "QR 3 is 300 dh: more than 30 dh.", ["Read the units.", "Circle Ali."], "Read the question aloud.",
           "Read aloud.", "Circling Sara. Note it.", reveals="Knows a riyal is worth more than a dirham."),
     ],
 })
 finish(L)
+
+
+# ---------- 26 Nov (Tim, HANDOFF 1, 2, 3): tools on every problem, support card on every problem, warm-up guides ----------
+import re as _re  # noqa: E402
+from lessons import _gd  # noqa: E402
+
+
+def _settools(p, tools):
+    import json as _j, html as _h
+    new = f'<div class="gtools" data-tools="{_h.escape(_j.dumps(tools))}"></div>'
+    g = p.get("guide", "")
+    p["guide"] = _re.sub(r'^<div class="gtools" data-tools="[^"]*"></div>', lambda m: new, g, 1) if g.startswith('<div class="gtools"') else new + g
+
+
+def _sup(p, concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    p["guide"] = p.get("guide", "") + _gd(support=d)
+
+
+CMP = lambda a, b: {"k": "compare", "a": a, "b": b}
+
+
+def _sets(a, b, ta, tb, notes=False):
+    u = (lambda v: f"QR {v}") if notes else (lambda v: f"{v} dh")
+    rel = "more than" if ta > tb else ("less than" if ta < tb else "equal to")
+    return dict(concrete=[f"Put the {'notes' if notes else 'coins'} for A and B in 2 trays.", f"Count each tray, biggest first: A {u(ta)}, B {u(tb)}.",
+                          f"Stack cubes for each amount{' (1 cube for each riyal)' if notes else ' (a rod for each 10)'}. Stand them side by side."],
+                visual=[f"Write the total under each box: {ta} and {tb}.", "Draw the 2 towers or bars. The taller one is more."],
+                say=f"“A is {rel} B. We count the value, not the {'notes' if notes else 'coins'}.”",
+                tools=[MO([] if notes else list(a), list(a) if notes else []), MO([] if notes else list(b), list(b) if notes else []), CMP(ta, tb)])
+
+
+def _qr(r1, d1, r2, d2):
+    same = r1 == r2
+    return dict(concrete=[f"Put QR {r1} in notes and {d1} dh in coins in tray A; QR {r2} and {d2} dh in tray B.",
+                          "Compare the notes first." + (" They are the same, so compare the coins." if same else ""),
+                          f"{'Count the coins' if same else 'More riyals is more money'}."],
+                visual=["Draw a riyal column and a dirham column for each amount.", f"Circle the {'dirhams' if same else 'riyals'}: {d1 if same else r1} and {d2 if same else r2}."],
+                say=("“The riyals are the same, so I compare the dirhams.”" if same else "“Riyals first. A riyal is worth more than a dirham.”"),
+                tools=[MO([], [r1]), MO([], [r2]), CMP(d1 if same else r1, d2 if same else r2)])
+
+
+_sup(L["prereq"][0], **_sets((10, 10, 10), (), 30, 0) | dict(say="“3 coins of 10 dh: 10, 20, 30.”", tools=[MO([10, 10, 10]), {"k": "bundles", "tens": 3, "ones": 0}],
+     visual=["Jump 10, 10, 10 on a number line: 30."], concrete=["Put a rod on each 10 dh coin.", "Count the rods in 10s: 30."]))
+_settools(L["prereq"][1], [CMP(56, 65), {"k": "bundles", "tens": 6, "ones": 5}])
+_sup(L["prereq"][1], concrete=["Build 56 and 65 with rods and cubes.", "Count the rods: 5 and 6."], visual=["Mark 56 and 65 on a number line.", "65 is further along."],
+     say="“65 has more tens, so it is greater.”", tools=[CMP(56, 65), {"k": "bundles", "tens": 5, "ones": 6}, {"k": "bundles", "tens": 6, "ones": 5}])
+_settools(L["prereq"][2], [MO([5], [5])])
+_sup(L["prereq"][2], concrete=["Hold a plain QR 5 note and a 5 dh coin.", "Note is paper: riyals. Coin is metal: dirhams."], visual=["Draw a rectangle (note) and a circle (coin).", "Write QR on the rectangle, dh on the circle."],
+     say="“QR is a note. dh is a coin.”", tools=[MO([5], [5])])
+_sup(L["ido"][0], **_sets((10, 10, 5), (25, 25), 25, 50))
+_sup(L["ido"][1], **_sets((5, 1), (10,), 6, 10, notes=True))
+_settools(L["ido"][2], [MO([], [5]), MO([], [2]), CMP(5, 2)])
+_sup(L["ido"][2], **_qr(5, 67, 2, 67))
+_sup(L["wedo"][0], **_sets((25, 10, 5), (10, 10, 10, 10), 40, 40))
+_settools(L["wedo"][1], [MO([], [10]), CMP(9, 20)])
+_sup(L["wedo"][1], **_qr(10, 9, 10, 20))
+_settools(L["wedo"][2], [MO([1], [1]), CMP(23, 2300)])
+_sup(L["wedo"][2], concrete=["Hold a QR 1 note and a 1 dh coin.", "A QR 1 note is worth 100 dh.", "So QR 23 is much more than 23 dh."], visual=["Draw 1 riyal as a hundred square, 1 dirham as 1 square.", "23 of each: the riyals are far more."],
+     say="“Same number, different units. A riyal is worth more than a dirham.”", tools=[MO([1], [1]), {"k": "hundred", "shade": [1]}])
+_settools(L["wedo"][3], [{"k": "numberline", "from": 0, "to": 100, "step": 10, "labels": "all", "marks": [25, 45, 50, 60, 100]}, MO([25, 50])])
+_sup(L["wedo"][3], concrete=["Make each amount with coins. QR 1 is 100 dh.", "Put a 50 dh coin as the line. Which amounts are bigger?"], visual=["Mark 25, 45, 60 and 100 on a 0 to 100 line.", "Circle the marks after 50."],
+     say="“More than 50 means after 50 on the line. QR 1 is 100 dh.”", tools=[{"k": "numberline", "from": 0, "to": 100, "step": 10, "labels": "all", "marks": [25, 45, 50, 60, 100]}])
+_sup(L["youdo"][0], **_sets((10, 10), (5, 5), 20, 10))
+_settools(L["youdo"][1], [MO([], [5]), MO([], [10]), CMP(5, 10)])
+_sup(L["youdo"][1], **_sets((5,), (10,), 5, 10, notes=True))
+_settools(L["youdo"][2], [CMP(35, 53), {"k": "bundles", "tens": 3, "ones": 5}, {"k": "bundles", "tens": 5, "ones": 3}])
+_sup(L["youdo"][2], concrete=["Build 35 and 53 with rods and cubes.", "Count the rods: 3 and 5."], visual=["Mark 35 and 53 on a number line.", "35 comes first: it is less."],
+     say="“3 tens is less than 5 tens, so 35 dh &lt; 53 dh.”", tools=[CMP(35, 53), {"k": "bundles", "tens": 3, "ones": 5}, {"k": "bundles", "tens": 5, "ones": 3}])
+_settools(L["youdo"][3], [MO([], [1, 1, 1]), CMP(20, 27)])
+_sup(L["youdo"][3], **_qr(3, 20, 3, 27))
+_sup(L["youdo"][4], **_sets((25, 25), (50,), 50, 50))
+_settools(L["youdo"][5], [MO([], [5]), MO([], [2]), CMP(20, 2)])
+_sup(L["youdo"][5], concrete=["Make the 4 amounts with notes and coins.", "Put the ones with QR 5 to one side.", "Of those, count the coins: 2 dh and 20 dh."], visual=["Write each amount in a riyal column and a dirham column.", "Circle the most riyals, then the most dirhams."],
+     say="“Riyals first: QR 5. Then the dirhams: 20 dh is more than 2 dh.”", tools=[MO([], [5]), CMP(20, 2)])
+_sup(L["youdo"][6], **_sets((25, 25, 10), (50, 5), 60, 55) | dict(ideas="Find how much more: count on from 55 to 60: 5 dh."))
+_sup(L["youdo"][7], **_sets((5, 5, 5, 5), (25, 10), 20, 35))
+_settools(L["exit"][0], [MO([], [4]), MO([], [7]), CMP(4, 7), CMP(30, 3)])
+_sup(L["exit"][0], **_qr(4, 15, 7, 15))
+_settools(L["exit"][1], [MO([], [1, 1, 1]), MO([10, 10, 10]), CMP(30, 300)])
+_sup(L["exit"][1], concrete=["Make 30 dh with 3 coins of 10 dh.", "Make QR 3 with 3 notes. Each note is 100 dh."], visual=["Draw 3 hundred squares and 3 rods.", "300 dh is more than 30 dh."],
+     say="“A riyal is worth more than a dirham. Ali has more.”", tools=[MO([], [1, 1, 1]), MO([10, 10, 10]), CMP(30, 300)])
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we add 8 and 7.", steps=["Show 8 on a ten frame.", "Move 2 from the 7 to make 10.", "10 and 5 is 15."], point="Make 10 first: 7 is 2 and 5.",
+        ell="Frame: “8 + 7 = ___.”", tier2="Use two ten frames.", watch="Writing 14 or 16. Response: “Fill the frame first.”",
+        tools=[{"k": "tenframe", "count": 8, "count2": 7}],
+        support=dict(concrete=["Put 8 and 7 counters on two ten frames.", "Move 2 to fill the first frame.", "10 and 5 is 15."], visual=["Draw a number line 0 to 20.", "Jump 2 to 10, then 5 more."],
+                     say="“Make 10. 10 and 5 is 15.”", tools=[{"k": "tenframe", "count": 8, "count2": 7}, {"k": "numberline", "from": 0, "to": 20, "jumps": [[8, 10, "+2"], [10, 15, "+5"]]}])),
+    _gd(intro="In this box we count the money.", steps=["Start with 25 dh.", "Count on 10: 35.", "Count on 1: 36."], point="Start with the coin worth the most.",
+        ell="Frame: “There are ___ dh.”", tier2="Use real coins.", watch="Writing 3 (coins). Response: “Read each value.”",
+        tools=[MO([25, 10, 1])],
+        support=dict(concrete=["Use coin cards 25, 10, 1.", "Count on from 25: 35, 36."], visual=["Jump 25, then 10, then 1 on a number line."],
+                     say="“25, 35, 36.”", tools=[MO([25, 10, 1]), {"k": "numberline", "from": 0, "to": 40, "step": 5, "jumps": [[0, 25, "+25"], [25, 35, "+10"], [35, 36, "+1"]]}])),
+    _gd(intro="In this box we count in 10s.", steps=["Say 40, 50, 60.", "1 more ten: 70.", "1 more ten: 80."], point="Each count is 1 more ten.",
+        ell="Count aloud together in 10s.", tier2="Lay down rods while counting.", watch="Writing 61, 62. Response: “Count in tens.”",
+        tools=[{"k": "numbertrack", "from": 40, "to": 80, "hide": [70, 80]}],
+        support=dict(concrete=["Lay down 4 rods: 40. Add rods: 50, 60, 70, 80."], visual=["Shade the 10s column on a hundred square.", "Read down: 40 to 80."],
+                     say="“1 more ten each time.”", tools=[{"k": "bundles", "tens": 8, "ones": 0}, {"k": "hundred", "multiples": 10, "hide": [70, 80]}])),
+    _gd(intro="In this box we subtract 20 from 50.", steps=["50 is 5 tens.", "Take away 2 tens.", "3 tens: 30."], point="5 − 2 = 3, so 50 − 20 = 30.",
+        ell="Frame: “5 tens take away 2 tens is ___ tens.”", tier2="Use rods.", watch="Writing 3. Response: “3 tens is 30.”",
+        tools=[{"k": "bundles", "tens": 5, "ones": 0}],
+        support=dict(concrete=["Lay down 5 rods.", "Take away 2 rods.", "Count in 10s: 30."], visual=["Draw a number line in 10s.", "Jump back 20 from 50: 30."],
+                     say="“5 tens take away 2 tens is 3 tens.”", tools=[{"k": "bundles", "tens": 5, "ones": 0}, {"k": "numberline", "from": 0, "to": 60, "step": 10, "labels": "all", "jumps": [[50, 30, "−20"]]}])),
+]
+for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g

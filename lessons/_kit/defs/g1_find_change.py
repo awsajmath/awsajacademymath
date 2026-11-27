@@ -9,15 +9,16 @@ from defs._yb41 import (N, attach, finish_warm, guide, gd, finish, vis, big, fr,
                         mc, money_svg, coins_svg, notes_svg, shop, col_sum, row_of)  # noqa: F401
 from defs.g1_make_a_pound import jline
 from defs._k_w09 import trk
+from defs._yb43 import clk
 
 C = lambda *v: coins_svg(list(v))
 NT = lambda *v: notes_svg(list(v), w=110, h=60)
 
 WARM4 = [
     calc("12 − 5 =", "7", "Subtract within 20", "fluency"),
-    Wm(wq("How many 25 dh coins make QR 1?", C(25)) + fr("{B} coins"), "4 coins", "How many 25 dh coins make QR 1?", "Make QR 1", "last week"),
+    Wm(wq("What time is it?", clk(4, 30, r=50), "half past {B}"), "4", "What time is it? half past ___", "Time", "last week"),
     Wm(wq("Count in 10s.", trk([30, 40, 50, None, None], cell=64, h=60, fs=30)), "60, 70", "Count in 10s: 30, 40, 50, ___, ___", "Count in 10s", "last term"),
-    Wm(big("40 + {B} = 100"), "60", "40 + ___ = 100", "Bonds to 100", "last month"),
+    Wm(big("Half of 14 = {B}"), "7", "Half of 14 = ___", "Halves", "last month"),
 ]
 
 L = dict(
@@ -80,7 +81,7 @@ L = dict(
     ],
 )
 L["student_intro"] = "In this lesson we will find change. We count on from the cost to the money we pay."
-finish_warm(L, WARM4, "Give counters for box 1, play coins for box 2, a hundred square for box 3 and base 10 tens for box 4.")
+finish_warm(L, WARM4, "Give counters for box 1, a geared clock for box 2, a hundred square for box 3 and 14 cubes with 2 plates for box 4.")
 
 L["guide_src"] = "Guide D · WRM Y2 · Spring · Block 1 · Step 9 · Find change"
 L["guide_url"] = "https://drive.google.com/file/d/1VpkE2hba2Iypbr5e-gQU43tnVlINs9Zd/view"
@@ -89,7 +90,7 @@ L["guide"] = guide(
     dnm="swap QR 1 for 100 dh first, so the change is in dirhams. Use bonds to 100, or count on to the next ten and then to 100.",
     model="A number line from the cost to 100 (2 jumps), a bar with the money paid as the whole; plain coins and notes.",
     avoid="Answering in riyals when the change is dirhams; swapping a QR 10 note when a bond works (10 − 6 = 4); decimal points.",
-    strands=["subtract within 20 (fluency)", "make QR 1 (last week)", "count in 10s (last term)", "bonds to 100 (last month)"],
+    strands=["subtract within 20 (fluency)", "time (last week)", "count in 10s (last term)", "halves (last month)"],
     checks=["QR 1 = 100 dh.", "60 + 40 = 100.", "100 − 60 = 40."],
     gate="if QR 1 = 100 dh or bonds to 100 are not secure, stop: make QR 1 with coins, take the spent coins away, count what is left (TA pre-teach).",
     vocab=[("cost", "the price"), ("pay", "give money"), ("change", "the money we get back")],
@@ -130,16 +131,16 @@ attach(L, {
     "ido": [
         N("In this problem Ali spends some money.", "Change from money we have: take the cost away, 60 then 3.", ["Count: 70 dh.", "70 − 60 = 10.", "10 − 3 = 7.", "7 dh left."],
           "Act it with play coins.", "Take the coins away one by one.", "Adding: 133. Response: “Does he have more or less after he buys?”",
-          say="“The money left is the change.”", student="“Ali has 7 dh left.”", tools=[CO((), (50, 10, 10), 63)]),
+          say="“The money left is the change.”", student="“Ali has 7 dh left.”", tools=[CO((), (50, 10, 10), "63 dh")]),
         N("In this problem Tom pays with QR 1.", "Swap QR 1 for 100 dh, then count on: 2 to 30, 70 to 100.", ["QR 1 = 100 dh.", "28 to 30: 2.", "30 to 100: 70.", "72 dh."],
           "Frame: “My change is 72 dh.”", "Use a 100 bead string.", "Writing QR 72. Response: “The change is in dirhams.”",
           say="“Count on to the next ten first.”", student="“It costs 28 dh. I pay QR 1. My change is 72 dh.”", tools=[NL(20, 100, [[28, 30, "+2"], [30, 100, "+70"]], 2)]),
     ],
     "wedo": [
         N("In this problem Jo pays QR 1.", "30 and 70 are a bond to 100.", ["QR 1 = 100 dh.", "30 + 70 = 100.", "70 dh."], "Partner A shopkeeper, B buyer.",
-          "Use 10 dh coins.", "Writing 130. Response: “Change is less than you pay.”", tools=[CO((1,), (), 30)]),
+          "Use 10 dh coins.", "Writing 130. Response: “Change is less than you pay.”", tools=[CO((1,), (), "30 dh")]),
         N("In this problem Rami pays with QR 10.", "6 + 4 = 10, so the change is QR 4. No swap needed.", ["6 + 4 = 10.", "10 − 6 = 4.", "QR 4."],
-          "Frame: “My change is QR 4.”", "Count on fingers from 6.", "Swapping into 1000 dh. Response: “Use the bond.”", tools=[CO((10,), (), 600)]),
+          "Frame: “My change is QR 4.”", "Count on fingers from 6.", "Swapping into 1000 dh. Response: “Use the bond.”", tools=[CO((10,), (), "QR 6")]),
         N("In this problem we subtract in columns.", "100 − 45: exchange 1 hundred for 10 tens, then 1 ten for 10 ones.", ["Ones: 0 − 5? Exchange.", "10 − 5 = 5.", "Tens: 9 − 4 = 5.", "55 dh."],
           "Say “exchange”.", "Use base 10: 1 flat.", "Writing 65 or 145. Response: “Can we take 5 from 0?”", tools=[{"k": "column", "op": "-", "a": 100, "b": 45}]),
         N("In this problem we check Tiny.", "35 + 65 = 100, so the change is 65 dh: false.", ["35 to 40: 5.", "40 to 100: 60.", "65 dh. False."],
@@ -148,32 +149,109 @@ attach(L, {
     ],
     "youdo": [
         N("In this problem we pay QR 1.", "4 + 6 = 10, so 40 + 60 = 100.", ["QR 1 = 100 dh.", "40 + 60 = 100.", "60 dh."], "Frame: “My change is 60 dh.”",
-          "Use 10 dh coins.", "Writing 140. Response: “Take away.”", tell="“QR 1 is 100 dh.”", tools=[CO((1,), (), 40)]),
+          "Use 10 dh coins.", "Writing 140. Response: “Take away.”", tell="“QR 1 is 100 dh.”", tools=[CO((1,), (), "40 dh")]),
         N("In this problem we pay QR 10.", "8 + 2 = 10, so the change is QR 2.", ["8 + 2 = 10.", "QR 2."], "Frame: “My change is QR 2.”",
-          "Count on fingers.", "Writing QR 18. Response: “Change is less.”", tell="“Use your bonds to 10.”", tools=[CO((10,), (), 800)]),
+          "Count on fingers.", "Writing QR 18. Response: “Change is less.”", tell="“Use your bonds to 10.”", tools=[CO((10,), (), "QR 8")]),
         N("In this problem we count on.", "56 to 60 is 4; 60 to 100 is 40; 44.", ["Write 4 on the first jump.", "Write 40 on the second.", "4 + 40 = 44 dh."],
           "Frame: “My change is 44 dh.”", "Use a hundred square.", "Writing 54. Response: “60 to 100 is 4 tens.”", tell="“Jump to the next ten first.”",
           tools=[NL(50, 100, [[56, 60, "+4"], [60, 100, "+40"]], 2)]),
         N("In this problem we choose the change.", "72 to 80 is 8; 80 to 100 is 20; 28.", ["To 80: 8.", "To 100: 20.", "Circle 28 dh."], "Read each choice aloud.",
-          "Use a number line.", "Circling 172 (added). Response: “Is change more than you pay?”", tell="“Work it out. Then circle.”", tools=[CO((1,), (), 72)]),
+          "Use a number line.", "Circling 172 (added). Response: “Is change more than you pay?”", tell="“Work it out. Then circle.”", tools=[CO((1,), (), "72 dh")]),
         N("In this problem we subtract in columns.", "Exchange twice: 100 − 64 = 36.", ["Ones: exchange, 10 − 4 = 6.", "Tens: 9 − 6 = 3.", "36 dh."], "Say “exchange”.",
           "Use base 10.", "Writing 64 or 44. Response: “Start with the ones.”", tell="“Start with the ones.”", tools=[{"k": "column", "op": "-", "a": 100, "b": 64}]),
         N("In this problem Sam pays QR 50.", "5 − 4 = 1, so 50 − 40 = 10.", ["5 − 4 = 1.", "50 − 40 = 10.", "QR 10."], "Frame: “My change is QR 10.”",
-          "Use notes.", "Writing QR 90. Response: “Take away.”", tell="“Use 5 − 4 to help.”", tools=[CO((50,), (), 4000)]),
+          "Use notes.", "Writing QR 90. Response: “Take away.”", tell="“Use 5 − 4 to help.”", tools=[CO((50,), (), "QR 40")]),
         N("In this problem we check Eva.", "36 + 64 = 100, so the change is 64 dh, not 74: false.", ["36 to 40: 4.", "40 to 100: 60.", "64 dh. False."],
           "Frame: “False. The change is ___ because ___.”", "Count on with coins.", "Saying true. Response: “Count on from 36.”",
           tell="“Work it out first. Then check.”", reveals="Checks a claim. Skip if overloaded.", tools=[NL(30, 100, [[36, 40, "+4"], [40, 100, "+60"]], 2)]),
         N("In this problem Huda buys 2 things.", "Two steps: add the prices, then count on to 100.", ["36 + 18 = 54 dh.", "54 to 60: 6.", "60 to 100: 40.", "Change 46 dh."],
           "Frame: “The total is ___. The change is ___.”", "Draw a bar: 100 dh is the whole.", "Stopping at the total. Response: “What is the change?”",
-          tell="“Step 1: add. Step 2: find the change.”", reveals="Plans 2 steps. Skip if overloaded.", tools=[CO((1,), (), 54)]),
+          tell="“Step 1: add. Step 2: find the change.”", reveals="Plans 2 steps. Skip if overloaded.", tools=[CO((1,), (), "54 dh"), {"k": "barmodel", "mode": "partwhole", "whole": 100, "parts": [36, 18, "?"], "unit": "dh", "answer": 46}]),
     ],
     "exit": [
         N("In this problem Tom spends 40 dh.", "60 dh.", ["QR 1 = 100 dh.", "100 − 40 = 60."], "Read the question aloud.", "Read aloud; no prompting.",
-          "Writing QR 60. Note it.", reveals="Change from QR 1 with a bond to 100."),
+          "Writing QR 60. Note it.", reveals="Change from QR 1 with a bond to 100.", tools=[CO((1,), (), "40 dh"), NL(0, 100, [[40, 100, "+60"]])]),
         N("In this problem Ann pays QR 1.", "65 to 70 is 5; 70 to 100 is 30; 35.", ["To 70: 5.", "To 100: 30."], "Read the question aloud.", "Read aloud.",
-          "Writing 45. Note it for tomorrow.", reveals="Counts on across a ten; answers in dirhams."),
+          "Writing 45. Note it for tomorrow.", reveals="Counts on across a ten; answers in dirhams.", tools=[NL(60, 100, [[65, 70, "+5"], [70, 100, "+30"]], 5)]),
     ],
 })
 from defs._yb19 import keep_amounts
 keep_amounts(L)
 finish(L)
+
+# 26 Nov (Tim): a visual / concrete support card on every problem and teacher wording + tools for each warm-up box.
+from lessons import _gd  # noqa: E402
+
+
+def S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return _gd(support=d)
+
+
+def QR1(cost):
+    """support card: change from QR 1 for a cost in dirhams, by swapping and counting on."""
+    nxt = -(-cost // 10) * 10
+    j = ([[cost, nxt, f"+{nxt - cost}"]] if nxt != cost else []) + [[nxt, 100, f"+{100 - nxt}"]]
+    steps = [f"Swap QR 1 for 10 coins of 10 dh: 100 dh.", f"Pay {cost} dh: " + (f"give {cost // 10} coins of 10 dh." if cost % 10 == 0 else f"change 1 coin of 10 dh for 1 dh coins, give {cost} dh."),
+             f"Count the coins left: {100 - cost} dh."]
+    return S(steps, [f"Draw a number line from {cost} to 100.", "Jump to the next ten, then to 100." if nxt != cost else "Jump in tens to 100.", f"Add the jumps: {100 - cost} dh."],
+             f"“{cost} and {100 - cost} make 100. The change is {100 - cost} dh.”", [CO((1,), (), f"{cost} dh"), NL(min(cost, nxt) // 10 * 10, 100, j, 5 if cost % 5 == 0 else 2)])
+
+
+def QRN(note, cost):
+    """support card: change from a riyal note with a bond."""
+    return S([f"Lay {note} paper QR 1 notes in a row: QR {note}.", f"Take away {cost} for the cost.", f"Count the notes left: QR {note - cost}."],
+             [f"Draw a bar: QR {note} is the whole.", f"Write {cost} in one part.", f"The other part is {note - cost}."],
+             f"“{cost} + {note - cost} = {note}, so the change is QR {note - cost}.”", [CO((note,), (), f"QR {cost}"), {"k": "partwhole", "whole": note, "parts": [cost, "?"]}])
+
+
+SUP = {
+    "prereq": [
+        S(["Lay a QR 1 note next to 10 coins of 10 dh.", "Count the coins in 10s: 100."], ["Draw a bar: QR 1 on top.", "Split it into 10 parts of 10 dh."], "“QR 1 has the same value as 100 dh.”", [CO((1,), (10,) * 10)]),
+        S(["Take 6 ten rods: 60.", "Add rods until you have 10 rods: 4 more.", "4 rods is 40."], ["Draw a number line in 10s.", "Jump from 60 to 100: 40."], "“6 + 4 = 10, so 60 + 40 = 100.”", [NL(0, 100, [[60, 100, "+40"]]), {"k": "bundles", "tens": 6, "ones": 0}]),
+        S(["Take 10 ten rods: 100.", "Take away 6 rods.", "Count the rods left: 40."], ["Draw a number line in 10s.", "Jump back 60 from 100: land on 40."], "“60 and 40 make 100, so 100 − 60 = 40.”", [NL(0, 100, [[100, 40, "−60"]])]),
+    ],
+    "ido": [
+        S(["Make 70 dh with play coins: 50, 10, 10.", "Pay 63 dh: swap 1 coin of 10 dh for 1 dh coins.", "Count what is left: 7 dh."], ["Draw a number line from 63 to 70.", "Count the jumps: 7."],
+          "“The money left is the change. 63 and 7 make 70.”", [CO((), (50, 10, 10), "63 dh"), NL(60, 70, [[63, 70, "+7"]], 1)]),
+        QR1(28)],
+    "wedo": [QR1(30), QRN(10, 6),
+             S(["Show 100 with 1 hundred flat.", "Exchange the flat for 10 rods, then 1 rod for 10 cubes.", "Take away 4 rods and 5 cubes: 5 rods and 5 cubes are left."],
+               ["Write 100 − 45 in columns.", "Show each exchange with a small number.", "Check: 45 + 55 = 100."], "“We exchange so there are ones to take away.”",
+               [{"k": "column", "op": "-", "a": 100, "b": 45}, {"k": "bundles", "tens": 10, "ones": 0}]),
+             QR1(35)],
+    "youdo": [QR1(40), QRN(10, 8), QR1(56), QR1(72),
+              S(["Show 100 with 10 rods. Exchange 1 rod for 10 cubes.", "Take away 6 rods and 4 cubes.", "Count what is left: 3 rods and 6 cubes: 36."],
+                ["Write 100 − 64 in columns.", "Check: 64 + 36 = 100."], "“We exchange so there are ones to take away.”", [{"k": "column", "op": "-", "a": 100, "b": 64}]),
+              S(["Lay 5 paper QR 10 notes: QR 50.", "Take away 4 notes for the book.", "1 note is left: QR 10."], ["Draw a bar of 50 in 5 parts of 10.", "Cross out 4 parts."],
+                "“5 − 4 = 1, so 5 tens − 4 tens = 1 ten: QR 10.”", [CO((50,), (), "QR 40"), {"k": "partwhole", "whole": 50, "parts": [40, "?"]}]),
+              QR1(36),
+              S(["Put out 36 dh and 18 dh in play coins.", "Count them together: 54 dh.", "Make 100 dh; take 54 dh away: 46 dh left."], ["Draw a bar of 100: parts 36, 18 and the change.", "36 + 18 = 54. 54 to 60 is 6, 60 to 100 is 40."],
+                "“First find the total. Then find the change from 100.”", [{"k": "barmodel", "mode": "partwhole", "whole": 100, "parts": [36, 18, "?"], "unit": "dh", "answer": 46}, NL(50, 100, [[54, 60, "+6"], [60, 100, "+40"]], 2)])],
+    "exit": [QR1(40), QR1(65)],
+}
+for sec in SUP:
+    assert len(SUP[sec]) == len(L[sec]), sec
+    for p, c in zip(L[sec], SUP[sec]): p["guide"] = p["guide"] + c
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we take 5 from 12.", steps=["Start at 12.", "Take 2 to get to 10.", "Take 3 more: 7."], point="12 − 5: take 2 to make 10, then 3 more. 5 is 2 and 3.",
+        ell="Frame: “12 − 5 = 7.”", tier2="Give 12 counters on 2 ten frames.", watch="Answering 8. Response: “Say the numbers you jump to.”", tools=[{"k": "tenframe", "count": 10, "count2": 2}],
+        support=dict(concrete=["Put 12 counters on 2 ten frames: 10 and 2.", "Take away the 2, then 3 from the full frame.", "Count what is left: 7."], visual=["Draw a number line 5 to 12.", "Jump back 2 to 10, then 3 to 7."],
+                     say="“Back to 10 first, then the rest.”", tools=[{"k": "tenframe", "count": 10, "count2": 2}, {"k": "numberline", "from": 5, "to": 13, "jumps": [[12, 10, "−2"], [10, 7, "−3"]]}])),
+    _gd(intro="In this box we read half past 4.", steps=["The long hand points to 6: half past.", "The short hand is past 4.", "Write 4."], point="At half past, the long hand has gone half way round from 12.",
+        ell="Frame: “It is half past 4.”", tier2="Use a geared clock.", watch="Writing 6 (the long hand). Response: “The short hand tells the hour.”", tools=[{"k": "clock", "time": "4:30"}],
+        support=dict(concrete=["Set a geared clock to 4 o'clock.", "Turn the long hand half way round to 6.", "The short hand moves half way to 5."], visual=["Draw a clock. Shade the half the long hand went round."],
+                     say="“Half past 4 is half an hour after 4 o'clock.”", tools=[{"k": "clock", "time": "4:00", "to": "4:30"}])),
+    _gd(intro="In this box we count in 10s.", steps=["Read 30, 40, 50.", "10 more: 60.", "10 more: 70."], point="Counting in 10s adds 1 ten each time.",
+        ell="Count aloud together with a clap on each number.", tier2="Lay down ten rods.", watch="Writing 51, 52. Response: “We count in 10s.”", tools=[{"k": "hundred", "multiples": 10}],
+        support=dict(concrete=["Lay down 5 ten rods: 50.", "Add 1 rod: 60. Add 1 more: 70."], visual=["Point down the 10s column of a 100 square.", "50, 60, 70."],
+                     say="“1 more ten each time.”", tools=[{"k": "bundles", "tens": 7, "ones": 0}, {"k": "hundred", "multiples": 10}])),
+    _gd(intro="In this box we find half of 14.", steps=["Share 14 onto 2 plates.", "1 each, again and again.", "7 on each plate."], point="Half is 1 of 2 equal groups: 7 + 7 = 14.",
+        ell="Frame: “Half of 14 is 7.”", tier2="Give 14 cubes and 2 plates.", watch="Writing 12 (taking 2 away). Response: “Share into 2 equal groups.”",
+        tools=[{"k": "equalgroups", "groups": 2, "each": 7, "total": 14}],
+        support=dict(concrete=["Take 14 cubes and 2 plates.", "Deal 1 to each plate until none are left.", "Count 1 plate: 7."], visual=["Draw 14 dots in 2 rows of 7.", "Ring 1 row."],
+                     say="“Double 7 is 14, so half of 14 is 7.”", tools=[{"k": "equalgroups", "groups": 2, "each": 7, "total": 14}])),
+]
+for w, g in zip(L["warm4"], L["warm4_guides"]): w["guide"] = g

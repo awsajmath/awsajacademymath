@@ -293,3 +293,5 @@ L["warm4_guides"] = [
           support=_s(["Show 5 ten rods.", "Take away 2 rods.", "Count in tens: 10, 20, 30."], ["Draw a number line 0 to 50 in tens.", "Jump back 10 two times."], "“5 tens take away 2 tens is 3 tens: 30.”",
                      [{"k": "bundles", "tens": 5, "ones": 0}, {"k": "hundred", "shade": [50, 40, 30]}])),
 ]
+
+for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g

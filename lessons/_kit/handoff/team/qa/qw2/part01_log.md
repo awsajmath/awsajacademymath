@@ -79,3 +79,15 @@
 - [support] support cards on 19 problems + 4 warm4_guides; exit notes got tools; tools preloaded (gridmap with each problem's start, goal and facing, position, turns down, numbertrack 1 to 6, tenframe 9+6, fractionbars 2 and 4 shaded 3, pvchart 43)
 - practice level: warm4 9 + 6 and non-operation boxes (equal parts, 43, 3 quarters): no change. No CCSS gaps listed.
 - answers recomputed (left, 6, down, 3 right, dot 2 up, 3 up, dot 3 left, False, 3 right 2 up, right, 3, dot 2 left, dot 3 right, dot 2 right, 3 up 2 right, both, dot 1 up 3 right, dot 2 left 1 up, down): correct. slashcheck 0. audit 0, check_layout 0 FAIL (5+2).
+
+## G1_Describe_movement_and_turns
+- [tools] 15 notes had only blank grid paper ({"k": "grid", cols, rows}) as their tool -> gridmap pre-loaded with the sheet's grid, start square, facing, goal (house / school / tree as a word card) and the route words ("2 forwards, turn left, 3 forwards") for Follow the route; turn problems -> turns tool with start, quarter / half, clockwise / counterclockwise, end shown
+- [support] support cards on 19 problems + 4 warm4_guides; exit notes got tools
+- practice level: warm4 12 − 5 and non-operation boxes: no change. No CCSS gaps listed.
+- answers recomputed (3, quarter, B, 2 left 3, route drawn ends 2nd column top row, backwards, turn right, 2 right 3, always, 3, B, backwards, 1 right 2, route to the star, True, 2 left 2, yes, counterclockwise, 1 right 3): correct. slashcheck 0. audit 0, check_layout 0 FAIL (5+2).
+
+## Needs shared fix
+- lessons.py / render_*.py / player: L["warm4_guides"] is set in all 14 defs but nothing reads it yet (grep finds no renderer or player use), so the 4 warm-up notes and their support cards do not show anywhere. Proposed: render warm4_guides[i] as the note of warm-up box i (slides teacher panel + guide), like the other problems' p["guide"].
+- check_layout WARN "slides only (Extra Practice PDF full)" in G1_Count_faces_on_3D_shapes (We Do 3, We Do 4, You Do 6) and G1_Compare_volume_and_capacity (We Do 4): those problems are on the slides only, not on paper. Not fixed (the pages are at the caps: sheet 5, Extra 2).
+
+COUNTS reviewed=14 found=45 fixed=45 by type: math=0, picture-mismatch=1, count-mismatch=0, unanswerable=0, wording-sped-ell=0, teacher-notes=4, omission=0, fraction-slash=0, money=0, layout-overflow=0, layout-fill=4, layout-pages=0, work-area=0, ccss-test-type=0, spelling-style=0, repeat=10, other=0, support=14, practice-level=10, tools=2
