@@ -5296,15 +5296,103 @@
    "ccss": "4.NBT.B.4"
   },
   {
+   "id": "G5_Add_or_multiply",
+   "grade": "G5",
+   "title": "Add or multiply?",
+   "path": "lessons/g5-add-or-multiply/",
+   "sheet": "lessons/g5-add-or-multiply/sheet.pdf",
+   "extra": "lessons/g5-add-or-multiply/extra.pdf",
+   "slides": 21,
+   "wrm": "WRM Year 6 · Spring Block 1 · Step 1",
+   "ccss": "5.NF.B.5, 4.OA.A.2"
+  },
+  {
+   "id": "G5_Angles_in_a_triangle_missing_angles",
+   "grade": "G5",
+   "title": "Angles in a triangle - missing angles",
+   "path": "lessons/g5-angles-in-a-triangle-missing-angles/",
+   "sheet": "lessons/g5-angles-in-a-triangle-missing-angles/sheet.pdf",
+   "extra": "lessons/g5-angles-in-a-triangle-missing-angles/extra.pdf",
+   "slides": 23,
+   "wrm": "WRM Year 6 · Summer Block 1 · Step 6",
+   "ccss": "4.MD.C.7"
+  },
+  {
+   "id": "G5_Angles_in_a_triangle_special_cases",
+   "grade": "G5",
+   "title": "Angles in a triangle - special cases",
+   "path": "lessons/g5-angles-in-a-triangle-special-cases/",
+   "sheet": "lessons/g5-angles-in-a-triangle-special-cases/sheet.pdf",
+   "extra": "lessons/g5-angles-in-a-triangle-special-cases/extra.pdf",
+   "slides": 20,
+   "wrm": "WRM Year 6 · Summer Block 1 · Step 5",
+   "ccss": "4.G.A.2, 4.MD.C.7"
+  },
+  {
+   "id": "G5_Angles_in_polygons",
+   "grade": "G5",
+   "title": "Angles in polygons",
+   "path": "lessons/g5-angles-in-polygons/",
+   "sheet": "lessons/g5-angles-in-polygons/sheet.pdf",
+   "extra": "lessons/g5-angles-in-polygons/extra.pdf",
+   "slides": 19,
+   "wrm": "WRM Year 6 · Summer Block 1 · Step 8",
+   "ccss": "4.MD.C.7, 5.G.B.3"
+  },
+  {
    "id": "G5_Angles_in_quadrilaterals",
    "grade": "G5",
    "title": "Angles in quadrilaterals",
    "path": "lessons/g5-angles-in-quadrilaterals/",
    "sheet": "lessons/g5-angles-in-quadrilaterals/sheet.pdf",
    "extra": "lessons/g5-angles-in-quadrilaterals/extra.pdf",
-   "slides": 19,
+   "slides": 18,
    "wrm": "WRM Year 6 · Summer Block 1 · Step 7",
    "ccss": "4.MD.C.7, 5.G.B.3"
+  },
+  {
+   "id": "G5_Area_and_perimeter",
+   "grade": "G5",
+   "title": "Area and perimeter",
+   "path": "lessons/g5-area-and-perimeter/",
+   "sheet": "lessons/g5-area-and-perimeter/sheet.pdf",
+   "extra": "lessons/g5-area-and-perimeter/extra.pdf",
+   "slides": 20,
+   "wrm": "WRM Year 6 · Spring Block 5 · Step 2",
+   "ccss": "3.MD.D.8, 4.MD.A.3"
+  },
+  {
+   "id": "G5_Area_of_a_parallelogram",
+   "grade": "G5",
+   "title": "Area of a parallelogram",
+   "path": "lessons/g5-area-of-a-parallelogram/",
+   "sheet": "lessons/g5-area-of-a-parallelogram/sheet.pdf",
+   "extra": "lessons/g5-area-of-a-parallelogram/extra.pdf",
+   "slides": 20,
+   "wrm": "WRM Year 6 · Spring Block 5 · Step 6",
+   "ccss": "3.MD.C.7, 6.G.A.1"
+  },
+  {
+   "id": "G5_Area_of_a_right_angled_triangle",
+   "grade": "G5",
+   "title": "Area of a right-angled triangle",
+   "path": "lessons/g5-area-of-a-right-angled-triangle/",
+   "sheet": "lessons/g5-area-of-a-right-angled-triangle/sheet.pdf",
+   "extra": "lessons/g5-area-of-a-right-angled-triangle/extra.pdf",
+   "slides": 22,
+   "wrm": "WRM Year 6 · Spring Block 5 · Step 4",
+   "ccss": "3.MD.C.7"
+  },
+  {
+   "id": "G5_Area_of_any_triangle",
+   "grade": "G5",
+   "title": "Area of any triangle",
+   "path": "lessons/g5-area-of-any-triangle/",
+   "sheet": "lessons/g5-area-of-any-triangle/sheet.pdf",
+   "extra": "lessons/g5-area-of-any-triangle/extra.pdf",
+   "slides": 22,
+   "wrm": "WRM Year 6 · Spring Block 5 · Step 5",
+   "ccss": "3.MD.C.7"
   },
   {
    "id": "G5_Circles",
@@ -5313,7 +5401,7 @@
    "path": "lessons/g5-circles/",
    "sheet": "lessons/g5-circles/sheet.pdf",
    "extra": "lessons/g5-circles/extra.pdf",
-   "slides": 20,
+   "slides": 19,
    "wrm": "WRM Year 6 · Summer Block 1 · Step 9",
    "ccss": ""
   },
@@ -5350,15 +5438,37 @@
    "ccss": "4.NF.A.2"
   },
   {
+   "id": "G5_Compare_and_order_numerator",
+   "grade": "G5",
+   "title": "Compare and order (numerator)",
+   "path": "lessons/g5-compare-and-order-numerator/",
+   "sheet": "lessons/g5-compare-and-order-numerator/sheet.pdf",
+   "extra": "lessons/g5-compare-and-order-numerator/extra.pdf",
+   "slides": 17,
+   "wrm": "WRM Year 6 · Autumn Block 3 · Step 4",
+   "ccss": "4.NF.A.2"
+  },
+  {
    "id": "G5_Compare_and_order_any_integers",
    "grade": "G5",
    "title": "Compare and order any integers",
    "path": "lessons/g5-compare-and-order-any-integers/",
    "sheet": "lessons/g5-compare-and-order-any-integers/sheet.pdf",
-   "extra": null,
-   "slides": 16,
+   "extra": "lessons/g5-compare-and-order-any-integers/extra.pdf",
+   "slides": 17,
    "wrm": "WRM Year 6 · Autumn Block 1 · Step 6",
    "ccss": "5.NBT.A.1, 4.NBT.A.2"
+  },
+  {
+   "id": "G5_Consolidation_of_arithmetic",
+   "grade": "G5",
+   "title": "Consolidation of arithmetic",
+   "path": "lessons/g5-consolidation-of-arithmetic/",
+   "sheet": "lessons/g5-consolidation-of-arithmetic/sheet.pdf",
+   "extra": "lessons/g5-consolidation-of-arithmetic/extra.pdf",
+   "slides": 17,
+   "wrm": "Custom end-of-year lesson · no WRM step",
+   "ccss": "5.OA.A.1"
   },
   {
    "id": "G5_Convert_customary_units_of_length",
@@ -5370,6 +5480,39 @@
    "slides": 16,
    "wrm": "Custom CCSS lesson · #61",
    "ccss": "5.MD.A.1"
+  },
+  {
+   "id": "G5_Convert_metric_measures",
+   "grade": "G5",
+   "title": "Convert metric measures",
+   "path": "lessons/g5-convert-metric-measures/",
+   "sheet": "lessons/g5-convert-metric-measures/sheet.pdf",
+   "extra": "lessons/g5-convert-metric-measures/extra.pdf",
+   "slides": 20,
+   "wrm": "WRM Year 6 · Autumn Block 5 · Step 2",
+   "ccss": "5.MD.A.1, 4.MD.A.1"
+  },
+  {
+   "id": "G5_Decimal_and_fraction_equivalents",
+   "grade": "G5",
+   "title": "Decimal and fraction equivalents",
+   "path": "lessons/g5-decimal-and-fraction-equivalents/",
+   "sheet": "lessons/g5-decimal-and-fraction-equivalents/sheet.pdf",
+   "extra": "lessons/g5-decimal-and-fraction-equivalents/extra.pdf",
+   "slides": 19,
+   "wrm": "WRM Year 6 · Spring Block 4 · Step 1",
+   "ccss": "5.NF.B.3, 4.NF.C.6"
+  },
+  {
+   "id": "G5_Divide_a_fraction_by_an_integer",
+   "grade": "G5",
+   "title": "Divide a fraction by an integer",
+   "path": "lessons/g5-divide-a-fraction-by-an-integer/",
+   "sheet": "lessons/g5-divide-a-fraction-by-an-integer/sheet.pdf",
+   "extra": "lessons/g5-divide-a-fraction-by-an-integer/extra.pdf",
+   "slides": 20,
+   "wrm": "WRM Year 6 · Autumn Block 4 · Step 3",
+   "ccss": "5.NF.B.7"
   },
   {
    "id": "G5_Divide_any_fraction_by_an_integer",
@@ -5414,15 +5557,48 @@
    "ccss": "5.NBT.B.7"
   },
   {
+   "id": "G5_Division_using_factors",
+   "grade": "G5",
+   "title": "Division using factors",
+   "path": "lessons/g5-division-using-factors/",
+   "sheet": "lessons/g5-division-using-factors/sheet.pdf",
+   "extra": "lessons/g5-division-using-factors/extra.pdf",
+   "slides": 22,
+   "wrm": "WRM Year 6 · Autumn Block 2 · Step 10",
+   "ccss": "5.NBT.B.6, 3.OA.B.5"
+  },
+  {
    "id": "G5_Draw_pie_charts",
    "grade": "G5",
    "title": "Draw pie charts",
    "path": "lessons/g5-draw-pie-charts/",
    "sheet": "lessons/g5-draw-pie-charts/sheet.pdf",
    "extra": "lessons/g5-draw-pie-charts/extra.pdf",
-   "slides": 17,
+   "slides": 18,
    "wrm": "WRM Year 6 · Spring Block 6 · Step 5",
-   "ccss": "4.MD.C.6, 6.RP.A.3"
+   "ccss": "4.MD.C.6, 5.NF.B.4"
+  },
+  {
+   "id": "G5_Draw_shapes_accurately",
+   "grade": "G5",
+   "title": "Draw shapes accurately",
+   "path": "lessons/g5-draw-shapes-accurately/",
+   "sheet": "lessons/g5-draw-shapes-accurately/sheet.pdf",
+   "extra": "lessons/g5-draw-shapes-accurately/extra.pdf",
+   "slides": 22,
+   "wrm": "WRM Year 6 · Summer Block 1 · Step 10",
+   "ccss": "4.G.A.1, 4.MD.C.6"
+  },
+  {
+   "id": "G5_Dual_bar_charts",
+   "grade": "G5",
+   "title": "Dual bar charts",
+   "path": "lessons/g5-dual-bar-charts/",
+   "sheet": "lessons/g5-dual-bar-charts/sheet.pdf",
+   "extra": "lessons/g5-dual-bar-charts/extra.pdf",
+   "slides": 20,
+   "wrm": "WRM Year 6 · Spring Block 6 · Step 2",
+   "ccss": "3.MD.B.3"
   },
   {
    "id": "G5_Endofyear_investigation_projects",
@@ -5434,6 +5610,28 @@
    "slides": 18,
    "wrm": "Custom end-of-year lesson · no WRM step",
    "ccss": "5.OA.A.1"
+  },
+  {
+   "id": "G5_Equivalent_fractions_and_simplifying",
+   "grade": "G5",
+   "title": "Equivalent fractions and simplifying",
+   "path": "lessons/g5-equivalent-fractions-and-simplifying/",
+   "sheet": "lessons/g5-equivalent-fractions-and-simplifying/sheet.pdf",
+   "extra": "lessons/g5-equivalent-fractions-and-simplifying/extra.pdf",
+   "slides": 17,
+   "wrm": "WRM Year 6 · Autumn Block 3 · Step 1",
+   "ccss": "4.NF.A.1"
+  },
+  {
+   "id": "G5_Equivalent_fractions_on_a_number_line",
+   "grade": "G5",
+   "title": "Equivalent fractions on a number line",
+   "path": "lessons/g5-equivalent-fractions-on-a-number-line/",
+   "sheet": "lessons/g5-equivalent-fractions-on-a-number-line/sheet.pdf",
+   "extra": "lessons/g5-equivalent-fractions-on-a-number-line/extra.pdf",
+   "slides": 22,
+   "wrm": "WRM Year 6 · Autumn Block 3 · Step 2",
+   "ccss": "4.NF.A.1"
   },
   {
    "id": "G5_Equivalent_fractions_decimals_and_percentages",
