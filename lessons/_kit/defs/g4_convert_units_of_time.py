@@ -17,9 +17,9 @@ LAD = uniq(ladder(hi=None))
 
 WARM4 = [
     calc("7 × 8 =", "56", "Multiply", "fluency"),
-    calc("3,600 ÷ 60 =", "60", "Divide", "last week"),
-    Wm(big("1 kilogram = {B} grams"), "1,000", "1 kilogram = ___ grams", "Measure", "last month"),
-    calc("36 × 24 =", "864", "Multiply", "last term"),
+    Wm(big("Round 647 to the nearest ten: {B}"), "650", "Round 647 to the nearest ten.", "Rounding", "earlier grade"),
+    Wm(big("A rectangle is 7 cm by 2 cm. Perimeter = {B} cm"), "18", "A rectangle is 7 cm by 2 cm. Find the perimeter.", "Perimeter", "last month"),
+    calc("702 − 358 =", "344", "Subtract", "earlier grade"),
 ]
 
 L = dict(
@@ -74,7 +74,7 @@ L = dict(
              a="5 × 60 = 300. 300 + 6 = 306 seconds. 298 is less than 306, so Eva is faster."),
     ],
     exit=[
-        dict(prompt="Convert 5 minutes to seconds.", work=fr("5 minutes = {B} seconds"), a="300"),
+        dict(prompt="Convert 7 minutes to seconds.", work=fr("7 minutes = {B} seconds"), a="420"),
         dict(prompt="Convert 45 days to weeks and days.", work=fr("45 days = {B} weeks and {B} days"), a="6 weeks and 3 days"),
     ],
 )
@@ -87,7 +87,7 @@ L["guide"] = guide(
     dnm="Ask first: “Bigger or smaller unit? So multiply or divide?” A remainder stays in the smaller unit: 52 days = 7 weeks and 3 days, never 7.4 weeks. A leap year has 366 days.",
     model="The unit ladder (second, minute, hour, day, week) and double number lines (weeks and days, years and months).",
     avoid="Multiplying by 10 or 100. Writing a remainder as a decimal of the unit. Saying a year is always 365 days.",
-    strands=["multiply facts (fluency)", "divide by 60 (last week)", "mass units (last month)", "long multiplication (last term)"],
+    strands=["multiply facts (fluency)", "rounding (earlier grade)", "perimeter (last month)", "subtraction (earlier grade)"],
     checks=["1 minute = 60 seconds.", "1 hour = 60 minutes.", "1 week = 7 days."],
     gate="if the time facts are not secure, stay here. Build the unit ladder together and say each fact aloud.",
     vocab=[("convert", "change to a different unit"), ("larger unit", "a longer time: 1 hour is larger than 1 minute"), ("leap year", "a year with 366 days")],
@@ -102,12 +102,12 @@ L["guide"] = guide(
     stuck="Give the unit ladder. Point to the 2 units. Say the fact, then choose multiply or divide.",
     indep="Check every student's first ★ problem within 2 minutes. The unit ladder on every table. Read each question aloud. The ★★★ race problem has grid paper.",
     skip="Protect: the 6 time facts and single conversions (× or ÷ by 60, 24, 7, 12). Leave weeks and days with a remainder and the ★★★ problems until single conversions are secure.",
-    exits=["5 minutes = 300 seconds: larger to smaller (× 60).", "45 days = 6 weeks and 3 days: smaller to larger (÷ 7) with a remainder."],
+    exits=["7 minutes = 420 seconds: larger to smaller (× 60).", "45 days = 6 weeks and 3 days: smaller to larger (÷ 7) with a remainder."],
     show="Show “5 minutes and 6 seconds = ___ seconds”. “Which fact? Multiply or divide? Then add.” (306 seconds)",
     stems="“1 ___ = ___ ___.” “It is a smaller unit, so I multiply.” “It is a larger unit, so I divide.” “___ days = ___ weeks and ___ days.”",
     support="The unit ladder, a clock, a calendar, the convert tool, a number line in 7s.",
 )
-finish_warm(L, WARM4, "Times table chart for box 1; 1 hour = 60 minutes for box 2; grid paper for box 4.")
+finish_warm(L, WARM4, "Times table chart for box 1; a number line 640 to 650 for box 2; squared paper for box 3; base-10 blocks for box 4.")
 L["learn_guide"] = gd(intro="In this part we learn 3 words: convert, larger unit and leap year.",
                       point="Convert means change the unit, not the amount of time. A smaller unit needs more of them, so we multiply; a larger unit needs fewer, so we divide.",
                       ell="Point along the ladder: “smaller, larger.” Echo each fact: “1 week = 7 days.” Show a calendar for weeks and leap years.",
@@ -170,11 +170,99 @@ attach(L, {
           tell="“Same unit first. Then compare.”", reveals="Converts, then compares. Skip if overloaded.", tools=[CV("min-s", [5])]),
     ],
     "exit": [
-        N("In this problem we convert minutes to seconds.", "300: 5 × 60.", ["Smaller unit: multiply."], "Read the question aloud.", "Read aloud.",
-          "Writing 500. Note it; reteach the time facts.", reveals="Larger to smaller (× 60)."),
-        N("In this problem we convert days to weeks and days.", "6 weeks and 3 days: 6 × 7 = 42, 45 − 42 = 3.", ["Larger unit: divide by 7."], "Read the question aloud.", "Read aloud.",
-          "Writing 6.3 weeks. Note it for tomorrow.", reveals="Smaller to larger (÷ 7) with a remainder."),
+        N("In this problem we convert minutes to seconds.", "Seconds are a smaller unit, so there are more of them: each minute is 60 seconds, 7 × 60 = 420.", ["Smaller unit: multiply."], "Read the question aloud.", "Read aloud.",
+          "Writing 700. Note it; reteach the time facts.", reveals="Larger to smaller (× 60).", tools=[CV("min-s", [1, 7])]),
+        N("In this problem we convert days to weeks and days.", "Weeks are larger, so we find how many 7s fit: 6 × 7 = 42, and 45 − 42 = 3 days stay as days: 6 weeks and 3 days.", ["Larger unit: divide by 7."], "Read the question aloud.", "Read aloud.",
+          "Writing 6.3 weeks. Note it for tomorrow.", reveals="Smaller to larger (÷ 7) with a remainder.", tools=[NL7(42)]),
     ],
 })
 big_boxes(L)
 finish(L)
+
+
+# ---------------------------------------------------------------- 26 Nov: support cards + warm-up guides (QA qw5)
+from lessons import _gd as _gd0
+
+
+def _S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _add_support(L, S):
+    for sec, lst in S.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, s in zip(L[sec], lst):
+            p["guide"] = (p.get("guide") or "") + _gd0(support=s)
+
+
+def _mul(n, big_, small, k, pair):
+    return _S([f"Make {n} strips, one for each {big_[:-1] if n > 1 else big_}.", f"Write {k} {small} on each strip.", f"Count in {k}s: {', '.join(str(k * i) for i in range(1, n + 1))}."],
+              [f"Draw a double number line: {big_} on top, {small} below.", f"Mark 0 to {n} on top and count in {k}s below."],
+              f"“{small.capitalize()} are a smaller unit, so we need more: {n} × {k} = {n * k}.”", [CV(pair, list(range(1, n + 1))) if pair else CVX(big_, small, k, list(range(1, n + 1)))])
+
+
+def _div(total, big_, small, k, pair):
+    q, r = divmod(total, k)
+    left = f", {r} {small} left" if r else ""
+    return _S([f"Take {total} counters ({small}).", f"Make groups of {k}: each group is 1 {big_[:-1]}.", f"{q} groups{left}."],
+              [f"Draw a number line from 0 to {total}. Jump in {k}s.", f"Count the jumps: {q}{left}."],
+              f"“{big_.capitalize()} are a larger unit, so we need fewer: {total} ÷ {k} = {q}{' r ' + str(r) if r else ''}.”",
+              [{"k": "numberline", "from": 0, "to": total, "step": k, "labels": "all", "jumps": [[i * k, i * k + k, str(k)] for i in range(q)]}] + ([CV(pair, [q])] if pair else []))
+
+
+_add_support(L, {
+    "prereq": [
+        _S(["Watch the second hand go once round a clock.", "Count in 5s on the numbers: 5, 10 ... 60."], ["Draw a clock face. Write 5, 10, 15 ... 60 around it."], "“Once round is 60 seconds.”", [CLK("8:00"), CV("min-s", [1])]),
+        _S(["Move the minute hand from 8:00 to 9:00.", "Count the minutes in 5s: 60."], ["Draw a time line 8:00 to 9:00 in 5-minute steps."], "“Once round is 60 minutes.”", [CLK("8:00", "9:00")]),
+        _S(["Point to each day on a calendar row.", "Count: 7."], ["Draw a week strip with 7 boxes, one for each day."], "“1 week is 7 days.”", [{"k": "calendar", "month": "November"}, CV("wk-d", [1])]),
+    ],
+    "ido": [
+        _S(["Use a calendar: count the months (12) and the weeks (52).", "Use a clock: the hour hand goes round twice in a day (24 hours)."], ["Draw the unit ladder: second, minute, hour, day, week, year with the numbers."],
+           "“Each unit has its own number: 24, 12, 52, 365.”", [CV("d-h", [1]), {"k": "calendar", "mode": "year"}]),
+        _mul(3, "weeks", "days", 7, "wk-d"),
+        _div(52, "weeks", "days", 7, None),
+    ],
+    "wedo": [
+        _mul(4, "years", "months", 12, None),
+        _mul(5, "minutes", "seconds", 60, "min-s"),
+        _div(180, "hours", "minutes", 60, "h-min"),
+        _S(["Use a clock: once round is 60 minutes, not 100.", "Use a calendar: count 2 weeks of days.", "Use 2 strips of 24 hours."], ["Write each fact on the ladder card and check."],
+           "“Check each fact with a clock or a calendar.”", [CLK("8:00", "9:00"), CV("d-h", [1, 2])]),
+    ],
+    "youdo": [
+        _mul(2, "days", "hours", 24, "d-h"),
+        _mul(4, "weeks", "days", 7, "wk-d"),
+        _mul(3, "hours", "minutes", 60, "h-min"),
+        _div(240, "minutes", "seconds", 60, "min-s"),
+        _div(30, "weeks", "days", 7, None),
+        _S(["Time 6 seconds: clap 6 times.", "Think of 6 minutes: a short song.", "A school day: from 7:00 to 1:00 is 6 hours."], ["Draw a time line from 7:00 to 1:00 in hours."],
+           "“Think about how long things really take.”", [CLK("7:00", "13:00")]),
+        _div(52, "weeks", "days", 7, None),
+        _S(["Change Mo's time: 5 strips of 60 seconds and 6 more: 306.", "Put 306 and 298 counters (or bars) side by side.", "Less time is faster."],
+           ["Draw 2 bars: 306 seconds and 298 seconds."], "“Same unit first, then compare: fewer seconds is faster.”",
+           [CV("min-s", [5]), {"k": "barmodel", "mode": "compare", "bars": [{"label": "Mo", "value": 306}, {"label": "Eva", "value": 298}], "diff": "?"}]),
+    ],
+    "exit": [_mul(7, "minutes", "seconds", 60, "min-s"), _div(45, "weeks", "days", 7, None)],
+})
+
+L["warm4_guides"] = [
+    _gd0(intro="We find 7 × 8.", steps=["7 × 4 = 28.", "Double it: 56."], point="8 is double 4, so 7 × 8 is double 7 × 4.", ell="Frame: “7 groups of 8 is ___.”",
+         tier2="Multiplication chart: read down the 8 column.", watch="Writing 54. Response: “Double 28.”", tools=[{"k": "multchart", "col": 8, "hit": [7, 8]}],
+         support=_S(["Make 7 rows of 8 counters.", "Split into 2 halves of 7 rows of 4: 28 each."], ["Draw a 7 by 8 array split in the middle."], "“28 + 28 = 56.”", [{"k": "array", "rows": 7, "cols": 8, "split": 4, "showTotal": True}])),
+    _gd0(intro="We round 647 to the nearest ten.", steps=["647 is between 640 and 650.", "Halfway is 645.", "647 is past halfway: 650."], point="We round to the closer ten: 647 is nearer 650.",
+         ell="Frame: “647 is closer to ___.”", tier2="Number line 640 to 650.", watch="Writing 640. Response: “Is 7 past halfway?”",
+         tools=[{"k": "numberline", "from": 640, "to": 650, "step": 1, "labels": [640, 645, 650], "marks": [647]}],
+         support=_S(["Make a floor line 640 to 650.", "Stand on 647. Walk to the closer end."], ["Draw the line. Mark 645 and 647."], "“Past halfway rounds up to 650.”",
+                    [{"k": "numberline", "from": 640, "to": 650, "step": 1, "labels": [640, 645, 650], "marks": [647]}])),
+    _gd0(intro="We find the perimeter of a 7 cm by 2 cm rectangle.", steps=["Add all 4 sides.", "7 + 2 + 7 + 2.", "18 cm."], point="Perimeter is the distance all the way around: 2 long and 2 short sides.",
+         ell="Frame: “The perimeter is ___ cm.”", tier2="Squared paper.", watch="Writing 9 (2 sides) or 14 (area). Response: “Walk all the way around.”", tools=[{"k": "grid", "cols": 7, "rows": 2}],
+         support=_S(["Lay straws of 7, 2, 7, 2 cm as a rectangle.", "Add the lengths."], ["Draw it on squared paper. Label all 4 sides."], "“7 + 2 + 7 + 2 = 18.”", [{"k": "grid", "cols": 7, "rows": 2}])),
+    _gd0(intro="We subtract 358 from 702.", steps=["Ones: no tens to exchange, so exchange 1 hundred for 10 tens, then 1 ten for 10 ones.", "Ones: 12 − 8 = 4. Tens: 9 − 5 = 4.", "Hundreds: 6 − 3 = 3."],
+         point="702 is also 6 hundreds, 9 tens and 12 ones: exchanging keeps the number the same.", ell="Frame: “I exchange 1 ___ for 10 ___.”", tier2="Base-10 blocks.",
+         watch="Writing 456 (takes 2 from 8). Response: “Top minus bottom. Exchange first.”", tools=[{"k": "column", "op": "-", "a": 702, "b": 358}],
+         support=_S(["Build 702 with base-10 blocks.", "Exchange 1 hundred for 10 tens, then 1 ten for 10 ones.", "Take away 358."], ["Draw 702 as blocks. Cross out 358."], "“702 − 358 = 344.”",
+                    [{"k": "column", "op": "-", "a": 702, "b": 358}])),
+]
+for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g

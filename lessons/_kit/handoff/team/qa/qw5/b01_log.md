@@ -89,3 +89,11 @@
 - [omission] no problem had a Tools row -> tools added to all 20 problems (mixed-number tool with the fraction, number line in the unit fraction, equal groups with the remainder, multiplication chart column)
 - answers recomputed (2 1/3, 3 5/6, 4 4/7, 4 1/2, 2 3/4, 7 1/3, 10 7/10, 1 3/4, 12/5 = 2 2/5, 2 2/3, 3 1/3, 6 3/4, 3 1/2 L, 10 3/4, 5, 1 3/5, 3 7/8): correct; bar and circle pictures match the fractions. No CCSS gaps listed.
 - [support] support cards on 20 problems + 4 warm4_guides (set as each box's guide); tools preloaded
+
+## G4_Convert_units_of_time
+- [repeat] warm4 box 2 "3,600 ÷ 60" (converting with 60 = today's skill) -> rounding "Round 647 to the nearest ten." (650)
+- [repeat] warm4 box 3 "1 kilogram = ___ grams" (unit conversion, today's cluster 4.MD.A.1) -> perimeter of a 7 cm by 2 cm rectangle (18 cm)
+- [practice-level] warm4 box 4: 36 × 24 (2-digit × 2-digit, G4) -> 702 − 358 = 344 (3-digit); strands, tier2, Rotate line updated
+- [repeat] exit 1 "Convert 5 minutes to seconds" was We Do 2 -> 7 minutes = 420 seconds; exit Points say why (smaller unit, more of them; 7s that fit, days left stay days); exit tools added
+- answers recomputed (24, 12, 52, 365; 21; 7 w 3 d; 36, 48; 300; 3; F T T; 48, 28, 180, 4; 4 w 2 d; 6 hours; No; Eva 306 &gt; 298; 420; 6 w 3 d): correct. CCSS MD Q2 "best estimate" type present.
+- [support] support cards on 21 problems + 4 warm4_guides (set as each box's guide); tools preloaded (convert pairs with the rows, number lines in 7s / 60s, clocks with start and end, calendar)

@@ -35,8 +35,8 @@ L = dict(
     prereq=[
         dict(q=wq("Round 728 to the nearest 10.", rline(720, 730, 728, step=1)) + big("{B}"), a="730",
              slide="Round 728 to the nearest 10."),
-        dict(q=big("600, 700, {B}") + wq("Count in 100s."), a="800", slide="Count in 100s: 600, 700, ___."),
-        dict(q=big("700, {B}, 800") + wq("Find halfway."), a="750", slide="Find halfway: 700, ___, 800."),
+        dict(q=wq("Count in 100s.") + big("600, 700, {B}"), a="800", slide="Count in 100s: 600, 700, ___."),
+        dict(q=wq("Find halfway.") + big("700, {B}, 800"), a="750", slide="Find halfway: 700, ___, 800."),
     ],
     intro=dict(
         vocab=[("round to the nearest", "find the closest multiple of 10, 100 or 1,000"), ("multiple", "a number in the count: 10, 20, 30 or 100, 200, 300"),
@@ -46,11 +46,11 @@ L = dict(
         stem="___ is between ___ and ___. It is closer to ___, so it rounds to ___.",
     ),
     ido=[
-        dict(prompt="Round 62 to the nearest 10. Then to the nearest 100.", svg=rline(60, 70, 62, step=1), a="60; 100",
+        dict(prompt="Round 62 to the nearest 10. Then to the nearest 100.", svg=rline(60, 70, 62, step=1), work=frs("to the nearest 10: {B}", "to the nearest 100: {B}"), a="60; 100",
              notes="62 is between 60 and 70. Halfway is 65. 62 is closer to 60. Between 0 and 100, halfway 50: 62 is closer to 100."),
-        dict(prompt="Round 2,755 to the nearest 10, 100 and 1,000.", svg=rline(2000, 3000, 2755, step=100), a="2,760; 2,800; 3,000",
+        dict(prompt="Round 2,755 to the nearest 10, 100 and 1,000.", svg=rline(2000, 3000, 2755, step=100), work=frs("to the nearest 10: {B}", "to the nearest 100: {B}", "to the nearest 1,000: {B}"), a="2,760; 2,800; 3,000",
              notes="Nearest 10: 2,750 and 2,760, halfway 2,755: exactly halfway, so the next, 2,760. Nearest 100: 2,700 and 2,800, halfway 2,750: 2,800. Nearest 1,000: halfway 2,500: 3,000."),
-        dict(prompt="Round 3,500 to the nearest 1,000. It is exactly halfway.", svg=rline(3000, 4000, 3500, step=100), a="4,000",
+        dict(prompt="Round 3,500 to the nearest 1,000. It is exactly halfway.", svg=rline(3000, 4000, 3500, step=100), work=big("{B}"), a="4,000",
              notes="3,500 is exactly halfway between 3,000 and 4,000. Halfway goes to the next multiple: 4,000."),
     ],
     wedo=[
@@ -193,3 +193,126 @@ attach(L, {
           "Circling 8,000. Note it.", reveals="Knows the halfway rule."),
     ],
 })
+
+
+# ---------- QA qw5 b06 (27 Nov): tools pre-loaded with each problem's numbers, Visual / concrete support cards,
+# warm-up teacher notes (Tim's requests 1, 2, 3, 9). Steps written "1. .. 2. .." become a numbered list.
+import re as _re
+from lessons import _gd as _g26
+
+
+def _steps_ol(h):
+    def fix(m):
+        t = m.group(1)
+        if not t.startswith("1. "): return m.group(0)
+        parts, pos, i = [], 3, 1
+        while True:
+            j = t.find(f" {i + 1}. ", pos)
+            if j < 0: parts.append(t[pos:].strip()); break
+            parts.append(t[pos:j].strip()); pos = j + len(f" {i + 1}. "); i += 1
+        if len(parts) < 2: return m.group(0)
+        return "<h4>How to do it</h4><ol>" + "".join(f"<li>{x}</li>" for x in parts) + "</ol>"
+    return _re.sub(r"<h4>How to do it</h4><p>(.*?)</p>", fix, h, flags=_re.S)
+
+
+def _sup(p, tools, concrete, visual, say, ideas=None):
+    """Set this problem's tools (pre-loaded with its numbers; replaces a generic Tools row) and add its Visual /
+    concrete support card."""
+    g = _re.sub(r'<div class="gtools" data-tools="[^"]*"></div>', "", _steps_ol(p.get("guide", "")))
+    ol = lambda v: [_re.sub(r"^\d+\.\s+", "", x) for x in v] if isinstance(v, list) else v    # the card numbers its lists
+    p["guide"] = g + _g26(tools=tools, support=dict(concrete=ol(concrete), visual=ol(visual), say=say, ideas=ideas, tools=tools))
+
+
+def _warm(L, guides):
+    """Teacher notes for the 4 warm-up boxes (the sheet view reads each box's own guide)."""
+    L["warm4_guides"] = guides
+    guides = [_re.sub(r"<li>\d+\.\s+", "<li>", g) for g in guides]          # the lists number themselves
+    L["warm4_guides"] = guides
+    for w, g in zip(L["warm4"], guides): w["guide"] = g
+
+
+def _cols(n): return ["TTh", "Th", "H", "T", "O"] if n >= 10000 else (["Th", "H", "T", "O"] if n >= 1000 else ["H", "T", "O"])
+
+
+def RN(p, val, to, ans):
+    """support for rounding val to the nearest `to` (10, 100, 1,000)."""
+    lo = val // to * to; hi = lo + to; mid = lo + to // 2
+    _sup(p, [NLT(lo, hi, to // 10, val) | {"labels": [lo, mid, hi]}, {"k": "pvchart", "cols": _cols(val), "digits": val}],
+         [f"1. Make {val:,} with place value counters.", f"2. Lay a strip from {lo:,} to {hi:,} with halfway {mid:,} marked.",
+          f"3. Put a counter on {val:,}. Which end is closer? {ans}."],
+         [f"1. Draw a number line from {lo:,} to {hi:,}.", f"2. Mark halfway: {mid:,}.", f"3. Mark {val:,}. Write the closer multiple: {ans}."],
+         f"“{val:,} is between {lo:,} and {hi:,}. Halfway is {mid:,}. We choose the closer multiple; halfway goes to the next one.”")
+
+
+def RNMULTI(p, val, answers):
+    """support for rounding one number to the nearest 10, 100 and 1,000."""
+    tools = [{"k": "pvchart", "cols": _cols(val), "digits": val}]
+    for to in (10, 100, 1000):
+        lo = val // to * to
+        tools.append(NLT(lo, lo + to, to // 10, val) | {"labels": [lo, lo + to // 2, lo + to], "label": f"Number line: nearest {to:,}"})
+    _sup(p, tools,
+         [f"1. Make {val:,} with place value counters.", "2. For each place, find the 2 multiples on a number line strip and halfway.",
+          f"3. Put a counter on {val:,} each time. Write the closer multiple: {answers}."],
+         ["1. Draw 3 number lines: 10s, 100s, 1,000s.", f"2. Mark {val:,} on each and the halfway point."],
+         "“Same number, different places to round to: each time we find the 2 multiples and halfway.”")
+
+
+def RNSET(p, target, to, nums, ans):
+    lo, hi = target - to // 2, target + to // 2
+    _sup(p, [NLT(target - to, target + to, to // 10, target) | {"labels": [target - to, lo, target, hi, target + to], "marks": nums}],
+         [f"1. Lay a strip from {target - to:,} to {target + to:,}.", f"2. Shade from {lo:,} up to just before {hi:,}: these round to {target:,}.",
+          "3. Put a counter on each number. Circle the ones in the shaded part."],
+         [f"1. Draw the number line and mark {lo:,} and {hi:,}.", f"2. {lo:,} is halfway: it rounds up to {target:,}. {hi:,} rounds up past it.", f"3. {ans}."],
+         f"“Numbers from {lo:,} to just below {hi:,} round to {target:,}.”")
+
+
+RN(L["prereq"][0], 728, 10, "730")
+_sup(L["prereq"][1], [NLT(0, 1000, 100, 800) | {"labels": "all"}], ["1. Hold up hundred flats: 600, 700 ...", "2. Add 1 more flat: 800."],
+     ["1. Draw jumps of 100 on a number line.", "2. Land on 800."], "“Counting in 100s adds 1 hundred each time.”")
+_sup(L["prereq"][2], [NLT(700, 800, 10, 750) | {"labels": [700, 750, 800]}], ["1. Lay a strip from 700 to 800. Fold it in half.", "2. The fold is at 750."],
+     ["1. Draw 700 to 800 in 10s.", "2. Count 5 jumps from each end: 750."], "“Halfway is the same distance from both ends: 50 each way.”")
+_sup(L["ido"][0], [NLT(60, 70, 1, 62) | {"labels": [60, 65, 70]}, NLT(0, 100, 10, 62) | {"labels": [0, 50, 100]}],
+     ["1. Strip 60 to 70: 62 is closer to 60.", "2. Strip 0 to 100: 62 is past 50, so closer to 100."],
+     ["1. Draw 2 number lines: 60 to 70 and 0 to 100.", "2. Mark 62 and halfway on each."], "“The place we round to changes the 2 multiples.”")
+RNMULTI(L["ido"][1], 2755, "2,760; 2,800; 3,000")
+RN(L["ido"][2], 3500, 1000, "4,000")
+RN(L["wedo"][0], 6143, 100, "6,100")
+RNSET(L["wedo"][1], 650, 10, [653, 655, 645, 545, 648, 641], "653, 645, 648")
+RN(L["wedo"][2], 4725, 1000, "5,000")
+RNMULTI(L["wedo"][3], 547639, "547,640; 547,600; 548,000")
+RN(L["youdo"][0], 74, 10, "70")
+RN(L["youdo"][1], 1552, 100, "1,600")
+RNMULTI(L["youdo"][2], 9867, "9,870; 9,900; 10,000")
+RNSET(L["youdo"][3], 5400, 100, [5430, 5450, 5380, 5340, 5425, 5325], "5,430, 5,380, 5,425")
+RN(L["youdo"][4], 21075, 1000, "21,000")
+RN(L["youdo"][5], 36482, 1000, "36,000")
+RN(L["youdo"][6], 37, 100, "0")
+RNSET(L["youdo"][7], 370, 10, [365, 374], "smallest 365, greatest 374")
+RNMULTI(L["exit"][0], 4368, "4,370; 4,400; 4,000")
+RN(L["exit"][1], 8500, 1000, "9,000")
+
+_warm(L, [
+    gd(intro="In this box we multiply 7 × 8.", point="7 × 8 is 7 groups of 8: 5 × 8 = 40 and 2 × 8 = 16 make 56.", steps=["5 × 8 = 40.", "2 × 8 = 16.", "40 + 16 = 56."],
+       ell="Frame: “7 times 8 is ___.”", tier2="Multiplication chart: column 7, down to row 8.", watch="Writing 54. Response: “Split 7 into 5 and 2.”",
+       tools=[{"k": "multchart", "col": 7, "row": 8}],
+       support=dict(concrete=["Make 7 rows of 8 counters.", "Split after 5 rows: 40 and 16."], visual=["Draw a 7 by 8 array split after 5 rows."],
+                    say="“7 rows of 8 is 56.”", tools=[{"k": "array", "rows": 7, "cols": 8, "split": 5, "showTotal": True}])),
+    gd(intro="In this box we find the value of the 6 in 46,213.", point="The 6 is in the thousands place, so it is worth 6 thousands: 6,000.",
+       steps=["Put 46,213 in a place value chart.", "The 6 is in the thousands.", "Write 6,000."], ell="Frame: “The 6 is worth ___.”", tier2="Place value chart with headings.",
+       watch="Writing 6. Response: “Which place is the 6 in?”", tools=[{"k": "pvchart", "cols": ["TTh", "Th", "H", "T", "O"], "digits": "46,213"}],
+       support=dict(concrete=["Make 46,213 with place value counters.", "Point to the thousands: 6 counters of 1,000."], visual=["Write 46,213 under place headings.", "Ring the 6: thousands."],
+                    say="“A digit's value depends on its place.”", tools=[{"k": "pvchart", "cols": ["TTh", "Th", "H", "T", "O"], "digits": "46,213"}])),
+    gd(intro="In this box we compare 72,160 and 71,980.", point="Compare from the left: same ten thousands (7); thousands 2 > 1, so 72,160 > 71,980.",
+       steps=["Line up the digits.", "Ten thousands: 7 and 7.", "Thousands: 2 and 1. Write >."], ell="Frame: “___ is greater than ___.”", tier2="Place value chart for both.",
+       watch="Writing < because 980 > 160. Response: “Start at the left: the biggest place.”",
+       tools=[{"k": "compare", "a": 72160, "b": 71980}, {"k": "pvchart", "cols": ["TTh", "Th", "H", "T", "O"], "digits": "72,160"}],
+       support=dict(concrete=["Make both numbers with counters, one under the other.", "Compare the biggest place first."], visual=["Write the numbers one under the other.", "Ring the first digits that differ: 2 and 1."],
+                    say="“The first place that is different decides.”", tools=[{"k": "compare", "a": 72160, "b": 71980}])),
+    gd(intro="In this box we add 346 + 278.", point="Ones 6 + 8 = 14: exchange 10 ones for 1 ten. Tens 4 + 7 + 1 = 12: exchange 10 tens for 1 hundred. 624.",
+       steps=["6 + 8 = 14: write 4, exchange 1 ten.", "4 + 7 + 1 = 12: write 2, exchange 1 hundred.", "3 + 2 + 1 = 6: 624."], ell="Frame: “The total is ___.”",
+       tier2="Column method mat with counters.", watch="Writing 5114. Response: “Each place holds one digit. Exchange.”",
+       tools=[{"k": "column", "op": "+", "a": 346, "b": 278}, {"k": "pvchart", "cols": ["H", "T", "O"], "digits": 346}],
+       support=dict(concrete=["Make 346 and 278 with counters.", "Put the ones together: 14. Exchange 10 for 1 ten.", "Tens: 12. Exchange 10 for 1 hundred."],
+                    visual=["Draw the column method with the exchanged digits."], say="“10 in a place makes 1 in the next place.”",
+                    tools=[{"k": "column", "op": "+", "a": 346, "b": 278}])),
+])

@@ -75,3 +75,9 @@
 - [tools] number lines kept but now set per problem with the number marked; added place value chart (O, t, h) and decimal grid with the number; 3,086.157 chart with Th to th columns; [support] support cards on 20 problems + 4 warm-up notes (warm4_guides + each box's guide)
 - answers recomputed (4.15, Yes, 5, 3.7, 3.5, 7.0, 5.6, 3.8, False 34.0, 10.7, 2.3, 8.6, 4.3 / 7.9, 2.45 2.54 2.49, 3,086.2, 1.7 L, 4.25 and 4.34, False 10.0, 6.5, 8.5): correct. CCSS test item (3,086.157 to the nearest tenth) present.
 - [layout-fill] check A number line prints small (check cells cap pictures at 22 mm; renderer)
+
+## G4_Round_to_nearest_10_100_or_1000
+- [omission] the 3 I Do problems had no answer boxes (students "write it with me") -> boxes added (nearest 10 / 100 / 1,000 lines for 62 and 2,755; one box for 3,500); now 5 pages + 2 Extra Practice
+- [wording-sped-ell] check B and C put the instruction under the numbers -> "Count in 100s." / "Find halfway." first
+- [tools] number lines now carry labels at both multiples and halfway, plus a place value chart with each number; the 3-place items get one number line per place; [support] support cards on 20 problems + 4 warm-up notes (warm4_guides + each box's guide)
+- practice level: warm-up 7 × 8, value of a digit, compare, 346 + 278 -> fine. Answers recomputed (730, 800, 750, 60 / 100, 2,760 / 2,800 / 3,000, 4,000, 6,100, 653 645 648, False 5,000, 547,640 / 547,600 / 548,000, 70, 1,600, 9,870 / 9,900 / 10,000, 5,430 5,380 5,425, 21,000, 36,000, True 0, 365 and 374, 4,370 / 4,400 / 4,000, 9,000): correct. CCSS test item (one 6-digit number to several places) present.
