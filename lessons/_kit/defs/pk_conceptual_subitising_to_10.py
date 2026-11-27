@@ -121,12 +121,12 @@ L["warm_guide"] = _gd(intro="We look back at shapes and at shorter ribbons.", po
 for p, g in zip(L["prereq"], [
     _gd(intro="How many dots? Say it fast.",
         steps=["Look at the dots.", "Say how many without counting: 4.", "Circle 4."],
-        tools=[{"k": "dots"}, TF(4)],
+        tools=[{"k": "dotcards", "n": 4, "layout": "dice", "flash": 2}, TF(4)],
         point="Subitize up to 5: a square of 4 dots is 4 without counting.", say="“How many? Quick! How did you know?”", ell="Frame: “I see 4.”",
         tier2="Show the same pattern on a real dice.", watch="Counting one by one. Response: “Look at the shape: a square is 4.”"),
     _gd(intro="Some dots are red. How many red dots?",
         steps=["Find the red part.", "Say how many: 3.", "Circle 3."],
-        tools=[PW(5, 3, 2)],
+        tools=[PW(5, 3, 2), {"k": "dotcards", "n": 5, "layout": "line", "parts": [3, 2]}],
         point="A part is some of the group. The red dots are one part.", say="“Show me a part. How many in the red part?”", ell="Point and say: “part.”",
         tier2="Sort red and blue counters into two groups.", watch="Counting all the dots. Response: “That is the whole. Only the red part.”",
         stuck="Gate: if a child cannot subitize to 5, practice dice and finger patterns before the lesson."),
@@ -166,7 +166,7 @@ for p, g in zip(L["wedo"], [
         ell="Show 10 fingers.", tier2="A ten frame: 9 and 1 more fills it.", watch="Saying 9. Response: “Look, there is 1 more. 1 more than 9 is 10.”"),
     _gd(intro="Look at the ten frame. Then build it.",
         steps=["Look for a few seconds.", "Build it on your ten frame.", "Say the parts: 5 and 3.", "Say the whole: 8."],
-        tools=[TF(5, 3)],
+        tools=[TF(5, 3), {"k": "dotcards", "n": 8, "layout": "frame", "parts": [5, 3], "flash": 3}],
         point="Remember the parts to rebuild the whole: a full row of 5 and 3 more is 8.", say="“What number was it? How do you know?”", student="“5 on top and 3 more: 8.”",
         ell="Frame: “5 and 3 is 8.”", tier2="Show it for longer, or keep it in view.", watch="Building 5 only. Response: “Look again at the bottom row. 5 and how many more?”"),
 ]): p["guide"] = g
@@ -206,3 +206,79 @@ for p, g in zip(L["exit"], [
 from defs import _pk_w4 as w
 _E = L["warm4"]
 w.w4(L, [w.nextnum([7, 8, 9]), _E[0], w.night(when="last term"), _E[1]])
+
+
+# ---- qw7 b13 (26 Nov additions): Visual / concrete support card on every problem (tools pre-loaded); warm4_guides
+from lessons import _gd as _gd26
+
+
+def _S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _add26(L, cards):
+    for sec, lst in cards.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, sup in zip(L[sec], lst):
+            p["guide"] = str(p.get("guide", "")) + _gd26(support=sup)
+
+
+def _see(a, b, frame=False):
+    w = a + b
+    if frame:
+        c = [f"Put {a} red counters in a ten frame, then {b} yellow.", "Cover it. Lift your hand for 3 seconds. Say what you saw.", f"Count all to check: {w}."]
+    else:
+        c = [f"Make 2 groups with counters: {a} red and {b} yellow, a gap between.", "Cover them. Lift your hand for 3 seconds. Say what you saw.", f"Push the groups together. Count to check: {w}."]
+    return _S(c, [f"Draw a loop around the {a}. Draw a loop around the {b}.", f"Color {a} boxes and then {b} boxes on a ten frame: {w}."],
+              f"“I see {a} and {b}. There are {w} altogether.” We see small groups we know, so we do not count in ones.",
+              [{"k": "dotcards", "n": w, "layout": "frame", "parts": [a, b], "flash": 3}, PW(w, a, b)])
+
+
+_add26(L, {
+    "prereq": [
+        _S(["Make 4 with counters, like the dice: a square.", "Cover it. Lift your hand for a second. Say how many."], ["Look at the dice: 2 on top, 2 below.", "A square is 4. Circle 4."],
+           "“2 and 2 make a square: 4. We see it without counting.”", [{"k": "dotcards", "n": 4, "layout": "dice", "flash": 2}, {"k": "dice", "n": 1, "value": 4}]),
+        _S(["Make 3 red counters and 2 blue counters.", "Point to the red ones only. Count: 3."], ["Draw a loop around the red dots.", "Count only inside the loop: 3."],
+           "“3 red dots. The blue dots are another group.”", [{"k": "dotcards", "n": 5, "layout": "line", "parts": [3, 2]}, PW(5, 3, 2)]),
+    ],
+    "ido": [_see(4, 2), _see(4, 4)],
+    "wedo": [_see(6, 3), _see(5, 2), _see(9, 1), _see(5, 3, frame=True)],
+    "youdo": [_see(3, 3), _see(5, 2, frame=True),
+              _S(["Make the 3 plates with counters: 4 and 4, 6 and 1, 5 and 3.", "Count each plate to check: 8, 7, 8."],
+                 ["Say each plate: 4 and 4 is 8. 6 and 1 is 7. 5 and 3 is 8.", "Circle the 2 plates that make 8."],
+                 "“4 and 4 make 8. 5 and 3 make 8. 6 and 1 make 7, not 8.”",
+                 [PW(8, 4, 4), PW(8, 5, 3), {"k": "dotcards", "n": 7, "layout": "frame", "parts": [6, 1]}]),
+              _S(["Take 10 counters.", "Put them in 2 groups, for example 5 and 5 or 6 and 4.", "Count all to check: 10."],
+                 ["Draw a ten frame. Color 5 boxes red and 5 blue.", "Say your 2 parts."],
+                 "“I see 5 and 5. There are 10 altogether.” Other parts make 10 too.",
+                 [PW(10, 5, 5), {"k": "dotcards", "n": 10, "layout": "frame", "parts": [6, 4]}, TF(10)])],
+    "exit": [_S(["Make 6 and 2 with counters on a plate.", "Say: “I see 6 and 2. There are 8.”", "Take 10 counters. Put them in 2 groups on the ten frame."],
+                ["Draw a loop around 6 and around 2.", "Color 10 boxes in 2 colors."],
+                "“I see 6 and 2. There are 8 altogether.” “I see 9 and 1. There are 10.”",
+                [{"k": "dotcards", "n": 8, "layout": "frame", "parts": [6, 2], "flash": 3}, PW(8, 6, 2), PW(10, 9, 1)])],
+})
+
+L["warm4_guides"] = [
+    _gd26(intro="In this box we find the next number.", steps=["Point to 7, 8, 9.", "Say the next number.", "Write 10."],
+          point="Each number is 1 more than the one before. After 9 comes 10.", ell="Frame: “After 9 comes 10.”", tier2="Step along a floor number track: 7, 8, 9, 10.",
+          watch="Saying 9 again. Response: “9 is here. What comes just after 9?”", tools=[{"k": "numbertrack", "from": 1, "to": 10, "hide": [10], "marker": 9}],
+          support=_S(["Put 9 counters in a ten frame.", "Add 1 more: the frame is full. Count: 10."], ["Point along the number track: 7, 8, 9.", "The next box is 10."],
+                     "“After 9 comes 10. It is 1 more.”", [{"k": "numbertrack", "from": 1, "to": 10, "hide": [10], "marker": 9}, {"k": "tenframe", "count": 10}])),
+    _gd26(intro="In this box we find the shape with 3 sides.", steps=["Look at each shape.", "Count the sides.", "Circle the shape with 3 sides."],
+          point="A triangle has 3 straight sides. A square has 4. A circle has no straight sides.", ell="Frame: “It has 3 sides. It is a triangle.”", tier2="Trace each side with a finger.",
+          watch="Circling the square. Response: “Count the sides: 4. We want 3.”", tools=[{"k": "shapes2d", "shapes": ["circle", "square", "triangle"], "show": ["sides"]}],
+          support=_S(["Hold a real circle, square and triangle.", "Run a finger along each side and count."], ["Number the sides in the picture.", "3 sides: the triangle."],
+                     "“3 sides: a triangle.”", [{"k": "shapes2d", "shapes": ["circle", "square", "triangle"], "show": ["sides"]}])),
+    _gd26(intro="In this box we find the night picture.", steps=["Look at the 2 pictures.", "Find the moon.", "Circle the night picture."],
+          point="At night we see the moon and it is dark. In the day we see the sun.", ell="Frame: “This is night. I see the moon.”", tier2="Show a sun card and a moon card.",
+          watch="Circling the sun. Response: “What do we see at night?”", tools=[{"k": "clock", "time": "8:00", "digital": False}],
+          support=_S(["Hold up a sun card and a moon card.", "Say “day” for the sun and “night” for the moon."], ["Point to the dark sky.", "Circle the picture with the moon."],
+                     "“Moon is night. Sun is day.”", [{"k": "clock", "time": "8:00", "digital": False}])),
+    _gd26(intro="In this box we find the shorter ribbon.", steps=["Look at the 2 ribbons.", "Line up the ends.", "Circle the shorter one."],
+          point="Line up the ends at the start. The one that stops first is shorter.", ell="Frame: “The yellow ribbon is shorter.”", tier2="Put 2 real ribbons side by side.",
+          watch="Circling the longer ribbon. Response: “Which one stops first?”", tools=[{"k": "unitmeasure", "mode": "length", "items": [{"name": "purple ribbon", "len": 9, "color": "purple"}, {"name": "yellow ribbon", "len": 5, "color": "yellow"}]}],
+          support=_S(["Lay 2 real ribbons side by side.", "Line up the ends.", "The one that stops first is shorter."], ["Draw a line where each ribbon ends.", "Circle the shorter one: yellow."],
+                     "“Line up the ends. The yellow ribbon is shorter.”", [{"k": "unitmeasure", "mode": "length", "items": [{"name": "purple ribbon", "len": 9, "color": "purple"}, {"name": "yellow ribbon", "len": 5, "color": "yellow"}]}])),
+]

@@ -276,3 +276,93 @@ L["warm4"] = [
     dict(q=f'Circle the <b>heavier</b> one.{V(balance("teddy", "brick", heavy="right"))}', a="the brick (its side is down)", slide="Circle the heavier one.", strand="Mass", when="last term", calc=False),
 ]
 L["student_intro"] = "In this lesson we will find 1 more."
+
+
+# ---- qw7 (26 Nov additions): intro + pre-loaded tools + Visual / concrete support card on every problem; warm4_guides
+from lessons import _gd as _gd26
+
+
+def _S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _add26(L, cards):
+    """cards: {section: [(intro, tools, support), ...]}; adds an intro and tools at the top (if the note has none) and the card."""
+    for sec, lst in cards.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, (intro, tools, sup) in zip(L[sec], lst):
+            g = str(p.get("guide", ""))
+            head = _gd26(intro=intro if "<h4>Introduce</h4>" not in g else None,
+                         tools=tools if "gtools" not in g.split("gsupport")[0] else None)
+            p["guide"] = head + g + _gd26(support=sup)
+
+
+TF5 = lambda n: {"k": "tenframe", "count": n, "frames": 1}
+NT5 = lambda m, **k: {"k": "numbertrack", "from": 1, "to": 5, "marker": m, **k}
+FG = lambda n: {"k": "fingers", "n": n}
+_add26(L, {
+    "prereq": [
+        (None, None, _S(["Put a counter on each strawberry.", "Count the counters: 1, 2, 3, 4."], ["Draw 4 dots.", "Tick each dot as you count."],
+                        "“One number for each strawberry. The last number is how many: 4.”", [{"k": "counters", "n": 4, "color": "red"}, FG(4)])),
+        (None, None, _S(["Show 1, 2, 3 fingers.", "Put up 1 more finger. Count: 4."], ["Point to 1, 2, 3 on the track.", "Step 1 box along: 4."],
+                        "“The next number is 1 more: after 3 comes 4.”", [NT5(3, hide=[4]), FG(3)])),
+    ],
+    "ido": [
+        (None, None, _S(["Put 3 counters on a five frame.", "Put 1 more in the next box.", "Count forwards from 3: 4."], ["Point to 3 on the track.", "Step 1 box along: 4."],
+                        "“We already have 3. 1 more: 3 ... 4.”", [TF5(3), NT5(3)])),
+        (None, None, _S(["Put 1 counter on a five frame.", "Put 1 more. Count: 2."], ["Show 1 finger. Put up 1 more: 2.", "Step from 1 to 2 on the track."],
+                        "“1 more than 1 is 2: the next number.”", [TF5(1), FG(1)])),
+    ],
+    "wedo": [
+        (None, None, _S(["Put 2 counters on a five frame.", "Put 1 more. Count forwards: 2 ... 3."], ["Point to 2 on the track.", "Step 1 box along: 3."],
+                        "“1 more apple makes the group 1 bigger: 3.”", [TF5(2), NT5(2)])),
+        (None, None, _S(["Put 4 counters on a five frame.", "Find the gap: 1 box.", "Put 1 more. It is full: 5."], ["Point to 4 on the track.", "Step 1 box along: 5."],
+                        "“4 and 1 more fills the five frame. Full is 5.”", [TF5(4), NT5(4)])),
+        (None, None, _S(["Build cube towers of 1, 2, 4 and 5 in a staircase.", "Build the tower of 2 again. Add 1 cube: 3.", "Put it in the gap."],
+                        ["Point along the towers: 1, 2, ?, 4, 5.", "The number after 2 on the track is 3."], "“Each tower is 1 cube more. 1 more than 2 is 3.”",
+                        [NT5(2, hide=[3]), {"k": "objects", "kind": "cube", "n": 3, "color": "blue"}])),
+        (None, None, _S(["Make each day with cubes: 1, 2, 3.", "Make day 4: 3 cubes and 1 more.", "Count: 4."], ["Point to 3 on the track.", "Step 1 box along: 4."],
+                        "“Each day is 1 more. 1 more than 3 is 4.”", [{"k": "objects", "kind": "cube", "n": 4, "color": "red"}, NT5(3, hide=[4])])),
+    ],
+    "youdo": [
+        (None, None, _S(["Put 3 counters on a plate.", "Put 1 more. Count from 3: 4."], ["Draw 1 date in the space.", "Count all the dates: 4."],
+                        "“1 more is just one: 3 ... 4.”", [TF5(3), {"k": "counters", "n": 3, "color": "red"}])),
+        (None, None, _S(["Put 2 balls on the table.", "Put 1 more ball. Count: 3."], ["Point to 2 on the track.", "Step 1 box along: 3. Circle 3."],
+                        "“2 balls and 1 more ball is 3.”", [{"k": "objects", "kind": "ball", "n": 3}, NT5(2)])),
+        (None, None, _S(["Make 3 counters. Put 1 more: 4.", "Match your 4 counters to each group of ducks.", "The group that matches is 1 more."],
+                        ["Point to 3 on the track.", "Step 1 box along: 4. Find the group of 4."], "“1 more than 3 is 4, not 5.”",
+                        [TF5(3), {"k": "dotcards", "n": 4}, NT5(3)])),
+        (None, None, _S(["Put 4 flowers or counters in a cup.", "Put 1 more. Count forwards from 4: 5."], ["Show 4 fingers. Put up 1 more: 5.", "Draw 1 more flower."],
+                        "“We know 4. 1 more: 5.”", [TF5(4), FG(4)])),
+    ],
+    "exit": [
+        (None, None, _S(["Put 3 counters on a five frame.", "Put 1 more. Count: 4.", "Stand on 4 on a floor track."], ["Point to 3 on the track.", "Step 1 box along: 4."],
+                        "“1 more than 3 is 4: one step along.”", [TF5(3), NT5(3)])),
+    ],
+})
+
+L["warm4_guides"] = [
+    _gd26(intro="In this box we count the dots.", steps=["Touch each dot.", "Say one number for each dot.", "The last number is how many: 3."],
+          point="We see 3 dots in a line on the dice. The last number we say tells how many.", ell="Frame: “There are 3 dots.”", tier2="Put a counter on each dot.",
+          watch="Counting a dot twice. Response: “Touch each dot once.”", tools=[{"k": "dice", "n": 1, "value": 3}],
+          support=_S(["Put 3 counters on the dots.", "Move each one as you count: 1, 2, 3."], ["Draw 3 dots.", "Tick each dot as you count."],
+                     "“The last number tells how many: 3.”", [{"k": "dotcards", "n": 3}, {"k": "dice", "n": 1, "value": 3}])),
+    _gd26(intro="In this box we find the triangle.", steps=["Look at the 3 shapes.", "Count the corners.", "Circle the shape with 3 corners."],
+          point="A triangle has 3 straight sides and 3 corners.", ell="Frame: “This is a triangle. It has 3 corners.”", tier2="Trace each shape with a finger.",
+          watch="Circling the square. Response: “Count the corners: 3 or 4?”", tools=[{"k": "shapes2d", "shapes": ["circle", "triangle", "square"], "hideNames": True}],
+          support=_S(["Hold a circle, a triangle and a square block.", "Touch each corner and count."], ["Draw a triangle.", "Dot its 3 corners."],
+                     "“3 corners, 3 sides: a triangle.”", [{"k": "shapes2d", "shapes": ["circle", "triangle", "square"], "show": ["vertices"]}])),
+    _gd26(intro="In this box we find the ball in the box.", steps=["Look at each picture.", "Find the ball inside the box.", "Circle that picture."],
+          point="In means inside something: the box is all around the ball.", ell="Frame: “The ball is in the box.”", tier2="Put a real ball in, then in front of, a box.",
+          watch="Circling the ball in front of the box. Response: “Is the ball inside?”", tools=[{"k": "position", "obj": "ball", "hide": True}],
+          support=_S(["Put a ball in a box. Say “in”.", "Put it in front of the box. Say “in front of”."], ["Point to the box in each picture.", "Is the ball inside it?"],
+                     "“In means inside.”", [{"k": "position", "obj": "ball", "hide": True}])),
+    _gd26(intro="In this box we find the heavier one.", steps=["Look at the balance.", "Find the side that is down.", "Circle the brick."],
+          point="The heavier one pushes its side of the balance down.", ell="Frame: “The brick is heavier.” Push a hand down for “heavier”.",
+          tier2="Hold a teddy in one hand and a brick in the other.", watch="Circling the side that is up. Response: “Heavy goes down.”",
+          tools=[{"k": "scale", "mode": "balance", "left": ["teddy"], "right": ["cube", "cube", "cube"]}],
+          support=_S(["Put a teddy and a brick on a balance.", "Watch which side goes down: the brick."], ["Point to the low side of the balance.", "Circle what is on it."],
+                     "“The heavier side goes down.”", [{"k": "scale", "mode": "balance", "left": ["teddy"], "right": ["cube", "cube", "cube"]}])),
+]

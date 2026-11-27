@@ -8,16 +8,19 @@ multiple choice, True / False, "circle all that apply", "Explain why". Year buil
 from defs._yb45 import (N, attach, finish_warm, guide, gd, fr, frs, big, calc, Wm, vis, sf, lines, yes_no, mc, tf_rows,
                         choices, pick, big_boxes, finish, unit_chart, objrow, icon, glass, ruler_cm, MS)
 
-CV = lambda pair: {"k": "convert", "pair": pair}
+CV = lambda pair, rows=None: {"k": "convert", "pair": pair, **({"rows": rows} if rows else {})}
 JUG = lambda v: {"k": "jug", "value": v, "max": 1000, "step": 100, "unit": "mL"}
 SC = lambda v: {"k": "scale", "mode": "dial", "value": v, "max": 1000, "step": 100, "unit": "g"}
-RU = {"k": "ruler", "unit": "cm", "length": 15, "start": 0, "end": 12, "object": "pencil"}
+RU = {"k": "ruler", "unit": "cm", "length": 10, "start": 0, "end": 7, "object": "ribbon"}
+UC = {"k": "datatable", "title": "Metric units", "cols": ["Length", "Mass", "Capacity"], "rows": ["small", "", "", "big"],
+      "data": [["mm", "g", "mL"], ["cm", "kg", "L"], ["m", "t", ""], ["km", "", ""]]}
+T_KG = {"k": "convert", "from": "t", "to": "kg", "factor": 1000, "rows": [1, 2]}
 
 WARM4 = [
     calc("8 × 9 =", "72", "Multiply facts", "fluency"),
     Wm(big(f"{sf(1, 2)} × 8 = {{B}}"), "4", "1 half of 8 = ___", "Fractions", "last week"),
     calc("4,500 ÷ 100 =", "45", "Divide by 10, 100", "last month"),
-    calc("324 × 26 =", "8,424", "Multiply", "last term"),
+    calc("34 × 26 =", "884", "Multiply", "last term"),
 ]
 
 L = dict(
@@ -120,7 +123,7 @@ attach(L, {
           "Frame: “kg is a unit of mass.”", "Hold a 1 kg bag.", "Circling mL. Response: “mL measures how much a cup holds.”", tools=[SC(500)]),
         N("In this problem we compare 1 m and 1 km.", "1 km is 1,000 m: about a 12-minute walk. A meter is about a big step.",
           "1. Show 1 m with your arms. 2. Think of 1 km. 3. Circle the longer.", "Frame: “1 km is longer than 1 m.”",
-          "Use a meter stick, then a map of the school.", "Circling 1 m. Response: “Kilo means 1,000.”", tools=[CV("km-m")]),
+          "Use a meter stick, then a map of the school.", "Circling 1 m. Response: “Kilo means 1,000.”", tools=[CV("km-m", [1])]),
         N("In this problem we measure in cm.", "The bar starts at 0 and ends at 7: 7 cm.", "1. Check the start is 0. 2. Read the end. 3. Write cm.",
           "Frame: “The bar is 7 cm long.”", "Use a real ruler.", "Counting the marks, not the spaces. Response: “Read the number at the end.”",
           stuck="Gate: if the abbreviations are not secure, match word cards to short forms (kilogram, kg) first.", tools=[RU]),
@@ -129,7 +132,7 @@ attach(L, {
         N("In this problem we sort the units.", "Each unit measures one thing: length (mm cm m km), mass (g kg t) or capacity (mL L).",
           "1. Read the unit. 2. Say what it measures. 3. Write it in that column, small to big.", "Say each unit in full: “mm, millimeter”.",
           "Sort unit cards one column at a time.", "Putting mL with mass. Response: “Liters measure capacity.”",
-          say="“Does this measure length, mass or capacity?”", tools=[CV("kg-g")]),
+          say="“Does this measure length, mass or capacity?”", tools=[UC]),
         N("In this problem we choose units of mass.", "Heavy things need big units: car t, bag of rice kg, apple g.",
           "1. Is it light or heavy? 2. Pick g, kg or t. 3. Say why.", "Frame: “The best unit for the car is t because it is very heavy.”",
           "Hold an apple and a 1 kg bag.", "kg for the apple. Response: “An apple is light: grams.”",
@@ -141,10 +144,10 @@ attach(L, {
           "Circling L. Response: “How many glasses fill 1 L?”", tools=[JUG(200)]),
         N("In this problem we choose the best estimate.", "A door is a bit taller than a grown-up: about 2 m.",
           "1. Picture the door. 2. Try each unit. 3. Circle 2 m.", "Read each choice aloud.", "Stand by the door with a meter stick.",
-          "Circling 2 cm. Response: “2 cm is your finger. Is a door that small?”", tools=[RU]),
+          "Circling 2 cm. Response: “2 cm is your finger. Is a door that small?”", tools=[CV("m-cm", [1, 2])]),
         N("In this problem we check Tiny.", "A km is far too long for a desk; the number would be tiny. Use cm or m.",
           "1. Picture 1 km. 2. Compare with a desk. 3. Name a better unit.", "Frame: “Tiny is not right because ___.”",
-          "Measure the desk with a meter stick.", "Agreeing with Tiny. Response: “Is a desk as long as a road?”", tools=[RU]),
+          "Measure the desk with a meter stick.", "Agreeing with Tiny. Response: “Is a desk as long as a road?”", tools=[CV("km-m", [1]), CV("m-cm", [1, 2])]),
         N("In this problem we compare capacity and volume.", "Capacity is the most the glass holds: 300 mL. The water in it now (150 mL) is the volume.",
           "1. Read each line. 2. Ask: full or now? 3. Circle True or False.", "Frame: “Capacity is the most it can hold.”",
           "Fill a glass halfway, then to the top.", "Saying 150 mL is the capacity. Response: “Is the glass full?”", tools=[JUG(150)]),
@@ -152,10 +155,10 @@ attach(L, {
     "youdo": [
         N("In this problem we find all units of length.", "★ Length: mm, cm, m, km.", "1. Read each unit. 2. Ask: is it how long? 3. Circle it.",
           "Frame: “cm is a unit of length.”", "Use the unit chart.", "Circling mL (it has an m). Response: “mL is milliliter: capacity.”",
-          tell="“Circle all that apply. Look at the whole unit.”", tools=[RU]),
+          tell="“Circle all that apply. Look at the whole unit.”", tools=[UC]),
         N("In this problem we choose a unit for a pencil.", "★ A pencil is short: cm (about 15 cm).", "1. Short or long? 2. Circle cm.",
           "Frame: “The best unit is cm because a pencil is short.”", "Measure a real pencil.", "Circling mm. Response: “Possible, but the number is big. cm is best.”",
-          tell="“Picture the object first.”", tools=[RU]),
+          tell="“Picture the object first.”", tools=[{"k": "ruler", "unit": "cm", "length": 20, "start": 0, "end": 15, "object": "pencil"}]),
         N("In this problem we choose a unit for a bucket.", "★ A bucket holds a lot: L.", "1. Is it capacity? Yes. 2. Small or big? 3. Circle L.",
           "Frame: “The best unit is L because a bucket holds a lot.”", "Compare a cup and a bucket.", "Circling kg. Response: “kg is mass. We want how much it holds.”",
           tell="“Capacity: mL or L.”", tools=[JUG(800)]),
@@ -164,18 +167,18 @@ attach(L, {
           tell="“Check: is the number sensible?”", tools=[SC(150)]),
         N("In this problem we check estimates.", "★★ A spoon holds about 5 mL; a door is about 2 m; a car is about 1 t.",
           "1. Read a line. 2. Picture it. 3. Circle True or False.", "Teach True = right, False = not right.", "Use the unit chart.",
-          "Calling the door true. Response: “2 km is a long walk.”", tell="“Picture each one.”", tools=[CV("m-cm")]),
+          "Calling the door true. Response: “2 km is a long walk.”", tell="“Picture each one.”", tools=[{"k": "jug", "value": 5, "max": 50, "step": 10, "unit": "mL"}, CV("m-cm", [2]), T_KG]),
         N("In this problem we choose units.", "★★ Road: km. Child: kg. Bath: L. Classroom: m.", "1. Say what we measure. 2. Choose the column. 3. Choose small or big.",
           "Frame: “This measures ___, so the unit is ___.”", "Unit cards to choose from.", "kg for the bath. Response: “Water in a bath: how much it holds.”",
-          tell="“First: length, mass or capacity?”", tools=[CV("km-m")]),
+          tell="“First: length, mass or capacity?”", tools=[UC]),
         N("In this problem we check Eva and explain why.", "★★★ 100 km is a long drive. A soccer field is about 100 m.",
           "1. Picture 100 km. 2. Compare with a field. 3. Write a better unit.", "Frame: “Eva is not right because ___.”",
           "Walk 100 m on the field if you can.", "Agreeing with Eva. Response: “How long would 100 km take to walk?”", tell="“Is the number sensible?”",
-          tools=[CV("km-m")]),
+          tools=[CV("km-m", [1, 100]), {"k": "numberline", "from": 0, "to": 1000, "step": 100, "marks": [100]}]),
         N("In this problem we check Huan and explain why.", "★★★ A gram is the mass of a paper clip; a car is about 1,000,000 g. Use t or kg.",
           "1. Picture 1 g. 2. How many for a car? 3. Name a better unit.", "Frame: “Huan is not right because ___.”",
           "Hold a paper clip (about 1 g).", "Agreeing with Huan. Response: “Would the number be tiny or huge?”", tell="“A good unit gives a sensible number.”",
-          tools=[CV("kg-g")]),
+          tools=[T_KG, CV("kg-g", [1, 1000])]),
     ],
     "exit": [
         N("In this problem we choose a unit of capacity.", "A glass: mL.", "1. Circle mL.", "Read it aloud.", "Allow the unit chart.",
@@ -186,3 +189,120 @@ attach(L, {
 })
 big_boxes(L)
 finish(L)
+
+
+# ---------- 26 Nov (qw7): visual / concrete support card on every problem + warm-up guides (def-only) ----------
+from lessons import _gd as _gd_s
+
+
+def _S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _add_support(L, S):
+    for sec, lst in S.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, s in zip(L[sec], lst):
+            g = p.get("guide", "")
+            ng = type(g)(g + _gd_s(support=s))
+            if hasattr(g, "kw"): ng.kw = dict(g.kw, support=s)
+            p["guide"] = ng
+
+
+_add_support(L, {
+    "prereq": [
+        _S(["Hold a 1 kg bag of rice.", "Hold a 1 m strip and a cup.", "Ask: “Which one tells how heavy?” The kg bag."],
+           ["Draw the unit chart: Length, Mass, Capacity.", "Write kg in the Mass column."],
+           "“Mass is how heavy. kg measures how heavy.”", [{"k": "scale", "mode": "dial", "value": 1000, "max": 1000, "step": 100, "unit": "g"}, UC]),
+        _S(["Take one big step: about 1 m.", "1 km is 1,000 big steps.", "So 1 km is longer."],
+           ["Draw a number line 0 to 1,000 m.", "Mark 1 m near 0 and 1 km at 1,000."],
+           "“Kilo means 1,000. 1 km is 1,000 meters.”", [CV("km-m", [1]), {"k": "numberline", "from": 0, "to": 1000, "step": 100, "marks": [1, 1000]}]),
+        _S(["Put a strip on a real ruler, the end at 0.", "Read the number at the other end: 7.", "Count the spaces: 7 centimeters."],
+           ["Draw the bar on the ruler.", "Jump along the spaces from 0 to 7."],
+           "“We count the spaces from 0, not the marks.”", [RU, {"k": "numberline", "from": 0, "to": 10, "jumps": [[0, 7, "7 cm"]]}]),
+    ],
+    "ido": [
+        _S(["Give 9 unit cards: mm, g, L, km, kg, mL, cm, t, m.", "Put a ruler, a 1 kg bag and a 1 L bottle on the table.", "Put each card by the thing it goes with."],
+           ["Draw 3 columns: Length, Mass, Capacity.", "Write each unit in its column, small to big."],
+           "“Each unit measures one thing: how long, how heavy or how much it holds.”", [UC]),
+        _S(["Hold an apple, then a 1 kg bag.", "The apple is lighter than 1 kg: grams.", "A car is about 1,000 kg: 1 t."],
+           ["Draw 3 pictures: apple, bag, car.", "Write g, kg, t under them, light to heavy."],
+           "“Light things: small units. Very heavy things: big units.”", [{"k": "scale", "mode": "dial", "value": 150, "max": 1000, "step": 100, "unit": "g"}, T_KG]),
+    ],
+    "wedo": [
+        _S(["Fill a glass with water.", "Pour it into a 1 L jug.", "It fills only a little: about 200 mL."],
+           ["Draw a 1 L jug with marks every 100 mL.", "Shade the glass of water: 200 mL."],
+           "“A glass holds a small amount, so we use mL.”", [JUG(200), CV("l-ml", [1])]),
+        _S(["Hold a meter stick by the door.", "Count: 1 meter, 2 meters.", "The door is about 2 m tall."],
+           ["Draw a door and a child next to it.", "Mark 1 m and 2 m up the side."],
+           "“2 m is about 2 meter sticks. 2 cm is a fingertip.”", [CV("m-cm", [1, 2]), {"k": "numberline", "from": 0, "to": 3, "step": 1, "marks": [2]}]),
+        _S(["Put a meter stick on a desk.", "The desk is a bit longer than 1 m: about 120 cm.", "1 km is 1,000 meter sticks."],
+           ["Draw a desk and a long road.", "Label the desk 120 cm and the road 1 km."],
+           "“A km is for roads. A desk needs cm or m.”", [CV("m-cm", [1, 2]), CV("km-m", [1])]),
+        _S(["Fill a 300 mL glass to the top: that is its capacity.", "Pour out half: 150 mL is left.", "The glass is the same. The water changed."],
+           ["Draw the glass with marks to 300 mL.", "Shade to 150 mL. Label the top 300 mL."],
+           "“Capacity is the most it can hold, when full.”", [{"k": "jug", "value": 150, "max": 300, "step": 50, "unit": "mL"}]),
+    ],
+    "youdo": [
+        _S(["Put out the 7 unit cards.", "Hold each card by a ruler: does it tell how long?", "Keep cm, km, mm, m."],
+           ["Draw the Length column.", "Write mm, cm, m, km in it."],
+           "“Length units end in meter: mm, cm, m, km.”", [UC]),
+        _S(["Lay a pencil on a ruler, from 0.", "It ends near 15.", "So we use cm."],
+           ["Draw the pencil above a ruler 0 to 20.", "Mark the end at 15 cm."],
+           "“A pencil is short, so we use cm.”", [{"k": "ruler", "unit": "cm", "length": 20, "start": 0, "end": 15, "object": "pencil"}]),
+        _S(["Pour 1 L bottles of water into a bucket.", "Count the bottles: about 8.", "So we use L."],
+           ["Draw a bucket and 8 bottles of 1 L.", "Write 8 L."],
+           "“A bucket holds a lot, so we use liters.”", [CV("l-ml", [1, 8]), JUG(1000)]),
+        _S(["Hold an apple in one hand, a 1 kg bag in the other.", "The apple is much lighter.", "About 150 g."],
+           ["Draw a scale dial from 0 to 1,000 g.", "Put the needle at 150 g."],
+           "“150 kg is heavier than a grown-up. 150 g is an apple.”", [{"k": "scale", "mode": "dial", "value": 150, "max": 1000, "step": 100, "unit": "g"}, CV("kg-g", [1])]),
+        _S(["Fill a 5 mL spoon with water.", "Stand by the door with a meter stick: 2 m.", "Think: a car is about 1,000 kg."],
+           ["Draw a spoon (5 mL), a door (2 m) and a car (1 t).", "Write T or F by each line."],
+           "“Picture each thing. Is the number sensible?”", [{"k": "jug", "value": 5, "max": 50, "step": 10, "unit": "mL"}, CV("m-cm", [2]), T_KG]),
+        _S(["Put the unit cards on the table.", "For each thing ask: how long, how heavy or how much it holds?", "Then pick a small or a big unit."],
+           ["Draw the unit chart.", "Write road, child, bath, classroom in the right column."],
+           "“First the column. Then small or big.”", [UC]),
+        _S(["Walk 100 big steps: about 100 m.", "That is about one soccer field.", "100 km is a long car drive."],
+           ["Draw a number line 0 to 1,000 m.", "Mark 100 m: a field. 1 km is the end."],
+           "“100 m is a field. 100 km is far too long.”", [CV("km-m", [1, 100]), {"k": "numberline", "from": 0, "to": 1000, "step": 100, "marks": [100]}]),
+        _S(["Hold a paper clip: about 1 g.", "A car is as heavy as 1,000,000 paper clips.", "The number is huge, so use t or kg."],
+           ["Draw a ladder: 1 t = 1,000 kg, 1 kg = 1,000 g.", "Write the car on the t step: 1 t."],
+           "“A good unit gives a sensible number.”", [T_KG, CV("kg-g", [1, 1000])]),
+    ],
+    "exit": [
+        _S(["Fill a glass with water.", "Pour it into a 1 L jug: a small amount."],
+           ["Draw a 1 L jug, shade 200 mL."], "“A glass holds a small amount: mL.”", [JUG(200)]),
+        _S(["Walk 100 big steps outside: about 100 m.", "1 km is 10 of those."],
+           ["Draw a number line 0 to 1,000 m.", "Mark 100 m for the field."], "“A field is about 100 m. 1 km is 1,000 m.”",
+           [CV("km-m", [1]), {"k": "numberline", "from": 0, "to": 1000, "step": 100, "marks": [100]}]),
+    ],
+})
+
+L["warm4_guides"] = [
+    _gd_s(intro="In this box we multiply 8 × 9.", steps=["Think 8 × 10 = 80.", "Take away one 8: 72.", "Write 72."],
+          point="9 groups of 8 is one group less than 10 groups of 8.", ell="Frame: “8 times 9 is ___.”", tier2="Multiplication chart: column 9, row 8.",
+          watch="Writing 63 or 81. Response: “10 eights is 80. Take one 8 away.”", tools=[{"k": "multchart", "col": 9, "hit": [8, 9]}, {"k": "array", "rows": 8, "cols": 9}],
+          support=_S(["Make 8 rows of 9 counters.", "Count in 9s: 9, 18 ... 72."], ["Draw an array 8 by 9.", "Split it: 8 by 10 minus 8."],
+                     "“8 × 9 is 8 equal rows of 9.”", [{"k": "array", "rows": 8, "cols": 9, "showTotal": True}])),
+    _gd_s(intro="In this box we find 1 half of 8.", steps=["Make 8 counters.", "Share them into 2 equal groups.", "One group is 4."],
+          point="1 half × 8 means 8 cut into 2 equal parts; one part is 4.", ell="Frame: “1 half of 8 is ___.”", tier2="Fraction bar of 2 parts over 8 counters.",
+          watch="Writing 16 (doubling). Response: “Half is less. Share 8 into 2 groups.”", tools=[{"k": "barmodel", "mode": "share", "total": 8, "groups": 2, "each": "?", "answer": 4}, {"k": "fractionbar", "den": 2, "shaded": 1}],
+          support=_S(["Take 8 counters.", "Share them into 2 cups, one at a time.", "Count one cup: 4."], ["Draw a bar of 8 cut into 2 equal parts.", "Each part is 4."],
+                     "“Half means 2 equal parts. One part is 4.”", [{"k": "counters", "n": 8, "rows": 4}, {"k": "barmodel", "mode": "share", "total": 8, "groups": 2, "each": "?", "answer": 4}])),
+    _gd_s(intro="In this box we divide 4,500 by 100.", steps=["Show 4,500 on the chart.", "÷ 100: each digit moves 2 places right.", "Write 45."],
+          point="Dividing by 100 makes the number 100 times smaller, so each digit moves 2 places to the right.", ell="Frame: “4,500 divided by 100 is ___.”",
+          tier2="Place value chart with counters for 4,500.", watch="Writing 450 (only ÷ 10). Response: “100 is 10 × 10: move 2 places.”",
+          tools=[{"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": 4500}, {"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": 45}],
+          support=_S(["Show 4 thousands and 5 hundreds with counters.", "Swap each for a counter 2 columns right: 4 tens, 5 ones.", "Read 45."],
+                     ["Draw a chart Th H T O.", "Draw arrows from 4 and 5, 2 places right."], "“100 times smaller: every digit moves 2 places.”",
+                     [{"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": 4500}, {"k": "barmodel", "mode": "group", "total": 4500, "each": 100, "groups": "?", "answer": 45}])),
+    _gd_s(intro="In this box we multiply 34 × 26.", steps=["34 × 6 = 204.", "34 × 20 = 680.", "Add: 204 + 680 = 884."],
+          point="26 is 20 and 6, so 34 × 26 is 34 × 20 plus 34 × 6.", ell="Frame: “34 times 26 is ___.”", tier2="Area model: 30 and 4 by 20 and 6.",
+          watch="Forgetting the 0 for 34 × 20. Response: “It is 20, not 2: 34 × 20 = 680.”", tools=[{"k": "column", "op": "×", "a": 34, "b": 26}, {"k": "grid", "cols": 34, "rows": 26}],
+          support=_S(["Build 34 × 6 with base 10: 3 tens and 4 ones, 6 times.", "Build 34 × 20 the same way, 20 times as 2 groups of 10.", "Add the two parts."],
+                     ["Draw an area model: 30 + 4 across, 20 + 6 down.", "600, 80, 180, 24. Add: 884."], "“We split 26 into 20 and 6, then add the parts.”",
+                     [{"k": "column", "op": "×", "a": 34, "b": 26}, {"k": "array", "rows": 6, "cols": 34, "showTotal": True}])),
+]
+for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g

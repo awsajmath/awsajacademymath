@@ -203,3 +203,83 @@ attach(L,
             watch="Coloring 6 cubes only. Note it; do not correct during the exit ticket."),
     ],
 )
+
+
+# ---- qw7 (26 Nov additions): intro + pre-loaded tools + Visual / concrete support card on every problem; warm4_guides
+from lessons import _gd as _gd26
+
+
+def _S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _add26(L, cards):
+    """cards: {section: [(intro, tools, support), ...]}; adds an intro and tools at the top (if the note has none) and the card."""
+    for sec, lst in cards.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, (intro, tools, sup) in zip(L[sec], lst):
+            g = str(p.get("guide", ""))
+            head = _gd26(intro=intro if "<h4>Introduce</h4>" not in g else None,
+                         tools=tools if "gtools" not in g.split("gsupport")[0] else None)
+            p["guide"] = head + g + _gd26(support=sup)
+
+
+def _ten(n, how="tower"):
+    k = n - 10
+    if how == "tower":
+        c = ["Build a tower of 10 yellow cubes. Say: “10.”", f"Add {k} blue cubes.", f"Count on from 10 to {n}."]
+    else:
+        c = ["Fill a ten frame with 10 counters. Say: “10.”", f"Put {k} more in a second ten frame.", f"Count on from 10 to {n}."]
+    return _S(c, ["Point to the full ten: 10.", f"Point to 10 on a number track. Step on {k}: {n}."], f"“{n} has 10 and {k}.”",
+              [TF(n), BU(n), {"k": "numbertrack", "from": 10, "to": 20, "marker": 10}])
+
+
+_add26(L, {
+    "prereq": [
+        (None, None, _ten(12)),
+        (None, None, _S(["Walk along a floor track from 10 to 20.", "Stop on 17. Say: “seventeen: 1 and 7.”"], ["Point to the number cards.", "Find the card with 1 then 7."],
+                        "“17 is 10 and 7. We write 1 then 7.”", [{"k": "numbertrack", "from": 10, "to": 20, "marker": 17}, TF(17)])),
+    ],
+    "ido": [(None, None, _ten(14)), (None, None, _ten(18))],
+    "wedo": [
+        (None, None, _ten(16, "frame")),
+        (None, None, _ten(17)),
+        (None, None, _S(["Make 15 as a tower: 10 yellow and 5 blue.", "Make 15 on 2 ten frames: 10 and 5.", "Put them next to the card 15."],
+                        ["Point to the 10 in each picture.", "Count on the 5: 11 to 15."], "“The card, the tower and the frames all show 10 and 5: 15.”", [TF(15), BU(15)])),
+        (None, None, _ten(20)),
+    ],
+    "youdo": [
+        (None, None, _ten(15)),
+        (None, None, _ten(19)),
+        (None, None, _S(["Make 19: a full ten frame and 9 more.", "Make 14: a full ten frame and 4 more.", "Put each next to its number."],
+                        ["Point to the full ten in each picture.", "Count on the rest: 19 and 14."], "“10 and 9 is 19. 10 and 4 is 14.”", [TF(19), TF(14)])),
+        (None, None, _ten(18, "frame")),
+    ],
+    "exit": [(None, None, _ten(16))],
+})
+
+L["warm4_guides"] = [
+    _gd26(intro="In this box we count the counters.", steps=["Touch each counter.", "Say one number for each.", "The last number is how many: 9."],
+          point="A full ten frame is 10. 1 box is empty, so there are 9.", ell="Frame: “There are 9 counters.”", tier2="Put a finger on each counter as you count.",
+          watch="Counting the empty box. Response: “Count only the counters.”", tools=[{"k": "tenframe", "count": 9}],
+          support=_S(["Put 9 counters on a ten frame.", "Count them: 1 to 9.", "1 box is empty."], ["Point to each counter in the picture.", "Tick each one as you count."],
+                     "“The last number tells how many: 9.”", [{"k": "tenframe", "count": 9}])),
+    _gd26(intro="In this box we find the heavier one.", steps=["Look at the balance.", "Find the side that is down.", "Circle the brick."],
+          point="The heavier one pushes its side of the balance down.", ell="Frame: “The brick is heavier.”", tier2="Hold a brick in one hand and a feather in the other.",
+          watch="Circling the side that is up. Response: “Heavy goes down.”", tools=[{"k": "scale", "mode": "balance", "left": ["leaf"], "right": ["cube", "cube", "cube"]}],
+          support=_S(["Put a feather and a brick on a balance.", "The brick side goes down."], ["Point to the low side.", "Circle what is on it."],
+                     "“The heavier side goes down.”", [{"k": "scale", "mode": "balance", "left": ["leaf"], "right": ["cube", "cube", "cube"]}])),
+    _gd26(intro="In this box we find what comes next.", steps=["Say the pattern: star, heart, heart, star, heart.", "Say what comes next: heart.", "Circle the heart."],
+          point="The pattern is star, heart, heart, then it repeats. After star, heart comes heart.", ell="Say it together with a clap: star, heart, heart.",
+          tier2="Make the pattern with cards.", watch="Circling the star. Response: “Star, heart, heart. How many hearts after each star?”",
+          tools=[{"k": "patternmaker", "pattern": "ABB", "repeats": 1, "blanks": 1, "items": "shapes"}],
+          support=_S(["Lay out star, heart, heart, star, heart cards.", "Say it. Put the next card: heart."], ["Ring each star, heart, heart.", "Draw what comes next."],
+                     "“Star, heart, heart repeats. Next is heart.”", [{"k": "patternmaker", "pattern": "ABB", "repeats": 1, "blanks": 1, "items": "shapes"}])),
+    _gd26(intro="In this box we find the longer ribbon.", steps=["Look at the 2 ribbons.", "Check the ends line up.", "Circle the longer one: the red ribbon."],
+          point="Line up the ends. The longer ribbon goes further.", ell="Frame: “The red ribbon is longer.” Stretch arms for “longer”.", tier2="Lay 2 real ribbons side by side.",
+          watch="Circling the shorter one. Response: “Which one goes further?”", tools=[{"k": "unitmeasure", "items": [{"name": "blue", "len": 5, "color": "blue"}, {"name": "red", "len": 9, "color": "red"}]}],
+          support=_S(["Lay 2 real ribbons side by side.", "Line up the ends at one side.", "Point to the one that goes further."], ["Draw 2 lines from the same start.", "Circle the longer line."],
+                     "“Line up the ends. The longer one goes further.”", [{"k": "unitmeasure", "items": [{"name": "blue", "len": 5, "color": "blue"}, {"name": "red", "len": 9, "color": "red"}]}])),
+]

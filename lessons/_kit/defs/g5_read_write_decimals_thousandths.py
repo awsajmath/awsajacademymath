@@ -218,3 +218,104 @@ exit_swap(L, dict(wide=True, prompt="Write 5.093 in expanded form with fractions
         watch="Writing 9 × 1/10. Note it for tomorrow.")), tell="“Find the place of each digit first.”")
 # This sheet's exit ticket holds 1 problem: the test-format problem goes first (the other exit problem prints on Extra Practice).
 L["exit"][0], L["exit"][1] = L["exit"][1], L["exit"][0]
+
+
+# ---------- 26 Nov (qw7): visual / concrete support card on every problem + warm-up guides (def-only) ----------
+from lessons import _gd as _gd_s
+
+
+def _S(concrete, visual, say, tools, ideas=None, pt=None):
+    """pt: the problem's own tools (pre-loaded), added in front of the note when the note has none."""
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    if pt: d["_pt"] = pt
+    return d
+
+
+def _add_support(L, S):
+    for sec, lst in S.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, s in zip(L[sec], lst):
+            g = p.get("guide", "")
+            pt = s.pop("_pt", None)
+            top = _gd_s(tools=pt) if pt and "gtools" not in str(g) else ""
+            ng = type(g)(top + g + _gd_s(support=s))
+            if hasattr(g, "kw"): ng.kw = dict(g.kw, support=s)
+            p["guide"] = ng
+
+
+P3 = lambda d: {"k": "pvchart", "cols": ["O", "t", "h", "th"], "digits": d}
+P2 = lambda d: {"k": "pvchart", "cols": ["O", "t", "h"], "digits": d}
+DGR = lambda n: {"k": "decimalgrid", "shaded": n}
+B10 = "Use base 10 with the big cube as 1 whole: a flat is 1 tenth, a rod is 1 hundredth, a small cube is 1 thousandth."
+_add_support(L, {
+    "prereq": [
+        _S(["Take a strip cut into 10 equal parts.", "Shade 7 parts: 7 tenths.", "Put 7 counters in the tenths column: 0.7."], ["Shade 7 columns of a hundred grid.", "Write 0.7 on a chart: 0 ones, 7 tenths."],
+           "“7 tenths is 0 ones and 7 tenths: 0.7.”", [DGR(70), P2("0.7")]),
+        _S(["Show 3.45 with counters: 3 ones, 4 tenths, 5 hundredths.", "Point to the 4: it is in the tenths column.", "Its value is 4 tenths: 0.4."], ["Draw the chart O | t | h.", "Write 3, 4, 5. Label the 4 as 0.4."],
+           "“The column gives the value: 4 tenths.”", [P2("3.45")]),
+        _S(["Shade 6 small squares on a hundred grid.", "That is 6 hundredths: 0.06.", "0.6 would be 6 whole columns."], ["Draw 0.06 and 0.6 on two grids.", "0.06 is much smaller."],
+           "“Hundredths are the second place after the point.”", [DGR(6), DGR(60), P2("0.06")]),
+    ],
+    "ido": [
+        _S([B10, "Show 0.456: 4 flats, 5 rods, 6 small cubes.", "Count it all in small cubes: 456 thousandths."], ["Chart O | t | h | th: 0, 4, 5, 6.", "Expanded: 0.4 + 0.05 + 0.006."],
+           "“4 tenths, 5 hundredths, 6 thousandths: 456 thousandths.”", [P3("0.456")]),
+        _S(["Show 3.27 with counters: 3 ones, 2 tenths, 7 hundredths.", "Read the ones, then the decimal part: 3 and 27 hundredths."], ["Shade 3 full grids and 27 squares of a 4th grid.", "3 + 0.2 + 0.07."],
+           "“The ones, then ‘and’, then the decimal part.”", [P2("3.27"), DGR(27)]),
+        _S([B10, "Show 5 big cubes, 3 flats and 8 small cubes.", "No rods: write 0 in the hundredths."], ["Chart O | t | h | th: 5, 3, 0, 8.", "Read 5.308."],
+           "“No hundredths: we write 0 to hold the place.”", [P3("5.308")]),
+    ],
+    "wedo": [
+        _S([B10, "Show 0.384: 3 flats, 8 rods, 4 small cubes.", "Count in small cubes: 384 thousandths."], ["Chart: 0, 3, 8, 4.", "Read the last place: thousandths."],
+           "“The last digit is in the thousandths, so we say thousandths.”", [P3("0.384")]),
+        _S(["Show 4.62 with counters: 4 ones, 6 tenths, 2 hundredths.", "Make a pile for each column."], ["Chart O | t | h: 4, 6, 2.", "4 + 0.6 + 0.02."],
+           "“Each digit times its place value.”", [P2("4.62")]),
+        _S(["Put 2 counters in the ones.", "Fifteen hundredths: 1 tenth and 5 hundredths.", "Read 2.15."], ["Shade 2 full grids and 15 squares.", "Write 2.15."],
+           "“‘and’ is the decimal point.”", [P2("2.15"), DGR(15)]),
+        _S([B10, "Show 6 big cubes, 4 rods, 9 small cubes.", "No flats: write 0 in the tenths."], ["Chart O | t | h | th: 6, 0, 4, 9.", "Read 6.049."],
+           "“No tenths: 0 holds the place.”", [P3("6.049")]),
+    ],
+    "youdo": [
+        _S(["Shade 7 columns of a hundred grid.", "7 columns are 7 tenths."], ["Chart: 7 in the tenths.", "Tenths, not hundredths."], "“The first place after the point is tenths.”", [DGR(70), P2("0.7")]),
+        _S(["Show 0.25 with counters: 2 tenths, 5 hundredths.", "Split them into 2 piles: 0.2 and 0.05."], ["Shade 25 squares: 2 columns and 5 squares.", "0.2 + 0.05."],
+           "“2 tenths and 5 hundredths.”", [P2("0.25"), DGR(25)]),
+        _S(["Put 3 ones, 4 tenths, 6 hundredths on the chart.", "Read the number: 3.46."], ["Chart O | t | h: 3, 4, 6."], "“Each part goes in its column.”", [P2("3.46")]),
+        _S([B10, "Show 0.637: 6 flats, 3 rods, 7 small cubes.", "Count in small cubes: 637 thousandths."], ["Chart: 0, 6, 3, 7."], "“Read the number, then the last place: thousandths.”", [P3("0.637")]),
+        _S([B10, "Show 7.462: 7 cubes, 4 flats, 6 rods, 2 small cubes.", "Each pile is digit × place value."], ["Chart O | t | h | th: 7, 4, 6, 2.", "7 × 1 + 4 × 1/10 + 6 × 1/100 + 2 × 1/1,000."],
+           "“Each digit times the value of its place.”", [P3("7.462")]),
+        _S([B10, "Show 8.502: 8 cubes, 5 flats, 2 small cubes.", "No rods: 0 hundredths."], ["Chart: 8, 5, 0, 2.", "8 + 0.5 + 0.002."], "“We skip the 0 in the expanded form.”", [P3("8.502")]),
+        _S(["Put 9 counters in the ones.", "Forty-two thousandths: 0 tenths, 4 hundredths, 2 thousandths.", "Read 9.042."], ["Chart O | t | h | th: 9, 0, 4, 2."], "“42 thousandths needs 3 places: 0.042.”", [P3("9.042")]),
+        _S(["Show 4.09: 4 ones, 0 tenths, 9 hundredths.", "Read: four and nine hundredths."], ["Shade 4 full grids and 9 squares.", "The last digit is hundredths."], "“The 0 holds the tenths place.”",
+           [P2("4.09"), DGR(9)], pt=[P2("4.09"), DGR(9)]),
+        _S([B10, "Show 6.215: 6 cubes, 2 flats, 1 rod, 5 small cubes."], ["Chart: 6, 2, 1, 5.", "6 × 1 + 2 × 1/10 + 1 × 1/100 + 5 × 1/1000."], "“Each digit times its place value.”", [P3("6.215")]),
+        _S(["Show 5.6 and 5.06 on two charts.", "5.6 has 6 tenths. 5.06 has 6 hundredths.", "Six hundredths: 5.06."], ["Shade 60 squares and 6 squares on two grids.", "They are very different."],
+           "“Hundredths need 2 places: 0 tenths, then 6.”", [P2("5.06"), P2("5.60")]),
+    ],
+    "exit": [
+        _S([B10, "Show 5.093: 5 cubes, 9 rods, 3 small cubes.", "No flats: 0 tenths."], ["Chart: 5, 0, 9, 3."], "“Each digit times its place value.”", [P3("5.093")]),
+        _S([B10, "Show 2.375: 2 cubes, 3 flats, 7 rods, 5 small cubes."], ["Chart: 2, 3, 7, 5."], "“Each digit times its place value.”", [P3("2.375")], pt=[P3("2.375")]),
+    ],
+})
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we multiply 7 × 8.", steps=["Think 7 × 10 = 70.", "Take away 2 sevens: 14.", "70 − 14 = 56."],
+        point="8 groups of 7 is 2 groups less than 10 groups of 7.", ell="Frame: “7 times 8 is ___.”", tier2="Multiplication chart: column 8, row 7.",
+        watch="Writing 54 or 63. Response: “5 sevens is 35, 3 sevens is 21: 56.”", tools=[{"k": "multchart", "col": 8, "hit": [7, 8]}, {"k": "array", "rows": 7, "cols": 8}],
+        support=_S(["Make 7 rows of 8 counters.", "Count 5 rows (40) and 2 rows (16): 56."], ["Draw an array 7 by 8.", "Split it into 5 rows and 2 rows."], "“7 × 8 is 7 equal rows of 8.”",
+                   [{"k": "array", "rows": 7, "cols": 8, "showTotal": True}])),
+    _gd(intro="In this box we write the shaded fraction.", steps=["Count all the equal parts: 8.", "Count the shaded parts: 3.", "Write 3/8."],
+        point="The denominator counts the equal parts; the numerator counts the shaded parts.", ell="Frame: “___ out of 8 parts are shaded.”", tier2="Touch and count each part.",
+        watch="Writing 3/5 (shaded over not shaded). Response: “Count all the parts for the denominator.”", tools=[{"k": "fractionbar", "den": 8, "shaded": 3}],
+        support=_S(["Fold a strip into 8 equal parts.", "Color 3.", "3 of 8 parts: 3/8."], ["Draw a bar of 8, shade 3."], "“All parts below, shaded parts on top.”", [{"k": "fractionbar", "den": 8, "shaded": 3}])),
+    _gd(intro="In this box we add 4,325 and 1,248.", steps=["Ones: 5 + 8 = 13: write 3, exchange 1 ten.", "Tens: 2 + 4 + 1 = 7.", "Hundreds: 3 + 2 = 5. Thousands: 4 + 1 = 5.", "Write 5,573."],
+        point="We add each place; 10 ones make 1 ten, so we exchange.", ell="Frame: “4,325 plus 1,248 is ___.”", tier2="Place value counters for both numbers.",
+        watch="Writing 5,563 (no exchange). Response: “13 ones: exchange 10 for 1 ten.”", tools=[{"k": "column", "op": "+", "a": "4,325", "b": "1,248"}],
+        support=_S(["Show 4,325 and 1,248 with place value counters.", "Join each column.", "Exchange 10 ones for 1 ten."], ["Bar model: parts 4,325 and 1,248, whole ?.", "Number line: 4,325 + 1,000 + 248."],
+                   "“10 ones make 1 ten.”", [{"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": 5573}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [4325, 1248], "answer": 5573}])),
+    _gd(intro="In this box we find the area of the rectangle.", steps=["Area = length × width.", "Multiply the 2 side lengths.", "Write 24 cm²."],
+        point="Area counts the squares that cover the shape: rows × columns.", ell="Frame: “The area is ___ square centimeters.”", tier2="Grid paper: draw it and count.",
+        watch="Adding the sides (perimeter). Response: “Area is the squares inside.”", tools=[{"k": "array", "rows": 4, "cols": 6, "showTotal": True}],
+        support=_S(["Cover the rectangle with square tiles.", "Count the tiles: 24."], ["Draw it on grid paper.", "Count the rows of squares."], "“Area is how many squares cover the shape.”",
+                   [{"k": "grid", "cols": 6, "rows": 4}])),
+]
+for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g

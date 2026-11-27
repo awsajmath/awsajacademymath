@@ -126,57 +126,81 @@ L["guide"] = {
 }
 L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Boxes 1 and 2 are easier. Boxes 3 and 4 are harder.",
                       tier2="Read every question aloud. Let children point before they circle. Help: put a real ball in a box and next to it; hold a big and a small apple side by side.")
+TF5 = lambda n: {"k": "tenframe", "count": n, "frames": 1}
+FG = lambda n: {"k": "fingers", "n": n}
+OB = lambda kind, n, col=None: {"k": "objects", "kind": kind, "n": n, **({"color": col} if col else {})}
 for p, g in zip(L["prereq"], [
-    _gd(point="Touch each shell once and say one number. The last number tells how many: 5.", say="“How many shells?”", ell="Frame: “There are 5 shells.”",
+    _gd(intro="In this problem we count shells.", steps=["Touch each shell once.", "Say one number for each shell.", "Say the last number: 5."],
+        tools=[TF5(5), FG(5)],
+        point="Touch each shell once and say one number. The last number tells how many: 5.", say="“How many shells?”", ell="Frame: “There are 5 shells.”",
         tier2="Move 5 real shells into a five frame as you count.",
         watch="Stopping at 4 or counting one twice. Response: “Touch each shell once. One number for each.”"),
-    _gd(point="The numeral 4 tells how many: as many as 4 fingers.", say="“Which one is 4?”", ell="Say “four” and show 4 fingers.",
+    _gd(intro="In this problem we find the number 4.", steps=["Show 4 fingers.", "Say each number on the cards.", "Circle the 4."],
+        tools=[{"k": "numcards", "from": 1, "to": 5}, FG(4)],
+        point="The numeral 4 tells how many: as many as 4 fingers.", say="“Which one is 4?”", ell="Say “four” and show 4 fingers.",
         tier2="Trace a big 4 with a finger.",
         watch="Circling 5. Response: “Show me 4 fingers. Now find the number that says 4.”",
         stuck="Gate: if a child cannot count 5 objects one to one, count real shells into a five frame first."),
 ]): p["guide"] = g
-L["learn_guide"] = _gd(point="4 and 5 can look different ways. Count to check: it is still the same number.",
+L["learn_guide"] = _gd(intro="In this part we learn 3 words: altogether, the same, full.",
+                       point="4 and 5 can look different ways. Count to check: it is still the same number.",
                        ell="Pre-teach 3 words: altogether (arms round the group), the same (two hands level), full (pat every box).",
                        student="“There are ___ altogether. I can see ___ and ___.” Rehearse: choral, partner, on your own.",
                        tier2="Make 4 with real shells, move them, count again.")
 for p, g in zip(L["ido"], [
-    _gd(point="Touch and count. The last number we say, 4, tells how many altogether.", say="“Touch and count. How many altogether?”", student="“There are 4 shells altogether.”",
+    _gd(intro="In this problem we count 4 shells in a line.", steps=["Touch each shell: 1, 2, 3, 4.", "Sweep over all.", "Say: “There are 4 shells altogether.”"],
+        tools=[TF5(4), FG(4)],
+        point="Touch and count. The last number we say, 4, tells how many altogether.", say="“Touch and count. How many altogether?”", student="“There are 4 shells altogether.”",
         ell="Show 4 fingers as you count.", tier2="Count real shells moved one by one.",
         watch="Counting again when asked how many. Response: “You said 4. So there are 4.”"),
-    _gd(point="Moving objects does not change how many. We did not add any or take any away.", say="“Did I add any? Did I take any away?”", student="“I can see 2 and 2. Still 4.”",
+    _gd(intro="In this problem we move the shells and count again.", steps=["Move the 4 shells to 2 and 2.", "Ask: did I add any? Take any away?", "Count to check: 4.", "Say: “I can see 2 and 2.”"],
+        tools=[{"k": "dotcards", "n": 4, "layout": "dice", "parts": [2, 2]}, TF5(4)],
+        point="Moving objects does not change how many. We did not add any or take any away.", say="“Did I add any? Did I take any away?”", student="“I can see 2 and 2. Still 4.”",
         ell="Two hands level: “the same”.", tier2="Let the child move the shells and count again.",
         watch="Saying “more” because it looks bigger. Response: “Count to check. 4 and 4. The same.”"),
 ]): p["guide"] = g
 for p, g in zip(L["wedo"], [
-    _gd(point="See 4 as 1 and 3: 2 small groups that make 4 altogether.", say="“What groups can you see?”", student="“I can see 1 and 3. There are 4.”",
+    _gd(intro="In this problem we see 4 dates as 2 groups.", steps=["Count all the dates: 4.", "Point to each loop: 1, then 3.", "Say: “I can see 1 and 3.”"],
+        tools=[{"k": "dotcards", "n": 4, "layout": "line", "parts": [1, 3]}, TF5(4)],
+        point="See 4 as 1 and 3: 2 small groups that make 4 altogether.", say="“What groups can you see?”", student="“I can see 1 and 3. There are 4.”",
         ell="Frame: “I can see ___ and ___.”", tier2="Move real dates into the 2 groups.",
         watch="Saying “1 and 3 is 13”. Response: “How many altogether? Count them: 4.”"),
-    _gd(point="Show 5 on one hand or two hands: count, and both are 5.", say="“Can you show 5 another way?”", student="“3 and 2. It is still 5.”",
+    _gd(intro="In this problem we show 5 on our fingers 2 ways.", steps=["Show 5 on one hand.", "Show 3 on one hand and 2 on the other.", "Count both: 5."],
+        tools=[FG(5), {"k": "dotcards", "n": 5, "parts": [3, 2]}],
+        point="Show 5 on one hand or two hands: count, and both are 5.", say="“Can you show 5 another way?”", student="“3 and 2. It is still 5.”",
         ell="Show 5 with one hand, then 3 and 2, and say “five” each time.", tier2="Show 5 with fingers on a table, folding and unfolding.",
         watch="Showing 3 and 3. Response: “Count your fingers. Is it 5?”"),
-    _gd(point="A five frame has 5 boxes. 1 gap means 1 less than 5: 4. Full is 5.", say="“Is it full? How many gaps?”", student="“There are 4. 1 gap.”",
+    _gd(intro="In this problem we count counters and gaps.", steps=["Count the counters: 4.", "Count the gaps: 1.", "Say: “1 gap. Full is 5.”"],
+        tools=[TF5(4)],
+        point="A five frame has 5 boxes. 1 gap means 1 less than 5: 4. Full is 5.", say="“Is it full? How many gaps?”", student="“There are 4. 1 gap.”",
         ell="Pat each box and say “full” or “gap”.", tier2="Fill a real five frame with counters.",
         watch="Counting the empty box. Response: “Count only the counters.”"),
-    _gd(point="Count the candles, not the size of the cake. The card says how many.", say="“Which cake has 4 candles?”", student="“This cake has 4 candles.”",
+    _gd(intro="In this problem we find the cake with 4 candles.", steps=["Read the card: 4.", "Count the candles on each cake.", "Point to the cake with 4."],
+        tools=[{"k": "numcards", "from": 1, "to": 5}, TF5(4)],
+        point="Count the candles, not the size of the cake. The card says how many.", say="“Which cake has 4 candles?”", student="“This cake has 4 candles.”",
         ell="Say “candle” and point to each one.", tier2="Put a counter on each candle as you count.",
-        watch="Choosing the bigger cake. Response: “Count the candles. Is it 4?”"),
+        watch="Choosing the cake with 5. Response: “Count the candles. Is it 4?”"),
 ]): p["guide"] = g
 for p, g in zip(L["youdo"], [
-    _gd(point="Draw one candle at a time and count. Stop when you say 5.", ell="Frame: “I drew 5 candles.”", tier2="Put 5 straws or counters on the cake first, then draw.",
-        steps="1. Draw one candle and say 1. 2. Draw 2, 3, 4, 5. 3. Stop at 5. 4. Count to check.", tell="“Stop when you say 5.”",
+    _gd(intro="In this problem we draw 5 candles.", point="Draw one candle at a time and count. Stop when you say 5.", ell="Frame: “I drew 5 candles.”", tier2="Put 5 straws or counters on the cake first, then draw.",
+        steps=["Draw one candle and say 1.", "Draw 2, 3, 4, 5.", "Stop at 5.", "Count to check."], tell="“Stop when you say 5.”", tools=[TF5(5), FG(5)],
         watch="Drawing more than 5. Response: “Count your candles. Cross out the extra.”"),
-    _gd(point="A five frame holds 5. 4 fills all but one box, so 1 gap is left.", ell="Say “color 4” and show 4 fingers.", tier2="Put 4 counters on the five frame first.",
-        steps="1. Color one box, say 1. 2. Then 2, 3, 4. 3. Stop. 4. One box stays white.", tell="“The frame holds 5. 4 leaves one gap.”",
+    _gd(intro="In this problem we color 4 boxes and leave 1 gap.", point="A five frame holds 5. 4 fills all but one box, so 1 gap is left.", ell="Say “color 4” and show 4 fingers.", tier2="Put 4 counters on the five frame first.",
+        steps=["Color one box and say 1.", "Color 2, 3, 4.", "Stop.", "One box stays white."], tell="“The frame holds 5. 4 leaves one gap.”", tools=[TF5(4)],
         watch="Coloring all 5. Response: “How many did you color? We need 4.”"),
-    _gd(point="★★ Count 4 in a new arrangement and match it to the numeral 4.", ell="Frame: “There are 4 camels.”", tier2="Put a counter on each camel, then line the counters up to count.",
-        steps="1. Touch and count the camels. 2. Say 4. 3. Find the card that says 4. 4. Circle it.", tell="“The last number tells how many.”",
+    _gd(intro="In this problem we count camels and find the number.", point="★★ Count 4 in a new arrangement and match it to the numeral 4.", ell="Frame: “There are 4 camels.”", tier2="Put a counter on each camel, then line the counters up to count.",
+        steps=["Touch and count the camels.", "Say 4.", "Find the card that says 4.", "Circle it."], tell="“The last number tells how many.”",
+        tools=[{"k": "dotcards", "n": 4, "layout": "dice"}, {"k": "numcards", "from": 3, "to": 5}],
         watch="Circling 5 (counted a camel twice). Response: “Touch each camel once. How many? Find that number.”"),
-    _gd(point="★★★ Show 4 a different way. Count to check: a new shape, still 4.", ell="Frame: “I see 2 and 2. Still 4.”", tier2="Move 4 counters into a new shape first.",
-        steps="1. Look at the 4 in a line. 2. Draw 4 dots in a new shape. 3. Count to check: 4.", tell="“Different way, same number.”",
+    _gd(intro="In this problem we draw 4 dots a new way.", point="★★★ Show 4 a different way. Count to check: a new shape, still 4.", ell="Frame: “I see 2 and 2. Still 4.”", tier2="Move 4 counters into a new shape first.",
+        steps=["Look at the 4 dots in a line.", "Draw 4 dots in a new shape.", "Count to check: 4."], tell="“Different way, same number.”",
+        tools=[{"k": "dotcards", "n": 4, "layout": "line"}, {"k": "dotcards", "n": 4, "layout": "dice"}],
         watch="Copying the line. Response: “Can you make a square? A tower?”", reveals="Can show 4 in a new arrangement. Skip if overloaded."),
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [
-    _gd(point="A full five frame is 5; show 5 on fingers.", reveals="Says 5 (by sight or by counting) and shows 5 fingers. Note who counts one by one.",
+    _gd(intro="In this problem we say how many counters and show it on our fingers.", steps=["Look at the five frame: full.", "Say how many: 5.", "Show 5 fingers."],
+        tools=[TF5(5), FG(5)],
+        point="A full five frame is 5; show 5 on fingers.", reveals="Says 5 (by sight or by counting) and shows 5 fingers. Note who counts one by one.",
         ell="Frame: “There are 5.”", tier2="Allow the child to touch each counter.",
         watch="Saying 4 or 6. Note it; do not correct during the exit ticket."),
 ]): p["guide"] = g
@@ -184,3 +208,82 @@ for p, g in zip(L["exit"], [
 # ---------- 4-box warm-up, 2x2, easy to hard (Tim, 24 Nov: PK uses 4 boxes like other grades) ----------
 from defs import _pk_w4 as w
 w.w4(L, [w.dots(3), w.old(L, 1, "last month"), w.shape_pick("triangle", ["circle", "triangle", "square"], "triangle", when="last month"), w.old(L, 0, "last week")])
+
+# ---- qw7 b18 (26 Nov additions): Visual / concrete support card on every problem; warm4_guides with tools
+from lessons import _gd as _gd26
+
+
+def _S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _add26(L, cards):
+    for sec, lst in cards.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, sup in zip(L[sec], lst):
+            p["guide"] = str(p.get("guide", "")) + _gd26(support=sup)
+
+
+_add26(L, {
+    "prereq": [
+        _S(["Put 5 real shells in a line.", "Move each shell into a five frame box as you count.", "The frame is full: 5."], ["Point to each shell.", "Tick each one as you count."],
+           "“One number for each shell. The last number is how many: 5.”", [TF5(5), FG(5)]),
+        _S(["Show 4 fingers.", "Put 4 counters next to each card.", "Which card matches?"], ["Point to each card and say it.", "Find the card that says four."],
+           "“This numeral says 4: as many as 4 fingers.”", [{"k": "numcards", "from": 1, "to": 5}, FG(4)]),
+    ],
+    "ido": [
+        _S(["Put 4 shells in a line.", "Touch each one: 1, 2, 3, 4.", "Sweep over all: 4 altogether."], ["Point to each shell in the picture.", "Draw a ring round all 4."],
+           "“The last number tells how many: 4.”", [OB("cube", 4, "orange"), TF5(4)]),
+        _S(["Put 4 shells in a line.", "Move them into 2 rows of 2.", "Count again: still 4."], ["Point to 2 and 2.", "Count all: 4."],
+           "“I moved them. I did not add or take away. Still 4.”", [{"k": "dotcards", "n": 4, "layout": "dice", "parts": [2, 2]}, TF5(4)]),
+    ],
+    "wedo": [
+        _S(["Put 1 date on one plate and 3 on another.", "Count all: 4.", "Move them to 2 and 2: still 4."], ["Point to the loop of 1, then the loop of 3.", "Count all: 4."],
+           "“1 and 3 make 4 altogether.”", [{"k": "dotcards", "n": 4, "layout": "line", "parts": [1, 3]}, TF5(4)]),
+        _S(["Show 5 on one hand.", "Fold some down: show 3 on one hand, 2 on the other.", "Count all: 5."], ["Point to each finger in the picture.", "Count each way: 5."],
+           "“One hand or two hands: still 5.”", [FG(5), {"k": "dotcards", "n": 5, "parts": [3, 2]}]),
+        _S(["Put 4 counters on a five frame.", "Point to the empty box: 1 gap.", "Put 1 more in: full, 5."], ["Point to each counter: 4.", "Point to the gap: 1."],
+           "“4 and 1 gap. Full is 5.”", [TF5(4)]),
+        _S(["Make 2 dough cakes: 5 straws and 4 straws.", "Count the straws on each.", "Match the cake with 4 to the card 4."], ["Point to each candle and count.", "Ring the cake with 4."],
+           "“Kipper is 4, so 4 candles.”", [{"k": "numcards", "from": 1, "to": 5}, TF5(4)]),
+    ],
+    "youdo": [
+        _S(["Push 5 straws into a dough cake.", "Count: 1 to 5. Stop."], ["Draw 1 candle at a time.", "Count as you draw. Stop at 5."],
+           "“Stop when you say 5.”", [TF5(5), FG(5)]),
+        _S(["Put 4 counters on a five frame.", "Count: 1, 2, 3, 4. Stop.", "1 box is empty."], ["Color 1 box at a time.", "Stop at 4. 1 box stays white."],
+           "“The frame holds 5. 4 leaves 1 gap.”", [TF5(4)]),
+        _S(["Put a counter on each camel.", "Line up the counters. Count: 4.", "Find the 4 card."], ["Point to each camel.", "Circle 4."],
+           "“4 camels. The last number is 4.”", [{"k": "dotcards", "n": 4, "layout": "dice"}, {"k": "numcards", "from": 3, "to": 5}]),
+        _S(["Put 4 counters in a line.", "Move them into a square or a tower.", "Count again: 4."], ["Draw 4 dots in a square.", "Count: 4."],
+           "“Different way, same number: 4.”", [{"k": "dotcards", "n": 4, "layout": "dice"}, {"k": "counters", "n": 4, "color": "red"}]),
+    ],
+    "exit": [
+        _S(["Put 5 counters on a five frame: full.", "Show 5 fingers. Match 1 finger to each counter."], ["Point to each counter.", "No gaps: 5."],
+           "“Full is 5. 5 fingers show 5.”", [TF5(5), FG(5)]),
+    ],
+})
+
+L["warm4_guides"] = [
+    _gd26(intro="In this box we count dots.", steps=["Touch each dot once.", "Say one number for each dot.", "Say the last number: 3."],
+          point="The last number we say tells how many: 3.", ell="Frame: “There are 3 dots.”", tier2="Put a counter on each dot as you count.",
+          watch="Counting a dot twice. Response: “Touch each dot once.”", tools=[{"k": "dotcards", "n": 3}],
+          support=_S(["Put a counter on each dot.", "Move each counter as you count: 1, 2, 3."], ["Point to each dot.", "Tick each dot as you count."],
+                     "“The last number is how many: 3.”", [{"k": "dotcards", "n": 3}, FG(3)])),
+    _gd26(intro="In this box we find the small apple.", steps=["Look at the 2 apples.", "Find the small one.", "Circle it."],
+          point="Small means less big. We compare the 2 apples.", ell="Frame: “This apple is small.”", tier2="Hold a big and a small real apple side by side.",
+          watch="Circling the big apple. Response: “Which one is small?”", tools=[{"k": "objects", "items": [{"kind": "apple", "n": 1, "color": "red"}, {"kind": "apple", "n": 1, "color": "red", "size": "small"}]}],
+          support=_S(["Hold a big and a small apple.", "Put them side by side."], ["Point to each apple.", "Show small with 2 fingers close."],
+                     "“This apple is small. That apple is big.”", [{"k": "objects", "items": [{"kind": "apple", "n": 1, "color": "red"}, {"kind": "apple", "n": 1, "color": "red", "size": "small"}]}])),
+    _gd26(intro="In this box we find the triangle.", steps=["Look at the 3 shapes.", "Find 3 straight sides.", "Circle the triangle."],
+          point="A triangle has 3 straight sides and 3 corners.", ell="Frame: “This is a triangle.”", tier2="Trace each shape with a finger. Count the sides.",
+          watch="Circling the square. Response: “Count the sides: 3 or 4?”", tools=[{"k": "shapes2d", "shapes": ["circle", "triangle", "square"], "hideNames": True}],
+          support=_S(["Hold a circle, a triangle and a square block.", "Touch each corner and count."], ["Point to each side of the triangle.", "Count: 3."],
+                     "“3 sides, 3 corners: a triangle.”", [{"k": "shapes2d", "shapes": ["circle", "triangle", "square"], "show": ["sides"]}])),
+    _gd26(intro="In this box we find the ball in the box.", steps=["Look at the 2 pictures.", "Find the ball inside the box.", "Circle that picture."],
+          point="In means inside. Next to means beside.", ell="Frame: “The ball is in the box.”", tier2="Put a real ball in a box, then next to it.",
+          watch="Circling the ball next to the box. Response: “Is it inside?”", tools=[{"k": "position", "obj": "ball", "hide": True}],
+          support=_S(["Put a ball in a box. Say “in”.", "Put it next to the box. Say “next to”."], ["Point to the box in each picture.", "Is the ball inside it?"],
+                     "“In means inside.”", [{"k": "position", "obj": "ball"}])),
+]

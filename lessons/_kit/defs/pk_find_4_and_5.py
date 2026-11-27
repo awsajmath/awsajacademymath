@@ -1,6 +1,6 @@
 """PK4 · Find 4 and 5.
 Sources: WRM Reception Autumn Block 5 (1, 2, 3, 4, 5) Step 1: the teaching slides (How many? 4 chicks, dice 5,
-5 strawberries, dice 4; Match the number; Which show 4? Which show 5?; There are 4 / 5 ___; sort cards into 2 hoops),
+5 strawberries, dice 4; Match the number; Which show 4? Which show 5?; There are 4 or 5 ___; sort cards into 2 hoops),
 the step page (notes and guidance, key questions, sentence stems, adult-led activities: hoop sort, pairs game,
 feely bag of 4 and 5 cube shapes) and its Guide D teaching guide. All pictures are redrawn."""
 import svg
@@ -117,7 +117,7 @@ L["sheet_skip"] = ["learn", "ido", "wedo"]   # a list (the same as the set {"lea
 L["guide_src"] = "White Rose Teaching Guide (Guide D) · Reception · Autumn · Block 5 · Step 1 · Find 4 and 5"
 L["guide_url"] = "https://drive.google.com/file/d/1B5yA97I4RtC9CaoZ2XqaST11HSmh_C7d/view"
 L["guide"] = {
-    "Title": """<h4>Lesson in one sentence</h4><p>4 and 5 can look different but still be the same amount. Children check by touching and counting each one: “There are 4 / 5 ___. I counted 4 / 5.”</p>
+    "Title": """<h4>Lesson in one sentence</h4><p>4 and 5 can look different but still be the same amount. Children check by touching and counting each one: “There are 4 or 5 ___. I counted 4 or 5.”</p>
 <div class="dnm"><b>Do not miss:</b> the last number you say tells how many. A spread-out 4 is not more than a close-together 5: count to check.</div>
 <h4>Key model</h4><p>Picture cards (chicks, dice, pencils) sorted into a 4 hoop and a 5 hoop.</p>
 <h4>Avoid</h4><p>Adding or taking away, writing numerals, and counting past 5. Calling a bigger or spread-out picture “more” without counting.</p>""",
@@ -125,7 +125,7 @@ L["guide"] = {
     "Check": """<h4>Prerequisite check</h4><ul><li>Say the number names 1 to 5 in order: touch 5 stones.</li><li>Touch and count 3 apples; the last number tells how many: 3.</li></ul>
 <div class="dnm"><b>Gate:</b> if a child cannot count 4 objects touching each one once, pause. Count real objects one by one, moving each into a line, before any dice or pictures.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>count</b> = touch each one and say a number</li><li><b>altogether</b> = all of them</li><li><b>same amount</b> = the same how many</li></ul>
-<h4>Teacher words</h4><ul><li>“How many are there altogether?”</li><li>“How many did you count?”</li><li>“Where can you see 4 / 5?”</li></ul>
+<h4>Teacher words</h4><ul><li>“How many are there altogether?”</li><li>“How many did you count?”</li><li>“Where can you see 4 or 5?”</li></ul>
 <h4>Routine</h4><p>See it, touch it, say it, check it. Chant 1 to 5 first, then touch and count; stress the last number.</p>""",
     "I Do": """<h4>Teaching route</h4><ol><li>Chant 1 to 5 together.</li><li>Touch and count each set: 4 chicks.</li><li>Say the last number: “There are 4 chicks.”</li><li>Count 5 strawberries, then see 5 on a dice: same amount.</li></ol>
 <h4>Watch for</h4><ul><li><b>Skips or touches one twice:</b> “Touch each one. One number for each.” Move the objects into a line.</li></ul>""",
@@ -136,16 +136,16 @@ L["guide"] = {
     "Exit": """<h4>Exit ticket (about 3 minutes, one child at a time)</h4><ul><li>Count 5 cookies aloud: touches each once and says “5 altogether”.</li><li>If time: “Give me 4 counters. Now point to a card that also shows 4.”</li></ul>
 <h4>Show call</h4><p>Hold up two picture cards: 4 cups and 5 spoons. “Which shows 5? How do you know?” A child counts to prove it.</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: the 4-box warm-up and the check. Page 2: You Do from ★, and the exit ticket with the teacher. Learn, I Do and We Do are on the slides only.</p>
-<h4>Sentence stems</h4><p>“I counted ___.” “There are 4 / 5 ___.” “There are ___ altogether.” “I can see ___.”</p><h4>Support</h4><p>Counters, a five frame and fingers to count out 4 and 5.</p>
+<h4>Sentence stems</h4><p>“I counted ___.” “There are 4 or 5 ___.” “There are ___ altogether.” “I can see ___.”</p><h4>Support</h4><p>Counters, a five frame and fingers to count out 4 and 5.</p>
 <h4>Resources</h4><p>WRM Reception Autumn Block 5 Step 1 slides and adult-led ideas (hoop sort, picture cards, feely bag); sheet ideas from the MW4K Count the Pictures and Identifying Number 4s sheets, redrawn. Materials: 2 hoops, picture cards showing 4 and 5, multilink cubes, a feely bag, counters, a big dice.</p>""",
 }
 L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Boxes 1 and 2 are easier. Boxes 3 and 4 are harder.",
                       tier2="Read every question aloud. Let children point before they circle. Help: hold up a real big ball and a small ball; line up 3 toy cars; put real fruit and a toy car on the table and ask “Can we eat it?”")
 for p, g in zip(L["prereq"], [
-    _gd(point="Say the number names 1 to 5 in order: each number is 1 more, one for each stone.", say="“Touch a stone, say a number. Next stone, next number.”", ell="Choral count 1 to 5 with a clap on each number, then alone.",
+    _gd(intro="Here are 5 stones. We say a number on each one.", steps=["Touch the first stone: 1.", "Touch the next stone: 2.", "Go on: 3, 4, 5."], tools=[{"k": "numbertrack", "from": 1, "to": 5, "marker": 1}], point="Say the number names 1 to 5 in order: each number is 1 more, one for each stone.", say="“Touch a stone, say a number. Next stone, next number.”", ell="Choral count 1 to 5 with a clap on each number, then alone.",
         tier2="Put 5 real mats on the floor; the child jumps from mat to mat and says each number.",
         watch="Saying numbers out of order (1, 2, 4). Response: chant 1 to 5 slowly together, pointing to each stone."),
-    _gd(point="Touch each one; the last number tells how many.", say="“How many apples altogether? How do you know?”", ell="Frame: “There are 3 apples.”",
+    _gd(intro="Here are some apples. How many?", steps=["Touch each apple once.", "Say 1, 2, 3.", "The last number is how many: 3."], tools=[{"k": "objects", "items": [{"kind": "apple", "n": 3}]}, {"k": "tenframe", "count": 3}], point="Touch each one; the last number tells how many.", say="“How many apples altogether? How do you know?”", ell="Frame: “There are 3 apples.”",
         tier2="Give 3 real counters; the child moves each one as they count.",
         watch="Counting again from 1 when asked how many. Response: “You said 3 last. The last number tells how many. So there are 3.”",
         stuck="Gate: if a child cannot count 4 objects touching each once, count real objects in a line before the lesson."),
@@ -155,43 +155,43 @@ L["learn_guide"] = _gd(point="Touch each one and say a number. The last number t
                        student="“There are 4 ___. I counted 4.” Rehearse: choral, partner, on your own.",
                        tier2="Model first with real objects on a five frame or in a line. Leave them out while the child says the total.")
 for p, g in zip(L["ido"], [
-    _gd(point="Touch and count 4 chicks; the last number is how many.", say="“Touch each one. One number for each. How many? How do you know?”", student="“There are 4 chicks.”",
+    _gd(intro="Here are some chicks. We count them together.", steps=["Touch each chick: 1, 2, 3, 4.", "Stop on the last chick.", "Say: “There are 4 chicks.”"], tools=[{"k": "counters", "n": 4, "color": "yellow"}, {"k": "fingers", "n": 4}], point="Touch and count 4 chicks; the last number is how many.", say="“Touch each one. One number for each. How many? How do you know?”", student="“There are 4 chicks.”",
         ell="Children echo each number and show a finger for each chick.", tier2="Count 4 toy animals moved one by one into a line.",
         watch="Skipping a chick or saying 5. Response: “Touch each one once. Let's count again together.”"),
-    _gd(point="5 looks different as strawberries and as a dice, but it is the same amount.", say="“How many dots? We know this pattern. Count to check.”",
+    _gd(intro="Here are strawberries and a dice. How many of each?", steps=["Touch and count the strawberries: 5.", "Count the dots on the dice: 5.", "Say: “Same amount: 5.”"], tools=[{"k": "dotcards", "n": 5, "layout": "scatter"}, {"k": "dice", "n": 1, "value": 5}], point="5 looks different as strawberries and as a dice, but it is the same amount.", say="“How many dots? We know this pattern. Count to check.”",
         student="“There are 5 strawberries. There are 5 dots.”", ell="Gesture “same”: two hands level.", tier2="Count the strawberries first; cover the dice until then.",
         watch="Thinking the spread-out strawberries are more. Response: “Count them. 5 and 5. Same amount.”"),
 ]): p["guide"] = g
 for p, g in zip(L["wedo"], [
-    _gd(point="Match a picture to 4 or 5: count it, because big things are not always more.", say="“This shows ___. How do you know?”", student="“There are 5 dots.” “There are 4 pencils.”",
+    _gd(intro="Here are a dice and a pencil pot. Match each one to its number.", steps=["Count the dots: 5.", "Draw a line to 5.", "Count the pencils: 4. Draw a line to 4."], tools=[{"k": "dice", "n": 1, "value": 5}, {"k": "numcards", "from": 4, "to": 5}], point="Match a picture to 4 or 5: count it, because big things are not always more.", say="“This shows ___. How do you know?”", student="“There are 5 dots.” “There are 4 pencils.”",
         ell="Say the number word as you point to the card: four, five.", tier2="Forced choice: “Is this 4 or 5?” before “How do you know?”",
         watch="Joining the pencil pot to 5 because it is big. Response: “Count the pencils. Touch each one.”"),
-    _gd(point="Count each card, then sort it into the 4 hoop or the 5 hoop.", say="“Does it show 4 or 5? Count to check.”", student="“It shows 5. It goes in the 5 hoop.”",
+    _gd(intro="Here are 4 picture cards. Which show 4? Which show 5?", steps=["Count a card.", "Say 4 or 5.", "Put it in the 4 hoop or the 5 hoop."], tools=[{"k": "objects", "items": [{"kind": "car", "n": 4}, {"kind": "fish", "n": 4, "color": "green"}, {"kind": "star", "n": 5}, {"kind": "flower", "n": 5}]}, {"k": "numcards", "from": 4, "to": 5}], point="Count each card, then sort it into the 4 hoop or the 5 hoop.", say="“Does it show 4 or 5? Count to check.”", student="“It shows 5. It goes in the 5 hoop.”",
         ell="Stand up for 5, sit down for 4. Say “4” or “5” together.", tier2="Start with 4 only (find the cards that show 4), then add 5.",
         watch="Guessing from a glance at a new pattern. Response: “We know dice patterns. For the others, count to check.”"),
-    _gd(point="Say the total in a sentence: the number and what we counted.", say="“How many pencils? Say it all.”", student="“There are 5 pencils.”",
+    _gd(intro="Here are some pencils. We say a sentence about them.", steps=["Touch and count the pencils: 5.", "Say what they are: pencils.", "Say: “There are 5 pencils.”"], tools=[{"k": "counters", "n": 5, "color": "red"}, {"k": "tenframe", "count": 5}], point="Say the total in a sentence: the number and what we counted.", say="“How many pencils? Say it all.”", student="“There are 5 pencils.”",
         ell="Stem on the board: “There are ___ ___.” Choral, partner, then alone.", tier2="Touch real pencils while the class counts.",
         watch="Saying only “5”. Response: “5 what? There are 5 ...”"),
-    _gd(point="Count by touch, without looking.", say="“How do you know it has 4 cubes?”", student="“I counted 4.”",
+    _gd(intro="Two cube shapes are in the bag. Find the one with 4 cubes.", steps=["Feel a shape in the bag.", "Count the cubes with your fingers.", "Pull out the shape with 4."], tools=[{"k": "unitmeasure", "mode": "height", "items": [{"name": "red", "len": 4, "color": "red"}, {"name": "blue", "len": 5, "color": "blue"}], "units": True}], point="Count by touch, without looking.", say="“How do you know it has 4 cubes?”", student="“I counted 4.”",
         ell="Teach “feel” and “no peeking”: hand in the bag, eyes on me.", tier2="First count the two shapes on the table, then put them in the bag.",
         watch="Pulling out the bigger shape. Response: “Count the cubes with your fingers. 4 or 5?”"),
 ]): p["guide"] = g
 for p, g in zip(L["youdo"], [
-    _gd(point="Count 5 ducks and find the number 5.", ell="Frame: “There are 5 ducks.”", tier2="Put a counter on each duck as you count.",
-        steps="1. Touch each duck. 2. Say 1, 2, 3, 4, 5. 3. The last number is 5. 4. Circle 5.", tell="“Touch each one. The last number tells how many.”",
+    _gd(intro="Here are some ducks. How many?", tools=[{"k": "counters", "n": 5, "color": "yellow"}, {"k": "numcards", "from": 4, "to": 5}], point="Count 5 ducks and find the number 5.", ell="Frame: “There are 5 ducks.”", tier2="Put a counter on each duck as you count.",
+        steps=["Touch each duck.", "Say 1, 2, 3, 4, 5.", "The last number is 5.", "Circle 5."], tell="“Touch each one. The last number tells how many.”",
         watch="Circling 4 (missed a duck). Response: “Touch each duck again, slowly.”"),
-    _gd(point="Count out 4 from a group of 5: stop when you say 4, because 4 is how many we need.", ell="Say “color 4” and show 4 fingers.", tier2="Count out 4 real counters first and put one on each ball.",
-        steps="1. Touch a ball, say 1, color it. 2. Then 2, 3, 4. 3. Stop at 4. 4. One ball stays white.", tell="“Stop when you say 4.”",
+    _gd(intro="Here are 5 balls. Color 4 of them.", tools=[{"k": "counters", "n": 4, "color": "red"}, {"k": "tenframe", "count": 4}], point="Count out 4 from a group of 5: stop when you say 4, because 4 is how many we need.", ell="Say “color 4” and show 4 fingers.", tier2="Count out 4 real counters first and put one on each ball.",
+        steps=["Touch a ball, say 1, color it.", "Then 2, 3, 4.", "Stop at 4.", "One ball stays white."], tell="“Stop when you say 4.”",
         watch="Coloring all 5. Response: “How many did you color? We need 4. Stop at 4.”"),
-    _gd(point="★★ A spread-out 4 is not more than a close-together 5.", ell="Frame: “There are 5 stars.”", tier2="Put a counter on each star, then line the counters up.",
-        steps="1. Count the big stars: 4. 2. Count the small stars: 5. 3. Circle the box with 5.", tell="“Big stars are not more stars. Count them.”",
+    _gd(intro="Here are 2 boxes of stars. Which box has 5?", tools=[{"k": "dotcards", "n": 4, "layout": "scatter"}, {"k": "dotcards", "n": 5, "layout": "dice"}], point="★★ A spread-out 4 is not more than a close-together 5.", ell="Frame: “There are 5 stars.”", tier2="Put a counter on each star, then line the counters up.",
+        steps=["Count the big stars: 4.", "Count the small stars: 5.", "Circle the box with 5."], tell="“Big stars are not more stars. Count them.”",
         watch="Circling the big stars. Response: “Count them. Is it 4 or 5?”"),
-    _gd(point="★★★ Show the same amount as a dice: 4.", ell="Frame: “I drew 4 dots.”", tier2="Put 4 counters in the box first, then draw a dot on each place.",
-        steps="1. Count the dots on the dice: 4. 2. Draw one dot. 3. Count as you draw: 2, 3, 4. 4. Count your dots to check.", tell="“Same amount: 4 dots and 4 dots.”",
+    _gd(intro="Here is a dice. Draw the same number of dots.", tools=[{"k": "dice", "n": 1, "value": 4}, {"k": "dotcards", "n": 4}], point="★★★ Show the same amount as a dice: 4.", ell="Frame: “I drew 4 dots.”", tier2="Put 4 counters in the box first, then draw a dot on each place.",
+        steps=["Count the dots on the dice: 4.", "Draw one dot.", "Count as you draw: 2, 3, 4.", "Count your dots to check."], tell="“Same amount: 4 dots and 4 dots.”",
         watch="Drawing 5 or more. Response: “Count your dots. Do you have 4? Cross one out.”", reveals="Can count out a set to match. Skip if overloaded."),
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [
-    _gd(point="Count a set of 5 aloud; the last number tells how many.", reveals="Counts to 5 one to one and says “5 altogether”. Note who touches twice or counts again.",
+    _gd(intro="Here are some cookies. Count them out loud.", steps=["Touch each cookie once.", "Say 1, 2, 3, 4, 5.", "Say: “5 altogether.”"], tools=[{"k": "counters", "n": 5, "color": "yellow"}, {"k": "tenframe", "count": 5}], point="Count a set of 5 aloud; the last number tells how many.", reveals="Counts to 5 one to one and says “5 altogether”. Note who touches twice or counts again.",
         ell="Frame: “There are 5 cookies.”", tier2="Allow the child to move each cookie card as they count.",
         watch="Touching one cookie twice (says 6). Note it; do not correct during the exit ticket."),
 ]): p["guide"] = g
@@ -199,3 +199,82 @@ for p, g in zip(L["exit"], [
 # ---------- 4-box warm-up, 2x2, easy to hard (Tim, 24 Nov: PK uses 4 boxes like other grades) ----------
 from defs import _pk_w4 as w
 w.w4(L, [w.dots(3), w.old(L, 0, "last month"), w.shape_pick("circle", ["triangle", "square", "circle"], "circle", when="last week"), w.old(L, 1, "last term")])
+
+
+# ---- qw7 (26 Nov additions): Visual / concrete support card on every problem; warm4_guides
+def _S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _add26(L, cards):
+    for sec, lst in cards.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, sup in zip(L[sec], lst):
+            p["guide"] = str(p.get("guide", "")) + _gd(support=sup)
+
+
+_TF = lambda n: {"k": "tenframe", "count": n}
+_add26(L, {
+    "prereq": [
+        _S(["Put 5 mats on the floor in a line.", "Jump on each mat and say a number: 1 to 5."], ["Point to each stone in the picture.", "Say the next number on each one."],
+           "“One stone, one number. Each number is 1 more.”", [{"k": "numbertrack", "from": 1, "to": 5, "marker": 1}]),
+        _S(["Put 3 real apples or counters on the table.", "Move each one into a line as you count.", "Say the last number: 3."], ["Put a counter on each apple.", "Count the counters: 1, 2, 3."],
+           "“The last number tells how many: 3.”", [{"k": "objects", "items": [{"kind": "apple", "n": 3}]}, _TF(3)]),
+    ],
+    "ido": [
+        _S(["Line up 4 toy animals.", "Touch each one and count: 1, 2, 3, 4.", "Hold up 4 fingers."], ["Put a counter in a five frame for each chick.", "Count the counters: 4. 1 box is empty."],
+           "“4 chicks, 4 counters, 4 fingers. The last number is 4.”", [_TF(4), {"k": "fingers", "n": 4}]),
+        _S(["Put 5 counters on the strawberries, 5 on the dice dots.", "Line up both sets side by side.", "They match 1 to 1: same amount."], ["Draw a line from each strawberry to a dot.", "None left over: same amount."],
+           "“They look different. Both are 5.”", [{"k": "dotcards", "n": 5, "layout": "scatter"}, {"k": "dice", "n": 1, "value": 5}]),
+    ],
+    "wedo": [
+        _S(["Put number cards 4 and 5 on the table.", "Count real pencils out of a pot: 4.", "Put the pencils by the 4 card."], ["Touch each dot and pencil in the picture.", "Draw a line to the number you said last."],
+           "“Count first. Big is not always more.”", [{"k": "numcards", "from": 4, "to": 5}, {"k": "dice", "n": 1, "value": 5}]),
+        _S(["Put 2 hoops with the cards 4 and 5.", "Count each picture card with a counter on each picture.", "Put it in its hoop."], ["Point to each card and count.", "Draw a line to the 4 hoop or the 5 hoop."],
+           "“We count to check, then sort.”", [{"k": "objects", "items": [{"kind": "car", "n": 4}, {"kind": "star", "n": 5}]}, {"k": "numcards", "from": 4, "to": 5}]),
+        _S(["Give 5 real pencils.", "Count them into a line.", "Say: “There are 5 pencils.”"], ["Put a counter in a five frame for each pencil: full.", "Say the number and the thing."],
+           "“5 what? There are 5 pencils.”", [_TF(5), {"k": "counters", "n": 5, "color": "red"}]),
+        _S(["Join 4 cubes into an L and 5 cubes into a line.", "Count each one on the table first.", "Then feel in the bag and count with fingers."], ["Build both towers on the screen.", "Count the cubes in each: 4 and 5."],
+           "“Count with your fingers. Stop at 4.”", [{"k": "unitmeasure", "mode": "height", "items": [{"name": "red", "len": 4, "color": "red"}, {"name": "blue", "len": 5, "color": "blue"}], "units": True}]),
+    ],
+    "youdo": [
+        _S(["Put a counter on each duck.", "Move the counters into a five frame: full, 5."], ["Cross off each duck as you count.", "Circle the number you said last."],
+           "“The last number tells how many: 5.”", [_TF(5), {"k": "numcards", "from": 4, "to": 5}]),
+        _S(["Count out 4 counters.", "Put 1 counter on a ball, then the next, to 4.", "Color the balls with counters."], ["Color a ball and say 1.", "Go on to 4. Stop."],
+           "“We need 4. Stop when you say 4.”", [{"k": "counters", "n": 4, "color": "red"}, _TF(4)]),
+        _S(["Put a counter on each star in both boxes.", "Line up the counters in 2 rows.", "The row with 5 is longer."], ["Count the big stars: 4.", "Count the small stars: 5. Circle that box."],
+           "“Big stars are not more stars. Count them.”", [{"k": "dotcards", "n": 4, "layout": "scatter"}, {"k": "dotcards", "n": 5, "layout": "dice"}]),
+        _S(["Roll a real dice to 4.", "Put a counter on each dot.", "Move the counters into the box and draw a dot for each."], ["Draw one dot for each dot on the dice.", "Count your dots: 4."],
+           "“Same amount: 4 dots and 4 dots.”", [{"k": "dice", "n": 1, "value": 4}, {"k": "dotcards", "n": 4}]),
+    ],
+    "exit": [
+        _S(["Give 5 real cookies or cookie cards.", "Move each one as you count it."], ["Touch each cookie once.", "Say the last number: 5."],
+           "“One touch, one number. 5 altogether.”", [_TF(5), {"k": "counters", "n": 5, "color": "yellow"}]),
+    ],
+})
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we count the dots.", steps=["Touch each dot.", "Say one number for each dot.", "The last number is how many: 3."],
+        point="The last number we say tells how many: 3.", ell="Frame: “There are 3 dots.”", tier2="Put a counter on each dot.",
+        watch="Counting a dot twice. Response: “One touch, one number.”", tools=[{"k": "dice", "n": 1, "value": 3}],
+        support=_S(["Put a counter on each dot.", "Count: 1, 2, 3."], ["Draw 3 dots like the dice.", "Tick each dot as you count."], "“The last number tells how many: 3.”",
+                   [{"k": "dotcards", "n": 3}, {"k": "fingers", "n": 3}])),
+    _gd(intro="In this box we find the big ball.", steps=["Look at the 2 balls.", "Which one takes up more space?", "Circle the big ball."],
+        point="Big means it takes up more space.", ell="Frame: “This ball is big.” Open arms wide for big.", tier2="Hold a big and a small real ball.",
+        watch="Circling the small ball. Response: “Show me big with your arms. Which ball is like that?”",
+        tools=[{"k": "objects", "items": [{"kind": "ball", "n": 1, "size": "small"}, {"kind": "ball", "n": 1}]}],
+        support=_S(["Hold a big ball and a small ball.", "Put them side by side. Which is bigger?"], ["Point to each ball.", "Circle the one that is bigger."],
+                   "“Big takes up more space.”", [{"k": "objects", "items": [{"kind": "ball", "n": 1, "size": "small"}, {"kind": "ball", "n": 1}]}])),
+    _gd(intro="In this box we find the circle.", steps=["Look at the 3 shapes.", "Find the round one with no corners.", "Circle it."],
+        point="A circle is round. It has no sides and no corners.", ell="Frame: “This is a circle.” Draw a circle in the air.", tier2="Feel a circle, a square and a triangle card.",
+        watch="Circling the square. Response: “Does it have corners? A circle is round.”", tools=[{"k": "shapes2d", "shapes": ["triangle", "square", "circle"]}],
+        support=_S(["Give a circle, a square and a triangle card.", "Run a finger around each edge.", "Find the one with no corners."], ["Point to each shape.", "Circle the round one."],
+                   "“Round, no corners: a circle.”", [{"k": "shapes2d", "shapes": ["triangle", "square", "circle"]}])),
+    _gd(intro="In this box we find the 2 that match.", steps=["Look at the 3 pictures.", "Find 2 the same.", "Circle the 2 cars."],
+        point="Things that match are the same: 2 cars. The apple is different.", ell="Frame: “The 2 cars match.”", tier2="Use 2 toy cars and a real apple.",
+        watch="Circling the apple. Response: “Is it the same as a car?”", tools=[{"k": "objects", "items": [{"kind": "car", "n": 2}, {"kind": "apple", "n": 1}]}],
+        support=_S(["Put 2 toy cars and an apple on the table.", "Put the 2 the same together."], ["Point to each picture: car, apple, car.", "Circle the 2 cars."],
+                   "“The same go together: 2 cars.”", [{"k": "objects", "items": [{"kind": "car", "n": 2}, {"kind": "apple", "n": 1}]}])),
+]

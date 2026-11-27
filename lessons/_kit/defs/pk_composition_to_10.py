@@ -129,7 +129,7 @@ L["warm_guide"] = _gd(intro="We look back at timers, and at which group has more
 for p, g in zip(L["prereq"], [
     _gd(intro="How many dots?",
         steps=["Look at the dice pattern.", "Say how many: 5.", "Circle 5."],
-        tools=[{"k": "dots"}, TF(5)],
+        tools=[{"k": "dotcards", "n": 5, "layout": "dice"}, TF(5)],
         point="A dot pattern shows the number without counting: the dice 5 is 4 corners and 1 in the middle.", say="“How many? How do you see it?”", ell="Frame: “I see 5.”",
         tier2="A real dice to touch.", watch="Counting one by one. Response: “It is the dice pattern for 5: 4 and 1 in the middle.”"),
     _gd(intro="Count the dots on both plates.",
@@ -174,7 +174,7 @@ for p, g in zip(L["wedo"], [
         ell="Partner talk with the stem.", tier2="Use 8 counters and split them.", watch="Thinking only one way works. Response: “Take 8 counters. Move them: 4 and 4. Still 8.”"),
     _gd(intro="In this problem we find the dots on the bottom.",
         steps=["The top shows 4.", "Count on to 7: 5, 6, 7.", "That is 3.", "Turn the dice: 3!"],
-        tools=[PW(7, 4, "?"), {"k": "dots"}],
+        tools=[dict(PW(7, 4, "?"), answer=3), {"k": "dice", "n": 1, "value": 4}],
         point="7 is the whole and 4 is one part. The rest of 7 is the other part: 3.", say="“4 and what make 7? How do you know?”", student="“The bottom is 3.”",
         ell="Frame: “4 and ___ make 7.”", tier2="7 counters: cover 4, count the rest.", watch="Saying 4 again. Response: “4 is the part we see. Count on from 4 to 7: 3 more.”"),
 ]): p["guide"] = g
@@ -186,7 +186,7 @@ for p, g in zip(L["youdo"], [
         tell="“Count all the dots to check.”", watch="Circling 4 and 3. Response: “Count all. Is it 5? 7. Too many.”"),
     _gd(intro="The whole is 6. One part is 4.",
         steps=["Count the dots: 4.", "Count on to 6: 5, 6.", "Draw 2 dots on the empty side."],
-        tools=[PW(6, 4, "?"), TF(4, 2)],
+        tools=[dict(PW(6, 4, "?"), answer=2), TF(4, 2)],
         point="The whole is 6. 4 is a part; count on to 6: 2 more.", ell="Frame: “4 and 2 make 6.”", tier2="6 counters: cover 4, count the rest.",
         tell="“Count on from 4.”", watch="Drawing 6 dots. Response: “6 is the whole. There are 4. How many more after 4?”"),
     _gd(intro="Find 2 plates that make 10.",
@@ -204,7 +204,7 @@ for p, g in zip(L["youdo"], [
 for p, g in zip(L["exit"], [
     _gd(intro="Find 2 plates that make 8.",
         steps=["Say the whole: 8.", "Find two plates.", "Count all to check.", "Say: “The whole is 8. I see 3 and 5.”"],
-        tools=[PW(8, 3, 5), PW(6, 4, "?")],
+        tools=[PW(8, 3, 5), dict(PW(6, 4, "?"), answer=2)],
         point="Compose a whole from two parts; find a missing part by counting on.", reveals="Finds 3 and 5 and uses the stem; finds the missing 2 of 6. Note who picks any two plates.",
         ell="Frame: “The whole is ___. I see ___ and ___.”", tier2="Allow counters.",
         watch="Picking any two plates. Note it; do not correct during the exit ticket."),
@@ -214,3 +214,82 @@ for p, g in zip(L["exit"], [
 from defs import _pk_w4 as w
 _E = L["warm4"]
 w.w4(L, [w.nextnum([6, 7, 8]), _E[0], w.position("ball", "under", "table", "on", when="last term"), _E[1]])
+
+
+# ---- qw7 b13 (26 Nov additions): Visual / concrete support card on every problem (tools pre-loaded); warm4_guides
+from lessons import _gd as _gd26
+
+
+def _S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _add26(L, cards):
+    for sec, lst in cards.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, sup in zip(L[sec], lst):
+            p["guide"] = str(p.get("guide", "")) + _gd26(support=sup)
+
+
+def _plates(w, a, b, others):
+    """find the 2 plates (a and b) that make w, among plates a, b and others."""
+    return _S([f"Put counters on 3 paper plates, like the picture: {others[0]}, {others[1]} and {others[2]}.", f"Say the whole: {w}.",
+               f"Push 2 plates together: {a} and {b}. Count all: {w}.", "Try another pair: count all. Not the whole? Try again."],
+              [f"Color {a} boxes red and {b} boxes yellow on a ten frame.", f"Count every box: {w}. The 2 plates make the whole."],
+              f"“The whole is {w}. {a} and {b} make {w}.”",
+              [PW(w, a, b), {"k": "dotcards", "n": w, "layout": "frame", "parts": [a, b]}])
+
+
+def _miss(w, a, b, thing="domino"):
+    return _S([f"Count out {w} counters: the whole.", f"Put {a} on one side of a paper {thing}.", f"Count on from {a} to {w} as you put the rest on the other side: {b}."],
+              [f"Draw a ten frame: color {a} boxes.", f"Count on to {w}: color {b} more. The new boxes are the other part."],
+              f"“The whole is {w}. {a} is a part, so the other part is {b}.”",
+              [dict(PW(w, a, "?"), answer=b), {"k": "dotcards", "n": w, "layout": "frame", "parts": [a, b]}])
+
+
+_add26(L, {
+    "prereq": [
+        _S(["Make 5 dots with counters, like the dice: 4 corners and 1 in the middle.", "Count to check: 5."], ["Look at the dice: 4 corners and 1 in the middle.", "Circle 5."],
+           "“4 and 1 in the middle: 5. We can see it.”", [{"k": "dotcards", "n": 5, "layout": "dice", "flash": 2}, {"k": "numcards", "from": 4, "to": 6}]),
+        _S(["Put 4 counters on one plate and 3 on another.", "Push the plates together. Count all: 7."], ["Point to each dot on both plates.", "Count on from 4: 5, 6, 7."],
+           "“4 and 3 make 7. Count both plates.”", [PW(7, 4, 3), {"k": "dotcards", "n": 7, "layout": "frame", "parts": [4, 3]}]),
+    ],
+    "ido": [_plates(7, 4, 3, [4, 1, 3]), _plates(10, 6, 4, [6, 2, 4])],
+    "wedo": [_plates(6, 4, 2, [4, 5, 2]), _plates(9, 5, 4, [3, 5, 4]), _plates(8, 2, 6, [2, 5, 6]),
+             _S(["Roll a big dice. Count the top and the bottom: 7.", "Turn it to 4 on top.", "Show 4 fingers. Count on to 7: 5, 6, 7. That is 3 more fingers.", "Turn the dice over: 3."],
+                ["Draw 7 dots in a ten frame: 4 red, then 3 yellow.", "The yellow dots are the bottom: 3."],
+                "“The top and the bottom always make 7. 4 and 3 make 7.”", [dict(PW(7, 4, "?"), answer=3), {"k": "dice", "n": 1, "value": 4}, {"k": "fingers", "n": 7}])],
+    "youdo": [_plates(5, 3, 2, [3, 2, 4]), _miss(6, 4, 2), _plates(10, 7, 3, [7, 5, 3]),
+              _S(["Count out 8 counters.", "Put some on one side of a paper domino, the rest on the other side.", "Count all: 8. Move 1 across: still 8."],
+                 ["Draw 8 dots in a ten frame in 2 colors, for example 5 and 3.", "Count all: 8."],
+                 "“The whole is 8. 5 and 3 make 8. 4 and 4 make 8 too.”", [PW(8, 5, 3), PW(8, 4, 4), {"k": "dotcards", "n": 8, "layout": "domino", "parts": [5, 3]}])],
+    "exit": [_S(["Put dot plates on the table, like the picture.", "Say the whole: 8.", "Push 2 plates together: 3 and 5. Count all: 8.", "Then: 6 counters, cover 4. How many are hidden? 2."],
+                ["Color 3 boxes red and 5 yellow on a ten frame: 8.", "Draw 6 dots: 4 and 2."],
+                "“The whole is 8. I see 3 and 5.” “The whole is 6. 4 is a part, so the other part is 2.”",
+                [PW(8, 3, 5), dict(PW(6, 4, "?"), answer=2), {"k": "dotcards", "n": 8, "layout": "frame", "parts": [3, 5]}])],
+})
+
+L["warm4_guides"] = [
+    _gd26(intro="In this box we find the next number.", steps=["Point to 6, 7, 8.", "Say the next number.", "Write 9."],
+          point="Each number is 1 more than the one before. After 8 comes 9.", ell="Frame: “After 8 comes 9.”", tier2="Step along a floor number track: 6, 7, 8, 9.",
+          watch="Saying 8 again or 10. Response: “8 is here. What comes just after 8?”", tools=[{"k": "numbertrack", "from": 1, "to": 10, "hide": [9], "marker": 8}],
+          support=_S(["Make towers of 6, 7 and 8 cubes.", "Build the next tower: 1 more cube. Count: 9."], ["Point along the number track: 6, 7, 8.", "The next box is 9."],
+                     "“After 8 comes 9. It is 1 more.”", [{"k": "numbertrack", "from": 1, "to": 10, "hide": [9], "marker": 8}, {"k": "cube", "towers": [6, 7, 8, 9]}])),
+    _gd26(intro="In this box we find the timer that has finished.", steps=["Look at the sand in each timer.", "Find the timer with all the sand at the bottom.", "Circle it."],
+          point="A timer has finished when all the sand is at the bottom.", ell="Frame: “This timer has finished.”", tier2="Turn a real sand timer and watch it.",
+          watch="Circling the half timer. Response: “Is there sand still at the top?”", tools=[{"k": "timer"}],
+          support=_S(["Turn a real sand timer over.", "Watch the sand fall. All at the bottom: finished."], ["Point to the top of each timer.", "No sand at the top: finished. Circle it."],
+                     "“All the sand is at the bottom. The time has finished.”", [{"k": "timer"}])),
+    _gd26(intro="In this box we find the ball under the table.", steps=["Look at both pictures.", "Find the ball below the table top.", "Circle it."],
+          point="Under means below. On means on top.", ell="Frame: “The ball is under the table.”", tier2="Put a real ball on and under a table.",
+          watch="Circling the ball on the table. Response: “Is the ball on top or below?”", tools=[{"k": "position", "obj": "ball"}],
+          support=_S(["Put a ball on a table. Say “on”.", "Put the ball under the table. Say “under”."], ["Point to the table top in each picture.", "Circle the ball below it."],
+                     "“Under is below. On is on top.”", [{"k": "position", "obj": "ball"}])),
+    _gd26(intro="In this box we find the ten frame with more.", steps=["Count the top ten frame: 6.", "Count the bottom ten frame: 8.", "Circle the one with more: 8."],
+          point="More means a bigger number. 8 is more than 6: the frame has fewer empty boxes.", ell="Frame: “8 is more than 6.”", tier2="Build both ten frames with counters and line them up.",
+          watch="Circling 6. Response: “Line them up. Which has counters left over?”", tools=[{"k": "tenframe", "count": 6}, {"k": "compare", "a": 6, "b": 8}],
+          support=_S(["Make 6 counters and 8 counters in 2 lines.", "Match them one to one.", "8 has 2 left over: 8 is more."], ["Count each ten frame: 6 and 8.", "The frame with fewer empty boxes has more: 8."],
+                     "“8 is more than 6.”", [{"k": "tenframe", "count": 6}, {"k": "tenframe", "count": 8}, {"k": "compare", "a": 6, "b": 8}])),
+]

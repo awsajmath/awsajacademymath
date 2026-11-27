@@ -134,7 +134,7 @@ attach(L,
             tier2="Move each counter into a cup as you count.",
             watch="Touching one twice. Response: “One number for each raisin. Move it as you count.”"),
         _gd(intro="In this problem we find the equal groups.", steps=["Count each tower.", "Are they the same?", "Circle the towers that are the same: 3 and 3."],
-            tools=[{"k": "cube"}],
+            tools=[{"k": "cube", "towers": [3, 3], "label": "Cube towers: 3 and 3"}, {"k": "cube", "towers": [2, 4], "label": "Cube towers: 2 and 4"}],
             point="Equal groups have the same number.", say="“Are the groups equal? How do you know?”", ell="Frame: “3 and 3. They are equal.”",
             tier2="Build the towers with real cubes and stand them side by side.",
             watch="Circling 2 and 4 (the same total). Response: “Equal is about each group. Count each tower. Is 2 the same as 4?”",
@@ -163,7 +163,7 @@ attach(L,
             watch="Putting 3 on some biscuits. Response: “Every biscuit needs the same, so the groups are equal. Check: 2 on each.”"),
         _gd(intro="In this problem we make towers of 3 with 12 cubes.",
             steps=["Make a tower of 3.", "Make more towers of 3.", "Count the towers: 4.", "Now try towers of 2: 6."],
-            tools=[{"k": "equalgroups", "groups": 4, "each": 3, "total": 12, "item": "cubes"}, {"k": "cube"}],
+            tools=[{"k": "equalgroups", "groups": 4, "each": 3, "total": 12, "item": "cubes"}, {"k": "cube", "towers": [3, 3, 3, 3]}],
             point="Same total, different group size: towers of 3 make 4 towers; towers of 2 make 6, because each tower uses fewer.", say="“Towers of 2. More towers or fewer? Why?”",
             student="“There are 4 groups of 3.”", ell="Point and say: “towers of 3”, “towers of 2”.", tier2="Stand a model tower of 3 at the front to copy.",
             watch="Towers of different heights. Response: “Stand them side by side. Are they all 3? Equal groups.”"),
@@ -216,3 +216,83 @@ attach(L,
             watch="Using all 4 biscuits. Note it; do not correct during the exit ticket."),
     ],
 )
+
+
+# ---- qw7 (26 Nov additions): Visual / concrete support card on every problem; warm4_guides
+def _S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _add26(L, cards):
+    for sec, lst in cards.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, sup in zip(L[sec], lst):
+            p["guide"] = str(p.get("guide", "")) + _gd(support=sup)
+
+
+_EG = lambda g, e, item, r=0: dict({"k": "equalgroups", "groups": g, "each": e, "total": g * e + r, "item": item}, **({"remainder": r} if r else {}))
+_add26(L, {
+    "prereq": [
+        _S(["Put a counter on each raisin.", "Move them into a ten frame: 5 and 1 more."], ["Cross off each raisin as you count.", "Say the last number: 6."],
+           "“The last number tells how many: 6.”", [{"k": "tenframe", "count": 6}, {"k": "counters", "n": 6, "color": "red"}]),
+        _S(["Build towers of 3 and 3, then 2 and 4.", "Stand each pair side by side.", "Which pair is the same height?"], ["Count the cubes in each tower.", "Circle the pair that is the same."],
+           "“Equal means the same: 3 and 3.”", [{"k": "cube", "towers": [3, 3]}, {"k": "cube", "towers": [2, 4]}]),
+    ],
+    "ido": [
+        _S(["Give 6 counters and paper plates for biscuits.", "Put 3 on one plate. Put 3 on the next.", "Count the plates: 2."], ["Draw 2 circles. Draw 3 dots in each.", "Count the circles: 2."],
+           "“3 on each biscuit. We count the biscuits, not the raisins: 2 groups of 3.”", [_EG(2, 3, "raisins")]),
+        _S(["Give 9 counters and 3 plates.", "Put 3 on each plate.", "Count the plates: 3."], ["Draw 3 circles with 3 dots in each.", "Count the circles: 3."],
+           "“3 groups of 3. Every group has 3.”", [_EG(3, 3, "raisins")]),
+    ],
+    "wedo": [
+        _S(["Give 8 counters and 4 plates.", "Put 2 on each plate.", "Count the plates: 4."], ["Draw 4 circles with 2 dots in each.", "Count the circles: 4."],
+           "“2 on each biscuit: 4 groups of 2.”", [_EG(4, 2, "raisins")]),
+        _S(["Give 12 real cubes.", "Snap towers of 3 until none are left.", "Count the towers: 4."], ["Draw 12 dots. Loop them in 3s.", "Count the loops: 4."],
+           "“3 in each tower. Count the towers: 4.”", [{"k": "cube", "towers": [3, 3, 3, 3]}, _EG(4, 3, "cubes")]),
+        _S(["Give 7 seeds and 2 cups.", "Put 3 in each cup.", "1 seed is left: not enough for a cup."], ["Draw 7 dots. Loop 3, then 3.", "Point to the dot with no loop."],
+           "“1 is left over. It is not enough for a group of 3.”", [_EG(2, 3, "seeds", 1)]),
+        _S(["Stand 8 children up.", "Make a line of 4, then another line of 4.", "Count the lines: 2 teams."], ["Draw 8 stick people. Loop them in 4s.", "Count the loops: 2."],
+           "“4 in each team: 2 teams of 4.”", [_EG(2, 4, "children")]),
+    ],
+    "youdo": [
+        _S(["Put 3 paper plates out.", "Put 2 counters on each plate.", "Then draw 2 raisins on each biscuit."], ["Point to a biscuit. Draw 2 dots.", "Do the next biscuit."],
+           "“2 on each biscuit. Every biscuit the same.”", [_EG(3, 2, "raisins")]),
+        _S(["Give 6 counters.", "Push them into pairs of 2.", "Count the pairs: 3."], ["Loop 2 counters, then the next 2.", "Count the loops: 3. Circle 3."],
+           "“Groups of 2. We count the groups: 3.”", [_EG(3, 2, "counters"), {"k": "numcards", "from": 2, "to": 4}]),
+        _S(["Give 7 seeds and 2 cups.", "Put 3 in each cup.", "Color the seed that is left."], ["Loop 3 seeds, then 3 more.", "Color the seed with no loop."],
+           "“1 seed is left over: not enough for 3.”", [_EG(2, 3, "seeds", 1)]),
+        _S(["Give 12 counters as children.", "Make lines of 4.", "Count the lines: 3."], ["Loop 4 children, then 4, then 4.", "Count the loops: 3. Circle 3."],
+           "“4 in each team: 3 teams of 4.”", [_EG(3, 4, "children"), {"k": "numcards", "from": 2, "to": 4}]),
+    ],
+    "exit": [
+        _S(["Give 9 counters and 4 plates.", "Put 3 on each plate until none are left.", "Count the plates with 3: 3."], ["Draw 3 dots on a biscuit, then the next.", "Count the biscuits with 3."],
+           "“3 groups of 3. The last biscuit has none.”", [_EG(3, 3, "raisins")]),
+    ],
+})
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we count the dots.", steps=["Touch each dot.", "Say one number for each dot.", "The last number is how many: 4."],
+        point="The last number we say tells how many: 4.", ell="Frame: “There are 4 dots.”", tier2="Put a counter on each dot.",
+        watch="Counting a dot twice. Response: “One touch, one number.”", tools=[{"k": "dice", "n": 1, "value": 4}],
+        support=_S(["Put a counter on each dot.", "Count: 1, 2, 3, 4."], ["Draw 4 dots like the dice.", "Tick each dot as you count."], "“The last number tells how many: 4.”",
+                   [{"k": "dotcards", "n": 4}, {"k": "fingers", "n": 4}])),
+    _gd(intro="In this box we find the triangle.", steps=["Look at the 3 shapes.", "Find 3 sides and 3 corners.", "Circle the triangle."],
+        point="A triangle has 3 straight sides and 3 corners.", ell="Frame: “This is a triangle.” Trace 3 sides in the air.", tier2="Feel a triangle card and count the corners.",
+        watch="Circling the square. Response: “Count the sides: 3 or 4?”", tools=[{"k": "shapes2d", "shapes": ["circle", "triangle", "square"], "show": ["sides"]}],
+        support=_S(["Give a circle, a triangle and a square card.", "Touch each corner and count."], ["Count the sides of each shape.", "Circle the one with 3."],
+                   "“3 sides, 3 corners: a triangle.”", [{"k": "shapes2d", "shapes": ["circle", "triangle", "square"], "show": ["sides", "vertices"]}])),
+    _gd(intro="In this box we find the longer ribbon.", steps=["Look at the 2 ribbons.", "The ends start together.", "Circle the one that goes further: longer."],
+        point="Line up the ends. The one that goes further is longer.", ell="Frame: “The pink ribbon is longer.” Hands wide apart for long.",
+        tier2="Lay 2 real ribbons side by side, ends together.", watch="Circling the blue ribbon. Response: “Which one goes further?”",
+        tools=[{"k": "unitmeasure", "mode": "length", "items": [{"name": "pink", "len": 9, "color": "pink"}, {"name": "blue", "len": 5, "color": "blue"}]}],
+        support=_S(["Lay a long and a short ribbon side by side.", "Line up the ends.", "Point to the one that goes further."], ["Put a finger at the start of both ribbons.", "Slide along. Which ends last?"],
+                   "“Ends together. The one that goes further is longer.”", [{"k": "unitmeasure", "mode": "length", "items": [{"name": "pink", "len": 9, "color": "pink"}, {"name": "blue", "len": 5, "color": "blue"}]}])),
+    _gd(intro="In this box we find the heavier one.", steps=["Look at the balance.", "Find the side that is down.", "Circle the brick."],
+        point="The heavier one pushes its side of the balance down.", ell="Frame: “The brick is heavier.” Push a hand down for heavier.",
+        tier2="Hold a feather in one hand and a brick in the other.", watch="Circling the feather, the side that is up. Response: “Heavy goes down.”",
+        tools=[{"k": "scale", "mode": "balance", "left": ["leaf"], "right": ["cube", "cube", "cube"]}],
+        support=_S(["Put a feather and a brick on a balance.", "Watch which side goes down: the brick."], ["Point to the low side of the balance.", "Circle what is on it."],
+                   "“The heavier side goes down.”", [{"k": "scale", "mode": "balance", "left": ["leaf"], "right": ["cube", "cube", "cube"]}])),
+]

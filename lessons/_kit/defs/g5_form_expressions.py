@@ -168,8 +168,8 @@ L = dict(
              high=dict(q=f'<p class="big">¾ of 20 = {BOX}</p>', a="15", slide="¾ of 20 = ___")),
     ],
     prereq=[
-        dict(q=f'What comes out? <div class="vis">{machine(5, ["× 3", "+ 2"], None, bw=56, bh=56, gap=30, labels=False)}</div>', a="17", slide="5 → × 3 → + 2 → ?"),
-        dict(q=f'What is 3 more than 10?<p class="big">{BOX}</p>', a="13", slide="3 more than 10 is ___"),
+        dict(q=f'Find the output. <div class="vis">{machine(5, ["× 3", "+ 2"], None, bw=56, bh=56, gap=30, labels=False)}</div>', a="17", slide="5 → × 3 → + 2 → ?"),
+        dict(q=f'Find 3 more than 10.<p class="big">{BOX}</p>', a="13", slide="3 more than 10 is ___"),
         dict(q=f'<p class="big">4 + 4 + 4 = 3 × {SBOX}</p>', a="4", slide="4 + 4 + 4 = 3 × ___", calc=False),
     ],
     intro=dict(
@@ -193,7 +193,7 @@ L = dict(
              notes="ASK: 'Do we know how many frogs Max has?' (No, so we use f.) 'How many more?' (2). Partners say: '2 more than f is f + 2.'"),
         dict(prompt="Write the expression for the cubes.", svg=svg.stack(key("x"), cubes("xxx111", "x"), gap=16), work=CO + EXPR, a="3 cubes and 3 ones. 3x + 3",
              notes="Students count the cubes first, then the ones. Partner A points, partner B says the stem: '3 cubes and 3 ones is 3x + 3.'"),
-        dict(prompt="Complete both machines. Are they the same?", svg=svg.stack(machine("x", ["× 2"], None, bw=66, gap=34), machine("x", ["+ 2"], None, bw=66, gap=34), gap=12),
+        dict(prompt="Complete both machines. Then compare them.", svg=svg.stack(machine("x", ["× 2"], None, bw=66, gap=34), machine("x", ["+ 2"], None, bw=66, gap=34), gap=12),
              work=f'<p class="frame">× 2 → {WBOX}</p><p class="frame">+ 2 → {WBOX}</p>', a="2x and x + 2. They are not the same.",
              notes="Top: 'x times 2. We do not write the × sign. We write 2x: two x.' Bottom: 'x add 2 is x + 2.' ASK: 'Is 2x the same as x + 2?' Build both: 2 cubes, or 1 cube and 2 ones. Not the same."),
         dict(prompt="Simplify. Put cubes with cubes and ones with ones.", svg=cubes("xxx1111 xx", "y"), work=f'<p class="frame">3y + 4 + 2y = {WBOX}</p>', a="5y + 4",
@@ -202,14 +202,14 @@ L = dict(
     youdo=[
         dict(stars=1, prompt="Write the expression for the cubes.", svg=cubes("xxx11111", "x"), work=CO + EXPR, a="3x + 5"),
         dict(stars=1, prompt="Write the expression for the cubes.", svg=cubes("x111", "x"), work=CO + EXPR, a="x + 3"),
-        dict(stars=1, prompt="Jo has some sweets (s). Jo buys 5 more. Write an expression.", svg=bar([("s", 4, "#d6ecd0")] + [("", 0.8, "#f8cfca")] * 5, "", "all the sweets"),
+        dict(stars=1, prompt="Jo has some stickers (s). Jo buys 5 more. Write an expression.", svg=bar([("s", 4, "#d6ecd0")] + [("", 0.8, "#f8cfca")] * 5, "", "all the stickers"),
              work=EXPR, a="s + 5"),
         dict(stars=2, prompt="Write each one as an expression.",
              work=f'<p class="frame">4 more than n = {WBOX}</p><p class="frame">double n = {WBOX}</p><p class="frame">n multiplied by 3 = {WBOX}</p>',
              a="n + 4 · 2n · 3n"),
         dict(stars=2, prompt="Simplify. Use the cubes to help.", svg=cubes("bbbb1bb".replace("b", "x"), "b"),
              work=f'<p class="frame">4b + 1 + 2b = {WBOX}</p>', a="6b + 1"),
-        dict(stars=2, prompt="Tiny says n + 3 is the same as 3n. Is Tiny correct?", svg=two_cubes(("n + 3", "x111"), ("3n", "xxx"), "n"),
+        dict(stars=2, prompt="Tiny says n + 3 is the same as 3n. Circle Yes or No.", svg=two_cubes(("n + 3", "x111"), ("3n", "xxx"), "n"),
              work=yes_no() + f'<p class="frame">n + 3 is {SBOX} cube and {SBOX} ones.</p>', a="No. n + 3 is 1 cube and 3 ones. 3n is 3 cubes."),
         dict(stars=3, prompt="Complete the function machine.", svg=machine("x", ["× 3", "+ 2"], None, bw=70), work=EXPR, a="3x + 2"),
         dict(stars=3, prompt="Write an expression for the perimeter. Then simplify it.", svg=rect_sides("a", "b"),
@@ -230,7 +230,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> a letter is a number we do not know yet. An expression shows what happens to it. n + 3 adds 3 ones; 3n is three n's.</div>
 <h4>Key model</h4><p>Cube = the letter, red square (counter) = 1. Build 2x + 3 with tiles. Bar model for “more than”. Function machines with a letter going in.</p>
 <h4>Avoid</h4><p>Putting a number in for the letter (substitution is Step 4). Keep it symbolic. The ÷ to fraction case (x/2) is left out for this group.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Rotate: times facts (fluency), coordinates (last week), multiply decimals (last month), long division (last term).</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Rotate: times facts (fluency), place value (last term), fractions (last month), geometry (last term).</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Function machine with numbers: 5 → × 3 → + 2 = 17.</li><li>“More than” with a number: 3 more than 10 is 13.</li><li>Repeated addition is multiplication: 4 + 4 + 4 = 3 × 4.</li></ul>
 <div class="dnm"><b>Gate:</b> if x + x + x = 3x (three of the same thing) is not secure, coefficients (2x, 3x) and simplifying will fail. Build it with cubes before any writing. Run the TA pre-teach: cubes and counters through + and × machines.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>unknown</b> = a number we do not know yet</li><li><b>expression</b> = numbers and letters with + − × ÷ (no = sign)</li><li><b>simplify</b> = put the same things together</li></ul>
@@ -251,7 +251,7 @@ L["guide"] = {
 L["warm_guide"] = _gd(intro="In this warm-up we practice 4 skills from before.",
     steps=["Read each box aloud.", "Students do box 1 and box 2.", "Then box 3 and box 4.", "Check the answers together."],
     point="Warm-up is review, not new learning. Boxes 1 and 2 are easier. Boxes 3 and 4 are harder.",
-    tier2="Read every box aloud. Allow a multiplication chart. Box 2: trace across, then up, with a finger.")
+    tier2="Read every box aloud. Allow a multiplication chart, a number line for box 2, fraction strips for box 3 and a straight-angle card for box 4.")
 for p, g in zip(L["prereq"], [
     _gd(point="A function machine does the steps in order.", say="“5 goes in. Times 3 first: 15. Then add 2.”",
         ell="Point box 1, then box 2. Frame: “First I ___, then I ___.”",
@@ -307,9 +307,9 @@ for p, g in zip(L["youdo"], [
         tier2="Real cube and 3 counters on the desk.",
         watch="Writing 1x + 3: fine, but tidy to x + 3. Or 3x (swapping cubes and ones)."),
     _gd(point="Bar model: s and 5 more.",
-        steps="1. The long part is the sweets Jo has: s. 2. Jo buys 5 more: + 5. 3. Write s + 5.",
+        steps="1. The long part is the stickers Jo has: s. 2. Jo buys 5 more: + 5. 3. Write s + 5.",
         tell="“Look for the key words “5 more”. More means add.”",
-        ell="Pre-teach “sweets” and “buys”. Point to the 5 small parts: “5 more”.",
+        ell="Pre-teach “stickers” and “buys”. Point to the 5 small parts: “5 more”.",
         tier2="A cup (s) and 5 counters. Say “some and 5 more”.",
         watch="Writing 5s (multiplying): “Did Jo buy 5 times as many?”"),
     _gd(point="★★ Words to expressions: more than, double, multiplied by.",
@@ -366,7 +366,7 @@ add_intros(L,
     wedo=["In this problem we use a letter for Max's frogs.", "In this problem we write the cubes as an expression.",
           "In this problem we compare × 2 and + 2.", "In this problem we simplify. Cubes go with cubes."],
     youdo=["In this problem we write 3 cubes and 5 ones.", "In this problem we write 1 cube and 3 ones.",
-           "In this problem we use a letter for Jo's sweets.", "In this problem we turn words into expressions.",
+           "In this problem we use a letter for Jo's stickers.", "In this problem we turn words into expressions.",
            "In this problem we simplify with cubes.", "In this problem we check Tiny: is n + 3 the same as 3n?",
            "In this problem a letter goes into a 2-step machine.", "In this problem we write the perimeter. Then we simplify."],
     exit=["In this problem we turn words into expressions.", "In this problem we simplify."])
@@ -384,9 +384,97 @@ add_tools(L, "exit", [[{"k": "cube"}], [{"k": "cube"}, {"k": "counters", "n": 2}
 # Spaced warm-up: 4 large boxes in a 2x2 grid, boxes 1-2 easier, 3-4 harder (Tim, 24 Nov, Q1, Q2, Q11).
 L["warm4"] = [
     dict(q=f'<p class="big">6 × 12 = {BOX}</p>', a="72", slide="6 × 12 = ___", strand="Times facts", when="fluency", calc=True),
-    dict(q=f'Write the coordinates of P.<div class="vis">{_grid(xmax=5, ymax=5, pts=[(4, 3, "P")], cell=46)}</div><p class="frame">( {SBOX} , {SBOX} )</p>',
-         a="(4, 3)", slide="Write the coordinates of P.", strand="Coordinates", when="last week", calc=False),
-    dict(q=f'<p class="big">3.6 × 5 = {BOX}</p>', a="18", slide="3.6 × 5 = ___", strand="Multiply decimals", when="last month", calc=True),
-    dict(q=f'<p class="big">936 ÷ 12 = {BOX}</p>', a="78", slide="936 ÷ 12 = ___", strand="Long division", when="last term", calc=True),
+    dict(q=f'Round to the nearest 100.<p class="big">4,678 → {BOX}</p>', a="4,700", slide="Round 4,678 to the nearest 100.", strand="Place value", when="last term", calc=False),
+    dict(q=f'<p class="big">¾ of 20 = {BOX}</p>', a="15", slide="¾ of 20 = ___", strand="Fractions", when="last month", calc=False),
+    dict(q=f'A straight angle is split into 2 angles. One is 110°. Find the other.<p class="frame">{BOX}°</p>', a="70°",
+         slide="A straight angle is split into 2 angles. One is 110°. Find the other.", strand="Geometry", when="last term", calc=False),
 ]
 L["student_intro"] = "In this lesson we will use a letter for a number we do not know. We will write expressions."
+
+
+# ---------- qw7 (27 Nov): every problem's tools pre-loaded + a visual / concrete support card; warm-up guides ----------
+import json as _json, html as _html, re as _re
+
+
+def _sup(L, S):
+    """S: {part: [(tools, concrete, visual, say), ...]} one per problem. tools None keeps the problem's own pre-loaded
+    tools row. Tools row first, support card last (def-only)."""
+    for sec, lst in S.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, (tools, conc, vis, say) in zip(L[sec], lst):
+            g0 = p.get("guide", "")
+            m = _re.match(r'^<div class="gtools" data-tools="([^"]*)"></div>', str(g0))
+            if tools is None:
+                tools = _json.loads(_html.unescape(m.group(1)))
+            g = str(g0)[m.end():] if m else str(g0)
+            g = (f'<div class="gtools" data-tools="{_html.escape(_json.dumps(tools))}"></div>' + g
+                 + _gd(support=dict(concrete=conc, visual=vis, say=say, tools=tools)))
+            ng = type(g0)(g) if isinstance(g0, str) else g
+            if hasattr(g0, "kw"): ng.kw = dict(g0.kw, tools=tools, support=dict(concrete=conc, visual=vis, say=say, tools=tools))
+            p["guide"] = ng
+
+
+_W = lambda intro, steps, point, ell, tier2, watch, tools, sup: _gd(intro=intro, steps=steps, point=point, ell=ell, tier2=tier2, watch=watch,
+                                                                     tools=tools, support=dict(zip(("concrete", "visual", "say"), sup), tools=tools))
+OBJ = lambda nx, n1: {"k": "objects", "items": ([{"kind": "cube", "n": nx, "color": "green"}] if nx else []) + ([{"kind": "cube", "n": n1, "color": "red", "size": "small"}] if n1 else [])}
+PWQ = lambda parts, unit="": {"k": "barmodel", "mode": "partwhole", "parts": parts, "whole": "?", **({"unit": unit} if unit else {})}
+_sup(L, {
+    "prereq": [
+        ([FM(5, ["× 3", "+ 2"], "?", answer=17), {"k": "barmodel", "mode": "equal", "groups": 3, "each": 5, "total": "?", "answer": 15}],
+         ["Make 3 groups of 5 counters: 15.", "Add 2 more counters: 17."], ["Draw the machine. Write 15 under the × 3 arrow.", "Then 17 under the + 2 arrow."], "“The machine works in order: × 3 first, then + 2.”"),
+        ([{"k": "numberline", "from": 8, "to": 15, "jumps": [[10, 13, "+ 3"]]}, {"k": "bundles", "tens": 1, "ones": 3}],
+         ["Show 10 with a ten rod.", "Put 3 more cubes beside it: 13."], ["Number line: start at 10.", "Jump 3 to 13."], "“More than means we add.”"),
+        ([{"k": "equalgroups", "groups": 3, "each": 4, "total": 12}, {"k": "array", "rows": 3, "cols": 4, "showTotal": True}],
+         ["Put 4 counters in each of 3 cups.", "Say: “3 groups of 4.”"], ["Draw 3 rows of 4 dots.", "Write 4 + 4 + 4 = 3 × 4."], "“Adding the same number again and again is multiplying.”"),
+    ],
+    "ido": [
+        ([PWQ(["h", 3], "cm"), {"k": "ruler", "unit": "cm", "length": 30, "start": 0, "end": 20, "object": "ribbon"}],
+         ["Hold a ribbon for Rosie's height: we do not know it, call it h.", "Add a 3 cm piece to the end.", "Say: “h and 3 more is h + 3.”"], ["Bar: a long part h, a short part 3.", "Write h + 3 under the whole."], "“We do not know h, but we know it grows by 3: h + 3.”"),
+        ([OBJ(2, 3)], ["Put 2 green cubes and 3 red squares on the desk.", "Sort them: cubes in one pile, ones in the other.", "Say: “2 cubes and 3 ones is 2x + 3.”"], ["Draw a ring round the cubes and a ring round the ones.", "Write 2x under the cubes, 3 under the ones."], "“The number in front of x counts the cubes.”"),
+    ],
+    "wedo": [
+        ([PWQ(["f", 2])], ["Put a cup with a lid for Max's frogs: f.", "Put 2 counters beside it.", "Say: “f and 2 more.”"], ["Bar: part f and part 2.", "Write f + 2."], "“We do not know how many frogs, so we use a letter.”"),
+        ([OBJ(3, 3)], ["Put out 3 green cubes and 3 red squares.", "Sort them into 2 piles.", "Say: “3 cubes and 3 ones.”"], ["Ring the cubes, then the ones.", "Write 3x + 3."], "“Cubes with cubes, ones with ones.”"),
+        ([FM("x", ["× 2"], "?", answer="2x"), FM("x", ["+ 2"], "?", answer="x + 2"), OBJ(2, 2)],
+         ["× 2: put 2 green cubes. That is 2x.", "+ 2: put 1 green cube and 2 red squares. That is x + 2.", "Put them side by side: different tiles."], ["Draw 2 cubes, then 1 cube and 2 ones.", "Write 2x and x + 2."], "“Doubling x makes 2 cubes. Adding 2 makes 2 ones.”"),
+        ([OBJ(5, 4)], ["Put out 3 cubes, 4 ones, then 2 more cubes.", "Slide the 2 cubes next to the 3: 5 cubes.", "The 4 ones stay: 5y + 4."], ["Ring all the cubes: 5y.", "Ring the ones: 4."], "“Only cubes join cubes. The ones stay ones.”"),
+    ],
+    "youdo": [
+        ([OBJ(3, 5)], ["Put out 3 green cubes and 5 red squares.", "Count the cubes, then the ones."], ["Ring the cubes and the ones.", "Write 3x + 5."], "“3 cubes is 3x. 5 ones is 5.”"),
+        ([OBJ(1, 3)], ["Put out 1 green cube and 3 red squares.", "1 cube is x."], ["Ring the cube, then the ones.", "Write x + 3."], "“One cube is just x.”"),
+        ([PWQ(["s", 5])], ["Put a cup with a lid for Jo's stickers: s.", "Put 5 counters beside it."], ["Bar: part s and 5 small parts.", "Write s + 5."], "“More means add: s + 5.”"),
+        ([OBJ(3, 0), PWQ(["n", 4]), {"k": "barmodel", "mode": "equal", "groups": 2, "each": "n", "total": "?"}],
+         ["4 more than n: 1 cube and 4 ones.", "Double n: 2 cubes.", "n multiplied by 3: 3 cubes."], ["Bar n, 4 for n + 4.", "Bars of 2 and 3 equal parts of n for 2n and 3n."], "“More than adds ones. Double and multiplied by make more cubes.”"),
+        ([OBJ(6, 1)], ["Put out 4 cubes, 1 red square, then 2 cubes.", "Slide the cubes together: 6.", "The 1 stays: 6b + 1."], ["Ring all the cubes: 6b.", "Ring the one: 1."], "“Cubes with cubes, ones with ones.”"),
+        ([OBJ(1, 3), OBJ(3, 0)], ["Build n + 3: 1 cube and 3 red squares.", "Build 3n: 3 cubes.", "Compare: they are not the same tiles."], ["Draw both pictures.", "Circle the one with 3 cubes: 3n."], "“n + 3 adds 3 ones. 3n is three n's.”"),
+        ([FM("x", ["× 3", "+ 2"], "?", answer="3x + 2"), OBJ(3, 2)], ["Start with 1 cube: x.", "× 3: make it 3 cubes.", "+ 2: add 2 red squares. 3x + 2."], ["Draw the machine.", "Write 3x after box 1, 3x + 2 after box 2."], "“Box 1 makes 3x. Box 2 adds 2.”"),
+        ([{"k": "shapes2d", "shapes": ["rectangle"], "show": ["sides"]}, PWQ(["a", "b", "a", "b"])], ["Lay 2 long straws (a) and 2 short straws (b) as a rectangle.", "Line them up: a, b, a, b.", "Put the a's together and the b's together: 2a + 2b."], ["Bar: a, b, a, b.", "Ring the a parts, then the b parts."], "“a and b are different lengths, so they stay apart.”"),
+    ],
+    "exit": [
+        ([PWQ(["y", 5]), {"k": "barmodel", "mode": "equal", "groups": 2, "each": "y", "total": "?"}], ["5 more than y: 1 cube and 5 ones.", "Double y: 2 cubes."], ["Bar y, 5 for y + 5.", "Bar of 2 parts of y for 2y."], "“More than adds. Double makes 2 lots.”"),
+        ([OBJ(5, 2)], ["Put out 3 cubes, 2 ones, 1 cube, 1 cube.", "Slide all the cubes together: 5.", "The 2 ones stay: 5a + 2."], ["Ring the cubes: 5a.", "Ring the ones: 2."], "“a is 1 cube, so a + a is 2 more cubes.”"),
+    ],
+})
+
+L["warm4_guides"] = [
+    _W("In this box we multiply 6 × 12.", ["Think 6 × 10 = 60.", "Add 6 × 2 = 12.", "Write 72."],
+       "6 groups of 12 is 6 groups of 10 and 6 groups of 2.", "Frame: “6 times 12 is ___.”", "Multiplication chart: column 12, down to row 6.",
+       "Writing 62 or 612. Response: “6 tens is 60. 6 twos?”", [{"k": "multchart", "col": 12, "hit": [6, 12]}, {"k": "array", "rows": 6, "cols": 12}],
+       (["Make 6 rows of 12 counters.", "Split each row into 10 and 2: 60 and 12."], ["Area model: 6 by 10 and 6 by 2.", "60 + 12 = 72."], "“Split 12 into 10 and 2.”")),
+    _W("In this box we round 4,678 to the nearest 100.", ["Find the hundreds before and after: 4,600 and 4,700.", "Look at the tens: 7.", "Closer to 4,700."],
+       "4,678 is past 4,650, the middle, so it is closer to 4,700.", "Frame: “4,678 is closer to ___.”", "Number line 4,600 to 4,700.",
+       "Writing 4,600 or 4,680. Response: “Hundreds only. Is it past 4,650?”",
+       [{"k": "numberline", "from": 4600, "to": 4700, "step": 10, "labels": [4600, 4650, 4700], "marks": [4678]}, {"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": 4678}],
+       (["Show 4,678 with place value counters.", "Ask: 46 hundreds or 47 hundreds? 78 is more than 50."], ["Draw a line from 4,600 to 4,700 with 4,650 in the middle.", "Mark 4,678: past the middle."], "“Past the middle, so we round up to 4,700.”")),
+    _W("In this box we find three quarters of 20.", ["Share 20 into 4 equal parts: 5.", "Take 3 parts: 3 × 5.", "Write 15."],
+       "One quarter of 20 is 5, so 3 quarters is 3 lots of 5.", "Frame: “One quarter is ___. Three quarters is ___.”", "Bar model of 20 in 4 parts.",
+       "Writing 5 (only one quarter) or 60. Response: “How many quarters do we need?”",
+       [{"k": "barmodel", "mode": "share", "total": 20, "groups": 4, "each": "?", "answer": 5}, {"k": "fractionbar", "den": 4, "shaded": 3}],
+       (["Take 20 counters.", "Share them into 4 equal groups: 5 each.", "Take 3 groups: 15."], ["Draw a bar of 20 in 4 equal parts.", "Shade 3 parts: 5 + 5 + 5."], "“Find one quarter first, then take 3.”")),
+    _W("In this box we find a missing angle on a straight line.", ["A straight angle is 180°.", "180 − 110 = 70.", "Write 70°."],
+       "The 2 angles fill the straight angle, so they add up to 180°.", "Frame: “110° and ___° make 180°.”", "A straight-angle card and an angle maker.",
+       "Writing 250 (adding) or 20 (90 − 70). Response: “A straight angle is 180°. Take 110 away.”",
+       [{"k": "angle", "deg": 180, "split": 110}, {"k": "barmodel", "mode": "partwhole", "whole": 180, "parts": [110, "?"], "answer": 70, "unit": "°"}],
+       (["Fold a paper strip flat: a straight angle.", "Draw a ray at 110° with a protractor.", "Measure the other part: 70°."], ["Part-whole bar: whole 180, parts 110 and ?.", "Count on from 110 to 180."], "“The 2 parts make the straight angle: 180°.”")),
+]
+for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g

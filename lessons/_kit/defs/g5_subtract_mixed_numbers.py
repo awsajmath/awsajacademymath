@@ -22,9 +22,9 @@ L = dict(
     student_intro="In this lesson we will subtract mixed numbers, and break a whole when we need to.",
     warm4=[
         calc("7 × 9 =", "63", strand="Multiply", when="fluency"),
-        dict(q=f'Complete.<div class="vis">{E(M(2, 2, 3), "+", M(1, 1, 6), "=", ("m", None, None, 6), fs=34)}</div>', a="3 5/6",
-             slide="2 2/3 + 1 1/6 = ___", strand="Add mixed numbers", when="last week"),
-        calc("5.4 + 2.75 =", "8.15", strand="Decimals", when="last month"),
+        dict(q=f'Complete.<div class="vis">{E(M(2, 2, 6), "+", M(1, 3, 6), "=", ("m", None, None, 6), fs=34)}</div>', a="3 5/6",
+             slide="2 2/6 + 1 3/6 = ___", strand="Add mixed numbers", when="last week"),
+        calc("4,375 + 2,846 =", "7,221", strand="Add", when="last month"),
         calc("2,016 ÷ 6 =", "336", strand="Divide", when="last term"),
     ],
     prereq=[
@@ -78,7 +78,7 @@ L["guide"] = guide(
     dnm="compare the parts AFTER making the denominators the same (1/5 = 2/10 is less than 1/2 = 5/10). Never take the small part from the big one the wrong way round.",
     model="Bars of the first number cut into the common denominator; cross out whole bars, then the parts from the right (the broken whole shows).",
     avoid="Saying it is impossible (Tiny). Taking the parts in the wrong order. Always changing to improper fractions. Subtracting unlike parts.",
-    strands=["multiply facts (fluency)", "add mixed numbers (last week)", "add decimals (last month)", "divide (last term)"],
+    strands=["multiply facts (fluency)", "add mixed numbers (last week)", "add (last month)", "divide (last term)"],
     checks=["Break a whole: 3 1/4 = 2 5/4.", "5/6 − 1/4 = 7/12.", "Compare parts: 3/8 is less than 4/8."],
     gate="if breaking a whole is shaky, run the TA pre-teach (bar model, one whole broken into parts) before unlike denominators.",
     vocab=[("mixed number", "a whole number and a fraction"), ("common multiple", "a number in both times tables"), ("difference", "the answer to a subtraction")],
@@ -99,7 +99,7 @@ L["guide"] = guide(
     stems="“The parts are ___ and ___.” · “The first part is too small, so I break 1 whole.” · “The difference is ___.”",
     support="Multiplication chart, fraction strips (several wholes), the Mixed numbers tool, mini whiteboards.",
 )
-L["warm_guide"] = warm_guide(["multiply facts", "add mixed numbers", "add decimals", "divide"],
+L["warm_guide"] = warm_guide(["multiply facts", "add mixed numbers", "add", "divide"],
                              "Give a multiplication chart for box 1, fraction strips for box 2, a place value chart for box 3 and grid paper for box 4.")
 L["learn_guide"] = learn_guide(
     intro="In this lesson we will subtract mixed numbers, and break a whole when we need to.",
@@ -160,3 +160,106 @@ finish(L, {
         n_sub(M(5, 2, 3), M(1, 8, 9), you=False, reveals="CCSS test type: unlike denominators with a break, 3 7/9."),
     ],
 })
+
+
+# ---------- 26 Nov (qw7): visual / concrete support card on every problem + warm-up guides (def-only) ----------
+from lessons import _gd as _gd_s
+
+
+def _S(concrete, visual, say, tools, ideas=None, pt=None):
+    """pt: the problem's own tools (pre-loaded), added in front of the note when the note has none."""
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    if pt: d["_pt"] = pt
+    return d
+
+
+def _add_support(L, S):
+    for sec, lst in S.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, s in zip(L[sec], lst):
+            g = p.get("guide", "")
+            pt = s.pop("_pt", None)
+            top = _gd_s(tools=pt) if pt and "gtools" not in str(g) else ""
+            ng = type(g)(top + g + _gd_s(support=s))
+            if hasattr(g, "kw"): ng.kw = dict(g.kw, support=s)
+            p["guide"] = ng
+
+
+from math import gcd as _gcd
+
+
+def _ms(w, n, d):
+    return f"{w} {n}/{d}" if n else f"{w}"
+
+
+def _subS(a, b, unit=""):
+    """support card for a − b (each (whole, num, den)): strips in the common denominator, break a whole if needed."""
+    (w1, n1, d1), (w2, n2, d2) = a, b
+    D = d1 * d2 // _gcd(d1, d2)
+    p1, p2 = n1 * D // d1, n2 * D // d2
+    u = f" {unit}" if unit else ""
+    nm = {4: "quarters", 6: "sixths", 8: "eighths", 9: "ninths", 10: "tenths", 12: "twelfths", 20: "twentieths"}.get(D, f"{D}ths")
+    wh = f"{w2} whole" + ("s" if w2 != 1 else "")
+    same = "" if d1 == d2 == D else f"Change to {nm}: {_ms(w1, p1, D)} and {_ms(w2, p2, D)}."
+    steps = [f"Build {_ms(w1, n1, d1)} with whole strips and fraction strips."] + ([same] if same else [])
+    if p1 < p2:
+        steps += [f"{p1}/{D} is not enough to take {p2}/{D}: break 1 whole into {D}/{D}. Now {_ms(w1 - 1, p1 + D, D)}.",
+                  f"Take away {wh} and {p2}/{D}: {_ms(w1 - 1 - w2, p1 + D - p2, D)}{u}."]
+        vis = [f"Number line from {w2} to {w1 + 1} in {nm}.", f"Count up from {_ms(w2, p2, D)} to {_ms(w1, p1, D)}: the jump is {_ms(w1 - 1 - w2, p1 + D - p2, D)}."]
+        say = "“Not enough parts? Break a whole into parts. The value stays the same.”"
+        mx = {"k": "mixedfrac", "whole": w1 - 1, "num": p1 + D, "den": D} if p1 + D <= 12 and D <= 12 else {"k": "fractionbar", "den": D, "shaded": w1 * D + p1, "bars": w1 + 1}
+    else:
+        steps += [f"Take away {wh} and {p2}/{D}: {_ms(w1 - w2, p1 - p2, D)}{u}."]
+        vis = [f"Number line from {w2} to {w1 + 1} in {nm}.", f"Count up from {_ms(w2, p2, D)} to {_ms(w1, p1, D)}: the jump is {_ms(w1 - w2, p1 - p2, D)}."]
+        say = "“Same-size parts first. Then wholes from wholes, parts from parts.”"
+        mx = {"k": "mixedfrac", "whole": w1, "num": p1, "den": D} if D <= 12 else {"k": "fractionbar", "den": D, "shaded": w1 * D + p1, "bars": w1 + 1}
+    fl = {"k": "fractionlines", "dens": sorted({d1, d2, D}) if D <= 12 else sorted({d1, d2}), "to": 1}
+    nl = {"k": "numberline", "from": w2, "to": w1 + 1, "den": D, "marks": [_ms(w2, p2, D), _ms(w1, p1, D)]}
+    return _S(steps, vis, say, [mx, fl if D <= 12 else nl, nl] if D <= 12 else [mx, nl])
+
+
+_add_support(L, {
+    "prereq": [
+        _S(["Build 3 1/4 with 3 whole strips and 1 quarter strip.", "Swap 1 whole strip for 4 quarter strips.", "Now 2 wholes and 5 quarters: 2 5/4."],
+           ["Draw 3 bars and 1 quarter.", "Cut one whole bar into 4 quarters: 2 5/4."], "“Breaking a whole does not change the amount.”",
+           [{"k": "mixedfrac", "whole": 2, "num": 5, "den": 4}, {"k": "fractionbar", "den": 4, "shaded": 13, "bars": 4}]),
+        _S(["Lay strips of 5/6 and 1/4.", "Find strips that fit both: twelfths. 5/6 = 10/12, 1/4 = 3/12.", "10/12 − 3/12 = 7/12."],
+           ["Fraction lines in 4ths, 6ths and 12ths.", "Mark 10/12 and 3/12. The gap is 7/12."], "“Same-size parts first, then subtract.”",
+           [{"k": "fractionlines", "dens": [4, 6, 12], "marks": ["5/6", "1/4"]}]),
+        _S(["Lay 3 eighth strips next to a half strip.", "The half is 4 eighths: 3 eighths is shorter.", "Not enough."], ["Fraction lines: 3/8 and 1/2.", "3/8 is before 4/8."],
+           "“1/2 is 4/8. 3/8 is less.”", [{"k": "fractionlines", "dens": [2, 8], "marks": ["3/8", "1/2"]}]),
+    ],
+    "ido": [_subS((5, 3, 4), (1, 3, 8)), _subS((3, 1, 3), (1, 1, 2)), _subS((4, 7, 20), (2, 7, 10))],
+    "wedo": [_subS((4, 5, 6), (2, 1, 4)), _subS((5, 1, 4), (2, 2, 3)), _subS((3, 1, 5), (1, 1, 2)), _subS((6, 2, 3), (3, 3, 4))],
+    "youdo": [_subS((3, 3, 4), (1, 1, 2)), _subS((4, 5, 6), (1, 1, 3)), _subS((5, 1, 2), (2, 1, 4)), _subS((4, 1, 3), (1, 5, 9)),
+              _subS((6, 1, 5), (1, 3, 4)), _subS((4, 1, 8), (2, 1, 2), "in"),
+              _S(["Build 4 2/5 kg with strips in tenths: 4 4/10.", "Break a whole and take away 1 5/10: 2 9/10 kg left.", "Change to 20ths: 2 18/20 and 2 15/20. The difference: 3/20 kg."],
+                 ["Bar model step 1: 4 2/5 − 1 1/2 = 2 9/10.", "Bar model step 2: compare 2 9/10 and 2 3/4."], "“First what Filip uses. Then compare with the carrots.”",
+                 [{"k": "fractionlines", "dens": [2, 4, 5, 10], "marks": ["2/5", "1/2", "9/10", "3/4"]}, {"k": "numberline", "from": 2, "to": 3, "den": 20, "marks": ["2 15/20", "2 18/20"]}]),
+              _subS((7, 1, 6), (2, 2, 3))],
+    "exit": [_subS((4, 2, 5), (2, 3, 4), "kg"), _subS((5, 2, 3), (1, 8, 9))],
+})
+
+L["warm4_guides"] = [
+    _gd_s(intro="In this box we multiply 7 × 9.", steps=["Think 7 × 10 = 70.", "Take away one 7: 63.", "Write 63."],
+          point="9 groups of 7 is one group less than 10 groups of 7.", ell="Frame: “7 times 9 is ___.”", tier2="Multiplication chart: column 9, row 7.",
+          watch="Writing 56 or 72. Response: “10 sevens is 70. Take one 7 away.”", tools=[{"k": "multchart", "col": 9, "hit": [7, 9]}, {"k": "array", "rows": 7, "cols": 9}],
+          support=_S(["Make 7 rows of 9 counters.", "Count 7 rows of 10, take 7 away."], ["Draw an array 7 by 9."], "“7 × 9 is 7 equal rows of 9.”", [{"k": "array", "rows": 7, "cols": 9, "showTotal": True}])),
+    _gd_s(intro="In this box we add 2 2/6 and 1 3/6.", steps=["Add the wholes: 2 + 1 = 3.", "Add the sixths: 2/6 + 3/6 = 5/6.", "Write 3 5/6."],
+          point="Same denominator: wholes with wholes, sixths with sixths.", ell="Frame: “3 wholes and 5 sixths.”", tier2="Fraction strips in sixths.",
+          watch="Writing 3 5/12. Response: “The parts stay sixths.”", tools=[{"k": "mixedfrac", "whole": 3, "num": 5, "den": 6}],
+          support=_S(["Build 2 2/6 and 1 3/6 with strips.", "Put the wholes together: 3. Put the sixths together: 5/6."], ["Number line in sixths: from 2 2/6 jump 1, then 3/6.", "Land on 3 5/6."],
+                     "“Wholes with wholes, parts with parts.”", [{"k": "mixedfrac", "whole": 3, "num": 5, "den": 6}, {"k": "numberline", "from": 2, "to": 4, "den": 6, "marks": ["2 2/6", "3 5/6"]}])),
+    _gd_s(intro="In this box we add 4,375 and 2,846.", steps=["Ones: 5 + 6 = 11: write 1, exchange 1.", "Tens: 7 + 4 + 1 = 12: write 2, exchange 1.", "Hundreds: 3 + 8 + 1 = 12: write 2, exchange 1.", "Thousands: 4 + 2 + 1 = 7. Write 7,221."],
+          point="10 of a place make 1 of the next place, so we exchange.", ell="Frame: “4,375 plus 2,846 is ___.”", tier2="Place value counters for both numbers.",
+          watch="Writing 6,111 (no exchanges). Response: “11 ones: exchange 10 for 1 ten.”", tools=[{"k": "column", "op": "+", "a": "4,375", "b": "2,846"}],
+          support=_S(["Show 4,375 and 2,846 with place value counters.", "Join each column. Exchange each 10 for 1 of the next column."], ["Bar model: parts 4,375 and 2,846, whole ?."],
+                     "“10 ones make 1 ten; 10 tens make 1 hundred.”", [{"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": 7221}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [4375, 2846], "answer": 7221}])),
+    _gd_s(intro="In this box we divide 2,016 by 6.", steps=["20 hundreds ÷ 6 = 3 hundreds r 2.", "21 tens ÷ 6 = 3 tens r 3.", "36 ones ÷ 6 = 6.", "Write 336."],
+          point="We share each place into 6 equal groups and exchange what is left.", ell="Frame: “2,016 divided by 6 is ___.”", tier2="Place value counters shared into 6 rows.",
+          watch="Writing 36 (missing the hundreds). Response: “2 thousands is 20 hundreds: share them.”", tools=[{"k": "column", "op": "÷", "a": "2,016", "b": 6, "layout": "short"}],
+          support=_S(["Show 2,016 with counters.", "Exchange 2 thousands for 20 hundreds. Share into 6 groups.", "Exchange the leftovers and keep sharing."], ["Draw 6 circles. Share hundreds, tens, ones.", "Each circle: 336."],
+                     "“We share equally, one place at a time.”", [{"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": 2016}, {"k": "barmodel", "mode": "share", "total": 2016, "groups": 6, "each": "?", "answer": 336}])),
+]
+for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g

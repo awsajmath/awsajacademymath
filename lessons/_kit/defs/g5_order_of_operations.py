@@ -341,3 +341,107 @@ done(L)
 _y = L["youdo"]
 _y[4]["stars"], _y[2]["stars"] = 1, 2
 L["youdo"] = [_y[0], _y[4], _y[1], _y[5], _y[2], _y[3], _y[6], _y[7]]
+
+
+# ---------- 26 Nov (qw7): visual / concrete support card on every problem + warm-up guides (def-only) ----------
+from lessons import _gd as _gd_s
+
+
+def _S(concrete, visual, say, tools, ideas=None, pt=None):
+    """pt: the problem's own tools (pre-loaded), added in front of the note when the note has none."""
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    if pt: d["_pt"] = pt
+    return d
+
+
+def _add_support(L, S):
+    for sec, lst in S.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, s in zip(L[sec], lst):
+            g = p.get("guide", "")
+            pt = s.pop("_pt", None)
+            top = _gd_s(tools=pt) if pt and "gtools" not in str(g) else ""
+            ng = type(g)(top + g + _gd_s(support=s))
+            if hasattr(g, "kw"): ng.kw = dict(g.kw, support=s)
+            p["guide"] = ng
+
+
+A_ = lambda r, c: {"k": "array", "rows": r, "cols": c, "showTotal": True}
+NLJ = lambda f, t, jumps: {"k": "numberline", "from": f, "to": t, "step": 1, "labels": "all" if t - f <= 25 else [f, t], "jumps": jumps}
+_add_support(L, {
+    "prereq": [
+        _S(["Put out 2 rows of 4 counters.", "Count the rows, then the counters in a row.", "2 rows of 4: 2 × 4 = 8."], ["Draw the 2 rows.", "Ring each row of 4."],
+           "“Equal rows are ×. 2 rows of 4 is 2 × 4.”", [A_(2, 4)]),
+        _S(["Build 5 rows of 4 counters: 20.", "Put 4 more counters beside them.", "Count: 24."], ["Draw the 5 by 4 array.", "Draw 4 more dots: 20 + 4 = 24."],
+           "“Build the × first. Then add.”", [A_(5, 4), {"k": "counters", "n": 24, "rows": 4}]),
+        _S(["Put 8 counters in a line.", "Take 3 away: 5.", "Add 2: 7."], ["Number line 0 to 10.", "Start at 8, jump back 3, then on 2."],
+           "“+ and − are on one level: left to right.”", [NLJ(0, 10, [[8, 5, "− 3"], [5, 7, "+ 2"]])]),
+    ],
+    "ido": [
+        _S(["Make 6 bags: 5 red counters in each.", "Put 1 blue counter in each bag.", "Each bag has 5 + 1 = 6. 6 bags of 6: 36."], ["Draw 6 rows of 5 red dots and 1 blue dot.", "6 × 6 = 36, not 31."],
+           "“Each bag gets 1 more, so the brackets hold 5 + 1.”", [A_(6, 6), A_(6, 5)]),
+        _S(["Make 2 rows of 5 counters: 10.", "Put 2 more counters next to them.", "Count: 12."], ["Draw 2 rows of 5 dots and 2 dots.", "2 + 10 = 12."],
+           "“The × part is the rows. We build it first.”", [A_(2, 5), {"k": "counters", "n": 12, "rows": 6}]),
+        _S(["Top: 8 counters. Take away 2 rows of 3: 2 left.", "Bottom: 8 counters, take 2 away: 6. Make 3 groups of 6: 18."], ["Draw both: 8 − 6 = 2 and 6 × 3 = 18.", "Circle the first step in each."],
+           "“Brackets change what we do first, so the answer changes.”", [A_(2, 3), A_(3, 6)]),
+    ],
+    "wedo": [
+        _S(["Make 3 rows. Put 2 red and 1 blue counter in each.", "Each row is 2 + 1 = 3.", "3 rows of 3: 9."], ["Draw 3 rows of 2 + 1.", "3 × 3 = 9."],
+           "“Brackets first: each row has 2 + 1.”", [A_(3, 3)]),
+        _S(["Take 12 counters. Share them into 4 groups: 3 each.", "Start with 20 counters. Take away 3: 17."], ["Bar of 12 in 4 parts: 3.", "Number line: 20 back 3 to 17."],
+           "“÷ is higher than −. Do 12 ÷ 4 first.”", [{"k": "barmodel", "mode": "share", "total": 12, "groups": 4, "each": "?", "answer": 3}, NLJ(10, 20, [[20, 17, "− 3"]])]),
+        _S(["Make 2 rows of 6 counters: 12. Add 10: 22.", "Now make 2 rows of (10 + 6): 32.", "Only the brackets make 32."], ["Draw 10 + 2 × 6 and 2 × 16 side by side.", "22 and 32."],
+           "“× first gives 22. Brackets round 10 + 6 give 32.”", [A_(2, 6), A_(2, 16)]),
+        _S(["Put 10 counters in a line.", "Take 3 away: 7.", "Add 4: 11."], ["Number line 0 to 12.", "Start at 10, back 3, on 4."],
+           "“Same level: left to right.”", [NLJ(0, 12, [[10, 7, "− 3"], [7, 11, "+ 4"]])]),
+    ],
+    "youdo": [
+        _S(["Make 3 rows of 5 counters: 15.", "Put 4 more counters beside them: 19."], ["Draw the 3 by 5 array and 4 dots.", "15 + 4 = 19."],
+           "“Build the × part first.”", [A_(3, 5)]),
+        _S(["Take 17 counters. Take 8 away: 9.", "Now share 45 counters into groups of 9: 5 groups."], ["Number line: 17 back 8 to 9.", "Bar of 45 in groups of 9: 5."],
+           "“Brackets first: 17 − 8. Then 45 ÷ 9.”", [NLJ(0, 17, [[17, 9, "− 8"]]), {"k": "barmodel", "mode": "group", "total": 45, "each": 9, "groups": "?", "answer": 5}]),
+        _S(["Make 5 rows. Put 4 red and 3 blue counters in each.", "Each row is 7.", "5 rows of 7: 35."], ["Draw 5 rows of 4 + 3.", "5 × 7 = 35."],
+           "“Brackets first: 4 + 3 = 7. Then 5 rows of 7.”", [A_(5, 7)]),
+        _S(["Take 35 counters. Take 27 away: 8.", "Share 8 into 2 groups: 4.", "Make 5 rows of 4 for (3 + 2) × 4: 20."], ["Write each with brackets in blue.", "Check: 8 ÷ 2 = 4; 5 × 4 = 20."],
+           "“Brackets go round the part we do first.”", [{"k": "barmodel", "mode": "partwhole", "whole": 35, "parts": [27, "?"], "answer": 8}, A_(4, 5)],
+           pt=[{"k": "barmodel", "mode": "partwhole", "whole": 35, "parts": [27, "?"], "answer": 8}, A_(4, 5)]),
+        _S(["Make 2 rows of 6 counters: 12.", "Take 12 from 18 counters: 6 left.", "6 is not 96: False."], ["Draw 18 dots. Cross out 2 rows of 6.", "6 dots are left."],
+           "“× first: 2 × 6 = 12. 18 − 12 = 6.”", [A_(2, 6), NLJ(0, 18, [[18, 6, "− 12"]])]),
+        _S(["Copy the picture: 4 rows of 1 yellow and 2 blue counters.", "Each row has 1 + 2 = 3.", "4 rows of 3: 12."], ["Ring each row: 1 + 2.", "4 × (1 + 2) = 12."],
+           "“Each row has 1 + 2, so the brackets hold 1 + 2.”", [A_(4, 3)]),
+        _S(["Take 35 stickers (counters).", "Give 3 friends 7 each: 3 rows of 7 = 21.", "Count what is left: 14."], ["Bar model: whole 35, part 3 × 7 = 21, part ?", "35 − 21 = 14."],
+           "“The friends get 3 × 7. That is the × part, done first.”", [A_(3, 7), {"k": "barmodel", "mode": "partwhole", "whole": 35, "parts": [21, "?"], "answer": 14}]),
+        _S(["Put out a QR 100 note and QR 25 in notes: QR 125.", "Pay 7 notes of QR 5: QR 35.", "Count what is left: QR 90."], ["Bar model: whole 125, part 7 × 5 = 35, part ?", "125 − 35 = 90."],
+           "“Books cost 7 × 5. That part goes first.”", [{"k": "coins", "bills": [100, 10, 10, 5], "price": "QR 125", "total": True}, {"k": "barmodel", "mode": "partwhole", "whole": 125, "parts": [35, "?"], "unit": "QR", "answer": 90}]),
+    ],
+    "exit": [
+        _S(["Make 9 rows of 13 with base 10: 9 tens and 27 ones = 117.", "Add 25: 142."], ["Area model: 9 by 10 + 3 = 90 + 27.", "117 + 25 = 142."],
+           "“× first: 9 × 13. Then add 25.”", [A_(9, 13), {"k": "column", "op": "+", "a": 117, "b": 25}], pt=[{"k": "column", "op": "×", "a": 13, "b": 9}, {"k": "column", "op": "+", "a": 117, "b": 25}]),
+        _S(["Make 5 rows of (5 + 5) counters: 50.", "Check: 5 + 5 × 5 is 5 + 25 = 30."], ["Draw 5 rows of 10.", "(5 + 5) × 5 = 50."],
+           "“Brackets go round 5 + 5.”", [A_(5, 10), A_(5, 5)], pt=[A_(5, 10)]),
+    ],
+})
+
+L["warm4_guides"] = [
+    _gd_s(intro="In this box we multiply 9 × 7.", steps=["Think 10 × 7 = 70.", "Take away one 7: 63.", "Write 63."],
+          point="9 groups of 7 is one group less than 10 groups of 7.", ell="Frame: “9 times 7 is ___.”", tier2="Multiplication chart: column 7, row 9.",
+          watch="Writing 56 or 72. Response: “10 sevens is 70. Take one 7 away.”", tools=[{"k": "multchart", "col": 7, "hit": [9, 7]}, A_(9, 7)],
+          support=_S(["Make 9 rows of 7 counters.", "Count 10 rows of 7, take 1 row away."], ["Draw an array 9 by 7.", "10 by 7 minus 1 row."], "“9 × 7 is 9 equal rows of 7.”", [A_(9, 7)])),
+    _gd_s(intro="In this box we find the factors of 12.", steps=["Try each number: does it divide 12 with no remainder?", "3 × 4 = 12, 6 × 2 = 12.", "Circle 3 and 6."],
+          point="A factor of 12 makes equal rows of 12 with none left over.", ell="Frame: “___ is a factor of 12 because ___ × ___ = 12.”", tier2="12 counters in rows.",
+          watch="Circling 8 (8 is in the 4 times table). Response: “Can you make rows of 8 with 12 counters?”", tools=[A_(3, 4), A_(2, 6)],
+          support=_S(["Take 12 counters.", "Make rows of 3, 5, 6, 8.", "Rows of 3 and 6 work with none left over."], ["Draw the arrays 3 × 4 and 6 × 2.", "Try 5: 2 left over."],
+                     "“A factor makes equal rows with none left.”", [A_(3, 4), A_(6, 2)])),
+    _gd_s(intro="In this box we subtract 1,275 from 3,000.", steps=["Exchange: 3 thousands = 2 thousands, 9 hundreds, 9 tens, 10 ones.", "10 − 5 = 5, 9 − 7 = 2, 9 − 2 = 7, 2 − 1 = 1.", "Write 1,725."],
+          point="We exchange across the zeros so each column has enough; the value stays 3,000.", ell="Frame: “3,000 take away 1,275 is ___.”", tier2="Count up on a number line.",
+          watch="Writing 2,275 or 1,835. Response: “Exchange across the zeros first.”", tools=[{"k": "column", "op": "-", "a": "3,000", "b": "1,275"}],
+          support=_S(["Show 3,000 with place value counters.", "Exchange 1 thousand into hundreds, tens and ones.", "Take away 1,275."], ["Number line: 1,275 to 2,000 is 725; to 3,000 is 1,000 more.", "725 + 1,000 = 1,725."],
+                     "“Counting up from 1,275 to 3,000 finds the difference.”", [{"k": "numberline", "from": 1000, "to": 3000, "step": 250, "labels": [1000, 2000, 3000], "jumps": [[1275, 2000, "+ 725"], [2000, 3000, "+ 1,000"]]}])),
+    _gd_s(intro="In this box we change 2 km 80 m to meters.", steps=["1 km = 1,000 m, so 2 km = 2,000 m.", "Add 80 m.", "Write 2,080."],
+          point="Each km is 1,000 m; then we add the extra meters.", ell="Frame: “2 km 80 m is ___ m.”", tier2="A 1 km = 1,000 m card.",
+          watch="Writing 280 or 2,800. Response: “80 m is 0 hundreds, 8 tens.”", tools=[{"k": "convert", "pair": "km-m", "rows": [1, 2]}, {"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": 2080}],
+          support=_S(["2 km is 2 groups of 1,000 m.", "Add 80 m: 2,000 + 80."], ["Bar model: 1,000 + 1,000 + 80.", "Place value chart: 2 thousands, 0 hundreds, 8 tens."],
+                     "“2 km is 2,000 m, then 80 more.”", [{"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [1000, 1000, 80], "unit": "m", "answer": 2080}])),
+]
+for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g

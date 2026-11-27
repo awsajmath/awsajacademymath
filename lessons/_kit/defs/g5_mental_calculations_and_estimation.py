@@ -252,11 +252,11 @@ upgrade28(L,
     warm4=[
         Wm(calc("9 × 7 ="), "63", "9 × 7 = ___", "Times facts", "fluency", calc=True),
         Wm(f'Is 51 a prime number? Circle.{mc(["Yes", "No"])}', "No (51 = 3 × 17)", "Is 51 a prime number?", "Primes", "last week"),
-        Wm(f'Round 46,280 to the nearest 1,000.{fr("{B}")}', "46,000", "Round 46,280 to the nearest 1,000.", "Rounding", "last month"),
-        Wm(calc("3/8 + 4/8 ="), "7/8", "3/8 + 4/8 = ___", "Fractions", "last term", calc=True),
+        Wm(f'Convert to minutes.{fr("3 hours = {B} minutes")}', "180", "3 hours = ___ minutes", "Time", "last month"),
+        Wm(calc("⅕ + ⅗ ="), "⅘", "⅕ + ⅗ = ___", "Fractions", "last term", calc=True),
     ],
     student_intro="In this lesson we will choose a quick way to calculate in our heads. We round to estimate and check.",
-    warm_tier2="Multiplication chart for box 1; arrays for box 2; number line for box 3; fraction strips for box 4.",
+    warm_tier2="Multiplication chart for box 1; arrays for box 2; a clock for box 3; fraction strips for box 4.",
     intros=dict(
         prereq=["In this problem we round 39 to the nearest 10.", "In this problem we double 18.", "In this problem we add 40 and 13."],
         ido=["In this problem we add 39 + 13 in 2 ways.", "In this problem we subtract 34 − 29 with the same difference.",
@@ -278,3 +278,86 @@ upgrade28(L,
                [{"k": "multchart", "col": 5, "hit": [4, 5]}], [{"k": "multchart", "col": 6, "hit": [3, 6]}]],
         exit=[[NLJ(55, 95, [[57, 87, "+ 30"], [87, 92, "+ 5"]])], [NLJ(200, 800, [[800, 600, "− 200"]], step=100, labels="all")]]))
 fillpics(L)
+
+
+# ---------- qw7 (27 Nov): every problem's tools pre-loaded + a visual / concrete support card; warm-up guides ----------
+import json as _json, html as _html, re as _re
+
+
+def _sup(L, S):
+    """S: {part: [(tools, concrete, visual, say), ...]} one per problem. tools None keeps the problem's own pre-loaded
+    tools row. Tools row first, support card last (def-only)."""
+    for sec, lst in S.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, (tools, conc, vis, say) in zip(L[sec], lst):
+            g0 = p.get("guide", "")
+            m = _re.match(r'^<div class="gtools" data-tools="([^"]*)"></div>', str(g0))
+            if tools is None:
+                tools = _json.loads(_html.unescape(m.group(1)))
+            g = str(g0)[m.end():] if m else str(g0)
+            g = (f'<div class="gtools" data-tools="{_html.escape(_json.dumps(tools))}"></div>' + g
+                 + _gd(support=dict(concrete=conc, visual=vis, say=say, tools=tools)))
+            ng = type(g0)(g) if isinstance(g0, str) else g
+            if hasattr(g0, "kw"): ng.kw = dict(g0.kw, tools=tools, support=dict(concrete=conc, visual=vis, say=say, tools=tools))
+            p["guide"] = ng
+
+
+_W = lambda intro, steps, point, ell, tier2, watch, tools, sup: _gd(intro=intro, steps=steps, point=point, ell=ell, tier2=tier2, watch=watch,
+                                                                     tools=tools, support=dict(zip(("concrete", "visual", "say"), sup), tools=tools))
+BU = lambda t, o: {"k": "bundles", "tens": t, "ones": o}
+_sup(L, {
+    "prereq": [
+        ([NLJ(30, 40, [], labels="all", marks=[39]), BU(3, 9)], ["Show 39 with 3 ten rods and 9 cubes.", "Add 1 cube: it makes 4 tens. 39 is 1 away from 40."], ["Number line 30 to 40. Mark 39.", "It is 1 from 40, 9 from 30."], "“39 is closer to 40.”"),
+        ([BU(1, 8), {"k": "barmodel", "mode": "equal", "groups": 2, "each": 18, "total": "?", "answer": 36}], ["Show 18 twice with rods and cubes.", "Join the rods (2 tens) and the cubes (16): 36."], ["Draw 2 bars of 18.", "Double 10 is 20, double 8 is 16: 36."], "“Double means 2 lots of 18.”"),
+        (None, ["Show 40 with 4 rods. Add 1 rod and 3 cubes.", "Count: 50, 53."], ["Number line: jump + 10 to 50, + 3 to 53."], "“Add the ten first, then the ones.”"),
+    ],
+    "ido": [
+        (None, ["Show 39 and 13 with rods and cubes.", "Borrow 1 cube to make 39 into 40; add 13: 53.", "Give the cube back: 52."], ["Number line: 39 → 40 (+ 1), + 13 to 53, back 1 to 52."], "“We added 1 to make it easy, so we take 1 back.”"),
+        (None, ["Show 34 and 29 as two towers.", "Add 1 cube to each: 35 and 30.", "The gap is still 5."], ["Two number line jumps: 29 to 34 and 30 to 35, both 5."], "“Moving both numbers up 1 keeps the difference.”"),
+        (None, ["Make an array of 5 rows of 36.", "Cut it in half and put the halves side by side: 10 rows of 18.", "10 × 18 = 180."], ["Draw 36 × 5 as a rectangle.", "Cut and move it into 18 × 10."], "“Halve one, double the other: the same area.”"),
+    ],
+    "wedo": [
+        (None, ["Show 38 with rods and cubes.", "Add 2 rods (20): 58. Add 1 cube: 59."], ["Number line: + 20, then + 1."], "“21 is 20 and 1 more.”"),
+        (None, ["Put a finger on 2,999 on a number line.", "Hop 1 to 3,000, then 1 to 3,001: 2 hops."], ["Number line 2,998 to 3,002.", "Draw the 2 hops."], "“Close numbers: count on, do not use a column method.”"),
+        (None, ["Show 680 and 410 with place value counters.", "Ask: 680 is nearer 7 or 6 hundreds? 410 is nearer 4 hundreds.", "7 hundreds − 4 hundreds = 3 hundreds."], ["Number line 400 to 700. Mark 410 and 680.", "Ring 400 and 700: 700 − 400 = 300."], "“Round both, then subtract the round numbers.”"),
+        ([{"k": "array", "rows": 7, "cols": 30, "showTotal": True}, {"k": "multchart", "col": 7}], ["Make an array of 14 rows of 15.", "Cut it in half and join: 7 rows of 30.", "7 × 30 = 210."], ["Draw 15 × 14 as a rectangle.", "Halve 14, double 15: 30 × 7."], "“Halve the even number, double the other.”"),
+    ],
+    "youdo": [
+        ([BU(2, 5), BU(4, 8), NLJ(20, 80, [[25, 65, "+ 40"], [65, 73, "+ 8"]], step=5)], ["Show 25 and 48 with rods and cubes.", "Join the rods: 6 tens. Join the cubes: 13.", "60 + 13 = 73."], ["Write 20 + 40 and 5 + 8.", "Add the parts."], "“Tens with tens, ones with ones.”"),
+        (None, ["Pay QR 50 + QR 80 in play notes: QR 130.", "Each price was QR 1 less: take back QR 2.", "QR 128."], ["Number line: 49 → 50 and 79 → 80, then back 2."], "“We rounded 2 prices up by 1 each, so take 2 off.”"),
+        (None, ["Line 1: make 5 bars of 100 cm; cut 1 cm off each: 495.", "Line 2: 39 → 40 was + 1, so take 1 off, not add.", "Line 3: move both numbers up 1."], ["Number line for 39 + 13: + 1, + 13, − 1."], "“Rounded up? Take the extra back off.”"),
+        (None, ["Pay QR 5.99 with coins.", "Add 1 dirham: QR 6. Add QR 4 in notes: QR 10.", "Count what you added: QR 4.01."], ["Number line 5.99 → 6 → 10.", "Label the hops 0.01 and 4."], "“Hop to the next riyal, then to 10.”"),
+        (None, ["Show 720 and 290 with place value counters.", "720 is near 7 hundreds; 290 is near 3 hundreds.", "7 hundreds − 3 hundreds = 4 hundreds."], ["Number line: ring 700 and 300.", "700 − 300 = 400."], "“Round both to the nearest 100, then subtract.”"),
+        ([PVT("93,000"), NLJ(0, 100000, [[0, 3000, "3,000"], [3000, 23000, "20,000"], [23000, 48000, "25,000"], [48000, 93000, "45,000"]], step=10000, labels="ends")],
+         ["Write each price on a card. Round each to the nearest QR 1,000.", "Add the thousands: 3 + 20 + 25 + 45 = 93."], ["Number line in thousands: 4 jumps.", "It lands near 93,000."], "“Round prices to easy numbers to estimate the total.”"),
+        (None, ["Make 4 groups of 5 counters: 20.", "20 lots of 23 is 2 lots of 23 (46), made 10 times as big: 460."], ["Draw the order: (4 × 5) × 23.", "20 × 23 = 460."], "“We can multiply in any order. Find the easy pair first.”"),
+        (None, ["Draw a 30 by 60 rectangle on grid paper: 1,800.", "Shade a 29 by 59 rectangle inside it: smaller."], ["Area model: 30 × 60 and the smaller 29 × 59."], "“Both numbers were rounded up, so the real answer is less.”"),
+    ],
+    "exit": [
+        (None, ["Show 57 and 35 with rods and cubes.", "Join the rods: 8 tens. Join the cubes: 12.", "80 + 12 = 92."], ["Number line: + 30 to 87, + 5 to 92."], "“Say the strategy you used.”"),
+        (None, ["Show 790 and 210 with place value counters.", "790 is near 8 hundreds; 210 is near 2 hundreds.", "8 hundreds − 2 hundreds = 6 hundreds."], ["Number line: ring 800 and 200."], "“Round, then subtract.”"),
+    ],
+})
+
+L["warm4_guides"] = [
+    _W("In this box we multiply 9 × 7.", ["Think 10 × 7 = 70.", "Take away one 7: 63.", "Write 63."],
+       "9 groups of 7 is one group less than 10 groups of 7.", "Frame: “9 times 7 is ___.”", "Multiplication chart: column 7, down to row 9.",
+       "Writing 56 or 72. Response: “10 sevens is 70. Take one 7 away.”", [{"k": "multchart", "col": 7, "hit": [9, 7]}, {"k": "array", "rows": 9, "cols": 7}],
+       (["Make 9 rows of 7 counters.", "Count in 7s: 7, 14 ... 63."], ["Draw an array 10 by 7.", "Cross out one row: 70 − 7."], "“9 × 7 is 9 equal groups of 7.”")),
+    _W("In this box we check if 51 is prime.", ["Try to divide 51 by 2: no.", "Try 3: 51 = 3 × 17.", "51 has other factors: not prime. Circle No."],
+       "A prime number has exactly 2 factors. 51 = 3 × 17, so it has more than 2.", "Frame: “51 is not prime because ___ × ___ = 51.”", "Arrays and a multiplication chart.",
+       "Circling Yes because 51 is odd. Response: “Odd is not prime. Try dividing by 3.”",
+       [{"k": "factorpairs", "n": 51}, {"k": "array", "rows": 3, "cols": 17}],
+       (["Take 51 counters.", "Try rows of 3: 17 in each row. It works.", "So 51 is not prime."], ["Draw a 3 by 17 array.", "More than one rectangle: not prime."], "“A prime makes only 1 rectangle: 1 row.”")),
+    _W("In this box we change 3 hours to minutes.", ["1 hour = 60 minutes.", "3 hours = 3 × 60.", "Write 180."],
+       "An hour is 60 minutes, so 3 hours is 3 groups of 60 minutes.", "Frame: “3 hours is ___ minutes.”", "A clock and a conversion table.",
+       "Writing 300 (as if 100 minutes an hour) or 30. Response: “1 hour is 60 minutes, not 100.”",
+       [{"k": "convert", "pair": "h-min", "rows": [1, 2, 3]}, {"k": "barmodel", "mode": "equal", "groups": 3, "each": 60, "total": "?", "answer": 180, "unit": "minutes"}],
+       (["Turn the minute hand round the clock 3 times.", "Count in 60s: 60, 120, 180."], ["Bar of 3 equal parts, each 60 minutes."], "“Each hour is 60 minutes.”")),
+    _W("In this box we add fifths.", ["Both are fifths.", "Add the numerators: 1 + 3 = 4.", "Write 4 fifths."],
+       "Fifths are the same size, so we count them: 1 fifth and 3 fifths is 4 fifths.", "Frame: “1 fifth plus 3 fifths is ___ fifths.”", "Fraction strips in fifths.",
+       "Writing 4 tenths (adding the denominators). Response: “Are the parts still fifths?”",
+       [{"k": "fractionbar", "den": 5, "shaded": 4}, {"k": "numberline", "from": 0, "to": 1, "den": 5, "jumps": [[0, 0.2, "1 fifth"], [0.2, 0.8, "3 fifths"]]}],
+       (["Take a strip of 5 equal parts.", "Shade 1 part, then 3 more.", "Count: 4 fifths."], ["Draw a bar in 5 parts.", "Shade 1, then 3."], "“We count fifths. The size of the part stays the same.”")),
+]
+for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g

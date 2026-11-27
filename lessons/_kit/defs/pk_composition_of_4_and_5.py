@@ -175,3 +175,77 @@ attach(L, {
 from defs import _pk_w4 as w
 _E = L["warm4"]
 w.w4(L, [w.nextnum([1, 2, 3]), _E[0], _E[1], w.full("cup", "empty", when="last term")])
+
+
+# ---- qw7 b13 (26 Nov additions): Visual / concrete support card on every problem (tools pre-loaded); warm4_guides
+from lessons import _gd as _gd26
+
+
+def _S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _add26(L, cards):
+    for sec, lst in cards.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, sup in zip(L[sec], lst):
+            p["guide"] = str(p.get("guide", "")) + _gd26(support=sup)
+
+
+def _pw(w, a, b, here="on the log", there="in the pool", what="toy frogs", miss=False):
+    """split the whole w into parts a (here) and b (there); miss: b is the part to find."""
+    pw = {"k": "partwhole", "whole": w, "parts": [a, "?" if miss else b]}
+    if miss: pw["answer"] = b
+    return _S([f"Put {w} {what} on the table. Count them: the whole is {w}.", f"Put {a} {here}." + ("" if miss else f" Put {b} {there}."),
+               (f"Count on from {a} to {w}: the rest go {there}. That is {b}." if miss else f"Count each part: {a} and {b}."),
+               f"Push them back together. Count again: still {w}."],
+              [f"Show a five frame: {a} red and {b} yellow.", f"Count the red: {a}. Count the yellow: {b}. Count all: {w}."],
+              f"“{a} is a part and {b} is a part. The whole is {w}.” The parts make the whole.",
+              [pw, {"k": "dotcards", "n": w, "layout": "frame", "parts": [a, b]}])
+
+
+_add26(L, {
+    "prereq": [
+        _S(["Put a counter on each frog.", "Move each counter as you count: 1 to 5."], ["Point to each frog in the picture.", "Say one number for each frog. The last number is 5."],
+           "“One touch, one number. The last number tells how many: 5.”", [{"k": "counters", "n": 5, "color": "red"}, {"k": "tenframe", "count": 5}]),
+        _S(["Make 4 dots with counters: 2 on top, 2 below.", "Cover them. Lift your hand. Say how many."], ["Look at the plate: 2 and 2 make a square.", "Count to check: 4. Circle 4."],
+           "“2 and 2 make a square: 4. We see it without counting.”", [{"k": "dotcards", "n": 4, "flash": 2}, {"k": "numcards", "from": 3, "to": 5}]),
+    ],
+    "ido": [_pw(5, 4, 1), _pw(5, 3, 2)],
+    "wedo": [_pw(5, 0, 5), _S(["5 children are frogs. Count them: the whole is 5.", "1 frog sits on the chairs (the log). 4 frogs stand on the blue mat (the pool).", "Count each part: 1 and 4.", "All come back together. Count again: still 5."],
+                ["Show a five frame: 1 red and 4 yellow.", "Count the red: 1. Count the yellow: 4. Count all: 5."],
+                "“1 is a part and 4 is a part. The whole is 5.” The parts make the whole.",
+                [{"k": "partwhole", "whole": 5, "parts": [1, 4]}, {"k": "dotcards", "n": 5, "layout": "frame", "parts": [1, 4]}]), _pw(4, 3, 1),
+             _S(["Take 2 red and 2 yellow cubes.", "Build a tower of 4.", "Snap it into 2 colors: 2 and 2. Change it: 1 and 3."],
+                ["Draw the tower: 4 squares.", "Color 2 red and 2 yellow. Count all: 4."],
+                "“2 is a part and 2 is a part. The whole is 4.” A new tower is still 4.", [{"k": "cube", "towers": [2, 2], "label": "Cube towers: 2 and 2"}, {"k": "partwhole", "whole": 4, "parts": [2, 2]}])],
+    "youdo": [_pw(4, 1, 3, miss=True), _pw(4, 2, 2, miss=True), _pw(5, 3, 2, here="red", there="yellow", what="counters"),
+              _pw(4, 1, 3, here="on one plate", there="on the other plate", what="toy apples", miss=True)],
+    "exit": [_pw(5, 2, 3, miss=True)],
+})
+
+L["warm4_guides"] = [
+    _gd26(intro="In this box we find the next number.", steps=["Point to 1, 2, 3.", "Say the next number.", "Write 4."],
+          point="Each number is 1 more than the one before. After 3 comes 4.", ell="Frame: “After 3 comes 4.”", tier2="Step along a floor number track: 1, 2, 3, 4.",
+          watch="Saying 3 again. Response: “3 is here. What comes after 3?”", tools=[{"k": "numbertrack", "from": 1, "to": 5, "hide": [4], "marker": 3}],
+          support=_S(["Make towers of 1, 2 and 3 cubes.", "Build the next tower: 1 more cube. Count: 4."], ["Point along the number track: 1, 2, 3.", "The next box is 4."],
+                     "“After 3 comes 4. It is 1 more.”", [{"k": "numbertrack", "from": 1, "to": 5, "hide": [4], "marker": 3}, {"k": "cube", "towers": [1, 2, 3, 4]}])),
+    _gd26(intro="In this box we color the triangles.", steps=["Look at each shape.", "Count the corners.", "Color the shapes with 3 corners."],
+          point="A triangle has 3 sides and 3 corners. It is still a triangle when it is turned.", ell="Frame: “It has 3 corners. It is a triangle.”", tier2="Trace each shape with a finger.",
+          watch="Missing the upside-down triangle. Response: “Count its corners: 3. It is a triangle too.”", tools=[{"k": "shapes2d", "shapes": ["triangle", "circle", {"name": "triangle", "rotate": 180}], "show": ["vertices"]}],
+          support=_S(["Hold a real triangle and a circle.", "Feel the corners: the triangle has 3, the circle has none.", "Turn the triangle over: still 3 corners."],
+                     ["Put a dot on each corner in the picture.", "3 dots: a triangle. Color it."], "“3 sides, 3 corners: a triangle.”",
+                     [{"k": "shapes2d", "shapes": ["triangle", "circle", {"name": "triangle", "rotate": 180}], "show": ["vertices"]}])),
+    _gd26(intro="In this box we find the cat on the box.", steps=["Look at both pictures.", "Find the cat on top of the box.", "Circle it."],
+          point="On means on top of. In means inside.", ell="Frame: “The cat is on the box.”", tier2="Put a toy on a real box, then in it.",
+          watch="Circling the cat in the box. Response: “Is the cat on top or inside?”", tools=[{"k": "position", "obj": "teddy", "label": "Position: on, in"}],
+          support=_S(["Put a toy on a box. Say “on”.", "Put the toy in the box. Say “in”."], ["Point to the top of the box in each picture.", "Circle the cat on top."],
+                     "“On is on top. In is inside.”", [{"k": "position", "obj": "teddy", "label": "Position: on, in"}])),
+    _gd26(intro="In this box we find the empty cup.", steps=["Look at both cups.", "Find the cup with nothing inside.", "Circle it."],
+          point="Empty means nothing is inside. Full means it is filled to the top.", ell="Frame: “This cup is empty.”", tier2="Show a real full cup and an empty cup.",
+          watch="Circling the full cup. Response: “Is there water inside? Empty has none.”", tools=[{"k": "jug", "scale": False, "jugs": [1, 0]}],
+          support=_S(["Fill a cup with water to the top: full.", "Pour it all out: empty."], ["Point to the water in each cup.", "No water: empty. Circle it."],
+                     "“Full is to the top. Empty has nothing in it.”", [{"k": "jug", "scale": False, "jugs": [1, 0]}])),
+]

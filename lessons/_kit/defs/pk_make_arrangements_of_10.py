@@ -237,3 +237,90 @@ for p, g in zip(L["exit"], [
 from defs import _pk_w4 as w
 _E = L["warm4"]
 w.w4(L, [w.dots(6), w.shape_pick("triangle", ["circle", "square", "triangle"], "triangle", when="last term"), _E[0], _E[1]])
+
+
+# ---- qw7 (26 Nov additions): Visual / concrete support card on every problem; warm4_guides
+from lessons import _gd as _gd26
+
+
+def _S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _add26(L, cards):
+    for sec, lst in cards.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, sup in zip(L[sec], lst):
+            p["guide"] = str(p.get("guide", "")) + _gd26(support=sup)
+
+
+_TF = lambda n: {"k": "tenframe", "count": n}
+_PW = lambda a, b: {"k": "partwhole", "whole": 10, "parts": [a, b]}
+_C = lambda n=10, **k: dict({"k": "counters", "n": n, "color": "red"}, **k)
+_add26(L, {
+    "prereq": [
+        _S(["Put a counter on each star.", "Move the counters into a ten frame.", "Count: 1 to 10."], ["Touch each star in the top row: 5.", "Touch the bottom row: 6 to 10."],
+           "“5 and 5. 10 stars.”", [_C(10, rows=5), _TF(10)]),
+        _S(["Fill a ten frame with counters, one by one.", "Is every box full? Then it is 10."], ["Look for an empty box in each frame.", "Circle the frame with no empty box."],
+           "“Every box is full. It is 10.”", [_TF(9), _TF(10)]),
+    ],
+    "ido": [
+        _S(["Put 5 pom-poms in one hoop and 5 in another.", "Count each hoop: 5 and 5.", "Count all: 10."], ["Count the pom-poms in each box.", "Fill the part-whole model: 5 and 5, 10."],
+           "“I can see 5 here and 5 here. There are 10 altogether.”", [_PW(5, 5), _TF(10)]),
+        _S(["Put 10 counters in a ten frame.", "Move them into a circle.", "Count again: still 10."], ["Count the frame: 10.", "Count the circle: 10."],
+           "“We only moved them. It is still 10.”", [_TF(10), _C(10)]),
+    ],
+    "wedo": [
+        _S(["Put 7 counters in one hoop and 3 in another.", "Count each hoop. Count all: 10."], ["Count each part in the picture.", "Write 7 and 3 in the part-whole model."],
+           "“7 here and 3 here. 10 altogether.”", [_PW(7, 3), _TF(10)]),
+        _S(["Put 6 counters in one hoop and 4 in another.", "Count each hoop. Count all: 10."], ["Count each part in the picture.", "Write 6 and 4 in the part-whole model."],
+           "“6 here and 4 here. 10 altogether.”", [_PW(6, 4), _TF(10)]),
+        _S(["Put 9 counters in one hoop and 1 in another.", "Count each hoop. Count all: 10."], ["Count each part in the picture.", "Write 9 and 1 in the part-whole model."],
+           "“9 here and 1 here. 10 altogether.”", [_PW(9, 1), _TF(10)]),
+        _S(["Make 10 counters in rows of 4, 3, 2, 1.", "Make 10 counters in 2 rows of 5.", "Count each: 10 and 10."], ["Count the dots in each picture.", "Say what is the same and what is different."],
+           "“They look different. Both are 10.”", [_C(10, rows=5), _TF(10)]),
+    ],
+    "youdo": [
+        _S(["Put 5 counters in each hoop.", "Count all: 10."], ["Count each part: 5 and 5.", "Circle 10."],
+           "“5 and 5 is 10 altogether.”", [_PW(5, 5), _TF(10)]),
+        _S(["Fill a ten frame with 10 pom-poms.", "Move them into a circle and count."], ["Count the pom-poms in the circle.", "Circle the number."],
+           "“We moved them. Still 10.”", [_TF(10), _C(10)]),
+        _S(["Make 3 groups of counters: 5 and 5, 4 and 4, a circle of 10.", "Count each group."], ["Count each group of buttons.", "Circle the groups with 10."],
+           "“This group is 10. That group is 8, not 10.”", [_C(10, rows=5), _C(8, rows=4), _TF(10)]),
+        _S(["Put 10 counters on the table your way.", "Count them: 10.", "Draw a dot for each counter."], ["Draw 10 dots.", "Count them to check: 10."],
+           "“My 10 looks like this. It is still 10.”", [_C(10), _TF(0)]),
+    ],
+    "exit": [
+        _S(["Put 6 counters in one hoop and 4 in another.", "Count all: 10.", "Move them into a circle. Count again."], ["Count each part: 6 and 4.", "Count the circle: 10."],
+           "“6 and 4. 10 altogether. Still 10.”", [_PW(6, 4), _C(10)]),
+    ],
+})
+
+L["warm4_guides"] = [
+    _gd26(intro="In this box we count the dots.", steps=["Touch each dot.", "Count: 1 to 6.", "Say: “6.”"],
+          point="Touch each dot once. The last number we say is how many.", ell="Frame: “There are 6 dots.”", tier2="Put a counter on each dot.",
+          watch="Counting a dot twice. Response: “One touch, one number.”",
+          tools=[{"k": "dotcards", "n": 6, "layout": "dice"}],
+          support=_S(["Put a counter on each dot.", "Move them into a ten frame and count: 6."], ["Point to each dot and count.", "Say the last number."],
+                     "“There are 6 dots.”", [{"k": "dotcards", "n": 6, "layout": "dice"}, _TF(6)])),
+    _gd26(intro="In this box we find the triangle.", steps=["Look at the 3 shapes.", "Count the corners.", "Circle the shape with 3 corners."],
+          point="A triangle has 3 straight sides and 3 corners.", ell="Frame: “This is a triangle.”", tier2="Trace a real triangle tile.",
+          watch="Circling the square. Response: “Count its corners: 4. A triangle has 3.”",
+          tools=[{"k": "shapes2d", "shapes": ["circle", "square", "triangle"], "show": ["sides", "vertices"]}],
+          support=_S(["Hold a triangle tile.", "Touch each corner: 1, 2, 3."], ["Put a dot on each corner of each shape.", "Circle the one with 3 dots."],
+                     "“3 corners. It is a triangle.”", [{"k": "shapes2d", "shapes": ["circle", "square", "triangle"], "show": ["sides", "vertices"]}])),
+    _gd26(intro="In this box we find the taller tower.", steps=["Look at the 2 towers.", "Start at the bottom line.", "Circle the one that goes higher."],
+          point="Taller means it goes higher from the same bottom line.", ell="Frame: “The blue tower is taller.”", tier2="Build 2 real cube towers: 2 and 5.",
+          watch="Circling the short tower. Response: “Which one goes up higher?”",
+          tools=[{"k": "unitmeasure", "mode": "height", "items": [{"name": "red tower", "len": 2, "color": "red"}, {"name": "blue tower", "len": 5, "color": "blue"}], "unit": "cubes"}],
+          support=_S(["Build towers of 2 cubes and 5 cubes.", "Stand them side by side on the table."], ["Count the cubes in each tower.", "Circle the tower that goes higher."],
+                     "“Same bottom. The blue tower goes higher. It is taller.”", [{"k": "unitmeasure", "mode": "height", "items": [{"name": "red tower", "len": 2, "color": "red"}, {"name": "blue tower", "len": 5, "color": "blue"}], "unit": "cubes"}])),
+    _gd26(intro="In this box we count 7 balls and 1 more.", steps=["Count the 7 balls.", "Count 1 more: 8.", "Circle 8."],
+          point="1 more is the next number: after 7 comes 8.", ell="Frame: “7 and 1 more is 8.”", tier2="Put 7 counters, then add 1.",
+          watch="Circling 7. Response: “Count the green ball too. What is next after 7?”",
+          tools=[_TF(7), {"k": "numbertrack", "from": 0, "to": 10, "marker": 7}],
+          support=_S(["Put 7 counters in a ten frame.", "Add 1 more. Count: 8."], ["Point to 7 on a number track.", "Step 1 more: 8."],
+                     "“7 and 1 more is 8.”", [_TF(8), {"k": "numbertrack", "from": 0, "to": 10, "marker": 7}])),
+]

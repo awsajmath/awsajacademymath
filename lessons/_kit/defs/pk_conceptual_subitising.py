@@ -124,7 +124,7 @@ L["learn_guide"] = _gd(intro="In this lesson we will see the parts in 6, 7 and 8
 attach(L,
     prereq=[
         _gd(intro="In this problem we see 5 without counting.", steps=["Look at the dots.", "See the dice pattern.", "Say: “5.”"],
-            tools=[{"k": "counters", "n": 5, "color": "red"}],
+            tools=[{"k": "dotcards", "n": 5, "layout": "dice", "flash": 2}, {"k": "dice", "n": 1, "value": 5}],
             point="We know the dice 5 without counting: 4 corners and 1 in the middle.", say="“How many? Do not count. How did you know?”", ell="Frame: “I see 5.”",
             tier2="Flash real dice for 2 to 5.",
             watch="Counting each dot. Response: “It is a dice pattern: 4 corners and 1 in the middle. You know it.”",
@@ -199,3 +199,79 @@ attach(L,
             watch="Counting in ones before speaking. Note it; do not correct during the exit ticket."),
     ],
 )
+
+
+# ---- qw7 b13 (26 Nov additions): Visual / concrete support card on every problem (tools pre-loaded); warm4_guides
+from lessons import _gd as _gd26
+
+
+def _S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _add26(L, cards):
+    for sec, lst in cards.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, sup in zip(L[sec], lst):
+            p["guide"] = str(p.get("guide", "")) + _gd26(support=sup)
+
+
+def _see(a, b, how_a, how_b):
+    """the whole a + b seen as 2 known groups (how_a, how_b: what each group looks like)."""
+    w = a + b
+    return _S([f"Make the dots with red and yellow counters: {a} red ({how_a}) and {b} yellow ({how_b}).", "Cover them. Lift your hand for 2 seconds. Say what you saw.",
+               f"Push the 2 groups together. Count to check: {w}."],
+              [f"Draw a loop around the {a}. Draw a loop around the {b}.", f"Say each part, then the whole: {w}."],
+              f"“{a} is a part and {b} is a part. The whole is {w}.” We see groups we know, so we do not count in ones.",
+              [{"k": "dotcards", "n": w, "layout": "frame", "parts": [a, b], "flash": 2}, {"k": "partwhole", "whole": w, "parts": [a, b]}])
+
+
+_add26(L, {
+    "prereq": [
+        _S(["Make 5 with counters, like the dice: 4 corners and 1 in the middle.", "Cover it. Lift your hand for a second. Say how many."],
+           ["Look at the dice: 4 corners and 1 in the middle.", "Say 5 without counting."], "“4 corners and 1 in the middle: 5.”",
+           [{"k": "dotcards", "n": 5, "layout": "dice", "flash": 2}, {"k": "dice", "n": 1, "value": 5}]),
+        _S(["Put 2 counters on one mat and 3 on another.", "Push the mats together. Count all: 5."], ["Point to the 2, then the 3.", "Count on from 2: 3, 4, 5."],
+           "“2 and 3 make 5. There are 5 altogether.”", [{"k": "partwhole", "whole": 5, "parts": [2, 3]}, {"k": "dotcards", "n": 5, "layout": "frame", "parts": [2, 3]}]),
+    ],
+    "ido": [_see(4, 2, "a dice 4", "a pair"), _see(3, 3, "a line", "a line")],
+    "wedo": [_see(2, 6, "a pair", "2 rows of 3"), _see(5, 3, "a dice 5", "a line"), _see(5, 2, "a dice 5", "a pair"), _see(4, 3, "a dice 4", "a triangle")],
+    "youdo": [_see(5, 1, "a dice 5", "one dot"), _see(4, 2, "a dice 4", "a pair"),
+              _S(["Take 7 counters: 4 red and 3 blue.", "Put them on the 7 circles: red first, then blue.", "Count each color, then all: 7."],
+                 ["Color 4 circles red and 3 circles blue.", "Say: “4 and 3. The whole is 7.”"],
+                 "“4 is a part and 3 is a part. The whole is 7.” Other parts work too: 5 and 2.",
+                 [{"k": "dotcards", "n": 7, "layout": "frame", "parts": [4, 3]}, {"k": "partwhole", "whole": 7, "parts": [4, 3]}]),
+              _S(["Make both cards with counters: 4 and 3, then 4 and 4.", "Count each card to check: 7, then 8."],
+                 ["Look at each card: 4 and 3 is 7. 4 and 4 is 8.", "Circle the card with 4 and 4."],
+                 "“4 and 4 make 8. 4 and 3 make 7, not 8.”",
+                 [{"k": "dotcards", "n": 8, "layout": "frame", "parts": [4, 4], "flash": 2}, {"k": "dotcards", "n": 7, "layout": "frame", "parts": [4, 3]}])],
+    "exit": [_S(["Make 6 red and 1 yellow counter.", "Say the parts and the whole: 6 and 1, 7.", "Move counters to show 7 a new way: 4 and 3."],
+                ["Draw a loop around 6 and around 1.", "Draw 7 dots again as 4 and 3."],
+                "“6 is a part and 1 is a part. The whole is 7.” “4 and 3 make 7 too.”",
+                [{"k": "dotcards", "n": 7, "layout": "frame", "parts": [6, 1], "flash": 2}, {"k": "partwhole", "whole": 7, "parts": [6, 1]}, {"k": "partwhole", "whole": 7, "parts": [4, 3]}])],
+})
+
+L["warm4_guides"] = [
+    _gd26(intro="In this box we count the bees.", steps=["Touch each bee.", "Say one number for each bee.", "The last number is 4."],
+          point="One touch, one number. The last number tells how many.", ell="Frame: “There are 4 bees.”", tier2="Put a counter on each bee.",
+          watch="Counting a bee twice. Response: “Put a counter on each bee so we count it once.”", tools=[{"k": "counters", "n": 4, "color": "yellow"}],
+          support=_S(["Put a counter on each bee.", "Move each counter into a line and count: 1 to 4."], ["Look: 2 on top and 2 below make a square: 4."],
+                     "“The last number tells how many: 4.”", [{"k": "counters", "n": 4, "color": "yellow", "rows": 2}, {"k": "dotcards", "n": 4}])),
+    _gd26(intro="In this box we find double 3.", steps=["Look at the 2 dice: 3 and 3.", "Put them together: 6.", "Circle 6."],
+          point="A double is 2 groups that are the same. 3 and 3 make 6.", ell="Frame: “Double 3 is 6.”", tier2="Show 3 fingers on each hand.",
+          watch="Circling 3. Response: “3 is one dice. Double means both. Count both.”", tools=[{"k": "dice", "n": 2, "values": [3, 3], "doubles": True}],
+          support=_S(["Show 3 fingers on each hand.", "Count all the fingers: 6."], ["Draw 3 dots and 3 dots.", "Count all: 6."],
+                     "“3 and 3 make 6. Double 3 is 6.”", [{"k": "dice", "n": 2, "values": [3, 3], "doubles": True}, {"k": "fingers", "n": 6}])),
+    _gd26(intro="In this box we find 1 less than 6.", steps=["Count the ten frame: 6.", "1 counter is crossed out.", "Count what is left: 5. Circle 5."],
+          point="1 less is the number before. 1 less than 6 is 5.", ell="Frame: “1 less than 6 is 5.”", tier2="Put 6 counters, take 1 away, count.",
+          watch="Circling 6. Response: “1 is taken away. Count the ones left.”", tools=[{"k": "tenframe", "count": 5}, {"k": "numbertrack", "from": 1, "to": 10, "marker": 6, "hide": [5]}],
+          support=_S(["Put 6 counters in a ten frame.", "Take 1 away.", "Count what is left: 5."], ["Point to 6 on a number track.", "Step back 1 box: 5."],
+                     "“1 less than 6 is 5. It is the number before.”", [{"k": "tenframe", "count": 6}, {"k": "numbertrack", "from": 1, "to": 10, "marker": 6, "hide": [5]}])),
+    _gd26(intro="In this box we find the rectangle.", steps=["Look at each shape.", "Find the shape with 4 sides and 4 corners.", "Circle it."],
+          point="A rectangle has 4 straight sides and 4 corners.", ell="Frame: “It has 4 sides. It is a rectangle.”", tier2="Trace each shape with a finger.",
+          watch="Circling the triangle. Response: “Count the sides: 3. A rectangle has 4.”", tools=[{"k": "shapes2d", "shapes": ["triangle", "rectangle", "circle"], "show": ["sides"]}],
+          support=_S(["Hold a real rectangle, triangle and circle.", "Count the sides of each with a finger."], ["Number the sides in the picture: 1, 2, 3, 4.", "4 sides: the rectangle."],
+                     "“4 sides, 4 corners: a rectangle.”", [{"k": "shapes2d", "shapes": ["triangle", "rectangle", "circle"], "show": ["sides"]}])),
+]

@@ -12,12 +12,14 @@ from defs._yb49 import (N, attach, finish_warm, guide, gd, big, fr, choices, TF,
 CV = lambda rows: {"k": "convert", "from": "miles", "to": "km", "factor": 1.6, "rows": rows}
 NL = lambda to, n: {"k": "numberline", "from": 0, "to": to, "step": to // n, "labels": "all"}
 GR = {"k": "grid", "cols": 12, "rows": 8}
+MB = {"k": "barmodel", "mode": "compare", "bars": [{"label": "1 mile", "value": 1.6}, {"label": "1 km", "value": 1}], "unit": "km"}
+DNL = lambda m, to: {"k": "numberline", "from": 0, "to": to, "step": 8, "labels": "all", "marks": [m]}
 MK = lambda rows: ctable(["miles", "km"], rows, cw=[200, 200])
 
 WARM4 = [
     calc("8 × 7 =", "56", "Multiply", "fluency"),
     Wm(wq("Complete.", None, None) + fr("2 km = {B} m"), "2,000", "2 km = ___ m", "Convert metric units", "last week"),
-    calc("4.6 × 10 =", "46", "Decimals", "last term"),
+    Wm(wq("Compare. Write <, > or =.", None, None) + fr("0.46 {B} 0.6"), "<", "0.46 ___ 0.6", "Decimals", "last term"),
     Wm(wq("Complete.", None, None) + fr("3 feet = {B} inches"), "36", "3 feet = ___ inches", "Customary length", "last month"),
 ]
 
@@ -121,9 +123,9 @@ L["learn_guide"] = gd(intro="In this part we learn 3 words: mile, kilometer, app
 attach(L, {
     "prereq": [
         N("In this problem we multiply 5 by 4.", "4 groups of 5 is 20.", ["Count in 5s 4 times.", "Write 20."], "Frame: “5 × 4 = 20.”",
-          "Use a multiplication chart.", "Writing 9 (5 + 4). Response: “4 groups of 5.”", tools=[GR]),
+          "Use a multiplication chart.", "Writing 9 (5 + 4). Response: “4 groups of 5.”", tools=[{"k": "multchart", "col": 5, "hit": [4, 5]}, {"k": "array", "rows": 4, "cols": 5}]),
         N("In this problem we multiply 8 by 4.", "4 groups of 8 is 32: double 8 is 16, double again 32.", ["Double 8: 16.", "Double 16: 32."], "Frame: “8 × 4 = 32.”",
-          "Use a multiplication chart.", "Writing 12. Response: “4 groups of 8.”", tools=[GR]),
+          "Use a multiplication chart.", "Writing 12. Response: “4 groups of 8.”", tools=[{"k": "multchart", "col": 8, "hit": [4, 8]}, {"k": "array", "rows": 4, "cols": 8}]),
         N("In this problem we read the ≈ sign.", "≈ means close, not exact.", ["Look at the wavy lines.", "Wavy means about.", "Circle approximately equal to."],
           "Frame: “≈ means approximately equal to.”", "Compare = and ≈ on cards.", "Circling exactly. Response: “The lines are wavy: about.”"),
     ],
@@ -131,7 +133,7 @@ attach(L, {
         N("In this problem we compare a mile and a km.", "5 miles fill the same length as 8 km, so each mile is longer.",
           ["Count the mile blocks: 5.", "Count the km blocks: 8.", "Same length: fewer, longer blocks.", "Circle True."],
           "Frame: “1 mile is longer than 1 km.”", "Lay strips on the bars.", "Circling False (8 is more). Response: “Fewer blocks fill the same length, so each is longer.”",
-          say="“Which block is longer? How do you know?”"),
+          say="“Which block is longer? How do you know?”", tools=[MB]),
         N("In this problem we scale on a double number line.", "15 is 5 × 3, so the km is 8 × 3 = 24.", ["Find the factor: 5 × 3 = 15.", "Do the same to 8: 8 × 3.", "Write 24."],
           "Frame: “5 miles ≈ 8 km, so 15 miles ≈ 24 km.”", "Count the jumps on the line.", "Writing 18 (15 + 3). Response: “Multiply, do not add.”",
           tools=[CV([5, 10, 15]), NL(15, 3)]),
@@ -152,11 +154,11 @@ attach(L, {
     ],
     "youdo": [
         N("In this problem we write the fact.", "5 miles ≈ 8 km.", ["Say the fact.", "Write 8."], "Frame: “5 miles ≈ 8 km.”", "Show the bars.",
-          "Writing 5. Response: “Look at the km bars.”", tell="“5 miles ≈ 8 km is the key fact.”"),
+          "Writing 5. Response: “Look at the km bars.”", tell="“5 miles ≈ 8 km is the key fact.”", tools=[CV([5])]),
         N("In this problem we use a double number line.", "20 = 5 × 4, so 8 × 4 = 32.", ["Factor: × 4.", "8 × 4 = 32."], "Frame: “20 miles ≈ 32 km.”",
           "Count the jumps of 8.", "Writing 28. Response: “Count on in 8s.”", tell="“Count on in 8s on the km line.”", tools=[CV([5, 10, 15, 20])]),
         N("In this problem we choose the true sentence.", "1 mile is longer than 1 km.", ["Read all 4.", "Think of the bars.", "Circle b."],
-          "Frame: “1 mile is longer than 1 km.”", "Show the bars.", "Circling a. Response: “Fewer miles fill the same length.”", tell="“Read all 4 sentences first.”"),
+          "Frame: “1 mile is longer than 1 km.”", "Show the bars.", "Circling a. Response: “Fewer miles fill the same length.”", tell="“Read all 4 sentences first.”", tools=[MB]),
         N("In this problem we convert km to miles.", "640 = 8 × 80, so 5 × 80 = 400.", ["640 ÷ 8 = 80.", "5 × 80 = 400."], "Frame: “400 miles ≈ 640 km.”",
           "Use 64 = 8 × 8 first.", "Writing 1,024. Response: “640 is the km.”", tell="“Find the factor from the km.”", tools=[CV([5, 400])]),
         N("In this problem we convert miles to km.", "45 = 5 × 9, so 8 × 9 = 72.", ["45 ÷ 5 = 9.", "8 × 9 = 72."], "Frame: “45 miles ≈ 72 km.”",
@@ -178,3 +180,114 @@ attach(L, {
     ],
 })
 finish(L)
+
+
+# ---------- 26 Nov (qw7): visual / concrete support card on every problem + warm-up guides (def-only) ----------
+from lessons import _gd as _gd_s
+
+
+def _S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _add_support(L, S):
+    for sec, lst in S.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, s in zip(L[sec], lst):
+            g = p.get("guide", "")
+            ng = type(g)(g + _gd_s(support=s))
+            if hasattr(g, "kw"): ng.kw = dict(g.kw, support=s)
+            p["guide"] = ng
+
+
+_add_support(L, {
+    "prereq": [
+        _S(["Make 4 groups of 5 cubes.", "Count in 5s: 5, 10, 15, 20."], ["Draw an array 4 rows of 5.", "Count the rows in 5s."],
+           "“5 × 4 is 4 equal groups of 5.”", [{"k": "array", "rows": 4, "cols": 5, "showTotal": True}]),
+        _S(["Make 4 groups of 8 cubes.", "Put 2 groups together: 16. Double: 32."], ["Draw 4 bars of 8.", "Double 8 is 16, double 16 is 32."],
+           "“× 4 is double, then double again.”", [{"k": "barmodel", "mode": "equal", "groups": 4, "each": 8, "total": "?", "answer": 32}]),
+        _S(["Show 2 cards: = and ≈.", "Hold 2 pencils that are nearly the same: “about the same”.", "Hold 2 the same: “equal”."],
+           ["Draw = with straight lines: exact.", "Draw ≈ with wavy lines: close, not exact."],
+           "“Wavy lines mean about. ≈ is approximately equal to.”", [MB]),
+    ],
+    "ido": [
+        _S(["Lay 5 long paper strips (miles) end to end.", "Lay 8 short strips (km) under them.", "The ends line up: each long strip is longer."],
+           ["Draw 5 mile blocks over 8 km blocks, the same length.", "Point to 1 mile block and 1 km block."],
+           "“Fewer blocks fill the same length, so each mile is longer.”", [MB]),
+        _S(["Make a 5-mile strip and an 8-km strip, the same length.", "Lay 3 of each end to end.", "Count the km: 8, 16, 24."],
+           ["Double number line: miles 0, 5, 10, 15 on top.", "km 0, 8, 16, 24 below. 15 is 3 jumps, so 24."],
+           "“3 jumps of 5 miles is 3 jumps of 8 km.”", [CV([5, 10, 15]), DNL(24, 24)]),
+        _S(["Lay out 8-km strips until you reach 40 km: 5 strips.", "Under each, a 5-mile strip.", "Count the miles: 5, 10, 15, 20, 25."],
+           ["Ratio table: 5 miles, 8 km.", "8 × 5 = 40, so 5 × 5 = 25."],
+           "“We find how many 8s make 40. That many 5s too.”", [CV([5, 25]), DNL(40, 40)]),
+    ],
+    "wedo": [
+        _S(["Lay 2 five-mile strips over 2 eight-km strips.", "Count the km: 8, 16."], ["Ratio table: 5 → 8, 10 → ?", "× 2 on both: 16."],
+           "“Double the miles, double the km.”", [CV([5, 10]), DNL(16, 16)]),
+        _S(["One strip pair is 5 miles and 8 km.", "160 km is 20 eight-km strips (16 is 2 strips; 160 is 10 times that).", "20 five-mile strips: 100 miles."],
+           ["Ratio table: 8 km → 5 miles; × 20: 160 km → 100 miles.", "Check: 8 × 20 = 160."],
+           "“Find how many 8s make 160. Do the same to 5.”", [CV([5, 100]), {"k": "barmodel", "mode": "group", "total": 160, "each": 8, "groups": "?", "answer": 20}]),
+        _S(["Lay 2 five-mile strips over 2 eight-km strips.", "The km line reaches 16, not 13.", "Adding 5 does not keep the pairs."],
+           ["Double number line 0 to 10 miles over 0 to 16 km.", "Mark 13: it is short of the line's end."],
+           "“We multiply both by 2. We never add.”", [CV([5, 10]), {"k": "numberline", "from": 0, "to": 16, "step": 1, "labels": [0, 8, 13, 16], "marks": [13, 16]}]),
+        _S(["Lay 6 pairs of strips: 30 miles over 48 km.", "Put a 50-km mark just past the end.", "50 km per hour goes a bit farther each hour."],
+           ["Ratio table: 5 → 8, × 6: 30 → 48.", "Compare 48 km and 50 km on a number line."],
+           "“Change to the same unit, then compare.”", [CV([5, 30]), {"k": "numberline", "from": 40, "to": 52, "step": 1, "labels": "all", "marks": [48, 50]}]),
+    ],
+    "youdo": [
+        _S(["Lay 5 mile strips over 8 km strips.", "Read the km: 8."], ["Draw the 2 bars, 5 blocks over 8 blocks.", "Write 5 miles ≈ 8 km."],
+           "“5 miles is about 8 km.”", [CV([5]), MB]),
+        _S(["Lay 4 pairs of strips.", "Count the km in 8s: 8, 16, 24, 32."], ["Double number line: 20 miles is 4 jumps.", "4 jumps of 8: 32."],
+           "“4 jumps of 5 miles is 4 jumps of 8 km.”", [CV([5, 10, 15, 20]), DNL(32, 32)]),
+        _S(["Lay a mile strip next to a km strip.", "Which is longer? The mile."], ["Draw 1 mile bar and 1 km bar.", "Mark the mile bar longer."],
+           "“1 mile is about 1.6 km, so a mile is longer.”", [MB]),
+        _S(["One pair: 5 miles and 8 km.", "64 = 8 × 8, so 640 = 8 × 80.", "80 pairs: 5 × 80 = 400 miles."],
+           ["Ratio table: 8 km → 5 miles; × 80: 640 km → 400 miles."],
+           "“How many 8s make 640? That many 5s.”", [CV([5, 400]), {"k": "barmodel", "mode": "group", "total": 640, "each": 8, "groups": "?", "answer": 80}]),
+        _S(["One pair: 5 miles and 8 km.", "45 miles is 9 pairs (45 ÷ 5 = 9).", "9 lots of 8 km: 72."],
+           ["Ratio table: 5 → 8; × 9: 45 → 72."], "“Find the factor from the miles: 45 = 5 × 9.”",
+           [CV([5, 45]), {"k": "multchart", "col": 8, "hit": [9, 8]}]),
+        _S(["Fold a 5-mile strip in half: 2.5 miles.", "Fold the 8-km strip in half: 4 km."], ["Ratio table: 5 → 8; ÷ 2: 2.5 → 4."],
+           "“Half the miles, half the km.”", [CV([2.5, 5]), {"k": "numberline", "from": 0, "to": 8, "step": 1, "labels": "all", "marks": [4]}]),
+        _S(["Lay 3 pairs of strips: 15 miles over 24 km.", "Add a 32 km strip on day 2.", "Count the km in all: 24 + 32 = 56."],
+           ["Bar model: day 1 24 km, day 2 32 km, total ?", "24 + 32 = 56 km."],
+           "“Make both days km first. Then add.”", [CV([5, 15]), {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [24, 32], "unit": "km", "answer": 56}]),
+        _S(["Lay 10 pairs of strips: 50 miles over 80 km.", "Put a 75 km mark: it is before the end."],
+           ["Ratio table: × 10: 50 miles → 80 km.", "Number line: 75 is less than 80."],
+           "“Change to km, then compare 80 and 75.”", [CV([5, 50]), {"k": "numberline", "from": 70, "to": 82, "step": 1, "labels": "all", "marks": [75, 80]}]),
+    ],
+    "exit": [
+        _S(["Lay 4 pairs of strips.", "Count the km in 8s: 32."], ["Double number line: 4 jumps.", "4 × 8 = 32."],
+           "“4 jumps of 5 miles is 4 jumps of 8 km.”", [CV([5, 20]), DNL(32, 32)]),
+        _S(["Lay 8-km strips to 40 km: 5 strips.", "5 mile strips: 25 miles."], ["Ratio table: 8 × 5 = 40, 5 × 5 = 25."],
+           "“How many 8s make 40? That many 5s.”", [CV([5, 25]), DNL(40, 40)]),
+    ],
+})
+
+L["warm4_guides"] = [
+    _gd_s(intro="In this box we multiply 8 × 7.", steps=["Think 8 × 5 = 40.", "Add 2 more 8s: 16.", "40 + 16 = 56."],
+          point="7 groups of 8 is 5 groups of 8 and 2 groups of 8.", ell="Frame: “8 times 7 is ___.”", tier2="Multiplication chart: column 7, row 8.",
+          watch="Writing 54 or 63. Response: “5 eights is 40. Add 2 eights.”", tools=[{"k": "multchart", "col": 7, "hit": [8, 7]}, {"k": "array", "rows": 8, "cols": 7}],
+          support=_S(["Make 8 rows of 7 counters.", "Count 5 rows (35), then 3 rows (21): 56."], ["Draw an array 8 by 7.", "Split it into 5 rows and 3 rows."],
+                     "“8 × 7 is 8 equal rows of 7.”", [{"k": "array", "rows": 8, "cols": 7, "showTotal": True}])),
+    _gd_s(intro="In this box we change 2 km to meters.", steps=["1 km = 1,000 m.", "2 km = 2 × 1,000.", "Write 2,000."],
+          point="Kilo means 1,000, so each km is 1,000 m.", ell="Frame: “2 km is ___ m.”", tier2="Conversion table km to m.",
+          watch="Writing 200 or 20. Response: “1 km is 1,000 m.”", tools=[{"k": "convert", "pair": "km-m", "rows": [1, 2]}],
+          support=_S(["1 km is 1,000 big steps.", "2 km is 2 lots of 1,000 steps."], ["Draw 2 bars of 1,000 m.", "Add: 2,000 m."],
+                     "“Each km is 1,000 m.”", [{"k": "barmodel", "mode": "equal", "groups": 2, "each": 1000, "total": "?", "unit": "m", "answer": 2000}])),
+    _gd_s(intro="In this box we compare 0.46 and 0.6.", steps=["Write both with hundredths: 0.46 and 0.60.", "Compare the tenths: 4 and 6.", "4 tenths is less: write <."],
+          point="We compare the biggest place first: 4 tenths is less than 6 tenths.", ell="Frame: “0.46 is less than 0.6.”", tier2="Decimal grid: shade 46 and 60 hundredths.",
+          watch="Writing > because 46 is more than 6. Response: “Compare the tenths first.”",
+          tools=[{"k": "decimalgrid", "shaded": 46}, {"k": "decimalgrid", "shaded": 60}, {"k": "pvchart", "cols": ["O", "t", "h"], "digits": "0.46"}],
+          support=_S(["Show 0.46 and 0.6 with place value counters.", "Line up the tenths: 4 and 6.", "6 tenths is more."],
+                     ["Shade 0.46 on one hundred grid, 0.6 on another.", "0.6 covers more squares."], "“We compare the tenths first.”",
+                     [{"k": "decimalgrid", "shaded": 46}, {"k": "decimalgrid", "shaded": 60}])),
+    _gd_s(intro="In this box we change 3 feet to inches.", steps=["1 foot = 12 inches.", "3 feet = 3 × 12.", "Write 36."],
+          point="Each foot is 12 inches, so 3 feet is 3 groups of 12.", ell="Frame: “3 feet is ___ inches.”", tier2="A 12-inch ruler, laid 3 times.",
+          watch="Writing 30 (10 each). Response: “1 foot is 12 inches.”", tools=[{"k": "convert", "pair": "ft-in", "rows": [1, 2, 3]}],
+          support=_S(["Lay a 12-inch ruler 3 times end to end.", "Count: 12, 24, 36."], ["Draw 3 bars of 12 inches.", "12 + 12 + 12 = 36."],
+                     "“3 feet is 3 groups of 12 inches.”", [{"k": "barmodel", "mode": "equal", "groups": 3, "each": 12, "total": "?", "unit": "inches", "answer": 36}, {"k": "ruler", "unit": "in", "length": 12, "start": 0, "end": 12}])),
+]
+for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g

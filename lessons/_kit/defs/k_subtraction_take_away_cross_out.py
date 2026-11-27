@@ -277,3 +277,98 @@ for _k in ("ido", "wedo", "youdo", "exit"):
 for _k in ("ido", "wedo", "youdo", "exit"):
     for _p in L[_k]:
         _p["multistep"] = False
+
+# ---- 26 Nov: Visual / concrete support card on every problem, warm-up teacher wording and tools (QA qw7)
+import html as _html, json as _json
+
+
+def S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def add_support(L, cards):
+    for sec, lst in cards.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, s in zip(L[sec], lst):
+            p["guide"] = str(p["guide"]) + _gd(support=s)
+
+
+PWT = lambda whole, gone: {"k": "partwhole", "whole": whole, "parts": [gone, "?"], "answer": whole - gone}
+# birds, children, frogs: the picture-counter kind fell back to counters twice -> counters + the part-whole story
+for sec, i, n, gone in (("ido", 0, 5, 3), ("wedo", 0, 6, 2), ("youdo", 0, 5, 1)):
+    old = _html.escape(_json.dumps([CT(n), CT(n)]))
+    assert old in str(L[sec][i]["guide"]), (sec, i)
+    L[sec][i]["guide"] = str(L[sec][i]["guide"]).replace(old, _html.escape(_json.dumps([CT(n), PWT(n, gone)])), 1)
+# exit: pre-load the story too
+for i, (n, gone) in enumerate(((6, 4), (5, 3))):
+    old = _html.escape(_json.dumps([CT(n)]))
+    assert old in str(L["exit"][i]["guide"])
+    L["exit"][i]["guide"] = str(L["exit"][i]["guide"]).replace(old, _html.escape(_json.dumps([CT(n), PWT(n, gone)])), 1)
+
+
+def X(whole, gone, say, thing="counters"):
+    """First / Then / Now with real things, then cross out on a drawing."""
+    left = whole - gone
+    return S(["First: put out " + str(whole) + " " + thing + ".", "Then: move " + str(gone) + " into a cup.", "Now: count the ones still out: " + str(left) + "."],
+             ["Draw " + str(whole) + " circles.", "Cross out " + str(gone) + ", 1 at a time.", "Count only the ones not crossed out: " + str(left) + "."],
+             say, [TFK(whole) if whole <= 10 else CT(whole), PWT(whole, gone)])
+
+
+add_support(L, {
+    "prereq": [
+        S(["Put 6 apples (or counters) in a line.", "Move each one as you count: 1 to 6."], ["Draw 6 dots.", "Tick each dot as you count."], "“The last number tells how many: 6.”", [OB("apple", 6, "red")]),
+        S(["Put 3 red and 2 blue counters on the 2 parts of a mat.", "Push them all up to the whole. Count: 5."], ["Draw 3 dots and 2 dots.", "Ring them all. Count: 5."], "“The whole is all of them: 3 and 2 is 5.”",
+          [{"k": "partwhole", "whole": "?", "parts": [3, 2], "answer": 5}, {"k": "dotcards", "n": 5, "layout": "frame", "parts": [3, 2]}]),
+        S(["Hold 4 counters.", "Hide 3 in your hand. Count what you still see: 1."], ["Draw 4 dots. Ring 3.", "Count the dot not ringed: 1."], "“3 and 1 make 4. The other part is 1.”",
+          [{"k": "partwhole", "whole": 4, "parts": [3, "?"], "answer": 1}, TFK(4)]),
+    ],
+    "ido": [
+        X(5, 3, "“First there were 5. Then 3 were taken away. Now there are 2.”", thing="toy birds (or counters)"),
+        X(7, 5, "“Cross out 5, saying 1, 2, 3, 4, 5. 2 apples are left.”", thing="apples (or counters)"),
+    ],
+    "wedo": [
+        S(["Line up 6 chairs: the bus. 6 children sit.", "2 children get off.", "Count who is still on the bus: 4."], ["Draw 6 stick people.", "Cross out 2. Count the rest: 4."],
+          "“2 got off. Count the children still on the bus: 4.”", [CT(6), PWT(6, 2)]),
+        X(7, 2, "“Take away means fewer. 5 are left, not 9.”", thing="toy cars"),
+        X(8, 3, "“The crossed-out counters are gone. 5 are left.”"),
+        X(10, 4, "“A full ten frame is 10. Take 4 away: 6 are left.”"),
+    ],
+    "youdo": [
+        X(5, 1, "“1 jumped away. Count the frogs left: 4.”", thing="counters (frogs)"),
+        X(6, 3, "“First 6. Then 3 taken away. Now 3.”", thing="balls"),
+        S(["Build a train of 5 cubes.", "Take 4 cubes off into a cup.", "Count what is left: 1."], ["Draw 5 squares.", "Cross out 4. Count the rest: 1.", "Write 5 \u2212 4 = 1."],
+          "“\u2212 means take away. 5 take away 4 is 1.”", [{"k": "objects", "kind": "cube", "n": 5, "color": "red"}, PWT(5, 4)]),
+        X(9, 4, "“Cross out 4 from the end. 5 apples are left.”", thing="apples (or counters)"),
+        X(8, 3, "“8 take away 3 leaves 5. Kim is right: True.”", thing="candies (or counters)"),
+        S(["Put out 3 counters: the ones left.", "Put back the 2 that were taken away.", "Count them all: 5."], ["Draw 3 dots and 2 crossed-out dots.", "Count them all, crossed out too: 5."],
+          "“First is before any were taken away: 3 left and 2 gone is 5.”", [{"k": "partwhole", "whole": "?", "parts": [3, 2], "answer": 5}, TFK(5)]),
+    ],
+    "exit": [
+        X(6, 4, "“Cross out 4. Count the cookies left: 2.”", thing="cookies (or counters)"),
+        X(5, 3, "“First 5. Then 3 taken away. Now 2.”"),
+    ],
+})
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we count stars.", steps=["Touch each star.", "Say one number for each star.", "Write 7."],
+        point="The last number we say tells how many: 7.", ell="Frame: “There are 7 stars.”", tier2="Put a counter on each star.",
+        watch="Counting a star twice. Response: “Touch each star once.”", tools=[OB("star", 7, "yellow")],
+        support=S(["Put 7 counters in a line.", "Move each one as you count: 1 to 7."], ["Draw 7 dots.", "Tick each dot as you count."], "“The last number tells how many.”", [OB("star", 7, "yellow"), TFK(7)])),
+    _gd(intro="In this box we find the triangle.", steps=["Look at the 3 shapes.", "Count the sides: 3 is a triangle.", "Circle it."],
+        point="A triangle has 3 straight sides and 3 corners.", ell="Frame: “This is a triangle. It has 3 sides.”", tier2="Trace each shape with a finger.",
+        watch="Circling the square. Response: “Count the sides: 3 or 4?”", tools=[{"k": "shapes2d", "shapes": ["square", "circle", "triangle"], "show": ["sides"], "hideNames": True}],
+        support=S(["Hold a square, a circle and a triangle tile.", "Put a counter on each side. Find the one with 3."], ["Draw the 3 shapes.", "Number the sides. Ring the one with 3."],
+                  "“3 sides: a triangle.”", [{"k": "shapes2d", "shapes": ["square", "circle", "triangle"], "show": ["sides"]}])),
+    _gd(intro="In this box we find the biggest number.", steps=["Read 13, 20, 8.", "Find them on a number track.", "20 is furthest on. Circle 20."],
+        point="20 is 2 tens. 13 is 1 ten and 3. 8 is only ones. 20 is the biggest.", ell="Frame: “20 is the biggest.”", tier2="Build each number with ten frames.",
+        watch="Circling 8 (the biggest digit). Response: “How many tens in each?”", tools=[{"k": "numbertrack", "from": 0, "to": 20}, {"k": "compare", "a": 13, "b": 20}],
+        support=S(["Build 8, 13 and 20 with ten frames.", "20 fills 2 frames: the most."], ["Draw 3 towers: 8, 13, 20 cubes.", "Ring the tallest: 20."], "“2 full tens is more than 1 ten and 3.”",
+                  [{"k": "tenframe", "frames": 2, "count": 10, "count2": 10}, {"k": "numbertrack", "from": 0, "to": 20}])),
+    _gd(intro="In this box we count tens.", steps=["Touch each rod.", "Count in tens: 10, 20, 30, 40, 50, 60, 70.", "Write 70."],
+        point="Each rod is 10 ones, so we count in tens: 7 tens is 70.", ell="Frame: “7 tens is 70.”", tier2="Count bundles of 10 straws: 10, 20, 30.",
+        watch="Writing 7. Response: “Each rod is 10. Count in tens.”", tools=[{"k": "bundles", "tens": 7, "ones": 0}],
+        support=S(["Lay out 7 bundles of 10 straws.", "Touch each and count: 10, 20, 30, 40, 50, 60, 70."], ["Draw 7 long sticks.", "Write 10, 20, 30 ... under them."], "“7 tens is 70.”",
+                  [{"k": "bundles", "tens": 7, "ones": 0}, {"k": "hundred", "multiples": 10, "window": [1, 70]}])),
+]

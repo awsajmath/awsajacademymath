@@ -22,6 +22,10 @@ def OB(*items):
     return {"k": "objects", "items": [{"kind": k, "n": n, "color": c} for k, n, c in items]}
 
 
+BIGSMALL = {"k": "objects", "items": [{"kind": "ball", "n": 1, "color": c} for c in ("red", "blue", "yellow")]
+                       + [{"kind": "ball", "n": 1, "color": c, "size": "small"} for c in ("yellow", "red", "blue")]}
+
+
 def SH(*names):
     return {"k": "shapes2d", "shapes": list(names)}
 
@@ -42,7 +46,7 @@ L = dict(
     grade="Kindergarten",
     title="Sort objects",
     ican="I can sort things by one rule and say my rule.",
-    ccss="",
+    ccss="K.MD.B.3",
     wrm="WRM Year 1 · Autumn Block 1 · Step 1",
     warm_domains=["Counting", "Shape", "Compare", "Number order"],
     warm4=W4, warm=WARM,
@@ -212,14 +216,14 @@ for p, g in zip(L["wedo"], [
         student="“This is a blue circle. It goes here.”", ell="Frame: “It is a ___ ___.” (color, shape)", tier2="Give cut-out shapes to place before drawing.",
         watch="Putting red circles with blue circles. Response: “Look at the box picture. Same color?”"),
     _gd(intro="In this problem we find a secret rule.", steps=["Is it color? No: 2 colors in 1 hoop.", "Is it shape? No.", "Look at the holes: 2 and 4.", "Circle holes."],
-        tools=[{"k": "objects"}],
+        tools=[OB(("cube", 1, "red"), ("cube", 1, "blue"), ("cube", 1, "green"), ("cube", 1, "blue"), ("cube", 1, "green"), ("cube", 1, "red"))],
         point="A rule can be hidden: check each rule, one at a time.", say="“Is it color? Is it shape? What is the same?”", student="“They are sorted by holes.”",
         ell="Pre-teach “holes”: point to the holes in a real button.", tier2="Give real buttons with 2 and 4 holes to sort.", watch="Guessing color. Response: “Is every button in this hoop the same color?”",
         reveals="Finds a rule they were not told."),
 ]): p["guide"] = g
 for p, g in zip(L["youdo"], [
     _gd(intro="In this problem we circle each group of fruit.", steps=["Say each name: apple or pear.", "Ring the apples.", "Ring the pears."],
-        tools=[OB(("apple", 3, "red"))],
+        tools=[OB(("apple", 3, "red"), ("cube", 4, "green"))],
         point="★ One ring for each group.", tell="“Same kind in 1 ring.”", ell="Name apple and pear with the picture.", tier2="Cover the pears; ring the apples first.",
         watch="Ringing 1 apple with the pears. Response: “Is it a pear?”"),
     _gd(intro="In this problem we find the ball in the wrong hoop.", steps=["Read the hoop: red.", "Look at each ball.", "Find the blue ball.", "Circle it."],
@@ -227,7 +231,7 @@ for p, g in zip(L["youdo"], [
         point="★ Check a sort: every ball in the red hoop is red.", tell="“Is every ball the same color as the hoop name?”", ell="Frame: “The blue ball is in the wrong group.”",
         tier2="Say the color of each ball aloud.", watch="Circling a ball in the blue hoop. Response: “Look at the red hoop.”"),
     _gd(intro="In this problem we find the rule for the balls.", steps=["Is it color? No: 3 colors.", "Big here, small here.", "Circle size."],
-        tools=[OB(("ball", 3, "red"))],
+        tools=[BIGSMALL],
         point="★ Size is a rule: big and small.", tell="“Look at the colors. Then look at the size.”", ell="Gesture: big arms for big, small fingers for small.",
         tier2="Give 3 big and 3 small real balls or cubes.", watch="Circling color. Response: “Is this hoop all 1 color?”"),
     _gd(intro="In this problem we draw each shape in its group.", steps=["Touch a shape. Say its name.", "Find the box with the same shape.", "Draw it there.", "Do the next shape."],
@@ -235,7 +239,7 @@ for p, g in zip(L["youdo"], [
         point="★★ Sort by shape: triangles and circles.", tell="“Draw each shape in the box with the same shape.”", ell="Frame: “It is a triangle. It goes here.”",
         tier2="Cross off each shape when it is drawn.", watch="Drawing every shape in 1 box. Response: “Is a circle the same as a triangle?”"),
     _gd(intro="In this problem we find the rule for the animals.", steps=["Say the names: dogs, cats.", "Each hoop has 1 kind.", "Circle kind."],
-        tools=[{"k": "objects"}],
+        tools=[OB(("cube", 3, "brown"), ("cube", 3, "orange"))],
         point="★★ Kind is a rule: dogs and cats.", tell="“What is the same in this hoop?”", ell="Frame: “They are sorted by kind.”",
         tier2="Forced choice: “Color or kind?”", watch="Circling color. Response: “What animal is in this hoop?”"),
     _gd(intro="In this problem we find another way to sort the shapes.", steps=["Now: circles and squares.", "Look at the colors: red and blue.", "Circle color."],
@@ -249,16 +253,104 @@ for p, g in zip(L["youdo"], [
         tier2="Say the color of each shape.", watch="Circling False because the shapes are mixed. Response: “The rule is color. Look at the colors.”",
         reveals="Checks a rule against the groups. Skip if overloaded."),
     _gd(intro="In this problem we count each group.", steps=["Count the green leaves: 4.", "Count the orange leaves: 3.", "Write 4 and 3."],
-        tools=[{"k": "counters", "n": 7}],
+        tools=[OB(("leaf", 4, "green"), ("leaf", 3, "orange"))],
         point="★★★ After sorting, we can count each group (next step).", tell="“Touch each leaf once.”", ell="Frame: “There are 4 green leaves.”",
         tier2="Put a counter on each leaf.", watch="Counting all 7 for 1 group. Response: “Count only the green leaves.”",
         reveals="Ready for the next step: count objects. Skip if overloaded."),
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [
     _gd(intro="In this problem we name the rule.", steps=["Is it color? No: 3 colors.", "Stars here, circles here.", "Circle shape."],
-        tools=[SH("circle")], point="Sorts by 1 rule and names it.", reveals="Circles shape: names the rule.", ell="Read the prompt aloud.",
+        tools=[OB(("star", 1, "yellow"), ("star", 1, "red"), ("star", 1, "blue")), SH("circle", "circle", "circle")], point="Sorts by 1 rule and names it.", reveals="Circles shape: names the rule.", ell="Read the prompt aloud.",
         tier2="Allow pointing first.", watch="Circling color. Note it: more color or shape sorts tomorrow."),
     _gd(intro="In this problem we find another way to sort the apples.", steps=["Now: red and green.", "Look at the size: big and small.", "Circle size."],
         tools=[OB(("apple", 2, "red"), ("apple", 2, "green"))], point="The same things sort more than 1 way.", reveals="Circles size: sees another rule.",
         ell="Read the prompt aloud.", tier2="Give big and small real apples or balls.", watch="Circling kind (all apples). Note it; re-sort real objects tomorrow."),
 ]): p["guide"] = g
+
+# ---- 26 Nov: Visual / concrete support card on every problem, warm-up teacher wording and tools (QA qw7)
+def S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def add_support(L, cards):
+    for sec, lst in cards.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, s in zip(L[sec], lst):
+            p["guide"] = str(p["guide"]) + _gd(support=s)
+
+
+add_support(L, {
+    "prereq": [
+        S(["Put a red, a blue and a yellow cube on the table.", "Say each color. Hold up blue."], ["Draw 3 circles. Color them red, blue, yellow.", "Ring the blue one."],
+          "“Color is a way to tell things apart.”", [OB(("ball", 1, "red"), ("ball", 1, "blue"), ("ball", 1, "yellow"))]),
+        S(["Put 2 real apples and 1 star on the table.", "Put the 2 that match together."], ["Draw an apple, a star, an apple.", "Join the 2 that match with a line."], "“Same means they match: apple and apple.”",
+          [OB(("apple", 2, "red"), ("star", 1, "yellow"))]),
+        S(["Line up 3 blue cubes and 1 red cube.", "Point to each. Pick out the one that does not match."], ["Draw 4 cars. Color 3 blue and 1 red.", "Ring the red one."],
+          "“All are cars. The color of 1 is different.”", [OB(("car", 3, "blue"), ("car", 1, "red"))]),
+    ],
+    "ido": [
+        S(["Mix 4 red and 3 yellow cubes.", "Pick up 1 cube at a time. Red hoop or yellow hoop?", "Say: I sorted by color."], ["Draw 2 rings: red and yellow.", "Draw each cube in the ring of its color."],
+          "“Every cube in this hoop is red. Our rule is color.”", [OB(("cube", 4, "red"), ("cube", 3, "yellow"))]),
+        S(["Put 2 red apples, 2 green apples and 2 green pears in 2 hoops: apples, pears.", "Move them: red here, green here."], ["Draw 2 new rings: red and green.", "Draw each fruit in the ring of its color."],
+          "“The same fruit, sorted a new way: by color.”", [OB(("apple", 2, "red"), ("apple", 2, "green"), ("cube", 2, "green"))]),
+    ],
+    "wedo": [
+        S(["Put 3 toy cars and 4 balls, mixed.", "Make 2 groups: cars and balls."], ["Draw a ring round the cars.", "Draw a ring round the balls."], "“One ring for each group. Same kind inside.”",
+          [OB(("car", 3, "blue"), ("ball", 4, "yellow"))]),
+        S(["Copy the 3 hoops with shape tiles.", "Check the colors: mixed. Check the shapes: the same."], ["Draw the hoops.", "Write the shape name under each hoop."], "“Each hoop has 1 shape. The rule is shape.”",
+          [SH("square", "square", "square", "triangle", "triangle", "triangle", "rectangle", "rectangle", "rectangle")]),
+        S(["Use cut-out blue circles, blue triangles and red circles.", "Put each one on the box with the same picture."], ["Draw each shape in its box.", "Check the color and the shape."],
+          "“Same color and same shape go together.”", [SH("circle", "triangle", "circle", "circle", "triangle", "circle", "circle", "triangle")]),
+        S(["Give real buttons with 2 and 4 holes.", "Count the holes in each. Sort: 2 holes, 4 holes."], ["Draw each button.", "Write the number of holes on it."], "“The colors and shapes are mixed. The holes are the same.”",
+          [OB(("cube", 1, "red"), ("cube", 1, "blue"), ("cube", 1, "green"), ("cube", 1, "blue"), ("cube", 1, "green"), ("cube", 1, "red"))]),
+    ],
+    "youdo": [
+        S(["Put 3 apples and 4 pears (or cubes), mixed.", "Make 2 groups: apples and pears."], ["Draw a ring round the apples.", "Draw a ring round the pears."], "“Same kind in 1 ring.”",
+          [OB(("apple", 3, "red"), ("cube", 4, "green"))]),
+        S(["Copy the red hoop with balls or cubes.", "Say each color. Take out the blue one."], ["Draw the red hoop.", "Color each ball. Ring the one that is not red."], "“Every ball in the red hoop must be red.”",
+          [OB(("ball", 3, "red"), ("ball", 4, "blue"))]),
+        S(["Put 3 big and 3 small balls in 2 hoops.", "Colors are mixed. Big here, small here."], ["Draw the balls.", "Write B on the big ones and S on the small ones."], "“The rule is size: big and small.”",
+          [BIGSMALL]),
+        S(["Use cut-out triangles and circles.", "Put each one on the box with the same shape."], ["Draw 2 triangles and 3 circles in their boxes.", "Cross off each one when drawn."], "“Triangles together, circles together.”",
+          [SH("triangle", "circle", "triangle", "circle", "circle")]),
+        S(["Put toy dogs and cats (or picture cards) in 2 hoops.", "Name each animal. Each hoop has 1 kind."], ["Draw the hoops.", "Write D on each dog and C on each cat."], "“The rule is kind: dogs and cats.”",
+          [OB(("cube", 3, "brown"), ("cube", 3, "orange"))]),
+        S(["Put red and blue circles and squares in 2 hoops: circles, squares.", "Move them: red here, blue here."], ["Draw 2 new rings: red and blue.", "Draw each shape in the ring of its color."],
+          "“The same shapes, sorted a new way: by color.”", [SH("circle", "circle", "circle", "square", "square", "square")]),
+        S(["Copy the 2 hoops with shape tiles.", "Check each hoop: all red, all blue."], ["Draw the hoops.", "Color each shape. Is each hoop 1 color?"], "“Shapes are mixed, colors match: sorted by color. True.”",
+          [SH("triangle", "square", "triangle", "square", "triangle", "square")]),
+        S(["Put 4 green and 3 orange leaves (or cubes) in 2 hoops.", "Move each one as you count: 4, then 3."], ["Draw the leaves.", "Tick each one as you count."], "“Count one group at a time: 4 green, 3 orange.”",
+          [OB(("leaf", 4, "green"), ("leaf", 3, "orange"))]),
+    ],
+    "exit": [
+        S(["Put 3 stars and 3 circles of mixed colors in 2 hoops.", "Colors are mixed. Shapes match."], ["Draw the hoops.", "Write the shape under each hoop."], "“Stars here, circles here: sorted by shape.”",
+          [OB(("star", 1, "yellow"), ("star", 1, "red"), ("star", 1, "blue")), SH("circle", "circle", "circle")]),
+        S(["Put 2 big and 2 small apples (or balls) in 2 hoops: red, green.", "Move them: big here, small here."], ["Draw 2 new rings: big and small.", "Draw each apple in its ring."],
+          "“The same apples, sorted a new way: by size.”", [{"k": "objects", "items": [{"kind": "apple", "n": 1, "color": "red"}, {"kind": "apple", "n": 1, "color": "green"},
+                                                                                       {"kind": "apple", "n": 1, "color": "red", "size": "small"}, {"kind": "apple", "n": 1, "color": "green", "size": "small"}]}]),
+    ],
+})
+
+NT = lambda a, b, **k: {"k": "numbertrack", "from": a, "to": b, **k}
+L["warm4_guides"] = [
+    _gd(intro="In this box we count stars.", steps=["Touch each star.", "Say one number for each star.", "Write 4."],
+        point="The last number we say tells how many: 4.", ell="Frame: “There are 4 stars.”", tier2="Put a counter on each star.",
+        watch="Counting a star twice. Response: “Touch each star once.”", tools=[OB(("star", 4, "yellow"))],
+        support=S(["Put 4 counters in a line.", "Move each one as you count: 1, 2, 3, 4."], ["Draw 4 dots.", "Tick each dot as you count."], "“The last number tells how many.”", [OB(("star", 4, "yellow"))])),
+    _gd(intro="In this box we find the circle.", steps=["Look at the 3 shapes.", "Find the round one with no corners.", "Circle it."],
+        point="A circle is round. It has no straight sides and no corners.", ell="Frame: “This is a circle. It is round.”", tier2="Trace each shape with a finger.",
+        watch="Circling the square. Response: “Does it have corners?”", tools=[{"k": "shapes2d", "shapes": ["triangle", "square", "circle"], "show": ["vertices"], "hideNames": True}],
+        support=S(["Hold a triangle, a square and a circle tile.", "Run a finger round each. Feel for corners."], ["Draw the 3 shapes.", "Dot the corners. The circle has none."],
+                  "“Round, no corners: a circle.”", [{"k": "shapes2d", "shapes": ["triangle", "square", "circle"], "show": ["vertices"]}])),
+    _gd(intro="In this box we find the group with more.", steps=["Count each group: 2 and 5.", "5 is more than 2.", "Circle the 5 apples."],
+        point="More means a bigger number of things: 5 is more than 2.", ell="Frame: “5 apples is more.”", tier2="Line up the apples one to one.",
+        watch="Circling the 2 apples. Response: “Which group has more apples?”", tools=[{"k": "compare", "a": 2, "b": 5}, OB(("apple", 2, "red"), ("apple", 5, "green"))],
+        support=S(["Make a line of 2 counters and a line of 5.", "Match them one to one. 3 are left over."], ["Draw 2 dots above 5 dots.", "Join pairs. Ring the longer row."],
+                  "“The group with some left over has more.”", [OB(("apple", 2, "red"), ("apple", 5, "green")), {"k": "compare", "a": 2, "b": 5}])),
+    _gd(intro="In this box we count forwards from 6.", steps=["Say 6, 7.", "Say the next number: 8.", "Write 8."],
+        point="Counting forwards, each number is 1 more.", ell="Frame: “6, 7, 8.”", tier2="Point along a number track.",
+        watch="Writing 5. Response: “Forwards is 1 more.”", tools=[NT(5, 10, hide=[8], marker=7)],
+        support=S(["Build towers of 6 and 7 cubes.", "Build the next: 1 more. Count: 8."], ["Draw the track 6, 7, ___.", "Hop on 1 box: 8."], "“1 more than 7 is 8.”", [NT(5, 10, hide=[8], marker=7)])),
+]

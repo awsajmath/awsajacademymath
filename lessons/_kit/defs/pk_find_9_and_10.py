@@ -208,3 +208,82 @@ for p, g in zip(L["exit"], [
 from defs import _pk_w4 as w
 _E = L["warm4"]
 w.w4(L, [w.dots(6), _E[0], w.full("bottle", "empty", when="last month"), _E[1]])
+
+
+# ---- qw7 (26 Nov additions): Visual / concrete support card on every problem; warm4_guides
+def _S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _add26(L, cards):
+    for sec, lst in cards.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, sup in zip(L[sec], lst):
+            p["guide"] = str(p.get("guide", "")) + _gd(support=sup)
+
+
+_NC = lambda a, b: {"k": "numcards", "from": a, "to": b}
+_add26(L, {
+    "prereq": [
+        _S(["Put a counter on each star.", "Move the counters into a ten frame: 5 on top, 3 below."], ["Cross off each star as you count.", "Circle the last number you say: 8."],
+           "“5 and 3 more: 8.”", [TF(8), _NC(6, 8)]),
+        _S(["Put 7 counters in a real ten frame.", "Count the top row: 5. Count on: 6, 7."], ["Point to the full top row: 5.", "Count on the bottom: 6, 7. Circle 7."],
+           "“5 and 2 more: 7.”", [TF(7), _NC(6, 8)]),
+    ],
+    "ido": [
+        _S(["Fill a real ten frame with 9 counters.", "Touch and count: 1 to 9.", "Point to the 1 empty box."], ["Look at the full top row: 5.", "Count on: 6, 7, 8, 9. 1 box is empty."],
+           "“9 is 1 less than a full ten frame.”", [TF(9), {"k": "fingers", "n": 9}]),
+        _S(["Fill a real ten frame: every box has a counter.", "Lay number cards 9 and 10. Put the frame by 10."], ["Point to each box: no box is empty.", "Point to 10."],
+           "“A full ten frame is 10.”", [TF(10), _NC(9, 10)]),
+    ],
+    "wedo": [
+        _S(["Put 2 hoops: “9” and “not 9”.", "Put a counter on each thing on a card and count.", "Put the card in its hoop."], ["Point to each card and count.", "The hands show 8: not 9."],
+           "“Count to check: 9 or not 9.”", [TF(9), {"k": "dotcards", "n": 9, "layout": "domino", "parts": [4, 5]}, {"k": "fingers", "n": 8}]),
+        _S(["Put 2 hoops: “10” and “not 10”.", "Count each card with counters.", "Put it in its hoop."], ["Point to each card and count.", "The ten frame has 1 empty box: 9, not 10."],
+           "“A full ten frame is 10. One empty box is 9.”", [TF(10), {"k": "fingers", "n": 10}, {"k": "dotcards", "n": 10, "layout": "domino", "parts": [5, 5]}]),
+        _S(["Put a counter on each duck.", "Move the counters into a ten frame.", "It is full: 10."], ["Cross off each duck as you count.", "Say the last number: 10."],
+           "“Every duck has a counter. The frame is full: 10 ducks.”", [CT(10), TF(10)]),
+        _S(["Slide 5 red and 4 white beads on a real bead string.", "Count: 5, then 6, 7, 8, 9.", "Slide 1 more: 10."], ["Point to the 5 red beads.", "Count on the blue beads: 6, 7, 8, 9."],
+           "“5 and 4 more: 9. 1 more makes 10.”", [RK(9), TF(9)]),
+    ],
+    "youdo": [
+        _S(["Fill 3 real ten frames: 10, 9 and 8.", "Find the one with just 1 empty box."], ["Point to the empty boxes in each frame.", "Circle the frame with 1 empty box."],
+           "“9 is 1 less than 10: 1 empty box.”", [TF(9), TF(8)]),
+        _S(["Put a counter on each cookie.", "Move them into a ten frame: full."], ["Count the top row: 5.", "Count on: 6 to 10. Circle 10."],
+           "“5 and 5 more: 10.”", [TF(10), _NC(8, 10)]),
+        _S(["Count each card with counters.", "Put the cards with 10 in a hoop."], ["Point to each card and count.", "Circle every card where you say 10 last."],
+           "“10 can look different: fingers, a full frame.”", [{"k": "fingers", "n": 10}, TF(10), {"k": "dotcards", "n": 8, "layout": "domino", "parts": [4, 4]}]),
+        _S(["Count out 9 counters.", "Put 1 counter on a circle, then the next, to 9.", "Color the circles with counters."], ["Color a circle and say 1.", "Go on to 9. Stop. 1 is white."],
+           "“We need 9. Stop when you say 9.”", [CT(9), TF(9)]),
+    ],
+    "exit": [
+        _S(["Put a counter on each strawberry: 9.", "Count each picture card. Find the full frame: 10."], ["Touch each strawberry once.", "Point to the frame with no empty box."],
+           "“9 strawberries. A full ten frame is 10.”", [TF(9), TF(10), {"k": "fingers", "n": 8}]),
+    ],
+})
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we count the dots.", steps=["Touch each dot.", "Say one number for each dot.", "The last number is how many: 6."],
+        point="The last number we say tells how many: 6.", ell="Frame: “There are 6 dots.”", tier2="Put a counter on each dot.",
+        watch="Counting a dot twice. Response: “One touch, one number.”", tools=[{"k": "dice", "n": 1, "value": 6}],
+        support=_S(["Put a counter on each dot.", "Count: 1 to 6."], ["Draw 6 dots like the dice.", "Tick each dot as you count."], "“The last number tells how many: 6.”",
+                   [{"k": "dotcards", "n": 6}, {"k": "fingers", "n": 6}])),
+    _gd(intro="In this box we find the day picture.", steps=["Look at the 2 skies.", "Find the sun.", "Circle the day picture."],
+        point="In the day the sky is light and we see the sun.", ell="Frame: “It is day. I see the sun.”", tier2="Show a day photo and a night photo.",
+        watch="Circling the moon picture. Response: “Do we see the moon in the day?”", tools=[{"k": "clock", "time": "12:00"}],
+        support=_S(["Act night: sleep. Act day: wake up, play.", "Hold up a sun card and a moon card."], ["Point to the moon and the sun.", "Circle the sky with the sun."],
+                   "“Light sky, sun: day.”", [{"k": "clock", "time": "12:00"}])),
+    _gd(intro="In this box we find the empty bottle.", steps=["Look at the 2 bottles.", "Which has nothing inside?", "Circle the empty bottle."],
+        point="Empty means nothing is inside.", ell="Frame: “This bottle is empty.”", tier2="Hold a real full bottle and an empty bottle.",
+        watch="Circling the full bottle. Response: “Is there water inside? Empty has none.”", tools=[{"k": "jug", "scale": False, "jugs": [1, 0]}],
+        support=_S(["Fill one bottle with water. Leave one empty.", "Turn the empty one upside down: nothing comes out."], ["Point to the water in each bottle.", "Circle the bottle with no water."],
+                   "“Empty: nothing inside.”", [{"k": "jug", "scale": False, "jugs": [1, 0]}])),
+    _gd(intro="In this box we find the shortest tower.", steps=["Look at the 3 towers.", "They all start on the floor.", "Circle the one that stops lowest."],
+        point="Shortest means it is the least tall: it stops lowest.", ell="Frame: “The red tower is the shortest.” Hand low for short.", tier2="Build 3 real cube towers: 4, 5 and 2.",
+        watch="Circling the tallest tower. Response: “Which one stops lowest?”",
+        tools=[{"k": "unitmeasure", "mode": "height", "items": [{"name": "blue", "len": 4, "color": "blue"}, {"name": "yellow", "len": 5, "color": "yellow"}, {"name": "red", "len": 2, "color": "red"}]}],
+        support=_S(["Build towers of 4, 5 and 2 cubes.", "Stand them side by side on the table.", "Point to the one that stops lowest."], ["Draw a line across the top of each tower.", "Circle the lowest one."],
+                   "“They start together. The shortest stops first.”", [{"k": "unitmeasure", "mode": "height", "items": [{"name": "blue", "len": 4, "color": "blue"}, {"name": "yellow", "len": 5, "color": "yellow"}, {"name": "red", "len": 2, "color": "red"}]}])),
+]

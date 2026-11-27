@@ -202,3 +202,88 @@ attach(L,
             watch="Circling 3. Note it; do not correct during the exit ticket."),
     ],
 )
+
+
+# ---- qw7 (26 Nov additions): intro + pre-loaded tools + Visual / concrete support card on every problem; warm4_guides
+from lessons import _gd as _gd26
+
+
+def _S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _add26(L, cards):
+    """cards: {section: [(intro, tools, support), ...]}; adds an intro and tools at the top (if the note has none) and the card."""
+    for sec, lst in cards.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, (intro, tools, sup) in zip(L[sec], lst):
+            g = str(p.get("guide", ""))
+            head = _gd26(intro=intro if "<h4>Introduce</h4>" not in g else None,
+                         tools=tools if "gtools" not in g.split("gsupport")[0] else None)
+            p["guide"] = head + g + _gd26(support=sup)
+
+
+FG = lambda n: {"k": "fingers", "n": n}
+_add26(L, {
+    "prereq": [
+        (None, None, _S(["Put 6 counters on a ten frame.", "Move each one as you count: 1 to 6."], ["Point to each counter in the picture.", "The last number is how many: 6. Circle 6."],
+                        "“One number for each counter. The last number tells how many.”", [TF(6), CT(6)])),
+        (None, None, _S(["Put 4 red counters on a ten frame.", "Add 1 yellow counter.", "Count on from 4: 5."], ["Point to 4 on the number track.", "Step 1 box along: 5."],
+                        "“1 more makes the group 1 bigger: 5.”", [TF(4, 1), NT(4)])),
+    ],
+    "ido": [
+        (None, None, _S(["Show 5 fingers on one hand.", "Put up 2 more on the other hand.", "Count on from 5: 6, 7."], ["Draw 5 dots, then 2 more dots.", "Count on from 5: 6, 7."],
+                        "“The 5 stay. We count on the 2 more: 6, 7.”", [FG(7), TF(5, 2)])),
+        (None, None, _S(["Put 6 red counters on a ten frame.", "Add 3 yellow, one at a time.", "Count on: 7, 8, 9."], ["Point to 6 on the number track.", "Make 3 jumps: 7, 8, 9."],
+                        "“First 6. Then 3 more. Now 9 altogether.”", [TF(6, 3), NT(6, hide=[9])])),
+    ],
+    "wedo": [
+        (None, None, _S(["Put 4 red counters on a ten frame.", "Add 4 yellow.", "Count on: 5, 6, 7, 8."], ["Point to 4 on the number track.", "Make 4 jumps: 5, 6, 7, 8."],
+                        "“The first 4 stay. 4 more makes 8.”", [TF(4, 4), NT(4)])),
+        (None, None, _S(["Put 8 counters on a ten frame.", "Fill the 2 empty boxes.", "Count on: 9, 10. It is full."], ["Point to 8 on the number track.", "Make 2 jumps: 9, 10."],
+                        "“8 and 2 more fills the ten frame: 10.”", [TF(8, 2), NT(8)])),
+        (None, None, _S(["2 children sit on chairs as a bus.", "2 more children get on.", "Count everyone: 4."], ["Draw 2 faces, then 2 more.", "Count on from 2: 3, 4."],
+                        "“More got on, so the bus has more: 4.”", [CT(4), NT(2)])),
+        (None, None, _S(["Put 3 toy ducks in a pond (a blue paper).", "Put in 2 more.", "Count on from 3: 4, 5."], ["Point to 3 on the number track.", "Make 2 jumps: 4, 5."],
+                        "“The 3 stay in the pond. 2 more: 5 ducks.”", [TF(3, 2), NT(3)])),
+    ],
+    "youdo": [
+        (None, None, _S(["Put 5 red and 3 yellow counters on a ten frame.", "Count the red: 5.", "Count on the yellow: 6, 7, 8."], ["Point to 5 on the number track.", "Make 3 jumps: 6, 7, 8."],
+                        "“Count all the counters, red and yellow: 8.”", [TF(5, 3), NT(5)])),
+        (None, None, _S(["Put 4 apples or counters on a plate.", "Add 2 more.", "Count on: 5, 6."], ["Draw 2 apples on the plate.", "Count all: 6."],
+                        "“The 4 stay. 2 more: 6.”", [{"k": "objects", "kind": "apple", "n": 6}, TF(4, 2)])),
+        (None, None, _S(["Put 7 balls or counters in a row.", "Add 2 more.", "Count on from 7: 8, 9."], ["Point to 7 on the number track.", "Make 2 jumps: 8, 9."],
+                        "“7 and 2 more is 9.”", [{"k": "objects", "kind": "ball", "n": 9}, NT(7)])),
+        (None, None, _S(["Put 5 counters on a ten frame.", "Add 4 more, one at a time.", "Count on: 6, 7, 8, 9."], ["Point to 5 on the number track.", "Make 4 jumps: 6, 7, 8, 9."],
+                        "“5 and 4 more is 9. The ten frame has 1 box empty.”", [TF(5, 4), NT(5)])),
+    ],
+    "exit": [
+        (None, None, _S(["Put 4 counters on a ten frame.", "Add 3 more.", "Count on: 5, 6, 7."], ["Point to 4 on the number track.", "Make 3 jumps: 5, 6, 7."],
+                        "“First 4. Then 3 more. Now 7 altogether.”", [TF(4, 3), NT(4)])),
+    ],
+})
+
+L["warm4_guides"] = [
+    _gd26(intro="In this box we count the counters.", steps=["Touch each counter.", "Say one number for each.", "The last number is how many: 9."],
+          point="A full ten frame is 10. 1 box is empty, so there are 9.", ell="Frame: “There are 9 counters.”", tier2="Put a finger on each counter as you count.",
+          watch="Counting the empty box. Response: “Count only the counters.”", tools=[{"k": "tenframe", "count": 9}],
+          support=_S(["Put 9 counters on a ten frame.", "Count them: 1 to 9.", "1 box is empty."], ["Point to each counter in the picture.", "Tick each one as you count."],
+                     "“The last number tells how many: 9.”", [{"k": "tenframe", "count": 9}])),
+    _gd26(intro="In this box we find the taller tower.", steps=["Look at the 2 towers.", "Check they stand on the same line.", "Circle the taller one: the green tower."],
+          point="The taller tower goes up higher from the same line.", ell="Frame: “The green tower is taller.” Reach up for “taller”.", tier2="Build a tower of 4 and a tower of 7 cubes.",
+          watch="Circling the shorter one. Response: “Which one goes up higher?”", tools=[{"k": "unitmeasure", "mode": "height", "items": [{"name": "blue", "len": 4, "color": "blue"}, {"name": "green", "len": 7, "color": "green"}]}],
+          support=_S(["Build towers of 4 and 7 cubes.", "Stand them side by side on the table.", "Point to the top that is higher."], ["Draw a line across the tops.", "The green tower goes higher."],
+                     "“Same bottom line. The taller tower goes up higher.”", [{"k": "unitmeasure", "mode": "height", "items": [{"name": "blue", "len": 4, "color": "blue"}, {"name": "green", "len": 7, "color": "green"}]}])),
+    _gd26(intro="In this box we count the counters and circle the number.", steps=["Count the full ten frame: 10.", "Count on the rest: 11, 12, 13.", "Circle 13."],
+          point="A full ten frame is 10. 10 and 3 more is 13.", ell="Frame: “10 and 3 is 13.”", tier2="Count all the counters one by one, then show the full frame is 10.",
+          watch="Circling 3. Response: “Count the full frame too: 10, then 11, 12, 13.”", tools=[{"k": "tenframe", "count": 10, "count2": 3, "frames": 2}],
+          support=_S(["Fill a ten frame: 10.", "Put 3 more counters in a second frame.", "Count on from 10: 11, 12, 13."], ["Point to 10 on a number track.", "Make 3 jumps: 11, 12, 13."],
+                     "“10 and 3 more is 13.”", [{"k": "tenframe", "count": 10, "count2": 3, "frames": 2}, {"k": "numbertrack", "from": 8, "to": 15, "marker": 10}])),
+    _gd26(intro="In this box we find what comes after 20.", steps=["Say 18, 19, 20.", "Say the next number: 21.", "Circle 21."],
+          point="After 20 we say 21: 20 and 1 more.", ell="Frame: “After 20 comes 21.”", tier2="Count along a track from 18 with a finger.",
+          watch="Circling 12. Response: “Say it: twenty-one. 2 then 1.”", tools=[{"k": "numbertrack", "from": 18, "to": 21, "hide": [21], "marker": 20}],
+          support=_S(["Fill 2 ten frames: 20.", "Put 1 more counter: 21."], ["Point to 18, 19, 20 on the track.", "Step 1 box along: 21."],
+                     "“After 20 comes 21: 1 more.”", [{"k": "numbertrack", "from": 18, "to": 21, "hide": [21], "marker": 20}, {"k": "tenframe", "count": 10, "count2": 10, "frames": 2}])),
+]

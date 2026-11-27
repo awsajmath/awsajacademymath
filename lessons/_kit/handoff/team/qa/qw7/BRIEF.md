@@ -50,3 +50,9 @@ it (format and types as QA_BRIEF.md; plus `- [support] support cards on N proble
 End the file with "## Needs shared fix" and the COUNTS line (add types support, practice-level, tools).
 Final answer to the lead (short): COUNTS line, lessons still failing anything (why), Needs shared fix items.
 Every lesson in your bNN.tsv must be finished and logged.
+
+## Note (added during the run)
+- The player (player/nav.js) splits a "How to do it" steps STRING on every "N. " pattern, losing numbers such as
+  "Count: 3. 2. Cross out 1.". Always write steps as Python lists, never one "1. ... 2. ..." string; convert any you find.
+- Write ALL temporary files (renders, helper scripts) only under the scratch dir in a subfolder named after your batch (e.g. qa/b16/); never in the shared scratch root.
+- barmodel has no "parts" mode; ruletable rules must be ones the player parses (check TOOLS_SPEC.md / player tools js).

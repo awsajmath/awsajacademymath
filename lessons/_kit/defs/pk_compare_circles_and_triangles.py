@@ -175,7 +175,7 @@ attach(L, {
     ],
     "exit": [
         _gd(intro="Look at this shape. Is it a triangle?", steps=["Count the corners: 3.", "Say: “Yes. It has 3 straight sides and 3 corners.”"],
-            tools=[{"k": "shapes2d", "shape": {"name": "triangle", "rotate": 90}, "show": ["sides", "vertices"]}],
+            tools=[{"k": "shapes2d", "shape": {"name": "right triangle", "rotate": 90}, "show": ["sides", "vertices"]}],
             point="Say why it is a triangle: 3 straight sides and 3 corners. Turning does not change the shape.", reveals="Says yes and names a property. Note who says no because it is turned.",
             ell="Frame: “I know because ___.”", tier2="Allow a real tile to turn.",
             watch="Saying no. Note it; do not correct during the exit ticket."),
@@ -186,3 +186,93 @@ attach(L, {
 from defs import _pk_w4 as w
 _E = L["warm4"]
 w.w4(L, [w.fingers(3), _E[1], _E[0], w.count("chick", 3, [1, 2, 3], when="last week")])
+
+
+# ---- qw7 (26 Nov additions): intro + pre-loaded tools + Visual / concrete support card on every problem; warm4_guides
+from lessons import _gd as _gd26
+
+
+def _S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _add26(L, cards):
+    """cards: {section: [(tools, support), ...]}; adds tools at the top (if the note has none) and the support card."""
+    for sec, lst in cards.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, (tools, sup) in zip(L[sec], lst):
+            g = str(p.get("guide", ""))
+            head = _gd26(tools=tools) if tools and "gtools" not in g else ""
+            p["guide"] = head + g + _gd26(support=sup)
+
+
+SV = lambda *names, **k: {"k": "shapes2d", "shapes": list(names), "show": ["sides", "vertices"], **k}
+PB = lambda *pieces: {"k": "patternblocks", "set": "blocks", "pieces": list(pieces)}
+_add26(L, {
+    "prereq": [
+        (None, _S(["Put a circle tile and a triangle tile on the table.", "Run a finger round each edge.", "Count the corners: the triangle has 3."],
+                  ["Draw a dot on each corner.", "3 dots: circle that shape."], "“A triangle has 3 corners. A circle has none.”", [SV("circle", "triangle", hideNames=True)])),
+        (None, _S(["Put the small circle on top of the big circle.", "The big one sticks out all round."], ["Draw round both circles.", "Point to the bigger drawing."],
+                  "“The big circle sticks out all round.”", [{"k": "shapes2d", "shapes": ["circle", "circle"]}, {"k": "compare", "a": 2, "b": 1, "towers": False}])),
+    ],
+    "ido": [
+        (None, _S(["Tip 5 tiles on a tray: circles and triangles.", "Feel each edge: round or corners?", "Put round ones on one side, corner ones on the other."],
+                  ["Draw a ring round each circle.", "Dot the 3 corners of each triangle."], "“Round: a circle. 3 corners: a triangle. Color does not change the shape.”",
+                  [SV("circle", "triangle", "right triangle", "circle", {"name": "triangle", "rotate": 180})])),
+        (None, _S(["Hold a triangle tile with the point up.", "Turn it slowly until the point is down.", "Count the corners again: 3."],
+                  ["Draw the triangle point down.", "Dot the 3 corners and count them."], "“Turning does not change the corners. Still 3. Still a triangle.”",
+                  [SV({"name": "triangle", "rotate": 180}, "triangle")])),
+    ],
+    "wedo": [
+        (None, _S(["Hold the blue circle next to the yellow circle.", "Run a finger round both: round, no corners."], ["Draw both circles.", "Color them different colors."],
+                  "“Different color, same shape: both are circles.”", [SV("circle", "circle", "triangle", "right triangle")])),
+        (None, _S(["Hold the red triangle.", "Feel each tile on the tray for corners.", "The circle has no corners: it is different."],
+                  ["Draw the triangle and the circle.", "Dot the corners: 3 and 0."], "“The circle is different because it is round.”",
+                  [SV("triangle", {"name": "triangle", "rotate": 180}, "circle")])),
+        (None, _S(["Lay out 2 hoops: a circle card and a triangle card.", "Take a tile, feel the edge, put it in its hoop."],
+                  ["Draw 2 big rings.", "Draw each shape in the right ring: 2 circles, 2 triangles."], "“Round goes here. 3 corners go here. Sorted by shape.”",
+                  [SV("circle", "triangle", "circle", "right triangle")])),
+        (None, _S(["Put the 4 tiles in a line.", "Put each small one on a big one: the big one sticks out.", "Make a big group and a small group."],
+                  ["Draw a big box and a small box.", "Draw each shape in the right box."], "“A small circle is still a circle. Sorted by size.”",
+                  [{"k": "shapes2d", "shapes": ["circle", "triangle", "triangle", "circle"]}])),
+    ],
+    "youdo": [
+        (None, _S(["Put the 4 tiles in a row.", "Touch each one: corners or round?", "Take out the round one: the circle."], ["Dot the corners on each shape.", "The shape with 0 dots is different."],
+                  "“3 have corners. The circle has none. It is different.”", [SV("triangle", {"name": "triangle", "rotate": 180}, "circle", "right triangle")])),
+        (None, _S(["Put each tile on top of a shape on the page.", "Round on round, corners on corners."], ["Dot the corners on each shape.", "Join the shapes with the same dots."],
+                  "“Same shape. The color can be different.”", [SV("circle", "triangle", {"name": "triangle", "rotate": 180}, "circle")])),
+        (None, _S(["Feel each tile: count its corners.", "Put the tiles with 3 corners together: 3 tiles."], ["Dot the corners on each shape.", "Color every shape with 3 dots."],
+                  "“3 corners: a triangle, thin or turned. There are 3 triangles.”", [SV("triangle", "circle", {"name": "triangle", "rotate": 180}, "right triangle", "circle")])),
+        (None, _S(["Lay 3 short sticks to make a small triangle.", "Count the corners: 3."], ["Draw 3 dots close together.", "Join them with straight lines."],
+                  "“3 straight sides, 3 corners. Small is fine.”", [SV("triangle"), PB("triangle")])),
+    ],
+    "exit": [
+        (None, _S(["Give the child a triangle tile turned on its side.", "Touch and count the corners: 3."], ["Draw the shape.", "Dot its 3 corners."],
+                  "“Turned on its side, it is still a triangle: 3 corners.”", [SV({"name": "right triangle", "rotate": 90})])),
+    ],
+})
+
+L["warm4_guides"] = [
+    _gd26(intro="In this box we count the fingers.", steps=["Touch each finger.", "Say one number for each finger.", "The last number is how many: 3."],
+          point="One number for each finger. The last number we say is how many.", ell="Frame: “There are 3 fingers.”", tier2="Show 3 fingers and count them together.",
+          watch="Counting a finger twice. Response: “Touch each finger once.”", tools=[{"k": "fingers", "n": 3, "hide": True}],
+          support=_S(["Hold up 3 fingers.", "Touch each one and count: 1, 2, 3."], ["Draw 3 dots.", "Tick each dot as you count."],
+                     "“The last number tells how many: 3.”", [{"k": "fingers", "n": 3}, {"k": "dotcards", "n": 3}])),
+    _gd26(intro="In this box we find the mistake in the pattern.", steps=["Say the pattern: cat, dog, cat, dog ...", "Find where it goes wrong.", "Circle the dog that should be a cat."],
+          point="An AB pattern repeats: cat, dog, cat, dog. The 5th picture should be a cat.", ell="Say it like a song and clap each picture.", tier2="Lay out cat and dog cards and say them.",
+          watch="Circling the first dog. Response: “Say it again: cat, dog, cat, dog, cat ...”", tools=[{"k": "patternmaker", "pattern": "AB", "repeats": 3, "blanks": 0, "items": "objects", "mistake": 5}],
+          support=_S(["Lay out red, blue, red, blue, blue, red cubes.", "Say the colors. Find the wrong cube: the second blue."], ["Draw the pattern with letters A, B.", "Ring the one that breaks it."],
+                     "“Cat, dog, cat, dog, cat. The 5th one is wrong.”", [{"k": "patternmaker", "pattern": "AB", "repeats": 3, "blanks": 0, "items": "colors", "mistake": 5}])),
+    _gd26(intro="In this box we count the dots.", steps=["Touch each dot.", "Count: 1, 2.", "Circle 2."],
+          point="We can see 2 dots at once. Count to check: 1, 2.", ell="Frame: “There are 2 dots.”", tier2="Put a counter on each dot.",
+          watch="Circling 3. Response: “Touch each dot once.”", tools=[{"k": "dotcards", "n": 2}],
+          support=_S(["Put a counter on each dot.", "Count: 1, 2."], ["Draw 2 dots.", "Tick each one as you count."], "“The last number tells how many: 2.”",
+                     [{"k": "dotcards", "n": 2}, {"k": "numcards", "from": 1, "to": 3}])),
+    _gd26(intro="In this box we count the chicks.", steps=["Touch each chick.", "Count: 1, 2, 3.", "Circle 3."],
+          point="One number for each chick. The last number is how many: 3.", ell="Frame: “There are 3 chicks.”", tier2="Put a counter on each chick.",
+          watch="Counting a chick twice. Response: “Touch each chick once.”", tools=[{"k": "counters", "n": 3, "color": "yellow"}],
+          support=_S(["Put a counter on each chick.", "Move each one as you count: 1, 2, 3."], ["Draw 3 dots.", "Tick each dot as you count."],
+                     "“The last number tells how many: 3.”", [{"k": "counters", "n": 3, "color": "yellow"}, {"k": "numcards", "from": 1, "to": 3}])),
+]

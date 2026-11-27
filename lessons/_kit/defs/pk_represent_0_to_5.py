@@ -184,3 +184,85 @@ for p, g in zip(L["exit"], [
 from defs import _pk_w4 as w
 _E = L["warm4"]
 w.w4(L, [w.nextnum([2, 3, 4]), _E[0], w.heavy("brick", "feather", "left", when="last term"), _E[1]])
+
+# ---- qw7 b18 (26 Nov additions): Visual / concrete support card on every problem; warm4_guides with tools
+from lessons import _gd as _gd26
+
+
+def _S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _add26(L, cards):
+    for sec, lst in cards.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, sup in zip(L[sec], lst):
+            p["guide"] = str(p.get("guide", "")) + _gd26(support=sup)
+
+
+TF5 = lambda n: {"k": "tenframe", "count": n, "frames": 1}
+FG = lambda n: {"k": "fingers", "n": n}
+NC5 = {"k": "numcards", "from": 0, "to": 5}
+_add26(L, {
+    "prereq": [
+        _S(["Put a counter on each duck.", "Move each counter as you count: 1, 2, 3."], ["Point to each duck.", "Tick each one as you count."],
+           "“One number for each duck. The last number is how many: 3.”", [{"k": "objects", "kind": "fish", "n": 3, "color": "yellow"}, FG(3)]),
+        _S(["Hold up number cards 2, 0, 4.", "Show a closed hand: 0 means none."], ["Point to each card and say its name.", "Find the round 0."],
+           "“0 means none. This is the numeral 0.”", [NC5, FG(0)]),
+    ],
+    "ido": [
+        _S(["Hold up 4 fingers.", "Put 4 counters on a five frame.", "Hold up the 4 card next to them."], ["Point to the 4 fingers, the 4 counters, the 4 card.", "Count each: 4."],
+           "“Fingers, counters and the card all show 4.”", [FG(4), TF5(4), NC5]),
+        _S(["Take every counter off the five frame.", "Show a closed hand.", "Hold up the 0 card."], ["Point to each empty box.", "No counters: 0."],
+           "“Nothing on the frame is 0. 0 means none.”", [TF5(0), FG(0)]),
+    ],
+    "wedo": [
+        _S(["Tip 2 cubes out of the bag.", "Count them: 1, 2.", "Show 2 fingers."], ["Point to each cube.", "Match 1 finger to each cube."],
+           "“2 cubes. I show 2 fingers. Same number.”", [{"k": "objects", "kind": "cube", "n": 2, "color": "red"}, FG(2)]),
+        _S(["Read the card: 3.", "Take 3 shells or counters from a pile.", "Count them: 1, 2, 3. Stop."], ["Point to each shell.", "Count and stop at 3."],
+           "“The card says 3, so I take 3 and stop.”", [{"k": "counters", "n": 3, "color": "yellow"}, {"k": "numbertrack", "from": 0, "to": 5, "marker": 3}]),
+        _S(["Put 5 counters on a five frame: full.", "Take 3 off: 2 left.", "Take 2 off: empty, 0."], ["Point to the full frame: 5.", "Then 2. Then empty: 0."],
+           "“5 is full. 2 is 2 counters. 0 is empty.”", [TF5(5), TF5(2), TF5(0)]),
+    ],
+    "youdo": [
+        _S(["Put 3 counters on a five frame.", "Start at the first box.", "Count: 1, 2, 3. Stop."], ["Draw a counter in the first box.", "Draw 2 more. Count: 3."],
+           "“3 counters in 3 boxes. 2 boxes are empty.”", [TF5(3)]),
+        _S(["Put 2 counters on a five frame.", "Show 5 fingers.", "Count each and find the card."], ["Point to each counter: 2.", "Point to each finger: 5. Draw the lines."],
+           "“2 counters match 2. 5 fingers match 5.”", [TF5(2), FG(5)]),
+        _S(["Show an empty five frame, 1 finger and 2 dots.", "Count each one."], ["Point to each picture.", "Find the one with none: the empty frame."],
+           "“0 means none. The empty frame shows 0.”", [TF5(0), FG(1), {"k": "dotcards", "n": 2}]),
+        _S(["Put 4 counters in a line.", "Draw 1 circle for each counter.", "Count: 4."], ["Draw 1 circle at a time.", "Count as you draw. Stop at 4."],
+           "“Count as you draw. Stop at 4.”", [{"k": "counters", "n": 4, "color": "red"}, TF5(4)]),
+    ],
+    "exit": [
+        _S(["Put a counter on each apple.", "Count: 1, 2, 3.", "Find the 3 card."], ["Point to each apple.", "Circle the 3."],
+           "“3 apples. The numeral 3 says how many.”", [{"k": "objects", "kind": "apple", "n": 3}, NC5]),
+    ],
+})
+
+L["warm4_guides"] = [
+    _gd26(intro="In this box we find the next number.", steps=["Say 2, 3, 4.", "Say the next number.", "Say 5."],
+          point="Counting goes up by 1 each time. After 4 comes 5.", ell="Frame: “After 4 comes 5.”", tier2="Step along a floor number track.",
+          watch="Saying 3. Response: “Count on: 2, 3, 4, ...?”", tools=[{"k": "numbertrack", "from": 1, "to": 5, "hide": [5], "marker": 4}],
+          support=_S(["Show 4 fingers.", "Put up 1 more: 5."], ["Point to 2, 3, 4 on the track.", "Step 1 box along: 5."],
+                     "“The next number is 1 more: 5.”", [{"k": "numbertrack", "from": 1, "to": 5, "hide": [5], "marker": 4}, FG(4)])),
+    _gd26(intro="In this box we find the square.", steps=["Look at the 3 shapes.", "Find 4 sides, all the same.", "Circle the square."],
+          point="A square has 4 straight sides that are the same length.", ell="Frame: “This is a square.”", tier2="Trace each shape with a finger. Count the sides.",
+          watch="Circling the tall rectangle. Response: “Are all 4 sides the same?”",
+          tools=[{"k": "shapes2d", "shapes": ["rectangle", "square", "triangle"], "hideNames": True}],
+          support=_S(["Hold a long rectangle, a square and a triangle block.", "Run a finger along each side."], ["Point to each side of the square.", "4 sides, all the same."],
+                     "“4 sides, all the same: a square.”", [{"k": "shapes2d", "shapes": ["rectangle", "square", "triangle"], "show": ["sides"]}])),
+    _gd26(intro="In this box we find the heavier one.", steps=["Look at the balance.", "Find the side that is down.", "Circle the brick."],
+          point="The heavier thing pushes its side down.", ell="Frame: “The brick is heavier.”", tier2="Hold a brick and a feather, one in each hand.",
+          watch="Circling the feather. Response: “Which side is down? Down is heavier.”",
+          tools=[{"k": "scale", "mode": "balance", "left": ["cube", "cube", "cube"], "right": ["leaf"]}],
+          support=_S(["Put 3 cubes on one pan and a leaf on the other.", "Watch the cube side go down."], ["Point to the low side: heavier.", "Circle what is on it."],
+                     "“Down is heavier.”", [{"k": "scale", "mode": "balance", "left": ["cube", "cube", "cube"], "right": ["leaf"]}])),
+    _gd26(intro="In this box we see how many dots without counting.", steps=["Look at the dots for a moment.", "See the pattern: like a dice.", "Say 5."],
+          point="We know some dot patterns at once, like the 5 on a dice.", ell="Frame: “I see 5.”", tier2="Flash a 5 dice card again and again.",
+          watch="Counting 1 by 1. Response: “Look at the pattern. Where have you seen it?”", tools=[{"k": "dotcards", "n": 5, "flash": 1.5}],
+          support=_S(["Show a dice with 5 face up.", "Cover it, then show it again quickly."], ["Point to the 4 corners and the middle.", "4 and 1 more: 5."],
+                     "“4 corners and 1 in the middle make 5.”", [{"k": "dotcards", "n": 5, "flash": 1.5}, {"k": "dice", "n": 1, "value": 5}])),
+]

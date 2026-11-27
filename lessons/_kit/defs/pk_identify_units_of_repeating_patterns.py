@@ -139,73 +139,159 @@ attach(L, {
     "prereq": [
         _gd(intro="In this problem we find what comes next. Red, blue, red, blue, red.",
             steps=["Point and say: red, blue, red, blue, red.", "Say what comes after red.", "Circle the blue counter."],
-            tools=[CNT, PM], point="The part red, blue repeats, so after red comes blue.", ell="Frame: “Blue comes next.”",
+            tools=[{"k": "patternmaker", "pattern": "AB", "items": "colors", "repeats": 2, "blanks": 2}], point="The part red, blue repeats, so after red comes blue.", ell="Frame: “Blue comes next.”",
             tier2="Build it with real red and blue counters.", watch="Circling red. Response: “Say it with me. After red comes ...? Blue, every time.”",
             stuck="Gate: if a child cannot continue, copy the pattern with real counters under the model.", say="“What comes next? How do you know?”"),
         _gd(intro="In this problem we find the small shell.",
             steps=["Look at both shells.", "Show big with your arms.", "Circle the small one."],
-            tools=[OBJ], point="Big and small: put them side by side; the small one takes up less space.", ell="Gesture: arms wide for big, hands close for small.",
+            tools=[{"k": "objects", "items": [{"kind": "ball", "n": 1, "color": "blue"}, {"kind": "ball", "n": 1, "color": "blue", "size": "small"}]}], point="Big and small: put them side by side; the small one takes up less space.", ell="Gesture: arms wide for big, hands close for small.",
             tier2="Hold a big and a small real shell.", watch="Circling the big one. Response: “Show me small with your hands. Which one?”", say="“Which one is small? How do you know?”"),
     ],
     "ido": [
         _gd(intro="In this problem we find the repeat in a button pattern.",
             steps=["Point and say: pink, yellow, blue ...", "Find where pink comes again.", "Pull out pink, yellow, blue.", "Check the next 3 match.", "Say: “The repeat is pink, yellow, blue.”"],
-            tools=[OBJ, PM], point="A pattern is one repeat again and again. The repeat is pink, yellow, blue: then it starts again.", say="“What is the repeat? How do you know where it stops?”",
+            tools=[{"k": "patternmaker", "pattern": "ABC", "items": "colors", "repeats": 3, "blanks": 0}], point="A pattern is one repeat again and again. The repeat is pink, yellow, blue: then it starts again.", say="“What is the repeat? How do you know where it stops?”",
             student="“This is a pink, yellow, blue pattern. The repeat is pink, yellow, blue.”",
             ell="Point to each button as you say its color.", tier2="Use real buttons; move each repeat into a bowl.",
             watch="Pulling out only pink, yellow. Response: “Does the next one start with blue? No, pink. So blue is in the repeat.”"),
         _gd(intro="In this problem the acorns change size. What is the repeat?",
             steps=["Say: big, small, big, small.", "Pull out big, small.", "Check the next 2 match.", "Say: “The repeat is big, small.”"],
-            tools=[OBJ], point="A pattern can repeat by size, not color: big, small, big, small.", say="“What changes? What is the repeat?”", student="“The repeat is big acorn, small acorn.”",
+            tools=[{"k": "objects", "items": [{"kind": "ball", "n": 4, "color": "blue"}, {"kind": "ball", "n": 4, "color": "blue", "size": "small"}]}, {"k": "patternmaker", "pattern": "AB", "items": "shape", "repeats": 4, "blanks": 0}], point="A pattern can repeat by size, not color: big, small, big, small.", say="“What changes? What is the repeat?”", student="“The repeat is big acorn, small acorn.”",
             ell="Arms wide: big. Hands close: small.", tier2="Big and small real objects (2 sizes of ball).",
             watch="Saying there is no pattern. Response: “Same color. Look at the size: big, small, again and again.”"),
     ],
     "wedo": [
         _gd(intro="In this problem we pull out the fruit repeat.",
             steps=["Chant: apple, banana, pear ...", "Move one repeat down.", "Move the next one down. Do they match?", "Say the repeat."],
-            tools=[OBJ, PM], point="Pull out a repeat of 3: it ends just before apple comes again.", say="“Does the next one match? So where does the repeat end?”", student="“The repeat is apple, banana, pear.”",
+            tools=[{"k": "patternmaker", "pattern": "ABC", "items": "objects", "repeats": 3, "blanks": 0}], point="Pull out a repeat of 3: it ends just before apple comes again.", say="“Does the next one match? So where does the repeat end?”", student="“The repeat is apple, banana, pear.”",
             ell="Hold up each fruit card as you say it.", tier2="Real fruit or fruit cards to move.",
             watch="Moving apple, banana only. Response: “Look: pear is next, not apple. The repeat is 3 fruits.”"),
         _gd(intro="In this problem we do a movement pattern.",
             steps=["Do it: clap, clap, jump.", "Stop. Say the repeat.", "Do the repeat 3 times."],
-            tools=[{"k": "patternmaker"}], point="Hear and feel the repeat: clap, clap, jump, then it starts again.", say="“What is the repeat? How do you know?”", student="“Clap, clap, jump.”",
+            tools=[{"k": "patternmaker", "pattern": "AAB", "items": "colors", "repeats": 2, "blanks": 0}], point="Hear and feel the repeat: clap, clap, jump, then it starts again.", say="“What is the repeat? How do you know?”", student="“Clap, clap, jump.”",
             ell="Say each action as you do it.", tier2="Hold the child's hands for the claps.",
             watch="Saying clap, jump. Response: “Count the claps with me: 1, 2. Then jump.”"),
         _gd(intro="In this problem we snap the cube train into repeats.",
             steps=["Say: red, yellow, yellow ...", "Snap off red, yellow, yellow.", "Snap off the next one.", "Lay them side by side: the same."],
-            tools=[CUBE], point="Each repeat is the same: red, yellow, yellow every time.", say="“Are they all the same? How do you know?”", student="“The repeat is red, yellow, yellow.”",
+            tools=[{"k": "patternmaker", "pattern": "ABB", "items": "colors", "repeats": 3, "blanks": 0}], point="Each repeat is the same: red, yellow, yellow every time.", say="“Are they all the same? How do you know?”", student="“The repeat is red, yellow, yellow.”",
             ell="Frame: “The repeat is ___.”", tier2="Build one repeat with the child, then they copy it.",
             watch="Snapping off 2 cubes. Response: “Is the next cube red? No, yellow. So it is still in the repeat.”"),
         _gd(intro="In this problem we listen. Where does it start again?",
             steps=["Play: drum, bell, bell.", "Point to where drum comes again.", "Loop the repeat with your finger.", "Say the repeat."],
-            tools=[PM], point="The repeat starts again when the first sound comes back: drum.", say="“Where does it start again? How do you know?”", student="“The repeat is drum, bell, bell.”",
+            tools=[{"k": "patternmaker", "pattern": "ABB", "items": "colors", "repeats": 3, "blanks": 0}], point="The repeat starts again when the first sound comes back: drum.", say="“Where does it start again? How do you know?”", student="“The repeat is drum, bell, bell.”",
             ell="Play each sound as you say it.", tier2="A real drum and bell; child plays one repeat.",
             watch="Looping drum, bell. Response: “Listen: drum, bell, bell. Then drum again. That is where it starts again.”"),
     ],
     "youdo": [
         _gd(intro="In this problem we find the repeat: stone, shell.",
             steps=["Say: stone, shell, stone, shell.", "Look at the 2 cards.", "Circle the card that matches the repeat."],
-            tools=[OBJ], point="The repeat is the part that goes again and again: stone, shell.", ell="Frame: “The repeat is stone, shell.”", tier2="Real stones and shells to match.",
+            tools=[{"k": "patternmaker", "pattern": "AB", "items": "objects", "repeats": 2, "blanks": 0}], point="The repeat is the part that goes again and again: stone, shell.", ell="Frame: “The repeat is stone, shell.”", tier2="Real stones and shells to match.",
             tell="“Say the pattern first.”", watch="Circling stone, stone. Response: “Is there stone, stone in the pattern? Read it.”"),
         _gd(intro="In this problem we circle 1 repeat in the tower.",
             steps=["Start at the top. Say: yellow, yellow, green ...", "Find where yellow starts again.", "Draw a loop around yellow, yellow, green."],
-            tools=[CUBE, PM], point="One whole repeat ends just before it starts again: yellow, yellow, green.", ell="Frame: “The repeat is yellow, yellow, green.”", tier2="Build the tower with real cubes; snap off the repeat.",
+            tools=[{"k": "patternmaker", "pattern": "AAB", "items": "colors", "repeats": 2, "blanks": 0}], point="One whole repeat ends just before it starts again: yellow, yellow, green.", ell="Frame: “The repeat is yellow, yellow, green.”", tier2="Build the tower with real cubes; snap off the repeat.",
             tell="“Stop when it starts again.”", watch="Looping 2 cubes. Response: “Is the green cube in your loop? The repeat stops before the next yellow, yellow.”"),
         _gd(intro="In this problem we color the repeat 2 times.",
             steps=["Say: green, red, blue.", "Color the first box: green, red, blue.", "Color the next box the same."],
-            tools=[CUBE, PM], point="★★ Each repeat is the same, so both boxes match: green, red, blue.", ell="Say each color as you color.", tier2="Build it with cubes first.",
+            tools=[{"k": "patternmaker", "pattern": "ABC", "items": "colors", "repeats": 2, "blanks": 3}], point="★★ Each repeat is the same, so both boxes match: green, red, blue.", ell="Say each color as you color.", tier2="Build it with cubes first.",
             tell="“Both boxes are the same.”", watch="Colors out of order. Response: “Look at the train. What is first? Each repeat is the same.”"),
         _gd(intro="In this problem we draw the repeat: big ball, small ball.",
             steps=["Say: big, small, big, small.", "Draw a big ball.", "Draw a small ball."],
-            tools=[OBJ], point="★★★ A size repeat: big, then small. The sizes must look different.", ell="Arms wide: big. Hands close: small.", tier2="Trace around a big and a small real ball.",
+            tools=[{"k": "objects", "items": [{"kind": "ball", "n": 3, "color": "blue"}, {"kind": "ball", "n": 3, "color": "blue", "size": "small"}]}], point="★★★ A size repeat: big, then small. The sizes must look different.", ell="Arms wide: big. Hands close: small.", tier2="Trace around a big and a small real ball.",
             tell="“Draw big first, then small.”", watch="Two balls the same size. Response: “Which one is small? Make one big and one small.”",
             reveals="Sees size as the repeat. Skip if overloaded."),
     ],
     "exit": [
         _gd(intro="In this problem we show the repeat: red, blue, blue.",
             steps=["Say the pattern.", "Snap off or color one repeat.", "Say: “The repeat is red, blue, blue.”"],
-            tools=[CUBE], point="Pull out the repeat and say it; it ends just before the repeat starts again.",
+            tools=[{"k": "patternmaker", "pattern": "ABB", "items": "colors", "repeats": 3, "blanks": 0}], point="Pull out the repeat and say it; it ends just before the repeat starts again.",
             reveals="Pulls out a whole repeat and says it. Note who pulls out only red, blue.",
             ell="Frame: “The repeat is ___.”", tier2="Allow real cubes.", watch="Pulling out red, blue. Note it; do not correct during the exit ticket."),
     ],
 })
+
+
+# ---- qw7 (26 Nov additions): Visual / concrete support card on every problem; warm4_guides
+from lessons import _gd as _gd26
+
+
+def _S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _add26(L, cards):
+    for sec, lst in cards.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, sup in zip(L[sec], lst):
+            p["guide"] = str(p.get("guide", "")) + _gd26(support=sup)
+
+
+_PM = lambda pat, rep, bl, items="colors": {"k": "patternmaker", "pattern": pat, "items": items, "repeats": rep, "blanks": bl}
+_BS = lambda n: {"k": "objects", "items": [{"kind": "ball", "n": n, "color": "blue"}, {"kind": "ball", "n": n, "color": "blue", "size": "small"}]}
+_add26(L, {
+    "prereq": [
+        _S(["Lay real counters: red, blue, red, blue, red.", "Say the colors. Add the next one."], ["Point to each counter and say its color.", "Circle the color that comes after red."],
+           "“After red comes blue, every time.”", [_PM("AB", 2, 2)]),
+        _S(["Hold a big shell and a small shell.", "Which one fits in your closed hand?"], ["Point to each shell.", "Circle the one that takes up less space."],
+           "“This shell is small.”", [_BS(1)]),
+    ],
+    "ido": [
+        _S(["Lay buttons: pink, yellow, blue, 3 times.", "Pull the first 3 down into a box.", "Pull the next 3 down. Do they match?"], ["Point and say each color.", "Loop each pink, yellow, blue."],
+           "“Pink, yellow, blue. Then it goes again.”", [_PM("ABC", 3, 0)]),
+        _S(["Lay big and small balls: big, small, big, small.", "Pull out big, small."], ["Point: big, small, big, small.", "Loop each big, small."],
+           "“Same color. The size changes: big, small.”", [_BS(4)]),
+    ],
+    "wedo": [
+        _S(["Lay fruit cards: apple, banana, pear, 3 times.", "Move one repeat down. Move the next. Match?"], ["Point and say each fruit.", "Loop each apple, banana, pear."],
+           "“Apple, banana, pear. Then apple again.”", [_PM("ABC", 3, 0, "objects")]),
+        _S(["Do it: clap, clap, jump.", "Put down cubes: red, red, blue for each repeat."], ["Point to each card and say it.", "Loop clap, clap, jump."],
+           "“Clap, clap, jump. Now again!”", [_PM("AAB", 2, 0)]),
+        _S(["Build a cube train: red, yellow, yellow, 3 times.", "Snap off each repeat.", "Lay the 3 side by side."], ["Loop each red, yellow, yellow.", "Count the loops: 3."],
+           "“3 repeats. They are all the same.”", [_PM("ABB", 3, 0)]),
+        _S(["Play a drum and a bell: drum, bell, bell.", "Put down a cube for each sound."], ["Point to each picture as you play.", "Point to the next drum: it starts again."],
+           "“Drum, bell, bell. Then drum again.”", [_PM("ABB", 3, 0)]),
+    ],
+    "youdo": [
+        _S(["Lay real stones and shells: stone, shell, stone, shell.", "Put the first 2 next to each card."], ["Say the pattern.", "Circle the card that matches: stone, shell."],
+           "“The repeat is stone, shell.”", [_PM("AB", 2, 0, "objects")]),
+        _S(["Build the tower: yellow, yellow, green, yellow, yellow, green.", "Snap off the top 3."], ["Start at the top. Say each color.", "Loop the first yellow, yellow, green."],
+           "“Yellow, yellow, green. Then it starts again.”", [_PM("AAB", 2, 0)]),
+        _S(["Build green, red, blue with cubes.", "Build it again. Lay both on the boxes."], ["Color the first box: green, red, blue.", "Color the next box the same."],
+           "“Each repeat is the same: green, red, blue.”", [_PM("ABC", 2, 3)]),
+        _S(["Trace around a big ball, then a small ball.", "Say: big, small."], ["Draw a big ball in the top box.", "Draw a small ball in the next box."],
+           "“Big, small. That is the repeat.”", [_BS(3)]),
+    ],
+    "exit": [
+        _S(["Build red, blue, blue, 3 times.", "Snap off one repeat."], ["Point and say each color.", "Color the box: red, blue, blue."],
+           "“The repeat is red, blue, blue.”", [_PM("ABB", 3, 0)]),
+    ],
+})
+
+L["warm4_guides"] = [
+    _gd26(intro="In this box we count the dots.", steps=["Touch each dot.", "Count: 1, 2, 3, 4, 5.", "Say: “5.”"],
+          point="Touch each dot once. The last number we say is how many.", ell="Frame: “There are 5 dots.”", tier2="Put a counter on each dot.",
+          watch="Counting a dot twice. Response: “One touch, one number.”",
+          tools=[{"k": "dotcards", "n": 5, "layout": "dice"}],
+          support=_S(["Put a counter on each dot.", "Move them and count: 1 to 5."], ["Point to each dot and count.", "Show 5 fingers to match."],
+                     "“5 dots. 5 fingers. The same.”", [{"k": "dotcards", "n": 5, "layout": "dice"}, {"k": "fingers", "n": 5}])),
+    _gd26(intro="In this box we find the longer pencil.", steps=["Look at the 2 pencils.", "Line up the ends.", "Circle the longer one."],
+          point="Line up the ends. The longer one goes further.", ell="Frame: “This pencil is longer.”", tier2="Lay 2 real pencils side by side.",
+          watch="Not looking at the ends. Response: “Start at the same line. Which one goes further?”",
+          tools=[{"k": "unitmeasure", "mode": "length", "items": [{"name": "top pencil", "len": 9, "color": "orange"}, {"name": "bottom pencil", "len": 5, "color": "blue"}], "unit": "cubes"}],
+          support=_S(["Lay a long and a short pencil on the table.", "Line up the ends on one side.", "Which one sticks out?"], ["Draw a line at the start of both pencils.", "Circle the one that goes further."],
+                     "“The ends line up. This one goes further. It is longer.”", [{"k": "unitmeasure", "mode": "length", "items": [{"name": "top pencil", "len": 9, "color": "orange"}, {"name": "bottom pencil", "len": 5, "color": "blue"}], "unit": "cubes"}])),
+    _gd26(intro="In this box we find the fair share.", steps=["Count the dates on each plate.", "Top: 3 and 3. Bottom: 4 and 2.", "Circle the plates that are the same."],
+          point="A fair share means each plate has the same amount.", ell="Frame: “It is fair. They both have 3.”", tier2="Share 6 real counters onto 2 plates.",
+          watch="Circling the bottom plates. Response: “Count each plate. Are they the same?”",
+          tools=[{"k": "counters", "n": 6, "color": "red", "rows": 3}],
+          support=_S(["Share 6 counters onto 2 plates: 1 for you, 1 for you.", "Count each plate: 3 and 3."], ["Count the dates on each plate.", "Circle the 2 plates with the same."],
+                     "“3 and 3. It is fair.”", [{"k": "counters", "n": 6, "color": "red", "rows": 3}])),
+    _gd26(intro="In this box we find the shape with 4 sides.", steps=["Look at each shape.", "Count the sides.", "Circle the square."],
+          point="Count the straight sides: the square has 4.", ell="Frame: “The square has 4 sides.”", tier2="Trace each real shape tile.",
+          watch="Circling the triangle. Response: “Count its sides: 3. We need 4.”",
+          tools=[{"k": "shapes2d", "shapes": ["circle", "triangle", "square"], "show": ["sides"]}],
+          support=_S(["Hold each shape tile.", "Put a sticker on each side and count."], ["Count the sides of each shape.", "Circle the one with 4."],
+                     "“1, 2, 3, 4. The square has 4 sides.”", [{"k": "shapes2d", "shapes": ["circle", "triangle", "square"], "show": ["sides"]}])),
+]

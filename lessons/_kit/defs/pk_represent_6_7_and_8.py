@@ -193,3 +193,77 @@ attach(L,
             watch="Filling randomly. Note it; do not correct during the exit ticket."),
     ],
 )
+
+# ---- qw7 b18 (26 Nov additions): Visual / concrete support card on every problem; warm4_guides with tools
+from lessons import _gd as _gd26
+
+
+def _S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _add26(L, cards):
+    for sec, lst in cards.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, sup in zip(L[sec], lst):
+            p["guide"] = str(p.get("guide", "")) + _gd26(support=sup)
+
+
+TFn = lambda n: {"k": "tenframe", "count": n, "frames": 1}
+DC = lambda n, lay="dice", **k: {"k": "dotcards", "n": n, "layout": lay, **k}
+
+
+def _tf(n):
+    """support card: put the dots on a ten frame, 5 first."""
+    m = n - 5
+    return _S([f"Put a counter on each dot: {n}.", "Move them to the ten frame. Fill the top row first: 5.", f"Put the rest below: {m}."],
+              ["Point to the full top row: 5.", f"Count on below: {', '.join(str(5 + i) for i in range(1, m + 1))}."],
+              f"“The full row is 5, so we count on: 5 and {m} more is {n}.”", [TFn(n), {"k": "fingers", "n": n}])
+
+
+_add26(L, {
+    "prereq": [
+        _S(["Put a counter on each car.", "Move each counter as you count: 1 to 7."], ["Point to each car.", "Count the top row: 4. Count on: 5, 6, 7."],
+           "“One number for each car. The last number is how many: 7.”", [{"k": "objects", "kind": "car", "n": 7}, TFn(7)]),
+        _S(["Fill one row of a ten frame with 5 counters.", "Cover it. Show it fast. Say how many."], ["Point to the row: all 5 boxes full.", "A full row is 5."],
+           "“A full row is 5. We do not need to count.”", [{"k": "tenframe", "count": 5, "frames": 1}, DC(5, "frame", flash=1.5)]),
+    ],
+    "ido": [_tf(6), _tf(8)],
+    "wedo": [_tf(7), _tf(7), _tf(8), _tf(6)],
+    "youdo": [
+        _S(["Put 6 counters on a ten frame: 5 on top, 1 below.", "Say 5, then count on: 6.", "Find the 6 card."], ["Point to the full row: 5.", "1 more: 6. Circle 6."],
+           "“5 and 1 more is 6.”", [TFn(6), {"k": "numcards", "from": 6, "to": 8}]),
+        _S(["Put 5 counters in the top row.", "Put 2 more below.", "Count: 5, 6, 7."], ["Color the top row: 5.", "Color 2 below: 6, 7."],
+           "“Top row first: 5. Then 2 more: 7.”", [TFn(7)]),
+        _S(["Put counters on each plate's dots.", "Move each set to a ten frame, top row first.", "Match the frames that look the same."], ["Count each plate: 8 and 6.", "Find the ten frame with 5 and 3, then 5 and 1."],
+           "“8 is 5 and 3 more. 6 is 5 and 1 more.”", [TFn(8), TFn(6)]),
+        _S(["Put 6 counters on a ten frame.", "Add counters and count on: 7, 8. Stop."], ["Point to 6 counters.", "Draw 1 more: 7. Draw 1 more: 8."],
+           "“6 and 2 more is 8: 5 on top and 3 below.”", [TFn(6), TFn(8)]),
+    ],
+    "exit": [_tf(7)],
+})
+
+L["warm4_guides"] = [
+    _gd26(intro="In this box we count dots.", steps=["Touch each dot once.", "Say one number for each dot.", "Say the last number: 5."],
+          point="The last number we say tells how many: 5.", ell="Frame: “There are 5 dots.”", tier2="Put a counter on each dot as you count.",
+          watch="Counting the middle dot twice. Response: “Touch each dot once.”", tools=[DC(5)],
+          support=_S(["Put a counter on each dot.", "Move each counter as you count: 1 to 5."], ["Point to each dot.", "4 corners and 1 in the middle: 5."],
+                     "“The last number is how many: 5.”", [DC(5), {"k": "fingers", "n": 5}])),
+    _gd26(intro="In this box we find the one that holds more.", steps=["Look at the egg cup and the jug.", "Which is bigger inside?", "Circle the jug."],
+          point="A bigger container holds more water.", ell="Frame: “The jug holds more.”", tier2="Pour water from a full egg cup into a jug: the jug is not full.",
+          watch="Circling the egg cup. Response: “Which one can we pour more water into?”", tools=[{"k": "jug", "scale": False, "jugs": [0.9, 0.2]}],
+          support=_S(["Fill an egg cup with water.", "Pour it into a jug. The jug is not full.", "The jug holds more."], ["Point to the small egg cup.", "Point to the big jug."],
+                     "“The jug holds more water.”", [{"k": "jug", "scale": False, "jugs": [0.9, 0.2]}])),
+    _gd26(intro="In this box we find the heavier one.", steps=["Look at the balance.", "Find the side that is down.", "Circle the bucket."],
+          point="The heavier thing pushes its side down.", ell="Frame: “The bucket is heavier.”", tier2="Hold a bucket of sand and a feather.",
+          watch="Circling the feather. Response: “Which side is down? Down is heavier.”", tools=[{"k": "scale", "mode": "balance", "left": ["cup", "cup", "cup"], "right": ["leaf"]}],
+          support=_S(["Put 3 cups of sand on one pan and a leaf on the other.", "Watch the cup side go down."], ["Point to the low side: heavier.", "Circle what is on it."],
+                     "“Down is heavier.”", [{"k": "scale", "mode": "balance", "left": ["cup", "cup", "cup"], "right": ["leaf"]}])),
+    _gd26(intro="In this box we find the circle.", steps=["Look at the 3 shapes.", "Find the round one with no corners.", "Circle the circle."],
+          point="A circle is round. It has no straight sides and no corners.", ell="Frame: “This is a circle.”", tier2="Trace each shape with a finger.",
+          watch="Circling the square. Response: “Does it have corners?”", tools=[{"k": "shapes2d", "shapes": ["triangle", "square", "circle"], "hideNames": True}],
+          support=_S(["Hold a triangle, a square and a circle block.", "Run a finger round each. Feel for corners."], ["Trace the circle: round all the way."],
+                     "“Round, no corners: a circle.”", [{"k": "shapes2d", "shapes": ["triangle", "square", "circle"], "show": ["vertices"]}])),
+]

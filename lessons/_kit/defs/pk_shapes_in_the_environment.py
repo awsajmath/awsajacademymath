@@ -71,7 +71,7 @@ def _bunting(W=640, H=250, BW=430):
 
 L = dict(
     id="PK_Shapes_in_the_environment", warm_h=30, check_h=46,
-    tools=["timer", "counters", "cube"],
+    tools=["shapes2d", "objects", "counters"],
     grade="PK4",
     title="Shapes in the environment",
     ican="I can find circles and triangles around me.",
@@ -128,16 +128,16 @@ L = dict(
     ],
     youdo=[
         dict(stars=1, prompt="Circle the things that are circles.",
-             svg=_w(stack(side(frame(one("wheel", 96), pad=8), frame(one("cheese", 96), pad=8), gap=26),
-                          side(frame(one("button", 96), pad=8), frame(one("sailboat", 96), pad=8), gap=26), gap=26)),
+             svg=stack(side(frame(one("wheel", 84), pad=8), frame(one("cheese", 84), pad=8), gap=26),
+                       side(frame(one("button", 84), pad=8), frame(one("sailboat", 84), pad=8), gap=26), gap=26),
              a="the wheel and the button"),
-        dict(stars=1, prompt="Trace the triangles.", svg=_w(side(one("hat_trace", 150), one("sail_trace", 150), gap=30)),
+        dict(stars=1, prompt="Trace the triangles.", svg=_w(side(one("hat_trace", 120), one("sail_trace", 120), gap=24)),
              a="the hat and the sail traced along the dots"),
-        dict(stars=2, prompt="Match each one to its shape.", svg=match([one("orange", 96), one("tent", 96)], [one("triangle", 80, "white"), one("circle", 80, "white")], gap=50),
+        dict(stars=2, prompt="Match each one to its shape.", svg=match([one("orange", 64), one("tent", 64)], [one("triangle", 54, "white"), one("circle", 54, "white")], gap=30),
              a="orange to the circle, tent to the triangle"),
         dict(stars=3, prompt="Circle the one that is <b>not</b> a triangle.",
              svg=_w(stack(side(frame(one("tile", 96, "#f6d2e0"), pad=8), frame(one("cakeslice", 96), pad=8), gap=26), side(frame(one("tile_down", 96, "#f6d2e0"), pad=8), gap=0), gap=26)),
-             a="the cake slice (one side is curved)"),
+             a="the cake slice (one side is curved)", extra=True),
     ],
     exit=[
         dict(wide=True, prompt="Point to a triangle. Point to a circle. Say: I can see a ___.", svg=_bunting(), work="",
@@ -175,10 +175,10 @@ L["guide"] = {
 L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Boxes 1 and 2 are easier. Boxes 3 and 4 are harder.",
                       tier2="Read every question aloud. Let children point before they draw. Help: build the pattern with real fruit and toys and say it together; hold a teddy and a balloon, one in each hand: “Which pulls your hand down?”")
 for p, g in zip(L["prereq"], [
-    _gd(point="A circle is round all the way, with no corners. Trace it to check.", say="“Which one is round all the way?”", ell="Show a real hoop and say “circle” together.",
+    _gd(intro='We find the circle.', steps=['Look at the 2 shapes.', 'Trace each one with a finger.', 'Color the one that is round all the way.'], tools=[{'k': 'shapes2d', 'shapes': ['triangle', 'circle']}], point="A circle is round all the way, with no corners. Trace it to check.", say="“Which one is round all the way?”", ell="Show a real hoop and say “circle” together.",
         tier2="Feel a real circle and a real triangle in a bag first; name each one.",
         watch="Coloring the triangle. Response: trace both shapes with a finger: “Which has corners?”"),
-    _gd(point="A triangle has 3 straight sides and 3 corners. Count the corners to check.", say="“Which one has 3 corners?”", ell="Frame: “This is a triangle.”",
+    _gd(intro='We find the triangle.', steps=['Look at the 3 shapes.', 'Count the corners of each one.', 'Circle the one with 3 corners.'], tools=[{'k': 'shapes2d', 'shapes': ['circle', 'circle', 'triangle'], 'show': ['vertices']}], point="A triangle has 3 straight sides and 3 corners. Count the corners to check.", say="“Which one has 3 corners?”", ell="Frame: “This is a triangle.”",
         tier2="Count the corners of a real triangle block, touching each one.",
         watch="Circling a circle because it is first. Response: “Look at all of them. Which has corners?”",
         stuck="Gate: if a child cannot name circle and triangle, hold and name real shapes before the lesson."),
@@ -188,43 +188,43 @@ L["learn_guide"] = _gd(point="A circle is round all the way. A triangle has 3 st
                        student="“I can see a circle / triangle.” Rehearse: choral, partner, on your own.",
                        tier2="Trace real shapes with a finger while saying the words.")
 for p, g in zip(L["ido"], [
-    _gd(point="The clock is a circle: round all the way, no corners.", say="“Trace it with me. Does it stop at a corner?”", student="“I can see a circle.”",
+    _gd(intro='This is our clock. What shape is it?', steps=['Trace round the edge of the clock.', 'Stop at a corner? No corners.', 'Say: “I can see a circle.”'], tools=[{'k': 'shapes2d', 'shapes': ['circle']}], point="The clock is a circle: round all the way, no corners.", say="“Trace it with me. Does it stop at a corner?”", student="“I can see a circle.”",
         ell="Draw a big circle in the air and say “circle”.", tier2="Trace a real clock or plate with a finger.",
         watch="Saying “round” but not “circle”. Response: “Round all the way. It is a circle. Say it with me.”"),
-    _gd(point="The sign is a triangle: 3 straight sides, 3 corners.", say="“Straight side, corner. How many corners?”", student="“I can see a triangle.”",
+    _gd(intro='This is a road sign. What shape is it?', steps=['Run a finger along a straight side.', 'Stop at the corner.', 'Count the corners: 1, 2, 3.', 'Say: “I can see a triangle.”'], tools=[{'k': 'shapes2d', 'shapes': ['triangle'], 'show': ['sides', 'vertices']}], point="The sign is a triangle: 3 straight sides, 3 corners.", say="“Straight side, corner. How many corners?”", student="“I can see a triangle.”",
         ell="Touch each corner and count: 1, 2, 3.", tier2="Count the corners of a triangle block first.",
         watch="Counting the same corner twice. Response: “Start here. Touch each corner once.”"),
 ]): p["guide"] = g
 for p, g in zip(L["wedo"], [
-    _gd(point="Look for round all the way (circle) or 3 straight sides (triangle). Count corners to check.", say="“What shapes can you see?”", student="“I can see a circle.” “I can see a triangle.”",
+    _gd(intro='Look at the street picture. What shapes can you see?', steps=['Find something round: the sun, the window.', 'Find something with 3 corners: the roof, the flag.', 'Trace each one.', 'Say: “I can see a ___.”'], tools=[{'k': 'shapes2d', 'shapes': ['circle', 'circle', 'triangle', 'triangle']}], point="Look for round all the way (circle) or 3 straight sides (triangle). Count corners to check.", say="“What shapes can you see?”", student="“I can see a circle.” “I can see a triangle.”",
         ell="Point and say the shape name together.", tier2="Forced choice: “Is the sun a circle or a triangle?”",
         watch="Naming the door or the house. Response: “Count its corners. 4. Is it a triangle? No.”"),
-    _gd(point="Some things are almost a circle. Bumpy or not round all the way means it is not a circle.", say="“Is it round all the way?”", student="“It is a circle.” “It is almost a circle.”",
+    _gd(intro='Here is a plate and a tree slice. Is each one a circle?', steps=['Trace the plate: round all the way.', 'Trace the tree slice: bumpy.', 'Say: circle, or almost a circle.'], tools=[{'k': 'shapes2d', 'shapes': ['circle', 'oval']}], point="Some things are almost a circle. Bumpy or not round all the way means it is not a circle.", say="“Is it round all the way?”", student="“It is a circle.” “It is almost a circle.”",
         ell="Teach “almost” with a hand: thumb up for yes, wobbly hand for almost.", tier2="Trace a real plate and a real leaf or stone.",
         watch="Calling the tree slice a circle. Response: “Trace it slowly. Is it bumpy?”"),
-    _gd(point="Sort by shape, not by what it is. Trace it and count the corners.", say="“Round all the way, or 3 straight sides?”", student="“It is a circle. It goes in this hoop.”",
+    _gd(intro='We sort things into a circle hoop and a triangle hoop.', steps=['Hold up one thing.', 'Trace its edge.', 'Round all the way, or 3 straight sides?', 'Put it in a hoop.'], tools=[{'k': 'shapes2d', 'shapes': ['circle', 'triangle', 'circle', 'triangle']}], point="Sort by shape, not by what it is. Trace it and count the corners.", say="“Round all the way, or 3 straight sides?”", student="“It is a circle. It goes in this hoop.”",
         ell="Hold up the shape card for each hoop while saying its name.", tier2="Sort 2 objects only, one of each.",
         watch="Putting the sandwich in the circle hoop because it is food. Response: “Trace it. Count the corners.”"),
-    _gd(point="A round object makes a circle print; a triangle block makes a triangle print.", say="“Which one made this print? How do you know?”",
+    _gd(intro='We pressed a lid and a block into dough. Which one made each print?', steps=["Look at the print's shape.", 'Look at each object.', 'Draw a line to the one with the same shape.'], tools=[{'k': 'shapes2d', 'shapes': ['circle', 'triangle']}], point="A round object makes a circle print; a triangle block makes a triangle print.", say="“Which one made this print? How do you know?”",
         student="“The lid made a circle.”", ell="Frame: “The ___ made a ___.”", tier2="Let the child press the objects into dough first.",
         watch="Matching by color. Response: “Look at the shape of the print. Round or 3 corners?”"),
 ]): p["guide"] = g
 for p, g in zip(L["youdo"], [
-    _gd(point="Round all the way, with no corners, is a circle. Trace the outside of each thing.", ell="Frame: “The wheel is a circle.”", tier2="Trace each picture with a finger first.",
-        steps="1. Look at each picture. 2. Trace its edge. 3. Round all the way? Circle it.", tell="“Round all the way is a circle.”",
+    _gd(intro='In this problem we find the things that are circles.', tools=[{'k': 'shapes2d', 'shapes': ['circle', 'triangle', 'circle', 'triangle']}], point="Round all the way, with no corners, is a circle. Trace the outside of each thing.", ell="Frame: “The wheel is a circle.”", tier2="Trace each picture with a finger first.",
+        steps=['Look at each picture.', 'Trace its edge.', 'Round all the way? Circle it.'], tell="“Round all the way is a circle.”",
         watch="Circling the cheese (has a round hole). Response: “Trace the outside. Does it have corners?”"),
-    _gd(point="Trace a triangle in a picture: 3 straight sides meet at 3 corners.", ell="Say “straight side, corner” as they trace.", tier2="Trace a triangle block on the table first.",
-        steps="1. Put your pencil on a dot at a corner. 2. Follow the dots to the next corner. 3. Do 3 sides. 4. Stop where you started.", tell="“3 straight sides, 3 corners.”",
+    _gd(intro='In this problem we trace 2 triangles.', tools=[{'k': 'shapes2d', 'shapes': ['triangle'], 'show': ['sides', 'vertices']}], point="Trace a triangle in a picture: 3 straight sides meet at 3 corners.", ell="Say “straight side, corner” as they trace.", tier2="Trace a triangle block on the table first.",
+        steps=['Put your pencil on a dot at a corner.', 'Follow the dots to the next corner.', 'Do 3 sides.', 'Stop where you started.'], tell="“3 straight sides, 3 corners.”",
         watch="Lifting the pencil and missing a side. Response: “Count your sides. Do you have 3?”"),
-    _gd(point="★★ The outside of each thing shows its shape. Trace it, then find the same shape.", ell="Frame: “The tent is a triangle.”", tier2="Hold a real orange and a triangle block.",
-        steps="1. Look at the orange. 2. Round or 3 corners? 3. Draw a line to that shape. 4. Do the tent.", tell="“Find the same shape.”",
+    _gd(intro='In this problem we match each thing to its shape.', tools=[{'k': 'shapes2d', 'shapes': ['circle', 'triangle']}], point="★★ The outside of each thing shows its shape. Trace it, then find the same shape.", ell="Frame: “The tent is a triangle.”", tier2="Hold a real orange and a triangle block.",
+        steps=['Look at the orange.', 'Round or 3 corners?', 'Draw a line to that shape.', 'Do the tent.'], tell="“Find the same shape.”",
         watch="Joining straight across. Response: “Is the orange a triangle? Find the circle.”"),
-    _gd(point="★★★ An almost triangle has a curved side. A triangle has 3 straight sides.", ell="Frame: “It is not a triangle. It has a curved side.”", tier2="Run a finger along each side: straight or curved?",
-        steps="1. Trace each shape. 2. Are all 3 sides straight? 3. Circle the one with a curved side.", tell="“A triangle has 3 straight sides.”",
+    _gd(intro='In this problem we find the one that is not a triangle.', tools=[{'k': 'shapes2d', 'shapes': ['triangle', {'name': 'triangle', 'rotate': 180}], 'show': ['sides']}], point="★★★ An almost triangle has a curved side. A triangle has 3 straight sides.", ell="Frame: “It is not a triangle. It has a curved side.”", tier2="Run a finger along each side: straight or curved?",
+        steps=['Trace each shape.', 'Are all 3 sides straight?', 'Circle the one with a curved side.'], tell="“A triangle has 3 straight sides.”",
         watch="Circling the upside-down triangle. Response: “Turn the page. It is still a triangle.”", reveals="Knows a triangle in any direction. Skip if overloaded."),
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [
-    _gd(point="Find a circle and a triangle in a picture and name them.", reveals="Points to a triangle flag and the round sign and names each. Note who points to the post or mixes up the names.",
+    _gd(intro='Look at the picture. Find a triangle and a circle.', steps=['Point to a triangle flag.', 'Point to the round sign.', 'Say: “I can see a triangle. I can see a circle.”'], tools=[{'k': 'shapes2d', 'shapes': ['triangle', 'circle']}], point="Find a circle and a triangle in a picture and name them.", reveals="Points to a triangle flag and the round sign and names each. Note who points to the post or mixes up the names.",
         ell="Frame: “I can see a ___.”", tier2="Allow the child to trace the shape before naming it.",
         watch="Pointing to the post as a triangle. Note it; do not correct during the exit ticket."),
 ]): p["guide"] = g
@@ -232,3 +232,82 @@ for p, g in zip(L["exit"], [
 # ---------- 4-box warm-up, 2x2, easy to hard (Tim, 24 Nov: PK uses 4 boxes like other grades) ----------
 from defs import _pk_w4 as w
 w.w4(L, [w.dots(3), w.old(L, 1, "last month"), w.old(L, 0, "last month"), w.one_more("apple", 2, [2, 3, 4], when="last week")])
+
+
+# ---- qw7 (26 Nov additions): Visual / concrete support card on every problem; warm4_guides
+def _S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _add26(L, cards):
+    for sec, lst in cards.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, sup in zip(L[sec], lst):
+            p["guide"] = str(p.get("guide", "")) + _gd(support=sup)
+
+
+_S2 = lambda *sh, **k: [{"k": "shapes2d", "shapes": list(sh), **k}]
+_add26(L, {
+    "prereq": [
+        _S(["Put a hoop and a triangle block in a feely bag.", "Feel each one: round, or corners?", "Pull out the round one: a circle."],
+           ["Trace each shape in the picture with a finger.", "Color the one with no corners."], "“A circle is round all the way. No corners.”", _S2("triangle", "circle")),
+        _S(["Hold a real triangle block.", "Touch each corner: 1, 2, 3."], ["Put a dot on each corner in the picture.", "Circle the shape with 3 dots."],
+           "“3 corners and 3 straight sides: a triangle.”", _S2("circle", "circle", "triangle", show=["vertices"])),
+    ],
+    "ido": [
+        _S(["Take the real clock (or a plate) off the wall.", "Run a finger round the edge, all the way back to the start."], ["Trace the clock picture, then the circle beside it.", "Same shape: no corners."],
+           "“Round all the way. It is a circle.”", _S2("circle")),
+        _S(["Hold a triangle block.", "Slide a finger along a side, stop at a corner. 3 times."], ["Trace the sign: side, corner, side, corner, side, corner.", "Count the corners: 3."],
+           "“3 straight sides, 3 corners: a triangle.”", _S2("triangle", show=["sides", "vertices"])),
+    ],
+    "wedo": [
+        _S(["Hold up a circle card and a triangle card.", "Hold each card over a part of the picture: the sun, the roof."], ["Trace the sun and the window: round.", "Trace the roof and the flag: 3 corners."],
+           "“Round all the way is a circle. 3 corners is a triangle.”", _S2("circle", "triangle")),
+        _S(["Trace a real paper plate with a finger.", "Trace a real leaf or stone: it goes in and out."], ["Trace the plate picture: smooth.", "Trace the tree slice: bumpy."],
+           "“Not round all the way, so it is almost a circle.”", _S2("circle", "oval")),
+        _S(["Put 2 hoops on the floor with a circle card and a triangle card.", "Trace a real jar lid, wheel, sandwich half, paper flag.", "Put each one in its hoop."], ["Point to each picture.", "Count its corners: 0 or 3.", "Point to its hoop."],
+           "“We sort by shape, not by what it is.”", _S2("circle", "triangle")),
+        _S(["Press a jar lid and a triangle block into dough.", "Lay each object on its print: it fits."], ["Trace each print.", "Find the object with the same shape. Draw a line."],
+           "“The lid is round, so it makes a circle print.”", _S2("circle", "triangle")),
+    ],
+    "youdo": [
+        _S(["Hold a real button and a toy wheel.", "Trace the edges: round all the way."], ["Trace the outside of each picture.", "Circle the ones with no corners."],
+           "“Trace the outside. Round all the way is a circle.”", _S2("circle", "triangle")),
+        _S(["Trace a triangle block on paper first.", "Say “side, corner” as you go."], ["Start at a corner dot.", "Follow the dots to the next corner, 3 times."],
+           "“3 straight sides meet at 3 corners.”", _S2("triangle", show=["sides", "vertices"])),
+        _S(["Hold a real orange. Trace round it.", "Put a triangle block beside a toy tent."], ["Trace the orange: round.", "Trace the tent: 3 corners. Draw the lines."],
+           "“The orange is round: a circle. The tent has 3 corners: a triangle.”", _S2("circle", "triangle")),
+        _S(["Turn a triangle block upside down: still a triangle.", "Run a finger along each side of each shape: straight or curved?"], ["Trace each shape.", "Circle the one with a curved side."],
+           "“A triangle has 3 straight sides, any way up.”", _S2("triangle", {"name": "triangle", "rotate": 180}, show=["sides"])),
+    ],
+    "exit": [
+        _S(["Hold a triangle block next to a flag.", "Hold a circle next to the sign."], ["Trace a flag: 3 corners.", "Trace the sign: round."],
+           "“I can see a triangle. I can see a circle.”", _S2("triangle", "circle")),
+    ],
+})
+
+_AP = {"k": "objects", "items": [{"kind": "apple", "n": 2}, {"kind": "apple", "n": 1, "color": "green"}]}
+L["warm4_guides"] = [
+    _gd(intro="In this box we count the dots.", steps=["Touch the first dot: 1.", "Touch each dot once: 2, 3.", "Say: “3.”"],
+        point="Each dot gets one number. The last number we say is how many.", ell="Count together: “1, 2, 3.”", tier2="Put a counter on each dot.",
+        watch="Touching a dot twice. Response: “One touch, one number.”", tools=[{"k": "dotcards", "n": 3}, {"k": "dice", "n": 1, "value": 3}],
+        support=_S(["Put a counter on each dot.", "Move them away as you count: 1, 2, 3."], ["Point to each dot.", "Say the last number: 3."],
+                   "“The last number tells how many: 3.”", [{"k": "dotcards", "n": 3}, {"k": "tenframe", "count": 3}])),
+    _gd(intro="In this box we find the heavier one.", steps=["Look at the scale.", "Which side is down?", "Circle the teddy."],
+        point="The heavier side pulls the scale down.", ell="Frame: “The teddy is heavier.”", tier2="Hold a teddy and a balloon, one in each hand.",
+        watch="Circling the balloon because it is up high. Response: “Which side went down?”", tools=[{"k": "scale", "mode": "balance", "left": ["teddy"], "right": ["ball"]}],
+        support=_S(["Hold a teddy in one hand, a balloon in the other.", "Which hand goes down?"], ["Point to the low side of the scale.", "Circle what is on it."],
+                   "“The teddy pulls its side down, so it is heavier.”", [{"k": "scale", "mode": "balance", "left": ["teddy"], "right": ["ball"]}])),
+    _gd(intro="In this box we say what comes next.", steps=["Read: apple, pear, apple, pear, apple.", "Say what comes next.", "Draw or say: pear."],
+        point="A pattern repeats the same part: apple, pear, again and again.", ell="Frame: “Next is pear.”", tier2="Lay real fruit in a line.",
+        watch="Saying apple. Response: “Read it with me: apple, pear, apple, pear, apple ... ?”", tools=[{"k": "patternmaker", "pattern": "AB", "items": "objects", "repeats": 2, "blanks": 2}],
+        support=_S(["Lay out real apples and pears: apple, pear, apple, pear, apple.", "Say the pattern. Add the next fruit."], ["Point and say each fruit.", "Draw the next one: a pear."],
+                   "“After apple comes pear.”", [{"k": "patternmaker", "pattern": "AB", "items": "objects", "repeats": 2, "blanks": 2}])),
+    _gd(intro="In this box we count 2 apples and 1 more.", steps=["Count the apples: 1, 2.", "1 more: 3.", "Circle 3."],
+        point="1 more is the next number when we count: after 2 comes 3.", ell="Frame: “2 and 1 more is 3.”", tier2="Use 3 real apples or counters.",
+        watch="Circling 2. Response: “Count the dashed apple too.”", tools=[_AP, {"k": "numbertrack", "from": 1, "to": 5, "marker": 2}],
+        support=_S(["Put 2 counters down. Add 1 more.", "Count them all: 1, 2, 3."], ["Point to each apple, the dashed one too.", "Circle the number you said last."],
+                   "“1 more than 2 is 3: the next number.”", [_AP, {"k": "numbertrack", "from": 1, "to": 5, "marker": 2}])),
+]

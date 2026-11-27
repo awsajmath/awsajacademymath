@@ -174,7 +174,7 @@ for p, g in zip(L["youdo"], [
         tell="“Look for none.”", watch="Circling the plate with 1 date. Response: “1 date is something. Zero is none.”"),
     _gd(intro="In this problem we match the same amount.",
         steps=["Count the fingers: 2.", "Draw a line to 2.", "Look at the empty card: 0.", "Draw a line to 0."],
-        tools=[{"k": "numbertrack", "from": 0, "to": 5}],
+        tools=[{"k": "fingers", "n": 2}, {"k": "dotcards", "n": 0}, {"k": "numcards", "from": 0, "to": 2}],
         point="★★ Match an amount to its numeral: count, then find the number.", ell="Frame: “I counted ___.”", tier2="Do the first line together.",
         tell="“Start at the dot.”", watch="Matching the empty card to 2. Response: “How many on the card? None: that is 0.”"),
     _gd(intro="In this problem we count the fish.",
@@ -187,7 +187,7 @@ for p, g in zip(L["youdo"], [
 for p, g in zip(L["exit"], [
     _gd(intro="Find the card that shows zero.",
         steps=["Count each card: 4, 0, 2.", "Circle the card with zero.", "Say which hoop: 0."],
-        tools=[{"k": "numbertrack", "from": 0, "to": 5}],
+        tools=[{"k": "dotcards", "n": 4}, {"k": "dotcards", "n": 0}, {"k": "fingers", "n": 2}],
         point="Find amounts 0 to 5 and spot zero: none.", reveals="Counts each card and sorts the blank card into 0.",
         ell="Frame: “I can see ___.”", tier2="Let the child touch each dot.",
         watch="Saying 1 for the blank card. Note it; do not correct during the exit ticket."),
@@ -197,3 +197,85 @@ for p, g in zip(L["exit"], [
 from defs import _pk_w4 as w
 _E = L["warm4"]
 w.w4(L, [_E[0], _E[1], w.shape_pick("square", ["circle", "square", "triangle"], "square", when="last month"), w.heavy("feather", "teddy", "right", when="last term")])
+
+# ---- qw7 b15 (26 Nov additions): pre-loaded tools + Visual / concrete support card on every problem; warm4_guides
+from lessons import _gd as _gd26
+
+
+def _S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _sup26(L, cards):
+    """cards: {section: [support or (tools, support), ...]}; puts tools first in a note that has none and adds the
+    support card at the end of each problem's note."""
+    for sec, lst in cards.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, c in zip(L[sec], lst):
+            tools, sup = c if isinstance(c, tuple) else (None, c)
+            g = str(p.get("guide", ""))
+            head = _gd26(tools=tools) if tools and "gtools" not in g else ""
+            p["guide"] = head + g + _gd26(support=sup)
+
+
+_sup26(L, {
+    "prereq": [
+        _S(["Show 3 cards: 2 dots, no dots, 4 dots.", "Touch the dots on each card and count.", "The card with nothing to touch is 0."], ["Point to each card: are there dots?", "Circle the empty card: 0."],
+           "“Nothing there: zero.”", [{"k": "dotcards", "n": 0}, {"k": "tenframe", "count": 0}]),
+        _S(["Hold up 3 fingers.", "Touch each one as you count: 1, 2, 3."], ["Draw 3 lines for the fingers.", "Tick each line as you count."],
+           "“The last number tells how many: 3.”", [{"k": "fingers", "n": 3, "hide": True}, {"k": "counters", "n": 3, "color": "red"}]),
+    ],
+    "ido": [
+        _S(["Put a counter on each dot.", "Move each one onto a five frame as you count: 1 to 5."], ["Tick each dot as you count.", "Show 5 fingers and the 5 card."],
+           "“5 dots, 5 counters, 5 fingers: I can see 5.”", [{"k": "dotcards", "n": 5}, {"k": "tenframe", "count": 5}, {"k": "fingers", "n": 5}]),
+        _S(["Put out 4 real strawberries (or red cubes).", "Move each one as you count: 1 to 4."], ["Tick each strawberry as you count.", "Find 4 on the number track."],
+           "“The last number tells how many: 4.”", [{"k": "tenframe", "count": 4}, {"k": "numbertrack", "from": 0, "to": 5, "marker": 4}]),
+    ],
+    "wedo": [
+        _S(["Put out a blank card, a 2 card, a fist and 3 fingers.", "For each one ask: is anything there?", "Put it in the 0 hoop or the not 0 hoop."], ["Point to each card and say how many.", "Draw a line to 0 or not 0."],
+           "“A blank card and a fist show nothing: 0.”", [{"k": "dotcards", "n": 0}, {"k": "fingers", "n": 0}, {"k": "fingers", "n": 3}]),
+        _S(["Throw 3 bean bags at a real bucket.", "Count the bags inside.", "If none land in, say: 0."], ["Point into each bucket and count.", "Write the number under each: 2 and 0."],
+           "“No bean bags in the bucket: zero.”", [{"k": "counters", "n": 2, "color": "red"}, {"k": "tenframe", "count": 0}]),
+        _S(["Give out a 3 card, a 3 dot card and 3 fingers.", "Put a counter on each dot and each finger: 3 each."], ["Count the dots: 3. Count the fingers: 3.", "Draw a line between the cards with 3."],
+           "“I counted 3. You have 3. The same amount.”", [{"k": "dotcards", "n": 3}, {"k": "fingers", "n": 3}, {"k": "numcards", "from": 0, "to": 5}]),
+    ],
+    "youdo": [
+        _S(["Put 2 real balls on the table.", "Touch and count: 1, 2.", "Find the card 2."], ["Tick each ball as you count.", "Circle 2."],
+           "“The last number tells how many: 2.”", [{"k": "objects", "kind": "ball", "n": 2}, {"k": "numcards", "from": 1, "to": 3}]),
+        _S(["Put 3 dates, 0 dates and 1 date on 3 real plates.", "Point to the plate with nothing on it."], ["Count the dates on each plate: 3, 0, 1.", "Circle the empty plate: 0."],
+           "“No dates on the plate: 0.”", [{"k": "tenframe", "count": 0}, {"k": "numcards", "from": 0, "to": 3}]),
+        _S(["Hold up 2 fingers, then a blank card.", "Count each: 2, and nothing: 0.", "Put each by its number card."], ["Count the fingers: 2.", "The blank card has nothing: 0. Draw the lines."],
+           "“2 fingers go with 2. Nothing goes with 0.”", [{"k": "fingers", "n": 2}, {"k": "dotcards", "n": 0}]),
+        _S(["Show an empty fish bowl (or a bowl with water and no toy fish).", "Ask: how many fish? None."], ["Look in the bowl: no fish to tick.", "Circle 0."],
+           "“There are no fish, so the number is 0.”", [{"k": "numbertrack", "from": 0, "to": 5, "marker": 0}, {"k": "numcards", "from": 0, "to": 2}]),
+    ],
+    "exit": [
+        _S(["Show a 4 dot card, a blank card and 2 fingers.", "Count each one: 4, nothing, 2."], ["Point to each card and say how many.", "Circle the one with nothing: 0."],
+           "“Nothing there: zero.”", [{"k": "dotcards", "n": 4}, {"k": "dotcards", "n": 0}, {"k": "fingers", "n": 2}]),
+    ],
+})
+
+L["warm4_guides"] = [
+    _gd26(intro="In this box we find the night picture.", steps=["Look at each picture.", "Find the moon and stars.", "Circle the night."],
+          point="At night the sky is dark: we see the moon and stars. In the day we see the sun.", ell="Frame: “It is night. I see the moon.”", tier2="Show a sun card and a moon card.",
+          watch="Circling the sun picture. Response: “Is the sky dark? Can you see the moon?”", tools=[{"k": "clock", "time": "8:00", "digital": False}],
+          support=_S(["Close the curtains and turn off the lights: dark like night.", "Open them: light like day."], ["Point to the sun in one picture, the moon in the other.", "Circle the moon: night."],
+                     "“The moon and stars come out at night.”", [{"k": "clock", "time": "8:00", "digital": False}])),
+    _gd26(intro="In this box we count the dots.", steps=["Touch each dot.", "Say one number for each dot.", "The last number is how many: 4."],
+          point="The last number we say tells how many: 4.", ell="Frame: “There are 4 dots.”", tier2="Put a counter on each dot as you count.",
+          watch="Counting a dot twice. Response: “Touch each dot once.”", tools=[{"k": "dotcards", "n": 4}],
+          support=_S(["Put a counter on each of the 4 dots.", "Move each one off as you count."], ["Draw the 4 dots.", "Tick each dot as you count."],
+                     "“The last number tells how many: 4.”", [{"k": "dotcards", "n": 4}, {"k": "tenframe", "count": 4}])),
+    _gd26(intro="In this box we find the square.", steps=["Look at the 3 shapes.", "Count the sides of each one.", "Circle the square: 4 sides the same."],
+          point="A square has 4 straight sides, all the same length.", ell="Frame: “This is a square.”", tier2="Trace each shape with a finger.",
+          watch="Circling the triangle. Response: “Count the sides: 3 or 4?”", tools=[{"k": "shapes2d", "shapes": ["circle", "square", "triangle"], "hideNames": True}],
+          support=_S(["Hold a circle, a square and a triangle block.", "Run a finger along each side and count."], ["Draw a square.", "Number its 4 sides."],
+                     "“4 sides, all the same: a square.”", [{"k": "shapes2d", "shapes": ["circle", "square", "triangle"], "show": ["sides"]}])),
+    _gd26(intro="In this box we find the heavier one.", steps=["Look at the balance.", "Find the side that is down.", "Circle the teddy."],
+          point="The heavier one pushes its side of the balance down.", ell="Frame: “The teddy is heavier.” Push a hand down for heavier.", tier2="Hold a feather in one hand and a teddy in the other.",
+          watch="Circling the feather, the side that is up. Response: “Heavy goes down.”", tools=[{"k": "scale", "mode": "balance", "left": ["leaf"], "right": ["teddy"]}],
+          support=_S(["Put a feather and a teddy on a real balance.", "Watch which side goes down: the teddy."], ["Point to the low side of the balance.", "Circle what is on it."],
+                     "“The heavier side goes down.”", [{"k": "scale", "mode": "balance", "left": ["leaf"], "right": ["teddy"]}])),
+]

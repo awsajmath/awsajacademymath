@@ -187,3 +187,89 @@ attach(L,
             watch="Stopping before the cup is full. Note it; do not correct during the exit ticket."),
     ],
 )
+
+# ---- qw7 b15 (26 Nov additions): pre-loaded tools + Visual / concrete support card on every problem; warm4_guides
+from lessons import _gd as _gd26
+
+
+def _S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _sup26(L, cards):
+    """cards: {section: [support or (tools, support), ...]}; puts tools first in a note that has none and adds the
+    support card at the end of each problem's note."""
+    for sec, lst in cards.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, c in zip(L[sec], lst):
+            tools, sup = c if isinstance(c, tuple) else (None, c)
+            g = str(p.get("guide", ""))
+            head = _gd26(tools=tools) if tools and "gtools" not in g else ""
+            p["guide"] = head + g + _gd26(support=sup)
+
+
+_J = lambda *lv: {"k": "jug", "scale": False, "jugs": list(lv)}
+_sup26(L, {
+    "prereq": [
+        ([_J(0, 1)], _S(["Pour water into a cup up to the top: full.", "Tip it out: empty."], ["Point to the top of each glass.", "Is the water at the top? Circle that glass."],
+                        "“The water is right at the top, so it is full.”", [_J(1, 0)])),
+        _S(["Put 4 stones in a line.", "Move each one as you count: 1, 2, 3, 4."], ["Draw 4 stones.", "Tick each stone as you count."],
+           "“The last number tells how many: 4.”", [{"k": "counters", "n": 4, "color": "red"}, {"k": "numcards", "from": 1, "to": 5}]),
+    ],
+    "ido": [
+        _S(["Drop 3 stones into a clear jug, one at a time.", "Count each one.", "Look: no room at the top. It holds 3."], ["Draw the jug.", "Draw 1 stone at a time and count: 1, 2, 3."],
+           "“It is full, so the jug holds 3 stones.”", [{"k": "counters", "n": 3, "color": "red"}, {"k": "numbertrack", "from": 1, "to": 5, "marker": 3}]),
+        _S(["Tip out the stones.", "Drop pine cones into the same jug and count: 1 to 5.", "Stop when it is full."], ["Put the 2 jugs side by side: 3 stones, 5 pine cones.", "Point: small things, more fit."],
+           "“Pine cones are smaller, so more fit: 5.”", [{"k": "counters", "n": 5, "color": "yellow"}, {"k": "numbertrack", "from": 1, "to": 5, "marker": 5}]),
+    ],
+    "wedo": [
+        _S(["Drop toy bricks into the same jug and count: 1, 2, 3.", "Stop when it is full."], ["Draw 3 bricks in the jug.", "Line up the counts: 3 stones, 5 pine cones, 3 bricks."],
+           "“Big bricks: only 3 fit.”", [{"k": "counters", "n": 3, "color": "red"}]),
+        ([{"k": "counters", "n": 2, "color": "red"}, _J(0.5, 1)],
+         _S(["Put 2 stones in the jug.", "Look at the gap at the top.", "Add stones until there is no gap. Count again."], ["Point to the gap at the top of the jug.", "Draw stones in the gap."],
+            "“There is room at the top, so it is not full yet.”", [{"k": "counters", "n": 2, "color": "red"}, _J(0.5, 1)])),
+        ([_J(0.3, 1)],
+         _S(["Fill a cup with water.", "Pour it into an empty bucket.", "The bucket is not full: it holds more."], ["Draw the bucket.", "Color the water from the cup at the bottom: a little bit."],
+            "“The cup of water did not fill the bucket, so the bucket holds more.”", [_J(1, 0.3)])),
+    ],
+    "youdo": [
+        ([_J(0, 1)], _S(["Pour water into a real glass right to the top."], ["Put a finger at the top of the glass.", "Color from the bottom up to your finger."],
+                        "“Full means right to the top.”", [_J(0, 1)])),
+        _S(["Put 4 shells in a cup, one at a time.", "Count: 1, 2, 3, 4.", "Find the card 4."], ["Tick each shell in the jug as you count.", "Circle 4."],
+           "“The last number tells how many: 4.”", [{"k": "counters", "n": 4, "color": "yellow"}, {"k": "numcards", "from": 3, "to": 5}]),
+        ([{"k": "counters", "n": 3, "color": "red"}],
+         _S(["Put 1 stone in a jug.", "Add stones until there is no room at the top."], ["Draw 1 stone at a time in the gap.", "Stop at the top."],
+            "“Stop when it is full: no gap at the top.”", [{"k": "counters", "n": 3, "color": "red"}])),
+        _S(["Fill a small cup with stones: 2.", "Fill a big jug with stones: 6.", "6 is more than 2."], ["Count the stones in each jug: 2 and 6.", "Circle the jug with more stones."],
+           "“More stones fit in the big jug, so it holds more.”", [{"k": "counters", "n": 6, "color": "red"}, {"k": "counters", "n": 2, "color": "yellow"}, {"k": "compare", "a": 2, "b": 6}]),
+    ],
+    "exit": [
+        _S(["Fill a cup with stones to the top and count.", "Pour the cup of stones into the bowl: the bowl is not full."], ["Draw the stones in the cup and count them.", "Circle the bowl: it holds more."],
+           "“The cup of stones did not fill the bowl, so the bowl holds more.”", [{"k": "counters", "n": 4, "color": "red"}, _J(1, 0.4)]),
+    ],
+})
+
+L["warm4_guides"] = [
+    _gd26(intro="In this box we count the dots.", steps=["Touch each dot.", "Say one number for each dot.", "The last number is how many: 5."],
+          point="The last number we say tells how many: 5.", ell="Frame: “There are 5 dots.”", tier2="Put a counter on each dot as you count.",
+          watch="Counting the middle dot twice. Response: “Touch each dot once.”", tools=[{"k": "dice", "n": 1, "value": 5}],
+          support=_S(["Put a counter on each of the 5 dots.", "Move each one off as you count."], ["Draw the 5 dots.", "Tick each dot as you count."],
+                     "“The last number tells how many: 5.”", [{"k": "dotcards", "n": 5}, {"k": "counters", "n": 5, "color": "red"}])),
+    _gd26(intro="In this box we find the plate with 0 cookies.", steps=["Count the cookies on each plate.", "Find the plate with none.", "Circle it."],
+          point="0 means none: there are no cookies.", ell="Frame: “This plate has 0 cookies.” Show an empty hand: 0.", tier2="Show a real empty plate.",
+          watch="Circling the plate with 2. Response: “Are there any cookies? 0 means none.”", tools=[{"k": "counters", "n": 2, "color": "yellow"}, {"k": "tenframe", "count": 0}],
+          support=_S(["Put 2 counters on one plate and none on the other.", "Point to the plate with none: 0."], ["Point to each plate and count.", "The empty one is 0."],
+                     "“No cookies at all: 0.”", [{"k": "fingers", "n": 0}, {"k": "tenframe", "count": 0}])),
+    _gd26(intro="In this box we find the heavier one.", steps=["Look at the balance.", "Find the side that is down.", "Circle the brick."],
+          point="The heavier one pushes its side of the balance down.", ell="Frame: “The brick is heavier.” Push a hand down for heavier.", tier2="Hold a bun in one hand and a brick in the other.",
+          watch="Circling the bun, the side that is up. Response: “Heavy goes down.”", tools=[{"k": "scale", "mode": "balance", "left": ["ball"], "right": ["cube", "cube", "cube"]}],
+          support=_S(["Put a soft toy and a brick on a real balance.", "Watch which side goes down: the brick."], ["Point to the low side of the balance.", "Circle what is on it."],
+                     "“The heavier side goes down.”", [{"k": "scale", "mode": "balance", "left": ["ball"], "right": ["cube", "cube", "cube"]}])),
+    _gd26(intro="In this box we find the shape with 4 sides.", steps=["Look at the 3 shapes.", "Count the sides of each one.", "Circle the square: 4 sides."],
+          point="A square has 4 straight sides. A triangle has 3. A circle has none.", ell="Frame: “The square has 4 sides.”", tier2="Trace each shape with a finger.",
+          watch="Circling the triangle. Response: “Count the sides: 3 or 4?”", tools=[{"k": "shapes2d", "shapes": ["triangle", "circle", "square"], "hideNames": True}],
+          support=_S(["Hold a triangle, a circle and a square block.", "Run a finger along each side and count."], ["Draw a square.", "Number its 4 sides."],
+                     "“1, 2, 3, 4 sides: the square.”", [{"k": "shapes2d", "shapes": ["triangle", "circle", "square"], "show": ["sides"]}])),
+]

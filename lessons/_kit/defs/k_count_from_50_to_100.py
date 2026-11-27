@@ -248,3 +248,105 @@ L["student_intro"] = "In this lesson we will count from 50 to 100. We will count
 # QA (g6): the last 2 We Do leave the sheet (K cap 4 + Extra cap 2, every number track takes a full row);
 # keep the teen/ty item (seventeen or seventy) on the sheet: it moves up to We Do 2.
 L["wedo"][1], L["wedo"][2] = L["wedo"][2], L["wedo"][1]
+
+# ---- 26 Nov (qw7 b08): Visual / concrete support card on every problem, warm-up teacher wording and tools
+
+
+def S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def add_support(L, cards):
+    for sec, lst in cards.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, s in zip(L[sec], lst):
+            p["guide"] = str(p["guide"]) + _gd(support=s)
+
+
+NTK = lambda a, b, hide, marker=None: dict({"k": "numbertrack", "from": a, "to": b, "hide": list(hide)}, **({"marker": marker} if marker is not None else {}))
+BU = lambda t, o=0: {"k": "bundles", "tens": t, "ones": o}
+
+
+add_support(L, {
+    "prereq": [
+        S(["Build 43 with 4 tens rods and 3 cubes.", "Add 1 cube: 44. Add 1 more: 45. Add 1 more: 46."], ["Draw the track 43, 44, 45, ___.", "Hop on 1 box: 46."],
+          "“Each box is 1 more. After 45 comes 46.”", [NTK(43, 46, [46], 43), BU(4, 3)]),
+        S(["Build 40 with 4 tens rods.", "Swap 1 rod for 10 cubes. Take 1 cube away: 39."], ["Draw the track ___, 40, 41.", "Hop back 1 box from 40: 39."],
+          "“Before is 1 less. 1 less than 40 is 39: 3 tens and 9 ones.”", [NTK(37, 41, [39]), BU(3, 9)]),
+        S(["Show 6 tens rods: sixty.", "Show 1 rod and 6 cubes: sixteen.", "Point to the 6 rods for six-TY."], ["Draw 6 long sticks and write 60.", "Draw 1 stick and 6 dots and write 16."],
+          "“Six-TY is 6 tens: 60. Six-TEEN is 1 ten and 6: 16.”", [BU(6), BU(1, 6)]),
+    ],
+    "ido": [
+        S(["Build 49 with 4 rods and 9 cubes.", "Add 1 cube: 10 cubes. Swap them for a rod: 5 tens, 50.", "Add cubes: 51, 52, 53, 54."], ["Draw the track 48 to 54.", "Hop 1 box at a time. Say each number."],
+          "“After 49 the ones make a new ten: 50. Then the ones start again: 51.”", [BU(4, 9), NTK(48, 54, [50, 51, 52, 53, 54], 48)]),
+        S(["Build 95 with 9 rods and 5 cubes.", "Add cubes: 96, 97, 98, 99.", "1 more makes 10 rods: one hundred."], ["Draw the track 94 to 100.", "Hop 1 box at a time to 100."],
+          "“1 more than 99 makes 10 tens. 10 tens is 100.”", [BU(9, 5), NTK(94, 100, [96, 97, 98, 99, 100], 94)]),
+        S(["Build 70 with 7 rods.", "Swap 1 rod for 10 cubes. Take 1 away: 69, then 68.", "Build 71 and add cubes: 72, 73, 74."], ["Draw the track 68 to 74.", "Hop back from 70: 69, 68. Hop on from 71: 72, 73, 74."],
+          "“Before is 1 less: 69. After is 1 more: 72.”", [BU(7), NTK(68, 74, [68, 69, 72, 73, 74])]),
+    ],
+    "wedo": [
+        S(["Put a counter on 71 on a hundred square.", "Put each number card on the square.", "Keep the cards after 71: 76, 80, 85, 99."],
+          ["Draw a line from 50 to 100. Ring 71.", "Write each number on the line. Circle the ones to the right of 71."], "“Counting forwards from 71, we only say bigger numbers.”",
+          [{"k": "hundred", "end": 100, "window": [51, 100], "shade": [71]}]),
+        S(["Build 69 with 6 rods and 9 cubes.", "Add 1 cube: swap 10 cubes for a rod. 7 rods: seventy.", "Show 1 rod and 7 cubes: seventeen."], ["Draw 7 sticks: 70.", "Draw 1 stick and 7 dots: 17."],
+          "“seven-TY is 7 tens: 70. It comes after 69.”", [BU(6, 9), BU(7), NTK(67, 70, [70], 67)]),
+        S(["Build 89 with 8 rods and 9 cubes.", "Add 1 cube: swap 10 cubes for a rod. 9 rods: 90.", "Add 1 more cube: 91."], ["Draw the track 87 to 92.", "Hop 1 box at a time. Find the box Tiny missed."],
+          "“After 89 comes a new ten: 90. Tiny jumped over it.”", [BU(8, 9), NTK(87, 92, [90], 87)]),
+        S(["Build 75 with 7 rods and 5 cubes.", "Take 1 cube away each time: 74, 73, 72, 71, 70."], ["Draw the track 75 to 70.", "Hop back 1 box at a time."],
+          "“Backwards, each box is 1 less. We stop at 7 tens: 70.”", [BU(7, 5), NTK(75, 70, [72, 71, 70], 75)]),
+    ],
+    "youdo": [
+        S(["Build 52 with 5 rods and 2 cubes.", "Add 1 cube at a time: 53, 54, 55."], ["Draw the track 50 to 55.", "Hop on 1 box at a time."], "“Forwards, each box is 1 more: 53, 54, 55.”",
+          [BU(5, 2), NTK(50, 55, [53, 54, 55], 50)]),
+        S(["Build 83 with 8 rods and 3 cubes.", "Take 1 cube away each time: 82, 81, 80."], ["Draw the track 85 to 80.", "Hop back 1 box at a time."], "“Backwards, each box is 1 less: 82, 81, 80.”",
+          [BU(8, 3), NTK(85, 80, [82, 81, 80], 85)]),
+        S(["Build 66 with 6 rods and 6 cubes.", "Add 1 cube: 67. Add 1 more: 68.", "Check: 1 more is 69."], ["Draw the track 65 to 70.", "Hop on from 66: 67, 68."],
+          "“1 more each time: 67, 68, then 69.”", [BU(6, 6), NTK(65, 70, [67, 68], 65)]),
+        S(["Build 80 with 8 rods.", "Add 1 cube at a time: 81, 82, 83, 84, 85, 86."], ["Draw the track 80 to 86.", "Hop on 1 box at a time. Write the gaps."],
+          "“Eighty-one is 8 tens and 1. Each box is 1 more.”", [BU(8), NTK(80, 86, [81, 82, 83, 85], 80)]),
+        S(["Build 93 with 9 rods and 3 cubes.", "Take 1 cube away each time: 92, 91, 90."], ["Draw the track 95 to 90.", "Hop back 1 box at a time."], "“Backwards: 92, 91, then 9 tens: 90.”",
+          [BU(9, 3), NTK(95, 90, [92, 91, 90], 95)]),
+        S(["Put a counter on 57 on a hundred square.", "Put each number card on the square.", "Keep the cards after 57: 59, 60, 84, 100."],
+          ["Draw a line from 50 to 100. Ring 57.", "Write each number on the line. Circle the ones to the right of 57."], "“Forwards from 57 we only say bigger numbers. 16 is sixteen, not sixty.”",
+          [{"k": "hundred", "end": 100, "window": [41, 100], "shade": [57]}]),
+        S(["Lay number cards 61 to 90 in rows of 10.", "Turn over the gap cards: 67, 70, 76, 79, 88."], ["Draw the rows of the square.", "Read along each row: 1 more each box. Fill the gaps."],
+          "“Along a row each box is 1 more. Down a column each box is 10 more.”", [{"k": "hundred", "end": 100, "window": [61, 90], "hide": [67, 70, 76, 79, 88]}]),
+        S(["Give cards 78 to 83 in a mixed pile.", "Find 78. Then find 1 more each time: 79, 80, 81, 82, 83."], ["Draw the track starting at 78.", "Write the cards in, 1 more each time."],
+          "“In order means 1 more each time: 78, 79, 80, 81, 82, 83.”", [{"k": "numcards", "from": 78, "to": 83, "order": "shuffle"}, NTK(78, 83, [79, 80, 81, 82, 83], 78)]),
+    ],
+    "exit": [
+        S(["Build 58 with 5 rods and 8 cubes.", "Add 1 cube: 59. Add 1 more: 10 cubes, swap for a rod: 60.", "Add cubes: 61, 62, 63."], ["Draw the track 57 to 63.", "Hop on 1 box at a time."],
+          "“After 59 comes a new ten: 60.”", [BU(5, 8), NTK(57, 63, [59, 60, 61, 62, 63], 57)]),
+        S(["Build 79 with 7 rods and 9 cubes.", "Add 1 cube: swap 10 cubes for a rod. 8 rods: 80."], ["Draw the track 77, 78, 79, ___.", "Hop on 1 box: 80."],
+          "“1 more than 79 is 80, not 90. 90 is 10 more.”", [BU(7, 9), NTK(77, 80, [80], 77)]),
+    ],
+})
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we count 7 counters.", steps=["Touch each counter once.", "Say one number for each.", "Write the last number: 7."],
+        point="The last number we say tells how many. 7 is 5 and 2 more on the ten frame.", ell="Frame: “There are 7 counters.”",
+        tier2="Count the row of 5, then count on: 6, 7.", watch="Counting a counter twice. Response: “Touch each one once.”",
+        tools=[{"k": "tenframe", "count": 7}],
+        support=S(["Put 7 counters on a ten frame.", "Count the top row: 5. Count on: 6, 7."], ["Draw 7 dots on a ten frame.", "Tick each dot as you count."],
+                  "“A full row is 5. 5 and 2 more is 7.”", [{"k": "tenframe", "count": 7}])),
+    _gd(intro="In this box we find the square.", steps=["Look at each shape.", "Find 4 straight sides, all the same.", "Circle the square."],
+        point="A square has 4 straight sides that are the same length and 4 corners.", ell="Frame: “This is a square. It has 4 sides.”",
+        tier2="Trace each shape with a finger. Count the sides.", watch="Circling the triangle. Response: “Count the sides: 3 or 4?”",
+        tools=[{"k": "shapes2d", "shapes": ["circle", "square", "triangle"], "hideNames": True}],
+        support=S(["Hold a circle, a square and a triangle block.", "Run a finger round each. Count the sides."], ["Draw a square.", "Number its 4 sides."],
+                  "“4 sides, all the same: a square.”", [{"k": "shapes2d", "shapes": ["circle", "square", "triangle"], "show": ["sides"]}])),
+    _gd(intro="In this box we find the bigger number: 14 or 19.", steps=["Both have 1 ten.", "Compare the ones: 4 and 9.", "9 is more, so circle 19."],
+        point="14 and 19 both have 1 ten, so the ones tell which is bigger.", ell="Frame: “19 is bigger than 14.”",
+        tier2="Find 14 and 19 on a number track.", watch="Circling 14. Response: “Which comes later when we count?”",
+        tools=[{"k": "compare", "a": 14, "b": 19}],
+        support=S(["Build 14 and 19 with a ten rod and cubes.", "Line up the rods. Compare the cubes: 4 and 9."], ["Draw a track 10 to 20.", "Ring 14 and 19. 19 is further along."],
+                  "“Same tens. 9 ones is more than 4 ones, so 19 is bigger.”", [{"k": "compare", "a": 14, "b": 19}, {"k": "numbertrack", "from": 10, "to": 20}])),
+    _gd(intro="In this box we count in 10s.", steps=["Say 10, 20, 30.", "Say the next ten: 40.", "Write 40."],
+        point="Counting in 10s, each number is 1 more ten: 3 tens, then 4 tens.", ell="Frame: “10, 20, 30, 40.”",
+        tier2="Touch a tens rod for each count.", watch="Writing 31. Response: “We count tens, not ones.”",
+        tools=[{"k": "numberline", "from": 0, "to": 50, "step": 10, "labels": "all", "marks": [{"at": 40, "show": "?"}], "answer": 40}],
+        support=S(["Lay 4 tens rods in a row.", "Touch each rod: 10, 20, 30, 40."], ["Draw 4 long sticks.", "Write 10, 20, 30, 40 under them."],
+                  "“Each rod is 1 ten. 4 tens is 40.”", [{"k": "bundles", "tens": 4, "ones": 0}])),
+]

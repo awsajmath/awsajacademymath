@@ -193,3 +193,104 @@ fin(L, {
 wide3(L)
 # the first ★★ stays on the main sheet: the compact multiple-choice item goes first (test format practised on the sheet)
 L["youdo"][3], L["youdo"][4] = L["youdo"][4], L["youdo"][3]
+
+# ---- 26 Nov: Visual / concrete support card on every problem, warm-up teacher wording and tools (QA qw7)
+import html as _html, json as _json
+from lessons import _gd
+
+
+def S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def add_support(L, cards):
+    for sec, lst in cards.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, s in zip(L[sec], lst):
+            p["guide"] = str(p["guide"]) + _gd(support=s)
+
+
+def KAY(tiny, more):
+    """Tiny has `more` more than Kay: the difference is known, Kay is the unknown."""
+    return {"k": "barmodel", "mode": "compare", "bars": [{"label": "Tiny", "value": tiny}, {"label": "Kay", "value": "?"}], "diff": more, "answer": tiny - more}
+
+
+# Tiny / Kay: the tool had the difference as the unknown; Kay's amount is the unknown
+for i, (t, m) in [(L["wedo"][3], (6, 2)), (L["youdo"][6], (12, 4))]:
+    old = _html.escape(_json.dumps([CMP(t, "Tiny", "?", "Kay")]))
+    assert old in str(i["guide"]), t
+    i["guide"] = str(i["guide"]).replace(old, _html.escape(_json.dumps([KAY(t, m)])))
+# exit: no tools yet
+L["exit"][0]["guide"] = _gd(tools=[CMP(5, "Mo", 9, "Ali")]) + str(L["exit"][0]["guide"])
+L["exit"][1]["guide"] = _gd(tools=[CMP(8, "A", 3, "B")]) + str(L["exit"][1]["guide"])
+
+TW = lambda a, b: {"k": "unitmeasure", "mode": "height", "unit": "cubes", "units": True, "items": [{"name": "A", "len": a, "color": "red"}, {"name": "B", "len": b, "color": "blue"}]}
+TRK = lambda a, b: {"k": "numbertrack", "from": a, "to": b, "marker": a}
+
+
+def D(a, b, la, lb, say, thing="cubes", extra=()):
+    """line up a and b one to one; the extra ones are the difference."""
+    big_, small = max(a, b), min(a, b)
+    return S(["Build a tower of " + str(a) + " " + thing + " and a tower of " + str(b) + ".", "Stand them side by side.", "Snap off the extra cubes on the tall tower. Count: " + str(big_ - small) + "."],
+             ["Draw " + str(a) + " dots in a row and " + str(b) + " dots under them.", "Join each dot to a partner.", "Ring the dots with no partner: " + str(big_ - small) + "."],
+             say, [CMP(a, la, b, lb), TRK(small, big_), *extra])
+
+
+add_support(L, {
+    "prereq": [
+        S(["Put 6 counters in a row.", "Take 2 away. Count the rest: 4."], ["Draw 6 dots.", "Cross out 2. Count the rest: 4."], "“6 take away 2 leaves 4.”", [CNT(6), {"k": "numbertrack", "from": 6, "to": 0, "marker": 6}]),
+        S(["Make a row of 3 cubes and a row of 5 under it.", "Match them. Row B has 2 with no partner."], ["Draw 3 dots over 5 dots.", "Join partners. Ring the longer row."], "“The row with extra ones has more.”",
+          [CMP(3, "A", 5, "B")]),
+        S(["Hold 5 in your head. Put out 3 more cubes.", "Touch each one: 6, 7, 8."], ["Draw the track 5, 6, 7, ___.", "Hop on 1 box: 8."], "“Start at 5. Count on.”", [{"k": "numbertrack", "from": 5, "to": 10, "marker": 7, "hide": [8]}]),
+    ],
+    "ido": [
+        D(3, 5, "Mo", "Fay", "“3 apples have a partner. 2 do not. Fay has 2 more.”"),
+    ],
+    "wedo": [
+        D(4, 8, "Ben", "Jo", "“Jo's 4 extra cookies are the difference: Ben has 4 fewer.”"),
+        D(4, 7, "A", "B", "“Look above the short tower: 3 extra cubes. 7 − 4 = 3.”", extra=[TW(4, 7)]),
+        D(11, 4, "11", "4", "“7 have no partner, so the sentence is true.”"),
+        S(["Build Tiny's tower of 6 cubes.", "Tiny has 2 more, so snap off 2.", "Kay's tower is what is left: 4."], ["Draw 6 dots for Tiny.", "Cross out 2 extra dots. Count: 4."],
+          "“Tiny has more. Take the 2 extra away to find Kay: 4.”", [KAY(6, 2), {"k": "numbertrack", "from": 6, "to": 0, "marker": 6}]),
+    ],
+    "youdo": [
+        D(2, 4, "A", "B", "“2 stars in row B have no partner: 2 more.”"),
+        D(5, 3, "A", "B", "“2 balls in row A have no partner, so B has 2 fewer.”"),
+        D(3, 6, "A", "B", "“3 extra cubes above the short tower: the difference is 3.”", extra=[TW(3, 6)]),
+        D(9, 5, "9", "5", "“4 have no partner. The difference is 4, not 14.”"),
+        D(10, 7, "10", "7", "“3 have no partner: 10 − 7 = 3.”"),
+        D(12, 15, "Tom", "Max", "“12 crayons have partners. Max's 3 extra are the difference.”", thing="cubes (crayons)"),
+        S(["Build Tiny's tower of 12 cubes.", "Tiny has 4 more, so snap off 4.", "Kay's tower is what is left: 8."], ["Draw 12 dots for Tiny.", "Cross out 4 extra dots. Count: 8."],
+          "“Tiny has more. Take the 4 extra away to find Kay: 8.”", [KAY(12, 4), {"k": "numbertrack", "from": 12, "to": 0, "marker": 12}]),
+        D(6, 10, "A", "B", "“4 extra cubes, not 16. 16 is both towers added.”", extra=[TW(6, 10)]),
+    ],
+    "exit": [
+        D(5, 9, "Mo", "Ali", "“4 cars have no partner: Ali has 4 more.”"),
+        D(8, 3, "8", "3", "“5 have no partner, so it is true: 8 − 3 = 5.”"),
+    ],
+})
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we count cubes.", steps=["Touch each cube.", "Say one number for each cube.", "Write 6."],
+        point="The last number we say tells how many: 6.", ell="Frame: “There are 6 cubes.”", tier2="Build the tower with real cubes.",
+        watch="Counting a cube twice. Response: “Touch each cube once.”", tools=[{"k": "objects", "kind": "cube", "n": 6, "color": "red"}],
+        support=S(["Build a tower of 6 cubes.", "Take each cube off as you count: 1 to 6."], ["Draw 6 squares in a tower.", "Tick each as you count."], "“The last number tells how many.”",
+                  [{"k": "objects", "kind": "cube", "n": 6, "color": "red"}])),
+    _gd(intro="In this box we find the circle.", steps=["Look at the 3 shapes.", "Find the round one with no corners.", "Circle it."],
+        point="A circle is round. It has no straight sides and no corners.", ell="Frame: “This is a circle. It is round.”", tier2="Trace each shape with a finger.",
+        watch="Circling the square. Response: “Does it have corners?”", tools=[{"k": "shapes2d", "shapes": ["square", "triangle", "circle"], "show": ["vertices"], "hideNames": True}],
+        support=S(["Hold a square, a triangle and a circle tile.", "Feel for corners. The circle has none."], ["Draw the 3 shapes.", "Dot the corners. Ring the one with none."],
+                  "“Round, no corners: a circle.”", [{"k": "shapes2d", "shapes": ["square", "triangle", "circle"], "show": ["vertices"]}])),
+    _gd(intro="In this box we find the smaller number.", steps=["Find 17 and 12 on a track.", "12 comes first.", "Circle 12."],
+        point="Both have 1 ten. 12 has 2 ones, 17 has 7 ones, so 12 is smaller.", ell="Frame: “12 is smaller than 17.”", tier2="Build 12 and 17 with cubes.",
+        watch="Circling 17. Response: “Which has fewer ones?”", tools=[{"k": "compare", "a": 17, "b": 12}, {"k": "numbertrack", "from": 10, "to": 20}],
+        support=S(["Build 12: a full ten frame and 2. Build 17: a full ten frame and 7.", "Compare the ones: 2 is fewer."], ["Draw 2 cube towers: 12 and 17.", "Ring the shorter: 12."],
+                  "“Same tens. Fewer ones makes 12 smaller.”", [{"k": "tenframe", "frames": 2, "count": 10, "count2": 2}, {"k": "compare", "a": 17, "b": 12}])),
+    _gd(intro="In this box we find the number after 59.", steps=["Read 57, 58, 59.", "After 59 comes a new ten: 60.", "Write 60."],
+        point="After 9 ones we make a new ten: 5 tens and 9, then 6 tens.", ell="Frame: “After 59 comes 60.”", tier2="Count on along a hundred square from 57.",
+        watch="Writing 50 or 510. Response: “5 tens and 9 ones, 1 more makes 6 tens.”", tools=[{"k": "numbertrack", "from": 56, "to": 61, "hide": [60], "marker": 59}],
+        support=S(["Show 5 tens and 9 ones.", "Add 1 one: 10 ones make a new ten. 6 tens: 60."], ["Draw the track 57, 58, 59, ___.", "Hop on 1: 60."], "“1 more than 59 is 60.”",
+                  [{"k": "bundles", "tens": 5, "ones": 9}, {"k": "hundred", "window": [51, 70], "shade": [59]}])),
+]

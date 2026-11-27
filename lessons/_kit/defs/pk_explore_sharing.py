@@ -170,3 +170,94 @@ attach(L,
             watch="Says fair because both plates have some. Note it; do not correct during the exit ticket."),
     ])
 set_warm(L, "explore_sharing")
+
+# ---- qw7 b15 (26 Nov additions): pre-loaded tools + Visual / concrete support card on every problem; warm4_guides
+from lessons import _gd as _gd26
+
+
+def _S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _sup26(L, cards):
+    """cards: {section: [support or (tools, support), ...]}; puts tools first in a note that has none and adds the
+    support card at the end of each problem's note."""
+    for sec, lst in cards.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, c in zip(L[sec], lst):
+            tools, sup = c if isinstance(c, tuple) else (None, c)
+            g = str(p.get("guide", ""))
+            head = _gd26(tools=tools) if tools and "gtools" not in g else ""
+            p["guide"] = head + g + _gd26(support=sup)
+
+
+def _fair(a, b, what, ok):
+    """support card: is a and b fair?"""
+    if ok:
+        return _S([f"Put {a} {what} on one plate and {b} on the other.", "Take one from each plate at the same time.", "Both run out together: fair."],
+                  [f"Write the number under each plate: {a} and {b}.", "The same number: fair."],
+                  f"“{a} and {b}: we have the same, so it is fair.”", EG(2, a, what))
+    return _S([f"Put {a} {what} on one plate and {b} on the other.", "Match them one to one.", f"{a - b} {'is' if a - b == 1 else 'are'} left with no match: not fair."],
+              [f"Write the number under each plate: {a} and {b}.", "Not the same number: not fair."],
+              f"“{a} and {b}: one plate has more, so it is not fair.”", [{"k": "compare", "a": a, "b": b}, {"k": "counters", "n": a + b, "color": "red"}])
+
+
+_sup26(L, {
+    "prereq": [
+        _S(["Put a counter on each strawberry.", "Move each one off as you count: 1 to 5."], ["Tick each strawberry as you count.", "Say the last number: 5."],
+           "“The last number tells how many: 5.”", [{"k": "counters", "n": 5, "color": "red"}, {"k": "fingers", "n": 5}]),
+        _S(["Put 2 apples on one plate and 4 on the other.", "Match them one to one.", "2 apples have no match: that plate has more."], ["Draw a line from each apple to one on the other plate.", "Circle the plate with apples left over."],
+           "“4 is more than 2. That plate has more.”", [{"k": "compare", "a": 2, "b": 4}, {"k": "counters", "n": 6, "color": "red"}]),
+    ],
+    "ido": [
+        _fair(4, 2, "strawberries", False),
+        _S(["Put 6 strawberries in a bowl.", "Deal them onto 2 plates: one for you, one for me.", "Stop when the bowl is empty. Count: 3 and 3."], ["Draw 2 plates.", "Draw 1 dot on each plate, again and again, until 6 dots.", "Count each plate: 3."],
+           "“One at a time keeps it fair: 3 and 3.”", EG(2, 3, "strawberries")),
+    ],
+    "wedo": [
+        _fair(4, 4, "shells", True),
+        _fair(3, 3, "cars", True),
+        _S(["Put 5 cookies on one plate and 3 on the other.", "Match them one to one: 2 have no match.", "Move 1 cookie to the other plate. Count: 4 and 4."], ["Write 5 and 3 under the plates.", "Cross out 1 cookie on the 5 plate and draw it on the 3 plate."],
+           "“Move 1 from the plate with more: 4 and 4. Now it is fair.”", EG(2, 4, "cookies") + [{"k": "compare", "a": 5, "b": 3}]),
+        _S(["Put 9 dates in a bowl and 3 plates out.", "Deal them: one for you, one for you, one for you.", "Stop when the bowl is empty. Count: 3, 3, 3."], ["Draw 3 plates.", "Draw 1 dot on each plate, again and again, until 9 dots."],
+           "“Every plate gets one each time, so it stays fair.”", EG(3, 3, "dates")),
+    ],
+    "youdo": [
+        _S(["Put cookies on 2 pairs of plates: 3 and 3, 4 and 2.", "Match each pair one to one."], ["Write the number under each plate.", "Circle the pair with the same numbers: 3 and 3."],
+           "“3 and 3: the same, so it is fair.”", EG(2, 3, "cookies") + [{"k": "compare", "a": 4, "b": 2}]),
+        _fair(3, 1, "apples", False),
+        _S(["Deal 4 real cookies onto 2 plates: one for you, one for me.", "Count: 2 and 2."], ["Cross out a cookie, draw it on a plate.", "Cross out the next, draw it on the other plate. Again."],
+           "“One at a time: 2 and 2. It is fair.”", EG(2, 2, "cookies")),
+        _S(["Deal 6 apples onto 3 plates: one for each plate, again.", "Count each plate: 2, 2, 2."], ["Cross out an apple, draw it on a plate.", "Go round the 3 plates until all 6 are drawn."],
+           "“Go round the plates one at a time: 2 on each.”", EG(3, 2, "apples")),
+    ],
+    "exit": [
+        _S(["Put 5 strawberries on one plate and 2 on the other.", "Match them one to one: 3 have no match.", "Not fair. Then share 4 between 2 friends: 2 and 2."], ["Write 5 and 2 under the plates.", "Not the same: circle no."],
+           "“5 and 2: one plate has more, so it is not fair.”", [{"k": "compare", "a": 5, "b": 2}] + EG(2, 2, "objects")),
+    ],
+})
+
+L["warm4_guides"] = [
+    _gd26(intro="In this box we count the fingers.", steps=["Touch each finger.", "Say one number for each finger.", "The last number is how many: 5."],
+          point="The last number we say tells how many fingers: 5. A whole hand is 5.", ell="Frame: “There are 5 fingers.”", tier2="Children hold up the same fingers and count them.",
+          watch="Missing the thumb. Response: “Count the thumb too.”", tools=[{"k": "fingers", "n": 5}],
+          support=_S(["Hold up a whole hand.", "Touch each finger as you count: 1 to 5."], ["Draw around your hand.", "Tick each finger as you count."],
+                     "“A whole hand is 5.”", [{"k": "fingers", "n": 5, "hide": True}, {"k": "counters", "n": 5, "color": "red"}])),
+    _gd26(intro="In this box we find the 2 squares.", steps=["Look at each shape.", "Count the sides: 4 sides the same.", "Circle both squares, even the turned one."],
+          point="A turned square is still a square: 4 sides, all the same.", ell="Frame: “This is a square. It is turned.”", tier2="Turn a real square tile.",
+          watch="Missing the turned square. Response: “Turn it in your head. Count the sides.”", tools=[{"k": "shapes2d", "shapes": ["square", "circle", {"name": "square", "rotate": 45}, "triangle"], "hideNames": True}],
+          support=_S(["Hold a square tile.", "Turn it on its corner.", "Count the sides again: still 4, all the same."], ["Number the 4 sides on each shape.", "Circle each shape with 4 same sides."],
+                     "“Turning does not change the shape. It is still a square.”", [{"k": "shapes2d", "shapes": ["square", {"name": "square", "rotate": 45}], "show": ["sides"]}])),
+    _gd26(intro="In this box we count the counters.", steps=["Say 10 for the full ten frame.", "Count on the others: 11, 12, 13.", "There are 13."],
+          point="A full ten frame is 10. Then we count on: 11, 12, 13.", ell="Frame: “10 and 3 more is 13.”", tier2="Touch each counter after the frame.",
+          watch="Counting all from 1 and losing count. Response: “The full frame is 10. Count on from 10.”", tools=[{"k": "tenframe", "count": 10, "frames": 2, "count2": 3}],
+          support=_S(["Fill a ten frame with 10 counters.", "Put 3 more beside it.", "Say 10, then count on: 11, 12, 13."], ["Point to the full frame: 10.", "Tick the others as you count on."],
+                     "“10 and 3 more: 13.”", [{"k": "tenframe", "count": 10, "frames": 2, "count2": 3}, {"k": "numbertrack", "from": 10, "to": 13, "marker": 10}])),
+    _gd26(intro="In this box we find the empty cup.", steps=["Look at the water in each cup.", "Find the cup with no water.", "Circle it."],
+          point="Empty means nothing inside: no water.", ell="Frame: “This cup is empty.” Turn a real cup upside down: empty.", tier2="Show a real empty cup.",
+          watch="Circling the cup with a little water. Response: “Is there any water? Empty means none.”", tools=[{"k": "jug", "scale": False, "jugs": [0.7, 1, 0]}],
+          support=_S(["Pour water into 2 cups and leave 1 cup empty.", "Look inside each cup: is there water?"], ["Point to the bottom of each cup.", "Circle the cup with no water."],
+                     "“No water at all: empty.”", [{"k": "jug", "scale": False, "jugs": [0.7, 1, 0]}])),
+]

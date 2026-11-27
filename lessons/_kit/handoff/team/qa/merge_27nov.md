@@ -93,3 +93,16 @@ Rendered lesson folders: took ours on conflict, then re-rendered each lesson who
 - check_layout FAIL (left for r7, not fixed here): K_Addition_add_more and K_Addition_add_together are 5 pages
   against the Kindergarten cap of 4 ("renderer could not keep the sheet within its page cap").
   G1_Find_a_half, G2_Compare_numbers_to_1000: 0 FAIL.
+
+# Round 4
+
+- The merge loop's last pass (r7, rendered files taken from r7) had committed its merge but was still re-rendering
+  when it was stopped; let that render finish and committed it ("Re-render lessons after merging r7", 583 files).
+## qw7 round 4
+- Def conflicts: k_addition_add_more.py, k_addition_add_together.py (both sides appended at the end: r7 the page-cap
+  line, qw7 support cards for every problem + warm4_guides). Kept both: qw7's cards/guides, then r7's
+  `L["ido"][-1]["sheet"] = False`. Their rendered folders: took ours, re-rendered.
+- Still 5 pages with only r7's line, so (r7's pattern in 4 other K lessons) the first I Do is also on the slides only:
+  `L["ido"][0]["sheet"] = False`. Now 4/4 pages + 2 Extra Practice, check_layout 0 FAIL, audit 0 missing,
+  check_decimals 0. Teacher note: in both K addition lessons the I Do models are now on the slides, not the sheet.
+- 165 other defs merged cleanly from qw7: audit 0 missing; check_decimals (calendar) 0 FAIL.

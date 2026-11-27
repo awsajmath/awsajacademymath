@@ -185,7 +185,7 @@ attach(L,
             tell="“Count along the row.”", watch="Circling 32. Response: “Twenty-three: the 2 comes first.”"),
         _gd(intro="In this problem we use the pattern 1, 2, 3, 4 to count on from 21.",
             steps=["Say the top row: 1, 2, 3, 4.", "Say: 21, 22, 23.", "Say the next: 24.", "Circle 24."],
-            tools=[HS(shade=[1, 2, 3, 4, 21, 22, 23, 24])],
+            tools=[HS(shade=[1, 2, 3, 4, 21, 22, 23], hide=[24])],
             point="★★★ 21, 22, 23, 24 repeats the pattern 1, 2, 3, 4 inside the twenties.", ell="Frame: “It is the same pattern again.”", tier2="Point to 4, then to the gap.",
             tell="“Listen: 4 and twenty-4.”", watch="Circling 4. Response: “We are in the twenties: twenty-four.”",
             reveals="Uses the repeat to say the next number. Skip if overloaded."),
@@ -199,3 +199,81 @@ attach(L,
             watch="Saying 21 after 19. Note it; do not correct during the exit ticket."),
     ],
 )
+
+
+# ---- qw7 (26 Nov additions): Visual / concrete support card on every problem; warm4_guides
+def _S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _add26(L, cards):
+    for sec, lst in cards.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, sup in zip(L[sec], lst):
+            p["guide"] = str(p.get("guide", "")) + _gd(support=sup)
+
+
+def _AFT(a, nxt, lo, hi, say):
+    """what comes after a: step along a floor track, then point on the number track."""
+    return _S([f"Stand on {a} on a floor number track.", f"Take 1 step forward. Say the number: {nxt}."], [f"Put a finger on {a} on the track.", f"Move 1 box on: {nxt}."],
+              say, [NT(lo, hi, hide=[nxt], marker=a)])
+
+
+_add26(L, {
+    "prereq": [
+        _AFT(20, 21, 15, 25, "“After 20 comes 21: twenty-one.”"),
+        _AFT(9, 10, 1, 12, "“After 9 comes 10.”"),
+    ],
+    "ido": [
+        _AFT(10, 11, 5, 15, "“The number that comes after 10 is 11.”"),
+        _S(["Make 19 with a full ten frame and 9 counters on another.", "Add 1 more: now both frames are full: 20."], ["Point to 19 at the end of a row on the hundred square.", "The next number starts the new row: 20."],
+           "“After 19 comes a new ten: 20.”", [{"k": "tenframe", "count": 10, "count2": 9}, HS(shade=[19], hide=[20])]),
+    ],
+    "wedo": [
+        _AFT(30, 31, 25, 35, "“After 30 comes 31. 21, 31: the same ending, 1.”"),
+        _S(["Cover 20 on a big hundred square with a sticky note.", "Count along the row from 15 to the note."], ["Point to 19.", "Say the next number: 20. Lift the note to check."],
+           "“After 19 comes 20.”", [HS(hide=[20])]),
+        _S(["Lay number cards 1, 2, 3 in a row and 21, 22, 23 under them.", "Read the top row, then the bottom row."], ["Point to 1 and 21, 2 and 22, 3 and 23.", "Listen to the same ending."],
+           "“Twenty-one, twenty-two, twenty-three: the same pattern as 1, 2, 3.”", [HS(shade=[1, 2, 3, 21, 22, 23])]),
+        _S(["Stand on 32 on a floor number track.", "Step back one box for each number to 26."], ["Put a finger on 32 on the track.", "Move back one box at a time. Stop at 30: before it is 29."],
+           "“Back is 1 less each time. Before 30 comes 29.”", [NT(35, 25, marker=32)]),
+    ],
+    "youdo": [
+        _AFT(39, 40, 30, 45, "“After 39 comes a new ten: 40.”"),
+        _S(["Stand on 20 on a floor track.", "Take 1 step back. Say the number: 19."], ["Put a finger on 20.", "Move 1 box back: 19."],
+           "“Before 20 comes 19.”", [NT(15, 25, hide=[19], marker=20)]),
+        _S(["Lay number cards 16 to 30 in rows of 5 with 23 face down.", "Count along the row and say the hidden one."], ["Point to 21, 22.", "Say the next number: 23."],
+           "“After 22 comes 23: twenty-three, 2 then 3.”", [HS(hide=[23])]),
+        _S(["Lay cards 1, 2, 3, 4. Lay 21, 22, 23 under them.", "Say both rows. What goes under 4?"], ["Point to 3 and 23, then 4.", "Say the number under 4: 24."],
+           "“1, 2, 3, 4 and 21, 22, 23, 24: the same pattern.”", [HS(shade=[1, 2, 3, 4, 21, 22, 23], hide=[24])]),
+    ],
+    "exit": [
+        _S(["Stand on 19 on a floor track. Step forward: 20.", "Stand on 29. Step forward: 30."], ["Point to 19, then the next box.", "Point to 29, then the next box."],
+           "“After 19 comes 20. After 29 comes 30: a new ten.”", [NT(15, 35, hide=[20, 30])]),
+    ],
+})
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we count the counters.", steps=["The top row is 5.", "1 more on the bottom: 6.", "Say: “6.”"],
+        point="A full row is 5. 1 more is 6.", ell="Count together: “5, 6.”", tier2="Touch and count from 1.",
+        watch="Counting the empty boxes. Response: “Count only the boxes with a counter.”", tools=[{"k": "tenframe", "count": 6}],
+        support=_S(["Put 6 real counters on a ten frame.", "Count them off: 1 to 6."], ["Point to the full row: 5.", "Count on: 6."],
+                   "“5 and 1 more is 6.”", [{"k": "tenframe", "count": 6}, {"k": "counters", "n": 6, "color": "red", "rows": 5}])),
+    _gd(intro="In this box we find the night sky.", steps=["Look at the 2 skies.", "Find the moon and stars.", "Circle the night sky."],
+        point="At night the sky is dark and we see the moon and stars.", ell="Frame: “It is night. It is dark.”", tier2="Talk about bedtime: what do you see in the sky?",
+        watch="Circling the sun. Response: “Is it dark? Do we see the moon?”", tools=[{"k": "clock", "time": "8:00"}],
+        support=_S(["Turn off the lights: dark like night.", "Hold up a sun card and a moon card."], ["Point to the sun picture: day.", "Point to the moon picture: night."],
+                   "“Dark sky, moon and stars: night.”", [{"k": "clock", "time": "8:00"}])),
+    _gd(intro="In this box we find the empty jug.", steps=["Look at the 3 jugs.", "Find the one with no water.", "Circle it."],
+        point="Empty means nothing inside.", ell="Frame: “This jug is empty.”", tier2="Show a real empty jug and a full jug.",
+        watch="Circling the half-full jug. Response: “Is there any water in it?”", tools=[{"k": "jug", "scale": False, "jugs": [0.5, 0, 1.0]}],
+        support=_S(["Pour water into 2 real jugs. Leave 1 with none.", "Tip each jug: does water come out?"], ["Point to each jug.", "Circle the one with no water."],
+                   "“No water at all: empty.”", [{"k": "jug", "scale": False, "jugs": [0.5, 0, 1.0]}])),
+    _gd(intro="In this box we count 10 and 6 more.", steps=["The yellow cubes are 10.", "Count on the blue cubes: 11 to 16.", "Circle 16."],
+        point="10 yellow cubes and 6 more make 16: 10 and 6.", ell="Frame: “10 and 6 is 16.”", tier2="Build the stick with real cubes.",
+        watch="Circling 6. Response: “Count the yellow cubes too: 10, then 11, 12 ...”", tools=[{"k": "tenframe", "count": 10, "count2": 6}],
+        support=_S(["Build a stick of 10 yellow cubes and 6 blue cubes.", "Say 10, then count on: 11 to 16."], ["Point to the 10 yellow cubes.", "Touch each blue cube: 11 to 16."],
+                   "“10 and 6 more is 16.”", [{"k": "tenframe", "count": 10, "count2": 6}])),
+]

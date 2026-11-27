@@ -152,7 +152,7 @@ for p, g in zip(L["prereq"], [
     _gd(intro="In this problem we count the sides of a rectangle.", steps=["Trace each side with a finger.", "Count: 1, 2, 3, 4.", "Write 4."], tools=[sh("rectangle")],
         point="Count sides.", say="“Go around once.”", ell="Gesture: slide a finger along a side for “side”.", tier2="Put a counter on each side.",
         watch="Writing 2 (only the long sides). Response: “Count the short sides too.”"),
-    _gd(intro="In this problem we look at a turned square.", steps=["Count the sides: 4.", "Are they all the same? Yes.", "Circle Yes."], tools=[{"k": "shapes2d", "shapes": ["square"], "rotate": 45, "show": ["sides"]}],
+    _gd(intro="In this problem we look at a turned square.", steps=["Count the sides: 4.", "Are they all the same? Yes.", "Circle Yes."], tools=[{"k": "shapes2d", "shapes": [{"name": "square", "rotate": 45}], "show": ["sides"]}],
         point="Turning does not change a shape.", say="“Is it still a square if I turn it?”", ell="Gesture: turn your hand for “turned”.", tier2="Turn a real square tile on its corner and back.",
         watch="Saying “a diamond”. Response: “Turn it back. 4 sides, all the same: a square.”"),
 ]): p["guide"] = g
@@ -218,7 +218,95 @@ for p, g in zip(L["exit"], [
     _gd(intro="In this problem we sort triangles and squares.", steps=["Count the sides of each shape.", "Triangles: A, D.", "Squares: B, C, E."], tools=[sh("triangle", "square")],
         point="Sort by shape in any turn.", reveals="Triangles A, D; squares B, C, E. Students who leave out B or E think turning changes a shape.", ell="Read the task aloud once.",
         tier2="Read aloud; no other help.", watch="Leaving out the turned squares. Note it; do not correct during the exit ticket."),
-    _gd(intro="In this problem we name a group of squares. Some are turned.", steps=["Count the sides of each shape: 4.", "Are all 4 sides the same? Yes.", "Circle squares."], tools=[{"k": "shapes2d", "shapes": ["square"], "rotate": 45, "show": ["sides"]}],
+    _gd(intro="In this problem we name a group of squares. Some are turned.", steps=["Count the sides of each shape: 4.", "Are all 4 sides the same? Yes.", "Circle squares."], tools=[{"k": "shapes2d", "shapes": [{"name": "square", "rotate": 45}], "show": ["sides"]}],
         point="Turning does not change a shape, so the turned squares belong in the squares group.", reveals="squares. Knows a turned square is still a square.", ell="Read the task aloud once.",
         tier2="Read aloud; no other help.", watch="Circling rectangles. Note it for tomorrow's warm-up."),
 ]): p["guide"] = g
+
+# ---- 26 Nov: Visual / concrete support card on every problem, warm-up teacher wording and tools (QA qw7)
+def S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def add_support(L, cards):
+    for sec, lst in cards.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, s in zip(L[sec], lst):
+            p["guide"] = str(p["guide"]) + _gd(support=s)
+
+
+T = lambda name, deg: {"name": name, "rotate": deg}
+SH = lambda *names, show=("sides",): {"k": "shapes2d", "shapes": list(names), "show": list(show)}
+HOOPS = lambda *items: {"k": "objects", "items": [dict(kind="cube", n=n, color=c) for c, n in items]}
+add_support(L, {
+    "prereq": [
+        S(["Hold a square, a triangle and a circle tile.", "Run a finger along each side. Count.", "Hold up the one with 3 sides."], ["Draw the 3 shapes.", "Number the sides of each. Ring the one with 3."],
+          "“A triangle has 3 sides.”", [SH("square", "triangle", "circle")]),
+        S(["Hold a rectangle tile.", "Put a counter on each side. Count the counters: 4."], ["Draw a rectangle.", "Number each side 1, 2, 3, 4."], "“2 long sides and 2 short sides: 4 sides.”", [SH("rectangle")]),
+        S(["Hold a square tile flat. Count the sides: 4.", "Turn it on its corner. Count again: still 4, all the same."], ["Draw a square. Draw it again turned.", "Number the sides of both: 4 and 4."],
+          "“Turning does not change the shape. It is still a square.”", [SH("square", T("square", 45))]),
+    ],
+    "ido": [
+        S(["Put 2 paper hoops: red and blue.", "Pick up each tile. Red or blue? Drop it in.", "Red: A, C. Blue: B, D."], ["Draw 2 rings. Color one red, one blue.", "Write each letter in the ring of its color."],
+          "“Our rule is color. Each shape goes in 1 group.”", [SH("square", "triangle", "circle", "rectangle", show=()), HOOPS(("red", 2), ("blue", 2))]),
+        S(["Put 2 hoops: circles and squares.", "Name each tile. Drop it in its hoop.", "The triangle fits no hoop: it stays out."], ["Draw 2 rings with labels.", "Write A, D in circles and B, C in squares. Write E outside."],
+          "“B is turned. 4 sides, all the same: still a square.”", [SH("circle", T("square", 20), "square", "circle", "triangle")]),
+    ],
+    "wedo": [
+        S(["Copy the 2 groups with tiles.", "Count the sides in group 1: 3, 3, 3. Group 2: 4, 4, 4.", "Colors are mixed. The rule is shape."], ["Draw the groups.", "Write the number of sides on each shape."],
+          "“Same shape in each group: triangles and squares.”", [SH("triangle", "right triangle", T("triangle", 180), "square", T("square", 45), T("square", 20))]),
+        S(["Put 2 hoops: 3 sides and 4 sides.", "Count the sides of each tile with counters.", "Drop it in the hoop with that number."], ["Write the number of sides under each letter.", "3: A, D. 4: B, C, E."],
+          "“Squares and rectangles go together: both have 4 sides.”", [SH("triangle", "rectangle", T("square", 45), {"name": "triangle", "regular": False}, "square")]),
+        S(["Copy Tiny's squares hoop with tiles.", "Lay 4 same sticks on each shape.", "The long shape does not fit: it is a rectangle."], ["Draw the shapes in the squares ring.", "Mark long sides and short sides."],
+          "“A square has 4 sides, all the same. The rectangle has 2 long and 2 short.”", [SH("square", "rectangle", T("square", 20))]),
+        S(["Copy the groups with colored tiles.", "Group 1: different shapes, all red. Group 2: all blue.", "The rule is color."], ["Draw the groups.", "Color each shape. Ring what is the same."],
+          "“We can sort the same shapes in more than 1 way.”", [SH("triangle", "square", "circle", "triangle", "rectangle", "circle", show=())]),
+    ],
+    "youdo": [
+        S(["Copy the group with tiles.", "Count the sides of each: 3."], ["Write 3 on each shape.", "All 3: triangles."], "“Turned or not, 3 sides is a triangle.”",
+          [SH("triangle", "right triangle", T("triangle", 180), {"name": "triangle", "regular": False})]),
+        S(["Hold 4 circle tiles.", "Run a finger round: no sides, no corners."], ["Draw the 4 shapes.", "Mark the corners: there are none."], "“Round, no corners: circles.”", [SH("circle", "circle", "circle", "circle", show=("vertices",))]),
+        S(["Put 2 hoops: triangles and circles.", "Drop each tile in its hoop."], ["Draw 2 rings.", "Write A, D in triangles, B, C in circles."], "“Each shape goes in 1 group.”", [SH("triangle", "circle", "circle", "right triangle")]),
+        S(["Copy the groups with colored tiles.", "Group 1: all yellow. Group 2: all red."], ["Draw the groups.", "Color each shape. Ring the color that is the same."], "“The shapes are mixed. The colors are the same: sorted by color.”",
+          [SH("square", "triangle", "circle", "rectangle", "right triangle", T("square", 20), show=())]),
+        S(["Put 2 hoops: 3 sides and 4 sides.", "Count each tile's sides with counters.", "3: B, D. 4: A, C, E."], ["Write the number of sides under each letter.", "Copy the letters into the rings."],
+          "“Long or thin, turned or not: count the sides.”", [SH(T("square", 20), "triangle", "rectangle", T("triangle", 180), "rectangle")]),
+        S(["Put 2 hoops: triangles and not triangles.", "Count the sides of each tile.", "The house has 5 sides: not a triangle."], ["Write the number of sides under each letter.", "3 sides: A, D. Not 3: B, C."],
+          "“Not triangles means any shape without 3 sides.”", [SH("triangle", "pentagon", "square", "right triangle")]),
+        S(["Copy both of Max's groups with tiles.", "Count the sides of every tile: 3, 3, 3, 3."], ["Write 3 on each shape.", "They are all triangles."], "“Every shape has 3 sides, so none is a not triangle. Max is wrong.”",
+          [SH("triangle", T("triangle", 180), "right triangle", {"name": "triangle", "regular": False})]),
+        S(["Make a shape with 4 straws or sticks.", "Count the sides: 4, not 3."], ["Join 4 dots to make a square.", "Number the sides: 4."], "“A triangle has 3 sides. Mine has 4, so it is not a triangle.”",
+          [{"k": "dots"}, SH("square", "rectangle")]),
+    ],
+    "exit": [
+        S(["Put 2 hoops: triangles and squares.", "Count the sides of each tile. Drop it in."], ["Write the number of sides under each letter.", "Triangles: A, D. Squares: B, C, E."], "“A turned square is still a square.”",
+          [SH("triangle", T("square", 45), "square", "right triangle", T("square", 20))]),
+        S(["Hold 3 square tiles, 2 turned.", "Turn them back. All 4 sides the same."], ["Draw the 3 shapes.", "Mark 4 same sides on each."], "“Turned squares are still squares.”",
+          [SH(T("square", 45), "square", T("square", 20))]),
+    ],
+})
+
+NT = lambda a, b, **k: {"k": "numbertrack", "from": a, "to": b, **k}
+L["warm4_guides"] = [
+    _gd(intro="In this box we take away 1 from 5.", steps=["Show 5 fingers.", "Put 1 finger down.", "Count: 4. Write 4."],
+        point="5 take away 1 leaves 4: 1 less than 5.", ell="Frame: “5 take away 1 is 4.”", tier2="Use 5 cubes. Take 1 off.",
+        watch="Writing 6. Response: “Take away makes fewer.”", tools=[{"k": "fingers", "n": 5}, NT(0, 5, marker=5)],
+        support=S(["Put 5 cubes in a tower.", "Take 1 off. Count: 4."], ["Draw 5 dots.", "Cross out 1. Count the rest: 4."], "“Take away 1: 1 fewer, 4.”", [{"k": "fingers", "n": 5}])),
+    _gd(intro="In this box we find the shorter line.", steps=["Look at the 2 lines.", "Line up the ends.", "Circle the shorter one."],
+        point="The shorter line ends first when the starts line up.", ell="Frame: “This line is shorter.”", tier2="Lay cubes along each line. Fewer cubes is shorter.",
+        watch="Circling the longer line. Response: “Shorter ends first.”", tools=[{"k": "unitmeasure", "mode": "length", "items": [{"name": "top", "len": 8, "color": "red"}, {"name": "bottom", "len": 5, "color": "blue"}]}],
+        support=S(["Lay 2 strings like the lines.", "Line up the ends. Which ends first?"], ["Draw the 2 lines from the same start.", "Ring the one that ends first."],
+                  "“Line up the start. The shorter one ends first.”", [{"k": "unitmeasure", "mode": "length", "items": [{"name": "top", "len": 8, "color": "red"}, {"name": "bottom", "len": 5, "color": "blue"}], "units": True}])),
+    _gd(intro="In this box we find the number after 29.", steps=["Read 28, 29.", "After 29 comes the next ten: 30.", "Write 30."],
+        point="After 9 ones we make a new ten: 29, then 30.", ell="Frame: “After 29 comes 30.”", tier2="Point along a number track.",
+        watch="Writing 20 or 210. Response: “2 tens and 9, then 3 tens.”", tools=[NT(26, 30, hide=[30], marker=29)],
+        support=S(["Show 2 ten frames full and 9 counters.", "Add 1: a new full ten. 3 tens: 30."], ["Draw the track 28, 29, ___.", "Hop on 1: 30."], "“1 more than 29 is 30.”",
+                  [NT(26, 30, hide=[30], marker=29), {"k": "bundles", "tens": 2, "ones": 9}])),
+    _gd(intro="In this box we count backwards from 50.", steps=["Say 50, 49, 48.", "1 less each time.", "Write 47."],
+        point="Counting back, each number is 1 less.", ell="Frame: “50, 49, 48, 47.”", tier2="Point back along a number track.",
+        watch="Writing 49 or 57. Response: “Back is 1 less.”", tools=[NT(50, 45, hide=[47], marker=48)],
+        support=S(["Show 5 tens.", "Break 1 ten into 10 ones and take 1 away each time: 49, 48, 47."], ["Draw the track 50, 49, 48, ___.", "Hop back 1 box: 47."], "“Back 1 box is 1 less.”",
+                  [NT(50, 45, hide=[47], marker=48)])),
+]
