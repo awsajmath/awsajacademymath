@@ -1,6 +1,9 @@
-/* Playwright check + screenshots for the tool looks W, X, Y, Z and the index.
+/* Playwright check + screenshots for the tool looks W, X, Y, Z, WY (the chosen "Touch + Context") and the index.
    Serve the repo root first:  python3 -m http.server 8793 --bind 127.0.0.1
-   then:  node lessons/_kit/handoff/fable/tool-looks/test_tool_looks.js [port]     (SHOTS=0 to skip screenshots)
+   then:  node lessons/_kit/handoff/fable/tool-looks/test_tool_looks.js [port]     (SHOTS=0 to skip screenshots;
+          OPTS=wy,index to run only some options, e.g. OPTS=wy SHOTS=1 for the WY checks and the wy-*.jpg shots)
+   WY also checks: gestures + bubbles (with hints), recolour (bubble and 🪄), header keypad / digit picker, 👁, undo,
+   keyboard, the ? help (steps, teacher tips, Show me), ink on the tool, and the first-time coach marks.
    Checks, for every option at 1920x1080 and 1366x768, light and dark: every interaction of the three tools
    changes the state it should; window chrome (feedback, A-/A+, dock, close/reopen, theme); no console errors;
    no horizontal page scroll; every visible tool button is at least 56 px and inside the window. */
@@ -9,6 +12,7 @@ let pw; try { pw = require(process.env.PLAYWRIGHT || 'playwright'); } catch (e) 
 const PORT = process.argv[2] || 8793, BASE = `http://127.0.0.1:${PORT}/lessons/_kit/handoff/fable/tool-looks/`;
 const SHOTS = path.join(__dirname, 'screens'), WANT_SHOTS = process.env.SHOTS !== '0';
 const SIZES = [[1920, 1080], [1366, 768]], THEMES = ['light', 'dark'];
+const OPTS = (process.env.OPTS || 'w,x,y,z,wy,index').split(',');
 let fails = 0, checks = 0;
 const ok = (c, msg) => { checks++; if (!c) { fails++; console.log('  FAIL', msg); } };
 const eq = (a, b, msg) => ok(JSON.stringify(a) === JSON.stringify(b), `${msg}: got ${JSON.stringify(a)}, want ${JSON.stringify(b)}`);
@@ -187,7 +191,156 @@ const T = {
     await p.click('.z-d[data-k="j0"]'); if (!(await p.isVisible('.kp'))) await p.click('.z-d[data-k="j0"]'); await kp(p, '400'); eq((await st(p, 'line')).jumps, [{ a: 200, b: 600 }, { a: 600, b: 800 }], L + ' line chart: jump 1 is 400');
     await layout(p, L + ' line');
   },
+  async wy(p, L) {
+    const S = k => st(p, k), col = async () => (await S('bundles')).col;
+    eq(await bun(p), [2, 6, 10], L + ' start');
+    await p.click('.wy-step[data-c="o"][data-d="1"]'); eq(await bun(p), [2, 6, 11], L + ' + one');
+    await p.click('[data-t="undo"]'); eq(await bun(p), [2, 6, 10], L + ' undo');
+    await dclick(p, 476, 76); ok(await p.isVisible('.wy-bub'), L + ' tap a ten opens the bubble');
+    ok(await p.locator('.wy-bub .wy-act small').count() >= 3, L + ' every bubble action has a 1-line hint');
+    await layout(p, L + ' bubble');
+    await p.click('.wy-bub [data-a="brk"]'); eq(await bun(p), [2, 5, 20], L + ' bubble: break');
+    await p.click('.wy-bub [data-a="brk"]'); eq(await bun(p), [2, 4, 30], L + ' bubble stays open: break again');
+    await p.keyboard.press('Escape'); ok(await p.isHidden('.wy-bub'), L + ' Escape closes the bubble');
+    await ddrag(p, [946, 10], [1228, 140]); eq(await bun(p), [2, 5, 20], L + ' gesture: circle 10 ones makes a ten');
+    await ddrag(p, [476, 76], [1085, 300]); eq(await bun(p), [2, 4, 30], L + ' gesture: drag a ten to the ones breaks it');
+    await p.click('[data-t="undo"]'); eq(await bun(p), [2, 5, 20], L + ' undo the drag');
+    // recolour: bubble Colour, the colour follows the part when it breaks
+    await dclick(p, 476, 76); await p.click('.wy-bub [data-a="col"]'); ok(await p.isVisible('.wy-sw'), L + ' colour swatches');
+    await layout(p, L + ' swatches');
+    await p.click('.wy-sw [data-c="#E53935"]'); eq((await col()).t[0], '#E53935', L + ' colour a ten red');
+    ok(await p.evaluate(() => document.querySelector('.it[data-it="t"][data-k="0"] .st-stick').style.fill !== ''), L + ' the ten is drawn in red');
+    await p.click('.wy-bub [data-a="brk"]'); { const c = await col(); ok(c.o.slice(-10).every(x => x === '#E53935') && c.t[0] !== '#E53935', L + ' a red ten breaks into 10 red ones'); }
+    await p.keyboard.press('Escape');
+    await ddrag(p, [950, 10], [1050, 140]); ok((await p.textContent('.wy-bub .wy-bt')).startsWith('4 ones'), L + ' circle 4 ones: group bubble');
+    await p.click('.wy-bub [data-a="col"]'); await p.click('.wy-sw [data-c="#1E88E5"]'); eq((await col()).o.slice(0, 5), ['#1E88E5', '#1E88E5', '#1E88E5', '#1E88E5', null], L + ' colour the circled group');
+    await p.keyboard.press('Escape');
+    // header fields: ? until shown, then the keypad / digit picker
+    await p.click('.wy-f [data-k="t"]'); await p.click('.wy-f [data-k="t"]'); await kp(p, '12'); eq((await S('bundles')).t, 12, L + ' tens keypad 12');
+    await ddrag(p, [476, 76], [190, 330]); eq(await bun(p), [3, 2, 30], L + ' gesture: drag a ten into the bucket');
+    await p.click('.wy-f [data-k="h"]'); await p.click('.wy-f [data-k="h"]'); await p.click('.kp [data-d="4"]'); eq((await S('bundles')).h, 4, L + ' hundreds digit picker');
+    await p.click('.wy-f [data-k="n"]'); await p.click('.wy-f [data-k="n"]'); await kp(p, '264'); eq(await bun(p), [2, 6, 4], L + ' number keypad 264');
+    const q0 = await p.locator('.wy-f .q').count();
+    await p.click('[data-t="eye"]'); eq(await p.locator('.wy-f .q').count(), 0, L + ' 👁 shows every answer');
+    await p.click('[data-t="eye"]'); eq(await p.locator('.wy-f .q').count(), q0, L + ' 👁 hides them again (back to where the class was)');
+    await p.click('[data-t="reset"]'); eq(await bun(p), [2, 6, 10], L + ' start again'); ok((await col()).t.every(x => !x), L + ' start again clears colours');
+    await p.focus('.it[data-it="t"][data-k="1"]'); await p.keyboard.press('Enter'); ok(await p.isVisible('.wy-bub'), L + ' keyboard: Enter on a part opens its bubble');
+    await p.keyboard.press('Escape');
+    await layout(p, L + ' bundles');
+    await tab(p, 'grid');
+    await ddrag(p, [35, 260], [285, 260]); eq((await S('grid')).s, 60, L + ' grid: drag paints');
+    await dclick(p, 185, 260); ok(await p.isVisible('.wy-bub'), L + ' grid: tap opens the bubble');
+    await p.click('.wy-bub [data-a="to"]'); eq((await S('grid')).s, 40, L + ' grid: shade up to here');
+    await p.click('.wy-bub [data-a="col"]'); await p.click('.wy-sw [data-c="#E53935"]');
+    { const c = (await S('grid')).col; eq([Object.keys(c).length, c[30], c[39]], [10, '#E53935', '#E53935'], L + ' grid: colour a tenth red'); }
+    await p.keyboard.press('Escape');
+    await dclick(p, 335, 260); await p.click('.wy-bub [data-a="col"]'); await p.click('.wy-sw [data-c="#1E88E5"]'); eq((await S('grid')).col[65], '#1E88E5', L + ' grid: second colour');
+    await p.keyboard.press('Escape');
+    await p.click('[data-mode="hundredths"]'); eq((await S('grid')).mode, 'hundredths', L + ' grid: hundredths');
+    eq(await p.locator('.wy-cf').count(), 20, L + ' grid: colours survive the switch to hundredths');
+    await p.click('[data-t="undo"]'); eq((await S('grid')).mode, 'tenths', L + ' grid: undo the switch');
+    await p.click('.wy-f [data-k="d"]'); await p.click('.wy-f [data-k="d"]'); await kp(p, '.45'); { const s = await S('grid'); eq([s.s, s.mode], [45, 'hundredths'], L + ' grid: keypad 0.45'); }
+    await layout(p, L + ' grid');
+    await tab(p, 'line');
+    await ddrag(p, [550, 230], [844, 230]); { const s = await S('line'); eq([s.shown, s.jumps[1].b], [2, 800], L + ' line: drag a jump'); }
+    await dclick(p, 942, 260); await p.click('.wy-bub [data-a="jump"]'); eq((await S('line')).jumps.slice(-1)[0], { a: 800, b: 900 }, L + ' line: bubble jump here');
+    await p.keyboard.press('Escape');
+    await p.click('.nl-jump[data-jump="0"] .hit'); await p.click('.wy-bub [data-a="col"]'); await p.click('.wy-sw [data-c="#43A047"]');
+    eq((await S('line')).col.j0, '#43A047', L + ' line: colour a jump');
+    await p.keyboard.press('Escape');
+    await p.click('.nl-jump[data-jump="1"] .hit'); await p.click('.wy-bub [data-a="hide"]'); ok(await p.isVisible('.qbox[data-q="j1"]'), L + ' line: hide a jump size');
+    await p.keyboard.press('Escape');
+    await p.click('.qbox[data-q="j1"]'); ok(await p.isHidden('.qbox[data-q="j1"]'), L + ' line: tap ? shows it');
+    await dclick(p, 158, 260); await p.click('.wy-bub [data-a="hide"]'); ok((await S('line')).hide[100], L + ' line: hide 100');
+    await p.keyboard.press('Escape');
+    await p.click('[data-f="step"]'); await kp(p, '200'); eq((await S('line')).step, 200, L + ' line: count by 200');
+    await layout(p, L + ' line');
+    await wyHelpInk(p, L);
+  },
 };
+
+// WY: help popover (steps, teacher tips, Show me), every Show me target exists, ink on the tool, 🪄 colour parts
+async function wyHelpInk(p, L) {
+  await tab(p, 'bundles');
+  const s0 = await bun(p), step = () => p.evaluate(() => (document.querySelector('.wy-help') || {}).dataset.step);
+  await p.click('[data-w="help"]'); ok(await p.isVisible('.wy-help'), L + ' ? opens the help'); eq(await step(), '0', L + ' help starts at step 1');
+  ok((await p.textContent('.wy-say')).length > 20, L + ' help step has words'); ok(await p.isVisible('.wy-demo svg'), L + ' help step has a demo');
+  await layout(p, L + ' help');
+  await p.click('[data-h="next"]'); eq(await step(), '1', L + ' help next'); await p.click('[data-h="back"]'); eq(await step(), '0', L + ' help back');
+  await p.click('[data-ht="teach"]'); ok(await p.locator('.wy-tips li').count() >= 3, L + ' teacher tips'); await p.click('[data-ht="use"]');
+  await p.click('[data-h="next"]'); await p.click('[data-h="next"]'); eq(await step(), '2', L + ' help step 3');
+  await p.click('[data-h="show"]'); await p.waitForSelector('.wy-hand', { timeout: 1500 }); ok(await p.isVisible('.wy-trail'), L + ' Show me plays a ghost finger');
+  eq(await bun(p), s0, L + ' Show me does not change the tool');
+  await p.waitForSelector('.wy-hand', { state: 'detached', timeout: 6000 }); await p.waitForSelector('.wy-help', { timeout: 2000 });
+  eq(await step(), '2', L + ' help comes back at the same step');
+  await p.keyboard.press('Escape');
+  for (const k of ['bundles', 'grid', 'line']) {
+    await tab(p, k);
+    const bad = await p.evaluate(() => TL.wyDefs[TL.wy.k].help.map((st, i) => { const r = st.show(TL.wy); return r && r.pts.length && r.pts.every(Boolean) ? -1 : i; }).filter(i => i >= 0));
+    eq(bad, [], `${L} ${k}: every help step has a Show me target`);
+  }
+  await tab(p, 'bundles');
+  // ink: ✎ swaps the header for the ink bar; strokes are in the drawing's units and do not move the tool
+  await p.click('[data-w="ink"]'); ok(await p.isVisible('.wy-inkbar') && await p.isHidden('.wy-vals'), L + ' ✎ shows the ink bar');
+  await layout(p, L + ' ink bar');
+  await ddrag(p, [600, 400], [800, 450]); eq((await st(p, 'bundles')).ink.length, 1, L + ' pen draws on the tool'); eq(await bun(p), s0, L + ' drawing does not move the bundles');
+  const box = () => p.evaluate(() => { const a = document.querySelector('.wy-ink path').getBoundingClientRect(), s = document.querySelector('.wy-svg svg').getBoundingClientRect(); return [(a.left - s.left) / s.width, (a.top - s.top) / s.height].map(n => Math.round(n * 100)); });
+  const b1 = await box(); await p.click('[data-w="zi"]'); await p.waitForTimeout(150); eq(await box(), b1, L + ' ink scales with the tool (A+)'); await p.click('[data-w="zo"]');
+  await p.click('[data-ink="magic"]'); await dclick(p, 600, 76); eq((await st(p, 'bundles')).col.t[1], '#E53935', L + ' 🪄 colours a tool part');
+  await p.click('[data-ink="eraser"]'); await ddrag(p, [600, 400], [800, 450]); eq((await st(p, 'bundles')).ink.length, 0, L + ' eraser');
+  await p.click('[data-ink="hi"]'); await ddrag(p, [600, 420], [800, 420]); eq((await st(p, 'bundles')).ink[0].t, 'hi', L + ' highlighter');
+  await p.click('[data-ink="done"]'); ok(await p.isHidden('.wy-inkbar') && await p.isVisible('.wy-vals'), L + ' Done returns to the tool');
+  await dclick(p, 476, 76); ok(await p.isVisible('.wy-bub'), L + ' pointer mode: taps reach the tool again'); await p.keyboard.press('Escape');
+  await tab(p, 'grid'); await tab(p, 'bundles'); eq(await p.locator('.wy-ink path').count(), 1, L + ' ink is kept when the tool comes back');
+  await p.click('[data-w="x"]'); await p.click('.reopen'); eq((await st(p, 'bundles')).ink.length, 0, L + ' ✕ clears the tool\'s ink');
+  await tab(p, 'grid'); await p.click('[data-t="reset"]');
+  await p.click('[data-w="ink"]'); await p.click('[data-ink="magic"]'); await ddrag(p, [35, 260], [135, 260]);
+  eq(Object.keys((await st(p, 'grid')).col).length, 30, L + ' 🪄 drag colours 3 tenths');
+  await p.click('[data-ink="done"]');
+}
+
+// first-time coach marks: one at a time, remembered per tool, reset from the help
+async function coachTest(b, W, H) {
+  const L = `WY ${W}x${H} coach`;
+  const p = await b.newPage({ viewport: { width: W, height: H } });
+  const errs = []; p.on('console', m => { if (m.type() === 'error') errs.push(m.text()); }); p.on('pageerror', e => errs.push(e.message));
+  await p.goto(`${BASE}wy.html?theme=light`); await p.waitForFunction(() => document.body.classList.contains('ready'));
+  await p.waitForSelector('.wy-coach', { timeout: 3000 }); ok((await p.textContent('.wy-coach')).includes('Tip 1 of 3'), L + ' first tip');
+  ok(await p.isVisible('.wy-ring'), L + ' the tip rings its target');
+  const cb = await p.evaluate(() => [...document.querySelectorAll('.wy-coach button')].every(b => b.offsetHeight >= 56 && b.offsetWidth >= 56));
+  ok(cb, L + ' tip buttons are 56 px');
+  await p.click('.wy-coach [data-c="ok"]'); ok((await p.textContent('.wy-coach')).includes('Tip 2 of 3'), L + ' one tip at a time');
+  await p.click('.wy-coach [data-c="ok"]'); await p.click('.wy-coach [data-c="ok"]'); eq(await p.locator('.wy-coach').count(), 0, L + ' tips done');
+  eq(await p.evaluate(() => localStorage.getItem('wy:coach:bundles')), '1', L + ' remembered');
+  await p.reload(); await p.waitForFunction(() => document.body.classList.contains('ready')); await p.waitForTimeout(700);
+  eq(await p.locator('.wy-coach').count(), 0, L + ' not shown again');
+  await tab(p, 'grid'); await p.waitForSelector('.wy-coach', { timeout: 3000 }); ok(true, L + ' each tool has its own tips');
+  await p.click('.wy-coach [data-c="skip"]'); eq(await p.locator('.wy-coach').count(), 0, L + ' skip tips');
+  await tab(p, 'bundles'); await p.waitForTimeout(600); eq(await p.locator('.wy-coach').count(), 0, L + ' bundles tips stay done');
+  await p.click('[data-w="help"]'); await p.click('[data-ht="teach"]'); await p.click('[data-h="again"]');
+  await p.waitForSelector('.wy-coach', { timeout: 2000 }); ok((await p.textContent('.wy-coach')).includes('Tip 1 of 3'), L + ' tips can be reset');
+  ok(!errs.length, `${L}: console errors ${errs.join(' | ')}`);
+  await p.close(); console.log(`${L}: done`);
+}
+
+// WY screenshots: [name, width, theme, tool, coach, setup]
+const ell = async (p, cx, cy, rx, ry) => { const pts = []; for (let i = 0; i <= 28; i++) { const a = i / 28 * 2 * Math.PI; pts.push(await scr(p, cx + rx * Math.cos(a), cy + ry * Math.sin(a))); } await p.mouse.move(...pts[0]); await p.mouse.down(); for (const q of pts.slice(1)) await p.mouse.move(...q); await p.mouse.up(); };
+const WYSHOT = [
+  ['wy-1920-bundles-help', 1920, 'light', 'bundles', false, async p => { await p.click('[data-w="help"]'); await p.click('[data-h="next"]'); await p.click('[data-h="next"]'); }],
+  ['wy-1920-grid-bubble', 1920, 'light', 'grid', false, async p => { await p.click('.wy-f [data-k="d"]'); await dclick(p, 185, 260); }],
+  ['wy-1366-line-coach', 1366, 'light', 'line', true, async p => { await p.waitForSelector('.wy-coach'); }],
+  ['wy-1366-dark-bundles', 1366, 'dark', 'bundles', false, async p => { await p.click('.wy-f [data-k="t"]'); await dclick(p, 476, 210); }],
+  ['wy-1920-recolor', 1920, 'light', 'grid', false, async p => {
+    await p.click('[data-w="ink"]'); await p.click('[data-ink="magic"]'); await ddrag(p, [35, 260], [135, 260]);
+    await p.click('[data-ink="c"]'); await p.click('.wy-sw [data-c="#1E88E5"]'); await ddrag(p, [185, 260], [335, 260]); await p.click('[data-ink="done"]');
+    await p.click('.wy-f [data-k="d"]'); await dclick(p, 385, 260); await p.click('.wy-bub [data-a="col"]');
+  }],
+  ['wy-1366-ink-on-tool', 1366, 'light', 'bundles', false, async p => {
+    await p.click('[data-w="ink"]'); await p.click('[data-ink="c"]'); await p.click('.wy-sw [data-c="#E53935"]'); await ell(p, 1085, 78, 132, 74);
+    await p.click('[data-ink="hi"]'); await p.click('[data-ink="c"]'); await p.click('.wy-sw [data-c="#FDD835"]'); await ddrag(p, [470, 300], [860, 300]);
+    await p.click('[data-ink="pen"]'); await p.click('[data-ink="c"]'); await p.click('.wy-sw [data-c="ink"]'); await ddrag(p, [1085, 200], [1085, 420]);
+  }],
+];
 
 // screenshots: [option, w, h, theme, tool, setup]
 const SHOT = [
@@ -205,11 +358,11 @@ const SHOT = [
 
 (async () => {
   const b = await pw.chromium.launch();
-  for (const [W, H] of SIZES) for (const theme of THEMES) for (const o of ['w', 'x', 'y', 'z']) {
+  for (const [W, H] of SIZES) for (const theme of THEMES) for (const o of ['w', 'x', 'y', 'z', 'wy'].filter(o => OPTS.includes(o))) {
     const L = `${o.toUpperCase()} ${W}x${H} ${theme}`;
     const p = await b.newPage({ viewport: { width: W, height: H } });
     const errs = []; p.on('console', m => { if (m.type() === 'error') errs.push(m.text()); }); p.on('pageerror', e => errs.push(e.message));
-    await p.goto(`${BASE}${o}.html?theme=${theme}`); await p.waitForFunction(() => document.body.classList.contains('ready')); await p.waitForTimeout(200);
+    await p.goto(`${BASE}${o}.html?theme=${theme}${o === 'wy' ? '&coach=0' : ''}`); await p.waitForFunction(() => document.body.classList.contains('ready')); await p.waitForTimeout(200);
     eq(await p.evaluate(() => document.documentElement.dataset.theme), theme, L + ' theme from the address');
     await layout(p, L + ' first view');
     await chrome(p, L);
@@ -218,12 +371,13 @@ const SHOT = [
     await p.close();
     console.log(`${L}: done`);
   }
+  if (OPTS.includes('wy')) for (const [W, H] of SIZES) await coachTest(b, W, H);
   // index: switcher, theme reaches the option, "today" picture
-  for (const [W, H] of SIZES) {
+  if (OPTS.includes('index')) for (const [W, H] of SIZES) {
     const p = await b.newPage({ viewport: { width: W, height: H } });
     const errs = []; p.on('console', m => { if (m.type() === 'error') errs.push(m.text()); }); p.on('pageerror', e => errs.push(e.message));
     await p.goto(`${BASE}index.html?theme=light`); await p.waitForTimeout(400);
-    for (const o of ['x', 'y', 'z', 'w']) {
+    for (const o of ['x', 'y', 'z', 'wy', 'w']) {
       await p.click(`[data-o="${o}"]`); await p.waitForTimeout(500);
       const f = p.frame({ url: new RegExp(`/${o}\\.html`) }); ok(!!f, `index ${W}: option ${o} loads`);
       if (f) { await f.waitForFunction(() => document.body.classList.contains('ready')); ok(await f.isVisible('.win'), `index ${W}: option ${o} shows a window`); }
@@ -235,15 +389,23 @@ const SHOT = [
     ok(await p.evaluate(() => { const i = document.querySelector('.now img'); return i && i.complete && i.naturalWidth > 100; }), `index ${W}: today picture`);
     ok(!(await p.evaluate(() => document.documentElement.scrollWidth > innerWidth + 1)), `index ${W}: no sideways scroll`);
     ok(!errs.length, `index ${W}: console errors ${errs.join(' | ')}`);
-    if (WANT_SHOTS) { await p.click(`[data-o="${W === 1920 ? 'y' : 'z'}"]`); await p.waitForTimeout(700); await p.screenshot({ path: path.join(SHOTS, `index-${W}-${W === 1920 ? 'dark' : 'dark'}.jpg`), type: 'jpeg', quality: 70 }); }
+    if (WANT_SHOTS) { await p.click(`[data-o="${W === 1920 ? 'wy' : 'z'}"]`); await p.waitForTimeout(700); await p.screenshot({ path: path.join(SHOTS, `index-${W}-${W === 1920 ? 'dark' : 'dark'}.jpg`), type: 'jpeg', quality: 70 }); }
     await p.close();
   }
-  if (WANT_SHOTS) for (const [o, W, theme, tool, setup] of SHOT) {
+  if (WANT_SHOTS) for (const [o, W, theme, tool, setup] of SHOT.filter(x => OPTS.includes(x[0]))) {
     const H = W === 1920 ? 1080 : 768;
     const p = await b.newPage({ viewport: { width: W, height: H } });
     await p.goto(`${BASE}${o}.html?theme=${theme}&tool=${tool}`); await p.waitForFunction(() => document.body.classList.contains('ready')); await p.waitForTimeout(250);
     await setup(p); await p.waitForTimeout(500);
     await p.screenshot({ path: path.join(SHOTS, `${o.toUpperCase()}-${W}-${tool}-${theme}.jpg`), type: 'jpeg', quality: 70 });
+    await p.close();
+  }
+  if (WANT_SHOTS && OPTS.includes('wy')) for (const [name, W, theme, tool, coach, setup] of WYSHOT) {
+    const H = W === 1920 ? 1080 : 768;
+    const p = await b.newPage({ viewport: { width: W, height: H } });
+    await p.goto(`${BASE}wy.html?theme=${theme}&tool=${tool}${coach ? '' : '&coach=0'}`); await p.waitForFunction(() => document.body.classList.contains('ready')); await p.waitForTimeout(300);
+    await setup(p); await p.waitForTimeout(900);
+    await p.screenshot({ path: path.join(SHOTS, `${name}.jpg`), type: 'jpeg', quality: 70 });
     await p.close();
   }
   await b.close();

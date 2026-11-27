@@ -37,6 +37,10 @@
   .thumb img { width: 100%; display: block; }
   .thumb p { margin: 0; padding: 8px 10px; font-size: 13px; color: var(--muted); }
   .try { background: var(--accent-soft); border-radius: 12px; padding: 10px 12px; }
+  .pick button.rec { border: 2px solid var(--good); }
+  .pick button.rec i { font-style: normal; font-size: 12px; font-weight: 700; color: #fff; background: var(--good); border-radius: 8px; padding: 2px 6px; }
+  .chosen { margin: 0 0 12px; padding: 10px 12px; border-radius: 12px; background: color-mix(in srgb, var(--good) 14%, transparent); border-left: 4px solid var(--good); }
+  .chosen q { font-style: italic; }
   @media (max-width: 1500px) { .main { grid-template-columns: minmax(0, 1fr) 320px; } .pick button span { display: none; } .pick button { padding: 0 8px; } }
 </style>
 </head>
@@ -44,6 +48,7 @@
 <header class="top">
   <h1>Tool looks<small>Pick the look for every tool window</small></h1>
   <nav class="pick" aria-label="Option">
+    <button data-o="wy" class="rec" title="Chosen by Tim, 27 Nov"><b>WY</b><span>Touch + Context</span><i>Chosen</i></button>
     <button data-o="w"><b>W</b><span>Direct touch</span></button>
     <button data-o="x"><b>X</b><span>Side rail</span></button>
     <button data-o="y"><b>Y</b><span>Context actions</span></button>
@@ -62,6 +67,11 @@
   'use strict';
   const COMPLAINTS = ['"Change numbers" folded away at the bottom', '11 pill buttons in two rows: busy and messy'];
   const O = {
+    wy: { name: 'Touch + Context', chosen: true, idea: 'The mix Tim chose: act directly on the picture (drag, circle, paint) AND tap any part for a small bubble with 2 to 4 actions for exactly that thing. Every bubble action names its gesture, so the bubble teaches the fast way. Values sit in the header as fields; one 👁 shows the answers. Help is built in: ?, Show me and first-time tips.',
+      fix: [['Nothing folded away', 'Every value is a field in the header: "?" until shown, tap to change with a big keypad.'], ['No pill walls', 'Gestures on the picture + a 2-4 action bubble where you tap; +/− only in the column headings.'], ['Step-by-step help in every tool', '? opens 5-7 illustrated steps with Next/Back; Show me plays the gesture with a ghost finger; first-time tips, one at a time.'], ['Recolour and draw on the tool', 'Colour any rod, tenth, jump or number (bubble or 🪄); ✎ draws on the tool and the ink moves and scales with it.']],
+      pro: ['Fast path (gestures) and discoverable path (bubble) always do the same thing', 'Calm screen: the picture gets most of the window', 'One template for all 71 tool keys (see TOOL_DESIGN.md)', 'Help, tips and hints come from per-tool data, one shared component'],
+      con: ['Two ways to do things must stay in sync in every tool (the template enforces it)', 'A bubble can cover part of the picture (it opens above the finger, never on the readout)', 'Coach marks must stay few (3 per tool) or they nag'],
+      try: ['Bundles: tap a ten, Colour red, then Break: 10 red ones', 'Bundles: draw a ring round 4 ones, Colour them', 'Grid: ✎ → Colour parts, drag 3 tenths red and 4 blue (0.3 + 0.4)', 'Number line: drag from 500 to 800, tap a jump, Colour', 'Any tool: ? → Show me'] },
     w: { name: 'Direct touch', idea: 'The picture is the control. Tap a bundle to break it, circle 10 sticks to bundle them, drag a ten into the bucket. The only buttons are + and − inside each column heading.',
       fix: [['Tap any number to change it', 'A big keypad opens right on the number. Nothing is folded away.'], ['No action buttons at all', 'The 11 pills become gestures on the picture plus +/− in the column headings.']],
       pro: ['Most hands-on: it behaves like real sticks and a real bucket', 'Fewest things on screen; the picture gets almost the whole window', 'Same moves in every tool: tap, drag, circle', 'Numbers are edited where they are shown'],
@@ -96,8 +106,9 @@
       return;
     }
     const d = O[o];
+    const ch = d.chosen ? `<p class="chosen"><b>Tim, 27 Nov:</b> <q>I really like the direct touch and the context actions maybe a mix of both. We will definitely need step by step how to use or help popups too.</q> Spec: TOOL_DESIGN.md; audit of every tool: TOOL_AUDIT.md.</p>` : '';
     view.innerHTML = `<iframe title="Option ${o.toUpperCase()}: ${d.name}" src="${o}.html?embed=1&theme=${TL.theme.get()}"></iframe>`;
-    info.innerHTML = `<h2>${o.toUpperCase()} · ${TL.esc(d.name)}</h2><p class="idea">${TL.esc(d.idea)}</p>` +
+    info.innerHTML = `<h2>${o.toUpperCase()} · ${TL.esc(d.name)}</h2>${ch}<p class="idea">${TL.esc(d.idea)}</p>` +
       `<h3>Fixes Tim's complaints</h3><ul class="fix">${d.fix.map(([a, b]) => `<li><span>${TL.esc(a)}<b>${TL.esc(b)}</b></span></li>`).join('')}</ul>` +
       `<h3>Good</h3><ul class="pro">${li(d.pro)}</ul><h3>Watch out</h3><ul class="con">${li(d.con)}</ul>` +
       `<h3>Try this</h3><ul class="try">${li(d.try)}</ul>` +
@@ -108,7 +119,7 @@
   TL.theme.set(TL.theme.get());
   tb.onclick = () => { TL.theme.toggle(); const f = view.querySelector('iframe'); if (f) f.contentWindow.postMessage({ tlTheme: TL.theme.get() }, '*'); };
   const h = location.hash.slice(1);
-  show(O[h] || h === 'now' ? h : 'w');
+  show(O[h] || h === 'now' ? h : 'wy');
   document.body.classList.add('ready');
 })();
 </script>
