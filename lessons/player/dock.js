@@ -250,7 +250,8 @@
       g.innerHTML = '<span class="gtl">Tools:</span>';
       list.forEach(cfg => {
         const T = (window.AwsajPlayer || {}).TOOLS || {}, t = T[cfg.k], b = document.createElement('button');
-        b.className = 'gtb'; b.type = 'button'; b.textContent = cfg.label || (t ? t[0] : cfg.k);
+        b.className = 'gtb'; b.type = 'button'; b.textContent = t ? t[0] : cfg.k;          // tool name; set-up label as a small line
+        if (cfg.label && cfg.label !== b.textContent) { const l = document.createElement('small'); l.className = 'gbsub'; l.textContent = cfg.label; b.appendChild(l); b.title = cfg.label; }
         if (t) b.onclick = () => t[1](cfg); else { b.disabled = true; b.title = 'Coming soon'; }
         g.appendChild(b);
       });

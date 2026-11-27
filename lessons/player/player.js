@@ -1344,6 +1344,7 @@
       Object.assign(m, v, { p: i, _html: true });
     });
     SMAP.forEach(x => delete x._seen);
+    if (moved) try { fbSheetMarks(); } catch (e) { }
     if (moved && sheetQ) { const f = document.querySelector('.sfocus'); if (f) { const pgs = sheetPages[sheetQ.p]; if (pgs && f.parentElement !== pgs.el) pgs.el.appendChild(f); f.dataset.p = sheetQ.p; placeFocus(f, sheetQ); } }
   }
   function watchHtmlPage(i, f) {
@@ -1444,7 +1445,9 @@
      it will do and a 💬 button to ask for it (the feedback dialog, with the tool and problem filled in). */
   const bestParse = el => { let list = [], meta = {}; try { list = JSON.parse(el.dataset.best || '[]'); } catch (e) { }
     try { meta = JSON.parse(el.dataset.meta || '{}') || {}; } catch (e) { } return { list: Array.isArray(list) ? list.filter(c => c && typeof c.k === 'string') : [], meta, src: el.dataset.src || 'best' }; };
-  const bestName = (cfg, meta) => { const t = TOOLS[cfg.k]; return cfg.label || (t ? t[0] : (meta[cfg.k] && meta[cfg.k].name) || cfg.k); };
+  // the button names the TOOL (its catalogue name); a set-up label (cfg.label, e.g. "Lunch things: apple, drink") is only
+  // the small line under it (Tim, 27 Nov: a label shown as the tool's name)
+  const bestName = (cfg, meta) => { const t = TOOLS[cfg.k]; return t ? t[0] : (meta[cfg.k] && meta[cfg.k].name) || cfg.k; };
   function bestPop(el, cfg, m) {
     const old = el.querySelector('.gbpop'); if (old) { old.remove(); if (old.dataset.k === cfg.k) return; }
     const p = document.createElement('div'); p.className = 'gbpop'; p.dataset.k = cfg.k;
@@ -1470,7 +1473,8 @@
       b.type = 'button'; b.className = 'gbb' + (t ? '' : ' planned'); b.dataset.k = cfg.k;
       if (!sup) { const n = document.createElement('span'); n.className = 'gbn'; n.textContent = i + 1; b.appendChild(n); }
       const s = document.createElement('span'); s.className = 'gbt'; s.textContent = bestName(cfg, meta); b.appendChild(s);
-      if (t) { b.title = 'Open it with this problem'; b.onclick = () => t[1](cfg); }
+      if (cfg.label && cfg.label !== s.textContent) { const l = document.createElement('small'); l.className = 'gbsub'; l.textContent = cfg.label; s.appendChild(l); }
+      if (t) { b.title = 'Open it with this problem' + (cfg.label ? ': ' + cfg.label : ''); b.onclick = () => t[1](cfg); }
       else {
         b.setAttribute('aria-label', bestName(cfg, meta) + ' (coming soon: not built yet)'); b.title = 'Coming soon' + (m.why ? ': ' + m.why : '');
         const c = document.createElement('span'); c.className = 'gbs'; c.textContent = 'coming soon'; b.appendChild(c);
@@ -1546,7 +1550,8 @@
       box.innerHTML = '<span class="gtl">Tools:</span>';
       list.forEach(cfg => {
         const T = (window.AwsajPlayer || {}).TOOLS || {}, t = T[cfg.k], b = document.createElement('button');
-        b.className = 'gtb'; b.textContent = cfg.label || (t ? t[0] : cfg.k);
+        b.className = 'gtb'; b.textContent = t ? t[0] : cfg.k;          // the tool's name; its set-up label as a small line
+        if (cfg.label && cfg.label !== b.textContent) { const l = document.createElement('small'); l.className = 'gbsub'; l.textContent = cfg.label; b.appendChild(l); b.title = cfg.label; }
         if (t) b.onclick = () => t[1](cfg); else { b.disabled = true; b.title = 'Coming soon'; }
         box.appendChild(b);
       });
@@ -1808,10 +1813,11 @@
     const seen = new Set();
     SMAP.forEach(m => {
       const pg = sheetPages[m.p], id = m.p + '|' + m.q; if (!pg || !pg.el || seen.has(id)) return; seen.add(id);
-      if ([...pg.el.querySelectorAll('.sqfb')].some(x => x.dataset.id === id)) return;
+      const was = [...pg.el.querySelectorAll('.sqfb')].find(x => x.dataset.id === id);
+      if (was) { was.style.top = (m.b * 100) + '%'; was.style.left = (m.r * 100) + '%'; return; }   // follow the re-measured cell (remapHtmlPage)
       const b = document.createElement('button'); b.type = 'button'; b.className = 'sqfb'; b.dataset.id = id; b.dataset.q = m.q; b.textContent = '💬';
       b.title = 'Feedback on ' + probOf(m.q).label;
-      b.style.top = (m.t * 100) + '%'; b.style.left = (m.l * 100) + '%';
+      b.style.top = (m.b * 100) + '%'; b.style.left = (m.r * 100) + '%';   // inside the cell's bottom-right corner (css)
       ['pointerdown', 'pointerup'].forEach(t => b.addEventListener(t, e => e.stopPropagation()));
       b.onclick = e => { e.stopPropagation(); openFb({ type: 'problem', problem: Object.assign(probOf(m.q), { page: m.p + 1 }) }); };
       pg.el.appendChild(b);

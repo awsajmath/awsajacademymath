@@ -37,6 +37,7 @@ body.dock-on .panel[data-docked="1"] .ph .pbtns{flex:1 1 100%;flex-wrap:wrap;jus
 #dockStrip .gtools{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:2px 0 4px;break-inside:avoid}
 #dockStrip .gtools .gtl{font:700 13px Lexend,sans-serif;color:#1F5FA8}
 #dockStrip .gtools .gtb{font:600 14px Andika,sans-serif;border:1.5px solid #1F5FA8;background:#fff;color:#1F5FA8;border-radius:16px;padding:3px 10px;cursor:pointer}
+#dockStrip .gtools .gtb .gbsub{display:block;font:500 11px Andika,sans-serif;opacity:.8}
 #dockStrip .gtools .gtb:hover{background:#1F5FA8;color:#fff}
 /* the ⚙ settings button on the toolbar, and its menu */
 #dockMenu{position:fixed;right:10px;bottom:72px;z-index:60;display:none;width:min(380px,92vw);background:#fff;color:#1d2a3a;border:2px solid #333;border-radius:12px;box-shadow:0 8px 30px rgba(0,0,0,.4);padding:10px 14px 12px;font:15px/1.35 Andika,sans-serif}

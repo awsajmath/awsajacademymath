@@ -492,12 +492,12 @@ ${main}${tw}</body></html>`;
     return v && typeof v === 'object' ? { en: v.en || v.w || v.term || v.word, m: v.m || v.meaning, ar: v.ar || v.arabic, tr: v.tr || v.translit } : { en: String(v) };
   }).filter(v => v.en);
   const toolsText = P => { if (!P.tools) return ''; let list = []; try { list = JSON.parse(P.tools.dataset.tools || '[]'); } catch (e) { }
-    return list.length ? list.map(c => esc(c.label || toolName(c.k))).join(' · ') : ''; };
+    return list.length ? list.map(c => esc(toolName(c.k) + (c.label ? ' (' + c.label + ')' : ''))).join(' · ') : ''; };   // the tool's name first
   // the best tools in print, as text in rank order: "1. Number line · 2. Fraction bars · 3. Area model (coming soon)"
   const bestText = P => { if (!P.best || P.best.dataset.src === 'tools') return ''; let l = [], m = {};
     try { l = JSON.parse(P.best.dataset.best || '[]'); } catch (e) { } try { m = JSON.parse(P.best.dataset.meta || '{}') || {}; } catch (e) { }
     const T = (window.AwsajPlayer || {}).TOOLS || {};
-    return l.slice(0, 3).map((c, i) => `${i + 1}. ` + esc(c.label || (T[c.k] ? T[c.k][0] : (m[c.k] && m[c.k].name) || c.k)) + (T[c.k] ? '' : ' (coming soon)')).join(' · '); };
+    return l.slice(0, 3).map((c, i) => `${i + 1}. ` + esc((T[c.k] ? T[c.k][0] : (m[c.k] && m[c.k].name) || c.k) + (c.label ? ' (' + c.label + ')' : '')) + (T[c.k] ? '' : ' (coming soon)')).join(' · '); };
   const notePartsOf = (html, intro) => { const box = shapedBox(html, intro); return parts(box); };
   // the Visual / concrete support card in print: its parts, and its tools by name
   function supportHtml(P) {

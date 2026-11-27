@@ -524,6 +524,17 @@ def one(kind, s=100, col=None):
     return svg._svg(s + 8, s + 8, pkpic(kind, 4 + s / 2, 4 + s / 2, s, col))
 
 
+def apart(target_svg, choices_svg, gap=18):
+    """a target card (to match) set apart from the choices: a dashed divider, then the choices together on a grey tray,
+    so the target is never read as one more choice (Tim, 27 Nov: "Identify a set" Check B)."""
+    cw, chh = _size(choices_svg)
+    tray = svg._svg(cw + 28, chh + 28, f'<rect x="2" y="2" width="{cw + 24}" height="{chh + 24}" rx="18" fill="#eef1f5" stroke="#c3cad3" stroke-width="2"/>'
+                    + _place(choices_svg, 14, 14))
+    H = max(_size(target_svg)[1], chh + 28)
+    div = svg._svg(14, H, f'<line data-sep="1" x1="7" y1="4" x2="7" y2="{H - 4}" stroke="#9aa3ad" stroke-width="3" stroke-dasharray="8 7" stroke-linecap="round"/>')
+    return side(target_svg, div, tray, gap=gap)
+
+
 def choose(kinds, s=90, gap=26, col=None, write=True):
     """pictures side by side, each in its own box (to circle or color one)."""
     cols = col if isinstance(col, (list, tuple)) else [col] * len(kinds)

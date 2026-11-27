@@ -5,6 +5,7 @@ three straight sides / 3 corners"; "I know this is a circle because it is round"
 size and type), the step page (notes and guidance, key questions, sentence stems, adult-led activities: a mystery box,
 big triangles made with sticks and ropes, printing with flat faces, a tuff tray) and its Guide D teaching guide.
 All pictures are redrawn."""
+from defs._pk_a import apart
 from defs._pk_b2 import (_gd, V, side, stack, row, dplate, numcards, shp, boxshapes, frame, drawbox, guide, WARM_GUIDE,
                          attach, match, A)
 
@@ -48,13 +49,13 @@ L = dict(
                    "Turn it slowly: 'It is still a triangle.' All say: 'I know this is a triangle because it has 3 corners.'"),
     ],
     wedo=[
-        dict(prompt="Find a shape the same as mine.", svg=side(frame(shp("circle", 140, "#2f6fd1"), pad=10, fill="#fff7d6"),
-                                                              boxshapes([("triangle", None, 0), ("circle", "#ffd84a", 0), ("tri_right", None, 0)], s=100), gap=60),
+        dict(prompt="Find a shape the same as mine.", svg=apart(frame(shp("circle", 140, "#2f6fd1"), pad=10, fill="#fff7d6"),
+                                                              boxshapes([("triangle", None, 0), ("circle", "#ffd84a", 0), ("tri_right", None, 0)], s=100)),
              a="the yellow circle: “It is the same because it is round.”",
              notes="Hold up a blue circle. A child finds a shape the same from the tray. ASK: 'Why is it the same?' (It is round.) "
                    "SAY: 'It is a different color. It is still a circle.'"),
-        dict(prompt="Find a shape that is different.", svg=side(frame(shp("triangle", 140, "#d33"), pad=10, fill="#fff7d6"),
-                                                               boxshapes([("triangle", "#7cc45a", 180), ("circle", None, 0), ("tri_thin", None, 0)], s=100), gap=60),
+        dict(prompt="Find a shape that is different.", svg=apart(frame(shp("triangle", 140, "#d33"), pad=10, fill="#fff7d6"),
+                                                               boxshapes([("triangle", "#7cc45a", 180), ("circle", None, 0), ("tri_thin", None, 0)], s=100)),
              a="the circle: “It is different because it is round. It has no corners.”",
              notes="Hold up a red triangle. ASK: 'Which shape is different?' A child points to the circle. "
                    "Student: 'It is different because it is round.' Then: 'Is the thin one a triangle?' (Yes, 3 corners.)"),
