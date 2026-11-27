@@ -272,3 +272,53 @@ L["warm4_guides"] = [
           support=_S(["Put 2 leaves, a stone and an acorn on the table.", "Put the leaves in a hoop."], ["Point to each picture: leaf or not?", "Circle the 2 leaves."],
                      "“Leaves go together. There are 2 leaves.”", [OB(("leaf", 2, "green"), ("ball", 1, "brown"))])),
 ]
+
+
+# ---------- best tools (handoff/team/BESTTOOLS.md, Tim 27 Nov): each problem's 2-3 best tools, ranked, pre-loaded with its
+# values (rank 1 = the lesson's own model, then the bridge, then another view), and the support card's concrete / visual tools
+from lessons import set_best, set_support_tools  # noqa: E402
+from defs import _bpka as b  # noqa: E402
+set_best(L, {
+    "warm": [
+        [b.OBI(("ball", 1, "blue"), ("ball", 1, "yellow"), ("ball", 1, "red")), b.SORT(["blue ball", "yellow ball", "red ball"], ["red", "not red"], answers=["not red", "not red", "red"])],
+        [b.DI(2), b.DC(2, "dice"), b.FD(2, "dice")],
+        [b.OBI(("teddy", 3, "brown"), ("fish", 1, "blue")), b.SORT(["teddy", "teddy", "fish", "teddy"], ["the same", "odd one out"], answers=["the same", "the same", "odd one out", "the same"])],
+        [b.OBI(("leaf", 2, "green"), ("ball", 1, "brown")), b.SORT(["leaf", "stone", "leaf", "acorn"], ["leaves", "not leaves"], answers=["leaves", "not leaves", "leaves", "not leaves"])],
+    ],
+    "prereq": [
+        [b.CM(3, "ball", "line"), b.OB("ball", 3), b.FG(3)],
+        [b.OBI(("sock", 2, "red"), ("sock", 2, "yellow")), b.SORT(["red sock", "yellow sock", "red sock", "yellow sock"], ["red", "yellow"], answers=["red", "yellow", "red", "yellow"])],
+    ],
+    "ido": [
+        [b.ML(6, 2, "sock", "sock"), b.OBI(("sock", 6, "red"), ("sock", 2, "yellow")), b.CT(6, 2)],
+        [b.ML(4, 6, "ball", "cube"), b.OBI(("ball", 4), ("cube", 6, "green")), b.CMP(4, 6)],
+    ],
+    "wedo": [
+        [b.ML(3, 5, "orange", "strawberry", spread="tricky"), b.OBI(("apple", 3, "orange"), ("apple", 5, "red")), b.CT(3, 5)],
+        [b.ML(4, 4, "acorn", "leaf"), b.OBI(("leaf", 4, "green"), ("cube", 4, "brown")), b.CT(4, 4)],
+        [b.ML(5, 2, "cube", "cube"), b.CT(5, 2), b.OBI(("cube", 5, "blue"), ("cube", 2, "red"))],
+        [b.ML(4, 3, "cup", "spoon"), b.OBI(("cup", 4, "blue"), ("spoon", 3)), b.CMP(4, 3)],
+    ],
+    "youdo": [
+        [b.ML(3, 6, "apple", "apple", spread="tricky"), b.CT(3, 6), b.OBI(("apple", 3, "red"), ("apple", 6, "red"))],
+        [b.ML(1, 4, "fish", "fish"), b.OBI(("fish", 1, "blue"), ("fish", 4, "orange")), b.CT(1, 4)],
+        [b.ML(4, 2, "cup", "spoon"), b.OBI(("cup", 4, "red"), ("spoon", 2)), b.CMP(4, 2)],
+        [b.ML(3, 3, "ball", "ball"), b.OB("ball", 3), b.CN(3)],
+    ],
+    "exit": [
+        [b.ML(5, 2, "duck", "duck"), b.CT(5, 2), b.OBI(("cube", 5, "yellow"), ("cube", 2, "blue"))],
+    ],
+})
+set_support_tools(L, {
+    "warm": [(b.OBI(("ball", 1, "blue"), ("ball", 1, "yellow"), ("ball", 1, "red")), b.SORT(["blue ball", "yellow ball", "red ball"], ["red", "not red"], answers=["not red", "not red", "red"])),
+             (b.CN(2, color="red"), b.DC(2, "dice")),
+             (b.OBI(("teddy", 3, "brown"), ("fish", 1, "blue")), b.SORT(["teddy", "teddy", "fish", "teddy"], ["the same", "odd one out"], answers=["the same", "the same", "odd one out", "the same"])),
+             (b.OBI(("leaf", 2, "green"), ("ball", 1, "brown")), b.SORT(["leaf", "stone", "leaf", "acorn"], ["leaves", "not leaves"], answers=["leaves", "not leaves", "leaves", "not leaves"]))],
+    "prereq": [(b.CM(3, "ball", "line"), b.OB("ball", 3)), (b.OBI(("sock", 2, "red"), ("sock", 2, "yellow")), b.SORT(["red sock", "yellow sock", "red sock", "yellow sock"], ["red", "yellow"], answers=["red", "yellow", "red", "yellow"]))],
+    "ido": [(b.OBI(("sock", 6, "red"), ("sock", 2, "yellow")), b.ML(6, 2, "dot", "dot")), (b.OBI(("ball", 4), ("cube", 6, "green")), b.ML(4, 6, "dot", "dot"))],
+    "wedo": [(b.OBI(("apple", 3, "orange"), ("apple", 5, "red")), b.ML(3, 5, "dot", "dot")), (b.OBI(("leaf", 4, "green"), ("cube", 4, "brown")), b.ML(4, 4, "dot", "dot")),
+             (b.CT(5, 2), b.ML(5, 2, "dot", "dot")), (b.OBI(("cup", 4, "blue"), ("spoon", 3)), b.ML(4, 3, "cup", "spoon"))],
+    "youdo": [(b.ML(3, 6, "counter", "counter"), b.ML(3, 6, "apple", "apple")), (b.ML(1, 4, "counter", "counter"), b.ML(1, 4, "fish", "fish")),
+              (b.OBI(("cup", 4, "red"), ("spoon", 2)), b.ML(4, 2, "cup", "spoon")), (b.ML(3, 3, "ball", "counter"), b.ML(3, 3, "ball", "ball"))],
+    "exit": [(b.ML(5, 2, "counter", "counter"), b.ML(5, 2, "duck", "duck"))],
+})

@@ -297,3 +297,52 @@ L["warm4_guides"] = [
                      "“5 cubes reaches highest. Orange is the tallest.”",
                      [{"k": "unitmeasure", "mode": "height", "unit": "cubes", "units": True, "items": [{"name": "green", "len": 3, "color": "green"}, {"name": "purple", "len": 2, "color": "purple"}, {"name": "orange", "len": 5, "color": "orange"}]}])),
 ]
+
+
+# ---------- best tools (handoff/team/BESTTOOLS.md, Tim 27 Nov): each problem's 2-3 best tools, ranked, pre-loaded with its
+# values (rank 1 = the lesson's own model, then the bridge, then another view), and the support card's concrete / visual tools
+from lessons import set_best, set_support_tools  # noqa: E402
+from defs import _bpka as b  # noqa: E402
+_TT = lambda a, c: b.TF(a, c, frames=2)
+_H = lambda *it: b.UM(*it, mode="height", unit="cubes", units=True)
+set_best(L, {
+    "warm": [
+        [b.FG(5, hide=True), b.FV(5), b.FD(5, "fingers")],
+        [b.JUG(0.6, 1, 0), b.POUR(["cup", "cup", "cup"], [0.6, 1, 0], ask="empty")],
+        [b.S2("triangle", "circle", "square", show=["vertices"], hide=True), b.HUNT(["clock", "plate", "sign"], ["circle"], mode="2d", ask="circle")],
+        [_H(("green", 3, "green"), ("purple", 2, "purple"), ("orange", 5, "orange")), b.CT(3, 2, 5)],
+    ],
+    "prereq": [
+        [b.ML(5, 2, "apple", "apple"), b.CMP(5, 2), b.CT(5, 2)],
+        [b.TF(9), b.NT(1, 10, marker=9), b.FD(9, "tenframe")],
+    ],
+    "ido": [
+        [b.ML(10, 8, "apple", "pear"), b.CMP(10, 8), _TT(10, 8)],
+        [_TT(6, 3), b.DC(9, "domino", parts=[6, 3]), b.FD(9, "domino", parts=[6, 3])],
+    ],
+    "wedo": [
+        [b.NT(1, 10, marker=9), b.TF(9), b.DC(9, "domino", parts=[4, 5])],
+        [_TT(10, 9), b.ML(10, 9), b.CMP(10, 9)],
+        [_H(("Book A", 6, "blue"), ("Book B", 8, "red")), b.CMP(6, 8), b.ML(6, 8, mode="towers")],
+        [b.ML(7, 7, "button", "button"), _TT(7, 7), b.CMP(7, 7)],
+    ],
+    "youdo": [
+        [b.ML(9, 6, "ball", "car", spread="tricky"), b.CMP(9, 6), _TT(9, 6)],
+        [_TT(10, 7), b.CMP(10, 7), b.ML(10, 7)],
+        [b.DC(7, "domino", parts=[2, 5]), b.DC(7, "domino", parts=[3, 4]), _TT(2, 5)],
+        [b.TF(8), b.NT(1, 10, marker=8), b.CMP(8, "?", answer=9)],
+    ],
+    "exit": [
+        [b.ML(8, 6, "cookie", "strawberry"), b.CMP(6, 8), b.ML(5, 5, "star", "star")],
+    ],
+})
+set_support_tools(L, {
+    "warm": [(b.FG(5), b.FV(5)), (b.POUR(["cup"], [1], ask="empty"), b.JUG(0.6, 1, 0)), (b.PB(["triangle", "square"]), b.S2("triangle", "circle", "square", show=["vertices"])),
+             (b.CT(3, 2, 5), _H(("green", 3, "green"), ("purple", 2, "purple"), ("orange", 5, "orange")))],
+    "prereq": [(b.ML(5, 2, "counter", "counter"), b.ML(5, 2, "dot", "dot")), (b.TF(9), b.NT(1, 10, marker=9))],
+    "ido": [(b.ML(10, 8, "counter", "counter"), _H(("apples", 10, "red"), ("pears", 8, "blue"))), (_TT(6, 3), b.DC(9, "domino", parts=[6, 3]))],
+    "wedo": [(b.TF(9), b.NT(1, 10, marker=9)), (_TT(10, 9), b.ML(10, 9)), (b.CT(6, 8), _H(("Book A", 6, "red"), ("Book B", 8, "blue"))), (_TT(7, 7), b.ML(7, 7))],
+    "youdo": [(b.ML(9, 6, "counter", "counter"), b.ML(9, 6, "ball", "car")), (_TT(10, 7), b.TF(7)), (b.DC(7, "domino", parts=[2, 5]), b.DC(7, "domino", parts=[3, 4])),
+              (b.TF(8, 1), b.NT(1, 10, marker=8))],
+    "exit": [([b.ML(8, 6, "counter", "counter"), b.ML(5, 5, "counter", "counter")], [b.CMP(6, 8), b.CMP(5, 5)])],
+})

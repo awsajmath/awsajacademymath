@@ -317,3 +317,54 @@ L["warm4_guides"] = [
           support=_S(["Put a ball under a table. Say “under”.", "Put it on the table. Say “on”."], ["Point to the table in each picture.", "Is the ball below it?"],
                      "“Under means below.”", [{"k": "position", "obj": "ball", "hide": True}])),
 ]
+
+
+# ---------- best tools (handoff/team/BESTTOOLS.md, Tim 27 Nov): each problem's 2-3 best tools, ranked, pre-loaded with its
+# values (rank 1 = the lesson's own model, then the bridge, then another view), and the support card's concrete / visual tools
+from lessons import set_best, set_support_tools  # noqa: E402
+from defs import _bpka as b  # noqa: E402
+_PT = lambda *p: b.PB(list(p), outline="triangle", big=True)
+_PH = lambda *p: b.PB(list(p), outline="hexagon")
+_TRI = [[[0, 0], [4, 0], [2, 4]]]
+set_best(L, {
+    "warm": [
+        [b.DI(6), b.DC(6, "dice"), b.FD(6, "dice")],
+        [b.FV(4), b.NT(1, 5, marker=4, hide=[5]), b.SM("plate", "apple", 4, 1, "join")],
+        [b.ML(7, 9, "button", "button"), b.CMP(7, 9), b.TF(7, 9, frames=2)],
+        [b.POS("ball"), b.PS("table", [["ball", "under", "table"]], ask="under")],
+    ],
+    "prereq": [
+        [b.PB(["triangle", "triangle", "triangle"]), b.CM(3, "counter", "line"), b.S2("triangle", "triangle", "triangle")],
+        [b.PB(["triangle"], outline="square"), b.S2("circle", "right triangle", "rectangle", show=["sides"])],
+    ],
+    "ido": [
+        [_PT("trapezoid", "triangle"), b.S2("trapezoid", "triangle", show=["sides"]), b.TG("triangle")],
+        [_PT("triangle", "rhombus", "triangle"), b.S2("triangle", "rhombus", "triangle", show=["sides"])],
+    ],
+    "wedo": [
+        [_PT("triangle", "triangle", "triangle", "triangle"), b.S2("triangle", {"name": "triangle", "rotate": 180}), b.GB(_TRI, show=["sides"])],
+        [b.PB(["hexagon", "triangle", "triangle", "triangle"]), b.S2("hexagon", "triangle", show=["sides"])],
+        [_PH("trapezoid", "trapezoid"), b.S2("hexagon", "trapezoid", show=["sides"])],
+        [_PH("rhombus", "rhombus", "rhombus"), _PH("triangle", "triangle", "triangle", "triangle", "triangle", "triangle"), b.S2("hexagon", "rhombus", "triangle")],
+    ],
+    "youdo": [
+        [_PT("triangle", "rhombus", "triangle"), b.CM(3, "counter", "line"), b.S2("triangle", "rhombus", "triangle")],
+        [_PH("triangle", "triangle", "triangle", "triangle", "triangle", "triangle"), b.CM(6, "counter", "ring"), b.S2("hexagon", "triangle")],
+        [_PT("trapezoid", "triangle"), b.S2("trapezoid", "triangle", "square", "circle", show=["sides"])],
+        [_PT("triangle", "triangle", "triangle", "triangle"), b.GB(_TRI, show=["sides"]), b.PART("triangle", 4)],
+    ],
+    "exit": [
+        [_PT("trapezoid", "triangle"), _PT("triangle", "rhombus", "triangle"), b.S2("trapezoid", "triangle", "rhombus")],
+    ],
+})
+set_support_tools(L, {
+    "warm": [(b.CN(6, rows=3, color="red"), b.DC(6, "dice")), (b.FV(4), b.NT(1, 5, marker=4, hide=[5])), (b.ML(7, 9, "counter", "counter"), b.ML(7, 9, "button", "button")),
+             (b.PS("table", [["ball", "under", "table"], ["ball", "on", "table"]], ask="under"), b.POS("ball"))],
+    "prereq": [(b.PB(["triangle", "triangle", "triangle"]), b.CN(3, color="red")), (b.PB(["triangle"], outline="square"), b.S2("circle", "right triangle", "rectangle", show=["sides"]))],
+    "ido": [(_PT("trapezoid", "triangle"), b.S2("trapezoid", "triangle", show=["sides"])), (_PT("triangle", "rhombus", "triangle"), b.S2("triangle", "rhombus", "triangle", show=["sides"]))],
+    "wedo": [(_PT("triangle", "triangle", "triangle", "triangle"), b.GB(_TRI, show=["sides"])), (b.PB(["hexagon", "triangle", "triangle", "triangle"]), b.S2("triangle", show=["sides"])),
+             (_PH("trapezoid", "trapezoid"), b.S2("hexagon", "trapezoid")), ([_PH("rhombus", "rhombus", "rhombus"), _PH("triangle", "triangle", "triangle", "triangle", "triangle", "triangle")], b.S2("hexagon", "hexagon"))],
+    "youdo": [(_PT("triangle", "rhombus", "triangle"), b.CN(3, color="red")), (_PH("triangle", "triangle", "triangle", "triangle", "triangle", "triangle"), b.CN(6, color="red")),
+              (_PT("trapezoid", "triangle", "square"), b.S2("trapezoid", "triangle", "circle", show=["sides"])), (_PT("triangle", "triangle", "triangle", "triangle"), b.GB(_TRI, show=["sides"]))],
+    "exit": [([_PT("trapezoid", "triangle"), _PT("triangle", "rhombus", "triangle")], b.S2("triangle", show=["sides"]))],
+})

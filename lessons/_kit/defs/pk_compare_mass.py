@@ -259,3 +259,60 @@ L["warm4_guides"] = [
           support=_S(["Put 4 counters in one row and 2 in a row under it.", "Match them one to one: the 2 run out first."], ["Draw lines from each fish to a fish.", "The set with fish left over has more."],
                      "“2 runs out first. 2 is fewer than 4.”", [{"k": "compare", "a": 4, "b": 2}, {"k": "objects", "kind": "fish", "n": 6, "color": "orange"}])),
 ]
+
+
+# ---------- best tools (handoff/team/BESTTOOLS.md, Tim 27 Nov): each problem's 2-3 best tools, ranked, pre-loaded with its
+# values (rank 1 = the lesson's own model, then the bridge, then another view), and the support card's concrete / visual tools
+from lessons import set_best, set_support_tools  # noqa: E402
+from defs import _bpka as b  # noqa: E402
+_B = lambda l, r, lab: dict(b.BAL(l, r), label=lab)
+_BC = lambda thing, n: dict(b.BAL([thing], ["cube"] * n), label=f"Balance: how many cubes balance the {thing}?")
+_A = (["apple", "apple", "apple"], ["ball"], "Balance: bucket of apples and beanbag")
+set_best(L, {
+    "warm": [
+        [b.DI(2), b.DC(2, "dice"), b.FD(2, "dice")],
+        [{"k": "objects", "items": [{"kind": "car", "n": 1, "color": "red"}, {"kind": "fish", "n": 2, "color": "orange"}, {"kind": "star", "n": 1, "color": "yellow"}]},
+         b.SORT(["car", "duck", "star"], ["the same as duck", "not the same"], answers=["not the same", "the same as duck", "not the same"])],
+        [{"k": "objects", "items": [{"kind": "ball", "n": 1, "color": "red"}, {"kind": "ball", "n": 1, "color": "red", "size": "small"}]}, b.UM(("big ball", 6, "red"), ("small ball", 3, "red"), mode="height")],
+        [b.ML(4, 2, "fish", "fish"), b.CMP(4, 2), b.CT(4, 2)],
+    ],
+    "prereq": [
+        [{"k": "objects", "items": [{"kind": "teddy", "n": 1, "color": "brown", "size": "small"}, {"kind": "teddy", "n": 1, "color": "brown"}]}, b.UM(("small teddy", 3, "brown"), ("big teddy", 7, "brown"), mode="height")],
+        [_B(["car"], ["leaf"], "Balance: suitcase and feather"), b.SORT(["suitcase", "feather", "brick", "leaf"], ["heavy", "light"], answers=["heavy", "light", "heavy", "light"])],
+    ],
+    "ido": [
+        [_B(*_A), _BC("ball", 2)],
+        [_B(*_A), _BC("apple", 3)],
+    ],
+    "wedo": [
+        [_B(["ball"], ["leaf"], "Balance: hat and letter"), b.SORT(["hat", "letter"], ["heavier", "lighter"], answers=["heavier", "lighter"])],
+        [_B(["cube"], ["cup", "cup"], "Balance: key and bottle"), _BC("cup", 4)],
+        [_B(["leaf"], ["car"], "Balance: balloon and suitcase"), b.SORT(["balloon", "suitcase"], ["heavier", "lighter"], answers=["lighter", "heavier"])],
+        [_B(["leaf"], ["cube", "cube", "cube"], "Balance: big light box and small heavy box"), b.UM(("big box", 7, "blue"), ("small box", 3, "red"), mode="height")],
+    ],
+    "youdo": [
+        [_B(["apple", "apple"], ["cube"], "Balance: melon and strawberry"), _BC("apple", 4)],
+        [_B(["cube", "cube", "cube", "cube"], ["leaf"], "Balance: book and feather"), _BC("leaf", 1)],
+        [_B(["leaf"], ["cube"], "Balance: balloon and key"), b.UM(("balloon", 8, "red"), ("key", 2, "blue"), mode="height")],
+        [_B([], ["leaf"], "Balance: draw something heavy"), b.SORT(["brick", "book", "melon", "feather"], ["heavier than the feather", "not heavier"], answers=["heavier than the feather", "heavier than the feather", "heavier than the feather", "not heavier"])],
+    ],
+    "exit": [
+        [_B(["cube", "cube", "cube", "cube"], ["leaf"], "Balance: book and pencil"), _BC("leaf", 1)],
+    ],
+})
+_S = lambda l, r, lab: (_B(l, r, lab), _B(l, r, lab))
+set_support_tools(L, {
+    "warm": [(b.CN(2, color="red"), b.DC(2, "dice")),
+             ({"k": "objects", "items": [{"kind": "car", "n": 1, "color": "red"}, {"kind": "fish", "n": 2, "color": "orange"}, {"kind": "star", "n": 1, "color": "yellow"}]},
+              b.SORT(["car", "duck", "star"], ["the same as duck", "not the same"], answers=["not the same", "the same as duck", "not the same"])),
+             ({"k": "objects", "items": [{"kind": "ball", "n": 1, "color": "red"}, {"kind": "ball", "n": 1, "color": "red", "size": "small"}]}, b.UM(("big ball", 6, "red"), ("small ball", 3, "red"), mode="height")),
+             (b.ML(4, 2, "counter", "counter"), b.ML(4, 2, "fish", "fish"))],
+    "prereq": [({"k": "objects", "items": [{"kind": "teddy", "n": 1, "color": "brown", "size": "small"}, {"kind": "teddy", "n": 1, "color": "brown"}]}, b.UM(("small teddy", 3, "brown"), ("big teddy", 7, "brown"), mode="height")),
+               _S(["car"], ["leaf"], "Balance: suitcase and feather")],
+    "ido": [_S(*_A), _S(*_A)],
+    "wedo": [_S(["ball"], ["leaf"], "Balance: hat and letter"), _S(["cube"], ["cup", "cup"], "Balance: key and bottle"), _S(["leaf"], ["car"], "Balance: balloon and suitcase"),
+             _S(["leaf"], ["cube", "cube", "cube"], "Balance: big light box and small heavy box")],
+    "youdo": [_S(["apple", "apple"], ["cube"], "Balance: melon and strawberry"), _S(["cube", "cube", "cube", "cube"], ["leaf"], "Balance: book and feather"),
+              _S(["leaf"], ["cube"], "Balance: balloon and key"), _S(["cube", "cube", "cube", "cube"], ["leaf"], "Balance: brick and feather")],
+    "exit": [_S(["cube", "cube", "cube", "cube"], ["leaf"], "Balance: book and pencil")],
+})
