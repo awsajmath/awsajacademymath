@@ -91,3 +91,10 @@
 - [tools] Teddy / Annie had no tools -> added; every problem's tools pre-loaded (share bar model with total, groups and answer; equal groups; fraction bars and mixed-number tool with its own fractions; jug at 300 of 750 ml)
 - [support] support cards on 19 problems + 4 warm4_guides (also warm4[i]["guide"])
 - answers all recomputed (4, 2, 6/5, 2 / 2, 4 / 4, 3 / 3, 9 / 9, 7/5 = 1 2/5, 300 ml, 5 / 5, 10 / 10, 18, three cards = 6, T F T, c), both 18, 45 boxes, 6 / 6, 20): correct. All fractions on the sheet stacked; warm-up slide text in words.
+
+## Needs shared fix
+- render_site.py (warm-up guide panels, line ~131) reads each warm-up box's note from L["warm4"][i]["guide"], not from L["warm4_guides"]: the briefs' warm4_guides are never shown. Defs in b07 set both; proposed: render_site.py uses L.get("warm4_guides", [])[i] when warm4[i] has no "guide" (player session pl1).
+- render_sheet_weasy.py (render, ~line 621): Extra Practice is only built from problems that overflow the page cap, so a lesson whose sheet fits in 5 pages gets no Extra Practice at all (G4_Subtract_fractions, G4_Translation_with_coordinates). Proposed: if nothing moved, still build extra.pdf from a lesson's L["extra"] list (or repeat the ★★/★★★ You Do with new numbers), or accept "no Extra Practice" when nothing overflows.
+- Player: teacher-note steps given as ONE string "1. ... 2. ..." are split wrongly in the guide panel (e.g. "7 ÷ 2 = 3 r", "2. Small 1 before 4") wherever a step itself contains ". " or a number; fixed in b07 defs by using lists. Other defs using the string form (e.g. yb21-era G4 lessons) likely show the same split.
+
+COUNTS reviewed=11 found=58 fixed=56 by type: math=0, picture-mismatch=1, count-mismatch=0, unanswerable=0, wording-sped-ell=4, teacher-notes=3, omission=2 (not fixed: renderer), fraction-slash=0, money=0, layout-overflow=1, layout-fill=1, layout-pages=0, work-area=0, ccss-test-type=0, spelling-style=0, repeat=11, other=0, practice-level=13, tools=11, support=11 (219 support cards + 44 warm4_guides)

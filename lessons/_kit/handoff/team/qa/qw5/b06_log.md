@@ -81,3 +81,17 @@
 - [wording-sped-ell] check B and C put the instruction under the numbers -> "Count in 100s." / "Find halfway." first
 - [tools] number lines now carry labels at both multiples and halfway, plus a place value chart with each number; the 3-place items get one number line per place; [support] support cards on 20 problems + 4 warm-up notes (warm4_guides + each box's guide)
 - practice level: warm-up 7 × 8, value of a digit, compare, 346 + 278 -> fine. Answers recomputed (730, 800, 750, 60 / 100, 2,760 / 2,800 / 3,000, 4,000, 6,100, 653 645 648, False 5,000, 547,640 / 547,600 / 548,000, 70, 1,600, 9,870 / 9,900 / 10,000, 5,430 5,380 5,425, 21,000, 36,000, True 0, 365 and 374, 4,370 / 4,400 / 4,000, 9,000): correct. CCSS test item (one 6-digit number to several places) present.
+
+## G4_Round_to_the_nearest_whole_number
+- [repeat] check C "Is 12.3 closer to 12 or 13?" repeated I Do 1 (12.3) -> 9.2 (9 or 10); exit 2 "Round 3.28" repeated We Do 4 -> "Round 5.38 ... Complete the sentence." (5; less than 5.5); notes and Guide D checks / exits updated
+- [practice-level] warm4 box 2: 4,000 × 30 = 120,000 -> 40 × 3 = 120
+- [wording-sped-ell] check C "Circle it." -> "Circle the number."; exit 2 "Explain." -> "Complete the sentence." (it has a sentence frame)
+- [tools] number lines set per problem (whole numbers and halfway labeled, the number marked), place value chart and decimal grid with each number; [support] support cards on 20 problems + 4 warm-up notes (warm4_guides + each box's guide)
+- answers recomputed (40, 4.3, 9, 12, 8, 9, 5, 7, False 5, 3, 2, 16, 4 / 10, 7.5 and 8.4, 3,086, QR 13, 5.5 and 6.4, False 10, 6 / 7, 5 / 5.5): correct. CCSS test item (3,086.157 to the nearest whole number) present.
+
+## G4_Round_within_1000000
+- [repeat] warm4 box 1 "Round 65,124 to the nearest 10,000" and box 2 "Round 4,350 to the nearest 100" practised today's skill (rounding) -> "3 kg = ___ g" (3,000) and 245 + 368 = 613; strands, warm tools note updated
+- [repeat] exit 1 "Round 547,639" repeated We Do 2 -> 362,815 (400,000; 360,000); note and Guide D exits updated
+- [wording-sped-ell] check C "What is halfway ...?" -> "Find halfway ..."; We Do 3 "Which is ...? Circle." -> "Round 82,519 to the nearest 1,000. Circle the answer."; You Do 5 -> "Circle the number that rounds to ..."; eggs "How many boxes? Explain." -> "Find how many boxes it needs."
+- [tools] lesson tool key "rounding" does not exist -> "compare"; number lines now labeled with both multiples and halfway and the number marked, one per place for the 4-place items; [support] support cards on 20 problems + 4 warm-up notes (warm4_guides + each box's guide)
+- answers recomputed (20,000, 500,000, 25,000, 400,000, 400,000, 700,000, 547,600 / 548,000 / 550,000 / 500,000, 83,000, False 9 boxes, 200,000, 60,000 / 190,000, 600,000 / 500,000, 432,400 / 432,000 / 430,000 / 400,000, 275,600, True / False, 550,000 and 649,999, 96 / 108 / 9, 400,000 / 360,000, 765,000): correct. CCSS NBT Q5 item (one 6-digit number to 4 places) present as a 4-line frame (We Do 2, You Do 4).
