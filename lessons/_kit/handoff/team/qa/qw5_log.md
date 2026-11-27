@@ -831,3 +831,32 @@ COUNTS reviewed=12 found=42 fixed=42 by type: math=1, picture-mismatch=3, count-
 
 COUNTS reviewed=11 found=58 fixed=56 by type: math=0, picture-mismatch=1, count-mismatch=0, unanswerable=0, wording-sped-ell=4, teacher-notes=3, omission=2 (not fixed: renderer), fraction-slash=0, money=0, layout-overflow=1, layout-fill=1, layout-pages=0, work-area=0, ccss-test-type=0, spelling-style=0, repeat=11, other=0, practice-level=13, tools=11, support=11 (219 support cards + 44 warm4_guides)
 
+
+---
+# Merge of origin/drafts-w09 into qw5 (27 Nov; decimals rule, DECIMALS.md)
+Conflicts in 11 G4 defs (warm-up boxes / strands; 1 lesson body). Kept both where possible: the decimals rule wins on
+content, the review fixes are kept.
+- 10 defs (Calculate_angles_on_a_straight_line, Compare_calculations, Compare_volume, Draw_lines_and_angles_accurately,
+  Estimate_area, Estimate_volume, Find_the_difference, Perimeter_of_polygons, Perimeter_of_rectangles,
+  Understand_and_use_degrees): kept the qw5 warm-up boxes. They already obey the decimals rule (no percentages, no
+  thousandths, no decimal operations) and the practice-level fix (one grade lower), and need no slash fractions
+  (the drafts-w09 side brought "6/10 + 25/100"-style slash fractions back into warm-ups). Strands kept matching.
+
+## G4_Multiply_by_10_100_and_1000 (re-reviewed after the merge)
+- [decimals] the qw5 version was the decimal lesson (1.45 × 10, 0.62 × 100, 1.35 m ...: 5.NBT.A.2, Grade 5). Took the
+  drafts-w09 whole-number rewrite (4.NBT.A.1) for every problem.
+- [support] the support cards and warm4_guides merged in from qw5 still described the decimal problems (3.47, 2.5,
+  0.45 vs 0.5, coins QR 0.96) -> rewritten for the whole-number problems: prereq 60 / 10 ones = 1 ten / 4 in 3,470;
+  I Do 34 × 100, 37 × 10; We Do 145 × 10, 6 × 1,000, Tiny 38 × 1,000, 26 × ? = 2,600; You Do 25, 7, 62, 47, 58, 6,500
+  cards, 13 m to cm, plant 15 cm × 100; exit 45 × 100, 8 × 1,000; warm4_guides 8 × 6, compare 4,056 / 4,506,
+  round 4,562, notes QR 10 + 5 + 1 + 1. MV card no longer says "the decimal point stays".
+- [tools] money tool (notes 10, 5, 1, 1), barmodel compare bars plant 15 / tree 1,500, convert m to cm factor 100 rows
+  [1, 10, 13]; every card pre-loads its problem's numbers on pvchart.
+- [wording-sped-ell] re-applied the qw5 wording fixes to the new problems: "Circle Yes or No: is Tiny right?",
+  "Circle True or False.", "Find its length in cm.", "Find the height of the tree."
+- [omission] exit 2 (8 × 1,000, explain) was pushed to Extra Practice -> both exits half width (smaller chart on
+  exit 1); both on page 5.
+- answers recomputed (48; 4,506; 5,000; QR 17; 60; 10; 400; 3,400; 370; 1,450; 6,000; No 38,000; 100; 250;
+  70/700/7,000; 6,200; 470/4,700/47,000; True; 65 × 100 and 650 × 10; 1,300 cm; 1,500 cm; 4,500; 8,000): correct.
+  check_decimals 0 FAIL 0 WARN; audit 0 missing; check_layout 0 FAIL; 5 pages + 2 Extra Practice.
+- COUNTS reviewed=1 found=5 fixed=5 by type: decimals=1, support=1, tools=1, wording-sped-ell=1, omission=1
