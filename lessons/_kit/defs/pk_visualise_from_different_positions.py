@@ -40,7 +40,7 @@ def two(kind, front, W=260, H=200, s=0.5):
 
 L = dict(
     id="PK_Visualise_from_different_positions", warm_h=30, check_h=46,
-    tools=["cube", "counters", "timer"],
+    tools=["position", "shapes3d", "shapes2d"],
     grade="PK4",
     title="Visualize from different positions",
     slug="pk-visualise-from-different-positions",  # site title "Visualise from different positions"; US spelling on the page (as PK 3-D shapes)
@@ -149,12 +149,12 @@ POS = {"k": "position"}
 for p, g in zip(L["prereq"], [
     _gd(intro="In this problem we find the ball next to the box.",
         steps=["Look at both pictures.", "Find the ball at the side of the box.", "Circle it."],
-        tools=[POS], point="Next to means at the side, not on top. The place word tells where the ball is.", say="“Where is the ball? How do you know?”", ell="Frame: “The ball is next to the box.”",
+        tools=[{"k": "position", "obj": "ball", "hide": True}], point="Next to means at the side, not on top. The place word tells where the ball is.", say="“Where is the ball? How do you know?”", ell="Frame: “The ball is next to the box.”",
         tier2="Put a real ball on, then next to, a box.",
         watch="Circling the ball on the box. Response: “On is on top. Next to is at the side.”"),
     _gd(intro="In this problem we point to things we can see.",
         steps=["Look at the scene.", "Point to the giraffe.", "Point to the tree."],
-        tools=[{"k": "objects"}], point="Name each thing, so we can say where it is.", say="“What can you see?”", ell="Frame: “I can see a ___.”",
+        tools=[{"k": "objects", "label": "Picture counters: a tree and an animal", "items": [{"kind": "leaf", "n": 1, "color": "green"}, {"kind": "teddy", "n": 1, "color": "yellow"}]}], point="Name each thing, so we can say where it is.", say="“What can you see?”", ell="Frame: “I can see a ___.”",
         tier2="Point and name one thing at a time.",
         watch="Pointing to the bird for the tree. Response: “The bird is in the tree. Where is the tree?”",
         stuck="Gate: if a child cannot name 2 things in a scene, look through a tube at one thing at a time."),
@@ -166,29 +166,29 @@ L["learn_guide"] = _gd(intro="In this part we learn 3 words: see, from here, mov
 for p, g in zip(L["ido"], [
     _gd(intro="In this problem we look at the giraffe from 2 sides.",
         steps=["Sit on Ali's side. Say: “The giraffe is in front of the log.”", "Move to Sara's side.", "Say: “The giraffe is behind the log.”", "Say: “Both are right.”"],
-        tools=[POS, {"k": "objects"}], point="The scene does not change; we move. From the other side, things look different.", say="“If I move, what can I see now?”",
+        tools=[{"k": "position", "obj": "teddy", "hide": True}], point="The scene does not change; we move. From the other side, things look different.", say="“If I move, what can I see now?”",
         student="“The giraffe is behind the log.”", ell="Gesture: hand in front of a fist, then behind it.", tier2="Children walk round the real scene.",
         watch="Saying Sara is wrong. Response: “Come and sit where Sara sits. What can you see?”"),
     _gd(intro="In this problem we find the bird. Can Sara see it?",
         steps=["Sit on Ali's side: “The bird is next to the tree.”", "Move to Sara's side.", "Say: “I can't see the bird.”"],
-        tools=[POS], point="From some places a thing is hidden, because something is in the way. It is still there.", say="“Can you see the bird from here?”", student="“I can't see the bird.”",
+        tools=[{"k": "position", "obj": "teddy", "hide": True}], point="From some places a thing is hidden, because something is in the way. It is still there.", say="“Can you see the bird from here?”", student="“I can't see the bird.”",
         ell="Frame: “I can see ___.” / “I can't see ___.”", tier2="Hide a toy behind a real tree or block.",
         watch="Saying “the bird is gone”. Response: “It is still there. The tree is in the way.”"),
 ]): p["guide"] = g
 for p, g in zip(L["wedo"], [
     _gd(intro="In this problem we look at the cow from 2 sides.",
         steps=["Ali's side: look at the cow.", "Say: “The cow is in front of the log.”", "Sara's side: look again.", "Say: “The cow is behind the log.”"],
-        tools=[POS], point="From one side the cow is in front; from the other side it is behind. Where we sit changes the words.", say="“Where is the cow from your side?”",
+        tools=[{"k": "position", "obj": "teddy", "hide": True}], point="From one side the cow is in front; from the other side it is behind. Where we sit changes the words.", say="“Where is the cow from your side?”",
         student="“From here, the cow is ___ the log.”", ell="Each side says its sentence chorally.", tier2="Sit the child right next to the real scene.",
         watch="Copying the other side's answer. Response: “Look from YOUR place.”"),
     _gd(intro="In this problem we find the cat behind the box.",
         steps=["Look from the front: no cat.", "Move to the back.", "Say: “If I move, now I can see the cat.”"],
-        tools=[POS], point="The box is in the way from the front. Walk round to the back and we see the cat.", say="“Can you see the cat from the front?”", student="“If I move, now I can see the cat.”",
+        tools=[{"k": "position", "obj": "teddy", "hide": True}], point="The box is in the way from the front. Walk round to the back and we see the cat.", say="“Can you see the cat from the front?”", student="“If I move, now I can see the cat.”",
         ell="Frame: “I can't see ___. Now I can see ___.”", tier2="Hide a real toy cat behind a real box.",
         watch="Saying the box is empty. Response: “Walk around. Look from the back.”"),
     _gd(intro="In this problem we look from the top. We match each thing to its shape.",
         steps=["Look at the cup from the top: a circle.", "Join the cup to the circle.", "Look at the box from the top: a square.", "Join the box to the square."],
-        tools=[{"k": "shapes3d", "shapes": ["cylinder", "cube"]}, {"k": "shapes2d"}], point="From the top we see only the top of a thing. The top of a cup is a circle.",
+        tools=[{"k": "shapes3d", "shapes": ["cylinder", "cube"]}, {"k": "shapes2d", "shapes": ["circle", "square"]}], point="From the top we see only the top of a thing. The top of a cup is a circle.",
         say="“What shape can you see from the top?”", student="“From the top, the cup is a circle.”", ell="Point down: “from the top”.",
         tier2="Hold the real cup under the child's eyes.",
         watch="Matching the cup to the square. Response: “Look down into the cup. Is it round?”"),
@@ -196,29 +196,29 @@ for p, g in zip(L["wedo"], [
 for p, g in zip(L["youdo"], [
     _gd(intro="In this problem we find the teddy in front of the log.",
         steps=["Look at both pictures.", "Find the teddy you can see all of.", "Circle it."],
-        tools=[POS], point="In front of: nothing is in the way, so we see all of the teddy.", ell="Frame: “The teddy is in front of the log.”",
+        tools=[{"k": "position", "obj": "teddy", "hide": True}], point="In front of: nothing is in the way, so we see all of the teddy.", ell="Frame: “The teddy is in front of the log.”",
         tier2="Put a real teddy in front of and behind a block.", tell="“Can you see all of the teddy?”",
         watch="Circling the teddy behind. Response: “Is the log in the way? Then it is behind.”"),
     _gd(intro="In this problem we find the picture where we can see the ball.",
         steps=["Look at the first picture: can you see the ball?", "Look at the second picture.", "Circle the picture with the ball."],
-        tools=[POS], point="From one side the box is in the way, so the ball is hidden.", ell="Frame: “I can see the ball here.”",
+        tools=[{"k": "position", "obj": "ball", "hide": True}], point="From one side the box is in the way, so the ball is hidden.", ell="Frame: “I can see the ball here.”",
         tier2="Hide a real toy ball behind a box and walk round.", tell="“Find the ball.”",
         watch="Circling the box only. Response: “Can you see the ball there? No. Look at the other one.”"),
     _gd(intro="In this problem we look from the top. We match each thing to its shape.",
         steps=["Look at the box. From the top it is a square.", "Join the box to the square.", "Look at the ball. From the top it is a circle.", "Join the ball to the circle."],
-        tools=[{"k": "shapes3d", "shapes": ["cube", "sphere"]}, {"k": "shapes2d"}], point="★★ From the top we see only the top: the ball is a circle, the box is a square.",
+        tools=[{"k": "shapes3d", "shapes": ["cube", "sphere"]}, {"k": "shapes2d", "shapes": ["square", "circle"]}], point="★★ From the top we see only the top: the ball is a circle, the box is a square.",
         ell="Frame: “From the top, the ___ is a ___.”", tier2="Look down on a real ball and box.", tell="“Look from the top, like a bird.”",
         watch="Joining across in a straight line without looking. Response: “Is the box round? Find its shape.”"),
     _gd(intro="In this problem we find what Sara sees from the other side.",
         steps=["Look at Ali's picture: the duck is in front of the log.", "Sara sits on the other side.", "From there, the duck is behind the log.", "Circle that picture."],
-        tools=[POS], point="★★★ From the other side, in front of and behind swap, because we look from the other way.", ell="Frame: “Sara sees the duck behind the log.”",
+        tools=[{"k": "position", "obj": "teddy", "hide": True}], point="★★★ From the other side, in front of and behind swap, because we look from the other way.", ell="Frame: “Sara sees the duck behind the log.”",
         tier2="Act it out with a real duck and log; walk round.", tell="“The other side looks different.”",
         watch="Circling the same picture as Ali's. Response: “Walk around. What does Sara see?”", reveals="Visualizes the view from the other side. Skip if overloaded."),
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [
     _gd(intro="In this problem we sit in one place. We say where the camel is.",
         steps=["Sit in seat 1.", "Say: “The camel is behind the log.”", "Move to seat 2.", "Say: “The camel is in front of the log.”"],
-        tools=[POS], point="Describe a scene from a fixed place, then from the other side.",
+        tools=[{"k": "position", "obj": "teddy", "hide": True}], point="Describe a scene from a fixed place, then from the other side.",
         reveals="Says the position that is true for that seat. Accept in front of, behind or next to if true from where the child sits.",
         ell="Frame: “The camel is ___ the log.”", tier2="Use a real toy camel and log; the child may point first.",
         watch="Saying the same word from both seats. Note it; do not correct during the exit ticket."),
@@ -233,3 +233,84 @@ L["warm4"] = [
          slide="Draw 3 dates on each plate.", strand="Sharing", when="last month", calc=False),
 ]
 L["student_intro"] = "In this lesson we will see from different places."
+
+
+# ---- qw7 (26 Nov additions): Visual / concrete support card on every problem; warm4_guides
+def _S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _add26(L, cards):
+    for sec, lst in cards.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, sup in zip(L[sec], lst):
+            p["guide"] = str(p.get("guide", "")) + _gd(support=sup)
+
+
+_P = lambda obj="teddy": {"k": "position", "obj": obj, "hide": True}
+
+
+def _SIDES(thing, obstacle, near, far, say):
+    """a real small-world scene seen from 2 sides."""
+    return _S([f"Put a toy {thing} and a {obstacle} on a tray.", f"Sit on one side: the {thing} is {near} the {obstacle}.", f"Walk round to the other side: now it is {far} the {obstacle}."],
+              [f"Point to the {thing} in each picture.", f"Is anything in the way? Say in front of or behind."], say, [_P()])
+
+
+_add26(L, {
+    "prereq": [
+        _S(["Put a real box on a table and a ball on top, then at the side.", "Say: on top, next to."], ["Point to the ball in each picture.", "Circle the one where the ball is at the side."],
+           "“Next to means at the side, not on top.”", [_P("ball")]),
+        _S(["Put a toy giraffe and a toy tree on the table.", "Touch each one and name it."], ["Point to the giraffe, then the tree in the picture."],
+           "“I can see a giraffe. I can see a tree.”", [{"k": "objects", "label": "Picture counters: a tree and an animal", "items": [{"kind": "leaf", "n": 1, "color": "green"}, {"kind": "teddy", "n": 1, "color": "yellow"}]}]),
+    ],
+    "ido": [
+        _SIDES("giraffe", "log", "in front of", "behind", "“Same scene. I moved, so the words changed: in front of, then behind.”"),
+        _S(["Put a toy bird next to a toy tree.", "Look from the bird's side, then from the other side."], ["Point to the bird in Ali's picture.", "Look at Sara's picture: the tree is in the way."],
+           "“The bird is still there. The tree hides it.”", [_P()]),
+    ],
+    "wedo": [
+        _SIDES("cow", "log", "in front of", "behind", "“You are both right. You look from different places.”"),
+        _S(["Hide a toy cat behind a box.", "Look from the front: no cat. Walk to the back: there it is."], ["Point to the box in the front picture.", "Point to the cat in the back picture."],
+           "“If I move, now I can see the cat.”", [_P()]),
+        _S(["Hold a real cup and a box low. Look down from the top.", "Trace the top with a finger: round, then square."], ["Point to the top of each thing.", "Draw a line to the shape you see from the top."],
+           "“From the top we see only the top: a circle, a square.”", [{"k": "shapes3d", "shapes": ["cylinder", "cube"], "show": ["faces2d"]}]),
+    ],
+    "youdo": [
+        _SIDES("teddy", "log", "in front of", "behind", "“In front of: nothing is in the way, so I see all of the teddy.”"),
+        _S(["Put a ball behind a box.", "Look from the front, then walk round to the back."], ["Point to each picture.", "Circle the one where the ball shows."],
+           "“The box is in the way on one side. From the back I can see the ball.”", [_P("ball")]),
+        _S(["Hold a real box and a ball low. Look down from the top.", "Trace the top of each one."], ["Point to the box: from the top, a square.", "Point to the ball: from the top, a circle."],
+           "“From the top the box is a square and the ball is a circle.”", [{"k": "shapes3d", "shapes": ["cube", "sphere"], "show": ["faces2d"]}]),
+        _SIDES("duck", "log", "in front of", "behind", "“From the other side, in front of and behind swap.”"),
+    ],
+    "exit": [
+        _SIDES("camel", "log", "behind", "in front of", "“From seat 1 the camel is behind the log. From seat 2 it is in front.”"),
+    ],
+})
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we count the dots.", steps=["Touch each dot once.", "Count: 1, 2, 3, 4.", "Say: “4.”"],
+        point="Each dot gets one number. The last number is how many: 4.", ell="Count together: “1, 2, 3, 4.”", tier2="Put a counter on each dot.",
+        watch="Touching a dot twice. Response: “One touch, one number.”", tools=[{"k": "dotcards", "n": 4}],
+        support=_S(["Put a counter on each dot.", "Move them away as you count: 1 to 4."], ["Point to each dot.", "Say the last number: 4."],
+                   "“The last number tells how many: 4.”", [{"k": "dotcards", "n": 4}, {"k": "tenframe", "count": 4}])),
+    _gd(intro="In this box we find the hoop with 3 balls.", steps=["Count the balls in each hoop.", "Find the one with 3.", "Circle it."],
+        point="Count each hoop. 3 is 1 more than 2.", ell="Frame: “This hoop has 3 balls.”", tier2="Put real balls in 2 hoops.",
+        watch="Circling the hoop with 2. Response: “Count them with me.”", tools=[{"k": "objects", "items": [{"kind": "ball", "n": 2, "color": "yellow"}, {"kind": "ball", "n": 3, "color": "yellow"}]}],
+        support=_S(["Put 2 balls in one hoop and 3 in another.", "Count each hoop."], ["Point to each ball in a hoop.", "Circle the hoop where you say 3 last."],
+                   "“1, 2, 3: this hoop has 3.”", [{"k": "objects", "items": [{"kind": "ball", "n": 2, "color": "yellow"}, {"kind": "ball", "n": 3, "color": "yellow"}]}])),
+    _gd(intro="In this box we find the shorter tower.", steps=["Look at the 2 towers.", "Check the bottoms line up.", "Circle the one that stops first."],
+        point="Line up the bottoms. The shorter tower does not go up as far.", ell="Frame: “The blue tower is shorter.”", tier2="Build towers of 6 and 3 cubes.",
+        watch="Circling the tall tower. Response: “Shorter means not as tall.”",
+        tools=[{"k": "unitmeasure", "mode": "height", "items": [{"name": "red", "len": 6, "color": "red"}, {"name": "blue", "len": 3, "color": "blue"}]}],
+        support=_S(["Build towers of 6 and 3 cubes side by side.", "Which stops first?"], ["Draw a line across the top of the blue tower.", "The red one goes above it."],
+                   "“Bottoms together. This one stops first, so it is shorter.”",
+                   [{"k": "unitmeasure", "mode": "height", "items": [{"name": "red", "len": 6, "color": "red"}, {"name": "blue", "len": 3, "color": "blue"}]}])),
+    _gd(intro="In this box we draw 3 dates on each plate.", steps=["Draw 1 date on each plate.", "Again.", "Again: 3 on each plate."],
+        point="Each plate gets the same: 3 and 3.", ell="Frame: “There are 3 on each plate.”", tier2="Put real counters on 2 paper plates first.",
+        watch="Drawing 3 on one plate only. Response: “Each plate gets 3.”", tools=[{"k": "equalgroups", "groups": 2, "each": 3, "total": 6, "item": "dates"}],
+        support=_S(["Put 2 paper plates down.", "Give 1 counter to each plate, 3 times."], ["Draw 1 dot on each plate, 3 times.", "Count each plate: 3."],
+                   "“One for each plate, 3 times: 3 and 3.”", [{"k": "equalgroups", "groups": 2, "each": 3, "total": 6, "item": "dates"}])),
+]

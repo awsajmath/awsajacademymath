@@ -66,3 +66,30 @@
 - answers rechecked (3, night, group of 9, cylinder; cone, cuboid; curved, flat; sphere rolls, sphere rolls off, cuboid at the bottom, cone on top; You Do cylinder, sphere, sphere-roll / cube and cuboid-stack, tower; exit cube or cuboid): no errors; problem tools already pre-loaded; steps already lists
 - practice level checked: warm-up fingers 3, night, more of 6 and 9, cylinder (PK): no change
 - audit 0 missing, check_layout 0 FAIL
+
+## PK_Verbal_counting_beyond_20
+- [support] support cards on 15 problems + 4 warm4_guides; tools preloaded (counters in rows of 5 with each set's count, numbertrack 1 to 30 marked at the last number, tenframes 10 + n for sets to 20, hundred square 1 to 30 shaded to the count past 20, numbertracks with the problem's start / hidden number / count back; warm: tenframe 9, shapes2d with sides, unitmeasure ribbons 4 / 7, tenframe 10 + 6)
+- answers rechecked (9, square, red ribbon, 16; 17 fish (6 + 6 + 5), 20; 27, 18, 21, 23, 23 to 30, 25 back to 20; You Do 22, 27, 25, 25; exit 25): pictures match, no errors; problem tools already pre-loaded; steps already lists
+- practice level checked: warm-up count 9, 4 sides, longer, 16 as 10 and 6 (teen numbers taught earlier in PK4): no change
+- audit 0 missing, check_layout 0 FAIL
+
+## PK_Verbal_counting_patterns
+- [tools] You Do 4: the hundred square shaded 24, the answer -> shade 1 to 4 and 21 to 23, 24 hidden (tap to show)
+- [support] support cards on 15 problems + 4 warm4_guides; tools preloaded (numbertracks around each number with the next one hidden, hundred square 1 to 40 with the problem's hidden / shaded numbers, tenframes 10 + 9 for 19 to 20; warm: tenframe 6, clock 8:00 for night, jug 0.5 / 0 / 1.0, tenframe 10 + 6)
+- answers rechecked (6, night, empty jug middle, 16; 21, 10; 11, 20, 31, 20, 21 to 23 pattern, 32 back to 26; You Do 40, 19, 23, 24; exit 20 and 30): no errors; steps already lists
+- practice level checked: warm-up count 6, night, empty, 16 as 10 and 6 (teen numbers taught earlier in PK4): no change
+- audit 0 missing, check_layout 0 FAIL
+
+## PK_Visualise_from_different_positions
+- [tools] problem tools were bare {"k": "position"} / {"k": "objects"} / {"k": "shapes2d"} -> position with the problem's object (teddy for the animals, ball) and hide on, picture counters for the tree and animal, shapes2d circle / square top views; lesson tools list cube, counters, timer -> position, shapes3d, shapes2d
+- [support] support cards on 15 problems + 4 warm4_guides; tools preloaded (position, shapes3d cup / box / ball with faces2d; warm: dotcards 4, picture counters 2 and 3 balls, unitmeasure towers 6 / 3, equalgroups 2 x 3 dates)
+- answers rechecked (4, hoop of 3, tower of 3, 3 and 3 dates; ball next to the box, giraffe / tree; giraffe in front (Ali) / behind (Sara) checked against the drawing order, bird hidden by the tree, cow, cat seen from the back, cup-circle / box-square; You Do teddy right, ball right, box-square / ball-circle, duck behind; exit camel behind / in front): no errors; steps already lists
+- practice level checked: warm-up count 4, 3 balls, shorter, share 6 as 3 and 3 (PK): no change
+- audit 0 missing, check_layout 0 FAIL
+
+## Needs shared fix
+- defs/_pk_b8.py SETS["sharing"]: box 3 "frogs" (4 and 2 more = 6) combines past 5 for a PK warm-up; PK_Sharing now builds its set in the def with "apples" (4 and 1 more). Proposed: SETS["sharing"] = ["tf6", "cut2", "apples", "shorter_t"] (then the def override can go). Other SETS using "frogs" may need the same check.
+- defs/_w07_k.py _w (data-write="1") on a circle-the-picture You Do makes the sheet size it as a write-in box and the ★ boxes took a whole page (PK_Shapes_in_the_environment went to 3 pages); fixed in the def by not using _w there. Worth checking other PK defs that wrap circle-only pictures in _w.
+- player tools2.js objects ("Picture counters") has no kinds for acorn, stone, stick, frog, cat, giraffe, duck: stand-ins (brown cube, fish, teddy) are used with a label in PK_Sort_objects_to_a_type and PK_Visualise_from_different_positions; adding those kinds would let the tools match the pictures.
+
+COUNTS reviewed=13 found=10 fixed=10 by type: math=0, picture-mismatch=0, count-mismatch=0, unanswerable=0, wording-sped-ell=1, teacher-notes=3, omission=0, fraction-slash=0, money=0, layout-overflow=0, layout-fill=0, layout-pages=1, work-area=0, ccss-test-type=0, spelling-style=0, repeat=0, other=1, support=13, practice-level=1, tools=3

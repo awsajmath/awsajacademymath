@@ -199,3 +199,79 @@ attach(L,
             watch="Stopping at 20. Note it; do not correct during the exit ticket."),
     ],
 )
+
+
+# ---- qw7 (26 Nov additions): Visual / concrete support card on every problem; warm4_guides
+def _S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _add26(L, cards):
+    for sec, lst in cards.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, sup in zip(L[sec], lst):
+            p["guide"] = str(p.get("guide", "")) + _gd(support=sup)
+
+
+def _CNT(n, item):
+    """count a set: move each object into rows of 5 (ten frames), then say the last number."""
+    return _S([f"Put a counter on each {item}, or use toy {item}.", "Move each one onto a ten frame as you say its number.", f"Fill a frame, then the next. Say the last number: {n}."],
+              ["Touch each row of 5 in the picture.", "Keep counting past 20: twenty-one, twenty-two ...", f"Stop at the last one: {n}."],
+              f"“One number for each {item}. The last number is how many: {n}.”", [CT(n), NT(1, 30, marker=n)] + ([{"k": "tenframe", "count": 10, "count2": n - 10}] if n <= 20 else [HS(shade=list(range(1, n + 1)))]))
+
+
+_add26(L, {
+    "prereq": [
+        _CNT(17, "fish"),
+        _S(["Stand on a floor number track at 16.", "Step and count: 17, 18, 19, 20."], ["Point to 16, 17, 18, 19 on the track.", "Say the next number: 20."],
+           "“1 more than 19 is 20.”", [NT(10, 20, hide=[20], marker=19)]),
+    ],
+    "ido": [_CNT(27, "fish"), _CNT(18, "crabs")],
+    "wedo": [
+        _CNT(21, "starfish"),
+        _S(["Take turns with a partner: you say 22, they say 23.", "Step along a floor track as you say each number."], ["Point to 22 on the track.", "Point to the next box: 23."],
+           "“The next number is 1 more: after 22 comes 23.”", [NT(20, 30, marker=22)]),
+        _S(["Sit with legs out. Start at 23.", "Tap one leg for each number up to 30."], ["Put a finger on 23 on the track.", "Move one box for each number to 30."],
+           "“We start at 23. We do not go back to 1.”", [NT(20, 30, marker=23)]),
+        _S(["Stand on 25 on a floor track.", "Step back one box for each number: 24, 23, 22, 21, 20."], ["Put a finger on 25 on the track.", "Move back one box at a time to 20."],
+           "“Back is 1 less each time. Before 21 comes 20.”", [NT(30, 20, marker=25)]),
+    ],
+    "youdo": [
+        _CNT(22, "fish"),
+        _S(["Stand on 23 on a floor track.", "Step and count: 24, 25, 26, 27."], ["Point to 23, 24, 25, 26.", "Say the next number: 27."],
+           "“After twenty-six comes twenty-seven: 2 then 7.”", [NT(20, 30, hide=[27], marker=26)]),
+        _CNT(25, "shells"),
+        _S(["Lay number cards 22 to 27 in a line with 25 turned over.", "Count along and say the hidden one."], ["Point to 22, 23, 24.", "Say the next number: 25."],
+           "“After 24 comes 25: twenty-five, 2 then 5.”", [NT(20, 30, hide=[25], marker=24)]),
+    ],
+    "exit": [
+        _S(["Stand on 18 on a floor track.", "Step and count on to 25."], ["Put a finger on 18.", "Move one box for each number. Say the one after 24."],
+           "“After 24 comes 25.”", [NT(18, 30, hide=[25], marker=18)]),
+    ],
+})
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we count the counters.", steps=["The top row is 5.", "Count on: 6, 7, 8, 9.", "Say: “9.”"],
+        point="A full row is 5. Count on from 5: 6, 7, 8, 9.", ell="Count together: “5, 6, 7, 8, 9.”", tier2="Touch and count from 1.",
+        watch="Counting the empty box. Response: “Count only the boxes with a counter.”", tools=[{"k": "tenframe", "count": 9}],
+        support=_S(["Put 9 real counters on a ten frame.", "Count them off: 1 to 9."], ["Point to the full row: 5.", "Count on: 6, 7, 8, 9."],
+                   "“5 and 4 more is 9. 1 box is empty.”", [{"k": "tenframe", "count": 9}, CT(9)])),
+    _gd(intro="In this box we find the shape with 4 sides.", steps=["Look at the 3 shapes.", "Count the sides of each.", "Circle the square."],
+        point="A square has 4 straight sides. A circle has none. A triangle has 3.", ell="Frame: “The square has 4 sides.”", tier2="Run a finger along each side of real tiles.",
+        watch="Circling the triangle. Response: “Count its sides with me: 1, 2, 3.”", tools=[{"k": "shapes2d", "shapes": ["circle", "triangle", "square"], "show": ["sides"]}],
+        support=_S(["Hold a real circle, triangle and square tile.", "Run a finger along each side and count."], ["Put a dot on each side in the picture.", "Circle the shape with 4 dots."],
+                   "“1, 2, 3, 4 sides: a square.”", [{"k": "shapes2d", "shapes": ["circle", "triangle", "square"], "show": ["sides"]}])),
+    _gd(intro="In this box we find the longer ribbon.", steps=["Look at the 2 ribbons.", "Check the ends line up.", "Circle the one that goes further."],
+        point="Line up the ends. The longer one goes further.", ell="Frame: “The red ribbon is longer.”", tier2="Lay 2 real ribbons side by side.",
+        watch="Circling the blue one. Response: “Line up the ends. Which goes further?”",
+        tools=[{"k": "unitmeasure", "mode": "length", "items": [{"name": "blue", "len": 4, "color": "blue"}, {"name": "red", "len": 7, "color": "red"}]}],
+        support=_S(["Lay 2 real ribbons side by side, ends together.", "Run a finger to the end of each."], ["Draw a line where the ends start.", "Point to the one that goes further."],
+                   "“Ends together. This one goes further, so it is longer.”", [{"k": "unitmeasure", "mode": "length", "items": [{"name": "blue", "len": 4, "color": "blue"}, {"name": "red", "len": 7, "color": "red"}]}])),
+    _gd(intro="In this box we count 10 and 6 more.", steps=["The yellow cubes are 10.", "Count on the blue cubes: 11 to 16.", "Circle 16."],
+        point="10 yellow cubes and 6 more make 16: 10 and 6.", ell="Frame: “10 and 6 is 16.”", tier2="Build the stick with real cubes.",
+        watch="Circling 6. Response: “Count the yellow cubes too: 10, then 11, 12 ...”", tools=[{"k": "tenframe", "count": 10, "count2": 6}],
+        support=_S(["Build a stick of 10 yellow cubes and 6 blue cubes.", "Say 10, then count on: 11 to 16."], ["Point to the 10 yellow cubes.", "Touch each blue cube: 11, 12, 13, 14, 15, 16."],
+                   "“10 and 6 more is 16.”", [{"k": "tenframe", "count": 10, "count2": 6}])),
+]
