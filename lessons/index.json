@@ -3204,7 +3204,7 @@
    "path": "lessons/g3-divide-a-2-digit-number-by-10/",
    "sheet": "lessons/g3-divide-a-2-digit-number-by-10/sheet.pdf",
    "extra": "lessons/g3-divide-a-2-digit-number-by-10/extra.pdf",
-   "slides": 24,
+   "slides": 23,
    "wrm": "WRM Year 4 · Spring Block 4 · Step 6",
    "ccss": "4.NF.C.6, 5.NBT.A.2"
   },
@@ -3264,6 +3264,17 @@
    "ccss": "4.NBT.A.1, 5.NBT.A.2"
   },
   {
+   "id": "G3_Divide_by_100",
+   "grade": "G3",
+   "title": "Divide by 100",
+   "path": "lessons/g3-divide-by-100/",
+   "sheet": "lessons/g3-divide-by-100/sheet.pdf",
+   "extra": "lessons/g3-divide-by-100/extra.pdf",
+   "slides": 17,
+   "wrm": "WRM Year 4 · Spring Block 1 · Step 6",
+   "ccss": "4.NBT.A.1, 5.NBT.A.2"
+  },
+  {
    "id": "G3_Draw_2_D_shapes_on_a_grid",
    "grade": "G3",
    "title": "Draw 2-D shapes on a grid",
@@ -3281,7 +3292,7 @@
    "path": "lessons/g3-draw-line-graphs/",
    "sheet": "lessons/g3-draw-line-graphs/sheet.pdf",
    "extra": "lessons/g3-draw-line-graphs/extra.pdf",
-   "slides": 18,
+   "slides": 17,
    "wrm": "WRM Year 4 · Summer Block 5 · Step 4",
    "ccss": ""
   },
