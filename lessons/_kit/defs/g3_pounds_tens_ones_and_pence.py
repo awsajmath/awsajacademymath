@@ -198,7 +198,7 @@ L = dict(
         dict(wide=True, prompt="Write the money in the chart. Then write the amount.", svg=W(svg.stack(mon((10, 1, 1, 1), (5,), per=5), rdc(blank=True, cw=110), gap=24)),
              work=fr("QR {B} and {B} dh"), a="Riyals: 1 ten, 3 ones. Dirhams: 0 tens, 5 ones. QR 13 and 5 dh",
              notes="QR 10 = 1 ten. Three QR 1 = 3 ones. No 10 dh coins. 5 dh = 5 ones. QR 13 and 5 dh."),
-        dict(prompt="Complete. Split the dirhams into tens and ones.", work=fr("QR 7 and 41 dh = QR 7 + {B} dh + {B} dh"), a="QR 7 + 40 dh + 1 dh",
+        dict(prompt="Sara has QR 7 and 41 dh. Split the dirhams into tens and ones.", work=fr("41 dh = {B} dh + {B} dh"), a="40 dh + 1 dh",
              notes="The riyals are 7. The dirhams are 41: 4 tens (40 dh) and 1 one (1 dh)."),
     ],
     youdo=[
