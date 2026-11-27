@@ -3128,6 +3128,17 @@
    "ccss": "3.NBT.A.1"
   },
   {
+   "id": "G3_Estimate_with_money",
+   "grade": "G3",
+   "title": "Estimate with money (US: dollars & cents)",
+   "path": "lessons/g3-estimate-with-money-us-dollars-cents/",
+   "sheet": "lessons/g3-estimate-with-money-us-dollars-cents/sheet.pdf",
+   "extra": "lessons/g3-estimate-with-money-us-dollars-cents/extra.pdf",
+   "slides": 18,
+   "wrm": "WRM Year 4 · Summer Block 2 · Step 4",
+   "ccss": "3.NBT.A.1, 4.MD.A.2"
+  },
+  {
    "id": "G3_Factor_pairs",
    "grade": "G3",
    "title": "Factor pairs",
@@ -3269,6 +3280,17 @@
    "ccss": ""
   },
   {
+   "id": "G3_Lines_of_symmetry",
+   "grade": "G3",
+   "title": "Lines of symmetry",
+   "path": "lessons/g3-lines-of-symmetry/",
+   "sheet": "lessons/g3-lines-of-symmetry/sheet.pdf",
+   "extra": "lessons/g3-lines-of-symmetry/extra.pdf",
+   "slides": 20,
+   "wrm": "WRM Year 4 · Summer Block 4 · Step 7",
+   "ccss": "3.G.A.1, 4.G.A.3"
+  },
+  {
    "id": "G3_Make_a_whole_with_hundredths",
    "grade": "G3",
    "title": "Make a whole with hundredths",
@@ -3277,6 +3299,17 @@
    "extra": "lessons/g3-make-a-whole-with-hundredths/extra.pdf",
    "slides": 22,
    "wrm": "WRM Year 4 · Summer Block 1 · Step 2",
+   "ccss": "3.NF.A.1, 4.NF.C.6"
+  },
+  {
+   "id": "G3_Make_a_whole_with_tenths",
+   "grade": "G3",
+   "title": "Make a whole with tenths",
+   "path": "lessons/g3-make-a-whole-with-tenths/",
+   "sheet": "lessons/g3-make-a-whole-with-tenths/sheet.pdf",
+   "extra": "lessons/g3-make-a-whole-with-tenths/extra.pdf",
+   "slides": 23,
+   "wrm": "WRM Year 4 · Summer Block 1 · Step 1",
    "ccss": "3.NF.A.1, 4.NF.C.6"
   },
   {
