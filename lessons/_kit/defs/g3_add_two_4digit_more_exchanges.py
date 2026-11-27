@@ -198,3 +198,41 @@ for p, g in zip(L["exit"], [
         watch="Circling 2 (missed 9 + 2 + 1). Note who for tomorrow.", reveals="Sees that a small 1 can make a new exchange."),
 ]): p["guide"] = g
 finish(L)
+
+# ---------- 27 Nov gap fix: warm-up box notes, a support card on every problem (defs/_g3gap.py)
+from defs._g3gap import done, S, W, wdiv, wadd, addcol, PV, COL, FB, CLK  # noqa: E402
+
+done(L, warm=[
+    wdiv(42, 6),
+    W("In this box we name the minutes in 1 hour.", ["The minute hand goes all the way round once.", "Count in 5s on each number: 5, 10 … 60.", "1 hour = 60 minutes."],
+      "1 hour is 60 minutes: one full turn of the minute hand.", "Frame: “1 hour is ___ minutes.”", "Count in 5s round a real clock with a finger.",
+      "Writing 100 or 12. Response: “Count the minutes round the clock in 5s.”", [CLK("3:00", "4:00")],
+      S(["Turn the minute hand of a real clock once round.", "Count in 5s on each number: 60."], ["Draw a clock face. Write 5, 10, 15 … by each number.", "The last one is 60."],
+        "“One full turn of the minute hand is 1 hour: 60 minutes.”", [CLK("3:00", "4:00")])),
+    W("In this box we compare 2 ninths and 2 fifths.", ["Both have 2 parts.", "Fifths are bigger parts than ninths.", "2 fifths is greater."],
+      "Same numerator: fewer equal parts in the whole means bigger parts.", "Frame: “2 fifths is greater than 2 ninths.”", "Fold 2 strips: one in 5 parts, one in 9 parts. Shade 2 of each.",
+      "Circling 2 ninths because 9 is bigger. Response: “More parts means smaller parts. Shade both.”", [FB(9, 2), FB(5, 2)],
+      S(["Fold one paper strip into 5 parts and one into 9 parts.", "Shade 2 parts of each. Lay them side by side."], ["Draw 2 bars the same length: 9 parts and 5 parts.", "Shade 2 parts of each. Which is longer?"],
+        "“Fifths are bigger than ninths, so 2 fifths is more.”", [FB(9, 2), FB(5, 2)])),
+    wadd(2151, 3426),
+], sup={
+    "prereq": [
+        S(["Line up 10 ten rods.", "Lay a hundred flat on top: the same size."], ["Draw 10 tens on a place value chart.", "Ring them: 1 hundred."], "“10 tens make 1 hundred.”", [PV(100, ["H", "T", "O"])]),
+        S(["Count out 16 ten rods.", "Swap 10 of them for 1 hundred flat.", "1 hundred and 6 tens are left."], ["Draw 16 dots in the tens column.", "Ring 10 dots. Draw 1 dot in the hundreds."],
+          "“10 tens make 1 hundred. 6 tens are left.”", [PV(160, ["H", "T", "O"])]),
+        addcol(2345, 1437),
+    ],
+    "ido": [addcol(4803, 1458), addcol(2735, 316), addcol(3635, 4571)],
+    "wedo": [addcol(5530, 489), addcol(2605, 3837), addcol(4567, 2345), addcol(3768, 1456, "birds")],
+    "youdo": [
+        addcol(2457, 3365), addcol(4679, 1248), addcol(3586, 2745), addcol(6958, 2047), addcol(2678, 1456),
+        addcol(5476, 2659),
+        S(["Build 2,785 books with place value counters. Add 1,346 for May: 4,131.", "Add 1,268 for June. Exchange where a column makes 10 or more.", "Read the total: 5,399 books."],
+          ["Draw a bar: 2,785, then 1,346, then 1,268.", "Add the first 2 parts, then the last part."], "“Add May first. Then add June.”",
+          [COL("+", 2785, 1346), COL("+", 4131, 1268)]),
+        S(["Build 1,546 with counters. Build 4 thousands, 7 tens and 8 ones.", "Add hundreds counters 1 at a time until the total is 6,324."],
+          ["Draw the column sum. Fill the ones and tens first.", "Tens: 7 + 4 + 1 = 12, so 1 hundred is exchanged.", "Hundreds: ? + 5 + 1 must end in 3."],
+          "“Work from the ones. Remember the exchange.”", [COL("+", 4778, 1546)]),
+    ],
+    "exit": [addcol(3857, 2465), addcol(2694, 3528)],
+})

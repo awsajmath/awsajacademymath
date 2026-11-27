@@ -240,3 +240,89 @@ finish(L, {
              watch="Counting above 1 1/2. Response: “Read the label under the column.”", reveals="Reads a quarter-inch scale.", tools=[NL(1, 2, 4, ["7/4"])]),
     ],
 })
+
+# ---------- 27 Nov gap fix: warm-up box notes, a support card on every problem (defs/_g3gap.py)
+from defs._g3gap import done, S, W, wmul, wsub, FB, CLK  # noqa: E402
+
+
+def LP(a, b, den, data, title=None):
+    t = {"k": "lineplot", "from": a, "to": b, "den": den, "data": list(data)}
+    if title: t["title"] = title
+    return t
+
+
+def RUL(end, marks, obj="crayon", length=6):
+    return {"k": "ruler", "unit": "in", "length": length, "start": 0, "end": end, "marks": marks, "object": obj}
+
+
+def meas(end, marks, obj, word):
+    """support card: measure one object to the nearest half (marks 2) or quarter (marks 4) inch."""
+    return S([f"Lay the {obj} on a ruler. Put one end on 0.", f"Find the {word}-inch mark nearest the other end.", f"Read it: {end} inches."],
+             ["Draw the ruler. Draw a dashed line down from the end of the object.", f"Count the inches, then the {word}s after the last whole inch."],
+             "“Start at 0. Read the mark at the end.”", [RUL(end, marks, obj)])
+
+
+def plot(a, b, den, data, title):
+    return S(["Make a floor number line with tape. Write the scale under it.", "Read each length. Put a cube above it.", "Count the cubes: one for each length."],
+             ["Draw the line and the scale.", "Read each length in the list and draw an X above it.", "Cross the length off the list. Check: X marks = lengths."],
+             "“One X for each length. Stack the X marks.”", [LP(a, b, den, data, title)])
+
+
+def read(a, b, den, data, ask, ans):
+    return S(["Make the line plot with cubes on a floor line.", f"Find {ask} on the scale.", f"Count the cubes above it: {ans}."],
+             [f"Put a finger on {ask} on the scale.", "Count the X marks straight above it."],
+             "“Read the scale. Count the X marks above it.”", [LP(a, b, den, data)])
+
+
+done(L, warm=[
+    wmul(6, 8),
+    W("In this box we compare 3 eighths and 5 eighths.", ["Both are eighths: the same size parts.", "3 parts is less than 5 parts.", "3 eighths < 5 eighths."],
+      "Same denominator: the bigger numerator is the bigger fraction.", "Frame: “3 eighths is less than 5 eighths.”", "Shade 2 strips in eighths: 3 parts and 5 parts.",
+      "Writing >. Response: “Shade both. Which covers more?”", [FB(8, 3), FB(8, 5)],
+      S(["Fold 2 strips into 8 parts.", "Shade 3 on one and 5 on the other. Lay them side by side."], ["Draw 2 bars in 8 parts. Shade 3 and 5.", "The longer shading is greater."],
+        "“Same size parts. 3 parts is less than 5 parts.”", [FB(8, 3), FB(8, 5)])),
+    wsub(4205, 1368),
+    W("In this box we find the time from 9:15 to 9:50.", ["Start at 9:15.", "Count on in 5s to 9:50: 20, 25 … 50.", "35 minutes."],
+      "Time from start to end: count on the minutes.", "Frame: “From 9:15 to 9:50 is ___ minutes.”", "Move the minute hand on a real clock from 3 to 10, counting in 5s.",
+      "Writing 50 (reads the end time). Response: “Start at 15. Count on to 50.”", [CLK("9:15", "9:50")],
+      S(["Set a clock to 9:15.", "Move the minute hand to 10. Count in 5s: 5, 10 … 35."], ["Draw a number line from 15 to 50.", "Jump 15 to 20, then 30 to 50: 5 + 30 = 35."],
+        "“Count on from the start time.”", [CLK("9:15", "9:50")])),
+], sup={
+    "prereq": [
+        meas("1 1/2", 2, "crayon", "half"),
+        read(1, 4, 1, [1, 2, 2, 3, 3, 3, 4], "3", 3),
+        S(["Make 2 3/4 and 2 1/4 with 2 whole strips and quarter strips.", "Lay them side by side. 3 quarters is more than 1 quarter."], ["Draw a number line from 2 to 3 in quarters.", "Mark both. The one further right is longer."],
+          "“Same wholes. 3 quarters is more than 1 quarter.”", [{"k": "numberline", "from": 2, "to": 3, "step": 1, "den": 4, "labels": "all", "marks": ["2 1/4", "2 3/4"]}]),
+    ],
+    "ido": [
+        S(["Lay each crayon on a ruler from 0.", "Find the half-inch mark nearest each end.", "A: 2 1/2, B: 3, C: 2 1/2 inches."], ["Draw dashed lines down from each end.", "Count whole inches, then 1 half more if needed."],
+          "“Start at 0. Read the nearest half inch.”", [RUL("2 1/2", 2), RUL(3, 2)]),
+        plot(2, 4, 2, [2, "2 1/2", 3, "2 1/2", "3 1/2", "2 1/2"], "Leaf lengths (inches)"),
+        read(1, 2, 4, ["1 1/4", "1 1/2", "1 3/4", "1 3/4", 2, "1 3/4", "1 1/4"], "1 3/4", 3),
+    ],
+    "wedo": [
+        S(["Lay each object on a ruler from 0.", "Find the quarter-inch mark nearest each end.", "A: 3 1/4, B: 2 3/4, C: 3 1/2 inches."], ["Draw dashed lines down from each end.", "Count whole inches, then the quarters."],
+          "“Count the whole inches, then the quarters.”", [RUL("3 1/4", 4, "pencil"), RUL("2 3/4", 4, "straw")]),
+        plot(1, 3, 2, [1, "1 1/2", "1 1/2", 2, "1 1/2", "2 1/2"], "Ribbon lengths (inches)"),
+        read(2, 3, 4, [2, "2 1/4", "2 1/2", "2 1/2", "2 1/2", "2 3/4", 3, "2 1/4"], "the tallest stack", "2 1/2 inches"),
+        read(2, 4, 2, [2, "2 1/2", 3, 3, 3, "3 1/2", 4], "3", 3),
+    ],
+    "youdo": [
+        read(2, 4, 2, ["2 1/2", 3, 3, 3, 3, "3 1/2", 4, "2 1/2"], "3", 4),
+        meas("3 1/2", 2, "ribbon", "half"),
+        plot(3, 5, 2, [3, "3 1/2", 4, "3 1/2", 3], "Stick lengths (inches)"),
+        meas("2 3/4", 4, "pencil", "quarter"),
+        plot(1, 2, 4, ["1 1/4", "1 1/2", "1 1/4", 2, "1 3/4", "1 1/4"], "Key lengths (inches)"),
+        S(["Make the line plot with cubes on a floor line.", "Put a ruler on 2. Count only the cubes to the right of 2: 4."], ["Draw a line up from 2 on the scale.", "Count the X marks to the right of it. Do not count 2."],
+          "“Longer than 2 means to the right of 2.”", [LP(1, 3, 4, ["1 3/4", 2, "2 1/4", "2 1/4", "2 1/2", 2, "2 3/4"])]),
+        S(["Make a floor line from 2 to 3. Put sticky notes at 2 and 3.", "Fold the gap into 4 equal parts. Label each mark.", "Put a cube for each leaf."],
+          ["Draw the line. Split each whole into 4 equal jumps.", "Write 2 1/4, 2 1/2, 2 3/4. Draw the X marks."], "“Quarters: 4 equal jumps between whole numbers.”",
+          [LP(2, 3, 4, ["2 1/4", "2 1/2", "2 1/4", "2 3/4"]), {"k": "numberline", "from": 2, "to": 3, "step": 1, "den": 4, "labels": "all"}]),
+        S(["Make the line plot with cubes.", "Count all the cubes: 8 pencils.", "Find the tallest stack: 5 inches."], ["Count every X mark once.", "Ring the tallest column. Read its label."],
+          "“All the X marks for how many. The tallest column for the most common.”", [LP(4, 6, 2, [4, "4 1/2", "4 1/2", 5, 5, 5, "5 1/2", 6])]),
+    ],
+    "exit": [
+        plot(2, 3, 2, [2, "2 1/2", 3, "2 1/2"], "Crayon lengths (inches)"),
+        read(1, 2, 4, ["1 1/4", "1 3/4", "1 3/4", 2, "1 1/2"], "1 3/4", 2),
+    ],
+})
