@@ -15,10 +15,16 @@ KR = lambda *ds: "".join(fr(f"{d}°&nbsp; " + pick("acute", "right", "obtuse")) 
 
 WARM4 = [
     calc("8 × 7 =", "56", "Multiply", "fluency"),
+<<<<<<< ours
     Wm(wq("Write 0.7 as a fraction.", None, "{B}"), "7/10", "0.7 = ___", "Decimals", "last week"),
+||||||| base
+    Wm(wq("Write 0.7 as a percentage.", None, "{B} %"), "70%", "0.7 = ___ %", "Percentages", "last week"),
+=======
+    Wm(wq("How many seconds are in 2 minutes?", None, "{B} seconds"), "120", "2 minutes = ___ seconds", "Time", "last week"),
+>>>>>>> theirs
     Wm(wq("Circle the greater decimal.", None, '<span class="pick">0.63</span> <span class="pick">0.7</span>'), "0.7",
        "0.63 or 0.7: which is greater?", "Compare decimals", "last month"),
-    calc("2,456 + 3,875 =", "6,331", "Add 4-digit numbers", "last term"),
+    calc("456 + 375 =", "831", "Add", "last term"),
 ]
 
 L = dict(
@@ -33,7 +39,7 @@ L = dict(
         dict(q=wq("Describe the turn.", turn("up", 0.25, True, s=150)) + big("{B} turn {B}"), a="quarter turn clockwise",
              slide="Size and direction of the turn"),
         calc("90 + 90 =", "180", "Add", "check"),
-        dict(q=wq("Circle the obtuse angle.", angles_row([(45, 0), (90, 0), (130, 0)], R=100)) + fr(pick("A", "B", "C")), a="C",
+        dict(q=wq("Circle the obtuse angle.", angles_row([(45, 0), (90, 0), (130, 0)], R=100, cols=3)) + fr(pick("A", "B", "C")), a="C",
              slide="Which angle is greater than a right angle?"),
     ],
     intro=dict(
@@ -60,7 +66,7 @@ L = dict(
     ],
     youdo=[
         dict(stars=1, prompt="Write the degrees.", work=frs("A quarter turn = {B}°", "A half turn = {B}°"), a="90°; 180°"),
-        dict(stars=1, prompt="Write the degrees.", svg=turn_deg(0.75, R=100), work=fr("A three-quarter turn = {B}°"), a="270°"),
+        dict(stars=1, prompt="The minute hand turns from 12 to 9. How many degrees does it turn?", svg=clock_turn(0, 9), work=fr("It turns {B}°."), a="270°"),
         dict(stars=1, prompt="Ali faces east. Ali turns 180°. Which way does Ali face now?", svg=compass4(face="E"),
              work=fr("Ali faces {B}."), a="west"),
         dict(stars=2, prompt="Circle acute, right or obtuse.", work=KR(45, 90, 120, 179),
@@ -77,11 +83,12 @@ L = dict(
     exit=[
         dict(wide=True, prompt="Circle acute, obtuse or right for each angle.", work=KR(89, 91, 174, 90),
              a="89° acute, 91° obtuse, 174° obtuse, 90° right"),
-        dict(wide=True, prompt="Write the degrees.", work=frs("A full turn = {B}°", "A quarter turn = {B}°"), a="360°; 90°"),
+        dict(wide=True, prompt="Sara faces north. Sara turns clockwise to face west. How many degrees does Sara turn?", svg=compass4(face="N"),
+             work=fr("Sara turns {B}°."), a="270°"),
     ],
 )
 L["student_intro"] = "In this lesson we will measure turns in degrees. A full turn is 360°."
-finish_warm(L, WARM4, "Give a multiplication chart for box 1, a hundred grid for box 2, a place value chart for box 3 and grid paper for box 4.")
+finish_warm(L, WARM4, "Give a multiplication chart for box 1, a clock with a second hand for box 2, a place value chart for box 3 and grid paper for box 4.")
 
 L["guide_src"] = "Guide D · WRM Y5 · Summer · Block 1 · Step 1 · Understand and use degrees"
 L["guide_url"] = "https://drive.google.com/file/d/1XIW2pLa6WhHVMf5IfaVpDDpDQA9FpWUC/view"
@@ -90,7 +97,13 @@ L["guide"] = guide(
     dnm="link each turn to its degrees through quarters: 360 ÷ 4 = 90. A right angle is exactly 90°: 89° is acute, 91° is obtuse.",
     model="A circle with the turn shaded; a compass; the minute hand of a clock.",
     avoid="Measuring with a protractor (next steps); reflex angles; reading the wrong scale.",
+<<<<<<< ours
     strands=["multiply (fluency)", "decimals (last week)", "compare decimals (last month)", "add 4-digit numbers (last term)"],
+||||||| base
+    strands=["multiply (fluency)", "percentages (last week)", "compare decimals (last month)", "add 4-digit numbers (last term)"],
+=======
+    strands=["multiply (fluency)", "time (last week)", "compare decimals (last month)", "add (last term)"],
+>>>>>>> theirs
     checks=["Describes a quarter turn clockwise.", "90 + 90 = 180.", "Finds the obtuse angle."],
     gate="if quarter, half and three-quarter turns are not secure, turn bodies and arrows first (G3 turns lesson).",
     vocab=[("degree (°)", "the unit we use to measure a turn"), ("right angle", "a quarter turn: 90°"),
@@ -108,7 +121,7 @@ L["guide"] = guide(
     stuck="Use a circle cut into 4 quarters labeled 90°; add pieces to build each turn.",
     indep="Check every student's first ★ problem within 2 minutes. Read each word problem aloud.",
     skip="Protect: quarter 90°, half 180°, full 360° and acute, right, obtuse. Leave the 2-step and Explain items until it is secure.",
-    exits=["89° acute, 91° obtuse, 174° obtuse, 90° right.", "360°; 90°."],
+    exits=["89° acute, 91° obtuse, 174° obtuse, 90° right.", "Sara: north to west clockwise is 270°."],
     show="Write 89° and 91°. “Which is acute? How do you know?” (89° is less than 90°.)",
     stems="“A ___ turn is ___°.” “___° is less than 90°, so it is acute.” “___° is greater than 90°, so it is obtuse.”",
     support="Paper circles in quarters, a compass on the floor, a teaching clock, an angle maker.",
@@ -152,8 +165,8 @@ attach(L, {
     "youdo": [
         N("In this problem we write 2 turns in degrees.", "Quarter 90°, half 180°.", ["Quarter: 90°.", "Half: 180°."], "Frame: “A half turn is 180°.”",
           "Use paper quarters.", "Writing 25 and 50. Response: “A full turn is 360.”", tell="“Write the ° sign.”", tools=[PR(90)]),
-        N("In this problem we find a three-quarter turn.", "3 × 90 = 270°.", ["3 quarters.", "270°."], "Frame: “270°.”",
-          "Count 90, 180, 270.", "Writing 75. Response: “3 lots of 90.”", tell="“Count in 90s.”", tools=[TU]),
+        N("In this problem the minute hand turns to 9.", "12 to 9 is 3 quarter turns: 3 × 90 = 270°.", ["12 to 3, 3 to 6, 6 to 9: 3 quarters.", "90 + 90 + 90 = 270°."], "Frame: “It turns 270°.”",
+          "Move a clock hand, stopping at 3, 6 and 9.", "Writing 9 or 45. Response: “How many quarter turns? Each is 90°.”", tell="“Count in 90s.”", tools=[TU]),
         N("In this problem Ali turns 180°.", "180° is a half turn: east to west.", ["180° is a half turn.", "Face the other way."], "Frame: “Ali faces west.”",
           "Stand and turn.", "Writing north. Response: “A half turn faces the other way.”", tell="“180° is a half turn.”", tools=[TU]),
         N("In this problem we name angles from degrees.", "Less than 90°: acute. 90°: right. Between 90° and 180°: obtuse.", ["Compare each with 90°.", "Write the word."],
@@ -174,7 +187,156 @@ attach(L, {
     "exit": [
         N("In this problem we name angles from degrees.", "89 acute, 91 obtuse, 174 obtuse, 90 right.", ["Compare with 90°."], "Read the question aloud.",
           "Read aloud.", "89 or 91 named right. Note it.", reveals="Classifies by degrees."),
-        N("In this problem we write 2 turns.", "360°; 90°.", ["Full, then quarter."], "Read the question aloud.",
-          "Read aloud; no prompting.", "Writing 100 or 25. Note it.", reveals="Knows the benchmark degrees."),
+        N("In this problem Sara turns.", "North to west clockwise is 3 quarter turns (east, south, west): 270°.", ["Count the quarter turns: 3.", "3 × 90 = 270°."], "Read the question aloud.",
+          "Read aloud; no prompting.", "Writing 90 (turned counterclockwise). Note it.", reveals="Links quarter turns to degrees on a compass."),
     ],
 })
+
+
+# ---------- QA qw5 b07 (27 Nov): tools pre-loaded, Visual / concrete support cards, warm-up teacher wording ----------
+from lessons import _gd as _gd0
+
+
+def _qa(p, tools, concrete, visual, say, ideas=None):
+    """this problem's pre-loaded tools first in its note, then the Visual / concrete support card."""
+    import re as _re
+    g = _re.sub(r'^<div class="gtools"[^>]*></div>', '', str(p.get("guide", "")))
+    p["guide"] = _gd0(tools=tools) + g + _gd0(support=dict(concrete=concrete, visual=visual, say=say, ideas=ideas, tools=tools))
+
+
+def _tn(turn, start="up", dirn="clockwise", **k):
+    return {"k": "turns", "start": start, "turn": turn, "dir": dirn, "end": True, **k}
+
+
+def _q(n, name):
+    """support for a turn of n quarter turns."""
+    return (["Use a paper circle cut into 4 quarters, each labeled 90°.", f"Put {n} quarter{'s' if n > 1 else ''} together: the {name}.",
+             f"Add the labels: {' + '.join(['90'] * n)} = {90 * n}°."],
+            ["Draw a circle and split it into 4 quarters.", f"Shade {n} quarter{'s' if n > 1 else ''}.", f"Write 90° in each: {90 * n}°."],
+            f"“Each quarter turn is 90°. {n} quarter turn{'s' if n > 1 else ''} {'is' if n == 1 else 'are'} {90 * n}°.”")
+
+
+COMPASS = ["north", "east", "south", "west"]
+
+_SUP = {
+    "prereq": [
+        ([_tn("quarter", hide=True)],
+         ["Stand facing the board.", "Turn right, the way clock hands go, to face the wall.", "Say: a quarter turn clockwise."],
+         ["Draw the arrow pointing up.", "Draw it again pointing right.", "Draw a curved arrow the clockwise way: a quarter turn."],
+         "“Size: quarter. Direction: clockwise, the way a clock turns.”"),
+        ([{"k": "numberline", "from": 0, "to": 200, "step": 10, "labels": [0, 90, 180], "jumps": [[0, 90, "+ 90"], [90, 180, "+ 90"]]}],
+         ["Take 9 ten rods and 9 more ten rods.", "Count the tens: 18 tens.", "18 tens is 180."],
+         ["Draw a number line 0 to 180.", "Jump 90, then 90 more.", "Land on 180."],
+         "“9 tens and 9 tens is 18 tens: 180.”"),
+        ([{"k": "angle", "deg": 130}, {"k": "angle", "deg": 45}],
+         ["Fold a paper corner: that is a right angle.", "Hold it on each angle.", "The angle that opens wider than the corner is obtuse: C."],
+         ["Draw a square corner mark on a right angle.", "Compare A, B and C with it.", "C is wider: obtuse."],
+         "“Obtuse is greater than a right angle.”"),
+    ],
+    "ido": [
+        ([_tn("full"), {"k": "protractor", "deg": 180, "protractor": True}], *_q(4, "full turn")),
+        ([_tn("quarter"), {"k": "angle", "deg": 90}],
+         ["Fold a paper circle in half, then in half again: 4 equal parts.", "Share 360 equally into 4 parts.", "Each part: 90°."],
+         ["Draw a bar of 360 split into 4 equal parts.", "360 ÷ 4 = 90.", "1 part is a quarter turn: 90°."],
+         "“4 equal quarter turns make 360°, so 1 quarter turn is 90°.”"),
+        ([_tn("three-quarter"), {"k": "angle", "deg": 180, "split": 90}], *_q(3, "three-quarter turn")),
+    ],
+    "wedo": [
+        ([_tn("half"), {"k": "angle", "deg": 180}], *_q(2, "half turn")),
+        ([_tn("quarter", around=["north", "east", "south", "west"])],
+         ["Stand facing a north sign.", "Make a quarter turn clockwise: 90°.", "Read the sign you face: east."],
+         ["Draw the compass.", "Draw a curved arrow from N a quarter of the way round clockwise.", "It ends at E."],
+         "“90° is a quarter turn. Clockwise from north is east.”"),
+        ([{"k": "clock", "time": "12:00", "to": "12:15"}, _tn("quarter")],
+         ["Hold a teaching clock with the minute hand on 12.", "Move it to 3.", "That is a quarter of the way round: 90°."],
+         ["Draw the clock.", "Shade from 12 to 3: a quarter.", "Write 90°."],
+         "“12 to 3 is a quarter turn, so 90°.”"),
+        ([{"k": "angle", "deg": 135}, {"k": "numberline", "from": 0, "to": 360, "step": 45, "labels": [0, 90, 180, 360], "marks": [45, 135, 200]}],
+         ["Open the angle maker to 90°, then to 180°.", "Try 135°: it is between them.", "Circle c)."],
+         ["Draw a number line 0 to 360.", "Mark 90 and 180.", "Only 135 is between them."],
+         "“Between a right angle and a straight line: greater than 90°, less than 180°.”"),
+    ],
+    "youdo": [
+        ([_tn("quarter"), _tn("half")],
+         ["Use 2 paper quarters, each labeled 90°.", "1 quarter: 90°.", "2 quarters: a half turn, 180°."],
+         ["Draw a circle in 4 quarters.", "Shade 1: 90°. Shade 2: 180°.", "Write both."],
+         "“A quarter turn is 90°. A half turn is 2 quarters: 180°.”"),
+        ([{"k": "clock", "time": "12:00", "to": "12:45"}, _tn("three-quarter")],
+         ["Move the minute hand from 12 to 9, stopping at 3 and 6.", "Count the quarter turns: 3.", "90 + 90 + 90 = 270°."],
+         ["Draw the clock.", "Shade 12 to 9: 3 quarters.", "Write 270°."],
+         "“12 to 9 is 3 quarter turns: 270°.”"),
+        ([_tn("half", start="right", around=["north", "east", "south", "west"])],
+         ["Stand facing an east sign.", "Make a half turn: 180°.", "Read the sign you face: west."],
+         ["Draw the compass.", "Draw an arrow from E half way round.", "It ends at W."],
+         "“180° is a half turn. You face the other way.”"),
+        ([{"k": "angle", "deg": 45}, {"k": "angle", "deg": 120}, {"k": "angle", "deg": 179}],
+         ["Make each angle with the angle maker.", "Hold a paper right angle on it.", "Smaller: acute. Same: right. Wider: obtuse."],
+         ["Draw a number line 0 to 180. Mark 90.", "Mark 45, 90, 120, 179.", "Left of 90: acute. On 90: right. Right of 90: obtuse."],
+         "“Compare every angle with 90°.”"),
+        ([{"k": "clock", "time": "12:00", "to": "12:30"}, _tn("half")],
+         ["Move the minute hand from 12 to 6.", "Count the quarter turns: 2.", "90 + 90 = 180°."],
+         ["Draw the clock.", "Shade 12 to 6: half.", "Write 180°."],
+         "“12 to 6 is a half turn: 180°.”"),
+        ([_tn("three-quarter"), _tn("full")],
+         ["Use paper quarters labeled 90°.", "2 quarters: 180°. 4 quarters: 360°, not 300°.", "3 quarters: 270°."],
+         ["Draw a circle for each line.", "Shade the quarters.", "Add 90s and compare."],
+         "“Check each one with quarter turns of 90°.”"),
+        ([_tn(1), _tn(2), _tn(3)],
+         ["Stand up. Turn 90° clockwise: a quarter.", "Turn 180° more: 2 quarters.", "Count all the quarters: 3. That is 270°."],
+         ["Draw a circle.", "Shade 1 quarter, then 2 more.", "90° + 180° = 270°: a three-quarter turn."],
+         "“Add the turns, then name the turn.”"),
+        ([_tn("full"), {"k": "angle", "deg": 180}],
+         ["Turn all the way round: 4 quarters, 360°.", "Count 300° as 90, 180, 270, then 30 more.", "300° stops before the start: not a full turn."],
+         ["Draw a circle. Shade 360°: all of it.", "Shade 300° on another: a gap is left.", "360° and 300° are not the same."],
+         "“A full turn is 360°. 300° is 60° short.”"),
+    ],
+    "exit": [
+        ([{"k": "angle", "deg": 89}, {"k": "angle", "deg": 91}, {"k": "angle", "deg": 174}],
+         ["Make 89° and 91° with the angle maker.", "Hold a paper right angle on each.", "89°: just inside, acute. 91°: just outside, obtuse."],
+         ["Draw a number line 80 to 100. Mark 90.", "Mark 89 and 91.", "Name each side of 90."],
+         "“Only exactly 90° is right.”"),
+        ([_tn("three-quarter", around=["north", "east", "south", "west"])],
+         ["Stand facing a north sign.", "Turn clockwise: east, south, west.", "Count the quarter turns: 3 × 90 = 270°."],
+         ["Draw the compass.", "Draw curved arrows N to E, E to S, S to W.", "3 quarters: 270°."],
+         "“Clockwise from north to west is 3 quarter turns.”"),
+    ],
+}
+for _k, _rows in _SUP.items():
+    for _p_, (_t, _c, _v, _s) in zip(L[_k], _rows):
+        _qa(_p_, _t, _c, _v, _s)
+
+L["warm4_guides"] = [
+    _gd0(intro="In this box we recall a multiplication fact.", steps=["Read 8 × 7.", "Use 8 × 5 = 40 and 8 × 2 = 16.", "Write 56."],
+         point="8 groups of 7: split 7 into 5 and 2, then add 40 + 16 = 56.",
+         ell="Frame: “8 times 7 is ___.”", tier2="Multiplication chart: column 7, down to row 8.",
+         watch="Writing 54 or 63. Response: “8 fives is 40. Add 8 twos.”", tools=[{"k": "multchart", "col": 7, "row": 8}],
+         support=dict(concrete=["Make 8 rows of 7 cubes.", "Split each row into 5 and 2.", "40 + 16 = 56."],
+                      visual=["Draw an 8 by 7 array.", "Split after 5 columns.", "40 + 16 = 56."],
+                      say="“Split 7 into 5 and 2.”", tools=[{"k": "array", "rows": 8, "cols": 7, "split": 5, "showTotal": True}])),
+    _gd0(intro="In this box we change minutes to seconds.", steps=["1 minute = 60 seconds.", "2 minutes = 60 + 60.", "Write 120."],
+         point="Every minute is 60 seconds, so 2 minutes is 2 lots of 60.",
+         ell="Frame: “2 minutes = ___ seconds.”", tier2="Clock with a second hand.",
+         watch="Writing 100 or 200. Response: “A minute is 60 seconds, not 100.”", tools=[{"k": "convert", "pair": "min-s", "rows": [1, 2]}],
+         support=dict(concrete=["Watch the second hand go all the way round: 60 seconds.", "Watch it go round again: 120.", "2 times round is 2 minutes."],
+                      visual=["Draw 2 bars of 60.", "Add: 60 + 60.", "120 seconds."],
+                      say="“Each minute is 60 seconds.”", tools=[{"k": "convert", "pair": "min-s", "rows": [1, 2]}])),
+    _gd0(intro="In this box we compare 2 decimals.", steps=["Compare the tenths first: 6 tenths and 7 tenths.", "7 tenths is more.", "Circle 0.7."],
+         point="0.7 is 70 hundredths and 0.63 is 63 hundredths, so 0.7 is greater, even with fewer digits.",
+         ell="Frame: “0.7 is greater than 0.63.”", tier2="Place value chart with tenths and hundredths.",
+         watch="Circling 0.63 (more digits). Response: “Compare the tenths first.”",
+         tools=[{"k": "decimalgrid", "grid": 100, "shaded": 63}, {"k": "decimalgrid", "grid": 100, "shaded": 70}],
+         support=dict(concrete=["Make 0.63 and 0.7 with place value counters.", "Compare the tenths: 6 and 7.", "0.7 has more tenths."],
+                      visual=["Shade 63 squares on one hundred grid.", "Shade 70 squares on another.", "70 is more: 0.7 is greater."],
+                      say="“0.7 is the same as 0.70. 70 hundredths is more than 63 hundredths.”",
+                      tools=[{"k": "pvchart", "digits": "0.63", "cols": ["O", "t", "h"]}])),
+    _gd0(intro="In this box we add with the column method.", steps=["Ones: 6 + 5 = 11. Exchange 10 ones for 1 ten.", "Tens: 5 + 7 + 1 = 13. Exchange 10 tens for 1 hundred.", "Hundreds: 4 + 3 + 1 = 8. Answer 831."],
+         point="Add each place. 10 of a place make 1 of the next, so we exchange.",
+         ell="Frame: “456 plus 375 is ___.”", tier2="Grid paper with place value headings.",
+         watch="Writing 7,121 (no exchanges). Response: “11 ones. Exchange 10 ones for 1 ten.”",
+         tools=[{"k": "column", "op": "+", "a": "456", "b": "375"}],
+         support=dict(concrete=["Make 456 and 375 with base 10.", "Put the ones together: 11. Exchange.", "Put the tens together: 13. Exchange. 831."],
+                      visual=["Draw a number line from 456.", "Jump + 300 to 756, + 70 to 826, + 5 to 831.", "Write 831."],
+                      say="“When a place has 10 or more, we exchange.”", tools=[{"k": "pvchart", "digits": 456, "cols": ["H", "T", "O"]}])),
+]
+for _w, _g in zip(L["warm4"], L["warm4_guides"]):   # render_site.py reads each warm-up box's note from warm4[i]["guide"]
+    _w["guide"] = _g

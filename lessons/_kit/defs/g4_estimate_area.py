@@ -45,8 +45,10 @@ S_w4, A_w4 = est(8, 6, B_Y4, scale="10 m")
 S_y1, A_y1 = est(5, 4, B_Y1, cell=46)
 TRI_Y2 = [(1, 1), (1, 4), (4, 4)]
 S_y2, A_y2 = est(5, 5, TRI_Y2, curved=False, cell=46)
-S_y3, A_y3 = est(5, 4, B_W3, cell=46)
-S_y4, A_y4 = est(8, 6, B_Y4)
+B_Y3 = [(0.7, 0.4), (3.9, 0.8), (4.5, 2.5), (3.1, 3.6), (0.5, 2.9)]
+S_y3, A_y3 = est(5, 4, B_Y3, cell=46)
+B_Y4b = [(0.8, 0.7), (3.4, 0.5), (6.8, 1.4), (7.4, 4.2), (4.6, 5.5), (1.6, 4.8), (0.5, 2.6)]
+S_y4, A_y4 = est(8, 6, B_Y4b)
 S_ya, A_ya = est(5, 5, B_A, cell=32)
 S_yb, A_yb = est(6, 5, B_B, cell=32)
 S_e1, A_e1 = est(5, 4, B_E1, cell=44)
@@ -59,9 +61,18 @@ TOUCH_W2 = sum(cov_w2[:3])
 
 WARM4 = [
     calc("7 × 8 =", "56", "Multiply", "fluency"),
+<<<<<<< ours
     calc("6 tenths + 3 hundredths =", "0.63", "Decimals", "last month"),
     Wm(f'Find the perimeter.{vis(rect_lab(6, 4, w=240, hpx=110))}{big("{B} cm")}', "20 cm", "A rectangle is 6 cm long and 4 cm wide. Find the perimeter.",
        "Perimeter", "last week"),
+||||||| base
+    calc("0.6 + 0.3 =", "0.9", "Decimals", "last month"),
+    Wm(f'Find the perimeter.{vis(rect_lab(6, 4, w=240, hpx=110))}{big("{B} cm")}', "20 cm", "A rectangle is 6 cm long and 4 cm wide. Find the perimeter.",
+       "Perimeter", "last week"),
+=======
+    calc("456 + 278 =", "734", "Addition", "last month"),
+    Wm(f'Round 347 to the nearest 10.{big("{B}")}', "350", "Round 347 to the nearest 10.", "Rounding", "last term"),
+>>>>>>> theirs
     Wm(big(sf(2, 3) + " = " + sf("{B}", 6)), "4", "2/3 = ___ sixths", "Fractions", "last term"),
 ]
 
@@ -76,7 +87,7 @@ L = dict(
     prereq=[
         dict(q=f'Count the squares. Write the area.{vis(est(5, 3, [(1, 0), (4, 0), (4, 2), (1, 2)], curved=False, cell=40)[0])}{big("{B} cm²")}',
              a="6 cm²", slide="Count the squares. Write the area."),
-        dict(q=f'2 half squares make how many whole squares?{vis(est(3, 1, [(0, 0), (1, 0), (0, 1)], curved=False, cell=60, scale=None)[0])}'
+        dict(q=f'Complete.{vis(est(3, 1, [(0, 0), (1, 0), (0, 1)], curved=False, cell=60, scale=None)[0])}'
                f'{big("2 half squares = {B} whole square")}', a="1", slide="2 half squares make ___ whole square."),
         dict(q=f'Find the area of the rectangle.{vis(rect_lab(4, 3, w=220, hpx=150))}{big("{B} cm²")}', a="12 cm²", slide="A rectangle is 4 cm by 3 cm. Find the area."),
     ],
@@ -140,7 +151,7 @@ L["guide"] = guide(
     dnm="Count whole squares first, then put part squares together. The answer is an estimate: say “about”. A partner's answer that is close is also right.",
     model="The shape on a 1 cm grid: number each whole square as you count it, then pair up the part squares.",
     avoid="Counting every square the shape touches as a whole square. Asking for one exact number. Area formulas for curves.",
-    strands=["multiply (fluency)", "decimals (last month)", "perimeter (last week)", "fractions (last term)"],
+    strands=["multiply (fluency)", "addition (last month)", "rounding (last term)", "fractions (last term)"],
     checks=["Count squares: area 6 cm².", "2 half squares make 1 whole square.", "Area of a 4 cm by 3 cm rectangle: 12 cm²."],
     gate="if counting squares to find area is not secure, stay here. Run the TA pre-teach: count and mark the squares of 6-square shapes, then a shape with half squares.",
     vocab=[("estimate", "a close answer, not exact: say “about”"), ("area", "the space inside a flat shape, in squares"),
@@ -162,7 +173,7 @@ L["guide"] = guide(
     stems="“There are ___ whole squares.” “These 2 part squares make 1 whole square.” “The area is about ___ cm².” “It is an estimate because the edge is curved.”",
     support="1 cm grid paper, colored pencils to mark squares, cut paper squares to show 2 halves make 1.",
 )
-finish_warm(L, WARM4, "Multiplication chart for box 1; a decimal grid for box 2; grid paper for box 3; fraction bars for box 4.")
+finish_warm(L, WARM4, "Multiplication chart for box 1; place value counters for box 2; a number line for box 3; fraction bars for box 4.")
 L["learn_guide"] = gd(intro="In this part we learn 3 words: estimate, area and square centimeter.",
                       point="Area is how many squares cover a shape. A curved edge cuts squares, so we count whole squares and put the part squares together: the answer is an estimate, close but not exact.",
                       ell="Point to a whole square: “whole square.” Point to an edge square: “part square.” Students echo. Say “about” before the number every time.",
@@ -247,5 +258,66 @@ attach(L, {
           "Writing the number of squares. Note it for tomorrow.", reveals="Applies a scale to an estimate."),
     ],
 })
+
+# ---------- QA qw5 b03 (27 Nov): Visual / concrete support card on every problem, warm-up notes + tools (Tim, 25 Nov 1-3)
+def SP(concrete, visual, say, tools):
+    return dict(concrete=concrete, visual=visual, say=say, tools=tools)
+
+
+def CS(c, r, n, extra=None):
+    """the curved-shape support card: cover with 1 cm squares, then color wholes and pair parts."""
+    return SP(["Lay 1 cm paper squares on the shape (on grid paper).", "Put a counter on each whole square.", "Cut part squares and push 2 parts together to make 1."] + ([extra] if extra else []),
+              ["Color the whole squares blue.", "Color part squares yellow and join them in pairs with a line.", f"Count blue, then pairs: about {n}."],
+              "“Whole squares first. 2 parts make about 1 whole. It is an estimate: say about.”", [GR(c, r)])
+
+
+SUP = {
+    "prereq": [SP(["Cover the rectangle with 6 paper squares.", "Count them: 6."], ["Dot each square as you count it."], "“Area is the number of squares inside.”", [GR(5, 3), {"k": "array", "rows": 2, "cols": 3, "showTotal": True}]),
+               SP(["Cut a paper square on the diagonal.", "Put the 2 halves back together: 1 square."], ["Shade the 2 halves in 2 colors. They fill 1 square."], "“2 halves make 1 whole.”", [{"k": "fractionbar", "den": 2, "shaded": 2}, GR(3, 2)]),
+               SP(["Make 3 rows of 4 cubes.", "Count in 4s: 4, 8, 12."], ["Draw 3 rows of 4 squares on grid paper."], "“3 rows of 4 is 12 squares.”", [{"k": "array", "rows": 3, "cols": 4, "showTotal": True}, GR(4, 3)])],
+    "ido": [CS(7, 5, round(A_i1)),
+            SP(["Cover the triangle with paper squares and halves.", "6 whole squares, 4 halves.", "Push the halves into pairs: 2 more squares."], ["Shade whole squares blue, half squares yellow.", "Join halves in pairs: 6 + 2 = 8."], "“The line cuts exactly in half, so this area is exact.”", [GR(6, 6), {"k": "fractionbar", "den": 2, "shaded": 4, "bars": 2}]),
+            SP(["Estimate the squares as before: about " + str(round(A_i3)) + ".", "Put a 100 card on each square.", "Count in 100s."], ["Write 100 in each counted square.", f"{round(A_i3)} × 100 = {round(A_i3) * 100:,} m²."], "“Each square stands for 100 m².”", [GR(8, 6), {"k": "pvchart", "digits": round(A_i3) * 100}])],
+    "wedo": [CS(7, 5, round(A_w1)),
+             SP(["Put a counter only on the full squares: " + str(cov_w2[0]) + ".", "Lay paper parts on the edge squares: most are small."], ["Color full squares one color.", "Color touched squares another: they are not full."], "“Touching a square is not covering it.”", [GR(4, 4)]),
+             CS(5, 4, round(A_w3), "Cross out the choices that are far away.")],
+    "youdo": [CS(5, 4, round(A_y1)),
+              SP(["Cover the triangle: 3 whole squares and 3 halves.", "2 halves make 1. 1 half is left."], ["Shade halves yellow, join 2 of them.", "3 + 1 + a half = 4 and a half."], "“2 half squares make 1 whole square.”", [GR(5, 5)]),
+              CS(5, 4, round(A_y3), "Then circle the closest choice."),
+              CS(8, 6, round(A_y4)),
+              SP(["Cover island A, then island B with paper squares.", "Count each: wholes first, then pairs of parts."], ["Color the whole squares of each island.", "Write the 2 estimates. Compare."], "“Compare the number of squares, not the height.”", [GR(5, 5), GR(6, 5)]),
+              SP(["Cut a square in half: 2 halves make 1 (true).", "Lay a tiny paper part on a square: not a whole (false)."], ["Draw each sentence on a small grid."], "“An estimate is close, not exact.”", [GR(4, 4), {"k": "fractionbar", "den": 2, "shaded": 2}]),
+              SP(["Lay 9 paper squares in a 3 by 3 block.", "Add a curved edge round it with small parts."], ["Draw a 3 by 3 block, then curve round it.", "Count wholes, pair parts: about 10."], "“Build 9 whole squares, then parts make about 1 more.”", [GR(8, 5)]),
+              SP(["Lay 14 cards, each labeled 100 m².", "Count in 100s to 1,400."], ["Draw 14 squares. Write 100 in each.", "14 × 100 = 1,400."], "“14 squares, each 100 m²: 14 hundreds.”", [{"k": "equalgroups", "groups": 14, "each": 100, "total": 1400}, {"k": "pvchart", "digits": 1400}])],
+    "exit": [CS(5, 4, round(A_e1)),
+             SP(["Estimate the squares: about " + str(round(A_e2)) + ".", "Count in 100s."], ["Write 100 in each counted square.", f"{round(A_e2)} × 100 = {round(A_e2) * 100:,} m²."], "“Each square is 100 m².”", [GR(7, 5)])],
+}
+for sec, cards in SUP.items():
+    assert len(cards) == len(L[sec])
+    for p, c in zip(L[sec], cards):
+        kw = dict(p["guide"].kw); kw["support"] = c
+        p["guide"] = gd(**kw)
+
+L["warm4_guides"] = [
+    gd(intro="In this box we multiply 7 by 8.", steps=["Think 7 × 4 = 28.", "Double it: 56."], point="7 × 8 is double 7 × 4, because 8 is double 4.",
+       ell="Frame: “7 groups of 8 is ___.”", tier2="Multiplication chart, column 8.", watch="Writing 54 or 58. Response: “Double 28.”",
+       tools=[{"k": "multchart", "col": 8, "hit": [7, 8]}, {"k": "array", "rows": 7, "cols": 8, "showTotal": True, "split": 4}],
+       support=SP(["Make 7 rows of 8 counters.", "Split each row into 4 and 4: 28 and 28."], ["Draw a 7 by 8 array with a line after 4 columns.", "28 + 28 = 56."], "“Double 7 fours is 7 eights.”", [{"k": "array", "rows": 7, "cols": 8, "split": 4}])),
+    gd(intro="In this box we add 456 and 278.", steps=["Ones: 6 + 8 = 14, exchange 10 ones for 1 ten.", "Tens: 5 + 7 + 1 = 13, exchange 10 tens for 1 hundred.", "Hundreds: 4 + 2 + 1 = 7. 734."],
+       point="When a column has 10 or more, exchange 10 for 1 in the next place.", ell="Frame: “10 ones make 1 ten.”", tier2="Place value counters.",
+       watch="Writing 6,214 (no exchange). Response: “Only 1 digit in each place. Exchange.”", tools=[{"k": "column", "op": "+", "a": 456, "b": 278}, {"k": "pvchart", "digits": 456}],
+       support=SP(["Build 456 and 278 with place value counters.", "Join them. Exchange 10 ones for 1 ten, 10 tens for 1 hundred."], ["Number line: 456 + 200 = 656, + 70 = 726, + 8 = 734."], "“Exchanging keeps the value the same.”",
+                  [{"k": "pvchart", "digits": 734}, {"k": "numberline", "from": 456, "to": 734, "open": True, "jumps": [[456, 656, "+200"], [656, 726, "+70"], [726, 734, "+8"]]}])),
+    gd(intro="In this box we round 347 to the nearest 10.", steps=["347 is between 340 and 350.", "Halfway is 345.", "347 is past halfway: 350."], point="Round to the ten that is closer on the number line.",
+       ell="Frame: “347 is closer to ___.”", tier2="Number line 340 to 350.", watch="Writing 340 or 300. Response: “Which ten is closer?”",
+       tools=[{"k": "numberline", "from": 340, "to": 350, "step": 1, "labels": [340, 345, 350], "marks": [347]}],
+       support=SP(["Build 347: 3 hundreds, 4 tens, 7 ones.", "7 ones is more than half a ten."], ["Draw 340 to 350. Mark 345 and 347.", "347 is closer to 350."], "“Past halfway, so it rounds up to 350.”", [{"k": "numberline", "from": 340, "to": 350, "step": 1, "labels": "all", "marks": [347]}, {"k": "pvchart", "digits": 347}])),
+    gd(intro="In this box we find sixths equal to 2/3.", steps=["Split each third into 2.", "2 thirds become 4 sixths.", "Write 4."], point="Each third is 2 sixths, so 2 thirds is 4 sixths.",
+       ell="Frame: “2 thirds is ___ sixths.”", tier2="Fraction strips: thirds and sixths.", watch="Writing 5 (added 3). Response: “Split each third into 2.”",
+       tools=[{"k": "fractionlines", "dens": [3, 6], "marks": ["2/3", "4/6"]}],
+       support=SP(["Lay 2 third strips on sixth strips.", "They cover 4 sixths."], ["Draw a bar in thirds. Shade 2.", "Split each third in 2: 4 of 6."], "“Same amount, more equal parts.”", [{"k": "fractionbar", "den": 6, "shaded": 4}, {"k": "fractionbar", "den": 3, "shaded": 2}])),
+]
+for w, g in zip(L["warm4"], L["warm4_guides"]):
+    w["guide"] = g
 big_boxes(L)
 finish(L)

@@ -185,3 +185,115 @@ attach(L, {
           reveals="States which coordinate stays."),
     ],
 })
+
+
+# ---------- QA qw5 b06 (27 Nov): tools pre-loaded with each problem's numbers, Visual / concrete support cards,
+# warm-up teacher notes (Tim's requests 1, 2, 3, 9). Steps written "1. .. 2. .." become a numbered list.
+import re as _re
+from lessons import _gd as _g26
+
+
+def _steps_ol(h):
+    def fix(m):
+        t = m.group(1)
+        if not t.startswith("1. "): return m.group(0)
+        parts, pos, i = [], 3, 1
+        while True:
+            j = t.find(f" {i + 1}. ", pos)
+            if j < 0: parts.append(t[pos:].strip()); break
+            parts.append(t[pos:j].strip()); pos = j + len(f" {i + 1}. "); i += 1
+        if len(parts) < 2: return m.group(0)
+        return "<h4>How to do it</h4><ol>" + "".join(f"<li>{x}</li>" for x in parts) + "</ol>"
+    return _re.sub(r"<h4>How to do it</h4><p>(.*?)</p>", fix, h, flags=_re.S)
+
+
+def _sup(p, tools, concrete, visual, say, ideas=None):
+    """Set this problem's tools (pre-loaded with its numbers; replaces a generic Tools row) and add its Visual /
+    concrete support card."""
+    g = _re.sub(r'<div class="gtools" data-tools="[^"]*"></div>', "", _steps_ol(p.get("guide", "")))
+    ol = lambda v: [_re.sub(r"^\d+\.\s+", "", x) for x in v] if isinstance(v, list) else v    # the card numbers its lists
+    p["guide"] = g + _g26(tools=tools, support=dict(concrete=ol(concrete), visual=ol(visual), say=say, ideas=ideas, tools=tools))
+
+
+def _warm(L, guides):
+    """Teacher notes for the 4 warm-up boxes (the sheet view reads each box's own guide)."""
+    L["warm4_guides"] = guides
+    guides = [_re.sub(r"<li>\d+\.\s+", "<li>", g) for g in guides]          # the lists number themselves
+    L["warm4_guides"] = guides
+    for w, g in zip(L["warm4"], guides): w["guide"] = g
+
+
+def RF(p, shape, line, xm=10, ym=8):
+    """support for reflecting the points of shape in line ('x', 5) or ('y', 4); tools: the shape, then its image to plot."""
+    ax, v = line
+    img = reflect(shape, line)
+    L_ = "ABCDEF"
+    t = [CG([(x, y, L_[i]) for i, (x, y) in enumerate(shape)], xm, ym) | {"label": "The shape"},
+         CG([(x, y, L_[i] + "′") for i, (x, y) in enumerate(img)], xm, ym) | {"plot": True, "label": "Plot the image"}]
+    x0, y0 = shape[0]
+    d = abs((x0 if ax == "x" else y0) - v)
+    side = ("left", "right") if ax == "x" else ("above", "below")
+    _sup(p, t,
+         ["1. Copy the shape on grid paper. Fold the paper on the dashed line.", "2. Push a pin through each vertex. Unfold: the holes are the image.",
+          "3. Or: a small mirror on the line shows where the image is."],
+         [f"1. {'Point' if len(shape) == 1 else 'Vertex'} ({x0}, {y0}) is {d} squares from the line.", f"2. Count {d} squares on the other side. Mark a cross."]
+         + ([] if len(shape) == 1 else ["3. Do every vertex. Join the crosses."]),
+         f"“A flip keeps each vertex the same distance from the line. Near the line stays near. The {'y' if ax == 'x' else 'x'}-coordinate stays the same.”")
+
+
+_sup(L["prereq"][0], [CG([(3, 2, "A")], 6, 6)], ["1. Put a counter on the origin.", "2. Slide it 3 across, then 2 up: it lands on A."],
+     ["1. Trace down from A to the x-axis: 3.", "2. Trace across to the y-axis: 2."], "“Across first, then up: (3, 2).”")
+_sup(L["prereq"][1], [CG([(2, 4, "A")], 8, 6)], ["1. Put a finger on A.", "2. Step square by square to the line. Count: 3."],
+     ["1. Draw small jumps from A to the line.", "2. Count the jumps."], "“We count the squares between the point and the line.”")
+_sup(L["prereq"][2], [{"k": "shapes2d", "shapes": ["rectangle"], "show": ["symmetry"]}],
+     ["1. Cut out a paper rectangle.", "2. Fold it on the line. The halves match: Yes."], ["1. Draw the rectangle and the line.", "2. Each side of the line is the same size."],
+     "“A line of symmetry folds a shape into 2 matching halves: each half is a reflection.”")
+RF(L["ido"][0], [(2, 6)], ("x", 5), 10, 7)
+RF(L["ido"][1], T1, ("x", 5), 10, 7)
+RF(L["ido"][2], R1, ("y", 4), 10, 8)
+_sup(L["wedo"][0], [CG([(1, 2, "A"), (3, 2, "B"), (3, 5, "C"), (9, 2, "A′"), (7, 2, "B′"), (7, 5, "C′")], 10, 6)],
+     ["1. Trace the blue triangle on tracing paper.", "2. Flip the paper over the dashed line. Which picture matches? A."],
+     ["1. Find the vertex nearest the line.", "2. In a reflection its image is nearest the line too."], "“A reflection flips. A slide just moves across.”")
+RF(L["wedo"][1], [(1, 1), (3, 1), (3, 2), (2, 2), (2, 4), (1, 4)], ("x", 5), 10, 6)
+RF(L["wedo"][2], [(2, 5), (6, 5), (2, 7)], ("y", 4), 10, 8)
+_sup(L["wedo"][3], [CG([(2, 6, "A"), (8, 6, "A′")], 10, 8)],
+     ["1. Put a counter at (2, 6). Reflect it in x = 5: it moves to (8, 6).", "2. It moved across only: y is still 6."],
+     ["1. Write A (2, 6) and A′ (8, 6).", "2. Ring the y-coordinates: both 6."], "“A vertical line flips a point across, so it does not go up or down.”")
+RF(L["youdo"][0], [(1, 3)], ("x", 4), 8, 6)
+RF(L["youdo"][1], [(1, 3), (3, 3), (3, 7), (1, 7)], ("x", 5), 10, 8)
+RF(L["youdo"][2], [(4, 5), (6, 5), (6, 7), (4, 7)], ("y", 4), 10, 8)
+RF(L["youdo"][3], [(2, 3)], ("x", 5), 10, 6)
+RF(L["youdo"][4], [(3, 5), (7, 5), (5, 7)], ("y", 4), 10, 8)
+RF(L["youdo"][5], [(3, 2), (5, 2), (5, 6)], ("x", 5), 10, 7)
+_sup(L["youdo"][6], [CG([(1, 2, "A"), (3, 2, "B"), (1, 5, "C"), (9, 2, "A′"), (7, 2, "B′"), (9, 5, "C′")], 10, 6)],
+     ["1. Fold the grid so the 2 triangles land on each other.", "2. The fold is the line: x = 5."],
+     ["1. A (1, 2) and A′ (9, 2): halfway is 5.", "2. Check B (3, 2) and B′ (7, 2): halfway is 5."], "“The line of reflection is halfway between each vertex and its image.”")
+_sup(L["youdo"][7], [CG([(1, 2, "A"), (3, 2, "B"), (1, 5, "C")], 10, 6), CG([(9, 2, "A′"), (7, 2, "B′"), (9, 5, "C′")], 10, 6) | {"plot": True}],
+     ["1. Trace the blue triangle and flip it over x = 5.", "2. Compare with Mo's triangle: Mo's is not flipped."],
+     ["1. (1, 5) is 4 squares from the line.", "2. Its image is 4 squares on the other side: (9, 5), not (6, 5)."], "“Mo slid the shape. A reflection flips it.”")
+_sup(L["exit"][0], [CG([(2, 3, "V"), (8, 3, "V′")], 10, 6)], ["1. Put a ruler upright as the line.", "2. Put a counter 3 squares left. Its image is 3 squares right."],
+     ["1. Draw the line and the vertex.", "2. Count 3 on the other side."], "“Same distance, other side.”")
+_sup(L["exit"][1], [CG([(2, 6, "A"), (8, 6, "A′")], 10, 8)], ["1. Reflect a counter in an upright line.", "2. Did it go up? No: y stays the same."],
+     ["1. Write a point and its image.", "2. Compare the numbers."], "“A vertical line flips across: x changes, y stays.”")
+
+_warm(L, [
+    gd(intro="In this box we multiply 8 × 9.", point="8 × 9 is 8 × 10 take away 8: 80 − 8 = 72.", steps=["8 × 10 = 80.", "Take away 8: 72."],
+       ell="Frame: “8 times 9 is ___.”", tier2="Multiplication chart: column 8, down to row 9.", watch="Writing 63 or 81. Response: “8 tens, then take away 8.”",
+       tools=[{"k": "multchart", "col": 8, "row": 9}],
+       support=dict(concrete=["Make 8 rows of 10 counters.", "Take 1 counter off each row: 72."], visual=["Draw an 8 by 10 array. Cross out the last column."],
+                    say="“8 nines is 8 less than 8 tens.”", tools=[{"k": "array", "rows": 8, "cols": 9, "showTotal": True}])),
+    gd(intro="In this box we translate a point 3 squares up.", point="Moving up changes only the y-coordinate: 2 + 3 = 5. The point is (5, 5).",
+       steps=["Find (5, 2).", "Count 3 squares up.", "Write (5, 5)."], ell="Frame: “The new point is (___, ___).”", tier2="Move a counter on a grid.",
+       watch="Writing (8, 2). Response: “Up changes the second number.”", tools=[{"k": "coordgrid", "xmax": 10, "ymax": 10, "points": [[5, 2, "P"], [5, 5, "P′"]]}],
+       support=dict(concrete=["Put a counter at (5, 2).", "Slide it 3 squares up.", "Read where it lands: (5, 5)."], visual=["Draw an arrow 3 squares up from (5, 2)."],
+                    say="“A slide up does not change how far across.”", tools=[{"k": "coordgrid", "xmax": 10, "ymax": 10, "points": [[5, 2, "P"]]}])),
+    gd(intro="In this box we say how big a right angle is.", point="A right angle is a quarter turn: 90°.", steps=["Think of a square corner.", "Write 90."],
+       ell="Frame: “A right angle measures ___ degrees.”", tier2="Hold up a paper square corner.", watch="Writing 180. Response: “180° is a straight line.”",
+       tools=[{"k": "angle", "deg": 90}], support=dict(concrete=["Fold a paper twice to make a square corner.", "That is 90°."],
+                                                      visual=["Draw a right angle with the small square mark."], say="“A quarter turn is 90 degrees.”", tools=[{"k": "protractor", "deg": 90, "protractor": True}])),
+    gd(intro="In this box we round 6,482 to the nearest 1,000.", point="6,482 is between 6,000 and 7,000. It is before 6,500, halfway, so it rounds to 6,000.",
+       steps=["Find 6,000 and 7,000.", "Halfway is 6,500.", "6,482 is before it: 6,000."], ell="Frame: “6,482 is closer to ___.”", tier2="Number line 6,000 to 7,000.",
+       watch="Writing 7,000. Response: “Is 6,482 past 6,500?”", tools=[{"k": "numberline", "from": 6000, "to": 7000, "step": 100, "labels": [6000, 6500, 7000], "marks": [6482]}],
+       support=dict(concrete=["Put a counter at 6,482 on the number line.", "Which end is closer?"], visual=["Draw the number line with 6,500 in the middle. Mark 6,482."],
+                    say="“Before halfway rounds down.”", tools=[{"k": "numberline", "from": 6000, "to": 7000, "step": 100, "labels": [6000, 6500, 7000], "marks": [6482]}])),
+])

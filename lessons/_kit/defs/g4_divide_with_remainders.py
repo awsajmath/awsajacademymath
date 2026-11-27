@@ -70,7 +70,7 @@ L = dict(
         dict(stars=1, prompt="5,862 ÷ 5", svg=B("5862", 5), a="5 ÷ 5 = 1, 8 ÷ 5 = 1 r 3, 36 ÷ 5 = 7 r 1, 12 ÷ 5 = 2 r 2. 5,862 ÷ 5 = 1,172 r 2"),
         dict(stars=2, prompt="7,415 ÷ 8", svg=B("7415", 8), a="7 ÷ 8 = 0 r 7, 74 ÷ 8 = 9 r 2, 21 ÷ 8 = 2 r 5, 55 ÷ 8 = 6 r 7. 7,415 ÷ 8 = 926 r 7"),
         dict(stars=2, prompt="Do not divide. Which answer is definitely wrong? Why?",
-             work=S("A: 5,431 ÷ 4 = 1,357 r 3", "B: 2,618 ÷ 3 = 871 r 5", "C: 6,045 ÷ 7 = 863 r 4") + f'<p class="frame">{BOX} is wrong because {BOX}</p>',
+             work=S("A: 5,431 ÷ 4 = 1,357 r 3", "B: 2,618 ÷ 3 = 871 r 5", "C: 6,045 ÷ 7 = 863 r 4") + f'<p class="frame">{BOX} is wrong because</p>' + lines(1),
              a="B: a remainder of 5 is too big when dividing by 3 (A and C could be correct)"),
         dict(stars=2, prompt="Circle the numbers that have a remainder of 1 when you divide by 5.", work=choices(["4,326", "2,105", "6,781", "1,232", "3,551"]),
              a="4,326, 6,781 and 3,551"),
@@ -81,8 +81,8 @@ L = dict(
     ],
     exit=[
         dict(wide=True, work="", prompt="Work out 8,407 ÷ 4. Use short division.", svg=B("8407", 4), a="8 ÷ 4 = 2, 4 ÷ 4 = 1, 0 ÷ 4 = 0, 7 ÷ 4 = 1 r 3. 8,407 ÷ 4 = 2,101 r 3"),
-        dict(wide=True, work=f'<p class="big">{BOX}</p>' + lines(1), prompt="When you divide by 8, what is the greatest possible remainder? Why?",
-             a="7: a remainder of 8 would make another group of 8"),
+        dict(wide=True, work=yes_no() + lines(1), prompt="Sam divides a number by 8. Sam gets a remainder of 9. Can Sam be right? Explain.",
+             a="No. 9 has another group of 8 in it. The remainder must be less than 8 (7 at most)."),
     ],
 )
 
@@ -107,7 +107,7 @@ L["guide"] = {
 <h4>If stuck</h4><p>Counters: make groups of the divisor and look at what is left.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Counters, DMSB cards and multiplication charts on the tables (read the chart down the column).</p>
 <h4>Skip if overloaded</h4><p>Protect: short division with a remainder. Leave the ★★★ problems until two ★★ problems are correct.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>8,407 ÷ 4 = 2,101 r 3. Shows: short division with a remainder.</li><li>Greatest remainder for ÷ 8 is 7. Shows: remainder less than the divisor.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>8,407 ÷ 4 = 2,101 r 3. Shows: short division with a remainder.</li><li>A remainder of 9 for ÷ 8 is not possible. Shows: remainder less than the divisor.</li></ul>
 <h4>Show call</h4><p>“5,626 ÷ 5 = 1,124 r 6. Is it correct?” (No: 1,125 r 1.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“___ ÷ ___ = ___ remainder ___.” “The remainder is less than ___.”</p><h4>Support</h4><p>DMSB card, counters, multiplication chart, squared paper.</p>""",
@@ -201,9 +201,9 @@ for p, g in zip(L["exit"], [
     _gd(point="Short division with a remainder.", ell="Read the prompt aloud. Frame: “The remainder is ___.”",
         tier2="Allow a multiplication chart.", watch="Writing 211 r 3 (dropped the 0). Response: “0 tens ÷ 4 = 0. Write the 0.”",
         reveals="Divides and writes the remainder: 2,101 r 3."),
-    _gd(point="Remainder less than the divisor.", ell="Frame: “The greatest remainder is ___ because ___.”",
-        tier2="Allow counters.", watch="Writing 8. Response: “8 left makes another group of 8.”",
-        reveals="Knows the remainder rule: 7."),
+    _gd(point="Remainder less than the divisor.", ell="Frame: “Sam is not right because ___.”",
+        tier2="Allow counters.", watch="Circling Yes. Response: “9 left: can you make another group of 8?”",
+        reveals="Knows the remainder rule: the remainder is less than 8."),
 ]): p["guide"] = g
 
 # ---------- Upgrade (year batch yb21, 24 Nov rules): 4 spaced warm-up boxes, student lines, Qatari money,
@@ -212,15 +212,15 @@ from lessons import coins_svg
 from defs._yb21 import intros, fit_boxes, warm_guide, FR
 L["warm4"] = [
     dict(q='<p class="big">8 × 7 =</p>', a="56", slide="8 × 7 = ___", strand="Multiply", when="fluency", calc=True),
-    dict(q='<p class="big">2,468 ÷ 2 =</p>', a="1,234", slide="2,468 ÷ 2 = ___", strand="Divide", when="last week", calc=True),
-    dict(q=f'Round 7,850 to the nearest 1,000.{FR(BOX)}', a="8,000", slide="Round 7,850 to the nearest 1,000.",
+    dict(q='<p class="big">63 ÷ 7 =</p>', a="9", slide="63 ÷ 7 = ___", strand="Divide", when="last week", calc=True),
+    dict(q=f'Round 785 to the nearest 100.{FR(BOX)}', a="800", slide="Round 785 to the nearest 100.",
          strand="Place value", when="last month"),
     dict(q=f'Find the total.<div class="vis">{coins_svg([50, 25, 10, 5, 5], grade="Grade 4")}</div>{FR("QR " + BOX)}', a="QR 0.95",
          slide="Find the total: 0.50, 0.25, 0.10, 0.05 and 0.05.", strand="Money", when="last term"),
 ]
 L["warm"] = [dict(low=L["warm4"][0], high=L["warm4"][2]), dict(low=L["warm4"][1], high=L["warm4"][3])]
 L["student_intro"] = "In this lesson we will divide and find the remainder. The remainder is what is left over."
-warm_guide(L, ["multiply facts", "short division", "rounding", "money"],
+warm_guide(L, ["multiply facts", "division facts", "rounding", "money"],
            extra_tier2="Read each box aloud. Allow a multiplication chart and play coins (QR 0.50, 0.25, 0.10, 0.05).")
 L["prereq"][0] = dict(q='<p class="big">848 ÷ 4 =</p>', a="212", slide="848 ÷ 4 = ___", calc=True, guide=L["prereq"][0]["guide"])
 L["prereq"][1]["q"] = f'<p class="big">13 ÷ 4 =</p>{FR(BOX + " r " + BOX)}'
@@ -240,7 +240,7 @@ intros(L,
            "In this problem we divide 5,862 by 5.", "In this problem we divide 7,415 by 8.",
            "In this problem we find the answer that is wrong.", "In this problem we circle all the numbers with remainder 1.",
            "In this problem we find full packs and bottles left.", "In this problem we find a number with remainder 2."],
-    exit=["In this problem we divide 8,407 by 4.", "In this problem we find the greatest remainder."])
+    exit=["In this problem we divide 8,407 by 4.", "In this problem we check the remainder Sam gets."])
 fit_boxes(L)
 L["prereq"][0] = dict(q=f'<p class="big">848 ÷ 4 = {SBOX}</p>', a="212", slide="848 ÷ 4 = ___", guide=L["prereq"][0]["guide"])
 L["wedo"][2]["work"] = "".join(f'<p class="big">÷ {d}: {BOX}</p>' for d in (7, 4, 9))
@@ -250,3 +250,84 @@ L["prereq"][0], L["prereq"][1] = L["prereq"][1], L["prereq"][0]     # the wide r
 from defs._yb21 import tf
 L["prereq"][1] = dict(q=f'True or false?<p class="big">848 ÷ 4 = 212</p>{tf()}', a="True", slide="True or false? 848 ÷ 4 = 212",
                       guide=L["prereq"][1]["guide"])
+
+COLD = lambda a, b: {"k": "column", "op": "÷", "a": a, "b": b, "layout": "short"}
+CTR = "Place value counters on a Th H T O chart."
+
+
+def sup(c, v, say, tools):
+    return dict(concrete=c, visual=v, say=say, tools=tools)
+
+
+def dsup(n, d, q, r, say):
+    return sup([CTR, f"Make {n:,}; share each column into {d} equal rows from the left, exchanging what is left.",
+                f"At the ones, what cannot make a full row ({r}) is the remainder."],
+               [f"Bar model: {n:,} in {d} equal parts of {q:,}, with {r} left over."], say,
+               [COLD(f"{n:,}", d), {"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": f"{n:,}"}])
+
+
+EG = lambda n, d: {"k": "equalgroups", "groups": n // d, "each": d, "total": n, "remainder": n % d}
+TS = {
+    "prereq": [[EG(13, 4), {"k": "counters", "n": 13, "rows": 4}], [COLD("848", 4)], [{"k": "equalgroups", "groups": 17, "each": 5, "total": 85}]],
+    "ido": [[EG(17, 3)], [COLD("6,253", 4)], [COLD("4,628", 5), EG(8, 5)]],
+    "wedo": [[COLD("2,357", 3)], [COLD("9,743", 6)], [EG(13, 7), EG(7, 4), EG(17, 9)],
+             [COLD("254", 8), {"k": "barmodel", "mode": "group", "total": 254, "each": 8, "groups": "?", "answer": 32}]],
+    "youdo": [[EG(27, 4), {"k": "counters", "n": 27, "rows": 4}], [COLD("3,947", 3)], [COLD("5,862", 5)], [COLD("7,415", 8)],
+              [{"k": "multchart", "col": 3}], [{"k": "hundred", "multiples": 5}], [COLD("6,485", 6)],
+              [{"k": "multchart", "col": 7}, {"k": "numberline", "from": 294, "to": 336, "step": 7}]],
+    "exit": [[COLD("8,407", 4)], [EG(17, 8)]],
+}
+SUP = {
+    "prereq": [
+        sup(["13 counters: make groups of 4.", "3 groups, 1 left over."], ["Draw 13 dots and ring groups of 4."], "“1 left cannot make a group of 4.”", [EG(13, 4)]),
+        dsup(848, 4, 212, 0, "“Each place shares into 4 with nothing left.”"),
+        sup(["85 counters shared into groups of 5."], ["Write 85 ÷ 5 and ring the number after ÷."], "“We divide by 5: 5 is the divisor.”", [{"k": "equalgroups", "groups": 17, "each": 5, "total": 85}]),
+    ],
+    "ido": [
+        sup(["17 straws: make triangles of 3 straws.", "5 triangles, 2 straws left."], ["Draw 17 sticks and ring groups of 3."], "“2 sticks cannot make a triangle.”", [EG(17, 3)]),
+        dsup(6253, 4, 1563, 1, "“At the ones there is no next place, so 1 is the remainder.”"),
+        sup(["Ring 8 counters in groups of 5: one more group fits.", "Redo 4,628 ÷ 5 with counters."], ["Bar model: 4,628 in 5 parts of 925, 3 left."], "“A remainder must be less than 5.”", [EG(8, 5), COLD("4,628", 5)]),
+    ],
+    "wedo": [
+        dsup(2357, 3, 785, 2, "“2 thousands cannot make 3 groups: exchange them.”"),
+        dsup(9743, 6, 1623, 5, "“5 is less than 6, so it is the remainder.”"),
+        sup(["Counters in groups of 7: with 6 left no new group; with 7 left a new group.", "Try groups of 4 and 9 the same way."], ["Draw dots; the most left over is 1 less than the group size."],
+            "“The greatest remainder is 1 less than the divisor.”", [EG(13, 7), EG(17, 9)]),
+        sup(["Counters for students: groups of 8 for each minibus.", "31 full groups, 6 left: they need 1 more minibus."], ["Bar model: 254 in groups of 8."], "“Every student needs a seat.”",
+            [{"k": "barmodel", "mode": "group", "total": 254, "each": 8, "groups": "?", "answer": 32}]),
+    ],
+    "youdo": [
+        sup(["27 counters: make groups of 4."], ["Ring groups of 4 on the dots."], "“6 groups and 3 left.”", [EG(27, 4)]),
+        dsup(3947, 3, 1315, 2, "“2 left at the ones is the remainder.”"),
+        dsup(5862, 5, 1172, 2, "“Exchange, then 2 left at the ones.”"),
+        dsup(7415, 8, 926, 7, "“7 is the most that can be left when we divide by 8.”"),
+        sup(["5 counters grouped in 3s: ring another 3, so 5 cannot be the remainder."], ["Write each divisor and remainder side by side and compare."], "“A remainder must be less than the divisor.”", [EG(5, 3)]),
+        sup(["Count in 5s on a number line: 5, 10, 15, 20, 25.", "1 more than a multiple of 5 ends in 1 or 6."], ["Hundred square: shade multiples of 5, then look at the next square."], "“Look at the ones digit.”", [{"k": "hundred", "multiples": 5}]),
+        dsup(6485, 6, 1080, 5, "“5 bottles cannot make a full pack of 6.”"),
+        sup(["Count in 7s from 294: 294, 301, 308, 315, 322, 329; add 2 to one of them."], ["Number line from 294 to 336 in steps of 7."], "“A multiple of 7, then 2 more.”",
+            [{"k": "numberline", "from": 294, "to": 336, "step": 7, "marks": [303, 310, 317, 324]}]),
+    ],
+    "exit": [
+        dsup(8407, 4, 2101, 3, "“0 tens: write 0. 3 left at the ones.”"),
+        sup(["17 counters in groups of 8: 2 groups, 1 left.", "9 left would make another group."], ["Draw 9 dots and ring a group of 8."], "“The remainder must be less than 8.”", [EG(17, 8)]),
+    ],
+}
+for sec in SUP:
+    assert len(SUP[sec]) == len(L[sec]) == len(TS[sec]), sec
+    for p, sp, t in zip(L[sec], SUP[sec], TS[sec]):
+        p["guide"] = p["guide"] + _gd(tools=t, support=sp)
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we multiply 8 × 7.", steps=["4 × 7 = 28.", "Double it: 56."], point="8 sevens is 2 lots of 4 sevens.", ell="Frame: “8 × 7 = 56.”",
+        tier2="Multiplication chart: row 8, column 7.", watch="Writing 54. Response: “Double 28.”", tools=[{"k": "multchart", "hit": [8, 7]}],
+        support=sup(["8 rows of 7 counters, split after 4 rows."], ["Draw an 8 by 7 array."], "“28 and 28 make 56.”", [{"k": "array", "rows": 8, "cols": 7, "showTotal": True}])),
+    _gd(intro="In this box we divide 63 by 7.", steps=["Think 7 × ? = 63.", "7 × 9 = 63.", "63 ÷ 7 = 9."], point="Division undoes multiplication.", ell="Frame: “63 ÷ 7 = 9.”",
+        tier2="Multiplication chart: the 7 column.", watch="Writing 8. Response: “7 × 8 = 56. Try 9.”", tools=[{"k": "multchart", "col": 7, "hit": [9, 7]}],
+        support=sup(["Share 63 counters into 7 groups."], ["Bar model: 63 in 7 equal parts."], "“7 groups of 9 make 63.”", [{"k": "barmodel", "mode": "share", "total": 63, "groups": 7, "each": "?", "answer": 9}])),
+    _gd(intro="In this box we round 785 to the nearest 100.", steps=["785 is between 700 and 800.", "Halfway is 750.", "785 is past 750: 800."], point="We round to the nearer hundred.",
+        ell="Frame: “785 rounds to 800.”", tier2="Number line 700 to 800.", watch="Writing 700 or 790. Response: “Which hundred is nearer?”", tools=[{"k": "numberline", "from": 700, "to": 800, "step": 10, "marks": [750, 785]}],
+        support=sup(["Base 10: 7 flats, 8 rods, 5 cubes. Nearer 7 flats or 8 flats?"], ["Number line 700 to 800; mark 750 and 785."], "“785 is closer to 800.”", [{"k": "numberline", "from": 700, "to": 800, "step": 10, "marks": [750, 785]}])),
+    _gd(intro="In this box we find the total of 5 coins.", steps=["QR 0.50 + QR 0.25 = QR 0.75.", "QR 0.10 + QR 0.05 + QR 0.05 = QR 0.20.", "QR 0.75 + QR 0.20 = QR 0.95."], point="Add the biggest coins first, then the small ones.",
+        ell="Frame: “The total is QR 0.95.”", tier2="Play coins.", watch="Writing QR 9.5. Response: “95 dirhams is QR 0.95.”", tools=[{"k": "coins", "coins": [0.5, 0.25, 0.1, 0.05, 0.05]}],
+        support=sup(["Play coins: biggest first; count on 50, 75, 85, 90, 95 dirhams."], ["Number line 0 to 100 dirhams with the coin jumps."], "“95 dirhams is QR 0.95.”", [{"k": "coins", "coins": [0.5, 0.25, 0.1, 0.05, 0.05], "total": True}])),
+]

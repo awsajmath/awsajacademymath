@@ -32,10 +32,10 @@ L = dict(
     ccss="4.MD.A.2",
     wrm="WRM Year 5 · Spring Block 5 · Step 5",
     prereq=[
-        dict(q=wq("How many minutes are in 1 hour?") + big("{B} minutes"), a="60", slide="1 hour = ___ minutes"),
-        dict(q=wq("A trip starts at 8:15. It ends at 8:50. How long is the trip?") + big("{B} minutes"), a="35",
+        dict(q=wq("Write the minutes in 1 hour.") + big("{B} minutes"), a="60", slide="1 hour = ___ minutes"),
+        dict(q=wq("A trip starts at 8:15. It ends at 8:50. Find how long the trip takes.") + big("{B} minutes"), a="35",
              slide="8:15 to 8:50: how long?", multistep=False),
-        dict(q=wq("What lesson starts at 09:40?", day_plan()) + big("{B}"), a="Break", slide="What starts at 09:40?"),
+        dict(q=wq("Write the lesson that starts at 09:40.", day_plan()) + big("{B}"), a="Break", slide="What starts at 09:40?"),
     ],
     intro=dict(
         vocab=[("timetable", "a table of times"), ("leave", "go from a stop"), ("arrive", "get to a stop")],
@@ -44,50 +44,50 @@ L = dict(
         stem="The ___ bus leaves ___ at ___. It arrives at ___ at ___.",
     ),
     ido=[
-        dict(prompt="The 12:30 bus leaves the bus station. When does it arrive at the Pool?", svg=bus(ring=[(0, 1), (2, 1)]),
+        dict(prompt="The 12:30 bus leaves the bus station. Write the time it arrives at the Pool.", svg=bus(ring=[(0, 1)]),
              work=big("{B}"), a="13:03", notes="Find the 12:30 column. Read down to the Pool row: 13:03."),
-        dict(prompt="Huda is at the Health center at 13:55. 1. Find the next bus. 2. When does it arrive at the Library?",
+        dict(prompt="Huda is at the Health center at 13:55. 1. Find the next bus. 2. Write the time it arrives at the Library.",
              svg=bus(), work=fr("The next bus is at {B}.") + fr("It arrives at {B}."), a="14:20; 14:35", multistep=False,
              notes="Health center row: 13:20 is gone, 14:20 is next. Read down: Library 14:35."),
-        dict(prompt="How long does the 14:37 bus take from School to the Library?",
+        dict(prompt="Find how long the 14:37 bus takes from School to the Library.",
              svg=tline([(0, "14:37"), (0.4, "15:00"), (1, "15:35")], [(0, 1, "23 min"), (1, 2, "35 min")], w=560),
              work=big("{B} minutes"), a="58 (23 + 35)", notes="Count on to 15:00: 23 minutes. Then 15:00 to 15:35: 35 minutes. 23 + 35 = 58."),
     ],
     wedo=[
         dict(prompt="Circle the train that does not stop at Souq Road.", svg=train(), work=mc(["08:10", "08:30", "09:10", "09:30"]),
              a="b) 08:30"),
-        dict(prompt="Omar is at Souq Road. He gets on the 10:01 train. When does it arrive at the Museum?", svg=train(ring=[(1, 4)]),
+        dict(prompt="Omar is at Souq Road. He gets on the 10:01 train. Write the time it arrives at the Museum.", svg=train(ring=[(1, 4)]),
              work=big("{B}"), a="10:36"),
-        dict(prompt="The 08:10 train leaves Al Bahar. How long is the trip to the Museum?",
+        dict(prompt="The 08:10 train leaves Al Bahar. Find how long the trip to the Museum takes.",
              svg=tline([(0, "08:10"), (0.75, ""), (1, "09:16")], [(0, 1, ""), (1, 2, "")], w=560),
              work=frs("{B} hour", "{B} minutes"), a="1 hour 6 minutes (08:10 to 09:10 is 1 hour, then 6 minutes)", multistep=True),
-        dict(prompt="Tiny says: “The 08:30 train and the 09:30 train take the same time to City Center.” Circle True or False. Explain.",
+        dict(prompt="Tiny says: “The 08:30 train and the 09:30 train take the same time to City Center.” Circle True or False. Complete the sentence.",
              svg=train(), work=TF + fr("The 09:30 train takes {B} minutes longer."),
              a="False. 08:30 to 09:49 is 1 hour 19 minutes. 09:30 to 10:53 is 1 hour 23 minutes. 4", multistep=True),
     ],
     youdo=[
-        dict(stars=1, prompt="The 07:00 bus leaves Palm Street. When does it arrive at School?", svg=sbus(), work=big("{B}"), a="07:35"),
+        dict(stars=1, prompt="The 07:00 bus leaves Palm Street. Write the time it arrives at School.", svg=sbus(), work=big("{B}"), a="07:35"),
         dict(stars=1, prompt="The 06:40 bus leaves Palm Street. Circle the time it is at the Market.", svg=sbus(),
              work=mc(["06:52", "07:05", "07:15", "07:25"]), a="b) 07:05"),
-        dict(stars=1, prompt="How long does the 07:20 bus take from Palm Street to School?", svg=sbus(), work=big("{B} minutes"),
+        dict(stars=1, prompt="Find how long the 07:20 bus takes from Palm Street to School.", svg=sbus(), work=big("{B} minutes"),
              a="35 (07:20 to 07:55)"),
-        dict(stars=2, prompt="Sara must be at School by 07:40. She waits at the Sports Club. Which is the latest bus she can take?",
+        dict(stars=2, prompt="Sara must be at School by 07:40. She waits at the Sports Club. Find the latest bus she can take.",
              svg=sbus(), work=fr("The bus at {B}"), a="07:12 (it arrives at 07:35)", multistep=False),
-        dict(stars=2, prompt="The 09:30 train is at the Park at 10:22. How long is the trip from the Park to City Center?", svg=train(),
+        dict(stars=2, prompt="The 09:30 train is at the Park at 10:22. Find how long the trip from the Park to City Center takes.", svg=train(),
              work=big("{B} minutes"), a="31 (10:22 to 10:53)"),
         dict(stars=2, prompt="Circle True or False for each sentence.", svg=train(),
              work=tf_rows("The 08:30 train stops at the Museum.", "The 09:10 train arrives at City Center at 10:31."),
              a="False; True"),
-        dict(stars=3, prompt="Ali takes the 09:10 train from Al Bahar to City Center. How long is the trip?", svg=None,
+        dict(stars=3, prompt="Ali takes the 09:10 train from Al Bahar to City Center. Find how long the trip takes.", svg=train(),
              work=frs("{B} hour", "{B} minutes"), a="1 hour 21 minutes (09:10 to 10:10 is 1 hour, 10:10 to 10:31 is 21 minutes)", multistep=True),
         dict(stars=3, prompt="The 08:30 train is faster than the 08:10 train. Explain why.", svg=train(),
              work=fr("It does not stop at {B} stations."),
              a="2 (Souq Road and the Museum), so it takes 1 hour 19 minutes, not 1 hour 23 minutes"),
     ],
     exit=[
-        dict(wide=True, prompt="The 13:30 bus leaves the bus station. When does it arrive at the Health center?", svg=bus(), work=big("{B}"),
+        dict(wide=True, prompt="The 13:30 bus leaves the bus station. Write the time it arrives at the Health center.", svg=bus(), work=big("{B}"),
              a="14:20"),
-        dict(wide=True, prompt="A train leaves at 12:15. It arrives at 14:31. How long is the trip?",
+        dict(wide=True, prompt="A train leaves at 12:15. It arrives at 14:31. Find how long the trip takes.",
              svg=tline([(0, "12:15"), (0.82, "14:15"), (1, "14:31")], [(0, 1, ""), (1, 2, "")], w=560),
              work=frs("{B} hours", "{B} minutes"), a="2 hours 16 minutes"),
     ],
@@ -194,7 +194,7 @@ attach(L, {
           tools=[{"k": "grid"}]),
         N("In this problem the trip is over 1 hour.", "09:10 to 10:10 is 1 hour, 10:10 to 10:31 is 21 minutes.", ["1. Jump 1 hour.", "2. Count the minutes."],
           "Frame: “The trip takes 1 hour 21 minutes.”", "Draw a time line on the grid.", "Writing 121 minutes. Response: “Say hours and minutes.”",
-          tell="“The times are in the train timetable above.”", reveals="Finds a duration over 1 hour. Skip if overloaded.",
+          tell="“The times are in the train timetable.”", reveals="Finds a duration over 1 hour. Skip if overloaded.",
           tools=[CLK("09:10", "10:31")]),
         N("In this problem we explain.", "The 08:30 train skips 2 stations (dashes), so it takes 1 hour 19 minutes, not 1 hour 23 minutes.",
           ["1. Find the 08:30 column.", "2. Count the dashes (no stop)."], "Frame: “It is faster because it does not stop at 2 stations.”",
@@ -208,3 +208,131 @@ attach(L, {
           "Read aloud.", "Subtracting like numbers. Note it.", reveals="Finds a duration by counting on."),
     ],
 })
+
+
+# ---------- QA qw5 b06 (27 Nov): tools pre-loaded with each problem's numbers, Visual / concrete support cards,
+# warm-up teacher notes (Tim's requests 1, 2, 3, 9). Steps written "1. .. 2. .." become a numbered list.
+import re as _re
+from lessons import _gd as _g26
+
+
+def _steps_ol(h):
+    def fix(m):
+        t = m.group(1)
+        if not t.startswith("1. "): return m.group(0)
+        parts, pos, i = [], 3, 1
+        while True:
+            j = t.find(f" {i + 1}. ", pos)
+            if j < 0: parts.append(t[pos:].strip()); break
+            parts.append(t[pos:j].strip()); pos = j + len(f" {i + 1}. "); i += 1
+        if len(parts) < 2: return m.group(0)
+        return "<h4>How to do it</h4><ol>" + "".join(f"<li>{x}</li>" for x in parts) + "</ol>"
+    return _re.sub(r"<h4>How to do it</h4><p>(.*?)</p>", fix, h, flags=_re.S)
+
+
+def _sup(p, tools, concrete, visual, say, ideas=None):
+    """Set this problem's tools (pre-loaded with its numbers; replaces a generic Tools row) and add its Visual /
+    concrete support card."""
+    g = _re.sub(r'<div class="gtools" data-tools="[^"]*"></div>', "", _steps_ol(p.get("guide", "")))
+    ol = lambda v: [_re.sub(r"^\d+\.\s+", "", x) for x in v] if isinstance(v, list) else v    # the card numbers its lists
+    p["guide"] = g + _g26(tools=tools, support=dict(concrete=ol(concrete), visual=ol(visual), say=say, ideas=ideas, tools=tools))
+
+
+def _warm(L, guides):
+    """Teacher notes for the 4 warm-up boxes (the sheet view reads each box's own guide)."""
+    L["warm4_guides"] = guides
+    guides = [_re.sub(r"<li>\d+\.\s+", "<li>", g) for g in guides]          # the lists number themselves
+    L["warm4_guides"] = guides
+    for w, g in zip(L["warm4"], guides): w["guide"] = g
+
+
+def _tt(rows):
+    """a timetable as a data table: one row per stop, one column per bus."""
+    return {"k": "datatable", "title": "Timetable", "cols": [f"Bus {i + 1}" for i in range(len(rows[0]) - 1)],
+            "rows": [r[0] for r in rows], "data": [r[1:] for r in rows]}
+
+
+from defs._yb59_tab import BUS, TRAIN, SBUS
+T_BUS, T_TRAIN, T_SBUS = _tt(BUS), _tt(TRAIN), _tt(SBUS)
+for _t, _n in ((T_TRAIN, "Train"),):
+    _t["cols"] = [f"{_n} {i + 1}" for i in range(len(_t["cols"]))]
+
+
+def TLINE(a, b):
+    """the clock with both times: its tap-to-show time line counts on from a to b."""
+    return {"k": "clock", "time": a, "to": b, "label": f"Clock: {a} to {b}"}
+
+
+def COL(p, tab, stop, start, ans):
+    _sup(p, [tab, CLK(start, ans)],
+         ["1. Cover the other columns with 2 paper strips.", f"2. Put a finger on {start}. Slide it down the column to {stop}.", f"3. Read the time: {ans}."],
+         ["1. Color the bus's column.", f"2. Ring {start} and the time at {stop}."],
+         "“One column is one bus. The times get later as we go down.”")
+
+
+def LONG(p, tab, a, b, ans):
+    _sup(p, ([tab] if tab else []) + [TLINE(a, b)],
+         [f"1. Set a geared clock to {a}.", "2. Turn the minute hand to the next o'clock. Count the minutes.",
+          f"3. Keep turning to {b}. Add the minutes (and hours): {ans}."],
+         [f"1. Draw a time line from {a} to {b}.", "2. Jump to the o'clock first, then the hours, then the minutes left.", "3. Add the jumps."],
+         "“An hour has 60 minutes, so we count on to the o'clock first. We do not subtract like whole numbers.”")
+
+
+_sup(L["prereq"][0], [CLK("8:00", "9:00")], ["1. Put a finger on the minute hand at 12.", "2. Move it all the way around. Count in 5s: 60."],
+     ["1. Draw a clock with the 5s around it.", "2. The last one is 60."], "“1 turn of the minute hand is 1 hour: 60 minutes.”")
+LONG(L["prereq"][1], None, "8:15", "8:50", "35 minutes")
+_sup(L["prereq"][2], [{"k": "datatable", "cols": ["Lesson"], "rows": ["08:00", "08:50", "09:40", "10:00"], "data": [["Math"], ["English"], ["Break"], ["Science"]], "highlight": [[2, 0]]}],
+     ["1. Put a ruler under the 09:40 row.", "2. Read across: Break."], ["1. Color the 09:40 row.", "2. Read the lesson in it."],
+     "“The time is in the row. Slide across to read what starts then.”")
+COL(L["ido"][0], T_BUS, "the Pool", "12:30", "13:03")
+_sup(L["ido"][1], [T_BUS, CLK("13:55", "14:20")],
+     ["1. Set a clock to 13:55.", "2. Put a finger on the Health center row: 13:20 is before 13:55, gone.", "3. 14:20 is next. Read down to the Library: 14:35."],
+     ["1. Draw a time line with 13:20, 13:55 and 14:20.", "2. The next bus is the first time after 13:55."], "“The next bus is the first time later than now.”")
+LONG(L["ido"][2], T_BUS, "14:37", "15:35", "58 minutes")
+_sup(L["wedo"][0], [T_TRAIN], ["1. Put a ruler under the Souq Road row.", "2. Find the dash (–): the 08:30 train."],
+     ["1. Color the Souq Road row.", "2. A dash means no time: the train does not stop."], "“A dash means the train goes past and does not stop.”")
+COL(L["wedo"][1], T_TRAIN, "the Museum", "10:01", "10:36")
+LONG(L["wedo"][2], T_TRAIN, "08:10", "09:16", "1 hour 6 minutes")
+_sup(L["wedo"][3], [T_TRAIN, TLINE("08:30", "09:49"), TLINE("09:30", "10:53")],
+     ["1. Use a geared clock for each trip: 08:30 to 09:49, then 09:30 to 10:53.", "2. Count on: 1 hour 19 minutes and 1 hour 23 minutes.",
+      "3. Compare: 4 minutes more."],
+     ["1. Draw 2 time lines, one above the other.", "2. Compare the minutes: 23 − 19 = 4."], "“We compare how long each trip takes, not the end times.”")
+COL(L["youdo"][0], T_SBUS, "School", "07:00", "07:35")
+COL(L["youdo"][1], T_SBUS, "the Market", "06:40", "07:05")
+LONG(L["youdo"][2], T_SBUS, "07:20", "07:55", "35 minutes")
+_sup(L["youdo"][3], [T_SBUS, {"k": "clock", "time": "07:35", "to": "07:40", "label": "Clock: 07:35 to 07:40"}],
+     ["1. Read the School row: 07:15, 07:35, 07:55.", "2. Put a counter on each on a time line, and a red counter at 07:40.",
+      "3. The last one before red is 07:35. Read up its column to the Sports Club: 07:12."],
+     ["1. Draw a time line from 07:10 to 08:00.", "2. Mark the 3 School times and 07:40."], "“By 07:40 means at 07:40 or before.”")
+LONG(L["youdo"][4], T_TRAIN, "10:22", "10:53", "31 minutes")
+_sup(L["youdo"][5], [T_TRAIN], ["1. Cover all columns but the 08:30. Find the Museum row: a dash.", "2. Cover all but the 09:10. City Center: 10:31."],
+     ["1. Color each column you check.", "2. Write T or F next to each sentence."], "“A dash means no stop. A time means the train is there.”")
+LONG(L["youdo"][6], T_TRAIN, "09:10", "10:31", "1 hour 21 minutes")
+_sup(L["youdo"][7], [T_TRAIN, TLINE("08:10", "09:33"), TLINE("08:30", "09:49")],
+     ["1. Trace the 08:10 column: 5 stops. Trace the 08:30 column: 2 dashes.", "2. Find both trip times: 1 hour 23 minutes and 1 hour 19 minutes."],
+     ["1. Draw both time lines.", "2. Count the stops on each."], "“Fewer stops means less time on the train.”")
+COL(L["exit"][0], T_BUS, "the Health center", "13:30", "14:20")
+LONG(L["exit"][1], None, "12:15", "14:31", "2 hours 16 minutes")
+
+_warm(L, [
+    gd(intro="In this box we multiply 7 × 6.", point="7 × 6 is 7 groups of 6: 5 × 6 = 30 and 2 × 6 = 12 make 42.",
+       steps=["5 × 6 = 30.", "2 × 6 = 12.", "30 + 12 = 42."], ell="Frame: “7 times 6 is ___.”", tier2="Multiplication chart: column 7, down to row 6.",
+       watch="Writing 36 or 48. Response: “7 groups, not 6 or 8.”", tools=[{"k": "multchart", "col": 7, "row": 6}],
+       support=dict(concrete=["Make 7 rows of 6 counters.", "Split after 5 rows: 30 and 12."], visual=["Draw a 7 by 6 array split after 5 rows."],
+                    say="“7 rows of 6 is 42.”", tools=[{"k": "array", "rows": 7, "cols": 6, "split": 5, "showTotal": True}])),
+    gd(intro="In this box we find the perimeter of a square.", point="A square has 4 equal sides: 9 + 9 + 9 + 9 = 36 cm, or 4 × 9.",
+       steps=["Write the 4 sides: 9, 9, 9, 9.", "4 × 9 = 36 cm."], ell="Frame: “The perimeter is ___ cm.”", tier2="Trace round a 9 cm square on cm grid paper.",
+       watch="Writing 81 (area). Response: “Perimeter goes around the edge.”", tools=[{"k": "grid", "cols": 11, "rows": 11}],
+       support=dict(concrete=["Lay 4 strips of 9 cm round a square.", "Measure all the way around: 36 cm."], visual=["Draw the square. Label each side 9 cm."],
+                    say="“4 sides of 9 cm make 36 cm.”", tools=[{"k": "ruler", "unit": "cm", "length": 30, "start": 0, "end": 9}])),
+    gd(intro="In this box we name a 45° angle.", point="45° is less than a right angle (90°), so it is acute.",
+       steps=["Compare 45 with 90.", "Less than 90: acute."], ell="Frame: “45° is ___ because ___.”", tier2="Hold a paper right angle against it.",
+       watch="Circling right. Response: “Is it a square corner?”", tools=[{"k": "angle", "deg": 45}],
+       support=dict(concrete=["Fold a square corner of paper in half: that is 45°.", "It fits inside the right angle."], visual=["Draw a right angle and the 45° angle inside it."],
+                    say="“Smaller than a right angle is acute.”", tools=[{"k": "angle", "deg": 45}])),
+    gd(intro="In this box we write 15:40 as a 12-hour time.", point="After 12 noon, 13:00 is 1 p.m., so 15:40 is 15 − 12 = 3: 3:40 p.m.",
+       steps=["15 is more than 12: it is p.m.", "15 − 12 = 3.", "Write 3:40 p.m."], ell="Frame: “15:40 is ___ p.m.”", tier2="A 24-hour clock card: 13 is 1, 14 is 2, 15 is 3.",
+       watch="Writing 5:40. Response: “Take away 12, not 10.”", tools=[{"k": "clock", "time": "15:40", "digital": True}],
+       support=dict(concrete=["Point along a 24-hour number line: 12, 13, 14, 15.", "Count from 12: 1, 2, 3 p.m."], visual=["Draw a clock face with 13 to 24 inside the 1 to 12."],
+                    say="“The 24-hour clock keeps counting after 12.”", tools=[{"k": "clock", "time": "15:40", "digital": True}])),
+])

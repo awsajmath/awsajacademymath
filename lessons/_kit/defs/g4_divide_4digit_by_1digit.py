@@ -212,15 +212,15 @@ from lessons import coins_svg
 from defs._yb21 import intros, fit_boxes, warm_guide, FR, tf
 L["warm4"] = [
     dict(q='<p class="big">9 × 6 =</p>', a="54", slide="9 × 6 = ___", strand="Multiply", when="fluency", calc=True),
-    dict(q='<p class="big">484 ÷ 4 =</p>', a="121", slide="484 ÷ 4 = ___", strand="Divide", when="last week", calc=True),
-    dict(q=f'Round 3,462 to the nearest 100.{FR(BOX)}', a="3,500", slide="Round 3,462 to the nearest 100.",
+    dict(q='<p class="big">54 ÷ 6 =</p>', a="9", slide="54 ÷ 6 = ___", strand="Divide", when="last week", calc=True),
+    dict(q=f'Round 462 to the nearest 100.{FR(BOX)}', a="500", slide="Round 462 to the nearest 100.",
          strand="Place value", when="last month"),
     dict(q=f'Find the total.<div class="vis">{coins_svg([50, 50, 25, 5], grade="Grade 4")}</div>{FR("QR " + BOX)}', a="QR 1.30",
          slide="Find the total: 0.50, 0.50, 0.25 and 0.05.", strand="Money", when="last term"),
 ]
 L["warm"] = [dict(low=L["warm4"][0], high=L["warm4"][2]), dict(low=L["warm4"][1], high=L["warm4"][3])]
 L["student_intro"] = "In this lesson we will divide a 4-digit number with short division. We start with the thousands."
-warm_guide(L, ["multiply facts", "short division", "rounding", "money"],
+warm_guide(L, ["multiply facts", "division facts", "rounding", "money"],
            extra_tier2="Read each box aloud. Allow a multiplication chart and play coins (QR 0.50, 0.25, 0.05).")
 # You Do 3: true or false (test format)
 _g = L["youdo"][2]["guide"]
@@ -245,7 +245,7 @@ intros(L,
     ido=["In this problem we share 6,396 pencils into 3 boxes.", "In this problem we write a 0 in the answer.",
          "In this problem we exchange in every place."],
     wedo=["In this problem we divide with no exchange.", "In this problem we write a 0 in the tens.",
-          "In this problem we write a 0 in the hundreds.", "In this problem we check what Tiny says."],
+          "In this problem we exchange, then write a 0 in the tens.", "In this problem we check what Tiny says."],
     youdo=["In this problem we divide one place at a time.", "In this problem we divide 3,696 by 3.",
            "In this problem we decide true or false.", "In this problem we exchange 3 times.",
            "In this problem we start with no groups in the thousands.", "In this problem we find one part of the bar.",
@@ -254,3 +254,69 @@ intros(L,
 fit_boxes(L)
 L["ido"][0]["multistep"] = False          # one step, modelled with counters and short division (no working grid)
 L["prereq"][2]["q"] = f'How many hundreds make 1 thousand?{FR(BOX + " hundreds")}'
+
+
+COLD = lambda a, b: {"k": "column", "op": "÷", "a": a, "b": b, "layout": "short"}
+PV4 = lambda n: {"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": n}
+CTR = "Place value counters (1,000, 100, 10, 1) on a Th H T O chart."
+
+
+def sup(c, v, say, tools):
+    return dict(concrete=c, visual=v, say=say, tools=tools)
+
+
+def dsup(n, d, q, say):
+    """support for a short division n ÷ d = q: counters shared into d rows, and a bar model."""
+    return sup([CTR, f"Make {n:,} with counters.", f"Share each column into {d} equal rows, from the thousands.", "Exchange any left over for 10 of the next column."],
+               [f"Bar model: {n:,} split into {d} equal parts; each part is {q:,}."], say,
+               [PV4(f"{n:,}"), {"k": "barmodel", "mode": "share", "total": n, "groups": d, "each": "?", "answer": q}, COLD(f"{n:,}", d)])
+
+
+TS = {
+    "prereq": [[{"k": "pvchart", "cols": ["H", "T", "O"], "digits": 480}, {"k": "multchart", "col": 4, "hit": [12, 4]}], [COLD("846", 3)], [PV4("1,000")]],
+    "ido": [[PV4("6,396"), COLD("6,396", 3)], [COLD("8,416", 4)], [COLD("5,372", 4)]],
+    "wedo": [[COLD("4,862", 2)], [COLD("6,318", 3)], [COLD("7,254", 6)], [COLD("3,150", 7), PV4("3,150")]],
+    "youdo": [[PV4("4,628")], [COLD("3,696", 3)], [COLD("8,048", 4)], [COLD("9,345", 5)], [COLD("4,914", 7)],
+              [{"k": "barmodel", "mode": "share", "total": 7365, "groups": 5, "each": "?", "answer": 1473}, COLD("7,365", 5)],
+              [COLD("8,532", 9), COLD("948", 4)], [{"k": "column", "op": "×", "a": "1,045", "b": 6}, {"k": "barmodel", "mode": "equal", "groups": 6, "each": 1045, "total": "?", "answer": 6270}]],
+    "exit": [[COLD("6,115", 5)], [COLD("9,306", 3)]],
+}
+SUP = {
+    "prereq": [
+        sup(["48 ten counters shared into 4 rows: 12 tens in each row."], ["Bar model: 480 in 4 equal parts."], "“48 tens ÷ 4 = 12 tens = 120.”", [{"k": "barmodel", "mode": "share", "total": 480, "groups": 4, "each": "?", "answer": 120}]),
+        dsup(846, 3, 282, "“Exchange the 2 hundreds left over for 20 tens.”"),
+        sup(["Base 10: lay 10 hundred flats on a thousand cube."], ["Draw 10 squares of 100 in a row."], "“10 hundreds make 1 thousand.”", [PV4("1,000")]),
+    ],
+    "ido": [dsup(6396, 3, 2132, "“How many groups of 3 in each column?”"), dsup(8416, 4, 2104, "“1 ten makes no group of 4: write 0 and exchange.”"),
+            dsup(5372, 4, 1343, "“1 left in each place: exchange it.”")],
+    "wedo": [dsup(4862, 2, 2431, "“Share each column into 2.”"), dsup(6318, 3, 2106, "“0 groups of 3 in 1 ten: write 0.”"),
+             dsup(7254, 6, 1209, "“5 tens cannot make 6: write 0, exchange 5 tens for 50 ones.”"),
+             dsup(3150, 7, 450, "“3 thousands make no group of 7, so exchange them for 30 hundreds.”")],
+    "youdo": [dsup(4628, 2, 2314, "“Each column shares into 2 with nothing left.”"), dsup(3696, 3, 1232, "“Share each column into 3.”"),
+              dsup(8048, 4, 2012, "“0 hundreds shared is 0 hundreds.”"), dsup(9345, 5, 1869, "“Exchange what is left each time.”"),
+              dsup(4914, 7, 702, "“No thousands digit; a 0 in the tens.”"), dsup(7365, 5, 1473, "“The whole is 7,365; find one of 5 equal parts.”"),
+              sup(["Step 1: 8,532 counters in groups of 9 (counters on a chart).", "Step 2: share the 948 boxes into 4 trucks."], ["Two bar models: 8,532 in parts of 9; then 948 in 4 equal parts."], "“First the boxes, then the trucks.”",
+                  [COLD("8,532", 9), {"k": "barmodel", "mode": "share", "total": 948, "groups": 4, "each": "?", "answer": 237}]),
+              sup(["Make 1,045 with counters 6 times; combine and exchange."], ["Bar model: 6 equal parts of 1,045, whole ?"], "“Undo ÷ 6 with × 6.”",
+                  [{"k": "barmodel", "mode": "equal", "groups": 6, "each": 1045, "total": "?", "answer": 6270}, PV4("6,270")])],
+    "exit": [dsup(6115, 5, 1223, "“Exchange in three places.”"), dsup(9306, 3, 3102, "“0 tens shared is 0: write 0.”")],
+}
+for sec in SUP:
+    assert len(SUP[sec]) == len(L[sec]) == len(TS[sec]), sec
+    for p, sp, t in zip(L[sec], SUP[sec], TS[sec]):
+        p["guide"] = p["guide"] + _gd(tools=t, support=sp)
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we multiply 9 × 6.", steps=["10 × 6 = 60.", "Take away 1 six: 54."], point="9 sixes is 1 six less than 10 sixes.", ell="Frame: “9 × 6 = 54.”",
+        tier2="Multiplication chart: row 9, column 6.", watch="Writing 56. Response: “60 take away 6.”", tools=[{"k": "multchart", "hit": [9, 6]}],
+        support=sup(["9 rows of 6 counters; add a 10th row to see 60."], ["Draw a 9 by 6 array."], "“60 − 6 = 54.”", [{"k": "array", "rows": 9, "cols": 6, "showTotal": True}])),
+    _gd(intro="In this box we divide 54 by 6.", steps=["Think 6 × ? = 54.", "6 × 9 = 54.", "54 ÷ 6 = 9."], point="Division undoes multiplication.", ell="Frame: “54 ÷ 6 = 9.”",
+        tier2="Multiplication chart: the 6 column.", watch="Writing 8. Response: “6 × 8 = 48. Try 9.”", tools=[{"k": "multchart", "col": 6, "hit": [9, 6]}],
+        support=sup(["Share 54 counters into 6 groups."], ["Bar model: 54 in 6 equal parts."], "“6 groups of 9 make 54.”", [{"k": "barmodel", "mode": "share", "total": 54, "groups": 6, "each": "?", "answer": 9}])),
+    _gd(intro="In this box we round 462 to the nearest 100.", steps=["462 is between 400 and 500.", "Halfway is 450.", "462 is past 450: 500."], point="We round to the nearer hundred.",
+        ell="Frame: “462 rounds to 500.”", tier2="Number line 400 to 500.", watch="Writing 400 or 460. Response: “Which hundred is nearer?”", tools=[{"k": "numberline", "from": 400, "to": 500, "step": 10, "marks": [450, 462]}],
+        support=sup(["Base 10: 4 flats, 6 rods, 2 cubes. Is it nearer 4 flats or 5 flats?"], ["Number line 400 to 500; mark 450 and 462."], "“462 is closer to 500.”", [{"k": "numberline", "from": 400, "to": 500, "step": 10, "marks": [450, 462]}])),
+    _gd(intro="In this box we find the total of 4 coins.", steps=["QR 0.50 + QR 0.50 = QR 1.", "QR 0.25 + QR 0.05 = QR 0.30.", "Total QR 1.30."], point="Make 1 riyal first, then add the rest.",
+        ell="Frame: “The total is QR 1.30.”", tier2="Play coins.", watch="Writing QR 130. Response: “100 dirhams is QR 1.”", tools=[{"k": "coins", "coins": [0.5, 0.5, 0.25, 0.05]}],
+        support=sup(["Play coins: put the two QR 0.50 coins together to make QR 1.", "Add QR 0.25 and QR 0.05."], ["Bar model: 0.50, 0.50, 0.25, 0.05 make the whole."], "“Two halves make 1 riyal.”", [{"k": "coins", "coins": [0.5, 0.5, 0.25, 0.05], "total": True}])),
+]

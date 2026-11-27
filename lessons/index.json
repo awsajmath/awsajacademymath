@@ -3301,7 +3301,8 @@
    "title": "Round to the nearest 100",
    "path": "lessons/g3-round-to-the-nearest-100/",
    "sheet": "lessons/g3-round-to-the-nearest-100/sheet.pdf",
-   "slides": 17,
+   "extra": "lessons/g3-round-to-the-nearest-100/extra.pdf",
+   "slides": 22,
    "wrm": "WRM Year 4 · Autumn Block 1 · Step 15",
    "ccss": "3.NBT.A.1"
   },

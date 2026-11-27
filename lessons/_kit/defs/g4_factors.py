@@ -33,7 +33,7 @@ L = dict(
     prereq=[
         dict(q=f'<p class="big">9 × 3 = {SBOX}</p>', a="27", slide="9 × 3 = ___"),
         dict(q=f'<p class="big">{SBOX} × {SBOX} = 14</p>', a="2 × 7 or 1 × 14", slide="___ × ___ = 14"),
-        dict(q=f'Does 18 ÷ 4 have a remainder?{yes_no()}', a="Yes: 18 ÷ 4 = 4 r 2", slide="Does 18 ÷ 4 have a remainder?"),
+        dict(q=f'Does 18 ÷ 4 have a remainder? Circle.{yes_no()}', a="Yes: 18 ÷ 4 = 4 r 2", slide="Does 18 ÷ 4 have a remainder?"),
     ],
     intro=dict(
         vocab=[("factor", "a number that divides another number exactly: 2 is a factor of 8"),
@@ -56,7 +56,7 @@ L = dict(
     wedo=[
         dict(prompt="Fill the factor bug for 22.", svg=factor_bug("22", [(None, None)] * 2), a="1 × 22, 2 × 11. Factors: 1, 2, 11, 22",
              notes="Partner A tries 1, 2, 3, 4 ... Partner B checks with a multiplication chart (read down the column). ASK: 'When do we stop?' (When the pairs repeat.)"),
-        dict(prompt="Is 6 a factor of 42?", work=yes_no() + f'<p class="frame">6 × {SBOX} = 42</p>', a="Yes: 6 × 7 = 42",
+        dict(prompt="Is 6 a factor of 42? Circle. Complete.", work=yes_no() + f'<p class="frame">6 × {SBOX} = 42</p>', a="Yes: 6 × 7 = 42",
              notes="ASK: 'Is 42 in the 6 times table?' Count in 6s or use a multiplication chart. SAY the stem: '6 is a factor of 42 because 6 × 7 = 42.'"),
         dict(prompt="Find all the factors of 45.", svg=rainbow([1, 3, 5, 9, 15, 45], blanks=range(6)), a="1, 3, 5, 9, 15, 45",
              notes="Work up from 1: 1 × 45, 3 × 15, 5 × 9. ASK: '2?' (No: 45 is odd.) '4?' (No.) '6, 7, 8?' (No.) '9 × 5 is a pair we have: stop.'"),
@@ -226,7 +226,7 @@ up(L,
    warm4=[
        dict(q='<p class="big">9 × 6 =</p>', a="54", slide="9 × 6 = ___", strand="Multiply", when="fluency", calc=True),
        dict(q=f'Find 47 × 10.<p class="frame">{BOX}</p>', a="470", slide="47 × 10 = ___", strand="Place value", when="last week"),
-       dict(q='<p class="big">4,136 − 2,578 =</p>', a="1,558", slide="4,136 − 2,578 = ___", strand="Subtract", when="last month", calc=True),
+       dict(q='<p class="big">736 − 258 =</p>', a="478", slide="736 − 258 = ___", strand="Subtract", when="last month", calc=True),
        dict(q=f'Find the total.<div class="vis">{coins_svg([50, 25, 10, 10], grade="Grade 4")}</div><p class="frame">QR {BOX}</p>',
             a="QR 0.95", slide="Find the total: 0.50, 0.25, 0.10 and 0.10.", strand="Money", when="last term"),
    ],
@@ -253,3 +253,67 @@ L["youdo"][6], L["youdo"][7] = L["youdo"][7], L["youdo"][6]
 L["youdo"][7]["prompt"] = "A 2-digit number has 1, 2, 3 and 7 as factors. 1. Multiply 2 × 3 × 7. 2. Find the 2-digit numbers that work."
 L["youdo"][4]["work"] = yes_no() + f'<p class="frame">7 × {BOX} = 56</p>'
 L["youdo"][7]["multistep"] = True
+
+
+# ---------- QA qw5 b03 (27 Nov): tools pre-loaded on every problem, Visual / concrete support card, warm-up notes (Tim, 25 Nov 1-3)
+AR = lambda r, c, **k: {"k": "array", "rows": r, "cols": c, **k}
+MCH = lambda c, **k: {"k": "multchart", "col": c, **k}
+CN = lambda n, rows=None: dict({"k": "counters", "n": n}, **({"rows": rows} if rows else {}))
+EG = lambda g, e, r=0: dict({"k": "equalgroups", "groups": g, "each": e, "total": g * e + r}, **({"remainder": r} if r else {}))
+def SP(concrete, visual, say, tools):
+    return dict(concrete=concrete, visual=visual, say=say, tools=tools)
+def PAIRS(n, pairs):
+    """support card for 'find all the factors of n' with its factor pairs."""
+    ps = ", ".join(f"{a} × {b}" for a, b in pairs)
+    return SP([f"Take {n} counters.", "Try to make 1 equal row, then 2, 3, 4 ... equal rows.", f"Each way with none left over is a factor pair: {ps}."],
+              [f"Draw the arrays: {ps}.", "Write the pairs on a factor rainbow, outside in."],
+              "“A factor makes equal rows with none left over.”", [CN(n), AR(*pairs[-1], showTotal=True)])
+TT = {
+    "prereq": [([MCH(3, hit=[9, 3]), AR(9, 3, showTotal=True)], SP(["Make 9 groups of 3 counters.", "Count in 3s: 27."], ["Draw a 9 by 3 array."], "“9 threes is 27.”", [EG(9, 3)])),
+               ([AR(2, 7, showTotal=True), CN(14, 7)], SP(["Put 14 counters in 2 equal rows.", "Each row has 7: 2 × 7."], ["Draw 2 rows of 7.", "3 × 5 and 4 × 4 make 15 and 16."], "“A factor pair multiplies to make 14.”", [CN(14, 7), AR(2, 7)])),
+               ([EG(4, 4, 2), CN(18, 4)], SP(["Put 18 counters in rows of 4.", "4 rows, and 2 are left over."], ["Count in 4s on a number line: 16, 20. 18 is not there."], "“Left over means a remainder.”", [EG(4, 4, 2), {"k": "numberline", "from": 0, "to": 20, "step": 1, "jumps": [[0, 4, ""], [4, 8, ""], [8, 12, ""], [12, 16, ""]], "marks": [18]}]))],
+    "ido": [([AR(3, 7, showTotal=True), CN(21)], PAIRS(21, [(1, 21), (3, 7)])),
+            ([AR(4, 7, showTotal=True), MCH(7)], PAIRS(28, [(1, 28), (2, 14), (4, 7)])),
+            ([AR(6, 6, showTotal=True), AR(4, 9, showTotal=True)], PAIRS(36, [(1, 36), (2, 18), (3, 12), (4, 9), (6, 6)]))],
+    "wedo": [([AR(2, 11, showTotal=True), CN(22)], PAIRS(22, [(1, 22), (2, 11)])),
+             ([MCH(6, hit=[7, 6]), AR(6, 7, showTotal=True)], SP(["Make groups of 6 counters until you have 42.", "7 groups: 6 × 7 = 42."], ["Count in 6s on a number line to 42."], "“42 is in the 6 times table, so 6 is a factor.”", [EG(7, 6), MCH(6, hit=[7, 6])])),
+             ([AR(5, 9, showTotal=True), AR(3, 15, showTotal=True)], PAIRS(45, [(1, 45), (3, 15), (5, 9)])),
+             ([AR(3, 3, showTotal=True), MCH(9)], SP(["Take 9 counters. Make equal rows: 1 row of 9, 3 rows of 3.", "You cannot make 18 rows from 9 counters."], ["Draw 9 as arrays: 1 × 9 and 3 × 3.", "18, 27, 36 are in the 9s column: multiples."], "“Factors make 9. Multiples are made from 9.”", [CN(9, 3), MCH(9)]))],
+    "youdo": [([AR(3, 5, showTotal=True)], SP(["Build the array: 3 rows of 5 counters."], ["Draw the array. Write 3 × 5 under it."], "“Rows times columns: 3 × 5 = 15.”", [AR(3, 5, showTotal=True)])),
+              ([AR(2, 13, showTotal=True), CN(26)], PAIRS(26, [(1, 26), (2, 13)])),
+              ([AR(5, 7, showTotal=True), MCH(5), MCH(7)], PAIRS(35, [(1, 35), (5, 7)])),
+              ([AR(5, 10, showTotal=True), AR(2, 25)], PAIRS(50, [(1, 50), (2, 25), (5, 10)])),
+              ([MCH(7, hit=[8, 7]), AR(7, 8, showTotal=True)], SP(["Make groups of 7 counters until you have 56.", "8 groups: 7 × 8 = 56."], ["Count in 7s: 7, 14 ... 56."], "“56 is in the 7s, so 7 is a factor.”", [EG(8, 7), MCH(7, hit=[8, 7])])),
+              ([AR(3, 9, showTotal=True), EG(6, 5, 2), AR(8, 6, showTotal=True)], SP(["Make 27 counters into rows of 3: none left.", "32 into rows of 5: 2 left over.", "48 into rows of 8: none left."], ["Draw the 3 arrays. Circle any left over."], "“No left over means it is a factor.”", [AR(3, 9), EG(6, 5, 2), AR(6, 8)])),
+              ([{"k": "hundred", "window": [31, 40], "shade": [31, 37]}, MCH(3)], SP(["Take 31 to 39 counters, one number at a time.", "Try rows of 2, 3, 5, 7: 31 and 37 only make 1 row."], ["Shade 30 to 40 on a 100 square. Cross out evens and multiples of 3, 5, 7."], "“Exactly 2 factors: 1 and the number.”", [{"k": "hundred", "window": [31, 40]}, CN(31)])),
+              ([{"k": "array", "rows": 6, "cols": 7, "showTotal": True}, MCH(7)], SP(["Make 2 rows of 3 counters (6), then 7 of those groups.", "42 counters: 2, 3 and 7 all make equal rows."], ["Write 2 × 3 = 6, then 6 × 7 = 42.", "Double it: 84. 126 has 3 digits."], "“A number with 2, 3 and 7 as factors is a multiple of 42.”", [AR(6, 7, showTotal=True), EG(2, 42)]))],
+    "exit": [([AR(6, 9, showTotal=True), AR(2, 27)], PAIRS(54, [(1, 54), (2, 27), (3, 18), (6, 9)])),
+             ([CN(17), AR(1, 17)], SP(["Take 17 counters.", "Only 1 row of 17 works."], ["Draw the array 1 × 17."], "“Every number has 1 and itself as factors.”", [CN(17), AR(1, 17)]))],
+}
+for sec, lst in TT.items():
+    assert len(lst) == len(L[sec]), sec
+    for p, (tools, sup) in zip(L[sec], lst):
+        p["guide"] = _gd(tools=tools) + p["guide"] + _gd(support=sup)
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we multiply 9 by 6.", steps=["Think 10 × 6 = 60.", "Take away 1 six: 54."], point="9 × 6 is 1 six less than 10 × 6.",
+        ell="Frame: “9 groups of 6 is ___.”", tier2="Multiplication chart, column 6.", watch="Writing 56. Response: “60 take away 6.”",
+        tools=[MCH(6, hit=[9, 6]), AR(9, 6, showTotal=True)],
+        support=SP(["Make 9 rows of 6 counters.", "Add 1 row: 60. Take it away: 54."], ["Draw a 10 by 6 array. Cross out 1 row."], "“9 sixes is 10 sixes take away 6.”", [AR(9, 6)])),
+    _gd(intro="In this box we multiply 47 by 10.", steps=["Put 47 in a place value chart.", "× 10: each digit moves 1 place left.", "A 0 holds the ones: 470."], point="× 10 makes each digit 10 times bigger, so it moves 1 place left.",
+        ell="Frame: “47 tens is ___.”", tier2="Place value chart.", watch="Writing 4,710 or 57. Response: “10 groups of 47.”",
+        tools=[{"k": "pvchart", "digits": 470, "cols": ["H", "T", "O"]}],
+        support=SP(["Make 47 with 4 tens and 7 ones.", "Swap each piece for one 10 times bigger: 4 hundreds and 7 tens."], ["Draw the chart. Arrows move 4 and 7 one place left."], "“10 times bigger: the digits move left, 0 holds the ones.”", [{"k": "pvchart", "digits": 47, "cols": ["H", "T", "O"]}, {"k": "pvchart", "digits": 470}])),
+    _gd(intro="In this box we subtract 258 from 736.", steps=["Ones: 6 − 8, exchange 1 ten: 16 − 8 = 8.", "Tens: 2 − 5, exchange 1 hundred: 12 − 5 = 7.", "Hundreds: 6 − 2 = 4. 478."],
+        point="Exchange 1 ten for 10 ones when there are not enough ones: the number stays the same.", ell="Frame: “I exchange 1 ___ for 10 ___.”", tier2="Place value counters.",
+        watch="Writing 522 (smaller from bigger). Response: “Top take away bottom. Exchange.”", tools=[{"k": "column", "op": "-", "a": 736, "b": 258}],
+        support=SP(["Build 736 with place value counters.", "Exchange, then take away 258."], ["Open number line: 258 + 42 = 300, + 436 = 736.", "42 + 436 = 478."], "“Exchanging keeps the value the same.”",
+                   [{"k": "pvchart", "digits": 736}, {"k": "numberline", "from": 258, "to": 736, "open": True, "jumps": [[258, 300, "+42"], [300, 736, "+436"]]}])),
+    _gd(intro="In this box we add the coins.", steps=["0.50 + 0.25 = 0.75.", "0.75 + 0.10 = 0.85.", "0.85 + 0.10 = 0.95: QR 0.95."], point="Add the biggest coin first, then count on.",
+        ell="Frame: “The total is QR ___.”", tier2="Play coins.", watch="Writing QR 0.85 (missed a coin). Response: “Touch each coin as you add it.”",
+        tools=[{"k": "coins", "coins": [50, 25, 10, 10], "grade": "Grade 4"}],
+        support=SP(["Lay out play coins 0.50, 0.25, 0.10, 0.10.", "Count on from the biggest: 0.50, 0.75, 0.85, 0.95."], ["Number line in 0.05s from 0 to 1: jumps of 0.50, 0.25, 0.10, 0.10."], "“Start with the biggest coin and count on.”", [{"k": "coins", "coins": [50, 25, 10, 10], "grade": "Grade 4"}])),
+]
+for w, g in zip(L["warm4"], L["warm4_guides"]):
+    w["guide"] = g
+

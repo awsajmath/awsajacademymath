@@ -142,7 +142,7 @@ L = dict(
              work=TF + fr("The sum is {B}"), a="False. Tiny did not line up the digits. 17,654 + 2,935 = 20,589."),
         dict(prompt="5,368 + ___ = 10,000. Which number is missing? Circle it.", work=mc(["4,632", "5,632", "4,742", "5,742"]),
              a="a) 4,632"),
-        dict(prompt="At a match there are 53,640 home fans and 12,930 away fans. How many fans are there in total?",
+        dict(prompt="At a match there are 53,640 home fans and 12,930 away fans. Find how many fans there are in total.",
              svg=colpic(53640, 12930), a="66,570 fans"),
     ],
     youdo=[
@@ -153,9 +153,9 @@ L = dict(
         dict(stars=2, prompt="Circle all the sums that are greater than 50,000.",
              work=mc(["23,000 + 26,500", "31,250 + 19,800", "40,009 + 9,991", "28,600 + 22,500"]),
              a="b) 51,050 and d) 51,100"),
-        dict(stars=2, prompt="A school spends QR 23,450 on laptops. It spends QR 8,675 on tablets. How much does the school spend in total?",
+        dict(stars=2, prompt="A school spends QR 23,450 on laptops. It spends QR 8,675 on tablets. Find how much the school spends in total.",
              work=fr("QR {B}"), a="QR 32,125", multistep=True),
-        dict(stars=3, prompt="A stadium has 3 matches. 35,480 fans come to match 1. 32,490 fans come to match 2. 42,630 fans come to match 3. How many fans come in total?",
+        dict(stars=3, prompt="A stadium has 3 matches. 35,480 fans come to match 1. 32,490 fans come to match 2. 42,630 fans come to match 3. Find how many fans come in total.",
              work=fr("{B} fans"), a="110,600", multistep=True),
         dict(stars=3, prompt="Kim says 46,375 + 28,519 = 74,884. Circle True or False. Explain.", svg=colpic(46375, 28519),
              work=TF + fr("The sum is {B}"), a="False. Kim did not add the exchanged 1 ten. 46,375 + 28,519 = 74,894."),
@@ -238,7 +238,7 @@ attach(L, {
           "Circling True. Response: “Is 2,935 more than 20,000?”", tools=[COL(17654, 2935)]),
         N("In this problem we find the missing part of 10,000.", "Count on: 5,368 + 2 = 5,370, + 30 = 5,400, + 600 = 6,000, + 4,000 = 10,000. 4,632.",
           ["Count on to the next 10, 100, 1,000.", "Add the jumps: 4,632.", "Check by adding."], "Frame: “5,368 + ___ = 10,000.”",
-          "Number line with jumps.", "Picking 5,632. Response: “Add it back. Do you get 10,000?”", tools=[{"k": "numberline", "from": 5000, "to": 10000}]),
+          "Number line with jumps.", "Picking 5,632. Response: “Add it back. Do you get 10,000?”", tools=[{"k": "numberline", "from": 5000, "to": 10000, "step": 1000, "open": True, "jumps": [[5368, 5370, "+ 2"], [5370, 5400, "+ 30"], [5400, 6000, "+ 600"], [6000, 10000, "+ 4,000"]]}]),
         N("In this problem we add home and away fans.", "Total means add: 53,640 + 12,930 = 66,570.", ["Line up.", "Tens: 4 + 3 = 7.", "Hundreds: 6 + 9 = 15, exchange.", "66,570."],
           "Point to “in total”. Frame: “There are ___ fans in total.”", "Bar model: 2 parts, find the whole.",
           "Writing 65,570. Response: “Did you add the exchanged thousand?”", tools=[{"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [53640, 12930]}]),
@@ -273,7 +273,117 @@ attach(L, {
     "exit": [
         N("In this problem we add 32,461 and 4,352.", "Line up the 4 under the thousands. 32,461 + 4,352 = 36,813.", ["Line up.", "Add.", "36,813."],
           "Read the question aloud.", "Read aloud; no prompting.", "Writing 75,981 (lined up on the left). Note it.", reveals="Lines up different lengths."),
-        N("In this problem we add 54,937 and 23,592.", "Exchanges in the ones, tens and hundreds. 78,529.", ["Line up.", "Add with exchanges.", "78,529."],
+        N("In this problem we add 54,937 and 23,592.", "Exchanges in the tens (3 + 9 = 12) and the hundreds (9 + 5 + 1 = 15); the ones make 9. 78,529.", ["Line up.", "Add with exchanges.", "78,529."],
           "Read the question aloud.", "Read aloud.", "Dropping an exchange. Note it.", reveals="Several exchanges."),
     ],
 })
+
+
+# ---- 26 Nov (QA qw5): Visual / concrete support card on every problem, warm-up wording and tools (pre-loaded)
+from lessons import _gd as _gd0
+
+
+def _sup(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _add_support(L, sup):
+    for sec, lst in sup.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, s in zip(L[sec], lst):
+            g = p.get("guide", "")
+            kw = dict(getattr(g, "kw", {}) or {})
+            if kw:
+                kw.setdefault("tools", s["tools"]); kw["support"] = s
+                p["guide"] = gd(**kw)
+            else:
+                p["guide"] = g + _gd0(support=s)
+
+
+def _f(n): return f"{n:,}"
+
+
+def _ca(a, b, extra=None):
+    """support card for a column addition a + b: place value counters, then headed columns."""
+    t = a + b
+    ex = []
+    da, db = str(a)[::-1], str(b)[::-1]
+    carry = 0
+    for i in range(max(len(da), len(db))):
+        v = int(da[i]) if i < len(da) else 0
+        w = int(db[i]) if i < len(db) else 0
+        if v + w + carry >= 10: ex.append(KEYS[::-1][i])
+        carry = 1 if v + w + carry >= 10 else 0
+    nm = {"O": "ones", "T": "tens", "H": "hundreds", "Th": "thousands", "TTh": "ten thousands", "HTh": "hundred thousands"}
+    ns = [nm[e] for e in ex]
+    exs = ("Exchange in the " + (", ".join(ns[:-1]) + " and " + ns[-1] if len(ns) > 1 else ns[0] if ns else "") + ": 10 counters become 1 counter in the next column.") if ex else "No column reaches 10: no exchange."
+    cols = KEYS[-max(len(str(t)), len(str(a))):]
+    pv = lambda d: {"k": "pvchart", "cols": cols, "digits": _f(d)}
+    return _sup([f"Build {_f(a)} and {_f(b)} with place value counters, one row under the other.",
+                 "Push each column together, starting with the ones.", exs, f"Read the total: {_f(t)}."],
+                [f"Draw headed columns ({' '.join(cols)}). Write {_f(a)} over {_f(b)}, ones under ones.",
+                 "Add each column from the right. Write an exchanged 1 small under the next column."] + ([extra] if extra else []),
+                "“We add ones to ones and tens to tens. 10 of one place make 1 of the next place.”", [COL(a, b), pv(a), pv(b)])
+
+
+_add_support(L, {
+    "prereq": [
+        _ca(413, 203),
+        _sup(["Count out 12 ones counters.", "Swap 10 of them for 1 tens counter.", "1 ten and 2 ones are left."], ["Draw 12 dots. Ring 10 of them: 1 ten. 2 are left."],
+             "“10 ones are worth the same as 1 ten.”", [{"k": "pvchart", "cols": ["T", "O"], "digits": "12"}, {"k": "tenframe", "count": 10, "count2": 2}]),
+        _ca(4714, 4561),
+    ],
+    "ido": [_ca(26584, 13201), _ca(25367, 14448), _ca(324846, 12475)],
+    "wedo": [
+        _ca(8113, 3926),
+        _ca(17654, 2935, "Tiny's way puts the 2 thousands under the ten thousands: compare the 2 drawings."),
+        _sup(["Build 5,368 with counters.", "Add counters to make full columns: 2 ones, 3 tens, 6 hundreds, 4 thousands.", "Count what you added: 4,632."],
+             ["Number line: 5,368 jump 2, 30, 600, 4,000 to 10,000.", "Add the jumps: 4,632."], "“Count on to 10,000. The jumps make the missing part.”",
+             [{"k": "numberline", "from": 5000, "to": 10000, "step": 1000, "open": True, "jumps": [[5368, 5370, "+ 2"], [5370, 5400, "+ 30"], [5400, 6000, "+ 600"], [6000, 10000, "+ 4,000"]]},
+              {"k": "barmodel", "mode": "partwhole", "whole": 10000, "parts": [5368, "?"], "answer": 4632}]),
+        _ca(53640, 12930, "Bar model: home fans and away fans make the total."),
+    ],
+    "youdo": [
+        _ca(43215, 25432), _ca(36458, 21327), _ca(52764, 8349), _ca(245768, 132453),
+        _sup(["Build each pair with counters, or round them: 23,000 + 26,500 is about 50,000.", "Add each one exactly: 49,500; 51,050; 50,000; 51,100."],
+             ["Number line 48,000 to 52,000. Mark the 4 sums and 50,000.", "Circle the sums to the right of 50,000."], "“Greater than 50,000 means after 50,000. Equal is not greater.”",
+             [{"k": "numberline", "from": 48000, "to": 52000, "step": 500, "labels": "ends", "marks": [49500, 50000, 51050, 51100]}, COL(31250, 19800), COL(28600, 22500)]),
+        _ca(23450, 8675, "Bar model: QR 23,450 and QR 8,675 make the total."),
+        _sup(["Build 35,480 + 32,490 with counters: 67,970.", "Add 42,630 with counters: 110,600."],
+             ["Bar model with 3 parts: 35,480, 32,490, 42,630.", "2 column additions, one after the other."], "“Add 2 matches, then add the third.”",
+             [COL(35480, 32490), COL(67970, 42630), {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [35480, 32490, 42630], "unit": "fans", "answer": 110600}]),
+        _ca(46375, 28519, "Find Kim's tens: the exchanged 1 ten is missing."),
+    ],
+    "exit": [_ca(32461, 4352), _ca(54937, 23592)],
+})
+
+L["warm4_guides"] = [
+    gd(intro="In this box we multiply 7 × 8.", steps=["Find 7 × 4 = 28.", "Double it: 56.", "Write 56."],
+       point="8 is 2 fours, so 7 × 8 is double 7 × 4: 28 + 28 = 56.", ell="Frame: “7 groups of 8 is 56.”",
+       tier2="Multiplication chart: row 7, column 8.", watch="Writing 54 or 63. Response: “Double 28.”",
+       tools=[{"k": "multchart", "hit": [7, 8]}, {"k": "array", "rows": 7, "cols": 8, "split": 4, "showTotal": True}],
+       support=_sup(["Make 7 rows of 8 counters.", "Split each row into 4 and 4: 28 and 28.", "56."], ["Draw a 7 by 8 array split down the middle."],
+                    "“7 eights is double 7 fours.”", [{"k": "array", "rows": 7, "cols": 8, "split": 4, "showTotal": True}])),
+    gd(intro="In this box we find 1,000 more than 23,456.", steps=["Find the thousands: 3.", "Add 1: 4.", "Write 24,456."],
+       point="1,000 is 1 thousand, so only the thousands digit goes up by 1.", ell="Frame: “1,000 more than 23,456 is 24,456.”",
+       tier2="Place value chart: add 1 thousands counter.", watch="Writing 23,556. Response: “Which column is 1,000?”",
+       tools=[{"k": "pvchart", "cols": ["TTh", "Th", "H", "T", "O"], "digits": "23,456"}],
+       support=_sup(["Build 23,456 with counters.", "Add 1 thousands counter. Read 24,456."], ["Chart with the Th column shaded: 3 + 1 = 4."],
+                    "“Only the thousands change.”", [{"k": "pvchart", "cols": ["TTh", "Th", "H", "T", "O"], "digits": "23,456"}])),
+    gd(intro="In this box we round 46,382 to the nearest 1,000.", steps=["46,382 is between 46,000 and 47,000.", "The middle is 46,500.", "46,382 is before it: 46,000."],
+       point="46,382 is closer to 46,000 than to 47,000, so it rounds down to 46,000.", ell="Frame: “46,382 is closer to 46,000.”",
+       tier2="Number line 46,000 to 47,000.", watch="Writing 47,000 or 46,400. Response: “Is it past the middle, 46,500?”",
+       tools=[{"k": "numberline", "from": 46000, "to": 47000, "step": 100, "labels": "ends", "marks": [46382]}],
+       support=_sup(["Build 46,382 on a chart.", "Look at the hundreds: 3 hundreds, less than 5 hundreds.", "Round down: 46,000."],
+                    ["Number line 46,000 to 47,000. Mark 46,500 and 46,382."], "“Before the middle, so round down.”",
+                    [{"k": "numberline", "from": 46000, "to": 47000, "step": 100, "labels": "ends", "marks": [46382, 46500]}])),
+    gd(intro="In this box we find the perimeter of a rectangle.", steps=["The sides are 6, 4, 6, 4.", "6 + 4 + 6 + 4 = 20.", "Write 20 cm."],
+       point="Perimeter is the distance all the way around: 2 long sides and 2 short sides.", ell="Frame: “The perimeter is 20 cm.”",
+       tier2="Draw the rectangle and label all 4 sides.", watch="Writing 24 (area) or 10 (2 sides). Response: “Walk all the way around.”",
+       tools=[{"k": "grid", "cols": 8, "rows": 6}, {"k": "shapes2d", "shape": "rectangle", "show": ["sides"]}],
+       support=_sup(["Make the rectangle with cubes: 6 along, 4 up.", "Count around the edge: 20 cm."], ["Draw it on squared paper. Write 6, 4, 6, 4 on the sides."],
+                    "“Perimeter: all 4 sides.”", [{"k": "grid", "cols": 8, "rows": 6}])),
+]
+for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g

@@ -96,7 +96,7 @@ L["guide"] = {
 <h4>Key model</h4><p>A dot array cut into equal parts, then a two-step arrow chain with the split divisor on the arrows.</p>
 <h4>Avoid</h4><p>Splitting the divisor with addition (6 = 3 + 3). One method for everything: ask “Which way is quicker for these numbers?”</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: time, money, shapes, measure.</p>""",
-    "Check": """<h4>Prerequisite check</h4><ul><li>Split a number with ×: 8 = 2 × 4.</li><li>Short division: 852 ÷ 4 = 213.</li><li>Scale a fact: 60 ÷ 3 = 20.</li></ul>
+    "Check": """<h4>Prerequisite check</h4><ul><li>Scale a fact: 60 ÷ 3 = 20.</li><li>Split a number with ×: 8 = 2 × 4.</li><li>Short division: 852 ÷ 4 = 213.</li></ul>
 <div class="dnm"><b>Gate:</b> if 8 = 2 × □ is not secure, use a multiplication chart (read down the column) to find pairs that make 6, 8 and 9.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>split the divisor</b> = 8 = 2 × 4</li><li><b>one step at a time</b> = ÷ 2, then ÷ 4</li><li><b>efficient</b> = quick and accurate</li></ul>
 <h4>Teacher words</h4><ul><li>“What times what makes 6?”</li><li>“Which way is quicker for these numbers?”</li><li>“Check with multiplication.”</li></ul>
@@ -213,7 +213,7 @@ from lessons import coins_svg
 from defs._yb21 import intros, fit_boxes, warm_guide, FR
 L["warm4"] = [
     dict(q='<p class="big">6 × 7 =</p>', a="42", slide="6 × 7 = ___", strand="Multiply", when="fluency", calc=True),
-    dict(q='<p class="big">5,862 ÷ 5 =</p>', a="1,172 r 2", slide="5,862 ÷ 5 = ___", strand="Divide", when="last week", calc=True),
+    dict(q='<p class="big">56 ÷ 8 =</p>', a="7", slide="56 ÷ 8 = ___", strand="Divide", when="last week", calc=True),
     dict(q=f'Write &lt;, &gt; or =.<p class="big">4,508 {SBOX} 4,580</p>', a="&lt;", slide="Write <, > or =: 4,508 ○ 4,580",
          strand="Place value", when="last month"),
     dict(q=f'Find the total.<div class="vis">{coins_svg([50, 25, 25, 10, 10], grade="Grade 4")}</div>{FR("QR " + BOX)}', a="QR 1.20",
@@ -221,7 +221,7 @@ L["warm4"] = [
 ]
 L["warm"] = [dict(low=L["warm4"][0], high=L["warm4"][2]), dict(low=L["warm4"][1], high=L["warm4"][3])]
 L["student_intro"] = "In this lesson we will divide in an efficient way. We split the divisor and divide in 2 steps."
-warm_guide(L, ["multiply facts", "division with remainders", "compare numbers", "money"],
+warm_guide(L, ["multiply facts", "division facts", "compare numbers", "money"],
            extra_tier2="Read each box aloud. Allow a multiplication chart and play coins (QR 0.50, 0.25, 0.10).")
 # You Do 2: multiple choice (test format)
 L["youdo"][1] = dict(stars=1, prompt="Circle the way that is the same as ÷ 8.",
@@ -246,7 +246,7 @@ intros(L,
            "In this problem we choose an efficient way.", "In this problem we find the digits that divide 2,436."],
     exit=["In this problem we divide 396 by 6 in 2 steps.", "In this problem we use 12 ÷ 4 = 3."])
 fit_boxes(L)
-L["warm4"][2] = dict(q=f'Circle the greater number.{choices(["4,508", "4,580"])}', a="4,580", slide="Circle the greater number: 4,508 or 4,580",
+L["warm4"][2] = dict(q=f'Circle the greater number.{choices(["508", "580"])}', a="580", slide="Circle the greater number: 508 or 580",
                      strand="Place value", when="last month")
 L["warm"] = [dict(low=L["warm4"][0], high=L["warm4"][2]), dict(low=L["warm4"][1], high=L["warm4"][3])]
 for _i, _k, _n in ((2, "wedo", ("150 ÷ 5", "1,500 ÷ 5", "1,515 ÷ 5")), (5, "youdo", ("180 ÷ 3", "1,800 ÷ 3", "1,818 ÷ 3"))):
@@ -256,3 +256,72 @@ L["youdo"][6] = dict(L["youdo"][6], work="", multistep=True,
                      prompt="Choose an efficient way. Show your steps. Work out 3,224 ÷ 4 and 567 ÷ 9.")
 L["wedo"][2]["calc"] = False          # a "use it" chain of facts: sentence frames, not 3 grid calculations
 L["youdo"][5]["calc"] = False
+
+# ---------- QA wave qw5 (27 Nov): check order, tools, support cards, warm-up wording
+L["prereq"] = [L["prereq"][2], L["prereq"][0], L["prereq"][1]]   # the wide frame first, so the labels run A, B, C on the page
+COLD = lambda a, b: {"k": "column", "op": "÷", "a": a, "b": b, "layout": "short"}
+CH = lambda a, d1, d2: {"k": "numberline", "from": 0, "to": a, "step": max(1, a // 12), "open": True,
+                        "jumps": [[a, a // d1, f"÷ {d1}"], [a // d1, a // d1 // d2, f"÷ {d2}"]]}
+SH = lambda n, g: {"k": "barmodel", "mode": "share", "total": n, "groups": g, "each": "?", "answer": n // g}
+
+
+def sup(c, v, say, tools):
+    return dict(concrete=c, visual=v, say=say, tools=tools)
+
+
+def two(n, d1, d2):
+    m, q = n // d1, n // d1 // d2
+    return sup([f"Counters (or base 10) for {n}: share into {d1} equal groups: {m} in each.", f"Take one group of {m}; share it into {d2} equal groups: {q} in each."],
+                [f"Bar model: {n} split into {d1} parts of {m}; split one part into {d2}: {q}.", f"So {n} ÷ {d1 * d2} = {q}."],
+                f"“{d1 * d2} = {d1} × {d2}, so I divide by {d1}, then by {d2}.”", [SH(n, d1), SH(m, d2)])
+
+
+TS = {
+    "prereq": [[{"k": "pvchart", "cols": ["H", "T", "O"], "digits": 60}, SH(60, 3)], [{"k": "multchart", "row": 2, "hit": [2, 4]}, {"k": "array", "rows": 2, "cols": 4, "showTotal": True}], [COLD("852", 4)]],
+    "ido": [[{"k": "array", "rows": 8, "cols": 5, "split": 4}, SH(40, 8)], [COLD("138", 6), SH(138, 2)], [COLD("252", 6), {"k": "column", "op": "×", "a": 28, "b": 6}]],
+    "wedo": [[SH(36, 3), SH(12, 3)], [SH(168, 2), COLD("168", 8)], [{"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": "1,515"}, SH(1515, 5)], [COLD("468", 4), SH(468, 2)]],
+    "youdo": [[{"k": "array", "rows": 6, "cols": 4, "split": 3}], [SH(16, 2), SH(8, 4)], [SH(96, 2), SH(48, 3)], [SH(216, 2), SH(108, 4)], [COLD("342", 6), SH(342, 2)],
+              [{"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": "1,818"}], [COLD("3,224", 4), COLD("567", 9)], [COLD("2,436", 7), COLD("2,436", 6)]],
+    "exit": [[SH(396, 2), SH(198, 3)], [{"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": "1,200"}]],
+}
+SUP = {
+    "prereq": [
+        sup(["6 ten rods shared into 3 groups: 2 rods each."], ["Bar model: 60 in 3 equal parts of 20."], "“6 tens ÷ 3 is 2 tens.”", [SH(60, 3)]),
+        sup(["8 counters: make 2 equal rows: 4 in each."], ["Draw a 2 by 4 array."], "“2 rows of 4 make 8.”", [{"k": "array", "rows": 2, "cols": 4, "showTotal": True}]),
+        sup(["Place value counters for 852: share each column into 4 rows."], ["Bar model: 852 in 4 equal parts."], "“Share each place, exchange what is left.”", [SH(852, 4)]),
+    ],
+    "ido": [two(40, 2, 4), two(138, 2, 3),
+            sup(["Check Tiny with counters: 28 groups of 6 is only 168.", "Split 6 as 2 × 3 and share 252 into 2, then 3."], ["Bar model: 252 in 2 parts of 126; 126 in 3 parts of 42."], "“Split the divisor with ×.”", [SH(252, 2), SH(126, 3)])],
+    "wedo": [two(36, 3, 3),
+             sup(["168 counters (base 10): halve: 84; halve: 42; halve: 21.", "Or halve once (84) and share into 4 (21)."], ["Two chains: ÷ 2, ÷ 4 and ÷ 2, ÷ 2, ÷ 2."], "“2 × 4 = 8 and 2 × 2 × 2 = 8.”", [SH(168, 2), SH(84, 4), SH(84, 2)]),
+             sup(["15 tens ÷ 5 = 3 tens; 15 hundreds ÷ 5 = 3 hundreds.", "1,515 is 1,500 and 15."], ["Place value chart: 1,500 and 15, each ÷ 5."], "“Use 15 ÷ 5 = 3 in each place.”", [{"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": "1,515"}]),
+             two(468, 2, 2)],
+    "youdo": [two(24, 2, 3),
+              sup(["16 counters: ÷ 2 then ÷ 4: 2; ÷ 8: 2. ÷ 4 then ÷ 4: 1. ÷ 6 then ÷ 2: not even."], ["Multiply each pair of divisors: 16, 8, 12."], "“The two numbers must multiply to 8.”", [SH(16, 8)]),
+              two(96, 2, 3), two(216, 2, 4), two(342, 2, 3),
+              sup(["18 tens ÷ 3 = 6 tens; 18 hundreds ÷ 3 = 6 hundreds; 1,818 is 1,800 and 18."], ["Place value chart: split 1,818 into 1,800 and 18."], "“Use 18 ÷ 3 = 6 in each place.”", [{"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": "1,818"}]),
+              sup(["Base 10: 3,224 halved is 1,612; halved again 806.", "567 ÷ 3 = 189; ÷ 3 again = 63."], ["Two chains: ÷ 2, ÷ 2 and ÷ 3, ÷ 3."], "“4 = 2 × 2 and 9 = 3 × 3.”", [SH(3224, 2), SH(567, 3)]),
+              sup(["Test each divisor with counters or short division: ÷ 2, ÷ 3, then ÷ 6 = ÷ 2 then ÷ 3."], ["Table: divisor, remainder? (2 yes, 3 yes, 4 yes, 5 no, 6 yes, 7 yes, 8 no, 9 no)."], "“No remainder means equal groups.”", [COLD("2,436", 4), COLD("2,436", 7)])],
+    "exit": [two(396, 2, 3),
+             sup(["12 hundred flats shared into 4 groups: 3 flats each."], ["Bar model: 1,200 in 4 equal parts of 300."], "“12 hundreds ÷ 4 is 3 hundreds.”", [SH(1200, 4)])],
+}
+for sec in SUP:
+    assert len(SUP[sec]) == len(L[sec]) == len(TS[sec]), sec
+    for p, sp, t in zip(L[sec], SUP[sec], TS[sec]):
+        p["guide"] = p["guide"] + _gd(tools=t, support=sp)
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we multiply 6 × 7.", steps=["5 × 7 = 35.", "1 more 7: 42."], point="6 sevens is 5 sevens and 1 more seven.", ell="Frame: “6 × 7 = 42.”",
+        tier2="Multiplication chart: row 6, column 7.", watch="Writing 36 or 48. Response: “35 and 7 more.”", tools=[{"k": "multchart", "hit": [6, 7]}],
+        support=sup(["6 rows of 7 counters; cover 1 row: 35, then add it back."], ["Draw a 6 by 7 array split after 5 rows."], "“35 + 7 = 42.”", [{"k": "array", "rows": 6, "cols": 7, "showTotal": True}])),
+    _gd(intro="In this box we divide 56 by 8.", steps=["Think 8 × ? = 56.", "8 × 7 = 56.", "56 ÷ 8 = 7."], point="Division undoes multiplication.", ell="Frame: “56 ÷ 8 = 7.”",
+        tier2="Multiplication chart: the 8 column.", watch="Writing 6. Response: “8 × 6 = 48. Try 7.”", tools=[{"k": "multchart", "col": 8, "hit": [7, 8]}],
+        support=sup(["Share 56 counters into 8 groups."], ["Bar model: 56 in 8 equal parts."], "“8 groups of 7 make 56.”", [SH(56, 8)])),
+    _gd(intro="In this box we compare 508 and 580.", steps=["Same hundreds: 5.", "Tens: 0 and 8.", "8 tens is more: 580 is greater."], point="Compare from the biggest place; the first different digit decides.",
+        ell="Frame: “580 is greater than 508.”", tier2="Place value chart for both numbers.", watch="Circling 508 (sees an 8 at the end). Response: “Compare the tens first.”",
+        tools=[{"k": "pvchart", "digits": 508}, {"k": "pvchart", "digits": 580}],
+        support=sup(["Build 508 and 580 with base 10: same flats, compare the rods."], ["Number line 500 to 600; mark 508 and 580."], "“8 tens is more than 0 tens.”", [{"k": "numberline", "from": 500, "to": 600, "step": 10, "marks": [508, 580]}])),
+    _gd(intro="In this box we find the total of 5 coins.", steps=["QR 0.50 + QR 0.25 + QR 0.25 = QR 1.", "QR 0.10 + QR 0.10 = QR 0.20.", "Total QR 1.20."], point="Make 1 riyal first, then add the rest.",
+        ell="Frame: “The total is QR 1.20.”", tier2="Play coins.", watch="Writing QR 120. Response: “100 dirhams is QR 1.”", tools=[{"k": "coins", "coins": [0.5, 0.25, 0.25, 0.1, 0.1]}],
+        support=sup(["Play coins: 0.50 and two 0.25 make QR 1; add two 0.10."], ["Bar model: 1 riyal and 20 dirhams."], "“Make 1 riyal first.”", [{"k": "coins", "coins": [0.5, 0.25, 0.25, 0.1, 0.1], "total": True}])),
+]
