@@ -71,3 +71,17 @@
 - [layout-fill] Extra "Circle half of the counters": 10 tiny counters in one row (77% empty) -> 2 rows of 5, bigger (62%, WARN only)
 - [support] support cards on 18 problems (plain _gd notes: card added at the end) + 4 warm4_guides; tools preloaded
 - practice level: warm-ups count 5, 12 vs 21, double 4: within 10 / K, no change
+
+## K_Recognise_notes
+- checked: Qatari notes only (QR 1, 5, 10, 50), no $ or cents in student text (the slug keeps the old URL only); answers correct
+- [teacher-notes] exit 1 and 2 had no tools -> money tool with the exit's notes
+- [layout-fill] warm-up 1 cube tower drawn thin -> bigger cubes
+- [support] support cards on 20 problems + 4 warm4_guides; tools preloaded (money tool with each problem's notes, compare, number line)
+- practice level: no operations in warm-ups or Extra; no change
+
+## K_Subtraction_counting_back
+- [layout-pages] page 1 ran 13 mm past the page body (check_layout 5 FAIL: page cap / overflow at Check B and C): the Check A track took a row of its own and the warm-up ten frames were drawn large -> Check A "15, 14, 13, ___" and Check B "1 less than 11 is ___" as number frames, warm-up 1 dots instead of a ten frame, warm-up 2 "Double 5 is 5 + 5 = ___"; now 4 pages, 0 FAIL
+- [repeat] exit 2 (count the jumps 13 to 8) was the same item as We Do 4 -> 14 − ___ = 10 (4); note, tools and guide exit line updated
+- [teacher-notes] You Do steps were numbered inside the text ("1. Find 9 ...") -> plain lists
+- [support] support cards on 20 problems (plain _gd notes: card added at the end) + 4 warm4_guides; tools preloaded (number line with the start and the jumps back, number track counting back)
+- practice level: warm-ups count 9, double 5: within 10, no change
