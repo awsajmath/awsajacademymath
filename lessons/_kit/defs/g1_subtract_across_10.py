@@ -272,3 +272,5 @@ L["warm4_guides"] = [
           ell="Frame: “___ and 7 make 10.”", tier2="Ten frame with 7 counters.", watch="Writing 17. Response: “The whole is 10. Count the empty boxes.”",
           tools=[TEN(7)], support=_s(["Put 7 counters on a ten frame.", "Fill the empty boxes with another color: 3."], ["Draw a ten frame with 7 dots.", "Count the empty boxes."], "“3 and 7 make 10.”", [TEN(7), PW(10, ["?", 7])])),
 ]
+
+for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g

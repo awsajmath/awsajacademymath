@@ -61,20 +61,20 @@ L = dict(
              work=EACH(), a="5"),
         dict(stars=2, prompt="Is it shared equally? Circle Yes or No.", svg=plates([2, 2, 2], "ball", s=30),
              work=choices(["Yes", "No"]), a="Yes. Each plate has 2."),
-        dict(stars=2, prompt="Share 9 bananas into 3 groups.", svg=share_h(9, 3, "banana"),
+        dict(stars=2, prompt="Share 9 stars into 3 groups.", svg=share_h(9, 3, "star"),
              work=EACH(), a="3"),
         dict(stars=2, prompt="Share 8 counters into 4 groups. How many in each group? Circle it.", svg=plates([0, 0, 0, 0], s=26),
              work=mc(["2", "4", "8"]), a="a) 2"),
-        dict(stars=3, prompt="Share 20 bananas into 5 boxes. How many in each box?", svg=rows_of(20, 10, "banana", s=30, gap=6),
+        dict(stars=3, prompt="Share 20 balls into 5 boxes. How many in each box?", svg=rows_of(20, 10, "ball", s=30, gap=6),
              work=fr("{B} in each box"), a="4"),
         dict(stars=3, prompt="Tiny shares 10 counters into 2 groups. Tiny says it is equal. Circle True or False.", svg=plates([6, 4], "counter", s=28),
              work=TF + fr("Equal is {B} in each group."), a="False. 6 and 4 are not equal. Equal is 5 in each group."),
     ],
     exit=[
-        dict(wide=True, prompt="Share 8 counters into 2 groups. Draw them.", svg=share_h(8, 2, "counter"),
-             work=fr("8 shared into 2 groups is {B} in each group."), a="4"),
-        dict(wide=True, prompt="Share 10 counters into 5 groups.", svg=share_h(10, 5, "counter"),
-             work=EACH(), a="2"),
+        dict(wide=True, prompt="Share 12 counters into 3 groups. Draw them.", svg=share_h(12, 3, "counter"),
+             work=fr("12 shared into 3 groups is {B} in each group."), a="4"),
+        dict(wide=True, prompt="Share 15 counters into 5 groups.", svg=share_h(15, 5, "counter"),
+             work=EACH(), a="3"),
     ],
 )
 
@@ -98,8 +98,8 @@ L["guide"] = guide(
     wedo_watch=["<b>Says Yes to 3, 2, 3</b>: “Count each plate. Are they all the same?”", "<b>Writes 10</b> for the apples: “How many does ONE child get?”"],
     stuck="Give real counters and paper plates; deal them out, then draw what is on the plates.",
     indep="Check every student's first ★ problem within 2 minutes. Counters and paper plates on the tables. Read each problem aloud.",
-    skip="Protect: deal 1 at a time, count 1 group, check equal, with 2 groups. Leave 20 bananas and Tiny's groups until sharing between 2 is secure.",
-    exits=["8 into 2 groups: 4 in each. Shows: deals one to one and reads “in each”.", "10 into 5 groups: 2 in each. Shows: shares between 5 and checks equal."],
+    skip="Protect: deal 1 at a time, count 1 group, check equal, with 2 groups. Leave 20 balls and Tiny's groups until sharing between 2 is secure.",
+    exits=["12 into 3 groups: 4 in each. Shows: deals one to one and reads “in each”.", "15 into 5 groups: 3 in each. Shows: shares between 5 and checks equal."],
     show="Show 6 counters on 2 plates: 4 and 2. “Is it shared equally? How do you know?” (No: 4 and 2 are not the same. Fair is 3 and 3.)",
     stems="“___ shared into ___ equal groups is ___ in each group.” “Each child gets ___.” “It is equal because every group has ___.”",
     support="Counters, paper plates or hoops, toy fruit, mini whiteboards.",
@@ -149,37 +149,110 @@ fin(L, {
     ],
     "youdo": [
         N("In this problem we share 4 cookies.", "1 to each plate at a time: 2 on each plate.",
-          ["1. Give 1 cookie to each plate.", "2. Again until none are left.", "3. Count 1 plate: 2."], "Frame: “2 on each plate.”",
+          ["Give 1 cookie to each plate.", "Again until none are left.", "Count 1 plate: 2."], "Frame: “2 on each plate.”",
           "Real counters and 2 plates.", "Writing 4. Response: “How many on ONE plate?”", tell="“One at a time to each plate.”", tools=[SHARE(4, 2)]),
         N("In this problem we share 6 stars.", "1 to each plate at a time: 3 on each plate.",
-          ["1. Give 1 star to each plate.", "2. Cross off each star you share.", "3. Count 1 plate: 3."], "Frame: “3 on each plate.”",
+          ["Give 1 star to each plate.", "Cross off each star you share.", "Count 1 plate: 3."], "Frame: “3 on each plate.”",
           "Real counters and 2 plates.", "4 and 2. Response: “Is it fair?”", tell="“Cross off each star.”", tools=[SHARE(6, 2)]),
         N("In this problem 10 counters are already shared.", "Each group has 5: 10 shared into 2 equal groups is 5 in each group.",
-          ["1. Count 1 group: 5.", "2. Check the other: 5.", "3. Write 5."], "Frame: “5 in each group.”",
+          ["Count 1 group: 5.", "Check the other: 5.", "Write 5."], "Frame: “5 in each group.”",
           "Touch and count each group.", "Writing 10. Response: “How many in ONE group?”", tell="“Count 1 group.”", tools=[EQG(2, 5)]),
         N("In this problem we check if it is shared equally.", "★★ 2, 2 and 2: all the same, so it is equal.",
-          ["1. Count each plate.", "2. All 2? Yes.", "3. Circle Yes."], "Frame: “It is equal. Each plate has 2.”",
+          ["Count each plate.", "All 2? Yes.", "Circle Yes."], "Frame: “It is equal. Each plate has 2.”",
           "Line the balls up.", "Circling No (3 plates). Response: “Count each plate.”", tell="“Count every plate.”", tools=[EQG(3, 2)]),
-        N("In this problem we share 9 bananas into 3 groups.", "★★ 1 to each group at a time: 3 in each group.",
-          ["1. Give 1 banana to each group.", "2. Again until none are left.", "3. Count 1 group: 3."], "Frame: “3 in each group.”",
+        N("In this problem we share 9 stars into 3 groups.", "★★ 1 to each group at a time: 3 in each group.",
+          ["Give 1 star to each group.", "Again until none are left.", "Count 1 group: 3."], "Frame: “3 in each group.”",
           "9 counters and 3 plates.", "Writing 9. Response: “How many in ONE group?”", tell="“3 groups: deal to all 3.”", tools=[SHARE(9, 3)]),
         N("In this problem we circle how many are in each group.", "★★ 8 shared into 4 groups is 2 in each group (a test format: circle 1 answer).",
-          ["1. Draw 1 dot on each plate, then again.", "2. Stop at 8 dots.", "3. Each plate has 2: circle a) 2."], "Read the choices aloud.",
+          ["Draw 1 dot on each plate, then again.", "Stop at 8 dots.", "Each plate has 2: circle a) 2."], "Read the choices aloud.",
           "8 real counters onto 4 plates.", "Circling 4 (the plates). Response: “How many on ONE plate?”", tell="“Draw dots to share.”", tools=[SHARE(8, 4)]),
-        N("In this problem we share 20 bananas into 5 boxes.", "★★★ 1 to each box at a time: 4 in each box.",
-          ["1. Draw 5 boxes.", "2. Give 1 banana to each box, again and again.", "3. Count 1 box: 4."], "Frame: “4 in each box.”",
-          "20 counters, 5 plates.", "Writing 5 (the boxes). Response: “How many IN each box?”", tell="“Cross off each banana.”",
-          reveals="Shares a bigger number into 5. Skip if overloaded.", tools=[SHARE(20, 5, "bananas")]),
+        N("In this problem we share 20 balls into 5 boxes.", "★★★ 1 to each box at a time: 4 in each box.",
+          ["Draw 5 boxes.", "Give 1 ball to each box, again and again.", "Count 1 box: 4."], "Frame: “4 in each box.”",
+          "20 counters, 5 plates.", "Writing 5 (the boxes). Response: “How many IN each box?”", tell="“Cross off each ball.”",
+          reveals="Shares a bigger number into 5. Skip if overloaded.", tools=[SHARE(20, 5, "balls")]),
         N("In this problem Tiny shares 10 counters.", "★★★ 6 and 4 are not equal. Fair is 5 and 5.",
-          ["1. Count each group: 6 and 4.", "2. Not the same: circle False.", "3. Share 10 fairly: 5 in each."], "Frame: “It is not equal. Equal is 5.”",
+          ["Count each group: 6 and 4.", "Not the same: circle False.", "Share 10 fairly: 5 in each."], "Frame: “It is not equal. Equal is 5.”",
           "Move 1 counter from 6 to 4.", "Circling True (2 groups). Response: “Same number in each?”", tell="“Equal means the same in each group.”",
           reveals="Checks equal groups. Skip if overloaded.", tools=[SHARE(10, 2)]),
     ],
     "exit": [
-        N("In this problem we share 8 counters into 2 groups.", "Deal one to one: 4 in each group.", ["Deal 1 to each plate.", "None left: count 1 plate."],
-          "Read the sentence aloud.", "Allow counters; no prompting.", "Writing 8 or 2. Note it for tomorrow.", reveals="4. Deals one to one and reads “in each”."),
-        N("In this problem we share 10 counters into 5 groups.", "1 to each of 5 plates, twice: 2 in each.", ["Deal 1 to each plate.", "Again.", "Count 1 plate."],
-          "Read the problem aloud.", "Allow counters; no prompting.", "Writing 5. Note it for tomorrow.", reveals="2. Shares between 5 and checks equal."),
+        N("In this problem we share 12 counters into 3 groups.", "Deal one to one: 4 in each group.", ["Deal 1 to each plate.", "None left: count 1 plate."],
+          "Read the sentence aloud.", "Allow counters; no prompting.", "Writing 12 or 3. Note it for tomorrow.", reveals="Answer 4. Deals one to one and reads “in each”.",
+          tools=[SHARE(12, 3)]),
+        N("In this problem we share 15 counters into 5 groups.", "1 to each of 5 plates, 3 times: 3 in each.", ["Deal 1 to each plate.", "Again and again.", "Count 1 plate."],
+          "Read the problem aloud.", "Allow counters; no prompting.", "Writing 5. Note it for tomorrow.", reveals="Answer 3. Shares between 5 and checks equal.",
+          tools=[SHARE(15, 5)]),
     ],
 })
 wide3(L)
+
+# ---------- Visual / concrete support cards + warm-up wording and tools (QA qw1, 26 Nov additions) ----------
+# The notes are plain _gd strings, so each card (_gd(support=...) alone) is added at the end of its note.
+from lessons import _gd
+
+
+def S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def SH(n, k, thing="counters", groups="plates"):
+    e = n // k
+    return S([f"Put {k} paper {groups} on the table and {n} {thing} in a pile.", f"Give 1 to each of the {k} {groups}: “one for you, one for you”.",
+              "Keep going until none are left.", f"Count 1 of the {groups}: {e}. Check the others: {e}."],
+             [f"Draw {k} circles.", f"Cross off 1 {thing[:-1]} and draw 1 dot in each circle. Do it again.", f"Stop when all {n} are crossed off. Count 1 circle: {e}."],
+             f"“{n} shared into {k} equal groups is {e} in each group.”", [SHARE(n, k), EQG(k, e)])
+
+
+def EQ(groups, thing="counters"):
+    same = len(set(groups)) == 1
+    return S([f"Put {', '.join(map(str, groups))} {thing} on {len(groups)} plates.", "Line each plate's things up in a row, side by side.",
+              "Are the rows the same length? " + ("Yes: equal." if same else "No: not equal.")],
+             ["Write the number under each plate: " + ", ".join(map(str, groups)) + ".", "Are all the numbers the same? " + ("Yes." if same else "No.")],
+             "“Equal means every group has the same number.”", [EQG(len(groups), groups[0]) if same else CNT(sum(groups))])
+
+
+cards = {
+    "prereq": [S(["Put a counter on each sweet.", "Slide each counter off as you count: 1 to 8."], ["Cross off each sweet as you count it.", "The last number is 8."],
+                 "“Touch each one once.”", [CNT(8, 4)]),
+               EQ([3, 3]),
+               S(["Show 4 fingers on one hand and 4 on the other.", "Count all the fingers: 8."], ["Draw 4 dots and 4 dots.", "Count all: 8."],
+                 "“Double 4 is 4 and 4 more: 8.”", [{"k": "fingers", "n": 8}, {"k": "tenframe", "count": 4, "count2": 4, "frames": 2}])],
+    "ido": [SH(8, 2, "sweets")],
+    "wedo": [SH(6, 3, "counters", "groups"), EQ([3, 2, 3], "apples"), SH(10, 5, "apples", "children"), SH(12, 2, "cookies")],
+    "youdo": [SH(4, 2, "cookies"), SH(6, 2, "stars"), EQ([5, 5]), EQ([2, 2, 2], "balls"), SH(9, 3, "stars", "groups"), SH(8, 4),
+              SH(20, 5, "balls", "boxes"),
+              S(["Put 6 and 4 counters on 2 plates.", "Line them up: 6 is longer. Not equal.", "Move 1 counter from the 6 to the 4: now 5 and 5."],
+                ["Write 6 and 4 under the plates: not the same.", "Share 10 fairly: draw 5 dots in each circle."],
+                "“6 and 4 are not equal. Equal is 5 in each.”", [SHARE(10, 2), CNT(10, 5)])],
+    "exit": [SH(12, 3), SH(15, 5)],
+}
+for sec, lst in cards.items():
+    assert len(lst) == len(L[sec]), (sec, len(lst), len(L[sec]))
+    for p, c in zip(L[sec], lst):
+        p["guide"] = p["guide"] + _gd(support=c)
+
+L["warm4_guides"] = [
+    _gd(intro="Count the cubes.", steps=["Touch each cube once.", "Say one number for each cube.", "Write 7."],
+        point="The last number we say tells how many.", ell="Frame: “There are 7 cubes.”", tier2="Count real cubes in a tower.",
+        watch="Counting a cube twice. Response: “Touch each one once.”", tools=[{"k": "counters", "n": 7}],
+        support=S(["Build a tower of 7 cubes.", "Take each cube off as you count it."], ["Put a dot on each cube as you count."], "“Touch, then say the number.”",
+                  [{"k": "tenframe", "count": 7}])),
+    _gd(intro="Find the square.", steps=["Look at each shape.", "Count the sides: 4 equal sides.", "Circle the square."],
+        point="A square has 4 straight sides, all the same length, and 4 corners.", ell="Frame: “This is a square. It has 4 sides.”",
+        tier2="Hold a real square block.", watch="Circling the triangle. Response: “Count the sides.”",
+        tools=[{"k": "shapes2d", "shapes": ["circle", "square", "triangle"]}],
+        support=S(["Feel a square, a circle and a triangle block.", "Count the sides of each."], ["Number the sides of the square: 1, 2, 3, 4."],
+                  "“A square has 4 sides the same.”", [{"k": "shapes2d", "shape": "square", "show": ["sides"]}])),
+    _gd(intro="Which number is greater: 15 or 18?", steps=["Find 15 and 18 on a number track.", "18 comes later.", "Circle 18."],
+        point="The number that comes later when we count is greater.", ell="Frame: “18 is greater than 15.”", tier2="Build both with cube towers.",
+        watch="Circling 15. Response: “Which comes later when we count?”", tools=[{"k": "compare", "a": 15, "b": 18}, {"k": "numbertrack", "from": 10, "to": 20}],
+        support=S(["Build towers of 15 and 18 cubes.", "Stand them side by side: 18 is taller."], ["Find 15 and 18 on a number track.", "18 is further along."],
+                  "“18 comes after 15, so 18 is greater.”", [{"k": "compare", "a": 15, "b": 18}])),
+    _gd(intro="What comes after 69?", steps=["Say 67, 68, 69.", "After 9 ones comes a new ten.", "Write 70."], point="After 69 comes 70: the next ten.",
+        ell="Frame: “After 69 comes 70.”", tier2="Point along a hundred square.", watch="Writing 610. Response: “6 tens and 10 ones is 7 tens: 70.”",
+        tools=[{"k": "hundred", "window": [61, 80], "hide": [70]}],
+        support=S(["Lay 6 bundles of 10 straws and 9 straws.", "Add 1 straw: 10 loose straws make a new bundle: 70."], ["On a hundred square, go to 69 and step to the next square: 70."],
+                  "“69, then the next ten: 70.”", [{"k": "bundles", "tens": 6, "ones": 9}])),
+]

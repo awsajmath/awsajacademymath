@@ -225,7 +225,7 @@ PWT = lambda w, parts: {"k": "partwhole", "whole": w, "parts": parts}
 upgrade(L, warm4=[
     W(big("63 − 28 ="), "35", "63 − 28 = ___", "Add and subtract", "fluency", calc=True),
     W(f'Subtract the fractions.{big(f"7/8 − 3/8 = {BOX}")}', "4/8", "7/8 − 3/8 = ___", "Fractions", "last week"),
-    W(f'Write the total.{vis(money_svg([1], [25], grade="Grade 3"))}{fr(f"QR {BOX}")}', "QR 1.25", "A QR 1 note and a 0.25 coin. Total = QR ___",
+    W(f'Write the total.{vis(money_svg([1], [25], grade="Grade 3"))}{fr(f"QR {BOX} and {BOX} dh")}', "QR 1 and 25 dh", "A QR 1 note and a 25 dh coin. Total = QR ___ and ___ dh",
       "Money", "last month"),
     W(f'Circle the longer length.{choices(["45 cm", "1 m"])}', "1 m", "Circle the longer length: 45 cm or 1 m.", "Measurement", "last term"),
 ], student_intro="In this lesson we will partition 3-digit numbers into hundreds, tens and ones.",

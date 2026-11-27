@@ -10,10 +10,10 @@ from defs._yb40 import tf_rows
 from defs._yb62 import b10_groups, gurl
 
 WARM4 = [
-    calc("4 × 8 =", "32", "Multiply", "fluency"),
-    calc("56 ÷ 8 =", "7", "Divide", "last week"),
+    calc("4 × 5 =", "20", "Multiply", "fluency"),
+    calc("30 ÷ 5 =", "6", "Divide", "last week"),
     Wm(big("10 tens = {B}"), "100", "10 tens = ___", "Place value", "last month"),
-    calc("150 + 70 =", "220", "Add", "last term"),
+    calc("56 + 30 =", "86", "Add", "last term"),
 ]
 
 L = dict(
@@ -67,7 +67,7 @@ L = dict(
     ],
 )
 L["student_intro"] = "In this lesson we will use a fact we know to multiply and divide tens."
-finish_warm(L, WARM4, "A multiplication chart for boxes 1 and 2; 10 ten rods for box 3; a hundred square or rods for box 4.")
+finish_warm(L, WARM4, "Count in 5s for boxes 1 and 2; 10 ten rods for box 3; a hundred square or rods for box 4.")
 
 L["guide_src"] = "Guide D · WRM Y3 · Spring · Block 1 · Step 2 · Related calculations"
 L["guide_url"] = gurl("G2", 4, 2)
@@ -76,7 +76,7 @@ L["guide"] = guide(
     dnm="say the unit: “2 tens”, “6 tens”. Never “add a zero”. Division works the same way: 14 tens ÷ 2 = 7 tens = 70.",
     model="Base 10 in equal groups: the same groups with ones cubes, then with ten rods.",
     avoid="“Add a zero” or “move the digits” (no reasoning). Hundreds facts (later).",
-    strands=["multiply (fluency)", "divide by 8 (last week)", "place value (last month)", "add (last term)"],
+    strands=["multiply (fluency)", "divide (last week)", "place value (last month)", "add (last term)"],
     checks=["6 tens = 60.", "4 × 3 = 12.", "15 ÷ 5 = 3."],
     gate="if “___ tens = ___” is not secure, practice with ten rods first: 4 tens = 40, 12 tens = 120.",
     vocab=[("related", "linked: one fact helps with another"), ("tens", "groups of 10"), ("10 times bigger", "each one becomes 10 of them")],
@@ -106,11 +106,11 @@ EG = lambda g, e: {"k": "equalgroups", "groups": g, "each": e}
 MC = {"k": "multchart"}
 attach(L, {
     "prereq": [
-        N("In this problem we count tens.", "6 tens is 60.", ["Count in 10s 6 times.", "Write 60."], "Frame: “6 tens = 60.”", "6 ten rods.", "Writing 6. Response: “Count in 10s.”",
+        N("In this problem we count tens.", "Each rod is 10, so 6 tens is 10 counted 6 times: 60.", ["Count in 10s 6 times.", "Write 60."], "Frame: “6 tens = 60.”", "6 ten rods.", "Writing 6. Response: “Count in 10s.”",
           tools=[BU(6)], stuck="Gate: if tens are not secure, practice with ten rods first."),
-        N("In this problem we multiply by 3.", "4 groups of 3: 12.", ["Count in 3s 4 times.", "Write 12."], "Frame: “4 × 3 = 12.”", "Counters.", "Writing 7. Response: “4 groups of 3.”",
+        N("In this problem we multiply by 3.", "4 × 3 means 4 equal groups of 3, so we count in 3s 4 times: 12.", ["Count in 3s 4 times.", "Write 12."], "Frame: “4 × 3 = 12.”", "Counters.", "Writing 7. Response: “4 groups of 3.”",
           tools=[EG(4, 3)]),
-        N("In this problem we divide by 5.", "15 in groups of 5: 3.", ["Count in 5s to 15.", "Count the 5s: 3."], "Frame: “15 ÷ 5 = 3.”", "Counters.", "Writing 5. Response: “How many 5s?”",
+        N("In this problem we divide by 5.", "15 ÷ 5 asks how many 5s make 15: 3 × 5 = 15, so 3.", ["Count in 5s to 15.", "Count the 5s: 3."], "Frame: “15 ÷ 5 = 3.”", "Counters.", "Writing 5. Response: “How many 5s?”",
           tools=[EG(3, 5)]),
     ],
     "ido": [
@@ -155,9 +155,81 @@ attach(L, {
           tell="“2 steps: multiply, then subtract.”", reveals="Solves a 2-step problem. Skip if overloaded.", tools=[{"k": "coins", "bills": [100, 100], "price": "120 dh"}]),
     ],
     "exit": [
-        N("In this problem we multiply tens.", "8 and 80.", ["4 × 2 = 8.", "8 tens = 80."], "Read the question aloud.", "Read aloud.", "Writing 8 twice. Note it.",
-          reveals="Uses a ones fact for a tens fact."),
-        N("In this problem we divide tens.", "40.", ["12 tens ÷ 3 = 4 tens."], "Read the question aloud.", "Read aloud.", "Writing 4. Note it.", reveals="Divides tens with a reason."),
+        N("In this problem we multiply tens.", "4 groups of 2 tens are 8 tens, because 4 × 2 = 8; 8 tens = 80.", ["4 × 2 = 8.", "8 tens = 80."], "Read the question aloud.", "Read aloud.", "Writing 8 twice. Note it.",
+          reveals="Uses a ones fact for a tens fact.", tools=[BU(8), EG(4, 2)]),
+        N("In this problem we divide tens.", "120 is 12 tens, and 12 ÷ 3 = 4, so 12 tens ÷ 3 = 4 tens = 40.", ["12 tens ÷ 3 = 4 tens."], "Read the question aloud.", "Read aloud.", "Writing 4. Note it.", reveals="Divides tens with a reason.", tools=[BU(12)]),
     ],
 })
+# ---------------------------------------------------------------- 26 Nov: support card on every problem + warm-up guides
+from lessons import _gd as _gd0
+
+
+def _S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _add_support(L, sup):
+    for sec, lst in sup.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, s in zip(L[sec], lst):
+            p["guide"] = p["guide"] + _gd0(support=s)
+
+
+def _mul(g, e):
+    return _S([f"Put {g} plates out. Put {e} cubes on each: {g * e} ones.", f"Swap every cube for a ten rod: {g} plates of {e} tens.", f"Count the rods: {g * e} tens = {g * e * 10}."],
+              [f"Draw {g} rings with {e} sticks (tens) in each.", f"Count in tens: {g * e} tens.", f"Write {g} × {e * 10} = {g * e * 10}."],
+              f"“I know {g} × {e} = {g * e}, so {g} × {e * 10} = {g * e * 10}.”", [EG(g, e), BU(g * e)])
+
+
+def _div(t, d):
+    return _S([f"Count out {t} ten rods: {t * 10}.", f"Share them onto {d} plates.", f"Each plate has {t // d} rods: {t // d * 10}."],
+              [f"Draw a bar of {t} tens split into {d} equal parts.", f"Each part is {t // d} tens."],
+              f"“{t} ÷ {d} = {t // d}, so {t} tens ÷ {d} = {t // d} tens.”", [BU(t), {"k": "barmodel", "mode": "share", "total": t * 10, "groups": d, "each": "?", "answer": t * 10 // d}])
+
+
+_add_support(L, {
+    "prereq": [
+        _S(["Lay out 6 ten rods.", "Count in 10s: 60."], ["Draw 6 sticks. Write 10, 20 ... 60 under them."], "“6 tens is 60.”", [BU(6)]),
+        _S(["Put 3 cubes on each of 4 plates.", "Count in 3s: 12."], ["Draw 4 rings with 3 dots each."], "“4 groups of 3 is 12.”", [EG(4, 3)]),
+        _S(["Count out 15 counters.", "Make groups of 5.", "Count the groups: 3."], ["Draw 15 dots in rows of 5: 3 rows."], "“How many 5s in 15?”", [EG(3, 5)]),
+    ],
+    "ido": [
+        _S(["Put 2 cubes on each of 3 plates.", "Count: 6 ones."], ["Draw 3 rings with 2 dots each."], "“3 groups of 2 ones are 6 ones.”", [EG(3, 2)]),
+        _mul(3, 2), _div(14, 2),
+    ],
+    "wedo": [_mul(4, 3),
+             _S(["Build 5 × 7 with ten rods: 5 plates of 7 rods = 35 tens = 350.", "Share the 35 rods onto 5 plates: 7 rods each, 70.", "Make plates of 7 rods: 5 plates, 50."],
+                ["Draw a fact triangle 5, 7, 35.", "Write “tens” on each: 5, 7 tens, 35 tens."], "“350 is 35 tens.”", [BU(35), MC]),
+             _S(["Put 2 ten rods on each of 3 plates.", "Count the rods: 6 tens. 6 tens is 60, not 6."], ["Draw 3 rings with 2 sticks each.", "Count in 10s: 60."], "“Is a rod 1 or 10?”", [EG(3, 2), BU(6)])],
+    "youdo": [_mul(2, 4), _mul(5, 2), _div(8, 2), _mul(6, 3),
+              _S(["Put 8 rods on each of 4 plates.", "Count: 32 tens = 320."], ["Draw 4 rings with 8 sticks each.", "32 tens is 320."], "“4 × 8 tens = 32 tens.”", [EG(4, 8), BU(32)]),
+              _S(["Make 210 as 21 ten rods. Share them onto 3 plates: 7 rods each, 70.", "Make 240 as 24 ten rods. Share them onto 6 plates: 4 rods each, 40."],
+                 ["Bar of 21 tens in 3 parts: 7 tens each.", "Bar of 24 tens in 6 parts: 4 tens each."], "“Find the ones fact first.”", [BU(21), BU(24)]),
+              _S(["Build 4 × 90: 4 plates of 9 rods = 36 tens = 360: true.", "Share 12 rods onto 4 plates: 3 rods = 30, not 3: false.", "6 plates of 3 rods and 3 plates of 6 rods: both 18 tens: true."],
+                 ["Write each in tens: 36 tens, 12 tens ÷ 4 = 3 tens, 18 tens = 18 tens."], "“Say each one in tens.”", [BU(36), BU(12), BU(18)]),
+              _S(["Put 3 ten-dirham coins (30 dh) in each of 4 boxes: 120 dh.", "Pay with 200 dh: count on from 120 to 200: 80."],
+                 ["Bar 1: 4 parts of 30 = 120.", "Bar 2: 200 split into 120 and ?: 80."], "“First the cost. Then the change.”",
+                 [{"k": "barmodel", "mode": "equal", "groups": 4, "each": 30, "total": "?", "unit": "dirhams", "answer": 120},
+                  {"k": "barmodel", "mode": "partwhole", "whole": 200, "parts": [120, "?"], "unit": "dirhams", "answer": 80}])],
+    "exit": [_mul(4, 2), _div(12, 3)],
+})
+
+L["warm4_guides"] = [
+    _gd0(intro="Box 1: we multiply 4 by 5.", steps=["4 × 5 is 4 groups of 5.", "Count in 5s: 5, 10, 15, 20."], point="4 groups of 5: count in 5s 4 times.", ell="Frame: “4 groups of 5 is ___.”",
+         tier2="Use 4 hands.", watch="Writing 9. Response: “× means groups.”", tools=[EG(4, 5)],
+         support=_S(["Make 4 towers of 5 cubes.", "Count in 5s: 20."], ["Draw 4 rings of 5 dots."], "“4 fives is 20.”", [EG(4, 5)])),
+    _gd0(intro="Box 2: we divide 30 by 5.", steps=["How many 5s make 30?", "Count in 5s: 5, 10 ... 30.", "6 fives."], point="30 ÷ 5 asks how many groups of 5 make 30: 6 × 5 = 30.", ell="Frame: “30 ÷ 5 = ___.”",
+         tier2="Count in 5s on fingers.", watch="Writing 5. Response: “How many groups?”", tools=[EG(6, 5)],
+         support=_S(["Count out 30 counters.", "Make groups of 5.", "Count the groups: 6."], ["Number line 0 to 30 in jumps of 5: 6 jumps."], "“How many 5s in 30?”",
+                    [{"k": "numberline", "from": 0, "to": 30, "step": 5, "labels": "all", "jumps": [[5 * i, 5 * i + 5, "+5"] for i in range(6)]}])),
+    _gd0(intro="Box 3: we count 10 tens.", steps=["Count in 10s: 10, 20 ... 100.", "Write 100."], point="10 tens make 1 hundred: 100.", ell="Frame: “10 tens = 100.”",
+         tier2="Lay 10 rods on a flat.", watch="Writing 10. Response: “Count in 10s.”", tools=[BU(10)],
+         support=_S(["Lay 10 ten rods side by side.", "Put a hundreds flat next to them: the same size."], ["Draw 10 sticks. Count in 10s to 100."], "“10 tens is 1 hundred.”", [BU(10)])),
+    _gd0(intro="Box 4: we add 30 to 56.", steps=["56 and 3 tens.", "66, 76, 86."], point="30 is 3 tens, so only the tens change: 5 tens + 3 tens = 8 tens.", ell="Frame: “56 + 30 = ___.”",
+         tier2="Use a hundred square.", watch="Writing 59. Response: “30 is 3 tens.”", tools=[{"k": "hundred", "shade": [56, 66, 76, 86]}],
+         support=_S(["Make 56 with 5 rods and 6 cubes.", "Add 3 rods: 86."], ["Hundred square: start at 56, go down 3 rows."], "“Add the tens.”", [{"k": "hundred", "shade": [56, 66, 76, 86]}])),
+]
+
 finish36(L)

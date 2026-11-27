@@ -42,8 +42,8 @@ L = dict(
     warm4=[
         dict(q=big("4 × 9 ="), a="36", slide="4 × 9 = ___", strand="Multiply", when="fluency", calc=True),
         dict(q=big("503 − 10 ="), a="493", slide="503 − 10 = ___", strand="Place value", when="last month", calc=True),
-        dict(q=f'Count the money.<div class="vis">{money_svg([1], [50, 25, 10], grade="Grade 3")}</div>{big(f"QR {BOX}")}', a="QR 1.85",
-             slide="Count the money: QR 1, 0.50, 0.25 and 0.10.", strand="Money", when="last term"),
+        dict(q=f'Count the money.<div class="vis">{money_svg([1], [50, 25, 10], grade="Grade 3")}</div>{big(f"QR {BOX} and {BOX} dh")}', a="QR 1 and 85 dh",
+             slide="Count the money: QR 1, 50 dh, 25 dh and 10 dh. QR ___ and ___ dh", strand="Money", when="last term"),
         dict(q=f'Write the time.<div class="vis">{clock(6, 40, r=70)}</div>{big(f"{BOX} : {BOX}")}', a="6:40",
              slide="What time does the clock show?", strand="Time", when="last term"),
     ],

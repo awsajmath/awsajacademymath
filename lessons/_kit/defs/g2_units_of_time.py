@@ -14,10 +14,10 @@ U3 = ["seconds", "minutes", "hours"]
 ORD = fr("{B} , {B} , {B}")
 
 WARM4 = [
-    calc("60 + 60 =", "120", "Addition", "fluency"),
+    calc("60 + 30 =", "90", "Addition", "fluency"),
     Wm(wq("Write the time.", clk(4, 25, r=80)) + big("{B} minutes") + big("past 4"), "25 minutes past 4", "Write the time. The clock shows 25 minutes past 4.", "Time", "last month"),
-    Wm(big("1 day =") + big("{B} hours"), "24", "1 day = ___ hours", "Time", "last week"),
-    calc("6 × 4 =", "24", "Multiplication", "last term"),
+    Wm(big("Half of 20 = {B}"), "10", "Half of 20 = ___", "Halves", "last week"),
+    calc("6 × 5 =", "30", "Multiplication", "last term"),
 ]
 
 L = dict(
@@ -53,7 +53,7 @@ L = dict(
              notes="A night of sleep is long. 9 minutes is too short. 9 hours fits."),
         dict(prompt="Compare. Write <, > or =.", svg=cmpcards("100 minutes", "1 hour"), work="", a=">",
              notes="1 hour = 60 minutes. 100 minutes > 60 minutes, so 100 minutes > 1 hour."),
-        dict(prompt="Is Tiny correct? Circle true or false. Explain why.",
+        dict(prompt="Is Tiny correct? Circle True or False. Explain why.",
              svg=speech("Tiny", "59 seconds is longer than 1 minute, because 59 is greater than 1.", w=600, fs=30),
              work=TF + fr("because") + lines(1), a="False. 1 minute = 60 seconds. 59 seconds is shorter than 60 seconds.",
              notes="Convert: 1 minute = 60 seconds. 59 < 60. Tiny is wrong: Tiny compared the numbers, not the times."),
@@ -64,14 +64,14 @@ L = dict(
     youdo=[
         dict(stars=1, prompt="It takes 5 ___ to have a shower. Circle the unit.", work=choices(U3), a="minutes"),
         dict(stars=1, prompt="Compare. Write <, > or =.", svg=cmpcards("1 day", "20 hours"), work="", a=">"),
-        dict(stars=1, prompt="Which takes longer? Circle it.", svg=acts2(["eat a grape", "cook dinner"]), work="", a="cook dinner"),
+        dict(stars=1, prompt="Circle the activity that takes longer.", svg=acts2(["eat a grape", "cook dinner"]), work="", a="cook dinner"),
         dict(stars=2, prompt="Compare. Write <, > or =.", svg=cmpcards("2 minutes", "120 seconds"), work="", a="="),
-        dict(stars=2, prompt="Which is the longest time? Circle it.", work=choices(["50 minutes", "1 hour", "100 seconds", "1 minute"]), a="1 hour"),
+        dict(stars=2, prompt="Circle the longest time.", work=choices(["50 minutes", "1 hour", "100 seconds", "1 minute"]), a="1 hour"),
         dict(stars=2, prompt="Order the times. Start with the shortest. Write the letters.", svg=tcards(["1 hour", "100 minutes", "60 seconds"]),
              work=ORD, a="C, A, B"),
         dict(stars=3, prompt="Omar runs a race in 92 seconds. Jo runs it in 1 minute and 10 seconds. 1. Who wins? 2. How many seconds faster?",
              work=fr("{B} wins.") + fr("{B} seconds faster"), a="Jo wins. 22 seconds faster.", multistep=True),
-        dict(stars=3, prompt="True or false? 3 days is longer than 70 hours. Explain why.",
+        dict(stars=3, prompt="3 days is longer than 70 hours. Circle True or False. Explain why.",
              work=TF + fr("because") + lines(1), a="True. 3 days = 24 + 24 + 24 = 72 hours. 72 > 70."),
     ],
     exit=[
@@ -81,7 +81,7 @@ L = dict(
     ],
 )
 L["student_intro"] = "In this lesson we will choose a unit of time. We will compare and order times."
-finish_warm(L, WARM4, "Use rods for 60 + 60; use a clock with gears for box 2; count in 4s on a number line for 6 × 4.")
+finish_warm(L, WARM4, "Use rods for 60 + 30; use a clock with gears for box 2; share 20 counters onto 2 plates for box 3; count in 5s for 6 × 5.")
 
 L["guide_src"] = "Guide D · WRM Y3 · Summer · Block 3 · Step 11 · Units of time"
 L["guide_url"] = "https://drive.google.com/file/d/1QeeXodblzoX4Cd0Yu9PKPtaHInFeX3eT/view"
@@ -90,7 +90,7 @@ L["guide"] = guide(
     dnm="always say the unit with the number (45 seconds, not 45). A bigger number can be a shorter time: 24 minutes is shorter than 1 hour.",
     model="The unit ladder: 1 second, 1 minute (60 seconds), 1 hour (60 minutes), 1 day (24 hours), 1 week (7 days). A stopwatch and a clock make the lengths real.",
     avoid="Comparing the numbers without the units. Ordering mixed units without converting. Thinking the longest time wins a race.",
-    strands=["addition (fluency)", "time (last month)", "time (last week)", "multiplication (last term)"],
+    strands=["addition (fluency)", "time (last month)", "halves (last week)", "multiplication (last term)"],
     checks=["1 minute = 60 seconds.", "2 minutes = 120 seconds.", "1 hour is longer than 1 minute."],
     gate="if the time facts (60 seconds, 60 minutes, 24 hours, 7 days) are not secure, build the ladder together and run the TA pre-teach (time 5 jumps on a stopwatch) first.",
     vocab=[("minute", "60 seconds"), ("hour", "60 minutes"), ("convert", "change to the same unit")],
@@ -198,3 +198,75 @@ attach(L, {
           "Writing A, B, C (orders 2, 90, 100). Note it for tomorrow.", reveals="Orders by converting to one unit."),
     ],
 })
+
+# ---------- 26 Nov: visual / concrete support card on every problem; warm-up guides (def-only) ----------
+from lessons import _gd as _G26  # noqa: E402
+
+
+def _S(c, v, s, t):
+    return _G26(support=dict(concrete=c, visual=v, say=s, tools=t))
+
+
+def _add_support(L, cards):
+    for k, lst in cards.items():
+        assert len(lst) == len(L[k]), (L["id"], k, len(lst), len(L[k]))
+        for p, c in zip(L[k], lst):
+            p["guide"] = p.get("guide", "") + c
+
+
+UNIT = lambda act, n, unit, say: _S([f"Act it out: {act} while a timer runs.", "Is it quick (seconds), longer (minutes) or long (hours)?", f"{n} {unit} fits."],
+                                    ["Point to the unit ladder: seconds, minutes, hours.", f"Put {act} on the right step."], say, [TM])
+CMP = lambda big_, small, pair, rows, say: _S([f"Find both on the unit ladder cards.", f"Convert {big_} to the same unit as {small}.", "Compare the numbers now."],
+                                              ["Draw 2 bars in the same unit.", "The longer bar is the longer time."], say, [CV(pair, rows)])
+ORDR = lambda cards, pair, rows, secs, ans: _S(["Write the same unit under each card.", "Line the cards up from shortest to longest."],
+                                               [f"Mark each time on a number line: {', '.join(map(str, secs))}.", f"Read them left to right: {ans}."], "“Convert first. Then order.”",
+                                               [CV(pair, rows), NL(0, max(secs) + 20 - max(secs) % 20, 20)])
+_add_support(L, {
+    "prereq": [
+        _S(["Watch a timer run for 1 minute.", "Count the seconds: 60."], ["Draw a number line 0 to 60 in 10s.", "60 seconds is 1 minute."], "“1 minute is 60 seconds.”", [TM, CV("min-s", [1])]),
+        _S(["Run the timer for 1 minute, then 1 more.", "60 + 60 = 120 seconds."], ["Draw 2 jumps of 60.", "Read the end: 120."], "“2 lots of 60.”", [NL(0, 120, 20, [[0, 60, "+60"], [60, 120, "+60"]])]),
+        _S(["Watch the minute hand go all the way round: 1 hour.", "Watch the second hand go round: 1 minute."], ["Find both on the unit ladder.", "1 hour is 60 minutes."], "“1 hour is much longer.”",
+           [CL("8:00"), CV("h-min", [1])]),
+    ],
+    "ido": [UNIT("write your name", 30, "seconds", "“Writing a name is quick: seconds.”"),
+            CMP("1 hour", "24 minutes", "h-min", [1], "“1 hour is 60 minutes. 60 is more than 24.”"),
+            ORDR(["1 minute", "90 seconds", "45 seconds"], "min-s", [1], [60, 90, 45], "C, A, B")],
+    "wedo": [UNIT("sleep at night", 9, "hours", "“A night of sleep is long: hours.”"),
+             CMP("1 hour", "100 minutes", "h-min", [1], "“1 hour is 60 minutes. 100 is more than 60.”"),
+             _S(["Run a timer to 59 seconds, then to 60.", "59 stops first: it is shorter."], ["Draw a number line 0 to 60.", "Mark 59 and 60."], "“Tiny compared numbers, not times.”",
+                [CV("min-s", [1]), NL(0, 60, 10)]),
+             ORDR(["2 minutes", "100 seconds", "1 minute"], "min-s", [1, 2], [120, 100, 60], "C, B, A")],
+    "youdo": [UNIT("have a shower", 5, "minutes", "“A shower takes a few minutes.”"),
+              CMP("1 day", "20 hours", "d-h", [1], "“1 day is 24 hours. 24 is more than 20.”"),
+              _S(["Act out eating a grape: count the seconds.", "Talk about cooking dinner: about an hour."], ["Put both on the unit ladder: seconds and hours."], "“Which takes more time?”", [TM]),
+              CMP("2 minutes", "120 seconds", "min-s", [1, 2], "“2 minutes is 120 seconds: the same.”"),
+              _S(["Write each card in minutes.", "1 hour = 60 minutes; 100 seconds is less than 2 minutes."], ["Draw 4 bars in minutes.", "The longest bar: 1 hour."], "“Seconds are small units.”",
+                 [CV("h-min", [1]), CV("min-s", [1, 2])]),
+              _S(["Write each card in minutes: 60, 100, 1.", "Line them up: shortest first."], ["Mark 1, 60 and 100 minutes on a number line.", "Read left to right: C, A, B."], "“Convert first. Then order.”",
+                 [CV("h-min", [1]), NL(0, 100, 10)]),
+              _S(["Jo: 1 minute and 10 seconds = 70 seconds.", "Line up 70 and 92 counters: Jo is shorter, so Jo wins.", "Count the extra: 22."],
+                 ["Draw a number line 70 to 92.", "Jump: 22."], "“In a race, less time wins.”", [CV("min-s", [1]), NL(70, 92, 2, [[70, 92, "+22"]])]),
+              _S(["Lay out 3 day cards: 24 hours each.", "24 + 24 + 24 = 72."], ["Draw 3 jumps of 24.", "72 is more than 70."], "“Convert days to hours.”",
+                 [CV("d-h", [1, 2, 3]), NL(0, 80, 8, [[0, 24, "+24"], [24, 48, "+24"], [48, 72, "+24"]])])],
+    "exit": [UNIT("do 5 star jumps", 10, "seconds", "“Star jumps are quick: seconds.”"),
+             ORDR(["2 minutes", "90 seconds", "100 seconds"], "min-s", [1, 2], [120, 90, 100], "B, C, A")],
+})
+
+L["warm4_guides"] = [
+    _G26(intro="In this box we add 60 and 30.", steps=["60 is 6 tens. 30 is 3 tens.", "6 tens + 3 tens = 9 tens.", "Write 90."], point="We add tens like ones: 6 + 3 = 9, so 9 tens.",
+         ell="Frame: “60 and 30 make 90.”", tier2="6 rods and 3 rods.", watch="Writing 9. Response: “9 tens is 90.”", tools=[{"k": "bundles", "tens": 9, "ones": 0}],
+         support=dict(concrete=["Lay out 6 rods, then 3 more.", "Count in 10s: 90."], visual=["Draw a number line in 10s.", "Jump 30 from 60."], say="“6 tens and 3 tens make 9 tens.”",
+                      tools=[NL(0, 100, 10, [[60, 90, "+30"]])])),
+    _G26(intro="In this box we read the time.", steps=["The long hand is on 5: count 5s to 25.", "The short hand is past 4.", "Write 25 minutes past 4."], point="The long hand counts minutes in 5s from the 12.",
+         ell="Frame: “It is 25 minutes past 4.”", tier2="A geared clock.", watch="Writing 5 minutes past 4. Response: “Count the 5s.”", tools=[CL("4:25")],
+         support=dict(concrete=["Set a geared clock to 4:00.", "Turn the long hand to 5, counting 5s: 25."], visual=["Write 5, 10, 15, 20, 25 round the face."], say="“Count the 5s to the long hand.”",
+                      tools=[{"k": "clock", "time": "4:00", "to": "4:25"}])),
+    _G26(intro="In this box we find half of 20.", steps=["Share 20 into 2 equal groups.", "10 in each.", "Write 10."], point="Half means 2 equal parts: 10 and 10 make 20.",
+         ell="Frame: “Half of 20 is 10.”", tier2="20 counters on 2 plates.", watch="Writing 40 (double). Response: “Half is smaller.”", tools=[{"k": "equalgroups", "groups": 2, "each": 10}],
+         support=dict(concrete=["Deal 20 counters onto 2 plates.", "Count 1 plate: 10."], visual=["Draw a bar of 20 in 2 equal parts.", "10 in each."], say="“Half: 2 equal parts.”",
+                      tools=[{"k": "barmodel", "mode": "share", "total": 20, "groups": 2, "each": "?"}])),
+    _G26(intro="In this box we multiply 6 by 5.", steps=["Count in 5s 6 times.", "5, 10 ... 30.", "Write 30."], point="6 × 5 is 6 groups of 5: 30.",
+         ell="Frame: “6 fives are 30.”", tier2="Count the 5s on a clock face.", watch="Writing 11 (added). Response: “× means groups of.”", tools=[{"k": "equalgroups", "groups": 6, "each": 5}],
+         support=dict(concrete=["Make 6 towers of 5 cubes.", "Count in 5s: 30."], visual=["Draw 6 jumps of 5.", "Read the end: 30."], say="“6 groups of 5 is 30.”",
+                      tools=[NL(0, 30, 5, [[5 * i, 5 * i + 5, "5"] for i in range(6)])])),
+]

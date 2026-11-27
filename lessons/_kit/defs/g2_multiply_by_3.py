@@ -30,7 +30,7 @@ L = dict(
     warm_domains=["Subtract", "Place value", "Money", "Time"],
     prereq=[
         dict(q='Count in 3s.' + eq("6, 9, {B}"), a="12", slide="Count in 3s: 6, 9, ___"),
-        dict(q=f'Count the groups of 3.<div class="vis">{groups(4, 3, r=8)}</div>' + eq("{B}"), a="4", slide="How many groups of 3?"),
+        dict(q=f'Count the groups of 3.<div class="vis">{groups(4, 3, r=12)}</div>' + eq("{B}"), a="4", slide="How many groups of 3?"),
         dict(q='Find the total.' + eq("3 + 3 + 3 = {B}"), a="9", slide="Find the total. 3 + 3 + 3 = ___", calc=False),
     ],
     intro=dict(
@@ -40,16 +40,16 @@ L = dict(
         stem="There are ___ equal groups of 3. ___ × 3 = ___.",
     ),
     ido=[
-        dict(prompt="How many altogether?", wide=True, svg=groups(5, 3, r=12, color=RED),
+        dict(prompt="Find how many altogether.", wide=True, svg=groups(5, 3, r=12, color=RED),
              work=frame(f'{BOX} groups of 3') + frame(f'3 + 3 + 3 + 3 + 3 = {BOX}') + frame(f'{BOX} × 3 = {BOX}'),
              a="5 groups of 3. 3 + 3 + 3 + 3 + 3 = 15. 5 × 3 = 15",
              notes="DO: Touch each plate. ASK: 'How many plates? How many on each plate?' SAY: 'There are 5 equal groups of 3.' Count in 3s: 3, 6, 9, 12, 15. Write the addition, then SAY: '5 groups of 3. 5 × 3 = 15.' ASK: 'Is the answer 5?' (No, 5 is the number of groups.)"),
-        dict(prompt="3 × 3 three ways.", wide=True, svg=roomy(THREE_WAYS),
+        dict(prompt="Show 3 × 3 three ways.", wide=True, svg=roomy(THREE_WAYS),
              work=frame(f'3 × 3 = {BOX}'), a="3 × 3 = 9",
              notes="DO: Point to each row of the array: '3, 6, 9.' Then the number line: 'Each jump is 3. 3 jumps: 3, 6, 9.' Then the bar: '3 parts of 3 make 9.' SAY: 'Three pictures, one fact: 3 × 3 = 9.'"),
     ],
     wedo=[
-        dict(prompt="8 boxes. 3 counters in each box. How many counters?", svg=groups(8, 3, r=9, per_row=4, shape="box", color=GRN),
+        dict(prompt="8 boxes. 3 counters in each box. Find how many counters.", svg=groups(8, 3, r=9, per_row=4, shape="box", color=GRN),
              work=sent(3), a="8 groups of 3. 8 × 3 = 24",
              notes="ASK: 'How many groups? How many in each?' Count in 3s together, touching each box: 3, 6 … 24. Partners say: 'There are 8 equal groups of 3. 8 × 3 = 24.'"),
         dict(prompt="Write two multiplication sentences for the array.", svg=array(5, 3, r=11, gap=30),
@@ -64,7 +64,7 @@ L = dict(
     ],
     youdo=[
         dict(stars=1, prompt="Complete.", svg=groups(2, 3, r=11, color=YEL), work=sent(3), a="2 groups of 3. 2 × 3 = 6"),
-        dict(stars=1, prompt="Count in 3s. Fill in the missing numbers.", svg=track4(["3", "6", "", "12", "", "", "21", ""], per_row=4),
+        dict(stars=1, prompt="Count in 3s. Write the missing numbers.", svg=track4(["3", "6", "", "12", "", "", "21", ""], per_row=4),
              work="", a="9, 15, 18, 24"),
         dict(stars=1, prompt="Write the addition and the multiplication.", svg=groups(3, 3, r=11, color=RED),
              work=frame(f'3 + 3 + 3 = {BOX}') + frame(f'{BOX} × 3 = {BOX}'), a="3 + 3 + 3 = 9. 3 × 3 = 9"),
@@ -74,7 +74,7 @@ L = dict(
              work=frame(f'10 × 3 = {BOX}'), a="9, 15, 21, 30. 10 × 3 = 30"),
         dict(stars=2, prompt="Draw 6 equal groups of 3.", svg=draw_box(340, 140).replace('<svg ', '<svg data-write="1" ', 1),
              work=frame(f'{BOX} × 3 = 18'), a="3 + 3 + 3 + 3 + 3 + 3 = 18. 6 × 3 = 18"),
-        dict(stars=3, prompt="Dora says 6 groups of 3 is 6 more than 5 groups of 3. Is Dora correct?",
+        dict(stars=3, prompt="Dora says 6 groups of 3 is 6 more than 5 groups of 3. Is Dora correct? Circle Yes or No.",
              svg=svg.speech("Dora", "6 groups of 3 is 6 more|than 5 groups of 3.", 230),
              work=yes_no() + frame(f'It is {BOX} more.'), a="No. It is 3 more (15, then 18)"),
         dict(stars=3, prompt="Use 10 × 3 = 30 to find 12 × 3.", svg=label(bar(3, 12, '', w=420), "10 × 3 = 30, then 2 more 3s", 22),
@@ -84,7 +84,7 @@ L = dict(
         dict(wide=True, prompt="There are 4 equal groups of 3. Write the addition and the multiplication.",
              svg=groups(4, 3, r=11), work=frame(f'3 + 3 + 3 + 3 = {BOX}') + frame(f'{BOX} × 3 = {BOX}'),
              a="3 + 3 + 3 + 3 = 12 · 4 × 3 = 12"),
-        dict(wide=True, prompt="Count in 3s: 0, 3, 6, ___, ___, ___, ___. Then finish 6 × 3.",
+        dict(wide=True, prompt="Count in 3s. Write the missing numbers. Then complete 6 × 3.",
              svg=jumps(3, 6, blanks={3, 4, 5, 6}, unit=56), work=frame(f'6 × 3 = {BOX}'),
              a="9, 12, 15, 18 · 6 × 3 = 18"),
     ],
@@ -239,7 +239,7 @@ for p, g in zip(L["exit"], [
 
 L["warm4"] = [
     W(calc("50 − 20"), "30", "50 − 20 = ___", "Subtract", "fluency", calc=True),
-    W(f'Write the number.<div class="vis">{shown(pv3(1, 4, 9, r=15))}</div>' + eq("{B}"), "149", "Write the number: 1 hundred, 4 tens, 9 ones. ___", "Place value", "last week"),
+    W(f'Write the number.<div class="vis">{shown(pv3(1, 4, 9, r=22))}</div>' + eq("{B}"), "149", "Write the number: 1 hundred, 4 tens, 9 ones. ___", "Place value", "last week"),
     W(f'Count the money.<div class="vis">{coins_svg([25, 10, 10, 10], grade="Grade 2")}</div>' + eq("{B} dirhams"), "55 dirhams",
       "Count the money: 25 dh, 10 dh, 10 dh, 10 dh. ___ dirhams", "Money", "last month"),
     W(f'Write the time.<div class="vis">{svg.clock(5, 30)}</div>' + picks("half past 5", "5 o’clock"), "half past 5", "Write the time. Half past 5 or 5 o’clock?", "Time", "last term"),
@@ -278,3 +278,71 @@ upgrade(L, {
         ("In this problem we count in 3s to find 6 × 3.", None, [{"k": "numberline", "from": 0, "to": 18, "step": 3, "labels": [0, 3, 6]}]),
     ],
 })
+
+# ---------- 26 Nov: visual / concrete support card on every problem; warm-up guides (def-only) ----------
+from lessons import _gd as _G26  # noqa: E402
+
+
+def _S(c, v, s, t):
+    return _G26(support=dict(concrete=c, visual=v, say=s, tools=t))
+
+
+def _add_support(L, cards):
+    for k, lst in cards.items():
+        assert len(lst) == len(L[k]), (L["id"], k, len(lst), len(L[k]))
+        for p, c in zip(L[k], lst):
+            p["guide"] = p.get("guide", "") + c
+
+
+J3 = lambda n: {"k": "numberline", "from": 0, "to": 3 * n, "step": 3, "labels": "all", "jumps": [[3 * i, 3 * i + 3, "+3"] for i in range(n)]}
+EGS = lambda n: {"k": "equalgroups", "groups": n, "each": 3, "total": "?", "answer": 3 * n}
+GR = lambda n: _S([f"Put 3 counters on each of {n} plates.", f"Touch each plate and count in 3s: {', '.join(str(3 * i) for i in range(1, n + 1))}."],
+                  [f"Draw {n} jumps of 3 on a number line.", f"Read the end: {3 * n}."], f"“{n} groups of 3 is {3 * n}. {n} × 3 = {3 * n}.”", [EGS(n), J3(n)])
+_add_support(L, {
+    "prereq": [
+        _S(["Build towers of 3 cubes.", "Count in 3s: 3, 6, 9, 12."], ["Draw jumps of 3 on a number line.", "Write the next number: 12."], "“Each jump is 3.”", [J3(4)]),
+        _S(["Put 3 counters on each of 4 plates.", "Count the plates: 4."], ["Draw 4 circles with 3 dots.", "Count the circles."], "“Count the groups, not the counters.”", [{"k": "equalgroups", "groups": 4, "each": 3}]),
+        _S(["Make 3 towers of 3 cubes.", "Count all: 9."], ["Draw 3 jumps of 3.", "Read the end: 9."], "“Three 3s is 9.”", [EGS(3), J3(3)]),
+    ],
+    "ido": [GR(5),
+            _S(["Build 3 rows of 3 counters.", "Hop 3 jumps of 3 on a floor line.", "Lay 3 rods of 3 cubes in a bar."], ["Draw an array, a number line and a bar.", "All 3 show 9."],
+               "“Three pictures, one fact: 3 × 3 = 9.”", [{"k": "array", "rows": 3, "cols": 3, "showTotal": True}, J3(3)])],
+    "wedo": [GR(8),
+             _S(["Build 5 rows of 3 counters.", "Turn the mat: 3 rows of 5.", "Count both: 15."], ["Draw the array.", "Ring the rows, then the columns."], "“Same counters, same total.”",
+                [{"k": "array", "rows": 5, "cols": 3, "showTotal": True}]),
+             _S(["Hop a counter along a floor line in 3s.", "Say each number: 3, 6 ... 27."], ["Draw 9 jumps of 3.", "Write each number under its jump."], "“9 jumps of 3 is 27.”", [J3(9)]),
+             _S(["Build 5 towers of 3: 15.", "Add 1 more tower of 3.", "15 + 3 = 18."], ["Draw 5 columns of 3 and 1 more column.", "15 and 3 more: 18."], "“1 more group is 3 more.”",
+                [{"k": "array", "rows": 3, "cols": 6, "split": 5}, EGS(6)])],
+    "youdo": [GR(2),
+              _S(["Hop a counter along a number track in 3s.", "Say each number: 3, 6, 9 ... 24."], ["Draw jumps of 3.", "Write the missing numbers: 9, 15, 18, 24."], "“Every step is 3.”", [J3(8)]),
+              GR(3),
+              _S(["Lay 7 strips of 3 cubes end to end.", "Count in 3s: 21."], ["Draw a bar of 7 parts, 3 in each.", "Write 7 × 3 = 21 and 3 × 7 = 21."], "“7 parts of 3 is 21.”",
+                 [{"k": "barmodel", "mode": "equal", "groups": 7, "each": 3, "total": "?", "answer": 21}, J3(7)]),
+              _S(["Hop a counter in 3s from 0.", "Count 10 hops: 30."], ["Draw 10 jumps of 3.", "Fill the boxes: 9, 15, 21, 30."], "“10 jumps of 3 is 30.”", [J3(10)]),
+              _S(["Put 3 counters on each of 6 plates.", "Count in 3s: 18."], ["Draw 6 circles with 3 dots in each.", "Count in 3s."], "“6 groups of 3 is 18.”", [EGS(6)]),
+              _S(["Build 5 groups of 3: 15.", "Add 1 more group: 18.", "How many more? 3, not 6."], ["Draw 5 columns of 3, then 1 more.", "The new column has 3."], "“One more group of 3 is 3 more.”",
+                 [{"k": "array", "rows": 3, "cols": 6, "split": 5}]),
+              _S(["Build 10 towers of 3: 30.", "Add 2 more towers: 6 more.", "30 + 6 = 36."], ["Draw a bar of 12 parts of 3.", "Ring 10 parts: 30. 2 more: 6."], "“Use 10 × 3. Add 2 more 3s.”",
+                 [{"k": "array", "rows": 3, "cols": 12, "split": 10}, {"k": "barmodel", "mode": "equal", "groups": 12, "each": 3, "total": "?", "answer": 36}])],
+    "exit": [GR(4),
+             _S(["Hop in 3s on a floor line: 0, 3, 6 ... 18.", "Count the hops: 6."], ["Draw 6 jumps of 3.", "Write 9, 12, 15, 18."], "“6 jumps of 3 is 18.”", [J3(6)])],
+})
+
+L["warm4_guides"] = [
+    _G26(intro="In this box we subtract 20 from 50.", steps=["50 is 5 tens.", "Take away 2 tens.", "3 tens: 30."], point="We subtract tens like ones: 5 − 2 = 3, so 5 tens − 2 tens = 3 tens.",
+         ell="Frame: “50 take away 20 is 30.”", tier2="5 ten rods.", watch="Writing 3. Response: “3 tens is 30.”", tools=[{"k": "bundles", "tens": 5, "ones": 0}],
+         support=dict(concrete=["Lay out 5 ten rods.", "Take 2 away.", "Count in 10s: 30."], visual=["Draw a number line in 10s.", "Jump back 2 tens from 50."], say="“5 tens take away 2 tens.”",
+                      tools=[{"k": "numberline", "from": 0, "to": 60, "step": 10, "labels": "all", "jumps": [[50, 40, "−10"], [40, 30, "−10"]]}])),
+    _G26(intro="In this box we write a 3-digit number.", steps=["Count the hundreds: 1.", "Count the tens: 4.", "Count the ones: 9.", "Write 149."], point="Each place shows how many: 1 hundred, 4 tens, 9 ones make 149.",
+         ell="Frame: “1 hundred, 4 tens, 9 ones is 149.”", tier2="Build it with base 10.", watch="Writing 1,409 or 14. Response: “1 digit for each place.”", tools=[{"k": "pvchart", "digits": 149}],
+         support=dict(concrete=["Build 1 flat, 4 rods, 9 cubes.", "Count: 100, 110 ... 140, then 141 ... 149."], visual=["Draw a place value chart.", "Write 1, 4, 9 in H, T, O."], say="“Hundreds, tens, ones.”",
+                      tools=[{"k": "pvchart", "cols": ["H", "T", "O"], "digits": 149}])),
+    _G26(intro="In this box we count dirham coins.", steps=["Start with 25.", "Count on in 10s: 35, 45, 55.", "Write 55."], point="Count on from the biggest coin, then in 10s.",
+         ell="Frame: “There are 55 dirhams.”", tier2="Paper coins to touch.", watch="Writing 4 (counts coins). Response: “Read each coin.”", tools=[{"k": "coins", "coins": [25, 10, 10, 10]}],
+         support=dict(concrete=["Lay out 25 dh and three 10 dh.", "Touch and count on: 25, 35, 45, 55."], visual=["Draw a number line from 25.", "Jump 10 three times."], say="“Count on from the biggest coin.”",
+                      tools=[{"k": "numberline", "from": 20, "to": 60, "step": 5, "labels": "all", "jumps": [[25, 35, "+10"], [35, 45, "+10"], [45, 55, "+10"]]}])),
+    _G26(intro="In this box we read the time.", steps=["The long hand is on 6: half past.", "The short hand is past 5.", "Circle half past 5."], point="The long hand on 6 is half way round the clock, so it is half past.",
+         ell="Frame: “It is half past 5.”", tier2="A geared clock to turn.", watch="Choosing 5 o'clock. Response: “Where is the long hand?”", tools=[{"k": "clock", "time": "5:30"}],
+         support=dict(concrete=["Set a geared clock to 5:00.", "Turn the long hand half way round to 6.", "The short hand moves past 5."], visual=["Shade half of a clock face.", "The long hand ends on 6."],
+                      say="“Half way round is half past.”", tools=[{"k": "clock", "time": "5:00", "to": "5:30"}])),
+]

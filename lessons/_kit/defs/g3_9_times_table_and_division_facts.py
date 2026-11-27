@@ -14,7 +14,7 @@ SP = "&nbsp;&nbsp;&nbsp;"
 WARM4 = [
     calc("6 × 5 =", "30", "Multiply", "fluency"),
     calc("8 × 10 =", "80", "Multiply by 10", "fluency"),
-    Wm(wq("Find the total.", coins_svg([100, 50, 25], grade="Grade 3"), "QR {B}"), "QR 1.75", "Find the total: QR 1, 0.50 and 0.25.", "Money", "last term"),
+    Wm(wq("Find the total.", coins_svg([100, 50, 25], grade="Grade 3"), "QR {B} and {B} dh"), "QR 1 and 75 dh", "Find the total: QR 1, 50 dh and 25 dh.", "Money", "last term"),
     Wm(wq("Write the next multiple of 6.", mtrack([6, 12, 18, None], cell=76)), "24", "6, 12, 18, ___", "6 times-table", "last week"),
 ]
 

@@ -32,9 +32,9 @@ def tfl(text):
 
 WARM4 = [
     calc("6 + 3 =", "9", "Addition", "fluency"),
-    Wm(wq("What fraction is shaded?", rect_parts([1, 1], shaded=(0,), w=200, h=90), "{B}"), "1/2", "What fraction is shaded?", "Fractions", "last week"),
+    Wm(wq("Write the fraction that is shaded.", rect_parts([1, 1], shaded=(0,), w=200, h=90), "{B}"), "1/2", "Write the fraction that is shaded.", "Fractions", "last week"),
     Wm(big("4 tens and 3 ones = {B}"), "43", "4 tens and 3 ones = ___", "Place value", "last month"),
-    Wm(wq("What number is the arrow on?", nl100(70), "{B}"), "70", "What number is the arrow on?", "Number line", "last term"),
+    Wm(wq("Write the number the arrow is on.", nl100(70), "{B}"), "70", "Write the number the arrow is on.", "Number line", "last term"),
 ]
 
 L = dict(
@@ -46,9 +46,9 @@ L = dict(
     ccss="1.OA.C.6, K.OA.A.4",
     wrm="WRM Year 2 · Autumn Block 2 · Step 1",
     prereq=[
-        dict(q=wq("How many more make 5?", five(3), "{B}"), a="2", slide="3 counters. How many more make 5?"),
-        dict(q=wq("How many counters?", tf2(4, 2, cell=36), "{B}"), a="6", slide="4 red and 2 yellow. How many counters?"),
-        dict(q=wq("What number is shown?", tf_row(tf2(10, cell=30), tf2(2, cell=30), gap=20), "{B}"), a="12", slide="1 full ten frame and 2. What number?"),
+        dict(q=wq("Find how many more make 5.", five(3, cell=56), "{B}"), a="2", slide="3 counters. Find how many more make 5."),
+        dict(q=wq("Count the counters.", tf2(4, 2, cell=46), "{B}"), a="6", slide="4 red and 2 yellow. Count the counters."),
+        dict(q=wq("Write the number.", tf_row(tf2(10, cell=34), tf2(2, cell=34), gap=20), "{B}"), a="12", slide="1 full ten frame and 2. Write the number."),
     ],
     intro=dict(
         vocab=[("number bond", "2 parts that make a whole"), ("make 10", "add up to 10"), ("altogether", "all of them together")],
@@ -57,7 +57,7 @@ L = dict(
         stem="I need to add ___ to ___ to make 10.",
     ),
     ido=[
-        dict(prompt="How many red? How many yellow? How many altogether?", svg=tf2(7, 3),
+        dict(prompt="Count the red. Count the yellow. Write the bond.", svg=tf2(7, 3),
              work=fr("{S} + {S} = {S}"), a="7 + 3 = 10",
              notes="7 red, 3 yellow. The frame is full: 10 altogether. 7 and 3 make 10."),
         dict(prompt="Find the bonds to 10. Start at 10 + 0.",
@@ -70,7 +70,7 @@ L = dict(
         dict(prompt="Tiny writes 1 + 0 = 10. Find the missing number.", svg=tf2(1),
              work=fr("1 + {S} = 10"), a="9. 1 + 0 is 1, not 10.",
              notes="Tiny joined the digits 1 and 0 to read 10. Count the empty squares: 9."),
-        dict(prompt="Kim needs 8 more counters to make 10. How many counters does Kim have?", svg=tfw(0),
+        dict(prompt="Kim needs 8 more counters to make 10. Find how many counters Kim has.", svg=tfw(0),
              work=fr("{S} + 8 = 10"), a="2",
              notes="Draw 8 counters. Count the empty squares: 2. Kim has 2."),
         dict(prompt="Add or subtract. Write the answer under the line.", svg=cols((6, "+", 4), (10, "−", 3), gap=90),
@@ -78,7 +78,7 @@ L = dict(
     ],
     youdo=[
         dict(stars=1, prompt="Complete the number bond.", svg=tf2(6, 4), work=fr("6 + {S} = 10"), a="4"),
-        dict(stars=1, prompt="How many more make 10?", svg=tf2(9), work=fr("9 + {S} = 10"), a="1"),
+        dict(stars=1, prompt="Find how many more make 10.", svg=tf2(9), work=fr("9 + {S} = 10"), a="1"),
         dict(stars=1, prompt="Complete the number bonds.", work=frs("5 + {S} = 10", "3 + {S} = 10"), a="5, 7"),
         dict(stars=2, prompt="Draw counters to make 10. Complete.", svg=tfw(2), work=fr("2 + {S} = 10"), a="8"),
         dict(stars=2, prompt="Circle True or False.", work=tfl("4 + 6 = 10") + tfl("3 + 6 = 10") + tfl("10 = 2 + 8"), a="True, False, True"),
@@ -86,7 +86,7 @@ L = dict(
              a="3 + 7, 8 + 2 and 1 + 9"),
         dict(stars=3, prompt="Add or subtract. Write the answer under the line.", svg=cols((6, "+", 2), (7, "−", 4), (14, "−", 8), gap=70),
              a="8, 3, 6"),
-        dict(stars=3, prompt="Ali has 10 dates. Ali eats some. 3 are left. How many did Ali eat?", svg=tfw(3, cell=50),
+        dict(stars=3, prompt="Ali has 10 dates. Ali eats some. 3 are left. Find how many Ali ate.", svg=tfw(3, cell=50),
              work=fr("{S} + 3 = 10"), a="7. 7 and 3 make 10."),
     ],
     exit=[
@@ -214,3 +214,91 @@ attach(L, {
 
 from defs._yb24 import finish as _finish  # teacher wording: fractions in words, never a slash
 _finish(L)
+
+
+# ---------- 26 Nov (Tim, HANDOFF 1, 2, 3): visual / concrete support card on every problem, exit tools, warm-up guides ----------
+import re as _re  # noqa: E402
+from lessons import _gd  # noqa: E402
+
+
+def _settools(p, tools):
+    import json as _j, html as _h
+    new = f'<div class="gtools" data-tools="{_h.escape(_j.dumps(tools))}"></div>'
+    g = p.get("guide", "")
+    p["guide"] = _re.sub(r'^<div class="gtools" data-tools="[^"]*"></div>', lambda m: new, g, 1) if g.startswith('<div class="gtools"') else new + g
+
+
+def _sup(p, concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    p["guide"] = p.get("guide", "") + _gd(support=d)
+
+
+def _b10(a):
+    b = 10 - a
+    return dict(concrete=[f"Put {a} red counters on a ten frame.", f"Fill the empty squares with yellow: {b}.", f"Say: “{a} and {b} make 10.”"],
+                visual=[f"Draw a part-whole model: 10 on top, {a} and ? below.", f"Draw a ten frame: {a} dots, ring the {b} empty squares."],
+                say=f"“{a} is one part. The empty squares are the other part: {b}.”",
+                tools=[{"k": "tenframe", "count": a}, PW(a, b), {"k": "fingers", "n": a}])
+
+
+_sup(L["prereq"][0], concrete=["Put 3 counters on a five frame.", "Count the empty squares: 2."], visual=["Draw 5 boxes with 3 dots.", "Ring the 2 empty boxes."],
+     say="“3 and 2 make 5.”", tools=[{"k": "fingers", "n": 3}, {"k": "partwhole", "whole": 5, "parts": [3, "?"]}])
+_sup(L["prereq"][1], concrete=["Put 4 red and 2 yellow counters on a ten frame.", "Say 4, count on: 5, 6."], visual=["Draw the frame: 4 dots and 2 dots.", "Count on from 4."],
+     say="“4 and 2 make 6.”", tools=[TF_(4, 2), {"k": "numberline", "from": 0, "to": 10, "jumps": [[4, 6, "+2"]]}])
+_sup(L["prereq"][2], concrete=["Fill one ten frame: 10.", "Put 2 on the next frame. Count on: 11, 12."], visual=["Draw 1 ten stick and 2 dots.", "Write 1 ten and 2 ones: 12."],
+     say="“A full frame is 10. 10 and 2 is 12.”", tools=[{"k": "tenframe", "count": 12, "frames": 2}, {"k": "bundles", "tens": 1, "ones": 2}])
+_sup(L["ido"][0], **_b10(7))
+_sup(L["ido"][1], concrete=["Fill a ten frame with 10 red counters.", "Swap 1 red for 1 yellow: 9 and 1.", "Swap again: 8 and 2, then 7 and 3."],
+     visual=["Write the bonds in a list: 10 + 0, 9 + 1, 8 + 2, 7 + 3.", "Draw arrows: one side goes down 1, the other goes up 1."],
+     say="“One part goes down 1. The other goes up 1. The whole stays 10.”", tools=[TF_(9, 1), TF_(8, 2), TF_(7, 3)])
+_sup(L["wedo"][0], concrete=["Show 8 on a ten frame: 2 empty.", "Show 9: 1 empty.", "Show 5 and 5."], visual=["Draw a part-whole model for each.", "10 on top, the 2 parts below."],
+     say="“The = can be first: 10 = 5 + 5 means 10 is the same as 5 and 5.”", tools=[TF_(8), TF_(9), PW(5, 5)])
+_sup(L["wedo"][1], **_b10(1) | dict(say="“1 + 0 is 1. 1 and 9 make 10.”"))
+_sup(L["wedo"][2], **_b10(8) | dict(say="“8 is one part. 10 is the whole. Kim has 2.”"))
+_sup(L["wedo"][3], concrete=["Put 6 and 4 counters on a ten frame: full, 10.", "Put 10 counters. Take away 3: 7 left."],
+     visual=["Write each sum in a column: ones under ones.", "Draw the ten frame next to it."], say="“The column is the same bond, written up and down.”",
+     tools=[COL("+", 6, 4), COL("-", 10, 3), TF_(6, 4)])
+_sup(L["youdo"][0], **_b10(6))
+_sup(L["youdo"][1], **_b10(9))
+_sup(L["youdo"][2], concrete=["Show 5 on a ten frame: 5 empty.", "Show 3 on a ten frame: 7 empty."], visual=["Draw two part-whole models.", "10 and 5, ?; 10 and 3, ?."],
+     say="“Count the empty squares for the other part.”", tools=[TF_(5), TF_(3), PW(3, 7)])
+_sup(L["youdo"][3], **_b10(2))
+_sup(L["youdo"][4], concrete=["Build 4 + 6 on a ten frame: full, True.", "Build 3 + 6: 1 empty square, 9. False.", "Build 2 + 8: full. 10 = 2 + 8 is True."],
+     visual=["Work out each side.", "Same on both sides: True."], say="“True means both sides are the same.”", tools=[TF_(4, 6), TF_(3, 6), TF_(2, 8)])
+_settools(L["youdo"][5], [TF_(3, 7), TF_(5, 4), TF_(8, 2), TF_(6, 3), TF_(1, 9)])
+_sup(L["youdo"][5], concrete=["Build each card on a ten frame.", "Is the frame full? Circle it."], visual=["Write the total under each card.", "Circle the cards that show 10."],
+     say="“A bond to 10 fills the frame.”", tools=[TF_(3, 7), TF_(5, 4), TF_(8, 2), TF_(6, 3), TF_(1, 9)])
+_sup(L["youdo"][6], concrete=["6 + 2: put 6 and 2 counters: 8.", "7 − 4: put 7, take 4: 3.", "14 − 8: put 14 on 2 frames, take 8: 6."],
+     visual=["Draw a number line for 14 − 8.", "Jump back 4 to 10, then 4 more to 6."], say="“Look at the sign first: + or −.”",
+     tools=[COL("+", 6, 2), COL("-", 7, 4), {"k": "numberline", "from": 0, "to": 14, "jumps": [[14, 10, "−4"], [10, 6, "−4"]]}])
+_sup(L["youdo"][7], **_b10(3) | dict(say="“10 is the whole. 3 are left. Ali ate 7.”"))
+_settools(L["exit"][0], [TF_(3), TF_(4)])
+_sup(L["exit"][0], **_b10(3))
+_settools(L["exit"][1], [COL("+", 2, 8), COL("-", 10, 6)])
+_sup(L["exit"][1], concrete=["Put 2 and 8 counters on a ten frame: full, 10.", "Put 10 counters. Take away 6: 4 left."], visual=["Draw a ten frame for each.", "Write the answer under the line."],
+     say="“2 and 8 make 10. 10 take 6 is 4, because 6 and 4 make 10.”", tools=[COL("+", 2, 8), COL("-", 10, 6), TF_(2, 8)])
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we add 6 and 3.", steps=["Start at 6.", "Count on 3: 7, 8, 9.", "Write 9."], point="Count on from the bigger number.",
+        ell="Frame: “6 + 3 = ___.”", tier2="Use fingers.", watch="Writing 8 (counted 6). Response: “Say 6, then count 3 more.”",
+        tools=[{"k": "tenframe", "count": 9}],
+        support=dict(concrete=["Put 6 counters on a ten frame.", "Add 3 more. Count: 9."], visual=["Draw a number line 0 to 10.", "Jump 3 from 6: 9."],
+                     say="“6, then 7, 8, 9.”", tools=[{"k": "tenframe", "count": 9}, {"k": "numberline", "from": 0, "to": 10, "jumps": [[6, 9, "+3"]]}])),
+    _gd(intro="In this box we name the fraction that is shaded.", steps=["Count the equal parts: 2.", "1 part is shaded.", "Write 1 over 2: one half."], point="2 equal parts: each part is one half.",
+        ell="Frame: “1 of 2 equal parts is one half.”", tier2="Fold a paper strip in 2.", watch="Writing 1 over 1. Response: “How many equal parts in all?”",
+        tools=[{"k": "fractionbar", "den": 2, "shaded": 1}],
+        support=dict(concrete=["Fold a paper strip in 2 equal parts.", "Color 1 part."], visual=["Draw a bar split in 2.", "Shade 1 part. Write 1 over 2."],
+                     say="“2 equal parts. 1 is shaded: one half.”", tools=[{"k": "fractionbar", "den": 2, "shaded": 1}])),
+    _gd(intro="In this box we make a number from tens and ones.", steps=["4 tens is 40.", "3 ones is 3.", "Write 43."], point="Tens digit first, then ones.",
+        ell="Frame: “4 tens and 3 ones is ___.”", tier2="Use rods and cubes.", watch="Writing 34. Response: “Tens first.”",
+        tools=[{"k": "bundles", "tens": 4, "ones": 3}],
+        support=dict(concrete=["Build 4 rods and 3 cubes.", "Count in 10s, then on: 43."], visual=["Write 4 under T and 3 under O."],
+                     say="“4 tens and 3 ones is 43.”", tools=[{"k": "bundles", "tens": 4, "ones": 3}, {"k": "pvchart", "cols": ["T", "O"], "digits": 43}])),
+    _gd(intro="In this box we read a number line in 10s.", steps=["Count the marks in 10s.", "Stop at the arrow.", "Write 70."], point="Each interval is 10.",
+        ell="Frame: “The arrow is on ___.”", tier2="Touch each mark and count in 10s.", watch="Writing 7. Response: “Each jump is 10. Count in 10s.”",
+        tools=[{"k": "numberline", "from": 0, "to": 100, "step": 10, "labels": "all", "marks": [{"at": 70, "show": "?"}]}],
+        support=dict(concrete=["Lay 7 rods end to end.", "Count in 10s: 70."], visual=["Write 10, 20, 30 ... under the marks.", "Read the mark under the arrow."],
+                     say="“7 jumps of 10 is 70.”", tools=[{"k": "numberline", "from": 0, "to": 100, "step": 10, "labels": "all", "marks": [{"at": 70, "show": "?"}]}, {"k": "bundles", "tens": 7, "ones": 0}])),
+]
+for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g

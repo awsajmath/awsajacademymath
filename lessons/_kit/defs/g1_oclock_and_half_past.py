@@ -275,3 +275,6 @@ L["warm4_guides"] = [
 ]
 # the exit keeps one problem on the page: keep the test format "draw the hands for 6:30" there (8:30 goes to Extra Practice)
 L["exit"] = L["exit"][::-1]
+
+# warm-up notes: render_site reads each warm4 box guide
+for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g

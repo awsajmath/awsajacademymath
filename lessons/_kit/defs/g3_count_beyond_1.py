@@ -22,8 +22,8 @@ L = dict(
     warm4=[
         dict(q=big("7 × 4 ="), a="28", slide="7 × 4 = ___", strand="Multiply", when="fluency", calc=True),
         dict(q=big("703 − 256 ="), a="447", slide="703 − 256 = ___", strand="Add and subtract", when="last month", calc=True),
-        dict(q=f'Count the money.<div class="vis">{money_svg([1, 1], [50], grade="Grade 3")}</div>{big(f"QR {BOX}")}', a="QR 2.50",
-             slide="Count the money: QR 1, QR 1 and 0.50.", strand="Money", when="last term"),
+        dict(q=f'Count the money.<div class="vis">{money_svg([1, 1], [50], grade="Grade 3")}</div>{big(f"QR {BOX} and {BOX} dh")}', a="QR 2 and 50 dh",
+             slide="Count the money: QR 1, QR 1 and 50 dh.", strand="Money", when="last term"),
         dict(q=f'Name the shape. Circle.<div class="vis">{poly(4, r=50)}</div>{choices(["triangle", "quadrilateral", "pentagon"])}', a="quadrilateral",
              slide="A shape has 4 sides. Is it a triangle, a quadrilateral or a pentagon?", strand="Shapes", when="last term"),
     ],

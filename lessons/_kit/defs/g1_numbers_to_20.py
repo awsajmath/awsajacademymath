@@ -317,3 +317,6 @@ L["warm4_guides"] = [
           support=S(["Build a tower of 6 cubes and a tower of 9.", "Stand them side by side.", "The taller tower is greater: 9."], ["Draw a number line 0 to 10.", "Mark 6 and 9.", "9 is further along: greater."],
                     "“9 has 3 more than 6, so 9 is greater.”", [{"k": "compare", "a": 6, "b": 9}, {"k": "numberline", "from": 0, "to": 10, "marks": [6, 9]}])),
 ]
+
+# warm-up notes: render_site reads each warm4 box guide
+for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g

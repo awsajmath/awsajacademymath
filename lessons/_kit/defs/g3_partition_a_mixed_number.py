@@ -196,8 +196,8 @@ FB = lambda w, n, d: {"k": "fractionbar", "den": d, "shaded": w * d + n, "bars":
 PWT = lambda whole, parts: {"k": "partwhole", "whole": whole, "parts": parts}
 WARM4 = [
     wcalc("6 × 8 =", "48", "Multiplication facts", "fluency"),
-    Wm(wq("Count the money.", coins_svg([100, 50, 25, 10], grade="Grade 3"), "QR {B}"), "QR 1.85",
-       "Count the money: QR 1, 0.50, 0.25, 0.10. QR ___", "Money", "last term"),
+    Wm(wq("Count the money.", coins_svg([100, 50, 25, 10], grade="Grade 3"), "QR {B} and {B} dh"), "QR 1 and 85 dh",
+       "Count the money: QR 1, 50 dh, 25 dh, 10 dh. QR ___ and ___ dh", "Money", "last term"),
     wcalc("456 + 238 =", "694", "Add and subtract", "last term"),
     Wm(wq("What time is it?", _clock(7, 45, r=120), "{B}:{B}"), "7:45",
        "What time does the clock show? ___:___", "Time", "last month"),

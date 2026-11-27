@@ -291,3 +291,6 @@ L["warm4_guides"] = [
         watch="Circling C (2 shaded). Response: “Count the shaded parts: 3?”", tools=[{"k": "fractionbar", "den": 4, "shaded": 3}],
         support=S(["Fold a strip into 4 equal parts.", "Color 3 parts."], ["Draw a bar of 4 parts and shade 3."], "“4 equal parts, 3 shaded: 3 quarters.”", [{"k": "fractionbar", "den": 4, "shaded": 3}])),
 ]
+
+# warm-up notes: render_site reads each warm4 box guide
+for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g

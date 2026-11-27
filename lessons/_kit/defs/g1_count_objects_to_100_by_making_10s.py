@@ -238,3 +238,6 @@ L["warm4_guides"] = [
         watch="Counting from 1. Response: “The full frame is 10.”", tools=[TF_T(10, 3)],
         support=S(["Fill a ten frame and put 3 in the next.", "Say 10, then 11, 12, 13."], ["Draw a full frame and 3 dots."], "“1 ten and 3 ones: 13.”", [TF_T(10, 3)])),
 ]
+
+# warm-up notes: render_site reads each warm4 box guide
+for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g

@@ -254,3 +254,4 @@ L["warm4_guides"] = [
         support=dict(concrete=["Make a tower of 9 cubes.", "Snap off 4.", "Count the rest: 5."], visual=["Draw 9 dots. Cross out 4.", "Or jump back 4 on a number line."],
                      say="“9 take away 4 is 5.”", tools=[{"k": "counters", "n": 9}, NL_T(0, 10, 1, jumps=[[9, 5, "−4"]])])),
 ]
+for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g

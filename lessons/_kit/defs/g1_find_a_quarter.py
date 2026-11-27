@@ -5,7 +5,7 @@ parts, arrays in 4 equal rows, halve then halve again, big and uncluttered for S
 Test formats added (CCSS Geometry test, 1.G.A.3): "How much is shaded?" word multiple choice, true or false, explain why.
 Year build yb36 (24 Nov)."""
 import svg
-from lessons import yes_no
+from lessons import yes_no, coins_svg
 from defs._yb36 import (choices, N, attach, finish_warm, guide, gd, finish, vis, big, fr, frs, wq, Wm, calc, W, TF, pick, cbar, array,
                         loose, plates, numbar, bar_parts, pie, square_grid, dtable, mc, QUARTER, HALF)
 
@@ -14,8 +14,8 @@ Q, H = QUARTER, HALF
 WARM4 = [
     calc("7 + 7 =", "14", "Addition", "fluency"),
     Wm(big("6 tens and 2 ones = {B}"), "62", "6 tens and 2 ones = ___", "Place value", "last term"),
-    Wm(wq(f"Is {H} shaded? Circle.", pie(2, 1, r=48)) + yes_no(), "yes", "Is 1 half shaded?", "Fractions", "last week"),
-    calc("56 − 30 =", "26", "Subtract tens", "last month"),
+    Wm(f'How much money?{coins_svg([10, 5, 1], grade="Grade 1")}' + big("{B} dh"), "16 dh", "How much money? 10 dh, 5 dh, 1 dh.", "Money", "last week"),
+    calc("50 − 30 =", "20", "Subtract tens", "last month"),
 ]
 
 L = dict(
@@ -78,7 +78,7 @@ L = dict(
     ],
 )
 L["student_intro"] = "In this lesson we will find a quarter of an amount. We share it into 4 equal groups. 1 group is a quarter."
-finish_warm(L, WARM4, "Make the double with cubes; build 62 with tens and ones; share 8 counters onto 2 plates; count back in tens on a number line.")
+finish_warm(L, WARM4, "Make the double with cubes; build 62 with tens and ones; touch and count on each coin; count back in tens on a number line.")
 
 # ---------- Guide D (Y2 Sum B1 Step 6), keyed to problem types ----------
 L["guide_src"] = "Guide D · WRM Y2 · Summer · Block 1 · Step 6 · Find a quarter"
@@ -88,7 +88,7 @@ L["guide"] = guide(
     dnm="the answer is ONE group, not the total. Share into 4 groups, not 2. Halve, then halve again (not once).",
     model="Counters dealt onto 4 plates; a bar in 4 equal parts; an array in 4 equal rows.",
     avoid="Amounts that do not share into 4. Three quarters (a later lesson). Division symbols.",
-    strands=["addition (fluency)", "place value (last term)", "fractions (last week)", "subtract tens (last month)"],
+    strands=["addition (fluency)", "place value (last term)", "money (last week)", "subtract tens (last month)"],
     checks=["Half of 8 is 4.", "A square in 4 equal parts, 1 shaded: a quarter.", "8 counters on 4 plates: 2 each."],
     gate="if students cannot share equally into 4, stay here. Run the TA pre-teach: 20 counters dealt one at a time onto 4 plates.",
     vocab=[("quarter", "1 of 4 equal parts or groups"), ("equal groups", "the same number in each group"), ("altogether", "the whole amount")],
@@ -197,3 +197,80 @@ attach(L, {
     ],
 })
 finish(L)
+
+# 26 Nov (Tim): a visual / concrete support card on every problem and teacher wording + tools for each warm-up box.
+from lessons import _gd  # noqa: E402
+
+
+def S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return _gd(support=d)
+
+
+def QTR(n):
+    """support card: a quarter of n by sharing onto 4 plates, then a bar in 4 equal parts."""
+    q = n // 4
+    return S([f"Count out {n} counters.", "Deal them one at a time onto 4 plates.", f"Count 1 plate: {q}."],
+             [f"Draw a bar. Write {n} above it.", "Split it into 4 equal parts.", f"Write {q} in each part: " + " + ".join([str(q)] * 4) + f" = {n}."],
+             f"“{n} shared into 4 equal groups is {q} in each group. 1 group is a quarter.”", [EG(4, q), CT(n), FB(4)])
+
+
+def BACK(q):
+    """support card: a quarter is q, find the whole."""
+    return S([f"Put {q} counters on 1 plate.", f"Put {q} on each of the other 3 plates too.", f"Count them all: {4 * q}."],
+             ["Draw a bar in 4 equal parts.", f"Write {q} in every part.", f"Count on in {q}s: " + ", ".join(str(q * i) for i in range(1, 5)) + "."],
+             f"“All 4 quarters are the same. 4 groups of {q} make {4 * q}.”", [EG(4, q), FB(4)])
+
+
+SUP = {
+    "prereq": [
+        S(["Count out 8 counters.", "Deal them onto 2 plates.", "Count 1 plate: 4."], ["Draw 8 dots. Draw a line down the middle.", "Count 1 side."], "“Half is 1 of 2 equal groups.”", [EG(2, 4)]),
+        S(["Fold a paper square in half, then in half again.", "Open it: 4 equal parts.", "Color 1 part."], ["Draw a square in 4 equal parts.", "Shade 1 part: 1 quarter."], "“1 of 4 equal parts is a quarter.”", [FB(4)]),
+        S(["Give 8 counters and 4 plates.", "Deal 1 to each plate, then again.", "Check: 2 on every plate."], ["Draw 4 circles.", "Draw 1 dot in each, then 1 more in each."], "“Equal groups have the same number.”", [EG(4, 2), CT(8)]),
+    ],
+    "ido": [QTR(20),
+            S(["Build 16 cubes in 4 equal rows.", "Cover 3 rows with a card.", "Count the row you see: 4."], ["Draw 4 rows of 4 dots.", "Ring 1 row."], "“4 equal rows. 1 row is a quarter.”",
+              [{"k": "array", "rows": 4, "cols": 4}, CT(16)])],
+    "wedo": [QTR(8),
+             S(["Count out 12 counters. Share onto 2 plates: 6 each.", "Take 1 plate. Share its 6 onto 2 more plates: 3 each.", "A quarter of 12 is 3."],
+               ["Draw a bar of 12 in 2 halves: 6 and 6.", "Split each half again: 3, 3, 3, 3."], "“Half of a half is a quarter.”", [EG(2, 6), EG(4, 3)]),
+             S(["Share 8 counters onto 4 plates: 2 each.", "Share 8 onto 2 plates: 4 each.", "4 is a half, not a quarter: false."], ["Draw 8 dots in 4 equal groups.", "Count 1 group: 2."],
+               "“A quarter is smaller than a half: 4 groups, not 2.”", [EG(4, 2), EG(2, 4)]),
+             QTR(20)],
+    "youdo": [QTR(4), QTR(8),
+              S(["Build 12 cubes in 4 equal rows of 3.", "Cover 3 rows.", "Count the row you see: 3."], ["Draw 4 rows of 3 dots.", "Ring 1 row."], "“4 equal rows. 1 row is a quarter.”",
+                [{"k": "array", "rows": 4, "cols": 3}, EG(4, 3)]),
+              QTR(16),
+              S(["Share 8 counters onto 2 plates (half: 4), then onto 4 plates (quarter: 2).", "Do the same with 16: half 8, quarter 4."], ["Draw a bar in 2 parts, then split each part again.", "Write the numbers in the table."],
+                "“Halve for a half. Halve again for a quarter.”", [EG(2, 4), EG(4, 2), EG(2, 8), EG(4, 4)]),
+              S(["Fold a paper strip into 4 equal parts.", "Color 1 part.", "Match it to the picture."], ["Count the equal parts: 4.", "Count the shaded parts: 1."], "“1 shaded part out of 4 equal parts is one quarter.”", [FB(4)]),
+              BACK(2),
+              S(["Share 20 counters onto 4 plates.", "Count 1 plate: 5.", "Try 4 on each plate: only 16. So Ali is wrong."], ["Draw a bar of 20 in 4 parts.", "Write 5 in each: 5 + 5 + 5 + 5 = 20."],
+                "“Check: do the 4 equal groups make the whole?”", [EG(4, 5), CT(20)])],
+    "exit": [QTR(16), BACK(3)],
+}
+for sec in SUP:
+    assert len(SUP[sec]) == len(L[sec]), sec
+    for p, c in zip(L[sec], SUP[sec]): p["guide"] = p["guide"] + c
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we double 7.", steps=["7 + 7.", "7 + 3 = 10.", "4 more: 14."], point="Double 7 is 7 and 7 more: 10 and 4.",
+        ell="Frame: “7 + 7 = 14.”", tier2="Show 7 counters in each of 2 rows.", watch="Writing 13. Response: “Count on 7 from 7.”", tools=[{"k": "tenframe", "count": 7, "count2": 7}],
+        support=dict(concrete=["Put 7 counters in a ten frame. Add 7 more.", "3 fill the frame, 4 go in the next.", "10 and 4: 14."], visual=["Draw a number line 7 to 14.", "Jump 3 to 10, then 4 to 14."],
+                     say="“Fill the ten first, then count the rest.”", tools=[{"k": "tenframe", "count": 7, "count2": 7}, {"k": "numberline", "from": 6, "to": 15, "jumps": [[7, 10, "+3"], [10, 14, "+4"]]}])),
+    _gd(intro="In this box we write a number from tens and ones.", steps=["6 tens is 60.", "2 ones is 2.", "Write 62."], point="The tens digit says how many tens, the ones digit how many ones.",
+        ell="Frame: “6 tens and 2 ones is 62.”", tier2="Give 6 rods and 2 cubes.", watch="Writing 26. Response: “Tens first.”", tools=[{"k": "pvchart", "cols": ["T", "O"], "digits": 62}],
+        support=dict(concrete=["Take 6 ten rods and 2 cubes.", "Count the rods: 10, 20 ... 60.", "Count on: 61, 62."], visual=["Draw 6 long lines and 2 dots.", "Count in 10s, then 1s."],
+                     say="“Tens first, then ones.”", tools=[{"k": "bundles", "tens": 6, "ones": 2}, {"k": "pvchart", "cols": ["T", "O"], "digits": 62}])),
+    _gd(intro="In this box we count the money.", steps=["Start with 10.", "Then 5: 15.", "Then 1: 16."], point="Count the biggest coin first, then count on.",
+        ell="Frame: “There is 16 dh.”", tier2="Give real or paper coins.", watch="Writing 3 (the number of coins). Response: “How much is each coin worth?”",
+        tools=[{"k": "coins", "coins": [10, 5, 1]}],
+        support=dict(concrete=["Lay the coins in order: 10, 5, 1.", "Touch and count on: 10, 15, 16."], visual=["Draw a number line 0 to 20.", "Jump 10, then 5, then 1."],
+                     say="“Each coin has its own value. We count on.”", tools=[{"k": "coins", "coins": [10, 5, 1]}, {"k": "numberline", "from": 0, "to": 20, "jumps": [[0, 10, "+10"], [10, 15, "+5"], [15, 16, "+1"]]}])),
+    _gd(intro="In this box we take 3 tens from 5 tens.", steps=["50 is 5 tens.", "Take away 3 tens.", "2 tens: 20."], point="5 tens take away 3 tens is 2 tens, like 5 − 3 = 2.",
+        ell="Frame: “50 − 30 = 20.”", tier2="Give 5 ten rods.", watch="Writing 2. Response: “2 tens: how much is that?”", tools=[{"k": "bundles", "tens": 5, "ones": 0}],
+        support=dict(concrete=["Lay down 5 ten rods: 50.", "Take away 3 rods.", "Count the rods left in 10s: 20."], visual=["Draw a number line in 10s.", "Jump back 30 from 50."],
+                     say="“5 − 3 = 2, so 5 tens − 3 tens = 2 tens.”", tools=[{"k": "bundles", "tens": 5, "ones": 0}, {"k": "numberline", "from": 0, "to": 60, "step": 10, "jumps": [[50, 20, "−30"]]}])),
+]
+for w, g in zip(L["warm4"], L["warm4_guides"]): w["guide"] = g

@@ -26,8 +26,8 @@ L = dict(
         C("9 × 6 =", "54", "Multiply", "fluency"),
         Wb(f'Round 3,462 to the nearest 100.{big(BOX)}', "3,500", "Round 3,462 to the nearest 100.", "Place value", "last term"),
         Wb(f'Write 7/4 as a mixed number.{big(f"7/4 = {BOX} {SFB}")}', "1 3/4", "Write 7/4 as a mixed number.", "Fractions", "last month"),
-        Wb(f'Find the total.{vis(coins_svg([50, 25, 25, 10], grade="Grade 3"))}{big(f"QR {BOX}")}', "QR 1.10",
-           "Find the total: 0.50, 0.25, 0.25 and 0.10.", "Money", "last month"),
+        Wb(f'Find the total.{vis(coins_svg([50, 25, 25, 10], grade="Grade 3"))}{big(f"QR {BOX} and {BOX} dh")}', "QR 1 and 10 dh",
+           "Find the total: 50 dh, 25 dh, 25 dh and 10 dh.", "Money", "last month"),
     ],
     prereq=[
         dict(q=f'3 × 20 = ? Circle.{choices(["6", "23", "60"])}', a="60", slide="3 × 20 = ? 6, 23 or 60?"),

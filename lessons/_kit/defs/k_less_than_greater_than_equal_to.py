@@ -70,7 +70,7 @@ L = dict(
         dict(stars=1, prompt="Circle the words.", svg=towers_sym(1, 4), work=fr("1 is " + PH3 + " 4."), a="1 is less than 4."),
         dict(stars=2, prompt="Write &lt;, &gt; or =.", work=SIGN("five", 5) + SIGN(8, 2), a="five = 5 · 8 &gt; 2"),
         dict(stars=2, prompt="Write &lt;, &gt; or =.", work=SIGN(0, 3) + SIGN(9, 10), a="0 &lt; 3 · 9 &lt; 10"),
-        dict(stars=2, prompt="Tiny says: “7 &gt; 4.” Circle True or False.", svg=towers_sym(7, 4), work=TF, a="True. 7 is greater than 4."),
+        dict(stars=2, wide=True, prompt="Tiny says: “7 &gt; 4.” Circle True or False.", svg=towers_sym(7, 4), work=TF, a="True. 7 is greater than 4."),
         dict(stars=3, prompt="Circle all the numbers that make it true.", work=big("6 &lt; {B}") + choices([3, 7, 9, 6]), a="7 and 9"),
         dict(stars=3, prompt="Draw a picture to show 2 is equal to 2.", svg=two_draw(), work=SIGN(2, 2), a="2 = 2"),
     ],
@@ -171,3 +171,77 @@ attach(L, {
           "Read aloud.", "Writing &lt;. Note it.", reveals="Links the words to the sign."),
     ],
 })
+
+
+# ---- 26 Nov additions: visual / concrete support card on every problem, warm-up teacher wording and tools
+from lessons import _gd as _gd0
+
+
+def _cmp(a, b, how="towers"):
+    """support: compare a and b with cube towers and a number track."""
+    w = "less than" if a < b else ("greater than" if a > b else "equal to")
+    sg = "&lt;" if a < b else ("&gt;" if a > b else "=")
+    con = [f"Build a tower of {a} cubes and a tower of {b} cubes.", "Stand them side by side.",
+           ("Same height: equal." if a == b else f"The taller tower is {max(a, b)}.")]
+    if how == "frames":
+        con[0] = f"Put {a} counters on one ten frame and {b} on another."
+        con[2] = "Same: equal." if a == b else f"The frame with more is {max(a, b)}."
+    vis = [f"Draw {a} dots in a row and {b} dots below.", "Match them 1 to 1.", f"Write {a} {sg} {b}: the open side faces the greater number."]
+    if a == b:
+        vis[2] = f"Every dot has a partner: {a} = {b}."
+    return dict(concrete=con, visual=vis, say=f"“{a} is {w} {b}.” Say it, then write {sg}.",
+                ideas="Make the sign with 2 straws: open it toward the taller tower.", tools=[CMP(a, b), {"k": "numbertrack", "from": 0, "to": 10}])
+
+
+_SUP = {
+    "prereq": [_cmp(5, 2), dict(concrete=["Put 6 counters on a ten frame.", "Touch each one and count.", "5 on top, 1 below: 6."],
+                                visual=["Cross each counter as you count.", "Write 6."], say="“5 and 1 more is 6.”", tools=[{"k": "tenframe", "count": 6}]),
+               dict(concrete=["Build towers of 4 and 7 cubes.", "The shorter tower is 4.", "4 is smaller."], visual=["Ring 4 and 7 on a track.", "4 comes first: it is smaller."],
+                    say="“4 comes before 7. 4 is smaller.”", tools=[CMP(4, 7), NT])],
+    "ido": [_cmp(2, 3), _cmp(4, 4), _cmp(1, 3)],
+    "wedo": [_cmp(7, 9, "frames"), _cmp(4, 3),
+             dict(concrete=["Build each card with 2 towers: 5 and 2, 6 and 1, 3 and 4.", "Say each card: is it true?", "Only 6 &gt; 1 is true."],
+                  visual=["Find both numbers of each card on a track.", "Check: is the open side at the greater number?"], say="“6 is greater than 1. True.”",
+                  tools=[CMP(6, 1), CMP(5, 2), CMP(3, 4)])],
+    "youdo": [_cmp(5, 3), _cmp(6, 6, "frames"), _cmp(1, 4),
+              dict(concrete=["Show five with 5 fingers. Build 5 cubes.", "five and 5 are the same: =.", "Build 8 and 2: 8 is taller, &gt;."],
+                   visual=["Write 5 under the word five.", "Draw 8 dots and 2 dots. Match them."], say="“five is equal to 5. 8 is greater than 2.”",
+                   tools=[CMP(5, 5), CMP(8, 2)]),
+              dict(concrete=["0 cubes and 3 cubes: 0 is none, so it is less.", "Build 9 and 10: 10 is taller.", "Both signs: &lt;."],
+                   visual=["Ring 0 and 3, then 9 and 10 on a track.", "The first number comes first both times: less than."], say="“0 is less than 3. 9 is less than 10.”",
+                   tools=[CMP(0, 3), CMP(9, 10), NT]),
+              _cmp(7, 4),
+              dict(concrete=["Build a tower of 6.", "Build towers of 3, 7, 9 and 6.", "Which are taller than 6? 7 and 9."],
+                   visual=["Draw a track 0 to 10. Ring 6.", "Numbers after 6 are greater: ring 7 and 9."], say="“7 and 9 are greater than 6. 6 is equal to 6.”",
+                   tools=[{"k": "numbertrack", "from": 0, "to": 10, "marker": 6}, CMP(6, 7)]),
+              _cmp(2, 2)],
+    "exit": [dict(_cmp(3, 7), concrete=["Build towers of 4 and 4: same, =.", "Build towers of 3 and 7: 7 is taller, &lt;."],
+                  say="“4 is equal to 4. 3 is less than 7.”", tools=[CMP(4, 4), CMP(3, 7)]), _cmp(5, 2)],
+}
+for _sec, _lst in _SUP.items():
+    assert len(_lst) == len(L[_sec]), (_sec, len(_lst), len(L[_sec]))
+    for _p, _s in zip(L[_sec], _lst):
+        _p["guide"] = _p["guide"] + _gd0(support=_s)
+
+L["warm4_guides"] = [
+    _gd0(intro="In this box we count stars.", steps=["Touch each star once.", "Say 1 number for each.", "Write 7."], point="The last number we say is how many: 7.",
+         ell="Frame: “There are 7 stars.”", tier2="Put a counter on each star.", watch="Counting a star twice. Response: “Touch each one once.”",
+         tools=[{"k": "objects", "kind": "star", "n": 7}],
+         support=dict(concrete=["Put a counter on each star.", "Move them to a ten frame. Count: 7."], visual=["Cross each star as you count."], say="“4 and 3 more is 7.”",
+                      tools=[{"k": "tenframe", "count": 7}])),
+    _gd0(intro="In this box we find the square.", steps=["Look at each shape.", "Count the sides of the middle shape: 4.", "Circle the square."],
+         point="A square has 4 straight sides, all the same length.", ell="Frame: “This is a square.”", tier2="Trace real shapes.",
+         watch="Circling the triangle. Response: “Count its sides.”", tools=[{"k": "shapes2d", "shapes": ["triangle", "square", "circle"], "hideNames": True}],
+         support=dict(concrete=["Give a triangle, square and circle block.", "Count the sides of each.", "4 same sides: the square."], visual=["Dot each side.", "4 dots: the square."],
+                      say="“A square has 4 sides, all the same.”", tools=[{"k": "shapes2d", "shapes": ["triangle", "square", "circle"], "show": ["sides"]}])),
+    _gd0(intro="In this box we count in 5s.", steps=["Read 5, 10, 15.", "Add 1 more hand of 5.", "Write 20."], point="Counting in 5s adds 5 each time: 15 and 5 more is 20.",
+         ell="Frame: “After 15 comes 20.”", tier2="Hold up hands of 5 as you count.", watch="Writing 16. Response: “We count in 5s, not 1s.”",
+         tools=[{"k": "hundred", "window": [1, 30], "multiples": 5}],
+         support=dict(concrete=["Show 3 hands (5 fingers each): 5, 10, 15.", "Add 1 more hand.", "Count: 20."], visual=["Draw 4 hands or 4 rows of 5 dots.", "Count in 5s: 5, 10, 15, 20."],
+                      say="“5, 10, 15, 20. 5 more each time.”", tools=[{"k": "hundred", "window": [1, 30], "multiples": 5}, {"k": "fingers", "n": 5}])),
+    _gd0(intro="In this box we count back.", steps=["Read 6, 5, 4.", "Say the next number going back.", "Write 3."], point="Counting back: each number is 1 less.",
+         ell="Frame: “After 4 comes 3 when we count back.”", tier2="Step back along a number track.", watch="Writing 5. Response: “Going back, smaller numbers.”",
+         tools=[{"k": "numbertrack", "from": 6, "to": 3, "hide": [3]}],
+         support=dict(concrete=["Put 6 cubes in a tower.", "Take 1 off at a time: 5, 4, 3."], visual=["Point to 6, 5, 4 on a track.", "The next box back: 3."],
+                      say="“6, 5, 4, 3. 1 less each time.”", tools=[{"k": "numbertrack", "from": 6, "to": 3, "hide": [3]}])),
+]

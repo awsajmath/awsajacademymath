@@ -26,8 +26,8 @@ L = dict(
     warm4=[
         dict(q=big("9 × 6 ="), a="54", slide="9 × 6 = ___", strand="Multiply", when="fluency", calc=True),
         dict(q=big("34 × 10 ="), a="340", slide="34 × 10 = ___", strand="Multiply", when="last week", calc=True),
-        dict(q=f'Count the money.<div class="vis">{money_svg([5, 5], [50], grade="Grade 3")}</div>{big(f"QR {BOX}")}', a="QR 10.50",
-             slide="Count the money: QR 5, QR 5 and 0.50.", strand="Money", when="last month"),
+        dict(q=f'Count the money.<div class="vis">{money_svg([5, 5], [50], grade="Grade 3")}</div>{big(f"QR {BOX} and {BOX} dh")}', a="QR 10 and 50 dh",
+             slide="Count the money: QR 5, QR 5 and 50 dh. QR ___ and ___ dh", strand="Money", when="last month"),
         dict(q=f'Write the time.<div class="vis">{clock(2, 50, r=70)}</div>{big(f"{BOX} : {BOX}")}', a="2:50",
              slide="What time does the clock show?", strand="Time", when="last term"),
     ],

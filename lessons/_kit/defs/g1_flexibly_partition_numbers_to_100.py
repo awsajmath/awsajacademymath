@@ -10,7 +10,8 @@ from lessons import coins_svg
 from defs._yb65 import N, attach, finish_warm, guide, gd, big, fr, frs, TF, wq, Wm, calc, mc, choices, nc, W
 from defs._yb01 import tens_ones
 from defs.g1_partition_numbers_to_100 import PW
-from defs._k_w09 import trk
+from defs._k_w09 import trk  # noqa: F401
+from defs._yb43 import clk
 
 BUN = lambda t, o: {"k": "bundles", "tens": t, "ones": o}
 PWT = lambda whole, parts: {"k": "partwhole", "whole": whole, "parts": parts}
@@ -27,7 +28,7 @@ WARM4 = [
     calc("6 + 7 =", "13", "Addition facts", "fluency"),
     calc("Double 8 =", "16", "Doubling", "last week"),
     Wm(wq("Count the coins.", coins_svg([10, 10, 5]), "{B} dirhams"), "25 dirhams", "Count the coins: 10 dh, 10 dh, 5 dh.", "Money", "last month"),
-    Wm(wq("Count in 10s. What comes next?", trk([30, 40, 50, None], cell=70, h=60, fs=30)), "60", "30, 40, 50, ___", "Count in 10s", "last term"),
+    Wm(wq("What time is it?", clk(9, 30, r=50), "half past {B}"), "9", "What time is it? half past ___", "Time", "last term"),
 ]
 
 L = dict(
@@ -36,12 +37,12 @@ L = dict(
     grade="Grade 1",
     title="Flexibly partition numbers to 100",
     ican="I can split a 2-digit number into tens and ones in different ways.",
-    ccss="",
+    ccss="1.NBT.B.2, 2.NBT.A.1",
     wrm="WRM Year 2 · Autumn Block 1 · Step 7",
     prereq=[
-        dict(q=wq("Count the tens and ones.", TO(4, 5), "{B} tens and {B} ones"), a="4 tens and 5 ones", slide="How many tens? How many ones?"),
+        dict(q=wq("Count the tens and ones.", TO(4, 5, s=36), "{B} tens and {B} ones"), a="4 tens and 5 ones", slide="How many tens? How many ones?"),
         dict(q=big("45 = 40 + {B}"), a="5", slide="45 = 40 + ___"),
-        dict(q=wq("Write the number.", TO(3, 2), "{B}"), a="32", slide="3 tens and 2 ones. What number?"),
+        dict(q=wq("Write the number.", TO(3, 2, s=36), "{B}"), a="32", slide="3 tens and 2 ones. What number?"),
     ],
     intro=dict(
         vocab=[("partition", "split a number into parts"), ("tens", "groups of 10"), ("ones", "single cubes")],
@@ -58,13 +59,13 @@ L = dict(
              notes="46 is 4 tens and 6 ones. Use only 3 tens: 30. The other ten goes to the ones: 10 + 6 = 16."),
     ],
     wedo=[
-        dict(prompt="Count the tens and ones. Complete.", svg=TO(3, 12), work=big("42 = 30 + {B}"), a="12"),
+        dict(prompt="Count the tens and ones. Complete.", svg=TO(3, 12, s=44), work=big("42 = 30 + {B}"), a="12"),
         dict(prompt="Complete the part-whole model.", svg=PW(64, [50, None], r=50), work=big("64 = 50 + {B}"), a="14"),
         dict(prompt="Tiny says: “56 = 40 + 6.” Circle True or False. Explain.", work=TF + big("56 = 40 + {B}"),
              a="False. It is 16."),
     ],
     youdo=[
-        dict(stars=1, prompt="Count. Complete.", svg=TO(1, 17), work=big("27 = 10 + {B}"), a="17"),
+        dict(stars=1, prompt="Count. Complete.", svg=TO(1, 17, s=44), work=big("27 = 10 + {B}"), a="17"),
         dict(stars=1, prompt="Complete the part-whole model.", svg=PW(38, [20, None], r=50), work=big("38 = 20 + {B}"), a="18"),
         dict(stars=1, prompt="Partition 45 in 2 ways.", work=big("45 = 40 + {B}") + big("45 = 30 + {B}"), a="5 · 15"),
         dict(stars=2, prompt="Partition 63 in 2 ways.", work=big("63 = 50 + {B}") + big("63 = 40 + {B}"), a="13 · 23"),
@@ -81,7 +82,7 @@ L = dict(
     ],
 )
 L["student_intro"] = "In this lesson we will split numbers into tens and ones in different ways. The number stays the same."
-finish_warm(L, WARM4, "Count on from 6 for box 1; build 8 and 8 with cubes for box 2; touch each coin for box 3; use a hundred square for box 4.")
+finish_warm(L, WARM4, "Count on from 6 for box 1; build 8 and 8 with cubes for box 2; touch each coin for box 3; use a geared clock for box 4.")
 
 L["guide_src"] = "Guide D · WRM Y2 · Autumn · Block 1 · Step 7 · Flexibly partition numbers to 100"
 L["guide_url"] = "https://drive.google.com/file/d/1b3k6ZwEr5bgsLnGsuYXY9y4dSW9czTir/view"
@@ -90,7 +91,7 @@ L["guide"] = guide(
     dnm="unbundle a REAL ten into 10 ones: the parts change, the whole does not. 15 ones is fine: “1 ten and 17 ones is still 27.”",
     model="Bundled straws or tens rods, then a part-whole model with the same number.",
     avoid="Adding or subtracting across 10 (later). Writing digits side by side (2 tens 15 ones as “215”).",
-    strands=["addition facts (fluency)", "doubling (last week)", "money (last month)", "count in 10s (last term)"],
+    strands=["addition facts (fluency)", "doubling (last week)", "money (last month)", "time (last term)"],
     checks=["4 tens and 5 ones.", "45 = 40 + 5.", "3 tens and 2 ones: 32."],
     gate="if children cannot read a 2-digit number as tens and ones, stay there. Count bundles, then single straws.",
     vocab=[("partition", "split a number into parts"), ("tens", "groups of 10"), ("ones", "single cubes")],
@@ -165,8 +166,77 @@ attach(L, {
     ],
     "exit": [
         N("In this problem we partition 53 in 2 ways.", "50 + 3 and 40 + 13.", ["53 = 50 + 3.", "Break a ten: 40 + 13."], "Read the question aloud.",
-          "Read aloud; no prompting.", "Writing 3 and 3. Note it.", reveals="Standard and unbundled partitions."),
+          "Read aloud; no prompting.", "Writing 3 and 3. Note it.", reveals="Standard and unbundled partitions.", tools=[BUN(5, 3), BUN(4, 13)]),
         N("In this problem we check Tiny.", "30 + 40 = 70, not 74.", ["Add 30 + 40.", "Circle False."], "Read the question aloud.", "Read aloud.",
-          "Circling True. Note it.", reveals="Keeps the whole the same."),
+          "Circling True. Note it.", reveals="Keeps the whole the same.", tools=[BUN(7, 4), PWT(74, [70, 4])]),
     ],
 })
+
+# 26 Nov (Tim): a visual / concrete support card on every problem and teacher wording + tools for each warm-up box.
+from lessons import _gd  # noqa: E402
+
+
+def S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return _gd(support=d)
+
+
+def SPLIT(n, tens):
+    """support card: n = tens*10 + the rest, by breaking tens into ones."""
+    t0, o0 = divmod(n, 10)
+    rest = n - tens * 10
+    brk = t0 - tens
+    return S([f"Build {n} with {t0} ten rods and {o0} cubes.", (f"Swap {brk} rod{'s' if brk > 1 else ''} for {10 * brk} cubes." if brk else "Keep all the rods."),
+              f"Count: {tens} rods = {tens * 10}, {rest} cubes = {rest}. Still {n}."],
+             [f"Draw a part-whole model: {n} on top.", f"Write {tens * 10} in one part, {rest} in the other.", f"Check: {tens * 10} + {rest} = {n}."],
+             f"“We did not add or take away any cubes. {n} = {tens * 10} + {rest}.”", [BUN(tens, rest), PWT(n, [tens * 10, rest])])
+
+
+SUP = {
+    "prereq": [
+        S(["Build 45 with 4 rods and 5 cubes.", "Touch each rod: 10, 20, 30, 40.", "Touch each cube: 5 ones."], ["Draw 4 long lines and 5 dots.", "Write 4 tens and 5 ones."], "“Each rod is 1 ten.”", [BUN(4, 5)]),
+        SPLIT(45, 4),
+        S(["Build 3 rods and 2 cubes.", "Count 10, 20, 30, 31, 32."], ["Draw 3 long lines and 2 dots.", "Write 32: tens first."], "“Tens first, then ones.”", [BUN(3, 2)]),
+    ],
+    "ido": [SPLIT(35, 3), SPLIT(35, 2), SPLIT(46, 3)],
+    "wedo": [SPLIT(42, 3), SPLIT(64, 5),
+             S(["Build 40 + 6: 4 rods and 6 cubes.", "Count it: 46, not 56.", "Build 56 with 4 rods: 16 cubes are needed."], ["Draw 56 in a part-whole model: 40 and 16."],
+               "“40 + 6 is 46. For 56 with 4 tens we need 16 ones.”", [BUN(4, 16), PWT(56, [40, 16])])],
+    "youdo": [SPLIT(27, 1), SPLIT(38, 2),
+              S(["Build 45: 4 rods, 5 cubes. 45 = 40 + 5.", "Swap 1 rod for 10 cubes: 3 rods, 15 cubes.", "45 = 30 + 15."], ["Draw 2 part-whole models for 45.", "40 and 5; 30 and 15."],
+                "“1 ten less means 10 more ones.”", [BUN(4, 5), BUN(3, 15)]),
+              S(["Build 63: 6 rods, 3 cubes.", "Swap 1 rod: 5 rods, 13 cubes.", "Swap 1 more rod: 4 rods, 23 cubes."], ["Draw 2 part-whole models for 63.", "50 and 13; 40 and 23."],
+                "“Each rod we break gives 10 more ones.”", [BUN(5, 13), BUN(4, 23)]),
+              S(["Build each card with rods and cubes.", "Count each one: 52, 52, 70, 52."], ["Write the tens and ones of each card.", "Circle every 52."], "“There can be more than 1 way to make 52.”", [BUN(4, 12), BUN(3, 22), BUN(2, 32)]),
+              S(["Take 2 rods and 15 cubes.", "Swap 10 cubes for 1 rod: 3 rods and 5 cubes.", "That is 35."], ["Draw 2 long lines and 15 dots.", "Ring 10 dots: 1 more ten."], "“15 ones is 1 ten and 5 ones.”", [BUN(2, 15)]),
+              S(["Build 81: 8 rods, 1 cube.", "Take 21 away: 2 rods and 1 cube.", "6 rods are left: 60."], ["Draw a part-whole model: 81 on top, 21 in one part.", "Count on from 21 to 81 in tens: 60."],
+                "“21 is one part. The other part is 60.”", [PWT(81, ["?", 21]), BUN(8, 1)]),
+              S(["Take 2 rods and 13 cubes.", "Swap 10 cubes for 1 rod: 3 rods and 3 cubes.", "That is 33, not 213."], ["Draw 2 long lines and 13 dots.", "Ring 10 dots: 1 more ten."], "“We count tens and ones. We do not write the digits side by side.”", [BUN(2, 13)])],
+    "exit": [SPLIT(53, 4),
+             S(["Build 30 + 40: 3 rods and 4 rods.", "Count the rods: 70.", "74 needs 4 cubes too."], ["Draw 7 long lines.", "Count in 10s: 70."], "“30 + 40 = 70, not 74.”", [BUN(7, 0), PWT(74, [70, 4])])],
+}
+for sec in SUP:
+    assert len(SUP[sec]) == len(L[sec]), sec
+    for p, c in zip(L[sec], SUP[sec]): p["guide"] = p["guide"] + c
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we add 6 and 7.", steps=["Start at 7.", "Make 10: 7 + 3.", "3 more: 13."], point="6 + 7 is 10 + 3: we move 3 to make a ten.",
+        ell="Frame: “6 + 7 = 13.”", tier2="Give 2 ten frames and counters.", watch="Answering 12. Response: “Start at 7, count on 6.”", tools=[{"k": "tenframe", "count": 7, "count2": 6}],
+        support=dict(concrete=["Put 7 counters in a ten frame.", "Add 6: 3 fill the frame, 3 go in the next.", "1 ten and 3: 13."], visual=["Draw a number line 7 to 13.", "Jump 3 to 10, then 3 to 13."],
+                     say="“Fill the ten first, then count the rest.”", tools=[{"k": "tenframe", "count": 7, "count2": 6}, {"k": "numberline", "from": 6, "to": 14, "jumps": [[7, 10, "+3"], [10, 13, "+3"]]}])),
+    _gd(intro="In this box we double 8.", steps=["8 + 8.", "8 + 2 = 10.", "6 more: 16."], point="Double means the same again: 8 and 8 is 10 and 6.",
+        ell="Frame: “Double 8 is 16.”", tier2="Show 8 cubes and 8 more.", watch="Writing 10. Response: “Count both 8s.”", tools=[{"k": "tenframe", "count": 8, "count2": 8}],
+        support=dict(concrete=["Make 2 towers of 8 cubes.", "Move 2 cubes to make one tower of 10.", "10 and 6: 16."], visual=["Draw 2 rows of 8 dots.", "Ring 10, count the rest."],
+                     say="“Fill the ten first.”", tools=[{"k": "tenframe", "count": 8, "count2": 8}])),
+    _gd(intro="In this box we count the coins.", steps=["10, 20.", "Then 5 more: 25.", "Write 25."], point="Count the biggest coins first, then count on.",
+        ell="Frame: “There are 25 dirhams.”", tier2="Give real or paper coins.", watch="Writing 3 (the number of coins). Response: “How much is each coin worth?”",
+        tools=[{"k": "coins", "coins": [10, 10, 5]}],
+        support=dict(concrete=["Lay the coins in order: 10, 10, 5.", "Touch and count on: 10, 20, 25."], visual=["Draw a number line 0 to 30.", "Jump 10, 10, 5."],
+                     say="“Each coin has its own value. We count on.”", tools=[{"k": "coins", "coins": [10, 10, 5]}])),
+    _gd(intro="In this box we read half past 9.", steps=["The long hand points to 6: half past.", "The short hand is past 9.", "Write 9."], point="At half past, the long hand has gone half way round from 12.",
+        ell="Frame: “It is half past 9.”", tier2="Use a geared clock.", watch="Writing 6 (the long hand). Response: “The short hand tells the hour.”", tools=[{"k": "clock", "time": "9:30"}],
+        support=dict(concrete=["Set a geared clock to 9 o'clock.", "Turn the long hand half way round to 6.", "The short hand moves half way to 10."], visual=["Draw a clock. Shade the half the long hand went round."],
+                     say="“Half past 9 is half an hour after 9 o'clock.”", tools=[{"k": "clock", "time": "9:00", "to": "9:30"}])),
+]
+for w, g in zip(L["warm4"], L["warm4_guides"]): w["guide"] = g

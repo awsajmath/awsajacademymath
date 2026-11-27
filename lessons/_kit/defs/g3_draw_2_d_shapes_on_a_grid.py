@@ -31,7 +31,7 @@ WARM4 = [
     calc("8 × 4 =", "32", "Multiplication facts", "fluency"),
     Wm(wq("Lunch starts at 11:40. It lasts 30 minutes. When does it end?") + big("{B}"), "12:10", "11:40 plus 30 minutes.",
        "Problems with time", "last week"),
-    calc("QR 5 − QR 1.50 =", "QR 3.50", "Money", "last month"),
+    Wm(big("500 dh − 150 dh = {B} dh"), "350", "500 dh − 150 dh = ___ dh", "Money", "last month", calc=True),
     Wm(wq("Round 4,260 to the nearest 100.") + big("{B}"), "4,300", "Round 4,260 to the nearest 100.", "Rounding", "last term"),
 ]
 

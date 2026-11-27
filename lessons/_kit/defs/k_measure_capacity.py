@@ -13,7 +13,7 @@ from defs._yb38 import balance
 
 YN = choices(["Yes", "No"])
 JUG = lambda jugs: {"k": "jug", "scale": False, "jugs": jugs}
-CT = lambda n: {"k": "counters", "n": n}
+CT = lambda n: {"k": "objects", "kind": "cup", "n": n}
 
 WARM4 = [
     Wm(wq("How many apples?", group("apple", 6, s=46, per=3), "{B}"), "6", "Count the apples.", "Count", "fluency"),
@@ -63,7 +63,7 @@ L = dict(
         dict(stars=1, prompt="Count the full cups.", svg=cups_fill("bucket", 7, s=0.7), wide=True, work=fr("The capacity is {B} cups."), a="7"),
         dict(stars=2, prompt="Tiny says: “The capacity of the bottle is 6 cups.” Look at the cups. Circle True or False.",
              svg=cups_fill("bottle", 6, full=False, s=0.7), wide=True, work=TF, a="False. The cups are not full."),
-        dict(stars=2, prompt="4 cups fill 1 jug. How many cups fill 2 jugs?", svg=cups_fill("jug", 4, s=0.7), wide=True, work=fr("{B} cups"), a="8"),
+        dict(stars=2, prompt="3 cups fill 1 bottle. How many cups fill 2 bottles?", svg=cups_fill("bottle", 3, s=0.7), wide=True, work=fr("{B} cups"), a="6"),
         dict(stars=2, prompt="Which has the greater capacity? Circle it.", svg=labeled([cups_fill("tank", 9, s=0.55), cups_fill("jug", 4, s=0.55)], gap=40),
              wide=True, work=choices(["A", "B"]), a="A (9 cups)"),
         dict(stars=3, prompt="Circle all the rows of full cups.",
@@ -73,9 +73,9 @@ L = dict(
            a="15 (5, 10, 15)"),
     ],
     exit=[
-        dict(wide=True, prompt="4 cups fill 1 jug. How many cups fill 2 jugs?", svg=cups_fill("jug", 4, s=0.6), work=fr("{B} cups"), a="8"),
-        dict(wide=True, prompt="Tiny says: “The capacity of the jug is 3 cups.” The cups are not full. Is Tiny right?",
-             svg=cups_fill("jug", 3, full=False, s=0.6), work=YN, a="No. Each cup must be full."),
+        dict(wide=True, prompt="2 cups fill 1 glass. How many cups fill 2 glasses?", svg=cups_fill("tall", 2, s=0.6), work=fr("{B} cups"), a="4"),
+        dict(wide=True, prompt="Tiny says: “The capacity of the bucket is 4 cups.” The cups are not full. Is Tiny right?",
+             svg=cups_fill("bucket", 4, full=False, s=0.6), work=YN, a="No. Each cup must be full."),
     ],
 )
 L["student_intro"] = "In this lesson we will count how many cups fill a container."
@@ -103,7 +103,7 @@ L["guide"] = guide(
     stuck="Use real cups and a jug. Pour one cup at a time and put a cube aside for each cup.",
     indep="Check every student's first ★ problem within 2 minutes. Cups, a jug and water or rice on a tray. Read each problem aloud.",
     skip="Protect: count full cups and say the stem. Leave the ★★★ problems until counting full cups is secure.",
-    exits=["4 cups for 1 jug, 8 for 2 jugs: scales up.", "Cups not full: Tiny is not right (every cup must be full)."],
+    exits=["2 cups for 1 glass, 4 for 2 glasses: scales up.", "Bucket, cups not full: Tiny is not right (every cup must be full)."],
     show="Pour 3 cups that are not full into a jug. “Is the capacity 3 cups? How do you know?” (No: the cups are not full.)",
     stems="“___ cups fill the ___.” “The capacity of the ___ is ___ cups.”",
     support="Plastic cups (all the same), a jug, a bucket, a bottle, water or rice, a tray, cubes to tally.",
@@ -154,8 +154,8 @@ attach(L, {
         N("In this problem we check Tiny.", "★★ The cups are not full: Tiny is not right.", ["Is each cup full?", "Circle False."],
           "Frame: “False. The cups are not full.”", "Show half cups with real water.", "Circling True. Response: “Look at the top of each cup.”",
           tell="“Every cup must be full.”", tools=[JUG([1.0, 0.55])]),
-        N("In this problem we fill 2 jugs.", "★★ 4 and 4 more: 8 cups.", ["4 for 1 jug.", "4 more for the next.", "Count all: 8."],
-          "Frame: “8 cups fill 2 jugs.”", "8 counters in 2 groups.", "Writing 4. Response: “2 jugs. Count them all.”", tell="“Count the cups for each jug.”", tools=[CT(8)]),
+        N("In this problem we fill 2 bottles.", "★★ 3 cups fill 1 bottle, and 3 more fill the next: 6 cups.", ["3 for 1 bottle.", "3 more for the next.", "Count all: 6."],
+          "Frame: “6 cups fill 2 bottles.”", "6 counters in 2 groups of 3.", "Writing 3. Response: “2 bottles. Count them all.”", tell="“Count the cups for each bottle.”", tools=[CT(6)]),
         N("In this problem we compare capacity.", "★★ The tank holds 9 cups, the jug 4 cups: A.", ["Count the cups for each.", "Circle the one with more."],
           "Frame: “A holds more. 9 is more than 4.”", "Cube towers of 9 and 4.", "Circling B. Response: “Which needs more cups?”",
           tell="“More cups means more capacity.”", tools=[JUG([0.9, 0.4])]),
@@ -167,11 +167,87 @@ attach(L, {
           tell="“Draw it first.”", reveals="Scales up. Skip if overloaded.", tools=[CT(15)]),
     ],
     "exit": [
-        N("In this problem we fill 2 jugs.", "4 and 4 more: 8.", ["Count 4 and 4 more."], "Read it aloud.", "Read aloud; allow counters.",
-          "Writing 4. Note it.", reveals="Scales the unit count up."),
-        N("In this problem we check Tiny.", "The cups are not full: Tiny is not right.", ["Look at the cups.", "Circle No."], "Read it aloud.",
-          "Read aloud.", "Circling Yes. Note it; reteach full cups.", reveals="Knows every unit must be full."),
+        N("In this problem we fill 2 glasses.", "2 cups for 1 glass and 2 more for the next: 4.", ["2 for 1 glass.", "2 more for the next.", "Write 4."], "Read it aloud.", "Read aloud; allow counters.",
+          "Writing 2. Note it.", reveals="Scales the unit count up.", tools=[CT(4)]),
+        N("In this problem we check Tiny.", "The cups are not full, so 4 cups that are not full are not 4 cups: Tiny is not right.", ["Look at the cups.", "Full? No.", "Circle No."], "Read it aloud.",
+          "Read aloud.", "Circling Yes. Note it; reteach full cups.", reveals="Knows every unit must be full.", tools=[JUG([1.0, 0.5])]),
     ],
 })
 big_boxes(L)
 finish(L)
+
+# ---- 26 Nov: Visual / concrete support card on every problem, warm-up teacher wording and tools (QA qw1)
+from lessons import _gd
+
+
+def S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def add_support(L, cards):
+    for sec, lst in cards.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, s in zip(L[sec], lst):
+            p["guide"] = str(p["guide"]) + _gd(support=s)
+
+
+def WG(intro, steps, point, ell, tier2, watch, tools, support):
+    return _gd(intro=intro, steps=steps, point=point, ell=ell, tier2=tier2, watch=watch, tools=tools, support=support)
+
+def FILL(n, what):
+    return [f"Fill a cup to the top with rice or water.", f"Pour it into the {what}. Drop 1 cube in a pot.", f"Repeat until the {what} is full. Count the cubes: {n}."]
+
+
+def FV(n, what):
+    return [f"Draw the {what} and {n} cups.", "Check each cup is full to the top.", f"Tick each cup as you count: {n}."]
+
+
+add_support(L, {
+    "prereq": [
+        S(["Pour water into a clear glass to the top.", "Put a hand flat on the top: full."], ["Draw a glass.", "Color it to the top line."], "“Full means filled to the top.”", [JUG([1.0, 0.35])]),
+        S(["Put 5 plastic cups in a row.", "Touch each cup as you count: 5."], ["Draw 5 cups.", "Tick each cup as you count."], "“The last number tells how many: 5.”", [CT(5)]),
+        S(["Pour 1 cup of rice into a bucket.", "See: the bucket is far from full."], ["Draw a big bucket and a small cup.", "Ring the bigger one."], "“The bucket is bigger inside, so it holds more.”", [JUG([0.9, 0.3])]),
+    ],
+    "ido": [
+        S(FILL(4, "jug"), FV(4, "jug"), "“Each full cup is 1 unit. 4 full cups fill the jug: the capacity is 4 cups.”", [CT(4), {"k": "jug", "value": 4, "max": 8, "step": 1, "unit": "cups"}]),
+        S(FILL(6, "bucket"), FV(6, "bucket"), "“6 full cups fill the bucket: the capacity is 6 cups.”", [CT(6), {"k": "jug", "value": 6, "max": 8, "step": 1, "unit": "cups"}]),
+    ],
+    "wedo": [
+        S(FILL(3, "bottle"), FV(3, "bottle"), "“3 full cups fill the bottle.”", [CT(3)]),
+        S(["Pour 3 half cups into a jug.", "Is the jug full? No.", "Now pour full cups."], ["Draw 3 cups that are half full.", "Draw the top line on each. They do not reach it."], "“A cup that is not full does not count as 1 cup.”", [JUG([1.0, 0.5])]),
+        S(["Put 4 cups by 1 jug and 4 cups by a second jug.", "Count all the cups: 8."], ["Draw 2 jugs.", "Draw 4 cups under each. Count all: 8."], "“4 for 1 jug and 4 more for the next: 8.”", [CT(8), {"k": "equalgroups", "groups": 2, "each": 4, "total": 8, "item": "cups"}]),
+        S(["Build a tower of 4 cubes for the jug and 2 cubes for the bottle.", "The taller tower holds more."], ["Draw 4 cups and 2 cups in rows.", "Match them. 4 has more."], "“4 cups is more than 2 cups, so the jug has the greater capacity.”", [{"k": "compare", "a": 4, "b": 2}]),
+    ],
+    "youdo": [
+        S(FILL(5, "pot"), FV(5, "pot"), "“5 full cups: the capacity is 5 cups.”", [CT(5)]),
+        S(FILL(2, "tall glass"), FV(2, "tall glass"), "“2 full cups fill the tall glass.”", [CT(2)]),
+        S(FILL(7, "bucket"), FV(7, "bucket"), "“5 and 2 more: 7 cups.”", [CT(7)]),
+        S(["Pour 6 half cups into a bottle.", "Look at each cup: not full."], ["Draw 6 half cups.", "Mark the top line on each."], "“The cups are not full, so they are not 6 cups.”", [JUG([1.0, 0.55])]),
+        S(["Put 3 cups by 1 bottle and 3 cups by a second bottle.", "Count all: 6."], ["Draw 2 bottles.", "Draw 3 cups under each. Count all: 6."], "“3 and 3 more: 6 cups.”", [CT(6), {"k": "equalgroups", "groups": 2, "each": 3, "total": 6, "item": "cups"}]),
+        S(["Build towers of 9 and 4 cubes.", "The taller tower is the tank."], ["Draw 9 cups and 4 cups in rows.", "Match them. 9 has more."], "“9 cups is more than 4 cups.”", [{"k": "compare", "a": 9, "b": 4}]),
+        S(["Fill 3 cups to the top and 3 cups half way.", "Sort them: full and not full."], ["Draw a line at the top of each cup.", "Ring the rows that reach the line."], "“Full means to the top. Circle every full row.”", [JUG([1.0, 0.55])]),
+        S(["Put 5 cups by each of 3 jugs.", "Count all the cups: 5, 10, 15."], ["Draw 3 jugs with 5 cups under each.", "Count in 5s: 15."], "“Each jug is 5 cups. 3 jugs: 15 cups.”", [CT(15), {"k": "equalgroups", "groups": 3, "each": 5, "total": 15, "item": "cups"}]),
+    ],
+    "exit": [
+        S(["Put 2 cups by 1 glass and 2 cups by a second glass.", "Count all: 4."], ["Draw 2 glasses.", "Draw 2 cups under each. Count all: 4."], "“2 and 2 more: 4 cups.”", [CT(4), {"k": "equalgroups", "groups": 2, "each": 2, "total": 4, "item": "cups"}]),
+        S(["Pour 4 half cups into a bucket.", "Look: the cups are not full."], ["Draw 4 half cups.", "Mark the top line on each."], "“Every cup must be full to count.”", [JUG([1.0, 0.5])]),
+    ],
+})
+
+L["warm4_guides"] = [
+    WG("In this box we count apples.", ["Touch each apple.", "Say one number for each.", "Write 6."], "The last number we say is how many: 6.",
+       "Frame: “There are 6 apples.”", "Put a counter on each apple.", "Counting an apple twice. Response: “Touch each one once.”", [{"k": "objects", "kind": "apple", "n": 6}],
+       S(["Put 6 counters in 2 rows of 3.", "Touch each one: 1 to 6."], ["Draw 6 dots.", "Tick each dot."], "“3 and 3 is 6.”", [{"k": "tenframe", "count": 6}])),
+    WG("In this box we read a balance scale.", ["The scale is level.", "Count the cubes: 3.", "Write 3."], "Level means the same mass: the apple balances 3 cubes.",
+       "Frame: “The apple is the same as 3 cubes.”", "Use a real balance, an apple and cubes.", "Writing 1. Response: “Count the cubes, not the apple.”",
+       [{"k": "scale", "mode": "balance", "left": ["apple"], "right": ["cube", "cube", "cube"]}],
+       S(["Put an apple on one pan.", "Add cubes to the other pan until it is level. Count: 3."], ["Draw the scale level.", "Draw 3 cubes on one side."], "“Level means the same.”", [{"k": "scale", "mode": "balance", "left": ["apple"], "right": ["cube", "cube", "cube"]}])),
+    WG("In this box we count on to 20.", ["Say 17, 18, 19.", "The next number is 20.", "Write 20."], "After 19 comes 20: 2 full tens.",
+       "Frame: “After 19 comes 20.”", "Point along a number track.", "Writing 110. Response: “After 19 comes twenty.”", [{"k": "numbertrack", "from": 15, "to": 20, "hide": [20]}],
+       S(["Fill 2 ten frames to 19.", "Add 1 counter: 20."], ["Draw the track 17 to 20.", "Hop 1 box after 19."], "“19 and 1 more is 20.”", [{"k": "tenframe", "count": 19, "frames": 2}])),
+    WG("In this box we add 5 and 3.", ["Count the top row: 5.", "Count on the bottom row: 6, 7, 8.", "Write 8."], "Add means put together: 5 and 3 make 8.",
+       "Frame: “5 and 3 make 8.”", "Use 5 red and 3 yellow counters.", "Writing 53. Response: “Put them together and count.”", [{"k": "tenframe", "count": 8}],
+       S(["Put 5 red and 3 yellow counters on a ten frame.", "Count all: 8."], ["Draw 5 dots and 3 dots.", "Count on from 5: 6, 7, 8."], "“5 and 3 make 8.”", [{"k": "partwhole", "whole": "?", "parts": [5, 3], "answer": 8}])),
+]

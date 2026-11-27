@@ -20,7 +20,7 @@ WARM4 = [
     calc("6 × 7 =", "42", "Multiplication facts", "fluency"),
     calc("72 ÷ 8 =", "9", "Division facts", "last week"),
     Wm(big("A rectangle is 5 cm long and 3 cm wide.") + big("Perimeter = {B} cm"), "16", "Perimeter of a 5 cm by 3 cm rectangle?", "Perimeter", "last month"),
-    Wm(big("Write QR 4 and 35 dh with a decimal point.") + big("QR {B}"), "4.35", "QR 4 and 35 dh = QR ___", "Money", "last term"),
+    Wm(big("Write QR 4 and 35 dh in dirhams.") + big("{B} dh"), "435 dh", "QR 4 and 35 dh = ___ dh", "Money", "last term"),
 ]
 
 L = dict(
@@ -99,7 +99,7 @@ L["guide"] = guide(
     dnm="move across first, then up or down. Count the jumps, not the lines. Left or right changes the first number; up or down changes the second.",
     model="A first-quadrant grid with the move drawn in red from the point: across, then up or down. Tracing paper to slide a shape.",
     avoid="Negative coordinates; turning or flipping the shape; describing the move as one diagonal step.",
-    strands=["multiplication facts (fluency)", "division facts (last week)", "perimeter (last month)", "money with a decimal point (last term)"],
+    strands=["multiplication facts (fluency)", "division facts (last week)", "perimeter (last month)", "money in dirhams (last term)"],
     checks=["Reads (4, 3) on a grid.", "Counts 5 squares from A to B.", "Knows translate means slide."],
     gate="if reading or plotting coordinates is shaky, stay on the check: across first, then up. Then move point A down 3 on a grid.",
     vocab=[("translate", "slide: no turn, no flip"), ("coordinates", "(across, up)"), ("vertex", "a corner point")],

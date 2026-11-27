@@ -29,8 +29,8 @@ L = dict(
     warm=[],   # replaced by the 4-box spaced warm-up L["warm4"] (yb26)
     prereq=[
         dict(q=f'<div class="vis">{tfn(7, cell=26)}</div><p class="big">7 + {SBOX} = 10</p>', a="3", slide="7 + ___ = 10"),
-        dict(q=f'How many ones in 57?<p class="big">{SBOX}</p>', a="7", slide="How many ones in 57?"),
-        dict(q=f'What is the <b>next 10</b> after 43?<p class="big">{SBOX}</p>', a="50", slide="What is the next 10 after 43?"),
+        dict(q=f'Write how many ones are in 57.<p class="big">{SBOX}</p>', a="7", slide="Write how many ones are in 57."),
+        dict(q=f'Write the <b>next 10</b> after 43.<p class="big">{SBOX}</p>', a="50", slide="Write the next 10 after 43."),
     ],
     intro=dict(
         vocab=[("bond to 10", "2 numbers that make 10"), ("next 10", "the multiple of 10 just after"), ("multiple of 10", "10, 20, 30 ...")],
@@ -48,7 +48,7 @@ L = dict(
              notes="DO: Build 57. Add yellow ones until the ones make a ten: 58, 59, 60. SAY: '7 needs 3. 57 + 3 = 60.' Do not count all the cubes."),
     ],
     wedo=[
-        dict(prompt="Add ones to make the next 10.", svg=b10(84, s=12, add=6), work=eq("84 + {B} = 90"), a="6",
+        dict(prompt="Draw ones to make the next 10.", svg=_w(b10(84, s=12)), work=eq("84 + {B} = 90"), a="6",
              notes="Partners: A says 'The bond to 10 for 4 is 6.' B says '84 + 6 = 90.' ASK: 'Why 90, not 100?'"),
         dict(prompt="Find the next 10.", work=eqs("The next 10 after 37 is {B}.", "37 + {B} = {B}"), a="40 · 37 + 3 = 40",
              notes="ASK: 'How many tens in 37? 3. The next ten is 4 tens: 40.' 'The bond to 10 for 7 is 3.'"),
@@ -59,10 +59,10 @@ L = dict(
              notes="SAY: 'The box is first now. It still asks: what goes with 26 to make 30?' Draw the jump 26 to 30. 'Bond for 6 is 4.'"),
     ],
     youdo=[
-        dict(stars=1, prompt="Draw 2 counters in the ten frames.", svg=tfn(28, cell=24, per=3, write=True), work=eqs("8 + 2 = {B}", "28 + 2 = {B}"), a="10 · 30"),
+        dict(stars=1, prompt="Draw 2 counters in the ten frames.", svg=tfn(28, cell=30, per=3, write=True), work=eqs("8 + 2 = {B}", "28 + 2 = {B}"), a="10 · 30"),
         dict(stars=1, prompt="Draw ones to make the next 10.", svg=_w(b10(64, s=12)), work=eq("64 + {B} = 70"), a="6"),
         dict(stars=1, prompt="Write the next 10.", work=eqs("27 → {B}", "16 → {B}", "45 → {B}", "81 → {B}"), a="30 · 20 · 50 · 90"),
-        dict(stars=2, prompt="Use the number line.", svg=bridge_line(30, 40, unit=40, write=True), work=eq("32 + {B} = 40"), a="8"),
+        dict(stars=2, prompt="Use the number line.", svg=bridge_line(30, 40, unit=60, write=True), work=eq("32 + {B} = 40"), a="8"),
         dict(stars=2, prompt="Fill in the missing numbers.", work=eqs("47 + {S} = 50", "75 + {S} = 80", "18 + {S} = 20", "91 + {S} = 100"), a="3 · 5 · 2 · 9"),
         dict(stars=2, prompt="Fill in the missing numbers.", work=eqs("{S} + 62 = 70", "{S} + 39 = 40", "80 = 74 + {S}", "100 = {S} + 93"), a="8 · 1 · 6 · 7"),
         dict(stars=3, prompt="Max says: “4 + 6 = 10, so 14 + 6 = 20 and 24 + 6 = 30.” Write 3 more facts like Max.", work=eqs("{B} + 6 = {B}", "{B} + 6 = {B}", "{B} + 6 = {B}"),
@@ -191,3 +191,98 @@ finish(L, "In this lesson we will add to the next 10. We use a bond to 10.",
             youdo=[[{"k": "tenframe", "count": 10, "count2": 8}], [{"k": "bundles", "tens": 6, "ones": 4}], [{"k": "hundred", "end": 100}],
                    [{"k": "numberline", "from": 30, "to": 40}], [{"k": "tenframe", "count": 7}], None, [{"k": "hundred", "end": 100}], [{"k": "numberline", "from": 50, "to": 60}]],
             exit=[[{"k": "numberline", "from": 60, "to": 70}], [{"k": "tenframe", "count": 3}]]))
+L["wedo"][2]["prompt"] = "Rosie says: “2 + 8 = 10, so 72 + 8 = 80.” Circle Yes or No."
+L["youdo"][4]["prompt"] = "Complete the additions."
+L["youdo"][7]["prompt"] = "Sam says: “56 + 5 = 60.” Circle Yes or No."
+
+
+# ---------- 26 Nov (Tim, HANDOFF 1, 2, 3): problem tools with its numbers, support card on every problem, warm-up guides ----------
+def _settools(p, tools):
+    import json as _j, html as _h
+    new = f'<div class="gtools" data-tools="{_h.escape(_j.dumps(tools))}"></div>'
+    g = p.get("guide", "")
+    p["guide"] = re.sub(r'^<div class="gtools" data-tools="[^"]*"></div>', lambda m: new, g, 1) if g.startswith('<div class="gtools"') else new + g
+
+
+def _sup(p, concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    p["guide"] = p.get("guide", "") + _gd(support=d)
+
+
+def _nx(n):
+    t = (n // 10 + 1) * 10; b = t - n
+    return dict(concrete=[f"Build {n}: {n // 10} rods and {n % 10} cubes.", f"Add cubes until the ones make a ten: {b} cubes.", f"Swap the 10 cubes for a rod: {t}."],
+                visual=[f"Draw a number line {t - 10} to {t}.", f"Draw one jump from {n} to {t}. Label it +{b}."],
+                say=f"“{n} has {n % 10} ones. The bond to 10 for {n % 10} is {b}. {n} + {b} = {t}.”",
+                tools=[{"k": "bundles", "tens": n // 10, "ones": n % 10}, {"k": "numberline", "from": t - 10, "to": t, "jumps": [[n, t, "+?"]], "answer": b}, {"k": "tenframe", "count": n % 10}])
+
+
+_sup(L["prereq"][0], concrete=["Put 7 counters on a ten frame.", "Fill the empty squares: 3."], visual=["Draw a part-whole model: 10 is 7 and ?", "Draw 3 dots in the empty squares."],
+     say="“7 and 3 make 10.”", tools=[{"k": "tenframe", "count": 7}, {"k": "partwhole", "whole": 10, "parts": [7, "?"]}])
+_sup(L["prereq"][1], concrete=["Build 57: 5 rods and 7 cubes.", "Touch only the cubes: 7 ones."], visual=["Write 57 in a tens and ones chart.", "Circle the digit under O: 7."],
+     say="“The right digit is the ones.”", tools=[{"k": "bundles", "tens": 5, "ones": 7}, {"k": "pvchart", "cols": ["T", "O"], "digits": 57}])
+_settools(L["prereq"][2], [{"k": "numberline", "from": 40, "to": 50, "marks": [43, {"at": 50, "show": "?"}]}, {"k": "hundred", "window": [41, 50], "shade": [43]}])
+_sup(L["prereq"][2], concrete=["Build 43: 4 rods and 3 cubes.", "The next ten is 1 more rod: 5 rods, 50."], visual=["Find 43 on the hundred square.", "Go to the end of its row: 50."],
+     say="“43 has 4 tens. The next 10 is 5 tens: 50.”", tools=[{"k": "hundred", "window": [41, 50], "shade": [43]}, {"k": "bundles", "tens": 4, "ones": 3}])
+_settools(L["ido"][0], [{"k": "tenframe", "count": 6, "count2": 4}, {"k": "tenframe", "count": 10, "count2": 6}])
+_sup(L["ido"][0], concrete=["Put 6 counters on a ten frame. Add 4: full, 10.", "Put a full frame and 6 more. Add 4: 2 full frames, 20."],
+     visual=["Draw 6 dots and 4 dots in a ten frame.", "Draw the same next to a full frame: 16 + 4 = 20."], say="“6 and 4 make 10, so 16 and 4 make 20.”",
+     tools=[{"k": "tenframe", "count": 6, "count2": 4}, {"k": "tenframe", "count": 10, "count2": 6}])
+_sup(L["ido"][1], **_nx(43))
+_sup(L["ido"][2], **_nx(57))
+_settools(L["wedo"][0], [{"k": "bundles", "tens": 8, "ones": 4}, {"k": "numberline", "from": 80, "to": 90, "jumps": [[84, 90, "+?"]], "answer": 6}])
+_sup(L["wedo"][0], **_nx(84))
+_settools(L["wedo"][1], [{"k": "hundred", "window": [31, 40], "shade": [37]}, {"k": "numberline", "from": 30, "to": 40, "jumps": [[37, 40, "+?"]], "answer": 3}])
+_sup(L["wedo"][1], **_nx(37))
+_sup(L["wedo"][2], **_nx(72) | dict(say="“72 has 2 ones. 2 + 8 = 10, so 72 + 8 = 80. Rosie is right.”"))
+_settools(L["wedo"][3], [{"k": "numberline", "from": 20, "to": 30, "jumps": [[26, 30, "+?"]], "answer": 4}, {"k": "tenframe", "count": 6}])
+_sup(L["wedo"][3], **_nx(26) | dict(say="“The box is first. It still asks: what goes with 26 to make 30? 4.”"))
+_settools(L["youdo"][0], [{"k": "tenframe", "count": 8, "count2": 2}, {"k": "tenframe", "count": 10, "count2": 8}])
+_sup(L["youdo"][0], concrete=["Put 8 counters on a ten frame. Add 2: 10.", "Build 28 on 3 frames. Add 2: 3 full frames, 30."], visual=["Draw 2 dots in the empty squares.", "Count the full frames in 10s: 30."],
+     say="“8 and 2 make 10, so 28 and 2 make 30.”", tools=[{"k": "tenframe", "count": 8, "count2": 2}, {"k": "bundles", "tens": 2, "ones": 8}])
+_settools(L["youdo"][1], [{"k": "bundles", "tens": 6, "ones": 4}, {"k": "numberline", "from": 60, "to": 70, "jumps": [[64, 70, "+?"]], "answer": 6}])
+_sup(L["youdo"][1], **_nx(64))
+_settools(L["youdo"][2], [{"k": "hundred", "shade": [27, 16, 45, 81], "multiples": 10}])
+_sup(L["youdo"][2], concrete=["Build each number with rods and cubes.", "Add 1 rod and take the cubes away: that is the next 10."], visual=["Find each number on the hundred square.", "Go to the end of its row: 30, 20, 50, 90."],
+     say="“The next 10 is the ten just after the number.”", tools=[{"k": "hundred", "shade": [27, 16, 45, 81], "multiples": 10}, {"k": "bundles", "tens": 2, "ones": 7}])
+_settools(L["youdo"][3], [{"k": "numberline", "from": 30, "to": 40, "jumps": [[32, 40, "+?"]], "answer": 8}, {"k": "tenframe", "count": 2}])
+_sup(L["youdo"][3], **_nx(32))
+_settools(L["youdo"][4], [{"k": "tenframe", "count": 7}, {"k": "tenframe", "count": 5}, {"k": "tenframe", "count": 8}, {"k": "tenframe", "count": 1}])
+_sup(L["youdo"][4], concrete=["For each number, put its ones on a ten frame: 7, 5, 8, 1.", "Count the empty squares: 3, 5, 2, 9."],
+     visual=["Draw a jump to the next ten for each.", "Write the bond on the jump."], say="“The answer is the bond to 10 for the ones.”",
+     tools=[{"k": "tenframe", "count": 7}, {"k": "tenframe", "count": 5}, {"k": "tenframe", "count": 8}, {"k": "tenframe", "count": 1}])
+_sup(L["youdo"][5], **_nx(64))
+_settools(L["youdo"][6], [{"k": "hundred", "window": [1, 70], "shade": [4, 14, 24, 34, 44, 54, 10, 20, 30, 40, 50, 60]}])
+_sup(L["youdo"][6], concrete=["Build 34. Add 6 cubes: 40.", "Build 44. Add 6 cubes: 50. Then 54 + 6 = 60."], visual=["On the hundred square, shade 4, 14, 24, 34 ... down the column.", "Each one plus 6 lands on the 10 at the end of the row."],
+     say="“The ones stay 4. 4 and 6 make 10 every time.”", tools=[{"k": "hundred", "window": [1, 70], "shade": [4, 14, 24, 34, 44, 54, 10, 20, 30, 40, 50, 60]}, {"k": "tenframe", "count": 4, "count2": 6}])
+_settools(L["youdo"][7], [{"k": "numberline", "from": 50, "to": 61, "jumps": [[56, 61, "+5"]]}, {"k": "bundles", "tens": 5, "ones": 6}])
+_sup(L["youdo"][7], **_nx(56) | dict(say="“56 has 6 ones. The bond to 10 for 6 is 4, not 5. 56 + 5 = 61.”"))
+_settools(L["exit"][0], [{"k": "numberline", "from": 60, "to": 70, "jumps": [[67, 70, "+?"]], "answer": 3}, {"k": "tenframe", "count": 7}])
+_sup(L["exit"][0], **_nx(67))
+_settools(L["exit"][1], [{"k": "numberline", "from": 50, "to": 60, "jumps": [[53, 60, "+?"]], "answer": 7}, {"k": "tenframe", "count": 3}])
+_sup(L["exit"][1], **_nx(53))
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we add 8 and 2.", steps=["Show 8 on a ten frame.", "Add 2: it is full.", "Write 10."], point="8 and 2 is a bond to 10.",
+        ell="Frame: “8 + 2 = ___.”", tier2="Use a ten frame.", watch="Writing 82. Response: “Add them. Is the frame full?”",
+        tools=[{"k": "tenframe", "count": 8, "count2": 2}],
+        support=dict(concrete=["Put 8 counters on a ten frame.", "Add 2. The frame is full: 10."], visual=["Draw a ten frame with 8 dots.", "Draw 2 more."],
+                     say="“8 and 2 make 10.”", tools=[{"k": "tenframe", "count": 10}, {"k": "partwhole", "whole": 10, "parts": [8, 2]}])),
+    _gd(intro="In this box we count 4 coins of 10 dh.", steps=["Each coin is 10 dh.", "Count in 10s: 10, 20, 30, 40.", "Write 40."], point="Equal coins: count in 10s.",
+        ell="Frame: “There are ___ dirhams.”", tier2="Touch each coin as you count.", watch="Writing 4. Response: “Each coin is 10. Count in 10s.”",
+        tools=[{"k": "coins", "coins": [10, 10, 10, 10], "price": "40 dh"}],
+        support=dict(concrete=["Lay 4 coin cards of 10 dh.", "Put a ten rod on each.", "Count in 10s: 40."], visual=["Draw 4 jumps of 10 on a number line.", "Land on 40."],
+                     say="“4 tens is 40.”", tools=[{"k": "coins", "coins": [10, 10, 10, 10], "price": "40 dh"}, {"k": "bundles", "tens": 4, "ones": 0}])),
+    _gd(intro="In this box we compare 58 and 85.", steps=["58 has 5 tens. 85 has 8 tens.", "8 tens is more.", "Circle 85."], point="Compare the tens first.",
+        ell="Frame: “___ is greater than ___.”", tier2="Build both with base 10.", watch="Circling 58. Response: “Count the tens in each.”",
+        tools=[{"k": "compare", "a": 58, "b": 85}],
+        support=dict(concrete=["Build 58 and 85 with rods and cubes.", "Count the rods: 5 and 8."], visual=["Mark 58 and 85 on a 0 to 100 number line.", "85 is further along."],
+                     say="“85 has more tens, so it is greater.”", tools=[{"k": "bundles", "tens": 8, "ones": 5}, {"k": "numberline", "from": 0, "to": 100, "step": 10, "labels": "all", "marks": [58, 85]}])),
+    _gd(intro="In this box we add 60 and 30.", steps=["6 tens and 3 tens.", "That is 9 tens.", "Write 90."], point="6 + 3 = 9, so 60 + 30 = 90.",
+        ell="Frame: “6 tens and 3 tens is ___ tens.”", tier2="Use rods.", watch="Writing 9. Response: “9 tens is 90.”",
+        tools=[{"k": "bundles", "tens": 9, "ones": 0}],
+        support=dict(concrete=["Lay down 6 rods, then 3 rods.", "Count in 10s: 90."], visual=["Draw a number line in 10s.", "Jump 30 from 60: 90."],
+                     say="“6 tens and 3 tens is 9 tens.”", tools=[{"k": "bundles", "tens": 9, "ones": 0}, {"k": "numberline", "from": 0, "to": 100, "step": 10, "labels": "all", "jumps": [[60, 90, "+30"]]}])),
+]
+for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g

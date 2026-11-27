@@ -183,14 +183,14 @@ def _pv(n):
     return [{"k": "pvchart", "cols": ["H", "T", "O"] if n >= 100 else ["T", "O"], "digits": n}]
 
 
-L["warm"][1] = dict(low=dict(q=f'Find the total.{coins_svg([50, 10, 5], grade="Grade 3")}', a="QR 0.65", slide="Find the total."),
-                    high=dict(q=f'Find the total.{coins_svg([50, 10, 5], grade="Grade 3")}', a="QR 0.65", slide="Find the total."))
+L["warm"][1] = dict(low=dict(q=f'Find the total.{coins_svg([50, 10, 5], grade="Grade 3")}', a="65 dh", slide="Find the total."),
+                    high=dict(q=f'Find the total.{coins_svg([50, 10, 5], grade="Grade 3")}', a="65 dh", slide="Find the total."))
 L["warm4"] = [
     dict(q='<p class="big">48 ÷ 6 =</p>', a="8", slide="48 ÷ 6 = ___", strand="Divide", when="fluency", calc=True),
     dict(q=f'Count the vertices.<div class="vis">{polygon(6, r=56)}</div><p class="frame">{BOX} vertices</p>', a="6 vertices (a hexagon)",
          slide="Count the vertices of the shape. ___ vertices", strand="Geometry", when="last term", calc=False),
-    dict(q=f'Find the total.<div class="vis">{coins_svg([50, 10, 5], grade="Grade 3")}</div><p class="frame">QR {BOX}</p>', a="QR 0.65",
-         slide="Find the total: 0.50, 0.10 and 0.05. QR ___", strand="Money", when="last month", calc=False),
+    dict(q=f'Find the total.<div class="vis">{coins_svg([50, 10, 5], grade="Grade 3")}</div><p class="frame">{BOX} dh</p>', a="65 dh",
+         slide="Find the total: 50 dh, 10 dh and 5 dh. ___ dh", strand="Money", when="last month", calc=False),
     dict(q=f'Circle the <b>greater</b> fraction.{fbars([FR_(9, 2, lab=(2, 9)), FR_(9, 6, lab=(6, 9))], unit=220, h=40)}', a="6/9",
          slide="Circle the greater fraction: 2/9 or 6/9.", strand="Fractions", when="last week", calc=False),
 ]

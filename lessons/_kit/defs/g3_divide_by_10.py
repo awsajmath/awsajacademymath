@@ -2,7 +2,7 @@
 Sources: WRM Y4 Spring Block 1 Step 5 (teaching slides, worksheet Q1 to Q10, answers) and its Guide D teaching guide
 (Curriculum Hub). Whole-number answers only (no tenths yet). Pictures are our own: arrays of rows of 10, base 10
 (hundreds exchanged for tens), and an H | T | O chart with arrows that move every digit one place to the right
-(defs/_yb04.py). Money: QR and 0.10 coins (10 dirhams), Tim 24 Nov."""
+(defs/_yb04.py). Money: QR and 10 dh coins, no decimal point in G3 (Tim, 24 and 27 Nov)."""
 import math
 import svg
 from lessons import BOX, choices, coins_svg
@@ -87,8 +87,8 @@ L = dict(
         dict(stars=2, prompt="Divide 410 by 10 on the place value chart.", svg=chart(410), work=fr(f"410 ÷ 10 = {BOX}"), a="41"),
         dict(stars=2, prompt="Complete.", work=fr(f"270 ÷ 10 = {BOX}") + fr(f"720 ÷ 10 = {BOX}"), a="27 and 72"),
         dict(stars=2, prompt="Find the missing number.", work=fr(f"{BOX} ÷ 10 = 52") + fr(f"{BOX} ÷ 10 = 9"), a="520 and 90"),
-        dict(stars=3, multistep=True, prompt="Aisha has QR 3.40 in 0.10 coins. Find the coins.", svg=coins_svg([10], grade="Grade 3"),
-             work=fr(f"QR 3.40 = {BOX} dirhams") + fr(f"{BOX} ÷ 10 = {BOX} coins"), a="340 dirhams. 340 ÷ 10 = 34 coins."),
+        dict(stars=3, multistep=True, prompt="Aisha has QR 3 and 40 dh in 10 dh coins. Find the coins.", svg=coins_svg([10], grade="Grade 3"),
+             work=fr(f"QR 3 and 40 dh = {BOX} dirhams") + fr(f"{BOX} ÷ 10 = {BOX} coins"), a="340 dirhams. 340 ÷ 10 = 34 coins."),
         dict(stars=3, prompt="Divide by 10. Then divide by 3.", work=fr(f"360 ÷ 10 = {BOX}") + fr(f"{BOX} ÷ 3 = {BOX}"), a="36. 36 ÷ 3 = 12."),
     ],
     exit=[
@@ -203,12 +203,12 @@ finish(L, {
         N("In this problem we find the number before ÷ 10.", "× 10 undoes ÷ 10: 52 × 10 = 520, 9 × 10 = 90.",
           ["Use the inverse: × 10.", "52 × 10 = 520.", "9 × 10 = 90."],
           "Frame: “___ ÷ 10 = 52.”", "Put 52 on the chart. Move each digit one place left.",
-          "Writing 5.2 or 52. Response: “Which number has 52 tens?”", tell="“Multiply by 10 to go back.”", tools=[PV(520), PV(90)]),
-        N("In this problem we find the 0.10 coins in QR 3.40.", "QR 3.40 is 340 dirhams. Each coin is 10 dirhams, so 340 ÷ 10 = 34 coins.",
-          ["Write QR 3.40 as 340 dirhams.", "Each coin is 10 dirhams.", "340 ÷ 10 = 34.", "Write 34 coins."],
-          "Pre-teach: “100 dirhams = QR 1.” Frame: “QR 3.40 = ___ dirhams.”", "Use play 0.10 coins: 10 coins make QR 1.",
+          "Writing 52 or 5,200. Response: “Which number has 52 tens?”", tell="“Multiply by 10 to go back.”", tools=[PV(520), PV(90)]),
+        N("In this problem we find the 10 dh coins in QR 3 and 40 dh.", "QR 3 and 40 dh is 340 dirhams. Each coin is 10 dirhams, so 340 ÷ 10 = 34 coins.",
+          ["Write QR 3 and 40 dh as 340 dirhams.", "Each coin is 10 dirhams.", "340 ÷ 10 = 34.", "Write 34 coins."],
+          "Pre-teach: “100 dirhams = QR 1.” Frame: “QR 3 and 40 dh = ___ dirhams.”", "Use play 10 dh coins: 10 coins make QR 1.",
           "Writing 3 or 340. Response: “How many groups of 10 dirhams?”", tell="“QR 1 = 100 dirhams.”",
-          tools=[{"k": "coins", "coins": [10, 10, 10], "price": "QR 3.40"}, PV(340)], reveals="Uses ÷ 10 with money."),
+          tools=[{"k": "coins", "coins": [10, 10, 10], "grade": 3, "price": 340}, PV(340)], reveals="Uses ÷ 10 with money."),
         N("In this problem we divide by 10, then by 3.", "Two steps: 360 ÷ 10 = 36. Then 36 ÷ 3 = 12.",
           ["Divide 360 by 10: 36.", "Write 36 in the box.", "Divide 36 by 3: 12."],
           "Frame: “First ___. Then ___.”", "Use 36 counters in 3 equal groups.",

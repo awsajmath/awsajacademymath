@@ -3221,6 +3221,17 @@
    "ccss": "3.OA.B.5"
   },
   {
+   "id": "G3_Related_facts_multiplication_and_division",
+   "grade": "G3",
+   "title": "Related facts - multiplication and division",
+   "path": "lessons/g3-related-facts-multiplication-and-division/",
+   "sheet": "lessons/g3-related-facts-multiplication-and-division/sheet.pdf",
+   "extra": "lessons/g3-related-facts-multiplication-and-division/extra.pdf",
+   "slides": 21,
+   "wrm": "WRM Year 4 · Spring Block 1 · Step 7",
+   "ccss": "3.NBT.A.3, 3.OA.B.6"
+  },
+  {
    "id": "G3_Represent_numbers_to_1000",
    "grade": "G3",
    "title": "Represent numbers to 1,000",
@@ -3250,6 +3261,17 @@
    "slides": 17,
    "wrm": "WRM Year 4 · Autumn Block 1 · Step 13",
    "ccss": "Enrichment (UK curriculum, no CCSS)"
+  },
+  {
+   "id": "G3_Round_to_the_nearest_1000",
+   "grade": "G3",
+   "title": "Round to the nearest 1,000",
+   "path": "lessons/g3-round-to-the-nearest-1000/",
+   "sheet": "lessons/g3-round-to-the-nearest-1000/sheet.pdf",
+   "extra": "lessons/g3-round-to-the-nearest-1000/extra.pdf",
+   "slides": 21,
+   "wrm": "WRM Year 4 · Autumn Block 1 · Step 16",
+   "ccss": "3.NBT.A.1, 4.NBT.A.3"
   },
   {
    "id": "G3_Round_to_the_nearest_10",
@@ -3284,6 +3306,28 @@
    "ccss": "3.NBT.A.1"
   },
   {
+   "id": "G3_Round_to_the_nearest_whole_number",
+   "grade": "G3",
+   "title": "Round to the nearest whole number",
+   "path": "lessons/g3-round-to-the-nearest-whole-number/",
+   "sheet": "lessons/g3-round-to-the-nearest-whole-number/sheet.pdf",
+   "extra": "lessons/g3-round-to-the-nearest-whole-number/extra.pdf",
+   "slides": 22,
+   "wrm": "WRM Year 4 · Summer Block 1 · Step 7",
+   "ccss": ""
+  },
+  {
+   "id": "G3_Solve_addition_and_subtraction_word_problems_within_1000_using_bar_models",
+   "grade": "G3",
+   "title": "Solve addition and subtraction word problems within 1,000 using bar models",
+   "path": "lessons/g3-solve-addition-and-subtraction-word-problems-within-1000-using-bar-models/",
+   "sheet": "lessons/g3-solve-addition-and-subtraction-word-problems-within-1000-using-bar-models/sheet.pdf",
+   "extra": "lessons/g3-solve-addition-and-subtraction-word-problems-within-1000-using-bar-models/extra.pdf",
+   "slides": 21,
+   "wrm": "Custom CCSS lesson · #27",
+   "ccss": "3.NBT.A.2, 3.OA.D.8"
+  },
+  {
    "id": "G3_Solve_problems_with_money",
    "grade": "G3",
    "title": "Solve problems with money (US: dollars & cents)",
@@ -3315,6 +3359,17 @@
    "ccss": "3.NF.A.1, 4.NF.B.3"
   },
   {
+   "id": "G3_Subtract_two_4_digit_numbers_more_than_one_exchange",
+   "grade": "G3",
+   "title": "Subtract two 4-digit numbers - more than one exchange",
+   "path": "lessons/g3-subtract-two-4-digit-numbers-more-than-one-exchange/",
+   "sheet": "lessons/g3-subtract-two-4-digit-numbers-more-than-one-exchange/sheet.pdf",
+   "extra": "lessons/g3-subtract-two-4-digit-numbers-more-than-one-exchange/extra.pdf",
+   "slides": 20,
+   "wrm": "WRM Year 4 · Autumn Block 2 · Step 7",
+   "ccss": "3.NBT.A.2, 4.NBT.B.4"
+  },
+  {
    "id": "G3_Subtract_two_4_digit_numbers_no_exchange",
    "grade": "G3",
    "title": "Subtract two 4-digit numbers - no exchange",
@@ -3334,6 +3389,17 @@
    "slides": 17,
    "wrm": "WRM Year 4 · Spring Block 3 · Step 13",
    "ccss": "3.NF.A.1, 4.NF.B.3"
+  },
+  {
+   "id": "G3_Tenths_on_a_number_line",
+   "grade": "G3",
+   "title": "Tenths on a number line",
+   "path": "lessons/g3-tenths-on-a-number-line/",
+   "sheet": "lessons/g3-tenths-on-a-number-line/sheet.pdf",
+   "extra": "lessons/g3-tenths-on-a-number-line/extra.pdf",
+   "slides": 20,
+   "wrm": "WRM Year 4 · Spring Block 4 · Step 4",
+   "ccss": "3.NF.A.2, 4.NF.C.6"
   },
   {
    "id": "G3_The_3_6_and_9_times_tables",
@@ -3396,6 +3462,17 @@
    "slides": 17,
    "wrm": "WRM Year 4 · Spring Block 3 · Step 1",
    "ccss": "3.NF.A.1"
+  },
+  {
+   "id": "G3_Use_factor_pairs",
+   "grade": "G3",
+   "title": "Use factor pairs",
+   "path": "lessons/g3-use-factor-pairs/",
+   "sheet": "lessons/g3-use-factor-pairs/sheet.pdf",
+   "extra": "lessons/g3-use-factor-pairs/extra.pdf",
+   "slides": 20,
+   "wrm": "WRM Year 4 · Spring Block 1 · Step 2",
+   "ccss": "3.OA.B.5, 4.OA.B.4"
   },
   {
    "id": "G3_Write_money_using_decimals",

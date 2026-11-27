@@ -116,11 +116,11 @@ for p, g in zip(L["prereq"], [
 ]): p["guide"] = g
 for p, g in zip(L["ido"], [
     _gd(point="5 dh coins: count in 5s; the last number is the total.", say="“Each coin is worth 5 dirhams, so I count in 5s.”", student="“The total is 30 dirhams.”",
-        steps="1. Read the coin: 5 dh. 2. Count in 5s, one coin each: 5, 10, 15, 20, 25, 30. 3. The total is 30 dirhams.",
+        steps=["Read the coin: 5 dh.", "Count in 5s, one coin each: 5, 10, 15, 20, 25, 30.", "The total is 30 dirhams."],
         ell="Point to each coin and its box as you count.", tier2="Paper coins on a track.", watch="Saying 6. Response: “6 coins. Each is 5 dirhams. Count in 5s.”",
         tools=[M([5] * 6), {"k": "numbertrack", "from": 5, "to": 30}]),
     _gd(point="1 dh coins: count in 1s.", say="“Each coin is worth 1 dirham, so I count in 1s.”", student="“The total is 7 dirhams.”",
-        steps="1. Read the coin: 1 dh. 2. Count in 1s: 1 to 7. 3. The total is 7 dirhams.", ell="Count aloud together.", tier2="Move each coin as you count.",
+        steps=["Read the coin: 1 dh.", "Count in 1s: 1 to 7.", "The total is 7 dirhams."], ell="Count aloud together.", tier2="Move each coin as you count.",
         watch="Counting in 5s. Response: “What does the coin say? 1.”", tools=[M([1] * 7)]),
 ]): p["guide"] = g
 for p, g in zip(L["wedo"], [
@@ -132,16 +132,16 @@ for p, g in zip(L["wedo"], [
         watch="Writing 4 (all coins). Response: “Stop when you reach 20.”", tools=[M([10, 10, 10, 10])]),
 ]): p["guide"] = g
 for p, g in zip(L["youdo"], [
-    _gd(point="★ 1 dh coins: 5 dirhams.", steps="1. Read the coin: 1 dh. 2. Count in 1s. 3. Write 5.", tell="“Each coin is 1 dirham.”",
+    _gd(point="★ 1 dh coins: 5 dirhams.", steps=["Read the coin: 1 dh.", "Count in 1s.", "Write 5."], tell="“Each coin is 1 dirham.”",
         ell="Frame: “The total is 5 dirhams.”", tier2="Touch each coin.", watch="Writing 1. Response: “Count all the coins.”", tools=[M([1] * 5)]),
-    _gd(point="★ 10 dh coins: 30 dirhams.", steps="1. Read the coin: 10 dh. 2. Count in 10s: 10, 20, 30. 3. Write 30.", tell="“Write the count in each box.”",
+    _gd(point="★ 10 dh coins: 30 dirhams.", steps=["Read the coin: 10 dh.", "Count in 10s: 10, 20, 30.", "Write 30."], tell="“Write the count in each box.”",
         ell="Frame: “Each coin is worth 10 dirhams.”", tier2="Hundred square: tens column.", watch="Writing 3. Response: “Count in 10s.”", tools=[M([10] * 3)]),
-    _gd(point="★★ 5 dh coins: 20 dirhams.", steps="1. Read the coin: 5 dh. 2. Count in 5s: 5, 10, 15, 20. 3. Write 20.", tell="“Count in 5s, one coin each.”",
+    _gd(point="★★ 5 dh coins: 20 dirhams.", steps=["Read the coin: 5 dh.", "Count in 5s: 5, 10, 15, 20.", "Write 20."], tell="“Count in 5s, one coin each.”",
         ell="Frame: “I count in 5s.”", tier2="Hand of 5 fingers for each coin.", watch="Writing 4. Response: “Each coin is 5 dirhams.”", tools=[M([5] * 4)]),
-    _gd(point="★★ Compare totals: 20 is more than 15.", steps="1. Count the 10 dh coins: 20. 2. Count the 5 dh coins: 15. 3. Circle 20 dirhams.",
+    _gd(point="★★ Compare totals: 20 is more than 15.", steps=["Count the 10 dh coins: 20.", "Count the 5 dh coins: 15.", "Circle 20 dirhams."],
         tell="“Count the money in each group first.”", ell="Frame: “___ dirhams is more.”", tier2="Count each group on a track.",
         watch="Circling 15 (3 coins is more coins). Response: “Count the dirhams, not the coins.”", tools=[M([10, 10, 5, 5, 5])]),
-    _gd(point="★★★ 6 coins of 5 dh is 30 dirhams, not 6.", steps="1. Read the coin: 5 dh. 2. Count in 5s: 30. 3. Circle No. 4. Write 30.",
+    _gd(point="★★★ 6 coins of 5 dh is 30 dirhams, not 6.", steps=["Read the coin: 5 dh.", "Count in 5s: 30.", "Circle No.", "Write 30."],
         tell="“Is each coin 1 dirham?”", ell="Frame: “Tiny is not right because ___.”", tier2="Count in 5s on the hundred square.",
         watch="Agreeing with Tiny. Response: “Read the coin. Count in 5s.”", reveals="Knows the value, not the number of coins, gives the total. Skip if overloaded.", tools=[M([5] * 6)]),
 ]): p["guide"] = g

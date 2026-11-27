@@ -16,7 +16,7 @@ WARM4 = [
     calc("7 × 8 =", "56", "Multiplication facts", "fluency"),
     Wm(wq("Count back in 1s. Write the next number.") + fr("2, 1, 0, {B}"), "−1",
        "Count back in 1s: 2, 1, 0, ___", "Negative numbers", "last week"),
-    calc("0.6 + 0.25 =", "0.85", "Add decimals", "last month"),
+    calc("6/10 + 25/100 =", "85/100", "Add fractions", "last month"),
     Wm(wq("A rectangle is 8 cm long and 3 cm wide. Find the perimeter.") + fr("Perimeter = {B} cm"), "22 cm",
        "A rectangle is 8 cm long and 3 cm wide. Find the perimeter.", "Perimeter", "last term"),
 ]
@@ -90,7 +90,7 @@ L["guide"] = guide(
     dnm="Do not calculate. Add more: the total is greater. Take away more: less is left (a smaller difference). The same numbers in any order: =.",
     model="Bar models drawn to the same scale: the part that is the same lines up, so the eye sees the part that changes.",
     avoid="Working out both answers. Saying a greater number taken away gives a greater answer.",
-    strands=["multiplication facts (fluency)", "negative numbers (last week)", "add decimals (last month)", "perimeter (last term)"],
+    strands=["multiplication facts (fluency)", "negative numbers (last week)", "add fractions (last month)", "perimeter (last term)"],
     checks=["361 is greater than 261.", "47 < 74.", "45 + 30 = 75."],
     gate="if students mix up < and >, stop: say the words first (“greater than”, “less than”), then write the symbol: the open side faces the greater number.",
     vocab=[("compare", "look at what is the same and what is different"), ("greater than", "more than: >"), ("less than", "fewer than: <")],

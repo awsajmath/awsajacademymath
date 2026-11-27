@@ -31,8 +31,8 @@ L = dict(
              high=dict(q=f'A cuboid has {SBOX} faces.', a="6", slide="A cuboid has ___ faces.")),
     ],
     prereq=[
-        dict(q=f'“How many altogether?”<p class="frame">{pick("add", "subtract")}</p>', a="add", slide="How many altogether? Add or subtract?"),
-        dict(q=f'“What is the difference?”<p class="frame">{pick("add", "subtract")}</p>', a="subtract", slide="What is the difference? Add or subtract?"),
+        dict(q=f'Circle add or subtract. “How many altogether?”<p class="frame">{pick("add", "subtract")}</p>', a="add", slide="How many altogether? Add or subtract?"),
+        dict(q=f'Circle add or subtract. “What is the difference?”<p class="frame">{pick("add", "subtract")}</p>', a="subtract", slide="What is the difference? Add or subtract?"),
         dict(q=f'<p class="big">52 + {SBOX} = 60</p>', a="8", slide="52 + ___ = 60"),
     ],
     intro=dict(
@@ -42,51 +42,51 @@ L = dict(
         stem="___ is a part and ___ is a part, so I need to add.",
     ),
     ido=[
-        dict(prompt="Ron scores 67 points, then 28 points. What is Ron's total score?", svg=bm("?", [67, 28], W=340),
-             work=OP() + eqn("67 + 28 = {B}"), a="Add: 67 + 28 = 95",
+        dict(prompt="Ron scores 67 points, then 28 points. Find Ron's total score.", svg=bm("?", [67, 28], W=340),
+             work=OP() + eqn("67 {S} 28 = {B}"), a="Add: 67 + 28 = 95",
              notes="ASK: 'Do we know the whole or the parts?' (the parts). SAY: '67 is a part and 28 is a part, so I need to add.' Quick way: 67 + 30 = 97, then take back 2: 95."),
-        dict(prompt="A baker has 64 cookies. The baker sells 26. How many are left?", svg=bm(64, [26, "?"], W=340),
-             work=OP() + eqn("64 − 26 = {B}"), a="Subtract: 64 − 26 = 38",
+        dict(prompt="A baker has 64 cookies. The baker sells 26. Find how many are left.", svg=bm(64, [26, "?"], W=340),
+             work=OP() + eqn("64 {S} 26 = {B}"), a="Subtract: 64 − 26 = 38",
              notes="ASK: 'Where is the whole?' (64, on top). SAY: '64 is the whole and 26 is a part, so I need to subtract.' Count back 20 to 44, then 6 to 38."),
     ],
     wedo=[
-        dict(prompt="Filip has 56 dirhams. Filip has 18 dirhams more than Nijah. How much does Nijah have?", svg=cmp("Nijah", "?", "Filip", 56, diff=18, wa=38, wb=56),
-             work=OP() + eqn("56 − 18 = {B}"), a="Subtract: 56 − 18 = 38 dirhams",
+        dict(prompt="Filip has 56 dirhams. Filip has 18 dirhams more than Nijah. Find how much Nijah has.", svg=cmp("Nijah", "?", "Filip", 56, diff=18, wa=38, wb=56),
+             work=OP() + eqn("56 {S} 18 = {B}"), a="Subtract: 56 − 18 = 38 dirhams",
              notes="Draw Filip's longer bar. ASK: 'Who has more?' (Filip.) 'So Nijah's bar is shorter by 18.' SAY: '56 is the whole and 18 is a part, so I subtract.' Quick way: −20 then +2."),
-        dict(prompt="Circle + (add) or − (subtract).", svg="",
+        dict(wide=True, prompt="Circle + (add) or − (subtract).", svg="",
              work=frame("A. 34 red, 25 blue. How many altogether?") + frame("B. I had 50 dirhams. I spent 20 dirhams. How much is left?")
              + frame("C. What is the difference between 72 and 43?") + frame("A " + pick("+", "−") + " &nbsp; B " + pick("+", "−")) + frame("C " + pick("+", "−")),
              a="add · subtract · subtract",
              notes="For each one ASK: 'Do we know the whole?' Partners point to the key words: altogether, left, difference. No calculating, just decide."),
-        dict(prompt="Factory A packs 37 boxes. B packs 28. C packs 16. How many altogether?", svg=bm("?", [37, 28, 16], W=360),
-             work=OP() + eqn("37 + 28 + 16 = {B}"), a="Add: 81",
+        dict(prompt="Factory A packs 37 boxes. B packs 28. C packs 16. Find how many altogether.", svg=bm("?", [37, 28, 16], W=360),
+             work=OP() + eqn("37 {S} 28 {S} 16 = {B}"), a="Add: 81",
              notes="SAY: 'Three parts, so add.' Quick way: tens first, 30 + 20 + 10 = 60; ones 7 + 8 + 6 = 21; 60 + 21 = 81."),
         dict(prompt="62 + 29. Use a quick way: + 30, then − 1.", svg=chain([62, None, None], ["+30", "−1"]),
              work=eqn("62 + 29 = {B}"), a="62 → 92 → 91. 62 + 29 = 91",
              notes="MODEL first: 29 is nearly 30. ASK: 'What is 29 close to?' (30.) Add 30: 92. We added 1 too many: take 1 away: 91."),
     ],
     youdo=[
-        dict(stars=1, prompt="Mo scores 45 points, then 32 points. What is Mo's total?", svg=bm("?", [45, 32], W=300),
-             work=OP() + eqn("45 + 32 = {B}"), a="Add: 77"),
-        dict(stars=1, prompt="There are 80 cookies. 35 are eaten. How many are left?", svg=bm(80, [35, "?"], W=300),
-             work=OP() + eqn("80 − 35 = {B}"), a="Subtract: 45"),
+        dict(stars=1, prompt="Mo scores 45 points, then 32 points. Find Mo's total.", svg=bm("?", [45, 32], W=300),
+             work=OP() + eqn("45 {S} 32 = {B}"), a="Add: 77"),
+        dict(stars=1, prompt="There are 80 cookies. 35 are eaten. Find how many are left.", svg=bm(80, [35, "?"], W=300),
+             work=OP() + eqn("80 {S} 35 = {B}"), a="Subtract: 45"),
         dict(stars=1, prompt="Circle + (add) or − (subtract).", svg="",
              work=frame("A. 26 red cups and 41 blue cups. How many cups in total? " + pick("+", "−"))
              + frame("B. 70 dates. 30 are eaten. How many dates are there now? " + pick("+", "−"))
              + frame("C. Sara has 52 dirhams. Ben has 24 dirhams. How much more does Sara have? " + pick("+", "−")), a="A add · B subtract · C subtract"),
-        dict(stars=2, prompt="Car A goes 45 miles. Car B goes 26 miles further than Car A. How far does Car B go?", svg=cmp("Car A", 45, "Car B", "?", diff=26, wa=45, wb=71),
+        dict(stars=2, prompt="Car A goes 45 miles. Car B goes 26 miles further than Car A. Find how far Car B goes.", svg=cmp("Car A", 45, "Car B", "?", diff=26, wa=45, wb=71),
              work=OP() + eqn("45 {S} 26 = {B} miles"), a="Add: 45 + 26 = 71 miles"),
-        dict(stars=2, prompt="Mia has 92 dirhams. Mia spends 39 dirhams. How much is left?", svg=bm(92, [39, "?"], W=300),
-             work=OP() + eqn("92 − 39 = {B} dirhams"), a="Subtract: 53 dirhams (92 − 40 = 52, + 1 = 53)"),
+        dict(stars=2, prompt="Mia has 92 dirhams. Mia spends 39 dirhams. Find how much is left.", svg=bm(92, [39, "?"], W=300),
+             work=OP() + eqn("92 {S} 39 = {B} dirhams"), a="Subtract: 53 dirhams (92 − 40 = 52, + 1 = 53)"),
         dict(stars=2, prompt="58 + 19. Use a quick way.", svg="",
              work=eqn("58 + 20 = {B}") + eqn("{B} − 1 = {B}"), a="78 · 78 − 1 = 77"),
-        dict(stars=3, prompt="Tommy starts with 24. Add 50. Then subtract 15. What number does Tommy end with?", svg="",
+        dict(stars=3, prompt="Tommy starts with 24. Add 50. Then subtract 15. Find the number Tommy ends with.", svg="",
              work=eqn("24 + 50 = {B}") + eqn("{B} − 15 = {B}"), a="74 · 74 − 15 = 59"),
-        dict(stars=3, prompt="There are 31 green and 46 blue marbles. There are 20 fewer yellow marbles than green and blue together. How many yellow?", svg="",
+        dict(stars=3, prompt="There are 31 green and 46 blue marbles. There are 20 fewer yellow marbles than green and blue together. Find how many yellow marbles.", svg="",
              work=eqn("31 + 46 = {B}") + eqn("{B} − 20 = {B}"), a="77 · 77 − 20 = 57 yellow"),
     ],
     exit=[
-        dict(wide=True, prompt="A machine packs 46 boxes, then 37 more. How many altogether? Fill in the bar. Write + or − in the small box.",
+        dict(wide=True, prompt="A machine packs 46 boxes, then 37 more. Complete the bar. Then complete the number sentence.",
              work=vis(bm(None, [None, None], W=300)) + OP() + eqn("{B} {S} {B} = {B}"), a="Bar: whole ?, parts 46 and 37. Add: 46 + 37 = 83"),
         dict(wide=True, prompt="65 − 19. Use a quick way.",
              work=eqn("65 − 20 = {B}") + eqn("{B} + 1 = {B}"), a="45 · 45 + 1 = 46"),
@@ -242,42 +242,45 @@ from defs._yb18 import upgrade as _up, calc as _calc, Wm as _Wm, wq as _wq, big 
 
 L["youdo"][6].update(multistep=True)
 L["youdo"][7].update(multistep=True)
-L["wedo"][2].update(multistep=True)
+L["wedo"][2].update(multistep=False)   # one operation (3 parts, add): no work grid, so it fits on the sheet
+L["youdo"][5].update(multistep=False)
+L["exit"][1].update(multistep=False)
 # test format (Tim, 24 Nov): 3-option multiple choice
-L["youdo"][2].update(prompt="Sara has 52 dirhams. Ben has 24 dirhams. How much more does Sara have? Circle the number sentence.",
+L["youdo"][2].update(prompt="Sara has 52 dirhams. Ben has 24 dirhams. Circle the number sentence for how much more Sara has.",
                      work=_ch(["52 + 24", "52 − 24", "24 − 52"]), a="52 − 24 (subtract: 28 dirhams more)")
 
 WARM4 = [
     _calc("7 + 8 =", "15", "Addition", "fluency"),
-    _calc("72 − 38 =", "34", "Subtraction", "last week"),
+    _Wm(_big("Half of 18 = {B}"), "9", "Half of 18 = ___", "Halves", "last week"),
     _Wm(_wq("Circle the <b>greater</b> number.") + _ch([409, 490]), "490", "Circle the greater number: 409 or 490.", "Place value", "last month"),
     _Wm(_big("5 × 4 = {B}"), "20", "5 × 4 = ___", "Multiply", "last term"),
 ]
+CMPB = lambda la, a, lb, b, d="?": {"k": "barmodel", "mode": "compare", "bars": [{"label": la, "value": a}, {"label": lb, "value": b}], "diff": d}
 BMT = lambda w, ps: {"k": "barmodel", "mode": "partwhole", "whole": w, "parts": ps}
 NLJ = lambda a, *j: {"k": "numberline", "from": min([a] + [x for jj in j for x in jj[:2]]) - 5, "to": max([a] + [x for jj in j for x in jj[:2]]) + 5, "open": True, "jumps": [list(x) for x in j]}
 _up(L, {
     "prereq": [dict(intro="In this problem we decide: add or subtract.", tools=[BMT(10, [6, 4])]),
-               dict(intro="In this problem we decide for a difference.", tools=[{"k": "barmodel", "mode": "compare", "a": 9, "b": 5}]),
+               dict(intro="In this problem we decide for a difference.", tools=[CMPB("tall tower", 9, "short tower", 5)]),
                dict(intro="In this problem we find a missing part.", tools=[NLJ(52, (52, 60, "+8"))])],
     "ido": [dict(intro="In this problem Ron scores points 2 times.", tools=[BMT(95, [67, 28]), NLJ(67, (67, 97, "+30"), (97, 95, "−2"))]),
             dict(intro="In this problem a baker sells cookies.", tools=[BMT(64, [26, 38]), NLJ(64, (64, 44, "−20"), (44, 38, "−6"))])],
     "wedo": [dict(intro="In this problem Filip has more than Nijah.", steps=["Filip's bar is longer: 56.", "Nijah's bar is shorter by 18.", "56 − 18 = 38 dirhams."],
-                  tools=[{"k": "barmodel", "mode": "compare", "a": 56, "b": 38}]),
+                  tools=[CMPB("Filip", 56, "Nijah", "?", 18)]),
              dict(intro="In this problem we decide for 3 stories.", steps=["Altogether: add.", "Left: subtract.", "Difference: subtract."]),
              dict(intro="In this problem 3 factories pack boxes.", steps=["3 parts: add.", "Tens: 30 + 20 + 10 = 60.", "Ones: 7 + 8 + 6 = 21.", "60 + 21 = 81."], tools=[BMT(81, [37, 28, 16])]),
              dict(intro="In this problem we add 29 a quick way.", steps=["29 is nearly 30.", "62 + 30 = 92.", "Take 1 back: 91."], tools=[NLJ(62, (62, 92, "+30"), (92, 91, "−1"))])],
     "youdo": [dict(intro="In this problem Mo scores points 2 times.", tools=[BMT(77, [45, 32])]),
               dict(intro="In this problem some cookies are eaten.", tools=[BMT(80, [35, 45])]),
-              dict(intro="In this problem we choose the number sentence.", tools=[{"k": "barmodel", "mode": "compare", "a": 52, "b": 24}]),
-              dict(intro="In this problem Car B goes further.", tools=[{"k": "barmodel", "mode": "compare", "a": 45, "b": 71}]),
-              dict(intro="In this problem Mia spends some money.", tools=[BMT(92, [39, 53]), {"k": "coins", "coins": [50, 25, 10, 5, 1, 1], "grade": "G2"}]),
+              dict(intro="In this problem we choose the number sentence.", tools=[CMPB("Sara", 52, "Ben", 24)]),
+              dict(intro="In this problem Car B goes further.", tools=[CMPB("Car A", 45, "Car B", "?", 26)]),
+              dict(intro="In this problem Mia spends some money.", tools=[BMT(92, [39, 53]), {"k": "coins", "coins": [50, 25, 10, 5, 1, 1], "grade": "Grade 2"}]),
               dict(intro="In this problem we add 19 a quick way.", tools=[NLJ(58, (58, 78, "+20"), (78, 77, "−1"))]),
               dict(intro="In this problem Tommy adds, then subtracts.", tools=[NLJ(24, (24, 74, "+50"), (74, 59, "−15"))]),
               dict(intro="In this problem there are 3 colors of marbles.", tools=[BMT(77, [31, 46])])],
     "exit": [dict(intro="In this problem a machine packs boxes.", steps=["Parts known: add.", "46 + 37 = 83."]),
              dict(intro="In this problem we subtract 19 a quick way.", steps=["65 − 20 = 45.", "Add 1 back: 46."])],
 }, WARM4, "In this lesson we will decide: add or subtract? Then we choose a quick way to work it out.",
-   "Make a ten: 7 + 3 + 5; use base 10 for 72 − 38; build both numbers with base 10; count in 5s 4 times.",
+   "Make a ten: 7 + 3 + 5; share 18 counters onto 2 plates; build both numbers with base 10; count in 5s 4 times.",
    learn=dict(intro="In this part we learn 3 words: altogether, left or difference, efficient.",
               point="The bar model shows what we know. Parts known: put them together (add). Whole known: take a part away (subtract)."))
 _k = dict(L["youdo"][2]["guide"].kw)
@@ -288,3 +291,70 @@ _k.update(point="“How much more” compares 2 amounts: the difference. We take
           tier2="Draw the 2 bars, or line up 2 cube towers and count the extra cubes.",
           watch="Circling 52 + 24 (“more” means add). Response: “Is the answer bigger than 52 or smaller?”")
 L["youdo"][2]["guide"] = _gd(**_k)
+
+# ---------- 26 Nov: Visual / concrete support card on every problem; warm-up wording and tools ----------
+from lessons import _gd as _gdl
+def _sup(p, concrete, visual, say, tools, ideas=None):
+    s = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: s["ideas"] = ideas
+    p["guide"] = str(p.get("guide", "")) + _gdl(support=s)
+ADD = lambda a, b: [f"Build {a} and {b} with rods and cubes.", "Push the 2 parts together: that is the whole.", "Count the rods, then the cubes."]
+SUB = lambda a, b: [f"Build {a} (the whole) with rods and cubes.", f"Take away {b}.", "Count what is left."]
+for p, s in zip(L["prereq"] + L["ido"] + L["wedo"] + L["youdo"] + L["exit"], [
+    (["Make 2 piles of counters: 6 and 4.", "Push them together: altogether is the whole.", "Putting together is add."], ["Draw a bar: parts 6 and 4, whole ?."], "“Altogether means the whole. We add.”", [BMT("?", [6, 4])]),
+    (["Build towers of 9 and 5 cubes.", "Stand them side by side.", "The extra cubes are the difference: take away."], ["Draw 2 bars, 9 and 5.", "Mark the gap: that is the difference."], "“The difference is how far apart. We subtract.”", [CMPB("tall tower", 9, "short tower", 5)]),
+    (["Put 52 on a bead string or with rods and cubes.", "Add cubes one at a time to 60: count them.", "8 cubes."], ["Number line 50 to 60.", "Jump from 52 to 60: 8."], "“52 and 8 make 60.”", [NLJ(52, (52, 60, "+8")), {"k": "tenframe", "count": 2}]),
+    (ADD(67, 28), ["Draw the bar: ? on top, 67 and 28 below.", "Number line: 67 + 30 = 97, back 2 = 95."], "“Parts known: add. 28 is nearly 30.”", [BMT("?", [67, 28]), NLJ(67, (67, 97, "+30"), (97, 95, "−2"))]),
+    (SUB(64, 26), ["Draw the bar: 64 on top, 26 and ? below.", "Count back 20 to 44, then 6 to 38."], "“Whole known: subtract.”", [BMT(64, [26, "?"]), NLJ(64, (64, 44, "−20"), (44, 38, "−6"))]),
+    (["Build Filip's 56 dh with 10 dh and 1 dh coins.", "Take away 18 dh: Nijah has 18 less.", "Count what is left: 38 dh."], ["Draw 2 bars: Filip 56, Nijah shorter by 18.", "56 − 20 = 36, + 2 = 38."], "“Filip has more, so Nijah's bar is shorter. Subtract.”", [CMPB("Filip", 56, "Nijah", "?", 18), {"k": "coins", "coins": [10, 10, 10, 10, 10, 5, 1], "grade": "Grade 2"}]),
+    (["Act out each story with counters.", "A: push 2 piles together.", "B and C: take away or compare 2 piles."], ["Draw a bar for each story.", "Mark the ?: whole or part."], "“Whole unknown: add. Part unknown: subtract.”", [BMT("?", [34, 25]), BMT(50, [20, "?"]), CMPB("72", 72, "43", 43)]),
+    (ADD(37, 28) + ["Then add 16 more."], ["Draw a bar: ? on top, 37, 28 and 16 below.", "Tens: 60. Ones: 7 + 8 + 6 = 21. 60 + 21 = 81."], "“3 parts make the whole: add.”", [BMT("?", [37, 28, 16])]),
+    (["Build 62.", "Add 3 rods (30): 92.", "Take 1 cube away: 91."], ["Number line from 62.", "Jump +30 to 92, back 1 to 91."], "“29 is 1 less than 30.”", [NLJ(62, (62, 92, "+30"), (92, 91, "−1"))]),
+    (ADD(45, 32), ["Draw the bar: ? on top, 45 and 32 below.", "Tens 70, ones 7: 77."], "“Parts known: add.”", [BMT("?", [45, 32])]),
+    (SUB(80, 35), ["Draw the bar: 80 on top, 35 and ?.", "Count back 30 to 50, then 5 to 45."], "“Eaten means some go away: subtract.”", [BMT(80, [35, "?"]), NLJ(80, (80, 50, "−30"), (50, 45, "−5"))]),
+    (["Build towers: Sara 52, Ben 24 (rods and cubes).", "Line them up. Count Sara's extra: 28."], ["Draw 2 bars: Sara 52, Ben 24.", "The gap is the difference: 52 − 24."], "“How much more: find the difference. Subtract.”", [CMPB("Sara", 52, "Ben", 24)]),
+    (["Lay a 45 cm string for Car A.", "Add 26 cm more for Car B.", "Measure Car B: 71."], ["Draw Car A 45 and a longer Car B bar.", "Car B = 45 + 26 = 71."], "“Further means longer: add.”", [CMPB("Car A", 45, "Car B", "?", 26), NLJ(45, (45, 65, "+20"), (65, 71, "+6"))]),
+    (["Show 92 dh with 10 dh and 1 dh coins.", "Pay 40 dh, get 1 dh back.", "Count what is left: 53 dh."], ["Draw the bar: 92 on top, 39 and ?.", "92 − 40 = 52, + 1 = 53."], "“Spending takes money away: subtract.”", [BMT(92, [39, "?"]), NLJ(92, (92, 52, "−40"), (52, 53, "+1"))]),
+    (["Build 58.", "Add 2 rods: 78.", "Take 1 cube away: 77."], ["Number line from 58.", "Jump +20 to 78, back 1 to 77."], "“19 is 1 less than 20.”", [NLJ(58, (58, 78, "+20"), (78, 77, "−1"))]),
+    (["Build 24.", "Add 5 rods: 74.", "Take away 15: 59."], ["Number line from 24.", "Jump +50 to 74, then −15 to 59."], "“Do the steps in order.”", [NLJ(24, (24, 74, "+50"), (74, 59, "−15"))]),
+    (["Make towers: green 31 and blue 46. Join them: 77.", "Build a yellow tower 20 shorter: 57."], ["Draw a bar: green and blue together 77.", "Draw yellow 20 shorter: 77 − 20 = 57."], "“Fewer means less: subtract 20.”", [BMT("?", [31, 46]), CMPB("green and blue", 77, "yellow", "?", 20)]),
+    (ADD(46, 37), ["Draw the bar: ? on top, 46 and 37.", "40 + 30 = 70, 6 + 7 = 13: 83."], "“Altogether: add.”", [BMT("?", [46, 37])]),
+    (["Build 65.", "Take away 2 rods: 45.", "Give back 1 cube: 46."], ["Number line from 65.", "Jump −20 to 45, then +1 to 46."], "“We took 1 too many, so give 1 back.”", [NLJ(65, (65, 45, "−20"), (45, 46, "+1"))]),
+]):
+    _sup(p, *s)
+
+L["warm4_guides"] = [
+    _gdl(intro="In this box we find 7 + 8.", steps=["Make 10: 7 + 3 = 10.", "5 more: 15.", "Write 15."],
+         point="Split 8 into 3 and 5 so 7 makes 10 first: 10 and 5 is 15.", ell="Frame: “7 + 8 = ___.”",
+         tier2="Use 2 ten frames.", watch="Writing 14. Response: “Make 10 first, then count on.”",
+         tools=[{"k": "tenframe", "count": 7, "count2": 8}],
+         support=dict(concrete=["Put 7 and 8 counters on 2 ten frames.", "Move 3 to fill the first frame: 10 and 5."], visual=["Number line 0 to 20.", "Jump 3 from 7 to 10, then 5 to 15."],
+                      say="“7 and 3 make 10. 10 and 5 is 15.”", tools=[{"k": "numberline", "from": 0, "to": 20, "step": 1, "labels": "all", "jumps": [[7, 10, "+3"], [10, 15, "+5"]]}])),
+    _gdl(intro="In this box we find half of 18.", steps=["Share 18 into 2 equal groups.", "Count one group: 9.", "Write 9."],
+         point="Half means 2 equal parts. 9 + 9 = 18, so half of 18 is 9.", ell="Frame: “Half of 18 is ___.”",
+         tier2="Share 18 counters onto 2 plates.", watch="Writing 36 (doubles). Response: “Half is smaller. Share into 2.”",
+         tools=[{"k": "equalgroups", "groups": 2, "each": 9, "total": 18}],
+         support=dict(concrete=["Share 18 counters onto 2 plates, one at a time.", "Count one plate: 9."], visual=["Draw a bar of 18 in 2 equal parts.", "Each part is 9."],
+                      say="“9 and 9 make 18.”", tools=[{"k": "barmodel", "mode": "share", "total": 18, "groups": 2, "each": "?", "answer": 9}])),
+    _gdl(intro="In this box we circle the greater number.", steps=["Hundreds: 4 and 4, the same.", "Tens: 0 and 9. 9 is more.", "Circle 490."],
+         point="Compare from the biggest place: the hundreds match, so the tens decide. 9 tens is more than 0 tens.", ell="Frame: “490 is greater than 409.”",
+         tier2="Build both numbers on a place value chart.", watch="Circling 409 because 9 ones. Response: “Start with the hundreds, then the tens.”",
+         tools=[{"k": "compare", "a": 409, "b": 490, "towers": False}, {"k": "pvchart", "digits": 490}],
+         support=dict(concrete=["Build 409 and 490 with flats, rods and cubes.", "Same flats. 490 has 9 rods, 409 has none."], visual=["Number line 400 to 500.", "Mark 409 and 490. 490 is further along."],
+                      say="“The tens decide: 490 is greater.”", tools=[{"k": "numberline", "from": 400, "to": 500, "step": 10, "labels": "all", "marks": [409, 490]}])),
+    _gdl(intro="In this box we find 5 × 4.", steps=["5 groups of 4.", "Count in 4s or 5s: 20.", "Write 20."],
+         point="5 × 4 is 5 groups of 4, the same as 4 groups of 5: 5, 10, 15, 20.", ell="Frame: “5 groups of 4 is ___.”",
+         tier2="Use 4 hands of 5 fingers.", watch="Writing 9 (adds). Response: “5 groups of 4. Count them.”",
+         tools=[{"k": "array", "rows": 4, "cols": 5, "showTotal": True}],
+         support=dict(concrete=["Make 5 cups of 4 counters.", "Count all: 20."], visual=["Draw a 4 by 5 array.", "Count in 5s: 20."],
+                      say="“5 fours is 20.”", tools=[{"k": "equalgroups", "groups": 5, "each": 4, "total": 20}])),
+]
+
+# every problem gets a Tools row: problems without one take the pre-loaded tools of their support card
+import re as _re
+for _k in ("prereq", "ido", "wedo", "youdo", "exit"):
+    for _p in L[_k]:
+        _g = str(_p.get("guide", ""))
+        if "data-tools" not in _g.split("<details")[0]:
+            _m = _re.search(r'<details class="gsupport"><summary>[^<]*</summary><div class="gtools" data-tools="([^"]*)"', _g)
+            if _m: _p["guide"] = f'<div class="gtools" data-tools="{_m.group(1)}"></div>' + _g

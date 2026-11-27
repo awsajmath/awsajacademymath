@@ -26,10 +26,10 @@ IV = lambda: frs("1 interval = {B} mL", "Volume = {B} mL")
 ML = fr("{B} mL")
 
 WARM4 = [
-    calc("6 × 4 =", "24", "Multiplication facts", "fluency"),
-    calc("48 ÷ 4 =", "12", "Divide", "last week"),
+    calc("4 × 10 =", "40", "Multiplication facts", "fluency"),
+    calc("20 ÷ 2 =", "10", "Divide", "last week"),
     Wm(wq("Circle the greatest number.") + choices(["615", "651", "156"]), "651", "Which is greatest: 615, 651 or 156?", "Order numbers", "last month"),
-    dict(q='<p class="big">345 + 126</p>', a="471", slide="345 + 126 = ___ (column method)", strand="Add 3-digit numbers", when="last term", calc=True),
+    dict(q='<p class="big">45 + 26</p>', a="71", slide="45 + 26 = ___ (column method)", strand="Add 2-digit numbers", when="last term", calc=True),
 ]
 
 L = dict(
@@ -41,7 +41,7 @@ L = dict(
     ccss="2.MD.B.6, 3.MD.A.2",
     wrm="WRM Year 3 · Spring Block 4 · Step 7",
     prereq=[
-        dict(q=wq("How many mL make 1 liter?") + fr("{B} mL"), a="1,000", slide="1 liter = ___ milliliters"),
+        dict(q=wq("Write how many mL make 1 liter.") + fr("{B} mL"), a="1,000", slide="1 liter = ___ milliliters"),
         calc("1,000 ÷ 10 =", "100", "Divide", "check"),
         dict(q=wq("Count in 50s: 50, 100, 150. What comes next? Circle it.") + mc(["160", "200", "250"]), a="b) 200", slide="Count in 50s: 50, 100, 150, ___"),
     ],
@@ -73,11 +73,11 @@ L = dict(
         dict(stars=1, prompt="Find what each interval is worth.", svg=J(None, n=5, labels=[5]), work=fr("1,000 mL ÷ 5 = {B} mL"), a="200 mL"),
         dict(stars=2, prompt="Read the volume.", svg=J(500, n=4, labels=[4]), work=ML, a="500 mL"),
         dict(stars=2, prompt="Read the volume.", svg=J(140, maxv=200, labels=[5, 10]), work=ML, a="140 mL"),
-        dict(stars=2, prompt="A jug shows 1,000 mL in 4 equal parts. What is each interval worth? Circle it.",
+        dict(stars=2, prompt="A jug shows 1,000 mL in 4 equal parts. Circle what each interval is worth.",
              work=mc(["100 mL", "250 mL", "400 mL", "4 mL"]), a="b) 250 mL"),
         dict(stars=3, prompt="The liquid is halfway between 2 marks. Read the volume.", svg=J(500, n=5, labels=[5]), work=ML,
              a="500 mL (halfway between 400 and 600)"),
-        dict(stars=3, prompt="A jug has 1,000 mL of water. Ali pours 300 mL into a glass. Then he pours 200 mL into a cup. How much water is left?",
+        dict(stars=3, prompt="A jug has 1,000 mL of water. Ali pours 300 mL into a glass. Then he pours 200 mL into a cup. Find how much water is left.",
              work=ML, a="500 mL (1,000 take away 300 is 700; 700 take away 200 is 500)", multistep=True),
     ],
     exit=[
@@ -86,7 +86,7 @@ L = dict(
     ],
 )
 L["student_intro"] = "In this lesson we will read scales in milliliters. We find what 1 interval is worth, then count up."
-finish_warm(L, WARM4, "Give a multiplication chart for boxes 1 and 2, place value cards for box 3 and base ten for box 4.")
+finish_warm(L, WARM4, "Give 10 rods for box 1, 20 counters and 2 plates for box 2, place value cards for box 3 and base ten for box 4.")
 
 L["guide_src"] = "Guide D · WRM Y3 · Spring · Block 4 · Step 7 · Measure capacity and volume in millilitres"
 L["guide_url"] = "https://drive.google.com/file/d/1oliriOSS51IuKvyptTtRTAlGdbPNHq6c/view"
@@ -95,7 +95,7 @@ L["guide"] = guide(
     dnm="not every mark is 100 mL: count the equal parts and share the number (1,000 ÷ 4 = 250). Halfway is half of 1 interval.",
     model="A measuring jug scale as a number line standing up: label the marks, count the gaps, value 1 gap before reading.",
     avoid="Liters and mL together (next step); counting the marks as the answer; “taller holds more”.",
-    strands=["multiplication facts (fluency)", "divide (last week)", "order numbers (last month)", "add 3-digit numbers (last term)"],
+    strands=["multiplication facts (fluency)", "divide (last week)", "order numbers (last month)", "add 2-digit numbers (last term)"],
     checks=["1 liter = 1,000 mL.", "1,000 ÷ 10 = 100.", "Count in 50s."],
     gate="if students read every mark as 100 mL, stop: “How many equal parts between 0 and 1,000? Share 1,000 between them.”",
     vocab=[("volume", "how much liquid is in it now"), ("capacity", "the most a container can hold"), ("interval", "the gap between 2 marks")],
@@ -188,3 +188,69 @@ attach(L, {
           "Read aloud.", "Writing 700 or 60. Note it.", reveals="Reads a different scale and between marks."),
     ],
 })
+
+# ---------- 26 Nov: visual / concrete support card on every problem; warm-up guides (def-only) ----------
+from lessons import _gd as _G26  # noqa: E402
+
+
+def _S(c, v, s, t):
+    return _G26(support=dict(concrete=c, visual=v, say=s, tools=t))
+
+
+def _add_support(L, cards):
+    for k, lst in cards.items():
+        assert len(lst) == len(L[k]), (L["id"], k, len(lst), len(L[k]))
+        for p, c in zip(L[k], lst):
+            p["guide"] = p.get("guide", "") + c
+
+
+VNL = lambda top, st, v: {"k": "numberline", "from": 0, "to": top, "step": st, "labels": "all", "marks": [v]}
+RD = lambda v, top=1000, parts=10: _S([f"Put a sticky note on every mark of a real jug ({top:,} mL top, {parts} parts).", f"Write the value on each: {top // parts}, {2 * top // parts} ...",
+                                       f"Pour water to {v} mL and read the note."],
+                                      [f"Draw the scale as a number line from 0 to {top:,}.", f"Each gap is {top:,} ÷ {parts} = {top // parts} mL.", f"Count up to the water: {v} mL."],
+                                      f"“Each interval is {top // parts} mL. Count up to the water.”", [JG(v, top, top // parts), VNL(top, top // parts, v)])
+HF = lambda v, lo, hi, top=1000, parts=10: _S([f"Pour water between the {lo} and {hi} marks.", "Fold a paper strip of 1 interval in half.", f"Halfway: {v} mL."],
+                                              [f"Draw a number line from {lo} to {hi}.", f"Mark the middle: {v}."], "“Halfway is half of 1 interval.”",
+                                              [JG(v, top, top // parts), {"k": "numberline", "from": lo, "to": hi, "step": (hi - lo) // 2, "labels": "all", "marks": [v]}])
+IV = lambda parts: _S([f"Cut a 1,000 mL paper strip into {parts} equal parts.", f"Write {1000 // parts} on each part."], [f"Draw a bar of 1,000 in {parts} equal parts.", f"1,000 ÷ {parts} = {1000 // parts}."],
+                      "“Share the number between the parts.”", [{"k": "barmodel", "mode": "share", "total": 1000, "groups": parts, "each": "?"}])
+_add_support(L, {
+    "prereq": [
+        _S(["Pour a 1 liter bottle into a jug marked in mL.", "Read the top: 1,000 mL."], ["Draw 10 boxes of 100 mL in a bar.", "Count in 100s to 1,000."], "“1 liter is 1,000 mL.”",
+           [{"k": "convert", "pair": "l-ml", "rows": [1]}, JG(1000)]),
+        _S(["Put 10 hundred flats in a row: 1,000.", "Share them into 10 groups: 1 flat each, 100."], ["Draw a bar of 1,000 in 10 parts.", "Each part: 100."], "“1,000 shared into 10 is 100.”",
+           [{"k": "barmodel", "mode": "share", "total": 1000, "groups": 10, "each": "?"}]),
+        _S(["Lay 50 dh coins in a row.", "Count in 50s: 50, 100, 150, 200."], ["Draw jumps of 50 on a number line.", "The next is 200."], "“Add 50 each time.”",
+           [{"k": "numberline", "from": 0, "to": 300, "step": 50, "labels": "all", "jumps": [[100, 150, "+50"], [150, 200, "+50"]]}]),
+    ],
+    "ido": [RD(700), RD(750, 1000, 4), HF(650, 600, 700)],
+    "wedo": [RD(600, 1000, 5), RD(80, 200, 10), RD(300),
+             _S(["Put a sticky note on each of the 4 marks.", "Write 250, 500, 750, 1,000.", "The water is at 500."], ["Draw a bar of 1,000 in 4 parts: 250 each.", "Count 250, 500."],
+                "“Count the parts first. Every mark is 250.”", [JG(500, 1000, 250), {"k": "barmodel", "mode": "share", "total": 1000, "groups": 4, "each": "?"}])],
+    "youdo": [RD(300), RD(800), IV(5), RD(500, 1000, 4), RD(140, 200, 10), IV(4), HF(500, 400, 600, 1000, 5),
+              _S(["Fill a jug to 1,000 mL.", "Pour 300 mL into a glass: 700 left.", "Pour 200 mL into a cup: 500 left."], ["Draw a bar of 1,000.", "Cut off 300, then 200.", "The rest: 500."],
+                 "“Pours out: the water gets less.”", [{"k": "barmodel", "mode": "partwhole", "whole": 1000, "parts": [300, 200, "?"], "unit": "mL", "answer": 500}, JG(500)])],
+    "exit": [RD(400), HF(70, 60, 80, 200, 10)],
+})
+
+L["warm4_guides"] = [
+    _G26(intro="In this box we multiply 4 by 10.", steps=["Count in 10s 4 times.", "10, 20, 30, 40.", "Write 40."], point="4 × 10 is 4 groups of 10: 4 tens is 40.",
+         ell="Frame: “4 tens is 40.”", tier2="4 ten rods.", watch="Writing 14. Response: “4 groups of 10.”", tools=[{"k": "equalgroups", "groups": 4, "each": 10}],
+         support=dict(concrete=["Lay out 4 ten rods.", "Count in 10s: 40."], visual=["Draw 4 jumps of 10.", "Read the end: 40."], say="“4 groups of 10 is 40.”",
+                      tools=[{"k": "numberline", "from": 0, "to": 50, "step": 10, "labels": "all", "jumps": [[0, 10, "10"], [10, 20, "10"], [20, 30, "10"], [30, 40, "10"]]}])),
+    _G26(intro="In this box we divide 20 by 2.", steps=["Share 20 into 2 equal groups.", "10 in each.", "Write 10."], point="Dividing by 2 is halving: 20 shared into 2 equal groups is 10 and 10.",
+         ell="Frame: “20 shared into 2 groups is 10.”", tier2="20 counters, 2 plates.", watch="Writing 40 (doubled). Response: “Divide makes groups smaller.”",
+         tools=[{"k": "equalgroups", "groups": 2, "each": 10}],
+         support=dict(concrete=["Deal 20 counters onto 2 plates.", "Count 1 plate: 10."], visual=["Draw a bar of 20 in 2 parts.", "10 in each."], say="“Share equally into 2.”",
+                      tools=[{"k": "barmodel", "mode": "share", "total": 20, "groups": 2, "each": "?"}])),
+    _G26(intro="In this box we find the greatest number.", steps=["Look at the hundreds: 6, 6, 1.", "Same hundreds? Look at the tens: 1 and 5.", "651 is the greatest."],
+         point="We compare the biggest place first: hundreds, then tens.", ell="Frame: “651 is greater than 615.”", tier2="Build 615 and 651 with base 10.",
+         watch="Circling 615 (sees 1 and 5). Response: “Compare the tens.”", tools=[{"k": "pvchart", "digits": 651}],
+         support=dict(concrete=["Build 615 and 651 with base 10.", "Same flats. Compare the rods: 5 rods is more."], visual=["Write the numbers in a place value chart.", "Compare column by column."],
+                      say="“Hundreds first, then tens.”", tools=[{"k": "compare", "a": 615, "b": 651}])),
+    _G26(intro="In this box we add 45 and 26 in columns.", steps=["Ones: 5 + 6 = 11. Write 1, exchange 1 ten.", "Tens: 4 + 2 + 1 = 7.", "Write 71."],
+         point="11 ones is 1 ten and 1 one, so the new ten goes in the tens column.", ell="Frame: “45 and 26 make 71.”", tier2="Base 10 on a place value chart.",
+         watch="Writing 611. Response: “11 ones: exchange 10 for 1 ten.”", tools=[{"k": "column", "op": "+", "a": 45, "b": 26}],
+         support=dict(concrete=["Make 45 and 26 with base 10.", "Join the cubes: 11. Swap 10 for 1 rod.", "Count: 7 rods, 1 cube: 71."], visual=["Draw a number line from 45.", "Jump 20, then 5, then 1."],
+                      say="“Ones first. Exchange 10 ones for 1 ten.”", tools=[{"k": "numberline", "from": 40, "to": 75, "step": 5, "labels": "all", "jumps": [[45, 65, "+20"], [65, 70, "+5"], [70, 71, "+1"]]}])),
+]

@@ -235,7 +235,7 @@ NL = lambda lo, hi, step, **k: dict({"k": "numberline", "from": lo, "to": hi, "s
 upgrade(L, warm4=[
     W(big("7 × 4 ="), "28", "7 × 4 = ___", "Multiply", "fluency", calc=True),
     W(f'Add the fractions.{big(f"3/9 + 4/9 = {BOX}")}', "7/9", "3/9 + 4/9 = ___", "Fractions", "last week"),
-    W(f'Write the total.{vis(money_svg([5], [50], grade="Grade 3"))}{fr(f"QR {BOX}")}', "QR 5.50", "A QR 5 note and a 0.50 coin. Total = QR ___",
+    W(f'Write the total.{vis(money_svg([5], [50], grade="Grade 3"))}{fr(f"QR {BOX} and {BOX} dh")}', "QR 5 and 50 dh", "A QR 5 note and a 50 dh coin. Total = QR ___ and ___ dh",
       "Money", "last month"),
     W(f'Write the time.{vis(svg.clock(3, 40, r=70))}{fr(f"{BOX} : {BOX}")}', "3:40", "What time is it? (3:40)", "Time", "last term"),
 ], student_intro="In this lesson we will find what each interval on a number line is worth. Then we read and place numbers to 1,000.",

@@ -16,7 +16,7 @@ DOTS = {"k": "dots"}
 NAME = fr("It is a {B}.")
 
 WARM4 = [
-    calc("6 × 3 =", "18", "Times tables", "fluency"),
+    calc("6 × 2 =", "12", "Times tables", "fluency"),
     Wm(wq("Write the time.", clock(4, 15, r=96), "{B}"), "4:15", "What time does the clock show?", "Time", "last month"),
     Wm(wq(f"Is {SF(1, 2)} shaded? Circle.", bar_parts(2, 1, w=220, h=70)) + f'<p class="frame">{pick("Yes", "No")}</p>', "Yes", "Is 1 half shaded?", "Fractions", "last week"),
     dict(q='<p class="big">52 − 17 =</p>', a="35", slide="52 − 17 = ___ (column method)", strand="Subtract 2-digit numbers",
@@ -75,14 +75,14 @@ L = dict(
              a="Any closed shape with 4 straight sides that are not all equal (a rectangle, a kite, any 4-sided shape)."),
     ],
     exit=[
-        dict(wide=True, prompt="Name the shape. How do you know?", svg=pshape("pent_irr", 100), work=fr("It is a {B}. It has {B} straight sides."),
-             a="pentagon, 5"),
-        dict(wide=True, prompt="Is this shape a triangle? Circle.", svg=pshape("curved_tri", 90),
-             work=f'<p class="frame">{pick("Yes", "No")}</p>' + fr(f"A triangle has 3 {pick('straight', 'curved')} sides."), a="No. Straight."),
+        dict(wide=True, prompt="Name the shape. How do you know?", svg=pshape("hex_L", 60), work=fr("It is a {B}. It has {B} straight sides."),
+             a="hexagon, 6"),
+        dict(wide=True, prompt="Is this shape a triangle? Circle.", svg=pshape("tri_right", 90),
+             work=f'<p class="frame">{pick("Yes", "No")}</p>' + fr(f"A triangle has 3 {pick('straight', 'curved')} sides."), a="Yes. Straight."),
     ],
 )
 L["student_intro"] = "In this lesson we will name 2D shapes. We count the straight sides."
-finish_warm(L, WARM4, "Make 6 groups of 3 with cubes; use a clock with hands; fold a paper strip in 2; subtract with base ten.")
+finish_warm(L, WARM4, "Make 6 groups of 2 with cubes; use a clock with hands; fold a paper strip in 2; subtract with base ten.")
 
 L["guide_src"] = "Guide D · WRM Y3 · Summer · Block 4 · Step 7 · Recognise and describe 2-D shapes"
 L["guide_url"] = "https://drive.google.com/file/d/1caFLKQ3SKxGOLQBLm_RyC05p1AbrqLNm/view"
@@ -107,7 +107,7 @@ L["guide"] = guide(
     stuck="Put a dot on the first vertex and tick each side as you count it.",
     indep="Check every student's first ★ problem within 2 minutes. Shape cards on the tables. Read each question aloud.",
     skip="Protect: closed, straight, count the sides, name 3 to 6 sides. Leave Ron's house and the drawing until naming is secure.",
-    exits=["An irregular pentagon: pentagon, 5 straight sides.", "A shape with a curved side is not a triangle."],
+    exits=["An L-shaped hexagon: hexagon, 6 straight sides.", "A right triangle is a triangle: 3 straight sides."],
     show="Show the 3 hexagons (neat, uneven, L shape). “Which are hexagons? How do you know?” (All: 6 straight sides.)",
     stems="“This shape is a ___ because it has ___ straight sides.” “It is closed.” “It is not a ___ because it has a curved side.”",
     support="Shape cards (regular and irregular), geoboards and bands, dot paper, rulers.",
@@ -178,10 +178,97 @@ attach(L, {
           reveals="Draws to a property. Skip if overloaded.", tools=[DOTS]),
     ],
     "exit": [
-        N("In this problem we name a pentagon.", "5 straight sides: pentagon.", ["Count the sides.", "Write the name."], "Read the question aloud.",
-          "Read aloud; no prompting.", "Writing hexagon. Note it.", reveals="Names an irregular shape by counting."),
-        N("In this problem we check a triangle.", "A curved side: not a triangle.", ["Look at each side.", "Circle No, straight."], "Read the question aloud.",
-          "Read aloud.", "Circling Yes. Note it.", reveals="Uses straight and closed."),
+        N("In this problem we name an L-shaped hexagon.", "6 straight sides: hexagon, even though it looks like an L.", ["Count the sides.", "Write the name."], "Read the question aloud.",
+          "Read aloud; no prompting.", "Writing pentagon or “L”. Note it.", reveals="Names an irregular shape by counting."),
+        N("In this problem we check a triangle.", "3 straight sides and closed: a triangle, even with a square corner.", ["Look at each side.", "Circle Yes, straight."], "Read the question aloud.",
+          "Read aloud.", "Circling No (it looks different). Note it.", reveals="Uses straight and closed."),
     ],
 })
 finish(L)
+
+
+# ---------------- 26 Nov: visual / concrete support card on every problem, warm-up teacher wording + tools (def-only)
+from lessons import _gd as _gd_s
+
+
+def S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _add_support(L, cards):
+    for sec, lst in cards.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, s in zip(L[sec], lst):
+            g = p.get("guide") or ""
+            ng = type(g)(g + _gd_s(support=s))
+            if hasattr(g, "kw"): ng.kw = {**g.kw, "support": s}
+            p["guide"] = ng
+
+
+def WG(intro, steps, point, ell, tier2, watch, tools, support):
+    return _gd_s(intro=intro, steps=steps, point=point, ell=ell, tier2=tier2, watch=watch, tools=tools, support=support)
+
+
+GEO = lambda: {"k": "grid", "cols": 7, "rows": 5}
+
+
+def _name(n, name, tool):
+    return S([f"Hold a shape card like the picture (or make it on a geoboard).", f"Put a counter on each side as you trace it: {n} counters.", f"{n} straight sides: it is a {name}."],
+             ["Put a dot on one vertex. Tick each side as you go round once.", f"Write {n} by the shape, then the name: {name}."],
+             f"“The number of straight sides gives the name, not how it looks.”", [tool, DOTS])
+
+
+_add_support(L, {
+    "prereq": [_name(3, "triangle", SH("triangle")),
+               S(["Put a counter on each corner of a square card.", "Count the counters: 4 vertices."], ["Draw a square. Put a dot on each vertex. Count: 4."],
+                 "“A vertex is where 2 sides meet.”", [SH("square")]),
+               S(["Make shape A and B with a band on a geoboard.", "Run a finger around each. Can you get back to the start without a gap?"],
+                 ["Trace each shape with a pencil. A has a gap: open. B joins up: closed."], "“A closed shape has no gaps.”", [SH("triangle"), GEO()])],
+    "ido": [_name(5, "pentagon", SH("pentagon")),
+            S(["Lay a ruler along each side of the shape card.", "One side bends away from the ruler: it is curved."], ["Trace the curved side in red.", "A triangle needs 3 straight sides."],
+              "“Count the sides, then check they are all straight.”", [SH("triangle")])],
+    "wedo": [S(["Make the hexagon on a geoboard.", "Counter on each side: 6. Counter on each vertex: 6."], ["Tick the sides, dot the vertices. Count both."],
+               "“A shape like this has as many vertices as sides.”", [SH("hexagon")]),
+             _name(4, "quadrilateral", SH("square", "rectangle", "kite")),
+             S(["Make A, B and C on geoboards.", "Count the sides of each: 6, 6, 6."], ["Write 6 under each shape."], "“All 3 have 6 straight sides, so all 3 are hexagons.”",
+               [SH("hexagon", {"name": "hexagon", "regular": False})]),
+             S(["Sort shape cards into piles by number of sides.", "Pick out the pile with 5 sides."], ["Write the number of sides under each shape: 5, 6, 5, 4, 5, 3.", "Circle the 5s."],
+               "“Pentagons have 5 sides, whatever they look like.”", [SH("pentagon", "hexagon", "triangle")])],
+    "youdo": [_name(3, "triangle", SH("triangle")),
+              S(["Pentagon card: counters on the sides, then on the vertices.", "Count both: 5 and 5."], ["Tick the sides, dot the vertices."], "“5 sides and 5 vertices.”", [SH("pentagon")]),
+              S(["Rectangle card: measure the sides with a ruler.", "2 long sides the same, 2 short sides the same, square corners."], ["Mark the long sides in red, short sides in blue."],
+                "“A rectangle is a quadrilateral with square corners.”", [SH("rectangle", "square")]),
+              S(["Count the sides of each card: 4, 5, 6."], ["Write the number under each shape, then the name."], "“4 equal sides and square corners: a square. 5: pentagon. 6: hexagon.”",
+                [SH("square", "pentagon", "hexagon")]),
+              S(["Sort the cards: count sides. Keep every card with 4 sides."], ["Write the number of sides under each shape. Circle all the 4s."],
+                "“Square, kite, rectangle and rhombus all have 4 sides: quadrilaterals.”", [SH("square", "kite", "rectangle", "rhombus")]),
+              S(["Make a shape with 6 straws on the table.", "Count the sides: 6. It is a hexagon."], ["Draw any shape with 6 straight sides."], "“6 sides is a hexagon.”", [SH("hexagon")]),
+              _name(5, "pentagon", SH("pentagon")),
+              S(["Make a 4-sided shape on a geoboard with sides of different lengths.", "Check: 4 sides, closed, not all equal."],
+                ["Join 4 dots on dot paper with a ruler.", "Count the sides: 4."], "“Any closed shape with 4 straight sides is a quadrilateral.”", [DOTS, GEO()])],
+    "exit": [_name(6, "hexagon", SH("hexagon")), _name(3, "triangle", SH("right triangle"))],
+})
+
+L["warm4_guides"] = [
+    gd(intro="In this box we multiply: 6 groups of 2.", steps=["Count in 2s 6 times.", "2, 4, 6, 8, 10, 12.", "Write 12."],
+       point="6 × 2 is 6 equal groups of 2, the same as double 6.", ell="Frame: “6 groups of 2 is ___.”", tier2="Use 6 pairs of cubes.",
+       watch="Writing 8. Response: “× means groups of.”", tools=[{"k": "equalgroups", "groups": 6, "each": 2, "total": 12}],
+       support=S(["Make 6 pairs of cubes. Count in 2s."], ["Draw 6 pairs of dots."], "“6 twos is double 6: 12.”", [{"k": "array", "rows": 6, "cols": 2}])),
+    gd(intro="In this box we read the time.", steps=["The short hand is just past 4.", "The long hand is on 3: 15 minutes.", "Write 4:15."],
+       point="The long hand on 3 is 3 jumps of 5 minutes: 15 past 4.", ell="Frame: “It is ___.”", tier2="Use a clock with hands.",
+       watch="Writing 3:20. Response: “Which is the hour hand?”", tools=[{"k": "clock", "time": "4:15"}],
+       support=S(["Set a clock to 4 o’clock. Turn the long hand to 3.", "Count in 5s: 5, 10, 15."], ["Write 5, 10, 15 by the 1, 2, 3 on a clock drawing."], "“Quarter past 4 is 4:15.”",
+                 [{"k": "clock", "time": "4:15"}])),
+    gd(intro="In this box we check for 1 half.", steps=["Count the equal parts: 2.", "Count the shaded parts: 1.", "Circle Yes."],
+       point="2 equal parts are halves; 1 shaded part is 1 half.", ell="Frame: “1 of 2 equal parts is shaded.”", tier2="Fold a paper strip in 2.",
+       watch="Circling No. Response: “Are the 2 parts equal?”", tools=[{"k": "fractionbar", "den": 2, "shaded": 1}],
+       support=S(["Fold a strip in half. Color 1 part."], ["Draw a bar in 2 equal parts. Shade 1."], "“Halves are 2 equal parts.”", [{"k": "fractionbar", "den": 2, "shaded": 1}])),
+    gd(intro="In this box we subtract 52 − 17.", steps=["52 − 10 = 42.", "42 − 2 = 40.", "40 − 5 = 35."],
+       point="Taking 17 as 10, 2 and 5 uses 40 as a stop.", ell="Frame: “52 take away 17 is ___.”", tier2="Use base 10.",
+       watch="Writing 45 (7 − 2). Response: “Can we take 7 ones from 2 ones?”",
+       tools=[{"k": "numberline", "from": 30, "to": 55, "step": 5, "labels": "all", "jumps": [[52, 42, "−10"], [42, 40, "−2"], [40, 35, "−5"]]}],
+       support=S(["Build 52 with rods and cubes. Swap 1 rod for 10 cubes.", "Take 1 rod and 7 cubes away.", "Count: 35."], ["Number line: back 10, back 2, back 5."],
+                 "“A ten can be split into 10 ones.”", [{"k": "column", "op": "-", "a": 52, "b": 17, "mode": "steps"}])),
+]

@@ -3,6 +3,7 @@ Sources: WRM Y1 Spring Block 1 (Place value within 20) Step 6 teaching slides, w
 20 is 2 full ten frames: 2 tens and 0 ones, and also 20 ones. 19 and 1 more fills the second frame. Write 20 with a 0
 (not 2 or 02). Both frames must be FULL: Tiny's 2 frames with 1 counter each show 2, not 20. Year build yb40 (24 Nov)."""
 import svg
+from lessons import SBOX
 from defs._k_w09 import trk
 from defs._yb40 import (N, attach, finish_warm, guide, gd, fr, frs, TF, wq, Wm, nc, calc, mc, choices, tf1, teen_v, frames,
                         frames_v, rods, cubes, beadstring, pencil_packs, named, labeled, shape, svgw, plates4, GRN, RED)
@@ -20,8 +21,8 @@ def nineteen_1(cell=46):
 WARM4 = [
     Wm(wq("Count the dots.", nc(svg.dots(9, per_row=5, r=14, gap=38)), "{B}"), "9", "Count the dots.", "Counting", "fluency"),
     Wm(wq("Count the corners.", one("square"), "{B}"), "4", "How many corners does a square have?", "Shape", "last term"),
-    Wm(wq("8 counters are shared on 4 plates. How many on each plate?", plates4([2, 2, 2, 2], r=46, s=26), "{B}"), "2",
-       "8 counters on 4 plates. How many on each plate?", "Fractions", "last week"),
+    Wm(wq("4 counters are shared on 4 plates. How many on each plate?", plates4([1, 1, 1, 1], r=46, s=30), "{B}"), "1",
+       "4 counters on 4 plates. How many on each plate?", "Fractions", "last week"),
     calc("7 − 2 =", "5", "Subtraction", "last month"),
 ]
 
@@ -35,7 +36,7 @@ L = dict(
     wrm="WRM Year 1 · Spring Block 1 · Step 6",
     prereq=[
         dict(q=wq("How many in a full ten frame?", tf1(10, cell=44), "{B}"), a="10", slide="How many counters fill a ten frame?"),
-        dict(q=wq("What comes next?", trk([16, 17, 18, None], cell=64, h=60, fs=30)), a="19", slide="16, 17, 18, ___"),
+        dict(q=f'What comes next?<p class="big">16, 17, 18,</p><p class="big">{SBOX}</p>', a="19", slide="16, 17, 18, ___"),
         dict(q=wq("Write the number.", teen_v(14, cell=40), "{B}"), a="14", slide="1 full ten and 4 ones. Write the number."),
     ],
     intro=dict(
@@ -83,7 +84,7 @@ L = dict(
     ],
 )
 L["student_intro"] = "In this lesson we will make 20. 20 is 2 full tens. 20 is also 20 ones."
-finish_warm(L, WARM4, "Touch each dot once; trace the square and count the corners; share 8 cubes on 4 plates; take 2 away from 7 cubes.")
+finish_warm(L, WARM4, "Touch each dot once; trace the square and count the corners; share 4 cubes on 4 plates; take 2 away from 7 cubes.")
 
 L["guide_src"] = "Guide D · WRM Y1 · Spring · Block 1 · Step 6 · Understand 20"
 L["guide_url"] = "https://drive.google.com/file/d/1mfK3gJ6O-egn2A0J_Ij2-ZbpGxmuhpBG/view"
@@ -125,10 +126,10 @@ BU = lambda t, o=0: {"k": "bundles", "tens": t, "ones": o}
 NT = lambda a, b: {"k": "numbertrack", "from": a, "to": b}
 attach(L, {
     "prereq": [
-        N("In this problem we fill a ten frame.", "A full ten frame holds 10.", ["Count the counters.", "Write 10."],
+        N("In this problem we fill a ten frame.", "A ten frame has 10 spaces, so a full ten frame holds 10: 1 ten.", ["Count the counters.", "Write 10."],
           "Frame: “A full ten frame is 10.”", "Count with a finger on each counter.", "Writing 5 (one row). Response: “Count both rows.”",
           stuck="Gate: fill a frame together and count 1 to 10.", tools=[TF_(10)]),
-        N("In this problem we count on to 19.", "After 18 comes 19.", ["Say 16, 17, 18.", "Say the next number.", "Write 19."],
+        N("In this problem we count on to 19.", "Counting on, each number is 1 more: after 18 comes 19.", ["Say 16, 17, 18.", "Say the next number.", "Write 19."],
           "Choral count with a clap on 19.", "Point along a number track.", "Writing 91. Response: “Say nine-teen: 1, then 9.”", tools=[NT(15, 20)]),
         N("In this problem we read 1 ten and 4 ones.", "1 full ten and 4 ones is 14.", ["Full frame: 10.", "Count on: 11 to 14.", "Write 14."],
           "Frame: “14 is 1 ten and 4 ones.”", "Build 14 on two ten frames.", "Writing 41. Response: “Write the ten first.”", tools=[TF_(14)]),
@@ -156,7 +157,7 @@ attach(L, {
           "Use a tens and ones mat: 2 in tens, 0 in ones.", "Circling 02. Response: “Tens first: 2, then 0.”", tools=[BU(2)]),
     ],
     "youdo": [
-        N("In this problem we write 20.", "2 full frames are 20.", ["Both frames full.", "Count in tens: 10, 20.", "Write 20."],
+        N("In this problem we write 20.", "Each full frame is 1 ten, so 2 full frames are 2 tens: 20.", ["Both frames full.", "Count in tens: 10, 20.", "Write 20."],
           "Frame: “Two full frames make 20.”", "Touch each frame.", "Writing 2. Response: “Write 2 tens and 0 ones: 20.”",
           tell="“Check: are both frames full?”", tools=[TF_(20)]),
         N("In this problem we count 20 beads.", "10 red and 10 white: 20.", ["10 red beads: 10.", "Count on the white: 11 to 20.", "Write 20."],
@@ -187,9 +188,99 @@ attach(L, {
           tell="“Count each one. Can both be right?”", reveals="Sees 20 ones = 2 tens. Skip if overloaded.", tools=[BU(2)]),
     ],
     "exit": [
-        N("In this problem we say 20 as tens and ones.", "20 is 2 tens and 0 ones.", ["Count the full frames: 2.", "No extra ones: 0."],
+        N("In this problem we say 20 as tens and ones.", "2 full frames are 2 tens and nothing is left over, so 20 is 2 tens and 0 ones.", ["Count the full frames: 2.", "No extra ones: 0."],
           "Read the question aloud.", "Read aloud; no prompting.", "Writing 0 and 2 swapped. Note it.", reveals="2 and 0: 20 as tens and ones."),
         N("In this problem we find the frames that show 20.", "B: both full. A has 1 empty space: 19.", ["Check each pair.", "Circle B."],
           "Read the question aloud.", "Read aloud.", "Circling A. Note it.", reveals="Both frames must be full."),
     ],
 })
+
+# ---------- 26 Nov (Tim 1, 2, 3, 9): Visual / concrete support card on every problem, warm-up guides, pre-loaded tools ----------
+from lessons import _gd
+
+
+def S(concrete, visual, say, tools, ideas=None, ptools=None):
+    """one support card; ptools (optional) replaces the problem's own tools with pre-loaded ones."""
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    if ptools: d["_ptools"] = ptools
+    return d
+
+
+def add_support(L, cards):
+    for sec, lst in cards.items():
+        assert len(lst) == len(L[sec]), (sec, len(lst), len(L[sec]))
+        for p, c in zip(L[sec], lst):
+            kw = dict(p["guide"].kw)
+            c = dict(c)
+            if "_ptools" in c: kw["tools"] = c.pop("_ptools")
+            kw["support"] = c
+            p["guide"] = gd(**kw)
+
+
+def WG(intro, steps, point, ell, tier2, watch, tools, support):
+    return _gd(intro=intro, steps=steps, point=point, ell=ell, tier2=tier2, watch=watch, tools=tools, support=support)
+
+
+TF2 = lambda n: {"k": "tenframe", "count": 10, "frames": 2, "count2": n - 10}
+FILL = ["Fill one ten frame with 10 counters: 1 ten.", "Fill a second ten frame: 2 tens.", "Count in tens: 10, 20. Then count every counter: 20 ones."]
+DRAWF = ["Draw 2 ten frames.", "Draw a dot in every space of both.", "Write 10 under each frame, then 20."]
+add_support(L, {
+    "prereq": [
+        S(["Put a counter in each space of a ten frame.", "Count them: 10."], ["Draw a ten frame.", "Draw a dot in every space and count: 10."], "“A full ten frame is 10.”", [TF_(10)]),
+        S(["Stand on 16 on a floor track.", "Step and say 17, 18, 19."], ["Draw boxes 16, 17, 18 and an empty box.", "Write 19."], "“After 18 comes 19.”",
+          [{"k": "numbertrack", "from": 15, "to": 20, "marker": 18, "hide": [19]}], ptools=[{"k": "numbertrack", "from": 15, "to": 20, "marker": 18, "hide": [19]}]),
+        S(["Fill a ten frame. Put 4 counters in a second frame.", "Touch the full one: 10. Count on: 11, 12, 13, 14."], ["Draw a full frame and 4 dots.", "Write 10, then count on to 14."],
+          "“1 ten and 4 ones is 14.”", [TF2(14), BU(1, 4)], ptools=[TF2(14)]),
+    ],
+    "ido": [
+        S(["Put 19 counters on 2 ten frames.", "Find the 1 empty space.", "Add 1 counter: both frames full, 20."], ["Draw 2 frames with 19 dots.", "Draw 1 more dot in the empty space.", "Write 20."],
+          "“19 and 1 more fills the frame: 20.”", [TF2(19), {"k": "numbertrack", "from": 15, "to": 20, "marker": 19}], ptools=[TF2(19)]),
+        S(FILL, DRAWF, "“2 tens, or 20 ones: the same 20.”", [TF2(20), BU(2)], ptools=[TF2(20)]),
+    ],
+    "wedo": [
+        S(["Hold 2 ten rods.", "Lay 10 cubes beside each rod.", "Count the cubes: 20."], ["Draw 2 sticks.", "Write 10 on each.", "10, 20: write 20."], "“Each rod is 10. 2 tens is 20.”", [BU(2)]),
+        S(["Build A (2 full frames) and B (10 and 8).", "Point to the empty spaces in B: 2.", "Only A is 20."], ["Draw both pairs of frames.", "Cross out the empty spaces.", "No empty spaces: A."],
+          "“Both frames must be full.”", [TF2(20), TF2(18)]),
+        S(["Walk a floor track: 16, 17, 18, 19.", "One more step: 20."], ["Draw the track.", "Write 20 in the last box."], "“19 and 1 more is 20.”",
+          [{"k": "numbertrack", "from": 15, "to": 20, "marker": 19, "hide": [20]}], ptools=[{"k": "numbertrack", "from": 15, "to": 20, "marker": 19, "hide": [20]}]),
+        S(["Put 2 ten rods in the tens column of a mat and nothing in the ones column.", "Read it: 2 tens, 0 ones.", "Write 2 then 0: 20."], ["Draw a tens and ones table.", "Write 2 under tens and 0 under ones.", "Circle 20."],
+          "“The 0 shows there are no ones.”", [BU(2), {"k": "pvchart", "cols": ["T", "O"], "digits": 20}]),
+    ],
+    "youdo": [
+        S(FILL, DRAWF, "“2 full frames are 20.”", [TF2(20)]),
+        S(["Slide 10 red beads, then 10 white beads, on a bead string.", "10, then count on: 11 ... 20."], ["Draw 10 red and 10 white dots.", "Ring the 10 red: 10. Count on the white."],
+          "“The red beads are 10. Count on to 20.”", [{"k": "rekenrek", "beads": 20, "show": 20}]),
+        S(["Give 2 bundles of 10 straws.", "Count the bundles: 1, 2.", "2 tens."], ["Draw 2 bundles.", "Write 1, 2 under them."], "“Count the packs: 2 tens.”", [BU(2)]),
+        S(["Fill one ten frame (10).", "Fill the second frame, 1 counter in each space.", "Count all: 20."], ["Draw a dot in each empty space.", "Count the dots you drew: 10."],
+          "“10 and 10 more is 20.”", [TF2(20), TF_(10)]),
+        S(["Put 1 counter in each of 2 ten frames.", "Count: 2.", "The frames are not full: not 20."], ["Draw 2 frames with 1 dot each.", "Count the dots: 2. Circle False."],
+          "“Only full frames make tens. This is 2.”", [TF_(2)]),
+        S(["Fill 2 ten frames.", "Cover one frame: 10. Uncover: 10 more.", "10 + 10 = 20."], ["Draw 2 full frames.", "Write 10 under each.", "Write 10 in the box."], "“10 and 10 make 20.”",
+          [TF2(20), {"k": "partwhole", "whole": 20, "parts": [10, "?"]}]),
+        S(["Build A, B and C with frames and rods.", "Count each: 20, 20, 19.", "A and B show 20."], ["Write the number under each picture.", "Circle each 20."], "“20 can look different.”",
+          [TF2(20), BU(2), TF2(19)]),
+        S(["Make 20 single cubes (Sam) and 2 ten rods (Ron).", "Lay the cubes along the rods: the same length.", "Both made 20."], ["Draw 20 dots in rows of 5; draw 2 sticks.", "Count both: 20 and 20."],
+          "“20 ones and 2 tens are the same amount.”", [BU(2), {"k": "counters", "n": 20, "rows": 5}]),
+    ],
+    "exit": [
+        S(FILL + ["(Reteach after the exit ticket.)"], DRAWF, "“2 tens and 0 ones is 20.”", [TF2(20), {"k": "pvchart", "cols": ["T", "O"], "digits": 20}], ptools=[TF2(20)]),
+        S(["Build A (10 and 9) and B (2 full frames).", "Find the empty space in A.", "(Reteach after the exit ticket.)"], ["Cross out the empty spaces.", "No empty spaces: B."],
+          "“Both frames must be full: B.”", [TF2(19), TF2(20)], ptools=[TF2(19), TF2(20)]),
+    ],
+})
+
+L["warm4_guides"] = [
+    WG("In this box we count dots.", ["Touch each dot once.", "Say one number for each.", "Write 9."], "The top row is 5, then count on: 6, 7, 8, 9.",
+       "Frame: “There are ___ dots.”", "Cross out each dot as you count.", "Counting a dot twice. Response: “Touch each one once.”", [{"k": "dotcards", "n": 9, "layout": "dice"}],
+       S(["Put 9 counters: 5 on top, 4 below.", "Touch the top row: 5. Count on: 6, 7, 8, 9."], ["Draw 5 dots and 4 dots.", "Count on from 5: 9."], "“5 and 4 more is 9.”", [{"k": "tenframe", "count": 9, "frames": 1}])),
+    WG("In this box we count the corners of a square.", ["Touch each corner.", "Count: 1, 2, 3, 4.", "Write 4."], "A square has 4 corners where 2 sides meet.",
+       "Frame: “A square has ___ corners.”", "Trace the square and stop at each corner.", "Writing 3. Response: “Touch each corner once.”", [{"k": "shapes2d", "shape": "square", "show": ["vertices"]}],
+       S(["Hold a square tile.", "Put a counter on each corner: 4."], ["Draw a square.", "Dot each corner and count: 4."], "“4 corners.”", [{"k": "shapes2d", "shape": "square", "show": ["vertices"]}])),
+    WG("In this box we share 4 counters on 4 plates.", ["Put 1 counter on each plate.", "All 4 are used.", "Write 1."], "Sharing fairly gives every plate the same number: 1 each.",
+       "Frame: “Each plate has ___.”", "Share 4 real cubes on 4 plates.", "Writing 4. Response: “How many on 1 plate?”", [{"k": "equalgroups", "groups": 4, "each": 1, "total": 4}],
+       S(["Put 4 paper plates out.", "Give 1 counter to each plate in turn.", "Count 1 plate: 1."], ["Draw 4 plates.", "Draw 1 dot on each."], "“4 shared on 4 is 1 each.”", [{"k": "equalgroups", "groups": 4, "each": 1, "total": 4}])),
+    WG("In this box we take 2 away from 7.", ["Show 7.", "Take away 2.", "Count what is left: 5.", "Write 5."], "Taking away makes the group smaller; we count what is left.",
+       "Frame: “7 take away 2 is ___.”", "Use 7 cubes and push 2 away.", "Writing 9. Response: “Take away makes it smaller.”", [{"k": "tenframe", "count": 7, "frames": 1}],
+       S(["Put 7 counters out.", "Take 2 away.", "Count what is left: 5."], ["Draw 7 dots.", "Cross out 2.", "Count the dots left: 5."], "“7 take away 2 leaves 5.”", [{"k": "fingers", "n": 7}])),
+]

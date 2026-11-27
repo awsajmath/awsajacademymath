@@ -27,8 +27,8 @@ L = dict(
         dict(q=f'Write the number.<div class="vis">{svg.base10_hto(3, 4, 2, s=8)}</div><p class="frame">{BOX}</p>', a="342",
              slide="Write the number: 3 hundreds, 4 tens, 2 ones.", strand="Place value", when="last week"),
         dict(q='<p class="big">1/5 + 2/5 =</p>', a="3/5", slide="1/5 + 2/5 = ___", strand="Fractions", when="last month", calc=True),
-        dict(q=f'Find the total.<div class="vis">{coins_svg([50, 25, 10, 10], grade="Grade 3")}</div><p class="frame">QR {BOX}</p>', a="QR 0.95",
-             slide="Find the total: QR 0.50, QR 0.25, QR 0.10 and QR 0.10.", strand="Money", when="last term"),
+        dict(q=f'Find the total.<div class="vis">{coins_svg([50, 25, 10, 10], grade="Grade 3")}</div><p class="frame">{BOX} dh</p>', a="95 dh",
+             slide="Find the total: 50 dh, 25 dh, 10 dh and 10 dh.", strand="Money", when="last term"),
     ],
     prereq=[
         dict(q=f'Complete the part-whole model.<div class="vis">{svg.part_whole(84, [80, None], r=34)}</div>', a="4", slide="84 = 80 + ___"),
@@ -363,11 +363,11 @@ L["warm4_guides"] = [
         support=S(["Take a strip cut into 5 equal parts.", "Color 1 part, then 2 more.", "Count: 3 fifths."],
                   ["Draw a bar in 5 equal parts.", "Shade 1, then 2 more."], "“We count fifths: 1 fifth, 2 fifths, 3 fifths.”",
                   "Try 1 fifth + 1 fifth first.", {"k": "fractionbar", "den": 5, "shaded": 3})),
-    _gd(intro="In this box we find the total of coins.", steps=["Start with the biggest coin: QR 0.50.", "Count on: 0.75, 0.85, 0.95.", "Write QR 0.95."],
-        point="Count on from the biggest coin. 95 dirhams is QR 0.95.", ell="Frame: “The total is QR ___.”", tier2="Use play coins and count on aloud.",
-        watch="Writing QR 4 (counts the coins). Response: “Count the value, not the coins.”",
+    _gd(intro="In this box we find the total of coins.", steps=["Start with the biggest coin: 50 dh.", "Count on: 75, 85, 95.", "Write 95 dh."],
+        point="Count on from the biggest coin: 95 dirhams.", ell="Frame: “The total is ___ dh.”", tier2="Use play coins and count on aloud.",
+        watch="Writing 4 (counts the coins). Response: “Count the value, not the coins.”",
         tools=[{"k": "coins", "coins": [50, 25, 10, 10], "grade": 3}],
-        support=S(["Lay out play coins: 0.50, 0.25, 0.10, 0.10.", "Count on from the biggest."], ["Draw the coins in order.", "Write the running total under each."],
-                  "“Start with the biggest coin, then count on.”", "Try QR 0.50 + QR 0.25 first.", {"k": "coins", "coins": [50, 25, 10, 10], "grade": 3})),
+        support=S(["Lay out play coins: 50 dh, 25 dh, 10 dh, 10 dh.", "Count on from the biggest."], ["Draw the coins in order.", "Write the running total under each."],
+                  "“Start with the biggest coin, then count on.”", "Try 50 dh + 25 dh first.", {"k": "coins", "coins": [50, 25, 10, 10], "grade": 3})),
 ]
 for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g

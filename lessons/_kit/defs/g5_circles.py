@@ -53,7 +53,7 @@ WARM4 = [
     calc("8 × 12 =", "96", "Multiplication", "fluency"),
     Wm(wq("40 children. Half chose red. Find how many chose red.", pie([1, 1], None, r=70, shade=["#ef7f6c", "white"]), "{B}"), "20",
        "Half of 40 children chose red. Find how many.", "Pie charts", "last week"),
-    Wm(wq("Find 20% of 40.", None, "{B}"), "8", "20% of 40 = ___", "Percentages", "last month"),
+    Wm(wq("Find 1/5 of 40.", None, "{B}"), "8", "1/5 of 40 = ___", "Fractions", "last month"),
     Wm(wq("Round 3.47 to 1 decimal place.", None, "{B}"), "3.5", "Round 3.47 to 1 decimal place.", "Decimals", "last term"),
 ]
 
@@ -121,7 +121,7 @@ for _sec, _ws in FIXW.items():
         if _w and _p.get("svg"):
             _p["work"] = fixed(_p.pop("svg"), _w) + _p.get("work", "")
 L["student_intro"] = "In this lesson we will name the parts of a circle. The diameter is 2 times the radius."
-finish_warm(L, WARM4, "Give a multiplication chart for box 1, a paper circle folded in half for box 2, a 10% bar for box 3 and a number line for box 4.")
+finish_warm(L, WARM4, "Give a multiplication chart for box 1, a paper circle folded in half for box 2, a fraction bar for box 3 and a number line for box 4.")
 
 L["guide_src"] = "Guide D · WRM Y6 · Summer · Block 1 · Step 9 · Circles"
 L["guide_url"] = "https://drive.google.com/file/d/10Zz12e7nsGzwmvuzGMaz1Xonin_AcW69/view"
@@ -130,7 +130,7 @@ L["guide"] = guide(
     dnm="a diameter must go THROUGH the center; a radius must START at the center. Not every line across a circle is a diameter.",
     model="One big circle: center dot, a red radius and a green diameter meeting at the center, circumference traced in blue.",
     avoid="π and working out the circumference (later); swapping the words radius and diameter.",
-    strands=["multiplication (fluency)", "pie charts (last week)", "percentages (last month)", "decimals (last term)"],
+    strands=["multiplication (fluency)", "pie charts (last week)", "fractions of amounts (last month)", "decimals (last term)"],
     checks=["Double 154 = 308.", "74 ÷ 2 = 37.", "2 times 5 km = 10 km."],
     gate="if double and half are not secure, practice them first (d = 2 × r rests on doubling).",
     vocab=[("radius", "center to the edge"), ("diameter", "edge to edge through the center"), ("circumference", "the distance around the edge")],

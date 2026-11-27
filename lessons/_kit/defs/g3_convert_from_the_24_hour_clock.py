@@ -13,7 +13,7 @@ DL = {"k": "numberline", "from": 0, "to": 24, "step": 1, "labels": "all"}
 WARM4 = [
     calc("9 × 4 =", "36", "Multiply", "fluency"),
     Wm(wq("Write 3:15 p.m. on the 24-hour clock.", None, "{B}"), "15:15", "3:15 p.m. on the 24-hour clock?", "Time", "last week"),
-    Wm(wq("Find the change. You pay QR 5. It costs QR 3.40.", None, "QR {B}"), "1.60", "Pay QR 5 for QR 3.40: change?", "Money", "last month"),
+    Wm(wq("Find the change. You pay 500 dh. It costs 340 dh.", None, "{B} dh"), "160", "Pay 500 dh for 340 dh: change?", "Money", "last month"),
     dict(q='<p class="big">5,000 − 1,250 =</p>', a="3,750", slide="5,000 − 1,250 = ___", strand="Subtract 4-digit numbers", when="last term", calc=True),
 ]
 

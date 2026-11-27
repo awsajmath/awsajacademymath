@@ -9,7 +9,7 @@ from defs._yb73 import (N, attach, finish_warm, guide, gd, big, fr, frs, wq, Wm,
 
 WARM4 = [
     calc("10 − 3 =", "7", "Number bonds to 10", "fluency"),
-    calc("476 − 4 =", "472", "Subtract 1s", "last week"),
+    calc("76 − 4 =", "72", "Subtract 1s", "last week"),
     Wm(big("520 = 500 + {B}"), "20", "520 = 500 + ___", "Place value", "last month"),
     Wm(big("50 dh − 20 dh = {B} dh"), "30 dh", "50 dh − 20 dh = ___ dh", "Money", "last term"),
 ]
@@ -175,3 +175,80 @@ attach(L, {
           "Read aloud.", "Circling No. Note it.", reveals="Checks if the ones run out."),
     ],
 })
+
+# ---------- qw3 (27 Nov): visual / concrete support card on every problem, warm-up guides, tools preloaded ----------
+from lessons import _gd as _g0  # noqa: E402
+
+
+def _S(c, v, s, *t, i=None):
+    d = dict(concrete=c, visual=v, say=s, tools=list(t))
+    if i: d["ideas"] = i
+    return d
+
+
+def _sup(L, sups):
+    for sec, lst in sups.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, s in zip(L[sec], lst):
+            kw = getattr(p.get("guide"), "kw", None)
+            if kw is not None:
+                kw = dict(kw); kw.setdefault("tools", s["tools"])
+                p["guide"] = _g0(**{**kw, "support": s})
+            else:
+                p["guide"] = p.get("guide", "") + _g0(support=s)
+
+
+def _x(a, n):
+    """support card: a − n, crossing the ten below a"""
+    o = a % 10
+    t = a - o
+    big = a >= 100
+    nl = {"k": "numberline", "from": a - n, "to": a, "step": 1, "labels": "all", "jumps": [[a, t, f"−{o}"], [t, a - n, f"−{n - o}"]]}
+    return _S([f"Build {a} with base 10: " + (f"{a // 100} flats, " if big else "") + f"{a % 100 // 10} rods, {o} cubes.", f"Take away the {o} cubes: {t}.",
+               f"Swap 1 rod for 10 cubes. Take away {n - o} more: {a - n}."],
+              [f"Draw a number line from {a - n} to {a}.", f"Jump back {o} to {t}, then {n - o} more.", f"{n} = {o} + {n - o}."],
+              f"“The ones run out at {t}. The rest comes from a ten.”", nl,
+              {"k": "tenframe", "count": 10, "frames": 2, "count2": o} if not big else {"k": "pvchart", "digits": a})
+
+
+_sup(L, {
+    "prereq": [_S(["Build 36: 3 rods, 6 cubes.", "Take away all the cubes: 30. How many did you take?"], ["Draw 3 sticks and 6 dots. Cross out the dots."], "“Take away all the ones to reach the ten.”",
+                  {"k": "tenframe", "count": 10, "frames": 2, "count2": 6}),
+               _S(["Make a tower of 8 cubes.", "Break off 5. How many are left?"], ["Draw a part-whole model: 8, 5 and ?."], "“8 is 5 and 3.”", PW_T(8, [5, "?"])),
+               _S(["Make 50 with 5 rods.", "Swap 1 rod for 10 cubes. Take away 3."], ["Draw a number line from 45 to 50. Jump back 3."], "“We take the 3 from a ten: 47.”",
+                  {"k": "numberline", "from": 45, "to": 50, "step": 1, "labels": "all", "jumps": [[50, 47, "−3"]]})],
+    "ido": [_x(32, 5), _x(245, 8)],
+    "wedo": [_x(43, 7), _x(341, 5),
+             _S(["Build the ones of each with cubes: 5, 3, 8, 2.", "Try to take away 8, 5, 7, 6 cubes. Not enough? Then it crosses a 10."],
+                ["Write the ones digit and the number we take.", "Ring the ones that are less."], "“The ones run out when there are fewer ones than we take.”",
+                {"k": "tenframe", "count": 8}, {"k": "tenframe", "count": 2})],
+    "youdo": [_x(63, 5), _x(24, 6), _x(371, 4), _x(526, 9), _x(254, 7),
+              _S(["Build 561 and 238 with base 10.", "Take 3 from 561: the ones run out. Take 7 from 238: the ones do not run out."], ["Draw a number line for each. Jump back."],
+                 "“Work it out, then decide true or false.”", {"k": "numberline", "from": 555, "to": 561, "step": 1, "labels": "all", "jumps": [[561, 560, "−1"], [560, 558, "−2"]]},
+                 {"k": "numberline", "from": 230, "to": 238, "step": 1, "labels": "all", "jumps": [[238, 231, "−7"]]}),
+              _S(["Make 72 dh: 50 dh, 10 dh, 10 dh, 1 dh, 1 dh.", "Pay 5 dh: swap a 10 dh for smaller coins. 67 dh left.", "Pay 4 dh: 63 dh left."],
+                 ["Draw a number line from 60 to 72.", "Jump back 2 to 70, 3 to 67, then 4 to 63."], "“Do 1 step at a time.”",
+                 {"k": "coins", "coins": [50, 10, 10, 1, 1]}, {"k": "numberline", "from": 60, "to": 72, "step": 1, "labels": "all", "jumps": [[72, 70, "−2"], [70, 67, "−3"], [67, 63, "−4"]]}),
+              _x(95, 8)],
+    "exit": [_x(452, 6), _x(561, 3)],
+})
+
+L["warm4_guides"] = [
+    gd(intro="We take 3 from 10.", steps=["Show 10 on a ten frame.", "Take away 3.", "7 are left."],
+       point="10 is 7 and 3, so 10 take away 3 is 7.", ell="Frame: “10 take away 3 is ___.”", tier2="Use a full ten frame.",
+       watch="Writing 13. Response: “Take away makes it less.”", tools=[{"k": "tenframe", "count": 10}],
+       support=_S(["Fill a ten frame. Take 3 counters off.", "Count what is left."], ["Draw 10 dots. Cross out 3."], "“10 is 7 and 3.”", {"k": "tenframe", "count": 7})),
+    gd(intro="We subtract 4 from 76.", steps=["Ones: 6 − 4 = 2.", "The tens stay 7.", "Write 72."],
+       point="There are enough ones, so only the ones digit changes.", ell="Frame: “76 take away 4 is ___.”", tier2="Build 76 with rods and cubes.",
+       watch="Writing 36 (took 4 tens). Response: “4 ones, not 4 tens.”", tools=[{"k": "numberline", "from": 70, "to": 76, "step": 1, "labels": "all", "jumps": [[76, 72, "−4"]]}],
+       support=_S(["Build 76: 7 rods, 6 cubes.", "Take away 4 cubes."], ["Draw 7 sticks and 6 dots. Cross out 4 dots."], "“The ones do not run out: 72.”", {"k": "bundles", "tens": 7, "ones": 6})),
+    gd(intro="We split 520.", steps=["520 is 5 hundreds and 2 tens.", "5 hundreds is 500. 2 tens is 20.", "Write 20."],
+       point="Each digit has a value by its place, so 520 is 500 and 20.", ell="Frame: “520 is 500 and ___.”", tier2="Build 520 with base 10.",
+       watch="Writing 2. Response: “2 tens is 20.”", tools=[{"k": "pvchart", "digits": 520}],
+       support=_S(["Build 520: 5 flats, 2 rods.", "Move the flats away: what is left?"], ["Draw a part-whole: 520, 500 and ?."], "“5 hundreds and 2 tens: 500 and 20.”",
+                  {"k": "partwhole", "whole": 520, "parts": [500, "?"]})),
+    gd(intro="We subtract money.", steps=["50 dh is 5 tens.", "Take away 2 tens.", "3 tens: 30 dh."],
+       point="Subtracting tens is like subtracting ones: 5 tens − 2 tens = 3 tens.", ell="Frame: “50 dh take away 20 dh is ___ dh.”", tier2="Use five 10 dh coins.",
+       watch="Writing 70 (added). Response: “Take away.”", tools=[{"k": "coins", "coins": [10, 10, 10, 10, 10]}],
+       support=_S(["Lay five 10 dh coins. Take away 2.", "Count what is left in 10s."], ["Draw 5 coins. Cross out 2."], "“5 tens take away 2 tens is 3 tens.”", {"k": "coins", "coins": [10, 10, 10]})),
+]

@@ -15,7 +15,7 @@ TRIO = lambda n, a3, a6, a9: table([f"{n} × 3", f"{n} × 6", f"{n} × 9"], [[a3
 WARM4 = [
     calc("7 × 10 =", "70", "Multiply by 10", "fluency"),
     calc("8 × 9 =", "72", "9 times-table", "last week"),
-    Wm(wq("Find the total.", coins_svg([100, 25, 10], grade="Grade 3"), "QR {B}"), "QR 1.35", "Find the total: QR 1, 0.25 and 0.10.", "Money", "last term"),
+    Wm(wq("Find the total.", coins_svg([100, 25, 10], grade="Grade 3"), "QR {B} and {B} dh"), "QR 1 and 35 dh", "Find the total: QR 1, 25 dh and 10 dh. QR ___ and ___ dh", "Money", "last term"),
     calc("45 + 30 =", "75", "Add", "last month"),
 ]
 

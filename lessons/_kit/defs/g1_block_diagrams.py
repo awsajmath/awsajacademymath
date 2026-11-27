@@ -26,9 +26,9 @@ L = dict(
     ccss="1.MD.C.4, 2.MD.D.10",
     wrm="WRM Year 2 · Summer Block 3 · Step 3",
     prereq=[
-        dict(q=wq("Count the blocks.", blocks(["A"], [6], top=8, cw=70, every=2)) + fr("{S}"), a="6", slide="How many blocks are shaded?"),
-        dict(q=wq("Which is the tallest tower? Circle.", blocks(["A", "B", "C"], [4, 7, 2], top=8, cw=56, every=2)) + choices(["A", "B", "C"]), a="B",
-             slide="Which tower is the tallest?"),
+        dict(q=wq("Count the blocks.", blocks(["A"], [6], top=8, cw=70, every=2)) + fr("{S}"), a="6", slide="Count the blocks."),
+        dict(q=wq("Circle the tallest tower.", blocks(["A", "B", "C"], [4, 7, 2], top=8, cw=80, every=2)) + choices(["A", "B", "C"]), a="B",
+             slide="Circle the tallest tower."),
         dict(q=big("9 − 7 = {B}"), a="2", slide="9 − 7 = ___", calc=True),
     ],
     intro=dict(
@@ -44,9 +44,9 @@ L = dict(
              notes="Point to the gap between the tops of the 2 columns: 2 blocks. “How many more is the gap.” 9 − 7 = 2."),
     ],
     wedo=[
-        dict(prompt="Which flavor did 0 children choose? Circle.", svg=ICE, work=choices(["mint", "lemon", "vanilla"]), a="lemon",
+        dict(prompt="Circle the flavor 0 children chose.", svg=ICE, work=choices(["mint", "lemon", "vanilla"]), a="lemon",
              notes="ASK: “Which column has no blocks?” “Nothing shaded means 0 children chose it.”"),
-        dict(prompt="Which color is the most popular? Circle.", svg=COL, work=choices(["yellow", "orange", "red", "blue"]), a="yellow (11)",
+        dict(prompt="Circle the most popular color.", svg=COL, work=choices(["yellow", "orange", "red", "blue"]), a="yellow (11)",
              notes="ASK: “Which column is the tallest?” Yellow, 11."),
         dict(prompt="Find how many more like yellow than red.", svg=COL, work=big("{B} more"), a="11 − 5 = 6 more",
              notes="Count the gap from the top of red (5) up to the top of yellow (11): 6."),
@@ -57,7 +57,7 @@ L = dict(
     ],
     youdo=[
         dict(stars=1, prompt="Find how many children chose a dog.", svg=PET, work=big("{B}"), a="8"),
-        dict(stars=1, prompt="Which pet is the least popular? Circle.", svg=PET, work=choices(["cat", "dog", "fish", "bird"]), a="fish (2)"),
+        dict(stars=1, prompt="Circle the least popular pet.", svg=PET, work=choices(["cat", "dog", "fish", "bird"]), a="fish (2)"),
         dict(stars=1, prompt="Shade 4 blocks for red.", svg=blocks(["red"], [None], top=6, cw=110, bh=32, fs=24), a="4 blocks shaded"),
         dict(stars=2, prompt="Find how many more chose a dog than a cat.", svg=PET, work=big("{B} more"), a="8 − 6 = 2 more"),
         dict(stars=2, prompt="Shade the block diagram. Use the tally chart.",
@@ -66,7 +66,7 @@ L = dict(
              a="scissors 4, eraser 9, pen 6 blocks"),
         dict(stars=2, prompt="Circle all the pets chosen by more than 5 children.", svg=PET, work=choices(["cat", "dog", "fish", "bird"]), a="cat and dog"),
         dict(stars=3, prompt="Find how many children chose a cat, a dog or a bird. Write the number.", svg=PET, work=True, a="6 + 8 + 5 = 19 children"),
-        dict(stars=3, prompt="Tiny says: “2 more children chose orange than red.” Is Tiny right? Explain why.", svg=COL,
+        dict(stars=3, prompt="Tiny says: “2 more children chose orange than red.” Circle Yes or No. Explain why.", wide=True, svg=COL,
              work=yes_no() + fr("9 − 5 = {S}"), a="No. Orange 9, red 5. 9 − 5 = 4 more."),
     ],
     exit=[
@@ -184,3 +184,89 @@ attach(L, {
     ],
 })
 finish(L)
+
+
+# ---------- 26 Nov (Tim, HANDOFF 1, 2, 3): visual / concrete support card on every problem, warm-up guides ----------
+from lessons import _gd  # noqa: E402
+
+
+def _sup(p, concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    p["guide"] = p.get("guide", "") + _gd(support=d)
+
+
+BC = lambda cats, vals, mx=10: {"k": "barchart", "cats": cats, "vals": vals, "step": 1, "max": mx}
+ICE_T = BC(["strawberry", "mint", "lemon", "vanilla", "chocolate"], [7, 3, 0, 4, 9])
+COL_T = BC(["yellow", "orange", "red", "blue"], [11, 9, 5, 9], 12)
+PET_T = BC(["cat", "dog", "fish", "bird"], [6, 8, 2, 5])
+
+
+def _read(name, n, chart):
+    return dict(concrete=[f"Build a tower of {n} cubes for {name}.", "Stand it next to the scale.", f"Its top lines up with {n}."],
+                visual=[f"Put a ruler across the top of the {name} column.", f"Read the number on the scale: {n}."],
+                say=f"“Each block is 1. {n} blocks shaded means {n} children chose {name}.”", tools=[chart, CT(n)])
+
+
+def _gap(a, la, b, lb, chart):
+    return dict(concrete=[f"Build a tower of {a} cubes ({la}) and {b} cubes ({lb}).", "Stand them side by side on the table.", f"Count the cubes above the shorter tower: {a - b}."],
+                visual=[f"Draw a line across from the top of {lb}.", f"Count the blocks of {la} above the line: {a - b}."],
+                say=f"“How many more is the gap. {a} − {b} = {a - b}.”", tools=[chart, CMP(a, b, la, lb)])
+
+
+_sup(L["prereq"][0], **_read("A", 6, BC(["A"], [6], 8)))
+_sup(L["prereq"][1], concrete=["Build towers of 4, 7 and 2 cubes.", "Stand them in a row.", "Find the highest top: B."], visual=["Put a ruler across the tops.", "The highest top is the tallest."],
+     say="“The tallest tower has the most blocks.”", tools=[BC(["A", "B", "C"], [4, 7, 2], 8), CT(7)])
+_sup(L["prereq"][2], concrete=["Build towers of 9 and 7 cubes.", "Stand them side by side.", "Count the extra cubes: 2."], visual=["Draw a number line 0 to 10.", "Count on from 7 to 9: 2 jumps."],
+     say="“9 − 7: the gap from 7 to 9 is 2.”", tools=[CMP(9, 7, "9", "7"), {"k": "numberline", "from": 0, "to": 10, "jumps": [[7, 9, "+2"]]}])
+_sup(L["ido"][0], **_read("strawberry", 7, ICE_T))
+_sup(L["ido"][1], **_gap(9, "chocolate", 7, "strawberry", ICE_T))
+_sup(L["wedo"][0], concrete=["Build a cube tower for each flavor: 7, 3, 0, 4, 9.", "Lemon has no cubes."], visual=["Point to each column on the diagram.", "The lemon column is empty."],
+     say="“Nothing shaded means 0 children chose it.”", tools=[ICE_T])
+_sup(L["wedo"][1], concrete=["Build towers of 11, 9, 5 and 9 cubes.", "Stand them in a row. Find the tallest: yellow."], visual=["Put a ruler across the tops.", "The highest top is the most popular."],
+     say="“The tallest column is the most popular.”", tools=[COL_T, CT(11)])
+_sup(L["wedo"][2], **_gap(11, "yellow", 5, "red", COL_T))
+_sup(L["wedo"][3], concrete=["Build towers of 8, 5 and 2 cubes from the table.", "Stand each tower on its label.", "Shade the same number of blocks."],
+     visual=["Find 8 on the scale. Shade up to it.", "Do 5 for tennis and 2 for running."], say="“Find the number on the scale first, then shade up to it.”",
+     tools=[BC(["football", "tennis", "running"], [0, 0, 0]), CT(8)])
+_sup(L["youdo"][0], **_read("dog", 8, PET_T))
+_sup(L["youdo"][1], concrete=["Build towers of 6, 8, 2 and 5 cubes.", "Find the shortest: fish."], visual=["Look at the tops.", "The lowest top is the least popular."],
+     say="“The shortest column is the least popular.”", tools=[PET_T, CT(2)])
+_sup(L["youdo"][2], concrete=["Build a tower of 4 cubes.", "Stand it next to the red column.", "Shade 1 block for each cube."], visual=["Count as you shade from the bottom: 1, 2, 3, 4.", "Stop at 4 on the scale."],
+     say="“1 block is 1. Shade 4 blocks.”", tools=[BC(["red"], [0], 6), CT(4)])
+_sup(L["youdo"][3], **_gap(8, "dog", 6, "cat", PET_T))
+_sup(L["youdo"][4], concrete=["Count each tally: scissors 4, eraser 9, pen 6.", "Make a cube tower for each.", "Shade the same number of blocks."],
+     visual=["Write the number next to each tally.", "Find it on the scale and shade up."], say="“Count the tally first, then shade.”",
+     tools=[{"k": "tally", "cats": ["scissors", "eraser", "pen"], "counts": [4, 9, 6]}, BC(["scissors", "eraser", "pen"], [0, 0, 0])])
+_sup(L["youdo"][5], concrete=["Build the 4 towers: 6, 8, 2, 5.", "Make a tower of 5 as a guide.", "Which towers are taller than 5? cat, dog."],
+     visual=["Lay a ruler across at 5 on the scale.", "Circle the columns that go above the ruler."], say="“More than 5 means above 5. 5 is not more than 5.”", tools=[PET_T, CT(5)])
+_sup(L["youdo"][6], concrete=["Build towers for cat 6, dog 8, bird 5.", "Snap them into one long tower.", "Count: 19."],
+     visual=["Draw a bar model: 6, 8 and 5.", "Add: 6 + 8 = 14, 14 + 5 = 19."], say="“Altogether means add the 3 columns.”",
+     tools=[PET_T, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [6, 8, 5], "answer": 19}])
+_sup(L["youdo"][7], **_gap(9, "orange", 5, "red", COL_T))
+_sup(L["exit"][0], **_gap(11, "yellow", 5, "red", BC(["yellow", "red"], [11, 5], 12)))
+_sup(L["exit"][1], **_read("mint", 3, ICE_T))
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we add 8 and 7.", steps=["Show 8 on a ten frame.", "Move 2 from the 7 to make 10.", "10 and 5 is 15."], point="Make 10 first: 7 is 2 and 5.",
+        ell="Frame: “8 + 7 = ___.”", tier2="Use two ten frames.", watch="Writing 14 or 16. Response: “Fill the frame first. How many are left?”",
+        tools=[{"k": "tenframe", "count": 8, "count2": 7}],
+        support=dict(concrete=["Put 8 and 7 counters on two ten frames.", "Move 2 to fill the first frame.", "10 and 5 is 15."], visual=["Draw a number line 0 to 20.", "Jump 2 to 10, then 5 more."],
+                     say="“Make 10. 10 and 5 is 15.”", tools=[{"k": "tenframe", "count": 8, "count2": 7}, {"k": "numberline", "from": 0, "to": 20, "jumps": [[8, 10, "+2"], [10, 15, "+5"]]}])),
+    _gd(intro="In this box we count tally marks.", steps=["A gate is 5.", "Count the gates in 5s: 5, 10.", "Count on 1: 11."], point="A gate of 5 lets us count in 5s.",
+        ell="Frame: “There are ___ tally marks.”", tier2="Touch each mark.", watch="Counting the gate as 4. Response: “The line across is the 5th mark.”",
+        tools=[{"k": "tally", "n": 11}],
+        support=dict(concrete=["Lay 11 straws: 2 bundles of 5 and 1 more.", "Count in 5s, then 1: 5, 10, 11."], visual=["Ring each gate.", "Write 5 under each gate, then 1."],
+                     say="“5, 10, then 11.”", tools=[{"k": "tally", "n": 11}, {"k": "counters", "n": 11, "rows": 5}])),
+    _gd(intro="In this box we take 5 from 12.", steps=["Show 12: a full ten frame and 2.", "Take away 2, then 3 more.", "Write 7."], point="5 is 2 and 3: back to 10, then 3 more.",
+        ell="Frame: “12 − 5 = ___.”", tier2="Use two ten frames.", watch="Writing 17 (added). Response: “Take away means fewer.”",
+        tools=[{"k": "tenframe", "count": 10, "count2": 2}],
+        support=dict(concrete=["Put 12 counters on two ten frames.", "Take 2 off the small frame, then 3 off the full one.", "Count: 7."], visual=["Draw a number line 0 to 12.", "Jump back 2 to 10, then 3 to 7."],
+                     say="“Back to 10, then 3 more.”", tools=[{"k": "tenframe", "count": 10, "count2": 2}, {"k": "numberline", "from": 0, "to": 12, "jumps": [[12, 10, "−2"], [10, 7, "−3"]]}])),
+    _gd(intro="In this box we double 4.", steps=["Show 4 cubes.", "Show 4 more.", "Count: 8."], point="Double means the same number again: 4 + 4.",
+        ell="Frame: “Double 4 is ___.”", tier2="Use 2 towers of 4 cubes.", watch="Writing 44 or 6. Response: “Double 4 is 4 and 4 more.”",
+        tools=[{"k": "dice", "n": 2, "values": [4, 4], "doubles": True}],
+        support=dict(concrete=["Build 2 towers of 4 cubes.", "Stand them together. Count: 8."], visual=["Draw 4 dots and 4 dots on a domino.", "Count all: 8."],
+                     say="“Double 4 is 4 and 4: 8.”", tools=[{"k": "dice", "n": 2, "values": [4, 4], "doubles": True}, {"k": "tenframe", "count": 8}])),
+]
+for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g

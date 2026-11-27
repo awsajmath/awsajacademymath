@@ -190,8 +190,8 @@ for p, g in zip(L["exit"], [
 NL = lambda lo, hi, d, **k: dict({"k": "numberline", "from": lo, "to": hi, "den": d}, **k)
 WARM4 = [
     wcalc("7 × 6 =", "42", "Multiplication facts", "fluency"),
-    Wm(wq("Count the money.", coins_svg([100, 100, 50, 25], grade="Grade 3"), "QR {B}"), "QR 2.75",
-       "Count the money: QR 1, QR 1, 0.50, 0.25. QR ___", "Money", "last term"),
+    Wm(wq("Count the money.", coins_svg([100, 100, 50, 25], grade="Grade 3"), "QR {B} and {B} dh"), "QR 2 and 75 dh",
+       "Count the money: QR 1, QR 1, 50 dh, 25 dh. QR ___ and ___ dh", "Money", "last term"),
     Wm(wq("What fraction is each interval?", iline(6, w=300, fs=20), None) + xeq([(None, None)], fs=26, write=True), "1/6",
        "A line from 0 to 1 has 6 equal intervals. What fraction is each interval?", "Fractions", "last week"),
     wcalc("8 × 30 =", "240", "Multiplication", "last month"),

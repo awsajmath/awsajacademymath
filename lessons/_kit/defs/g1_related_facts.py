@@ -265,3 +265,6 @@ L["warm4_guides"] = [
         support=S(["Put 16 counters on 2 ten frames.", "Add 4: the second frame fills.", "2 full frames: 20."], ["Draw a number line 15 to 20.", "Jump 4 from 16 to 20."],
                   "“6 and 4 make 10, so 16 and 4 make 20.”", [{"k": "tenframe", "count": 10, "frames": 2, "count2": 10}, {"k": "numberline", "from": 10, "to": 20, "jumps": [[16, 20, "+4"]]}])),
 ]
+
+# warm-up notes: render_site reads each warm4 box guide
+for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g
