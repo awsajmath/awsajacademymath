@@ -133,7 +133,7 @@ L = dict(
     ican="I can measure how long something is with cubes.",
     ccss="K.MD.A.1, 1.MD.A.2",
     wrm="WRM Year 1 · Spring Block 4 · Step 2",
-    warm_domains=["Count", "Shape", "More", "Length"],
+    warm_domains=["Count", "Shape", "More", "Add"],
     prereq=[
         dict(q=f'Count the cubes.<div class="vis">{svg._svg(6*48+10, 58, "".join(_cube(5+i*48, 5, 48) for i in range(6)))}</div>{fr("{B}")}', a="6",
              slide="Count the cubes."),
@@ -196,7 +196,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> start level, no gaps, the same object every time. Say the unit: “5 cubes long”, not just “5”.</div>
 <h4>Key model</h4><p>Real cubes laid under a real object. The same pencil in cubes, then in paper clips: a different unit gives a different number.</p>
 <h4>Avoid</h4><p>Rulers and centimeters: that is the next step.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: count, shape, 1 more, compare length.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: count, shape, 1 more, add.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Count cubes, touching each one once.</li><li>Longer: line up the start.</li><li>Taller: compare towers.</li></ul>
 <div class="dnm"><b>Gate:</b> if a child cannot count cubes one by one, touching each once, secure that first. A miscount makes every measurement wrong. Use the TA pre-teach towers (5, 3, 8, 4).</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>measure</b> = find how long it is</li><li><b>length</b> = how long something is</li><li><b>unit</b> = the object we measure with: a cube</li></ul>
@@ -216,7 +216,7 @@ L["guide"] = {
 L["warm_guide"] = _gd(intro="In this warm-up we practice 4 skills from before.",
     steps=["Read each box aloud.", "Students do box 1 and box 2.", "Then box 3 and box 4.", "Check the answers together."],
     point="Warm-up is review, not new learning. Boxes 1 and 2 are easier. Boxes 3 and 4 are harder.",
-    tier2="Read every box aloud. Let students point first. Help: touch each counter; trace each shape; count on with a number track; line up the ends.")
+    tier2="Read every box aloud. Let students point first. Help: touch each counter; trace each shape; count on with a number track; show 4 and 2 on fingers.")
 L["learn_guide"] = _gd(intro="In this part we learn 3 words: measure, length and unit.",
     point="We measure length by counting equal units laid end to end. The number tells how many units fit, so the unit must stay the same.",
     ell="Pre-teach 3 words: measure, length, unit. Show “end to end” with two hands touching.",
@@ -313,9 +313,132 @@ L["warm4"] = [
     dict(q=f'Circle the triangle.<div class="vis">{wshapes("square", "tri", "circle")}</div>', a="the triangle (in the middle)", slide="Circle the triangle.",
          strand="Shape", when="last term", calc=False),
     dict(q=f'Write 1 more than 15.<div class="vis">{trk([15, None], cell=92, h=60, fs=30)}</div>', a="16", slide="1 more than 15 is ___", strand="Number", when="last month", calc=False),
-    dict(q=f'Circle the <b>shorter</b> pencil.<div class="vis">{svg._svg(330, 90, _obj("pencil", 8, 6, 300, 26) + _obj("pencil", 8, 52, 180, 26))}</div>',
-         a="the bottom pencil", slide="Circle the shorter pencil.", strand="Length", when="last week", calc=False),
+    # qw7: box 4 was "Circle the shorter pencil" (length: today's domain, and the same as Check 2) -> add within 10
+    dict(q=f'Add.<div class="vis">{tfn(4, add=2, cell=40)}</div>{fr("4 + 2 = {B}")}', a="6", slide="4 + 2 = ___", strand="Add", when="last week", calc=False),
 ]
 L["student_intro"] = "In this lesson we will measure how long things are. We will use cubes."
 # old two-sided warm rows (slides and older renderers read them): the same 4 boxes
 L["warm"] = [dict(low=dict(q=w["q"], a=w["a"], slide=w["slide"]), high=dict(q=w["q"], a=w["a"], slide=w["slide"])) for w in L["warm4"]]
+
+
+# ---- 26 Nov (qw7): tools pre-loaded with each problem's object and length; Visual / concrete support card on every
+# problem; warm-up teacher wording and tools
+import re as _re, json as _json, html as _html
+
+
+def S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def UM(*items, unit="cubes", units=True, aligned=True, mode="length"):
+    """the Measure with units tool with this problem's objects: items (name, length in units, color)."""
+    d = {"k": "unitmeasure", "mode": mode, "unit": unit, "units": units,
+         "items": [{"name": n, "len": l, "color": c} for n, l, c in items]}
+    if not aligned: d["aligned"] = False
+    return d
+
+
+def set_tools(p, tools):
+    """replace the problem note's Tools row with these pre-loaded tools."""
+    g = _re.sub(r'^<div class="gtools" data-tools="[^"]*"></div>', '', str(p["guide"]))
+    p["guide"] = f'<div class="gtools" data-tools="{_html.escape(_json.dumps(tools))}"></div>' + g
+
+
+CUBES_T = lambda n: {"k": "objects", "kind": "cube", "n": n, "color": "yellow"}
+TOOLS = {
+    "prereq": [[CUBES_T(6)], [UM(("top ribbon", 10, "red"), ("bottom ribbon", 6, "blue"), units=False)],
+               [UM(("left tower", 3, "red"), ("right tower", 6, "blue"), mode="height", units=False)]],
+    "ido": [[UM(("pencil", 6, "green")), CUBES_T(6)], [UM(("pencil", 3, "green"), unit="clips"), UM(("pencil", 6, "green"))]],
+    "wedo": [[UM(("ribbon", 4, "red"))], [CUBES_T(5)], [UM(("line", 5, "blue"))], [UM(("pen", 5, "blue"), aligned=False)]],
+    "youdo": [[UM(("crayon", 4, "purple"))], [UM(("straw", 7, "pink"))], [UM(("ribbon", 5, "red"))], [UM(("pen", 2, "blue"), unit="clips")],
+              [UM(("crayon", 3, "purple"), ("straw", 6, "pink"))], [UM(("ribbon", 6, "red"))],
+              [UM(("car", 6, "green"), ("crayon", 3, "purple"))], [UM(("ribbon", 5, "red"), units=False), CUBES_T(5)]],
+    "exit": [[UM(("pencil", 5, "green"))], [UM(("pen", 4, "blue"), aligned=False)]],
+}
+for sec, lst in TOOLS.items():
+    assert len(lst) == len(L[sec]), (sec, len(lst), len(L[sec]))
+    for p, t in zip(L[sec], lst):
+        set_tools(p, t)
+
+
+def M(obj, n, unit="cubes"):
+    one = unit[:-1]
+    return S([f"Put a real {obj} on the table.", f"Put the first {one} level with its end.", f"Lay {unit} end to end, no gaps. Count: {n}."],
+             [f"Draw the {obj}.", f"Draw {n} {unit} under it, touching.", "Tick each one as you count."],
+             f"“The {unit} cover the {obj} with no gaps, so the {obj} is {n} {unit} long.”", None)
+
+
+def add_support(L, cards):
+    for sec, lst in cards.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, s, t in zip(L[sec], lst, TOOLS[sec]):
+            if s.get("tools") is None: s["tools"] = t
+            p["guide"] = str(p["guide"]) + _gd(support=s)
+
+
+add_support(L, {
+    "prereq": [
+        S(["Give 6 real cubes in a row.", "Move each cube as you count: 1 to 6."], ["Draw 6 squares.", "Tick each one as you count."], "“Touch each cube once. The last number is 6.”", None),
+        S(["Lay 2 paper strips like the ribbons.", "Line up the left ends.", "The one that sticks out is longer."], ["Draw 2 lines from one start line.", "Ring the one that goes further."],
+          "“Same start. The longer one goes further.”", None),
+        S(["Build towers of 3 and 6 cubes.", "Stand them on the table side by side.", "The top that is higher is taller."], ["Draw 2 towers on one line.", "Ring the higher top."],
+          "“Same start on the table. The taller one goes higher.”", None),
+    ],
+    "ido": [
+        M("pencil", 6),
+        S(["Lay the same pencil on the table.", "Lay paper clips end to end under it: 3.", "Lay 2 cubes on 1 paper clip: the same length."],
+          ["Draw the pencil.", "Draw 6 small cubes under it, then 3 long clips.", "Ring 2 cubes and 1 clip: the same."],
+          "“A paper clip is as long as 2 cubes, so we need fewer clips: 3.”", None),
+    ],
+    "wedo": [
+        M("ribbon", 4),
+        S(["Lay a cube, a paper clip and a block under a strip.", "Are they the same? No.", "Now lay only cubes, no gaps, and count."], ["Draw the line.", "Draw only cubes under it, the same size."],
+          "“We use the same unit every time. Mixed objects do not give a length.”", None),
+        S(["Lay 4 cubes with gaps under a paper strip.", "Push them together: part of the strip is not covered.", "Add 1 more cube. Count: 5."], ["Draw the line.", "Draw 5 cubes touching under it."],
+          "“Gaps leave part of the line not counted. With no gaps it is 5 cubes.”", None),
+        S(["Lay a pen on the table, then 7 cubes from a different start.", "Move the pen so its end is level with the first cube.", "Count the cubes under the pen: 5."],
+          ["Draw a start line.", "Draw the pen and 5 cubes from that line."], "“Start level, or extra cubes get counted. The pen is 5 cubes long.”", None),
+    ],
+    "youdo": [
+        M("crayon", 4), M("straw", 7), M("ribbon", 5), M("pen", 2, "paper clips"),
+        S(["Lay 3 cubes under a crayon and 6 under a straw.", "Line up the start ends.", "The straw goes further: longer."], ["Draw 2 cube trains: 3 and 6.", "Ring the longer train."],
+          "“Same unit, so more cubes means longer: the straw.”", None),
+        S(["Lay 5 cubes with gaps under a paper strip.", "Push them together.", "Add 1 more cube. Count: 6."], ["Draw the ribbon.", "Draw 6 cubes touching under it."],
+          "“With no gaps the ribbon is 6 cubes long, not 5.”", None),
+        S(["Lay 3 paper clips and 3 cubes side by side from one start.", "Compare the 2 rows.", "The clip row is longer."], ["Draw 3 long clips.", "Draw 3 small cubes under them. Compare."],
+          "“3 paper clips and 3 cubes are not the same length. The units are different.”", None),
+        S(["Lay 5 cubes from the start line.", "Lay a real ribbon or strip along them.", "Cut or stop it at the end of cube 5."], ["Draw 5 cubes from the line.", "Draw the ribbon to the end of cube 5."],
+          "“Start at the line. Stop after 5 cubes.”", None),
+    ],
+    "exit": [
+        M("pencil", 5),
+        S(["Lay a pen and 6 cubes from different starts.", "Move the pen level with the first cube.", "Count the cubes under the pen: 4."], ["Draw a start line.", "Draw the pen and 4 cubes from that line."],
+          "“Start level. The pen is 4 cubes long.”", None),
+    ],
+})
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we count counters.", steps=["Touch each counter once.", "Say one number for each counter.", "Write the last number: 8."],
+        point="The last number we say tells how many: 8.", ell="Frame: “There are 8 counters.”", tier2="Put real counters on a ten frame.",
+        watch="Counting a counter twice. Response: “Touch each one once.”", tools=[{"k": "tenframe", "count": 8}],
+        support=S(["Put 8 counters on a ten frame.", "Move each one as you count: 1 to 8."], ["Draw a ten frame with 8 dots.", "Count the 2 empty squares: 8 and 2 make 10."],
+                  "“The last number tells how many: 8.”", [{"k": "tenframe", "count": 8}, {"k": "counters", "n": 8, "rows": 5}])),
+    _gd(intro="In this box we find the triangle.", steps=["Look at the 3 shapes.", "Find 3 straight sides.", "Circle the triangle."],
+        point="A triangle has 3 straight sides and 3 corners.", ell="Frame: “This is a triangle. It has 3 sides.”",
+        tier2="Trace each shape with a finger. Count the sides.", watch="Circling the square. Response: “Count the sides: 3 or 4?”",
+        tools=[{"k": "shapes2d", "shapes": ["square", "triangle", "circle"], "hideNames": True}],
+        support=S(["Hold a square, a triangle and a circle block.", "Run a finger round each. Count the sides."], ["Draw a triangle.", "Number its 3 sides."],
+                  "“3 sides, 3 corners: a triangle.”", [{"k": "shapes2d", "shapes": ["square", "triangle", "circle"], "show": ["sides"]}])),
+    _gd(intro="In this box we find 1 more than 15.", steps=["Find 15 on the track.", "Step on 1 box.", "Write 16."],
+        point="1 more is the next number when we count: 15, 16.", ell="Frame: “1 more than 15 is 16.”", tier2="Count on along a number track from 15.",
+        watch="Writing 14. Response: “More is bigger. Step on, not back.”", tools=[{"k": "numbertrack", "from": 12, "to": 18, "marker": 15, "hide": [16]}],
+        support=S(["Fill a ten frame (10) and put 5 more counters: 15.", "Add 1 more counter.", "Count on: 16."], ["Draw a track 12 to 18.", "Ring 15. Hop on 1: 16."],
+                  "“1 more makes the next number: 16.”", [{"k": "tenframe", "count": 10, "count2": 6}, {"k": "numbertrack", "from": 12, "to": 18, "marker": 15}])),
+    _gd(intro="In this box we add 4 and 2.", steps=["Show 4 fingers.", "Put up 2 more.", "Count all: 6."],
+        point="Adding puts 2 parts together: 4 and 2 make 6.", ell="Frame: “4 plus 2 is equal to 6.”", tier2="Put 4 and 2 counters on a ten frame.",
+        watch="Writing 2 (takes away). Response: “Plus means put together.”", tools=[{"k": "fingers", "n": 6}, {"k": "partwhole", "whole": 6, "parts": [4, 2]}],
+        support=S(["Put 4 red counters and 2 yellow counters on a ten frame.", "Count all: 6."], ["Draw 4 dots and 2 dots.", "Count all: 6."],
+                  "“4 and 2 more is 6.”", [{"k": "tenframe", "count": 6}, {"k": "partwhole", "whole": 6, "parts": [4, 2]}])),
+]

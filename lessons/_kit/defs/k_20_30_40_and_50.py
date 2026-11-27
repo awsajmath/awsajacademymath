@@ -226,3 +226,117 @@ upgrade(L, {
 # sheet order (yb18): the half-width problems first, so the kept problems pair up on the 4-page sheet
 L["wedo"][2]["multistep"] = False
 L["youdo"] = [L["youdo"][i] for i in (0, 1, 2, 5, 3, 4, 6, 7)]
+
+# ---- 26 Nov (qw7 b08): Visual / concrete support card on every problem, warm-up teacher wording and tools
+from lessons import _gd as _gd0
+
+
+def S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def add_support(L, cards):
+    for sec, lst in cards.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, s in zip(L[sec], lst):
+            g = p["guide"]
+            kw = getattr(g, "kw", None)
+            p["guide"] = _gd(**{**kw, "support": s}) if kw else str(g) + _gd0(support=s)
+
+
+NL10 = lambda to=50, marks=(): {"k": "numberline", "from": 0, "to": to, "step": 10, "labels": "all", "marks": list(marks)}
+L["exit"][0]["guide"] = _gd(**{**L["exit"][0]["guide"].kw, "tools": [TF(40), BU(4)]})
+L["exit"][1]["guide"] = _gd(**{**L["exit"][1]["guide"].kw, "tools": [BU(5), NL10(50, (40, 50))]})
+add_support(L, {
+    "prereq": [
+        S(["Put 1 counter in each box of a ten frame.", "Stop when every box is full.", "Say: “A full frame is 10.”"],
+          ["Draw a ten frame: 2 rows of 5 boxes.", "Draw a dot in every box. No box is empty: 10."],
+          "“Every box is full, so it is 10. We do not need to count again.”", [TF(10)]),
+        S(["Fill a ten frame with 10 counters.", "Put 2 more counters beside it.", "Count the full frames: 1 ten. Count the rest: 2 ones."],
+          ["Draw a full ten frame and 2 dots beside it.", "Ring the full frame: 1 ten."],
+          "“12 is 1 full ten and 2 more ones. Only full frames are tens.”", [TF(12), BU(1, 2)]),
+        S(["Make 2 bundles of 10 straws.", "Touch each bundle: 10, 20."], ["Draw 2 rods.", "Write 10 under the first rod and 20 under the second."],
+          "“Each rod is 10. 2 tens: 10, 20.”", [BU(2), NL10(20, (10, 20))]),
+    ],
+    "ido": [
+        S(["Tip 30 counters on the table: hard to count.", "Fill ten frames one at a time.", "Count the full frames: 10, 20, 30."],
+          ["Draw 3 ten frames, all full.", "Write 10, 20, 30 under them."],
+          "“Groups of 10 are easy to count: 3 full tens is 30.”", [TF(30), {"k": "counters", "n": 30, "rows": 10}]),
+        S(["Bundle straws in tens with a band: 5 bundles.", "Touch each bundle: 10, 20, 30, 40, 50."],
+          ["Draw 5 bundles.", "Write 10, 20, 30, 40, 50 under them."],
+          "“Each bundle is 10 straws. 5 bundles is 5 tens: 50 straws.”", [BU(5), NL10(50, (10, 20, 30, 40, 50))]),
+    ],
+    "wedo": [
+        S(["Build each picture with ten frames and counters.", "Check: are all the frames full? Any ones left over?", "Keep only exactly 3 full tens: 30."],
+          ["Ring each full ten in each picture.", "Cross out any picture with a ten that is not full or ones left over."],
+          "“30 is exactly 3 full tens. 21 and 29 are not 30.”", [TF(30), BU(2, 1), TF(29)]),
+        S(["Build each row with tens rods: 2 rods, 3 rods, 5 rods.", "Count the rods in tens: 10, 20 ..."],
+          ["Draw the rods for each row.", "Count in tens under the rods. Write the number."],
+          "“The number of rods is the number of tens. Count them in tens to get the number.”", [BU(2), BU(3), BU(5)]),
+        S(["Put a hoop on the floor.", "Drop 1 bean bag in for each 10 points: 10, 20, 30, 40, 50.", "Count the bean bags: 5."],
+          ["Draw a hoop. Draw 1 bag and write 10, then 20 ...", "Stop at 50. Count the bags: 5."],
+          "“Each bag is 10 points. 50 points is 5 tens, so 5 bags.”", [NL10(50, (10, 20, 30, 40, 50)), BU(5)]),
+        S(["Build 19 on 2 ten frames: 1 full, 9 in the next.", "Build 20: 2 full frames.", "Compare the full frames."],
+          ["Draw 19 and 20 on ten frames.", "Ring the full tens: 1 and 2."],
+          "“20 has 2 full tens. 19 has only 1. More tens means greater.”", [TF(19), TF(20), {"k": "compare", "a": 20, "b": 19}]),
+    ],
+    "youdo": [
+        S(["Make 3 bundles of 10 straws.", "Touch each bundle: 10, 20, 30."], ["Draw 3 bundles.", "Write 10, 20, 30 under them."],
+          "“3 bundles of 10 is 30 straws.”", [BU(3)]),
+        S(["Fill 2 ten frames with counters.", "Count all the counters: 20 ones.", "Count the full frames: 2 tens."],
+          ["Draw 2 full ten frames.", "Ring each frame: 1 ten, 2 tens."], "“20 ones fill 2 frames, so 20 is 2 tens.”", [TF(20)]),
+        S(["Lay 5 tens rods in a row.", "Touch each rod: 10, 20, 30, 40, 50."], ["Draw 5 rods.", "Write 10, 20, 30, 40, 50 under them."],
+          "“5 rods is 5 tens. 5 tens is 50.”", [BU(5), NL10(50, (50,))]),
+        S(["Give Ali 2 rods.", "Add 1 more rod for Noor: 3 rods.", "Count: 10, 20, 30."], ["Draw 2 rods for Ali.", "Draw 3 rods for Noor. Count in tens."],
+          "“1 more ten is a whole rod, so Noor has 3 tens: 30.”", [BU(3), NL10(30, (20, 30))]),
+        S(["Put a rod on each box of the track.", "Count the rods in tens as you go: 10, 20, 30, 40, 50."],
+          ["Draw the track 10, ___, 30, ___, 50.", "Draw a +10 hop between each box."], "“Each box is 1 more ten: 10 more.”",
+          [{"k": "numbertrack", "from": 10, "to": 50, "hide": [20, 40]}, NL10(50, (10, 30, 50))]),
+        S(["Build each picture with rods, cubes or ten frames.", "Count the tens. Look for ones left over.", "Keep only exactly 4 full tens."],
+          ["Ring each full ten.", "Cross out 4 loose cubes and 39."], "“40 is exactly 4 full tens. 4 cubes is only 4.”", [BU(4), TF(40), BU(3, 9)]),
+        S(["Put 10 counters in each of 5 cups.", "Touch each cup: 10, 20, 30, 40, 50."], ["Draw 5 bags. Write 10 on each.", "Count in tens: 10, 20, 30, 40, 50."],
+          "“Each bag has 10 dates. 5 bags is 5 tens: 50 dates.”", [BU(5), TF(50)]),
+        S(["Fill 5 ten frames.", "Count all the counters in tens: 10, 20, 30, 40, 50."], ["Draw 5 full frames.", "Write 10, 20, 30, 40, 50 under them."],
+          "“5 tens means 5 groups of 10. That is 50, not 5.”", [TF(50), BU(5)]),
+    ],
+    "exit": [
+        S(["Fill 4 ten frames.", "Count the full frames in tens: 10, 20, 30, 40."], ["Draw 4 full frames.", "Write 10, 20, 30, 40 under them."],
+          "“4 full tens is 40.”", [TF(40), BU(4)]),
+        S(["Give Ron 4 rods.", "Add 1 more rod for Sam: 5 rods.", "Count in tens: 50."], ["Draw 4 rods, then 1 more rod.", "Count: 10, 20, 30, 40, 50."],
+          "“1 more ten is a whole rod: 40, then 50.”", [BU(5), NL10(50, (40, 50))]),
+    ],
+})
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we count the dots on a dice.", steps=["Look at the dots.", "Say how many without counting.", "Count to check. Write 5."],
+        point="The 5 pattern is 4 corners and 1 in the middle. We can see 5 at once.", ell="Frame: “There are 5 dots.”",
+        tier2="Touch each dot as you count.", watch="Counting the middle dot twice. Response: “Touch each dot once.”",
+        tools=[{"k": "dotcards", "n": 5, "layout": "dice"}],
+        support=S(["Put 5 counters in the dice pattern.", "Touch and count: 1, 2, 3, 4, 5."], ["Draw the 5 dots.", "Tick each dot as you count."],
+                  "“4 corners and 1 in the middle make 5.”", [{"k": "dice", "n": 1, "value": 5}, {"k": "tenframe", "count": 5}])),
+    _gd(intro="In this box we compare 2 ribbons.", steps=["Look at the left ends: they line up.", "Look at the right ends.", "Circle the ribbon that goes further: the bottom one."],
+        point="When the ends line up, the longer ribbon goes further at the other end.", ell="Frame: “The bottom ribbon is longer.”",
+        tier2="Lay 2 real ribbons side by side.", watch="Circling the top ribbon. Response: “Which goes further?”",
+        tools=[{"k": "unitmeasure", "items": [{"name": "top", "len": 5, "color": "red"}, {"name": "bottom", "len": 9, "color": "blue"}]}],
+        support=S(["Lay 2 paper strips with the left ends lined up.", "Run a finger to the right ends. Which goes further?"],
+                  ["Draw 2 lines that start at the same place.", "Ring the one that goes further."],
+                  "“Line up the ends. The one that goes further is longer.”",
+                  [{"k": "unitmeasure", "items": [{"name": "top", "len": 5, "color": "red"}, {"name": "bottom", "len": 9, "color": "blue"}], "units": True}])),
+    _gd(intro="In this box we count back from 10.", steps=["Say 10, 9, 8.", "Say the next number back: 7.", "Write 7."],
+        point="Counting back, each number is 1 less: 10, 9, 8, 7.", ell="Frame: “10, 9, 8, 7.”",
+        tier2="Hold up 10 fingers. Put 1 down each time.", watch="Writing 9. Response: “Count back past 8.”",
+        tools=[{"k": "numbertrack", "from": 10, "to": 7, "hide": [7]}],
+        support=S(["Build cube towers of 10, 9 and 8.", "Lift 1 cube off 8: 7."], ["Draw the track 10, 9, 8, ___.", "Hop back 1 box: 7."],
+                  "“Back 1 is 1 less: 7.”", [{"k": "numbertrack", "from": 10, "to": 7, "hide": [7]}, {"k": "fingers", "n": 7, "hide": True}])),
+    _gd(intro="In this box we read a number line.", steps=["Find 10 at the start.", "Count on along the ticks: 11, 12 ... 17.", "Write 17."],
+        point="Each tick is 1 more. We count the ticks from 10 to the arrow.", ell="Frame: “The arrow is on 17.”",
+        tier2="Put a finger on 10 and hop along the ticks.", watch="Writing 16 or 18. Response: “Count each tick once.”",
+        tools=[{"k": "numberline", "from": 10, "to": 20, "labels": "ends", "marks": [{"at": 17, "show": "?"}], "answer": 17}],
+        support=S(["Make a floor line 10 to 20 with tape.", "Start on 10. Hop and count: 11, 12 ... 17."],
+                  ["Draw a line 10 to 20 with ticks.", "Hop from 10 to the arrow, counting each tick."],
+                  "“Each tick is 1 more. 7 hops after 10 is 17.”",
+                  [{"k": "numberline", "from": 10, "to": 20, "labels": "ends", "marks": [{"at": 17, "show": "?"}], "answer": 17},
+                   {"k": "tenframe", "count": 17, "frames": 2}])),
+]

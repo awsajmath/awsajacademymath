@@ -54,8 +54,8 @@ L = dict(
         dict(q=f'<p class="big">9 × 6 = {SBOX}</p>', a="54", slide="9 × 6 = ___", strand="Multiply", when="fluency", calc=True),
         dict(q=f'Find ¾ of 20.<div class="vis">{svg.bar_model([(5, "?")] * 4, whole="20", unit=14)}</div><p class="frame">¾ of 20 = {BOX}</p>', a="15",
              slide="Find ¾ of 20. ¾ of 20 = ___", strand="Fractions", when="last month", calc=False),
-        dict(q=f'<p class="big">2.5 × 4 = {SBOX}</p>', a="10", slide="2.5 × 4 = ___", strand="Decimals", when="last month", calc=True),
-        dict(q=f'<p class="big">2 + 3 × (8 − 4) = {SBOX}</p>', a="14", slide="2 + 3 × (8 − 4) = ___", strand="Order of operations",
+        dict(q=f'Write &lt;, &gt; or =.<p class="big">0.9 {SBOX} 0.85</p>', a=">", slide="0.9 ___ 0.85", strand="Decimals", when="last month", calc=False),
+        dict(q=f'<p class="big">6,003 − 2,478 = {SBOX}</p>', a="3,525", slide="6,003 − 2,478 = ___", strand="Subtract",
              when="last term", calc=True),
     ],
     prereq=[
@@ -124,7 +124,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> volume is additive. The 2 prisms do not overlap, so the total is A + B. Each prism uses its own length, width and height.</div>
 <h4>Key model</h4><p>The solid in 2 colors: prism A blue, prism B yellow, each labelled with its own 3 lengths. Then the same solid in gray, where students find the split.</p>
 <h4>Avoid</h4><p>Multiplying the 3 longest lengths of the whole solid (one big prism). Using a length of A for B.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>4 boxes, easy to hard. 4 minutes. Rotate: multiply, fractions, decimals, order of operations.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>4 boxes, easy to hard. 4 minutes. Rotate: multiply, fractions, decimals, subtract.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Count unit cubes: 12 cubes.</li><li>Volume of one prism: 4 × 3 × 2 = 24 cm³.</li><li>Multiply 3 numbers: 5 × 2 × 6 = 60.</li></ul>
 <div class="dnm"><b>Gate:</b> if a student cannot find the volume of one prism, build it with cubes first: “cubes in 1 layer × layers”.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>volume</b> = the space a solid takes up, in cubes (cm³)</li><li><b>rectangular prism</b> = a box shape with 6 rectangle faces</li><li><b>composite solid</b> = a solid made of 2 rectangular prisms</li></ul>
@@ -141,8 +141,8 @@ L["guide"] = {
     "Sheet": sheet_guide("“Prism A is ___ cm³. Prism B is ___ cm³. The total volume is ___ cm³.”",
                          "Linking cubes (about 30 per pair), a times table square, and colored pencils to mark the split."),
 }
-L["warm_guide"] = warm_guide(["multiply", "fractions", "decimals", "order of operations"],
-                             "Allow a times table square for boxes 1 and 2. Box 3: “2.5 is 2 and 5 tenths: 4 × 2, then 4 × 0.5.”")
+L["warm_guide"] = warm_guide(["multiply", "fractions", "decimals", "subtract"],
+                             "Allow a times table square for boxes 1 and 2. Box 3: “0.9 is 90 hundredths.” Box 4: place value counters.")
 L["learn_guide"] = _gd(
     intro="In this lesson we will find the volume of a solid made of 2 rectangular prisms.",
     point="Volume is additive: split the solid into 2 prisms, find each volume, add.",
@@ -166,7 +166,7 @@ finish(L, {
         dict(intro="We multiply 3 numbers.", point="Multiply 2 numbers, then the third; the order does not change the product.",
              steps=["5 × 2 = 10.", "10 × 6 = 60."], ell="Frame: “First ___. Then ___.”",
              tier2="Allow a times table square.", watch="Writing 5 × 2 × 6 = 13 (adding). Response: “Look at the sign: ×.”",
-             tools=[{"k": "multchart"}]),
+             tools=[{"k": "multchart", "col": 6, "hit": [10, 6]}, V(5, 2, 6, "Volume: 5 by 2 by 6")]),
     ],
     "ido": [
         dict(intro="We count the cubes in 2 parts, then add.", point="A and B do not overlap, so the total volume is A + B.",
@@ -260,3 +260,82 @@ finish(L, {
              tools=[V(5, 3, 2, "Prism A: 5 by 3 by 2"), V(3, 3, 2, "Prism B: 3 by 3 by 2")]),
     ],
 })
+
+
+# ---------- 26 Nov (qw7): visual / concrete support card on every problem + warm-up guides (def-only) ----------
+from lessons import _gd as _gd_s
+
+
+def _S(concrete, visual, say, tools, ideas=None, pt=None):
+    """pt: the problem's own tools (pre-loaded), added in front of the note when the note has none."""
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    if pt: d["_pt"] = pt
+    return d
+
+
+def _add_support(L, S):
+    for sec, lst in S.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, s in zip(L[sec], lst):
+            g = p.get("guide", "")
+            pt = s.pop("_pt", None)
+            top = _gd_s(tools=pt) if pt and "gtools" not in str(g) else ""
+            ng = type(g)(top + g + _gd_s(support=s))
+            if hasattr(g, "kw"): ng.kw = dict(g.kw, support=s)
+            p["guide"] = ng
+
+
+def _volS(A, B, unit="cm³", count=False, extra=None):
+    """support card for a solid made of prism A and prism B (each (l, w, h))."""
+    a, b = A[0] * A[1] * A[2], B[0] * B[1] * B[2]
+    u = "cubes" if count else unit
+    con = [f"Build prism A with linking cubes: {A[0]} by {A[1]}, {A[2]} layer{'s' if A[2] != 1 else ''}: {a} cubes.",
+           f"Build prism B in a new color: {B[0]} by {B[1]}, {B[2]} layer{'s' if B[2] != 1 else ''}: {b} cubes.",
+           f"Join them. Count all the cubes: {a} + {b} = {a + b}."]
+    if extra: con = [extra] + con
+    vis = [f"Sketch the solid. Color A and B.", f"A: {A[0]} × {A[1]} × {A[2]} = {a}. B: {B[0]} × {B[1]} × {B[2]} = {b}.", f"Add: {a + b} {u}."]
+    say = "“The 2 prisms do not overlap, so the volume is A + B.”"
+    return _S(con, vis, say, [V(A[0], A[1], A[2], f"Prism A: {A[0]} by {A[1]} by {A[2]}", "cubes" if count else unit),
+                              V(B[0], B[1], B[2], f"Prism B: {B[0]} by {B[1]} by {B[2]}", "cubes" if count else unit),
+                              {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [a, b], "unit": u, "answer": a + b}])
+
+
+_add_support(L, {
+    "prereq": [
+        _S(["Build the solid with 12 linking cubes: 3 by 2, 2 layers.", "Count one layer: 6. Two layers: 12."], ["Draw the top layer: 3 by 2 = 6 squares.", "6 × 2 layers = 12."],
+           "“Count one layer, then count the layers.”", [V(3, 2, 2, "3 by 2 by 2", "cubes")]),
+        _S(["Build 4 by 3 with cubes: 12 in a layer.", "Add a second layer: 24."], ["Draw the base 4 by 3 = 12.", "12 × 2 = 24 cm³."], "“Volume = cubes in one layer × the layers.”", [V(4, 3, 2, "4 by 3 by 2")]),
+        _S(["Build a 5 by 2 layer of cubes: 10.", "Stack 6 layers: 60."], ["5 × 2 = 10. 10 × 6 = 60."], "“Multiply 2 numbers, then the third.”", [V(5, 2, 6, "5 by 2 by 6"), {"k": "multchart", "col": 6, "hit": [10, 6]}]),
+    ],
+    "ido": [_volS((3, 2, 2), (2, 2, 1), count=True), _volS((3, 4, 5), (4, 4, 2))],
+    "wedo": [_volS((2, 2, 3), (3, 2, 1), count=True), _volS((2, 3, 4), (5, 3, 2)), _volS((5, 3, 2), (2, 3, 2)), _volS((6, 3, 1), (3, 3, 1), unit="m³")],
+    "youdo": [_volS((2, 2, 2), (2, 2, 1), count=True), _volS((2, 2, 3), (3, 2, 1)), _volS((4, 2, 1), (2, 2, 2)), _volS((3, 5, 4), (4, 5, 2)),
+              _volS((5, 4, 2), (5, 2, 3), unit="m³"), _volS((4, 3, 2), (5, 2, 2)),
+              _volS((4, 3, 2), (2, 3, 3), extra="The whole solid is 5 cm tall. Build the bottom 2 cm tall, so the top is 5 − 2 = 3 cm."),
+              _volS((4, 3, 5), (3, 3, 2), extra="Build Omar's 7 by 3 by 5 box: see the empty space above the short part. Then build the real solid.")],
+    "exit": [_volS((3, 2, 4), (2, 2, 2)), _volS((5, 3, 2), (3, 3, 2))],
+})
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we multiply 9 × 6.", steps=["Think 10 × 6 = 60.", "Take away one 6: 54.", "Write 54."],
+        point="9 groups of 6 is one group less than 10 groups of 6.", ell="Frame: “9 times 6 is ___.”", tier2="Multiplication chart: column 6, row 9.",
+        watch="Writing 56 or 45. Response: “10 sixes is 60. Take one 6 away.”", tools=[{"k": "multchart", "col": 6, "hit": [9, 6]}, {"k": "array", "rows": 9, "cols": 6}],
+        support=_S(["Make 9 rows of 6 counters.", "Count 10 rows of 6, take 1 row away."], ["Draw an array 9 by 6."], "“9 × 6 is 9 equal rows of 6.”", [{"k": "array", "rows": 9, "cols": 6, "showTotal": True}])),
+    _gd(intro="In this box we find 3/4 of 20.", steps=["Share 20 into 4 equal parts: 5 each.", "Take 3 parts: 15.", "Write 15."],
+        point="The denominator shares 20 into 4 equal parts; the numerator takes 3 of them.", ell="Frame: “3 quarters of 20 is ___.”", tier2="20 counters in 4 cups.",
+        watch="Writing 5 (only 1 part). Response: “That is 1 quarter. We need 3.”", tools=[{"k": "barmodel", "mode": "share", "total": 20, "groups": 4, "each": "?", "answer": 5}, {"k": "fractionbar", "den": 4, "shaded": 3}],
+        support=_S(["Take 20 counters. Share them into 4 cups: 5 each.", "Take 3 cups: 15."], ["Bar of 20 in 4 parts of 5.", "Shade 3 parts: 15."], "“1 quarter is 5, so 3 quarters is 15.”",
+                   [{"k": "counters", "n": 20, "rows": 5}, {"k": "barmodel", "mode": "share", "total": 20, "groups": 4, "each": "?", "answer": 5}])),
+    _gd(intro="In this box we compare 0.9 and 0.85.", steps=["Write 0.9 as 0.90.", "Compare tenths: 9 and 8.", "9 tenths is more: write >."],
+        point="We compare the biggest place first: 9 tenths is more than 8 tenths.", ell="Frame: “0.9 is greater than 0.85.”", tier2="Decimal grid: 90 and 85 hundredths.",
+        watch="Writing < because 85 is more than 9. Response: “Compare the tenths first.”", tools=[{"k": "decimalgrid", "shaded": 90}, {"k": "decimalgrid", "shaded": 85}],
+        support=_S(["Show 0.9 and 0.85 with place value counters.", "Line up the tenths: 9 and 8."], ["Shade 0.9 and 0.85 on two hundred grids.", "0.9 covers more."], "“0.9 is 90 hundredths. 90 is more than 85.”",
+                   [{"k": "pvchart", "cols": ["O", "t", "h"], "digits": "0.90"}, {"k": "pvchart", "cols": ["O", "t", "h"], "digits": "0.85"}])),
+    _gd(intro="In this box we subtract 2,478 from 6,003.", steps=["Exchange across the zeros: 6,003 = 5 thousands, 9 hundreds, 9 tens, 13 ones.", "13 − 8 = 5, 9 − 7 = 2, 9 − 4 = 5, 5 − 2 = 3.", "Write 3,525."],
+        point="We exchange across the zeros so each column has enough; the value stays 6,003.", ell="Frame: “6,003 take away 2,478 is ___.”", tier2="Count up on a number line.",
+        watch="Writing 4,475 (taking the small digit from the big one). Response: “Top take away bottom: exchange first.”", tools=[{"k": "column", "op": "-", "a": "6,003", "b": "2,478"}],
+        support=_S(["Show 6,003 with place value counters.", "Exchange 1 thousand down to the ones.", "Take away 2,478."], ["Number line: 2,478 to 2,503 is 25; to 6,003 is 3,500 more.", "25 + 3,500 = 3,525."],
+                   "“Counting up from 2,478 to 6,003 finds the difference.”", [{"k": "numberline", "from": 2000, "to": 6500, "step": 500, "labels": [2000, 4000, 6000], "jumps": [[2478, 2503, "+ 25"], [2503, 6003, "+ 3,500"]]}])),
+]
+for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g

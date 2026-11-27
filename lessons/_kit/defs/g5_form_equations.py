@@ -14,10 +14,9 @@ RT = lambda rule, ins: {"k": "ruletable", "rule": rule, "inputs": ins}
 
 WARM4 = [
     calc("12 × 6 =", "72", "Multiplication facts", "fluency"),
-    Wm(wq("Find 3n + 2 when n = 5.") + big("{B}"), "17", "3n + 2 when n = 5", "Substitution", "last week"),
-    Wm(wq("For every 2 red there are 3 blue. There are 6 red. Find the blue.") + big("{B} blue"), "9",
-       "For every 2 red there are 3 blue. 6 red: how many blue?", "Ratio", "last month"),
-    Wm(wq("Find 1/5 of 35.") + big("{B}"), "7", "1/5 of 35 = ___", "Fractions of amounts", "last term"),
+    Wm(wq("Round 4,862 to the nearest hundred.") + big("{B}"), "4,900", "Round 4,862 to the nearest hundred.", "Place value", "last term"),
+    Wm(wq("Convert to centimeters.") + big("3 m = {B} cm"), "300", "3 m = ___ cm", "Measurement", "last month"),
+    Wm(wq("Find ⅕ of 35.") + big("{B}"), "7", "⅕ of 35 = ___", "Fractions of amounts", "last term"),
 ]
 
 L = dict(
@@ -71,13 +70,13 @@ L = dict(
              work=TF + fr("2n + 3 = {B} + 2n"), a="True; the box is 3. 2n + 3 = 3 + 2n: adding works in any order."),
     ],
     exit=[
-        dict(wide=True, prompt="Write the equation for the bar model.", svg=ebar([("a", 1), ("a", 1), ("a", 1)], "21"), work=fr("{B} = 21"), a="3a = 21"),
-        dict(wide=True, prompt="I think of a number, m. I multiply it by 2. I add 5. The answer is 19. Write the equation.", work=fr("{B} = 19"),
-             a="2m + 5 = 19"),
+        dict(wide=True, prompt="Write the equation for the bar model.", svg=ebar([("b", 1)] * 5, "35"), work=fr("{B} = 35"), a="5b = 35"),
+        dict(wide=True, prompt="I think of a number, m. I multiply it by 4. I add 3. The answer is 23. Write the equation.", work=fr("{B} = 23"),
+             a="4m + 3 = 23"),
     ],
 )
 L["student_intro"] = "In this lesson we will write equations. An equation has an equals sign."
-finish_warm(L, WARM4, "Give a multiplication chart for box 1, a rule table for box 2, a ratio table for box 3 and a bar model for box 4.")
+finish_warm(L, WARM4, "Give a multiplication chart for box 1, a number line for box 2, a meter stick for box 3 and a bar model for box 4.")
 
 L["guide_src"] = "Guide D · WRM Y6 · Spring · Block 2 · Step 6 · Form equations"
 L["guide_url"] = "https://drive.google.com/file/d/16Zo1RZw6S9XkYlMzTKqm8z3jOz07ao3v/view"
@@ -86,7 +85,7 @@ L["guide"] = guide(
     dnm="the = sign makes it an equation (2x + 3 is an expression; 2x + 3 = 11 is an equation). 3x is 3 lots of x; x + 3 is x add 3. Form it, do not solve it.",
     model="Cubes (1 cube = x, the letter on it) and yellow counters (1 each), then a bar model (whole on top, parts below), then words.",
     avoid="Solving the equation (next steps); letters as objects (“c is a cube”: c is the number the cube is worth).",
-    strands=["multiplication facts (fluency)", "substitution (last week)", "ratio (last month)", "fractions of amounts (last term)"],
+    strands=["multiplication facts (fluency)", "place value (last term)", "measurement (last month)", "fractions of amounts (last term)"],
     checks=["2 cubes and 3 counters: 2x + 3.", "x + x + x = 3x.", "3 × 7 + 2 = 23."],
     gate="if students write 3 + x for 3 lots of x, stop. Build x + x + x with cubes and say “3 lots of x is 3x”.",
     vocab=[("expression", "letters and numbers with no = sign: 2x + 3"), ("equation", "2 things that are equal: 2x + 3 = 11"),
@@ -102,7 +101,7 @@ L["guide"] = guide(
     stuck="Give cubes and counters. Build the picture, then write 1 part at a time under it.",
     indep="Check every student's first ★ problem within 2 minutes. Read each problem aloud.",
     skip="Protect: cubes and counters, bar model, words with 2 steps. Leave the 2 equations problem (★★★) until forming is secure.",
-    exits=["3a = 21.", "2m + 5 = 19."],
+    exits=["5b = 35.", "4m + 3 = 23."],
     show="Show 2b + 9 and 2b + 9 = 15. “Which is the equation? How do you know?”",
     stems="“1 cube is ___.” “___ cubes is ___.” “The equation is ___ = ___.” “It is an equation because it has an = sign.”",
     support="Interlocking cubes with letter stickers, yellow counters, a balance, bar model strips.",
@@ -168,9 +167,96 @@ attach(L, {
           tell="“Can we add in any order?”", reveals="Knows addition is commutative."),
     ],
     "exit": [
-        N("In this problem we read a bar model.", "3 parts of a make 21: 3a = 21.", ["3a.", "= 21."], "Read the question aloud.", "Read aloud; no prompting.",
-          "Writing a + 3 = 21. Note it.", reveals="Forms an equation from a bar model."),
-        N("In this problem we write an equation from words.", "m × 2 = 2m, add 5, = 19: 2m + 5 = 19.", ["2m.", "+ 5.", "= 19."], "Read the question aloud.",
-          "Read aloud.", "Writing 5m + 2 = 19. Note it.", reveals="Translates words in the right order."),
+        N("In this problem we read a bar model.", "5 parts of b make 35: 5b = 35.", ["5b.", "= 35."], "Read the question aloud.", "Read aloud; no prompting.",
+          "Writing b + 5 = 35. Note it.", reveals="Forms an equation from a bar model."),
+        N("In this problem we write an equation from words.", "m × 4 = 4m, add 3, = 23: 4m + 3 = 23.", ["4m.", "+ 3.", "= 23."], "Read the question aloud.",
+          "Read aloud.", "Writing 3m + 4 = 23. Note it.", reveals="Translates words in the right order."),
     ],
 })
+
+
+# ---------- qw7 (27 Nov): every problem's tools pre-loaded + a visual / concrete support card; warm-up guides ----------
+import json as _json, html as _html, re as _re
+
+
+def _sup(L, S):
+    """S: {part: [(tools, concrete, visual, say), ...]} one per problem. tools None keeps the problem's own pre-loaded
+    tools row. Tools row first, support card last (def-only)."""
+    for sec, lst in S.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, (tools, conc, vis, say) in zip(L[sec], lst):
+            g0 = p.get("guide", "")
+            m = _re.match(r'^<div class="gtools" data-tools="([^"]*)"></div>', str(g0))
+            if tools is None:
+                tools = _json.loads(_html.unescape(m.group(1)))
+            g = str(g0)[m.end():] if m else str(g0)
+            g = (f'<div class="gtools" data-tools="{_html.escape(_json.dumps(tools))}"></div>' + g
+                 + _gd(support=dict(concrete=conc, visual=vis, say=say, tools=tools)))
+            ng = type(g0)(g) if isinstance(g0, str) else g
+            if hasattr(g0, "kw"): ng.kw = dict(g0.kw, tools=tools, support=dict(concrete=conc, visual=vis, say=say, tools=tools))
+            p["guide"] = ng
+
+
+_W = lambda intro, steps, point, ell, tier2, watch, tools, sup: _gd(intro=intro, steps=steps, point=point, ell=ell, tier2=tier2, watch=watch,
+                                                                     tools=tools, support=dict(zip(("concrete", "visual", "say"), sup), tools=tools))
+from lessons import _gd
+PWB = lambda whole, parts: {"k": "barmodel", "mode": "partwhole", "whole": whole, "parts": parts}
+RTQ = lambda rule, ins: {"k": "ruletable", "rule": rule, "inputs": ins, "outputs": ["?"] * len(ins)}
+_sup(L, {
+    "prereq": [
+        ([PWB("?", ["x", "x", 3])], ["Take 2 cubes with x on them and 3 counters.", "Say: “x, x, 1, 2, 3.”", "Write the cubes as 2x and the counters as 3."], ["Draw a bar: 2 parts of x and a part of 3.", "Write 2x + 3 under it."], "“Cubes are worth x. Counters are worth 1.”"),
+        ([PWB("?", ["x", "x", "x"])], ["Line up 3 cubes with x on them.", "Count them: 3 lots of x."], ["Draw 3 equal parts, each x.", "Write 3x."], "“x + x + x is 3 lots of x: 3x.”"),
+        ([RTQ("× 3 + 2", [7]), {"k": "barmodel", "mode": "equal", "groups": 3, "each": 7, "total": "?", "answer": 21}],
+         ["Make 3 groups of 7 counters: 21.", "Add 2 more counters: 23."], ["Bar of 3 parts of 7, then a part of 2.", "21 + 2 = 23."], "“Multiply first, then add.”"),
+    ],
+    "ido": [
+        ([PWB(11, ["x", "x", 3])], ["Put 2 cubes and 3 counters on one side of the desk, 11 counters on the other.", "Say: “2x add 3 is equal to 11.”", "Write 2x + 3 = 11."], ["Bar model: whole 11 on top; x, x, 3 below.", "Write the parts = the whole."], "“The = sign says both sides are worth the same.”"),
+        ([PWB(21, ["a", "a", "a"]), {"k": "barmodel", "mode": "equal", "groups": 3, "each": "a", "total": 21}],
+         ["Lay 3 equal strips under a strip labeled 21.", "Label each small strip a.", "Say: “3 lots of a is equal to 21.”"], ["Point to the 3 parts, then the whole.", "Write 3a = 21."], "“The parts together make the whole: 3a = 21.”"),
+        ([RTQ("× 2 + 5", [7]), PWB(19, ["n", "n", 5])], ["Hide a number under a cup: n.", "Make it twice (2 cups), then add 5 counters.", "The total is 19: 2n + 5 = 19."], ["Draw a machine: n → × 2 → + 5 → 19.", "Write each step in order."], "“We write the steps in the order we do them.”"),
+    ],
+    "wedo": [
+        ([PWB(18, ["x", "x", "x"])], ["Put 3 cubes on one side, 18 counters on the other.", "Say: “3 lots of x is equal to 18.”"], ["Bar: 18 on top, x, x, x below.", "Write 3x = 18."], "“3 cubes is 3x. They are worth 18.”"),
+        ([PWB(20, ["y", "y", 4])], ["Lay 2 strips labeled y and a strip labeled 4 under a strip of 20.", "Read the parts, then the whole."], ["Bar: y, y, 4 below 20.", "Write 2y + 4 = 20."], "“2 lots of y add 4 is equal to 20.”"),
+        ([PWB("?", ["x", 3]), PWB("?", ["x", "x", "x"])], ["Build x + 3: 1 cube and 3 counters.", "Build 3 lots of x: 3 cubes.", "Put them side by side: different."], ["Draw a bar x, 3 and a bar x, x, x.", "They are not the same bar."], "“x + 3 is x add 3. 3x is x + x + x.”"),
+        ([PWB(15, ["b", "b", 9])], ["Write each choice on a card.", "Put a finger on the = sign: only b) has one."], ["Circle the = sign in b).", "An expression has no = sign."], "“An equation says 2 things are equal.”"),
+    ],
+    "youdo": [
+        ([PWB(12, ["c", "c", "c", "c"])], ["Put 4 cubes on one side, 12 counters on the other.", "Say: “4 lots of c is equal to 12.”"], ["Bar: 12 on top, 4 parts of c.", "Write 4c = 12."], "“4 cubes is 4c.”"),
+        ([PWB(9, ["x", 5])], ["Put 1 cube and 5 counters on one side, 9 counters on the other.", "Say: “x add 5 is equal to 9.”"], ["Bar: 9 on top, x and 5 below.", "Write x + 5 = 9."], "“1 cube is x. 5 counters are 5.”"),
+        ([PWB(32, ["p", "p", "p", "p"])], ["Lay 4 strips labeled p under a strip of 32.", "Count the p strips: 4."], ["Point to each part, then the whole.", "Write 4p = 32."], "“4 lots of p is equal to 32.”"),
+        ([PWB(15, ["a", "a", "a"]), PWB(20, ["b", 4])], ["Write each choice on a card.", "Find the = sign on each card.", "Keep the cards with an = sign."], ["Circle every = sign.", "3a = 15 and 20 = b − 4 have one."], "“The = sign can be on either side.”"),
+        ([RTQ("× 3 − 4", [5]), PWB("3n", [11, 4])], ["Hide a number under a cup: n.", "Make 3 cups (3n), then take away 4 counters.", "The answer is 11: 3n − 4 = 11."], ["Draw a machine: n → × 3 → − 4 → 11.", "Write each step in order."], "“First × 3, then − 4.”"),
+        ([PWB(18, ["p", "p", "p", "p", "p", 3]), {"k": "coins", "bills": [10, 5, 1, 1, 1], "price": "QR 18", "grade": "Grade 5"}],
+         ["Draw 5 pen cards labeled p and a ruler card labeled QR 3.", "Put QR 18 in notes beside them.", "Say: “5p add 3 is equal to 18.”"], ["Bar: 18 on top; p, p, p, p, p, 3 below.", "Write 5p + 3 = 18."], "“5 pens at p each is 5p. In all means equal to the total.”"),
+        ([PWB(30, ["x", "x", 6])], ["Lay strips x, x, 6 under a strip of 30.", "Read the parts to the whole: 2x + 6 = 30.", "Take the 6 strip away: 30 − 6 = 2x."], ["Bar: 30 on top; x, x, 6 below.", "Write 2 equations from it."], "“The parts make the whole, so we can start with the parts or the whole.”"),
+        ([RTQ("× 2 + 3", [7]), PWB(17, ["n", "n", 3])], ["Put 2 cups (2n) and 3 counters on the desk: 2n + 3.", "Swap them: 3 counters, then 2 cups.", "The total is the same: 17."], ["Bar: n, n, 3 and bar: 3, n, n.", "Both bars are 17 long."], "“We can add in any order: 2n + 3 = 3 + 2n.”"),
+    ],
+    "exit": [
+        ([PWB(35, ["b", "b", "b", "b", "b"])], ["Lay 5 strips labeled b under a strip of 35.", "Count the b strips: 5."], ["Bar: 35 on top, 5 parts of b.", "Write 5b = 35."], "“5 lots of b is equal to 35.”"),
+        ([RTQ("× 4 + 3", [5]), PWB(23, ["m", "m", "m", "m", 3])], ["Hide a number under a cup: m.", "Make 4 cups (4m), then add 3 counters.", "The answer is 23: 4m + 3 = 23."], ["Draw a machine: m → × 4 → + 3 → 23.", "Write each step in order."], "“We write the steps in the order we do them.”"),
+    ],
+})
+
+L["warm4_guides"] = [
+    _W("In this box we multiply 12 × 6.", ["Think 10 × 6 = 60.", "Add 2 × 6 = 12.", "Write 72."],
+       "12 groups of 6 is 10 groups of 6 and 2 more groups of 6.", "Frame: “12 times 6 is ___.”", "Multiplication chart: column 6, down to row 12.",
+       "Writing 62 or 66. Response: “10 sixes is 60. 2 more sixes?”", [{"k": "multchart", "col": 6, "hit": [12, 6]}, {"k": "array", "rows": 12, "cols": 6}],
+       (["Make 12 rows of 6 counters.", "Count 10 rows (60), then 2 rows (12)."], ["Draw an array 12 by 6.", "Split it into 10 rows and 2 rows."], "“12 × 6 is 10 sixes and 2 sixes.”")),
+    _W("In this box we round 4,862 to the nearest hundred.", ["Find the hundreds before and after: 4,800 and 4,900.", "Look at the tens: 6.", "Closer to 4,900."],
+       "4,862 is past 4,850, the middle, so it is closer to 4,900.", "Frame: “4,862 is closer to ___.”", "Number line 4,800 to 4,900.",
+       "Writing 4,800 or 4,860. Response: “Hundreds only. Is it past 4,850?”",
+       [{"k": "numberline", "from": 4800, "to": 4900, "step": 10, "labels": [4800, 4850, 4900], "marks": [4862]}, {"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": 4862}],
+       (["Show 4,862 with place value counters.", "Ask: 48 hundreds or 49 hundreds? 62 is more than 50."], ["Draw a line from 4,800 to 4,900 with 4,850 in the middle.", "Mark 4,862: past the middle."], "“Past the middle, so we round up to 4,900.”")),
+    _W("In this box we change 3 m to centimeters.", ["1 m = 100 cm.", "3 m = 3 × 100.", "Write 300."],
+       "A meter is 100 centimeters, so 3 meters is 3 groups of 100 centimeters.", "Frame: “3 meters is ___ centimeters.”", "A meter stick.",
+       "Writing 30 or 3,000. Response: “1 m is 100 cm. How many hundreds?”",
+       [{"k": "convert", "pair": "m-cm", "rows": [1, 2, 3]}, {"k": "barmodel", "mode": "equal", "groups": 3, "each": 100, "total": "?", "answer": 300, "unit": "cm"}],
+       (["Lay 3 meter sticks end to end.", "Count in hundreds: 100, 200, 300 cm."], ["Bar of 3 equal parts, each 100 cm.", "Total 300 cm."], "“Each meter is 100 centimeters.”")),
+    _W("In this box we find one fifth of 35.", ["Share 35 into 5 equal groups.", "35 ÷ 5 = 7.", "Write 7."],
+       "One fifth means 1 of 5 equal parts, so we divide 35 by 5.", "Frame: “One fifth of 35 is ___.”", "Bar model of 35 in 5 parts.",
+       "Writing 30 (35 − 5) or 175. Response: “5 equal parts. How big is one?”",
+       [{"k": "barmodel", "mode": "share", "total": 35, "groups": 5, "each": "?", "answer": 7}, {"k": "fractionbar", "den": 5, "shaded": 1}],
+       (["Take 35 counters.", "Share them into 5 equal groups.", "Count one group: 7."], ["Draw a bar of 35 cut into 5 equal parts.", "Write 7 in each part."], "“One fifth is one of 5 equal parts.”")),
+]
+for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g

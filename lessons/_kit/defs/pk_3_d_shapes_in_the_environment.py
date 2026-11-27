@@ -225,3 +225,97 @@ from defs import _pk_w4 as w
 _E = L["warm4"]
 w.w4(L, [w.nextnum([5, 6, 7]), _E[0], w.heavy("brick", "feather", "left", when="last term"),
           w.pattern_next(["star", "ball", "star", "ball"], ["ball", "star", "car"], "star", when="last month")])
+
+
+# ---- qw7 (26 Nov additions): intro + pre-loaded tools + Visual / concrete support card on every problem; warm4_guides
+from lessons import _gd as _gd26
+
+
+def _S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _add26(L, cards):
+    """cards: {section: [(intro, tools, support), ...]}; adds an intro and tools at the top (if the note has none) and the card."""
+    for sec, lst in cards.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, (intro, tools, sup) in zip(L[sec], lst):
+            g = str(p.get("guide", ""))
+            head = _gd26(intro=intro if "<h4>Introduce</h4>" not in g else None,
+                         tools=tools if "gtools" not in g.split("gsupport")[0] else None)
+            p["guide"] = head + g + _gd26(support=sup)
+
+
+S3 = lambda *sh, **k: {"k": "shapes3d", "shapes": list(sh), **k}
+_add26(L, {
+    "prereq": [
+        (None, None, _S(["Hold a real cone and a real cylinder.", "Feel the top of each: a point, or a flat circle.", "Hold up the cylinder."],
+                        ["Point to the top of each picture.", "The flat circle on top shows the cylinder."], "“A cylinder has 2 flat circle faces. A cone has a point.”",
+                        [S3("cone", "cylinder", show=["faces"])])),
+        (None, None, _S(["Hold a real ball and a real cube.", "Find a flat face. Press it in paint and print it: a square."],
+                        ["Point to a face of the cube in the picture.", "Trace the square with a finger."], "“The cube has flat square faces. The sphere has no flat face.”",
+                        [S3("sphere", "cube", show=["faces", "faces2d"])])),
+    ],
+    "ido": [
+        (None, None, _S(["Hold a tin and a cylinder.", "Rub the sides: both curved.", "Touch the ends: both circles."], ["Point to the curved side in each picture.", "Point to the circle face on top."],
+                        "“The same: a curved surface and circle faces. The tin is a cylinder.”", [S3("cylinder", show=["faces", "faces2d"])])),
+        (None, None, _S(["Hold a cube-shaped box and a cube.", "Touch each face: flat squares.", "Hold a cereal box: long faces, a cuboid."],
+                        ["Point to each face of the box in the picture.", "Trace one: a square."], "“All the faces are squares, so the box is a cube.”",
+                        [S3("cube", "cuboid", show=["faces2d"])])),
+    ],
+    "wedo": [
+        (None, None, _S(["Hold a cylinder. Find the things on the shelf with the same shape: the tin, the drum.", "Hold a sphere. Find the ball, the orange."],
+                        ["Point to each thing on the shelf.", "Say its shape: cylinder, sphere, cuboid or cone."], "“Round all over is a sphere. A curved side and circle faces is a cylinder.”",
+                        [S3("cylinder", "sphere"), {"k": "objects", "kind": "ball", "n": 1}])),
+        (None, None, _S(["Roll a ball and a sphere.", "Feel them: round all over, no flat faces."], ["Point all round the ball in the picture.", "No flat part: a sphere."],
+                        "“The ball is round all over. It is a sphere.”", [S3("sphere"), {"k": "objects", "kind": "ball", "n": 1}])),
+        (None, None, _S(["Hold a party hat and a cone.", "Touch the tip, the curved side and the circle at the bottom."], ["Point to the tip in each picture.", "Point to the circle at the bottom."],
+                        "“A point, a curved side and a circle face: a cone.”", [S3("cone", show=["faces", "faces2d"])])),
+        (None, None, _S(["Hold a cylinder next to a toy tower.", "Feel the sides: both curved.", "Feel the tops: the tower has bumps."],
+                        ["Point to the curved side: the same.", "Point to the bumps on top: different."], "“It is almost a cylinder. The bumps make it different.”",
+                        [S3("cylinder", show=["faces"])])),
+    ],
+    "youdo": [
+        (None, None, _S(["Put a ball, a box, an orange and a tin on the table.", "Roll each one. Keep the ones that are round all over."],
+                        ["Point all round each picture.", "Circle the ones with no flat part: the ball, the orange."], "“Round all over is a sphere. There are 2.”",
+                        [S3("sphere", "cube", "cylinder")])),
+        (None, None, _S(["Hold a cylinder.", "Find the thing with the same circle faces and curved side: the drum."], ["Point to the top of each picture.", "A flat circle and a curved side: the drum."],
+                        "“The drum has circle faces and a curved side. It is a cylinder.”", [S3("cone", "cylinder", "cube")])),
+        (None, None, _S(["Put a drum, a party hat and an orange next to a cylinder, a cone and a sphere.", "Put each thing next to its shape."],
+                        ["Find the point on the hat and the cone. Join them.", "Join the drum to the cylinder, the orange to the sphere."], "“Same faces, same shape.”",
+                        [S3("cylinder", "cone", "sphere")])),
+        (None, None, _S(["Hold a cuboid.", "Walk round the room. Find a thing with the same flat faces: a book, a box."], ["Draw the thing you found.", "Trace its flat faces."],
+                        "“Flat faces like a box: a cuboid.”", [S3("cuboid", show=["faces", "faces2d"])])),
+    ],
+    "exit": [
+        (None, None, _S(["Hold the tin beside a cylinder. Feel the curved side and the circle ends.", "Hold a cube. Find a thing in the room with the same square faces."],
+                        ["Point to the circle face of the tin.", "Point to a square face of the cube."], "“Curved side and circle faces: a cylinder. All square faces: a cube.”",
+                        [S3("cylinder", "cube", show=["faces2d"])])),
+    ],
+})
+
+L["warm4_guides"] = [
+    _gd26(intro="In this box we find the next number.", steps=["Say 5, 6, 7.", "Say the next number.", "It is 8."],
+          point="Each number we say is 1 more. After 7 comes 8.", ell="Frame: “After 7 comes 8.”", tier2="Count along a number track with a finger.",
+          watch="Saying 6. Response: “Go forwards: 5, 6, 7, then 8.”", tools=[{"k": "numbertrack", "from": 1, "to": 10, "marker": 7, "hide": [8]}],
+          support=_S(["Show 5 fingers, then 6, then 7.", "Put up 1 more finger: 8."], ["Point to 5, 6, 7 on a number track.", "Step 1 box along: 8."],
+                     "“The next number is 1 more: 8.”", [{"k": "numbertrack", "from": 1, "to": 10, "marker": 7, "hide": [8]}, {"k": "fingers", "n": 7}])),
+    _gd26(intro="In this box we find the shorter ribbon.", steps=["Look at the 2 ribbons.", "Check the ends are lined up.", "Circle the shorter one: the blue one."],
+          point="Line up the ends. The shorter ribbon ends first.", ell="Frame: “The blue ribbon is shorter.”", tier2="Lay 2 real ribbons side by side.",
+          watch="Circling the longer one. Response: “Which one stops first?”", tools=[{"k": "unitmeasure", "items": [{"name": "red", "len": 7, "color": "red"}, {"name": "blue", "len": 4, "color": "blue"}]}],
+          support=_S(["Lay 2 real ribbons side by side.", "Line up the ends at one side.", "Point to the one that stops first."], ["Draw 2 lines from the same start.", "Circle the shorter line."],
+                     "“Line up the ends. The shorter one stops first.”", [{"k": "unitmeasure", "items": [{"name": "red", "len": 7, "color": "red"}, {"name": "blue", "len": 4, "color": "blue"}]}])),
+    _gd26(intro="In this box we find the heavier one.", steps=["Look at the balance.", "Find the side that is down.", "Circle the brick."],
+          point="The heavier one pushes its side of the balance down.", ell="Frame: “The brick is heavier.”", tier2="Hold a brick in one hand and a feather in the other.",
+          watch="Circling the side that is up. Response: “Heavy goes down.”", tools=[{"k": "scale", "mode": "balance", "left": ["cube", "cube", "cube"], "right": ["leaf"]}],
+          support=_S(["Put a brick and a feather on a balance.", "The brick side goes down."], ["Point to the low side.", "Circle what is on it."],
+                     "“The heavier side goes down.”", [{"k": "scale", "mode": "balance", "left": ["cube", "cube", "cube"], "right": ["leaf"]}])),
+    _gd26(intro="In this box we find what comes next in the pattern.", steps=["Say the pattern: star, ball, star, ball.", "Say what comes next: star.", "Circle the star."],
+          point="A pattern repeats: star, ball, star, ball, so a star comes next.", ell="Say it together with a clap: star, ball, star, ball, star.",
+          tier2="Make the pattern with real objects.", watch="Circling the ball. Response: “What came after the last ball before? A star.”",
+          tools=[{"k": "patternmaker", "pattern": "AB", "repeats": 2, "blanks": 1, "items": "shapes"}],
+          support=_S(["Lay out star, ball, star, ball cards.", "Say it. Put the next card: star."], ["Point to each picture and say it.", "Draw what comes next."],
+                     "“Star, ball repeats. Next is star.”", [{"k": "patternmaker", "pattern": "AB", "repeats": 2, "blanks": 1, "items": "shapes"}])),
+]

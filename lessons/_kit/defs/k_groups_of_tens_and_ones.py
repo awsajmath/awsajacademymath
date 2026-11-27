@@ -24,7 +24,7 @@ DRAW = draw_box(440, 170)
 W4, WARM = w4([
     wpics("ball", 6, "balls"),
     wshape("circle", ("square", "tri", "circle"), "the circle (on the right)"),
-    wcmp("bigger", [18, 13], 18),
+    wcmp("bigger", [7, 4], 7),   # qw7: compare within 10 (K.CC.C.7), was 18 and 13
     dict(q=f'Find the whole.{big("3 + 2 = {B}")}', a="5", slide="3 + 2 = ___", strand="Part-whole", when="last week"),
 ])
 
@@ -253,3 +253,80 @@ _wide3(L, n=2)
 from defs._kcap import pics_only as _pics_only, remove as _remove, wide_sents as _wide_sents
 _pics_only(L)
 _remove(L, "youdo", [1, 5])       # K cap: 34 on ten frames (as We Do 1) and draw 41 (as We Do 4) left out so Extra Practice keeps every other problem
+
+
+# ---- 26 Nov (qw7): Visual / concrete support card on every problem, warm-up teacher wording and tools
+def S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def add_support(L, cards):
+    for sec, lst in cards.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, s in zip(L[sec], lst):
+            p["guide"] = str(p["guide"]) + _gd(support=s)
+
+
+def TOC(t, o):
+    """bundles of 10 straws: the hands-on way for t tens and o ones."""
+    n = 10 * t + o
+    tens = ", ".join(str(10 * i) for i in range(1, t + 1))
+    return S([f"Make {t} bundle{'s' if t != 1 else ''} of 10 straws and {o} single straw{'s' if o != 1 else ''}.", f"Count the bundles in 10s: {tens}.",
+              f"Count on the single straws to {n}."],
+             [f"Draw {t} long rod{'s' if t != 1 else ''} and {o} small square{'s' if o != 1 else ''}.", f"Write {t} under the rods and {o} under the squares."],
+             f"“A bundle is 10 ones in one group, so we say 10. {t} ten{'s' if t != 1 else ''} and {o} one{'s' if o != 1 else ''} is {n}.”", [BU(t, o), PV(n)])
+
+
+add_support(L, {
+    "prereq": [
+        S(["Fill a ten frame with 10 counters.", "Put 4 counters on a second frame.", "Say 10. Count on: 11, 12, 13, 14."], ["Draw a full ten frame and 4 dots.", "Write 10, then 11, 12, 13, 14."],
+          "“A full frame is 10. We count on from 10.”", [{"k": "tenframe", "count": 10, "count2": 4}, BU(1, 4)]),
+        S(["Make 3 bundles of 10 straws and 9 single straws: 39.", "Add 1 more straw: 10 singles.", "Band them: 4 bundles, 40."], ["Point along the hundred square: 38, 39.", "Go to the next row: 40."],
+          "“10 ones make a new ten. After 39 comes 40.”", [BU(3, 9), {"k": "hundred", "shade": [39, 40], "window": [31, 50]}]),
+        S(["Lay out 5 rods of 10 cubes.", "Touch each rod and say 10, 20, 30, 40, 50."], ["Draw 5 rods.", "Write 10, 20, 30, 40, 50 under them."],
+          "“Each rod is 10, so we count in 10s: 50.”", [BU(5, 0), {"k": "hundred", "shade": [10, 20, 30, 40, 50], "window": [1, 50]}]),
+    ],
+    "ido": [TOC(2, 8), TOC(4, 7)],
+    "wedo": [
+        TOC(3, 5), TOC(2, 3), TOC(1, 8),
+        S(["Build 23 with 2 rods and 3 cubes.", "Put each rod and cube on your drawing box.", "Draw round them."], ["Draw 2 long rods.", "Draw 3 small squares."],
+          "“23 is 2 tens and 3 ones. A rod for each ten, a square for each one.”", [BU(2, 3), PV(23)]),
+    ],
+    "youdo": [
+        TOC(2, 5), TOC(1, 6), TOC(4, 3), TOC(3, 9),
+        S(["Make 2 bundles of 10 straws and 10 single straws.", "Band the 10 singles: a new bundle.", "Count the bundles: 10, 20, 30."],
+          ["Draw 2 rods and 10 squares.", "Ring the 10 squares: 1 more ten.", "Count in 10s: 30."], "“10 ones make 1 ten. 3 tens is 30.”", [BU(2, 10), PV(30)]),
+        TOC(2, 9),
+    ],
+    "exit": [
+        TOC(2, 4),
+        S(["Build 32 with 3 rods and 2 cubes.", "Put each one on your drawing box.", "Draw round them."], ["Draw 3 long rods.", "Draw 2 small squares."],
+          "“32 is 3 tens and 2 ones.”", [BU(3, 2), PV(32)]),
+    ],
+})
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we count balls.", steps=["Touch each ball once.", "Say one number for each ball.", "Write the last number: 6."],
+        point="The last number we say tells how many: 6.", ell="Frame: “There are 6 balls.”", tier2="Put a counter on each ball as you count.",
+        watch="Counting a ball twice. Response: “Touch each ball once.”", tools=[{"k": "objects", "kind": "ball", "n": 6}],
+        support=S(["Put 6 real balls or counters in a line.", "Move each one as you count: 1 to 6."], ["Draw 6 dots.", "Tick each dot as you count."],
+                  "“The last number tells how many: 6.”", [{"k": "objects", "kind": "ball", "n": 6}, {"k": "tenframe", "count": 6}])),
+    _gd(intro="In this box we find the circle.", steps=["Look at the 3 shapes.", "Find the shape that is round, with no corners.", "Circle the circle."],
+        point="A circle is round. It has no straight sides and no corners.", ell="Frame: “This is a circle. It is round.”",
+        tier2="Trace each shape with a finger. Feel for corners.", watch="Circling the square. Response: “Does it have corners?”",
+        tools=[{"k": "shapes2d", "shapes": ["square", "triangle", "circle"], "hideNames": True}],
+        support=S(["Hold a square, a triangle and a circle block.", "Roll each one. Only the circle rolls."], ["Draw a circle.", "Run a finger round it: no corners."],
+                  "“Round, no corners: a circle.”", [{"k": "shapes2d", "shapes": ["square", "triangle", "circle"], "show": ["vertices"]}])),
+    _gd(intro="In this box we find the bigger number.", steps=["Read 7 and 4.", "Find them on a number track.", "7 comes later: circle 7."],
+        point="On a number track the bigger number comes later. 7 is more than 4.", ell="Frame: “7 is bigger than 4.”", tier2="Build towers of 7 and 4. Which is taller?",
+        watch="Circling 4. Response: “Bigger means more. Which tower is taller?”", tools=[{"k": "compare", "a": 7, "b": 4}],
+        support=S(["Build a tower of 7 cubes and a tower of 4.", "Stand them side by side.", "The taller tower is 7: bigger."], ["Draw a track 0 to 10.", "Ring 4 and 7. 7 comes later."],
+                  "“The bigger number has more: 7.”", [{"k": "compare", "a": 7, "b": 4}, {"k": "numbertrack", "from": 0, "to": 10}])),
+    _gd(intro="In this box we find the whole: 3 + 2.", steps=["3 is a part. 2 is a part.", "Put them together.", "Count all: 5. Write 5."],
+        point="The 2 parts together make the whole: 3 and 2 make 5.", ell="Frame: “3 plus 2 is equal to 5.”", tier2="Put 3 and 2 counters on a part-whole mat. Push them together.",
+        watch="Writing 1 (takes away). Response: “Plus means put together.”", tools=[{"k": "partwhole", "whole": 5, "parts": [3, 2]}],
+        support=S(["Put 3 counters and 2 counters on a part-whole mat.", "Push them into the whole.", "Count all: 5."], ["Draw 3 dots and 2 dots.", "Count all: 5."],
+                  "“The parts make the whole: 5.”", [{"k": "partwhole", "whole": 5, "parts": [3, 2]}, {"k": "fingers", "n": 5}])),
+]

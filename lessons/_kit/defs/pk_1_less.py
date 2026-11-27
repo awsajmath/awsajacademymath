@@ -201,16 +201,16 @@ for p, g in zip(L["wedo"], [
 ]): p["guide"] = g
 for p, g in zip(L["youdo"], [
     _gd(point="Cross out 1: that one went away. 3 balloons, 1 less: 2.", ell="Frame: “Now there are 2 balloons.”", tier2="Take 1 counter away from 3 first.",
-        steps="1. Count the balloons: 3. 2. Cross out 1. 3. Count the rest: 2.", tell="“Cross out just one. One goes away.”",
+        steps=["Count the balloons: 3.", "Cross out 1.", "Count the rest: 2."], tell="“Cross out just one. One goes away.”",
         watch="Crossing out 2. Response: “1 less means just one goes. Count the ones left: are there 2?”"),
     _gd(point="4 cars, 1 drives away, so 1 less: 3 cars stay.", ell="Frame: “There are 3 cars left.”", tier2="Move 4 toy cars and drive 1 away.",
-        steps="1. There were 4 cars. 2. The blue car drives away. 3. Count the cars left: 3. 4. Color 3 on the track.", tell="“Count the cars that stay.”",
+        steps=["There were 4 cars.", "The blue car drives away.", "Count the cars left: 3.", "Color 3 on the track."], tell="“Count the cars that stay.”",
         watch="Coloring 4. Response: “Did the blue car stay? It went away, so count back 1: 3.”"),
     _gd(point="★★ 1 less is the number before. Count a group, step back 1, find that group.", ell="Frame: “5 and 4. 4 is 1 less.”", tier2="Make each group with counters. Take 1 away. Count what is left. Find the same group.",
-        steps="1. Count the first group: 5. 2. 1 less is 4. 3. Find the 4 and draw a line. 4. Do the 3.", tell="“1 less is the number before.”",
+        steps=["Count the first group: 5.", "1 less is 4.", "Find the 4 and draw a line.", "Do the 3."], tell="“1 less is the number before.”",
         watch="Matching 3 to 4. Response: “4 is 1 more than 3. We want 1 less. Take 1 away from 3: 2.”"),
     _gd(point="★★★ Draw 1 less than 3: 2. It is the number before 3.", ell="Frame: “I drew 2. 2 is 1 less than 3.”", tier2="Put 3 counters down, take 1 away, draw the rest.",
-        steps="1. Count the dots: 3. 2. 1 less is 2. 3. Draw 2 dots. 4. Count to check.", tell="“The number before 3.”",
+        steps=["Count the dots: 3.", "1 less is 2.", "Draw 2 dots.", "Count to check."], tell="“The number before 3.”",
         watch="Drawing 4 dots (1 more). Response: “Less means fewer. Show 3 fingers, fold 1 down. How many?”", reveals="Can find 1 less without objects. Skip if overloaded."),
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [
@@ -222,3 +222,112 @@ for p, g in zip(L["exit"], [
 # ---------- 4-box warm-up, 2x2, easy to hard (Tim, 24 Nov: PK uses 4 boxes like other grades) ----------
 from defs import _pk_w4 as w
 w.w4(L, [w.fingers(4), w.old(L, 0, "last month"), w.old(L, 1, "last week"), w.same("teddy", ["ball", "teddy", "duck"], when="last term")])
+
+
+# ---- qw7 (26 Nov additions): intro + pre-loaded tools + Visual / concrete support card on every problem; warm4_guides
+from lessons import _gd as _gd26
+
+
+def _S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _add26(L, cards):
+    """cards: {section: [(intro, tools, support), ...]}; adds an intro and tools at the top (if the note has none) and the card."""
+    for sec, lst in cards.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, (intro, tools, sup) in zip(L[sec], lst):
+            g = str(p.get("guide", ""))
+            head = _gd26(intro=intro if "<h4>Introduce</h4>" not in g else None,
+                         tools=tools if "gtools" not in g.split("gsupport")[0] else None)
+            p["guide"] = head + g + _gd26(support=sup)
+
+
+TF5 = lambda n: {"k": "tenframe", "count": n, "frames": 1}
+NT5 = lambda m, **k: {"k": "numbertrack", "from": 1, "to": 5, "marker": m, **k}
+FG = lambda n: {"k": "fingers", "n": n}
+_add26(L, {
+    "prereq": [
+        ("In this problem we count back from 5.", [{"k": "numbertrack", "from": 5, "to": 1, "hide": [2], "marker": 5}, FG(5)],
+         _S(["Show 5 fingers.", "Say 5, 4, 3 and fold 1 finger down each time.", "How many fingers up now? 2."],
+            ["Point along a number track 5, 4, 3.", "Step back 1 more box: 2."], "“Each number back is 1 less: 5, 4, 3, 2.”",
+            [{"k": "numbertrack", "from": 5, "to": 1, "hide": [2], "marker": 3}, FG(3)])),
+        ("In this problem we find the group with fewer buns.", [{"k": "compare", "a": 5, "b": 4}, {"k": "counters", "n": 5}],
+         _S(["Put 5 counters in one line and 4 in a line under it.", "Match them one to one.", "The line that runs out first has fewer: 4."],
+            ["Draw a line from each bun to a bun in the other group.", "One bun has no partner: that group has more."],
+            "“4 is not as many as 5. The group with 4 has fewer.”", [{"k": "compare", "a": 5, "b": 4}, {"k": "counters", "n": 9, "rows": 5}])),
+    ],
+    "ido": [
+        ("In this problem 5 buns are on the plate and 1 is taken away.", [TF5(5), FG(5), NT5(5)],
+         _S(["Put 5 counters on a five frame.", "Take 1 counter off.", "Count the counters left: 4."],
+            ["Point to 5 on the number track.", "Step back 1 box: 4."], "“1 went away, so there is 1 less. 1 less than 5 is 4.”", [TF5(5), NT5(5)])),
+        ("In this problem 4 buns are on the plate and 1 is taken away.", [TF5(4), NT5(4)],
+         _S(["Put 4 counters on a five frame.", "Take 1 counter off.", "Count the counters left: 3."],
+            ["Point to 4 on the number track.", "Step back 1 box: 3."], "“1 less than 4 is 3. 3 comes before 4.”", [TF5(4), NT5(4), FG(4)])),
+    ],
+    "wedo": [
+        ("In this problem 3 buns are left and 1 is taken away.", [TF5(3), FG(3)],
+         _S(["3 children stand as buns.", "1 child sits down.", "Count the children standing: 2."],
+            ["Show 3 counters on a five frame. Take 1 off.", "Point to 3 on the track. Step back: 2."], "“1 went away, so we step back 1: 2.”", [TF5(3), NT5(3)])),
+        ("In this problem we count back and find the number before 3.", [{"k": "numbertrack", "from": 1, "to": 5, "marker": 3, "hide": [2]}, FG(5)],
+         _S(["Walk back along a floor track: 5, 4, 3.", "Stand on 3. Step back 1. Say the number: 2."],
+            ["Point to 3 on the number track.", "Move 1 box back: 2."], "“Before means 1 step back. The number before 3 is 2.”",
+            [{"k": "numbertrack", "from": 5, "to": 1, "marker": 3, "hide": [2]}])),
+        ("In this problem 4 cubes are in a bag and 1 comes out.", [{"k": "objects", "kind": "cube", "n": 4, "color": "blue"}, NT5(4)],
+         _S(["Drop 4 cubes in a bag: 1, 2, 3, 4.", "Take 1 out.", "Tip the bag out and count: 3."],
+            ["Draw 4 cubes. Cross out 1.", "Count the cubes left: 3."], "“There were 4. 1 came out. 1 less than 4 is 3.”",
+            [{"k": "objects", "kind": "cube", "n": 4, "color": "blue"}, TF5(4)])),
+        ("In this problem 1 bun is left and it is taken away.", [TF5(1), FG(1)],
+         _S(["Put 1 counter on a five frame.", "Take it off.", "No counters: 0."], ["Show 1 finger. Fold it down: a closed fist.", "None left is 0."],
+            "“1 less than 1 is 0. No buns left.”", [TF5(1), FG(1)])),
+    ],
+    "youdo": [
+        ("In this problem we cross out 1 balloon.", [{"k": "counters", "n": 3, "color": "red"}, TF5(3)],
+         _S(["Put 3 counters in a line.", "Take 1 away.", "Count the rest: 2."], ["Draw 3 circles.", "Cross out 1. Count the circles left: 2."],
+            "“Cross out 1: 1 went away. 3, then 2.”", [{"k": "counters", "n": 3, "color": "red"}, TF5(3)])),
+        ("In this problem 4 cars are parked and 1 drives away.", [{"k": "objects", "kind": "car", "n": 4}, NT5(4)],
+         _S(["Line up 4 toy cars.", "Drive 1 car away.", "Count the cars that stay: 3."], ["Point to 4 on the track.", "Step back 1 box: 3. Color 3."],
+            "“1 car went away, so 1 less: 3 cars stay.”", [{"k": "objects", "kind": "car", "n": 4}, NT5(4)])),
+        ("In this problem we match each group to the group with 1 less.", [{"k": "dotcards", "n": 5}, {"k": "dotcards", "n": 3}, NT5(5)],
+         _S(["Make 5 counters. Take 1 away: 4. Find the group of 4.", "Make 3 counters. Take 1 away: 2. Find the group of 2."],
+            ["Point to 5 on the track. Step back: 4.", "Point to 3. Step back: 2."], "“1 less is the number before: 5 goes with 4, 3 goes with 2.”",
+            [TF5(5), TF5(3), NT5(5)])),
+        ("In this problem we draw 1 less dot than 3.", [{"k": "dotcards", "n": 3, "layout": "line"}, TF5(3)],
+         _S(["Put 3 counters down.", "Take 1 away.", "Copy the counters left as dots: 2."], ["Show 3 fingers. Fold 1 down: 2.", "Draw 2 dots."],
+            "“1 less than 3 is 2. 2 comes before 3.”", [{"k": "dotcards", "n": 3, "layout": "line"}, FG(3)])),
+    ],
+    "exit": [
+        ("In this problem you show 5 fingers, fold 1 down, then find the number before 3.", [FG(5), NT5(3, hide=[2])],
+         _S(["Show 5 fingers. Fold 1 down. Count: 4.", "Stand on 3 on a floor track. Step back 1: 2."],
+            ["Point to 5 on the track. Step back: 4.", "Point to 3. Step back: 2."], "“1 less is 1 step back: 1 less than 5 is 4, 1 less than 3 is 2.”",
+            [FG(5), NT5(5)])),
+    ],
+})
+
+L["warm4_guides"] = [
+    _gd26(intro="In this box we count fingers.", steps=["Touch each finger.", "Say one number for each finger.", "The last number is how many: 4."],
+          point="The last number we say tells how many fingers: 4.", ell="Frame: “I see 4 fingers.”", tier2="Show the same fingers on your own hand. Count them.",
+          watch="Counting the thumb that is down. Response: “Count only the fingers that are up.”", tools=[FG(4)],
+          support=_S(["Show 4 fingers on your hand.", "Touch each one and count: 1, 2, 3, 4."], ["Draw 4 dots.", "Tick each dot as you count."],
+                     "“The last number tells how many: 4.”", [FG(4), {"k": "dotcards", "n": 4}])),
+    _gd26(intro="In this box we find the empty bucket.", steps=["Look at the 2 buckets.", "Find the bucket with no water.", "Circle it."],
+          point="Empty means nothing inside. Full means it is to the top.", ell="Frame: “This bucket is empty.”", tier2="Pour water out of a real cup: now it is empty.",
+          watch="Circling the bucket with water. Response: “Is there water inside? Empty means none.”", tools=[{"k": "jug", "scale": False, "jugs": [0.8, 0]}],
+          support=_S(["Fill one cup with water. Leave one cup with nothing in it.", "Point to the cup with nothing: empty."],
+                     ["Draw 2 buckets. Color water in one.", "Point to the one with no water."], "“Nothing inside: empty.”", [{"k": "jug", "scale": False, "jugs": [0.8, 0]}])),
+    _gd26(intro="In this box we find the ball under the table.", steps=["Look at each picture.", "Find the ball below the table top.", "Circle that picture."],
+          point="Under means below something: the table top is over the ball.", ell="Frame: “The ball is under the table.” Point down for “under”.",
+          tier2="Put a real ball on, then under, a table.", watch="Circling the ball on the table. Response: “On is on top. Under is below.”",
+          tools=[{"k": "position", "obj": "ball", "hide": True}],
+          support=_S(["Put a ball on a table. Say “on”.", "Put it under the table. Say “under”."], ["Point to the table top in each picture.", "Is the ball above or below it?"],
+                     "“Under means below.”", [{"k": "position", "obj": "ball", "hide": True}])),
+    _gd26(intro="In this box we find the one that is the same.", steps=["Look at the top picture: a teddy.", "Look at the 3 pictures.", "Circle the teddy."],
+          point="The same means it looks just like it: same shape, same color.", ell="Frame: “This is the same. It is a teddy.”",
+          tier2="Hold a real teddy. Find the picture that matches it.", watch="Circling the duck. Response: “Is a duck the same as a teddy?”",
+          tools=[{"k": "objects", "items": [{"kind": "teddy", "n": 2}, {"kind": "ball", "n": 1}]}],
+          support=_S(["Put a teddy, a ball and a toy duck on the table.", "Hold up a second teddy. Put it next to the one that is the same."],
+                     ["Draw a line from the top teddy to the teddy below."], "“Same shape, same color: the same.”",
+                     [{"k": "objects", "items": [{"kind": "teddy", "n": 2}, {"kind": "ball", "n": 1}]}])),
+]

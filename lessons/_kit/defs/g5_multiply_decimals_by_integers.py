@@ -241,11 +241,11 @@ L["youdo"][2] = dict(stars=1, wide=True, prompt="Circle True or False.",
                                ell="Frame: “___ tenths × 7 = ___ tenths.”", tier2="Place value counters: 7 groups of 6 tenths, exchange 10 tenths for 1.",
                                watch="Circling True for 0.6 × 7 = 42. Response: “Is 42 less than 7? Say it in tenths.”"))
 L["youdo"][5] = dict(stars=2, prompt="Find 5.2 × 4. Circle the answer.", work=mc(["20.8", "2.08", "208", "20.08"]), a="a) 20.8",
-                     guide=_gd(point="★★ 52 × 4 = 208, and 5.2 has 1 decimal place: 20.8. Estimate: 5 × 4 = 20.",
-                               steps="1. Estimate: 5 × 4 = 20. 2. 52 × 4 = 208. 3. 1 decimal place: 20.8. 4. Circle a).",
+                     guide=_gd(point="★★ 5.2 is 52 tenths. 52 tenths × 4 = 208 tenths = 20.8. Estimate: 5 × 4 = 20.",
+                               steps="1. Estimate: 5 × 4 = 20. 2. 52 × 4 = 208. 3. 208 tenths = 20.8. 4. Circle a).",
                                tell="“Estimate first. Which choice is about 20?”", ell="Read the choices aloud. Frame: “5.2 × 4 = ___.”",
                                tier2="Column method on squared paper, points lined up.",
-                               watch="Circling 20.08 or 208. Response: “Is it about 20? How many decimal places?”"))
+                               watch="Circling 20.08 or 208. Response: “Is it about 20? 208 tenths is 20 ones and 8 tenths.”"))
 L["youdo"][7] = dict(stars=3, prompt="A jar of dates has a mass of 3.25 kg. A shop has 4 jars and 1 bag of rice of 2.5 kg. Find the total mass.",
                      work=FR(f"4 jars: {BOX} kg") + FR(f"Total: {BOX} kg"), multistep=True,
                      a="3.25 × 4 = 13 kg. 13 + 2.5 = 15.5 kg",
@@ -259,13 +259,13 @@ L["youdo"][7] = dict(stars=3, prompt="A jar of dates has a mass of 3.25 kg. A sh
 up(L,
    warm4=[
        dict(q='<p class="big">7 × 7 =</p>', a="49", slide="7 × 7 = ___", strand="Multiply", when="fluency", calc=True),
-       dict(q=f'Find 0.45 × 10.<p class="frame">{BOX}</p>', a="4.5", slide="0.45 × 10 = ___", strand="Decimals", when="last week"),
+       dict(q=f'Round 3,762 to the nearest 100.<p class="frame">{BOX}</p>', a="3,800", slide="Round 3,762 to the nearest 100.", strand="Rounding", when="last week"),
        dict(q='<p class="big">47 × 36 =</p>', a="1,692", slide="47 × 36 = ___", strand="Multiply", when="last month", calc=True),
        dict(q=f'How many minutes are in 2 hours?<p class="frame">{BOX} minutes</p>', a="120 minutes",
             slide="How many minutes are in 2 hours?", strand="Time", when="last term"),
    ],
    student_intro="In this lesson we will multiply decimals by whole numbers. We exchange 10 tenths for 1 one.",
-   strands=["multiply facts", "decimals", "multiply", "time"],
+   strands=["multiply facts", "rounding", "multiply", "time"],
    tier2="Read each box aloud. Allow a multiplication chart, a place value chart, grid paper and a clock.",
    learn_intro="In this part we learn 3 words: integer, tenth and exchange.",
    prereq=["In this problem we multiply a 2-digit number.", "In this problem we exchange 10 tenths.",
@@ -281,3 +281,123 @@ up(L,
    exit=["In this problem we multiply 4.3 by 4.", "In this problem we use 5 × 3 to multiply decimals."])
 split_frames(L)
 L["prereq"][2]["q"] = f'<p class="frame">0.4 =</p><p class="frame">{BOX} tenths</p>'
+
+
+# ---------- 26 Nov (qw7): visual / concrete support card on every problem + warm-up guides (def-only) ----------
+from lessons import _gd as _gd_s
+
+
+def _S(concrete, visual, say, tools, ideas=None, pt=None):
+    """pt: the problem's own tools (pre-loaded), added in front of the note when the note has none."""
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    if pt: d["_pt"] = pt
+    return d
+
+
+def _add_support(L, S):
+    for sec, lst in S.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, s in zip(L[sec], lst):
+            g = p.get("guide", "")
+            pt = s.pop("_pt", None)
+            top = _gd_s(tools=pt) if pt and "gtools" not in str(g) else ""
+            ng = type(g)(top + g + _gd_s(support=s))
+            if hasattr(g, "kw"): ng.kw = dict(g.kw, support=s)
+            p["guide"] = ng
+
+
+PV = lambda d, cols=("O", "t", "h"): {"k": "pvchart", "cols": list(cols), "digits": d}
+COL = lambda a, b: {"k": "column", "op": "×", "a": a, "b": b}
+EQ = lambda g, e, ans, unit="": {"k": "barmodel", "mode": "equal", "groups": g, "each": e, "total": "?", "answer": ans, **({"unit": unit} if unit else {})}
+_add_support(L, {
+    "prereq": [
+        _S(["Make 28 with 2 ten sticks and 8 cubes, 3 times.", "Count the tens: 6 tens = 60. Count the ones: 24.", "60 + 24 = 84."],
+           ["Area model: 20 + 8 by 3.", "60 + 24 = 84."], "“3 groups of 28: 3 groups of 20 and 3 groups of 8.”", [{"k": "bundles", "tens": 2, "ones": 8}, COL(28, 3)], pt=[COL(28, 3)]),
+        _S(["Take 10 tenth sticks.", "Line them up next to 1 whole flat or stick: the same length.", "10 tenths = 1 one."],
+           ["Draw a bar of 1 cut into 10 tenths.", "Count the tenths: 10 fill the whole."], "“10 tenths fill 1 whole, so we exchange them for 1 one.”",
+           [{"k": "fractionbar", "den": 10, "shaded": 10}, PV("1.0", ("O", "t"))], pt=[PV("1.0", ("O", "t"))]),
+        _S(["Show 0.4 with tenth counters on a chart.", "Count the counters in the tenths column: 4."], ["Shade 4 columns of a hundred grid: 4 tenths.", "Write 0.4 = 4 tenths."],
+           "“0.4 is 0 ones and 4 tenths.”", [PV("0.4", ("O", "t")), {"k": "decimalgrid", "shaded": 40}], pt=[PV("0.4", ("O", "t"))]),
+    ],
+    "ido": [
+        _S(["Make 4 rows of 6 tenth counters.", "Count the tenths: 24.", "Exchange 10 tenths for 1 one, twice: 2 ones and 4 tenths."],
+           ["Bar model: 4 bars of 0.6.", "Number line: 4 jumps of 0.6 from 0 to 2.4."], "“4 groups of 6 tenths is 24 tenths: 2.4.”",
+           [PV("0.6", ("O", "t")), {"k": "numberline", "from": 0, "to": 3, "step": 0.1, "decimals": 1, "labels": [0, 1, 2, 3], "jumps": [[0, 0.6, "0.6"], [0.6, 1.2, "0.6"], [1.2, 1.8, "0.6"], [1.8, 2.4, "0.6"]]}],
+           pt=[PV("0.6", ("O", "t")), EQ(4, 0.6, 2.4)]),
+        _S(["Make 3 rows of 2.4: 2 one counters and 4 tenth counters each.", "Ones: 6. Tenths: 12.", "Exchange 10 tenths for 1 one: 7 ones, 2 tenths."],
+           ["Area model: 2 + 0.4 by 3.", "6 + 1.2 = 7.2."], "“Multiply each column, then exchange 10 tenths for 1 one.”",
+           [PV("2.4", ("O", "t")), EQ(3, 2.4, 7.2)], pt=[PV("2.4", ("O", "t")), COL("2.4", 3)]),
+        _S(["Make 2.83 with counters, 3 times.", "Hundredths: 9. Tenths: 24, exchange 20 for 2 ones. Ones: 6 + 2 = 8.", "8 ones, 4 tenths, 9 hundredths."],
+           ["Column method on squared paper, points in line.", "Area model: 2 + 0.8 + 0.03 by 3 = 6 + 2.4 + 0.09."], "“Each column times 3, smallest column first.”",
+           [PV("2.83"), COL("2.83", 3)], pt=[COL("2.83", 3), PV("2.83")]),
+    ],
+    "wedo": [
+        _S(["Make 7 groups of 6 tenth counters: 42 tenths = 4.2.", "Make 7 groups of 6 hundredth counters: 42 hundredths = 0.42."],
+           ["Place value chart: 42 in tenths and in hundredths.", "Same digits, different columns."], "“The column tells the value of each digit.”",
+           [PV("4.2"), PV("0.42")], pt=[PV("4.2"), PV("0.42")]),
+        _S(["Make 3.3 with counters, 3 times.", "Ones: 9. Tenths: 9.", "No exchange: 9.9 km."], ["Bar model: 3 bars of 3.3 km.", "3.3 + 3.3 + 3.3 = 9.9."],
+           "“3 days of 3.3 km: 3 groups of 3.3.”", [PV("3.3", ("O", "t")), EQ(3, 3.3, 9.9, "km")], pt=[COL("3.3", 3), EQ(3, 3.3, 9.9, "km")]),
+        _S(["Make 4.01 with counters, 6 times.", "Hundredths: 6. Tenths: 0. Ones: 24.", "24 ones = 2 tens and 4 ones: 24.06."],
+           ["Column method: points in line, 0 in the tenths.", "Area model: 4 + 0.01 by 6 = 24 + 0.06."], "“0 tenths × 6 is still 0 tenths.”",
+           [PV("4.01"), COL("4.01", 6)], pt=[COL("4.01", 6)]),
+        _S(["213 × 4 = 852.", "21.3 is 213 tenths: 852 tenths = 85.2.", "2.13 is 213 hundredths: 852 hundredths = 8.52."],
+           ["Place value chart: 852, then 85.2, then 8.52.", "Estimate: 21 × 4 = 84; 2 × 4 = 8."], "“Same digits. The estimate tells us the size.”",
+           [PV("85.2", ("T", "O", "t")), PV("8.52")], pt=[COL("21.3", 4), COL("2.13", 4)]),
+    ],
+    "youdo": [
+        _S(["Make 2 rows of 7 tenth counters.", "Count: 14 tenths.", "Exchange 10 tenths for 1 one: 1.4."], ["Number line in tenths: 2 jumps of 0.7.", "Land on 1.4."],
+           "“2 groups of 7 tenths is 14 tenths.”", [PV("0.7", ("O", "t")), {"k": "numberline", "from": 0, "to": 2, "step": 0.1, "decimals": 1, "labels": [0, 1, 2], "jumps": [[0, 0.7, "0.7"], [0.7, 1.4, "0.7"]]}],
+           pt=[PV("0.7", ("O", "t"))]),
+        _S(["Make 3 rows of 3.2: 3 ones and 2 tenths each.", "Ones: 9. Tenths: 6.", "No exchange: 9.6."], ["Bar model: 3 bars of 3.2.", "9 + 0.6 = 9.6."],
+           "“Multiply the ones, then the tenths.”", [PV("3.2", ("O", "t")), EQ(3, 3.2, 9.6)], pt=[PV("3.2", ("O", "t"))]),
+        _S(["Line 1: 3 groups of 8 hundredth counters: 24 hundredths.", "Line 2: 7 groups of 6 tenths: 42 tenths = 4.2.", "Line 3: 2 groups of 15 tenths: 30 tenths = 3."],
+           ["Place value chart for each answer.", "Check: 0.6 × 7 is less than 7, so not 42."], "“Say it in tenths or hundredths first.”",
+           [PV("0.24"), PV("4.2", ("O", "t"))], pt=[PV("0.24"), PV("4.2", ("O", "t")), PV("3.0", ("O", "t"))]),
+        _S(["Make 4.86 with counters, 4 times.", "Hundredths: 24 → 2 tenths, 4 left. Tenths: 32 + 2 = 34 → 3 ones, 4 left.", "Ones: 16 + 3 = 19: 19.44."],
+           ["Column method on squared paper.", "Area model: 4 + 0.8 + 0.06 by 4 = 16 + 3.2 + 0.24."], "“Exchange 10 hundredths for 1 tenth, 10 tenths for 1 one.”",
+           [PV("4.86"), COL("4.86", 4)], pt=[COL("4.86", 4)]),
+        _S(["Make 2.09 with counters, 6 times.", "Hundredths: 54 → 5 tenths, 4 left. Tenths: 0 + 5 = 5.", "Ones: 12: 12.54."],
+           ["Column method: the 0 tenths gets the exchanged 5.", "Area model: 2 + 0.09 by 6 = 12 + 0.54."], "“0 tenths × 6 is 0, plus the 5 we exchanged.”",
+           [PV("2.09"), COL("2.09", 6)], pt=[COL("2.09", 6)]),
+        _S(["Make 5.2 with counters, 4 times.", "Ones: 20. Tenths: 8.", "20.8."], ["Estimate: 5 × 4 = 20.", "Bar model: 4 bars of 5.2."],
+           "“About 20: only 20.8 fits.”", [PV("5.2", ("O", "t")), EQ(4, 5.2, 20.8)], pt=[COL("5.2", 4)]),
+        _S(["Make 4 groups of 3.4 with counters: 12 ones and 16 tenths.", "Exchange 10 tenths: 13 ones and 6 tenths.", "13.6, not 1,360."],
+           ["Estimate on a number line: 3 × 4 = 12 and 4 × 4 = 16.", "13.6 is between; 1,360 is far off."], "“3.4 is smaller than 34, so the answer is smaller than 136.”",
+           [PV("13.6", ("T", "O", "t")), {"k": "numberline", "from": 12, "to": 16, "step": 0.5, "labels": "all", "marks": [13.6]}], pt=[COL("3.4", 4), COL(34, 4)]),
+        _S(["Make 3.25 with counters, 4 times: 13 ones after exchanges.", "Add 2.5 kg: 2 ones and 5 tenths.", "15.5 kg."],
+           ["Bar model: 4 parts of 3.25, then 2.5 more.", "13 + 2.5 = 15.5."], "“First the 4 jars. Then add the rice.”",
+           [EQ(4, 3.25, 13, "kg"), {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [13, 2.5], "unit": "kg", "answer": 15.5}], pt=[COL("3.25", 4), {"k": "column", "op": "+", "a": "13.0", "b": "2.5"}]),
+    ],
+    "exit": [
+        _S(["Make 4.3 with counters, 4 times.", "Ones: 16. Tenths: 12 → 1 one, 2 tenths.", "17.2."], ["Column method on squared paper.", "Area model: 4 + 0.3 by 4 = 16 + 1.2."],
+           "“Exchange 10 tenths for 1 one.”", [PV("4.3", ("O", "t")), COL("4.3", 4)], pt=[COL("4.3", 4)]),
+        _S(["3 groups of 5 tenth counters: 15 tenths = 1.5.", "3 groups of 5 hundredth counters: 15 hundredths = 0.15."], ["Place value chart: 1.5 and 0.15.", "Same digits, different columns."],
+           "“5 tenths × 3 = 15 tenths. 5 hundredths × 3 = 15 hundredths.”", [PV("1.5"), PV("0.15")], pt=[PV("1.5"), PV("0.15")]),
+    ],
+})
+
+L["warm4_guides"] = [
+    _gd_s(intro="In this box we multiply 7 × 7.", steps=["Think 7 × 5 = 35.", "Add 2 more 7s: 14.", "35 + 14 = 49."],
+          point="7 groups of 7 is 5 groups of 7 and 2 more groups.", ell="Frame: “7 times 7 is ___.”", tier2="Multiplication chart: column 7, row 7.",
+          watch="Writing 42 or 56. Response: “5 sevens is 35. Add 2 sevens.”", tools=[{"k": "multchart", "col": 7, "hit": [7, 7]}, {"k": "array", "rows": 7, "cols": 7}],
+          support=_S(["Make 7 rows of 7 counters: a square.", "Count 5 rows (35) and 2 rows (14): 49."], ["Draw a 7 by 7 square array.", "Split it into 5 rows and 2 rows."],
+                     "“7 × 7 is 7 equal rows of 7.”", [{"k": "array", "rows": 7, "cols": 7, "showTotal": True}])),
+    _gd_s(intro="In this box we round 3,762 to the nearest 100.", steps=["3,762 is between 3,700 and 3,800.", "Look at the tens: 6. 5 or more rounds up.", "Write 3,800."],
+          point="We find the 2 hundreds it is between and choose the nearer one: 3,762 is nearer 3,800.", ell="Frame: “3,762 rounds to ___.”", tier2="Number line 3,700 to 3,800.",
+          watch="Writing 3,700 or 4,000. Response: “Which hundred is nearer on the line?”", tools=[{"k": "numberline", "from": 3700, "to": 3800, "step": 10, "labels": [3700, 3750, 3800], "marks": [3762]}],
+          support=_S(["Show 3,762 with place value counters.", "Ask: 37 hundreds or 38 hundreds? 62 tens and ones is past half of 100."],
+                     ["Number line 3,700 to 3,800, halfway 3,750.", "Mark 3,762: past halfway, so 3,800."], "“3,762 is nearer 3,800.”",
+                     [{"k": "numberline", "from": 3700, "to": 3800, "step": 10, "labels": [3700, 3750, 3800], "marks": [3762]}, {"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": 3762}])),
+    _gd_s(intro="In this box we multiply 47 × 36.", steps=["47 × 6 = 282.", "47 × 30 = 1,410.", "282 + 1,410 = 1,692."],
+          point="36 is 30 and 6, so 47 × 36 is 47 × 30 plus 47 × 6.", ell="Frame: “47 times 36 is ___.”", tier2="Area model: 40 + 7 by 30 + 6.",
+          watch="Forgetting the 0 for 47 × 30. Response: “It is 30, not 3: 47 × 30 = 1,410.”", tools=[COL(47, 36)],
+          support=_S(["Build 47 × 6 with base 10: 4 tens, 7 ones, 6 times: 282.", "Then 47 × 30: 10 times bigger than 47 × 3: 1,410.", "Add the two parts."],
+                     ["Area model: 40 + 7 across, 30 + 6 down.", "1,200 + 210 + 240 + 42 = 1,692."], "“We split 36 into 30 and 6, then add the parts.”", [COL(47, 36)])),
+    _gd_s(intro="In this box we change 2 hours to minutes.", steps=["1 hour = 60 minutes.", "2 hours = 60 + 60.", "Write 120."],
+          point="Each hour is 60 minutes, so 2 hours is 2 groups of 60.", ell="Frame: “2 hours is ___ minutes.”", tier2="A clock: the minute hand goes round twice.",
+          watch="Writing 200 or 20. Response: “1 hour is 60 minutes, not 100.”", tools=[{"k": "convert", "pair": "h-min", "rows": [1, 2]}, {"k": "clock", "time": "1:00", "to": "3:00"}],
+          support=_S(["Turn the minute hand of a clock all the way round: 60 minutes.", "Turn it round again: 120."], ["Draw 2 bars of 60 minutes.", "60 + 60 = 120."],
+                     "“Each hour is 60 minutes.”", [{"k": "barmodel", "mode": "equal", "groups": 2, "each": 60, "total": "?", "unit": "minutes", "answer": 120}])),
+]
+for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g

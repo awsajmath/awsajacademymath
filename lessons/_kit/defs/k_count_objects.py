@@ -141,7 +141,10 @@ L["learn_guide"] = gd(intro="In this part we learn 3 words: count, total, last."
                       student="“The last number I said was 6, so there are 6 in total.” Rehearse: choral, partner, on your own.",
                       tier2="Line up real cubes. Touch and move each one as you count, so none is missed or counted twice.")
 
-OB = lambda kind, n: {"k": "objects", "kind": kind, "n": n}
+_KINDS = {"apple", "ball", "car", "teddy", "star", "flower", "fish", "cup", "spoon", "cube", "sock", "leaf"}
+_KMAP = {"bear": "teddy"}
+OB = lambda kind, n: ({"k": "objects", "kind": _KMAP.get(kind, kind), "n": n} if _KMAP.get(kind, kind) in _KINDS
+                      else {"k": "counters", "n": n, "label": f"Counters: {n} {kind}s"})
 TFR = lambda n: {"k": "tenframe", "count": n}
 CT = lambda n: {"k": "counters", "n": n}
 NT = lambda a, b: {"k": "numbertrack", "from": a, "to": b}
@@ -213,3 +216,95 @@ attach(L, {
           "Read the question aloud.", "Read aloud.", "Writing 10 from the look. Note it.", reveals="Counts the frame; a full-looking frame is not always 10."),
     ],
 })
+
+# ---- 26 Nov (qw7 b08): Visual / concrete support card on every problem, warm-up teacher wording and tools
+
+
+def S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def add_support(L, cards):
+    for sec, lst in cards.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, s in zip(L[sec], lst):
+            p["guide"] = gd(**{**p["guide"].kw, "support": s})
+
+
+def CO(n, what, kind, extra=None):
+    """count n objects: move each one, then draw dots on a ten frame"""
+    return S([f"Put {n} real {what} (or counters) in a line.", "Touch and move each one to the side as you say a number.", f"The last number is the total: {n}."],
+             [f"Draw a dot for each of the {n} {what} on a ten frame.", "Tick each dot as you count."],
+             f"“One touch, one number. The last number I said was {n}, so there are {n} in total.”", [OB(kind, n), TFR(n)] + (extra or []))
+
+
+L["exit"][0]["guide"] = gd(**{**L["exit"][0]["guide"].kw, "tools": [OB("crayon", 7)]})
+L["exit"][1]["guide"] = gd(**{**L["exit"][1]["guide"].kw, "tools": [TFR(9)]})
+add_support(L, {
+    "prereq": [
+        S(["Build cube towers of 6, 7 and 8 in a row.", "Build the next tower: 1 more cube. Count: 9."], ["Draw the track 6, 7, 8, ___.", "Hop on 1 box: 9."],
+          "“After 8 comes 9: 1 more.”", [{"k": "numbertrack", "from": 6, "to": 9, "hide": [9]}]),
+        S(["Put a counter on each dot.", "Move each counter off as you count: 1 to 5."], ["Draw the 5 dots.", "Tick each dot as you count."], "“One touch, one number: 5.”",
+          [{"k": "dotcards", "n": 5, "layout": "line"}, CT(5)]),
+        CO(4, "cubes", "cube"),
+    ],
+    "ido": [
+        CO(6, "cubes", "cube"),
+        S(["Put 4 apples or counters in a line.", "Count from the left: 1 to 4.", "Count again from the right: 1 to 4."], ["Draw 4 dots in a line.", "Number them from the left, then from the right."],
+          "“Each apple gets one number either way, so the total is the same: 4.”", [OB("apple", 4)]),
+    ],
+    "wedo": [
+        S(["Put 7 counters in a line.", "Count from 1: the first counter is 1.", "The last counter is 7."], ["Draw 7 dots.", "Write 1 under the first dot. Number them to 7."],
+          "“We start at 1, not 0. There are 7 apples, so Tiny is wrong.”", [OB("apple", 7), {"k": "numbertrack", "from": 0, "to": 10, "marker": 1}]),
+        S(["Put 9 counters on a ten frame.", "Count the top row: 1 to 5. Go on: 6 to 9.", "Point to the empty space: no counter, no number."], ["Draw a ten frame with 9 dots.", "Tick each dot as you count."],
+          "“We count the counters, not the spaces: 9.”", [TFR(9)]),
+        CO(8, "crayons", "crayon"),
+        S(["Put a toy car on 9 spaces of a ten frame.", "Count the cars: 1 to 9.", "Point to the empty space."], ["Draw the frame with 9 cars as dots.", "Tick each dot. 1 space has no dot."],
+          "“10 spaces, but only 9 cars. We count the cars: 9. Jo is wrong.”", [TFR(9), OB("car", 9)]),
+    ],
+    "youdo": [
+        CO(5, "balls", "ball"),
+        CO(7, "bears", "teddy"),
+        S(["Put 10 counters on a ten frame.", "Count the top row: 1 to 5. Go on: 6 to 10."], ["Draw a full ten frame.", "Tick each dot as you count."], "“Both rows are full: 10.”", [TFR(10)]),
+        CO(8, "frogs", "frog"),
+        S(["Put down 6 counters, saying a number for each.", "Stop at 6.", "Then draw them one at a time."], ["Draw a ten frame.", "Draw 1 dot for each number: 1 to 6. Stop."],
+          "“Say a number each time you draw. Stop at 6.”", [CT(6), TFR(6)]),
+        S(["Put counters on each star in group A, then B, then C.", "Count each group: 6, 7, 8."], ["Ring each group.", "Write how many under each ring."],
+          "“B has 7. Count every group, do not guess from the look.”", [OB("star", 7), TFR(7)]),
+        S(["Put a toy car in each space of a frame of 8.", "Count the cars: 1 to 8."], ["Draw 2 rows of 4 boxes with a dot in each.", "Tick each dot as you count: 8."],
+          "“The frame is full, but it has only 8 spaces. Count it: 8, not 10.”", [CT(8), OB("car", 8)]),
+    ],
+    "exit": [
+        CO(7, "crayons", "crayon"),
+        S(["Put 9 counters on a ten frame.", "Count the counters: 1 to 9."], ["Draw a frame with 9 dots.", "Tick each dot as you count."], "“1 space is empty, so it is 9, not 10.”", [TFR(9)]),
+    ],
+})
+
+L["warm4_guides"] = [
+    gd(intro="In this box we count 5 stars.", steps=["Touch each star once.", "Say 1 to 5.", "Write 5."],
+       point="The last number we say tells how many: 5.", ell="Frame: “There are 5 stars.”",
+       tier2="Put a counter on each star as you count.", watch="Counting a star twice. Response: “Touch each star once.”",
+       tools=[OB("star", 5)],
+       support=S(["Put 5 counters in a line.", "Move each one as you count: 1 to 5."], ["Draw 5 dots.", "Tick each dot as you count."],
+                 "“The last number tells how many: 5.”", [OB("star", 5), TFR(5)])),
+    gd(intro="In this box we count the corners of a triangle.", steps=["Touch each corner.", "Count: 1, 2, 3.", "Write 3."],
+       point="A corner is where 2 sides meet. A triangle has 3 corners.", ell="Frame: “A triangle has 3 corners.”",
+       tier2="Put a counter on each corner.", watch="Counting a corner twice. Response: “Start at the top. Go round once.”",
+       tools=[{"k": "shapes2d", "shape": "triangle", "show": ["vertices"]}],
+       support=S(["Hold a triangle block.", "Put a counter on each corner. Count: 3."], ["Draw a triangle.", "Dot each corner. Count the dots: 3."],
+                 "“3 sides meet at 3 corners.”", [{"k": "shapes2d", "shape": "triangle", "show": ["vertices"]}])),
+    gd(intro="In this box we count on from 17.", steps=["Say 17, 18, 19.", "Say the next number: 20.", "Write 20."],
+       point="After 19 the ones fill a new ten: 20.", ell="Frame: “17, 18, 19, 20.”",
+       tier2="Point along a number track.", watch="Writing 110 or 10. Response: “After 19 comes twenty.”",
+       tools=[NT(17, 20)],
+       support=S(["Fill 1 ten frame and put 9 on the next: 19.", "Add 1 more: both frames full, 20."], ["Draw the track 17, 18, 19, ___.", "Hop on 1 box: 20."],
+                 "“1 more than 19 makes 2 full tens: 20.”", [{"k": "numbertrack", "from": 17, "to": 20, "hide": [20]}, {"k": "tenframe", "count": 20, "frames": 2}])),
+    gd(intro="In this box we write the number for 2 tens and 3 ones.", steps=["Touch each rod: 10, 20.", "Count on the ones: 21, 22, 23.", "Write 23."],
+       point="A rod is 1 ten. Count the tens first, then count on the ones.", ell="Frame: “2 tens and 3 ones is 23.”",
+       tier2="Lay real rods and cubes on the picture.", watch="Writing 32. Response: “Tens first: 2 tens, then 3 ones: 23.”",
+       tools=[{"k": "bundles", "tens": 2, "ones": 3}],
+       support=S(["Put 2 tens rods and 3 cubes on the table.", "Touch the rods: 10, 20. Touch the cubes: 21, 22, 23."], ["Draw 2 long sticks and 3 dots.", "Write 10, 20 under the sticks. Count on."],
+                 "“2 tens is 20. 3 more ones make 23.”", [{"k": "bundles", "tens": 2, "ones": 3}, {"k": "pvchart", "cols": ["T", "O"], "digits": 23}])),
+]

@@ -8,3 +8,46 @@
 - [support] support cards on 20 problems + 4 warm4_guides; tools preloaded (pvchart digits, barmodel share, multchart, decimalgrid 10, coins, column, clock 3:45 to 4:20, fraction bar fifths, grid + equal bar 4 × 7)
 - answers recomputed (12; 10; 32; 1.2 0.12; 1.32 m; 1.32; 1.02; 2.15; 1.05; 0.6 0.06; 1.3; T F T; 2.1; 2.2; 3.2; 3.08; No 2.06; QR 1.95 QR 1.15; 2.44; 20.6): correct
 - audit 0 missing, check_layout 0 FAIL
+
+## G5_Divide_whole_by_unit_fraction
+- mode r7-additions-only; check_layout before edit: 0 FAIL (no layout changes made)
+- [practice-level] warm4 box 2: 2.5 + 1.75 (decimal addition, 5.NBT.B.7, G5) -> round 6,482 to the nearest hundred = 6,500 (G4 place value)
+- [practice-level] warm4 box 3: (12 − 4) ÷ 2 (parentheses, 5.OA.A.1, G5) -> minutes from 1:50 to 2:35 = 45 (G3/G4 time)
+- [repeat] warm4 box 4: 1,872 ÷ 8 (a second Multiply/Divide strand beside 7 × 6) -> perimeter of a 9 cm by 4 cm rectangle = 26 cm (measurement); strands, guide Rotate line and warm tier2 updated
+- [tools] exit problems had no Tools row -> grouping bar (3 ÷ 1/5, 4 ÷ 1/3 m) + fraction bars; wedo 4, youdo 5 to 8 and 10 got fraction bars with the wholes beside their bar models
+- [support] support cards on 22 problems + 4 warm4_guides; tools preloaded (fraction bars den/shaded/bars, number lines in the unit fraction with every hop, grouping bars total/each/answer, fraction lines 2 and 3, multchart, clock 1:50 to 2:35, number line 6,400 to 6,500, grid + part-whole bar 9 + 4 + 9 + 4)
+- answers recomputed (4; 3; 15; 6; 12; 10; 8; 9; 8; 10; 5; 8; 6; 12; 12; 15; 24; 5 ÷ 1/3; 16; 18; 15; 12): correct; fractions render stacked
+- audit 0 missing, check_layout 0 FAIL
+
+## G5_Factors
+- mode full; check_layout before edit: 0 FAIL
+- [omission] old design: no warm4, no student_intro, no Introduce line on any note -> yb25 upgrade in the def (up(): 4 warm-up boxes from the old rows, all G4 or lower: 4,306 / 7,766 / 3 − 1⅛ = 1⅞ / 1 L − 350 mL = 650 mL; student line; an Introduce line on all 20 notes; landscape boxes)
+- [wording-sped-ell] check C "Does 5 go into 20 with none left over?" ("goes into" is an avoided word) -> "Share 20 into 5 equal groups. Is any left over? Circle." (answer No: 20 ÷ 5 = 4; Check guide line updated); ido 1 "What are the factors of 6?" -> "Find the factors of 6."; wedo 3 "Is 4 a factor of 12? Use the stem." -> "Circle Yes or No: 4 is a factor of 12. Complete the sentence."; wedo 4 / youdo 5 "Do you agree?" / "Is Amir correct?" -> "Circle Yes or No. Explain."; youdo 6 (two questions) -> "List the factors of 64 and of 48. Circle the number with more factors."; youdo 8 "What is Eva's number?" -> "Find Eva's number."; exit 2 + "Circle Yes or No."
+- [teacher-notes] "goes into / go into" in 6 notes (wedo 3 watch, youdo 3 point/steps/watch, youdo 7 point/steps/tell/ell) -> "divides exactly" wording; "times table square" (7 places) -> "multiplication chart", read down the columns (two tier2 lines said rows)
+- [work-area] youdo 6 (list two factor sets, count, compare) -> multistep=True (grid paper beside it)
+- [layout-overflow] youdo 4 "Factors of 40: □ x 8" ran past the page edge after the upgrade -> boxes in two rows of 4
+- [tools] no problem had a Tools row -> factor pairs tool (n), arrays rows × cols, multiplication chart column, hundred square windows for 30 and 21 to 24, equal groups 20 ÷ 5
+- [support] support cards on 20 problems + 4 warm4_guides; tools preloaded (factorpairs n, array, multchart, hundred, equalgroups/share bar; warm-up pvchart 4,306, column 5,316 + 2,450, fraction bar eighths + number line 3 − 1⅛, jug 650 mL + number line 350 to 1,000)
+- answers recomputed (24; 3 × 4 etc; No 20 ÷ 5 = 4; 1 2 3 6; 1 2 3 6 9 18; 2 × 12 3 × 8 4 × 6; 2 × 10 4 × 5; 1 5 25; Yes 4 × 3; No; 2 and 8; 1 2 3 4 6 12; 5 15 3 30 2; 1 2 4 5 8 10 20 40; No 1 and 11; 7 and 10, 48; multiples; 23; 1 2 4 8 16 32; No): correct. No CCSS gaps listed. PNGs looked at (sheet, Extra Practice, slides).
+- audit 0 missing, check_layout 0 FAIL
+
+## G5_Find_pairs_of_values
+- mode r7-additions-only; check_layout before edit: 1 FAIL (p5 You Do 7 picture off center; round 7 owns layout, no layout changes made)
+- [practice-level] warm4 box 2: −3 + 8 (negative numbers, not before G6 CCSS) -> round 7,350 to the nearest thousand = 7,000 (G4 place value)
+- [practice-level] warm4 box 3: simplify 4 : 8 (ratio, G6) -> 2 kg = 2,000 g (G4 measurement)
+- [practice-level] warm4 box 4: the mean of 3, 5 and 7 (G6 statistics) -> missing angle in a right angle, 90 − 35 = 55° (G4 geometry); strands, guide Rotate line and warm tier2 updated
+- [tools] rule-table tools could not show the problems: rules "5 −", "4 −", "10 −", "12 − 3 ×", "7 − 2 ×", "× b + b", "× 2 + b" do not parse (opened as no rule or the wrong rule, e.g. a − 3) and exits had none -> a 2-row data table (row a fixed, row b tap-to-show with the answers) per problem, plus part-whole / bar models, factor pairs, number lines, coins QR 7
+- [support] support cards on 20 problems + 4 warm4_guides; tools preloaded (datatable pairs, partwhole cups, factorpairs n, arrays, number lines, coins; warm-up multchart 12 × 12, number line 7,000 to 8,000, convert kg-g, angle 90° split 35°)
+- answers recomputed (6; 7; 3 × 4; 5 4 3 2 1 0; 15 5 3 1; 0 1 2 3 4; 18 9 6; b); 4 3 2 1 0; 12 6 4; 7 3; a b d; T F T; 12 9 6 3 0; 5 3 1; False 18; 8 ... 0; 1 × 24 etc): correct
+- audit 0 missing, check_layout 1 FAIL (same as before the edit, round 7)
+
+## G5_Form_equations
+- mode r7-additions-only; check_layout before edit: 0 FAIL (no layout changes made)
+- [repeat] exit 1 "bar model a, a, a = 21: 3a = 21" was the same item as I Do 2; exit 2 "multiply by 2, add 5, answer 19" was I Do 3 with m for n -> exit 1 bar b × 5 = 35 (5b = 35), exit 2 "multiply by 4, add 3, answer 23" (4m + 3 = 23); notes and guide exit lines updated
+- [practice-level] warm4 box 2: 3n + 2 when n = 5 (substitution: today's algebra cluster) -> round 4,862 to the nearest hundred = 4,900 (G4)
+- [practice-level] warm4 box 3: "for every 2 red there are 3 blue" (ratio, G6) -> 3 m = 300 cm (G4 measurement); strands, guide Rotate line, warm tier2 updated
+- [fraction-slash] warm4 box 4: "Find 1/5 of 35" (slash in the box and slide) -> "Find ⅕ of 35" (stacked)
+- [tools] generic {"k": "balance"} (a weighing balance with objects, no values) on 7 problems and no tools on 5 -> part-whole bar models with the problem's parts and whole, rule tables × 2 + 5 / × 3 − 4 / × 4 + 3 / × 2 + 3, coins QR 18
+- [support] support cards on 20 problems + 4 warm4_guides; tools preloaded (part-whole bars, rule tables, equal bar 3 × 7, coins; warm-up multchart 12 × 6, number line 4,800 to 4,900, convert m-cm, share bar 35 ÷ 5)
+- answers recomputed (2x + 3; 3; 23; 2x + 3 = 11; 3a = 21; 2n + 5 = 19; 3x = 18; 2y + 4 = 20; False 3x; b); 4c = 12; x + 5 = 9; 4p = 32; a c; 3n − 4 = 11; 5p + 3 = 18; 2x + 6 = 30, 30 − 6 = 2x; True 3; 5b = 35; 4m + 3 = 23): correct
+- audit 0 missing, check_layout 0 FAIL

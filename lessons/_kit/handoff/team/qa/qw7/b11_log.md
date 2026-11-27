@@ -1,0 +1,42 @@
+# qw7 b11 log
+
+## PK_1_less
+- full review: every answer recomputed (warm 4 fingers, empty bucket, ball under, teddy; check 2, 4 buns fewer; I Do 4, 3; We Do 2, 2, 3, 0; You Do 2 left, 3, 5-4 and 3-2, 2 dots; exit 4 and 2), pictures match the counts, no slash fractions, no decimals, no money, US spelling; no CCSS test types listed for this id
+- [wording-sped-ell] You Do 1 to 4 "How to do it": one string "1. Count the balloons: 3. 2. Cross out 1. ..." showed on the slides split at every "3." / "1." (numbers lost: "Count the balloons:", "2. Cross out") -> steps as lists with the numbers kept
+- [teacher-notes] no problem had an Introduce line or tools -> intro sentence + pre-loaded tools on all 13 problems
+- [support] support cards on 13 problems + 4 warm4_guides; tools preloaded (tenframe 1 frame with 5/4/3/1, numbertrack 1 to 5 with marker and hidden answer, fingers, compare 5/4, objects 4 cubes / 4 cars, dotcards 5 and 3; warm: fingers 4, jug containers 0.8 and 0, position ball, objects teddy/ball)
+- practice level checked: warm-up and Extra Practice within PK (count to 5): no change
+- exit keeps 2 spoken questions (Guide D exit ticket, teacher-led, one child at a time): not changed
+- audit 0 missing, check_layout 0 FAIL
+
+## PK_1_more
+- [support] support cards on 13 problems + 4 warm4_guides; tools preloaded (tenframe 1 frame with 3/1/2/4, numbertrack 1 to 5 with marker and hidden next number, fingers, objects cubes / balls, dotcards 4; warm: dice 3, shapes2d circle/triangle/square, position ball, balance teddy vs bricks)
+- answers rechecked while writing the cards (4, 4; 4, 2; 3, 5, tower of 3, 4; 4 dates, 3, group of 4, 5 flowers; exit 4): no errors; existing problem tools already pre-loaded
+- practice level checked: warm-up count 3, triangle, in, heavier (PK): no change
+- audit 0 missing, check_layout 0 FAIL
+
+## PK_3_D_shapes_in_the_environment
+- r7 baseline check_layout: 2 FAIL (3/2 pages, renderer could not keep the cap) - r7 owns layout, no layout change
+- [support] support cards on 13 problems + 4 warm4_guides; tools preloaded (shapes3d with each problem's solids, faces / faces2d shown; objects ball; warm: numbertrack 1 to 10 marker 7 hide 8, unitmeasure ribbons 7 and 4, balance bricks vs leaf, patternmaker AB)
+- answers rechecked (cylinder, cube; tin, box; tin/drum and ball/orange; ball, hat, almost; ball+orange, drum, match, cuboid; exit): no errors
+- practice level checked: warm-up next number after 7, shorter ribbon, heavier, AB pattern (PK): no change
+- audit 0 missing, check_layout 2 FAIL (same as before, not worse)
+
+## PK_Add_more
+- [support] support cards on 13 problems + 4 warm4_guides; tools preloaded (tenframe with first + added count, numbertrack 0 to 10 with marker at the first number, fingers 7, counters, objects apples / balls; warm: tenframe 9, unitmeasure towers 4 and 7, two ten frames 10 + 3 and numbertrack 8 to 15, numbertrack 18 to 21 hide 21)
+- answers rechecked (6, 5; 7, 9; 8, 10, 4, 5; 8, 6, 9, 9; exit 7): no errors; problem tools already pre-loaded
+- practice level checked: warm-up count 9, taller tower, 13, after 20 (all taught earlier in PK4: Spring numbers beyond 10, Summer to 20 and beyond): no change
+- audit 0 missing, check_layout 0 FAIL
+
+## PK_Bonds_to_10_2_parts
+- [support] support cards on 13 problems + 4 warm4_guides; tools preloaded (partwhole whole 10 with the problem's parts or a "?" part with its answer, two-color dot cards in a ten frame layout with the parts, tenframe, fingers; warm: dice 5, objects leaf / flower for first and then, shapes2d square/triangle/circle, tenframe 9 + numbertrack marker 8)
+- answers rechecked (4 and 2, 10; 6 and 4, 8 and 2; 5 and 5, 7, 4, 9 and 1; 4 drawn, 2, 7-3 and 4-6, own bond; exit 2): no errors; problem tools already pre-loaded
+- practice level checked: warm-up dots 5, first/then, square, 8 and 1 more (PK, within 10): no change
+- exit keeps 2 spoken parts (Guide D exit, teacher-led): not changed
+- audit 0 missing, check_layout 0 FAIL
+
+## PK_Bonds_to_10_3_parts
+- [practice-level] warm-up box 4: "Count 5 and 5. Find how many altogether" (a bond to 10: today's own area, never in the warm-up) -> "Circle what comes next" car, ball, car, ball (patterns, last month; answer the car); warm note and Rotate line rebuilt by w4
+- [support] support cards on 13 problems + 4 warm4_guides; tools preloaded (partwhole whole 10 with the 3 parts, "?" part with its answer, tenframe, numbertrack marker 7, counters 10 in rows of 5; warm: dice 4, position, balance leaf vs teddy, patternmaker AB objects)
+- answers rechecked (4, 10; 4-5-1, 2-5-3; 3-3-4, 0-8-2, 2 blue, 3 dots; 10, 6-2-2, 4 blue, own; exit 6-3-1): no errors; problem tools already pre-loaded
+- audit 0 missing, check_layout 0 FAIL

@@ -13,6 +13,7 @@ from defs._yb70_geo import pie
 
 FR_T = lambda den, sh: {"k": "fractionbar", "den": den, "shaded": sh}
 GRID_T = {"k": "grid", "cols": 12, "rows": 8}
+SH = lambda total, groups, each: {"k": "barmodel", "mode": "share", "total": total, "groups": groups, "each": "?", "answer": each}
 TAB_T = lambda rows, data, cols=("Number",): {"k": "datatable", "cols": list(cols), "rows": rows, "data": data}
 NOTE = "Write the fraction. Then find that fraction of the total."
 
@@ -33,7 +34,7 @@ WARM4 = [
     calc("72 ÷ 8 =", "9", "Division", "fluency"),
     Wm(wq("Find 1/10 of 250.", None, "{B}"), "25", "1/10 of 250 = ___", "Fractions", "last week"),
     Wm(wq("Find the missing angle.", None, "130° + {B}° = 180°"), "50", "130° + ___° = 180°", "Angles", "last month"),
-    Wm(wq("Find the mean of 3, 5 and 7.", None, "{B}"), "5", "The mean of 3, 5 and 7 = ___", "Statistics", "last term"),
+    Wm(wq("A square has sides of 6 cm. Find the perimeter.", None, "{B} cm"), "24", "A square has sides of 6 cm. Find the perimeter.", "Perimeter", "last term"),
 ]
 
 L = dict(
@@ -104,7 +105,7 @@ L = dict(
     ],
 )
 L["student_intro"] = "In this lesson we will read pie charts. Each sector is a fraction of the total. We find that fraction of the total."
-finish_warm(L, WARM4, "Give a multiplication chart for box 1, a bar of 10 parts for box 2, a straight-line picture for box 3 and counters for box 4.")
+finish_warm(L, WARM4, "Give a multiplication chart for box 1, a bar of 10 parts for box 2, a straight-line picture for box 3 and a square drawn on grid paper for box 4.")
 
 L["guide_src"] = "Guide D · WRM Y6 · Spring · Block 6 · Step 3 · Read and interpret pie charts"
 L["guide_url"] = "https://drive.google.com/file/d/1cQe2ktKw3nJWuxYpJzujuJAfJ4448DNY/view"
@@ -113,7 +114,7 @@ L["guide"] = guide(
     dnm="a sector is a fraction, not a number of people. Bigger sector means more people ONLY when the totals are the same.",
     model="A pie chart with thin lines for equal parts and a key: count the parts, write the fraction, find the fraction of the total.",
     avoid="Comparing sector sizes across 2 charts with different totals; degrees (next step).",
-    strands=["division (fluency)", "fractions of amounts (last week)", "angles (last month)", "mean (last term)"],
+    strands=["division (fluency)", "fractions of amounts (last week)", "angles (last month)", "perimeter (last term)"],
     checks=["3/8 of 56 = 21.", "2 of 5 equal parts: 2/5.", "3/8 is less than half."],
     gate="if fraction of an amount is not secure (3/8 of 56), re-teach: divide by the bottom number, multiply by the top number.",
     vocab=[("pie chart", "a circle that shows all the data split into parts"), ("sector", "one part of a pie chart"), ("total", "all the data")],
@@ -176,7 +177,7 @@ attach(L, {
         N("In this problem we compare 2 charts.", "Both football sectors are 3/8, but 3/8 of 64 = 24 and 3/8 of 96 = 36. 24 is less, so False.",
           ["School A: 64 ÷ 8 × 3 = 24.", "School B: 96 ÷ 8 × 3 = 36.", "24 &lt; 36: False."], "Frame: “The totals are different, so ___.”",
           "Write each total above its chart.", "Saying True because the sectors match. Response: “Same fraction, different totals. Find the amounts.”",
-          tools=[TAB_T(["School A", "School B"], [["24"], ["36"]], ("Football",)), GRID_T]),
+          tools=[{"k": "datatable", "cols": ["Children", "Football"], "rows": ["School A", "School B"], "data": [["64", "?"], ["96", "?"]], "answers": ["24", "36"]}, SH(64, 8, 8), SH(96, 8, 12)]),
     ],
     "youdo": [
         N("In this problem we find the most popular.", "Banana has the biggest sector (half), so most children chose banana.", ["Find the biggest sector.", "Read the key.", "Circle a)."],
@@ -196,15 +197,15 @@ attach(L, {
           "Circling only one. Response: “ALL: check every sentence.”", tell="“Check every sentence. More than 1 can be true.”", tools=[FR_T(8, 4)]),
         N("In this problem we add 2 sectors and simplify.", "Fewer than 3 TVs is 1 TV or 2 TVs: 2 + 3 = 5 parts of 10 = 5/10 = 1/2.",
           ["1 TV: 2 parts. 2 TVs: 3 parts.", "5/10.", "Simplest form: 1/2."], "Pre-teach “fewer than 3”: 1 or 2. Frame: “5/10 = ___.”",
-          "Cover 3 TVs and 4 TVs with a hand.", "Including 3 TVs. Response: “Fewer than 3 means 1 or 2.”", tell="“Simplest form: divide top and bottom by the same number.”",
+          "Cover 3 TVs and 4 TVs with a hand.", "Including 3 TVs. Response: “Fewer than 3 means 1 or 2.”", tell="“Simplest form: divide the numerator and the denominator by the same number.”",
           tools=[FR_T(10, 5)]),
         N("In this problem we explain Mona's mistake.", "1/4 of 40 = 10 and 1/4 of 80 = 20. Same fraction, different totals, different amounts.",
           ["School A: 40 ÷ 4 = 10.", "School B: 80 ÷ 4 = 20.", "Circle No. Explain."], "Frame: “No, because the totals are different.”",
           "Write each total above its chart.", "Agreeing with Mona. Response: “Find the amounts first.”", tell="“Find each amount before you answer.”",
-          reveals="Reasons about different totals. Skip if overloaded.", tools=[GRID_T]),
+          reveals="Reasons about different totals. Skip if overloaded.", tools=[SH(40, 4, 10), SH(80, 4, 20)]),
         N("In this problem we work back from red.", "Red is 2 of 6 parts = 30, so 1 part = 15. Yellow is 3 parts: 45.", ["2 parts = 30.", "1 part = 30 ÷ 2 = 15.", "Yellow: 3 × 15 = 45."],
           "Frame: “1 part is ___, so yellow is ___.”", "Write 15 in each red part first.", "Answering 30 × 3. Response: “30 is 2 parts. Find 1 part.”",
-          tell="“Find 1 part first.”", reveals="Works back from a sector. Skip if overloaded.", tools=[FR_T(6, 2), GRID_T]),
+          tell="“Find 1 part first.”", reveals="Works back from a sector. Skip if overloaded.", tools=[FR_T(6, 2), SH(30, 2, 15)]),
     ],
     "exit": [
         N("In this problem we find a fraction of 100.", "1 TV is 3 of 5 parts: 100 ÷ 5 = 20, 20 × 3 = 60.", ["100 ÷ 5 = 20.", "20 × 3 = 60."],
@@ -214,3 +215,104 @@ attach(L, {
     ],
 })
 finish(L)
+
+
+# ---------- 26 Nov (qw7): visual / concrete support card on every problem + warm-up guides (def-only) ----------
+from lessons import _gd as _gd_s
+
+
+def _S(concrete, visual, say, tools, ideas=None, pt=None):
+    """pt: the problem's own tools (pre-loaded), added in front of the note when the note has none."""
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    if pt: d["_pt"] = pt
+    return d
+
+
+def _add_support(L, S):
+    for sec, lst in S.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, s in zip(L[sec], lst):
+            g = p.get("guide", "")
+            pt = s.pop("_pt", None)
+            top = _gd_s(tools=pt) if pt and "gtools" not in str(g) else ""
+            ng = type(g)(top + g + _gd_s(support=s))
+            if hasattr(g, "kw"): ng.kw = dict(g.kw, support=s)
+            p["guide"] = ng
+
+
+FL = lambda dens, marks: {"k": "fractionlines", "dens": dens, "marks": marks}
+_add_support(L, {
+    "prereq": [
+        _S(["Take 56 counters.", "Share them into 8 equal groups: 7 each.", "Take 3 groups: 21."], ["Draw a bar of 56 in 8 parts.", "Label each part 7. Shade 3: 21."],
+           "“The denominator shares 56 into 8. The numerator takes 3 parts.”", [SH(56, 8, 7), FR_T(8, 3)]),
+        _S(["Cut a paper circle into 5 equal parts.", "Color 2 parts blue.", "2 of 5 parts: 2/5."], ["Draw a bar of 5 parts. Shade 2.", "Count shaded parts over all parts."],
+           "“The circle is the whole. Count the equal parts.”", [FR_T(5, 2)]),
+        _S(["Fold a paper circle in half, then into 8.", "Lay 3 eighths on one half.", "They do not fill the half: less."], ["Fraction lines: 3/8 and 1/2.", "3/8 is before 4/8 = 1/2."],
+           "“Half is 4 of 8. 3 of 8 is less.”", [FL([2, 8], [{"den": 8, "num": 3}, {"den": 2, "num": 1}])]),
+    ],
+    "ido": [
+        _S(["Fold a paper circle in half and in quarters.", "Lay it over the chart.", "Football is more than the half. Swimming is less than a quarter."],
+           ["Draw a line across the pie through the center: half.", "Draw a second line: quarters. Compare each sector."], "“Compare each sector with a half and a quarter.”",
+           [FR_T(4, 2), FL([2, 4], [{"den": 2, "num": 1}, {"den": 4, "num": 1}])]),
+        _S(["Take 30 counters. Share them into 5 equal parts: 6 each.", "Blue is 3 parts: 18."], ["Bar of 30 in 5 parts of 6.", "Shade 3 parts: 18."],
+           "“Find 1 part first: 30 ÷ 5 = 6.”", [SH(30, 5, 6), FR_T(5, 3)]),
+        _S(["Take 56 counters. Share into 8 parts: 7 each.", "Mango is 4 parts, apple is 1 part: 5 parts.", "5 × 7 = 35."], ["Bar of 56 in 8 parts of 7.", "Shade 4 + 1 parts: 35."],
+           "“Mango or apple: add the parts, then find 5/8 of 56.”", [SH(56, 8, 7), FR_T(8, 5)]),
+    ],
+    "wedo": [
+        _S(["Cut a paper circle into 6 equal parts.", "Put 5 counters on the palm part.", "Put 5 on every part: 30."], ["Bar of 6 parts. Label 1 part 5.", "6 × 5 = 30."],
+           "“1 part is 5 trees. The whole is 6 parts.”", [{"k": "barmodel", "mode": "equal", "groups": 6, "each": 5, "total": "?", "unit": "trees", "answer": 30}, FR_T(6, 1)]),
+        _S(["Cut a paper circle into 8 parts.", "Take away the lemon part: 1.", "7 parts are left: 7/8."], ["Bar of 8 parts. Cross out 1.", "1 − 1/8 = 7/8."],
+           "“NOT lemon means all the other parts.”", [FR_T(8, 7)]),
+        _S(["Take 64 counters, share into 8: 8 each. 3 parts: 24.", "Take 96 counters, share into 8: 12 each. 3 parts: 36."], ["Two bars: 64 and 96, each in 8 parts.", "Shade 3 parts of each: 24 and 36."],
+           "“Same sector, different totals, different numbers.”", [SH(64, 8, 8), SH(96, 8, 12)]),
+    ],
+    "youdo": [
+        _S(["Cut the fruit chart out. Fold it to compare sectors.", "Banana covers 4 of 8 parts: the biggest."], ["Shade each fruit on a bar of 8.", "Banana has the most parts."],
+           "“The biggest sector is the most children.”", [FR_T(8, 4)]),
+        _S(["Count the equal parts of the pie: 8.", "Count the grapes parts: 2.", "2/8 = 1/4."], ["Bar of 8, shade 2.", "Ring the parts in 2s: 1 of 4."],
+           "“2 of 8 parts is the same as 1 quarter.”", [FR_T(8, 2), FL([4, 8], [{"den": 8, "num": 2}, {"den": 4, "num": 1}])]),
+        _S(["Fold a paper circle into quarters.", "Lay it over the chart.", "Apple (1 of 8) is smaller than 1 quarter (2 of 8)."], ["Fraction lines: 1/8 and 1/4.", "1/8 is less."],
+           "“A quarter is 2 of 8 parts. Apple is 1.”", [FL([4, 8], [{"den": 8, "num": 1}, {"den": 4, "num": 1}])]),
+        _S(["1,200 people: share into 10 equal parts of 120.", "2 TVs is 3 parts: 3 × 120 = 360."], ["Bar of 1,200 in 10 parts of 120.", "Shade 3 parts: 360."],
+           "“Find 1 part first: 1,200 ÷ 10 = 120.”", [SH(1200, 10, 120), FR_T(10, 3)]),
+        _S(["Take 40 counters. Share into 8 parts: 5 each.", "Walk 4 parts = 20. Bus 2 parts = 10. Car 1 part, bike 1 part."], ["Bar of 40 in 8 parts of 5.", "Label walk, bus, car, bike."],
+           "“Find 1 part. Then check every sentence.”", [SH(40, 8, 5), {"k": "datatable", "cols": ["Children"], "rows": ["walk", "bus", "car", "bike"], "data": [["?"], ["?"], ["?"], ["?"]], "answers": ["20", "10", "5", "5"]}]),
+        _S(["Cut a paper circle into 10 parts.", "Keep 1 TV (2 parts) and 2 TVs (3 parts): 5 parts.", "5 of 10 = 1 half."], ["Bar of 10, shade 5.", "5/10 = 1/2."],
+           "“Fewer than 3 TVs means 1 TV or 2 TVs.”", [FR_T(10, 5), FL([2, 10], [{"den": 10, "num": 5}, {"den": 2, "num": 1}])]),
+        _S(["Take 40 counters: share into 4. Bus is 1 part: 10.", "Take 80 counters: share into 4. Bus is 1 part: 20."], ["Two bars of 4 parts: 40 and 80.", "1 part: 10 and 20."],
+           "“The sectors look the same, but the totals are different.”", [SH(40, 4, 10), SH(80, 4, 20)]),
+        _S(["Red is 2 parts of 6 and is 30 counters: 1 part is 15.", "Yellow is 3 parts: 3 × 15 = 45."], ["Bar of 6 parts. Label 2 red parts 30.", "1 part is 15. 3 yellow parts: 45."],
+           "“Work back to 1 part. Then count the yellow parts.”", [SH(30, 2, 15), {"k": "barmodel", "mode": "equal", "groups": 3, "each": 15, "total": "?", "unit": "counters", "answer": 45}]),
+    ],
+    "exit": [
+        _S(["Take 100 counters. Share into 5 parts: 20 each.", "1 TV is 3 parts: 60."], ["Bar of 100 in 5 parts of 20.", "Shade 3: 60."], "“Find 1 part: 100 ÷ 5.”",
+           [SH(100, 5, 20), FR_T(5, 3)], pt=[SH(100, 5, 20), FR_T(5, 3)]),
+        _S(["Share 64 into 8: 8 each. 3 parts: 24.", "Share 96 into 8: 12 each. 3 parts: 36."], ["Two bars, 8 parts each.", "Compare 24 and 36."], "“Find each amount. Then compare.”",
+           [SH(64, 8, 8), SH(96, 8, 12)], pt=[SH(64, 8, 8), SH(96, 8, 12)]),
+    ],
+})
+
+L["warm4_guides"] = [
+    gd(intro="In this box we divide 72 by 8.", steps=["Think: 8 × ? = 72.", "8 × 9 = 72.", "Write 9."],
+       point="Division undoes multiplication: 72 shared into 8 groups is 9 each.", ell="Frame: “72 divided by 8 is ___.”", tier2="Multiplication chart: column 8, find 72.",
+       watch="Writing 8 or 7. Response: “Count in 8s to 72.”", tools=[{"k": "multchart", "col": 8, "hit": [9, 8]}, SH(72, 8, 9)],
+       support=_S(["Take 72 counters.", "Make rows of 8.", "Count the rows: 9."], ["Array with rows of 8.", "Count in 8s: 8, 16 ... 72."], "“How many 8s make 72?”", [{"k": "array", "rows": 9, "cols": 8, "showTotal": True}])),
+    gd(intro="In this box we find 1/10 of 250.", steps=["Share 250 into 10 equal parts.", "250 ÷ 10 = 25.", "Write 25."],
+       point="1/10 means 1 of 10 equal parts.", ell="Frame: “1 tenth of 250 is ___.”", tier2="A bar of 10 parts.",
+       watch="Writing 2,500 (× 10). Response: “A tenth is smaller than the whole.”", tools=[SH(250, 10, 25), FR_T(10, 1)],
+       support=_S(["Show 250 with 2 hundreds and 5 tens.", "Share them into 10 groups: exchange each hundred for 10 tens.", "25 tens shared by 10: 2 tens and 5 ones each."],
+                  ["Bar of 250 in 10 parts.", "Each part is 25."], "“1 of 10 equal parts.”", [SH(250, 10, 25), {"k": "pvchart", "cols": ["H", "T", "O"], "digits": 250}])),
+    gd(intro="In this box we find the missing angle on a straight line.", steps=["Angles on a straight line add to 180°.", "180 − 130 = 50.", "Write 50."],
+       point="A straight line is a half turn: 180°. The two angles share it.", ell="Frame: “130° and ___° make 180°.”", tier2="Bar model: 180 split into 130 and ?.",
+       watch="Writing 230 (adding). Response: “The two angles together make 180°.”", tools=[{"k": "angle", "deg": 180, "split": 130}, {"k": "barmodel", "mode": "partwhole", "whole": 180, "parts": [130, "?"], "answer": 50}],
+       support=_S(["Lay 2 rulers in a straight line.", "Open a paper angle of 130° on it.", "Measure the angle that is left: 50°."], ["Bar model: whole 180, parts 130 and ?.", "180 − 130 = 50."],
+                  "“A straight line is 180°.”", [{"k": "protractor", "deg": 180, "split": 130, "protractor": True}])),
+    gd(intro="In this box we find the perimeter of a square with sides of 6 cm.", steps=["A square has 4 equal sides.", "6 + 6 + 6 + 6 = 24.", "Write 24 cm."],
+       point="Perimeter is the distance all around: 4 sides of 6 cm.", ell="Frame: “The perimeter is ___ cm.”", tier2="Draw the square on grid paper.",
+       watch="Writing 36 (the area). Response: “Perimeter: walk around the outside.”", tools=[{"k": "barmodel", "mode": "equal", "groups": 4, "each": 6, "total": "?", "unit": "cm", "answer": 24}, {"k": "shapes2d", "shape": "square", "show": ["sides"]}],
+       support=_S(["Lay 4 strips of 6 cm around a square.", "Lay them in a line and measure: 24 cm."], ["Draw the square on grid paper.", "Count the sides: 6, 12, 18, 24."],
+                  "“Perimeter adds all 4 sides.”", [{"k": "grid", "cols": 6, "rows": 6}, {"k": "ruler", "unit": "cm", "length": 30, "start": 0, "end": 24}])),
+]
+for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g

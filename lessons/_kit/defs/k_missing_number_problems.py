@@ -258,3 +258,92 @@ from defs._kcap import pics_only as _pics_only, remove as _remove, wide_sents as
 _pics_only(L)
 _remove(L, "ido", [1])            # K cap: the part-whole model is shown in Learn and practised in We Do 2
 _remove(L, "youdo", [1, 4, 7])    # K cap: a second part-whole, 10 − ___ = 7 and a second true or false (as We Do 3)
+
+
+# ---- 26 Nov (qw7): Visual / concrete support card on every problem, warm-up teacher wording and tools
+def S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def add_support(L, cards):
+    for sec, lst in cards.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, s in zip(L[sec], lst):
+            p["guide"] = str(p["guide"]) + _gd(support=s)
+
+
+def PART(w, a, b):
+    """the missing part b of whole w with known part a, the hands-on and picture way."""
+    return S([f"Count {w} counters into the whole of a part-whole mat.", f"Move {a} into one part.", f"Move the rest into the other part. Count them: {b}."],
+             [f"Draw the model: {w} on top, {a} below.", f"Draw {w} dots. Cross out {a}. Count the rest: {b}."],
+             f"“If {w} is the whole and {a} is a part, then the other part must be {b}.”", [PW(w, a, "?", b), CT(w)])
+
+
+add_support(L, {
+    "prereq": [
+        S(["Build a tower of 6 cubes.", "Take 1 cube off.", "Count what is left: 5."], ["Draw a track 4 to 7.", "Ring 6. Hop back 1: 5."], "“1 less is the number before: 5.”",
+          [{"k": "numbertrack", "from": 4, "to": 7, "marker": 6}, {"k": "tenframe", "count": 6}]),
+        S(["Put 4 red and 2 yellow counters in a row.", "Push them together.", "Count all: 6."], ["Draw 4 dots and 2 dots.", "Count all: 6."], "“4 and 2 make 6 altogether.”",
+          [PW("?", 4, 2, 6), CT(6)]),
+        S(["Put 3 counters and 4 counters on the parts of a mat.", "Push them into the whole.", "Count: 7. 7 is the biggest."], ["Draw the model: 3 and 4 below.", "Write 7 in the whole."],
+          "“The whole is all of it: 3 and 4 make 7.”", [PW("?", 3, 4, 7), CT(7)]),
+    ],
+    "ido": [
+        S(["Put 8 counters for the birds.", "Take some away until 6 are left.", "Count the ones you took: 2."], ["Draw 8 birds as dots.", "Cross out dots until 6 are left. Count the crossed ones: 2."],
+          "“8 is the whole, 6 are left, so 2 flew away.”", [PW(8, 6, "?", 2), CT(8)]),
+        S(["Put a counter on 3 on a floor number line.", "Hop it to 9. Count the hops: 6."], ["Draw a number line 0 to 10.", "Draw jumps from 3 to 9. Count them: 6."],
+          "“The jumps from 3 to 9 are the missing part: 6.”", [NLF(3, 6), PW(9, 3, "?", 6)]),
+    ],
+    "wedo": [
+        S(["Put 3 counters for the frogs.", "Add counters one at a time, counting on: 4, 5, 6, 7, 8.", "Count the new counters: 5."], ["Draw 3 dots.", "Draw more dots to 8. Count the new ones: 5."],
+          "“3 and 5 more make 8. 5 frogs jumped in.”", [PW(8, 3, "?", 5), {"k": "tenframe", "count": 8}]),
+        PART(9, 5, 4),
+        S(["Count 9 counters into the whole.", "Move 5 into one part. 4 are left.", "Try to find 14 counters in 9: you can not."], ["Draw 9 dots. Ring 5. Count the rest: 4."],
+          "“A part is never bigger than the whole. The part is 4, not 14.”", [PW(9, 5, "?", 4), CT(9)]),
+        S(["Count 8 counters: Tiny gets 8.", "Take away the 3 Tiny added.", "Count the rest: 5."], ["Draw 8 dots.", "Cross out 3. Count the rest: 5."],
+          "“8 is the whole and 3 is a part, so Tiny's number is 5.”", [PW(8, "?", 3, 5), CT(8)]),
+    ],
+    "youdo": [
+        PART(5, 3, 2),
+        S(["Put 6 counters for the apples.", "Take some away until 4 are left.", "Count the ones you took: 2."], ["Draw 6 dots.", "Cross out dots until 4 are left. Count the crossed ones: 2."],
+          "“6 is the whole, 4 are left, so 2 were eaten.”", [PW(6, 4, "?", 2), CT(6)]),
+        S(["Put a counter on 4 on a floor number line.", "Hop it to 10. Count the hops: 6."], ["Draw a number line 0 to 10.", "Draw jumps from 4 to 10. Count them: 6."],
+          "“The jumps from 4 to 10 are the missing part: 6.”", [NLF(4, 6), {"k": "tenframe", "count": 4}]),
+        S(["Put 2 counters and 5 counters on the parts of a mat.", "Push them into the whole: 7.", "Take 2 away again: 5 are left."], ["Draw 2 dots and 5 dots.", "Count all: 7. Write 7 − 2 = 5."],
+          "“The box is the whole. 2 and 5 make 7.”", [PW("?", 2, 5, 7), NLB(7, 2)]),
+        S(["Put 8 counters on a ten frame.", "Fill the frame: count the counters you add.", "2 more make 10."], ["Draw a ten frame with 8 dots.", "Count the empty squares: 2."],
+          "“10 is the whole and 8 is a part, so Kim's number is 2.”", [PW(10, "?", 8, 2), {"k": "tenframe", "count": 8}]),
+    ],
+    "exit": [
+        S(["Put a counter on 2 on a floor number line.", "Hop it to 9. Count the hops: 7."], ["Draw a number line 0 to 10.", "Draw jumps from 2 to 9. Count them: 7."],
+          "“The jumps from 2 to 9 are the missing part: 7.”", [NLF(2, 7)]),
+        S(["Put 9 counters for the birds.", "Take some away until 7 are left.", "Count the ones you took: 2."], ["Draw 9 dots.", "Cross out dots until 7 are left. Count the crossed ones: 2."],
+          "“9 is the whole, 7 are left, so 2 flew away.”", [PW(9, 7, "?", 2), CT(9)]),
+    ],
+})
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we count.", steps=["Touch each one once.", "Say one number for each.", "Write the last number: 8."],
+        point="The last number we say tells how many: 8.", ell="Frame: “There are 8.”", tier2="Put a counter on each one as you count.",
+        watch="Counting one twice. Response: “Touch each one once.”", tools=[{"k": "tenframe", "count": 8}],
+        support=S(["Put 8 counters in a line.", "Move each one as you count: 1 to 8."], ["Draw 8 dots.", "Tick each dot as you count."],
+                  "“The last number tells how many: 8.”", [{"k": "tenframe", "count": 8}, CT(8)])),
+    _gd(intro="In this box we find the longer line.", steps=["Look at the left ends: they line up.", "Look at the right ends.", "Circle the one that goes further."],
+        point="When the ends line up, the longer line goes further at the other end.", ell="Frame: “The top line is longer.”",
+        tier2="Lay a pencil along each line.", watch="Choosing the lower one. Response: “Look at the ends.”",
+        tools=[{"k": "unitmeasure", "mode": "length", "items": [{"name": "top line", "len": 9, "color": "red"}, {"name": "bottom line", "len": 5, "color": "blue"}], "unit": "cubes"}],
+        support=S(["Cut 2 paper strips like the lines.", "Line up the left ends.", "Touch the end that sticks out: longer."], ["Draw 2 lines from one start line.", "Ring the one that goes further."],
+                  "“Line up the ends. The longer one goes further.”", [{"k": "unitmeasure", "mode": "length", "items": [{"name": "top line", "len": 9, "color": "red"}, {"name": "bottom line", "len": 5, "color": "blue"}], "unit": "cubes", "units": True}])),
+    _gd(intro="In this box we count in 10s.", steps=["Say 40, 50, 60.", "Say the next ten.", "Write 70."],
+        point="Counting in 10s adds 1 ten each time: 6 tens, then 7 tens.", ell="Frame: “40, 50, 60, 70.”", tier2="Count bundles of 10 straws: 4, 5, 6, 7 bundles.",
+        watch="Writing 61. Response: “We count in 10s, not 1s.”", tools=[{"k": "hundred", "multiples": 10, "shade": [40, 50, 60]}],
+        support=S(["Lay out 4 bundles of 10 straws: say 40.", "Add a bundle each time: 50, 60.", "Add 1 more bundle: 70."], ["Point down the last column of the hundred square: 40, 50, 60.", "The next one: 70."],
+                  "“1 more ten each time: 70.”", [{"k": "bundles", "tens": 7, "ones": 0}, {"k": "hundred", "multiples": 10}])),
+    _gd(intro="In this box we read a number line to 100.", steps=["Find the tens on the line: 10, 20, 30 …", "Find where the arrow points.", "Write 90."],
+        point="Each big step on the line is 10. The arrow is on 9 tens: 90.", ell="Frame: “The arrow is on 90.”", tier2="Count the tens along the line with a finger.",
+        watch="Writing 9. Response: “Each step is 10. Count in 10s.”", tools=[{"k": "numberline", "from": 0, "to": 100, "step": 10, "labels": "ends", "marks": [{"at": 90, "show": "?"}]}],
+        support=S(["Lay 10 bundles of 10 straws in a line.", "Count in 10s to the 9th bundle: 90."], ["Draw a line with 10 jumps of 10.", "Write 10, 20, 30 … under the jumps to 90."],
+                  "“9 jumps of 10 is 90.”", [{"k": "numberline", "from": 0, "to": 100, "step": 10, "labels": "all", "marks": [90]}, {"k": "bundles", "tens": 9, "ones": 0}])),
+]
