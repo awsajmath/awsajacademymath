@@ -20,11 +20,7 @@ WARM4 = [
     calc("6 × 7 =", "42", "Multiplication facts", "fluency"),
     calc("72 ÷ 8 =", "9", "Division facts", "last week"),
     Wm(big("A rectangle is 5 cm long and 3 cm wide.") + big("Perimeter = {B} cm"), "16", "Perimeter of a 5 cm by 3 cm rectangle?", "Perimeter", "last month"),
-<<<<<<< HEAD
-    Wm(big("Write QR 4 and 35 dh in dirhams.") + big("{B} dh"), "435 dh", "QR 4 and 35 dh = ___ dh", "Money", "last term"),
-=======
     Wm(big("35 dh + 50 dh =") + big("{B} dh"), "85", "35 dh + 50 dh = ___ dh", "Money", "last term"),
->>>>>>> origin/qw4
 ]
 
 L = dict(
@@ -103,11 +99,7 @@ L["guide"] = guide(
     dnm="move across first, then up or down. Count the jumps, not the lines. Left or right changes the first number; up or down changes the second.",
     model="A first-quadrant grid with the move drawn in red from the point: across, then up or down. Tracing paper to slide a shape.",
     avoid="Negative coordinates; turning or flipping the shape; describing the move as one diagonal step.",
-<<<<<<< HEAD
-    strands=["multiplication facts (fluency)", "division facts (last week)", "perimeter (last month)", "money in dirhams (last term)"],
-=======
     strands=["multiplication facts (fluency)", "division facts (last week)", "perimeter (last month)", "money (last term)"],
->>>>>>> origin/qw4
     checks=["Reads (4, 3) on a grid.", "Counts 5 squares from A to B.", "Knows translate means slide."],
     gate="if reading or plotting coordinates is shaky, stay on the check: across first, then up. Then move point A down 3 on a grid.",
     vocab=[("translate", "slide: no turn, no flip"), ("coordinates", "(across, up)"), ("vertex", "a corner point")],

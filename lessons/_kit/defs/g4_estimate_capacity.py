@@ -70,7 +70,7 @@ L = dict(
     ],
     exit=[
         dict(wide=True, prompt="A 500 mL carton fills a glass to half full. Estimate the capacity of the glass.", work=fr("about {B} mL"), a="1,000 mL (1 L)"),
-        dict(wide=True, prompt="A jug is half full with 200 mL inside. Estimate its capacity.", work=fr("about {B} mL"), a="400 mL"),
+        dict(wide=True, prompt="A bottle is a quarter full with 150 mL inside. Estimate its capacity.", work=fr("about {B} mL"), a="600 mL"),
     ],
 )
 L["student_intro"] = "In this lesson we will estimate capacity. We look at how full a container is, then think about full."
@@ -96,7 +96,7 @@ L["guide"] = guide(
     stuck="Use real containers and a measuring jug: pour, mark half, fill to the top.",
     indep="Check every student's first ★ problem within 2 minutes. Real containers and a jug on a side table.",
     skip="Protect: half full and reading the jug (★). Leave the word problem and Explain until volume and capacity are clear.",
-    exits=["About 1,000 mL. Shows: scales half to full with a benchmark.", "About 400 mL. Shows: volume is not capacity."],
+    exits=["About 1,000 mL. Shows: scales half to full with a benchmark.", "About 600 mL (a quarter full, 150 mL inside). Shows: volume is not capacity."],
     show="Show the WR True / False: “Same water inside, so B has the greater capacity.” “True or false? How do you know?” (True: A is nearly full, B is under half full.)",
     stems="“It is ___ full.” “___ mL is inside.” “The capacity is about ___ mL.”",
     support="Real containers, a 1 L bottle, a 250 mL cup, a measuring jug, water or rice.",
@@ -111,7 +111,7 @@ L["learn_guide"] = gd(intro="In this part we learn 3 words: capacity, volume, es
 attach(L, {
     "prereq": [
         N("In this problem we recall a fact.", "1 L = 1,000 mL.", ["1,000 mL fill 1 L.", "Circle 1,000."], "Frame: “1 L = ___ mL.”", "A 1 L bottle.",
-          "Circling 100. Response: “1,000 mL make 1 L.”", stuck="Gate: if this is not secure, pour 1 L into 4 cups of 250 mL first.", tools=[CONV_T("l-ml")]),
+          "Circling 100. Response: “1,000 mL make 1 L.”", stuck="Gate: if this is not secure, pour 1 L into 4 cups of 250 mL first.", tools=[{"k": "convert", "pair": "l-ml", "rows": [1, 2, 3]}]),
         N("In this problem we halve 1,000.", "Half of 1,000 is 500.", ["1,000 ÷ 2 = 500."], "Frame: “Half of 1,000 is ___.”", "Count in 100s to 1,000.",
           "Writing 50. Response: “Half of 10 hundreds.”", tools=[BAR_T(1000, 2, 500)]),
         N("In this problem we multiply.", "4 × 250 = 1,000: 4 cups make 1 L.", ["250, 500, 750, 1,000."], "Frame: “250 × 4 = ___.”", "Count in 250s.",
@@ -162,8 +162,101 @@ attach(L, {
     ],
     "exit": [
         N("In this problem we use a carton.", "500 mL fills half, so full is about 1,000 mL.", ["Half: double it."], "Read the question aloud.", "Read aloud; no prompting.",
-          "Writing 500. Note it.", reveals="Scales half to full."),
-        N("In this problem we estimate a jug.", "About 400 mL.", ["Half: double it."], "Read the question aloud.", "Read aloud.",
-          "Writing 200. Note it.", reveals="Volume is not capacity."),
+          "Writing 500. Note it.", reveals="Scales half to full.", tools=[JUG_T(500, 1000, 100)]),
+        N("In this problem we estimate a bottle.", "4 quarters make full: 4 × 150 = 600 mL.", ["A quarter full: 150 mL.", "4 quarters: 4 × 150 = 600."], "Read the question aloud.", "Read aloud.",
+          "Writing 150 or 300. Note it.", reveals="Volume is not capacity; scales a quarter to full.", tools=[JUG_T(150, 600, 50), BAR_T(600, 4, 150)]),
     ],
 })
+
+
+# ---- 26 Nov additions (qw7): visual / concrete support card on every problem, warm-up guides, tools pre-loaded
+def _sup(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _add_support(L, sup):
+    for sec, lst in sup.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, s in zip(L[sec], lst):
+            kw = dict(getattr(p.get("guide"), "kw", {}) or {})
+            assert kw, sec
+            kw["support"] = s
+            p["guide"] = gd(**kw)
+
+
+def _scale(frac, parts, inside, cont_):
+    full = parts * inside
+    return _sup([f"Pour {inside} mL of water into a clear {cont_}: it is {frac} full.", f"Pour {inside} mL more, {parts - 1} more time{'s' if parts > 2 else ''}, until it is full.", f"Count: {' + '.join([str(inside)] * parts)} = {full} mL."],
+                [f"Draw the {cont_}. Split it into {parts} equal parts with lines.", f"Write {inside} mL in each part. {parts} × {inside} = {full}."],
+                f"“It is {frac} full. {parts} {'halves' if parts == 2 else 'quarters'} make it full: about {full} mL.”",
+                [JUG_T(inside, full, 50 if full <= 600 else 100), BAR_T(full, parts, inside)])
+
+
+_add_support(L, {
+    "prereq": [
+        _sup(["Pour a 1 L bottle into a measuring jug.", "Read the jug: 1,000 mL."], ["Draw a 1 L bottle next to a jug marked 0 to 1,000 mL."], "“1 L is 1,000 mL.”",
+             [JUG_T(1000), {"k": "convert", "pair": "l-ml", "rows": [1, 2, 3]}]),
+        _sup(["Pour 1,000 mL into 2 equal cups.", "Each cup has 500 mL."], ["Bar of 1,000 split into 2 equal parts: 500 each."], "“Half of 10 hundreds is 5 hundreds.”", [BAR_T(1000, 2, 500)]),
+        _sup(["Pour 4 cups of 250 mL into a jug.", "Read the jug: 250, 500, 750, 1,000."], ["Bar of 4 parts, 250 each: 1,000."], "“4 cups of 250 mL make 1 L.”", [BAR_T(1000, 4, 250), JUG_T(1000, 1000, 250)]),
+    ],
+    "ido": [
+        _scale("half", 2, 200, "glass"),
+        _sup(["Fill a 250 mL cup 4 times and pour each into a bottle.", "Count: 250, 500, 750, 1,000 mL."], ["Draw 4 cups beside the bottle: 4 × 250 = 1,000 mL = 1 L."],
+             "“4 cups fill the bottle: about 1 L.”", [JUG_T(1000, 1000, 250), BAR_T(1000, 4, 250)]),
+    ],
+    "wedo": [
+        _scale("a quarter", 4, 100, "jug"),
+        _sup(["Pour the same water (300 mL) into a small glass and a big bucket.", "The glass is nearly full; the bucket is not. The bucket can hold more."],
+             ["Draw both with the same water level marked. Shade the empty space: B has more space."], "“Same water inside. The one with more empty space holds more when full.”", [JUG_T(300)]),
+        _sup(["Fill a spoon with water and pour it into a measuring jug: a tiny amount, about 5 mL.", "500 mL would be half a bottle."], ["Draw a spoon, a cup and a bottle in order of size."],
+             "“A spoon holds a tiny amount: about 5 mL.”", [JUG_T(5, 100, 10)]),
+    ],
+    "youdo": [
+        _scale("half", 2, 300, "bottle"),
+        _sup(["Fill a 1,000 mL jug to 600 mL. Read the water: 600 mL (volume).", "Fill it to the top: 1,000 mL (capacity)."], ["Draw the jug. Shade to 600. Mark the top 1,000."],
+             "“Volume is inside now. Capacity is when it is full.”", [JUG_T(600)]),
+        _sup(["Fill a bucket with 1 L bottles: about 10 bottles.", "So a bucket holds about 10 L."], ["Draw a bucket and 10 bottles beside it."], "“Think of 1 L bottles.”",
+             [{"k": "convert", "pair": "l-ml", "rows": [1, 10]}]),
+        _scale("a quarter", 4, 250, "tank"),
+        _sup(["Fill a jug halfway: that is the volume, not the capacity.", "Fill it to the top: now volume = capacity.", "Pour 1 L into a jug: 1,000 mL."], ["Word cards: volume = inside now, capacity = when full."],
+             "“Check each sentence with the jug.”", [JUG_T(1000)]),
+        _sup(["Fill a spoon, a cup and a bucket. Which needs the most water?", "Line them up: spoon, cup, bucket."], ["Draw them small to big: 5 mL, 250 mL, 10 L."],
+             "“Picture each one full.”", [JUG_T(250)]),
+        _sup(["Fill a 1 L bottle. Pour out 3 glasses of 200 mL.", "Measure what is left: 400 mL."], ["Bar: 1,000 mL. Parts: 200, 200, 200 and ?.", "1,000 − 600 = 400."],
+             "“Change 1 L to 1,000 mL first.”", [{"k": "barmodel", "mode": "partwhole", "whole": 1000, "parts": [200, 200, 200, "?"], "unit": "mL", "answer": 400}]),
+        _scale("half", 2, 200, "jug"),
+    ],
+    "exit": [
+        _scale("half", 2, 500, "glass"),
+        _scale("a quarter", 4, 150, "bottle"),
+    ],
+})
+
+L["warm4_guides"] = [
+    gd(intro="In this box we multiply 9 × 6.", steps=["Find 10 × 6 = 60.", "Take away 1 group of 6.", "60 − 6 = 54."],
+       point="9 × 6 is 9 groups of 6: 10 groups of 6 is 60, and 1 group less is 54.", ell="Frame: “9 groups of 6 is 54.”",
+       tier2="Multiplication chart: column 6, down to row 9.", watch="Writing 48 or 56. Response: “9 groups of 6.”", tools=[{"k": "multchart", "col": 6, "hit": [9, 6]}],
+       support=_sup(["Make 9 rows of 6 counters.", "Count 5 rows: 30. Add 4 rows: 24. 54."], ["Draw a 9 by 6 array. Split after 5 rows: 30 + 24."], "“9 sixes: 5 sixes and 4 sixes.”",
+                    [{"k": "array", "rows": 9, "cols": 6, "split": 5, "showTotal": True}])),
+    gd(intro="In this box we convert 3 gallons to quarts.", steps=["1 gallon = 4 quarts.", "3 × 4 = 12.", "Write 12."],
+       point="Each gallon is 4 quarts, so 3 gallons is 3 groups of 4 quarts: 12.", ell="Frame: “3 gallons = 12 quarts.”",
+       tier2="Draw 3 jugs with 4 quarts under each.", watch="Writing 7 (adding). Response: “3 groups of 4.”",
+       tools=[{"k": "convert", "pair": "gal-qt", "rows": [1, 2, 3]}],
+       support=_sup(["Put 4 quart cards under each of 3 gallon cards.", "Count: 4, 8, 12."], ["Bar: 3 parts of 4 quarts. 3 × 4 = 12."], "“Each gallon is 4 quarts.”",
+                    [{"k": "barmodel", "mode": "equal", "groups": 3, "each": 4, "total": "?", "unit": "quarts", "answer": 12}])),
+    gd(intro="In this box we convert 2 km to meters.", steps=["1 km = 1,000 m.", "2 × 1,000 = 2,000.", "Circle c)."],
+       point="Kilo means 1,000, so each km is 1,000 m and 2 km is 2,000 m.", ell="Frame: “2 km = 2,000 m.”",
+       tier2="Count in 1,000s: 1,000, 2,000.", watch="Circling 200. Response: “1 km is 1,000 m.”",
+       tools=[{"k": "convert", "pair": "km-m", "rows": [1, 2]}],
+       support=_sup(["Count 1,000 steps of 1 m as 1 km (or 10 laps of a 100 m track).", "Do it twice: 2,000 m."], ["Bar: 2 parts of 1,000 m."], "“Each km is 1,000 m.”",
+                    [{"k": "barmodel", "mode": "equal", "groups": 2, "each": 1000, "total": "?", "unit": "m", "answer": 2000}])),
+    gd(intro="In this box we find the area of a 6 cm by 4 cm rectangle.", steps=["Count the rows: 4. Count the squares in a row: 6.", "4 × 6 = 24.", "Write 24 square cm."],
+       point="Area is the squares inside: 4 rows of 6 squares is 24 square cm.", ell="Frame: “The area is 24 square cm.”",
+       tier2="Draw it on grid paper and count.", watch="Writing 20 (perimeter). Response: “Count the squares inside.”",
+       tools=[{"k": "array", "rows": 4, "cols": 6, "showTotal": True}],
+       support=_sup(["Cover a 6 cm by 4 cm card with 1 cm squares.", "Count: 24."], ["Draw the rectangle on cm grid paper. Count rows of 6."], "“4 rows of 6 squares.”",
+                    [{"k": "grid", "cols": 6, "rows": 4}, {"k": "array", "rows": 4, "cols": 6, "showTotal": True}])),
+]
+for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g

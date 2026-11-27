@@ -25,7 +25,7 @@ L = dict(
         dict(q='<p class="big">7 × 7 =</p>', a="49", slide="7 × 7 = ___", strand="Multiply", when="fluency", calc=True),
         dict(q=f'Circle the name.<div class="vis">{figure("ray", labs=("A", "B"))}</div>{choices(["line", "line segment", "ray"])}', a="ray",
              slide="Is it a line, a line segment or a ray?", strand="Geometry", when="last term"),
-        dict(q='<p class="big">6,405 − 2,738 =</p>', a="3,667", slide="6,405 − 2,738 = ___", strand="Subtract", when="last term", calc=True),
+        dict(q='<p class="big">605 − 238 =</p>', a="367", slide="605 − 238 = ___", strand="Subtract", when="earlier grade", calc=True),
         dict(q=f'Write &lt;, &gt; or =.<div class="vis">{xeq(["0.6", "o", "0.45"], fs=44)}</div>', a="0.6 &gt; 0.45",
              slide="Write <, > or =.", strand="Decimals", when="last month"),
     ],
@@ -103,7 +103,7 @@ L["learn_guide"] = _gd(
     tier2="EE access (M.EE.4.MD.1): pour water from a quart carton into 2 pint cartons; name the smaller unit that makes the bigger one.",
     watch="Students who divide or keep the same number. Response: “Small units: more or fewer of them?”")
 
-finish(L, {
+NOTES = {
     "prereq": [
         dict(intro="We find 4 × 5.", point="20: 4 groups of 5. We will multiply like this to convert units.", steps=["Count in 4s: 4, 8, 12, 16, 20.", "Write 20."],
              ell="Frame: “4 × 5 = ___.”", tier2="Multiplication chart.", watch="Writing 9. Response: “Times, not plus.”", tools=[MC(4, 5)]),
@@ -165,4 +165,110 @@ finish(L, {
         dict(intro="Complete the gallons and quarts table.", point="8 and 12: each gallon is 4 quarts, so each row is 4 more.", ell="Frame: “___ gallons = ___ quarts.”", tier2="Count in 4s.",
              watch="Writing 5 and 6. Response: “Add 4 each row.”", reveals="Records equivalents in a table.", tools=[MC(4, 3)]),
     ],
-})
+}
+
+# ---- 26 Nov additions (qw7): tools pre-loaded with each problem's units, support card on every problem, warm-up guides
+GQ = lambda rows: {"k": "convert", "pair": "gal-qt", "rows": rows}
+QP = lambda rows: {"k": "convert", "pair": "qt-pt", "rows": rows}
+PC = lambda rows: {"k": "convert", "pair": "pt-c", "rows": rows}
+QC = lambda rows: {"k": "convert", "from": "quart", "to": "cups", "factor": 4, "rows": rows}
+GP = lambda rows: {"k": "convert", "from": "gallon", "to": "pints", "factor": 8, "rows": rows}
+EQ = lambda g, e, unit: {"k": "barmodel", "mode": "equal", "groups": g, "each": e, "total": "?", "unit": unit, "answer": g * e}
+CUPS = lambda n: {"k": "jug", "value": n, "max": 8, "step": 1, "unit": "cups"}
+
+TOOLS = {
+    "prereq": [[MC(4, 5), {"k": "array", "rows": 4, "cols": 5, "showTotal": True}], None, [{"k": "jug", "scale": False, "jugs": [0.9, 0.15]}]],
+    "ido": [[GQ([1]), EQ(1, 4, "quarts")], [GQ([1, 2, 3, 4]), {"k": "ruletable", "rule": "× 4", "inputs": [1, 2, 3, 4], "outputs": [4, 8, "?", "?"]}], [QP([1, 2, 3]), EQ(3, 2, "pints")]],
+    "wedo": [[PC([1]), CUPS(2)], [PC([1, 2, 3, 5]), MC(2, 5)], [GQ([1, 2]), EQ(2, 4, "quarts")], [QP([1, 3]), EQ(3, 2, "pints")]],
+    "youdo": [[QP([1])], [PC([1, 4]), EQ(4, 2, "cups")], [QP([1, 2, 4]), MC(2, 4)], [GQ([1, 5]), MC(4, 5)], [QC([1]), CUPS(4)],
+              [QP([1, 3]), {"k": "barmodel", "mode": "compare", "bars": [{"label": "3 quarts", "value": 6}, {"label": "10 pints", "value": 10}], "diff": "?", "unit": "pints"}],
+              [GP([1]), EQ(4, 2, "pints")], [QP([1, 3]), {"k": "barmodel", "mode": "partwhole", "whole": 6, "parts": [2, "?"], "unit": "pints", "answer": 4}]],
+    "exit": [[QP([1, 6]), EQ(6, 2, "pints")], [GQ([1, 2, 3]), MC(4, 3)]],
+}
+
+
+def _sup(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+SUP = {
+    "prereq": [
+        _sup(["Make 4 groups of 5 cubes.", "Count in 5s: 5, 10, 15, 20."], ["Draw a 4 by 5 array. Count the dots: 20."], "“4 groups of 5 is 20.”", TOOLS["prereq"][0]),
+        _sup(["Move the minute hand of a clock once around, from 1:00 to 2:00.", "Count the minutes in 5s: 60."], ["Draw a clock face. Write 5, 10, ... 60 around it."],
+             "“The minute hand goes all the way around in 1 hour: 60 minutes.”", [{"k": "clock", "time": "1:00", "to": "2:00"}]),
+        _sup(["Fill a cup with water. Pour cups into a gallon jug: it takes many cups.", "The gallon holds more."], ["Draw a big jug and a small cup side by side."],
+             "“The gallon is bigger. It holds more water.”", TOOLS["prereq"][2]),
+    ],
+    "ido": [
+        _sup(["Fill 4 quart cartons with water.", "Pour them into a gallon jug: it is full.", "4 quarts fill 1 gallon."], ["Draw 1 gallon jug = 4 quart cartons.", "Count the cartons: 4."],
+             "“4 quarts fill 1 gallon.”", TOOLS["ido"][0]),
+        _sup(["Put 4 quart cards under each gallon card: 1, 2, 3, 4 gallons.", "Count the quart cards in 4s: 4, 8, 12, 16."], ["Draw the table. Each row: 4 more quarts.", "3 × 4 = 12, 4 × 4 = 16."],
+             "“Each gallon is 4 quarts. Count in 4s.”", TOOLS["ido"][1]),
+        _sup(["Put 2 pint cartons under each of 3 quart cartons.", "Count the pints: 2, 4, 6."], ["Bar: 3 parts, each part 2 pints.", "3 × 2 = 6."],
+             "“Each quart is 2 pints. 3 quarts is 3 groups of 2.”", TOOLS["ido"][2]),
+    ],
+    "wedo": [
+        _sup(["Pour 1 pint of water into cups.", "It fills 2 cups."], ["Draw 1 pint = 2 cups. Count: 2."], "“2 cups fill 1 pint.”", TOOLS["wedo"][0]),
+        _sup(["Put 2 cup cards under each pint card.", "Count the cups in 2s for 3 pints: 6; for 5 pints: 10."], ["Table: pints × 2.", "3 × 2 = 6, 5 × 2 = 10."],
+             "“Each pint is 2 cups.”", TOOLS["wedo"][1]),
+        _sup(["Put 4 quart cards under each of 2 gallon cards.", "Count: 4, 8."], ["Bar: 2 parts, each 4 quarts. 2 × 4 = 8."], "“2 gallons is 2 groups of 4 quarts.”", TOOLS["wedo"][2]),
+        _sup(["Fill 1 quart carton and pour it into pint cartons: 2 pints.", "Do it 3 times: 6 pints, not 3."], ["Draw 3 quarts with 2 pints under each.", "Count: 6."],
+             "“A quart is bigger than a pint. 3 quarts make more pints.”", TOOLS["wedo"][3]),
+    ],
+    "youdo": [
+        _sup(["Pour 1 quart into pint cartons.", "It fills 2."], ["Draw 1 quart = 2 pints."], "“2 pints fill 1 quart.”", TOOLS["youdo"][0]),
+        _sup(["Put 2 cup cards under each of 4 pint cards.", "Count in 2s: 8."], ["Bar: 4 parts of 2 cups. 4 × 2 = 8."], "“Each pint is 2 cups.”", TOOLS["youdo"][1]),
+        _sup(["Put 2 pint cards under each quart card.", "2 quarts: 4 pints. 4 quarts: 8 pints."], ["Table: quarts × 2."], "“Each quart is 2 pints.”", TOOLS["youdo"][2]),
+        _sup(["Put 4 quart cards under each of 5 gallon cards.", "Count in 4s: 4, 8, 12, 16, 20."], ["Bar: 5 parts of 4 quarts. 5 × 4 = 20."], "“5 gallons is 5 groups of 4 quarts.”",
+             TOOLS["youdo"][3] + [EQ(5, 4, "quarts")]),
+        _sup(["Pour 1 quart into 2 pint cartons.", "Pour each pint into 2 cups: 4 cups."], ["Draw 1 quart, then 2 pints, then 2 cups under each pint.", "2 × 2 = 4."],
+             "“1 quart is 2 pints. Each pint is 2 cups.”", TOOLS["youdo"][4]),
+        _sup(["Change 3 quarts into pint cartons: 6 pints.", "Line up 6 pint cartons and 10 pint cartons. 10 is more."], ["Two bars in pints: 6 and 10.", "The 10 pints bar is longer."],
+             "“Same unit first. Then compare.”", TOOLS["youdo"][5]),
+        _sup(["Put 4 quart cards for 1 gallon.", "Put 2 pint cards under each quart: 8 pints."], ["Draw 1 gallon = 4 quarts. Draw 2 pints under each quart.", "4 × 2 = 8."],
+             "“Use two facts: gallon to quarts, then quarts to pints.”", TOOLS["youdo"][6]),
+        _sup(["Change 3 quarts of milk to pint cartons: 6.", "Take away 2 pints: 4 pints left."], ["Draw 6 pints. Cross off 2. Count: 4."],
+             "“Make the units the same, then take away.”", TOOLS["youdo"][7]),
+    ],
+    "exit": [
+        _sup(["Put 2 pint cards under each of 6 quart cards.", "Count in 2s: 12."], ["Bar: 6 parts of 2 pints. 6 × 2 = 12."], "“Each quart is 2 pints.”", TOOLS["exit"][0]),
+        _sup(["Put 4 quart cards under each gallon card.", "Count: 2 gallons 8, 3 gallons 12."], ["Table: gallons × 4."], "“Each gallon is 4 quarts.”", TOOLS["exit"][1]),
+    ],
+}
+for _sec, _lst in NOTES.items():
+    for _i, _n in enumerate(_lst):
+        if TOOLS[_sec][_i]: _n["tools"] = TOOLS[_sec][_i]
+        _n["support"] = SUP[_sec][_i]
+finish(L, NOTES)
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we multiply 7 × 7.", steps=["Find 5 × 7 = 35.", "Add 2 more groups of 7: 14.", "35 + 14 = 49."],
+        point="7 × 7 is 7 groups of 7: 5 sevens (35) and 2 sevens (14) make 49.", ell="Frame: “7 groups of 7 is 49.”",
+        tier2="Multiplication chart: column 7, down to row 7.", watch="Writing 42 or 56. Response: “Count 7 groups of 7.”",
+        tools=[{"k": "multchart", "col": 7, "hit": [7, 7]}],
+        support=_sup(["Make 7 rows of 7 counters.", "Count 5 rows: 35. Add 2 rows: 14. 49."], ["Draw a 7 by 7 array. Split after 5 rows: 35 + 14."],
+                     "“7 sevens: 5 sevens and 2 sevens.”", [{"k": "array", "rows": 7, "cols": 7, "split": 5, "showTotal": True}])),
+    _gd(intro="In this box we name the picture: a line, a line segment or a ray.", steps=["Look at the ends.", "One end stops at A. One end has an arrow.", "Circle ray."],
+        point="A ray starts at a point and goes on forever one way, so it has one end point and one arrow.", ell="Frame: “It is a ray. It has 1 end point.”",
+        tier2="Show a line (2 arrows), a segment (2 points), a ray (1 point, 1 arrow).", watch="Circling line. Response: “How many arrows?”",
+        tools=[{"k": "grid", "cols": 10, "rows": 4}],
+        support=_sup(["Hold a pencil at a dot on the desk and slide a string away in one direction: a ray.", "Compare with a string held at both ends: a segment."],
+                     ["Draw a line, a line segment and a ray side by side.", "Circle the one with 1 end point and 1 arrow."], "“A ray has 1 end point. It goes on and on one way.”",
+                     [{"k": "grid", "cols": 10, "rows": 4}])),
+    _gd(intro="In this box we subtract 605 − 238.", steps=["Ones: 5 − 8: exchange. No tens, so exchange 1 hundred for 10 tens first.", "Then 1 ten for 10 ones: 15 − 8 = 7.", "Tens: 9 − 3 = 6. Hundreds: 5 − 2 = 3. Write 367."],
+        point="We exchange when a column does not have enough; 605 is still 605, just made of 5 hundreds, 9 tens and 15 ones.", ell="Frame: “605 − 238 = 367.”",
+        tier2="Base 10 blocks on a place value chart.", watch="Writing 433 (8 − 5 in the ones). Response: “Top number first. Exchange.”",
+        tools=[{"k": "column", "op": "-", "a": 605, "b": 238}],
+        support=_sup(["Build 605 with base 10.", "Swap 1 hundred for 10 tens, then 1 ten for 10 ones.", "Take away 238. Count: 367."],
+                     ["Number line: 605 − 200 = 405, − 30 = 375, − 8 = 367."], "“We exchange so there are enough ones to take away.”",
+                     [{"k": "pvchart", "cols": ["H", "T", "O"], "digits": "605"}, {"k": "numberline", "from": 360, "to": 610, "open": True, "jumps": [[605, 405, "−200"], [405, 375, "−30"], [375, 367, "−8"]]}])),
+    _gd(intro="In this box we compare 0.6 and 0.45.", steps=["Look at the tenths: 6 and 4.", "6 tenths is more than 4 tenths.", "Write >."],
+        point="Compare the greatest place first: 0.6 has 6 tenths and 0.45 has 4 tenths, so 0.6 is greater.", ell="Frame: “0.6 is greater than 0.45.”",
+        tier2="Write 0.6 as 0.60: 60 hundredths and 45 hundredths.", watch="Writing < because 45 > 6. Response: “Compare the tenths first.”",
+        tools=[{"k": "decimalgrid", "shaded": 60}, {"k": "compare", "a": "0.6", "b": "0.45"}],
+        support=_sup(["Shade 60 squares on one hundred grid and 45 on another.", "Which has more shaded? 0.6."], ["Number line 0.4 to 0.7. Mark 0.45 and 0.6.", "0.6 is to the right: greater."],
+                     "“0.6 is 60 hundredths. 60 is more than 45.”", [{"k": "numberline", "from": 0.4, "to": 0.7, "step": 0.05, "decimals": 2, "labels": "all", "marks": [0.45, 0.6]}])),
+]
+for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g

@@ -27,9 +27,9 @@ GRID = lambda c=10, r=6: {"k": "grid", "cols": c, "rows": r}
 ARR = lambda r, c: {"k": "array", "rows": r, "cols": c, "showTotal": True}
 
 WARM4 = [
-    calc("8 × 12 =", "96", "Multiplication", "fluency"),
+    calc("8 × 7 =", "56", "Multiplication", "fluency"),
     Wm(wq("Is a rectangle a regular polygon?", None, pick("yes", "no")), "no", "Is a rectangle a regular polygon?", "Shape", "last week"),
-    calc("5/10 + 27/100 =", "77/100", "Fractions", "last month"),
+    Wm(wq("Circle the bigger fraction.", None, pick("2/8", "5/8")), "5/8", "Which is bigger: 2/8 or 5/8?", "Fractions", "earlier grade"),
     Wm(wq("Find the perimeter.", tri([(0, 0), (6, 0), (6, 4), (0, 4)], s=30, fs=26, labels=["6 cm", "4 cm", None, None]), "{B} cm"), "20 cm",
        "Find the perimeter of a 6 cm by 4 cm rectangle.", "Perimeter", "last term"),
 ]
@@ -40,7 +40,7 @@ L = dict(
     grade="Grade 4",
     title="Area of compound shapes",
     ican="I can find the area of a compound shape.",
-    ccss="",
+    ccss="4.MD.A.3",
     wrm="WRM Year 5 · Spring Block 4 · Step 5",
     prereq=[
         dict(q=wq("Find the area.", poly([(0, 0), (5, 0), (5, 3), (0, 3)], None, scale=26, grid=True), "{B} cm²"), a="15 cm²", slide="Find the area of a 5 by 3 rectangle on a cm grid."),
@@ -95,7 +95,7 @@ L = dict(
     ],
 )
 L["student_intro"] = "In this lesson we will find the area of compound shapes. We split them into rectangles."
-finish_warm(L, WARM4, "Split 8 × 12 into 8 × 10 + 8 × 2; check sides and angles; add the ones, then the tenths; add all 4 sides.")
+finish_warm(L, WARM4, "Split 8 × 7 into 8 × 5 + 8 × 2; check sides and angles; shade 2/8 and 5/8 on fraction strips; add all 4 sides.")
 
 L["guide_src"] = "Guide D · WRM Y5 · Spring · Block 4 · Step 5 · Area of compound shapes"
 L["guide_url"] = "https://drive.google.com/file/d/1P9GEzZmX92Vc-porHeupxlyornyDnrFn/view"
@@ -104,7 +104,7 @@ L["guide"] = guide(
     dnm="use the right 2 lengths for each rectangle (not the whole shape's sides), find missing lengths first, and write square units (cm², m²).",
     model="An L shape with a dashed split line and letters A and B; the same shape on a 1 cm grid to count and check; a whole rectangle with a cut-out corner.",
     avoid="Multiplying the 2 longest sides (8 × 8). Adding lengths instead of areas. Leaving off the square units.",
-    strands=["multiplication (fluency)", "shape (last week)", "fractions (last month)", "perimeter (last term)"],
+    strands=["multiplication (fluency)", "shape (last week)", "fractions (earlier grade)", "perimeter (last term)"],
     checks=["5 by 3 rectangle: 15 cm².", "6 × 7 = 42.", "9 m by 4 m: 36 m²."],
     gate="if the area of a rectangle is not automatic, run the TA pre-teach (draw 3 by 5 on a cm grid, count, then 5 × 3) first.",
     vocab=[("area", "the space inside a shape, in square units"), ("compound shape", "a shape made of 2 or more rectangles"), ("split", "cut a shape into parts")],
@@ -189,3 +189,123 @@ attach(L, {
     ],
 })
 keep_amounts(L)
+
+
+# ---- 27 Nov (QA qw7): Visual / concrete support card on every problem, warm-up wording and tools (pre-loaded)
+from lessons import _gd as _gd0
+
+
+def _sup(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _add_support(L, sup):
+    for sec, lst in sup.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, s in zip(L[sec], lst):
+            g = p.get("guide", "")
+            kw = dict(getattr(g, "kw", {}) or {})
+            if kw:
+                kw.setdefault("tools", s["tools"]); kw["support"] = s
+                p["guide"] = gd(**kw)
+            else:
+                p["guide"] = g + _gd0(support=s)
+
+
+AR = lambda r, c: {"k": "array", "rows": r, "cols": c, "showTotal": True}
+
+
+def _split(parts, total, unit, grid, say=None):
+    """parts = [(name, width, height), ...] rectangles that add to the shape."""
+    ps = [f"{n}: {w} × {h} = {w * h}" for n, w, h in parts]
+    return _sup([f"Draw the shape on {unit} grid paper and cut it out.", "Cut along the split line: " + " and ".join(n for n, _, _ in parts) + ".",
+                 "Count the squares in each piece: " + "; ".join(ps) + ".", f"Add: {total} {unit}²."],
+                ["Shade each rectangle in its own color.", "Write length × width inside each one.", f"Add the areas: {total} {unit}²."],
+                say or "“The pieces cover the whole shape once, so the areas add up to the whole area.”",
+                [grid] + [AR(h, w) for _, w, h in parts])
+
+
+def _cut(W, H, cw, ch, unit, say=None):
+    return _sup([f"Make a {W} by {H} rectangle of square tiles: {W * H}.", f"Take away a {cw} by {ch} corner: {cw * ch} tiles.", f"Count the tiles left: {W * H - cw * ch}."],
+                [f"Draw the whole {W} by {H} rectangle.", f"Shade the {cw} by {ch} cut-out and cross it out.", f"{W * H} − {cw * ch} = {W * H - cw * ch} {unit}²."],
+                say or "“The whole rectangle minus the missing part is the shape.”", [AR(H, W), AR(ch, cw)])
+
+
+_add_support(L, {
+    "prereq": [
+        _sup(["Cover a 5 by 3 rectangle with square tiles.", "Count 1 row: 5. Count the rows: 3.", "5 × 3 = 15 squares: 15 cm²."],
+             ["Shade each row in a color.", "Count in 5s: 5, 10, 15."], "“Area: the squares inside. 3 rows of 5.”", [AR(3, 5)]),
+        _sup(["Make 6 rows of 7 counters.", "5 rows: 35. 1 more row: 42."], ["Draw a 6 by 7 array split after 5 rows: 35 + 7."],
+             "“6 sevens: 5 sevens and 1 more seven.”", [{"k": "array", "rows": 6, "cols": 7, "split": 5, "showTotal": True}, {"k": "multchart", "col": 7, "hit": [6, 7]}]),
+        _sup(["Make a 9 by 4 rectangle of tiles: 4 rows of 9.", "Count in 9s: 9, 18, 27, 36."], ["Draw 4 rows of 9 squares. 9 × 4 = 36 m²."],
+             "“Area: length × width, in square meters.”", [AR(4, 9)]),
+    ],
+    "ido": [
+        _split([("A", 2, 8), ("B", 6, 5)], 46, "cm", GRID(8, 8), "“Each rectangle has its own length and width. Then we add.”"),
+        _split([("A", 2, 3), ("B", 8, 5)], 46, "cm", GRID(8, 8), "“Same shape, same squares: any split gives 46 cm².”"),
+        _cut(8, 6, 3, 4, "m"),
+    ],
+    "wedo": [
+        _split([("bar", 6, 2), ("stem", 2, 3)], 18, "cm", GRID(6, 5)),
+        _split([("A", 4, 9), ("B", 6, 3)], 54, "m", GRID(10, 9), "“B starts where A ends: 10 − 4 = 6 m wide.”"),
+        _sup(["Draw the shape on cm grid paper.", "Count the squares along the bottom (7) and the top (3): the step is 4.", "Cut it into A (3 by 7) and B (4 by 3): 21 + 12 = 33."],
+             ["Color the matching sides: top 3 cm + step ? = bottom 7 cm.", "7 − 3 = 4 cm.", "A: 21. B: 12. 33 cm²."],
+             "“Opposite sides are the same length in total.”", [GRID(7, 7), {"k": "barmodel", "mode": "partwhole", "whole": 7, "parts": [3, "?"], "unit": "cm", "answer": 4}, AR(7, 3), AR(3, 4)]),
+        _sup(["Cut the shape from problem 2 out of grid paper.", "Cut it into a 4 by 9 piece and a 6 by 3 piece.", "Lay a 10 by 9 sheet over it: the empty corner shows 10 × 9 is too big."],
+             ["Write 4 × 9 inside A and 6 × 3 inside B.", "Match each part of a) to the picture."],
+             "“Each number in the calculation must match a side of a rectangle.”", [AR(9, 4), AR(3, 6), GRID(10, 9)]),
+    ],
+    "youdo": [
+        _split([("A", 3, 8), ("B", 4, 3)], 36, "cm", GRID(7, 8)),
+        _split([("A", 2, 5), ("B", 3, 2)], 16, "cm", GRID(5, 5), "“Split, multiply, add. Count the squares to check.”"),
+        _cut(10, 7, 4, 3, "m"),
+        _sup(["Make the L shape with tiles: 46 tiles.", "Make an 8 by 8 square: 64 tiles.", "The square has 18 more: the missing corner."],
+             ["Draw the 8 by 8 square round the shape.", "Shade the empty corner: 6 × 3 = 18. 64 − 18 = 46."],
+             "“8 × 8 counts the empty corner too.”", [GRID(8, 8), AR(8, 2), AR(5, 6)]),
+        _sup(["Draw the shape on cm grid paper.", "Bottom 9, top 5: the step is 4.", "Cut A (5 by 7) and B (4 by 4): 35 + 16 = 51."],
+             ["Bar model: bottom 9 = top 5 + ?. ? = 4.", "A: 35. B: 16. 51 cm²."],
+             "“Find the missing side first. Then split and add.”", [GRID(9, 7), {"k": "barmodel", "mode": "partwhole", "whole": 9, "parts": [5, "?"], "unit": "cm", "answer": 4}, AR(7, 5), AR(4, 4)]),
+        _sup(["Cut the problem 1 shape out of grid paper 3 times.", "Cut one into 3 by 8 and 4 by 3; one into 7 by 3 and 3 by 5.", "Put the third on a 7 by 8 sheet: the gap is 4 by 5."],
+             ["Work out each calculation.", "Circle the ones that make 36."], "“Different splits, same area: 36 cm².”",
+             [AR(8, 3), AR(3, 4), AR(3, 7), AR(5, 3)]),
+        _sup(["Make the garden with tiles: 12 by 8 = 96.", "Take away a 4 by 3 pond: 12 tiles.", "Count the grass: 84."],
+             ["Draw the garden on grid paper. Shade the pond.", "96 − 12 = 84 m²."], "“The pond is not grass, so take it away.”", [AR(8, 12), AR(3, 4), GRID(12, 8)]),
+        _sup(["Take 20 square tiles.", "Make a 4 by 4 square (16) and join a 2 by 2 square (4).", "Check: count 20 tiles."],
+             ["Draw it on grid paper. Shade the 2 rectangles in 2 colors.", "Write 16 + 4 = 20."], "“A compound shape: 2 or more rectangles joined.”", [GRID(10, 6), AR(4, 4), AR(2, 2)]),
+    ],
+    "exit": [
+        _split([("A", 2, 8), ("B", 6, 5)], 46, "cm", GRID(8, 8)),
+        _cut(8, 6, 3, 4, "m"),
+    ],
+})
+
+L["warm4_guides"] = [
+    gd(intro="In this box we multiply 8 × 7.", steps=["Find 8 × 5 = 40.", "Find 8 × 2 = 16.", "40 + 16 = 56."],
+       point="8 × 7 is 8 groups of 7, the same as 7 groups of 8. 5 eights and 2 eights make 7 eights: 56.", ell="Frame: “8 times 7 is 56.”",
+       tier2="Read the chart down the 7 column to row 8.", watch="Writing 54. Response: “Count 8 groups of 7.”",
+       tools=[{"k": "multchart", "col": 7, "hit": [8, 7]}],
+       support=_sup(["Make 8 rows of 7 counters.", "Count 5 rows: 35. Add 3 rows: 21. 56."], ["Draw an 8 by 7 array. Split it: 8 × 5 and 8 × 2."],
+                    "“Split a fact into 2 facts we know.”", [{"k": "array", "rows": 8, "cols": 7, "split": 5, "showTotal": True}])),
+    gd(intro="In this box we decide if a rectangle is a regular polygon.", steps=["Regular: all sides equal and all angles equal.", "A rectangle's angles are equal; its sides are not all equal.", "Circle no."],
+       point="A regular polygon has all sides the same length and all angles the same size. A rectangle has 2 long and 2 short sides.", ell="Frame: “It is not regular because the sides are not equal.”",
+       tier2="Measure the sides of a paper rectangle.", watch="Circling yes (equal angles). Response: “Are all 4 sides the same?”",
+       tools=[{"k": "shapes2d", "shapes": ["rectangle", "square"], "show": ["sides", "angles"]}],
+       support=_sup(["Take a paper rectangle and a paper square.", "Fold each to match the sides.", "The square's sides all match; the rectangle's do not."],
+                    ["Draw a rectangle. Mark the long sides with 1 dash, the short sides with 2."], "“Regular means every side and every angle is the same.”",
+                    [{"k": "shapes2d", "shapes": ["rectangle", "square"], "show": ["sides"]}])),
+    gd(intro="In this box we compare 2/8 and 5/8.", steps=["Both are eighths: the parts are the same size.", "5 parts is more than 2 parts.", "Circle 5/8."],
+       point="The denominators are the same, so the parts are the same size. More parts is more: 5/8 is bigger.", ell="Frame: “5/8 is bigger than 2/8.”",
+       tier2="Shade both on 2 bars of 8.", watch="Circling 2/8. Response: “Which bar has more shaded?”",
+       tools=[{"k": "fractionlines", "dens": [8], "marks": ["2/8", "5/8"]}],
+       support=_sup(["Take 2 eighth strips and 5 eighth strips.", "Line them up: 5 eighths is longer."], ["Draw 2 bars of 8. Shade 2 and 5."],
+                    "“Same size parts. 5 is more than 2.”", [{"k": "fractionbar", "den": 8, "shaded": 5}])),
+    gd(intro="In this box we find the perimeter of a 6 cm by 4 cm rectangle.", steps=["Write all 4 sides: 6, 4, 6, 4.", "6 + 6 = 12. 4 + 4 = 8.", "12 + 8 = 20 cm."],
+       point="Perimeter is the distance all the way round, so we add all 4 sides.", ell="Frame: “The perimeter is 20 cm.”",
+       tier2="Trace round the rectangle and say each side.", watch="Writing 10 (2 sides) or 24 (area). Response: “How many sides?”",
+       tools=[{"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [6, 4, 6, 4], "unit": "cm", "answer": 20}],
+       support=_sup(["Make the rectangle with 4 sticks: 6, 4, 6, 4 cm.", "Lay them in a line and measure: 20 cm."], ["Label all 4 sides. Add them."],
+                    "“Perimeter: all the way round, 4 sides.”", [{"k": "ruler", "unit": "cm", "length": 25, "start": 0, "end": 20}])),
+]
+for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g

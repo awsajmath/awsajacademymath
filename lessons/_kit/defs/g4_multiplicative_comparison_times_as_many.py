@@ -248,7 +248,7 @@ for p, g in zip(L["exit"], [
 
 # ---------- Year build yb31 (24 Nov): 4-box spaced warm-up, student line, intro / steps / tools on every note,
 # Qatari money, landscape boxes, test formats (a) b) c) d), true / false) ----------
-from defs._yb31 import upgrade, done, big_boxes, Wm, big, mc, TF, BAR, MC, ARR, BOX
+from defs._yb31 import upgrade, done, big_boxes, Wm, big, mc, TF, BAR, MC, ARR, BOX, COL
 
 L["youdo"][2].update(prompt="15 is 3 times as many as 5. Circle the equation.",
                      work=mc(["15 = 3 + 5", "15 = 3 × 5", "5 = 3 × 15", "15 = 5 − 3"]), a="b) 15 = 3 × 5")
@@ -257,8 +257,8 @@ L["youdo"][6].update(prompt="Tiny says: “12 = 3 × 4 means 12 is 3 more than 4
 
 WARM4 = [
     Wm(big("6 × 8 ="), "48", "6 × 8 = ___", "Multiply", "fluency", calc=True),
-    Wm(f'Circle all the multiples of 5.{mc(["15", "22", "40", "54"], letters=False)}', "15 and 40", "Circle all the multiples of 5: 15, 22, 40, 54.", "Multiples", "last week"),
-    Wm(big("2,458 + 1,375 ="), "3,833", "2,458 + 1,375 = ___", "Add", "last month", calc=True),
+    Wm(f'What time is 40 minutes after 2:30?{big("{B}")}', "3:10", "What time is 40 minutes after 2:30?", "Time", "last week"),
+    Wm(big("458 + 375 ="), "833", "458 + 375 = ___", "Add", "last month", calc=True),
     Wm(f'Write the value of the 3 in 6,305.{big("{B}")}', "300", "Write the value of the 3 in 6,305.", "Place value", "last term"),
 ]
 upgrade(L, {
@@ -300,9 +300,87 @@ upgrade(L, {
         dict(intro="In this problem a big dog weighs 4 times as much as a puppy.", steps=["d = 4 × 9.", "d = 36 pounds."]),
     ],
 }, WARM4, "In this lesson we will say times as many. 12 = 4 × 3 means 12 is 4 times as many as 3.",
-   "Multiplication chart for boxes 1 and 2; grid paper for box 3; place value chart for box 4.",
+   "Multiplication chart for box 1; a clock for box 2; grid paper for box 3; place value chart for box 4.",
    learn=dict(intro="In this part we learn 3 words: compare, times as many, equation.",
               point="Times as many means copies of the small amount: 4 copies of 3 make 12, so 12 = 4 × 3."))
 L["youdo"][7]["work"] = f'<p class="frame">56 is {BOX} times as many as 8.</p><p class="frame">56 is {BOX} times as many as 7.</p>'
 big_boxes(L)
 done(L)
+
+
+# ---- 27 Nov (QA qw7): Visual / concrete support card on every problem, warm-up wording and tools (pre-loaded)
+from lessons import _gd as _gd0
+
+
+def _sup(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _add_support(L, sup):
+    """append the support card to each problem's note; a note with no Tools row gets the card's tools as its Tools row."""
+    for sec, lst in sup.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, s in zip(L[sec], lst):
+            g = str(p.get("guide") or "")
+            if 'class="gtools"' not in g.split("<details")[0]: g = _gd0(tools=s["tools"]) + g
+            p["guide"] = g + _gd0(support=s)
+
+
+EQG = lambda g, e: {"k": "barmodel", "mode": "equal", "groups": g, "each": e, "total": g * e}
+
+
+def _times(small, n, a="the small amount", b="the big amount", unit="cubes", both=False):
+    """support card: n times as many as small, built as copies of a cube tower."""
+    big_ = small * n
+    c = [f"Build a tower of {small} cubes for {a}.", f"Make {n} towers just like it for {b}.", f"Count all the cubes: {n} × {small} = {big_}."]
+    if both: c.append(f"Regroup the {big_} cubes into towers of {n}: there are {small} of them. So it is also {small} times as many as {n}.")
+    v = [f"Draw 1 box with {small} in it. Under it draw {n} boxes, each with {small}.", f"Write {big_} = {n} × {small}."]
+    return _sup(c, v, f"“{big_} is {n} times as many as {small}: {n} copies of {small}, not {n} more.”",
+                [BAR((str(small), small), (str(big_), big_)), EQG(n, small)])
+
+
+_add_support(L, {
+    "prereq": [
+        _sup(["Make 3 cube towers of 5.", "Count in 5s: 5, 10, 15."], ["Draw 3 rows of 5 dots. Write 5 + 5 + 5 = 3 × 5 = 15."], "“3 groups of 5 is 3 × 5.”", [ARR(3, 5), EQG(3, 5)]),
+        _sup(["Make 6 towers of 4 cubes.", "Count in 4s: 4, 8, 12, 16, 20, 24."], ["Draw a 6 by 4 array. Count in 4s."], "“6 groups of 4 is 24.”",
+             [{"k": "array", "rows": 6, "cols": 4, "showTotal": True}, {"k": "multchart", "hit": [6, 4]}]),
+        _sup(["Make a tower of 8 cubes. Make 1 more the same.", "Count both: 16."], ["Draw 2 bars of 8 side by side: 16."], "“Double means 2 times.”", [EQG(2, 8)]),
+    ],
+    "ido": [_times(3, 4, "Ali", "Ben", "cards"), _times(7, 5, both=True), _times(4, 6)],
+    "wedo": [_times(2, 5, "Red", "Blue"), _times(6, 3, both=True), _times(4, 5, "the pen (QR 4)", "the book"),
+             _sup(["Build A: a tower of 4, then 3 towers of 4: 12.", "Build B: a tower of 4, then a tower of 4 and 3 more cubes: 7.", "Only A is copies of 4."],
+                  ["Draw both bars. Ring each copy of 4. A has 3 copies; B has 1 copy and 3 more."], "“Times as many is copies, not more.”",
+                  [BAR(("4", 4), ("12", 12)), BAR(("4", 4), ("7", 7))])],
+    "youdo": [_times(7, 4), _times(5, 4), _times(5, 3), _times(7, 6, both=True), _times(8, 4, "Kim (QR 8)", "Joe"), _times(7, 3, "Mia", "Leo", "stickers"),
+              _sup(["Build a tower of 4. Add 3 more cubes: 7.", "Build 3 towers of 4: 12.", "12 is 3 times as many, not 3 more."],
+                   ["Draw 4 + 3 = 7 and 3 × 4 = 12 side by side."], "“More means add. Times as many means copies.”", [BAR(("4", 4), ("12", 12)), EQG(3, 4)]),
+              _sup(["Take 56 cubes. Make towers of 8: 7 towers.", "Make towers of 7 instead: 8 towers."], ["Draw a 7 by 8 array: 7 rows of 8, or 8 columns of 7."],
+                   "“56 = 7 × 8, so it is 7 times as many as 8 and 8 times as many as 7.”", [{"k": "array", "rows": 7, "cols": 8, "showTotal": True}, {"k": "multchart", "hit": [7, 8]}])],
+    "exit": [_times(5, 6, both=True), _times(9, 4, "the puppy (9 pounds)", "the big dog")],
+})
+
+L["warm4_guides"] = [
+    _gd0(intro="In this box we multiply 6 × 8.", steps=["Think 5 × 8 = 40.", "Add 1 more eight: 48.", "Write 48."],
+       point="6 eights is 5 eights and 1 more eight: 40 + 8 = 48.", ell="Frame: “6 × 8 = 48.”", tier2="Count in 8s on a multiplication chart.",
+       watch="Writing 42 or 56. Response: “Count 6 groups of 8.”", tools=[{"k": "multchart", "hit": [6, 8]}],
+       support=_sup(["Make 6 rows of 8 counters.", "5 rows: 40. 1 more row: 48."], ["Draw a 6 by 8 array split after 5 rows."],
+                    "“5 eights and 1 more eight.”", [{"k": "array", "rows": 6, "cols": 8, "split": 5, "showTotal": True}])),
+    _gd0(intro="In this box we find the time 40 minutes after 2:30.", steps=["2:30 + 30 minutes = 3:00.", "10 more minutes: 3:10.", "Write 3:10."],
+       point="Count on to the next hour first: 30 minutes to 3:00, then 10 more.", ell="Frame: “40 minutes after 2:30 is 3:10.”",
+       tier2="Move the minute hand on a clock in 5s.", watch="Writing 2:70. Response: “60 minutes make 1 hour.”", tools=[{"k": "clock", "time": "2:30", "to": "3:10"}],
+       support=_sup(["Set a clock to 2:30.", "Move the minute hand 30 minutes to 3:00.", "Move 10 more: 3:10."], ["Time line: 2:30 to 3:00 is 30, 3:00 to 3:10 is 10."],
+                    "“Go to the next hour first.”", [{"k": "clock", "time": "2:30", "to": "3:10"}])),
+    _gd0(intro="In this box we add 458 + 375.", steps=["Ones: 8 + 5 = 13. Exchange 10 ones.", "Tens: 5 + 7 + 1 = 13. Exchange 10 tens.", "Hundreds: 4 + 3 + 1 = 8. Write 833."],
+       point="When a place has 10 or more, we exchange 10 for 1 in the next place.", ell="Frame: “458 + 375 = 833.”", tier2="Base 10 on a place value chart.",
+       watch="Writing 723 (no exchange). Response: “13 ones: exchange 10 ones for 1 ten.”", tools=[COL("+", 458, 375)],
+       support=_sup(["Build 458 and 375 with base 10.", "Ones: 13, swap 10 for 1 ten. Tens: 13, swap 10 for 1 hundred.", "Read 833."],
+                    ["Number line: 458, jump 300 to 758, jump 75 to 833."], "“10 ones make 1 ten. 10 tens make 1 hundred.”",
+                    [{"k": "pvchart", "cols": ["H", "T", "O"], "digits": "458"}, {"k": "numberline", "from": 450, "to": 840, "open": True, "jumps": [[458, 758, "+300"], [758, 833, "+75"]]}])),
+    _gd0(intro="In this box we find the value of the 3 in 6,305.", steps=["Write 6,305 in a place value chart.", "The 3 is in the hundreds.", "Write 300."],
+       point="A digit's value depends on its place: 3 hundreds is 300.", ell="Frame: “The 3 is worth 300.”", tier2="Name the places from the right.",
+       watch="Writing 3 or 3,000. Response: “Which place is it in?”", tools=[{"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": "6,305"}],
+       support=_sup(["Build 6,305 with counters.", "Count the hundreds counters: 3. 3 hundreds = 300."], ["Part-whole: 6,305 = 6,000 + 300 + 5."],
+                    "“The place tells what the digit is worth.”", [{"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": "6,305"}, {"k": "partwhole", "whole": 6305, "parts": [6000, 300, 5]}])),
+]

@@ -61,9 +61,9 @@ L = dict(
     student_intro="In this lesson we will write one amount 3 ways: as a fraction, a decimal and a percentage.",
     warm4=[
         calc("7 × 8 =", "56", "Multiply", "fluency"),
-        Wm(f'Write as a decimal.{big("40% = {B}")}', "0.4", "40% = ___ as a decimal", "Percentages", "last week"),
+        Wm(f'A square has sides of 5 cm. Find the perimeter.{big("{B} cm")}', "20 cm", "A square has sides of 5 cm. Perimeter = ___ cm", "Measure", "earlier grade"),
         Wm(f'Write as a decimal.{big(sf(37, 100) + " = {B}")}', "0.37", "37 hundredths = ___ as a decimal", "Decimals", "last month"),
-        calc("4,352 − 1,728 =", "2,624", "Subtract", "last term"),
+        calc("452 − 178 =", "274", "Subtract", "earlier grade"),
     ],
     prereq=[
         dict(q=big("30% = {B}"), a="0.3", slide="Write 30% as a decimal."),
@@ -109,8 +109,8 @@ L = dict(
              a="No. 1/4 = 25/100 = 0.25. 0.4 is 4 tenths, which is 2/5."),
     ],
     exit=[
-        dict(wide=True, prompt="Complete.", work=fr(sf(1, 4) + " = {B} = {B}%") + fr(sf(3, 5) + " = {B} = {B}%"),
-             a="0.25 = 25%. 0.6 = 60%."),
+        dict(wide=True, prompt="Complete.", work=fr(sf(1, 4) + " = {B} = {B}%") + fr(sf(9, 10) + " = {B} = {B}%"),
+             a="0.25 = 25%. 0.9 = 90%."),
         dict(wide=True, prompt="Which is larger, 3/10 or 25%? Explain.", work=fr(pick(sf(3, 10), "25%")) + lines(1),
              a="3/10 = 30%. 3/10 is larger, because 30% is more than 25%."),
     ],
@@ -137,13 +137,13 @@ L["guide"] = {
 <h4>If stuck</h4><p>Go back to the hundred square: shade the amount, count out of 100.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Hundred squares and 100% bars on every desk. The bus problem has grid paper.</p>
 <h4>Skip if overloaded</h4><p>Protect: tenths, halves and quarters through hundredths. Leave the fifths true or false, the bus problem and Tiny (★★★) until the core set is secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>1/4 = 0.25 = 25% and 3/5 = 0.6 = 60%: quarters and fifths through hundredths.</li><li>3/10 = 30%, larger than 25%: compares after changing to one form.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>1/4 = 0.25 = 25% and 9/10 = 0.9 = 90%: quarters and tenths through hundredths.</li><li>3/10 = 30%, larger than 25%: compares after changing to one form.</li></ul>
 <h4>Show call</h4><p>Show a hundred square with 50 squares shaded. “Write this as a fraction, a decimal and a percentage.”</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: the 4 warm-up boxes and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“___ = ___ out of 100 = ___ = ___%.” “They are equivalent because they are the same amount.”</p><h4>Support</h4><p>Hundred squares, 100% bars in fifths and quarters, fraction bars, a place value chart.</p>""",
 }
 L["guide"]["Warm-up"] = ("<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. "
-                         "Rotate: multiply facts (fluency), percentages as decimals (last week), hundredths as decimals (last month), column subtraction (last term).</p>")
+                         "Rotate: multiply facts (fluency), perimeter (earlier grade), hundredths as decimals (last month), column subtraction (earlier grade).</p>")
 L["warm_guide"] = warm_guide("Multiplication chart for box 1; a hundred square for boxes 2 and 3; grid paper for box 4.")
 L["learn_guide"] = _gd(intro="In this part we learn 3 words: equivalent, percentage and hundredth.",
                        point="1 amount has 3 names. 25 of 100 squares is 25/100, 0.25 and 25%: they are equivalent because the shaded part is the same.",
@@ -228,13 +228,100 @@ for p, g in zip(L["youdo"], [
 ]): p["guide"] = g
 
 for p, g in zip(L["exit"], [
-    _gd(intro="In this problem we write quarters and fifths 2 more ways.", point="1/4 = 0.25 = 25%. 3/5 = 0.6 = 60%.",
-        reveals="Routes quarters and fifths through hundredths.", ell="Read it aloud.", tier2="Allow a 100% bar.",
-        watch="Writing 0.35 for 3/5. Note it; reteach × 20 on the bar."),
+    _gd(intro="In this problem we write quarters and tenths 2 more ways.", point="1/4 = 25/100 = 0.25 = 25%. 9/10 = 90/100 = 0.9 = 90%.",
+        reveals="Routes quarters and tenths through hundredths.", ell="Read it aloud.", tier2="Allow a 100% bar.",
+        watch="Writing 0.14 for 1/4 or 9% for 9/10. Note it; reteach making it out of 100.", tools=[FB(4, 1), DG(90)]),
     _gd(intro="In this problem we compare a fraction and a percentage.", point="3/10 = 30%. 30% is more than 25%.",
         reveals="Compares after changing to one form.", ell="Read it aloud. Point to the 2 choices.", tier2="Allow a hundred square.",
-        watch="Choosing 25% (25 bigger than 3 or 10). Note it; reteach changing to one form."),
+        watch="Choosing 25% (25 bigger than 3 or 10). Note it; reteach changing to one form.", tools=[DG(30), DG(25)]),
 ]): p["guide"] = g
 
 big_boxes(L)
 finish(L)
+
+
+# ---- 26 Nov additions (qw7): visual / concrete support card on every problem, warm-up guides, tools pre-loaded
+def _sup(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _hs(n, word):
+    """support for n hundredths on a hundred square."""
+    return _sup([f"Give a paper hundred square. Color {n} squares, down the columns.", f"Count: {n // 10} full columns ({n // 10 * 10}) and {n % 10} more squares: {n}.", f"{n} out of 100: {n} hundredths, 0.{n:02d}, {n}%."],
+                [f"Draw a 100 bar split into 10 tens. Shade {n}.", f"Write {n} out of 100 three ways."], word, [DG(n)])
+
+
+SUP = {
+    "prereq": [
+        _hs(30, "“Percent means out of 100. 30 out of 100 is 30 hundredths, or 3 tenths: 0.3.”"),
+        _sup(["Use a 100% strip cut into 5 equal parts.", "Each part covers 20 squares of a hundred square.", "1 fifth = 20 hundredths."], ["Bar of 100 split into 5 parts. Write 20 in each part."],
+             "“5 × 20 = 100, so 1 fifth is 20 out of 100.”", [FB(5, 1), {"k": "barmodel", "mode": "share", "total": 100, "groups": 5, "each": "?", "answer": 20}]),
+        _hs(30, "“Each column is 10 squares. 3 columns: 30 out of 100.”"),
+    ],
+    "ido": [
+        _hs(16, "“The square is out of 100, so 16 squares are 16 hundredths and 16%.”"),
+        _sup(["Use a 100% strip cut into 5 parts of 20.", "Color 3 parts: 20, 40, 60.", "60 out of 100: 0.6 and 60%."], ["Bar of 100 in 5 parts. Shade 3. Count in 20s."],
+             "“Each fifth is 20 out of 100.”", [FB(5, 3), DG(60)]),
+    ],
+    "wedo": [
+        _sup(["Use a 100% strip cut into 4 parts of 25.", "Color 3 parts: 25, 50, 75.", "75 out of 100: 0.75 and 75%."], ["Bar of 100 in 4 parts. Shade 3. Count in 25s."],
+             "“Each quarter is 25 out of 100.”", [FB(4, 3), DG(75)]),
+        _sup(["Color 1 fifth (20 squares) on one hundred square and 25 squares on another.", "Compare: 25 is more."], ["Two bars of 100: shade 20 and 25."],
+             "“Change both to out of 100. Then compare.”", [DG(20), DG(25)]),
+    ],
+    "youdo": [
+        _hs(45, "“4 columns and 5 squares: 45 out of 100.”"),
+        _sup(["Color half a hundred square: 50 squares, 50%.", "Color 7 columns: 70 squares, 70%.", "Color 9 squares: 9 out of 100."], ["Three bars of 100: shade 50, 70 and 9."],
+             "“Percent means out of 100.”", [DG(50), DG(70), DG(9)]),
+        _sup(["Color 1 quarter (25), 1 half (50) and 2 fifths (40) on 3 hundred squares.", "Write the decimal and percentage under each one. Draw the lines."],
+             ["Bars of 100 in quarters, halves and fifths. Write 25, 50, 40."], "“Find out of 100 first. Then the match is easy.”", [FB(4, 1), FB(2, 1), FB(5, 2)]),
+        _sup(["Use a 100% strip in 5 parts of 20. Color 4: 80.", "80 out of 100 is 0.80 = 0.8."], ["Bar of 100 in 5 parts. Shade 4. Count in 20s: 80."],
+             "“4 fifths is 80 out of 100, not 45.”", [FB(5, 4), DG(80)]),
+        _sup(["Color 3 quarters of a hundred square: 75 squares.", "Check each card: is it 75 out of 100?"], ["Bar of 100 in quarters. Shade 3: 75."],
+             "“3 quarters is 75 out of 100.”", [FB(4, 3), DG(75)]),
+        _sup(["1 fifth: color 20 squares. 0.15 is only 15: not the same.", "0.3: color 3 columns = 30 squares = 30%.", "2 fifths: 40 squares = 40%."],
+             ["Bars of 100: 20 vs 15, 30 vs 30, 40 vs 40."], "“Change both sides to out of 100.”", [DG(20), DG(30), FB(5, 2)]),
+        _sup(["Use a 100% strip in 10 parts of 10%.", "Color 4 parts for walk (2 fifths = 40%) and 5 parts for bus (50%).", "1 part is left: 10% by car."],
+             ["Bar of 100%: 40%, 50% and ?.", "100 − 90 = 10."], "“The whole class is 100%. Find the part that is left.”",
+             [{"k": "barmodel", "mode": "partwhole", "whole": 100, "parts": [40, 50, "?"], "unit": "%", "answer": 10}, FB(5, 2)]),
+        _sup(["Color 1 quarter of a hundred square: 25 squares.", "Color 0.4 on another: 4 columns, 40 squares.", "They are not the same."], ["Two bars of 100: 25 and 40."],
+             "“1 quarter is 25 out of 100: 0.25.”", [DG(25), DG(40)]),
+    ],
+    "exit": [
+        _sup(["Color 1 quarter of a hundred square: 25.", "Color 9 tenths: 9 columns, 90."], ["Bars of 100: shade 25 and 90."], "“Out of 100 first: 25 and 90.”", [FB(4, 1), DG(90)]),
+        _sup(["Color 3 tenths: 3 columns, 30 squares.", "Color 25 squares on another square. 30 is more."], ["Two bars of 100: 30 and 25."], "“Change to out of 100, then compare.”", [DG(30), DG(25)]),
+    ],
+}
+for _sec, _lst in SUP.items():
+    assert len(_lst) == len(L[_sec]), (_sec, len(_lst), len(L[_sec]))
+    for _p, _s in zip(L[_sec], _lst):
+        _p["guide"] += _gd(support=_s)
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we multiply 7 × 8.", steps=["Find 5 × 8 = 40.", "Add 2 more groups of 8: 16.", "40 + 16 = 56."],
+        point="7 × 8 is 7 groups of 8: 5 eights (40) and 2 eights (16) make 56.", ell="Frame: “7 groups of 8 is 56.”",
+        tier2="Multiplication chart: column 8, down to row 7.", watch="Writing 54 or 48. Response: “7 groups of 8.”", tools=[{"k": "multchart", "col": 8, "hit": [7, 8]}],
+        support=_sup(["Make 7 rows of 8 counters.", "Count 5 rows: 40. Add 2 rows: 16. 56."], ["Draw a 7 by 8 array. Split after 5 rows: 40 + 16."], "“7 eights: 5 eights and 2 eights.”",
+                     [{"k": "array", "rows": 7, "cols": 8, "split": 5, "showTotal": True}])),
+    _gd(intro="In this box we find the perimeter of a square with sides of 5 cm.", steps=["A square has 4 equal sides.", "5 + 5 + 5 + 5 = 20.", "Write 20 cm."],
+        point="Perimeter is the distance all the way around: 4 sides of 5 cm, 4 × 5 = 20 cm.", ell="Frame: “The perimeter is 20 cm.”",
+        tier2="Trace the 4 sides with a finger and count.", watch="Writing 25 (area) or 10. Response: “Go all the way around: 4 sides.”",
+        tools=[{"k": "grid", "cols": 7, "rows": 7}],
+        support=_sup(["Make a square with 4 straws of 5 cm.", "Lay the straws end to end and measure: 20 cm."], ["Draw the square on grid paper, 5 squares a side.", "Write 5 on each side. Add: 20."],
+                     "“Perimeter: all the way around.”", [{"k": "grid", "cols": 7, "rows": 7}, {"k": "barmodel", "mode": "equal", "groups": 4, "each": 5, "total": "?", "unit": "cm", "answer": 20}])),
+    _gd(intro="In this box we write 37 hundredths as a decimal.", steps=["37 hundredths is 3 tenths and 7 hundredths.", "Write 0, the point, 3, 7.", "Write 0.37."],
+        point="Hundredths fill 2 places after the point: 37 hundredths is 0.37.", ell="Frame: “37 hundredths is 0.37.”",
+        tier2="Shade 37 squares on a hundred square.", watch="Writing 3.7 or 0.037. Response: “Hundredths: 2 places after the point.”",
+        tools=[{"k": "decimalgrid", "shaded": 37}, {"k": "pvchart", "cols": ["O", "t", "h"], "digits": "0.37"}],
+        support=_sup(["Color 37 squares on a hundred square: 3 columns and 7 squares.", "3 tenths and 7 hundredths: 0.37."], ["Place value chart O . t h: 0, 3, 7."],
+                     "“3 columns are 3 tenths. 7 squares are 7 hundredths.”", [{"k": "decimalgrid", "shaded": 37}])),
+    _gd(intro="In this box we subtract 452 − 178.", steps=["Ones: 2 − 8: exchange 1 ten for 10 ones. 12 − 8 = 4.", "Tens: 4 − 7: exchange 1 hundred. 14 − 7 = 7.", "Hundreds: 3 − 1 = 2. Write 274."],
+        point="We exchange when a column does not have enough; 452 is still 452, made of 3 hundreds, 14 tens and 12 ones.", ell="Frame: “452 − 178 = 274.”",
+        tier2="Base 10 blocks on a place value chart.", watch="Writing 326 (smaller from bigger in each column). Response: “Top number first. Exchange.”",
+        tools=[{"k": "column", "op": "-", "a": 452, "b": 178}],
+        support=_sup(["Build 452 with base 10.", "Exchange 1 ten for 10 ones and 1 hundred for 10 tens.", "Take away 178. Count: 274."], ["Number line: 178 + 22 = 200, + 252 = 452. 22 + 252 = 274."],
+                     "“Count up from 178 to 452: 274.”", [{"k": "numberline", "from": 170, "to": 460, "open": True, "jumps": [[178, 200, "+22"], [200, 452, "+252"]]}])),
+]
+for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g

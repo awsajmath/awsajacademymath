@@ -256,14 +256,15 @@ L["youdo"][7] = dict(stars=3, prompt="5 friends share QR 9.75 equally. Each frie
 up(L,
    warm4=[
        dict(q='<p class="big">8 × 6 =</p>', a="48", slide="8 × 6 = ___", strand="Multiply", when="fluency", calc=True),
-       dict(q='<p class="big">6.3 − 2.48 =</p>', a="3.82", slide="6.3 − 2.48 = ___", strand="Decimals", when="last week", calc=True),
-       dict(q='<p class="big">3,648 ÷ 4 =</p>', a="912", slide="3,648 ÷ 4 = ___", strand="Divide", when="last month", calc=True),
+       dict(q='<p class="big">⅖ + ⅕ =</p>', a="⅗", slide="⅖ + ⅕ = ___", strand="Fractions", when="last week", calc=True),
+       dict(q=f'How many minutes from 3:45 to 4:20?<p class="frame">{BOX} minutes</p>', a="35 minutes",
+            slide="How many minutes from 3:45 to 4:20?", strand="Time", when="last month"),
        dict(q=f'A square has sides of 7 cm. Find the perimeter.<p class="frame">{BOX} cm</p>', a="28 cm",
             slide="A square has sides of 7 cm. Find the perimeter.", strand="Measurement", when="last term"),
    ],
    student_intro="In this lesson we will divide decimals by whole numbers. We share one place at a time.",
-   strands=["multiply facts", "decimals", "divide", "measurement"],
-   tier2="Read each box aloud. Allow a multiplication chart, grid paper and a drawing of the square.",
+   strands=["multiply facts", "fractions", "time", "measurement"],
+   tier2="Read each box aloud. Allow a multiplication chart, fraction strips, a clock and a drawing of the square.",
    learn_intro="In this part we learn 3 words: tenth, hundredth and exchange.",
    prereq=["In this problem we recall a division fact.", "In this problem we exchange 1 one for tenths.",
            "In this problem we use short division."],
@@ -278,3 +279,123 @@ up(L,
    exit=["In this problem we divide 7.32 by 3.", "In this problem we use 8.24 ÷ 4 to find 82.4 ÷ 4."])
 split_frames(L)
 L["ido"][1]["work"] = FR("3.96 ÷ 3") + FR(f"= {BOX} m")
+
+
+# ---------- qw7 (27 Nov): every problem's tools pre-loaded + a visual / concrete support card; warm-up guides ----------
+import json as _json, html as _html, re as _re
+
+
+def _sup(L, S):
+    """S: {part: [(tools, concrete, visual, say), ...]} one per problem. Tools row first, support card last (def-only)."""
+    for sec, lst in S.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, (tools, conc, vis, say) in zip(L[sec], lst):
+            g0 = p.get("guide", "")
+            g = _re.sub(r'^<div class="gtools"[^>]*></div>', '', str(g0))
+            g = (f'<div class="gtools" data-tools="{_html.escape(_json.dumps(tools))}"></div>' + g
+                 + _gd(support=dict(concrete=conc, visual=vis, say=say, tools=tools)))
+            ng = type(g0)(g) if isinstance(g0, str) else g
+            if hasattr(g0, "kw"): ng.kw = dict(g0.kw, tools=tools, support=dict(concrete=conc, visual=vis, say=say, tools=tools))
+            p["guide"] = ng
+
+
+PV = lambda d, cols=("O", "t", "h"): {"k": "pvchart", "cols": list(cols), "digits": d}
+SH = lambda total, groups, ans, unit="": {"k": "barmodel", "mode": "share", "total": total, "groups": groups, "each": "?", "answer": ans, **({"unit": unit} if unit else {})}
+COL = lambda op, a, b, **k: {"k": "column", "op": op, "a": a, "b": b, **k}
+_sup(L, {
+    "prereq": [
+        ([COL("÷", 24, 2, layout="short"), {"k": "bundles", "tens": 2, "ones": 4}],
+         ["Show 24 with 2 ten rods and 4 cubes.", "Share into 2 rows: 1 rod and 2 cubes each.", "Each row is 12."],
+         ["Draw 2 circles.", "Draw 1 ten and 2 ones in each circle: 12."], "“We share the tens, then the ones. Each group gets 12.”"),
+        ([PV(1, ("O", "t")), {"k": "decimalgrid", "grid": 10, "shaded": 10, "show": "hidden"}],
+         ["Put a 1 counter in the ones column.", "Exchange it for 0.1 counters.", "Count them: 10 tenths."],
+         ["Shade a strip cut into 10 equal parts.", "All 10 parts make 1 whole."], "“1 whole cut into 10 equal parts: 10 tenths make 1 one.”"),
+        ([COL("÷", 96, 3, layout="short"), PV(96, ("T", "O"))],
+         ["Show 96: 9 tens and 6 ones.", "Share the 9 tens into 3 rows: 3 each.", "Share the 6 ones: 2 each. 32."],
+         ["Draw 3 circles.", "Put 3 tens and 2 ones in each."], "“Short division is sharing one column at a time.”"),
+    ],
+    "ido": [
+        ([PV(2.4, ("O", "t")), SH(2.4, 2, 1.2)],
+         ["Show 2.4: 2 ones, 4 tenths.", "Share into 2 rows: 1 one and 2 tenths each: 1.2.", "Show 0.24 and share again: 0.12."],
+         ["Draw a bar of 2.4 cut into 2 equal parts.", "Each part is 1.2. Do the same for 0.24."], "“The same digits as 24 ÷ 2, but tenths and hundredths, so the answer is 10 times smaller.”"),
+        ([PV(3.96), SH(3.96, 3, 1.32, "m")],
+         ["Show 3.96 with counters.", "Share each column into 3 rows: ones, tenths, hundredths.", "Read one row: 1.32."],
+         ["Draw a 3.96 m bar cut into 3 equal pieces.", "Label each piece 1.32 m."], "“Each piece gets 1 one, 3 tenths and 2 hundredths.”"),
+        ([PV(5.28), SH(5.28, 4, 1.32)],
+         ["Show 5.28. Share the 5 ones into 4 rows: 1 each, 1 left.", "Exchange the 1 one for 10 tenths: 12 tenths.", "Share 12 tenths, then 8 hundredths: 1.32."],
+         ["Draw 4 circles.", "Write 1, then 0.3, then 0.02 in each: 1.32."], "“A one we cannot share becomes 10 tenths. Nothing is lost.”"),
+    ],
+    "wedo": [
+        ([PV(4.08), SH(4.08, 4, 1.02)],
+         ["Show 4.08: 4 ones, 0 tenths, 8 hundredths.", "Share into 4 rows: 1 one, 0 tenths, 2 hundredths.", "Read one row: 1.02."],
+         ["Draw a place value chart with 4 rows.", "Write 0 in the empty tenths."], "“No tenths in each group. The 0 holds the tenths place.”"),
+        ([PV(6.45), SH(6.45, 3, 2.15)],
+         ["Show 6.45. Share 6 ones into 3 rows: 2 each.", "Share 4 tenths: 1 each, 1 left. Exchange it: 15 hundredths.", "Share 15 hundredths: 5 each. 2.15."],
+         ["Draw a bar of 6.45 cut into 3 equal parts.", "Each part is 2.15."], "“We exchange the tenth that is left for 10 hundredths.”"),
+        ([PV(4.2), SH(4.2, 4, 1.05)],
+         ["Show 4.2. Share 4 ones into 4 rows: 1 each.", "2 tenths cannot share into 4. Exchange for 20 hundredths.", "Share 20 hundredths: 5 each. 1.05."],
+         ["Draw 4 circles. Write 1 in each.", "Split 20 hundredths: 0.05 in each."], "“4.2 is the same as 4.20. The hundredths are there to use.”"),
+        ([PV(3.6, ("O", "t")), SH(3.6, 6, 0.6)],
+         ["Show 36 tenths: 3 ones exchanged for 30 tenths, plus 6 tenths.", "Share into 6 rows: 6 tenths each: 0.6.", "Do the same with 36 hundredths: 0.06."],
+         ["Bar of 3.6 cut into 6 equal parts.", "Each part is 0.6."], "“36 tenths ÷ 6 = 6 tenths. 36 hundredths ÷ 6 = 6 hundredths.”"),
+    ],
+    "youdo": [
+        ([PV(3.9, ("O", "t")), SH(3.9, 3, 1.3)],
+         ["Show 3 ones and 9 tenths.", "Share into 3 rows.", "Read one row: 1 one, 3 tenths."],
+         ["Draw 3 circles.", "Write 1 and 0.3 in each: 1.3."], "“Each group gets 1 one and 3 tenths.”"),
+        ([PV(0.72), SH(0.72, 9, 0.08), {"k": "multchart", "col": 9, "hit": [8, 9]}],
+         ["Show 0.72: 7 tenths, 2 hundredths.", "Exchange the 7 tenths: 72 hundredths.", "Share into 9 rows: 8 hundredths each."],
+         ["Write each one in tenths or hundredths: 54 tenths, 72 hundredths, 36 tenths.", "Use the fact, then the unit."], "“72 hundredths ÷ 9 = 8 hundredths. That is 0.08, not 0.8.”"),
+        ([PV(8.4, ("O", "t")), SH(8.4, 4, 2.1)],
+         ["Show 8 ones and 4 tenths.", "Share into 4 rows: 2 ones and 1 tenth each.", "Read one row: 2.1."],
+         ["Draw 4 circles.", "Write 2 and 0.1 in each."], "“Share each column. Every group gets the same.”"),
+        ([PV(13.2, ("T", "O", "t")), SH(13.2, 6, 2.2)],
+         ["Show 13.2. Exchange the 1 ten for 10 ones: 13 ones.", "Share 13 ones into 6 rows: 2 each, 1 left.", "Exchange: 12 tenths. Share: 2 each. 2.2."],
+         ["Bar of 13.2 cut into 6 equal parts.", "Each part is 2.2."], "“13 ones ÷ 6 = 2, 1 left. The 1 left becomes 10 tenths.”"),
+        ([PV(25.6, ("T", "O", "t")), SH(25.6, 8, 3.2), {"k": "multchart", "col": 8}],
+         ["Show 25.6: 25 ones and 6 tenths.", "Share 25 ones into 8 rows: 3 each, 1 left.", "Exchange: 16 tenths. Share: 2 each. 3.2."],
+         ["Bar of 25.6 cut into 8 equal parts.", "Each part is 3.2."], "“3 eights is 24. 1 one is left: exchange it for 10 tenths.”"),
+        ([PV(18.48, ("T", "O", "t", "h")), SH(18.48, 6, 3.08)],
+         ["Show 18.48: 18 ones, 4 tenths, 8 hundredths.", "Share 18 ones into 6 rows: 3 each.", "4 tenths cannot share: exchange for 40 hundredths. 48 ÷ 6 = 8."],
+         ["Draw 6 circles. Write 3, 0 tenths, 0.08 in each.", "Read one: 3.08."], "“No tenths in each group, so 0 holds the place: 3.08.”"),
+        ([PV(4.12), SH(4.12, 2, 2.06)],
+         ["Show 4.12. Share into 2 rows: 2 ones each.", "1 tenth cannot share: exchange for 10 hundredths: 12 hundredths.", "6 hundredths each: 2.06."],
+         ["Draw 2 circles: 2, 0 tenths, 0.06 in each.", "Check Jo: 2.6 + 2.6 = 5.2, not 4.12."], "“Check by multiplying back: 2.06 × 2 = 4.12.”"),
+        ([{"k": "coins", "bills": [5, 1, 1, 1, 1], "coins": [0.5, 0.25], "price": "QR 9.75", "grade": "Grade 5"}, SH(9.75, 5, 1.95, "QR"), COL("-", "1.95", "0.80")],
+         ["Make QR 9.75 with notes and coins.", "Share into 5 piles; exchange notes for coins when needed: QR 1.95 each.", "Take away QR 0.80 from one pile: QR 1.15."],
+         ["Bar of QR 9.75 cut into 5 equal parts: QR 1.95.", "Part-whole bar: 1.95 = 0.80 + ?"], "“First share. Then take away what each friend spends.”"),
+    ],
+    "exit": [
+        ([PV(7.32), SH(7.32, 3, 2.44)],
+         ["Show 7.32. Share 7 ones into 3 rows: 2 each, 1 left.", "Exchange: 13 tenths. Share: 4 each, 1 left.", "Exchange: 12 hundredths. Share: 4 each. 2.44."],
+         ["Bar of 7.32 cut into 3 equal parts.", "Each part is 2.44."], "“Every leftover moves to the next column as 10 smaller units.”"),
+        ([PV(82.4, ("T", "O", "t")), PV(8.24)],
+         ["Show 8.24 and 82.4 on two charts.", "Each digit of 82.4 is one place left: 10 times bigger.", "So the answer 2.06 becomes 20.6."],
+         ["Write 8.24 ÷ 4 = 2.06 under 82.4 ÷ 4 = ?", "Draw arrows: × 10 on both sides."], "“10 times bigger number, same groups, so 10 times bigger answer.”"),
+    ],
+})
+
+_W = lambda intro, steps, point, ell, tier2, watch, tools, sup: _gd(intro=intro, steps=steps, point=point, ell=ell, tier2=tier2, watch=watch,
+                                                                     tools=tools, support=dict(zip(("concrete", "visual", "say"), sup), tools=tools))
+L["warm4_guides"] = [
+    _W("In this box we multiply 8 × 6.", ["Think 8 groups of 6.", "Double 4 × 6 = 24.", "Write 48."],
+       "8 × 6 is double 4 × 6, because 8 groups is 2 lots of 4 groups.", "Frame: “8 times 6 is ___.”", "Multiplication chart: column 6, down to row 8.",
+       "Writing 46 or 54. Response: “4 sixes is 24. Double it.”", [{"k": "multchart", "col": 6, "hit": [8, 6]}, {"k": "array", "rows": 8, "cols": 6}],
+       (["Make 8 rows of 6 counters.", "Count in 6s: 6, 12 ... 48."], ["Draw an array 8 rows of 6.", "Split it into two 4 × 6 arrays: 24 + 24."], "“8 × 6 is 8 equal groups of 6.”")),
+    _W("In this box we add fifths.", ["Look at the denominators: both fifths.", "Add the numerators: 2 + 1 = 3.", "Write 3 fifths."],
+       "Fifths are the same size parts, so we count them: 2 fifths and 1 fifth is 3 fifths. The denominator stays 5.", "Frame: “2 fifths plus 1 fifth is ___ fifths.”",
+       "Fraction strips in fifths.", "Writing 3 tenths (adding the denominators). Response: “Are the parts still fifths? Count the parts.”",
+       [{"k": "fractionbar", "den": 5, "shaded": 3}, {"k": "numberline", "from": 0, "to": 1, "den": 5, "jumps": [[0, 0.4, "2 fifths"], [0.4, 0.6, "1 fifth"]]}],
+       (["Take a strip of 5 equal parts.", "Shade 2 parts, then 1 more part.", "Count the shaded parts: 3 fifths."], ["Draw a bar in 5 equal parts.", "Shade 2, then 1: 3 of 5 parts."], "“We count fifths, like counting apples. The size of the part stays the same.”")),
+    _W("In this box we find the time from 3:45 to 4:20.", ["Count on from 3:45 to 4:00: 15 minutes.", "Count on from 4:00 to 4:20: 20 minutes.", "Add: 35 minutes."],
+       "We bridge to the hour because an hour has 60 minutes, not 100.", "Frame: “From 3:45 to 4:20 is ___ minutes.”", "A clock and a time number line.",
+       "Writing 75 (4:20 − 3:45 as numbers). Response: “An hour is 60 minutes. Stop at 4:00 first.”",
+       [{"k": "clock", "time": "3:45", "to": "4:20"}, {"k": "numberline", "from": 0, "to": 40, "step": 5, "jumps": [[0, 15, "to 4:00"], [15, 35, "to 4:20"]]}],
+       (["Set a clock to 3:45.", "Move the minute hand to 4:00: 15 minutes.", "Move on to 4:20: 20 more. 35 in all."], ["Draw a time line 3:45, 4:00, 4:20.", "Label the jumps 15 and 20."], "“Jump to the hour first, then on.”")),
+    _W("In this box we find the perimeter of a square.", ["A square has 4 equal sides.", "Add 7 four times, or 4 × 7.", "Write 28 cm."],
+       "Perimeter is the distance all the way around. A square has 4 sides of 7 cm.", "Frame: “The perimeter is ___ cm.”", "Draw the square and label all 4 sides 7 cm.",
+       "Writing 49 (the area). Response: “Walk your finger around the edge. How many sides?”",
+       [{"k": "grid", "cols": 9, "rows": 9}, {"k": "barmodel", "mode": "equal", "groups": 4, "each": 7, "total": "?", "answer": 28, "unit": "cm"}],
+       (["Make a square with 4 sticks of 7 cm.", "Lay the sticks in a line and measure: 28 cm."], ["Draw a 7 by 7 square on grid paper.", "Write 7 on each side: 7 + 7 + 7 + 7 = 28."], "“Perimeter is all 4 sides added.”")),
+]
+for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g

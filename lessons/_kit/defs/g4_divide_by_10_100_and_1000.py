@@ -37,7 +37,7 @@ L = dict(
     student_intro="In this lesson we will divide by 10, 100 and 1,000. The digits move to the right. The number gets smaller.",
     warm4=[
         W(big("9 × 7 ="), "63", "9 × 7 = ___", "Multiply", "fluency", calc=True),
-        W(f'Complete.{fr(f"24 × 100 = {BOX}")}', "2,400", "24 × 100 = ___", "Multiply by 100", "last week"),
+        W(f'Round 46 to the nearest 10.{fr(BOX)}', "50", "Round 46 to the nearest 10.", "Rounding", "earlier grade"),
         W(f'Circle the smaller number.{choices(["7,050", "7,005"])}', "7,005", "Circle the smaller number: 7,050 or 7,005", "Compare numbers", "last month"),
         W(f'Find the total.{vis(coins_svg([500, 500, 100, 100], grade="Grade 4"))}{fr("QR " + BOX)}', "QR 12",
           "Find the total: QR 5, QR 5, QR 1 and QR 1.", "Money", "last term"),
@@ -94,7 +94,7 @@ L["guide"] = guide(
     dnm="the digits move. Never “take off a zero”: say “the digits move right”. A 0 that moves past the ones is not needed; a 0 that lands in the ones holds it: 4,500 ÷ 10 = 450.",
     model="A place value chart (TTh to O) with arrows from each digit 1, 2 or 3 places to the right; then measures (g to kg, cm to m).",
     avoid="Short or long division here: this is place value. Answers that are not whole numbers (decimals are Grade 5).",
-    strands=["multiply", "multiply by 100", "compare numbers", "money"],
+    strands=["multiply", "rounding", "compare numbers", "money"],
     checks=["60 ÷ 10 = 6.", "1 hundred = 10 tens.", "The 5 in 2,050 is worth 50."],
     gate="if 1 hundred = 10 tens is not secure, ÷ 10 answers will be guesses. Run the TA pre-teach: exchange 1 hundred for 10 ten rods.",
     vocab=[("divide by 10", "make a number 10 times smaller"), ("place value chart", "TTh, Th, H, T, O"), ("placeholder", "a 0 in an empty place")],
@@ -112,7 +112,7 @@ L["guide"] = guide(
     show="“Sam says 6,000 ÷ 100 = 600. Is Sam right?” (No: 60.)",
     stems="“When I divide by ___, the digits move ___ places to the right.” “___ ÷ ___ = ___.”",
     support="Place value counters (1 to 10,000), a place value chart, a meter stick and kg scales.")
-L["warm_guide"] = warm_guide(["multiply", "multiply by 100", "compare numbers", "money"],
+L["warm_guide"] = warm_guide(["multiply", "rounding", "compare numbers", "money"],
                              "Read the boxes aloud. Have a multiplication chart, a place value chart and play notes (QR 1, QR 5).")
 L["learn_guide"] = gd(intro="In this lesson we will divide by 10, 100 and 1,000.",
                       point="Each place is 10 times smaller than the place on its left, so ÷ 10 moves every digit 1 place right; ÷ 100 is ÷ 10 twice.",
@@ -178,11 +178,11 @@ finish(L, {
         N("In this problem we change 8,000 g to kg.", "1,000 g = 1 kg, so ÷ 1,000: 8 kg.",
           ["1,000 g = 1 kg.", "8,000 ÷ 1,000.", "8 kg."], "Teach “1 kg = 1,000 g” with a 1 kg bag.", "Count on the chart: 3 jumps.",
           "Writing 80 kg. Response: “Is a bag of rice 80 kg?”", tell="“g to kg: ÷ 1,000.”",
-          tools=[{"k": "convert", "from": "g", "to": "kg", "value": 8000}], reveals="Uses ÷ 1,000 to convert."),
+          tools=[{"k": "convert", "pair": "kg-g", "rows": [1, 8]}, PV(8000)], reveals="Uses ÷ 1,000 to convert."),
         N("In this problem we change 900 cm to m.", "100 cm = 1 m, so ÷ 100: 9 m.",
           ["100 cm = 1 m.", "900 ÷ 100.", "9 m."], "Teach “1 m = 100 cm” with a meter stick.", "Lay 9 meter sticks end to end.",
           "Writing 90 m. Response: “Is a rope 90 m long?”", tell="“cm to m: ÷ 100.”",
-          tools=[{"k": "convert", "from": "cm", "to": "m", "value": 900}], reveals="Uses ÷ 100 to convert."),
+          tools=[{"k": "convert", "pair": "m-cm", "rows": [1, 9]}, PV(900)], reveals="Uses ÷ 100 to convert."),
     ],
     "exit": [
         N("In this problem we find 4,700 ÷ 100.", "2 places right: 47.", ["Move each digit 2 places right.", "47."],
@@ -194,3 +194,98 @@ finish(L, {
           reveals="Explains placeholders."),
     ],
 })
+
+
+# ---- 26 Nov additions (qw7): visual / concrete support card on every problem, warm-up guides, tools pre-loaded
+def _sup(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _add_support(L, sup):
+    for sec, lst in sup.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, s in zip(L[sec], lst):
+            kw = dict(getattr(p.get("guide"), "kw", {}) or {})
+            assert kw, (sec, p.get("prompt"))
+            kw["support"] = s
+            p["guide"] = gd(**kw)
+
+
+def _dv(n, by, word):
+    """support card for n ÷ by on the chart: slide every counter right, 1 column for each ÷ 10."""
+    v = int(n.replace(",", "")); a = f"{v // by:,}"; k = PL[by]
+    return _sup([f"Put {n} on a place value chart with place value counters.", f"÷ {by:,}: slide every counter {k} column{'s' if k > 1 else ''} to the right.", f"Read the new number: {a}."],
+                [f"Draw the chart. Write {n} in the top row.", f"Draw an arrow from each digit {k} place{'s' if k > 1 else ''} right.", f"Write {a} in the bottom row."],
+                word, [PV(n.replace(",", "")), PV(a.replace(",", ""))])
+
+
+_add_support(L, {
+    "prereq": [
+        _sup(["Make 60 with 6 ten rods.", "Each ten rod is 10 ones. 60 ÷ 10: how many groups of 10? 6."], ["Draw 6 tens. Ring each ten: 6 groups."],
+             "“60 is 6 tens. 6 groups of 10.”", [PV(60), {"k": "bundles", "tens": 6, "ones": 0}]),
+        _sup(["Lay 10 ten rods on a hundred flat.", "They cover it exactly."], ["Draw a hundred square. Split it into 10 columns of 10."],
+             "“10 tens make 1 hundred.”", [PV(100), {"k": "bundles", "tens": 10, "ones": 0}]),
+        _sup(["Put 2,050 on a chart with counters: 2 thousands, 0 hundreds, 5 tens, 0 ones.", "The 5 counters are in the tens: 5 tens."], ["Draw the chart Th H T O. Write 2, 0, 5, 0. Shade the tens."],
+             "“The 5 is in the tens place, so it is worth 50.”", [PV(2050)]),
+    ],
+    "ido": [
+        _dv("2,400", 100, "“÷ 100 is ÷ 10 two times: 2 places right.”"),
+        _dv("380", 10, "“÷ 10: each digit is worth 10 times less, 1 place right.”"),
+    ],
+    "wedo": [
+        _dv("150", 10, "“1 place right: 1 hundred becomes 1 ten, 5 tens become 5 ones.”"),
+        _dv("7,000", 100, "“2 places right: the 7 lands in the tens. The empty ones get a 0.”"),
+        _dv("5,000", 100, "“÷ 100 is 2 places. Tiny moved only 1 place: that is ÷ 10.”"),
+        _sup(["Put 23 on the chart with counters.", "× 10 undoes ÷ 10: slide every counter 1 column left: 230.", "Check: slide 230 right 1 column: 23."],
+             ["Chart: 23 in the bottom row, arrows 1 place left.", "Write 230 in the top row."], "“÷ 10 and × 10 undo each other.”", [PV(23), PV(230)]),
+    ],
+    "youdo": [
+        _dv("260", 10, "“1 place right for ÷ 10.”"),
+        _sup(["Put 5,000 on the chart.", "Slide 1 column right: 500. 2 columns: 50. 3 columns: 5."], ["One chart, three rows: 500, 50, 5.", "1, 2, 3 arrows."],
+             "“Count the zeros in 10, 100, 1,000: that many places.”", [PV(5000), PV(500), PV(50)]),
+        _dv("3,600", 100, "“2 places right for ÷ 100.”"),
+        _sup(["Put 320 on the chart: slide 1 column right: 32.", "Put 3,200: slide 2 columns: 32. Put 32,000: slide 3 columns: 32."], ["Three charts, each ending in 32.", "The bigger the number, the more places it moves."],
+             "“Different numbers, different divisors: all make 32.”", [PV(320), PV(3200), PV(32000)]),
+        _dv("4,000", 100, "“÷ 100 is 2 places: 40, not 400.”"),
+        _sup(["Put each number on the chart and slide its counters.", "600 ÷ 10: 60. 6,000 ÷ 100: 60. 6,000 ÷ 10: 600. 60,000 ÷ 1,000: 60."],
+             ["Write each answer under its card.", "Circle the cards that say 60."], "“Check every card. More than one can be right.”", [PV(600), PV(6000), PV(60000)]),
+        _sup(["Hold a 1 kg bag: it is 1,000 g.", "8,000 g is 8 bags of 1,000 g: 8 kg.", "On the chart, slide 8,000 three columns right: 8."], ["Bar: 8,000 g in groups of 1,000 g: 8 groups."],
+             "“1,000 g = 1 kg. Divide by 1,000.”", [{"k": "convert", "pair": "kg-g", "rows": [1, 8]}, {"k": "barmodel", "mode": "group", "total": 8000, "each": 1000, "groups": "?", "unit": "g", "answer": 8}]),
+        _sup(["Lay meter sticks along 900 cm of string: 9 sticks.", "On the chart, slide 900 two columns right: 9."], ["Bar: 900 cm in groups of 100 cm: 9 groups."],
+             "“100 cm = 1 m. Divide by 100.”", [{"k": "convert", "pair": "m-cm", "rows": [1, 9]}, {"k": "barmodel", "mode": "group", "total": 900, "each": 100, "groups": "?", "unit": "cm", "answer": 9}]),
+    ],
+    "exit": [
+        _dv("4,700", 100, "“2 places right: 47.”"),
+        _dv("4,500", 10, "“1 place right. The 0 lands in the ones and holds the place: 450.”"),
+    ],
+})
+
+L["warm4_guides"] = [
+    gd(intro="In this box we multiply 9 × 7.", steps=["Find 10 × 7 = 70.", "Take away 1 group of 7.", "70 − 7 = 63."],
+       point="9 × 7 is 9 groups of 7: 10 groups of 7 is 70, so 9 groups is 7 less, 63.", ell="Frame: “9 groups of 7 is 63.”",
+       tier2="Multiplication chart: column 7, down to row 9.", watch="Writing 56 or 72. Response: “9 groups of 7.”",
+       tools=[{"k": "multchart", "col": 7, "hit": [9, 7]}],
+       support=_sup(["Make 9 rows of 7 counters.", "Count 5 rows: 35. Add 4 rows: 28. 63."], ["Draw a 9 by 7 array. Split after 5 rows: 35 + 28."],
+                    "“9 sevens: 5 sevens and 4 sevens.”", [{"k": "array", "rows": 9, "cols": 7, "split": 5, "showTotal": True}])),
+    gd(intro="In this box we round 46 to the nearest 10.", steps=["The tens before and after: 40 and 50.", "46 is past the middle, 45.", "Write 50."],
+       point="46 is between 40 and 50 and closer to 50, so it rounds to 50.", ell="Frame: “46 is closer to 50.”",
+       tier2="Count the steps on the number line: 6 back to 40, 4 on to 50.", watch="Writing 40. Response: “Which ten is closer?”",
+       tools=[{"k": "numberline", "from": 40, "to": 50, "step": 1, "labels": "all", "marks": [46]}],
+       support=_sup(["Make 46 with 4 tens and 6 ones.", "How many more to make 50? 4. How many back to 40? 6."], ["Number line 40 to 50. Mark 46 and the middle, 45."],
+                    "“Closer to 50, so 46 rounds to 50.”", [{"k": "numberline", "from": 40, "to": 50, "step": 1, "labels": "all", "marks": [45, 46]}])),
+    gd(intro="In this box we find the smaller number: 7,050 or 7,005.", steps=["Thousands: both 7.", "Hundreds: both 0.", "Tens: 5 and 0. 0 is smaller.", "Circle 7,005."],
+       point="Compare from the greatest place. The first place that is different is the tens: 0 tens is less than 5 tens.", ell="Frame: “7,005 is less than 7,050.”",
+       tier2="Write both numbers in a place value chart, one under the other.", watch="Circling 7,050 (looks at the 5 at the end). Response: “Compare the tens first.”",
+       tools=[{"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": "7050"}, {"k": "compare", "a": "7,050", "b": "7,005"}],
+       support=_sup(["Build both numbers with counters on two charts.", "Compare column by column from the left: the tens differ."], ["Number line 7,000 to 7,060. Mark 7,005 and 7,050."],
+                    "“5 tens is more than 5 ones.”", [{"k": "numberline", "from": 7000, "to": 7060, "step": 5, "labels": [7000, 7005, 7050, 7060], "marks": [7005, 7050]}])),
+    gd(intro="In this box we find the total of QR 5, QR 5, QR 1 and QR 1.", steps=["Add the QR 5 notes: 10.", "Add the QR 1 notes: 2.", "QR 10 + QR 2 = QR 12."],
+       point="Count the biggest notes first, then count on: 5, 10, 11, 12.", ell="Frame: “The total is QR 12.”",
+       tier2="Use play notes and count on.", watch="Writing QR 4 (counting the notes). Response: “Count the value on each note.”",
+       tools=[{"k": "coins", "bills": [5, 5, 1, 1], "total": False}],
+       support=_sup(["Put 2 play QR 5 notes and 2 QR 1 notes on the table.", "Count on: 5, 10, 11, 12."], ["Number line 0 to 12: jumps of 5, 5, 1, 1."],
+                    "“Count the value, not the number of notes.”", [{"k": "coins", "bills": [5, 5, 1, 1]}, {"k": "numberline", "from": 0, "to": 12, "step": 1, "labels": "all", "jumps": [[0, 5, "+5"], [5, 10, "+5"], [10, 11, "+1"], [11, 12, "+1"]]}])),
+]
+for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g

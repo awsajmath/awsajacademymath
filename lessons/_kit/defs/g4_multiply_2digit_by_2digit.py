@@ -215,7 +215,7 @@ from lessons import coins_svg
 from defs._yb21 import intros, fit_boxes, warm_guide, FR
 L["warm4"] = [
     dict(q='<p class="big">7 × 9 =</p>', a="63", slide="7 × 9 = ___", strand="Multiply", when="fluency", calc=True),
-    dict(q='<p class="big">1,213 × 3 =</p>', a="3,639", slide="1,213 × 3 = ___", strand="Multiply", when="last week", calc=True),
+    dict(q=f'Find how long it is from 3:40 to 4:15.{FR(BOX + " minutes")}', a="35 minutes", slide="How long is it from 3:40 to 4:15?", strand="Time", when="last week"),
     dict(q=f'Round 6,749 to the nearest 10.{FR(BOX)}', a="6,750", slide="Round 6,749 to the nearest 10.",
          strand="Place value", when="last month"),
     dict(q=f'Find the total.<div class="vis">{coins_svg([50, 50, 50, 10], grade="Grade 4")}</div>{FR("QR " + BOX)}', a="QR 1.60",
@@ -223,8 +223,8 @@ L["warm4"] = [
 ]
 L["warm"] = [dict(low=L["warm4"][0], high=L["warm4"][2]), dict(low=L["warm4"][1], high=L["warm4"][3])]
 L["student_intro"] = "In this lesson we will multiply a 2-digit number by a 2-digit number. We use the column method."
-warm_guide(L, ["multiply facts", "multiply 4-digit by 1-digit", "rounding", "money"],
-           extra_tier2="Read each box aloud. Allow a multiplication chart and play coins (QR 0.50, 0.10).")
+warm_guide(L, ["multiply facts", "time", "rounding", "money"],
+           extra_tier2="Read each box aloud. Allow a multiplication chart, a clock and play coins (QR 0.50, 0.10).")
 L["youdo"][1]["work"] = FR(f'{BOX} + {BOX} + {BOX} + {BOX}') + FR(f'= {BOX}')
 L["youdo"][6] = dict(L["youdo"][6], svg=None, work="", multistep=True)
 # You Do 8: 3-digit × 2-digit in columns (CCSS NBT test format, used again in Grade 5)
@@ -264,3 +264,94 @@ L["wedo"][1]["a"] = "Estimate 40 × 20 = 800. " + L["wedo"][1]["a"]
 del L["wedo"][3]
 del L["wedo"][0]          # 21 × 14 (no exchange) repeats I Do 1; the page cap is 5
 del L["ido"][1]           # 43 × 26: the same routine is modelled in We Do 1 (35 × 23, an exchange); page cap 5
+
+
+# ---- 27 Nov (QA qw7): Visual / concrete support card on every problem, warm-up wording and tools (pre-loaded)
+from lessons import _gd as _gd0
+
+
+def _sup(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _add_support(L, sup):
+    """append the support card to each problem's note; a note with no Tools row gets the card's tools as its Tools row."""
+    for sec, lst in sup.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, s in zip(L[sec], lst):
+            g = str(p.get("guide") or "")
+            if 'class="gtools"' not in g.split("<details")[0]: g = _gd0(tools=s["tools"]) + g
+            p["guide"] = g + _gd0(support=s)
+
+
+CX = lambda a, b: {"k": "column", "op": "x", "a": str(a), "b": str(b)}
+AR = lambda r, c, sp=None: {"k": "array", "rows": r, "cols": c, "showTotal": True, **({"split": sp} if sp else {})}
+
+
+def _mul(a, b):
+    """support card for a × b (2-digit b): base 10 area model in 4 parts, then the 2 rows of the column method."""
+    at, ao, bt, bo = a // 10 * 10, a % 10, b // 10 * 10, b % 10
+    ones, tens = a * bo, a * bt
+    parts = [f"{at} × {bt} = {at * bt:,}", f"{ao} × {bt} = {ao * bt}", f"{at} × {bo} = {at * bo}", f"{ao} × {bo} = {ao * bo}"]
+    return _sup([f"On squared paper, outline a {a} by {b} rectangle (or lay base 10 rods and cubes in an area model).",
+                 f"Split it: {a} = {at} + {ao} across, {b} = {bt} + {bo} down. 4 parts: " + "; ".join(parts) + ".",
+                 f"Bottom row ({bo} ones) is {ones:,}. Top rows ({bt}) are {tens:,}. Add: {a * b:,}."],
+                [f"Column method: {a} × {bo} = {ones:,} (ones row).", f"Write the placeholder 0, then {a} × {bt // 10} tens = {tens:,}.", f"Add the 2 partial products: {ones:,} + {tens:,} = {a * b:,}."],
+                f"“The {bt // 10} in {b} is {bt // 10} tens, so that row is {a} × {bt}. The 0 holds the ones place.”", [CX(a, b), {"k": "grid", "cols": 14, "rows": 8}])
+
+
+_add_support(L, {
+    "prereq": [
+        _sup(["Make 7 groups of 3 tens rods: 21 tens.", "21 tens = 210."], ["Draw 7 jumps of 30 on a number line: 210."], "“7 × 3 = 21, so 7 × 3 tens = 21 tens.”",
+             [{"k": "pvchart", "cols": ["H", "T", "O"], "digits": "210"}, {"k": "numberline", "from": 0, "to": 210, "step": 30, "labels": "all"}]),
+        _sup(["Make 3 groups of 47 with base 10: 12 tens and 21 ones.", "Swap 20 ones for 2 tens: 14 tens and 1 one.", "Swap 10 tens for 1 hundred: 141."],
+             ["Area model: 40 × 3 = 120 and 7 × 3 = 21. 120 + 21 = 141."], "“10 ones make 1 ten. We exchange.”", [CX(47, 3), {"k": "pvchart", "cols": ["H", "T", "O"], "digits": "47"}]),
+        _sup(["Build 84 and 560 with base 10.", "Join them: 6 hundreds, 4 tens, 4 ones: 644."], ["Column: ones under ones. 84 + 560 = 644."], "“Line up ones with ones.”",
+             [{"k": "column", "op": "+", "a": "560", "b": "84"}]),
+    ],
+    "ido": [_mul(32, 21),
+            _sup(["Round: 28 is about 30, 41 is about 40. Make 30 × 40 = 1,200 with base 10 flats (12 hundreds).", "Sam's 140 is far smaller.", "28 × 1 = 28. 28 × 40 = 1,120. 28 + 1,120 = 1,148."],
+                 ["Column method: the second row must be 28 × 40 = 1,120, with the placeholder 0."], "“The 4 is 4 tens. Sam multiplied by 4, not 40.”", [CX(28, 41), {"k": "grid", "cols": 14, "rows": 8}])],
+    "wedo": [_mul(35, 23), _mul(52, 16)],
+    "youdo": [
+        _sup(["Make 8 groups of 7 cubes: 56.", "Make 8 groups of 7 tens rods: 56 tens = 560.", "Same for 23 × 3 = 69 and 23 × 3 tens = 690."],
+             ["Place value chart: 56 ones, then 56 tens. The digits move one place left."], "“10 times bigger: each digit moves to the next place.”",
+             [{"k": "multchart", "hit": [8, 7]}, {"k": "pvchart", "cols": ["H", "T", "O"], "digits": "560"}]),
+        _mul(31, 12), _mul(24, 12), _mul(45, 32), _mul(67, 24),
+        _sup(["Build 36 × 4 with base 10: 12 tens and 24 ones.", "Swap 20 ones for 2 tens: 14 tens, 4 ones = 144, not 124.", "144 + 720 = 864."],
+             ["Area model: 30 × 4 = 120 and 6 × 4 = 24: 144.", "Ring the 124 in Tiny's working: the exchanged 2 is missing."], "“Check each partial product.”", [CX(36, 24), AR(4, 36)]),
+        _mul(52, 28),
+        _sup(["Estimate: 400 × 50 = 20,000.", "Ones row: 356 × 7 = 2,492.", "Tens row: placeholder 0, 356 × 4 tens = 14,240. Add: 16,732."],
+             ["Area model: 300, 50 and 6 across; 40 and 7 down. 6 parts, then add."], "“Same method, one more digit: ones row, placeholder 0, tens row, add.”",
+             [CX(356, 47), {"k": "grid", "cols": 16, "rows": 8}]),
+    ],
+    "exit": [_mul(23, 14),
+             _sup(["Estimate with base 10 flats: 50 × 60 = 3,000 (30 flats).", "Kim's 423 is about 4 flats: far too small."],
+                  ["Column: 47 × 3 = 141. Placeholder 0, 47 × 6 tens = 2,820. 141 + 2,820 = 2,961."], "“The 6 is 6 tens. Kim did not write the placeholder 0.”", [CX(47, 63)])],
+})
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we multiply 7 × 9.", steps=["Think 7 × 10 = 70.", "Take away 1 seven: 63.", "Write 63."],
+        point="9 sevens is 1 seven less than 10 sevens: 70 − 7 = 63.", ell="Frame: “7 × 9 = 63.”", tier2="Count in 9s on a multiplication chart.",
+        watch="Writing 56 or 72. Response: “Count 7 groups of 9.”", tools=[{"k": "multchart", "hit": [7, 9]}],
+        support=_sup(["Make 7 rows of 9 counters.", "7 rows of 10 would be 70. Take 1 from each row: 63."], ["Draw a 7 by 9 array split after 5 columns: 35 + 28."],
+                     "“1 seven less than 10 sevens.”", [AR(7, 9, 5)])),
+    _gd(intro="In this box we find the time from 3:40 to 4:15.", steps=["3:40 to 4:00: 20 minutes.", "4:00 to 4:15: 15 minutes.", "20 + 15 = 35 minutes."],
+        point="Jump to the next hour first, then on: 20 + 15 = 35.", ell="Frame: “From 3:40 to 4:15 is 35 minutes.”", tier2="Move the minute hand on a clock in 5s.",
+        watch="Writing 75 (415 − 340). Response: “60 minutes in an hour. Jump to 4:00 first.”", tools=[{"k": "clock", "time": "3:40", "to": "4:15"}],
+        support=_sup(["Set a clock to 3:40.", "Move to 4:00: 4 jumps of 5 = 20.", "Move to 4:15: 3 jumps = 15. 35 minutes."], ["Time line: 3:40, jump 20 to 4:00, jump 15 to 4:15."],
+                     "“Jump to the next hour first.”", [{"k": "clock", "time": "3:40", "to": "4:15"}, {"k": "numberline", "from": 0, "to": 35, "open": True, "jumps": [[0, 20, "20 min"], [20, 35, "15 min"]]}])),
+    _gd(intro="In this box we round 6,749 to the nearest 10.", steps=["6,749 is between 6,740 and 6,750.", "The ones digit is 9: past the middle.", "Write 6,750."],
+        point="6,749 is closer to 6,750 than to 6,740.", ell="Frame: “6,749 is closer to 6,750.”", tier2="Mark it on a 6,740 to 6,750 number line.",
+        watch="Writing 6,700 or 6,740. Response: “Nearest 10: look at the tens.”", tools=[{"k": "numberline", "from": 6740, "to": 6750, "step": 1, "labels": "all", "marks": [6749]}],
+        support=_sup(["Build 6,749 with counters.", "1 more one makes 6,750. 9 back makes 6,740.", "1 is less: 6,750."], ["Number line 6,740 to 6,750. Mark 6,749 and the middle, 6,745."],
+                     "“Closer to 6,750.”", [{"k": "numberline", "from": 6740, "to": 6750, "step": 1, "labels": "all", "marks": [6745, 6749]}])),
+    _gd(intro="In this box we find the total of 4 coins.", steps=["3 coins of QR 0.50: QR 1.50.", "Add QR 0.10.", "Write QR 1.60."],
+        point="2 coins of QR 0.50 make QR 1. Then 0.50 and 0.10 more: QR 1.60.", ell="Frame: “The total is QR 1.60.”", tier2="Count the play coins: 50, 100, 150, 160 dirhams.",
+        watch="Writing QR 160 or QR 1.16. Response: “100 dirhams make 1 riyal.”", tools=[{"k": "coins", "coins": [50, 50, 50, 10], "total": False}],
+        support=_sup(["Put out 3 coins of QR 0.50 and 1 coin of QR 0.10.", "Make QR 1 from 2 of the QR 0.50 coins.", "Count on: QR 1, 1.50, 1.60."],
+                     ["Number line 0 to 2 in QR 0.10: jump 0.50, 0.50, 0.50, 0.10."], "“100 dirhams make QR 1.”",
+                     [{"k": "coins", "coins": [50, 50, 50, 10]}])),
+]

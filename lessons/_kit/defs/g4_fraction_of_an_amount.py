@@ -19,8 +19,8 @@ L = dict(
     student_intro="In this lesson we will find a fraction of an amount with a bar model.",
     warm4=[
         calc("8 × 7 =", "56", "Multiply", "fluency"),
-        Wm(big("3 × 2/5 = {F}"), "6/5", "3 × 2/5 = ___", "Fractions", "last week"),
-        calc("4,526 − 1,318 =", "3,208", "Subtract", "last month"),
+        Wm("A square has sides of 5 cm. Find the perimeter." + big("{B} cm"), "20", "A square has sides of 5 cm. Perimeter = ___ cm", "Measurement", "last term"),
+        calc("526 − 318 =", "208", "Subtract", "last month"),
         Wm(f'Which number is a multiple of 6? Circle.{choices(["26", "36", "46"])}', "36", "Which number is a multiple of 6: 26, 36 or 46?",
            "Multiples", "last term"),
     ],
@@ -85,7 +85,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> divide by the denominator (the number of equal parts), never by the numerator. A non-unit fraction is 2 steps: 1 part first, then the parts we want.</div>
 <h4>Key model</h4><p>One bar model: the amount over the whole bar, denominator equal parts, the parts we want shaded.</p>
 <h4>Avoid</h4><p>“Divide by the bottom, times by the top” as a rule with no bar. Always say what 1 part is.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: multiply facts (fluency), fraction × whole number (last week), column subtraction (last month), multiples (last term).</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: multiply facts (fluency), perimeter (last term), column subtraction (last month), multiples (last term).</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>35 ÷ 5 = 7.</li><li>7 × 3 = 21.</li><li>The denominator of 3/4 is 4.</li></ul>
 <div class="dnm"><b>Gate:</b> if division facts are not secure, give a multiplication chart for the whole lesson; the idea, not the fact, is today's goal.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>unit fraction</b> = 1 part of the whole</li><li><b>non-unit fraction</b> = more than 1 part</li><li><b>bar model</b> = a bar split into equal parts</li></ul>
@@ -103,7 +103,7 @@ L["guide"] = {
     "Sheet": """<h4>Student sheet</h4><p>Page 1: the 4 warm-up boxes and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“To find ___ of ___, I divide by ___ and multiply by ___.” “1 part is ___, so ___ parts are ___.”</p><h4>Support</h4><p>Counters, fraction bars, a multiplication chart, grid paper.</p>""",
 }
-L["warm_guide"] = warm_guide("Multiplication chart for box 1; fraction bars for box 2; grid paper for box 3; a hundred square for box 4.")
+L["warm_guide"] = warm_guide("Multiplication chart for box 1; a square drawn on grid paper for box 2; grid paper for box 3; a hundred square for box 4.")
 L["learn_guide"] = _gd(intro="In this part we learn 3 words: unit fraction, non-unit fraction and bar model.",
                        point="The denominator tells how many equal parts the amount is split into; the numerator tells how many parts we take. So we divide, then multiply.",
                        ell="Point to the bar: “whole”, “equal parts”, “1 part”. Students echo. Frame: “To find ___ of ___, I divide by ___ and multiply by ___.”",
@@ -171,7 +171,7 @@ for p, g in zip(L["youdo"], [
     _gd(intro="In this problem we check if each equation is true.", point="★★ 33 ÷ 3 = 11 ✓. 25 ÷ 5 × 2 = 10, not 5. 76 ÷ 4 × 3 = 57 ✓.",
         steps="1. Find 1 part. 2. Multiply by the numerator. 3. Same: True. Not the same: False.", tell="“Work out each one. Then compare.”",
         ell="Teach True = right, False = not right.", tier2="Check one line at a time; cover the others.",
-        watch="Calling 2/5 of 25 = 5 true. Response: “5 is 1 part. 2 parts are 10.”", tools=[{"k": "multchart", "col": 4}]),
+        watch="Calling 2/5 of 25 = 5 true. Response: “5 is 1 part. 2 parts are 10.”", tools=[{"k": "barmodel", "mode": "share", "total": 33, "groups": 3, "each": "?", "answer": 11}, {"k": "barmodel", "mode": "share", "total": 25, "groups": 5, "each": "?", "answer": 5}, {"k": "barmodel", "mode": "share", "total": 76, "groups": 4, "each": "?", "answer": 19}]),
     _gd(intro="In this problem we solve a 2-step word problem.", point="★★ 165 ÷ 3 = 55; students 110; adults 165 − 110 = 55. The adults are 1/3.",
         steps="1. 165 ÷ 3 = 55 (1 part). 2. Students: 55 × 2 = 110. 3. Adults: 165 − 110 = 55.", tell="“Draw the bar first. Which part are the adults?”",
         ell="Pre-teach “the rest”. Frame: “The adults are ___ part.”", tier2="Bar with 3 parts: label 2 parts students, 1 part adults.",
@@ -199,3 +199,100 @@ finish(L)
 from defs._yb24 import fwords as _fw
 for _w in L["warm4"]:
     _w["slide"], _w["a"] = _fw(_w["slide"]), _fw(_w["a"])
+
+
+# ---- 27 Nov (QA qw7): Visual / concrete support card on every problem, warm-up wording and tools (pre-loaded)
+from lessons import _gd as _gd0
+
+
+def _sup(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _add_support(L, sup):
+    """append the support card to each problem's note; a note with no Tools row gets the card's tools as its Tools row."""
+    for sec, lst in sup.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, s in zip(L[sec], lst):
+            g = str(p.get("guide") or "")
+            if 'class="gtools"' not in g.split("<details")[0]: g = _gd0(tools=s["tools"]) + g
+            p["guide"] = g + _gd0(support=s)
+
+
+SH = lambda t, g: {"k": "barmodel", "mode": "share", "total": t, "groups": g, "each": "?", "answer": t // g}
+FB = lambda d, s: {"k": "fractionbar", "den": d, "shaded": s, "labelParts": True}
+MC = lambda r, c: {"k": "multchart", "hit": [r, c]}
+
+
+def _of(n, d, t, name=None):
+    """support card for n/d of t: share t counters into d parts, then take n parts."""
+    one = t // d; ans = one * n
+    c = [f"Take {t} counters. Draw a bar with {d} equal parts.", f"Share the counters into the {d} parts, one at a time: {one} in each."]
+    c += [f"Count the counters in {n} parts: {ans}."] if n > 1 else ["Count 1 part."]
+    v = [f"Draw a bar. Write {t} over it. Split it into {d} equal parts.", f"Write {one} in each part ({t} ÷ {d})."]
+    if n > 1: v.append(f"Shade {n} parts: {one} × {n} = {ans}.")
+    return _sup(c, v, f"“The denominator {d} tells the equal parts. 1 part is {one}. We take {n}.”", [SH(t, d), FB(d, n)])
+
+
+_add_support(L, {
+    "prereq": [
+        _sup(["Take 35 counters.", "Share them into 5 groups: 7 in each."], ["Draw a bar of 35 in 5 equal parts. Count in 5s to 35: 7 jumps."],
+             "“5 times what is 35?”", [SH(35, 5), {"k": "multchart", "col": 5}]),
+        _sup(["Make 3 groups of 7 cubes.", "Count in 7s: 7, 14, 21."], ["Draw a 3 by 7 array."], "“3 groups of 7 is 21.”",
+             [{"k": "array", "rows": 3, "cols": 7, "showTotal": True}, MC(7, 3)]),
+        _sup(["Fold a paper strip into 4 equal parts.", "Color 3 parts.", "4 parts in all: the denominator is 4."],
+             ["Draw a bar with 4 parts, 3 shaded. Write the fraction: 3 on top, 4 under."], "“The number under the line counts the equal parts.”", [FB(4, 3)]),
+    ],
+    "ido": [_of(1, 5, 35), _of(3, 5, 35)],
+    "wedo": [_of(2, 3, 27), _of(3, 4, 48),
+             _sup(["Take 20 counters. Share into 5 parts: 4 in each.", "2 parts: 8.", "Share into 2 parts instead: 10. That is half, not 2 fifths."],
+                  ["Draw a bar of 20 in 5 parts. Write 4 in each. Shade 2: 8."], "“Fifths: 5 equal parts. Divide by 5.”", [SH(20, 5), FB(5, 2)]),
+             _of(5, 6, 24)],
+    "youdo": [_of(1, 4, 28), _of(2, 3, 18), _of(3, 8, 40), _of(5, 6, 48),
+              _sup(["Do each row with counters in a drawn bar.", "33 into 3 parts: 11. True.", "25 into 5 parts: 5. 2 parts: 10. False.", "76 into 4 parts: 19. 3 parts: 57. True."],
+                   ["Draw 3 bars: 3 parts, 5 parts, 4 parts.", "Write 1 part in each. Shade the parts we take."], "“Find 1 part. Then the parts we take.”",
+                   [SH(33, 3), SH(25, 5), SH(76, 4)]),
+              _sup(["Use base 10 to make 165.", "Share it into 3 groups: 55 each.", "2 groups are students: 110. 1 group is adults: 55."],
+                   ["Draw a bar of 165 in 3 parts. Write 55 in each.", "Label 2 parts students, 1 part adults."], "“The rest is the part that is left: 1 third.”",
+                   [SH(165, 3), FB(3, 2)]),
+              _sup(["Share 30 counters into 3 parts: 10 each. 2 parts: 20.", "Share 20 counters into 5 parts: 4 each. 4 parts: 16.", "Compare 20 and 16."],
+                   ["Draw both bars, one under the other. Write 1 part in each.", "20 is greater than 16."], "“Find both amounts. The wholes are different.”",
+                   [SH(30, 3), SH(20, 5)]),
+              _sup(["Use 24 QR 10 notes for QR 240.", "Share them into 8 groups: 3 notes, QR 30 each.", "3 groups for books: QR 90. 5 groups left: QR 150."],
+                   ["Draw a bar of 240 in 8 parts. Write 30 in each.", "Shade 3 for books. Count the 5 parts left: 150."], "“Left is the parts he did not spend.”",
+                   [SH(240, 8), {"k": "coins", "bills": [100, 100, 10, 10, 10, 10], "total": True}])],
+    "exit": [_of(4, 5, 40),
+             _sup(["Share 60 counters into 3 parts: 20 each. 2 parts: 40.", "Share 120 counters into 3 parts: 40. 1 part: 40.", "Both are 40."],
+                  ["Draw a bar of 60 and a bar of 120, each in 3 parts.", "Write 1 part in each. Compare."], "“Work out both sides. Same amount: true.”",
+                  [SH(60, 3), SH(120, 3)])],
+})
+
+L["warm4_guides"] = [
+    _gd0(intro="In this box we multiply 8 × 7.", steps=["Think 8 × 5 = 40.", "Add 8 × 2 = 16.", "Write 56."],
+         point="8 × 7 is 8 groups of 7. Split 7 into 5 and 2: 40 + 16 = 56.", ell="Frame: “8 × 7 = 56.”",
+         tier2="Count in 8s on a multiplication chart.", watch="Writing 54 or 48. Response: “Count 7 groups of 8.”",
+         tools=[MC(8, 7), {"k": "array", "rows": 8, "cols": 7, "showTotal": True}],
+         support=_sup(["Make 8 rows of 7 counters.", "Split after 5 columns: 40 and 16. Total 56."], ["Draw an 8 by 7 array split into 8 by 5 and 8 by 2."],
+                      "“8 fives and 8 twos make 8 sevens.”", [{"k": "array", "rows": 8, "cols": 7, "split": 5, "showTotal": True}])),
+    _gd0(intro="In this box we find the perimeter of a square.", steps=["A square has 4 equal sides.", "Add the sides: 5 + 5 + 5 + 5.", "Write 20 cm."],
+         point="Perimeter is the distance all the way around. A square has 4 sides of 5 cm: 20 cm.", ell="Frame: “The perimeter is 20 cm.”",
+         tier2="Trace round a square on grid paper and count.", watch="Writing 25 (area). Response: “Go round the edge, not inside.”",
+         tools=[{"k": "grid", "cols": 7, "rows": 7}],
+         support=_sup(["Make a square with 4 straws of 5 cm.", "Lay the straws in a line and measure: 20 cm."], ["Draw a 5 by 5 square on grid paper. Count the edges round it."],
+                      "“Perimeter: all the way around.”", [{"k": "grid", "cols": 7, "rows": 7}, {"k": "ruler", "unit": "cm", "length": 20, "start": 0, "end": 20}])),
+    _gd0(intro="In this box we subtract 526 − 318.", steps=["Ones: 6 − 8 cannot. Exchange 1 ten for 10 ones: 16 − 8 = 8.", "Tens: 1 − 1 = 0.", "Hundreds: 5 − 3 = 2. Write 208."],
+         point="When the top digit is too small, we exchange 1 from the next place.", ell="Frame: “526 − 318 = 208.”",
+         tier2="Base 10 on a place value chart.", watch="Writing 212 (8 − 6). Response: “Top take away bottom: exchange first.”",
+         tools=[{"k": "column", "op": "-", "a": 526, "b": 318}],
+         support=_sup(["Build 526 with base 10.", "Swap 1 ten for 10 ones: 16 ones. Take 8.", "Take 1 ten and 3 hundreds. Read 208."],
+                      ["Number line: start at 318, jump to 326 (8), then to 526 (200). 208."], "“We exchange 1 ten for 10 ones.”",
+                      [{"k": "pvchart", "cols": ["H", "T", "O"], "digits": "526"}, {"k": "numberline", "from": 310, "to": 530, "step": 10, "labels": "ends", "open": True, "jumps": [[318, 326, "+8"], [326, 526, "+200"]]}])),
+    _gd0(intro="In this box we find a multiple of 6.", steps=["Count in 6s: 6, 12, 18, 24, 30, 36.", "36 is there. 26 and 46 are not.", "Circle 36."],
+         point="A multiple of 6 is in the 6 times table: 6 × 6 = 36.", ell="Frame: “36 is a multiple of 6 because 6 × 6 = 36.”",
+         tier2="Read down the 6 column of a multiplication chart.", watch="Circling 26 or 46 (ends in 6). Response: “Count in 6s. Do we land on it?”",
+         tools=[{"k": "multchart", "col": 6}, {"k": "hundred", "multiples": 6}],
+         support=_sup(["Make groups of 6 cubes.", "Count the cubes group by group: 36 after 6 groups."], ["Hundred square: shade every 6th number. 36 is shaded."],
+                      "“Multiples of 6 come when we count in 6s.”", [{"k": "hundred", "multiples": 6}])),
+]

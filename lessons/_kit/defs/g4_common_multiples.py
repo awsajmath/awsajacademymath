@@ -234,8 +234,8 @@ L["youdo"][6]["multistep"] = True
 up(L,
    warm4=[
        dict(q='<p class="big">7 × 9 =</p>', a="63", slide="7 × 9 = ___", strand="Multiply", when="fluency", calc=True),
-       dict(q=f'Find 4,800 ÷ 10.<p class="frame">{BOX}</p>', a="480", slide="4,800 ÷ 10 = ___", strand="Place value", when="last week"),
-       dict(q='<p class="big">1,347 + 2,586 =</p>', a="3,933", slide="1,347 + 2,586 = ___", strand="Add", when="last month", calc=True),
+       dict(q=f'Round 638 to the nearest 10.<p class="frame">{BOX}</p>', a="640", slide="Round 638 to the nearest 10.", strand="Place value", when="earlier grade"),
+       dict(q='<p class="big">347 + 586 =</p>', a="933", slide="347 + 586 = ___", strand="Add", when="last month", calc=True),
        dict(q=f'How many right angles does a rectangle have?<p class="frame">{BOX}</p>', a="4",
             slide="How many right angles does a rectangle have?", strand="Shapes", when="last term"),
    ],
@@ -257,3 +257,96 @@ up(L,
 from defs._yb25 import boxes
 L["prereq"][0]["q"] = f'Count in 9s.<p class="frame">9, 18, {BOX},</p><p class="frame">{BOX}, {BOX}</p>'
 L["prereq"][2]["q"] = "Write the first 5 multiples of 4." + boxes(5, per=2, sep=", ")
+
+
+# ---- 27 Nov (QA qw7): tools pre-loaded on every problem (there were none), Visual / concrete support card on every
+# problem, warm-up wording and tools. The notes here are plain _gd strings, so the tools row and the card are added around them.
+def _sup(concrete, visual, say, tools):
+    return dict(concrete=concrete, visual=visual, say=say, tools=tools)
+
+
+HM = lambda n, last=100: {"k": "hundred", "multiples": n, "window": [1, last]}
+MC = lambda a, b=None: {"k": "multchart", "col": a, **({"row": b} if b else {})}
+NLJ = lambda step, to: {"k": "numberline", "from": 0, "to": to, "step": step, "labels": "all",
+                        "jumps": [[k, k + step, f"+{step}"] for k in range(0, to, step)]}
+
+
+def _cm(a, b, upto, common, say=None):
+    c = ", ".join(str(x) for x in common)
+    return _sup([f"Make towers of {a} cubes in one color and towers of {b} cubes in another color.",
+                 f"Lay each color end to end in its own row. Count on: {a}, {2 * a}, ... and {b}, {2 * b}, ...",
+                 f"Where both rows reach the same number: {c}."],
+                [f"Hundred square: shade the multiples of {a}.", f"Ring the multiples of {b}.", f"Shaded and ringed: {c}."],
+                say or f"“A common multiple is in both times tables, so both rows reach it.”",
+                [HM(a, upto), NLJ(b, upto)])
+
+
+SUP = {
+    "prereq": [
+        _sup(["Make towers of 9 cubes.", "Add 1 tower at a time: 9, 18, 27, 36, 45."], ["Number line: jumps of 9 from 0 to 45."],
+             "“Each multiple of 9 is 9 more.”", [NLJ(9, 45), MC(9)]),
+        _sup(["Make towers of 6 cubes: 6, 12, 18, 24, 30, 36.", "Is there a total of 16? No. 32? No."], ["Hundred square: shade the multiples of 6 to 36.", "Circle the shaded numbers in the list."],
+             "“A multiple of 6 is in the 6 times table.”", [HM(6, 40), MC(6)]),
+        _sup(["Make 5 towers of 4 cubes.", "Add them on one at a time: 4, 8, 12, 16, 20."], ["Number line: 5 jumps of 4 from 0."],
+             "“The multiples of 4: 4 × 1, 4 × 2, 4 × 3 ...”", [NLJ(4, 20), MC(4)]),
+    ],
+    "ido": [_cm(4, 10, 100, [20, 40, 60, 80, 100]), _cm(3, 5, 30, [15, 30]),
+            _cm(12, 8, 48, [24, 48], "“Count in the greater number, 12s, and check each in the 8s. 24 is first.”")],
+    "wedo": [_cm(3, 7, 42, [21, 42]),
+             _sup(["Write each number on a card: 4, 9, 14, 18, 27, 36, 40, 45.", "Make 2 hoops that overlap: multiples of 2, multiples of 9.",
+                   "Ask 2 questions for each card: Is it even? Is it in the 9s? Both: the middle."],
+                  ["Hundred square: shade the even numbers, ring the multiples of 9.", "Shaded and ringed go in the middle: 18, 36."],
+                  "“The middle of the Venn diagram holds the common multiples.”", [HM(9, 50), MC(2), MC(9)]),
+             _cm(10, 6, 60, [30, 60], "“6 × 10 = 60 is a common multiple, but 30 comes first.”"),
+             _sup(["Set a clock to 8:00.", "Bus A: move the minute hand 10 minutes at a time. Bus B: 15 at a time.", "Both land on 8:30 first."],
+                  ["Time line from 8:00 to 9:00: mark jumps of 10 above, jumps of 15 below.", "The first mark on both: 8:30."],
+                  "“30 minutes is in the 10s and the 15s.”", [{"k": "clock", "time": "8:00", "to": "8:30"}, NLJ(15, 60), NLJ(10, 60)])],
+    "youdo": [_cm(5, 10, 30, [10, 20, 30]), _cm(3, 9, 30, [9, 18, 27]),
+              _sup(["Make towers: 4 cubes 9 times, 9 cubes 4 times: both 36.", "Towers of 4 to 20 and of 6: 20 is not in the 6s.", "Towers of 3 and 5: both reach 30."],
+                   ["Hundred square: shade the multiples of 4, ring the multiples of 9: is 36 both?", "Do the same for each row."],
+                   "“True only when the number is in both times tables.”", [MC(4, 9), MC(6), HM(4, 40)]),
+              _cm(7, 2, 42, [14, 28, 42], "“Count in 7s, the greater number. The even ones are in the 2s too.”"),
+              _cm(6, 9, 60, [18, 36, 54]),
+              _cm(12, 9, 36, [36], "“Count in 12s: 12, 24, 36. 36 is the first in the 9s. 108 is not the first.”"),
+              _sup(["Use a March calendar. Put a red counter every 3 days from 1 March: 1, 4, 7 ...", "Put a blue counter every 10 days: 1, 11, 21, 31.", "The first day with both: 31 March."],
+                   ["Number line 0 to 30: jumps of 3 above, jumps of 10 below. They meet at 30.", "30 days after 1 March is 31 March."],
+                   "“They meet after 30 days: 30 is in the 3s and the 10s.”", [{"k": "calendar", "month": "March", "highlight": [1, 31]}, NLJ(10, 30), NLJ(3, 30)]),
+              _sup(["Make towers of 9: 9, 18, ... 63, 72, 81, 90, 99.", "Which total also ends in 0 or 5? 90."],
+                   ["Hundred square: shade the multiples of 9 from 60 to 100.", "Ring the multiples of 5. Shaded and ringed: 90."],
+                   "“90 is 9 × 10 and 5 × 18.”", [HM(9, 100), MC(9)])],
+    "exit": [_cm(6, 3, 18, [6, 12, 18]), _cm(10, 8, 80, [40, 80], "“List the 10s: 10, 20, 30, 40. 40 is in the 8s, so 40 is first, not 80.”")],
+}
+for sec, lst in SUP.items():
+    assert len(lst) == len(L[sec])
+    for p, sp in zip(L[sec], lst):
+        p["guide"] = _gd(tools=sp["tools"]) + p["guide"] + _gd(support=sp)
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we multiply 7 × 9.", steps=["Find 7 × 10 = 70.", "Take away 1 seven: 70 − 7.", "Write 63."],
+        point="7 × 9 is 7 groups of 9. 7 tens are 70, and each group is 1 less than 10, so 70 − 7 = 63.", ell="Frame: “7 groups of 9 is 63.”",
+        tier2="Read the chart down the 9 column to row 7.", watch="Writing 56 or 72. Response: “7 tens, then take 7.”",
+        tools=[MC(9, 7)],
+        support=_sup(["Make 7 rows of 9 counters.", "Add 1 counter to each row: 70. Take the 7 back: 63."], ["Draw a 7 by 9 array. Count in 9s."],
+                     "“9 is 1 less than 10, so 7 × 9 is 7 less than 70.”", [{"k": "array", "rows": 7, "cols": 9, "showTotal": True}])),
+    _gd(intro="In this box we round 638 to the nearest 10.", steps=["Find the tens before and after: 630 and 640.", "The middle is 635. 638 is past it.", "Write 640."],
+        point="638 is between 630 and 640. It is closer to 640, so it rounds to 640.", ell="Frame: “638 is closer to 640.”",
+        tier2="Count the steps on a number line: 8 back to 630, 2 on to 640.", watch="Writing 630 or 600. Response: “Nearest ten: 630 or 640?”",
+        tools=[{"k": "numberline", "from": 630, "to": 640, "step": 1, "labels": "all", "marks": [638]}],
+        support=_sup(["Build 638 with base 10.", "2 more ones make 640. 8 ones back make 630."], ["Number line 630 to 640. Mark 635 and 638."],
+                     "“Closer to 640, so 638 rounds to 640.”", [{"k": "numberline", "from": 630, "to": 640, "step": 1, "labels": "all", "marks": [635, 638]}])),
+    _gd(intro="In this box we add 347 + 586.", steps=["Ones: 7 + 6 = 13. Write 3, exchange 1 ten.", "Tens: 4 + 8 + 1 = 13. Write 3, exchange 1 hundred.", "Hundreds: 3 + 5 + 1 = 9. Write 933."],
+        point="10 ones make 1 ten and 10 tens make 1 hundred, so we exchange when a place has 10 or more.", ell="Frame: “347 + 586 = 933.”",
+        tier2="Base 10 on a place value chart.", watch="Writing 8,133. Response: “Only 1 digit in each place. Exchange.”",
+        tools=[{"k": "column", "op": "+", "a": 347, "b": 586}],
+        support=_sup(["Build 347 and 586 with base 10.", "13 ones: swap 10 for 1 ten.", "13 tens: swap 10 for 1 hundred. Count: 933."],
+                     ["Number line: 347, jump 500 to 847, jump 80 to 927, jump 6 to 933."], "“10 ones make 1 ten. 10 tens make 1 hundred.”",
+                     [{"k": "pvchart", "cols": ["H", "T", "O"], "digits": 347},
+                      {"k": "numberline", "from": 300, "to": 950, "step": 50, "open": True, "jumps": [[347, 847, "+500"], [847, 927, "+80"], [927, 933, "+6"]]}])),
+    _gd(intro="In this box we count the right angles in a rectangle.", steps=["Find each corner.", "Check it with a square corner card.", "4 right angles. Write 4."],
+        point="A rectangle has 4 corners and every corner is a square corner, a right angle.", ell="Frame: “A rectangle has 4 right angles.”",
+        tier2="Hold a paper corner on each corner of a paper rectangle.", watch="Writing 2. Response: “Check all 4 corners.”",
+        tools=[{"k": "shapes2d", "shape": "rectangle", "show": ["angles"]}],
+        support=_sup(["Take a paper rectangle and a square corner card.", "Fit the card in each corner: it fits 4 times."], ["Draw a rectangle. Mark each corner with a small square."],
+                     "“Every corner of a rectangle is a right angle.”", [{"k": "shapes2d", "shape": "rectangle", "show": ["angles"]}])),
+]
+for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g

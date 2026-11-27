@@ -4,6 +4,7 @@ multiply and divide; 4.NBT.A.1 example 700 ÷ 70 = 10) and the Essential Element
 product) and M.EE.5.NBT.6 (division as fair and equal shares) for the Tier 2 access notes. Method: the basic fact, then
 say the place: 9 tens × 5 tens = 45 hundreds (never “add zeros”). Pictures: place value counters in equal groups."""
 from lessons import BOX, SBOX, choices, _gd
+_gdk = _gd
 from defs._cc_b4 import (counters, calc_frames as CF, xeq, frame, finish, sheet_guide, warm_guide)
 from defs._g4_fractions_b import fbars, R
 
@@ -24,7 +25,7 @@ L = dict(
         dict(q='<p class="big">56 ÷ 8 =</p>', a="7", slide="56 ÷ 8 = ___", strand="Divide", when="fluency", calc=True),
         dict(q=f'Write &lt;, &gt; or =.<div class="vis">{xeq(["45,099", "o", "45,909"], fs=36)}</div>', a="45,099 &lt; 45,909",
              slide="Write <, > or =.", strand="Place value", when="last month"),
-        dict(q='<p class="big">60,000 − 23,450 =</p>', a="36,550", slide="60,000 − 23,450 = ___", strand="Add and subtract", when="last week", calc=True),
+        dict(q='<p class="big">604 − 278 =</p>', a="326", slide="604 − 278 = ___", strand="Add and subtract", when="earlier grade", calc=True),
         dict(q=f'Find 3/8 + 4/8.<div class="vis">{fbars([R(8, 3), R(8, 4, fill="#f6b26b")], unit=240, h=36, fs=26)}</div><p class="frame">{BOX}</p>',
              a="7/8", slide="Find 3/8 + 4/8.", strand="Fractions", when="last term"),
     ],
@@ -51,7 +52,7 @@ L = dict(
              work=CF("4 × 6 = {B}", "4 × 6 tens = {B} tens", "4 × 60 = {B}"), a="24; 24 tens; 240"),
         dict(prompt="Find 70 × 80.", work=CF("7 × 8 = {B}") + TT(7, 8) + CF("70 × 80 = {B}"), a="56; 56 hundreds; 5,600"),
         dict(prompt="Find 2,400 ÷ 6.", work=CF("24 ÷ 6 = {B}", "24 hundreds ÷ 6 = {B} hundreds", "2,400 ÷ 6 = {B}"), a="4; 4 hundreds; 400"),
-        dict(prompt="Tiny says 50 × 40 = 200. Is Tiny right? Circle Yes or No.",
+        dict(prompt="Tiny says 50 × 40 = 200. Circle Yes or No.",
              work=choices(["Yes", "No"]) + TT(5, 4) + CF("50 × 40 = {B}"), a="No. 20 hundreds = 2,000."),
     ],
     youdo=[
@@ -104,7 +105,7 @@ L["learn_guide"] = _gd(
     tier2="EE access (M.EE.4.OA.4): make 3 groups of 4 ten counters on the table and count the tens.",
     watch="Students who write 12 or 1,200 for 3 × 40. Response: “12 what? 12 tens.”")
 
-finish(L, {
+NOTES = {
     "prereq": [
         dict(intro="We find 6 × 7.", point="6 × 7 is 6 groups of 7. The chart shows the total: 42. We use this fact again for 60 × 70.", steps=["Find column 6.", "Go down to row 7.", "Read 42."],
              ell="Frame: “6 × 7 = ___.”", tier2="Multiplication chart: read down the column.",
@@ -183,4 +184,103 @@ finish(L, {
         dict(intro="Find 5,400 ÷ 90.", point="5,400 is 540 tens and 90 is 9 tens. 60 groups of 9 tens make 540 tens, so 5,400 ÷ 90 = 60.", ell="Frame: “___ tens ÷ ___ tens = ___.”", tier2="Allow a multiplication chart.",
              watch="Writing 6 or 600. Response: “Check: 60 × 90.”", reveals="Divides with basic facts.", tools=[MC(9, 6)]),
     ],
-})
+}
+
+
+# ---- 26 Nov (QA qw7): Visual / concrete support card on every problem; warm-up wording and tools (pre-loaded)
+def S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+EG = lambda g, e: {"k": "equalgroups", "groups": g, "each": e, "total": g * e}
+AR = lambda r, c: {"k": "array", "rows": r, "cols": c, "showTotal": True}
+SUP = {
+    "prereq": [
+        S(["Make 6 rows of 7 counters.", "Count 5 rows: 35. Add 1 more row: 42."], ["Draw a 6 by 7 array.", "Split it after 5 rows: 35 + 7."],
+          "“6 groups of 7 is 42.”", [AR(6, 7), MC(6, 7)]),
+        S(["Build 45 with 4 ten counters and 5 one counters.", "Make each counter 10 times as much: 4 hundreds, 5 tens.", "Read 450."],
+          ["Draw an H T O chart. Write 4 5 in T O.", "Draw arrows: each digit moves 1 place left: 4 5 0."], "“10 times as much: each digit moves 1 place to the left.”",
+          [CT(45, ("H", "T", "O")), CT(450, ("H", "T", "O"))]),
+        S(["Share 36 counters into 4 groups, 1 at a time.", "Count 1 group: 9."], ["Draw 4 circles. Put dots in turn until 36 are used: 9 each."],
+          "“4 × 9 = 36, so 36 ÷ 4 = 9.”", [EG(4, 9), MC(4, 9)]),
+    ],
+    "ido": [
+        S(["Make 3 groups of 4 ten counters.", "Count the ten counters: 12 tens.", "Count in tens: 10, 20 ... 120."],
+          ["Draw 3 circles with 4 tens in each.", "Write 12 tens = 120."], "“3 × 4 = 12, so 3 × 4 tens = 12 tens.”", [EG(3, 40), CT(120, ("H", "T", "O"))]),
+        S(["Make 9 rows of 5 hundred counters (1 ten × 1 ten = 1 hundred).", "Count: 45 hundreds.", "Exchange 40 hundreds for 4 thousands: 4,500."],
+          ["Draw an area model 90 by 50 split into 10 by 10 squares: 9 by 5 squares.", "Each square is 100. 45 squares: 4,500."],
+          "“Tens times tens is hundreds.”", [{"k": "array", "rows": 9, "cols": 5, "showTotal": True}, CT(4500)]),
+        S(["Build 300 as 30 ten counters.", "Make groups of 3 ten counters (30).", "Count the groups: 10."], ["Number line 0 to 300 in jumps of 30.", "Count the jumps: 10."],
+          "“How many groups of 30 in 300?”", [{"k": "numberline", "from": 0, "to": 300, "step": 30, "labels": "all"}, {"k": "equalgroups", "groups": 10, "each": 30, "total": 300}]),
+    ],
+    "wedo": [
+        S(["Make 4 groups of 6 ten counters.", "Count the tens: 24 tens = 240."], ["Draw 4 circles with 6 tens in each.", "Write 24 tens = 240."],
+          "“4 × 6 = 24, so 4 × 6 tens = 24 tens.”", [EG(4, 60), CT(240, ("H", "T", "O"))]),
+        S(["Make 7 rows of 8 hundred counters.", "Count: 56 hundreds.", "Exchange 50 hundreds for 5 thousands: 5,600."],
+          ["Area model 70 by 80: 7 by 8 squares of 100.", "56 squares of 100: 5,600."], "“7 tens × 8 tens = 56 hundreds.”", [{"k": "array", "rows": 7, "cols": 8, "showTotal": True}, CT(5600)]),
+        S(["Build 2,400 as 24 hundred counters.", "Share them into 6 groups.", "Each group: 4 hundreds = 400."], ["Draw 6 circles. Share 24 hundreds: 4 hundreds in each."],
+          "“24 ÷ 6 = 4, so 24 hundreds ÷ 6 = 4 hundreds.”", [{"k": "equalgroups", "groups": 6, "each": 400, "total": 2400}, CT(2400)]),
+        S(["Make 5 rows of 4 hundred counters: 20 hundreds.", "Exchange 10 hundreds for 1 thousand, 2 times: 2,000."],
+          ["Area model 50 by 40: 5 by 4 squares of 100.", "20 squares of 100 is 2,000, not 200."], "“5 × 4 = 20. 20 hundreds is 2,000.”",
+          [{"k": "array", "rows": 5, "cols": 4, "showTotal": True}, CT(2000)]),
+    ],
+    "youdo": [
+        S(["Make 3 groups of 2 ten counters.", "Count in tens: 10, 20 ... 60."], ["Draw 3 circles with 2 tens each.", "6 tens = 60."], "“3 × 2 tens = 6 tens.”", [EG(3, 20)]),
+        S(["Make 4 groups of 6 ten counters.", "Count: 24 tens = 240."], ["Draw 4 circles with 6 tens in each."], "“6 tens × 4 = 24 tens.”", [EG(4, 60), CT(240, ("H", "T", "O"))]),
+        S(["Build 80 as 8 ten counters.", "Share them into 4 groups: 2 tens each.", "2 tens = 20."], ["Draw 4 circles. Share 8 tens: 2 tens in each."],
+          "“8 ÷ 4 = 2, so 8 tens ÷ 4 = 2 tens.”", [EG(4, 20), MC(4, 2)]),
+        S(["Make 4 rows of 3 hundred counters.", "Count: 12 hundreds = 1,200."], ["Area model 40 by 30: 4 by 3 squares of 100.", "12 squares: 1,200."],
+          "“4 tens × 3 tens = 12 hundreds.”", [{"k": "array", "rows": 4, "cols": 3, "showTotal": True}, CT(1200)]),
+        S(["Build 3,500 as 35 hundred counters.", "Share them into 7 groups.", "Each group: 5 hundreds = 500."], ["Draw 7 circles. Share 35 hundreds: 5 in each."],
+          "“35 ÷ 7 = 5, so 35 hundreds ÷ 7 = 5 hundreds.”", [{"k": "equalgroups", "groups": 7, "each": 500, "total": 3500}, CT(3500)]),
+        S(["Make 5 rows of 6 hundred counters: 30 hundreds.", "Exchange 30 hundreds for 3 thousands: 3,000."], ["Area model 50 by 60: 5 by 6 squares of 100.", "30 squares: 3,000."],
+          "“5 × 6 = 30. 30 hundreds is 3,000.”", [{"k": "array", "rows": 5, "cols": 6, "showTotal": True}, CT(3000)]),
+        S(["Build 4,800 as 480 tens: use 48 hundred counters.", "Make groups of 80 (8 tens): each hundred counter is 10 tens.", "Count: 60 groups. Check 60 × 80 = 4,800."],
+          ["Number line 0 to 4,800 in jumps of 800.", "6 jumps of 800 = 60 jumps of 80."], "“How many groups of 80 in 4,800? Check by multiplying.”",
+          [{"k": "numberline", "from": 0, "to": 4800, "step": 800, "labels": "all"}, MC(8, 6)]),
+        S(["Make 3 groups of 4 ten counters: 3 boxes of 40.", "Now 30 boxes is 10 times as many: 12 hundreds."], ["Bar model: 30 equal parts of 40.", "Area model 30 by 40: 3 by 4 squares of 100."],
+          "“Equal groups: 30 boxes of 40. Multiply.”", [{"k": "barmodel", "mode": "equal", "groups": 30, "each": 40, "total": "?", "unit": "pens", "answer": 1200},
+                                                    {"k": "array", "rows": 3, "cols": 4, "showTotal": True}]),
+    ],
+    "exit": [
+        S(["Make 7 rows of 6 hundred counters.", "Count: 42 hundreds = 4,200."], ["Area model 70 by 60: 7 by 6 squares of 100."], "“7 tens × 6 tens = 42 hundreds.”",
+          [{"k": "array", "rows": 7, "cols": 6, "showTotal": True}, CT(4200)]),
+        S(["Build 5,400 as 54 hundred counters (540 tens).", "Make groups of 9 tens.", "Count: 60 groups. Check 60 × 90 = 5,400."],
+          ["Number line 0 to 5,400 in jumps of 900: 6 jumps.", "6 jumps of 900 = 60 jumps of 90."], "“540 tens ÷ 9 tens = 60.”",
+          [{"k": "numberline", "from": 0, "to": 5400, "step": 900, "labels": "all"}, MC(9, 6)]),
+    ],
+}
+for _sec, _l in SUP.items():
+    for _d, _s in zip(NOTES[_sec], _l): _d["support"] = _s
+finish(L, NOTES)
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we divide 56 by 8.", steps=["Think: 8 × ___ = 56.", "8 × 7 = 56.", "Write 7."],
+        point="Divide is the inverse of multiply. 56 shared into 8 equal groups is 7 each, because 8 × 7 = 56.", ell="Frame: “56 ÷ 8 = 7 because 8 × 7 = 56.”",
+        tier2="Count in 8s on the chart: 8, 16 ... 56. Count the jumps.", watch="Writing 6 or 8. Response: “Check: 8 × 6 = 48.”",
+        tools=[{"k": "multchart", "col": 8, "hit": [7, 8]}, EG(8, 7)],
+        support=S(["Share 56 counters into 8 groups.", "Count 1 group: 7."], ["Draw 8 circles. Share dots until 56 are used."], "“8 groups of 7 make 56.”", [EG(8, 7)])),
+    _gdk(intro="In this box we compare 45,099 and 45,909.", steps=["Line up the digits in a chart.", "Ten thousands and thousands are the same: 45.", "Hundreds: 0 is less than 9. Write &lt;."],
+         point="Compare from the greatest place. The first place that is different decides.", ell="Frame: “45,099 is less than 45,909.”",
+         tier2="Write both numbers in a place value chart, one above the other.", watch="Writing &gt; because 99 looks big. Response: “Which place do we check first?”",
+         tools=[{"k": "pvchart", "cols": ["TTh", "Th", "H", "T", "O"], "digits": "45,099"}, {"k": "compare", "a": 45099, "b": 45909}],
+         support=S(["Build both numbers with place value counters.", "Compare the hundreds: 0 and 9."], ["Number line 45,000 to 46,000 in 100s.", "45,099 is left of 45,909."],
+                   "“The hundreds are different. 0 hundreds is less than 9 hundreds.”",
+                   [{"k": "numberline", "from": 45000, "to": 46000, "step": 100, "labels": "ends", "marks": [45099, 45909]}, {"k": "compare", "a": 45099, "b": 45909}])),
+    _gd(intro="In this box we subtract 604 − 278.", steps=["Ones: 4 − 8. No tens: exchange 1 hundred for 10 tens, then 1 ten for 10 ones.", "Ones 14 − 8 = 6. Tens 9 − 7 = 2. Hundreds 5 − 2 = 3.", "Write 326."],
+        point="When a place does not have enough, we exchange from the next place. The number stays the same: only its parts change.", ell="Frame: “604 − 278 = 326.”",
+        tier2="Use base 10 to build 604 and take away 278.", watch="Writing 474 (took 4 from 8). Response: “Start with 604. Exchange.”",
+        tools=[{"k": "column", "op": "-", "a": 604, "b": 278}],
+        support=S(["Build 604 with base 10.", "Exchange 1 hundred for 10 tens, 1 ten for 10 ones.", "Take away 278. Count: 326."],
+                  ["Number line: 278 to 300 is 22, 300 to 600 is 300, 600 to 604 is 4.", "22 + 300 + 4 = 326."], "“Exchange, then subtract each place.”",
+                  [{"k": "column", "op": "-", "a": 604, "b": 278}, {"k": "numberline", "from": 270, "to": 610, "step": 10, "labels": "ends", "open": True, "jumps": [[278, 300, "22"], [300, 600, "300"], [600, 604, "4"]]}])),
+    _gd(intro="In this box we add 3 eighths and 4 eighths.", steps=["The parts are eighths.", "Add the numerators: 3 + 4 = 7.", "Write 7 eighths."],
+        point="Same-size parts: we count them. 3 eighths and 4 eighths make 7 eighths. The denominator stays 8.", ell="Frame: “3 eighths + 4 eighths = 7 eighths.”",
+        tier2="Fraction strips: lay 3 eighths and 4 eighths together.", watch="Writing 7 sixteenths. Response: “Are the parts still eighths?”",
+        tools=[{"k": "fractionbar", "den": 8, "shaded": 7}],
+        support=S(["Lay 3 eighth strips and 4 eighth strips on a whole strip.", "Count: 7 eighths."], ["Draw a bar in 8 parts. Shade 3, then 4 more."],
+                  "“Eighths plus eighths make eighths.”", [{"k": "fractionbar", "den": 8, "shaded": 7}])),
+]
+for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g
