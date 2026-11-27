@@ -207,3 +207,9 @@ L["wedo"][2], L["wedo"][3] = L["wedo"][3], L["wedo"][2]
 
 from defs._yb20 import no_slash  # noqa: E402
 no_slash(L)
+
+# R7 (page cap: the last I Do is taught on the slides only)
+L["ido"][-1]["sheet"] = False
+
+# R7 (page cap: I Do 2 is taught on the slides only too)
+L["ido"][1]["sheet"] = False

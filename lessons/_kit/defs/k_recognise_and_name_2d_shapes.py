@@ -266,3 +266,6 @@ _p = dict(stars=2, prompt="Color the shapes. Use the key.",
               tier2="Give cut-out shapes. Turn a square: “Is it still a square? Count the sides.”",
               watch="Coloring the turned square as a triangle or a diamond. Response: “Count the sides. Are they all the same length?”"))
 L["youdo"].insert(3, _p)   # the first ★★ always stays on the main sheet
+
+# R7 (page cap: the last I Do is taught on the slides only)
+L["ido"][-1]["sheet"] = False

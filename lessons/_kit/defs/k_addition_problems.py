@@ -276,3 +276,12 @@ L["warm4"] = [
     dict(q=f'<b>1 less</b> than 70 is<p class="big">{SBOX}</p>', a="69", slide="1 less than 70 is ___", strand="1 less", when="last month", calc=False),
 ]
 L["student_intro"] = "In this lesson we will solve stories by adding. We find the 2 parts and put them together."
+
+# R7 (page cap: the last I Do is taught on the slides only)
+L["ido"][-1]["sheet"] = False
+
+# R7 (page cap: K pictures stay full size, so the I Do model is on the slides only)
+L["ido"][0]["sheet"] = False
+
+# R7 (page cap: the 2-step We Do and its work grid go to Extra Practice)
+L["wedo"][1]["extra"] = True

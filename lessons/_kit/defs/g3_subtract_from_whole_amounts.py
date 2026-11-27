@@ -274,3 +274,9 @@ upgrade(L, warm4=[
         dict(intro="In this problem we find the missing fraction: 3 − ? = 2 3/10.", steps=["Start at 3.", "Count back to 2 3/10.", "7 tenths: 7/10."], tools=[NLF(2, 3, 10)]),
     ],
 })
+
+# R7 (page cap: the last I Do is taught on the slides only)
+L["ido"][-1]["sheet"] = False
+
+# R7 (page cap: I Do 2 is taught on the slides only too)
+L["ido"][1]["sheet"] = False

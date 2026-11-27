@@ -217,3 +217,6 @@ L["ido"][0].update(prompt="A number track and a number line. On a number line, w
                    work=choices(["on the marks", "in boxes"]))
 L["wedo"][0]["wide"] = True
 L["wedo"][1]["wide"] = True
+
+# R7 (page cap: the last I Do is taught on the slides only)
+L["ido"][-1]["sheet"] = False

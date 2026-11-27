@@ -206,3 +206,6 @@ finish(L, {
 
 from defs._yb20 import no_slash  # noqa: E402
 no_slash(L)
+
+# R7 (page cap: the last I Do is taught on the slides only)
+L["ido"][-1]["sheet"] = False

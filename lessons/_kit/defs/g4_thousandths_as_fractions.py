@@ -185,3 +185,6 @@ done(L, ["multiply facts", "rounding", "subtract fractions", "multiples"],
           student="“___ thousandths = ___ tenths + ___ hundredths + ___ thousandths.” Choral, partner, alone.",
           tier2="Place value counters on a chart to thousandths, the grid beside it. Start with small numbers (6/1000, 22/1000).",
           watch="Students who think 9/1000 > 1/100. Response: “Change 1/100 to thousandths: 10/1000.”"))
+
+# R7 (page cap: the last I Do is taught on the slides only)
+L["ido"][-1]["sheet"] = False

@@ -173,3 +173,9 @@ attach(L, {
           "Writing 10. Note it for tomorrow.", reveals="Writes the numeral for a set."),
     ],
 })
+
+# R7 (page cap: the last I Do is taught on the slides only)
+L["ido"][-1]["sheet"] = False
+
+# R7 (page cap: K pictures stay full size, so the I Do model is on the slides only)
+L["ido"][0]["sheet"] = False

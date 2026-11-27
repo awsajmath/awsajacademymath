@@ -221,3 +221,6 @@ L["wedo"] = [L["wedo"][i] for i in (1, 2, 3, 0)]          # the drawing problem 
 L["youdo"] = [L["youdo"][i] for i in (0, 1, 2, 5, 3, 4, 6, 7)]
 big_boxes(L)
 finish(L)
+
+# R7 (page cap: the last I Do is taught on the slides only)
+L["ido"][-1]["sheet"] = False

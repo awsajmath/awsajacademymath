@@ -293,6 +293,7 @@ body.fillg .cell.hasgrid > p.ans, body.fillg .cell.hasgrid > .frame { margin-top
 .cell.calcA { padding: 0 !important; display: flex; flex-direction: column; overflow: hidden; position: relative; }
 .cell.calcA .cband { flex: none; background: #fff; border-bottom: 0.4mm solid #9fb6cf; padding: 1.5mm 14mm 0.5mm 8mm; text-align: center; position: relative; }
 .cell.calcA .cband > .num { position: absolute; left: 2.5mm; top: 2.5mm; margin: 0; }
+.cell.calcA .cband.ntag { padding-right: 2.5mm; }
 .cell.calcA .cband .stars { position: static; margin: 0 1mm 0 0; }
 .cell.calcA .cpr { text-align: left; padding-left: 1.5mm; }
 .cell.calcA .cband > .dtag { position: absolute; right: 2mm; top: 1mm; float: none; line-height: 1; font-size: 7pt; }
@@ -489,7 +490,8 @@ def calc_cell(text, q, num, tag='', cls='', avail=92.5, prompt=''):
     texts = text if isinstance(text, list) else [text]
     cap = .45 * H_ if ('wcell' in cls or 'third' in cls) else .62 * H_   # page 1 boxes are small: a slimmer band
     colw = (avail - 3 * (len(texts) - 1)) / len(texts)
-    f = min(cap, min((colw - (23 if len(texts) == 1 else 6)) / (max(_em(_text(t)), 2) * 1.25) for t in texts))
+    notag = len(texts) == 1 and 'dtag' not in (tag or '') and not prompt   # no strand tag at the right: a narrower band padding
+    f = min(cap, min((colw - ((12 if notag else 23) if len(texts) == 1 else 6)) / (max(_em(_text(t)), 2) * 1.25) for t in texts))
     rows = max(calc_rows(_text(t)) for t in texts) + (3 if len(texts) > 1 else 0)
     lines1 = None
     if len(texts) == 1 and f < .4 * H_:                 # a long calculation in a narrow slot: two balanced lines
@@ -498,7 +500,7 @@ def calc_cell(text, q, num, tag='', cls='', avail=92.5, prompt=''):
         if ops:
             mid = len(t0) / 2; k = min(ops, key=lambda o: abs(o - mid))
             lines1 = [t0[:k].strip(), t0[k:].strip()]
-            f = min(cap, (colw - 14) / (max(_em(_text(x)) for x in lines1) * 1.15))
+            f = min(cap, (colw - (8 if notag else 14)) / (max(_em(_text(x)) for x in lines1) * 1.15))
     band = f * 1.3 * (2 if lines1 else 1) + 3 + (6 if prompt else 0)
     if prompt: rows += 1                                            # a short command above: one more row keeps the grid share
     if any(re.search(r'\d\s*/\s*\d', _text(t)) for t in texts):   # stacked fractions: a taller band, and more grid under it
@@ -512,7 +514,7 @@ def calc_cell(text, q, num, tag='', cls='', avail=92.5, prompt=''):
     rows = max(rows, int((band + (4 if len(texts) > 1 else 0)) * 2.4 / sq) + 1)   # the band stays under 30% of the cell
     if len(texts) == 1:
         cq1 = ''.join(f'<p class="cq" style="font-size:{f:.2f}mm">{t}</p>' for t in (lines1 or texts))
-        body = (f'<div class="cband">{head}{cq1}</div><div class="cgrid"></div>')
+        body = (f'<div class="cband{" ntag" if notag else ""}">{head}{cq1}</div><div class="cgrid"></div>')
     else:
         cols = ''.join(f'<div class="csub"><div class="cband"><p class="cq" style="font-size:{f:.2f}mm">{t}</p></div><div class="cgrid"></div></div>'
                        for t in texts)
@@ -974,6 +976,7 @@ def _main(L, blk, rows, G_, youdo=None, wedo=None, exits=None, exit_small=False)
         f'<div class="stem">Say it: “{I["stem"]}”</div></div></div>' + L.get('support_p2', ''), newpage=True)
     # ---- I Do / We Do / You Do: the bar travels with the first row of its section
     def section(bar, cells, per=2, newpage=False):
+        if not cells: return                                               # (every I Do on the slides only)
         rs = rows(cells, per)
         blk(bar + rs[0], grow=True, newpage=newpage)
         for r in rs[1:]: blk(r, grow=True)
@@ -1209,7 +1212,7 @@ def _answers(cell, grade, avail, wr=.72, floor=False):
             FD = .5 * H_ / .725 * 1.03                               # digits at least half the box height (cap height .725)
             _nobox = re.sub(r'<span class="box[^"]*"[^>]*></span>', '', u.strip()).rstrip('.?! ')
             sumfirst = (bool(re.search(r'\s=\s*$', _nobox)) and u.strip().rstrip('.?! ').endswith('</span>')
-                        and not re.search(r'[A-Za-z]{3,}', _text(_nobox)))           # "□ × □ = □": "= □" may go under
+                        and not re.search(r'[A-Za-z]{3,}', re.sub(UNIT_WORDS, ' ', _text(_nobox))))   # "□ × □ = □", "2 tens = □": "= □" may go under
             long_ = nb and ' ' in txt.strip() and (floor or avail >= 150 or sumfirst or len(re.findall(r'[A-Za-z]{2,}', txt)) >= 2) and (not re.search(r',\s', txt) or avail >= 150 or anf) and (1.2 * _em(txt) * FD + 1.06 * nb * (max(bw * FD, 1.5 * H_, anf) + .3 * FD)) > avail * .9
             if len(re.findall(r'[A-Za-z]{2,}', txt)) >= 3 or (nb == 0 and len(units) > 1) or long_:
                 # a sentence: it may wrap between words, but each box stays with the word before it and the mark after it;
