@@ -286,6 +286,18 @@ def slide(sec, inner, notes="", answer=""):
     notes = stack_fracs(H.escape(notes or "", quote=False))          # notes are HTML now: fractions stacked there too
     return dict(html=f'<section data-sec="{sec}">{inner}{a}</section>', notes=notes, has_answer=bool(answer))
 
+def enrich_badge(L):
+    """L['enrichment'] (True, or the reason as text): a small ENRICHMENT badge on the title slide. Tim, 27 Nov 2026:
+    a lesson beyond the K-5 CCSS stays published but is off the grade's calendar and unit tests; the site lists it
+    under "Enrichment (beyond CCSS)" (patch_site_enrich.py)."""
+    e = L.get("enrichment")
+    if not e: return ""
+    why = e if isinstance(e, str) else "Beyond CCSS: not on the grade's calendar or unit tests."
+    return (f'<div class="enrbadge" title="{esc(why)}" style="position:absolute;top:26px;right:30px;font:700 20px/1 system-ui,sans-serif;'
+            f'letter-spacing:.08em;color:#5B2A86;background:#EFE6F8;border:2px solid #C6A9E3;border-radius:8px;padding:8px 14px">'
+            f'ENRICHMENT · BEYOND CCSS</div>')
+
+
 def build(L, youdo=None, extra=None, exits=None):
     """youdo: indexes of the You Do problems on the main sheet (default all); extra: indexes of the ones on the
     Extra Practice sheet (an index of a You Do problem, or a pair (kind, index), kind 'wedo', 'youdo' or 'exit').
@@ -296,7 +308,8 @@ def build(L, youdo=None, extra=None, exits=None):
     ys = [L["youdo"][i] for i in yk]
     # title
     S.append(slide("Title", f'<div class="titlebox{" xlong" if len(T) > 60 else " long" if len(T) > 32 else ""}" style="background:{SEC["Title"]}">{esc(T)}</div>'
-                   f'<div class="ican">{L["ican"]}</div><div class="meta">{" · ".join(esc(x) for x in (L["grade"], L.get("wrm", ""), L.get("ccss", "")) if x)}</div>',
+                   f'<div class="ican">{L["ican"]}</div><div class="meta">{" · ".join(esc(x) for x in (L["grade"], L.get("wrm", ""), L.get("ccss", "")) if x)}</div>'
+                   + enrich_badge(L),
                    notes_text(L.get("student_intro") or "In this lesson we will " + L["ican"][6:].rstrip(".") + "." if L["ican"].startswith("I can ") else L.get("student_intro", ""),
                               say=f'"Today we will learn: {L["ican"]}"', do="Students repeat it (choral, then partner).")))
     # warm-up (Tim, 24 Nov, Q1 and Q2): ONE set of 4 large boxes in a 2 x 2 grid, 1 and 2 easier, 3 and 4 harder.

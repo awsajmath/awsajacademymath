@@ -253,3 +253,67 @@ upall(L, {
         dict(intro="In this problem we find the wrong answer.", steps=["Take away makes it smaller.", "39 is more than 30: wrong.", "30 − 9 = 21."]),
     ],
 })
+
+
+# ---- 27 Nov (content gaps): Visual / concrete support and tools on every problem, warm-up box notes
+from defs._gapg1 import S, add_support, warm_guides, W, TF, NL, BUN, HUND, COINS, COL  # noqa: E402
+
+
+def _from10(t, n, say=None):
+    """t tens take away n (n < 10): break 1 ten, use the bond to 10."""
+    r = t * 10 - n
+    return S([f"Build {t * 10} with {t} rods.", f"Swap 1 rod for 10 cubes. Take away {n} cubes: {10 - n} left.", f"{t - 1} rods and {10 - n} cubes: {r}."],
+             [f"Draw a number line from {t * 10 - 10} to {t * 10}.", f"Jump back {n} from {t * 10}: {r}."],
+             say or f"“10 − {n} = {10 - n}, so {t * 10} − {n} = {r}. 1 ten is used.”", [BUN(t * 10), NL(t * 10 - 10, t * 10, [t * 10, r, f"−{n}"], labels="all"), TF(10)])
+
+
+add_support(L, {
+    "prereq": [
+        S(["Put 4 counters on a ten frame.", "Fill the empty squares: 6."], ["Draw a ten frame with 4 dots.", "Count the empty squares."], "“4 and 6 make 10.”", [TF(4), NL(0, 10, [4, 10, "+6"])]),
+        S(["Fill a ten frame.", "Take away 5. Count: 5."], ["Draw 10 dots. Cross out 5."], "“10 − 5 = 5.”", [TF(10), NL(0, 10, [10, 5, "−5"])]),
+        S(["Build 50 with rods.", "Count the rods: 5."], ["Draw 5 sticks of 10.", "Count in 10s: 50."], "“50 is 5 tens.”", [BUN(50)]),
+    ],
+    "ido": [
+        S(["Fill 2 ten frames: 20.", "Take 4 from one frame: 6 left on it.", "1 full frame and 6: 16."], ["Draw 2 full ten frames.", "Cross out 4 on one. Count: 10 and 6."],
+          "“10 − 4 = 6, so 20 − 4 = 16.”", [TF(10, 10), NL(10, 20, [20, 16, "−4"], labels="all")]),
+    ],
+    "wedo": [
+        _from10(8, 4),
+        S(["Build 20 with 2 rods.", "Swap 1 rod for 10 cubes. Take 7: 3 left. 13.", "Do the same for 30: 23."], ["Draw a number line.", "Jump back 7 from 20 and from 30."],
+          "“Take away makes it smaller. 13 and 23.”", [TF(10, 10), NL(10, 30, [20, 13, "−7"], [30, 23, "−7"], labels="all")]),
+        S(["Build 6 rods: 60 sweets.", "Dora gives 3 and 4: 7 cubes.", "Swap 1 rod for 10 cubes. Take 7: 53."], ["Draw a bar of 60.", "Mark 3 and 4. The rest is 53."],
+          "“Add what she gives: 7. Then 60 − 7.”", [BUN(60), {"k": "barmodel", "mode": "partwhole", "whole": 60, "parts": [3, 4, "?"]}, NL(50, 60, [60, 53, "−7"], labels="all")]),
+    ],
+    "youdo": [
+        S(["Fill 2 ten frames: 20.", "Take 2 from one frame: 18.", "Fill them again. Take 8: 12."], ["Draw 2 full ten frames.", "Cross out 2. Then cross out 8."], "“10 − 2 = 8. 10 − 8 = 2.”",
+          [TF(10, 10), NL(10, 20, [20, 18, "−2"], [20, 12, "−8"], labels="all")]),
+        S(["Build 40 with 4 rods.", "Swap 1 rod for 10 cubes. Take 1: 39.", "Build 40 again. Take 4: 36."], ["Draw a number line 30 to 40.", "Jump back 1 and back 4 from 40."],
+          "“1 ten is used. 39 and 36.”", [BUN(40), NL(30, 40, [40, 39, "−1"], [40, 36, "−4"], labels="all")]),
+        _from10(7, 6),
+        _from10(5, 4, "“The answer must be smaller than 50. 10 − 4 = 6, so 50 − 4 = 46.”"),
+        S(["Build 5 rods: 50 pens.", "Swap 1 rod for 10 cubes. Give away 6.", "4 rods and 4 cubes: 44."], ["Draw 5 boxes of 10.", "Cross out 6 in the last box."], "“5 boxes of 10 is 50. 50 − 6 = 44.”",
+          [BUN(50), NL(40, 50, [50, 44, "−6"], labels="all")]),
+    ],
+    "exit": [
+        _from10(5, 6),
+        S(["Build 30 with 3 rods.", "Swap 1 rod for 10 cubes. Take 9: 1 left.", "2 rods and 1 cube: 21, not 39."], ["Draw a number line 20 to 30.", "Jump back 9 from 30: 21."],
+          "“Take away makes it smaller. 30 − 9 = 21.”", [BUN(30), NL(20, 40, [30, 21, "−9"], [40, 31, "−9"], labels="all")]),
+    ],
+})
+
+warm_guides(L, [
+    W("In this box we double 4.", ["4 + 4.", "Show 4 on each ten frame.", "Count: 8."], "Double 4 is 8.",
+      "Frame: “4 + 4 = ___.”", "Use two ten frames.", "Writing 44 or 7. Response: “Show 4 and 4 more. Count them.”", [TF(4, 4)],
+      S(["Put 4 counters on each ten frame.", "Count all: 8."], ["Draw 2 groups of 4 dots.", "Count: 8."], "“4 and 4 is 8.”", [TF(4, 4)])),
+    W("In this box we find the day after Monday.", ["Say the days in order.", "Sunday, Monday, Tuesday.", "After Monday is Tuesday."], "The days come in the same order every week.",
+      "Frame: “After Monday comes ___.”", "Point along a calendar row.", "Circling Sunday (before). Response: “After means next.”", [{"k": "calendar", "month": "November", "highlight": [2, 3]}],
+      S(["Put 7 day cards in a row.", "Point to Monday. Step to the next card."], ["Draw the 7 days in a row.", "Circle the one after Monday."], "“The next day after Monday is Tuesday.”",
+        [{"k": "calendar", "month": "November", "highlight": [2, 3]}])),
+    W("In this box we count money.", ["Start with the biggest coin: 10.", "Count on 10: 20.", "Count on 5: 25."], "Start with the biggest coin. Count on.",
+      "Frame: “It is ___ dirhams.”", "Use play coins.", "Writing 3 (counting coins). Response: “Count the value on each coin.”", [COINS([10, 10, 5]), NL(0, 30, [10, 20, "+10"], [20, 25, "+5"])],
+      S(["Put out play coins: 10, 10, 5.", "Count on: 10, 20, 25."], ["Draw the coins with their values.", "Count on from 10."], "“Biggest coin first. Count on.”", [COINS([10, 10, 5])])),
+    W("In this box we add 6 to 47.", ["47 needs 3 to make 50.", "6 is 3 and 3.", "50 + 3 = 53."], "Make the next ten first.",
+      "Frame: “47 + 6 = ___.”", "Use rods and cubes or a number line.", "Writing 43 or 413. Response: “7 and 3 make 10. Then 3 more.”", [NL(45, 55, [47, 50, "+3"], [50, 53, "+3"], labels="all"), BUN(47)],
+      S(["Build 47 with rods and cubes.", "Add 3 cubes: 10 ones, swap for a rod: 50.", "Add 3 more: 53."], ["Draw a number line 45 to 55.", "Jump 3 to 50, then 3 more."], "“Make 50 first.”",
+        [BUN(47), NL(45, 55, [47, 50, "+3"], [50, 53, "+3"], labels="all")])),
+])

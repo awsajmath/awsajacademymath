@@ -207,3 +207,76 @@ guides(L, "exit", [
         point="Divides by 10 in a story.", reveals="10 pages. Students who write 90 or 110 add or subtract.", ell="Read aloud.",
         tier2="Read aloud; allow a number line.", watch="Writing 1000. Note it."),
 ])
+
+
+# ---- 27 Nov (content gaps): Visual / concrete support and tools on every problem, warm-up box notes
+from defs._gapg1 import S, add_support, warm_guides, W, TF, NL, BUN, HUND, EQG, ARR, CMP, COINS  # noqa: E402
+_J10 = lambda n: NL(0, n, *[[i, i + 10, "10"] for i in range(0, n, 10)], step=10, labels="all")
+_GRP = lambda n: {"k": "barmodel", "mode": "group", "total": n, "each": 10, "groups": n // 10}
+_SHR = lambda n: {"k": "barmodel", "mode": "share", "total": n, "groups": 10, "each": n // 10}
+
+
+def _tens(n, thing="cubes", say=None):
+    """how many groups of 10 in n: bundle and count the bundles."""
+    return S([f"Count out {n} {thing}.", "Snap them into towers of 10.", f"Count the towers: {n // 10}."], [f"Draw {n // 10} rods of 10.", f"Count in 10s to {n}. Count the rods: {n // 10}."],
+             say or f"“{n} is {n // 10} tens. {n} ÷ 10 = {n // 10}.”", [BUN(n), _GRP(n), _J10(n)])
+
+
+add_support(L, {
+    "prereq": [
+        S(["Make 4 towers of 10 cubes.", "Count in 10s: 10, 20, 30, 40."], ["Draw 4 rods.", "Count in 10s: 40."], "“4 groups of 10 is 40.”", [EQG(4, 10, total=40), BUN(40)]),
+        S(["Put out rods one at a time.", "Count in 10s: 10, 20, 30, 40."], ["Draw a number line in 10s.", "Fill in the missing 30."], "“10 more each time.”", [_J10(40), HUND([10, 20, 30, 40])]),
+        S(["Make 60 with rods.", "Count the rods: 6."], ["Draw 6 rods.", "Count in 10s: 60."], "“60 is 6 tens.”", [BUN(60), _J10(60)]),
+    ],
+    "ido": [
+        S(["Count 40 cubes (sweets).", "Put 10 in each cup (jar).", "Count the cups: 4."], ["Draw jars of 10.", "Count in 10s to 40. Count the jars: 4."],
+          "“How many groups of 10 in 40? 4.”", [EQG(4, 10, "sweets", 40), _GRP(40)]),
+        S(["Put out 10 paper plates.", "Deal 30 counters one at a time onto the plates.", "Count 1 plate: 3."], ["Draw 10 plates.", "Draw 1 dot on each, again and again, until 30."],
+          "“Share equally. Each plate gets 3.”", [EQG(10, 3, "cookies", 30), _SHR(30)]),
+    ],
+    "wedo": [
+        _tens(80, say="“80 is 8 tens. 80 ÷ 10 = 8.”"),
+        S(["Make a floor number line in 10s.", "Hop 10 at a time from 0 to 90.", "Count the hops: 9."], ["Draw jumps of 10 from 0 to 90.", "Count the jumps."],
+          "“9 jumps of 10 make 90.”", [_J10(90), BUN(90)]),
+        S(["Make 2 rows of 10 counters.", "2 rows of 10 is 20.", "20 split into rows of 10: 2 rows."], ["Draw the array: 2 rows of 10.", "Count the rows: 2."],
+          "“2 × 10 = 20, so 20 ÷ 10 = 2.”", [ARR(2, 10), EQG(2, 10, total=20)]),
+        _tens(70, "balls", say="“70 balls, 10 in a bag: 7 bags.”"),
+    ],
+    "youdo": [
+        _tens(60, "crayons", say="“60 crayons, 10 in a pack: 6 packs.”"),
+        S(["Put out 10 boxes (cups).", "Deal 40 counters one at a time into the boxes.", "Count 1 box: 4."], ["Draw 10 boxes.", "Draw 1 dot in each, again and again, until 40."],
+          "“Share equally. Each box gets 4.”", [EQG(10, 4, total=40), _SHR(40)]),
+        _tens(50),
+        S(["Make 2 rods. Count: 20. 20 ÷ 10 = 2.", "Make 6 rods. Count: 60. 60 ÷ 10 = 6."], ["Draw 2 rods, then 6 rods.", "Count each in 10s."],
+          "“2 tens is 20. 6 tens is 60.”", [BUN(20), BUN(60), _J10(60)]),
+        _tens(100, say="“100 is 10 tens. 100 ÷ 10 = 10.”"),
+        S(["Put out 80 dh: one 20 dh coin and 10 dh coins.", "Take away the 20: 60 left.", "Count the 10 dh coins: 6."], ["Draw a bar of 80.", "Cut off 20. Split 60 into tens: 6."],
+          "“Take away the 20 first. Then count the tens.”", [COINS([20, 10, 10, 10, 10, 10, 10]), _GRP(60)]),
+        S(["Make 30 with rods: 3 rods.", "Make 40: 4 rods. Make 10: 1 rod.", "Add 1 + 2: 3."], ["Write each answer under it: 3, 4, 3, 1.", "Circle the 3s."],
+          "“Work out each one. Which make 3?”", [BUN(30), _J10(40), CMP(3, 3)]),
+        S(["Make 100 with rods: 10 rods.", "Share 20 counters onto 2 plates: 10 each.", "Both are 10."], ["Draw 10 rods. Draw 2 plates of 10.", "Same answer: 10."],
+          "“Both sides are 10. True.”", [_GRP(100), EQG(2, 10, total=20)]),
+    ],
+    "exit": [
+        _tens(50),
+        _tens(100, "stickers", say="“100 stickers, 10 on a page: 10 pages.”"),
+    ],
+})
+
+warm_guides(L, [
+    W("In this box we add 9 and 6.", ["Show 9 on a ten frame.", "Move 1 from the 6 to fill it.", "10 and 5 is 15."], "Make 10 first: 6 is 1 and 5.",
+      "Frame: “9 + 6 = ___.”", "Use two ten frames.", "Writing 14 or 16. Response: “Fill the frame. How many are left?”", [TF(9, 6)],
+      S(["Put 9 and 6 counters on two ten frames.", "Move 1 to fill the first frame.", "10 and 5 is 15."], ["Draw a number line 0 to 20.", "Jump 1 to 10, then 5 more."],
+        "“Make 10. 10 and 5 is 15.”", [TF(9, 6), NL(0, 20, [9, 10, "+1"], [10, 15, "+5"])])),
+    W("In this box we make 100 from 70.", ["70 is 7 tens.", "100 is 10 tens.", "7 tens and 3 tens make 10 tens: 30."], "Use a bond to 10: 7 and 3 make 10, so 70 and 30 make 100.",
+      "Frame: “70 and ___ make 100.”", "Use 10 rods: cover 7.", "Writing 3 or 40. Response: “Count on in 10s from 70.”", [NL(0, 100, [70, 100, "?"], step=10, labels="all"), BUN(70)],
+      S(["Put out 7 rods.", "Add rods to make 10 rods (100): 3 more.", "3 rods is 30."], ["Draw a number line in 10s.", "Jump from 70 to 100: 3 jumps of 10."],
+        "“7 and 3 make 10. 70 and 30 make 100.”", [NL(0, 100, [70, 80, "10"], [80, 90, "10"], [90, 100, "10"], step=10, labels="all")])),
+    W("In this box we find the smaller number.", ["Look at the tens first.", "38 has 3 tens. 83 has 8 tens.", "Circle 38."], "Fewer tens means smaller.",
+      "Frame: “38 is less than 83.”", "Build both with rods and cubes.", "Circling 83. Response: “Smaller means less. Which has fewer tens?”", [CMP(38, 83), BUN(38), BUN(83)],
+      S(["Build 38 and 83 with rods and cubes.", "38 has fewer rods."], ["Find both on a hundred square.", "38 comes first: it is smaller."], "“Fewer tens means smaller.”", [BUN(38), HUND([38, 83])])),
+    W("In this box we count in 5s.", ["Say 5, 10, 15.", "Add 5 each time.", "Next: 20, 25."], "Counting in 5s: 5 more each time.",
+      "Frame: “After 15 comes ___.”", "Count fingers on hands: 5 each.", "Writing 16, 17. Response: “We count in 5s.”", [NL(0, 25, [15, 20, "+5"], [20, 25, "+5"], step=5, labels="all"), HUND([5, 10, 15, 20, 25])],
+      S(["Hold up hands one at a time.", "Count 5 fingers each: 5, 10, 15, 20, 25."], ["Draw a number line in 5s.", "Jump 5 each time."], "“5 more each time.”",
+        [NL(0, 25, [0, 5, "+5"], [5, 10, "+5"], [10, 15, "+5"], [15, 20, "+5"], [20, 25, "+5"], step=5, labels="all")])),
+])

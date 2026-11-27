@@ -273,3 +273,42 @@ L["warm4_guides"] = [
           support=_S(["Hold a triangle, a circle and a square block.", "Run a finger along each side and count."], ["Draw a square.", "Number its 4 sides."],
                      "“1, 2, 3, 4 sides: the square.”", [{"k": "shapes2d", "shapes": ["triangle", "circle", "square"], "show": ["sides"]}])),
 ]
+
+
+# ---------- best tools (handoff/team/BESTTOOLS.md, Tim 27 Nov): each problem's 2-3 best tools, ranked, pre-loaded with its
+# values (rank 1 = the lesson's own model, then the bridge, then another view), and the support card's concrete / visual tools
+from lessons import set_best, set_support_tools  # noqa: E402
+from defs import _bpka as b  # noqa: E402
+_FILL = lambda thing, n, cont="jug": b.POUR([cont], mode="scoops", scoop=thing, holds=[n], ask="full")
+set_best(L, {
+    "warm": [
+        [b.DI(5), b.DC(5, "dice"), b.FD(5, "dice")],
+        [b.FV(0), b.CN(2, color="yellow"), b.FG(0)],
+        [b.BAL(["ball"], ["cube", "cube", "cube"]), b.BAL(["ball"], ["cube"])],
+        [b.S2("triangle", "circle", "square", show=["sides"], hide=True), b.GB([[[0, 0], [2, 0], [2, 2], [0, 2]]], show=["sides"]), b.PB(["square"])],
+    ],
+    "prereq": [
+        [b.JUG(0, 1), b.POUR(["glass", "glass"], [0, 1], ask="full")],
+        [b.CM(4, "stone", "line"), b.CN(4, color="red"), b.NC(1, 5)],
+    ],
+    "ido": [[_FILL("stone", 3), b.CM(3, "stone", "line"), b.NT(1, 5, marker=3)],
+            [_FILL("pine cone", 5), b.CM(5, "pine cone", "line"), b.CT(3, 5)]],
+    "wedo": [[_FILL("brick", 3), b.CM(3, "brick", "line"), b.CT(3, 5, 3)],
+             [b.JUG(0.5, 1), _FILL("stone", 4), b.CN(2, color="red")],
+             [b.POUR(["cup", "bucket"], [1, 0], ask="more"), b.JUG(1, 0.3)]],
+    "youdo": [[b.JUG(0, 1), b.POUR(["glass"], [0], ask="full")],
+              [b.CM(4, "shell", "scatter"), b.CN(4, color="yellow"), b.NC(3, 5)],
+              [_FILL("stone", 3), b.JUG(0.3, 1), b.CN(3, color="red")],
+              [b.POUR(["cup", "jug"], mode="scoops", scoop="stone", holds=[2, 6], ask="more"), b.CT(2, 6), b.CMP(2, 6)]],
+    "exit": [[_FILL("stone", 4, "cup"), b.POUR(["cup", "bowl"], [1, 0], ask="more"), b.CN(4, color="red")]],
+})
+set_support_tools(L, {
+    "warm": [(b.CN(5, color="red"), b.DC(5)), (b.FV(2), b.FV(0)), (b.BAL(["ball"], ["cube", "cube", "cube"]), b.BAL(["ball"], ["cube", "cube", "cube"])),
+             (b.PB(["square", "triangle"]), b.S2("triangle", "circle", "square", show=["sides"]))],
+    "prereq": [(b.POUR(["cup"], [0], ask="full"), b.JUG(1, 0)), (b.CM(4, "stone", "line"), b.NC(1, 5))],
+    "ido": [(_FILL("stone", 3), b.NT(1, 5, marker=3)), (_FILL("pine cone", 5), b.CT(3, 5))],
+    "wedo": [(_FILL("brick", 3), b.CT(3, 5, 3)), (_FILL("stone", 4), b.JUG(0.5, 1)), (b.POUR(["cup", "bucket"], [1, 0], ask="more"), b.JUG(1, 0.3))],
+    "youdo": [(b.POUR(["glass"], [0], ask="full"), b.JUG(0, 1)), (b.CM(4, "shell", "scatter"), b.NC(3, 5)), (_FILL("stone", 3), b.CN(3, color="red")),
+              (b.POUR(["cup", "jug"], mode="scoops", scoop="stone", holds=[2, 6]), b.CT(2, 6))],
+    "exit": [(_FILL("stone", 4, "cup"), b.JUG(1, 0.4))],
+})

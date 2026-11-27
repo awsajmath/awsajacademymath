@@ -243,3 +243,63 @@ L["youdo"] = [L["youdo"][i] for i in (0, 1, 4, 2, 3, 5)]
 
 # R7 (page cap: the last I Do is taught on the slides only)
 L["ido"][-1]["sheet"] = False
+
+
+# ---- 27 Nov (content gaps): Visual / concrete support and tools on every problem, warm-up box notes
+from defs._gapg1 import S, add_support, warm_guides, W, TF, NL, BUN, PV, CMP, HUND, COL, ADD2, BARPW, BARCMP, PW  # noqa: E402
+
+add_support(L, {
+    "prereq": [
+        S(["Build 42 with rods and cubes.", "Count the rods: 4 tens. Count the cubes: 2 ones."], ["Draw 4 sticks and 2 dots.", "Write 4 under T and 2 under O."],
+          "“42 is 4 tens and 2 ones.”", [BUN(42), PV(42)]),
+        S(["Put out 3 rods, then 4 more rods.", "Count the rods: 7 tens."], ["Draw 3 sticks and 4 sticks.", "Count all the sticks: 7."],
+          "“3 tens and 4 tens is 7 tens.”", [BUN(30), BUN(40), HUND([30, 40, 70])]),
+        S(["Build 42 with rods and cubes.", "Add 3 rods. Count in 10s from 42: 52, 62, 72."], ["Find 42 on a hundred square.", "Jump down 3 rows: 72."],
+          "“30 is 3 tens. Only the tens change.”", [BUN(42), HUND([42, 52, 62, 72])]),
+    ],
+    "ido": [
+        ADD2(34, 25),
+        ADD2(21, 46, say="“Check it: 1 + 6 = 7 ones. 2 + 4 = 6 tens. 67, not 58.”"),
+    ],
+    "wedo": [
+        ADD2(41, 35),
+        ADD2(46, 23, say="“Altogether means add. 69 pencils.”", extra=[BARPW("?", [46, 23], "pencils")]),
+        S(["Build 11 and 36 with rods and cubes.", "Count: 47.", "Swap the 2 groups round. Count again: 47."], ["Draw 11 then 36 as sticks and dots.", "Draw 36 then 11. Same sticks, same dots."],
+          "“The order does not matter. Same total.”", [BUN(11), BUN(36), COL("+", 11, 36), PW(47, [11, 36])]),
+        S(["Build Mariam's 12.", "Build 13 more for Khalid: 12 + 13 = 25.", "Put both piles together: 12 + 25 = 37."], ["Draw 2 bars: Mariam 12, Khalid 12 and 13 more.", "Add the bars: 37."],
+          "“13 more than 12 is 25. Then add both.”", [BARCMP("Khalid", 25, "Mariam", 12, diff=13), COL("+", 12, 13), COL("+", 12, 25)]),
+    ],
+    "youdo": [
+        ADD2(32, 15),
+        S(["Build 21 and 13 with rods and cubes. Count: 34.", "Build 17 and 32. Count: 49."], ["Draw sticks and dots for each.", "Count the sticks, then the dots."],
+          "“Ones with ones. Tens with tens.”", [COL("+", 21, 13), COL("+", 17, 32), BUN(49)]),
+        ADD2(31, 14, say="“1 + 4 = 5 ones. 3 + 1 = 4 tens. 45, not 54.”"),
+        S(["Build Hamad's 11.", "Build 14 more for Noor: 11 + 14 = 25.", "Put both together: 11 + 25 = 36."], ["Draw 2 bars: Hamad 11, Noor 11 and 14 more.", "Add the bars: 36."],
+          "“14 more than 11 is 25. Then add both.”", [BARCMP("Noor", 25, "Hamad", 11, diff=14), COL("+", 11, 14), COL("+", 11, 25)]),
+        S(["Build 34 with rods and cubes.", "Add rods and cubes until you have 76.", "Count what you added: 4 rods, 2 cubes."], ["Draw 34 as sticks and dots.", "Draw more until 76: 4 sticks and 2 dots."],
+          "“76 is the whole. 34 is one part. Find the other part.”", [BUN(34), BUN(76), PW(76, [34, "?"])]),
+        S(["Put out 2 cubes and 3 cubes: 5 ones.", "65 has 6 tens. Split 6 rods into 2 piles: 1 and 5, 2 and 4 ..."], ["Draw the column: ?2 + ?3.", "Ones: 2 + 3 = 5. The tens must make 6."],
+          "“The tens digits make 6.”", [BUN(65), COL("+", 22, 43)]),
+    ],
+    "exit": [
+        ADD2(43, 25),
+    ],
+})
+
+warm_guides(L, [
+    W("In this box we add 8 and 7.", ["Show 8 on a ten frame.", "Move 2 from the 7 to fill it.", "10 and 5 is 15."], "Make 10 first: 7 is 2 and 5.",
+      "Frame: “8 + 7 = ___.”", "Use two ten frames.", "Writing 14 or 16. Response: “Fill the frame. How many are left?”", [TF(8, 7)],
+      S(["Put 8 and 7 counters on two ten frames.", "Move 2 to fill the first frame.", "10 and 5 is 15."], ["Draw a number line 0 to 20.", "Jump 2 to 10, then 5 more."],
+        "“Make 10. 10 and 5 is 15.”", [TF(8, 7), NL(0, 20, [8, 10, "+2"], [10, 15, "+5"])])),
+    W("In this box we find 5 tens and 3 ones.", ["5 tens is 50.", "3 ones is 3.", "Write 53."], "Tens digit first, then the ones digit.",
+      "Frame: “5 tens and 3 ones is ___.”", "Build it with rods and cubes.", "Writing 35. Response: “Which digit tells the tens?”", [BUN(53), PV(53)],
+      S(["Build 5 rods and 3 cubes.", "Count in 10s, then on: 53."], ["Write 5 under T and 3 under O.", "Read it: 53."], "“5 tens and 3 ones is 53.”", [BUN(53), PV(53)])),
+    W("In this box we compare 47 and 74.", ["Look at the tens first.", "47 has 4 tens. 74 has 7 tens.", "Circle 74."], "Compare the tens first.",
+      "Frame: “74 is greater than 47.”", "Build both with rods and cubes.", "Circling 47 (it has a 7). Response: “Which has more tens?”", [CMP(47, 74), BUN(47), BUN(74)],
+      S(["Build 47 and 74 with rods and cubes.", "Line up the rods. 74 has 3 more rods."], ["Find 47 and 74 on a hundred square.", "74 comes later: it is greater."],
+        "“More tens means greater.”", [BUN(74), HUND([47, 74])])),
+    W("In this box we take 9 from 16.", ["Show 16: a full ten frame and 6.", "Take away 6 to get to 10.", "Take away 3 more: 7."], "16 − 9: take 6 to get to 10, then 3 more.",
+      "Frame: “16 − 9 = ___.”", "Use two ten frames.", "Writing 25 (added). Response: “Take away means fewer.”", [TF(10, 6), NL(0, 20, [16, 10, "−6"], [10, 7, "−3"])],
+      S(["Put 16 counters on two ten frames.", "Take 6 off the small frame, then 3 off the full one.", "Count: 7."], ["Draw a number line 0 to 20.", "Jump back 6 to 10, then 3 to 7."],
+        "“9 is 6 and 3. Back to 10, then 3 more.”", [TF(10, 6), NL(0, 20, [16, 10, "−6"], [10, 7, "−3"])])),
+])

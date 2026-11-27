@@ -304,3 +304,32 @@ L["warm4_guides"] = [
           support=_S(["Put a sweet on one pan and a brick on the other.", "Watch the brick side go down."], ["Point to the low side: heavier.", "Circle what is on it."],
                      "“Down is heavier.”", [{"k": "scale", "mode": "balance", "left": ["leaf"], "right": ["cube", "cube", "cube"]}])),
 ]
+
+
+# ---- best tools (Tim, 27 Nov; handoff/team/BESTTOOLS.md): 2-3 ranked tools per problem, then the support card's
+# concrete and visual tools. Turn to fit: pattern blocks / tangram (built: Turn the piece until it snaps into the
+# space), shapes2d with the turned shape (still the same shape), and turns (built: the quarter / half turn drawn).
+from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
+import defs._bestpkb as bt  # noqa: E402
+o = lambda s, i, j=0, **k: bt.own(L, s, i, j, **k)
+PB, TU = bt.PB, bt.TU
+HALF, QTR, EIGHTH = TU("half", end=True), TU("quarter", end=True), TU("quarter", end=True, hide=True)
+_sb(L, {
+    "warm": [[bt.FG(3), bt.CM(3, "counter", "line"), bt.DC(3)], [bt.SM("plate", "balloon", 5, 1, "leave"), o("warm", 1, 0), o("warm", 1, 1)],
+             [o("warm", 2), bt.NC(11, 15, hide=[13]), bt.HU(100, window=[11, 20], hide=[13])], [o("warm", 3), bt.BAL(["leaf"], ["leaf"])]],
+    "prereq": [[o("prereq", 0, show=["sides", "vertices"]), PB(["square", "triangle"])], [o("prereq", 1), PB(["hexagon", "square"])]],
+    "ido": [[PB(["triangle"], outline="hexagon"), o("ido", 0), HALF], [PB(["square"]), o("ido", 1), EIGHTH]],
+    "wedo": [[PB(["triangle", "square"]), o("wedo", 0), HALF], [bt.TG(), o("wedo", 1), HALF], [o("wedo", 2), PB(["triangle"]), QTR],
+             [PB(["trapezoid"], outline="hexagon"), o("wedo", 3), HALF]],
+    "youdo": [[PB(["triangle", "square"]), o("youdo", 0)], [o("youdo", 1), PB(["triangle", "triangle", "triangle"]), QTR],
+              [o("youdo", 2), bt.GB([[[0, 0], [4, 0], [4, 2], [0, 2]], [[5, 0], [7, 0], [7, 4], [5, 4]]], size=8), QTR], [o("youdo", 3), PB(["triangle"]), HALF]],
+    "exit": [[o("exit", 0), bt.GB([[[0, 0], [2, 0], [2, 4], [0, 4]]]), QTR]],
+})
+_sst(L, {
+    "warm": [(bt.FG(3), bt.CM(3, "counter", "line")), (bt.SM("plate", "balloon", 5, 1, "leave"), o("warm", 1, 0)), (o("warm", 2), bt.NC(11, 15, hide=[13])), (o("warm", 3), o("warm", 3))],
+    "prereq": [(PB(["square", "triangle"]), o("prereq", 0)), (PB(["hexagon", "square"]), o("prereq", 1))],
+    "ido": [(PB(["triangle"], outline="hexagon"), o("ido", 0)), (PB(["square"]), o("ido", 1))],
+    "wedo": [(PB(["triangle", "square"]), o("wedo", 0)), (bt.TG(), o("wedo", 1)), (PB(["triangle"]), o("wedo", 2)), (PB(["trapezoid"], outline="hexagon"), o("wedo", 3))],
+    "youdo": [(PB(["triangle", "square"]), o("youdo", 0)), (PB(["triangle", "triangle", "triangle"]), o("youdo", 1)), (bt.GB([[[0, 0], [4, 0], [4, 2], [0, 2]]]), o("youdo", 2)), (PB(["triangle"]), o("youdo", 3))],
+    "exit": [(bt.GB([[[0, 0], [2, 0], [2, 4], [0, 4]]]), o("exit", 0))],
+})

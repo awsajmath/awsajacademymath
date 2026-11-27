@@ -262,3 +262,60 @@ L["warm4_guides"] = [
           support=_S(["Put 4 counters in a line and 2 under them.", "2 counters have no partner."], ["Join each apple to an apple in the other set.", "Ring the ones left over."],
                      "“4 apples have some left over: more.”", [{"k": "compare", "a": 4, "b": 2}])),
 ]
+
+
+# ---------- best tools (handoff/team/BESTTOOLS.md, Tim 27 Nov): each problem's 2-3 best tools, ranked, pre-loaded with its
+# values (rank 1 = the lesson's own model, then the bridge, then another view), and the support card's concrete / visual tools
+from lessons import set_best, set_support_tools  # noqa: E402
+from defs import _bpka as b  # noqa: E402
+_PO = lambda a, c, **k: b.POUR([a, c], [1, 0], **k)
+set_best(L, {
+    "warm": [
+        [b.FG(2), b.DC(2, "dice"), b.FD(2, "fingers")],
+        [b.OBI(("ball", 2), ("teddy", 1)), b.SORT(["teddy", "ball", "duck"], ["the same as ball", "not the same"], answers=["not the same", "the same as ball", "not the same"])],
+        [b.OBI(("sock", 1, "blue"), ("sock", 1, "red"), ("sock", 1, "yellow")), b.SORT(["blue sock", "red sock", "yellow sock"], ["blue", "not blue"], answers=["blue", "not blue", "not blue"])],
+        [b.ML(4, 2, "apple", "apple"), b.CMP(4, 2), b.OB("apple", 6)],
+    ],
+    "prereq": [
+        [b.JUG(1, 0), b.POUR(["cup", "cup"], [1, 0], ask="full")],
+        [{"k": "objects", "items": [{"kind": "cube", "n": 1, "size": "small"}, {"kind": "cube", "n": 1}]},
+         b.UM(("small box", 2, "red"), ("big box", 5, "blue"), mode="height")],
+    ],
+    "ido": [
+        [{"k": "objects", "items": [{"kind": "teddy", "n": 1, "size": "small"}, {"kind": "car", "n": 1}, {"kind": "ball", "n": 1, "size": "small"}]},
+         b.PS("table", [["frog", "in", "box"]], ask="in")],
+        [{"k": "objects", "items": [{"kind": "car", "n": 1}, {"kind": "spoon", "n": 1}, {"kind": "cup", "n": 1}]},
+         b.SORT(["toy car", "pencil", "bottle"], ["small box", "long box", "tall box"], answers=["small box", "long box", "tall box"])],
+    ],
+    "wedo": [
+        [_PO("bottle", "bottle", ask="more"), b.JUG(0.4, 1)],
+        [b.POUR(["cup", "bucket"], mode="scoops", holds=[1, 6], ask="more"), b.JUG(0.3, 1), b.CN(6)],
+        [b.JUG(1, 0.5, 0), b.POUR(["bottle", "bottle", "bottle"], [1, 0.5, 0], ask="full")],
+        [_PO("tall", "wide", ask="more"), b.JUG(1, 0)],
+    ],
+    "youdo": [
+        [_PO("cup", "bucket", ask="more"), b.JUG(0.4, 1)],
+        [b.JUG(0, 1, 0.4), b.POUR(["cup", "cup", "cup"], [0, 1, 0.4], ask="full")],
+        [{"k": "objects", "items": [{"kind": "teddy", "n": 1}, {"kind": "ball", "n": 1, "size": "small"}]},
+         b.SORT(["teddy", "ball"], ["big box", "small box"], answers=["big box", "small box"])],
+        [{"k": "objects", "items": [{"kind": "car", "n": 1, "size": "small"}, {"kind": "ball", "n": 1, "size": "small"}, {"kind": "apple", "n": 1, "size": "small"}]},
+         b.PS("table", [["car", "in", "box"]], ask="in")],
+    ],
+    "exit": [
+        [_PO("cup", "cup", ask="more"), b.JUG(0.4, 1)],
+    ],
+})
+set_support_tools(L, {
+    "warm": [(b.FG(2), b.DC(2, "dice")), (b.OBI(("ball", 2), ("teddy", 1)), b.OBI(("ball", 2), ("teddy", 1))),
+             (b.OBI(("sock", 1, "blue"), ("sock", 1, "red"), ("sock", 1, "yellow")), b.SORT(["blue sock", "red sock", "yellow sock"], ["blue", "not blue"], answers=["blue", "not blue", "not blue"])),
+             (b.ML(4, 2, "counter", "counter"), b.ML(4, 2, "apple", "apple"))],
+    "prereq": [(b.POUR(["cup"], [1], ask="full"), b.JUG(1, 0)), ({"k": "objects", "items": [{"kind": "cube", "n": 1, "size": "small"}, {"kind": "cube", "n": 1}]}, b.UM(("small box", 2, "red"), ("big box", 5, "blue"), mode="height"))],
+    "ido": [({"k": "objects", "items": [{"kind": "teddy", "n": 1, "size": "small"}, {"kind": "teddy", "n": 1}]}, b.PS("table", [["frog", "in", "box"]], ask="in")),
+            ({"k": "objects", "items": [{"kind": "car", "n": 1, "size": "small"}, {"kind": "spoon", "n": 1}, {"kind": "cup", "n": 1}]}, b.SORT(["toy car", "pencil", "bottle"], ["small box", "long box", "tall box"], answers=["small box", "long box", "tall box"]))],
+    "wedo": [(_PO("bottle", "bottle", ask="more"), b.JUG(0.4, 1)), (b.POUR(["cup", "bucket"], mode="scoops", holds=[1, 6]), b.JUG(0.3, 1)),
+             (b.POUR(["bottle"], [1], ask="full"), b.JUG(1, 0.5, 0)), (_PO("tall", "wide", ask="more"), b.JUG(1, 0))],
+    "youdo": [(_PO("cup", "bucket", ask="more"), b.JUG(0.4, 1)), (b.POUR(["cup", "cup", "cup"], [0, 1, 0.4]), b.JUG(0, 1, 0.4)),
+              ({"k": "objects", "items": [{"kind": "teddy", "n": 1}, {"kind": "ball", "n": 1, "size": "small"}]}, b.SORT(["teddy", "ball"], ["big box", "small box"], answers=["big box", "small box"])),
+              ({"k": "objects", "items": [{"kind": "car", "n": 1, "size": "small"}, {"kind": "ball", "n": 1, "size": "small"}, {"kind": "apple", "n": 1, "size": "small"}]}, b.PS("table", [["car", "in", "box"]], ask="in"))],
+    "exit": [(_PO("cup", "cup", ask="more"), b.JUG(0.4, 1))],
+})

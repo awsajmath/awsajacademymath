@@ -277,3 +277,31 @@ L["warm4_guides"] = [
         support=_S(["Build a stick of 10 yellow cubes and 6 blue cubes.", "Say 10, then count on: 11 to 16."], ["Point to the 10 yellow cubes.", "Touch each blue cube: 11 to 16."],
                    "“10 and 6 more is 16.”", [{"k": "tenframe", "count": 10, "count2": 6}])),
 ]
+
+
+# ---- best tools (Tim, 27 Nov; handoff/team/BESTTOOLS.md): 2-3 ranked tools per problem, then the support card's
+# concrete and visual tools. Counting patterns: the 100 square (built: 1, 2, 3 and 21, 22, 23 in the same column, a new
+# ten after 9), the number track (count on and back), and the counting stick (planned: count along, then jump to 20, 30).
+from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
+import defs._bestpkb as bt  # noqa: E402
+o = lambda s, i, j=0, **k: bt.own(L, s, i, j, **k)
+NT, HU = bt.NT, bt.HU
+_sb(L, {
+    "warm": [[bt.TF(6), bt.CM(6, "counter", "line"), bt.FG(6)], [bt.SQ(["sun", "moon"], mode="sort", groups=["day", "night"]), o("warm", 1)],
+             [o("warm", 2), bt.JG(1, 0)], [bt.TF(10, 6), bt.CU(10, 6), bt.RK(16)]],
+    "prereq": [[o("prereq", 0), HU(100, window=[11, 30], hide=[21])], [o("prereq", 1), bt.TF(9, 1), bt.FG(10)]],
+    "ido": [[o("ido", 0), NT(1, 20, marker=10, hide=[11]), bt.TF(10, 1)], [o("ido", 1), NT(10, 30, marker=19, hide=[20]), bt.CS(10, **{"from": 0})]],
+    "wedo": [[o("wedo", 0), NT(20, 40, marker=30, hide=[31]), bt.CS(10, **{"from": 0})], [o("wedo", 1), NT(10, 30, hide=[20])],
+             [o("wedo", 2), bt.NC(21, 23)], [NT(40, 20, marker=32), HU(100, window=[21, 40], shade=[32])]],
+    "youdo": [[o("youdo", 0), HU(100, window=[31, 50], hide=[40]), bt.CS(10, **{"from": 0}, ask=[4])], [o("youdo", 1), HU(100, window=[11, 30], hide=[19])],
+              [o("youdo", 2), NT(20, 30, hide=[23])], [o("youdo", 3), NT(20, 30, marker=23, hide=[24])]],
+    "exit": [[o("exit", 0), HU(100, window=[11, 40], hide=[20, 30]), bt.CS(10, **{"from": 0}, ask=[2, 3])]],
+})
+_sst(L, {
+    "warm": [(bt.TF(6), bt.FG(6)), (o("warm", 1), bt.SQ(["sun", "moon"], mode="sort", groups=["day", "night"])), (o("warm", 2), o("warm", 2)), (bt.CU(10, 6), bt.TF(10, 6))],
+    "prereq": [(o("prereq", 0), HU(100, window=[11, 30], hide=[21])), (bt.FG(10), o("prereq", 1))],
+    "ido": [(NT(1, 20, marker=10, hide=[11]), o("ido", 0)), (NT(10, 30, marker=19, hide=[20]), o("ido", 1))],
+    "wedo": [(NT(20, 40, marker=30, hide=[31]), o("wedo", 0)), (NT(10, 30, hide=[20]), o("wedo", 1)), (bt.NC(21, 23), o("wedo", 2)), (o("wedo", 3), HU(100, window=[21, 40], shade=[32]))],
+    "youdo": [(o("youdo", 0), HU(100, window=[31, 50], hide=[40])), (o("youdo", 1), HU(100, window=[11, 30], hide=[19])), (NT(20, 30, hide=[23]), o("youdo", 2)), (NT(20, 30, marker=23, hide=[24]), o("youdo", 3))],
+    "exit": [(o("exit", 0), HU(100, window=[11, 40], hide=[20, 30]))],
+})

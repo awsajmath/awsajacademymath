@@ -170,3 +170,73 @@ for p, g in zip(L["exit"], [
     _gd(intro="In this problem a number ends in 5.", steps=["5 is odd.", "Circle odd."], tools=[HS()],
         point="Uses the ones digit.", reveals="Odd.", ell="Read the prompt aloud.", tier2="Allow 5 counters to pair.", watch="Circling even. Note it for tomorrow."),
 ]): p["guide"] = g
+
+
+# ---- 27 Nov (content gaps): Visual / concrete support on every problem, warm-up box notes
+from defs._gapg1 import S, add_support, warm_guides, W, TF, NL, BUN, PV, HUND, CNT, EQG, CLOCK, COINS, MULT  # noqa: E402
+_EV = lambda w=30, **k: HUND(multiples=2, window=[1, w], **k)
+
+
+def _oe(n, say=None):
+    odd = n % 2
+    return S([f"Count out {n} cubes.", "Snap them into pairs.", ("1 cube has no partner: odd." if odd else "Every cube has a partner: even.")],
+             [f"Draw {n} dots in 2 rows.", "Join the dots in pairs.", ("1 dot is left over: odd." if odd else "No dot is left over: even.")],
+             say or (f"“{n} is odd. 1 is left over.”" if odd else f"“{n} is even. Every one has a partner.”"), [CNT(n, rows=2), _EV(30, shade=[n]) if n <= 30 else _EV(50)])
+
+
+add_support(L, {
+    "prereq": [
+        S(["Make 3 pairs of cubes.", "Count in 2s: 2, 4, 6."], ["Draw 3 groups of 2 dots.", "Count in 2s."], "“2 + 2 + 2 is 3 groups of 2: 6.”", [EQG(3, 2, total=6), NL(0, 10, [0, 2, "+2"], [2, 4, "+2"], [4, 6, "+2"])]),
+        S(["Put 4 counters on each ten frame.", "Count: 8."], ["Draw 2 rows of 4 dots.", "Count all: 8."], "“4 and 4 is 8.”", [TF(4, 4), CNT(8, rows=4)]),
+        S(["Build 47 with rods and cubes.", "The cubes are the ones: 7."], ["Write 4 under T and 7 under O.", "Point to the O: 7."], "“The ones digit is the last digit: 7.”", [BUN(47), PV(47)]),
+    ],
+    "ido": [
+        _oe(12),
+        _oe(13),
+        S(["Find 38 on a hundred square.", "Look at the ones digit: 8.", "8 is even, so 38 is even."], ["Shade every 2nd number on a hundred square.", "The shaded ones end in 0, 2, 4, 6, 8."],
+          "“Look at the ones digit. 8 is even.”", [_EV(40, shade=[38]), PV(38)]),
+    ],
+    "wedo": [
+        _oe(9),
+        _oe(16),
+        S(["Make each number with cubes in pairs: 5, 10, 13, 22, 27.", "Which have 1 cube left over?"], ["Look at the ones digit of each.", "Ends in 1, 3, 5, 7 or 9: odd."],
+          "“Odd numbers end in 1, 3, 5, 7 or 9.”", [_EV(30, shade=[5, 13, 27]), CNT(13, rows=2)]),
+        S(["Build 70 with 7 rods.", "The ones digit is 0: no cubes left over.", "70 is even."], ["Write 7 under T and 0 under O.", "0 is even."], "“Look at the ones digit: 0. 70 is even.”",
+          [BUN(70), PV(70)]),
+    ],
+    "youdo": [
+        _oe(8),
+        _oe(11),
+        _oe(10),
+        S(["Make each number with cubes in pairs: 12, 15, 26, 31, 40.", "Which have no cube left over?"], ["Look at the ones digit of each.", "Ends in 0, 2, 4, 6 or 8: even."],
+          "“Even numbers end in 0, 2, 4, 6 or 8.”", [_EV(40, shade=[12, 26, 40]), CNT(12, rows=2)]),
+        S(["Build 45 with rods and cubes.", "Pair up the 5 cubes: 1 left over.", "45 is odd."], ["Write 4 under T and 5 under O.", "5 is odd."], "“The ones digit is 5: odd.”", [BUN(45), _EV(50, shade=[45])]),
+        S(["Hop along a number line in 2s: 14, 16 ...", "Next: 18, 20."], ["Draw jumps of 2 from 14.", "Write 18 and 20."], "“Even numbers go up in 2s.”",
+          [NL(10, 22, [14, 16, "+2"], [16, 18, "+2"], [18, 20, "+2"]), _EV(30, shade=[14, 16, 18, 20])]),
+        S(["Cover the tens digit with your hand.", "Look at the ones digit: 6.", "6 is even, so the number is even."], ["Draw ?6. Circle the 6."], "“Only the ones digit tells us odd or even.”",
+          [_EV(30, shade=[16, 26]), CNT(6, rows=2)]),
+        S(["Make 3 cubes and 5 cubes: each has 1 left over.", "Push them together: the 2 left-overs make a pair.", "8: even."], ["Draw 3 dots and 5 dots in pairs.", "Join the 2 extra dots."],
+          "“Odd + odd: the 2 left-overs make a pair. Even.”", [CNT(8, rows=2), EQG(4, 2, total=8)]),
+    ],
+    "exit": [
+        _oe(18),
+        S(["Make 5, 15 and 25 with cubes in pairs.", "Each has 1 cube left over."], ["Look at the ones digit: 5.", "5 is odd."], "“A number that ends in 5 is odd.”", [_EV(30, shade=[5, 15, 25]), CNT(5, rows=2)]),
+    ],
+})
+
+warm_guides(L, [
+    W("In this box we find 10 groups of 3.", ["10 × 3 is 10 groups of 3, or 3 groups of 10.", "Count in 10s: 10, 20, 30.", "Write 30."], "3 groups of 10 is 30.",
+      "Frame: “10 × 3 = ___.”", "Make 3 rods of 10.", "Writing 13 (added). Response: “× means groups of.”", [EQG(3, 10, total=30), MULT(10, 3)],
+      S(["Put out 3 rods of 10.", "Count in 10s: 30."], ["Draw 3 sticks of 10.", "Count in 10s."], "“3 tens is 30.”", [BUN(30), EQG(3, 10, total=30)])),
+    W("In this box we tell the time.", ["The minute hand points to 6.", "The hour hand is just past 6.", "It is half past 6."], "Minute hand on 6 means half past.",
+      "Frame: “It is half past ___.”", "Use a toy clock.", "Circling 6 o’clock. Response: “Where is the minute hand? On 6: half past.”", [CLOCK("6:30", digital=False, hands=True)],
+      S(["Set a toy clock to 6 o’clock.", "Move the minute hand half way round, to 6.", "It is half past 6."], ["Draw the clock. Shade half of it."], "“Half way round: half past.”",
+        [CLOCK("6:30", digital=False, hands=True)])),
+    W("In this box we count money.", ["Start with the biggest coin: 10.", "Count on: 20, 25.", "Then 26."], "Start with the biggest coin. Count on.",
+      "Frame: “It is ___ dirhams.”", "Use play coins.", "Writing 4 (counting coins). Response: “Count the value on each coin.”", [COINS([10, 10, 5, 1]), NL(0, 30, [10, 20, "+10"], [20, 25, "+5"], [25, 26, "+1"])],
+      S(["Put out play coins: 10, 10, 5, 1.", "Count on: 10, 20, 25, 26."], ["Draw the coins with their values.", "Count on from 10."], "“Biggest coin first. Count on.”", [COINS([10, 10, 5, 1])])),
+    W("In this box we take 7 from 15.", ["Show 15: a full ten frame and 5.", "Take away 5 to get to 10.", "Take away 2 more: 8."], "15 − 7: take 5 to get to 10, then 2 more.",
+      "Frame: “15 − 7 = ___.”", "Use two ten frames.", "Writing 22 (added). Response: “Take away means fewer.”", [TF(10, 5), NL(0, 20, [15, 10, "−5"], [10, 8, "−2"])],
+      S(["Put 15 counters on two ten frames.", "Take 5 off the small frame, then 2 off the full one.", "Count: 8."], ["Draw a number line 0 to 20.", "Jump back 5 to 10, then 2 to 8."],
+        "“7 is 5 and 2. Back to 10, then 2 more.”", [TF(10, 5), NL(0, 20, [15, 10, "−5"], [10, 8, "−2"])])),
+])

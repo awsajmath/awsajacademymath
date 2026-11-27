@@ -287,3 +287,31 @@ L["warm4_guides"] = [
           support=_S(["Stand a big and a small teddy side by side.", "Which one is taller and wider?"], ["Point to each teddy.", "Circle the bigger one."],
                      "“This teddy is big. That teddy is small.”", [{"k": "objects", "items": [{"kind": "teddy", "n": 1, "size": "small"}, {"kind": "teddy", "n": 1}]}])),
 ]
+
+
+# ---- best tools (Tim, 27 Nov; handoff/team/BESTTOOLS.md): 2-3 ranked tools per problem, then the support card's
+# concrete and visual tools. Pairs, odd and even: counters in rows of 2 (each row a pair; one left over = odd),
+# matchline (planned: pair one with one, the left-over glows) and the ten frame (pairs fill down the columns).
+from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
+import defs._bestpkb as bt  # noqa: E402
+o = lambda s, i, j=0, **k: bt.own(L, s, i, j, **k)
+c = lambda s, i, j=0, **k: bt.card(L, s, i, j, **k)
+P = lambda n, color="red": bt.CT(n, rows=2, color=color)
+M = lambda n, kind: bt.ML((n + 1) // 2, n // 2, kind)
+_sb(L, {
+    "warm": [[bt.FG(6), bt.CM(6, "counter", "line"), bt.DC(6)], [bt.TF(7), bt.CM(7, "counter", "line"), o("warm", 1, 1)],
+             [bt.JG(1, 0.4), o("warm", 2)], [o("warm", 3), bt.OBS(("ball", 1, None, "small"), ("ball", 1))]],
+    "prereq": [[bt.CM(6, "child", "line"), bt.CT(6), bt.TF(6)], [c("prereq", 1), bt.ML(1, 1, "sock")]],
+    "ido": [[P(6), M(6, "child"), bt.TF(6)], [P(7), M(7, "child"), bt.TF(7)]],
+    "wedo": [[P(8), M(8, "child"), bt.TF(8)], [P(5), M(5, "sock"), bt.DC(5, "domino")], [P(6, "yellow"), M(6, "shoe"), bt.DC(6, "domino")]],
+    "youdo": [[P(6), M(6, "sock")], [M(5, "sock"), P(5)], [P(7), M(7, "counter"), bt.TF(7)], [P(8), M(8, "apple"), bt.TF(8)]],
+    "exit": [[P(6), P(7), M(7, "counter")]],
+})
+_sst(L, {
+    "warm": [(bt.FG(6), bt.CM(6, "counter", "line")), (bt.TF(7), o("warm", 1, 1)), (o("warm", 2), o("warm", 2)), (o("warm", 3), o("warm", 3))],
+    "prereq": [(bt.CT(6), bt.CM(6, "child", "line")), (c("prereq", 1), bt.ML(1, 1, "sock"))],
+    "ido": [(M(6, "child"), P(6)), (M(7, "child"), P(7))],
+    "wedo": [(M(8, "child"), P(8)), (M(5, "sock"), P(5)), (M(6, "shoe"), P(6, "yellow"))],
+    "youdo": [(M(6, "sock"), P(6)), (M(5, "sock"), P(5)), (M(7, "counter"), P(7)), (M(8, "apple"), P(8))],
+    "exit": [(M(7, "counter"), P(6))],
+})

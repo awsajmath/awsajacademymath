@@ -5929,26 +5929,19 @@
     "W25",
     "W28"
    ],
-   "other_weeks": [
-    "W36",
-    "W37"
-   ],
-   "steps": 5,
+   "other_weeks": [],
+   "steps": 3,
    "built": 2,
    "step_titles": [
     "Dual bar charts",
-    "Read and interpret pie charts",
     "The mean",
-    "Line graphs",
-    "Draw pie charts"
+    "Line graphs"
    ],
    "ccss_grade": [
     "5.G.A.2"
    ],
    "ccss_other": [
-    "3.MD.B.3",
-    "4.MD.C.6",
-    "6.RP.A.3"
+    "3.MD.B.3"
    ],
    "pacing_unit": "Measurement & Data (W20-W28)",
    "domain_exam": "Measurement & Data test, W28",
@@ -6093,7 +6086,7 @@
     "W30"
    ],
    "other_weeks": [
-    "W13"
+    "W37"
    ],
    "steps": 5,
    "built": 1,

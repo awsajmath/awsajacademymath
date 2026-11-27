@@ -267,3 +267,30 @@ L["warm4_guides"] = [
           support=_S(["Hold a triangle, a square and a circle block.", "Run a finger round each. Feel for corners."], ["Trace the circle: round all the way."],
                      "“Round, no corners: a circle.”", [{"k": "shapes2d", "shapes": ["triangle", "square", "circle"], "show": ["vertices"]}])),
 ]
+
+
+# ---- best tools (Tim, 27 Nov; handoff/team/BESTTOOLS.md): 2-3 ranked tools per problem, then the support card's
+# concrete and visual tools. Represent 6, 7 and 8: the ten frame (fill the top row first: 5 and some more), the
+# rekenrek (5 red beads and more), fingers (5 and more), flashdots (planned: see 5 and 2 at once) and numeralwrite.
+from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
+import defs._bestpkb as bt  # noqa: E402
+o = lambda s, i, j=0, **k: bt.own(L, s, i, j, **k)
+TF, FG, RK, NW = bt.TF, bt.FG, bt.RK, bt.NW
+F = lambda n: [TF(n), RK(n), FG(n)]
+_sb(L, {
+    "warm": [[o("warm", 0), bt.FD(5, "dice"), bt.CM(5, "counter", "line")], [o("warm", 1), bt.JG(1, 0.4)],
+             [o("warm", 2), bt.BAL(["cup"], ["cup"])], [o("warm", 3, show=["vertices"]), bt.S3("cylinder", show=["faces2d"])]],
+    "prereq": [[bt.CM(7, "car", "line"), TF(7), bt.CT(7)], [bt.FD(5, "tenframe"), TF(5), FG(5)]],
+    "ido": [F(6), F(8)],
+    "wedo": [F(7), [TF(7), bt.FD(7, "tenframe", parts=[5, 2]), FG(7)], F(8), F(6)],
+    "youdo": [[TF(6), bt.FD(6, "tenframe"), bt.NC(5, 8)], [TF(7), RK(7), NW(7)], [TF(8), bt.CM(8, "counter", "scatter"), TF(6)], [TF(6), TF(8), RK(8)]],
+    "exit": [[TF(7), RK(7), FG(7)]],
+})
+_sst(L, {
+    "warm": [(bt.CT(5), o("warm", 0)), (o("warm", 1), o("warm", 1)), (o("warm", 2), o("warm", 2)), (bt.S3("cylinder", show=["faces2d"]), o("warm", 3))],
+    "prereq": [(bt.CT(7), TF(7)), (TF(5), bt.FD(5, "tenframe"))],
+    "ido": [(TF(6), RK(6)), (TF(8), RK(8))],
+    "wedo": [(TF(7), FG(7)), (TF(7), bt.FD(7, "tenframe", parts=[5, 2])), (TF(8), RK(8)), (TF(6), FG(6))],
+    "youdo": [(TF(6), bt.NC(5, 8)), (TF(7), RK(7)), (bt.CM(8, "counter", "scatter"), TF(8)), (TF(6), TF(8))],
+    "exit": [(TF(7), FG(7))],
+})

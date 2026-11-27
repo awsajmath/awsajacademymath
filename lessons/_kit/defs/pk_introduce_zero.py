@@ -269,3 +269,30 @@ L["warm4_guides"] = [
           support=_S(["Lay a real star and ball: star, ball, star, ball.", "Say it. Add the next one."], ["Point and say each picture.", "Circle what comes next."],
                      "“Star, ball, star, ball ... star.”", [{"k": "patternmaker", "pattern": "AB", "items": "objects", "repeats": 2, "blanks": 1}])),
 ]
+
+
+# ---- best tools (Tim, 27 Nov; handoff/team/BESTTOOLS.md): 2-3 ranked tools per problem, then the support card's
+# concrete and visual tools. Zero: the empty five frame (nothing to count), countmat (planned: an empty mat, "How many?
+# 0"), the closed hand (fingers 0), the number track from 0 and numeralwrite (planned) for the numeral 0.
+from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
+import defs._bestpkb as bt  # noqa: E402
+o = lambda s, i, j=0, **k: bt.own(L, s, i, j, **k)
+Z = bt.TF5(0)
+CM0 = lambda kind: bt.CM(0, kind, "scatter")
+_sb(L, {
+    "warm": [[bt.FG(5), bt.CM(5, "counter", "line"), bt.DC(5)], [o("warm", 1, show=["sides", "vertices"]), bt.GB([[[0, 0], [4, 0], [4, 2], [0, 2]]], show=["sides"])],
+             [bt.TF5(5), bt.CU(5), bt.CM(5, "cube", "line")], [o("warm", 3), bt.AP("AB", 2, 1), bt.PM("AB", "colors", 2, 1)]],
+    "prereq": [[bt.CM(5, "strawberry", "line"), bt.CT(5), bt.TF5(5)], [Z, CM0("counter"), bt.FG(0)]],
+    "ido": [[CM0("fish"), Z, bt.OB("fish", 3, "orange")], [CM0("apple"), Z, bt.FG(0)]],
+    "wedo": [[bt.NT(5, 0, marker=3), bt.TF5(3), bt.FG(3)], [Z, bt.CT(3), CM0("date")], [Z, bt.DC(0), bt.FG(0)]],
+    "youdo": [[Z, CM0("fish")], [Z, CM0("apple")], [bt.NT(0, 5), bt.NW(0), bt.NC(0, 5)], [Z, bt.FG(0), bt.DC(0)]],
+    "exit": [[Z, CM0("date"), bt.NW(0)]],
+})
+_sst(L, {
+    "warm": [(bt.FG(5), bt.CM(5, "counter", "line")), (bt.GB([[[0, 0], [4, 0], [4, 2], [0, 2]]], show=["sides"]), o("warm", 1)), (bt.CU(5), bt.TF5(5)), (bt.PM("AB", "objects", 2, 1), o("warm", 3))],
+    "prereq": [(bt.CT(5), bt.TF5(5)), (CM0("counter"), Z)],
+    "ido": [(CM0("fish"), Z), (CM0("apple"), Z)],
+    "wedo": [(bt.FG(3), bt.NT(5, 0, marker=3)), (bt.CT(3), Z), (bt.FG(0), Z)],
+    "youdo": [(CM0("fish"), Z), (CM0("apple"), Z), (bt.NW(0), bt.NT(0, 5)), (bt.FG(0), Z)],
+    "exit": [(CM0("date"), Z)],
+})

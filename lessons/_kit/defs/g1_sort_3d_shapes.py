@@ -299,3 +299,80 @@ L["student_intro"] = "In this lesson we will sort 3D shapes into groups. We will
 
 # The sheet keeps 2 We Do (the renderer moves the rest to Extra Practice): keep the rolls sort and the vertex check.
 L["wedo"] = [L["wedo"][i] for i in (3, 1, 2, 0)]
+
+
+# ---- 27 Nov (content gaps): Visual / concrete support on every problem, warm-up box notes
+from defs._gapg1 import S, add_support, warm_guides, W, TF, NL, BUN, HUND, COL, SH2, SH3  # noqa: E402
+_SORTER = lambda a, b: {"k": "sorter", "mode": "venn", "labels": [a, b]}
+
+
+def _hoops(rule_yes, rule_no, test, shapes, show=(), say=None):
+    return S(["Put out real solid shapes.", f"Test each one: {test}", f"Put it in a hoop: {rule_yes} or {rule_no}."],
+             [f"Draw 2 hoops. Label them {rule_yes} and {rule_no}.", "Write each letter in its hoop."],
+             say or f"“Test it. Then sort it: {rule_yes} or {rule_no}.”", [SH3(shapes, show=show)])
+
+
+def _odd(shapes, odd, why, show=()):
+    return S(["Put out the real shapes.", f"Look at what they have the same. {why}", f"The {odd} is different: it is the odd one out."],
+             ["Write what each shape has under it.", "Circle the one that does not match."], f"“{why}”", [SH3(shapes, show=show)])
+
+
+add_support(L, {
+    "prereq": [
+        S(["Hold a cylinder, a cone and a pyramid.", "Feel for 1 point and 1 round face: the cone."], ["Draw a circle at the bottom and a point at the top."], "“A cone has 1 point and a round face.”",
+          [SH3(["cylinder", "cone", "square pyramid"])]),
+        S(["Hold a cube.", "Put a sticky note on each face.", "Count the notes: 6."], ["Draw the cube. Number the faces you see.", "3 more are at the back: 6."], "“A cube has 6 faces.”",
+          [SH3("cube", show=["faces"])]),
+        S(["Hold a square-based pyramid.", "Put a dot sticker on each corner (vertex).", "Count: 4 at the bottom, 1 at the top: 5."], ["Draw the pyramid.", "Dot each vertex. Count."],
+          "“4 vertices at the bottom and 1 on top: 5.”", [SH3("square pyramid", show=["vertices"])]),
+    ],
+    "ido": [
+        _hoops("curved surface", "no curved surface", "can it roll? Feel for a curved part.", ["cube", "cylinder", "sphere", "cuboid", "cone"], ["faces"]),
+        _odd(["cylinder", "cuboid"], "cuboid", "3 have a curved surface. The cuboid has only flat faces."),
+    ],
+    "wedo": [
+        _hoops("rolls", "does not roll", "push it gently on the table.", ["cube", "sphere", "square pyramid", "cylinder", "cuboid", "cone"]),
+        S(["Put out the shapes in their groups.", "Count the vertices of each shape again.", "The pyramid has 5: it moves to fewer than 6."], ["Write the vertices under each shape.", "Check each one with the rule."],
+          "“Check every shape with the rule.”", [SH3(["sphere", "cylinder", "cube", "square pyramid", "triangular prism"], show=["vertices"])]),
+        _hoops("fewer than 6 faces", "6 faces", "put a sticky note on each face and count.", ["cube", "square pyramid", "cuboid", "triangular pyramid", "triangular prism"], ["faces"]),
+        S(["Look at the group: what is the same?", "Each one has a point at the top.", "Test A, B and C: the cone has a point."], ["Write the rule under the group.", "Tick the shape that follows it."],
+          "“Find the rule first.”", [SH3(["square pyramid", "cone", "triangular pyramid"], show=["vertices"])]),
+    ],
+    "youdo": [
+        _odd(["square pyramid", "cone"], "cone", "3 are pyramids with flat faces. The cone has a curved surface."),
+        _odd(["cube", "sphere"], "sphere", "2 are cubes. The sphere is round."),
+        S(["Hold each shape.", "Try to roll it. Feel for a curved part.", "The cylinder and cone have one."], ["Color the curved parts on the pictures."], "“A curved surface can roll.”",
+          [SH3(["cylinder", "cube", "cone", "square pyramid"], show=["faces"])]),
+        S(["Hold the 3 shapes: cylinder, sphere, cone.", "What is the same? They all roll.", "They all have a curved surface."], ["Write what each one has under it."], "“They all have a curved surface.”",
+          [SH3(["cylinder", "sphere", "cone"])]),
+        S(["Put out the shapes in Kay's groups.", "Push each one: does it roll?", "The cube does not roll: it is in the wrong group."], ["Write rolls or does not roll under each.", "Find the one in the wrong hoop."],
+          "“Test each shape with the rule.”", [SH3(["sphere", "cylinder", "cube", "square pyramid", "cuboid"])]),
+        S(["Hold a triangular prism (a tent shape).", "Put a dot on each vertex: 3 at the front, 3 at the back: 6."], ["Draw the prism. Dot each vertex."], "“6 vertices: 6 or more.”",
+          [SH3("triangular prism", show=["vertices"])]),
+        S(["Put out the 6 shapes.", "Pick a rule: a triangle face? A curved surface?", "Test each shape and sort it."], ["Draw 2 hoops. Write your rule on one, “not” on the other."],
+          "“Choose a rule. Test every shape.”", [SH3(["cube", "square pyramid", "sphere", "triangular prism", "triangular pyramid", "cuboid"], show=["faces"])]),
+        S(["Hold a cube and a cuboid.", "Count the faces: 6 and 6.", "Count the vertices: 8 and 8."], ["Draw both. Write faces and vertices under each."], "“Both have 6 faces and 8 vertices.”",
+          [SH3(["cube", "cuboid"], show=["faces", "vertices"])]),
+    ],
+    "exit": [
+        _odd(["cube", "cuboid", "sphere"], "sphere", "2 have flat faces. The sphere has a curved surface."),
+        S(["Push each shape on the table.", "The cylinder rolls: it has a curved surface."], ["Color the curved part."], "“A curved surface rolls.”", [SH3(["cuboid", "cylinder", "square pyramid"])]),
+    ],
+})
+
+warm_guides(L, [
+    W("In this box we take 4 from 10.", ["Show 10 on a ten frame.", "Take away 4.", "Count what is left: 6."], "10 − 4 = 6, because 4 and 6 make 10.",
+      "Frame: “10 − 4 = ___.”", "Use a ten frame and counters.", "Writing 14 (added). Response: “Take away means fewer.”", [TF(10), NL(0, 10, [10, 6, "−4"])],
+      S(["Fill a ten frame with 10 counters.", "Take 4 off. Count: 6."], ["Draw a ten frame with 10 dots.", "Cross out 4."], "“4 and 6 make 10.”", [TF(10), NL(0, 10, [10, 6, "−4"])])),
+    W("In this box we check a line of symmetry.", ["Imagine folding on the red line.", "Do the 2 sides match?", "They match: yes."], "A line of symmetry makes 2 matching halves.",
+      "Frame: “The 2 halves match.”", "Fold a paper triangle on the line.", "Saying no (it looks thin). Response: “Fold it. Do the sides match?”", [SH2("isosceles triangle", show=["symmetry"])],
+      S(["Cut out a paper triangle like it.", "Fold it on the line. The halves match."], ["Put a mirror on the red line.", "The mirror shows the same half."], "“The halves match: yes.”",
+        [SH2("isosceles triangle", show=["symmetry"])])),
+    W("In this box we count in 5s.", ["Say 30, 35.", "Add 5 each time.", "Next is 40."], "Counting in 5s: 5 more each time.",
+      "Frame: “After 35 comes ___.”", "Use a hundred square.", "Writing 36. Response: “We count in 5s.”", [NL(25, 45, [30, 35, "+5"], [35, 40, "+5"], step=5, labels="all"), HUND([30, 35, 40])],
+      S(["Hold up hands: count in 5s from 30.", "35, 40."], ["Draw jumps of 5 on a number line."], "“5 more each time.”", [NL(25, 45, [30, 35, "+5"], [35, 40, "+5"], step=5, labels="all")])),
+    W("In this box we subtract 23 from 58.", ["Ones: 8 − 3 = 5.", "Tens: 5 − 2 = 3.", "Write 35."], "Subtract the ones, then the tens.",
+      "Frame: “58 − 23 = ___.”", "Build 58 with base ten.", "Writing 81 (added). Response: “Take away. The answer is less.”", [COL("-", 58, 23), BUN(58)],
+      S(["Build 58 with rods and cubes.", "Take away 3 cubes, then 2 rods.", "Count: 35."], ["Draw 5 sticks and 8 dots.", "Cross out 3 dots and 2 sticks."], "“Ones first, then tens.”",
+        [BUN(58), COL("-", 58, 23)])),
+])

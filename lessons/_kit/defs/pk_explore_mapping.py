@@ -319,3 +319,38 @@ L["warm4_guides"] = [
           support=_S(["Pour water into 3 cups: half, to the top, none.", "Touch the top of each cup: is the water there?"], ["Point to the top of each cup.", "Circle the cup with water at the top."],
                      "“Water right to the top: full.”", [{"k": "jug", "scale": False, "jugs": [0.5, 1, 0]}])),
 ]
+
+
+# ---- best tools (Tim, 27 Nov; handoff/team/BESTTOOLS.md): 2-3 ranked tools per problem, then the support card's
+# concrete and visual tools. Map problems: topview (planned: the scene seen from the side, then from above = the map)
+# and gridmap (built: this map's places), with position for the position words.
+from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
+import defs._bestpkb as bt  # noqa: E402
+_MI = [[1, 4, "parking lot"], [3, 4, "garden"], [0, 3, "road"], [3, 3, "road"], [1, 2, "school"], [2, 2, "playground"], [2, 0, "soccer field"]]
+_GM = lambda **k: bt.GM(cols=4, rows=5, mode="arrows", start=[1, 2], items=_MI, **k)
+_TV = lambda **k: bt.TV(_MI, cols=4, rows=5, **k)
+_R1, _R2 = [[1, 2], [1, 3], [3, 3], [3, 4]], [[1, 2], [1, 3], [3, 3], [3, 0], [2, 0]]
+_sb(L, {
+    "warm": [[bt.CM(7, "flower", "scatter"), bt.OB("flower", 7), bt.TF(7)],
+             [bt.SC(["ball"], ["cube", "cube", "cube"]), bt.BAL(["cube", "cube", "cube"], ["cube", "cube", "cube"])],
+             [bt.PM("AB", "objects", 2, 1), bt.AP("AB", 2, 1), bt.PM("AB", "colors", 2, 1)],
+             [bt.JG(0.5, 1, 0), bt.JG(1, 0)]],
+    "prereq": [[bt.TV([[1, 1, "table"], [1, 1, "plate"], [2, 1, "plate"]], cols=3, rows=3), bt.S3("cuboid", show=["faces2d"])],
+               [bt.POS("ball", hide=True), bt.TV([[1, 1, "box"], [2, 1, "ball"]], cols=3, rows=3, view="side")]],
+    "ido": [[_TV(), _GM()], [_TV(words=True), _GM(), bt.POS("teddy")]],
+    "wedo": [[_TV(), _GM()], [_TV(words=True), _GM(), bt.POS("car")], [_TV(words=True), _GM(), bt.POS("ball")],
+             [_GM(route="1 up, 2 right, 1 up", showRoute=True), _TV(route=_R1)]],
+    "youdo": [[_GM(), _TV()], [_GM(), _TV()], [_TV(words=True), _GM(), bt.POS("car")],
+              [_GM(route="1 up, 2 right, 3 down, 1 left", showRoute=False), _TV(route=_R2)]],
+    "exit": [[_TV(), _GM()]],
+})
+_sst(L, {
+    "warm": [(bt.TF(7), bt.CM(7, "flower", "scatter")), (bt.SC(["ball"], ["cube", "cube", "cube"]), bt.BAL(["ball"], ["cube", "cube", "cube"])),
+             (bt.PM("AB", "colors", 2, 1), bt.PM("AB", "objects", 2, 1)), (bt.JG(0.5, 1, 0), bt.JG(0.5, 1, 0))],
+    "prereq": [(bt.TV([[1, 1, "table"], [1, 1, "plate"], [2, 1, "plate"]], cols=3, rows=3), bt.S3("cuboid", show=["faces2d"])),
+               (bt.POS("ball"), bt.TV([[1, 1, "box"], [2, 1, "ball"]], cols=3, rows=3, view="side"))],
+    "ido": [(_TV(view="side"), _GM()), (_TV(words=True), _GM())],
+    "wedo": [(_TV(view="side"), _GM()), (_TV(words=True), _GM()), (_TV(words=True), _GM()), (_TV(route=_R1), _GM(route="1 up, 2 right, 1 up", showRoute=True))],
+    "youdo": [(_TV(view="side"), _GM()), (_TV(view="side"), _GM()), (_TV(words=True), _GM()), (_TV(route=_R2), _GM(route="1 up, 2 right, 3 down, 1 left", showRoute=False))],
+    "exit": [(_TV(view="side"), _GM())],
+})

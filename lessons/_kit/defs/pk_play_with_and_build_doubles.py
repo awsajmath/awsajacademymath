@@ -308,3 +308,32 @@ L["warm4_guides"] = [
           support=_S(["Put 6 counters on the table.", "Push them into pairs: 2 on each plate.", "Count the plates: 3."], ["Draw a ring round 2 dots.", "Ring the next 2. Count the rings: 3."],
                      "“2 in each group. 3 groups.”", [{"k": "equalgroups", "groups": 3, "each": 2, "total": 6}, {"k": "counters", "n": 6, "color": "red", "rows": 2}])),
 ]
+
+
+# ---- best tools (Tim, 27 Nov; handoff/team/BESTTOOLS.md): 2-3 ranked tools per problem, then the support card's
+# concrete and visual tools. Doubles: two equal cube towers side by side, the ten frame / counters in 2 equal rows,
+# double dice and dominoes, and the mirror (symmetry, planned) for the ladybug and butterfly wings.
+from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
+import defs._bestpkb as bt  # noqa: E402
+o = lambda s, i, j=0, **k: bt.own(L, s, i, j, **k)
+CU, CT, TF = bt.CU, bt.CT, bt.TF
+D = lambda n: [CU(n, n), CT(2 * n, rows=n), bt.DI(n, n, doubles=True)]
+_sb(L, {
+    "warm": [[o("warm", 0), bt.FD(5, "dice"), bt.CM(5, "counter", "line")], [o("warm", 1, show=["sides"]), bt.PB(["square", "triangle"])],
+             [o("warm", 2), bt.ML(5, 8, "pencil", mode="lengths")], [o("warm", 3), CT(6, rows=2)]],
+    "prereq": [[CU(3, 2, 3), bt.ML(3, 3, "cube", mode="towers")], [CT(4, rows=2), bt.DC(4, "domino", parts=[2, 2]), bt.FG(4)]],
+    "ido": [[TF(5, 5), CU(5, 5), bt.FG(10)], [CU(2, 2), CT(4, rows=2), bt.DI(2, 2, doubles=True)]],
+    "wedo": [[CT(6, rows=3), bt.SYM(line="vertical", cells=[[0, 0], [0, 1], [1, 2]], complete=True), bt.DC(6, "domino", parts=[3, 3])], D(4),
+             [bt.DI(1, 1, doubles=True), CT(2), bt.NT(1, 10, marker=2)]],
+    "youdo": [[CT(4, rows=2), bt.SYM(line="vertical", cells=[[0, 0], [1, 1]], complete=True)], [bt.DC(8, "domino", parts=[4, 4]), CU(4, 4), bt.DI(4, 4)],
+              [CU(3, 3), TF(3, 3)], [TF(5, 5), CU(5, 5), bt.FG(10)]],
+    "exit": [[CU(4, 4), TF(4, 4), bt.DI(4, 4, doubles=True)]],
+})
+_sst(L, {
+    "warm": [(bt.CT(5), o("warm", 0)), (bt.PB(["square", "triangle"]), o("warm", 1)), (o("warm", 2), o("warm", 2)), (CT(6, rows=2), o("warm", 3))],
+    "prereq": [(CU(3, 2, 3), bt.ML(3, 3, "cube", mode="towers")), (CT(4, rows=2), bt.DC(4, "domino", parts=[2, 2]))],
+    "ido": [(CU(5, 5), TF(5, 5)), (CU(2, 2), CT(4, rows=2))],
+    "wedo": [(CT(6, rows=3), bt.DC(6, "domino", parts=[3, 3])), (CU(4, 4), CT(8, rows=4)), (bt.DI(1, 1, doubles=True), bt.NT(1, 10, marker=2))],
+    "youdo": [(CT(4, rows=2), bt.SYM(line="vertical", cells=[[0, 0], [1, 1]], complete=True)), (CU(4, 4), bt.DC(8, "domino", parts=[4, 4])), (CU(3, 3), TF(3, 3)), (CU(5, 5), TF(5, 5))],
+    "exit": [(CU(4, 4), TF(4, 4))],
+})

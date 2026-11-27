@@ -323,3 +323,32 @@ L["warm4_guides"] = [
         support=_S(["Put 6 counters and 2 plates out.", "Share them: 1 for you, 1 for you.", "Count each plate: 3 and 3, fair."], ["Count the apples on each plate.", "Circle the pair that is the same."],
                    "“Fair: the same on each plate.”", [{"k": "equalgroups", "groups": 2, "each": 3, "total": 6, "item": "apples"}])),
 ]
+
+
+# ---- best tools (Tim, 27 Nov; handoff/team/BESTTOOLS.md): 2-3 ranked tools per problem, then the support card's
+# concrete and visual tools. Give instructions: topview (planned: the farm scene in copy mode, one builder tells, one
+# builds, position words read out) and position (built: on, under, next to, in front of), cube towers for the tower.
+from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
+import defs._bestpkb as bt  # noqa: E402
+o = lambda s, i, j=0, **k: bt.own(L, s, i, j, **k)
+FARM = [[0, 1, "fence"], [1, 1, "hay"], [3, 2, "tree"], [3, 1, "cow"], [0, 1, "sheep"], [1, 1, "hen"], [2, 0, "dog"]]
+F = lambda **k: bt.TV(FARM, cols=4, rows=3, view="side", copy=True, words=True, **k)
+P = lambda s, i: o(s, i)
+TWR = bt.OBS(("cube", 1, "blue"), ("cube", 1, "red"), ("cube", 1, "yellow"))
+_sb(L, {
+    "warm": [[bt.CM(6, "apple", "scatter"), o("warm", 0), bt.TF(6)], [o("warm", 1), bt.ML(8, 5, "pencil", mode="lengths")],
+             [o("warm", 2), bt.CU(3, 3), bt.DI(3, 3)], [bt.ML(3, 3, "apple"), o("warm", 3)]],
+    "prereq": [[P("prereq", 0), bt.TV([[1, 1, "table"], [1, 0, "cat"]], cols=3, rows=2, view="side", words=True)], [o("prereq", 1, 0), bt.CU(3), o("prereq", 1, 1)]],
+    "ido": [[F(), P("ido", 0)], [F(), P("ido", 1)]],
+    "wedo": [[F(), P("wedo", 0)], [F(), P("wedo", 1)], [F(), P("wedo", 2)], [TWR, bt.CU(3), bt.TV([[1, 0, "blue cube"], [1, 0, "red cube"], [1, 0, "yellow cube"]], cols=3, rows=1, view="side", copy=True, words=True)]],
+    "youdo": [[P("youdo", 0), F()], [P("youdo", 1), F()], [P("youdo", 2), F()], [F(), P("youdo", 3)]],
+    "exit": [[F(), P("exit", 0)]],
+})
+_sst(L, {
+    "warm": [(bt.TF(6), bt.CM(6, "apple", "scatter")), (o("warm", 1), bt.ML(8, 5, "pencil", mode="lengths")), (bt.CU(3, 3), o("warm", 2)), (o("warm", 3), bt.ML(3, 3, "apple"))],
+    "prereq": [(P("prereq", 0), P("prereq", 0)), (TWR, o("prereq", 1, 1))],
+    "ido": [(F(), P("ido", 0)), (F(), P("ido", 1))],
+    "wedo": [(F(), P("wedo", 0)), (F(), P("wedo", 1)), (F(), P("wedo", 2)), (TWR, bt.CU(3))],
+    "youdo": [(F(), P("youdo", 0)), (F(), P("youdo", 1)), (F(), P("youdo", 2)), (F(), P("youdo", 3))],
+    "exit": [(F(), P("exit", 0))],
+})

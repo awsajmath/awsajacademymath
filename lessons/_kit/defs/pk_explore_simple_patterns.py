@@ -274,3 +274,35 @@ L["warm4_guides"] = [
           support=_S(["Fill a mug with water.", "Pour it into an empty bucket.", "The bucket is not full: it holds more."], ["Draw the bucket.", "Color the mug of water at the bottom: only a little."],
                      "“The mug did not fill the bucket, so the bucket holds more.”", [{"k": "jug", "scale": False, "jugs": [1, 0.3]}])),
 ]
+
+
+# ---- best tools (Tim, 27 Nov; handoff/team/BESTTOOLS.md): 2-3 ranked tools per problem, then the support card's
+# concrete and visual tools. Patterns around us: the fabric's own picture (spots, stars: picture counters or a scattered
+# dot card; stripes, check: patternmaker and grid paper to color), and actionpattern (planned) for clap, jump.
+from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
+import defs._bestpkb as bt  # noqa: E402
+o = lambda s, i, j=0, **k: bt.own(L, s, i, j, **k)
+c = lambda s, i, j=0, **k: bt.card(L, s, i, j, **k)
+GR = {"k": "grid", "cols": 6, "rows": 6}
+SPOT = bt.DC(8, "scatter")
+CJ = lambda r, bl: bt.AP("AB", r, bl, acts=["clap", "jump"])
+_sb(L, {
+    "warm": [[bt.DC(2), bt.FD(2, "dice"), bt.FG(2)],
+             [o("warm", 1), bt.OBS(("sock", 1, "purple"), ("sock", 1, "purple"))],
+             [o("warm", 2), bt.VE(["red"], ["red button", "red button", "blue button", "yellow button"])],
+             [o("warm", 3), bt.JG(0.3, 1)]],
+    "prereq": [[o("prereq", 0), c("prereq", 0, 1)], [CJ(1, 0), o("prereq", 1)]],
+    "ido": [[o("ido", 0), SPOT], [o("ido", 1), GR, CJ(4, 0)]],
+    "wedo": [[o("wedo", 0), GR], [o("wedo", 1), SPOT], [CJ(3, 1), o("wedo", 2)], [o("wedo", 3, 0), o("wedo", 3, 1), o("wedo", 3, 2)]],
+    "youdo": [[o("youdo", 0), SPOT], [o("youdo", 1, 0), o("youdo", 1, 1), o("youdo", 1, 2)], [o("youdo", 2), GR],
+              [o("youdo", 3), bt.PM("AB", "colors", 2, 2), GR]],
+    "exit": [[o("exit", 0, 0), o("exit", 0, 1), c("exit", 0, 2)]],
+})
+_sst(L, {
+    "warm": [(bt.CT(2), bt.DC(2)), (o("warm", 1), o("warm", 1)), (o("warm", 2), bt.VE(["red"], ["red button", "red button", "blue button", "yellow button"])), (o("warm", 3), bt.JG(0.3, 1))],
+    "prereq": [(bt.PB(["triangle", "hexagon"]), c("prereq", 0, 1)), (CJ(1, 1), o("prereq", 1))],
+    "ido": [(o("ido", 0), SPOT), (o("ido", 1), GR)],
+    "wedo": [(o("wedo", 0), GR), (o("wedo", 1), SPOT), (CJ(2, 1), o("wedo", 2)), (o("wedo", 3, 1), o("wedo", 3, 0))],
+    "youdo": [(o("youdo", 0), SPOT), (o("youdo", 1, 0), o("youdo", 1, 1)), (o("youdo", 2), GR), (bt.PM("AB", "colors", 2, 2), o("youdo", 3))],
+    "exit": [(o("exit", 0, 0), o("exit", 0, 1))],
+})

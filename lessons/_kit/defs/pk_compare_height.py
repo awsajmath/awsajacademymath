@@ -303,3 +303,54 @@ L["warm4_guides"] = [
           support=_S(["Put 3 red counters and 2 yellow counters in a line.", "Count them all: 1, 2, 3, 4, 5."], ["Draw 3 dots and 2 dots.", "Count all the dots: 5."],
                      "“3 apples and 2 pears: 5 fruits.”", [{"k": "dotcards", "n": 5, "parts": [3, 2]}, {"k": "counters", "n": 5, "color": "red"}])),
 ]
+
+
+# ---------- best tools (handoff/team/BESTTOOLS.md, Tim 27 Nov): each problem's 2-3 best tools, ranked, pre-loaded with its
+# values (rank 1 = the lesson's own model, then the bridge, then another view), and the support card's concrete / visual tools
+from lessons import set_best, set_support_tools  # noqa: E402
+from defs import _bpka as b  # noqa: E402
+_H = lambda *it, units=True: b.UM(*it, mode="height", unit="cubes", units=units)
+_HB = lambda *it: [_H(*it, units=False), b.ML(it[0][1], it[1][1], mode="towers"), b.CT(*[i[1] for i in it])]
+_HS = lambda *it: (b.CT(*[i[1] for i in it]), _H(*it))
+set_best(L, {
+    "warm": [
+        [b.NT(1, 10, marker=7, hide=[8]), b.FG(7), b.NC(5, 9, hide=[8])],
+        [b.S2("circle", "square", "triangle", show=["sides"], hide=True), b.PB(["square", "triangle"])],
+        [b.BAL(["leaf"], ["cube", "cube", "cube"]), b.BAL(["leaf"], ["cube"])],
+        [b.MAT(5, [3, 2], start="parts"), b.DC(5, "line", parts=[3, 2]), b.TF(3, 2)],
+    ],
+    "prereq": [
+        _HB(("red tower", 1, "red"), ("blue tower", 3, "blue")),
+        _HB(("yellow flower", 8, "yellow"), ("pink flower", 3, "pink")),
+    ],
+    "ido": [
+        _HB(("giraffe", 10, "red"), ("cat", 3, "blue")),
+        [_H(("purple tower", 3, "purple"), ("green tower", 7, "green"), ("orange tower", 5, "orange"), units=False), b.CT(3, 7, 5)],
+    ],
+    "wedo": [
+        _HB(("Ms Noor", 10, "red"), ("Omar", 5, "blue")),
+        _HB(("palm tree", 9, "red"), ("building", 6, "blue")),
+        [_H(("blue", 7, "blue"), ("pink", 5, "pink"), ("green", 9, "green"), units=False), b.CT(7, 5, 9)],
+        [_H(("bottle", 4, "red"), ("tower", 4, "blue")), b.CT(4), b.CM(4, "cube", "line")],
+    ],
+    "youdo": [
+        _HB(("child", 5, "red"), ("tree", 9, "blue")),
+        _HB(("red tower", 6, "red"), ("blue tower", 3, "blue")),
+        [_H(("pink", 5, "pink"), ("yellow", 9, "yellow"), ("purple", 7, "purple"), units=False), b.CT(5, 9, 7)],
+        [_H(("orange tower", 6, "orange"), ("my tower", 3, "blue")), b.CT(6, 3), b.ML(6, 3, mode="towers")],
+    ],
+    "exit": [
+        _HB(("boy", 6, "red"), ("girl", 9, "blue")),
+    ],
+})
+set_support_tools(L, {
+    "warm": [(b.NT(1, 10, marker=5), b.NT(1, 10, marker=7, hide=[8])), (b.PB(["square", "triangle"]), b.S2("circle", "square", "triangle", show=["sides"])),
+             (b.BAL(["leaf"], ["cube", "cube", "cube"]), b.BAL(["leaf"], ["cube", "cube", "cube"])), (b.CN(5, color="red"), b.DC(5, "line", parts=[3, 2]))],
+    "prereq": [_HS(("red tower", 1, "red"), ("blue tower", 3, "blue")), _HS(("yellow flower", 8, "yellow"), ("pink flower", 3, "pink"))],
+    "ido": [_HS(("giraffe", 10, "red"), ("cat", 3, "blue")), _HS(("purple tower", 3, "purple"), ("green tower", 7, "green"), ("orange tower", 5, "orange"))],
+    "wedo": [(b.ML(10, 5, "Ms Noor", "Omar", mode="towers"), _H(("Ms Noor", 10, "red"), ("Omar", 5, "blue"))), _HS(("palm tree", 9, "red"), ("building", 6, "blue")),
+             _HS(("blue", 7, "blue"), ("pink", 5, "pink"), ("green", 9, "green")), _HS(("bottle", 4, "red"), ("tower", 4, "blue"))],
+    "youdo": [_HS(("child", 5, "red"), ("tree", 9, "blue")), _HS(("red tower", 6, "red"), ("blue tower", 3, "blue")),
+              _HS(("pink", 5, "pink"), ("yellow", 9, "yellow"), ("purple", 7, "purple")), _HS(("orange tower", 6, "orange"), ("my tower", 3, "blue"))],
+    "exit": [(b.ML(6, 9, "boy", "girl", mode="towers"), _H(("boy", 6, "red"), ("girl", 9, "blue")))],
+})

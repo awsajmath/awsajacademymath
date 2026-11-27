@@ -257,3 +257,54 @@ L["warm4_guides"] = [
           support=_S(["Hold up a sun card and a moon card.", "Say: “day” for the sun, “night” for the moon."], ["Point to the sun.", "Circle the picture with the sun."],
                      "“Sun is day. Moon is night.”", [{"k": "clock", "time": "10:00", "digital": False}])),
 ]
+
+
+# ---------- best tools (handoff/team/BESTTOOLS.md, Tim 27 Nov): each problem's 2-3 best tools, ranked, pre-loaded with its
+# values (rank 1 = the lesson's own model, then the bridge, then another view), and the support card's concrete / visual tools
+from lessons import set_best, set_support_tools  # noqa: E402
+from defs import _bpka as b  # noqa: E402
+_M = lambda a, c, kind="counter": b.MAT(a + c, [a, c], kind=kind, start="parts")
+_P = lambda a, c: b.PW(a + c, [a, c])
+_TF = lambda a, c: b.TF(a, c)
+_TOG = lambda scene, item, a, c: b.SM(scene, item, a, c, "together", show="pictures")
+set_best(L, {
+    "warm": [
+        [b.FG(5), b.DC(5, "dice"), b.CM(5, "counter", "line")],
+        [b.DI(2, 2, doubles=True), b.DC(4, "domino", parts=[2, 2]), b.ML(2, 2)],
+        [b.POUR(["cup", "jug"], [0, 0], mode="scoops", scoop="stone"), b.JUG(1, 0), b.CN(3)],
+        [b.SEQ("day and night", 2, ask="day"), {"k": "clock", "time": "10:00", "digital": False}],
+    ],
+    "prereq": [
+        [b.CM(7, "fish", "scatter"), b.OB("fish", 7), b.TF(7)],
+        [b.FD(4, "dice"), b.DC(4, "dice", flash=2), b.DI(4)],
+    ],
+    "ido": [
+        [_M(4, 4, "fish"), _P(4, 4), _TF(4, 4)],
+        [_M(2, 3), _P(2, 3), _TF(2, 3)],
+    ],
+    "wedo": [
+        [_M(2, 4, "flower"), _P(2, 4), _TF(2, 4)],
+        [_P(3, 3), _TF(3, 3), b.DC(6, "dice", parts=[3, 3])],
+        [_M(3, 4), _P(3, 4), _TF(3, 4)],
+        [_TOG("beach", "fish", 5, 3), _P(5, 3), _TF(5, 3)],
+    ],
+    "youdo": [
+        [_P(1, 3), _TF(1, 3), _M(1, 3)],
+        [_P(4, 1), _TF(4, 1), b.FG(5)],
+        [_TOG("pond", "fish", 5, 1), _P(5, 1), _TF(5, 1)],
+        [_P(3, 5), _TF(3, 5), _M(3, 5, "flower")],
+    ],
+    "exit": [
+        [_P(2, 5), _M(2, 5), _TF(2, 5)],
+    ],
+})
+_DF = lambda a, c: b.DC(a + c, "frame", parts=[a, c])
+set_support_tools(L, {
+    "warm": [(b.FG(5), b.DC(5, "dice")), (b.DI(2, 2, doubles=True), b.DC(4, "domino", parts=[2, 2])),
+             (b.POUR(["cup"], [0], mode="scoops", scoop="stone"), b.CN(3)), (b.SEQ("day and night", 2, ask="day"), {"k": "clock", "time": "10:00", "digital": False})],
+    "prereq": [(b.CM(7, "fish", "scatter"), b.TF(7)), (b.FD(4, "dice"), b.DI(4))],
+    "ido": [(_M(4, 4, "fish"), _DF(4, 4)), (_M(2, 3), _DF(2, 3))],
+    "wedo": [(_M(2, 4, "flower"), _DF(2, 4)), (_M(3, 3, "flower"), _DF(3, 3)), (_M(3, 4), _DF(3, 4)), (_M(5, 3), _DF(5, 3))],
+    "youdo": [(_M(1, 3), _DF(1, 3)), (_M(4, 1, "fish"), _DF(4, 1)), (_M(5, 1, "fish"), _DF(5, 1)), (_M(3, 5, "flower"), _DF(3, 5))],
+    "exit": [(_M(2, 5), _DF(2, 5))],
+})

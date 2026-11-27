@@ -258,3 +258,31 @@ L["warm4_guides"] = [
         support=_S(["Stand on a floor number track at 27.", "Step and count: 28, 29, 30."], ["Point to 27, 28, 29 on the track.", "Say the next number: 30."],
                    "“1 more than 29 is 30.”", [{"k": "numbertrack", "from": 25, "to": 31, "hide": [30], "marker": 29}])),
 ]
+
+
+# ---- best tools (Tim, 27 Nov; handoff/team/BESTTOOLS.md): 2-3 ranked tools per problem, then the support card's
+# concrete and visual tools. Take away (result unknown): the ten frame of the "first" amount (take counters off),
+# storymat (planned: "first ..., then ... taken away", the ones left as "?") and the number track counting back.
+from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
+import defs._bestpkb as bt  # noqa: E402
+o = lambda s, i, j=0, **k: bt.own(L, s, i, j, **k)
+TF, NT = bt.TF, bt.NT
+A = lambda a, b, scene="plate", item="bun": [TF(a), bt.SM(scene, item, a, b, "leave"), NT(10, 0, marker=a)]
+S = lambda a, b, item="bun": (bt.SM("plate", item, a, b, "leave"), TF(a))
+_sb(L, {
+    "warm": [[TF(7), bt.CM(7, "counter", "line"), bt.FG(7)], [o("warm", 1), bt.JG(1, 0)],
+             [TF(10, 3), bt.CU(10, 3), bt.RK(13)], [o("warm", 3), bt.HU(100, window=[21, 40], shade=[30])]],
+    "prereq": [[bt.CM(7, "bun", "line"), TF(7), bt.CT(7)], [bt.FG(4), bt.SM("plate", "finger", 5, 1, "leave"), NT(5, 0, marker=5)]],
+    "ido": [A(10, 2), A(8, 3)],
+    "wedo": [A(5, 2), [TF(3), bt.FG(3), bt.SM("plate", "bun", 3, 1, "leave")], A(9, 4, "plate", "counter"), A(6, 2, "beach", "shell")],
+    "youdo": [A(4, 1, "tree", "apple"), A(5, 3, "pond", "duck"), A(9, 2), A(10, 4, "pond", "fish")],
+    "exit": [A(7, 3)],
+})
+_sst(L, {
+    "warm": [(TF(7), bt.FG(7)), (o("warm", 1), o("warm", 1)), (bt.CU(10, 3), TF(10, 3)), (o("warm", 3), bt.HU(100, window=[21, 40], shade=[30]))],
+    "prereq": [(bt.CT(7), TF(7)), (bt.FG(5), bt.FG(4))],
+    "ido": [S(10, 2), S(8, 3)],
+    "wedo": [S(5, 2), (bt.FG(3), TF(3)), S(9, 4, "counter"), S(6, 2, "shell")],
+    "youdo": [S(4, 1, "apple"), S(5, 3, "duck"), S(9, 2), S(10, 4, "fish")],
+    "exit": [S(7, 3)],
+})

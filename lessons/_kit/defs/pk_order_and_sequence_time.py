@@ -285,3 +285,35 @@ L["warm4_guides"] = [
           support=_S(["Put a counter on each duck.", "Move them into a ten frame. Count: 6."], ["Point to each duck and count.", "Circle the number you said last."],
                      "“5 and 1 more. 6 ducks.”", [{"k": "tenframe", "count": 6}])),
 ]
+
+
+# ---- best tools (Tim, 27 Nov; handoff/team/BESTTOOLS.md): 2-3 ranked tools per problem, then the support card's
+# concrete and visual tools. Order and sequence: sequencecards (planned: drag the pictures under First, Then, Finally;
+# week mode for the days), the number track 1, 2, 3 for the order, and the calendar (built) for the days of the week.
+from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
+import defs._bestpkb as bt  # noqa: E402
+o = lambda s, i, j=0, **k: bt.own(L, s, i, j, **k)
+F3 = lambda *cards: bt.SQ(cards, slots=["First", "Then", "Finally"])
+F2 = lambda *cards: bt.SQ(cards, slots=["First", "Then"])
+WK = lambda day: bt.SQ(["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"], mode="week", find=day)
+CAL = bt.CAL(month="November", weekStart="Sunday")
+SAND = ("bread", "cheese", "sandwich")
+_sb(L, {
+    "warm": [[o("warm", 0), bt.FD(4, "dice"), bt.CM(4, "counter", "line")], [o("warm", 1), bt.PB(["triangle"])],
+             [o("warm", 2), bt.ML(2, 4, "cube", mode="towers")], [bt.CM(6, "duck", "line"), o("warm", 3, 0), o("warm", 3, 1)]],
+    "prereq": [[F2("seed", "flower"), o("prereq", 0)], [o("prereq", 0 + 1), bt.SQ(["timer full", "timer finished"], mode="sort", groups=["started", "finished"])]],
+    "ido": [[F3(*SAND), o("ido", 0)], [WK("Thursday"), CAL, o("ido", 1)]],
+    "wedo": [[WK("Saturday"), o("wedo", 0), CAL], [F3("seed", "sprout", "flower"), o("wedo", 1)], [F3("egg", "crack", "chick"), o("wedo", 2)],
+             [WK("Tuesday"), CAL, o("wedo", 3)]],
+    "youdo": [[F2("bread", "sandwich"), o("youdo", 0)], [F3("seed", "sprout", "flower"), o("youdo", 1)], [o("youdo", 2, 1), o("youdo", 2, 0), bt.ML(1, 3, "cube", mode="towers")],
+              [F3("egg", "crack", "chick"), o("youdo", 3)]],
+    "exit": [[F3(*SAND), WK("Wednesday"), o("exit", 0)]],
+})
+_sst(L, {
+    "warm": [(bt.CT(4), o("warm", 0)), (bt.PB(["triangle"]), o("warm", 1)), (bt.CU(2, 4), o("warm", 2)), (bt.CM(6, "duck", "line"), o("warm", 3, 1))],
+    "prereq": [(F2("seed", "flower"), o("prereq", 0)), (o("prereq", 1), o("prereq", 1))],
+    "ido": [(F3(*SAND), o("ido", 0)), (WK("Thursday"), CAL)],
+    "wedo": [(WK("Saturday"), o("wedo", 0)), (F3("seed", "sprout", "flower"), o("wedo", 1)), (F3("egg", "crack", "chick"), o("wedo", 2)), (WK("Tuesday"), CAL)],
+    "youdo": [(F2("bread", "sandwich"), o("youdo", 0)), (F3("seed", "sprout", "flower"), o("youdo", 1)), (o("youdo", 2, 0), o("youdo", 2, 1)), (F3("egg", "crack", "chick"), o("youdo", 3))],
+    "exit": [(F3(*SAND), o("exit", 0))],
+})

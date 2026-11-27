@@ -28,6 +28,8 @@ def entry(x):
     e = {'path': x['path'], 'sheet': x['sheet'], 'title': x['title'], 'grade': x['grade']}
     if x.get('extra'):
         e['extra'] = x['extra']            # Extra Practice PDF: a 3rd choice in the READY popup
+    if x.get('enrichment'):
+        e['enr'] = 1                       # beyond CCSS: listed under "Enrichment (beyond CCSS)", ENRICHMENT tag
     m = re.search(r'WRM (Reception|Year \d) · (Autumn|Spring|Summer) Block (\d+) · Step (\d+)', x.get('wrm') or '')
     if m:  # White Rose position: lets the site tell apart same-title lessons (autumn vs spring "Compare mass")
         e['wg'] = WR_GRADE[m.group(1)]
@@ -209,7 +211,7 @@ READY_MENU = (r'''/*READY_MENU*/function readyOpts(cl){const o=[{k:"slides",href
               r'''style:{position:"fixed",left:pos.left,top:pos.top,zIndex:10000,width:Math.min(330,window.innerWidth-16),background:"#fff",border:"2px solid #2E7D32",borderRadius:14,boxShadow:"0 10px 32px rgba(0,0,0,.25)",'''
               r'''padding:10,display:"flex",flexDirection:"column",gap:8,textAlign:"left",whiteSpace:"normal",fontWeight:400,letterSpacing:0,textTransform:"none",color:"#1A1614"}},'''
               r'''React.createElement("div",{style:{display:"flex",alignItems:"flex-start",gap:8}},React.createElement("div",{style:{flex:1,minWidth:0}},'''
-              r'''React.createElement("div",{className:"mono",style:{fontSize:9.5,letterSpacing:"0.12em",fontWeight:700,color:"#1B5E20"}},"▶ READY"+(cl.grade?" · "+cl.grade:"")),'''
+              r'''React.createElement("div",{className:"mono",style:{fontSize:9.5,letterSpacing:"0.12em",fontWeight:700,color:"#1B5E20"}},"▶ READY"+(cl.grade?" · "+cl.grade:"")+(cl.enr?" · ENRICHMENT (BEYOND CCSS)":"")),'''
               r'''React.createElement("div",{style:{fontSize:14,fontWeight:700,lineHeight:1.25,marginTop:2}},cl.title)),'''
               r'''React.createElement("button",{type:"button",onClick:e=>{e.stopPropagation();onClose();},"aria-label":"Close",style:{border:"1px solid #ccc",background:"#f3f3f3",borderRadius:8,width:36,height:36,fontSize:16,cursor:"pointer",flex:"none",color:"#333"}},"✕")),'''
               r'''readyOpts(cl).map(o=>React.createElement(ReadyBtn,{key:o.k,o:o,onPick:onClose})),'''
@@ -279,6 +281,35 @@ if _E1 in app:
 _E2 = 'const k=e=>{if(e.key==="Escape")onClose();};window.addEventListener("keydown",k);return()=>window.removeEventListener("keydown",k);'
 if _E2 in app:
     app = app.replace(_E2, 'const k=e=>{if(e.key==="Escape"){e.stopPropagation();onClose();}};window.addEventListener("keydown",k,true);return()=>window.removeEventListener("keydown",k,true);', 1)
+
+# ---- "Enrichment (beyond CCSS)" (Tim, 27 Nov 2026): lessons beyond the K-5 CCSS (e.g. the G5 pie charts, White Rose
+#      Year 6) stay published but are off the grade's calendar, Units and unit tests. The grade's Weekly Pacing and Units
+#      tabs end with this list. Sources: window.ENRICH[grade] (the site data, written by patch_site_enrich.py from
+#      L['enrichment'] in the defs) and every built lesson with "enrichment" in lessons/index.json (CUSTOM_LESSONS .enr).
+#      Each card has an ENRICHMENT badge and the ▶ READY menu.
+ENRICH_LIST = (r'''/*ENRICH_LIST*/function enrichRows(gid){const out=[],seen=new Set();const E=((window.ENRICH||{})[gid])||[];'''
+               r'''for(const e of E){const c0=customLesson(gid,e.t);const cl=c0&&Object.assign({},c0,{enr:1});const k=clNorm(e.t);if(seen.has(k))continue;seen.add(k);out.push({t:e.t,why:e.why||"",c:e.c||[],was:e.was||"",cl:cl});}'''
+               r'''for(const[k,v]of Object.entries(CUSTOM_LESSONS)){if(!v||!v.enr||v.grade!==gid||k.split("|")[0]!==gid)continue;const n=clNorm(v.title);if(seen.has(n))continue;seen.add(n);out.push({t:v.title,why:"",c:[],was:"",cl:v});}'''
+               r'''return out;}'''
+               r'''function EnrichList({grade}){const rows=enrichRows(grade.id);if(!rows.length)return null;'''
+               r'''const tag={display:"inline-flex",alignItems:"center",fontSize:8.5,fontWeight:700,letterSpacing:"0.08em",color:"#5B2A86",background:"#EFE6F8",border:"1px solid #C6A9E3",borderRadius:4,padding:"2px 5px",whiteSpace:"nowrap"};'''
+               r'''return React.createElement("section",{"data-enrich-list":grade.id,style:{padding:"8px 40px 48px",maxWidth:1240,margin:"0 auto"}},'''
+               r'''React.createElement("div",{style:{border:"2px solid #C6A9E3",borderRadius:12,background:"#FBF8FE",padding:"16px 18px"}},'''
+               r'''React.createElement("h3",{style:{margin:0,fontSize:18,fontWeight:700,color:"#3A1660"}},"Enrichment (beyond CCSS)"),'''
+               r'''React.createElement("p",{style:{margin:"4px 0 12px",fontSize:12.5,color:"var(--ink-2)",lineHeight:1.45}},"Lessons above the K–5 Common Core, kept for extension and early finishers. They are not on the "+grade.name+" calendar, the Units tab or the unit tests."),'''
+               r'''React.createElement("div",{style:{display:"flex",flexDirection:"column",gap:8}},rows.map((r,i)=>React.createElement("div",{key:i,"data-enrich-row":"1",style:{display:"flex",alignItems:"center",gap:10,flexWrap:"wrap",background:"#fff",border:"1px solid #E3D6F1",borderRadius:8,padding:"9px 12px"}},'''
+               r'''React.createElement("span",{className:"mono",style:tag},"ENRICHMENT"),'''
+               r'''React.createElement("span",{style:{fontSize:14,fontWeight:600,flex:"1 1 220px",minWidth:0}},r.t),'''
+               r'''r.c.length?React.createElement("span",{className:"mono",style:{fontSize:10,color:"var(--ink-3)"}},r.c.join(" · ")):null,'''
+               r'''r.was?React.createElement("span",{style:{fontSize:11,color:"var(--ink-3)"}},r.was):null,'''
+               r'''r.cl?React.createElement(ReadyBadge,{cl:r.cl}):React.createElement("span",{className:"mono",style:{fontSize:9,color:"var(--ink-3)"}},"NOT BUILT YET"),'''
+               r'''r.why?React.createElement("div",{style:{flexBasis:"100%",fontSize:11.5,color:"var(--ink-2)",lineHeight:1.4}},r.why):null)))));}/*END_ENRICH_LIST*/''')
+if '/*ENRICH_LIST*/' in app:
+    app = re.sub(r'/\*ENRICH_LIST\*/.*?/\*END_ENRICH_LIST\*/', lambda m: ENRICH_LIST, app, flags=re.S)
+else:
+    k = app.index('/*READY_MENU*/')
+    app = app[:k] + ENRICH_LIST + app[k:]
+insert('sub==="weekly"&&React.createElement(GradeWeekly,{grade:grade}),', '(sub==="weekly"||sub==="units")&&React.createElement(EnrichList,{grade:grade}),')
 
 s = s[:a0] + app + s[a1:]
 open(site, 'w', encoding='utf-8').write(s)

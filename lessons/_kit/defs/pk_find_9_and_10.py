@@ -287,3 +287,33 @@ L["warm4_guides"] = [
         support=_S(["Build towers of 4, 5 and 2 cubes.", "Stand them side by side on the table.", "Point to the one that stops lowest."], ["Draw a line across the top of each tower.", "Circle the lowest one."],
                    "“They start together. The shortest stops first.”", [{"k": "unitmeasure", "mode": "height", "items": [{"name": "blue", "len": 4, "color": "blue"}, {"name": "yellow", "len": 5, "color": "yellow"}, {"name": "red", "len": 2, "color": "red"}]}])),
 ]
+
+
+# ---- best tools (Tim, 27 Nov; handoff/team/BESTTOOLS.md): 2-3 ranked tools per problem, then the support card's
+# concrete and visual tools. Find 9 and 10: the ten frame (9 has 1 empty box, 10 is full), countmat (planned: touch each
+# one once), the rekenrek (5 and 4 more), fingers (10 is all fingers) and dominoes.
+from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
+import defs._bestpkb as bt  # noqa: E402
+o = lambda s, i, j=0, **k: bt.own(L, s, i, j, **k)
+CM, TF, RK, FG, NC = bt.CM, bt.TF, bt.RK, bt.FG, bt.NC
+_sb(L, {
+    "warm": [[o("warm", 0), bt.DC(6), CM(6, "counter", "line")],
+             [bt.SQ(["moon", "sun"], mode="sort", groups=["day", "night"]), o("warm", 1)],
+             [o("warm", 2), bt.JG(1, 0.5, 0)],
+             [o("warm", 3), bt.CU(4, 5, 2)]],
+    "prereq": [[CM(8, "star", "scatter"), TF(8), NC(6, 8)], [TF(7), RK(7), NC(6, 8)]],
+    "ido": [[TF(9), RK(9), FG(9)], [TF(10), NC(9, 10), FG(10)]],
+    "wedo": [[TF(9), bt.DC(9, "domino", parts=[4, 5]), FG(8)], [TF(10), FG(10), bt.DC(10, "domino", parts=[5, 5])],
+             [CM(10, "duck", "scatter"), TF(10), bt.CT(10, rows=5)], [RK(9), TF(9), FG(9)]],
+    "youdo": [[TF(9), TF(8), TF(10)], [CM(10, "cookie", "scatter"), TF(10), NC(8, 10)],
+              [FG(10), TF(10), bt.DC(8, "domino", parts=[4, 4])], [bt.CT(9, rows=5), TF(9), CM(9, "counter", "line")]],
+    "exit": [[CM(9, "strawberry", "scatter"), TF(9), TF(10)]],
+})
+_sst(L, {
+    "warm": [(bt.CT(6), bt.DC(6)), (o("warm", 1), bt.SQ(["moon", "sun"], mode="sort", groups=["day", "night"])), (o("warm", 2), o("warm", 2)), (bt.CU(4, 5, 2), o("warm", 3))],
+    "prereq": [(TF(8), NC(6, 8)), (TF(7), NC(6, 8))],
+    "ido": [(TF(9), FG(9)), (TF(10), NC(9, 10))],
+    "wedo": [(bt.CT(9, rows=5), TF(9)), (bt.CT(10, rows=5), FG(10)), (bt.CT(10, rows=5), TF(10)), (RK(9), TF(9))],
+    "youdo": [(TF(9), TF(8)), (TF(10), NC(8, 10)), (FG(10), TF(10)), (bt.CT(9, rows=5), TF(9))],
+    "exit": [(TF(9), TF(10))],
+})

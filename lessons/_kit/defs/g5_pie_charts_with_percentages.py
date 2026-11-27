@@ -1,4 +1,4 @@
-"""Grade 5 · Pie charts with percentages.
+"""Grade 5 · Pie charts with percentages (G5 enrichment, beyond CCSS).
 Sources: WRM Y6 Spring Block 6 (Statistics) Step 4 teaching slides, worksheet, answers, true or false, TA pre-teach and
 its Guide D teaching guide (Curriculum Hub). The whole pie chart is 100% of the data, half is 50%, a quarter is 25%.
 Find a part: find 10% (or 25%, 50%) of the total first, then build the percent you need. Find the total from a part:
@@ -263,3 +263,8 @@ L["warm4_guides"] = [
 
 # the renderer shows a warm-up box note from L["warm4"][i]["guide"]
 for w, g in zip(L["warm4"], L["warm4_guides"]): w["guide"] = g
+
+# Enrichment (Tim, 27 Nov 2026): pie charts are not in the K-5 CCSS (White Rose Year 6; 6.RP.A.3 / 6.SP). The lesson
+# stays published, but it is off the G5 calendar, Units tab and unit tests; the site lists it under
+# "Enrichment (beyond CCSS)" and the slides show an ENRICHMENT badge (patch_site_enrich.py, render_html.py).
+L["enrichment"] = "Beyond CCSS: pie charts are White Rose Year 6 (Grade 6 statistics), not in the K-5 Common Core."

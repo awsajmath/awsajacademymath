@@ -315,3 +315,52 @@ L["warm4_guides"] = [
           support=_S(["Put 8 counters on a ten frame.", "Add 1 more. Count on from 8: 9."], ["Point to 8 on a number track.", "Step 1 box along: 9."],
                      "“1 more than 8 is 9.”", [{"k": "tenframe", "count": 9}, {"k": "numbertrack", "from": 1, "to": 10, "marker": 8, "hide": [9]}])),
 ]
+
+
+# ---------- best tools (handoff/team/BESTTOOLS.md, Tim 27 Nov): each problem's 2-3 best tools, ranked, pre-loaded with its
+# values (rank 1 = the lesson's own model, then the bridge, then another view), and the support card's concrete / visual tools
+from lessons import set_best, set_support_tools  # noqa: E402
+from defs import _bpka as b  # noqa: E402
+_P = lambda a, c=None: b.PW(10, [a, "?" if c is None else c], answer=(10 - a) if c is None else None)
+_TF = lambda a: b.TF(a, 10 - a)
+_M = lambda a, **k: b.MAT(10, [a, 10 - a], **k)
+set_best(L, {
+    "warm": [
+        [b.DI(5), b.DC(5, "dice"), b.FD(5, "dice")],
+        [b.SEQ("plant", 2, ask="first"), b.OBI(("leaf", 1), ("flower", 1)), b.NC(1, 2)],
+        [b.S2("square", "triangle", "circle", show=["sides"], hide=True), b.PB(["square", "triangle"])],
+        [b.TF(8, 1), b.NT(1, 10, marker=8, hide=[9]), b.FG(9)],
+    ],
+    "prereq": [
+        [b.PW(6, [4, 2]), b.MAT(6, [4, 2]), b.TF(4, 2)],
+        [b.TF(10), b.FG(10), b.CM(10, "counter", "array")],
+    ],
+    "ido": [
+        [_M(6), _P(6, 4), _TF(6)],
+        [_M(8), _P(8, 2), _TF(8)],
+    ],
+    "wedo": [
+        [b.SH(10, 2, "cube"), _P(5, 5), _TF(5)],
+        [_TF(3), _P(3), b.FG(10)],
+        [b.TF(6), _P(6), _M(6, hide="part")],
+        [_M(9, kind="car"), _P(9, 1), _TF(9)],
+    ],
+    "youdo": [
+        [b.TF(6), _P(6), b.FG(6)],
+        [b.TF(8), _P(8), b.RK(8)],
+        [_P(7, 3), _TF(7), _TF(4)],
+        [_TF(7), _P(7, 3), _M(7)],
+    ],
+    "exit": [
+        [_TF(6), b.TF(8), _P(8)],
+    ],
+})
+set_support_tools(L, {
+    "warm": [(b.CN(5, color="red"), b.DC(5, "dice")), (b.SEQ("plant", 2, ask="first"), b.NC(1, 2)),
+             (b.PB(["square", "triangle"]), b.S2("square", "triangle", "circle", show=["sides"])), (b.TF(8, 1), b.NT(1, 10, marker=8, hide=[9]))],
+    "prereq": [(b.MAT(6, [4, 2]), b.DC(6, "frame", parts=[4, 2])), (b.TF(10), b.FG(10))],
+    "ido": [(_M(6, kind="cube"), _TF(6)), (_M(8, kind="cube"), _TF(8))],
+    "wedo": [(b.SH(10, 2, "cube"), b.FG(10)), (_TF(3), b.TF(3)), (_M(6, hide="part"), b.TF(6)), (_M(9, kind="car"), b.DC(10, "frame", parts=[9, 1]))],
+    "youdo": [(_TF(6), b.TF(6)), (b.TF(8), b.TF(8)), ([_TF(7), _TF(4)], [_P(7, 3), _P(4, 6)]), (_TF(7), _P(7, 3))],
+    "exit": [(_TF(6), b.TF(8))],
+})

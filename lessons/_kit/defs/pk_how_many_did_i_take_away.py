@@ -282,3 +282,31 @@ L["warm4_guides"] = [
         support=_S(["Walk along a floor number track: 18, 19, 20.", "Take 1 more step: 21."], ["Point to 18, 19, 20.", "Say the next number: 21."],
                    "“After 20 comes 21.”", [{"k": "numbertrack", "from": 18, "to": 21, "hide": [21]}, {"k": "hundred", "end": 100, "window": [11, 30], "shade": [21]}])),
 ]
+
+
+# ---- best tools (Tim, 27 Nov; handoff/team/BESTTOOLS.md): 2-3 ranked tools per problem, then the support card's
+# concrete and visual tools. How many did I take away (change unknown): the ten frame of the "first" amount, storymat
+# (planned: "first ..., now ...", the ones that left as "?"), and the number track counting on from "now" to "first".
+from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
+import defs._bestpkb as bt  # noqa: E402
+o = lambda s, i, j=0, **k: bt.own(L, s, i, j, **k)
+TF, NT = bt.TF, bt.NT
+A = lambda a, b, scene="plate", item="counter": [TF(a), bt.SM(scene, item, a, "?", "leave"), NT(0, 10, marker=b)]
+S = lambda a, b: (TF(a), NT(0, 10, marker=b))
+_sb(L, {
+    "warm": [[TF(9), bt.CM(9, "counter", "line"), bt.FG(9)], [o("warm", 1), bt.ML(9, 5, "ribbon", mode="lengths")],
+             [o("warm", 2, show=["faces2d"]), bt.S2("circle", "triangle", "square")], [o("warm", 3), bt.HU(100, window=[11, 30], shade=[21])]],
+    "prereq": [[TF(7), bt.SM("plate", "counter", 7, 3, "leave"), NT(10, 0, marker=7)], [bt.CM(10, "shell", "scatter"), TF(10), bt.NC(8, 10)]],
+    "ido": [A(10, 5, "beach", "shell"), A(8, 3, "plate", "apple")],
+    "wedo": [[bt.CU(6, 4), TF(6), NT(0, 10, marker=4)], A(9, 7), A(8, 5, "bus", "person"), A(4, 1, "pond", "duck")],
+    "youdo": [[TF(6), bt.SM("plate", "counter", 8, "?", "leave"), bt.NC(1, 4)], A(5, 3, "tree", "apple"), A(8, 6), A(10, 4, "pond", "fish")],
+    "exit": [A(5, 2)],
+})
+_sst(L, {
+    "warm": [(TF(9), bt.FG(9)), (o("warm", 1), o("warm", 1)), (o("warm", 2, show=["faces2d"]), o("warm", 2)), (o("warm", 3), bt.HU(100, window=[11, 30], shade=[21]))],
+    "prereq": [(TF(7), bt.CT(4)), (TF(10), bt.NC(8, 10))],
+    "ido": [S(10, 5), S(8, 3)],
+    "wedo": [(bt.CU(6, 4), NT(0, 10, marker=4)), S(9, 7), S(8, 5), S(4, 1)],
+    "youdo": [(TF(8), bt.CT(2)), S(5, 3), (TF(8), bt.CT(2)), S(10, 4)],
+    "exit": [S(5, 2)],
+})

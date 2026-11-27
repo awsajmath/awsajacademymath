@@ -281,3 +281,51 @@ L["warm4_guides"] = [
           support=_S(["Put 7 counters on a ten frame.", "Put a different counter in each empty box: 3."], ["Point to each empty box in the picture.", "Count them: 3."],
                      "“7 and 3 make 10. 3 are empty.”", [{"k": "tenframe", "count": 7}, {"k": "partwhole", "whole": 10, "parts": [7, "?"], "answer": 3}])),
 ]
+
+
+# ---------- best tools (handoff/team/BESTTOOLS.md, Tim 27 Nov): each problem's 2-3 best tools, ranked, pre-loaded with its
+# values (rank 1 = the lesson's own model, then the bridge, then another view), and the support card's concrete / visual tools
+from lessons import set_best, set_support_tools  # noqa: E402
+from defs import _bpka as b  # noqa: E402
+_TT = lambda n: b.TF(10, n, frames=2)
+_TR = lambda n: b.NT(8, 14, marker=10, hide=[10 + n])
+set_best(L, {
+    "warm": [
+        [b.PAT("AB", repeats=2, blanks=2, items="colors"), b.CT(2, 2)],
+        [b.UM(("blue", 4, "blue"), ("green", 7, "green"), mode="height", unit="cubes"), b.CT(4, 7), b.ML(4, 7, mode="towers")],
+        [b.S3("sphere", "cube", "cylinder", show=["faces2d"], hide=True), b.HUNT(["dice", "ball", "tin"], ["cube"], ask="cube")],
+        [b.TF(7), b.PW(10, [7, "?"], answer=3), b.FG(7)],
+    ],
+    "prereq": [
+        [b.TF(10), b.FG(10), b.CM(10, "counter", "array")],
+        [b.CM(9, "apple", "scatter"), b.TF(9), b.OB("apple", 9)],
+    ],
+    "ido": [
+        [_TT(3), b.RK(13), _TR(3)],
+        [_TT(1), b.RK(11), _TR(1)],
+    ],
+    "wedo": [
+        [_TT(2), b.RK(12), _TR(2)],
+        [b.CT(10, 13), b.NT(10, 13), _TT(3)],
+        [_TT(2), b.FD(12, "tenframe", 3), b.RK(12)],
+        [b.NT(1, 13, marker=10), b.NC(8, 13, hide=[11, 12, 13]), _TT(3)],
+    ],
+    "youdo": [
+        [_TT(1), b.RK(11), _TR(1)],
+        [_TT(2), b.CT(10, 2), _TR(2)],
+        [_TT(3), _TT(1), b.RK(13)],
+        [_TT(1), b.CT(10, 1), b.RK(11)],
+    ],
+    "exit": [
+        [_TT(3), b.CT(10, 3), b.RK(13)],
+    ],
+})
+set_support_tools(L, {
+    "warm": [(b.CT(2, 2), b.PAT("AB", repeats=2, blanks=2, items="colors")), (b.CT(4, 7), b.UM(("blue", 4, "blue"), ("green", 7, "green"), mode="height")),
+             (b.S3("sphere", "cube", "cylinder", show=["faces2d"]), b.S2("square")), (b.TF(7), b.PW(10, [7, "?"], answer=3))],
+    "prereq": [(b.TF(10), b.FG(10)), (b.CM(9, "apple", "scatter"), b.TF(9))],
+    "ido": [(_TT(3), b.NT(8, 14, marker=10)), (_TT(1), b.NT(8, 14, marker=10))],
+    "wedo": [(_TT(2), b.NT(8, 14, marker=10)), (b.CT(10, 13), b.NT(10, 13)), (_TT(2), b.NT(8, 14, marker=10)), (b.NT(8, 13, marker=10), _TT(3))],
+    "youdo": [(_TT(1), b.NT(8, 14, marker=10)), (_TT(2), b.NT(8, 14, marker=10)), (_TT(3), _TT(1)), (_TT(1), b.NT(8, 14, marker=10))],
+    "exit": [(_TT(3), b.NT(8, 14, marker=10))],
+})

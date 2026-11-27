@@ -223,3 +223,73 @@ for p, g in zip(L["exit"], [
         tools=[PM("ABC", repeats=3, blanks=1), {"k": "numbertrack", "from": 1, "to": 10}], point="Find a shape by position.", reveals="Uses the repeating part to find the 10th shape.",
         ell="Read the prompt aloud.", tier2="Allow solids to lay out to 10.", watch="Answering pyramid. Note it; lay out shapes to the 10th tomorrow."),
 ]): p["guide"] = g
+
+
+# ---- 27 Nov (content gaps): Visual / concrete support on every problem, warm-up box notes
+from defs._gapg1 import S, add_support, warm_guides, W, TF, NL, BUN, PV, HUND, SH2, SH3  # noqa: E402
+_PM = lambda p, items="shapes", **k: dict({"k": "patternmaker", "pattern": p, "items": items}, **k)
+
+
+def _pat(unit, nxt, tools, say=None, real="card shapes"):
+    """a repeating pattern: build it, say it, ring the repeating part, find what comes next."""
+    return S([f"Lay out the pattern with {real}.", f"Say it aloud: {unit}, {unit} ...", f"Ring the part that repeats. The next one is a {nxt}."],
+             ["Draw the pattern as simple shapes.", f"Draw a loop round each “{unit}”.", f"Draw the next: a {nxt}."],
+             say or f"“The pattern goes {unit}. Next is a {nxt}.”", tools)
+
+
+add_support(L, {
+    "prereq": [
+        S(["Hold a flat card triangle and a solid pyramid.", "The flat one lies flat on the table: 2D."], ["Trace round the flat shape.", "A 2D shape is flat, like a drawing."],
+          "“2D shapes are flat.”", [SH2("triangle"), SH3("square pyramid")]),
+        S(["Hold a cylinder, a cone and a pyramid.", "Feel for 1 point and 1 circle face: the cone."], ["Draw a circle at the bottom and a point at the top.", "Find the one that matches."],
+          "“A cone has 1 point and a round face.”", [SH3(["cylinder", "cone", "square pyramid"])]),
+        S(["Act it out: arm up, arm down, up, down.", "What comes next? Up."], ["Draw arrows: up, down, up, down.", "Loop each “up, down”."], "“Up, down repeats. Next is up.”",
+          [_PM("AB", "colors")]),
+    ],
+    "ido": [
+        _pat("square, circle", "circle", [_PM("AB")]),
+        _pat("cone, cuboid, pyramid", "cuboid", [SH3(["cone", "cuboid", "square pyramid"]), _PM("ABC")], real="solid shapes"),
+    ],
+    "wedo": [
+        S(["Lay out the solids: cube, sphere, cylinder, cube ...", "Touch and count: 1st, 2nd, 3rd, 4th.", "The 4th is a cube."], ["Number each shape in the picture.", "Point to number 4."],
+          "“Count from the first. The 4th is a cube.”", [SH3(["cube", "sphere", "cylinder"]), {"k": "numbertrack", "from": 1, "to": 6}]),
+        _pat("rectangle, square, triangle", "square, then a triangle", [_PM("ABC", "shape"), SH2(["rectangle", "square", "triangle"])]),
+        S(["Lay out the solids: cube, cone, sphere, cube, pyramid, sphere.", "Say Tiny's rule as you touch each one.", "The 5th does not match: a pyramid."], ["Write the rule under each shape: cube, cone, sphere ...", "Circle the one that does not match."],
+          "“Say the rule. Find the one that breaks it.”", [SH3(["cube", "cone", "sphere", "square pyramid"]), _PM("ABC", mistake=5)]),
+        _pat("big, small, small", "big circle", [_PM("ABB", "shape")], real="big and small paper circles"),
+    ],
+    "youdo": [
+        _pat("circle, rectangle", "rectangle", [_PM("AB")]),
+        _pat("cube, sphere", "cube", [SH3(["cube", "sphere"]), _PM("AB")], real="solid shapes"),
+        _pat("triangle, triangle, square", "triangle", [_PM("AAB")], say="“Triangle, triangle, square repeats. That is the part to ring.”"),
+        S(["Lay out the solids with a gap: cylinder, ?, cone, cylinder, sphere.", "The pattern is cylinder, sphere, cone.", "The gap is a sphere."], ["Write the names under the pictures.", "Look at the next group to see what is missing."],
+          "“Use the next group to find the missing shape.”", [SH3(["cylinder", "sphere", "cone"]), _PM("ABC")]),
+        _pat("up, down", "triangle pointing down", [_PM("AB", "shape"), SH2(["triangle", {"name": "triangle", "rotate": 180}])], real="a card triangle you turn"),
+        _pat("red, blue, yellow", "blue square", [_PM("ABC", "colors")], real="colored cubes", say="“Red, blue, yellow repeats. After red is blue.”"),
+        S(["Lay out hexagon, circle, hexagon, circle ... to 10.", "Count along: the 10th is a circle.", "Even places are circles."], ["Write 1 to 10 under the shapes.", "Circles are on 2, 4, 6, 8, 10."],
+          "“Keep the pattern going to the 10th.”", [_PM("AB", repeats=5, blanks=0), {"k": "numbertrack", "from": 1, "to": 10}]),
+        S(["Build each row with solids.", "Say each row aloud.", "Find the row that says cylinder, pyramid, pyramid."], ["Write the names under each row.", "Loop the repeating part."],
+          "“Say each pattern. Which one matches?”", [SH3(["cylinder", "square pyramid"]), _PM("ABB")]),
+    ],
+    "exit": [
+        _pat("circle, triangle, square", "circle", [_PM("ABC")]),
+        S(["Lay out cone, cuboid, pyramid ... to 10 shapes.", "Count along: the 10th is a cone.", "Cones are on 1, 4, 7, 10."], ["Write 1 to 10 under the shapes.", "Loop each group of 3."],
+          "“Keep the pattern going to the 10th.”", [_PM("ABC", repeats=3, blanks=1), {"k": "numbertrack", "from": 1, "to": 10}]),
+    ],
+})
+
+warm_guides(L, [
+    W("In this box we take 4 from 10.", ["Show 10 on a ten frame.", "Take away 4.", "Count what is left: 6."], "10 − 4 = 6, because 4 and 6 make 10.",
+      "Frame: “10 − 4 = ___.”", "Use a ten frame and counters.", "Writing 14 (added). Response: “Take away means fewer.”", [TF(10), NL(0, 10, [10, 6, "−4"])],
+      S(["Fill a ten frame with 10 counters.", "Take 4 off. Count: 6."], ["Draw a ten frame with 10 dots.", "Cross out 4."], "“4 and 6 make 10.”", [TF(10), NL(0, 10, [10, 6, "−4"])])),
+    W("In this box we count in 2s.", ["Say 14, 16.", "Add 2 each time.", "Next is 18."], "Counting in 2s: 2 more each time.",
+      "Frame: “After 16 comes ___.”", "Count pairs of cubes.", "Writing 17. Response: “We count in 2s.”", [NL(12, 20, [14, 16, "+2"], [16, 18, "+2"]), HUND([14, 16, 18])],
+      S(["Put out pairs of cubes.", "Count on in 2s from 14: 16, 18."], ["Draw jumps of 2 on a number line."], "“2 more each time.”", [NL(12, 20, [14, 16, "+2"], [16, 18, "+2"])])),
+    W("In this box we find 2 tens and 6 ones.", ["Count the rods in 10s: 10, 20.", "Count on the cubes: 21 to 26.", "Write 26."], "2 tens and 6 ones is 26.",
+      "Frame: “2 tens and 6 ones is ___.”", "Build it with rods and cubes.", "Writing 62 or 8. Response: “Tens digit first.”", [BUN(26), PV(26)],
+      S(["Build 2 rods and 6 cubes.", "Count in 10s, then on: 26."], ["Write 2 under T and 6 under O.", "Read it: 26."], "“2 tens and 6 ones is 26.”", [BUN(26), PV(26)])),
+    W("In this box we add 4 tens to 32.", ["32 is 3 tens and 2 ones.", "Add 4 tens: 7 tens.", "The ones stay 2: 72."], "Adding tens changes only the tens digit.",
+      "Frame: “3 tens and 4 tens is 7 tens.”", "Build 32 and add 4 rods.", "Writing 36 (added 4 ones). Response: “40 is 4 tens.”", [BUN(32), HUND([32, 42, 52, 62, 72])],
+      S(["Build 32 with rods and cubes.", "Add 4 rods. Count in 10s from 32: 42, 52, 62, 72."], ["Find 32 on a hundred square.", "Go down 4 rows: 72."], "“Only the tens change.”",
+        [BUN(72), HUND([32, 42, 52, 62, 72])])),
+])

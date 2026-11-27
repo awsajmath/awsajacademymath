@@ -311,3 +311,33 @@ L["warm4_guides"] = [
           support=_S(["Put a real ball on a table, then under it.", "Say where it is each time."], ["Point to the ball in each picture.", "Say “on” or “under”."],
                      "“The ball is under the table.”", [{"k": "position", "obj": "ball", "hide": True}])),
 ]
+
+
+# ---- best tools (Tim, 27 Nov; handoff/team/BESTTOOLS.md): 2-3 ranked tools per problem, then the support card's
+# concrete and visual tools. Shapes with 4 sides: shapes2d with the sides to tap and count (built), geoboard (planned:
+# 4 bands = 4 straight sides, like the craft sticks) and pattern-block squares to fit and turn.
+from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
+import defs._bestpkb as bt  # noqa: E402
+o = lambda s, i, j=0, **k: bt.own(L, s, i, j, **k)
+SQ = bt.GB([[[0, 0], [3, 0], [3, 3], [0, 3]]], show=["sides"])
+RE = bt.GB([[[0, 0], [4, 0], [4, 2], [0, 2]]], show=["sides"])
+SR = bt.GB([[[0, 0], [2, 0], [2, 2], [0, 2]], [[2, 0], [4, 0], [4, 3], [2, 3]]], size=6, show=["sides"])
+PBS = bt.PB(["square", "square"])
+_sb(L, {
+    "warm": [[o("warm", 0), bt.FD(4, "dice"), bt.CM(4, "counter", "line")], [bt.CM(3, "apple", "line"), o("warm", 1), bt.TF5(3)],
+             [o("warm", 2), bt.OBS(("ball", 1, None, "small"), ("ball", 1))], [o("warm", 3), bt.TV([[1, 1, "table"], [1, 0, "ball"]], cols=3, rows=2, view="side", words=True)]],
+    "prereq": [[bt.CM(4, "cube", "line"), bt.CU(4), bt.CT(4)], [o("prereq", 0), SQ]],
+    "ido": [[bt.S2("square", show=["sides"]), SQ, PBS], [bt.S2("rectangle", show=["sides"]), RE]],
+    "wedo": [[o("wedo", 0), SR], [o("wedo", 1), bt.VE(["4 sides"], ["rectangle", "square", "circle", "triangle"])],
+             [o("wedo", 2), PBS, SQ], [SQ, bt.S2("square", show=["sides"])]],
+    "youdo": [[o("youdo", 0), PBS], [o("youdo", 1), SR], [o("youdo", 2), bt.GB([[[0, 0], [2, 0], [2, 4], [0, 4]]], show=["sides"])], [SR, o("youdo", 3, 1), o("youdo", 3, 0)]],
+    "exit": [[o("exit", 0), SR]],
+})
+_sst(L, {
+    "warm": [(bt.CT(4), o("warm", 0)), (o("warm", 1), bt.TF5(3)), (o("warm", 2), o("warm", 2)), (o("warm", 3), o("warm", 3))],
+    "prereq": [(bt.CU(4), bt.CM(4, "cube", "line")), (o("prereq", 0), SQ)],
+    "ido": [(PBS, bt.S2("square", show=["sides"])), (RE, bt.S2("rectangle", show=["sides"]))],
+    "wedo": [(SR, o("wedo", 0)), (o("wedo", 1), bt.VE(["4 sides"], ["rectangle", "square", "circle", "triangle"])), (PBS, o("wedo", 2)), (SQ, bt.S2("square", show=["sides"]))],
+    "youdo": [(PBS, o("youdo", 0)), (bt.CT(4), o("youdo", 1)), (bt.PB(["square"]), o("youdo", 2)), (SR, o("youdo", 3, 0))],
+    "exit": [(PBS, o("exit", 0))],
+})

@@ -1,0 +1,17 @@
+{
+ "passes": 2,
+ "passOk": 1,
+ "steps": 54,
+ "stepsFail": 1,
+ "skips": 4,
+ "warns": 125,
+ "byCheck": {
+  "warn touch-targets": 50,
+  "warn smooth-long-tasks": 13,
+  "warn problem-readable": 19,
+  "warn tool-close-size": 32,
+  "warn tool-fits": 6,
+  "warn problem-under-pen-palette": 5,
+  "fail no-hscroll": 1
+ }
+}

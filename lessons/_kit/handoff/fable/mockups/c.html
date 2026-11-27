@@ -1,0 +1,286 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mockup C · Focus mode</title>
+<link rel="stylesheet" href="shared/core.css">
+<style>
+/* C "Focus mode": one problem at a time, full screen, on a quiet dark surround. Moving between slide, sheet and PDF
+   zooms smoothly on the same problem. Pens and tools come from a pie menu at the touch point (long-press, right-click
+   or the ◎ button). The 2-3 best tools are big buttons beside the problem. A tool opens beside or under the problem,
+   whichever keeps the problem bigger. The one guide is a whisper line at the bottom that opens into a sheet. */
+:root{--c-bg:#1B2230;--c-acc:#7C5CFF;--c-acc-soft:#EEEAFF;--top:84px;--wh:88px;--bestw:236px}
+body{color:#E8ECF3}
+#vp{inset:0;transition:clip-path var(--dur) var(--ease)}
+.surf{filter:drop-shadow(0 18px 40px rgba(0,0,0,.45))}
+/* top: where am I · ink mode · views */
+#top{position:absolute;left:0;right:0;top:0;height:var(--top);display:flex;align-items:center;gap:12px;padding:0 16px 0 40px;z-index:20;pointer-events:none}
+#top>*{pointer-events:auto}
+#where{display:flex;align-items:center;gap:12px;min-height:60px;max-width:44vw;padding:4px 18px 4px 6px;border-radius:999px;border:0;background:#2A3446;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:#fff;font-size:18px;font-weight:700}
+#where .ib{color:#fff}
+#where small{font-weight:400;color:#AAB4C3;font-size:15px;margin-left:4px}
+#top .sp{flex:1}
+#mode{display:flex;align-items:center;gap:6px;padding:6px;border-radius:999px;background:#fff;color:var(--c-ink);box-shadow:var(--shadow);opacity:0;transform:translateY(-8px);transition:opacity var(--dur) var(--ease),transform var(--dur) var(--ease);pointer-events:none}
+#mode.on{opacity:1;transform:none;pointer-events:auto}
+#mode .lab{font-weight:700;padding:0 10px 0 12px;white-space:nowrap}
+.sw{width:52px;height:52px;border-radius:50%;border:3px solid #fff;box-shadow:0 0 0 2px #CCD3DD}
+.sw.on{box-shadow:0 0 0 4px var(--c-ink)}
+#views{display:flex;gap:10px}
+.vbtn{width:72px;height:68px;border-radius:18px;border:2px solid rgba(255,255,255,.14);background:rgba(255,255,255,.06);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;font-size:24px;transition:background .15s,border-color .15s}
+.vbtn small{font-size:12px;font-weight:700;color:#C7CFDB}
+.vbtn.on{background:#fff;color:var(--c-ink);border-color:#fff}.vbtn.on small{color:var(--c-ink)}
+#fitBtn{color:#fff}
+/* best tools beside the problem */
+#best{position:absolute;right:16px;top:var(--top);width:calc(var(--bestw) - 24px);z-index:15;display:flex;flex-direction:column;gap:12px;transition:opacity var(--dur) var(--ease),transform var(--dur) var(--ease)}
+#best.off{opacity:0;transform:translateX(30px);pointer-events:none}
+#best h6{margin:6px 4px 0;font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:#C9B8FF}
+#best .tool-btn{flex-direction:column;align-items:flex-start;gap:6px;min-height:118px;padding:12px 14px;border-radius:20px;border:2px solid rgba(255,255,255,.14);background:rgba(255,255,255,.08);color:#fff;width:100%;position:relative}
+#best .tool-btn .ti{font-size:40px;width:auto}
+#best .tool-btn .tn{font-size:20px}
+#best .tool-btn .tn small{color:#B9C2D0;font-size:14px;max-width:180px}
+#best .tool-btn .rk{position:absolute;right:12px;top:12px}
+#best .tool-btn:hover{border-color:#C9B8FF;background:rgba(255,255,255,.13)}
+#best .tool-btn.planned{background:transparent;border-style:dashed;opacity:.8;min-height:84px}
+#best .tool-btn.planned .tn small{color:#FFB86B}
+#supBtn{min-height:56px;border-radius:16px;border:2px solid rgba(156,203,168,.5);background:rgba(156,203,168,.1);color:#CFEBD6;font-weight:700;font-size:16px}
+/* the split: a tool beside or under the problem */
+#split{position:absolute;z-index:14;display:flex;gap:12px;padding:12px;opacity:0;pointer-events:none;transition:opacity var(--dur) var(--ease),transform var(--dur) var(--ease)}
+#split.on{opacity:1;pointer-events:auto}
+#split.right{top:var(--top);right:0;bottom:var(--wh);flex-direction:column;transform:translateX(24px)}
+#split.bottom{left:24px;right:var(--bestw);bottom:var(--wh);flex-direction:row;transform:translateY(24px)}
+#split.on.right,#split.on.bottom{transform:none}
+#split .tw.docked{flex:1 1 0}
+/* the guide: a whisper line that opens into a sheet */
+#wh{position:absolute;left:0;right:0;bottom:0;z-index:22;background:#232C3D;border-top:1px solid rgba(255,255,255,.08);transition:height var(--dur) var(--ease),right var(--dur) var(--ease);overflow:hidden}
+.whrow{display:flex;align-items:center;gap:12px;height:var(--wh);padding:0 16px}
+.round{width:64px;height:64px;border-radius:50%;border:2px solid rgba(255,255,255,.16);background:rgba(255,255,255,.07);color:#fff;font-size:26px;display:inline-flex;align-items:center;justify-content:center;flex:none;transition:background .15s,transform .1s}
+.round:active{transform:scale(.95)}
+.round:disabled{opacity:.3}
+#fab{background:var(--c-acc);border-color:var(--c-acc);font-size:30px}
+#fab.on{box-shadow:0 0 0 5px rgba(124,92,255,.35)}
+.whl{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px;cursor:pointer;border:0;background:none;color:inherit;text-align:left;min-height:64px;justify-content:center}
+.whl .say{font-family:Andika,sans-serif;font-size:24px;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.whl .say small,.whb h5{font:700 12px Lexend;letter-spacing:.1em;text-transform:uppercase;color:#C9B8FF;margin-right:10px}
+.whl .stu{font-size:15px;color:#AAB4C3;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.whb{padding:4px 24px 20px;display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:18px;overflow-y:auto}
+.whb h5{display:block;margin:0 0 8px}
+.whb ol{margin:0;padding-left:24px;font-family:Andika,sans-serif;font-size:20px;line-height:1.45}
+.whb .note{font-family:Andika,sans-serif;font-size:18px;margin:0 0 10px;padding:8px 12px;border-radius:12px;background:rgba(255,255,255,.06);border-left:5px solid #888}
+.note.w{border-color:#F97066}.note.e{border-color:#4FD1C5}.note.t{border-color:#F6C344}
+.note b{display:block;font-family:Lexend;font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:#AAB4C3}
+.whb .support{color:var(--c-ink)}
+/* the pie menu */
+#pie{position:fixed;inset:0;z-index:70;display:none}
+#pie.on{display:block}
+#pie .ring{position:absolute;width:0;height:0}
+.pi{position:absolute;width:76px;height:76px;margin:-38px 0 0 -38px;border-radius:50%;border:0;background:#fff;color:var(--c-ink);box-shadow:var(--shadow);display:flex;flex-direction:column;align-items:center;justify-content:center;font-size:28px;
+  transform:translate(0,0) scale(.4);opacity:0;transition:transform 220ms var(--ease),opacity 180ms var(--ease)}
+.pi small{font-size:11px;font-weight:700;line-height:1;margin-top:2px}
+.pi.on{background:var(--c-acc-soft);box-shadow:0 0 0 4px var(--c-acc),var(--shadow)}
+#pie.open .pi{opacity:1}
+.pi.ctr{background:#1C2733;color:#fff;font-size:24px}
+.pi.tool{width:92px;height:92px;margin:-46px 0 0 -46px;font-size:30px}
+.pi.tool small{font-size:11px;max-width:80px;text-align:center}
+.pi.planned{opacity:.55!important;border:2px dashed #999}
+#pieHint{position:absolute;transform:translate(-50%,0);color:#fff;font-size:14px;background:rgba(0,0,0,.5);padding:4px 10px;border-radius:999px;white-space:nowrap;opacity:0;transition:opacity .2s}
+#pie.open #pieHint{opacity:1}
+@media (max-width:1500px){
+  :root{--bestw:200px;--top:78px;--wh:80px}
+  .vbtn{width:62px;height:60px;font-size:21px}
+  #best .tool-btn{min-height:96px;padding:10px 12px}
+  #best .tool-btn .ti{font-size:32px}#best .tool-btn .tn{font-size:17px}
+  .whl .say{font-size:20px}
+  .round{width:58px;height:58px}
+}
+</style>
+</head>
+<body>
+<div class="vp" id="vp"></div>
+<div id="top">
+  <button id="where" title="Menu: contents, print, settings"><span class="ib" aria-hidden="true">☰</span><span id="whereT"></span></button>
+  <div class="sp"></div>
+  <div id="mode"></div>
+  <div class="sp"></div>
+  <button class="ib" id="fitBtn" title="Whole page or just the problem" aria-label="Whole page">⤢</button>
+  <div id="views"><button class="vbtn" data-v="slides">🖥<small>Slide</small></button><button class="vbtn" data-v="sheet">📄<small>Sheet</small></button><button class="vbtn" data-v="pdf">🖨<small>PDF</small></button></div>
+</div>
+<aside id="best"></aside>
+<div id="split" class="dockzone right"></div>
+<div id="wh">
+  <div class="whrow">
+    <button class="round" id="fab" title="Pens and tools (or long-press the problem)" aria-label="Pens and tools">◎</button>
+    <button class="round" id="prev" aria-label="Previous problem">◀</button>
+    <button class="whl" id="whl" aria-expanded="false"><div class="stu" id="wStu"></div><div class="say" id="wSay"></div></button>
+    <button class="round" id="whMore" aria-label="Open the guide">▴</button>
+    <button class="round" id="next" aria-label="Next problem">▶</button>
+  </div>
+  <div class="whb" id="whb"></div>
+</div>
+<div id="pie"><div class="ring" id="ring"></div><div id="pieHint"></div></div>
+<script src="shared/content.js"></script>
+<script src="shared/core.js"></script>
+<script>
+(function () {
+  const M = Mock, $ = M.$, $$ = M.$$, esc = M.esc;
+  const best = $('#best'), split = $('#split'), wh = $('#wh');
+  let whOpen = false, side = 'right';
+  const small = () => innerWidth <= 1500;
+  const TOP = () => small() ? 78 : 84, WH = () => small() ? 80 : 88, BESTW = () => small() ? 200 : 236;
+
+  function whH() { return whOpen ? Math.min(WH() + $('#whb').scrollHeight, Math.round(innerHeight * .46)) : WH(); }
+  // a tool goes beside or under the problem: whichever keeps the problem bigger
+  function chooseSide() {
+    const r = M.problemScreenRect(), a = r.w / r.h;
+    const W = innerWidth, H = innerHeight - TOP() - whH();
+    const right = Math.min((W - Math.min(620, W * .42) - 48) / a, H - 32);            // problem height if the tool is beside
+    const bottom = Math.min((W - BESTW() - 48) / a, H - Math.min(470, H * .5) - 32);  // problem height if the tool is under
+    return right >= bottom ? 'right' : 'bottom';
+  }
+  function layout(anim = true) {
+    const d = M.wins.filter(w => w.docked).length;
+    const hh = whH();
+    if (d) { side = chooseSide(); }
+    // a tool beside the problem keeps the full height; the guide line and its sheet share the width that is left
+    const besideOn = d && side === 'right';
+    wh.style.height = hh + 'px';
+    split.style.bottom = besideOn ? '0px' : hh + 'px';
+    split.classList.toggle('right', side === 'right'); split.classList.toggle('bottom', side === 'bottom');
+    split.classList.toggle('on', d > 0);
+    const splitW = Math.round(Math.min(620, innerWidth * .42)), splitH = Math.round(Math.min(470, (innerHeight - TOP() - hh) * .5));
+    best.classList.toggle('off', d > 0 && side === 'right');
+    split.style.width = side === 'right' ? splitW + 'px' : '';
+    wh.style.right = besideOn ? splitW + 'px' : '0px';
+    split.style.height = side === 'bottom' ? splitH + 'px' : '';
+    split.style.top = side === 'right' ? TOP() + 'px' : 'auto';
+    M.setInsets({ top: TOP(), left: 24, bottom: hh + (d && side === 'bottom' ? splitH : 0), right: besideOn ? splitW : BESTW() }, anim);
+  }
+  M.start({
+    viewport: $('#vp'),
+    probTransition: 'zoom',
+    maxTools: 2,
+    dockHost: () => split,
+    dockZone: () => { const r = split.getBoundingClientRect(); return side === 'right' ? { x: innerWidth - 140, y: TOP(), w: 140, h: innerHeight - TOP() - whH() } : { x: 0, y: innerHeight - whH() - 140, w: innerWidth, h: 140 }; },
+    floatBounds: () => ({ x: 8, y: TOP(), w: innerWidth - 16, h: innerHeight - TOP() - whH() - 8 }),
+    defaultFloat: w => { const ww = Math.min(w.T.size[0], innerWidth * .4), hh = Math.min(w.T.size[1], (innerHeight - TOP() - whH()) * .7); return { x: innerWidth - BESTW() - ww - 16, y: innerHeight - whH() - hh - 16, w: ww, h: hh }; },
+    // focus: when a tool opens, the guide sheet folds back to its one line (one thing at a time)
+    layoutTools: () => { if (whOpen && M.wins.length) { whOpen = false; $('#whMore').textContent = '▴'; } layout(true); },
+  });
+
+  // top + best + whisper contents
+  M.on('problem', p => {
+    const L = M.L(), g = p.guide;
+    $('#whereT').innerHTML = `${esc(L.title)} · ${esc(p.label)}<small>${M.st.prob + 1} of ${L.problems.length}</small>`;
+    best.innerHTML = `<h6>★ Best tools</h6>${M.bestHTML(p)}<button id="supBtn">🧩 Visual / concrete support</button>`;
+    $('#wStu').textContent = 'Students: ' + (p.intro || g.intro || '');
+    $('#wSay').innerHTML = `<small>Say</small>${esc(g.say || g.point || '')}`;
+    $('#whb').innerHTML = `<div><h5>How to do it</h5><ol>${(g.steps && g.steps.length ? g.steps : [g.point]).map(s => `<li>${esc(s)}</li>`).join('')}</ol></div>
+      <div>${[['w', 'Watch for', g.watch], ['e', 'ELL', g.ell], ['t', 'Tier 2', g.tier2]].filter(x => x[2]).map(([c, n, t]) => `<p class="note ${c}"><b>${n}</b>${esc(t)}</p>`).join('')}</div>
+      <div id="whSup">${M.supportHTML(p)}</div>`;
+    $('#prev').disabled = M.st.prob === 0; $('#next').disabled = M.st.prob === L.problems.length - 1;
+    requestAnimationFrame(() => layout(true));
+  });
+  M.on('view', v => { $$('.vbtn').forEach(b => b.classList.toggle('on', b.dataset.v === v)); $('#fitBtn').style.visibility = v === 'slides' ? 'hidden' : ''; if (M.wins.some(w => w.docked)) requestAnimationFrame(() => layout(true)); });
+  M.on('resize', () => layout(false));
+  // focus: only the problem shows; the rest of the page is hidden by the dark surround (the clip follows the camera)
+  M.on('fit', () => {
+    const r = M.problemScreenRect(), m = 18, W = innerWidth, H = innerHeight;
+    $('#vp').style.clipPath = `inset(${Math.max(0, r.y - m)}px ${Math.max(0, W - r.x - r.w - m)}px ${Math.max(0, H - r.y - r.h - m)}px ${Math.max(0, r.x - m)}px round 16px)`;
+  });
+  $('#views').addEventListener('click', e => { const b = e.target.closest('[data-v]'); if (b) M.setView(b.dataset.v); });
+  $('#fitBtn').onclick = () => M.toggleFitPage();
+  $('#prev').onclick = M.prev; $('#next').onclick = M.next;
+  const toggleWh = (on) => { whOpen = on == null ? !whOpen : on; $('#whMore').textContent = whOpen ? '▾' : '▴'; $('#whl').setAttribute('aria-expanded', whOpen); layout(true); };
+  $('#whl').onclick = () => toggleWh(); $('#whMore').onclick = () => toggleWh();
+  best.addEventListener('click', e => { if (e.target.closest('#supBtn')) { toggleWh(true); } });
+  $('#where').onclick = () => M.modal('Lesson', `${M.contentsHTML()}<div style="display:grid;grid-template-columns:1fr 1fr;gap:8px"><button class="btn" data-cmd="print">🖨 Print</button><button class="btn" data-cmd="settings">⚙ Settings</button><button class="btn" data-cmd="feedback">💬 Feedback</button><button class="btn" data-cmd="guide">📖 Whole guide</button></div>`);
+
+  // ink mode chip (top centre): what the pen is doing, its colours, and a way back to the pointer
+  M.on('ink', m => {
+    const c = $('#mode');
+    const names = { pen: '✏️ Pen', hl: '🖍️ Highlighter', erase: '🧽 Eraser', magic: '🪄 Magic colour', answer: '✨ Magic answer' };
+    let html = `<span class="lab">${names[m] || ''}</span>`;
+    if (m === 'pen') html += M.PEN_COLORS.map(x => `<button class="sw ${M.st.pen.color === x ? 'on' : ''}" data-c="${x}" style="background:${x}" aria-label="colour"></button>`).join('');
+    if (m === 'magic') html += M.MAGIC_COLORS.map(x => `<button class="sw ${M.st.mg === x ? 'on' : ''}" data-m="${x}" style="background:${x}" aria-label="magic colour"></button>`).join('');
+    if (m === 'pen' || m === 'hl' || m === 'erase') html += `<button class="ib" data-clear aria-label="Clear ink" title="Clear ink">🗑</button><button class="ib" data-undo aria-label="Undo" title="Undo">↶</button>`;
+    html += `<button class="ib" data-ptr aria-label="Back to pointer" title="Back to pointer (Esc)">✕</button>`;
+    c.innerHTML = html; c.classList.toggle('on', m !== 'pointer');
+    $('#fab').classList.toggle('on', m !== 'pointer');
+  });
+  $('#mode').addEventListener('click', e => {
+    const c = e.target.closest('[data-c]'), mg = e.target.closest('[data-m]');
+    if (c) M.st.pen.color = c.dataset.c; if (mg) M.st.mg = mg.dataset.m;
+    if (e.target.closest('[data-clear]')) M.clearInk();
+    if (e.target.closest('[data-undo]')) M.undo();
+    if (e.target.closest('[data-ptr]')) return M.setInk('pointer');
+    M.setInk(M.st.ink);
+  });
+
+  // the pie menu: at the touch point (long-press or right-click on the problem), or from the ◎ button
+  const pie = $('#pie'), ring = $('#ring');
+  function openPie(x, y, which = 'main') {
+    const R = which === 'tools' ? 132 : 118, pad = R + 52;
+    x = Math.min(Math.max(x, pad), innerWidth - pad); y = Math.min(Math.max(y, pad), innerHeight - pad);
+    ring.style.left = x + 'px'; ring.style.top = y + 'px';
+    let items;
+    if (which === 'tools') {
+      const p = M.P();
+      items = p.best.map((t, i) => ({ tool: t, ico: M.tool(t.k).icon, lab: `★${i + 1} ${M.tool(t.k).name}`, planned: M.tool(t.k).status === 'planned' }))
+        .concat(p.support.filter(t => !p.best.some(b => b.k === t.k)).map(t => ({ tool: t, ico: M.tool(t.k).icon, lab: M.tool(t.k).name, planned: M.tool(t.k).status === 'planned' })))
+        .concat([{ act: 'back', ico: '↩', lab: 'Back' }]);
+    } else {
+      items = [['pen', '✏️', 'Pen'], ['hl', '🖍️', 'Highlight'], ['erase', '🧽', 'Eraser'], ['magic', '🪄', 'Magic colour'], ['answer', '✨', 'Magic answer'], ['undo', '↶', 'Undo'], ['tools', '🧰', 'Tools'], ['menu', '☰', 'Menu']]
+        .map(([act, ico, lab]) => ({ act, ico, lab }));
+    }
+    const n = items.length;
+    ring.innerHTML = items.map((it, i) => `<button class="pi ${it.tool ? 'tool' : ''} ${it.planned ? 'planned' : ''} ${it.act === M.st.ink ? 'on' : ''}" data-i="${i}" title="${esc(it.lab)}"><span>${it.ico}</span><small>${esc(it.lab)}</small></button>`).join('') +
+      `<button class="pi ctr" data-i="ctr" title="Pointer" aria-label="Pointer">👆<small>Pointer</small></button>`;
+    pie._items = items;
+    $('#pieHint').style.left = x + 'px'; $('#pieHint').style.top = y + R + 56 + 'px';
+    $('#pieHint').textContent = which === 'tools' ? 'Best tools for ' + M.P().label : 'Tap outside to close';
+    pie.classList.add('on');
+    requestAnimationFrame(() => {
+      pie.classList.add('open');
+      $$('.pi', ring).forEach((b, i) => {
+        if (b.dataset.i === 'ctr') { b.style.transform = 'scale(1)'; return; }
+        const ang = -Math.PI / 2 + i * 2 * Math.PI / n;
+        b.style.transitionDelay = (i * 14) + 'ms';
+        b.style.transform = `translate(${Math.cos(ang) * R}px,${Math.sin(ang) * R}px) scale(1)`;
+      });
+    });
+  }
+  function closePie() { pie.classList.remove('open'); $$('.pi', ring).forEach(b => { b.style.transform = ''; }); setTimeout(() => { if (!pie.classList.contains('open')) pie.classList.remove('on'); }, 200); }
+  pie.addEventListener('click', e => {
+    const b = e.target.closest('.pi');
+    if (!b) return closePie();
+    if (b.dataset.i === 'ctr') { M.setInk('pointer'); return closePie(); }
+    const it = pie._items[+b.dataset.i], r = ring.getBoundingClientRect();
+    if (it.tool) { closePie(); M.openTool(it.tool); return; }
+    if (it.act === 'back') return openPie(r.left, r.top, 'main');
+    if (it.act === 'tools') return openPie(r.left, r.top, 'tools');
+    if (it.act === 'undo') { M.undo(); return; }
+    if (it.act === 'menu') { closePie(); $('#where').click(); return; }
+    M.setInk(it.act); closePie();
+  });
+  pie.addEventListener('contextmenu', e => e.preventDefault());
+  $('#fab').onclick = () => { const r = $('#fab').getBoundingClientRect(); openPie(r.left + r.width / 2, r.top - 150); };
+  // long-press (touch / pen) or right-click (mouse) on the problem area
+  const vp = $('#vp'); let lp = null;
+  vp.addEventListener('contextmenu', e => { e.preventDefault(); openPie(e.clientX, e.clientY); });
+  vp.addEventListener('pointerdown', e => {
+    if (M.st.ink !== 'pointer' || e.button !== 0) return;
+    const x = e.clientX, y = e.clientY;
+    lp = { x, y, t: setTimeout(() => { lp = null; openPie(x, y); }, 480) };
+  }, true);
+  const cancel = e => { if (lp && (!e || e.type !== 'pointermove' || Math.hypot(e.clientX - lp.x, e.clientY - lp.y) > 12)) { clearTimeout(lp.t); lp = null; } };
+  vp.addEventListener('pointermove', cancel, true); vp.addEventListener('pointerup', () => cancel(), true); vp.addEventListener('pointercancel', () => cancel(), true);
+  M.on('escape', () => { closePie(); toggleWh(false); });
+  // swipe left / right on the problem changes problem (pointer mode only)
+  let sw = null;
+  vp.addEventListener('pointerdown', e => { if (M.st.ink === 'pointer') sw = { x: e.clientX, y: e.clientY, t: Date.now() }; });
+  vp.addEventListener('pointerup', e => { if (!sw) return; const dx = e.clientX - sw.x, dy = e.clientY - sw.y; if (Date.now() - sw.t < 600 && Math.abs(dx) > 120 && Math.abs(dy) < 80) (dx < 0 ? M.next : M.prev)(); sw = null; });
+  layout(false);
+})();
+</script>
+</body>
+</html>

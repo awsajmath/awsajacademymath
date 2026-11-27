@@ -109,6 +109,12 @@ Full names, weeks, CCSS, step counts and flows for every unit: `unit_map.md` sec
   10 and 100; its pre-test "Ready?" part draws on fractions (G4.NF.1/NF.2), not on decimals. Thousandths, rounding
   decimals and decimal + − × ÷ are G5.NBT.3 (5.NBT.A.1-4, 5.NBT.B.7). Percentages are Grade 6 (6.RP.A.3c): no
   percentage item in any K-G5 test. The decimals ladder starts at G4.NF.3.
+- **Enrichment lessons are never tested** (Tim, 27 Nov): a lesson with L['enrichment'] (beyond the K-5 CCSS) is off
+  its grade's calendar and Units tab and is listed on the site under "Enrichment (beyond CCSS)". It gets no unit-test,
+  pre-test, ladder or domain-test item. First case: the G5 pie charts (Read and interpret pie charts, Pie charts with
+  percentages, Draw pie charts; White Rose Year 6, 6.RP.A.3 / 6.SP): **no pie chart item in any G5 unit test**. G5.MD.3
+  Statistics is tested on its CCSS lessons only (unit_map.json rebuilt without the pie chart steps; its domain-test
+  exam_items never had a pie chart item). The White Rose G5 Statistics end-of-block paper is marked "skip the pie chart questions".
 - **Algebra has a gap K-G4**: patterns live inside other units (4.OA.C in the G4 OA supplement). The algebra ladder
   is short (PK patterns, then G4 patterns/rules, then G5).
 - **Units split across the year**: some units have steps taught far from the rest (field `other_weeks`, e.g.
@@ -470,3 +476,7 @@ Size: about 1,600 student items (160 K-G5 tests x ~10) plus 18 PK cards; the lad
 5. **Keys**: A: plain links on the site like the sheets. B: only for signed-in teachers.
 6. **PK**: A: observation cards, no written test. B: a 1-page picture test for the last 4 PK units.
 7. **Pilot**: A: the place value strand (G2 and G4 samples above first). B: the units coming up next (W12-W14).
+
+## Tim's answers (27 Nov): "you can do everything as recommended"
+All seven decisions take the recommended choice (A): 1 test lengths as proposed; 2 pre-test on day 1 of the unit in place of the warm-up; 3 read aloud always allowed, K-G2 always read aloud; 4 scores in the My Teaching tracker; 5 keys as plain links on the site; 6 PK observation cards, no written test; 7 pilot = the place value strand.
+Next: build plan steps 1-2 for the place value strand only (blueprints + 14 tests + 1 ladder) as the pilot for Tim's in-depth review; other strands wait for that review.

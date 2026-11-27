@@ -346,3 +346,54 @@ L["warm4_guides"] = [
           support=_S(["Make the pattern with red and green cubes: red, green, red, green.", "Say it. Add the next cube: red."], ["Point to each fruit and say it.", "Say the next one: apple."],
                      "“Apple, pear, apple, pear ... apple comes next.”", [{"k": "patternmaker", "pattern": "AB", "repeats": 2, "blanks": 1, "items": "colors"}])),
 ]
+
+
+# ---------- best tools (handoff/team/BESTTOOLS.md, Tim 27 Nov): each problem's 2-3 best tools, ranked, pre-loaded with its
+# values (rank 1 = the lesson's own model, then the bridge, then another view), and the support card's concrete / visual tools
+from lessons import set_best, set_support_tools  # noqa: E402
+from defs import _bpka as b  # noqa: E402
+def _gm(sec, i):
+    return [t for t in b.note_tools(L, sec, i) if t["k"] == "gridmap"][0]
+
+
+def _mb(sec, i, ask=None, scene="park"):
+    """a map of a familiar place: the grid map with its places and road, the same place as a picture scene seen from
+    above (planned: the bridge from the real place to its map), then the order along the road on a number track."""
+    gm = _gm(sec, i); names = [it[2] for it in gm.get("items", [])]
+    return [dict(gm, showRoute=True) if gm.get("route") else gm, b.PS(scene, [[n, "on", "road"] for n in names], ask=ask, above=True, path=[names[0], names[-1]] if len(names) > 1 else None),
+            b.NT(1, max(2, len(names)), marker=1)]
+
+
+def _ms(sec, i, scene="park"):
+    gm = _gm(sec, i); names = [it[2] for it in gm.get("items", [])]
+    return (b.PS(scene, [[n, "on", "road"] for n in names], above=False), dict(gm, showRoute=True) if gm.get("route") else gm)
+
+
+_CLASS = b.PS("classroom", [["carpet", "next to", "door"]], ask="next to", above=True)
+_HS = b.GMAP(cols=5, rows=3, items=[[0, 2, "house"], [4, 2, "school"]], start=[0, 1], face="right", mode="arrows", route="4 right", showRoute=True)
+set_best(L, {
+    "warm": [
+        [b.DI(6), b.DC(6, "dice"), b.NC(5, 7)],
+        [b.S2("circle", "triangle", "square", show=["sides"], hide=True), b.GB([[[0, 0], [2, 0], [2, 2], [0, 2]]], show=["sides"]), b.PB(["square"])],
+        [b.BAL(["leaf"], ["cube", "cube", "cube"]), b.BAL(["leaf"], ["cube"])],
+        b.PATB("AB", 2, 1, items="objects", colors=("red", "green")),
+    ],
+    "prereq": [[_gm("prereq", 0), b.PS("park", [["tree", "next to", "pond"]], ask="left", above=True), b.POS("teddy")],
+               [b.SEQ("house to school", 2, ask="first"), b.NT(1, 2, marker=1), _HS]],
+    "ido": [_mb("ido", 0, ask="start"), _mb("ido", 1)],
+    "wedo": [_mb("wedo", 0, ask="first"), [_CLASS, b.GMAP(cols=8, rows=6, items=[[0, 3, "door"], [1, 3, "carpet"]], char="none"), {"k": "grid", "cols": 8, "rows": 6}],
+             [_gm("wedo", 2), b.PS("park", [["treasure", "next to", "palm"]], ask="next to", above=True), b.POS("teddy")], _mb("wedo", 3, ask="next to park")],
+    "youdo": [_mb("youdo", 0), _mb("youdo", 1, ask="first"), _mb("youdo", 2, ask="next to trees"),
+              [_HS, b.PS("park", [["house", "on", "road"], ["school", "on", "road"]], above=True, path=["house", "school"]), {"k": "grid", "cols": 8, "rows": 4}]],
+    "exit": [_mb("exit", 0, ask="first")],
+})
+set_support_tools(L, {
+    "warm": [(b.CN(6, rows=3, color="red"), b.NC(5, 7)), (b.PB(["square", "triangle"]), b.S2("circle", "triangle", "square", show=["sides"])),
+             (b.BAL(["leaf"], ["cube", "cube", "cube"]), b.BAL(["leaf"], ["cube", "cube", "cube"])), b.PATS("AB", 2, 1, colors=("red", "green"))],
+    "prereq": [(b.PS("park", [["tree", "next to", "pond"]], above=False), _gm("prereq", 0)), (b.SEQ("house to school", 2, ask="first"), b.NT(1, 2, marker=1))],
+    "ido": [_ms("ido", 0), _ms("ido", 1)],
+    "wedo": [_ms("wedo", 0), (b.PS("classroom", [["carpet", "next to", "door"]], above=False), b.GMAP(cols=8, rows=6, items=[[0, 3, "door"], [1, 3, "carpet"]], char="none")),
+             (b.PS("park", [["treasure", "next to", "palm"]], above=False), _gm("wedo", 2)), _ms("wedo", 3)],
+    "youdo": [_ms("youdo", 0), _ms("youdo", 1), _ms("youdo", 2), (b.PS("park", [["house", "on", "road"], ["school", "on", "road"]], above=False), _HS)],
+    "exit": [_ms("exit", 0)],
+})

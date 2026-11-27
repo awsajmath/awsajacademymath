@@ -307,3 +307,31 @@ L["warm4_guides"] = [
           support=_S(["Put a block on top of a real box: it stays.", "Put a block on a cone: it falls."], ["Point to the flat top of the cuboid.", "Circle the cuboid."],
                      "“Flat faces stack. The cuboid is best for the bottom.”", [{"k": "shapes3d", "shapes": ["cone", "cuboid"], "show": ["faces2d"]}])),
 ]
+
+
+# ---------- best tools (handoff/team/BESTTOOLS.md, Tim 27 Nov): each problem's 2-3 best tools, ranked, pre-loaded with its
+# values (rank 1 = the lesson's own model, then the bridge, then another view), and the support card's concrete / visual tools
+from lessons import set_best, set_support_tools  # noqa: E402
+from defs import _bpka as b  # noqa: E402
+set_best(L, {
+    "warm": [
+        [b.DC(6, "dice"), b.FD(6, "dice", parts=[3, 3]), b.DI(6)],
+        [b.S2("square", "circle", "triangle", show=["vertices"], hide=True), b.PB(["triangle", "square"]), b.GB([[[0, 0], [4, 0], [2, 3]]], show=["sides"])],
+        [b.CM(8, "duck", "scatter"), b.TF(5, 3), b.CN(8, color="yellow")],
+        [b.S3("cone", "cuboid", show=["faces2d"], hide=True), b.HUNT(["box", "party hat"], ["cuboid", "cone"])],
+    ],
+    "prereq": [b.PATB("AB", 2, 1), b.PATB("AB", 3, 0, mistake=5)],
+    "ido": [b.PATB("ABB", 3, 1, colors=("blue", "pink")), b.PATB("AAB", 3, 1, colors=("blue", "yellow"))],
+    "wedo": [b.PATB("ABC", 2, 2, colors=("blue", "pink", "yellow")), b.PATB("ABBA", 2, 0), b.PATB("ABCD", 2, 2, items="objects"), b.PATB("AABB", 2, 2, items="objects")],
+    "youdo": [b.PATB("AB", 3, 2), b.PATB("ABB", 2, 0, colors=("red", "yellow")), b.PATB("ABB", 2, 3, items="objects"), b.PATB("ABBA", 2, 3)],
+    "exit": [b.PATB("ABB", 3, 2)],
+})
+set_support_tools(L, {
+    "warm": [(b.CN(6, rows=3, color="red"), b.DC(6, "dice")), (b.PB(["triangle", "square"]), b.S2("square", "circle", "triangle", show=["vertices"])),
+             (b.CN(8, color="yellow"), b.TF(5, 3)), (b.S3("cone", "cuboid", show=["faces2d"]), b.HUNT(["box", "party hat"], ["cuboid", "cone"]))],
+    "prereq": [b.PATS("AB", 2, 1), b.PATS("AB", 3, 0, mistake=5)],
+    "ido": [b.PATS("ABB", 3, 1, colors=("blue", "pink")), b.PATS("AAB", 3, 1, colors=("blue", "yellow"))],
+    "wedo": [b.PATS("ABC", 2, 2, colors=("blue", "pink", "yellow")), b.PATS("ABBA", 2, 0), b.PATS("ABCD", 2, 2, items="objects"), b.PATS("AABB", 2, 2, items="objects")],
+    "youdo": [b.PATS("AB", 3, 2), b.PATS("ABB", 2, 0, colors=("red", "yellow")), b.PATS("ABB", 2, 3, items="objects"), b.PATS("ABBA", 2, 3)],
+    "exit": [b.PATS("ABB", 3, 2)],
+})

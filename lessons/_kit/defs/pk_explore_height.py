@@ -297,3 +297,36 @@ L["warm4_guides"] = [
           support=_S(["Make a cube tower for each side of each domino.", "Stand the 2 towers side by side.", "Only 3 and 3 are the same height."], ["Write the number on each side: 3 and 4, 3 and 3, 2 and 5.", "Circle the one with the same numbers."],
                      "“The same on both sides: a double.”", [{"k": "dotcards", "n": 6, "layout": "domino", "parts": [3, 3]}, {"k": "dotcards", "n": 7, "layout": "domino", "parts": [3, 4]}])),
 ]
+
+
+# ---------- best tools (handoff/team/BESTTOOLS.md, Tim 27 Nov): each problem's 2-3 best tools, ranked, pre-loaded with its
+# values (rank 1 = the lesson's own model, then the bridge, then another view), and the support card's concrete / visual tools
+from lessons import set_best, set_support_tools  # noqa: E402
+from defs import _bpka as b  # noqa: E402
+def _um(sec, i):
+    return [t for t in b.note_tools(L, sec, i) if t["k"] == "unitmeasure"][0]
+
+
+def _hb(sec, i):
+    """height problem: the towers / objects stood side by side (unitmeasure, as on the page), matched top to top
+    (planned matchline, towers mode), then real cube towers of the same heights."""
+    u = _um(sec, i); lens = [it["len"] for it in u["items"]]
+    mode = "towers" if u.get("mode") == "height" else "lengths"
+    return [u, b.ML(lens[0], lens[1], mode=mode) if len(lens) > 1 else b.CM(lens[0], "cube", "line"), b.CT(*lens)]
+
+
+def _hs(sec, i):
+    u = _um(sec, i); return (b.CT(*[it["len"] for it in u["items"]]), dict(u, units=True))
+
+
+_P = {s: [None] * len(L[s]) for s in ("prereq", "ido", "wedo", "youdo", "exit")}
+set_best(L, dict({s: [_hb(s, i) for i in range(len(L[s]))] for s in _P}, warm=[
+    [b.DI(5), b.DC(5, "dice"), b.FD(5, "dice")],
+    [b.BAL(["leaf"], ["cube", "cube", "cube"]), b.BAL(["leaf"], ["cube"])],
+    [b.CM(7, "apple", "scatter"), b.TF(7), b.NC(6, 8)],
+    [b.DC(6, "domino", parts=[3, 3]), b.CT(3, 3), b.DC(7, "domino", parts=[3, 4])],
+]))
+set_support_tools(L, dict({s: [_hs(s, i) for i in range(len(L[s]))] for s in _P}, warm=[
+    (b.CN(5, color="red"), b.DC(5)), (b.BAL(["leaf"], ["cube", "cube", "cube"]), b.BAL(["leaf"], ["cube", "cube", "cube"])), (b.TF(7), b.NC(6, 8)),
+    (b.CT(3, 3), b.DC(6, "domino", parts=[3, 3])),
+]))

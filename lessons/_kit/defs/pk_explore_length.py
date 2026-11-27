@@ -297,3 +297,39 @@ L["warm4_guides"] = [
           support=_S(["Put a toy cat in a box.", "Move it to the side of the box: next to."], ["Point to the side of the box in each picture.", "Is the cat there? Circle it."],
                      "“The cat is at the side of the box, so it is next to.”", [{"k": "position", "obj": "teddy"}])),
 ]
+
+
+# ---------- best tools (handoff/team/BESTTOOLS.md, Tim 27 Nov): each problem's 2-3 best tools, ranked, pre-loaded with its
+# values (rank 1 = the lesson's own model, then the bridge, then another view), and the support card's concrete / visual tools
+from lessons import set_best, set_support_tools  # noqa: E402
+from defs import _bpka as b  # noqa: E402
+def _um(sec, i):
+    return [t for t in b.note_tools(L, sec, i) if t["k"] == "unitmeasure"][0]
+
+
+def _lb(sec, i):
+    """length problem: the objects laid side by side, ends lined up (unitmeasure, as on the page), matched end to end
+    (planned matchline, lengths mode), then cube trains of the same lengths."""
+    u = _um(sec, i); lens = [it["len"] for it in u["items"]]
+    return [u, b.ML(lens[0], lens[1], mode="lengths") if len(lens) > 1 else b.CM(lens[0], "cube", "line"), b.CT(*lens)]
+
+
+def _ls(sec, i):
+    u = _um(sec, i); return (b.CT(*[it["len"] for it in u["items"]]), dict(u, units=True))
+
+
+_SEC = ("prereq", "ido", "wedo", "youdo", "exit")
+_B = {s: [_lb(s, i) for i in range(len(L[s]))] for s in _SEC}
+_B["wedo"][2] = [_um("wedo", 2), b.SORT(["spoon", "straw"], ["long", "short"], answers=["long", "long"]), b.CT(8, 6)]
+_B["wedo"][3] = [_um("wedo", 3), b.SORT(["spoon", "straw", "key"], ["long", "short"], answers=["long", "long", "short"]), b.CT(3, 6, 6)]
+_B["youdo"][2] = [_um("youdo", 2), b.SORT(["train", "key"], ["long", "short"], answers=["long", "short"]), b.ML(8, 2, mode="lengths")]
+set_best(L, dict(_B, warm=[
+    [b.DC(7, "scatter"), b.CM(7, "dot", "scatter"), b.TF(7)],
+    [b.OBI(("sock", 1, "red"), ("sock", 1, "blue"), ("sock", 2, "red")), b.ML(1, 1, "shoe", "shoe"), b.SORT(["red and blue", "red and red"], ["a pair", "not a pair"], answers=["not a pair", "a pair"])],
+    [b.CM(7, "pencil", "line"), b.TF(7), b.NC(6, 8)],
+    [b.POS("teddy"), b.PS("table", [["cat", "next to", "box"]], ask="next to")],
+]))
+set_support_tools(L, dict({s: [_ls(s, i) for i in range(len(L[s]))] for s in _SEC}, warm=[
+    (b.CM(7, "dot", "scatter"), b.TF(7)), (b.OBI(("sock", 1, "red"), ("sock", 1, "blue"), ("sock", 2, "red")), b.ML(1, 1, "shoe", "shoe")), (b.CM(7, "pencil", "line"), b.NC(6, 8)),
+    (b.PS("table", [["cat", "in", "box"], ["cat", "next to", "box"]], ask="next to", hide=False), b.POS("teddy")),
+]))

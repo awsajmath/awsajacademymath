@@ -262,3 +262,33 @@ L["warm4_guides"] = [
         support=_S(["Lay cat, frog and fish cards.", "Hold up a fish card. Put it on the one the same."], ["Point to the fish in the box.", "Point to each card. Circle the fish."],
                    "“Same picture: fish and fish.”", [{"k": "objects", "items": [{"kind": "fish", "n": 2}, {"kind": "teddy", "n": 1}]}])),
 ]
+
+
+# ---- best tools (Tim, 27 Nov; handoff/team/BESTTOOLS.md): 2-3 ranked tools per problem, then the support card's
+# concrete and visual tools. Identify a set: picture counters of this set (built), venn (planned: "belongs to the lunch
+# set" or not) and matchline (planned: pair each thing with the same thing in the other set).
+from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
+import defs._bestpkb as bt  # noqa: E402
+o = lambda s, i, j=0, **k: bt.own(L, s, i, j, **k)
+LUNCH = ["sandwich", "apple", "drink"]
+V = lambda things: bt.VE(["lunch set"], things)
+_sb(L, {
+    "warm": [[o("warm", 0), bt.VE(["red"], ["green balloon", "red balloon", "blue balloon"])], [o("warm", 1), bt.DC(2), bt.CM(2, "counter", "line")],
+             [o("warm", 2), bt.ML(1, 1, "car")], [o("warm", 3), bt.ML(1, 1, "fish")]],
+    "prereq": [[o("prereq", 0), V(LUNCH)], [o("prereq", 1), bt.ML(1, 1, "drink")]],
+    "ido": [[o("ido", 0), V(LUNCH)], [bt.ML(3, 3, "lunch thing"), o("ido", 1)]],
+    "wedo": [[V(["sandwich", "ball", "pencil"]), o("wedo", 0)], [o("wedo", 1), bt.ML(3, 2, "lunch thing")],
+             [o("wedo", 2), bt.VE(["red", "blue", "yellow"], ["red button", "blue button", "yellow button", "green button"])],
+             [bt.ML(3, 3, "button"), o("wedo", 3, 0), o("wedo", 3, 1)]],
+    "youdo": [[V(["sandwich", "car", "drink", "sandwich", "apple", "drink"]), o("youdo", 0, 0), o("youdo", 0, 1)], [o("youdo", 1), bt.ML(3, 2, "lunch thing")],
+              [V(["sandwich", "apple", "drink", "pencil"]), o("youdo", 2)], [bt.ML(3, 3, "button"), o("youdo", 3, 0), o("youdo", 3, 1)]],
+    "exit": [[V(["sandwich", "apple", "pencil"]), o("exit", 0)]],
+})
+_sst(L, {
+    "warm": [(o("warm", 0), o("warm", 0)), (bt.CT(2), bt.DC(2)), (o("warm", 2), bt.ML(1, 1, "car")), (o("warm", 3), bt.ML(1, 1, "fish"))],
+    "prereq": [(o("prereq", 0), o("prereq", 0)), (o("prereq", 1), bt.ML(1, 1, "drink"))],
+    "ido": [(o("ido", 0), V(LUNCH)), (bt.ML(3, 3, "lunch thing"), o("ido", 1))],
+    "wedo": [(o("wedo", 0), V(["sandwich", "ball", "pencil"])), (o("wedo", 1), bt.ML(3, 2, "lunch thing")), (o("wedo", 2), o("wedo", 2)), (o("wedo", 3, 0), bt.ML(3, 3, "button"))],
+    "youdo": [(o("youdo", 0, 0), V(["sandwich", "car", "drink"])), (o("youdo", 1), o("youdo", 1)), (o("youdo", 2), V(["sandwich", "apple", "drink", "pencil"])), (o("youdo", 3, 0), bt.ML(3, 3, "button"))],
+    "exit": [(o("exit", 0), V(["sandwich", "apple", "pencil"]))],
+})

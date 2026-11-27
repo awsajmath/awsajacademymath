@@ -181,3 +181,75 @@ attach(L, {
 
 from defs._yb19 import stack_all  # noqa: E402
 stack_all(L)
+
+
+# ---- 27 Nov (content gaps): Visual / concrete support and tools on every problem, warm-up box notes
+from defs._gapg1 import S, add_support, warm_guides, W, TF, NL, FB, HUND, CNT, OBJ  # noqa: E402
+_FL = lambda den: {"k": "numberline", "from": 0, "to": 1, "den": den, "labels": "all"}
+_FC = lambda n: {"k": "fractioncircles", "den": n, "shaded": 0}
+
+add_support(L, {
+    "prereq": [
+        S(["Fold a paper strip in half, then in half again: 4 equal parts.", "Color 1 part."], ["Draw a bar in 4 equal parts.", "Shade 1 part: 1 quarter."],
+          "“4 equal parts. 1 is shaded: 1 quarter.”", [FB(4, 1, 1)]),
+        S(["Cut a paper circle into 3 equal parts.", "Count the parts: 3."], ["Draw a circle in 3 parts.", "Number each part: 1, 2, 3."],
+          "“Count the equal parts.”", [_FC(3), {"k": "shapes2d", "shape": "circle"}]),
+        S(["Fold a strip in half. Color both halves.", "All of it is colored: 1 whole."], ["Draw a bar in 2 parts.", "Shade both parts."],
+          "“All the parts shaded is 1 whole.”", [FB(2, 2, 1)]),
+    ],
+    "ido": [
+        S(["Fold a strip into 4 equal parts.", "Color 1 part: 1 quarter. Color 1 more: 2 quarters.", "Keep going to 4 quarters: 1 whole."], ["Draw 4 bars in quarters.", "Shade 1, then 2, then 3, then 4 parts."],
+          "“1 quarter, 2 quarters, 3 quarters, 4 quarters.”", [FB(4, 4, 1), _FL(4)]),
+        S(["Walk a floor line from 0 to 1 in 4 equal steps.", "Say each step: 1 quarter, 2 quarters ..."], ["Draw a line 0 to 1 with 4 equal jumps.", "Write the fraction at each jump."],
+          "“Each jump is 1 quarter.”", [_FL(4), FB(4, 3, 1)]),
+    ],
+    "wedo": [
+        S(["Cut a paper circle into 3 equal parts.", "Color 2 parts.", "2 of 3 parts: 2 thirds."], ["Draw a circle in 3 parts.", "Shade 2 parts."],
+          "“2 parts of 3 are colored: 2 thirds.”", [FB(3, 2, 1), _FC(3)]),
+        S(["Fold a strip into 4. Color 1, then 2, then 3, then 4.", "The missing one has 3 colored."], ["Draw 4 bars in quarters.", "Shade 1, 2, 3, 4 parts."],
+          "“Count up 1 quarter each time: 3 quarters.”", [FB(4, 3, 1), _FL(4)]),
+        S(["Cut 3 paper apples in half.", "Count the halves: 6.", "Put 2 halves back together each time: 3 apples."], ["Draw 6 halves.", "Ring 2 halves at a time: 3 wholes."],
+          "“2 halves make 1 whole.”", [FB(2, 6, 3), NL(0, 3, labels="all")]),
+        S(["Fold a strip into 4. Color all 4 parts.", "The whole strip is colored."], ["Draw a bar in 4 parts.", "Shade all 4."],
+          "“4 quarters is 1 whole. True.”", [FB(4, 4, 1)]),
+    ],
+    "youdo": [
+        S(["Fold a strip into 3 equal parts.", "Color 0, then 1, then 2, then 3 parts."], ["Draw 4 bars in thirds.", "Shade 0, 1, 2, 3 parts."],
+          "“0 thirds, 1 third, 2 thirds, 3 thirds.”", [FB(3, 3, 1), _FL(3)]),
+        S(["Fold a strip into 4 equal parts.", "Color 3 parts.", "3 of 4 parts: 3 quarters."], ["Draw a bar in 4 parts.", "Shade 3."],
+          "“3 parts of 4: 3 quarters.”", [FB(4, 3, 1)]),
+        S(["Fold a strip into 5 equal parts.", "Color 1, 2, 3, then 4 parts.", "The missing one has 4 colored."], ["Draw a line 0 to 1 with 5 jumps.", "Count the jumps: 4 fifths comes next."],
+          "“Count up 1 fifth each time.”", [FB(5, 4, 1), _FL(5)]),
+        S(["Walk a floor line from 0 to 1 in 3 equal steps.", "Say each step: 1 third, 2 thirds, 3 thirds."], ["Draw a line 0 to 1 with 3 equal jumps.", "Write the fraction at each jump."],
+          "“Each jump is 1 third.”", [_FL(3), FB(3, 2, 1)]),
+        S(["Fold a strip into 4. Color 1, 2, 3 parts.", "Color 1 more part: 4 quarters."], ["Draw a line 0 to 1 in quarters.", "Jump on 1 more from 3 quarters."],
+          "“After 3 quarters comes 4 quarters.”", [FB(4, 4, 1), _FL(4)]),
+        S(["Fold a strip into 5. Color all 5.", "Uncolor 1 part at a time: 4, 3, 2."], ["Draw a line 0 to 1 in fifths.", "Jump back 1 fifth each time."],
+          "“The numbers get smaller: counting down.”", [FB(5, 5, 1), _FL(5)]),
+        S(["Cut 4 paper apples in half.", "Count the halves: 8.", "Put 2 halves back together each time: 4 apples."], ["Draw 8 halves.", "Ring 2 halves at a time: 4 wholes."],
+          "“2 halves make 1 whole.”", [FB(2, 8, 4), NL(0, 4, labels="all")]),
+        S(["Fold a strip into 3. Color all 3 parts.", "Nothing is left uncolored: the whole."], ["Draw a bar in 3 parts.", "Shade all 3."],
+          "“3 thirds: all the parts. That is 1 whole.”", [FB(3, 3, 1)]),
+    ],
+    "exit": [
+        S(["Fold a strip into 4 equal parts.", "Color 1, then 2, then 3, then 4."], ["Draw 4 bars in quarters.", "Shade 1, 2, 3, 4 parts."],
+          "“1 quarter, 2 quarters, 3 quarters, 4 quarters.”", [FB(4, 4, 1), _FL(4)]),
+        S(["Cut a paper circle in half.", "Count the halves: 2. Put them together: 1 whole."], ["Draw a circle in 2 parts.", "Shade both: 1 whole."],
+          "“2 halves make 1 whole.”", [FB(2, 2, 1), _FC(2)]),
+    ],
+})
+
+warm_guides(L, [
+    W("In this box we take 4 from 10.", ["Show 10 on a ten frame.", "Take away 4.", "Count what is left: 6."], "10 − 4 = 6, because 4 and 6 make 10.",
+      "Frame: “10 − 4 = ___.”", "Use a ten frame and counters.", "Writing 14 (added). Response: “Take away means fewer.”", [TF(10), NL(0, 10, [10, 6, "−4"])],
+      S(["Fill a ten frame with 10 counters.", "Take 4 off. Count: 6."], ["Draw a ten frame with 10 dots.", "Cross out 4. Count what is left."], "“4 and 6 make 10.”", [TF(10), NL(0, 10, [10, 6, "−4"])])),
+    W("In this box we name the shaded part.", ["Count the equal parts: 4.", "Count the shaded parts: 1.", "1 of 4 is 1 quarter."], "4 equal parts, 1 shaded: 1 quarter.",
+      "Frame: “1 of 4 equal parts is shaded.”", "Fold a paper strip into 4.", "Writing 1 half. Response: “How many equal parts?”", [FB(4, 1, 1)],
+      S(["Fold a strip in half, then in half again.", "Color 1 part."], ["Draw a bar in 4 equal parts.", "Shade 1 part."], "“4 equal parts. 1 is shaded.”", [FB(4, 1, 1)])),
+    W("In this box we count in 10s.", ["Say 40, 50.", "Add 1 ten each time.", "Next is 60."], "Counting in 10s: the tens digit goes up 1.",
+      "Frame: “After 50 comes ___.”", "Count rods: 4, 5, 6 tens.", "Writing 51. Response: “10 more, not 1 more.”", [HUND([40, 50, 60]), NL(0, 100, step=10, marks=[40, 50, 60])],
+      S(["Put out 4 rods. Add 1: 50. Add 1 more: 60."], ["Draw a number line in 10s.", "Jump 10 from 50: 60."], "“10 more each time.”", [HUND([40, 50, 60])])),
+    W("In this box we read a number line.", ["The line counts in 10s: 0, 10, 20 ...", "Follow the arrow down to a mark.", "Read the number: 70."], "This number line counts in 10s.",
+      "Frame: “The arrow is on ___.”", "Put a finger on the arrow. Go straight down.", "Writing 60 or 80. Response: “Go straight down from the arrow.”", [NL(0, 100, step=10, marks=[70])],
+      S(["Make a floor number line: 0, 10, 20 ... 100.", "Walk in 10s. Stop at 70."], ["Draw 7 sticks of 10.", "Count in 10s: 10, 20 ... 70."], "“Count in 10s to the arrow: 70.”", [NL(0, 100, step=10, marks=[70])])),
+])
