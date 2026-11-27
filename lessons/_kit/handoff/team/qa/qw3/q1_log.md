@@ -67,3 +67,17 @@
 - [tools] check A (double 4) loaded 1 group of 8 -> 2 groups of 4; exits had no tools -> equal groups 7 x 8, array 9 x 8
 - [support] support cards on 21 problems + 4 warm4_guides; tools preloaded (equal groups g x 8, array g rows of 8, bar model, 8 column, column 47 + 35)
 - result: audit 0 missing, check_layout 0 FAIL (5 + 1 pages); import OK
+
+## G2_Partition_the_whole
+- [repeat] Exit 1 "3 sevenths + ___ = 1" repeated I Do 3 (Mo and Dora, 3 sevenths) -> Exit 1 is 5 ninths + ___ = 1 (4 ninths); note and guide exit line updated
+- [support] support cards on 21 problems (notes are plain _gd strings: card appended) + 4 warm4_guides; tools preloaded (fraction bar with each denominator and shaded parts, part-whole with 1 as the whole, bar model 28 = 12 + 9 + ?, coins, pvchart 604, fraction lines 3 and 5)
+- [practice-level] warm-up checked (5 × 4, 80 dh, 604, compare unit fractions): no change
+- result: audit 0 missing, check_layout 0 FAIL (5 + 1 pages); import OK
+
+## G2_Represent_numbers_to_100
+- [unanswerable] You Do 7 asked "How many groups of 100?" with no place to answer -> second line is "___ tens = ___ group of 100" (a = 10 tens = 1 group of 100); note steps updated
+- [other] check order printed C, A, B (full-width check placed first) -> "count in 10s" check moved to A; guide check list reordered
+- [repeat] warm-up box 2 (count in 10s: 10, 20, 30) was the same task as the count-in-10s check -> warm-up box 2 is count in 2s (2, 4, 6, ___); rotate line and tier 2 hint updated
+- [tools] "rod" tool entries (key with no setup fields in TOOLS_SPEC) -> bundles with the problem's tens and ones
+- [support] support cards on 21 problems + 4 warm4_guides; tools preloaded (bundles tens / ones, T O pvchart with the number, number lines in 2s / 5s, ten frames, hundred square)
+- result: audit 0 missing, check_layout 0 FAIL (5 + 2 pages); import OK

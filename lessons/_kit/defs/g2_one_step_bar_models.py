@@ -30,7 +30,7 @@ L = dict(
     ],
     prereq=[
         dict(q=f'Find the part.<div class="vis">{bm(10, [6, "?"], W=220, h=40)}</div><p class="big">? = {SBOX}</p>', a="4", slide="The whole is 10. One part is 6. What is the other part?"),
-        dict(q=f'“How many altogether?”<p class="frame">{pick("add", "subtract")}</p>', a="add", slide="How many altogether? Add or subtract?"),
+        dict(q=f'Circle add or subtract. “How many altogether?”<p class="frame">{pick("add", "subtract")}</p>', a="add", slide="How many altogether? Add or subtract?"),
         dict(q=f'Find the missing number.<p class="big">35 + {SBOX} = 55</p>', a="20", slide="35 + ___ = 55"),
     ],
     intro=dict(
@@ -67,7 +67,7 @@ L = dict(
     youdo=[
         dict(stars=1, prompt="There are 34 cats and 25 dogs. How many animals altogether?", svg=bm("?", [34, 25], W=300),
              work=EQ(34, "+", 25, "?"), a="34 + 25 = ? · ? = 59"),
-        dict(stars=1, prompt="There are 56 pencils. 31 are used. How many are left? True or false: 56 − 31 = ? matches the story.", svg=bm(56, [31, "?"], W=300),
+        dict(stars=1, prompt="There are 56 pencils. 31 are used. Circle True or False: 56 − 31 = ? matches the story. Then find ?.", svg=bm(56, [31, "?"], W=300),
              work=TF + eqn("? = {B}"), a="True: 56 is the whole, 31 is a part, so subtract. 56 − 31 = ? · ? = 25"),
         dict(stars=1, prompt="23 boys and 14 girls are in a class. How many children? Fill in the bar.", svg=bm(None, [None, None], W=300),
              work=eqn("{B} + {B} = ?") + eqn("? = {B}"), a="Bar: ? on top, 23 and 14 below. 23 + 14 = ? · ? = 37"),
@@ -255,7 +255,7 @@ WARM4 = [
        "369", "3 hundreds, 6 tens, 9 ones = ___", "Place value", "last month"),
     Wm(wq("Count the money.", coins_svg([25, 25, 10, 5], grade="Grade 2"), None) + '<p class="frame">' + BOX + ' dirhams</p>',
        "65 dirhams", "Count the money: 25 dh, 25 dh, 10 dh, 5 dh. ___ dirhams", "Money", "last term"),
-    Wm('A pentagon has how many vertices?<p class="frame">' + BOX + ' vertices</p>', "5", "A pentagon has ___ vertices.", "Shapes", "last term"),
+    Wm('Write how many vertices a pentagon has.<p class="frame">' + BOX + ' vertices</p>', "5", "Write how many vertices a pentagon has. ___ vertices", "Shapes", "last term"),
 ]
 upgrade(L, {
     "prereq": [
@@ -323,3 +323,67 @@ upgrade(L, {
 _y = L["youdo"]
 L["youdo"] = [_y[0], _y[1], _y[2], _y[5], _y[3], _y[4], _y[6], _y[7]]
 finish(L)
+
+# the money We Do (Lee and the toy) before the birds, so the Extra Practice cap drops the birds (start unknown is
+# practised again in You Do 7 and Exit 2), not the only dirham problem
+L["wedo"][2], L["wedo"][3] = L["wedo"][3], L["wedo"][2]
+
+# ---------- 26 Nov: Visual / concrete support card on every problem; warm-up wording and tools ----------
+from lessons import _gd as _gdl
+def _sup(p, concrete, visual, say, tools, ideas=None):
+    s = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: s["ideas"] = ideas
+    p["guide"] = str(p.get("guide", "")) + _gdl(support=s)
+JOIN = lambda a, b: [f"Make a cube train of {a} and a cube train of {b} (rods and cubes).", "Join the trains: that is the whole.", "Count the rods, then the cubes."]
+TAKE = lambda w, a: [f"Make a cube train of {w} (the whole).", f"Break off {a}.", "Count the part that is left."]
+CMPC = lambda a, b: [f"Make cube trains of {a} and {b}.", "Line them up at one end.", "Count the extra cubes on the longer train."]
+for p, s in zip(L["prereq"] + L["ido"] + L["wedo"] + L["youdo"] + L["exit"], [
+    (["Put 10 counters on a ten frame.", "Cover 6 of them.", "Count the ones you can see: 4."], ["Draw the bar: 10 on top, 6 and ? below.", "10 − 6 = 4."], "“6 and 4 make 10.”", [PW(10, [6, "?"]), {"k": "tenframe", "count": 6}]),
+    (["Make 2 piles of counters.", "Push them together: altogether.", "Putting together is add."], ["Draw a bar with ? on top and 2 parts below."], "“Altogether: the whole is missing, so add.”", [PW("?", [3, 4])]),
+    (["Build 35 with rods and cubes.", "Add rods until you have 55.", "Count the rods you added: 2, so 20."], ["Number line from 35.", "Jump in 10s to 55: 2 jumps, 20."], "“35 and 20 make 55.”", [{"k": "numberline", "from": 30, "to": 60, "step": 5, "labels": "all", "jumps": [[35, 45, "+10"], [45, 55, "+10"]]}, {"k": "bundles", "tens": 3, "ones": 5}]),
+    (JOIN(24, 15), ["Draw the bar: ? on top, 24 and 15 below.", "Tens 30, ones 9: 39."], "“The whole is missing, so I add.”", [PW("?", [24, 15], "apples"), {"k": "bundles", "tens": 3, "ones": 9}]),
+    (TAKE(48, 23), ["Draw the bar: 48 on top, 23 and ?.", "48 − 23: tens 20, ones 5: 25."], "“A part is missing, so I subtract.”", [PW(48, [23, "?"], "balloons"), {"k": "bundles", "tens": 4, "ones": 8}]),
+    (CMPC(36, 52), ["Draw 2 bars: Sam 36, Ana 52.", "Mark the gap with ?.", "Count on from 36 to 52: 16."], "“How many more: the gap. Subtract.”", [CP("Sam", 36, "Ana", 52, "stickers"), NLJ(36, 52)]),
+    (JOIN(27, 18), ["Draw the bar: ? on top, 27 and 18.", "27 + 3 = 30, + 15 = 45."], "“More get on: the whole grows. Add.”", [PW("?", [27, 18], "children"), {"k": "numberline", "from": 20, "to": 50, "step": 1, "labels": "ends", "open": True, "jumps": [[27, 30, "+3"], [30, 45, "+15"]]}]),
+    (["Make a train of 30 cubes.", "Add cubes until it is 47.", "Count the cubes you added: 17."], ["Draw the bar: 47 on top, 30 and ?.", "Count on from 30 to 47: 17."], "“The change is a part. Subtract or count on.”", [PW(47, [30, "?"], "cards"), NLJ(30, 47)]),
+    (["Put 40 dh in play coins (25 + 10 + 5).", "Put the 65 dh price card beside it.", "Add coins to reach 65: 25 dh more."], ["Draw 2 bars: Lee 40, Toy 65.", "The gap is what Lee needs: 65 − 40 = 25."], "“The gap is what Lee still needs.”", [CP("Lee", 40, "Toy", 65, "dirhams"), {"k": "coins", "coins": [25, 10, 5], "price": "65 dh", "grade": "Grade 2"}]),
+    (["Put 25 counters (birds left) and 12 counters (flew away) on the table.", "Put them together: all the birds at first.", "Count: 37."], ["Draw the bar: ? on top, 12 and 25 below.", "12 + 25 = 37."], "“The start is the whole: add the parts.”", [PW("?", [12, 25], "birds")]),
+    (JOIN(34, 25), ["Draw the bar: ? on top, 34 and 25.", "Tens 50, ones 9: 59."], "“Altogether: add.”", [PW("?", [34, 25], "animals"), {"k": "bundles", "tens": 5, "ones": 9}]),
+    (TAKE(56, 31), ["Draw the bar: 56 on top, 31 and ?.", "56 − 31 = 25."], "“56 is the whole, 31 is a part: subtract. True.”", [PW(56, [31, "?"], "pencils")]),
+    (JOIN(23, 14), ["Draw the bar: ? on top, 23 and 14 below.", "23 + 14 = 37."], "“Boys and girls are parts. The class is the whole.”", [PW("?", [23, 14], "children")]),
+    (["Make a train of 38 cubes.", "Add cubes until it is 60.", "Count the cubes added: 22."], ["Draw the bar: 60 on top, 38 and ?.", "38 + ? = 60 and 60 − 38 = ? both fit."], "“One bar, two number sentences.”", [PW(60, [38, "?"], "cars"), NLJ(38, 60)]),
+    (TAKE(72, 35), ["Draw the bar: 72 on top, 35 and ?.", "72 − 35: 72 − 30 = 42, − 5 = 37."], "“Gives away: a part is missing. Subtract.”", [PW(72, [35, "?"], "marbles"), {"k": "numberline", "from": 30, "to": 80, "step": 1, "labels": "ends", "open": True, "jumps": [[72, 42, "−30"], [42, 37, "−5"]]}]),
+    (["Cut ribbons 45 cm and 28 cm (or cube trains).", "Line them up at one end.", "Measure the extra on the red ribbon: 17 cm."], ["Draw 2 bars: blue 28, red 45.", "Count on from 28 to 45: 17."], "“How much longer: the gap. Subtract.”", [CP("blue", 28, "red", 45, "cm"), {"k": "ruler", "unit": "cm", "length": 30, "start": 0, "end": 28}]),
+    (["Put out 48 dh (what Pia has now) and 26 dh (what Pia spent).", "Put them together: what Pia had at first.", "Count: 74 dh."], ["Draw the bar: ? on top, 26 and 48 below.", "26 + 48 = 74."], "“At first is the whole: add the parts.”", [PW("?", [26, 48], "dirhams"), {"k": "coins", "coins": [25, 25, 10, 10, 1, 1, 1, 1], "grade": "Grade 2"}]),
+    (["Make a train of 44 cubes for Kay.", "Make Tom's: 44 cubes and 19 more.", "Count Tom's: 63."], ["Draw 2 bars: Kay 44, Tom 44 and 19 more.", "44 + 19 = 63."], "“Tom has more: his bar is Kay's bar and 19 more. Add.”", [CP("Kay", 44, "Tom", "?", "books"), NLJ(44, 63)]),
+    (TAKE(63, 28), ["Draw the bar: 63 on top, 28 and ?.", "63 − 28: 63 − 30 = 33, + 2 = 35."], "“Sold: a part is missing. Subtract.”", [PW(63, [28, "?"], "fish")]),
+    (["Make a train of 61 cubes (now).", "Break off the 25 Mom bought.", "Count what is left: 36 at first."], ["Draw the bar: 61 on top, ? and 25.", "61 − 25 = 36."], "“61 is the whole now. The start is a part.”", [PW(61, ["?", 25], "apples")]),
+]):
+    _sup(p, *s)
+
+L["warm4_guides"] = [
+    _gdl(intro="In this box we find 3 × 5.", steps=["3 groups of 5.", "Count in 5s: 5, 10, 15.", "Write 15."],
+         point="3 × 5 means 3 groups of 5; counting in 5s 3 times gives 15.", ell="Frame: “3 groups of 5 is ___.”",
+         tier2="Show 3 hands of 5 fingers.", watch="Writing 8 (adds). Response: “3 groups of 5. Count in 5s.”",
+         tools=[{"k": "equalgroups", "groups": 3, "each": 5, "total": 15}],
+         support=dict(concrete=["Make 3 cups of 5 counters.", "Count in 5s: 15."], visual=["Draw a 3 by 5 array.", "Count in 5s down the rows."],
+                      say="“3 fives is 15.”", tools=[{"k": "array", "rows": 3, "cols": 5}])),
+    _gdl(intro="In this box we write 3 hundreds, 6 tens and 9 ones.", steps=["3 hundreds: 300.", "6 tens: 60.", "9 ones: 9. Write 369."],
+         point="Each digit sits in its place: 3 in hundreds, 6 in tens, 9 in ones makes 369.", ell="Frame: “3 hundreds, 6 tens, 9 ones is ___.”",
+         tier2="Build it with flats, rods and cubes.", watch="Writing 30069. Response: “One digit in each place.”",
+         tools=[{"k": "pvchart", "digits": 369}],
+         support=dict(concrete=["Lay out 3 flats, 6 rods, 9 cubes.", "Count: 100, 200, 300, 310 ... 360, 361 ... 369."], visual=["Draw a place value chart.", "Write 3, 6, 9 in Hundreds, Tens, Ones."],
+                      say="“300 and 60 and 9 is 369.”", tools=[{"k": "pvchart", "digits": 369}])),
+    _gdl(intro="In this box we count the money.", steps=["Start with the biggest coins: 25, 50.", "Count on 10: 60.", "Count on 5: 65 dirhams."],
+         point="Start with the biggest coin and count on, so we count less.", ell="Frame: “There are ___ dirhams.”",
+         tier2="Touch each coin as you count on.", watch="Writing 4 (counts coins). Response: “Count the dirhams, not the coins.”",
+         tools=[{"k": "coins", "coins": [25, 25, 10, 5], "grade": "Grade 2"}],
+         support=dict(concrete=["Lay out play coins: 25, 25, 10, 5 dh.", "Count on: 25, 50, 60, 65."], visual=["Number line 0 to 70.", "Jump 25, 25, 10, 5."],
+                      say="“65 dirhams.”", tools=[{"k": "coins", "coins": [25, 25, 10, 5], "grade": "Grade 2"}])),
+    _gdl(intro="In this box we write how many vertices a pentagon has.", steps=["Picture a pentagon: 5 sides.", "A vertex is a corner.", "5 corners: write 5."],
+         point="A pentagon has 5 sides, and 5 sides meet at 5 vertices.", ell="Frame: “A pentagon has ___ vertices.”",
+         tier2="Hold a pentagon shape and touch each corner.", watch="Writing 6. Response: “Touch and count each corner once.”",
+         tools=[{"k": "shapes2d", "shape": "pentagon", "show": ["vertices"]}],
+         support=dict(concrete=["Make a pentagon on a geoboard.", "Touch each corner peg: 5."], visual=["Draw a pentagon.", "Dot and number each corner."],
+                      say="“5 sides, 5 vertices.”", tools=[{"k": "shapes2d", "shape": "pentagon", "show": ["vertices"]}])),
+]

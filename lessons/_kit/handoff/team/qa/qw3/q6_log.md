@@ -47,3 +47,14 @@
 - [tools] youdo[2] (choose the unit), exit[0], exit[1] had no tools -> balance + grams dial; number line 1,000 to 2,000 in 100s + kg dial 1 kg 500 g; compare 900 and 1,000 + convert kg-g
 - [support] support cards on 20 problems + 4 warm4_guides; tools preloaded (kg / g dials at the problem's mass, number lines with the mark, share bars 1,000 ÷ 10 and ÷ 5)
 - practice level OK (5 × 4, 81 − 47, time, count in 100s). Answers and dial pointers recomputed: correct. No CCSS gaps. audit 0, check_layout 0 FAIL (5/5 + 2 Extra), nothing slides-only.
+
+## G2_Multiply_by_4
+- [omission] renderer left We Do 3 (Dora, 9 × 4 dirhams) and We Do 4 (pencils, 8 × 4 vs 29) on the slides only (Extra Practice full) -> took out You Do ★ 2 × 4 (same type as ★ 5 boxes of 4) and ★★ 4s number line (same as We Do 1); now every problem is on paper
+- [teacher-notes] You Do and exit Point only named the task ("Two groups of 4.", "Two × facts for 4 rows of 5.") -> why added to each (equal groups, doubling twice = × 2 × 2 = × 4, array both ways)
+- [support] support cards on 17 problems + 4 warm4_guides; tools preloaded (equal groups, arrays 4 × n with split, number lines in 4s, bar models, coins, octagon)
+- practice level OK (36 + 20, 612, 63 dh, sides). Answers all recomputed: correct. No CCSS gaps. audit 0, check_layout 0 FAIL (5/5 + 2 Extra).
+
+## G2_Partition_numbers_to_1000
+- [teacher-notes] check A to C, all 8 You Do and both exit Points only named the type ("★ Part-whole model.", "Partitions into values.") -> why added (place gives the value; 0 tens means no tens part; 500 + 3 + 8 is only 511)
+- [support] support cards on 20 problems + 4 warm4_guides; tools preloaded (pvchart and part-whole with each number's parts, clock 3:30, coins 25/10/5, tens jumps)
+- practice level OK (7 + 6, half past, 40 dh, 46 − 20). Pictures (blocks, charts) match the numbers; answers recomputed: correct. No CCSS gaps. audit 0, check_layout 0 FAIL (5/5 + 1 Extra), nothing slides-only.

@@ -65,3 +65,16 @@
 - [wording-sped-ell] You Do 2 two questions in one box ("How many are left? True or false: ...") -> "Circle True or False: 56 − 31 = ? matches the story. Then find ?."; Check B bare quote -> "Circle add or subtract. ..."; warm-up 4 "A pentagon has how many vertices?" -> "Write how many vertices a pentagon has."
 - [support] support cards on 19 problems + 4 warm4_guides; tools preloaded (part-whole and compare bars with each story's numbers, number lines, dh coins, ruler 28 cm)
 - [practice-level] warm-up (3 × 5, 369, 65 dh, pentagon) G1 level / non-operation; no change
+
+## G2_Reasoning_about_multiplication
+- [tools] no problem had a Tools row (0 of 20) -> pre-loaded tools on every problem: arrays with each problem's rows and columns (both sides of each compare), share bar models (15 ÷ 3 vs 15 ÷ 5 ...), multiplication chart columns, equal groups 5 × 4
+- [wording-sped-ell] Check A "What does 5 × 4 mean?" -> "Circle what 5 × 4 means."; Check B "Which shows this array?" -> "Circle the multiplication for this array."; You Do 6 -> "Circle which has more: a bowl or a plate."; You Do 7 adds "Circle Yes or No."; Exit 1 "How do you know?" -> "Explain how you know."
+- [omission] We Do 4 (3 × 8 > 8 × ___, draw it) is slides only (Extra Practice cap; already so before this review) -> not fixed: the same make-it-true skill stays in You Do 8 on the Extra Practice (Needs shared fix 1)
+- [support] support cards on 20 problems + 4 warm4_guides; tools preloaded
+- [practice-level] warm-up (9 + 6, 65 dh, 70 + 30, 73 − 28) G1 level; no change
+
+## G2_Roman_numerals_to_12
+- [wording-sped-ell] Check C "1 less than 10 is ___" had no command verb -> "Write the number. ..." (slide too)
+- [tools] Roman number track tools opened the same blank 1 to 12 track for every problem -> support tools put the marker on the problem's own numbers (2, 5, 10; 4, 6, 11; gaps 4 and 6 hidden) and the clock at each problem's time
+- [support] support cards on 20 problems + 4 warm4_guides; tools preloaded
+- [practice-level] warm-up (3 × 4, 85 dh, perimeter 5 cm by 3 cm, 56 + 37) G1 level or earlier-taught measure; no change

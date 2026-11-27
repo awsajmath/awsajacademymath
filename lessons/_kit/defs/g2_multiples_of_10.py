@@ -72,7 +72,7 @@ L = dict(
              work=eqn("42 × 10 = {B}") + eqn("10 × 35 = {B}") + eqn("{B} = 28 × 10"), a="420 · 350 · 280"),
         dict(stars=3, prompt="Fill in the missing numbers.", svg="",
              work=eqn("{B} × 10 = 230") + eqn("10 × {B} = 580"), a="23 · 58"),
-        dict(stars=3, prompt="Omar saves QR 10 each week. How many weeks to save QR 120?", svg="",
+        dict(stars=3, prompt="Omar saves 10 dh each week. How many weeks to save 120 dirhams?", svg="",
              work=eqn("10 × {B} = 120") + frame(f'{BOX} weeks'), a="10 × 12 = 120. 12 weeks"),
     ],
     exit=[
@@ -93,7 +93,7 @@ L["guide"] = {
 <h4>Key model</h4><p>Tens counters on ten frames, then a count-in-10s track and number line.</p>
 <h4>Avoid</h4><p>Teaching “just add a zero” with no meaning.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: time, shapes, mass, money.</p>""",
-    "Check": """<h4>Prerequisite check</h4><ul><li>Count in 10s.</li><li>1 ten = 10 ones.</li><li>7 tens = 70.</li></ul>
+    "Check": """<h4>Prerequisite check</h4><ul><li>7 tens = 70.</li><li>Count in 10s.</li><li>1 ten = 10 ones.</li></ul>
 <div class="dnm"><b>Gate:</b> if counting in 10s past 100 is not secure, stay on the track and number line. The whole lesson rests on “a multiple of 10 is a whole number of tens”.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>multiple of 10</b> = made of only tens, ends in 0</li><li><b>tens</b> = groups of 10</li><li><b>10 times</b> = 10 of them</li></ul>
 <h4>Teacher words</h4><ul><li>“What number is shown? How many tens?”</li><li>“Is it a multiple of 10? How do you know?”</li><li>“16 × 10: how many tens is that?”</li></ul>
@@ -211,12 +211,12 @@ for p, g in zip(L["youdo"], [
         tier2="Build 230 with tens counters on ten frames and count them.",
         watch="Writing 230 or 2300. Response: “What times 10 is 230? How many tens?”",
         reveals="Whether × 10 can be reversed."),
-    _gd(point="QR 120 is 12 tens: 12 weeks.",
-        steps="1. Each week is QR 10. 2. Count in tens to 120. 3. Count the weeks.",
+    _gd(point="120 dirhams is 12 tens: 12 weeks.",
+        steps="1. Each week is 10 dh. 2. Count in tens to 120. 3. Count the weeks.",
         tell="“Each 10 is one week. 120 is 12 tens.”",
         ell="Pre-teach “saves” and “week”. Frame: “It takes ___ weeks.”",
         tier2="Put one tens counter down for each week while counting 10, 20 … 120.",
-        watch="Answering QR 120. Response: “The question asks how many weeks.”",
+        watch="Answering 120 dirhams. Response: “The question asks how many weeks.”",
         reveals="Uses × 10 in a money story."),
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [
@@ -237,7 +237,7 @@ from defs._yb19 import upgrade, E, calc, Wm, wq, big  # noqa: E402
 
 WARM4 = [
     calc("63 + 20 =", "83", "Addition", "fluency"),
-    Wm(big("3 × 4 = {B}"), "12", "3 × 4 = ___", "Multiplication", "last week"),
+    Wm(big("2 × 6 = {B}"), "12", "2 × 6 = ___", "Multiplication", "last week"),
     Wm(big("An octagon has {B} vertices."), "8", "An octagon has ___ vertices.", "Shape", "last month"),
     Wm(big("Half past 7 is 7:{B}"), "30", "Half past 7 is 7:___", "Time", "last term"),
 ]
@@ -260,4 +260,104 @@ upgrade(L, {
               E("In this problem we find the missing number.", MC), E("In this problem Omar saves money each week.", NL(0, 120), MC)],
     "exit": [E("In this problem we use ten frames.", {"k": "bundles", "tens": 24, "ones": 0}), E("In this problem we circle multiples of 10.", HS)],
 }, WARM4, "In this lesson we will find multiples of 10. A multiple of 10 is made of only tens, so it ends in 0.",
-   "Use rods for 63 + 20; draw 3 groups of 4; trace an octagon and count; show half past 7 on a clock.")
+   "Use rods for 63 + 20; draw 6 groups of 2; trace an octagon and count; show half past 7 on a clock.")
+
+
+# ---------------------------------------------------------------- 26 Nov: support cards, warm-up guides (def-only)
+from lessons import _gd as _gd_s
+
+
+class _Gs(str):
+    pass
+
+
+def _S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _G(**kw):
+    g = _Gs(_gd_s(**kw)); g.kw = kw
+    return g
+
+
+def _add_support(L, cards):
+    for sec, lst in cards.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, s in zip(L[sec], lst):
+            g = p.get("guide")
+            kw = dict(getattr(g, "kw", None) or {})
+            if kw:
+                kw["support"] = s
+                p["guide"] = _G(**kw)
+            else:                                   # an older note string: add the card after it
+                assert g, (L["id"], sec, "no guide")
+                p["guide"] = str(g) + _gd_s(support=s)
+
+
+def _x10(n, extra=None):
+    """support card: n × 10 as n tens."""
+    h, t = divmod(n, 10)
+    fr = f"{h} full ten frame{'s' if h > 1 else ''} of tens counters ({h * 100})" if h else ""
+    return _S([f"Put {n} tens counters (or rods) on ten frames.", f"Count: {fr + ' and ' if fr else ''}{t} more tens ({t * 10}).", f"{n} tens is {n * 10}."],
+              [f"Draw {n} tens as sticks: ring each 10 sticks as 100.", f"Count the hundreds, then the tens: {n * 10}."],
+              f"“× 10 makes {n} into {n} tens. {n} tens is {n * 10}.”", [{"k": "bundles", "tens": n, "ones": 0}, MC], extra)
+
+
+def _cnt(a, b, step=10):
+    return _S([f"Lay rods in a line and count in tens from {a}.", "Say each number as you touch a rod."], [f"Draw a number line {a} to {b}. Jump 10 each time.", "Write a number at each jump."],
+              "“Each jump is 1 more ten.”", [NL(a, b), HS])
+
+
+def _mult(nums, yes):
+    return _S([f"Build each number with rods and cubes: {', '.join(map(str, nums))}.", "Only rods, no loose cubes? It is a multiple of 10."],
+              ["Ring the last digit of each number.", "A 0 at the end: a multiple of 10."], "“Only tens, so no ones left: it ends in 0.”",
+              [{"k": "hundred", "multiples": 10, "shade": yes}])
+
+
+L["warm4_guides"] = [
+    _G(intro="In this box we add 20 to 63.", steps=["20 is 2 tens.", "Count on 2 tens: 73, 83.", "Write 83."],
+       point="Adding tens changes only the tens digit: the 3 ones stay.", ell="Frame: “63 + 20 = ___.”", tier2="6 rods, 3 cubes, add 2 rods.",
+       watch="Writing 65 (adds 2 ones). Response: “20 is 2 tens.”", tools=[{"k": "bundles", "tens": 6, "ones": 3}],
+       support=_S(["Show 63: 6 rods, 3 cubes.", "Add 2 rods: 8 rods, 3 cubes.", "Read 83."], ["Draw a line 63 to 83.", "Jump +10, +10."], "“20 is 2 tens.”",
+                  [{"k": "bundles", "tens": 6, "ones": 3}, {"k": "numberline", "from": 60, "to": 90, "step": 1, "jumps": [[63, 73, "+10"], [73, 83, "+10"]]}])),
+    _G(intro="In this box we multiply 2 by 6.", steps=["6 groups of 2.", "Count in 2s: 2, 4, 6, 8, 10, 12.", "Write 12."],
+       point="2 × 6 is 6 groups of 2, so we count in 2s 6 times.", ell="Frame: “6 groups of 2 is ___.”", tier2="Counters in pairs.",
+       watch="Writing 8 (adds). Response: “× means groups of.”", tools=[{"k": "array", "rows": 6, "cols": 2}],
+       support=_S(["Make 6 pairs of cubes.", "Count in 2s: 12."], ["Draw 6 rows of 2 dots.", "Count each row: 2, 4 ... 12."], "“6 groups of 2 is 12.”",
+                  [{"k": "equalgroups", "groups": 6, "each": 2, "total": 12}, {"k": "array", "rows": 6, "cols": 2}])),
+    _G(intro="In this box we count the vertices of an octagon.", steps=["Find a vertex: where 2 sides meet.", "Count each vertex once: 8.", "Write 8."],
+       point="An octagon has 8 sides, and each side meets the next at a vertex, so 8 vertices.", ell="Frame: “An octagon has ___ vertices.”", tier2="A cut-out octagon.",
+       watch="Writing 6. Response: “Mark each vertex as you count.”", tools=[{"k": "shapes2d", "shape": "octagon", "show": ["vertices"]}],
+       support=_S(["Hold a paper octagon.", "Put a counter on each corner: 8 counters."], ["Draw an octagon. Dot each vertex.", "Count the dots: 8."], "“A vertex is where 2 sides meet.”",
+                  [{"k": "shapes2d", "shape": "octagon", "show": ["vertices"]}])),
+    _G(intro="In this box we write half past 7.", steps=["Half past: the long hand on 6.", "That is 30 minutes.", "Write 7:30."],
+       point="Half past means half an hour, 30 minutes, after 7.", ell="Frame: “Half past 7 is 7:___.”", tier2="A real clock.",
+       watch="Writing 7:6. Response: “Count the minutes in 5s to the 6.”", tools=[{"k": "clock", "time": "7:30"}],
+       support=_S(["Set a clock to 7 o’clock.", "Turn the long hand half way round, to 6.", "Count in 5s: 30 minutes."], ["Draw a clock. Shade half of it.", "Write 7:30."],
+                  "“Half an hour is 30 minutes.”", [{"k": "clock", "time": "7:30"}])),
+]
+
+_add_support(L, {
+    "prereq": [_cnt(0, 50),
+               _S(["Lay 10 cubes next to a rod.", "Count the cubes: 10."], ["Draw a rod split into 10 squares.", "Count them."], "“1 ten is 10 ones.”", [{"k": "bundles", "tens": 1, "ones": 0}]),
+               _S(["Put 7 tens counters on a ten frame.", "Count in tens: 10, 20 ... 70."], ["Draw 7 sticks.", "Count in tens."], "“7 tens is 70.”", [{"k": "bundles", "tens": 7, "ones": 0}])],
+    "ido": [_S(["Fill 3 cups with 10 cubes each.", "Count the cups in tens: 10, 20, 30."], ["Draw 3 boxes of 10 dots.", "Write 10, 20, 30 under them."], "“Each box is 1 ten.”",
+               [{"k": "equalgroups", "groups": 3, "each": 10, "item": "eggs"}]),
+            _x10(16), _mult([1, 30, 501, 200, 89, 90], [30, 90])],
+    "wedo": [_cnt(50, 110), _cnt(90, 150), _x10(18),
+             _S(["Take 40 pencils (or straws).", "Make bundles of 10: 4 bundles."], ["Draw 40 as 4 sticks of 10.", "Count the sticks: 4."], "“40 is 4 tens, so 4 packs.”",
+                [{"k": "equalgroups", "groups": 4, "each": 10, "item": "pencils"}, {"k": "bundles", "tens": 4, "ones": 0}])],
+    "youdo": [_cnt(200, 260),
+              _S(["Lay 6 coins of 10 dh.", "Count in tens: 10, 20 ... 60."], ["Draw a line 0 to 60. Jump 10 six times."], "“6 tens is 60.”", [{"k": "coins", "coins": [10, 10, 10, 10, 10, 10]}]),
+              _mult([50, 65, 700, 120, 243, 510, 91, 302], [50, 120]), _x10(27), _cnt(300, 400),
+              _x10(42, "Then 35 tens (350) and 28 tens (280) the same way."),
+              _S(["Put 230 as tens counters: count them in tens.", "There are 23 tens."], ["Draw 230 as 2 hundreds and 3 tens.", "2 hundreds are 20 tens. 20 + 3 = 23 tens."],
+                 "“230 is 23 tens, so 23 × 10 = 230.”", [{"k": "bundles", "tens": 23, "ones": 0}, MC]),
+              _S(["Put down 1 tens counter for each week.", "Count in tens to 120: 12 counters."], ["Draw a line 0 to 120. Jump 10 each week.", "Count the jumps: 12."],
+                 "“Each week is 1 ten. 120 is 12 tens.”", [NL(0, 120), {"k": "coins", "coins": [10] * 12}])],
+    "exit": [_x10(24), _mult([70, 55, 300, 806], [70])],
+})
+# the sheet places the full-width check first: keep the letters in order (A = 7 tens)
+L["prereq"].insert(0, L["prereq"].pop(2))
