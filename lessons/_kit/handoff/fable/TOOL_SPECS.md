@@ -2095,3 +2095,9 @@ These are follow-ups for whoever next edits `tools_catalog.py`. This document ch
    Add them to the catalogue and to `TOOLS_SPEC.md` when the tools are built.
 4. **Aliases.** When `base10` and `fractionstrips` are built, keep `rod`, `cube`, `flat` and `fractionbar` as keys that open the new tool, so every existing def keeps working.
 5. **Real counts.** Rerun `python3 best_tools_report.py` after the best-tools wave (`BESTTOOLS.md`), and reorder ranks 11 to 31 by the real counts.
+
+## Tim's decisions (27 Nov)
+1. Ink drawn over a tool belongs to the tool: it moves with it, stays when the tool is reopened, and clears with the tool's Reset or Close.
+2. English only: no Arabic speech or labels in the tools.
+3. Percent grid is a "percent" mode of the existing decimal grid (toggle tenths / hundredths / percent at the top), not a separate tool.
+4. Build order confirmed as listed: base10, fractionstrips, countmat (model tools), then areamodel, barbuilder, paperfold, doublenumberline, partmat, storymat, arrowcards, then the rest.
