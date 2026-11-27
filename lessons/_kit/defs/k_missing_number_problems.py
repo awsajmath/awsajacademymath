@@ -347,3 +347,70 @@ L["warm4_guides"] = [
         support=S(["Lay 10 bundles of 10 straws in a line.", "Count in 10s to the 9th bundle: 90."], ["Draw a line with 10 jumps of 10.", "Write 10, 20, 30 … under the jumps to 90."],
                   "“9 jumps of 10 is 90.”", [{"k": "numberline", "from": 0, "to": 100, "step": 10, "labels": "all", "marks": [90]}, {"k": "bundles", "tens": 9, "ones": 0}])),
 ]
+
+# ---------- best tools (27 Nov; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------
+# The missing number is a missing part (or whole) of a part-whole: the part-whole model (or the page's number line) first,
+# then the story acted out (planned storymat) or the counters with one part hidden under a cup (planned partmat), then the
+# ten frame / number line view of counting on to the whole. Warm-ups: their own skill.
+from lessons import set_best, set_support_tools  # noqa: E402
+PW = lambda w, a, b, ans: {"k": "partwhole", "whole": w, "parts": [a, b], "answer": ans}
+PM = lambda w, a, b, **k: {x: y for x, y in dict({"k": "partmat", "whole": w, "parts": [a, b], "start": "whole", "hide": "part"}, **k).items() if y is not None}
+ST = lambda scene, item, start, action, ans: {"k": "storymat", "scene": scene, "item": item, "start": start, "change": "?", "action": action, "show": "sentence", "answer": ans}
+NLon = lambda a, b: {"k": "numberline", "from": 0, "to": 10, "step": 1, "labels": "all", "marks": [a], "jumps": [[i, i + 1, ""] for i in range(a, b)]}
+NLbk = lambda a, b: {"k": "numberline", "from": 0, "to": 10, "step": 1, "labels": "all", "marks": [a], "jumps": [[i, i - 1, ""] for i in range(a, b, -1)]}
+TF = lambda a, b=None: dict({"k": "tenframe", "count": a}, **({"count2": b} if b else {}))
+EB = lambda left, right, ans: dict({"k": "equationbalance", "left": left, "right": right, "show": "cubes"}, **({"answer": ans} if ans is not None else {}))
+set_best(L, {
+    "warm": [
+        [{"k": "tenframe", "count": 8}, {"k": "countmat", "n": 8, "kind": "cube", "layout": "line"}, {"k": "fingers", "n": 8}],
+        [{"k": "unitmeasure", "mode": "length", "items": [{"name": "top line", "len": 9, "color": "red"}, {"name": "bottom line", "len": 5, "color": "blue"}], "unit": "cubes"}, {"k": "matchline", "a": 9, "b": 5, "mode": "lengths"}],
+        [{"k": "hundred", "multiples": 10, "shade": [40, 50, 60], "hide": [70]}, {"k": "bundles", "tens": 7, "ones": 0}, {"k": "numberline", "from": 0, "to": 100, "step": 10, "marks": [40, 50, 60, {"at": 70, "show": "?", "answer": 70}]}],
+        [{"k": "numberline", "from": 0, "to": 100, "step": 10, "labels": "ends", "marks": [{"at": 90, "show": "?", "answer": 90}]}, {"k": "bundles", "tens": 9, "ones": 0}, {"k": "hundred", "multiples": 10}],
+    ],
+    "prereq": [
+        [{"k": "numbertrack", "from": 4, "to": 7, "marker": 6, "hide": [5]}, {"k": "cube", "n": 6}, TF(6)],
+        [PW("?", 4, 2, 6), TF(4, 2), {"k": "counters", "n": 6}],
+        [PW("?", 3, 4, 7), PM(7, 3, 4, start="parts", hide=None), TF(3, 4)],
+    ],
+    "ido": [
+        [PW(8, 6, "?", 2), ST("tree", "bird", 8, "leave", 2), PM(8, 6, 2)],
+        [NLon(3, 9), PW(9, 3, "?", 6), TF(3, 6)],
+    ],
+    "wedo": [
+        [PW(8, 3, "?", 5), ST("pond", "frog", 3, "join", 5), TF(3, 5)],
+        [PW(9, "?", 5, 4), PM(9, 4, 5), EB("? + 5", "9", 4)],
+        [PW(9, 5, "?", 4), EB("5 + 14", "9", None), TF(5, 4)],
+        [PW(8, "?", 3, 5), PM(8, 5, 3), NLbk(8, 5)],
+    ],
+    "youdo": [
+        [PW(5, 3, "?", 2), PM(5, 3, 2), {"k": "fingers", "n": 5}],
+        [PW(6, 4, "?", 2), ST("plate", "apple", 6, "leave", 2), PM(6, 4, 2)],
+        [NLon(4, 10), TF(4), PW(10, 4, "?", 6)],
+        [NLbk(7, 5), PW("?", 2, 5, 7), EB("? − 2", "5", 7)],
+        [PW(10, "?", 8, 2), TF(8), {"k": "fingers", "n": 10}],
+    ],
+    "exit": [
+        [NLon(2, 9), PW(9, 2, "?", 7), TF(2, 7)],
+        [PW(9, 7, "?", 2), ST("tree", "bird", 9, "leave", 2), {"k": "counters", "n": 9}],
+    ],
+})
+P2 = lambda w, a, b: {"k": "partwhole", "whole": w, "parts": [a, b]}
+set_support_tools(L, {
+    "warm": [
+        ({"k": "counters", "n": 8, "rows": 8}, {"k": "dotcards", "n": 8, "layout": "line"}),
+        ({"k": "matchline", "a": 9, "b": 5, "mode": "lengths"}, {"k": "unitmeasure", "mode": "length", "items": [{"name": "top line", "len": 9, "color": "red"}, {"name": "bottom line", "len": 5, "color": "blue"}], "unit": "cubes", "units": True}),
+        ({"k": "bundles", "tens": 7, "ones": 0}, {"k": "hundred", "multiples": 10, "shade": [40, 50, 60]}),
+        ({"k": "bundles", "tens": 9, "ones": 0}, {"k": "numberline", "from": 0, "to": 100, "step": 10, "labels": "all", "marks": [90]}),
+    ],
+    "prereq": [({"k": "cube", "n": 6}, {"k": "numbertrack", "from": 4, "to": 7, "marker": 6}),
+               (PM(6, 4, 2, start="parts", hide=None), {"k": "dotcards", "n": 6, "layout": "line", "parts": [4, 2]}),
+               (PM(7, 3, 4, start="parts", hide=None), P2(7, 3, 4))],
+    "ido": [(ST("tree", "bird", 8, "leave", 2), P2(8, 6, 2)), ({"k": "numbertrack", "from": 0, "to": 10, "marker": 3}, NLon(3, 9))],
+    "wedo": [(ST("pond", "frog", 3, "join", 5), TF(3, 5)), (PM(9, 4, 5), P2(9, 4, 5)), (PM(9, 5, 4), {"k": "dotcards", "n": 9, "layout": "line", "parts": [5, 4]}),
+             (PM(8, 5, 3), {"k": "dotcards", "n": 8, "layout": "line", "parts": [5, 3]})],
+    "youdo": [(PM(5, 3, 2), P2(5, 3, 2)), (ST("plate", "apple", 6, "leave", 2), {"k": "dotcards", "n": 6, "layout": "line", "parts": [4, 2]}),
+              ({"k": "numbertrack", "from": 0, "to": 10, "marker": 4}, NLon(4, 10)),
+              (PM(7, 2, 5, start="parts", hide=None), {"k": "dotcards", "n": 7, "layout": "line", "parts": [2, 5]}),
+              (TF(8), TF(8))],
+    "exit": [({"k": "numbertrack", "from": 0, "to": 10, "marker": 2}, NLon(2, 9)), (ST("tree", "bird", 9, "leave", 2), {"k": "dotcards", "n": 9, "layout": "line", "parts": [7, 2]})],
+})

@@ -251,3 +251,69 @@ L["warm4_guides"] = [
        "Frame: “5 and 3 make 8.”", "Use 5 red and 3 yellow counters.", "Writing 53. Response: “Put them together and count.”", [{"k": "tenframe", "count": 8}],
        S(["Put 5 red and 3 yellow counters on a ten frame.", "Count all: 8."], ["Draw 5 dots and 3 dots.", "Count on from 5: 6, 7, 8."], "“5 and 3 make 8.”", [{"k": "partwhole", "whole": "?", "parts": [5, 3], "answer": 8}])),
 ]
+
+# ---------- best tools (27 Nov; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------
+# Capacity as "how many full cups fill it": pouring full cups and counting each pour (planned pourfill) is the structure;
+# the measuring jug read in cups is the built picture of the same fill; the cups themselves (picture counters) are the
+# count. Tiny's half cups: the half-full non-example. "2 jugs?": equal groups of cups. Warm-ups: their own skill.
+from lessons import set_best, set_support_tools  # noqa: E402
+PF = lambda cont, n, **k: dict({"k": "pourfill", "container": cont, "cups": n, "unit": "cup", "answer": n}, **k)
+JC = lambda n: {"k": "jug", "value": n, "max": max(8, n), "step": 1, "unit": "cups"}
+CUPS = lambda n: {"k": "objects", "kind": "cup", "n": n}
+HALF = lambda cont, n: {"k": "pourfill", "container": cont, "cups": n, "unit": "cup", "half": True}
+EGC = lambda g, e: {"k": "equalgroups", "groups": g, "each": e, "total": "?", "answer": g * e, "item": "cups"}
+set_best(L, {
+    "warm": [
+        [{"k": "countmat", "n": 6, "kind": "apple", "layout": "line"}, {"k": "objects", "kind": "apple", "n": 6}, {"k": "tenframe", "count": 6}],
+        [{"k": "scale", "mode": "balance", "left": ["apple"], "right": ["cube", "cube", "cube"]}, {"k": "cube", "n": 3}],
+        [{"k": "numbertrack", "from": 15, "to": 20, "hide": [20], "marker": 19}, {"k": "tenframe", "count": 19, "frames": 2}, {"k": "numcards", "from": 15, "to": 20, "hide": [20]}],
+        [{"k": "tenframe", "count": 5, "count2": 3}, {"k": "partwhole", "whole": "?", "parts": [5, 3], "answer": 8}, {"k": "fingers", "n": 8}],
+    ],
+    "prereq": [
+        [{"k": "jug", "scale": False, "jugs": [1.0, 0.35]}, PF("glass", 1)],
+        [{"k": "countmat", "n": 5, "kind": "cup", "layout": "line"}, CUPS(5), {"k": "dotcards", "n": 5, "layout": "dice"}],
+        [{"k": "jug", "scale": False, "jugs": [0.9, 0.3]}, PF("bucket", 8, compare={"container": "cup", "cups": 1})],
+    ],
+    "ido": [[PF("jug", 4), JC(4), CUPS(4)], [PF("bucket", 6), JC(6), CUPS(6)]],
+    "wedo": [
+        [PF("bottle", 3), JC(3), CUPS(3)],
+        [HALF("jug", 3), {"k": "jug", "scale": False, "jugs": [1.0, 0.5]}, CUPS(3)],
+        [EGC(2, 4), PF("jug", 4, repeat=2), {"k": "cube", "towers": [4, 4]}],
+        [PF("jug", 4, compare={"container": "bottle", "cups": 2}), {"k": "cube", "towers": [4, 2]}, {"k": "compare", "a": 4, "b": 2}],
+    ],
+    "youdo": [
+        [PF("pot", 5), JC(5), CUPS(5)],
+        [PF("glass", 2), JC(2), CUPS(2)],
+        [PF("bucket", 7), JC(7), CUPS(7)],
+        [HALF("bottle", 6), {"k": "jug", "scale": False, "jugs": [1.0, 0.55]}, CUPS(6)],
+        [EGC(2, 3), PF("bottle", 3, repeat=2), {"k": "cube", "towers": [3, 3]}],
+        [PF("tank", 9, compare={"container": "bucket", "cups": 4}), {"k": "cube", "towers": [9, 4]}, {"k": "compare", "a": 9, "b": 4}],
+        [{"k": "jug", "scale": False, "jugs": [1.0, 0.55]}, HALF("jug", 3), {"k": "sorter", "items": ["full", "half", "full"], "groups": ["full", "not full"]}],
+        [EGC(3, 5), {"k": "numberline", "from": 0, "to": 15, "step": 5, "jumps": [[0, 5, "+5"], [5, 10, "+5"], [10, 15, "+5"]]}, PF("jug", 5, repeat=3)],
+    ],
+    "exit": [
+        [EGC(2, 2), PF("glass", 2, repeat=2), {"k": "cube", "towers": [2, 2]}],
+        [HALF("bucket", 4), {"k": "jug", "scale": False, "jugs": [1.0, 0.5]}],
+    ],
+})
+set_support_tools(L, {
+    "warm": [
+        ({"k": "counters", "n": 6, "rows": 3}, {"k": "countmat", "n": 6, "kind": "apple", "layout": "line"}),
+        ({"k": "scale", "mode": "balance", "left": ["apple"], "right": ["cube", "cube", "cube"]}, {"k": "cube", "n": 3}),
+        ({"k": "tenframe", "count": 19, "frames": 2}, {"k": "numbertrack", "from": 17, "to": 20, "marker": 19}),
+        ({"k": "tenframe", "count": 5, "count2": 3}, {"k": "dotcards", "n": 8, "layout": "line", "parts": [5, 3]}),
+    ],
+    "prereq": [(PF("glass", 1), {"k": "jug", "scale": False, "jugs": [1.0, 0.35]}),
+               (CUPS(5), {"k": "countmat", "n": 5, "kind": "cup", "layout": "line"}),
+               (PF("bucket", 8, compare={"container": "cup", "cups": 1}), {"k": "jug", "scale": False, "jugs": [0.9, 0.3]})],
+    "ido": [(PF("jug", 4), JC(4)), (PF("bucket", 6), JC(6))],
+    "wedo": [(PF("bottle", 3), JC(3)), (HALF("jug", 3), {"k": "jug", "scale": False, "jugs": [1.0, 0.5]}),
+             (PF("jug", 4, repeat=2), EGC(2, 4)), ({"k": "cube", "towers": [4, 2]}, {"k": "matchline", "a": 4, "b": 2, "kind_a": "cup", "kind_b": "cup", "spread": "even"})],
+    "youdo": [(PF("pot", 5), JC(5)), (PF("glass", 2), JC(2)), (PF("bucket", 7), JC(7)),
+              (HALF("bottle", 6), {"k": "jug", "scale": False, "jugs": [1.0, 0.55]}),
+              (PF("bottle", 3, repeat=2), EGC(2, 3)),
+              ({"k": "cube", "towers": [9, 4]}, {"k": "matchline", "a": 9, "b": 4, "kind_a": "cup", "kind_b": "cup", "spread": "even"}),
+              (HALF("jug", 3), {"k": "jug", "scale": False, "jugs": [1.0, 0.55]}),
+              (PF("jug", 5, repeat=3), EGC(3, 5))],
+    "exit": [(PF("glass", 2, repeat=2), EGC(2, 2)), (HALF("bucket", 4), {"k": "jug", "scale": False, "jugs": [1.0, 0.5]})],
+})
