@@ -252,3 +252,85 @@ L["warm4_guides"] = [
                  "“+ 6 each time: 18 + 6 = 24.”", "Count on 6 fingers from 18.", [NL_T(0, 24, 6, jumps=[[18, 24, "+6"]])])),
 ]
 for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g
+
+# ---------- best tools (G3 best-tools wave, 27 Nov; handoff/team/BESTTOOLS.md) ----------
+# Each problem's 2-3 best tools, best first, pre-loaded with its own numbers (rank 1 = the model that shows the
+# problem's structure; planned tools show as coming soon, at least one built tool in every row), then the Visual /
+# concrete support card's (concrete_tool, visual_tool). Called last, after any no_slash / post-processing.
+from lessons import set_best, set_support_tools  # noqa: E402
+set_best(L, {
+    "warm": [
+        [{"k": "array", "rows": 6, "cols": 5, "showTotal": True}, {"k": "countingstick", "step": 5, "ask": [6]}, {"k": "multchart", "col": 5, "hit": [6, 5]}],
+        [{"k": "base10", "a": 80, "op": "show", "cols": ["T", "O"]}, {"k": "bundles", "tens": 8, "ones": 0}, {"k": "countingstick", "step": 10}],
+        [{"k": "coins", "coins": [50, 25], "bills": [1], "total": False}, {"k": "numberline", "from": 0, "to": 180, "step": 10, "labels": "ends", "jumps": [[0, 100, "+100"], [100, 150, "+50"], [150, 175, "+25"]], "label": "dh"}, {"k": "doublenumberline", "top": {"from": 0, "to": 2, "step": 1, "label": "QR"}, "bottom": {"from": 0, "to": 200, "step": 100, "label": "dh"}, "pairs": [["QR 1 and 75 dh", "?"]], "answers": [175]}],
+        [{"k": "array", "rows": 4, "cols": 6, "showTotal": True}, {"k": "countingstick", "step": 6, "ask": [4]}, {"k": "multchart", "col": 6, "hit": [4, 6]}],
+    ],
+    "prereq": [
+        [{"k": "countingstick", "step": 10}, {"k": "numberline", "from": 0, "to": 100, "step": 10}, {"k": "hundred", "end": 100, "multiples": 10}],
+        [{"k": "array", "rows": 3, "cols": 9, "showTotal": True}, {"k": "countingstick", "step": 9}, {"k": "multchart", "col": 9}],
+        [{"k": "barmodel", "mode": "group", "total": 27, "each": 9, "groups": "?", "answer": 3}, {"k": "array", "rows": 3, "cols": 9, "showTotal": True}, {"k": "sharemat", "total": 27, "each": 9, "mode": "group", "answer": 3}],
+    ],
+    "ido": [
+        [{"k": "countingstick", "step": 9}, {"k": "hundred", "multiples": 9}, {"k": "numberline", "from": 0, "to": 54, "step": 9}],
+        [{"k": "array", "rows": 4, "cols": 10, "split": 9, "showTotal": True}, {"k": "countingstick", "step": 9}, {"k": "multchart", "col": 9}],
+        [{"k": "array", "rows": 2, "cols": 9, "showTotal": True}, {"k": "countingstick", "step": 9, "ask": [2]}, {"k": "multchart", "col": 9, "hit": [2, 9]}],
+    ],
+    "wedo": [
+        [{"k": "countingstick", "step": 9}, {"k": "numberline", "from": 0, "to": 90, "step": 9}, {"k": "hundred", "end": 100, "multiples": 9}],
+        [{"k": "array", "rows": 7, "cols": 10, "split": 9, "showTotal": True}, {"k": "countingstick", "step": 9}, {"k": "multchart", "col": 9}],
+        [{"k": "array", "rows": 3, "cols": 12, "showTotal": True}, {"k": "countingstick", "step": 3}, {"k": "multchart", "col": 3}],
+        [{"k": "countingstick", "step": 9}, {"k": "hundred", "multiples": 9}],
+    ],
+    "youdo": [
+        [{"k": "array", "rows": 5, "cols": 10, "split": 9, "showTotal": True}, {"k": "countingstick", "step": 9}, {"k": "multchart", "col": 9}],
+        [{"k": "array", "rows": 9, "cols": 2, "showTotal": True}, {"k": "countingstick", "step": 9}, {"k": "multchart", "col": 9}],
+        [{"k": "countingstick", "step": 9}, {"k": "numberline", "from": 0, "to": 63, "step": 9}, {"k": "hundred", "end": 100, "multiples": 9}],
+        [{"k": "array", "rows": 6, "cols": 10, "split": 9, "showTotal": True}, {"k": "countingstick", "step": 9}, {"k": "multchart", "col": 9}],
+        [{"k": "array", "rows": 9, "cols": 9, "showTotal": True}, {"k": "countingstick", "step": 9}, {"k": "multchart", "col": 9}],
+        [{"k": "array", "rows": 6, "cols": 10, "split": 9, "showTotal": True}, {"k": "countingstick", "step": 9}, {"k": "multchart", "col": 9}],
+        [{"k": "equalgroups", "groups": 6, "each": 9, "total": 54}, {"k": "array", "rows": 6, "cols": 9, "showTotal": True}, {"k": "countingstick", "step": 9}],
+        [{"k": "equalgroups", "groups": 9, "each": 5, "total": 45}, {"k": "array", "rows": 10, "cols": 5, "split": 5, "showTotal": True}, {"k": "countingstick", "step": 5}],
+    ],
+    "exit": [
+        [{"k": "array", "rows": 8, "cols": 9, "showTotal": True}, {"k": "countingstick", "step": 9, "ask": [8]}, {"k": "multchart", "col": 9, "hit": [8, 9]}],
+        [{"k": "equalgroups", "groups": 3, "each": 9, "total": 27}, {"k": "array", "rows": 3, "cols": 10, "split": 9, "showTotal": True}, {"k": "countingstick", "step": 9}],
+    ],
+})
+set_support_tools(L, {
+    "warm": [
+        ({"k": "equalgroups", "groups": 6, "each": 5, "total": 30}, {"k": "array", "rows": 6, "cols": 5, "showTotal": True}),
+        ({"k": "bundles", "tens": 8, "ones": 0}, {"k": "base10", "a": 80, "op": "show", "cols": ["T", "O"]}),
+        ({"k": "coins", "coins": [50, 25], "bills": [1], "total": False}, {"k": "numberline", "from": 0, "to": 180, "step": 10, "labels": "ends", "jumps": [[0, 100, "+100"], [100, 150, "+50"], [150, 175, "+25"]], "label": "dh"}),
+        ({"k": "equalgroups", "groups": 4, "each": 6, "total": "?", "answer": 24}, {"k": "numberline", "from": 0, "to": 24, "step": 6}),
+    ],
+    "prereq": [
+        ({"k": "equalgroups", "groups": 4, "each": 10, "total": 40}, {"k": "countingstick", "step": 10}),
+        ({"k": "equalgroups", "groups": 3, "each": 9, "total": 27}, {"k": "array", "rows": 3, "cols": 9, "showTotal": True}),
+        ({"k": "equalgroups", "groups": 3, "each": 9, "total": 27}, {"k": "equalgroups", "groups": 3, "each": 9, "total": 27}),
+    ],
+    "ido": [
+        ({"k": "hundred", "multiples": 9}, {"k": "numberline", "from": 0, "to": 54, "step": 9}),
+        ({"k": "array", "rows": 4, "cols": 10, "split": 9, "showTotal": True}, {"k": "array", "rows": 4, "cols": 10, "split": 9, "showTotal": True}),
+        ({"k": "equalgroups", "groups": 2, "each": 9, "total": "?", "answer": 18}, {"k": "array", "rows": 2, "cols": 9, "showTotal": True}),
+    ],
+    "wedo": [
+        ({"k": "numberline", "from": 0, "to": 63, "step": 9, "jumps": [[27, 36, "+9"], [45, 54, "+9"]]}, {"k": "numberline", "from": 0, "to": 90, "step": 9}),
+        ({"k": "equalgroups", "groups": 7, "each": 10, "total": "?", "answer": 70}, {"k": "array", "rows": 7, "cols": 10, "split": 9, "showTotal": True}),
+        ({"k": "equalgroups", "groups": 3, "each": 12, "total": "?", "answer": 36}, {"k": "barmodel", "mode": "equal", "groups": 3, "each": 12, "total": "?", "answer": 36}),
+        ({"k": "hundred", "multiples": 9}, {"k": "countingstick", "step": 9}),
+    ],
+    "youdo": [
+        ({"k": "equalgroups", "groups": 5, "each": 10, "total": "?", "answer": 50}, {"k": "array", "rows": 5, "cols": 10, "split": 9, "showTotal": True}),
+        ({"k": "equalgroups", "groups": 9, "each": 2, "total": 18}, {"k": "barmodel", "mode": "share", "total": 18, "groups": 9, "each": 2}),
+        ({"k": "numberline", "from": 0, "to": 54, "step": 9, "jumps": [[0, 9, "+9"], [27, 36, "+9"], [45, 54, "+9"]]}, {"k": "numberline", "from": 0, "to": 63, "step": 9}),
+        ({"k": "array", "rows": 6, "cols": 10, "split": 9, "showTotal": True}, {"k": "array", "rows": 6, "cols": 10, "split": 9, "showTotal": True}),
+        ({"k": "equalgroups", "groups": 8, "each": 9, "total": 72}, {"k": "array", "rows": 9, "cols": 9, "showTotal": True}),
+        ({"k": "equalgroups", "groups": 6, "each": 10, "total": "?", "answer": 60}, {"k": "array", "rows": 6, "cols": 10, "split": 9, "showTotal": True}),
+        ({"k": "equalgroups", "groups": 6, "each": 9, "total": 54}, {"k": "barmodel", "mode": "group", "total": 54, "groups": 6, "each": 9}),
+        ({"k": "equalgroups", "groups": 9, "each": 5, "total": 45}, {"k": "array", "rows": 10, "cols": 5, "split": 5, "showTotal": True}),
+    ],
+    "exit": [
+        ({"k": "equalgroups", "groups": 4, "each": 9, "total": 36}, {"k": "array", "rows": 8, "cols": 9, "showTotal": True}),
+        ({"k": "array", "rows": 3, "cols": 10, "split": 9, "showTotal": True}, {"k": "array", "rows": 3, "cols": 10, "split": 9, "showTotal": True}),
+    ],
+})

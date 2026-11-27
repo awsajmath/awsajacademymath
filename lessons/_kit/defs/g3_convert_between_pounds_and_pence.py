@@ -257,3 +257,85 @@ done(L, warm=[
     ],
     "exit": [r2d(3, 65), d2r(458)],
 })
+
+# ---------- best tools (G3 best-tools wave, 27 Nov; handoff/team/BESTTOOLS.md) ----------
+# Each problem's 2-3 best tools, best first, pre-loaded with its own numbers (rank 1 = the model that shows the
+# problem's structure; planned tools show as coming soon, at least one built tool in every row), then the Visual /
+# concrete support card's (concrete_tool, visual_tool). Called last, after any no_slash / post-processing.
+from lessons import set_best, set_support_tools  # noqa: E402
+set_best(L, {
+    "warm": [
+        [{"k": "array", "rows": 9, "cols": 6, "showTotal": True}, {"k": "countingstick", "step": 6, "ask": [9]}, {"k": "multchart", "col": 6, "hit": [9, 6]}],
+        [{"k": "clock", "time": "7:45"}, {"k": "numberline", "from": 0, "to": 60, "step": 5, "labels": "all", "marks": [{"at": 45, "show": "?", "answer": 45}], "label": "Minutes past the hour"}, {"k": "countingstick", "step": 5, "ask": [9]}],
+        [{"k": "numberline", "from": 60, "to": 70, "step": 1, "labels": "ends", "marks": [68]}, {"k": "zoomline", "n": 68, "from": 60, "to": 70, "showHalf": True}, {"k": "pvchart", "cols": ["T", "O"], "digits": 68}],
+        [{"k": "base10", "a": 435, "b": 287, "op": "+", "cols": ["H", "T", "O"]}, {"k": "column", "op": "+", "a": 435, "b": 287, "mode": "steps"}, {"k": "pvchart", "digits": 722}],
+    ],
+    "prereq": [
+        [{"k": "pvchart", "digits": 522}, {"k": "partwhole", "whole": 522, "parts": [500, "?"]}, {"k": "base10", "a": 522, "op": "show", "cols": ["H", "T", "O"]}],
+        [{"k": "pvchart", "digits": 300}, {"k": "base10", "a": 300, "op": "show", "cols": ["H", "T", "O"]}, {"k": "arrowcards", "n": 300, "split": True}],
+        [{"k": "coins", "bills": [1], "coins": [50, 50], "grade": 3}, {"k": "doublenumberline", "top": {"from": 0, "to": 2, "step": 1, "label": "QR"}, "bottom": {"from": 0, "to": 200, "step": 100, "label": "dh"}, "pairs": [[2, "?"]], "answers": [200]}, {"k": "numberline", "from": 0, "to": 200, "step": 10, "labels": "ends", "jumps": [[0, 100, "+100"], [100, 150, "+50"], [150, 200, "+50"]], "label": "dh"}],
+    ],
+    "ido": [
+        [{"k": "coins", "bills": [1, 1, 1, 1], "coins": [], "grade": 3}, {"k": "doublenumberline", "top": {"from": 0, "to": 4, "step": 1, "label": "QR"}, "bottom": {"from": 0, "to": 400, "step": 100, "label": "dh"}, "pairs": [[4, "?"]], "answers": [400]}, {"k": "pvchart", "digits": 400, "cols": ["H", "T", "O"]}],
+        [{"k": "coins", "bills": [1, 1], "coins": [10, 5], "grade": 3}, {"k": "doublenumberline", "top": {"from": 0, "to": 3, "step": 1, "label": "QR"}, "bottom": {"from": 0, "to": 300, "step": 100, "label": "dh"}, "pairs": [["QR 2 and 15 dh", "?"]], "answers": [215]}, {"k": "numberline", "from": 0, "to": 220, "step": 10, "labels": "ends", "jumps": [[0, 100, "+100"], [100, 200, "+100"], [200, 210, "+10"], [210, 215, "+5"]], "label": "dh"}],
+        [{"k": "pvchart", "digits": 387}, {"k": "partwhole", "whole": "387 dh", "parts": ["300 dh", "87 dh"]}, {"k": "base10", "a": 387, "op": "show", "cols": ["H", "T", "O"]}],
+    ],
+    "wedo": [
+        [{"k": "coins", "bills": [1, 1, 1], "coins": [50, 10, 5], "grade": 3}, {"k": "doublenumberline", "top": {"from": 0, "to": 4, "step": 1, "label": "QR"}, "bottom": {"from": 0, "to": 400, "step": 100, "label": "dh"}, "pairs": [["QR 3 and 65 dh", "?"]], "answers": [365]}, {"k": "numberline", "from": 0, "to": 400, "step": 100, "labels": "ends", "jumps": [[0, 100, "+100"], [100, 200, "+100"], [200, 300, "+100"], [300, 350, "+50"], [350, 360, "+10"], [360, 365, "+5"]], "label": "dh"}],
+        [{"k": "pvchart", "cols": ["H", "T", "O"], "digits": 405}, {"k": "partwhole", "whole": "405 dh", "parts": ["400 dh", "5 dh"]}, {"k": "base10", "a": 405, "op": "show", "cols": ["H", "T", "O"]}],
+        [{"k": "convert", "from": "riyals", "to": "dirhams", "factor": 100, "rows": [2, 25]}, {"k": "doublenumberline", "top": {"from": 0, "to": 12, "step": 1, "label": "QR"}, "bottom": {"from": 0, "to": 1200, "step": 100, "label": "dh"}}, {"k": "pvchart", "digits": 250, "cols": ["H", "T", "O"]}],
+        [{"k": "coins", "bills": [], "coins": [50, 50, 25, 25, 10], "grade": 3}, {"k": "numberline", "from": 0, "to": 160, "step": 10, "labels": "ends", "jumps": [[0, 50, "+50"], [50, 100, "+50"], [100, 125, "+25"], [125, 150, "+25"], [150, 160, "+10"]], "label": "dh"}],
+    ],
+    "youdo": [
+        [{"k": "convert", "from": "riyals", "to": "dirhams", "factor": 100, "rows": [1, 6]}, {"k": "doublenumberline", "top": {"from": 0, "to": 6, "step": 1, "label": "QR"}, "bottom": {"from": 0, "to": 600, "step": 100, "label": "dh"}}, {"k": "coins", "bills": [1, 1, 1, 1, 1, 1], "coins": [], "grade": 3}],
+        [{"k": "coins", "bills": [5], "coins": [25, 10, 5], "grade": 3}, {"k": "doublenumberline", "top": {"from": 0, "to": 6, "step": 1, "label": "QR"}, "bottom": {"from": 0, "to": 600, "step": 100, "label": "dh"}, "pairs": [["QR 5 and 40 dh", "?"]], "answers": [540]}, {"k": "numberline", "from": 0, "to": 600, "step": 100, "labels": "ends", "jumps": [[0, 500, "+500"], [500, 525, "+25"], [525, 535, "+10"], [535, 540, "+5"]], "label": "dh"}],
+        [{"k": "pvchart", "digits": 724}, {"k": "partwhole", "whole": "724 dh", "parts": ["700 dh", "24 dh"]}, {"k": "base10", "a": 724, "op": "show", "cols": ["H", "T", "O"]}],
+        [{"k": "convert", "from": "riyals", "to": "dirhams", "factor": 100, "rows": [2, 9]}, {"k": "doublenumberline", "top": {"from": 0, "to": 9, "step": 1, "label": "QR"}, "bottom": {"from": 0, "to": 900, "step": 100, "label": "dh"}}, {"k": "pvchart", "digits": 905, "cols": ["H", "T", "O"]}],
+        [{"k": "pvchart", "cols": ["H", "T", "O"], "digits": 405}, {"k": "base10", "a": 405, "op": "show", "cols": ["H", "T", "O"]}, {"k": "arrowcards", "n": 405, "split": True}],
+        [{"k": "convert", "from": "riyals", "to": "dirhams", "factor": 100, "rows": [1, 12]}, {"k": "doublenumberline", "top": {"from": 0, "to": 12, "step": 1, "label": "QR"}, "bottom": {"from": 0, "to": 1200, "step": 100, "label": "dh"}}, {"k": "pvchart", "digits": 120, "cols": ["H", "T", "O"]}],
+        [{"k": "coins", "bills": [1, 1, 1], "coins": [50, 50, 50, 50, 50], "grade": 3}, {"k": "doublenumberline", "top": {"from": 0, "to": 6, "step": 1, "label": "QR"}, "bottom": {"from": 0, "to": 600, "step": 100, "label": "dh"}, "pairs": [["QR 3 and 250 dh", "?"]], "answers": [550]}, {"k": "pvchart", "digits": 550, "cols": ["H", "T", "O"]}],
+        [{"k": "convert", "from": "riyals", "to": "dirhams", "factor": 100, "rows": [3]}, {"k": "doublenumberline", "top": {"from": 0, "to": 3, "step": 1, "label": "QR"}, "bottom": {"from": 0, "to": 300, "step": 100, "label": "dh"}}, {"k": "pvchart", "cols": ["H", "T", "O"], "digits": 305}],
+    ],
+    "exit": [
+        [{"k": "coins", "bills": [1, 1, 1], "coins": [50, 10, 5], "grade": 3}, {"k": "doublenumberline", "top": {"from": 0, "to": 4, "step": 1, "label": "QR"}, "bottom": {"from": 0, "to": 400, "step": 100, "label": "dh"}, "pairs": [["QR 3 and 65 dh", "?"]], "answers": [365]}, {"k": "numberline", "from": 0, "to": 400, "step": 100, "labels": "ends", "jumps": [[0, 100, "+100"], [100, 200, "+100"], [200, 300, "+100"], [300, 350, "+50"], [350, 360, "+10"], [360, 365, "+5"]], "label": "dh"}],
+        [{"k": "partwhole", "whole": "458 dh", "parts": ["400 dh", "58 dh"]}, {"k": "barmodel", "mode": "partwhole", "whole": "458 dh", "parts": ["400 dh", "58 dh"]}, {"k": "arrowcards", "n": 458, "split": True}],
+    ],
+})
+set_support_tools(L, {
+    "warm": [
+        ({"k": "array", "rows": 9, "cols": 6, "showTotal": True}, {"k": "array", "rows": 9, "cols": 6, "showTotal": True}),
+        ({"k": "clock", "time": "7:45"}, {"k": "clock", "time": "7:45"}),
+        ({"k": "numberline", "from": 60, "to": 70, "step": 1, "labels": "ends", "marks": [68]}, {"k": "numberline", "from": 60, "to": 70, "step": 1, "labels": "ends", "marks": [68]}),
+        ({"k": "base10", "a": 435, "b": 287, "op": "+", "cols": ["H", "T", "O"]}, {"k": "pvchart", "digits": 722}),
+    ],
+    "prereq": [
+        ({"k": "partwhole", "whole": 522, "parts": [500, "?"]}, {"k": "partwhole", "whole": 522, "parts": [500, "?"]}),
+        ({"k": "base10", "a": 300, "op": "show", "cols": ["H", "T", "O"]}, {"k": "pvchart", "digits": 300}),
+        ({"k": "coins", "bills": [1], "coins": [50, 50], "grade": 3}, {"k": "doublenumberline", "top": {"from": 0, "to": 2, "step": 1, "label": "QR"}, "bottom": {"from": 0, "to": 200, "step": 100, "label": "dh"}, "pairs": [[2, "?"]], "answers": [200]}),
+    ],
+    "ido": [
+        ({"k": "coins", "bills": [1, 1, 1, 1], "coins": [], "grade": 3}, {"k": "pvchart", "digits": 400, "cols": ["H", "T", "O"]}),
+        ({"k": "coins", "bills": [1, 1], "coins": [10, 5], "grade": 3}, {"k": "pvchart", "digits": 215, "cols": ["H", "T", "O"]}),
+        ({"k": "partwhole", "whole": "387 dh", "parts": ["300 dh", "87 dh"]}, {"k": "partwhole", "whole": "387 dh", "parts": ["300 dh", "87 dh"]}),
+    ],
+    "wedo": [
+        ({"k": "coins", "bills": [1, 1, 1], "coins": [50, 10, 5], "grade": 3}, {"k": "pvchart", "digits": 365, "cols": ["H", "T", "O"]}),
+        ({"k": "partwhole", "whole": "405 dh", "parts": ["400 dh", "5 dh"]}, {"k": "partwhole", "whole": "405 dh", "parts": ["400 dh", "5 dh"]}),
+        ({"k": "convert", "from": "riyals", "to": "dirhams", "factor": 100, "rows": [2, 25]}, {"k": "pvchart", "digits": 250, "cols": ["H", "T", "O"]}),
+        ({"k": "coins", "bills": [], "coins": [50, 50, 25, 25, 10], "grade": 3}, {"k": "numberline", "from": 0, "to": 160, "step": 10, "labels": "ends", "jumps": [[0, 50, "+50"], [50, 100, "+50"], [100, 125, "+25"], [125, 150, "+25"], [150, 160, "+10"]], "label": "dh"}),
+    ],
+    "youdo": [
+        ({"k": "coins", "bills": [1, 1, 1, 1, 1, 1], "coins": [], "grade": 3}, {"k": "pvchart", "digits": 600, "cols": ["H", "T", "O"]}),
+        ({"k": "coins", "bills": [5], "coins": [25, 10, 5], "grade": 3}, {"k": "pvchart", "digits": 540, "cols": ["H", "T", "O"]}),
+        ({"k": "partwhole", "whole": "724 dh", "parts": ["700 dh", "24 dh"]}, {"k": "partwhole", "whole": "724 dh", "parts": ["700 dh", "24 dh"]}),
+        ({"k": "convert", "from": "riyals", "to": "dirhams", "factor": 100, "rows": [2, 9]}, {"k": "pvchart", "digits": 905, "cols": ["H", "T", "O"]}),
+        ({"k": "pvchart", "digits": 405, "cols": ["H", "T", "O"]}, {"k": "pvchart", "cols": ["H", "T", "O"], "digits": 405}),
+        ({"k": "convert", "from": "riyals", "to": "dirhams", "factor": 100, "rows": [1, 12]}, {"k": "doublenumberline", "top": {"from": 0, "to": 12, "step": 1, "label": "QR"}, "bottom": {"from": 0, "to": 1200, "step": 100, "label": "dh"}}),
+        ({"k": "coins", "bills": [1, 1, 1], "coins": [50, 50, 50, 50, 50], "grade": 3}, {"k": "doublenumberline", "top": {"from": 0, "to": 6, "step": 1, "label": "QR"}, "bottom": {"from": 0, "to": 600, "step": 100, "label": "dh"}, "pairs": [["QR 3 and 250 dh", "?"]], "answers": [550]}),
+        ({"k": "convert", "from": "riyals", "to": "dirhams", "factor": 100, "rows": [3]}, {"k": "pvchart", "cols": ["H", "T", "O"], "digits": 305}),
+    ],
+    "exit": [
+        ({"k": "coins", "bills": [1, 1, 1], "coins": [50, 10, 5], "grade": 3}, {"k": "pvchart", "digits": 365, "cols": ["H", "T", "O"]}),
+        ({"k": "partwhole", "whole": "458 dh", "parts": ["400 dh", "58 dh"]}, {"k": "partwhole", "whole": "458 dh", "parts": ["400 dh", "58 dh"]}),
+    ],
+})
