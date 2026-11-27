@@ -336,3 +336,6 @@ warm_guides(L, [
       "Frame: “10 less than 74 is ___.”", "Build 74 and take 1 rod.", "Writing 73 (took 1). Response: “10 is 1 ten.”", [BUN(74), HUND([74, 64])],
       S(["Build 74 with rods and cubes.", "Take away 1 rod. Count: 64."], ["Find 74 on a hundred square.", "Go up 1 row: 64."], "“Only the tens change.”", [BUN(64), HUND([74, 64])])),
 ])
+
+# Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
+L["enrichment"] = "Beyond the Grade 1 CCSS: Subtracting two 2-digit numbers is Grade 2 (2.NBT.B.5); Grade 1 subtracts multiples of 10 only (1.NBT.C.6)."

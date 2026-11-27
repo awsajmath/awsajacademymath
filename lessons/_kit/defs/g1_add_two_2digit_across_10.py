@@ -19,7 +19,7 @@ L = dict(
     ican="I can add two 2-digit numbers and exchange 10 ones for 1 ten.",
     ccss="1.NBT.C.4",
     wrm="WRM Year 2 · Autumn Block 2 · Step 16",
-    warm_domains=["Money", "Time", "Length", "Shapes"],
+    warm_domains=["Place value", "Time", "Length", "Shapes"],
     warm=[
         dict(low=dict(q=f'Circle the coin worth 10 dh.{coins_svg([[1], [10]], sep=60, grade="Grade 1")}', a="the 10 dh coin", slide="Circle the coin worth 10 dh."),
              high=dict(q=f'How much money?{coins_svg([5, 5, 5], grade="Grade 1")}<p class="big">{SBOX} dirhams</p>', a="15", slide="5 dh + 5 dh + 5 dh = ___ dirhams")),
@@ -160,7 +160,7 @@ for p, g in zip(L["wedo"], [
         tier2="Give a ten frame: put 8, then add 9 to see it overflow.",
         watch="Answering 317 (no exchange). Response: “17 ones is 1 ten and 7 ones. Exchange.”"),
     _gd(point="Ones that make exactly 10 leave 0 ones.", say="“10 ones is exactly 1 ten. How many ones are left?”",
-        ell="Frame: “7 + 3 = 10 ones. That is 1 ten and 0 ones.”",
+        ell="Frame: “7 + 3 = 10 ones. That is 1 ten.”",
         tier2="Build both parts, push the 10 ones onto a ten frame and swap for a rod.",
         watch="Writing 710 or 70: “7 tens + 1 new ten = 8 tens.”"),
 ]): p["guide"] = g
@@ -263,7 +263,7 @@ upall(L, {
              point="Only the ones can make a new ten, so only the ones decide."),
         dict(intro="In this problem we see how Kim knows.", tools=[TF(10, 7), PV(47)], steps=["Ones: 8 + 9 = 17.", "17 is more than 10: exchange.", "Tens: 2 + 1 + 1 = 4.", "Write 47."]),
         dict(intro="In this problem the ones make exactly 10.", tools=[{"k": "partwhole", "whole": "?", "parts": [37, 43]}, PV(80)],
-             steps=["Ones: 7 + 3 = 10.", "Exchange: 1 ten and 0 ones.", "Tens: 3 + 4 + 1 = 8.", "Write 80."]),
+             steps=["Ones: 7 + 3 = 10.", "Exchange: 1 ten.", "Tens: 3 + 4 + 1 = 8.", "Write 80."]),
     ],
     "youdo": [
         dict(intro="In this problem we exchange 12 ones.", tools=[TF(10, 2)]),

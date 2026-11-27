@@ -676,3 +676,6 @@ L["warm4_guides"] = [
                      say="“6 tens and 1 ten is 7 tens: 70.”", tools=[{"k": "bundles", "tens": 6, "ones": 0}, {"k": "numberline", "from": 0, "to": 100, "step": 10, "labels": "all", "jumps": [[60, 70, "+10"]]}])),
 ]
 for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g
+
+# Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
+L["enrichment"] = "Beyond the Grade 1 CCSS: Measuring in metres is Grade 2 (2.MD.A.1); Grade 1 measures with non-standard units (1.MD.A.2)."

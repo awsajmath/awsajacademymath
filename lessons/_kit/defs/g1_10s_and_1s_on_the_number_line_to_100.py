@@ -104,7 +104,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> read the start and the end first. On a 30 to 40 line each interval is 1, not 10.</div>
 <h4>Key model</h4><p>One number line from one 10 to the next, every 1 marked. Then lines that do not start at a 10 (12 to 22).</p>
 <h4>Avoid</h4><p>Estimating a number with no mark (that is the next lesson). Lines in 10s from 0 to 100 (that was last week).</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: shape, add, count in 10s, money.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: shape, add, count in 10s, tens and ones.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Count on across a 10: 57, 58, 59, 60.</li><li>Read a 0 to 100 line in 10s: 70.</li><li>Count the intervals from 30 to 40: 10.</li></ul>
 <div class="dnm"><b>Gate:</b> if a student cannot say the start, the end and how many intervals, stop. Label a 0 to 100 line in 10s together first (the TA pre-teach).</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>interval</b> = the gap between two marks</li><li><b>start, end</b> = the first and last numbers</li><li><b>count on</b> = keep counting in 1s</li></ul>
@@ -203,8 +203,8 @@ L["warm4"] = [
     dict(q='<p class="big">8 + 5 =</p>', a="13", slide="8 + 5 = ___", strand="Add", when="fluency", calc=True),
     dict(q=f'Count in 10s.<div class="vis">{trk([30, 40, 50, None], cell=62, h=56, fs=26)}</div>', a="60", slide="Count in 10s: 30, 40, 50, ___",
          strand="Count in 10s", when="last week", calc=False),
-    dict(q=f'How much money?{coins_svg([10, 5, 1, 1], grade="Grade 1")}<p class="frame">{BOX} dh</p>', a="17 dh", slide="How much money? 10 dh, 5 dh, 1 dh, 1 dh.",
-         strand="Money", when="last month", calc=False),
+    dict(q=f'Count the tens and ones.{svg.base10(1, 7)}<p class="frame">{BOX}</p>', a="17", slide="Count the tens and ones: 1 ten and 7 ones.",
+         strand="Place value", when="last month", calc=False),   # off-grade audit 27 Nov: was a money box (money is 2.MD.C.8)
 ]
 for k in ("ido", "wedo", "youdo"):        # every number line here needs the whole width of the page
     for p in L[k]:
@@ -308,12 +308,11 @@ L["warm4_guides"] = [
          support=dict(concrete=["Lay down 3 rods: 30. Add rods: 40, 50.", "Add 1 more rod. Count: 60."],
                       visual=["Shade the 10s column on a hundred square.", "Read down: 30, 40, 50, 60."],
                       say="“1 more ten each time.”", tools=[{"k": "bundles", "tens": 6, "ones": 0}, {"k": "hundred", "multiples": 10, "hide": [60]}])),
-    _gd0(intro="In this box we find how much money.", steps=["Start with the 10 dh coin: 10.", "Count on 5: 15.", "Count on 1, 1: 16, 17."],
-         point="Start with the coin worth the most, then count on.", ell="Frame: “There is ___ dh.”", tier2="Use real-size coin cards.",
-         watch="Answer 4 (counted the coins). Response: “Read the number on each coin.”",
-         tools=[{"k": "coins", "coins": [10, 5, 1, 1], "price": "17 dh"}],
-         support=dict(concrete=["Use coin cards 10 dh, 5 dh, 1 dh, 1 dh.", "Swap each for cubes: 1 rod, 5 cubes, 1 cube, 1 cube.", "Count the cubes: 17."],
-                      visual=["Draw a number line 0 to 20.", "Jump 10, then 5, then 1 and 1."],
-                      say="“The coin's number tells its value. Count on from 10.”", tools=[{"k": "coins", "coins": [10, 5, 1, 1], "price": "17 dh"}, {"k": "numberline", "from": 0, "to": 20, "jumps": [[0, 10, "+10"], [10, 15, "+5"], [15, 16, "+1"], [16, 17, "+1"]]}])),
+    _gd0(intro="In this box we count tens and ones.", steps=["Count the rods in 10s: 10.", "Count on the ones to 17.", "Write 17."],
+        point="A rod is 1 ten. Count the tens first, then count on the ones.", ell="Frame: “1 ten and 7 ones is 17.”",
+        tier2="Lay real rods and cubes on the picture.", watch="Counting every cube in a rod as 1. Response: “A rod is 1 ten. Say 10.”",
+        tools=[{"k": "bundles", "tens": 1, "ones": 7}],
+        support=dict(concrete=["Take 1 ten rod and 7 cubes.", "Count the rods in 10s, then count on the cubes."], visual=["Draw 1 stick and 7 dots.", "Count 10, then the dots."],
+                     say="“1 ten and 7 ones is 17.”", tools=[{"k": "bundles", "tens": 1, "ones": 7}])),
 ]
 for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g

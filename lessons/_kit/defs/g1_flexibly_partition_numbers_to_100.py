@@ -27,7 +27,7 @@ def tpw(t, o, whole, parts, s=24, r=50):
 WARM4 = [
     calc("6 + 7 =", "13", "Addition facts", "fluency"),
     calc("Double 8 =", "16", "Doubling", "last week"),
-    Wm(wq("Count the coins.", coins_svg([10, 10, 5]), "{B} dirhams"), "25 dirhams", "Count the coins: 10 dh, 10 dh, 5 dh.", "Money", "last month"),
+    Wm(wq("Count the tens and ones.", svg.base10(2, 5), "{B}"), "25", "Count the tens and ones: 2 tens and 5 ones.", "Place value", "last month"),   # off-grade audit 27 Nov: was a money box (money is 2.MD.C.8)
     Wm(wq("What time is it?", clk(9, 30, r=50), "half past {B}"), "9", "What time is it? half past ___", "Time", "last term"),
 ]
 
@@ -82,7 +82,7 @@ L = dict(
     ],
 )
 L["student_intro"] = "In this lesson we will split numbers into tens and ones in different ways. The number stays the same."
-finish_warm(L, WARM4, "Count on from 6 for box 1; build 8 and 8 with cubes for box 2; touch each coin for box 3; use a geared clock for box 4.")
+finish_warm(L, WARM4, "Count on from 6 for box 1; build 8 and 8 with cubes for box 2; touch each rod, then each cube for box 3; use a geared clock for box 4.")
 
 L["guide_src"] = "Guide D · WRM Y2 · Autumn · Block 1 · Step 7 · Flexibly partition numbers to 100"
 L["guide_url"] = "https://drive.google.com/file/d/1b3k6ZwEr5bgsLnGsuYXY9y4dSW9czTir/view"
@@ -91,7 +91,7 @@ L["guide"] = guide(
     dnm="unbundle a REAL ten into 10 ones: the parts change, the whole does not. 15 ones is fine: “1 ten and 17 ones is still 27.”",
     model="Bundled straws or tens rods, then a part-whole model with the same number.",
     avoid="Adding or subtracting across 10 (later). Writing digits side by side (2 tens 15 ones as “215”).",
-    strands=["addition facts (fluency)", "doubling (last week)", "money (last month)", "time (last term)"],
+    strands=["addition facts (fluency)", "doubling (last week)", "tens and ones (last month)", "time (last term)"],
     checks=["4 tens and 5 ones.", "45 = 40 + 5.", "3 tens and 2 ones: 32."],
     gate="if children cannot read a 2-digit number as tens and ones, stay there. Count bundles, then single straws.",
     vocab=[("partition", "split a number into parts"), ("tens", "groups of 10"), ("ones", "single cubes")],
@@ -229,11 +229,12 @@ L["warm4_guides"] = [
         ell="Frame: “Double 8 is 16.”", tier2="Show 8 cubes and 8 more.", watch="Writing 10. Response: “Count both 8s.”", tools=[{"k": "tenframe", "count": 8, "count2": 8}],
         support=dict(concrete=["Make 2 towers of 8 cubes.", "Move 2 cubes to make one tower of 10.", "10 and 6: 16."], visual=["Draw 2 rows of 8 dots.", "Ring 10, count the rest."],
                      say="“Fill the ten first.”", tools=[{"k": "tenframe", "count": 8, "count2": 8}])),
-    _gd(intro="In this box we count the coins.", steps=["10, 20.", "Then 5 more: 25.", "Write 25."], point="Count the biggest coins first, then count on.",
-        ell="Frame: “There are 25 dirhams.”", tier2="Give real or paper coins.", watch="Writing 3 (the number of coins). Response: “How much is each coin worth?”",
-        tools=[{"k": "coins", "coins": [10, 10, 5]}],
-        support=dict(concrete=["Lay the coins in order: 10, 10, 5.", "Touch and count on: 10, 20, 25."], visual=["Draw a number line 0 to 30.", "Jump 10, 10, 5."],
-                     say="“Each coin has its own value. We count on.”", tools=[{"k": "coins", "coins": [10, 10, 5]}])),
+    _gd(intro="In this box we count tens and ones.", steps=["Count the rods in 10s: 10, 20.", "Count on the ones to 25.", "Write 25."],
+        point="A rod is 1 ten. Count the tens first, then count on the ones.", ell="Frame: “2 tens and 5 ones is 25.”",
+        tier2="Lay real rods and cubes on the picture.", watch="Counting every cube in a rod as 1. Response: “A rod is 1 ten. Say 10, 20.”",
+        tools=[{"k": "bundles", "tens": 2, "ones": 5}],
+        support=dict(concrete=["Take 2 ten rods and 5 cubes.", "Count the rods in 10s, then count on the cubes."], visual=["Draw 2 sticks and 5 dots.", "Count 10, 20, then the dots."],
+                     say="“2 tens and 5 ones is 25.”", tools=[{"k": "bundles", "tens": 2, "ones": 5}])),
     _gd(intro="In this box we read half past 9.", steps=["The long hand points to 6: half past.", "The short hand is past 9.", "Write 9."], point="At half past, the long hand has gone half way round from 12.",
         ell="Frame: “It is half past 9.”", tier2="Use a geared clock.", watch="Writing 6 (the long hand). Response: “The short hand tells the hour.”", tools=[{"k": "clock", "time": "9:30"}],
         support=dict(concrete=["Set a geared clock to 9 o'clock.", "Turn the long hand half way round to 6.", "The short hand moves half way to 10."], visual=["Draw a clock. Shade the half the long hand went round."],
