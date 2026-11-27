@@ -7094,7 +7094,7 @@
    "path": "lessons/g5-multiply-up-to-a-4-digit-number-by-a-2-digit-number/",
    "sheet": "lessons/g5-multiply-up-to-a-4-digit-number-by-a-2-digit-number/sheet.pdf",
    "extra": "lessons/g5-multiply-up-to-a-4-digit-number-by-a-2-digit-number/extra.pdf",
-   "slides": 19,
+   "slides": 17,
    "wrm": "WRM Year 6 · Autumn Block 2 · Step 7",
    "ccss": "5.NBT.B.5"
   },
@@ -7182,7 +7182,7 @@
    "path": "lessons/g5-percentage-of-an-amount-multi-step/",
    "sheet": "lessons/g5-percentage-of-an-amount-multi-step/sheet.pdf",
    "extra": "lessons/g5-percentage-of-an-amount-multi-step/extra.pdf",
-   "slides": 22,
+   "slides": 23,
    "wrm": "WRM Year 6 · Spring Block 4 · Step 8",
    "ccss": "6.RP.A.3"
   },
@@ -7204,7 +7204,7 @@
    "path": "lessons/g5-percentages-missing-values/",
    "sheet": "lessons/g5-percentages-missing-values/sheet.pdf",
    "extra": "lessons/g5-percentages-missing-values/extra.pdf",
-   "slides": 20,
+   "slides": 21,
    "wrm": "WRM Year 6 · Spring Block 4 · Step 9",
    "ccss": "6.RP.A.3"
   },
@@ -7226,7 +7226,7 @@
    "path": "lessons/g5-place-value-integers-and-decimals/",
    "sheet": "lessons/g5-place-value-integers-and-decimals/sheet.pdf",
    "extra": "lessons/g5-place-value-integers-and-decimals/extra.pdf",
-   "slides": 18,
+   "slides": 19,
    "wrm": "WRM Year 6 · Spring Block 3 · Step 2",
    "ccss": "5.NBT.A.1, 5.NBT.A.3"
   },
@@ -7237,7 +7237,7 @@
    "path": "lessons/g5-place-value-within-1/",
    "sheet": "lessons/g5-place-value-within-1/sheet.pdf",
    "extra": "lessons/g5-place-value-within-1/extra.pdf",
-   "slides": 20,
+   "slides": 18,
    "wrm": "WRM Year 6 · Spring Block 3 · Step 1",
    "ccss": "5.NBT.A.1, 5.NBT.A.3"
   },
@@ -7248,7 +7248,7 @@
    "path": "lessons/g5-powers-of-10/",
    "sheet": "lessons/g5-powers-of-10/sheet.pdf",
    "extra": "lessons/g5-powers-of-10/extra.pdf",
-   "slides": 18,
+   "slides": 19,
    "wrm": "WRM Year 6 · Autumn Block 1 · Step 4",
    "ccss": "5.NBT.A.2"
   },
@@ -7345,8 +7345,8 @@
    "title": "Read and write numbers to 10,000,000",
    "path": "lessons/g5-read-and-write-numbers-to-10000000/",
    "sheet": "lessons/g5-read-and-write-numbers-to-10000000/sheet.pdf",
-   "extra": "lessons/g5-read-and-write-numbers-to-10000000/extra.pdf",
-   "slides": 16,
+   "extra": null,
+   "slides": 15,
    "wrm": "WRM Year 6 · Autumn Block 1 · Step 3",
    "ccss": "5.NBT.A.1, 4.NBT.A.2"
   },
