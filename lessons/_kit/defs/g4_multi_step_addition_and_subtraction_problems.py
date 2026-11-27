@@ -252,3 +252,6 @@ finish(L, {
           tools=[PW(3500, [900, "?"])], reveals="Hidden part, then the difference."),
     ],
 })
+
+# R7 (page cap: answer-sized boxes made the sheet longer; the last I Do is taught on the slides only)
+L["ido"][-1]["sheet"] = False

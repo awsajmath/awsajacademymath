@@ -183,3 +183,6 @@ attach(L, {
           "Read the question aloud.", "Read aloud.", "3,232. Note it.", reveals="Splits a number to multiply."),
     ],
 })
+
+# R7 (page cap: answer-sized boxes made the sheet longer; the last I Do is taught on the slides only)
+L["ido"][-1]["sheet"] = False

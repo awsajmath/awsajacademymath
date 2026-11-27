@@ -78,7 +78,7 @@ L = dict(
         dict(stars=2, prompt="Draw arrows to estimate 3,450 and 3,900.", svg=write(rline(3000, 4000, 2, labels="all", W=440)),
              work="", a="3,450: just left of 3,500 · 3,900: very close to 4,000"),
         dict(stars=2, prompt="Estimate the values of A, B and C.", svg=nline(0, 10000, 1, labels=[0, 5000, 10000], extra_marks=[5000], arrows=[(1000, "A"), (7000, "B"), (9900, "C")], **H),
-             work=f'<p class="frame">A ≈ {SBOX} B ≈ {SBOX} C ≈ {SBOX}</p>', a="about A = 1,000 · B = 7,000 · C = 9,900 (accept close estimates)"),
+             work=f'<p class="frame">A ≈ {SBOX}</p><p class="frame">B ≈ {SBOX}</p><p class="frame">C ≈ {SBOX}</p>', a="about A = 1,000 · B = 7,000 · C = 9,900 (accept close estimates)"),
         dict(stars=3, prompt="Sam says the arrow points to about 900. Huan says about 9,000. Who has the better estimate?", svg=nline(0, 10000, 1, labels=[0, 5000, 10000], extra_marks=[5000], arrows=[(9000, "")], **H),
              work=f'<p class="frame"><span class="pick">Sam</span> <span class="pick">Huan</span></p>', a="Huan. The arrow is past the midpoint 5,000 and nearly at 10,000, so it is about 9,000. 900 would be near 0."),
         dict(stars=3, prompt="3,000 is the midpoint. What is the end point?", svg=nline(0, 6000, 2, labels=[0, 3000], **H),

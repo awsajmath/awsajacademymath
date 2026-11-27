@@ -164,3 +164,6 @@ attach(L, {
           "Writing 2,012 or 22. Note it.", reveals="Division in a measure story."),
     ],
 })
+
+# R7 (page cap: answer-sized boxes made the sheet longer; the last I Do is taught on the slides only)
+L["ido"][-1]["sheet"] = False

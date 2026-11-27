@@ -167,3 +167,6 @@ attach(L, {
           "Read aloud.", "Writing 5. Note it.", reveals="Reverse: quarter to whole."),
     ],
 })
+
+# R7 (page cap: answer-sized boxes made the sheet longer; the last I Do is taught on the slides only)
+L["ido"][-1]["sheet"] = False
