@@ -1,4 +1,4 @@
-"""Grade 5 · Read and interpret pie charts (G5 W36).
+"""Grade 5 · Read and interpret pie charts (G5 enrichment, beyond CCSS; was G5 W36).
 Sources: WRM Year 6 Spring Block 6 (Statistics) Step 3 teaching slides, worksheet, answers, true or false, TA pre-teach
 and its Guide D teaching guide (Curriculum Hub). The whole pie chart is the total; each sector is a fraction of the
 total; count equal parts (or compare with a half and a quarter) to read the fraction, then find that fraction of the
@@ -316,3 +316,8 @@ L["warm4_guides"] = [
                   "“Perimeter adds all 4 sides.”", [{"k": "grid", "cols": 6, "rows": 6}, {"k": "ruler", "unit": "cm", "length": 30, "start": 0, "end": 24}])),
 ]
 for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g
+
+# Enrichment (Tim, 27 Nov 2026): pie charts are not in the K-5 CCSS (White Rose Year 6; 6.RP.A.3 / 6.SP). The lesson
+# stays published, but it is off the G5 calendar, Units tab and unit tests; the site lists it under
+# "Enrichment (beyond CCSS)" and the slides show an ENRICHMENT badge (patch_site_enrich.py, render_html.py).
+L["enrichment"] = "Beyond CCSS: pie charts are White Rose Year 6 (Grade 6 statistics), not in the K-5 Common Core."
