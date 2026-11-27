@@ -81,3 +81,15 @@ empty for all 9 changed lessons.
 2. G5 percent (6.RP) still appears in end-of-year support cards: the investigation's fraction cards say "25%" and "50%".
    Keep these, or move to fractions only?
 3. If the pie chart lesson is kept in Enrichment, change its exit 2 numbers (the same as We Do 3).
+
+## Tim's answers (27 Nov: "you can do everything as recommended"), done on branch review6b
+1. G5_Circles is now Enrichment (beyond CCSS, 7.G.B.4): L['enrichment'] + ccss 7.G.B.4 in the def, patch_site_enrich.py run.
+   It left G5 W37 standard (its only calendar slot); the slot now has the review lesson "Classify two-dimensional figures in
+   a hierarchy" (5.G.B.3, 5.G.B.4, the G5 shape standard; added to REVIEW['G5']). It left the Units Shape unit; the White Rose
+   G5 Shape paper says "skip the circle questions"; unit_map rebuilt (G5.G.1 Shape 10 steps); ENRICHMENT badge on the slides.
+2. G5_Endofyear_investigation_projects: the 3 fraction-of-a-total support cards (We Do 1-2, You Do 5/20) no longer say
+   "50%"/"25%" or use a decimal grid. They say 1 half / 1 quarter with a stacked 1/2 or 1/4 and a fraction bar tool.
+3. G5_Read_and_interpret_pie_charts exit 2 is now School A 80 and School B 56 (3/8 football: 30 and 21, School A), with the
+   answer, guide exit, teacher note steps and the support card (bars 80 and 56 in 8 parts) updated. We Do 3 keeps 64 and 96.
+   Also: its warm-up slide "1/10 of 250" is now "1 tenth of 250" (gate; the sheet still stacks it).
+Gate after the re-render: P.check + P.fractions is empty for all 3 lessons. lessons/index.json not committed.

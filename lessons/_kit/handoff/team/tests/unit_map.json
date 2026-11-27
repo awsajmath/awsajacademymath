@@ -6038,7 +6038,7 @@
     "W25",
     "W37"
    ],
-   "steps": 11,
+   "steps": 10,
    "built": 6,
    "step_titles": [
     "Angles in quadrilaterals",
@@ -6048,7 +6048,6 @@
     "Angles in a triangle",
     "Angles in a triangle - missing angles",
     "Angles in a triangle - special cases",
-    "Circles",
     "Angles in polygons",
     "Draw shapes accurately",
     "Nets of 3D shapes"

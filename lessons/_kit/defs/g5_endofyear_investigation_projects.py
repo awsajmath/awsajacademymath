@@ -232,11 +232,14 @@ def _support(L, cards, warm):
     for w, g in zip(L["warm4"], L["warm4_guides"]): w["guide"] = g
 
 SPORT = {"k": "datatable", "cols": ["Sport", "Students"], "data": [["Football", 12], ["Basketball", 6], ["Swimming", 4], ["Tennis", 2]]}
-def _pct(part, whole, frac, pc):
-    return SC([f"Take {whole} counters. Put {part} in a red group.", f"Share the {whole} into equal groups of {part}: {whole // part} groups, so {part} is {frac} of {whole}.", f"{frac} of 100 squares is {pc} squares: {pc}%."],
-              [f"Bar of {whole} split into {whole // part} equal parts; shade 1 part ({part}).", f"Under it a bar of 100% split the same way: 1 part is {pc}%."],
-              f"“Percent means out of 100. {part} out of {whole} is the same part as {pc} out of 100.”",
-              [{"k": "barmodel", "mode": "share", "total": whole, "groups": whole // part, "each": part}, {"k": "decimalgrid", "shaded": pc}])
+def _frac(part, whole, word):
+    """fraction of a total, fractions only (percent is Grade 6, 6.RP.A.3; review 6, Tim 27 Nov): stacked n/d on the card."""
+    n = whole // part
+    return SC([f"Take {whole} counters. Put {part} in a red group.", f"Share the {whole} into equal groups of {part}: {n} groups, so {part} is 1 of {n} equal parts.",
+               f"{part} is {word} of {whole}: 1/{n}."],
+              [f"Bar of {whole} split into {n} equal parts; shade 1 part ({part}).", f"Under it a fraction bar split the same way: 1 part is 1/{n}."],
+              f"“{part} out of {whole} is 1 out of {n} equal parts: {word}, 1/{n}.”",
+              [{"k": "barmodel", "mode": "share", "total": whole, "groups": n, "each": part}, {"k": "fractionbar", "den": n, "shaded": 1}])
 def _area(l, w):
     return SC([f"Lay {l} by {w} square tiles (each 1 m² on paper) to make the bed.", f"Count the rows: {w} rows of {l} = {l * w}."], [f"Draw a {l} by {w} array on squared paper.", f"{w} × {l} = {l * w} m²."],
               "“Area counts the squares inside.”", [{"k": "array", "rows": w, "cols": l, "showTotal": True}, {"k": "grid", "cols": l + 2, "rows": w + 2}])
@@ -253,7 +256,7 @@ _support(L, {
                "“First the money left, then how many pizzas fit.”", [{"k": "barmodel", "mode": "partwhole", "whole": 200, "parts": [60, "?"], "unit": "QR"}, {"k": "barmodel", "mode": "group", "total": 140, "each": 35, "groups": "?"}]),
             SC(["Take 24 cubes.", "Build a cuboid 2 long, 3 wide, 4 tall. Then try 1 by 4 by 6."], ["Draw each box with its layers: 2 × 3 = 6 in a layer, 4 layers = 24."],
                "“Volume is length × width × height. Many boxes hold 24 cubes.”", [{"k": "volume", "l": 2, "w": 3, "h": 4, "layers": True}, {"k": "volume", "l": 1, "w": 4, "h": 6}])],
-    "wedo": [_pct(12, 24, "1 half", 50), _pct(6, 24, "1 quarter", 25),
+    "wedo": [_frac(12, 24, "1 half"), _frac(6, 24, "1 quarter"),
              SC(["Make cube towers: 12, 6, 4 and 2 for the 4 sports.", "The tallest tower is football."], ["Draw a bar graph of the table.", "The tallest bar shows the most."],
                 "“Most means the greatest number.”", [{"k": "barchart", "cats": ["Football", "Basketball", "Swimming", "Tennis"], "vals": [12, 6, 4, 2]}, SPORT]),
              SC(["Lay a ruler marked in quarter inches. Put a cube above each height: 1 at 1 quarter, 3 at 1 half, 2 at 3 quarters, 2 at 1 inch.",
@@ -277,7 +280,7 @@ _support(L, {
                  ["Draw the 4 rectangles on squared paper.", "Table of side lengths and perimeters."], "“Same area, different fences. The squarest shape needs the least fence.”",
                  [{"k": "array", "rows": 4, "cols": 6, "showTotal": True}, {"k": "grid", "cols": 26, "rows": 14}])],
     "exit": [SC(["Build a cuboid with cubes: 3 long, 2 wide = 6 in a layer.", "Stack 5 layers: 30."], ["Draw the layers: 6, 12, 18, 24, 30."], "“Volume counts the cubes.”",
-                [{"k": "volume", "l": 3, "w": 2, "h": 5, "layers": True}]), _pct(5, 20, "1 quarter", 25)],
+                [{"k": "volume", "l": 3, "w": 2, "h": 5, "layers": True}]), _frac(5, 20, "1 quarter")],
 }, [
     dict(intro="In this box we multiply 25 by 4.", point="4 quarters of 100: 25 + 25 + 25 + 25 = 100.", steps=["25 + 25 = 50.", "50 + 50 = 100."],
          ell="Frame: “25 times 4 is ___.”", tier2="4 coins of 25 dirhams.", watch="Writing 90 or 80. Response: “Double 25, then double 50.”",

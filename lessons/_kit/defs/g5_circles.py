@@ -1,4 +1,4 @@
-"""Grade 5 · Circles (G5 W37).
+"""Grade 5 · Circles (G5 enrichment, beyond CCSS; was G5 W37).
 Sources: WRM Year 6 Summer Block 1 (Shape) Step 9 teaching slides, worksheet, answers, true or false, TA pre-teach and
 its Guide D teaching guide (Curriculum Hub). Name the parts of a circle: center, radius (center to the edge), diameter
 (edge to edge through the center), circumference (the distance around the edge). The diameter is 2 radii, so
@@ -64,7 +64,7 @@ L = dict(
     grade="Grade 5",
     title="Circles",
     ican="I can name the parts of a circle. The diameter is 2 times the radius.",
-    ccss="",
+    ccss="7.G.B.4",
     wrm="WRM Year 6 · Summer Block 1 · Step 9",
     prereq=[
         calc("154 × 2 =", "308", "Double", "check"),
@@ -334,3 +334,8 @@ L["warm4_guides"] = [
 
 # the renderer shows a warm-up box note from L["warm4"][i]["guide"]
 for w, g in zip(L["warm4"], L["warm4_guides"]): w["guide"] = g
+
+# Enrichment (Tim, 27 Nov 2026, review 6): the parts of a circle (radius, diameter, circumference) are 7.G.B.4, not in the
+# K-5 CCSS (White Rose Year 6). The lesson stays published, but it is off the G5 calendar, Units tab and unit tests; the
+# site lists it under "Enrichment (beyond CCSS)" and the slides show an ENRICHMENT badge (patch_site_enrich.py).
+L["enrichment"] = "Beyond CCSS: the parts of a circle are Grade 7 (7.G.B.4, White Rose Year 6), not in the K-5 Common Core."

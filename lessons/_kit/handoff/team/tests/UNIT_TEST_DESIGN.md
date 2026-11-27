@@ -115,6 +115,8 @@ Full names, weeks, CCSS, step counts and flows for every unit: `unit_map.md` sec
   percentages, Draw pie charts; White Rose Year 6, 6.RP.A.3 / 6.SP): **no pie chart item in any G5 unit test**. G5.MD.3
   Statistics is tested on its CCSS lessons only (unit_map.json rebuilt without the pie chart steps; its domain-test
   exam_items never had a pie chart item). The White Rose G5 Statistics end-of-block paper is marked "skip the pie chart questions".
+  Second case (review 6, 27 Nov): G5 Circles (parts of a circle, 7.G.B.4): **no circle item in any G5 unit test**; G5.G.1
+  Shape is tested without it (unit_map.json rebuilt). The White Rose G5 Shape paper is marked "skip the circle questions".
 - **Algebra has a gap K-G4**: patterns live inside other units (4.OA.C in the G4 OA supplement). The algebra ladder
   is short (PK patterns, then G4 patterns/rules, then G5).
 - **Units split across the year**: some units have steps taught far from the rest (field `other_weeks`, e.g.
