@@ -4725,6 +4725,17 @@
    "ccss": "4.OA.A.3"
   },
   {
+   "id": "G4_Find_the_difference",
+   "grade": "G4",
+   "title": "Find the difference",
+   "path": "lessons/g4-find-the-difference/",
+   "sheet": "lessons/g4-find-the-difference/sheet.pdf",
+   "extra": "lessons/g4-find-the-difference/extra.pdf",
+   "slides": 19,
+   "wrm": "WRM Year 5 · Summer Block 4 · Step 5",
+   "ccss": "6.NS.C.7"
+  },
+  {
    "id": "G4_Find_the_whole",
    "grade": "G4",
    "title": "Find the whole",
@@ -4752,9 +4763,31 @@
    "path": "lessons/g4-fraction-of-an-amount/",
    "sheet": "lessons/g4-fraction-of-an-amount/sheet.pdf",
    "extra": "lessons/g4-fraction-of-an-amount/extra.pdf",
-   "slides": 18,
+   "slides": 20,
    "wrm": "WRM Year 5 · Spring Block 2 · Step 5",
    "ccss": "4.NF.B.4"
+  },
+  {
+   "id": "G4_Inverse_operations_add_sub",
+   "grade": "G4",
+   "title": "Inverse operations (addition and subtraction)",
+   "path": "lessons/g4-inverse-operations-addition-and-subtraction/",
+   "sheet": "lessons/g4-inverse-operations-addition-and-subtraction/sheet.pdf",
+   "extra": "lessons/g4-inverse-operations-addition-and-subtraction/extra.pdf",
+   "slides": 22,
+   "wrm": "WRM Year 5 · Autumn Block 2 · Step 5",
+   "ccss": "4.NBT.B.4"
+  },
+  {
+   "id": "G4_Kilograms_and_kilometres",
+   "grade": "G4",
+   "title": "Kilograms and kilometres",
+   "path": "lessons/g4-kilograms-and-kilometres/",
+   "sheet": "lessons/g4-kilograms-and-kilometres/sheet.pdf",
+   "extra": null,
+   "slides": 16,
+   "wrm": "WRM Year 5 · Summer Block 5 · Step 1",
+   "ccss": "4.MD.A.1"
   },
   {
    "id": "G4_Lengths_and_angles_in_shapes",
@@ -4768,6 +4801,17 @@
    "ccss": "4.G.A.2, 4.MD.C.7"
   },
   {
+   "id": "G4_Line_plots_with_fractions",
+   "grade": "G4",
+   "title": "Line plots with fractions",
+   "path": "lessons/g4-line-plots-with-fractions/",
+   "sheet": "lessons/g4-line-plots-with-fractions/sheet.pdf",
+   "extra": null,
+   "slides": 16,
+   "wrm": "Custom CCSS lesson · #30",
+   "ccss": "4.MD.B.4"
+  },
+  {
    "id": "G4_Lines_of_symmetry",
    "grade": "G4",
    "title": "Lines of symmetry",
@@ -4777,6 +4821,28 @@
    "slides": 18,
    "wrm": "WRM Year 5 · Summer Block 2 · Step 5",
    "ccss": "4.G.A.3"
+  },
+  {
+   "id": "G4_Measurement_word_problems",
+   "grade": "G4",
+   "title": "Measurement word problems: distance, time, mass, money and capacity",
+   "path": "lessons/g4-measurement-word-problems-distance-time-mass-money-and-capacity/",
+   "sheet": "lessons/g4-measurement-word-problems-distance-time-mass-money-and-capacity/sheet.pdf",
+   "extra": "lessons/g4-measurement-word-problems-distance-time-mass-money-and-capacity/extra.pdf",
+   "slides": 17,
+   "wrm": "Custom CCSS lesson · #48",
+   "ccss": "4.MD.A.2"
+  },
+  {
+   "id": "G4_Mental_strategies",
+   "grade": "G4",
+   "title": "Mental strategies",
+   "path": "lessons/g4-mental-strategies/",
+   "sheet": "lessons/g4-mental-strategies/sheet.pdf",
+   "extra": "lessons/g4-mental-strategies/extra.pdf",
+   "slides": 20,
+   "wrm": "WRM Year 5 · Autumn Block 2 · Step 1",
+   "ccss": "4.NBT.B.4, 3.NBT.A.2"
   },
   {
    "id": "G4_Millimetres_and_millilitres",
@@ -4896,6 +4962,17 @@
    "ccss": "5.NBT.B.5"
   },
   {
+   "id": "G4_Multiply_a_unit_fraction_by_an_integer",
+   "grade": "G4",
+   "title": "Multiply a unit fraction by an integer",
+   "path": "lessons/g4-multiply-a-unit-fraction-by-an-integer/",
+   "sheet": "lessons/g4-multiply-a-unit-fraction-by-an-integer/sheet.pdf",
+   "extra": "lessons/g4-multiply-a-unit-fraction-by-an-integer/extra.pdf",
+   "slides": 19,
+   "wrm": "WRM Year 5 · Spring Block 2 · Step 1",
+   "ccss": "4.NF.B.4"
+  },
+  {
    "id": "G4_Multiply_and_divide_decimals_missing_values",
    "grade": "G4",
    "title": "Multiply and divide decimals - missing values",
@@ -4916,6 +4993,17 @@
    "slides": 18,
    "wrm": "Custom CCSS lesson · #27",
    "ccss": "4.NBT.A.1, 4.NBT.B.5, 4.NBT.B.6"
+  },
+  {
+   "id": "G4_Multiply_by_10_100_and_1000",
+   "grade": "G4",
+   "title": "Multiply by 10, 100 and 1,000",
+   "path": "lessons/g4-multiply-by-10-100-and-1000/",
+   "sheet": "lessons/g4-multiply-by-10-100-and-1000/sheet.pdf",
+   "extra": "lessons/g4-multiply-by-10-100-and-1000/extra.pdf",
+   "slides": 22,
+   "wrm": "WRM Year 5 · Autumn Block 3 · Step 8",
+   "ccss": "4.NBT.A.1"
   },
   {
    "id": "G4_Multiply_up_to_4digit_by_1digit",
@@ -4959,6 +5047,17 @@
    "extra": "lessons/g4-numbers-to-10000/extra.pdf",
    "slides": 21,
    "wrm": "WRM Year 5 · Autumn Block 1 · Step 2",
+   "ccss": "4.NBT.A.2"
+  },
+  {
+   "id": "G4_Numbers_to_100000",
+   "grade": "G4",
+   "title": "Numbers to 100,000",
+   "path": "lessons/g4-numbers-to-100000/",
+   "sheet": "lessons/g4-numbers-to-100000/sheet.pdf",
+   "extra": "lessons/g4-numbers-to-100000/extra.pdf",
+   "slides": 18,
+   "wrm": "WRM Year 5 · Autumn Block 1 · Step 3",
    "ccss": "4.NBT.A.2"
   },
   {
@@ -5027,6 +5126,61 @@
    "ccss": "4.NF.C.6, 6.RP.A.3"
   },
   {
+   "id": "G4_Perimeter_of_polygons",
+   "grade": "G4",
+   "title": "Perimeter of polygons",
+   "path": "lessons/g4-perimeter-of-polygons/",
+   "sheet": "lessons/g4-perimeter-of-polygons/sheet.pdf",
+   "extra": "lessons/g4-perimeter-of-polygons/extra.pdf",
+   "slides": 16,
+   "wrm": "WRM Year 5 · Spring Block 4 · Step 3",
+   "ccss": "3.MD.D.8"
+  },
+  {
+   "id": "G4_Perimeter_of_rectangles",
+   "grade": "G4",
+   "title": "Perimeter of rectangles",
+   "path": "lessons/g4-perimeter-of-rectangles/",
+   "sheet": "lessons/g4-perimeter-of-rectangles/sheet.pdf",
+   "extra": "lessons/g4-perimeter-of-rectangles/extra.pdf",
+   "slides": 17,
+   "wrm": "WRM Year 5 · Spring Block 4 · Step 1",
+   "ccss": "4.MD.A.3, 3.MD.D.8"
+  },
+  {
+   "id": "G4_Perimeter_of_rectilinear_shapes",
+   "grade": "G4",
+   "title": "Perimeter of rectilinear shapes",
+   "path": "lessons/g4-perimeter-of-rectilinear-shapes/",
+   "sheet": "lessons/g4-perimeter-of-rectilinear-shapes/sheet.pdf",
+   "extra": "lessons/g4-perimeter-of-rectilinear-shapes/extra.pdf",
+   "slides": 24,
+   "wrm": "WRM Year 5 · Spring Block 4 · Step 2",
+   "ccss": "3.MD.D.8"
+  },
+  {
+   "id": "G4_Place_value_10_times_and_one_tenth",
+   "grade": "G4",
+   "title": "Place value: 10 times and one tenth of a digit's value",
+   "path": "lessons/g4-place-value-10-times-and-one-tenth-of-a-digit-s-value/",
+   "sheet": "lessons/g4-place-value-10-times-and-one-tenth-of-a-digit-s-value/sheet.pdf",
+   "extra": "lessons/g4-place-value-10-times-and-one-tenth-of-a-digit-s-value/extra.pdf",
+   "slides": 24,
+   "wrm": "Custom CCSS lesson · #33",
+   "ccss": "4.NBT.A.1, 5.NBT.A.1"
+  },
+  {
+   "id": "G4_Points_lines_line_segments_and_rays",
+   "grade": "G4",
+   "title": "Points, lines, line segments and rays",
+   "path": "lessons/g4-points-lines-line-segments-and-rays/",
+   "sheet": "lessons/g4-points-lines-line-segments-and-rays/sheet.pdf",
+   "extra": "lessons/g4-points-lines-line-segments-and-rays/extra.pdf",
+   "slides": 17,
+   "wrm": "Custom CCSS lesson · #29",
+   "ccss": "4.G.A.1"
+  },
+  {
    "id": "G4_Powers_of_10",
    "grade": "G4",
    "title": "Powers of 10",
@@ -5046,6 +5200,17 @@
    "slides": 17,
    "wrm": "WRM Year 5 · Autumn Block 3 · Step 5",
    "ccss": "4.OA.B.4"
+  },
+  {
+   "id": "G4_Problem_solving_with_coordinates",
+   "grade": "G4",
+   "title": "Problem solving with coordinates",
+   "path": "lessons/g4-problem-solving-with-coordinates/",
+   "sheet": "lessons/g4-problem-solving-with-coordinates/sheet.pdf",
+   "extra": "lessons/g4-problem-solving-with-coordinates/extra.pdf",
+   "slides": 17,
+   "wrm": "WRM Year 5 · Summer Block 2 · Step 2",
+   "ccss": "4.G.A.1, 5.G.A.1"
   },
   {
    "id": "G4_Read_and_interpret_line_graphs",
@@ -5090,6 +5255,17 @@
    "slides": 17,
    "wrm": "WRM Year 5 · Summer Block 2 · Step 1",
    "ccss": "4.G.A.1, 5.G.A.1"
+  },
+  {
+   "id": "G4_Read_and_write_numbers_to_1000000",
+   "grade": "G4",
+   "title": "Read and write numbers to 1,000,000",
+   "path": "lessons/g4-read-and-write-numbers-to-1000000/",
+   "sheet": "lessons/g4-read-and-write-numbers-to-1000000/sheet.pdf",
+   "extra": "lessons/g4-read-and-write-numbers-to-1000000/extra.pdf",
+   "slides": 17,
+   "wrm": "WRM Year 5 · Autumn Block 1 · Step 5",
+   "ccss": "4.NBT.A.2"
   },
   {
    "id": "G4_Recognise_equivalent_fractions",
