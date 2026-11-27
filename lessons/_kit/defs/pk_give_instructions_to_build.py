@@ -9,7 +9,7 @@ All pictures are drawn for this lesson."""
 import svg
 from lessons import _gd
 from defs._w07_k import _w
-from defs._pk_a import (one, choose, frame, side, stack, line_of, grid_of, dice, pos, INK, BLU)
+from defs._pk_a import (apart, one, choose, frame, side, stack, line_of, grid_of, dice, pos, INK, BLU)
 from defs._pk_b2 import two_plates
 from defs._pk_b9d import farm, screen_pair, hay_mini, ctower, pencil_h, RED, YEL, GRN
 
@@ -48,7 +48,7 @@ L = dict(
     prereq=[
         dict(q=f'Circle the cat <b>under</b> the table.{V(side(F(pos("cat", "on", "table", W=210, H=170)), F(pos("cat", "under", "table", W=210, H=170)), gap=24))}',
              a="the second picture (the cat is under the table)", slide="Circle the cat under the table."),
-        dict(q=f'Look at the yellow card. Circle the tower that is the <b>same</b>.{V(side(frame(ctower([BLU, RED, YEL], s=46), pad=10, fill="#fff7d6"), F(ctower([RED, BLU, YEL], s=46)), F(ctower([BLU, RED, YEL], s=46)), gap=26))}',
+        dict(q=f'Look at the yellow card. Circle the tower that is the <b>same</b>.{V(apart(frame(ctower([BLU, RED, YEL], s=46), pad=10, fill="#fff7d6"), side(F(ctower([RED, BLU, YEL], s=46)), F(ctower([BLU, RED, YEL], s=46)), gap=26)))}',
              a="the tower on the right (blue, red, yellow)", slide="Look at the yellow card. Circle the tower that is the same."),
     ],
     intro=dict(

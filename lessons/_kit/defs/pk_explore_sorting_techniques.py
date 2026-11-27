@@ -6,7 +6,7 @@ buttons more than one way, pasta shapes, children sort themselves, small-world a
 teaching guide. All pictures are redrawn."""
 from lessons import _gd
 from defs._pk_b1 import (btns, btngrid, one, choose, frame, side, stack, row, hoop, mixed, _w, V, RED, BLU, YEL, GRN, PUR, BRN)
-from defs._pk_a import pkpic
+from defs._pk_a import pkpic, apart
 import svg
 
 B = "btn_"
@@ -28,8 +28,8 @@ L = dict(
     wrm="WRM Reception · Autumn Block 1 · Step 5",
     warm_domains=["Matching", "Sorting"],
     warm=[
-        dict(low=dict(q=f'Circle the card that matches.{V(side(frame(one("cat", 80), pad=8, fill="#fff7d6", stroke="#c9a400"), choose(["dog", "cat", "cow"], s=66, write=False), gap=30))}', a="the cat (middle)", slide="Circle the card that matches."),
-             high=dict(q=f'Circle the card that matches.{V(side(frame(one("cat", 80), pad=8, fill="#fff7d6", stroke="#c9a400"), choose(["dog", "cat", "cow"], s=66, write=False), gap=30))}', a="the cat (middle)", slide="Circle the card that matches.")),
+        dict(low=dict(q=f'Circle the card that matches.{V(apart(frame(one("cat", 80), pad=8, fill="#fff7d6", stroke="#c9a400"), choose(["dog", "cat", "cow"], s=66, write=False)))}', a="the cat (middle)", slide="Circle the card that matches."),
+             high=dict(q=f'Circle the card that matches.{V(apart(frame(one("cat", 80), pad=8, fill="#fff7d6", stroke="#c9a400"), choose(["dog", "cat", "cow"], s=66, write=False)))}', a="the cat (middle)", slide="Circle the card that matches.")),
         dict(low=dict(q=f'Circle all the stones.{V(_w(mixed(["stone", "leaf", "stone", "acorn", "stone"], w=330, h=170, s=66, seed=2)))}', a="the 3 stones", slide="Circle all the stones."),
              high=dict(q=f'Circle all the stones.{V(_w(mixed(["stone", "leaf", "stone", "acorn", "stone"], w=330, h=170, s=66, seed=2)))}', a="the 3 stones", slide="Circle all the stones.")),
     ],
