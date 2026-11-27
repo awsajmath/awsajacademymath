@@ -177,3 +177,68 @@ attach(L, {
           "Circling False. Note it.", reveals="Knows the edges of a rectangular prism."),
     ],
 })
+
+
+# ---- 27 Nov (player QA gaps): Visual / concrete support card on every problem; tools on every problem; warm-up wording
+from defs._g2gap import S, close_gaps, TF, COL, BUN  # noqa: E402
+
+
+def _3d(name, show=("edges", "vertices")):
+    return {"k": "shapes3d", "shape": name, "show": list(show)}
+
+
+def _cubes(n):
+    return {"k": "objects", "kind": "cube", "n": n}
+
+
+def _kit(name, word, e, v):
+    return S([f"Build a {word} with straws and clay balls (or use the 3D tool).", f"Mark each straw as you count it: {e}. Each ball: {v}."],
+             [f"Draw the {word}. Tick each edge as you count it.", "Dot each corner as you count it."],
+             "“1 straw for each edge. 1 clay ball for each vertex.”", [_3d(name)])
+
+
+def _count(n):
+    return S([f"Build the shape with real cubes. Take it apart and count: {n}."], ["Count the cubes you see. Then the hidden ones behind or under."], "“Count every cube once, the hidden ones too.”", [_cubes(n)])
+
+
+close_gaps(L, {
+    "prereq": [
+        S(["Hold a cube (a dice). Feel the flat faces and straight edges."], ["Draw a cube: 2 squares joined at the corners."], "“6 square faces: a cube.”", [_3d("cube", ("faces",))]),
+        S(["Hold a cube. Put a sticker on each face as you count: 6."], ["Draw the net of a cube: 6 squares."], "“A cube has 6 faces.”", [_3d("cube", ("faces", "net"))]),
+        S(["Hold a box. Feel the flat faces: some long rectangles."], ["Draw the box: 2 rectangles joined at the corners."], "“Rectangle faces: a rectangular prism.”", [_3d("cuboid", ("faces",))]),
+    ],
+    "ido": [
+        _kit("cube", "cube", 12, 8), _count(8), _kit("square pyramid", "square-based pyramid", 8, 5),
+    ],
+    "wedo": [
+        _kit("cuboid", "rectangular prism", 12, 8), _count(6),
+        S(["Hold a pyramid. Count its edges with a finger: 8.", "We did not build it to know."], ["Draw the pyramid. Tick each edge."], "“Straws = edges. Count the edges.”", [_3d("square pyramid")]),
+        S(["Try to build a cone with cubes. The cubes make steps, not a smooth curve."], ["Draw a cone. Ring the curved surface."], "“Cubes are flat. A cone is curved.”", [_3d("cone", ("faces",)), _cubes(6)]),
+    ],
+    "youdo": [
+        _kit("triangular pyramid", "triangular pyramid", 6, 4), _count(4),
+        S(["Build a cube with straws and balls.", "Count: 12 straws, 8 balls. Find that kit."], ["Draw a cube. Tick the edges, dot the corners."], "“Match the kit to the edges and vertices.”", [_3d("cube")]),
+        _kit("triangular prism", "triangular prism", 9, 6), _count(5),
+        S(["Build a rectangular prism: 12 straws.", "Build a second one: 12 more. 12 + 12 = 24."], ["Draw 2 prisms. Write 12 on each."], "“Double 12 is 24.”", [_3d("cuboid"), COL("+", 12, 12)]),
+        S(["Build a square-based pyramid: 8 straws, 5 balls.", "Ali has 10 and 6: enough, with some left."], ["Draw the pyramid. Count edges and corners. Compare with 10 and 6."], "“Enough means the same or more.”", [_3d("square pyramid")]),
+        S(["Build a prism with straws. Turn it over.", "Count the straws again: still 12."], ["Draw it 2 ways. Same edges, same lengths."], "“Turning does not change the shape.”", [_3d("cuboid")]),
+    ],
+    "exit": [
+        _kit("square pyramid", "square-based pyramid", 8, 5),
+        _kit("cuboid", "rectangular prism", 12, 8),
+    ],
+}, [
+    dict(intro="In this box we add 6 + 9.", steps=["Take 1 from 6 to make 10 with 9.", "10 + 5 = 15."], point="Make 10 first.",
+         ell="Frame: “6 + 9 = ___.”", tier2="Use 2 ten frames.", watch="Writing 14. Response: “Count on from 9.”", tools=[TF(9, 6)],
+         support=S(["Put 9 and 6 counters in 2 ten frames. Move 1 over: 10 and 5."], ["Draw 2 ten frames. Move 1 dot."], "“9 and 1 make 10.”", [TF(9, 6)])),
+    dict(intro="In this box we read one row of a picture graph.", steps=["Find the Dog row.", "Count each picture once: 5."], point="Each picture is 1 child.",
+         ell="Frame: “___ children chose dog.”", tier2="Put a counter on each picture.", watch="Reading the wrong row. Response: “Find the word Dog first.”",
+         tools=[{"k": "barchart", "mode": "picture", "cats": ["Dog"], "vals": [5], "key": 1, "unit": "child"}],
+         support=S(["Put a cube on each dog picture. Count the cubes."], ["Point to the Dog row. Count."], "“1 picture, 1 child.”", [{"k": "barchart", "mode": "picture", "cats": ["Dog"], "vals": [5], "key": 1, "unit": "child"}])),
+    dict(intro="In this box we take money away.", steps=["5 tens take away 2 tens.", "3 tens: 30 dh."], point="Use 5 − 2 = 3, so 50 − 20 = 30.",
+         ell="Frame: “50 dh − 20 dh = ___ dh.”", tier2="Use 10 dh coins.", watch="Writing 3. Response: “3 tens. Write 30.”", tools=[{"k": "coins", "coins": [10, 10, 10, 10, 10]}],
+         support=S(["Put out five 10 dh coins. Take 2 away: 30."], ["Draw 5 coins. Cross out 2."], "“5 tens − 2 tens = 3 tens.”", [{"k": "coins", "coins": [10, 10, 10, 10, 10]}])),
+    dict(intro="In this box we add 34 + 25.", steps=["Ones: 4 + 5 = 9.", "Tens: 3 + 2 = 5.", "Write 59."], point="Ones with ones, tens with tens.",
+         ell="Frame: “34 + 25 = ___.”", tier2="Build with base 10.", watch="Writing 14 (adds the tens as ones). Response: “5 tens is 50.”", tools=[COL("+", 34, 25)],
+         support=S(["Build 34 and 25. Push the rods together, then the cubes."], ["Draw sticks and dots."], "“5 tens and 9 ones.”", [BUN(59)])),
+])

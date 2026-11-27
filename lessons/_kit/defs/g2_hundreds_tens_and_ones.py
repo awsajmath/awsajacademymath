@@ -235,3 +235,63 @@ for p, g in zip(L["exit"], [
         tools=[{"k": "pvchart", "digits": 326}], point="Order of the parts does not change the value.", ell="Frame: “The number is ___.”", tier2="Allow a chart.",
         watch="Agreeing 263. Response: “Which part is the hundreds?”", reveals="Knows the order of the parts does not change the number."),
 ]): p["guide"] = g
+
+
+# ---- 27 Nov (player QA gaps): Visual / concrete support card on every problem; wording and tools for each warm-up box
+from defs._g2gap import S, close_gaps, PV, BUN, COL, SHAPE, BAR_PW  # noqa: E402
+
+PVC = "Use place value counters (or base 10) on a place value chart."
+
+
+def _read(n, say="“Count each column. Hundreds, tens, ones.”"):
+    h, t, o = n // 100, n // 10 % 10, n % 10
+    return S([PVC, f"Count the hundreds: {h}. The tens: {t}. The ones: {o}."], ["Write the count under each column.", f"{h * 100} + {t * 10} + {o} = {n}."], say, [PV(n)])
+
+
+def _make(n):
+    h, t, o = n // 100, n // 10 % 10, n % 10
+    return S([PVC, f"Put {h} hundreds, {t} tens and {o} ones in their columns."], ["Draw the chart. Draw circles: 100 in H, 10 in T, 1 in O."], "“Each digit tells how many counters.”", [PV(n)])
+
+
+def _seven(total, h):
+    return S([f"Take {total} counters. Put {h} in the hundreds.", f"Put the other {total - h} in tens or ones. Read the number."], ["Draw the chart. Draw the counters. Try another way."], f"“{h} hundreds first. The rest can move.”", [PV(h * 100 + (total - h) * 10), PV(h * 100 + total - h)])
+
+
+close_gaps(L, {
+    "prereq": [
+        S(["Put 2 flats and 5 rods on a chart.", "Read it: 250."], ["Write 2 in H, 5 in T, 0 in O."], "“2 hundreds and 5 tens is 250.”", [PV(250)]),
+        S(["Build 384. Point to the rods: 8 tens."], ["Draw the chart. Ring the tens column."], "“8 tens is worth 80.”", [PV(384)]),
+        S(["Build 500. Count the flats: 5."], ["Draw 5 squares of 100."], "“500 is 5 hundreds.”", [PV(500)]),
+    ],
+    "ido": [_read(358), _read(233, "“Sort them first: 100s, 10s, 1s.”")],
+    "wedo": [
+        _make(423), _read(305, "“No tens: write a 0.”"), _seven(7, 4),
+        S(["Put the counters in the chart: hundreds first, then tens, then ones.", "Read it: 438."], ["Write the parts in order: H, T, O."], "“The order we say them does not matter. The place does.”", [PV(438)]),
+    ],
+    "youdo": [
+        _read(268), _read(374), _make(476),
+        S(["Build 832. Count the rods: 3.", "Build 457. Count the flats: 4."], ["Draw both. Ring the column asked for."], "“Look in the right column.”", [PV(832), PV(457)]),
+        S(["Build 209: no rods. 0 tens.", "Build 73: no flats. 0 hundreds."], ["Draw both. An empty column is 0."], "“An empty column is 0.”", [PV(209), PV(73)]),
+        S(["Put the counters in the chart: 5 hundreds, 0 tens, 1 one.", "Read it: 501."], ["Write a digit in every column, 0 too."], "“5 hundreds is 500, not 50.”", [PV(501)]),
+        S(["Put 4 flats, 21 rods, 14 cubes.", "Swap 20 rods for 2 flats. Swap 10 cubes for 1 rod.", "6 flats, 2 rods, 4 cubes: 624."], ["Write 400 + 210 + 14. Add."], "“10 of a kind swap for 1 of the next.”", [PV(624), BUN(224)]),
+        _seven(6, 3),
+    ],
+    "exit": [
+        _read(528),
+        S(["Put the counters in the chart: 3 hundreds, 2 tens, 6 ones.", "Read it: 326."], ["Write the parts in the H T O chart."], "“Hundreds go first in the number.”", [PV(326)]),
+    ],
+}, [
+    dict(intro="In this box we measure a crayon.", steps=["The crayon starts at 0.", "It ends at 6.", "Write 6 cm."], point="Start at 0. The end mark is the length.",
+         ell="Frame: “The crayon is ___ cm long.”", tier2="Count the spaces from 0.", watch="Writing 7 (counts marks). Response: “Count the spaces.”",
+         tools=[{"k": "ruler", "unit": "cm", "start": 0, "end": 6, "length": 10, "object": "crayon"}],
+         support=S(["Lay a crayon on a ruler at 0. Read the end."], ["Draw the crayon from 0. Count the spaces."], "“Start at 0.”", [{"k": "ruler", "unit": "cm", "start": 0, "end": 6, "length": 10, "object": "crayon"}])),
+    dict(intro="In this box we count the sides.", steps=["Put a dot on one side.", "Count each side once: 5."], point="Count each straight side once.",
+         ell="Frame: “It has ___ sides.”", tier2="Touch each side.", watch="Counting a side twice. Response: “Start at the dot.”", tools=[SHAPE("pentagon")],
+         support=S(["Make it with 5 straws."], ["Number each side."], "“5 sides.”", [SHAPE("pentagon")])),
+    dict(intro="In this box we count the money.", steps=["25.", "35, 45.", "46, 47."], point="Count the biggest coins first, then count on.",
+         ell="Frame: “There are ___ dirhams.”", tier2="Use play coins.", watch="Writing 5. Response: “What is each coin worth?”", tools=[{"k": "coins", "coins": [25, 10, 10, 1, 1]}],
+         support=S(["Use play coins. Count on: 25, 35, 45, 46, 47."], ["Write the total under each coin."], "“Count the value.”", [{"k": "coins", "coins": [25, 10, 10, 1, 1]}])),
+    dict(intro="In this box we solve a story: Ali gets more cards.", steps=["Gets more means add.", "38 + 24: ones 8 + 4 = 12, exchange.", "Tens: 3 + 2 + 1 = 6. 62."], point="More cards: the total gets bigger, so add.",
+         ell="Frame: “Ali has ___ cards now.”", tier2="Act it out with cubes.", watch="Writing 14 (subtracts) or 52. Response: “Gets more: add. Add the exchanged ten.”", tools=[BAR_PW("?", [38, 24], "cards"), COL("+", 38, 24)],
+         support=S(["Build 38 and 24 with base 10. Swap 10 cubes for a rod: 62."], ["Draw a bar: 38 and 24, ? on top."], "“The parts make the whole.”", [BAR_PW("?", [38, 24], "cards"), BUN(62)])),
+])

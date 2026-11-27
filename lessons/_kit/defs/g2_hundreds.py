@@ -266,3 +266,66 @@ L["youdo"].insert(3, dict(stars=2, prompt="Count the tens. How many groups of 10
         ell="Frame: “10 tens make 1 hundred. There are ___ tens left.”",
         tier2="Use 15 real rods. Lay 10 rods on a hundred flat to see they match. Then count what is left.",
         watch="Writing 15 groups or 2 groups. Response: “How many tens make 1 hundred? Is 15 enough for 2 hundreds?”")))
+
+
+# ---- 27 Nov (player QA gaps): Visual / concrete support card on every problem; wording and tools for each warm-up box
+from defs._g2gap import S, close_gaps, PV, BUN, NLJ, SHAPE, CLK, BAR_PW, COL  # noqa: E402
+
+
+def _l100(jumps=None, labels="all"):
+    t = {"k": "numberline", "from": 0, "to": 1000, "step": 100, "labels": labels}
+    if jumps: t["jumps"] = jumps
+    return t
+
+
+def _up(a, n, s=100):
+    return [[a + s * i, a + s * (i + 1), f"+{s}"] for i in range(n)]
+
+
+FLATS = "Use base 10 flats (or bags of 100 straws)."
+
+close_gaps(L, {
+    "prereq": [
+        S(["Put out 4 rods. Count in 10s: 10, 20, 30, 40."], ["Draw 4 sticks. Count in 10s."], "“4 tens is 40.”", [BUN(40)]),
+        S(["Put out 9 rods. Add 1 more: 10 rods.", "10 rods is the same as 1 flat: 100."], ["Draw a line in 10s. Jump 10 from 90."], "“10 tens make 100.”", [NLJ(0, 100, 10, [[90, 100, "+10"]]), BUN(100)]),
+        S([FLATS + " Count them: 100, 200, 300."], ["Draw 3 squares. Count in 100s."], "“3 hundreds is 300.”", [PV(300)]),
+    ],
+    "ido": [
+        S([FLATS + " Touch each one: 100, 200, 300, 400, 500."], ["Draw a line in 100s. Jump 5 times."], "“5 hundreds is 500.”", [PV(500), _l100(_up(0, 5), "ends")]),
+        S(["Lay 10 rods on a flat: they cover it. 100 is 10 tens.", "Do it again for a second flat: 20 tens."], ["Draw 2 flats. Split each into 10 rods."], "“1 hundred is 10 tens.”", [BUN(200), PV(200)]),
+    ],
+    "wedo": [
+        S(["Lay 10 rods on a flat: they match. Lay 9 rods: a gap."], ["Count the tens in each picture: 10 and 9."], "“10 tens make 100.”", [BUN(100), BUN(90)]),
+        S([FLATS + " Add one flat at a time. Say each number."], ["Draw the track. Write +100 between boxes."], "“Add 100 each time.”", [_l100(_up(100, 6), [100, 200, 400, 700])]),
+        S([FLATS + " One flat for each box: 100, 200, 300, 400."], ["Draw 4 boxes. Write the running total."], "“4 hundreds is 400.”", [PV(400)]),
+        S([FLATS + " Put out 5. Add 2 more: count 600, 700."], ["Draw a bar: 500 and 200, ? on top."], "“5 hundreds and 2 hundreds is 7 hundreds.”", [BAR_PW("?", [500, 200], "counters"), PV(700)]),
+    ],
+    "youdo": [
+        S([FLATS + " One flat for each bag: count to 600."], ["Draw 6 bags. Write the running total."], "“6 hundreds is 600.”", [PV(600)]),
+        S([FLATS + " Count them: 100, 200, 300."], ["Draw the flats. Count in 100s."], "“3 hundreds is 300.”", [PV(300)]),
+        S([FLATS + " Add one flat at a time. Say each number."], ["Draw the track. Write +100 between boxes."], "“Add 100 each time.”", [_l100(_up(200, 5), [200, 300, 600])]),
+        S(["Put out 15 rods. Lay 10 on a flat: 1 hundred.", "5 rods are left."], ["Draw 15 sticks. Ring 10."], "“10 tens make 1 hundred.”", [BUN(150), PV(150)]),
+        S([FLATS + " Start with 9. Take one away at a time."], ["Draw the track. Write −100 between boxes."], "“Count back 100 each time.”", [_l100([[900 - 100 * i, 800 - 100 * i, "−100"] for i in range(4)], [500, 700, 900])]),
+        S(["Put out 15 rods. Swap 10 rods for 1 flat.", "1 flat, 5 rods left."], ["Draw 15 sticks. Ring 10."], "“15 tens is 1 hundred and 5 tens.”", [BUN(150)]),
+        S(["Say the 100s together with a flat for each: 100, 200 ...", "Stop at each card. Did we say it?"], ["100s end in 00."], "“We say 100, 200 ... 1,000.”", [_l100()]),
+        S([FLATS + " Put out 4. Add flats until there are 7.", "Count what you added: 3."], ["Draw a bar of 700: 400 and ?."], "“Count on in 100s from 400.”", [BAR_PW(700, [400, "?"]), _l100(_up(400, 3))]),
+        S(["Put out 10 flats. Count: 100 ... 1,000.", "10 hundreds is 1 thousand."], ["Draw 10 squares in a row. Count in 100s."], "“Ten hundreds is 1,000.”", [{"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": 1000}]),
+    ],
+    "exit": [
+        S(["Lay 10 rods on a flat: 10 tens.", "Do it for 6 flats: 60 tens."], ["Draw 1 flat split into 10 rods."], "“1 hundred is 10 tens.”", [BUN(100), BUN(600)]),
+        S([FLATS + " Count to 9. Add 1 more: 10 hundreds."], ["Draw a line in 100s. Jump 100 from 900."], "“10 hundreds is 1,000.”", [_l100([[900, 1000, "+100"]])]),
+    ],
+}, [
+    dict(intro="In this box we count the sides of a pentagon.", steps=["Put a dot on one side.", "Count each side once: 5."], point="A pentagon has 5 sides.",
+         ell="Frame: “A pentagon has ___ sides.”", tier2="Make it with 5 straws.", watch="Counting a side twice. Response: “Start at the dot.”", tools=[SHAPE("pentagon")],
+         support=S(["Make it with 5 straws."], ["Number each side."], "“5 sides.”", [SHAPE("pentagon")])),
+    dict(intro="In this box we count the money.", steps=["25.", "35.", "40, 41."], point="Count the biggest coins first, then count on.",
+         ell="Frame: “There are ___ dirhams.”", tier2="Use play coins.", watch="Writing 4. Response: “What is each coin worth?”", tools=[{"k": "coins", "coins": [25, 10, 5, 1]}],
+         support=S(["Use play coins. Count on: 25, 35, 40, 41."], ["Write the total under each coin."], "“Count the value.”", [{"k": "coins", "coins": [25, 10, 5, 1]}])),
+    dict(intro="In this box we read the clock.", steps=["The long hand is on 6: half past.", "The short hand is past 7.", "Circle half past 7."], point="Long hand on 6: half past.",
+         ell="Frame: “It is half past ___.”", tier2="Move the hands on a clock.", watch="Circling 7 o'clock. Response: “Where is the long hand?”", tools=[CLK("7:30")],
+         support=S(["Set a clock to 7:00. Move the long hand to 6."], ["Draw the clock. Shade the half."], "“Long hand on 6: half past.”", [CLK("7:30")])),
+    dict(intro="In this box we solve a story: Noor gives away stickers.", steps=["Gives away means take away.", "26 − 6 = 20. 20 − 3 = 17."], point="Fewer stickers are left, so subtract.",
+         ell="Frame: “Noor has ___ stickers left.”", tier2="Act it out with cubes.", watch="Writing 35 (adds). Response: “Gives away: fewer left.”", tools=[BAR_PW(26, [9, "?"], "stickers"), NLJ(15, 30, 1, [[26, 20, "−6"], [20, 17, "−3"]])],
+         support=S(["Build 26. Take away 9: take 6, swap a rod, take 3 more: 17."], ["Draw a line. Jump back 6 to 20, then 3 to 17."], "“Back to 20 first.”", [BAR_PW(26, [9, "?"], "stickers"), BUN(26)])),
+])

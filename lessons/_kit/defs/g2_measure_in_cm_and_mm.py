@@ -303,3 +303,65 @@ L["warm4"] = [
 L["warm"] = [dict(low=w, high=w) for w in L["warm4"]]
 L["warm_domains"] = [w["strand"] for w in L["warm4"]]
 L["student_intro"] = "In this lesson we will measure lengths in centimeters and millimeters."
+
+
+# ---- 27 Nov (player QA gaps): Visual / concrete support card on every problem; wording and tools for each warm-up box
+from defs._g2gap import S, close_gaps, CONV, NLJ, BUN, TF, ARR, EQG, CLK  # noqa: E402
+
+
+def _r(end, obj="pencil", start=0, length=10):
+    return {"k": "ruler", "unit": "cm", "mm": True, "length": length, "start": start, "end": end, "object": obj}
+
+
+def _cm(end, obj):
+    c, m = int(end), round(end * 10) % 10
+    return S([f"Lay a real {obj} on a ruler at 0.", f"Read the last full cm: {c}. Count the small marks after it: {m} mm."],
+             [f"Draw the {obj} on a ruler line. Ring the {c} cm mark.", f"Count {m} small marks on to the end."], "“Count the cm, then the mm.”", [_r(end, obj), CONV("cm-mm", [1, c])])
+
+
+def _draw(c, m):
+    return S([f"Put the ruler down. Make a dot at 0.", f"Count to {c} cm, then {m} small marks on. Make a dot. Join the dots."],
+             [f"Draw a line and check it: it ends {m} mm past {c} cm."], f"“{c} cm and {m} mm is {10 * c + m} mm.”", [_r(c + m / 10, "pencil")])
+
+
+close_gaps(L, {
+    "prereq": [
+        S(["Lay a pencil on a ruler at 0. Read the end: 4."], ["Draw the pencil from 0. Count the cm spaces."], "“Start at 0.”", [_r(4.0, length=10)]),
+        S(["Look at 1 cm on a ruler. Count the small marks inside: 10."], ["Draw 1 cm. Draw 10 small marks inside."], "“10 mm make 1 cm.”", [_r(1.0, length=2), CONV("cm-mm", [1])]),
+        S(["Show 5 cm on a ruler, then 5 small marks."], ["Draw 5 cm and 5 mm side by side."], "“1 cm is 10 mm, so 5 cm is longer.”", [_r(5.0, length=6), CONV("cm-mm", [5])]),
+    ],
+    "ido": [
+        S(["Lay an eraser on a ruler at 0. It ends on 5 exactly."], ["Draw it on a ruler line. No small marks after 5."], "“Exactly 5 cm: 0 mm more.”", [_r(5.0, "stick")]),
+        _cm(2.8, "crayon"),
+        S(["Lay a straw on a ruler at 0. It ends at 9 cm and 5 small marks.", "Compare with a meter stick: 95 cm is far longer."], ["Draw it on a ruler. Count 9 cm, then 5 mm."], "“95 mm is 9 cm and 5 mm, not 95 cm.”", [_r(9.5, "stick", length=11), CONV("cm-mm", [1, 9])]),
+    ],
+    "wedo": [
+        _cm(4.5, "pencil"), _cm(3.7, "ribbon"), _draw(5, 6),
+        S(["Build 4 cm and 5 mm on a ruler: 4 big spaces and 5 small marks.", "Count all the small marks: 45."], ["Draw it. Write 40 mm + 5 mm."], "“4 cm is 40 mm. 40 + 5 = 45 mm.”", [_r(4.5), CONV("cm-mm", [4])]),
+    ],
+    "youdo": [
+        _cm(8.5, "pencil"), _cm(4.9, "crayon"), _cm(3.2, "pencil"),
+        S(["Measure A and B one at a time, each from 0."], ["Draw each on a ruler line. Count cm, then mm."], "“Count the cm, then the mm.”", [_r(6.4), _r(2.3)]),
+        _draw(5, 7),
+        S(["Count the mm on the ruler: 63.", "Every 10 mm is 1 cm: 6 cm and 3 mm."], ["Ring each group of 10 mm. Count the groups."], "“60 mm is 6 cm. 3 mm left.”", [_r(6.3, "stick"), CONV("cm-mm", [1, 6])]),
+        S(["Slide the glue stick to start at 0.", "Now read the end."], ["Draw it. Ring where it starts: not 0."], "“Start at 0, or count the spaces.”", [_r(6.4, "stick", start=0.6)]),
+        S(["Draw Sara's line: 54 mm.", "Rub out 5 mm from the end: 49 mm."], ["Draw a mm line 44 to 54. Jump back 5 from 54."], "“5 mm shorter: take away 5 mm.”", [_r(5.4, "ribbon"), NLJ(44, 54, 1, [[54, 49, "−5"]])]),
+    ],
+    "exit": [
+        _cm(3.5, "stick"),
+        S(["Show 8 cm on a ruler: 80 small marks. 5 more: 85."], ["Draw 8 cm and 5 mm. Write 80 + 5."], "“8 cm is 80 mm.”", [_r(8.5), CONV("cm-mm", [8])]),
+    ],
+}, [
+    dict(intro="In this box we add 46 + 7.", steps=["Take 4 from 7 to make 50.", "50 + 3 = 53."], point="Make the next ten first.",
+         ell="Frame: “46 + 7 = ___.”", tier2="Use a ten frame.", watch="Writing 43 or 413. Response: “Count on from 46.”", tools=[NLJ(45, 55, 1, [[46, 50, "+4"], [50, 53, "+3"]])],
+         support=S(["Build 46. Add 4 cubes to make a ten: 50. Add 3 more: 53."], ["Draw a line. Jump +4 to 50, then +3."], "“Make the next ten.”", [BUN(46), TF(6, 7)])),
+    dict(intro="In this box we count the money.", steps=["25.", "35, 40.", "41, 42."], point="Count the biggest coins first, then count on.",
+         ell="Frame: “There are ___ dirhams.”", tier2="Use play coins.", watch="Writing 5. Response: “What is each coin worth?”", tools=[{"k": "coins", "coins": [25, 10, 5, 1, 1]}],
+         support=S(["Use play coins. Count on: 25, 35, 40, 41, 42."], ["Write the total under each coin."], "“Count the value.”", [{"k": "coins", "coins": [25, 10, 5, 1, 1]}])),
+    dict(intro="In this box we find 4 × 3.", steps=["4 groups of 3.", "Count in 3s: 3, 6, 9, 12."], point="4 × 3 is 4 groups of 3.",
+         ell="Frame: “4 groups of 3 is ___.”", tier2="Make 4 groups of 3 cubes.", watch="Writing 7 (adds). Response: “Count every cube.”", tools=[EQG(4, 3)],
+         support=S(["Put 3 cubes on each of 4 plates. Count in 3s."], ["Draw 4 circles of 3 dots."], "“4 threes is 12.”", [ARR(4, 3)])),
+    dict(intro="In this box we say how many minutes in half an hour.", steps=["1 hour is 60 minutes.", "Half of 60 is 30."], point="The long hand goes half way round: 30 minutes.",
+         ell="Frame: “Half an hour is ___ minutes.”", tier2="Count in 5s from 12 to 6.", watch="Writing 50 or 15. Response: “Count in 5s to the 6.”", tools=[CLK("3:00", "3:30")],
+         support=S(["Set a clock to 3:00. Move the long hand to 6: 30."], ["Draw the clock. Shade half."], "“Half way round is 30 minutes.”", [CLK("3:00", "3:30")])),
+])
