@@ -32,9 +32,9 @@ L = dict(
     ccss="",
     wrm="WRM Year 3 · Summer Block 4 · Step 9",
     prereq=[
-        dict(q=wq("Circle the 3D shape.", row([pshape("square", 90), solid("cube", 110, "blue"), pshape("circle", 70)], gap=30)) + mc(["A", "B", "C"]),
+        dict(q=wq("Circle the 3D shape.", row([pshape("square", 120), solid("cube", 150, "blue"), pshape("circle", 100)], gap=30)) + mc(["A", "B", "C"]),
              a="b) B (the cube)", slide="Which shape is 3D?"),
-        dict(q=wq("Name the shape of this face.", pshape("square", 80)) + f'<p class="frame">{pick("square", "circle", "triangle")}</p>', a="square",
+        dict(q=wq("Circle the shape of this face.", pshape("square", 80)) + f'<p class="frame">{pick("square", "circle", "triangle")}</p>', a="square",
              slide="What shape is this face?"),
         dict(q=wq("Write the number of sides.", pshape("rectangle", 60)) + big("{B} sides"), a="4", slide="How many sides does a rectangle have?"),
     ],
@@ -61,8 +61,8 @@ L = dict(
     ],
     youdo=[
         dict(stars=1, prompt="Write the name of the shape.", svg=solid("sphere", 140, "pink"), work=fr("It is a {B}."), a="sphere"),
-        dict(stars=1, prompt="How many faces does a cube have?", svg=solid("cube", 140, "yellow"), work=fr("{B} faces"), a="6"),
-        dict(stars=1, prompt="Which shape is a cylinder? Circle.", svg=solids(["cone", "cylinder", "sphere"], size=100), work=mc(["A", "B", "C"]), a="b) B"),
+        dict(stars=1, prompt="Count the flat faces of the cylinder.", svg=solid("cylinder", 140, "yellow"), work=fr("{B} flat faces"), a="2"),
+        dict(stars=1, prompt="Circle the cylinder.", svg=solids(["cone", "cylinder", "sphere"], size=100), work=mc(["A", "B", "C"]), a="b) B"),
         dict(stars=2, prompt="Count the faces, edges and vertices.", svg=solid("prism", 160, "orange"), work=FEV, a="5 faces, 9 edges, 6 vertices"),
         dict(stars=2, prompt="Complete the table.", wide=True,
              svg=dtable(["Shape", "Faces", "Edges", "Vertices"], [["rectangular prism", None, None, None], ["pyramid", None, None, None]],
@@ -75,7 +75,7 @@ L = dict(
              work=mc(["cube", "pyramid", "cylinder"]), a="a) cube"),
     ],
     exit=[
-        dict(wide=True, prompt="Count the faces, edges and vertices.", svg=solid("cuboid", 150, "blue"), work=FEV, a="6 faces, 12 edges, 8 vertices"),
+        dict(wide=True, prompt="Count the faces, edges and vertices.", svg=solid("cuboid", 210, "blue"), work=FEV, a="6 faces, 12 edges, 8 vertices"),
         dict(wide=True, prompt="Write the name of the shape.", svg=solid("cone", 130, "orange"), work=fr("It is a {B}."), a="cone"),
     ],
 )
@@ -142,7 +142,7 @@ attach(L, {
           "Writing square for A. Response: “Is it flat or solid?”", tools=[S3("cube", "sphere", "cylinder")]),
         N("In this problem we describe a pyramid.", "A square base and 4 triangle faces: 5 faces; 4 base edges and 4 up to the top: 8 edges; 4 base vertices and 1 top: 5.",
           ["Faces: 1 base, 4 sides.", "Edges: 4 at the bottom, 4 up.", "Vertices: 4 and 1."], "Partners: A touches, B counts.",
-          "Real pyramid with stickers.", "Forgetting the base. Response: " + TC, tools=[S3("pyramid")]),
+          "Real pyramid with stickers.", "Forgetting the base. Response: " + TC, tools=[S3("square pyramid")]),
         N("In this problem we circle all the shapes with a curved surface.", "Cone, sphere and cylinder roll: they have a curved surface.",
           ["Check each: does it roll?", "Circle B, C and E."], "Read “circle all”: more than 1 answer.", "Roll real solids on the desk.",
           "Missing the cone. Response: “Does it roll?”", tools=[S3("cone", "sphere", "cylinder")]),
@@ -152,20 +152,22 @@ attach(L, {
     "youdo": [
         N("In this problem we name a sphere.", "Round all over, no flat faces: a sphere.", ["1. Look: round all over.", "2. Write sphere."], "Frame: “It is a sphere.”",
           "Hold a ball.", "Writing circle. Response: “A circle is flat. This is solid.”", tell="“Use the 3D name.”", tools=[S3("sphere")]),
-        N("In this problem we count the faces of a cube.", "6 faces, 3 of them hidden.", ["1. Count the faces we see: 3.", "2. Add the hidden: 6."],
-          "Frame: “A cube has 6 faces.”", "Real cube with stickers.", "Writing 3. Response: " + TC, tell=TC, tools=[S3("cube")]),
+        N("In this problem we count the flat faces of a cylinder.", "A cylinder has 2 flat faces (circles), top and bottom; the rest is a curved surface, not a face.",
+          ["1. Find the top circle: 1.", "2. Turn it: the bottom circle: 2.", "3. Write 2."],
+          "Frame: “A cylinder has 2 flat faces.”", "Hold a real cylinder; press each end on paper.", "Writing 1 or 3. Response: " + TC + " “Is the curved part flat?”",
+          tell=TC, tools=[S3("cylinder")]),
         N("In this problem we choose the cylinder.", "B has 2 circle faces and a curved surface: a cylinder (a test format: circle 1 answer).",
           ["1. Look at each shape.", "2. Find 2 circle faces.", "3. Circle b."], "Read the choices aloud.", "Match a real cylinder.",
           "Circling the cone. Response: “How many circle faces?”", tell="“A cylinder has 2 circle faces.”", tools=[S3("cylinder", "cone")]),
         N("In this problem we describe a triangular prism.", "★★ 2 triangle faces and 3 rectangle faces: 5; edges 3, 3 and 3: 9; vertices 3 and 3: 6.",
           ["1. Count the faces.", "2. Count the edges.", "3. Count the vertices."], "Frame: “It has 5 faces, 9 edges and 6 vertices.”",
-          "Real prism with stickers.", "Counting only the faces we see. Response: " + TC, tell="“One thing at a time.”", tools=[S3("prism")]),
+          "Real prism with stickers.", "Counting only the faces we see. Response: " + TC, tell="“One thing at a time.”", tools=[S3("triangular prism")]),
         N("In this problem we complete a table.", "★★ Rectangular prism 6, 12, 8; pyramid 5, 8, 5.", ["1. Do the rectangular prism row.", "2. Do the pyramid row."],
           "Read the headings aloud.", "Give the real solids.", "Writing in the wrong column. Response: “Read the heading.”", tell="“Fill one row at a time.”",
-          tools=[S3("cuboid", "pyramid")]),
+          tools=[S3("cuboid", "square pyramid")]),
         N("In this problem we circle all the shapes with only flat faces.", "★★ Cube, pyramid and rectangular prism have only flat faces; the cone and sphere are curved.",
           ["1. Check each: any curved surface?", "2. Circle A, C and E."], "Frame: “It has only flat faces.”", "Roll each real solid.",
-          "Circling the cone. Response: “Does it roll?”", tell="“There can be more than 1 answer.”", tools=[S3("cube", "pyramid", "cone")]),
+          "Circling the cone. Response: “Does it roll?”", tell="“There can be more than 1 answer.”", tools=[S3("cube", "square pyramid", "cone")]),
         N("In this problem we explain Tiny's mistake.", "★★★ A cube is 3D; each of its faces is a square (2D).", ["1. Circle False.", "2. Circle 3D.", "3. Write squares."],
           "Frame: “A cube is 3D. Its faces are squares.”", "Hold a cube and a square card side by side.", "Writing square. Response: “The face is a square.”",
           tell="“Solid or flat?”", reveals="Keeps 2D and 3D words apart. Skip if overloaded.", tools=[S3("cube")]),
@@ -181,3 +183,75 @@ attach(L, {
     ],
 })
 finish(L)
+
+# ---------- 26 Nov: visual / concrete support card on every problem; warm-up guides (def-only) ----------
+from lessons import _gd as _G26  # noqa: E402
+
+
+def _S(c, v, s, t):
+    return _G26(support=dict(concrete=c, visual=v, say=s, tools=t))
+
+
+def _add_support(L, cards):
+    for k, lst in cards.items():
+        assert len(lst) == len(L[k]), (L["id"], k, len(lst), len(L[k]))
+        for p, c in zip(L[k], lst):
+            p["guide"] = p.get("guide", "") + c
+
+
+S3F = lambda name: {"k": "shapes3d", "shape": name, "show": ["faces", "edges", "vertices", "faces2d"]}
+DESC = lambda name, real, f, e, v, how: _S([f"Hold a real {real}.", "Put a sticker on each face as you count.", "Run a finger along each edge; dot each vertex."],
+                                           [f"Draw the {real}: dash the hidden edges.", how], f"“A {real} has {f} faces, {e} edges and {v} vertices.”", [S3F(name)])
+NAME = lambda shapes, say: _S(["Hold each real solid.", "Roll it, stand it, touch the faces.", "Match it to its word card."], ["Point to each picture.", "Say its name with the word card."], say,
+                              [{"k": "shapes3d", "shapes": shapes}])
+_add_support(L, {
+    "prereq": [
+        _S(["Hold a cube and a square card.", "Which can stand up and be held? The cube."], ["Look at each picture.", "Shading and depth show a solid."], "“A 3D shape is solid. A 2D shape is flat.”",
+           [{"k": "shapes3d", "shape": "cube"}, {"k": "shapes2d", "shapes": ["square", "circle"]}]),
+        _S(["Press a cube face on paper and trace it.", "Count the sides: 4, all equal."], ["Trace each side with a finger.", "4 equal sides: a square."], "“The face is a square.”",
+           [{"k": "shapes2d", "shape": "square", "show": ["sides"]}]),
+        _S(["Trace a rectangle card with a finger.", "Count each side: 4."], ["Number the sides 1, 2, 3, 4."], "“A rectangle has 4 sides.”", [{"k": "shapes2d", "shape": "rectangle", "show": ["sides"]}]),
+    ],
+    "ido": [DESC("cube", "cube", 6, 12, 8, "Count the edges: 4 on top, 4 on the bottom, 4 up the sides."),
+            _S(["Open a cereal box flat.", "Count the faces: 6."], ["Draw the box. Name the hidden faces: back, bottom, end.", "3 seen + 3 hidden = 6."], "“A rectangular prism has 6 faces.”",
+               [S3F("cuboid")])],
+    "wedo": [NAME(["cube", "sphere", "cylinder"], "“A cube, a sphere, a cylinder.”"),
+             DESC("square pyramid", "pyramid", 5, 8, 5, "Count the edges: 4 at the bottom, 4 up to the top."),
+             _S(["Roll each real solid on the desk.", "The ones that roll have a curved surface."], ["Color the curved surface on each picture."], "“Does it roll?”",
+                [{"k": "shapes3d", "shapes": ["cone", "sphere", "cylinder"]}]),
+             DESC("cube", "cube", 6, 12, 8, "Count the edges: 4, 4, 4: 12, not 9.")],
+    "youdo": [NAME(["sphere"], "“It is round all over: a sphere.”"),
+              _S(["Hold a real cylinder.", "Press each end on paper: 2 circles."], ["Color the top and bottom circles.", "Count: 2 flat faces."], "“The curved part is not flat.”", [S3F("cylinder")]),
+              NAME(["cone", "cylinder", "sphere"], "“A cylinder has 2 circle faces.”"),
+              DESC("triangular prism", "triangular prism", 5, 9, 6, "Count the faces: 2 triangles and 3 rectangles."),
+              _S(["Hold a box and a pyramid.", "Count faces, then edges, then vertices for each."], ["Fill one row at a time.", "Check each number on the 3D tool."], "“One thing at a time.”",
+                 [S3F("cuboid"), S3F("square pyramid")]),
+              _S(["Roll each real solid.", "The ones that do not roll have only flat faces."], ["Look for a curved surface in each picture.", "Ring the shapes with none."], "“Only flat faces: it does not roll.”",
+                 [{"k": "shapes3d", "shapes": ["cube", "square pyramid", "cuboid", "cone"]}]),
+              _S(["Hold a cube and a square card.", "Press a cube face on the card: they match."], ["Draw the cube and one face beside it.", "Label: cube (3D), square (2D)."], "“A cube is 3D. Its faces are squares.”",
+                 [S3F("cube")]),
+              _S(["Hold a cube, a pyramid and a cylinder.", "Check each clue on each solid."], ["Cross out a shape when a clue does not fit."], "“Check every clue.”", [S3F("cube")])],
+    "exit": [DESC("cuboid", "rectangular prism", 6, 12, 8, "Count the edges: 4 on top, 4 on the bottom, 4 up the sides."), NAME(["cone"], "“1 circle face and a point: a cone.”")],
+})
+
+L["warm4_guides"] = [
+    _G26(intro="In this box we multiply 4 by 5.", steps=["Count in 5s 4 times.", "5, 10, 15, 20.", "Write 20."], point="4 × 5 is 4 groups of 5: 4 jumps of 5 make 20.",
+         ell="Frame: “4 fives are 20.”", tier2="4 hands of 5 fingers.", watch="Writing 9 (added). Response: “× means groups of.”", tools=[{"k": "equalgroups", "groups": 4, "each": 5}],
+         support=dict(concrete=["Make 4 towers of 5 cubes.", "Count in 5s: 20."], visual=["Draw 4 jumps of 5.", "Read the end: 20."], say="“4 groups of 5 is 20.”",
+                      tools=[{"k": "numberline", "from": 0, "to": 25, "step": 5, "labels": "all", "jumps": [[0, 5, "5"], [5, 10, "5"], [10, 15, "5"], [15, 20, "5"]]}])),
+    _G26(intro="In this box we count in 4s.", steps=["Say 4, 8, 12.", "Add 4: 16.", "Write 16."], point="Each step adds 4 more.",
+         ell="Frame: “After 12 comes 16.”", tier2="Towers of 4 cubes.", watch="Writing 13. Response: “Jump 4, not 1.”",
+         tools=[{"k": "numberline", "from": 0, "to": 20, "step": 1, "labels": "all", "jumps": [[0, 4, "+4"], [4, 8, "+4"], [8, 12, "+4"], [12, 16, "+4"]]}],
+         support=dict(concrete=["Build towers of 4 cubes.", "Count in 4s: 4, 8, 12, 16."], visual=["Shade 4, 8, 12, 16 on a hundred square."], say="“4 more each time.”",
+                      tools=[{"k": "hundred", "multiples": 4, "window": [1, 20]}])),
+    _G26(intro="In this box we count the sides of a hexagon.", steps=["Put a finger on 1 side.", "Count each side once: 6.", "Write 6."], point="A hexagon has 6 sides; hexa means 6.",
+         ell="Frame: “A hexagon has 6 sides.”", tier2="A hexagon card to trace.", watch="Writing 5 or 7. Response: “Mark the side you start on.”",
+         tools=[{"k": "shapes2d", "shape": "hexagon", "show": ["sides"]}],
+         support=dict(concrete=["Trace a hexagon pattern block.", "Put a counter on each side: 6."], visual=["Number each side 1 to 6."], say="“Count each side once.”",
+                      tools=[{"k": "patternblocks", "pieces": ["hexagon"]}])),
+    _G26(intro="In this box we add 45 and 38.", steps=["Add the tens: 45 + 30 = 75.", "Add 5 to make 80.", "Add 3 more: 83."], point="We add the tens first, then make the next ten with the ones.",
+         ell="Frame: “45 and 38 make 83.”", tier2="Base 10: exchange 10 ones for 1 ten.", watch="Writing 73. Response: “13 ones is 1 ten and 3.”",
+         tools=[{"k": "column", "op": "+", "a": 45, "b": 38}],
+         support=dict(concrete=["Make 45 and 38 with base 10.", "Join the cubes: 13. Swap 10 cubes for 1 rod.", "Count: 83."], visual=["Draw a number line from 45.", "Jump 30, then 5, then 3."],
+                      say="“Tens first. Then make the next ten.”", tools=[{"k": "numberline", "from": 40, "to": 90, "step": 5, "labels": "all", "jumps": [[45, 75, "+30"], [75, 80, "+5"], [80, 83, "+3"]]}])),
+]

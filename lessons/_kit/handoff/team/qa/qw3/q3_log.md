@@ -59,3 +59,9 @@
 - [tools] Check C had no tool -> support tool compare 4 and 4
 - [support] support cards on 19 problems + 4 warm4_guides; tools preloaded (equal groups, arrays, number line jumps, coins 5 dh x 6)
 - [practice-level] warm-up (46, 57 + 36, 10:30, 65 dh) G1 level; no change
+
+## G2_One_step_word_problems_bar_models
+- [omission] We Do 4 (Lee and the toy, the only dirham problem) was dropped by the Extra Practice cap (slides only) -> We Do 3 and 4 swapped so the cap drops the birds start-unknown instead (start unknown is practised again in You Do 7 and Exit 2); the birds stay on the slides
+- [wording-sped-ell] You Do 2 two questions in one box ("How many are left? True or false: ...") -> "Circle True or False: 56 − 31 = ? matches the story. Then find ?."; Check B bare quote -> "Circle add or subtract. ..."; warm-up 4 "A pentagon has how many vertices?" -> "Write how many vertices a pentagon has."
+- [support] support cards on 19 problems + 4 warm4_guides; tools preloaded (part-whole and compare bars with each story's numbers, number lines, dh coins, ruler 28 cm)
+- [practice-level] warm-up (3 × 5, 369, 65 dh, pentagon) G1 level / non-operation; no change

@@ -93,3 +93,10 @@
 - [support] support cards on 20 problems + 4 warm4_guides; tools preloaded (weeks-to-days convert rows and 7-column arrays, June calendar with the Mondays / the 15th highlighted, compare bars in days, year calendar); exit notes got tools
 - [layout-fill] We Do 2 (count the Mondays) calendar prints small at the foot of page 3 -> not fixed (the same calendar prints large in Extra Practice; moving it would push the sheet past 5 pages)
 - answers recomputed: correct (June 1 is a Tuesday: Mondays 7, 14, 21, 28; June 15 Tuesday); 5 pages + 1 Extra, audit 0, check_layout 0 FAIL
+
+## Needs shared fix
+- Renderer / player: nothing in render_*.py, lessons.py or lessons/player reads L["warm4_guides"] yet (grep finds it only in briefs). All 15 lessons now set it (4 _gd notes with tools and support cards); the player session (PLAYER.md item 9) must show them on the warm-up boxes.
+- Environment: WeasyPrint was not installed in this container (render_site.py crashed: ModuleNotFoundError weasyprint); installed with `pip install weasyprint` (v70.0, unpinned). Sheets rendered with it pass check_layout; pin a version if layouts differ from earlier renders.
+- render_sheet2 drops a problem to slides only when the Extra Practice PDF is full (G2_Number_line_to_100 We Do 4, G2_Subtract_1s_across_a_10 You Do 6); both were already like this before this review. Consider a 3rd Extra page or a warning in check_layout.
+
+COUNTS reviewed=15 found=34 fixed=32 by type: math=0, picture-mismatch=1, count-mismatch=0, unanswerable=0, wording-sped-ell=2, teacher-notes=1, omission=5, fraction-slash=1, money=1, layout-overflow=5, layout-fill=5 (2 not fixed), layout-pages=0, work-area=0, ccss-test-type=1, spelling-style=0, repeat=0, other=0, tools=2, practice-level=10 (16 items changed), support=15 (289 support cards + 60 warm4_guides)
