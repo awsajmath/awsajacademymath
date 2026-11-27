@@ -2761,6 +2761,17 @@
    "ccss": "2.NBT.B.8, 4.NBT.A.1"
   },
   {
+   "id": "G3_Find_missing_lengths_in_rectilinear_shapes",
+   "grade": "G3",
+   "title": "Find missing lengths in rectilinear shapes",
+   "path": "lessons/g3-find-missing-lengths-in-rectilinear-shapes/",
+   "sheet": "lessons/g3-find-missing-lengths-in-rectilinear-shapes/sheet.pdf",
+   "extra": "lessons/g3-find-missing-lengths-in-rectilinear-shapes/extra.pdf",
+   "slides": 22,
+   "wrm": "WRM Year 4 · Spring Block 2 · Step 6",
+   "ccss": "3.MD.D.8"
+  },
+  {
    "id": "G3_Find_the_rule_in_an_input_output_table",
    "grade": "G3",
    "title": "Find the rule in an input-output table",
@@ -2770,6 +2781,17 @@
    "slides": 17,
    "wrm": "Custom CCSS lesson · #24",
    "ccss": "3.OA.D.9"
+  },
+  {
+   "id": "G3_Flexible_partitioning_of_numbers_to_10000",
+   "grade": "G3",
+   "title": "Flexible partitioning of numbers to 10,000",
+   "path": "lessons/g3-flexible-partitioning-of-numbers-to-10000/",
+   "sheet": "lessons/g3-flexible-partitioning-of-numbers-to-10000/sheet.pdf",
+   "extra": "lessons/g3-flexible-partitioning-of-numbers-to-10000/extra.pdf",
+   "slides": 21,
+   "wrm": "WRM Year 4 · Autumn Block 1 · Step 7",
+   "ccss": "4.NBT.A.2"
   },
   {
    "id": "G3_Flexibly_partition_decimals",
@@ -2791,6 +2813,50 @@
    "slides": 17,
    "wrm": "WRM Year 3 · Spring Block 3 · Step 7",
    "ccss": "3.NF.A.2"
+  },
+  {
+   "id": "G3_Hours_minutes_and_seconds",
+   "grade": "G3",
+   "title": "Hours, minutes and seconds",
+   "path": "lessons/g3-hours-minutes-and-seconds/",
+   "sheet": "lessons/g3-hours-minutes-and-seconds/sheet.pdf",
+   "extra": null,
+   "slides": 16,
+   "wrm": "WRM Year 4 · Summer Block 3 · Step 2",
+   "ccss": "3.MD.A.1"
+  },
+  {
+   "id": "G3_Hundredths_as_decimals",
+   "grade": "G3",
+   "title": "Hundredths as decimals",
+   "path": "lessons/g3-hundredths-as-decimals/",
+   "sheet": "lessons/g3-hundredths-as-decimals/sheet.pdf",
+   "extra": "lessons/g3-hundredths-as-decimals/extra.pdf",
+   "slides": 20,
+   "wrm": "WRM Year 4 · Spring Block 4 · Step 8",
+   "ccss": "3.NF.A.1, 4.NF.C.6"
+  },
+  {
+   "id": "G3_Hundredths_on_a_place_value_chart",
+   "grade": "G3",
+   "title": "Hundredths on a place value chart",
+   "path": "lessons/g3-hundredths-on-a-place-value-chart/",
+   "sheet": "lessons/g3-hundredths-on-a-place-value-chart/sheet.pdf",
+   "extra": "lessons/g3-hundredths-on-a-place-value-chart/extra.pdf",
+   "slides": 17,
+   "wrm": "WRM Year 4 · Spring Block 4 · Step 9",
+   "ccss": "3.NF.A.1, 4.NF.C.6"
+  },
+  {
+   "id": "G3_Informal_written_methods_for_multiplication",
+   "grade": "G3",
+   "title": "Informal written methods for multiplication",
+   "path": "lessons/g3-informal-written-methods-for-multiplication/",
+   "sheet": "lessons/g3-informal-written-methods-for-multiplication/sheet.pdf",
+   "extra": "lessons/g3-informal-written-methods-for-multiplication/extra.pdf",
+   "slides": 22,
+   "wrm": "WRM Year 4 · Spring Block 1 · Step 8",
+   "ccss": "3.OA.B.5, 4.NBT.B.5"
   },
   {
    "id": "G3_Interpret_charts",
@@ -2815,6 +2881,17 @@
    "ccss": ""
   },
   {
+   "id": "G3_Make_a_whole_with_hundredths",
+   "grade": "G3",
+   "title": "Make a whole with hundredths",
+   "path": "lessons/g3-make-a-whole-with-hundredths/",
+   "sheet": "lessons/g3-make-a-whole-with-hundredths/sheet.pdf",
+   "extra": "lessons/g3-make-a-whole-with-hundredths/extra.pdf",
+   "slides": 22,
+   "wrm": "WRM Year 4 · Summer Block 1 · Step 2",
+   "ccss": "3.NF.A.1, 4.NF.C.6"
+  },
+  {
    "id": "G3_Measure_and_estimate_mass_and_liquid_volume",
    "grade": "G3",
    "title": "Measure and estimate mass and liquid volume (g, kg, ml, l)",
@@ -2826,6 +2903,28 @@
    "ccss": "3.MD.A.2"
   },
   {
+   "id": "G3_Measure_in_kilometres_and_metres",
+   "grade": "G3",
+   "title": "Measure in kilometres and metres",
+   "path": "lessons/g3-measure-in-kilometres-and-metres/",
+   "sheet": "lessons/g3-measure-in-kilometres-and-metres/sheet.pdf",
+   "extra": "lessons/g3-measure-in-kilometres-and-metres/extra.pdf",
+   "slides": 16,
+   "wrm": "WRM Year 4 · Spring Block 2 · Step 1",
+   "ccss": "4.MD.A.1"
+  },
+  {
+   "id": "G3_Measure_to_the_half_and_quarter_inch",
+   "grade": "G3",
+   "title": "Measure to the half and quarter inch",
+   "path": "lessons/g3-measure-to-the-half-and-quarter-inch/",
+   "sheet": "lessons/g3-measure-to-the-half-and-quarter-inch/sheet.pdf",
+   "extra": "lessons/g3-measure-to-the-half-and-quarter-inch/extra.pdf",
+   "slides": 18,
+   "wrm": "Custom CCSS lesson · #31",
+   "ccss": "3.MD.B.4"
+  },
+  {
    "id": "G3_Multiples_of_3",
    "grade": "G3",
    "title": "Multiples of 3",
@@ -2835,6 +2934,39 @@
    "slides": 20,
    "wrm": "WRM Year 4 · Autumn Block 4 · Step 1",
    "ccss": "3.OA.C.7, 4.OA.B.4"
+  },
+  {
+   "id": "G3_Multiply_2digit_by_1digit",
+   "grade": "G3",
+   "title": "Multiply a 2-digit number by a 1-digit number",
+   "path": "lessons/g3-multiply-a-2-digit-number-by-a-1-digit-number/",
+   "sheet": "lessons/g3-multiply-a-2-digit-number-by-a-1-digit-number/sheet.pdf",
+   "extra": "lessons/g3-multiply-a-2-digit-number-by-a-1-digit-number/extra.pdf",
+   "slides": 22,
+   "wrm": "WRM Year 4 · Spring Block 1 · Step 9",
+   "ccss": "3.NBT.A.3, 4.NBT.B.5"
+  },
+  {
+   "id": "G3_Multiply_a_3_digit_number_by_a_1_digit_number",
+   "grade": "G3",
+   "title": "Multiply a 3-digit number by a 1-digit number",
+   "path": "lessons/g3-multiply-a-3-digit-number-by-a-1-digit-number/",
+   "sheet": "lessons/g3-multiply-a-3-digit-number-by-a-1-digit-number/sheet.pdf",
+   "extra": "lessons/g3-multiply-a-3-digit-number-by-a-1-digit-number/extra.pdf",
+   "slides": 21,
+   "wrm": "WRM Year 4 · Spring Block 1 · Step 10",
+   "ccss": "4.NBT.B.5"
+  },
+  {
+   "id": "G3_Multiply_and_divide_by_6",
+   "grade": "G3",
+   "title": "Multiply and divide by 6",
+   "path": "lessons/g3-multiply-and-divide-by-6/",
+   "sheet": "lessons/g3-multiply-and-divide-by-6/sheet.pdf",
+   "extra": "lessons/g3-multiply-and-divide-by-6/extra.pdf",
+   "slides": 17,
+   "wrm": "WRM Year 4 · Autumn Block 4 · Step 2",
+   "ccss": "3.OA.B.5, 3.OA.C.7"
   },
   {
    "id": "G3_Multiply_and_divide_by_7",
@@ -2857,6 +2989,39 @@
    "slides": 16,
    "wrm": "WRM Year 4 · Autumn Block 4 · Step 4",
    "ccss": "3.OA.B.5, 3.OA.C.7"
+  },
+  {
+   "id": "G3_Multiply_by_1_and_0",
+   "grade": "G3",
+   "title": "Multiply by 1 and 0",
+   "path": "lessons/g3-multiply-by-1-and-0/",
+   "sheet": "lessons/g3-multiply-by-1-and-0/sheet.pdf",
+   "extra": "lessons/g3-multiply-by-1-and-0/extra.pdf",
+   "slides": 20,
+   "wrm": "WRM Year 4 · Autumn Block 4 · Step 11",
+   "ccss": "3.OA.B.5"
+  },
+  {
+   "id": "G3_Multiply_by_10",
+   "grade": "G3",
+   "title": "Multiply by 10",
+   "path": "lessons/g3-multiply-by-10/",
+   "sheet": "lessons/g3-multiply-by-10/sheet.pdf",
+   "extra": "lessons/g3-multiply-by-10/extra.pdf",
+   "slides": 18,
+   "wrm": "WRM Year 4 · Spring Block 1 · Step 3",
+   "ccss": "3.NBT.A.3"
+  },
+  {
+   "id": "G3_Multiply_by_100",
+   "grade": "G3",
+   "title": "Multiply by 100",
+   "path": "lessons/g3-multiply-by-100/",
+   "sheet": "lessons/g3-multiply-by-100/sheet.pdf",
+   "extra": "lessons/g3-multiply-by-100/extra.pdf",
+   "slides": 21,
+   "wrm": "WRM Year 4 · Spring Block 1 · Step 4",
+   "ccss": "3.NBT.A.3"
   },
   {
    "id": "G3_Number_line_to_1000",
@@ -2902,6 +3067,17 @@
    "ccss": "4.NF.C.7"
   },
   {
+   "id": "G3_Order_numbers_to_10000",
+   "grade": "G3",
+   "title": "Order numbers to 10,000",
+   "path": "lessons/g3-order-numbers-to-10000/",
+   "sheet": "lessons/g3-order-numbers-to-10000/sheet.pdf",
+   "extra": "lessons/g3-order-numbers-to-10000/extra.pdf",
+   "slides": 19,
+   "wrm": "WRM Year 4 · Autumn Block 1 · Step 12",
+   "ccss": "4.NBT.A.2"
+  },
+  {
    "id": "G3_Partition_a_mixed_number",
    "grade": "G3",
    "title": "Partition a mixed number",
@@ -2919,7 +3095,7 @@
    "path": "lessons/g3-partition-decimals/",
    "sheet": "lessons/g3-partition-decimals/sheet.pdf",
    "extra": "lessons/g3-partition-decimals/extra.pdf",
-   "slides": 22,
+   "slides": 24,
    "wrm": "WRM Year 4 · Summer Block 1 · Step 3",
    "ccss": "4.NF.C.6, 5.NBT.A.3.A"
   },
@@ -2935,6 +3111,17 @@
    "ccss": "2.NBT.A.1, 2.NBT.A.3"
   },
   {
+   "id": "G3_Partition_numbers_to_10000",
+   "grade": "G3",
+   "title": "Partition numbers to 10,000",
+   "path": "lessons/g3-partition-numbers-to-10000/",
+   "sheet": "lessons/g3-partition-numbers-to-10000/sheet.pdf",
+   "extra": "lessons/g3-partition-numbers-to-10000/extra.pdf",
+   "slides": 20,
+   "wrm": "WRM Year 4 · Autumn Block 1 · Step 6",
+   "ccss": "4.NBT.A.2"
+  },
+  {
    "id": "G3_Partition_shapes_into_equal_areas",
    "grade": "G3",
    "title": "Partition shapes into equal areas",
@@ -2944,6 +3131,50 @@
    "slides": 18,
    "wrm": "Custom CCSS lesson · #26",
    "ccss": "3.G.A.2"
+  },
+  {
+   "id": "G3_Patterns_on_the_multiplication_table",
+   "grade": "G3",
+   "title": "Patterns on the multiplication table",
+   "path": "lessons/g3-patterns-on-the-multiplication-table/",
+   "sheet": "lessons/g3-patterns-on-the-multiplication-table/sheet.pdf",
+   "extra": "lessons/g3-patterns-on-the-multiplication-table/extra.pdf",
+   "slides": 22,
+   "wrm": "Custom CCSS lesson · #23",
+   "ccss": "3.OA.D.9, 3.OA.C.7"
+  },
+  {
+   "id": "G3_Perimeter_of_polygons",
+   "grade": "G3",
+   "title": "Perimeter of polygons",
+   "path": "lessons/g3-perimeter-of-polygons/",
+   "sheet": "lessons/g3-perimeter-of-polygons/sheet.pdf",
+   "extra": "lessons/g3-perimeter-of-polygons/extra.pdf",
+   "slides": 21,
+   "wrm": "WRM Year 4 · Spring Block 2 · Step 9",
+   "ccss": "3.MD.D.8"
+  },
+  {
+   "id": "G3_Perimeter_of_rectilinear_shapes",
+   "grade": "G3",
+   "title": "Perimeter of rectilinear shapes",
+   "path": "lessons/g3-perimeter-of-rectilinear-shapes/",
+   "sheet": "lessons/g3-perimeter-of-rectilinear-shapes/sheet.pdf",
+   "extra": "lessons/g3-perimeter-of-rectilinear-shapes/extra.pdf",
+   "slides": 21,
+   "wrm": "WRM Year 4 · Spring Block 2 · Step 5",
+   "ccss": "3.MD.D.8"
+  },
+  {
+   "id": "G3_Perimeter_of_regular_polygons",
+   "grade": "G3",
+   "title": "Perimeter of regular polygons",
+   "path": "lessons/g3-perimeter-of-regular-polygons/",
+   "sheet": "lessons/g3-perimeter-of-regular-polygons/sheet.pdf",
+   "extra": "lessons/g3-perimeter-of-regular-polygons/extra.pdf",
+   "slides": 22,
+   "wrm": "WRM Year 4 · Spring Block 2 · Step 8",
+   "ccss": "3.MD.D.8"
   },
   {
    "id": "G3_Perimeter_on_a_grid",
@@ -2963,9 +3194,20 @@
    "path": "lessons/g3-plot-coordinates/",
    "sheet": "lessons/g3-plot-coordinates/sheet.pdf",
    "extra": "lessons/g3-plot-coordinates/extra.pdf",
-   "slides": 22,
+   "slides": 20,
    "wrm": "WRM Year 4 · Summer Block 6 · Step 2",
    "ccss": "5.G.A.1, 5.G.A.2"
+  },
+  {
+   "id": "G3_Polygons",
+   "grade": "G3",
+   "title": "Polygons",
+   "path": "lessons/g3-polygons/",
+   "sheet": "lessons/g3-polygons/sheet.pdf",
+   "extra": "lessons/g3-polygons/extra.pdf",
+   "slides": 17,
+   "wrm": "WRM Year 4 · Summer Block 4 · Step 6",
+   "ccss": "3.G.A.1"
   },
   {
    "id": "G3_Properties_of_multiplication",
