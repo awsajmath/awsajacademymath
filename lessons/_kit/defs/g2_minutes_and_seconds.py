@@ -1,0 +1,184 @@
+"""Grade 2 · Minutes and seconds.
+Sources: WRM Y3 Summer Block 3 (Time) Step 10 teaching slides, worksheet, answers, TA pre-teach and its Guide D teaching
+guide (Curriculum Hub). 1 minute = 60 seconds; minutes and seconds to seconds with a bar model of 60s (2 minutes and
+17 seconds = 60 + 60 + 17 = 137 seconds); seconds to minutes and seconds (take away 60s); compare and order times
+(the fewest seconds is the fastest); the "100 seconds in a minute" error. Simplified for Grade 2 (SPED / ELL): times up
+to 5 minutes. CCSS 2.MD.C.7 as listed on the site. Test formats practised: 4-option multiple choice, True / False with
+"Explain why", &lt; &gt; =, ordering, a 2-step word problem with a working grid. Pictures are our own: stopwatches with a
+digital face, 60-second bar models, a race table. Year build yb49."""
+from defs._yb49 import (N, attach, finish_warm, guide, gd, big, fr, choices, TF, wq, Wm, calc, mc, finish,
+                        stopwatch, bar60, table)
+
+CV = lambda rows: {"k": "convert", "pair": "min-s", "rows": rows}
+BM = lambda parts, total: {"k": "barmodel", "mode": "partwhole", "whole": total, "parts": parts, "unit": "seconds"}
+GR = {"k": "grid", "cols": 10, "rows": 6}
+
+WARM4 = [
+    calc("6 × 10 =", "60", "Multiply", "fluency"),
+    Wm(wq("Find the minutes from 2:45 to 3:10.", None, None) + fr("{B} minutes"), "25", "From 2:45 to 3:10 is ___ minutes.", "Time", "last week"),
+    dict(q='<p class="big">120 + 17</p>', a="137", slide="120 + 17 = ___", strand="Add", when="last term", calc=True),
+    Wm(wq("Complete.", None, None) + fr("1 day = {B} hours"), "24", "1 day = ___ hours", "Time", "last week"),
+]
+
+L = dict(
+    id="G2_Minutes_and_seconds", warm_h=30, check_h=46,
+    tools=["convert", "barmodel", "timer", "numberline"],
+    grade="Grade 2",
+    title="Minutes and seconds",
+    ican="I can change minutes and seconds to seconds, and seconds to minutes and seconds.",
+    ccss="2.MD.C.7",
+    wrm="WRM Year 3 · Summer Block 3 · Step 10",
+    prereq=[
+        dict(q=wq("Count in 10s.", None, None) + fr("10, 20, 30, 40, 50, {B}"), a="60", slide="10, 20, 30, 40, 50, ___"),
+        calc("60 + 60 =", "120", "Add", "check"),
+        dict(q=wq("Circle the shorter time.", None, None) + choices(["1 second", "1 minute"]), a="1 second", slide="Which is shorter: 1 second or 1 minute?"),
+    ],
+    intro=dict(
+        vocab=[("second", "a very short time: 1 clap"), ("minute", "60 seconds"), ("stopwatch", "a clock that times how long")],
+        svg=bar60([60, 60, 17], top="2 minutes and 17 seconds", w=560),
+        rule="1 minute = 60 seconds. Add 60 for each minute. Then add the extra seconds.",
+        stem="___ minutes and ___ seconds = 60 + ___ = ___ seconds.",
+    ),
+    ido=[
+        dict(prompt="Read the stopwatch. Write the time.", svg=stopwatch("01:40"), work=fr("{B} minute and {B} seconds"), a="1 minute and 40 seconds",
+             notes="The number before the dots is minutes: 1. After the dots is seconds: 40."),
+        dict(prompt="Change 2 minutes and 17 seconds to seconds.", wide=True, svg=bar60([60, 60, 17], w=560),
+             work=fr("60 + 60 + 17 = {B} seconds"), a="137",
+             notes="Each minute is a bar of 60. 2 minutes: 60 + 60 = 120. Add the 17 seconds: 137."),
+        dict(prompt="Change 75 seconds to minutes and seconds.", wide=True, svg=bar60([60, 15], top="75 seconds", w=560),
+             work=fr("75 seconds = {B} minute and {B} seconds"), a="1 minute and 15 seconds",
+             notes="Take out 60 seconds: that is 1 minute. 75 − 60 = 15 seconds left."),
+    ],
+    wedo=[
+        dict(prompt="Change 1 minute and 30 seconds to seconds.", svg=stopwatch("01:30"), work=fr("60 + 30 = {B} seconds"), a="90"),
+        dict(prompt="Compare. Write &lt;, &gt; or =.", wide=True, svg=None, work=fr("1 minute and 23 seconds {B} 81 seconds"), a="> (83 > 81)"),
+        dict(prompt="Huda says: “327 seconds is 3 minutes and 27 seconds.” Circle True or False. Explain why.", wide=True, svg=None,
+             work=TF + fr("3 minutes = {B} seconds"), a="False: 3 minutes = 180 seconds, so 327 seconds = 5 minutes and 27 seconds"),
+        dict(prompt="Order the race times. Write the names, fastest first.", wide=True,
+             svg=table(["Name", "minutes", "seconds"], [["Ali", 1, 40], ["Sara", 1, 3], ["Omar", 1, 30]], cw=[150, 160, 160], fs=34, rh=58),
+             work=fr("1st {B} &nbsp; 2nd {B} &nbsp; 3rd {B}"), a="Sara, Omar, Ali"),
+    ],
+    youdo=[
+        dict(stars=1, prompt="Write the seconds in 1 minute.", svg=None, work=fr("{B} seconds"), a="60"),
+        dict(stars=1, prompt="Read the stopwatch. Write the time.", svg=stopwatch("03:25"), work=fr("{B} minutes and {B} seconds"), a="3 minutes and 25 seconds"),
+        dict(stars=1, prompt="Change 2 minutes to seconds.", svg=bar60([60, 60], w=420), work=fr("60 + 60 = {B} seconds"), a="120"),
+        dict(stars=2, prompt="Change 4 minutes and 42 seconds to seconds.", svg=None, work=fr("{B} seconds"), a="282 (240 + 42)"),
+        dict(stars=2, prompt="Circle the time that is the same as 100 seconds.", svg=None,
+             work=mc(["1 minute", "1 minute and 40 seconds", "2 minutes", "10 minutes"]), a="b) 1 minute and 40 seconds"),
+        dict(stars=2, prompt="Compare. Write &lt;, &gt; or =.", wide=True, svg=None, work=fr("89 seconds {B} 1 minute and 34 seconds"), a="< (89 < 94)"),
+        dict(stars=3, prompt="A ride lasts 137 seconds. Another ride lasts 2 minutes and 10 seconds. 1. Change 2 minutes and 10 seconds to seconds. 2. Find the longer ride.",
+             multistep=True, work=True, a="130 seconds; the 137 second ride is longer (by 7 seconds)"),
+        dict(stars=3, prompt="Omar says: “I won the race. My time was the highest.” Is Omar right? Explain why.", svg=None,
+             work=choices(["Yes", "No"]) + fr("I know because ___."), a="No: the winner has the fewest seconds (the shortest time)"),
+    ],
+    exit=[
+        dict(wide=True, prompt="Change 2 minutes and 17 seconds to seconds.", svg=None, work=fr("{B} seconds"), a="137"),
+        dict(wide=True, prompt="Is 327 seconds 3 minutes and 27 seconds? Circle Yes or No.", svg=None, work=choices(["Yes", "No"]) + fr("327 seconds = {B} minutes and {B} seconds"),
+             a="No: 5 minutes and 27 seconds"),
+    ],
+)
+L["student_intro"] = "In this lesson we will learn that 1 minute is 60 seconds. We will change minutes to seconds."
+finish_warm(L, WARM4, "Give a multiplication chart for box 1, a clock for box 2, base 10 for box 3 and a day time line for box 4.")
+
+L["guide_src"] = "Guide D · WRM Y3 · Summer · Block 3 · Step 10 · Minutes and seconds"
+L["guide_url"] = "https://drive.google.com/file/d/1EToUjnkrDxOpnd-kvGQlSM4zMYFbU9uP/view"
+L["guide"] = guide(
+    one="1 minute = 60 seconds, so we change minutes and seconds to seconds by adding 60 for each minute and then the extra seconds: “___ minutes and ___ seconds = 60 + ___ = ___ seconds.”",
+    dnm="a minute is 60 seconds, not 100: 327 seconds is NOT 3 minutes and 27 seconds. Take out 60s, not 100s.",
+    model="A bar model of 60s (one bar for each minute) and a yellow bar for the extra seconds. A stopwatch face (minutes : seconds).",
+    avoid="Hours, minutes and seconds together; times over 10 minutes.",
+    strands=["multiply (fluency)", "durations (last week)", "add (last term)", "days and hours (last week)"],
+    checks=["10, 20 ... 60.", "60 + 60 = 120.", "1 second is shorter than 1 minute."],
+    gate="if 60 + 60 is not secure, stay here: count in 60s with base 10 (6 tens each) first.",
+    vocab=[("second", "a very short time"), ("minute", "60 seconds"), ("stopwatch", "a clock that times how long")],
+    words=["“How many seconds in 1 minute?”", "“How many 60s? What is left?”", "“Who was fastest: the most or the fewest seconds?”"],
+    routine="Read it, draw a 60 bar for each minute, add the extra seconds, say the sentence.",
+    route=["Feel 1 second (1 clap) and 1 minute (sit quietly for 60 seconds).", "Read a stopwatch: minutes before the dots, seconds after.",
+           "Minutes and seconds to seconds: 60 for each minute, then the rest.", "Seconds to minutes and seconds: take out 60s.",
+           "Compare and order: change both to seconds first; the fastest is the fewest seconds.", "Huda’s mistake: 327 seconds is 5 minutes and 27 seconds."],
+    ido_watch=["<b>Writes 2 minutes 17 as 217 seconds:</b> “Each minute is 60 seconds. Draw the 60 bars.”",
+               "<b>Uses 100 seconds in a minute:</b> “Count in 10s to 60: that is 1 minute.”"],
+    talk="Partner A says minutes and seconds, partner B draws the bar and says the seconds. Swap.",
+    wedo_watch=["<b>Says the highest time won:</b> “The winner takes the least time.”",
+                "<b>Compares 1 minute 23 seconds with 81 by the 23:</b> “Change it to seconds first: 83.”"],
+    stuck="Give 60 bars cut from paper and a stopwatch. Build each minute as one 60 bar.",
+    indep="Check every student's first ★ problem within 2 minutes. 60 bars on every desk. Read each question aloud.",
+    skip="Protect: 1 minute = 60 seconds and minutes and seconds to seconds. Leave the ride problem and Explain items until the bar model is secure.",
+    exits=["137: adds 60 + 60 + 17.", "No, 5 minutes and 27 seconds: uses 60, not 100."],
+    show="Show the bar 60, 60, 17. “Why 60 and not 100?”",
+    stems="“1 minute = 60 seconds.” “___ minutes and ___ seconds = ___ seconds.” “The fastest time is the fewest seconds.”",
+    support="Paper 60 bars, a stopwatch or timer, base 10 (6 tens = 60).",
+)
+L["learn_guide"] = gd(intro="In this part we learn 3 words: second, minute, stopwatch.",
+                      point="A second is very short; 60 seconds fill 1 minute, so each minute is a bar of 60 in the model.",
+                      ell="Clap once: “1 second.” Sit for 1 minute on the timer: “1 minute.” Students echo.",
+                      student="“1 minute is 60 seconds.” Rehearse: choral, partner, on your own.",
+                      tier2="Start a timer; students count in 10s to 60 while it runs 1 minute.",
+                      watch="Students who think a minute is 100 seconds. Response: “Watch the timer: 60, then a new minute.”")
+
+attach(L, {
+    "prereq": [
+        N("In this problem we count in 10s.", "6 tens make 60: the seconds in 1 minute.", ["Count 10, 20, 30, 40, 50.", "1 more 10: 60.", "Write 60."],
+          "Frame: “6 tens is 60.”", "Use 6 base 10 rods.", "Writing 100. Response: “Count only one more 10.”"),
+        N("In this problem we add 60 and 60.", "6 tens and 6 tens are 12 tens: 120.", ["Add the tens: 12 tens.", "12 tens = 120.", "Write 120."],
+          "Frame: “60 + 60 = 120.”", "Use 12 base 10 rods.", "Writing 1,200. Response: “12 tens is 120.”", tools=[GR]),
+        N("In this problem we compare a second and a minute.", "A second is 1 clap; a minute is 60 claps, so a second is shorter.", ["Clap once: 1 second.", "A minute is 60 claps.", "Circle 1 second."],
+          "Frame: “1 second is shorter than 1 minute.”", "Clap and use a timer.", "Circling 1 minute. Response: “Which takes less time?”"),
+    ],
+    "ido": [
+        N("In this problem we read a stopwatch.", "Minutes are before the dots, seconds after the dots.", ["Find the dots.", "Read the minutes: 1.", "Read the seconds: 40."],
+          "Frame: “1 minute and 40 seconds.”", "Cover the seconds, then the minutes.", "Writing 140 minutes. Response: “Before the dots is minutes.”",
+          say="“Which number shows the minutes?”"),
+        N("In this problem we change minutes and seconds to seconds.", "Each minute is a bar of 60: 60 + 60 = 120, then + 17 = 137.",
+          ["Draw a 60 bar for each minute.", "Add: 60 + 60 = 120.", "Add the 17: 137."],
+          "Frame: “2 minutes and 17 seconds = 137 seconds.”", "Use paper 60 bars.", "Writing 217. Response: “A minute is 60, not 100.”",
+          tools=[BM([60, 60, 17], "?"), CV([1, 2])]),
+        N("In this problem we change seconds to minutes and seconds.", "75 has one 60 inside it, and 15 is left.", ["Take out 60: 1 minute.", "75 − 60 = 15.", "Say 1 minute and 15 seconds."],
+          "Frame: “75 seconds = 1 minute and 15 seconds.”", "Cut a 75 strip into 60 and 15.", "Writing 7 minutes 5 seconds. Response: “How many 60s in 75?”",
+          tools=[BM([60, 15], 75), CV([1])]),
+    ],
+    "wedo": [
+        N("In this problem we change to seconds.", "1 minute is 60; 60 + 30 = 90.", ["1 minute: 60.", "Add 30.", "Write 90."],
+          "Frame: “1 minute and 30 seconds = 90 seconds.”", "Use a 60 bar and a 30 bar.", "Writing 130. Response: “1 minute is 60.”", tools=[BM([60, 30], "?")]),
+        N("In this problem we compare times.", "Change to seconds: 60 + 23 = 83; 83 is more than 81.", ["Change 1 minute 23 to seconds: 83.", "Compare 83 and 81.", "Write &gt;."],
+          "Frame: “83 seconds is more than 81 seconds.”", "Use the 60 bar.", "Writing &lt; (1 &lt; 81). Response: “Change to seconds first.”", tools=[CV([1])]),
+        N("In this problem we check Huda’s idea.", "3 minutes is 180 seconds, not 300; 327 seconds is 5 minutes and 27 seconds.",
+          ["3 × 60 = 180.", "Is 180 + 27 = 327? No.", "Circle False."],
+          "Frame: “Huda is wrong because 1 minute is 60 seconds.”", "Count in 60s: 60, 120, 180, 240, 300.", "Agreeing. Response: “Is a minute 100 seconds?”",
+          tools=[CV([1, 2, 3, 4, 5])]),
+        N("In this problem we order race times.", "All are 1 minute, so compare the seconds: 3, 30, 40. Fewest is fastest.",
+          ["All have 1 minute.", "Compare the seconds: 3, 30, 40.", "Fastest is Sara (3)."],
+          "Frame: “Sara is first because her time is the shortest.”", "Point to the seconds column.", "Putting Ali first (most). Response: “The fastest takes the least time.”"),
+    ],
+    "youdo": [
+        N("In this problem we write the fact.", "1 minute = 60 seconds.", ["Say the fact.", "Write 60."], "Frame: “1 minute = 60 seconds.”", "Count in 10s to 60.",
+          "Writing 100. Response: “Count in 10s to 60.”", tell="“A minute is 60 seconds.”"),
+        N("In this problem we read a stopwatch.", "3 before the dots is minutes; 25 after is seconds.", ["Find the dots.", "Minutes: 3.", "Seconds: 25."],
+          "Frame: “3 minutes and 25 seconds.”", "Cover one side.", "Writing 325 seconds. Response: “Read each side.”", tell="“Minutes before the dots.”"),
+        N("In this problem we change 2 minutes to seconds.", "2 bars of 60: 120.", ["2 bars of 60.", "60 + 60.", "Write 120."], "Frame: “2 minutes = 120 seconds.”",
+          "Use 60 bars.", "Writing 200. Response: “60, not 100.”", tell="“Each minute is 60.”", tools=[CV([1, 2])]),
+        N("In this problem we change 4 minutes and 42 seconds.", "4 × 60 = 240; + 42 = 282.", ["Count in 60s: 60, 120, 180, 240.", "Add 42.", "Write 282."],
+          "Frame: “4 minutes and 42 seconds = 282 seconds.”", "Draw 4 bars of 60.", "Writing 442. Response: “Count in 60s.”",
+          tell="“Count in 60s for the minutes.”", tools=[CV([1, 2, 3, 4]), BM([60, 60, 60, 60, 42], "?")]),
+        N("In this problem we choose the match.", "100 = 60 + 40: 1 minute and 40 seconds.", ["Take out 60.", "40 left.", "Circle b."],
+          "Frame: “100 seconds = 1 minute and 40 seconds.”", "Use a 60 bar.", "Circling 1 minute. Response: “Is 100 the same as 60?”",
+          tell="“Read all 4 answers first.”", tools=[BM([60, 40], 100)]),
+        N("In this problem we compare times.", "1 minute 34 = 94 seconds; 89 is less than 94.", ["Change to seconds: 94.", "Compare 89 and 94.", "Write &lt;."],
+          "Frame: “89 seconds is less than 94 seconds.”", "Use the 60 bar.", "Writing &gt; (89 &gt; 34). Response: “Change to seconds first.”",
+          tell="“Make the units the same first.”"),
+        N("In this problem we do 2 steps.", "2 minutes and 10 seconds = 130 seconds; 137 is more, so the first ride is longer.",
+          ["60 + 60 + 10 = 130.", "Compare 137 and 130.", "137 is longer by 7."], "Frame: “The 137 second ride is longer.”",
+          "Draw the bars on the grid.", "Comparing 2 and 137. Response: “Change to seconds first.”", tell="“Do step 1, then step 2.”",
+          reveals="Converts, then compares. Skip if overloaded.", tools=[CV([1, 2]), GR]),
+        N("In this problem we check Omar’s idea.", "In a race the winner takes the least time, so the lowest time wins.", ["Think: who finishes first?", "The fewest seconds.", "Circle No."],
+          "Frame: “Omar is wrong because the winner has the lowest time.”", "Act it out: a 5-second run and a 10-second run.", "Circling Yes. Response: “Who finished first?”",
+          tell="“Fastest means the least time.”"),
+    ],
+    "exit": [
+        N("In this problem we change to seconds.", "60 + 60 + 17 = 137.", ["Add 60 for each minute.", "Add 17."], "Read the question aloud.",
+          "Read aloud; no prompting.", "Writing 217. Note it.", reveals="Converts with 60."),
+        N("In this problem we check 327 seconds.", "5 × 60 = 300; 327 = 5 minutes and 27 seconds, so No.", ["Count in 60s to 300.", "27 left.", "Circle No."],
+          "Read the question aloud.", "Read aloud.", "Circling Yes. Note it.", reveals="Rejects 100 seconds in a minute."),
+    ],
+})
+finish(L)
