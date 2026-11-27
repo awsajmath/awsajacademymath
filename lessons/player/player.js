@@ -1011,7 +1011,8 @@
         }
       }, 60, 40, c);
     }],
-    numberline: ['📏 Number line', cfg => numberLine(cfg)],
+    // the kit number line (lessons/player/tk/numberline.js) unless ⚙ "New tools (beta)" is off
+    numberline: ['📏 Number line', cfg => (window.AwsajTK && window.AwsajTK.wants('numberline')) ? window.AwsajTK.open('numberline', cfg) : numberLine(cfg)],
     tenframe: ['🔟 Ten frame', cfg => {
       let c = cfgOf(cfg); if (!c) return addPiece('tenframe');
       if (c.count == null && c.n != null) c = Object.assign({}, c, { count: c.n });   // n: another name for count

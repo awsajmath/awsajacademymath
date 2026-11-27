@@ -66,6 +66,8 @@
       // in the column the dock sets the size: the popup's screen-height limits (player.js keepIn) do not apply
       const bd = p.querySelector('.pb2'); p.style.maxHeight = 'none'; p.style.maxWidth = 'none'; if (bd) bd.style.maxHeight = 'none';
       const ph = p.querySelector('.ph'), hh = ph ? ph.offsetHeight : 0, mb = ph ? parseFloat(ph.style.marginBottom) || 0 : 0;
+      // a kit tool (lessons/player/tk) is never scaled: it takes the column's width and is redrawn to the height it gets
+      if (p._tkH) return { p, hh, w: maxW, h: Math.max(160, p._tkH(maxW) - hh), tk: true };
       // the tool's own width, without the title bar (it is drawn at full size over the column's width, and wraps)
       let w = p.offsetWidth || 300;
       if (ph) { const d = ph.style.display; ph.style.display = 'none'; w = Math.max(160, p.offsetWidth || w); ph.style.display = d; }
@@ -82,13 +84,13 @@
     }
     share = left / Math.max(1, free.length);
     free.forEach(s => { s.s = Math.min(UP, maxW / s.w, share / s.h); });
-    size.forEach(s => { if (!(s.s > 0)) s.s = Math.min(1, maxW / s.w); });
+    size.forEach(s => { if (!(s.s > 0)) s.s = Math.min(1, maxW / s.w); if (s.tk) { s.th = Math.max(160, Math.min(s.h, s.h * s.s)); s.h = s.th; s.s = 1; } });
     const W = Math.round(Math.max(...size.map(s => s.w * s.s)));
     const used = size.reduce((a, s) => a + s.h * s.s + s.hh, 0);
     const gap = n > 1 ? Math.max(GAP, (availH - used) / (n - 1)) : 0;   // 2 panels: top and bottom; 3+: even gaps
     const colLeft = st.side === 'l' ? GAP : vw - guideW() - GAP - W;
     let y = y0;
-    const items = size.map(s => { const it = { p: s.p, s: s.s, w: s.w, x: Math.round(colLeft + (W - s.w * s.s) / 2), y: Math.round(y) }; y += s.h * s.s + s.hh + gap; return it; });
+    const items = size.map(s => { const it = { p: s.p, s: s.s, w: s.w, tk: s.tk, th: s.th, hh: s.hh, x: Math.round(colLeft + (W - s.w * s.s) / 2), y: Math.round(y) }; y += s.h * s.s + s.hh + gap; return it; });
     return { W, items };
   }
   // the width the slide must leave free on the dock's side (column + its two gaps); 0 when nothing is docked
@@ -124,10 +126,11 @@
       list.forEach(addButtons);
       if (wasDocked && !d) float();
       wasDocked = d;
-      if (d) list.forEach(p => { if (!home[p.id] && p.dataset.docked !== '1') home[p.id] = { left: p.style.left, top: p.style.top }; });
+      if (d) list.forEach(p => { if (!home[p.id] && p.dataset.docked !== '1') home[p.id] = { left: p.style.left, top: p.style.top, width: p.style.width, height: p.style.height }; });
       const P = plan();
       P.items.forEach(it => {
         const p = it.p; p.dataset.docked = '1';
+        if (it.tk) { p.style.transform = ''; p.style.width = Math.round(it.w) + 'px'; p.style.height = Math.round(it.th + it.hh) + 'px'; p.style.left = it.x + 'px'; p.style.top = it.y + 'px'; fullBar(p, 1, 0); return; }
         p.style.transformOrigin = '0 0'; p.style.transform = it.s === 1 ? '' : `scale(${it.s.toFixed(4)})`;
         p.style.left = it.x + 'px'; p.style.top = it.y + 'px';
         fullBar(p, it.s, it.w);
@@ -172,7 +175,7 @@
   function float() {
     panels().forEach(p => {
       const h = home[p.id];
-      if (h) { p.style.left = h.left; p.style.top = h.top; }
+      if (h) { p.style.left = h.left; p.style.top = h.top; if (p._tkH && h.width) { p.style.width = h.width; p.style.height = h.height; } }
       p.style.transform = ''; p.style.transformOrigin = ''; delete p.dataset.docked; fullBar(p, 1, 0);
     });
     Object.keys(home).forEach(k => delete home[k]);
