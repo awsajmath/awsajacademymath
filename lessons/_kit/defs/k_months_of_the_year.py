@@ -161,3 +161,78 @@ attach(L, {
           "Read aloud.", "Circling September. Note it.", reveals="Knows the order.", tools=[{"k": "calendar", "mode": "year"}]),
     ],
 })
+
+# ---------- 26 Nov additions (QA qw1 w4): per-problem tools + Visual / concrete support card ----------
+from lessons import _gd
+YR = {"k": "calendar", "mode": "year", "year": 2026}
+
+
+def _seq(first, mid, last, ask):
+    """Support: 3 months in order; ask = the one to find."""
+    return dict(concrete=["Lay the 12 month cards in a line, January first.", f"Children hold the cards {first}, {mid}, {last} and stand in order.",
+                          f"Point and chant: {first}, {mid}, {last}. The one we need is {ask}."],
+                visual=["Draw 3 boxes in a row.", f"Write {first}, {mid}, {last} in order.", f"Ring {ask}."],
+                say=f"“The months always go in the same order: {first}, {mid}, {last}.”", tools=[YR])
+
+
+def _day(month, d, day, start):
+    return dict(concrete=[f"Use a real calendar page for {month}.", f"Put a counter on {d}.", "Slide the counter straight up to the top row."],
+                visual=[f"Draw an arrow from {d} up to the day names.", f"Read the day: {day}."],
+                say=f"“Find the date, then go up its column. {d} {month} is a {day}.”",
+                tools=[{"k": "calendar", "month": month, "year": 2026, "start": start, "highlight": [d]}])
+
+
+_SUP = {
+    "prereq": [dict(concrete=["Lay out 7 day cards, Sunday first.", "Touch each card and count: 7."], visual=["Draw 7 boxes. Write a day in each.", "Count the boxes: 7."],
+                    say="“There are 7 days in a week.”", tools=[{"k": "numcards", "from": 1, "to": 7}]),
+               dict(concrete=["Lay the 7 day cards in order.", "Point to Friday. Step 1 card back: Thursday."], visual=["Write Thursday, Friday, Saturday in a row.", "Ring the one before Friday."],
+                    say="“Before means it comes first: Thursday, then Friday.”", tools=[{"k": "calendar", "month": "June", "year": 2026}]),
+               dict(concrete=["Put a counter on 11 on a number track.", "Move 1 step: 12."], visual=["Draw a track 9 to 13. Ring 11.", "Hop 1 right: 12."],
+                    say="“10, 11, 12. The next number is 12.”", tools=[{"k": "numbertrack", "from": 9, "to": 13, "marker": 11}])],
+    "ido": [dict(concrete=["Lay the 12 month cards in a line.", "Turn each card over as you count: 1 to 12."], visual=["Write 1 to 12 under the cards.", "The last number is 12."],
+                 say="“There are 12 months in a year. January is first, December is last.”", tools=[YR, {"k": "numcards", "from": 1, "to": 12}]),
+            _seq("March", "April", "May", "May")],
+    "wedo": [_seq("January", "February", "March", "February"), _seq("June", "July", "August", "June"), _day("June", 14, "Sunday", "Monday"),
+             dict(concrete=["Lay the 12 month cards in a line.", "Count them together: 12.", "Tiny said 10: Tiny is wrong."], visual=["Write 1 to 12 under the cards.", "12 cards, not 10."],
+                  say="“Count them: 12 months. A year has 12 months.”", tools=[YR, {"k": "numcards", "from": 1, "to": 12}])],
+    "youdo": [dict(concrete=["Lay the month cards in order.", "Put a finger on the very first card: January."], visual=["Draw the strip of months.", "Ring the first one: January."],
+                   say="“The year starts with January.”", tools=[YR]),
+              dict(concrete=["Lay the 12 month cards in a line.", "Count them: 12."], visual=["Write 1 to 12 under the cards."], say="“There are 12 months in a year.”",
+                   tools=[{"k": "numcards", "from": 1, "to": 12}, YR]),
+              _seq("February", "March", "April", "April"), _seq("May", "June", "July", "June"), _seq("September", "October", "November", "September"),
+              dict(concrete=["Use a real April calendar page.", "Put a finger on 1 and slide to the last date: 30."], visual=["Ring the last number on the calendar.", "Write 30."],
+                   say="“The last date tells how many days. April has 30 days.”", tools=[{"k": "calendar", "month": "April", "year": 2026, "start": "Wednesday", "days": 30, "highlight": [30]}]),
+              dict(concrete=["Children hold the cards April to August in order.", "April and August step out.", "The ones left in the middle: May, June, July."],
+                   visual=["Write April, May, June, July, August.", "Cover April and August. Ring the rest."], say="“Between means in the middle: May, June, July.”", tools=[YR]),
+              _day("March", 3, "Tuesday", "Sunday")],
+    "exit": [_seq("April", "May", "June", "June"), _seq("October", "November", "December", "November")],
+}
+for _k, _lst in _SUP.items():
+    assert len(_lst) == len(L[_k]), (_k, len(_lst), len(L[_k]))
+    for _p, _s in zip(L[_k], _lst):
+        _g = _p["guide"]
+        if not _g.startswith('<div class="gtools"'): _g = _gd(tools=_s["tools"]) + _g
+        _p["guide"] = _g + _gd(support=_s)
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we add 3 and 2.", steps=["Show 3 fingers.", "Show 2 more.", "Count all: 5."],
+        point="3 and 2 make 5: we put the parts together.", ell="Frame: “3 and 2 make 5.”", tier2="Use 3 red and 2 yellow cubes.",
+        watch="Writing 32 or 1. Say: “Plus means put together.”", tools=[{"k": "fingers", "n": 5}],
+        support=dict(concrete=["Put 3 red cubes and 2 yellow cubes in a line.", "Count all: 5."], visual=["Draw 3 dots and 2 dots.", "Count all: 5."],
+                     say="“3 and 2 more make 5.”", tools=[{"k": "partwhole", "whole": 5, "parts": [3, 2]}, {"k": "tenframe", "count": 5}])),
+    _gd(intro="In this box we count on from 9.", steps=["Say 9, 10, 11.", "Say the next number: 12.", "Write 12."],
+        point="Counting on, each number is 1 more.", ell="Frame: “After 11 comes 12.”", tier2="Count on a number track with a finger.",
+        watch="Writing 21. Say: “1, then 2: 12.”", tools=[{"k": "numbertrack", "from": 9, "to": 12, "hide": [12]}],
+        support=dict(concrete=["Put a counter on 9 on a number track.", "Step 1 box at a time: 10, 11, 12."], visual=["Draw a track 9 to 12.", "Write 12 in the last box."],
+                     say="“9, 10, 11, 12. Each step is 1 more.”", tools=[{"k": "numbertrack", "from": 9, "to": 13, "marker": 11}])),
+    _gd(intro="In this box we find the day after Monday.", steps=["Say the days from Sunday.", "Stop at Monday.", "The next day is Tuesday."],
+        point="The days always go in the same order: Monday, then Tuesday.", ell="Frame: “After Monday comes Tuesday.”", tier2="Use 7 day cards in a line.",
+        watch="Circling Sunday (the day before). Say: “After means next.”", tools=[{"k": "calendar", "month": "June", "year": 2026}],
+        support=dict(concrete=["Lay 7 day cards in order.", "Point to Monday. Step 1 card on: Tuesday."], visual=["Write Sunday, Monday, Tuesday.", "Ring the one after Monday."],
+                     say="“After Monday comes Tuesday.”", tools=[{"k": "calendar", "month": "June", "year": 2026}])),
+    _gd(intro="In this box we find the circle.", steps=["Look at each shape.", "Find the round shape with no corners.", "Circle it."],
+        point="A circle is round. It has no corners.", ell="Frame: “This is a circle.”", tier2="Touch real shapes.",
+        watch="Circling the square. Say: “Does it have corners?”", tools=[{"k": "shapes2d", "shapes": ["square", "circle", "triangle"]}],
+        support=dict(concrete=["Give a square, circle and triangle block.", "Run a finger around each edge."], visual=["Put a dot on each corner.", "0 dots: the circle."],
+                     say="“A circle is round. It has no corners.”", tools=[{"k": "shapes2d", "shapes": ["square", "circle", "triangle"], "show": ["vertices"]}])),
+]

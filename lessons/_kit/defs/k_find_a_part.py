@@ -93,13 +93,13 @@ L = dict(
              work=frame(f"10 = 5 + {BOX}"), a="5. 10 = 5 + 5"),
         dict(stars=3, prompt="Kim thinks of a number. Find the number.", svg=think("Kim", "2 more than|my number is 9"),
              work=miss(None, 2, 9), a="7. 7 + 2 = 9"),
-        dict(stars=3, prompt="The whole is 9. One part is 2. The other part is 6. Circle True or False.", svg=pw(9, [2, None], r=46, fs=38),
-             work=TF + frame(f"2 + {SBOX} = 9"), a="False. 2 + 7 = 9, so the other part is 7"),
+        dict(stars=3, prompt="The whole is 9. One part is 3. The other part is 5. Circle True or False.", svg=pw(9, [3, None], r=46, fs=38),
+             work=TF + frame(f"3 + {SBOX} = 9"), a="False. 3 + 6 = 9, so the other part is 6"),
     ],
     exit=[
         dict(wide=True, prompt="The whole is 5. One part is 2. Find the other part.", svg=pw(5, [2, None]),
              work=frame(f"If the whole is 5 and 2 is a part, then the other part is {BOX}."), a="3. 2 + 3 = 5"),
-        dict(wide=True, prompt="Complete the sentence.", svg=pw(7, [3, None]),
+        dict(wide=True, prompt="Complete the number sentence.", svg=pw(7, [3, None]),
              work=miss(3, None, 7), a="4. 3 + 4 = 7, the bond to 7 for 3 is 4"),
     ],
 )
@@ -134,7 +134,7 @@ L["warm_guide"] = _gd(intro="In this warm-up we practice 4 skills from before.",
     steps=["Read each box aloud.", "Students do box 1 and box 2.", "Then box 3 and box 4.", "Check the answers together."],
     point="Warm-up is review, not new learning. Boxes 1 and 2 are easier. Boxes 3 and 4 are harder.",
     ell="Point to each picture as you read. Frames: “There are ___.” “This line is the shortest.”",
-    tier2="Touch each apple once; lay a pencil along each line; count in 10s on fingers; count forwards on the hundred square from 88.")
+    tier2="Touch each apple once; lay a pencil along each line; count in 10s on fingers; trace each shape and count its sides.")
 for p, g in zip(L["prereq"], [
     _gd(intro="In this problem we find what goes with 2 to make 4.", steps=['Count the red: 2.', 'Count the empty circles: 2.', 'Write 2.'], tools=[{"k": "partwhole", "whole": 4, "parts": [2, "?"], "answer": 2}, {"k": "counters", "n": 4}],
         point="Bonds within 10: what goes with 2 to make 4?", say="“2 plus what is equal to 4?”",
@@ -158,7 +158,7 @@ L["learn_guide"] = _gd(intro="In this part we learn 3 words: whole, part, the ot
                        tier2="Model before procedure: counters on a part-whole mat, with one part hidden in a closed hand, before any number sentence.",
                        watch="Adding the two numbers you can see. Say: “Is the answer bigger than the whole? Then it is not a part.”")
 for p, g in zip(L["ido"], [
-    _gd(intro="In this problem Ron has 5 coins. Some are under a cup.", tools=[{"k": "partwhole", "whole": 5, "parts": [4, "?"], "answer": 1}, {"k": "counters", "n": 5}],
+    _gd(intro="In this problem there are 5 coins. Some are under a cup.", tools=[{"k": "partwhole", "whole": 5, "parts": [4, "?"], "answer": 1}, {"k": "counters", "n": 5}],
         point="A hidden part: the whole is 5, we see 4, the bond gives the other part.",
         steps="1. Say the whole: 5. 2. Say the part you see: 4. 3. Think of the bond: 4 and 1 make 5. 4. Lift the cup to check.",
         say="“If the whole is 5 and 4 is a part, then the other part is 1.”", student="“The bond to 5 for 4 is 1.”",
@@ -191,7 +191,7 @@ for p, g in zip(L["wedo"], [
         tier2="Draw the part-whole model for them: 6 on top, 4 in one part.", watch="Saying 10 (adding 4 and 6). Say: “6 is the whole. Find the part.”"),
 ]): p["guide"] = g
 for p, g in zip(L["youdo"], [
-    _gd(intro="In this problem Mo has 8 marbles. 5 are out.", tools=[{"k": "partwhole", "whole": 8, "parts": [5, "?"], "answer": 3}, {"k": "counters", "n": 8}],
+    _gd(intro="In this problem there are 8 marbles. 5 are out.", tools=[{"k": "partwhole", "whole": 8, "parts": [5, "?"], "answer": 3}, {"k": "counters", "n": 8}],
         point="Hidden part: the whole is 8, 5 are out.", steps="1. The whole is 8. 2. 5 are out. 3. The bond to 8 for 5 is 3.",
         tell="“8 marbles in total. How many are hiding in the cup?”", ell="Point to the cup: “under the cup” or “in the cup”.",
         tier2="Use 8 real marbles or counters and a cup.", watch="Writing 13 (adding 5 and 8). Say: “There are only 8 marbles.”"),
@@ -220,10 +220,10 @@ for p, g in zip(L["youdo"], [
         tell="“The biggest number is the whole. Kim's number is a part.”", ell="Read the cloud twice. Act it out with 9 cubes.",
         tier2="Draw a part-whole model: 9 on top, 2 in a part.", watch="Saying 11 (adding 2 and 9). Say: “9 is the whole. Find the part.”",
         reveals="Can find a part in words. Skip if overloaded."),
-    _gd(intro="In this problem we check: is the other part 6?", tools=[{"k": "partwhole", "whole": 9, "parts": [2, "?"], "answer": 7}, {"k": "tenframe", "count": 9}],
-        point="★★★ Check a part: does 2 + 6 make 9?", steps="1. The whole is 9. 2. One part is 2. 3. Check: 2 + 6 = 8, not 9. 4. Circle false. The other part is 7.",
-        tell="“Check it: do the 2 parts make the whole?”", ell="Forced choice: “True or false?” then “false, because 2 and 7 make 9”.",
-        tier2="Count 9 counters: move 2, count the rest.", watch="Saying true without checking. Say: “Put 2 and 6 together. Is it 9?”",
+    _gd(intro="In this problem we check: is the other part 5?", tools=[{"k": "partwhole", "whole": 9, "parts": [3, "?"], "answer": 6}, {"k": "tenframe", "count": 9}],
+        point="★★★ Check a part: does 3 + 5 make 9?", steps="1. The whole is 9. 2. One part is 3. 3. Check: 3 + 5 = 8, not 9. 4. Circle false. The other part is 6.",
+        tell="“Check it: do the 2 parts make the whole?”", ell="Forced choice: “True or false?” then “false, because 3 and 6 make 9”.",
+        tier2="Count 9 counters: move 3, count the rest.", watch="Saying true without checking. Say: “Put 3 and 5 together. Is it 9?”",
         reveals="Checks a part against the whole. Skip if overloaded."),
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [
@@ -242,9 +242,12 @@ L["warm4"], L["warm"] = w4([
     wpics("apple", 7, "apples"),
     dict(q=f'Circle the <b>shortest</b> line.{vis(wlines(160, 220, 90))}', a="the bottom line", slide="Circle the shortest line.", strand="Length", when="last term"),
     wtrack("Count in 10s.", [10, 20, None, 40], 30),
-    wtrack("Count forwards.", [88, 89, None, 91], 90, strand="Count to 100", when="last week"),
+    dict(q=f'Circle the <b>triangle</b>.{vis(wshapes("square", "circle", "tri"))}', a="the triangle (3rd shape)", slide="Circle the triangle.",
+         strand="Shape", when="last month"),
 ])
-L["warm_domains"] = ["Counting", "Length", "Count in 10s", "Count to 100"]
+L["warm_domains"] = ["Counting", "Length", "Count in 10s", "Shape"]
+L["guide"]["Warm-up"] = ("<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. "
+                         "Rotate: counting (fluency), length (last term), count in 10s (last month), shape (last month).</p>")
 L["student_intro"] = "In this lesson we will find the other part when we know the whole and 1 part."
 # yb01: beside(L) left out: it drops the picture from the I Do / We Do / You Do slides
 
@@ -257,3 +260,64 @@ _pics_only(L)
 from defs._kcap import remove as _remove
 _remove(L, "wedo", [2])           # 9 apples: same idea as wedo 1 (2 wear glasses)
 _remove(L, "youdo", [1, 2, 5])    # whole 6 / 3, whole 7 / 6, whole 10 / 5: same type as the ★★ problems kept
+
+# ---------- Visual / concrete support cards + warm-up wording and tools (QA qw1, 26 Nov additions) ----------
+# The notes here are plain _gd strings, so the card (_gd(support=...) on its own) is added at the end of each note.
+def S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def PART(w, p, what="counters", ideas=None):
+    o = w - p
+    return S([f"Put {w} {what} on the whole circle of a part-whole mat.", f"Move {p} to one part.", f"Move the rest to the other part.", f"Count them: {o}."],
+             [f"Draw {p} dots in one part.", f"Draw more dots in the other part, counting on from {p} to {w}.", f"Count the new dots: {o}."],
+             f"“The whole is {w}. {p} is a part. {p} and {o} make {w}.”",
+             [{"k": "partwhole", "whole": w, "parts": [p, "?"], "answer": o}, {"k": "tenframe", "count": p}], ideas)
+
+
+cards = {
+    "prereq": [S(["Put 4 counters on a mat.", "Cover 2 with your hand.", "How many are hiding? 2."], ["Count the empty circles: 2.", "2 red and 2 empty make 4."],
+                 "“2 and 2 make 4.”", [{"k": "partwhole", "whole": 4, "parts": [2, "?"], "answer": 2}, {"k": "counters", "n": 4}]),
+               S(["Put 5 red and 1 yellow counter in a line.", "Push them together.", "Count all: 6."], ["Draw a ring round all the counters.", "Count inside the ring: 6."],
+                 "“5 and 1 make 6. The whole is all of them.”", [{"k": "partwhole", "whole": "?", "parts": [5, 1], "answer": 6}, {"k": "tenframe", "count": 6}]),
+               S(["Put 4 counters in each part of a mat.", "Slide both parts up into the whole.", "Count: 8."], ["Draw 4 dots and 4 dots.", "Count them all: 8."],
+                 "“4 and 4 make 8.”", [{"k": "partwhole", "whole": "?", "parts": [4, 4], "answer": 8}, {"k": "tenframe", "count": 8}])],
+    "ido": [PART(5, 4, "coins", "Hide 1 real coin under a cup; lift it to check."), PART(10, 6)],
+    "wedo": [PART(10, 3, ideas="Hide some counters in a closed hand; open it to check."), PART(7, 2, "cubes", "7 children stand up; 2 hold up glasses fingers."),
+             PART(6, 4, ideas="Tiny's number is the part that is hiding.")],
+    "youdo": [PART(8, 5, "marbles"), PART(8, 6, "crayons"), PART(5, 1, ideas="Turn the mat so the whole is on top."),
+              PART(9, 2, ideas="The biggest number, 9, is the whole."),
+              PART(9, 3, ideas="Check Tiny's way: 3 and 5 make 8, not 9.")],
+    "exit": [PART(5, 2), PART(7, 3)],
+}
+for sec, lst in cards.items():
+    assert len(lst) == len(L[sec]), (sec, len(lst), len(L[sec]))
+    for p, c in zip(L[sec], lst):
+        p["guide"] = p["guide"] + _gd(support=c)
+
+L["warm4_guides"] = [
+    _gd(intro="Count the apples.", steps=["Touch each apple once.", "Say one number for each apple.", "Write 7."],
+        point="The last number we say tells how many.", ell="Frame: “There are 7 apples.”", tier2="Put a counter on each apple.",
+        watch="Counting an apple twice. Response: “Touch each one once.”", tools=[{"k": "objects", "kind": "apple", "n": 7}],
+        support=S(["Put 7 counters on a ten frame.", "Count: 5, then 6, 7."], ["Cross off each apple as you count."], "“Touch, then say the number.”",
+                  [{"k": "tenframe", "count": 7}])),
+    _gd(intro="Which line is the shortest?", steps=["The lines start at the same place.", "Look at the other end.", "Circle the one that stops first."],
+        point="Line up the ends. The shortest one stops first.", ell="Frame: “The bottom line is the shortest.”", tier2="Lay 3 real straws side by side.",
+        watch="Circling the longest. Response: “Which one stops first?”",
+        tools=[{"k": "unitmeasure", "mode": "length", "items": [{"name": "top", "len": 7, "color": "red"}, {"name": "middle", "len": 10, "color": "blue"}, {"name": "bottom", "len": 4, "color": "green"}]}],
+        support=S(["Lay 3 straws with the ends lined up.", "Find the one that stops first."], ["Draw a line down from the end of each line.", "The bottom one stops first."],
+                  "“Ends lined up. Which stops first?”", [{"k": "unitmeasure", "mode": "length", "items": [{"name": "top", "len": 7, "color": "red"}, {"name": "middle", "len": 10, "color": "blue"}, {"name": "bottom", "len": 4, "color": "green"}], "units": True}])),
+    _gd(intro="Count in 10s.", steps=["Say 10, 20.", "Say the next ten: 30.", "Write 30."], point="Counting in 10s adds a whole ten each time.",
+        ell="Choral count with a clap on each ten.", tier2="Hold up 10 fingers for each ten.", watch="Writing 21. Response: “Jump a whole ten.”",
+        tools=[{"k": "hundred", "multiples": 10, "window": [1, 50]}],
+        support=S(["Lay down bundles of 10 straws one at a time.", "Say 10, 20, 30, 40."], ["Point down the 10s column of a hundred square."],
+                  "“Each bundle is 10.”", [{"k": "bundles", "tens": 4, "ones": 0}])),
+    _gd(intro="Find the triangle.", steps=["Look at each shape.", "Count the sides: 3.", "Circle the triangle."],
+        point="A triangle has 3 straight sides and 3 corners.", ell="Frame: “This is a triangle. It has 3 sides.”",
+        tier2="Hold a real triangle block. Run a finger along each side.", watch="Circling the square. Response: “Count the sides.”",
+        tools=[{"k": "shapes2d", "shapes": ["square", "circle", "triangle"]}],
+        support=S(["Feel a triangle, a square and a circle block.", "Count the sides of each."], ["Trace the triangle. Number its sides 1, 2, 3."],
+                  "“A triangle has 3 sides.”", [{"k": "shapes2d", "shape": "triangle", "show": ["sides"]}])),
+]

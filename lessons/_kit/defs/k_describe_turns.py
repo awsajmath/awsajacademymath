@@ -191,8 +191,87 @@ attach(L, {
     ],
     "exit": [
         N("In this problem we name a turn from start and end.", "Right to left: a half turn.", ["Start: right.", "End: left."],
-          "Read the question aloud.", "Read aloud; no prompting.", "Circling quarter. Note it.", reveals="Names a turn from start and end."),
+          "Read the question aloud.", "Read aloud; no prompting.", "Circling quarter. Note it.", reveals="Names a turn from start and end.", tools=[TU("right", 2)]),
         N("In this problem we use the stem.", "Left to up: a quarter turn.", ["Start: left.", "End: up."],
-          "Read the question aloud.", "Read aloud.", "Circling half. Note it.", reveals="Uses the stem sentence."),
+          "Read the question aloud.", "Read aloud.", "Circling half. Note it.", reveals="Uses the stem sentence.", tools=[TU("left", 1)]),
     ],
 })
+
+# ---------- Visual / concrete support cards + warm-up wording and tools (QA qw1, 26 Nov additions) ----------
+from lessons import _gd
+
+
+def S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _support(L, cards):
+    for sec, lst in cards.items():
+        assert len(lst) == len(L[sec]), (sec, len(lst), len(L[sec]))
+        for p, c in zip(L[sec], lst):
+            kw = dict(getattr(p["guide"], "kw", {}) or {}); kw["support"] = c; p["guide"] = gd(**kw)
+
+
+NAME = {1: "quarter", 2: "half", 3: "three-quarter", 4: "full"}
+WAYS = ["up", "right", "down", "left"]
+
+
+def TC(start, q, cw=True, draw=False):
+    """support card for a turn of q quarter turns from `start`."""
+    end = WAYS[(WAYS.index(start) + (q if cw else -q)) % 4]
+    way = "clockwise" if cw else "counterclockwise"
+    conc = [f"Stand up. Point your arm {start}.", f"Make {q} small turn{'s' if q > 1 else ''} {way}, counting 1{', 2' if q > 1 else ''}{', 3' if q > 2 else ''}{', 4' if q > 3 else ''}.",
+            f"Now you point {end}: a {NAME[q]} turn."]
+    vis = [f"Put a pencil on the picture pointing {start}.", f"Turn it a quarter turn at a time: {q}.", f"It points {end}." + (" Draw that arrow." if draw else "")]
+    return S(conc, vis, f"“Start {start}. End {end}. That is a {NAME[q]} turn.”", [TU(start, q, cw), {"k": "clock", "time": "12:" + {1: "15", 2: "30", 3: "45", 4: "00"}[q]}],
+             ideas="A full turn ends where it started." if q == 4 else None)
+
+
+_support(L, {
+    "prereq": [
+        S(["Fold a paper strip into 2 equal parts.", "Open it: 2 parts the same size: halves."], ["Count the parts in A and B.", "2 equal parts is a half."],
+          "“2 equal parts: halves.”", [{"k": "fractionbar", "den": 2}, {"k": "partition"}]),
+        S(["Fold a strip in half, then in half again.", "Open it: 4 equal parts: quarters."], ["Count the parts in A and B.", "4 equal parts is quarters."],
+          "“4 equal parts: quarters.”", [{"k": "fractionbar", "den": 4}]),
+        S(["Hold an arrow card the same way as the picture.", "Point your finger where the tip points: up."], ["Put a finger on the tip of the arrow.", "Is the tip at the top? Up."],
+          "“The tip shows the way.”", [TU("up")]),
+    ],
+    "ido": [TC("up", 1), TC("up", 2)],
+    "wedo": [TC("right", 3), TC("up", 4), TC("up", 2), TC("up", 1, draw=True)],
+    "youdo": [TC("left", 2), TC("down", 1), TC("right", 4), TC("up", 3), TC("left", 2), TC("up", 2, draw=True),
+              S(["Stand up and face the front.", "Make a quarter turn. Then another quarter turn.", "You face the back: a half turn."],
+                ["Turn a pencil on the picture: 1 quarter, 2 quarters.", "It points down, the other way: a half turn."],
+                "“2 quarter turns make a half turn.”", [TU("up", 1, end=False), TU("up", 2)]),
+              S(["Two students stand up, both facing the front.", "Kim: 1 small turn clockwise. Mo: 3 small turns counterclockwise.", "Both face the same way: right."],
+                ["Follow Kim's blue arrow: ends right.", "Follow Mo's blue arrow: 1, 2, 3, ends right."], "“Different turns can end the same way.”",
+                [dict(TU("up", 1), label="Turns: Kim"), dict(TU("up", 3, cw=False), label="Turns: Mo")])],
+    "exit": [TC("right", 2), TC("left", 1)],
+})
+
+L["warm4_guides"] = [
+    _gd(intro="Count the apples.", steps=["Touch each apple once.", "Count the top row: 5.", "Count on: 6, 7, 8, 9.", "Write 9."],
+        point="The last number we say tells how many.", ell="Frame: “There are 9 apples.”", tier2="Put a counter on each apple.",
+        watch="Counting an apple twice. Response: “Touch each one once.”", tools=[{"k": "objects", "kind": "apple", "n": 9}],
+        support=S(["Put 9 counters on a ten frame.", "Count: 5 on top, then 6, 7, 8, 9."], ["Cross off each apple as you count."], "“5, then count on.”",
+                  [{"k": "tenframe", "count": 9}])),
+    _gd(intro="Which ribbon is shorter?", steps=["The ribbons start at the same place.", "Look at the other end.", "Circle the one that stops first."],
+        point="Line up the ends. The shorter one does not go as far.", ell="Frame: “The top ribbon is shorter.”", tier2="Lay 2 real ribbons side by side.",
+        watch="Circling the longer one. Response: “Which one stops first?”",
+        tools=[{"k": "unitmeasure", "mode": "length", "items": [{"name": "pink ribbon", "len": 5, "color": "pink"}, {"name": "blue ribbon", "len": 9, "color": "blue"}]}],
+        support=S(["Lay 2 ribbons with the ends lined up.", "Run a finger along each one.", "The one that stops first is shorter."],
+                  ["Draw a line down from the end of the pink ribbon.", "The blue ribbon goes past it."], "“Ends lined up. Which stops first?”",
+                  [{"k": "unitmeasure", "mode": "length", "items": [{"name": "pink ribbon", "len": 5, "color": "pink"}, {"name": "blue ribbon", "len": 9, "color": "blue"}], "units": True}])),
+    _gd(intro="Write the number.", steps=["A full ten frame is 10.", "Count on the other frame: 11, 12, 13, 14.", "Write 14."],
+        point="A full ten frame is 10. 10 and 4 make 14.", ell="Frame: “10 and 4 is 14.”", tier2="Fill 2 real ten frames.",
+        watch="Writing 4 or 41. Response: “The full frame is 10. Count on.”", tools=[{"k": "tenframe", "count": 10, "count2": 4, "frames": 2}],
+        support=S(["Fill 1 ten frame with 10 counters.", "Put 4 on the next frame.", "Say 10, then 11, 12, 13, 14."], ["Draw 10 dots and 4 dots.", "Count on from 10."],
+                  "“Full frame: 10. Then count on.”", [{"k": "bundles", "tens": 1, "ones": 4}])),
+    _gd(intro="Take 4 away from 6.", steps=["Show 6 fingers.", "Fold down 4.", "Count what is left: 2.", "Write 2."],
+        point="Take away means some go; we count what is left.", ell="Frame: “6 take away 4 is 2.”", tier2="Use 6 real cubes.",
+        watch="Writing 10 (adding). Response: “Take away: do we get more or fewer?”",
+        tools=[{"k": "fingers", "n": 6}, {"k": "numberline", "from": 0, "to": 6, "jumps": [[6, 2, "−4"]]}],
+        support=S(["Put 6 cubes in a row.", "Take 4 away.", "Count the cubes left: 2."], ["Draw 6 dots.", "Cross out 4.", "Count the dots left: 2."],
+                  "“6, take away 4. How many are left?”", [{"k": "counters", "n": 6}, {"k": "tenframe", "count": 6}])),
+]

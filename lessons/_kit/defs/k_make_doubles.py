@@ -79,10 +79,10 @@ L = dict(
              work=fr("Double {B} is 10."), a="5. Double 5 is 10."),
     ],
     exit=[
-        dict(wide=True, prompt="Make the same again. Complete.", svg=arrow_pair(ringed([3], "star", s=44), ringed([3, 3], "star", s=44)),
-             work=DS(3), a="Double 3 is 6."),
-        dict(wide=True, prompt="Draw the same on the empty ten frame. Complete.", svg=TF2(4, cell=48),
-             work=AS(4) + DS(4), a="4 + 4 = 8. Double 4 is 8."),
+        dict(wide=True, prompt="Make the same again. Complete.", svg=arrow_pair(ringed([2], "star", s=44), ringed([2, 2], "star", s=44)),
+             work=DS(2), a="Double 2 is 4."),
+        dict(wide=True, prompt="Draw the same on the empty ten frame. Complete.", svg=TF2(5, cell=48),
+             work=AS(5) + DS(5), a="5 + 5 = 10. Double 5 is 10."),
     ],
 )
 
@@ -107,7 +107,7 @@ L["guide"] = guide(
     stuck="Use fingers: show the number on one hand, match it on the other hand, then count all.",
     indep="Check every student's first ★ problem within 2 minutes. Counters, ten frames and dominoes on the tables. Read each problem aloud.",
     skip="Protect: copy the group, count all, “Double ___ is ___” for doubles to 5. Leave double 7, double 10 and Jo's cookies until doubles to 5 are secure.",
-    exits=["Double 3 is 6. Shows: copies a group and counts all.", "4 + 4 = 8, double 4 is 8. Shows: builds a double on ten frames and links it to adding."],
+    exits=["Double 2 is 4. Shows: copies a group and counts all.", "5 + 5 = 10, double 5 is 10. Shows: builds a double on ten frames and links it to adding."],
     show="Show 6 apples, then 7 apples: “The apples have doubled. True or false?” (False: double 6 is 12.)",
     stems="“Double ___ is ___.” “___ + ___ = ___.” “It is a double because the groups are the same.”",
     support="Counters, two ten frames each, dominoes, tens rods and ones cubes, mini whiteboards.",
@@ -163,44 +163,122 @@ fin(L, {
     ],
     "youdo": [
         N("In this problem we double 2 with fingers.", "2 fingers and the same again: 4.",
-          ["1. Count the fingers: 2.", "2. The same again: 2.", "3. Count all: 4. Write 4."], "Frame: “Double 2 is 4.”",
+          ["Count the fingers: 2.", "The same again: 2.", "Count all: 4. Write 4."], "Frame: “Double 2 is 4.”",
           "Show it on your own hands.", "Writing 3. Response: “Is it the same again?”",
           tell="“Count both hands.”", tools=[FING(4)]),
         N("In this problem we double 4 with dice.", "4 dots and 4 more: 8.",
-          ["1. Count the dots on 1 die: 4.", "2. The same again: 4.", "3. Count all: 8. Write 8."], "Frame: “Double 4 is 8.”",
+          ["Count the dots on 1 die: 4.", "The same again: 4.", "Count all: 8. Write 8."], "Frame: “Double 4 is 8.”",
           "Counters on the dots.", "Writing 44. Response: “Count all the dots.”", tell="“Count both dice.”", tools=[{"k": "dice", "n": 2, "values": [4, 4]}]),
         N("In this problem we draw on the empty plate.", "3 on the plate, draw 3 more: 6.",
-          ["1. Count the plate: 3.", "2. Draw 3 on the empty plate.", "3. Count all: 6. Write 6."], "Frame: “Double 3 is 6.”",
+          ["Count the plate: 3.", "Draw 3 on the empty plate.", "Count all: 6. Write 6."], "Frame: “Double 3 is 6.”",
           "Put real counters on the plate first.", "Drawing 4. Response: “The same as the first plate?”",
           tell="“Draw the same number.”", tools=[CNT(6)]),
         N("In this problem we match doubles to additions.", "★★ A double is a number added to itself.",
-          ["1. Read the card.", "2. Find the same number twice.", "3. Draw a line."], "Read each card aloud.",
+          ["Read the card.", "Find the same number twice.", "Draw a line."], "Read each card aloud.",
           "Build each one with cubes.", "Matching Double 4 to 1 + 1. Response: “Double 4 has 4 and 4.”",
           tell="“Look for the same number twice.”"),
         N("In this problem we double 7 on ten frames.", "★★ 7 and 7 more: count on from 7 to 14.",
-          ["1. Count the frame: 7.", "2. Draw 7 on the empty frame.", "3. Count on from 7: 14. Write 14."], "Frame: “Double 7 is 14.”",
+          ["Count the frame: 7.", "Draw 7 on the empty frame.", "Count on from 7: 14. Write 14."], "Frame: “Double 7 is 14.”",
           "Count on with a number track.", "Losing count past 10. Response: “Start at 7. Touch each one.”",
           tell="“Fill the top row first, then 2 more.”", tools=[TF10(14)]),
         N("In this problem we write the same number twice.", "★★ The same number in both boxes makes 8: 4 + 4 = 8 (a test format).",
-          ["1. Share 8 counters into 2 rows the same.", "2. Each row has 4.", "3. Write 4 and 4."], "Frame: “4 + 4 = 8.”",
+          ["Share 8 counters into 2 rows the same.", "Each row has 4.", "Write 4 and 4."], "Frame: “4 + 4 = 8.”",
           "8 real counters: share them into 2 rows.", "Writing 5 + 3. Response: “Are 5 and 3 the same number?”",
           tell="“Both boxes have the same number.”", tools=[TF10(8)]),
         N("In this problem we double 10 with tens.", "★★★ 1 ten and the same again is 2 tens: 20.",
-          ["1. Count the ten: 10.", "2. The same again: 10.", "3. Count in tens: 10, 20. Write 20."], "Frame: “Double 10 is 20.”",
+          ["Count the ten: 10.", "The same again: 10.", "Count in tens: 10, 20. Write 20."], "Frame: “Double 10 is 20.”",
           "Two ten frames full: count 10, 20.", "Writing 11. Response: “The same again is another ten.”",
           tell="“Count in tens.”", reveals="Doubles past 10 with tens. Skip if overloaded.", tools=[{"k": "bundles", "tens": 2, "ones": 0}]),
         N("In this problem Jo doubles some cookies.", "★★★ 10 now is double 5: 5 and 5 make 10.",
-          ["1. Look at the 2 rings: they are the same.", "2. Count 1 ring: 5.", "3. Write 5."], "Frame: “Double 5 is 10.”",
+          ["Look at the 2 rings: they are the same.", "Count 1 ring: 5.", "Write 5."], "Frame: “Double 5 is 10.”",
           "Share 10 real counters into 2 rows the same.", "Writing 10 or 20. Response: “How many in 1 ring?”",
           tell="“Count 1 ring.”", reveals="Works back from a double. Skip if overloaded.", tools=[CNT(10, 5)]),
     ],
     "exit": [
-        N("In this problem we double 3 stars.", "Copy the group and count all: 6.", ["Count the stars: 3.", "The same again: 3.", "Count all: 6."],
-          "Read the sentence aloud.", "Allow counters; no prompting.", "Writing 4 (1 more). Note it for tomorrow.",
-          reveals="6. Students who write 4 add 1 more, not the same again."),
-        N("In this problem we draw double 4.", "Draw the same on the empty frame: 8.", ["Count the frame: 4.", "Draw 4.", "Count all: 8."],
-          "Read the sentences aloud.", "Allow counters; no prompting.", "Writing 44 or 5. Note it for tomorrow.",
-          reveals="8 and 8. Builds a double and links it to adding."),
+        N("In this problem we double 2 stars.", "Copy the group and count all: 4.", ["Count the stars: 2.", "The same again: 2.", "Count all: 4."],
+          "Read the sentence aloud.", "Allow counters; no prompting.", "Writing 3 (1 more). Note it for tomorrow.",
+          reveals="4. Students who write 3 add 1 more, not the same again.", tools=[{"k": "equalgroups", "groups": 2, "each": 2, "total": 4, "item": "stars"}]),
+        N("In this problem we draw double 5.", "Draw the same on the empty frame: 10.", ["Count the frame: 5.", "Draw 5.", "Count all: 10."],
+          "Read the sentences aloud.", "Allow counters; no prompting.", "Writing 55 or 6. Note it for tomorrow.",
+          reveals="10 and 10. Builds a double and links it to adding.", tools=[TF10(10)]),
     ],
 })
 wide3(L)
+
+# ---------- 26 Nov additions (QA qw1 w4): per-problem tools + Visual / concrete support card ----------
+from lessons import _gd
+
+
+def _dbl(n, tool=None, draw=False):
+    """Support: make double n (copy the group, count all)."""
+    return dict(concrete=[f"Build a tower of {n} cubes.", f"Build the same tower again: {n}.", f"Join them and count all: {2 * n}."],
+                visual=[f"Draw {n} dots in a ten frame.", f"Draw the same {n} dots in a second frame." if draw else f"Draw the same {n} dots again under them.",
+                        f"Count all the dots: {2 * n}."],
+                say=f"“Double means the same group again. {n} and {n} more is {2 * n}. Double {n} is {2 * n}.”",
+                tools=[tool or {"k": "equalgroups", "groups": 2, "each": n, "total": 2 * n, "item": "cubes"}, DOT(n, n) if n <= 5 else TF10(2 * n)])
+
+
+def _match(pairs):
+    return dict(concrete=["Build each double with 2 towers of cubes.", "Say it: “Double " + str(pairs[0]) + " is " + str(pairs[0]) + " and " + str(pairs[0]) + ".”",
+                          "Put each tower pair next to its addition card."],
+                visual=["Read the double card.", "Find the card with the same number twice.", "Draw the line."],
+                say="“Double " + str(pairs[0]) + " means " + str(pairs[0]) + " + " + str(pairs[0]) + ": the same number added to itself.”",
+                tools=[DOT(p, p) if p <= 5 else TF10(2 * p) for p in pairs])
+
+
+_SUP = {
+    "prereq": [dict(concrete=["Put 3 counters on one plate and 2 on another.", "Match them one to one.", "1 is left over: not equal."],
+                    visual=["Draw lines from each apple to one on the other plate.", "1 apple has no partner."], say="“Equal means the same number. 3 and 2 are not equal.”",
+                    tools=[{"k": "objects", "items": [{"kind": "apple", "n": 3, "color": "red"}, {"kind": "apple", "n": 2, "color": "green"}]}]),
+               dict(concrete=["Put 2 counters in one ring and 2 in another.", "Count them all: 1, 2, 3, 4."], visual=["Draw 2 dots and 2 dots.", "Count all: 4."],
+                    say="“2 and 2 more is 4.”", tools=[DOT(2, 2)]),
+               dict(concrete=["Hold up 4 fingers on one hand and 3 on the other.", "Say 4, then count on: 5, 6, 7."], visual=["Draw 4 dots and 3 dots.", "Count on from 4: 7."],
+                    say="“This hand is 4. Count on: 5, 6, 7.”", tools=[FING(7)])],
+    "ido": [_dbl(3, FING(6))],
+    "wedo": [_dbl(4, TF10(8), draw=True), _match([3, 5, 2]),
+             dict(concrete=["Put 4 cookies on one plate and 3 on the other.", "Match them one to one.", "1 is left over: not the same."],
+                  visual=["Draw lines between partners.", "1 cookie has no partner: not a double."], say="“A double has the same number twice. 4 and 3 are not the same.”",
+                  tools=[DOT(4, 3)]),
+             dict(concrete=["Build 3 cubes and the same again: 3.", "Count all: 6.", "Tiny said 4: that is only 1 more."], visual=["Draw 3 dots and 3 dots.", "Count all: 6, not 4."],
+                  say="“Double 3 is 3 and 3 more: 6. Tiny is wrong.”", tools=[DOT(3, 3)])],
+    "youdo": [_dbl(2, FING(4)), _dbl(4, {"k": "dice", "n": 2, "values": [4, 4]}), _dbl(3, {"k": "equalgroups", "groups": 2, "each": 3, "total": 6, "item": "counters"}),
+              _match([1, 4, 6]), _dbl(7, TF10(14), draw=True),
+              dict(concrete=["Take 8 counters.", "Share them into 2 rows, one each in turn.", "Each row has 4: 4 + 4 = 8."],
+                   visual=["Draw 8 dots in 2 rows, one at a time.", "Count 1 row: 4."], say="“The same number twice makes 8: 4 and 4.”",
+                   tools=[{"k": "equalgroups", "groups": 2, "each": 4, "total": 8, "item": "counters"}, TF10(8)]),
+              dict(concrete=["Show 1 rod of 10.", "Show the same again: another rod.", "Count in tens: 10, 20."], visual=["Draw 2 sticks.", "Write 10, 20 under them."],
+                   say="“Double 10 is 10 and 10 more: 20.”", tools=[{"k": "bundles", "tens": 2, "ones": 0}]),
+              dict(concrete=["Take 10 counters.", "Share them into 2 rings, the same in each.", "Count 1 ring: 5."], visual=["Draw 10 dots in 2 rings of 5.", "1 ring is what Jo had first: 5."],
+                   say="“10 is double 5. So Jo had 5 first.”", tools=[{"k": "equalgroups", "groups": 2, "each": 5, "total": 10, "item": "cookies"}])],
+    "exit": [_dbl(2, {"k": "equalgroups", "groups": 2, "each": 2, "total": 4, "item": "stars"}), _dbl(5, TF10(10), draw=True)],
+}
+for _k, _lst in _SUP.items():
+    assert len(_lst) == len(L[_k]), (_k, len(_lst), len(L[_k]))
+    for _p, _s in zip(L[_k], _lst):
+        _g = _p["guide"]
+        if not _g.startswith('<div class="gtools"'): _g = _gd(tools=_s["tools"]) + _g
+        _p["guide"] = _g + _gd(support=_s)
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we count 7 cubes.", steps=["Start at the bottom.", "Touch each cube: 1 to 7.", "Write 7."],
+        point="The last number we say tells how many: 7.", ell="Frame: “There are 7 cubes.”", tier2="Build the same tower with real cubes.",
+        watch="Skipping a cube. Say: “Touch each one once.”", tools=[{"k": "objects", "kind": "cube", "n": 7}],
+        support=dict(concrete=["Build a tower of 7 cubes.", "Take off 1 cube at a time and count."], visual=["Put a dot on each cube.", "Count the dots: 7."],
+                     say="“The last number tells how many: 7.”", tools=[TF10(7)])),
+    _gd(intro="In this box we find the triangle.", steps=["Look at each shape.", "Count the sides: 3.", "Circle the triangle."],
+        point="A triangle has 3 straight sides and 3 corners.", ell="Frame: “This is a triangle. It has 3 sides.”", tier2="Trace a real triangle block.",
+        watch="Circling the square. Say: “Count the sides.”", tools=[{"k": "shapes2d", "shapes": ["circle", "triangle", "square"]}],
+        support=dict(concrete=["Give a circle, triangle and square block.", "Trace each side and count."], visual=["Put a dot on each side.", "3 dots: the triangle."],
+                     say="“A triangle has 3 sides.”", tools=[{"k": "shapes2d", "shapes": ["circle", "triangle", "square"], "show": ["sides"]}])),
+    _gd(intro="In this box we find the greater number: 14 or 19.", steps=["Find 14 and 19 on a track.", "The one further on is greater.", "Circle 19."],
+        point="19 comes after 14 when we count, so 19 is greater.", ell="Frame: “19 is greater than 14.”", tier2="Count on a 0 to 20 track with a finger.",
+        watch="Circling 14. Say: “Which do we say later?”", tools=[{"k": "compare", "a": 14, "b": 19}],
+        support=dict(concrete=["Build towers of 14 and 19 cubes.", "Stand them side by side: 19 is taller."], visual=["Draw a track 10 to 20.", "Ring 14 and 19. 19 is further along."],
+                     say="“19 has more. 19 is greater than 14.”", tools=[{"k": "compare", "a": 14, "b": 19}, {"k": "numbertrack", "from": 10, "to": 20}])),
+    _gd(intro="In this box we find what comes after 49.", steps=["Say 47, 48, 49.", "Say the next number: 50.", "Write 50."],
+        point="After 49 the tens change: 4 tens and 9 ones, then 5 tens.", ell="Frame: “After 49 comes 50.”", tier2="Count on a hundred square from 47.",
+        watch="Writing 410 or 40. Say: “After 9 ones we make a new ten: 50.”", tools=[{"k": "numbertrack", "from": 47, "to": 50, "hide": [50]}],
+        support=dict(concrete=["Build 49: 4 rods and 9 cubes.", "Add 1 cube: 10 cubes make a new rod.", "Now 5 rods: 50."],
+                     visual=["Find 49 on a hundred square.", "The next square starts a new row: 50."], say="“49 and 1 more is 50. The ones make a new ten.”",
+                     tools=[{"k": "bundles", "tens": 4, "ones": 9}, {"k": "hundred", "shade": [49, 50]}])),
+]

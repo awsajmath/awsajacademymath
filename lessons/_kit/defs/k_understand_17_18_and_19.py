@@ -131,7 +131,7 @@ attach(L, {
           "Count the counters 1 to 10 with a finger.", "Circling No (counts 9). Response: “Touch each one.”", tools=[TF_(10)]),
         N("In this problem we count on from 10.", "After 12 comes 13.", ["Say 10, 11, 12.", "Say the next number.", "Write 13."],
           "Choral count with a clap on 13.", "Point along a number track 10 to 15.", "Writing 31. Response: “Say it: thir-teen. 1 then 3.”",
-          tools=[NT(10, 20)]),
+          tools=[dict(NT(10, 13), hide=[13])]),
     ],
     "ido": [
         N("In this problem we see 17 on two ten frames.", "The full frame is 1 ten. The 7 yellow ones make 17. The 1 in 17 is the ten.",
@@ -158,7 +158,7 @@ attach(L, {
           "Count the empty spaces: 1 more makes 20.", "Circling 17. Response: “Count the yellow ones again.”", tools=[TF_(19)]),
         N("In this problem we check Tiny's numbers.", "From 11 to 19 every number comes once. 18 is missing.",
           ["Read the cards: 11 to 17.", "The next card is 19.", "Write 18."], "Frame: “18 is missing.”",
-          "Put number cards 11 to 19 in order.", "Writing 20. Response: “Count from 17: 17, 18, 19.”", tools=[NT(11, 19)]),
+          "Put number cards 11 to 19 in order.", "Writing 20. Response: “Count from 17: 17, 18, 19.”", tools=[dict(NT(11, 19), hide=[18])]),
     ],
     "youdo": [
         N("In this problem we write 17.", "1 full ten and 7 ones is 17.", ["Full frame: 10.", "Count on: 11 to 17.", "Write 17."],
@@ -191,7 +191,7 @@ attach(L, {
           ["Read the parts: 10 and 9.", "1 ten and 9 ones.", "Write 19."], "Frame: “10 and 9 make 19.”",
           "Build the parts on two ten frames.", "Writing 109. Response: “1 ten, 9 ones: 19.”",
           tell="“The whole goes in the top circle.”", reveals="Links the part-whole to the ten frames. Skip if overloaded.",
-          tools=[PW("?", 10, 9)]),
+          tools=[dict(PW("?", 10, 9), answer=19)]),
     ],
     "exit": [
         N("In this problem we say 19 as 1 ten and ones.", "19 is 1 full ten and 9 ones.", ["Full frame: 1.", "Ones: 9."],
@@ -201,3 +201,69 @@ attach(L, {
           "Read the question aloud.", "Read aloud.", "Writing 108. Note it.", reveals="18: writes the ten first."),
     ],
 })
+
+# ---------- 26 Nov additions (QA qw1 w4): per-problem tools + Visual / concrete support card ----------
+from lessons import _gd
+
+
+def _teen(n, ask="number"):
+    o = n - 10
+    return dict(concrete=["Fill a ten frame with 10 red counters: 1 full ten.", f"Put {o} yellow counters on a second frame.",
+                          f"Say: “10, then {', '.join(str(10 + i) for i in range(1, o + 1))}.” 1 ten and {o} ones is {n}."],
+                visual=["Draw 2 ten frames.", f"Fill the first. Draw {o} dots in the second ({10 - o} empty).", f"Write {n}: the 1 ten first, then {o}."],
+                say=f"“The full frame is 1 ten. {o} more ones. {n} is 1 ten and {o} ones. We write the ten first.”",
+                tools=[{"k": "tenframe", "count": 10, "count2": o, "frames": 2}, {"k": "bundles", "tens": 1, "ones": o}])
+
+
+_SUP = {
+    "prereq": [_teen(16),
+               dict(concrete=["Put counters on a ten frame, 1 in each space.", "Count to 10. Is any space empty? No: full."], visual=["Put a dot in each box as you count.", "10 dots, no gaps: full."],
+                    say="“10 counters fill the frame. It is full.”", tools=[TF_(10)]),
+               dict(concrete=["Put a counter on 12 on a number track.", "Step 1 box: 13."], visual=["Draw a track 10 to 13.", "Write 13 in the last box."],
+                    say="“10, 11, 12, 13. Each is 1 more.”", tools=[{"k": "numbertrack", "from": 10, "to": 14, "marker": 12}])],
+    "ido": [_teen(17), _teen(18)],
+    "wedo": [_teen(17), dict(concrete=["Use a 20-bead rekenrek: slide 10 red beads.", "Slide 8 more: 11 to 18."], visual=["Draw 10 beads and 8 beads.", "Count on from 10: 18."],
+                             say="“10 red beads is 1 ten. 8 more is 18.”", tools=[{"k": "rekenrek", "beads": 20, "show": 18}]),
+             _teen(19),
+             dict(concrete=["Lay number cards 11 to 19 in order.", "Count along: 16, 17, 18, 19.", "The 18 card is missing."], visual=["Point to each card and say it.", "Stop at the gap: 18."],
+                  say="“We count in order: 17, 18, 19. 18 is missing.”", tools=[{"k": "numcards", "from": 11, "to": 19, "hide": [18]}])],
+    "youdo": [_teen(17),
+              dict(concrete=["Build 19 on 2 ten frames.", "Touch each empty space: 1."], visual=["Draw the second frame with 9 dots.", "Ring the empty box: 1."],
+                   say="“9 ones and 1 empty space make 10. 1 more would make 20.”", tools=[{"k": "tenframe", "count": 10, "count2": 9, "frames": 2}]),
+              _teen(18), _teen(19), _teen(17), _teen(18),
+              dict(concrete=["Build 18 on 2 ten frames.", "Count: 10, then 11 to 18.", "108 would be far more: Tiny is wrong."],
+                   visual=["Write 1 for the full frame, 8 for the ones: 18.", "Cross out the 0 in 108."], say="“The 1 already means 1 ten. 1 ten and 8 ones is 18, not 108.”",
+                   tools=[{"k": "tenframe", "count": 10, "count2": 8, "frames": 2}]),
+              dict(concrete=["Put 10 counters and 9 counters on a part-whole mat.", "Push them all into the whole: count on from 10: 19."], visual=["Draw the part-whole: 10 and 9.", "Write 19 in the whole."],
+                   say="“10 and 9 make 19. The whole is 19.”", tools=[{"k": "partwhole", "whole": "?", "parts": [10, 9], "answer": 19}])],
+    "exit": [_teen(19), _teen(18)],
+}
+for _k, _lst in _SUP.items():
+    assert len(_lst) == len(L[_k]), (_k, len(_lst), len(L[_k]))
+    for _p, _s in zip(L[_k], _lst):
+        _g = _p["guide"]
+        if not _g.startswith('<div class="gtools"'): _g = _gd(tools=_s["tools"]) + _g
+        _p["guide"] = _g + _gd(support=_s)
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we count 8 apples.", steps=["Touch each apple once.", "Count: 1 to 8.", "Write 8."],
+        point="The last number we say tells how many: 8.", ell="Frame: “There are 8 apples.”", tier2="Count 8 real objects.",
+        watch="Counting an apple twice. Say: “Touch each one once.”", tools=[{"k": "objects", "kind": "apple", "n": 8}],
+        support=dict(concrete=["Put 8 cubes in a line.", "Move each one as you count."], visual=["Cross out each apple as you count.", "Write 8."],
+                     say="“The last number tells how many: 8.”", tools=[TF_(8)])),
+    _gd(intro="In this box we count the sides of a triangle.", steps=["Put a finger on 1 side.", "Trace and count each side.", "Write 3."],
+        point="A triangle has 3 straight sides.", ell="Frame: “A triangle has 3 sides.”", tier2="Trace a real triangle block.",
+        watch="Counting a side twice. Say: “Start at a corner. Stop when you get back.”", tools=[{"k": "shapes2d", "shape": "triangle", "show": ["sides"]}],
+        support=dict(concrete=["Make a triangle with 3 straws.", "Count the straws: 3."], visual=["Put a dot on each side.", "Count the dots: 3."],
+                     say="“3 straight sides make a triangle.”", tools=[{"k": "shapes2d", "shape": "triangle", "show": ["sides"]}])),
+    _gd(intro="In this box we find the heavier one.", steps=["Look at the scale.", "The low side is heavier.", "Circle the book."],
+        point="The heavier thing pulls its side down.", ell="Frame: “The book is heavier.”", tier2="Hold a book and an apple, one in each hand.",
+        watch="Circling the apple (the side that is up). Say: “Heavy goes down.”", tools=[{"k": "scale", "mode": "balance", "left": ["cup"], "right": ["apple"]}],
+        support=dict(concrete=["Hold a book in one hand and an apple in the other.", "Which hand goes down? The book."], visual=["Draw an arrow down on the low side.", "The low side is heavier."],
+                     say="“Heavier goes down. The book is heavier.”", tools=[{"k": "scale", "mode": "balance", "left": ["cup"], "right": ["apple"]}])),
+    _gd(intro="In this box we take 1 from 6.", steps=["Show 6 counters.", "Take away 1.", "Count: 5."],
+        point="6 take away 1 is 5: 1 less is the number before.", ell="Frame: “6 take away 1 is 5.”", tier2="Use 6 fingers and fold down 1.",
+        watch="Writing 7. Say: “Minus means take away. Fewer or more?”", tools=[{"k": "fingers", "n": 6}],
+        support=dict(concrete=["Hold up 6 fingers.", "Fold down 1.", "Count the fingers up: 5."], visual=["Draw 6 dots.", "Cross out 1.", "Count the rest: 5."],
+                     say="“6 take away 1 is 5.”", tools=[TF_(6), {"k": "numbertrack", "from": 1, "to": 6, "marker": 6}])),
+]
