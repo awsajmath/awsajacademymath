@@ -645,18 +645,27 @@
     // the corner follows the pointer from where the window is NOW: when the window reaches the screen edge it moves
     // left/up and keeps growing while the pointer is held at the edge, up to the whole screen area (Tim 27 Nov: the number
     // line "would not let me move/expand it more to the right"); never wider or taller than the screen, so ✕ stays reachable
-    prz.addEventListener('pointermove', e => {
+    // held still at the screen's edge, the window keeps growing (a few times a second) until it fills the screen
+    let edgeT = 0;
+    const atEdge = e => { const A = panelArea(); return e.clientX >= A.r - 6 || e.clientY >= A.b - 6; };
+    const edgeGrow = e => { clearInterval(edgeT); edgeT = 0; if (!pr || !atEdge(e)) return;
+      let last = -1; edgeT = setInterval(() => { if (!pr) { clearInterval(edgeT); edgeT = 0; return; } const w = p.offsetWidth * 10000 + p.offsetHeight;
+        grow(e); if (w === last) { clearInterval(edgeT); edgeT = 0; } last = w; }, 80); };
+    prz.addEventListener('pointermove', e => { grow(e); edgeGrow(e); });
+    function grow(e) {
       if (!pr) return;
       const r = p.getBoundingClientRect(), A = panelArea();
-      const wantW = Math.min(A.r, e.clientX + pr.dx + (e.clientX >= A.r - 6 ? 40 : 0)) - r.left, wantH = Math.min(A.b, e.clientY + pr.dy + (e.clientY >= A.b - 6 ? 40 : 0)) - r.top;
+      // at the screen's edge it grows by a step, and keepIn moves it left / up to make room, up to the whole screen
+      const wantW = e.clientX >= A.r - 6 ? Math.min(A.r - A.l, r.width + 40) : Math.min(A.r, e.clientX + pr.dx) - r.left;
+      const wantH = e.clientY >= A.b - 6 ? Math.min(A.b - A.t, r.height + 40) : Math.min(A.b, e.clientY + pr.dy) - r.top;
       const k = Math.max(wantW / r.width, wantH / r.height);
       if (!(k > 0) || Math.abs(k - 1) < 0.004) return;
       setZ(z * k); p._fit();
       // growing stops once the window fills the screen's height (the tool would only scroll inside)
       if (k > 1 && !pr.ov && body.scrollHeight > body.clientHeight + 1) setZ(z * body.clientHeight / body.scrollHeight);
       p._fit();
-    });
-    const rzEnd = () => { if (pr) { pr = null; p._fit(); } };
+    }
+    const rzEnd = () => { clearInterval(edgeT); edgeT = 0; if (pr) { pr = null; p._fit(); } };
     prz.addEventListener('pointerup', rzEnd); prz.addEventListener('pointercancel', rzEnd);
     p.querySelector('.x').onclick = () => p.remove();
     p.querySelector('.sm').onclick = () => { body.style.display = body.style.display === 'none' ? '' : 'none'; keepIn(p); };
