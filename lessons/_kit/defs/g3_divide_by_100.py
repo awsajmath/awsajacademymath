@@ -302,3 +302,62 @@ _yd = L["youdo"]
 _yd[3]["stars"] = 1
 _yd[2]["stars"] = 2
 L["youdo"] = [_yd[0], _yd[3], _yd[1], _yd[4], _yd[2], _yd[5], _yd[6], _yd[7]]
+
+# ---------- 27 Nov gap fix: warm-up box notes, a support card on every problem (defs/_g3gap.py)
+from defs._g3gap import done, S, W, wadd, wsub, PV, EG, MON, SH, ARR, c  # noqa: E402
+
+TH = ["Th", "H", "T", "O"]
+
+
+def h100(n, extra=None):
+    """support card: a multiple of 100 divided by 100."""
+    q = n // 100
+    th = n // 1000
+    st = [f"Build {c(n)} with place value counters."]
+    if th: st.append(f"Exchange each thousand for 10 hundreds: {q} hundreds in all.")
+    st.append(f"Count the hundreds: {q}. {c(n)} ÷ 100 = {q}.")
+    return S(st, [f"Draw {c(n)} in a Th H T O chart.", "Divide by 100: every digit moves 2 places right.", f"Read: {q}."],
+             f"“How many hundreds in {c(n)}? {q}.”", [PV(n, TH), EG(q, 100) if q <= 12 else PV(q, TH)], extra)
+
+
+done(L, warm=[
+    wadd(47, 38),
+    wsub(5000, 1250),
+    W("In this box we find a factor pair of 12.", ["Try each pair: multiply.", "3 × 4 = 12. 5 × 2 = 10. 6 × 3 = 18.", "3 and 4."],
+      "A factor pair multiplies to make the number.", "Frame: “3 × 4 = 12, so 3 and 4 is a factor pair.”", "Make arrays with 12 counters.",
+      "Choosing 5 and 2 (adds to 7) or 6 and 3. Response: “Multiply the pair. Is it 12?”", [{"k": "factorpairs", "n": 12}],
+      S(["Take 12 counters. Make 3 rows of 4.", "Try 5 rows of 2: only 10. Try 6 rows of 3: you need 18."], ["Draw a 3 by 4 array.", "Count: 12."], "“3 rows of 4 is 12.”", [ARR(3, 4, showTotal=True), {"k": "factorpairs", "n": 12}])),
+    W("In this box we count the sides of a pentagon.", ["Put a finger on one side.", "Count each side as you go round: 5.", "A pentagon has 5 sides."],
+      "A pentagon has 5 straight sides.", "Frame: “A pentagon has ___ sides.”", "Make a pentagon with 5 straws.",
+      "Counting a side twice. Response: “Put a dot on the side you start on.”", [SH("pentagon")],
+      S(["Make a pentagon with 5 straws.", "Count the straws: 5."], ["Draw a pentagon. Tick each side as you count.", "5 ticks."], "“Penta means 5.”", [SH("pentagon")])),
+], sup={
+    "prereq": [
+        S(["Count 10 hundred flats.", "Stack them: the same as 1 thousand cube."], ["Draw 1,000 in a Th H T O chart.", "Swap the thousand for 10 hundreds."], "“1 thousand is 10 hundreds.”", [PV(1000, TH)]),
+        S(["Build 300 with 3 hundred flats.", "Swap each flat for 10 ten rods: 30 tens.", "Share 30 tens into 10 groups: 3 tens (30) in each."], ["Draw 300 in the chart.", "Divide by 10: each digit moves 1 place right: 30."], "“300 ÷ 10 = 30.”", [PV(300, TH)]),
+        S(["Build 800 with hundred flats.", "Count the flats: 8."], ["Draw 800 in the chart.", "The 8 is in the hundreds."], "“800 is 8 hundreds.”", [PV(800, TH)]),
+    ],
+    "ido": [h100(700), h100(2100), h100(4300)],
+    "wedo": [
+        h100(900, "Each box is 100 dates: count the boxes."),
+        S(["Count 600 dh in coins. Make piles of 100 dh.", "Swap each pile for a QR 1 note: 6 notes."], ["Draw 600 in the chart.", "600 ÷ 100 = 6."], "“100 dirhams make QR 1.”", [MON([1] * 6, []), PV(600, TH)]),
+        S(["Build 1,600 with counters. Swap the thousand for 10 hundreds: 16 hundreds.", "100 × 16 = 1,600, so the missing number is 16."], ["Draw 1,600 in the chart.", "Use the inverse: 1,600 ÷ 100 = 16."],
+          "“To find the missing number, divide.”", [PV(1600, TH)]),
+    ],
+    "youdo": [
+        h100(500),
+        h100(8000),
+        h100(1300),
+        S(["Build each number with counters. Count its hundreds.", "3,000 is 30 hundreds: 3,000 ÷ 100 = 30, not 3."], ["Draw each in the chart.", "Move each digit 2 places right."], "“Count the hundreds.”", [PV(3000, TH), PV(4700, TH)]),
+        h100(2500),
+        S(["? ÷ 100 = 52: the number has 52 hundreds. Build 52 hundred counters: 5,200.", "100 × ? = 1,800: how many hundreds in 1,800? 18."], ["Draw each in the chart.", "× 100: 2 places left. ÷ 100: 2 places right."],
+          "“× 100 and ÷ 100 undo each other.”", [PV(5200, TH), PV(1800, TH)]),
+        h100(7000, "Ali moved the digits only 1 place (that is ÷ 10)."),
+        S(["Sara: 4,300 points is 43 hundreds: 43 gems.", "Yousef: 800 points is 8 hundreds: 8 gems.", "43 + 8 = 51 gems."], ["Draw both in the chart.", "÷ 100 for each, then add."],
+          "“Each gem is 100 points: count the hundreds.”", [PV(4300, TH), PV(800, TH)]),
+    ],
+    "exit": [
+        h100(2300),
+        S(["Build 600 with 6 hundred flats.", "÷ 10: 60 (60 tens). ÷ 100: 6 (6 hundreds)."], ["Draw 600 in the chart twice.", "Move the digits 1 place, then 2 places."], "“÷ 10 is 1 place. ÷ 100 is 2 places.”", [PV(600, TH)]),
+    ],
+})

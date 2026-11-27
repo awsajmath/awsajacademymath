@@ -236,3 +236,61 @@ upgrade_all(L, "exit", [
     ("In this problem we round 713 to the nearest 100.", S3, _nl(713, 700, 800)),
     ("In this problem we round 44 and 250.", S3, _nl(250, 200, 300)),
 ])
+
+# ---------- 27 Nov gap fix: warm-up box notes, a support card on every problem (defs/_g3gap.py)
+from defs._g3gap import done, S, W, wdiv, PV, NL, FB, BAR, c  # noqa: E402
+
+
+def NLH(n, lo):
+    return NL(lo, lo + 100, 10, labels=[lo, lo + 50, lo + 100], marks=[n])
+
+
+def r100(n, extra=None):
+    """support card: round n to the nearest 100."""
+    lo = n // 100 * 100
+    to = lo + 100 if n % 100 >= 50 else lo
+    where = "exactly halfway: halfway rounds up" if n % 100 == 50 else ("past halfway" if n % 100 > 50 else "before halfway")
+    return S([f"Make a floor line from {c(lo)} to {c(lo + 100)}. Put a sticky note at the halfway, {c(lo + 50)}.", f"Stand on {c(n)}. It is {where}.", f"Walk to the nearer hundred: {c(to)}."],
+             [f"Draw the line. Mark {c(lo)}, {c(lo + 50)} and {c(lo + 100)}.", f"Mark {c(n)}. Look at the tens digit: {n // 10 % 10}."],
+             "“Find the 2 hundreds. Which is nearer?”", [NLH(n, lo), PV(n, ["H", "T", "O"])], extra)
+
+
+def many(nums):
+    rs = [(n, (n // 100 + (1 if n % 100 >= 50 else 0)) * 100) for n in nums]
+    return S(["Make a floor line for each number, from one hundred to the next.", "Stand on each number. Walk to the nearer hundred.", ", ".join(f"{c(n)} → {c(r)}" for n, r in rs) + "."],
+             ["For each number, write the 2 hundreds on each side.", "Look at the tens digit: 5 or more rounds up."], "“Look at the tens digit.”", [NLH(n, n // 100 * 100) for n in nums])
+
+
+done(L, warm=[
+    wdiv(36, 4),
+    W("In this box we find how many more chose juice.", ["Juice is 14. Water is 9.", "Count on from 9 to 14: 5.", "5 more chose juice."],
+      "How many more: find the difference.", "Frame: “___ more chose juice.”", "Make towers of 14 and 9 cubes. Compare.",
+      "Writing 23 (adds). Response: “How many MORE? Compare the 2 towers.”", [{"k": "barmodel", "mode": "compare", "a": 14, "b": 9, "diff": "?"}],
+      S(["Make a tower of 14 cubes and a tower of 9.", "Stand them side by side. Count the extra cubes: 5."], ["Draw 2 bars: 14 and 9.", "The gap is 14 − 9 = 5."], "“The difference is the extra part.”",
+        [{"k": "barmodel", "mode": "compare", "a": 14, "b": 9, "diff": "?"}])),
+    W("In this box we name the fraction: 7 of 10 equal parts.", ["Count all the parts: 10.", "Count the shaded parts: 7.", "7/10."],
+      "The denominator is the parts in the whole.", "Frame: “7 out of 10 parts is ___.”", "Fold a strip into 10. Shade 7.",
+      "Writing 7/3 (shaded over white). Response: “Count ALL the parts for the bottom.”", [FB(10, 7)],
+      S(["Fold a strip into 10 parts. Shade 7.", "7 out of 10 parts."], ["Draw the bar. Write 1 to 10 in the parts.", "Circle the shaded ones: 7."], "“7 out of 10 equal parts is 7 tenths.”", [FB(10, 7)])),
+    W("In this box we find how much longer the desk is: 76 cm and 48 cm.", ["Longer means the difference.", "Count on from 48 to 50: 2. From 50 to 76: 26.", "2 + 26 = 28 cm."],
+      "How much longer: subtract or count on.", "Frame: “The desk is ___ cm longer.”", "Use a number line from 48 to 76.",
+      "Writing 124 (adds). Response: “How much LONGER? Find the difference.”", [NL(40, 80, 2, labels=[40, 48, 50, 60, 70, 76, 80], jumps=[[48, 50, "+2"], [50, 76, "+26"]])],
+      S(["Lay a 76 cm strip next to a 48 cm strip.", "Measure the extra part: 28 cm."], ["Draw a number line from 48 to 76.", "Jump +2 to 50, then +26 to 76: 28."], "“The difference is the extra part.”",
+        [{"k": "barmodel", "mode": "compare", "a": 76, "b": 48, "diff": "?", "unit": "cm"}])),
+], sup={
+    "prereq": [
+        S(["Make a floor line from 200 to 300. Stand on 270.", "270 is after 200 and before 300."], ["Draw the line. Mark 270.", "The next hundred is 300."], "“270 is between 200 and 300.”", [NLH(270, 200)]),
+        S(["Build 384 with base 10 blocks.", "The 8 is 8 ten rods."], ["Write 384 in an H T O chart.", "The tens digit is 8."], "“The tens digit is the middle digit.”", [PV(384, ["H", "T", "O"])]),
+        S(["Count in hundreds on a number line: 100, 200, 300 …", "Each one ends in 00."], ["Draw the line. Write the hundreds.", "Circle the 00 at the end of each."], "“Multiples of 100 end in 00.”", [NL(0, 1000, 100, labels="all")]),
+    ],
+    "ido": [r100(130), r100(270), r100(138)],
+    "wedo": [r100(384), r100(650), r100(31, "31 is between 0 and 100."), r100(523, "520 is the nearest 10, not the nearest 100.")],
+    "youdo": [
+        r100(230), r100(580), r100(750),
+        many([432, 167, 819]), many([95, 450, 909]),
+        S(["Write LXIII with cards: L = 50, X = 10, I = 1, I, I. Add: 63.", "Make a floor line from 0 to 100. Stand on 63. Walk to 100."], ["Draw the line. Mark 50 and 63.", "63 is past halfway: 100."], "“Read the numeral. Then round.”", [NLH(63, 0)]),
+        S(["Make a floor line from 300 to 500. Put notes on 350 and 450.", "Every number from 350 up to 449 is nearer 400."], ["Draw the line. Shade from 350 to 449.", "350 is the smallest. 449 is the greatest."], "“Halfway rounds up. 450 rounds to 500.”", [NL(300, 500, 50, labels="all", marks=[350, 449])]),
+        r100(40, "40 rounds to 0. Any number can be rounded."),
+    ],
+    "exit": [r100(713), many([44, 250])],
+})

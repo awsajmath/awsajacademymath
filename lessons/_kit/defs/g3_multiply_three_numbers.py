@@ -227,3 +227,65 @@ finish(L, {
           "Circling False. Response: note it; reteach with digit cards tomorrow.", tools=[MC(7, 8)], reveals="Knows the order does not change the product."),
     ],
 })
+
+# ---------- 27 Nov gap fix: warm-up box notes, a support card on every problem (defs/_g3gap.py)
+from defs._g3gap import done, S, W, wadd, ARR, EG, MULT, FB, MON, CLK, PV  # noqa: E402
+
+
+def m3(a, b, d, first=None, extra=None):
+    """support card: a × b × d, multiplying one pair first."""
+    x, y = first or (a, b)
+    z = [v for v in (a, b, d)]
+    z.remove(x); z.remove(y); z = z[0]
+    p = x * y
+    return S([f"Make {x} rows of {y} cubes: {p}.", f"Make {z} of these: {z} groups of {p}.", f"Count them all: {p} × {z} = {p * z}."],
+             [f"Draw a {x} by {y} array. Ring it.", f"Draw it {z} times. {p} × {z} = {p * z}."],
+             "“Multiply 2 numbers first. Then multiply by the third.”", [ARR(x, y, showTotal=True), EG(z, p, p * z)], extra)
+
+
+done(L, warm=[
+    wadd(64, 28),
+    W("In this box we add 2 sevenths + 3 sevenths.", ["Both are sevenths.", "2 + 3 = 5.", "5 sevenths."],
+      "Same denominator: add the numerators. The parts stay sevenths.", "Frame: “2 sevenths plus 3 sevenths is ___ sevenths.”", "Shade 2, then 3 more on a sevenths strip.",
+      "Writing 5/14. Response: “The parts are still sevenths.”", [FB(7, 5)],
+      S(["Fold a strip into 7 parts. Shade 2, then 3 more.", "Count the shaded parts: 5."], ["Draw a bar in 7 parts. Shade 2 and 3 in 2 colors.", "5 sevenths."], "“Add the parts. The part size stays.”", [FB(7, 5)])),
+    W("In this box we count a QR 1 note, a 25 dh coin and a 10 dh coin.", ["The note is QR 1.", "Coins: 25, 35 dh.", "QR 1 and 35 dh."],
+      "Count the note, then the coins.", "Frame: “QR ___ and ___ dh.”", "Give play money: a QR 1 note, 25 dh and 10 dh.",
+      "Writing 36. Response: “Read the number on each coin.”", [MON([1], [25, 10])],
+      S(["Lay the note, then the coins.", "Count on: 25, 35 dh."], ["Draw the note and 2 circles: 25 and 10.", "Write QR 1 and 35 dh."], "“Note first, then coins.”", [MON([1], [25, 10])])),
+    W("In this box we read the time 4:35.", ["The hour hand is between 4 and 5: 4.", "The minute hand is on 7: count in 5s to 35.", "4:35."],
+      "Read the hour, then the minutes past.", "Frame: “It is ___ : ___.”", "Set a real clock to 4:35.",
+      "Writing 5:35 or 4:07. Response: “Count the minutes in 5s. Has the hour hand reached 5?”", [CLK("4:35")],
+      S(["Set a real clock to 4:35.", "Count the minute hand in 5s: 35."], ["Draw a clock. Write 5, 10 … 35 to the 7.", "Write 4:35."], "“Hour first. Then the minutes past.”", [CLK("4:35")])),
+], sup={
+    "prereq": [
+        S(["Make 5 rows of 6 counters: 30.", "Turn the tray: 6 rows of 5. Still 30."], ["Draw a 5 by 6 array.", "Count it both ways."], "“Turning the array does not change the total.”", [ARR(5, 6, showTotal=True)]),
+        S(["Make 3 rows of 4 counters.", "Count in 4s: 4, 8, 12."], ["Draw a 3 by 4 array.", "Count row by row."], "“3 rows of 4 is 12.”", [ARR(3, 4, showTotal=True)]),
+        S(["Share 24 counters into 4 equal rows.", "Count one row: 6."], ["Read the 4 column of the chart to 24.", "4 × 6 = 24."], "“4 times what is 24?”", [EG(4, 6, 24), MULT(4, 6)]),
+    ],
+    "ido": [
+        m3(3, 2, 4),
+        S(["Make 2 × 5 with cubes: 10. Make 3 of them: 30.", "Make 5 × 3 first: 15. Make 2 of them: 30."], ["Draw both ways as arrays.", "Both are 30."], "“The order does not change the product.”", [EG(3, 10, 30), EG(2, 15, 30)]),
+        m3(2, 9, 5, first=(2, 5), extra="2 × 5 = 10 is the easiest pair."),
+    ],
+    "wedo": [
+        m3(2, 4, 3),
+        m3(2, 4, 5, first=(2, 5), extra="2 × 5 = 10 is the easiest pair."),
+        S(["Make 2 rows of 6 cubes: 12. Make 4 of them: 48.", "Make 12 × 4 another way: 4 rows of 12. Also 48."], ["Draw 12 × 4 and 2 × 6 × 4.", "2 × 6 is 12, so both are 12 × 4."], "“2 × 6 is 12. Both sides are the same.”", [ARR(2, 6, showTotal=True), EG(4, 12, 48)]),
+        m3(2, 3, 4, extra="1 box is 2 rows of 3 eggs."),
+    ],
+    "youdo": [
+        m3(2, 5, 2),
+        m3(2, 3, 6),
+        m3(2, 5, 7),
+        m3(3, 6, 10, extra="18 × 10: the digits move 1 place left: 180."),
+        S(["Make 7 rows of 8 counters: 56.", "Make 7 rows of 4, then double: 28 + 28 = 56."], ["Draw a 7 by 8 array. Split it into 2 arrays of 7 by 4.", "4 × 2 = 8."], "“4 × 2 is 8, so both sides match.”", [ARR(7, 8, split=4, showTotal=True)]),
+        m3(3, 5, 6, extra="Every order gives 90."),
+        m3(3, 4, 5, first=(4, 5), extra="1 bookcase: 4 shelves of 5 books."),
+        S(["Take 30 cubes. Split them into equal groups, then split each group again.", "5 groups of 6, and each 6 is 2 groups of 3: 5 × 2 × 3."], ["Draw a factor tree: 30 = 5 × 6 = 5 × 2 × 3.", "Try another start: 3 × 10 = 3 × 2 × 5."], "“Split one number into 2 factors.”", [EG(5, 6, 30), MULT(6, 5)]),
+    ],
+    "exit": [
+        m3(3, 4, 5, first=(4, 5)),
+        S(["Make 2 × 7 × 4 with cubes: 14 four times: 56.", "Make 4 × 7 × 2: 28 two times: 56."], ["Draw both as arrays.", "Both are 56."], "“The order does not change the product.”", [EG(4, 14, 56), EG(2, 28, 56)]),
+    ],
+})

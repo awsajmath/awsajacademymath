@@ -261,3 +261,73 @@ L["ido"][-1]["sheet"] = False
 
 # R7 (page cap: I Do 2 is taught on the slides only too)
 L["ido"][1]["sheet"] = False
+
+# ---------- 27 Nov gap fix: warm-up box notes, a support card and tools on every problem (defs/_g3gap.py)
+from defs._g3gap import done, S, W, wmul, wadd, FB, NL, MON, SH  # noqa: E402
+from defs._yb24 import fword as _fw  # noqa: E402
+
+
+def _fr(n, d):
+    return f"{n}/{d}"
+
+
+def fadd(nums, d, who=None):
+    """support card: add fractions with denominator d on one bar (and a second bar past 1)."""
+    t = sum(nums); bars = -(-t // d)
+    plus = " + ".join(_fr(n, d) for n in nums)
+    con = [f"Fold paper strips into {d} equal parts.", f"Shade {nums[0]} parts" + "".join(f", then {n} more in a new color" for n in nums[1:]) + ".",
+           f"Count all the shaded parts: {t}. Each part is still 1/{d}."]
+    if t > d: con.append(f"{d} parts fill 1 whole strip. {t - d} parts go on the next strip: {t // d} {_fr(t % d, d)}." if t % d else f"{t} parts fill {t // d} whole strips.")
+    vis = [f"Draw a bar with {d} equal parts" + (f" and a second bar" if bars > 1 else "") + ".", f"Shade {plus} in different colors.", f"Count the shaded parts: {_fr(t, d)}."]
+    return S(con, vis, f"“The parts stay the same size. Add how many parts.”",
+             [FB(d, t, bars=bars), NL(0, bars, den=d, labels="all", marks=[_fr(t, d)])], who)
+
+
+done(L, warm=[
+    wmul(8, 4),
+    W("In this box we change riyals to dirhams.", ["100 dirhams make QR 1.", "QR 2 is 2 lots of 100 dirhams.", "QR 2 = 200 dirhams."],
+      "QR 1 = 100 dh, so QR 2 = 200 dh.", "Frame: “QR 2 is ___ dirhams.”", "Show 2 play QR 1 notes. Swap each for 2 coins of 50 dh.",
+      "Writing 2 dirhams. Response: “QR 1 is 100 dirhams. How many dirhams in QR 2?”", [MON([1, 1], [])],
+      S(["Put 2 play QR 1 notes on the table.", "Swap each note for 100 dh in coins (2 coins of 50 dh).", "Count the coins: 50, 100, 150, 200."],
+        ["Draw 2 notes. Write 100 dh under each.", "100 + 100 = 200."], "“Each riyal is 100 dirhams.”", [MON([1, 1], []), MON([], [50, 50, 50, 50])])),
+    wadd(475, 238),
+    W("In this box we count the right angles in a rectangle.", ["Find each corner.", "Test each corner with a paper square corner.", "4 right angles."],
+      "Every corner of a rectangle is a right angle.", "Frame: “A rectangle has ___ right angles.”", "Give a paper corner to test each corner.",
+      "Writing 2 or 0. Response: “Touch each corner. Test it with the paper corner.”", [SH("rectangle", show=("angles",))],
+      S(["Fold a paper corner (a right angle).", "Put it in each corner of a book. It fits 4 times."], ["Draw the rectangle. Draw a small square in each corner.", "Count the small squares: 4."],
+        "“A right angle is a square corner. A rectangle has 4.”", [SH("rectangle", show=("angles",))])),
+], sup={
+    "prereq": [
+        S(["Fold a strip into 5 equal parts.", "Touch each part and count: 1 fifth, 2 fifths, 3 fifths, 4 fifths."], ["Draw a 0 to 1 number line in fifths.", "Write each fifth under its mark."],
+          "“Count in fifths. The bottom number stays 5.”", [NL(0, 1, den=5, labels="all"), FB(5, 4)]),
+        S(["Fold a strip into 7 equal parts. Shade 2.", "Count all the parts: 7. Count the shaded parts: 2."], ["Draw the bar. Write a number in each part: 1 to 7.", "Circle the shaded parts: 2."],
+          "“7 equal parts in the whole. 2 are shaded.”", [FB(7, 2)]),
+        S(["Fold 2 strips into 5 parts.", "Shade all 5 parts of the first strip: 1 whole.", "Shade 1 more part on the second strip: more than 1."],
+          ["Draw a 0 to 2 number line in fifths.", "Mark 6 fifths: it is past 1."], "“5 fifths make 1 whole. 6 fifths is more.”", [FB(5, 6, bars=2), NL(0, 2, den=5, labels="all", marks=["6/5"])]),
+    ],
+    "ido": [fadd([2, 4], 7), fadd([4, 1, 2], 8), fadd([3, 3, 2], 5)],
+    "wedo": [
+        S(["Fold a strip into 9 parts. Shade 6 parts: the whole is 6/9.", "Cover 2 parts with a hand: 2/9.", "Count the parts still showing: 4/9."],
+          ["Draw a bar of 6 ninths. Ring 2 ninths.", "Count the ninths not ringed."], "“2 ninths and how many ninths make 6 ninths?”", [FB(9, 6), NL(0, 1, den=9, labels="all", marks=["2/9", "6/9"])]),
+        fadd([2, 4], 5),
+        S(["Put a counter on 4/9 on a floor number line in ninths.", "Hop 8 times. Say each ninth: 5 ninths … 12 ninths.", "9/9 is 1 whole. 3 more ninths."],
+          ["Draw a 0 to 2 number line in ninths. Start at 4/9.", "Draw 8 hops. Mark where you land."], "“Count the hops, not the marks.”",
+          [NL(0, 2, den=9, labels="all", marks=["4/9", "12/9"]), FB(9, 12, bars=2)]),
+        S(["Fold a strip into 10 parts. Shade 4, then 5 more.", "Count the shaded parts: 9. Count all the parts: still 10."], ["Draw one tenths bar. Shade 4 and 5 in 2 colors.", "There are 10 parts, not 20: 9/10."],
+          "“The parts are still tenths. Only the number of parts adds.”", [FB(10, 9)]),
+    ],
+    "youdo": [
+        fadd([1, 2], 5), fadd([3, 3], 8),
+        S(["Fold a strip into 7 parts. Shade 2, then 2 more.", "Count the shaded parts: 4/7. That is the whole of the model."], ["Draw the part-whole model with a bar under it.", "Shade 2 sevenths and 2 sevenths. Count."],
+          "“The 2 parts join to make the whole.”", [FB(7, 4)]),
+        fadd([4, 4, 6], 11),
+        S(["Take 9 counters. Split them into 2 groups.", "Each group is a top number. Try 4 and 5, then 2 and 7."], ["Draw 2 bars in quarters, 9 quarters in all.", "Draw a line to split the 9 quarters into 2 parts."],
+          "“The bottom numbers stay 4. Two top numbers make 9.”", [FB(4, 9, bars=3), NL(0, 3, den=4, labels="all", marks=["9/4"])]),
+        S(["Fold 2 strips into quarters. Shade 3 on each.", "Count the quarters: 6. Are they eighths? No."], ["Draw a 0 to 2 number line in quarters.", "Hop 3 quarters, then 3 more: 6/4."],
+          "“The parts are still quarters, so the answer is 6 quarters.”", [FB(4, 6, bars=2), NL(0, 2, den=4, labels="all", marks=["6/4"])]),
+        fadd([5, 7, 3], 8),
+        S(["Fold 2 strips into 7 parts: 14 parts make 2 wholes.", "Shade 5, then 5 more: 10 parts.", "Count the parts left to fill 2 wholes: 4."],
+          ["Draw 2 bars in sevenths. Shade 5 and 5.", "Count the white parts: 4/7."], "“2 wholes is 14 sevenths. What is missing?”", [FB(7, 14, bars=2), NL(0, 2, den=7, labels="all", marks=["10/7", "2"])]),
+    ],
+    "exit": [fadd([3, 1], 8), fadd([3, 4], 5)],
+})

@@ -320,3 +320,64 @@ L["ido"][-1]["sheet"] = False
 
 # R7 (page cap: I Do 2 is taught on the slides only too)
 L["ido"][1]["sheet"] = False
+
+# ---------- 27 Nov gap fix: warm-up box notes, a support card on every problem (defs/_g3gap.py)
+from defs._g3gap import done, S, W, wmul, wadd, MON, NL, FL, FB  # noqa: E402
+
+
+def eq(d1, d2, to, pairs, extra=None):
+    """support card: equivalent fractions on 2 number lines (d1 and d2 parts in each whole). pairs: [(f1, f2), ...]."""
+    names = " and ".join(f"{a} = {b}" for a, b in pairs)
+    return S([f"Fold one paper strip into {d1} equal parts and one the same length into {d2} parts.", "Line up the 0 ends. Put a finger on each fraction.", f"The folds meet at the same place: {names}."],
+             [f"Draw 2 lines the same length, 0 to {to}. Split one into {d1} parts in each whole, the other into {d2}.", "Draw a dashed line down from each mark. Same point, same value."],
+             "“Same point on the line, same value.”", [FL([d1, d2], to, [a for a, _ in pairs])], extra)
+
+
+done(L, warm=[
+    wmul(9, 3),
+    W("In this box we count money: a QR 1 note, 50 dh and 10 dh.", ["The note is QR 1.", "Count the coins: 50, 60 dh.", "QR 1 and 60 dh."],
+      "Count the note first, then the coins.", "Frame: “QR ___ and ___ dh.”", "Give play money: a QR 1 note, 50 dh and 10 dh.",
+      "Writing 61 (counting each coin as 1). Response: “Read the number on each coin.”", [MON([1], [50, 10])],
+      S(["Lay the note, then the coins.", "Count on the coins: 50, 60 dh."], ["Draw the note and 2 circles: 50 and 10.", "Write QR 1 and 60 dh."], "“The note is QR 1. The coins make 60 dh.”", [MON([1], [50, 10])])),
+    W("In this box we round 3,462 to the nearest 1,000.", ["3,462 is between 3,000 and 4,000.", "The hundreds digit is 4: less than 5, round down.", "3,000."],
+      "Find the 2 thousands on each side. Which is nearer?", "Frame: “3,462 is nearer ___.”", "Use a number line from 3,000 to 4,000.",
+      "Writing 3,500 or 4,000. Response: “Is 3,462 past the halfway, 3,500?”", [NL(3000, 4000, 100, labels=[3000, 3500, 4000], marks=[3462])],
+      S(["Make a floor line from 3,000 to 4,000. Stand on 3,462.", "Walk to the nearer end: 3,000."], ["Draw the line. Mark the halfway 3,500.", "3,462 is before halfway: round down."],
+        "“3,462 is nearer 3,000.”", [NL(3000, 4000, 100, labels=[3000, 3500, 4000], marks=[3462, 3500])])),
+    wadd(3648, 2475),
+], sup={
+    "prereq": [
+        S(["Fold a strip into 5 equal parts.", "Count the folds from 0: 1 fifth, 2 fifths, 3 fifths, 4 fifths."], ["Draw a 0 to 1 line in 5 jumps.", "Write each fifth under its mark."], "“Count the jumps in fifths.”", [NL(0, 1, den=5, labels="all")]),
+        S(["Put 2 halves of a strip on a balance with 1 whole strip.", "They balance: the same value."], ["Draw 1 half and 2 quarters as bars the same length.", "Same length, same value."], "“Equivalent means the same value.”", [FB(2, 1), FB(4, 2)]),
+        S(["Make a floor line from 1 to 2. Fold the gap into 4 equal parts.", "Label 1 1/4, 1 2/4, 1 3/4."], ["Draw the line from 1 to 2 in 4 jumps.", "Write the quarters after the 1."], "“Count in quarters from 1.”", [NL(1, 2, den=4, labels="all")]),
+    ],
+    "ido": [
+        eq(3, 12, 1, [("2/3", "8/12"), ("1/3", "4/12")]),
+        eq(4, 8, 3, [("1 2/4", "1 4/8"), ("2 3/4", "2 6/8")]),
+        eq(4, 12, 3, [("1 3/4", "1 9/12")], "Count the equal divisions between 2 whole numbers: 12 means twelfths."),
+    ],
+    "wedo": [
+        eq(5, 10, 1, [("1/5", "2/10"), ("3/5", "6/10")]),
+        eq(9, 3, 2, [("1 3/9", "1 1/3"), ("1 6/9", "1 2/3")]),
+        eq(4, 8, 1, [("1/4", "2/8")]),
+        S(["Fold 2 strips: thirds and quarters. Use strips of the SAME length.", "Line up the 0 ends. 2 thirds and 3 quarters do not meet."], ["Draw 2 lines the same length, 0 to 1.", "Mark 2 thirds and 3 quarters. Different points."],
+          "“The lines must be the same length, from 0 to 1.”", [FL([3, 4], 1, ["2/3", "3/4"])]),
+    ],
+    "youdo": [
+        eq(3, 6, 1, [("1/3", "2/6"), ("2/3", "4/6")]),
+        eq(4, 8, 1, [("2/4", "4/8"), ("3/4", "6/8")]),
+        eq(5, 10, 1, [("4/5", "8/10"), ("2/5", "4/10")]),
+        eq(6, 3, 2, [("1 4/6", "1 2/3"), ("1 2/6", "1 1/3")]),
+        eq(2, 4, 3, [("1 1/2", "1 2/4"), ("2 1/2", "2 2/4")]),
+        S(["Make a floor line from 3 to 6 in sixths.", "Every 2 sixths is 1 third. Find 4 1/3 and 5 4/6 on it."], ["Draw the line. Ring each pair of sixths: 1 third.", "4 1/3 = 4 2/6. 5 4/6 = 5 2/3."],
+          "“2 sixths make 1 third.”", [NL(3, 6, den=6, labels="all", marks=["4 2/6", "5 4/6"]), FL([3, 6], 3)]),
+        eq(3, 9, 2, [("4/3", "12/9"), ("5/3", "15/9")]),
+        S(["Make a floor line from 4 to 5 in quarters.", "Fold each quarter in half: 8 eighths.", "4 3/4 lands on 4 6/8."], ["Draw the line in quarters. Draw a mark in the middle of each quarter.", "Count the eighths to 4 3/4: 6."],
+          "“1 quarter is 2 eighths.”", [NL(4, 5, den=8, labels="all", marks=["4 6/8"])]),
+    ],
+    "exit": [
+        eq(3, 12, 1, [("1/3", "4/12")]),
+        S(["Make a floor line from 0 to 7.", "Stand on 3 1/3 (just past 3). Stand on 6 2/6 (just past 6). Different places."], ["Draw the line. Mark both.", "They are far apart, so they are not equal. 3 1/3 = 3 2/6."],
+          "“Equivalent fractions are at the same point.”", [NL(0, 7, 1, labels="all", marks=["3 1/3", "6 2/6"])]),
+    ],
+})

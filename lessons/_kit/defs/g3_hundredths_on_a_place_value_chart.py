@@ -28,8 +28,8 @@ L = dict(
              slide="What number is halfway between 400 and 500?", strand="Place value", when="last week"),
         dict(q=f'Circle the <b>greater</b> fraction.<div class="vis">{fbars([R(4, 3, nb=1, lab=(3, 4)), R(8, 3, nb=1, fill=C2, lab=(3, 8))], unit=200, h=40)}</div>',
              a="3/4", slide="Circle the greater fraction: 3/4 or 3/8.", strand="Fractions", when="last month"),
-        dict(q=f'Find the total.<div class="vis">{coins_svg([50, 50, 25, 5], grade="Grade 4")}</div><p class="frame">QR {BOX}</p>', a="QR 1.30",
-             slide="Find the total: 0.50, 0.50, 0.25 and 0.05.", strand="Money", when="last term"),
+        dict(q=f'Find the total.<div class="vis">{coins_svg([50, 50, 25, 5], grade="Grade 3")}</div><p class="frame">QR {BOX} and {BOX} dh</p>', a="QR 1 and 30 dh",
+             slide="Find the total: 50 dh, 50 dh, 25 dh and 5 dh.", strand="Money", when="last term"),
     ],
     prereq=[
         dict(q=f'How many hundredths make 1 tenth?<p class="frame">{BOX}</p>', a="10", slide="How many hundredths make 1 tenth?"),
@@ -242,3 +242,61 @@ for p, gg in zip(L["exit"], [
         tier2="Hundred square allowed; no adult prompting.", watch="Writing 11 (7 + 4). Note who.",
         reveals="Exchanges tenths for hundredths."),
 ]): p["guide"] = gg
+
+# ---------- 27 Nov gap fix: warm-up box notes, a support card on every problem (defs/_g3gap.py)
+from defs._g3gap import done, S, W, wmul, NL, FB, MON, PVD, DG, PW  # noqa: E402
+
+
+def rdpv(x, extra=None):
+    """support card: read a number with ones, tenths and hundredths from a place value chart."""
+    w, _, f = x.partition(".")
+    f = (f + "00")[:2]
+    o, t, h = int(w), int(f[0]), int(f[1])
+    return S([f"Put counters in an O t h chart: {o} one{'s' if o != 1 else ''}, {t} tenth{'s' if t != 1 else ''}, {h} hundredth{'s' if h != 1 else ''}.", "Count each column. Write the count under it.", f"Write the point after the ones: {x}."],
+             ["Draw the O t h chart with dots.", "An empty column gets a 0."], "“Ones, point, tenths, hundredths.”", [PVD(x)], extra)
+
+
+done(L, warm=[
+    wmul(7, 8),
+    W("In this box we find the number halfway between 400 and 500.", ["The gap is 100.", "Half of 100 is 50.", "400 + 50 = 450."],
+      "Halfway splits the gap into 2 equal parts.", "Frame: “Halfway between 400 and 500 is ___.”", "Fold a 400 to 500 paper number line in half.",
+      "Writing 405 or 900. Response: “What is half of the gap?”", [NL(400, 500, 10, labels="ends", marks=[450])],
+      S(["Make a paper line from 400 to 500. Fold it in half.", "The fold is at 450."], ["Draw the line in 10 jumps of 10.", "The middle mark is 450."], "“Half of 100 is 50.”", [NL(400, 500, 10, labels="ends", marks=[450])])),
+    W("In this box we find the greater fraction: 3 quarters or 3 eighths.", ["Both have 3 parts.", "Quarters are bigger parts than eighths.", "3 quarters is greater."],
+      "Same numerator: fewer parts in the whole means bigger parts.", "Frame: “3 quarters is greater than 3 eighths.”", "Fold 2 strips: quarters and eighths. Shade 3 of each.",
+      "Circling 3 eighths because 8 is bigger. Response: “More parts means smaller parts.”", [FB(4, 3), FB(8, 3)],
+      S(["Fold one strip into 4 and one into 8. Shade 3 of each.", "Lay them side by side."], ["Draw 2 bars the same length: 4 parts and 8 parts.", "Shade 3 of each. Which is longer?"], "“Quarters are bigger than eighths.”", [FB(4, 3), FB(8, 3)])),
+    W("In this box we find the total of 50 dh, 50 dh, 25 dh and 5 dh.", ["50 + 50 = 100 dh: QR 1.", "Count on: 125, 130.", "QR 1 and 30 dh."],
+      "100 dh make QR 1.", "Frame: “QR ___ and ___ dh.”", "Give play coins: 2 of 50 dh, 25 dh and 5 dh.",
+      "Writing 130 dh only. Response: “100 dh is QR 1. What is left?”", [MON([], [50, 50, 25, 5])],
+      S(["Lay the coins biggest first.", "Count on: 50, 100, 125, 130. Swap 100 dh for a QR 1 note."], ["Draw the coins. Ring the 2 coins of 50 dh: QR 1.", "30 dh are left."], "“100 dirhams make 1 riyal.”", [MON([], [50, 50, 25, 5])])),
+], sup={
+    "prereq": [
+        S(["Shade 1 column of a hundred square.", "Count its small squares: 10."], ["Draw a tenth strip next to 10 small squares.", "Same size."], "“10 hundredths make 1 tenth.”", [DG(10)]),
+        rdpv("0.8"), rdpv("0.07"),
+    ],
+    "ido": [
+        rdpv("3.25"), rdpv("3.03", "0 tenths: write a 0 to hold the place."),
+        S(["Count 87 hundredth counters.", "Exchange each 10 hundredths for 1 tenth: 8 tenths and 7 hundredths are left.", "0.87."], ["Shade 87 squares: 8 columns and 7 more.", "Write 0, 8, 7 in the chart."],
+          "“10 hundredths make 1 tenth.”", [DG(87), PVD("0.87")]),
+    ],
+    "wedo": [
+        S(["Build 3.50 and 3.5 with counters.", "Both have 3 ones and 5 tenths. 3.50 has 0 hundredths."], ["Write both in the chart.", "The 0 at the end adds nothing."], "“0 hundredths adds nothing: 3.50 = 3.5.”", [PVD("3.50"), PVD("3.5")]),
+        rdpv("0.24"),
+        S(["Build 0.96: 9 tenths, 6 hundredths.", "Take away the 0.9. 6 hundredths are left: 0.06."], ["Draw the part-whole model: 0.96 = 0.9 + ?.", "Cross out 9 tenths in the chart."], "“The whole is both parts.”", [PW("0.96", ["0.9", "?"]), PVD("0.96")]),
+        S(["Shade 7 columns of a hundred square.", "Count the small squares: 70."], ["Each column is 10 hundredths.", "7 × 10 = 70."], "“1 tenth is 10 hundredths.”", [DG(70)]),
+    ],
+    "youdo": [
+        rdpv("1.34"), rdpv("0.56"), rdpv("2.06", "0 tenths: write a 0 to hold the place."), rdpv("1.72"),
+        S(["Build 0.47: 4 tenths, 7 hundredths.", "Take away the 0.07. 4 tenths are left: 0.4."], ["Draw the part-whole model: 0.47 = 0.07 + ?.", "Cross out the 7 hundredths."], "“The whole is both parts.”", [PW("0.47", ["0.07", "?"]), PVD("0.47")]),
+        S(["Shade 2 columns of a hundred square.", "Count the small squares: 20."], ["Each column is 10 hundredths.", "2 × 10 = 20."], "“1 tenth is 10 hundredths.”", [DG(20)]),
+        S(["Count 26 hundredth counters.", "Exchange 20 of them for 2 tenths: 2 tenths and 6 hundredths. Or exchange 10: 1 tenth and 16 hundredths."], ["Shade 26 squares: 2 columns and 6.", "Ring 1 column only: 1 tenth and 16 hundredths."],
+          "“There is more than one way.”", [DG(26), PVD("0.26")]),
+        S(["Lay the digit cards. Put the biggest digit in the ones.", "Then the next biggest in the tenths, the smallest in the hundredths."], ["Draw the O t h chart.", "Biggest place gets the biggest digit."],
+          "“Biggest digit in the biggest place.”", [PVD("6.30")]),
+    ],
+    "exit": [
+        rdpv("3.08", "0 tenths: write a 0 to hold the place."),
+        S(["Shade 7 columns and 4 more squares.", "Count all the small squares: 74."], ["7 tenths is 70 hundredths. 4 more: 74.", "Write 74 hundredths."], "“1 tenth is 10 hundredths.”", [DG(74), PVD("0.74")]),
+    ],
+})

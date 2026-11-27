@@ -193,3 +193,53 @@ attach(L, {
 })
 big_boxes(L)
 finish(L)
+
+# ---------- 27 Nov gap fix: warm-up box notes, a support card and tools on every problem (defs/_g3gap.py)
+from defs._g3gap import done, S, W, wdiv, wsub, PVD, DG, NL, GRID, CMP  # noqa: E402
+
+
+def order(nums, up=True, extra=None):
+    """support card: order decimals (strings)."""
+    s = sorted(nums, key=float, reverse=not up)
+    lo, hi = float(min(nums, key=float)), float(max(nums, key=float))
+    return S(["Write each number on a card. Build each with ones, tenths and hundredths counters.", "Sort by the ones first. Same ones? Sort by the tenths, then the hundredths.",
+              ("Smallest first: " if up else "Greatest first: ") + ", ".join(s) + "."],
+             ["Write all the numbers in an O t h chart, one under the other. Line up the points.", "Ring the first column that is different."],
+             "“Compare from the left. Ones, then tenths, then hundredths.”", [PVD(s[0]), PVD(s[-1])], extra)
+
+
+done(L, warm=[
+    wdiv(54, 6),
+    W("In this box we write 0.7 as tenths.", ["0.7 has 0 ones.", "The 7 is in the tenths column.", "0.7 = 7 tenths."],
+      "The first place after the point is tenths.", "Frame: “0.7 is ___ tenths.”", "Shade 7 parts of a tenths strip.",
+      "Writing 70 or 0.7 tenths. Response: “How many tenths? Count the shaded parts.”", [DG(7, grid=10)],
+      S(["Fold a strip into 10 parts. Shade 7.", "Count the shaded tenths: 7."], ["Draw an O t chart: 0, 7.", "The 7 is in the tenths."], "“0.7 is 7 tenths.”", [DG(7, grid=10)])),
+    W("In this box we find the perimeter of a rectangle 6 cm by 3 cm.", ["Label all 4 sides: 6, 3, 6, 3.", "Add them: 6 + 3 + 6 + 3.", "18 cm."],
+      "Perimeter is the distance all the way round.", "Frame: “The perimeter is ___ cm.”", "Draw the rectangle on cm grid paper and count round the edge.",
+      "Writing 9 (2 sides) or 18 squares inside. Response: “Walk a finger round the edge.”", [GRID(6, 3)],
+      S(["Make the rectangle with straws: 2 of 6 cm and 2 of 3 cm.", "Lay them end to end: 18 cm."], ["Draw the rectangle. Write 6, 3, 6, 3 on the sides.", "Tick each side as you add it."], "“All 4 sides.”", [GRID(6, 3)])),
+    wsub(602, 245),
+], sup={
+    "prereq": [
+        S(["Build 6.19 and 4.76 with counters.", "Compare the ones: 6 > 4."], ["Write both in an O t h chart.", "Ring the ones."], "“Compare the ones first.”", [PVD("6.19"), PVD("4.76")]),
+        S(["Build 2.31 and 2.38 with counters.", "Ones and tenths are the same. Hundredths: 1 < 8."], ["Write both in the chart.", "Ring the hundredths."], "“Same ones, same tenths: compare hundredths.”", [PVD("2.31"), PVD("2.38")]),
+        S(["Build each number with base 10 blocks.", "Sort by the hundreds: 207, 252, 257 have 2 hundreds. Then the tens: 207 has 0 tens."], ["Write the numbers in an H T O chart.", "Ring the first different column."], "“Compare from the biggest place.”", [CMP(207, 252)]),
+    ],
+    "ido": [order(["1.68", "1.35", "1.32", "1.18"], up=False), order(["3.36", "3.53", "4.23", "5.21"])],
+    "wedo": [
+        S(["Make a floor line from 0 to 2 in tenths.", "Stand on each arrow. Read the mark: 0.3, 0.8, 1.1, 1.4."], ["Draw the line. Write each tenth.", "Left to right is ascending."], "“Further right is greater.”", [NL(0, 2, 0.1, labels="all", decimals=1, marks=[0.3, 0.8, 1.1, 1.4])]),
+        order(["0.07", "0.36", "0.98", "1.56"]),
+        order(["4.12", "2.41", "1.42", "1.24"], up=False),
+    ],
+    "youdo": [
+        order(["0.97", "1.45", "1.81", "2.38"]),
+        S(["Make a floor line from 3 to 4 in tenths.", "Stand on each number. Smaller numbers are on the left."], ["Draw the line. Mark each number.", "Left to right is ascending."], "“Further right is greater.”", [NL(3, 4, 0.1, labels="all", decimals=1)]),
+        order(["0.71", "0.64", "0.46", "0.09"], up=False),
+        order(["4.08", "4.17", "4.2"]),
+        S(["Make a floor line from 1 to 2.2. Put sticky notes on 1.5 and 2.", "Stand on each number: is it between the notes?"], ["Draw the line. Mark 1.5 and 2.", "Circle the numbers between them."], "“Between 1.5 and 2.”", [NL(1, 2.2, 0.1, labels="all", decimals=1, marks=[1.5, 2])]),
+        order(["0.9", "0.45", "0.3"], up=False),
+        order(["12.07", "12.70", "12.17", "12.71"], extra="The smallest time is the fastest: Amir, Omar, Huda, Sara."),
+        S(["Make a floor line from 1.2 to 1.5.", "Stand on the 2 numbers you are given. Step to a mark between them."], ["Draw the line in hundredths. Mark the 2 numbers.", "Write a number for one mark between them."], "“Bigger than the first, smaller than the last.”", [NL(1.2, 1.5, 0.01, labels="ends", decimals=2, marks=[1.25, 1.4])]),
+    ],
+    "exit": [order(["3.65", "6.53", "3.56", "5.63"]), order(["0.82", "0.28", "0.8"], up=False)],
+})

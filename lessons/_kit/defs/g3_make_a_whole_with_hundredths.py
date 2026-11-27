@@ -271,9 +271,66 @@ L["warm4"] = [
     dict(q='<p class="big">45 + 38 =</p>', a="83", slide="45 + 38 = ___", strand="Add and subtract", when="fluency", calc=True),
     dict(q=f'Write the time.<div class="vis">{svg.clock(8, 15, r=70)}</div><p class="frame">{BOX} : {BOX}</p>', a="8:15 (quarter past 8)",
          slide="Write the time.", strand="Time", when="last term", calc=False),
-    dict(q=f'Find the total.<div class="vis">{coins_svg([25, 25, 10, 5], grade="Grade 3")}</div><p class="frame">QR {BOX}</p>', a="QR 0.65",
-         slide="Find the total: 0.25, 0.25, 0.10 and 0.05. QR ___", strand="Money", when="last month", calc=False),
+    dict(q=f'Find the total.<div class="vis">{coins_svg([25, 25, 10, 5], grade="Grade 3")}</div><p class="frame">{BOX} dh</p>', a="65 dh",
+         slide="Find the total: 25 dh, 25 dh, 10 dh and 5 dh. ___ dh", strand="Money", when="last month", calc=False),
     dict(q=f'15 dots in 3 equal rows. Write the division.<div class="vis">{svg.dot_array(3, 5, r=12, gap=34)}</div><p class="frame">15 ÷ 3 = {BOX}</p>',
          a="5", slide="15 dots in 3 equal rows. 15 ÷ 3 = ___", strand="Divide", when="last week", calc=False),
 ]
 L["student_intro"] = "In this lesson we will find 2 numbers of hundredths that make 1 whole. 100 hundredths make 1 whole."
+
+# ---------- 27 Nov gap fix: warm-up box notes, a support card on every problem (defs/_g3gap.py)
+from defs._g3gap import done, S, W, wadd, wdiv, DG, CLK, MON, PW, EG, ARR, BAR  # noqa: E402
+
+DGH = lambda n, n2=None: DG(n, n2, grid=100)
+HS = lambda n: {"k": "hundred", "shade": list(range(1, n + 1))}
+
+
+def whole(a, extra=None):
+    """support card: a hundredths and how many more make 1 whole."""
+    b = 100 - a
+    return S([f"Shade {a} squares of a hundred square.", f"Count the white squares: {b}. Count on from {a} to 100 in tens, then ones.", f"0.{a:02d} + 0.{b:02d} = 1."],
+             [f"Draw a bar of 100. Shade {a}.", f"The other part is 100 − {a} = {b}: 0.{b:02d}."], "“100 hundredths make 1 whole.”", [DGH(a), PW(1, [f"0.{a:02d}", "?"])], extra)
+
+
+done(L, warm=[
+    wadd(45, 38),
+    W("In this box we read the time 8:15.", ["The hour hand is just past 8.", "The minute hand is on 3: 15 minutes.", "8:15, quarter past 8."],
+      "Read the hour, then the minutes past.", "Frame: “It is ___ : ___.”", "Set a real clock to 8:15.",
+      "Writing 3:08. Response: “The short hand is the hour.”", [CLK("8:15")],
+      S(["Set a real clock to 8:15.", "Count the minute hand in 5s: 15."], ["Draw a clock. Shade 1 quarter after 12.", "Write 8:15."], "“Quarter past is 15 minutes.”", [CLK("8:15")])),
+    W("In this box we find the total of 25 dh, 25 dh, 10 dh and 5 dh.", ["Count the biggest coins first: 25, 50.", "Count on: 60, 65.", "65 dh."],
+      "Count on from the biggest coin.", "Frame: “The total is ___ dh.”", "Give play coins: 25, 25, 10 and 5 dh.",
+      "Writing 4 (counts the coins). Response: “Read the number on each coin.”", [MON([], [25, 25, 10, 5])],
+      S(["Lay the coins in a row, biggest first.", "Count on: 25, 50, 60, 65."], ["Draw 4 circles: 25, 25, 10, 5.", "Write the running total under each."], "“Count on from the biggest coin.”", [MON([], [25, 25, 10, 5])])),
+    W("In this box we find 15 ÷ 3 with 15 dots in 3 rows.", ["There are 3 equal rows.", "Count one row: 5.", "15 ÷ 3 = 5."],
+      "Equal rows show division: 15 shared into 3 rows.", "Frame: “15 shared into 3 rows is ___ in each.”", "Share 15 counters into 3 rows.",
+      "Writing 3 or 45. Response: “How many in ONE row?”", [ARR(3, 5, showTotal=True)],
+      S(["Share 15 counters into 3 rows, one at a time.", "Count one row: 5."], ["Draw the 3 rows of dots.", "Ring one row: 5."], "“15 shared into 3 rows is 5 each.”", [ARR(3, 5, showTotal=True), EG(3, 5, 15)])),
+], sup={
+    "prereq": [
+        S(["Shade 60 on a hundred square.", "Count on in tens to 100: 70, 80, 90, 100. 4 tens."], ["Draw a bar of 100. Shade 60.", "The other part is 40."], "“60 and 40 make 100.”", [HS(60), BAR([60, "?"], whole=100)]),
+        S(["Fold a strip into 10 tenths. Shade 7.", "Count the white parts: 3 tenths."], ["Draw a bar in 10 parts. Shade 7.", "0.7 + 0.3 = 1."], "“7 tenths and 3 tenths make 1 whole.”", [DG(7, grid=10)]),
+        S(["Count the squares of a hundred square in tens: 10 columns of 10.", "100 small squares."], ["Draw the hundred square.", "Each small square is 1 hundredth."], "“100 hundredths make 1 whole.”", [DGH(100)]),
+    ],
+    "ido": [whole(91), whole(23)],
+    "wedo": [
+        S(["Use a 100-bead string. Push 34 beads left.", "Count the beads on the right: 66."], ["Draw a bar of 100: 34 and 66.", "0.34 + 0.66 = 1."], "“Left and right make 100 hundredths.”", [{"k": "rekenrek", "beads": 100, "show": 34}, DGH(34)]),
+        whole(85),
+        S(["Shade 0.6 on a hundred square: 6 columns = 60 squares.", "Count the white squares: 40, not 94."], ["Draw a bar of 100. Shade 60.", "60 + 40 = 100: 0.6 + 0.4 = 1."], "“0.6 is 60 hundredths.”", [DGH(60)]),
+        S(["Cut 1 m of string (100 cm). Cut off 36 cm and 22 cm.", "Measure what is left: 42 cm."], ["Draw a bar of 100 cm: 36, 22 and ?.", "36 + 22 = 58. 100 − 58 = 42."], "“Add the parts you cut. Then find the rest of 100.”",
+          [BAR([36, 22, "?"], whole=100, unit="cm"), DGH(36, 22)]),
+    ],
+    "youdo": [
+        whole(45), whole(75),
+        S(["Shade 40 squares of a hundred square.", "Count the white squares: 60."], ["Draw a bar of 100. Shade 40.", "40/100 + 60/100 = 1."], "“100 hundredths make 1 whole.”", [DGH(40)]),
+        S(["Shade 19 squares. Count the white squares: 81.", "Shade 1 square. Count the white squares: 99."], ["Draw 2 bars of 100.", "100 − 19 = 81. 100 − 1 = 99."], "“Find the rest of 100.”", [DGH(19), DGH(1)]),
+        S(["Use a 100-bead string. Push 52 beads left.", "Count the beads on the right: 48."], ["Draw a bar of 100: 52 and ?.", "52 + 48 = 100."], "“Left and right make 100 hundredths.”", [{"k": "rekenrek", "beads": 100, "show": 52}]),
+        S(["Shade each bond on a hundred square.", "Check: do the 2 parts fill all 100 squares?"], ["Write each part in hundredths: 40 + 60, 37 + 63.", "Circle the bonds that make 100."], "“Change to hundredths. Do they make 100?”", [DGH(37, 63), DGH(40, 60)]),
+        S(["Show QR 1 as 100 dh in coins. Take away 45 dh.", "Count the coins left: 55 dh."], ["Draw QR 1 as a hundred square. Shade 45.", "Count the white squares: 55."], "“QR 1 is 100 dirhams.”", [DGH(45), MON([], [50, 25, 10, 10, 5])]),
+        S(["Shade 25 squares in one color and 25 in another.", "Count the white squares: 50."], ["Draw a bar of 100: 25, 25, ?.", "25 + 25 = 50. 100 − 50 = 50: 0.5."], "“Add the parts you know. Then find the rest.”", [DGH(25, 25), PW(1, ["0.25", "0.25", "?"])]),
+    ],
+    "exit": [
+        whole(34),
+        S(["Shade 0.8 on a hundred square: 8 columns = 80 squares.", "Count the white squares: 20, not 92."], ["Draw a bar of 100. Shade 80.", "80 + 20 = 100: 0.8 + 0.2 = 1."], "“0.8 is 80 hundredths.”", [DGH(80)]),
+    ],
+})

@@ -223,3 +223,52 @@ attach(L, {
 big_boxes(L)
 finish(L)
 L["ido"].pop(0)   # 7/100 on a hundred square is the Learn picture talk, You Do 1 and the exit; keeps 5 pages
+
+# ---------- 27 Nov gap fix: warm-up box notes, a support card on every problem (defs/_g3gap.py)
+from defs._g3gap import done, S, W, wmul, wsub, wdiv, DG, FB  # noqa: E402
+
+
+def hf(n, extra=None):
+    """support card: n hundredths as a fraction."""
+    t, h = divmod(n, 10)
+    return S([f"Shade {n} small squares on a hundred square" + (f": {t} full column{'s' if t > 1 else ''} and {h} more." if t else "."), "The whole square has 100 equal parts.", f"{n} out of 100: {n}/100."],
+             [f"Draw the fraction: {n} on top, 100 under.", f"Say: {n} hundredths."], "“The whole is 100 equal parts.”", [DG(n)], extra)
+
+
+done(L, warm=[
+    wmul(8, 7),
+    W("In this box we count on in tenths.", ["Say: 6 tenths, 7 tenths.", "Count on 1 more tenth.", "8 tenths."],
+      "Each count adds 1 more tenth.", "Frame: “After 7 tenths comes ___ tenths.”", "Count along a tenths strip with a finger.",
+      "Writing 8/8 or 70. Response: “We count tenths. 1 more tenth.”", [FB(10, 8)],
+      S(["Fold a strip into 10 parts. Touch each part: 1 tenth … 6, 7, 8 tenths."], ["Draw a 0 to 1 line in tenths.", "Hop 6, 7, 8."], "“Count on 1 tenth each time.”", [FB(10, 8), {"k": "numberline", "from": 0, "to": 1, "den": 10, "labels": "all"}])),
+    wsub(452, 138),
+    wdiv(36, 4),
+], sup={
+    "prereq": [
+        S(["Fold a strip into 10 parts.", "10 tenths fill the whole strip: 1."], ["Draw the bar. Shade all 10.", "10/10 = 1."], "“10 tenths make 1 whole.”", [FB(10, 10)]),
+        S(["Fold a strip into 10 parts. Shade 4.", "4 out of 10 parts: 4/10."], ["Draw the bar. Shade 4.", "Write 4 on top, 10 under."], "“4 out of 10 equal parts.”", [FB(10, 4)]),
+        S(["Fold a strip into 10 parts. Shade 7.", "7 tenths: 7/10."], ["Draw the bar. Shade 7.", "Write 7/10."], "“7 out of 10 equal parts.”", [FB(10, 7)]),
+    ],
+    "ido": [
+        S(["Shade 3 columns of a hundred square.", "3 columns are 3 tenths. Count the squares: 30 hundredths."], ["Draw the grid. Shade 3 columns.", "Write 30/100 = 3/10."], "“10 hundredths make 1 tenth.”", [DG(30)]),
+        S(["Shade 3 columns and 2 more squares: 32 squares.", "3 columns = 3 tenths. 2 squares = 2 hundredths."], ["Shade the columns blue and the 2 squares red.", "32/100 = 3/10 + 2/100."], "“Columns are tenths. Squares are hundredths.”", [DG(30, 2)]),
+    ],
+    "wedo": [
+        S(["Use a 100-bead string. Push 40 beads left.", "40 out of 100 on the left, 60 out of 100 on the right."], ["Draw a bar of 100: 40 and 60.", "40/100 + 60/100 = 100/100."], "“Left and right make 100 hundredths.”", [{"k": "rekenrek", "beads": 100, "show": 40}, DG(40)]),
+        S(["Shade 1 small square on one grid and 1 column on another.", "1 column is 10 small squares: bigger."], ["Draw both grids.", "1/10 covers more than 1/100."], "“More parts in the whole means smaller parts.”", [DG(1), DG(10)]),
+        S(["Shade 6 columns of a hundred square.", "6 columns = 6/10. 60 squares = 60/100."], ["Draw the grid. Shade 6 columns.", "Circle each card that names this amount."], "“6 tenths is 60 hundredths.”", [DG(60)]),
+    ],
+    "youdo": [
+        hf(23), hf(45),
+        S(["Shade 8 squares: 8/100.", "Shade 65 squares: 6 columns and 5 more: 65/100."], ["Draw 2 grids.", "Count the squares in each."], "“Count the hundredths.”", [DG(8), DG(65)]),
+        S(["Shade 7 columns: 7 tenths. Count the squares: 70.", "Shade 80 squares: 8 columns: 8 tenths."], ["Draw the grids.", "Each column is 10 hundredths."], "“1 tenth is 10 hundredths.”", [DG(70), DG(80)]),
+        S(["Shade 57 squares: 5 columns and 7 more.", "5 columns = 5/10. 7 squares = 7/100."], ["Shade the columns blue, the squares red.", "57/100 = 5/10 + 7/100."], "“Columns are tenths. Squares are hundredths.”", [DG(50, 7)]),
+        S(["Shade each one on a hundred square.", "1/10 is a full column: more than 1/100."], ["Change each to hundredths.", "Compare the number of squares."], "“Change to hundredths. Then compare.”", [DG(25), DG(10), DG(1)]),
+        S(["Shade 32 squares on one grid and 4 columns on another.", "4 columns = 40 squares: more than 32."], ["Write 4/10 = 40/100.", "40 > 32."], "“Change tenths to hundredths. Then compare.”", [DG(32), DG(40)]),
+        S(["Sara: shade 45 squares. Ali: shade 3 columns (30 squares).", "Lay the grids together: 15 more squares."], ["Draw both grids.", "45 − 30 = 15 hundredths."], "“Change 3 tenths to 30 hundredths first.”", [DG(45), DG(30)]),
+    ],
+    "exit": [
+        hf(7),
+        S(["Shade 3 columns: 3 tenths = 30 hundredths.", "Shade 20 squares: 2 columns = 2 tenths."], ["Draw the grids.", "Each column is 10 hundredths."], "“1 tenth is 10 hundredths.”", [DG(30), DG(20)]),
+    ],
+})

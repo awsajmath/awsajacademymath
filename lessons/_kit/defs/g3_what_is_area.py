@@ -222,3 +222,58 @@ for p, g in zip(L["exit"], [
 L["wedo"] = [L["wedo"][i] for i in (0, 1, 3, 2)]
 big_boxes(L)
 finish(L)
+
+# ---------- 27 Nov gap fix: warm-up box notes, a support card on every problem (defs/_g3gap.py)
+from defs._g3gap import done, S, W, wmul, wsub, ARR, GRID, COL, FB, SH, NL, PV  # noqa: E402
+
+
+def cover(n, cols, rows, extra=None):
+    """support card: area by covering with unit squares."""
+    return S(["Cover the shape with square tiles. No gaps, no overlaps.", "Move each tile off as you count it.", f"Count the tiles: {n} square units."],
+             ["Draw the shape on grid paper.", "Write 1, 2, 3 … in each square.", f"The last number is the area: {n}."], "“Area is how many squares cover the shape.”", [GRID(cols, rows)], extra)
+
+
+def cmp2(a, b, cols, rows, extra=None):
+    return S([f"Cover each shape with square tiles.", f"Count the tiles: {a} and {b}.", "More tiles means a greater area."],
+             ["Number the squares in each shape.", "Compare the last numbers."], "“Count the squares, then compare.”", [GRID(cols, rows)], extra)
+
+
+done(L, warm=[
+    wmul(7, 4),
+    W("In this box we multiply 23 × 3.", ["Partition 23 into 20 and 3.", "20 × 3 = 60. 3 × 3 = 9.", "60 + 9 = 69."],
+      "Multiply the tens and the ones, then add.", "Frame: “23 × 3 is 3 groups of 23.”", "Build 3 groups of 23 with base 10 blocks.",
+      "Writing 29 or 609. Response: “20 × 3 is 60. Then add 9.”", [COL("x", 23, 3)],
+      S(["Build 23 three times with base 10 blocks.", "Tens: 6 tens = 60. Ones: 9. 69."], ["Draw 3 rows: 2 tens and 3 ones in each.", "60 + 9 = 69."], "“3 groups of 23. Tens, then ones.”", [COL("x", 23, 3), PV(69, ["T", "O"])])),
+    W("In this box we compare 1 quarter and 1 third.", ["Quarters: 4 equal parts. Thirds: 3 equal parts.", "Fewer parts means bigger parts.", "1 quarter < 1 third."],
+      "Unit fractions: the bigger the denominator, the smaller the part.", "Frame: “1 quarter is less than 1 third.”", "Fold 2 strips: quarters and thirds. Shade 1 part of each.",
+      "Writing > because 4 > 3. Response: “Shade both. Which part is bigger?”", [FB(4, 1), FB(3, 1)],
+      S(["Fold one strip into 4 parts and one into 3. Shade 1 part of each.", "Lay them side by side."], ["Draw 2 bars the same length: 4 parts and 3 parts.", "Shade 1 part of each. Which is longer?"], "“Thirds are bigger than quarters.”", [FB(4, 1), FB(3, 1)])),
+    wsub(562, 238),
+], sup={
+    "prereq": [
+        S(["Hold up a square tile, a circle and a triangle.", "4 equal sides and 4 square corners: a square."], ["Draw the 3 shapes.", "Count the sides of each."], "“A square has 4 equal sides.”", [SH("square", "circle", "triangle")]),
+        S(["Make towers of 15 and 12 cubes.", "Stand them side by side: 15 is taller."], ["Mark 15 and 12 on a number line.", "15 is further right: 15 > 12."], "“15 is greater than 12.”", [NL(0, 20, 1, labels=[0, 5, 10, 12, 15, 20], marks=[12, 15])]),
+        S(["Make 5 rows of 4 counters. Turn the tray: 4 rows of 5.", "Both are 20."], ["Draw a 5 by 4 array.", "Count it both ways."], "“Turning the array does not change the total.”", [ARR(5, 4, showTotal=True)]),
+    ],
+    "ido": [
+        cover(7, 7, 5),
+        S(["Build both shapes with 4 square tiles each.", "Move the tiles of one to make the other: still 4."], ["Number the squares in each shape: 4 and 4.", "Different shapes, the same area."], "“Same number of squares: same area.”", [GRID(8, 4)]),
+    ],
+    "wedo": [
+        S(["Make 3 rows of 5 square tiles.", "Count in 5s: 5, 10, 15."], ["Draw the rectangle on grid paper.", "Write 5 by each row. 3 rows: 15."], "“3 rows of 5 squares.”", [ARR(3, 5, showTotal=True), GRID(5, 3)]),
+        S(["Cover a rectangle with counters, then with square tiles.", "The counters leave gaps. The tiles fit with no gaps."], ["Draw circles in a rectangle: shade the gaps.", "The gaps are not counted."], "“Use squares to measure area.”", [{"k": "counters", "n": 20, "rows": 5}, GRID(5, 4)]),
+        S(["Build each shape with tiles.", "Count the tiles: a 5, b 4, c 6, d 4."], ["Number the squares in each shape.", "Circle the shape whose last number is 5."], "“Count every square once.”", [GRID(10, 3)]),
+        cmp2(6, 8, 9, 3),
+    ],
+    "youdo": [
+        cover(9, 7, 5),
+        S(["Make 2 rows of 6 square tiles.", "Count in 6s: 6, 12."], ["Draw the rectangle. Write 6 by each row.", "2 rows of 6: 12."], "“2 rows of 6 squares.”", [ARR(2, 6, showTotal=True), GRID(6, 2)]),
+        cmp2(6, 9, 10, 3),
+        cover(26, 9, 6, "Count the full rows first, then the extra squares."),
+        S(["Build each shape with tiles.", "Count the tiles: a 6, b 5, c 6, d 7."], ["Number the squares in each shape.", "Circle the shapes whose last number is 6."], "“Count every square once.”", [GRID(12, 4)]),
+        S(["Build A and B with tiles. Count each: A 8, B 5.", "Check each sentence against the tiles."], ["Number the squares in A and B.", "Write the area under each shape."], "“Count, then check each sentence.”", [GRID(9, 2)]),
+        S(["Take 8 square tiles.", "Join them side to side to make any shape."], ["Shade 8 squares on grid paper.", "For example 2 rows of 4."], "“Any shape of 8 squares has an area of 8.”", [GRID(12, 5)]),
+        S(["Build A (long, 7 tiles) and B (9 tiles).", "A is longer, but B has more tiles."], ["Number the squares in each shape.", "Compare the counts, not the lengths."], "“Area is the space covered, not the length.”", [GRID(10, 3)]),
+    ],
+    "exit": [cover(8, 5, 5), cmp2(10, 9, 9, 3)],
+})

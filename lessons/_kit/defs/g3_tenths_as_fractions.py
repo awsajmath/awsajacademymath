@@ -307,9 +307,74 @@ L["warm4"] = [
     dict(q='<p class="big">36 + 47 =</p>', a="83", slide="36 + 47 = ___", strand="Add and subtract", when="fluency", calc=True),
     dict(q=f'Write the time.<div class="vis">{svg.clock(3, 45, r=70)}</div><p class="frame">{BOX} : {BOX}</p>', a="3:45 (quarter to 4)",
          slide="Write the time.", strand="Time", when="last term", calc=False),
-    dict(q=f'Find the total.<div class="vis">{coins_svg([50, 25, 10], grade="Grade 4")}</div><p class="frame">QR {BOX}</p>', a="QR 0.85",
-         slide="Find the total: 0.50, 0.25 and 0.10. QR ___", strand="Money", when="last month", calc=False),
+    dict(q=f'Find the total.<div class="vis">{coins_svg([50, 25, 10], grade="Grade 3")}</div><p class="frame">{BOX} dh</p>', a="85 dh",
+         slide="Find the total: 50 dh, 25 dh and 10 dh. ___ dh", strand="Money", when="last month", calc=False),
     dict(q=f'Write the multiplication for the array.<div class="vis">{svg.dot_array(4, 5, r=12, gap=34)}</div><p class="frame">{BOX} × {BOX} = 20</p>',
          a="4 × 5 = 20 (or 5 × 4 = 20)", slide="Write the multiplication for the array: ___ × ___ = 20", strand="Multiply", when="last week", calc=False),
 ]
 L["student_intro"] = "In this lesson we will split 1 whole into 10 equal parts. We will count tenths and write them as fractions."
+
+# ---------- 27 Nov gap fix: warm-up box notes, a support card on every problem (defs/_g3gap.py)
+from defs._g3gap import done, S, W, wadd, FB, NL, CLK, MON, ARR, PW, DG  # noqa: E402
+
+NLT = lambda *m: NL(0, 1, den=10, labels="all", marks=list(m))
+
+
+def tf(n, extra=None):
+    """support card: n tenths as a fraction."""
+    return S([f"Fold a strip into 10 equal parts. Shade {n}.", f"Count all the parts: 10. Count the shaded parts: {n}.", f"{n} out of 10: {n}/10."],
+             ["Draw the bar. Write 1 to 10 in the parts.", f"Write {n} on top, 10 under."], "“10 equal parts: each part is 1 tenth.”", [FB(10, n)], extra)
+
+
+def left(total, a, b, thing):
+    k = total - a - b
+    return S([f"Take 10 {thing}: 1 whole.", f"Give away {a}, then {b}.", f"Count what is left: {k} out of 10 = {k}/10."],
+             [f"Draw a bar of 10 parts. Cross out {a} and {b}.", f"{k} parts are left."], "“The 10 things are the whole.”", [{"k": "barmodel", "mode": "partwhole", "whole": 10, "parts": [a, b, "?"], "answer": k}, FB(10, k)])
+
+
+done(L, warm=[
+    wadd(36, 47),
+    W("In this box we read the time 3:45.", ["The hour hand is between 3 and 4: 3.", "The minute hand is on 9: count in 5s to 45.", "3:45, quarter to 4."],
+      "Read the hour, then the minutes past.", "Frame: “It is ___ : ___.”", "Set a real clock to 3:45.",
+      "Writing 4:45 or 3:9. Response: “The hour hand has not reached 4. The 9 means 45 minutes.”", [CLK("3:45")],
+      S(["Set a real clock to 3:45.", "Count the minute hand in 5s: 45."], ["Draw a clock. Shade 3 quarters from 12.", "45 minutes past 3: 3:45."], "“3 quarters past is 45 minutes.”", [CLK("3:45")])),
+    W("In this box we find the total of 50 dh, 25 dh and 10 dh.", ["Start with the biggest coin: 50.", "Count on: 75, 85.", "85 dh."],
+      "Count on from the biggest coin.", "Frame: “The total is ___ dh.”", "Give play coins: 50, 25 and 10 dh.",
+      "Writing 3 (counts the coins). Response: “Read the number on each coin.”", [MON([], [50, 25, 10])],
+      S(["Lay the coins biggest first.", "Count on: 50, 75, 85."], ["Draw 3 circles: 50, 25, 10.", "Write the running total under each."], "“Count on from the biggest coin.”", [MON([], [50, 25, 10])])),
+    W("In this box we write the multiplication for a 4 by 5 array.", ["Count the rows: 4.", "Count the dots in a row: 5.", "4 × 5 = 20."],
+      "Rows × dots in a row = total.", "Frame: “___ rows of ___ is 20.”", "Make 4 rows of 5 counters.",
+      "Writing 4 + 5. Response: “Equal rows: multiply.”", [ARR(4, 5, showTotal=True)],
+      S(["Make 4 rows of 5 counters.", "Count in 5s: 5, 10, 15, 20."], ["Draw the array. Write 5 by each row.", "4 × 5 = 20, or 5 × 4 = 20."], "“4 rows of 5 is 20.”", [ARR(4, 5, showTotal=True)])),
+], sup={
+    "prereq": [
+        S(["Fold a strip into 8 parts. Shade 4.", "4 out of 8 parts."], ["Draw the bar. Shade 4.", "Write 4/8."], "“4 out of 8 equal parts.”", [FB(8, 4)]),
+        S(["Fold a strip into 5 parts. Shade 3.", "Count the white parts: 2."], ["Draw the bar. Put a dot in each white part.", "2 out of 5: 2/5."], "“Count the parts not shaded.”", [FB(5, 3)]),
+        S(["Fold a strip into 8 parts. Shade 4, then 3 in another color.", "Count the white parts: 1."], ["Draw the part-whole model with the bar.", "8/8 − 4/8 − 3/8 = 1/8."], "“The parts make the whole.”", [PW("8/8", ["4/8", "?", "3/8"]), FB(8, 7)]),
+    ],
+    "ido": [
+        S(["Count 10 paper flowers: 3 blue, 7 orange.", "3 of the 10 are blue: 3/10."], ["Draw 10 circles. Color 3 blue.", "Write 3/10."], "“The 10 flowers are the whole.”", [FB(10, 3)]),
+        tf(1, "1 part of 10 is 1 tenth."),
+        S(["Make a floor line from 0 to 1 with 10 equal steps.", "Step and count: 1 tenth, 2 tenths … 10 tenths = 1."], ["Draw the line. Write the tenths under each mark.", "10/10 is at 1."], "“Count in tenths. 10 tenths is 1 whole.”", [NLT("3/10", "6/10", "9/10")]),
+    ],
+    "wedo": [
+        S(["Fold strips into 10 equal parts, 10 unequal parts and 5 parts.", "Only 10 EQUAL parts are tenths."], ["Look at each picture. Count the parts. Are they equal?", "Circle the ones with 10 equal parts."], "“Tenths: 10 equal parts.”", [FB(10, 1), FB(5, 1)]),
+        S(["Put 5 counters in a ten frame. Put 5 in another ten frame in a different place.", "Both have 5 out of 10: 5/10."], ["Draw both frames. Count the counters in each.", "Same number, different places."], "“5 of 10 is 5 tenths.”", [{"k": "tenframe", "count": 5}, FB(10, 5)]),
+        S(["Fold a strip into 10 parts. Shade 4.", "4 shaded, 6 not shaded."], ["Draw the bar. Write 4/10 over the shaded part and 6/10 over the white part.", "4 + 6 = 10."], "“The shaded and white parts make 10 tenths.”", [FB(10, 4)]),
+        left(10, 5, 2, "straws"),
+    ],
+    "youdo": [
+        tf(8),
+        S(["Put 6 counters in a ten frame.", "6 out of 10: 6/10."], ["Draw the frame. Count the counters.", "Write 6/10."], "“6 of 10 is 6 tenths.”", [{"k": "tenframe", "count": 6}, FB(10, 6)]),
+        S(["Fold a strip into 10 parts.", "Color any 3 parts: 3/10."], ["Draw the bar. Color 3 parts.", "Count: 3 out of 10."], "“Any 3 of the 10 parts.”", [FB(10, 3)]),
+        S(["Make a floor line from 0 to 1 in tenths.", "Count on in tenths to each empty box."], ["Draw the line. Write the tenths under each mark.", "Fill the boxes: 4/10, 6/10, 7/10."], "“Count in tenths.”", [NLT("4/10", "6/10", "7/10")]),
+        S(["Make a floor line from 0 to 1 in tenths.", "Count the steps to each arrow: 4 and 8."], ["Draw the line. Write the tenths under each mark.", "Read the arrows."], "“Count the jumps from 0.”", [NLT("4/10", "8/10")]),
+        S(["Fold strips to match each picture. Shade 4 parts.", "Keep only the ones with 10 equal parts."], ["Look at each picture. Are the 10 parts equal?", "Circle the ones that show 4/10."], "“Tenths must be equal parts.”", [FB(10, 4)]),
+        left(10, 4, 1, "pencils"),
+        S(["Fold a strip into 10 parts. Shade 2, then 5 in another color.", "Count the white parts: 3."], ["Draw the part-whole model with the bar.", "10/10 − 2/10 − 5/10 = 3/10."], "“The parts make 10 tenths.”", [PW("10/10", ["2/10", "5/10", "?"]), FB(10, 7)]),
+    ],
+    "exit": [
+        S(["Fold a strip into 10 parts. Shade 7.", "7 shaded, 3 not shaded."], ["Draw the bar. Write 7/10 and 3/10.", "7 + 3 = 10."], "“Shaded and not shaded make 10 tenths.”", [FB(10, 7)]),
+        S(["Make a floor line from 0 to 1 in tenths.", "Count on: … 8 tenths, 9 tenths, 10 tenths."], ["Draw the line. Write the tenths under each mark.", "10/10 is at 1."], "“After 9 tenths comes 10 tenths: 1 whole.”", [NLT("10/10")]),
+    ],
+})

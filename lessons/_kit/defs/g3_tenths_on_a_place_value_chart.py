@@ -306,3 +306,58 @@ L["guide"]["I Do"] = L["guide"]["I Do"].replace("<li>Digits in the chart: 3 ones
 L["exit"][0].update(wide=False, prompt="Write the number.", svg=chart(3, 5, cw=210, r=17), work=fr(f"The number is {BOX}."), a="3.5")
 L["exit"][1].update(wide=False, prompt="Whitney says, “After 0.9 comes 0.10.” Is Whitney right? Write the next number.", work=yes_no() + fr(f"0.9, {BOX}"))
 L["exit"][1].pop("svg", None)
+
+# ---------- 27 Nov gap fix: warm-up box notes, a support card on every problem (defs/_g3gap.py)
+from defs._g3gap import done, S, W, wmul, wadd, PV as _PV, DG, NL, FB, GRID  # noqa: E402
+
+OT = lambda x: _PV(str(x), ["O", "t"])
+TO = lambda x: _PV(str(x), ["T", "O"])
+
+
+def rd(x, extra=None):
+    """support card: read ones and tenths on a place value chart."""
+    o, _, t = str(x).partition(".")
+    o, t = int(o), int(t or 0)
+    return S([f"Put {o} one counter{'s' if o != 1 else ''} and {t} tenth counter{'s' if t != 1 else ''} in an O t chart.", "Count each column. Write the count under it.", f"Put the point after the ones: {x}."],
+             ["Draw the chart with dots.", f"Say: {o} one{'s' if o != 1 else ''} and {t} tenth{'s' if t != 1 else ''}."], "“Ones, point, tenths.”", [OT(x)], extra)
+
+
+done(L, warm=[
+    wmul(7, 6),
+    W("In this box we add 2 sevenths + 3 sevenths.", ["Both are sevenths.", "2 + 3 = 5.", "5 sevenths."],
+      "Same denominator: add the numerators. The parts stay sevenths.", "Frame: “2 sevenths plus 3 sevenths is ___ sevenths.”", "Shade 2, then 3 more on a sevenths strip.",
+      "Writing 5/14. Response: “The parts are still sevenths.”", [FB(7, 5)],
+      S(["Fold a strip into 7 parts. Shade 2, then 3 more.", "Count the shaded parts: 5."], ["Draw a bar in 7 parts. Shade 2 and 3 in 2 colors.", "5 sevenths."], "“Add the parts. The part size stays.”", [FB(7, 5)])),
+    wadd(462, 375),
+    W("In this box we find the perimeter of a rectangle 8 cm by 3 cm.", ["Label all 4 sides: 8, 3, 8, 3.", "Add them: 8 + 3 + 8 + 3.", "22 cm."],
+      "Perimeter is the distance all the way round.", "Frame: “The perimeter is ___ cm.”", "Draw the rectangle on cm grid paper and count round the edge.",
+      "Writing 11 (2 sides) or 24 (the area). Response: “Walk a finger round the edge.”", [GRID(8, 3)],
+      S(["Make the rectangle with straws: 2 of 8 cm and 2 of 3 cm.", "Lay them end to end: 22 cm."], ["Draw the rectangle. Write 8, 3, 8, 3 on the sides.", "Tick each side as you add it."], "“All 4 sides.”", [GRID(8, 3)])),
+], sup={
+    "prereq": [
+        S(["Fold a strip into 10 parts. Shade 7.", "7 tenths: 0.7."], ["Draw an O t chart: 0, 7.", "Read: 0.7."], "“7 tenths is 0.7.”", [DG(7, grid=10), OT("0.7")]),
+        S(["Count 10 cubes. Snap them into a ten rod.", "10 ones make 1 ten."], ["Draw 10 dots in the ones. Ring them. Draw 1 dot in the tens.", "10 ones = 1 ten."], "“10 ones make 1 ten.”", [TO(10)]),
+        S(["Build 42 with 4 ten rods and 2 cubes.", "The 4 is 4 tens: 40."], ["Write 42 in a T O chart.", "The 4 is in the tens."], "“4 tens is 40.”", [TO(42)]),
+    ],
+    "ido": [
+        S(["Build 42 in a T O chart: 4 tens, 2 ones.", "Build 4.2 in an O t chart: 4 ones, 2 tenths."], ["Draw both charts.", "Same digits, different columns: 42 and 4.2."], "“The column tells the value.”", [TO(42), OT("4.2")]),
+        rd("2.6"),
+    ],
+    "wedo": [
+        rd("3.7"),
+        S(["Make a floor line from 0 to 2 in tenths. Walk 0.6, 0.7, 0.8, 0.9.", "1 more tenth: 10 tenths is 1. Then 1.1, 1.2."], ["Draw the number track. Write each tenth.", "After 0.9 comes 1."], "“10 tenths make 1 whole.”", [NL(0, 2, 0.1, decimals=1, labels=[0, 0.5, 1, 1.5, 2], marks=[0.9, 1, 1.1, 1.2])]),
+        S(["Build chart A and chart B with counters.", "1.2 is 1 one and 2 tenths. Find the chart with 1 counter in the ones."], ["Write the number under each chart.", "Circle the one that says 1.2."], "“1 one and 2 tenths is 1.2.”", [OT("1.2"), OT("2.1")]),
+        rd("3.4"),
+    ],
+    "youdo": [
+        rd("1.4"), rd("5.2"), rd("3.2"), rd("6.3"),
+        S(["Build each one with counters.", "10 tenths: exchange for 1 one. 3.6 has 3 ones and 6 tenths."], ["Draw the chart for each.", "Check each sentence against the chart."], "“Check each one on the chart.”", [OT("4.5"), DG(10, grid=10), OT("3.6")]),
+        S(["Count out 13 tenth counters.", "Exchange 10 tenths for 1 one counter. 3 tenths are left."], ["Draw 13 dots in the tenths. Ring 10. Draw 1 dot in the ones.", "1 one and 3 tenths: 1.3."], "“10 tenths make 1 one.”", [OT("1.3")]),
+        S(["Build 5.3 and 3.5 with counters.", "5.3 has 5 ones. 3.5 has 3 ones: not the same."], ["Draw both charts.", "The digits are in different columns."], "“The column tells the value.”", [OT("5.3"), OT("3.5")]),
+        S(["Build 2.4: 2 ones, 4 tenths. Exchange the 2 ones for 20 tenths: 24 tenths.", "Check each card against the counters."], ["Draw 2.4 in the chart.", "Circle the cards that match: 4 ones and 2 tenths does not."], "“2.4 is 2 ones and 4 tenths, or 24 tenths.”", [OT("2.4")]),
+    ],
+    "exit": [
+        rd("3.5"),
+        S(["Fold a strip into 10 parts. Shade 9: 0.9.", "Shade 1 more: 10 tenths fill the strip: 1 one."], ["Draw a 0 to 2 line in tenths.", "After 0.9 comes 1."], "“10 tenths make 1 one.”", [NL(0, 2, 0.1, decimals=1, labels=[0, 0.5, 1, 1.5, 2], marks=[0.9, 1]), OT("1")]),
+    ],
+})

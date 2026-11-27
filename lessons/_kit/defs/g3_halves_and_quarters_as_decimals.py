@@ -193,3 +193,53 @@ attach(L, {
 big_boxes(L)
 finish(L)
 L["wedo"].pop(2)   # decimal to fraction (0.39) is You Do 3 and the exit; keeps the sheet at 5 pages
+
+# ---------- 27 Nov gap fix: warm-up box notes, a support card on every problem (defs/_g3gap.py)
+from defs._g3gap import done, S, W, wmul, wsub, wdiv, DG, FB, NL, MON, PVD  # noqa: E402
+
+NLQ = lambda *m: NL(0, 1, 0.25, labels="all", decimals=2, marks=list(m))
+HALF = S(["Fold a hundred square in half: 50 squares on each side.", "1 half = 50 hundredths = 0.5."], ["Shade 5 columns of a hundred square.", "Write 50/100 = 0.5."], "“1 half is 50 hundredths: 0.5.”", [DG(50)])
+QUAR = S(["Fold a hundred square in half, then in half again: 4 equal parts of 25.", "1 quarter = 25 hundredths = 0.25."], ["Shade 2 and a half columns: 25 squares.", "Write 25/100 = 0.25."], "“1 quarter is 25 hundredths: 0.25.”", [DG(25)])
+THREE = S(["Fold a hundred square into 4 equal parts of 25. Shade 3 parts.", "25 + 25 + 25 = 75 hundredths = 0.75."], ["Shade 1 half (50) and 1 quarter (25) in 2 colors.", "50 + 25 = 75: 0.75."], "“3 quarters is 75 hundredths: 0.75.”", [DG(50, 25)])
+
+done(L, warm=[
+    wmul(7, 6),
+    W("In this box we write 36 hundredths as a fraction.", ["Hundredths: the denominator is 100.", "36 parts: the numerator is 36.", "36/100."],
+      "Hundredths means 100 equal parts in the whole.", "Frame: “36 hundredths is 36 out of 100.”", "Shade 36 squares on a hundred square.",
+      "Writing 36/10. Response: “How many parts in the whole square? 100.”", [DG(36)],
+      S(["Shade 36 squares on a hundred square.", "36 out of 100 squares."], ["Draw the fraction: 36 on top, 100 under.", "Say: 36 hundredths."], "“36 out of 100 equal parts.”", [DG(36)])),
+    wsub(503, 247),
+    wdiv(48, 6),
+], sup={
+    "prereq": [
+        S(["Fold a strip into 4 equal parts. Shade 1.", "1 of 4 equal parts: 1 quarter."], ["Draw a bar in 4 parts. Shade 1.", "Write 1/4."], "“1 quarter is 1 of 4 equal parts.”", [FB(4, 1)]),
+        S(["Shade 50 squares of a hundred square: 5 columns.", "5 columns are 5 tenths: 0.5."], ["Write 0, 5, 0 in an O t h chart.", "0.50 = 0.5."], "“50 hundredths is 0.5.”", [DG(50), PVD("0.50")]),
+        S(["Fold a tenths strip in half.", "Count the tenths in 1 half: 5."], ["Draw a bar in 10 parts. Shade half.", "5 parts are shaded."], "“1 half is 5 tenths.”", [FB(10, 5)]),
+    ],
+    "ido": [
+        S(["Fold one hundred square in half and another into quarters.", "1 half = 50 squares = 0.5. 1 quarter = 25 squares = 0.25."], ["Shade 50 on one grid and 25 on the other.", "Write the fraction, the hundredths, the decimal."],
+          "“Half of 100 is 50. A quarter of 100 is 25.”", [DG(50), DG(25)]),
+        THREE,
+    ],
+    "wedo": [
+        S(["Make a floor line from 0 to 1. Fold it in half, then in half again.", "The folds are at 0.25, 0.5 and 0.75."], ["Draw the line in 4 equal parts.", "Write 1 quarter = 0.25, 1 half = 0.5, 3 quarters = 0.75."],
+          "“Quarters of 1 are 0.25, 0.5, 0.75.”", [NLQ(0.25, 0.5, 0.75)]),
+        S(["Shade 1 quarter of a hundred square: 25 squares.", "0.4 would be 40 squares: too many."], ["Shade 0.25 and 0.4 on 2 grids.", "They are not the same."], "“1 quarter is 25 hundredths, not 4 tenths.”", [DG(25), DG(40)]),
+        THREE,
+    ],
+    "youdo": [
+        QUAR,
+        S(["Fold a hundred square in half: 50 squares = 0.5.", "Fold into quarters. Shade 3: 75 squares = 0.75."], ["Shade 1 half and 3 quarters on 2 grids.", "Write 0.5 and 0.75."], "“Half is 50. 3 quarters is 75.”", [DG(50), DG(75)]),
+        S(["Shade 52 squares: write 0.52.", "0.39 is 39 squares: 39/100."], ["Write each in an O t h chart.", "The digits after the point are the hundredths."], "“0.52 is 52 hundredths.”", [DG(52), DG(39)]),
+        S(["Shade 25 squares: 1 quarter.", "Shade 75 squares: 3 quarters."], ["Draw a 0 to 1 line in quarters.", "0.25 is the first mark. 0.75 is the third."], "“25 is 1 quarter of 100.”", [DG(25), DG(75), NLQ(0.25, 0.75)]),
+        S(["Shade each card on a hundred square.", "0.5, 50/100 and 5/10 all cover 50 squares."], ["Draw each one.", "Circle the ones that cover half."], "“Half of 100 squares is 50 squares.”", [DG(50)]),
+        S(["Shade each one on a hundred square.", "1 quarter is 25 squares, not 0.4."], ["Write each in hundredths.", "Compare the number of squares."], "“Change to hundredths. Then check.”", [DG(25), DG(50), DG(75)]),
+        THREE,
+        S(["Show QR 1 as 4 coins of 25 dh.", "Spend 1 coin: 25 dh. 3 coins are left: 75 dh."], ["Draw QR 1 as a hundred square. Shade 1 quarter: 25.", "The rest is 75 hundredths."],
+          "“QR 1 is 100 dirhams. 1 quarter of 100 is 25.”", [MON([], [25, 25, 25, 25]), DG(25)]),
+    ],
+    "exit": [
+        S(["Fold hundred squares into halves and quarters.", "1 half = 0.5. 1 quarter = 0.25. 3 quarters = 0.75."], ["Shade each on a grid.", "Count the squares: 50, 25, 75."], "“Count the hundredths.”", [DG(50), DG(25), DG(75)]),
+        QUAR,
+    ],
+})

@@ -264,3 +264,70 @@ upgrade(L, warm4=[
 
 # R7 (page cap: the last I Do is taught on the slides only)
 L["ido"][-1]["sheet"] = False
+
+# ---------- 27 Nov gap fix: warm-up box notes, a support card on every problem (defs/_g3gap.py)
+from defs._g3gap import done, S, W, wsub, ARR, MON, CLK, MIX, FB, NL  # noqa: E402
+
+PLU = {3: "thirds", 4: "quarters", 5: "fifths", 6: "sixths", 7: "sevenths", 8: "eighths", 9: "ninths", 10: "tenths", 16: "sixteenths"}
+
+
+def subw(w, n, d, k):
+    """support card: w n/d − k wholes."""
+    return S([f"Make {w} {n}/{d} with {w} whole strips cut into {PLU[d]} and {n} more parts.", f"Take away {k} whole strip{'s' if k > 1 else ''}.", f"What is left: {w - k} {n}/{d}." if w - k else f"What is left: {n}/{d}."],
+             [f"Draw {w} whole bars and {n}/{d} of a bar.", f"Cross out {k} whole bar{'s' if k > 1 else ''}. The fraction does not change."], "“Take away wholes from the wholes.”",
+             [MIX(w, n, d), FB(d, w * d + n, bars=w + 1)])
+
+
+def subf(w, n, d, k):
+    """support card: w n/d − k/d with enough parts."""
+    return S([f"Make {w} {n}/{d} with strips.", f"Take away {k} {PLU[d]} from the {n} {PLU[d]}.", f"What is left: {w} {n - k}/{d}."],
+             [f"Draw the bars. Cross out {k} of the {n} parts.", "The wholes do not change."], f"“Take {PLU[d]} from {PLU[d]}.”", [MIX(w, n, d), FB(d, w * d + n, bars=w + 1)])
+
+
+def brk(w, n, d, k):
+    """support card: w n/d − k/d where k > n: break a whole."""
+    t = w * d + n - k
+    return S([f"Make {w} {n}/{d} with strips. There are only {n} {PLU[d]} to take {k} from.", f"Break 1 whole into {d} {PLU[d]}: now {w - 1} whole{'s' if w - 1 != 1 else ''} and {d + n} {PLU[d]}.", f"Take away {k}: {w - 1} {d + n - k}/{d}." if w - 1 else f"Take away {k}: {d + n - k}/{d}."],
+             [f"Draw a number line in {PLU[d]}. Start at {w} {n}/{d}.", f"Jump back {n} to {w}, then {k - n} more."], "“Not enough parts? Break a whole.”",
+             [MIX(w, n, d), NL(w - 1 if w > 1 else 0, w + 1, den=d, labels="all", marks=[f"{w} {n}/{d}", f"{t // d} {t % d}/{d}" if t // d else f"{t % d}/{d}"])])
+
+
+done(L, warm=[
+    wsub(72, 35),
+    W("In this box we multiply 4 rows of 5.", ["Count the rows: 4.", "Each row has 5.", "4 × 5 = 20."],
+      "Equal rows show multiplication.", "Frame: “4 rows of 5 is ___.”", "Make 4 rows of 5 counters.",
+      "Writing 9 (4 + 5). Response: “4 rows of 5. Count in 5s.”", [ARR(4, 5, showTotal=True)],
+      S(["Make 4 rows of 5 counters.", "Count in 5s: 5, 10, 15, 20."], ["Draw a 4 by 5 array.", "Write 5 by each row. Add."], "“4 rows of 5 is 20.”", [ARR(4, 5, showTotal=True)])),
+    W("In this box we count a QR 1 note, a 50 dh coin and a 10 dh coin.", ["The note is QR 1.", "Coins: 50, 60 dh.", "QR 1 and 60 dh."],
+      "Count the note, then the coins.", "Frame: “QR ___ and ___ dh.”", "Give play money: a QR 1 note, 50 dh and 10 dh.",
+      "Writing 61. Response: “Read the number on each coin.”", [MON([1], [50, 10])],
+      S(["Lay the note, then the coins.", "Count on: 50, 60 dh."], ["Draw the note and 2 circles: 50 and 10.", "Write QR 1 and 60 dh."], "“Note first, then coins.”", [MON([1], [50, 10])])),
+    W("In this box we read the time 8:15.", ["The hour hand is just past 8.", "The minute hand is on 3: 15 minutes.", "8:15, quarter past 8."],
+      "Read the hour, then the minutes past.", "Frame: “It is ___ : ___.”", "Set a real clock to 8:15.",
+      "Writing 3:08. Response: “The short hand is the hour.”", [CLK("8:15")],
+      S(["Set a real clock to 8:15.", "Count the minute hand in 5s: 15."], ["Draw a clock. Shade 1 quarter after 12.", "Write 8:15."], "“Quarter past is 15 minutes.”", [CLK("8:15")])),
+], sup={
+    "prereq": [
+        S(["Make 3 2/6 with 3 whole strips and 2 sixths.", "Put the wholes in one pile and the sixths in another."], ["Draw a part-whole model: 3 and 2/6.", "Wholes in one part, the fraction in the other."], "“A mixed number is wholes and a fraction.”", [MIX(3, 2, 6)]),
+        S(["Make 2 2/3 with 3 strips cut into thirds.", "Count all the thirds: 3, 6, then 7, 8."], ["Draw 2 bars of thirds and 2 more thirds.", "Count the parts: 8 thirds."], "“Each whole is 3 thirds.”", [MIX(2, 2, 3, "improper"), FB(3, 8, bars=3)]),
+        S(["Fold a strip into 6 parts. Shade 5.", "Cross out 4 shaded parts: 1 sixth left."], ["Draw a bar in 6 parts. Shade 5. Cross out 4.", "1 sixth is left."], "“Take sixths from sixths.”", [FB(6, 5)]),
+    ],
+    "ido": [subw(3, 3, 4, 2), subf(1, 9, 10, 3), brk(1, 1, 4, 3)],
+    "wedo": [
+        subw(2, 2, 5, 1), subf(1, 5, 7, 3), brk(2, 4, 8, 7),
+        S(["Make a floor line from 3 to 5 in sixths. Stand on 4 2/6.", "Jump back 2 sixths: you land on 4.", "Jump back 3 more sixths: 3 3/6."], ["Draw the line. Draw 2 jumps, then 3 jumps.", "2/6 + 3/6 = 5/6 in all."],
+          "“Jump back to the whole number first.”", [NL(3, 5, den=6, labels="all", marks=["4 2/6", "4", "3 3/6"])]),
+    ],
+    "youdo": [
+        subw(4, 1, 3, 2), subw(2, 5, 8, 2), subf(2, 7, 8, 4),
+        S(["Make 3 5/7 and take away 2 sevenths: 3 3/7.", "Make 9 4/9 and take away 5 wholes: 4 4/9."], ["Draw the bars for each.", "Is it a whole or a fraction to take away? Cross out the right part."], "“Wholes from wholes. Parts from parts.”", [MIX(3, 5, 7), MIX(9, 4, 9)]),
+        brk(2, 3, 8, 6),
+        brk(4, 2, 5, 4),
+        brk(2, 2, 9, 7),
+        S(["Make a floor line from 2 to 4 in sixteenths. Stand on 3 8/16.", "Jump back 8 sixteenths to 3. Jump back 1 more to 2 15/16.", "Count the jumps: 9 sixteenths."], ["Draw the line. Mark 3 8/16 and 2 15/16.", "Count the jumps between them."], "“The missing part is the jumps between.”", [NL(2, 4, den=16, labels="ends", marks=["3 8/16", "2 15/16"])]),
+    ],
+    "exit": [
+        S(["Make 4 5/6. Take away 3 wholes: 1 5/6.", "Make 4 5/6 again. Take away 3 sixths: 4 2/6."], ["Draw the bars twice.", "Cross out 3 wholes, then 3 sixths."], "“Wholes from wholes. Parts from parts.”", [MIX(4, 5, 6), FB(6, 29, bars=5)]),
+        brk(2, 3, 5, 4),
+    ],
+})

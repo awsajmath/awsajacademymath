@@ -209,3 +209,62 @@ no_slash(L)
 
 # R7 (page cap: the last I Do is taught on the slides only)
 L["ido"][-1]["sheet"] = False
+
+# ---------- 27 Nov gap fix: warm-up box notes, a support card and tools on every problem (defs/_g3gap.py)
+from defs._g3gap import done, S, W, wmul, wadd, FB, PW, MON, CLK, NL  # noqa: E402
+
+PLU = {4: "quarters", 5: "fifths", 6: "sixths", 7: "sevenths", 8: "eighths", 9: "ninths", 10: "tenths", 12: "twelfths"}
+
+
+def parts(d):
+    return S([f"Fold a paper strip into {d} equal parts.", f"Count the parts: {d}. Each part is 1/{d}."], [f"Draw the bar in {d} equal parts.", f"Write 1/{d} in each part."],
+             f"“{d} equal parts make 1 whole. Each part is 1/{d}.”", [FB(d, 0)])
+
+
+def allp(d):
+    return S([f"Fold a strip into {d} equal parts. Shade every part.", f"{d} out of {d} parts: {d}/{d} = 1 whole."], [f"Draw the bar. Shade all {d} parts.", f"Write {d}/{d} = 1."],
+             f"“All the parts make 1 whole.”", [FB(d, d)])
+
+
+def more(d, k):
+    return S([f"Fold a strip into {d} equal parts. Shade {k}.", f"Shade more parts, one at a time, until the strip is full: {d - k} more."], [f"Draw the bar. Shade {k}.", f"Count the white parts: {d - k}. {k}/{d} + {d - k}/{d} = 1."],
+             "“How many more parts fill the whole?”", [FB(d, k), PW(1, [f"{k}/{d}", "?"])])
+
+
+EQ = S(["Cut out each shape. Fold it to lay the parts on top of each other.", "Equal parts match exactly."], ["Trace each shape.", "Circle the shapes where every part is the same size."], "“Equal parts are the same size.”", [{"k": "patternblocks", "set": "blocks"}, FB(4, 0)])
+
+done(L, warm=[
+    wmul(8, 4),
+    wadd(415, 286),
+    W("In this box we count a QR 1 note, 25 dh and 10 dh.", ["The note is QR 1.", "Coins: 25, 35 dh.", "QR 1 and 35 dh."],
+      "Count the note, then the coins.", "Frame: “QR ___ and ___ dh.”", "Give play money: a QR 1 note, 25 dh and 10 dh.",
+      "Writing 36. Response: “Read the number on each coin.”", [MON([1], [25, 10])],
+      S(["Lay the note, then the coins.", "Count on: 25, 35 dh."], ["Draw the note and 2 circles: 25 and 10.", "Write QR 1 and 35 dh."], "“Note first, then coins.”", [MON([1], [25, 10])])),
+    W("In this box we read the time 8:55.", ["The hour hand is nearly at 9: it is still 8.", "The minute hand is on 11: count in 5s to 55.", "8:55."],
+      "Read the hour, then the minutes past.", "Frame: “It is ___ : ___.”", "Set a real clock to 8:55.",
+      "Writing 9:55. Response: “Has the hour hand reached 9 yet?”", [CLK("8:55")],
+      S(["Set a real clock to 8:55.", "Count the minute hand in 5s: 55. The hour hand has not reached 9."], ["Draw a clock. Write 5, 10 … 55 to the 11.", "Write 8:55."], "“Hour first. Then the minutes past.”", [CLK("8:55")])),
+], sup={
+    "prereq": [
+        S(["Fold a strip into 5 equal parts. Shade 2.", "2 out of 5 parts: 2/5."], ["Draw the bar. Shade 2.", "Write 2 on top, 5 under."], "“2 out of 5 equal parts.”", [FB(5, 2)]),
+        S(["Fold a strip into 6 parts. Shade 1, then shade 4 on another.", "A unit fraction is just 1 part: 1/6."], ["Draw 2 bars in sixths. Shade 1 and 4.", "The one with 1 part is the unit fraction."], "“A unit fraction has 1 on top.”", [FB(6, 1), FB(6, 4)]),
+        S(["Cut out the circle. Fold the parts on top of each other.", "They do not match: not equal."], ["Trace the circle and its parts.", "Compare the sizes of the parts."], "“Equal parts are the same size.”", [{"k": "fractioncircles", "den": 4, "shaded": 0}]),
+    ],
+    "ido": [parts(4), allp(8), more(5, 3)],
+    "wedo": [
+        EQ, more(7, 3),
+        S(["Fold a strip into 9 parts. Shade 5.", "Count the white parts: 4. 5/9 + 4/9 = 9/9 = 1."], ["Draw the part-whole model with 1 at the top.", "Draw the bar under it."], "“The 2 parts make 1 whole.”", [PW(1, ["5/9", "?"]), FB(9, 5)]),
+        S(["Cut out Tiny's shape. Fold the 4 parts on top of each other.", "They do not match: they are not quarters."], ["Trace the shape. Compare the 4 parts.", "Quarters must be 4 EQUAL parts."], "“4 parts are not quarters unless they are equal.”", [FB(4, 0)]),
+    ],
+    "youdo": [
+        parts(6), allp(9), EQ, more(8, 5),
+        S(["Fold a strip into 7 parts. Shade 2: 5 more fill it. Fold a strip into 12 parts. Shade 7: 5 more fill it."], ["Draw both bars.", "Count the white parts in each."], "“How many more fill the whole?”", [FB(7, 2), FB(12, 7)]),
+        S(["Fold a strip into 10 parts. Shade 3, then 2 in another color.", "Count the white parts: 5."], ["Draw the part-whole model with 1 at the top.", "3/10 + 5/10 + 2/10 = 10/10."], "“The parts make 1 whole.”", [PW(1, ["3/10", "?", "2/10"]), FB(10, 5)]),
+        S(["Fold a strip into 6 parts. Cover 3 parts with a sticky note (the paint).", "The shading could be 1, 2, 3 or 4 sixths: try each under the note."], ["Draw the bar. Shade 1 part, then cover 3 parts.", "The shaded part can be up to 4 sixths."], "“What could be under the paint?”", [FB(6, 1)]),
+        S(["Fold a strip into 4 parts. Shade all 4.", "4/4 fills the whole strip: it is 1 whole."], ["Draw the bar. Shade 4 of 4.", "Write 4/4 = 1."], "“All the parts make 1 whole.”", [FB(4, 4)]),
+    ],
+    "exit": [
+        parts(5),
+        S(["Fold a strip into 10 parts. Shade 6.", "Count the white parts: 4 tenths."], ["Draw the bar. Shade 6.", "6/10 + 4/10 = 1."], "“How many more fill the whole?”", [FB(10, 6), PW(1, ["6/10", "?"])]),
+    ],
+})

@@ -194,3 +194,59 @@ L["guide"]["I Do"] = L["guide"]["I Do"].replace("<li>3 ÷ 100 = 0.03: two placeh
 for _p in L["youdo"]:
     if _p.get("work") is True:
         _p["multistep"] = True      # multi-step: grid paper beside it (render_sheet2 reads multistep)
+
+# ---------- 27 Nov gap fix: warm-up box notes, a support card on every problem (defs/_g3gap.py)
+from defs._g3gap import done, S, W, wmul, wsub, PV, DG  # noqa: E402
+
+C4 = ["T", "O", "t", "h"]
+C3 = ["O", "t", "h"]
+
+
+def d100(n, extra=None):
+    """support card: a 1- or 2-digit number divided by 100."""
+    q = f"{n / 100:.2f}"
+    return S([f"Build {n} on a place value chart with counters.", f"Divide by 10: every counter moves 1 place right. Divide by 10 again: 1 more place right.", f"{n} ÷ 100 = {q}."],
+             [f"Draw a hundred square for each one. {n} ones shared into 100 parts is {n} hundredths: shade {n} small squares.", f"Write {q}."],
+             "“Divide by 100: each digit moves 2 places right.”", [PV(n, C4 if n >= 10 else C3), DG(n)], extra)
+
+
+done(L, warm=[
+    wmul(8, 3),
+    W("In this box we find 6 ÷ 10.", ["Put 6 ones in the chart.", "Divide by 10: the 6 moves 1 place right.", "6 tenths: 0.6."],
+      "Divide by 10: each digit moves 1 place right.", "Frame: “6 ÷ 10 is ___ tenths.”", "Share 6 ones, each swapped for 10 tenths, into 10 groups.",
+      "Writing 60. Response: “Divide makes it smaller. Which way does the 6 move?”", [PV(6, ["O", "t"])],
+      S(["Swap 6 one counters for 60 tenth counters.", "Share them into 10 groups: 6 tenths each."], ["Draw an O t chart. Move the 6 one place right.", "Read: 0.6."], "“6 ÷ 10 is 6 tenths.”", [PV(6, ["O", "t"]), DG(6, grid=10)])),
+    wsub(4215, 1342),
+    W("In this box we change 1 m to centimeters.", ["A meter stick has 100 cm.", "Count in tens: 10, 20 … 100.", "1 m = 100 cm."],
+      "1 meter is 100 centimeters.", "Frame: “1 m is ___ cm.”", "Hold up a meter stick. Count the cm in tens.",
+      "Writing 10. Response: “Count the tens on the meter stick.”", [{"k": "convert", "pair": "m-cm", "rows": [1, 2]}],
+      S(["Lay a meter stick on the floor.", "Count the cm in tens: 100."], ["Draw a bar in 10 parts of 10 cm.", "10 × 10 = 100."], "“1 meter is 100 centimeters.”", [{"k": "convert", "pair": "m-cm", "rows": [1, 2]}])),
+], sup={
+    "prereq": [
+        S(["Build 40 with 4 ten rods.", "Swap each rod for 10 ones and share into 10 groups: 4 each."], ["Draw a T O chart. Move the 4 one place right.", "40 ÷ 10 = 4."], "“Divide by 10: 1 place right.”", [PV(40, ["T", "O"])]),
+        S(["Swap 4 one counters for 40 tenth counters.", "Share into 10 groups: 4 tenths each."], ["Draw an O t chart. Move the 4 one place right.", "Read: 0.4."], "“4 ÷ 10 is 4 tenths.”", [PV(4, ["O", "t"])]),
+        S(["Shade 7 small squares on a hundred square.", "Each small square is 1 hundredth: 7 hundredths."], ["Draw an O t h chart: 0, 0, 7.", "Read: 0.07."], "“7 hundredths is 0.07.”", [DG(7)]),
+    ],
+    "ido": [d100(8, "8 ÷ 10 = 0.8, then 0.8 ÷ 10 = 0.08."), d100(32)],
+    "wedo": [
+        S(["Build 48 with counters: 4 tens, 8 ones.", "Divide by 100: move BOTH counters 2 places right.", "4 tenths and 8 hundredths: 0.48."], ["Draw the T O t h chart.", "Draw an arrow 2 places right from every digit."],
+          "“Every digit moves, not just one.”", [PV(48, C4), DG(48)]),
+        d100(90, "0.90 and 0.9 are the same: 0 hundredths."),
+    ],
+    "youdo": [
+        d100(5), d100(64),
+        S(["0.5 is 5 tenths. Move it 2 places left: 50.", "0.29: 2 tenths, 9 hundredths. Move 2 places left: 29."], ["Draw the T O t h chart.", "Multiply by 100 to undo ÷ 100."],
+          "“Undo ÷ 100 with × 100.”", [PV(0.5, C4), PV(0.29, C4)]),
+        d100(86),
+        S(["Build 7, 45 and 60 with counters.", "Move each 2 places right: 0.07, 0.45, 0.6."], ["Draw the chart for each.", "45 ÷ 100 is 0.45, not 4.5 (that is 1 place)."],
+          "“÷ 100 is 2 places right.”", [PV(7, C3), PV(45, C4), PV(60, C4)]),
+        S(["Build each card on the chart.", "40 ÷ 100 = 0.4. 4 ÷ 10 = 0.4. 0.40 = 0.4. 4 ÷ 100 = 0.04."], ["Shade each on a hundred square.", "Circle the ones that shade 40 small squares."],
+          "“Same amount, different ways to write it.”", [PV(40, C4), DG(40)]),
+        S(["Put 23 dh and 35 dh in coins together: 58 dh.", "100 dh make QR 1. 58 dh is 58 hundredths of QR 1."], ["Draw a hundred square as QR 1. Shade 58 squares.", "58 ÷ 100 = 0.58."],
+          "“Add first. Then ÷ 100 to write it in riyals.”", [PV(58, C4), DG(58)]),
+    ],
+    "exit": [
+        d100(45),
+        S(["0.5 is 5 tenths.", "Move the 5 two places left: 50.", "50 ÷ 100 = 0.5."], ["Draw the T O t h chart.", "Multiply by 100 to undo ÷ 100."], "“Undo ÷ 100 with × 100.”", [PV(0.5, C4), DG(50)]),
+    ],
+})
