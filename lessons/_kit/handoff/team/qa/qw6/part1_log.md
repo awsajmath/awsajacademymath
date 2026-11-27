@@ -76,3 +76,10 @@
 - [wording-sped-ell] 5 x "What number is at the arrow?" -> "Write the number at the arrow."; exit[0] had no command -> "... Find the value of each interval."
 - [support] support cards on 20 problems + 4 warm4_guides (each with tools and a support card); tools preloaded (number line from/to/step of each item with marks at the answer, place value chart of the interval, share bars for the check, conversion h-min, column 4,108 − 1,659, angle 120°)
 - answers all recomputed (1,000,000; 500,000; 100,000; 1,000,000; 100,000 700,000; 2,000,000 6,000,000; 1,250,000 marks; 1,500,000; False 3,500,000; b; 4,000,000; 300,000; 2,200,000 2,600,000; 7,500,000; arrow; c; 3,500,000; 8,000,000; 2,000,000; 3,500,000): correct. Long answers are in a=. No CCSS gaps listed. audit 0, check_layout 0 FAIL.
+
+## G5_Percentage_of_an_amount_one_step
+- [repeat] warm4 box 2: "0.25 = ___%" (percentages = today's topic) -> "4 L = ___ mL" (4,000, measurement); box 4: "3 quarters of 200" (fraction of an amount = what today builds on, checked in Check B) -> "How many vertices does a cube have?" (8, geometry); strands, warm tier2, guide Rotate updated
+- [wording-sped-ell] youdo[6] "How many books are left?" -> "Find how many books are left."; youdo[5] "True or False? Circle." -> "Circle True or False."
+- [support] support cards on 20 problems + 4 warm4_guides (each with tools and a support card); tools preloaded (share bar of each whole into 2/4/10 parts, hundred grid with the percent shaded, QR unit for the trip, conversion l-ml, part-whole bar x + 15 = 40, cube vertices)
+- [practice-level] warm-up 480 ÷ 4 and x + 15 = 40 (G4 level): no change
+- answers all recomputed (312; 5; 10; 60; 30; 12, 24; QR 38; 40; False 2; b 160; 312; 156; 342; 1,500 750 250; 3 cards; T F T; 1,280 256 1,024; 15 30; 60 24; 38 76): correct. No CCSS gaps listed. audit 0, check_layout 0 FAIL.

@@ -41,7 +41,7 @@ L = dict(
         stem="When I multiply by ___, the digits move ___ places to the left.",
     ),
     ido=[
-        dict(prompt="Use the Gattegno chart. What is 0.3 × 10? What is 0.5 × 100?",
+        dict(wide=True, prompt="Use the Gattegno chart. Find 0.3 × 10 and 0.5 × 100.",
              svg=gattegno(ring=["0.3", "3", "0.5", "50"], arrows=[("0.3", "3", "× 10"), ("0.5", "50", "× 100")]),
              work=S("0.3 × 10 = □", "0.5 × 100 = □"), a="3 and 50",
              notes="DO: Point to 0.3. SAY: “× 10 jumps up 1 row: 3.” “3 is 10 times the size of 0.3.” Then 0.5: “× 100 is × 10, then × 10 again: up 2 rows. 50.” ASK: “Bigger or smaller?” Bigger."),
@@ -86,9 +86,9 @@ L = dict(
         dict(stars=2, prompt="Find the missing numbers.",
              work=S("5.5 × □ = 5,500", "1.03 × 100 = □", "□ × 10 = 30.44"), a="1,000. 103. 3.044."),
         dict(stars=2, prompt="Complete the chain. Then work out 6.058 × 1,000.",
-             svg=chain(["6.058", None, None, None], ["× 10", "× 10", "× 10"], fs=26, gap=80, minw=88),
+             svg=chain(["6.058", None, None, None], ["× 10", "× 10", "× 10"], fs=34, bh=96, gap=80, minw=110), wide=True,
              work=S("6.058 × 1,000 = □"), a="60.58, 605.8, 6,058. 6.058 × 1,000 = 6,058 (× 10 × 10 × 10 = × 1,000)."),
-        dict(stars=3, prompt="Kim works out 14.3 × 200 and writes 28.600. Is Kim correct? Explain.",
+        dict(stars=3, prompt="Kim works out 14.3 × 200 and writes 28.600. Circle Yes or No. Explain.",
              svg=svg.speech("Kim", "14.3 × 200 = 28.600", 230),
              work=yes_no() + f'<p class="frame">14.3 × 200 = {SBOX}</p>' + lines(1),
              a="Kim is not correct. 14.3 × 2 = 28.6. Then × 100 moves the digits 2 places left: 2,860. Zeros after the point do not change 28.6."),
@@ -261,16 +261,16 @@ L["youdo"][7]["guide"] = _gd(point="★★★ Test each equation: count the plac
 L["student_intro"] = "In this lesson we will multiply decimals by 10, 100 and 1,000. The digits move to the left."
 L["warm4"] = [
     dict(q=calc("7 × 8 ="), a="56", slide="7 × 8 = ___", strand="Multiply", when="fluency", calc=True),
-    dict(q=f'Write the value of the 6 in 4.065.{choices(["6", "0.6", "0.06"])}', a="0.06", slide="What is the value of the 6 in 4.065? 6, 0.6 or 0.06?",
-         strand="Decimals", when="last week", calc=False),
-    dict(q=calc("246 × 3 ="), a="738", slide="246 × 3 = ___", strand="Multiply", when="last month", calc=True),
+    dict(q=f'Find how long it is from 7:45 to 8:30.<p class="frame">{SBOX} minutes</p>', a="45", slide="How long is it from 7:45 to 8:30? ___ minutes",
+         strand="Time", when="last week", calc=False),
+    dict(q=calc("6,203 − 2,875 ="), a="3,328", slide="6,203 − 2,875 = ___", strand="Subtract", when="last month", calc=True),
     dict(q=f'A rectangle is 9 cm long and 4 cm wide. Find the perimeter.<p class="frame">{SBOX} cm</p>', a="26 cm",
          slide="A rectangle is 9 cm long and 4 cm wide. Find the perimeter.", strand="Measurement", when="last term", calc=False),
 ]
 L["warm_guide"] = _gd(intro="In this warm-up we practice 4 skills from before.",
     steps=["Read each box aloud.", "Students do box 1 and box 2.", "Then box 3 and box 4.", "Check the answers together."],
     point="Warm-up is review, not new learning. Boxes 1 and 2 are easier. Boxes 3 and 4 are harder.",
-    tier2="Multiplication chart for box 1; place value chart for box 2; grid paper for box 3; draw the rectangle for box 4.")
+    tier2="Multiplication chart for box 1; a clock or time number line for box 2; place value counters for box 3; draw the rectangle for box 4.")
 add_intros(L,
     prereq=["In this problem we multiply a whole number by 100.", "In this problem we find the value of a digit.", "In this problem we compare 3 and 0.3."],
     ido=["In this problem we use the Gattegno chart to multiply by 10 and 100.", "In this problem we multiply 3.12 by 100.", "In this problem we multiply 3.12 by 1,000."],
@@ -302,5 +302,100 @@ L["prereq"][0] = dict(q=f'32 × 100 = ? Circle.{choices(["320", "3,200", "32,000
 L["prereq"][2].update(q=f'3 is how many times the size of 0.3? Circle.{choices(["10", "100", "1,000"])}', a="10",
                       slide="3 is how many times the size of 0.3? 10, 100 or 1,000?")
 from defs._yb22 import warm_text
-warm_text(L, "multiply facts (fluency), decimal place value (last week), multiply 3-digit by 1-digit (last month), perimeter (last term)")
+warm_text(L, "multiply facts (fluency), time (last week), subtraction (last month), perimeter (last term)")
 L["warm"] = []  # replaced by warm4 (the old rows held slash fractions)
+
+
+# ---------- 26 Nov: visual / concrete support card on every problem + warm-up guides (def-only) ----------
+def _S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _add_support(L, S):
+    for sec, lst in S.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, s in zip(L[sec], lst):
+            g = p.get("guide", "")
+            ng = type(g)(g + _gd(support=s))
+            if hasattr(g, "kw"): ng.kw = dict(g.kw, support=s)
+            p["guide"] = ng
+
+
+def MS(x, by, ans, cols, say=None):
+    """x × by: counters on a place value chart; each counter is swapped for one worth by times as much (1 column left per × 10)."""
+    k = {"10": 1, "100": 2, "1,000": 3}[by]
+    return _S([f"Show {x} on a place value chart with counters.", f"× {by}: swap each counter for one worth {by} times as much: it goes {k} column{'s' if k > 1 else ''} to the left.",
+               f"Read the new number: {ans}. Fill an empty column up to the ones with 0."],
+              [f"Draw the chart. Write {x} in the top row.", f"Draw an arrow from each digit {k} place{'s' if k > 1 else ''} left. Write {ans} below."],
+              say or f"“Each digit becomes {by} times the size. The point stays still: {x} × {by} = {ans}.”",
+              [PV(x, cols), PV(ans.replace(",", ""), cols)])
+
+
+C7 = ["Th", "H", "T", "O", "t", "h", "th"]
+_add_support(L, {
+    "prereq": [
+        MS("32", "100", "3,200", C7[:4], "“3 tens become 3 thousands, 2 ones become 2 hundreds.”"),
+        _S(["Show 2.41 with counters: 2 ones, 4 tenths, 1 hundredth.", "Point to the 4 counters: they sit in the tenths."], ["Shade 4 columns of a hundred square: 4 tenths = 0.4."],
+           "“The 4 is in the tenths: it is worth 0.4.”", [PV("2.41", ["O", "t", "h"]), {"k": "decimalgrid", "shaded": 41}]),
+        _S(["Make 10 groups of 3 tenth counters: 30 tenths.", "Exchange each 10 tenths for 1 one: 3 ones.", "So 3 is 10 times the size of 0.3."],
+           ["Gattegno chart: 0.3 is directly under 3.", "Bar of 3 split into 10 parts of 0.3."], "“10 lots of 0.3 make 3.”",
+           [{"k": "barmodel", "mode": "equal", "groups": 10, "each": 0.3, "total": "?", "answer": 3}, PV("0.3", ["O", "t"])]),
+    ],
+    "ido": [
+        _S(["Put 3 tenth counters on a chart.", "Make 10 groups of them: 30 tenths. Exchange 10 tenths for 1 one, 3 times: 3.", "0.5 × 100: 5 tenths become 5 tens: 50."],
+           ["Gattegno chart: from 0.3 jump up 1 row: 3. From 0.5 jump up 2 rows: 50."], "“× 10 makes each digit 10 times the size: up 1 row.”",
+           [PV("0.3", ["T", "O", "t"]), PV("0.5", ["T", "O", "t"])]),
+        MS("3.12", "100", "312", C7[1:6]), MS("3.12", "1,000", "3,120", C7[:6], "“The ones column is empty, so a 0 holds its place: 3,120.”"),
+    ],
+    "wedo": [
+        MS("2.3", "100", "230", C7[1:5]),
+        _S(["Put 4.4 on a chart with counters.", "Swap each counter 1 column left for × 10, again for × 100, again for × 1,000.", "Write the number each time."],
+           ["Draw 4 rows of the chart: 4.4, 44, 440, 4,400."], "“The same digits move 1 more place each time.”", [PV("4.4", C7[:5]), PV("4400", C7[:5])]),
+        _S(["Make 4.2 two times with counters: 8.4.", "Swap each counter 2 columns left (× 100): 840."], ["Arrow chain: 4.2 → × 2 → 8.4 → × 100 → 840."],
+           "“200 is 2 × 100: × 2, then × 100.”", [PV("8.4", C7[1:5]), PV("840", C7[1:5])]),
+        _S(["Show 7.2 × 10 × 10 on one chart: 2 moves of 1 column: 720.", "Show 7.2 × 1,000 on another: 3 columns: 7,200."], ["Write 720 and 7,200 on a number line 0 to 8,000."],
+           "“× 10 × 10 is × 100. × 100 is less than × 1,000.”", [PV("720", C7[:5]), PV("7200", C7[:5])]),
+    ],
+    "youdo": [
+        MS("5.7", "10", "57", ["T", "O", "t"]),
+        MS("3.6", "100", "360", C7[1:5], "“3 ones become 3 hundreds, 6 tenths become 6 tens: 360.”"),
+        MS("0.86", "100", "86", C7[2:6]),
+        _S(["Show each number on a chart with counters.", "26.53 × 10: 1 column left. 6.07 × 100: 2 columns. 0.382 × 1,000: 3 columns."], ["Draw arrows for each one: 265.3, 607, 382."],
+           "“Count the zeros in 10, 100, 1,000: that is how many places.”", [PV("26.53", C7[1:6]), PV("6.07", C7[1:6]), PV("0.382", C7[2:7])]),
+        _S(["Put 5.5 and 5,500 on one chart: the digits moved 3 columns: × 1,000.", "Move 1.03 2 columns left: 103.", "Move 30.44 1 column right to undo × 10: 3.044."],
+           ["Draw each pair on a chart with arrows."], "“Same digits. Count how many places they moved.”", [PV("5.5", C7[:5]), PV("1.03", C7[1:6]), PV("30.44", C7[2:7])]),
+        _S(["Put 6.058 on a chart.", "× 10 three times: move the counters 1 column each time.", "60.58, 605.8, 6,058."], ["Draw the chain with each number in a box."],
+           "“× 10 × 10 × 10 is × 1,000: 3 places.”", [PV("6.058", C7), PV("6058", C7)]),
+        _S(["Make 14.3 two times with counters: 28.6.", "Move each counter 2 columns left: 2,860.", "Put 28.600 on a chart: it is still 28.6."],
+           ["Estimate on a number line: 14 × 200 is about 2,800."], "“Zeros after the point do not move the digits.”", [PV("28.6", C7[:5]), PV("2860", C7[:5])]),
+        _S(["Check each with counters on a chart.", "0.4 × 100: 4 tenths move 2 columns: 4 tens = 40, not 4."], ["Write each answer under the equation: 25, 40, 1,200."],
+           "“Count the places, then check.”", [PV("2.5", C7[1:5]), PV("0.4", C7[1:5]), PV("1.2", C7[:5])]),
+    ],
+    "exit": [MS("4.7", "100", "470", C7[1:5]), MS("0.629", "1,000", "629", C7[1:7], "“The digits 6, 2, 9 stay the same. They move 3 places.”")],
+})
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we multiply 7 × 8.", steps=["Think 7 × 4 = 28.", "Double it: 56.", "Write 56."],
+        point="7 groups of 8 is double 7 groups of 4.", ell="Frame: “7 times 8 is ___.”", tier2="Multiplication chart: column 8, down to row 7.",
+        watch="Writing 54 or 48. Response: “7 fours is 28. Double it.”", tools=[{"k": "multchart", "col": 8, "hit": [7, 8]}, {"k": "array", "rows": 7, "cols": 8}],
+        support=_S(["Make 7 rows of 8 counters.", "Split each row into 4 and 4: 28 and 28."], ["Draw a 7 by 8 array split down the middle."], "“7 × 8 = double 7 × 4.”", [{"k": "array", "rows": 7, "cols": 8}])),
+    _gd(intro="In this box we find how long from 7:45 to 8:30.", steps=["7:45 to 8:00: 15 minutes.", "8:00 to 8:30: 30 minutes.", "15 + 30 = 45 minutes."],
+        point="Jump to the next hour first, then on to the end time.", ell="Frame: “From 7:45 to 8:30 is ___ minutes.”", tier2="Time number line with 8:00 marked.",
+        watch="Writing 85 (830 − 745). Response: “An hour has 60 minutes. Jump to 8:00 first.”", tools=[{"k": "clock", "time": "7:45", "to": "8:30"}],
+        support=_S(["Set a clock to 7:45.", "Turn the minute hand to 8:00: 15 minutes.", "Turn on to 8:30: 30 more."], ["Time number line: 7:45, 8:00, 8:30. Jumps 15 and 30."],
+                   "“15 minutes and 30 minutes is 45 minutes.”", [{"k": "clock", "time": "7:45", "to": "8:30"}])),
+    _gd(intro="In this box we subtract 2,875 from 6,203.", steps=["Ones: 3 − 5. 0 tens: exchange 1 hundred, then 1 ten. 13 − 5 = 8.", "Tens: 9 − 7 = 2.", "Hundreds: 1 − 8: exchange 1 thousand. 11 − 8 = 3.", "Thousands: 5 − 2 = 3. Write 3,328."],
+        point="When a place does not have enough, we exchange 1 from the next place.", ell="Frame: “6,203 minus 2,875 is ___.”", tier2="Place value counters on a chart.",
+        watch="Writing 4,672 (smaller digit from bigger). Response: “3 − 5: do we have enough ones? Exchange.”",
+        tools=[{"k": "column", "op": "-", "a": "6,203", "b": "2,875"}, PV("6203", C7[:4])],
+        support=_S(["Show 6,203 with place value counters.", "Exchange where a place does not have enough.", "Take away 2,875 one place at a time."],
+                   ["Number line: 2,875 to 3,000 (125), to 6,000 (3,000), to 6,203 (203)."], "“125 + 3,000 + 203 = 3,328.”",
+                   [PV("6203", C7[:4]), {"k": "numberline", "from": 2800, "to": 6300, "step": 100, "labels": [2875, 3000, 6000, 6203], "jumps": [[2875, 3000, "+ 125"], [3000, 6000, "+ 3,000"], [6000, 6203, "+ 203"]]}])),
+    _gd(intro="In this box we find the perimeter of a 9 cm by 4 cm rectangle.", steps=["9 + 4 = 13.", "Double it: 26.", "Write 26 cm."],
+        point="The perimeter is the distance all the way around: 2 lengths and 2 widths.", ell="Frame: “The perimeter is ___ cm.”", tier2="Draw the rectangle on squared paper.",
+        watch="Writing 36 (area) or 13. Response: “Go all the way around: 4 sides.”", tools=[{"k": "grid", "cols": 11, "rows": 6}],
+        support=_S(["Make the rectangle with 2 straws of 9 cm and 2 of 4 cm.", "Lay them in a line and measure: 26 cm."], ["Draw the rectangle and label 9, 4, 9, 4."],
+                   "“9 + 4 + 9 + 4 = 26.”", [{"k": "grid", "cols": 11, "rows": 6}, {"k": "ruler", "unit": "cm", "length": 30, "start": 0, "end": 26}])),
+]

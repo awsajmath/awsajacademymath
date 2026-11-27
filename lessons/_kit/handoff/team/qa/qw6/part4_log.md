@@ -40,3 +40,17 @@ Note for all entries: the renderer does not read L["warm4_guides"] yet, so each 
 - [layout-fill] prereq[0] apples bar graph sized at 3.5 box heights (labels tiny) -> 4.5 (default), fs 24
 - [support] support cards on 20 problems + 4 warm4_guides (48 ÷ 6, volume 4 × 3 × 2, triangle area base 6 height 4, 3,425 + 2,750); tools preloaded (barchart with each graph's exact data, number lines in the graph's interval, compare bar model, datatable of the sport pairs, partwhole 6 + 9, volume tool, grid, column +)
 - answers recomputed (8, 24, 12, 6,175; 8, 8, 5; 13, Mon, 6; 1,000, 200, False, bars 6 9 10 7; 14, 12, Basketball, 4, Running, 15, 8, 10 6 Grade 4; 15, 300): correct; graph data match the answers. CCSS test type (draw bars, scale of 2) present (wedo[3]). audit 0, check_layout 0 FAIL.
+
+## G5_Evaluate_expressions_with_brackets
+- [practice-level] warm4 box 3: "0.4 × 3 =" (G5 decimal ×) -> "4,312 − 1,856 =" (2,456), strand Subtract; warm strand list updated
+- [layout-overflow] check A, B, C: the expression broke over 2 lines in the narrow grid cells ("(3 + 4) / × 2 =") -> not grid cells; one line "(3 + 4) × 2 = □" in a frame (no wrap)
+- [support] support cards on 19 problems + 4 warm4_guides (12 × 6, common multiple of 4 and 6, 4,312 − 1,856, round 248,615); tools preloaded (equal groups and share bar models for each layer's numbers, number lines, array 6 × 12, hundred squares of 4s and 6s, column −, pvchart). Problem notes had no tools: there is no order-of-operations key in TOOLS_SPEC (see Needs shared fix), so tools are on the support cards.
+- answers recomputed (72, 24, 2,456, 250,000; 11, 14, 9; 18, 3; 25, 4, 16 ≠ 4, No 12; 16, 20, 6, 10, 10, = (4 and 4), 50, 2 × [(3 + 4) − 1]; 26, 9): correct. No CCSS gaps listed. audit 0, check_layout 0 FAIL.
+
+## G5_Imperial_measures
+- [practice-level] warm4 box 3: "3.5 × 100 =" (G5 decimal × 100) -> "2,450 ÷ 5 =" (490), strand Divide; strand list + tier2 updated
+- [repeat] exit = I Do 2 and 3 word for word (10 feet = 120 inches; 240 ounces = 15 pounds) -> exit "7 feet = ___ inches" (84) and "160 ounces = ___ pounds" (10); notes, tools and Guide D exits updated
+- [omission] no Extra Practice sheet (all You Do fit) -> 3 more You Do: ★★ 7 pounds to ounces (112, ratio table), ★★ 3 feet ___ 40 inches (<), ★★★ 2 pounds 4 ounces in ounces (36, work grid); notes + tools; ★★ before ★★★; Extra Practice now 1 page
+- [tools] check A, B (12 × 5, 16 × 3) had a generic grid -> arrays 5 × 12 and 3 × 16 split at 10
+- [support] support cards on 23 problems + 4 warm4_guides (12 × 4, 10 miles to km, 2,450 ÷ 5, 1 m to cm); tools preloaded (convert ft-in / lb-oz / gallons-pints with the problem's rows, bar models equal / group with the numbers, rulers in inches and cm, convert miles-km and m-cm, column ÷)
+- answers recomputed (48, 16, 490, 100; 60, 48, centimeter; pound ounce inch, 120, 15; 5, 60 and 68, >, False; 12, 16, 24, 6, 240, >, 112, <, 32 pints, 155 cm, 36; 84, 10): correct. No CCSS gaps listed. audit 0, check_layout 0 FAIL.

@@ -69,3 +69,12 @@
 - [tools] exits had no tools -> angle maker 122°, protractor 40°
 - [support] support cards on all 20 problems (straw angles + a paper right angle to classify; protractor with "classify first, cross out the other scale"; full turn bar 360 for reflex) + 4 warm4_guides
 - answers recomputed (90, 180, 34, acute, 35, 220, 125, A and C, False 40, obtuse, obtuse, 60, acute, 150, A and C, 65° drawing, 290, 90 / scale, obtuse, 40; warm 84, 24, 3,000, 7,000): correct. Protractor pictures read on the scale that starts at 0 on the base arm.
+
+## G5_Multiply_up_to_a_4_digit_number_by_a_2_digit_number
+- [layout-overflow] check C "Add. 7,242 + 36,210 = ☐" crossed its cell edge by 14.5 mm (check_layout FAIL) -> a column calculation with a grid (calc), like check A
+- [omission] exit: exit 2 (43 × 6 = 258, find 43 × 60) was pushed to Extra Practice -> dropped wide=True on both exits; both on the exit ticket
+- [practice-level] warm4 box 4: 34,562 + 21,315 (5-digit) -> 4,562 + 3,819 (8,381, G4 4-digit)
+- [wording-sped-ell] You Do 6 "How many spaces are empty?" -> "Find the number of empty spaces."; warm slide 3 "Perimeter of ... = ___ cm" -> "Find the perimeter of a 12 cm by 5 cm rectangle."
+- [tools] exits had no tools -> column 312 × 23, place value chart 2,580
+- [support] support cards on all 21 problems (split the 2-digit number into tens and ones with counters; area-model sketch with each partial product; column tools for each partial product) + 4 warm4_guides
+- answers recomputed (882, 720, 43,452, 43,452, 145,078, 16,732, 65,455, True 28 / 8, 96,864, 55,499, 128,908, 60,000, < (46,139 < 58,899), 3,910 / 2,660, 625 / QR 11,250, False 10,000, 7,176, 2,580; warm 63, 60,000, 34, 8,381): correct. check_layout now PASS.

@@ -62,3 +62,15 @@
 - [work-area] youdo[6] ★★★ Tiny pyramid "Circle True or False. Explain." had no explain line -> TF + 1 line
 - [support] support cards on 20 problems + 4 warm4_guides (also warm4[i]["guide"]); tools preloaded (3D shapes tool with that solid's net / faces, grid for cutting nets, multchart 6 column, share bar 80 ÷ 4, number line with +4 jumps, bar graph 4, 6, 8)
 - answers all recomputed (6, triangular prism, square; A and C, triangular prism, False 5 squares; b) pyramid, 6 cuboid, A and C, b) cuboid; 6, a), b), B and C, 3 and 2, B, False 3 triangles, any cube net; 6, b) cuboid): correct. No CCSS gaps listed.
+
+## G5_Percentage_of_an_amount_multi_step
+- [repeat] warm4 box 2: 3/10 = ___% (percentages: what today's lesson builds on) -> 3/10 = ___ as a decimal (0.3, G4 4.NF.6)
+- [practice-level] warm4 box 4: 3.6 × 4 (decimal × whole, G5) -> "Circle the larger decimal: 3.6 or 3.06" (G4); strand list + warm tier2 updated
+- [support] support cards on 20 problems + 4 warm4_guides (also warm4[i]["guide"]); tools preloaded (share bar model of each whole into 10, 4 or 100 parts, decimal grid shaded to the percent, column 45 × 6, ratio table, place value charts 3.6 / 3.06)
+- answers all recomputed (310, 62, 100; 150, 12, 7,920; 85/255, 250/25/225, True 48, 3 ways 360; 100/350, 20, 9/27, 30/15/45, 550, half, 720/180/300, True 2; 180/240, 60/5,940): correct. QR money. Fractions stacked.
+
+## G5_Place_value_within_1
+- [layout-fill] youdo[0], youdo[1] ★ "Write the number": place value charts drew tiny in half-width boxes (counters unreadable) -> wide=True (bigger charts; Extra Practice now 2 pages, within cap)
+- [support] support cards on 18 problems + 4 warm4_guides (also warm4[i]["guide"]); tools preloaded (place value chart O.t h th with each number, decimal grids with its hundredths, fraction bars in tenths, column ÷ 4,236 ÷ 6, rounding number line 3,000,000 to 4,000,000)
+- [other] long answers (0.257, 0.704, 0.358 ...) are in a=
+- answers all recomputed (1, 5, 4; 0.352, 1/1/1; 0.063, 0.3 + 0.08 + 0.001, 0 2 0 8; 0.257, 0.704, 0.09, 0.04/0.4, a and b, F T T, 0.358, 10/7; 0.463, 0.5 + 0.07 + 0.003): correct. Warm-up at G4 level. Check boxes print B, then A and C (renderer layout order; see Needs shared fix).

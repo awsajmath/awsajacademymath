@@ -26,7 +26,7 @@ WARM4 = [
        "Volume", "last week"),
     Wm(wq("Find the area of a triangle. The base is 6 cm. The height is 4 cm.", None, "{B} cm²"), "12", "Triangle: base 6 cm, height 4 cm. Area?",
        "Area", "last month"),
-    dict(q='<p class="big">3.4 + 2.75 =</p>', a="6.15", slide="3.4 + 2.75 = ___", strand="Decimals", when="last term", calc=True),
+    dict(q='<p class="big">3,425 + 2,750 =</p>', a="6,175", slide="3,425 + 2,750 = ___", strand="Addition", when="last term", calc=True),
 ]
 
 L = dict(
@@ -38,7 +38,7 @@ L = dict(
     ccss="3.MD.B.3",
     wrm="WRM Year 6 · Spring Block 6 · Step 2",
     prereq=[
-        dict(q=wq("Read the bar for apples.", big_pic(dbar(["Apples", "Dates", "Grapes"], [8, 6, 10], None, 2, 12, ph=170, fs=22, cw=110), 3.5), "{B} children"), a="8",
+        dict(q=wq("Read the bar for apples.", big_pic(dbar(["Apples", "Dates", "Grapes"], [8, 6, 10], None, 2, 12, ph=170, fs=24, cw=110), 4.5), "{B} children"), a="8",
              slide="How many children chose apples?"),
         dict(q=wq("The scale counts in 2s. Write the next number.", None, "4, 6, {B}"), a="8", slide="4, 6, ___ (count in 2s)"),
         dict(q='<p class="big">13 − 8 =</p>', a="5", slide="How many more is 13 than 8?", calc=True),
@@ -94,7 +94,7 @@ L["guide"] = guide(
     dnm="Read the scale interval before any bar (2, 100, 200, not always 1). Compare the right pair (same label). How many more and the difference mean subtract.",
     model="A ruler laid from the top of a bar straight across to the scale; the key read first, pointing to each color.",
     avoid="Reading every line as 1. Adding for “how many more”. “Bar chart” in our wording (say bar graph). Pie charts and the mean (later).",
-    strands=["divide (fluency)", "volume (last week)", "area (last month)", "decimals (last term)"],
+    strands=["divide (fluency)", "volume (last week)", "area (last month)", "addition (last term)"],
     checks=["Reads a single bar on a scale of 2.", "Counts in 2s on a scale.", "13 − 8 = 5."],
     gate="if students cannot say what each line on the scale is worth, stop and count the scale aloud together first.",
     vocab=[("double bar graph", "2 bars for each label, to compare 2 groups"), ("key", "tells what each color shows"), ("interval", "how much each line on the scale is worth")],
@@ -179,3 +179,89 @@ attach(L, {
           reveals="Reads a pair and subtracts.", tools=[{"k": "barchart", "cats": ["Jan", "Feb", "Mar", "Apr"], "vals": [600, 800, 700, 900], "step": 200, "max": 1000, "vals2": [400, 1000, 500, 600], "series": ["Adults", "Children"], "axis": "Visitors"}]),
     ],
 })
+
+
+# ---------- 26 Nov: Visual / concrete support card on every problem + warm-up guides (QA qw6 part 4)
+from lessons import _gd as _gd26
+def _S(c, v, s, t, i=None):
+    return dict(concrete=c, visual=v, say=s, tools=t, **({"ideas": i} if i else {}))
+_LB = {"k": "barchart", "cats": DAYS, "vals": SCH, "vals2": HOME, "series": ["School lunch", "Home lunch"], "step": 2, "max": 16, "axis": "Children"}
+_MB = {"k": "barchart", "cats": MON, "vals": AD, "vals2": CH, "series": ["Adults", "Children"], "step": 200, "max": 1000, "axis": "Visitors"}
+_SB = {"k": "barchart", "cats": SP, "vals": G4, "vals2": G5, "series": ["Grade 4", "Grade 5"], "step": 2, "max": 16, "axis": "Students"}
+def _CU(a, b, ca, cb, what, ans, chart, nl):
+    return _S([f"Build 2 cube towers: {a} {ca} cubes and {b} {cb} cubes.", "Stand them side by side.", f"{what}: {ans}."],
+              ["Lay a ruler from the top of each bar to the scale.", "Write each number at the top of its bar.", f"{what}: {ans}."],
+              "“Same label, 2 bars. Read both, then compare.”", [chart, nl])
+def _RD(v, color, chart, nl, unit="children"):
+    return _S([f"Build a cube tower of the bar: count up the scale as you add cubes.", f"Stop at the top of the {color} bar: {v}."],
+              ["Lay a ruler from the top of the bar across to the scale.", f"Count up the scale in its steps to the ruler: {v}."],
+              f"“Read the key, then the scale, then the bar: {v} {unit}.”", [chart, nl])
+_N2 = NL(0, 16, 2); _N200 = NL(0, 1000, 200)
+_SUP = {
+    "prereq": [
+        _RD(8, "apples", {"k": "barchart", "cats": ["Apples", "Dates", "Grapes"], "vals": [8, 6, 10], "step": 2, "max": 12}, NL(0, 12, 2)),
+        _S(["Hop a counter along a number line in 2s: 2, 4, 6, 8."], ["Draw the scale. Write 4, 6, then 8."], "“The scale goes up by 2 each line.”", [NL(0, 10, 2)]),
+        _S(["Build towers of 13 and 8 cubes side by side.", "Count the extra cubes on the 13 tower: 5."], ["Number line: count on from 8 to 13: 5."], "“How many more: find the difference.”",
+           [NL(0, 15, 1), {"k": "barmodel", "mode": "compare", "bars": [{"label": "13", "value": 13}, {"label": "8", "value": 8}], "diff": "?"}]),
+    ],
+    "ido": [
+        _RD(13, "Tuesday blue", _LB, _N2),
+        _S(["Build cube towers for the 5 orange bars: 8, 11, 7, 10, 5.", "Find the tallest tower: Monday, 11."], ["Cover the blue bars with paper.", "Find the tallest orange bar."],
+           "“Look at 1 color only.”", [_LB]),
+        _CU(13, 7, "blue", "orange", "Count the extra cubes on the taller tower", "6 more", _LB, NL(0, 14, 1)),
+    ],
+    "wedo": [
+        _RD("1,000", "February orange", _MB, NL(0, 1000, 100)),
+        _CU(7, 5, "blue (1 cube = 100)", "orange (1 cube = 100)", "Count the extra cubes: 2 cubes = 200", "200", _MB, _N200),
+        _S(["Count up the scale with a finger: 0, 200, 400, 600, 800, 1,000.", "The light lines are halfway: 100."], ["Number line in 200s with marks at each 100."],
+           "“Read the numbers on the scale. They go up in 200s.”", [NL(0, 1000, 100)]),
+        _S(["Build cube towers of 6, 9, 10 and 7 next to the Class A towers.", "Line up each tower with the scale."], ["Find each number on the scale.", "Mark the top with a ruler, then shade the bar."],
+           "“9 is halfway between 8 and 10.”", [{"k": "barchart", "cats": ["Blue", "Yellow", "Green", "Red"], "vals": [8, 5, 13, 12], "vals2": [0, 0, 0, 0], "series": ["Class A", "Class B"], "step": 2, "max": 14, "axis": "Votes"}, NL(0, 14, 2)]),
+    ],
+    "youdo": [
+        _RD(14, "football blue", _SB, _N2, "students"),
+        _RD(12, "basketball orange", _SB, _N2, "students"),
+        _S(["Build cube towers for the 4 orange bars: 10, 12, 6, 9.", "Find the tallest: basketball."], ["Cover the blue bars.", "Find the tallest orange bar."], "“Grade 5 is orange.”", [_SB]),
+        _CU(10, 6, "blue", "orange", "Count the extra cubes", "4 more", _SB, NL(0, 12, 1)),
+        _S(["Build each pair of towers.", "Count the extra cubes for each sport: 4, 4, 4, 3."], ["Make a table: sport, Grade 4, Grade 5, difference.", "Find the difference of 3: running."],
+           "“Check all 4 sports.”", [_SB, {"k": "datatable", "cols": ["Grade 4", "Grade 5"], "rows": SP, "data": [[14, 10], [8, 12], [10, 6], [6, 9]]}]),
+        _S(["Build towers of 6 and 9 cubes.", "Put them together and count: 15."], ["Bar model: parts 6 and 9, whole ?"], "“In all means add.”",
+           [_SB, {"k": "partwhole", "whole": 15, "parts": [6, 9]}]),
+        _S(["Build football towers 14 and 10: put together, 24.", "Build swimming towers 10 and 6: put together, 16.", "Count the extra cubes: 8."],
+           ["Table: sport, Grade 4, Grade 5, total.", "Bar model: compare 24 and 16."], "“Find 2 totals first, then compare.”",
+           [_SB, {"k": "datatable", "cols": ["Grade 4", "Grade 5"], "rows": ["Football", "Swimming"], "data": [[14, 10], [10, 6]], "totals": "rows"}]),
+        _CU(10, 6, "blue", "orange", "The blue tower is taller: Grade 4 has more", "Grade 4", _SB, NL(0, 12, 1)),
+    ],
+    "exit": [
+        _RD(15, "Thursday blue", _LB, _N2),
+        _CU(9, 6, "blue (1 cube = 100)", "orange (1 cube = 100)", "Count the extra cubes: 3 cubes = 300", "300", _MB, _N200),
+    ],
+}
+for _k, _rows in _SUP.items():
+    assert len(_rows) == len(L[_k]), (_k, len(_rows), len(L[_k]))
+    for _p, _s in zip(L[_k], _rows):
+        _p["guide"] = _p["guide"] + _gd26(support=_s)
+L["warm4_guides"] = [
+    _gd26(intro="In this box we divide 48 by 6.", steps=["Think: 6 × ? = 48.", "6 × 8 = 48.", "48 ÷ 6 = 8."], point="Division undoes multiplication: 48 shared into 6 groups is 8 each.",
+          ell="Frame: “48 divided by 6 is ___.”", tier2="Multiplication chart, column 6.", watch="Writing 7 or 9. Response: “Check: 6 × 8 = ?”", tools=[{"k": "multchart", "col": 6, "hit": [8, 6]}],
+          support=_S(["Take 48 counters.", "Share them into 6 groups: 8 each."], ["Draw a 6 by 8 array. Count one row: 8."], "“6 groups of 8 make 48.”",
+                     [{"k": "equalgroups", "groups": 6, "each": 8, "total": 48}])),
+    _gd26(intro="In this box we find the volume of a 4 by 3 by 2 prism.", steps=["One layer: 4 × 3 = 12 cubes.", "2 layers: 12 × 2 = 24.", "24 cm³."],
+          point="Volume counts the cubes inside: one layer of 12, then 2 layers.", ell="Frame: “The volume is ___ cubic centimeters.”", tier2="Build it with 24 cubes.",
+          watch="Writing 9 (added the sides). Response: “How many cubes in one layer?”", tools=[{"k": "volume", "l": 4, "w": 3, "h": 2, "layers": True}],
+          support=_S(["Build one layer of 4 by 3 cubes: 12.", "Add a second layer: 24."], ["Draw the prism. Count 1 layer, then double it."], "“Count the cubes in a layer, then the layers.”",
+                     [{"k": "volume", "l": 4, "w": 3, "h": 2, "layers": True}])),
+    _gd26(intro="In this box we find the area of a triangle.", steps=["The rectangle around it is 6 × 4 = 24.", "The triangle is half of it.", "24 ÷ 2 = 12 cm²."],
+          point="A triangle is half of the rectangle with the same base and height.", ell="Frame: “The area is ___ square centimeters.”", tier2="Cut a 6 by 4 paper rectangle along the diagonal.",
+          watch="Writing 24 (forgot to halve). Response: “Is the triangle the whole rectangle?”", tools=[{"k": "grid", "cols": 8, "rows": 6}],
+          support=_S(["Cut a 6 by 4 rectangle from squared paper: 24 squares.", "Cut it corner to corner. Each triangle is half: 12."],
+                     ["Draw the 6 by 4 rectangle on squared paper.", "Draw the diagonal. Shade half."], "“The triangle is half the rectangle.”", [{"k": "grid", "cols": 8, "rows": 6}])),
+    _gd26(intro="In this box we add 3,425 and 2,750.", steps=["Line up the places.", "Add ones, tens, hundreds, thousands.", "Exchange 10 tens for 1 hundred, 10 hundreds for 1 thousand: 6,175."],
+          point="We add each place; 10 of one place make 1 of the next.", ell="Frame: “The total is ___.”", tier2="Place value counters on a chart.",
+          watch="Writing 5,175 (forgot the exchanged thousand). Response: “11 hundreds: exchange 10 for 1 thousand.”", tools=[{"k": "column", "op": "+", "a": "3,425", "b": "2,750"}],
+          support=_S(["Make 3,425 and 2,750 with place value counters.", "Put each place together. Exchange 10 tens and 10 hundreds.", "Count: 6,175."],
+                     ["Draw a place value chart with both numbers.", "Ring each group of 10 and move 1 to the next place."], "“10 in one place is 1 in the next place.”",
+                     [{"k": "pvchart", "digits": "3,425", "cols": ["Th", "H", "T", "O"]}, {"k": "column", "op": "+", "a": "3,425", "b": "2,750"}])),
+]
+for _w, _g in zip(L["warm4"], L["warm4_guides"]):
+    _w["guide"] = _g

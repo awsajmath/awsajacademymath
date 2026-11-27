@@ -70,3 +70,9 @@
 - [tools] exit[0], exit[1] had no tools -> pvchart 472,692 / pvchart 604,821 + partwhole
 - [support] support cards on 19 problems (place value counters on a chart with the problem's number, arrow cards / part-whole) + 4 warm4_guides; tools preloaded
 - answers recomputed (31,043; 2,000; 300; 512,407; 3,000; False 308,105; 247,130; 762,508; c; 430,562; 90,000; 352,140 parts; 142,300 and 41,230; <; 100,000; True; 70,000 / 7,000; 400,000; 4,000 and 800): correct; counter pictures match.
+
+## G5_Percentages_missing_values
+- [picture-mismatch] ido[2] work "10% = 210 ÷ 3 = [ ]" wrapped after 210, so the sheet read "10% = 210" (wrong: 30% = 210) -> "210 ÷ 3 = [ ]", "So 10% = [ ]", "100% = [ ]" (a= "70; 70; 700")
+- [tools] find-the-whole bar models (ido 1-3, wedo 1, 2, 4, youdo 1-4, 7, 8) opened with the whole already drawn -> total "?" with answer (tap to show); exit[0], exit[1] had no tools -> barmodel 4 × 45 = ?; decimalgrid 15 + column 90 ÷ 15
+- [support] support cards on 20 problems (towers of cubes for each percent part, bar of 10 parts / hundred square, find 10% or 1% first) + 4 warm4_guides; tools preloaded
+- answers recomputed (35; 4; 700; 500; 1,000; 70/700; 3,420; False 2,000; 3/300; c 140; 240; 684; 15/150; 300, 400; 25, 10; 3 true; 47/470/282; 50; 180; 6/600): correct.

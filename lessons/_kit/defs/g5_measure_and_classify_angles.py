@@ -16,9 +16,9 @@ AN = lambda d: {"k": "angle", "deg": d}
 
 WARM4 = [
     calc("7 × 12 =", "84", "Multiply", "fluency"),
-    Wm(wq("Find the volume. The prism is 5 cm long, 3 cm wide and 2 cm tall.", None, "{B} cm³"), "30", "Volume of 5 cm × 3 cm × 2 cm?", "Volume", "last week"),
-    Wm(wq("Convert 3 km to meters.", None, "{B} m"), "3,000", "3 km = ___ m", "Measurement", "last month"),
-    dict(q='<p class="big">2.5 × 4 =</p>', a="10", slide="2.5 × 4 = ___", strand="Decimals", when="last term", calc=True),
+    Wm(wq("Find the volume. The prism is 4 cm long, 3 cm wide and 2 cm tall.", None, "{B} cm³"), "24", "Find the volume: 4 cm × 3 cm × 2 cm.", "Volume", "last week"),
+    Wm(wq("Convert 3 km to meters.", None, "{B} m"), "3,000", "Convert 3 km to meters.", "Measurement", "last month"),
+    Wm(wq("Round 7,350 to the nearest 1,000.", None, "{B}"), "7,000", "Round 7,350 to the nearest 1,000.", "Rounding", "last term"),
 ]
 
 L = dict(
@@ -72,7 +72,7 @@ L = dict(
     ],
 )
 L["student_intro"] = "In this lesson we will name angles by their size. We will measure angles with a protractor."
-finish_warm(L, WARM4, "Give a multiplication chart for box 1, cubes for box 2, a conversion table for box 3 and grid paper for box 4.")
+finish_warm(L, WARM4, "Give a multiplication chart for box 1, cubes for box 2, a conversion table for box 3 and a number line 7,000 to 8,000 for box 4.")
 
 L["guide_src"] = "Guide D · WRM Y6 · Summer · Block 1 · Step 1 · Measure and classify angles"
 L["guide_url"] = "https://drive.google.com/file/d/1_ZpnxO-TxWEQmWNVHpV9i-lqQp2SqBxd/view"
@@ -81,7 +81,7 @@ L["guide"] = guide(
     dnm="Classify before measuring, so 40° is not read as 140°. Center on the vertex, 0 on one arm, read the scale that starts at 0. Longer arms do not make a bigger angle.",
     model="One turning arm from 0° through acute, 90°, obtuse, 180° to reflex; a protractor with the center on the vertex and the base along one arm.",
     avoid="Finding missing angles from angle facts (next step). Reading the outer scale by habit. The center off the vertex.",
-    strands=["multiply (fluency)", "volume (last week)", "measurement (last month)", "decimals (last term)"],
+    strands=["multiply (fluency)", "volume (last week)", "measurement (last month)", "rounding (last term)"],
     checks=["Right angle = 90°.", "Straight line = 180°.", "180 − 146 = 34."],
     gate="if students cannot say right = 90°, straight = 180° and a full turn = 360°, fix this with a paper right angle first.",
     vocab=[("acute angle", "less than 90°"), ("obtuse angle", "between 90° and 180°"), ("reflex angle", "more than 180°")],
@@ -166,3 +166,85 @@ attach(L, {
           reveals="Chooses the correct scale."),
     ],
 })
+
+
+# ---- 26 Nov additions: Visual / concrete support card on every problem + warm-up notes (qw6 part 3) ----
+from lessons import _gd
+
+
+def _S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _kind(d):
+    k = "acute" if d < 90 else "right" if d == 90 else "obtuse" if d < 180 else "straight" if d == 180 else "reflex"
+    why = {"acute": "less than a right angle", "right": "a square corner", "obtuse": "more than a right angle, less than a straight line",
+           "reflex": "more than a straight line"}.get(k, "a straight line")
+    return _S([f"Make the angle with 2 straws or 2 strips joined at the vertex.", "Hold a paper right angle (a folded corner) in the vertex.", f"The turn is {why}: {k}."],
+              ["Draw the angle. Draw a square corner on top of it in another color.", f"Write the type: {k}."], f"“Compare with a right angle first.”", [AN(d)])
+
+
+def _meas(d):
+    k = "acute" if d < 90 else "obtuse"
+    return _S(["Make the angle with the angle maker. Is it smaller or bigger than a right angle?", f"It is {k}, so the answer is {'less' if d < 90 else 'more'} than 90.",
+               f"Lay a protractor: center on the vertex, 0 on one arm. Follow that scale to {d}."],
+              [f"Trace the scale that starts at 0 with a finger to the other arm: {d}°.", f"Cross out the other number ({180 - d}): it does not fit {k}."],
+              "“Center on the vertex. Start at 0. Check the type.”", [PR(d), AN(d)])
+
+
+def _refl(small):
+    return _S(["Make the small angle with 2 straws.", "Turn one straw all the way round: a full turn is 360°.", f"The rest of the turn is 360 − {small} = {360 - small}°."],
+              [f"Draw a circle round the vertex. Shade the small angle {small}°.", f"Draw a bar of 360: {small} and ?. ? = {360 - small}."], "“The 2 angles make a full turn.”",
+              [AN(360 - small), {"k": "barmodel", "mode": "partwhole", "whole": 360, "parts": [small, "?"], "answer": 360 - small}])
+
+
+SUP = {
+    "prereq": [
+        _S(["Fold a paper circle in half, then in half again: a square corner.", "It is a quarter of the turn: 360 ÷ 4 = 90."], ["Draw a square corner with the square mark."], "“A quarter turn is 90°.”", [AN(90)]),
+        _S(["Put 2 square corners side by side: a straight line.", "90 + 90 = 180."], ["Draw a straight line. Draw 2 square marks on it."], "“2 right angles make a straight line.”", [AN(180)]),
+        _S(["Count on from 146 with base-10: + 4 = 150, + 30 = 180.", "4 + 30 = 34."], ["Draw a number line 146 to 180 with 2 jumps."], "“Subtract by counting on.”",
+           [{"k": "numberline", "from": 140, "to": 180, "step": 2, "jumps": [[146, 150, "+ 4"], [150, 180, "+ 30"]]}]),
+    ],
+    "ido": [_kind(40), _meas(35), _refl(140)],
+    "wedo": [_meas(125),
+             _S(["Hold a paper right angle on each angle.", "Wider than the corner but not straight: A (100°) and C (160°).", "D fits the corner exactly: right."],
+                ["Draw a square corner over each angle. Circle the ones that are wider."], "“Obtuse: more than 90°, less than 180°.”", [AN(100), AN(160), AN(90)]),
+             _meas(40), _kind(91)],
+    "youdo": [_kind(130), _meas(60), _kind(89), _meas(150),
+              _S(["Hold a paper right angle on each angle.", "Smaller than the corner: A (30°) and C (75°). D is reflex."], ["Draw a square corner over each. Circle the smaller ones."],
+                 "“Acute: less than 90°.”", [AN(30), AN(75), AN(200)]),
+              _S(["Lay a straw on a line. Put the protractor center on one end, 0 on the straw.", "Put a dot at 65 on that scale. Lay a second straw from the end through the dot."],
+                 ["Draw the line, the dot at 65, then join."], "“65° is acute: a bit more than 60°.”", [PR(65)]),
+              _refl(70),
+              _S(["Make a 40° angle. Put a protractor on it: one scale says 40, the other 140.", "The angle is acute, so 140 cannot be right."], ["Draw the angle and a square corner: it is smaller than 90°."],
+                 "“Acute is less than 90°, so read 40.”", [PR(40), AN(40)])],
+    "exit": [_kind(122), _meas(40)],
+}
+for _k, _lst in SUP.items():
+    assert len(_lst) == len(L[_k]), (_k, len(_lst), len(L[_k]))
+    for _p, _s in zip(L[_k], _lst):
+        _p["guide"] = _p["guide"] + _gd(support=_s)
+L["exit"][0]["guide"] = _gd(tools=[AN(122)]) + L["exit"][0]["guide"]
+L["exit"][1]["guide"] = _gd(tools=[PR(40)]) + L["exit"][1]["guide"]
+
+L["warm4_guides"] = [
+    _gd(intro="We multiply 7 by 12.", steps=["7 × 10 = 70.", "7 × 2 = 14.", "70 + 14 = 84."], point="12 is 10 and 2, so 7 twelves is 7 tens and 7 twos.", ell="Frame: “7 times 12 is ___.”",
+        tier2="Read down the 12 column of the chart.", watch="Writing 74. Response: “7 × 2 is 14, not 4.”",
+        tools=[{"k": "multchart", "col": 12, "hit": [7, 12]}, {"k": "array", "rows": 7, "cols": 12, "split": 10, "showTotal": True}],
+        support=_S(["Build 7 rows of 12 cubes. Split at 10.", "Count 70 and 14: 84."], ["Draw an area model 7 by 10 and 7 by 2."], "“12 is 10 and 2.”",
+                   [{"k": "array", "rows": 7, "cols": 12, "split": 10, "showTotal": True}])),
+    _gd(intro="We find the volume of a prism.", steps=["1 layer: 4 × 3 = 12 cubes.", "2 layers: 12 × 2 = 24.", "Write 24 cm³."], point="Volume counts the cubes: cubes in one layer times the layers.",
+        ell="Frame: “The volume is ___ cubic centimeters.”", tier2="Build it with cubes.", watch="Adding 4 + 3 + 2. Response: “Count the cubes in 1 layer.”",
+        tools=[{"k": "volume", "l": 4, "w": 3, "h": 2, "layers": True}],
+        support=_S(["Build a 4 by 3 layer of cubes: 12.", "Add a second layer: 24."], ["Draw the prism with its layer lines."], "“Layer, then layers.”", [{"k": "volume", "l": 4, "w": 3, "h": 2, "layers": True}])),
+    _gd(intro="We change kilometers to meters.", steps=["1 km = 1,000 m.", "3 × 1,000 = 3,000.", "Write 3,000."], point="Each kilometer is 1,000 meters.", ell="Frame: “3 kilometers is ___ meters.”",
+        tier2="Use the conversion table.", watch="Writing 300. Response: “1 km is 1,000 m.”", tools=[{"k": "convert", "pair": "km-m", "rows": [1, 2, 3]}],
+        support=_S(["Count 3 bags of 1,000 cubes (or 3 thousand counters on a chart)."], ["Draw 3 bars of 1,000 m."], "“1 kilometer is 1,000 meters.”", [{"k": "convert", "pair": "km-m", "rows": [1, 2, 3]}])),
+    _gd(intro="We round to the nearest 1,000.", steps=["7,350 is between 7,000 and 8,000.", "Look at the hundreds: 3.", "Round down: 7,000."], point="7,350 is before the halfway point 7,500, so it is nearer 7,000.",
+        ell="Frame: “7,350 is nearer ___.”", tier2="Use the number line.", watch="Writing 8,000. Response: “Is it past 7,500?”",
+        tools=[{"k": "numberline", "from": 7000, "to": 8000, "step": 100, "labels": "all", "marks": [7350, 7500]}],
+        support=_S(["Build 7,350 with base-10. Is it nearer 7 or 8 thousands?"], ["Draw the line 7,000 to 8,000. Mark 7,500 and 7,350."], "“Which thousand is it nearer?”",
+                   [{"k": "numberline", "from": 7000, "to": 8000, "step": 100, "labels": "all", "marks": [7350, 7500]}])),
+]

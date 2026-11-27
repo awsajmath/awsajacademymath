@@ -26,9 +26,9 @@ L = dict(
     ccss="5.NBT.A.1, 4.NBT.A.2",
     wrm="WRM Year 6 · Autumn Block 1 · Step 1",
     prereq=[
-        Q("What number is shown?", "31,043", "What number is shown? ___", pvc(31043, ["TTh", "Th", "H", "T", "O"]), bx("31,043")),
+        Q("Write the number shown.", "31,043", "Write the number shown: ___", pvc(31043, ["TTh", "Th", "H", "T", "O"]), bx("31,043")),
         Q("Complete.", "2,000", "42,305 = 40,000 + ___ + 300 + 5", None, "42,305 = 40,000 + {B} + 300 + 5"),
-        Q("What is the value of the 3 in 42,305?", "300", "The value of the 3 in 42,305 is ___.", None, bx("300")),
+        Q("Write the value of the 3 in 42,305.", "300", "The value of the 3 in 42,305 is ___.", None, bx("300")),
     ],
     intro=dict(
         vocab=[("place value", "what a digit is worth in its place: the 7 in 371,250 is 70,000"), ("placeholder", "a 0 that holds an empty place: 308,105"),
@@ -38,7 +38,7 @@ L = dict(
         stem="The value of the ___ in ___ is ___.",
     ),
     ido=[
-        dict(prompt="What number is shown?", svg=pvc(512407, C6, group=True), work=fr(bx("512,407")), a="512,407",
+        dict(prompt="Write the number shown.", svg=pvc(512407, C6, group=True), work=fr(bx("512,407")), a="512,407",
              notes="Thousands group: 5 hundreds, 1 ten, 2 ones = 512 thousand. Ones group: 4 hundreds, 0 tens, 7 ones = 407."),
         dict(prompt="Partition 503,962.", svg=pvc(503962, C6, mode="digits", vals=True), work=fr("503,962 = 500,000 + {B} + 900 + 60 + 2"),
              a="3,000", notes="Each digit times its place. The ten thousands are empty, so there is no ten thousands part."),
@@ -53,8 +53,8 @@ L = dict(
         dict(prompt="Circle the value of the 6 in 362,415.", work=mc(["6", "6,000", "60,000", "600,000"]), a="c) 60,000"),
     ],
     youdo=[
-        dict(stars=1, prompt="What number is shown?", svg=pvc(430562, C6, group=True), work=fr(bx("430,562")), a="430,562"),
-        dict(stars=1, prompt="What is the value of the 9 in 591,036?", work=fr(bx("90,000")), a="90,000"),
+        dict(stars=1, prompt="Write the number shown.", svg=pvc(430562, C6, group=True), work=fr(bx("430,562")), a="430,562"),
+        dict(stars=1, prompt="Write the value of the 9 in 591,036.", work=fr(bx("90,000")), a="90,000"),
         dict(stars=1, prompt="Partition 352,140.", svg=expand(352140, per=2)[0], work="", calc=False, a="300,000 + 50,000 + 2,000 + 100 + 40"),
         dict(stars=2, prompt="Circle all the numbers with a 4 worth 40,000.", work=choices(["142,300", "41,230", "400,123", "324,001"]),
              a="142,300 and 41,230"),
@@ -65,7 +65,7 @@ L = dict(
              a="70,000 and 7,000. The 7 is in a different place: ten thousands, then thousands."),
     ],
     exit=[
-        dict(wide=True, prompt="What is the value of the 4 in 472,692?", work=fr(bx("400,000")), a="400,000"),
+        dict(wide=True, prompt="Write the value of the 4 in 472,692.", work=fr(bx("400,000")), a="400,000"),
         dict(wide=True, prompt="Complete.", work=fr("604,821 = 600,000 + {B} + {B} + 20 + 1"), a="4,000 and 800"),
     ],
 )
@@ -161,8 +161,92 @@ attach(L, {
     ],
     "exit": [
         N("In this problem we find a value.", "The 4 is in the hundred thousands: 400,000.", ["Find the place.", "Write the value."], "Read the question aloud.",
-          "Read aloud; no prompting.", "Writing 40,000. Note it.", reveals="Value of a digit from its place."),
+          "Read aloud; no prompting.", "Writing 40,000. Note it.", reveals="Value of a digit from its place.", tools=[{"k": "pvchart", "digits": 472692, "show": "hidden", "cols": ["HTh", "TTh", "Th", "H", "T", "O"]}]),
         N("In this problem we partition.", "604,821 = 600,000 + 4,000 + 800 + 20 + 1.", ["Find the thousands and hundreds.", "Write the values."], "Read aloud.",
-          "Read aloud.", "Writing 4 and 8. Note it.", reveals="Partition by place."),
+          "Read aloud.", "Writing 4 and 8. Note it.", reveals="Partition by place.", tools=[{"k": "pvchart", "digits": 604821, "show": "hidden", "cols": ["HTh", "TTh", "Th", "H", "T", "O"]}, {"k": "partwhole", "whole": 604821, "parts": [600000, 4000, 800, 21]}]),
     ],
 })
+
+
+# ---------- 26 Nov additions (qw6): support card on every problem, warm-up guides with tools ----------
+from lessons import _gd
+
+
+def _sup(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return _gd(support=d)
+
+
+def _cards(kind, cards):
+    assert len(cards) == len(L[kind]), (kind, len(cards), len(L[kind]))
+    for p, c in zip(L[kind], cards):
+        p["guide"] = p.get("guide", "") + c
+
+
+C6_ = ["HTh", "TTh", "Th", "H", "T", "O"]
+PVC = lambda n, cols=C6_: {"k": "pvchart", "digits": n, "cols": cols}
+NAMES = ["hundred thousands", "ten thousands", "thousands", "hundreds", "tens", "ones"]
+
+
+def _pw(v):
+    """partwhole takes 2 to 4 parts: join the smallest ones."""
+    return v if len(v) <= 4 else v[:3] + [sum(v[3:])]
+
+
+def PV(n, ask=None, extra=None):
+    """support: build n on a place value chart."""
+    s = f"{n:06d}"
+    parts = [f"{int(c) * 10 ** (5 - i):,}" for i, c in enumerate(s) if c != "0"]
+    conc = [f"Build {n:,} with place value counters: " + ", ".join(f"{c} {NAMES[i]}" for i, c in enumerate(s) if c != "0") + ".",
+            "Read each column from the left and say its value."]
+    if ask: conc.append(ask)
+    return _sup(conc, [f"Arrow cards / part-whole: {n:,} = " + " + ".join(parts) + "."] + ([extra] if extra else []),
+                "“Each place is 10 times the place to its right. The column tells the value.”", [PVC(n), {"k": "partwhole", "whole": n, "parts": _pw([int(p.replace(',', '')) for p in parts])}])
+
+
+_cards("prereq", [_sup(["Build 31,043 with counters: 3 ten thousands, 1 thousand, 0 hundreds, 4 tens, 3 ones.", "The empty hundreds column needs a 0."],
+                       ["31,043 = 30,000 + 1,000 + 40 + 3."], "“Count each column. An empty column is a 0.”", [PVC(31043, ["TTh", "Th", "H", "T", "O"])]),
+                  _sup(["Build 42,305 with counters.", "Take away 4 ten thousands, 3 hundreds and 5 ones.", "2 thousands are left: 2,000."],
+                       ["Part-whole: 42,305 = 40,000 + 2,000 + 300 + 5."], "“Which column is missing from the sum?”", [PVC(42305, ["TTh", "Th", "H", "T", "O"]), {"k": "partwhole", "whole": 42305, "parts": [40000, "?", 300, 5]}]),
+                  _sup(["Build 42,305. Point to the 3 counters.", "They are in the hundreds column: 300."], ["Label the columns above 4 2 3 0 5."], "“The 3 is in the hundreds, so it is 300.”",
+                       [PVC(42305, ["TTh", "Th", "H", "T", "O"])])])
+_cards("ido", [PV(512407), PV(503962, "The ten thousands column is empty: 0.")])
+_cards("wedo", [PV(308105, "The ten thousands column is empty, so we must write 0: 308,105, not 38,105."),
+                PV(247130, "Start with 245,130. Add 2 counters to the thousands: 5 becomes 7. Only that digit changes."),
+                PV(762508, "Sort the parts biggest first: 700,000 + 60,000 + 2,000 + 500 + 8."),
+                PV(362415, "The 6 is in the ten thousands column: 60,000.")])
+_cards("youdo", [PV(430562), PV(591036, "The 9 is in the ten thousands column: 90,000."), PV(352140),
+                 _sup(["Build each number on a place value chart.", "Look in the ten thousands column for 4 counters.", "142,300 and 41,230 have them."],
+                      ["Write each number under column labels. Ring the ten thousands digit."], "“40,000 means 4 in the ten thousands.”",
+                      [PVC(142300), PVC(41230), PVC(400123), PVC(324001)]),
+                 _sup(["Build 409,999 and 410,000.", "Compare from the left: hundred thousands both 4.", "Ten thousands: 0 and 1. 409,999 is less."],
+                      ["Number line 409,990 to 410,010: 409,999 is 1 before 410,000."], "“Compare the biggest place first.”",
+                      [PVC(409999), PVC(410000), {"k": "numberline", "from": 409990, "to": 410010, "step": 1, "labels": [409990, 410000, 410010], "marks": [409999, 410000]}]),
+                 _sup(["Count in hundred thousands: 100,000, 200,000 ... 900,000, 1,000,000.", "From 900,000 to 1,000,000 is 1 more hundred thousand."],
+                      ["Number line 0 to 1,000,000 in steps of 100,000."], "“10 hundred thousands make 1 million.”",
+                      [{"k": "numberline", "from": 0, "to": 1000000, "step": 100000, "labels": [0, 500000, 900000, 1000000], "marks": [900000], "jumps": [[900000, 1000000, "?"]]}]),
+                 PV(305047, "Put 5,000, 40, 300,000 and 7 in their columns: the order of the parts does not matter."),
+                 _sup(["Build 274,815 and 27,481 on 2 charts.", "In the first the 7 is in the ten thousands: 70,000.", "In the second it is in the thousands: 7,000."],
+                      ["Write both under column labels. Ring each 7."], "“Same digit, different place, different value.”", [PVC(274815), PVC(27481)])])
+_cards("exit", [PV(472692, "The 4 is in the hundred thousands column: 400,000."), PV(604821)])
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we multiply a 2-digit number by 4.", steps=["36 = 30 + 6.", "30 × 4 = 120. 6 × 4 = 24.", "120 + 24 = 144."], point="We multiply the tens and the ones, then add.",
+        ell="Frame: “36 times 4 is ___.”", tier2="Base 10: 4 groups of 36.", watch="Writing 124 (forgetting to exchange).",
+        tools=[{"k": "column", "op": "x", "a": 36, "b": 4}],
+        support=dict(concrete=["Make 4 groups of 36 with base 10 (3 tens, 6 ones).", "12 tens and 24 ones.", "Exchange: 144."], visual=["Area model: 30 | 6 by 4: 120 + 24."],
+                     say="“4 groups of 3 tens and 6 ones.”", tools=[{"k": "equalgroups", "groups": 4, "each": 36, "total": 144}, {"k": "column", "op": "x", "a": 36, "b": 4}])),
+    _gd(intro="In this box we add fractions with the same denominator.", steps=["Both are fifths.", "2 fifths + 1 fifth = 3 fifths."], point="Same size parts: add how many parts.",
+        ell="Frame: “2 fifths and 1 fifth is ___ fifths.”", tier2="Fraction strip of 5.", watch="Writing 3/10.", tools=[{"k": "fractionbar", "den": 5, "shaded": 3}],
+        support=dict(concrete=["Take 2 fifth pieces and 1 fifth piece.", "Count: 3 fifths."], visual=["Bar of 5: shade 2, then 1 more."], say="“The parts are still fifths.”",
+                     tools=[{"k": "fractionbar", "den": 5, "shaded": 3}])),
+    _gd(intro="In this box we recall a right angle.", steps=["A right angle is a square corner.", "It is 90°."], point="A right angle is a quarter turn: 360° ÷ 4 = 90°.",
+        ell="Frame: “A right angle is ___ degrees.”", tier2="Show the corner of a book.", watch="Writing 180 or 100.", tools=[{"k": "angle", "deg": 90}],
+        support=dict(concrete=["Fold a paper circle in half, then in half again.", "The corner is a right angle: a quarter turn."], visual=["Angle with the square mark."],
+                     say="“A quarter turn is 90°.”", tools=[{"k": "angle", "deg": 90}, {"k": "protractor", "deg": 90, "protractor": True}])),
+    _gd(intro="In this box we read a decimal as tenths.", steps=["0.7: the 7 is in the tenths column.", "0.7 = 7 tenths."], point="The first place after the decimal point is tenths.",
+        ell="Frame: “0.7 is ___ tenths.”", tier2="Place value chart O and t.", watch="Writing 70 or 0.7.", tools=[{"k": "pvchart", "cols": ["O", "t"], "digits": 0.7}],
+        support=dict(concrete=["Put 7 tenth counters on the chart.", "Read: 0.7."], visual=["Bar of 10 parts, 7 shaded."], say="“7 of the 10 equal parts.”",
+                     tools=[{"k": "pvchart", "cols": ["O", "t"], "digits": 0.7}, {"k": "decimalgrid", "grid": 10, "shaded": 7}])),
+]
